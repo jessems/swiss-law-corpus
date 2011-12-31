@@ -4,265 +4,144 @@ sr: "172.327.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/124"
 title: "Ordinanza del 10 dicembre 2004 concernente la commissione di conciliazione secondo la legge sulla parità dei sessi"
 lang: "it"
-version: "2005-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/124/20050301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-124-20050301-it-pdf-a.pdf"
-format: "pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/124/20120101/it/xml/fedlex-data-admin-ch-eli-cc-2005-124-20120101-it-xml-5.xml"
+format: "akn"
 ---
 
-Ordinanza
-concernente la commissione di conciliazione
-secondo la legge sulla parità dei sessi
-
 172.327.1
 
-del 10 dicembre 2004 (Stato 22 febbraio 2005)
+Ordinanza <br>concernente la commissione di conciliazione<br>secondo la legge sulla parità dei sessi
+
+del 10 dicembre 2004 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
-visto l’articolo 13 capoverso 3 della legge del 24 marzo 19951 sulla parità dei sessi
-(LPar),
+
+visto l’articolo 13 capoverso 3 della legge del 24 marzo 1995[^1] sulla parità dei sessi (LPar),
+
 ordina:
 
-Sezione 1: Disposizioni generali
-Art. 1
+# Sezione 1: Disposizioni generali
 
-Campo d’applicazione
+###### Art. 1 Campo d’applicazione
 
-1 La presente ordinanza disciplina l’organizzazione e la procedura della commissio-
+<sup>1</sup> La presente ordinanza disciplina l’organizzazione e la procedura della commissione di conciliazione che la legge sulla parità dei sessi prevede per il personale dell’Amministrazione federale secondo l’articolo 6 dell’ordinanza del 25 novembre 1998[^2] sull’organizzazione del Governo e dell’Amministrazione.
 
-ne di conciliazione che la legge sulla parità dei sessi prevede per il personale
-dell’Amministrazione federale secondo l’articolo 6 dell’ordinanza del 25 novembre
-19982 sull’organizzazione del Governo e dell’Amministrazione.
-2 L’Assemblea federale (per i Servizi del Parlamento), la Posta Svizzera, le Ferrovie
+<sup>2</sup> L’Assemblea federale (per i Servizi del Parlamento), la Posta Svizzera, le Ferrovie federali svizzere, il Tribunale federale e il Consiglio dei PF istituiscono ciascuno una commissione di conciliazione per il loro personale.
 
-federali svizzere, il Tribunale federale e il Consiglio dei PF istituiscono ciascuno una
-commissione di conciliazione per il loro personale.
-Art. 2
+###### Art. 2 Compito
 
-Compito
+<sup>1</sup> La commissione di conciliazione informa e consiglia le parti nelle controversie nell’ambito della legge sulle parità dei sessi. Essa tenta di indurli a un accordo.
 
-1 La commissione di conciliazione informa e consiglia le parti nelle controversie
+<sup>2</sup> Essa informa il personale federale regolarmente, almeno una volta all’anno, sulla sua offerta.
 
-nell’ambito della legge sulle parità dei sessi. Essa tenta di indurli a un accordo.
-2 Essa informa il personale federale regolarmente, almeno una volta all’anno, sulla
+###### Art. 3 Indipendenza
 
-sua offerta.
-Art. 3
+<sup>1</sup> La commissione di conciliazione non è tenuta a seguire istruzioni.
 
-Indipendenza
+<sup>2</sup> Essa è aggregata sul piano amministrativo all’Ufficio federale del personale.
 
-1 La commissione di conciliazione non è tenuta a seguire istruzioni.
-2 Essa è aggregata sul piano amministrativo all’Ufficio federale del personale.
+# Sezione 2: Organizzazione
 
-RU 2005 1025
-1
-RS 151.1
-2
-RS 172.010.1
+###### Art. 4 Composizione e indennità
 
-1
+<sup>1</sup> Fanno parte della commissione di conciliazione: il presidente, il vicepresidente nonché ulteriori quattro membri e quattro membri supplenti. I membri e i membri supplenti rappresentano pariteticamente l’Amministrazione federale (datore di lavoro) e il suo personale. L’Ufficio federale del personale occupa un seggio del contingente attribuito all’Amministrazione federale.
 
-172.327.1
+<sup>2</sup> La commissione di conciliazione consta dello stesso numero di donne e di uomini.
 
-Commissioni extraparlamentari
+<sup>3</sup> Le indennità sono definite secondo l’ordinanza del 25 novembre 1998[^3] sull’organizzazione del Governo e dell’Amministrazione.[^4]
 
-Sezione 2: Organizzazione
-Art. 4
+###### Art. 5 Eleggibilità
 
-Composizione e indennità
+I membri della commissione di conciliazione sono specializzati in materia di parità dei sessi e hanno conoscenze estese in materia di risorse umane, diritto del lavoro, diritto del personale federale nonché in materia di scienza del lavoro. Il presidente dispone inoltre di una formazione giuridica e, preferibilmente, di esperienze in materia di mediazione.
 
-1 Fanno parte della commissione di conciliazione: il presidente, il vicepresidente
+###### Art. 6 Nomina
 
-nonché ulteriori quattro membri e quattro membri supplenti. I membri e i membri
-supplenti rappresentano pariteticamente l’Amministrazione federale (datore di
-lavoro) e il suo personale. L’Ufficio federale del personale occupa un seggio del
-contingente attribuito all’Amministrazione federale.
-2 La commissione di conciliazione consta dello stesso numero di donne e di uomini.
-3 Le indennità sono definite secondo l’ordinanza del 3 giugno 19963 sulle commis-
+<sup>1</sup> Il Consiglio federale nomina il presidente e il vicepresidente nonché due membri e due membri supplenti.
 
-sioni.
-Art. 5
-Eleggibilità
-I membri della commissione di conciliazione sono specializzati in materia di parità
-dei sessi e hanno conoscenze estese in materia di risorse umane, diritto del lavoro,
-diritto del personale federale nonché in materia di scienza del lavoro. Il presidente
-dispone inoltre di una formazione giuridica e, preferibilmente, di esperienze in
-materia di mediazione.
-Art. 6
+<sup>2</sup> Due membri e due membri supplenti sono nominati dalle organizzazioni nazionali del personale dell’Amministrazione federale che, per statuto, ne difendono gli interessi.
 
-Nomina
+<sup>3</sup> L’Ufficio federale del personale coordina la preparazione delle nomine. Bada affinché le due parità di cui all’articolo 4 capoversi 1 e 2 siano rispettate e le comunità linguistiche siano adeguatamente rappresentate.
 
-1 Il Consiglio federale nomina il presidente e il vicepresidente nonché due membri e
+###### Art. 7 Segretariato
 
-due membri supplenti.
-2 Due membri e due membri supplenti sono nominati dalle organizzazioni nazionali
+<sup>1</sup> Il segretariato della commissione di conciliazione è gestito dal presidente sulla base di un mandato.
 
-del personale dell’Amministrazione federale che, per statuto, ne difendono gli interessi.
-3 L’Ufficio
+<sup>2</sup> I lavori di segretariato vengono indennizzati in funzione delle spese che provocano. Il rimborso delle spese di segretariato è disciplinato in un contratto tra l’Ufficio del personale e il presidente.
 
-federale del personale coordina la preparazione delle nomine. Bada
-affinché le due parità di cui all’articolo 4 capoversi 1 e 2 siano rispettate e le comunità linguistiche siano adeguatamente rappresentate.
-Art. 7
+# Sezione 3: Procedura
 
-Segretariato
+###### Art. 8 Carattere facoltativo e obbligatorio
 
-1 Il segretariato della commissione di conciliazione è gestito dal presidente sulla
+<sup>1</sup> La procedura di conciliazione è facoltativa per il personale della Confederazione.
 
-base di un mandato.
-2 I lavori di segretariato vengono indennizzati in funzione delle spese che provoca-
+<sup>2</sup> L’Amministrazione federale (datore di lavoro) è tenuta ad ammettere la procedura di conciliazione in ciascun caso.
 
-no. Il rimborso delle spese di segretariato è disciplinato in un contratto tra l’Ufficio
-del personale e il presidente.
+###### Art. 9 Apertura
 
-3
+<sup>1</sup> La richiesta di aprire la procedura di conciliazione è indirizzata per scritto al presidente con indicazione delle pretese.
 
-2
+<sup>2</sup> Se una decisione è già stata presa, la richiesta dev’essere presentata prima dell’introduzione di un ricorso, entro il termine di cui all’articolo 50 della legge federale del 20 dicembre 1968[^5] sulla procedura amministrativa. La presentazione di una richiesta di conciliazione sospende il decorso del termine di ricorso. Se la conciliazione fallisce, il termine di ricorso ordinario ricomincia a decorrere con la notifica del processo verbale.
 
-RS 172.31
+###### Art. 10 Tentativo di conciliazione
 
-Commissione di conciliazione secondo la legge sulla parità dei sessi
+<sup>1</sup> Ricevuta la richiesta di conciliazione, il presidente convoca la commissione di conciliazione e invita le parti a un’udienza di conciliazione.
 
-172.327.1
+<sup>2</sup> Tutte le unità amministrative dell’Amministrazione federale sono tenute a cooperare con il presidente (ad esempio fornendo informazioni o consentendo l’accesso agli incarti).
 
-Sezione 3: Procedura
-Art. 8
+###### Art. 11 Udienza di conciliazione
 
-Carattere facoltativo e obbligatorio
+<sup>1</sup> Partecipano all’udienza di conciliazione il presidente e due membri, scelti in osservanza delle due parità di cui all’articolo 4 capoversi 1 e 2.
 
-1 La procedura di conciliazione è facoltativa per il personale della Confederazione.
-2 L’Amministrazione federale (datore di lavoro) è tenuta ad ammettere la procedura
+<sup>2</sup> Le parti compaiono di regola personalmente. Il presidente può autorizzare eccezionalmente una parte a farsi rappresentare da una persona cui essa ha conferito procura scritta.
 
-di conciliazione in ciascun caso.
-Art. 9
+###### Art. 12 Oralità
 
-Apertura
+<sup>1</sup> L’udienza dinnanzi alla commissione di conciliazione si svolge oralmente.
 
-1 La richiesta di aprire la procedura di conciliazione è indirizzata per scritto al presi-
+<sup>2</sup> Un processo verbale concernente le argomentazioni delle parti non è steso.
 
-dente con indicazione delle pretese.
-2 Se
+###### Art. 13 Chiusura
 
-una decisione è già stata presa, la richiesta dev’essere presentata prima
-dell’introduzione di un ricorso, entro il termine di cui all’articolo 50 della legge
-federale del 20 dicembre 19684 sulla procedura amministrativa. La presentazione di
-una richiesta di conciliazione sospende il decorso del termine di ricorso. Se la conciliazione fallisce, il termine di ricorso ordinario ricomincia a decorrere con la notifica
-del processo verbale.
-Art. 10
+<sup>1</sup> Alla fine della procedura di conciliazione è steso processo verbale sull’esito positivo o negativo della conciliazione.
 
-Tentativo di conciliazione
+<sup>2</sup> Una transazione firmata dalle parti e approvata dalla commissione di conciliazione è esecutiva ed è equiparata a una sentenza.
 
-1 Ricevuta la richiesta di conciliazione, il presidente convoca la commissione di
+<sup>3</sup> Di regola la procedura di conciliazione si conclude entro 60 giorni dopo il ricevimento della richiesta di conciliazione.
 
-conciliazione e invita le parti a un’udienza di conciliazione.
-2 Tutte le unità amministrative dell’Amministrazione federale sono tenute a coopera-
+###### Art. 14 Ricusazione
 
-re con il presidente (ad esempio fornendo informazioni o consentendo l’accesso agli
-incarti).
-Art. 11
+<sup>1</sup> I membri della commissione di conciliazione e del segretariato si ricusano qualora sia dato un motivo di ricusazione secondo l’articolo 10 capoverso 1 della legge federale del 20 dicembre 1968[^6] sulla procedura amministrativa oppure qualora essi siano superiori diretti o collaboratori della persona che ha chiesto la conciliazione.
 
-Udienza di conciliazione
+<sup>2</sup> Il presidente decide in merito alla ricusazione. Qualora i motivi di ricusazione concernano il presidente, decide il vicepresidente. Qualora concernano ambedue, decide un membro della commissione designato dalla stessa.
 
-1 Partecipano all’udienza di conciliazione il presidente e due membri, scelti in osser-
+###### Art. 15 Segreto
 
-vanza delle due parità di cui all’articolo 4 capoversi 1 e 2.
-2 Le parti compaiono di regola personalmente. Il presidente può autorizzare eccezio-
+I membri della commissione di conciliazione e del segretariato sono tenuti al segreto riguardo alle deliberazioni della commissione.
 
-nalmente una parte a farsi rappresentare da una persona cui essa ha conferito procura
-scritta.
-Art. 12
-
-Oralità
-
-1 L’udienza dinnanzi alla commissione di conciliazione si svolge oralmente.
-2 Un processo verbale concernente le argomentazioni delle parti non è steso.
-
-Art. 13
-
-Chiusura
-
-1 Alla fine della procedura di conciliazione è steso processo verbale sull’esito positi-
-
-vo o negativo della conciliazione.
-
-4
-
-RS 172.021
-
-3
-
-172.327.1
-
-Commissioni extraparlamentari
-
-2 Una transazione firmata dalle parti e approvata dalla commissione di conciliazione
-
-è esecutiva ed è equiparata a una sentenza.
-3 Di regola la procedura di conciliazione si conclude entro 60 giorni dopo il ricevi-
-
-mento della richiesta di conciliazione.
-Art. 14
-
-Ricusazione
-
-1 I membri della commissione di conciliazione e del segretariato si ricusano qualora
-
-sia dato un motivo di ricusazione secondo l’articolo 10 capoverso 1 della legge
-federale del 20 dicembre 19685 sulla procedura amministrativa oppure qualora essi
-siano superiori diretti o collaboratori della persona che ha chiesto la conciliazione.
-2 Il presidente decide in merito alla ricusazione. Qualora i motivi di ricusazione
-
-concernano il presidente, decide il vicepresidente. Qualora concernano ambedue,
-decide un membro della commissione designato dalla stessa.
-Art. 15
-
-Segreto
-
-I membri della commissione di conciliazione e del segretariato sono tenuti al segreto
-riguardo alle deliberazioni della commissione.
-Art. 16
-
-Gratuità
+###### Art. 16 Gratuità
 
 La procedura di conciliazione è gratuita, salvo in caso di conclusioni temerarie.
-Art. 17
 
-Diritto sussidiario
+###### Art. 17 Diritto sussidiario
 
-Salvo disposizioni particolari della presente ordinanza, la procedura di conciliazione
-è retta dalle disposizioni della legge federale del 20 dicembre 19686 sulla procedura
-amministrativa.
+Salvo disposizioni particolari della presente ordinanza, la procedura di conciliazione è retta dalle disposizioni della legge federale del 20 dicembre 1968[^7] sulla procedura amministrativa.
 
-Sezione 4: Disposizioni finali
-Art. 18
+# Sezione 4: Disposizioni finali
 
-Diritto previgente: abrogazione
+###### Art. 18 Diritto previgente: abrogazione
 
-L’ordinanza del 9 dicembre 19967 relativa alla Commissione della parità dei sessi è
-abrogata.
+L’ordinanza del 9 dicembre 1996[^8] relativa alla Commissione della parità dei sessi è abrogata.
 
-5
-6
-7
-
-4
-
-RS 172.021
-RS 172.021
-[RU 1997 240, 2001 2197 all. n. II 3]
-
-Commissione di conciliazione secondo la legge sulla parità dei sessi
-
-Art. 19
-
-172.327.1
-
-Entrata in vigore
+###### Art. 19 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2005.
 
-5
-
-172.327.1
-
-6
-
-Commissioni extraparlamentari
+[^1]: RS 151.1
+[^2]: RS 172.010.1
+[^3]: RS 172.010.1
+[^4]: Nuovo testo giusta il n. I 5.1 dell’O del 9 nov. 2011 (Verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+[^5]: RS 172.021
+[^6]: RS 172.021
+[^7]: RS 172.021
+[^8]: [RU 1997 240, 2001 2197 all. n. II 3]
