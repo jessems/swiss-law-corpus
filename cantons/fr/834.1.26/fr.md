@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.1.26"
 title: "Beschluss über die Kostenbeteiligung der in Sonderheimen untergebrachten Personen"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/29218/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/29222/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6159"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ du 19 décembre 2000
 
 fixant la contribution aux frais des personnes prises en
 charge dans les institutions spécialisées
-
 Le Conseil d’Etat du canton de Fribourg
 Vu l’article 10 let. e de la loi du 20 mai 1986 d’aide aux institutions
 spécialisées pour personnes handicapées ou inadaptées ;
@@ -44,6 +43,7 @@ dans les institutions spécialisées.
 2 Pour les mineurs placés dans les écoles spéciales reconnues par l’Office
 fédéral des assurances sociales et pour les mineurs impotents, la
 contribution est de :
+
 1
 
 Contribution aux frais des institutions spécialisées – A
@@ -74,15 +74,16 @@ scolarité obligatoire ;
 c) 15 francs pour les enfants et adolescents placés durablement en foyer de
 jour ;
 d) 13 francs par intervention en cas de prise en charge extérieure.
-4 Le fait de prendre un des trois repas quotidiens dans l’institution est
+fait de prendre un des trois repas quotidiens dans l’institution est
 considéré comme journée de présence ou de prise en charge.
 5 La Direction de la santé et des affaires sociales (ci-après : la Direction)
 peut, pour les mineurs placés par mesure éducative, abaisser la contribution
 de 5 francs par jour et par pensionnaire lorsque plusieurs mineurs d’une
 même famille sont placés en institution.
+4 Le
+
 Art. 2
 1 Les personnes handicapées adultes contribuent aux frais de leur séjour en
-
 homes ou appartements protégés, aux frais de repas et de prise en charge en
 ateliers.
 2 Lorsque le droit à la prestation complémentaire est modifié en raison
@@ -130,6 +131,8 @@ Art. 3
 1 Les personnes handicapées qui travaillent dans les ateliers et qui y
 prennent le repas de midi et du soir paient une contribution de 8 fr. 50 par
 repas et les frais effectifs de transport, après déduction de toute subvention.
+2…
+3…
 
 3
 
@@ -137,20 +140,11 @@ Contribution aux frais des institutions spécialisées – A
 
 834.1.26
 
-2 Les personnes handicapées qui travaillent dans des ateliers affectent à leur
-
-prise en charge 50 % de leur allocation pour impotent par journée de
-présence.
-3 Pour la détermination du montant de la contribution aux frais, le montant
-annuel de l’allocation pour impotent est divisé par 365 jours (366 jours
-pour les années bissextiles).
 Art. 4
 Les personnes visées aux articles 2 et 3 communiquent aux institutions
 toutes les informations sur leurs revenus.
 Art. 5
-1
-
-Les personnes dépendant de l’alcool ou de la drogue, placées en
+1 Les personnes dépendant de l’alcool ou de la drogue, placées en
 institutions en vue d’une réinsertion socioprofessionnelle, contribuent aux
 frais de leur prise en charge à raison de 35 francs par jour de présence.
 2 Les absences sont facturées au même tarif durant trois jours ; dès le
