@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "217.11"
 title: "Gesetz über die Universität St.Gallen"
 lang: "de"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/71429/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/71430/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14137"
 format: "pdf"
 ---
@@ -332,19 +332,37 @@ Art. 32.
 Studien- und Prüfungsvorschriften regeln die Zulassung von Studenten zu
 Lehrveranstaltungen und zu Prüfungen.
 Gebühren
-Art. 33.
-1 Der Universitätsrat kann Gebühren79 erheben für: 80
+Art. 33.79
+1
+Der Universitätsrat kann Gebühren erheben für:
 a) Immatrikulation;
 b) Teilnahme an Lehrveranstaltungen;
 c) Prüfungen;
 d) besondere Leistungen der Universität.
-2
-Gebühren nach Abs. 1 lit. c und d dieser Bestimmung können
+2 Gebühren nach Abs. 1 Bst. b dieser Bestimmung erreichen höchstens:
+1. für Schweizer Studenten einen Drittel des Betrags nach Art. 12 oder,
+wenn sie höher liegt, die Höchstgrenze für individuelle Studiengebühren
+nach Art. 15 der Interkantonalen Universitätsvereinbarung vom
+20. Februar 199780;
+2. für ausländische Studenten, die zur Zeit der Erlangung des anerkannten
+Maturitätszeugnisses oder gleichwertigen Ausweises81 Wohnsitz in der
+Schweiz oder im Fürstentum Liechtenstein hatten, einen Drittel des
+Betrags nach Art. 12 oder, wenn sie höher liegt, die Höchstgrenze für
+individuelle Studiengebühren nach Art. 15 der Interkantonalen
+Universitätsvereinbarung vom 20. Februar 199782;
+3. für ausländische Studenten, die zur Zeit der Erlangung des anerkannten
+Maturitätszeugnisses oder gleichwertigen Ausweises83 Wohnsitz
+ausserhalb der Schweiz oder des Fürstentums Liechtenstein hatten oder
+einen damaligen Wohnsitz in der Schweiz oder im Fürstentum
+Liechtenstein nicht nachweisen können, den Beitrag nach Art. 12 der
+Interkantonalen Universitätsvereinbarung vom 20. Februar 1997 84.
+3
+Gebühren nach Abs. 1 Bst. c und d dieser Bestimmung können
 kostendeckend bemessen werden.
 
 VI. Disziplinarrecht
 Geltungsbereich
-Art. 34. 81
+Art. 34. 85
 1
 Teilnehmer an Lehrveranstaltungen und Bewerber für die Zulassung zur
 Universität unterstehen dem Disziplinarrecht dieses Gesetzes.
@@ -354,15 +372,13 @@ Art. 35.
 Die Disziplinarkommission spricht Recht in Disziplinarsachen.
 2
 Ihr gehören an:
-a)82 ein Präsident, der an der Universität weder tätig noch immatrikuliert ist;
-b)83 ordentliche und ausserordentliche Professoren nach Universitätsstatut 84;
-c)85 Angehörige des Mittelbaus und der Studentenschaft nach
-Universitätsstatut86.
+a)86 ein Präsident, der an der Universität weder tätig noch immatrikuliert ist;
+b)87 ordentliche und ausserordentliche Professoren nach Universitätsstatut 88;
+c)89 Angehörige des Mittelbaus und der Studentenschaft nach
+Universitätsstatut90.
 Disziplinarfehler
-
-Art. 36. 87
-1
-Disziplinarfehler sind schuldhafte Verstösse gegen die Ordnung an der
+Art. 36. 91
+1 Disziplinarfehler sind schuldhafte Verstösse gegen die Ordnung an der
 Universität, insbesondere:
 a) Behinderung von Personen an der Erfüllung ihrer Aufgaben an der
 Universität;
@@ -370,18 +386,16 @@ b) Stören von Veranstaltungen an der Universität;
 c) Unehrlichkeit an Prüfungen.
 Disziplinarmassnahmen
 Art. 37.
-1
-Disziplinarmassnahmen sind:
+1 Disziplinarmassnahmen sind:
 a) mündlicher Verweis;
 b) schriftlicher Verweis;
 c) Wegweisung aus einer Prüfung bei Unehrlichkeit;
 d) Geldleistung bis Fr. 3000.-;
-e)88 Androhung des Ausschlusses von Lehrveranstaltungen oder von der
+e)92 Androhung des Ausschlusses von Lehrveranstaltungen oder von der
 Universität;
 f) Ausschluss von Lehrveranstaltungen für das laufende und längstens das
 folgende Studienjahr;
-89
-g) Ausschluss von der Universität für längstens drei Jahre.
+g)93 Ausschluss von der Universität für längstens drei Jahre.
 2 Disziplinarmassnahmen können verbunden werden.
 Disziplinarverfahren
 Art. 38.
@@ -392,48 +406,49 @@ Disziplinarmassnahmen aus.
 unbestritten ist und als Disziplinarmassnahme ein Verweis in Frage kommt.
 Ergänzende Vorschriften
 Art. 39.
-1 Das Universitätsstatut90 regelt das Disziplinarverfahren. 91
-2 Verwirkung und Verjährung richten sich nach Art. 8 bis 10 des
-Disziplinargesetzes 92.
+1 Das Universitätsstatut94 regelt das Disziplinarverfahren. 95
+2
+Verwirkung und Verjährung richten sich nach Art. 8 bis 10 des
+Disziplinargesetzes 96.
 
 VII. Verwaltungsrechtspflege
 Grundsatz
 Art. 40.
 1 Verwaltungsverfahren und Rechtspflege richten sich nach dem Gesetz über
-die Verwaltungsrechtspflege93, soweit dieses Gesetz nichts anderes bestimmt.
+die Verwaltungsrechtspflege97, soweit dieses Gesetz nichts anderes bestimmt.
 Zuständigkeit
 a) Senatsausschuss
-Art. 41. 94
+Art. 41. 98
 1
 Verfügungen und Entscheide von Universitätsorganen können mit Rekurs
 beim Senatsausschuss angefochten werden, soweit dieses Gesetz nicht den
 Weiterzug an ein anderes Organ vorsieht.
 b) Rekurskommission
-Art. 42. 95
+Art. 42. 99
 1
 Verfügungen von Universitätsorganen, die sich auf Studien- oder
+
 Prüfungsvorschriften stützen, können mit Rekurs bei der Rekurskommission
 angefochten werden.
-2
-Ihr gehören an:
+2 Ihr gehören an:
 a) drei bis fünf vom Senat gewählte ordentliche oder ausserordentliche
 Professoren, davon einer als Präsident;
 b) je ein Vertreter des Mittelbaus und der Studentenschaft.
+
 c) Rekursinstanz der Teilkörperschaft
 Art. 43.
-1
-Beschlüsse der Organe des Mittelbaus und der Studentenschaft können mit
+1 Beschlüsse der Organe des Mittelbaus und der Studentenschaft können mit
 Rekurs angefochten werden.
-2 Die Teilkörperschaft bezeichnet in den Statuten die Rekursinstanz.
+2
+Die Teilkörperschaft bezeichnet in den Statuten die Rekursinstanz.
 d) Universitätsrat
-Art. 44.96
-1 Mit Rekurs beim Universitätsrat können angefochten werden:
+Art. 44.100
+1
+Mit Rekurs beim Universitätsrat können angefochten werden:
 a) Verfügungen des Senatsausschusses, des Senates und der
-
 Disziplinarkommission;
 b) Entscheide des Senatsausschusses, der Rekurskommission und der von der
 Teilkörperschaft bezeichneten Rekursinstanz.
-
 Anfechtung von Prüfungen
 Art. 45.
 1 Angefochtene Verfügungen über Prüfungsergebnisse werden auf
@@ -442,61 +457,60 @@ Rechtswidrigkeit überprüft.
 VIII. Wissenschaftliche Institute und Forschungsstellen
 Stellung
 Art. 46.
-1
-Wissenschaftliche Institute und Forschungsstellen sind der Universität
-angegliedert.97 Sie werden gesondert geleitet und verwaltet. Sie haben keine
+1 Wissenschaftliche Institute und Forschungsstellen sind der Universität
+angegliedert.101 Sie werden gesondert geleitet und verwaltet. Sie haben keine
 eigene Rechtspersönlichkeit.
-2 Sie regeln Bestand, Organisation und Aufgaben durch Satzung 98.
+2
+Sie regeln Bestand, Organisation und Aufgaben durch Satzung 102.
 3 Die wissenschaftlichen Institute führen eigene Rechnung im Rahmen des
-Universitätshaushaltes.99
+Universitätshaushaltes.103
 
 IX. Finanzhaushalt
 Ausgaben
 a) ordentliche
 Art. 47.
 1 Die Universität finanziert die laufenden Ausgaben durch Gebühren,
-Vermögenserträge und besondere Einnahmen.100
-2 Der Staat trägt die nicht gedeckten Ausgaben und bezieht die
+Vermögenserträge und besondere Einnahmen.104
+2
+Der Staat trägt die nicht gedeckten Ausgaben und bezieht die
 Bundesbeiträge.
 b) ausserordentliche
 Art. 48.
-1 Der Staat trägt die ausserordentlichen Ausgaben, soweit diese nicht durch
+1
+Der Staat trägt die ausserordentlichen Ausgaben, soweit diese nicht durch
 Bundes- und andere Beiträge gedeckt werden.
 Voranschlag
-Art. 49. 101
-1
-Die Regierung unterbreitet dem Grossen Rat mit dem Staatsvoranschlag
+Art. 49. 105
+1 Die Regierung unterbreitet dem Grossen Rat mit dem Staatsvoranschlag
 Bericht und Antrag über die Leistungen des Staates an die Universität.
 Rechnung
-Art. 50. 102
-1
-Die Regierung unterbreitet dem Grossen Rat mit der Staatsrechnung die
+Art. 50. 106
+1 Die Regierung unterbreitet dem Grossen Rat mit der Staatsrechnung die
 Jahresrechnung über die Leistungen des Staates an die Universität.
 
-IXbis. Universitäre Koordination103
+IXbis. Universitäre Koordination107
 Interkantonale Vereinbarungen
-Art. 50bis.104
-1 Der Staat kann interkantonalen Vereinbarungen über universitäre
+Art. 50bis.108
+1
+Der Staat kann interkantonalen Vereinbarungen über universitäre
 Koordination beitreten.
 
 X. Verhältnis zur Pädagogischen Hochschule
 Zusammenarbeit
 Art. 51.
-1
-Universität und Pädagogische Hochschule 105 arbeiten in Lehre und
-Forschung zusammen.106
+1 Universität und Pädagogische Hochschule 109 arbeiten in Lehre und
+Forschung zusammen.110
 2
 Sie nutzen Einrichtungen soweit möglich gemeinsam.
 3 Der Rektor der Universität vertritt in interkantonalen, nationalen und
 internationalen Universitätsorganisationen in der Regel auch die
-Pädagogische Hochschule.107
+Pädagogische Hochschule.111
 
 XI. Schlussbestimmungen
 Änderung bisherigen Rechts
 a) G über die Pädagogische Hochschule
 Art. 52.
-
-Das Gesetz über die Pädagogische Hochschule vom 12. Juni 1980 108 wird
+Das Gesetz über die Pädagogische Hochschule vom 12. Juni 1980 112 wird
 wie folgt geändert:
 
 Nach Art. 36 wird die Überschrift «Vbis. Verhältnis zur
@@ -505,19 +519,18 @@ Sozialwissenschaften» eingefügt.
 Zusammenarbeit
 
 Art. 36bis (neu).
-1 Pädagogische Hochschule und Hochschule St.Gallen für
+1
+Pädagogische Hochschule und Hochschule St.Gallen für
 Wirtschafts- und Sozialwissenschaften arbeiten in Lehre und
 Forschung zusammen.
-2
-Sie nutzen Einrichtungen soweit möglich gemeinsam.
+2 Sie nutzen Einrichtungen soweit möglich gemeinsam.
 b) G über die Verwaltungsrechtspflege
 Art. 53.
-Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 109 wird wie
+Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 113 wird wie
 folgt geändert:
 
 Art. 59 Abs. 1 lit. c Ziff. 4 (neu).
-1
-Sofern gegen den letztinstanzlichen kantonalen Entscheid kein
+1 Sofern gegen den letztinstanzlichen kantonalen Entscheid kein
 anderes Bundesrechtsmittel als die staatsrechtliche Beschwerde
 an das Bundesgericht offensteht, kann beim Verwaltungsgericht
 Beschwerde erhoben werden gegen:
@@ -529,23 +542,23 @@ des Regierungsrates, so kann Beschwerde gegen den
 Genehmigungsbeschluss erhoben werden;
 Aufhebung bisherigen Rechts
 Art. 54.
-1
-Es werden aufgehoben:
-a) das Gesetz über die Handels-Hochschule vom 1. Januar 1955 110;
+1 Es werden aufgehoben:
+a) das Gesetz über die Handels-Hochschule vom 1. Januar 1955 114;
 b) das Gesetz über Finanzhaushalt und Trägerschaft der Hochschule
-St.Gallen vom 13. Juni 1976 111.
+St.Gallen vom 13. Juni 1976 115.
 Vollzugsbeginn
-Art. 55. 112
-1
-Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.
+Art. 55. 116
+1 Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.
 
 1 Fassung gemäss NG.
 2 nGS 23-70. Vom Grossen Rat erlassen am 13. April 1988; nach
 unbenützter Referendumsfrist rechtsgültig geworden am 26. Mai 1988; in
 Vollzug ab 1. Januar 1989. Geändert durch NG vom 6. April 1995, nGS 3074; II. NG vom 9. November 2000, 35-54; Abschnitt II Ziff. 6 des V.
-Nachtrags zur VRP vom 23. Januar 2007, nGS 42-55 (sGS 951.1).
+Nachtrags zur VRP vom 23. Januar 2007, nGS 42-55 (sGS 951.1); III.
+Nachtrag vom 31. Januar 2012, nGS 47-42.
 3 ABl 1987, 1861.
 4 Fassung gemäss NG.
+
 5 nGS 25-61 (sGS 111.1).
 6 Fassung gemäss NG.
 7 Fassung gemäss NG.
@@ -565,167 +578,97 @@ Nachtrags zur VRP vom 23. Januar 2007, nGS 42-55 (sGS 951.1).
 21 Eingefügt durch NG.
 22 Aufgehoben durch NG.
 23 Fassung gemäss NG.
+24 sGS 217.15.
+25 sGS 217.17.
+26 sGS 217.5 und 217.6.
+27 sGS 217.43.
+28 Fassung gemäss NG.
+29 Fassung gemäss NG.
+30 Fassung gemäss NG.
+31 Erziehungsdepartement; vgl. Art. 23 lit. a GeschR, sGS 141.3.
+32 Fassung gemäss NG.
+33 Fassung gemäss NG.
+34 sGS 217.15.
+35 sGS 217.17.
+36 sGS 217.5 und 217.6.
+37 Lit. c zweiter Satz eingefügt durch NG.
+38 sGS 217.43.
+39 Fassung gemäss NG.
+40 Fassung gemäss NG.
+41 Fassung gemäss NG.
+42 Fassung gemäss NG.
+43 sGS 217.15.
+44 sGS 217.15.
+45 Fassung gemäss NG.
+46 Fassung gemäss NG.
+47 Fassung gemäss NG.
+48 sGS 217.15.
+49 Fassung gemäss NG.
+50 sGS 217.15.
+51 sGS 217.15.
+52 Fassung gemäss NG.
+53 Fassung gemäss NG.
+54 Fassung gemäss NG.
+55 sGS 217.15.
+56 Fassung gemäss NG.
+57 Eingefügt durch NG.
+58 Fassung gemäss NG.
+59 sGS 217.15.
+60 Fassung gemäss NG.
+61 Fassung gemäss NG.
+62 sGS 217.15.
+63 Fassung gemäss NG.
+64 V über die Finanzkontrolle, sGS 831.3.
+65 sGS 217.5 und 217.6.
+66 Fassung gemäss NG.
+67 Fassung gemäss NG.
+68 sGS 217.15.
+69 sGS 217.15.
+70 Fassung gemäss NG.
+71 sGS 161.1.
+72 sGS 161.3
+73 Fassung gemäss NG.
+74 Fassung gemäss NG.
+75 sGS 217.15.
+76 Eingefügt durch NG.
 
-24
-25
-26
-27
-28
-29
-30
-31
-32
-33
-34
-35
-36
-37
-38
-39
-40
-41
-42
-43
-44
-45
-46
-47
-48
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-62
-63
-64
-65
-66
-67
-68
-69
-70
-71
-72
-73
-74
-75
-76
-77
-78
-79
-80
-81
-82
-83
-84
-85
-86
-87
-88
-89
-90
-91
-92
-93
-94
-95
-
-sGS 217.15.
-sGS 217.17.
-sGS 217.5 und 217.6.
-sGS 217.43.
-Fassung gemäss NG.
-Fassung gemäss NG.
-Fassung gemäss NG.
-Erziehungsdepartement; vgl. Art. 23 lit. a GeschR, sGS 141.3.
-Fassung gemäss NG.
-Fassung gemäss NG.
-sGS 217.15.
-sGS 217.17.
-sGS 217.5 und 217.6.
-Lit. c zweiter Satz eingefügt durch NG.
-sGS 217.43.
-Fassung gemäss NG.
-Fassung gemäss NG.
-Fassung gemäss NG.
-Fassung gemäss NG.
-sGS 217.15.
-sGS 217.15.
-Fassung gemäss NG.
-Fassung gemäss NG.
-Fassung gemäss NG.
-sGS 217.15.
-Fassung gemäss NG.
-sGS 217.15.
-sGS 217.15.
-Fassung gemäss NG.
-Fassung gemäss NG.
-Fassung gemäss NG.
-sGS 217.15.
-Fassung gemäss NG.
-Eingefügt durch NG.
-Fassung gemäss NG.
-sGS 217.15.
-Fassung gemäss NG.
-Fassung gemäss NG.
-sGS 217.15.
-Fassung gemäss NG.
-V über die Finanzkontrolle, sGS 831.3.
-sGS 217.5 und 217.6.
-Fassung gemäss NG.
-Fassung gemäss NG.
-sGS 217.15.
-sGS 217.15.
-Fassung gemäss NG.
-sGS 161.1.
-sGS 161.3
-Fassung gemäss NG.
-Fassung gemäss NG.
-sGS 217.15.
-Eingefügt durch NG.
-Fassung gemäss NG.
-Abs. 2 aufgehoben durch NG.
-sGS 217.43.
-Fassung gemäss NG.
-Fassung gemäss NG.
-Fassung gemäss NG.
-Fassung gemäss NG.
-sGS 217.15.
-Fassung gemäss NG.
-sGS 217.15.
-Fassung gemäss NG.
-Fassung gemäss NG.
-Fassung gemäss NG.
-sGS 217.15.
-Fassung gemäss NG.
-sGS 161.3.
-sGS 951.1.
-Fassung gemäss NG.
-Fassung gemäss NG.
-
-96 Geändert durch V. Nachtrag zur VRP.
-97 Fassung gemäss NG.
-98 sGS 217.5 und 217.6.
+77 Fassung gemäss NG.
+78 Abs. 2 aufgehoben durch NG.
+79 Fassung gemäss III. Nachtrag.
+80 sGS 217.81.
+81 Art. 31 Abs. 1 Bst. a dieses Erlasses.
+82 sGS 217.81.
+83 Art. 31 Abs. 1 Bst. a dieses Erlasses.
+84 sGS 217.81.
+85 Fassung gemäss NG.
+86 Fassung gemäss NG.
+87 Fassung gemäss NG.
+88 sGS 217.15.
+89 Fassung gemäss NG.
+90 sGS 217.15.
+91 Fassung gemäss NG.
+92 Fassung gemäss NG.
+93 Fassung gemäss NG.
+94 sGS 217.15.
+95 Fassung gemäss NG.
+96 sGS 161.3.
+97 sGS 951.1.
+98 Fassung gemäss NG.
 99 Fassung gemäss NG.
-100 Fassung gemäss NG.
+100 Geändert durch V. Nachtrag zur VRP.
 101 Fassung gemäss NG.
-102 Fassung gemäss NG.
-103 Eingefügt durch II. NG.
-104 Eingefügt durch II. NG.
-105 Vgl. PHG, sGS 215.2.
+102 sGS 217.5 und 217.6.
+103 Fassung gemäss NG.
+104 Fassung gemäss NG.
+105 Fassung gemäss NG.
 106 Fassung gemäss NG.
-107 Fassung gemäss NG.
-108 sGS 215.2.
-109 sGS 951.1.
-110 nGS 12-67 (sGS 217.11).
-111 nGS 11-47 (sGS 217.12).
-112 Fassung gemäss NG.
+107 Eingefügt durch II. NG.
+108 Eingefügt durch II. NG.
+109 Vgl. PHG, sGS 215.2.
+110 Fassung gemäss NG.
+111 Fassung gemäss NG.
+112 sGS 215.2.
+113 sGS 951.1.
+114 nGS 12-67 (sGS 217.11).
+115 nGS 11-47 (sGS 217.12).
+116 Fassung gemäss NG.
