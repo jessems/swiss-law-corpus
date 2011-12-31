@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "125.12"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2011-09-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/125.12/versions/3854/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/125.12/versions/3929/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15531"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Gerichtsorganisation
 
 (GO)
 
-Vom 13.03.1977 (Stand 01.09.2011)
+Vom 13.03.1977 (Stand 01.01.2012)
 
 Der Kantonsrat von Solothurn
 
@@ -274,6 +274,7 @@ beschliesst:
 - c) direkte Klagen gemäss Artikel 8 ZPO;
 - d) Schiedssachen gemäss Artikel 356 Absatz 1 ZPO;
 - e) Beschwerden gegen Verfügungen des kantonalen Handelsregisteramtes gemäss Artikel 165 der Handelsregisterverordnung[^6].
+- f)\* Beschwerden gegen Verfügungen der Grundbuchämter gemäss Artikel 956a-b ZGB.
 
 <sup>2</sup> In den Fällen von Absatz 1 Buchstaben b und c ist der Präsident der Zivilkammer auch für die Anordnung vorsorglicher Massnahmen vor Eintritt der Rechtshängigkeit einer Klage und für eine vorsorgliche Beweisführung (Art. 158 ZPO) zuständig.
 
@@ -1345,6 +1346,7 @@ GS 87, 195
 | 10.03.2010 | 01.01.2011 | § 115 Abs. 2 | geändert | - |
 | 22.03.2011 | 01.09.2011 | § 60<sup>quater</sup> Abs. 1 | geändert | GS 9, 2011 |
 | 22.03.2011 | 01.09.2011 | § 60<sup>quater</sup> Abs. 1, g) | eingefügt | GS 9, 2011 |
+| 24.08.2011 | 01.01.2012 | § 30 Abs. 1, f) | eingefügt | GS 2011, 19 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1406,6 +1408,7 @@ GS 87, 195
 | § 29 Abs. 1, h) | 23.06.2004 | 01.08.2005 | geändert | - |
 | § 29 Abs. 2 | 23.06.2004 | 01.08.2005 | eingefügt | - |
 | § 30 | 10.03.2010 | 01.01.2011 | totalrevidiert | - |
+| § 30 Abs. 1, f) | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 19 |
 | § 31 | 10.03.2010 | 01.01.2011 | totalrevidiert | - |
 | § 32 | 05.11.2003 | 01.08.2005 | aufgehoben | - |
 | § 33<sup>bis</sup> | 10.03.2010 | 01.01.2011 | totalrevidiert | - |
@@ -1588,9 +1591,9 @@ GS 87, 195
 | § 122<sup>ter</sup> | 29.10.2008 | 01.01.2009 | eingefügt | - |
 
 [^1]: Aufgehoben. Es gilt die KV vom 8. Juni 1986.
-[^2]: SR 272
+[^2]: SR 272.
 [^3]: BGS 221.2.
-[^4]: SR 312.0
+[^4]: SR 312.0.
 [^5]: SR 312.1.
 [^6]: SR 221.411.
 [^7]: SR 151.1.
