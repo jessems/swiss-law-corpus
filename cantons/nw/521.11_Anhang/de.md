@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "521.11_Anhang"
 title: "Vollzugsverordnung zum Gesetz über die Steuern des Kantons und der Gemeinden (Anhang 1)"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/182290/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/182286/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32208"
 format: "pdf"
 ---
@@ -49,8 +49,8 @@ Fahrkosten 9
 
 1.
 
-Fahrräder, Motorfahrräder und Motorräder mit
-gelbem Kontrollschild
+Fahrräder, Motorfahrräder und Motorräder
+mit gelbem Kontrollschild
 
 Fr.
 
@@ -104,25 +104,37 @@ Bei auswärtiger Verpflegung beziehungsweise Schicht- oder Nachtarbeit:
 
 a)
 
-voller Abzug je Hauptmahlzeit bzw. Tag
+b)
+
+2.
+
+voller Abzug
+
+je Hauptmahlzeit bzw. Tag
 
 Fr.
 
 15.
 
+im Jahr
+
 Fr.
 
 3200.
+
+je Hauptmahlzeit bzw. Tag
 
 Fr.
 
 7.50
 
+im Jahr
+
 Fr.
 
 1600.
 
-voller Abzug im Tag
+im Tag
 
 Fr.
 
@@ -134,23 +146,19 @@ Fr.
 
 6400.
 
+gekürzter Abzug im Tag
+
 Fr.
 
 22.50
+
+im Jahr
 
 Fr.
 
 4800.
 
-im Jahr
-
-b)
-
-halber Abzug je Hauptmahlzeit bzw. Tag
-
-im Jahr
-
-2.
+halber Abzug
 
 Bei auswärtigem Wochenaufenthalt:
 
@@ -158,15 +166,10 @@ a)
 
 b)
 
-gekürzter
-Abzug
+voller Abzug
 
-im Tag
-
-im Jahr
-
-Der gekürzte Abzug ist anzuwenden, wenn für eine der beiden Hauptmahlzeiten nur
-ein halber Abzug zulässig ist.
+Der gekürzte Abzug ist anzuwenden, wenn für eine der beiden
+Hauptmahlzeiten nur ein halber Abzug zulässig ist.
 
 3 .3
 
@@ -256,25 +259,19 @@ Der Pauschalabzug bei einer ärztlich angeordneten, lebensnotwendigen Diät betr
 Der Pauschalabzug für behinderungsbedingte Kosten beträgt für Bezügerinnen und Bezüger einer
 Hilflosenentschädigung:
 
-1.
-
-Behinderung leichten Grades:
+1. Behinderung leichten Grades:
 
 Fr.
 
 2 500.
 
-2.
-
-Behinderung mittleren Grades:
+2. Behinderung mittleren Grades:
 
 Fr.
 
 5 000.
 
-3.
-
-Behinderung schweren Grades:
+3. Behinderung schweren Grades:
 
 Fr.
 
@@ -283,20 +280,14 @@ Fr.
 Unabhängig vom Bezug einer Hilflosenentschädigung können einen Pauschalabzug von Fr. 2 500. geltend
 machen:
 
-1.
+1. Gehörlose;
 
-Gehörlose;
-
-2.
-
-Nierenkranke, die sich einer Dialyse unterziehen müssen.
+2. Nierenkranke, die sich einer Dialyse unterziehen müssen.
 
 7
-
-Besondere Steuerwerte
-
 7 .1
 
+Besondere Steuerwerte
 Steuerwerte des Viehbestandes 2
 
 Die Steuerwerte des Viehbestandes sind grundsätzlich nach den Richtlinien der Schweizerischen
@@ -440,14 +431,14 @@ zuzüglich Fr. 3 000. (Eigenbetreuungsabzug) für jedes Kind.
 
 9.4
 
-Steuerfuss
+Steuerfuss 11
 
-Dem Tarif wird für die Kantons- und Gemeindesteuern auf der Basis des gewogenen Mittels 2010 ein
-Steuerfuss von 5,11 Einheiten zugrunde gelegt.
+Dem Tarif wird für die Kantons- und Gemeindesteuern auf der Basis des gewogenen Mittels 2011 ein
+Steuerfuss von 5,1 Einheiten zugrunde gelegt.
 
 9.5
 
-Quellensteuertarife
+Quellensteuertarife 11
 
 (siehe nachfolgende Tabellen)
 Endnoten
@@ -472,3 +463,5 @@ Dezember 2005
 Januar 2009
 10 Fassung gemäss Regierungsratsbeschluss vom 16. November 2010, A 2010, 2003; in Kraft seit 1.
 Januar 2011
+11 Fassung gemäss Regierungsratsbeschluss vom 6. Dezember 2011, A 2011, 1659; in Kraft seit 1. Januar
+2012
