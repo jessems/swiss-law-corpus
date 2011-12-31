@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "711.1"
 title: "Einführungsgesetz zum Gewässerschutzgesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/711.1-069.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/711.1-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21919"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -272,6 +272,10 @@ Die Organe des Schadendienstes und der Verursacher sind berechtigt, zur Schadenv
 
 <sup>2</sup> Die Gebühren decken die nach Abzug allfälliger Bundes- und Staatsbeiträge verbleibenden Kosten für Bau, Betrieb, Unterhalt, Verzinsung und Abschreibung der Anlagen sowie die übrigen Kosten der Abwasserbeseitigung.
 
+###### § 45a[^14] Kostenbeteiligungen von Gemeinwesen
+
+Das kostenpflichtige Gemeinwesen kann von einem anderen Gemeinwesen, das aus einer Gewässerschutzmassnahme einen besonderen Nutzen zieht, angemessene Beiträge an seine Kosten verlangen. Der Beitrag bemisst sich vor allem nach den eingesparten Kosten eigener Schutzmassnahmen.
+
 # VII. Staatsbeiträge
 
 ###### § 46 Förderung
@@ -283,13 +287,13 @@ Die Organe des Schadendienstes und der Verursacher sind berechtigt, zur Schadenv
 
 <sup>2</sup> Es können insbesondere auch zinsgünstige Darlehen, Risikogarantien oder Bürgschaften gewährt werden.
 
-§§ 47–50.[^14]
+§§ 47–50.[^15]
 
 ###### § 51 Öffentlicherklärung
 
 <sup>1</sup> Der Regierungsrat kann private Unternehmungen zur Erstellung und zum Betrieb von Anlagen im Sinne von § 46 als öffentliche Unternehmungen erklären, insbesondere wenn sie einem grösseren Personenkreis dienen sollen.
 
-<sup>2</sup> Dem Bauherrn stehen die den öffentlichen Unternehmungen durch die kantonale Gesetzgebung über die Abtretung von Privatrechten[^8] eingeräumten Rechte zu.[^15]
+<sup>2</sup> Dem Bauherrn stehen die den öffentlichen Unternehmungen durch die kantonale Gesetzgebung über die Abtretung von Privatrechten[^8] eingeräumten Rechte zu.[^16]
 
 # VIII. Schlussbestimmungen
 
@@ -297,11 +301,11 @@ Die Organe des Schadendienstes und der Verursacher sind berechtigt, zur Schadenv
 
 <sup>1</sup> Der Rechtsschutz richtet sich nach dem Gemeindegesetz vom 6. Juni 1926[^11] und dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^12].
 
-<sup>2</sup> Ergeht die Verfügung im Rahmen eines Baubewilligungsverfahrens, richtet sich der Rechtsschutz nach dem Planungs- und Baugesetz vom 7. September 1975[^16].
+<sup>2</sup> Ergeht die Verfügung im Rahmen eines Baubewilligungsverfahrens, richtet sich der Rechtsschutz nach dem Planungs- und Baugesetz vom 7. September 1975[^17].
 
 ###### § 53 Strafbestimmung
 
-<sup>1</sup> Wer vorsätzlich gegen dieses Gesetz oder ausführende Erlasse und gestützt darauf ergangene Verfügungen verstösst, wird unter Vorbehalt der Anwendung des Strafgesetzbuches[^17] und der Gewässerschutzgebung[^3] des Bundes mit Busse bis Fr. 50 000 bestraft. Handelt der Täter aus Gewinnsucht, so ist die Höhe der Busse unbeschränkt. Handelt der Täter fahrlässig, wird er mit Busse bis Fr. 20 000 bestraft.[^18]
+<sup>1</sup> Wer vorsätzlich gegen dieses Gesetz oder ausführende Erlasse und gestützt darauf ergangene Verfügungen verstösst, wird unter Vorbehalt der Anwendung des Strafgesetzbuches[^18] und der Gewässerschutzgebung[^3] des Bundes mit Busse bis Fr. 50 000 bestraft. Handelt der Täter aus Gewinnsucht, so ist die Höhe der Busse unbeschränkt. Handelt der Täter fahrlässig, wird er mit Busse bis Fr. 20 000 bestraft.[^19]
 
 <sup>2</sup> Versuch, Anstiftung und Gehilfenschaft sind strafbar.
 
@@ -313,15 +317,15 @@ Die Organe des Schadendienstes und der Verursacher sind berechtigt, zur Schadenv
 
 ###### § 54 Aufhebung bisherigen Rechts
 
-Die mit diesem Gesetz in Widerspruch stehenden Bestimmungen früherer Gesetze werden aufgehoben, insbesondere: . . .[^19]
+Die mit diesem Gesetz in Widerspruch stehenden Bestimmungen früherer Gesetze werden aufgehoben, insbesondere: . . .[^20]
 
 ###### § 55 Änderung bisherigen Rechts – a. Wassergesetz
 
-Das Gesetz über die Gewässer und den Gewässerschutz (Wassergesetz) vom 15. Dezember 1901/2. Juli 1967 wird wie folgt geändert: . . .[^19]
+Das Gesetz über die Gewässer und den Gewässerschutz (Wassergesetz) vom 15. Dezember 1901 / 2. Juli 1967 wird wie folgt geändert: . . .[^20]
 
 ###### § 56 b. EG zum ZGB
 
-§ 194 lit. f des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 2. April 1911 wird wie folgt geändert: . . .[^19]
+§ 194 lit. f des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 2. April 1911 wird wie folgt geändert: . . .[^20]
 
 ###### § 57 Vollzug
 
@@ -331,7 +335,7 @@ Das Gesetz über die Gewässer und den Gewässerschutz (Wassergesetz) vom 15. De
 
 ###### § 58 Inkrafttreten
 
-Dieses Gesetz tritt, sofern die Stimmberechtigten es annehmen, nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses über die Erwahrung und nach der Genehmigung durch den Bundesrat[^20] auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^21].
+Dieses Gesetz tritt, sofern die Stimmberechtigten es annehmen, nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses über die Erwahrung und nach der Genehmigung durch den Bundesrat[^21] auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^22].
 
 # Übergangsbestimmung zur Gesetzesänderung vom 15. März 2004
 
@@ -341,7 +345,7 @@ Für Gesuche, die vor dem Inkrafttreten des geänderten § 46 eingereicht werden
 
 [^1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 [^2]: OS 45, 441 und GS V, 318.
-[^3]: SR 814.20 ff.
+[^3]: SR 814.20ff.
 [^4]: Fassung gemäss Abfallgesetz vom 25. September 1994 (OS 52, 950). In Kraft seit 1. Januar 1996 (OS 53, 46).
 [^5]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 [^6]: Aufgehoben durch Abfallgesetz vom 25. September 1994 (OS 52, 950). In Kraft seit 1. Januar 1996 (OS 53, 46).
@@ -352,12 +356,13 @@ Für Gesuche, die vor dem Inkrafttreten des geänderten § 46 eingereicht werden
 [^11]: LS 131.1.
 [^12]: LS 175.2.
 [^13]: Fassung gemäss Wasserwirtschaftsgesetz vom 2. Juni 1991 (OS 51, 707). In Kraft seit 1. Januar 1993 (OS 52, 255).
-[^14]: Aufgehoben durch G vom 15. März 2004 (OS 59, 493). In Kraft seit 1. Januar 2005 (OS 59, 495).
-[^15]: Fassung gemäss G vom 15. März 2004 (OS 59, 493). In Kraft seit 1. Januar 2005 (OS 59, 495).
-[^16]: LS 700.1.
-[^17]: SR 311.0.
-[^18]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
-[^19]: Text siehe OS 45, 458.
-[^20]: Vom Bundesrat am 5. Juni 1975 genehmigt.
-[^21]: In Kraft seit 1. Juli 1975.
-[^22]: SR 814.20.
+[^14]: Eingefügt durch Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl 2009, 172). In Kraft seit 1. Januar 2012.
+[^15]: Aufgehoben durch G vom 15. März 2004 (OS 59, 493). In Kraft seit 1. Januar 2005 (OS 59, 495).
+[^16]: Fassung gemäss G vom 15. März 2004 (OS 59, 493). In Kraft seit 1. Januar 2005 (OS 59, 495).
+[^17]: LS 700.1.
+[^18]: SR 311.0.
+[^19]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+[^20]: Text siehe OS 45, 458.
+[^21]: Vom Bundesrat am 5. Juni 1975 genehmigt.
+[^22]: In Kraft seit 1. Juli 1975.
+[^23]: SR 814.20.
