@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.101"
 title: "Reglement betreffend das Gesetz über den Anwaltsberuf"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/182043/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/182046/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32192"
 format: "pdf"
 ---
@@ -341,14 +341,28 @@ sûretés sont régies par la loi sur la procédure et la juridiction administra
 2
 Le tarif des frais et dépens est arrêté par la loi fixant le tarif des frais et
 dépens devant les autorités judiciaires ou administratives.
-Art. 25
-Honoraires des membres de la Chambre de surveillance
+Art. 25 3
+
+Rémunération des membres de la Chambre de surveillance
+
 1
-Le président de la Chambre a droit à un forfait annuel de 2000 francs, qui lui
-est versé à la fin de chaque année civile par la caisse de l'Etat.
+
+Le président de la Chambre de surveillance perçoit:
+a) un honoraire forfaitaire annuel de 8000 francs pour l'étude des causes ainsi
+que pour ses tâches administratives et organisationnelles;
+b) la même indemnité que celle allouée aux autres membres de la Chambre
+de surveillance pour l'examen et le prononcé des décisions en matière
+disciplinaire.
 2
-Pour le surplus, la rémunération des membres de la Chambre est régie par
-l'arrêté du Conseil d'Etat sur les indemnités de commissions.
+Les indemnités allouées aux membres de la Chambre de surveillance pour
+l'examen et le prononcé des décisions en matière disciplinaire sont fixées
+comme il suit:
+a) par jour: 500 francs;
+b) par demi-jour: 250 francs;
+c) par heure isolée: 60 francs.
+3
+Les indemnités de déplacement sont fixées conformément à l'arrêté sur les
+indemnités de commissions.
 
 Section 4:
 
@@ -367,35 +381,35 @@ règlement peut demander, lors de son inscription à l'examen, de subir les
 Art. 28
 Entrée en vigueur
 Le présent règlement entre en vigueur en même temps que la loi.
-Ainsi adopté en Conseil d'Etat à Sion, le 20 février 2002.
-Le président du Conseil d'Etat: Wilhelm Schnyder
-Le chancelier d'Etat: Henri v. Roten
 
 177.101
--7Intitulé et modifications
-R concernant la loi sur la profession
-d'avocat du 20 février 2002
+-7Ainsi adopté en Conseil d'Etat à Sion, le 20 février 2002.
+Le président du Conseil d'Etat: Wilhelm Schnyder
+Le chancelier d'Etat: Henri v. Roten
+Intitulé et modifications
 1
-R concernant la loi sur le notariat du 7
-septembre 2005: n.t: art. 10, 12
+
+Nouvelle teneur selon l'art. 50 al. 2 du
+Règlement concernant la loi sur le notariat du
+7.09.2005
 2
-Modification du 15 novembre 2006: n.t.: art.
-2, 10
-a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+Modification du 15.11.2006
+3
+Modification du 18.04.2012
 
 Powered by TCPDF (www.tcpdf.org)
 
 Publication
 RO/VS 2002, 190
+RO/VS 2005, 240
 
 Entrée en
 vigueur
-1.6.2002
-
-RO/VS 2005, 240
-
-1.1.2006
+1.06.2002
+1.01.2006
 
 BO No 47/2006
+BO No 19/2012
 
-1.1.2007
+1.01.2007
+1.01.2012

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.101"
 title: "Reglement betreffend das Gesetz über den Anwaltsberuf"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/182043/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/182046/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32192"
 format: "pdf"
 ---
@@ -376,17 +376,28 @@ Kostenvorschüsse und die Leistung von Sicherheiten wird durch das Gesetz
 Der Tarif der Kosten und Auslagen richtet sich nach dem Gesetz betreffend
 den Tarif der Kosten und Entschädigungen vor Gericht- und
 Verwaltungsbehörden.
-Art. 25
-Honorare der Mitglieder der Aufsichtskammer
+Art. 25 3
 1
-Der Präsident der Kammer hat Anspruch auf eine jährliche
-Honorarpauschale von 2'000 Franken, die ihm am Ende jedes Kalenderjahres
-von der Staatskasse ausbezahlt wird.
+
+Honorare der Mitglieder der Aufsichtskammer
+
+Der Präsident der Aufsichtskammer erhält:
+a) einen jährlichen Pauschalbetrag von 8'000 Franken für das Aktenstudium
+sowie für seine administrativen und organisatorischen Aufgaben;
 
 177.101
--7Im Übrigen wird die Entschädigung der Mitglieder der Kammer durch den
-Beschluss des Staatsrates über die Kommissionsentschädigungen geregelt.
+-7b) dieselbe Entschädigung wie die übrigen Mitglieder der Aufsichtskammer
+für die Prüfung und die Fällung von disziplinarischen Entscheiden.
 2
+Die gewährten Entschädigungen für die Mitglieder der Aufsichtskammer für
+die Prüfung und die Fällung von disziplinarischen Entscheiden werden wie
+folgt festgelegt:
+a) pro Tag: 500 Franken;
+b) pro Halbtag: 250 Franken;
+c) pro Stunde: 60 Franken.
+3
+Die Reisekostenvergütungen werden entsprechend dem Erlass über die
+Kommissionsentschädigungen festgesetzt.
 
 4. Abschnitt:
 
@@ -410,28 +421,28 @@ So angenommen im Staatsrat zu Sitten, den 20. Februar 2002.
 Der Präsident des Staatsrates: Wilhelm Schnyder
 Der Staatskanzler: Henri v. Roten
 Titel und Änderungen
-R betreffend das Gesetz über den
-Anwaltsberuf vom 20. Februar 2002
 1
-R betreffend das Notariatsgesetz vom 7.
-September 2005: n.W.: Art. 10, 12
+
+Fassung gemäss Art. 50 Abs. 2 des
+Reglements betreffend das Notariatsgesetz
+vom 7.09.2005
 2
-Änderung vom 15. November 2006: n.W.:
-Art. 2, 10
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+Änderung vom 15.11.2006
+3
+Änderung vom 18.04.2012
 
 Powered by TCPDF (www.tcpdf.org)
 
 Veröffentlichung
 GS/VS 2002, 157
-
-Inkrafftreten
-1.6.2002
-
 GS/VS 2005, 246
 
-1.1.2006
+Inkrafftreten
+1.06.2002
+1.01.2006
 
 Abl. Nr. 47/2006
+Abl. Nr. 19/2012
 
-1.1.2007
+1.01.2007
+1.01.2012
