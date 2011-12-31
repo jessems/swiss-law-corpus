@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "166.1"
 title: "Dekret über die Entschädigung der nebenamtlichen Richterinnen und Richter"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/123387/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/123397/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22201"
 format: "pdf"
 ---
@@ -222,14 +222,12 @@ Inkrafttreten
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 Bern, 9. Juni 2010
 Im Namen des Grossen Rates
-Die Präsident: Fischer
+Der Präsident: Fischer
 Der Staatsschreiber: Nuspliger
 RRB Nr. 1010 vom 30. Juni 2010:
 Inkraftsetzung auf den 1. Januar 2011
-Anhang 1
+Anhang 1 [Fassung vom 21. 12. 2011]
 (Art. 9 Abs. 1)
-Nr,
-
 Behörde
 
 Art der Entschädigung
@@ -244,9 +242,9 @@ Obergericht/Anwaltsaufsichtsbehörde Taggeld pro Sitzungstag
 
 Franken
 
-260
+261
 
-Mitwirkungsvergütung pro 50 bis 250
+Mitwirkungsvergütung pro 50 bis 251
 Geschäft
 
 1.2
@@ -256,18 +254,18 @@ Verwaltungsgericht
 Zulage für Referat oder
 Koreferat
 
-300 bis 1500
+301 bis 1506
 
 Zulage für Aktenstudium
 pro Geschäft
 
-75 bis 300
+75 bis 301
 
 Taggeld pro Sitzungstag
 
-260
+261
 
-Mitwirkungsvergütung pro 50 bis 250
+Mitwirkungsvergütung pro 50 bis 251
 Geschäft
 
 2
@@ -282,18 +280,18 @@ Jugendgericht
 Zulage für Referat oder
 Koreferat
 
-300 bis 1500
+301 bis 1506
 
 Zulage für Aktenstudium
 pro Geschäft
 
-75 bis 300
+75 bis 301
 
 Taggeld pro Sitzungstag
 
-260
+261
 
-Mitwirkungsvergütung pro 50 bis 250
+Mitwirkungsvergütung pro 50 bis 251
 Geschäft
 
 2.2
@@ -303,18 +301,18 @@ Steuerrekurskommission
 Zulage für Referat oder
 Koreferat
 
-260 bis 1300
+261 bis 1305
 
 Zulage für Aktenstudium
 pro Geschäft
 
-50 bis 200
+50 bis 201
 
 Taggeld pro Sitzungstag
 
-260
+261
 
-Mitwirkungsvergütung pro 50 bis 250
+Mitwirkungsvergütung pro 50 bis 251
 Geschäft
 
 2.3
@@ -322,19 +320,19 @@ Geschäft
 Zulage für Referat oder
 Koreferat
 
-260 bis 1300
+261 bis 1305
 
 Zulage für Aktenstudium
 pro Geschäft
 
-50 bis 200
+50 bis 201
 
 Rekurskommission für Massnahmen Taggeld pro Sitzungstag
 gegenüber Fahrzeugführern
 
-260
+261
 
-Mitwirkungsvergütung pro 50 bis 250
+Mitwirkungsvergütung pro 50 bis 251
 Geschäft
 
 2.4
@@ -344,18 +342,18 @@ Enteignungsschätzungskommission
 Zulage für Referat oder
 Koreferat
 
-260 bis 1300
+261 bis 1305
 
 Zulage für Aktenstudium
 pro Geschäft
 
-50 bis 200
+50 bis 201
 
 Taggeld pro Sitzungstag
 
-260
+261
 
-Mitwirkungsvergütung pro 50 bis 250
+Mitwirkungsvergütung pro 50 bis 251
 Geschäft
 
 2.5
@@ -365,18 +363,18 @@ Bodenverbesserungskommission
 Zulage für Referat oder
 Koreferat
 
-260 bis 1300
+261 bis 1305
 
 Zulage für Aktenstudium
 pro Geschäft
 
-50 bis 200
+50 bis 201
 
 Taggeld pro Sitzungstag
 
-260
+261
 
-Mitwirkungsvergütung pro 50 bis 250
+Mitwirkungsvergütung pro 50 bis 251
 Geschäft
 
 3
@@ -390,18 +388,18 @@ Regionalgerichte
 Zulage für Referat oder
 Koreferat
 
-260 bis 1300
+261 bis 1305
 
 Zulage für Aktenstudium
 pro Geschäft
 
-50 bis 200
+50 bis 201
 
 Taggeld pro Sitzungstag
 
-260
+261
 
-Mitwirkungsvergütung pro 50 bis 250
+Mitwirkungsvergütung pro 50 bis 251
 Geschäft
 
 3.2
@@ -411,30 +409,33 @@ Regionale Schlichtungsbehörden
 Zulage für Referat oder
 Koreferat
 
-260 bis 1300
+261 bis 1305
 
 Zulage für Aktenstudium
 pro Geschäft
 
-50 bis 1000
+50 bis 1004
 
 Taggeld pro Sitzungstag
 
-260
+261
 
-Mitwirkungsvergütung pro 50 bis 250
+Mitwirkungsvergütung pro 50 bis 251
 Geschäft
 
 Anhang 2
 9.6.2010 D
 BAG 10–53, in Kraft am 1. 1. 2011
+Ànderungen
+21.12.2011 D
+BAG 12–10, in Kraft am 1. 1. 2012
 
 Zulage für Referat oder
 Koreferat
 
-260 bis 1300
+261 bis 1305
 
 Zulage für Aktenstudium
 pro Geschäft
 
-50 bis 200
+50 bis 201
