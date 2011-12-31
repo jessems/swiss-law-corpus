@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.000"
 title: "Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/45437/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/45441/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8466"
 format: "pdf"
 ---
@@ -30,12 +30,6 @@ Art. 1a 4)
 Personen, Funktions- und Berufsbezeichnungen in diesem Gesetz und den Gleichstellung
 dazugehörigen Verordnungen beziehen sich auf beide Geschlechter, so- der Geschlechter
 weit sich aus dem Sinn dieser Erlasse nichts anderes ergibt.
-Art. 2 5)
-Der Kanton unterhält die für die Versorgung notwendigen psychiatrischen BeitragsKliniken, Wohnheime und Arbeitsstätten für psychisch behinderte Men- berechtigte
-schen. Die Betriebsführung ist den als öffentlich-rechtliche Anstalt ausge- Leistungserbringer
-stalteten Psychiatrischen Diensten Graubünden übertragen.
-a) Kantonale
-Kliniken 6)
 
 1) Fassung gemäss Volksbeschluss vom 4. März 2001; B vom 20. Juni 2000, 343;
 
@@ -45,616 +39,694 @@ GRP 2000/2001, 315
 51 (2. Lesung)
 3) Fassung gemäss Volksbeschluss vom 4. März 2001; siehe FN zum Titel
 4) Einfügung gemäss Volksbeschluss vom 4. März 2001; siehe FN zum Titel
-5) Fassung gemäss GRB vom 30. August 2005; B vom 24. Mai 2005, 657; GRP
 
-2005/2006, 277; mit RB vom 13. Dezember 2005 auf den 1. Januar 2006 in
-Kraft gesetzt.
-6) Fassung gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103; GRP
-2010/2011, 84; mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft
-gesetzt
-1.01.2011
+1.01.2012
 
 1
 
 506.000
 
-b) Nichtkantonale
-Leistungserbringer
-
-Gesundheitsplanung
-a) Allgemeines
-
 Krankenpflegegesetz
 
-Art. 3 1)
+Art.
+
+Beitragsberechtigte
+Leistungserbringer 3)
+
+2 1)
+
+Art. 3 2)
 1
 Der Kanton unterstützt:
-a) die anerkannten Spitäler;
+a) 4)die auf einer Spitalliste aufgeführten Spitäler, Kliniken und Geburtshäuser;
 b) die auf der Pflegeheimliste aufgeführten Alters- und Pflegeheime und
 Pflegegruppen;
 c) die Dienste der häuslichen Pflege und Betreuung mit einer Betriebsbewilligung;
 d) die von der Regierung anerkannten Pflegefachpersonen;
 e) die Dienste der Mütter- und Väterberatung mit einem kommunalen
 Leistungsauftrag;
-f) 2)die regionalen Organisationen für den Notfall- und Krankentransportdienst;
-g) 3)die anerkannten Institutionen für Kinder- und Jugendpsychiatrie.
+f) 5)die von der Regierung anerkannten Rettungsorganisationen.
+g) 6)
 2
 Sofern ein ausgewiesener Bedarf nachgewiesen ist, kann die Regierung
 die Unterstützung auf weitere Leistungserbringer ausdehnen.
 3
-Die vom Kanton unterstützten Leistungserbringer sind verpflichtet, dem
-zuständigen Amt einen Jahresbericht und eine Jahresrechnung einzureichen und alle zur Ausübung der Aufsicht und Kontrolle nötigen Angaben
-zu unterbreiten.
-4
+
+7)
+
 Selbständig erwerbende Pflegefachpersonen werden als beitragsberechtigt anerkannt, wenn sie die von der Regierung vorgegebenen Anforderungen an die Strukturqualität erfüllen.
-5
-Der Kanton kann Daten der Leistungserbringer veröffentlichen.
-Betriebsbezogene Daten können in nicht anonymisierter Form veröffentlicht werden.
-Art. 4
-Die Regierung überwacht laufend die Entwicklung im Gesundheitswesen.
-Zu diesem Zweck können allfällig notwendige Massnahmen angeordnet
-werden.
 
-1) Fassung und Einfügung der Absätze 3 – 5 gemäss GRB vom 27. August 2010;
+4
 
+1) Aufgehoben gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+2) Fassung und Einfügung der Absätze 3 – 5 gemäss GRB vom 27. August 2010;
 B vom 1. Juni 2010, 103; GRP 2010/2011, 84; mit RB vom 21. Dezember 2010
 auf den 1. Januar 2011 in Kraft gesetzt
-2) Fassung gemäss Volksbeschluss vom 3. März 1991; B vom 11. Juni 1990, 227;
-GRP 1990/91, 423; mit RB vom 23. April 1991 auf den 1. Januar 1992 in Kraft
-gesetzt; Art. 23 rückwirkend auf 1. Januar 1991 in Kraft getreten
-3) Fassung gemäss Volksbeschluss vom 3. März 1991; B vom 11. Juni 1990, 227;
-GRP 1990/91, 423; mit RB vom 23. April 1991 auf den 1. Januar 1992 in Kraft
-gesetzt; Art. 23 rückwirkend auf 1. Januar 1991 in Kraft getreten
+3) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+4) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+5) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+6) Aufgehoben gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+7) Aufgehoben gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
 
 2
 
-1.01.2011
+1.01.2012
 
 Krankenpflegegesetz
 
+5
+
 506.000
 
-Art. 5 1)
-b) Spitalregionen
+1)
+
+Art. 4 2)
+1
+Die vom Kanton unterstützten Leistungserbringer sind verpflichtet, dem Einzureichende
+zuständigen Amt unentgeltlich die zur Ermittlung der Betriebsbeiträge er- Daten
+forderlichen betriebs- und patientenbezogenen Kosten- und Leistungsdaten einzureichen. Die Regierung legt die einzureichenden Daten fest, das
+Amt die Frist, innert welcher die Daten einzureichen sind.
+2
+Der Kanton kann Daten der Leistungserbringer veröffentlichen. Betriebsbezogene Daten können in nicht anonymisierter Form veröffentlicht
+werden.
+Art. 5 3)
+Spitalregionen
 Das Kantonsgebiet wird in folgende Spitalregionen eingeteilt:
-a) Spitalregion Churer Rheintal mit den Gemeinden: Felsberg, Flims,
+a) 4)Spitalregion Churer Rheintal mit den Gemeinden: Felsberg, Flims,
 Tamins, Trin, Bonaduz, Domat/Ems, Rhäzüns, Chur, Churwalden,
-Malix, Parpan, Praden, Tschiertschen, Haldenstein, Igis, Mastrils,
-Says, Trimmis, Untervaz, Zizers, Fläsch, Jenins, Maienfeld, Malans,
-Arosa, Calfreisen, Castiel, Langwies, Lüen, Maladers, Molinis, Pagig, Peist, St. Peter, Vaz/Obervaz, Lantsch/Lenz, Safien, Tenna, Versam;
+Tschiertschen-Praden, Haldenstein, Igis, Mastrils, Trimmis, Untervaz,
+Zizers, Fläsch, Jenins, Maienfeld, Malans, Arosa, Calfreisen, Castiel,
+Langwies, Lüen, Maladers, Molinis, Peist, St. Peter-Pagig, Vaz/Obervaz, Lantsch/Lenz, Safien, Tenna, Versam;
 b) Spitalregion Oberengadin mit den Gemeinden: Bever, Celerina/
 Schlarigna, Madulain, Pontresina, La Punt-Chamues-ch, Samedan,
 St. Moritz, S-chanf, Sils i.E./Segl, Silvaplana, Zuoz;
 c) Spitalregion Engiadina bassa mit den Gemeinden: Ardez, Guarda,
 Lavin, Susch, Tarasp, Zernez, Ramosch, Samnaun, Tschlin, Ftan,
 Scuol, Sent;
-d) Spitalregion Landschaft Davos mit den Gemeinden: Davos, Wiesen,
-Schmitten;
-e) Spitalregion Surselva mit den Gemeinden: Breil/Brigels, Disentis/
-Mustér, Medel (Lucmagn), Schlans, Sumvitg, Tujetsch, Trun, Castrisch, Falera, Flond, Ilanz, Laax, Ladir, Luven, Pitasch, Riein, Ruschein, Sagogn, Schleuis, Schnaus, Sevgein, Cumbel, Duvin, Degen,
-Lumbrein, Morissen, St. Martin, Suraua, Surcuolm, Vals, Vella, Vignogn, Vrin, Andiast, Obersaxen, Pigniu, Rueun, Siat, Waltensburg/
-Vuorz, Valendas;
-f) Spitalregion Heinzenberg/Domleschg/Hinterrhein/Albula mit den
-Gemeinden: Avers, Almens, Feldis/Veulden, Fürstenau, Paspels,
-Pratval, Rodels, Rothenbrunnen, Scharans, Scheid, Sils i.D., Trans,
-Tumegl/ Tomils, Hinterrhein, Medels i.Rh., Nufenen, Splügen,
-Sufers, Andeer, Ausserferrera, Casti-Wergenstein, Clugin, Donat,
-Innerferrera, Lohn, Mathon, Pignia, Rongellen, Zillis-Reischen,
-Cazis, Flerden, Masein, Portein, Präz, Sarn, Tartar, Thusis,
+d) 5)Spitalregion Davos mit den Gemeinden: Davos, Schmitten;
+
+1) Aufgehoben gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+2) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+3) Fassung gemäss GRB vom 29. August 2005; B vom 24. Mai 2005, 559; GRP
+2005/2006, 251; mit RB vom 13. Dezember 2005 auf den 1. Januar 2006 in
+Kraft gesetzt.
+4) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+5) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+1.01.2012
+
+3
+
+506.000
+
+Krankenpflegegesetz
+1)Spitalregion Surselva mit den Gemeinden: Breil/Brigels, Disentis/
+Mustér, Medel (Lucmagn), Schlans, Sumvitg, Tujetsch, Trun, Castrisch, Falera, Ilanz, Laax, Ladir, Luven, Mundaun, Pitasch, Riein,
+Ruschein, Sagogn, Schluein, Schnaus, Sevgein, Cumbel, Duvin, Degen, Lumbrein, Morissen, St. Martin, Suraua, Vals, Vella, Vignogn,
+Vrin, Andiast, Obersaxen, Pigniu, Rueun, Siat, Waltensburg/Vuorz,
+Valendas;
+f) 2)Spitalregion Heinzenberg/Domleschg/Hinterrhein/Albula mit den
+Gemeinden: Avers, Almens, Fürstenau, Paspels, Pratval, Rodels, Rothenbrunnen, Scharans, Sils i.D., Tomils, Hinterrhein, Nufenen, Splügen, Sufers, Andeer, Casti-Wergenstein, Donat, Ferrera, Lohn,
+Mathon, Rongellen, Zillis-Reischen, Cazis, Flerden, Masein, Thusis,
 Tschappina, Urmein, Mutten, Alvaschein, Tiefencastel, Alvaneu,
 Brienz/Brinzauls, Surava, Bergün/Bravuogn, Filisur;
 g) Spitalregion Oberhalbstein mit den Gemeinden: Bivio, Cunter, Marmorera, Mon, Mulegns, Riom-Parsonz, Salouf, Savognin, Stierva,
 Sur, Tinizong-Rona;
-h) Spitalregion Prättigau mit den Gemeinden: Fideris, Furna, Jenaz,
-Klosters-Serneus, Conters i.P., Küblis, Saas i. P., Luzein, St. Antönien, St. Antönien-Ascharina, Grüsch, Schiers, Fanas, Seewis i.P.,
-Valzeina;
-
-1) Fassung gemäss GRB vom 29. August 2005; B vom 24. Mai 2005, 559; GRP
-
-2005/2006, 251; mit RB vom 13. Dezember 2005 auf den 1. Januar 2006 in
-Kraft gesetzt.
-1.01.2011
-
-3
-
-506.000
-
-Krankenpflegegesetz
+h) 3)Spitalregion Prättigau mit den Gemeinden: Fideris, Furna, Jenaz,
+Klosters-Serneus, Conters i.P., Küblis, Saas i. P., Luzein, St. Antönien, Grüsch, Schiers, Seewis i.P.;
+4)Spitalregion Val Müstair mit der Gemeinde Val Müstair;
 i)
-
-Spitalregion Val Müstair mit den Gemeinden: Fuldera, Lü, Müstair,
-Sta. Maria i.M., Tschierv, Valchava;
-k) Spitalregion Poschiavo mit den Gemeinden: Brusio, Poschiavo;
-l) Spitalregion Bergell mit den Gemeinden: Bondo, Castasegna, Soglio,
-Stampa, Vicosoprano;
+k) 5)Spitalregion Poschiavo mit den Gemeinden: Brusio, Poschiavo;
+6)Spitalregion Bergell mit der Gemeinde Bregaglia;
+l)
 m) Spitalregion Mesolcina-Calanca mit den Gemeinden: Lostallo, Mesocco, Soazza, Cama, Grono, Leggia, Roveredo, San Vittore, Verdabbio, Arvigo, Braggio, Buseno, Castaneda, Cauco, Rossa, Sta. Maria
 i.C., Selma.
 
-c) Spitaltypen
+e)
 
-Leistungsangebote
+1) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
 
-Art. 6 1)
-1
-Zur Sicherstellung einer abgestuften Spitalversorgung mit einem entsprechend abgestimmten Angebot an medizinischen und pflegerischen
-Leistungen werden zwei Spitaltypen festgelegt.
-2
-Zentrumsversorger ist das Kantonsspital Graubünden in Chur.
-3 2)
-Spitäler der Grundversorgung sind das Kantonsspital Graubünden in
-Chur, das Kreisspital Oberengadin in Samedan, das Spital der Landschaft
-Davos in Davos, das Regionalspital Surselva in Ilanz, das Krankenhaus
-Thusis in Thusis, das Ospidal d’Engiadina bassa in Scuol, das Regionalspital Prättigau in Schiers, das Kreisspital Surses in Savognin, das Ospedale San Sisto in Poschiavo, das Ospedale Asilo della Bregaglia in Promontogno und das Ospidal Val Müstair in Sta. Maria V.M.
-Art. 6a 3)
-1
-Das beitragsberechtigte Angebot der Spitäler wird im Anhang zu diesem
-Gesetz festgelegt.
-2
-In einer individuellen Leistungsvereinbarung werden für jedes Spital
-Ausschlüsse vom beitragsberechtigten Angebot, die Anforderungen an die
-Strukturqualität und der Ausbildungsauftrag festgelegt. Die Leistungsvereinbarungen werden vom Departement zusammen mit den Spitälern erarbeitet und von der Regierung genehmigt.
-3
-... 4)
-1) Fassung gemäss GRB vom 29. August 2005; B vom 24. Mai 2005, 559; GRP
-
-2005/2006, 251; mit RB vom 13. Dezember 2005 auf den 1. Januar 2006 in
-Kraft gesetzt.
-2) Einfügung gemäss GRB vom 29. August 2005; B vom 24. Mai 2005, 559; GRP
-2005/2006, 251; mit RB vom 13. Dezember 2005 auf den 1. Januar 2006 in
-Kraft gesetzt.
-3) Einfügung gemäss GRB vom 29. August 2005; B vom 24. Mai 2005, 559; GRP
-2005/2006, 251; mit RB vom 13. Dezember 2005 auf den 1. Januar 2006 in
-Kraft gesetzt.
-4) Aufgehoben gemäss GRB vom 21. Oktober 2008; B vom 1. Juli 2008, 271;
-GRP 2008/2009, 235; mit RB vom 17. Februar 2009 auf den 1. März 2009 in
-Kraft gesetzt.
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+2) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+3) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+4) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+5) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+6) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
 
 4
 
-1.01.2011
+1.01.2012
 
 Krankenpflegegesetz
 
-Art.
-
 506.000
 
-7 1)
-
-Art. 8
+Art. 6 1)
 1
-Die Höhe der einzelnen Baubeiträge setzt die Regierung im Rahmen der Verfügbare Mittel
-vom Grossen Rat im Voranschlag bereitgestellten Mittel fest.
+Als öffentliche akutsomatische Spitäler im Sinne dieses Gesetzes gelten Öffentliche
+das Kantonsspital Graubünden in Chur, das Spital Oberengadin in Same- Spitäler
+dan, das Spital Davos in Davos, das Regionalspital Surselva in Ilanz, das
+Krankenhaus Thusis in Thusis, das Ospidal d’Engiadina bassa in Scuol,
+das Regionalspital Prättigau in Schiers, das Kreisspital Surses in Savognin, das Ospedale San Sisto in Poschiavo, das Ospedale Asilo della
+Bregaglia in Promontogno, das Ospidal Val Müstair in Sta. Maria.
 2
-Beim Vorliegen und für die Dauer einer groben Pflichtverletzung kann
-die Regierung die Bau- und Betriebsbeiträge ganz oder teilweise sperren.
-Art. 9
-2)Alle Gemeinden richten, solange die Trägerschaften oder die aner- Gemeindekannten Pflegefachpersonen nicht auf Beitragsleistungen der Gemeinden beiträge
-verzichten, Beiträge an die vom Kanton gemäss Artikel 3, Absatz 1, Litera
-a bis e unterstützten Leistungserbringer aus.
-2 3)
-Befindet sich in einer Spitalregion kein beitragsberechtigtes Spital, so
-haben sich die betreffenden Gemeinden mit 20 Prozent an den Kosten aus
-Vereinbarungen über die Sicherstellung der Spitalversorgung zu beteiligen. Vor Abschluss von Vereinbarungen sind die betroffenen Gemeinden
-anzuhören.
-3 4)
-Die Gemeinden der einzelnen Spitalregionen sowie der Planungsregionen für die teilstationäre und stationäre Pflege und Betreuung von Langzeitpatienten und betagten Personen, die häusliche Pflege und Betreuung
-sowie die Mütter- und Väterberatung haben sich in zweckmässiger Weise
-zu organisieren.
+Als öffentliche psychiatrische Spitäler im Sinne dieses Gesetzes gelten
+die Kliniken Waldhaus und Beverin der Psychiatrischen Dienste Graubünden und die Kinder- und Jugendstation der Kinder- und Jugendpsychiatrie
+Graubünden.
+Art. 6a 2)
 1
+Die Regierung legt in der Spitalliste die zur Tätigkeit zu Lasten der obli- Beitragsgatorischen Krankenpflegeversicherung zugelassenen Spitäler, Kliniken berechtigte
+Leistungsund Geburtshäuser und deren Leistungsauftrag fest.
+angebote der
+Kliniken
+2
+Sie vereinbart in einer Leistungsvereinbarung mit den öffentlichen Spitä- Spitäler,
+und
+Geburtshäuser
+lern:
+a) die beitragsberechtigten stationären UVG-, IVG- und MVG-Pflichtleistungen;
+b) die beitragsberechtigten, aus Gründen der Sicherstellung der Versorgung oder aus volkswirtschaftlicher Sicht als sinnvoll anerkannten
+ambulanten KVG-Pflichtleistungen;
+c) den Auftrag in den Bereichen der universitären Lehre und der Forschung;
+d) die beitragsberechtigten gemeinwirtschaftlichen Leistungen;
+e) die beitragsberechtigten Leistungen im Bereich des Notfall- und
+Krankentransports.
+3
+Die Regierung kann zur Sicherstellung der Versorgung auch Leistungsvereinbarungen mit privaten oder ausserkantonalen Spitälern abschliessen.
 
-Art. 10 5)
-1 6)
-Wird eine vom Kanton mit Baubeiträgen unterstützte Institution ihrer Rückerstattung
-Zweckbestimmung entzogen, sind für jedes bis 25 Jahre seit der Beitrags-
+1) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
 
-1) Aufgehoben gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103; GRP
-
-2010/2011, 84; mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft
-gesetzt
-2) Fassung gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103; GRP
-2010/2011, 84; mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft
-gesetzt
-3) Fassung gemäss GRB vom 29. August 2005; B vom 24. Mai 2005, 559; GRP
-2005/2006, 251; mit RB vom 13. Dezember 2005 auf den 1. Januar 2006 in
-Kraft gesetzt.
-4) Fassung gemäss GRB vom 13. Juni 2007; B vom 20. März 2007, 2291; GRP
-2006/2007, 1232; mit RB vom 11. Dezember 2007 auf den 1. Januar 2008 in
-Kraft gesetzt.
-5) Fassung gemäss Volksbeschluss vom 4. März 2001; siehe FN zum Titel
-6) Fassung gemäss GRB vom 26. August 2004; B vom 25. Mai 2004; 759; GRP
-2004/05; 409; mit RB vom 6. Dezember 2004 auf den 1. Januar 2005 in Kraft
-gesetzt
-1.01.2011
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+2) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+1.01.2012
 
 5
 
 506.000
 
+Organisation der
+Spital- und
+Planungsregionen 3)
+
+Rückerstattung
+
 Krankenpflegegesetz
-gewährung fehlende Jahr vier Prozent des ausgerichteten Beitrages zu erstatten. Die Regierung legt den zu erstattenden Betrag fest.
+
+Art.
+
+7 1)
+
+Art.
+
+8 2)
+
+Art. 9
+1
+... 4)
+2 .
+... 5)
+3 6)
+Die Gemeinden der einzelnen Spitalregionen sowie der Planungsregionen für die teilstationäre und stationäre Pflege und Betreuung von Langzeitpatienten und betagten Personen, die häusliche Pflege und Betreuung
+sowie die Mütter- und Väterberatung haben sich in zweckmässiger Weise
+zu organisieren.
+Art. 10 7)
+1 8)
+Wird eine vom Kanton mit Baubeiträgen unterstützte Institution ihrer
+Zweckbestimmung entzogen, sind für jedes bis 25 Jahre seit der Beitragsgewährung fehlende Jahr vier Prozent des ausgerichteten Beitrages zu erstatten. Die Regierung legt den zu erstattenden Betrag fest.
 2
 Für Rückforderungen besteht ein gesetzliches, den eingetragenen Belastungen nachgehendes Pfandrecht des Kantons gemäss Artikel 836 des
 Schweizerischen Zivilgesetzbuches. Das Pfandrecht ist im Grundbuch
 einzutragen.
+1)
+
+Aufgehoben gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103; GRP
+2010/2011, 84; mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft
+gesetzt
+2) Aufgehoben gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+3) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+4) Aufgehoben gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+5) Aufgehoben gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+6) Aufgehoben gemäss GRB vom 13. Juni 2007; B vom 20. März 2007, 2291;
+GRP 2006/2007, 1232; mit RB vom 11. Dezember 2007 auf den 1. Januar 2008
+in Kraft gesetzt.
+7) Fassung gemäss Volksbeschluss vom 4. März 2001; siehe FN zum Titel
+8) Fassung gemäss GRB vom 26. August 2004; B vom 25. Mai 2004; 759; GRP
+2004/05; 409; mit RB vom 6. Dezember 2004 auf den 1. Januar 2005 in Kraft
+gesetzt
+
+6
+
+1.01.2012
+
+Krankenpflegegesetz
+
+506.000
+
 3 1)
+
 Die Regierung kann bei Zweckänderungen, die im kantonalen
 Interesse liegen, von einer Rückforderung absehen.
-4 2)
-Werden vom Kanton mit Beiträgen unterstützte Investitionen nachträglich über Tarife vergütet, sind die Kantonsbeiträge basierend auf dem Zeitwert anteilmässig zu erstatten. Die Regierung legt den Zeitwert und den
-Rückerstattungsbetrag fest.
+4.
+... 2)
 
 II.
-Kantonsbeiträge
-a) Allgemeines
 
 Beiträge an die Investitionen von Spitälern 3)
 
 Art. 11 4)
 1
-Der Kanton leistet im Rahmen einer abgestuften Spitalversorgung Beiträge für Investitionen. Als Investitionen gelten Neubauten, Erweiterungsbauten, umfassende Umbauten und Renovationen, medizinische Apparate
-und betriebliche Einrichtungen und Kauf von betriebsnotwendigen Grundstücken und Gebäuden.
+Kantonsbeiträge
+... 5)
+a) Allgemeines
 2
-Der Grosse Rat legt jährlich unter Berücksichtigung der langfristigen Investitionsplanung der Spitäler den Gesamtkredit für die Investitionsbeiträge fest.
+... 6)
 3
-Die Regierung legt gestützt auf den Gesamtkredit insbesondere unter Berücksichtigung der stationären Fälle und der mittleren Fallschwere der
-letzten Jahre jährlich im Voraus die Investitionsbeiträge pro Spital pauschal fest. Die Investitionsbeiträge dürfen nur zur Finanzierung der Investitionen verwendet werden.
+... 7)
+4
+Der Grosse Rat kann für Investitionen, die im überregionalen Interesse
+liegen, einen zusätzlichen Investitionsbeitrag an ein einzelnes Spital festlegen.
+5
+... 8)
 
 1) Einfügung gemäss GRB vom 26. August 2004; B vom 25. Mai 2004; 759; GRP
 
 2004/05; 409; mit RB vom 6. Dezember 2004 auf den 1. Januar 2005 in Kraft
 gesetzt
-2) Einfügung gemäss GRB vom 26. August 2004; B vom 25. Mai 2004; 759; GRP
-2004/05; 409; mit RB vom 6. Dezember 2004 auf den 1. Januar 2005 in Kraft
-gesetzt
+2) Aufgehoben gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
 3) Fassung gemäss GRB vom 26. August 2004; B vom 25. Mai 2004; 759; GRP
 2004/05; 409; mit RB vom 6. Dezember 2004 auf den 1. Januar 2005 in Kraft
 gesetzt
 4) Fassung der Abs. 1 und 2 und Einfügung der Abs. 3 - 5 gemäss GRB vom 26.
 August 2004; B vom 25. Mai 2004; 759; GRP 2004/05; 409; mit RB vom 6.
 Dezember 2004 auf den 1. Januar 2005 in Kraft gesetzt
-
-6
-
-1.01.2011
-
-Krankenpflegegesetz
-
-506.000
-
-Der Grosse Rat kann für Investitionen, die im überregionalen Interesse
-liegen, einen zusätzlichen Investitionsbeitrag an ein einzelnes Spital festlegen.
-5
-Die Regierung kann die Spitäler verpflichten, Investitionen von kantonalem Interesse zu tätigen. Der Kanton kann die daraus entstehenden Mehrkosten übernehmen.
-4
-
-Art. 11a 1)
-1
-Die Anschaffung, das Leasing oder die Miete von medizinischen Appara- b) Medizinische
-ten, deren Neuwert mehr als 10 Prozent der Investitionsbeiträge des Kan- Apparate
-tons für das betreffende Jahr, mindestens jedoch 100'000 Franken beträgt,
-sind vorgängig dem Departement zur Genehmigung vorzulegen.
-2
-Wird die erforderliche Genehmigung nicht eingeholt, die Investition
-trotz Nichtgenehmigung getätigt oder werden Auflagen oder Bedingungen
-nicht eingehalten, sind die Investitionsbeiträge des Kantons in den
-Folgejahren im Umfang des Anschaffungswerts der Investition zu kürzen.
-Art. 12 2)
-1
-c) Beitragshöhe
-Der Kanton leistet folgende Beiträge an die Investitionen:
-50 Prozent
-a) Regionalspital
-b) 3)Kantonsspital Graubünden
-75 Prozent
-2
-Für im überregionalen Interesse liegende Investitionen kann der Grosse
-Rat den Beitragssatz bis auf 90 Prozent erhöhen.
-3 4)
-Der Kanton leistet den Psychiatrischen Diensten Graubünden an die
-Kosten der Anschaffung, des Leasings oder der Miete medizinischer Apparate und betrieblicher Einrichtungen einen Beitrag von 100 Prozent.
-Art. 13
-Die Trägerschaften und die Gemeinden der einzelnen Spitalregionen über- Leistungen der
-nehmen die nach Abzug der Kantonsbeiträge verbleibenden Kosten. Die Trägerschaften
-und der
-Gemeinden
-
-1) Einfügung gemäss GRB vom 26. August 2004; B vom 25. Mai 2004; 759; GRP
-
-2004/05; 409; mit RB vom 6. Dezember 2004 auf den 1. Januar 2005 in Kraft
-gesetzt
-2) Fassung gemäss GRB vom 26. August 2004; B vom 25. Mai 2004; 759; GRP
-2004/05; 409; mit RB vom 6. Dezember 2004 auf den 1. Januar 2005 in Kraft
-gesetzt
-3) Fassung gemäss GRB vom 30. August 2005; B vom 24. Mai 2005, 657; GRP
-2005/2006, 277; mit RB vom 13. Dezember 2005 auf den 1. Januar 2006 in
-Kraft gesetzt.
-4) Einfügung gemäss GRB vom 26. August 2004; B vom 25. Mai 2004; 759; GRP
-2004/05; 409; mit RB vom 6. Dezember 2004 auf den 1. Januar 2005 in Kraft
-gesetzt
-1.01.2011
+5) Aufgehoben gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+6) Aufgehoben gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+7) Aufgehoben gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+8) Aufgehoben gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+1.01.2012
 
 7
 
 506.000
 
 Krankenpflegegesetz
-Aufteilung erfolgt nach einem von den Trägerschaften und den Gemeinden zu bestimmenden Schlüssel.
-
-Grundsatz
 
 Art.
 
-14 1)
+11a 1)
 
 Art.
 
-15 2)
+12 2)
+
+Art.
+
+13 3)
+
+Art.
+
+14 4)
+
+Art.
+
+15 5)
 
 III.
 
-Beiträge an den Betrieb von Spitälern
+Beiträge an Spitäler, Kliniken und Geburtshäuser 6)
 
-Art. 16
-Die finanziellen Mittel für den Betrieb der Spitäler sind zu beschaffen
-durch:
-a) die Leistungen der Patienten beziehungsweise der Kostenträger;
-b) die Beiträge des Kantons;
-c) die Leistungen der Trägerschaften und der Gemeinden.
+Art.
 
-Art. 17 3)
-Anteil der
-Die Regierung legt den Anteil der öffentlichen Hand an den zwischen den
-öffentlichen Hand Krankenversicherern und den Spitälern vereinbarten Vergütungen fest.
+16 7)
 
-Kantons- und
-Gemeindebeiträge
-
-Art. 18 4)
+Art. 17 8)
 1
-Die Betriebsbeiträge des Kantons und der Gemeinden setzen sich zusammen:
-a) aus den Beiträgen an den anerkannten Fallaufwand der innerhalb des
-beitragsberechtigten Leistungsangebotes erbrachten medizinischen
-Leistungen, für welche die Patienten beziehungsweise deren Kostenträger aufgrund gesetzlicher Vorschriften oder behördlicher Anordnung keinen die betriebswirtschaftlich notwendigen Kosten deckenden Preis bezahlen;
-b) aus den Beiträgen an das Rettungswesen;
-c) aus den Beiträgen an die Lehre und Forschung;
-d) aus den Beiträgen an das Bereitschaftswesen des stationären Bereichs, soweit dieses beitragsberechtigt ist.
+Anteil der
+Die Regierung legt den Anteil der öffentlichen Hand an den zwischen
+öffentlichen Hand den Krankenversicherern und den Spitälern, Kliniken und Geburtshäusern
+vereinbarten oder hoheitlich festgelegten Vergütungen für stationäre
+KVG-Pflichtleistungen fest.
+2
+Der Entscheid der Regierung ist endgültig.
 
-1) Aufgehoben gemäss GRB vom 26. August 2004; B vom 25. Mai 2004; 759;
+1)
 
+Aufgehoben gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+2) Aufgehoben gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+3) Aufgehoben gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+4) Aufgehoben gemäss GRB vom 26. August 2004; B vom 25. Mai 2004; 759;
 GRP 2004/05; 409; mit RB vom 6. Dezember 2004 auf den 1. Januar 2005 in
 Kraft gesetzt
-2) Aufgehoben gemäss Volksbeschluss vom 4. März 2001; siehe FN zum Titel
-3) Fassung gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103; GRP
-2010/2011, 84; mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft
-gesetzt
-4) Fassung der Absätze 1, 3 und 4 sowie Einfügung von Absatz 5 gemäss GRB
-vom 29. August 2005; B vom 24. Mai 2005, 559; GRP 2005/2006, 251; mit RB
-vom 13. Dezember 2005 auf den 1. Januar 2006 in Kraft gesetzt.
+5) Aufgehoben gemäss Volksbeschluss vom 4. März 2001; siehe FN zum Titel
+6) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+7) Aufgehoben gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+8) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
 
 8
 
-1.01.2011
+1.01.2012
 
 Krankenpflegegesetz
 
 506.000
 
-2 1)
-Der Beitrag des Kantons für die medizinischen Leistungen beträgt
-beim Kantonsspital Graubünden 90 Prozent und bei den Regionalspitälern
-85 Prozent der Beiträge an den anerkannten Fallaufwand.
-3
-Für die im Spital behandelten ausserkantonalen Patienten, Halbprivatund Privatpatienten sowie Selbstzahler ist von der Summe der Betriebsbeiträge des Kantons pro Fall ein am anerkannten Fallaufwand des betreffenden Spitals zu bemessender Abzug vorzunehmen. Der Abzug kann
-nach Patientenkategorien differenziert werden. Er beträgt beim Kantonsspital Graubünden maximal 40 Prozent und bei den Regionalspitälern maximal 30 Prozent des anerkannten Fallaufwandes.
-4
-Der Kanton gewährt die Beiträge für die im Rahmen der Leistungsvereinbarung erbrachten medizinischen Leistungen nur, wenn die Strukturqualität gewährleistet ist.
-5
-Die Regierung legt die Anforderungen an die Strukturqualität in den individuellen Leistungsvereinbarungen fest.
-
-Art. 18a 2)
+Art. 18 1)
 1
-Grosser Rat
-Der Grosse Rat legt jährlich im Kantonsbudget fest:
-a) den für die Beitragsbemessung an die Spitäler anerkannten standardisierten Fallaufwand und die dazu gehörende Hospitalisationsrate;
-b) den Gesamtkredit für die Beiträge des Kantons an das Rettungswesen
-der Spitäler und der Spitalregion Mesolcina-Calanca;
-c) den Gesamtkredit für die Beiträge des Kantons an die Spitäler für
-Lehre und Forschung;
-d) unter Berücksichtigung des Beitragssatzes des Kantons an den Investitionen die Abgabesätze gemäss Artikel 18 Absatz 3 auf dem anerkannten Fallaufwand;
-e) den Gesamtkredit für die Beiträge des Kantons an das Bereitschaftswesen der Spitäler.
-2 3)
-Der Gesamtkredit für die Beiträge an das Bereitschaftswesen der
-Spitäler beträgt 35 Prozent der gesamten gemäss Artikel 18 Absatz 3 in
-dem der Beschlussfassung vorangehenden Jahr erfolgten Abzüge..
+Kantons- und
+Die Beiträge des Kantons und der Gemeinden setzen sich zusammen:
+Gemeindea) aus dem Anteil der öffentlichen Hand an den zwischen den Kranken- beiträge
+versicherern und den Spitälern, Kliniken und Geburtshäusern verein- 1. Grundsatz
+barten oder hoheitlich festgelegten Vergütungen für stationäre KVGPflichtleistungen;
+b) aus den Beiträgen an die öffentlichen Spitäler für medizinische Leistungen gemäss Artikel 6a Absatz 2 Litera a, für welche die Patienten
+beziehungsweise deren Versicherer aufgrund gesetzlicher Vorschriften oder eines hoheitlich festgelegten Tarifs keinen die betriebswirtschaftlich notwendigen Kosten deckenden Preis bezahlen;
+c) aus den Beiträgen an die öffentlichen Spitäler für medizinische Leistungen gemäss Artikel 6a Absatz 2 Litera b, für welche die Patienten
+beziehungsweise deren Versicherer aufgrund gesetzlicher Vorschriften oder eines genehmigten beziehungsweise hoheitlich festgelegten
+Tarifs keinen die betriebswirtschaftlich notwendigen Kosten deckenden Preis bezahlen;
+d) aus den Beiträgen an die öffentlichen Spitäler für den Notfall- und
+Krankentransportdienst;
+e) aus den Beiträgen an die Spitäler für die universitäre Lehre und die
+Forschung;
+f) aus den Beiträgen an die öffentlichen akutsomatischen Spitäler für
+gemeinwirtschaftliche Leistungen;
+g) aus den Beiträgen an die öffentlichen psychiatrischen Spitäler für gemeinwirtschaftliche Leistungen;
+h) aus den Beiträgen an private und ausserkantonale Spitäler zur Sicherstellung der Versorgung.
+2
+Beiträge an stationäre Leistungen werden nur ausgerichtet, wenn die stationäre Behandlung medizinisch indiziert ist.
+3
+Die Beiträge für Leistungen gemäss Artikel 6a Absatz 2 Litera a ergeben
+sich aus der Differenz des UVG-, IVG-, MVG-Basisfallwertes zum KVGBasisfallwert im Kanton.
+4
+Die Beiträge für Leistungen gemäss Artikel 6a Absatz 2 Litera b ergeben
+sich aus der Differenz des UVG-, IVG-, MVG-Taxpunktwertes der Spitäler zum KVG-Taxpunktwert im Kanton. Die Regierung kann für die Berechnung der Beiträge den UVG-, IVG-, MVG-Taxpunktwert um
+maximal fünf Prozent kürzen. Der Beitrag für die Tageskliniken der
+öffentlichen psychiatrischen Spitäler beträgt maximal 55 Prozent der
+Pauschalen.
 
-1) Fassung gemäss GRB vom 30. August 2005; B vom 24. Mai 2005, 657; GRP
+1) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
 
-2005/2006, 277; mit RB vom 13. Dezember 2005 auf den 1. Januar 2006 in
-Kraft gesetzt.
-2) Einfügung gemäss GRB vom 26. August 2004; B vom 25. Mai 2004; 759; GRP
-2004/05; 409; mit RB vom 6. Dezember 2004 auf den 1. Januar 2005 in Kraft
-gesetzt
-3) Fassung gemäss GRB vom 29. August 2005; B vom 24. Mai 2005, 559; GRP
-2005/2006, 251; mit RB vom 13. Dezember 2005 auf den 1. Januar 2006 in
-Kraft gesetzt.
-1.01.2011
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+1.01.2012
 
 9
 
 506.000
 
+2. Aufteilung der
 Beiträge
-1. medizinische
-Leistungen
-a. Festlegung
-Fallaufwand
+zwischen Kanton
+und Gemeinden
 
-b. Beitragsbemessung
+Grosser Rat
 
 Krankenpflegegesetz
 
-Art. 18b 1)
+Art. 18a 1)
 1
-Der standardisierte Fallaufwand wird von der Regierung festgelegt. Basis bildet der mit der mittleren Fallschwere standardisierte durchschnittliche Fallaufwand der wirtschaftlichen Spitäler gemäss Kostenrechnung des
-der Beschlussfassung vorangehenden Jahres. Bei der Festlegung berücksichtigt sie die gegenüber dem Basisjahr durch exogene Faktoren und die
-Teuerung verursachten Aufwandsänderungen.
+Der Kanton und die Gemeinden beteiligen sich wie folgt an den Beiträgen gemäss Artikel 18 Absatz 1 Litera a, b, c, d und f:
+a) Kanton
+90 Prozent
+b) Gemeinde
+10 Prozent
 2
-Die Regierung kann für die Festlegung des standardisierten Fallaufwandes den Anstieg des standardisierten durchschnittlichen Fallaufwandes gegenüber dem Vorjahr auf das Zweifache der Teuerung gemäss dem Landesindex der Konsumentenpreise beschränken. Der festgelegte Wert bildet
-die Basis für das Folgejahr.
+Leistungspflichtig für die Beiträge gemäss Artikel 18 Absatz 1 Litera a
+und b sind die Gemeinden der Spitalregion, in welcher die behandelte Person ihren zivilrechtlichen Wohnsitz hat. Für nach KVG versicherte ausländische Arbeitnehmer und deren Angehörige ohne zivilrechtlichen Wohnsitz in der Schweiz sind die Gemeinden der Spitalregion der Aufenthaltsgemeinde des Arbeitnehmers beitragspflichtig.
 3
-Der Grosse Rat kann den standardisierten Fallaufwand zur Festlegung
-des anerkannten standardisierten Fallaufwands um maximal fünf Prozent
-reduzieren.
+Leistungspflichtig für die Beiträge gemäss Artikel 18 Absatz 1 Litera c, d
+und f sind die Gemeinden der betreffenden Spitalregion.
 4
-Auf der Basis des vom Grossen Rat festgelegten anerkannten standardisierten Fallaufwands wird unter Anwendung der mittleren Fallschwere der
-anerkannte Fallaufwand für jedes Spital einzeln berechnet.
-Art. 18c 2)
-1
-Die Regierung legt den Deckungsgrad der Beiträge des Kantons und der
-Gemeinden am anerkannten Fallaufwand der Spitäler fest. Sie orientiert
-sich dabei am durch andere Spitäler erreichten Deckungsgrad der übrigen
-Kostenträger an den anrechenbaren Kosten.
-2
-Die Regierung legt das System zur Ermittlung der mittleren Fallschwere
-fest.
-3
-Wird die Hospitalisationsrate gemäss Art. 18a lit. a überschritten, sind
-die Leistungsbeiträge an das Spital der betreffenden Spitalregion für die
-darüber liegenden Fälle durch die Regierung degressiv festzulegen. Ein
-Leistungsbeitrag entfällt, wenn die festgelegte Hospitalisationsrate um
-mehr als 15 Prozent überschritten wird.
-4
-Bei unvollständigen, fehlerhaften oder verspätet eingereichten Daten der
-Spitäler zur Berechnung der Betriebsbeiträge können die Beiträge des
-Kantons durch die Regierung um maximal 20 Prozent gekürzt werden.
+Zu 100 Prozent zu Lasten des Kantons gehen die Beiträge gemäss Artikel 18 Absatz 1 Litera e, g und h sowie die Beiträge gemäss Artikel 18
+Absatz 1 Litera a für Personen des Asylbereichs, soweit sie sich in einer
+Kollektivunterkunft aufhalten und keine Erwerbstätigkeit ausüben.
+Art. 18b 2)
+Der Grosse Rat legt jährlich im Budget abschliessend fest:
+a) den Gesamtkredit für den Anteil des Kantons an den Beiträgen des
+Kantons und der Gemeinden an den Notfall- und Krankentransportdienst der öffentlichen Spitäler und der Spitalregion Mesolcina-Calanca;
+b) den Gesamtkredit für die Beiträge des Kantons an die Spitäler für die
+universitäre Lehre und die Forschung;
+c) den Gesamtkredit für den Anteil des Kantons an den Beiträgen des
+Kantons und der Gemeinden an die öffentlichen Spitäler für gemeinwirtschaftliche Leistungen;
+d) den Gesamtkredit für die Beiträge des Kantons an private und ausserkantonale Spitäler zur Sicherstellung der Versorgung.
 
-1) Einfügung gemäss GRB vom 26. August 2004; B vom 25. Mai 2004; 759; GRP
+1) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
 
-2004/05; 409; mit RB vom 6. Dezember 2004 auf den 1. Januar 2005 in Kraft
-gesetzt
-2) Einfügung gemäss GRB vom 26. August 2004; B vom 25. Mai 2004; 759; GRP
-2004/05; 409; mit RB vom 6. Dezember 2004 auf den 1. Januar 2005 in Kraft
-gesetzt
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+2) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
 
 10
 
-1.01.2011
+1.01.2012
 
 Krankenpflegegesetz
 
 506.000
 
-Art. 18d 1)
-Die Regierung teilt den Gesamtkredit für das Rettungswesen unter Be- 2. Rettungsrücksichtigung des Rettungskonzepts, des Kostendeckungsgrades bei wirt- wesen
-schaftlicher Führung und angemessener Ausgestaltung und Organisation
-des Rettungsdienstes auf die Spitäler und auf die Spitalregion MesolcinaCalanca auf.
-Art. 18e 2)
-Die Regierung teilt den Gesamtkredit für die Lehre und Forschung insbe- 3. Lehre und
-sondere unter Berücksichtigung des individuellen Leistungsauftrages, der Forschung
-gemäss Artikel 7 der Verordnung über die Kostenermittlung und die Leistungserfassung durch Spitäler und Pflegeheime in der Krankenversicherung (VKL) ausgewiesenen Kosten und Leistungen sowie der Stellenzahl
-des Vorjahres auf die einzelnen Spitäler auf.
-Art. 18f 3)
-Die Regierung teilt den Gesamtkredit für das Bereitschaftswesen der Spi- 4. Bereitschaftstäler insbesondere unter Berücksichtigung des Angebotes mit Beitragsbe- wesen
-rechtigung für das Bereitschaftswesen des stationären Bereichs und der
-Einnahmen aus der Behandlung von Halbprivat- und Privatpatienten sowie Selbstzahlern auf die einzelnen Spitäler auf.
-Art. 18g 4)
-Der Kanton übernimmt 100 Prozent vom Defizit der engeren Betriebs- Psychiatrische
-Dienste
-rechnung der Psychiatrischen Dienste Graubünden.
-Art. 19
-Die Trägerschaften übernehmen zusammen mit den Gemeinden das nach Leistungen der
-Abzug der kantonalen Beiträge verbleibende Defizit der Gesamtrechnung Trägerschaften
-und der
-ihres Regionalspitals. Die Aufteilung erfolgt nach einem von den Träger- Gemeinden
-schaften und den Gemeinden zu bestimmenden Schlüssel.
+Art. 18c 1)
+Die Regierung teilt den Gesamtkredit für den Anteil des Kantons an den Notfall- und
+Beiträgen des Kantons und der Gemeinden für den Notfall- und Kranken- Krankentransport
+transportdienst unter Berücksichtigung des Rettungskonzepts sowie des
+Kostendeckungsgrades bei wirtschaftlicher Führung und angemessener
+Ausgestaltung und Organisation des Rettungsdienstes auf die Spitäler und
+auf die Spitalregion Mesolcina-Calanca auf.
+Art. 18d 2)
+Die Regierung teilt den Gesamtkredit für die Beiträge des Kantons für die Universitäre
+und
+universitäre Lehre und die Forschung wie folgt auf die einzelnen Spitäler Lehre
+Forschung
+auf:
+a) innerkantonale Spitäler: insbesondere unter Berücksichtigung der
+Leistungsvereinbarung, der ausgewiesenen Kosten und Leistungen sowie der Stellenzahl des Vorjahres;
+b) ausserkantonale Spitäler: gemäss interkantonaler Vereinbarung.
+Art. 18e 3)
+1
+Die Regierung teilt den Gesamtkredit für den Anteil des Kantons an den GemeinwirtBeiträgen des Kantons und der Gemeinden für gemeinwirtschaftliche schaftliche
+Leistungen
+Leistungen unter Berücksichtigung der Leistungsvereinbarungen, der bei
+wirtschaftlicher Führung ungedeckten Kosten der gemeinwirtschaftlichen
+Leistungen sowie der Einnahmen aus der Behandlung von Halbprivatund Privatpatienten und von Selbstzahlern auf die einzelnen Spitäler auf.
+2
+Als gemeinwirtschaftliche Leistungen gelten insbesondere die Aufwendungen für:
+a) Vorhalteleistungen;
+b) Palliativpflege;
+c) Prävention;
+d) Sozialdienst;
+e) Spitalseelsorge;
+f) Epidemievorsorge;
+g) Rechtsmedizin;
+h) Betrieb eines geschützten Spitals;
+1) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
 
-1) Einfügung gemäss GRB vom 26. August 2004; B vom 25. Mai 2004; 759; GRP
-
-2004/05; 409; mit RB vom 6. Dezember 2004 auf den 1. Januar 2005 in Kraft
-gesetzt
-2) Einfügung gemäss GRB vom 26. August 2004; B vom 25. Mai 2004; 759; GRP
-2004/05; 409; mit RB vom 6. Dezember 2004 auf den 1. Januar 2005 in Kraft
-gesetzt
-3) Fassung gemäss GRB vom 29. August 2005; B vom 24. Mai 2005, 559; GRP
-2005/2006, 251; mit RB vom 13. Dezember 2005 auf den 1. Januar 2006 in
-Kraft gesetzt.
-4) Einfügung gemäss GRB vom 26. August 2004; B vom 25. Mai 2004; 759; GRP
-2004/05; 409; mit RB vom 6. Dezember 2004 auf den 1. Januar 2005 in Kraft
-gesetzt
-1.01.2011
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+2) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+3) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+1.01.2012
 
 11
 
 506.000
 
 Krankenpflegegesetz
+i)
 
-IV.
+Beitragskürzungen
 
-Zuständigkeit
-a) Gemeinden
+Tarifgenehmigung
 
-b) Kanton
+medizinische Vorsorge für Notlagen und Katastrophen.
 
-Beiträge an Angebote für die stationäre Pflege und
-Betreuung von Langzeitpatienten und betagten
-Personen 1)
-
-Art. 20 2)
-1 3)
-Die Gemeinden sorgen für ein ausreichendes Angebot für die teilstationäre und die stationäre Pflege und Betreuung von Langzeitpatienten und
-betagten Personen.
-2
-Sie erstellen eine regional abgestimmte Bedarfsplanung.
-3 4)
-Die Regierung kann nach Anhören der Gemeinden Planungsregionen
-bezeichnen.
-4 5)
-Sie kann die Aufnahme einer Institution auf die Pflegeheimliste von
-der Zustimmung der Gemeinden der Planungsregion abhängig machen.
-5 6)
-Die Aufnahme von Personen mit ausserkantonalem Wohnsitz setzt
-eine Kostengutsprache des Wohnsitzkantons und/oder der Wohnsitzgemeinde voraus.
-Art. 20a 7)
+Art. 18f 1)
 1
-Die kantonalen Psychiatrischen Kliniken sind für die Pflege und Betreuung von Psychogeriatriepatienten zuständig, sofern dies Art und Schwere
-ihrer Erkrankung und Behinderung erfordern.
+Die Regierung kann die Beiträge des Kantons an ein Spital für den Notfall- und Krankentransport, die universitäre Lehre und die Forschung sowie für gemeinwirtschaftliche Leistungen kürzen, wenn:
+a) die Leistungen vom Spital nicht gemäss den der Betriebsbewilligung
+zu Grunde gelegten Anforderungen an die Strukturqualität erbracht
+werden;
+b) die Kosten- und Leistungsdaten vom Spital unvollständig, fehlerhaft
+oder verspätet eingereicht werden;
+c) die von der Regierung erlassenen Vorschriften über die Betriebsführung und Rechnungslegung vom Spital nicht eingehalten werden;
+d) die von der Regierung festgelegte Anzahl Ausbildungsplätze für Gesundheits- und Sozialberufe vom Spital nicht zur Verfügung gestellt
+wird.
 2
-Sie leisten Unterstützung bei der klinikexternen Betreuung von pflegebedürftigen Personen mit psychischen Störungen.
+Die Kürzung darf pro Einwohner der Spitalregion nicht mehr als 50
+Franken betragen.
+Art. 18g 2)
+Die der Regierung zur Genehmigung vorgelegten Tarifverträge haben
+zusätzlich zu den vom Bund vorgegebenen Anforderungen zu beinhalten:
+a) geeignete Mechanismen zur Verhinderung nicht gerechtfertigter Mengenausweitung;
+b) datenschutzrechtlich konforme Regelung der Weitergabe von Patientendaten an die Krankenversicherer;
+c) Korrekturmechanismus bei ungenügender Kodierungsqualität.
+2
+Die Pauschalen haben dem durchschnittlichen Fallaufwand der wirtschaftlichen Spitäler, Kliniken und Geburtshäuser in der notwendigen
+Qualität zu entsprechen.
+3
+Der Basispreis ist für alle Spitäler, Kliniken und Geburtshäuser im Kanton grundsätzlich einheitlich zu vereinbaren.
+1
 
-1) Fassung gemäss GRB vom 13. Juni 2007; B vom 20. März 2007, 2291; GRP
+1) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
 
-2006/2007, 1232; mit RB vom 11. Dezember 2007 auf den 1. Januar 2008 in
-Kraft gesetzt.
-2) Fassung gemäss Volksbeschluss vom 4. März 2001; siehe FN zum Titel
-3) Fassung gemäss GRB vom 13. Juni 2007; B vom 20. März 2007, 2291; GRP
-2006/2007, 1232; mit RB vom 11. Dezember 2007 auf den 1. Januar 2008 in
-Kraft gesetzt.
-4) Fassung gemäss GRB vom 13. Juni 2007; B vom 20. März 2007, 2291; GRP
-2006/2007, 1232; mit RB vom 11. Dezember 2007 auf den 1. Januar 2008 in
-Kraft gesetzt.
-5) Einfügung gemäss GRB vom 13. Juni 2007; B vom 20. März 2007, 2291; GRP
-2006/2007, 1232; mit RB vom 11. Dezember 2007 auf den 1. Januar 2008 in
-Kraft gesetzt.
-6) Einfügung gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103; GRP
-2010/2011, 84; mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft
-gesetzt
-7) Einfügung gemäss Volksbeschluss vom 4. März 2001; siehe FN zum Titel
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+2) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
 
 12
 
-1.01.2011
+1.01.2012
 
 Krankenpflegegesetz
 
 506.000
 
-Art. 21 1)
-Der Kanton und die Gemeinden gewähren der Planungsregion für jedes Investitionsin Übereinstimmung mit der kantonalen Rahmenplanung zusätzlich ge- beiträge
+Art. 18h 1)
+Der Kanton kann durch die Tarifverträge nicht abgedeckte betriebswirt- Innovationsschaftlich notwendige Mehrkosten neuer wissenschaftlich allgemein aner- beiträge
+kannter stationärer Untersuchungs- und Behandlungsmethoden während
+maximal zwei Jahren finanzieren.
+Art.
+
+19 2)
+
+IV.
+
+Beiträge an Angebote für die stationäre Pflege und
+Betreuung von Langzeitpatienten und betagten
+Personen 3)
+
+Art. 20 4)
+1 5)
+Die Gemeinden sorgen für ein ausreichendes Angebot für die teilstatio- Zuständigkeit
+näre und die stationäre Pflege und Betreuung von Langzeitpatienten und a) Gemeinden
+betagten Personen.
+2
+Sie erstellen eine regional abgestimmte Bedarfsplanung.
+3 6)
+Die Regierung kann nach Anhören der Gemeinden Planungsregionen
+bezeichnen.
+4 7)
+Sie kann die Aufnahme einer Institution auf die Pflegeheimliste von
+der Zustimmung der Gemeinden der Planungsregion abhängig machen.
+
+1) Einfügung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+2) Aufgehoben gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+3) Fassung gemäss GRB vom 13. Juni 2007; B vom 20. März 2007, 2291; GRP
+2006/2007, 1232; mit RB vom 11. Dezember 2007 auf den 1. Januar 2008 in
+Kraft gesetzt.
+4) Fassung gemäss Volksbeschluss vom 4. März 2001; siehe FN zum Titel
+5) Fassung gemäss GRB vom 13. Juni 2007; B vom 20. März 2007, 2291; GRP
+2006/2007, 1232; mit RB vom 11. Dezember 2007 auf den 1. Januar 2008 in
+Kraft gesetzt.
+6) Fassung gemäss GRB vom 13. Juni 2007; B vom 20. März 2007, 2291; GRP
+2006/2007, 1232; mit RB vom 11. Dezember 2007 auf den 1. Januar 2008 in
+Kraft gesetzt.
+7) Einfügung gemäss GRB vom 13. Juni 2007; B vom 20. März 2007, 2291; GRP
+2006/2007, 1232; mit RB vom 11. Dezember 2007 auf den 1. Januar 2008 in
+Kraft gesetzt.
+1.01.2012
+
+13
+
+506.000
+
+Krankenpflegegesetz
+5 1)
+Die Aufnahme von Personen mit ausserkantonalem Wohnsitz setzt
+eine Kostengutsprache des Wohnsitzkantons und/oder der Wohnsitzgemeinde voraus.
+
+b) Kanton
+
+Investitionsbeiträge
 a) Grundsatz
-schaffene Pflegebett je folgenden Investitionsbeitrag:
 und Höhe
+
+b) Beitragsvoraussetzungen
+
+Art. 20a 2)
+1
+Die kantonalen Psychiatrischen Kliniken sind für die Pflege und Betreuung von Psychogeriatriepatienten zuständig, sofern dies Art und Schwere
+ihrer Erkrankung und Behinderung erfordern.
+2
+Sie leisten Unterstützung bei der klinikexternen Betreuung von pflegebedürftigen Personen mit psychischen Störungen.
+Art. 21 3)
+1
+Der Kanton und die Gemeinden gewähren der Planungsregion für jedes
+in Übereinstimmung mit der kantonalen Rahmenplanung zusätzlich geschaffene Pflegebett je folgenden Investitionsbeitrag:
 a) Alters- und Pflegeheime
 160 000 Franken;
 b) Pflegegruppen
@@ -667,47 +739,53 @@ der Kanton und die Gemeinden für jedes in Übereinstimmung mit der
 kantonalen Rahmenplanung zusätzlich geschaffene Zimmer in Alters- und
 Pflegeheimen bis zu einem maximalen Anteil an Einbettzimmern von 90
 Prozent einen Investitionsbeitrag von je 120 000 Franken.
-4 2)
+4 4)
 Die Regierung kann die Investitionsbeiträge der Teuerung anpassen.
+Art. 21a 5)
 1
-
-Art. 21a 3)
-1
-Voraussetzung für die Gewährung von Beiträgen ist die Anerkennung des b) Beitragsvoraussetzungen
+Voraussetzung für die Gewährung von Beiträgen ist die Anerkennung des
 Angebotes durch die Regierung.
 2
 Die Anerkennung wird gewährt wenn,
 a) das Angebot der kantonalen Rahmenplanung entspricht;
-b) das Projekt eine zweckmässige Pflege und Betreuung gewährleistet
+
+1) Einfügung gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103; GRP
+
+2010/2011, 84; mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft
+gesetzt
+2) Einfügung gemäss Volksbeschluss vom 4. März 2001; siehe FN zum Titel
+3) Fassung gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103; GRP
+2010/2011, 84; mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft
+gesetzt
+4) Fassung gemäss GRB vom 13. Juni 2007; B vom 20. März 2007, 2291; GRP
+2006/2007, 1232; mit RB vom 11. Dezember 2007 auf den 1. Januar 2008 in
+Kraft gesetzt.
+5) Einfügung gemäss Volksbeschluss vom 4. März 2001; siehe FN zum Titel
+
+14
+
+1.01.2012
+
+Krankenpflegegesetz
+b)
+c)
+d)
+
+506.000
+
+das Projekt eine zweckmässige Pflege und Betreuung gewährleistet
 und baulich einwandfrei ist;
-c) bei Pflegegruppen die Unterstützung durch ein Alters- und Pflegeheim oder durch einen Dienst der häuslichen Pflege und Betreuung
+bei Pflegegruppen die Unterstützung durch ein Alters- und Pflegeheim oder durch einen Dienst der häuslichen Pflege und Betreuung
 sichergestellt ist;
-d) eine zweckmässige und wirtschaftliche Betriebsführung gewährleistet
+eine zweckmässige und wirtschaftliche Betriebsführung gewährleistet
 ist.
-Art. 21b 4)
+
+Art. 21b 1)
 1
 Die Regierung legt für die auf der Pflegeheimliste aufgeführten Alters- Kosten und
 und Pflegeheime und Pflegegruppen nach Leistungsumfang abgestuft die Kostenbeteiligung der
 anerkannten Kosten und die maximale Kostenbeteiligung der Bewohner Bewohner
 fest für:
-1) Fassung gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103; GRP
-
-2010/2011, 84; mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft
-gesetzt
-2) Fassung gemäss GRB vom 13. Juni 2007; B vom 20. März 2007, 2291; GRP
-2006/2007, 1232; mit RB vom 11. Dezember 2007 auf den 1. Januar 2008 in
-Kraft gesetzt.
-3) Einfügung gemäss Volksbeschluss vom 4. März 2001; siehe FN zum Titel
-4) Fassung gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103; GRP
-2010/2011, 84; mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft
-gesetzt
-1.01.2011
-
-13
-
-506.000
-
-Krankenpflegegesetz
 a) Pensionskosten;
 b) Instandsetzungs- und Erneuerungskosten;
 c) Betreuungskosten;
@@ -725,18 +803,29 @@ massgebend.
 4
 Die beitragsberechtigten Alters- und Pflegeheime und Pflegegruppen
 haben ihre Tarife derart anzusetzen, dass die gemäss Vorgabe der Regierung maximal zulässigen Reserven nicht überschritten werden.
-
-Betriebsbeiträge
-der öffentlichen
-Hand
-
-Art. 21c 1)
+Art. 21c 2)
 1
-Der Kanton und die Gemeinden gewähren den auf der Pflegeheimliste
-aufgeführten Alters- und Pflegeheimen und Pflegegruppen leistungsbezogene Beiträge an:
+Der Kanton und die Gemeinden gewähren den auf der Pflegeheimliste Betriebsbeiträge
+öffentlichen
+aufgeführten Alters- und Pflegeheimen und Pflegegruppen leistungsbezo- der
+Hand
+gene Beiträge an:
 a) die Pflegeleistungen;
 b) die Leistungen der Akut- und Übergangspflege.
-2
+1) Fassung gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103; GRP
+
+2010/2011, 84; mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft
+gesetzt
+2) Fassung gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103; GRP
+2010/2011, 84; mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft
+gesetzt
+1.01.2012
+
+15
+
+506.000
+
+Krankenpflegegesetz
 Der Beitrag des Kantons und der Gemeinden beträgt 25 Prozent beziehungsweise 75 Prozent der nicht durch die obligatorische Krankenpflegeversicherung und die maximale Kostenbeteiligung der Bewohner gedeckten anerkannten Pflegekosten.
 3
 Bei einem Aufenthalt in einem ausserkantonalen Alters- und Pflegeheim
@@ -749,20 +838,6 @@ in das Alters- und Pflegeheim oder die Pflegegruppe seinen zivilrechtlichen Wohn
 in den letzten zehn Jahren vor Eintritt in das Alters- und Pflegeheim oder
 in die Pflegegruppe Wohnsitz hatte, haben sich anteilmässig am Beitrag
 zu beteiligen.
-
-1) Fassung gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103; GRP
-
-2010/2011, 84; mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft
-gesetzt
-
-14
-
-1.01.2011
-
-Krankenpflegegesetz
-
-506.000
-
 5
 Kann eine im Anschluss an einen Spitalaufenthalt der stationären Pflege
 und Betreuung bedürftige Person vom behandelnden Spital nicht an einen
@@ -771,21 +846,47 @@ Wohnsitzgemeinde dem Spital den Differenzbeitrag zwischen dem vom
 Krankenversicherer geleisteten Beitrag und den von der Regierung für die
 oberste Pflegebedarfsstufe anerkannten Kosten gemäss Art. 21b Abs. 1 lit
 a bis d zu leisten.
+2
+
+Innovationsbeiträge
+
+Beiträge an
+Organisationen
 
 Art. 21d 1)
-Der Kanton kann neue Modelle für die ambulante, teilstationäre und sta- Innovationstionäre Pflege und Betreuung von Langzeitpatienten und von betagten beiträge
+Der Kanton kann neue Modelle für die ambulante, teilstationäre und stationäre Pflege und Betreuung von Langzeitpatienten und von betagten
 Personen während einer befristeten Versuchsphase finanzieren, sofern eine
 qualifizierte Wirkungsbeurteilung gewährleistet ist.
 Art. 21e 2)
 1
-Der Kanton kann in Berücksichtigung des öffentlichen Interesses kanto- Beiträge an
-nalen oder regional tätigen gemeinnützigen privaten Organisationen Bei- Organisationen
-träge zur Förderung der Altershilfe gewähren.
+Der Kanton kann in Berücksichtigung des öffentlichen Interesses kantonalen oder regional tätigen gemeinnützigen privaten Organisationen Beiträge zur Förderung der Altershilfe gewähren.
+
 Art. 21f 3)
-Die Regierung legt den Anteil der öffentlichen Hand an den zwischen den Anteil der
-Krankenversicherern und den Alters- und Pflegeheimen und Pflegegrup- öffentlichen Hand
-pen vereinbarten Vergütungen der Leistungen der Akut- und Übergangspflege fest.
-Art. 21g 4)
+1
+Anteil der
+Die Regierung legt den Anteil der öffentlichen Hand an den zwischen
+öffentlichen Hand den Krankenversicherern und den Alters- und Pflegeheimen und Pflegegruppen vereinbarten oder hoheitlich festgelegten Vergütungen der
+Leistungen der Akut- und Übergangspflege fest.
+1) Einfügung gemäss Volksbeschluss vom 4. März 2001; siehe FN zum Titel
+2) Einfügung gemäss Volksbeschluss vom 4. März 2001; siehe FN zum Titel
+3) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+
+16
+
+1.01.2012
+
+Krankenpflegegesetz
+
+2
+
+506.000
+
+Der Entscheid der Regierung ist endgültig.
+
+Art. 21g 1)
 Die Beiträge des Kantons können um 5 bis 30 Prozent gekürzt werden, Beitragskürzung
 wenn:
 a) die Leistungen nicht gemäss den von der Regierung vorgegebenen
@@ -794,138 +895,140 @@ b) die Kosten- und Leistungsdaten unvollständig, fehlerhaft oder
 verspätet eingereicht werden;
 c) den pflege- und betreuungsbedürftigen Personen höhere als die von
 der Regierung festgelegten maximalen Kostenbeteiligungen in Rechnung gestellt werden;
-1) Einfügung gemäss Volksbeschluss vom 4. März 2001; siehe FN zum Titel
-2) Einfügung gemäss Volksbeschluss vom 4. März 2001; siehe FN zum Titel
-3) Einfügung gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103; GRP
+d) die den pflege- und betreuungsbedürftigen Personen in Rechnung gestellten Tarife zu einer Überschreitung der gemäss Vorgabe der Regierung maximal zulässigen Reserven führen;
+e) die von der Regierung erlassenen Vorschriften über die Betriebsführung und Rechnungslegung nicht eingehalten werden;
+f) die von der Regierung festgelegte Anzahl Ausbildungsplätze für Gesundheits- und Sozialberufe nicht zur Verfügung gestellt wird;
+g) Personen mit ausserkantonalem Wohnsitz ohne Kostengutsprache
+aufgenommen werden.
+
+V.
+
+Ausbildungsplätze für Schulen des Gesundheits- und
+Sozialwesens 2)
+
+Art. 22 3)
+1 4)
+Die beitragsberechtigten Leistungserbringer des Gesundheits- und So- Ausbildungszialwesens sind verpflichtet, innerkantonalen und im Interesse des Kan- plätze
+tons liegenden ausserkantonalen Ausbildungsstätten eine dem Mitarbeitendenbestand angemessene Anzahl Ausbildungsplätze für Gesundheitsund Sozialberufe zur Verfügung zu stellen.
+
+1) Einfügung gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103; GRP
 
 2010/2011, 84; mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft
 gesetzt
-4) Einfügung gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103; GRP
+2) Fassung gemäss Art. 25 Ziff. 2 des Gesetzes über Ausbildungsstätten im Gesundheits- und Sozialwesen
+3) Fassung gemäss Art. 25 Ziff. 2 des Gesetzes über Ausbildungsstätten im Gesundheits- und Sozialwesen
+4) Fassung gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103; GRP
 2010/2011, 84; mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft
 gesetzt
-1.01.2011
+1.01.2012
 
-15
+17
 
 506.000
 
 Krankenpflegegesetz
-d)
-e)
-f)
-g)
-
-V.
-
-Ausbildungsplätze
-
-Beitragskürzung,
--verweigerung
-und –rückforderung
-
-die den pflege- und betreuungsbedürftigen Personen in Rechnung gestellten Tarife zu einer Überschreitung der gemäss Vorgabe der Regierung maximal zulässigen Reserven führen;
-die von der Regierung erlassenen Vorschriften über die Betriebsführung und Rechnungslegung nicht eingehalten werden;
-die von der Regierung festgelegte Anzahl Ausbildungsplätze für Gesundheits- und Sozialberufe nicht zur Verfügung gestellt wird;
-Personen mit ausserkantonalem Wohnsitz ohne Kostengutsprache
-aufgenommen werden.
-
-Ausbildungsplätze für Schulen des Gesundheits- und
-Sozialwesens 1)
-
-Art. 22 2)
-1 3)
-Die beitragsberechtigten Leistungserbringer des Gesundheits- und
-Sozialwesens sind verpflichtet, innerkantonalen und im Interesse des Kantons liegenden ausserkantonalen Ausbildungsstätten eine dem Mitarbeitendenbestand angemessene Anzahl Ausbildungsplätze für Gesundheitsund Sozialberufe zur Verfügung zu stellen.
-2
-Die Regierung kann die Anzahl der Ausbildungsplätze pro Ausbildungsbetrieb festlegen. Sie legt die Anforderungen an die Ausbildungsplätze
-fest.
-Art. 23 4)
-Beitragsberechtigten Leistungserbringern des Gesundheitswesens, welche
-die von der Regierung festgelegten Anforderungen an Ausbildungsplätze
-nicht erfüllen oder nicht die von der Regierung festgelegte Anzahl Ausbildungsplätze zur Verfügung stellen, können die Betriebs- und die Investitionsbeiträge des Kantons gekürzt oder verweigert werden. Beiträge können
-nicht zurückgefordert werden.
-
-1) Fassung gemäss Art. 25 Ziff. 2 des Gesetzes über Ausbildungsstätten im Ge-
-
-sundheits- und Sozialwesen
-2) Fassung gemäss Art. 25 Ziff. 2 des Gesetzes über Ausbildungsstätten im Ge-
-
-sundheits- und Sozialwesen
-3) Fassung gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103; GRP
-
-2010/2011, 84; mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft
-gesetzt
-4) Fassung gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103; GRP
-2010/2011, 84; mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft
-gesetzt
-
-16
-
-1.01.2011
-
-Krankenpflegegesetz
-
-Art. 24 1)
-Die Arbeitsleistungen der Auszubildenden sind in der Regel abzugelten.
-2
-Die Regierung kann das System und die Höhe der Abgeltung festlegen.
-1
+2 1)
+Die Regierung kann die Anzahl der Ausbildungsplätze pro Ausbildungsbetrieb festlegen.
 
 Art.
 
-25 – 25bis 2)
+Abgeltung der
+Arbeitsleistung
+
+Mitspracherecht 7)
+
+23 2)
+
+Art. 24 3)
+1 4)
+Die Arbeitsleistungen der Auszubildenden sind in der Regel von den
+Institutionen abzugelten.
+2
+Die Regierung kann das System und die Höhe der Abgeltung festlegen.
+3 5)
+Werden die Arbeitsleistungen statt durch die Institution durch Lohnzahlungen der Schule abgegolten, wird die von der Institution zu leistende
+Abgeltung mit den Beiträgen des Kantons an die Institution verrechnet.
+Art.
+
+25 – 25bis 6)
 
 VI.
 
 Aufsicht über Institutionen
 
+Art. 26
+1 8)
+Die Trägerschaften der öffentlichen akutsomatischen Spitäler haben
+den Gemeinden ihrer Spitalregion ein angemessenes Mitspracherecht
+einzuräumen.
+
+1)
+
+Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+2) Aufgehoben gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+3) Fassung gemäss Art. 25 Ziff. 2 des Gesetzes über Ausbildungsstätten im Gesundheits- und Sozialwesen
+4) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+5) Einfügung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+6) Aufgehoben gemäss Art. 25 Ziff. 2 des Gesetzes über Ausbildungsstätten im
+Gesundheits- und Sozialwesen
+7) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+8) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+
+18
+
+1.01.2012
+
+Krankenpflegegesetz
+
+2
+3
+
 506.000
 
-Abgeltung der
-Arbeitsleistung
+… 1)
+... 2)
 
-Art. 26
-1 3)
-Die beitragsberechtigten Leistungserbringer unterstehen den Bestim- Aufsicht,
-mungen dieses Gesetzes und, wenn sie sich auf Kantonsgebiet befinden, Mitspracherecht
-der Aufsicht des zuständigen Amtes.
-2
-… 4)
-3 5)
-Die Trägerschaften der Regionalspitäler und des Kantonsspitals Graubünden haben dem Kanton auf Verlangen Einsitz mit beratender Stimme
-in den Sitzungen ihrer Organe zu gewähren.
-Art. 27 6)
-1
+Art. 27 3)
 Die Regierung kann Vorschriften über die Betriebsführung, die Rech- Betriebsführung
 Rechnungsnungslegung, die Tarifgestaltung, die Stellen- und Einreihungspläne sowie und
 legung
 über die Anstellungsbedingungen für das Personal der beitragsberechtigten Leistungserbringer erlassen. Sie kann die Bücher jederzeit überprüfen,
 durch das zuständige Amt Einsicht in die Belege nehmen lassen und die
 Betriebsführung kontrollieren sowie auf Grund der Erhebungen Vergleiche zwischen den einzelnen Leistungserbringern anstellen.
-2
-Sie erlässt Vorgaben über die maximale Höhe der Reserven der beitragsberechtigten Leistungserbringer.
-1) Fassung gemäss Art. 25 Ziff. 2 des Gesetzes über Ausbildungsstätten im Ge-
+2 4)
+Sie erlässt Vorgaben über die maximale Höhe der Reserven der
+beitragsberechtigten Alters- und Pflegeheime, Dienste der häuslichen
+Pflege und Betreuung und Dienste der Mütter- und Väterberatung.
+1
 
-sundheits- und Sozialwesen
-2) Aufgehoben gemäss Art. 25 Ziff. 2 des Gesetzes über Ausbildungsstätten im
+1) Aufgehoben gemäss GRB vom 29. August 2005; B vom 24. Mai 2005, 559;
 
-Gesundheits- und Sozialwesen
-3) Fassung gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103; GRP
-
-2010/2011, 84; mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft
-gesetzt
-4) Aufgehoben gemäss GRB vom 29. August 2005; B vom 24. Mai 2005, 559;
 GRP 2005/2006, 251; mit RB vom 13. Dezember 2005 auf den 1. Januar 2006
 in Kraft gesetzt.
-5) Fassung gemäss GRB vom 29. August 2005; B vom 24. Mai 2005, 559; GRP
-2005/2006, 251; mit RB vom 13. Dezember 2005 auf den 1. Januar 2006 in
-Kraft gesetzt.
-6) Fassung gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103; GRP
+2) Aufgehoben gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+3) Fassung gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103; GRP
 2010/2011, 84; mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft
 gesetzt
-1.01.2011
+4) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+1.01.2012
 
-17
+19
 
 506.000
 
@@ -943,9 +1046,8 @@ Art.
 
 29 – 30 2)
 
-VIII. Beiträge an die Dienste der häuslichen Pflege und
-Betreuung sowie an die anerkannten Pflegefachpersonen 3)
-Zuständigkeit 1
+VIII. Beiträge an die Dienste der häuslichen Pflege und Betreuung sowie an die anerkannten Pflegefachpersonen 3)
+Zuständigkeit
 
 Art. 31
 1 4)
@@ -961,7 +1063,9 @@ Die Absätze 2 und 3 von Artikel 20 gelten sinngemäss.
 Art. 31a 8)
 Anteil der
 Die Regierung legt den Anteil der öffentlichen Hand an den zwischen den
-öffentlichen Hand Krankenversicherern und den Diensten der häuslichen Pflege und Betreuung und den Pflegefachpersonen vereinbarten Vergütungen der Leistungen der Akut- und Übergangspflege fest.
+öffentlichen Hand Krankenversicherern und den Diensten der häuslichen Pflege und Betreuung und den Pflegefachpersonen vereinbarten oder hoheitlich festgelegten
+Vergütungen der Leistungen der Akut- und Übergangspflege fest.
+
 1) Aufgehoben mit Volksbeschluss vom 24. September 1989; siehe FN zu Art. 20
 2) Aufgehoben gemäss Volksbeschluss vom 30. November 2003; tritt am 1. Januar
 
@@ -982,19 +1086,20 @@ in Kraft gesetzt.
 7) Aufgehoben gemäss GRB vom 26. August 2004; B vom 25. Mai 2004; 759;
 GRP 2004/05; 409; mit RB vom 6. Dezember 2004 auf den 1. Januar 2005 in
 Kraft gesetzt
-8) Fassung gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103; GRP
-2010/2011, 84; mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft
-gesetzt
+8) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
 
-18
+20
 
-1.01.2011
+1.01.2012
 
 Krankenpflegegesetz
 
 506.000
 
 Art. 31b 1)
+1
 Die Regierung legt für die Dienste der häuslichen Pflege und Betreuung Kosten und
 und die anerkannten Pflegefachpersonen die anerkannten Kosten und die Kostenbeteiligung der
 maximale Kostenbeteiligung der Klienten fest für:
@@ -1013,8 +1118,6 @@ den Pflegekosten sind 50 Prozent des nach Bundesrecht maximal zulässigen Betrag
 Die beitragsberechtigten Dienste der häuslichen Pflege und Betreuung
 haben die Kostenbeteiligungen der Klienten derart anzusetzen, dass die
 gemäss Vorgabe der Regierung maximal zulässigen Reserven nicht überschritten werden.
-1
-
 Art. 31c 2)
 1
 Der Kanton und die Gemeinden gewähren den Diensten der häuslichen Beiträge
@@ -1040,9 +1143,9 @@ gesetzt
 2) Fassung gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103; GRP
 2010/2011, 84; mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft
 gesetzt
-1.01.2011
+1.01.2012
 
-19
+21
 
 506.000
 
@@ -1102,9 +1205,9 @@ gesetzt
 2006/2007, 1232; mit RB vom 11. Dezember 2007 auf den 1. Januar 2008 in
 Kraft gesetzt.
 
-20
+22
 
-1.01.2011
+1.01.2012
 
 Krankenpflegegesetz
 a)
@@ -1159,9 +1262,9 @@ gesetzt
 6) Einfügung gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103; GRP
 2010/2011, 84; mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft
 gesetzt
-1.01.2011
+1.01.2012
 
-21
+23
 
 506.000
 
@@ -1216,9 +1319,9 @@ gesetzt
 2010/2011, 84; mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft
 gesetzt
 
-22
+24
 
-1.01.2011
+1.01.2012
 
 Krankenpflegegesetz
 c)
@@ -1257,10 +1360,8 @@ geeigneten personellen und materiellen Mittel.
 2
 Der Kanton kann die zentrale Koordinationsstelle selber betreiben oder
 Dritte damit beauftragen.
-Art.
-
-35 6)
-
+3 6)
+Personen, die durch einen von der zentralen Koordinationsstelle alarmierten Notfall- und Krankentransportdienst eines öffentlichen Spitals
 1) Aufgehoben gemäss GRB vom 13. Juni 2007; B vom 20. März 2007, 2291;
 
 GRP 2006/2007, 1232; mit RB vom 11. Dezember 2007 auf den 1. Januar 2008
@@ -1268,185 +1369,217 @@ in Kraft gesetzt.
 2) Fassung gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103; GRP
 2010/2011, 84; mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft
 gesetzt
-3) Fassung gemäss Volksbeschluss vom 28. September 1997; siehe FN zu Art. 31
-4) Fassung gemäss Volksbeschluss vom 28. September 1997; siehe FN zu Art. 31
-5) Fassung gemäss Volksbeschluss vom 28. September 1997; siehe FN zu Art. 31
-6) Aufhebung gemäss Art. 40 Abs. 2 Katastrophenhilfegesetz, BR 630.100
-1.01.2011
-
-23
-
-506.000
-
-Transportdienste,
-Bewilligung
-
-Betriebsrechnung
-der Spitäler
-
-Sonderfälle
-
-Beiträge
-
-Krankenpflegegesetz
-
-Art. 36 1)
-1
-Die Regionalspitäler sind entsprechend ihrem individuellen Leistungsauftrag in ihrer Region für einen leistungsfähigen Notfall- und Krankentransport auf der Strasse verantwortlich.
-2
-Der Notfall- und Krankentransport ausserhalb der Strasse und die Ortung, Rettung und Bergung von sich in Gefahr befindenden Personen obliegt den von der Regierung anerkannten privaten und öffentlichen Institutionen des Rettungswesens.
-3
-Der gewerbsmässige Transport von Kranken und Verunfallten ist nur mit
-einer Bewilligung des Sanitätsdepartementes zulässig.
-Art. 37 2)
-Aufwand und Ertrag der Regionalspitäler für den Notfall- und Krankentransport sind in der Betriebsrechnung gesondert auszuweisen. Im übrigen
-gilt Artikel 18 des Krankenpflegegesetzes.
-Art. 38 3)
-1
-Der Kanton übernimmt bei Spitalregionen, in denen sich kein beitragsberechtigtes Spital befindet, die nach Abzug eines angemessenen Beitrages der Gemeinden verbleibenden Kosten der regionalen Organisation für
-den Notfall- und Krankentransportdienst. Die Vereinbarung zwischen der
-Spitalregion und der regionalen Organisation für den Notfall- und Krankentransportdienst bedarf der Genehmigung der Regierung.
-2
-Die Regierung kann Spitalregionen den Anschluss an eine ausserkantonale Koordinationsstelle genehmigen, wenn dies zur Erfüllung der Zielsetzung des Rettungswesens im Kanton als zweckmässig erscheint.
-Art. 39 4)
-1
-Der Kanton leistet Beiträge von 50 Prozent der anrechenbaren Kosten
-für die Anschaffung und Einrichtung von Fahrzeugen für den Notfall und
-Krankentransport auf der Strasse, sofern der entsprechende Dienst in das
-Rettungskonzept des Kantons eingebunden ist und er die Auflagen und
-Bedingungen des Kantons erfüllt.
-2
-Der Kanton kann sich entsprechend dem Leistungsauftrag an den Einrichtungs- und Betriebskosten einer durch Dritte betriebenen zentralen
-Koordinationsstelle beteiligen.
-
-1) Fassung gemäss Volksbeschluss vom 28. September 1997; siehe FN zu Art. 31
-2) Fassung gemäss Volksbeschluss vom 28. September 1997; siehe FN zu Art. 31
-3) Fassung gemäss Volksbeschluss vom 28. September 1997; siehe FN zu Art. 31
-4) Fassung gemäss Volksbeschluss vom 28. September 1997; siehe FN zu Art. 31
-
-24
-
-1.01.2011
-
-Krankenpflegegesetz
-
-506.000
-
-Der Kanton kann bei Bedarf den im Rettungswesen tätigen Institutionen
-und Personen Beiträge für die berufliche Aus-, Fort- und Weiterbildung
-sowie für Anschaffungen gewähren.
-3
-
-Art. 40 1)
-1
-Die Regionalspitäler können Strassentransportdiensten im Rahmen von Wartgeld
-Leistungsaufträgen ein Wartgeld ausrichten. Die Leistungsaufträge sind
-vom Sanitätsdepartement zu genehmigen.
-2
-Der Kanton kann weiteren anerkannten Rettungsorganisationen ein
-Wartgeld gewähren.
-Art. 41 2)
-Der Kanton schliesst für die an Rettungsaktionen oder an Ausbildungskur- Versicherung
-sen teilnehmenden Personen eine Haftpflichtversicherung und eine ergänzende Unfallversicherung ab.
-Art. 42 3)
-1
-Sind Kosten eines durch eine anerkannte Organisation durchgeführten Uneinbringliche
-Notfall- und Krankentransportes auf der Strasse uneinbringlich, so gehen Kosten
-diese zu Lasten der Betriebsrechnung des Spitals der betreffenden Spitalregion.
-2
-Der Kanton kann uneinbringliche Kosten von Such-, Bergungs- und Rettungsaktionen der übrigen beteiligten Organisationen übernehmen.
-Art.
-
-43 4)
-
-XI.
-
-Institutionen für Kinder- und Jugendpsychiatrie 5
-
-Art. 44 6)
-1
-Der Kanton gewährt den anerkannten Institutionen für Kinder- und Ju- Baubeiträge
-gendpsychiatrie Beiträge an die Baukosten für Neubauten, Erweiterungs1) Fassung gemäss Volksbeschluss vom 28. September 1997; siehe FN zu Art. 31
-2) Fassung gemäss Volksbeschluss vom 28. September 1997; siehe FN zu Art. 31
-3) Fassung gemäss Volksbeschluss vom 28. September 1997; siehe FN zu Art. 31
-4) Aufgehoben gemäss GRB vom 26. August 2004; B vom 25. Mai 2004; 759;
-
-GRP 2004/05; 409; mit RB vom 6. Dezember 2004 auf den 1. Januar 2005 in
-Kraft gesetzt
-5) Fassung gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103; GRP
-2010/2011, 84; mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft
-gesetzt
-6) Einfügung gemäss Volksbeschluss vom 3. März 1991; siehe FN zu Art. 3; Artikelnummerierung gemäss Volksbeschluss vom 28. September 1997; siehe FN
-zu Art. 31
-1.01.2011
+3) Fassung gemäss Volksbeschluss vom 28. September 1997
+4) Fassung gemäss Volksbeschluss vom 28. September 1997
+5) Fassung gemäss Volksbeschluss vom 28. September 1997
+6) Einfügung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+1.01.2012
 
 25
 
 506.000
 
 Krankenpflegegesetz
-bauten, umfassende Umbauten und Renovationen, an die Einrichtungskosten sowie an die Kosten für den Erwerb von betriebsnotwendigen Grundstücken und Gebäuden.
-2 1)
-Der Beitrag beträgt 100 Prozent der anrechenbaren Kosten.
-3 2)
-Beiträge werden nur an Projekte gewährt, die mit dem kantonalen Versorgungskonzept übereinstimmen.
+transportiert werden, haben sich an den Betriebskosten der Koordinationsstelle zu beteiligen. Die Höhe der Beteiligung wird von der Regierung
+festgelegt. Der festgelegte Betrag ist vom Spital in Rechnung zu stellen
+und an die Koordinationsstelle weiterzuleiten.
+Art.
 
-Betriebsbeiträge
+Transportdienste,
+Bewilligung
 
-Art. 45 3)
-Der Kanton übernimmt als Betriebsbetrag 100 Prozent vom Defizit der
-engeren Betriebsrechnung. Die Artikel 16 und 17 Absatz 1 gelten sinngemäss.
+Art. 36 2)
+Die öffentlichen Spitäler sind in ihrer Region für einen leistungsfähigen
+Notfall- und Krankentransport auf der Strasse verantwortlich. Sie haben
+sich dazu mit den regionalen ärztlichen Notfalldiensten abzusprechen und
+haben Ärzte für ihre Einbindung in den Notfall- und Krankentransportdienst zu entschädigen.
+2
+Der Notfall- und Krankentransport ausserhalb der Strasse und die
+Ortung, Rettung und Bergung von sich in Gefahr befindenden Personen
+obliegt den von der Regierung anerkannten privaten und öffentlichen
+Institutionen des Rettungswesens.
+3
+Der gewerbsmässige Transport von Kranken und Verunfallten bedarf einer Bewilligung.
+1
 
-Schulpsychiater
+Art.
 
-Art. 46 4)
-Die Institutionen für Kinder- und Jugendpsychiatrie besorgen den schulpsychiatrischen Dienst.
+Sonderfälle
 
-XII.
+35 1)
+
+37 3)
+
+Art. 38 4)
+1
+Befindet sich in einer Spitalregion kein öffentliches Spital, hat die
+Spitalregion ein anderes Spital oder eine andere Organisation mit dem
+Notfall- und Krankentransportdienst auf der Strasse in ihrer Region zu beauftragen. Artikel 18a Absatz 1 und Artikel 36 Absatz 1 finden
+sinngemäss Anwendung.
+2
+Die Regierung kann Spitalregionen den Anschluss an eine ausserkantonale Koordinationsstelle genehmigen, wenn dies zur Erfüllung der Zielsetzung des Rettungswesens im Kanton als zweckmässig erscheint. Die
+entsprechenden Kosten gehen zu Lasten des Kantons.
+
+1) Aufhebung gemäss Art. 40 Abs. 2 Katastrophenhilfegesetz, BR 630.100
+2) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+3) Aufgehoben gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+4) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+
+26
+
+1.01.2012
+
+Krankenpflegegesetz
+
+Art.
+
+506.000
+
+39 1)
+
+Art. 40 2)
+1
+Wartgeld
+... 3)
+2 4)
+Der Kanton kann anerkannten Rettungsorganisationen ein Wartgeld
+gewähren.
+Art. 41 5)
+Der Kanton schliesst für die an Rettungsaktionen oder an Ausbildungskur- Versicherung
+sen teilnehmenden Personen eine Haftpflichtversicherung und eine ergänzende Unfallversicherung ab.
+Art. 42 6)
+1
+Sind Kosten eines durch eine anerkannte Organisation durchgeführten Uneinbringliche
+Notfall- und Krankentransportes auf der Strasse uneinbringlich, so gehen Kosten
+diese zu Lasten der Betriebsrechnung des Spitals der betreffenden Spitalregion.
+2
+Der Kanton kann uneinbringliche Kosten von Such-, Bergungs- und Rettungsaktionen der übrigen beteiligten Organisationen übernehmen.
+
+1) Aufgehoben gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+2) Fassung gemäss Volksbeschluss vom 28. September 1997
+3) Aufgehoben gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+4) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+5) Fassung gemäss Volksbeschluss vom 28. September 1997
+6) Fassung gemäss Volksbeschluss vom 28. September 1997
+1.01.2012
+
+27
+
+506.000
+
 Änderung und
 Aufhebung von
 Erlassen
 
-Schluss- und Übergangsbestimmungen 5
+Krankenpflegegesetz
 
-Art. 47 6)
-Das Gesetz über kantonale Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (Kantonales Gesetz über Ergänzungsleistungen; BR 544.300) wird wie folgt geändert:
-Art. 4
-Bei Aufenthalt in einem Heim werden höchstens die von der Regierung für die auf der Pflegeheimliste aufgeführten Alters- und Pflegeheime und Pflegegruppen festgelegten maximalen Kostenbeteiligun1) Fassung gemäss GRB vom 29. August 2005; B vom 24. Mai 2005, 559; GRP
+Art.
 
-2005/2006, 251; mit RB vom 13. Dezember 2005 auf den 1. Januar 2006 in
-Kraft gesetzt.
-2) Fassung gemäss GRB vom 26. August 2004; B vom 25. Mai 2004; 759; GRP
-2004/05; 409; mit RB vom 6. Dezember 2004 auf den 1. Januar 2005 in Kraft
-gesetzt
-3) Fassung gemäss Psychiatrie-Organisationsgesetz; BR 500.900
-4) Einfügung gemäss Volksbeschluss vom 3. März 1991; siehe FN zu Art. 3;
-Artikelnummerierung gemäss Volksbeschluss vom 28. September 1997; siehe
-FN zu Art. 31
-5) Fassung gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103; GRP
+43 1)
+
+XI.
+
+Institutionen für Kinder- und Jugendpsychiatrie 2
+
+Art.
+
+44 3)
+
+Art.
+
+45 4)
+
+Art.
+
+46 5)
+
+XII.
+
+Schluss- und Übergangsbestimmungen 6
+
+Art. 47 7)
+Die nachstehenden Gesetze werden wie folgt geändert:
+1.
+
+8)Das Gesetz über kantonale Ergänzungsleistungen zur Alters-, Hin-
+
+terlassenen und Invalidenversicherung (Kantonales Gesetz über Ergänzungsleistungen; BR 544.300):
+
+1) Aufgehoben gemäss GRB vom 26. August 2004; B vom 25. Mai 2004; 759;
+
+GRP 2004/05; 409; mit RB vom 6. Dezember 2004 auf den 1. Januar 2005 in
+Kraft gesetzt
+2) Fassung gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103; GRP
 2010/2011, 84; mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft
 gesetzt
+3) Aufgehoben gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+4) Aufgehoben gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+5) Aufgehoben gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
 6) Fassung gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103; GRP
 2010/2011, 84; mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft
 gesetzt
+7) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+8) Änderung gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103; GRP
+2010/2011, 84; mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft
+gesetzt
 
-26
+28
 
-1.01.2011
+1.01.2012
 
 Krankenpflegegesetz
 
 506.000
 
+Art.
+4
+Bei Aufenthalt in einem Heim werden höchstens die von der Regierung für die auf der Pflegeheimliste aufgeführten Alters- und Pflegeheime und Pflegegruppen festgelegten maximalen Kostenbeteiligun
 gen der Bewohner (Alters- und Pflegeheime) beziehungsweise die im
 Gesetz über die Förderung von Menschen mit Behinderungen festgelegten Tarife für Behinderteneinrichtungen angerechnet.
+2. Das Gesetz über das Gesundheitswesen des Kantons Graubünden (Gesundheitsgesetz; BR 500.000):
+Art.
+20 Abs. 3 und 4
+3
+Sie haben Anrecht auf eine angemessene Spitalseelsorge.
+4
+Unheilbar kranke und sterbende Menschen haben Anrecht auf
+angemessene Pflege und Begleitung.
+Art.
+34 Abs. 3
+3
+Die öffentlichen Spitäler können in den regionalen ärztlichen
+Notfalldienst eingebunden werden.
 Art.
 
 48 1)
 
 Art.
 
-49 2))
+49 2)
 
 Art. 49a 3)
 1
@@ -1460,11 +1593,6 @@ noch nicht geleisteten Beiträge abgestuft nach dem Beitragsjahr berücksichtigt
 Die vor In-Kraft-Treten der Teilrevision zugesicherten, noch nicht
 geleisteten Beiträge werden nach bisherigem Recht ausgerichtet. Bei der
 Festlegung der Beiträge gemäss Artikel 11 Absatz 3 werden sie zu 100
-Prozent angerechnet. Die zeitliche Beschränkung gemäss Absatz 1 findet
-nicht Anwendung.
-Art. 49b 4)
-Die Restzahlungen des Kantons an die vor In-Kraft-Treten der Teilrevi- b) Betriebssion entstandenen Betriebsdefizite der Spitäler erfolgen im Rahmen der beiträge
-verfügbaren Mittel bis spätestens fünf Jahre nach In-Kraft-Treten der Teilrevision.
 
 1) Aufgehoben gemäss GRB vom 13. Juni 2007; B vom 20. März 2007, 2291;
 
@@ -1476,23 +1604,24 @@ in Kraft gesetzt.
 3) Einfügung gemäss GRB vom 26. August 2004; B vom 25. Mai 2004; 759; GRP
 2004/05; 409; mit RB vom 6. Dezember 2004 auf den 1. Januar 2005 in Kraft
 gesetzt
-4) Einfügung gemäss GRB vom 26. August 2004; B vom 25. Mai 2004; 759; GRP
-2004/05; 409; mit RB vom 6. Dezember 2004 auf den 1. Januar 2005 in Kraft
-gesetzt
+1.01.2012
 
-1.01.2011
-
-27
+29
 
 506.000
+
+Krankenpflegegesetz
+Prozent angerechnet. Die zeitliche Beschränkung gemäss Absatz 1 findet
+nicht Anwendung.
+Art.
 
 3. Alters- und
 Pflegeheime und
 Pflegegruppen
 
-Krankenpflegegesetz
+49b 1)
 
-Art. 49c 1)
+Art. 49c 2)
 1
 An Bauprojekte, bei denen vor dem In-Kraft-Treten der Teilrevision ein
 den Vorgaben der zuständigen Dienststellen entsprechendes Gesuch eingereicht wurde, werden Investitionsbeiträge nach bisherigem Recht ausgerichtet, soweit innert sechs Jahren nach In-Kraft-Treten der Teilrevision
@@ -1500,230 +1629,142 @@ eine Abrechnung eingereicht wird. Während eines Rechtsmittelverfahrens
 steht diese Frist still.
 Art.
 
-49d 2)
+49d 3)
 
-Art. 49e 3)
+Art. 49e 4)
 An Bauprojekte, welche vor Inkrafttreten der Teilrevision eine definitive
 Beitragszusicherung der Regierung erhalten haben, werden Investitionsbeiträge nach bisherigem Recht ausgerichtet.
-Inkrafttreten
 
-Art. 50 4)
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes. 5) Auf diesen Zeitpunkt ist das Gesetz über die Förderung der Krankenpflege vom 25. Oktober 1964 aufgehoben. 6)
-Art.
+1) Aufgehoben gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
 
-51 7)
-
-1) Einfügung gemäss GRB vom 13. Juni 2007; B vom 20. März 2007, 2291; GRP
-
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt
+2) Einfügung gemäss GRB vom 13. Juni 2007; B vom 20. März 2007, 2291; GRP
 2006/2007, 1232; mit RB vom 11. Dezember 2007 auf den 1. Januar 2008 in
 Kraft gesetzt.
-2) Aufgehoben gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103;
+3) Aufgehoben gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103;
 GRP 2010/2011, 84; mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in
 Kraft gesetzt
-3) Einfügung gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103; GRP
+4) Einfügung gemäss GRB vom 27. August 2010; B vom 1. Juni 2010, 103; GRP
 2010/2011, 84; mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft
 gesetzt
-4) Neue Nummerierung gemäss Volksbeschluss vom 4. März 2001; siehe FN zum
+
+30
+
+1.01.2012
+
+Krankenpflegegesetz
+
+506.000
+
+Art. 50 1)
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens dieses Geset- Inkrafttreten
+zes. 2) Auf diesen Zeitpunkt ist das Gesetz über die Förderung der Krankenpflege vom 25. Oktober 1964 aufgehoben. 3)
+Art.
+
+51 4)
+
+Art. 51a 5)
+1
+Kantonsspital
+... 6)
+2
+Die Regierung stellt sicher, dass bei den von ihr gewählten Stiftungsrats- Graubünden
+mitgliedern der Stiftung „Kantonsspital Graubünden“ beide Geschlechter
+vertreten sind.
+
+1) Neue Nummerierung gemäss Volksbeschluss vom 4. März 2001; siehe FN zum
+
 Titel
-5) Mit RB vom 10. Dezember 1979 auf den 1. Januar 1980 in Kraft gesetzt; zur
+2) Mit RB vom 10. Dezember 1979 auf den 1. Januar 1980 in Kraft gesetzt; zur
+
 Teilrevision vom 24. September 1989, die auf den 1. Januar 1990 in Kraft gesetzt wurde, gehört folgende Übergangsbestimmung:
 Die Teilrevision wird nach der Annahme durch das Volk von der Regierung in
 Kraft gesetzt.
 Für Projekte, die nach dem 31. Dezember 1985 angemeldet worden sind und
 keine Bundesbeiträge mehr erhalten, gilt der revidierte Art. 20 Abs. 2, sofern die
 Projekte zum Zeitpunkt der Inkraftsetzung dieser Bestimmung noch nicht abgeschlossen sind.
-6) AGS 1964, 537
-7) Aufgehoben gemäss GRB vom 29. August 2005; B vom 24. Mai 2005, 559;
+3) AGS 1964, 537
+4) Aufgehoben gemäss GRB vom 29. August 2005; B vom 24. Mai 2005, 559;
 GRP 2005/2006, 251; mit RB vom 13. Dezember 2005 auf den 1. Januar 2006
 in Kraft gesetzt.
-
-28
-
-1.01.2011
-
-Krankenpflegegesetz
-
-506.000
-
-Art. 51a 1)
-Die Regierung ist ermächtigt, das Frauenspital Fontana mit den dazuge- Kantonsspital
-hörenden Grundstücken, Gebäuden und Einrichtungen unter Beachtung Graubünden
-des Schenkungswillens von Anna von Planta unentgeltlich in die Stiftung
-„Kantonsspital Graubünden“ einzubringen und sämtliche damit im Zusammenhang stehenden Rechtshandlungen vorzunehmen.
-2
-Die Regierung stellt sicher, dass bei den von ihr gewählten Stiftungsratsmitgliedern der Stiftung „Kantonsspital Graubünden“ beide Geschlechter
-vertreten sind.
-1
-
-XII.
-
-... 2)
-
-Art. 52 3)
-Die Regierung erlässt die erforderlichen Ausführungsbestimmungen ins- Ausführungsbesondere zu Art. 11, Art. 11a, Art. 18 bis Art. 18g, Art. 32 bis Art. 42 so- bestimmungen
-wie Art. 49a.
-
-1) Einfügung gemäss GRB vom 30. August 2005; B vom 24. Mai 2005, 657; GRP
-
+5) Einfügung gemäss GRB vom 30. August 2005; B vom 24. Mai 2005, 657; GRP
 2005/2006, 277; mit RB vom 13. Dezember 2005 auf den 1. Januar 2006 in
 Kraft gesetzt.
-2) Aufgehoben gemäss GRB vom 13. Juni 2007; B vom 20. März 2007, 2291;
-GRP 2006/2007, 1232; mit RB vom 11. Dezember 2007 auf den 1. Januar 2008
-in Kraft gesetzt
-3) Fassung gemäss GRB vom 26. August 2004; B vom 25. Mai 2004; 759; GRP
-2004/05; 409; mit RB vom 6. Dezember 2004 auf den 1. Januar 2005 in Kraft
+6) Aufgehoben gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
 gesetzt
-1.01.2011
-
-29
-
-506.000
-
-Krankenpflegegesetz
-Anhang 1) zum Krankenpflegegesetz (Art. 6a)
-Beitragsberechtigtes Angebot
-Fachrichtungen
-
-Grundversorgung
-Savognin
-Sta.Maria
-Promontogno
-
-Poschiavo
-
-Schiers
-Scuol
-Thusis
-
-Davos
-Ilanz
-
-Samedan
-
-Grundund Zentrums-versorgung
-Kantonsspital
-Graubünden
-
-Innere Medizin A)
-– Allg.- und Notfallmedizin
-– Innere Medizin
-– Pneumologie
-
-a)
-
-– Angiologie
-– Gastroenterologie
-– Kardiologie
-– Nephrologie
-
-b)
-
-b)
-
-e)
-
-f)
-
-– Infektiologie
-– Neurologie
-– Onkologie
-– Rheumatologie
-Chirurgie B)
-– Allgemeine Chirurgie
-– Orthopädie
-– Viszeralchirurgie
-– Thorax- und Gefässch.
-– Neurochirurgie
-– Urologie
-– Handchirurgie
-– Kieferchirurgie
-– Plastische Chirurgie
-Anästhesiologie
-Geburtshilfe
-Gynäkologie
-Intensivmedizin
-
-c)
-
-d)
-
-d)
-
-g)
-
-ORL
-Pädiatrie
-
-h)
-
-1) Einfügung gemäss GRB vom 29. August 2005; B vom 24. Mai 2005, 559; GRP
-
-2005/2006, 251; mit RB vom 13. Dezember 2005 auf den 1. Januar 2006 in
-Kraft gesetzt.
-
-30
-
-1.01.2011
-
-506.000
-
-Krankenpflegegesetz
-
-Beitragsberechtigtes Angebot
-Fachrichtungen
-
-Grundversorgung
-Savognin
-Sta.Maria
-Promontogno
-
-Poschiavo
-
-Schiers
-Scuol
-Thusis
-
-Davos
-Ilanz
-
-Samedan
-
-Grundund Zentrums-versorgung
-Kantonsspital
-Graubünden
-
-Ophthalmologie
-Pathologie
-Radiologie
-– Diagnostisch
-– Radioonkologie
-– Nuklearmedizin
-Angebot mit Beitragsberechtigung für die medizinischen Leistungen und für
-das Bereitschaftswesen des stationären Bereichs.
-In diesen Fachrichtungen ist eine permanente medizinisch adäquate
-Interventionsbereitschaft durch einen entsprechend qualifizierten Facharzt
-und ein dazugehörendes Team in einer medizinisch vertretbaren Frist sicher
-zu stellen.
-Angebot mit ausschliesslicher Beitragsberechtigung für die medizinischen
-Leistungen.
-
-A) Die Abgrenzung der Inneren Medizin zu den Subspezialitäten wird in
-der individuellen Leistungsvereinbarung je Spital festgelegt.
-B) Die Abgrenzung der Allgemeinen Chirurgie zu den Subspezialitäten
-wird in der individuellen Leistungsvereinbarung je Spital festgelegt.
-a) Pneumologie nur in Davos.
-b) Dialysestationen in den Spitälern Davos und Samedan.
-c) Savognin, St. Maria: Einrichtung für die Notfall-Erstbehandlung.
-d) Poschiavo, Schiers, Scuol und Thusis: Aufwachbetten für die postoperative Überwachung.
-e) Davos: Ärztlich geleitete Intensivpflegestation für die Intensivüberwachung vital gefährdeter Patienten und für einfachere Intensivbehandlung.
-Ilanz: Intensivüberwachung für vital gefährdete Patienten.
-f) Samedan: Ärztlich geleitete Intensivpflegestation für die Intensivüberwachung vital gefährdeter Patienten und für einfachere Intensivbehandlung.
-g) Kantonsspital Graubünden: Ärztlich geleitete Intensivpflegestation
-mit Zentrumsfunktion.
-h) Kleinchirurgische Eingriffe sowie traumatologische Behandlungen
-von Kindern ab 3 Jahren sind, soweit sie im Rahmen der allgemeinen
-Chirurgie erbracht werden, beitragsberechtigt.
-
-1.01.2011
+1.01.2012
 
 31
+
+506.000
+
+Krankenpflegegesetz
+
+XII.
+Übergangsbestimmungen zur
+Teilrevision vom
+16. Juni 2011
+a) Beitragsberechtigte
+Leistungsangebote der
+Spitäler, Kliniken
+und
+Geburtshäuser
+
+b) Ausgleich der
+Investitionsbeiträge an
+Spitäler
+
+... 1)
+
+Art. 52 2)
+1
+Im ersten Jahr nach dem Inkrafttreten der Teilrevision gelten die Leistungen gemäss Artikel 6a Absatz 2 im bisherigen Rahmen als beitragsberechtigt.
+2
+Die Aufteilung des vom Grossen Rat festgelegten Gesamtkredits für gemeinwirtschaftliche Leistungen auf die einzelnen Spitäler erfolgt im ersten Jahr nach dem Inkrafttreten der Teilrevision gemäss dem von der
+Regierung im Jahr 2011 angewendeten Schlüssel.
+Art. 53 3)
+1
+Der Ausgleich der Investitionsbeiträge des Kantons an die Spitäler gemäss Artikel 49a Absatz 1 wird in den ersten drei Jahren nach Inkrafttreten der Teilrevision fortgeführt. Der Ausgleich erfolgt pro rata temporis
+durch eine Verrechnung mit dem Beitrag des Kantons für gemeinwirtschaftliche Leistungen beziehungsweise einen Zuschlag auf diesen Beitrag.
+2
+Spitäler, denen in Anwendung von Artikel 49a Absatz 2 Beiträge ausgerichtet wurden, haben diese dem Kanton nach Abzug der gemäss Artikel
+11 Absatz 3 berechneten jährlichen Investitionsbeiträge zu 75 Prozent zu
+erstatten. Der Rückerstattungsmodus wird zwischen den Spitälern und
+dem Kanton vereinbart.
+3
+Die gemäss Absatz 2 rückerstatteten Investitionsbeiträge werden unter
+Berücksichtigung der stationären Fälle und der mittleren Fallschwere der
+Jahre 2005 bis 2009 auf die öffentlichen akutsomatischen Spitäler verteilt.
+
+1) Aufgehoben gemäss GRB vom 13. Juni 2007; B vom 20. März 2007, 2291;
+
+GRP 2006/2007, 1232; mit RB vom 11. Dezember 2007 auf den 1. Januar 2008
+in Kraft gesetzt
+2) Fassung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+3) Einfügung gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+
+32
+
+1.01.2012
+
+Krankenpflegegesetz
+
+506.000
+
+Anhang zum Krankenpflegegesetz (Art. 6a) 1)
+
+1)
+
+Aufgehoben gemäss GRB vom 16. Juni 2011; B vom 1. März 2011, 883; GRP
+2010/2011, 927; mit RB vom 1. November 2011 auf den 1. Januar 2012 in Kraft
+gesetzt.
+
+1.01.2012
+
+33
