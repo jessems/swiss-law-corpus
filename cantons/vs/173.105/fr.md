@@ -1,82 +1,133 @@
 ---
 jurisdiction: "VS"
 number: "173.105"
-title: "Beschluss betreffend Aufteilung der Kosten von Beschaffung und Ausstattung der Lokale und des notwendigen Büromaterials für Gerichtsbehörden und Staatsanwälte zwischen Staat und Gemeinden"
+title: "Reglement betreffend den Beitrag der Gemeinden für die Einrichtungs- und Betriebskosten der Gerichte und der Ämter der Staatsanwaltschaft"
 lang: "fr"
-version: "1980-09-05"
-source: "https://www.lexfind.ch/tolv/96308/fr"
+version: "2012-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.105/versions/1655/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18996"
-format: "pdf"
+format: "lexwork"
 ---
 
 173.105
--1-
 
-Arrêté
-fixant la répartition entre l'Etat et les communes
-des frais relatifs à la fourniture et à
-l'aménagement des locaux, ainsi qu'au matériel
-de bureau nécessaire aux autorités judiciaires
-et aux représentants du ministère public
-du 30 octobre 1963
+Règlement<br>fixant la contribution des communes aux frais d'installation et de fonctionnement des tribunaux et des offices du ministère public
+
+du 21.12.2011 (état 01.01.2012)
 
 Le Conseil d'Etat du canton du Valais
-vu l'article 17 de la loi d'organisation judiciaire du 13 mai 1960;
-vu l'article 47, chiffre 9, du Code de procédure pénale du 22 février 1962;
-sur proposition du Département de justice,
-arrête:
 
-Article premier
-La fourniture, l'ameublement, l'entretien, le chauffage et l'éclairage des locaux
-nécessaires aux tribunaux de district et aux représentants du ministère public
-sont à la charge des communes du siège.
-Par ameublement, il faut entendre l'agencement et tous les meubles indispensables: bureau, table, chaises, bibliothèque, classeurs, etc.
-Art. 2
-L'Etat prend à sa charge la fourniture du matériel de bureau (machine à écrire,
-papier à lettres, papier carbone, enveloppes, dossiers, registres, etc.) de la documentation juridique, ainsi que les frais d'abonnement au téléphone et à la
-case postale.
-La liste des ouvrages et des revues qui doivent être mis à la disposition des
-autorités judiciaires est fixée par le Tribunal cantonal.
-Art. 3
-Les frais relatifs à la fourniture des locaux et du mobilier pour le juge instructeur des districts d'Hérens et de Conthey sont supportés comme suit:
-la moitié par la commune de Sion;
-le quart par le district d'Hérens;
-le quart par le district de Conthey.
-Art. 41
-Les frais d'administration du Tribunal cantonal, du Tribunal administratif et
-du Tribunal des mineurs sont réglés par une convention spéciale.
+vu l'article 27 alinéa 5 de la Constitution cantonale;
 
-173.105
--2Art. 5
-Les locaux et le matériel de bureau nécessaires aux juges de commune et tribunaux de police sont fournis gratuitement par les communes du siège.
-Art. 6
-Toutes dispositions contraires au présent règlement sont abrogées, notamment
-le décret du 13 mai 1922 concernant la répartition des frais relatifs à la fourniture des locaux et du mobilier pour le juge instructeur d'Hérens et de Conthey.
-Art. 7
-Le présent règlement entre en vigueur le 1er janvier 1964.
-Le matériel de bureau et la documentation juridique fournis antérieurement à
-cette date par les communes restent leur propriété, mais les autorités judiciaires continuent à en disposer.
-Ainsi arrêté en séance du Conseil d'Etat, à Sion, le 30 octobre 1963, pour être
-inséré dans le Bulletin officiel du canton du Valais.
-Le président du Conseil d'Etat: M. Gard
-Le chancelier d'Etat: N. Roten
-Intitulé et modifications
+vu l'article 40 de la loi sur l'organisation de la Justice du 11 février 2009;
 
-Publication
+vu l'article 88 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs du 28 mars 1996;
 
-A fixant la répartition entre l'Etat et les communes des frais relatifs à la fourniture et à
-l'aménagement des locaux, ainsi qu'au matériel
-de bureau nécessaire aux autorités judiciaires
-et aux représentants du ministère public du 30
-RO/VS 1963, 190
-octobre 1963
-1
-modification du 27 août 1980; n.t.: art.4
-RO/VS 1980, 195
-a.: abrogé; n .: nouveau; n.t.: nouvelle teneur
+sur la proposition du Département de la sécurité, des affaires sociales et de l'intégration,
 
-Entrée en
-vigueur
+ordonne:
 
-1.1.1964
-5.9.1980
+# 1 Dispositions générales
+
+###### Art. 1 Objet
+
+<sup>1</sup> Le présent règlement fixe la répartition entre l'Etat et les communes des frais d'installation et de fonctionnement des tribunaux et des offices du ministère public.
+
+<sup>2</sup> Il ne s'applique pas aux frais d'installation et de fonctionnement:
+
+- a) de la commission de conciliation en matière de baux, du tribunal du travail et de la commission de conciliation pour les litiges relevant de la loi fédérale sur l'égalité, qui sont à la charge du canton;
+- b) du juge de commune, du tribunal de police et de l'autorité de protection de l'enfant et de l'adulte, qui sont à la charge de la commune.
+
+###### Art. 2 Locaux nécessaires - Frais d'installation
+
+<sup>1</sup> La commune de siège des tribunaux de district et des offices régionaux du ministère public (commune de siège) met à disposition des autorités judiciaires et du ministère public les locaux nécessaires à une administration rationnelle et efficace de la Justice.
+
+<sup>2</sup> Sous réserve de l'article 5 alinéas 2 et 3, les frais d'installation (frais d'investissement ou de location) résultant de la mise à disposition des locaux nécessaires sont à la charge:
+
+- a) de la commune de siège;
+- b) du chef-lieu des districts d'Hérens et de Conthey, pour le tribunal d'Hérens-Conthey, en fonction de la population résidante.
+
+<sup>3</sup> Le canton dote le Tribunal cantonal, l'office central du ministère public et les tribunaux centralisés de première instance des locaux nécessaires à une administration rationnelle et efficace de la Justice; il supporte les frais d'installation y afférents.
+
+###### Art. 3 Frais de fonctionnement - Répartition
+
+<sup>1</sup> Sont à la charge du canton les frais de fonctionnement propres à l'activité des autorités judiciaires et du ministère public, notamment:
+
+- a) téléphone et port;
+- b) installation, équipement et sécurité informatiques;
+- c) ameublement;
+- d) matériel de bureau;
+- e) entretien du mobilier, des machines et des équipements;
+- f) documentation juridique.
+
+<sup>2</sup> Sont à la charge des communes, dans la mesure prévue aux articles 5 et 6, les autres frais de fonctionnement liés à l'utilisation des locaux, notamment:
+
+- a) conciergerie et travaux courants d'entretien de l'immeuble;
+- b) eau et énergie;
+- c) assurances;
+- d) impôts et taxes.
+
+###### Art. 4 Entraide administrative
+
+<sup>1</sup> Le Pouvoir judiciaire, le ministère public et les communes de siège désignent des responsables en matière de locaux; ceux-ci s'accordent une entraide administrative réciproque.
+
+<sup>2</sup> Au besoin, les locaux nécessaires et la valeur locative sont décidés par le service de l'administration cantonale en charge des bâtiments.
+
+# 2 Communes appelées à contribution
+
+###### Art. 5 Tribunaux de district - Offices régionaux du ministère public
+
+<sup>1</sup> Les frais de fonctionnement à la charge des communes (art. 3 al. 2) sont acquittés par:
+
+- a) la commune de siège du tribunal de district ou de l'office régional du ministère public;
+- b) le chef-lieu des districts d'Hérens et de Conthey, pour le tribunal d'Hérens-Conthey, en fonction de la population résidante.
+
+<sup>2</sup> La commune débitrice des frais d'installation (art. 2 al. 2) et de fonctionnement (art. 5 al. 1) peut appeler à contribution les autres communes du district ou de l'arrondissement.
+
+<sup>3</sup> A défaut d'entente entre les communes intéressées, la commune débitrice requiert du Département dont relève la Justice qu'il statue, par voie de décision, sur la répartition des frais. La part due par chaque commune est répartie comme il suit:
+
+- a) 30 pour cent à la charge de la commune de siège;
+- b) 70 pour cent réparti sur l'ensemble des communes en fonction de la population résidante.
+
+###### Art. 6 Tribunal cantonal - Office central du ministère public - Tribunaux de première instance centralisés
+
+<sup>1</sup> Les frais de fonctionnement au sens de l'article 3 alinéa 2 du Tribunal cantonal, de l'office central du ministère public et des tribunaux de première instance centralisés sont à la charge de la commune de siège.
+
+# 3 Dispositions finales
+
+###### Art. 7 Locaux nécessaires - Exécution par substitution
+
+<sup>1</sup> Dans la mesure où l'Etat met à disposition, en lieu et place de la commune de siège, à la demande de celle-ci ou encore d'office, les locaux nécessaires aux autorités judiciaires et au ministère public (art. 2 al. 1), les coûts d'installation et les coûts de fonctionnement liés à l'utilisation des locaux (art. 3 al. 2) sont arrêtés par décision du Conseil d'Etat et facturés:
+
+- a) à la commune de siège;
+- b) au chef-lieu des districts d'Hérens et de Conthey, pour le tribunal d'Hérens-Conthey, en fonction de la population résidante.
+
+<sup>2</sup> L'article 5 alinéas 2 et 3 s'applique pour le surplus.
+
+###### Art. 8 Convention
+
+<sup>1</sup> La contribution de la commune de siège, prévue par le présent règlement, peut être arrêtée forfaitairement par convention entre le Conseil d'Etat et le conseil municipal.
+
+###### Art. 9 Procédure
+
+<sup>1</sup> La loi sur la procédure et la juridiction administratives s'applique aux décisions prises en exécution du présent règlement.
+
+###### Art. 10 Abrogation - Entrée en vigueur
+
+<sup>1</sup> Le présent règlement abroge toutes les dispositions contraires, en particulier l'arrêté fixant la répartition entre l'Etat et les communes des frais relatifs à la fourniture et à l'aménagement des locaux, ainsi que du matériel de bureau nécessaire aux autorités judiciaires et aux représentants du ministère public du 30 octobre 1963.
+
+<sup>2</sup> Il sera publié au Bulletin officiel pour entrer en vigueur le 1<sup>er</sup> janvier 2012.
+
+RCV BO/Abl. 52/2011
+
+# Tableau des modifications par date de décision
+
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 21.12.2011 | 01.01.2012 | Acte législatif | première version | BO/Abl. 52/2011 |
+
+# Tableau des modifications par disposition
+
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 21.12.2011 | 01.01.2012 | première version | BO/Abl. 52/2011 |
