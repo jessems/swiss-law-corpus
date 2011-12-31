@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "it"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/45838/it"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/45842/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ d) l'iscrizione su veicoli di proprietà della ditta di nomi di ditte o di prodo
 
 1) CSC 110.100
 
-1.7.2011
+1.1.2012
 
 1
 
@@ -124,7 +124,7 @@ in vigore il 1° maggio 2010
 
 2
 
-1.7.2011
+1.1.2012
 
 Ordinanza relativa alla legge sull'igiene pubblica
 
@@ -180,7 +180,7 @@ all'Ufficio dell'igiene pubblica. La notifica deve avvenire prima che le notific
 1) CSC 500.000
 2) Testo giusta DG del 28 giugno 2011; entrato in vigore il 1° luglio 2011
 
-1.7.2011
+1.1.2012
 
 3
 
@@ -210,11 +210,6 @@ domanda
 Durata delle
 autorizzazioni
 
-Personale di cura
-e di assistenza
-
-4
-
 II.
 
 Autorizzazioni d'esercizio per offerte di servizi
@@ -235,20 +230,32 @@ La comprova del rispetto dei presupposti per l'autorizzazione va strutturata sec
 Art. 12
 La durata delle autorizzazioni deve essere limitata a un massimo di
 quattro anni.
+
+2.
+Personale di cura
+e di assistenza
+
+OSPEDALI, CLINICHE E CASE PER PARTORIENTI 1)
+
 Art. 13
 1
 Le cure infermieristiche possono essere fornite soltanto da personale
 specialistico e ausiliario del settore cura e assistenza.
-2
-È considerato personale specialistico del settore cura e assistenza: infermiere con formazione CC CRS, operatore sociosanitario, infermiere LD I,
-infermiere LD II (infermiere psichiatrico, CIG), infermiere dipl. SSS, operatore socioassistenziale, assistente alle persone anziane (riconoscimento
-AFC o CDOS), nonché infermiere di cure a domicilio AFC o aiuto familiare qualificato con riconoscimento cantonale e con un perfezionamento
-1.7.2011
+1) Introduzione giusta DG del 1° novembre 2011; entrata in vigore il 1° gennaio
+
+2012
+
+4
+
+1.1.2012
 
 Ordinanza relativa alla legge sull'igiene pubblica
 
 500.010
 
+È considerato personale specialistico del settore cura e assistenza: infermiere con formazione CC CRS, operatore sociosanitario, infermiere LD I,
+infermiere LD II (infermiere psichiatrico, CIG), infermiere dipl. SSS, operatore socioassistenziale, assistente alle persone anziane (riconoscimento
+AFC o CDOS), nonché infermiere di cure a domicilio AFC o aiuto familiare qualificato con riconoscimento cantonale e con un perfezionamento
 professionale in cure mediche e farmacologia riconosciuto dall'Ufficio
 dell'igiene pubblica e personale con un diploma estero riconosciuto CRS o
 una formazione equivalente.
@@ -257,11 +264,22 @@ una formazione equivalente.
 infermiere CRS, assistente di cura, assistente alle persone anziane (AFC o
 riconoscimento CDOS), nonché aiuto familiare AFC o aiuto familiare
 qualificato con riconoscimento cantonale o formazione equivalente.
+2
 
-2.
+Art. 13a 1)
+1
+Gli ospedali, le cliniche e le case per partorienti soddisfano le esigenze Presupposti per
+di quantità relative al personale, se è disponibile l'effettivo di personale l'autorizzazione
+necessario per il trattamento, la cura e l'assistenza adeguati degli ospiti,
+per garantire la qualità e per seguire gli apprendisti.
+2
+Gli ospedali, le cliniche e le case per partorienti sono tenuti a mettere a
+disposizione posti di tirocinio e di pratica nella misura stabilita dall'Ufficio per ogni struttura.
+
+3.
 
 CASE DI CURA, UNITÀ DI CURA E APPARTAMENTI
-PROTETTI
+PROTETTI 2)
 
 Art. 14
 Case per anziani e di cura, unità di cura e appartamenti protetti soddisfano Presupposti per
@@ -274,8 +292,30 @@ adatta agli andicappati, come pure ai requisiti posti dall'Ufficio dell'igiene p
 per persone affette da demenza di case per anziani e di cura sussidiate. In singoli casi l'Ufficio dell'igiene pubblica può autorizzare
 eccezioni;
 b) il concetto degli spazi è coordinato con il concetto d'esercizio.
+
+1) Introduzione giusta DG del 1° novembre 2011; entrata in vigore il 1° gennaio
+
+2012
+2) Nuova numerazione in seguito all'introduzione del titolo intermedio 2; entrata in
+
+vigore il 1° gennaio 2012
+1.1.2012
+
+5
+
+500.010
+
+2. Esercizio
+
+3. Personale
+a) Qualità
+
+6
+
+Ordinanza relativa alla legge sull'igiene pubblica
+
 Art. 15
-Case per anziani e di cura, unità di cura e appartamenti protetti soddisfano 2. Esercizio
+Case per anziani e di cura, unità di cura e appartamenti protetti soddisfano
 le esigenze relative all'esercizio se:
 a) dispongono di un concetto d'esercizio, nonché di un concetto di cura
 e assistenza per la cura e l'assistenza adeguate degli ospiti, incluse le
@@ -289,17 +329,7 @@ g) dispongono delle infrastrutture, degli apparecchi e degli strumenti
 necessari per la cura e l'assistenza degli ospiti.
 Art. 16
 1
-Case per anziani e di cura, unità di cura e appartamenti protetti soddi- 3. Personale
-a) Qualità
-sfano le esigenze di qualità relative al personale se:
-
-1.7.2011
-
-5
-
-500.010
-
-Ordinanza relativa alla legge sull'igiene pubblica
+Case per anziani e di cura, unità di cura e appartamenti protetti soddisfano le esigenze di qualità relative al personale se:
 a) il responsabile dell'offerta dispone di un diploma di direttore di casa di
 cura riconosciuto dall'Ufficio dell'igiene pubblica o di una formazione
 equivalente;
@@ -322,11 +352,15 @@ se l'esercizio dimostra di non aver potuto reclutare personale corrispondente al
 L'effettivo di personale necessario non può essere inferiore all'85 percento
 dell'effettivo di personale necessario secondo l'articolo 17.
 
-b) Quantità
+1.1.2012
+
+Ordinanza relativa alla legge sull'igiene pubblica
+
+500.010
 
 Art. 17
 1 1)
-Le case per anziani e di cura, le unità di cura e gli appartamenti protetti
+Le case per anziani e di cura, le unità di cura e gli appartamenti protetti b) Quantità
 soddisfano le esigenze di quantità relative al personale, se è disponibile
 l'effettivo di personale necessario per la cura e l'assistenza adeguate degli
 ospiti, per garantire la qualità e per seguire gli apprendisti e se viene
@@ -342,19 +376,7 @@ All'effettivo di personale che risulta dal capoverso 2 vanno aggiunti i
 seguenti supplementi:
 a) il 15 percento per prestazioni non soggette alla LAMal;
 b) dieci minuti di tempo al giorno per ospite del livello SCCP 0.
-
-1) Testo giusta art. 35b O della legge sulla cura degli ammalati, CSC 506.060,
-
-entrato in vigore il 1° gennaio 2011
-
-6
-
-1.7.2011
-
-Ordinanza relativa alla legge sull'igiene pubblica
-
-500.010
-
+4
 All'effettivo di personale che risulta dal capoverso 3 vanno aggiunti i
 seguenti supplementi:
 a) il dieci percento per il tempo improduttivo;
@@ -367,45 +389,46 @@ demenza.
 5
 Le prestazioni lavorative di apprendisti dei cicli di formazione cura e
 assistenza vengono riconosciute in misura del 30 percento.
-6 1)
+6 2)
 Le case per anziani e di cura, le unità di cura e gli appartamenti protetti
 sono tenuti a:
 a) mettere a disposizione per ogni anno di tirocinio posti di apprendistato per operatori sociosanitari (OSS) in misura di almeno un ventesimo dell'effettivo di personale necessario per una cura e un'assistenza adeguate;
 b) mettere a disposizione per ogni anno di tirocinio per infermieri SSS
 posti di pratica in misura di almeno un sessantesimo dell'effettivo di
 personale necessario per una cura e un'assistenza adeguate.
-7 2)
-In singoli casi l'Ufficio dell'igiene pubblica può prevedere delle eccezioni.
-4
 
-Art. 18
-Le case per anziani e di cura, le unità di cura e gli appartamenti protetti 4. Direttive sulla
-qualità
-devono soddisfare le seguenti direttive sulla qualità:
-a) l'esercizio applica un sistema di management della qualità orientato
-al processo che include standard relativi ai settori stabiliti dall'Ufficio
-dell'igiene pubblica. Il sistema di management della qualità deve
-essere certificato da un ufficio accreditato dal Servizio d'accreditamento svizzero per il settore sanitario;
-b) l'esercizio garantisce una qualità di cura e di assistenza adeguata;
-c) 3)i collaboratori seguono corsi di perfezionamento interni o esterni in
-misura pari almeno all'uno percento delle ore prestate.
+1) Testo giusta art. 35b O della legge sulla cura degli ammalati, CSC 506.060,
 
-1) Introduzione giusta art. 35b O della legge sulla cura degli ammalati, CSC
+entrato in vigore il 1° gennaio 2011
+2) Introduzione giusta art. 35b O della legge sulla cura degli ammalati, CSC
 
 506.060, entrata in vigore il 1° gennaio 2011
-2) Nuova numerazione del capoverso a seguito dell'introduzione del capoverso 6
-3) Introduzione giusta art. 35b O della legge sulla cura degli ammalati, CSC
-
-506.060, entrata in vigore il 1° gennaio 2011
-1.7.2011
+1.1.2012
 
 7
 
 500.010
 
 Ordinanza relativa alla legge sull'igiene pubblica
+1)In singoli casi l'Ufficio dell'igiene pubblica può prevedere delle eccezioni.
 
-3.
+7
+
+4. Direttive sulla
+qualità
+
+Art. 18
+Le case per anziani e di cura, le unità di cura e gli appartamenti protetti
+devono soddisfare le seguenti direttive sulla qualità:
+a) l'esercizio applica un sistema di management della qualità orientato
+al processo che include standard relativi ai settori stabiliti dall'Ufficio
+dell'igiene pubblica. Il sistema di management della qualità deve
+essere certificato da un ufficio accreditato dal Servizio d'accreditamento svizzero per il settore sanitario;
+b) l'esercizio garantisce una qualità di cura e di assistenza adeguata;
+c) 2)i collaboratori seguono corsi di perfezionamento interni o esterni in
+misura pari almeno all'uno percento delle ore prestate.
+
+4.
 Presupposti per
 l'autorizzazione
 1. Esercizio
@@ -413,11 +436,7 @@ l'autorizzazione
 2. Personale
 a) Qualità
 
-b) Quantità
-
-8
-
-SERVIZI DI CURA E ASSISTENZA A DOMICILIO
+SERVIZI DI CURA E ASSISTENZA A DOMICILIO 3)
 
 Art. 19
 I servizi di cura e assistenza a domicilio soddisfano i requisiti dal punto di
@@ -435,7 +454,26 @@ Art. 20
 I servizi di cura e assistenza a domicilio soddisfano i requisiti dal punto
 di vista del personale se:
 a) il direttore dispone di una formazione in economia aziendale riconosciuta dall'Ufficio dell'igiene pubblica o di una formazione equivalente;
-b) il responsabile del settore cura e assistenza dispone di un diploma
+
+1) Nuova numerazione del capoverso a seguito dell'introduzione del capoverso 6
+2) Introduzione giusta art. 35b O della legge sulla cura degli ammalati, CSC
+
+506.060, entrata in vigore il 1° gennaio 2011
+3) Nuova numerazione in seguito all'introduzione del titolo intermedio 2; entrata in
+
+vigore il 1° gennaio 2012
+
+8
+
+1.1.2012
+
+Ordinanza relativa alla legge sull'igiene pubblica
+
+500.010
+
+b)
+
+il responsabile del settore cura e assistenza dispone di un diploma
 federale di infermiere, nonché di un postdiploma in cure riconosciuto
 dall'Ufficio dell'igiene pubblica o di una formazione equivalente;
 c) il capointervento è in possesso di un diploma federale di infermiere,
@@ -448,27 +486,17 @@ L'Ufficio dell'igiene pubblica può concedere eccezioni limitate nel tempo
 riguardo ai requisiti di perfezionamento professionale di cui alle lettere b e
 c se il servizio dimostra di non aver potuto reclutare personale corrispondente a questi requisiti.
 Art. 21
-I servizi di cura e assistenza a domicilio soddisfano i requisiti dal punto di
+I servizi di cura e assistenza a domicilio soddisfano i requisiti dal punto di b) Quantità
 vista del personale se:
 a) è data la struttura del personale conformemente all'articolo 22 lettere
 c e d;
 b) è destinato alla qualità e alla gestione del personale un volume
 d'impiego pari al quattro percento per ogni impiego a tempo pieno;
 c) sono destinati all'accompagnamento 0,1 impieghi per ogni apprendista dei cicli di formazione cura e assistenza;
-1.7.2011
-
-Ordinanza relativa alla legge sull'igiene pubblica
-
-500.010
-
-1)mettono a disposizione per ogni anno di tirocinio posti di apprendistato per operatori sociosanitari (OSS) in misura di almeno un
+d) 1)mettono a disposizione per ogni anno di tirocinio posti di apprendistato per operatori sociosanitari (OSS) in misura di almeno un
 sessantesimo del personale effettivo di cura e assistenza;
-2)mettono a disposizione per i primi due anni di tirocinio per infermieri SSS posti di pratica in misura di almeno un sessantesimo del
+e) 2)mettono a disposizione per i primi due anni di tirocinio per infermieri SSS posti di pratica in misura di almeno un sessantesimo del
 personale effettivo di cura e assistenza.
-
-d)
-e)
-
 Art. 22
 sulla
 I servizi di cura e assistenza a domicilio devono soddisfare le seguenti 3. Direttive
@@ -477,21 +505,6 @@ direttive sulla qualità:
 a) 4)i servizi applicano un sistema di management della qualità
 orientato al processo che include standard relativi ai settori stabiliti
 dall'Ufficio dell'igiene pubblica;
-b) i collaboratori seguono corsi di perfezionamento interni o esterni in
-misura pari almeno all'uno percento delle ore prestate;
-c) la struttura del personale è tale che prestazioni di cura conformemente all'articolo 7 capoverso 2 lettera b dell'ordinanza sulle prestazioni vengono fornite in misura del 15 percento al massimo da personale di cura ausiliario;
-d) la struttura del personale è tale che prestazioni di cura conformemente all'articolo 7 capoverso 2 lettera c dell'ordinanza sulle prestazioni vengono fornite in misura del 75 percento al massimo da personale di cura ausiliario.
-
-III.
-
-Valutazione della qualità delle strutture sanitarie e delle
-offerte di cura e assistenza 5)
-
-Art. 22a 6)
-Le strutture sanitarie, le offerte per la cura e l'assistenza stazionarie di Rilevamenti della
-persone anziane e bisognose di cure, nonché i servizi di cura e assistenza a qualità
-domicilio devono partecipare ai rilevamenti della qualità di organizzazioni
-operanti a livello nazionale stabiliti dal Governo.
 1) Introduzione giusta art. 35b O della legge sulla cura degli ammalati, CSC
 
 506.060, entrata in vigore il 1° gennaio 2011
@@ -504,31 +517,42 @@ entrato in vigore il 1° gennaio 2011
 4) Testo giusta art. 35b O della legge sulla cura degli ammalati, CSC 506.060,
 
 entrato in vigore il 1° gennaio 2011
-5) Testo giusta art. 35b O della legge sulla cura degli ammalati, CSC 506.060,
-
-entrato in vigore il 1° gennaio 2011
-6) Introduzione giusta art. 35b O della legge sulla cura degli ammalati, CSC
-
-506.060, entrata in vigore il 1° gennaio 2011
-1.7.2011
+1.1.2012
 
 9
 
 500.010
 
+Ordinanza relativa alla legge sull'igiene pubblica
+b)
+
+i collaboratori seguono corsi di perfezionamento interni o esterni in
+misura pari almeno all'uno percento delle ore prestate;
+la struttura del personale è tale che prestazioni di cura conformemente all'articolo 7 capoverso 2 lettera b dell'ordinanza sulle prestazioni vengono fornite in misura del 15 percento al massimo da personale di cura ausiliario;
+la struttura del personale è tale che prestazioni di cura conformemente all'articolo 7 capoverso 2 lettera c dell'ordinanza sulle prestazioni vengono fornite in misura del 75 percento al massimo da personale di cura ausiliario.
+
+c)
+
+d)
+
+III.
+
+Rilevamenti della
+qualità
+
 Campo di attività
 
-Obbligo di
-notifica
+Valutazione della qualità delle strutture sanitarie, delle
+case per partorienti e delle offerte di cura e assistenza 1)
 
-Levatrice/ostetrico; obblighi
-professionali 4)
-
-Ordinanza relativa alla legge sull'igiene pubblica
+Art. 22a 2)
+Le strutture sanitarie, le case per partorienti, le offerte per la cura e l'assistenza stazionarie di persone anziane e bisognose di cure, nonché i servizi
+di cura e assistenza a domicilio devono partecipare ai rilevamenti della
+qualità di organizzazioni operanti a livello nazionale stabiliti dal Governo.
 
 IV.
 
-Autorizzazioni all'esercizio della professione 1)
+Autorizzazioni all'esercizio della professione 3)
 
 1.
 
@@ -545,9 +569,24 @@ Se il trattamento dello stato di una persona supera le loro conoscenze e
 capacità professionali specifiche, sono tenute a chiamare a consulto una
 persona che dispone delle rispettive conoscenze e capacità professionali
 specifiche.
-Art. 23a 2)
-La cessazione di un'attività soggetta ad autorizzazione nel Cantone e il
-trasferimento dell'ubicazione dello studio vanno notificati all'Ufficio entro
+
+1) Testo giusta DG del 1° novembre 2011; entrato in vigore il 1° gennaio 2012
+2) Testo giusta DG del 1° novembre 2011; entrato in vigore il 1° gennaio 2012
+3) Testo giusta art. 35b O della legge sulla cura degli ammalati, CSC 506.060,
+
+entrato in vigore il 1° gennaio 2011
+
+10
+
+1.1.2012
+
+Ordinanza relativa alla legge sull'igiene pubblica
+
+500.010
+
+Art. 23a 1)
+La cessazione di un'attività soggetta ad autorizzazione nel Cantone e il Obbligo di
+trasferimento dell'ubicazione dello studio vanno notificati all'Ufficio entro notifica
 20 giorni.
 
 2.
@@ -557,40 +596,19 @@ PROFESSIONI
 
 Art.
 
-24 – 25 3)
+24 – 25 2)
 
 Art. 26
 1
-In caso di complicazioni durante la gravidanza, il parto o il puerperio la
+In caso di complicazioni durante la gravidanza, il parto o il puerperio la Levatrice/ostetrico; obblighi
 levatrice ha l'obbligo di chiamare a consulto un medico.
+professionali 3)
 2
 Gli stati anomali riscontrati nella madre e nel bambino devono essere
 immediatamente notificati a un medico.
 3
 In caso di bambini nati morti la levatrice è tenuta a informare il medico
 distrettuale.
-
-1) Testo giusta art. 35b O della legge sulla cura degli ammalati, CSC 506.060,
-
-entrato in vigore il 1° gennaio 2011
-2) Introduzione giusta art. 12 cpv. 2 OLAdLATer, CSC 500.510, entrata in vigore
-
-il 1° gennaio 2011
-3) Abrogazione giusta art. 12 cpv. 2 OLAdLATer, CSC 500.510, entrata in vigore
-
-il 1° gennaio 2011
-4) Testo giusta art. 12 cpv. 2 OLAdLATer, CSC 500.510, entrato in vigore il
-
-1° gennaio 2011
-
-10
-
-1.7.2011
-
-Ordinanza relativa alla legge sull'igiene pubblica
-
-500.010
-
 Art. 27
 L'autorizzazione all'esercizio della professione di terapeuta naturalista Terapeuta
 naturalista
@@ -608,16 +626,49 @@ c) per il settore naturopatia tradizionale europea: una registrazione
 presso il Registro di medicina empirica o il superamento dell'esame
 presso la Commissione d'esame e di certificazione dell'Associazione
 svizzera dei naturopati.
+
+1) Introduzione giusta art. 12 cpv. 2 OLAdLATer, CSC 500.510, entrata in vigore
+
+il 1° gennaio 2011
+2) Abrogazione giusta art. 12 cpv. 2 OLAdLATer, CSC 500.510, entrata in vigore
+
+il 1° gennaio 2011
+3) Testo giusta art. 12 cpv. 2 OLAdLATer, CSC 500.510, entrato in vigore il
+
+1° gennaio 2011
+1.1.2012
+
+11
+
+500.010
+
+Ordinanza relativa alla legge sull'igiene pubblica
+
+2. Rilascio
+dell'autorizzazione
+
 Art. 28
-L'autorizzazione all'esercizio della professione di terapeuta naturalista 2. Rilascio
-viene rilasciata secondo la registrazione presso il Registro di medicina dell'autorizzazione
+L'autorizzazione all'esercizio della professione di terapeuta naturalista
+viene rilasciata secondo la registrazione presso il Registro di medicina
 empirica, rispettivamente secondo il metodo esaminato da esperti
 dell'organizzazione professionale in questione.
+
+3. Utilizzo di
+medicamenti
+
+4. Obblighi
+professionali
+
+Psicoterapeuta;
+requisito per
+l'ammissione
+
+12
+
 Art. 29
 1
-Al terapeuta naturalista è permesso l'utilizzo di medicamenti ammessi 3. Utilizzo di
-non soggetti all'obbligo di prescrizione medica o di medicamenti non sog- medicamenti
-getti all'obbligo di ammissione, come segue:
+Al terapeuta naturalista è permesso l'utilizzo di medicamenti ammessi
+non soggetti all'obbligo di prescrizione medica o di medicamenti non soggetti all'obbligo di ammissione, come segue:
 a) nel settore dell'omeopatia, l'utilizzo di medicamenti omeopatici;
 b) nel settore della medicina tradizionale cinese, l'utilizzo di medicamenti della medicina tradizionale cinese;
 c) nel settore della naturopatia tradizionale europea, l'utilizzo di medicamenti di medicina alternativa, eccettuati quelli dei settori dell'omeopatia e della medicina tradizionale cinese.
@@ -625,38 +676,17 @@ c) nel settore della naturopatia tradizionale europea, l'utilizzo di medicamenti
 Gli è vietato raccomandare a pazienti l'utilizzo di medicamenti soggetti
 all'obbligo di prescrizione medica. Deve contrassegnare le raccomandazioni scritte di medicamenti delle categorie di vendita da C a E come "raccomandazione per medicamenti".
 Art. 30
-4. Obblighi
 Al terapeuta naturalista è vietato:
-professionali
 a) effettuare prelievi di sangue e iniezioni o eseguire altre pratiche che
 comportano lesioni ed emorragie. Fanno eccezione il salasso, il
 metodo Baunscheidt e la terapia con sanguisughe;
 b) utilizzare sostanze e altri mezzi fisici che minacciano la salute;
-
-1.7.2011
-
-11
-
-500.010
-
-Ordinanza relativa alla legge sull'igiene pubblica
-c)
-
-eseguire interventi medici, nonché operazioni chirurgiche e di ostetricia;
-trattare malattie trasmissibili soggette all'obbligo di notifica, incluse
+c) eseguire interventi medici, nonché operazioni chirurgiche e di ostetricia;
+d) trattare malattie trasmissibili soggette all'obbligo di notifica, incluse
 le malattie veneree;
-procedere a manipolazioni alla colonna vertebrale e all'apparato
+e) procedere a manipolazioni alla colonna vertebrale e all'apparato
 motorio;
-stilare perizie ufficiali, rilasciare certificati e attestazioni ufficiali.
-
-d)
-e)
-f)
-
-Psicoterapeuta;
-requisito per
-l'ammissione
-
+f) stilare perizie ufficiali, rilasciare certificati e attestazioni ufficiali.
 Art. 31
 L'autorizzazione all'attività psicoterapeutica viene rilasciata ai candidati
 senza diploma federale di medico che comprovano:
@@ -664,42 +694,41 @@ a) un titolo di studio in psicologia quale materia principale o una
 combinazione di materie corrispondente presso un'università
 svizzera. In casi motivati l'Ufficio dell'igiene pubblica può
 riconoscere una formazione di base diversa;
-b) una formazione basata su un metodo psicoterapeutico scientificamente riconosciuto, la cui efficacia si estende ad un vasto campo di
+
+1.1.2012
+
+Ordinanza relativa alla legge sull'igiene pubblica
+b)
+
+500.010
+
+una formazione basata su un metodo psicoterapeutico scientificamente riconosciuto, la cui efficacia si estende ad un vasto campo di
 applicazione;
-c) l'applicazione approfondita del metodo psicoterapeutico scelto sulla
+l'applicazione approfondita del metodo psicoterapeutico scelto sulla
 propria persona e su altre persone sotto controllo specialistico;
-d) conoscenze teoriche sufficienti relative all'insieme dello sviluppo
+conoscenze teoriche sufficienti relative all'insieme dello sviluppo
 della personalità e ai suoi disturbi (inclusi quelli nell'infanzia e nell'adolescenza), su basi scientificamente riconosciute;
-e) un'attività pratica che includa l'insieme degli stati psicopatologici
+un'attività pratica che includa l'insieme degli stati psicopatologici
 dell'età adulta e/o dell'infanzia e dell'adolescenza. Essa può essere
 parte della formazione psicoterapeutica;
-f) 400 sedute di terapia.
-Art.
+400 sedute di terapia.
 
-Osteopatia
+c)
+d)
+e)
+f)
+Art.
 
 32 1)
 
 Art. 33
 1
+Osteopatia
 L'attività di osteopata necessita di un'autorizzazione.
 2
 L'autorizzazione all'esercizio della professione di osteopata viene rilasciata se il candidato è in possesso del diploma intercantonale e se soddisfa gli altri presupposti secondo l'articolo 30 della legge sull'igiene pubblica 2).
 
-1) Abrogazione giusta art. 12 cpv. 2 OLAdLATer, CSC 500.510, entrata in vigore
-
-il 1° gennaio 2011
-2) CSC 500.000
-
-12
-
-1.7.2011
-
-Ordinanza relativa alla legge sull'igiene pubblica
-
 3.
-
-500.010
 
 SUPPLENZA
 
@@ -722,18 +751,38 @@ La confezione originale più piccola è determinata dal Compendio svizzero Conse
 medicamenti da
 dei medicamenti®.
 parte di medici
+
+1) Abrogazione giusta art. 12 cpv. 2 OLAdLATer, CSC 500.510, entrata in vigore
+
+il 1° gennaio 2011
+2) CSC 500.000
+
+1.1.2012
+
+13
+
+500.010
+
+Ordinanza relativa alla legge sull'igiene pubblica
+
 Art. 36
-Il servizio di pronto soccorso continuato è garantito se un titolare di un Servizio di pronto
-delle
-diploma federale di farmacista o di un diploma di farmacista riconosciuto soccorso
+Servizio di pronto Il servizio di pronto soccorso continuato è garantito se un titolare di un
+soccorso delle
+diploma federale di farmacista o di un diploma di farmacista riconosciuto
 farmacie
 in tutta la Svizzera è raggiungibile telefonicamente 24 ore su 24 e se la
 dispensazione di medicamenti è assicurata entro 30 minuti.
+
+Disposizioni
+transitorie
+1. Autorizzazioni
+
+2. Naturopatia
+
 Art. 37
 1
-L'esercizio della professione che si basa su un'autorizzazione concessa Disposizioni
-prima dell'entrata in vigore della presente ordinanza rimane consentito nei transitorie
-1. Autorizzazioni
+L'esercizio della professione che si basa su un'autorizzazione concessa
+prima dell'entrata in vigore della presente ordinanza rimane consentito nei
 limiti dell'autorizzazione concessa.
 2
 Le offerte per la cura e l'assistenza stazionarie di pazienti lungodegenti e
@@ -741,19 +790,11 @@ persone anziane, nonché le offerte di servizi per la cura e l'assistenza a
 domicilio devono soddisfare i presupposti per l'autorizzazione conformemente all'articolo 14 segg., rispettivamente all'articolo 19 segg. entro il
 31 dicembre 2010.
 Art. 38
-Alle persone che prima del 1° aprile 2006 sono state esonerate dall'esame 2. Naturopatia
+Alle persone che prima del 1° aprile 2006 sono state esonerate dall'esame
 in virtù dei regolamenti o degli statuti della shp, dell'OPS-MTC o della
 SPAK viene rilasciata l'autorizzazione all'esercizio della professione
 anche se non soddisfano i presupposti per l'autorizzazione conformemente
 all'articolo 27.
-
-1.7.2011
-
-13
-
-500.010
-
-Ordinanza relativa alla legge sull'igiene pubblica
 
 V.
 3. Servizi di cura
@@ -786,4 +827,4 @@ La presente ordinanza entra in vigore il 1° gennaio 2009.
 
 14
 
-1.7.2011
+1.1.2012
