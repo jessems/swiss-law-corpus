@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "611"
 title: "Verordnung über den Finanzausgleich"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/51948/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/51950/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9809"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 611
 Verordnung
 über den Finanzausgleich
-vom 3. Dezember 2002* (Stand 1. Januar 2009)
+vom 3. Dezember 2002* (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 2, 4, 5 Absätze 3 und 4, 9 Absatz 3, 10 Absatz 4, 11 Absatz
@@ -25,23 +25,24 @@ I. Grundlagen
 § 12
 
 Zuständigkeit
-Das Finanzdepartement ist zuständiges Departement gemäss Gesetz über den Finanzausgleich vom 5. März 2002 3 (Gesetz). Bei Gemeindefusionen ist das Justiz- und Sicherheitsdepartement zuständig.
+Das Justiz- und Sicherheitsdepartement ist zuständiges Departement gemäss Gesetz
+über den Finanzausgleich vom 5. März 2002 3 (Gesetz).
+
 1
 
 2
 
-Die Dienststelle Statistik berechnet die Finanzausgleichsleistungen, insbesondere das
+Die Lustat Statistik Luzern berechnet die Finanzausgleichsleistungen, insbesondere das
 Ressourcenpotenzial, den Ressourcenausgleich, die Beiträge an den Disparitätenabbau,
-den Lastenausgleich und die Übergangsregelung, zuhanden des Finanzdepartementes
-und des Justiz- und Sicherheitsdepartementes. Sie wendet dabei die in den Anhängen 1
-bis 5 publizierten statistischen Formeln an.
+den Lastenausgleich und die Übergangsregelung, zuhanden des Justiz- und Sicherheitsdepartementes. Sie wendet dabei die in den Anhängen 1 bis 5 publizierten statistischen
+Formeln an.
 
 * G 2002 558; Abkürzung FAV
 1
 SRL Nr. 610 (G 2002 257)
 2
-Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 16. März 2007, in Kraft seit dem 1. Juli
-2007 (G 2007 33).
+Fassung gemäss Änderung vom 6. Dezember 2011 der SRL Nr. 37, in Kraft seit dem 1. Januar 2012
+(G 2011 380).
 3
 SRL Nr. 610. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -55,12 +56,12 @@ Wirkungsbericht
 1
 
 Im Jahr 2005 wird dem Grossen Rat in der zweiten Hälfte des Jahres Bericht erstattet.
-Danach wird alle vier Jahre ein Wirkungsbericht erarbeitet. Der Verband Luzerner Gemeinden ist bei der Erarbeitung miteinzubeziehen. 4
+Danach wird alle vier Jahre ein Wirkungsbericht erarbeitet. Der Verband Luzerner
+Gemeinden ist bei der Erarbeitung miteinzubeziehen. 4
 2
 
 Der Wirkungsbericht zeigt, wie sich die einzelnen Instrumente des Finanzausgleichs
 ausgewirkt haben, und beschreibt die Entwicklung der Gemeinde- und der Kantonsfinanzen in der zu untersuchenden Zweijahres- beziehungsweise Vierjahresperiode.
-
 3
 
 Er gibt Auskunft über die Zielerreichung nach § 1 des Gesetzes und enthält Ausführungen über die Entwicklung der kommunalen und regionalen Disparitäten im Kanton.
@@ -69,8 +70,8 @@ II. Ressourcenausgleich
 §3
 
 Ressourcenpotenzial
-Bei der Berechnung des Ressourcenpotenzials für die Erbschafts- und Schenkungssteuer wird der den Gemeinden zustehende Betrag aus der Nachkommenserbschaftssteuer
-nicht mitberücksichtigt.
+Bei der Berechnung des Ressourcenpotenzials für die Erbschafts- und Schenkungssteuer wird der den Gemeinden zustehende Betrag aus der Nachkommenserbschaftssteuer nicht mitberücksichtigt.
+
 1
 
 2
@@ -79,7 +80,7 @@ Die Regierungsstatthalterin oder der Regierungsstatthalter überprüft die richt
 Sind Korrekturen nötig, werden diese nach Rücksprache mit der Gemeinde ausgeführt.
 3
 
-Das Finanzdepartement erlässt die für die Berechnung des Ressourcenpotenzials notwendigen Weisungen. 5
+Das Justiz- und Sicherheitsdepartement erlässt die für die Berechnung des Ressourcenpotenzials notwendigen Weisungen. 5
 
 §4
 
@@ -99,8 +100,8 @@ b. Regionalzentren 4 Prozentpunkte. 6
 Fassung gemäss Änderung vom 20. November 2007, in Kraft seit dem 1. Dezember 2007
 (G 2007 380).
 5
-Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 16. März 2007, in Kraft seit dem 1. Juli
-2007 (G 2007 33).
+Fassung gemäss Änderung vom 6. Dezember 2011 der SRL Nr. 37, in Kraft seit dem 1. Januar 2012
+(G 2011 380).
 6
 Fassung gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124).
 
@@ -115,7 +116,8 @@ drei Jahre nach der Definition nach § 4 Absatz 3 des Gesetzes errechnet und mit
 mittleren Steuerfuss der Gemeinden über die gleiche Periode verglichen.
 4
 
-Für jeden Steuerhundertstel, um den der massgebliche Steuerfuss die vorgegebene Limite nach § 5 Absatz 3 des Gesetzes unterschreitet, wird der Ressourcenausgleich des
+Für jeden Steuerhundertstel, um den der massgebliche Steuerfuss die vorgegebene
+Limite nach § 5 Absatz 3 des Gesetzes unterschreitet, wird der Ressourcenausgleich des
 Auszahlungsjahres um fünf Prozent gekürzt.
 
 III. Lastenausgleich
@@ -127,8 +129,8 @@ Berechnung und Verteilung
 1
 
 Für die Berechnung des topografischen Lastenausgleichs werden die Bevölkerungszahl
-nach kantonaler Bevölkerungsstatistik (mittlere Wohnbevölkerung), die landwirtschaftlich genutzte Fläche (ohne Sömmerungsgebiet) gemäss dem landwirtschaftlichen Produktionskataster des Bundesamtes für Landwirtschaft, die Länge der Güter- und Gemeindestrassen und die Länge der Fliessgewässer nach den Statistiken der zuständigen
-kantonalen Dienststellen berücksichtigt.
+nach kantonaler Bevölkerungsstatistik (mittlere Wohnbevölkerung), die landwirtschaftlich genutzte Fläche (ohne Sömmerungsgebiet) gemäss dem landwirtschaftlichen Produktionskataster des Bundesamtes für Landwirtschaft, die Länge der Güter- und
+Gemeindestrassen und die Länge der Fliessgewässer nach den Statistiken der zuständigen kantonalen Dienststellen berücksichtigt.
 2
 
 Für die landwirtschaftlich genutzte Fläche nach dem landwirtschaftlichen Produktionskataster des Bundesamtes für Landwirtschaft werden insgesamt 50 Prozent der für den
@@ -136,7 +138,8 @@ topografischen Lastenausgleich zur Verfügung stehenden Mittel ausgerichtet, fü
 Güter- und Gemeindestrassen 40 Prozent und für die Fliessgewässer ohne Seen 10 Prozent.
 3
 
-Die landwirtschaftlich genutzte Fläche wird nach den Erschwerniszonen gemäss landwirtschaftlichem Produktionskataster des Bundesamtes für Landwirtschaft wie folgt gewichtet:
+Die landwirtschaftlich genutzte Fläche wird nach den Erschwerniszonen gemäss landwirtschaftlichem Produktionskataster des Bundesamtes für Landwirtschaft wie folgt
+gewichtet:
 a. die erweiterte Übergangszone mit 0,
 b. die Übergangszone mit 0,
 c. die Hügelzone mit 1,
@@ -157,7 +160,8 @@ Nr. 611
 
 4
 
-Die Länge der Güter- und Gemeindestrassen wird nach Strassenklassen wie folgt gewichtet:
+Die Länge der Güter- und Gemeindestrassen wird nach Strassenklassen wie folgt
+gewichtet:
 a. die Güterstrassen Landwirtschaft 1. Klasse mit 1,
 b. die Güterstrassen Waldwirtschaft 1. Klasse mit 0,1,
 c. die Güterstrassen Landwirtschaft 2. Klasse mit 1,
@@ -166,6 +170,7 @@ e. die Gemeindestrassen 1. Klasse mit 1,
 f. die übrigen Güter- und Gemeindestrassen mit 0.
 Die Summe der gemäss Absatz 4a–f nach Strassenklassen gewichteten Längen der Güter- und Gemeindestrassen wird mit dem Verhältnis zwischen gewichteter und ungewichteter landwirtschaftlicher Nutzfläche gemäss Absatz 3 gewichtet. Die Beiträge werden an Gemeinden ausgerichtet, deren zweifach gewichtete Länge der Güter- und
 Gemeindestrassen pro Einwohner das kantonale Mittel um mehr als 15 Prozent übersteigt. 9
+
 5
 
 Für Fliessgewässer werden Beiträge an Gemeinden ausgerichtet, deren Fliessgewässerlänge pro Einwohner das kantonale Mittel um mehr als 80 Prozent übersteigt. 10
@@ -223,11 +228,13 @@ Der für höhere Lasten aus der Bevölkerungszusammensetzung zur Verfügung gest
 Betrag wird zur Hälfte an jene Gemeinden entrichtet, deren Anteil der ausländischen
 Wohnbevölkerung 115 Prozent des kantonalen Mittels übersteigt, und zur Hälfte an jene
 Gemeinden, deren Anteil der Wohnbevölkerung, die das 80. Altersjahr überschritten hat,
-115 Prozent des kantonalen Mittels übersteigt. Es wird je ein entsprechender Index berechnet, wobei der kantonale Mittelwert als Basiswert dient und gleich 100 gesetzt wird.
+115 Prozent des kantonalen Mittels übersteigt. Es wird je ein entsprechender Index
+berechnet, wobei der kantonale Mittelwert als Basiswert dient und gleich 100 gesetzt
+wird.
 2
+
 Für die Feststellung der Personenanteile ist die kantonale Bevölkerungsstatistik massgebend (mittlere Wohnbevölkerung).
 3
-
 Der Anteil der einzelnen Gemeinden bemisst sich nach der mit dem jeweiligen Index
 gewichteten Wohnbevölkerung (mittlere Wohnbevölkerung gemäss kantonaler Bevölkerungsstatistik).
 
@@ -248,14 +255,11 @@ Für die Berechnung der Anteile sind folgende Grundlagen massgebend:
 a. die Zupendlerinnen und Zupendler nach eidgenössischer Volkszählung,
 b. die Beschäftigten nach eidgenössischer Betriebszählung,
 c. die mittlere Wohnbevölkerung gemäss kantonaler Bevölkerungsstatistik (Berechnung der Arbeitsplatzdichte),
-d. die Wohnbevölkerung gemäss eidgenössischer Volkszählung (Berechnung der Anteile der Zupendlerinnen und der Zupendler). 14
+d. die Wohnbevölkerung gemäss eidgenössischer Volkszählung (Berechnung der
+Anteile der Zupendlerinnen und der Zupendler). 14
 3
 
 Es wird für die beiden Teilbereiche je ein entsprechender Index berechnet. Der kantonale Mittelwert wird als Basis verwendet und gleich 100 gesetzt. 15
-
-4
-Anspruchsberechtigt sind Gemeinden, deren jeweilige Indizes die Werte von 105
-Punkten übersteigen. Die Verteilung erfolgt anhand der mit den jeweiligen Indizes gewichteten Wohnbevölkerung.
 
 13
 14
@@ -269,10 +273,16 @@ Fassung gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (
 
 Nr. 611
 
+4
+Anspruchsberechtigt sind Gemeinden, deren jeweilige Indizes die Werte von 105
+Punkten übersteigen. Die Verteilung erfolgt anhand der mit den jeweiligen Indizes
+gewichteten Wohnbevölkerung.
+
 3. Finanzierung des Lastenausgleichs
 §9
 
 Teuerungsbedingte Anpassung
+
 Für die teuerungsbedingte Anpassung der Mittel für den topografischen und den soziodemografischen Lastenausgleich nach § 11 des Gesetzes gilt jeweils der Stand des Landesindexes der Konsumentenpreise vom November des zweiten Jahres vor dem Bezugsjahr verglichen mit jenem vom November des dritten Jahres vor dem Bezugsjahr.
 
 IV. Sonderbeiträge
@@ -286,39 +296,40 @@ Der Fonds nach § 12 des Gesetzes wird nicht verzinst.
 § 11
 
 Grundsatz
-
 Sonderbeiträge sind so einzusetzen, dass die gesuchstellenden Gemeinden dadurch auf
 Dauer wirksam und nachhaltig gestärkt werden. Sie können in der Regel nur als einmalige Beiträge ausgerichtet werden.
 
 § 12 16
 
 Gesuche
+Die Gesuche der Gemeinden sind beim Justiz- und Sicherheitsdepartement einzureichen und haben alle notwendigen Informationen und Unterlagen zu enthalten. 17
 
 1
 
-Die Gesuche der Gemeinden sind beim zuständigen Departement einzureichen und haben alle notwendigen Informationen und Unterlagen zu enthalten.
-2
-
-Das Departement prüft unter Mitwirkung der Regierungsstatthalterin oder des Regierungsstatthalters des entsprechenden Amtes die Gesuche und unterbreitet sie dem Regierungsrat zum Entscheid.
-
 16
+
 Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 16. März 2007, in Kraft seit dem 1. Juli
 2007 (G 2007 33).
+17
+Fassung gemäss Änderung vom 6. Dezember 2011 der SRL Nr. 37, in Kraft seit dem 1. Januar 2012
+(G 2011 380).
 
 Nr. 611
 
-§ 13 17
-
 7
+
+2
+Das Departement prüft unter Mitwirkung der Regierungsstatthalterin oder des Regierungsstatthalters des entsprechenden Amtes die Gesuche und unterbreitet sie dem Regierungsrat zum Entscheid.
+
+§ 13 18
+
 Prüfung der Wirkung
 
-Nach spätestens vier Jahren überprüft das Finanzdepartement die Wirkung der ausgerichteten Beiträge und erstattet dem Regierungsrat Bericht.
+Nach spätestens vier Jahren überprüft das Justiz- und Sicherheitsdepartement die Wirkung der ausgerichteten Beiträge und erstattet dem Regierungsrat Bericht.
 
 V. Mitwirkung der Gemeinden
 § 14
-
 Bereiche der Mitwirkung
-
 Die Gemeinden wirken insbesondere in folgenden Bereichen mit:
 a. Erlass von Weisungen nach § 3 Absatz 3 dieser Verordnung,
 b. Ausarbeitung des Wirkungsberichtes nach § 1 Absatz 2 des Gesetzes,
@@ -328,12 +339,11 @@ Gesetzes,
 e. Verteilung der Mittel für den soziodemografischen Lastenausgleich nach § 10 Absatz 4 des Gesetzes,
 f. Festlegung der Gesamtsumme der für den Lastenausgleich einzusetzenden Mittel
 nach § 11 Absatz 1 des Gesetzes,
-g. Aufteilung der Mittel auf den topografischen Lastenausgleich sowie den soziodemografischen Lastenausgleich und dessen drei Teilbereiche nach § 11 Absatz 2 des
-Gesetzes,
+g. Aufteilung der Mittel auf den topografischen Lastenausgleich sowie den soziodemografischen Lastenausgleich und dessen drei Teilbereiche nach § 11 Absatz 2
+des Gesetzes,
 h. Verteilung der Beiträge für den Abbau von Schulden in den Gemeinden nach § 21
 Absatz 4 des Gesetzes,
 i. Änderung dieser Verordnung durch den Regierungsrat.
-
 § 15
 
 Interessenvertretung
@@ -354,10 +364,10 @@ insbesondere auch jene, die an den Disparitätenabbau bezahlt, angemessen berüc
 
 Der Regierungsrat kann einzelne Gemeinden oder Gemeindegruppen separat anhören.
 
-17
+18
 
-Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 16. März 2007, in Kraft seit dem 1. Juli
-2007 (G 2007 33).
+Fassung gemäss Änderung vom 6. Dezember 2011 der SRL Nr. 37, in Kraft seit dem 1. Januar 2012
+(G 2011 380).
 
 8
 
@@ -389,7 +399,9 @@ d. die Bewertungsdifferenzen beim übrigen Verwaltungsvermögen nach Absatz 4.
 Falls einzelne unter Absatz 2b aufgeführte Investitionen bis im Jahr 2008 nicht erstellt
 sind, wird die Zahlung für die Entschuldung im Jahr 2008 entsprechend korrigiert. Eine
 Restanz von den für den Schuldenabbau bewilligten 70 Millionen Franken wird auf die
-übrigen Gemeinden, die Beiträge zum Abbau von Schulden erhalten, aufgeteilt. Der Regierungsrat kann die Frist in begründeten Fällen verlängern. 18
+übrigen Gemeinden, die Beiträge zum Abbau von Schulden erhalten, aufgeteilt. Der
+Regierungsrat kann die Frist in begründeten Fällen verlängern. 19
+
 4
 Verwaltungsvermögen, das ganz oder teilweise durch verursachergerechte Gebühren
 oder Taxen finanziert wird, ist dem Finanzvermögen wie folgt zuzurechnen:
@@ -410,7 +422,7 @@ Wert des Mittelverlustes
 Der Wert für die Begrenzung des Mittelverlustes (zumutbarer Mittelverlust) bemisst
 sich für die einzelnen Gemeinden wie folgt:
 
-18
+19
 
 Fassung gemäss Änderung vom 15. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 377).
 
@@ -430,44 +442,47 @@ Berechnung
 
 Die fusionierte Gemeinde erhält einen prozentualen Zuschlag bei der Mindestausstattung, welcher den Verlust, bezogen auf den Anspruch vor der Fusion, ausgleicht. Dieser
 Zuschlag wird nach § 23 des Gesetzes berechnet und jährlich bei der Neuberechnung
-des Ressourcenausgleichs berücksichtigt, solange die neue Gemeinde besitzstandsberechtigt ist. 19
+des Ressourcenausgleichs berücksichtigt, solange die neue Gemeinde besitzstandsberechtigt ist. 20
 2
 
-Den Gemeinden, die bis zum 1. Januar 2009 fusioniert haben, wird der Besitzstand garantiert, wie er sich aus der Berechnung gemäss § 23 des Gesetzes in der Fassung vom
-5. März 2002 20 ergibt. Ergibt sich aus dem Methodenwechsel gemäss den §§ 3, 4 und 5
-des Gesetzes in der Fassung vom 10. September 2007 21 ein Gewinn, wird er vom bestehenden Besitzstand abgezogen. Andernfalls wird der bestehende Besitzstand um den aus
-dem Methodenwechsel resultierenden Verlust erhöht. 22
+Den Gemeinden, die bis zum 1. Januar 2009 fusioniert haben, wird der Besitzstand
+garantiert, wie er sich aus der Berechnung gemäss § 23 des Gesetzes in der Fassung vom
+5. März 2002 21 ergibt. Ergibt sich aus dem Methodenwechsel gemäss den §§ 3, 4 und 5
+des Gesetzes in der Fassung vom 10. September 2007 22 ein Gewinn, wird er vom bestehenden Besitzstand abgezogen. Andernfalls wird der bestehende Besitzstand um den aus
+dem Methodenwechsel resultierenden Verlust erhöht. 23
 3
 
-Die einzelnen Teile des Lastenausgleichs werden vor und nach der Fusion einzeln gerechnet, und die Differenz wird als Besitzstand festgehalten. Während der Zeit der Besitzstandwahrung werden die einzelnen Beträge der Entwicklung der einzelnen Gefässe
-angepasst. 23
-
+Die einzelnen Teile des Lastenausgleichs werden vor und nach der Fusion einzeln
+gerechnet, und die Differenz wird als Besitzstand festgehalten. Während der Zeit der
+Besitzstandwahrung werden die einzelnen Beträge der Entwicklung der einzelnen
+Gefässe angepasst. 24
 4
 
-Den Gemeinden, die bis zum 1. Januar 2009 fusioniert haben, wird der Besitzstand garantiert, wie er sich aus der Berechnung gemäss § 23 des Gesetzes in der Fassung vom
-5. März 2002 24 ergibt. Ergibt sich aus dem Methodenwechsel gemäss den §§ 9 und 10
-des Gesetzes in der Fassung vom 10. September 2007 25 ein Gewinn, wird er vom bestehenden Besitzstand abgezogen. Andernfalls wird der bestehende Besitzstand um den aus
-dem Methodenwechsel resultierenden Verlust erhöht. 26
+Den Gemeinden, die bis zum 1. Januar 2009 fusioniert haben, wird der Besitzstand
+garantiert, wie er sich aus der Berechnung gemäss § 23 des Gesetzes in der Fassung vom
+5. März 2002 25 ergibt. Ergibt sich aus dem Methodenwechsel gemäss den §§ 9 und 10
+des Gesetzes in der Fassung vom 10. September 2007 26 ein Gewinn, wird er vom bestehenden Besitzstand abgezogen. Andernfalls wird der bestehende Besitzstand um den aus
+dem Methodenwechsel resultierenden Verlust erhöht. 27
 
-19
-
-Gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124), wurden die
-Absätze 1–4 neu gefasst. Die bisherigen Absätze 3–5 wurden zu den Absätzen 5–7.
 20
-G 2002 257 (SRL Nr. 610)
-21
-G 2007 313 (SRL Nr. 610)
-22
+
 Gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124), wurden die
 Absätze 1–4 neu gefasst. Die bisherigen Absätze 3–5 wurden zu den Absätzen 5–7.
+21
+G 2002 257 (SRL Nr. 610)
+22
+G 2007 313 (SRL Nr. 610)
 23
 Gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124), wurden die
 Absätze 1–4 neu gefasst. Die bisherigen Absätze 3–5 wurden zu den Absätzen 5–7.
 24
-G 2002 257 (SRL Nr. 610)
+Gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124), wurden die
+Absätze 1–4 neu gefasst. Die bisherigen Absätze 3–5 wurden zu den Absätzen 5–7.
 25
-G 2007 313 (SRL Nr. 610)
+G 2002 257 (SRL Nr. 610)
 26
+G 2007 313 (SRL Nr. 610)
+27
 Gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124), wurden die
 Absätze 1–4 neu gefasst. Die bisherigen Absätze 3–5 wurden zu den Absätzen 5–7.
 
@@ -477,17 +492,16 @@ Nr. 611
 
 5
 Falls sich durch die Fusion in der Summe ein negativer Finanzausgleichssaldo für die
-fusionierte Gemeinde ergibt, wird dieser ausbezahlt. 27
+fusionierte Gemeinde ergibt, wird dieser ausbezahlt. 28
 6
 
 Die Beiträge zum Ausgleich des Mittelverlustes vom und an den Ausgleichsfonds nach
 § 22 des Gesetzes bleiben unverändert. Die fusionierte Gemeinde erhält oder bezahlt die
-Summe der Ausgleichszahlungen der einzelnen Gemeinden vor der Fusion. 28
-
+Summe der Ausgleichszahlungen der einzelnen Gemeinden vor der Fusion. 29
 7
 
 Die Beiträge an den Abbau von Schulden in den Gemeinden nach § 21 des Gesetzes
-bleiben unverändert. Die fusionierte Gemeinde erhält die Summe der Entschuldungsbeiträge der einzelnen Gemeinden vor der Fusion. 29
+bleiben unverändert. Die fusionierte Gemeinde erhält die Summe der Entschuldungsbeiträge der einzelnen Gemeinden vor der Fusion. 30
 
 VII. Inkrafttreten
 § 19
@@ -501,16 +515,16 @@ Im Namen des Regierungsrates
 Der Schultheiss: Ulrich Fässler
 Der Staatsschreiber: Viktor Baumeler
 
-27
+28
 
 Gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124), wurden die
 Absätze 1–4 neu gefasst. Die bisherigen Absätze 3–5 wurden zu den Absätzen 5–7.
 Gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124), wurden die
 Absätze 1–4 neu gefasst. Die bisherigen Absätze 3–5 wurden zu den Absätzen 5–7.
-29
+30
 Gemäss Änderung vom 18. März 2008, in Kraft seit dem 1. Januar 2009 (G 2008 124), wurden die
 Absätze 1–4 neu gefasst. Die bisherigen Absätze 3–5 wurden zu den Absätzen 5–7.
-28
+29
 
 Nr. 611
 
