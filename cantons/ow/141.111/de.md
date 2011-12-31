@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "141.111"
 title: "Ausführungsbestimmungen über die Stellenbewertung und Entlöhnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/66785/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/66787/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12989"
 format: "pdf"
 ---
@@ -12,11 +12,11 @@ format: "pdf"
 141.111
 Ausführungsbestimmungen
 über die Stellenbewertung und Entlöhnung
-vom 23. Juni 19981
+vom 23. Juni 1998 1
 
 Der Regierungsrat des Kantons Obwalden,
 in Ausführung von Artikel 46 Buchstabe d, e, f und i der Personalverordnung
-vom 29. Januar 19982,
+vom 29. Januar 1998 2,
 beschliesst:
 
 I. Stellenbewertung und Funktionsstufen
@@ -58,12 +58,12 @@ Beschwerde bei der Personalkommission angefochten werden.
 
 Entscheide der Personalkommission können innert 20 Tagen beim
 Regierungsrat angefochten werden.
-Art. 43
+Art. 4 3
 
 Funktionsstufen
 
 Die Stellen werden auf Grund des Funktionswertes gemäss Anhang B zwölf
-Funktionsstufen zugeordnet.4
+Funktionsstufen zugeordnet. 4
 
 1
 
@@ -83,9 +83,10 @@ Staatspersonals und der Lehrpersonen vom 9. September 2008, in Kraft seit 1. Jan
 2009 (ABl 2008, 1503), die AB über die Anpassung des Verordnungsrechts des
 Regierungsrats zur Umsetzung der Rechtsweggarantie sowie der Bundesrechtspflege
 vom 25. November 2008, in Kraft seit 1. Januar 2009 (ABl 2008, 1996), Nachtrag vom
-15. September 2009, in Kraft seit 1. Januar 2010 (ABl 2009, 1588), und die AB über
+15. September 2009, in Kraft seit 1. Januar 2010 (ABl 2009, 1588), die AB über
 Anpassungen im Lohnsystem des Staatspersonals und der Lehrpersonen vom
-21. September 2010, in Kraft seit 1. Januar 2011 (ABl 2010, 1841)
+21. September 2010, in Kraft seit 1. Januar 2011 (ABl 2010, 1841), und Nachtrag vom
+22. November 2011, in Kraft seit 1. Januar 2012 (ABl 2011, 2021)
 GDB 141.11
 Fassung gemäss Nachtrag vom 18. März 2003
 
@@ -116,7 +117,7 @@ unabhängig von Leistung und Erfahrung.
 2
 
 Das Maximum eines Lohnbandes entspricht zusätzlichen 60 Prozent des
-Funktionslohnes.5
+Funktionslohnes. 5
 
 3
 
@@ -152,7 +153,7 @@ ausgedrückt werden. «A» entspricht der höchsten Bewertung.
 c. Bewertung «D»: Die Gesamtbeurteilung fällt genügend aus; die
 Gesamtbeurteilungen entsprechen aber noch nicht oder nicht mehr der
 SOLL-Erwartung gemäss Gesamtbeurteilung «C»: Die Gesamtleistung
-muss verbessert werden.6
+muss verbessert werden. 6
 d. Bewertung «E»: Die Gesamtbeurteilung fällt ungenügend aus. Im
 Personalgespräch sind besondere Massnahmen zur Lösung des
 Problems zu vereinbaren. Massnahmen, wie Lohnkürzungen oder die
@@ -163,6 +164,7 @@ zuständigen Stelle bestimmt werden.
 Die direkten Vorgesetzten besprechen ihre Gesamtbeurteilung im Hinblick
 auf die Lohngerechtigkeit im Quervergleich vor dem Personalgespräch mit
 den indirekten Vorgesetzten.
+
 4
 5
 6
@@ -206,7 +208,7 @@ Steigungsfaktor der Lohnleitlinie. Die beiden Prozentsätze aus Lohnentwicklungs
 individuelle Lohnentwicklung mit dem bisherigen Lohn zu multiplizieren ist.
 Der Berechnungsfaktor kann je nach Gewichtung auf 0 bis 100 Prozent
 eingestellt werden. Der Regierungsrat legt fest, wie stark der
-Berechnungsfaktor gewichtet wird.7
+Berechnungsfaktor gewichtet wird. 7
 Art. 10
 
 Berechnung der Löhne für das Folgejahr
@@ -217,7 +219,7 @@ Die Lohnvorschläge werden auf Grund der Bandposition und
 Gesamtbeurteilung mittels Lohnentwicklungsmatrix (Anhang C) sowie des
 Berechnungsfaktors (Anhang D) im Rahmen der für die persönliche
 Lohnentwicklung zur Verfügung stehenden Mittel für das folgende Jahr
-berechnet.8
+berechnet. 8
 
 2
 
@@ -233,7 +235,7 @@ auf
 der
 Basis
 des
-Funktionslohnes errechnet;9
+Funktionslohnes errechnet; 9
 b. entspricht die Summe aller Lohnvorschläge nicht den zur Verfügung
 gestellten
 Mitteln,
@@ -245,11 +247,10 @@ der
 Lohnentwicklungsmatrix um den Prozentsatz korrigiert, der sich aus dem
 Verhältnis zwischen finanzieller Vorgabe und der Summe aller
 Lohnvorschläge gemäss Rechenschritt nach Buchstabe a ergibt. Die
-Monatslöhne werden auf zehn Franken gerundet.10
-
+Monatslöhne werden auf zehn Franken gerundet. 10
 Art. 11
 
-Lohnanpassungen durch die Vorgesetzten11
+Lohnanpassungen durch die Vorgesetzten 11
 
 1
 
@@ -373,7 +374,7 @@ Inkrafttreten
 
 1
 
-Das Personalrecht gemäss Art. 45 bis 49 des Staatsverwaltungsgesetzes12
+Das Personalrecht gemäss Art. 45 bis 49 des Staatsverwaltungsgesetzes 12
 tritt auf den 1. Juli 1998 in Kraft.
 2
 
@@ -423,10 +424,10 @@ elle Geschicklichkeit)
 Verfügung
 3: Hoch, wenig Rückgriff auf bewährte
 Muster möglich
+4: Sehr
 hoch,
 innovative
 Probleme
-4: Sehr
 dominieren, hohe Kreativität verlangt
 D Körperliche Beanspruchung
 
@@ -449,21 +450,21 @@ Aufgabenkomplex
 F Bestimmtheit der Aufga1: Arbeitsausführung
 nach
 klaren
-Vorgaben, eindeutige Handlungsabläufe
 benerledigung/Problemlösung
+Vorgaben, eindeutige Handlungsabläufe
 2: Arbeitsausführung nach bekannten (Berufs-)Regeln
 3: Arbeitsausführung nach umfangreichen,
 vielfältigen Grundlagen bzw. Regeln
-
-AB über die Stellenbewertung und Entlöhnung
-
-141.111
-
 4: Einzelfälle werden im Rahmen von
 groben
 Richtlinien
 und
 Usanzen
+
+AB über die Stellenbewertung und Entlöhnung
+
+141.111
+
 selbständig bearbeitet
 5: Ziele sind bekannt, Zeitpunkt und Art der
 Massnahmen
@@ -477,9 +478,9 @@ GSchwierigkeitsgrad der
 Entscheidungen
 
 1: Keine eigentlichen Entscheide zu treffen
-2: Beurteilungskriterien und Folgen der EntEntscheide
-scheide
+2: Beurteilungskriterien und Folgen der Entscheide
 eindeutig.
+Entscheide
 wiederholen sich häufig
 3: Beurteilungskriterien und Folgen der Entscheide gut zu bestimmen
 4: Entscheide basieren zum Teil auf
@@ -501,15 +502,15 @@ Realisierung
 
 1: Realisierung erfordert keine besonderen
 Vorbereitungen
-erfordert
-eine
-gute
 2: Realisierung
-Arbeitsvorbereitung
 erfordert
 eine
 gute
+Arbeitsvorbereitung
 3: Realisierung
+erfordert
+eine
+gute
 dispositive Planung
 4: Realisierung erfordert Organisation und
 Planung
@@ -518,10 +519,10 @@ I Ausführungsverantwortung («selber machen»)
 
 1: Keine oder sehr geringe Verantwortung
 (unmittelbare Kontrollen durch Chef)
+2: Für
 Sorgfalt
 und/oder
 erhebliche
-2: Für
 Sachmittel (häufige Kontrollen)
 3: Für Richtigkeit und/oder erhebliche
 Finanzmittel (gelegentliche Kontrollen)
@@ -536,30 +537,30 @@ auch Durchset2: Teilweise vorhanden, als Stellvertreter
 zung nach aussen)
 3: Vorhanden, Folgen sofort feststellbar,
 wenige Unterstellte
+4: Mittel,
 gut
 überblickbar,
 mehrere
-4: Mittel,
 Unterstellte
 5: Hoch, Überblick nicht leicht. Viele Unterstellte
 6: Sehr hoch, Überblick anspruchsvoll,
 Folgen nur längerfristig feststellbar
 K Eigenständige Fachbzw. Projektverantwortung (auch als Korrektiv)
 
+1: Geringe
 oder
 nicht
 spezielle
-1: Geringe
 Verantwortung
 2: Mittel, im Berufsrahmen Chef vorhanden
+3: Hoch, repräsentiert Fachgebiet
+4: Sehr hoch, steht für Fachgebiet
+«gerade»
 
 AB über die Stellenbewertung und Entlöhnung
 
 141.111
 
-3: Hoch, repräsentiert Fachgebiet
-4: Sehr hoch, steht für Fachgebiet
-«gerade»
 L Arbeitsbedingungen (Umwelt, 1: Gute Arbeitsbedingungen
 Stress)
 2: Manchmal Beeinträchtigung
@@ -567,305 +568,249 @@ Stress)
 4: Dauernd Beeinträchtigung, manchmal
 Extrembedingungen
 
-Anhang B:13
+Anhang B: 13
 Funktionsstufen und Lohnleitlinien
 Lohnerhöhungen
 Funktionsstufe
 
 Funktionswert
 
-Start
-jahr
-
-Lohnminimu
-m 2010
+Startjahr
 
 Lohnminimum
-2011
+2012
 
 1
 
-15 – 17
+15 - 17
 
 19
 
-3 510
-
 2
 
-18 – 21
+18 - 21
 
 19
 
 3
 
-22 – 23
+22 - 23
+
+4
+5
+
+Lohnmaximum
+2012
+
+1.-5.
+Jahr
+
+6.-10.
+Jahr
+
+11.-15.
+Jahr
+
+16.-20.
+Jahr
+
+3‘560
+
+2.5%
+
+2.0%
+
+2.0%
+
+1.5%
+
+5'696
+
+3‘920
+
+2.5%
+
+2.0%
+
+2.0%
+
+1.5%
+
+6'272
 
 20
 
-4
+4‘310
 
-24 – 25
+3.0%
 
-22
+2.5%
 
-Lohnmaximum
-2010
+1.5%
 
-Lohnmaximum
-2011
+1.0%
 
-1,5%
+6'896
 
-5 616
-
-5 664
-
-2,0%
-
-1,5%
-
-6 176
-
-6 224
-
-1,5%
-
-1,0%
-
-6 784
-
-6 864
-
-1,5%
-
-1,0%
-
-7 472
-
-7 584
-
-1. -5.
-Jahr
-
-6. - 10.
-Jahr
-
-11. - 15.
-Jahr
-
-16. - 20.
-Jahr
-
-3 540
-
-2,5%
-
-2,0%
-
-2,0%
-
-3 860
-
-3 890
-
-2,5%
-
-2,0%
-
-4 240
-
-4 290
-
-3,0%
-
-2,5%
-
-4 670
-
-4 740
-
-3,0%
-
-2,5%
-
-5
-
-26 – 27
+24 - 25
 
 22
 
-5 170
+4‘750
 
-5 250
+3.0%
 
-3,0%
+2.5%
 
-2,5%
+1.5%
 
-1,5%
+1.0%
 
-1,0%
+7'600
 
-8 272
+26 - 27
 
-8 400
+22
+
+5'250
+
+3.0%
+
+2.5%
+
+1.5%
+
+1.0%
+
+8'400
 
 6
 
-28 – 29
+28 - 29
 
 25
 
-5 770
+5'810
 
-5 810
+3.5%
 
-3,5%
+2.5%
 
-2,5%
+1.5%
 
-1,5%
+0.5%
 
-0,5%
-
-9 232
-
-9 296
+9'296
 
 7
 
-30 – 31
+30 - 31
 
 25
 
-6 430
+6'470
 
-6 470
+3.5%
 
-3,5%
+2.5%
 
-2,5%
+1.5%
 
-1,5%
+0.5%
 
-0,5%
-
-10 288
-
-10 352
+10'352
 
 8
 
-32 – 33
+32 - 33
 
 25
 
-7 080
+7'130
 
-7 130
+3.5%
 
-3,5%
+2.5%
 
-2,5%
+1.5%
 
-1,5%
+0.5%
 
-0,5%
-
-11 328
-
-11 408
+11'408
 
 9
 
-34 – 35
+34 - 35
 
 28
 
-7 710
+7'840
 
-7 820
+4.0%
 
-4,0%
+3.0%
 
-3,0%
+1.0%
 
-1,0%
+0.0%
 
-0,0%
-
-12 336
-
-12 512
+12'544
 
 10
 
-36 – 37
+36 - 37
 
 28
 
-8 480
+8'620
 
-8 590
+4.0%
 
-4,0%
+3.0%
 
-3,0%
+1.0%
 
-1,0%
+0.0%
 
-0,0%
-
-13 568
-
-13 744
+13'792
 
 11
 
-38 – 39
+38 - 39
 
 28
 
-9 180
+9'420
 
-9 320
+4.0%
 
-4,0%
+3.0%
 
-3,0%
+1.0%
 
-1,0%
+0.0%
 
-0,0%
-
-14 688
-
-14 912
+15'072
 
 12
 
-40 – 41
+40 - 41
 
 28
 
-10 090
+10'360
 
-10 240
+4.0%
 
-4,0%
+3.0%
 
-3,0%
+1.0%
 
-1,0%
+0.0%
 
-0,0%
+16'576
 
-16 144
-
-16 384
-
-Anhang C:14
+Anhang C: 14
 Beispiel Lohnentwicklungsmatrix
 Gesamtbeurteilung
 
@@ -944,15 +889,14 @@ e
 
 –125
 
-Fassung von Anhang B gemäss AB über Anpassungen im Lohnsystem des
-Staatspersonals und der Lehrpersonen vom 21. September 2010
+Fassung von Anhang B gemäss Nachtrag vom 22. November 2011
 Fassung von Anhang C gemäss Nachtrag vom 10. Dezember 2002
 
 AB über die Stellenbewertung und Entlöhnung
 
 141.111
 
-Anhang D:15
+Anhang D: 15
 Berechnungsfaktor bei aufsteigenden Lohnleitlinien
 Berechnungsbeispiel für den Berechnungsfaktor (0 – 100 %)
 Annahmen:
