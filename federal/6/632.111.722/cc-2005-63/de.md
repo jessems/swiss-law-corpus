@@ -4,8 +4,8 @@ sr: "632.111.722"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/63"
 title: "Verordnung vom 22. Dezember 2004 über die Industrieschutzelemente und die beweglichen Teilbeträge bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten"
 lang: "de"
-version: "2010-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/63/20100901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-63-20100901-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/63/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-63-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über die Industrieschutzelemente und
 die beweglichen Teilbeträge bei der Einfuhr
 von Erzeugnissen aus Landwirtschaftsprodukten
-vom 22. Dezember 2004 (Stand am 1. September 2010)
+vom 22. Dezember 2004 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 1 und 10 des Bundesgesetzes vom 13. Dezember 19741
@@ -74,7 +74,7 @@ Schweizerischer Zolltarif
 
 inländischen und den EU-Marktpreisen oder aufgrund einer Änderung der Zollansätze der entsprechenden Grundstoffe die beweglichen Teilbeträge vorübergehend
 anpassen; dabei dürfen die Grundbeträge nach Tabelle IV des Protokolls Nr. 2 nicht
-überschritten werden. 4
+überschritten werden.4
 Art. 5
 
 Berechnung für andere als präferenzberechtigte Einfuhren
@@ -95,9 +95,8 @@ ausländischen Preise von den Preisunterschieden bei Weichweizen abgeleitet.
 4 Bei Eiern, Pflanzenfett und Kristallzucker entspricht der Unterschied zwischen den
 
 in- und ausländischen Grundstoffpreisen den Abgaben, die bei der Einfuhr von Eiern
-in Schalen der Zolltarif-Nummer5 0407.0010, von anderen zubereiteten Speisefetten,
-ohne Milchfettgehalt, der Zolltarif-Nummer 1517.9099 bzw. von Kristallzucker der
-Zolltarif-Nummer 1701.9999 erhoben werden.
+in Schalen der Zolltarif-Nummer5 0407.21106, von anderen zubereiteten Speisefetten, ohne Milchfettgehalt, der Zolltarif-Nummer 1517.9099 bzw. von Kristallzucker
+der Zolltarif-Nummer 1701.9999 erhoben werden.
 Art. 6
 
 Veröffentlichung
@@ -108,35 +107,38 @@ Art. 7
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 18. Oktober 19956 über die Berechnung der beweglichen
+Die Verordnung vom 18. Oktober 19957 über die Berechnung der beweglichen
 Teilbeträge bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten wird
 aufgehoben.
 Art. 8
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. Februar 2005 in Kraft.7
+Diese Verordnung tritt am 1. Februar 2005 in Kraft.8
 
 4
 5
 6
 7
+8
 
 2
 
 Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Sept. 2010
 (AS 2010 3543).
 SR 632.10 Anhang
+Neue Tarif-Nr. gemäss Anhang 3 Ziff. 6 der V vom 22. Juni 2011 über die Änderung des
+Zolltarifs, in Kraft seit 1. Jan. 2012 (AS 2011 3331).
 [AS 1995 4798 5214, 1998 1592 Art. 2, 1999 303 Ziff. I 7 314 Art. 3 1514 Art. 2 1517
 Ziff. II 1653 1710 3579 Ziff. II, 2001 2091 Anhang Ziff. 8]
 Der Beschluss über das Inkrafttreten erfolgte mit Präsidialentscheid vom 26. Jan. 2005.
 
 632.111.722
 
-Industrieschutzelemente und die beweglichen Teilbeträge bei der Einfuhr
+Industrieschutzelemente und die bewegliche Teilbeträge bei der Einfuhr
 von Erzeugnissen aus Landwirtschaftsprodukten
 
-Anhang8
+Anhang9
 (Art. 2 und 5 Abs. 1)
 
 Fr. je
@@ -169,7 +171,7 @@ brutto
 1704.1030
 1704.9010
 1704.9020
-8
+9
 
 10.—
 10.—
@@ -602,7 +604,7 @@ Eier
 
 632.111.722
 
-Industrieschutzelemente und die beweglichen Teilbeträge bei der Einfuhr
+Industrieschutzelemente und die bewegliche Teilbeträge bei der Einfuhr
 von Erzeugnissen aus Landwirtschaftsprodukten
 
 Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
@@ -1075,7 +1077,7 @@ Eier
 
 632.111.722
 
-Industrieschutzelemente und die beweglichen Teilbeträge bei der Einfuhr
+Industrieschutzelemente und die bewegliche Teilbeträge bei der Einfuhr
 von Erzeugnissen aus Landwirtschaftsprodukten
 
 Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
@@ -1494,7 +1496,7 @@ Eier
 
 632.111.722
 
-Industrieschutzelemente und die beweglichen Teilbeträge bei der Einfuhr
+Industrieschutzelemente und die bewegliche Teilbeträge bei der Einfuhr
 von Erzeugnissen aus Landwirtschaftsprodukten
 
 40

@@ -4,8 +4,8 @@ sr: "632.111.722"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/63"
 title: "Ordonnance du 22 décembre 2004 concernant les éléments de protection industrielle et les éléments mobiles applicables à l'importation de produits agricoles transformés"
 lang: "fr"
-version: "2010-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/63/20100901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-63-20100901-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/63/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-63-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 concernant les éléments de protection industrielle
 et les éléments mobiles applicables à l’importation
 de produits agricoles transformés
-du 22 décembre 2004 (Etat le 1er septembre 2010)
+du 22 décembre 2004 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 1 et 10 de la loi fédérale du 13 décembre 1974
@@ -59,7 +59,7 @@ RO 2005 523
 1
 RS 632.111.72
 2
-Nouvelle teneur selon le ch. I de l'O du 18 août 2010, en vigueur depuis le 1er sept. 2010
+Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er sept. 2010
 (RO 2010 3543).
 3
 RS 0.632.401.2
@@ -96,9 +96,9 @@ produits de base pour le calcul des éléments mobiles.
 4 En ce qui concerne les œufs, la graisse végétale et le sucre cristallisé, la différence
 
 entre les prix représentatifs suisses et étrangers des produits de base correspond aux
-taxes prélevées à l’importation des œufs en coquille du no 0407.0010, des graisses
+taxes prélevées à l’importation des œufs en coquille du no 0407.21105, des graisses
 alimentaires préparées, ne contenant pas de graisse du lait, du no 1517.9099 et du
-sucre cristallisé du no 1701.9999 du tarif des douanes5.
+sucre cristallisé du no 1701.9999 du tarif des douanes6.
 Art. 6
 
 Publication
@@ -109,13 +109,12 @@ Art. 7
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 18 octobre 1995 concernant le calcul des éléments mobiles applicables à l’importation de produits agricoles transformés6 est abrogée.
+L’ordonnance du 18 octobre 1995 concernant le calcul des éléments mobiles applicables à l’importation de produits agricoles transformés7 est abrogée.
 Art. 8
 
 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1er février 2005.7
-
+La présente ordonnance entre en vigueur le 1er février 2005.8
 4
 5
 6
@@ -123,19 +122,20 @@ La présente ordonnance entre en vigueur le 1er février 2005.7
 
 2
 
-Nouvelle teneur selon le ch. I de l'O du 18 août 2010, en vigueur depuis le 1er sept. 2010
+Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er sept. 2010
 (RO 2010 3543).
+Nouveau numéro selon le ch. 6 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif des
+douanes, en vigueur depuis le 1er janv. 2012 (RO 2011 3331).
 RS 632.10 annexe
 [RO 1995 4798 5214 5692, 1998 1592 art. 2, 1999 303 ch. I 7 314 art. 3 1514 art. 2
 1517 ch. II 1653 1710 3579 ch. II, 2001 2091 annexe ch. 8]
-L’arrêté de mise en vigueur fait l’objet d’une décision présidentielle le 26 janv. 2005.
 
 632.111.722
 
 Eléments de protection industrielle et éléments mobiles applicables
 à l'importation de produits agricoles transformés
 
-Annexe8
+Annexe9
 (art. 2 et 5, al. 1)
 
 Fr.
@@ -168,6 +168,7 @@ kg brut
 1704.1030
 1704.9010
 8
+9
 
 10.—
 10.—
@@ -300,6 +301,7 @@ Quantité de produits de base en kilo par 100 kg de poids du produit fini
 52
 45
 
+L’arrêté de mise en vigueur fait l’objet d’une décision présidentielle le 26 janv. 2005.
 Mise à jour selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er août 2006
 (RO 2006 2861).
 
