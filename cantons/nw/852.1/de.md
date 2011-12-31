@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "852.1"
 title: "Gesetz über die Gewinnung mineralischer Rohstoffe"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/63419/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/63420/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12084"
 format: "pdf"
 ---
@@ -644,7 +644,7 @@ Gesetzliches Pfandrecht
 
 1 Für sämtliche Forderungen aus den Bewilligungen und Verleihungen besitzt der Kanton ein gesetzliches
 
-Grundpfandrecht im Sinne von Art. 152 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch 5 .
+Grundpfandrecht im Sinne von Art. 117 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch 5 . 8
 2 Die Forderungen werden, sofern in der Bewilligungs- oder Verleihungsurkunde kein anderer Zeitpunkt bestimmt ist,
 mit der Rechnungsstellung fällig.
 
@@ -752,3 +752,8 @@ Fassung gemäss Landsgemeindebeschluss vom 29. April 1990, A 1990, 828
 7
 
 Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+
+8
+
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1769; A 2012, 558, in Kraft seit 1. Januar 2012;
+vom Bund genehmigt am 25. Mai 2012
