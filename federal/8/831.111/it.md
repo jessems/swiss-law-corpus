@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/419_429_439"
 title: "Ordinanza del 26 maggio 1961 concernente l'assicurazione facoltativa per la vecchiaia, i superstiti e l'invalidità (OAF)"
 short: "OAF"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20110101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per la vecchiaia, i superstiti e l’invalidità
 831.111
 
 (OAF)1
-del 26 maggio 1961 (Stato 1° gennaio 2011)
+del 26 maggio 1961 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20002 sulla parte generale
@@ -70,7 +70,7 @@ Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 200
 
 831.111
 
-Assicurazione per la vecchiaia e per i superstiti
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 a.
 
@@ -217,7 +217,7 @@ Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 200
 
 831.111
 
-Assicurazione per la vecchiaia e per i superstiti
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 minatoria può essere inviata con l’intimazione di cui all’articolo 17 capoverso 2
 secondo periodo.22
@@ -286,15 +286,18 @@ Aliquota di contribuzione per l’AVS/AI
 contributi degli assicurati che esercitano un’attività lucrativa ammontano al
 9,8 per cento del reddito determinante. Gli assicurati devono versare almeno il
 contributo minimo di 904 franchi annui.
+Gli assicurati che non esercitano un’attività lucrativa pagano un contributo sulla
+base della loro sostanza e del reddito conseguito in forma di rendita. Il contributo è
+compreso tra 904 e 22 600 franchi annui. È calcolato come segue:
 
-2 Gli assicurati che non esercitano un’attività lucrativa pagano, sulla base della loro
+2
 
-sostanza e del reddito conseguito in forma di rendite, un contributo compreso fra 904
-e 9800 franchi annui. Il contributo è calcolato nel modo seguente:
-Sostanza o reddito annuo conseguito in forma
-di rendita moltiplicato per 20
+Sostanza o reddito annuo
+conseguito in forma di rendita
+moltiplicato per 20
 
 Contributo annuo
+(AVS+AI)
 
 Franchi
 
@@ -308,8 +311,8 @@ Franchi
 
 904
 980
-3332
-9800
+3 332
+22 600
 
 –
 98
@@ -321,10 +324,12 @@ meno di
 550 000
 550 000
 1 750 000
-4 000 000 e oltre
+8 300 000 e oltre
 
-…29
-Art. 1430
+. 29
+
+…30
+Art. 1431
 
 Base di calcolo dei contributi, anno contributivo
 
@@ -337,7 +342,7 @@ determinante il reddito effettivamente conseguito durante l’anno contributivo,
 assicurati senza attività lucrativa il reddito conseguito effettivamente in forma di
 rendita e la sostanza al 31 dicembre. Per calcolare il reddito da attività indipendente
 è determinante il capitale proprio investito nell’azienda alla fine dell’anno contributivo. L’interesse deducibile è stabilito conformemente all’articolo 18 capoverso 2
-dell’ordinanza del 31 ottobre 194731 sull’assicurazione per la vecchiaia e per i superstiti. È arrotondato al mezzo punto percentuale superiore o inferiore.
+dell’ordinanza del 31 ottobre 194732 sull’assicurazione per la vecchiaia e per i superstiti. È arrotondato al mezzo punto percentuale superiore o inferiore.
 3 Per la conversione del reddito e della sostanza in franchi svizzeri si applica il corso
 annuo medio dell’anno contributivo definito al capoverso 1. Il corso è stabilito dalla
 Cassa di compensazione.
@@ -346,9 +351,12 @@ Cassa di compensazione.
 29
 30
 31
+32
 
 Introdotto dal n. I dell’O del 18 ott. 2000 (RU 2000 2828). Nuovo testo giusta il n. I
 dell’O del 24 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4581).
+Nuovo testo giusta il n. 1 dell’all. all’O del 19 ott. 2011, in vigore dal 1° gen. 2012
+(RU 2011 4759).
 Abrogato dal n. I dell’O del 18 ott. 2000 (RU 2000 2828).
 Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008
 (RU 2007 1359).
@@ -357,14 +365,14 @@ RS 831.101
 5
 
 831.111
-Art. 14a32
+Art. 14a33
 
-Assicurazione per la vecchiaia e per i superstiti
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Pagamento di acconti
 
 Durante l’anno contributivo gli assicurati possono versare periodicamente acconti.
-Art. 14b33
+Art. 14b34
 
 Fissazione dei contributi, compensazione e termine di pagamento
 
@@ -380,23 +388,22 @@ della possibilità di versare acconti, essa procede a una compensazione.
 fatturazione.
 4 La Cassa di compensazione restituisce o compensa i contributi pagati in eccesso.
 
-Art. 14bis 34
-Art. 14ter 35
-Art. 1536
-Art. 1637
+Art. 14bis 35
+Art. 14ter 36
+Art. 1537
+Art. 1638
 
 Pagamento
 
 1 I contributi sono dovuti in moneta svizzera.
-2 I contributi sono pagati in Svizzera in franchi svizzeri.38
+2 I contributi sono pagati in Svizzera in franchi svizzeri.39
 3 Se il loro trasferimento in Svizzera non è possibile, il termine per il loro pagamento
 
 è considerato prorogato fino al momento in cui potranno essere trasferiti. È riservata
 la compensazione dei contributi, soggetti a moratoria ma non prescritti, con rendite
-scadute al verificarsi dell’evento assicurato.39
-4 …40
+scadute al verificarsi dell’evento assicurato.40
+4 …41
 
-32
 33
 34
 35
@@ -405,6 +412,7 @@ scadute al verificarsi dell’evento assicurato.39
 38
 39
 40
+41
 
 6
 
@@ -418,7 +426,7 @@ Abrogato dal n. I dell’O del 16 mar. 2007, con effetto dal 1° gen. 2008 (RU 2
 Nuovo testo giusta il n. I dell’O del 15 ott. 1975, in vigore dal 1° gen. 1976
 (RU 1975 1878).
 Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008
-(RU 2007 1359). Vedi tuttavia le disp. fin di detta modifica alla fine del presente testo.
+(RU 2007 1359). Vedi tuttavia le disp. fin di detta mod. alla fine del presente testo.
 Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008
 (RU 2007 1359).
 Abrogato dal n. I dell’O del 7 lug. 1982 (RU 1982 1282).
@@ -437,14 +445,14 @@ rie per determinare i buoi contributi, dev’essere diffidato per iscritto, entr
 ad adempiere i suoi obblighi all’uopo gli sarà assegnato un termine supplementare di
 trenta giorni. In caso d’inosservanza del termine supplementare, i contributi sono
 determinati mediante una tassazione d’ufficio, eccetto che l’assicurato non abbia
-ancora versato contributi all’assicurazione facoltativa.41
+ancora versato contributi all’assicurazione facoltativa.42
 2 L’assicurato che non paga contributi diventati esigibili deve essere diffidato, per
 
 iscritto, entro due mesi, ad adempire i suoi obblighi all’uopo gli sarà assegnato un
 termine supplementare di trenta giorni. In caso d’inosservanza del termine supplementare, la Cassa di compensazione assegna all’assicurato un ultimo termine di
 pagamento e richiama la sua attenzione sulle conseguenze dell’inosservanza di tale
 termine.
-Art. 1842
+Art. 1843
 
 Interessi di mora e compensativi
 
@@ -455,32 +463,32 @@ assicurati devo versare interessi di mora; gli interessi iniziano a maturare dal
 2 La Cassa di compensazione versa interessi compensativi sui contributi non dovuti;
 
 gli interessi iniziano a maturare dalla fine dell’anno civile che segue l’anno contributivo.
-Art. 18a43
+Art. 18a44
 
 Contributi alle spese di amministrazione
 
 1 I contributi alle spese di amministrazione corrispondono all’importo massimo fis-
 
-sato nell’ordinanza dell’11 ottobre 197244 sulle aliquote massime dei contributi alle
+sato nell’ordinanza dell’11 ottobre 197245 sulle aliquote massime dei contributi alle
 spese di amministrazione nell’AVS.
 2 Il contributo alle spese di amministrazione è prelevato contemporaneamente ai
 
 contributi.
 
-E. Rendite e indennità giornaliere45
+E. Rendite e indennità giornaliere46
 Art. 19
 
 Calcolo e determinazione
 
 1 Le rendite e le indennità giornaliere sono calcolate e determinate in franchi svizzeri
 
-dalla Cassa di compensazione.46
-41
+dalla Cassa di compensazione.47
 42
 43
 44
 45
 46
+47
 
 Nuovo testo giusta il n. I del DCF del 3 apr. 1964, in vigore dal 1° gen. 1964
 (RU 1964 329).
@@ -495,15 +503,15 @@ Nuovo testo giusta il n. IV del DCF del 15 gen. 1968 (RU 1968 43).
 
 831.111
 
-Assicurazione per la vecchiaia e per i superstiti
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 2 I contributi che, al momento della realizzazione del rischio assicurato, sono consi-
 
 derati come soggetti a moratoria, giusta l’articolo 16 capoverso 3, e non prescritti,
 saranno dedotti dalle rendite dovute. Gli anni di contributo corrispondenti sono
 computati al momento del calcolo della rendita. Gli anni di contributo a partire dal
-1° gennaio 1983, per i quali i contributi non sono stati pagati e sono caduti in prescrizione, non vengono presi in considerazione.47
-Art. 2048
+1° gennaio 1983, per i quali i contributi non sono stati pagati e sono caduti in prescrizione, non vengono presi in considerazione.48
+Art. 2049
 
 Pagamento
 
@@ -512,7 +520,7 @@ direttamente dalla Cassa di compensazione nella valuta del Paese di domicilio. S
 ciò appare sufficientemente sicuro, la Cassa di compensazione può autorizzare il
 pagamento su un conto postale o bancario, in Svizzera o nel Paese di residenza
 dell’avente diritto.
-Art. 2149
+Art. 2150
 
 Misure di garanzia
 
@@ -522,27 +530,27 @@ in vita e se è cambiato il loro stato civile. Per questo richiede loro un relat
 2 I certificati devono essere di regola attestati dalle competenti autorità del Paese di
 
 domicilio. Su richiesta dell’avente diritto o della Cassa di compensazione, sono
-attestati dalla rappresentanza svizzera.50
+attestati dalla rappresentanza svizzera.51
 
 F. …
-Art. 2251
+Art. 2252
 
 G. …
-Art. 23 e 2452
+Art. 23 e 2453
 
-47
 48
 49
 50
 51
 52
+53
 
 8
 
 Introdotto dal n. I del DCF del 3 apr. 1964 (RU 1964 329). Nuovo testo giusta il n. I
 dell’O del 7 lug. 1982, in vigore dal 1° gen. 1983 (RU 1982 1282).
 Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008
-(RU 2007 1359). Vedi tuttavia le disp. fin di detta modifica alla fine del presente testo.
+(RU 2007 1359). Vedi tuttavia le disp. fin di detta mod. alla fine del presente testo.
 Nuovo testo giusta il n. I dell’O del 17 giu. 1985, in vigore dal 1° gen. 1986
 (RU 1985 922).
 Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008
@@ -555,12 +563,12 @@ Assicurazione facoltativa degli Svizzeri dell’estero. OAF
 831.111
 
 H. Disposizioni finali
-Art. 2553
+Art. 2554
 
 Disposizioni applicabili
 
 Per quanto la presente ordinanza non vi deroghi, sono applicabili le disposizioni
-dell’ordinanza del 31 ottobre 194754 sull’assicurazione per la vecchiaia e per i superstiti e dell’ordinanza del 17 gennaio 196155 sull’assicurazione per l’invalidità (OAI).
+dell’ordinanza del 31 ottobre 194755 sull’assicurazione per la vecchiaia e per i superstiti e dell’ordinanza del 17 gennaio 196156 sull’assicurazione per l’invalidità (OAI).
 Art. 26
 
 Entrata in vigore e esecuzione
@@ -568,15 +576,15 @@ Entrata in vigore e esecuzione
 1 La presente ordinanza entra in vigore il 1° giugno 1961. Essa è applicabile anche
 
 alle domande di prestazioni non decise al momento della sua entrata in vigore.
-2 È abrogata l’ordinanza del 9 aprile 195456 concernente l’assicurazione facoltativa
+2 È abrogata l’ordinanza del 9 aprile 195457 concernente l’assicurazione facoltativa
 
 per la vecchiaia e per i superstiti degli Svizzeri dell’estero.
 3 Il Dipartimento federale dell’interno è incaricato di eseguire la presente ordinanza;
 
 esso può emanare prescrizioni completive.
 
-Disposizioni finali della modifica del 29 novembre 199557
-Disposizioni finali della modifica del 18 ottobre 200058
+Disposizioni finali della modifica del 29 novembre 199558
+Disposizioni finali della modifica del 18 ottobre 200059
 1 Gli Svizzeri all’estero che risiedono in uno Stato membro della Comunità europea
 
 possono aderire all’assicurazione facoltativa sino al 31 marzo 2001. Dopo tale data,
@@ -590,13 +598,13 @@ pensionamento.
 uno Stato membro della Comunità europea a uno Stato non membro rimangono
 assicurati facoltativamente oltre tale data.
 
-53
 54
 55
 56
 57
-
 58
+
+59
 
 Nuovo testo giusta il n. 1 dell’O del 15 ott. 1975, in vigore dal 1° gen. 1976
 (RU 1975 1878).
@@ -612,7 +620,7 @@ RU 2000 2828
 
 831.111
 
-Assicurazione per la vecchiaia e per i superstiti
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 4 Sino al 31 dicembre 2001, le persone assicurate facoltativamente che adempiono i
 
@@ -620,7 +628,7 @@ requisiti di cui all’articolo 1 capoverso 4 lettera c LAVS sono trasferite, su
 domanda, all’assicurazione obbligatoria e quindi alla Cassa di compensazione del
 coniuge.
 
-Disposizioni finali della modifica del 16 marzo 200759
+Disposizioni finali della modifica del 16 marzo 200760
 1 I contributi per gli anni che precedono l’entrata in vigore della presente modifica
 
 sono riscossi in conformità al vecchio diritto.
@@ -629,7 +637,7 @@ sono riscossi in conformità al vecchio diritto.
 verso 2 finora in vigore sono applicabili ai servizi AVS/AI ancora in attività dopo il
 1° gennaio 2008. Il testo di questi articoli figura nell’allegato.
 
-59
+60
 
 10
 
@@ -638,7 +646,7 @@ RU 2007 1359. Vedi anche all.
 Assicurazione facoltativa degli Svizzeri dell’estero. OAF
 
 831.111
-Allegato60
+Allegato61
 (cifra II)
 
 Gli articoli 3, 4, 5, 13 capoverso 1, 16 capoverso 2, 20 capoverso 1 e 21 capoverso 2
@@ -646,12 +654,12 @@ Gli articoli 3, 4, 5, 13 capoverso 1, 16 capoverso 2, 20 capoverso 1 e 21 capove
 16 marzo 2007, hanno il tenore seguente:
 Art. 3
 
-Competenze delle rappresentanze svizzere61
+Competenze delle rappresentanze svizzere62
 
 1 Le rappresentanze svizzere trattano gli affari concernenti le persone della loro
 
 circoscrizione consolare e corrispondono, a tal fine, direttamente con la Cassa di
-compensazione; i loro compiti sono in particolare:62
+compensazione; i loro compiti sono in particolare:63
 a.
 
 il ricevimento delle dichiarazioni di partecipazione all’assicurazione facoltativa e la verificazione delle indicazioni in esse contenute;
@@ -660,7 +668,7 @@ b.
 
 la tenuta di un registro delle persone assicurate facoltativamente;
 
-c.63 la determinazione dei contributi;
+c.64 la determinazione dei contributi;
 d.
 
 la riscossione dei contributi, in quanto non siano pagati direttamente alla
@@ -671,12 +679,12 @@ e.
 il ricevimento delle richieste di prestazioni assicurative e la collaborazione
 all’accertamento dei presupposti del diritto alle prestazioni;
 
-f.64 il pagamento delle prestazioni in denaro, se queste non sono versate direttamente dalla Cassa di compensazione;
-g.65 il regolamento dei conti per i contributi e le prestazioni in denaro.
+f.65 il pagamento delle prestazioni in denaro, se queste non sono versate direttamente dalla Cassa di compensazione;
+g.66 il regolamento dei conti per i contributi e le prestazioni in denaro.
 2 I compiti menzionati nel capoverso 1 possono essere affidati anche a un servizio
 
 centrale, competente per più rappresentanze svizzere (di seguito detto «servizio
-AVS/AI»).66
+AVS/AI»).67
 Art. 4
 
 Rimborso delle spese e rapporti d’ispezione
@@ -685,11 +693,10 @@ Rimborso delle spese e rapporti d’ispezione
 
 materiale) derivanti al Dipartimento federale degli affari esteri dall’esecuzione dei
 compiti indicati nell’articolo 3 capoverso 1 gli saranno rimborsate in blocco dalla
-Cassa di compensazione.67
+Cassa di compensazione.68
 1bis La Cassa di compensazione rimborsa nel loro importo effettivo al Dipartimento
 federale degli affari esteri le spese per il personale e per il materiale dei servizi
-AVS/AI.68
-60
+AVS/AI.69
 61
 62
 63
@@ -698,6 +705,7 @@ AVS/AI.68
 66
 67
 68
+69
 
 Introdotto dal n. III dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 1359).
 RU 1972 2338
@@ -713,15 +721,15 @@ RU 1999 2685
 
 831.111
 
-Assicurazione per la vecchiaia e per i superstiti
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 2 I rapporti d’ispezione al Dipartimento federale degli affari esteri devono contenere,
 
 a destinazione dell’Ufficio federale delle assicurazioni sociali e della Cassa di compensazione, ragguagli sulla gestione dell’assicurazione facoltativa da parte delle
-rappresentanze svizzere.69
-2bis L’ispezione dei servizi AVS/AI è affidata alla Cassa di compensazione.70
+rappresentanze svizzere.70
+2bis L’ispezione dei servizi AVS/AI è affidata alla Cassa di compensazione.71
 
-Art. 571
+Art. 572
 
 Obbligo di fornire informazioni
 
@@ -734,30 +742,30 @@ Art. 13 cpv. 1
 
 dell’anno civile successivo sono esclusi dall’assicurazione. Lo stesso vale per gli
 assicurati che non inoltrano entro il 31 dicembre dell’anno successivo alla rappresentanza all’estero, al servizio AVS/AI o alla Cassa di compensazione i documenti
-giustificativi richiesti.72
+giustificativi richiesti.73
 Art. 16 cpv. 2
 2 I contributi sono pagati in Svizzera in franchi svizzeri. Con il consenso della Cassa
 
 di compensazione, possono essere pagati alla rappresentanza svizzera o al servizio
 AVS/AI nella valuta dello Stato di residenza oppure, eccezionalmente, in un’altra
-valuta.73
+valuta.74
 Art. 20 cpv. 1
 1 Le rendite e le indennità giornaliere spettanti agli aventi diritto all’estero sono
 
 pagate direttamente dalla Cassa di compensazione, dalla rappresentanza svizzera o
-dal servizio AVS/AI nella valuta del Paese di domicilio.74 A richiesta, sono pagate
+dal servizio AVS/AI nella valuta del Paese di domicilio.75 A richiesta, sono pagate
 dalla Cassa di compensazione in franchi svizzeri ad un rappresentante designato in
 Svizzera. Se ciò appare sufficientemente sicuro, la Cassa di compensazione può
 autorizzare il pagamento su un conto postale o bancario, in Svizzera o nel Paese di
-residenza dell’avente diritto.75
+residenza dell’avente diritto.76
 
-69
 70
 71
 72
 73
 74
 75
+76
 
 12
 
@@ -777,9 +785,9 @@ Art. 21 cpv. 2
 2 I certificati devono essere di regola attestati dalle competenti autorità del Paese di
 
 domicilio. Su richiesta dell’avente diritto o della Cassa di compensazione, sono
-attestati dalla rappresentanza svizzera o dal servizio AVS/AI.76
+attestati dalla rappresentanza svizzera o dal servizio AVS/AI.77
 
-76
+77
 
 RU 1999 2685
 
@@ -789,4 +797,4 @@ RU 1999 2685
 
 14
 
-Assicurazione per la vecchiaia e per i superstiti
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
