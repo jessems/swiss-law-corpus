@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.200"
 title: "Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/50599/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/50605/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9558"
 format: "pdf"
 ---
@@ -120,9 +120,6 @@ V.
 3.
 4.
 
-VI.
-1.
-
 110.200
 
 Kreis Thusis mit den Gemeinden Cazis 1), Flerden, Masein,
@@ -140,10 +137,6 @@ Kreis Sur Tasna mit den Gemeinden Ardez, Guarda, Lavin, Susch,
 Tarasp und Zernez;
 6)Kreis Val Müstair mit den Gemeinden Fuldera, Lü, Müstair, Sta.
 Maria V.M., Tschierv und Valchava.
-
-Bezirk Landquart umfassend:
-Kreis Fünf Dörfer mit den Gemeinden Haldenstein, Igis, Mastrils,
-Says 7), Trimmis 8), Untervaz und Zizers;
 
 1) Cazis, Portein, Präz, Sarn und Tartar zur Gemeinde Cazis vereinigt; GRB vom
 
@@ -164,12 +157,6 @@ Januar 2010 in Kraft getreten.
 6) Fuldera, Lü, Müstair, Sta. Maria V.M., Tschierv und Valchava zur Gemeinde Val
 Müstair vereinigt; GRB vom 28. August 2008; B vom 3. Juni 2008, 167; GRP
 2008/2009, 78; am 1. Januar 2009 in Kraft getreten.
-7) Says und Trimmis zur Gemeinde Trimmis vereinigt; GRB vom 3. Dezember
-2007; B vom 14. August 2007, 383; GRP 2007/2008, 344; am 1. Januar 2008 in
-Kraft getreten.
-8) Says und Trimmis zur Gemeinde Trimmis vereinigt; GRB vom 3. Dezember
-2007; B vom 14. August 2007, 383; GRP 2007/2008, 344; am 1. Januar 2008 in
-Kraft getreten.
 1.07.2011
 
 3
@@ -177,8 +164,14 @@ Kraft getreten.
 110.200
 
 Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise
+
+VI.
+1.
 2.
 
+Bezirk Landquart umfassend:
+Kreis Fünf Dörfer mit den Gemeinden Haldenstein, Igis 1),
+Mastrils 2), Says 3), Trimmis 4), Untervaz und Zizers;
 Kreis Maienfeld mit den Gemeinden Fläsch, Jenins, Maienfeld und
 Malans.
 
@@ -188,43 +181,44 @@ VII.
 
 Bezirk Maloja umfassend:
 
-Kreis Bergell mit den Gemeinden Bondo 1), Castasegna 2), Soglio 3),
-Stampa 4) und Vicosoprano 5);
+Kreis Bergell mit den Gemeinden Bondo 5), Castasegna 6), Soglio 7),
+Soglio 7), Stampa 8) und Vicosoprano 9);
 Kreis Oberengadin mit den Gemeinden Bever, Celerina/Schlarigna,
 Madulain, Pontresina, La Punt-Chamues-ch, Samedan, St. Moritz, Schanf, Sils i.E./Segl, Silvaplana und Zuoz.
 
 VIII. Bezirk Moesa umfassend:
 1.
 2.
-3.
 
 Kreis Calanca mit den Gemeinden Arvigo, Braggio, Buseno, Ca-staneda, Cauco, Rossa, Sta. Maria i.C. und Selma;
 Kreis Misox mit den Gemeinden Lostallo, Mesocco und Soazza;
-Kreis Roveredo mit den Gemeinden Cama, Grono, Leggia,
-Roveredo, San Vittore und Verdabbio.
 
-IX.
+1) Igis und Mastrils zur Gemeinde Landquart vereinigt; GRB vom 7. Dezember
 
-Bezirk Plessur umfassend:
-
-1.
-
-Kreis Chur mit der Gemeinde Chur;
-
-1) Bondo, Castasegna, Soglio, Stampa und Vicosoprano zur Gemeinde Bregaglia
-
-vereinigt; GRB vom 11. Februar 2009; B vom 4. November 2009, 895; GRP
-2008/2009, 619; am 1. Januar 2010 in Kraft getreten.
-2) Bondo, Castasegna, Soglio, Stampa und Vicosoprano zur Gemeinde Bregaglia
-vereinigt; GRB vom 11. Februar 2009; B vom 4. November 2009, 895; GRP
-2008/2009, 619; am 1. Januar 2010 in Kraft getreten.
-3) Bondo, Castasegna, Soglio, Stampa und Vicosoprano zur Gemeinde Bregaglia
-vereinigt; GRB vom 11. Februar 2009; B vom 4. November 2009, 895; GRP
-2008/2009, 619; am 1. Januar 2010 in Kraft getreten.
-4) Bondo, Castasegna, Soglio, Stampa und Vicosoprano zur Gemeinde Bregaglia
-vereinigt; GRB vom 11. Februar 2009; B vom 4. November 2009, 895; GRP
-2008/2009, 619; am 1. Januar 2010 in Kraft getreten.
+2011; B vom 9. August 2011, 913; GRP 2011/2012, 461; am 1. Januar 2012 in
+Kraft getreten.
+2) Igis und Mastrils zur Gemeinde Landquart vereinigt; GRB vom 7. Dezember
+2011; B vom 9. August 2011, 913; GRP 2011/2012, 461; am 1. Januar 2012 in
+Kraft getreten.
+3) Says und Trimmis zur Gemeinde Trimmis vereinigt; GRB vom 3. Dezember
+2007; B vom 14. August 2007, 383; GRP 2007/2008, 344; am 1. Januar 2008 in
+Kraft getreten.
+4) Says und Trimmis zur Gemeinde Trimmis vereinigt; GRB vom 3. Dezember
+2007; B vom 14. August 2007, 383; GRP 2007/2008, 344; am 1. Januar 2008 in
+Kraft getreten.
 5) Bondo, Castasegna, Soglio, Stampa und Vicosoprano zur Gemeinde Bregaglia
+vereinigt; GRB vom 11. Februar 2009; B vom 4. November 2009, 895; GRP
+2008/2009, 619; am 1. Januar 2010 in Kraft getreten.
+6) Bondo, Castasegna, Soglio, Stampa und Vicosoprano zur Gemeinde Bregaglia
+vereinigt; GRB vom 11. Februar 2009; B vom 4. November 2009, 895; GRP
+2008/2009, 619; am 1. Januar 2010 in Kraft getreten.
+7) Bondo, Castasegna, Soglio, Stampa und Vicosoprano zur Gemeinde Bregaglia
+vereinigt; GRB vom 11. Februar 2009; B vom 4. November 2009, 895; GRP
+2008/2009, 619; am 1. Januar 2010 in Kraft getreten.
+8) Bondo, Castasegna, Soglio, Stampa und Vicosoprano zur Gemeinde Bregaglia
+vereinigt; GRB vom 11. Februar 2009; B vom 4. November 2009, 895; GRP
+2008/2009, 619; am 1. Januar 2010 in Kraft getreten.
+9) Bondo, Castasegna, Soglio, Stampa und Vicosoprano zur Gemeinde Bregaglia
 vereinigt; GRB vom 11. Februar 2009; B vom 4. November 2009, 895; GRP
 2008/2009, 619; am 1. Januar 2010 in Kraft getreten.
 
@@ -234,6 +228,10 @@ vereinigt; GRB vom 11. Februar 2009; B vom 4. November 2009, 895; GRP
 
 Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise
 
+3.
+
+IX.
+1.
 2.
 3.
 
@@ -243,32 +241,34 @@ X.
 3.
 4.
 5.
-6.
 
 110.200
 
+Kreis Roveredo mit den Gemeinden Cama, Grono, Leggia,
+Roveredo, San Vittore und Verdabbio.
+
+Bezirk Plessur umfassend:
+Kreis Chur mit der Gemeinde Chur;
 Kreis Churwalden mit den Gemeinden Churwalden 1), Malix 2), Parpan 3), Praden 4) und Tschiertschen 5);
 Kreis Schanfigg mit den Gemeinden Arosa, Calfreisen, Castiel, Langwies, Lüen, Maladers, Molinis, Pagig 6), Peist und St. Peter 7).
 
 Bezirk Prättigau/Davos umfassend:
-
 Kreis Davos mit der Gemeinde Davos 8);
 Kreis Jenaz mit den Gemeinden Fideris, Furna und Jenaz;
 Kreis Klosters mit der Gemeinde Klosters-Serneus;
 Kreis Küblis mit den Gemeinden Conters i.P., Küblis und Saas i.P.;
 Kreis Luzein mit den Gemeinden Luzein, St. Antönien 9) und St.
 Antönien-Ascharina 10);
-Kreis Schiers mit den Gemeinden Grüsch 11) und Schiers;
 
 1) Churwalden, Malix und Parpan zur Gemeinde Churwalden vereinigt; GRB vom
 
 8. Dezember 2008; B vom 23. Juni 2009, 165; GRP 2009/2010, 269; am 1. Januar 2010 in Kraft getreten.
 2) Churwalden, Malix und Parpan zur Gemeinde Churwalden vereinigt; GRB vom
 8. Dezember 2008; B vom 23. Juni 2009, 165; GRP 2009/2010, 269; am 1. Januar 2010 in Kraft getreten.
-3) Churwalden, Malix und Parpan zur Gemeinde Churwalden vereinigt; GRB vom
+3)
+Churwalden, Malix und Parpan zur Gemeinde Churwalden vereinigt; GRB vom
 8. Dezember 2008; B vom 23. Juni 2009, 165; GRP 2009/2010, 269; am 1. Januar 2010 in Kraft getreten.
-4)
-Praden und Tschiertschen zur Gemeinde Tschiertschen-Praden vereinigt; GRB
+4) Praden und Tschiertschen zur Gemeinde Tschiertschen-Praden vereinigt; GRB
 vom 9. Dezember 2008; B vom 9. September 2008, 681; GRP 2008/2009, 430;
 am 1. Januar 2009 in Kraft getreten.
 5) Praden und Tschiertschen zur Gemeinde Tschiertschen-Praden vereinigt; GRB
@@ -284,9 +284,6 @@ B vom 27. Mai 2008, 67; GRP 2008/2009, 69; am 1. Januar 2009 in Kraft getreten.
 GRB vom 1. September 2006; B vom 30. Mai 2006, 331; GRP 2006/2007, 272
 10) St. Antönien und St. Antönien-Ascharina zur Gemeinde St. Antönien vereinigt;
 GRB vom 1. September 2006; B vom 30. Mai 2006, 331; GRP 2006/2007, 272
-11) Grüsch, Fanas und Valzeina zur Gemeinde Grüsch vereinigt; GRB vom 7.
-Dezember 2011; B vom 24. August 2010, 401; GRP 2010/2011, 372; am 1.
-Januar 2011 in Kraft getreten
 1.07.2011
 
 5
@@ -295,62 +292,61 @@ Januar 2011 in Kraft getreten
 
 Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise
 
+6.
 7.
 
 XI.
 1.
 2.
+
 3.
 
-4.
-5.
-
-Änderungen
-
-Kreis Seewis mit den Gemeinden Fanas 1), Seewis 2) und Valzeina 3).
-Valzeina 3).
+Kreis Schiers mit den Gemeinden Grüsch 1) und Schiers;
+Kreis Seewis mit den Gemeinden Fanas 2), Seewis 3) und Valzeina 4).
+Valzeina 4).
 
 Bezirk Surselva umfassend:
 Kreis Disentis mit den Gemeinden Breil/Brigels, Disentis/Mustér,
-Medel (Lucmagn), Schlans, Sumvitg, Tujetsch und Trun;
-Kreis Ilanz mit den Gemeinden Castrisch, Falera, Flond 4), Ilanz,
+Medel (Lucmagn), Schlans 5), Sumvitg, Tujetsch und Trun 6);
+Kreis Ilanz mit den Gemeinden Castrisch, Falera, Flond 7), Ilanz,
 Laax, Ladir, Luven, Pitasch, Riein, Ruschein, Sagogn, Schluein,
 Schnaus, Sevgein, Valendas und Versam;
-Kreis Lumnezia/Lugnez mit den Gemeinden Camuns 5), Cumbel, DuDuvin, Degen, Lumbrein, Morissen, St. Martin, Surcasti 6),
-Surcuolm 7), Tersnaus 8), Uors-Peiden 9), Vals, Vignogn, Vella und
+Kreis Lumnezia/Lugnez mit den Gemeinden Camuns 8), Cumbel, DuDuvin, Degen, Lumbrein, Morissen, St. Martin, Surcasti 9),
+Surcuolm 10), Tersnaus 11), Uors-Peiden 12), Vals, Vignogn, Vella und
 Vrin;
-Kreis Ruis mit den Gemeinden Andiast, Obersaxen, Pigniu, Rueun,
-Siat und Waltensburg/Vuorz;
-Kreis Safien mit den Gemeinden Safien und Tenna.
 
-Art. 2
-1
-Die Vorschriften des kantonalen Gemeindegesetzes 10) über die Eingemeindung und über die Festsetzung und Änderung von Gemeindegrenzen
-finden sinngemäss auf die zum gleichen Bezirk gehörenden Kreise Anwendung.
 1) Grüsch, Fanas und Valzeina zur Gemeinde Grüsch vereinigt; GRB vom 7.
 
 Dezember 2011; B vom 24. August 2010, 401; GRP 2010/2011, 372; am 1.
 Januar 2011 in Kraft getreten
-2) Seewis im Prättigau
-3) Grüsch, Fanas und Valzeina zur Gemeinde Grüsch vereinigt; GRB vom 7.
-Dezember 2011; B vom 24. August 2010, 401; GRP 2010/2011, 372; am 1.
+2) Grüsch, Fanas und Valzeina zur Gemeinde Grüsch vereinigt; GRB vom 7.
+Dezember 2010; B vom 24. August 2010, 401; GRP 2010/2011, 372; am 1.
 Januar 2011 in Kraft getreten
-4) Flond und Surcuolm zur Gemeinde Mundaun vereinigt; GRB vom 9. Dezember
-2008; B vom 19. August 2008, 547; GRP 2008/2009, 426; am 1. Januar 2009 in
-Kraft getreten.
-5) Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt;
-GRB vom 27. November 2001; B vom 11. September 2001, 407; GRP
-2001/2002, 434
-6) Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt;
-siehe FN zu Camuns
+3) Seewis im Prättigau
+4) Grüsch, Fanas und Valzeina zur Gemeinde Grüsch vereinigt; GRB vom 7.
+Dezember 2010; B vom 24. August 2010, 401; GRP 2010/2011, 372; am 1.
+Januar 2011 in Kraft getreten
+5) Schlans und Trun zur Gemeinde Trun vereinigt; GRB vom 7. Dezember 2011;
+B vom 9. August 2011, 931; GRP 2011/2012, 462; am 1. Januar 2012 in Kraft
+getreten
+6) Schlans und Trun zur Gemeinde Trun vereinigt; GRB vom 7. Dezember 2011;
+B vom 9. August 2011, 931; GRP 2011/2012, 462; am 1. Januar 2012 in Kraft
+getreten
 7) Flond und Surcuolm zur Gemeinde Mundaun vereinigt; GRB vom 9. Dezember
 2008; B vom 19. August 2008, 547; GRP 2008/2009, 426; am 1. Januar 2009 in
 Kraft getreten.
 8) Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt;
-siehe FN zu Camuns
+GRB vom 27. November 2001; B vom 11. September 2001, 407; GRP
+2001/2002, 434
 9) Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt;
 siehe FN zu Camuns
-10) BR 175.050
+10) Flond und Surcuolm zur Gemeinde Mundaun vereinigt; GRB vom 9. Dezember
+2008; B vom 19. August 2008, 547; GRP 2008/2009, 426; am 1. Januar 2009 in
+Kraft getreten.
+11) Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt;
+siehe FN zu Camuns
+12) Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt;
+siehe FN zu Camuns
 
 6
 
@@ -358,14 +354,26 @@ siehe FN zu Camuns
 
 Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise
 
+4.
+5.
+
 110.200
 
+Kreis Ruis mit den Gemeinden Andiast, Obersaxen, Pigniu, Rueun,
+Siat und Waltensburg/Vuorz;
+Kreis Safien mit den Gemeinden Safien und Tenna.
+
+Art. 2
+Die Vorschriften des kantonalen Gemeindegesetzes 1) über die Einge- Änderungen
+meindung und über die Festsetzung und Änderung von Gemeindegrenzen
+finden sinngemäss auf die zum gleichen Bezirk gehörenden Kreise Anwendung.
+2
 Die Festsetzung und Änderung von Gemeinde- und Kreisgrenzen gilt
 ohne weiteres auch für den Bezirk.
 3
 Änderungen im Bestand der Bezirke können nur durch Revision dieses
 Gesetzes erfolgen.
-2
+1
 
 Art. 3
 1
@@ -381,9 +389,10 @@ geführt wird.
 Art. 4
 Mit dem In-Kraft-Treten dieses Gesetzes wird das gleichnamige Gesetz Aufhebung
 bisherigen Rechts
-vom 1. April 1851 1) aufgehoben.
+vom 1. April 1851 2) aufgehoben.
 
-1) aRB 17 und Änderungen gemäss Sachwortregister BR
+1) BR 175.050
+2) aRB 17 und Änderungen gemäss Sachwortregister BR
 
 1.07.2011
 
