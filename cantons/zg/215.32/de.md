@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "215.32"
 title: "Verordnung über die Bereinigung der dinglichen Rechte und die Anlage des Grundbuches"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/215.32/versions/109/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/215.32/versions/905/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20290"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Bereinigung der dinglichen Rechte und die Anlage des Grundbuches
 
-Vom 29. Juni 1940 (Stand 1. Januar 2011)
+Vom 29. Juni 1940 (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -250,7 +250,7 @@ beschliesst:
 
 <sup>1</sup> Die Bereinigungshefte einer Gemeinde werden während 30 Tagen zur allgemeinen Einsicht auf dem Grundbuch- und Vermessungsamt aufgelegt. \*
 
-<sup>2</sup> Die Interessenten werden durch das Amtsblatt aufgefordert, Einsprachen gegen Eintragungen oder Nichteintragungen bis zum Ablauf der Frist der Justizkommission des Obergerichts einzureichen.
+<sup>2</sup> Die Interessenten werden durch das Amtsblatt aufgefordert, Einsprachen gegen Eintragungen oder Nichteintragungen bis zum Ablauf der Frist der Beschwerdeabteilung des Obergerichts einzureichen. \*
 
 <sup>3</sup> … \*
 
@@ -352,6 +352,7 @@ GS 14, 173
 | 14.12.2010 | 01.01.2011 | § 23 Abs. 3 | geändert | GS 30, 801 |
 | 14.12.2010 | 01.01.2011 | § 25 Abs. 4 | geändert | GS 30, 801 |
 | 14.12.2010 | 01.01.2011 | § 28 Abs. 1 | geändert | GS 30, 801 |
+| 25.10.2011 | 01.01.2012 | § 27 Abs. 2 | geändert | GS 31, 271 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -377,6 +378,7 @@ GS 14, 173
 | § 25 Abs. 4 | 14.12.2010 | 01.01.2011 | geändert | GS 30, 801 |
 | § 27 Abs. 1 | 04.07.2006 | 11.11.2006 | geändert | GS 28, 809 |
 | § 27 Abs. 1 | 29.08.2006 | 01.01.2007 | geändert | GS 28, 771 |
+| § 27 Abs. 2 | 25.10.2011 | 01.01.2012 | geändert | GS 31, 271 |
 | § 27 Abs. 3 | 04.07.2006 | 11.11.2006 | aufgehoben | GS 28, 809 |
 | § 28 Abs. 1 | 14.12.2010 | 01.01.2011 | geändert | GS 30, 801 |
 | § 31 Abs. 1 | 27.05.2008 | 01.06.2008 | geändert | GS 29, 749 |
