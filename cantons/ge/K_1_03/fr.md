@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 03"
 title: "Loi sur la santé"
 lang: "fr"
-version: "2011-01-18"
-source: "https://www.lexfind.ch/tolv/178809/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/178810/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31738"
 format: "pdf"
 ---
@@ -182,10 +182,12 @@ Chapitre IV Planification sanitaire
 Art. 28 Principe
 1 Sur la base d’une évaluation de la santé de la population, la planification sanitaire cantonale a pour buts de déterminer les besoins en soins compte tenu de l’évolution
 démographique, de définir les moyens de les satisfaire de la façon la plus rationnelle et la plus économique et de garantir des soins appropriés de qualité.
-2 Le Conseil d’Etat présente au Grand Conseil tous les 4 ans une planification sanitaire cantonale comportant notamment les objectifs, les activités, les organismes responsables et les
-modes de financement. Le Grand Conseil se prononce dans les 6 mois sous forme de résolution.
-3 La planification sanitaire comprend notamment le plan cantonal de promotion de la santé et de prévention ainsi que le plan cantonal d’accès aux soins
-4 La réalisation, l’exécution et le financement de la planification sanitaire sont fixés dans des dispositions légales spécifiques.
+2 La planification sanitaire cantonale est évaluée tous les 4 ans. (10)
+3 Le Conseil d’Etat procède à l’évaluation de la planification sanitaire cantonale tous les 4 ans. Sur cette base, il présente au Grand Conseil une planification sanitaire cantonale
+comportant notamment les objectifs, les activités, les organismes responsables et les modes de financement. Le Grand Conseil se prononce dans les 6 mois sous forme de
+résolution.(10)
+4 La planification sanitaire comprend notamment le plan cantonal de promotion de la santé et de prévention ainsi que le plan cantonal d’accès aux soins. (10)
+5 La réalisation, l’exécution et le financement de la planification sanitaire sont fixés dans des dispositions légales spécifiques. (10)
 Art. 29 Plan cantonal de promotion de la santé et de prévention
 1 Le plan cantonal de promotion de la santé et de prévention détermine les besoins en fonction des domaines concernés et définit les mesures propres à les satisfaire. Il tient compte
 des initiatives d’organismes privés, des projets des communes et des organismes publics cantonaux ainsi que des actions menées par les autres cantons et la Confédération.
@@ -251,10 +253,10 @@ suivant les prescriptions qu’ils ont acceptées.
 2 En institution de santé, les patients ainsi que leurs proches observent le règlement intérieur et manifestent du respect envers les professionnels de la santé et les autres patients.
 Art. 41 Voies de droit
 1 Indépendamment des voies de droit ordinaires, toute personne qui allègue une violation d’un droit que la présente loi reconnaît aux patients peut saisir en tout temps, par le biais d’une
+
 plainte ou d’une dénonciation, la commission de surveillance.
 2 A moins que la saisine de la commission de surveillance ne soit manifestement irrecevable ou mal fondée ou qu’un intérêt public prépondérant ne justifie l’instruction de l’affaire par la
 commission de surveillance, il peut être proposé aux parties de résoudre à l’amiable leur différend devant l’instance de médiation.
-
 3 La procédure est réglée par la loi sur la commission de surveillance des professions de la santé et des droits des patients, du 7 avril 2006.
 
 Section 2 Principaux droits du patient
@@ -337,9 +339,9 @@ Art. 55 Consultation du dossier
 1 Le patient a le droit de consulter son dossier et de s’en faire expliquer la signification. Il peut s’en faire remettre en principe gratuitement les pièces, ou les faire transmettre au
 professionnel de la santé de son choix.
 2 Ce droit ne s’étend pas aux notes rédigées par le professionnel de la santé exclusivement pour son usage personnel, ni aux données concernant des tiers et protégées par le secret
+
 professionnel.
 Art. 56 Traitement des données
-
 1 Le traitement des données du patient, en particulier la communication de données à autrui, est régi par la législation fédérale, la législation cantonale sur la protection des données
 personnelles ainsi que par les dispositions spéciales de la présente loi.
 2 Le traitement des données dans le cadre du réseau communautaire d’informatique médicale est au surplus régi par la loi spéciale y relative.
@@ -421,10 +423,10 @@ Art. 68 Constatation de la mort
 2 En cas de mort suspecte, violente ou sur la voie publique et en cas de mort par maladie transmissible présentant un risque grave de santé publique, le médecin concerné doit refuser
 le certificat de décès. Il délivre alors un simple constat de décès et avise les autorités compétentes pour procéder à la levée de corps.
 Art. 69 Sort du cadavre et sépulture
+
 Le Conseil d’Etat fixe les conditions de levée de corps, d’octroi du permis d’inhumation et d’incinération, de transport, d’inhumation et d’exhumation des cadavres ainsi que les
 interventions qui peuvent être pratiquées sur eux. Il fixe également les conditions auxquelles une personne peut faire don de son corps à la science, à des fins d’enseignement ou de
 recherche.
-
 Art. 70 Autopsie
 1 Une autopsie ou un prélèvement sur un cadavre ne peut être pratiqué que si la personne décédée ou ses proches y ont expressément consenti, la volonté de la personne décédée
 devant toujours être respectée.
@@ -500,9 +502,9 @@ contraires à ses convictions éthiques ou religieuses.
 Art. 83 Collusion
 Les ententes entre professionnels de la santé en vue d’obtenir un avantage financier sont interdites.
 Art. 84 Compétences et responsabilité
+
 1 Le professionnel de la santé ne peut fournir que les soins pour lesquels il a la formation et l’expérience nécessaires.
 2 Il doit s’abstenir de tout acte superflu ou inapproprié, même sur requête du patient ou d’un autre professionnel de la santé.
-
 3 Il ne peut déléguer des soins à un autre professionnel de la santé que si ce dernier possède la formation et les compétences pour fournir ces soins.
 4 Lorsque les soins exigés par l’état de santé du patient excèdent ses compétences, le professionnel de la santé est tenu de s’adjoindre le concours d’un autre professionnel habilité à
 fournir ces soins ou d’adresser le patient à un professionnel compétent.
@@ -581,9 +583,9 @@ d) de proposer à la vente, d’administrer ou de remettre des produits thérape
 e) d’utiliser des appareils de radiologie, le droit fédéral sur les dispositifs médicaux étant réservé;
 f) de se prévaloir de formations sanctionnées par la législation fédérale ou cantonale, si elles ne sont pas titulaires des titres requis.
 3 Les personnes exerçant une pratique complémentaire et inscrites dans les registres sont autorisées à faire paraître les annonces nécessaires à leur fonctionnement, dans les limites
+
 définies par voie réglementaire par le Conseil d’Etat.
 4 Les dispositions concernant les droits des patients et les obligations des professionnels de la santé sont applicables par analogie.
-
 5 Le Conseil d’Etat peut en outre soumettre à conditions ou interdire des pratiques complémentaires lorsqu’un intérêt prépondérant de santé publique l’exige. Le département peut
 procéder aux contrôles nécessaires afin de s’assurer du respect des exigences de la présente loi.
 
@@ -665,8 +667,8 @@ Le département peut interdire la fabrication et/ou la mise sur le marché de m�
 l’établissement titulaire d’une autorisation de fabrication s’ils sont inadaptés ou s’ils présentent un danger pour la santé.
 Art. 113 Prescription de médicaments
 1 Seuls les médecins, les dentistes, les chiropraticiens et les vétérinaires autorisés à pratiquer peuvent prescrire des médicaments, dans les limites de leurs compétences et compte
-tenu de la législation fédérale en la matière. Le département peut également établir une liste de médicaments pouvant être prescrits par les personnes exerçant la profession de sagefemme et à quelles conditions.(4)
 
+tenu de la législation fédérale en la matière. Le département peut également établir une liste de médicaments pouvant être prescrits par les personnes exerçant la profession de sagefemme et à quelles conditions.(4)
 2 Les ordonnances médicales sont exécutées sous la responsabilité d’un pharmacien dans une officine.
 3 Les professionnels de la santé sont tenus de contribuer à la lutte contre l’usage inadéquat et dangereux des produits thérapeutiques.
 Art. 114 Professionnels de la santé autorisés à remettre des médicaments
@@ -748,9 +750,9 @@ suivantes :
 a) la commission de surveillance, s’agissant des avertissements, des blâmes et des amendes jusqu’à 20 000 F;
 b) le département, s’agissant de l’interdiction de pratiquer une profession de la santé, à titre temporaire, pour 6 ans au plus;
 c) le département, s’agissant de l’interdiction de pratiquer une profession de la santé, à titre définitif, pour tout ou partie du champ d’activité;
+
 d) le médecin cantonal et le pharmacien cantonal, s’agissant d’amendes n’excédant pas 5 000 F.
 2 En cas de violation de l’obligation de suivre une formation continue telle que prévue à l’article 86, seules peuvent être prononcées les sanctions visées à l’alinéa 1, lettre a ou d.
-
 Institutions de santé
 
 3 En cas de violation des dispositions de la présente loi, les autorités compétentes pour prononcer des sanctions administratives à l’encontre des exploitants et des responsables des
@@ -833,7 +835,7 @@ l) aura, sans droit, proposé à la vente, administré ou remis des produits th�
 m) aura contrevenu aux injonctions et interdictions fixées par le Conseil d’Etat en application de l’article 124.
 2 La tentative et la complicité sont punissables. (4)
 3 Les dispositions pénales de la loi fédérale sur les professions médicales universitaires, du 23 juin 2006, sont réservées. (4)
-4 La poursuite et le jugement des infractions ont lieu conformément au code de procédure pénale.
+4 La poursuite et le jugement des infractions ont lieu conformément au code de procédure pénale suisse, du 5 octobre 2007. (9)
 Art. 135 (6) Voies de droit
 1 Les décisions prises par le médecin cantonal et le pharmacien cantonal en vertu de l’article 127, alinéa 1, lettre c, de la présente loi peuvent faire l’objet d’un recours préalable dans
 les 30 jours auprès de la commission de surveillance.
@@ -841,7 +843,6 @@ les 30 jours auprès de la commission de surveillance.
 qui peuvent faire l'objet d'un recours préalable dans les 10 jours auprès de la commission de surveillance.(7)
 
 Chapitre XII Dispositions finales et transitoires
-
 Art. 136 Clause abrogatoire
 Sont abrogées :
 a) la loi instituant un plan directeur des prestations sanitaires, du 30 mars 1995;
@@ -890,11 +891,15 @@ Entrée en vigueur
 26.09.2010
 19.11.2010
 01.01.2011
+27.05.2011
+23.09.2011
 
 01.04.2010
 01.01.2011
 18.01.2011
 01.01.2011
+27.09.2011
+01.01.2012
 
 Modifications et commentaire :
 a. ad 59, 136/c : (autre date d’entrée en vigueur)
@@ -908,3 +913,5 @@ a. : 75/1d, 76, 77
 6. n.t. : 135
 7. n.t. : 78 phr. 2, 124/4, 135/2
 8. n.t. : rectification selon 7C/1, B 2 05 (12/5, 35/2)
+9. n.t. : 134/4
+10. n. : (d. : 28/2-4 >> 28/3-5) 28/2; n.t. : 28/3
