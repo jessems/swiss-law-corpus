@@ -1,142 +1,64 @@
 ---
 jurisdiction: "OW"
 number: "833.13"
-title: "Vereinbarung über die Aufnahme und Behandlung von Patientinnen und Patienten aus dem Kanton Obwalden in der Privatklinik Meiringen"
+title: "Kantonsratsbeschluss über die Vereinbarung betreffend die Behandlung von Patientinnen und Patienten aus dem Kanton Obwalden in der Privaten Nervenklinik Meiringen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/65388/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/222582/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12657"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-833.13
-Vereinbarung
-über die Aufnahme und Behandlung von
-Patientinnen und Patienten aus dem Kanton
-Obwalden in der Privaten Nervenklinik Meiringen
-vom 23. November 19931
+Kantonsratsbeschluss über die Vereinbarung betreffend die Behandlung von Patientinnen und Patienten aus dem Kanton Obwalden in der Privaten Nervenklinik Meiringen1
 
-Der Kanton Obwalden,
-vertreten durch den Regierungsrat und unter Zustimmungsvorbehalt des
-Kantonsrates,
+vom 17. Dezember 19932
+
+Der Kantonsrat des Kantons Obwalden,
+
+gestützt auf Artikel 5 Absatz 2 des Gesundheitsgesetzes vom 20. Oktober 19913,
+
+beschliesst:
+
+1. Der Vereinbarung über die Aufnahme und Behandlung von Patientinnen und Patienten aus dem Kanton Obwalden in der Privaten Nervenklinik Meiringen vom 23. November 1993 wird zugestimmt.4
+
+2. Der Regierungsrat wird ermächtigt, die Vereinbarung veränderten Verhältnissen anzupassen oder gegebenenfalls zu kündigen.5
+
+3. Der Regierungsrat wird mit dem Vollzug beauftragt.
+
+Vereinbarung über die Aufnahme und Behandlung von Patientinnen und Patienten aus dem Kanton Obwalden in der Privatklinik Meiringen
+
+vom 29. November 20116
+
+Der Regierungsrat des Kantons Obwalden,
+
+gestützt auf Ziffer 2 des Kantonsratsbeschlusses über die Vereinbarung betreffend die Behandlung von Patientinnen und Patienten aus dem Kanton Obwalden in der Privaten Nervenklinik Meiringen vom 17. Dezember 1993,
+
 und
-die Private Nervenklinik Meiringen (PNM)
+
+die Privatklinik Meiringen AG
+
 vereinbaren:
 
-I. Grundsatz
-Art. 1
+###### Art. 1 Leistungsangebot
 
-Aufnahmeverpflichtung
+Patientinnen und Patienten mit zivilrechtlichem Wohnsitz in Obwalden, die nach einer schweizerischen Sozialversicherung obligatorisch kranken- oder unfallversichert sind und für welche gemäss Art. 41a KVG7 eine Aufnahmepflicht besteht, steht grundsätzlich das ganze Leistungsangebot der Privatklinik Meiringen zur Verfügung.
 
-Die Klinik stellt für Patientinnen und Patienten mit zivilrechtlichem Wohnsitz
-im Kanton Obwalden im Rahmen ihrer Möglichkeiten die erforderliche
-Anzahl Betten in der Allgemeinabteilung zur Verfügung.
-Art. 2
+###### Art. 2 Aufnahme
 
-Taxbeiträge
+Bezüglich der Aufnahmepriorität sind Patientinnen und Patienten mit zivilrechtlichem Wohnsitz im Kanton Obwalden den Berner Patientinnen und Patienten gleichgestellt.
 
-1
+###### Art. 3 Abrechnungs- und Auszahlungsmodalitäten
 
-Der Kanton Obwalden leistet Taxbeiträge an den Betrieb der Klinik.
+Die Privatklinik Meiringen stellt dem Finanzdepartement8 Obwalden monatlich Rechnung.
 
-2
+###### Art. 4 Vereinbarungsdauer
 
-Die Taxbeiträge werden pro verrechenbaren Pflegetag ausgerichtet.
+Diese Vereinbarung gilt ab dem 1. Januar 2012 für unbestimmte Zeit. Sie ersetzt die Vereinbarung vom 23. November 19939.
 
-II. Taxbeiträge des Kantons
-Art. 3
+###### Art. 5 Auflösung/Kündigung
 
-Überweisung der Patienten
+Diese Vereinbarung kann von jedem Vertragspartner unter Wahrung einer sechsmonatigen Frist auf den 31. Dezember gekündigt werden.
 
-Es werden nur Beiträge für den Aufenthalt in der Allgemeinabteilung für
-spitalbehandlungsbedürftige Patientinnen und Patienten übernommen, die
-von einem behandelnden Arzt oder einem Spital eingewiesen wurden.
-Art. 4
-
-Taxen
-
-Die Klinik verrechnet den Patientinnen und Patienten aus dem Kanton
-Obwalden eine Taxe gemäss Anhang.
-Art. 5
-
-Kostenverrechnung an den Kanton Obwalden
-
-1
-Die voraussichtlichen Taxen ab 1. Januar des folgenden Jahres werden
-jeweils bis spätestens Ende September auf der Grundlage des laufenden
-Rechnungsjahres bekanntgegeben.
-2
-
-Die Abrechnung erfolgt vierteljährlich für die Patientinnen und Patienten.
-Dieser Abrechnung ist eine Patientenliste im Doppel beizulegen, aus der die
-folgenden Daten hervorgehen: Patientennummer, Name, Vorname, Adresse,
-Geburtsdatum, Eintritts- und Austrittsdatum, Anzahl Pflegetage. Die
-Patientendaten unterstehen dem Amtsgeheimnis und dürfen nicht in
-unbefugte Hände gelangen.
-
-Vereinbarung über die Aufnahme und Behandlung von Patienten
-aus dem Kt. Obwalden in der Privaten Nervenklinik Meiringen
-
-833.13
-
-3
-
-Die Zahlung des vereinbarten Betrags erfolgt spätestens 30 Tage nach
-Erhalt der Rechnung.
-4
-Die Klinik gewährt der Finanzkontrolle des Kantons Obwalden Einsicht in
-ihre Patientenbuchhaltung, soweit dies zur Kontrolle der Ansprüche
-erforderlich ist.
-
-III. Schlussbestimmungen
-Art. 6
-
-Inkrafttreten
-
-Dieser Vertrag tritt auf den 1. Januar 1994 in Kraft.
-Art. 7
-
-Kündigungsfrist
-
-Der Vertrag kann unter Einhaltung einer sechsmonatigen Kündigungsfrist
-von den Vertragspartnern jeweils auf das Ende eines Kalenderjahres
-gekündigt werden.
-Art. 8
-
-Meistbegünstigungsklausel
-
-Die Klinik gewährt dem Kanton Obwalden die gleichen Vergünstigungen,
-welche sie andern Vereinbarungskantonen in bezug auf Aufnahme,
-Behandlung oder Kostenverrechnung heute oder künftig gewährt.
-Art. 9
-
-Schlussbemerkung
-
-Ändern sich die Verhältnisse, wie sie zur Zeit des Vertragsabschlusses
-massgeblich waren, so ist umgehend das Fürsorgedepartement zu
-benachrichtigen.
-
-Dieser Vertrag wird in vier Originalen ausgefertigt und unterzeichnet. Beide
-Vertragsparteien erhalten je zwei Originale.
-
-Anhang 2
-zum Vertrag zwischen dem Kanton Obwalden und der Privatklinik
-Meiringen
-Der Kantonsbeitrag an die Tagestaxe von Fr. 501.– bis zum
-90. Aufenthaltstag für Patientinnen und Patienten mit Wohnsitz im Kanton
-Obwalden in der allgemeinen Abteilung der Privatklinik Meiringen beträgt
-Fr. 250.–. Der Kantonsbeitrag an die Tagestaxe von Fr. 401.– ab dem
-91. bis zum 180. Aufenthaltstag beträgt Fr. 234.–. Der Kantonsbeitrag an die
-Tagestaxe von Fr. 401.– ab dem 181. Aufenthaltstag beträgt Fr. 178.–.
-
-1
-
-2
-
-LB XXII, 383; geändert durch den Regierungsratsbeschluss über den Kantonsbeitrag
-an die Tagestaxen für Psychischkranke aus dem Kanton Obwalden in der Privaten
-Nervenklinik Meiringen vom 4. März 1996, in Kraft rückwirkend seit 1. Januar 1996
-(LB XXIV, 28), Nachtrag vom 17. Februar 2004, in Kraft rückwirkend seit 1. Januar
-2004 (ABl 2004, 200), und Nachtrag vom 12. August 2008, in Kraft seit 1. Januar 2009
-(ABl 2008, 1325)
-Fassung gemäss Nachtrag vom 12. August 2008
+[^1]: Titel geändert durch Art. 2 Abs. 3 des Bereinigungsgesetzes vom 30. November 2000 2 OGS 1993, 148; geändert durch das Gesetz über die Bereinigung des Landbuches (Bereinigungsgesetz) vom 30. November 2000, in Kraft seit 1. Januar 2001 (OGS 2000, 50) 3 GDB 810.1 4 Geändert durch Art. 2 Abs. 3 des Bereinigungsgesetzes vom 30. November 2000 5 Geändert durch Art. 2 Abs. 3 des Bereinigungsgesetzes vom 30. November 2000; der Regierungsrat hat der geänderten Vereinbarung vom 29. November 2011 mit der Privatklinik Meiringen zugestimmt (OGS 2011, 85)
+[^2]: OGS 2011, 85 7 SR 832.10 8 Die Aufgaben des Finanzdepartements wurden auf den 1. Juli 2022 dem Sicherheits- und Sozialdepartement übertragen (OGS 2022, 20)
+[^3]: OGS 2008, 63
