@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.01"
 title: "Personalgesetz"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/126256/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/126264/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22583"
 format: "pdf"
 ---
@@ -57,13 +57,13 @@ temps complet ou à temps partiel avec le canton.
 
 déterminée ou indéterminée, par contrat de droit public. [Teneur du 2. 4. 2008]
 3 ... [Abrogé le 2. 4. 2008]
-4 Les membres d’autorité à titre principal et les ecclésiastiques sont des agents et des agentes qui ont été
+4 Les membres d'autorité à titre principal [Teneur du 5. 4. 2011] sont des agents et des agentes qui ont été
 
 élus pour une période de fonction.
 5 Les prestataires de services à titre accessoire sont des personnes qui exercent une fonction pour le
 
 canton mais qui ne se trouvent pas dans des rapports de travail avec le canton.
-6 Les membres d’autorité à titre accessoire sont des prestataires de services à titre accessoire qui ont été
+6 Les membres d'autorité à titre accessoire sont des prestataires de services à titre accessoire qui ont été
 
 élus pour une période de fonction.
 7 Les membres de commission sont des prestataires de services à titre accessoire qui ont été élus pour
@@ -604,63 +604,55 @@ Financement des frais
 Le canton indemnise la CPB et la CACEB pour les prestations supplémentaires et les pertes de recettes
 résultant des droits à des rentes particulières en vertu de l’article 33, ainsi que les charges administratives
 supplémentaires qui leur ont été occasionnées.
-2.3 Rapports de travail des membres d'autorité à titre principal et des ecclésiastiques
+2.3 Rapports de travail des membres d'autorité à titre principal [Teneur du 5. 4. 2011]
 Art. 37
 Organe de nomination, période de fonction
-1 Les organes de nomination des membres d'autorité à titre principal sont le peuple ou le Grand Conseil
+1 L'organe d'élection des membres d'autorité à titre principal est le peuple ou le Grand Conseil. [Teneur du
 
-[Teneur du 11. 6. 2009] . Les organes de nomination des ecclésiastiques sont désignés dans la législation
-
-spéciale.
+5. 4. 2011]
 2 Sous réserve de dispositions légales dérogatoires, les rapports de travail des membres d'autorité à titre
 
 principal sont établis pour une période de fonction de quatre ans. Si l'élection ou la nomination intervient
 en cours de période, elle est valable jusqu'à la fin de celle-ci.
-Art. 38
+Art. 38 [Teneur du 5. 4. 2011]
 Autorité de surveillance
-1 La surveillance des membres d'autorité à titre principal est réglementée comme suit:
-
+La surveillance des membres d'autorité à titre principal est réglementée comme suit:
 a
 
-les membres de la Cour suprême et du Tribunal administratif ainsi que le procureur général ou la
-procureure générale et les procureurs généraux suppléants et procureures générales
+les membres de la Cour suprême et du Tribunal administratif, ainsi que le procureur général ou la
+procureure générale et les procureurs généraux suppléants ou les procureures générales
 suppléantes sont soumis à la surveillance de la Commission de justice du Grand Conseil;
-[Teneur du 11. 6. 2009]
 
 b
 
 les membres d'autorité à titre principal du Tribunal cantonal des mesures de contrainte, du
 Tribunal pénal économique, du Tribunal des mineurs et des autorités judiciaires régionales sont
-soumis à la surveillance de la Cour suprême; [Teneur du 11. 6. 2009]
+soumis à la surveillance de la Cour suprême;
 
 c
 
 les membres des autres autorités de justice administrative indépendantes de l'administration sont
-soumis à la surveillance du Tribunal administratif; [Teneur du 11. 6. 2009]
+soumis à la surveillance du Tribunal administratif;
 
 d
 
 le chancelier ou la chancelière d'Etat, le ou la secrétaire du parlement ainsi que le délégué ou la
 déléguée à la protection des données sont soumis à la surveillance de la Commission de haute
-surveillance du Grand Conseil; [Anciennes lettres c à f]
+surveillance du Grand Conseil;
 
 e
 
 le chef ou la cheffe du Contrôle des finances est soumise à la surveillance de la Commission des
-finances [Teneur du 19. 1. 2009] du Grand Conseil; [Anciennes lettres c à f]
+finances;
 
 f
 
 les autres personnes élues par le peuple sont soumises à la surveillance du Conseil-exécutif;
-[Anciennes lettres c à f]
 
 g
 
-la législation spéciale désigne au surplus les autorités compétentes. [Anciennes lettres c à f]
+la législation spéciale désigne au surplus les autorités compétentes.
 
-2 Les ecclésiastiques sont soumis à la surveillance du service compétent de la Direction de la justices,
-
-des affaires communales et des affaires ecclésiastiques.
 Art. 39
 Résiliation par achèvement de la période de fonction
 1 Les rapports de travail s'achèvent à la fin de la période de fonction.
@@ -670,11 +662,11 @@ membre d'autorité à titre principal, elle en informe la personne concernée av
 de fonction en lui indiquant les motifs de son intention. [Teneur du 11. 6. 2009]
 Art. 40
 Démission pendant la période de fonction
-Les membres d’autorité à titre principal et les ecclésiastiques qui désirent démissionner pendant la
-période de fonction font parvenir leur démission à l’autorité de surveillance moyennant un préavis d’au
-moins trois mois. Il incombe à l’autorité de surveillance de l’accepter ou de la refuser; elle doit l’accepter à
-moins que des motifs impératifs d’intérêt public ne s’y opposent. La démission ne peut intervenir que pour
-la fin d’un mois.
+Les membres d'autorité à titre principal [Teneur du 5. 4. 2011] qui désirent démissionner pendant la
+période de fonction font parvenir leur démission à l'autorité de surveillance moyennant un préavis d'au
+moins trois mois. Il incombe à l'autorité de surveillance de l'accepter ou de la refuser; elle doit l'accepter à
+moins que des motifs impératifs d'intérêt public ne s'y opposent. La démission ne peut intervenir que pour
+la fin d'un mois.
 Art. 41
 Révocation de membres d'autorité
 1 La résiliation des rapports de travail en cours de période de fonction est prononcée par jugement du
@@ -716,30 +708,16 @@ le Conseil-exécutif pour ce qui concerne les préfets et les préfètes.
 
 en justice par un avocat ou une avocate, elle a droit à des dépens.
 Art. 42
-Révocation d’ecclésiastiques
-La Direction de la justice, des affaires communales et des affaires ecclésiastiques prononce la révocation
-
-d’ecclésiastiques par voie de décision, sur proposition du conseil de paroisse compétent ou de l’autorité
-ecclésiastique supérieure.
-Art. 43
-Conséquences d’une révocation, d’une non-réélection ou d’une non-reconduction de la nomination non
+... [Abrogé le 5. 4. 2011]
+Art. 43 [Teneur du 5. 4. 2011]
+Conséquences d'une révocation, d'une non-réélection ou d'une non-reconduction de la nomination non
 fautive
-1 En cas de révocation, de non-réélection ou de non-reconduction de la nomination non fautive, les
-
-dispositions des articles 31 à 36 s’appliquent. Le tribunal de révocation détermine, sous réserve de l’alinéa
-2, si la non-réélection, la non-reconduction de la nomination ou la résiliation avant la fin de la période de
+En cas de révocation ou de non-réélection non fautive, les dispositions des articles 31 à 36 s'appliquent.
+Le tribunal de révocation détermine si la non-réélection ou la résiliation avant la fin de la période de
 fonction est fautive ou non.
-2 En ce qui concerne les ecclésiastiques, la détermination de la faute incombe au Conseil-exécutif après
 
-audition de l’autorité ecclésiastique supérieure et du conseil de paroisse compétent. [Teneur du 2. 4. 2008]
 Art. 44
-Répartition des charges spéciale pour les ecclésiastiques
-1 En cas de non-réélection ou de révocation non fautives d’ecclésiastiques, la paroisse rembourse au
-
-canton, en totalité ou en partie, l’indemnité de départ qu’il a versée en vertu de l’article 32 ou le montant
-des prestations supplémentaires qu’il a restitué à la CPB en vertu de l’article 36. [Teneur du 2. 4. 2008]
-2 Le Conseil-exécutif fixe le montant que la paroisse doit rembourser au canton.
-
+... [Abrogé le 5. 4. 2011]
 3. Droits et devoirs des agents et des agentes
 3.1 Droits
 Art. 45
@@ -776,7 +754,6 @@ un ou plusieurs des points essentiels cités à l’alinéa 1.
 réglementations dérogatoires pour des catégories professionnelles déterminées.
 Art. 49
 Evaluation de la hiérarchie
-
 Les Directions et la Chancellerie d’Etat peuvent instaurer des systèmes et instruments d’évaluation des
 supérieurs hiérarchiques afin de garantir la qualité de l’encadrement.
 Art. 50
@@ -835,7 +812,6 @@ Principe
 Les agents et les agentes sont tenus de servir l’intérêt de leur employeur et d’accomplir leurs tâches visà-vis de la population et de leur employeur de manière conforme au droit, consciencieuse, économique et
 en faisant preuve d’initiative.
 Art. 56
-
 Participation à la formation
 Le Conseil-exécutif règle, par voie d’ordonnance, l’éventualité et les modalités d’une obligation des
 agents et des agentes de collaborer à la formation d’apprentis et d’apprenties ainsi que de stagiaires.
@@ -850,6 +826,7 @@ Secret de fonction, déposition en justice
 
 leurs fonctions et qui, de par leur nature même ou en vertu de prescriptions particulières, doivent être
 tenus secrets. Cette obligation demeure après la résiliation des rapports de travail.
+
 2 Les agents et les agentes ne peuvent déposer sur ces faits devant les tribunaux, devant d’autres
 
 autorités de justice indépendantes de l’administration, en première instance en procédure administrative
@@ -928,6 +905,7 @@ fonction.
 4.1 Traitement
 4.1.1 Dispositions générales
 Art. 62
+
 Droit au traitement
 1 Les agents et les agentes ont droit pendant la durée des rapports de travail à un traitement et, le cas
 
@@ -988,7 +966,6 @@ une période limitée. [Teneur du 2. 4. 2008]
 et la durée des paiements. Le traitement continue d’être versé pendant deux ans au maximum.
 Art. 66
 Congé de maternité
-
 Les agentes ont droit au congé payé de maternité. Le Conseil-exécutif en fixe la durée compte tenu de la
 durée des rapports de travail.
 Art. 67
@@ -1004,6 +981,7 @@ perçu des prestations d’entretien fondées sur un contrat ou sur un jugement,
 continuent d’être versées au maximum à concurrence du montant versé jusque-là et au plus pendant trois
 mois.
 4.1.2 Système salarial
+
 Art. 68
 Composantes du traitement
 1 Le traitement se compose du traitement de base et d’une composante déterminée individuellement.
@@ -1048,7 +1026,6 @@ pris en compte pour la progression du traitement.
 3 Une progression de traitement peut exceptionnellement être accordée à un agent, à une agente ou à
 
 une catégorie professionnelle lorsque les circonstances particulières l’exigent.
-
 4 Il n’existe pas de droit à la progression du traitement.
 5 Le Conseil-exécutif règle les détails par voie d’ordonnance.
 
@@ -1063,6 +1040,7 @@ Progression générale des traitements
 
 base arrêtés en annexe, en tenant compte des conditions du marché de l’emploi, de l’évolution du
 renchérissement et de la situation financière du canton.
+
 2 Il n’existe pas de droit à la progression générale des traitements.
 
 Art. 75
@@ -1130,6 +1108,7 @@ Autorités judiciaires
 président ou la vice-présidente de la Commission des recours en matière fiscale ainsi que le procureur
 général ou la procureure générale sont placés dans la classe de traitement la plus élevée. [Teneur du 11.
 6. 2009]
+
 2 Le président ou la présidente respectivement de la Cour suprême et du Tribunal administratif touche un
 
 supplément annuel de 4000 francs. Le Conseil-exécutif peut adapter ce montant en fonction du
@@ -1166,27 +1145,21 @@ nombre d’enfants remplissant les conditions et s’élève au maximum à
 a
 b
 c
+d
+e
+f
 
 3600 francs
 3000 francs
 2400 francs
+1800 francs
+1200 francs
+600 francs
 
 pour un enfant,
 pour deux enfants,
 pour trois enfants,
-
-d
-
-1800 francs
-
 pour quatre enfants,
-
-e
-f
-
-1200 francs
-600 francs
-
 pour cinq enfants,
 pour six enfants.
 
@@ -1204,6 +1177,7 @@ proportionnellement à leur degré d’occupation.
 taux déterminant pour les traitements de base (art. 74).
 4.2.3 Allocation de fonction
 Art. 87
+
 1 Pour l’attribution temporaire de tâches supplémentaires ou la suppléance de longue durée, les agents et
 
 les agentes peuvent être indemnisés par le versement d’une allocation de fonction.
@@ -1250,7 +1224,6 @@ durée maximale d’un mois civil ou d’une indemnité en espèces équivalente
 2 Le Conseil-exécutif fixe, par voie d’ordonnance, le montant de la prime de fidélité en fonction de la durée
 
 des rapports de travail.
-
 Art. 92
 Autres systèmes d’incitation
 Le Conseil-exécutif peut instaurer, par voie d’ordonnance, d’autres systèmes d’incitation dans le but
@@ -1265,6 +1238,7 @@ ou de formation continue des agents et des agentes pour autant que cela présent
 partie lorsque les rapports de travail sont résiliés dans des délais déterminés ou lorsque la formation, le
 perfectionnement ou la formation continue est interrompue pour des raisons inhérentes à la personne
 concernée elle-même.
+
 3 Pour régler le financement et le remboursement de contributions aux frais de perfectionnement ou de
 
 formation continue, l’autorité compétente peut conclure des contrats de droit public au cas par cas.
@@ -1310,7 +1284,6 @@ sont pas des vacances, des jours fériés ou des jours chômés.
 
 4.6 Prescription
 Art. 97
-
 Les prétentions découlant des rapports de travail, y compris les indemnités de départ conformément à
 l’article 32 et les indemnisations conformément aux articles 51 et 54, se prescrivent par cinq ans à compter
 de la date d’exigibilité.
@@ -1326,6 +1299,7 @@ la participation du canton au paiement des primes en sa qualité d’employeur.
 3 Il peut en outre souscrire des assurances d’indemnités journalières en cas de maladie. Le canton
 
 participe en tant qu’employeur en payant la moitié des primes. [Introduit le 2. 4. 2008]
+
 Art. 99
 Prévoyance professionnelle
 1 Les agents et les agentes ont droit à une assurance convenable contre les risques de la vieillesse, de
@@ -1372,7 +1346,6 @@ prendra en particulier en considération les circonstances dans lesquelles le do
 comportement dont ont jusque-là fait preuve les personnes responsables ainsi que la situation financière
 de celles-ci si elle est difficile.
 Art. 103
-
 Responsabilité
 1 Les personnes responsables répondent du dommage qu’elles causent intentionnellement ou par
 
@@ -1389,6 +1362,7 @@ de celles-ci si elle est difficile.
 Art. 104 [Teneur du 10. 4. 2008]
 Procédure
 1. en cas de prétentions contre le canton [Teneur du 10. 4. 2008]
+
 1 La Direction chargée du domaine dont relèvent les faits motivant les prétentions statue par voie de
 
 décision sur les prétentions contestées qui sont dirigées contre le canton et concernent des dommagesintérêts ou une indemnité à titre de réparation morale.
@@ -1448,6 +1422,7 @@ pas à trouver un accord.
 2 A moins que la présente loi n’en dispose autrement, l’autorité de l’employeur habilitée à prononcer la
 
 décision est
+
 a
 
 le service compétent de la Direction des finances lorsque le litige porte sur des prétentions
@@ -1508,7 +1483,6 @@ sociaux.
 qui n’appartiennent à aucune des associations de personnel signataires de verser une contribution de
 solidarité annuelle visant à indemniser les charges que l’exécution de la présente loi entraîne pour les
 associations de personnel. La contribution de solidarité équivaut au maximum à deux pour mille d’un
-
 traitement de base annuel brut situé au milieu de l’échelle des traitements. La convention collective de
 travail fixe le mode de perception et l’affectation de la contribution de solidarité.
 9. Dispositions transitoires et dispositions finales
@@ -1521,6 +1495,7 @@ poursuivent conformément au nouveau droit.
 3 Les rapports de travail à durée déterminée se poursuivent jusqu’à l’échéance de la durée d’engagement
 
 convenue en vertu de l’ancien droit.
+
 Art. 112
 Anciennes prestations spéciales de la CPB
 1 Les conditions à remplir pour avoir droit aux rentes spéciales que la CPB verse déjà à l’entrée en
@@ -1568,7 +1543,6 @@ progression à l’expérience):
 1 La progression depuis le traitement de base jusqu’au traitement maximal découle de l’octroi d’échelons
 
 de traitement. Le Conseil-exécutif fixe la valeur de l’échelon par voie d’ordonnance.
-
 2 La progression du traitement se fonde sur l’évaluation des performances et du comportement
 
 conformément à l’article 48. Un perfectionnement professionnel utile à l’exercice de la fonction peut être
@@ -1584,6 +1558,7 @@ de la loi du 5 novembre 1992 sur le statut général de la fonction publique (lo
 adoptée le 20 novembre 2003 par le Grand Conseil sont rejetés en votation populaire, l’article 72 entre en
 vigueur avec le libellé adopté en seconde lecture par le Grand Conseil.
 Art. 116
+
 Remplacement de l’allocation d’entretien
 Le Conseil-exécutif présente au Grand Conseil d’ici au 30 juin 2008 un projet de modification de la
 présente loi qui prévoit la suppression de l’allocation d’entretien au sens de l’article 86 et son
@@ -1624,7 +1599,6 @@ personnel, OPers) (RSB 153.011.1),
 (ordonnance sur le placement du personnel, OPlac) (RSB 153.011.2),
 4. décret du 8 novembre 1995 sur les traitements et les allocations versés au personnel de
 l’administration cantonale bernoise (décret sur les traitements) (RSB 153.311),
-
 5. ordonnance du 26 juin 1996 sur les traitements (OTr) (RSB 153.311.1).
 Art. 119
 Publication
@@ -1635,6 +1609,7 @@ Art. 120
 Entrée en vigueur
 La présente loi entre en vigueur le 1er juillet 2005.
 Berne, le 16 septembre 2004
+
 Au nom du Grand Conseil,
 le président: Dätwyler
 le vice-chancelier: Krähenbühl
@@ -1768,6 +1743,7 @@ Traitement de base
 Appendice
 16.9.2004 L
 ROB 05–45; en vigueur dès le 1. 7. 2005
+
 Modifications
 8.9.2005 L
 ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur le partenariat enregistré entre
@@ -1799,3 +1775,6 @@ ROB 09–86 (II.); L sur le Grand Conseil (LGC); en vigueur dès le 1. 6. 2010
 11.6.2009 L
 ROB 09–147 (art. 99); L sur l'organisation des autorités judiciaires et du Ministère public (LOJM); en
 vigueur dès le 1. 6. 2010 ( art. 19, al. 1) et le 1. 1. 2011 [ACE no 591 du 21. 4. 2010; ROB 10–44]
+5.4.2011 L
+ROB 11–95 (II.); L sur les Eglises nationales bernoises (L sur les Eglises, LEgl); en vigueur dès le 1. 1.
+2012
