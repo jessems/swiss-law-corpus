@@ -4,8 +4,8 @@ sr: "910.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498"
 title: "Verordnung vom 22. September 1997 über die biologische Landwirtschaft und die Kennzeichnung biologisch produzierter Erzeugnisse und Lebensmittel (Bio-Verordnung)"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2498_2498_2498-20110101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2498_2498_2498-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Erzeugnisse und Lebensmittel1
 910.18
 
 (Bio-Verordnung)
-vom 22. September 1997 (Stand am 1. Januar 2011)
+vom 22. September 1997 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 14 Absatz 1 Buchstabe a, 15 und 177 des Landwirtschaftsgesetzes vom 29. April 19982 (LwG),
@@ -276,8 +276,8 @@ Eingefügt durch Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
 Eingefügt durch Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4831).
 [AS 1981 562, 1991 2345, 1995 1469 Art. 59 Ziff. 1, 2003 4181 4803 Anhang Ziff. 3,
-2003 4181, 2006 2197 Anhang Ziff. 45. AS 2008 2965 Art. 43]. Siehe heute: das BG vom
-16. Dez. 2005 (SR 455).
+2003 4181, 2006 2197 Anhang Ziff. 45. AS 2008 2965 Art. 43]. Siehe heute: das BG
+vom 16. Dez. 2005 (SR 455).
 SR 814.20
 SR 814.01
 SR 451
@@ -504,9 +504,9 @@ Fassung gemäss Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2491).
 Eingefügt durch Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2491).
-Fassung des Ausdrucks gemäss Anhang 2 Ziff. 6 der Pflanzenschutzmittel-V vom
-23. Juni 1999, in Kraft seit 1. Aug. 1999 [AS 1999 2045]. Diese Änd. ist im ganzen Erlass
-berücksichtigt.
+Fassung des Ausdrucks gemäss Anhang 2 Ziff. 6 der Pflanzenschutzmittel-Verordnung
+vom 23. Juni 1999, in Kraft seit 1. Aug. 1999 (AS 1999 2045). Diese Änd. ist im ganzen
+Erlass berücksichtigt.
 Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6317).
 
@@ -569,13 +569,16 @@ dung fest. Mineralische Stickstoffdünger dürfen nicht verwendet werden.52
 bezug des standörtlichen Pflanzenbedarfs (Ertragspotential) und unter Berücksichtigung der Nährstoffvorräte im Boden nachzuweisen. Dabei sind die Resultate anerkannter Boden- oder Pflanzenanalysen zu berücksichtigen.
 
 49
+
 50
 51
 52
 
 8
 
-SR 916.161
+[AS 2005 3035 4097 5211, 2006 4851, 2007 821 Ziff. III 1469 Anhang 4 Ziff. 54 1843
+4541 6291, 2008 2155 4377 Anhang 5 Ziff. 11 5271, 2009 401 Anhang Ziff. 3 2845,
+2010 2101. AS 2010 2331 Art. 84]. Siehe heute: die V vom 12. Mai 2010 (SR 916.161).
 Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6317).
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
@@ -809,22 +812,22 @@ Futtermittel
 mittel zu verwenden sind.
 2 Der Zukauf von Futtermitteln zur Ergänzung der betriebseigenen Futtergrundlage
 
-ist zulässig. Zukäufe müssen aus biologischem Anbau stammen.
+ist zulässig. Zukäufe müssen aus biologischem Landbau stammen. Das Departement
+kann zur Angleichung an die entsprechenden Rechtsvorschriften in der EU vorsehen, dass ein begrenzter Anteil an nicht biologischen Futtermitteln zugekauft
+werden kann.71
 3 Die Beimischung von Futtermitteln aus Umstellungsbetrieben ist im Durchschnitt
 
 bis zu maximal 30 Prozent der Ration der einzelnen Nutztierkategorie zulässig,
 bezogen auf die Trockensubstanz. Stammen diese Futtermittel aus dem eigenen
 Betrieb, kann dieser Satz 60 Prozent betragen, und, sofern es sich dabei um einen
-Umstellungsbetrieb handelt, 100 Prozent.71
-4 und 5 …72
+Umstellungsbetrieb handelt, 100 Prozent.72
+4 und 5 …73
 6 Bei nachgewiesenen Futtermittelertragsverlusten, insbesondere auf Grund ausser-
 
 gewöhnlicher Witterungsverhältnisse, kann der direkt betroffene Tierhalter nach
 vorgängiger schriftlicher Zustimmung durch die Zertifizierungsstelle für einen
 begrenzten Zeitraum nicht-biologische Futtermittel einsetzen, sofern der Tierhalter
 gegenüber der Zertifizierungsstelle glaubhaft darlegen kann, dass nicht genügend
-biologisches Futter verfügbar ist. Sind ganze Gebiete von Futtermittelertragsverlusten betroffen, kann das Bundesamt die Zustimmung auch gebietsweise erteilen.73
-
 67
 68
 69
@@ -842,17 +845,18 @@ Fassung gemäss Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2491).
 Eingefügt durch Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2491).
+Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5309).
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5347).
 Aufgehoben durch Ziff. I der V vom 23. Nov. 2005, mit Wirkung seit 1. Jan. 2006
-(AS 2005 5527).
-Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5527).
 
 910.18
 
 Bio-Verordnung
 
+biologisches Futter verfügbar ist. Sind ganze Gebiete von Futtermittelertragsverlusten betroffen, kann das Bundesamt die Zustimmung auch gebietsweise erteilen.74
 7 Die Futterkomponenten müssen naturbelassen und die angewendeten Techniken
 
 der Futterbereitung möglichst naturnah und energieschonend sein. Futtermittel
@@ -861,13 +865,13 @@ futtermittelrechtlich festgelegten Höchstschwellen für unvermeidbare Verunrein
 8 Tiere in Wanderherden sowie gesömmerte Tiere dürfen vorübergehend auf nicht
 
 biologisch bewirtschafteten Flächen weiden. Die dabei aufgenommene Futtermenge
-darf, bezogen auf die Trockensubstanz, nicht über 10 Prozent der jährlichen Gesamtfuttermenge liegen.74
+darf, bezogen auf die Trockensubstanz, nicht über 10 Prozent der jährlichen Gesamtfuttermenge liegen.75
 9 Der
 
 Futtermittelanteil aus nicht biologischem Anbau darf für Pensionspferde
-10 Prozent des gesamten Futterverzehrs betragen.75
+10 Prozent des gesamten Futterverzehrs betragen.76
 
-Art. 16b76
+Art. 16b77
 
 Spezifische Ernährungsvorschriften
 
@@ -884,7 +888,7 @@ Schweinen 40 Tage.
 
 Getreidekörnern und Körnerleguminosen (deren Produkte und Nebenprodukte)
 sowie Ölsaaten (deren Produkte und Nebenprodukte) bestehen.
-Art. 16c77
+Art. 16c78
 
 Zucht
 
@@ -893,17 +897,15 @@ Zucht
 die Qualität der tierischen Erzeugnisse sind durch die Wahl geeigneter Rassen und
 Zuchtmethoden zu fördern.
 2 Die Reproduktion der Nutztiere muss auf natürlichen Methoden beruhen.
-3 Die künstliche Besamung ist erlaubt. Nicht zulässig sind andere Formen der künst-
-
-lichen oder anderweitig beeinflussten Reproduktion (z. B. Embryotransfer). Diese
-dürfen nach vorgängiger schriftlicher Zustimmung durch die Zertifizierungsstelle
-angewendet werden, wenn dies zur Erhaltung von gefährdeten genetischen Ressour-
 
 74
 75
 76
 77
+78
 
+Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5527).
 Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6181).
 Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
@@ -919,14 +921,18 @@ Eingefügt durch Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
 
 Landwirtschaft
 
-cen nötig ist. Entsprechende Tiere und deren Produkte dürfen nicht mit dem Hinweis
-auf die biologische Landwirtschaft vermarktet werden.78
+3 Die künstliche Besamung ist erlaubt. Nicht zulässig sind andere Formen der künst-
+
+lichen oder anderweitig beeinflussten Reproduktion (z. B. Embryotransfer). Diese
+dürfen nach vorgängiger schriftlicher Zustimmung durch die Zertifizierungsstelle
+angewendet werden, wenn dies zur Erhaltung von gefährdeten genetischen Ressourcen nötig ist. Entsprechende Tiere und deren Produkte dürfen nicht mit dem Hinweis
+auf die biologische Landwirtschaft vermarktet werden.79
 4 Es dürfen keine aus Embryotransfer stammenden Tiere eingestallt werden. Aus-
 
 genommen sind Tiere der Rindergattung im Aufzuchtvertrag mit einem nicht biologisch geführten Betrieb. Die Tiere müssen in diesem Fall nach einer vertraglich
 festgelegten Frist wieder auf den Ursprungsbetrieb zurückkehren. Tiere aus Embryotransfer, welche bereits vor der Umstellung des Betriebes auf dem Betrieb gehalten
-wurden, können noch bis zu ihrem Abgang nach den Bestimmungen dieser Verordnung gehalten werden.79
-Art. 16d80
+wurden, können noch bis zu ihrem Abgang nach den Bestimmungen dieser Verordnung gehalten werden.80
+Art. 16d81
 
 Tiergesundheit
 
@@ -957,26 +963,18 @@ nötig in getrennten, geeigneten Räumlichkeiten.
 3 Für die Verwendung von Tierarzneimitteln in der biologischen Tierhaltung gelten
 
 folgende Grundsätze:
+a.
 
-78
 79
 80
+81
 
 14
-
-a.
 
 Phytotherapeutische Erzeugnisse (z. B. Pflanzenextrakte, ausgenommen Antibiotika, oder Pflanzenessenzen), homöopathische Erzeugnisse (z. B. pflanzliche, tierische und mineralische Stoffe) sowie Spurenelemente und die zu
 diesem Zweck vom Departement festgelegten Erzeugnisse sind chemischsynthetischen allopathischen Tierarzneimitteln oder Antibiotika vorzuziehen,
 sofern sie erfahrungsgemäss eine therapeutische Wirkung auf die betreffende
 Tierart und die zu behandelnde Krankheit haben.
-
-b.
-
-Kann mit den Mitteln nach Buchstabe a eine Krankheit oder eine Verletzung
-erfahrungsgemäss nicht wirksam behandelt werden, ist eine Behandlung zur
-Vermeidung von Leiden des Tieres jedoch erforderlich, so dürfen in Verantwortung des Tierarztes chemisch-synthetische allopathische Tierarzneimittel
-oder Antibiotika verabreicht werden.
 
 Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4891).
@@ -988,6 +986,13 @@ Eingefügt durch Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
 Bio-Verordnung
 
 910.18
+
+b.
+
+Kann mit den Mitteln nach Buchstabe a eine Krankheit oder eine Verletzung
+erfahrungsgemäss nicht wirksam behandelt werden, ist eine Behandlung zur
+Vermeidung von Leiden des Tieres jedoch erforderlich, so dürfen in Verantwortung des Tierarztes chemisch-synthetische allopathische Tierarzneimittel
+oder Antibiotika verabreicht werden.
 
 c.
 
@@ -1012,9 +1017,7 @@ einzeln, im Falle von Geflügel oder Kleinvieh einzeln oder herdenweise – iden
 6 Bei bestehender Gefährdung der Tiergesundheit sind Impfungen und Entwurmun-
 
 gen erlaubt.
-7 Für die Desinfektion der Zitzen dürfen nur Mittel verwendet werden, die in der
-
-Liste der Biozidprodukte für diesen Zweck zugelassen sind.81 82
+7 …82
 8 Die Wartezeit zwischen der letzten Verabreichung eines chemisch-synthetischen
 
 allopathischen Tierarzneimittels unter normalen Anwendungsbedingungen und der
@@ -1032,16 +1035,11 @@ verkauft werden, und die Tiere müssen die Umstellungszeiträume nach Artikel 16
 Absatz 2 durchlaufen; davon ausgenommen sind Impfungen, Parasiten-Behandlungen, Narkosemittel, Schmerztherapeutika sowie Behandlungen im Rahmen von
 staatlichen Tierseuchenprogrammen.83
 
-81
-
 82
 83
 
-Die Liste der notifizierten Wirkstoffe kann bei der Anmeldestelle für Chemikalien,
-3003 Bern, gegen Verrechnung bezogen oder kostenlos unter der Internetadresse
-www.cheminfo.ch abgerufen werden.
-Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5859).
+Aufgehoben durch Ziff. I der V vom 26. Okt. 2011, mit Wirkung seit 1. Jan. 2012
+(AS 2011 5309).
 Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5823).
 
@@ -2413,14 +2411,11 @@ Tiere aus Embryotransfer, welche bereits vor dem 1. Januar 2001 auf dem Betrieb
 gehalten wurden, können noch bis zu ihrem Abgang nach den Bestimmungen dieser
 Verordnung gehalten werden.
 Art. 39i172
+Art. 39j173
 
-Futtermittel aus nicht biologischem Anbau
+Kennzeichnung
 
-1 Wenn Futtermittel zur Ergänzung der betriebseigenen Futtergrundlage zugekauft
-
-werden müssen und biologische Futtermittel nicht in ausreichender Menge verfügbar
-sind, so dürfen in Absprache mit der Zertifizierungsstelle nicht biologische Futtermittel zugekauft werden. Der Futtermittelanteil aus nicht biologischem Anbau darf
-pro Jahr, bezogen auf die Trockensubstanz, betragen:
+Für die Kennzeichnung von Erzeugnissen gelten folgende Übergangsfristen:
 165
 166
 167
@@ -2431,6 +2426,7 @@ pro Jahr, bezogen auf die Trockensubstanz, betragen:
 
 171
 172
+173
 
 Eingefügt durch Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2491).
@@ -2448,8 +2444,10 @@ Ziff. IV 59 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts,
 mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 Eingefügt durch Ziff. I der V vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3542).
-Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5527).
+Eingefügt durch Ziff. I der V vom 23. Nov. 2005 (AS 2005 5527). Aufgehoben durch
+Ziff. I der V vom 26. Okt. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 5309).
+Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6317).
 
 35
 
@@ -2457,22 +2455,7 @@ Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 
 Landwirtschaft
 
-a.173 bis zum 31. März 2009: 5 Prozent des gesamten Futterverzehrs der Wiederkäuer, jedoch ausschliesslich Nebenprodukte aus der Lebensmittelherstellung (Zuckerrübenschnitzel, Melasse, Abgang aus der Obst- und Gemüseverarbeitung, Früchtesirup, Kleie, Kartoffelprotein, Maiskleber, Biertreber
-und Malztreber);
-b.
-
-bis zum 31. Dezember 2009 10 Prozent und bis zum 31. Dezember 2011
-5 Prozent des gesamten Futterverzehrs je Tierkategorie bei den NichtWiederkäuern.
-
-2 Der zulässige Höchstanteil von nicht biologischen Futtermitteln an der Tagesration
-
-beträgt bis zum Ablauf der Übergangsfristen nach Absatz 1 25 Prozent der Trockensubstanz.
-Art. 39j174
-
-Kennzeichnung
-
-Für die Kennzeichnung von Erzeugnissen gelten folgende Übergangsfristen:
-a.175 Bis zum 31. Dezember 2012 kann die Codenummer der Zertifizierungsstelle
+a.174 Bis zum 31. Dezember 2012 kann die Codenummer der Zertifizierungsstelle
 nach bisherigem Recht angegeben werden. Erzeugnisse und Verpackungsmaterial können ab dem 1. Januar 2013 noch bis zu deren Erschöpfung an
 Konsumentinnen und Konsumenten abgegeben werden.
 b.
@@ -2484,22 +2467,18 @@ nicht landwirtschaftlichen Ursprungs gerechnet werden.
 Art. 40
 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
-173
-
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6181).
-174 Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6317).
-175 Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5859).
+174
 
 36
+
+Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5859).
 
 910.18
 
 Bio-Verordnung
 
-Anhang 1176
+Anhang 1175
 (Art. 9 Abs. 3, 25 Abs. 2, 26 Abs. 3, 27 Abs. 2, 27a Abs. 2 und 28 Abs. 2)
 
 1
@@ -2555,10 +2534,10 @@ zugelassene Mittel auf den betreffenden Parzellen auszubringen.
 
 6. Das Unternehmen teilt der Zertifizierungsstelle innert nützlicher Frist jede Änderung der Beschreibung oder der Massnahmen und Vorkehrungen mit.
 
-176
+175
 
-Fassung gemäss Ziff. II der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6317).
+Fassung gemäss Ziff. II der V vom 18. Nov. 2009 (AS 2009 6317). Bereinigt gemäss
+Ziff. II der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5309).
 
 37
 
@@ -2724,7 +2703,7 @@ tierischer Herkunft.
 Folgendes umfassen:
 a.
 
-die Aufzeichnung nach Ziffer 1.2 des Anhangs der DZV177;
+die Aufzeichnung nach Ziffer 1.2 des Anhangs der DZV176;
 
 b.
 
@@ -2737,7 +2716,7 @@ einen Bewirtschaftungsplan für die biologische Tierproduktionseinheit.
 
 3. Die Kontrollanforderungen müssen den Bestimmungen dieses Anhanges sinngemäss entsprechen bei Betrieben, die von einer Nutztierkategorie nur Tiere halten:
 
-177
+176
 
 40
 
@@ -2771,10 +2750,15 @@ kleinen Säugetieren.
 
 Aufzeichnungen
 
-Nach der Verordnung über die Tierverkehr-Datenbank vom 23. November 2005178
-führt jeder Tierhalter und jede Tierhalterin ein Verzeichnis der Tiere für welche die
-Tierverkehr-Datenbank gilt und die auf dem Betrieb gehalten werden. Für die übrigen Tiere wird ein Verzeichnis in Form eines Registers geführt; es muss der Zertifizierungsstelle am Betriebssitz ständig zugänglich gehalten werden. Folgende Aufzeichnungen, die lückenlos Aufschluss über die Bestands- oder Herdenführung
-geben müssen, gelten für alle Tierarten und müssen zumindest die folgenden Angaben umfassen:
+Nach der TVD-Verordnung vom 26. Oktober 2011177 führt jeder Tierhalter und jede
+Tierhalterin ein Verzeichnis der Tiere der Rinder- und Schweinegattung und der
+Equiden, die auf dem Betrieb gehalten werden. Für die übrigen Tiere wird ein Verzeichnis in Form eines Registers geführt; es muss der Zertifizierungsstelle am
+Betriebssitz ständig zugänglich gehalten werden. Folgende Aufzeichnungen, die
+lückenlos Aufschluss über die Bestands- oder Herdenführung geben müssen, gelten
+für alle Tierarten und müssen zumindest die folgenden Angaben umfassen:
+
+4
+
 a.
 
 Tierzugänge: Herkunft und Zeitpunkt des Zugangs, Umstellungszeitraum,
@@ -2799,8 +2783,6 @@ e.
 
 Behandlungsjournal nach Artikel 16d Absatz 4.
 
-4
-
 Aufbereitung von pflanzlichen und tierischen
 Erzeugnissen und von Lebensmitteln
 
@@ -2813,9 +2795,9 @@ der ordentlichen Betriebskontrolle durch die Zertifizierungsstelle überprüft w
 Sie haben die Kontrollanforderungen sinngemäss einzuhalten. Insbesondere ist die
 lückenlose Rückverfolgbarkeit der betriebsfremden Produkte zu gewährleisten.
 
-178
+177
 
-SR 916.404
+SR 916.404.1
 
 41
 
@@ -3152,9 +3134,9 @@ vor der Einlagerung biologischer Erzeugnisse geeignete Reinigungsmassnahmen durc
 
 Landwirtschaft
 
-Anhang 2179
+Anhang 2178
 
-179
+178
 
 48
 
