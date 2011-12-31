@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "166.1"
 title: "Dekret über die Entschädigung der nebenamtlichen Richterinnen und Richter"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/123387/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/123397/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22201"
 format: "pdf"
 ---
@@ -225,8 +225,8 @@ le président: Fischer
 le chancelier: Nuspliger
 ACE no 1010 du 30 juin 2010:
 entrée en vigueur le 1er janvier 2011
-Annexe
-(art. 9 al. 1)
+Annexe [Teneur du 21. 12. 2011]
+(art. 9, al. 1)
 No
 
 Autorité
@@ -237,9 +237,8 @@ Tribunaux suprêmes
 
 1.1
 
-Cour suprême / autorité
-de surveillance des
-avocats
+Cour suprême/autorité de
+surveillance des avocats
 
 1.2
 
@@ -267,68 +266,68 @@ Francs
 Indemnité journalière, par
 jour de séance
 
-260
+261
 
 Rémunération par affaire
 
-50 à 250
+50 à 251
 
 Supplément pour rapport
 ou corapport
 
-300 à 1500
+301 à 1506
 
 Supplément pour l'étude
 des dossiers, par affaire
 
-75 à 300
+75 à 301
 
 Indemnité journalière, par
 jour de séance
 
-260
+261
 
 Rémunération par affaire
 
-50 à 250
+50 à 251
 
 Supplément pour rapport
 ou corapport
 
-300 à 1500
+301 à 1506
 
 Supplément pour l'étude
 des dossiers, par affaire
 
-75 à 300
+75 à 301
 
 Indemnité journalière, par
 jour de séance
 
-260
+261
 
 Rémunération par affaire
 
-50 à 250
+50 à 251
 
 Supplément pour rapport
 ou corapport
 
-260 à 1300
+261 à 1305
 
 Supplément pour l'étude
 des dossiers, par affaire
 
-50 à 200
+50 à 201
 
 Indemnité journalière, par
 jour de séance
 
-260
+261
 
 Rémunération par affaire
 
-50 à 250
+50 à 251
 
 2.3
 
@@ -336,12 +335,12 @@ Rémunération par affaire
 
 2.5
 
-260 à 1300
+261 à 1305
 
 Supplément pour l'étude
 des dossiers, par affaire
 
-50 à 200
+50 à 201
 
 Commission de recours
 Indemnité journalière, par
@@ -369,21 +368,21 @@ Appendice
 9.6.2010 D
 ROB 10–53; en vigueur dès le 1. 1. 2011
 
-260
+261
 
 Rémunération par affaire
 
-50 à 250
+50 à 251
 
 Supplément pour rapport
 ou corapport
 
-260 à 1300
+261 à 1305
 
 Supplément pour l'étude
 des dossiers, par affaire
 
-50 à 200
+50 à 201
 
 Commission d'estimation Indemnité journalière, par
 en matière d'expropriation jour de séance
@@ -395,75 +394,79 @@ en matière d'expropriation jour de séance
 Supplément pour rapport
 ou corapport
 
-260
+261
 
 Rémunération par affaire
 
-50 à 250
+50 à 251
 
 Supplément pour rapport
 ou corapport
 
-260 à 1300
+261 à 1305
 
 Supplément pour l'étude
 des dossiers, par affaire
 
-50 à 200
+50 à 201
 
 Indemnité journalière, par
 jour de séance
 
-260
+261
 
 Rémunération par affaire
 
-50 à 250
+50 à 251
 
 Supplément pour rapport
 ou corapport
 
-260 à 1300
+261 à 1305
 
 Supplément pour l'étude
 des dossiers, par affaire
 
-50 à 200
+50 à 201
 
 Indemnité journalière, par
 jour de séance
 
-260
+261
 
 Rémunération par affaire
 
-50 à 250
+50 à 251
 
 Supplément pour rapport
 ou corapport
 
-260 à 1300
+261 à 1305
 
 Supplément pour l'étude
 des dossiers, par affaire
 
-50 à 1000
+50 à 1004
 
 Indemnité journalière, par
 jour de séance
 
-260
+261
 
 Rémunération par affaire
 
-50 à 250
+50 à 251
 
 Supplément pour rapport
 ou corapport
 
-260 à 1300
+261 à 1305
 
 Supplément pour l'étude
 des dossiers, par affaire
 
-50 à 200
+50 à 201
+
+Modification
+21.12.2011 D
+ROB 12–10; en vigueur dès le 1. 1. 2012
