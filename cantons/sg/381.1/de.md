@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.1"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/74904/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/74905/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14880"
 format: "pdf"
 ---
@@ -416,11 +416,11 @@ Soweit keine anderen gesetzlichen Kostenträger herangezogen werden
 können, übernimmt die zuständige politische Gemeinde bei zivilrechtlicher
 Unterbringung in ein Kinder- oder Jugendheim:
 a) die Beiträge der Unterhaltspflichtigen;
-b) einen Drittel der Leistungsabgeltung.
+b) zwei Drittel der Leistungsabgeltung.
 2 Der Staat trägt die verbleibenden Kosten.
 3
-Die Kostentragung bei strafrechtlicher Unterbringung richtet sich nach dem
-Strafprozessgesetz 23.
+Die Kostentragung bei strafrechtlicher Unterbringung richtet sich nach der
+Schweizerischen Jugendstrafprozessordnung 23.
 2. bei Behinderteneinrichtungen
 Art. 44.24
 1
@@ -666,7 +666,7 @@ nGS 41-27; Abschnitt II Ziff. 13 des V. Nachtrags zur VRP vom 23. Januar
 nGS 44-37 (sGS 142.1); Anhang der V über den Vollzug des G über die
 Pflegefinanzierung vom 14. Dezember 2010, nGS 46-7 (sGS 331.200);
 Art. 21 des G über die Pflegefinanzierung vom 13. Februar 2011, nGS 46-71
-(sGS 331.2).
+(sGS 331.2); II. Nachtrag vom 31. Januar 2012, nGS 47-54.
 2 ABl 1997, 1769.
 3 BG über die Zuständigkeit für die Unterstützung Bedürftiger
 (Zuständigkeitsgesetz) vom 24. Juni 1977, SR 851.1.
@@ -692,8 +692,8 @@ Paare vom 18. Juni 2004, SR 211.231.
 19 sGS 213.95.
 20 Fassung gemäss Nachtrag.
 21 Fassung gemäss Nachtrag.
-22 Fassung gemäss Nachtrag.
-23 sGS 962.1.
+22 Fassung gemäss II. Nachtrag.
+23 SR 312.1.
 24 Fassung gemäss Nachtrag.
 25 Fassung gemäss Nachtrag.
 26 sGS 350.1.
