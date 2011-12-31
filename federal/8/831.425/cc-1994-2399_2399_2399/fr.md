@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399"
 title: "Ordonnance du 3 octobre 1994 sur le libre passage dans la prévoyance professionnelle vieillesse, survivants et invalidité (Ordonnance sur le libre passage, OLP)"
 short: "OLP"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20110101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ professionnelle vieillesse, survivants et invalidité
 831.425
 
 (Ordonnance sur le libre passage, OLP)
-du 3 octobre 1994 (Etat le 1er janvier 2011)
+du 3 octobre 1994 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 26 de la loi fédérale du 17 décembre 1993 sur le libre passage (LFLP)1,
@@ -134,7 +134,7 @@ sont rémunérés;
 
 RS 831.40
 
-Ordonnance sur le libre passage
+O sur le libre passage
 
 b.
 
@@ -267,7 +267,7 @@ Abrogé par le ch. 3 de l’annexe à l’O du 27 oct. 2004, avec effet au 1er j
 (RO 2004 4643).
 RS 831.40
 
-Ordonnance sur le libre passage
+O sur le libre passage
 
 831.425
 
@@ -328,9 +328,9 @@ Nouvelle teneur selon le ch. II de l’O du 27 nov. 2000, en vigueur depuis le 1
 (RO 2000 3086).
 RS 831.40
 RS 220
-Nouvelle teneur selon le ch. I de l'O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011
+Nouvelle teneur selon le ch. I de l’O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 4431).
-Introduit par le ch. I de l'O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011
+Introduit par le ch. I de l’O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 4431).
 
 5
@@ -403,7 +403,7 @@ RS 831.40
 Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 27 oct. 2004, en vigueur depuis le
 1er janv. 2005 (RO 2004 4643).
 
-Ordonnance sur le libre passage
+O sur le libre passage
 
 Art. 1732
 
@@ -460,7 +460,7 @@ Nouvelle teneur selon le ch. I 2 de l’O du 29 sept. 2006 sur la mise en œuvre
 invalidité, en vigueur depuis le 1er janv. 2007 (RO 2006 4155).
 RS 831.40
 RS 220
-Nouvelle teneur selon le ch. I de l'O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011
+Nouvelle teneur selon le ch. I de l’O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 4431).
 RS 952.0
 RS 831.40
@@ -515,11 +515,11 @@ la couverture des droits de participation doivent être clairement garantis en
 tout temps; le mandat de gestion de fortune doit mentionner explicitement
 que les art. 49 à 58 OPP 2 s’appliquent par analogie.
 
-Introduit par le ch. I de l'O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011
+Introduit par le ch. I de l’O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 4431).
 RS 831.441.1
 
-Ordonnance sur le libre passage
+O sur le libre passage
 
 831.425
 
@@ -568,8 +568,9 @@ l’Office fédéral des assurances sociales (OFAS);
 
 b.
 
-les autorités cantonales de surveillance.
+les autorités cantonales de surveillance;
 
+c.43 la Commission de haute surveillance.
 Art. 19c
 
 Obligation d’annoncer
@@ -589,22 +590,25 @@ Information des assurés et des bénéficiaires
 1 La Centrale du 2e pilier informe les assurés qui le demandent des institutions qui
 
 pourraient détenir des avoirs de prévoyance, des comptes ou des polices de libre passage.
-2 En cas de décès de l’assuré, la même obligation d’informer vaut à l’égard des
-
-bénéficiaires.
-
 41
 42
+43
 
 Introduite par le ch. I de l’O du 19 avril 1999 (RO 1999 1773).
 Anciennement art. 19a.
+Introduite par le ch. 2 de l’annexe à l’O des 10 et 22 juin 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 3435).
 
 9
 
 831.425
-Art. 19e
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
+
+2 En cas de décès de l’assuré, la même obligation d’informer vaut à l’égard des
+
+bénéficiaires.
+Art. 19e
 
 Rapport
 
@@ -618,7 +622,7 @@ Financement
 1 Le fonds de garantie couvre les coûts engendrés par la Centrale du 2e pilier au
 
 moyen des cotisations visées à l’art. 16 de l’ordonnance du 22 juin 1998 sur le
-«fonds de garantie LPP»43; ces coûts sont comptabilisés séparément.
+«fonds de garantie LPP»44; ces coûts sont comptabilisés séparément.
 2 Le fonds de garantie peut, à la fin de l’année civile, prélever auprès des institutions
 qui gèrent des comptes ou des polices de libre passage une cotisation couvrant les
 coûts qui résultent pour lui de la transmission de cas.
@@ -627,32 +631,23 @@ Section 3
 
 Dispositions finales
 
-Art. 2044
+Art. 2045
 Art. 21
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 12 novembre 198645 sur le maintien de la prévoyance et le libre
+L’ordonnance du 12 novembre 198646 sur le maintien de la prévoyance et le libre
 passage est abrogée.
 Art. 22
 
 Modification du droit en vigueur
 
-...46
-Art. 2347
-Art. 23a48
-Art. 24
+...47
 
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 1995.
-
-43
 44
 45
 46
 47
-48
 
 10
 
@@ -660,28 +655,39 @@ RS 831.432.1
 Abrogé par le ch. IV 48 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 [RO 1986 2008]
-Les modifications peuvent être consultées au RO 1994 2399.
+Les mod. peuvent être consultées au RO 1994 2399.
+
+O sur le libre passage
+
+831.425
+
+Art. 2348
+Art. 23a49
+Art. 24
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 1995.
+
+Dispositions transitoires de la modification du 19 septembre 200850
+Dispositions transitoires de la modification du 17 septembre 201051
+Le placement des fonds appartenant aux fondations de libre passage doit être adapté
+aux dispositions des modifications du 19 septembre 200852 et du 17 septembre 2010
+d’ici au 1er janvier 2012.
+
+48
+49
+
+50
+51
+52
+
 Abrogé par le ch. IV 48 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 Introduit par le ch. I de l’O du 19 avril 1999 (RO 1999 1773). Abrogé par le ch. IV 48 de
 l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au
 1er janv. 2008 (RO 2007 4477).
-
-Ordonnance sur le libre passage
-
-831.425
-
-Dispositions transitoires de la modification du 19 septembre 200849
-Dispositions transitoires de la modification du 17 septembre 201050
-Le placement des fonds appartenant aux fondations de libre passage doit être adapté
-aux dispositions des modifications du 19 septembre 200851 et du 17 septembre 2010
-d’ici au 1er janvier 2012.
-
-49
-50
-51
-
-RO 2008 4651. Abrogées par le ch. I de l'O du 17 sept. 2010, avec effet au 1er janv. 2011
+RO 2008 4651. Abrogées par le ch. I de l’O du 17 sept. 2010, avec effet au 1er janv. 2011
 (RO 2010 4431).
 RO 2010 4431
 RO 2008 4651

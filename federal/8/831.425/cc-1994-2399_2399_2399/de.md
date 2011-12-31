@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399"
 title: "Verordnung vom 3. Oktober 1994 über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge (Freizügigkeitsverordnung, FZV)"
 short: "FZV"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20110101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Hinterlassenen- und Invalidenvorsorge
 831.425
 
 (Freizügigkeitsverordnung, FZV)
-vom 3. Oktober 1994 (Stand am 1. Januar 2011)
+vom 3. Oktober 1994 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 26 des Freizügigkeitsgesetzes (FZG) vom 17. Dezember 19931,
@@ -253,7 +253,8 @@ SR 831.441.1
 SR 831.40
 Fassung gemäss Anhang Ziff. 3 der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4643).
-Eingefügt durch Ziff. I 2 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
+Eingefügt durch Ziff. I 2 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und
+Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
 Aufgehoben durch Anhang Ziff. 3 der V vom 27. Okt. 2004, mit Wirkung seit
 1. Jan. 2005 (AS 2004 4643).
 SR 831.40
@@ -288,11 +289,9 @@ und der Vorbezug (Art. 30c BVG21 und Art. 331e OR22).
 
 Mindestvorsorge der Preisentwicklung nach Artikel 36 Absatz 1 BVG anzupassen.
 Die gesetzliche Mindestvorsorge wird aufgrund des nach BVG erworbenen Altersguthabens im Freizügigkeitsfall berechnet.
-4 Bei
+4 Bei der Freizügigkeitspolice entspricht die Höhe des Vorsorgekapitals dem De-
 
-der Freizügigkeitspolice entspricht die Höhe des Vorsorgekapitals dem
-Deckungskapital.23
-
+ckungskapital.23
 5 Beim Freizügigkeitskonto in Form der reinen Sparlösung entspricht die Höhe des
 
 Vorsorgekapitals der eingebrachten Austrittsleistung mit Zins, beim Freizügigkeitskonto in Form der anlagegebundenen Sparlösung (Wertschriftensparen) dem
@@ -525,25 +524,28 @@ Art. 19b
 Einsicht in das Register
 
 Das Register kann eingesehen werden durch:
-
-40
-41
-42
-
-8
-
 a.
 
 das Bundesamt für Sozialversicherungen42 (BSV);
 
 b.
 
-die kantonalen Aufsichtsbehörden.
+die kantonalen Aufsichtsbehörden;
+
+c.43 die Oberaufsichtskommission.
+40
+41
+42
+43
+
+8
 
 Eingefügt durch Ziff. I der V vom 19. April 1999 (AS 1999 1773).
 Ursprünglich Art. 19a.
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Eingefügt durch Anhang Ziff. 2 der V vom 10. und 22. Juni 2011, in Kraft seit
+1. Jan. 2012 (AS 2011 3435).
 
 Freizügigkeitsverordnung
 
@@ -586,21 +588,21 @@ Finanzierung
 1 Der Sicherheitsfonds deckt die in seiner Rechnung separat auszuweisenden Kosten
 
 für die Zentralstelle 2. Säule aus den Beiträgen nach Artikel 16 der Verordnung vom
-22. Juni 199843 über den Sicherheitsfonds BVG.
+22. Juni 199844 über den Sicherheitsfonds BVG.
 2 Der Sicherheitsfonds kann von Einrichtungen, die Freizügigkeitskonten oder -poli-
 
 cen führen, jeweils per Jahresende einen kostendeckenden Beitrag für die vermittelten Fälle erheben.
 
 3. Abschnitt: Schlussbestimmungen
-Art. 2044
+Art. 2045
 Art. 21
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 12. November 198645 über die Erhaltung des Vorsorgeschutzes und die Freizügigkeit wird aufgehoben.
-43
+Die Verordnung vom 12. November 198646 über die Erhaltung des Vorsorgeschutzes und die Freizügigkeit wird aufgehoben.
 44
 45
+46
 
 SR 831.432.1
 Aufgehoben durch Ziff. IV 48 der V vom 22. Aug. 2007 zur formellen Bereinigung des
@@ -616,28 +618,28 @@ Berufliche Alters-, Hinterlassenen- und Invalidenversicherung
 
 Änderung bisherigen Rechts
 
-…46
-Art. 2347
-Art. 23a48
+…47
+Art. 2348
+Art. 23a49
 Art. 24
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 
-Schlussbestimmung der Änderung vom 19. September 200849
-Schlussbestimmung der Änderung vom 17. September 201050
+Schlussbestimmung der Änderung vom 19. September 200850
+Schlussbestimmung der Änderung vom 17. September 201051
 Die Anlage der Gelder der Freizügigkeitsstiftungen ist bis zum 1. Januar 2012 an die
-Bestimmungen der Änderungen vom 19. September 200851 und vom 17. September
+Bestimmungen der Änderungen vom 19. September 200852 und vom 17. September
 2010 anzupassen.
 
-46
 47
 48
-
 49
+
 50
 51
+52
 
 10
 
