@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "705.1"
 title: "Baugesetz"
 lang: "fr"
-version: "2011-04-26"
-source: "https://www.lexfind.ch/tolv/95094/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/95096/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18823"
 format: "pdf"
 ---
@@ -15,14 +15,14 @@ format: "pdf"
 Loi
 sur les constructions
 du 8 février 1996
-______________________________________________________________
 Le Grand Conseil du canton du Valais
 vu les articles 6, 31 et 69 de la Constitution cantonale,
 sur la proposition du Conseil d'Etat,
 ordonne:
 
 Chapitre 1: Dispositions générales
-Article premier But
+Article premier
+But
 1
 La présente loi règle de manière uniforme la réalisation, la transformation, la
 démolition, la reconstruction ainsi que l'entretien des constructions et
@@ -34,9 +34,11 @@ environnement.
 Elle assure le maintien, la protection et l'entretien des paysages, des sites et
 des monuments et observe les buts et les principes du droit fédéral et cantonal
 sur l'aménagement du territoire dans le respect de la propriété privée.
-Art. 21
-Compétence
+Art. 2 1
 1
+
+Compétence
+
 Les autorités compétentes en matière de droit public sur les constructions
 sont:
 1. Le conseil municipal pour les projets situés à l'intérieur des zones à bâtir,
@@ -50,20 +52,20 @@ d) les zones industrielles;
 e) les zones de bâtiments et d'installations publics;
 f) les zones de sport et de détente situées dans le périmètre des zones à
 bâtir ou attenantes à celui-ci dans la mesure où la surface totale de ces
-zones n’excède pas 3 ha.
+zones n'excède pas 3 ha.
 2. La commission cantonale des constructions pour les constructions et les
 installations situées à l'extérieur des zones à bâtir. Il s'agit notamment de
 projets:
 a) nécessitant une dérogation au sens de l'article 24 LAT et de l'article 31
 de la présente loi;
 b) situés dans les zones agricoles;
+c) situés dans les zones protégées;
 
 705.1
--2c) situés dans les zones protégées;
-d) situés dans les zones d'extraction de matériaux et de décharge;
+-2d) situés dans les zones d'extraction de matériaux et de décharge;
 e) situés dans les zones agricoles protégées;
-f) situés dans les autres zones de sport et de détente (par exemple pistes de
-ski, terrains de golf, etc.);
+f) situés dans les autres zones de sport et de détente (par exemple pistes
+de ski, terrains de golf, etc.);
 g) situés à l'intérieur de l'aire forestière et dans les autres zones.
 2
 La commission cantonale des constructions est également compétente pour
@@ -76,7 +78,8 @@ Droit acquis
 Les constructions et installations existantes réalisées conformément au droit
 antérieur mais devenues contraires aux plans ou aux prescriptions en vigueur
 peuvent être entretenues et modernisées, transformées ou agrandies pour
-autant que les travaux n'engendrent pas une aggravation de leur nonconformité au droit.
+autant que les travaux n'engendrent pas une aggravation de leur
+non-conformité au droit.
 2
 Les constructions et installations non conformes aux nouvelles prescriptions
 ou aux nouveaux plans ne doivent être adaptées que lorsque la loi ou le
@@ -98,8 +101,8 @@ caractéristiques, du volume et de l'emplacement. Une modification par rapport
 à l'ancienne construction est possible dans la mesure où elle apporte une
 amélioration notable.
 
-Chapitre 2: Instruments de planification, de construction,
-notions et portée
+Chapitre 2: Instruments de planification, de construction,notions
+et portée
 Art. 5
 Instruments de planification, de construction
 1
@@ -107,17 +110,16 @@ Les instruments de planification traités par la loi cantonale sur
 l'aménagement du territoire sont:
 a) le plan directeur;
 b) les plans d'affectation et les règlements communaux des constructions;
-c) les plans de quartier, les plans d'aménagement détaillés et les dispositions y
-relatives;
+c) les plans de quartier, les plans d'aménagement détaillés et les dispositions
+y relatives;
 d) les remembrements et les rectifications de limites.
-
-705.1
--32
-
+2
 Les instruments de construction sont notamment:
 a) les plans d'alignement;
 b) l'ordre des constructions;
-c) les règles de construction et les définitions contenues dans les dispositions
+
+705.1
+-3c) les règles de construction et les définitions contenues dans les dispositions
 d'exécution de la présente loi.
 Art. 6
 Alignements: espèces, but
@@ -165,10 +167,7 @@ contigu est admissible du point de vue de l'architecture et de l'hygiène;
 c) moyennant la constitution par les propriétaires d'une servitude réciproque
 de contiguïté inscrite au registre foncier également en faveur de la
 commune.
-
-705.1
--43
-
+3
 Si après constitution de la servitude de contiguïté un des propriétaires
 renonce à construire en contiguïté, il doit respecter le double de la distance
 légale à la limite.
@@ -177,7 +176,9 @@ Lorsque les distances entre bâtiments, les distances aux limites et l'indice
 d'utilisation ainsi que les autres facteurs dépendant de la surface de la parcelle
 ont été calculés, la surface ayant servi de base aux calculs ne peut plus être
 réutilisée en vue de constructions ultérieures. Cette règle est également
-applicable en cas de division ultérieure de la parcelle.
+
+705.1
+-4applicable en cas de division ultérieure de la parcelle.
 Art. 9
 Point de référence d'altitude
 1
@@ -197,9 +198,12 @@ deux bâtiments. Elle correspond à la somme des distances légales par rapport
 3
 La distance entre bâtiments situés sur le même fonds est égale à la somme
 des distances minimales à la limite exigées pour ce même fonds.
-Art. 111
+Art. 11 1
+
 Hauteur des bâtiments; corps de bâtiments échelonnés
+
 1
+
 La hauteur des bâtiments est fixée dans les règlements communaux.
 2
 La hauteur d'un bâtiment se mesure dès le niveau du terrain naturel ou du sol
@@ -213,9 +217,12 @@ calculée séparément pour chacun d'eux.
 4
 Les lucarnes et les excavations permettant l'accès aux garages ne sont pas
 prises en considération pour le calcul de la hauteur.
-Art. 121
+Art. 12 1
+
 Niveaux
+
 1
+
 Tout sous-sol ou tout rez-de-chaussée doit être compté comme niveau si la
 surface des façades émerge de plus de deux tiers au-dessus du niveau du
 terrain naturel ou aménagé. La hauteur d'étage est déterminée par les
@@ -225,9 +232,7 @@ Les combles habitables et l'attique doivent être aussi comptés comme niveau
 si leur surface brute de plancher excède les deux tiers de celle de l'étage
 complet, au-dessus duquel ils se trouvent. Lorsque les corps de bâtiment sont
 échelonnés, le nombre de niveaux sera calculé pour chacun d'eux.
-
-705.1
--5Art. 13
+Art. 13
 Indice d'utilisation
 1
 L'indice d'utilisation est le rapport entre la surface brute totale déterminante
@@ -237,7 +242,9 @@ Le mode de calcul de l'indice sera réglé dans l'ordonnance.
 3
 Le transfert d'indice est autorisé dans la mesure où les parcelles sont
 contiguës et situées dans la même zone.
-Art. 14
+
+705.1
+-5Art. 14
 Définitions et modes de calcul
 Par voie d'ordonnance, le Conseil d'Etat est habilité à préciser dans un
 glossaire les définitions de base et les modes de calcul.
@@ -257,9 +264,13 @@ autorisation de construire de l'autorité compétente.
 Les constructions et installations doivent respecter la présente loi, les
 dispositions du droit des constructions et les plans d'affectation ainsi que les
 autres dispositions du droit public fédéral, cantonal et communal.
-Art. 161,3 Coordination
+Art. 16 1,3,4
+
+Coordination
+
 1
-Lorsqu’une construction ou installation nécessite des décisions émanant de
+
+Lorsqu'une construction ou installation nécessite des décisions émanant de
 plusieurs autorités en relation étroite avec l'autorisation de construire, celles-ci
 doivent être coordonnées par l'autorité compétente, matériellement et
 formellement, dans la procédure d'autorisation de construire.
@@ -277,21 +288,22 @@ toutes les autorisations de compétence cantonale relatives à l'objet, de mani�
 concentration ne peut se faire, elle veillera à ce que les décisions séparées
 soient notifiées simultanément à sa décision.
 3bis
-En cas de contradictions et à défaut de conciliation, les décisions sont
-notifiées séparément, mais de manière simultanée.
+En cas de contradictions et à défaut de conciliation, l’autorité de la
+procédure décisive tranche.
 3ter
-Une telle notification a également lieu, quand une attraction de
-compétences n’est pas réalisable, notamment quand la décision de la
-procédure décisive est communale.
-
-705.1
--64
-
+Les décisions sont notifiées séparément, mais de manière simultanée, quand
+une attraction de compétences n’est pas réalisable, notamment quand la
+décision de la procédure décisive est communale.
+4
 Les procédures décisives sont arrêtées dans le règlement cantonal
 d'application de l'ordonnance fédérale relative à l'étude d'impact sur
 l'environnement.
 
 Chapitre 4: Exigences relatives aux projets de construction
+
+705.1
+-6-
+
 A. Protection et aménagement du paysage et de l'environnement
 Art. 17
 Protection du paysage et des sites
@@ -303,12 +315,14 @@ l'emplacement, de la forme, des matériaux et de leur couleur.
 Les constructions et installations ainsi que leurs abords doivent être
 entretenus afin de garantir le maintien de l'image du paysage et du site.
 3
-L'autorité compétente en matière d'autorisation de construire peut ordonner
-la remise en état ou la démolition des bâtiments ou autres installations qui
+L'autorité compétente en matière d'autorisation de construire peut ordonner la
+remise en état ou la démolition des bâtiments ou autres installations qui
 portent atteinte au paysage ou aux sites en raison de leur état de délabrement.
-Art. 181
-Objets bénéficiant d'une protection particulière
+Art. 18 1
 1
+
+Objets bénéficiant d'une protection particulière
+
 Bénéficient d'une protection particulière les éléments caractéristiques du
 paysage et des localités tels que:
 a) Les lacs, cours d'eaux et torrents et leurs rives. Les rives des lacs et des
@@ -330,7 +344,7 @@ modifications préjudiciables, ni être détournés de leur but, ni être touch�
 des modifications apportées à leurs alentours.
 3
 Les communes peuvent indiquer les objets particulièrement dignes de
-protection dans leurs plans d’affectation des zones ou dans des inventaires. A
+protection dans leurs plans d'affectation des zones ou dans des inventaires. A
 défaut, elles décident de cas en cas à l'intérieur de la zone à bâtir.
 4
 Le Conseil d'Etat règle la procédure relative à l'établissement de l'inventaire
@@ -341,14 +355,13 @@ ainsi que sur l'entrée en force de l'inventaire.
 5
 La mise sous protection des constructions et installations hors zone à bâtir
 sera décidée de cas en cas par l'autorité compétente.
-
-705.1
--76
-
+6
 La protection des objets figurant dans les inventaires de la Confédération et
 du canton en application de la législation spéciale est réglée par cette
 législation.
-Art. 19
+
+705.1
+-7Art. 19
 Ouvrages dans les eaux et au bord des eaux
 1
 Dans les eaux et dans la partie protégée des rives, seuls sont autorisés les
@@ -403,13 +416,12 @@ l'extérieur de la construction est de 2 m pour autant qu'elles ne servent pas �
 abriter des personnes ou des animaux, que la hauteur des façades ne dépasse
 pas 2,50 m, que la hauteur à la faîtière ne dépasse pas 3,50 m et que l'emprise
 au sol n'excède pas 10 m2.
-
-705.1
--84
-
+4
 Sous réserve de la loi sur les routes, les constructions et installations situées
 entièrement au-dessous du sol naturel peuvent être réalisées en limite de
-propriété.
+
+705.1
+-8propriété.
 5
 Pour autant que les distances entre bâtiments soient respectées, la distance à
 la limite peut être modifiée par la constitution d'une servitude sur le fonds
@@ -489,10 +501,11 @@ Les constructions et installations ne doivent pas porter atteinte à la sécurit
 Les maîtres de l'ouvrage ou leurs mandataires sont responsables du respect
 des prescriptions et des règles en matière de construction.
 4
-Les logements d'ouvriers, les réfectoires, les installations de chantier et
-toutes les activités liées à la construction sont soumis aux exigences en
-matière d'hygiène et de prévention des accidents.
-Art. 27bis1 Aménagements et renforcements
+Les logements d'ouvriers, les réfectoires, les installations de chantier et toutes
+les activités liées à la construction sont soumis aux exigences en matière
+d'hygiène et de prévention des accidents.
+Art. 27bis 1
+Aménagements et renforcements
 L’autorisation de construire peut être subordonnée à des mesures
 constructives, de façon à résister aux effets destructeurs des dangers naturels.
 Art. 28
@@ -508,26 +521,27 @@ de détail.
 Art. 29
 Normes de construction en matière d'énergie
 1
-Les constructions et installations doivent être réalisées et aménagées de
-façon à économiser l'énergie.
+Les constructions et installations doivent être réalisées et aménagées de façon
+à économiser l'énergie.
 2
 La législation sur l'énergie règle les modalités de détail.
 
 C. Exceptions
-Art. 301
-Principe
+Art. 30 1
 1
+
+Principe
+
 Des dérogations aux prescriptions relatives à l'affectation de la zone à bâtir et
 aux autres dispositions en matière de construction peuvent être octroyées par
 l'autorité compétente au sens de l'article 2 lorsque des circonstances
 exceptionnelles ou des motifs importants le justifient et qu'aucun intérêt
 public ou privé prépondérant des voisins ne s'en trouve lésé.
-2
-Des dérogations peuvent être octroyées à titre précaire pour de petites
-constructions ou des constructions mobilières qu'il est possible d'enlever en
 
 705.1
-- 10 tout temps, pour autant que le requérant démontre un intérêt suffisant et dans
+- 10 Des dérogations peuvent être octroyées à titre précaire pour de petites
+constructions ou des constructions mobilières qu'il est possible d'enlever en
+tout temps, pour autant que le requérant démontre un intérêt suffisant et dans
 la mesure où aucun intérêt public ni aucun intérêt privé prépondérant des
 voisins ne s'en trouve lésé.
 3
@@ -537,9 +551,14 @@ des dérogations aux règles fixées dans la présente loi, dans ses règlements
 d'application et dans les règlements communaux de constructions, pour des
 projets de construction ayant un caractère traditionnel ou expérimental tant sur
 le plan de l'architecture que sur celui de la technique de construction.
-Art. 311
+2
+
+Art. 31 1
+
 Dérogations selon l'art. 24c al. 2 LAT et l'art. 42 OAT
+
 1
+
 Les constructions et les installations existantes sises à l'extérieur de la zone à
 bâtir peuvent être rénovées, partiellement transformées ou reconstruites
 lorsqu'elles conservent, pour l'essentiel, leur affectation, leur volume et leur
@@ -551,8 +570,8 @@ Les modifications des constructions et installations sont autorisées aux
 conditions cumulatives suivantes:
 a) si elles sont souhaitables dans l'intérêt de la sauvegarde du patrimoine bâti
 et ne portent pas atteinte au paysage;
-b) si elles sont nécessaires pour une utilisation judicieuse des constructions ou
-installations;
+b) si elles sont nécessaires pour une utilisation judicieuse des constructions
+ou installations;
 c) si elles n'entraînent aucune dépense supplémentaire d'équipement pour la
 collectivité;
 d) si elles ne compromettent pas des intérêts de la zone, en particulier de
@@ -569,8 +588,11 @@ doivent correspondre aux prescriptions du présent article et doivent être
 appréciées par rapport à l'état initial de l'ouvrage.
 5
 Abrogé
-Art. 31bis1 Dérogations selon l'art. 24d LAT
+Art. 31bis 1
 1
+
+Dérogations selon l'art. 24d LAT
+
 L'utilisation de bâtiments d'habitation agricoles conservés dans leur
 substance à des fins d'habitation sans rapport avec l'agriculture est autorisée
 aux conditions posées par l'article 24d alinéa 3 LAT.
@@ -578,13 +600,14 @@ aux conditions posées par l'article 24d alinéa 3 LAT.
 Le changement total d'affectation des constructions et installations hors zone
 à bâtir jugées dignes d'être protégées est possible aux conditions suivantes :
 a) les constructions ou installations ont été placées sous protection par la
-commission cantonale des constructions, sur préavis de la souscommission pour la protection des sites;
+commission cantonale des constructions, sur préavis de la
+
+705.1
+- 11 sous-commission pour la protection des sites;
 b) leur conservation à long terme ne peut plus être assurée d'une autre
 manière;
 c) elles ne sont plus nécessaires à leur usage antérieur, se prêtent à
-
-705.1
-- 11 l'utilisation envisagée et n'impliquent pas une construction ou une
+l'utilisation envisagée et n'impliquent pas une construction ou une
 installation de remplacement non objectivement nécessaire;
 d) leur aspect extérieur et leur structure architecturale demeurent pour
 l'essentiel inchangés;
@@ -614,35 +637,40 @@ constitution d'une propriété par étages ou d'une division de parcelles;
 c) une sûreté doit être fournie pour garantir l'exécution des obligations
 découlant de l'autorisation de construire.
 3
-Les délais, l'exclusion d'une indemnité (revers d'enlèvement ou de plusvalue), l'interdiction de changer l'affectation, de distraire une parcelle, de
+Les délais, l'exclusion d'une indemnité (revers d'enlèvement ou de
+plus-value), l'interdiction de changer l'affectation, de distraire une parcelle, de
 diviser un immeuble ainsi que l'obligation de fournir une sûreté doivent être
 mentionnés au registre foncier avant le début des travaux.
 
 Chapitre 5: Procédure d'autorisation de construire et police des
 constructions
 A. Généralités
-Art. 331
-But et compétence
+Art. 33 1
 1
+
+But et compétence
+
 La procédure d'autorisation de construire et la police des constructions ont
-pour but la mise en œuvre du droit des constructions et la sauvegarde de
+pour but la mise en oeuvre du droit des constructions et la sauvegarde de
 l'ordre et de la sécurité publics en matière de construction, ainsi que du
 patrimoine naturel et bâti.
 2
 La demande d'autorisation de construire doit être déposée par le requérant ou
 son mandataire et cosignée par le propriétaire du fonds.
-3
-Les autorités prennent, dans les limites de leur compétence, les mesures
+
+705.1
+- 12 Les autorités prennent, dans les limites de leur compétence, les mesures
 prévues par la loi. Elles sont habilitées à pénétrer dans les immeubles,
 bâtiments et locaux lorsqu'il n'existe aucun autre moyen d'établir des faits
 pertinents.
+3
 
-705.1
-- 12 1
+Art. 34 1
 
-Art. 34
 Ordonnance sur les constructions
+
 1
+
 Au surplus l'ordonnance sur les constructions règle plus précisément la
 procédure d'autorisation de construire et la police des constructions.
 2
@@ -691,16 +719,15 @@ commune selon l'usage local.
 3
 Pour les travaux et les modifications de projets de peu d'importance qui ne
 touchent pas aux intérêts des tiers, il peut être fait abstraction de l'enquête
-publique. Le requérant est avisé par écrit de la renonciation à l'enquête
+
+705.1
+- 13 publique. Le requérant est avisé par écrit de la renonciation à l'enquête
 publique.
-Art. 371
-Contenu
+Art. 37 1 Contenu
 La publication doit contenir:
 a) le nom du requérant et de l'auteur du projet;
 b) la désignation exacte de la parcelle (numéro, plan et nom local), les
-
-705.1
-- 13 coordonnées de la carte topographique, le nom du propriétaire et la nature
+coordonnées de la carte topographique, le nom du propriétaire et la nature
 du projet;
 c) l'affectation de la zone et l'indication des dispositions spéciales relatives à
 la construction pour les plans d'aménagement détaillés ou les plans de
@@ -726,9 +753,12 @@ Ont qualité pour faire opposition:
 a) les personnes qui se trouvent directement lésées dans leurs propres intérêts
 dignes de protection par le projet déposé;
 b) toute autre personne physique ou morale que la loi autorise à recourir.
-Art. 412
+Art. 41 2
+
 Délai et forme
+
 1
+
 Le délai d'opposition est de 30 jours à partir de la date de la publication dans
 le Bulletin officiel.
 2
@@ -744,9 +774,12 @@ Réserve de droit
 La réserve de droit a pour but d'orienter le requérant et l'autorité sur
 l'existence de droits privés touchés par le projet et sur les éventuelles
 demandes d'indemnité.
-2
-Quiconque a la jouissance et l'exercice des droits civils peut invoquer la
+
+705.1
+- 14 Quiconque a la jouissance et l'exercice des droits civils peut invoquer la
 réserve de ses droits, dans le délai d'opposition.
+2
+
 Art. 43
 Séance de conciliation
 1
@@ -754,11 +787,8 @@ En cas d'opposition, l'autorité compétente peut inviter les parties à une
 séance de conciliation. Elle peut également le faire en cas d'allégation d'une
 réserve de droit.
 2
-Le résultat des pourparlers et l'indication des oppositions non liquidées
-seront consignés dans un procès-verbal.
-
-705.1
-- 14 -
+Le résultat des pourparlers et l'indication des oppositions non liquidées seront
+consignés dans un procès-verbal.
 
 E. Décision préalable
 Art. 44
@@ -789,9 +819,11 @@ même temps que la décision relative à l'autorisation de construire dans la
 mesure où aucune disposition de la législation spéciale ne s'y oppose.
 
 G. Recours
-Art. 461
-Recours; effet suspensif
+Art. 46 1
 1
+
+Recours; effet suspensif
+
 Les décisions peuvent faire l'objet d'un recours motivé au Conseil d'Etat dans
 les 30 jours dès leur notification.
 2
@@ -807,7 +839,9 @@ construction ne peut en faire usage avant qu'elle ne soit exécutoire.
 5
 Durant les procédures de recours, la police des constructions incombe à
 l'autorité de première instance, hormis le prononcé relatif à l'effet suspensif et
-à d'éventuelles mesures provisionnelles.
+
+705.1
+- 15 à d'éventuelles mesures provisionnelles.
 Art. 47
 Sûretés
 1
@@ -817,23 +851,25 @@ Lorsque l'effet suspensif est ordonné sur requête du recourant, celui-ci peut
 2
 Si les sûretés ne sont pas fournies dans le délai fixé par l'autorité compétente,
 la décision ordonnant l'effet suspensif devient caduque.
-Art. 481
+Art. 48 1
+
 Préjudice
+
 1
+
 En cas de recours abusif ou téméraire, le recourant est tenu de réparer le
 préjudice causé par la demande de l'effet suspensif.
-
-705.1
-- 15 2
-
+2
 L'action en dommages-intérêts est intentée au choix du demandeur devant le
 juge civil dans le ressort duquel est situé l'immeuble objet de la demande ou
 au domicile du recourant.
 
 H. Police des constructions
-Art. 491
-Compétence; tâches, haute surveillance
+Art. 49 1
 1
+
+Compétence; tâches, haute surveillance
+
 La police des constructions incombe à l'autorité compétente en matière
 d'autorisation de construire.
 2
@@ -844,28 +880,30 @@ Les organes de police des constructions prennent, dans le cadre de leur
 compétence, toutes les mesures nécessaires à l'application de la présente loi et
 des dispositions et décisions prises sur la base de cette loi.
 4
-Pour l’établissement des faits, les organes de police des constructions
-peuvent notamment:
+Pour l'établissement des faits, les organes de police des constructions peuvent
+notamment:
 a) procéder à des auditions;
 b) avoir accès aux biens-fonds, inspecter les chantiers, locaux et autres
 installations;
 c) exiger des personnes interpellées tous renseignements ainsi que tous
 documents nécessaires aux travaux en cours et justificatifs antérieurs sur
-l’objet.
+l'objet.
 5
 Le bénéficiaire d'une autorisation de construire ou son mandataire est tenu:
-a) d’afficher à ses frais l'attestation de l'autorisation à l'entrée du chantier
+a) d'afficher à ses frais l'attestation de l'autorisation à l'entrée du chantier
 pendant la durée des travaux;
 b) d'informer la commune, respectivement la commission cantonale des
 constructions, du début et de la fin des travaux.
 6
 Les agents communaux et les fonctionnaires cantonaux désignés à cet effet
 par le conseil municipal, respectivement par le Conseil d'Etat, sont tenus, pour
-tous les objets sis hors de la zone à bâtir, d’informer la commission cantonale
+tous les objets sis hors de la zone à bâtir, d'informer la commission cantonale
 des constructions de tous les travaux exécutés sans autorisation, non
-conformes à l'autorisation délivrée ou en violation d’autres dispositions. Les
+conformes à l'autorisation délivrée ou en violation d'autres dispositions. Les
 frais d'intervention des communes sont facturés au canton.
-Art. 50
+
+705.1
+- 16 Art. 50
 Autres tâches
 Il incombe en particulier aux autorités chargées de la police des constructions:
 a) de faire rétablir l'état conforme au droit lorsque les travaux de construction
@@ -880,10 +918,9 @@ Art. 51
 Procédure de remise en état des lieux: principe; contenu
 1
 Lorsqu'un projet est exécuté sans autorisation de construire ou contrairement
-à l'autorisation délivrée, ou que lors de l'exécution d'un projet autorisé des dispositions sont violées, l'autorité compétente en matière de police des
-
-705.1
-- 16 constructions ordonne l'arrêt total ou partiel des travaux et le fait observer;
+à l'autorisation délivrée, ou que lors de l'exécution d'un projet autorisé des
+dispositions sont violées, l'autorité compétente en matière de police des
+constructions ordonne l'arrêt total ou partiel des travaux et le fait observer;
 lorsque les circonstances l'exigent, elle peut ordonner l'interdiction d'utiliser
 les bâtiments et installations illicites. Ces décisions sont immédiatement
 exécutoires.
@@ -917,10 +954,12 @@ simultanément si et dans quelle mesure l'état conforme au droit doit être
 rétabli; elle fixe le cas échéant un nouveau délai pour l'exécution des
 mesures ordonnées.
 5
-Dix ans après le jour où l'état de fait contraire au droit était reconnaissable,
-la remise en état des lieux ne peut être exigée que si elle est commandée par
-des intérêts publics impératifs. La prescription absolue est de 30 ans dès
-l'achèvement des travaux.
+Dix ans après le jour où l'état de fait contraire au droit était reconnaissable, la
+remise en état des lieux ne peut être exigée que si elle est commandée par des
+intérêts publics impératifs. La prescription absolue est de 30 ans dès
+
+705.1
+- 17 l'achèvement des travaux.
 Art. 52
 Atteinte à l'ordre public
 1
@@ -939,9 +978,7 @@ Exécution par substitution
 1
 L'autorité de police des constructions compétente, exécute par voie de
 contrainte les décisions prises sur la base des articles 50 à 52 immédiatement
-
-705.1
-- 17 exécutoires ou passées en force, lorsqu'il apparaît que, malgré la commination
+exécutoires ou passées en force, lorsqu'il apparaît que, malgré la commination
 d'une exécution par substitution, l'obligé ne donne pas suite à ces décisions.
 2
 En cas de danger imminent et sérieux pour des personnes ou des biens
@@ -957,9 +994,11 @@ d'Etat prend les mesures nécessaires à sa place. La commune répond envers
 l'Etat des frais découlant de cette intervention.
 
 Chapitre 6: Peines
-Art. 541
-Actes punissables et sanctions pénales
+Art. 54 1
 1
+
+Actes punissables et sanctions pénales
+
 Est puni par l'autorité compétente d'une amende de 1'000 à 100'000 francs:
 a) celui qui en tant que responsable (notamment le propriétaire, le requérant,
 le responsable du projet, le maître d'ouvrage, l'architecte, l'ingénieur, le
@@ -973,31 +1012,31 @@ d'exploiter, ne se soumet pas à des ordres de police des constructions qui
 lui ont été adressés;
 b) celui qui ne satisfait pas à une obligation que la loi met à sa charge;
 c) celui qui contrevient de toute autre manière aux dispositions de la loi ou de
-ses dispositions d’exécution.
+ses dispositions d'exécution.
 2
 Dans les cas graves, notamment lorsqu'un projet de construction est réalisé
 malgré un refus de l'autorisation de construire, que des prescriptions ont été
-violées par cupidité ou qu'il y a récidive, l'amende peut être portée à 200'000
+
+705.1
+- 18 violées par cupidité ou qu'il y a récidive, l'amende peut être portée à 200'000
 francs. En outre, les gains illicites sont confisqués conformément à l'article 58
 du code pénal suisse.
 3
-Une amende de 10'000 francs au minimum est prononcée en sus à l’encontre
-de celui qui poursuit les travaux ou continue d’utiliser la construction ou
-l’installation lorsqu’un ordre d’arrêt ou une interdiction d’utiliser la
-construction ou l’installation lui a été signifié.
+Une amende de 10'000 francs au minimum est prononcée en sus à l'encontre
+de celui qui poursuit les travaux ou continue d'utiliser la construction ou
+l'installation lorsqu'un ordre d'arrêt ou une interdiction d'utiliser la
+construction ou l'installation lui a été signifié.
 4
-A l’échéance du délai accordé, en cas d'inexécution d'une décision ordonnant
+A l'échéance du délai accordé, en cas d'inexécution d'une décision ordonnant
 la remise en état des lieux, des amendes plus élevées sont prononcées par
-l’autorité compétente qui fixe un nouveau délai, ce aussi longtemps que l'état
+l'autorité compétente qui fixe un nouveau délai, ce aussi longtemps que l'état
 illicite subsiste.
 5
-Dans les cas de peu de gravité, l'amende prévue à l’alinéa 1 peut être réduite.
+Dans les cas de peu de gravité, l'amende prévue à l'alinéa 1 peut être réduite.
 6
 Demeurent réservées les dispositions pénales plus sévères prévues par
 d'autres lois ou règlements.
-
-705.1
-- 18 Art. 55
+Art. 55
 Prescription
 1
 Les infractions se prescrivent par trois ans à compter de l'instant où elles sont
@@ -1036,7 +1075,9 @@ Sont abrogés notamment:
 a) la loi du 19 mai 1924 sur les constructions;
 b) les articles 41,42 et 43 de la loi du 23 janvier 1987 concernant l'application
 de la loi fédérale sur l'aménagement du territoire du 22 juin 1979;
-c) le décret du 31 janvier 1992 sur la procédure d'autorisation de construire
+
+705.1
+- 19 c) le décret du 31 janvier 1992 sur la procédure d'autorisation de construire
 (DAC);
 d) les articles 11, 12 et 13 de la loi du 18 novembre 1977 sur la protection
 contre l'incendie et les éléments naturels ainsi que les articles 42, 43, 44,
@@ -1044,46 +1085,44 @@ contre l'incendie et les éléments naturels ainsi que les articles 42, 43, 44,
 novembre 1977 sur la protection contre l'incendie et les éléments naturels;
 e) les articles 52 et 53 de la loi du 21 novembre 1856 sur les mines et
 carrières.
-Art. 57bis2 Modification du droit en vigueur
-Sont modifiées comme suit dès l’entrée en vigueur de la présente loi:
+Art. 57bis 2
+Modification du droit en vigueur
+Sont modifiées comme suit dès l'entrée en vigueur de la présente loi:
 a) La loi sur la police du commerce du 8 février 2007:
 Art. 28 al. 1
 1
-Les oppositions à l’encontre d’une demande relative à un salon de jeux ou
-une installation similaire peuvent être déposées auprès de l’autorité
-compétente, dans les 30 jours dès la publication dans le Bulletin Officiel.
-b) La loi sur l’hébergement, la restauration et le commerce de détail de
+Les oppositions à l'encontre d'une demande relative à un salon de jeux ou une
+installation similaire peuvent être déposées auprès de l'autorité compétente,
+dans les 30 jours dès la publication dans le Bulletin Officiel.
+b) La loi sur l'hébergement, la restauration et le commerce de détail de
 boissons alcoolisées du 8 avril 2004:
-
-705.1
-- 19 Art. 30 al. 4
+Art. 30 al. 4
 4
-Les oppositions à l’encontre d’une demande peuvent être déposées auprès
-de l’autorité compétente, dans les 30 jours dès la publication dans le
-Bulletin Officiel.
-c) La loi concernant l’application de la loi fédérale sur l’aménagement du
+Les oppositions à l'encontre d'une demande peuvent être déposées auprès de
+l'autorité compétente, dans les 30 jours dès la publication dans le Bulletin
+Officiel.
+c) La loi concernant l'application de la loi fédérale sur l'aménagement du
 territoire du 23 janvier 1987:
 Art. 34 al. 4
 4
 En cas de modification partielle des plans d'affectation de zones et du
-règlement des constructions, ainsi que pour les plans d'affectation
-spéciaux, les délais d'enquête publique et d'opposition sont réduits à 20
-jours.
+règlement des constructions, ainsi que pour les plans d'affectation spéciaux,
+les délais d'enquête publique et d'opposition sont réduits à 20 jours.
 d) La loi sur les expropriations du 8 mai 2008:
 Art. 25 al. 4
 4
-Le délai d’enquête publique et d’opposition est réduit à 20 jours si la
-demande de prise de possession anticipée est formulée après l’échéance du
-délai prévu à l’article 21.
+Le délai d'enquête publique et d'opposition est réduit à 20 jours si la demande
+de prise de possession anticipée est formulée après l'échéance du délai prévu à
+l'article 21.
 e) La loi sur les routes du 3 septembre 1965:
 Art. 44
-En cas d’urgence, les délais prévus par la présente loi peuvent être réduits à
-20 jours, à condition que les propriétaires concernés en aient été informés
+En cas d'urgence, les délais prévus par la présente loi peuvent être réduits à 20
+jours, à condition que les propriétaires concernés en aient été informés
 préalablement.
-f) La loi sur l’aménagement des cours d’eau du 15 mars 2007:
+f) La loi sur l'aménagement des cours d'eau du 15 mars 2007:
 Art. 41 al. 5
 5
-Le délai de l’enquête publique est de 20 jours.
+Le délai de l'enquête publique est de 20 jours.
 Art. 58
 Exécution
 1
@@ -1093,7 +1132,10 @@ Conseil.
 2
 L'ordonnance sur les constructions règle en particulier:
 a) l'indice d'utilisation et la manière de le calculer;
-b) la procédure relative à l'établissement de l'inventaire des objets particulièrement dignes de protection;
+
+705.1
+- 20 b) la procédure relative à l'établissement de l'inventaire des objets
+particulièrement dignes de protection;
 c) la procédure d'autorisation de construire et la police des constructions;
 d) les définitions de base et les modes de calculs.
 Art. 59
@@ -1109,14 +1151,12 @@ municipal et d'une approbation du Conseil d'Etat.
 3
 Les adaptations rédactionnelles doivent être entreprises dans les trois ans à
 partir de l'entrée en vigueur de la loi et doivent notamment porter sur:
-a) le remplacement des notions de l'ancien droit par celles correspondantes du
-nouveau droit;
+a) le remplacement des notions de l'ancien droit par celles correspondantes
+du nouveau droit;
 b) le remplacement des renvois aux dispositions de l'ancien droit par les
 renvois au nouveau droit;
 c) la suppression des dispositions contraires au nouveau droit.
-
-705.1
-- 20 Art. 60
+Art. 60
 Entrée en vigueur
 1
 La présente loi est soumise au référendum facultatif.
@@ -1127,30 +1167,33 @@ février 1996
 Le président du Grand Conseil: Jean-René Fournier
 Les secrétaires: Florian Boisset, Herbert Marty
 Intitulé et modifications
-L sur les constructions du 8 février 1996
 1
-modification du 4 septembre 2003: n.: art. 27bis,
-31bis; n.t.: art. 2, 11, 12, 16, 18, 30, 31, 33, 34, 37,
-46, 48, 49, 54
+
+Modification du 4.09.2003
 2
-modification du 12 novembre 2009: n.: art. 57bis;
-n.t.: art. 41
+Modification du 12.11.2009
 3
-modification du 18 novembre 2010: n.t.: art. 16
-a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+
+Modification du 18.11.2010
+Nouvelle teneur selon ch. II al. 2 let. b de la
+modification de la loi sur la protection de la
+nature, du paysage et des sites du 14.09.2011
+4
+
+Powered by TCPDF (www.tcpdf.org)
 
 Publication
-
-Entrée
-en vigueur
 RO/VS 1996, 82
-1.1.1997
 RO/VS 2004, 2
-
-1.7.2004
-
-BO No 1/2010
+RO/VS 2010, 130 et
+344
 BO No 48/2010
+BO No 38/2011
 
-1.1.2010
-26.4.2011
+Entrée en
+vigueur
+1.01.1997
+1.07.2004
+1.01.2010
+26.04.2011
+1.01.2012
