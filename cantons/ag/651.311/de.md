@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.311"
 title: "Verordnung über Skonto, Vergütungs- und Verzugszinsen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/2959/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/2960/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/937"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 651.311
 
 Verordnung
-über Skonto, Vergütungs- und
-Verzugszinsen(Zinsverordnung)
-Vom 22. November 2000 (Stand 1. Januar 2011)
+über Skonto, Vergütungs- und Verzugszinsen
+(Zinsverordnung)
+Vom 22. November 2000 (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 224 Abs. 4 des Steuergesetzes (StG) vom 15. Dezember 1998 1),
@@ -27,17 +27,13 @@ Verzugs- und Vergütungszinssätze.
 1
 
 § 2
-Für die Gewinn- und Kapitalsteuern gilt der volle Skontosatz bei einer
-Vorauszahlung von 360 Tagen.
-
+Für die Gewinn- und Kapitalsteuern gilt der volle Skontosatz bei einer Vorauszahlung von 360 Tagen.
 1
 
 § 3
+1
 Der Verzugszinssatz zu Beginn eines Betreibungsverfahrens gilt bis zu dessen
 Abschluss.
-
-1
-
 § 4
 Die Verordnung über Skonto, Vergütungs- und Verzugszinsen (Zinsverordnung)
 vom 18. März 1985 2) ist aufgehoben.
@@ -48,8 +44,8 @@ vom 18. März 1985 2) ist aufgehoben.
 2)
 
 SAR 651.100
-AGS Bd. 11 S. 473; Bd. 13 S. 351; Bd. 14 S. 494; 1995 S. 13, 210; 1996 S. 364; 1998
-S. 15; 1999 S. 31, 379
+AGS Bd. 11 S. 473; Bd. 13 S. 351; Bd. 14 S. 494; 1995 S. 13, 210; 1996 S. 364; 1998 S.
+15; 1999 S. 31, 379
 
 AGS 2000 S. 328
 
@@ -84,8 +80,8 @@ PFIRTER
 Anhang
 
 Anhang
-zur Verordnung über Skonto, Vergütungs- und Verzugszinsen
-(Stand 1. Januar 2011)
+zur Verordnung über Skonto, Vergütungs- und Verzugszinsen 1)
+(Stand 1. Januar 2012)
 Kalenderjahr
 
 Skonto
@@ -101,6 +97,9 @@ pro Jahr
 Gewinn- und
 Einkommensund Vermögens- Kapitalsteuern
 steuern
+
+1)
+
 bei einer
 Vorauszahlung
 bis zum
@@ -219,5 +218,18 @@ von 360 Tagen
 5%
 
 1%
+
+2012
+
+0,5 %
+
+1%
+
+5%
+
+1%
+
+Anhang zur Verordnung über Skonto, Vergütungs- und Verzugszinsen (Zinsverordnung)
+vom 22. November 2000 (SAR 651.311)
 
 1
