@@ -4,8 +4,8 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/455"
 title: "Ordonnance du 18 juin 2008 sur les droits de douane applicables aux marchandises dans le trafic avec les États membres de l'UE et de l'AELE (Ordonnance sur le libre-échange 1)"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-455-20080801-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-455-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur les droits de douane applicables aux marchandises
 dans le trafic avec les Etats membres de l’UE et de l’AELE
 (Ordonnance sur le libre-échange 1)
-du 18 juin 2008 (Etat le 1er août 2008)
+du 18 juin 2008 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 3 de la loi fédérale du 25 juin 1982 sur les mesures économiques
@@ -49,9 +49,8 @@ en douane électronique, par exemple pour les petits envois et les importations 
 
 mentionnés à l’annexe 2 sont accordés dans l’ordre d’acceptation des déclarations en
 douane à l’importation, jusqu’à épuisement du contingent correspondant. Sont
-réservées les dispositions particulières prévues par l’ordonnance du 7 décembre
-1998 sur les importations agricoles (OIAgr)4 et celles des organisations de marché
-au sens de la législation agricole.
+réservées les dispositions particulières prévues par l’ordonnance du 26 octobre 2011
+
 RO 2008 3519
 1
 RS 946.201
@@ -59,8 +58,6 @@ RS 946.201
 RS 631.0
 3
 RS 632.10
-4
-RS 916.01
 
 1
 
@@ -68,6 +65,8 @@ RS 916.01
 
 Régime tarifaire selon les accords avec la CEE et la CECA
 
+sur les importations agricoles (OIAgr)4 et celles des organisations de marché au sens
+de la législation agricole.5
 4 En cas d’application de dispositions particulières selon l’al. 3, les parts de contin-
 
 gent tarifaire ne sont attribuées que si une part de contingent a été attribuée au préalable en vertu de l’OIAgr et des organisations de marché au sens de la législation
@@ -112,7 +111,18 @@ arrangements mentionnés à l’annexe 1.
 
 importées au «taux préférentiel UE» prévu à l’annexe 2 que si la demande d’attribution d’une part du contingent tarifaire no 32 est accompagnée du permis d’exportation correspondant de l’UE (AGREX), attestant que:
 
+4
+5
+
 2
+
+RS 916.01
+Nouvelle teneur selon le ch. 5 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations
+agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
+
+O sur le libre-échange 1
+
+632.421.0
 
 a.
 
@@ -124,51 +134,38 @@ b.
 pour les produits agricoles concernés, l’UE n’a pas accordé de subventions à
 l’exportation.
 
-O sur le libre-échange 1
-
 Art. 6
-
-632.421.0
 
 Préférences tarifaires selon l’emploi
 
 Si l’octroi d’une préférence tarifaire dépend de l’emploi auquel les marchandises
 sont destinées, les dispositions des art. 50 à 54 de l’ordonnance du 1er novembre
-2006 sur les douanes5 sont applicables.
+2006 sur les douanes6 sont applicables.
 Art. 7
 
 Abrogation du droit en vigueur
 
 L’ordonnance du 8 mars 2002 sur les droits de douane applicables aux marchandises
-dans le trafic avec l’AELE et la CE6 est abrogée.
+dans le trafic avec l’AELE et la CE7 est abrogée.
 Art. 8
 
 Modification du droit en vigueur
 
-L’ordonnance du 27 juin 1995 sur le libre-échange 27 est modifiée comme suit:
-Titre
-…
-Art. 1a, al. 5
-…
-Art. 2
-…
-Art. 3, al. 1
-…
+…8
 Art. 9
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2008.
 
-5
 6
 7
+8
 
 RS 631.01
 [RO 2002 1158, 2004 4599 4971, 2005 569, 2006 867 annexe ch. 3 2901 2995 annexe 4
 ch. II 8 4659, 2007 1469 annexe 4 ch. 22 2273 3417]
-RS 632.319. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
+La mod. peut être consultée au RO 2008 3519.
 
 3
 
@@ -183,7 +180,6 @@ Liste des conventions, accords et arrangements sous
 forme d’un échange de lettres
 1.
 
-8
 9
 10
 11
@@ -191,38 +187,38 @@ forme d’un échange de lettres
 13
 14
 15
+16
 
 4
 
 Accords et arrangements sous forme d’un échange de lettres avec l’Union
 européenne (UE):
-a. accord du 22 juillet 1972 entre la Confédération suisse et la Communauté économique européenne (avec annexes et échanges de lettres)8,
+a. accord du 22 juillet 1972 entre la Confédération suisse et la Communauté économique européenne (avec annexes et échanges de lettres)9,
 b. accord du 22 juillet 1972 entre la Confédération suisse et les Etats
-membres de la Communauté européenne du charbon et de l’acier9,
+membres de la Communauté européenne du charbon et de l’acier10,
 c. protocole additionnel du 14 juillet 1986 à l’accord entre la Confédération suisse et la Communauté économique européenne à la suite de
 l’adhésion du Royaume d’Espagne et de la République portugaise à la
-Communauté (avec annexes)10,
+Communauté (avec annexes)11,
 d. échange de lettres du 14 juillet 1986 entre la Suisse et la Commission
 des CE concernant les adaptations des accords agricoles existants et les
-concessions réciproques sur certains produits agricoles (avec annexe)11,
+concessions réciproques sur certains produits agricoles (avec annexe)12,
 e. deuxième protocole additionnel, du 20 mars 1989, à l’accord entre la
 Confédération suisse et la Communauté économique européenne à la
-suite de l’adhésion du Royaume d’Espagne et de la République portugaise à la Communauté12,
+suite de l’adhésion du Royaume d’Espagne et de la République portugaise à la Communauté13,
 f. troisième protocole additionnel, du 23 juin 1989, à l’accord entre la
 Confédération suisse et la Communauté économique européenne à la
-suite de l’adhésion du Royaume d’Espagne et de la République portugaise à la Communauté13,
-g. échange de lettres du 30 juin 1996 entre la Suisse et la Commission
-européenne au sujet de consultations menées entre la Suisse et la Communauté européenne dans le cadre de l’OMC14,
+suite de l’adhésion du Royaume d’Espagne et de la République portugaise à la Communauté14,
+g. échange de lettres du 30 juin 1996 entre la Suisse et la Commission européenne au sujet de consultations menées entre la Suisse et la Communauté européenne dans le cadre de l’OMC15,
 h. accord du 21 juin 1999 entre la Confédération suisse et la Communauté
 européenne relatif aux échanges de produits agricoles (avec annexes et
-acte final)15.
+acte final)16.
 
 RS 0.632.401
-RS 0.632.402
-RS 0.632.402.81
+[RO 1973 2057. RO 2010 567]
+RS 0.632.401.81
 RS 0.632.401.813
-RS 0.632.402.82
-RS 0.632.402.83
+RS 0.632.401.82
+RS 0.632.401.83
 FF 1997 II 657
 RS 0.916.026.81
 
@@ -230,23 +226,37 @@ O sur le libre-échange 1
 
 2.
 
-16
 17
+18
 
 632.421.0
 
 Conventions et accords dans le cadre de l’Association européenne de libreéchange (AELE):
-a. convention du 4 janvier 1960 instituant l’Association européenne de
-libre-échange (avec annexes, acte final et déclaration)16,
-b. accord du 21 juin 2001 amendant la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange17.
+a. convention du 4 janvier 1960 instituant l’Association européenne de libre-échange (avec annexes, acte final et déclaration)17,
+b. accord du 21 juin 2001 amendant la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange18.
 
 RS 0.632.31
 RO 2003 2685
 
 5
 
-6
+632.421.0
 
+Régime tarifaire selon les accords avec la CEE et la CECA
+
+Annexe 219
+(art. 1)
+
+Droits de douane à l’importation: marchandises et taux
+N° de tarif
+
+Taux préférentiel
+UE
+applicable
+
+0101. 2110
+2911
+2991
 0106. 1900
 0204. 1010
 2210
@@ -261,129 +271,85 @@ RO 2003 2685
 1491
 2781
 2791
-3311
-3400
-3691
+4210
+19
 
-0101. 1011
-9091
-9095
+6
 
-N° de tarif
+Contingents tarifaires; dispositions particulières
+AELE
 
-15.—
-15.—
-15.—
-15.—
-15.—
-9.50
-15.—
+taux normal
+moins
+
+applicable
+
+exempt
+exempt
 
 40.—
 
-exempt
-
-applicable
-
-UE
-
 taux normal
 moins
-
-AELE
-
-exempt
-exempt
-
-exempt
-
-applicable
-
-Taux préférentiel
-
-9.—
-
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
 
 10. —
 
-taux normal
-moins
+exempt
+exempt
+
+contingent tarifaire no 119
+animaux à fourrure
+
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+10.—
+
+contingent tarifaire no 151
+
+9.—
+15.—
+15.—
+15.—
+15.—
+15.—
 
 contingent tarifaire no 120
 contingent tarifaire no 121
 contingent tarifaire no 122
 contingent tarifaire no 123
 contingent tarifaire no 124
-contingent tarifaire no 125
-contingent tarifaire no 126
 
-contingent tarifaire no 151
+Mise à jour selon le ch. 10 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif des douanes (RO 2011 3331) et le ch. I al. 4 de l’O du 26 oct. 2011 (Céréales
+fourragères), en vigueur depuis le 1er janv. 2012 (RO 2011 5249).
 
-animaux à fourrure
-
-contingent tarifaire no 119
-
-Contingents tarifaires; dispositions particulières
-
-Droits de douane à l’importation: marchandises et taux
-
-Régime tarifaire selon les accords avec la CEE et la CECA
-
-Annexe 2
-(art. 1)
+O sur le libre-échange 1
 
 632.421.0
 
-7
+N° de tarif
 
-exempt
-
-8.—
-26.—
-
-0409. 0000
-
-0501. 0000/
-0502.9000
-
-47.—
-
-em
-em
-em
-em
-em
-em
-em
-em
-em
-em
-exempt
-
-exempt
-exempt
-exempt
-exempt
-exempt
-
-11.—
-
+Taux préférentiel
+UE
 applicable
 
-UE
-
-0407. 0010
-
+4300
+4591
+5300
+5591
+6051
+6091
+0208. 1000
+4000
+9010
+0210. 1191
+1991
 2010
-0301. 1000/
-0307.9900
+0301. 1100/
+0308.9000
 0403. 1010
 1020
 9031
@@ -396,50 +362,52 @@ UE
 2091
 0406. 1010/9099
 
-0208. 1000
-4000
-9010
-0210. 1191
-1991
+7
 
-N° de tarif
+9.50
+15.—
+9.50
+15.—
+9.50
+15.—
+11.—
+exempt
+exempt
+exempt
+exempt
+exempt
 
-O sur le libre-échange 1
+em
+em
+em
+em
+em
+em
+em
+em
+em
+em
+exempt
+
+Contingents tarifaires; dispositions particulières
+AELE
 
 taux normal
 moins
-
-AELE
-
-exempt
-
-exempt
-
-exempt
-em
-em
-em
-em
-em
-em
-em
-em
-
-exempt
 
 applicable
 
-Taux préférentiel
+exempt
 
 taux normal
 moins
 
-contingent tarifaire no 201 (pas de mesure de gestion pour le moment)
-œufs d’oiseaux, de consommation, en coquilles, frais, conservés ou cuits; contingent
-tarifaire no 129
-miel naturel d’acacia; contingent tarifaire no 130
-autres que miel naturel d’acacia; contingent tarifaire no 131
-
+contingent tarifaire no 125
+contingent tarifaire no 126
+contingent tarifaire no 125
+contingent tarifaire no 126
+contingent tarifaire no 125
+contingent tarifaire no 126
 contingent tarifaire no 127
 viande de baleine
 contingent tarifaire no 128
@@ -448,82 +416,36 @@ jambon et ses morceaux, désossés; contingent tarifaire no 101
 coppa, jambon en vessie, jambon saumoné; contingent tarifaire no 301
 viande séchée; contingent tarifaire no 102
 
-Contingents tarifaires; dispositions particulières
+exempt
+em
+em
+em
+em
+em
+em
+em
+em
+
+exempt
+
+contingent tarifaire no 201 (pas de mesure de gestion pour le moment)
 
 632.421.0
 
-exempt
+Régime tarifaire selon les accords avec la CEE et la CECA
 
-exempt
-exempt
-exempt
-exempt
-exempt
-
-1210
-
-1310
-1410
-1911/1919
-1930
-1931/1939
-0604. 1010
-9111/9910
-
-8
-
-exempt
-exempt
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-exempt
-exempt
-
-exempt
-
-exempt
-
-exempt
-
-exempt
-
-exempt
-
-exempt
-
-exempt
-
-exempt
-
-applicable
-
-AELE
-
-exempt
-exempt
-
-taux normal
-moins
+N° de tarif
 
 Taux préférentiel
-
-exempt
-
+UE
 applicable
 
-UE
-
+0407. 2110
+2910
+9010
+0409. 0000
+0501. 0000/
+0502.9000
 0504. 0031/0090
 0505. 1010/1090
 9019/
@@ -541,52 +463,115 @@ UE
 9011/9099
 0603. 1110
 
-N° de tarif
+8
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+Contingents tarifaires; dispositions particulières
+AELE
 
 taux normal
 moins
 
-contingent tarifaire no 105
-contingent tarifaire no 105
-contingent tarifaire no 105
+applicable
 
-contingent tarifaire no 105
+de consommation; contingent tarifaire no 129
+de consommation; contingent tarifaire no 129
+de consommation; contingent tarifaire no 129
+miel naturel d’acacia; contingent tarifaire no 130
+autres que miel naturel d’acacia; contingent tarifaire no 131
 
-contingent tarifaire no 105
+47.—
+47.—
+47.—
+8.—
+26.—
+
+exempt
+
+exempt
+exempt
+exempt
+
+exempt
+
+exempt
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
+exempt
+exempt
+
+exempt
+
+1210
+
+exempt
+
+1310
+
+exempt
+
+taux normal
+moins
+
+exempt
+exempt
+exempt
 
 contingent tarifaire no 104
-
+contingent tarifaire no 104
 contingent tarifaire no 104
 
-contingent tarifaire no 104
+exempt
+exempt
+exempt
 
-Contingents tarifaires; dispositions particulières
+contingent tarifaire no 105
+contingent tarifaire no 105
+contingent tarifaire no 105
+
+O sur le libre-échange 1
 
 632.421.0
 
-exempt
+N° de tarif
+
+Taux préférentiel
+UE
+applicable
+
+1410
+1510
+1530
+1911/1918
+1930
+1931/1938
+0604. 2010
+9011/9091
+0702. 0010
 
 exempt
-
-exempt
-
-exempt
-
-exempt
-5.—
-
-5.—
-
-5.—
-3.50
 
 0020
 
+exempt
+
 0030
 
+exempt
+
 0090
+
+exempt
 
 0703. 1011/1013
 1020/1021
@@ -598,98 +583,92 @@ exempt
 1080/2000
 0705. 1111
 
+exempt
+
 1120
 1191
 2110
+
+exempt
+
+9
+
+Contingents tarifaires; dispositions particulières
+AELE
+
+taux normal
+moins
+
+applicable
+
+taux normal
+moins
+
+contingent tarifaire no 105
+contingent tarifaire no 105
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
+contingent tarifaire no 105
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
+contingent tarifaire no 106
+contingent tarifaire no 106
+contingent tarifaire no 106
+contingent tarifaire no 106
+
+contingent tarifaire no 107
+
+contingent tarifaire no 108
+
+632.421.0
+
+Régime tarifaire selon les accords avec la CEE et la CECA
+
+N° de tarif
+
+Taux préférentiel
+UE
+applicable
+
 0707. 0010
+
+5.—
 
 0020
 0030
 
+5.—
+
 0031
 0050
-
-9
-
-exempt
-
-applicable
-
-UE
-
-0702. 0010
-
-N° de tarif
-
-O sur le libre-échange 1
-
-taux normal
-moins
-
-AELE
-
-exempt
-
-exempt
-exempt
-
-exempt
-exempt
-exempt
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-exempt
-
-exempt
-
-exempt
-
-applicable
-
-Taux préférentiel
-
-taux normal
-moins
-
-contingent tarifaire no 133
-contingent tarifaire no 134
-
-contingent tarifaire no 132
-
-contingent tarifaire no 108
-contingent tarifaire no 152
-
-contingent tarifaire no 107
-
-contingent tarifaire no 106
-
-contingent tarifaire no 106
-
-contingent tarifaire no 106
-
-contingent tarifaire no 106
-
-Contingents tarifaires; dispositions particulières
-
-632.421.0
-
-10
-
 0709. 3010
 5100
 5900
 6011
 6012
-9050
+9950
 0710. 4000
 8090
 0711. 2000
@@ -703,16 +682,14 @@ Contingents tarifaires; dispositions particulières
 0802. 2190
 2290
 3290
-5000
-9090
-0805. 1000/2000
-5000
-0807. 1100/1900
-0809. 1011
-1091
-4013
+5100/5200
 
-N° de tarif
+10
+
+taux normal
+moins
+
+exempt
 
 exempt
 exempt
@@ -721,17 +698,19 @@ exempt
 
 exempt
 exempt
-
-exempt
-exempt
-exempt
-
 exempt
 
 exempt
 exempt
 exempt
 
+applicable
+
+exempt
+exempt
+
+5.—
+3.50
 exempt
 exempt
 exempt
@@ -741,152 +720,119 @@ exempt
 exempt
 exempt
 
-applicable
+exempt
 
-UE
-
-–.90
-
-taux normal
-moins
-
+Contingents tarifaires; dispositions particulières
 AELE
 
 exempt
+–.90
 exempt
 
 exempt
-exempt
-
-exempt
-
-exempt
-
-exempt
-exempt
-
-exempt
-
-exempt
-
-applicable
-
-Taux préférentiel
-
-Régime tarifaire selon les accords avec la CEE et la CECA
 
 taux normal
 moins
 
-contingent tarifaire no 111
-contingent tarifaire no 111
-contingent tarifaire no 140
+contingent tarifaire no 152
+contingent tarifaire no 132
+contingent tarifaire no 133
+contingent tarifaire no 134
+contingent tarifaire no 109
 
-pignons
-
-contingent tarifaire no 153
-
+contingent tarifaire no 135
+contingent tarifaire no 110
+champignons comestibles
+olives noires
 contingent tarifaire no 136
 contingent tarifaire no 137
 ails non mélangés
 contingent tarifaire no 138
 contingent tarifaire no 139
 
-champignons comestibles
-olives noires
+contingent tarifaire no 153
 
-contingent tarifaire no 135
-contingent tarifaire no 110
-
-contingent tarifaire no 109
-
-Contingents tarifaires; dispositions particulières
+O sur le libre-échange 1
 
 632.421.0
 
-exempt
-exempt
+N° de tarif
 
-9010
-9090
-0901. 1100/
-0903.0000
-0904. 1100/2010
-2090
-
-11
-
-0910. 2000
-1001. 9060
-1005. 9030
-1207. 5091/5099
-1209. 1090/2500
-2919
-2960
-2980/9100
-9999
-
-10.—
-
-2090
-
-exempt
-
-exempt
-
-exempt
-
-exempt
-exempt
-exempt
-exempt
-10.—
-
+Taux préférentiel
+UE
 applicable
 
-UE
-
+9090
+0805. 1000/2000
+5000
+0807. 1100/1900
+0809. 1011
+1091
+4013
 0810. 1010
 1011
 2011
 5000
 0811. 1000
 
-N° de tarif
+exempt
+exempt
 
-O sur le libre-échange 1
+2090
 
-–.60
-–.50
+10.—
+
+9010
+9090
+0901. 1100/
+0903.0000
+0904. 1100/2100
+2200
+
+exempt
+exempt
+
+0910. 2000
+1001. 1021/9939
+1005. 9031/9039
+1207. 5091/5099
+
+11
+
+Contingents tarifaires; dispositions particulières
+AELE
 
 taux normal
 moins
-
-AELE
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-exempt
-
-exempt
 
 applicable
 
-Taux préférentiel
+exempt
 
 taux normal
 moins
 
-contingent tarifaire no 148
-contingent tarifaire no 149
+pignons
 
-contingent tarifaire no 147
+exempt
+exempt
 
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+10.—
+
+contingent tarifaire no 111
+contingent tarifaire no 111
+contingent tarifaire no 140
+contingent tarifaire no 112
+contingent tarifaire no 141
+contingent tarifaire no 142
 sans addition de sucre ou d’autres édulcorants, en gros, pour la mise en œuvre;
 contingent tarifaire no 143
 sans addition de sucre ou d’autres édulcorants, en gros, pour la mise en œuvre;
@@ -894,33 +840,125 @@ contingent tarifaire no 144
 contingent tarifaire no 145
 contingent tarifaire no 146
 
-contingent tarifaire no 112
-contingent tarifaire no 141
-contingent tarifaire no 142
+exempt
+exempt
 
-Contingents tarifaires; dispositions particulières
+exempt
+
+exempt
+
+contingent tarifaire no 147
+
+exempt
+contingent tarifaire no 148
+contingent tarifaire no 149
+
+–.60
+–.50
+exempt
 
 632.421.0
 
-12
+Régime tarifaire selon les accords avec la CEE et la CECA
 
-1212. 2090
-9919
-9998
+N° de tarif
+
+Taux préférentiel
+UE
+applicable
+
+1209. 1090/2500
+2919
+2960
+2980/9100
+9999
+1212. 2100
+2990
+9390
+9490
+9990
 1301. 2000/9080
 1302. 1100/3900
 1401. 1000/
 1404.2090
 1404. 9080
-1501. 0018/0019
-0028/0029
-1502. 0091/0099
+1501. 1091/1099
+2091/2099
+9091/9099
+1502. 1091/1099
+9091/9099
 1504. 1010
 1098/1099
 2091/2099
 3091/3099
 1505. 0019
 0099
+
+12
+
+exempt
+exempt
+
+exempt
+exempt
+exempt
+
+exempt
+exempt
+
+Contingents tarifaires; dispositions particulières
+AELE
+
+taux normal
+moins
+
+applicable
+
+taux normal
+moins
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
+pour usages techniques
+pour usages techniques
+pour usages techniques
+pour usages techniques
+pour usages techniques
+
+O sur le libre-échange 1
+
+632.421.0
+
+N° de tarif
+
+Taux préférentiel
+UE
+applicable
+
 1506. 0091/0099
 1509. 1091
 1099
@@ -929,81 +967,6 @@ Contingents tarifaires; dispositions particulières
 1510. 0091/0099
 1515. 9021
 9028/9029
-
-N° de tarif
-
-54.55
-77.75
-54.55
-77.75
-
-exempt
-exempt
-
-exempt
-
-exempt
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-exempt
-
-exempt
-exempt
-
-applicable
-
-AELE
-
-exempt
-exempt
-exempt
-exempt
-exempt
-
-taux normal
-moins
-
-Taux préférentiel
-
-exempt
-
-applicable
-
-UE
-
-Régime tarifaire selon les accords avec la CEE et la CECA
-
-12.—
-
-taux normal
-moins
-
-huiles extraites des résidus d’olives à l’aide de produits chimiques, pour usages techniques
-
-pour usages techniques
-
-pour usages techniques
-pour usages techniques
-pour usages techniques
-
-Contingents tarifaires; dispositions particulières
-
-632.421.0
-
-13
-
 1516. 1010
 1091/1099
 2010
@@ -1024,6 +987,73 @@ Contingents tarifaires; dispositions particulières
 0089
 0092
 0093
+
+13
+
+Contingents tarifaires; dispositions particulières
+AELE
+
+taux normal
+moins
+
+applicable
+
+taux normal
+moins
+
+exempt
+
+pour usages techniques
+
+54.55
+77.75
+54.55
+77.75
+exempt
+exempt
+exempt
+exempt
+exempt
+em
+em
+em
+em
+em
+em
+em
+em
+exempt
+em
+em
+exempt
+
+exempt
+exempt
+exempt
+exempt
+
+exempt
+exempt
+
+huiles extraites des résidus d’olives à l’aide de produits chimiques, pour usages techniques
+12.—
+35.— provenant exclusivement de poissons ou de mammifères marins
+provenant exclusivement de poissons ou de mammifères marins
+huile de ricin hydrogénée (résine opal)
+
+5.—
+40.—
+
+632.421.0
+
+Régime tarifaire selon les accords avec la CEE et la CECA
+
+N° de tarif
+
+Taux préférentiel
+UE
+applicable
+
 0097
 1520. 0000/
 1522.0000
@@ -1031,85 +1061,9 @@ Contingents tarifaires; dispositions particulières
 0021
 1602. 2010
 4910
-
-N° de tarif
-
-UE
-
-exempt
-
-exempt
-exempt
-exempt
-
-exempt
-
-exempt
-exempt
-exempt
-em
-em
-em
-em
-em
-em
-em
-em
-exempt
-em
-em
-
-applicable
-
-O sur le libre-échange 1
-
-taux normal
-moins
-
-AELE
-
-exempt
-
-exempt
-
-exempt
-
-exempt
-exempt
-
-exempt
-exempt
-exempt
-exempt
-
-applicable
-
-Taux préférentiel
-
-40.—
-
-5.—
-
-coppa; contingent tarifaire no 301
-
-contingent tarifaire no 301
-contingent tarifaire no 301
-
-35.— provenant exclusivement de poissons ou de mammifères marins
-provenant exclusivement de poissons ou de mammifères marins
-huile de ricin hydrogénée (résine opal)
-
-taux normal
-moins
-
-Contingents tarifaires; dispositions particulières
-
-632.421.0
-
-14
-
+1603. 0000
 1604. 1100/
-1605.9000
+1605.6900
 1702. 5000
 9024
 1704. 1010/1030
@@ -1125,110 +1079,125 @@ Contingents tarifaires; dispositions particulières
 9099
 1902. 1110/4090
 1903. 0000
+
+14
+
+Contingents tarifaires; dispositions particulières
+AELE
+
+taux normal
+moins
+
+applicable
+
+taux normal
+moins
+
+exempt
+exempt
+exempt
+exempt
+exempt
+
+exempt
+contingent tarifaire no 301
+contingent tarifaire no 301
+exempt
+exempt
+
+exempt
+exempt
+em
+em
+em
+em
+
+exempt
+exempt
+exempt
+em
+em
+exempt
+em
+
+exempt
+em
+em
+em
+em
+exempt
+em
+exempt
+
+exempt
+em
+em
+em
+em
+exempt
+em
+exempt
+
+coppa; contingent tarifaire no 301
+extraits de viande de baleine, extraits et jus de crustacés, de mollusques ou d’autres
+invertébrés aquatiques, jus de poissons
+
+O sur le libre-échange 1
+
+632.421.0
+
+N° de tarif
+
+Taux préférentiel
+UE
+applicable
+
 1904. 1010
 1090
 2000
 3000
 9010
 9020
-
-1603. 0000
-
-N° de tarif
-
-exempt
-em
-em
-em
-em
-exempt
-em
-exempt
-em
-exempt
-em
-em
-em
-exempt
-
-exempt
-em
-em
-em
-em
-exempt
-em
-exempt
-em
-em
-em
-em
-em
-exempt
-
-exempt
-
-applicable
-
-AELE
-
-exempt
-exempt
-exempt
-em
-em
-exempt
-em
-
-taux normal
-moins
-
-Taux préférentiel
-
-exempt
-exempt
-em
-em
-em
-em
-
-applicable
-
-UE
-
-Régime tarifaire selon les accords avec la CEE et la CECA
-
-taux normal
-moins
-
-extraits de viande de baleine, extraits et jus de crustacés, de mollusques ou d’autres
-invertébrés aquatiques, jus de poissons
+9090
 
 Contingents tarifaires; dispositions particulières
+AELE
 
-632.421.0
+taux normal
+moins
 
-exempt
-exempt
-exempt
+applicable
+
 em
 em
 em
 em
+em
 exempt
-17.50
+4.80
 
-9021
-9029
-2003. 1000
-2004. 1012
-1014
-1092
-1094
-2004. 9013
-9018
+em
+exempt
+em
+em
+em
+exempt
+4.80
 
-15
+em
+
+em
+
+1905. 1010/4029
+9025/9039
+9040
+9071/9079
+9081/9089
+2001. 9020
+9092
+2002. 1010
+1020
+9010
 
 em
 em
@@ -1243,81 +1212,76 @@ exempt
 
 em
 em
-em
-em
-exempt
-
-exempt
-
-exempt
-
-em
-em
 exempt
 em
 em
 exempt
 
-em
+9021
+9029
+2003. 1000
 
-em
+exempt
+exempt
+exempt
 
-applicable
+exempt
 
-AELE
+15
 
-4.80
+exempt
 
 taux normal
 moins
-
-Taux préférentiel
-
-4.80
-
-applicable
-
-UE
-
-1905. 1010/4029
-9025/9039
-9040
-9071/9079
-9081/9089
-2001. 9020
-9092
-2002. 1010
-1020
-9010
-
-9090
-
-N° de tarif
-
-O sur le libre-échange 1
-
-taux normal
-moins
-
-artichauts
-
-contingent tarifaire no 150
-
-pulpes, purées et concentrés de tomates, en récipients hermétiquement fermés, d’une teneur
-en extrait sec de 25 % en poids ou plus, composés de tomates et d’eau, même additionnés
-de sel ou d’autres matières de conservation ou d’assaisonnement; pulpes, purées et
-concentrés de tomates, en récipients non hermétiquement fermés
 
 grains de céréales, concassés et préparés pour la fabrication de corn-flakes et produits
 similaires
 autres que grains de céréales, concassés et préparés pour la fabrication de corn-flakes et
 produits similaires
 
-Contingents tarifaires; dispositions particulières
+pulpes, purées et concentrés de tomates, en récipients hermétiquement fermés, d’une teneur
+en extrait sec de 25 % en poids ou plus, composés de tomates et d’eau, même additionnés
+de sel ou d’autres matières de conservation ou d’assaisonnement; pulpes, purées et
+concentrés de tomates, en récipients non hermétiquement fermés
+contingent tarifaire no 150
 
 632.421.0
 
-16
+Régime tarifaire selon les accords avec la CEE et la CECA
+
+N° de tarif
+
+Taux préférentiel
+UE
+applicable
+
+Contingents tarifaires; dispositions particulières
+AELE
+
+taux normal
+moins
+
+applicable
+
+2004. 1012
+1014
+1092
+1094
+2004. 9013
+9018
+
+em
+em
+em
+em
+exempt
+17.50
+
+em
+em
+em
+em
+exempt
 
 9043
 9049
@@ -1340,15 +1304,6 @@ Contingents tarifaires; dispositions particulières
 2009. 3919
 3920
 2101. 1100
-1211
-1219
-1291
-1299
-2011
-2019
-2091
-
-N° de tarif
 
 exempt
 24.50
@@ -1371,114 +1326,73 @@ exempt
 6.—
 14.—
 exempt
-em
-exempt
-em
-exempt
-em
-exempt
-em
 
-applicable
+exempt
 
-UE
+16
 
 taux normal
 moins
 
-AELE
+artichauts
+artichauts
+
+em
+exempt
+
+câpres et artichauts
+câpres et artichauts
 
 exempt
 em
-exempt
-em
-exempt
-exempt
-exempt
-em
-
-exempt
-
-em
-
-exempt
-
-exempt
-
-em
-
-exempt
-
-applicable
-
-Taux préférentiel
-
-Régime tarifaire selon les accords avec la CEE et la CECA
-
-taux normal
-moins
-
-concentrés
 
 arachides grillées
 
-câpres et artichauts
-câpres et artichauts
+exempt
+concentrés
+exempt
 
-artichauts
-
-Contingents tarifaires; dispositions particulières
+O sur le libre-échange 1
 
 632.421.0
 
-em
-em
-exempt
-exempt
-em
-exempt
-exempt
-exempt
-exempt
-em
-em
-exempt
-exempt
+N° de tarif
 
-2105. 0010/0053
-2106. 1011
-1019
-9010
-9021/9023
-9024
-9029
-9030
-9040
-9050
-9060/9096
-9099
-2201. 1000/9000
+Taux préférentiel
+UE
+applicable
 
-17
+Contingents tarifaires; dispositions particulières
+AELE
 
-exempt
-exempt
-exempt
-exempt
-em
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
+taux normal
+moins
 
 applicable
 
-UE
+1211
+1219
+1291
+1299
+2011
+2019
+2091
+
+em
+exempt
+em
+exempt
+em
+exempt
+em
+
+em
+exempt
+em
+exempt
+exempt
+exempt
+em
 
 2099
 3000
@@ -1495,14 +1409,50 @@ UE
 2104. 1000
 2000
 
-N° de tarif
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
 
-O sur le libre-échange 1
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
 
-taux normal
-moins
+2105. 0010/0053
+2106. 1011
+1019
+9010
+9021/9023
+9024
 
-AELE
+em
+em
+exempt
+exempt
+em
+exempt
+
+17
+
+exempt
+exempt
+exempt
+exempt
+em
 
 exempt
 em
@@ -1511,59 +1461,75 @@ exempt
 exempt
 em
 exempt
-exempt
-exempt
-exempt
-em
-em
-exempt
-exempt
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-applicable
-
-Taux préférentiel
 
 taux normal
 moins
 
 produits de ce numéro, à l’exclusion de ceux contenant de la viande ou des abats
 
-Contingents tarifaires; dispositions particulières
-
 632.421.0
 
-exempt
-8.50
+Régime tarifaire selon les accords avec la CEE et la CECA
+
+N° de tarif
+
+Taux préférentiel
+UE
+applicable
+
+9029
+9030
+9040
+9050
+9060/9096
+9099
+2201. 1000/9000
+2202. 1000
+9031
 
 exempt
+exempt
+exempt
+em
+em
+exempt
+exempt
+exempt
 
-8.50
+9032
+
+taux normal
+moins
+
+applicable
+
 exempt
 exempt
 exempt
+em
+em
 exempt
 exempt
+exempt
+4.—
+7.—
+
+9090
+2203. 0010/0039
+2204. 2121
+
 exempt
 exempt
 exempt
 
 2150
 
+exempt
+8.50
+
 2921/2922
+
+exempt
 
 2950
 2205. 1010/9020
@@ -1571,62 +1537,31 @@ exempt
 2208. 2011/7000
 9010
 9021
-9022
-9099
-2209. 0000
+
+8.50
+exempt
+exempt
+exempt
+exempt
+exempt
 
 18
 
-exempt
-exempt
-exempt
-
-exempt
-
-applicable
-
-UE
-
-9090
-2203. 0010/0039
-2204. 2121
-
-9032
-
-2202. 1000
-9031
-
-N° de tarif
-
-taux normal
-moins
-
+Contingents tarifaires; dispositions particulières
 AELE
 
 exempt
 exempt
-exempt
-
-exempt
-exempt
-exempt
-
-exempt
-exempt
-
-7.—
-
-exempt
-4.—
-
-applicable
-
-Taux préférentiel
-
-Régime tarifaire selon les accords avec la CEE et la CECA
 
 taux normal
 moins
+
+jus de pêches, de myrtilles, de mûres et de groseilles, dilués avec de l’eau, d’une teneur en
+jus naturel de 60 % ou moins, ainsi que les jus de cassis dilués avec de l’eau, d’une teneur
+en jus naturel de 35 % ou moins
+jus de pêches, de myrtilles, de mûres et de groseilles, dilués avec de l’eau, d’une teneur en
+jus naturel de 60 % ou moins, ainsi que les jus de cassis dilués avec de l’eau, d’une teneur
+en jus naturel de 35 % ou moins
 
 Retsina (vin blanc grec), dans les limites du contingent tarifaire no 116 et selon description
 de l’annexe 3
@@ -1636,26 +1571,35 @@ l’annexe 7 de l’accord)
 Retsina (vin blanc grec), dans les limites du contingent tarifaire no 116 et selon description
 de l’annexe 3
 ne sont couverts que les produits au sens de l’annexe 7 de l’accord
+exempt
+exempt
+exempt
+exempt
 
-jus de pêches, de myrtilles, de mûres et de groseilles, dilués avec de l’eau, d’une teneur en
-jus naturel de 60 % ou moins, ainsi que les jus de cassis dilués avec de l’eau, d’une teneur
-en jus naturel de 35 % ou moins
-jus de pêches, de myrtilles, de mûres et de groseilles, dilués avec de l’eau, d’une teneur en
-jus naturel de 60 % ou moins, ainsi que les jus de cassis dilués avec de l’eau, d’une teneur
-en jus naturel de 35 % ou moins
-
-Contingents tarifaires; dispositions particulières
+O sur le libre-échange 1
 
 632.421.0
 
-19
+N° de tarif
 
+Taux préférentiel
+UE
+applicable
+
+9022
+9099
+2209. 0000
+2301. 1090
+2010
+2090
+2307. 0000
+2309. 1010
+1021/1029
 9049
 2402. 1000/2010
 2020
 9000
-2403. 1000
-9100/9930
+2403. 1100/9990
 2501. 0010/
 2905.4200
 2905. 4300
@@ -1667,21 +1611,7 @@ Contingents tarifaires; dispositions particulières
 3303. 0000/
 3407.0000
 
-2301. 1090
-2010
-2090
-2307. 0000
-2309. 1010
-1021/1029
-
-N° de tarif
-
-UE
-
-exempt
-exempt
-exempt
-exempt
+19
 
 exempt
 exempt
@@ -1689,53 +1619,62 @@ exempt
 
 exempt
 
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-exempt
-exempt
-exempt
-exempt
-exempt
-
-applicable
-
+Contingents tarifaires; dispositions particulières
 AELE
 
-exempt
-em
-exempt
-
 taux normal
 moins
-
-Taux préférentiel
-
-exempt
-em
-exempt
-
-exempt
 
 applicable
 
-O sur le libre-échange 1
-
 taux normal
 moins
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
+exempt
+em
+exempt
+
+exempt
+em
+exempt
+
+exempt
+exempt
+exempt
+
+exempt
+exempt
+exempt
+
+exempt
+
+exempt
 
 contingent tarifaire no 32
 
-Contingents tarifaires; dispositions particulières
-
 632.421.0
 
-20
+Régime tarifaire selon les accords avec la CEE et la CECA
+
+N° de tarif
+
+Taux préférentiel
+UE
+applicable
 
 3501. 1010/1090
 9011
@@ -1764,99 +1703,87 @@ Contingents tarifaires; dispositions particulières
 1290
 1300
 1910
-1990/7000
 
-N° de tarif
-
-exempt
-exempt
-
-exempt
-exempt
-
-exempt
-
-exempt
-
-exempt
-
-exempt
-
-exempt
-
-exempt
-exempt
-exempt
-exempt
-
-exempt
-exempt
-exempt
-exempt
-
-4.50
-
-exempt
-exempt
-
-exempt
-
-applicable
-
-AELE
-
-em
-exempt
-em
-exempt
-em
-
-taux normal
-moins
-
-Taux préférentiel
-
-em
-exempt
-em
-exempt
-em
-
-applicable
-
-UE
-
-Régime tarifaire selon les accords avec la CEE et la CECA
-
-–.50
-
-–.50
-
-5.—
-
-4.50
-
-80.—
-80.—
-80.—
-80.—
-
-taux normal
-moins
+20
 
 Contingents tarifaires; dispositions particulières
+AELE
+
+taux normal
+moins
+
+em
+exempt
+em
+exempt
+em
+
+applicable
+
+em
+exempt
+em
+exempt
+em
+
+exempt
+
+exempt
+exempt
+
+exempt
+exempt
+exempt
+exempt
+
+exempt
+exempt
+exempt
+exempt
+
+4.50
+
+4.50
+exempt
+exempt
+
+exempt
+
+80.—
+80.—
+80.—
+80.—
+
+exempt
+
+exempt
+
+exempt
+
+taux normal
+moins
+
+exempt
+exempt
+
+5.—
+–.50
+–.50
+
+O sur le libre-échange 1
 
 632.421.0
 
-21
+N° de tarif
 
-3824. 1010
-1090/9030
-9091
-9098
-3825. 1000/6900
-9010
-9090
+Taux préférentiel
+UE
+applicable
+
+1990/7000
+3824. 1010/9098
+3825. 1000/
+3826.0090
 3901. 1000/
 5212.2500
 5301. 1000/3000
@@ -1864,60 +1791,41 @@ Contingents tarifaires; dispositions particulières
 5303. 1000/
 9706.0000
 
-N° de tarif
-
-UE
+21
 
 exempt
 exempt
-exempt
-exempt
-
-exempt
-
-exempt
-
-applicable
-
-AELE
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-taux normal
-moins
-
-Taux préférentiel
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-applicable
-
-O sur le libre-échange 1
-
-taux normal
-moins
 
 Contingents tarifaires; dispositions particulières
+AELE
 
-632.421.0
+taux normal
+moins
+
+applicable
+
+exempt
+exempt
+exempt
+
+exempt
+
+exempt
+exempt
+exempt
+
+exempt
+
+exempt
+
+taux normal
+moins
 
 632.421.0
 
 Régime tarifaire selon les accords avec la CEE et la CECA
 
-Annexe 3
+Annexe 320
 (art. 2, al. 1)
 
 Contingents tarifaires
@@ -1933,6 +1841,8 @@ tarifaire
 104
 
 105
+
+20
 
 22
 
@@ -1956,8 +1866,8 @@ pépins (issus de semis ou de multiplication
 végétative):
 0602.2011
 – greffés, à racines nues
-0602.2019
 – greffés, avec motte
+0602.2019
 0602.2021
 – non greffés, à racines nues
 0602.2029
@@ -1965,24 +1875,24 @@ végétative):
 Plants sous forme de porte-greffe de fruits à
 noyaux (issus de semis ou de multiplication
 végétative):
-0602.2031
 – greffés, à racines nues
+0602.2031
 0602.2039
 – greffés, avec motte
 0602.2041
 – non greffés, à racines nues
-0602.2049
 – non greffés, avec motte
+0602.2049
 Arbres, arbustes, arbrisseaux et buissons, à fruits
 comestibles, à racines nues:
-0602.2071
 – de fruits à pépins
+0602.2071
 0602.2072
 – de fruits à noyaux
 Arbres, arbustes, arbrisseaux et buissons, à fruits
 comestibles, avec motte:
-0602.2081
 – de fruits à pépins
+0602.2081
 0602.2082
 – de fruits à noyaux
 0603.1210
@@ -1999,7 +1909,7 @@ ornements, frais, du 1er mai au 25 octobre:
 0603.1310
 – autres que ligneux
 0603.1410
-0603.1919
+0603.1510
 
 Volume du
 contingent tarifaire
@@ -2012,6 +1922,9 @@ contingent tarifaire
 
 1 000 t net
 
+Mise à jour selon le ch. 10 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif des
+douanes, en vigueur depuis le 1er janv. 2012 (RO 2011 3331).
+
 632.421.0
 
 O sur le libre-échange 1
@@ -2023,7 +1936,71 @@ tarifaire
 
 Désignation de la marchandise
 
+Volume du
+contingent tarifaire
+
+0603.1918
 106
+
+0702.0010
+0702.0020
+0702.0030
+
+107
+
+0702.0090
+0705.1111
+
+108
+
+0705.2110
+
+109
+
+0709.3010
+
+110
+
+0709.9950
+
+111
+
+0809.1011
+0809.1091
+
+112
+115
+
+0810.1010
+2204.2150
+
+116
+
+ex 2204.2121
+
+119
+
+ex 2204.2921
+ex 2204.2922
+0101.2991
+
+120
+
+0207.1481
+
+121
+
+0207.1491
+
+122
+123
+
+0207.2781
+0207.2791
+
+124
+
+0207.4210
 
 Tomates, à l’état frais ou réfrigéré:
 – tomates cerises (cherry):
@@ -2074,69 +2051,6 @@ dindes, y compris les foies (à l’exclusion des
 poitrines), congelés
 Canards, non découpés en morceaux, congelés
 
-0702.0010
-0702.0020
-0702.0030
-
-107
-
-0702.0090
-0705.1111
-
-108
-
-0705.2110
-
-109
-
-0709.3010
-
-110
-
-0709.9050
-
-111
-
-0809.1011
-0809.1091
-
-112
-115
-
-0810.1010
-2204.2150
-
-116
-
-ex 2204.2121
-
-119
-
-ex 2204.2921
-ex 2204.2922
-0101.9095
-
-120
-
-0207.1481
-
-121
-
-0207.1491
-
-122
-123
-
-0207.2781
-0207.2791
-
-124
-
-0207.3311
-
-Volume du
-contingent tarifaire
-
 10 000 t net
 
 2 000 t net
@@ -2172,85 +2086,24 @@ Désignation de la marchandise
 
 125
 
-0207.3400
-
-126
-
-0207.3691
-
-127
-
-0208.1000
-
-128
-
-0208.9010
-
-129
-
-ex 0407.0010
-
-130
-131
-132
-
-ex 0409.0000
-ex 0409.0000
-0707.0030
-
-133
-
-0707.0031
-
-134
-135
-
-0707.0050
-0709.6012
-
-136
-
-0711.9010
-0711.9090
-
-137
-
-0712.2000
-
-138
-
-0713.1011
-
-139
-
-0713.1019
-
-140
-
-0809.4013
-
-141
-142
-
-0810.1011
-0810.2011
-
-143
-
-ex 0811.1000
-
-Foies gras de canards, oies ou pintades, frais ou
-réfrigérés
-Morceaux et abats comestibles de canards, oies
-ou pintades, congelés (à l’exclusion des foies
-gras)
+Foies gras, frais ou réfrigérés
+– de canards
+– d’oies
+Morceaux et abats comestibles, congelés
+(à l’exclusion des foies gras)
+– de canards
+– d’oies
+– de pintades
 Viandes et abats comestibles de lapins ou de
 lièvres, frais, réfrigérés ou congelés
 Viandes et abats comestibles de gibier, frais,
 réfrigérés ou congelés (à l’exclusion de ceux de
 lièvres et de sangliers)
-Œufs d’oiseaux de consommation, en coquilles,
-frais, conservés ou cuits
+Œufs d’oiseaux de consommation, en coquilles
+– frais:
+– – de volailles de l’espèce Gallus domesticus
+– – autres
+– conservés ou cuits
 Miel d’acacia
 Miel naturel autre (sauf acacia)
 Concombres pour la conserve, d’une longueur
@@ -2281,11 +2134,71 @@ Prunes, fraîches, à découvert,
 du 1er juillet au 30 septembre
 Fraises, fraîches, du 15 mai au 31 août
 Framboises, fraîches,
-du 1er juin au 14 septembre
-Fraises, non cuites ou cuites à l’eau ou à la
-vapeur, congelées, sans addition de sucre ou
-d’autres édulcorants, en gros, pour la mise en
-œuvre
+
+0207.4300
+0207.5300
+
+126
+
+127
+
+0207.4591
+0207.5591
+ex 0207.6091
+0208.1000
+
+128
+
+0208.9010
+
+129
+
+130
+131
+132
+
+0407.2110
+0407.2910
+0407.9010
+ex 0409.0000
+ex 0409.0000
+0707.0030
+
+133
+
+0707.0031
+
+134
+135
+
+0707.0050
+0709.6012
+
+136
+
+0711.9090
+
+137
+
+0712.2000
+
+138
+
+0713.1011
+
+139
+
+0713.1019
+
+140
+
+0809.4013
+
+141
+142
+
+0810.1011
+0810.2011
 
 24
 
@@ -2294,9 +2207,11 @@ contingent tarifaire
 
 20 t net
 100 t net
+
 1 700 t net
 100 t net
 150 t net
+
 200 t net
 50 t net
 100 t net
@@ -2312,7 +2227,6 @@ contingent tarifaire
 600 t net
 200 t net
 250 t net
-1 000 t net
 
 632.421.0
 
@@ -2323,6 +2237,8 @@ No de tarif
 contingent
 tarifaire
 
+143
+
 144
 
 145
@@ -2330,7 +2246,6 @@ tarifaire
 
 147
 148
-
 149
 150
 151
@@ -2339,10 +2254,14 @@ tarifaire
 201
 301
 
-ex 0811.2090
-
 Désignation de la marchandise
 
+du 1er juin au 14 septembre
+Fraises, non cuites ou cuites à l’eau ou à la
+vapeur, congelées, sans addition de sucre ou
+d’autres édulcorants, en gros, pour la mise en
+œuvre
+ex 0811.2090
 Framboises, mûres de ronce ou de mûrier,
 mûres-framboises et groseilles à grappes ou à
 maquereau, non cuites ou cuites à l’eau ou à la
@@ -2361,17 +2280,12 @@ fraises, des framboises, des mûres de ronce ou
 de mûrier, des mûres-framboises, des groseilles
 à grappes ou à maquereau, des myrtilles et des
 fruits tropicaux)
-0904.2090
+0904.2200
 Piments du genre Capsicum ou du genre
-Pimenta, séchés ou broyés ou pulvérisés,
-travaillés
+Pimenta, broyés ou pulvérisés
+1001.9930
 Froment (blé) et méteil (à l’exclusion du froment
-[blé] dur):
-ex 1001.9039
-– pour l’alimentation des animaux dans des
-exploitations biologiques
-1001.9040
-– pour l’alimentation des animaux
+[blé] dur), pour l’alimentation des animaux
 1005.9030
 Maïs pour l’alimentation des animaux
 2003.1000
@@ -2401,9 +2315,12 @@ chevaline, bovine, porcine, ovine, caprine,
 à l’exclusion des sangliers
 ex 1602.4910
 Coppa
+ex 0811.1000
 
 Volume du
 contingent tarifaire
+
+1 000 t net
 
 1200 t net
 
@@ -2412,7 +2329,6 @@ contingent tarifaire
 
 150 t net
 50 000 t net
-
 13 000 t net
 1 700 t net
 100 t net
