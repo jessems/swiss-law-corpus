@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/510"
 title: "Loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales (LPGA)"
 short: "LPGA"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-510-20110101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-510-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la partie générale du droit des assurances sociales
 830.1
 
 (LPGA)
-du 6 octobre 2000 (Etat le 1er janvier 2011)
+du 6 octobre 2000 (Etat le 1er janvier 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 112, al. 1, 114, al. 1, et 117, al. 1, de la Constitution1,
@@ -71,7 +71,7 @@ FF 1991 II 888
 4
 FF 1994 V 897
 5
-Non publié dans la Feuille fédérale, cf. BO 1999 N 1241 et 1244
+Non publié dans la FF, cf. BO 1999 N 1241 et 1244
 6
 FF 1999 4168
 
@@ -144,7 +144,7 @@ en vigueur depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 mars 2003 (4e révision AI),
 en vigueur depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 
-Partie générale du droit des assurances sociales – LF
+Partie générale du droit des assurances sociales. LF
 
 830.1
 
@@ -269,11 +269,11 @@ réadaptation, sur un marché du travail équilibré.
 4
 
 RS 210
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RO 1974 1051).
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
 Introduit par le ch. 28 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur
 depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 
-Partie générale du droit des assurances sociales – LF
+Partie générale du droit des assurances sociales. LF
 
 Art. 17
 
@@ -400,10 +400,10 @@ b.
 
 à l’assureur qui a pris provisoirement à sa charge des prestations19.
 
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RO 1974 1051).
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RO 1974 1051).
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
 
-Partie générale du droit des assurances sociales – LF
+Partie générale du droit des assurances sociales. LF
 
 Art. 23
 
@@ -538,7 +538,7 @@ depuis le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 Introduit par le ch. 2 de l’annexe à la LF du 6 oct. 2006 (5e révision AI), en vigueur
 depuis le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 
-Partie générale du droit des assurances sociales – LF
+Partie générale du droit des assurances sociales. LF
 
 Art. 29
 
@@ -670,7 +670,7 @@ accordée au demandeur.
 
 10
 
-Partie générale du droit des assurances sociales – LF
+Partie générale du droit des assurances sociales. LF
 
 Art. 38
 
@@ -730,12 +730,12 @@ en fait la demande avant son expiration.
 23
 24
 
-Introduit par le ch. 106 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-Nouvelle teneur selon le ch. 106 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-Nouvelle teneur selon le ch. 106 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Introduit par le ch. 106 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur depuis
+le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Nouvelle teneur selon le ch. 106 de l’annexe à la loi du 17 juin 2005 sur le TAF, en
+vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Nouvelle teneur selon le ch. 106 de l’annexe à la loi du 17 juin 2005 sur le TAF, en
+vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 
 11
 
@@ -800,11 +800,11 @@ l’instruction de manière inexcusable après sommation et indication des cons�
 
 12
 
-Nouvelle teneur selon le ch. 106 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RO 1974 1051).
+Nouvelle teneur selon le ch. 106 de l’annexe à la loi du 17 juin 2005 sur le TAF, en
+vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
 
-Partie générale du droit des assurances sociales – LF
+Partie générale du droit des assurances sociales. LF
 
 Art. 46
 
@@ -950,7 +950,7 @@ c.
 
 l’effet suspensif attribué à une opposition ou à un recours a été retiré.
 
-Partie générale du droit des assurances sociales – LF
+Partie générale du droit des assurances sociales. LF
 
 830.1
 
@@ -1014,8 +1014,8 @@ l’organe d’exécution a son siège.
 
 RS 281.1
 RS 172.021
-Introduit par le ch. 106 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Introduit par le ch. 106 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur depuis
+le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 
 15
 
@@ -1095,7 +1095,7 @@ litige;
 
 RS 172.021
 
-Partie générale du droit des assurances sociales – LF
+Partie générale du droit des assurances sociales. LF
 
 830.1
 
@@ -1169,8 +1169,8 @@ d.
 
 l’assurance-maladie.
 
-Nouvelle teneur selon le ch. 106 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Nouvelle teneur selon le ch. 106 de l’annexe à la loi du 17 juin 2005 sur le TAF, en
+vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 RS 173.110
 
 17
@@ -1257,7 +1257,7 @@ Cette déduction peut être opérée sur l’indemnité journalière ou sur la r
 
 RS 831.40
 
-Partie générale du droit des assurances sociales – LF
+Partie générale du droit des assurances sociales. LF
 
 830.1
 
@@ -1390,7 +1390,7 @@ tiers, excèdent le montant du dommage.
 
 20
 
-Partie générale du droit des assurances sociales – LF
+Partie générale du droit des assurances sociales. LF
 
 830.1
 
@@ -1418,11 +1418,7 @@ c.
 les rentes d’invalidité ou les rentes de vieillesse allouées à leur place et
 l’indemnisation pour l’incapacité de gain;
 
-d.
-
-les prestations pour impotence et le remboursement des frais liés aux soins et
-des autres frais dus à l’impotence;
-
+d.36 les prestations pour impotence, la contribution d’assistance et le remboursement des frais liés aux soins et des autres frais dus à l’impotence;
 e.
 
 l’indemnité pour atteinte à l’intégrité et l’indemnité à titre de réparation
@@ -1453,7 +1449,21 @@ travailleurs de son entreprise.
 
 3 Il n’y a pas de limitation du droit de recours de l’assureur dans la mesure où la
 
-personne contre laquelle le recours est formé est couverte par une assurance responsabilité civile obligatoire.36
+personne contre laquelle le recours est formé est couverte par une assurance responsabilité civile obligatoire.37
+
+36
+37
+
+Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 18 mars 2011 (6e révision AI,
+premier volet), en vigueur depuis le 1er janv. 2012 (RO 2011 5659; FF 2010 1647).
+Introduit par le ch. 2 de l’annexe à la LF du 6 oct. 2006 (5e révision AI), en vigueur
+depuis le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
+
+21
+
+830.1
+
+Assurance sociale
 
 Chapitre 6
 
@@ -1466,18 +1476,6 @@ Autorité de surveillance
 1 Le Conseil fédéral surveille la mise en œuvre des assurances sociales et en rend
 
 régulièrement compte.
-
-36
-
-Introduit par le ch. 2 de l’annexe à la LF du 6 oct. 2006 (5e révision AI), en vigueur
-depuis le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
-
-21
-
-830.1
-
-Assurance sociale
-
 2 En cas de violation grave et répétée des dispositions légales par un assureur, le
 
 Conseil fédéral ordonne les mesures nécessaires au rétablissement d’une gestion de
@@ -1503,7 +1501,7 @@ leurs organes d’exécution ou par leur personnel.
 3 La responsabilité subsidiaire de la Confédération pour les institutions indépendan-
 
 tes de l’administration ordinaire de la Confédération est régie par l’art. 19 de la loi
-du 14 mars 1958 sur la responsabilité37.
+du 14 mars 1958 sur la responsabilité38.
 4 Les dispositions de la présente loi s’appliquent à la procédure prévue aux al. 1 et 3.
 
 Il n’y a pas de procédure d’opposition. Les art. 3 à 9, 11, 12, 20, al. 1, 21 et 23 de la
@@ -1511,21 +1509,20 @@ loi du 14 mars 1958 sur la responsabilité sont applicables par analogie.
 5 Les personnes agissant en tant qu’organes ou agents d’un assureur, d’un organe de
 
 révision ou de contrôle ou auxquelles sont confiées des tâches dans le cadre des lois
-spéciales, sont soumises à la même responsabilité pénale que les membres des autorités et les fonctionnaires, selon les dispositions du code pénal38.
+spéciales, sont soumises à la même responsabilité pénale que les membres des autorités et les fonctionnaires, selon les dispositions du code pénal39.
 Art. 79
 
 Dispositions pénales
 
-1 La partie générale du CP39 ainsi que l’art. 6 de la loi fédérale du 22 mars 1974 sur
+1 La partie générale du CP40 ainsi que l’art. 6 de la loi fédérale du 22 mars 1974 sur
 
-le droit pénal administratif40 sont applicables.41
+le droit pénal administratif41 sont applicables.42
 2 La poursuite pénale incombe aux cantons.
-
-37
 38
 39
 40
 41
+42
 
 22
 
@@ -1536,7 +1533,7 @@ RS 313.0
 Nouvelle teneur selon le ch. II 28 de l'annexe 1 au code de procédure pénale
 du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 
-Partie générale du droit des assurances sociales – LF
+Partie générale du droit des assurances sociales. LF
 
 Art. 80
 
@@ -1572,7 +1569,7 @@ tions en cours et aux créances fixées avant son entrée en vigueur. Sur demand
 rentes d’invalidité ou de survivants réduites ou refusées en raison d’une faute de
 l’assuré seront cependant réexaminées et, si nécessaire, fixées à nouveau conformément à l’art. 21, al. 1 et 2, au plus tôt à compter de l’entrée en vigueur de la présente
 loi.
-2 …42
+2 ...43
 
 Art. 83
 
@@ -1591,7 +1588,7 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-42
+43
 
 Abrogé par le ch. II 38 de la LF du 20 mars 2008 relative à la mise à jour formelle du
 droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
@@ -1606,26 +1603,26 @@ Assurance sociale
 
 deuxième mois qui suit l’échéance du délai référendaire ou, en cas de référendum, le
 jour de l’acceptation de la présente loi par le peuple.
-Date de l’entrée en vigueur:43 1er janvier 2003
+Date de l’entrée en vigueur:44 1er janvier 2003
 Art. 83, al. 2: 1er mars 2001
 
-43
+44
 
 24
 
 ACF du 11 sept. 2002
 
-Partie générale du droit des assurances sociales – LF
+Partie générale du droit des assurances sociales. LF
 
 830.1
 Annexe
 
 Modification du droit en vigueur
-…44
+...45
 
-44
+45
 
-Les modifications peuvent être consultées au RO 2002 3371 3453 3472 3475.
+Les mod. peuvent être consultées au RO 2002 3371 3453 3472 3475.
 
 25
 
