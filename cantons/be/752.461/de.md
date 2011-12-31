@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "752.461"
 title: "Dekret über die Wassernutzungsabgaben"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/106766/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/106770/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20274"
 format: "pdf"
 ---
@@ -71,12 +71,11 @@ Staatssteuer entspricht.
 
 auf.
 
-Art. 6
+Art. 6 [Fassung vom 16. 6. 2011]
 Grundpfandrecht des Kantons
-Dem Kanton Bern steht für seine Wasserrechtsabgaben für die zwei letzten Jahre an den Anlagen und
-Bauten des Wasserwerkes und dem dazugehörigen Grund und Boden ein gesetzliches Grundpfandrecht
-gemäss Artikel 109 Absatz 2 Ziffer 4 des Gesetzes vom 28. Mai 1911 betreffend die Einführung des
-Schweizerischen Zivilgesetzbuches [BSG 211.1] zu.
+Zur Sicherung von Wasserrechtsabgaben besteht zu Gunsten des Kantons ein gesetzliches
+Grundpfandrecht im Sinne von Artikel 109 Buchstabe e des Gesetzes vom 28. Mai 1911 betreffend die
+Einführung des Schweizerischen Zivilgesetzbuches (EG ZGB) [ BSG 211.1] .
 Art. 7
 Rückwirkung
 Für die unbefugte Nutzung von öffentlichem Wasser sind die Abgaben für die letzten fünf Jahre
@@ -133,8 +132,8 @@ gemäss Artikel 9 Absatz 2.
 
 Folge hat, ist eine einmalige Abgabe für die Erweiterung geschuldet. Die Ansätze richten sich nach den
 Artikeln 9 bis 11.
-
 Art. 13
+
 Zahlungserleichterungen
 In begründeten Fällen kann die zuständige Stelle der BVE bis zur Inbetriebnahme der
 Wassernutzungsanlagen die einmalige Abgabe stunden oder Zahlungserleichterungen gewähren.
@@ -211,8 +210,8 @@ erhoben.
 
 Art. 18
 Herabsetzung des Wasserzinses
-
 1 In Sonderfällen kann die zuständige Stelle der BVE den jährlichen Wasserzins herabsetzen.
+
 2 Ein Sonderfall liegt insbesondere vor, wenn
 
 a
@@ -262,3 +261,5 @@ Der Wasserzins für die vor dem Inkrafttreten dieser Änderung konzedierte Nutzu
 Wärmeeintrag (Gebrauchswassernutzung für Kühlwasser) beträgt bis zum Ersatz der bestehenden
 Kühlanlage oder längstens bis zur Konzessionserneuerung sieben Franken je konzediertes Kilowatt und
 0,15 Rappen je Kilowattstunde eingetragene Wärmeenergie.
+16.6.2011 D
+BAG 11–118, in Kraft am 1. 1. 2012

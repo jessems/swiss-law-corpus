@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "752.461"
 title: "Dekret über die Wassernutzungsabgaben"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/106766/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/106770/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20274"
 format: "pdf"
 ---
@@ -72,12 +72,11 @@ cantonal direct.
 
 recours.
 
-Art. 6
+Art. 6 [Teneur du 16. 6. 2011]
 Hypothèque légale du canton
-Il y a hypothèque légale au sens de l'article 109, 2e alinéa, chiffre 4 de la loi du 28 mai 1911 sur
-l'introduction du Code civil suisse [RSB 211.1], en faveur du canton de Berne, sur les installations, les
-ouvrages de la centrale hydraulique et les fonds qui en font partie, pour les deux dernières redevances
-annuelles dues pour les installations d'utilisation des eaux.
+Il existe, en faveur du canton, une hypothèque légale au sens de l'article 109, lettre e de la loi du 28 mai
+1911 sur l'introduction du Code civil suisse (LiCCS) [RSB 211.1] garantissant les redevances dues pour les
+installations d'utilisation des eaux.
 Art. 7
 Rétroactivité
 En cas d'utilisation non autorisée des eaux publiques, les cinq dernières redevances annuelles sont dues
@@ -137,8 +136,8 @@ l'article 9, alinéa 2.
 3 En cas de modification peu importante d'une concession entraînant une extension du droit d'utilisation,
 
 une redevance unique est due pour l'extension de la concession. Les taux applicables sont régis par les
-
 articles 9 à 11.
+
 Art. 13
 Facilités de paiement
 Dans des cas dûment motivés, le service compétent de la TTE peut accorder un sursis pour le paiement
@@ -215,7 +214,6 @@ précédente.
 3 Si les quantités utilisées ne sont pas mesurées, la taxe d'eau correspond au triple du taux applicable à
 
 la puissance concédée.
-
 4 La taxe d'eau est facturée le 30 juin.
 
 Art. 18
@@ -261,7 +259,7 @@ entrée en vigueur le 1er janvier 1998
 Appendice
 11.11.1996 D
 ROB 97–140; en vigueur dès le 1. 1. 1998
-Modification
+Modifications
 25.1.2011 D
 ROB 11–48; en vigueur dès le 1. 8. 2011
 Dispositions transitoires
@@ -270,3 +268,6 @@ vigueur de la présente modification (utilisation d'eau d'usage destinée au ref
 annuelle s'élève à sept francs par kilowatt concédé et à 0,15 centime par kilowatt-heure d'énergie
 thermique rejetée jusqu'au remplacement de l'installation de refroidissement ou au plus jusqu'au
 renouvellement de la concession.
+16.6.2011 D
+ROB 11–118; D sur l'adaptation de décrets aux nouveaux droits réels immobiliers de la Confédération; en
+vigueur dès le 1. 1. 2012
