@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "295.110"
 title: "Notariatsordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/295.110/versions/851/show_as_json"
+version: "2012-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/295.110/versions/1196/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/35"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Notariatsordnung
 
-Vom 28.12.1911 (Stand 01.01.2009)
+Vom 28.12.1911 (Stand 01.01.2012)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -160,7 +160,7 @@ Vorbehalten bleibt die Einrichtung besonderer obligatorischer Fachkurse.
 
 - 1. über Veräusserung (Kauf, Tausch, Teilung, Schenkung) und Verpfändung von Liegenschaften,
 - 2. über Aufhebung oder Abänderung gesetzlicher Eigentumsbeschränkungen,
-- 3. über Dienstbarkeiten, die der öffentlichen Beurkundung bedürfen.
+- 3. \* über Dienstbarkeiten.
 
 <sup>2</sup> Ausgeschlossen sind alle familienrechtlichen Verträge, Vermögensverträge gemäss Art. 25 des Bundesgesetzes über die eingetragene Partnerschaft gleichgeschlechtlicher Paare (Partnerschaftsgesetz, PartG) vom 18. Juni 2004[^7], Erbverträge und letztwilligen Verfügungen, auch wenn darin über das Eigentum oder beschränkte dingliche Rechte an Liegenschaften verfügt wird. \*
 
@@ -267,7 +267,7 @@ Vorbehalten bleibt die Einrichtung besonderer obligatorischer Fachkurse.
 
 <sup>2</sup> Sie müssen in Original dem Grundbuchamt eingereicht werden, ebenso alle übrigen für das Grundbuchamt bestimmten Belege.
 
-<sup>3</sup> Die Anmeldungen zur Eintragung einer Eigentümer- oder Inhabergült oder eines Eigentümer- oder Inhaberschuldbriefes erfolgen ausschliesslich durch die Urkundspersonen.
+<sup>3</sup> Die Anmeldungen zur Eintragung eines Eigentümer- oder Inhaberschuldbriefes erfolgen ausschliesslich durch die Urkundspersonen. \*
 
 ###### § 39
 
@@ -541,14 +541,18 @@ Bd. 1 S. 668
 | 14.11.2006 | 01.01.2007 | § 47d Abs. 1 | geändert | 2006 S.250 |
 | 11.12.2007 | 01.01.2009 | § 48 Abs. 2 | geändert | 2008 S. 392 |
 | 11.12.2007 | 01.01.2009 | § 48 Abs. 3 | geändert | 2008 S. 392 |
+| 24.05.2011 | 01.01.2012 | § 22 Abs. 1, lit. 3. | geändert | 2011/6-09 |
+| 24.05.2011 | 01.01.2012 | § 38 Abs. 3 | geändert | 2011/6-09 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 28.12.1911 | 01.01.1912 | Erstfassung | Bd. 1 S. 668 |
+| § 22 Abs. 1, lit. 3. | 24.05.2011 | 01.01.2012 | geändert | 2011/6-09 |
 | § 22 Abs. 2 | 14.11.2006 | 01.01.2007 | geändert | 2006 S.249 |
 | § 27 Abs. 1, lit. 1. | 14.11.2006 | 01.01.2007 | geändert | 2006 S.250 |
+| § 38 Abs. 3 | 24.05.2011 | 01.01.2012 | geändert | 2011/6-09 |
 | § 41 Abs. 1 | 14.11.2006 | 01.01.2007 | geändert | 2006 S.250 |
 | Titel 5.1. | 16.03.1993 | 01.07.1993 | geändert | Bd. 14 S. 299 |
 | § 46 | 16.03.1993 | 01.07.1993 | eingefügt | Bd. 14 S. 299 |
