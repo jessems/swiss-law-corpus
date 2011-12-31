@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611.1"
 title: "Rechnungslegungsverordnung"
 lang: "de"
-version: "2008-04-01"
-source: "https://zh.odat.ch/cc/611.1-060.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/611.1-077.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23543"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -40,10 +40,7 @@ Diese Verordnung regelt die Rechnungslegung gemäss §§ 44– 57 CRG sowie die 
 
 <sup>1</sup> Das Regelwerk gemäss § 46 Abs. 2 CRG sind die International Public Sector Accounting Standards (IPSAS).
 
-<sup>2</sup> Soweit die IPSAS keine Regelungen enthalten, werden andere anerkannte Standards oder Teile davon sinngemäss angewandt. Angewendet werden insbesondere:
-
-- a. für Vorsorgeverpflichtungen der Standard Swiss GAAP FER 16,
-- b. für Wertminderungen von Vermögenswerten IAS 36 in Ergänzung zu IPSAS 21.
+<sup>2</sup> Soweit die IPSAS keine Regelungen enthalten, werden andere anerkannte Standards oder Teile davon sinngemäss angewandt.[^3]
 
 <sup>3</sup> Die massgeblichen Standards der Regelwerke werden im Anhang ausgewiesen.
 
@@ -56,7 +53,8 @@ Diese Verordnung regelt die Rechnungslegung gemäss §§ 44– 57 CRG sowie die 
 <sup>1</sup> Die wesentlichen Abweichungen von IPSAS gemäss § 46 Abs. 2 CRG und den Grundsätzen der Rechnungslegung gemäss § 45 CRG sind:
 
 - a. die Einschränkung des Kreises von Behörden und Organisationen, die in der konsolidierten Rechnung zu erfassen sind (§ 54 Abs. 1 CRG),
-- b. die Verbuchung von Einlagen und Entnahmen bei Fonds zur Vorfinanzierung von Investitionen.
+- b. die Verbuchung von Einlagen und Entnahmen bei Fonds zur Vorfinanzierung von Investitionen,
+- c. [^4] die Bilanzierung der Vorsorgeverpflichtungen gemäss Swiss GAAP FER 16 sowie der Verzicht auf den gemäss IPSAS 25 geforderten Ausweis von anderen langfristig fälligen Leistungen an Arbeitnehmerinnen und Arbeitnehmer mit anwartschaftlichem Charakter.
 
 <sup>2</sup> Der Anhang weist alle Abweichungen von IPSAS aus.
 
@@ -84,7 +82,7 @@ Die Finanzdirektion verfolgt die Entwicklung der IPSAS und beantragt dem Regieru
 
 ###### § 8 Wertberichtigungen
 
-<sup>1</sup> Wertberichtigungen sind Abzugsposten von Aktiven für eingetretene oder absehbare Entwertungen auf Grund vergangener Entwicklungen oder Ereignisse.
+<sup>1</sup> Wertberichtigungen sind Abzugsposten von Aktiven für eingetretene oder absehbare Entwertungen aufgrund vergangener Entwicklungen oder Ereignisse.
 
 <sup>2</sup> Sie werden grundsätzlich einzeln ermittelt. Pauschale Wertberichtigungen sind zulässig, wenn solide Erfahrungswerte vorliegen.
 
@@ -123,13 +121,7 @@ Kulturgüter sowie Bio- und Geotope gelten als Verwaltungsvermögen.
 
 <sup>2</sup> Rückstellungen für personalrechtliche Ansprüche werden ungeachtet ihrer Höhe gebildet.
 
-###### § 14 Vorsorgeverpflichtungen
-
-<sup>1</sup> Fehlbeträge oder Überdeckungen aus der beruflichen Vorsorge entsprechen dem Saldo aus dem Deckungskapital der anwartschaftlichen Ansprüche und dem zu Marktwerten bewerteten Vermögen der Vorsorgeeinrichtungen.
-
-<sup>2</sup> Fehlbeträge werden als Rückstellungen bilanziert.
-
-<sup>3</sup> Überdeckungen werden aktiviert, wenn deren Verwendung durch den Kanton in absehbarer Zeit wahrscheinlich ist.
+###### § 14[^5]
 
 ###### § 15 Fonds
 
@@ -173,11 +165,11 @@ Kulturgüter sowie Bio- und Geotope gelten als Verwaltungsvermögen.
 
 <sup>2</sup> Die zu veranlagenden und in der Jahresrechnung n auszuweisenden Staatssteuern setzen sich zusammen aus:
 
-- a. den im Jahr n den natürlichen und juristischen Personen für die Steuerperiode n in Rechnung gestellten Steuern;
+- a. den im Jahr n den natürlichen und juristischen Personen für die Steuerperiode n in Rechnung gestellten Steuern,
 - b. den in den Jahren n+1 bis n+4 zu erwartenden Nach- und Rückträgen für die Steuerperiode
-- n. Bei der Schätzung dieser Nach- und Rückträge ist in der Regel auf den Durchschnitt der tatsächlichen Nach- und Rückträge in den Jahren n–7 bis n abzustellen;
-- c. der Differenz zwischen den in der Jahresrechnung n–4 berücksichtigten Nach- und Rückträgen für die Steuerperiode n–4 und den tatsächlichen Nach- und Rückträgen für die Steuerperiode n–4 in den Jahren n–3 bis n;
-- d. den tatsächlichen Nach- und Rückträgen für Steuerperioden vor dem Jahr n–4.
+- n. Bei der Schätzung dieser Nach- und Rückträge ist in der Regel auf den Durchschnitt der tatsächlichen Nach- und Rückträge in den Jahren n–7 bis n abzustellen,
+- c. der Differenz zwischen den in der Jahresrechnung n–4 berücksichtigten Nach- und Rückträgen für die Steuerperiode n–4 und den tatsächlichen Nach- und Rückträgen für die Steuerperiode n–4 in den Jahren n–3 bis n,
+- d. den tatsächlichen Nach- und Rückträgen für Steuerperioden vor dem Jahr n–4,
 - e. den im Jahr n in Rechnung gestellten Nachsteuern und Bussen.
 
 <sup>3</sup> Die in der Jahresrechnung n vorgenommene Schätzung der Nach- und Rückträge aus den zu veranlagenden Staatssteuern für die Steuerperiode n in den Jahren n+1 bis n+4 kann schon vor dem Rechnungsjahr n+4 korrigiert werden.
@@ -203,9 +195,9 @@ Zur Ermittlung des Geldflusses aus betrieblicher Tätigkeit wird das Jahresergeb
 
 ### D. Anhang
 
-###### § 23 Inhalt
+###### § 23[^3] Inhalt
 
-Zusätzliche Angaben für die Beurteilung der Vermögens-, Finanz- und Ertragslage gemäss § 53 lit. d CRG sind insbesondere:
+<sup>1</sup> Zusätzliche Angaben für die Beurteilung der Vermögens-, Finanz- und Ertragslage gemäss § 53 lit. d CRG sind insbesondere:
 
 - a. im Berichtsjahr vorgenommene Änderungen von Bilanzierungs- und Bewertungsgrundsätzen sowie deren Auswirkungen,
 - b. wesentliche rechnungsrelevante Annahmen und Schätzungen,
@@ -214,8 +206,9 @@ Zusätzliche Angaben für die Beurteilung der Vermögens-, Finanz- und Ertragsla
 - e. Eventualforderungen und -verbindlichkeiten,
 - f. finanzielle Zusicherungen,
 - g. wesentliche Ereignisse, die sich nach dem Bilanzstichtag zugetragen haben,
-- h. Informationen über die Direktionen und die Staatskanzlei (Segmentinformation),
-- i. der Ausweis der Vorsorgeverpflichtungen gemäss IPSAS-Standard «Leistungen an Arbeitnehmer».
+- h. Informationen über die Direktionen und die Staatskanzlei (Segmentinformation).
+
+<sup>2</sup> Die zusätzlichen Angaben sind Teil des Anhangs der konsolidierten Rechnung.
 
 ###### § 24 Finanzielle Zusicherungen
 
@@ -253,7 +246,7 @@ Die konsolidierte Rechnung wird nach den gleichen Rechnungslegungsgrundsätzen e
 
 <sup>2</sup> Eine wesentliche Beeinflussung im Sinne von § 54 Abs. 1 lit. c CRG liegt insbesondere vor, wenn der Regierungsrat oder der Kantonsrat durch Festlegung des Budgets, Abnahme der Rechnung, Wahl der obersten Organe oder durch Stimmenmehrheit die Geschicke einer Organisation massgebend mitprägen kann.
 
-<sup>3</sup> Nicht konsolidiert werden Einheiten, die durch den Kanton gemäss § 3 des Staatsbeitragsgesetzes[^3] Subventionen erhalten.
+<sup>3</sup> Nicht konsolidiert werden Einheiten, die durch den Kanton gemäss § 3 des Staatsbeitragsgesetzes[^6] Subventionen erhalten.
 
 <sup>4</sup> Der Regierungsrat legt die zu konsolidierenden Einheiten durch Beschluss fest. Diese werden im Anhang zur konsolidierten Rechnung ausgewiesen.
 
@@ -272,6 +265,10 @@ Die konsolidierte Rechnung wird nach der Methode der Vollkonsolidierung erstellt
 <sup>1</sup> Der Beteiligungsspiegel gemäss § 54 Abs. 3 CRG ist Teil des Anhanges der konsolidierten Rechnung.
 
 <sup>2</sup> Im Beteiligungsspiegel werden alle Kapitalbeteiligungen des Kantons aufgeführt, die nicht konsolidiert werden.
+
+###### § 31a[^4] Vorsorgeverpflichtungen
+
+Die Vorsorgeverpflichtungen nach IPSAS 25 werden im Anhang der konsolidierten Rechnung ausgewiesen und mindestens alle vier Jahre neu berechnet.
 
 ###### § 32 Rechnungsperiode
 
@@ -350,62 +347,56 @@ Die Finanzverwaltung ist insbesondere zuständig für die
 
 # 5. Teil: Schlussbestimmungen
 
-###### § 43 Übergangsbestimmungen
-
-<sup>1</sup> Der Bilanzanpassungsbericht, der dem Kantonsrat mit dem Budgetentwurf 2009 zur Genehmigung vorgelegt wird, beruht auf der nachträglich und rückwirkend nach den Grundsätzen der neuen Rechnungslegung erstellten Bilanz auf den 31. Dezember 2007.
-
-<sup>2</sup> Ergänzungen zum Bilanzanpassungsbericht, die sich aus der nachträglich und rückwirkend nach den Grundsätzen der neuen Rechnungslegung erstellten Bilanz auf den 31. Dezember 2008 ergeben, werden dem Kantonsrat mit dem zweiten Zwischenbericht 2009 zur Genehmigung vorgelegt.
-
-<sup>3</sup> Für die erstmalige Anwendung dieser Verordnung erlässt die Finanzdirektion Weisungen.
-
-<sup>4</sup> Der Gewährleistungsspiegel nach § 54 Abs. 3 CRG wird erstellt, sobald die Vollzugsvorschriften zum Risiko-, Beteiligungs- sowie Staatsbeitragscontrolling gemäss § 7 lit. d–f CRG erlassen sind.
-
-<sup>5</sup> Der Berechnung der durchschnittlichen Nachträge gemäss § 19 Abs. 2 lit. b liegen die Nachträge der Steuerperiode 1999 und späterer Steuerperioden zugrunde, vorbehältlich Korrekturen gemäss § 19 Abs. 3.
-
-<sup>6</sup> Bis spätestens zum Ablauf der Umsetzungsfrist des IPSAS-Standards «Leistungen an Arbeitnehmer» erfolgt der Ausweis der Vorsorgeverpflichtungen gemäss § 23 lit. i nach IAS 19.
-
-<sup>7</sup> Die Rechnung 2008 wird nach bisherigem Recht abgelegt.
+###### § 43[^5]
 
 ###### § 44 Inkrafttreten
 
-Die Verordnung tritt nach der Genehmigung der §§ 3–5 durch den Kantonsrat[^4] zusammen mit dem Gesetz über Controlling und Rechnungslegung (CRG) in Kraft[^5].
+Die Verordnung tritt nach der Genehmigung der §§ 3–5 durch den Kantonsrat[^7] zusammen mit dem Gesetz über Controlling und Rechnungslegung (CRG) in Kraft[^8].
 
-# Anhang
+# Anhang[^3]
 
-# Liste der massgeblichen Standards und Abweichungen <sup>1</sup>
+# Liste der massgeblichen Standards und Abweichungen[^1]
 
-- 1. IPSAS 1, Presentation of Financial Statements (Darstellung der Jahresrechnung), Stand Mai 2000. Abweichung zu IPSAS 1, § 6: Einlagen in und Entnahmen aus Fonds zur Vorfinanzierung von Investitionen erfolgen abweichend vom Grundsatz der Periodengerechtigkeit.
+- 1. IPSAS 1, Presentation of Financial Statements (Darstellung des Abschlusses), Stand Dezember 2006. Abweichung zu IPSAS 1, § 7: Einlagen in und Entnahmen aus Fonds zur Vorfinanzierung von Investitionen erfolgen abweichend vom Grundsatz der Periodengerechtigkeit.
 - 2. IPSAS 2, Cash Flow Statements (Geldflussrechnung), Stand Mai 2000.
-- 3. IPSAS 3, Net Surplus or Deficit for the Period, Fundamental Errors and Changes in Accounting Policies (Jahresergebnis, grundlegende Fehler, Änderungen der Bilanzierungs- und Bewertungsmethoden), Stand Mai 2000.
-- 4. IPSAS 4, The Effects of Changes in Foreign Exchange Rates (Auswirkungen von Änderungen der Wechselkurse), Stand Mai 2000.
+- 3. IPSAS 3, Accounting Policies, Changes in Accounting Estimates and Errors (Bilanzierungs- und Bewertungsmethoden, Änderungen von Schätzungen und Fehler), Stand Dezember 2006.
+- 4. IPSAS 4, The Effects of Changes in Foreign Exchange Rates (Auswirkungen von Änderungen der Wechselkurse), Stand April 2008.
 - 5. IPSAS 5, Borrowing Costs (Fremdkapitalkosten), Stand Mai 2000.
-- 6. IPSAS 6, Consolidated Financial Statements and Accounting for Controlled Entities (Konzernrechnung und Einbezug von beherrschten Einheiten), Stand Mai 2000. Allgemeine Abweichung: Der Anhang der konsolidierten Rechnung enthält nicht alle von IPSAS 6 verlangten Offenlegungen. Abweichung zu IPSAS 6, § 22: Die zu konsolidierenden Einheiten werden gemäss den Kriterien in § 54 CRG und § 28 dieser Verordnung festgelegt.
-- 7. IPSAS 7, Accounting for Investments in Associates (Rechnungslegung von Anteilen an assoziierten Organisationen), Stand Mai 2000. Abweichung zu IPSAS 7, § 18: In der konsolidierten Rechnung erfolgt die Bewertung zu Anschaffungs- oder Marktwerten.
-- 8. IPSAS 8, Financial Reporting of Interests in Joint Ventures (Rechnungslegung von Beteiligungen an Gemeinschaftsunternehmen [Joint Ventures]), Stand Mai 2000.
+- 6. IPSAS 6, Consolidated and Separate Financial Statements (Konsolidierte und Einzelabschlüsse), Stand Dezember 2006. Abweichung zu IPSAS 6, §§ 21 und 22: Die zu konsolidierenden Einheiten werden gemäss den Kriterien in § 54 CRG und § 28 dieser Verordnung festgelegt.
+- 7. IPSAS 7, Investments in Associates (Anteile an assoziierten Einheiten), Stand Dezember 2006. Abweichung zu IPSAS 7, § 19: In der konsolidierten Rechnung erfolgt die Bewertung zu Anschaffungs- oder Marktwerten.
+- 8. IPSAS 8, Interests in Joint Ventures (Anteile an Joint Ventures), Stand Dezember 2006.
 - 9. IPSAS 9, Revenue from Exchange Transactions (Ertrag aus Transaktionen mit zurechenbarer Gegenleistung [Lieferungen und Leistungen]), Stand Juli 2001.
-- 10. IPSAS 10, Financial Reporting in Hyperinflationary Economies (Rechnungslegung in hyperinflationären Volkswirtschaften), Stand Juli 2001.
+- 10. IPSAS 10, Financial Reporting in Hyperinflationary Economies (Rechnungslegung in Hochinflationsländern), Stand Juli 2001.
 - 11. IPSAS 11, Construction Contracts (Bau- und Fertigungsaufträge), Stand Juli 2001.
-- 12. IPSAS 12, Inventories (Vorräte), Stand Juli 2001.
-- 13. IPSAS 13, Leases (Leasing), Stand Dezember 2001.
-- 14. IPSAS 14, Events after the Reporting Date (Ereignisse nach dem Bilanzstichtag), Stand Dezember 2001.
+- 12. IPSAS 12, Inventories (Vorräte), Stand Dezember 2006.
+- 13. IPSAS 13, Leases (Leasingverhältnisse), Stand Dezember 2006.
+- 14. IPSAS 14, Events after the Reporting Date (Ereignisse nach dem Abschlussstichtag), Stand Dezember 2006.
 - 15. IPSAS 15, Financial Instruments: Disclosure and Presentation (Finanzinstrumente: Offenlegung und Darstellung), Stand Dezember 2001.
-- 16. IPSAS 16, Investment Property (Renditeliegenschaften), Stand Dezember 2001.
-- 17. IPSAS 17, Property, Plant and Equipment (Sachanlagen), Stand Dezember 2001.
+- 16. IPSAS 16, Investment Property (Als Finanzinvestition gehaltene Immobilien), Stand Dezember 2006.
+- 17. IPSAS 17, Property, Plant and Equipment (Sachanlagen), Stand Dezember 2006.
 - 18. IPSAS 18, Segment Reporting (Segmentberichterstattung), Stand Juni 2000.
-- 19. IPSAS 19, Provisions, Contingent Liabilities and Contingent Assets (Rückstellungen, Eventualverbindlichkeiten und Eventualaktiven), Stand Oktober 2002.
-- 20. IPSAS 20, Related Party Disclosures (nahe stehende Personen und Einheiten), Stand Oktober 2002.
-- 21. IPSAS 21, Impairment of Non-Cash-Generating Assets (Wertminderung von nicht Einnahmen generierenden Vermögenswerten), Stand Dezember 2004.
-- 22. IPSAS 23, Revenue from Non-Exchange Transactions, Taxes and Transfers (Erträge von Transaktionen ohne Gegenleistung), Stand Dezember 2006.
-- 23. IPSAS 24, Presentation of Budget Information in Financial Statements (Budgetvergleiche), Stand Dezember 2006.
-- 24. IPSAS ED 31, Employee Benefits (Leistungen an Arbeitnehmer), Stand Oktober 2006.
-- 25. IAS 19, §§ 48–119, Post employment benefits – defined benefit plans (Auszug aus IAS 19), Stand Dezember 2004.
-- 26. IAS 36, Impairment of Assets (Wertminderung von Vermögenswerten), Stand März 2004.
-- 27. FER 16, Swiss GAAP FER 16, Vorsorgeverpflichtungen.
+- 19. IPSAS 19, Provisions, Contingent Liabilities and Contingent Assets (Rückstellungen, Eventualverbindlichkeiten und Eventualforderungen), Stand Oktober 2002.
+- 20. IPSAS 20, Related Party Disclosures (Angaben über Beziehungen zu nahe stehenden Einheiten und Personen), Stand Oktober 2002.
+- 21. IPSAS 21, Impairment of Non-Cash-Generating Assets (Wertminderung nicht zahlungsmittelgenerierender Vermögenswerte), Stand Dezember 2004.
+- 22. IPSAS 23, Revenue from Non-Exchange Transactions (Taxes and Transfers) (Erträge aus Transaktionen ohne zurechenbare Gegenleistung [Steuern und Transfers]), Stand Dezember 2006.
+- 23. IPSAS 24, Presentation of Budget Information in Financial Statements (Darstellung von Budgetinformationen), Stand Dezember 2006.
+- 24. IPSAS 25, Employee Benefits (Leistungen an Arbeitnehmer), Stand Februar 2008. Allgemeine Abweichungen: Vorsorgeverpflichtungen werden nicht bilanziert, sondern im Anhang ausgewiesen. Die Bilanzierung erfolgt nach Swiss GAAP FER 16. Die Bestimmungen zum Ausweis von langfristig fälligen Leistungen an Arbeitnehmer mit anwartschaftlichem Charakter werden nicht angewendet.
+- 25. IPSAS 26, Impairment of Cash-Generating Assets (Wertminderung zahlungsmittelgenerierender Vermögenswerte), Stand Februar 2008.
+- 26. FER 16, Swiss GAAP FER 16, Vorsorgeverpflichtungen, Stand 2011.
+- 27. [^9] IPSAS 27, Agriculture (Landwirtschaft), Stand Dezember 2009.
+- 28. IPSAS 31, Intangible Assets (Immaterielle Vermögenswerte), Stand Januar 2010.
 
-<sup>1</sup> Die Bezeichnungen werden in der englischen Originalsprache geführt, da keine offizielle deutsche Übersetzung besteht. Die Standards können unter www.ifac.org/publicsector oder bei der Staatskanzlei eingesehen werden.
+## B. Liste der nicht verwendeten Standards[^1]
+
+- 1. IPSAS 22, Disclosure of Information about the General Government Sector (Darstellung von finanzstatistischen Informationen des Sektors Staat), Stand Dezember 2006, kommt nicht zur Anwendung.
 
 [^1]: OS 63, 135; Begründung siehe ABl 2007, 1639.
 [^2]: LS 611.
-[^3]: LS 132.2.
-[^4]: Vom Kantonsrat genehmigt am 10. März 2008.
-[^5]: In Kraft seit 1. April 2008 (OS 63, 134).
+[^3]: Fassung gemäss RRB vom 16. Februar 2011 (OS 66, 845; ABl 2011, 618). In Kraft seit 1. Januar 2012.
+[^4]: Eingefügt durch RRB vom 16. Februar 2011 (OS 66, 845; ABl 2011, 618). In Kraft seit 1. Januar 2012.
+[^5]: Aufgehoben durch RRB vom 16. Februar 2011 (OS 66, 845; ABl 2011, 618). In Kraft seit 1. Januar 2012.
+[^6]: LS 132.2.
+[^7]: Vom Kantonsrat genehmigt am 10. März 2008.
+[^8]: In Kraft seit 1. April 2008 (OS 63, 134).
+[^9]: Fassung gemäss Berichtigung vom 5. Juni 2012 (OS 67, 190). In Kraft seit 1. Januar 2012.
+[^10]: Die Standards können unter www.ifac.org/public-sector oder bei der Staatskanzlei eingesehen werden.
