@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "331.11"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/9930/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/9931/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2748"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. Januar 2011
+1. Januar 2012
 
 331.11
 
@@ -133,7 +133,7 @@ Ramlinsburg
 GS 25.427, SGS 331
 Fassung vom 28. November 2006 (GS 35.1043), in Kraft seit 1. Januar 2007.
 
-86 - 1.1.2011
+88 - 1.1.2012
 
 2
 
@@ -316,7 +316,7 @@ Fassung vom 23. September 2008 (GS 36.779), in Kraft seit 1. Januar 2009.
 Fassung vom 23. September 2008 (GS 36.779), in Kraft seit 1. Januar 2009.
 Fassung vom 20. Oktober 2009 (GS 36.1214), in Kraft seit 21. Oktober 2009.
 
-86 - 1.1.2011
+88 - 1.1.2012
 
 4
 
@@ -411,7 +411,7 @@ nur abziehen, sofern der unselbständige Erwerb höher ist als der selbständige
 
 Fassung vom 23. September 2008 (GS 36.779), in Kraft seit 1. Januar 2009.
 
-86 - 1.1.2011
+88 - 1.1.2012
 
 6
 
@@ -542,7 +542,7 @@ Fragebogen (Formular 15);
 d. Selbständigerwerbende ohne kaufmännische Buchhaltung den amtlichen
 Fragebogen (Formular 15a);
 e. Kollektiv- und Kommanditgesellschaften den amtlichen Fragebogen (Formular 10) mit Einlageblatt;
-86 - 1.1.2011
+88 - 1.1.2012
 
 8
 
@@ -569,7 +569,7 @@ Eigentümer oder Nutzniesser von Liegenschaften, die den Abzug der effektiven
 Kosten im Sinne von § 29 Absatz 2 des Steuergesetzes geltend machen, haben
 der Steuererklärung eine detaillierte Zusammenstellung über die Unterhaltskosten von Gebäuden beizulegen.
 § 11
-Gebühren (§§ 102 Abs. 2 und 106 Abs. 1 StG)
+Gebühren (§§ 102 Abs. 2; 106 Abs. 1 und 139a Abs. 1 StG)1
 1
 Für jede Fristverlängerung, die dem Steuerpflichtigen auf Gesuch hin für die
 Einreichung der Steuerklärung gewährt wird, wird eine Gebühr von 40 Fr. erhoben.
@@ -577,6 +577,9 @@ Einreichung der Steuerklärung gewährt wird, wird eine Gebühr von 40 Fr. erhob
 Für jede Mahnung, die dem Steuerpflichtigen wegen Überschreitung der
 Einreichungs- oder Zahlungsfrist zugestellt werden muss, wird eine Gebühr von
 50 Fr. erhoben.
+3
+Für jede Erstreckung der Zahlungsfrist oder Bewilligung einer Ratenzahlung
+wird eine Gebühr von 40 Fr. erhoben.2
 § 12
 
 Mitwirkung der Gemeinden bei der Steuerveranlagung
@@ -593,17 +596,21 @@ Vermögenswerte in anderen neuartigen Finanzierungsinstrumenten verbrieft
 sind;
 b. deren Veranlagung regelmässig der kantonalen Taxationskommission zu
 unterbreiten ist;
-c. deren Veranlagung wegen besonderer Fragen auf Gesuch des Steuerpflichtigen regelmässig von der kantonalen Steuerverwaltung bearbeitet wird (gemäss W eisung der kantonalen Steuerverwaltung);
+1
+2
+
+Fassung vom 29. November 2011 (GS 37.718), in Kraft seit 1. Januar 2012.
+Ergänzung vom 29. November 2011 (GS 37.718), in Kraft seit 1. Januar 2012.
 
 9
 
 331.11
 
+c. deren Veranlagung wegen besonderer Fragen auf Gesuch des Steuerpflichtigen regelmässig von der kantonalen Steuerverwaltung bearbeitet wird (gemäss W eisung der kantonalen Steuerverwaltung);
 d. die als Haupt- oder Mehrheitsaktionäre von Aktiengesellschaften bzw. Hauptoder Mehrheitsbeteiligte von Gesellschaften mit beschränkter Haftung regelmässig verdeckte Gewinnausschüttungen erhalten;
 e. die aufgrund eines begründeten Gesuches einer selbstveranlagenden Gemeinde der kantonalen Steuerverwaltung zugewiesen werden;
-1
-f. die mit den Steuerveranlagungsarbeiten beauftragt sind oder dem Gemeinderat angehören;
-g.2 die über erhebliches Einkommen oder Vermögen verfügen (gemäss Weisung
+f.1 die mit den Steuerveranlagungsarbeiten beauftragt sind oder dem Gemeinderat angehören;
+g.2 die über erhebliches Einkommen oder Vermögen verfügen (gemäss W eisung
 der Steuerverwaltung).
 3
 
@@ -629,14 +636,12 @@ mitzuteilen.
 8
 Die Steuererklärungen und W ertschriftenverzeichnisse werden dort archiviert,
 wo die Veranlagung vorgenommen wird.
-
 § 13
 Selbstveranlagende Gemeinden (§ 107 Abs. 3 StG)
-1
 Für Gemeinden, die die Unselbständigerwerbenden selbst einschätzen, gelten
 zusätzlich folgende Regelungen:
-a. Strittige interkantonale und internationale Doppelbesteuerungsfälle sind von
-der Steuerverwaltung zu behandeln.
+
+1
 
 1
 2
@@ -644,16 +649,53 @@ der Steuerverwaltung zu behandeln.
 Fassung vom 25. September 2007 (GS 36.292), in Kraft seit 1 Januar 2008.
 Ergänzung vom 25. September 2007 (GS 36.292), in Kraft seit 1 Januar 2008.
 
-86 - 1.1.2011
+88 - 1.1.2012
 
 10
 
 331.11
 
+a. Strittige interkantonale und internationale Doppelbesteuerungsfälle sind von
+der Steuerverwaltung zu behandeln.
 b. Bei Härtefällen im Sinne von § 183 des Steuergesetzes sind die Steuererklärungen mit den Vorakten und einer kurzen Stellungnahme der kantonalen Taxationskommission zum Entscheid zu übergeben.
 c. Schenkungen, die den Gemeinden mit der Steuererklärung oder auf andere
 W eise zur Kenntnis gelangen, sind der kantonalen Steuerverwaltung zu
 melden.
+2
+Für die selbstveranlagenden Gemeinden nimmt die kantonale Steuerverwaltung
+folgende Aufgaben wahr:
+a. Sicherstellung einer einheitlichen Veranlagungspraxis.
+b. Überwachung der Einhaltung der qualitativen und quantitativen Zielvorgaben.
+c. Aus- und W eiterbildung des Veranlagungspersonals.
+d. Bearbeitung von Einsprachen unter Anhörung des Veranlagungspersonals.
+
+§ 141
+Vergütung für Veranlagung (§ 107a StG)
+Die Vergütung gemäss § 107a des Steuergesetzes für die Einschätzung der
+Unselbständigerwerbenden und Nichterwerbstätigen beträgt 30 Fr. pro veranlagten Steuerpflichtigen und Veranlagungsperiode und gilt für die Bearbeitung
+der Steuererklärungen der Steuerperioden 2011 und 2012.
+§ 15
+
+Katasterschätzung, Zonenkategorien, Ertragswertlimiten (§ 121
+Abs. 4 StG)
+1
+Die aufgrund des statistischen Zahlenmaterials der Jahre 1946 bis 1965 ermittelten Ertragswertlimiten für landwirtschaftlich genutzten Grund und Boden
+werden in folgende Zonenkategorien eingeteilt:
+a. Zone 1 (Markzone); umfassend die Gemeinden Allschwil, Aesch, Arisdorf,
+Arlesheim, Augst, Biel-Benken, Binningen, Birsfelden, Böckten, Bottmingen,
+Ettingen, Frenkendorf, Füllinsdorf, Gelterkinden, Itingen, Lausen, Liestal,
+Münchenstein, Muttenz, Oberwil, Pfeffingen, Pratteln, Reinach, Schönenbuch, Sissach und Therwil;
+b. Zone 2 (Übergangszone); umfassend die Gemeinden Bubendorf, Buckten,
+Buus, Diegten, Diepflingen, Giebenach, Hersberg, Hölstein, Läufelfingen,
+Maisprach, Niederdorf, Nusshof, Oberdorf, Ormalingen, Rickenbach, Rümlingen, Seltisberg, Tecknau, Tenniken, Thürnen, W aldenburg, W intersingen,
+Ziefen und Zunzgen;
+c. Zone 3 (Landzone); umfassend die Gemeinden Anwil, Arboldswil, Bennwil,
+Bretzwil, Eptingen, Häfelfingen, Hemmiken, Känerkinden, Kilchberg, Lampenberg, Langenbruck, Lauwil, Liedertswil, Lupsingen, Oltingen, Ramlinsburg,
+Reigoldswil, Rothenfluh, Rünenberg, Titterten, W enslingen, W ittinsburg und
+Zeglingen.
+2
+
+1
 
 11
 
@@ -661,7 +703,6 @@ Zone 1
 Zone 2
 Zone 3
 
-331.11
 Land im
 Dorfgebiet
 Rp.
@@ -692,44 +733,6 @@ Weiden
 5–10
 
 Rp.
-
-2
-
-Für die selbstveranlagenden Gemeinden nimmt die kantonale Steuerverwaltung
-folgende Aufgaben wahr:
-a. Sicherstellung einer einheitlichen Veranlagungspraxis.
-b. Überwachung der Einhaltung der qualitativen und quantitativen Zielvorgaben.
-c. Aus- und W eiterbildung des Veranlagungspersonals.
-d. Bearbeitung von Einsprachen unter Anhörung des Veranlagungspersonals.
-
-§ 141
-Vergütung für Veranlagung (§ 107a StG)
-Die Vergütung gemäss § 107a des Steuergesetzes für die Einschätzung der
-Unselbständigerwerbenden und Nichterwerbstätigen beträgt 30 Fr. pro veranlagten Steuerpflichtigen und Veranlagungsperiode und gilt für die Bearbeitung
-der Steuererklärungen der Steuerperioden 2009 und 2010.
-
-§ 15
-
-Katasterschätzung, Zonenkategorien, Ertragswertlimiten (§ 121
-Abs. 4 StG)
-1
-Die aufgrund des statistischen Zahlenmaterials der Jahre 1946 bis 1965 ermittelten Ertragswertlimiten für landwirtschaftlich genutzten Grund und Boden
-werden in folgende Zonenkategorien eingeteilt:
-a. Zone 1 (Markzone); umfassend die Gemeinden Allschwil, Aesch, Arisdorf,
-Arlesheim, Augst, Biel-Benken, Binningen, Birsfelden, Böckten, Bottmingen,
-Ettingen, Frenkendorf, Füllinsdorf, Gelterkinden, Itingen, Lausen, Liestal,
-Münchenstein, Muttenz, Oberwil, Pfeffingen, Pratteln, Reinach, Schönenbuch, Sissach und Therwil;
-b. Zone 2 (Übergangszone); umfassend die Gemeinden Bubendorf, Buckten,
-Buus, Diegten, Diepflingen, Giebenach, Hersberg, Hölstein, Läufelfingen,
-Maisprach, Niederdorf, Nusshof, Oberdorf, Ormalingen, Rickenbach, Rümlingen, Seltisberg, Tecknau, Tenniken, Thürnen, W aldenburg, W intersingen,
-Ziefen und Zunzgen;
-c. Zone 3 (Landzone); umfassend die Gemeinden Anwil, Arboldswil, Bennwil,
-Bretzwil, Eptingen, Häfelfingen, Hemmiken, Känerkinden, Kilchberg, Lampenberg, Langenbruck, Lauwil, Liedertswil, Lupsingen, Oltingen, Ramlinsburg,
-Reigoldswil, Rothenfluh, Rünenberg, Titterten, W enslingen, W ittinsburg und
-Zeglingen.
-2
-
-1
 
 § 16
 Katasterschätzung, Wertschriften (§ 121 Abs. 4 StG)
@@ -767,9 +770,11 @@ Sodann ist folgenden Faktoren, soweit sie für den Betrieb, welchem das Schätzu
 Abzüge von höchstens je 15% Rechnung zu tragen:
 
 In den genannten Zonen gelten folgende Ertragswertlimiten:
-Fassung vom 1. Dezember 2009 (GS 36.1276), in Kraft seit 1. Januar 2010.
+Fassung vom 6. Dezember 2011 (GS 37.724), in Kraft seit 1. Januar 2012.
 
-86 - 1.1.2011
+331.11
+
+88 - 1.1.2012
 
 12
 a.
@@ -887,15 +892,15 @@ Für die nach dem 1. Januar 1983 erstellten Neubauten gelten in allen Gemeinden 
 § 191
 Vergütungs- und Verzugszins (§§ 135a und 135b StG)
 1
-Der Vergütungszins für das Kalenderjahr 2011 beträgt 0.6%.
+Der Vergütungszins für das Kalenderjahr 2012 beträgt 0.5%.
 2
-Der Verzugszins für das Kalenderjahr 2011 beträgt 5.0%.
+Der Verzugszins für das Kalenderjahr 2012 beträgt 5.0%.
 1
 2
 
 1
 
-Fassung vom 30. November 2010 (GS 37.272), in Kraft seit 1. Januar 2011.
+Fassung vom 25. Oktober 2011 (GS 37.659), in Kraft seit 1. Januar 2012.
 
 331.11
 
@@ -914,4 +919,4 @@ Gebäudearten
 Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
 GS 25.585, SGS 331.11
 
-86 - 1.1.2011
+88 - 1.1.2012
