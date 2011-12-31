@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "741.011"
 title: "Verordnung zum Bundesgesetz über den Strassenverkehr"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/74184/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/74186/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14689"
 format: "pdf"
 ---
@@ -244,29 +244,24 @@ Die Entfernung ist dem Halter oder der Halterin sobald als möglich mitzuteilen.
 3 Die Kosten für die Wegschaffung und Unterbringung sind vom
 Halter oder von der Halterin zu tragen.
 § 8
-1 Motorfahrräder werden in der Regel alle zwei Jahre einer Nach- Prüfung der
-kontrolle unterzogen, bei der die Übereinstimmung mit den gesetz- Motorfahrräder
-lichen Vorschriften geprüft wird.
-2 Der Umfang der Kontrolle wird vom Strassenverkehrs- und Schiff12)
-fahrtsamt
-festgelegt.
-3
-Die Prüfung kann privaten Fachleuten übertragen werden.
+
+14)
+
 § 9
 1 Der Fahrlehrer oder die Fahrlehrerin kann an der praktischen Führerprüfung
+Führerprüfung des Schülers oder der Schülerin teilnehmen.
+2 Muss die Prüfung wiederholt werden, so kann der Fahrschüler
+oder die Fahrschülerin verlangen, dass Prüfung von einem anderen Sachverständigen abgenommen wird.
+
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2012
 
 5
 
 741.011
 
 Kantonale Strassenverkehrsverordnung
-Führerprüfung des Schülers oder der Schülerin teilnehmen.
-Muss die Prüfung wiederholt werden, so kann der Fahrschüler
-oder die Fahrschülerin verlangen, dass Prüfung von einem anderen Sachverständigen abgenommen wird.
-2
 
 Strafbestimmung
 
@@ -290,9 +285,7 @@ b) § 9 der Verordnung betreffend den Vollzug des Strassengesetzes vom 18. Febru
 zember 1980 .
 § 12
 1 Diese Verordnung tritt am 1. August 1992 in Kraft.
-11)
-2
-Sie ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
+2 Sie ist im Amtsblatt zu veröffentlichen 11) und in die kantonale Gesetzessammlung aufzunehmen.
 Fussnoten:
 1)
 2)
@@ -303,8 +296,8 @@ Fussnoten:
 9)
 10)
 11)
-12)
 13)
+14)
 
 6
 
@@ -319,7 +312,9 @@ Eingefügt durch RRB vom 3. Januar 1995, in Kraft getreten am 1.
 März 1995 (Amtsblatt 1995, S. 127).
 SHR 725.101.
 Amtsblatt 1992, S. 801.
-Fassung gemäss V vom 3. Januar 2001, in Kraft getreten am 1. Januar 2001 (Amtsblatt 2001, S. 68).
 Fassung gemäss RRB vom 21. Dezember 2010, in Kraft getreten
 am 1. Januar 2011 (Amtsblatt 2010, S. 1881).
+Aufgehoben durch RRB vom 20. Dezember 2011, in Kraft getreten
+am 1. Januar 2012 (Amtsblatt 2011, S. 1796).
+
 Schaffhauser Rechtsbuch 1997
