@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "521.10"
 title: "Règlement d'exécution de la loi d'application de la législation fédérale sur la protection de la population et sur la protection civile"
 lang: "fr"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/54019/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/54021/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10159"
 format: "pdf"
 ---
@@ -15,13 +15,12 @@ mai
 2005
 
 Règlement d'exécution
-de la loi d'application de la législation fédérale
-sur la protection de la population
-et sur la protection civile
+de la loi d'application de la législation fédérale sur la
+protection de la population et sur la protection civile
 
 Etat au
 er
-1 mars 2010
+1 janvier 2012
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi d'application de la législation fédérale sur la protection de la population
@@ -70,6 +69,7 @@ extraordinaires
 Art. 5 On entend par situation extraordinaire une situation qui découle d'une
 menace ou d'une action illicite mettant en danger la souveraineté, les
 institutions démocratiques ou la survie de tout ou partie de la population.
+
 o
 
 FO 2005 N 40
@@ -797,38 +797,40 @@ subventions en
 cas de
 désaffectation
 
+10
+
 Art. 58 En cas de désaffectation d'un ouvrage de protection (art. 49 LPPCi et
 29 OPCi), le canton exige la restitution des subventions cantonales versées,
 selon les mêmes critères retenus par la Confédération.
 
+521.10
 Section 7: Contribution de remplacement
 Principe
 
-10
+Art. 595) 1Le montant de la contribution de remplacement est de 800 francs
+par place protégée.
+2La
 
-Art. 59 Le montant de la contribution de remplacement est encaissé par la
-commune avant le début des travaux.
-
-521.10
-Obligations des
+contribution de remplacement est encaissée par le canton dès la
+délivrance du permis de construire.
+Obligations du
+canton et des
 communes
 
-Art. 60 1Les communes sont tenues de gérer un compte exclusivement libellé
-et réservé à l'encaissement des contributions de remplacement.
-2
+Art. 606) 1Le canton est tenu de gérer un compte exclusivement libellé et
+réservé à l'encaissement des contributions de remplacement.
+2Les
 
-Le service contrôle chaque année l'encaissement des contributions de
-remplacement et l'état du compte.
-3
-
-Les communes doivent obtenir l'autorisation du service avant d'utiliser les
-contributions de remplacement selon l'article 33 de la loi cantonale.
-Utilisation spéciale Art. 61
+communes doivent obtenir l'autorisation du service avant d'utiliser les
+contributions de remplacement encaissées jusqu'au 31 décembre 2011 selon
+l'article 33 de la loi cantonale.
+Utilisation spéciale Art. 617)
 
 Lorsque les exigences mentionnées à l'article 33 de la loi cantonale
 sont satisfaites, le service est compétent pour autoriser les communes à
-utiliser la contribution de remplacement pour s'acquitter de la quote-part
-annuelle par habitant selon article 36 de la loi cantonale.
+utiliser la contribution de remplacement encaissée jusqu'au 31 décembre 2011
+pour s'acquitter de la quote-part annuelle par habitant selon l'article 36 de la loi
+cantonale.
 
 Exécution par
 équivalent
@@ -851,7 +853,7 @@ temps que la demande de sanction préalable ou définitive.
 Le Conseil communal transmet le dossier au service de l'aménagement du
 territoire ainsi que son préavis, dans les délais et selon la procédure définie
 par le règlement d'exécution de la loi sur les constructions, du 16 octobre
-19965).
+19968).
 3
 
 Le service de l'aménagement du territoire se charge de mettre le dossier en
@@ -870,6 +872,24 @@ remplacement
 Art. 64 1La demande de dispense de construction d'abris doit être adressée
 au Conseil communal en même temps que la demande de sanction préalable
 ou définitive.
+
+5)
+6)
+7)
+8)
+
+er
+
+Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 janvier 2012
+er
+Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 janvier 2012
+er
+Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 janvier 2012
+RSN 720.1
+
+11
+
+521.10
 2
 
 Le Conseil communal transmet le dossier au service de l'aménagement du
@@ -885,19 +905,11 @@ constructions, du 16 octobre 1996.
 Lorsque le département accorde une dispense de construction d'abris, il fixe
 dans la même décision le montant de la contribution de remplacement due par
 le propriétaire.
-
-5)
-
-RSN 720.1
-
-11
-
-521.10
 Communes
 autonomes
 
 Art. 65 Pour les communes qui disposent de moyens de contrôle suffisants
-au sens de la loi cantonale sur les constructions, du 25 mars 19966), leur
+au sens de la loi cantonale sur les constructions, du 25 mars 19969), leur
 service d'urbanisme agit en lieu et place du service de l'aménagement du
 territoire.
 
@@ -905,7 +917,7 @@ Emoluments
 
 Art. 66 1Le service fixe les émoluments dus dans le cas prévu à l'article 64 du
 présent règlement, conformément à l'article 3 de l'arrêté d'exécution de la loi
-concernant les émoluments, du 7 janvier 19217).
+concernant les émoluments, du 7 janvier 192110).
 2
 
 Les contrôles subséquents de conformité des abris privés sont aussi sujets à
@@ -945,6 +957,16 @@ absorber les fluctuations financières annuelles générées par les frais
 d'investissement.
 
 Section 10: Fonctions professionnelles
+
+9)
+10)
+
+12
+
+RSN 720.0
+RSN 152.150.10
+
+521.10
 Principe
 
 Art. 72 En établissant leur budget, les commissions de gestion et les comités
@@ -964,15 +986,6 @@ calquée sur l'échelle des traitements du personnel de l'Etat.
 
 Les OPC ne peuvent engager du personnel professionnel supplémentaire
 sans l'accord du département.
-6)
-7)
-
-12
-
-RSN 720.0
-RSN 152.150.10
-
-521.10
 Cahier des
 charges
 
@@ -994,13 +1007,13 @@ abrogées
 
 Art. 77 Sont abrogés dès l'entrée en vigueur du présent arrêté:
 a) l'arrêté d'application de la loi d'exécution de la législation fédérale sur la
-protection civile, du 22 janvier 19978);
+protection civile, du 22 janvier 199711);
 b) l'arrêté concernant le regroupement des communes et les formations
 d'intervention de la protection civile en cas d'urgence, du 14 décembre
-19989);
+199812);
 c) l'arrêté relatif à la création d'une organisation d'intervention et de conduite
 en cas de catastrophe et dans des situations extraordinaires, du 30
-novembre 199810).
+novembre 199813).
 
 Entrée en vigueur
 et publication
@@ -1013,13 +1026,13 @@ chargé de l'application du présent règlement, qui entre en vigueur le 1er jui
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-8)
+11)
 
 FO 1997 N° 8
 FO 1998 N° 97
-10)
+13)
 FO 1998 N° 93
-9)
+12)
 
 13
 
@@ -1083,6 +1096,7 @@ Section 1
 
 Organisation de protection civile (OPC)
 Divisions territoriales .........................................
+Domaines d'activité ...........................................
 
 14
 
@@ -1127,9 +1141,9 @@ Section 3
 23
 
 24
+25
 
 521.10
-Domaines d'activité ...........................................
 Missions
 a) en général ....................................................
 b) en particulier ................................................
@@ -1141,9 +1155,6 @@ c) commissions de gestion ou comités directeurs
 .....................................................................
 Section 2
 
-32
-33
-34
 35
 36
 37
@@ -1172,7 +1183,9 @@ Gestion du matériel ..........................................
 
 Section 6
 
-31
+32
+33
+34
 
 Instruction
 Organisation de cours .......................................
@@ -1188,8 +1201,7 @@ Restriction générale ..........................................
 
 Section 5
 
-29
-30
+31
 
 Convocation en cas de catastrophe ou d'urgence
 et autres interventions
@@ -1205,9 +1217,8 @@ Jours de service ...............................................
 
 Section 4
 
-26
-27
-28
+29
+30
 
 Personnel de la protection civile
 Volontariat
@@ -1223,7 +1234,9 @@ Tenue des contrôles .........................................
 
 Section 3
 
-25
+26
+27
+28
 
 55
 
@@ -1244,7 +1257,7 @@ Section 7
 
 Contribution de remplacement
 Principe ............................................................
-Obligations des communes ...............................
+Obligations du canton et des communes ..........
 Utilisation spéciale ............................................
 Exécution par équivalent ..................................
 
