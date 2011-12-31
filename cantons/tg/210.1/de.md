@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "210.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/92958/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/92959/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18525"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ Vormundschaftsbehörde
 
 Kraft gesetzt auf den 1. Januar 2000.
 
-1/2011
+1/2012
 
 1
 
@@ -105,7 +105,7 @@ Kraft gesetzt auf den 1. Oktober 2003.
 
 2
 
-1/2011
+1/2012
 
 EG ZGB
 
@@ -155,7 +155,7 @@ Kraft gesetzt auf den 1. Januar 2000.
 
 Kraft gesetzt auf den 1. Oktober 2003.
 
-1/2011
+1/2012
 
 3
 
@@ -211,7 +211,7 @@ in Kraft gesetzt auf den 1. Januar 2011.
 
 4
 
-1/2011
+1/2012
 
 EG ZGB
 
@@ -263,7 +263,7 @@ in Kraft gesetzt auf den 1. Januar 2011.
 
 Kraft gesetzt auf den 1. Oktober 2003.
 
-1/2011
+1/2012
 
 5
 
@@ -317,7 +317,7 @@ Kraft gesetzt auf den 1. Januar 2000.
 
 6
 
-1/2011
+1/2012
 
 EG ZGB
 
@@ -374,7 +374,7 @@ Sicherheit zuständig.
 6) SR 291
 5) Gemäss
 
-1/2011
+1/2012
 
 7
 
@@ -430,7 +430,7 @@ Kraft gesetzt auf den 1. Oktober 2003.
 
 8
 
-1/2011
+1/2012
 
 EG ZGB
 
@@ -484,7 +484,7 @@ Substituten
 
 2000, in Kraft gesetzt auf den 1. Januar 2001.
 
-1/2011
+1/2012
 
 9
 
@@ -539,7 +539,7 @@ Kraft gesetzt auf den 1. Juni 2005.
 
 10
 
-1/2011
+1/2012
 
 EG ZGB
 
@@ -579,7 +579,7 @@ mitzuteilen. Ist der Beizug von Hilfspersonen oder Sachverständigen
 nötig, haben diese die Urkunde mitzuunterzeichnen und zu bestätigen,
 dass die Übermittlung des Inhaltes der Urkunde an den Behinderten sorgfältig und vollständig erfolgt ist.
 
-1/2011
+1/2012
 
 Vorverfahren
 
@@ -644,7 +644,7 @@ Durch die amtliche Beglaubigung wird mit einem entsprechenden Vermerk die Echthe
 Übereinstimmung einer Kopie, eines Auszuges oder einer Abschrift mit
 dem Original bescheinigt.
 
-1/2011
+1/2012
 
 EG ZGB
 
@@ -697,7 +697,7 @@ gemäss G über das Elektrizitätswerk des Kantons Thurgau vom
 3) SR 210
 2) Fassung
 
-1/2011
+1/2012
 
 13
 
@@ -750,7 +750,7 @@ Absatz 3 ZGB 1). Die Bestimmungen des Obligationenrechtes 2) sind sinngemäss an
 
 14
 
-1/2011
+1/2012
 
 210.1
 
@@ -794,7 +794,7 @@ Abfindungsvertrag
 
 1) SR 210
 
-1/2011
+1/2012
 
 15
 
@@ -847,7 +847,7 @@ Kraft gesetzt auf den 1. Januar 2000.
 
 16
 
-1/2011
+1/2012
 
 EG ZGB
 
@@ -902,7 +902,7 @@ Ablehnungsgründe
 
 in Kraft gesetzt auf den 1. Januar 2011.
 
-1/2011
+1/2012
 
 17
 
@@ -960,7 +960,7 @@ zugelassene Arzt zuständig.
 
 18
 
-1/2011
+1/2012
 
 EG ZGB
 
@@ -1017,7 +1017,7 @@ durch G betreffend die Änderung des Gesundheitsgesetzes vom
 in Kraft gesetzt auf den 1. Januar 2011.
 4) SR 210
 
-1/2011
+1/2012
 
 19
 
@@ -1080,7 +1080,7 @@ in Kraft gesetzt auf den 1. Januar 2011.
 
 20
 
-1/2011
+1/2012
 
 EG ZGB
 
@@ -1092,28 +1092,19 @@ Teilungsvorschlag nicht innert einer anzusetzenden Frist schriftlich zugestimmt,
 VII. Sachenrecht
 A. Beschränkungen des Grundeigentums
 § 66 2)
-§ 67
-Der Besitzer eines Grundstückes hat die Durchführung einer amtlichen
-Vermessung sowie Errichtung, Sicherung und Unterhalt amtlicher Vermessungszeichen zu dulden.
-2
-Die für die Vermessung und das Anbringen der Vermessungszeichen
-erforderlichen Arbeiten sind schonend auszuführen; Schäden sind zu vergüten.
-1
-
-Duldung von
-Vermessung und
-Vermessungszeichen
+§ 67 3)
 
 B. Grundpfandrechte
 § 68
 1
-Ein gesetzliches Grundpfandrecht im Sinne von Artikel 836 ZGB 3)
+Ein gesetzliches Grundpfandrecht im Sinne von Artikel 836 ZGB 4)
 besteht ohne Eintragung in das Grundbuch:
 1. für die vom Grundeigentum zu entrichtenden Steuern;
-2. 4) für die Prämien der Gebäudeversicherung des Kantons Thurgau und
+2. 5) für die Prämien der Gebäudeversicherung des Kantons Thurgau und
 die Brandschutzabgaben;
 3. zugunsten der Gemeinden, Gemeindezweckverbände und öffentlichrechtlichen Korporationen für die auf dem Grundeigentum zu entrichtenden Abgaben für öffentliche Anlagen;
 4. für Grundbuchgebühren;
+5. 6) für Ansprüche auf Rückerstattung von Kantonsbeiträgen an landwirtschaftliche Hochbauten;
 
 Gesetzliche
 Grundpfandrechte
@@ -1123,12 +1114,16 @@ Grundpfandrechte
 2000, in Kraft gesetzt auf den 1. Januar 2001.
 durch G vom 15. Dezember 1993, vom Bund genehmigt am
 27. Januar 1994.
-3) SR 210
-4) Fassung gemäss G vom 9. April 2003, vom Bund genehmigt am 2. Juli 2003, in
+3) Fassung gemäss G über die Geoinformation vom 29. Juni 2011, in Kraft gesetzt
+auf den 1. Januar 2012.
+4) SR 210
+5) Fassung gemäss G vom 9. April 2003, vom Bund genehmigt am 2. Juli 2003, in
 Kraft gesetzt auf den 1. Oktober 2003.
+6) Eingefügt durch G vom 15. Dezember 1993, vom Bund genehmigt am
+27. Januar 1994.
 2) Aufgehoben
 
-1/2011
+1/2012
 
 21
 
@@ -1136,12 +1131,11 @@ Kraft gesetzt auf den 1. Oktober 2003.
 
 EG ZGB
 
-5. 1) für Ansprüche auf Rückerstattung von Kantonsbeiträgen an landwirtschaftliche Hochbauten;
-6. 2) für die Kosten des Kantons bei der Sanierung von mit Schadstoffen
+6. 1) für die Kosten des Kantons bei der Sanierung von mit Schadstoffen
 oder Abfällen belasteten Standorten, soweit die Kosten dem Eigentümer des betroffenen Grundstückes überbunden werden können;
-7. 3) für Forderungen des Kantons aus Konzessionen oder Bewilligungen
+7. 2) für Forderungen des Kantons aus Konzessionen oder Bewilligungen
 zur Nutzung öffentlichen Wassers, wenn die Nutzung mit dem betreffenden Grundstück einen engen Zusammenhang aufweist.
-4)2 Das Grundpfandrecht gemäss Absatz 1 Ziffern 1 bis 4 umfasst die fälligen Betreffnisse des laufenden sowie der beiden vorangegangenen Jahre.
+3)2 Das Grundpfandrecht gemäss Absatz 1 Ziffern 1 bis 4 umfasst die fälligen Betreffnisse des laufenden sowie der beiden vorangegangenen Jahre.
 3
 Die gesetzlichen Grundpfandrechte gehen den im Grundbuch eingetragenen Belastungen vor; sie stehen untereinander im gleichen Rang.
 
@@ -1161,29 +1155,31 @@ Führung des
 Grundbuches
 
 § 70
-Mit Ausnahme des Boden- und Untersees sind die nicht im Privateigentum stehenden und die dem öffentlichen Gebrauch dienenden Grundstücke in das Grundbuch aufzunehmen (Artikel 944 Absatz 1 ZGB 5)).
+Mit Ausnahme des Boden- und Untersees sind die nicht im Privateigentum stehenden und die dem öffentlichen Gebrauch dienenden Grundstücke in das Grundbuch aufzunehmen (Artikel 944 Absatz 1 ZGB 4)).
 § 71
 1
 Innerhalb des Grundbuchkreises wird das Grundbuch nach Gemeinden
 oder deren Vermessungswerken geführt.
-1)2 Das Grundbuch kann mit elektronischer Datenverarbeitung geführt
+5)2 Das Grundbuch kann mit elektronischer Datenverarbeitung geführt
 werden.
 
-1) Eingefügt
+1) Fassung gemäss G über die Abfallbewirtschaftung vom 4. Juli 2007, in Kraft
 
-durch G vom 15. Dezember 1993, vom Bund genehmigt am
-27. Januar 1994.
-2) Fassung gemäss G über die Abfallbewirtschaftung vom 4. Juli 2007, in Kraft
 gesetzt auf den 1. Januar 2008.
-3) Fassung gemäss Wassernutzungsgesetz vom 25. August 1999 (721.8), in Kraft
+
+2) Fassung gemäss Wassernutzungsgesetz vom 25. August 1999 (721.8), in Kraft
+
 gesetzt auf den 1. Januar 2000.
-4) Fassung gemäss G vom 15. Dezember 1993, vom Bund genehmigt am
+gemäss G vom 15. Dezember 1993, vom Bund genehmigt am
 27. Januar 1994.
-5) SR 210
+4) SR 210
+5) Eingefügt durch G vom 15. Dezember 1993, vom Bund genehmigt am
+27. Januar 1994.
+3) Fassung
 
 22
 
-1/2011
+1/2012
 
 EG ZGB
 
@@ -1247,7 +1243,7 @@ durch G vom 15. Dezember 1993, vom Bund genehmigt am
 2) SR 210
 3) SR 211.432.1
 
-1/2011
+1/2012
 
 23
 
@@ -1303,7 +1299,7 @@ ihrer Durchführung öffentlich bekanntgemacht werden.
 
 24
 
-1/2011
+1/2012
 
 EG ZGB
 
@@ -1361,7 +1357,7 @@ und Notariate
 Seiten 2510-2513; RRB vom 4. Mai 2004, ABl. 2004, Seiten 1094-1097.
 5) 161.1
 
-1/2011
+1/2012
 
 25
 
@@ -1396,7 +1392,7 @@ Kraft gesetzt auf den 1. Juni 2005.
 
 26
 
-1/2011
+1/2012
 
 210.1
 
@@ -1449,7 +1445,7 @@ Hohentannen
 
 in Kraft gesetzt auf den 1. Januar 2011.
 
-1/2011
+1/2012
 
 27
 
@@ -1510,7 +1506,7 @@ Bussnang
 Wigoltingen
 Amlikon-Bissegg
 
-1/2011
+1/2012
 
 210.1
 
@@ -1562,7 +1558,7 @@ Homburg
 Berlingen
 Mammern
 
-1/2011
+1/2012
 
 29
 
@@ -1593,4 +1589,4 @@ Weinfelden
 
 Weinfelden
 
-1/2011
+1/2012
