@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/818"
 title: "Verordnung vom 14. November 2007 über Sömmerungsbeiträge (Sömmerungsbeitragsverordnung, SöBV)"
 short: "SöBV"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/818/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-818-20110101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/818/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-818-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 910.133
 
 (Sömmerungsbeitragsverordnung, SöBV)
-vom 14. November 2007 (Stand am 1. Januar 2011)
+vom 14. November 2007 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 77 Absätze 2 und 3, 168, 170 Absatz 3 und 177 Absatz 1
@@ -689,16 +689,17 @@ gemässe und unabhängige Kontrolle Gewähr bieten. Die Kontrolltätigkeit der b
 2 Der Kanton oder die Organisation überprüft die vom Bewirtschafter oder von der
 
 Bewirtschafterin eingereichten Angaben, die Beitragsberechtigung und die Einhaltung der Anforderungen.
-3 Der Betreiber der Tierverkehr-Datenbank berechnet die Rindviehbestände vom
+3 Die Betreiberin der Tierverkehrsdatenbank berechnet die Rindviehbestände vom
 
 25. Juli des Beitragsjahres je Sömmerungs-, Hirten- und Gemeinschaftsweidebetrieb
 und stellt die Daten den Kantonen und dem BLW jeweils bis am 15. August des
 Beitragsjahres zu Kontrollzwecken zur Verfügung. Das BLW legt den Inhalt der
-Daten in Zusammenarbeit mit dem Betreiber der Tierverkehr-Datenbank und den
-Kantonen fest.
-4 Für die Kontrolle sind die Bestimmungen der Inspektionskoordinationsverordnung
+Daten in Zusammenarbeit mit der Betreiberin der Tierverkehrsdatenbank und den
+Kantonen fest.7
+4 Die
 
-vom 14. November 20077 massgebend.
+Kontrollfrequenz, die Koordination der Kontrollen und die Erfassung der
+Kontrolldaten richten sich nach der Kontrollkoordinationsverordnung vom 26. Oktober 20118.9
 
 7. Abschnitt: Verwaltungssanktionen und Eröffnung von Verfügungen
 Art. 25
@@ -708,16 +709,6 @@ Kürzung oder Verweigerung der Beiträge
 1 Der Kanton kürzt oder verweigert den Beitrag, wenn der Gesuchsteller oder die
 
 Gesuchstellerin:
-
-7
-8
-9
-10
-11
-12
-
-10
-
 a.
 
 vorsätzlich oder fahrlässig falsche Angaben macht;
@@ -730,35 +721,41 @@ c.
 
 das Beitragsgesuch nicht rechtzeitig einreicht;
 
-d.
-
-die Dokumente über den Tierverkehr nach der TVD-Verordnung vom
-23. November 20058 nicht vorlegen kann;
-
+d.10 die Begleitdokumente nach Artikel 12 der Tierseuchenverordnung vom
+27. Juni 199511 nicht vorlegen kann;
 e.
+
+7
+8
+9
+10
+11
+
+10
 
 die Bestimmungen dieser Verordnung und weitere Auflagen, die ihm oder
 ihr im Zusammenhang mit der Sömmerung auferlegt wurden, nicht oder nur
 teilweise einhält;
 
-f.
-
-landwirtschaftsrelevante Vorschriften des Waldgesetzes vom 4. Oktober
-19919, des Gewässerschutzgesetzes vom 24. Januar 199110, des Umweltschutzgesetzes vom 7. Oktober 198311, des Bundesgesetzes vom 1. Juli
-196612 über den Natur- und Heimatschutz oder des Tierschutzgesetzes vom
+Fassung gemäss Anhang 2 Ziff. II 4 der V vom 26. Okt. 2011 über die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2012 (AS 2011 5453).
 SR 910.15
-SR 916.404
-SR 921.0
-SR 814.20
-SR 814.01
-SR 451
+Fassung gemäss Anhang 2 Ziff. 4 der Kontrollkoordinationsverordnung vom
+26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
+Fassung gemäss Anhang 2 Ziff. II 4 der V vom 26. Okt. 2011 über die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2012 (AS 2011 5453).
+SR 910.401
 
 Sömmerungsbeitragsverordnung
 
 910.133
 
-9. März 197813 nicht einhält und die Nichteinhaltung dieser Vorschriften mit
+f.
+
+landwirtschaftsrelevante Vorschriften des Waldgesetzes vom 4. Oktober
+199112, des Gewässerschutzgesetzes vom 24. Januar 199113, des Umweltschutzgesetzes vom 7. Oktober 198314, des Bundesgesetzes vom 1. Juli
+196615 über den Natur- und Heimatschutz oder des Tierschutzgesetzes vom
+9. März 197816 nicht einhält und die Nichteinhaltung dieser Vorschriften mit
 einem rechtskräftigen Entscheid festgestellt worden sind;
+
 g.
 
 allfällige kantonale oder kommunale Vorschriften für eine nachhaltige Bewirtschaftung verletzt.
@@ -779,6 +776,12 @@ Höhere Gewalt
 teilweise erfüllt werden, so kann der Kanton auf die Kürzung oder Verweigerung der
 Beiträge verzichten.
 2 Als höhere Gewalt gelten insbesondere:
+
+12
+13
+14
+15
+16
 
 a.
 
@@ -814,17 +817,10 @@ h.
 
 der Neuantritt von Sömmerungsflächen im Rahmen einer Alp- oder Güterzusammenlegung.
 
-3 Der Bewirtschafter oder die Bewirtschafterin muss Fälle höherer Gewalt innerhalb
-
-von zehn Tagen nach Bekanntwerden der zuständigen kantonalen Behörde schriftlich melden und der Meldung die entsprechenden Beweise beilegen.
-Art. 27
-
-Eröffnung von Verfügungen
-
-Der Kanton eröffnet dem BLW die Beschwerdeentscheide. Beitragsverfügungen
-stellt er auf Verlangen zu.
-13
-
+SR 921.0
+SR 814.20
+SR 814.01
+SR 451
 [AS 1981 562, 1991 2345, 1995 1469 Art. 59 Ziff. 1, 2003 4181 4803 Anhang Ziff. 3,
 2003 4181, 2006 2197 Anhang Ziff. 45. AS 2008 2965 Art. 43]. Siehe heute: das BG vom
 16. Dez. 2005 (SR 455).
@@ -834,6 +830,16 @@ stellt er auf Verlangen zu.
 910.133
 
 Landwirtschaft
+
+3 Der Bewirtschafter oder die Bewirtschafterin muss Fälle höherer Gewalt innerhalb
+
+von zehn Tagen nach Bekanntwerden der zuständigen kantonalen Behörde schriftlich melden und der Meldung die entsprechenden Beweise beilegen.
+Art. 27
+
+Eröffnung von Verfügungen
+
+Der Kanton eröffnet dem BLW die Beschwerdeentscheide. Beitragsverfügungen
+stellt er auf Verlangen zu.
 
 8. Abschnitt: Schlussbestimmungen
 Art. 28
@@ -849,29 +855,29 @@ Art. 29
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 29. März 200014 über Sömmerungsbeiträge wird aufgehoben.
+Die Verordnung vom 29. März 200017 über Sömmerungsbeiträge wird aufgehoben.
 Art. 30
 
 Änderung bisherigen Rechts
 
-…15
+…18
 Art. 31
 
 Übergangsbestimmung
 
-Der aufgrund der Sömmerungsbeitragsverordnung vom 29. März 200016 festgelegte
+Der aufgrund der Sömmerungsbeitragsverordnung vom 29. März 200019 festgelegte
 Normalbesatz gilt, solange keine Anpassung nach Artikel 9 erfolgt.
-Art. 31a17
+Art. 31a20
 Art. 32
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
-14
-15
-16
 17
+18
+19
+20
 
 12
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/818"
 title: "Ordinanza del 14 novembre 2007 concernente i contributi d'estivazione (Ordinanza sui contributi d'estivazione, OCEst)"
 short: "OCEst"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/818/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-818-20110101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/818/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-818-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente i contributi d’estivazione
 910.133
 
 (Ordinanza sui contributi d’estivazione, OCEst)
-del 14 novembre 2007 (Stato 1° gennaio 2011)
+del 14 novembre 2007 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 77 capoversi 2 e 3, 168, 170 capoverso 3 e 177 capoverso 1
@@ -331,20 +331,20 @@ l’attività di estivazione, il Cantone determina provvisoriamente il carico us
 basandosi sull’effettivo di animali effettivamente estivato. Dopo tre anni, stabilirà il
 carico usuale in modo definitivo tenendo conto del carico medio di animali durante i
 tre anni corrispondenti e della condizione di una gestione sostenibile.
+
+4
+
+Ordinanza sui contributi d’estivazione
+
 Art. 8
+
+910.133
 
 Limitazioni
 
 1 Per la determinazione del carico usuale si considera una durata di estivazione di
 
 180 giorni al massimo.
-
-4
-
-Ordinanza sui contributi d’estivazione
-
-910.133
-
 2 Se la superficie netta di pascolo è inferiore a 50 are per UBGFG, il carico usuale è
 
 corrispondentemente ridotto. Un carico più elevato è ammesso per le aziende con
@@ -699,10 +699,9 @@ il gestore della banca dati sul traffico di animali calcola l’effettivo di bov
 25 luglio dell’anno di contribuzione e, a scopo di controllo, mette i dati a disposizione dei Cantoni e dell’UFAG entro il 15 agosto dell’anno di contribuzione.
 L’UFAG stabilisce il contenuto dei dati in collaborazione con il gestore della banca
 dati sul traffico di animali e i Cantoni.
-4 In
+4 La frequenza e il coordinamento dei controlli e la registrazione dei dati di controllo
 
-materia di controlli sono determinanti le disposizioni dell’ordinanza del
-14 novembre 20077 sul coordinamento dei controlli.
+sono retti dall’ordinanza del 26 ottobre 20117 sul coordinamento dei controlli.8
 
 Sezione 7: Sanzioni amministrative e notifica delle decisioni
 Art. 25
@@ -723,10 +722,10 @@ c.
 
 non presenta tempestivamente la domanda di contributi;
 
-d.
+d.9
 
-non può presentare i documenti sul traffico di animali secondo l’ordinanza
-BDTA del 23 novembre 20058;
+non può presentare i certificati d’accompagnamento secondo l’articolo 12
+dell’ordinanza del 27 giugno 199510 sulle epizoozie;
 
 e.
 
@@ -735,7 +734,7 @@ non rispetta o non rispetta interamente le disposizioni della presente ordinanza
 f.
 
 non rispetta prescrizioni rilevanti per l’agricoltura della legge federale del
-4 ottobre 19919 sulle foreste, della legge federale del 24 gennaio 199110 sulla protezione delle acque, della legge federale del 7 ottobre 198311 sulla protezione dell’ambiente, della legge federale del 1° luglio 196612 sulla protezione della natura e del paesaggio o della legge federale del 9 marzo 197813
+4 ottobre 199111 sulle foreste, della legge federale del 24 gennaio 199112 sulla protezione delle acque, della legge federale del 7 ottobre 198313 sulla protezione dell’ambiente, della legge federale del 1° luglio 196614 sulla protezione della natura e del paesaggio o della legge federale del 9 marzo 197815
 sulla protezione degli animali e che dette violazioni sono state constatate con
 una decisione esecutiva;
 
@@ -747,9 +746,6 @@ viola prescrizioni comunali o cantonali sulla gestione sostenibile.
 3 In caso di violazione intenzionale o ripetuta delle prescrizioni, il Cantone può
 
 rifiutare la concessione di contributi per un massimo di cinque anni.
-4 I contributi percepiti a torto devono essere restituiti conformemente all’artico-
-
-lo 171 LAgr.
 7
 8
 9
@@ -757,11 +753,17 @@ lo 171 LAgr.
 11
 12
 13
+14
+15
 
 10
 
 RS 910.15
-RS 916.404
+Nuovo testo giusta il n. 4 dell’all. 2 all’O del 26 ott. 2011 sul coordinamento dei controlli,
+in vigore dal 1° gen. 2012 (RU 2011 5297).
+Nuovo testo giusta il n. II 4 dell’all. 2 all’O del 26 ott. 2011 concernente la banca dati sul
+traffico di animali, in vigore dal 1° gen. 2012 (RU 2011 5453).
+RS 916.401
 RS 921.0
 RS 814.20
 RS 814.01
@@ -771,9 +773,12 @@ RS 451
 
 Ordinanza sui contributi d’estivazione
 
-Art. 26
-
 910.133
+
+4 I contributi percepiti a torto devono essere restituiti conformemente all’artico-
+
+lo 171 LAgr.
+Art. 26
 
 Forza maggiore
 
@@ -841,47 +846,44 @@ Esecuzione
 compito non incomba ai Cantoni.
 2 L’UFAG sorveglia l’esecuzione nei Cantoni.
 
-Art. 29
-
-Diritto previgente: abrogazione
-
-L’ordinanza del 29 marzo 200014 concernente i contributi d’estivazione è abrogata.
-
-14
-
-[RU 2000 1105 1292, 2002 1140, 2005 2695 n. II 17]
-
 11
 
 910.133
-Art. 30
+Art. 29
 
 Agricoltura
 
+Diritto previgente: abrogazione
+
+L’ordinanza del 29 marzo 200016 concernente i contributi d’estivazione è abrogata.
+Art. 30
+
 Modifica del diritto vigente
 
-… 15
+… 17
 Art. 31
 
 Disposizioni transitorie
 
-Il carico usuale stabilito in base all’ordinanza del 29 marzo 200016 sui contributi
+Il carico usuale stabilito in base all’ordinanza del 29 marzo 200018 sui contributi
 d’estivazione rimane applicabile fintanto che non è operato alcun adeguamento
 secondo l’articolo 9.
-Art. 31a17
+Art. 31a19
 Art. 32
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2009.
 
-15
 16
 17
+18
+19
 
 12
 
-La modifica può essere consultata alla RU 2007 6139.
+[RU 2000 1105 1292, 2002 1140, 2005 2695 n. II 17]
+La mod. può essere consultata alla RU 2007 6139.
 [RU 2000 1105 1292, 2002 1140, 2005 2695 n. II 17]
 Introdotto dal n. II 1 dell’O del 25 giu. 2008 (RU 2008 3777). Abrogato dal n. II 1
 dell'O del 6 mag. 2009, con effetto dal 1° gen. 2009 (RU 2009 2575).
