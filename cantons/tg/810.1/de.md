@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "810.1"
 title: "Gesetz über das Gesundheitswesen"
 lang: "de"
-version: "2011-04-01"
-source: "https://www.lexfind.ch/tolv/88210/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/88216/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17866"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ Gesundheitsfürsorge
 
 2004.
 
-2/2011
+2/2012
 
 1
 
@@ -102,9 +102,9 @@ kantonalen Ausbildungseinrichtungen.
 Er kann Vereinbarungen über Beiträge an private oder ausserkantonale
 Ausbildungseinrichtungen oder Beteiligungen an solchen abschliessen.
 
-1) Fassung gemäss G über den Verbund der kantonalen Krankenanstalten (811.31),
+1) Fassung gemäss G über den Verbund der kantonalen Krankenanstalten, in Kraft
 
-in Kraft gesetzt auf den 1. Januar 2000.
+gesetzt auf den 1. Januar 2000.
 
 2) Fassung gemäss G über die Bewältigung von ausserordentlichen Lagen vom
 
@@ -115,7 +115,7 @@ in Kraft gesetzt auf den 1. Januar 2000.
 
 2
 
-2/2011
+2/2012
 
 Gesundheitsgesetz
 
@@ -166,7 +166,7 @@ Mitwirkung
 
 2008.
 
-2/2011
+2/2012
 
 3
 
@@ -183,14 +183,13 @@ Zuständigkeit
 Gesundheitsgesetz
 
 § 11
+1
 Die Gemeinden sorgen für einen Kranken- und Hauspflegedienst sowie
 für Beratungsstellen für Eltern von Säuglingen oder Kleinkindern.
 2
 Sie können diese Aufgaben privaten oder öffentlich-rechtlichen Körperschaften übertragen.
 3
 Für den Kranken- und Hauspflegedienst können die Gemeinden Gebühren erheben.
-1
-
 § 12
 Die Gemeinden können weitere Aufgaben im Bereich des Gesundheitswesens übernehmen.
 § 13
@@ -225,7 +224,7 @@ die selbständige und unselbständige Berufsausübung einer Bewilligung.
 
 4
 
-2/2011
+2/2012
 
 Gesundheitsgesetz
 
@@ -275,7 +274,7 @@ Berufsausübung
 
 2008.
 
-2/2011
+2/2012
 
 5
 
@@ -290,6 +289,7 @@ Tarife
 Gesundheitsgesetz
 
 § 18
+1
 Wer im Gesundheitswesen tätig ist, hat über Tatsachen Verschwiegenheit
 zu wahren, die ihm auf Grund seines Berufes anvertraut oder von ihm
 wahrgenommen worden sind.
@@ -297,8 +297,6 @@ wahrgenommen worden sind.
 Vom Berufsgeheimnis kann der Patient, zur Wahrung schutzwürdiger Interessen auch der Vorsteher des Departementes befreien.
 1)3 Personen, die der Geheimhaltungspflicht unterstehen, sind zur Durchsetzung von Forderungen aus dem Behandlungsverhältnis gegenüber der
 beauftragten Inkassostelle und den zuständigen Behörden vom Berufsgeheimnis befreit.
-1
-
 § 19
 1
 Wer einen Beruf des Gesundheitswesens ausübt, ist berechtigt, Wahrnehmungen, die auf ein Verbrechen oder Vergehen schliessen lassen, den
@@ -331,7 +329,7 @@ nach Bundesrecht.
 
 6
 
-2/2011
+2/2012
 
 Gesundheitsgesetz
 
@@ -384,7 +382,7 @@ Notfalldienst
 
 2008.
 
-2/2011
+2/2012
 
 7
 
@@ -441,9 +439,7 @@ zu Täuschungen Anlass geben, in Verkehr zu bringen.
 
 8
 
-2/2011
-
-810.1
+2/2012
 
 Gesundheitsgesetz
 
@@ -453,6 +449,8 @@ Der Regierungsrat kann mit anderen Kantonen Vereinbarungen über die
 Kontrolle der Heilmittel abschliessen.
 2
 Für den Abschluss von Vereinbarungen, die Bestimmungen dieses Gesetzes widersprechen, ist der Grosse Rat zuständig.
+
+810.1
 
 Interkantonale
 Vereinbarungen
@@ -464,26 +462,42 @@ IV. Einrichtungen für Kranke, Verunfallte und andere
 Pflegebedürftige
 1. Kantonale Einrichtungen
 § 28 1)
+§ 28a 2)
+Die Betriebsgesellschaft des Verbundes der kantonalen Krankenanstalten
+hat die Rechtsform einer Aktiengesellschaft des Obligationenrechts. Sie
+kann in Form einer Holdinggesellschaft betrieben werden.
+2
+Der Kanton hält die kapital- und stimmenmässige Mehrheit an der Betriebsgesellschaft und der entsprechenden Holdinggesellschaft. Die Übertragung von Aktien an Dritte bedarf der Zustimmung des Grossen Rates.
+3
+Der Regierungsrat vertritt das Aktienkapital des Kantons.
+4
+Der Kanton behält in der Regel das Eigentum an den Immobilien der
+kantonalen Krankenanstalten und vermietet diese nach marktgerechten
+Bedingungen an die Betriebsgesellschaft oder das entsprechende Spital.
+5
+Die Rechtsbeziehungen zwischen der Betriebsgesellschaft und Dritten
+sowie die Haftung der Betriebsgesellschaft, ihrer Organe und ihres Personals richten sich nach dem Privatrecht. Die Dienstverhältnisse werden auf
+Grundlage des Arbeitsvertragsrechtes (Kollektivverträge) geregelt.
+1
+
 § 29 1)
 Der Regierungsrat regelt Organisation und Betrieb von Einrichtungen des
 Gesundheitswesens, soweit der Kanton sie selbst betreibt.
-§ 30 1)
-Der Regierungsrat legt auf gemeinsamen Antrag der Versicherer und kantonaler stationärer Einrichtungen, soweit der Kanton diese selbst betreibt,
-die Taxen fest. Diese decken nach Massgabe des Bundesgesetzes über die
-Krankenversicherung 2) 50 % der anrechenbaren Kosten je Patient oder
-Patientin oder je Versichertengruppe in der allgemeinen Abteilung.
+
+Verbund der
+Kantonalen Krankenanstalten
 
 Organisation
 
-Taxen
+1) Fassung gemäss G über den Verbund der kantonalen Krankenanstalten, in Kraft
 
-1) Fassung gemäss G über den Verbund der kantonalen Krankenanstalten (811.31),
+gesetzt auf den 1. Januar 2000.
 
-in Kraft gesetzt auf den 1. Januar 2000.
+2) Fassung gemäss G vom 29. Juni 2011 betreffend die Änderung des Gesetzes
 
-2) SR 832.10
+über die Krankenversicherung (832.1), in Kraft gesetzt auf den 1. Januar 2012.
 
-2/2011
+2/2012
 
 9
 
@@ -491,7 +505,8 @@ in Kraft gesetzt auf den 1. Januar 2000.
 
 Gesundheitsgesetz
 
-§ 31 1)
+§ 30 1)
+§ 31 2)
 
 2. Andere Einrichtungen
 Bewilligung
@@ -508,34 +523,42 @@ Die Bewilligung wird erteilt, sofern
 sichergestellt ist;
 2. die Räumlichkeiten und Einrichtungen zweckmässig sind;
 3. eine einwandfreie Betriebsführung gewährleistet ist.
+3)3 Der Regierungsrat regelt die Einzelheiten.
 § 33
 Für den Entzug der Bewilligung gilt § 17 sinngemäss.
 
-3. Patientenrechte 2)
+3. Patientenrechte 4)
 Information,
 Zustimmung
 
-§ 33a 3)
+§ 33a 5)
 1
 Der Patient ist in geeigneter und verständlicher Weise über die Diagnose,
 die geplanten Untersuchungen und Behandlungen mit Vor- und Nachteilen, die damit verbundenen Risiken und Folgen sowie über mögliche
 Alternativen zu informieren. Der Patient ist über den Therapie- und Betreuungsplan in Kenntnis zu setzen.
-2
-Medizinische und pflegerische Massnahmen bedürfen der Zustimmung
-des Patienten.
 
-1) Fassung gemäss G über den Verbund der kantonalen Krankenanstalten (811.31),
+1) Fassung gemäss G vom 15. September 2010 und RRB vom 22. März 2011 be-
 
-in Kraft gesetzt auf den 1. Januar 2000.
-
-2) Fassung gemäss G vom 21. Oktober 2009, in Kraft gesetzt auf den 1. Juni 2010.
-3) Eingefügt durch G vom 26. Juni 1996, in Kraft gesetzt auf den 1. Januar 1997.
+treffend die Änderung des Gesetzes über die Krankenversicherung (832.1), in
+Kraft gesetzt auf den 1. Januar 2012.
+2) Fassung gemäss G über den Verbund der kantonalen Krankenanstalten, in Kraft
+gesetzt auf den 1. Januar 2000.
+3) Fassung gemäss G vom 29. Juni 2011 betreffend die Änderung des Gesetzes
+über die Krankenversicherung (832.1), in Kraft gesetzt auf den 1. Januar 2012.
+4) Fassung gemäss G vom 21. Oktober 2009, in Kraft gesetzt auf den 1. Juni 2010.
+5) Eingefügt durch G vom 26. Juni 1996, in Kraft gesetzt auf den 1. Januar 1997.
 
 10
 
-2/2011
+2/2012
 
 Gesundheitsgesetz
+
+810.1
+
+Medizinische und pflegerische Massnahmen bedürfen der Zustimmung
+des Patienten.
+2
 
 § 33b 1)
 1
@@ -567,12 +590,6 @@ Diese überprüft den Einweisungsentscheid.
 Andere wesentliche Beschränkungen der persönlichen Freiheit, insbesondere des Briefverkehrs, der Urlaubsgewährung oder von Aussenkontakten
 dürfen gegen den Willen des Patienten nur angeordnet werden, wenn sie
 durch das therapeutische Ziel gerechtfertigt und notwendig sind.
-§ 33e 1)
-Physischer Zwang ist nur zulässig zur Durchführung einer Behandlung
-nach § 33c oder wenn dessen Anwendung unerlässlich ist, um eine unmittelbare und schwere Gefährdung des Lebens oder der Gesundheit des
-Patienten oder Dritter abzuwenden.
-
-810.1
 
 Vermutete
 Zustimmung
@@ -581,18 +598,18 @@ Zwangsbehandlung
 
 Andere Freiheitsbeschränkungen
 
-Physischer
-Zwang
-
 1) Eingefügt durch G vom 26. Juni 1996, in Kraft gesetzt auf den 1. Januar 1997.
 2) SR 210
 3) SR 311.0
 
-2/2011
+2/2012
 
 11
 
 810.1
+
+Physischer
+Zwang
 
 Zuständigkeit
 
@@ -601,15 +618,17 @@ Psychiatrie
 
 Aufgaben
 
-Palliative Care
-
 Gesundheitsgesetz
 
-§ 33f 1)
+§ 33e 1)
+Physischer Zwang ist nur zulässig zur Durchführung einer Behandlung
+nach § 33c oder wenn dessen Anwendung unerlässlich ist, um eine unmittelbare und schwere Gefährdung des Lebens oder der Gesundheit des
+Patienten oder Dritter abzuwenden.
+§ 33f 2)
 Der Regierungsrat erlässt die Ausführungsbestimmungen über die Rechte
 und Pflichten der Patienten in Einrichtungen des Kantons und insbesondere des Verbunds der kantonalen Krankenanstalten. Er kann Vorschriften
 über Patientenrechte auch für andere öffentliche, öffentlich subventionierte oder private Einrichtungen des Gesundheitswesens anwendbar erklären.
-§ 33g 2)
+§ 33g 1)
 1
 Der Regierungsrat wählt eine Fachkommission Psychiatrie. Er regelt deren Organisation und das Verfahren.
 2
@@ -617,7 +636,7 @@ Die Fachkommission ist administrativ dem Departement unterstellt. Sie
 ist fachlich unabhängig und nicht weisungsgebunden.
 3
 Der Regierungsrat legt fest, in welchen Fällen der Beizug der Fachkommission obligatorisch ist.
-§ 33h 2)
+§ 33h 1)
 1
 Die Fachkommission begutachtet ärztliche Berichte im Rahmen der
 Einweisung, der jährlichen Überprüfung und der Entlassung von zwangsweise eingewiesenen Patienten.
@@ -628,39 +647,34 @@ Anordnungen und Massnahmen, die gegen den Willen der Patienten getroffen werden.
 Sie erstattet den nach den einschlägigen Bestimmungen in diesen Verfahren zuständigen Behörden Bericht und stellt Antrag.
 4
 Sie kann im Auftrag des Departementes auch in weiteren Fällen zur Begutachtung von ärztlichen Berichten und Massnahmen beigezogen werden.
-§ 33i 3)
+
+1) Eingefügt durch G vom 26. Juni 1996, in Kraft gesetzt auf den 1. Januar 1997.
+2) Fassung gemäss G über den Verbund der kantonalen Krankenanstalten, in Kraft
+
+gesetzt auf den 1. Januar 2000.
+
+12
+
+2/2012
+
+Gesundheitsgesetz
+
+§ 33i 1)
 1
 Unheilbar kranke und sterbende Menschen haben Anrecht auf
 angemessene Behandlung und Betreuung mittels medizinischer,
 pflegerischer und begleitender Palliativmassnahmen, wenn eine kurative
 Behandlung als aussichtslos erscheint.
-
-1) Fassung gemäss G über den Verbund der kantonalen Krankenanstalten (811.31),
-
-in Kraft gesetzt auf den 1. Januar 2000.
-
-2) Eingefügt durch G vom 26. Juni 1996, in Kraft gesetzt auf den 1. Januar 1997.
-3) Fassung gemäss G vom 25. März 2009, in Kraft gesetzt auf den 1. April 2011.
-
-12
-
-2/2011
-
-Gesundheitsgesetz
-
-810.1
-
+2
 Den Angehörigen und den Bezugspersonen wird eine würdevolle
 Sterbebegleitung und ein würdevolles Abschiednehmen von der
 verstorbenen Person ermöglicht.
-
-2
-
-§ 33k 1)
+§ 33k 2)
 Eine Patientenverfügung ist zu beachten. Sie ist unbeachtlich, wenn sie
 gegen geltendes Recht verstösst oder Anhaltspunkte dafür bestehen, dass
 der Patient in der Zwischenzeit seinen Willen geändert hat.
-§ 33l 1)
+§ 33l 2)
+1
 Bei tödlich erkrankten, nicht urteilsfähigen Patienten ohne Patientenverfügung können die Ärzte die Behandlung einschränken oder einstellen,
 wenn
 1. das Grundleiden mit aussichtsloser Prognose einen irreversiblen
@@ -672,7 +686,10 @@ Verlängerung des Leidens bedeutet und
 Die Bezugspersonen oder die gesetzlichen Vertreter sind von den behandelnden Ärzten für ihren Entscheid mit einzubeziehen. Bei unmündigen oder entmündigten Patienten darf die Behandlung nicht gegen
 den Willen der gesetzlichen Vertretung eingeschränkt oder eingestellt
 werden.
-1
+
+810.1
+
+Palliative Care
 
 Patientenverfügung
 
@@ -680,20 +697,17 @@ Verzicht auf
 lebensverlängernde
 Massnahmen
 
-V. Obduktionen und Transplantationen 1)
-§ 34 1)
+V. Obduktionen und Transplantationen 2)
+§ 34 2)
 1
 Eine Obduktion darf vorgenommen werden, wenn die verstorbene Person dazu eingewilligt hat.
-2
-Liegt keine entsprechende Erklärung vor, darf eine Obduktion nur mit
-Einwilligung der Bezugspersonen erfolgen. War die verstorbene Person
-unmündig oder entmündigt, ist die Einwilligung der gesetzlichen Vertretung erforderlich.
 
 Obduktion
 
-1) Fassung gemäss G vom 21. Oktober 2009, in Kraft gesetzt auf den 1. Juni 2010.
+1) Fassung gemäss G vom 25. März 2009, in Kraft gesetzt auf den 1. April 2011.
+2) Fassung gemäss G vom 21. Oktober 2009, in Kraft gesetzt auf den 1. Juni 2010.
 
-2/2011
+2/2012
 
 13
 
@@ -701,9 +715,13 @@ Obduktion
 
 Gesundheitsgesetz
 
+Liegt keine entsprechende Erklärung vor, darf eine Obduktion nur mit
+Einwilligung der Bezugspersonen erfolgen. War die verstorbene Person
+unmündig oder entmündigt, ist die Einwilligung der gesetzlichen Vertretung erforderlich.
 3
 Vorbehalten bleibt die Anordnung einer Obduktion durch die Strafverfolgungsbehörden oder durch das zuständige Departement beim
 Verdacht auf eine Krankheit, die eine Gefahr für die öffentliche Gesundheit darstellt.
+2
 
 Transplantationen
 
@@ -722,8 +740,6 @@ Ort
 
 Art
 
-Kosten
-
 § 36
 Die Gemeinden sorgen für die Organisation des Friedhof- und Bestattungswesens.
 § 37
@@ -738,24 +754,25 @@ die Kosten des Rücktransportes in seine Wohnsitzgemeinde auf, wird er in
 jener Gemeinde bestattet, in welcher der Tod eingetreten oder der Leichnam gefunden worden ist.
 § 38
 Feuerbestattung erfolgt, sofern der Wille des Verstorbenen nicht entgegensteht oder nicht die nächsten Angehörigen Erdbestattung verlangen.
-§ 39
-1
-In der Wohnsitzgemeinde sind beide Arten der Bestattung unentgeltlich.
 1) Fassung gemäss G vom 21. Oktober 2009, in Kraft gesetzt auf den 1. Juni 2010.
 2) SR 810.21
 
 14
 
-2/2011
-
-Gesundheitsgesetz
+2/2012
 
 810.1
 
+Gesundheitsgesetz
+
+§ 39
+1
+In der Wohnsitzgemeinde sind beide Arten der Bestattung unentgeltlich.
+2
 Wird der Verstorbene auswärts bestattet, hat die Wohnsitzgemeinde jene
 Kosten zu übernehmen, die bei Bestattung auf einem Friedhof der Gemeinde entstanden wären.
 
-2
+Kosten
 
 VII. Staatsbeiträge
 § 40 1)
@@ -778,9 +795,8 @@ Wer vorsätzlich oder fahrlässig gegen Vorschriften dieses Gesetzes oder
 gegen Vollzugsbestimmungen verstösst, wird mit Busse bestraft.
 § 43
 Die Entscheide von Strafbehörden, die zu diesem Gesetz oder zur Gesundheitsgesetzgebung des Bundes ergehen, sind dem Departement zuzustellen.
-§ 44
-Verstossen Heilmittel, die zur Abgabe an Dritte bestimmt sind, oder Werbeunterlagen für Heilmittel gegen eidgenössische oder kantonale Vorschriften, können sie durch das Departement entschädigungslos eingezogen werden.
-
+3)2 Das Gesetz über den Verbund der kantonalen Krankenanstalten vom
+10. Februar 1999 wird aufgehoben.
 1
 
 Strafbares
@@ -788,26 +804,32 @@ Verhalten
 
 Mitteilungspflicht
 
-Einziehung
-
 1) Fassung gemäss G vom 21. Oktober 2009, in Kraft gesetzt auf den 1. Juni 2010.
 2) Fassung gemäss G vom 21. November 2007, in Kraft gesetzt auf den 1. April
 
 2008.
 
-2/2011
+3) Fassung gemäss G vom 29. Juni 2011 betreffend die Änderung des Gesetzes
+
+über die Krankenversicherung (832.1), in Kraft gesetzt auf den 1. Januar 2012.
+
+2/2012
 
 15
 
 810.1
 
-Gesundheitsgesetz
-
-Das Departement ist befugt, die erforderlichen Kontrollen durchzuführen.
-2
+Einziehung
 
 Rechtsmittel
 
+Gesundheitsgesetz
+
+§ 44
+1
+Verstossen Heilmittel, die zur Abgabe an Dritte bestimmt sind, oder Werbeunterlagen für Heilmittel gegen eidgenössische oder kantonale Vorschriften, können sie durch das Departement entschädigungslos eingezogen werden.
+2
+Das Departement ist befugt, die erforderlichen Kontrollen durchzuführen.
 § 45
 1)1 ...
 2)2 Gegen Freiheitsbeschränkungen im Sinn der §§ 33c, 33d oder 33e
@@ -833,4 +855,4 @@ rechtspflege vom 18. August 1993, wieder eingefügt durch G vom 26. Juni
 
 16
 
-2/2011
+2/2012
