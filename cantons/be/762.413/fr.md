@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "762.413"
 title: "Verordnung über die regionalen Verkehrskonferenzen"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/131122/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/131126/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23313"
 format: "pdf"
 ---
@@ -638,7 +638,7 @@ Communes de la CRT 4/ Conférence régionale de Berne-Mittelland
 
 63. Mühlethurnen
 
-10. Belpberg
+10. ... [Abrogé le 14. 12. 2011]
 
 64. Mülchi
 
@@ -1004,7 +1004,7 @@ Communes de la CRT 6/ Conférence régionale de l'Oberland oriental
 Appendice
 24.10.2007 O
 ROB 07–118; en vigueur dès le 1. 1. 2008
-Modification
+Modifications
 15.10.2008 O
 ROB 08–115 (II.); O concernant la subdivision des régions de poursuite et d'administration des faillites en
 cercles pour la nomination des agents et des agentes de poursuites; en vigueur dès le 1. 1. 2009 et le 1. 1.
@@ -1015,3 +1015,5 @@ ROB 09–142 (II.); O sur les conférences régionales (OCR); en vigueur dès le
 ROB 10–105 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2011
 22.12.2010 O
 ROB 11–6 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2011
+14.12.2011 O
+ROB 12–8 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2012
