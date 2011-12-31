@@ -1,183 +1,330 @@
 ---
 jurisdiction: "TG"
 number: "832.40"
-title: "Vereinbarung über die Zusammenarbeit im Spitalbereich und die Abgeltung von Spitalleistungen"
+title: "Ostschweizer Spitalvereinbarung"
 lang: "de"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/89154/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/89157/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18016"
 format: "pdf"
 ---
 
 832.40
 
-Vereinbarung über die Zusammenarbeit im Spitalbereich und die Abgeltung von Spitalleistungen
-(Ostschweizer Krankenhausvereinbarung)
-vom 20. November 1995 1), mit den Änderungen vom 24. Oktober 1996,
-28. November 1997 und 8. November 1999
+Ostschweizer Spitalvereinbarung
+vom 17. August 2011 1)
 
-Die Regierungen der Kantone Zürich, Glarus, Schaffhausen, Appenzell
-A. Rh., Appenzell I. Rh., St. Gallen, Graubünden, Thurgau, Zug
-vereinbaren:
+von den Gesundheitsdirektorinnen und Gesundheitsdirektoren der Kantone der GDK-Ost (AI, AR, GL, GR, SG, SH, TG und ZH) beschlossen
+
 Art. 1
-Zweck; Beitritt
-1 Die der Vereinbarung beigetretenen Kantone bezwecken:
-a. eine angemessene, zwischen den Kantonen koordinierte, medizinisch-pflegerische Betreuung von Patientinnen und Patienten unter
-wirtschaftlichem Einsatz der Mittel sicherzustellen;
-b. die Erstellung von Spitallisten gemäss Artikel 39 KVG 2) miteinander
-zu koordinieren;
-c. die Kostenabgeltung der Wohn- oder Aufenthaltskantone für medizinisch bedingte, ausserkantonal erbrachte Hospitalisationen zu regeln;
-d. die Zusammenarbeit und Aufgabenteilung zwischen den Kantonen
-sinnvoll zu regeln;
-e. die Kriterien für die Berechnung der ausserkantonalen Tarife zu
-harmonisieren.
-2 Das Fürstentum Liechtenstein und weitere Kantone können der Vereinbarung beitreten.
+Die Vereinbarung bezweckt:
+a. die Spitalplanungen der Kantone der GDK-Ost (Vereinbarungskantone) zu koordinieren;
+b. die Aufnahme von Angeboten ausserkantonaler Spitäler der Vereinbarungskantone auf die Spitalliste zu regeln;
+c. den Standortkantonen von Universitäts- und Zentrumsspitälern einen
+Kostenbeitrag an ihre im überregionalem Interesse stehenden Aufwendungen für die universitäre Lehre und die Forschung zu leisten;
+d. das Kostengutspracheverfahren für medizinisch indizierte ausserkantonale Hospitalisationen in Spitälern der Vereinbarungskantone
+im Sinne von Artikel 41 Absatz 3bis KVG 2) zu regeln.
+Art. 2
+Die Vereinbarungskantone erarbeiten ihre Spitalplanungen auf der Basis
+einheitlicher medizinischer Leistungsgruppen.
+2
+Sie beziehen die ausserkantonalen Hospitalisationen von KV-, UV-, IVund MV-Patientinnen und -Patienten in ihre Planungen mit ein.
+1
 
-1) Beitritt Kanton TG mit RRB vom 19. Dezember 1995.
-2) SR 832.10
+Art. 3
+Die Vereinbarungskantone erteilen bis spätestens 31. Dezember 2014 für
+jede Leistungsgruppe wenigstens einen Leistungsauftrag an ein inneroder ausserkantonales Spital.
+2
+Sofern sich ein ausserkantonales Spital im Bereich der Akutsomatik für
+einen Leistungsauftrag bewirbt, erteilt der Wohnkanton den Leistungsauftrag an dieses Spital, wenn dieses in der Leistungsgruppe:
+1
 
-2/2002
+Zweck
+
+Koordination der
+Spitalplanung
+
+Koordination der
+Spitallisten
+
+1) Beitritt des Kantons Thurgau mit RRB vom 13. September 2011.
+2) 832.1
+
+2/2012
 
 1
 
 832.40
 
-Ostschweizer Krankenhausvereinbarung
+Ostschweizer Spitalvereinbarung
 
-Art. 2
-Geltungsbereich
-1 Diese Vereinbarung regelt die Abgeltung ausserkantonaler Hospitalisationen von Patientinnen und Patienten mit zivil- oder fürsorgerechtlichem
-Wohnsitz oder mit fürsorgerechtlichem Aufenthalt in den Kantonen. Bei
-Auseinanderfallen von zivil- und fürsorgerechtlichem Wohnsitz geht der
-zivilrechtliche Wohnsitz vor.
-2 Diese Vereinbarung gilt für alle aus medizinischen Gründen erbrachten
-ausserkantonalen Hospitalisationen, wenn:
-a. für die Behandlung eine Leistungspflicht der obligatorischen Krankenpflegeversicherung besteht;
-b. die Behandlung in einer allgemeinen Abteilung eines ausserkantonalen Spitals stattfindet oder aufgrund der höchstrichterlichen
-Rechtssprechung eine Zahlungspflicht der Kantone aufgrund von
-Artikel 41 Absatz 3 KVG 1) besteht;
-c. das ausserkantonale Spital für die Behandlung vom Wohnkanton der
-versicherten Person zugelassen ist;
-d. das behandelnde Spital ein öffentliches oder öffentlich subventioniertes ist.
-3 Nicht unter diese Vereinbarung fallen Patientinnen und Patienten, die
-über eine Unfallversicherung gemäss UVG 2) und eine Invalidenversicherung verfügen. Nicht unter diese Vereinbarung fallen im weiteren ambulante oder teilstationäre Behandlungen.
-4 Zur Sicherstellung und Erleichterung der medizinischen Versorgung
-können durch gegenseitige separate Vereinbarung oder durch gegenseitige
-Aufnahme von Spitälern in die jeweilige Spitalliste zwei oder mehrere
-Kantone den Geltungsbereich über medizinische Gründe hinaus erweitern.
-Art. 3
-Medizinische Gründe; Notfall
-1 Medizinische Gründe im Sinne dieser Vereinbarung – unabhängig von
-der Definition gemäss Artikel 41 Absatz 2 litera b KVG 1) – liegen vor,
-wenn die entsprechende medizinische Behandlung im Wohn- oder Aufenthaltskanton nicht verfügbar ist oder wenn ein Notfall vorliegt.
-2 Ein Notfall liegt vor, wenn der Zustand der zu behandelnden Person es
-nicht erlaubt, diese in ein Spital des Wohn- oder Aufenthaltskantons zu
-transportieren. Der Notfall dauert an, so lange eine Rückführung in den
-Wohnkanton aus medizinischen Gründen nicht sinnvoll ist.
+a.
 
-1) SR 832.10
-2) SR 832.20
+einen Anteil von mindestens 10 Prozent an ausserkantonalen
+Patientinnen und Patienten aus GDK-Ost-Kantonen aufweist und
+b. mindestens 10 Prozent der Behandlungen der Patientinnen und
+Patienten des Wohnkantons erbringt.
+In begründeten Fällen kann bei der Gestaltung der Spitalliste von diesen
+Schwellenwerten abgewichen werden.
+Die in der kantonalen Gesetzgebung festgeschriebenen Anforderungen für
+die Erteilung von Leistungsaufträgen bleiben vorbehalten.
+3
+Das Recht der Vereinbarungskantone auf Konzentration der Anzahl Leistungsaufträge pro Leistungsgruppe zur Optimierung der Gesamtversorgung, insbesondere für mengenmässig kleine und kostenintensive Leistungsbereiche, nach den Kriterien von Wirtschaftlichkeit und Qualität sowie das Recht zur Neuevaluation der Leistungserbringer, welche auf der
+Spitalliste einen Leistungsauftrag erhalten sollen, bleiben vorbehalten.
+4
+Innerhalb der nach Artikel 3 Absatz 2 zu erteilenden Leistungsaufträge
+können mengenmässig bedeutsame, klar definierte CHOP-, ICD- oder
+DRG-Einzelleistungen innerhalb einer Leistungsgruppe vom Wohnkanton
+in Absprache mit dem ausserkantonalen Spital vom Leistungsauftrag ausgenommen werden.
+5
+Bei Leistungsgruppen, für die kein Leistungsauftrag nach Artikel 3 Absatz 2 erteilt wird, kann der Wohnkanton einem ausserkantonalen Spital
+einen Leistungsauftrag für spezifische, vertraglich vereinbarte Fälle erteilen, wenn diese Fälle wegen deren Komplexität innerkantonal nicht behandelt werden können.
+6
+Der Wohnkanton bezahlt die Behandlung nach Artikel 3 Absatz 5, wenn
+er eine Kostengutsprache gemäss Artikel 5 erteilt hat.
+
+Abgeltung der
+Kosten 2012 für
+universitäre
+Lehre und
+Forschung
 
 2
 
-2/2002
+Art. 4
+1
+Die Vereinbarungskantone leisten dem Kanton Zürich an seine Aufwendungen für die universitäre Lehre und die Forschung der drei Universitätsspitäler (USZ, Kinderspital Zürich, Balgrist) nach folgendem Rechnungsmodell Beiträge:
+a. Pauschalbeitrag Fr. 3.– pro Einwohnerin bzw. Einwohner;
+b. Beiträge in Abhängigkeit von den im Jahr 2009 beanspruchten Leistungen in der Höhe von Fr. 600.– pro gewichteten anrechenbaren
+Fall.
+2
+Die Wohnkantone leisten für die zugewiesenen Patientinnen und Patienten den Standortkantonen der Zentrumsspitäler (Kantonsspitäler Graubünden, Frauenfeld, Münsterlingen, St. Gallen, Schaffhausen und Winterthur,
+Ostschweizer Kinderspital sowie Stadtspital Triemli) Beitragsleistungen
+an ihre Aufwendungen für die universitären Lehre und die Forschung ana-
 
-Ostschweizer Krankenhausvereinbarung
+2/2012
 
 832.40
 
-Art. 4
-Spitallisten
-Kann ein Kanton die medizinische Versorgung nur unter Beizug von im
-Hohheitsgebiet von anderen Kantonen gelegenen Spitälern sicherstellen,
-so verpflichtet sich dieser Kanton, öffentliche oder öffentlich subventionierte Spitäler nur mit Zustimmung des Standortkantons auf die eigene
-Spitalliste aufzunehmen. Bei nicht subventionierten Spitälern ist der
-Standortkanton vorher anzuhören.
+Ostschweizer Spitalvereinbarung
+
+log Artikel 4 Absatz 1 litera b in der Höhe von Fr. 200.– pro gewichteten
+anrechenbaren Fall.
+3
+Die anrechenbaren Fälle ergeben sich aufgrund der medizinisch notwendigen Behandlungen im KVG-Leistungsbereich mit gewichteter Fallschwere gemäss AP-DRG. Beim Kinderspital Zürich und beim Ostschweizer Kinderspital werden zusätzlich auch die Fälle im Bereich der IV, UV,
+MV angerechnet, unter Annahme desselben durchschnittlichen medizinisch indizierten Prozentanteils wie im KVG-Bereich.
+4
+Aufgrund der im Jahr 2009 erbrachten anrechenbaren Leistungen, der
+Bevölkerungszahlen und der Beiträge gemäss Artikel 4 Absatz 1 und 2 ergeben sich für die einzelnen Kantone die folgenden Ansprüche und Verpflichtungen (Beträge in Fr. 1 000.– gerundet):
+Kantone
+
+Fallbezogene
+Beiträge für
+Unispitäler
+
+Einwohnerbezogene
+Beiträge für
+Unispitäler
+
+Beiträge
+für ausserkantonale
+Zentrumsspitäler
+
+Beiträge
+für eigene
+Zentrumsspitäler
+
+Beiträge
+netto
+
+AR
+
+80
+
+159
+
+268
+
+--
+
+507
+
+AI
+
+6
+
+47
+
+91
+
+--
+
+145
+
+GL
+
+234
+
+115
+
+53
+
+--
+
+402
+
+GR
+
+480
+
+576
+
+85
+
+- 105
+
+1 036
+
+SG
+
+1 453
+
+1 424
+
+106
+
+- 614
+
+2 369
+
+SH
+
+529
+
+227
+
+70
+
+- 393
+
+433
+
+TG
+
+615
+
+734
+
+223
+
+- 72
+
+1 500
+
+ZH
+
+- 3 397
+
+- 3 282
+
+406
+
+- 119
+
+- 6 391
+
+Die Vereinbarungskantone überweisen dem Kanton Zürich die NettoBeiträge hälftig per 30. Juni und per 31. Dezember 2012.
+
+5
+
 Art. 5
-Vergütung für ausserkantonale Hospitalisationen
-Bei einer medizinisch begründeten, ausserkantonalen Behandlung
-vergütet der Wohnsitz- respektive Aufenthaltskanton dem leistungserbringenden Spital die Differenz zwischen den pauschalisierten Behandlungskosten abzüglich der Vergütungen der Krankenkasse für Kantonseinwohnerinnen und -einwohner des Standortspitals in der allgemeinen
-Abteilung nach folgenden Grundsätzen:
-a. Die pauschalisierten Behandlungskosten setzen sich zusammen aus
-den pauschalisierten anrechenbaren Betriebskosten und den Zuschlägen für Spitzenmedizin- oder Zentrumsversorgung sowie für
-Investitionskosten. Der Standortvorteil ist durch reduzierte Zuschläge
-für Spitzenmedizin- oder Zentrumsversorgung sowie für Investitionskosten berücksichtigt.
-b. Den zuweisenden Kantonen dürfen von den Spitälern (mit Ausnahme
-des Universitätsspitals Zürich) maximal 50 % der pauschalisierten
-anrechenbaren Betriebskosten und die Zuschläge gemäss den Taxmodellen gemäss Artikel 6 Absatz 2 in Rechnung gestellt werden.
-c. Beim Universitätsspital Zürich werden im Sinne einer Übergangsregelung von den pauschalisierten Behandlungskosten zuzüglich der
-genannten Zuschläge die nach Artikel 41 KVG 1) von den Krankenkassen geschuldeten Taxen analog den Tarifen der Zürcher Patientinnen und Patienten in Abzug gebracht beziehungsweise vom
-Universitätsspital Zürich direkt den Krankenkassen in Rechnung
-gestellt. Die verbleibende Differenz wird in vollem Umfang den
-zuweisenden Kantonen belastet. Der Kanton Zürich kann Vereinbarungskantonen, welchen mit einem wesentlichen Teil ihrer Spitalversorgung auf dem Leistungsangebot des Kantons Zürich basieren,
-am Universitätsspital Zürich Sonderrabatte bis zu maximal 10 % des
-Gesamtjahresrechnungstotals gewähren.
+Die anteilmässige Abgeltung einer stationären Behandlung durch den
+Wohnkanton nach dem für das betreffende Spital geltenden Tarif in einem
+ausserkantonalen Spital, das nicht auf der Spitalliste des Wohnkantons der
+versicherten Person mit einem Leistungsauftrag für die der Behandlung
+entsprechende Leistungsgruppe aufgeführt ist, setzt eine Kostengutsprache voraus.
+1
 
-1) SR 832.10
+2/2012
 
-2/2002
+Kostengutspracheverfahren
 
 3
 
 832.40
 
-Ostschweizer Krankenhausvereinbarung
+Ostschweizer Spitalvereinbarung
 
-d.
+2
+Die Kostengutsprache des Wohnkantons wird erteilt, wenn
+a. die entsprechende medizinische Behandlung in einem auf der Spitalliste des Wohnkantons der versicherten Person aufgeführten Spital
+mit einem Leistungsauftrag für die der Behandlung entsprechende
+Leistungsgruppe nicht verfügbar ist;
+b. der Zustand der zu behandelnden Person es nicht erlaubt, diese in ein
+Listenspital des Wohnkantons zu transportieren (Notfall). Der Notfall
+dauert an, solange eine Rückführung in ein Listenspital des Wohnkantons aus medizinischen Gründen nicht sinnvoll oder mit den
+KVG-Kriterien Wirtschaftlichkeit, Zweckmässigkeit und Wirksamkeit nicht vereinbar ist.
+3
+Die Kostengutsprache der zuständigen Behörde des Wohnkantons muss
+bei planbaren Spitalbehandlungen vor Spitaleintritt eingeholt werden. Bei
+einem Notfall ist das Kostengutsprachegesuch innerhalb von sieben Tagen
+nach Spitaleintritt dem Wohnkanton einzureichen.
+4
+Hospitalisationen über 30 Tage hinaus bedürfen einer neuen Kostengutsprache.
+5
+Der Wohnkanton ist berechtigt, die Behandlung auf ihre medizinische
+Notwendigkeit und die Notfallindikation hin zu überprüfen.
+6
+Ohne Kostengutsprache erfolgt die Vergütung höchstens nach dem Referenztarif des Wohnkantons für die betreffende Behandlung.
+7
+Die Vereinbarungskantone halten ihre Spitäler an, Kostengutsprachegesuche den Wohnkantonen über die e-KoGu-Plattform (elektronische Kostengutsprache) einzureichen.
 
-In den Bereichen Herzchirurgie unter interventionelle Kardiologie
-(Koronardilatationen, elektrophysikalische Abklärungen etc.) werden
-von den Kantonen in bilateralen Verträgen separate Fallpreispauschalen ausgehandelt; kommen keine Verträge zustande, werden
-diese Bereiche nach Einzelleistungsverrechnung tarifiert. Wo wie im
-Bereiche der Transplantationsmedizin (Herz, Lunge, Leber, Knochenmark) gesamtschweizerische Kostenaufteilungsverträge geschlossen werden können, gelangen diese zur Anwendung.
-
-Art. 6
-Berechnung der Kosten
-1 Die pauschalisierten Behandlungskosten gemäss Artikel 5 werden nach
-den Taxberechnungsmodellen der SDK-Ost für ausserkantonale Patienten
-aufgrund der Rechnung des Vorjahres grundsätzlich alle 2 Jahre per
-1. Juli neu ermittelt; das nächste Mal per 1. Juli 2001. In Zwischenjahren
-werden sie jeweils per 1. Juli der Teuerung (LIPK Stand Mai) angepasst.
-2 Die Taxberechnungsmodelle für Tagespauschalen des Gesamtspitals und
-für Fallpauschalen bilden integrierenden Bestandteil dieser Vereinbarung.
-Art. 7
-Kostengutspracheverfahren
-1 Eine Kostengutsprache wird erteilt, wenn die ausserkantonale Hospitalisation erfolgt, weil die entsprechende medizinische Behandlung am
-Wohn- respektive Aufenthaltsort nicht verfügbar ist oder wenn ein Notfall
-vorliegt.
-2 Die Kostengutsprache der zuständigen Behörde des Wohn- oder Aufenthaltskantons muss bei planbaren Spitalbehandlungen bei Spitaleintritt
-vorliegen. Bei einem Notfall ist das Kostengutsprachegesuch innerhalb
-von 7 Tagen dem Wohnkanton einzureichen.
-3 Hospitalisationen über 30 Tage hinaus bedürfen einer neuen Kostengutsprache.
-4 Der Wohn- respektive Aufenthaltskanton ist berechtigt, die Behandlung
-auf ihre medizinische Notwendigkeit hin zu überprüfen.
+Tarifzuschläge
 
 4
 
-2/2002
+Art. 6
+1
+Die Vereinbarungskantone halten ihre Universitäts- und/oder Zentrumsspitäler an, zur Mitfinanzierung ihrer Aufwendungen für die universitäre
+Lehre und die Forschung pro gewichteten Fall Tarifzuschläge von mindestens Fr. 1 200.– (Universitätsspitäler) und von mindestens Fr. 200.–
+(Zentrumsspitäler) wie folgt zu erheben:
+a. bei medizinisch bedingten Hospitalisationen von Personen aus Nichtvereinbarungskantonen von den Wohnkantonen;
+b. bei nicht medizinisch bedingten Hospitalisationen von Personen aus
+Nichtvereinbarungskantonen von den Wohnkantonen beziehungsweise von den Patienten beziehungsweise deren Versicherern;
+c. bei nicht medizinisch bedingten ausserkantonalen Hospitalisationen
+von Personen aus Vereinbarungskantonen von den Patienten beziehungsweise deren Versicherern.
 
-Ostschweizer Krankenhausvereinbarung
+2/2012
+
+Ostschweizer Spitalvereinbarung
 
 832.40
 
-Art. 8
-Verfahren der Kostenvergütung
-1 Das leistungserbringende Spital ist berechtigt, die Forderung mittels
-Einzelrechnung dem Wohn- respektive Aufenthaltskanton unter Beilage
-der Patientenfaktura in Rechnung zu stellen.
-2 Anstelle von Einzelrechnungen kann das leistungserbringende Spital
-auch monatliche detaillierte Sammelrechnungen dem Wohn- respektive
-Aufenthaltskanton stellen.
-3 Die Kantone verpflichten sich, die jeweiligen Rechnungen innert 45 Tagen zu begleichen.
-Art. 9
-Inkrafttreten
-1 Diese Vereinbarung tritt per 1. Januar 2000 in Kraft. Vorbehalten bleibt
-die Zustimmung der zuständigen kantonalen Instanzen 1) zu dieser Vereinbarung.
-2 Die Vereinbarung kann von einem Kanton unter Einhaltung einer
-Kündigungsfrist von 6 Monaten auf Ende eines Jahres gekündigt werden.
+Bei Patienten aus Kantonen, die sich im Rahmen anderweitiger Vereinbarungen angemessen an den Kosten für universitäre Lehre und Forschung beteiligen, können die Spitäler auf die Erhebung der Zuschläge
+gemäss Absatz 1 litera a verzichten.
 
-1) Zustimmung Kanton TG mit RRB vom 7. Dezember 1999.
+2
 
-2/2002
+Art. 7
+Die Vereinbarung tritt per 1. Januar 2012 in Kraft sofern ihr alle Kantone
+der GDK-Ost beigetreten sind. Sie ersetzt die Ostschweizer Krankenhausvereinbarung vom 20. November 1995 beziehungsweise 8. November
+1999.
+2
+Artikel 4 und 6 sind bis am 31. Dezember 2012 befristet. 1) Die Vereinbarungskantone verpflichten sich, im ersten Quartal 2012 Verhandlungen
+über eine Anschlussregelung aufzunehmen.
+3
+Die Vereinbarung kann von jedem Vereinbarungskanton mit einer Kündigungsfrist von 6 Monaten jeweils auf das Jahresende gekündigt werden,
+jedoch frühestens auf den 31. Dezember 2014. Kündigt ein Kanton die
+Vereinbarung, so können die übrigen Vereinbarungskantone innert 60 Tagen eine Anschlusskündigung einreichen.
+1
+
+Inkrafttreten /
+Dauer
+
+1) Mit RRB vom 3. Juli 2012 wurde die Geltungsdauer der Artikel 4 und 6 bis am
+
+31. Dezember 2013 verlängert.
+
+2/2012
 
 5
