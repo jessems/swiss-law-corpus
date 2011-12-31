@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.2.1"
 title: "Gesetz über die Erbschafts- und Schenkungssteuer"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/29024/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/29027/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6128"
 format: "pdf"
 ---
@@ -30,8 +30,12 @@ Steuerhoheit
 a) Staat
 Der Staat erhebt eine Erbschafts- und eine Schenkungssteuer.
 Art. 2
+
 b) Gemeinden
-1 Die Gemeinden können eine Zusatzabgabe auf der Erbschafts- und
+
+1
+
+Die Gemeinden können eine Zusatzabgabe auf der Erbschafts- und
 Schenkungssteuer erheben.
 2
 Entscheide über die Erbschafts- und Schenkungssteuer sind
@@ -342,11 +346,8 @@ Nacherbeneinsetzung – ob auf den Überrest beschränkt oder nicht – der
 Wert des an die Nacherbin oder den Nacherben gehenden
 Vermögensanfalls als Bemessungsgrundlage.
 Art. 18
-
 g) Nutzniessung, Wohnrecht und periodische Leistungen
-
 1 Als Bemessungsgrundlage für Nutzniessung, Wohnrecht und periodische
-
 Leistungen gilt der kapitalisierte Wert dieser Leistungen; dabei erfolgt die
 Kapitalisierung nach den üblichen in Gerichtssachen verwendeten Tabellen.
 Werden unbefristete Rechte an eine juristische Person übertragen, so
@@ -534,13 +535,12 @@ Art. 26
 b) Gemeinde-Zusatzabgabe
 
 1 Die Zusatzabgabe darf 70 % der Steuer nicht übersteigen.
-2
-
-Anwendbar ist der Satz, der zu dem Zeitpunkt gilt, in dem der
+2 Anwendbar ist der Satz, der zu dem Zeitpunkt gilt, in dem der
 Steueranspruch entsteht.
 3 Die Gemeinden teilen dem für die Erbschafts- und Schenkungssteuern
 zuständigen Amt den Satz ihrer Zusatzabgabe und jede Änderung dieses
 Satzes sowie das jeweilige Datum des Inkrafttretens mit.
+
 4. KAPITEL
 Vollzugsbehörden
 Art. 27
@@ -595,11 +595,9 @@ c) Amt
 1 Das Amt ist Veranlagungs- und Nachsteuerbehörde für die Steuer und die
 
 Zusatzabgabe.
-Das Amt entscheidet von Amtes wegen über die Befreiung von der
+2 Das Amt entscheidet von Amtes wegen über die Befreiung von der
 Steuerpflicht, soweit diese nicht in die Kompetenz der Direktion fällt. Es
 entscheidet auch über die Rückerstattungsgesuche.
-
-2
 
 11
 
@@ -625,11 +623,8 @@ Grundpfands zuständig.
 5. KAPITEL
 Veranlagung
 Art. 32
-
 Recht auf Veranlagung
-
 1 Der Steueranspruch entsteht:
-
 a) bei Vermögensübergängen von Todes wegen im Zeitpunkt, in dem der
 Erbgang eröffnet wird;
 b) bei Vermögensübergängen aus Nacherbschaft im Zeitpunkt, in dem die
@@ -713,7 +708,6 @@ Mitwirkung
 
 erteilen auf Ersuchen den mit dem Vollzug dieses Gesetzes beauftragten
 Behörden kostenlos alle für die Anwendung des Gesetzes notwendigen
-
 13
 
 Erbschafts- und Schenkungssteuer – G
@@ -738,11 +732,8 @@ Mahnung keine Auskunft erteilt oder keine Belege vorgewiesen wurden
 oder der Vorladung zu einer Befragung nicht Folge geleistet wurde.
 2 Die Anwendung der Strafbestimmungen bleibt vorbehalten.
 Art. 39
-
 Frist und Form der Veranlagung
-
 1 Die Veranlagung erfolgt in der Regel innert 30 Tagen nach Eingang aller
-
 für die Veranlagung relevanten Steuerfaktoren und Belege. Sind gewisse
 Steuerfaktoren, auf die sich die Veranlagung stützt, noch nicht bekannt, so
 kann eine Teilveranlagung vorgenommen werden.
@@ -783,14 +774,12 @@ Abs. 2 Bst. a–c oder über Verzugs- oder Vergütungszinsen kann ebenfalls
 innert 30 Tagen Einsprache erhoben werden.
 Art. 42
 b) Form und Inhalt
-Die Einsprache muss schriftlich erhoben und kurz begründet werden
+1 Die Einsprache muss schriftlich erhoben und kurz begründet werden
 sowie die Anträge der Einsprecherin oder des Einsprechers enthalten.
 2 Die Einsprachebehörde kann eine zusätzliche Frist zur Ergänzung der
 Begründung gewähren.
 3 Fehlen Anträge oder eine Begründung, so wird auf die Einsprache nicht
 eingetreten.
-1
-
 Art. 43
 
 c) Aufschiebende Wirkung
@@ -901,7 +890,7 @@ werden.
 4 Die Inkassokosten gehen zu Lasten der Schuldnerin oder des Schuldners.
 Art. 52
 Haftung
-Die Erbinnen und Erben haften solidarisch bis zum Betrag ihrer
+1 Die Erbinnen und Erben haften solidarisch bis zum Betrag ihrer
 Erbanteile für die gesamte Erbschaftssteuer und die Zusatzabgabe aus dem
 jeweiligen Erbgang einschliesslich der auf die Vermächtnisse entfallenden
 Steuern.
@@ -909,30 +898,22 @@ Steuern.
 Schenker solidarisch mit der beschenkten Person. Erfolgt eine Schenkung
 an mehrere Personen gemeinsam, so haften diese solidarisch mit der
 Schenkerin oder dem Schenker bis zum Betrag, der ihnen zufällt.
-1
-
 Art. 53
 
 Gesetzliches Grundpfandrecht
 
-1
-
 Betrifft eine Zuwendung unter Lebenden oder von Todes wegen ein
-Grundstück, dann ist die Bezahlung der Steuer, der Zusatzabgabe und der
-Verzugszinsen durch ein gesetzliches Grundpfandrecht ohne Eintragung im
-Grundbuch sichergestellt, das allen eingetragenen Grundpfandrechten im
-Rang vorgeht.
-2 Ein gesetzliches Grundpfand im Betrag von über 1000 Franken kann
-gutgläubigen Dritten gegenüber nur dann entgegengehalten werden, wenn
+Grundstück, dann wird die Bezahlung der Steuer, der Zusatzabgabe und der
+Verzugszinsen durch ein gesetzliches Grundpfandrecht sichergestellt (Art.
+324 EGZGB).
+
 17
 
 Erbschafts- und Schenkungssteuer – G
 
-635.2.1
-
-es innert 6 Monaten, nachdem die Veranlagung rechtskräftig wurde, ins
-Grundbuch eingetragen wurde.
 Art. 54
+
+635.2.1
 
 Stundung und Ratenzahlung
 
@@ -977,14 +958,7 @@ notwendigen Beweismitteln eingereicht werden.
 Stellungnahme der Gemeinde eingeholt hat, der die Zusatzabgabe
 geschuldet wird.
 4 Ein Erlassgesuch schiebt die Einsprachefrist nicht auf.
-
-18
-
-Erbschafts- und Schenkungssteuer – G
-
 Art. 57
-
-635.2.1
 
 Nachsteuer
 
@@ -993,13 +967,17 @@ Nachsteuer
 der Schuldnerin oder des Schuldners, unvollständig geblieben, weil die
 zuständige Behörde gewisse Tatsachen und Beweismittel nicht kannte, so
 erhebt das Amt eine Nachsteuer auf der Steuer und der Zusatzabgabe.
+18
+
+Erbschafts- und Schenkungssteuer – G
+
+635.2.1
+
 2 Die Anwendung der Strafbestimmungen bleibt vorbehalten.
+
 Art. 58
-
 Rückforderung
-
 1 Die Schuldnerin oder der Schuldner kann mit schriftlichem Antrag an das
-
 Amt bezahlte Steuern, Zusatzabgaben, Verzugszinsen oder Bussen
 zurückfordern, wenn:
 a) das der Steuer unterliegende Geschäft gerichtlich für nichtig erklärt
@@ -1026,13 +1004,6 @@ Art. 59
 Vollstreckbarkeit
 
 …
-
-19
-
-Erbschafts- und Schenkungssteuer – G
-
-635.2.1
-
 8. KAPITEL
 Strafbestimmungen
 Art. 60
@@ -1044,7 +1015,14 @@ Hinterziehungsversuchs schuldig zu machen, vorsätzlich oder fahrlässig
 namentlich den Pflichten im Zusammenhang mit der Inventaraufnahme
 (Art. 33 Abs. 2) oder der Auskunftspflicht (Art. 34 und 36) nicht
 nachkommt, wird mit Busse bis zu 1000 Franken bestraft.
+19
+
+Erbschafts- und Schenkungssteuer – G
+
+635.2.1
+
 2 In schweren Fällen oder bei Rückfall beträgt die Busse bis zu 10 000
+
 Franken.
 Art. 61
 
@@ -1076,35 +1054,24 @@ b) eine unrechtmässige Rückerstattung oder einen ungerechtfertigten
 Erlass erwirkt.
 2 Die Busse beläuft sich auf höchstens den doppelten Betrag der
 hinterzogenen Steuer.
-
+3 Bei Selbstanzeige wird die Busse in der Regel bis zur Hälfte des
+hinterzogenen Steuerbetrags ermässigt.
+4 Die Steuer und die Zusatzabgabe werden zusätzlich zur Busse geschuldet.
+Art. 63
+bb) Versuch
+1 Wer eine Steuer zu hinterziehen versucht, wird mit Busse bestraft.
+2 Die Busse beträgt bis zu zwei Drittel der Busse, die bei vollendeter
+Steuerhinterziehung festzusetzen wäre.
+Art. 64
+cc) Anstiftung und Gehilfenschaft
+1 Wer jemand anderen vorsätzlich zu einer Hinterziehung anstiftet oder
+dazu vorsätzlich Hilfe leistet, wird, sofern es sich um vollendete
 20
 
 Erbschafts- und Schenkungssteuer – G
 
 635.2.1
 
-3
-
-Bei Selbstanzeige wird die Busse in der Regel bis zur Hälfte des
-hinterzogenen Steuerbetrags ermässigt.
-4 Die Steuer und die Zusatzabgabe werden zusätzlich zur Busse geschuldet.
-Art. 63
-
-bb) Versuch
-
-1 Wer eine Steuer zu hinterziehen versucht, wird mit Busse bestraft.
-2
-
-Die Busse beträgt bis zu zwei Drittel der Busse, die bei vollendeter
-Steuerhinterziehung festzusetzen wäre.
-Art. 64
-
-cc) Anstiftung und Gehilfenschaft
-
-1 Wer
-
-jemand anderen vorsätzlich zu einer Hinterziehung anstiftet oder
-dazu vorsätzlich Hilfe leistet, wird, sofern es sich um vollendete
 Hinterziehung handelt, ohne Rücksicht auf die Strafbarkeit der Schuldnerin
 oder des Schuldners mit einer Busse bis zu 10 000 Franken bestraft. In
 schweren Fällen oder bei Rückfall beträgt die Busse bis zu 20 000 Franken.
@@ -1140,6 +1107,7 @@ e) Juristische Personen
 1 Wurde eine Übertretung zugunsten einer juristischen Person begangen, so
 
 wird diese mit Busse bestraft.
+2
 Werden
 im
 Geschäftsbereich
@@ -1147,32 +1115,33 @@ einer
 juristischen
 Person
 Teilnahmehandlungen (Anstiftung, Gehilfenschaft, Mitwirkung) an
-
-2
-
-21
-
-Erbschafts- und Schenkungssteuer – G
-
-635.2.1
-
 Steuerhinterziehungen Dritter begangen, so gilt Artikel 64 für die
 juristische Person sinngemäss.
 3 Die strafrechtliche Verfolgung der handelnden Organe und der
 Vertreterinnen und Vertreter der juristischen Person nach Artikel 64 bleibt
 vorbehalten.
 Art. 67
+
 f) Verfahren
+
+1
+
 Die Direktion informiert die des Verstosses gegen dieses Gesetz
 verdächtigte Person über die Eröffnung des Verfahrens und fordert sie auf,
 ihre Bemerkungen einzureichen.
 2 Sie setzt die Höhe der Busse unter Berücksichtigung der Schwere des
 Verschuldens und der Tatumstände sowie der persönlichen Verhältnisse der
 zuwiderhandelnden Person fest.
-3 Sie teilt der zuwiderhandelnden Person ihren Entscheid mit einer
-Rechtsmittelbelehrung mit.
-1
+21
 
+Erbschafts- und Schenkungssteuer – G
+
+635.2.1
+
+3
+
+Sie teilt der zuwiderhandelnden Person ihren Entscheid mit einer
+Rechtsmittelbelehrung mit.
 Art. 68
 
 Steuervergehen
@@ -1191,7 +1160,6 @@ b) Behörde, anwendbare Vorschriften
 
 Strafrichterin oder der ordentliche Strafrichter zuständig.
 2 Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches
-
 und das Justizgesetz gelten unter Vorbehalt der besonderen Bestimmungen
 in den Artikeln 75 und 76.
 9. KAPITEL
@@ -1202,20 +1170,10 @@ Steuer und Zusatzabgabe
 a) Veranlagung
 1 Das Recht auf Veranlagung verjährt 5 Jahre, nachdem der Erbgang oder
 die Zuwendung eröffnet wurde.
-
-22
-
-Erbschafts- und Schenkungssteuer – G
-
-635.2.1
-
 2 Dieses Recht ist 10 Jahre nach diesem Zeitpunkt verwirkt. Vorbehalten
-
 bleibt eine längere Frist für die Strafverfolgung.
 Art. 71
-
 b) Nachsteuer
-
 Das Recht auf Einforderung der Nachsteuer für Steuern und Zusatzabgaben
 ist 10 Jahre, nachdem die Veranlagung rechtskräftig geworden ist, verwirkt.
 Vorbehalten bleibt eine längere Frist für die Strafverfolgung.
@@ -1228,15 +1186,19 @@ c) Forderungen
 Fälligkeit.
 2 Sie sind 10 Jahre nach Eintritt der Fälligkeit verwirkt.
 
+22
+
+Erbschafts- und Schenkungssteuer – G
+
 Art. 73
+
+635.2.1
 
 d) Rückforderung
 
 Der Rückforderungsanspruch ist 10 Jahre nach der Bezahlung verwirkt.
 Art. 74
-
 e) Stillstand und Unterbrechung der Verjährung
-
 Artikel 151 Abs. 2 und 3 DStG gilt sinngemäss für den Stillstand und die
 Unterbrechung der Verjährung.
 Art. 75
@@ -1249,30 +1211,21 @@ begangen wurde, verwirkt.
 2 Dieses Recht ist für die Widerhandlungen nach den Artikeln 62–69 nach
 15 Jahren verwirkt.
 Art. 76
-
 b) Bussen
-
 1 Die in Anwendung der Artikel 60–69 verfügten Bussen verjähren 5 Jahre,
-
 nachdem sie rechtskräftig geworden sind. Der Artikel 74 ist anwendbar.
 2 Sie sind 10 Jahre, nachdem die Verfügung rechtskräftig geworden ist,
-
 verwirkt.
 10. KAPITEL
 Schlussbestimmungen
 Art. 77
+
 Übergangsrecht
-Bei Erbgängen, die vor Inkrafttreten dieses Gesetzes eröffnet worden
-sind, sowie Zuwendungen, die vor Inkrafttreten dieses Gesetzes erfolgt
 
 1
 
-23
-
-Erbschafts- und Schenkungssteuer – G
-
-635.2.1
-
+Bei Erbgängen, die vor Inkrafttreten dieses Gesetzes eröffnet worden
+sind, sowie Zuwendungen, die vor Inkrafttreten dieses Gesetzes erfolgt
 sind, werden die Steuer und die Zusatzabgabe weiterhin nach dem Gesetz
 betreffend die Einregistrierungsgebühren und nach dem Tarif der
 Einregistrierungsgebühren erhoben.
@@ -1283,6 +1236,13 @@ Zuwendung vor diesem Zeitpunkt erfolgt ist.
 3 Vor Inkrafttreten dieses Gesetzes begangene Steuerwiderhandlungen
 werden nach altem Recht beurteilt, es sei denn, dass sie nach den neuen
 Bestimmungen milder bestraft werden.
+
+23
+
+Erbschafts- und Schenkungssteuer – G
+
+635.2.1
+
 Art. 78
 
 Änderung bisherigen Rechts
@@ -1318,20 +1278,19 @@ b) der Tarif vom 4. Mai 1934 der Einregistrierungsgebühren (SGF
 c) die Weisung vom 24. Juni 2003 über die Anwendung von Artikel 16
 Bst. b des Tarifs der Einregistrierungsgebühren (SGF 635.2.106).
 Art. 82
-
 Inkrafttreten und Referendum
-
 1 Der Staatsrat setzt das Inkrafttreten dieses Gesetzes fest. 1)
+2 Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht
+dem Finanzreferendum.
+1) Datum des Inkrafttretens: 1. Januar 2008 (StRB 6.11.2007).
 
+Genehmigung
+Die Änderung vom 8.9.2011 ist vom Eidgenössischen Justiz- und
+Polizeidepartement am 21.12.2011 genehmigt worden.
 24
 
 Erbschafts- und Schenkungssteuer – G
 
 635.2.1
-
-2 Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht
-
-dem Finanzreferendum.
-1) Datum des Inkrafttretens: 1. Januar 2008 (StRB 6.11.2007).
 
 25
