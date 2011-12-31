@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/713"
 title: "Ordinanza del 20 ottobre 2010 sul controllo del latte (OCL)"
 short: "OCL"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-713-20110101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-713-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul controllo del latte
 916.351.0
 
 (OCL)
-del 20 ottobre 2010 (Stato 1° gennaio 2011)
+del 20 ottobre 2010 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 15 capoverso 3 e 37 capoverso 1 della legge del 9 ottobre 19921
@@ -227,13 +227,16 @@ le prescrizioni riguardanti i medicamenti sono rispettate.
 3 Se vi è il sospetto che un animale non soddisfi le condizioni sanitarie o le esigenze
 
 riguardanti i medicamenti, esso deve essere sottoposto ad una visita veterinaria.
-4 Per i controlli i Cantoni possono far capo ai servizi accreditati secondo la norma
+4 Per
 
-europea ISO/IEC 17020 «Criteri generali per il funzionamento di vari tipi di organismi che effettuano attività di ispezione»5 e secondo l’ordinanza del 17 giugno 19966
-sull’accreditamento e sulla designazione.
-5 Il rilevamento dei dati relativi al controllo e la frequenza dei controlli sono retti
+i controlli i Cantoni possono avvalersi di organi di controllo accreditati
+secondo la norma europea ISO/IEC 170205 «Criteri generali per il funzionamento
+dei vari tipi di organismi che effettuano attività di ispezione» e secondo l’ordinanza
+del 17 giugno 19966 sull’accreditamento e sulla designazione.7
 
-dall’ordinanza del 14 novembre 20077 sul coordinamento dei controlli.
+5 La frequenza e il coordinamento dei controlli e la registrazione dei dati di controllo
+
+sono retti dall’ordinanza del 26 ottobre 20118 sul coordinamento dei controlli.9
 
 Sezione 5: Provvedimenti amministrativi
 Art. 15
@@ -243,9 +246,10 @@ tura di latte contro un produttore:
 
 4
 5
-
 6
 7
+8
+9
 
 4
 
@@ -259,20 +263,23 @@ b.
 alla quarta contestazione di cellule somatiche nel latte vaccino nel risultato
 medio mensile nell’arco di cinque mesi di analisi;
 
-c.
-
-ad ogni accertamento della presenza di sostanze inibitrici.
-
 RS 946.512
-Il testo di questa norma può essere richiesto all’Associazione svizzera di normazione,
-Bürglistrasse 29, 8400 Winterthur (www.snv.ch). La norma può essere inoltre consultata
-gratuitamente presso l’Ufficio federale di veterinaria, 3003 Berna.
+Il testo di questa norma è ottenibile presso l’Associazione svizzera di normalizzazione,
+Bürglistrasse 29, 8400 Winterthur (www.snv.ch).
 RS 946.512
+Nuovo testo giusta il n. 8 dell’all. 2 all’O del 26 ott. 2011 sul coordinamento dei controlli,
+in vigore dal 1° gen. 2012 (RU 2011 5297).
 RS 910.15
+Nuovo testo giusta il n. 8 dell’all. 2 all’O del 26 ott. 2011 sul coordinamento dei controlli,
+in vigore dal 1° gen. 2012 (RU 2011 5297).
 
 Controllo del latte
 
+c.
+
 916.351.0
+
+ad ogni accertamento della presenza di sostanze inibitrici.
 
 2 I costi di analisi e procedurali legati a una sospensione della fornitura di latte sono
 
@@ -288,13 +295,13 @@ Art. 17
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 23 novembre 20058 concernente la qualità del latte è abrogata.
+L’ordinanza del 23 novembre 200510 concernente la qualità del latte è abrogata.
 Art. 18
 
 Modifica del diritto vigente
 
 Le seguenti ordinanze sono modificate come segue:
-…9
+…11
 Art. 19
 
 Disposizione transitoria
@@ -308,11 +315,11 @@ Entrata in vigore
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2011.
 2 L’articolo 11 capoversi 1–3 entra in vigore il 1° gennaio 2015.
 
-8
-9
+10
+11
 
 [RU 2005 5567, 2006 4863 5217 all n. 5, 2007 6167 all. n. 2, 2008 565, 2009 559]
-Le modifiche possono essere consultate alla RU 2010 5019.]
+Le mod. possono essere consultate alla RU 2010 5019.]
 
 5
 
