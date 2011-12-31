@@ -1,144 +1,96 @@
 ---
 jurisdiction: "NW"
 number: "717.311"
-title: "Gebühren für die Kunden des Veterinäramtes der Urkantone"
+title: "Gebühren für hoheitliche Tätigkeiten des Laboratoriums der Urkantone"
 lang: "de"
-version: "2010-11-05"
-source: "https://www.lexfind.ch/tolv/68675/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/68677/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13403"
 format: "pdf"
 ---
 
-717.311 Gebühren für die Kunden des Veterinäramtes der Urkantone
-vom 5. November 2010 1
+717.311 Gebühren für hoheitliche Tätigkeiten des Laboratoriums der Urkantone
+vom 24. Oktober 2011 1
 I.
 
 ALLGEMEINES
 
+Definition:
+Gebühren:
+Verrechnung hoheitlicher Tätigkeiten als Vollzugsauftrag. Die Gebühren sind nicht mehrwertsteuerpflichtig. für Zertifikate
+wird die Mehrwertsteuer erhoben.
+Tarife:
+Verrechnungen nicht hoheitlicher Tätigkeiten als Dienstleistungsauftrag. Tarife sind mehrwertsteuerpflichtig. Tarife sind
+nicht Gegenstand dieser Regelung.
 1.
 
 Berechnungsbasis
 
-Definitionen:
-Gebühren:
-Verrechnung hoheitlicher Tätigkeiten als Vollzugsauftrag. Die Gebühren verstehen sich exklusive einer allfälligen
-Mehrwertsteuer.
-Berechnungen:
 –
 
-Gebühren werden grundsätzlich nach Aufwandpunkten (AP) berechnet. Ein Aufwandpunkt entspricht dem
-Arbeitsaufwand von einer Minute.
+Gebühren werden nach Aufwandpunkten (AP) berechnet. Ein Aufwandpunkt entspricht dem Arbeitsaufwand von
+einer Minute.
 –
 
-administrativer Aufwand
+Administrativer Aufwand:
+Arbeiten werden durch die Mitarbeiter vom LdU erledigt (auch Amtstierärzte)
 
 –
 
-Arbeiten werden durch Mitarbeiter vom Veterinäramt wie auch von Amtstierärzten erledigt.
-
-–
-
-externer Aufwand
-
-–
-
-Arbeiten werden an Dritte übertragen.
-
-–
-
-Gebühren ergeben sich aus den Aufwandpunkten multipliziert mit dem Kostenfaktor zuzüglich allfälliger
-Laborkosten.
+Gebühren ergeben sich aus den Aufwandpunkten, multipliziert mit dem Kostenfaktor zuzüglich allfälliger Kosten für
+die Analytik von Spesen.
 
 2.
 
 Kostenfaktor
 
-Gemäss Artikel 5 Konkordat 2 setzt die Aufsichtskommission den Kostenfaktor fest.
-Es gelten die folgenden Kostenfaktoren:
-Kostenfaktor ‚Administration’
+Gemäss Artikel 5 Konkordat 2 betreffend das Laboratorium der Urkantone setzt die Aufsichtskommission den
+Kostenfaktor fest.
+Es gilt der folgende Kostenfaktor:
+Kostenfaktor LdU
 
-KF Admin
+= Fr. 2.2/AP
 
-= 1.5
-
-Kostenfaktor ,Extern’
-
-KF Extern
-
-= 2.4
-
-Stundenlohn Admin
-
-= Fr. 90.–/Std.
-
-(= Fr. 1.5 x Aufwandpunkt)
-
-Stundenlohn Extern
-
-= Fr. 144.–/Std.
-
-(= Fr. 2.4 x Aufwandpunkt)
-
-Es gelten somit die folgenden Stundenansätze:
-
+Es gilt somit der folgende Stundenansatz:
+Stundenansatz LdU
 3.
+
+= Fr. 132.–/Std.
+
+(= Fr. 2.2/AP x 60 AP)
 
 Spesen
 
-Es gelten die folgenden Ansätze:
-–
-
-Bahn:
-
-Volltarif
-
-–
-
-Auto:
-
-Fr. –.75/km
-
-–
-
-Halbtagesentschädigung:
-
-Fr. 5.–
-
-–
-
-Mittag-/bzw. Nachtessen
-
-Fr. 25.–
-
-–
-
-Weitere Spesen
-
-gemäss Beleg
-
-–
-
-Porto, Telefon
-
-nach Aufwand
-
-–
-
-pro Kopie
-
-Fr. –.50
-
+Für Spesen gelten die Vollzugsverordnung zur Personal- und Besoldungsverordnung des Kantons Schwyz (SZ 145.111)
+und das Spesenreglement des Kantons Schwyz.
 4.
 
 Zahlungsbedingungen
-1 Zahlungen sind 30 Tage nach Rechnungsstellung fällig.
 
-2 Die erste Mahnung erfolgt 45 Tage nach Datum der Rechnungsstellung.
-3 Die zweite Mahnung erfolgt 65 Tage nach Datum der Rechnungsstellung.
-4 Die dritte Mahnung erfolgt 80 Tage nach Datum der Rechnungsstellung.
-5 Ab der zweiten Mahnung werden Mahnspesen verlangt, die bei der zweiten Mahnung Fr. 10.00 und bei der dritten
+–
+
+Zahlungen sind 30 Tage nach Rechnungsstellung fällig.
+
+–
+
+Die erste Mahnung erfolgt 45 Tage nach Datum der Rechnungsstellung.
+
+–
+
+Die zweite Mahnung erfolgt 65 Tage nach Datum der Rechnungsstellung.
+
+–
+
+Die dritte Mahnung erfolgt 80 Tage nach Datum der Rechnungsstellung.
+
+–
+
+Ab der zweiten Mahnung werden Mahnspesen verlangt, die bei der zweiten Mahnung Fr. 10.00 und bei der dritten
 Mahnung Fr. 20.00 betragen.
-6 Skontoabzüge sind nicht gestattet und werden nachbelastet.
+
+–
+
+Skontoabzüge sind nicht gestattet und werden nachbelastet.
 
 5.
 
@@ -151,8 +103,43 @@ II.
 
 GEBÜHREN
 
-Die Erstinspektion/Betriebskontrolle ist grundsätzlich kostenlos. Eine Gebühr kann trotzdem bei schweren Verstössen
-verrechnet werden. Für Nachkontrollen bei erneuten Beanstandungen werden Minimalgebühren erhoben:
+1.
+
+Kontrollen
+
+–
+
+Die Grund- und Zwischenkontrollen sind grundsätzlich kostenlos.
+
+–
+
+Im Fall von Beanstandungen wird eine Gebühr gemäss dem entstandenen Aufwand erhoben. Es wird jedoch
+mindestens eine Stunde Arbeitszeit (60 AP) in Rechnung gestellt.
+
+–
+
+Nachkontrollen sind kostenpflichtig.
+
+–
+
+Bei kostenpflichtigen Kontrollen richtet sich die Höhe der Gebühren nach dem entstandenen Aufwand.
+
+2.
+
+Analytik
+
+–
+
+Es werden nur die beanstandeten Analysenparameter in Rechnung gestellt.
+
+–
+
+Die Tarife für die einzelnen Analysenparameter sind in der Tarifliste aufgeführt.
+
+3.
+
+Spezifische Gebühren
+
 1.
 
 Fleischhygiene, Gebühren der Schlachtbetriebe für Schlachttier- und Fleischuntersuchungen der
@@ -210,7 +197,7 @@ Schaf, Ziege
 
 1.25
 
-Schweine in Betrieben mit Schlachtstrasse mit mehr als 100`000
+Schweine in Betrieben mit Schlachtstrasse mit mehr als 100'000
 Schlachtungen
 
 3.50
@@ -224,6 +211,7 @@ Anderes Schlachtvieh
 1.27
 
 Hausgeflügel, Hauskaninchen, Fische: nach Aufwand je Stunde
+
 144.–
 
 In Schlachtbetrieben werden die Kosten für die Schlachttieruntersuchung und die Fleischkontrolle nach Aufwand
@@ -263,25 +251,21 @@ Ohne Hängebahn-Waage, je Kleinvieh
 
 Viehhandel
 
-2.
-
-Viehhandel
-
 2.1
 
 Grundgebühren
 
 2.11
 
-Für den Handel mit Pferden, Maultieren, Eseln und Grossvieh (Rindvieh über
-3 Monate)
+Für den Handel mit Pferden, Maultieren, Eseln und Grossvieh
+(Rindvieh über 3 Monate)
 
 200.–
 
 2.12
 
-Für den Handel mit Kleinvieh (Kälber unter 3 Monaten, Schafe, Ziegen,
-Schweine)
+Für den Handel mit Kleinvieh (Kälber unter 3 Monaten, Schafe,
+Ziegen, Schweine)
 
 100.–
 
@@ -327,15 +311,16 @@ Kanzleigebühr für Ausstellung des Viehhandelspatentes
 
 2.4
 
-Kautionsgebühr (*gemäss Angabe des Viehhandelskonkordates oder des
-SVV)
+Kautionsgebühr
+(* gemäss Angabe des Viehhandelskonkordates oder des SVV)
 
 *
 
 Endnoten
 1
 
-A 2010, 1982
+A 2011, 1629; gemäss Beschluss der Aufsichtskommission des Laboratoriums der Urkantone; in Kraft seit 1. Januar
+2012
 
 2
 
