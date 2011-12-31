@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "131.111"
 title: "Verordnung zum Gesetz über die politischen Rechte"
 lang: "de"
-version: "2010-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/131.111/versions/301/show_as_json"
+version: "2012-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/131.111/versions/1206/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/564"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die politischen Rechte
 
 (VGPR)
 
-Vom 25.11.1992 (Stand 01.01.2010)
+Vom 25.11.1992 (Stand 01.01.2012)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -187,7 +187,7 @@ beschliesst:
 
 <sup>1</sup> Die Urnenöffnungszeit hat am Hauptwahl- oder Hauptabstimmungstag mindestens eine halbe Stunde zu betragen. \*
 
-<sup>2</sup> Spätestens um 12 Uhr am Hauptwahl- oder Hauptabstimmungstag sind die Urnen zu schliessen.
+<sup>2</sup> Spätestens um 11 Uhr am Hauptwahl- oder Hauptabstimmungstag sind die Urnen zu schliessen. \*
 
 # 5. Wahl- und Abstimmungsunterlagen, Anmeldeverfahren \*
 
@@ -211,7 +211,7 @@ beschliesst:
 
 <sup>2</sup> Bei gleichzeitiger Abstimmung über mehrere Vorlagen oder Wahlgeschäfte können die Stimm- und Wahlzettel zur Unterscheidung verschiedene Farben und Grössen aufweisen.
 
-<sup>3</sup> Bei Nationalrats- und Grossratswahlen sowie kantonalen Mehrheitswahlen und Abstimmungen stellt die Staatskanzlei, bei Bezirks- und Kreiswahlen das Bezirksamt den Gemeinden die amtlichen Stimm- und Wahlzettel rechtzeitig und unentgeltlich zur Verfügung. \*
+<sup>3</sup> Die Staatskanzlei stellt den Gemeinden die amtlichen Stimm- und Wahlzettel bei allen nicht kommunalen Wahlen und Abstimmungen rechtzeitig und unentgeltlich zur Verfügung. \*
 
 ###### § 20a \* Argumente für Abstimmungserläuterungen \*
 
@@ -219,7 +219,7 @@ beschliesst:
 
 <sup>2</sup> Die Argumente dürfen den Umfang einer normal beschriebenen A4-Seite nicht übersteigen.
 
-<sup>3</sup> Kann der Regierungsrat die Argumente nicht oder nur teilweise übernehmen, teilt er dies dem Urheberkomitee unter Angabe der Gründe mit.
+<sup>3</sup> Kann der Regierungsrat beziehungsweise der Gemeinderat die Argumente nicht oder nur teilweise übernehmen, teilt er dies dem Urheberkomitee unter Angabe der Gründe mit. \*
 
 ###### § 21 Vorlagen \*
 
@@ -233,7 +233,7 @@ beschliesst:
 
 ###### § 21b \* Zuständige Behörde, Inhalt der Anmeldung
 
-<sup>1</sup> Bei kantonalen Wahlen sind die Anmeldungen der Kandidaturen bei der Staatskanzlei, bei Gemeindewahlen bei der Gemeindekanzlei und bei den übrigen Wahlen beim Bezirksamt einzureichen. \*
+<sup>1</sup> Die Anmeldungen der Kandidaturen sind bei Wahlen in Gemeinden und Gemeindeverbänden der zuständigen Gemeindekanzlei, bei den übrigen Wahlen der Staatskanzlei einzureichen. \*
 
 <sup>2</sup> Die Anmeldung muss den Familien- und Vornamen, das Geburtsjahr, den Heimatort und bei Gemeindewahlen die Strasse und Hausnummer, bei den übrigen Wahlen den Wohnort der Vorgeschlagenen enthalten. Ferner ist die Partei oder die Gruppierung, welche einen Kandidaten vorschlägt, anzugeben.
 
@@ -255,7 +255,7 @@ beschliesst:
 
 <sup>1</sup> Die als Werbematerial dienenden Flugblätter dürfen höchstens ein Papiergewicht von 80 gm² haben, maximal Format A3 aufweisen und sind auf Format A5 gefaltet der Verpackungsstelle anzuliefern.
 
-<sup>2</sup> Die Parteien und politischen Gruppierungen, die sich am Versand der Flugblätter im betreffenden Wahlkreis beteiligen wollen, haben dies mit der Einreichung der Wahlvorschläge der zuständigen Einreichungsstelle verbindlich zu melden. Die Bezirksämter geben die eingegangenen Meldungen umgehend an die Staatskanzlei weiter. \*
+<sup>2</sup> Die Parteien und politischen Gruppierungen, die sich am Versand der Flugblätter im betreffenden Wahlkreis beteiligen wollen, haben dies mit der Einreichung der Wahlvorschläge der zuständigen Einreichungsstelle gemäss Absatz 4 und 5 verbindlich zu melden. \*
 
 <sup>3</sup> Im jeweiligen Wahlkreis sind Verpackung und Versand an die Gemeinden für alle Beteiligten zu gleichen Bedingungen durchzuführen. Mit der Anmeldung verpflichten sich die Beteiligten zur Übernahme der anteilsmässig anfallenden Kosten.
 
@@ -348,28 +348,28 @@ beschliesst:
 
 ###### § 32 Meldung
 
-<sup>1</sup> Die Ergebnisse eidgenössischer und kantonaler Wahlen und Abstimmungen sind durch das Wahlbüro unverzüglich dem Bezirksamt zuhanden der Staatskanzlei zu melden. Diese ermittelt das Gesamtergebnis für den Kanton.
+<sup>1</sup> Die Ergebnisse eidgenössischer und kantonaler Wahlen und Abstimmungen sowie der Bezirks- und Kreiswahlen sind durch das Wahlbüro unverzüglich der Staatskanzlei zu melden. Diese ermittelt das jeweilige Gesamtergebnis. \*
 
 ###### § 33 Weiterleitung, Mitteilung \*
 
-<sup>1</sup> Das Wahlbüro übermittelt das Protokoll am Tage nach dem Hauptwahl- oder Hauptabstimmungstag an das Bezirksamt.
+<sup>1</sup> Bei eidgenössichen und kantonalen Wahlen und Abstimmungen übermittelt das Wahlbüro das Protokoll nach dessen Erstellung umgehend an die Staatskanzlei. \*
 
-<sup>2</sup> Das Bezirksamt leitet die Protokolle, mit der kreis- oder bezirksweisen Zusammenstellung der Ergebnisse, zuhanden der für die Genehmigung zuständigen Behörde beförderlich weiter an: \*
+<sup>2</sup> Die Staatskanzlei teilt anderen Verwaltungsstellen diejenigen Daten zu den gewählten Personen mit, welche von diesen zur Erfüllung ihrer Aufgaben benötigt werden. \*
 
-- a) die Staatskanzlei bei eidgenössischen und kantonalen Wahlen und Abstimmungen;
-- b) \* das Departement Volkswirtschaft und Inneres bei Bezirks- und Kreiswahlen.
+- a) \* …
+- b) \* …
 
-<sup>3</sup> Es teilt dem Departement Volkswirtschaft und Inneres die Namen der gewählten Gemeinderäte, Gemeindeammänner und Vizeammänner mit. \*
+<sup>3</sup> Das Wahlbüro teilt dem Departement Volkswirtschaft und Inneres die Namen aller auf kommunaler Ebene vom Volk gewählten Mitglieder von Behörden und Kommissionen mit. \*
 
 ###### § 34 Stimm- und Wahlzettel; Stimmrechtsausweise
 
-<sup>1</sup> Die Stimm- und Wahlzettel sind versiegelt, gegebenenfalls nach den einzelnen Abstimmungen und Wahlgängen getrennt, zugleich mit dem Protokoll dem Bezirksamt abzuliefern.
+<sup>1</sup> Die Stimm- und Wahlzettel, die Stimmrechtsausweise sowie die ausgesonderten ungültigen brieflichen Stimmabgaben sind von den Gemeinden mindestens während eines Monats ab Hauptwahl- oder Hauptabstimmungstag beziehungsweise bis nach rechtskräftiger Erledigung allfälliger Beschwerdeverfahren versiegelt, gegebenenfalls nach den einzelnen Abstimmungen und Wahlgängen getrennt, an einem sicheren Ort aufzubewahren. Danach sind sie auf geeignete Weise zu vernichten. \*
 
-<sup>2</sup> Dem Bezirksamt nicht abzuliefern sind die Stimm- und Wahlzettel aus den Abstimmungen und Wahlen, bei denen die Genehmigung des Protokolls dem Bezirksamt obliegt.
+<sup>2</sup> … \*
 
-<sup>3</sup> Die Stimm- und Wahlzettel sind mindestens während eines Monats ab Hauptwahl- oder Hauptabstimmungstag bzw. bis nach rechtskräftiger Erledigung allfälliger Beschwerdeverfahren versiegelt aufzubewahren. Danach sind sie auf geeignete Weise zu vernichten.
+<sup>3</sup> … \*
 
-<sup>4</sup> Für die gleiche Zeitdauer wie die Stimm- und Wahlzettel sind in der Gemeinde die Stimmrechtsausweise sowie die ausgesonderten ungültigen brieflichen Stimmabgaben aufzubewahren.
+<sup>4</sup> … \*
 
 # 8. Wahlen
 
@@ -379,7 +379,7 @@ beschliesst:
 
 ###### § 37 Wahlfähigkeitsausweis, Wahlannahmeerklärung
 
-<sup>1</sup> Die Wahlannahmeerklärung ist zusammen mit dem Wählbarkeitsausweis der für die Genehmigung des Wahlprotokolls zuständigen Behörde weiterzuleiten.
+<sup>1</sup> Die Wahlannahmeerklärung ist zusammen mit dem Wählbarkeitsausweis der Staatskanzlei einzureichen. \*
 
 <sup>2</sup> Die Beibringung eines Wählbarkeitsausweises ist nicht erforderlich bei Wiederwahlen oder wenn der Gewählte ein anderes öffentliches Amt bekleidet.
 
@@ -542,6 +542,22 @@ Bd. 14 S. 191
 | 24.06.2009 | 01.01.2010 | § 14c | eingefügt | 2009 S. 316 |
 | 24.06.2009 | 01.01.2010 | § 14d | eingefügt | 2009 S. 316 |
 | 24.06.2009 | 01.01.2010 | § 14e | eingefügt | 2009 S. 316 |
+| 28.09.2011 | 01.01.2012 | § 18 Abs. 2 | geändert | 2011/6-14 |
+| 28.09.2011 | 01.01.2012 | § 20 Abs. 3 | geändert | 2011/6-14 |
+| 28.09.2011 | 01.01.2012 | § 20a Abs. 3 | geändert | 2011/6-14 |
+| 28.09.2011 | 01.01.2012 | § 21b Abs. 1 | geändert | 2011/6-14 |
+| 28.09.2011 | 01.01.2012 | § 22 Abs. 2 | geändert | 2011/6-14 |
+| 28.09.2011 | 01.01.2012 | § 32 Abs. 1 | geändert | 2011/6-14 |
+| 28.09.2011 | 01.01.2012 | § 33 Abs. 1 | geändert | 2011/6-14 |
+| 28.09.2011 | 01.01.2012 | § 33 Abs. 2 | geändert | 2011/6-14 |
+| 28.09.2011 | 01.01.2012 | § 33 Abs. 2, lit. a) | aufgehoben | 2011/6-14 |
+| 28.09.2011 | 01.01.2012 | § 33 Abs. 2, lit. b) | aufgehoben | 2011/6-14 |
+| 28.09.2011 | 01.01.2012 | § 33 Abs. 3 | geändert | 2011/6-14 |
+| 28.09.2011 | 01.01.2012 | § 34 Abs. 1 | geändert | 2011/6-14 |
+| 28.09.2011 | 01.01.2012 | § 34 Abs. 2 | aufgehoben | 2011/6-14 |
+| 28.09.2011 | 01.01.2012 | § 34 Abs. 3 | aufgehoben | 2011/6-14 |
+| 28.09.2011 | 01.01.2012 | § 34 Abs. 4 | aufgehoben | 2011/6-14 |
+| 28.09.2011 | 01.01.2012 | § 37 Abs. 1 | geändert | 2011/6-14 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -564,20 +580,25 @@ Bd. 14 S. 191
 | § 14d | 24.06.2009 | 01.01.2010 | eingefügt | 2009 S. 316 |
 | § 14e | 24.06.2009 | 01.01.2010 | eingefügt | 2009 S. 316 |
 | § 18 Abs. 1 | 17.05.2000 | 01.07.2000 | geändert | 2000 S. 91 |
+| § 18 Abs. 2 | 28.09.2011 | 01.01.2012 | geändert | 2011/6-14 |
 | Titel 5. | 17.05.2000 | 01.07.2000 | geändert | 2000 S. 91 |
 | § 20 Abs. 3 | 15.09.2004 | 01.11.2004 | geändert | 2004 S. 119 |
+| § 20 Abs. 3 | 28.09.2011 | 01.01.2012 | geändert | 2011/6-14 |
 | § 20a | 17.05.2000 | 01.07.2000 | eingefügt | 2000 S. 91 |
 | § 20a | 19.11.2008 | 01.01.2009 | Titel geändert | 2008 S. 520 |
 | § 20a Abs. 1 | 19.11.2008 | 01.01.2009 | geändert | 2008 S. 520 |
+| § 20a Abs. 3 | 28.09.2011 | 01.01.2012 | geändert | 2011/6-14 |
 | § 21 | 19.11.2008 | 01.01.2009 | Titel geändert | 2008 S. 520 |
 | § 21 Abs. 2 | 19.11.2008 | 01.01.2009 | aufgehoben | 2008 S. 520 |
 | § 21a | 12.11.1997 | 01.01.1998 | eingefügt | 1997 S. 378 |
 | § 21b | 12.11.1997 | 01.01.1998 | eingefügt | 1997 S. 378 |
 | § 21b Abs. 1 | 17.05.2000 | 01.07.2000 | geändert | 2000 S. 91 |
+| § 21b Abs. 1 | 28.09.2011 | 01.01.2012 | geändert | 2011/6-14 |
 | § 21c | 17.05.2000 | 01.07.2000 | totalrevidiert | 2000 S. 91 |
 | § 21d | 17.05.2000 | 01.07.2000 | totalrevidiert | 2000 S. 91 |
 | § 21e | 17.05.2000 | 01.07.2000 | aufgehoben | 2000 S. 91 |
 | § 22 Abs. 2 | 12.11.1997 | 01.01.1998 | geändert | 1997 S. 378 |
+| § 22 Abs. 2 | 28.09.2011 | 01.01.2012 | geändert | 2011/6-14 |
 | § 22 Abs. 4, lit. c) | 12.11.1997 | 01.01.1998 | geändert | 1997 S. 378 |
 | § 23 Abs. 1 | 13.09.2006 | 01.01.2007 | geändert | 2006 S. 178 |
 | § 24 | 12.11.1997 | 01.01.1998 | totalrevidiert | 1997 S. 378 |
@@ -590,12 +611,23 @@ Bd. 14 S. 191
 | § 29 | 19.11.2008 | 01.01.2009 | totalrevidiert | 2008 S. 520 |
 | § 30 | 12.11.1997 | 01.01.1998 | totalrevidiert | 1997 S. 378 |
 | § 31 | 12.11.1997 | 01.01.1998 | totalrevidiert | 1997 S. 378 |
+| § 32 Abs. 1 | 28.09.2011 | 01.01.2012 | geändert | 2011/6-14 |
 | § 33 | 17.05.2000 | 01.07.2000 | Titel geändert | 2000 S. 91 |
+| § 33 Abs. 1 | 28.09.2011 | 01.01.2012 | geändert | 2011/6-14 |
 | § 33 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 349 |
+| § 33 Abs. 2 | 28.09.2011 | 01.01.2012 | geändert | 2011/6-14 |
+| § 33 Abs. 2, lit. a) | 28.09.2011 | 01.01.2012 | aufgehoben | 2011/6-14 |
 | § 33 Abs. 2, lit. b) | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 349 |
+| § 33 Abs. 2, lit. b) | 28.09.2011 | 01.01.2012 | aufgehoben | 2011/6-14 |
 | § 33 Abs. 3 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 349 |
+| § 33 Abs. 3 | 28.09.2011 | 01.01.2012 | geändert | 2011/6-14 |
+| § 34 Abs. 1 | 28.09.2011 | 01.01.2012 | geändert | 2011/6-14 |
+| § 34 Abs. 2 | 28.09.2011 | 01.01.2012 | aufgehoben | 2011/6-14 |
+| § 34 Abs. 3 | 28.09.2011 | 01.01.2012 | aufgehoben | 2011/6-14 |
+| § 34 Abs. 4 | 28.09.2011 | 01.01.2012 | aufgehoben | 2011/6-14 |
 | § 35 | 17.05.2000 | 01.07.2000 | aufgehoben | 2000 S. 91 |
 | § 36 | 19.11.2008 | 01.01.2009 | aufgehoben | 2008 S. 520 |
+| § 37 Abs. 1 | 28.09.2011 | 01.01.2012 | geändert | 2011/6-14 |
 | § 39 Abs. 3, lit. g) | 17.05.2000 | 01.07.2000 | eingefügt | 2000 S. 91 |
 | § 40 | 17.05.2000 | 01.07.2000 | totalrevidiert | 2000 S. 91 |
 | § 41 | 12.11.1997 | 01.01.1998 | totalrevidiert | 1997 S. 378 |
