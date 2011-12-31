@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "822a"
 title: "Personalreglement für die Luzerner Psychiatrie"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/61731/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/61733/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11662"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 822a
 Personalreglement
 für die Luzerner Psychiatrie
-vom 22. November 2007* (Stand 1. Januar 2008)
+vom 22. November 2007* (Stand 1. Januar 2012)
 
 Der Spitalrat der Luzerner Psychiatrie,
 gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006 1,
@@ -22,11 +22,11 @@ I. Allgemeine Bestimmung
 §1
 
 Geltungsbereich
-Dieses Reglement ordnet das Arbeitsverhältnis der Angestellten der Luzerner Psychiatrie.
+
 1
 
+Dieses Reglement ordnet das Arbeitsverhältnis der Angestellten der Luzerner Psychiatrie.
 2
-
 Insoweit dieses Reglement keine Bestimmungen enthält, ist das Personalrecht des Kantons Luzern anzuwenden. Ausgenommen von der Anwendung sind gemäss Spitalgesetz
 § 30, die §§ 3, 42, 43 und 69 des Personalgesetzes vom 26. Juni 2001 2.
 
@@ -89,10 +89,11 @@ III. Arbeitsverhältnis
 §3
 
 Art und Begründung der Anstellung
-Die Anstellungen können durch Wahl oder, wenn betriebliche Gründe individuelle
-Abmachungen nahelegen, durch öffentlich-rechtlichen Vertrag erfolgen.
+
 1
 
+Die Anstellungen können durch Wahl oder, wenn betriebliche Gründe individuelle
+Abmachungen nahelegen, durch öffentlich-rechtlichen Vertrag erfolgen.
 2
 
 In besonderen Fällen kann die Luzerner Psychiatrie anstelle des öffentlich-rechtlichen
@@ -107,11 +108,12 @@ IV. Rechte
 §4
 
 Dienstaltersgeschenk
+
+1
+
 Die Angestellten erhalten nach 10 und 15 Dienstjahren 5 Arbeitstage, nach 20, 25 und
 35 Dienstjahren 10 Arbeitstage sowie nach 30 und 40 Dienstjahren 20 Arbeitstage besoldeten Urlaub. In Ausnahmefällen kann das Dienstaltersgeschenk im gegenseitigen
 Einvernehmen in Form von Geld ausgerichtet werden.
-1
-
 2
 Die Dienstjahre werden längstens bis zum 65. Altersjahr berücksichtigt. Wurde das
 Arbeitsverhältnis unterbrochen, werden die Dienstjahre vor dem Unterbruch mitgezählt.
@@ -157,11 +159,12 @@ um Leistungen bis 10 000 Franken entscheidet die Leitung des Personaldienstes, b
 §7
 
 Leistungen des Personalhilfsfonds
+
+1
+
 Unter den Voraussetzungen des § 5 dieses Reglements, können den Angestellten oder
 den Bezügerinnen und Bezügern einer Alters- oder Invalidenrente der zuständigen Vorsorgeeinrichtung zinslose Darlehen gewährt oder Geldleistungen ausgerichtet werden.
 Die Kombination beider Leistungsarten ist möglich.
-1
-
 2
 
 Art und Höhe der Leistungen richten sich insbesondere nach dem Grund des Gesuchs,
@@ -173,9 +176,10 @@ V. Verschiedene Bestimmungen
 §8
 
 Personalkommission und Personalorganisationen
-Das Mitspracherecht der Angestellten in Personalangelegenheiten ist mittels Personalkommission, deren Mitglieder Mitarbeitende der Luzerner Psychiatrie sind, gewährleistet.
+
 1
 
+Das Mitspracherecht der Angestellten in Personalangelegenheiten ist mittels Personalkommission, deren Mitglieder Mitarbeitende der Luzerner Psychiatrie sind, gewährleistet.
 2
 
 Die Zusammenarbeit mit den Personalorganisationen ist gemäss § 61 des Personalgesetzes geregelt.
@@ -183,11 +187,13 @@ Die Zusammenarbeit mit den Personalorganisationen ist gemäss § 61 des Personal
 §9
 
 Schlichtungsstelle
+
 Die Bestimmungen des Personalgesetzes über die Schlichtungsstelle sind für die Angestellten der Luzerner Psychiatrie sinngemäss anwendbar.
 
 § 10
 
 Besondere Versicherung für leitende Angestellte
+
 Der Spitalrat kann eine Zusatzvorsorge für leitende Angestellte abschliessen.
 
 Nr. 822a
@@ -198,27 +204,35 @@ VI. Zuständigkeit
 § 11
 
 Wahl und Entlassung
-Zuständig für die Anstellung und die Entlassung von Chefärztinnen und -ärzten ist der
-Spitalrat auf Antrag der Direktorin oder des Direktors.
+
 1
 
+Zuständig für die Anstellung und die Entlassung von Chefärztinnen und -ärzten ist der
+Spitalrat auf Antrag der Direktorin oder des Direktors.
 2
+
 Für die Anstellung und Entlassung aller übrigen Mitarbeitenden ist die Direktorin oder
 der Direktor zuständig. Sie oder er kann die Kompetenz mit Ausnahme der CoChefärztinnen und -ärzte sowie der Leitenden Ärztinnen und Ärzte dem Personaldienst
 delegieren.
 
 § 12
+
 Übrige Personalentscheide
+
 Zuständige Behörde für die übrigen Personalentscheide ist die Direktorin oder der Direktor. Sie oder er kann die Befugnis an den Personaldienst delegieren.
 
 VII. Sonderbestimmungen
 § 13
+
 Ärztliches Personal
+
 Für das ärztliche Personal gelten im Weiteren die Bestimmungen gemäss Anhang.
 
 VIII. Schlussbestimmungen
 § 14
+
 Inkrafttreten
+
 Das Personalreglement tritt am 1. Januar 2008 in Kraft. Es ist zu veröffentlichen.
 
 Luzern, 22. November 2007
@@ -240,7 +254,6 @@ A. Chef-, Co-Chef- und Leitende Ärztinnen und Ärzte
 Das Anstellungsverhältnis zwischen der Luzerner Psychiatrie und den Chefärztinnen
 und -ärzten, den Co-Chefärztinnen und -ärzten und den Leitenden Ärztinnen und Ärzten
 ist ein unbefristetes öffentlich-rechtliches Arbeitsverhältnis im Sinne von § 5 des Personalgesetzes. Es wird durch Wahl und deren Annahme begründet (§ 8 Personalgesetz).
-
 2
 
 Die Frist für die Beendigung des Arbeitsverhältnisses beträgt sechs Monate.
@@ -251,6 +264,7 @@ Die Chefärztinnen und -ärzte führen ihren Fachbereich nach den Grundsätzen d
 
 2.2 Stellenbeschreibung
 1
+
 Die Chefärztinnen und -ärzte erstellen in Absprache mit der Direktion ihre Stellenbeschreibung mit einem Organisationsschema für ihren Verantwortungsbereich. Darin sind
 insbesondere die Stellvertretungen zu regeln.
 2
@@ -286,9 +300,7 @@ Verfügung. Für weiteren Urlaub zum Besuch von Fortbildungsveranstaltungen, bed
 
 Die Luzerner Psychiatrie fördert im Rahmen ihrer Möglichkeiten die Forschungstätigkeiten der Chefärztinnen und -ärzte.
 2
-
 Die Chefärztinnen und -ärzte können in ihrem Verantwortungsbereich Forschungstätigkeiten insoweit ausüben, als dadurch der Dienstbetrieb nicht beeinträchtigt wird.
-
 3
 
 Beanspruchen sie die betriebliche Infrastruktur und das Personal in grösserem Umfang,
@@ -299,6 +311,7 @@ Akademie der Medizinischen Wissenschaften.
 
 2.7 Aus-, Weiter- und Fortbildung
 1
+
 Die Chefärztinnen und -ärzte sind verantwortlich für die Aus-, Weiter- und Fortbildung
 der ihnen unterstellten Ärztinnen und Ärzte, sowie der Unterassistentinnen und assistenten.
 
@@ -348,14 +361,13 @@ Nr. 822a
 1
 
 Die Besoldung der Chefärztinnen und -ärzte besteht aus dem Grundlohn, dem variablen Lohn und allfälligen Zulagen.
-
 2
 
 Der Spitalrat legt die Besoldung auf Antrag der Direktorin oder des Direktors fest.
 
 2.15 Grundlohn
 Die Chefärztinnen und -ärzte haben für die Erfüllung ihrer Funktion Anspruch auf einen
-jährlichen festen Grundlohn von 200 000 Franken, Indexstand 104,4 Punkte gemäss dem
+jährlichen festen Grundlohn von 200000 Franken, Indexstand 104,4 Punkte gemäss dem
 Landesindex der Konsumentenpreise (Mai 2000 = 100).
 
 2.16 Variabler Lohn
@@ -370,12 +382,15 @@ c. die Leistungserwartung.
 Die Direktorin oder der Direktor legt mit den Chefärztinnen und -ärzten jährlich die zu
 erreichenden Ziele schriftlich fest.
 3
+
 Ergibt das jährliche Beurteilungs- und Fördergespräch mit der administrativ vorgesetzten Stelle, dass die Chefärztin oder der Chefarzt die Ziele gemäss Absatz 2 nicht erreicht
 hat, kann die Direktorin oder der Direktor nach Rücksprache mit dem Spitalrat bis maximal 20 Prozent weniger als den festgelegten variablen Lohn auszahlen.
+
 4
 
 Ergibt das jährliche Beurteilungs- und Fördergespräch mit der administrativ vorgesetzten Stelle, dass die Chefärztin oder der Chefarzt die Ziele übertroffen hat, kann die Direktorin oder der Direktor nach Rücksprache mit dem Spitalrat bis maximal 20 Prozent
 mehr als den festgelegten variablen Lohn auszahlen.
+
 5
 
 Ändern sich die Verhältnisse, die zur Festsetzung des variablen Lohns geführt haben
@@ -383,6 +398,7 @@ wesentlich, kann ihn der Spitalrat auf Antrag der Direktorin oder des Direktors 
 
 2.17 Zulagen
 1
+
 Die Chefärztinnen und -ärzte haben Anspruch auf eine Zulage für
 a. die Übernahme einer Funktion in der Geschäftsleitung
 b. die Absolvierung von Diensten, sofern die dafür aufgewendete Zeit nicht durch
@@ -397,6 +413,7 @@ Nr. 822a
 
 Die Summe aller Zulagen einer Chefärztin oder eines Chefarztes darf pro Jahr gesamthaft 30 000 Franken nicht übersteigen.
 3
+
 Erfüllt die Chefärztin oder der Chefarzt die besondere Funktion oder die zusätzlich
 übertragenen Dienste nicht mehr persönlich, entfällt die Zulage im darauf folgenden
 Monat.
@@ -412,10 +429,11 @@ den doppelten Grundlohn.
 
 2.20 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 Für die berufliche Alters-, Hinterlassenen- und Invalidenversicherung der Chefärztinnen
-und -ärzte gelten § 63 des Personalgesetzes und die Verordnung über die Luzerner Pensionskasse vom 11. Mai 19993.
+und -ärzte gelten § 63 des Personalgesetzes und die Verordnung über die Luzerner Pensionskasse vom 11. Mai 1999 3.
 
 2.21 Ferien
 1
+
 Die Chefärztinnen und -ärzte haben Anspruch auf 30 Arbeitstage Ferien pro Kalenderjahr.
 2
 
@@ -440,6 +458,7 @@ und der Wirtschaftlichkeit.
 
 3.2 Stellenbeschreibung
 1
+
 Die Chefärztin oder der Chefarzt erstellt in Absprache mit der Co-Chefärztin oder dem
 Co-Chefarzt beziehungsweise der Leitenden Ärztin oder dem Leitenden Arzt deren Stellenbeschreibungen. Darin sind insbesondere die Stellvertretungen zu regeln. Die Stellenbeschreibung ist dem Antrag auf die Wahl beizulegen.
 2
@@ -451,11 +470,12 @@ Aufgabenbereich verantwortlich für die fachgerechte ärztliche Untersuchung, Be
 Stellenbeschreibung bleiben vorbehalten.
 
 3.4 Personelle Verantwortung
-Die Co-Chefärztinnen und -ärzte und die Leitenden Ärztinnen und Ärzte sind verantwortlich für die Tätigkeit der ihnen zugeteilten Ärztinnen und Ärzte sowie der Unterassistentinnen und -assistenten.
-
 1
 
+Die Co-Chefärztinnen und -ärzte und die Leitenden Ärztinnen und Ärzte sind verantwortlich für die Tätigkeit der ihnen zugeteilten Ärztinnen und Ärzte sowie der Unterassistentinnen und -assistenten.
+
 2
+
 Sie sind verantwortlich für die Tätigkeit des ihnen zugeteilten medizinischen Fachund Hilfspersonals sowie des Pflegepersonals, soweit es sich um medizinische Belange
 handelt.
 
@@ -476,7 +496,6 @@ Sie beteiligen sich an den Aus-, Weiter- und Fortbildungsveranstaltungen für da
 
 3.6 Antragsrecht
 1
-
 Die Co-Chefärztinnen und -ärzte und die Leitenden Ärztinnen und Ärzte haben in ihrem Aufgabenbereich gegenüber ihren Chefärztinnen und -ärzten ein Antragsrecht für
 Anschaffungen, für die Errichtung und Besetzung von ärztlichen Stellen sowie für bauliche Veränderungen.
 2
@@ -486,8 +505,10 @@ und der Leitenden Ärztinnen und Ärzte vor der zuständigen Stelle und geben gl
 
 3.7 Grundlohn
 1
+
 Die Co-Chefärztinnen und -ärzte haben für die Erfüllung ihrer Funktion Anspruch auf
 einen jährlichen festen Grundlohn von 190000 Franken, Indexstand 104,4 Punkte gemäss dem Landesindex der Konsumentenpreise (Mai 2000 = 100).
+
 2
 
 Die Leitenden Ärztinnen und Ärzte haben für die Erfüllung ihrer Funktion Anspruch
@@ -496,6 +517,7 @@ gemäss dem Landesindex der Konsumentenpreise (Mai 2000 = 100).
 
 3.8 Variabler Lohn
 1
+
 Bei der Festlegung des variablen Lohns werden berücksichtigt:
 a. die Marktsituation,
 b. die nutzbare Erfahrung,
@@ -506,6 +528,7 @@ Die administrativ vorgesetzte Stelle legt mit den Co-Chefärztinnen und -ärzten
 den Leitenden Ärztinnen oder Ärzten jährlich die zu erreichenden Ziele schriftlich fest.
 
 3
+
 Ergibt das jährliche Beurteilungs- und Fördergespräch mit der administrativ vorgesetzten Stelle, dass die Co-Chefärztin oder der Co-Chefarzt oder die Leitende Ärztin oder
 Arzt die Ziele gemäss Absatz 2 nicht erreicht hat, kann die Direktorin oder der Direktor
 bis maximal 20 Prozent weniger als den festgelegten variablen Lohn auszahlen.
@@ -519,6 +542,7 @@ Nr. 822a
 Ergibt das jährliche Beurteilungs- und Fördergespräch mit der administrativ vorgesetzten Stelle, dass die Co-Chefärztin oder -arzt oder Leitende Ärztin oder Arzt die Ziele
 übertroffen hat, kann die Direktorin oder der Direktor bis maximal 20 Prozent mehr als
 den festgelegten variablen Lohn auszahlen.
+
 5
 
 Ändern sich die Verhältnisse, die zur Festsetzung des variablen Lohns geführt haben
@@ -531,10 +555,15 @@ Die Co-Chefärztinnen und -ärzte und die Leitenden Ärztinnen und Ärzte haben 
 
 Sie haben den Ferienbezug mit der Chefärztin oder dem Chefarzt abzusprechen.
 
-3.10 Rechtsverweis
+3.10 4 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+Die Co-Chefärztinnen und -ärzte und die Leitenden Ärztinnen und Ärzte sind bei der
+Vorsorgestiftung des Verbandes der Schweizerischen Assistenz- und Oberärztinnen und
+-ärzte (VSAO) versichert.
+
+3.11 5 Rechtsverweis
 Im Übrigen gelten für die Co-Chefärztinnen und -ärzte und die Leitenden Ärztinnen und
-Ärzte die allgemeinen Rechte und Pflichten für Chefärztinnen und -ärzte gemäss 2.5,
-2.8–2.10, 2.13, 2.17–2.20, 2.22.
+Ärzte die allgemeinen Rechte und Pflichten für Chefärztinnen und -ärzte gemäss den
+Ziffern 2.5, 2.8–2.10, 2.13, 2.17–2.19 und 2.22 des Abschnitts A dieses Anhangs.
 
 4 Rechte und Pflichten bei privatärztlicher Tätigkeit
 4.1 Allgemeines
@@ -545,24 +574,27 @@ sind Chefärztinnen und -ärzte, Co-Chefärztinnen und -ärzte und Leitende Ärz
 Ärzte.
 
 2
-
 Der Spitalrat erteilt die Bewilligung zur privatärztlichen Tätigkeit. Damit erhalten die
 Bewilligungsinhaberinnen und -inhaber die Befugnis, im Namen und auf Rechnung der
 Luzerner Psychiatrie privatärztliche Leistungen zu erbringen. Die Bewilligung kann
 sachlich und zeitlich eingeschränkt werden.
-3
+4
+5
 
+Fassung gemäss Änderung vom 15. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 403).
+Eingefügt durch Änderung vom 15. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 403).
+
+14
+
+Nr. 822a
+
+3
 Die privatärztliche Tätigkeit erstreckt sich auf
 a. die stationäre Behandlung von Patientinnen und Patienten der I. und II. Klasse der
 Privatabteilung,
 b. die ambulante Behandlung von Patientinnen und Patienten der privaten Sprechstunde, der Konsilien und konsiliarischen Beratungen,
 c. die Erstattung von Gutachten.
 Die Arzneimittelabgabe ist keine privatärztliche Tätigkeit.
-
-14
-
-Nr. 822a
-
 4
 
 Die Bewilligungsinhaberinnen und -inhaber haben die privatärztliche Tätigkeit in den
@@ -572,6 +604,7 @@ Räumen, mit den Einrichtungen und dem Personal ihres Zuständigkeitsbereiches a
 Die Gebühren für die medizin-technischen und die ärztlichen Leistungen, die im Zusammenhang mit der privatärztlichen Tätigkeit erbracht werden, stehen dem Betrieb zu.
 Die Bewilligungsinhaberinnen und -inhaber werden für die persönlich erbrachten privatärztlichen Leistungen mit dem variablen Lohn gemäss Abschnitt 2.16 bzw. 3.8 entschädigt. Für die Berechnung der Gebühren gilt das Tarifreglement der Luzerner Psychiatrie.
 6
+
 Die Verwaltung der Luzerner Psychiatrie stellt für alle Leistungen aus der privatärztlichen Tätigkeit Rechnung und besorgt das Inkasso. Die Bewilligungsinhaberinnen und inhaber haben ihr sofort nach Abschluss der Behandlung oder des Gutachtens die erbrachten Leistungen auf dem offiziellen Formular zu melden.
 
 B. Oberärztinnen und -ärzte
@@ -581,16 +614,16 @@ B. Oberärztinnen und -ärzte
 
 Das Arbeitsverhältnis ist öffentlich-rechtlich im Sinn von § 5 des Personalgesetzes. Es
 wird in der Regel durch Wahl und deren Annahme begründet.
-2
 
+2
 Das Arbeitsverhältnis ist in der Regel befristet und kann verlängert oder in ein unbefristetes Arbeitsverhältnis umgewandelt werden. Wird das Arbeitsverhältnis nach Ablauf
 von fünf Jahren verlängert, hat es die Wirkung eines unbefristeten Arbeitsverhältnisses.
 3
 
 In der Regel gelten die ersten drei Monate des befristeten und des unbefristeten Arbeitsverhältnisses als Probezeit. Die Probezeit entfällt in der Regel bei der Verlängerung
 oder Umgestaltung.
-4
 
+4
 Das Arbeitsverhältnis kann in besonderen Fällen mit öffentlich-rechtlichem Vertrag
 begründet werden. Dieser kann hinsichtlich des Besoldungsanspruchs, der Vergütungen,
 der Arbeitszeit, der Ferien, der beruflichen Vorsorge sowie der Beendigung des Arbeitsverhältnisses vom Personalreglement und vom Personalgesetz abweichen.
@@ -606,7 +639,7 @@ oder eines Oberarztes beizulegen.
 
 2.2 Besoldung
 Die Besoldung richtet sich nach der Besoldungsordnung für das Staatspersonal vom
-24. Juni 20024 sowie der Besoldungsverordnung für das Staatspersonal vom 24. September 2002 5, sofern in diesem Reglement nichts anderes geregelt ist.
+24. Juni 2002 6 sowie der Besoldungsverordnung für das Staatspersonal vom 24. September 2002 7, sofern in diesem Reglement nichts anderes geregelt ist.
 
 2.3 Einreihung und Lohnfestlegung
 1
@@ -633,8 +666,9 @@ Besoldungsverordnung für das Staatspersonal fest.
 Kann aufgrund der Beschäftigungsdauer keine Beurteilung vorgenommen werden,
 setzt die Direktorin oder der Direktor die Lohnveränderung innerhalb der Lohnklasse
 nach der Entwicklung der nutzbaren Erfahrung fest.
-4
-5
+
+6
+7
 
 SRL Nr. 73. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
 SRL Nr. 73a. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
@@ -649,7 +683,9 @@ von § 16 Absätze 2 und 3 sowie § 19 Absätze 1–3 nicht zur Anwendung.
 
 2.7 Arbeitszeit
 1
-Die Arbeitszeit und der Pikettdienst richten sich nach den Bestimmungen der Personalverordnung vom 24. September 20026 und der Besoldungsverordnung für das Staatspersonal, sofern nichts anderes geregelt ist.
+
+Die Arbeitszeit und der Pikettdienst richten sich nach den Bestimmungen der Personalverordnung vom 24. September 2002 8 und der Besoldungsverordnung für das Staatspersonal, sofern nichts anderes geregelt ist.
+
 2
 Die allgemeine wöchentliche Arbeitszeit beträgt im Jahresdurchschnitt 50 Stunden.
 Ende Kalenderjahr wird ein Arbeitszeitsaldo in dem Ausmass geschuldet beziehungsweise gutgeschrieben, um das die durchschnittliche Jahresarbeitszeit von 45 Stunden pro
@@ -677,7 +713,7 @@ Facharzttitels notwendig sind, gelten als Arbeitszeit.
 2.9 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 Die Oberärztinnen und -ärzte sind bei der Vorsorgestiftung des Verbandes der schweizerischen Assistenz- und Oberärztinnen und -ärzte (VSAO) versichert.
 
-6
+8
 
 SRL Nr. 52
 
@@ -714,10 +750,11 @@ D. Assistenzärztinnen und -ärzte
 1 Allgemeines
 1.1 Art des Arbeitsverhältnisses
 1
+
 Das Arbeitsverhältnis ist öffentlich-rechtlich im Sinn von § 5 des Personalgesetzes. Es
 wird in der Regel durch Wahl und dessen Annahme begründet.
-2
 
+2
 Es ist in der Regel auf ein Jahr befristet und kann verlängert oder in ein unbefristetes
 Arbeitsverhältnis umgewandelt werden.
 
@@ -729,6 +766,7 @@ Juni 2002 sowie der Besoldungsverordnung für das Staatspersonal vom 24. Septemb
 
 2.2 Einreihung und Lohnfestlegung
 1
+
 Die Funktion Assistenzärztin/Assistenzarzt wird der Funktionskette «Spezialisierte
 Fachbearbeitung» zugeordnet.
 2
@@ -740,10 +778,16 @@ Die Löhne der Assistenzärztinnen und -ärzte steigen innerhalb des Lohnbandes 
 
 2.4 Lohnveränderung
 1
+
 Die Lohnveränderung richtet sich nach den Vorgaben des Spitalrates.
+
 2
 
-Lohnanpassungen werden jeweils auf den 1. Januar vorgenommen.
+... 9
+
+9
+
+Aufgehoben durch Änderung vom 15. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 403).
 
 Nr. 822a
 
@@ -771,7 +815,9 @@ Die Direktorin / der Direktor legt die Soll-Arbeitszeit bereichsweise zwischen 4
 Bei Beendigung des Arbeitsverhältnisses ist ein Arbeitszeitsaldo in dem Ausmass geschuldet, um den er die durchschnittliche Jahresarbeitszeit von 42 Stunden pro Woche
 unterschreitet beziehungsweise 50 Stunden pro Woche übertrifft.
 4
+
 Der Wert einer Über- beziehungsweise Minderstunde berechnet sich auf der Basis einer 46-Stunden-Woche.
+
 5
 
 Die individuelle Arbeitszeit richtet sich nach Dienstplänen.
@@ -786,6 +832,7 @@ der individuellen Soll-Arbeitszeit.
 
 Externe Weiter- und Fortbildung zur Erlangung oder Erhaltung eines Facharzttitels von
 in der Regel fünf Arbeitstagen pro Jahr gelten als Arbeitszeit.
+
 2
 
 Interne Weiter- und Fortbildungen, die zur Erlangung oder Erhaltung eines Facharzttitels notwendig sind, gelten als Arbeitszeit.
