@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.111.1"
 title: "Verordnung über die Universität"
 lang: "fr"
-version: "2011-02-01"
-source: "https://www.lexfind.ch/tolv/114263/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/114271/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21035"
 format: "pdf"
 ---
@@ -2077,15 +2077,14 @@ Taxe d'inscription et taxe d'immatriculation
 
 Art. 111
 Taxe universitaire
-1 La taxe universitaire se monte à 600 francs par semestre.
-2 La direction de l’Université peut augmenter de 300 francs par semestre supplémentaire la taxe d’études
+1 La taxe universitaire se monte à 750 [Teneur du 9. 11. 2011] francs par semestre.
+2 La direction de l'Université peut augmenter de 375 [Teneur du 9. 11. 2011] francs par semestre
 
-des étudiants et des étudiantes qui dépassent sans justes motifs la durée d’études réglementaire définie
-dans le règlement d’études au plus tôt à partir du septième semestre des études de bachelor et au plus tôt
-au quatrième ou au cinquième semestre des études de master (90 ou 120 points ECTS). La taxe d’études
-semestrielle s’élève au maximum au décuple de la taxe d’études prévue à l’alinéa 1. [Teneur du 28. 6.
-2006]
-
+supplémentaire la taxe d'études des étudiants et des étudiantes qui dépassent sans justes motifs la durée
+d'études réglementaire définie dans le règlement d'études au plus tôt à partir du septième semestre des
+études de bachelor et au plus tôt au quatrième ou au cinquième semestre des études de master (90 ou
+120 points ECTS). La taxe d'études semestrielle s'élève au maximum au décuple de la taxe d'études
+prévue à l'alinéa 1. [Teneur du 28. 6. 2006]
 Art. 112
 Taxe semestrielle
 1 Tous les étudiants et les étudiantes sont tenus de s'acquitter d'une taxe semestrielle d'un montant total
@@ -2166,7 +2165,7 @@ b
 
 c
 
-600 francs à partir de six heures hebdomadaires.
+750 [Teneur du 9. 11. 2011] francs à partir de six heures hebdomadaires.
 
 Art. 120
 Personnel universitaire
@@ -2627,3 +2626,6 @@ en vigueur de la présente modification.
 3. Les personnes étudiant dans les filières de médecine humaine ou dentaire au moment de
 l'entrée en vigueur de la présente modification s'acquittent d'une taxe de 200 francs au maximum
 par année d'études pour les contrôles de connaissances à venir.
+9.11.2011 O
+ROB 11–134 (II.); O fixant les émoluments de l'administration cantonale (O sur les émoluments; OEmo);
+en vigueur dès le 1. 1. 2012
