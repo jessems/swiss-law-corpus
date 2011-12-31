@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "761.110"
 title: "Kantonale Jagd- und Wildschutzverordnung"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/83966/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/83968/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17001"
 format: "pdf-layout"
 ---
@@ -42,7 +42,7 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat erlässt im Rahmen von Abs. 1 jährliche Jagdvorschriften.
 
-###### § 2 Departement
+###### § 2[^7] Departement
 
 <sup>1</sup> Das zuständige Departement führt die Aufsicht über die Jagd und die Tätigkeit der damit beauftragten Kommissionen und Amtsstellen.
 
@@ -52,6 +52,8 @@ beschliesst:
 - b) die Vereidigung des Jagdverwalters und der Wildhüter;
 - c) den Erlass der Vorschriften für Hegeabschüsse von geschütztem Schalenwild (Art. 4 Abs. 1 JSV; § 15 JV);
 - d) den Entzug der Jagdberechtigung (§ 58 JV);
+- e) die Anordnung von Massnahmen zur Verhütung und Bekämpfung von Wildkrankheiten nach Anhörung des Kantonstierarztes;
+- f) die Ausrichtung von Prämien für die Beseitigung von Wild (Art. 35 TSG[^8]).
 
 ###### § 3 Jagdverwaltung
 
@@ -71,7 +73,7 @@ beschliesst:
 - k) die Bewilligung von Fütterungsstellen (§ 41 JV);
 - l) die Erteilung der Bewilligung für die Haltung und Pflege geschützter Tiere (§ 40 Abs. 2 JV);
 
-###### § 4[^7] Jagdkommission
+###### § 4[^9] Jagdkommission
 
 <sup>1</sup> Die Jagdkommission besteht aus neun Mitgliedern. Es gehören ihr der Vorsteher des zuständigen Departements, je zwei Vertreter der kantonalen Jagdverwaltung, des kantonalen Forstdienstes und des Schwyzer kantonalen Patentjägerverbandes sowie je ein Vertreter der Waldeigentümer und der kantonalen Schutzverbände an. Der Departementsvorsteher führt den Vorsitz.
 
@@ -88,11 +90,11 @@ beschliesst:
 
 <sup>2</sup> Sie kann die Durchführung des Jagdlehrganges einem geeigneten Veranstalter übertragen.
 
-###### § 6[^8]
+###### § 6[^10]
 
 # II. Jagdberechtigung
 
-###### § 7[^9] Voraussetzung
+###### § 7[^11] Voraussetzung
 
 <sup>1</sup> Voraussetzungen zur Jagdberechtigung sind:
 
@@ -139,7 +141,7 @@ Patent IV Haarraubwildjagd;
 
 <sup>2</sup> Die Patente III und IV werden nur Inhabern des Patentes I oder II erteilt.
 
-###### § 11[^10] Patenterwerb Fristen
+###### § 11[^12] Patenterwerb Fristen
 
 <sup>1</sup> Die Gesuche für den Patenterwerb müssen spätestens bis zu folgenden Terminen der Patentausgabestelle eingereicht sein:
 
@@ -151,7 +153,7 @@ Patent IV Haarraubwildjagd;
 
 <sup>3</sup> Ein Verzeichnis der patentierten Jäger für die Hoch- und Niederwildjagd sowie die Winterjagd auf Wasserwild wird im Amtsblatt veröffentlicht.
 
-###### § 12[^11] Inhalt des Patentes
+###### § 12[^13] Inhalt des Patentes
 
 <sup>1</sup> Das Patent enthält die genauen Personalien des Inhabers, die Patentart, die Gültigkeitsdauer und ein Passfoto.
 
@@ -159,7 +161,7 @@ Patent IV Haarraubwildjagd;
 
 <sup>3</sup> Mit dem Patent wird die einschlägige Jagdgesetzgebung abgegeben.
 
-###### § 13[^12] Patentgebühr Ansätze
+###### § 13[^14] Patentgebühr Ansätze
 
 <sup>1</sup> Für die Jagdpatente werden folgende Gebühren erhoben:
 
@@ -219,15 +221,15 @@ auf die Dauer von mindestens zwei Jahren:
 - k) Bewerber, die wegen unsachgemässem Umgang mit Waffen einen Unfall verursacht haben und deswegen verurteilt wurden, soweit nicht Art. 20 JSG zur Anwendung gelangt;
 - l) Bewerber, die wegen Tierquälerei verurteilt worden sind.
 
-# IIIa. Bewilligungen für Jagdgäste[^13]
+# IIIa. Bewilligungen für Jagdgäste[^15]
 
-###### § 18a[^14] Gästekarte – a) Berechtigung und Voraussetzung
+###### § 18a[^16] Gästekarte – a) Berechtigung und Voraussetzung
 
 <sup>1</sup> Die Gästekarte erlaubt die Teilnahme an der ordentlichen Jagd mit einem Inhaber des entsprechenden Jagdpatentes sowie unter dessen Verantwortung. Sie berechtigt zum Abschuss von Gäms- und Rehwild, für das der Jagdpatentinhaber seine Marke zur Verfügung stellt, sowie von Haarraubwild.
 
 <sup>2</sup> Die Gästekarte kann Bewerbern erteilt werden, welche die Voraussetzungen gemäss § 7 Abs. 1 erfüllen. Sie enthält die genauen Personalien des Inhabers, die Berechtigungen sowie die Gültigkeitsdauer.
 
-###### § 18b[^15] b) Erwerb und Gebühr
+###### § 18b[^17] b) Erwerb und Gebühr
 
 <sup>1</sup> Das Gesuch für den Erwerb einer Gästekarte muss spätestens sieben Tage vor dem Gültigkeitstermin mit den erforderlichen Unterlagen auf dem von der Jagdverwaltung zur Verfügung gestellten Formular bei der Patentausgabestelle eingereicht sein.
 
@@ -235,7 +237,7 @@ auf die Dauer von mindestens zwei Jahren:
 
 # IV. Jagdausübung
 
-###### § 19[^16] Jagdzeiten
+###### § 19[^18] Jagdzeiten
 
 <sup>1</sup> Die Jagdzeiten werden im Rahmen des JSG in den jährlichen Jagdvorschriften festgelegt.
 
@@ -273,15 +275,15 @@ Für seuchenpolizeiliche und hegerische Massnahmen kann der Regierungsrat die Ve
 
 <sup>2</sup> Vorbehalten bleibt das Einschiessen während der Jagdzeit bei Unstimmigkeiten der Waffe.
 
-###### § 25[^17]
+###### § 25[^19]
 
-###### § 26[^18] Jagdhunde, Schweisshunde
+###### § 26[^20] Jagdhunde, Schweisshunde
 
 <sup>1</sup> Auf der Hochwildjagd dürfen nur Schweisshunde mitgeführt werden, welche eine vom Regierungsrat anerkannte Schweiss- und Ablegeprüfung bestanden haben und deren Führer sich für den Schweisshundepikettdienst zur Verfügung stellen.
 
 <sup>2</sup> Für die Nachsuche dürfen nach vorgängiger Meldung an den Wildhüter auch andere Jagdhunde, die eine anerkannte Schweissprüfung abgelegt haben, geholt und am Schweissriemen eingesetzt werden. Im Anschluss an die Nachsuche sind sie ausserhalb des Jagdbetriebes abzulegen.
 
-###### § 27[^19] Jagdgebrauchshunde
+###### § 27[^21] Jagdgebrauchshunde
 
 <sup>1</sup> Es sind zulässig:
 
@@ -321,7 +323,7 @@ Als unweidmännisch ist verboten:
 - d) Verfolgen des gesunden Wildes mit dem Motorfahrzeug;
 - e) das Abnicken und Erschlagen von Wild.
 
-###### § 31[^20] Transportmittel
+###### § 31[^22] Transportmittel
 
 <sup>1</sup> Motorfahrzeuge, inklusive Motorfahrräder dürfen als Transportmittel zur Jagdausübung nur auf öffentlichen, jedermann zugänglichen Strassen benützt werden.
 
@@ -401,7 +403,7 @@ Gefährdete Wild- und Vogelarten sind durch Jagdverbot gebietsmässig oder durch
 
 <sup>3</sup> Für die Haltung von wildlebenden Säugetieren und Vögeln ist eine Bewilligung auf Grund der Tierschutzgesetzgebung erforderlich.
 
-###### § 41[^21] Errichten von Fütterungsstellen
+###### § 41[^23] Errichten von Fütterungsstellen
 
 <sup>1</sup> Für die Errichtung von Fütterungsstellen für das Wild ist eine kantonale Bewilligung einzuholen. Das Baubewilligungsverfahren richtet sich nach den Bestimmungen der Planungs- und Baugesetzgebung.
 
@@ -417,7 +419,7 @@ Gefährdete Wild- und Vogelarten sind durch Jagdverbot gebietsmässig oder durch
 
 # VI. Wildschaden
 
-###### § 43[^22] Wildschutz im Strassenverkehr
+###### § 43[^24] Wildschutz im Strassenverkehr
 
 <sup>1</sup> Der Strasseneigentümer hat durch Wildwechsel gefährdete Strassenstrecken zu signalisieren und im Einvernehmen mit dem zuständigen Departement Wildspiegel, Blendfolien, genormte Wildzäune oder ähnliche Vorrichtungen anzubringen, um Zusammenstösse mit Motorfahrzeugen möglichst zu vermeiden.
 
@@ -467,7 +469,7 @@ Das zuständige Departement sorgt dafür, dass die Bevölkerung über die Lebens
 
 Die Jagdpolizei wird durch die Wildhüter, die Polizeiorgane und das kantonale Forstpersonal ausgeübt.
 
-###### § 50[^23] Pflichten und Rechte
+###### § 50[^25] Pflichten und Rechte
 
 <sup>1</sup> Die Jagdpolizeibeamten sind Organe der gerichtlichen Polizei.
 
@@ -487,7 +489,7 @@ Die Jagdpolizei wird durch die Wildhüter, die Polizeiorgane und das kantonale F
 
 <sup>4</sup> Ihre Rechte und Pflichten werden in einem Dienstreglement umschrieben.
 
-###### § 52[^24] Irrtumsabschuss
+###### § 52[^26] Irrtumsabschuss
 
 <sup>1</sup> Wer geschütztes Rot-, Gems- oder Rehwild irrtümlich erlegt, wird strafrechtlich nicht verfolgt, sofern er umgehend das Tier einem Kontrollorgan vorweist und den Sachverhalt wahrheitsgetreu schildert.
 
@@ -555,38 +557,40 @@ Die Jagdberechtigung wird vom Departement für mindestens zwei und höchstens ze
 
 <sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
 
-<sup>2</sup> Der Regierungsrat holt die Genehmigung des Bundesrates ein.[^25]
+<sup>2</sup> Der Regierungsrat holt die Genehmigung des Bundesrates ein.[^27]
 
 ###### § 61 Veröffentlichung, Inkraftsetzung
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und nach ihrem Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens.[^26] Die kantonale Vollziehungsverordnung zum Bundesgesetz über Jagd und Vogelschutz und zum Gesetz über die Jagd im Kanton Schwyz vom 8. Mai 1973[^27] wird auf diesen Zeitpunkt hin aufgehoben.
+<sup>2</sup> Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens.[^28] Die kantonale Vollziehungsverordnung zum Bundesgesetz über Jagd und Vogelschutz und zum Gesetz über die Jagd im Kanton Schwyz vom 8. Mai 1973[^29] wird auf diesen Zeitpunkt hin aufgehoben.
 
-[^1]: GS 18-1 und Änderungen vom 8. Mai 1996 (GS 19-126), vom 21. Oktober 1998 (GS 19-334), vom 26. November 2003 (GS 20-449), vom 28. März 2007 (Umsetzung NFA, GS 21-115j), vom 19. September 2007 (GS 21-146d) und vom 18. Februar 2009 (KOBV, GS 22-60e).
+[^1]: GS 18-1 und Änderungen vom 8. Mai 1996 (GS 19-126), vom 21. Oktober 1998 (GS 19-334), vom 26. November 2003 (GS 20-449), vom 28. März 2007 (Umsetzung NFA, GS 21-115j), vom 19. September 2007 (GS 21-146d), vom 18. Februar 2009 (KOBV, GS 22-60e) und vom 26. Oktober 2011 (Veterinärverordnung, GS 23-16b).
 [^2]: SRSZ 100.000.
 [^3]: SR 922.0.
 [^4]: SR 922.01.
 [^5]: SRSZ 761.100.
 [^6]: Abs. 1 Bst. o neu eingefügt am 28. März 2007.
-[^7]: Fassung vom 21. Oktober 1998.
-[^8]: Aufgehoben am 21. Oktober 1998.
-[^9]: Abs. 1 Bst. a, b und c in der Fassung vom 26. November 2003.
-[^10]: Abs. 3 aufgehoben am 26. November 2003. Bisheriger Abs. 4 wird zu Abs. 3.
-[^11]: Abs. 2 in der Fassung vom 26. November 2003.
-[^12]: Fassung vom 26. November 2003.
-[^13]: Neu eingefügt am 26. November 2003.
-[^14]: Neu eingefügt am 26. November 2003.
+[^7]: Bst. e und f neu eingefügt am 26. Oktober 2011.
+[^8]: Tierseuchengesetz (TSG) vom 1. Juli 1966, SR 916.40.
+[^9]: Fassung vom 21. Oktober 1998.
+[^10]: Aufgehoben am 21. Oktober 1998.
+[^11]: Abs. 1 Bst. a, b und c in der Fassung vom 26. November 2003.
+[^12]: Abs. 3 aufgehoben am 26. November 2003. Bisheriger Abs. 4 wird zu Abs. 3.
+[^13]: Abs. 2 in der Fassung vom 26. November 2003.
+[^14]: Fassung vom 26. November 2003.
 [^15]: Neu eingefügt am 26. November 2003.
-[^16]: Gemäss Berichtigung (Abl 1990 115).
-[^17]: Aufgehoben am 26. November 2003.
-[^18]: Fassung vom 26. November 2003.
-[^19]: Abs. 2 in der Fassung vom 26. November 2003.
-[^20]: Abs. 3 und 6 (neu) in der Fassung vom 26. November 2003; bisherige Abs. 3 und 4 werden zu Abs. 4 und 5; bisheriger Abs. 5 wird aufgehoben.
-[^21]: Abs. 1 in der Fassung vom 19. September 2007.
-[^22]: Abs. 2 neu eingefügt am 26. November 2003.
-[^23]: Abs. 4 neu eingefügt am 18. Februar 2009.
-[^24]: Abs. 2 in der Fassung vom 18. Februar 2009.
-[^25]: Vom Bundesrat am 19. Juni 1990 genehmigt.
-[^26]: Am 1. März 1991 in Kraft getreten (Abl 1990 1129); Änderungen vom 8. Mai 1996 am 1. Januar 1997 (Abl 1996 1738), vom 21. Oktober 1998 am 1. Januar 1999 (Abl 1999 8), vom 26. November 2003 am 1. August 2004 (alle ausser § 7 Abs. 1 Bst. c) bzw. am 1. Januar 2005 (§ 7 Abs. 1 Bst. c) (Abl. 2004 141), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314) und vom 18. Februar 2009 am 1. September 2009 (Abl 2009 1986).
-[^27]: GS 16-257.
+[^16]: Neu eingefügt am 26. November 2003.
+[^17]: Neu eingefügt am 26. November 2003.
+[^18]: Gemäss Berichtigung (Abl 1990 115).
+[^19]: Aufgehoben am 26. November 2003.
+[^20]: Fassung vom 26. November 2003.
+[^21]: Abs. 2 in der Fassung vom 26. November 2003.
+[^22]: Abs. 3 und 6 (neu) in der Fassung vom 26. November 2003; bisherige Abs. 3 und 4 werden zu Abs. 4 und 5; bisheriger Abs. 5 wird aufgehoben.
+[^23]: Abs. 1 in der Fassung vom 19. September 2007.
+[^24]: Abs. 2 neu eingefügt am 26. November 2003.
+[^25]: Abs. 4 neu eingefügt am 18. Februar 2009.
+[^26]: Abs. 2 in der Fassung vom 18. Februar 2009.
+[^27]: Vom Bundesrat am 19. Juni 1990 genehmigt.
+[^28]: Am 1. März 1991 in Kraft getreten (Abl 1990 1129); Änderungen vom 8. Mai 1996 am 1. Januar 1997 (Abl 1996 1738), vom 21. Oktober 1998 am 1. Januar 1999 (Abl 1999 8), vom 26. November 2003 am 1. August 2004 (alle ausser § 7 Abs. 1 Bst. c) bzw. am 1. Januar 2005 (§ 7 Abs. 1 Bst. c) (Abl. 2004 141), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314), vom 18. Februar 2009 am 1. September 2009 (Abl 2009 1986) und vom 26. Oktober 2011 am 1. Januar 2012 (Abl 2011 2678).
+[^29]: GS 16-257.
