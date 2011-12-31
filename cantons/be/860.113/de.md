@@ -3,358 +3,329 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/102547/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/102557/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
 
 860.113
-4. Mai 2005
+2. November 2011
 
 Verordnung
 über die Angebote zur sozialen Integration (ASIV)
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 71 Absatz 3 des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe
+gestützt auf Artikel 71a Absatz 2 des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe
 (Sozialhilfegesetz, SHG) [BSG 860.1],
 auf Antrag der Gesundheits- und Fürsorgedirektion,
 beschliesst:
 1. Allgemeines
 Art. 1
 Gegenstand
-1 Diese Verordnung regelt die Bereitstellung von Leistungsangeboten der institutionellen Sozialhilfe im
+1 Diese Verordnung regelt die Bereitstellung von Leistungsangeboten der institutionellen Sozialhilfe zur
 
-Bereich soziale Integration.
-2 Sie legt die Voraussetzungen fest, welche die von den Gemeinden bereitgestellten Angebote erfüllen
+sozialen Integration in den Bereichen der familienergänzenden Kinderbetreuung und der offenen Kinderund Jugendarbeit.
+2 Sie legt die Voraussetzungen fest, welche die bereitgestellten Angebote erfüllen müssen, damit die
 
-müssen, damit sie zum Lastenausgleich zugelassen werden können.
-3 Ein Rechtsanspruch auf Zulassung eines Leistungsangebots zum Lastenausgleich bzw. auf Benutzung
+Aufwendungen zum Lastenausgleich zugelassen werden können.
+3 Diese Verordnung begründet keinen Rechtsanspruch auf Leistungen, die in Anwendung dieser
 
-eines lastenausgleichsberechtigten Leistungsangebots besteht nicht.
+Verordnung erbracht werden.
+4 Für Kindertagesstätten, die ohne Beiträge von Kanton und Gemeinden ausserhalb des Lastenausgleichs
+
+finanziert werden, kommen die Bestimmungen über die Bewilligungspflicht und die Aufsicht gemäss der
+Pflegekinderverordnung vom 4. Juli 1979 [BSG 213.223] zur Anwendung.
+5 Für schulergänzende Betreuungsangebote kommen die Bestimmungen der Volksschulgesetzgebung
+
+über die Tagesschulen zur Anwendung.
 Art. 2
-Überregionale Angebote
-1 Ist ein Leistungsangebot überregional oder auf den ganzen Kanton ausgerichtet, wird es in der Regel
+Bereitstellung
+1 Der Kanton stellt die Leistungsangebote bereit, die auf den ganzen Kanton ausgerichtet sind.
+2 Die Gemeinden stellen die Leistungsangebote bereit, die auf eine oder mehrere Gemeinden
 
-durch den Kanton mittels Leistungsvertrag mit einer Trägerschaft bereitgestellt.
-2 Die Angebote der Mütter- und Väterberatung werden durch den Kanton bereitgestellt.
+ausgerichtet sind.
+3 Sie erbringen die Leistungen entweder selbst oder schliessen Leistungsverträge mit Leistungserbringern
 
+ab.
 Art. 3
-Regionale und lokale Angebote
-1 Ist ein Leistungsangebot auf eine Gemeinde oder mehrere Gemeinden einer Region beschränkt, wird es
-
-durch die betreffenden Gemeinden bereitgestellt.
-2 Insbesondere die Angebote der familienergänzenden Kinderbetreuung werden ausschliesslich über die
-
-Gemeinden bereitgestellt.
-2. Leistungsangebote der Gemeinden
-Art. 4
 Ermächtigung
-Der Kanton steuert das Leistungsangebot über eine Ermächtigung an die Gemeinden zur Zulassung ihrer
-Aufwendungen zum Lastenausgleich.
-Art. 5
 1. Begriff
-1 Die Ermächtigung ist eine Verfügung, mit der die Gesundheits- und Fürsorgedirektion (GEF) gegenüber
+1 Das Sozialamt (SOA) der Gesundheits- und Fürsorgedirektion (GEF) ermächtigt eine Gemeinde durch
 
-einer Gemeinde festlegt, dass sie Aufwendungen für ein bestimmtes Leistungsangebot zur sozialen
-Integration dem Lastenausgleich zuführen darf.
-2 Die Ermächtigung wird in der Regel für eine Dauer von vier Jahren ausgestellt. Sie kann von der GEF
+Verfügung, Aufwendungen für ein bestimmtes Leistungsangebot zur sozialen Integration dem
+Lastenausgleich zuzuführen.
+2 Die Ermächtigung wird in der Regel für eine Dauer von vier Jahren ausgestellt.
 
-angepasst oder aufgehoben werden, wenn der Bedarf nicht mehr ausgewiesen ist oder sich verändert hat
-oder wenn die zur Verfügung stehenden finanziellen Mittel des Kantons es erfordern.
-Art. 6
+Art. 4
+2. Anpassung und Aufhebung
+1 Die Ermächtigung wird von Amtes wegen oder auf Gesuch der Gemeinde angepasst oder aufgehoben,
 
-2. Inhalt
-Die Ermächtigung enthält
+falls
 a
 
-die Wirkungsziele,
+das SOA feststellt, dass der Bedarf nicht mehr ausgewiesen ist oder sich verändert hat,
 
 b
 
-die Umschreibung des Leistungsangebots und des Leistungsumfangs,
+die zur Verfügung stehenden finanziellen Mittel des Kantons es erfordern,
 
 c
 
-die Bestimmungen über die Berechnung des zum Lastenausgleich zugelassenen Betrags,
+die mit der Ermächtigung verbundenen Bedingungen und Auflagen nicht eingehalten werden und
+andere Sanktionen wirkungslos geblieben sind oder
 
 d
 
-die erforderlichen Auflagen bezüglich der Qualität des Angebots,
+das Angebot die Voraussetzungen für die Zulassung zum Lastenausgleich nicht mehr erfüllt.
+
+2 Die Anpassung oder Aufhebung der Ermächtigung ist in der Regel sechs Monate im Voraus
+
+anzukündigen.
+Art. 5
+Aufsicht
+1 Die Gemeinden bestimmen für die von ihnen bereitgestellten Angebote eine Behörde, die für die
+
+Aufsicht über die Leistungserbringer zuständig ist.
+2 Die Behörde führt mindestens einmal jährlich, bei Bedarf auch unangemeldet, einen Aufsichtsbesuch
+
+durch.
+3 Sie kann für die Ausübung der Aufsicht unabhängige, sachkundige Personen oder Fachstellen
+
+beiziehen.
+4 Das SOA beaufsichtigt die vom Kanton bereitgestellten Angebote und überprüft regelmässig, ob die
+
+Gemeinden ihre Aufsicht wahrnehmen.
+2. Familienergänzende Kinderbetreuung
+2.1 Allgemeines
+Art. 6
+Zweck
+1 Die Bestimmungen dieses Abschnitts sollen sicherstellen, dass Kinder in Angeboten der
+
+familienergänzenden Betreuung gut betreut und in ihrer Entwicklung optimal gefördert werden.
+2 Sie gelten für Kindertagesstätten und Tagesfamilienorganisationen, die mit Beiträgen von Kanton und
+
+Gemeinden über den Lastenausgleich finanziert werden.
+Art. 7
+Wirkungsziele
+Die Leistungen der Leistungserbringer der familienergänzenden Kinderbetreuung sind auf folgende
+Wirkungsziele ausgerichtet:
+a
+
+Existenzsicherung von Familien,
+
+b
+
+Vereinbarkeit von Familie und Beruf der Eltern,
+
+c
+
+Integration von Kindern in einem sozialen Netz,
+
+d
+
+Chancengleichheit der Kinder,
 
 e
 
-Bestimmungen über die Berichterstattung an die GEF.
+sprachliche Integration der Kinder.
 
-Art. 7
-3. Voraussetzungen
-Eine Ermächtigung kann im Rahmen der verfügbaren Mittel erteilt werden, wenn
+Art. 8
+Zugänglichkeit
+1. Vorrang bei der Aufnahme
+1 Die Zugänglichkeit des Angebots richtet sich nach Artikel 60a SHG.
+2 Falls nicht genügend Plätze oder Betreuungsstunden zur Verfügung stehen, müssen die
+
+Leistungserbringer Kinder nach folgender Priorität aufnehmen:
 a
 
-die Gemeinde den Bedarf an einem Leistungsangebot nachgewiesen hat,
+Vorrang haben Kinder von Eltern, die zur Existenzsicherung erwerbstätig sein müssen, und
+Kinder, die aufgrund der sozialen Situation im Elternhaus dringend eine familienergänzende
+Betreuung benötigen.
 
 b
 
-das Angebot die Vorgaben dieser Verordnung hinsichtlich Qualität und Finanzierung erfüllt.
+Falls darüber hinaus Plätze vorhanden sind, können Kinder aufgenommen werden, die wegen
+der Erwerbstätigkeit der Eltern oder für ihre soziale Integration eine familienergänzende
+Betreuung benötigen.
 
-Art. 8
-4. Anpassung und Aufhebung
-1 Die Anpassung der Ermächtigung hat in der Regel auf Beginn eines Jahres zu erfolgen und ist sechs
+3 Kinder aus andern Kantonen sind nur aufzunehmen, wenn die Plätze nicht mit Kindern aus bernischen
 
-Monate zum Voraus anzukündigen.
-2 Falls die mit der Ermächtigung verbundenen Bedingungen und Auflagen nicht eingehalten werden, kann
+Gemeinden besetzt werden können.
 
-die GEF die entsprechenden Aufwendungen der Gemeinde ganz oder teilweise vom Lastenausgleich
-ausschliessen.
+4 Die Gemeinden stellen sicher, dass bei Aufnahme von Kindern mit Wohnsitz ausserhalb des Kantons für
+
+diese mindestens die Vollkosten bezahlt werden.
 Art. 9
-Bedarfserhebung und -planung
-1 Die Gemeinden prüfen, ob auf ihrem Gebiet ein Bedarf an Angeboten zur sozialen Integration besteht.
+2. Altersgruppen
+1 Die Angebote der familienergänzenden Kinderbetreuung sind primär für vorschulpflichtige Kinder und für
 
-Sie planen die erforderlichen Angebote im Rahmen der Vorgaben des Kantons und soweit erforderlich in
-Zusammenarbeit mit anderen Gemeinden.
-2 Falls sie den Bedarf als gegeben erachten, können sie bei der GEF ein Gesuch um Zulassung zum
+Kinder im Kindergartenalter bestimmt.
+2 Ausnahmsweise kann auch Betreuung für schulpflichtige Kinder angeboten werden, sofern
 
-Lastenausgleich stellen.
-3 Im Gesuch ist der Bedarf nach den Vorgaben der GEF nachzuweisen.
+a
+
+der Bedarf für ein Tagesschulangebot in der Gemeinde zu gering ist,
+
+b
+
+die Betreuung in einer Kindertagesstätte mit einer speziellen sozialpädagogischen Ausrichtung
+erfolgt und die einzelnen Kinder dort mindestens an drei Tagen pro Woche betreut werden, oder
+
+c
+
+sie von Tagesfamilien erbracht wird.
 
 Art. 10
 Angebotsverteilung
-1 Die GEF sorgt für eine angemessene regionale Angebotsverteilung.
-2 Falls der angemeldete Bedarf nachgewiesen ist, die dafür erforderlichen Aufwendungen jedoch die
+1 Das SOA sorgt für eine angemessene regionale Angebotsverteilung.
+2 Falls die zur Deckung des nachgewiesenen Bedarfs erforderlichen Aufwendungen die bewilligten
 
-bewilligten finanziellen Mittel des Kantons übersteigen, werden die Gesuche auf ihre Priorität hin geprüft.
-3 Als Kriterien für die Beurteilung der Priorität fallen in Betracht
+finanziellen Mittel des Kantons übersteigen, werden die Gesuche auf ihre Priorität hin geprüft.
+3 Als Kriterien für die Beurteilung der Priorität fallen insbesondere in Betracht:
 
 a
 
-die Versorgung mit gleichen oder ähnlichen Angeboten in der Gemeinde oder Region,
+die Versorgung mit gleichen oder ähnlichen Angeboten der familienergänzenden
+Kinderbetreuung in der Gemeinde oder Region,
 
 b
 
-die besondere Belastung einer Gemeinde oder Region mit sozialen Problemen, auf die das
-Leistungsangebot ausgerichtet ist (soziale Brennpunkte),
+die Wartelisten für bestehende Angebote in der Gemeinde oder Region.
 
-c
+4 Die Ermächtigungen für bestehende Leistungsangebote werden angepasst, wenn dies für eine
 
-das Verhältnis von Kosten und Nutzen des Leistungsangebots.
-
-4 Neue Angebote werden auf Grund einer Gesamtwürdigung der Prioritätskriterien beurteilt und zum
-
-Lastenausgleich zugelassen. Falls notwendig werden die Ermächtigungen für bestehende
-Leistungsangebote angepasst, um eine angemessene regionale Angebotsverteilung herbeizuführen.
+angemessene regionale Verteilung des Angebots erforderlich ist.
 Art. 11
-Leistungserbringerinnen und Leistungserbringer
-Die Gemeinden stellen die Leistungsangebote bereit, indem sie die Leistungen entweder selber erbringen
-oder mit einer Trägerschaft einen Leistungsvertrag abschliessen.
-
-Art. 12
-Leistungsvertrag
-Die Gemeinden verpflichten die Leistungserbringerinnen und Leistungserbringer im Leistungsvertrag, die
-in der Ermächtigung genannten Auflagen umzusetzen.
-Art. 13
-Finanzierung
-1 Die Aufwendungen der Gemeinden als Trägerschaft eines eigenen Leistungsangebots oder für Beiträge
-
-an Leistungserbringerinnen und Leistungserbringer sind lastenausgleichsberechtigt, sofern sie der
-Ermächtigung der GEF entsprechen.
-2 Für die Bemessung der lastenausgleichsberechtigten Kosten für die einzelnen Angebote werden in der
-
-Regel Normkosten festgelegt. Mehraufwendungen gegenüber den Normkosten sind nicht
-lastenausgleichsberechtigt.
-Art. 14
-Berichterstattung und Aufsicht
-1 Die Gemeinden überprüfen die Leistungsangebote der Trägerschaften regelmässig mittels eines
-
-Controllings.
-2 Die GEF überprüft die Angebote auf Grund der Berichterstattung der Gemeinden.
-3 Die Gemeinden beaufsichtigen die Leistungserbringerinnen und Leistungserbringer.
-
-3. Einrichtungen der familienergänzenden Kinderbetreuung
-3.1 Gegenstand, Wirkungsziele und Aufsicht
-Art. 15
-Gegenstand
-1 Einrichtungen der familienergänzenden Kinderbetreuung gemäss dieser Verordnung sind
-
-Leistungsangebote mit Betriebsbeiträgen von Gemeinden, welche die Tagesbetreuung von Kindern
-ausserhalb des elterlichen Haushalts gewährleisten.
-2 Die Bestimmungen gelten sinngemäss auch, wenn nur ein Teil des Betriebes mit Betriebsbeiträgen der
-
-Gemeinde geführt wird.
-3 Zu den Angeboten der familienergänzenden Kinderbetreuung gehören insbesondere
-
-a
-
-Kindertagesstätten,
-
-b - ... [Aufgehoben am 28. 5. 2008]
-d
-e Organisationen der Tagespflege.
-4 Die Verordnung gilt nicht für Spielgruppen, Hüte- und Babysittingdienste sowie individuelle
-
-Aufgabenhilfe, auch wenn eine Gemeinde finanzielle Beiträge an solche Angebote leistet.
-5 Für Einrichtungen ohne Betriebsbeiträge der öffentlichen Hand und für Pflegekinderverhältnisse
-
-kommen die Bestimmungen über die Bewilligungspflicht und die Aufsicht gemäss der
-Pflegekinderverordnung vom 4. Juli 1979 [BSG 213.223] zur Anwendung.
-Art. 16
-Kindertagesstätten
-Kindertagesstätten sind Einrichtungen, die eine voll- oder teilzeitliche Betreuung von vorschul- und
-schulpflichtigen Kindern in vorwiegend altersgemischten Gruppen anbieten.
-Art. 17 bis 19
-... [Aufgehoben am 28. 5. 2008]
-Art. 20
-Organisationen der Tagespflege
-
-1 Organisationen der Tagespflege vermitteln eine regelmässige Betreuung von Kindern im Haushalt einer
-
-Tagesfamilie.
-2 Die Trägerschaften betreiben eine Vermittlungsstelle zwischen anvertrauenden Eltern oder
-
-Erziehungsberechtigten und den Tageseltern.
-3 Die dauerhafte Platzierung im Sinne einer familienersetzenden Betreuung gehört nicht zum Angebot.
-
-Art. 21
-Wirkungsziele
-Die finanzielle Unterstützung von Einrichtungen der familienergänzenden Kinderbetreuung verfolgt die
-Ziele,
-a
-
-Familien zu ermöglichen, sich ein existenzsicherndes Einkommen zu erwirtschaften,
-
-b
-
-zur Vereinbarkeit von Familie und Beruf der Eltern oder Erziehungsberechtigten beizutragen,
-
-c
-
-die Integration von Kindern in einem sozialen Netz zu fördern,
-
-d
-
-die Chancengleichheit zu fördern.
-
-Art. 22
 Aufsicht
-1 Die Gemeinde bestimmt eine Behörde, die für die Aufsicht über die Leistungsangebote der
+1 Kindertagesstätten, die zusätzlich zu den über den Lastenausgleich finanzierten Plätzen über weitere
 
-familienergänzenden Kinderbetreuung zuständig ist.
-2 ... [Aufgehoben am 28. 5. 2008]
-3 Die Behörde kann für die Ausübung der Aufsicht unabhängige, sachkundige Personen oder Fachstellen
+nicht subventionierte Plätze verfügen, unterstehen der Aufsicht der zuständigen Gemeinde.
+2 Das SOA informiert das Kantonale Jugendamt jährlich über die Anzahl der nicht subventionierten Plätze.
+3 Kindertagesstätten mit einer Betriebsbewilligung des Kantonalen Jugendamts unterstehen der Aufsicht
 
-beiziehen.
-3.2 Anforderungen an die Leistungsangebote
-Art. 23
+dieses Amts, auch wenn sie zusätzlich über Plätze verfügen, die über den Lastenausgleich finanziert
+werden.
+4 Tagesfamilienorganisationen unterstehen der Aufsicht der zuständigen Gemeinde.
+
+2.2 Anforderungen an die Leistungsangebote
+Art. 12
 Konzeptionelle Grundlagen
-1 Die Leistungserbringerinnen und Leistungserbringer verfügen über ein schriftliches Betriebskonzept, das
+1 Jedes Leistungsangebot verfügt über ein schriftliches Betriebskonzept, das die organisatorischen und
 
-die organisatorischen und die pädagogischen Grundsätze festhält.
-2 Im organisatorischen Teil sind die Verantwortlichkeiten, die Betriebsorganisation, der Personalbedarf
+die pädagogischen Grundsätze festhält.
+2 Im organisatorischen Teil sind die Verantwortlichkeiten, die Betriebsorganisation, der Personalbedarf,
 
-und die Finanzierung darzulegen.
+das Vorgehen in Notfällen und Krisensituationen sowie die Finanzierung geregelt.
 3 Im pädagogischen Teil sind die sozialpädagogischen Grundsätze, Ziele und Vorgehensweisen zu
 
 erläutern, nach denen das Leistungsangebot geführt wird.
-Art. 24
-Leitung
-1 Die Leistungserbringerinnen und Leistungserbringer bestimmen für jedes Leistungsangebot eine
+Art. 13
+Vertrag
+Der Leistungserbringer schliesst mit den Eltern einen schriftlichen Vertrag ab, in dem die Rechte und
+Pflichten der Parteien geregelt werden.
+Art. 14
 
-verantwortliche Leitung.
-2 Mit Ausnahme des Angebots gemäss Artikel 20 [Fassung vom 28. 5. 2008] haben sich die leitenden
+Kindertagesstätten
+1. Leitung
+1 Die Leistungserbringer bestimmen für jede Kindertagesstätte eine verantwortliche Leitung.
+2 Die Leiterinnen und Leiter verfügen über eine abgeschlossene Ausbildung als Fachfrau oder Fachmann
 
-Personen über eine abgeschlossene pädagogische oder sozialpädagogische Ausbildung auszuweisen.
-Art. 25
-Gruppengrösse
-1 In Kindertagesstätten umfasst eine Kindergruppe in der Regel zehn bis zwölf Plätze. [Fassung vom 23. 4.
+Betreuung mit eidgenössischem Fähigkeitszeugnis (Fachrichtung Kinderbetreuung) oder über eine andere
+gleichwertige Ausbildung sowie über Berufserfahrung im Bereich der Kinderbetreuung.
+Art. 15
+2. Personalbestand
+Die Zahl und die Qualifikation der Mitarbeiterinnen und Mitarbeiter ist auf die Betreuungsbedürfnisse der
+Kinder abzustimmen.
+Art. 16
+3. Betreuungsschlüssel
+1 Bei der Betreuung der Kinder muss mindestens das folgende Personal anwesend sein:
 
-2008]
-2 Kinder unter zwölf Monaten beanspruchen 1,5 Plätze. [Fassung vom 23. 4. 2008]
-3 Kinder mit besonderen Bedürfnissen beanspruchen je nach Betreuungsbedarf bis zu 1,5 Plätze. Die
+a
 
-Beurteilung des Betreuungsbedarfs liegt im Ermessen der Leitung des Leistungsangebots.
-Art. 26
-Personal
-1. Grundsatz
+bis 12 Plätze: zwei Betreuungspersonen, davon mindestens eine ausgebildete,
 
-Der Personalbestand ist bezüglich Zahl und Qualifikation der Mitarbeiterinnen und Mitarbeiter auf die
-Betreuungsbedürfnisse der Kinder abzustimmen.
-Art. 27
-2. Betreuungsverhältnis Vorschulkinder
-1 Für Kinder bis zum vollendeten vierten Altersjahr darf das Betreuungsverhältnis von fünf bis sechs
+b
 
-Betreuungsplätzen zu einer Betreuungsperson in der Regel nicht unterschritten werden.
-2 In Kindergruppen mit Kindern bis zum vollendeten vierten Altersjahr sind grundsätzlich zwei
+13 bis 18 Plätze: drei Betreuungspersonen, davon mindestens zwei ausgebildete,
 
-Betreuungspersonen anwesend, wobei eine über eine Ausbildung nach Artikel 30 Absatz 1 verfügt.
-Art. 28
-3. Betreuungsverhältnis Kindergartenkinder und Schulkinder
-1 Für Kinder ab dem vollendeten vierten Altersjahr darf das Betreuungsverhältnis von zehn bis zwölf
+c
 
-Betreuungsplätzen zu einer Betreuungsperson in der Regel nicht unterschritten werden.
-2 In Kindergruppen mit Kindern ab dem vollendeten vierten Altersjahr verfügt mindestens eine der
+19 bis 24 Plätze: vier Betreuungspersonen, davon mindestens zwei ausgebildete,
 
-anwesenden Betreuungspersonen über eine Ausbildung nach Artikel 30 Absatz 1.
-Art. 29 [Fassung vom 23. 4. 2008]
-4. Betreuungsverhältnis in Randstunden
-Bei reduzierter Kinderzahl kann in den Randstunden auf die Anwesenheit einer gemäss Artikel 30 Absatz
-1 ausgebildeten Betreuungsperson verzichtet werden.
-Art. 30
+d
+
+25 bis 30 Plätze: fünf Betreuungspersonen, davon mindestens drei ausgebildete,
+
+e
+
+31 bis 36 Plätze: sechs Betreuungspersonen, davon mindestens drei ausgebildete,
+
+f
+
+in Kindertagesstätten mit mehr Plätzen müssen entsprechend mehr Betreuungspersonen nach
+dem Betreuungsschlüssel gemäss Buchstaben a bis e anwesend sein.
+
+2 Bei der Beurteilung des Betreuungsschlüssels sind für Kinder unter zwölf Monaten 1,5 Plätze zu
+
+berechnen.
+3 Kinder mit besonderen Bedürfnissen beanspruchen je nach Betreuungsbedarf bis zu 1,5 Plätze.
+
+Art. 17
+4. Randstunden
+1 In den Randstunden ist die Anzahl Betreuungspersonen nach dem Betreuungsschlüssel gemäss Artikel
+
+16 Absatz 1 auf die Anzahl der anwesenden Kinder abzustimmen.
+2 Bei stark reduzierter Kinderzahl in Randstunden genügt die Anwesenheit einer geeigneten
+
+Betreuungsperson.
+3 Lernende sowie Praktikantinnen und Praktikanten gelten in der Regel nicht als geeignet im Sinne von
+
+Absatz 2.
+Art. 18
 5. Qualifikation des Personals
-1 Als ausgebildetes Personal im Stellenplan gelten Personen mit einer abgeschlossenen Ausbildung im
+1 Als ausgebildete Betreuungspersonen gelten Personen mit einem eidgenössischen Fähigkeitszeugnis
 
-pädagogischen oder sozialpädagogischen Bereich.
-2 Praktikantinnen und Praktikanten sowie Auszubildende sind nicht dem ausgebildeten Personal
-
-zuzurechnen und nur gemäss ihrer effektiven Anwesenheit im Stellenplan zu berücksichtigen.
-3 ... [Aufgehoben am 28. 5. 2008]
-4 Betreuungspersonen ohne pädagogische oder sozialpädagogische Ausbildung müssen über Erfahrung
+als Fachfrau oder Fachmann Betreuung (Fachrichtung Kinderbetreuung) oder einer anderen
+gleichwertigen Ausbildung.
+2 Betreuungspersonen ohne pädagogische oder sozialpädagogische Ausbildung müssen über Erfahrung
 
 und Grundkompetenzen im Umgang mit Kindern verfügen.
-Art. 31
-Standort, Räumlichkeiten
-1 Standort und Räumlichkeiten müssen sich für das Leistungsangebot eignen.
-2 Die Räumlichkeiten und Einrichtungen müssen den gesetzlichen Vorschriften bezüglich Sicherheit,
+3 Die Leistungserbringer sorgen dafür, dass das Personal regelmässig weitergebildet wird.
 
-Brandschutz und Wohnhygiene entsprechen.
-3 Sie haben zudem den an die jeweilige Altersstufe angepassten Bedürfnissen der Kinder zu entsprechen.
+Art. 19
+6. Standort, Räumlichkeiten
+1 Standort, Räumlichkeiten und Einrichtungen müssen den Bedürfnissen der jeweiligen Altersstufe der
 
-Es ist ausreichend Platz für Gemeinschaftsaktivitäten, Rückzugsmöglichkeiten und Aktivitäten im Freien
+Kinder entsprechen.
+2 Es ist ausreichend Platz für Gemeinschaftsaktivitäten, Rückzugsmöglichkeiten und Aktivitäten im Freien
+
 vorzusehen.
-Art. 32
-Aufnahmeprioritäten
-1 Die Leistungsangebote stehen grundsätzlich allen Kindern mit Wohnsitz und Aufenthalt im Kanton Bern
+Art. 20
 
-offen.
-2 Falls nicht genügend Plätze zur Verfügung stehen, kann die Standortgemeinde Kindern den Vorrang
+Tagesfamilienorganisationen
+1 Tagesfamilienorganisationen vermitteln die regelmässige Betreuung von Kindern in den bei ihnen
 
-einräumen,
-a
-
-die in der Standortgemeinde Wohnsitz oder Aufenthalt haben,
-
-b
-
-für deren Aufnahme eine Dringlichkeit besteht.
-
-3 Dringlichkeit für die Aufnahme eines Kindes kann gegeben sein, wenn
+angestellten Tagesfamilien und begleiten diese fachlich.
+2 Nicht als Betreuungsverhältnis im Sinne dieser Verordnung gelten
 
 a
 
-die Eltern oder Erziehungsberechtigten allein erziehend sind oder zur Existenzsicherung
-erwerbstätig sein müssen,
+die Betreuung von Kindern, die im gleichen Haushalt wie die betreuende Person leben,
 
 b
 
-auf Grund der sozialen Situation eine prioritäre Aufnahme des Kindes geboten ist.
+die Betreuung durch Personen, die gemäss Artikel 328 des Schweizerischen Zivilgesetzbuchs
+vom 10. Dezember 1907 (ZGB) [SR 210] unterstützungspflichtig sind, und
 
-Art. 33
-Elternvereinbarung
-Die Trägerschaft der Leistungsangebote schliesst mit den Eltern oder Erziehungsberechtigten eine
-schriftliche Vereinbarung ab, in der die Rechte und Pflichten der Parteien geregelt werden.
-Art. 34
-Organisationen der Tagespflege
-1 Die Organisationen der Tagespflege sind dafür verantwortlich, dass die Qualität der Betreuung in den
+c
 
-Tagesfamilien sichergestellt ist.
-2 Insbesondere sind sie dafür besorgt, dass
+die dauerhafte Platzierung im Sinne einer familienersetzenden Betreuung.
+
+3 Die Tagesfamilienorganisationen betreiben eine Vermittlungsstelle zwischen den anvertrauenden Eltern
+
+und den betreuenden Tageseltern.
+4 Sie sind dafür verantwortlich, dass die Qualität der Betreuung in den Tagesfamilien sichergestellt ist.
+5 Insbesondere sind sie dafür besorgt, dass
 
 a
 
@@ -366,207 +337,200 @@ die Eignung der Tageseltern geprüft wird,
 
 c
 
-die Vermittlerinnen oder Vermittler über eine den Anforderungen entsprechende
-Grundausbildung verfügen,
+die Vermittlerinnen und Vermittler über eine den Anforderungen entsprechende Grundausbildung
+verfügen,
 
 d
 
-die Tageseltern der Meldepflicht gemäss Artikel 6 Absatz 1 der Pflegekinderverordnung [BSG
-213.223] nachkommen, [Fassung vom 23. 4. 2008]
+die Tageseltern der Meldepflicht gemäss Artikel 6 Absatz 1 der Pflegekinderverordnung
+nachkommen,
 
 e
 
-Tageseltern einen Einführungskurs besuchen,
+die Tageseltern einen Einführungskurs besuchen,
 
 f
 
-ein Angebot an Weiterbildung für Mitarbeiterinnen und Mitarbeiter der Vermittlungsstelle und
-Tageseltern besteht.
+ein Angebot an Weiterbildung für Mitarbeiterinnen und Mitarbeiter der Vermittlungsstelle und für
+Tageseltern besteht und genutzt wird.
 
-3 Die Anforderungen der Artikel 23 und 24 sowie 26 bis 31 sind auf Organisationen der Tagespflege nicht
-
-anwendbar. [Fassung vom 23. 4. 2008]
-3.3 Gebühren
-Art. 35
+2.3 Gebühren
+Art. 21
 Grundsatz
-1 Die Trägerschaften der Leistungsangebote erheben von den Eltern oder Erziehungsberechtigten
+1 Die Leistungserbringer erheben von den Eltern Gebühren für die Betreuung der Kinder.
+2 Der Gebührentarif ist nach der wirtschaftlichen Leistungsfähigkeit der Eltern abgestuft.
+3 Die Kosten für die Verpflegung sind im Tarif für die Betreuung nicht enthalten und werden den Eltern von
 
-Gebühren.
-2 Der Gebührentarif ist nach der wirtschaftlichen Leistungsfähigkeit der Eltern oder
-
-Erziehungsberechtigten abgestuft.
-Art. 36
-Verbindlichkeit
-1 Die Aufwendungen für ein Leistungsangebot können, unter Vorbehalt von Absatz 2, nur zum
-
-Lastenausgleich zugelassen werden, wenn die Gebühren nach den Vorschriften dieser Verordnung
-erhoben werden.
-2 Falls eine Gemeinde den Eltern oder Erziehungsberechtigten für die von ihr finanzierten Angebote
-
-weniger hohe Gebühren in Rechnung stellen will, hat sie die Differenz zum Ertrag gemäss Gebührentarif
-selber zu tragen. Für die Ermittlung der lastenausgleichsberechtigten Kosten hat sie die Erträge nach dem
-Gebührentarif zu berechnen und gegenüber dem Sozialamt auszuweisen.
-Art. 37
-Betreuungsgebühren
-1. Bemessungsgrundlagen
-1 Die Gebühren für die Betreuung bemessen sich nach
-
+den Leistungserbringern separat in Rechnung gestellt.
+Art. 22
+Bemessungsgrundlagen
+Die Gebühren bemessen sich nach
 a
 
-a dem Einkommen und Vermögen der obhutsberechtigten Eltern oder Erziehungsberechtigten
-(massgebendes Monatseinkommen),
+der Familiengrösse,
 
 b
 
-der Betreuungsdauer,
+dem massgebenden jährlichen Einkommen und Vermögen,
 
 c
 
-der Familiengrösse,
+der Betreuungsdauer,
 
 d
 
 einem nach sozialen Kriterien angesetzten Minimal- und auf die Normkosten der
 Leistungsangebote abgestimmten Maximaltarif.
 
-2 Der Tarifansatz wird pro Betreuungsstunde festgelegt.
+Art. 23
+Familiengrösse
+1 Die massgebende Familiengrösse entspricht
 
-Art. 38
-2. Massgebendes Einkommen
-1 Das für die Berechnung der Gebühr massgebende monatliche Einkommen der Eltern oder
-
-Erziehungsberechtigten umfasst
 a
 
-den Bruttolohn, einschliesslich Anteil 13. Monatslohn,
+den mit dem betreuten Kind im gleichen Haushalt wohnenden Eltern oder Elternteilen und ihren
+Kindern, denen gegenüber sie unterhaltspflichtig sind und
 
 b
 
-Ersatzeinkommen (ohne Sozialhilfe), Gratifikationen, Sozial- und Familienzulagen [Fassung vom
-17. 9. 2008], Renten sowie Unterhaltsbeiträge, die eine Person bei Scheidung, gerichtlicher oder
-tatsächlicher Trennung für sich oder für die unter ihrer Obhut stehenden Kinder erhält, [Fassung
-vom 23. 4. 2008]
+den mit den Eltern nicht im gleichen Haushalt wohnenden Kindern, sofern für sie der
+Kinderabzug gemäss Artikel 40 Absätze 3 und 4 des Steuergesetzes vom 21. Mai 2000 (StG)
+[BSG 661.11] zulässig ist.
+
+2 Die Partnerin oder der Partner eines Elternteils gemäss Artikel 24 Absätze 2 und 3 zählt dazu, wenn ihr
+
+oder sein Einkommen mitberücksichtigt wird.
+Art. 24
+Massgebendes Einkommen
+1. Anrechenbares Einkommen
+1 Anrechenbar ist das Einkommen der Eltern, die mit dem betreuten Kind im gleichen Haushalt wohnen.
+
+Es umfasst:
+a
+
+den Nettolohn gemäss Lohnausweis,
+
+b
+
+das steuerpflichtige Ersatzeinkommen,
 
 c
 
-Stipendien und andere Ausbildungsbeiträge, sofern sie den Betrag von 2000 Franken pro Jahr
-übersteigen,
+die erhaltenen Unterhaltsbeiträge,
 
 d
 
-Einkünfte aus Vermögen sowie der auf einen Monat umgerechnete Anteil von fünf Prozent des
-Betrages, der ein steuerbares Vermögen von 100 000 Franken übersteigt,
+fünf Prozent des Nettovermögens (Bruttovermögen abzüglich Schulden),
 
 e
 
-einen Haushaltsbeitrag von 800 Franken von der oder dem im gemeinsamen Haushalt lebenden
-Partnerin oder Partner eines Elternteils ohne gemeinsame Kinder.
+den in der Steuererklärung ausgewiesenen Geschäftsgewinn (Durchschnitt der vergangenen drei
+Jahre),
 
-2 Bei Selbständigerwerbenden ist an Stelle des Einkommens gemäss Absatz 1 Buchstaben a und b das
+f
 
-auf einen Monat umgerechnete steuerbare Einkommen zuzüglich eines Zuschlags von 20 Prozent
-massgebend.
-3 Bei nachweislich unregelmässigem Einkommen ist der Durchschnittswert des letzten Jahres
+Familienzulagen, soweit sie nicht bereits im Nettolohn enthalten sind.
 
-massgebend.
-4 Vom massgebenden Einkommen abzuziehen sind Unterhaltsbeiträge an geschiedene, gerichtlich oder
+2 Wohnt das Kind nur bei einem Elternteil, ist neben dessen Einkommen und Vermögen auch das
 
-tatsächlich getrennt lebende Ehegatten sowie die Unterhaltsbeiträge an einen getrennt lebenden Elternteil
-für die unter dessen Obhut stehenden Kinder. [Fassung vom 23. 4. 2008]
-5 Bei Konkubinatspaaren mit gemeinsamen Kindern werden die beiden Einkommen zusammengerechnet.
+Einkommen und Vermögen einer Partnerin oder eines Partners zu berücksichtigen, mit dem dieser
+Elternteil in einer Ehe, einer eingetragenen Partnerschaft oder in einem Konkubinat zusammen lebt.
+3 Einkommen und Vermögen einer Konkubinatspartnerin oder eines Konkubinatspartners werden
 
-Bei Konkubinatspaaren ohne gemeinsame Kinder erfolgt die Zusammenrechnung erst nach fünf Jahren
-faktischen Zusammenlebens.
-6 Die Eltern oder Erziehungsberechtigten haben die erforderlichen Angaben zu belegen. Diese sind von
+berücksichtigt, wenn die Partner gemeinsame Kinder haben oder wenn das Konkubinat länger als fünf
+Jahre dauert.
+Art. 25
+2. Abzüge
+1 Vom anrechenbaren Einkommen werden die geleisteten Unterhaltsbeiträge abgezogen sowie pro
 
-den Organen der Leistungserbringerinnen und Leistungserbringer zu überprüfen. Kann infolge mangelnder
-oder fehlender Angaben sowie bei missbräuchlichen Angaben das anrechenbare Einkommen nicht
-ermittelt werden, wird der Maximaltarif verrechnet.
-Art. 39
-3. Betreuungsdauer
-Die zur Gebührenberechnung massgebende Betreuungsdauer entspricht für
+Familienmitglied ein Pauschalbetrag von
 a
 
-Kindertagesstätten der vereinbarten Anzahl Betreuungstage,
+3590 Franken bei einer Familiengrösse von drei Personen,
 
 b
 
-... [Aufgehoben am 28. 5. 2008]
+5640 Franken bei einer Familiengrösse von vier Personen,
 
 c
 
-Tagespflege der Anzahl effektiv erbrachter Betreuungsstunden.
+6670 Franken bei einer Familiengrösse von fünf Personen,
 
-Art. 40
-4. Familienrabatt
-1 Übersteigt die Anzahl der Familienmitglieder zwei Personen, reduziert sich der Stundentarif um 1.10
+d
 
-Franken für jedes weitere Familienmitglied, wobei der Minimaltarif von 0.71 Franken pro Betreuungsstunde
-nicht unterschritten werden darf. [Fassung vom 23. 3. 2011]
-2 Massgebend ist die Anzahl der im gleichen Haushalt lebenden Familienmitglieder (Eltern oder
+7180 Franken bei einer Familiengrösse von sechs oder mehr Personen.
 
-Erziehungsberechtigte und Kinder, denen gegenüber sie unterstützungspflichtig sind).
-3 Kinder, die nicht im gleichen Haushalt leben, werden mitgezählt, sofern für sie der Kinderabzug gemäss
+2 Massgebend für die abzugsberechtigten Pauschalbeträge sind die Verhältnisse am 31. Dezember des
 
-Artikel 40 Absätze 3 und 4 des Steuergesetzes vom 21. Mai 2000 (StG [BSG 661.11]) zulässig ist.
-[Fassung vom 23. 4. 2008]
+Vorjahres.
+Art. 26
+3. Nachweis
+1 Der Nachweis des massgebenden Einkommens und Vermögens erfolgt aufgrund einer
 
-Art. 41
-5. Minimal- und Maximaltarif
-1 Der Minimaltarif beträgt bis zu einem massgebenden Monatseinkommen von 3500 Franken 0.71
+Selbstdeklaration der Eltern.
+2 Die Leistungserbringer müssen zur Überprüfung der Angaben Belege von den Eltern verlangen.
+3 Sie können die Angaben der Eltern gemäss Artikel 8c Absatz 3 SHG bei den Steuerbehörden
 
-Franken [Fassung vom 23. 3. 2011] je Betreuungsstunde.
-2 Der Maximaltarif beträgt je verrechenbare Betreuungsstunde für [Absatz 2 Fassung vom 23. 3. 2011]
+überprüfen.
+4 Ergibt eine Überprüfung eine Abweichung von der Selbstdeklaration, werden die Gebühren rückwirkend
 
-CHF
+angepasst und zuzüglich Verzugszinsen nachgefordert.
+5 Kann infolge mangelhafter oder fehlender Angaben das massgebende Einkommen nicht ermittelt
+
+werden, wird der Maximaltarif angewendet.
+Art. 27
+Bemessungszeitraum
+1 Die Gebühren werden jeweils auf den 1. August neu festgesetzt.
+2 Zur Ermittlung des massgebenden Einkommens und der Abzüge für Unterhaltsbeiträge sind die
+
+Verhältnisse des Vorjahres zu berücksichtigen.
+
+3 Wenn das Einkommen des laufenden Jahres um mehr als 20 Prozent tiefer ist als das
+
+Vorjahreseinkommen, bildet auf Antrag der Eltern das tiefere Einkommen ab Eintritt der Änderung die
+neue Bemessungsgrundlage.
+Art. 28
+Betreuungsdauer
+1 Die zur Gebührenberechnung massgebende Betreuungsdauer entspricht für Kindertagesstätten der
+
+Anzahl Betreuungstage, bei der Betreuung in Tagesfamilien der Anzahl Betreuungsstunden.
+2 Die Gebühren sind auch geschuldet, wenn das Kind aus Gründen, die in seiner Person oder in der
+
+Verantwortung seiner Eltern liegen, weniger Betreuungstage oder -stunden in Anspruch genommen hat als
+vereinbart.
+Art. 29
+Minimal- und Maximaltarif
+1 Die Minimalgebühr wird bis zu einem massgebenden Einkommen von 37 000 Franken erhoben und
+
+beträgt 0.71 Franken je Betreuungsstunde für Kindertagesstätten und die Betreuung durch Tagesfamilien.
+2 Die Maximalgebühr wird ab einem massgebenden Einkommen von 138 000 Franken erhoben und
+
+beträgt je Betreuungsstunde für Kindertagesstätten 11.40 Franken und für die Betreuung durch
+Tagesfamilien 8.75 Franken.
+Art. 30
+Gebührenberechnung
+1 Die tatsächliche Gebühr für die Betreuung eines Kindes pro Stunde wird linear zwischen dem Minimal-
+
+und dem Maximalansatz entsprechend dem massgebenden Einkommen festgelegt.
+2 Die Berechnung der für ein Kind pro Betreuungsstunde zu erhebenden Gebühr erfolgt gemäss der
+
+Formel A im Anhang.
+Art. 31
+Berechnung der Gebühr
+1. Kindertagesstätten
+1 Für eine Ganztagsbetreuung in Kindertagesstätten werden, unabhängig von der tatsächlichen
+
+Betreuungsdauer, pauschal in Rechnung gestellt:
 a
 
-Kindertagesstätten, für maximal
-neun Stunden pro Tag und 240
-Tage pro Jahr
+20 Betreuungstage zu neun Betreuungsstunden als Monatspauschale, wenn die Betreuung an
+allen Wochentagen erfolgt,
 
-b-d
+b
 
-... [Aufgehoben am 28. 5. 2008]
+neun Betreuungsstunden als Tagespauschale, wenn die Betreuung an einzelnen Wochentagen
+erfolgt.
 
-e
-
-die Betreuung bei Tageseltern
-
-11.40
-
-8.75
-
-3 Der Maximaltarif wird ab einem massgebenden Monatseinkommen von 13 000 Franken erhoben.
-
-[Fassung vom 23. 3. 2011]
-
-Art. 42
-Tarifberechnung
-Der effektive Tarif für die Betreuung eines Kindes pro Stunde wird linear zwischen dem Minimal- und dem
-Maximalansatz entsprechend dem massgebenden Monatseinkommen der Eltern oder
-Erziehungsberechtigten unter Einbezug eines eventuellen Familienrabatts festgelegt.
-Art. 43
-Berechnungsformel
-Die Formel zur Berechnung der für ein Kind pro Betreuungsstunde zu erhebenden Gebühr lautet:
-(Maximaltarif – Minimaltarif) dividiert durch (maximales massgebendes Monatseinkommen – minimales
-massgebendes Monatseinkommen) × (massgebendes Monatseinkommen – minimales massgebendes
-Monatseinkommen) + Minimaltarif – (Familienrabatt × [Familiengrösse – 2]).
-Art. 44 [Fassung vom 23. 4. 2008]
-Verpflegungskosten
-Die Verpflegungskosten sind im Tarif für die Betreuung nicht enthalten und werden den Eltern oder
-Erziehungsberechtigten separat in Rechnung gestellt.
-Art. 45
-Erhebung der Gebühr
-1. Grundsatz
-Die Gebühr kann als Monatspauschale, als Tagespauschale oder als Prozentsatz davon erhoben werden.
-Art. 46
-2. Kindertagesstätten
-1 Als Monatspauschale für eine Vollbetreuung in Kindertagesstätten werden unabhängig von der
-
-tatsächlichen Betreuungsdauer grundsätzlich pauschal 20 Betreuungstage zu neun Betreuungsstunden
-verrechnet. Als Tagespauschale werden unabhängig von der tatsächlichen Betreuungsdauer pauschal
-neun Betreuungsstunden verrechnet.
 2 Bei teilzeitlicher Nutzung des Angebots werden folgende Anteile der Tagespauschale verrechnet:
 
 a
@@ -575,334 +539,389 @@ halbtags ohne Mittagessen: 50 Prozent der Tagespauschale,
 
 b
 
-halbtags mit Mittagessen: 75 Prozent der Tagespauschale,
-
-c
-
-ganztags: 100 Prozent der Tagespauschale.
+halbtags mit Mittagessen: 75 Prozent der Tagespauschale.
 
 3 Die Gemeinden können anordnen, dass in den von ihnen finanzierten Kindertagesstätten bei der
 
-Betreuung von Kindergarten- und Schulkindern 50 Prozent der Tagespauschale verrechnet wird, sofern
-die Gesamtbetreuungsdauer inklusive Mittagessen weniger als 4,5 Stunden beträgt. [Eingefügt am 23. 4.
-2008]
+Betreuung von Kindergarten- und Schulkindern 50 Prozent der Tagespauschale verrechnet werden, sofern
+die Gesamtbetreuungsdauer inklusive Mittagessen weniger als 4,5 Stunden beträgt.
+Art. 32
+2. Betreuung in Tagesfamilien
+1 Bei der Betreuung in Tagesfamilien wird die Gebühr auf Grund der tatsächlichen oder der vereinbarten
 
-Art. 47
-... [Aufgehoben am 28. 5. 2008]
-Art. 48
-4. Tagespflege
-In der Tagespflege bei Tageseltern wird die vereinbarte Betreuungszeit nach effektiv geleisteten oder
-pauschal verrechneten Stunden in Rechnung gestellt.
-Art. 49 [Fassung vom 23. 4. 2008]
-Tarifanpassung
-Die GEF kann die Tarifansätze jeweils auf den 1. August im gleichen Umfang wie die Abgeltungsansätze
-gemäss Artikel 54 anpassen.
-3.4 Lastenausgleichsberechtigte Kosten
-Art. 50
+Betreuungsstunden berechnet.
+2 Die Tagesfamilienorganisation wählt beim Abschluss des Betreuungsvertrages die massgebende
+
+Abrechnungsart.
+Art. 33
+Fälligkeit und Verzugsfolgen
+
+1 Die Gebühren werden bei Rechnungsstellung fällig. Sie sind binnen 30 Tagen zu bezahlen.
+2 Vom 31. Tag an ist ein Verzugszins in der Höhe von fünf Prozent geschuldet.
+
+Art. 34
+Anpassung der Tarifansätze
+Die GEF kann die für die Berechnung der Gebühren massgebenden Tarifansätze nach Artikel 25 und 29
+jeweils auf den 1. August im Umfang der vom Regierungsrat für das Kantonspersonal beschlossenen
+Anhebung der Gehälter anpassen.
+2.4 Lastenausgleichsberechtigte Aufwendungen
+Art. 35
 Grundsatz
-1 Die Abrechnung der Aufwendungen für die Leistungsangebote der familienergänzenden
-
-Kinderbetreuung im Lastenausgleich erfolgt auf der Grundlage von Normkosten.
-2 Die Normkosten sind so bemessen, dass ein gut geführter Betrieb die qualitativen Vorgaben einhalten
-
-und kostendeckend arbeiten kann.
-3 Sie werden je nach Leistungsangebot als Pauschale für die Betreuung eines Kindes und für die
-
-Verpflegung festgesetzt.
-Art. 51
-Normkosten
-1. Betreuung
-1 Die Normkosten für die Betreuung je Kind und Stunde betragen für [Absatz 1 Fassung vom 23. 3. 2011]
-
-CHF
+Zum Lastenausgleich zugelassen sind die anrechenbaren Beiträge der Gemeinde an die
+Leistungserbringer abzüglich eines Selbstbehalts gemäss Artikel 42.
+Art. 36
+Anrechenbare Beiträge
+Die anrechenbaren Beiträge berechnen sich wie folgt:
 a
 
-Kindertagesstätten, für maximal
-neun Stunden pro Tag und 240
-Tage pro Jahr
-
-b-d
-
-... [Aufgehoben am 28. 5. 2008]
-
-e
-
-die Betreuung bei Tageseltern
-
-11.40
-
-8.75
-
-2 Die vollen Normkosten können nur geltend gemacht werden, sofern die Öffnungszeit des Angebots bei
-
-Kindertagesstätten mindestens 11,5 Stunden pro Tag und mindestens 235 Tage pro Jahr beträgt.
-[Fassung vom 28. 5. 2008]
-3 Für Angebote mit kürzeren Öffnungszeiten wird die Abgeltung proportional gekürzt.
-
-Art. 52
-... [Aufgehoben am 23. 4. 2008]
-Art. 53
-Abgeltung zusätzlicher Kosten
-1 Die Abgeltung von weiteren Kosten, die sich aus nicht besetzten Plätzen ergeben, kann von der GEF in
-
-der Aufbauphase eines Angebots zum Lastenausgleich zugelassen werden.
-2 Im ersten Betriebsjahr können im Rahmen der in der Ermächtigung maximal zugelassenen Plätze pro
-
-nicht ausgelasteten Platz abgegolten werden für: [Absatz 2 Fassung vom 24. 8. 2005]
-a
-
-Kindertagesstätten: 2500 Franken,
+der Betriebsbeitrag in der Höhe des tatsächlichen Aufwands ohne Verpflegungskosten bis
+maximal zur Höhe der Normkosten, abzüglich der Erträge gemäss Artikel 38,
 
 b
 
-... [Aufgehoben am 28. 5. 2008]
-
-3 Für die Aufbauarbeiten von Tageselternvereinen kann in den ersten zwei Betriebsjahren eine jährliche
-
-Pauschale von höchstens je 5000 Franken abgegolten werden. [Fassung vom 28. 5. 2008]
-4 Für Angebote, die Beiträge aus der Anstossfinanzierung des Bundes erhalten, erfolgt keine zusätzliche
-
-Abgeltung gemäss Absatz 1 bis 3. [Eingefügt am 23. 4. 2008]
-Art. 54
-Anpassung der Abgeltungsansätze
-Die GEF kann die Abgeltungsansätze jeweils auf Jahresbeginn im Umfang der vom Regierungsrat für das
-Kantonspersonal beschlossenen Anhebung der Gehälter anpassen.
-Art. 55 [Fassung vom 23. 4. 2008]
-Berechnung
-1 Die Berechnung des lastenausgleichsberechtigten Betrags erfolgt auf der Grundlage der Normkosten für
-
-die gemäss Ermächtigung zugelassenen und auch tatsächlich besetzten Betreuungsplätze oder -stunden
-sowie eines Zuschlags von höchstens fünf Prozent der Normkosten als Risikoabdeckung für nicht besetzte
-Plätze oder Betreuungsstunden.
-2 Die effektiven Elternbeiträge für die Betreuung und die übrigen Betriebserträge mit Ausnahme der
-
-Beiträge aus der Anstossfinanzierung des Bundes und von freiwilligen Zuwendungen Dritter (Spenden,
-Legate und Sponsorenbeiträge) sind bei der Berechnung in Abzug zu bringen.
-Art. 56
-Lastenausgleichsberechtigter Betrag
-1 Entsprechen die effektiven Kosten des Leistungsangebots (Gesamtkosten abzüglich effektive
-
-Elternbeiträge für die Verpflegung) den Normkosten oder liegen sie darüber, berechnet sich der
-lastenausgleichsberechtigte Betrag nach Artikel 55 zuzüglich allfälliger Kosten gemäss Artikel 53.
-[Fassung vom 23. 4. 2008]
-2 Liegen die effektiven Kosten des Leistungsangebots (Gesamtkosten abzüglich effektive Elternbeiträge
-
-für die Verpflegung) unter den Normkosten, werden bei der Berechnung des lastenausgleichsberechtigten
-Betrags die effektiven Kosten zuzüglich eines Drittels der Differenz zwischen Normkosten und effektiven
-Kosten berücksichtigt. Im Übrigen berechnet sich der Betrag ebenfalls nach Artikel 55 zuzüglich allfälliger
-Kosten gemäss Artikel 53. [Fassung vom 23. 4. 2008]
-3 Die Gemeinde regelt mit der Trägerschaft des Leistungsangebots die Verwendung der gemäss Absatz 2
-
-über die effektiven Kosten hinaus zum Lastenausgleich zugelassenen Beträge im Leistungsvertrag. Diese
-Mittel sind für Zwecke der familienergänzenden Kinderbetreuung zu verwenden.
-4 Vergütet die Gemeinde der Trägerschaft des Leistungsangebots weniger als die Normkosten, kann sie
-
-höchstens den von ihr bezahlten Betrag dem Lastenausgleich zuführen.
-Art. 57
-Individualhilfe
-Kosten für die familienergänzende Kinderbetreuung in Einrichtungen ohne Betriebsbeiträge der
-öffentlichen Hand können bedürftigen Eltern oder Erziehungsberechtigten im Rahmen der individuellen
-Sozialhilfe nur ausnahmsweise und mit vorgängiger Zustimmung durch das Sozialamt vergütet werden,
-wenn
-a
-
-nachweislich kein zumutbarer Platz in einer gemäss dieser Verordnung finanzierten Einrichtung
-vorhanden ist,
-
-b
-
-die Betreuung notwendig ist, um eine Erwerbstätigkeit der Eltern oder Erziehungsberechtigten zu
-ermöglichen oder andere zwingende Gründe vorliegen.
-
-4. Angebote der Mütter- und Väterberatung
-Art. 58
-Begriffe
-1 Die Mütter- und Väterberatung ist ein professionelles Leistungsangebot für Eltern und
-
-Erziehungsberechtigte mit Kindern bis zum vollendeten fünften Altersjahr.
-2 Das Kernangebot umfasst
-
-a
-
-die Information, Beratung und Begleitung von Eltern und Erziehungsberechtigten in Fragen der
-Pflege, Ernährung, Entwicklung und Erziehung von Säuglingen und Kleinkindern,
-
-b
-
-die Überweisung von Eltern und Erziehungsberechtigten an andere Beratungsstellen,
-Fachpersonen und Institutionen im Gesundheits-, Erziehungs- und Sozialwesen und die
-vernetzte Zusammenarbeit mit diesen Stellen.
-
-3 Das erweiterte Angebot umfasst Kurse, Gesprächsgruppen und besondere Projekte zu
-
-kinderspezifischen Themen.
-4 Neben den Eltern oder Erziehungsberechtigten können auch andere mit der Sorge und Betreuung von
-
-Kindern betraute Personen das Leistungsangebot in Anspruch nehmen.
-Art. 59
-Anforderungen an das Leistungsangebot
-1. Priorität des Kernangebots
-1 Das Kernangebot hat Priorität gegenüber dem erweiterten Angebot.
-2 Innerhalb des Kernangebots liegt der Schwerpunkt auf der Beratung der Eltern und
-
-Erziehungsberechtigten von Säuglingen und Kleinkindern bis zum vollendeten zweiten Altersjahr.
-Art. 60
-2. Grundsätze
-Die Angebote sind so auszugestalten, dass
-a
-
-ein gesundes Umfeld für das Kind und seine Familie erhalten, gestützt und gefördert wird,
-
-b
-
-die Beratung für die Pflege, Ernährung, Entwicklung, Erziehung des Säuglings und des
-Kleinkindes gewährleistet ist,
+die Ausbildungspauschale,
 
 c
 
-der Zugang zum Angebot niederschwellig und geografisch flächendeckend gewährleistet ist,
+die Aufbaupauschale,
 
 d
 
-das Angebot allen Bevölkerungsgruppen offen steht.
+die Pauschale für die Risikoabdeckung bei ungenügender Auslastung.
 
+Art. 37
+Normkosten
+1 Anrechenbar sind die Normkosten für die gemäss Ermächtigung zugelassenen und tatsächlich
+
+besetzten Betreuungsplätze oder Betreuungsstunden.
+2 Die Normkosten für die Betreuung je Kind und Stunde betragen bei maximal neun Stunden pro Tag und
+
+240 Tagen pro Jahr [Absatz 2 Fassung vom 27. 3. 2012]
+a
+
+in Kindertagesstätten 11.53 Franken und
+
+b
+
+in Tagesfamilien 8.87 Franken.
+
+3 Die vollen Normkosten können nur geltend gemacht werden, sofern das Angebot bei Kindertagesstätten
+
+mindestens 11,5 Stunden pro Tag und mindestens 235 Tage pro Jahr zur Verfügung steht.
+4 Für Angebote mit kürzeren Öffnungszeiten werden die Normkosten proportional gekürzt.
+
+Art. 38
+Erträge
+1 Die folgenden Erträge werden bei der Berechnung des anrechenbaren Beitrages in Abzug gebracht:
+
+a
+
+die Gebührenerträge für die Betreuung,
+
+b
+
+die übrigen Betriebserträge (ohne freiwillige zweckbestimmte Zuwendungen Dritter,
+Mitgliederbeiträge an die Leistungserbringer, Finanzhilfen des Bundes und Erträge für
+Verpflegung).
+
+2 Falls eine Gemeinde für die von ihr finanzierten Angebote weniger hohe Gebühren in Rechnung stellt
+
+als diese Verordnung vorsieht, hat sie die Differenz zum Ertrag gemäss Gebührentarif selbst zu tragen.
+Für die Ermittlung der lastenausgleichsberechtigten Aufwendungen sind die Erträge nach dem
+Gebührentarif zu berechnen und gegenüber dem SOA auszuweisen.
+Art. 39
+Ausbildungspauschale
+
+Die anrechenbaren Beiträge für die Ausbildung von Lernenden zur Fachfrau oder zum Fachmann
+Betreuung betragen
+a
+
+je 2000 Franken im ersten und zweiten, sowie 1500 Franken im dritten Ausbildungsjahr,
+
+b
+
+je 7000 Franken im ersten und zweiten, sowie 6000 Franken im dritten Ausbildungsjahr, sofern
+die lernende Person die Berufsmaturitätsschule besucht.
+
+Art. 40
+Pauschale für die Risikoabdeckung bei nicht vollständiger Auslastung
+1 Die anrechenbaren Beiträge für die Risikoabdeckung bei nicht vollständiger Auslastung betragen
+
+abhängig von der Auslastung maximal fünf Prozent der Normkosten für nicht besetzte Plätze. .
+2 Die Pauschale für die Risikoabdeckung kann nur soweit geltend gemacht werden als die Institution,
+
+unter Berücksichtigung des Selbstbehalts der Gemeinde, ungedeckte Kosten hat.
+Art. 41
+Selbstbehalt
+1 Der Selbstbehalt der Gemeinden beträgt 20 Prozent der anrechenbaren Beiträge.
+2 Für die Berechnung des Selbstbehalts wird jedoch an Stelle des tatsächlichen Gebührenertrags der
+
+Leistungsangebote der Gemeinde der durchschnittliche Gebührenertrag aller Leistungsangebote im
+ganzen Kanton pro Betreuungstag oder pro Betreuungsstunde in die Berechnung einbezogen.
+3 Das SOA ermittelt jährlich die durchschnittlichen Gebührenerträge und gibt sie den Gemeinden jeweils
+
+für die Lastenausgleichsabrechnung des Folgejahrs bekannt.
+Art. 42
+Gewinn und Verlust
+1 Die Gemeinde regelt mit dem Leistungserbringer die Deckung eines allfälligen Verlusts und die
+
+Verwendung eines allfälligen Gewinns.
+2 Ein Gewinn ist für Zwecke der familienergänzenden Kinderbetreuung zu verwenden, wobei damit in
+
+erster Linie Reserven zur Deckung von allfälligen Verlusten geschaffen werden sollen.
+Art. 43
+Anpassung der Abgeltungsansätze
+Die GEF kann die Ansätze gemäss den Artikeln 37 Absatz 2 und 39 jeweils auf Jahresbeginn im Umfang
+der vom Regierungsrat für das Kantonspersonal beschlossenen Anhebung der Gehälter anpassen.
+3. Offene Kinder- und Jugendarbeit
+3.1 Allgemeines
+Art. 44
+Zweck
+Die offene Kinder- und Jugendarbeit bezweckt, die Kinder und Jugendlichen zu stützen, zu fördern und
+ihnen einen angemessenen Platz in der Gesellschaft zu ermöglichen.
+Art. 45
+Wirkungsziele
+Die offene Kinder- und Jugendarbeit ist auf folgende Ziele ausgerichtet:
+a
+
+Integration,
+
+b
+
+Sozialisation,
+
+c
+
+Mitwirkung,
+
+d
+
+Gesundheitsförderung und Prävention,,
+
+e
+
+Stärkung der Jugendkultur,
+
+f
+
+kinder- und jugendgerechte Rahmenbedingungen.
+
+Art. 46
+Zielgruppe
+Die offene Kinder- und Jugendarbeit richtet sich primär an alle Kinder und Jugendlichen von sechs bis 20
+Jahren, an nicht institutionell organisierte Gruppen von Kindern und Jugendlichen sowie an deren Umfeld.
+Art. 47
+Leistungsangebote des Kantons
+Der Kanton stellt Angebote bereit, die insbesondere folgende Aufgaben betreffen:
+a
+
+Vernetzung und Zusammenarbeit der Leistungserbringer und der in der offenen Kinder- und
+Jugendarbeit tätigen Personen,
+
+b
+
+Fort- und Weiterbildung der in der offenen Kinder- und Jugendarbeit tätigen Personen,
+
+c
+
+inhaltliche Weiterentwicklung der offenen Kinder- und Jugendarbeit,
+
+d
+
+Wahrnehmung der Öffentlichkeitsarbeit,
+
+e
+
+Bereitstellung von überregionalen Angeboten für Kinder und Jugendliche.
+
+3.2 Anforderungen an die Leistungsangebote der Gemeinden
+Art. 48
+Einzugsgebiet
+1 Das SOA erteilt Ermächtigungen für Leistungsangebote der offenen Kinder- und Jugendarbeit an
+
+Gemeinden oder Einzugsgebiete mit mehreren Gemeinden, in denen mindestens 2000 Kinder und
+Jugendliche bis zum vollendeten zwanzigsten Altersjahr wohnen.
+2 In begründeten Einzelfällen, insbesondere in grenznahen Gebieten, kann das SOA Ermächtigungen für
+
+Gemeinden oder Einzugsgebiete ausstellen, welche die Anforderungen nicht erfüllen.
+Art. 49
+Leistungsbereiche
+1. Grundsatz
+Die offene Kinder- und Jugendarbeit umfasst folgende Leistungsbereiche:
+a
+
+Animation und Begleitung
+
+b
+
+Information und Beratung,
+
+c
+
+Entwicklung und Fachberatung.
+
+Art. 50
+2. Animation und Begleitung
+1 Der Leistungsbereich Animation und Begleitung umfasst die aktive Freizeitgestaltung von Kindern und
+
+Jugendlichen als Ausgangspunkt für vielfältiges und soziales Lernen.
+2 Die Umsetzung erfolgt in Anwendung von gruppen-, gemeinwesen- und sozialraumorientierten
+
+Methoden.
+Art. 51
+3. Information und Beratung
+Der Leistungsbereich Information und Beratung richtet sich an Kinder und Jugendliche sowie deren
+Bezugspersonen und umfasst die Wissensvermittlung und die beratende Unterstützung.
+Art. 52
+4. Entwicklung und Fachberatung
+Der Leistungsbereich Entwicklung und Fachberatung richtet sich primär an Institutionen, Behörden sowie
+Gemeinwesen und umfasst die Förderung von geeigneten Rahmenbedingungen und Strukturen für die
+Anliegen von Kindern und Jugendlichen.
+Art. 53
+
+Zusammenarbeit
+Die offene Kinder- und Jugendarbeit arbeitet mit lokalen und regionalen Institutionen und Behörden
+zusammen, insbesondere in den Bereichen Schulsozialarbeit, Bildung, Gesundheitsförderung und
+berufliche Integration.
+Art. 54
+Leitbild
+Die Leistungserbringer verfügen über ein schriftliches Leitbild, an dem sich alle Handlungen orientieren.
+Art. 55
+Fachpersonal
+1 Das Leistungsangebot verfügt über das notwendige Fachpersonal, mindestens aber über eine
+
+Fachperson in der operativen Leitung.
+2 Als Fachpersonen gelten:
+
+a
+
+Personen, die über eine abgeschlossene Ausbildung in soziokultureller Animation, Sozialarbeit
+oder Sozialpädagogik an einer Universität, Fachhochschule oder Höheren Fachschule verfügen,
+
+b
+
+Personen, deren im Ausland abgeschlossene Ausbildung in soziokultureller Animation,
+Sozialarbeit oder Sozialpädagogik vom Bundesamt für Berufsbildung und Technologie als
+gleichwertig anerkannt ist.
+
+Art. 56
+Standorte und Räumlichkeiten
+1 Die Standorte und Räumlichkeiten der Leistungsangebote haben den Bedürfnissen der Kinder und
+
+Jugendlichen zu entsprechen.
+3.3 Lastenausgleichsberechtigte Aufwendungen der Gemeinden
+Art. 57
+Grundsatz
+1 Zum Lastenausgleich zugelassen sind 80 Prozent der anrechenbaren Beiträge der Gemeinden an die
+
+Leistungserbringer.
+2 20 Prozent der anrechenbaren Beiträge sind von den Gemeinden als Selbstbehalt zu tragen.
+
+Art. 58
+Anrechenbare Beiträge
+1 Das SOA legt in den Ermächtigungen den Höchstbetrag der anrechenbaren Beiträge fest.
+2 Als anrechenbar gelten die Beiträge an den Nettoaufwand der Leistungserbringer, soweit damit der
+
+Höchstbetrag gemäss Absatz 1 nicht überschritten wird.
+3 Der Nettoaufwand entspricht dem Personal- und Sachaufwand für das Leistungsangebot abzüglich des
+
+Ertrags mit Ausnahme freiwilliger zweckbestimmter Zuwendungen Dritter sowie Mitgliederbeiträgen an die
+Leistungserbringer.
+4 Beträgt der Personalaufwand weniger als 70 Prozent des anrechenbaren Beitrags, so wird der
+
+anrechenbare Beitrag so weit gekürzt, bis die Personalkosten 70 Prozent des anrechenbaren Beitrags
+ausmachen.
+Art. 59
+Höchstbetrag der anrechenbaren Beiträge
+1 Der in den Ermächtigungen festgelegte Höchstbetrag besteht aus
+
+a
+
+einem Grundbetrag von 75 Franken multipliziert mit der Anzahl Kinder und Jugendliche bis zum
+vollendeten zwanzigsten Altersjahr des entsprechenden Einzugsgebiets,
+
+b
+
+einem Zusatzbetrag gemäss Soziallastenindex und
+
+c
+
+einem weiteren Zusatzbetrag, um deutlich höhere Soziallasten auszugleichen.
+
+2 Die Berechnung der Zusatzbeträge erfolgt gemäss der im Anhang wiedergegebenen Formeln B und C.
+3 Der Grundbetrag wird um einen Franken pro Altersjahr gekürzt, für das in einem Einzugsgebiet keine
+
+Angebote bereitgestellt werden.
+4 Die GEF kann den Grundbetrag gemäss Absatz 1 Buchstabe a jeweils auf Jahresbeginn im Umfang der
+
+vom Regierungsrat für das Kantonspersonal beschlossenen Anhebung der Gehälter anpassen.
+Art. 60
+Weitere anrechenbare Beiträge
+1 Der tatsächliche Gehaltsaufwand für Praktikantinnen und Praktikanten einer anerkannten
+
+Fachausbildung können dem Lastenausgleich zusätzlich und unabhängig vom ermächtigten Betrag
+zugeführt werden.
+2 Für die Bemessung dieser Gehaltskosten gelten die Ansätze der Verordnung vom 3. September 2008
+
+über das Arbeitsverhältnis der Praktikantinnen und Praktikanten (Praktikantenverordnung, PAV) [BSG
+153.012.1] als Obergrenze.
+3.4 Verfahren
 Art. 61
-3. Bereitstellung
-1 Für die Bereitstellung der Angebote der Mütter- und Väterberatung schliesst die GEF Leistungsverträge
+1 Gesuche um Erteilung einer Ermächtigung sind jeweils bis spätestens am 31. März des der
 
-mit Trägerschaften ab, welche die Versorgung eines bestimmten regionalen Einzugsgebiets
-gewährleisten.
-2 Die GEF kann den Abschluss eines Leistungsvertrages davon abhängig machen, dass das
+Vierjahresperiode vorangehenden Jahres beim SOA einzureichen.
+2 Gesuche, die nach der Frist gemäss Absatz 1 eingereicht werden, müssen bis spätestens am 31. März
 
-Einzugsgebiet des Leistungsangebots so gewählt wird, dass eine bedarfsgerechte und kostengünstige
-Leistungserbringung erfolgen kann.
-3 Die Trägerschaften haben ihre Dienstleistungen dezentral so anzubieten, dass der Zugang allen in
-
-ihrem Einzugsgebiet wohnhaften Eltern oder Erziehungsberechtigten möglich ist.
+des Folgejahres eingereicht werden und die entsprechende Ermächtigung erfolgt ab dem darauffolgenden
+Jahresbeginn und lediglich bis zum Ablauf der laufenden, vierjährigen Ermächtigungsperiode.
+4. Übergangsbestimmungen
 Art. 62
-4. Personal
-1 Das Personal der Mütter- und Väterberatung muss über eine berufliche Grundausbildung in
+Fristen
+1. Bereich familienergänzende Kinderbetreuung
+1 Die Angebote der familienergänzenden Kinderbetreuung haben die Anforderungen dieser Verordnung
 
-Krankenpflege mit Schwerpunkt Kind verfügen.
-2 Die Beraterinnen und Berater sollten zudem in der Regel über eine Zusatzausbildung in Mütter- und
+spätestens ab dem 1. Januar 2013 zu erfüllen.
+2 Die bestehenden Ermächtigungen behalten bis zur Ausstellung einer Ermächtigung gemäss dieser
 
-Väterberatung verfügen. Die GEF legt im Leistungsvertrag einen Mindestanteil an Personal mit
-Zusatzausbildung fest.
+Verordnung, längstens jedoch bis 31. Dezember 2014, ihre Gültigkeit.
 Art. 63
-5. Kostenbeteiligung
-1 Das Kernangebot ist grundsätzlich kostenlos.
-2 Im erweiterten Angebot haben Kursteilnehmerinnen und -teilnehmer angemessene Kostenbeiträge zu
+2. Bereich offene Kinder- und Jugendarbeit
+1 Im Jahr 2012 läuft die Frist gemäss Artikel 61 Absatz 1 bis zum 31. Juli.
+2 Die erste vierjährige Ermächtigungsperiode dauert vom 1. Januar 2013 bis zum 31. Dezember 2016.
+3 Die Angebote der offenen Kinder- und Jugendarbeit haben die Anforderungen dieser Verordnung
 
-leisten. Diese sind bei der Berechnung des lastenausgleichsberechtigten Betrags in Abzug zu bringen.
+spätestens ab dem 1. Januar 2013 zu erfüllen.
+4 Die bestehenden Ermächtigungen behalten bis zur Ausstellung einer Ermächtigung gemäss dieser
+
+Verordnung, längstens jedoch bis 31. Dezember 2012, ihre Gültigkeit.
+5. Schlussbestimmungen
 Art. 64
+Aufhebung eines Erlasses
+1 Die Verordnung vom 4. Mai 2005 über die Angebote zur sozialen Integration (ASIV) wird unter Vorbehalt
 
-Abgeltung
-1 Die GEF gilt die Leistungen der Trägerschaft mit Beiträgen ab.
-2 Die GEF legt im Leistungsvertrag eine pauschale Kostenobergrenze fest. Diese berechnet sich auf
+von Absatz 2 aufgehoben (BSG 860.113).
+2 Die Artikel 35 bis 49 treten am 1. August 2012 ausser Kraft.
 
-Grund der maximal festgelegten Zahl verrechenbarer klientenbezogener Arbeitsstunden.
-3 Nicht in der Kostenobergrenze enthalten sind die Fahrkosten der Beraterinnen und Berater. Diese
-
-werden zusätzlich abgegolten. Sie dürfen die Ansätze der Regelung für das Kantonspersonal nicht
-übersteigen.
-5. Übergangs- und Schlussbestimmungen
 Art. 65
-Bestehende Leistungsangebote
-1 Bestehende lastenausgleichsberechtigte Leistungsangebote der familienergänzenden Kinderbetreuung
-
-haben die Anforderungen dieser Verordnung ab dem 1. Januar 2006 zu erfüllen. Die GEF stellt den
-Gemeinden auf diesen Zeitpunkt eine Ermächtigung aus, sofern die Voraussetzungen dafür nach dieser
-Verordnung erfüllt sind.
-2 Die Erhebung der Gebühren hat spätestens ab dem 1. Juli 2006 nach den Vorgaben dieser Verordnung
-
-zu erfolgen.
-3 Die GEF schliesst mit den Trägerschaften der Mütter- und Väterberatung auf den 1. Januar 2006
-
-Leistungsverträge ab. Diese Leistungsverträge sind so auszugestalten, dass die Vorgaben dieser
-Verordnung bis spätestens 1. Januar 2009 [Fassung vom 23. 4. 2008] erfüllt sind.
-Art. 66
 Inkrafttreten
-Diese Verordnung tritt am 1. August 2005 in Kraft.
-Bern, 4. Mai 2005
+1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2012 in Kraft.
+
+2 Die Artikel 9 und 21 bis 32 treten am 1. August 2012 in Kraft.
+3 Sie ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 (PuG) [BSG
+
+103.1] amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
+
+Bern, 2. November 2011
 Im Namen des Regierungsrates
-Die Präsidentin: Egger-Jenzer
+Der Präsident: Pulver
 Der Staatsschreiber: Nuspliger
-Anhang
-4.5.2005 V
-BAG 05–54, in Kraft am 1. 8. 2005
+Anhang 1
+Zu Artikel 30 Absatz 2 (Formel A)
+Die Formel zur Berechnung der für ein Kind je Betreuungsstunde zu erhebenden Gebühr lautet:
+
+Anhang 2
+2.11.2011 V
+BAG 11–133, in Kraft am 1. 1. 2012
 Änderungen
-24.8.2005 V
-BAG 05–103, in Kraft am 1. 8. 2005
-22.3.2007 V
-BAG 07–42, in Kraft am 1. 1. 2007
-23.4.2008 V
-BAG 08–55, in Kraft am 1. 1. 2008 bzw. 1. 8. 2008
-II.
-1. Diese Änderung tritt, unter Vorbehalt von Ziffer 2, am 1. August 2008 in Kraft.
-2. Die Artikel 51 Absatz 1, 53 Absatz 4, 55 Absätze 1 und 2, 56 Absätze 1 und 2 und 65 Absatz 3
-treten rückwirkend auf den 1. Januar 2008 in Kraft.
-28.5.2008 V
-Tagesschulverordnung, BAG 08–64 (Art. 20), in Kraft am 1. 8. 2008
-19.6.2008 V
-BAG 08–70, in Kraft am 1. 8. 2008
-17.9.2008 V
-über die Familienzulagen, BAG 08–107 (Art. 20), in Kraft am 1. 1. 2009
-6.4.2009 V
-
-BAG 09–45, in Kraft am 1. 1. 2009, bzw. 1. 8. 2009
-Übergangsbestimmungen
-1. Der Maximaltarif beträgt je verrechenbare Betreuungsstunde für folgende Betreuungsangebote,
-die während der Übergangszeit bis spätestens 31. Juli 2010 gemäss Artikel 19 der
-Tagesschulverordnung vom 28. Mai 2008 (TSV [BSG 432.211.2]) noch nach den Bestimmungen
-der Sozialhilfegesetzgebung geführt werden:
-CHF
-Tagesschulen und Tageshorte
-
-11.20
-
-Nachmittagshorte
-
-5.35
-
-Mittagstische
-
-4.35
-
-2. Die Normkosten für die Betreuung je Kind und Stunde betragen für folgende
-Betreuungsangebote, die während der Übergangszeit bis spätestens 31. Juli 2010 gemäss
-Artikel 19 TSV noch nach den Bestimmungen der Sozialhilfegesetzgebung geführt werden:
-CHF
-Tagesschulen und Tageshorte
-
-11.20
-
-Nachmittagshorte
-
-5.35
-
-Mittagstische
-
-4.35
-
-26.2.2010 V
-BAG 10–26, in Kraft am 1. 1. 2010
-Übergangsbestimmungen
-Die Normkosten für die Betreuung je Kind und Stunde betragen für folgende Betreuungsangebote, die
-während der Übergangzeit bis spätestens 31. Juli 2010 gemäss Artikel 19 der Tagesschulverordnung vom
-28. Mai 2008 (TSV [BSG 432.211.2]) noch nach den Bestimmungen der Sozialhilfegesetzgebung geführt
-werden:
-CHF
-Tagesschulen und Tageshorte
-
-11.30
-
-Nachmittagshorte
-
-5.40
-
-Mittagstische
-
-4.40
-
-23.3.2011 V
-BAG 11–36, in Kraft am 1. 1. 2011 bzw. 1. 8. 2011 (Art. 40 und 41)
+27.3.2012 V
+BAG 12–32, in Kraft am 1. 1. 2012
