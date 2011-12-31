@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.211"
 title: "Besoldungsverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/8456/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/8458/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2329"
 format: "pdf"
 ---
@@ -51,12 +51,12 @@ Spesen, Pikettdienst und ausserordentlicher Arbeitszeit in Ergänzung zur
 Verordnung fest.
 
 1)
-2)
 
 KV (bGS 111.1)
 PG (bGS 142.21)
-
+* vgl. Änderungstabelle am Schluss des Erlasses
 965
+2)
 
 1
 
@@ -715,7 +715,7 @@ b)
 geändert
 aufgehoben
 
-Fundstelle
+Lf. Nr. / Abl.
 1136
 1178 / Abl.
 2010, S. 1501
@@ -746,254 +746,441 @@ Inkrafttreten
 geändert
 aufgehoben
 
-Fundstelle
+Lf. Nr. / Abl.
 1136
 1178 / Abl.
 2010, S. 1501
 
-
+142.211
 
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-
-Gehaltsklasse
-
-1-108
-109-135
-136-163
-164-192
-193-222
-223-253
-254-285
-286-318
-319-352
-353-387
-388-423
-424-460
-461-498
-499-537
-538-577
-578-618
-619-660
-661-703
-704-747
-ab 748
-
-Funktionswerte
-50 000
-53 743
-57 767
-62 092
-66 740
-71 737
-77 108
-82 880
-89 085
-95 754
-102 922
-110 627
-118 908
-127 810
-137 377
-147 661
-158 714
-170 595
-183 365
-197 091
-
-40 000
-42 995
-46 791
-50 294
-54 727
-58 824
-63 999
-68 791
-74 831
-80 433
-87 484
-94 033
-101 072
-108 638
-116 771
-125 512
-134 907
-145 006
-155 860
-167 527
-60 000
-64 492
-68 743
-73 889
-78 754
-84 650
-90 216
-96 970
-103 338
-111 074
-118 360
-127 221
-136 744
-146 981
-157 984
-169 810
-182 521
-196 184
-210 870
-226 655
-
-20 000
-21 497
-21 951
-23 595
-24 027
-25 825
-26 217
-28 179
-28 507
-30 641
-30 877
-33 188
-35 672
-38 343
-41 213
-44 298
-47 614
-51 179
-55 010
-59 127
-
-Mittelwert Minimum Maximum Differenz
+Lohntabelle 2012 – BVO Anhang 1
+(Löhne 2012; inkl. 0,6% generelle Erhöhung)
 
 Jahresgehalt
-
-– Bandbreiten +/- 20 % bis +/- 15 % vom Mittelwert abweichend;
-– Gesamtbandbreiten nach Gehaltsklassen:
-GK 1+2 ^ 40%, GK 3+4 ^ 38 %, GK 5+6 ^ 36 %, GK 7+8 ^ 34 %,
-GK 9+10 ^ 32 %, GK 11 – 20 ^ 30 %
-
-Lohntabelle aufgeteilt in 20 Gehaltsklassen mit Funktionswerten:
-
-3846
-4 134
-4 444
-4 776
-5 134
-5 518
-5 931
-6 375
-6 853
-7 366
-7 917
-8 510
-9 147
-9 832
-10 567
-11 359
-12 209
-13 123
-14 105
-15 161
-
-Mittelwert
-3 077
-3 307
-3 599
-3 869
-4 210
-4 525
-4 923
-5 292
-5 756
-6 187
-6 730
-7 233
-7 775
-8 357
-8 982
-9 655
-10 377
-11 154
-11 989
-12 887
-
-Minimum
-
-4 615
-4 961
-5 288
-5 684
-6 058
-6 512
-6 940
-7 459
-7 949
-8 544
-9 105
-9 786
-10 519
-11 306
-12 153
-13 062
-14 040
-15 091
-16 221
-17 435
-
-1 538
-1 654
-1 689
-1 815
-1 848
-1 987
-2 017
-2 168
-2 193
-2 357
-2 375
-2 553
-2 744
-2 949
-3 170
-3 408
-3 663
-3 937
-4 232
-4 548
-
-Maximum Differenz
+Gehaltsklasse
 
 Monatsgehalt (gerundete Werte)
 
-Lohnspanne gemäss Art. 34 Abs. 4 PG
-von 40 000 bis 240 000 Franken
+Funktionswerte
 
-"OIBOH
+Mittelwert
 
-"OIBOH
+Minimum
 
-4UBOE0LUPCFS%JFOBDIHFGÛISUF-PIOUBCFMMFXJSEKFXFJMTBOGBOHT
-+BISJN"NUTCMBUUQVCMJ[JFSU
+Maximum
 
-
+Differenz
+
+Mittelwert
+
+Minimum
+
+Maximum
+
+Differenz
+
+1
+
+1-108
+
+53'067
+
+42'453
+
+63'680
+
+21'227
+
+4'082
+
+3'266
+
+4'898
+
+1'632
+
+2
+
+109-135
+
+57'040
+
+45'632
+
+68'447
+
+22'815
+
+4'388
+
+3'510
+
+5'265
+
+1'755
+
+3
+
+136-163
+
+61'310
+
+49'660
+
+72'959
+
+23'299
+
+4'716
+
+3'820
+
+5'612
+
+1'792
+
+4
+
+164-192
+
+65'899
+
+53'378
+
+78'420
+
+25'042
+
+5'069
+
+4'106
+
+6'032
+
+1'926
+
+5
+
+193-222
+
+70'833
+
+58'082
+
+83'584
+
+25'502
+
+5'449
+
+4'468
+
+6'430
+
+1'962
+
+6
+
+223-253
+
+76'138
+
+62'433
+
+89'842
+
+27'409
+
+5'857
+
+4'803
+
+6'911
+
+2'108
+
+7
+
+254-285
+
+81'836
+
+67'924
+
+95'748
+
+27'824
+
+6'295
+
+5'225
+
+7'365
+
+2'140
+
+8
+
+286-318
+
+87'963
+
+73'009
+
+102'917
+
+29'908
+
+6'767
+
+5'616
+
+7'917
+
+2'301
+
+9
+
+319-352
+
+94'548
+
+79'421
+
+109'675
+
+30'254
+
+7'273
+
+6'109
+
+8'437
+
+2'328
+
+10
+
+353-387
+
+101'625
+
+85'365
+
+117'885
+
+32'520
+
+7'818
+
+6'567
+
+9'068
+
+2'501
+
+11
+
+388-423
+
+109'234
+
+92'850
+
+125'618
+
+32'768
+
+8'403
+
+7'142
+
+9'663
+
+2'521
+
+12
+
+424-460
+
+117'411
+
+99'798
+
+135'023
+
+35'225
+
+9'032
+
+7'677
+
+10'386
+
+2'709
+
+13
+
+461-498
+
+126'201
+
+107'270
+
+145'131
+
+37'861
+
+9'708
+
+8'252
+
+11'164
+
+2'912
+
+14
+
+499-537
+
+135'648
+
+115'301
+
+155'995
+
+40'694
+
+10'435
+
+8'869
+
+12'000
+
+3'131
+
+15
+
+538-577
+
+145'803
+
+123'933
+
+167'673
+
+43'740
+
+11'216
+
+9'533
+
+12'898
+
+3'365
+
+16
+
+578-618
+
+156'717
+
+133'209
+
+180'224
+
+47'015
+
+12'055
+
+10'247
+
+13'863
+
+3'616
+
+17
+
+619-660
+
+168'448
+
+143'182
+
+193'714
+
+50'532
+
+12'958
+
+11'014
+
+14'901
+
+3'887
+
+18
+
+661-703
+
+181'058
+
+153'899
+
+208'217
+
+54'318
+
+13'928
+
+11'838
+
+16'017
+
+4'179
+
+19
+
+704-747
+
+194'611
+
+165'419
+
+223'803
+
+58'384
+
+14'971
+
+12'725
+
+17'216
+
+4'491
+
+20
+
+ab 748
+
+208’697
+
+177'394
+
+240'000
+
+62'606
+
+16'054
+
+13'646
+
+18'462
+
+4'816
+
+Gemäss RRB-2011-525 vom 15. November 2011 sind die Werte 2011 (Anhang 1 BVO) um 0,6% bzw. bis zum Maximum von Fr. 240'000.00 per 1. Januar 2012 generell
+erhöht worden.
 
 "OIBOH
 
@@ -1201,229 +1388,242 @@ Total
 
 1000
 
-Anhang 3
-
 142.211
 
-Anhang 31)
+Anhang 3
 
-Lohnbestimmung für Lehrende (Übergangsbestimmung
-bis 31. Juli 2010); Lohntabelle 2006
-(Jahres-Bruttogehalt inkl. 13. Monatslohn)
-Stufe/ Klasse
+Lohntabelle für kantonale Lehrende für das Jahr 2012
+Diese Tabelle beinhaltet die Besoldung gemäss Art. 14 Abs. 1 der Weisungen über
+die Kriterien zur individuellen Lohnbestimmung für Lehrende an kantonalen Schulen
+vom 26. Mai 2010.
+Die Besoldung (Jahres-Bruttogehalt inkl. 13. Monatslohn) beträgt:
+Laufbahn-
+
+Kategorie A
+
+stufe
+
+Kategorie B
+
+Kategorie C
+
+Kategorie D
+
+97.5% Kat. A
+
+95.0% Kat. A
+
+90% Kat. A
 
 1
 
-Kategorie A
-100 %
+92'850
 
-Kategorie B
-97.5 % Kat. A
+90'529
 
-Kategorie C
-95.0 % Kat. A
+88'207
 
-Kategorie D
-90 % Kat. A
+83'565
 
-A1
-A2
-A3
-A4
-A5
+2
 
-91 171
-94 210
-97 249
-101 301
-104 340
+98'167
 
-88 892
-91 855
-94 818
-98 769
-101 732
+95'713
 
-86 612
-89 500
-92 387
-96 236
-99 123
+93'259
 
-82 054
-84 789
-87 524
-91 171
-93 906
+88'351
 
-B1
-B2
-B3
-B4
-B5
+3
 
-109 405
-111 431
-113 457
-114 470
-117 509
+103'485
 
-106 670
-108 645
-110 621
-111 609
-114 572
+100'898
 
-103 935
-105 860
-107 784
-108 747
-111 634
+98'311
 
-98 465
-100 288
-102 112
-103 023
-105 758
+93'137
 
-C1
-C2
-C3
-C4
-C5
+4
 
-123 587
-125 613
-127 639
-129 665
-131 691
+110'498
 
-120 498
-122 473
-124 448
-126 424
-128 399
+107'736
 
-117 408
-119 333
-121 257
-123 182
-125 107
+104'973
 
-111 229
-113 052
-114 875
-116 699
-118 522
+99'448
 
-D1
-D2
-D3
-D4
+5
 
-137 770
-139 796
-140 809
-142 835
+113'761
 
-134 325
-136 301
-137 288
-139 264
+110'917
 
-130 881
-132 806
-133 768
-135 693
+108'073
 
-123 993
-125 816
-126 728
-128 551
+102'385
 
-E1
-E2
-E3
-E4
-E5
+6
 
-146 887
-146 887
-146 887
-146 887
-146 887
+119'201
 
-143 214
-143 214
-143 214
-143 214
-143 214
+116'221
 
-139 542
-139 542
-139 542
-139 542
-139 542
+113'241
 
-132 198
-132 198
-132 198
-132 198
-132 198
+107'281
+
+7
+
+121'497
+
+118'459
+
+115'422
+
+109'347
+
+8
+
+123'675
+
+120'583
+
+117'491
+
+111'307
+
+9
+
+124'763
+
+121'644
+
+118'525
+
+112'287
+
+10
+
+125'618
+
+122'478
+
+119'337
+
+113'056
+
+11
+
+134'697
+
+131'330
+
+127'962
+
+121'228
+
+12
+
+136'876
+
+133'454
+
+130'033
+
+123'189
+
+13
+
+139'057
+
+135'581
+
+132'104
+
+125'152
+
+14
+
+141'237
+
+137'706
+
+134'176
+
+127'114
+
+15
+
+143'418
+
+139'833
+
+136'247
+
+129'077
+
+16
+
+149'959
+
+146'210
+
+142'461
+
+134'963
+
+17
+
+152'437
+
+148'626
+
+144'815
+
+137'193
+
+18
+
+153'529
+
+149'690
+
+145'852
+
+138'176
+
+19
+
+154'322
+
+150'464
+
+146'606
+
+138'890
+
+20
+
+155'995
+
+152'096
+
+148'196
+
+140'396
 
 max.
 
-146 887
+155'995
 
-143 214
+152'096
 
-139 542
+148'196
 
-132 198
+140'396
 
-Stand 1.1.2006. Die nachgeführte Lohntabelle wird jeweils anfangs Jahr im Amtsblatt
-publiziert.
-
-1
-
-142.211
-
-Anhang 3
-
-A. Besoldungseinstufung
-1
-
-Die Anfangseinstufung erfolgt in die Klasse A1 oder unter Anrechnung von
-früherer Berufstätigkeit oder Kindererziehung in der Familie auf eine höhere
-Stufe oder in eine höhere Klasse. Zusatzqualifikationen wie Promotion oder
-Zweitstudium können angemessen berücksichtigt werden.
-2
-Eine frühere Tätigkeit in einem Lehr- oder Erziehungsberuf und eine andere
-Berufstätigkeit vor der Ausbildung in einem Lehrberuf werden voll, eine solche
-in einem anderen Beruf oder in der Kindererziehung in der Familie nach der
-Ausbildung in einem Lehrberuf zur Hälfte angerechnet. Geleistete Teilpensen
-werden dabei zu Vollpensen umgerechnet.
-3
-Die Lehrenden werden im folgenden Kalenderjahr auf der nächsten Stufe
-der Klasse besoldet. Der Regierungsrat kann diesen Stufenanstieg ausnahmsweise aussetzen, wenn es die Finanzlage des Kantons erfordert.
-4
-Werden Lehrende auf der höchsten Stufe einer Klasse besoldet und erbringen sie gute Leistungen, werden sie im folgenden Kalenderjahr auf der
-tiefsten Stufe der nächsten Klasse besoldet. Die Schulleitungen beurteilen die
-Leistung und urteilen über einen Klassenwechsel.
-5
-Für den Klassenwechsel innerhalb der Besoldungseinstufung definiert die
-Schulleitung ein Qualifizierungssystem.
-
-B. Besoldungsabweichung
-1
-
-Erbringen einzelne Lehrende aussergewöhnlich gute Leistungen, kann ihnen
-die Schulleitung einen zusätzlichen Stufenanstieg bewilligen.
-2
-Erbringen Lehrende ungenügende Leistungen, können sie im folgenden
-Kalenderjahr auf der gleichen Stufe besoldet werden. In solchen Fällen sind
-durch die Schulleitung Massnahmen zu treffen, um die Situation zu verbessern (Weiterbildung, Beratung).
-3
-Über Abweichungen von der vorgegebenen Besoldungsordnung entscheidet der Regierungsrat.
-
-2
+Gemäss Beschluss des Regierungsrats vom 6. Dezember 2011 wurde die Werte 2011 per
+1. Januar 2012 generell um 0.6% erhöht.
