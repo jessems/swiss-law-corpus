@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "210.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch für den Kanton Freiburg"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/26067/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/26070/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5717"
 format: "pdf"
 ---
@@ -49,10 +49,10 @@ Zivilgesetzbuch – Einführungsgesetz
 
 Art. 6
 1 Die Rechtsfragen, deren Lösung sich weder aus dem Wortlaut noch aus
-
 dem Geiste oder aus dem Zusammenhang der kantonalen Gesetze ergibt,
 werden nach den Grundsätzen der Billigkeit entschieden.
 2 Vorbehalten bleiben die Bestimmungen des Zivilgesetzbuches.
+
 Art. 7
 Schliesst ein Freiburger Bürger auswärts Rechtsgeschäfte ab, deren
 Abschluss mit Wirksamkeit im Kanton möglich ist, so kann er sich dafür
@@ -148,11 +148,8 @@ Recht geregelt.
 2 Der unter Vormundschaft oder Beiratschaft stehende Mündige besitzt das
 Aktivbürgerrecht nicht.
 Art. 16
-
 ZGB 28b
-
 1 Die Kantonspolizei ist über einen Offizier der Gerichtspolizei gegenüber
-
 dem Urheber von Gewalt, Drohungen oder Nachstellungen (verletzende
 Person) zuständig:
 a) im Krisenfall die sofortige Ausweisung aus der gemeinsamen Wohnung
@@ -187,7 +184,6 @@ Zivilgesetzbuch – Einführungsgesetz
 
 Art. 16bis ZGB 281
 1 Der Bezirksgerichtspräsident ist zuständig, über die Klage auf Ausübung
-
 des Gegendarstellungsrechts zu entscheiden.
 2…
 3…
@@ -199,13 +195,11 @@ ZGB 30
 1 Das Amt für Zivilstandswesen und Einbürgerungen ist dafür zuständig,
 
 einer Person die Änderung ihres Namens zu bewilligen.
-Ein abweisender Entscheid kann mit Beschwerde gemäss dem Gesetz
+2 Ein abweisender Entscheid kann mit Beschwerde gemäss dem Gesetz
 über die Verwaltungsrechtspflege angefochten werden.
 3 Die gerichtliche Klage, zu der die Bewilligung der Namensänderung
 Anlass geben kann, ist gegen die Person zu richten, welche die Bewilligung
 erlangt hat.
-2
-
 Art. 18–20
 …
 Art. 21
@@ -275,76 +269,47 @@ Auflösung eines Vereins oder einer Stiftung, weil deren Zweck
 widerrechtlich oder unsittlich sei.
 Art. 31
 
-ZGB 84
+Stiftungsaufsicht – ZGB 59 und 80 ff.
 
-1 Stiftungen, die mehrere Gemeinden oder den ganzen Kanton betreffen,
+1
 
-stehen unter der Aufsicht des Amts für die Aufsicht über die Stiftungen und
-die berufliche Vorsorge.
-2 Stiftungen, die ihrer Bestimmung nach einer Gemeinde oder Pfarrei
-(Kirchgemeinde) angehören, stehen unter der Aufsicht des betreffenden
-Gemeinde- oder Pfarreirats (Kirchgemeinderats) und unter der Oberaufsicht
-des Amts.
-3 Der öffentliche Beamte, der bei der Errichtung mitwirkte, sowie die
-Behörde, der die Eröffnung einer letztwilligen Verfügung, durch die eine
-Stiftung gegründet wurde, oblag, haben dem Amt eine beglaubigte
-Abschrift aller Schriftstücke zu übermitteln, die auf die Errichtung Bezug
+Die privatrechtlichen Stiftungen, bei denen der Kanton oder die
+Gemeinden für die Aufsicht zuständig sind, unterstehen der Kontrolle der
+vom Staatsrat bezeichneten kantonalen Behörde; davon ausgenommen sind
+die Familienstiftungen und die kirchlichen Stiftungen. Der Staatsrat regelt
+die Aufsicht im Einzelnen.
+2 Beschwerden gegen Entscheide der Aufsichtsbehörde sind beim
+Kantonsgericht zu erheben. Im Übrigen gilt das Gesetz über die
+Verwaltungsrechtspflege.
+3 Inwieweit sich die Aufsicht durch die kantonale Behörde auf öffentlichrechtliche Stiftungen erstrecken kann, wird durch Verordnung festgesetzt.
+
 6
 
 Zivilgesetzbuch – Einführungsgesetz
 
 210.1
 
-haben. Der Handelsregisterführer hat ihm Kenntnis zu geben von allen
-Errichtungsakten, deren Eintrag in das Handelsregister bei ihm nachgesucht
-wird.
-Art. 32
+4 Die Aufsicht über die Vorsorgeeinrichtungen und die Einrichtungen der
 
-ZGB 84
-
-Die Stiftungsorgane haben der Aufsichtsbehörde jährlich über ihre
-Tätigkeit Bericht zu erstatten und über die Einnahmen und Ausgaben
-Rechnung abzulegen.
-Art. 33
-ZGB 85, 86, 57
-1 Zuständige Behörde zur Änderung der Organisation und des Zweckes der
-Stiftung ist die Direktion, der das Amt angehört 1).
-2 Sie erlässt die nötigen Vorschriften, damit die Stiftung dem Willen des
-Stifters nicht entfremdet werde.
-3 Sie entscheidet über die Verwendung des Vermögens einer juristischen
-Person, die wegen Verfolgung eines rechtswidrigen oder unsittlichen
-Zweckes gerichtlich aufgehoben wurde.
-1) Heute: Sicherheits- und Justizdirektion.
-
+beruflichen Vorsorge wird in der Spezialgesetzgebung geregelt. Der
+Staatsrat ist dafür zuständig, einer gemeinsamen Aufsichtsregion im Sinne
+der Bundesgesetzgebung beizutreten.
+Art. 32–33
+…
 Art. 33a
 
 84, 85, 86
 
-1
-
-Entscheide der Aufsichtsbehörden können mit Beschwerde nach dem
-Gesetz über die Verwaltungsrechtspflege angefochten werden.
-2 Beschwerden gegen Entscheide des Amts sind jedoch direkt an das
-Kantonsgericht zu richten. Entscheide des Gemeinde- oder Pfarreirats
-(Kirchgemeinderats) sind mit Beschwerde an das Amt anfechtbar.
-3 Für die in Form einer Stiftung errichteten Personalfürsorgeeinrichtungen
-bleiben die in der Bundesgesetzgebung über die berufliche Alters-,
-Hinterlassenen- und Invalidenvorsorge vorgesehenen Rechtsmittel
-vorbehalten.
-
-7
-
-Zivilgesetzbuch – Einführungsgesetz
-
-210.1
-
+…
 ZWEITER ABSCHNITT
 Das Familienrecht
 ERSTER TEIL
 Das Eherecht
 III. Die Eheschliessung
 Art. 34
+
 ZGB 94
+
 Der Entmündigte, dem der gesetzliche Vertreter die Zustimmung zur
 Eheschliessung verweigert, kann gegen diesen Entscheid Beschwerde bei
 der Vormundschaftskammer des Bezirksgerichts einreichen.
@@ -353,17 +318,25 @@ Art. 34bis ZGB 96 Abs. 2
 Art. 34ter und 35
 ...
 Art. 36
-
 ZGB 103
-
 Die Trauung wird durch die Gesetzgebung über den Zivilstandsdienst
 geregelt.
 IV. Verfahren bei Eheungültigkeit, Ehescheidung und Ehetrennung
 Art. 37
 …
+
+7
+
+Zivilgesetzbuch – Einführungsgesetz
+
 Art. 38
+
+210.1
+
 ZGB 106, PartG 9
+
 1 Die Staatsanwaltschaft ist zuständig für die Einreichung einer Klage auf
+
 Ungültigerklärung der Ehe oder der eingetragenen Partnerschaft wegen
 eines unbefristeten Ungültigkeitsgrundes.
 2 Jedes Mitglied einer Behörde und jeder Mitarbeiter des Staates oder einer
@@ -371,18 +344,15 @@ Gemeinde ist verpflichtet, der Staatsanwaltschaft Mitteilung zu erstatten,
 wenn ihm in Ausübung seines Amtes ein Fall von Eheungültigkeit wegen
 eines unbefristeten Ungültigkeitsgrundes zur Kenntnis gelangt.
 3…
-
-8
-
-Zivilgesetzbuch – Einführungsgesetz
-
-210.1
-
 Art. 39–45
 …
 Art. 46
+
 ZGB 131
-1 Die Artikel 79 und 81 dieses Gesetzes sind für die Hilfe bei der
+
+1
+
+Die Artikel 79 und 81 dieses Gesetzes sind für die Hilfe bei der
 Vollstreckung des Unterhaltsanspruchs und für die Ausrichtung von
 Vorschüssen an den ehemaligen Ehegatten anwendbar.
 2 Das Sozialvorsorgeamt kann die hierbei entstandenen Kosten oder einen
@@ -392,7 +362,9 @@ hat.
 Art. 47–54a
 …
 Art. 55
+
 ZGB 171
+
 Der Staatsrat ist für die Anerkennung und Einrichtung der Ehe- und
 Familienberatungsstellen zuständig; die anerkannten Stellen werden
 subventioniert.
@@ -400,11 +372,18 @@ Art. 56–58
 ...
 VI. Das Güterrecht der Ehegatten
 Art. 59
-…
 
 ZGB 181–251
 
+…
+
+8
+
+Zivilgesetzbuch – Einführungsgesetz
+
 Art. 60
+
+210.1
 
 NAG 20 und 36
 
@@ -414,13 +393,6 @@ vom 25. Juni 1891 betreffend die zivilrechtlichen Verhältnisse der
 Niedergelassenen und Aufenthalter.
 Art. 61–67
 ...
-
-9
-
-Zivilgesetzbuch – Einführungsgesetz
-
-210.1
-
 ZWEITER TEIL
 Die Verwandtschaft
 VII. Die Entstehung des Kindesverhältnisses
@@ -432,9 +404,7 @@ vor dem Richter in der Form der Klageanerkennung.
 letztwillige Verfügung eröffnet hat, sorgt für den Erlass der in Artikel 132
 Abs. 1 Ziff. 2 der Zivilstandsverordnung vorgeschriebenen Mitteilungen.
 Art. 68bis ZGB 261 Abs. 2 und 3
-1
-
-Wenn andere Beklagte fehlen, so ist die Vaterschaftsklage gegen den
+1 Wenn andere Beklagte fehlen, so ist die Vaterschaftsklage gegen den
 Staat zu richten, falls der angebliche Vater seinen letzten Wohnsitz im
 Kanton gehabt hat.
 2 Wird eine Vaterschaftsklage erhoben und ist der angebliche Vater
@@ -442,6 +412,7 @@ gestorben, so lässt der Gerichtspräsident der Ehefrau eine Mitteilung
 zustellen, mit der sie von der Einreichung der Klage, von der Möglichkeit,
 ein Exemplar der Klageschrift zu erhalten, und von ihrem Recht, dem
 Prozess als Intervenientin beizutreten, in Kenntnis gesetzt wird.
+
 Adoption
 Art. 69
 ZGB 268
@@ -450,7 +421,13 @@ der Beschwerde an das Kantonsgericht, für die Aussprechung der Adoption
 zuständig.
 1) Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
 
+9
+
+Zivilgesetzbuch – Einführungsgesetz
+
 Art. 70
+
+210.1
 
 ZGB 265, 407, 422
 
@@ -462,19 +439,11 @@ Bezirksgerichts abgegeben.
 2 Diese nimmt Kenntnis von den Adoptionsunterlagen und hört, soweit ihr
 dies notwendig erscheint, den Adoptierenden, den Vormund und die zu
 adoptierende Person an.
-
-10
-
-Zivilgesetzbuch – Einführungsgesetz
-
-210.1
-
 3 Wird die Zustimmung endgültig, übermittelt die Vormundschaftskammer
-
 die Akten dem Amt für Zivilstandswesen und Einbürgerungen.
+
 Art. 70bis ZGB 265c, 265d
 1 Wird von der Zustimmung eines Elternteils abgesehen (Art. 265d Abs. 3),
-
 teilt ihm die Gerichtsschreiberei der Vormundschaftsbehörde den Entscheid
 mit.
 2 Gegen diesen Entscheid kann an die Vormundschaftskammer des
@@ -482,12 +451,10 @@ Kantonsgerichts Beschwerde geführt werden.
 3 Der Entscheid gibt die Rekursfrist und die Rekursbehörde gemäss Gesetz
 über das Vormundschaftswesen an.
 Art. 71
-
 ZGB 268a
-
 Das Jugendamt führt die in Artikel 268a vorgesehene Untersuchung durch.
 Art. 72
-Das Jugendamt ist die amtliche Vermittlungsstelle von Kindern zur
+1 Das Jugendamt ist die amtliche Vermittlungsstelle von Kindern zur
 späteren Adoption.
 2 Jeder Vermittlung zur späteren Adoption geht eine Untersuchung voraus.
 Wenn sie von einer Vormundschaftsbehörde oder von einer
@@ -496,7 +463,6 @@ schriftlichen Bericht dem Jugendamt mitzuteilen.
 3 Die Vormundschaftsbehörden und die Vermittlungsstellen, die solche
 Vermittlungen betreiben, können diese Untersuchung dem Jugendamt
 anvertrauen.
-1
 
 Art. 72bis ZGB 269c
 1 Die Aufsicht über die Vermittlung von Kindern zur späteren Adoption
@@ -504,26 +470,29 @@ Art. 72bis ZGB 269c
 durch die Vormundschaftsbehörden und die Vermittlungsstellen wird vom
 Jugendamt geführt.
 2…
+
+10
+
+Zivilgesetzbuch – Einführungsgesetz
+
 Art. 73
-…
+
+210.1
 
 ZGB 269, 269a, 269b
 
+…
 Art. 74
 Der Adoptionsbeschluss oder das Urteil über die Aufhebung einer
 Adoption wird dem Amt für Zivilstandswesen und Einbürgerungen
 mitgeteilt, das die vom Bundesrecht vorgesehenen Mitteilungen besorgt.
-
-11
-
-Zivilgesetzbuch – Einführungsgesetz
-
-210.1
-
 VIII. Die Wirkungen des Kindesverhältnisses
 Art. 75
+
 ZGB 271
+
 1 Das Kind, dessen freiburgische Mutter nicht mit dem Vater verheiratet ist,
+
 besitzt das Bürgerrecht der Heimatgemeinden seiner Mutter.
 2 Erwirbt das Kind das Bürgerrecht eines schweizerischen Vaters, so
 verliert es dasjenige seiner freiburgischen Mutter.
@@ -537,10 +506,10 @@ Der Staatsrat bezeichnet den Dienst für die Erteilung der geeigneten Hilfe
 bei der Vollstreckung der Unterhaltsansprüche, die dem Kind sowie dem
 Ehegatten oder dem Ex-Ehegatten zustehen.
 Art. 80
-…
 
 ZGB 291, 292
 
+…
 Art. 81
 
 ZGB 293 Abs. 2
@@ -557,24 +526,21 @@ letzten vom Staatsrat festgesetzten Zahlen belastet.
 3 Der Staatsrat setzt die Einzelheiten der Ausrichtung der Vorschüsse und
 der Eintreibung der Unterhaltsforderungen sowie der Kostenübernahme,
 durch die Gemeinden, der nicht rückerstatteten Vorschüsse fest.
+11
+
+Zivilgesetzbuch – Einführungsgesetz
+
 Art. 82
+
+210.1
 
 ZGB 297 Abs. 2
 
 …
 Art. 83
-
 ZGB 307
-
 Die Behörden, die Polizeibeamten, die Fürsorgebeamten und die Mitglieder
 des Lehrkörpers haben die Pflicht, und jedermann hat das Recht, das
-
-12
-
-Zivilgesetzbuch – Einführungsgesetz
-
-210.1
-
 Friedensgericht auf Kinder aufmerksam zu machen, deren Wohl gefährdet
 erscheint.
 Art. 84
@@ -585,7 +551,6 @@ ZGB 313
 
 Kindes einer neuen Lage anzupassen.
 2 Jedoch ist für die Wiederherstellung der elterlichen Gewalt, wenn diese
-
 durch eine vormundschaftliche Aufsichtsbehörde entzogen wurde, die
 Vormundschaftskammer des Bezirksgerichtes zuständig.
 Art. 85
@@ -596,9 +561,8 @@ ZGB 314
 
 es eine Untersuchung durch.
 2 Es kann zu diesem Zweck die Mitwirkung namentlich des Jugendamtes
-
 anfordern.
-Liegt Gefahr im Verzug, so kann der Friedensrichter mit vorläufiger
+3 Liegt Gefahr im Verzug, so kann der Friedensrichter mit vorläufiger
 Wirkung eine Kindesschutzmassnahme anordnen, einschliesslich der
 Aufhebung der elterlichen Obhut.
 4
@@ -611,12 +575,17 @@ Beschwerde geführt werden kann.
 Aufsichtsbehörde zur Entziehung der elterlichen Gewalt. Die
 Aufsichtsbehörde entscheidet nach Durchführung einer Untersuchung und
 Anhörung der Eltern.
-3
-
 Art. 85bis ZGB 314a Abs. 1, 315a
 Die gerichtliche Beurteilung der vom Scheidungsrichter bezüglich einer
 fürsorgerischen Freiheitsentziehung getroffenen Entscheide wird durch die
 Vormundschaftskammer des Kantonsgerichtes vorgenommen.
+
+12
+
+Zivilgesetzbuch – Einführungsgesetz
+
+210.1
+
 Art. 85ter ZGB 314a Abs. 3
 Liegt Gefahr im Verzug oder ist die Person psychisch krank, so kann die
 Einweisung durch die in der Gesetzgebung über die fürsorgerische
@@ -628,12 +597,6 @@ ZGB 316
 1 Das Jugendamt ist für die Erteilung der Aufnahmebewilligungen und für
 
 die Aufsicht über die Aufnahmeplätze zuständig. Für die Einrichtungen
-13
-
-Zivilgesetzbuch – Einführungsgesetz
-
-210.1
-
 nach Artikel 13 der Verordnung des Bundesrates über die Aufnahme von
 Pflegekindern ist die Stellungnahme der Gemeinde, in der die Einrichtung
 ihren Sitz hat, einzuholen.
@@ -673,44 +636,38 @@ einzureichen, so nimmt das Friedensgericht die Inventaraufnahme vor.
 2 Das Inventar wird in zwei Exemplaren erstellt, von denen das eine im
 Archiv des Friedensgerichts und das andere vom Inhaber der elterlichen
 Gewalt verwahrt wird.
-3 Das Inventar ist zu ergänzen, sooft das Kind neues Vermögen erwirbt.
-Art. 89
-
-ZGB 321, 322, 324, 325
-
-1
-
-Die Eltern, die Beamten und die Urkundspersonen, die vom
-Kindesvermögen Kenntnis erhalten, das von der elterlichen Verwaltung
-ausgenommen ist, haben das Friedensgericht zu benachrichtigen.
-
-14
+13
 
 Zivilgesetzbuch – Einführungsgesetz
 
 210.1
 
-2
+3 Das Inventar ist zu ergänzen, sooft das Kind neues Vermögen erwirbt.
 
-Hat der Erblasser die Verwaltung des Pflichtteils des Kindes einem
+Art. 89
+ZGB 321, 322, 324, 325
+1 Die Eltern, die Beamten und die Urkundspersonen, die vom
+Kindesvermögen Kenntnis erhalten, das von der elterlichen Verwaltung
+ausgenommen ist, haben das Friedensgericht zu benachrichtigen.
+2 Hat der Erblasser die Verwaltung des Pflichtteils des Kindes einem
 Dritten übertragen, so hat dieser das Friedensgericht davon zu
 benachrichtigen.
 Art. 90
-
 ZGB 324 Abs. 2
-
 Das Friedensgericht ordnet, wenn nötig, eine Hinterlegung oder eine
 Sicherheitsleistung an.
 Art. 91–94bis
 ...
 IX. Die Familiengemeinschaft
 Art. 95
+…
 
 ZBG 329
 
-…
 Art. 96
+
 ZGB 333
+
 Sind durch den Zustand eines geisteskranken oder geistesschwachen
 Hausgenossen Massnahmen geboten, so wendet sich das Familienhaupt an
 den Oberamtmann.
@@ -721,6 +678,7 @@ ZGB 337
 1 Der Vertrag über die Begründung einer Gemeinderschaft ist vor einem
 
 Notar abzuschliessen.
+2
 Der
 Staatsrat
 lässt
@@ -729,43 +687,40 @@ die
 Gemeinderschaftsverträge
 Normalvertragsformulare erstellen, die zur Verfügung der Notare und der
 Parteien stehen.
-
-2
-
 Art. 98
+
 ZGB 338
+
 Als Kündigungstermin einer Gemeinderschaft, mit
 landwirtschaftlicher Betrieb verbunden ist, gilt der 22. Februar.
+Art. 99
 
 der
 
 ein
 
-Art. 99
 ZGB 348
+
 Der Bezirksgerichtspräsident entscheidet über das Begehren auf Eintritt in
 die Wirtschaft einer Ertragsgemeinderschaft.
-Art. 100
-...
-
-ZGB 349
-
-15
+14
 
 Zivilgesetzbuch – Einführungsgesetz
 
+Art. 100
+
 210.1
 
+ZGB 349
+
+...
 DRITTER TEIL
 Die Vormundschaft
 X. Die allgemeine Ordnung der Vormundschaft
 Art. 101 ZGB 361
 Die Organisation der vormundschaftlichen Behörden wird durch das Gesetz
 über die Organisation des Vormundschaftswesens geregelt.
-Art. 102
-
-ZGB 368, 369
-
+Art. 102 ZGB 368, 369
 Alle Fälle der Bevormundung sind durch die Eltern sowie durch die
 Beamten und Behörden, die darauf zu achten haben, insbesondere durch die
 Gemeinderäte, dem Friedensgericht namhaft zu machen. Dieses kann auch
@@ -778,8 +733,12 @@ Der Gemeinderat des Wohnsitzes des Unmündigen oder des Entmündigten
 hat sich über die Vormundschaft sowie über die Personen, die zu deren
 Übernahme als geeignet erscheinen, zu äussern. Äussert er sich nicht von
 sich aus, so lädt ihn das Friedensgericht ein, es zu tun.
-Art. 104 ZGB 362
+Art. 104
+
+ZGB 362
+
 1 Die Begutachtung der Frage, ob eine Familienvormundschaft zu gestatten
+
 sei, obliegt dem Friedensgericht.
 2 Sie wird namentlich angeordnet, wenn eine oder mehrere zu
 bevormundende Personen ein Interesse daran haben, mit handlungsfähigen
@@ -804,8 +763,7 @@ Vormundschaftskammer des Bezirksgerichts.
 2 Im Falle einer Vakanz oder bei Vorliegen eines andern rechtmässigen
 Grundes ergänzt sie den Familienrat. Die Amtsdauer der neuen Mitglieder
 erlischt am Ende der Periode, für die der Familienrat bestellt worden ist.
-
-16
+15
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -865,7 +823,7 @@ Friedensgericht erkundigt sich bei den nächsten Verwandten, verlangt die
 Vorweisung der nötigen Aktenstücke, zieht genaue Erkundigungen ein,
 wieweit und weshalb eine Verminderung des Vermögens eingetreten sei,
 fasst seinen Antrag ab und übermittelt ihn dem Bezirksgericht mit dem
-17
+16
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -921,7 +879,7 @@ Zivilgesetzbuchs getroffenen Entscheide mit.
 Art. 116 ZGB 373
 Die Kosten des Verfahrens der Entmündigung hat der Unmündige oder der
 Entmündigte zu tragen. Jedoch hat für die Kosten, die durch ein offenbar
-18
+17
 
 210.1
 
@@ -982,7 +940,7 @@ Der Vormund, der die Übernahme der ihm endgültig übertragenen
 Vormundschaft verweigert, wird mit einer Busse von 50 bis 200 Franken
 bestraft, die vom Präsidenten des Bezirksgerichts ausgesprochen wird.
 
-19
+18
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -1017,7 +975,7 @@ Art. 124b–124r
 ...
 XI. Die Führung der Vormundschaft
 Art. 125 ZGB 398
-Das Inventar, das bei seinem Amtsantritt durch den Vormund
+1 Das Inventar, das bei seinem Amtsantritt durch den Vormund
 aufgenommen worden ist, ist zu ergänzen, sooft neues Vermögen, auf
 welchem Wege es sein möge, an den Bevormundeten fällt. Nach jeder
 Rechnungsablage werden daran die notwendig gewordenen Veränderungen
@@ -1026,9 +984,7 @@ vorgenommen.
 Abänderungen sind in zwei Doppeln zu erstellen, von denen das eine vom
 Vormund aufzubewahren und das andere im Archiv des Friedensgerichts zu
 hinterlegen ist.
-1
-
-20
+19
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -1042,7 +998,6 @@ ZGB 399–401
 
 im Archiv des Friedensgerichts aufzubewahren.
 2 Die Originalurkunden über Forderungen, das Eigentum und andere Rechte
-
 sind dem Vormund nur auszuhändigen, falls er ihrer zur Eintreibung von
 Zahlungen, zum Zweck der Prozessführung und in ähnlichen Fällen bedarf.
 Dazu bedarf es eines besonderen Entscheides des Friedensgerichts, unter
@@ -1081,15 +1036,11 @@ Art. 129bis ZGB 405a Abs. 2
 Liegt Gefahr im Verzug, so kann die Einweisung durch die in der
 Gesetzgebung über die fürsorgerische Freiheitsentziehung vorgesehenen
 Behörden angeordnet werden.
-Art. 130
-
-ZGB 413
-
+Art. 130 ZGB 413
 1 Der Vormund oder der Beistand hat jährlich auf den 31. Dezember seine
-
 Rechnung abzuschliessen und sie dem Friedensgericht innerhalb von vier
 Monaten nach Schluss der Rechnungsperiode abzuliefern.
-21
+20
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -1146,7 +1097,7 @@ sie sich über den Schlussbericht und die Schlussrechnung ausspricht (Art.
 3 Den Gemeinden kann vom Friedensgericht Einsicht in die Rechnungen
 eines Bevormundeten gewährt werden, den sie unterstützen oder wenn
 andere Umstände es rechtfertigen.
-22
+21
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -1193,7 +1144,7 @@ Art. 139 ZGB 433
 Wer die Aufhebung der Vormundschaft oder der Beiratschaft erlangen will,
 hat sich an das Friedensgericht zu wenden. Dieses führt die gleichen
 
-23
+22
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -1237,7 +1188,7 @@ Art. 145 ZGB 490
 Das Friedensgericht entscheidet über die vom Vorerben zu leistende
 Sicherstellung.
 
-24
+23
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -1287,18 +1238,14 @@ zurückgegeben werde, so hat der Notar sie ihm zu verabfolgen und über die
 Rückgabe ein Protokoll abzufassen.
 2 Der Rückzug einer eigenhändigen letztwilligen Verfügung wird durch
 einfachen Empfangsschein bestätigt und im Register vorgemerkt.
-Art. 152
-
-ZGB 507
-
+Art. 152 ZGB 507
 1 Die zwei Zeugen einer mündlichen letztwilligen Verfügung haben sich
-
 ohne Verzug persönlich und miteinander beim Bezirksgerichtspräsidenten
 einzufinden und ihm das Schriftstück, worin sie den letzten Willen des
 Erblassers aufgezeichnet haben, zu übergeben. Ist die Mitteilung mündlich
 erfolgt, so wird darüber in einem Ergänzungsregister ein Protokoll
 aufgenommen.
-25
+24
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -1344,7 +1291,7 @@ unbewegliche Vermögen ein Inventar aufzunehmen oder zu
 vervollständigen;
 3. es lässt nötigenfalls Zustand und Wert dieses Vermögens durch
 Sachverständige feststellen;
-26
+25
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -1380,7 +1327,7 @@ b) auf Verlangen eines der Erben;
 c) wenn einer der Erben unter Vormundschaft steht oder darunter zu
 stellen ist, oder ohne Vertretung abwesend ist.
 
-27
+26
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -1429,7 +1376,7 @@ Kenntnis erhält, beim Friedensrichter einliefern. Dieser nimmt über die
 Einlieferung und die Beschaffenheit des Schriftstückes ein Protokoll auf
 und übergibt es einem Notar zur Aufbewahrung.
 
-28
+27
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -1483,7 +1430,7 @@ Der Präsident beruft zehn Tage vor dem Termin die ihm bekannten
 gesetzlichen und eingesetzten Erben, ihre Vormünder oder andere Vertreter
 vor das Bezirksgericht.
 
-29
+28
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -1529,7 +1476,6 @@ ZGB 570
 
 erklären.
 2 Der Gerichtsschreiber führt ein Register über die Ausschlagungen.
-
 Art. 179
 
 ZGB 574, 575
@@ -1542,7 +1488,7 @@ seitens der Nachkommen des Erblassers in Kenntnis zu setzen.
 die unmittelbar nach ihnen zur Erbschaft berufenen Personen auf, sich zu
 erklären.
 
-30
+29
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -1600,12 +1546,9 @@ Bezirksgerichtskanzlei oder auf dem Büro des bezeichneten Notars zu
 erfolgen. Der Gläubiger kann auf Kosten der Erbschaft eine
 Empfangsbescheinigung seiner Anmeldung verlangen.
 Art. 186 ZGB 581
-Der Gerichtspräsident erkundigt sich nach allen beweglichen und
+1 Der Gerichtspräsident erkundigt sich nach allen beweglichen und
 unbeweglichen Gegenständen der Erbschaft und nimmt ein Inventar
-
-1
-
-31
+30
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -1666,8 +1609,7 @@ einen Teil davon, einen besonderen Verwalter mit der Obliegenheit der
 Rechenschaftsablegung gegenüber den Berechtigten.
 2 Er setzt die Vergütung für den Verwalter fest sowie, falls dieser einer der
 Erben ist, die Sicherheit, die er auf Verlangen zu leisten hat.
-
-32
+31
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -1683,6 +1625,7 @@ Erben durch eingeschriebenen Brief davon benachrichtigt. Die Frist zur
 Erklärung über den Erwerb der Erbschaft läuft von dieser Mitteilung an.
 2 Der Präsident ist zuständig, um eine weitere Frist einzuräumen.
 Die amtliche Liquidation
+
 Art. 193 ZGB 593–596
 Der Bezirksgerichtspräsident entscheidet über das Begehren um amtliche
 Liquidation einer Erbschaft sowie über die vom Vermächtnisnehmer
@@ -1710,7 +1653,7 @@ und den amtlichen Sachverständigen zu bezeichnen (Art. 618 ZGB).
 Art. 195bis ZGB 621, 621quater, 625
 ...
 
-33
+32
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -1752,8 +1695,7 @@ desjenigen, von dessen Unternehmung sie ausgehen;
 eingelassen oder durch Nägel oder Schrauben verbunden sind, so dass
 sie ohne Beschädigung des Teiles des Grundstückes, an dem sie
 befestigt sind, nicht entfernt werden können;
-
-34
+33
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -1794,7 +1736,7 @@ Können sich die Miteigentümer über die Art der Teilung nicht einigen, so
 ordnet der Bezirksgerichtspräsident entweder die körperliche Teilung oder
 den Verkauf an.
 
-35
+34
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -1841,7 +1783,7 @@ Gesetzgebung über die amtliche Vermessung bestimmt wird, bleiben
 vorbehalten.
 1) Heute: Finanzdirektion.
 
-36
+35
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -1889,7 +1831,7 @@ Besitz zu ergreifen.
 2 Die als herrenlos im Grundbuch eingetragenen Sachen sind Eigentum des
 Staates.
 
-37
+36
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -1940,7 +1882,7 @@ Mauer wird ganz oder teilweise gemeinschaftlich, wenn der Nachbar dies
 verlangt unter Bezahlung des halben Wertes des gemeinschaftlichen Teils
 sowie des Bodens, auf dem dieser Teil steht.
 
-38
+37
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -1996,7 +1938,7 @@ Jeder Miteigentümer ist berechtigt, die gemeinsame Scheidemauer erhöhen
 zu lassen; aber er hat die Kosten der Erhöhung sowie die Unterhaltskosten
 des nicht gemeinsamen Teiles allein zu tragen.
 
-39
+38
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -2053,7 +1995,7 @@ ohne dass sie beschwerlicher werden dürfen.
 Art. 227 ZGB 686
 Jeder Eigentümer hat das Dach seiner Gebäude derart herzustellen, dass das
 Regenwasser auf seinen Grund und Boden oder auf die öffentliche Strasse
-40
+39
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -2086,7 +2028,7 @@ näher als 5 m 40 cm vom gegenüberliegenden Gebäude bauen, wenn die
 Aussicht geradeaus gerichtet ist, nicht näher als 1 m 80 cm, wenn sie eine
 schräge Richtung hat.
 Art. 230 ZGB 686
-Lichtöffnungen, die bloss zur Gewährung von Luftzutritt und zur
+1 Lichtöffnungen, die bloss zur Gewährung von Luftzutritt und zur
 Erhellung eines Lokals dienen, dürfen ohne Einhaltung einer bestimmten
 Entfernung vom Nachbargrundstück angebracht werden, wenn sie sich über
 2 m über dem Fussboden befinden oder mit einer Vorrichtung versehen
@@ -2100,9 +2042,7 @@ Besitze eines Rechtstitels ist, kann deren Aufrechterhaltung nicht
 beanspruchen, wenn sie verdeckt werden sollten oder wenn sie infolge von
 Veränderungen im Nachbargrundstück aufhören sollten, gegen das Dach
 gerichtet zu sein.
-1
-
-41
+40
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -2158,7 +2098,7 @@ ZGB 687, 688
 überhangen, kann diesen dazu anhalten, solche Äste bis zur Höhe von 4 m
 50 cm vom Boden zu kappen, wenn es Obstbäume, und von 6 m, wenn es
 andere Hochstämme sind, und in jedem Falle in jeder erforderlichen Höhe,
-42
+41
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -2180,14 +2120,12 @@ Werden Bäume oder Baumäste abgebrochen oder ausgerissen oder durch
 den Wind geknickt und auf das Nachbargrundstück geworfen, so sind sie
 unverzüglich durch den Eigentümer wegzuschaffen.
 Art. 236 ZGB 687, 688
-Auf der Grenze zweier Grundstücke stehende Bäume gehören beiden
+1 Auf der Grenze zweier Grundstücke stehende Bäume gehören beiden
 Eigentümern gemeinsam nach dem Verhältnis des Standes des Stammes auf
 dem einen oder andern Grundstück.
 2 Jeder der Eigentümer kann verlangen, dass diese Bäume gefällt werden.
 3 Der gefällte Baum wird unter die Miteigentümer nach dem Verhältnis
 ihrer Berechtigung verteilt.
-1
-
 Art. 236bis
 1
 
@@ -2208,7 +2146,7 @@ Können sich die Beteiligten über die Richtung der Durchleitung oder über
 die zu leistende Entschädigung nicht einigen, so wird verfahren, wie es bei
 der Einräumung eines Notweges vorgesehen ist.
 
-43
+42
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -2262,7 +2200,7 @@ Parteien aufgelegt.
 dass die Sachverständigen zur Vervollständigung ihrer Erhebungen
 angehalten werden.
 
-44
+43
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -2318,7 +2256,7 @@ Die Eigentümer der Grundstücke, zu deren Bewirtschaftung ein Feldweg
 dient, sind verpflichtet, ihn auszubessern und zu unterhalten, und zwar im
 Verhältnis des Nutzens, den sie davon ziehen.
 
-45
+44
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -2353,14 +2291,12 @@ das Gesuch des einen oder des andern der Beteiligten vor das zuständige
 Gericht gebracht.
 2 Dieses hat dabei nach den Vorschriften über den Notweg zu verfahren.
 Art. 254 ZGB 695, 740
-Der abgeordnete Richter lässt einen Plan über die vorzunehmenden
+1 Der abgeordnete Richter lässt einen Plan über die vorzunehmenden
 Arbeiten und die Kostenverteilung aufstellen.
 2 Bei Verteilung der Kosten sind vor allem der Schatzungswert jeder
 Liegenschaft, welcher der Weg zustatten kommt, sodann die Vorteile, die
 für jede von ihnen durch die ausgeführten Arbeiten entstehen, in Betracht
 zu ziehen.
-1
-
 Art. 255 ZGB 695, 740
 Die öffentlichen Flurwege sind solche, die zur Bewirtschaftung einer
 unbestimmten Anzahl von Grundstücken erforderlich sind. Sie sind durch
@@ -2368,13 +2304,12 @@ die Gemeinde, in deren Gebiet sie sich befinden, abzustecken und zu
 unterhalten.
 Der Privatfussweg
 Art. 256 ZGB 695, 740
-Der Privatfussweg darf nur durch den benützt werden, der dazu zum
+1 Der Privatfussweg darf nur durch den benützt werden, der dazu zum
 Zweck der Bewirtschaftung eines Grundstücks berechtigt ist, mit
 Ausschluss von Wagen, Pferden und Vieh.
 2 Er muss 90 cm breit sein.
-1
 
-46
+45
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -2421,7 +2356,7 @@ Der Eigentümer des Grundstücks darf den Fussweg nicht eingehen lassen
 noch dessen Breite einschränken oder die Richtung in der Weise ändern,
 dass er unbequemer und weniger leicht gangbar wird.
 Art. 262 ZGB 695, 740
-Der Eigentümer, der sein Grundstück von einem unnütz gewordenen
+1 Der Eigentümer, der sein Grundstück von einem unnütz gewordenen
 Fussweg befreien will, hat sich an den Oberamtmann zu wenden. Dieser
 fordert jedermann, der Gründe zu haben glaubt, sich dessen Untergang zu
 widersetzen, auf, diese innerhalb dreissig Tagen von der Aufforderung an
@@ -2429,9 +2364,7 @@ geltend zu machen. Die Aufforderung erfolgt im Amtsblatt sowie durch
 Anschlag an den beiden Ausgängen des Fussweges und in den beteiligten
 Gemeinden.
 
-1
-
-47
+46
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -2476,14 +2409,12 @@ Weidegrundstücke abgrenzt, alle vier Jahre stattzufinden hat.
 3 Der Nachbar hat stets das Recht, die Äste des Hages, die auf sein
 Grundstück hinüberdringen, zu kappen.
 Art. 267 ZGB 697
-Jede Einfriedigung, abgesehen vom Lebhag, darf auf der Grenzlinie
+1 Jede Einfriedigung, abgesehen vom Lebhag, darf auf der Grenzlinie
 angebracht werden, darf aber 120 cm Höhe nicht überschreiten. Übersteigt
 sie diese Höhe, so muss sie um ebenso viel, als sie die gesetzliche Höhe
 überschreitet, von der Grenze zurückgesetzt werden. Diese Beschränkungen
 
-1
-
-48
+47
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -2495,23 +2426,19 @@ die nach Bedürfnis erhöht werden kann.
 der Einfriedigungsvorrichtung, wenn er die Hälfte des Wertes des
 betreffenden Teiles sowie des Bodens, auf dem sie sich befindet, bezahlt.
 Art. 268 ZGB 697
-Ein Grenzgraben ist derart anzubringen, dass der äussere Rand die
+1 Ein Grenzgraben ist derart anzubringen, dass der äussere Rand die
 Grenzlinie bildet, wobei die Böschung so beschaffen sein muss, dass die
 Grundfläche gleich der Höhe sein muss, wenn nicht genügend Stützwerke
 vorhanden sind, um das Einfallen der Erde zu verhindern.
 2 Die Erde ist auf das Grundstück dessen zurückzuwerfen, der den Graben
 angebracht hat.
-1
-
 Art. 269 ZGB 697
-Jede im Miteigentum befindliche Einfriedigung ist auf gemeinsame
+1 Jede im Miteigentum befindliche Einfriedigung ist auf gemeinsame
 Kosten zu unterhalten.
 2
 Dient ein gemeinschaftlicher Graben zur Entwässerung von
 Grundstücken, so kann ein Miteigentümer sich nicht dadurch von der
 Unterhaltspflicht befreien, dass er auf das Miteigentum verzichtet.
-1
-
 Art. 270
 
 ZGB 697
@@ -2520,7 +2447,7 @@ Der Eigentümer eines an Weideland anstossenden Grundstücks, der dieses
 in Weideland umwandelt, hat sich in die Einfriedigung, wenn es sich nicht
 um einen Lebhag handelt, nach billiger Schätzung einzukaufen.
 Art. 271 ZGB 697
-Der Miteigentümer an einer gemeinschaftlichen Hecke, dessen
+1 Der Miteigentümer an einer gemeinschaftlichen Hecke, dessen
 Grundstück seit über einem Jahre nicht mehr Weideland ist, sowie der
 Miteigentümer, der nicht zur Einfriedigung verpflichtet ist, kann auf das
 Miteigentum verzichten, ohne aber die Beseitigung der Hecke verlangen zu
@@ -2529,13 +2456,11 @@ dürfen.
 Lebhag ist, die Äste, die auf ihr Grundstück hinüberdringen, kappen, ohne
 aber vom Nachbar verlangen zu dürfen, dass er den Hag beseitige oder ihn
 durch eine andere Einfriedigung ersetze.
-1
-
 Art. 272 ZGB 697
 Wird eine Hecke zwischen zwei Grundstücken im gegenseitigen
 Einverständnis der beiden Eigentümer beseitigt, so teilen sie sich darein,
 wenn nicht erworbene Rechte entgegenstehen.
-49
+48
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -2583,13 +2508,12 @@ ZGB 699, ZPO 248 Bst. c und 258 ff.
 1 Der Friedensrichter ist zuständig für den Entscheid über den Antrag, ein
 
 gerichtliches Verbot zu erlassen.
-Der Bezirksgerichtspräsident ist zuständig für den Entscheid über die
+2 Der Bezirksgerichtspräsident ist zuständig für den Entscheid über die
 Klage zur Durchsetzung eines gerichtlichen Verbots, gegen das Einsprache
 erhoben wurde.
 3 Die Busse wird vom Oberamtmann nach dem Justizgesetz ausgesprochen.
-2
 
-50
+49
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -2645,7 +2569,7 @@ festgestellt worden ist, beruft der Oberamtmann die Eigentümer der im
 betreffenden Quartier gelegenen Liegenschaften sowie die Abgeordneten
 der Gemeinde zusammen. Die Liegenschaftseigentümer vereinigen sich zu
 einer Körperschaft öffentlichen Rechts. Sie arbeiten die Statuten aus, oder
-51
+50
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -2691,11 +2615,11 @@ aufzunehmen, ohne dem Zufluss ein Hindernis entgegenstellen zu dürfen.
 Er darf durch besondere Vorrichtung das Wasser fassen und für sich
 verwenden.
 
-52
-
-210.1
+51
 
 Zivilgesetzbuch – Einführungsgesetz
+
+210.1
 
 2 Der Eigentümer des tiefer gelegenen Grundstücks hat das Wasser, das
 
@@ -2727,20 +2651,11 @@ ZGB 705
 
 von Wohnhäusern mit Wasser versorgt, darf deren Lauf nicht ändern.
 2 Beruht diese Verwendung nicht auf besonderem Rechtstitel, so hat der
-
-Quelleneigentümer Anspruch
+Quelleneigentümer Anspruch auf eine durch Sachverständige
 festzusetzende Entschädigung.
 
-auf
-
-eine
-
-durch
-
-Sachverständige
-
 Art. 290 ZGB 691, 702
-Will der Eigentümer eines höher gelegenen Grundstücks auf dem
+1 Will der Eigentümer eines höher gelegenen Grundstücks auf dem
 angrenzenden tiefer gelegenen einen Wassersammler anlegen, so hat er auf
 Verlangen des Eigentümers des tiefer gelegenen Grundstücks, wenn es,
 ohne der Entwässerung des eigenen Grundstücks Eintrag zu tun, geschehen
@@ -2752,9 +2667,8 @@ der Verlängerung des Kanals hat der Eigentümer des tiefer liegenden
 Grundstücks zu tragen.
 3 Die Unterhaltskosten des Kanals werden in demselben Verhältnis
 getragen wie die Erstellungskosten.
-1
 
-53
+52
 
 Zivilgesetzbuch – Einführungsgesetz
 
@@ -2792,17 +2706,7 @@ Das Stockwerkeigentum
 Art. 311bis ZGB 712
 …
 Art. 311ter GBV 33b
-1 Das Bau- und Raumplanungsamt ist zuständig, die gemäss Artikel 33b
-GBV vorgesehene amtliche Bestätigung auszustellen.
-2 Der Staatsrat kann seine Kompetenz an den Gemeinderat übertragen,
-wenn dieser über eine gut ausgerüstete Bauverwaltung verfügt.
-
-54
-
-Zivilgesetzbuch – Einführungsgesetz
-
-210.1
-
+…
 XX. Das Fahrniseigentum
 Art. 312 ZGB 720–722
 1 Zuständig zur Entgegennahme der Mitteilungen bezüglich gefundener
@@ -2810,6 +2714,12 @@ Sachen und zur Gestattung ihres Verkaufes ist der Friedensrichter. Er trifft
 alle im Gesetz vorgesehenen Massnahmen.
 2 Zuständige Behörde für die Meldung gefundener Tiere ist das für das
 Veterinärwesen zuständige Amt 1).
+53
+
+Zivilgesetzbuch – Einführungsgesetz
+
+210.1
+
 1) Heute: Veterinäramt.
 
 Art. 313
@@ -2835,38 +2745,31 @@ ZWEITER TEIL
 Die beschränkten dinglichen Rechte
 XXI. Die Nutzniessung
 Art. 315
+…
 
 ZGB 760, 761, 762, 766, 773, 775
 
-…
-Art. 316 ZGB 763
+Art. 316
+
+ZGB 763
+
 Auf Verlangen des Eigentümers oder des Nutzniessers nimmt der
 beauftragte Notar in Anwesenheit der gehörig vorgeladenen Beteiligten
 oder ihrer Vertreter das Inventar auf.
+XXII. Das Grundpfand
+Allgemeine Bestimmungen
+Art. 317–318
+…
+Art. 318bis ZGB 799
+1 Für die Bestellung von Grundpfandrechten zur Sicherung der Darlehen,
+die als Strukturhilfen für die Landwirtschaft (Investitionskredite des
 
-55
+54
 
 Zivilgesetzbuch – Einführungsgesetz
 
 210.1
 
-XXII. Das Grundpfand
-Allgemeine Bestimmungen
-Art. 317
-…
-
-ZBG 795
-
-Art. 318
-
-ZGB 799
-
-Der Vertrag auf Errichtung eines Grundpfandes bedarf des Abschlusses vor
-dem Notar.
-Art. 318bis ZGB 799
-1 Für die Bestellung von Grundpfandrechten zur Sicherung der Darlehen,
-
-die als Strukturhilfen für die Landwirtschaft (Investitionskredite des
 Bundes und Darlehen des Landwirtschaftsfonds) und als Betriebshilfen
 gewährt wurden, hat der Grundbuchverwalter die Eigenschaft einer
 öffentlichen Urkundsperson.
@@ -2874,17 +2777,13 @@ gewährt wurden, hat der Grundbuchverwalter die Eigenschaft einer
 3 Die Handlungen zur Bestellung dieser Grundpfandrechte in Form von
 Grundpfandverschreibungen sind von den Grundpfandrechtssteuern befreit.
 Art. 319
+…
 
 ZGB 808, 809, 810, 811, 822
 
-…
 Die Grundpfandverschreibung
-Art. 320
-
-ZGB 828, 829
-
+Art. 320 ZGB 828, 829
 1 Ist eine Liegenschaft über ihren Wert belastet, so kann der Erwerber, der
-
 nicht persönlich für die Schulden haftet, durch den Grundbuchverwalter
 den Gläubigern dafür den Kaufpreis und, falls der Erwerb seinerseits
 unentgeltlich erfolgte, den Betrag, zu dem er die Liegenschaft einschätzt,
@@ -2897,12 +2796,6 @@ Summe fest und unterbreitet ihn den Gläubigern zugleich mit einem
 Auszug vom Kaufakt bezüglich der Liegenschaft, mit der Aufforderung,
 sich innert Monatsfrist zu erklären, ob sie die Versteigerung der
 Liegenschaft verlangen. Für diesen Fall bestimmt er die Höhe des
-56
-
-Zivilgesetzbuch – Einführungsgesetz
-
-210.1
-
 Vorschusses, den die Gläubiger zur Deckung der allfälligen Kosten zu
 hinterlegen haben.
 Art. 321
@@ -2919,6 +2812,13 @@ Friedensrichter des Ortes, wo sich die Liegenschaft befindet, davon
 Kenntnis. Der Friedensrichter schreitet zu den notwendigen
 Veröffentlichungen, hält die Versteigerung ab und übermittelt dem
 Grundbuchverwalter das Protokoll darüber samt dem Erlös, abzüglich
+
+55
+
+Zivilgesetzbuch – Einführungsgesetz
+
+210.1
+
 allfälliger Kosten. Der Grundbuchverwalter stellt den Verteilungsplan auf
 und vollzieht innert zwei Monaten die Auszahlung.
 3
@@ -2948,104 +2848,35 @@ Brief Mitteilung.
 Monatsfrist durch den Grundbuchverwalter die Rückzahlung der Forderung
 zu verlangen. Macht er innert der Frist keine Mitteilung, so tritt der
 Verteilungsvorschlag in Kraft und wird in das Grundbuch eingetragen.
-Art. 324
+Art. 324 ZGB 836
+1 Die Sicherung der öffentlich-rechtlichen Forderungen mit gesetzlichem
+Pfandrecht beruht auf den Spezialgesetzen.
+2 Die gesetzlichen Pfandrechte bestehen ohne Eintragung ins Grundbuch.
+Der Gläubiger kann jedoch die Eintragung verlangen. Das
+Eintragungsbegehren wird vom Gläubiger oder dem für das Inkasso
+zuständigen Amt gestellt.
+3 Die gesetzlichen Pfandrechte sind unter sich im selben Rang und
+geniessen Vorrang gegenüber allen vertraglichen Pfandrechten.
+4 Die anders lautenden Gesetzesbestimmungen bleiben vorbehalten.
+Art. 325–326
+…
 
-ZBG 836
-
-Gesetzliches Pfandrecht ohne Eintragung unter sich in demselben Rang, mit
-Vorgang gegenüber allen eingetragenen Grundpfändern geniessen:
-1. die dem Staat und den Gemeinden geschuldeten Eintragungsgebühren;
-57
+56
 
 Zivilgesetzbuch – Einführungsgesetz
 
 210.1
 
-2. die Grundsteuer und andere mit Grundstücken verbundenen Leistungen
-gegenüber dem Staat, den Gemeinden, den freien öffentlichen
-Schulkreisen und Pfarreien für zwei verflossene Jahre und das laufende;
-3. die Beiträge an die Gebäudeversicherung gegen Feuerschaden;
-4. die Kosten der Einrichtung des Grundbuches;
-5. die verschiedenen Beiträge, die geschuldet werden für der Liegenschaft
-zugute gekommene oder durch die öffentliche Sicherheit gebotene
-Arbeiten innerhalb der verflossenen zwei Jahre und während des
-laufenden;
-6. der vom Staat geleistete Kostenvorschuss für die Ausführung von
-Massnahmen betreffend Kulturgüter, die in Anwendung der
-Gesetzgebung über den Schutz der Kulturgüter getroffen werden.
-Art. 325
-
-ZGB 836
-
-Die von einem Plan zur Erweiterung eines städtischen Quartiers
-betroffenen und die im Umkreis einer Unternehmung zur
-Bodenverbesserung liegenden Grundstücke werden mittels Eintrages ins
-Grundbuch mit einem gesetzlichen Pfandrecht für den Kostenanteil
-belastet.
-Art. 326
-
-ZGB 839
-
-…
 Schuldbrief und Gült
-Art. 327–330
+Art. 327–337
 ...
-Art. 331
-
-ZBG 843–848
-
-Die amtliche Schätzung der Liegenschaften als Grundlage für die
-Errichtung von Gülten erfolgt nach den Grundsätzen des Zivilgesetzbuches
-und nach den vom Staatsrat erlassenen Vorschriften.
-Art. 332 ZGB 849
-Der Kanton ist unbeschränkt haftbar dafür, dass den nach den Vorschriften
-des Zivilgesetzbuches und den Ausführungsbestimmungen des Staatsrats
-mit Gülten belasteten Grundstücken der amtliche Schätzungswert
-zukomme.
-
-58
-
-Zivilgesetzbuch – Einführungsgesetz
-
-Art. 333
-
-210.1
-
-ZGB 857
-
-…
-Art. 334
-…
-
-ZGB 860 Abs. 3
-
-Art. 335
-
-ZGB 861
-
-Ist der Wohnsitz des Gläubigers nicht bekannt oder zum Nachteil des
-Grundpfandschuldners
-verlegt
-worden,
-so
-nimmt
-der
-Bezirksgerichtspräsident die von diesem hinterlegten Beträge entgegen; er
-führt darüber ein Protokoll und gibt dem Gläubiger davon durch
-eingeschriebenen Brief oder, wenn dies nicht möglich ist, durch
-Veröffentlichung im Amtsblatt Kenntnis. Der einbezahlte Betrag ist bei der
-Freiburger Kantonalbank zu hinterlegen.
-Art. 336
-
-ZGB 870, 871
-
-…
-Art. 337 ZBG 882
-Über Auslosung und Tilgung von Seriengülten führt der Oberamtmann die
-Aufsicht.
 XXIII. Das Fahrnispfand
-Art. 338 ZGB 884
+Art. 338
+
+ZGB 884
+
 1 Die in einer Erbschaft enthaltenen Titel und anderen Fahrnisgegenstände
+
 bilden das gesetzliche Pfand zur Sicherung der dem Staate und den
 Gemeinden geschuldeten Eintragungsgebühren.
 2
@@ -3064,14 +2895,7 @@ Staatsrat.
 einer regelmässigen Oberaufsicht unterworfen.
 3 Der Staatsrat setzt den Gebührentarif für die Eintragung und die daran
 gebundenen Geschäfte fest.
-
-59
-
-Zivilgesetzbuch – Einführungsgesetz
-
 Art. 340
-
-210.1
 
 ZGB 907
 
@@ -3094,7 +2918,13 @@ jährlicher Berichterstattung über die Geschäfte verpflichtet.
 Bundesrat, die näheren Vorschriften über Organisation, Rechnungsstellung
 und Beaufsichtigung dieser Anstalten sowie über die Form der
 Empfangsscheine und über die Höhe der Gebühren.
+57
+
+Zivilgesetzbuch – Einführungsgesetz
+
 Art. 342
+
+210.1
 
 ZGB 916, 918
 
@@ -3122,14 +2952,7 @@ dass es eines besondern Verpfändungsvertrages und der Übergabe der Titel
 bedarf. Diese Wertpapiere und Forderungen bilden aber diese besondere
 Sicherheit nur, wenn sie in einer besondern, zu diesem Zweck eröffneten
 Rechnung aufgeführt sind.
-
-60
-
-Zivilgesetzbuch – Einführungsgesetz
-
 Art. 344
-
-210.1
 
 SchlT 57
 
@@ -3137,7 +2960,6 @@ SchlT 57
 
 zur Sicherung der Rückzahlung aller Spareinlagen bieten.
 2 Die Anstalten sind der Aufsicht des Staatsrates unterstellt. Dieser erlässt
-
 die zu deren Ausübung erforderlichen Vorschriften. Er hat den Anstalten,
 die die Vorschriften nicht einhalten, das Recht, Spareinlagen anzunehmen,
 zu entziehen.
@@ -3147,6 +2969,13 @@ Art. 345
 Das Grundbuchwesen unterliegt der Spezialgesetzgebung.
 Art. 346–349bis
 ...
+
+58
+
+Zivilgesetzbuch – Einführungsgesetz
+
+210.1
+
 FÜNFTER ABSCHNITT
 Das Obligationenrecht
 Miete und Pacht
@@ -3175,12 +3004,6 @@ ist
 der
 Bezirksgerichtspräsident.
 2…
-61
-
-Zivilgesetzbuch – Einführungsgesetz
-
-210.1
-
 Der Verkauf landwirtschaftlicher Grundstücke
 Art. 350bis OR 218bis
 ...
@@ -3200,6 +3023,13 @@ Art. 352
 OR 236
 
 1 Den Zwangsversteigerungen hat eine Bekanntmachung voranzugehen.
+
+59
+
+Zivilgesetzbuch – Einführungsgesetz
+
+210.1
+
 2 Handelt es sich um Grundstücke, so erfolgt die Bekanntmachung durch
 
 öffentlichen Anschlag in der Gemeinde, wo die Grundstücke gelegen sind,
@@ -3207,17 +3037,20 @@ und durch Veröffentlichung im Amtsblatt. Handelt es sich um Fahrnis oder
 um Ernten, so erfolgt sie wenigstens durch Anschlag. Zwischen der letzten
 Veröffentlichung und dem Versteigerungstage soll ein Zwischenraum von
 wenigstens acht Tagen liegen.
-Art. 353 OR 236
-Die Bekanntmachung freiwilliger Versteigerungen erfolgt nach dem
-Belieben der Beteiligten.
-Art. 354 OR 236
-Verlangt das Gesetz nicht ausdrücklich eine vorausgehende Schätzung der
-zu versteigernden Gegenstände, so kann sie der Steigerungsbeamte
-anordnen, wenn er es als wünschbar erachtet.
-Art. 355
+Art. 353
 
 OR 236
 
+Die Bekanntmachung freiwilliger Versteigerungen erfolgt nach dem
+Belieben der Beteiligten.
+Art. 354
+
+OR 236
+
+Verlangt das Gesetz nicht ausdrücklich eine vorausgehende Schätzung der
+zu versteigernden Gegenstände, so kann sie der Steigerungsbeamte
+anordnen, wenn er es als wünschbar erachtet.
+Art. 355 OR 236
 Vor
 Beginn
 jeder
@@ -3228,16 +3061,12 @@ die
 Versteigerungsbedingungen verlesen, die auch während derselben
 jedermann zugänglich sein sollen. Handelt es sich um Grundstücke, so ist
 auch ein auf sie bezüglicher Grundbuchauszug aufzulegen.
-Art. 356 OR 236
+Art. 356
+
+OR 236
+
 Die Versteigerungen können höchstens drei Tage dauern, eine
 Verlängerung über diese Zeit hinaus bedarf einer neuen Bekanntmachung.
-
-62
-
-Zivilgesetzbuch – Einführungsgesetz
-
-210.1
-
 Sie müssen, mit Nichtigkeit als Folge, bei Anbruch der Nacht unterbrochen
 werden oder beendet sein.
 Art. 357
@@ -3255,19 +3084,23 @@ Behörde sich zu entscheiden hat, in die Versteigerungsbedingungen
 aufzunehmen. Der letzte Bieter bleibt an sein Gebot gebunden, bis ihm der
 Entscheid durch eingeschriebenen Brief mitgeteilt wird oder bis zum
 Ablauf der vorgesehenen Frist.
+
+60
+
+Zivilgesetzbuch – Einführungsgesetz
+
+210.1
+
 2 Hat sich bei Fahrnisversteigerungen der Verkäufer das Recht vorbehalten,
+
 unter den verschiedenen Bietern zu wählen, so muss in den
 Versteigerungsbedingungen die Frist genannt sein, innert deren das
 Wahlrecht auszuüben ist. Infolge dieses Vorbehaltes bleiben die Bieter an
 ihr Gebot gebunden, bis sie durch eingeschriebenen Brief die Mitteilung
 der Wahl erhalten oder bis die Frist zur Ausübung des Wahlrechtes
 abgelaufen ist.
-Art. 359
-
-OR 236
-
+Art. 359 OR 236
 1 Der amtierende Weibel fasst über jede öffentliche Versteigerung und die
-
 Zuschläge ein Protokoll ab und unterzeichnet es, wenn nicht ein Sekretär
 des Leiters der Versteigerung oder ein Notar damit betraut worden ist.
 2 Handelt es sich jedoch um die Versteigerung eines Grundstücks, so muss
@@ -3277,15 +3110,9 @@ Art. 359bis
 den Wert des Weines oder anderer Getränke, die er auf Kredit verkauft hat,
 mit Ausnahme für die erste Zeche.
 2 Diese Bestimmung ist nicht auf Pensionäre und Reisende anwendbar.
+
 Art. 359ter
 Streitigkeiten dieser Art sind den ordentlichen Gerichten zu unterbreiten.
-
-63
-
-Zivilgesetzbuch – Einführungsgesetz
-
-210.1
-
 Die Ehe- und Partnerschaftsvermittlung
 Art. 359quater OR 406c
 1 Die berufsmässige Ehe- und Partnerschaftsvermittlung von Personen oder
@@ -3295,6 +3122,13 @@ Gewerbepolizei, das ebenfalls die Aufsicht gewährleistet.
 Ausübung des Handels geregelt.
 Art. 359quinquies und 359sexies
 ...
+
+61
+
+Zivilgesetzbuch – Einführungsgesetz
+
+210.1
+
 SCHLUSSTITEL
 Übergangsbestimmungen
 Art. 360 ZGB 59
@@ -3304,10 +3138,10 @@ ihre Statuten zur Genehmigung zu unterbreiten. Kommen sie dieser
 Vorschrift nicht nach, so werden ihnen solche durch die genannte Behörde
 gegeben.
 Art. 361
-...
 
 SchlT 8b
 
+...
 Art. 362
 
 SchlT 9–10b
@@ -3321,27 +3155,18 @@ den Artikeln 9e Abs. 1 und 10b Abs. 1 des Schlusstitels vorgesehenen
 Eintragungen vor.
 Art. 363–366
 ...
-
 Art. 366bis SchlT 14a
-1 Die Akten der am 1. Januar 1981 hängigen, auf fürsorgerische
+1
+
+Die Akten der am 1. Januar 1981 hängigen, auf fürsorgerische
 Freiheitsentziehung gerichteten Verfahren sind unverzüglich den nach
 neuem Recht zuständigen Behörden zu überweisen.
-
-64
-
-Zivilgesetzbuch – Einführungsgesetz
-
-210.1
-
-2
-
-Die Akten betreffend Personen, denen am 1. Januar 1981 aus
+2 Die Akten betreffend Personen, denen am 1. Januar 1981 aus
 fürsorgerischen Gründen die Freiheit entzogen ist, sind von den nach altem
 Recht zuständigen Behörden bis am 31. Januar 1981 den Behörden zu
 überweisen, welche nach neuem Recht für die Unterbringung dieser
 Personen in geeigneten Anstalten zuständig sind.
 Art. 366ter
-
 1
 
 Die betroffenen Anstalten unterrichten bis zum 31. Januar 1981 ihre
@@ -3350,9 +3175,18 @@ Insassen und, je nach den Umständen, die ihnen nahestehenden Personen
 2 Ausserdem erstatten diese Anstalten den nach neuem Recht zuständigen
 Behörden bis am 31. März 1981 einen schriftlichen, umfassenden Bericht
 über jede Person, der am 1. Januar 1981 die Freiheit aus fürsorgerischen
+62
+
+Zivilgesetzbuch – Einführungsgesetz
+
+210.1
+
 Gründen entzogen ist; diese Behörden bestimmen den Zeitabstand für die
 Erstattung der nachfolgenden Berichte.
-Art. 367 SchlT 17
+Art. 367
+
+SchlT 17
+
 Eine Liegenschaft, bei der das Eigentum an den Stockwerken
 verschiedenen Personen zusteht, wird vom 1. Januar 1912 an ihr
 Miteigentum im Verhältnis des Wertes ihrer bisherigen Teilberechtigung.
@@ -3377,12 +3211,6 @@ Vom 1. Januar 1912 an sind unter Vorbehalt der in den
 Übergangsbestimmungen zum Zivilgesetzbuch noch vorgesehenen
 vorübergehenden Anwendbarkeit alle dem vorstehenden Gesetze
 entgegenstehenden Bestimmungen aufgehoben, namentlich:
-65
-
-Zivilgesetzbuch – Einführungsgesetz
-
-210.1
-
 1. das Freiburger Zivilgesetzbuch, mit Ausnahme des zweiten Titels des
 fünften Buches über die Beweise und die gesetzlichen Vermutungen;
 2. die Feldpolizei-Ordnung vom 27. November 1879;
@@ -3394,10 +3222,17 @@ Pfandrecht;
 6. das Gesetz vom 10. Mai 1871 betreffend die unehelichen Kinder, mit
 Ausnahme der Bestimmungen über die Polizei bezüglich unehelicher
 Schwangerschaften;
+63
+
+Zivilgesetzbuch – Einführungsgesetz
+
+210.1
+
 7. das Gesetz vom 27. November 1875 über die Zivilehe und das darauf
 bezügliche Verfahren.
 Art. 373
 1 Der Staatsrat ist beauftragt mit der Bekanntmachung des vorliegenden
+
 Gesetzes, das den 1. Januar 1912 in Kraft tritt, mit Ausnahme der
 Übergangsbestimmungen, die sofort vollziehbar sind.
 2 Er ist ermächtigt, daran die Änderungen vorzunehmen, die durch die
@@ -3415,38 +3250,23 @@ Folgende Änderungen sind genehmigt worden:
 8. Gesetz vom 15.5.1986, vom Bundesrat genehmigt am 27.6.1986
 9. Gesetz vom 14.5.1987, vom Bundesrat genehmigt am 31.8.1987
 10. Gesetz vom 28.9.1993, vom Eidgenössischen JustizPolizeidepartement genehmigt am 3.6.1994
+11. Gesetz vom 4.10.1999, vom Eidgenössischen JustizPolizeidepartement genehmigt am 12.11.1999
+12. Gesetz vom 14.11.2002, vom Eidgenössischen JustizPolizeidepartement genehmigt am 30.12.2002
+13. Gesetz vom 10.2.2004, vom Eidgenössischen JustizPolizeidepartement genehmigt am 18.3.2004
+14. Gesetz vom 12.2.2004, vom Eidgenössischen JustizPolizeidepartement genehmigt am 18.3.2004
+15. Gesetz vom 8.9.2011, vom Eidgenössischen JustizPolizeidepartement genehmigt am 21.12.2011
 
 und
+und
+und
+und
+und
+und
 
-66
-
-210.1
+64
 
 Zivilgesetzbuch – Einführungsgesetz
 
-11. Gesetz vom 4.10.1999, vom Eidgenössischen
-Polizeidepartement genehmigt am 12.11.1999
-12. Gesetz vom 14.11.2002, vom Eidgenössischen
-Polizeidepartement genehmigt am 30.12.2002
-13. Gesetz vom 10.2.2004, vom Eidgenössischen
-Polizeidepartement genehmigt am 18.3.2004
-14. Gesetz vom 12.2.2004, vom Eidgenössischen
-Polizeidepartement genehmigt am 18.3.2004
+210.1
 
-Justiz-
-
-und
-
-Justiz-
-
-und
-
-Justiz-
-
-und
-
-Justiz-
-
-und
-
-67
+65
