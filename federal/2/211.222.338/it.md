@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1977/1931_1931_1931"
 title: "Ordinanza del 19 ottobre 1977 sull'accoglimento di minori a scopo di affiliazione (Ordinanza sull'affiliazione, OAMin)"
 short: "OAMin"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1931_1931_1931/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1931_1931_1931-20080101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1931_1931_1931/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1931_1931_1931-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sull’accoglimento di minori a scopo di affiliazione
 e di adozione
 (OAMin)1
-del 19 ottobre 1977 (Stato 1° gennaio 2008)
+del 19 ottobre 1977 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 316 capoverso 2 del Codice civile (CC)2;
@@ -80,12 +80,11 @@ za (detta qui di seguito autorità) è:
 a.
 
 in materia di accoglimento in una famiglia, in istituti e a giornata, l’autorità
-tutoria del luogo del collocamento del minorenne;
+tutoria del luogo del collocamento del minorenne.
 
 b.
 
-in materia di accoglimento in vista d’adozione, l’autorità unica designata dal
-Cantone di domicilio dell’affiliante giusta l’articolo 316 capoverso 1bis CC.
+...7
 
 2 I Cantoni possono affidare i compiti di cui al capoverso 1 lettera a ad altre autorità
 
@@ -119,8 +118,14 @@ Obbligo d’autorizzazione
 1 Chi accoglie nella propria economia domestica per la cura e l’educazione, durante
 
 più di tre mesi o a tempo indeterminato, gratuitamente o verso compenso, un minorenne che sia ancora sottoposto all’obbligo scolastico o che non abbia ancora
-compiuto i quindici anni d’età, dev’esserne autorizzato dall’autorità.7
+compiuto i quindici anni d’età, dev’esserne autorizzato dall’autorità.8
 2 L’obbligo d’autorizzazione sussiste anche:
+
+6
+7
+8
+
+2
 
 a.
 
@@ -130,24 +135,21 @@ b.
 
 se l’affiliato non trascorre il fine settimana nella famiglia affiliante.
 
-3 I Cantoni possono abrogare l’obbligo d’autorizzazione per l’accoglimento di mino-
-
-renni da parte di loro congiunti.
-6
-7
-
-2
-
 Nuovo testo giusta il n. I dell’O del 29 nov. 2002, in vigore dal 1° gen. 2003
 (RU 2002 4167).
+Abrogata dal n. II 1 dell’all. all’O del 29 giu. 2011 sull’adozione, con effetto dal
+1° gen. 2012 (RU 2011 3637).
 Nuovo testo giusta il n. I dell’O del 29 nov. 2002, in vigore dal 1° gen. 2003
 (RU 2002 4167).
 
 Accoglimento di minori a scopo di affiliazione e di adozione
 
-Art. 5
-
 211.222.338
+
+3 I Cantoni possono abrogare l’obbligo d’autorizzazione per l’accoglimento di mino-
+
+renni da parte di loro congiunti.
+Art. 5
 
 Premesse generali dell’autorizzazione
 
@@ -156,11 +158,11 @@ Premesse generali dell’autorizzazione
 viventi, per la loro personalità, salute e idoneità a educare l’affiliato, come pure per
 le condizioni d’abitazione, offrono garanzia per la cura, l’educazione e la formazione dell’affiliato e se non è messo in pericolo il bene degli altri figli che vivono nella
 famiglia affiliante.
-2 e 3 ...8
+2 e 3 ...9
+
+Art. 610
 
 Accoglimento di affiliandi stranieri
-
-Art. 69
 
 1 Un affiliando straniero che abbia vissuto finora all’estero può essere accolto in
 
@@ -175,13 +177,20 @@ ufficiali svizzere, l’autorità può esigerne la traduzione.
 
 dell’affiliando in Svizzera come se fosse loro figlio, indipendentemente dall’evoluzione del rapporto di affiliazione, come pure a rimborsare all’ente pubblico le
 spese di mantenimento dell’affiliando sopportate in loro vece.
-Art. 6a10
-Art. 6b11
+Art. 6a11
+Art. 6b12
 
 Accoglimento agevolato di minorenni stranieri
 
 Le condizioni di cui all’articolo 6 non si applicano all’accoglimento di un affiliando
-straniero che abbia vissuto finora all’estero, se:12
+straniero che abbia vissuto finora all’estero, se:13
+
+9
+10
+11
+12
+13
+
 a.
 
 i genitori sono a beneficio di un permesso di dimora o di domicilio in Svizzera;
@@ -190,7 +199,20 @@ b.
 
 egli è stato collocato per ordine o intervento di un’autorità federale.
 
+Abrogati dal n. I dell’O del 29 nov. 2002 (RU 2002 4167).
+Nuovo testo giusta il n. I dell’O del 29 nov. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4167).
+Abrogato dal n. I dell’O del 29 nov. 2002 (RU 2002 4167).
+Introdotto dal n. I dell’O del 21 dic. 1988 (RU 1989 54).
+Nuovo testo giusta il n. I dell’O del 29 nov. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4167).
+
+3
+
+211.222.338
 Art. 7
+
+Disposizioni di complemento e d'applicazione del CC
 
 Indagine
 
@@ -199,30 +221,9 @@ Indagine
 deve indagare sulle circostanze in maniera adeguata, soprattutto con
 visite in casa e, se necessario, facendo ricorso a periti.
 
-2 ...13
+2 ...14
 
-8
-9
-10
-11
-12
-13
-
-Abrogati dal n. I dell’O del 29 nov. 2002 (RU 2002 4167).
-Nuovo testo giusta il n. I dell’O del 29 nov. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4167).
-Abrogato dal n. I dell’O del 29 nov. 2002 (RU 2002 4167).
-Introdotto dal n. I dell’O del 21 dic. 1988 (RU 1989 54).
-Nuovo testo giusta il n. I dell’O del 29 nov. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4167).
-Abrogato dal n. I dell’O del 29 nov. 2002 (RU 2002 4167).
-
-3
-
-211.222.338
 Art. 8
-
-Disposizioni di complemento e d'applicazione del CC
 
 Autorizzazione
 
@@ -234,12 +235,12 @@ liato.
 limitata nel tempo e gravata di oneri e condizioni.
 3 L’affiliato deve essere convenientemente assicurato contro le malattie, gli infortuni
 
-e la responsabilità civile.14
+e la responsabilità civile.15
 4 L’autorizzazione rilasciata per l’accoglimento di un affiliando straniero che abbia
 
 vissuto finora all’estero (art. 6) produce effetti soltanto dopo che sia rilasciato il
-visto o assicurato il permesso di dimora (art. 8a).15
-Art. 8a16
+visto o assicurato il permesso di dimora (art. 8a).16
+Art. 8a17
 
 Ufficio cantonale degli stranieri
 
@@ -250,7 +251,7 @@ rapporto sulla famiglia affiliante.
 2 L’ufficio cantonale degli stranieri decide del rilascio del visto o dell’assicurazione
 
 del permesso di dimora per l’affiliando e comunica la decisione all’autorità.
-Art. 8b17
+Art. 8b18
 
 Obbligo di annuncio
 
@@ -267,21 +268,15 @@ dimora del figlio.
 2 Essi devono comunicare gli avvenimenti importanti anche al rappresentante legale
 
 o a chi ha provveduto al collocamento.
-Art. 10
-
-Vigilanza
-
-1 L’autorità designa una persona adatta che visiti la famiglia affiliante quando neces-
-
-sario, ma almeno una volta l’anno.
-
 14
 15
 16
 17
+18
 
 4
 
+Abrogato dal n. I dell’O del 29 nov. 2002 (RU 2002 4167).
 Introdotto dal n. I dell’O del 21 dic. 1988 (RU 1989 54).
 Introdotto dal n. I dell’O del 21 dic. 1988 (RU 1989 54). Nuovo testo giusta il n. I dell’O
 del 29 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4167).
@@ -292,8 +287,15 @@ del 29 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4167).
 
 Accoglimento di minori a scopo di affiliazione e di adozione
 
+Art. 10
+
 211.222.338
 
+Vigilanza
+
+1 L’autorità designa una persona adatta che visiti la famiglia affiliante quando neces-
+
+sario, ma almeno una volta l’anno.
 2 Il visitatore accerta che siano adempiute le premesse della continuazione del rap-
 
 porto di affiliazione; egli consiglia i genitori affilianti e li aiuta a superare le difficoltà.
@@ -304,7 +306,7 @@ messa in pericolo appaia esclusa per altri motivi, l’autorità può sospendere
 4 L’autorità
 
 vigila affinché sia debitamente regolata la rappresentanza legale
-dell’affiliando.18
+dell’affiliando.19
 
 Art. 11
 
@@ -317,247 +319,14 @@ inutili altri provvedimenti, l’autorità revoca l’autorizzazione e invita il
 termine ragionevole.
 2 Se tale invito risulta vano, l’autorità ne informa l’autorità tutoria del domicilio e, se
 
-del caso, del luogo di dimora dell’affiliato (art. 315 CC19).
+del caso, del luogo di dimora dell’affiliato (art. 315 CC).
 3 Se vi è pericolo nel ritardo, l’autorità ritira subito l’affiliato, informandone l’auto-
 
 rità tutoria, e lo colloca temporaneamente altrove.
 
-Sezione 2a:20 Accoglimento in vista d’adozione
-Art. 11a
-
-Obbligo d’autorizzazione
-
-Chi accoglie in vista d’adozione un affiliando dev’esserne autorizzato dall’autorità.
-Art. 11b
-
-Premesse dell’autorizzazione
-
-1 L’autorizzazione può essere rilasciata soltanto se:
-
-a.
-
-i futuri genitori adottivi e i loro conviventi, per la loro personalità, salute e
-idoneità a educare l’affiliato, come pure per le condizioni d’abitazione,
-offrono garanzia per la cura, l’educazione e la formazione dell’affiliato e se
-non è messo in pericolo il bene degli altri figli dei futuri genitori adottivi; e
-
-b.
-
-non esiste impedimento legale all’adozione e tutte le circostanze, in particolare i moventi dei futuri genitori adottivi, permettono di prevedere che
-l’adozione servirà al bene del figlio.
-
-2 L’attitudine dei futuri genitori adottivi deve essere oggetto d’attenzione speciale,
-
-ove siano date circostanze che possano rendere difficile il loro compito, in particolare se:
-18
-19
-20
-
-Introdotto dal n. I dell’O del 21 dic. 1988 (RU 1989 54).
-RS 210
-Introdotta dal n. I dell’O del 29 nov. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4167).
-
-5
-
-211.222.338
-
-Disposizioni di complemento e d'applicazione del CC
-
-a.
-
-occorre ritenere che età o stadio dello sviluppo del figlio, segnatamente se ha
-già compiuto i sei anni, possano rendergli difficile l’integrazione nel nuovo
-ambiente;
-
-b.
-
-il figlio è fisicamente o mentalmente menomato;
-
-c.
-
-sono accolti simultaneamente più figli nella stessa famiglia;
-
-d.
-
-la famiglia conta già più figli.
-
-3 L’autorità tiene conto in modo particolare dell’interesse del figlio se:
-
-a.
-
-la differenza d’età tra il figlio e uno dei futuri genitori adottivi supera i quarant’anni;
-
-b.
-
-l’aspirante all’adozione non è coniugato o non può adottare congiuntamente
-con il coniuge.
-
-Art. 11c
-
-Premesse supplementari dell’autorizzazione per l’accoglimento
-di un affiliando straniero in vista di adozione
-
-1 Se un affiliando che abbia vissuto finora all’estero è accolto in vista di adozione,
-
-oltre ad adempiere alle premesse di cui all’articolo 11b, i futuri genitori adottivi
-devono essere pronti ad accettarlo con la sua indole e fargli conoscere il Paese
-d’origine in maniera adeguata alla sua età.
-2 Essi devono inoltre presentare:
-
-a.
-
-un rapporto medico sulla salute dell’affiliando;
-
-b.
-
-un rapporto sulla vita che l’affiliando ha avuto finora, nella misura in cui
-questa sia conosciuta;
-
-c.
-
-il consenso dei genitori all’adozione o una dichiarazione di un’autorità del
-Paese d’origine dell’affiliando che indichi le ragioni per le quali tale consenso non può essere fornito;
-
-d.
-
-la dichiarazione di un’autorità competente secondo il diritto del Paese
-d’origine dell’affiliando che certifichi che quest’ultimo può essere affidato a
-genitori affilianti in Svizzera.
-
-3 Se i documenti di cui al capoverso 2 non sono redatti in una delle lingue ufficiali
-
-svizzere, l’autorità può esigerne la traduzione.
-Art. 11d
-
-Indagine
-
-L’autorità deve indagare sulle circostanze in maniera adeguata ricorrendo a:
-
-6
-
-a.
-
-una persona competente nel settore sociale o in psicologia e con esperienza
-professionale in materia di affiliazione o di adozione; o
-
-b.
-
-un ufficio di collocamento riconosciuto in materia di adozione.
-
-Accoglimento di minori a scopo di affiliazione e di adozione
-
-Art. 11e
-
-211.222.338
-
-Corso preparatorio
-
-L’autorità può consigliare ai futuri genitori adottivi di seguire un corso preparatorio
-appropriato.
-Art. 11f
-
-Autorizzazione
-
-1 I futuri genitori adottivi devono richiedere l’autorizzazione prima di accogliere
-
-l’affiliando.
-2 L’autorizzazione può essere limitata nel tempo e gravata di oneri e condizioni.
-3 L’affiliando deve essere convenientemente assicurato contro le malattie, gli infor-
-
-tuni e la responsabilità civile.
-4 In caso di accoglimento di affiliandi stranieri l’autorità deve rendere attenti i futuri
-
-genitori adottivi all’obbligo di mantenimento di cui all’articolo 20 LF-CAA.
-5 L’autorizzazione
-
-all’accoglimento di un affiliando straniero diventa effettiva
-soltanto dopo che sia rilasciato il visto o assicurato il permesso di dimora.
-Art. 11g
-
-Autorizzazione provvisoria all’accoglimento di un affiliando
-che finora abbia vissuto all’estero
-
-1 Se i futuri genitori adottivi soddisfano le condizioni previste dagli articoli 11b e
-
-11c capoverso 1, può essere rilasciata loro l’autorizzazione provvisoria per l’accoglimento in vista d’adozione di un affiliando che finora abbia vissuto all’estero,
-anche se l’affiliando non è ancora determinato.
-2 I futuri genitori adottivi devono indicare nella domanda:
-
-a.
-
-il Paese d’origine dell’affiliando;
-
-b.
-
-il servizio o la persona in Svizzera o all’estero al cui aiuto fanno ricorso per
-la ricerca dell’affiliando;
-
-c.
-
-condizioni relative all’età dell’affiliando;
-
-d.
-
-eventuali condizioni relative a sesso o salute dell’affiliando.
-
-3 L’autorizzazione provvisoria può essere limitata nel tempo e gravata da oneri.
-4 L’affiliando può essere accolto in Svizzera dai futuri genitori adottivi soltanto
-
-dopo che sia stato rilasciato il visto o assicurato il permesso di dimora.
-5 L’autorità decide del rilascio dell’autorizzazione definitiva dopo l’arrivo dell’affi-
-
-liando in Svizzera.
-Art. 11h
-
-Ufficio cantonale degli stranieri
-
-1 L’autorità trasmette all’ufficio cantonale degli stranieri l’autorizzazione provviso-
-
-ria o definitiva per l’accoglimento di un affiliando straniero che abbia vissuto finora
-all’estero, con il proprio rapporto sulla futura famiglia adottiva.
-2 L’ufficio cantonale degli stranieri decide del rilascio del visto o dell’assicurazione
-
-del permesso di dimora dell’affiliando. Esso comunica la decisione all’autorità.
-
-7
-
-211.222.338
-
-Disposizioni di complemento e d'applicazione del CC
-
-3 Se è stata rilasciata soltanto un’autorizzazione provvisoria, l’ufficio cantonale degli
-
-stranieri o, con il suo consenso, la rappresentanza svizzera nel Paese d’origine
-dell’affiliando può accordare il visto o l’assicurazione del permesso di dimora soltanto dopo aver verificato che:
-a.
-
-sono riuniti i documenti di cui all’articolo 11c capoverso 2;
-
-b.
-
-sono soddisfatti eventuali oneri e condizioni;
-
-c.
-
-i futuri genitori adottivi hanno acconsentito per scritto all’accoglimento
-dell’affiliando.
-
-Art. 11i
-
-Obbligo di annuncio
-
-1 I futuri genitori adottivi devono annunciare entro dieci giorni all’autorità l’arrivo
-
-dell’affiliando.
-2 L’autorità informa l’autorità tutoria in vista della nomina di un tutore (art. 18
-
-LF-CAA) e, all’occorrenza, l’ufficio cantonale degli stranieri.
-Art. 11j
-
-Rinvio
-
-Gli articoli 9–11 si applicano per analogia alla modifica delle circostanze, alla vigilanza e alla revoca dell’autorizzazione.
+Sezione 2a:20
+Art. 11a a 11j
+Abrogati
 
 Sezione 3. Accoglimento a giornata
 Art. 12
@@ -568,9 +337,20 @@ deve informarne le autorità.
 2 Alla vigilanza dell’autorità sono applicabili analogicamente le disposizioni sull’ac-
 
 coglimento in una famiglia (art. 5 e 10).
-3 L’autorità vieta ai genitori affilianti a giornata, informandone il rappresentante le-
+19
+20
 
-gale, l’ulteriore accoglimento di minorenni, ove altri provvedimenti per eliminare
+Introdotto dal n. I dell’O del 21 dic. 1988 (RU 1989 54).
+Introdotta dal n. I dell’O del 29 nov. 2002 (RU 2002 4167). Abrogata dal n. II 1 dell’all.
+all’O del 29 giu. 2011 sull’adozione, con effetto dal 1° gen. 2012 (RU 2011 3637).
+
+5
+
+211.222.338
+
+Disposizioni di complemento e d'applicazione del CC
+
+3 L’autorità vieta ai genitori affilianti a giornata, informandone il rappresentante legale, l’ulteriore accoglimento di minorenni, ove altri provvedimenti per eliminare
 deficienze e difficoltà siano risultati vani, oppure appaiano insufficienti sin
 dall’inizio.
 
@@ -583,15 +363,9 @@ Obbligo d’autorizzazione
 
 a.
 
-8
-
 ospitare minorenni, di giorno e di notte, per l’educazione, l’assistenza, la formazione, l’osservazione o il trattamento;
 
-Accoglimento di minori a scopo di affiliazione e di adozione
-
 b.
-
-211.222.338
 
 accogliere e assistere regolarmente durante la giornata minorenni di meno di
 dodici anni (asili nido, ricreatori e simili).
@@ -648,7 +422,13 @@ tempo libero.
 resi noti gli organi.
 3 L’autorità può richiedere documenti giustificativi e altre informazioni utili.
 
+6
+
+Accoglimento di minori a scopo di affiliazione e di adozione
+
 Art. 15
+
+211.222.338
 
 Premesse dell’autorizzazione
 
@@ -682,11 +462,6 @@ f.
 
 i minorenni sono convenientemente assicurati contro le malattie, gli infortuni
 e la responsabilità civile.
-9
-
-211.222.338
-
-Disposizioni di complemento e d'applicazione del CC
 
 2 Prima di rilasciare l’autorizzazione, l’autorità esamina in modo adeguato, in parti-
 
@@ -738,7 +513,13 @@ avvenimenti particolari.
 2 Per gli istituti che accolgono minorenni soltanto durante la giornata, devono figu-
 
 rare unicamente le generalità degli stessi e dei genitori o dei genitori affilianti.
+
+7
+
+211.222.338
 Art. 18
+
+Disposizioni di complemento e d'applicazione del CC
 
 Modificazione delle circostanze
 
@@ -762,13 +543,6 @@ sario, tuttavia almeno ogni due anni.
 2 Essi hanno il compito di farsi un giudizio, in ogni maniera adeguata, in particolare
 
 anche con colloqui, sullo stato di salute dei minorenni e sulle cure loro prodigate.
-
-10
-
-Accoglimento di minori a scopo di affiliazione e di adozione
-
-211.222.338
-
 3 Essi vigilano affinché siano adempiute le premesse per il rilascio dell’autorizza-
 
 zione e rispettati gli oneri e le condizioni.
@@ -795,6 +569,8 @@ Inserti
 
 1 L’autorità tiene inserti ordinati:
 
+8
+
 a.
 
 sui minorenni accolti in una famiglia, con i dati seguenti: generalità dell’affiliato e dei genitori affilianti, inizio e fine del rapporto di affiliazione, esito
@@ -804,7 +580,11 @@ b.
 
 sui genitori affilianti a giornata, con i dati seguenti: generalità degli affilianti, numero dei posti disponibili, esito delle visite ed eventuali provvedimenti;
 
+Accoglimento di minori a scopo di affiliazione e di adozione
+
 c.
+
+211.222.338
 
 sugli istituti, con i dati seguenti: generalità del direttore e, se del caso, l’organismo da cui dipendono, numero dei minorenni, esito delle visite ed eventuali provvedimenti.
 
@@ -819,19 +599,7 @@ Segreto
 
 Tutte le persone attive nella vigilanza sugli affiliati sono obbligate a serbare il
 segreto nei confronti di terzi.
-
-21
-22
-
-Nuovo testo giusta il n. I dell’O del 21 dic. 1988 (RU 1989 54).
-Introdotto dal n. I dell’O del 21 dic. 1988 (RU 1989 54).
-
-11
-
-211.222.338
 Art. 23
-
-Disposizioni di complemento e d'applicazione del CC
 
 Comunicazione
 
@@ -866,10 +634,29 @@ Sanzioni24
 
 te o per negligenza viola gli obblighi risultanti dalla presente ordinanza o da una
 decisione presa in base alla stessa.25
+
+21
+22
+23
+24
+25
+
+Nuovo testo giusta il n. I dell’O del 21 dic. 1988 (RU 1989 54).
+Introdotto dal n. I dell’O del 21 dic. 1988 (RU 1989 54).
+Introdotto dal n. I dell’O del 21 dic. 1988 (RU 1989 54).
+Nuovo testo giusta il n. I dell’O del 21 dic. 1988 (RU 1989 54).
+Nuovo testo giusta il n. I dell’O del 21 dic. 1988 (RU 1989 54).
+
+9
+
+211.222.338
+
+Disposizioni di complemento e d'applicazione del CC
+
 2 Se è inflitta una multa disciplinare, l’autorità può, in caso di recidiva, comminare la
 
-pena dell’arresto o della multa per disobbedienza a decisioni delle autorità, ai sensi
-dell’articolo 292 del Codice penale svizzero26.
+pena della multa per disobbedienza a decisioni delle autorità, ai sensi dell’articolo
+292 del Codice penale26.27
 3 Autorità o funzionari che nell’esercizio della loro attività accertano o apprendono
 
 che un’infrazione è stata commessa contro le disposizioni della presente ordinanza
@@ -881,29 +668,11 @@ Procedura di ricorso
 1 Contro
 
 le decisioni emanate dall’autorità tutoria in applicazione della presente
-ordinanza, è dato ricorso all’autorità di vigilanza sulle tutele (art. 420 CC27).
+ordinanza, è dato ricorso all’autorità di vigilanza sulle tutele (art. 420 CC).
 
 2 Se le competenze dell’autorità sono state affidate ad altri uffici, il ricorso contro le
 
 decisioni è retto dal diritto cantonale.
-
-23
-24
-25
-26
-27
-
-12
-
-Introdotto dal n. I dell’O del 21 dic. 1988 (RU 1989 54).
-Nuovo testo giusta il n. I dell’O del 21 dic. 1988 (RU 1989 54).
-Nuovo testo giusta il n. I dell’O del 21 dic. 1988 (RU 1989 54).
-RS 311.0
-RS 210
-
-Accoglimento di minori a scopo di affiliazione e di adozione
-
-211.222.338
 
 Sezione 6. Disposizioni finali
 Art. 28
@@ -929,7 +698,7 @@ Abolizione di disposizioni cantonali
 
 l’entrata in vigore della presente ordinanza sono abrogate le disposizioni
 cantonali sulla protezione dei minorenni che vivono fuori della casa dei genitori,
-salvo diversa disposizione del diritto federale (art. 51 tit. fin. CC28).
+salvo diversa disposizione del diritto federale (art. 51 tit. fin. CC).
 
 2 Le disposizioni cantonali sull’organizzazione della protezione dei minorenni che
 
@@ -941,14 +710,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1978.
 
-28
+26
+27
 
-RS 210
+10
 
-13
-
-211.222.338
-
-14
-
-Disposizioni di complemento e d'applicazione del CC
+RS 311.0
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13
+dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
