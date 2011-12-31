@@ -1,289 +1,511 @@
 ---
 jurisdiction: "ZH"
 number: "132.1"
-title: "Gesetz über die Staatsbeiträge an die Gemeinden und über den Finanzausgleich"
+title: "Finanzausgleichsgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://zh.odat.ch/cc/132.1-067.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/132.1-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21728"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Gesetz über die Staatsbeiträge an die Gemeinden und über den Finanzausgleich (Finanzausgleichsgesetz)
+Finanzausgleichsgesetz (FAG)
 
-(vom 11. September 1966)[^1]
+(vom 12. Juli 2010)[^1][^2]
 
-# I. Die Staatsbeiträge zu bestimmten Zwecken
+Der Kantonsrat,
 
-§§ 1–7.[^2]
+nach Einsichtnahme in die Anträge des Regierungsrates vom 28. Januar 2009[^3] und der Kommission für Staat und Gemeinden vom 7. Mai 2010[^4],
 
-# II. Der Finanzausgleich
+beschliesst:
 
-###### § 8[^3] Steuerfussdisparität, Ziel
+# 1. Teil: Allgemeine Bestimmungen
 
-Mit dem Finanzausgleich sollen die Gemeindesteuerfüsse so beeinflusst werden, dass über eine Zeitspanne von zwei Jahren betrachtet mindestens 95% aller Steuerfüsse innerhalb des vom Regierungsrat festgelegten Bereichs liegen. Dieser ist so zu bestimmen, dass der obere Bereichsgrenzwert nicht mehr als das Anderthalbfache des unteren beträgt.
+###### § 1 Gegenstand
 
-## A. Der Steuerkraftausgleich
+Dieses Gesetz regelt den Finanzausgleich zwischen den politischen Gemeinden, den Schulgemeinden und dem Kanton.
 
-###### § 9 Ausgleichsfonds
+###### § 2 Ziele, Finanzierung
 
-<sup>1</sup> Der Ausgleichsfonds dient der Stärkung der Steuerkraft finanzschwacher Gemeinden durch Beiträge der finanzstarken Gemeinden.
+<sup>1</sup> Der Finanzausgleich ermöglicht den Gemeinden, die Erfüllung ihrer notwendigen Aufgaben zu finanzieren, und sorgt dafür, dass die Gemeindesteuerfüsse nicht erheblich voneinander abweichen.
 
-<sup>2</sup> Die Stadt Zürich ist am Ausgleichsfonds nicht beteiligt.
+<sup>2</sup> Er beschränkt sich auf die Verminderung jener Unterschiede in den finanziellen Verhältnissen der Gemeinden, die diese nicht beeinflussen können.
 
-<sup>3</sup> Für die Berechnungen fallen die Rechnungsgrundlagen der Stadt Zürich ausser Betracht. Dies gilt auch für die Berechnung der Kantonsmittel.[^4]
+<sup>3</sup> Er wird vom Kanton und von den finanzstarken Gemeinden sowie aus Mitteln des Strassenfonds finanziert.
 
-###### § 10 Berechtigung Grundsatz
+###### § 3 Grundsätze – a. Inhalt
 
-<sup>1</sup> Gemeinden mit einer relativen Steuerkraft unter dem Kantonsmittel erhalten Beiträge aus dem Ausgleichsfonds, welche ihre Leistungsfähigkeit dem Durchschnitt annähern sollen.[^5]
+<sup>1</sup> Der Finanzausgleich ist so ausgestaltet, dass er
 
-<sup>2</sup> In Gemeinden, die Beiträge beziehen, muss der Steuerfuss mindestens dem Kantonsmittel entsprechen.
+- a. die gesetzeskonforme, sparsame, wirtschaftliche, wirksame und nachhaltige Verwendung der Mittel, die den Gemeinden zur Erfüllung ihrer notwendigen Aufgaben zur Verfügung stehen, unterstützt,
+- b. die Gemeindeautonomie stärkt,
+- c. die Planbarkeit der Gemeindeaufgaben und deren Finanzierung verbessert,
+- d. die Voraussetzungen für einen fairen Wettbewerb unter den Gemeinden fördert,
+- e. sich an Änderungen der finanziellen Rahmenordnung, insbesondere der Verteilung von Aufgaben und Einnahmen zwischen Kanton und Gemeinden, anpasst,
+- f. der Leistungsfähigkeit der Gemeinden und dem interkantonalen Standortwettbewerb Rechnung trägt.
 
-###### § 11 Bemessung
+<sup>2</sup> Die Beiträge werden den Gemeinden grundsätzlich ohne Zweckbindung ausgerichtet; vorbehalten bleiben beim Zentrumslastenausgleich die Beiträge im Bereich Kultur gemäss § 28 Abs. 2.
 
-<sup>1</sup> Die Beiträge aus dem Ausgleichsfonds sind so zu bemessen, dass die relative Steuerkraft jeder Gemeinde mindestens 70% des Kantonsmittels beträgt. Der Regierungsrat setzt die Skala fest.[^5]
+<sup>3</sup> Die Beiträge können mit Auflagen verbunden werden.
 
-<sup>2</sup> Zur Berechnung des Beitrags wird die Differenz zwischen der Steuerkraft, die sich aus dieser Skala ergibt, und der eigenen relativen Steuerkraft mit der Einwohnerzahl der Gemeinde vervielfacht. Das Ergebnis wird mit einem Faktor vervielfacht, der dem um 10 Steuerprozente erhöhten Kantonsmittel der Gemeindesteuerfüsse entspricht.
+###### § 4 b. Sanktionen
 
-<sup>3</sup> Beiträge unter Fr. 1000 werden nicht ausgerichtet.
+<sup>1</sup> Missachtet eine Gemeinde die allgemeinen Grundsätze der Haushalts- und Rechnungsführung und beeinflusst sie damit die sie betreffenden Finanzausgleichsbeiträge, setzt ihr die Direktion eine Frist zur Behebung der Mängel an.
 
-###### § 12 Kürzung
+<sup>2</sup> Die Direktion kann die Beiträge bis zur Erfüllung allfälliger Auflagen zurückbehalten.
 
-<sup>1</sup> Die Beiträge werden gekürzt, wenn feststeht, dass die Gemeinde sie bei ordnungs- und plangemässer Haushaltführung nicht verwenden kann.
+<sup>3</sup> Können die Mängel nicht behoben werden, passt die Direktion die Beiträge entsprechend an.
 
-<sup>2</sup> Die für das Gemeindewesen zuständige Direktion[^6] kürzt die Beiträge nachträglich im Zusammenhang mit der Rechnungsprüfung durch die Bezirksräte.
+###### § 5 Verhältnis zum neuen Finanzausgleich des Bundes
 
-###### § 13 Verfahren
+Der Kanton sorgt bei den Gemeinden für einen angemessenen Lastenausgleich. Die Gemeinden haben keinen Anspruch auf Leistungen, die sich aus dem Finanzausgleich des Bundes und aus der interkantonalen Zusammenarbeit mit Lastenausgleich ergeben.
 
-<sup>1</sup> Die für das Gemeindewesen zuständige Direktion[^6] teilt den Gemeinden die voraussichtlichen Beiträge rechtzeitig zur Einstellung in die Voranschläge mit. Sie verfügt die Auszahlung bis Ende Oktober des Jahres, für welches der Beitrag bestimmt ist.
+###### § 6 Verrechenbarkeit, Bagatellbeiträge
 
-<sup>2</sup> Die Beiträge werden an die politischen Gemeinden ausbezahlt. Die Verteilung auf die politische Gemeinde und die Schulgemeinden ist Sache des Gemeinderates und der Schulpflegen. Können sie sich nicht einigen, entscheidet die für das Gemeindewesen zuständige Direktion[^6].[^4]
+<sup>1</sup> Durch dieses Gesetz begründete Forderungen zwischen dem Kanton und einer Gemeinde sind verrechenbar.
 
-###### § 14 Ablieferungspflicht Grundsatz
+<sup>2</sup> Beiträge unter Fr. 1000 werden weder ausbezahlt noch abgeschöpft.
 
-Der Ausgleichsfonds wird durch Gemeinden mit überdurchschnittlicher Steuerkraft gespeist.
+###### § 7 Teuerungsausgleich
+
+<sup>1</sup> Sieht dieses Gesetz für ein Instrument des Finanzausgleichs die Anpassung an die Teuerung vor, erfolgt sie nach dem Landesindex der Konsumentenpreise.
+
+<sup>2</sup> Massgebend ist der Indexstand am Ende des zweiten Kalenderjahres, das dem Ausgleichsjahr vorangeht. Basis ist der Indexstand am Ende des zweiten Kalenderjahres vor Inkrafttreten dieses Gesetzes.
+
+###### § 8 Begriffe
+
+In diesem Gesetz bedeuten:
+
+- a. Ausgleichsjahr: Kalenderjahr, in dem die Beiträge ausbezahlt oder bezogen werden.
+- b. Bemessungsjahr: Kalenderjahr, dessen Werte für die Bemessung der Beiträge massgebend sind.
+- c. Gesamtsteuerfuss der Gemeinde: Die Summe der Steuerfüsse der politischen Gemeinde und der Schulgemeinden. Bestehen innerhalb der gleichen Gemeinde Gruppen von Steuerzahlenden, für die verschiedene Steuerfüsse gelten, ist das mit der absoluten Steuerkraft gewogene Mittel der Steuerfüsse massgebend.
+- d. Kantonsmittel der Gesamtsteuerfüsse: Das mit der absoluten Steuerkraft gewogene Mittel der Gesamtsteuerfüsse der Gemeinden. Die Werte der Stadt Zürich werden dabei nicht berücksichtigt.
+- e. Zahl der Einwohnerinnen und Einwohner: Einwohnerbestand einer Körperschaft am Ende des Kalenderjahres.
+- f. Absolute Steuerkraft einer Gemeinde: Der auf einen Steuerfuss von 100% umgerechnete Ertrag der allgemeinen Gemeindesteuern einschliesslich der Nachsteuern.
+- g. Relative Steuerkraft einer Gemeinde: Die absolute Steuerkraft einer Gemeinde geteilt durch die Zahl der Einwohnerinnen und Einwohner.
+- h. Kantonsmittel der relativen Steuerkraft: Die Summe der absoluten Steuerkraft aller Gemeinden geteilt durch die Zahl der Einwohnerinnen und Einwohner des Kantons. Die Werte der Stadt Zürich werden dabei nicht berücksichtigt.
+- i. Steuerfussindex: Das Kantonsmittel der Gesamtsteuerfüsse im Bemessungsjahr geteilt durch das Kantonsmittel der Gesamtsteuerfüsse im zweiten der Inkraftsetzung dieses Gesetzes vorangehenden Jahr.
+
+###### § 9 Zuständigkeit und Verfahren
+
+<sup>1</sup> Der Finanzausgleich wird von der für die Gemeinden zuständigen Direktion des Regierungsrates (Direktion) durchgeführt.
+
+<sup>2</sup> Die Direktion teilt den politischen Gemeinden die voraussichtlichen Beiträge rechtzeitig zur Einstellung in die Budgets mit.
+
+<sup>3</sup> Sie zahlt die Beiträge Mitte des Ausgleichsjahres aus; vorbehalten bleiben die Zuschüsse und Abschöpfungen des Ressourcenausgleichs gemäss §§ 13 und 16 sowie die Beitragszahlungen für den individuellen Sonderlastenausgleich gemäss § 26 Abs. 4.
+
+<sup>4</sup> Zahlungen erfolgen zwischen dem Kanton und den politischen Gemeinden.
+
+# 2. Teil: Instrumente des Finanzausgleichs
+
+## 1. Abschnitt: Ressourcenausgleich
+
+### A. Allgemeine Bestimmungen
+
+###### § 10 Ziel und Instrumente
+
+<sup>1</sup> Der Ressourcenausgleich bezweckt eine Minderung der Unterschiede zwischen den Gesamtsteuerfüssen der Gemeinden. Er stellt sicher, dass die relative Steuerkraft mindestens 95% des Kantonsmittels (Ausgleichsgrenze) beträgt.
+
+<sup>2</sup> Er umfasst Ressourcenzuschüsse an finanzschwache Gemeinden und Ressourcenabschöpfungen bei finanzstarken Gemeinden.
+
+### B. Ressourcenzuschuss
+
+###### § 11 Berechtigung
+
+<sup>1</sup> Politische Gemeinden, deren relative Steuerkraft unter der Ausgleichsgrenze liegt, haben Anspruch auf Ressourcenzuschuss.
+
+<sup>2</sup> Schulgemeinden haben gegenüber den politischen Gemeinden Anspruch auf einen Anteil am Ressourcenzuschuss.
+
+###### § 12 Bemessung
+
+<sup>1</sup> Die Höhe des Ressourcenzuschusses hängt ab vom Unterschied zwischen der relativen Steuerkraft der Gemeinde und der Ausgleichsgrenze und ist proportional zur Zahl der Einwohnerinnen und Einwohner sowie zum Gesamtsteuerfuss. Massgebend ist die Formel 1 im Anhang 1 zu diesem Gesetz.
+
+<sup>2</sup> Der Anteil der Schulgemeinden bemisst sich nach dem Verhältnis des Steuerfusses der Schulgemeinde zum Gesamtsteuerfuss der Gemeinde. Umfasst eine Schulgemeinde nicht das ganze Gebiet der politischen Gemeinde, wird zusätzlich das Verhältnis der absoluten Steuerkraft der Schulgemeinde auf dem Gebiet der politischen Gemeinde zur absoluten Steuerkraft der politischen Gemeinde berücksichtigt. Massgebend ist die Formel 2 im Anhang 1 zu diesem Gesetz.
+
+<sup>3</sup> Bemessungsjahr ist das zweite dem Ausgleichsjahr vorangehende Kalenderjahr.
+
+###### § 13 Auszahlung
+
+Die Direktion zahlt den politischen Gemeinden die Zuschüsse bis Ende Oktober des Ausgleichsjahres aus.
+
+### C. Ressourcenabschöpfung
+
+###### § 14 Verpflichtung
+
+<sup>1</sup> Die Ressourcenabschöpfung erfolgt bei politischen Gemeinden, deren relative Steuerkraft das Kantonsmittel um mehr als 10% übersteigt (Abschöpfungsgrenze).
+
+<sup>2</sup> Politische Gemeinden haben gegenüber Schulgemeinden Anspruch auf Beteiligung an der Ressourcenabschöpfung.
 
 ###### § 15 Bemessung
 
-<sup>1</sup> Ablieferungspflichtig sind Gemeinden, deren relative Steuerkraft das Kantonsmittel um mehr als 15% übersteigt.
+<sup>1</sup> Die Höhe der Ressourcenabschöpfung hängt ab vom Unterschied zwischen der relativen Steuerkraft der Gemeinde und der Abschöpfungsgrenze und ist proportional zur Zahl der Einwohnerinnen und Einwohner, zum Abschöpfungssatz von 70% sowie zum Steuerfussindex. Massgebend ist die Formel 3 im Anhang 1 zu diesem Gesetz.
 
-<sup>2</sup> Zur Berechnung der Ablieferung werden nach Massgabe der relativen Steuerkraft 70–80% dieses Überhangs mit der Einwohnerzahl der Gemeinde vervielfacht. Der Regierungsrat setzt die Prozentsätze für die einzelnen Gemeinden nach Massgabe ihrer relativen Steuerkraft fest. Das Ergebnis wird mit einem Faktor vervielfacht, der 20 Steuerprozente tiefer liegt als das Kantonsmittel der Gemeindesteuerfüsse.[^5]
+<sup>2</sup> Der Anteil der Schulgemeinden bemisst sich nach dem Verhältnis des Steuerfusses der Schulgemeinde zum Gesamtsteuerfuss der Gemeinde. Umfasst eine Schulgemeinde nicht das ganze Gebiet der politischen Gemeinde, wird zusätzlich das Verhältnis der absoluten Steuerkraft der Schulgemeinde auf dem Gebiet der politischen Gemeinde zur absoluten Steuerkraft der politischen Gemeinde berücksichtigt. Massgebend ist die Formel 4 im Anhang 1 zu diesem Gesetz.
 
-###### § 16 Kürzung
+<sup>3</sup> Bemessungsjahr ist das zweite dem Ausgleichsjahr vorangehende Kalenderjahr.
 
-<sup>1</sup> Die Ablieferungen werden soweit gekürzt, als sie ein Ansteigen des Gemeindesteuerfusses auf mehr als das um 10 Steuerprozente reduzierte Kantonsmittel bewirken würden.[^5]
+###### § 16 Bezug
 
-<sup>2</sup> Gemeinden, die eine solche Kürzung verlangen, haben glaubhaft zu machen, dass ihr Voranschlag und der sich daraus ergebende Steuerfuss den Grundsätzen einer ordnungs- und plangemässen Haushaltführung entsprechen. Sie haben ihre Voranschlagsentwürfe bis spätestens Ende Oktober des Vorjahres der für das Gemeindewesen zuständigen Direktion[^6] einzureichen. In begründeten Ausnahmefällen kann die Frist erstreckt werden.
+Die Direktion bezieht die Abschöpfungen von den politischen Gemeinden jährlich bis Ende September des Ausgleichsjahres.
 
-<sup>3</sup> Die für das Gemeindewesen zuständige Direktion[^6] entscheidet über diese Kürzungen. Änderungen im Zusammenhang mit der Rechnungsprüfung bleiben vorbehalten.
+## 2. Abschnitt: Demografischer Sonderlastenausgleich
 
-###### § 17 Bezug
+###### § 17 Ziel
 
-Die für das Gemeindewesen zuständige Direktion[^6] teilt den Gemeinden die voraussichtlichen Ablieferungen rechtzeitig zur Erstellung des Voranschlags mit. Sie bezieht die Ablieferungen jährlich bis Ende September aufgrund der zu diesem Zeitpunkt bekannten Grundlagen. Sie berichtigt die Festsetzung nachträglich im Zusammenhang mit der Rechnungsprüfung durch die Bezirksräte.
+Der demografische Sonderlastenausgleich gleicht die besonderen Lasten einer politischen Gemeinde infolge eines hohen Anteils an Einwohnerinnen und Einwohnern unter 20 Jahren aus.
 
-###### § 18 Gleichgewicht des Fonds
+###### § 18 Berechtigung
 
-<sup>1</sup> Zum Ausgleich der Fondsrechnung und unter Berücksichtigung des Ziels gemäss § 8 kann der Kantonsrat die Höhe der Beiträge und Ablieferungen durch Änderung der in den §§ 11 Abs. 2 und 15 Abs. 2 genannten Faktoren aufeinander abstimmen.[^7]
+<sup>1</sup> Anspruchsberechtigt sind politische Gemeinden, in denen der Anteil der Einwohnerinnen und Einwohner unter 20 Jahren an der Gesamtzahl der Einwohnerinnen und Einwohner der Gemeinde den entsprechenden Anteil im Kanton um das 1,1-Fache übersteigt (Anspruchsgrenze). Die Werte der Stadt Zürich werden nicht berücksichtigt.
 
-<sup>2</sup> Der Regierungsrat kann nötigenfalls kurzfristige Massnahmen treffen.
+<sup>2</sup> Gemeinden, deren Gesamtsteuerfuss das 0,75-Fache des Kantonsmittels oder weniger beträgt, haben keinen Anspruch.
 
-## B. Die Investitionsbeiträge
+<sup>3</sup> Schulgemeinden haben gegenüber den politischen Gemeinden Anspruch auf Beteiligung an den Ausgleichszahlungen.
 
-###### § 19 Investitionsfonds
+###### § 19 Bemessung
 
-Der Investitionsfonds dient der Verminderung von Investitionslasten der Gemeinden durch Beiträge des Staates.
+<sup>1</sup> Politische Gemeinden erhalten für die Zahl der Einwohnerinnen und Einwohner unter 20 Jahren, die über der Anspruchsgrenze nach § 18 Abs. 1 liegt, eine Pauschale von Fr. 12 000. Diese passt sich jährlich der Teuerung an.
 
-###### § 20[^5] Berechtigung
+<sup>2</sup> Politische Gemeinden mit einem Gesamtsteuerfuss gleich oder grösser als das 1,3-Fache des Kantonsmittels erhalten den vollen Beitrag gemäss Formel 5a im Anhang 1 zu diesem Gesetz.
 
-Gemeinden, welche wesentliche Investitionen tätigen oder getätigt haben und dadurch finanziell unverhältnismässig stark belastet werden, erhalten Beiträge aus dem Investitionsfonds, wenn sie
+<sup>3</sup> Politische Gemeinden mit einem Gesamtsteuerfuss kleiner als das 1,3-Fache, aber grösser als das 0,75-Fache des Kantonsmittels erhalten einen linear gekürzten Beitrag gemäss Formel 5b im Anhang 1 zu diesem Gesetz.
 
-- a. Steuerkraft- oder Steuerfussausgleich beziehen oder ohne die Investitionsbeiträge Steuerfussausgleich beziehen müssten oder
-- b. einen Steuerfuss beziehen, welcher das Kantonsmittel um mehr als 5% übersteigt, oder
-- c. durch ihre Investitionslasten andern Gemeinden Dienste leisten, ohne dafür finanziell vollständig entschädigt zu werden.
+<sup>4</sup> Die politische Gemeinde beteiligt die Schulgemeinden am demografischen Sonderlastenausgleich gemäss dem Verhältnis der Zahl der Schülerinnen und Schüler der Schulgemeinde zur Zahl der Personen unter 20 Jahren der politischen Gemeinde. Massgebend ist die Formel 5c im Anhang 1 zu diesem Gesetz.
 
-###### § 21 Verwendung
+<sup>5</sup> Bemessungsjahr ist das zweite dem Ausgleichsjahr vorangehende Kalenderjahr.
 
-<sup>1</sup> Langfristig ist mindestens die Hälfte der Beiträge für die Bezugsgruppe gemäss § 20 lit. a zu verwenden. Planungs- und Entwicklungskonzepten ist Rechnung zu tragen.
+## 3. Abschnitt: Geografisch-topografischer Sonderlastenausgleich
 
-<sup>2</sup> An Betriebskosten werden keine Beiträge ausgerichtet.
+###### § 20 Ziel
 
-###### § 22 Gesuch
+Der geografisch-topografische Sonderlastenausgleich gleicht die besonderen Lasten einer politischen Gemeinde infolge ihrer geringen Bevölkerungsdichte und ihrer schwierigen topografischen Verhältnisse aus.
 
-Beitragsgesuche für bevorstehende Investitionen sollen vor Gesuch der Kreditbewilligung durch die Gemeinde bei der für das Gemeindewesen zuständigen Direktion[^6] eingereicht werden.
+###### § 21 Berechtigung
 
-###### § 23 Zuständigkeit
+<sup>1</sup> Anspruchsberechtigt sind politische Gemeinden,
 
-Der Regierungsrat bewilligt Beiträge bis Fr. 2 000 000; über höhere Beiträge entscheidet endgültig der Kantonsrat.
+- a. deren Bevölkerungsdichte weniger als 150 Personen pro Quadratkilometer beträgt oder
+- b. bei denen mehr als 15% des Gemeindegebiets eine Hangneigung von über 35% aufweisen (Steigungsindex).
 
-###### § 24[^2]
+<sup>2</sup> Gemeinden, deren Gesamtsteuerfuss das 0,75-Fache des Kantonsmittels oder weniger beträgt, haben keinen Anspruch.
 
-###### § 25 Finanzierung
+###### § 22 Bemessung
 
-<sup>1</sup> Der Staat speist den Investitionsfonds.
+<sup>1</sup> Die Beitragshöhe ist direkt proportional zum Steigungsindex und zur Einwohnerzahl der Gemeinde und umgekehrt proportional zu ihrer Bevölkerungsdichte. Der Beitrag passt sich jährlich der Teuerung an.
 
-<sup>2</sup> Der Kantonsrat beschliesst bei der Festsetzung des Voranschlags über die jährliche Einlage.
+<sup>2</sup> Politische Gemeinden mit einem Gesamtsteuerfuss gleich oder grösser als das 1,3-Fache des Kantonsmittels erhalten den vollen Beitrag gemäss der Formel 6a im Anhang 1 zu diesem Gesetz.
 
-## C. Der Steuerfussausgleich
+<sup>3</sup> Politische Gemeinden mit einem Gesamtsteuerfuss kleiner als das 1,3-Fache, aber grösser als das 0,75-Fache des Kantonsmittels erhalten einen linear gekürzten Beitrag gemäss der Formel 6b im Anhang 1 zu diesem Gesetz.
 
-###### § 26 Berechtigung
+<sup>4</sup> Bemessungsjahr ist das zweite dem Ausgleichsjahr vorangehende Kalenderjahr.
 
-<sup>1</sup> Politische Gemeinden und Schulgemeinden, die trotz der Beiträge aus dem Ausgleichsfonds und dem Investitionsfonds zum Ausgleich ihres Haushalts Steuern erheben müssten, die mehr als 5 Steuerprozente über dem Kantonsmittel liegen, erhalten vom Staat einen Steuerfussausgleich.
+## 4. Abschnitt: Individueller Sonderlastenausgleich
 
-<sup>2</sup> Die Stadt Zürich ist am Steuerfussausgleich nicht beteiligt.
+###### § 23 Ziel
 
-<sup>3</sup> Für die Berechnungen fallen die Rechnungsgrundlagen der Stadt Zürich ausser Betracht. Dies gilt auch für die Berechnung der Kantonsmittel.[^4]
+Der individuelle Sonderlastenausgleich gleicht besondere Lasten einer politischen Gemeinde aus, die
 
-###### § 27 Bemessung
+- a. von ihr nicht beeinflusst werden können und
+- b. weder vom demografischen Sonderlastenausgleich noch vom geografisch-topografischen Sonderlastenausgleich abgegolten werden.
 
-<sup>1</sup> Dieser Ausgleich beträgt die Hälfte der Differenz zwischen dem erforderlichen Betrag und dem Steuerertrag, der sich bei einem Steuerfuss ergäbe, der 5 Steuerprozente über dem Kantonsmittel liegt.
+###### § 24 Berechtigung
 
-<sup>2</sup> Übersteigt der Steuerfuss das Kantonsmittel dennoch um mehr als 10 Steuerprozente, wird der volle Überhang vergütet.
+<sup>1</sup> Anspruchsberechtigt sind politische Gemeinden, die im Ausgleichsjahr einen Gesamtsteuerfuss festsetzen müssen, der über dem Ausgleichssteuerfuss liegt.
 
-<sup>3</sup> Vorbehalten bleiben die §§ 28 und 29.
+<sup>2</sup> Der Ausgleichssteuerfuss entspricht dem 1,3-Fachen des Kantonsmittels der Gesamtsteuerfüsse des zweiten dem Ausgleichsjahr vorangehenden Kalenderjahres.
 
-<sup>4</sup> Beiträge unter Fr. 1000 werden nicht ausgerichtet.
+<sup>3</sup> Die Städte Zürich und Winterthur haben keinen Anspruch auf individuellen Sonderlastenausgleich.
 
-###### § 28 Kürzung; Sistierung
+###### § 25 Bemessung
 
-<sup>1</sup> Ausgaben und der Verzicht auf Einnahmen, welche den Grundsätzen einer ordnungs- und plangemässen Haushaltführung widersprechen, werden nicht anerkannt.
+<sup>1</sup> Ausgeglichen werden die Lasten gemäss § 23, soweit sie zu Aufwendungen führen, die über der Ausgleichsgrenze liegen.
 
-<sup>2</sup> Die für das Gemeindewesen zuständige Direktion[^6] setzt der Gemeinde Frist zur Behebung von Mängeln und kann die Beiträge bis zur Erfüllung allfälliger Auflagen zurückbehalten. Ist dies nicht möglich, kürzt sie die Beiträge entsprechend.
+<sup>2</sup> Über der Ausgleichsgrenze liegt jener Teil der Aufwendungen einer Gemeinde, den sie mit dem Ausgleichssteuerfuss nach § 24 Abs. 2 nicht decken könnte.
 
-<sup>3</sup> Zur Brechung von Spitzenbelastungen kann die für das Gemeindewesen zuständige Direktion[^6] deren Verteilung auf mehrere Jahre verfügen, falls dies wirtschaftlich sinnvoll ist.
+<sup>3</sup> Bemessungsjahr ist das Ausgleichsjahr.
 
-###### § 29 Ausnahmen
+###### § 26 Verfahren
 
-Die Gemeinde kann beschliessen, dass nicht ausgleichsberechtigte Ausgaben gleichwohl getätigt werden. Sie kann dementsprechend ihren Steuerfuss über das in § 27 vorgesehene Mass erhöhen. Die durch solche Beschlüsse verursachten Steuerfusserhöhungen werden jedoch während der Tilgungsdauer der Aufwendungen für den Steuerfussausgleich nicht anerkannt.
+<sup>1</sup> Politische Gemeinden, die Beiträge aus dem individuellen Sonderlastenausgleich beantragen, haben die besonderen Lasten im Einzelnen zu beziffern und nachzuweisen. Sie reichen alle zur Prüfung erforderlichen Unterlagen mit den Budgetentwürfen bis spätestens Ende August des Vorjahres zum Ausgleichsjahr der Direktion ein.
 
-###### § 30 Gesuch
+<sup>2</sup> Die Direktion legt die Höhe des Beitrags provisorisch fest und zahlt ihn der Gemeinde aus.
 
-Gemeinden, die den Steuerfussausgleich beanspruchen, haben ihre Voranschlagsentwürfe bis spätestens Ende Oktober des Vorjahres der für das Gemeindewesen zuständigen Direktion[^6] zu unterbreiten. In begründeten Fällen kann die Frist erstreckt werden.
+<sup>3</sup> Die endgültige Festlegung des Beitrags erfolgt nach der Prüfung der Gemeinderechnung. Die Direktion unterbreitet den Vorschlag für die Festlegung dem Fachbeirat zur Stellungnahme.
 
-###### § 31 Zuständigkeit
+<sup>4</sup> Auszahlungen und Rückzahlungen gemäss Abs. 3 erfolgen 30 Tage nach Eintritt der Rechtskraft der entsprechenden Verfügung.
 
-<sup>1</sup> Die für das Gemeindewesen zuständige Direktion[^6] bestimmt die Beiträge jährlich aufgrund der Voranschläge und der Vorjahresrechnungen.
+<sup>5</sup> Für ausserordentliche Ereignisse während des Ausgleichsjahres können Beiträge bis Ende März des dem Ausgleichsjahr folgenden Jahres geltend gemacht werden.
 
-<sup>2</sup> Sie wird bei der Prüfung von Aufwendungen, für welche zweckgebundene Staatsbeiträge ausgerichtet werden, von der zuständigen Direktion des Regierungsrates unterstützt.
+###### § 27 Fachbeirat
 
-###### § 32 Kürzung und Rückerstattung
+<sup>1</sup> Der Fachbeirat berät die Direktion beim Vollzug des individuellen Sonderlastenausgleichs.
 
-Die für das Gemeindewesen zuständige Direktion[^6] verlangt nicht beanspruchte Beiträge im Zusammenhang mit der Rechnungsprüfung durch die Bezirksräte zurück.
+<sup>2</sup> Der Regierungsrat wählt je zwei Vertreterinnen oder Vertreter des Kantons und der Gemeinden.
 
-###### § 33 Finanzierung
+<sup>3</sup> Die Vertreterinnen und Vertreter wählen eine aussenstehende, unabhängige Fachperson als Vorsitzende oder Vorsitzenden des Beirats.
 
-Der Kantonsrat bewilligt bei der Festsetzung des Voranschlags den für den Steuerfussausgleich erforderlichen Kredit.
+<sup>4</sup> Soweit die besonderen Lasten der Gemeinden die Aufgabenbereiche weiterer Direktionen des Regierungsrates betreffen, sind diese zur Stellungnahme einzuladen.
 
-## D. Weitere Bestimmungen
+## 5. Abschnitt: Zentrumslastenausgleich der Städte Zürich und Winterthur
 
-###### § 33a[^8] Beiträge für Kunstinstitute
+###### § 28 Ziel und Ausgestaltung
 
-<sup>1</sup> Von den eingegangenen Beiträgen gemäss §§ 15 und 16 werden höchstens 10% an die Städte Zürich und Winterthur für die grossen Kunstinstitute überwiesen.
+<sup>1</sup> Der Zentrumslastenausgleich bezweckt eine angemessene, pauschale Abgeltung der besonderen Lasten und der besonderen Leistungen der Städte Zürich und Winterthur.
 
-<sup>2</sup> Der Regierungsrat setzt den Prozentsatz fest und bezeichnet die Kunstinstitute, für welche Beiträge ausgerichtet werden. Er kann die Beitragsleistung mit Auflagen verbinden.
+<sup>2</sup> Er erfolgt in Form eines nicht zweckgebundenen allgemeinen Beitrags und eines zweckgebundenen Beitrags für den Bereich der Kultur, dessen Höhe einem Prozentsatz des gesamten Beitrags entspricht.
 
-<sup>3</sup> Die Verteilung unter den beiden Städten soll im wesentlichen dem Verhältnis der Summe entsprechen, welche sie für diese Institute gestützt auf das Gesetz über die Förderung des kulturellen Lebens erhalten.
+###### § 29 Bemessung – a. Zürich
 
-###### § 34 Begrenzung der staatlichen Leistungen
+<sup>1</sup> Der Zentrumslastenausgleich für die Stadt Zürich beträgt 412,2 Mio. Franken. Er passt sich der Teuerung an.
 
-Die Aufwendungen des Staates für den Investitionsfonds und den Steuerfussausgleich sollen sich in der Regel insgesamt in der Grössenordnung von 2% des Staatssteuereingangs halten; sie dürfen 4% nicht übersteigen.
+<sup>2</sup> Der zweckgebundene Kulturanteil beträgt 10,7%.
 
-###### § 35[^9]
+###### § 30 b. Winterthur
 
-## II. <sup>bis</sup> Lastenausgleich für die Stadt Zürich[^10]
+<sup>1</sup> Der Zentrumslastenausgleich für die Stadt Winterthur beträgt 86 Mio. Franken. Er passt sich der Teuerung an.
 
-###### § 35a[^10] Allgemeines
+<sup>2</sup> Der zweckgebundene Kulturanteil beträgt 6,9%.
 
-An die Sonderlasten der Stadt Zürich in den Bereichen der Polizei, der Kultur und der Sozialhilfe werden jährlich pauschale Beiträge ausgerichtet.
+# 3. Teil: Schluss- und Übergangsbestimmungen
 
-###### § 35b[^10] Polizeibereich
+###### § 31 Wirksamkeitsbericht
 
-<sup>1</sup> Der Staat leistet an die Sonderlasten im Bereich der Ortspolizei einen Beitrag. Er wird so bemessen, dass der massgebliche Nettoaufwand in der Stadt Zürich pro Einwohner 200% des entsprechenden Nettoaufwandes in den übrigen Gemeinden nicht übersteigt. Der massgebliche Nettoaufwand ist die Summe von Staats- und Gemeindeaufwand.
+<sup>1</sup> Der Regierungsrat legt dem Kantonsrat mindestens alle vier Jahre einen Bericht über den Vollzug und die Wirksamkeit dieses Gesetzes vor.
 
-<sup>2</sup> Im Gemeindeaufwand der Stadt Zürich werden nur diejenigen Aufwendungen angerechnet, welche für die wirksame, wirtschaftliche und sparsame Aufgabenerfüllung erforderlich sind und die Ansätze des Staates für gleichartige Aufwendungen nicht überschreiten. Aufwendungen für polizeiliche Aufgaben ausserhalb der Ortspolizei, insbesondere der Kriminal- und Seepolizei, werden nicht berücksichtigt. Die Grundlage der Berechnung bilden die Daten des letztbekannten Rechnungsjahres.
+<sup>2</sup> Der Bericht gibt Aufschluss über
 
-<sup>3</sup> Der Regierungsrat setzt die Beitragshöhe jeweils für drei Jahre fest.
+- a. die Erreichung der Ziele des Finanzausgleichs in der vergangenen Periode,
+- b. die Veränderungen in der Verteilung der öffentlichen Aufgaben zwischen Kanton und Gemeinden sowie die sich daraus ergebenden Auswirkungen auf den Handlungsspielraum und die Finanzen der Gemeinden,
+- c. die Entwicklung der Ressourcen der Gemeinden und ihrer Belastung durch die Erfüllung der notwendigen Aufgaben.
 
-###### § 35c[^10] Kulturbereich
+<sup>3</sup> Haben sich die Ressourcenunterschiede oder die Belastung der Gemeinden wesentlich verändert, so beantragt der Regierungsrat dem Kantonsrat eine Revision des Gesetzes, die den neuen Verhältnissen Rechnung trägt.
 
-<sup>1</sup> Der Staat leistet an die Sonderlasten im Bereich der Kultur einen Beitrag. Er wird so bemessen, dass der Nettoaufwand in der Stadt Zürich pro Einwohner 300% des entsprechenden Nettoaufwandes in den übrigen Gemeinden nicht übersteigt. Der Regierungsrat bezeichnet die Kulturinstitute, für welche die Beiträge ausgerichtet werden. Die Beitragsleistung wird mit Auflagen verbunden.
+###### § 32 Aufhebung bisherigen Rechts
 
-<sup>2</sup> Die Grundlage der Berechnung bilden die Daten des letztbekannten Rechnungsjahres. Der Regierungsrat setzt die Beitragshöhe jeweils für drei Jahre fest.
+Das Gesetz über die Staatsbeiträge an die Gemeinden und über den Finanzausgleich vom 11. September 1966 wird aufgehoben.
 
-###### § 35d[^10] Sozialhilfe
+###### § 33 Änderung bisherigen Rechts
 
-<sup>1</sup> Der Staat leistet an die Sonderlasten der gesetzlichen wirtschaftlichen Hilfe einen Beitrag. Er wird so bemessen, dass der Nettoaufwand in der Stadt Zürich pro Einwohner 230% der Bemessungsgrundlage nicht übersteigt. Bemessungsgrundlage bildet der für die Ausrichtung der Staatsbeiträge massgebende Nettoaufwand pro Einwohner der übrigen Gemeinden.
+Das bisherige Recht wird gemäss Anhang 2 geändert.
 
-<sup>2</sup> Im Aufwand der Stadt Zürich werden nur diejenigen Aufwendungen angerechnet, welche für die wirksame, wirtschaftliche und sparsame Aufgabenerfüllung erforderlich sind.
+###### § 34 Bemessung der Steuerkraft im Jahr des Inkrafttretens
 
-<sup>3</sup> Die Grundlage der Berechnung bilden die Daten des letztbekannten Rechnungsjahres. Der Regierungsrat setzt die Beitragshöhe jeweils für drei Jahre fest.
+<sup>1</sup> Im Jahr des Inkrafttretens des neuen Gesetzes (Ausgleichsjahr) bemisst sich die Steuerkraft gemäss § 8 lit. f–h nach dem Durchschnitt des vierten, dritten und zweiten Kalenderjahres, die dem Ausgleichsjahr vorangehen.
 
-###### § 35e[^10] Kürzung, Sistierung
+<sup>2</sup> Die Werte des vierten und dritten Kalenderjahres gemäss Abs. 1 werden nach dem Landesindex der Konsumentenpreise auf das zweite dem Ausgleichsjahr vorangehende Kalenderjahr hochgerechnet.
 
-Weist der Voranschlagsentwurf Ausgaben oder den Verzicht auf Einnahmen auf, welche den Grundsätzen einer ordnungs- und plangemässen Haushaltführung widersprechen, setzt die zuständige Direktion Frist zur Behebung der Mängel. Sie kann die Beiträge bis zur Erfüllung allfälliger Auflagen zurückbehalten. Werden die Mängel nicht behoben, kürzt sie die Beiträge entsprechend.
+<sup>3</sup> Die Nachsteuern gemäss § 8 lit. f werden nicht einbezogen.
 
-# III. Begriffsumschreibungen
+###### § 35 Übergangsausgleich – a. Ziel
 
-###### § 36 Einwohner
+<sup>1</sup> Der Übergangsausgleich erleichtert Gemeinden mit besonders hoher Steuerbelastung den Übergang vom bisherigen zum neuen Finanzausgleichsgesetz und verschafft ihnen ausreichend Zeit für die erforderlichen Anpassungen.
 
-Als Einwohnerzahl einer Gemeinde gilt der Bestand am Ende des Vorjahres.
+<sup>2</sup> Der Übergangsausgleich wird während sechs Jahren ab Inkrafttreten dieses Gesetzes ausgerichtet.
 
-###### § 37 Gemeindesteuerfuss
+###### § 36 b. Berechtigung
 
-<sup>1</sup> Als Steuerfuss einer Gemeinde gilt die Summe der für alle Gemeindegüter mit Ausnahme der Kirchen- und Zivilgemeindegüter bezogenen Prozente der einfachen Staatssteuer des letzten Jahres, dessen Ergebnisse bekannt sind.[^4]
+<sup>1</sup> Anspruch auf Übergangsausgleich haben politische Gemeinden, die trotz der Beiträge aus den übrigen Instrumenten dieses Gesetzes zum Ausgleich ihres Haushalts einen Gesamtsteuerfuss erheben müssten, der über dem massgebenden Gesamtsteuerfuss gemäss Abs. 2 und 3 liegt (Steuerfussüberhang).
 
-<sup>2</sup> Bestehen innerhalb der gleichen Gemeinde Gruppen von Steuerzahlern mit verschiedenen Steuerfüssen, gilt das mit der absoluten Steuerkraft gewogene Mittel der Steuerfüsse.
+<sup>2</sup> Der massgebende Gesamtsteuerfuss entspricht im Jahr des Inkrafttretens dieses Gesetzes und im Folgejahr dem Höchststeuerfuss, wie er im letzten Geltungsjahr des Finanzausgleichsgesetzes vom 11. September 1966[^5] gemäss § 27 Abs. 2 bestimmt worden ist.
 
-###### § 38[^5] Kantonsmittel der Gemeindesteuerfüsse
+<sup>3</sup> Für die weiteren Jahre wird der massgebende Gesamtsteuerfuss wie folgt festgesetzt:
 
-Als Kantonsmittel der Gemeindesteuerfüsse gilt das mit der Zahl der Personalsteuerpflichtigen gewogene Mittel der Gemeindesteuerfüsse. Der Regierungsrat entscheidet, wieweit die zugesicherten Steuerfussausgleichsbeiträge aufgerechnet werden.
+- a. ab Beginn des dritten Jahres auf das um den Faktor 1,25 erhöhte Kantonsmittel der Gesamtsteuerfüsse,
+- b. ab Beginn des fünften Jahres auf das um den Faktor 1,35 erhöhte Kantonsmittel der Gesamtsteuerfüsse.
 
-###### § 39 Steuerkraft der Gemeinde
+<sup>4</sup> Massgebend für das Kantonsmittel ist das zweite dem Ausgleichsjahr vorangehende Kalenderjahr.
 
-<sup>1</sup> Als absolute Steuerkraft einer Gemeinde gilt der auf einen Steuerfuss von 100% umgerechnete Ertrag der allgemeinen Gemeindesteuern des letzten Jahres, dessen Ergebnisse bekannt sind.
+<sup>5</sup> Die Städte Zürich und Winterthur haben keinen Anspruch auf Übergangsausgleich.
 
-<sup>2</sup> Zur Berechnung der relativen Steuerkraft wird die absolute Steuerkraft durch die Zahl der Einwohner der Gemeinde geteilt.
+###### § 37 c. Bemessung
 
-<sup>3</sup> Die berichtigte relative Steuerkraft ist die relative Steuerkraft gemäss Abs. 2, vermehrt um den auf 100 Steuerprozent und pro Einwohner umgerechneten Ertrag des Steuerkraftausgleichs oder vermindert um den auf 100 Steuerprozent und pro Einwohner umgerechneten, abgelieferten Steuerkraftausgleich.[^11]
+<sup>1</sup> Es wird der volle Steuerfussüberhang ausgeglichen.
 
-###### § 40 Kantonsmittel der relativen Steuerkraft
+<sup>2</sup> Die Gemeinde hat zumutbare, eigene Anstrengungen zu unternehmen, um die gegenwärtige und künftige Steuerbelastung zu senken; dazu gehören insbesondere die Zusammenarbeit oder Vereinigung mit anderen Gemeinden.
 
-Als Kantonsmittel der relativen Steuerkraft gilt die absolute Steuerkraft des Kantons geteilt durch dessen Einwohnerzahl.
+<sup>3</sup> Bei Ausgaben und dem Verzicht auf Einnahmen, welche Abs. 2 oder den Grundsätzen gemäss § 3 widersprechen, gelangt § 4 zur Anwendung.
 
-# IV. Schlussbestimmungen
+<sup>4</sup> Bemessungsjahr ist das Ausgleichsjahr.
 
-###### § 41 Abänderung von Gesetzen
+###### § 38 d. Verfahren
 
-Mit dem Inkrafttreten dieses Gesetzes werden nachstehende Gesetze wie folgt abgeändert: . . .[^12]
+Das Verfahren für Gemeinden, die Beiträge aus dem Übergangsausgleich beanspruchen, richtet sich sinngemäss nach § 26 Abs. 1–4, jedoch ohne Beteiligung des Fachbeirates und ohne Nachzahlung.
 
-###### § 41a[^11] Vollzug
+###### § 39 Bisherige Fonds – a. Investitionsfonds
 
-Der Regierungsrat erlässt die näheren Bestimmungen für die Berechnung.
+<sup>1</sup> Der Investitionsfonds nach § 19 des Finanzausgleichsgesetzes vom 11. September 1966[^5] wird im Jahr des Inkrafttretens dieses Gesetzes aufgehoben.
 
-###### § 42 Inkrafttreten
+<sup>2</sup> Zahlungen bereits zugesicherter Beiträge werden im Jahr der Auszahlung der Staatsrechnung belastet.
 
-Dieses Gesetz tritt nach der Annahme durch die Stimmberechtigten und nach der amtlichen Veröffentlichung des kantonsrätlichen Erwahrungsbeschlusses auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft.
+###### § 40 b. Ausgleichsfonds
 
-# Art. II: Übergangsbestimmungen der Änderung vom 7. Februar 1999
+Die Mittel des Ausgleichsfonds nach § 9 des Finanzausgleichsgesetzes vom 11. September 1966[^5] werden zur Finanzierung des Übergangsausgleichs eingesetzt.
 
-(OS 55, 180)[^10]
+###### § 41 Verzicht auf Kürzungen beim Steuerkraftausgleich
 
-*Übergangsbestimmungen*
+Nach Inkrafttreten dieses Gesetzes wird auf die Kürzung und Rückforderungen von Beiträgen des Steuerkraftausgleichs gemäss §§ 9–18 des Finanzausgleichsgesetzes vom 11. September 1966[^5] verzichtet.
 
-<sup>1</sup> Bis zu einer Einigung von Stadt und Kanton Zürich über die Aufgabenverteilung im Polizeibereich, längstens jedoch bis zum 31. Dezember 2000, wird an die Aufwendungen der Stadt Zürich für die Kriminalpolizei ein pauschaler Beitrag von 47,5 Mio. Franken ausgerichtet.
+# Anhang 1
 
-<sup>2</sup> Die Beiträge an die Sonderlasten der gesetzlichen wirtschaftlichen Hilfe werden bis zur Ablösung des Finanzausgleichsgesetzes durch ein neues Gesetz ausgerichtet.[^13]
+# Formel 1: Ressourcenzuschuss an politische Gemeinden (§§ 10–13)
 
-[^1]: OS 42, 459 und GS I, 99.
-[^2]: Aufgehoben durch Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
-[^3]: Eingefügt durch G vom 10. Mai 2004 (OS 59, 261). In Kraft seit 1. Januar 2005 (OS 59, 361).
-[^4]: Fassung gemäss Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
-[^5]: Fassung gemäss G über Aufgabenteilung und Lastenausgleich vom 2. Dezember 1984 (OS 49, 228). In Kraft gesetzt auf den 1. Januar 1986 (OS 49, 404).
-[^6]: Fassung gemäss G vom 15. März 1998 (OS 54, 517). In Kraft seit 1. August 1998 (OS 54, 624).
-[^7]: Fassung gemäss G vom 10. Mai 2004 (OS 59, 261). In Kraft seit 1. Januar 2005 (OS 59, 361).
-[^8]: Eingefügt durch G über Aufgabenteilung und Lastenausgleich vom 2. Dezember 1984 (OS 49, 228). In Kraft gesetzt auf den 1. Januar 1986 (OS 49, 404).
-[^9]: Aufgehoben durch Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
-[^10]: Eingefügt durch G vom 7. Februar 1999 (OS 55, 180). In Kraft seit 1. Januar 1999.
-[^11]: Eingefügt durch Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
-[^12]: Text siehe OS 42, 467ff.
-[^13]: Fassung gemäss G vom 14. September 2009 (OS 64, 712; ABl 2009, 311). In Kraft seit 1. Januar 2009.
+Der Ressourcenzuschuss Z an eine politische Gemeinde i beträgt im Ausgleichsjahr t:
+
+Zi;t = (SKRKM;t–2 × 95% – SKRi;t–2) × Ei;t–2 × GSFi;t–2
+
+# Legende
+
+| E<sub>i;t–2</sub> | Zahl der Einwohnerinnen und Einwohner der politischen Gemeinde i im Bemessungsjahr t–2 (§ 8 lit. b und e) |
+|---|---|
+| SKR<sub>i;t–2</sub> | Relative Steuerkraft der ausgleichsberechtigten politischen Gemeinde i im Bemessungsjahr t–2 (§ 8 lit. b und g) |
+| SKR<sub>KM;t–2</sub> | Kantonsmittel der relativen Steuerkraft im Bemessungsjahr t–2 (§ 8 lit. b und h) |
+| GSF<sub>i;t–2</sub> | Gesamtsteuerfuss der politischen Gemeinde i im Bemessungsjahr t–2 (§ 8 lit. b und c) |
+
+# Formel 2: Anteil von Schulgemeinden am Ressourcenzuschuss (§§ 11 Abs. 2 und 12 Abs. 2)
+
+Der Anteil einer Schulgemeinde u am Ressourcenzuschuss Z einer politischen Gemeinde i beträgt im Ausgleichsjahr t: Z<sub>u;t</sub>
+
+= Z<sub>i;t</sub>
+
+× (SF<sub>u;t–2</sub>
+
+/ GSF<sub>i;t–2</sub> ) × (SKA<sub>u;t–2</sub>
+
+/ SKA<sub>i;t–2</sub>)
+
+# Legende
+
+| SKA<sub>i;t–2</sub> | Absolute Steuerkraft der politischen Gemeinde i im Bemessungsjahr t–2 (§ 8 lit. b und f) |
+|---|---|
+| SKA<sub>u;t–2</sub> | Absolute Steuerkraft der Schulgemeinde u auf dem Gebiet der politischen Gemeinde i im Bemessungsjahr t–2 (§ 8 lit. b und f) |
+| GSF<sub>i;t–2</sub> | Gesamtsteuerfuss der politischen Gemeinde i im Bemessungsjahr t–2 (§ 8 lit. b und c) |
+| SF<sub>u;t–2</sub> | Steuerfuss der Schulgemeinde u im Bemessungsjahr t–2 (§ 8 lit. b) |
+| Z<sub>i;t</sub> | Ressourcenzuschuss an die politische Gemeinde i im Ausgleichsjahr t (§ 8 lit. a) |
+
+# Formel 3: Ressourcenabschöpfung bei politischen Gemeinden (§§ 14–16)
+
+Die Ressourcenabschöpfung A bei einer politischen Gemeinde i beträgt im Ausgleichsjahr t:
+
+A<sub>i;t</sub>
+
+= (SKR<sub>i;t–2</sub>
+
+- SKR <sub>KM;t–2</sub> × 110%) × 70% × E<sub>i;t–2</sub> × (GSF<sub>KM;t–2</sub> / GSF<sub>KM;-2</sub>)
+
+# Legende
+
+| E<sub>i;t–2</sub> | Zahl der Einwohnerinnen und Einwohner der politischen Gemeinde i im Bemessungsjahr t–2 (§ 8 lit. b und e) |
+|---|---|
+| SKR<sub>i;t–2</sub> | Relative Steuerkraft der ausgleichspflichtigen politischen Gemeinde i im Bemessungsjahr t–2 (§ 8 lit. b und g) |
+| SKR<sub>KM;t–2</sub> | Kantonsmittel der relativen Steuerkraft im Bemessungsjahr t–2 (§ 8 lit. b und h) |
+| GSF<sub>KM;t–2</sub> | Kantonsmittel der Gesamtsteuerfüsse im Bemessungsjahr t–2 (§ 8 lit. b, d und i) |
+| GSF<sub>KM;–2</sub> | Kantonsmittel der Gesamtsteuerfüsse im zweiten der Inkraftsetzung dieses Gesetzes vorangehenden Jahr (§ 8 lit. d und i) |
+
+# Formel 4: Anteil von Schulgemeinden an der Ressourcenabschöpfung (§§ 14 Abs. 2 und 15 Abs. 2)
+
+Der Anteil einer Schulgemeinde u an der Ressourcenabschöpfung A einer politischen Gemeinde i beträgt im Ausgleichsjahr t:
+
+Au;t = Ai;t × (SFu;t–2 / GSFi;t–2 ) × (SKAu;t–2 / SKAi;t–2)
+
+# Legende
+
+| A<sub>i;t</sub> | Ressourcenabschöpfung bei der politischen Gemeinde i im Ausgleichsjahr t (§ 8 lit. a) |
+|---|---|
+| SKA<sub>i;t–2</sub> | Absolute Steuerkraft der politischen Gemeinde i im Bemessungsjahr t–2 (§ 8 lit. b und f) |
+| SKA<sub>u;t–2</sub> | Absolute Steuerkraft der Schulgemeinde u auf dem Gebiet der politischen Gemeinde i im Bemessungsjahr t–2 (§ 8 lit. b und f) |
+| GSF<sub>i;t–2</sub> | Gesamtsteuerfuss der politischen Gemeinde i im Bemessungsjahr t–2 (§ 8 lit. b und c) |
+| SF<sub>u;t–2</sub> | Steuerfuss der Schulgemeinde u im Bemessungsjahr t–2 ( § 8 lit. b) |
+
+# Formeln 5a, 5b und 5c: Demografischer Sonderlastenausgleich (§§ 17–19) Formel 5a:
+
+Der volle Beitrag B<sub>v</sub> des demografischen Sonderlastenausgleichs an eine politische Gemeinde i beträgt im Ausgleichsjahr t:
+
+Bvi;t = [(P–20i;t–2 / Ei;t–2) – (P–20K;t–2 / EK;t–2) × 110%] × Ei;t–2 × PP0 × (It–2 / I–2)
+
+# Formel 5b:
+
+Der gekürzte Beitrag B<sub>g</sub> des demografischen Sonderlastenausgleichs an eine politische Gemeinde i beträgt im Ausgleichsjahr t:
+
+B<sub>gi;t</sub>
+
+= Bvi;t – Bvi;t × (GSFKM,t–2 × 1,3 – GSFi,t–2) / GSFKM,t–2 × 0,55
+
+# Formel 5c:
+
+Der Anteil der Schulgemeinde B<sub>Au</sub> am Beitrag des demografischen Sonderlastenausgleichs an die politische Gemeinde i beträgt im Ausgleichsjahr t:
+
+BAu;t = Bi;t × (Su;t–2 / P–20i;t–2)
+
+# Legende
+
+| B<sub>i;t</sub> | Beitrag an die politische Gemeinde i für den demografischen Sonderlastenausgleich im Ausgleichsjahr t (§ 8 lit. a) |
+|---|---|
+| E<sub>i;t–2</sub> | Zahl der Einwohnerinnen und Einwohner der politischen Gemeinde i im Bemessungsjahr t–2 (§ 8 lit. b und e) |
+| E<sub>K;t–2</sub> | Zahl der Einwohnerinnen und Einwohner des Kantons ohne Stadt Zürich im Bemessungsjahr t–2 (§ 8 lit. b und e) |
+| GSF<sub>i,t–2</sub> | Gesamtsteuerfuss der politischen Gemeinde i im Bemessungsjahr t–2 (§ 8 lit. b und c) |
+| GSF<sub>KM,t–2</sub> | Kantonsmittel der Gesamtsteuerfüsse im Bemessungsjahr t–2 (§ 8 lit. b und d) |
+| I<sub>t–2</sub> | Stand des Landesindexes der Konsumentenpreise am Ende des Bemessungsjahres t–2 (§ 8 lit. b und § 7) |
+| I<sub>–2</sub> | Stand des Landesindexes der Konsumentenpreise am Ende des zweiten Jahres vor Inkraftsetzung dieses Gesetzes (§ 7) |
+| PP<sub>0</sub> | Pauschale pro Einwohnerin oder Einwohner unter 20 Jahren im Jahr der Inkraftsetzung dieses Gesetzes (§ 19 Abs. 1) |
+| P<sub>–20i;t–2</sub> | Zahl der Einwohnerinnen und Einwohner (Personen) unter 20 Jahren der politischen Gemeinde i im Bemessungsjahr t–2 (§ 8 lit. b und e) |
+
+| P<sub>–20K;t–2</sub> | Zahl der Einwohnerinnen und Einwohner (Personen) unter 20 Jahren des Kantons ohne Stadt Zürich im Bemessungsjahr t–2 (§ 8 lit. b und e) |
+|---|---|
+| S<sub>u;t–2</sub> | Zahl der Schülerinnen und Schüler der Schulgemeinde im Schuljahr, das im Bemessungsjahr t–2 beginnt (§ 8 lit. b) |
+
+# Formeln 6a und 6b: Geografisch
+
+-
+
+# topografischer Sonderlastenausgleich (§§ 20–22) Formel 6a:
+
+Der volle Beitrag B<sub>v</sub> des geografisch-topografischen Sonderlastenausgleichs einer politischen Gemeinde i beträgt im Ausgleichsjahr t:
+
+Bvi;t = (400 – Di,t–2 + 15 × Si;t–2 × 100) × Ei;t–2 × (It–2 / I–2)
+
+# Formel 6b:
+
+Der gekürzte geografisch-topografische Sonderlastenausgleich B<sub>g</sub> einer politischen Gemeinde i beträgt im Ausgleichsjahr t:
+
+Bgi;t = Bvi;t – Bvi;t × (GSFKM,t–2 × 1,3 – GSFi,t–2) / GSFKM,t–2 × 0,55
+
+# Legende
+
+| B<sub>vi;t</sub> | Voller Beitrag des geografisch-topografischen Sonderlastenausgleichs an die politische Gemeinde i im Ausgleichsjahr t (§ 8 lit. a) |
+|---|---|
+| D<sub>i,t–2</sub> | Bevölkerungsdichte der politischen Gemeinde i in Einwohnerinnen und Einwohnern pro Quadratkilometer im Bemessungsjahr t–2 (§ 8 lit. b) |
+| E<sub>i;t–2</sub> | Zahl der Einwohnerinnen und Einwohner der politischen Gemeinde i im Bemessungsjahr t–2 (§ 8 lit. b und e) |
+| I<sub>t–2</sub> | Stand des Landesindexes der Konsumentenpreise am Ende des Bemessungsjahres t–2 (§ 8 lit. b und § 7) |
+| I<sub>–2</sub> | Stand des Landesindexes der Konsumentenpreise am Ende des zweiten Jahres vor Inkraftsetzung dieses Gesetzes (§ 7) |
+| S<sub>i;t–2</sub> | Anteil des Gebietes der politischen Gemeinde i mit einer Hangneigung über 35% (Steigungsindex) |
+| GSF<sub>i,t–2</sub> | Gesamtsteuerfuss der politischen Gemeinde i im Bemessungsjahr t–2 (§ 8 lit. b und c) |
+| GSF<sub>KM,t–2</sub> | Kantonsmittel der Gesamtsteuerfüsse im Bemessungsjahr t–2 (§ 8 lit. b und d) |
+
+# Anhang 2 Änderung bisherigen Rechts (§ 33)
+
+- a. Das Gemeindegesetz vom 6. Juni 1926[^6] wird wie folgt geändert: . . .<sup>19</sup>
+- b. Das Staatsbeitragsgesetz vom 1. April 1990[^7] wird wie folgt geändert: . . .<sup>19</sup>
+- c. Das Volksschulgesetz vom 7. Februar 2005<sup>8</sup> wird wie folgt geändert: . . .<sup>19</sup>
+- d. Das Kulturförderungsgesetz vom 1. Februar 1970 <sup>9</sup> wird wie folgt geändert: . . .<sup>19</sup>
+- e. Das Gesetz über die Raumplanung und das öffentliche Baurecht vom 7. September 1975<sup>10</sup> wird wie folgt geändert: . . .<sup>19</sup>
+- f. Das Einführungsgesetz zum Gewässerschutzgesetz vom 8. Dezember 1974<sup>11</sup> wird wie folgt geändert: . . .<sup>19</sup>
+- g. Das Strassengesetz vom 27. September 1981<sup>12</sup> wird wie folgt geändert: . . .<sup>19</sup>
+- h. Das Einführungsgesetz zum Nationalstrassengesetz vom 24. März 1963 <sup>13</sup> wird wie folgt geändert: . . .<sup>19</sup>
+- i. Das Wasserwirtschaftsgesetz vom 2. Juni 1991<sup>14</sup> wird wie folgt geändert: . . .<sup>19</sup>
+- j. Das Energiegesetz vom 19. Juni 1983<sup>15</sup> wird wie folgt geändert: . . .<sup>19</sup>
+- k. Das Gesetz über das Gesundheitswesen (Gesundheitsgesetz) vom
+
+-
+
+- l. Das Sozialhilfegesetz vom 14. Juni 1981<sup>17</sup> wird wie folgt geändert: . . .<sup>19</sup>
+- m. Das Gesetz über die Jugendhilfe vom 14. Juni 1981 <sup>18</sup> wird wie folgt geändert: . . .<sup>19</sup>
+- n. Das Gesetz über die Beitragsleistungen des Staates für Alters-heime sowie Heime, Eingliederungsstätten und Werkstätten für Invalide vom 4. März 1973<sup>21</sup>
+
+[^1]: OS 66, 747.
+[^2]: Inkrafttreten: 1. Januar 2012.
+[^3]: ABl 2009, 172.
+[^4]: ABl 2010, 1015.
+[^5]: LS 132.1.
+[^6]: LS 131.1.
+[^7]: LS 132.2. LS 412.100. LS 440.1. LS 700.1. LS 711.1. LS 722.1. LS 722.2. LS 724.11. LS 730.1. LS 810.1. LS 851.1. LS 852.1. Text siehe OS 66, 747. Aufgehoben (OS 66, 524). Aufgehoben (OS 65, 613).
