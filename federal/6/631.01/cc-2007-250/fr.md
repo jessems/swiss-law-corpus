@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/250"
 title: "Ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes (OD)"
 short: "OD"
 lang: "fr"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/250/20110601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-250-20110601-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/250/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-250-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les douanes
 631.01
 
 (OD)
-du 1er novembre 2006 (Etat le 1er juin 2011)
+du 1er novembre 2006 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -59,10 +59,6 @@ b.
 
 remplir des tâches de police de sécurité (art. 96 LD);
 
-c.
-
-exécuter les actes législatifs de la Confédération autres que douaniers et
-
 RO 2007 1469
 1
 RS 631.0
@@ -71,7 +67,7 @@ RS 172.220.1
 3
 RS 0.631.242.05
 4
-Nouvelle teneur selon le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6233).
 
 1
@@ -80,8 +76,12 @@ Nouvelle teneur selon le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er 
 
 Régime général
 
+c.
+
+exécuter les actes législatifs de la Confédération autres que douaniers et
 poursuivre les infractions à ces actes législatifs dans la mesure où elle en a la
 compétence;
+
 d.
 
 poursuivre les infractions douanières.
@@ -385,18 +385,13 @@ première importation. Si un obstacle s’oppose à l’importation des effets d
 
 a.
 
+9
+
 les marchandises que les immigrants ont utilisées pour leur usage personnel,
 pour l’exercice de leur profession ou pour l’exploitation de leur entreprise
 durant au moins six mois sur le territoire douanier étranger et qu’ils vont
 continuer d’utiliser pour leur propre usage sur le territoire douanier;
 
-b.10 les réserves de ménage et les tabacs manufacturés, s’ils sont présentés en
-genre et en quantité usuels, ainsi que les boissons:
-9
-10
-
-Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er juin 2009
-(RO 2009 1661).
 Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er juin 2009
 (RO 2009 1661).
 
@@ -406,14 +401,12 @@ Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1
 
 Régime général
 
-1.
-2.
-
-d’une teneur alcoolique n’excédant pas 25 % vol.: jusqu’à une quantité
+b.10 les réserves de ménage et les tabacs manufacturés, s’ils sont présentés en
+genre et en quantité usuels, ainsi que les boissons:
+1. d’une teneur alcoolique n’excédant pas 25 % vol.: jusqu’à une quantité
 de 200 litres, et
-d’une teneur alcoolique de plus de 25 % vol.: jusqu’à une quantité de
+2. d’une teneur alcoolique de plus de 25 % vol.: jusqu’à une quantité de
 12 litres.
-
 4 Les objets de ménage et les objets personnels, à l’exception des moyens de trans-
 
 port, des personnes physiques domiciliées sur le territoire douanier étranger qui
@@ -470,18 +463,23 @@ trouvaient jusque-là en libre pratique dans le pays de domicile du partenaire i
 4 Le trousseau de mariage doit être importé dans les six mois qui suivent le mariage.
 Les envois ultérieurs éventuels doivent être annoncés lors de la première importation. Si un obstacle s’oppose à l’importation du trousseau de mariage, la franchise
 peut être accordée après la disparition de cet obstacle.
+
+10
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er juin 2009
+(RO 2009 1661).
+
+Ordonnance sur les douanes
+
+631.01
+
 5 Sont assimilés aux trousseaux de mariage les effets de ménage des couples immi-
 
 grants dont le mariage a eu lieu moins de six mois avant le transfert de domicile.
 L’importation doit avoir lieu dans les trois mois qui suivent le transfert de domicile.
-
-6
-
-Ordonnance sur les douanes
-
 Art. 16
-
-631.01
 
 Effets de succession
 (art. 8, al. 2, let. c, LD)
@@ -547,7 +545,6 @@ publique reconnues ou à des indigents au sens de l’art. 2, al. 1, de la loi f
 3 La demande d’admission en franchise doit être présentée à la direction d’arron-
 
 dissement des douanes avant l’importation.12
-
 11
 12
 
@@ -861,10 +858,9 @@ réservées.
 11
 
 631.01
+Art. 26
 
 Régime général
-
-Art. 26
 
 Poissons provenant des eaux frontières
 (art. 8, al. 2, let. j, LD)
@@ -916,29 +912,31 @@ Matériel de guerre de la Confédération
 (art. 8, al. 2, let. m, LD)
 
 1 Le matériel de guerre de la Confédération est admis en franchise.
-2 Le matériel importé par la Confédération pour la protection de la population est
+2 Le matériel de protection civile importé par la Confédération et par les cantons est
 
-assimilé au matériel de guerre de la Confédération.
+assimilé au matériel de guerre de la Confédération.18
+
+18
+
+12
+
+Nouvelle teneur selon le ch. III 2 de l’O du 30 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5903).
+
+Ordonnance sur les douanes
 
 Section 2
-
-Marchandises en admission temporaire
-
 Art. 30
 
+631.01
+
+Marchandises en admission temporaire
 Admission temporaire sur le territoire douanier
 (art. 9, al. 1 et 2, LD)
 
 1 Les marchandises pour admission temporaire sur le territoire douanier sont admi-
 
 ses en franchise:
-
-12
-
-Ordonnance sur les douanes
-
-631.01
-
 a.
 
 si elles sont la propriété d’une personne ayant son siège ou son domicile en
@@ -1052,12 +1050,12 @@ si le moyen de transport est réexporté à la fin de chaque transport.
 
 toire douanier à des fins commerciales et tractée par un véhicule indigène, peut
 bénéficier de l’admission temporaire pour des transports transfrontaliers. Après
-chaque transport, la remorque doit être réexportée.18
+chaque transport, la remorque doit être réexportée.19
 3 L'administration
 
 des douanes peut, pour les transports internes, autoriser
 l’admission temporaire de moyens de transport étrangers sur le territoire douanier,
-notamment lorsque le requérant prouve:19
+notamment lorsque le requérant prouve:20
 a.
 
 qu’aucun moyen de transport indigène approprié n’est disponible et que les
@@ -1079,8 +1077,8 @@ transport étranger pour un usage personnel pour des personnes domiciliées hors
 territoire douanier qui entrent en Suisse pour prendre un emploi, se former ou se
 perfectionner, ou pour des motifs analogues.
 
-18
 19
+20
 
 14
 
@@ -1153,11 +1151,11 @@ Conteneurs
 (art. 9, al. 3, LD)
 
 A l’issue d’une utilisation transfrontalière, les conteneurs au sens de la Convention
-douanière du 2 décembre 1972 relative aux conteneurs 197220 peuvent être utilisés
+douanière du 2 décembre 1972 relative aux conteneurs 197221 peuvent être utilisés
 pour un transport unique à l’intérieur du territoire douanier (art. 9, par. 1, et annexe 3
 de la convention douanière).
 
-20
+21
 
 RS 0.631.250.112
 
@@ -1281,7 +1279,7 @@ Produits agricoles et produits agricoles de base
 1 Sont réputées produits agricoles et produits agricoles de base au sens de l’art. 12,
 
 al. 3, LD les denrées se prêtant à la consommation et à la transformation et provenant de la culture de végétaux et de la garde d’animaux de rente, au sens de l’art. 3,
-al. 1, let. a, de la loi du 29 avril 1998 sur l’agriculture21, qui sont produites sur le
+al. 1, let. a, de la loi du 29 avril 1998 sur l’agriculture22, qui sont produites sur le
 territoire douanier.
 2 Le Département fédéral des finances (DFF) désigne, en accord avec le Départe-
 
@@ -1289,15 +1287,8 @@ ment fédéral de l’économie, les produits agricoles et les produits agricole
 pour lesquels les conditions d’octroi du trafic de perfectionnement actif énumérées à
 l’art. 12, al. 3, LD sont remplies de manière générale. Le trafic fondé sur
 l’équivalence s’applique à ces marchandises.
-Art. 44
 
-Destruction sur le territoire douanier ou modification de l’emploi
-(art. 12, al. 4, LD)
-
-1 Pour les marchandises qui doivent être détruites sur le territoire douanier, l’admi-
-
-nistration des douanes accorde:
-21
+22
 
 RS 910.1
 
@@ -1307,6 +1298,14 @@ RS 910.1
 
 Régime général
 
+Art. 44
+
+Destruction sur le territoire douanier ou modification de l’emploi
+(art. 12, al. 4, LD)
+
+1 Pour les marchandises qui doivent être détruites sur le territoire douanier, l’admi-
+
+nistration des douanes accorde:
 a.
 
 le remboursement des droits de douane si les marchandises ont été taxées
@@ -1539,7 +1538,7 @@ Obligation de présenter une nouvelle déclaration en douane
 (art. 15, al. 2, LD)
 
 Quiconque dispose encore, dans le circuit de commercialisation, de produits agricoles au sens de l’art. 7 de l’ordonnance du 7 décembre 1998 sur l’importation et
-l’exportation de légumes, de fruits et de plantes horticoles (OIELFP)22 doit présenter
+l’exportation de légumes, de fruits et de plantes horticoles (OIELFP)23 doit présenter
 une nouvelle déclaration en douane pour ces produits.
 Art. 56
 
@@ -1549,7 +1548,7 @@ Exonération du paiement de la différence des droits de douane
 1 La personne assujettie à l’obligation de déclarer est exonérée du paiement de la
 
 différence des droits de douane prévu à l’art. 15 LD si les produits agricoles au sens
-de l’art. 7a OIELFP23 dont elle dispose sont imputés sur les parts de contingent
+de l’art. 7a OIELFP24 dont elle dispose sont imputés sur les parts de contingent
 tarifaire qui lui sont attribuées.
 2 Le cas échéant, la personne assujettie à l’obligation de déclarer doit demander
 
@@ -1564,15 +1563,15 @@ Indications supplémentaires dans la déclaration en douane
 
 1 La déclaration en douane doit être accompagnée d’un aperçu des divers lieux
 
-d’entreposage des produits agricoles encore disponibles dans le circuit de commercialisation au début de la période administrée au sens de l’art. 7 OIELFP24; cet
+d’entreposage des produits agricoles encore disponibles dans le circuit de commercialisation au début de la période administrée au sens de l’art. 7 OIELFP25; cet
 aperçu doit comporter l’indication exacte du lieu, la désignation de la marchandise,
 le numéro du tarif douanier et la masse nette.
-2 …25
+2 …26
 
-22
 23
 24
 25
+26
 
 RS 916.121.10
 RS 916.121.10
@@ -1593,7 +1592,7 @@ Liste des marchandises livrées à des tiers
 1 Sur demande de l’administration des douanes, le titulaire d’un PGI doit lui remettre
 
 une liste de tous les produits agricoles livrés à des tiers qu’il a importés pendant la
-période non administrée, avant l’échéance définie à l’art. 7, al. 1, OIELFP26.
+période non administrée, avant l’échéance définie à l’art. 7, al. 1, OIELFP27.
 2 La liste doit contenir les indications suivantes:
 
 a.
@@ -1612,12 +1611,12 @@ d.
 
 le nom et l’adresse de l’acquéreur.
 
-Art. 5927
+Art. 5928
 
 Délai pour la déclaration en douane
 (art. 15, al. 2, LD)
 
-Pour les produits agricoles encore disponibles au sens de l’art. 7 OIELFP28, la déclaration en douane doit parvenir à la Direction générale des douanes par l’accès Internet sécurisé à 24 heures au plus tard, le deuxième jour de la période définie à l’art. 7,
+Pour les produits agricoles encore disponibles au sens de l’art. 7 OIELFP29, la déclaration en douane doit parvenir à la Direction générale des douanes par l’accès Internet sécurisé à 24 heures au plus tard, le deuxième jour de la période définie à l’art. 7,
 al. 1, OIELFP. Si ce jour tombe un dimanche ou un jour férié reconnu par le droit
 fédéral, la déclaration en douane doit parvenir à la Direction générale des douanes à
 08 heures au plus tard, le premier jour ouvrable suivant.
@@ -1628,7 +1627,7 @@ Acceptation de la déclaration en douane
 
 Les déclarations en douane complètes qui parviennent à la Direction générale des
 douanes dans les délais sont réputées acceptées au sens de l’art. 33 LD.
-Art. 6129
+Art. 6130
 
 Mention de l’obligation de présenter une nouvelle déclaration
 en douane
@@ -1645,10 +1644,10 @@ Contrôles par l’Office fédéral de l’agriculture
 
 pour les contrôles au sens de l’art. 55 effectués au domicile des personnes assujetties
 à l’obligation de déclarer.
-26
 27
 28
 29
+30
 
 22
 
@@ -1729,22 +1728,24 @@ boissons alcooliques:
 
 tabacs manufacturés:
 1. cigarettes
-2. cigares
 
 200 pièces,
-50 pièces,
+
 23
 
 631.01
 
 Régime général
 
+2.
 3.
 4.
 
+cigares
 tabac coupé
 un assortiment proportionnel de ces produits.
 
+50 pièces,
 250 grammes, ou
 
 2 La franchise est exclue pour les personnes de moins de 17 ans.
@@ -1760,10 +1761,11 @@ besoins personnels ou pour en faire cadeau sont admises en franchise jusqu’à 
 valeur globale de 300 francs par personne. Les marchandises admises en franchise
 conformément aux art. 63 à 65 ainsi que les boissons alcooliques et les tabacs manufacturés passibles de redevances ne sont pas comptabilisés dans le calcul de la valeur
 globale.
-2 Les boissons alcooliques et les tabacs manufacturés ainsi que les produits agricoles
+2 Les boissons alcooliques, les tabacs manufacturés et les produits agricoles importés
 
-importés dans des quantités passibles de droits de douane au taux hors contingent
-tarifaire conformément à l’art. 26 de l’ordonnance du 7 décembre 1998 sur l’importation de produits agricoles30 sont exclus de la franchise-valeur.
+dans des quantités passibles de droits de douane au taux forfaitaire le plus élevé
+conformément à l’art. 47 de l’ordonnance du 26 octobre 2011 sur l’importation de
+produits agricoles31 sont exclus de la franchise-valeur.32
 3 Le DFF peut fixer des quantités maximales pour d’autres produits agricoles si une
 
 atteinte risque d’être portée à la concurrence.
@@ -1799,11 +1801,14 @@ droits sont calculés selon des taux forfaitaires.
 que les droits de douane.
 3 Le DFF fixe les taux forfaitaires.
 
-30
+31
+32
 
 24
 
 RS 916.01
+Nouvelle teneur selon le ch. 1 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations
+agricoles, en vigueur depuis le 1er janvier 2011 (RO 2011 5325).
 
 Ordonnance sur les douanes
 
@@ -1815,11 +1820,11 @@ Art. 69
 Boutiques hors taxes et buffets de bord
 Boutiques hors taxes dans le trafic aérien
 
-(art. 17, al. 1 et 1bis, LD) 31
+(art. 17, al. 1 et 1bis, LD) 33
 
 1 Dans les boutiques hors taxes, les marchandises suivantes peuvent être vendues en
 franchise aux voyageurs qui prennent un vol à destination du territoire douanier
-étranger ou qui arrivent du territoire douanier étranger: 32
+étranger ou qui arrivent du territoire douanier étranger: 34
 
 a.
 
@@ -1871,15 +1876,15 @@ Classement tarifaire
 
 1 Le classement tarifaire se fonde sur l’annexe 1 de la loi du 9 octobre 1986 sur le
 
-tarif des douanes33.
+tarif des douanes35.
 2 L’interprétation de l’annexe 1 de la loi du 9 octobre 1986 sur le tarif des douanes
 
 doit se faire sur la base des notes explicatives du tarif des douanes et des décisions
 de classement des marchandises publiées par l’administration des douanes.
 
-31
-32
 33
+34
+35
 
 Nouvelle teneur selon le ch. I de l’O du 20 avril 2011, en vigueur depuis le 1er juin 2011
 (RO 2011 1747).
@@ -1898,13 +1903,13 @@ Origine préférentielle
 (art. 20, al. 1, LD)
 
 La détermination de l’origine préférentielle se fonde sur:
-a.34 les accords internationaux mentionnés dans l’annexe 1 de l’ordonnance du
-18 juin 2008 sur le libre-échange 135 et dans l'annexe 1 de l'ordonnance du
-27 juin 1995 sur le libre-échange 236;
+a.36 les accords internationaux mentionnés dans l’annexe 1 de l’ordonnance du
+18 juin 2008 sur le libre-échange 137 et dans l'annexe 1 de l'ordonnance du
+27 juin 1995 sur le libre-échange 238;
 b.
 Art. 73
 
-l’ordonnance du 17 avril 1996 relative aux règles d’origine37.
+l’ordonnance du 17 avril 1996 relative aux règles d’origine39.
 Exigences en termes de renseignements
 en matière de tarif et d’origine
 (art. 20, al. 1, LD)
@@ -1952,19 +1957,19 @@ un délai approprié si elle est insuffisamment documentée. Elle peut refuser d
 malgré la mise en demeure.
 5 Elle peut conserver la documentation fournie sans obligation de dédommagement.
 
-34
-35
 36
 37
+38
+39
 
 26
 
-Nouvelle teneur selon le ch. I de l'O du 22 avril 2009, en vigueur depuis le 1er juin 2009
+Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er juin 2009
 (RO 2009 1661).
 RS 632.421.0
 RS 632.319
 [RO 1996 1540, 1998 2035, 2004 1451, 2008 1833 annexe ch. 4. RO 2011 1415 art. 48].
-Voir actuellement l'O du 30 mars 2011 (RS 946.39).
+Voir actuellement l’O du 30 mars 2011 (RS 946.39).
 
 Ordonnance sur les douanes
 
@@ -2343,7 +2348,7 @@ le régime de l’exportation.
 
 2 Une taxation provisoire est notamment justifiée:
 
-38
+40
 
 a.
 
@@ -2358,7 +2363,7 @@ Direction générale des douanes;
 c.
 
 si la base de calcul des droits de douane au sens de l’art. 2 de la loi fédérale
-du 9 octobre 1986 sur le tarif des douanes38 n’est pas connue ou pas encore
+du 9 octobre 1986 sur le tarif des douanes40 n’est pas connue ou pas encore
 définitivement déterminée;
 
 RS 632.10
@@ -2533,8 +2538,8 @@ garantis à tout moment sur le territoire douanier ou dans une enclave douanièr
 suisse.
 3 Les art. 9 et 10 de l’ordonnance du 24 avril 2002 concernant la tenue et la conser-
 
-vation des livres de comptes39 sont applicables par analogie.
-39
+vation des livres de comptes41 sont applicables par analogie.
+41
 
 RS 221.431
 
@@ -2676,18 +2681,18 @@ c.
 
 commet des infractions répétées au droit fédéral, dans la mesure où son exécution incombe à l’administration des douanes.
 
-35
-
-631.01
-
-Régime général
-
 Art. 105
 
 Forme de la déclaration en douane
 (art. 42, al. 1, let. a et d, LD)
 
 La déclaration en douane a lieu par voie électronique.
+35
+
+631.01
+
+Régime général
+
 Art. 106
 
 Adjonction ou déchargement de marchandises dans des lieux agréés
@@ -2732,12 +2737,6 @@ effectué avant l’expiration du délai d’intervention.
 
 l’expéditeur agréé peut acheminer les marchandises vers le territoire douanier étranger ou les placer sous le régime du transit.
 
-36
-
-Ordonnance sur les douanes
-
-631.01
-
 Section 3
 Dispositions particulières applicables aux destinataires agréés
 Art. 109
@@ -2746,7 +2745,14 @@ Champ d’application
 (art. 42, al. 1, let. a et d, LD)
 
 La procédure du destinataire agréé est applicable aux marchandises qui sont conduites sous le régime du transit chez le destinataire agréé.
+
+36
+
+Ordonnance sur les douanes
+
 Art. 110
+
+631.01
 
 Intervention pour les marchandises déclarées sommairement
 (art. 42, al. 1, let. a et d, LD)
@@ -2793,13 +2799,7 @@ effectué avant l’expiration du délai d’intervention.
 
 les marchandises sont réputées libérées.
 
-37
-
-631.01
-
-Régime général
-
-Section 3a40 Dispositions relatives aux opérateurs économiques agréés
+Section 3a42 Dispositions relatives aux opérateurs économiques agréés
 Art. 112a
 
 Opérateurs économiques agréés
@@ -2811,6 +2811,17 @@ opérateurs économiques agréés («Authorised Economic Operators», AEO)
 sont des personnes auxquelles des facilités sont accordées dans le domaine des
 contrôles douaniers de sécurité en vertu de l’art. 6 de l’annexe II de l’accord sur la
 facilitation et la sécurité douanières.
+
+42
+
+Introduite par le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6233).
+
+37
+
+631.01
+
+Régime général
 
 2 Le statut d’AEO est octroyé à des personnes considérées comme fiables en ce qui
 
@@ -2845,11 +2856,6 @@ Conditions matérielles
 Les personnes obtiennent le statut d’AEO si elles remplissent les critères énoncés
 aux art. 1 à 5 de l’annexe II de l’accord sur la facilitation et la sécurité douanières.
 Ces critères incluent:
-
-40
-
-38
-
 a.
 
 des antécédents satisfaisants en matière de respect des exigences douanières
@@ -2871,14 +2877,7 @@ d.
 des normes appropriées de sécurité et de sûreté (art. 1, al. 1, let. d, et art. 5
 de l’annexe II de l’accord sur la facilitation et la sécurité douanières).
 
-Introduite par le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6233).
-
-Ordonnance sur les douanes
-
 Art. 112d
-
-631.01
 
 Respect des exigences douanières
 (art. 2, al. 2, LD)
@@ -2887,7 +2886,14 @@ Les exigences douanières sont réputées respectées lorsque, au cours des troi
 précédant la présentation de la demande, aucune des personnes nommées à l’art. 2,
 al. 1, de l’annexe II de l’accord sur la facilitation et la sécurité douanières n’a commis d’infraction grave ou d’infractions répétées au droit fédéral, dans la mesure où
 l’exécution incombe à l’administration des douanes.
+
+38
+
+Ordonnance sur les douanes
+
 Art. 112e
+
+631.01
 
 Gestion des écritures commerciales
 (art. 2, al. 2, LD)
@@ -2899,7 +2905,7 @@ a.
 
 gère ses écritures commerciales de façon réglementaire, conformément aux
 principes commerciaux reconnus énoncés aux art. 662 à 670 et 957 à 963 du
-code des obligations41 ainsi que dans l’ordonnance du 24 avril 2002 concernant la tenue et la conservation des livres de comptes42;
+code des obligations43 ainsi que dans l’ordonnance du 24 avril 2002 concernant la tenue et la conservation des livres de comptes44;
 
 b.
 
@@ -2924,7 +2930,7 @@ d’une situation financière saine lui permettant de remplir les obligations pr
 
 b.
 
-n’a pas présenté de demande de concordat au sens de l’art. 293 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)43 ni fait
+n’a pas présenté de demande de concordat au sens de l’art. 293 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)45 ni fait
 l’objet d’une réquisition de faillite au sens des art. 166 et 190 à 193 LP pendant les trois années précédant la présentation de la demande.
 
 Art. 112g
@@ -2935,9 +2941,19 @@ Normes de sécurité et de sûreté
 Les normes de sécurité et de sûreté sont réputées appropriées lorsque le requérant
 prouve qu’il remplit les conditions énoncées aux art. 1, al. 1, let. d, et 5, al. 1, de
 l’annexe II de l’accord sur la facilitation et la sécurité douanières.
-41
-42
+Art. 112h
+
+Requérants de la Principauté de Liechtenstein
+(art. 2, al. 2, LD)
+
+1 Les requérants de la Principauté de Liechtenstein doivent respecter les dispositions
+
+du droit liechtensteinois.
+2 Les dispositions correspondantes sont énoncées à l’annexe 5.
+
 43
+44
+45
 
 RS 220
 RS 221.431
@@ -2948,16 +2964,6 @@ RS 281.1
 631.01
 
 Régime général
-
-Art. 112h
-
-Requérants de la Principauté de Liechtenstein
-(art. 2, al. 2, LD)
-
-1 Les requérants de la Principauté de Liechtenstein doivent respecter les dispositions
-
-du droit liechtensteinois.
-2 Les dispositions correspondantes sont énoncées à l’annexe 5.
 
 Art. 112i
 
@@ -3014,14 +3020,7 @@ juge nécessaire à l’examen de la demande.
 
 douanes donne au requérant l’occasion de s’exprimer et de prendre des mesures
 correctives dans un délai déterminé.
-
-40
-
-Ordonnance sur les douanes
-
 Art. 112l
-
-631.01
 
 Reconnaissance d’autres examens en matière de sécurité
 (art. 2, al. 2, LD)
@@ -3030,6 +3029,13 @@ Reconnaissance d’autres examens en matière de sécurité
 
 peut être prouvé au moyen d’un certificat de sécurité ou de sûreté reconnu sur le
 plan international.
+
+40
+
+Ordonnance sur les douanes
+
+631.01
+
 2 La preuve est réputée fournie lorsque le requérant présente l’un des documents
 
 suivants et que les états de fait visés à l’art. 112g ont été examinés lors de la procédure d’examen correspondante:
@@ -3085,13 +3091,6 @@ maintien de ce statut.
 2 Il fournit à l’administration des douanes, sur demande de cette dernière, tous les
 
 renseignements et toutes les pièces justificatives susceptibles de revêtir de l’importance pour l’exécution des prescriptions.
-
-41
-
-631.01
-
-Régime général
-
 Art. 112p
 
 Contrôles de l’exploitation commerciale
@@ -3104,6 +3103,13 @@ merciale du requérant ou de l’AEO.
 
 vérifier les données, les documents, les systèmes et les informations susceptibles de
 revêtir de l’importance pour l’exécution des prescriptions.
+
+41
+
+631.01
+
+Régime général
+
 Art. 112q
 
 Contrôle, suspension et révocation du statut d’AEO
@@ -3158,14 +3164,7 @@ Vérification dans le trafic touristique
 (art. 37, al. 3, et 42, al. 1, let. b, LD)
 
 Le bureau de douane peut renoncer à consigner par écrit les résultats de la vérification des marchandises déclarées dans le trafic touristique.
-
-42
-
-Ordonnance sur les douanes
-
 Art. 115
-
-631.01
 
 Décision de taxation
 (art. 38 et 42, al. 1, let. b, LD)
@@ -3173,7 +3172,13 @@ Décision de taxation
 Dans le trafic touristique, le bureau de douane n’établit de décision de taxation que
 pour les marchandises passibles de redevances.
 
+42
+
+Ordonnance sur les douanes
+
 Section 5
+
+631.01
 
 Déclaration collective périodique
 
@@ -3239,12 +3244,6 @@ Produits bruts du sol, raisins et vin
 
 des produits bruts du sol, des raisins et du vin doit présenter les documents suivants
 au bureau de douane compétent pour la fin avril de l’année en cours:
-43
-
-631.01
-
-Régime général
-
 a.
 
 une attestation de propriété, d’usufruit ou de fermage pour le bien-fonds
@@ -3255,6 +3254,12 @@ b.
 une pièce justificative comportant la déclaration de la récolte présumée des
 diverses cultures.
 
+43
+
+631.01
+
+Régime général
+
 2 Il doit indiquer dans la pièce justificative le lieu de franchissement de la frontière
 
 par lequel auront lieu les importations.
@@ -3264,7 +3269,7 @@ duits et les quantités qui y sont indiqués.
 4 L’exploitant
 
 doit annoncer toute importation de marchandises sous la forme
-prescrite par l’administration des douanes. 44
+prescrite par l’administration des douanes. 46
 
 Art. 119
 
@@ -3299,19 +3304,7 @@ Champ d’application
 (art. 44, al. 1, LD)
 
 La présente section s’applique au trafic transfrontalier des personnes et des marchandises transportées par des entreprises de transport ferroviaire.
-
-44
-
-44
-
-Introduit par le ch. I de l'O du 22 avril 2009, en vigueur depuis le 1er juin 2009
-(RO 2009 1661).
-
-Ordonnance sur les douanes
-
 Art. 122
-
-631.01
 
 Transport gratuit
 (art. 44, al. 1, LD)
@@ -3319,7 +3312,19 @@ Transport gratuit
 Les entreprises de transport ferroviaire doivent transporter gratuitement le personnel
 de l’administration des douanes qui exécute les tâches qui lui sont confiées dans les
 trains.
+
+46
+
+44
+
+Introduit par le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er juin 2009
+(RO 2009 1661).
+
+Ordonnance sur les douanes
+
 Art. 123
+
+631.01
 
 Devoir d’annonce
 (art. 44, al. 1, LD)
@@ -3364,14 +3369,8 @@ Régime du transit pour les bagages enregistrés
 
 Les bagages enregistrés à l’étranger qui sont transportés en l’état à travers le territoire douanier ne doivent être ni présentés ni déclarés.
 
-45
-
-631.01
-
 Section 8
 Art. 127
-
-Régime général
 
 Trafic par tramway et par bus
 Champ d’application
@@ -3379,7 +3378,13 @@ Champ d’application
 
 La présente section s’applique au trafic transfrontalier des personnes et des marchandises transportées par des entreprises publiques de transport par tramway ou par
 bus.
+
+45
+
+631.01
 Art. 128
+
+Régime général
 
 Transport gratuit
 (art. 44, al. 1, LD)
@@ -3429,12 +3434,6 @@ Annonce de courses non régulières dans le trafic des personnes
 
 l’administration des douanes les courses non régulières au plus tard le jour précédant
 l’exécution de la course.
-46
-
-Ordonnance sur les douanes
-
-631.01
-
 2 Par trafic transfrontalier, on entend toute course au cours de laquelle le bateau
 
 accoste sur le territoire douanier étranger.
@@ -3444,7 +3443,14 @@ immédiatement à l’administration des douanes.
 4 L’administration des douanes convient de la forme et du contenu des annonces
 
 avec l’entreprise de navigation.
+
+46
+
+Ordonnance sur les douanes
+
 Art. 133
+
+631.01
 
 Accostage et déchargement en dehors d’un débarcadère douanier
 (art. 44, al. 1, LD)
@@ -3504,12 +3510,6 @@ d.
 
 le cas échéant, le nombre de conteneurs chargés;
 
-47
-
-631.01
-
-Régime général
-
 e.
 
 la désignation commerciale usuelle des marchandises;
@@ -3517,6 +3517,12 @@ la désignation commerciale usuelle des marchandises;
 f.
 
 les lieux de transbordement prévus.
+
+47
+
+631.01
+
+Régime général
 
 Art. 137
 
@@ -3570,14 +3576,7 @@ c.
 2 L’administration des douanes fixe pour chaque aérodrome douanier les obligations
 
 découlant de l’al. 1.
-
-48
-
-Ordonnance sur les douanes
-
 Art. 141
-
-631.01
 
 Devoir de collaboration
 (art. 44, al. 1, LD)
@@ -3585,7 +3584,14 @@ Devoir de collaboration
 Le personnel des aérodromes douaniers est tenu de prêter son concours au personnel
 de l’administration des douanes dans l’exercice de ses tâches, de la manière exigée
 par celui-ci.
+
+48
+
+Ordonnance sur les douanes
+
 Art. 142
+
+631.01
 
 Atterrissage et décollage
 (art. 44, al. 1, LD)
@@ -3633,9 +3639,9 @@ Régime du transit
 
 Dans le trafic aérien de ligne, la déclaration pour le régime du transit sur le territoire
 douanier peut avoir lieu sur la base du manifeste visé à l’art. 111 de la Convention
-du 20 mai 1987 relative à un régime de transit commun45.
+du 20 mai 1987 relative à un régime de transit commun47.
 
-45
+47
 
 RS 0.631.242.04
 
@@ -3657,7 +3663,7 @@ acheminés:
 a.
 
 par la Poste suisse (Poste) dans le cadre du service universel (art. 3 et 4 de la
-LF du 30 avril 1997 sur la poste, LPO46);
+LF du 30 avril 1997 sur la poste, LPO48);
 
 b.
 
@@ -3710,7 +3716,7 @@ Renonciation à l’établissement d’une décision de taxation
 
 Le bureau de douane n’établit pas de décision de taxation pour les envois:
 
-46
+48
 
 50
 
@@ -4425,7 +4431,7 @@ l.
 la preuve d’origine précédente;
 
 m. le cas échéant, le caractère communautaire T2 au sens de la Convention du
-20 mai 1987 relative à un régime de transit commun47;
+20 mai 1987 relative à un régime de transit commun49;
 n.
 
 les traitements auxquels les marchandises sont soumises;
@@ -4451,7 +4457,7 @@ re ou s’il n’est pas en mesure de le présenter immédiatement, les locaux s
 sous scellements, et tout nouveau mouvement d’entreposage ou de sortie de
 l’entrepôt est interdit jusqu’à ce qu’un inventaire tenu de façon réglementaire soit
 disponible.
-47
+49
 
 60
 
@@ -4573,7 +4579,7 @@ Art. 189
 
 Droit déterminant
 
-L’art. 49 de l’ordonnance du 5 avril 2006 sur les finances de la Confédération48 est
+L’art. 49 de l’ordonnance du 5 avril 2006 sur les finances de la Confédération50 est
 applicable pour autant que les dispositions ci-après n’y dérogent pas.
 Art. 190
 
@@ -4608,7 +4614,7 @@ les obligations en francs suisses, cotées à la Bourse suisse, de débiteurs in
 
 2 La consignation est effectuée auprès de la Banque nationale suisse.
 
-48
+50
 
 62
 
@@ -4680,14 +4686,14 @@ Renonciation à la sûreté
 1 La fourniture d’une sûreté n’est pas nécessaire dans le régime de l’admission
 
 temporaire selon l’art. 34, al. 2bis, ni dans le système de la suspension pour les
-régimes du perfectionnement actif et du perfectionnement passif. 49
+régimes du perfectionnement actif et du perfectionnement passif. 51
 2 L’administration des douanes décide si, dans d’autres cas, il peut être renoncé à la
 
 fourniture d’une sûreté.
 
-49
+51
 
-Nouvelle teneur selon le ch. I de l'O du 22 avril 2009, en vigueur depuis le 1er juin 2009
+Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er juin 2009
 (RO 2009 1661).
 
 63
@@ -4723,7 +4729,7 @@ Cautionnement général et cautionnement individuel
 
 a.
 
-une banque sous surveillance de l'Autorité fédérale de surveillance des marchés financiers50 ayant son siège en Suisse, ou
+une banque sous surveillance de l'Autorité fédérale de surveillance des marchés financiers52 ayant son siège en Suisse, ou
 
 b.
 
@@ -4756,7 +4762,7 @@ formulaire officiel de cautionnement.
 
 par le droit de signature.
 
-50
+52
 
 64
 
@@ -5002,7 +5008,7 @@ i.
 
 l’indication que les conditions d’assujettissement de l’administration des
 douanes au versement de dommages-intérêts sont régies par les dispositions
-de la loi du 14 mars 1958 sur la responsabilité51;
+de la loi du 14 mars 1958 sur la responsabilité53;
 
 j.
 
@@ -5026,7 +5032,7 @@ séquestre au lieu du séquestre.
 
 2 La décision de réquisition de sûretés est exécutable immédiatement.
 
-51
+53
 
 RS 170.32
 
@@ -5039,7 +5045,7 @@ Régime général
 3 L’administration des douanes présente une réquisition de poursuite à l’office des
 
 poursuites du lieu du séquestre dans les dix jours suivant la notification de l’ordonnance de séquestre.
-4 Les dispositions pertinentes de la LP52 sont applicables.
+4 Les dispositions pertinentes de la LP54 sont applicables.
 5 Dans des cas particuliers, il peut être renoncé au séquestre de biens. Les al. 1,
 
 let. b, 3 et 4 ainsi que l’art. 209, let. f et i, ne sont pas applicables dans ces cas.
@@ -5092,7 +5098,7 @@ Objet du séquestre
 
 1 Le séquestre peut aussi porter sur des marchandises ou des choses:
 
-52
+54
 
 68
 
@@ -5239,7 +5245,7 @@ Titre 4
 
 Administration des douanes
 
-Art. 221a53
+Art. 221a55
 
 Arrondissements, régions gardes-frontière ainsi que fonctions
 et grades du Corps des gardes-frontière
@@ -5302,7 +5308,7 @@ présenter les objets qu’elle transporte.
 
 office approprié:
 
-53
+55
 
 a.
 
@@ -5312,7 +5318,7 @@ b.
 
 si des doutes existent au sujet de l’exactitude des indications qu’elle a fournies, de l’authenticité de ses documents d’identité ou de la légalité de la possession de véhicules ou d’autres choses.
 
-Introduit par le ch. 3 de l'annexe à l'O du 17 fév. 2010 sur l'organisation du Département
+Introduit par le ch. 3 de l’annexe à l’O du 17 fév. 2010 sur l’organisation du Département
 fédéral des finances, en vigueur depuis le 1er mars 2010 (RO 2010 635).
 
 71
@@ -5363,10 +5369,10 @@ si les tâches confiées à l’administration des douanes le requièrent.
 
 en recueillant des données biométriques:
 
-54
-55
 56
 57
+58
+59
 
 72
 
@@ -5374,15 +5380,15 @@ a.
 
 dans les cas visés à l’art. 103, al. 1, let. a et b, LD, au moyen des empreintes
 digitales et des empreintes palmaires: le traitement des données est régi par
-l’ordonnance du 21 novembre 2001 sur le traitement des données signalétiques54;
+l’ordonnance du 21 novembre 2001 sur le traitement des données signalétiques56;
 
 b.
 
 dans les cas visés à l’art. 103, al. 1, let. a, LD, au moyen:
 1. d’un profil d’ADN: le traitement des données est régi par la loi du
-20 juin 2003 sur les profils d’ADN55,
-2.56 d’images du visage: le traitement des données est régi par l’ordonnance
-du 4 avril 2007 sur le traitement des données AFD57.
+20 juin 2003 sur les profils d’ADN57,
+2.58 d’images du visage: le traitement des données est régi par l’ordonnance
+du 4 avril 2007 sur le traitement des données AFD59.
 
 RS 361.3
 RS 363
@@ -5429,7 +5435,7 @@ c.
 
 les armes à feu;
 
-d.58 Les dispositifs incapacitants n’ayant pas d’effet létal.
+d.60 Les dispositifs incapacitants n’ayant pas d’effet létal.
 2 Peuvent notamment être utilisés comme moyens d’autodéfense ou de contrainte:
 
 a.
@@ -5465,7 +5471,7 @@ Le personnel suivant de l’administration des douanes autre que celui du Corps 
 gardes-frontière peut faire usage d’armes et d’autres moyens d’autodéfense ou de
 contrainte:
 
-58
+60
 
 a.
 
@@ -5524,6 +5530,9 @@ Conditions régissant l’usage de la contrainte
 Le Corps des gardes-frontière et le personnel visé à l’art. 228 sont autorisés à faire
 usage de la contrainte pour accomplir leurs tâches et pour maintenir ou établir un
 état conforme au droit, notamment:
+
+74
+
 a.
 
 pour contrôler des personnes;
@@ -5561,7 +5570,11 @@ i.
 
 lorsqu’il est à craindre que la personne ne se suicide ou ne se blesse.
 
+Ordonnance sur les douanes
+
 Art. 232
+
+631.01
 
 Conditions régissant l’usage de l’arme à feu
 (art. 106, al. 1, let. c, et al. 2, let. b, LD)
@@ -5569,13 +5582,6 @@ Conditions régissant l’usage de l’arme à feu
 1 Le personnel du Corps des gardes-frontière peut faire usage de l’arme à feu au sens
 
 de l’art. 106, al. 1, let. c, LD:
-
-74
-
-Ordonnance sur les douanes
-
-631.01
-
 a.
 
 lorsque des personnes ayant commis une infraction grave ou fortement
@@ -5634,7 +5640,13 @@ Assistance administrative internationale
 
 Si une personne sur laquelle porte une demande d’assistance administrative présentée par une autorité étrangère refuse de coopérer, l’administration des douanes rend
 une décision sur l’obligation de coopérer et de produire des données et des documents au sens de l’art. 115, al. 4, LD.
+
+75
+
+631.01
 Art. 235
+
+Régime général
 
 Formation professionnelle supérieure
 (art. 130 LD et art. 37, al. 3, LPers)
@@ -5643,17 +5655,7 @@ Formation professionnelle supérieure
 
 ce qui concerne la formation professionnelle supérieure du personnel de
 l’administration des douanes, la Direction générale des douanes est réputée organisation du monde du travail au sens de l’art. 28, al. 2, de la loi du 13 décembre 2002 sur
-la formation professionnelle59.
-
-59
-
-RS 412.10
-
-75
-
-631.01
-
-Régime général
+la formation professionnelle61.
 
 2 Elle est compétente pour l’édiction des dispositions correspondantes et elle définit
 
@@ -5692,35 +5694,35 @@ Décision d’assujettissement à la prestation
 douanières (art. 90 LD) n’ont pas déjà été fixés lors du placement sous un régime
 douanier du fait d’une infraction, une décision d’assujettissement à la prestation est
 rendue conformément aux art. 12, al. 1 et 2, et 63 de la loi fédérale du 22 mars 1974
-sur le droit pénal administratif (DPA)60.
+sur le droit pénal administratif (DPA)62.
 2 En
 
 règle générale, la décision d’assujettissement à la prestation est notifiée à
 l’inculpé en même temps que le procès-verbal final.
+
+61
+62
+
+76
+
+RS 412.10
+RS 313.0
+
+Ordonnance sur les douanes
+
 Art. 239
+
+631.01
 
 Décision de constatation
 (art. 117 LD)
 
 1 Si l’inculpé n’a pas été déclaré assujetti à la prestation au sens de l’art. 12, al. 1 et
 
-2, DPA61, ou si, en cas de trafic prohibé ou d’inobservation de prescriptions d’ordre,
+2, DPA63, ou si, en cas de trafic prohibé ou d’inobservation de prescriptions d’ordre,
 il n’admet pas le classement tarifaire, la quantité ou la valeur mentionnés dans le
 procès-verbal final, il peut demander une décision de constatation dans le délai
 prévu à l’art. 61, al. 3, DPA.
-
-60
-61
-
-76
-
-RS 313.0
-RS 313.0
-
-Ordonnance sur les douanes
-
-631.01
-
 2 Si un assujettissement à la prestation solidaire de l’inculpé conforme à l’art. 12,
 
 al. 3, DPA entre en ligne de compte, une décision de constatation est établie
@@ -5740,12 +5742,11 @@ Art. 241
 
 Dispositions finales
 Modification d’annexes et d’appendices de traités internationaux
-(art. 48a, al. 1, LOGA62)
+(art. 48a, al. 1, LOGA64)
 
 Le DFF est habilité à approuver les modifications des annexes et des appendices des
 traités internationaux suivants:
 
-62
 63
 64
 65
@@ -5758,40 +5759,32 @@ traités internationaux suivants:
 1.
 
 Convention internationale du 21 octobre 1982 sur l’harmonisation des
-contrôles des marchandises aux frontières63;
+contrôles des marchandises aux frontières65;
 
 2.
 
 Convention internationale du 18 mai 1973 pour la simplification et
-l’harmonisation des régimes douaniers64;
+l’harmonisation des régimes douaniers66;
 
 3.
 
-Convention du 26 juin 1990 relative à l’admission temporaire65;
+Convention du 26 juin 1990 relative à l’admission temporaire67;
 
 4.
 
 Convention douanière du 6 décembre 1961 sur le carnet A.T.A. pour
-l’admission temporaire de marchandises66;
+l’admission temporaire de marchandises68;
 
 5.
 
-Convention douanière du 2 décembre 1972 relative aux conteneurs 197267;
+Convention douanière du 2 décembre 1972 relative aux conteneurs 197269;
 
 6.
 
 Convention douanière du 4 juin 1954 relative à l’importation temporaire de
-véhicules routiers privés68;
+véhicules routiers privés70;
 
-7.
-
-Convention douanière du 18 mai 1956 relative à l’importation temporaire
-pour usage privé des embarcations de plaisance et des aéronefs69;
-
-8.
-
-Convention douanière du 14 novembre 1975 relative au transport international de marchandises sous le couvert de carnets TIR70;
-
+RS 313.0
 Loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration
 (RS 172.010).
 RS 0.631.122
@@ -5800,26 +5793,34 @@ RS 0.631.24
 RS 0.631.244.57
 RS 0.631.250.112
 RS 0.631.251.4
-RS 0.631.251.7
-RS 0.631.252.512
 
 77
 
 631.01
-9.
 
 Régime général
 
+7.
+
+Convention douanière du 18 mai 1956 relative à l’importation temporaire
+pour usage privé des embarcations de plaisance et des aéronefs71;
+
+8.
+
+Convention douanière du 14 novembre 1975 relative au transport international de marchandises sous le couvert de carnets TIR72;
+
+9.
+
 Convention douanière du 18 mai 1956 relative à l’importation temporaire de
-véhicules routiers commerciaux71;
+véhicules routiers commerciaux73;
 
 10. Protocole d’amendement du 26 juin 1999 à la Convention internationale du
-18 mai 1973 pour la simplification et l’harmonisation des régimes douaniers72.
+18 mai 1973 pour la simplification et l’harmonisation des régimes douaniers74.
 Art. 242
 
 Approbation d’arrangements relatifs à des bureaux à contrôles
 nationaux juxtaposés
-(art. 48a, al. 1, LOGA73)
+(art. 48a, al. 1, LOGA75)
 
 Le DFF est habilité à approuver des arrangements relatifs à des bureaux à contrôles
 nationaux juxtaposés en se fondant sur les traités internationaux suivants:
@@ -5827,38 +5828,30 @@ nationaux juxtaposés en se fondant sur les traités internationaux suivants:
 
 Convention du 1er juin 1961 entre la Confédération suisse et la République
 fédérale d’Allemagne relative à la création de bureaux à contrôles nationaux
-juxtaposés et aux contrôles dans les véhicules en cours de route74;
+juxtaposés et aux contrôles dans les véhicules en cours de route76;
 
 2.
 
-Convention du 2 septembre 1963 entre la Confédération suisse et la République d’Autriche relative à la création de bureaux à contrôles nationaux juxtaposés et aux contrôles dans les véhicules en cours de route75;
+Convention du 2 septembre 1963 entre la Confédération suisse et la République d’Autriche relative à la création de bureaux à contrôles nationaux juxtaposés et aux contrôles dans les véhicules en cours de route77;
 
 3.
 
 Convention du 28 septembre 1960 entre la Suisse et la France relative aux
-bureaux à contrôles nationaux juxtaposés et aux contrôles en cours de route76;
+bureaux à contrôles nationaux juxtaposés et aux contrôles en cours de route78;
 
 4.
 
 Convention du 11 mars 1961 entre la Confédération suisse et la République
 italienne relative aux bureaux à contrôles nationaux juxtaposés et au contrôle
-en cours de route77.
+en cours de route79.
 
-Art. 242a78
+Art. 242a80
 
 Dispositions d’exécution
 (art. 130 LD)
 
 Le DFF est habilité à édicter les dispositions d’exécution de la présente ordonnance.
-Art. 243
 
-Perceptions subséquentes de l’Office fédéral de l’agriculture
-(art. 130 LD)
-
-Lorsque des produits agricoles pour lesquels des taux du contingent tarifaire sont
-fixés ont été importés de manière illicite au taux du contingent tarifaire ou à un taux
-réduit, l’Office fédéral de l’agriculture peut facturer la différence de droits sur mandat de l’administration des douanes. Il informe l’administration des douanes à ce
-sujet.
 71
 72
 73
@@ -5867,9 +5860,13 @@ sujet.
 76
 77
 78
+79
+80
 
 78
 
+RS 0.631.251.7
+RS 0.631.252.512
 RS 0.631.252.52
 RS 0.631.21
 RS 172.010
@@ -5882,9 +5879,18 @@ Introduit par le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er juin 
 
 Ordonnance sur les douanes
 
-Art. 244
+Art. 243
 
 631.01
+
+Perceptions subséquentes de l’Office fédéral de l’agriculture
+(art. 130 LD)
+
+Lorsque des produits agricoles pour lesquels des taux du contingent tarifaire sont
+fixés ont été importés de manière illicite au taux du contingent tarifaire ou à un taux
+réduit, l’Office fédéral de l’agriculture peut facturer la différence de droits sur mandat de l’administration des douanes. Il informe l’administration des douanes à ce
+sujet.
+Art. 244
 
 Abrogation et modification du droit en vigueur
 
@@ -5900,7 +5906,7 @@ de produits agricoles et de produits agricoles de base
 1 Sont réputées produits agricoles et produits agricoles de base au sens de l’art. 132,
 
 al. 7, LD les denrées se prêtant à la consommation et à la transformation et provenant de la culture de végétaux et de la garde d’animaux de rente, au sens de l’art. 3,
-al. 1, let. a, de la loi du 29 avril 1998 sur l’agriculture79, qui sont produites sur le
+al. 1, let. a, de la loi du 29 avril 1998 sur l’agriculture81, qui sont produites sur le
 territoire douanier.
 2 La Direction générale des douanes soumet pour avis une demande d’octroi d’une
 autorisation aux organisations et aux services fédéraux concernés si cela est nécessaire pour juger si les conditions visées à l’art. 132, al. 7, LD ou à l’art. 46, al. 2, de
@@ -5911,20 +5917,20 @@ Art. 246
 Disposition transitoire pour la Poste suisse
 
 En dérogation aux art. 145 à 150, les art. 2 à 19 de l’ordonnance douanière du
-2 février 1972 réglant le trafic postal80 s’appliquent jusqu’au 31 décembre 2008 au
-plus tard aux envois postaux réservés et non réservés, au sens des art. 3 et 4 LPO81,
+2 février 1972 réglant le trafic postal82 s’appliquent jusqu’au 31 décembre 2008 au
+plus tard aux envois postaux réservés et non réservés, au sens des art. 3 et 4 LPO83,
 transportés par la Poste suisse dans le cadre du service universel.
 Art. 247
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur en même temps que la loi du 18 mars 2005
-sur les douanes82.
+sur les douanes84.
 
-79
-80
 81
 82
+83
+84
 
 RS 910.1
 [RO 1972 341, 1981 621, 1997 2779 ch. II 36, 2002 1366. RO 2007 1469 annexe 3
@@ -6024,13 +6030,13 @@ Annexe 2
 Marchandises sensibles
 Sont réputés marchandises sensibles:
 
-83
-84
-
 85
 86
+
 87
 88
+89
+90
 
 82
 
@@ -6038,27 +6044,27 @@ Sont réputés marchandises sensibles:
 
 les marchandises, indépendamment de leur quantité, présentant des risques
 de fraude accrus, qui sont énumérées à l’annexe I de la Convention du
-20 mai 1987 relative à un régime de transit commun83;
+20 mai 1987 relative à un régime de transit commun85;
 
 2.
 
 les animaux, les plantes et les marchandises visés à l’art. 1, al. 1 et 2, de
-l’ordonnance du 19 août 1981 sur la conservation des espèces84;
+l’ordonnance du 19 août 1981 sur la conservation des espèces86;
 
 3.
 
 le matériel de guerre défini à l’art. 5 de la loi fédérale du 13 décembre 1996
-sur le matériel de guerre85;
+sur le matériel de guerre87;
 
 4.
 
 les armes, les accessoires d’armes et les munitions définis à l’art. 4 de la loi
-fédérale du 20 juin 1997 sur les armes86;
+fédérale du 20 juin 1997 sur les armes88;
 
 5.
 
 les marchandises ci-après au sens de la loi fédérale du 9 octobre 1986 sur le
-tarif des douanes87:
+tarif des douanes89:
 – les billets de banque et les titres du numéro 4907 du tarif,
 – les monnaies du numéro 7118 du tarif,
 – les perles, les diamants, les pierres gemmes, les métaux précieux et les
@@ -6080,7 +6086,7 @@ les marchandises taxées à l’exportation au sens de l’art. 65, al. 2, LD;
 7.
 
 les articles nucléaires et les déchets radioactifs définis à l’art. 3, let. h et i, de
-la loi du 21 mars 2003 sur l’énergie nucléaire88;
+la loi du 21 mars 2003 sur l’énergie nucléaire90;
 
 RS 0.631.242.04
 [RO 1981 1248 2072, 1987 1480, 1988 517 art. 20 ch. 1, 1990 867, 1991 1635,
@@ -6097,34 +6103,34 @@ Ordonnance sur les douanes
 
 8.
 
-les stupéfiants énumérés à l’art. 1 de la loi du 3 octobre 1951 sur les stupéfiants89;
+les stupéfiants énumérés à l’art. 1 de la loi du 3 octobre 1951 sur les stupéfiants91;
 
 9.
 
 les précurseurs et les autres produits chimiques au sens des art. 1 et 2 de
-l’ordonnance de Swissmedic du 8 novembre 1996 sur les précurseurs90;
+l’ordonnance de Swissmedic du 8 novembre 1996 sur les précurseurs92;
 
 10. les médicaments définis à l’art. 4, al. 1, let. a, de la loi du 15 décembre 2000
-sur les produits thérapeutiques91;
+sur les produits thérapeutiques93;
 11. les explosifs, les moyens d’allumage, les engins pyrotechniques et la poudre
 de guerre au sens des art. 5, 6, 7 et 7a de la loi du 25 mars 1977 sur les
-explosifs92;
+explosifs94;
 12. les biens visés à l’art. 3 de l’ordonnance du 25 juin 1997 sur le contrôle des
-biens93;
+biens95;
 13. les marchandises pour lesquelles le Conseil fédéral a édicté des mesures de
-coercition conformément à l’art. 184, al. 3, de la Constitution94 et à l’art. 2
-de la loi du 22 mars 2002 sur les embargos 95;
+coercition conformément à l’art. 184, al. 3, de la Constitution96 et à l’art. 2
+de la loi du 22 mars 2002 sur les embargos 97;
 14. les biens culturels définis à l’art. 2, al. 1, de la loi fédérale du 20 juin 2003
-sur le transfert des biens culturels96.
+sur le transfert des biens culturels98.
 
-89
-90
 91
 92
 93
 94
 95
 96
+97
+98
 
 RS 812.121
 RS 812.121.31
@@ -6148,56 +6154,54 @@ Abrogation du droit en vigueur
 Sont abrogés:
 1.
 
-l’ordonnance du 10 juillet 1926 relative à la loi sur les douanes97;
+l’ordonnance du 10 juillet 1926 relative à la loi sur les douanes99;
 
 2.
 
 l’ordonnance du 3 février 1999 relative au dédouanement par transmission
-électronique des données98;
+électronique des données100;
 
 3.
 
-les arrêtés du Conseil fédéral des 29 avril 189299, 15 juin 1892100 et 3 mars
-1911101 relatifs à l’exclusion de Samnaun et de Sampuoir de la ligne des
+les arrêtés du Conseil fédéral des 29 avril 1892101, 15 juin 1892102 et 3 mars
+1911103 relatifs à l’exclusion de Samnaun et de Sampuoir de la ligne des
 douanes;
 
 4.
 
 l’arrêté du Conseil fédéral du 21 juillet 1942 déléguant au Département fédéral des finances et des douanes le droit d’assigner à certaines marchandises
-des taux différentiels102;
+des taux différentiels104;
 
 5.
 
 l’ordonnance du 13 janvier 1993 relative à la procédure douanière applicable
-aux expéditeurs et aux destinataires agréés103;
+aux expéditeurs et aux destinataires agréés105;
 
 6.
 
 l’ordonnance du 17 mai 1995 relative à la procédure douanière applicable
-aux entrepôts douaniers ouverts104;
+aux entrepôts douaniers ouverts106;
 
 7.
 
 l’ordonnance du 30 janvier 2002 concernant les allégements en matière de
-redevances dans le trafic des voyageurs105;
+redevances dans le trafic des voyageurs107;
 
 8.
 
 l’ordonnance du 19 juillet 1960 concernant le dédouanement intérimaire de
-véhicules routiers106;
+véhicules routiers108;
 
 9.
 
 l’ordonnance douanière du 6 décembre 1926 pour le trafic des chemins de
-fer107;
+fer109;
 
-10. l’ordonnance douanière du 1er novembre 1940 sur le trafic par eau108;
-11. l’ordonnance douanière du 7 juillet 1950 sur la navigation aérienne109;
+10. l’ordonnance douanière du 1er novembre 1940 sur le trafic par eau110;
+11. l’ordonnance douanière du 7 juillet 1950 sur la navigation aérienne111;
 
-97
-
-98
 99
+
 100
 101
 102
@@ -6208,6 +6212,8 @@ fer107;
 107
 108
 109
+110
+111
 
 84
 
@@ -6231,28 +6237,28 @@ Ordonnance sur les douanes
 
 631.01
 
-12. l’ordonnance douanière du 2 février 1972 réglant le trafic postal110;
+12. l’ordonnance douanière du 2 février 1972 réglant le trafic postal112;
 13. l’arrêté du Conseil fédéral du 28 septembre 1962 instituant des allégements
-douaniers en faveur du lait frais provenant de la zone limitrophe étrangère111;
+douaniers en faveur du lait frais provenant de la zone limitrophe étrangère113;
 14. l’arrêté du Conseil fédéral du 26 août 1958 concernant l’importation de gaz
-d’éclairage dans la zone limitrophe suisse112;
+d’éclairage dans la zone limitrophe suisse114;
 15. l’arrêté du Conseil fédéral du 21 février 1968 concernant l’entreposage en
-transit, exempt d’intérêt, de marchandises dans les entrepôts des ports rhénans113;
-16. l’ordonnance du 9 mai 1990 instituant des simplifications dans les opérations douanières114;
+transit, exempt d’intérêt, de marchandises dans les entrepôts des ports rhénans115;
+16. l’ordonnance du 9 mai 1990 instituant des simplifications dans les opérations douanières116;
 17. l’ordonnance du 18 mai 2005 sur la compétence de la Direction générale des
 douanes dans le domaine de la formation professionnelle supérieure pour le
-personnel de l’administration des douanes115;
+personnel de l’administration des douanes117;
 18. l’arrêté du Conseil fédéral du 31 mai 1966 concernant l’exonération des
 droits d’entrée grevant les carburants pour les aéronefs qui exécutent des
-vols non professionnels à destination de l’étranger116.
+vols non professionnels à destination de l’étranger118.
 
-110
-111
 112
 113
 114
 115
 116
+117
+118
 
 [RO 1972 341, 1981 621, 1997 2779 ch. II 36, 2002 1366]
 [RO 1962 1153]
@@ -6272,20 +6278,19 @@ Annexe 4
 (art. 244, al. 2)
 
 Modification du droit en vigueur
-Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…117
+…119
 
-117
+119
 
 86
 
-Les modifications peuvent être consultées au RO 2007 1469.
+Les mod. peuvent être consultées au RO 2007 1469.
 
 631.01
 
 Ordonnance sur les douanes
 
-Annexe 5118
+Annexe 5120
 (art. 112h, al. 2)
 
 Correspondance des dispositions du droit suisse et
@@ -6295,24 +6300,22 @@ droit suisse
 droit liechtensteinois
 
 art. 662 à 670 du code des
-obligations119
+obligations121
 art. 957 à 963 du code des
 obligations
 ordonnance du 24 avril 2002 concernant la tenue et la conservation des
-livres de comptes121
-art. 166 et 190 à 193 LP123
+livres de comptes123
+art. 166 et 190 à 193 LP125
 art. 293 LP
 art. 96 à 98 OD
 
 art. 1048 à 1121 Personen- und
-Gesellschaftsrecht120
+Gesellschaftsrecht122
 art. 1045 à 1062a Personen- und
 Gesellschaftsrecht
 art. 5 à 15 Verordnung zum Personen- und
-Gesellschaftsrecht122
+Gesellschaftsrecht124
 
-118
-119
 120
 121
 122
@@ -6320,13 +6323,15 @@ Gesellschaftsrecht122
 124
 125
 126
+127
+128
 
-art. 6 à 9 Konkursordnung124
-art. 1 à 3 Nachlassvertragsgesetz125
-art. 2a Kundmachungsgesetz126 en relation
+art. 6 à 9 Konkursordnung126
+art. 1 à 3 Nachlassvertragsgesetz127
+art. 2a Kundmachungsgesetz128 en relation
 avec art. 96 à 98 OD
 
-Introduite par le ch. II de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduite par le ch. II de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6233).
 RS 220
 LR 216.0
