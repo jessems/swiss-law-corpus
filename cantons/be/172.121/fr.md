@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "172.121"
 title: "Beschluss des Regierungsrates betreffend die amtliche Schreibweise der Gemeindenamen"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/122439/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/122446/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22081"
 format: "pdf"
 ---
@@ -688,7 +688,7 @@ District de Schwarzenbourg
 313. Schwarzenburg [Introduit le 1. 12. 2010]
 District de Seftigen
 314. Belp
-315. Belpberg
+315. ... [Abrogé le 14. 12. 2011]
 316. Burgistein
 317. ... [Abrogé le 14. 1. 2004]
 318. Gelterfingen
@@ -780,8 +780,8 @@ District de Wangen
 392. Graben
 393. Heimenhausen
 394. Hermiswil
-
 395. Herzogenbuchsee
+
 396. Inkwil
 397. Niederbipp
 398. Niederönz
@@ -824,9 +824,9 @@ No 1567; en vigueur dès le 30. 3. 1988
 BL 1993; en vigueur dès le 1. 1. 1993
 19.2.1997 O
 ROB 97–27; en vigueur dès le 1. 7. 1996
-
 12.12.2001 L
 ROB 02–5 (II.); L sur l'organisation du Conseil-exécutif et de l'administration (L d'organisation, LOCA); en
+
 vigueur dès le 25. 2. 2002
 14.1.2004 ACE
 ROB 04–7; en vigueur dès le 1. 1. 2004
@@ -844,3 +844,5 @@ ROB 09–143; en vigueur dès le 1. 1. 2010
 ROB 10–106; en vigueur dès le 1. 1. 2011
 22.12.2010 ACE
 ROB 11–7; en vigueur dès le 1. 1. 2011
+14.12.2011 O
+ROB 12–8 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2012
