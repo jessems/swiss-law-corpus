@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/44"
 title: "Ordonnance du 6 décembre 1999 sur l'organisation du Département fédéral de l'environnement, des transports, de l'énergie et de la communication (Org DETEC)"
 short: "Org DETEC"
 lang: "fr"
-version: "2011-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20111101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20111101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ et de la communication
 172.217.1
 
 (Org DETEC)
-du 6 décembre 1999 (Etat le 1er novembre 2011)
+du 6 décembre 1999 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 43, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -543,7 +543,6 @@ a.
 
 19
 20
-
 21
 22
 
@@ -555,14 +554,12 @@ d’encaissement des redevances de radio-télévision;
 
 Nouvelle teneur selon le ch. II 2 de l’annexe 4 à l’O du 7 nov. 2007 sur les routes
 nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
-Abrogée par le ch. II 12 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
-Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
-(RO 2006 4705).
+Abrogée par le ch. II 12 de l’O du 8 nov. 2006 (Révision totale de la procédure fédérale),
+avec effet au 1er janv. 2007 (RO 2006 4705).
 Phrase introduite par le ch. II 2 de l’annexe 4 à l’O du 7 nov. 2007 sur les routes
 nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
-Introduit par le ch. II 12 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
-Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
-1er janv. 2007 (RO 2006 4705).
+Introduit par le ch. II 12 de l’O du 8 nov. 2006 (Révision totale de la procédure fédérale),
+en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
 
 7
 
@@ -802,19 +799,19 @@ Art. 1636
 
 Commission de l’électricité
 
-La Commission de l’électricité (art. 21 de la loi du 23 mars 2007 sur l’approvisionnement en électricité37) est rattachée administrativement à l’OFEN.
+La Commission de l’électricité (art. 21 de la loi du 23 mars 2007 sur l’approvisionnement en électricité37) est rattachée administrativement au Secrétariat général.
 Art. 1738
 
 Commission de la communication
 
-La Commission de la communication (art. 56 de la loi du 30 avril 1997 sur les
-télécommunications39) est rattachée administrativement à l’OFCOM.
+La Commission de la communication (art. 56 de la LF du 30 avril 1997 sur les
+télécommunications39) est rattachée administrativement au Secrétariat général.
 Art. 17a40
 
 Commission d’arbitrage dans le domaine des chemins de fer
 
 La Commission d’arbitrage dans le domaine des chemins de fer (art. 40a de la LF du
-20 déc. 1957 sur les chemins de fer41) est rattachée administrativement à l’OFT.
+20 déc. 1957 sur les chemins de fer41) est rattachée administrativement au Secrétariat général.
 
 Chapitre 4
 
@@ -825,11 +822,6 @@ Art. 18
 Abrogation et modification du droit en vigueur
 
 Le droit en vigueur est abrogé ou modifié conformément à l’annexe.
-Art. 19
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2000.
 
 33
 34
@@ -839,6 +831,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2000.
 38
 39
 40
+
 41
 
 Abrogé par le ch. 6 de l’annexe 3 à l’O du 30 juin 2010, avec effet au 1er août 2010 (RO
@@ -846,21 +839,34 @@ Abrogé par le ch. 6 de l’annexe 3 à l’O du 30 juin 2010, avec effet au 1er
 Nouvelle teneur selon le ch. 6 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le
 1er août 2010 (RO 2010 3175).
 RS 784.40
-Nouvelle teneur selon le ch. 6 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le
-1er août 2010 (RO 2010 3175).
+Nouvelle teneur selon le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6107).
 RS 734.7
-Nouvelle teneur selon le ch. 6 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le
-1er août 2010 (RO 2010 3175).
+Nouvelle teneur selon le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6107).
 RS 784.10
-Introduit par le ch. 6 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le
-1er août 2010 (RO 2010 3175).
+Introduit par le ch. 6 de l’annexe 3 à l’O du 30 juin 2010 (RO 2010 3175). Nouvelle
+teneur selon le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6107).
 RS 742.101
 
 11
 
 172.217.1
+Art. 19
 
 Chancellerie fédérale et départements fédéraux
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2000.
+
+12
+
+Organisation du Département fédéral de l’environnement, des transports,
+de l’énergie et de la communication
+
+172.217.1
 
 Annexe
 (art. 18)
@@ -873,7 +879,13 @@ géologique national42 est abrogée.
 42
 43
 
-12
-
 [RO 1995 3186]
-Les modifications peuvent être consultées au RO 2000 243.
+Les mod. peuvent être consultées au RO 2000 243.
+
+13
+
+172.217.1
+
+14
+
+Chancellerie fédérale et départements fédéraux
