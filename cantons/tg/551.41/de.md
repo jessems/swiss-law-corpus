@@ -3,187 +3,157 @@ jurisdiction: "TG"
 number: "551.41"
 title: "Verordnung des Regierungsrates über die Beförderungen der Kantonspolizei"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/87228/de"
+version: "2012-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/551.41/versions/2503/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17705"
-format: "pdf"
+format: "lexwork"
 ---
 
 551.41
 
 Verordnung des Regierungsrates über die Beförderungen der Kantonspolizei
-vom 25. März 2008
 
-I. Allgemeine Bestimmungen
-§ 1
-1
-Diese Verordnung regelt die Beförderungen der Polizistinnen und Polizisten im Sinne von § 2 Ziffern 1 und 2 des Dienstreglements der Kantonspolizei 1).
-2
-Als Beförderung gilt die Einweisung in eine höhere Lohnklasse mittels
-Aufstieg in den Dienstgraden.
-§ 2
-Die Beförderungen werden vom Departement für Justiz und Sicherheit auf
-Antrag der Kantonspolizei und nach vorgängiger Stellungnahme des Personalamtes vorgenommen.
-§ 3
-1
-Beförderungen richten sich nach dem Bedarf des Betriebes und setzen
-berufliche Erfahrung, Eignung und wo nichts anderes vermerkt ist, die
-Erfüllung besonderer Aufgaben voraus.
-2
-Es können nur Polizistinnen und Polizisten befördert werden, welche
-während drei aufeinander folgenden Jahren vor der Beförderung mit der
-Gesamtbeurteilung „A“ oder „B“ beurteilt worden sind.
-§ 4
-Die Beförderungen erfolgen auf den 1. Januar.
+(Beförderungsverordnung)
 
-Geltungsbereich
+vom 25.03.2008 (Stand 01.01.2012)
 
-Zuständigkeit
+# 1. Allgemeine Bestimmungen
 
-Grundlagen
+###### § 1 Geltungsbereich
 
-Zeitpunkt
+<sup>1</sup> Diese Verordnung regelt die Beförderungen der Polizistinnen und Polizisten im Sinne von § 2 Ziff. 1 und Ziff. 2 des Dienstreglements der Kantonspolizei[^1].
 
-1) 551.21
+<sup>2</sup> Als Beförderung gilt die Einweisung in eine höhere Lohnklasse mittels Aufstieg in den Dienstgraden.
 
-2/2008
+###### § 2 Zuständigkeit
 
-1
+<sup>1</sup> Die Beförderungen werden vom Departement für Justiz und Sicherheit auf Antrag der Kantonspolizei und nach vorgängiger Stellungnahme des Personalamtes vorgenommen.
 
-551.41
+###### § 3 Grundlagen
 
-Beförderungen der Kantonspolizei - RRV
+<sup>1</sup> Beförderungen richten sich nach dem Bedarf des Betriebes und setzen berufliche Erfahrung, Eignung und wo nichts anderes vermerkt ist, die Erfüllung besonderer Aufgaben voraus.
 
-II. Besondere Bestimmungen
-Dienstgrade
+<sup>2</sup> Es können nur Polizistinnen und Polizisten befördert werden, welche während drei aufeinander folgenden Jahren vor der Beförderung mit der Gesamtbeurteilung „A“ oder „B“ beurteilt worden sind.
 
-Grundsatz
+###### § 4 Zeitpunkt
 
-Polizei-Gefreiter,
-Polizei-Korporal,
-PolizeiWachtmeister
+<sup>1</sup> Die Beförderungen erfolgen auf den 1. Januar.
 
-§ 5
-1
-Bei der Kantonspolizei bestehen folgende Dienstgrade:
-Polizei-Major (Pol-Maj);
-Polizei-Hauptmann (Pol-Hptm);
-Polizei-Oberleutnant (Pol-Oblt);
-Polizei-Leutnant (Pol-Lt);
-Polizei-Adjutant (Pol-Adj);
-Polizei-Feldweibel (Pol-Fw);
-Polizei-Wachtmeister mit besonderen Aufgaben (Pol-WmmbA);
-Polizei-Wachtmeister (Pol-Wm);
-Polizei-Korporal (Pol-Kpl);
-Polizei-Gefreiter (Pol-Gfr);
-Polizistin oder Polizist (Pol).
-2
-Die Einreihung der Dienstgrade in die Lohnklassen richtet sich nach
-Anhang 1 zur Verordnung des Grossen Rates über die Besoldung des
-Staatspersonals (Besoldungsverordnung) 1).
-§ 6
-Die Beförderungen zum Pol-Gfr, Pol-Kpl und Pol-Wm sind nicht an die
-Erfüllung von bestimmten Aufgaben gebunden.
-2
-Alle anderen Beförderungen setzen nebst der erforderlichen Erfahrung
-und Eignung die Erfüllung einer besonderen Aufgabe im Sinne dieses
-Reglements voraus. Fallen die besonderen Aufgaben beziehungsweise die
-für den Dienstgrad erforderliche Funktion weg, können gradmässige
-Rückstufungen erfolgen.
-1
+# 2. Besondere Bestimmungen
 
-§ 7
-1
-Die Beförderung zum Pol-Gfr kann nach vier Dienstjahren erfolgen.
-2
-Die Beförderung zum Pol-Kpl kann nach weiteren vier Dienstjahren erfolgen.
-3
-Die Beförderung zum Pol-Wm kann nach weiteren vier Dienstjahren erfolgen.
-4
-Die Dienstgrade Pol-Gfr, Pol-Kpl und Pol-Wm werden nicht übersprungen. Ausgenommen bleibt die Wahl zum Polizeioffizier.
-5
-Dienstjahre in anderen gleichwertigen Polizeikorps können angerechnet
-werden.
-1) 177.22
+###### § 5 Dienstgrade
 
-2
+<sup>1</sup> Bei der Kantonspolizei bestehen folgende Dienstgrade: \*
 
-2/2008
+- 1. Oberst;
+- 2. Polizei-Oberstleutnant (Pol-Oberstlt);
+- 3. Polizei-Major (Pol-Maj);
+- 4. Polizei-Hauptmann (Pol-Hptm);
+- 5. Polizei-Oberleutnant (Pol-Oblt);
+- 6. Polizei-Leutnant (Pol-Lt);
+- 7. Polizei-Adjudant (Pol-Adj);
+- 8. Polizei-Feldweibel (Pol-Fw);
+- 9. Polizei-Wachtmeister mit besonderen Aufgaben (Pol-WmmbA);
+- 10. Polizei-Wachtmeister (Pol-Wm);
+- 11. Polizei-Korporal (Pol-Kpl);
+- 12. Polizei-Gefreiter (Pol-Gfr);
+- 13. Polizistin oder Polizist (Pol).
 
-Beförderungen der Kantonspolizei - RRV
+<sup>2</sup> Die Einreihung der Dienstgrade in die Lohnklassen richtet sich nach Anhang 1 zur Verordnung des Grossen Rates über die Besoldung des Staatspersonals (Besoldungsverordnung)[^2] .
 
-§ 8
-Die Beförderungen führen zu einer Neubeurteilung des Leistungsanteils in
-der höheren Lohnklasse.
-§ 9
-Zum Pol-WmmbA können befördert werden:
-Chefinnen und Chefs der Polizeiposten;
-Dienstgruppenchefinnen und -chefs;
-Stellvertreterinnen und Stellvertreter von Pol-Fw;
-Polizistinnen und Polizisten mit besonderen hauptamtlichen Aufgaben.
-§ 10
-Zum Pol-Fw können befördert werden:
-Chefinnen und Chefs der Polizeiposten und der Polizeihauptposten
-mit 4 bis 10 Mitarbeiterinnen oder Mitarbeiter;
-Dienstzweigchefinnen und -chefs;
-Stellvertreterinnen und Stellvertreter von Pol-Adj;
-Polizistinnen und Polizisten mit besonderen hauptamtlichen Aufgaben und einer höheren Fachausbildung oder vergleichbarem Fachwissen, welche während zwei aufeinander folgenden Jahren mit der
-Gesamtbeurteilung „A“ als WmmbA beurteilt worden sind.
-§ 11
-Zum Pol-Adj können befördert werden:
-Chefinnen und Chefs von Polizeihauptposten mit über 10 Mitarbeiterinnen und Mitarbeiter;
-Dienstchefinnen und -chefs;
-Stellvertreterinnen und Stellvertreter von Pol-Lt oder Abteilungschefs.
-§ 12
-Zum Pol-Lt können die Chefinnen und Chefs der Abteilungen sowie die
-Regionenchefs befördert werden.
-§ 13
-Zum Pol-Oblt können Abteilungschefs nach vier Jahren befördert werden.
+###### § 6 Grundsatz
 
-2/2008
+<sup>1</sup> Die Beförderungen zum Pol-Gfr, Pol-Kpl und Pol-Wm sind nicht an die Erfüllung von bestimmten Aufgaben gebunden.
 
-551.41
+<sup>2</sup> Alle anderen Beförderungen setzen nebst der erforderlichen Erfahrung und Eignung die Erfüllung einer besonderen Aufgabe im Sinne dieses Reglements voraus. Fallen die besonderen Aufgaben beziehungsweise die für den Dienstgrad erforderliche Funktion weg, können gradmässige Rückstufungen erfolgen.
 
-Neubeurteilung
+###### § 7 Polizei-Gefreiter, Polizei-Korporal, Polizei-Wachtmeister
 
-Polizei-Wachtmeister mit besonderen Aufgaben
+<sup>1</sup> Die Beförderung zum Pol-Gfr kann nach vier Dienstjahren erfolgen.
 
-PolizeiFeldweibel
+<sup>2</sup> Die Beförderung zum Pol-Kpl kann nach weiteren vier Dienstjahren erfolgen.
 
-Polizei-Adjutant
+<sup>3</sup> Die Beförderung zum Pol-Wm kann nach weiteren vier Dienstjahren erfolgen.
 
-Polizei-Leutnant
+<sup>4</sup> Die Dienstgrade Pol-Gfr, Pol-Kpl und Pol-Wm werden nicht übersprungen. Ausgenommen bleibt die Wahl zum Polizeioffizier.
 
-PolizeiOberleutnant
+<sup>5</sup> Dienstjahre in anderen gleichwertigen Polizeikorps können angerechnet werden.
 
-3
+###### § 8 Neubeurteilung
 
-551.41
+<sup>1</sup> Die Beförderungen führen zu einer Neubeurteilung des Leistungsanteils in der höheren Lohnklasse.
 
-PolizeiHauptmann
+###### § 9 \* Polizei-Wachtmeister mit besonderen Aufgaben
 
-Polizei-Major
+<sup>1</sup> Zum Pol-WmmbA können befördert werden:
 
-Beförderungen der Kantonspolizei - RRV
+- 1. Chefinnen und Chefs der Polizeiposten;
+- 2. Dienstgruppenchefinnen und Dienstgruppenchefs;
+- 3. Stellvertreterinnen und Stellvertreter von Pol-Fw;
+- 4. Polizistinnen und Polizisten mit besonderen hauptamtlichen Aufgaben.
 
-§ 14
-Zum Pol-Hptm kann die Stellvertreterin oder der Stellvertreter des Kommandanten befördert werden.
-§ 15
-Zum Polizei-Major kann die Kommandantin oder der Kommandant befördert werden.
+###### § 10 \* Polizei-Feldweibel
 
-III. Schlussbestimmungen
-Aufhebung
-bisherigen
-Rechtes
+<sup>1</sup> Zum Pol-Fw können befördert werden:
 
-§ 16
-Die Verordnung des Regierungsrates über die Beförderungen der Kantonspolizei vom 19. Mai 1992 wird aufgehoben.
+- 1. Chefinnen und Chefs der Polizeiposten und der Polizeihauptposten mit vier bis zehn Mitarbeiterinnen und Mitarbeitern;
+- 2. Dienstzweigchefinnen und Dienstzweigchefs;
+- 3. Stellvertreterinnen und Stellvertreter von Pol-Adj;
+- 4. Polizistinnen und Polizisten mit besonderen hauptamtlichen Aufgaben und einer höheren Fachausbildung oder vergleichbarem Fachwissen, die während zwei aufeinander folgenden Jahren mit der Gesamt-beurteilung „A“ als WmmbA beurteilt worden sind.
 
-Inkrafttreten
+###### § 11 \* Polizei-Adjutant
 
-§ 17
-Diese Verordnung tritt auf den 1. Mai 2008 in Kraft.
+<sup>1</sup> Zum Pol-Adj können befördert werden:
 
-4
+- 1. Chefinnen und Chefs von Polizeihauptposten mit über zehn Mitarbeiterinnen und Mitarbeitern;
+- 2. Dienstchefinnen und Dienstchefs;
+- 3. Stellvertreterinnen und Stellvertreter von Abteilungsleiterinnen und Abteilungsleitern.
 
-2/2008
+###### § 12 \* Polizei-Leutnant, Polizei-Oberleutnant
+
+<sup>1</sup> Zum Pol-Lt können die Inhaberinnen und Inhaber der von der Kommandantin oder dem Kommandanten bezeichneten Offiziersfunktionen befördert werden.
+
+<sup>2</sup> Die Beförderung zum Pol-Oblt kann nach vier Dienstjahren als Pol-Lt erfolgen.
+
+###### § 13 \* Pol-Hauptmann, Polizei-Major
+
+<sup>1</sup> Zum Pol-Hptm können die Abteilungsleiterinnen und Abteilungsleiter befördert werden.
+
+<sup>2</sup> Die Beförderung zum Pol-Maj kann nach vier Dienstjahren als Pol-Hptm erfolgen.
+
+###### § 14 \* Polizei-Oberstleutnant
+
+<sup>1</sup> Zum Pol-Oberstlt kann die Stellvertreterin oder der Stellvertreter der Kommandantin oder des Kommandanten befördert werden.
+
+###### § 15 \* Oberst
+
+<sup>1</sup> Zum Oberst kann die Kommandantin oder der Kommandant befördert werden.
+
+# 3. Schlussbestimmungen
+
+###### § 16 Aufhebung bisherigen Rechtes
+
+<sup>1</sup> Die Verordnung des Regierungsrates über die Beförderungen der Kantonspolizei vom 19. Mai 1992 wird aufgehoben.
+
+###### § 17 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt auf den 1. Mai 2008 in Kraft.
+
+ABl. 13/2008
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 25.03.2008 | 01.05.2008 | Erstfassung | ABl. 13/2008 |
+| § 5 Abs. 1 | 06.12.2011 | 01.01.2012 | geändert | 49/2011 |
+| § 9 | 06.12.2011 | 01.01.2012 | geändert | 49/2011 |
+| § 10 | 06.12.2011 | 01.01.2012 | geändert | 49/2011 |
+| § 11 | 06.12.2011 | 01.01.2012 | geändert | 49/2011 |
+| § 12 | 06.12.2011 | 01.01.2012 | geändert | 49/2011 |
+| § 13 | 06.12.2011 | 01.01.2012 | geändert | 49/2011 |
+| § 14 | 06.12.2011 | 01.01.2012 | geändert | 49/2011 |
+| § 15 | 06.12.2011 | 01.01.2012 | geändert | 49/2011 |
+
+[^1]: Aufgehoben per 1. Juni 2012.
+[^2]: RB 177.22
