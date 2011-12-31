@@ -4,8 +4,8 @@ sr: "0.232.112.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2810_2810_2810"
 title: "Regolamento di esecuzione comune del 18 gennaio 1996 all'Accordo di Madrid per la registrazione internazionale dei marchi ed al Protocollo relativo a tale Accordo (con Tabella e Istruzioni)"
 lang: "it"
-version: "2009-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2810_2810_2810/20090901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2810_2810_2810-20090901-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2810_2810_2810/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2810_2810_2810-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ relativo a tale Accordo
 Adottato dall’Assemblea dell’Unione di Madrid il 18 gennaio 1996
 Entrato in vigore il 1° aprile 1996
 
-(Stato 1° settembre 2009)
+(Stato 1° gennaio 2012)
 
 Indice2
 Capitolo 1: Disposizioni generali
@@ -59,7 +59,7 @@ un’opposizione secondo l’articolo 5.2)c) del Protocollo
 
 RU 1996 2810
 1
-Il testo originale francese.
+Dal testo originale francese.
 2
 Aggiornato dalle Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001
 (RU 2004 5131), del 1° ott. 2003 (RU 2005 111), del 3 ott. 2007 (RU 2009 283) e del 30
@@ -326,7 +326,7 @@ in virtù dell’Accordo o del Protocollo. Tuttavia,
 
 Introdotto dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001, in vigore dal
 1° apr. 2002 (RU 2004 5131). Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di
-Madrid del 3 ott. 2006 (RU 2007 2865).
+Madrid del 3 ott. 2006, in vigore dal 3 ott. 2006 (RU 2007 2865).
 Introdotto dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001, in vigore dal
 1° apr. 2002 (RU 2004 5131).
 Introdotta dalla Dec. dell’Assemblea dell’Unione di Madrid del 3 ott. 2007, in vigore dal
@@ -3114,22 +3114,19 @@ iii) qualsiasi dichiarazione fatta in virtù dell’articolo 8.7) del Protocollo
 iv)178 qualsiasi notifica fatta in virtù della regola 34.2)b) o 3)a);
 v)179 l’elenco dei giorni in cui è previsto che l’Ufficio internazionale non sarà
 aperto al pubblico durante l’anno civile in corso e l’anno civile successivo.
-3) [Numero di esemplari per gli Uffici delle parti contraenti]
-a)
+3) Il bollettino è pubblicato sul sito Internet dell’Organizzazione Mondiale della
+Proprietà Intellettuale.180
+4) ...181
 
 175
 176
 177
 178
 179
+180
+181
 
 56
-
-L’Ufficio internazionale invia all’Ufficio di ciascuna parte contraente esemplari del bollettino. Ciascun Ufficio ha diritto, gratuitamente, a due esemplari e quando, durante un dato anno civile, il numero delle designazioni iscritte
-nei confronti della parte contraente considerata è superiore a 2000, ad un ulteriore esemplare l’anno successivo, più un esemplare supplementare ogni
-1000 designazioni oltre le 2000. Ciascuna parte contraente può acquistare
-ogni anno, alla metà del prezzo d’abbonamento, un numero di esemplari pari
-a quello a cui ha diritto gratuitamente.
 
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 in vigore dal 1° apr. 2002 (RU 2004 5131).
@@ -3141,19 +3138,16 @@ Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 
 in vigore dal 1° apr. 2002 (RU 2004 5131).
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 in vigore dal 1° apr. 2002 (RU 2004 5131).
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 5 ott. 2011,
+in vigore dal 1° gen. 2012 (RU 2015 3965).
+Abrogato dalla Dec. dell’Assemblea dell’Unione di Madrid del 3 ott. 2006, con effetto dal
+1° apr. 2007 (RU 2009 279).
 
 Registrazione internazionale dei marchi. RE comune dell’Acc. di Madrid
 
-b)
+Regola 33
 
 0.232.112.21
-
-Se il bollettino è disponibile sotto più di una forma, ciascun Ufficio può
-scegliere la forma sotto cui desidera ricevere qualsiasi esemplare a cui ha
-diritto.180
-
-4) ...181
-Regola 33
 
 Base dati informatizzata
 
@@ -3183,17 +3177,23 @@ Importo e pagamento degli emolumenti e tasse182
 virtù dell’Accordo, del Protocollo o del presente regolamento di esecuzione, salvo le
 tasse individuali, sono indicati nella tabella degli emolumenti e tasse che figura in
 allegato al presente regolamento di esecuzione del quale è parte integrante.183
+2) [Pagamenti]184
+a)185 Gli emolumenti e tasse che figurano nella tabella degli emolumenti e tasse
+possono essere pagati all’Ufficio internazionale dal depositante o dal titolare
+o, quando l’Ufficio della parte contraente del titolare accetta di percepirli e
+trasferirli ed il depositante o il titolare lo desidera, da tale Ufficio.
+b) Gli emolumenti e tasse che figurano nella tabella degli emolumenti e tasse possono essere pagati all’Ufficio internazionale
 
-180
+182
 
-Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 3 ott. 2006,
-in vigore dal 1° apr. 2007 (RU 2009 279).
-181 Abrogato dalla Dec. dell’Assemblea dell’Unione di Madrid del 3 ott. 2006, con effetto dal
-1° apr. 2007 (RU 2009 279).
-182 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 in vigore dal 1° apr. 2002 (RU 2004 5131).
 183 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 in vigore dal 4 ott. 2001 (RU 2004 5131).
+184 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
+185 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
 
 57
 
@@ -3201,13 +3201,9 @@ in vigore dal 4 ott. 2001 (RU 2004 5131).
 
 Proprietà industriale
 
-2) [Pagamenti]184
-a)185 Gli emolumenti e tasse che figurano nella tabella degli emolumenti e tasse
-possono essere pagati all’Ufficio internazionale dal depositante o dal titolare
-o, quando l’Ufficio della parte contraente del titolare accetta di percepirli e
-trasferirli ed il depositante o il titolare lo desidera, da tale Ufficio.
-b) Gli emolumenti e tasse che figurano nella tabella degli emolumenti e tasse possono essere pagati all’Ufficio internazionale
-i) per mezzo di un prelievo da un conto corrente aperto presso l’Ufficio
+i)
+
+per mezzo di un prelievo da un conto corrente aperto presso l’Ufficio
 internazionale,
 ii) per mezzo di un versamento sul conto corrente postale svizzero
 dell’Ufficio internazionale o su qualsiasi conto bancario dell’Ufficio
@@ -3215,9 +3211,6 @@ internazionale indicato allo scopo,
 iii) per mezzo di assegno bancario,
 iv) per mezzo di un versamento in contanti all’Ufficio internazionale.
 3) [Tassa individuale pagabile in due rate]
-
-184
-
 a)
 
 Una parte contraente che fa, o che ha fatto, una dichiarazione in virtù
@@ -3247,10 +3240,18 @@ d)
 L’Ufficio internazionale trasmette la notifica al titolare. Se la seconda rata
 della tassa individuale è pagata entro il termine applicabile, l’Ufficio internazionale iscrive il pagamento nel registro internazionale e notifica tale fatto
 all’Ufficio della parte contraente considerata. Se la seconda rata della tassa
+individuale non è pagata entro il termine applicabile, l’Ufficio internazionale
+notifica tale fatto all’Ufficio della parte contraente considerata, radia la registrazione internazionale dal registro internazionale in relazione alla parte
+contraente considerata e notifica questo fatto al titolare.186
+
+4) [Modalità di pagamento degli emolumenti e delle tasse all’Ufficio internazionale]
+Gli emolumenti e tasse sono pagati all’Ufficio internazionale secondo le modalità
+specificate nelle istruzioni amministrative.187
+186
 
 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
-185 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 4 ott. 2001 (RU 2004 5131).
+187 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
 in vigore dal 1° apr. 2002 (RU 2004 5131).
 
 58
@@ -3259,12 +3260,6 @@ Registrazione internazionale dei marchi. RE comune dell’Acc. di Madrid
 
 0.232.112.21
 
-individuale non è pagata entro il termine applicabile, l’Ufficio internazionale
-notifica tale fatto all’Ufficio della parte contraente considerata, radia la registrazione internazionale dal registro internazionale in relazione alla parte
-contraente considerata e notifica questo fatto al titolare.186
-4) [Modalità di pagamento degli emolumenti e delle tasse all’Ufficio internazionale]
-Gli emolumenti e tasse sono pagati all’Ufficio internazionale secondo le modalità
-specificate nelle istruzioni amministrative.187
 5) [Indicazioni che corredano il pagamento] Al momento del pagamento di un
 emolumento o di una tassa all’Ufficio internazionale, occorre indicare
 i)
@@ -3308,27 +3303,10 @@ Quando una designazione in conformità della regola 24 è presentata
 dall’Ufficio della parte contraente del titolare e quando l’ammontare degli
 emolumenti e tasse che devono essere pagati per questa designazione è
 modificato tra, da un lato, la data di ricezione da parte dell’Ufficio della
-
-186
-
-Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 4 ott. 2001 (RU 2004 5131).
-187 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
-188 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
-189 Introdotto dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001, in vigore dal
-1° apr. 2002 (RU 2004 5131).
-
-59
-
-0.232.112.21
-
-Proprietà industriale
-
 richiesta del titolare per la suddetta designazione e, d’altro lato, la data in cui
 la designazione è ricevuta dall’Ufficio internazionale, gli emolumenti e tasse
 applicabili sono quelli che erano in vigore alla prima di queste due date.
+
 c)
 
 Quando si applica l’alinea 3)a), l’ammontare della seconda rata della tassa
@@ -3341,11 +3319,24 @@ Quando l’ammontare degli emolumenti e tasse che devono essere pagati per
 il rinnovo di una registrazione internazionale è modificato tra la data del
 pagamento e la data in cui il rinnovo deve essere effettuato, l’ammontare che
 è applicabile è quello che era in vigore alla data del pagamento, o alla data
+
+188
+
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
+189 Introdotto dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001, in vigore dal
+1° apr. 2002 (RU 2004 5131).
+
+59
+
+0.232.112.21
+
+Proprietà industriale
+
 considerata essere quella del pagamento in conformità della regola 30.1)b).
 Quando il pagamento avviene dopo la data in cui il rinnovo doveva essere
 effettuato, l’ammontare che è applicabile è quello che era in vigore a tale
 data.
-
 e)
 
 Quando l’ammontare di qualsiasi emolumento o di qualsiasi tassa diversi
@@ -3379,6 +3370,15 @@ cambio delle Nazioni Unite.
 c)192 Quando, durante più di tre mesi consecutivi, il tasso ufficiale di cambio delle
 Nazioni Unite tra la valuta svizzera ed un’altra valuta nella quale l’ammontare di una tassa individuale è stato indicato da una parte contraente, è
 superiore o inferiore di almeno il 5 % in rapporto all’ultimo tasso di cambio
+applicato per la determinazione dell’ammontare della tassa individuale in
+valuta svizzera, l’Ufficio di questa parte contraente può chiedere al Direttore
+generale di stabilire un nuovo ammontare della tassa individuale in valuta
+svizzera sulla base del tasso ufficiale di cambio delle Nazioni Unite applicabile il giorno che precede quello in cui questa domanda è presentata. Il
+Direttore generale prende le disposizioni necessarie in tal senso. Il nuovo
+ammontare è applicabile a decorrere dalla data fissata dal Direttore generale,
+essendo convenuto che questa data è situata al più presto un mese ed al più
+tardi due mesi dopo la data della pubblicazione del suddetto ammontare sul
+bollettino.
 190
 
 Introdotto dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001, in vigore dal
@@ -3394,15 +3394,6 @@ Registrazione internazionale dei marchi. RE comune dell’Acc. di Madrid
 
 0.232.112.21
 
-applicato per la determinazione dell’ammontare della tassa individuale in
-valuta svizzera, l’Ufficio di questa parte contraente può chiedere al Direttore
-generale di stabilire un nuovo ammontare della tassa individuale in valuta
-svizzera sulla base del tasso ufficiale di cambio delle Nazioni Unite applicabile il giorno che precede quello in cui questa domanda è presentata. Il
-Direttore generale prende le disposizioni necessarie in tal senso. Il nuovo
-ammontare è applicabile a decorrere dalla data fissata dal Direttore generale,
-essendo convenuto che questa data è situata al più presto un mese ed al più
-tardi due mesi dopo la data della pubblicazione del suddetto ammontare sul
-bollettino.
 d)193 Quando, durante più di tre mesi consecutivi, il tasso ufficiale di cambio delle
 Nazioni Unite tra la valuta svizzera ed un’altra valuta nella quale l’ammontare di una tassa individuale è stato indicato da una parte contraente, è inferiore di almeno il 10 % in rapporto all’ultimo tasso di cambio applicato per
 la determinazione dell’ammontare della tassa individuale in valuta svizzera,
@@ -3438,18 +3429,6 @@ vi) qualsiasi domanda fatta da un Ufficio in virtù della prima frase dell’art
 vii) l’esistenza di un’azione giudiziaria o di una sentenza definitiva che abbia
 un’incidenza sulla domanda di base, sulla registrazione che ne risulta o sulla
 registrazione di base,
-
-193
-
-Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 sett. 1997,
-in vigore dal 1° gen. 1998 (RU 2000 695).
-
-61
-
-0.232.112.21
-
-Proprietà industriale
-
 viii)194 qualsiasi rifiuto in conformità della regola 17, della regola 24.9) o della
 regola 28.3), o qualsiasi dichiarazione in conformità delle regole 18bis o
 18ter, della regola 20bis.5) o della regola 27.4) o 5),
@@ -3460,15 +3439,28 @@ le informazioni comunicate in virtù della regola 20,
 
 xi) qualsiasi notifica in virtù della regola 21 e della regola 23,
 xii) qualsiasi rettifica del registro internazionale.
+
+193
+
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 sett. 1997,
+in vigore dal 1° gen. 1998 (RU 2000 695).
+194 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 30 set. 2008,
+in vigore dal 1° set. 2009 (RU 2015 3959).
+
+61
+
+0.232.112.21
 Regola 37
+
+Proprietà industriale
 
 Ripartizione degli emolumenti suppletivi e degli emolumenti
 complementari
 
 1) Il coefficiente indicato nell’articolo 8.5) e 6) dell’Accordo e nell’articolo 8.5) e
 6) del Protocollo è il seguente:
-per le parti contraenti che procedono ad un esame soltanto
-dei motivi assoluti di rifiuto
+per le parti contraenti che procedono ad un esame soltanto dei motivi
+assoluti di rifiuto
 
 due
 
@@ -3497,19 +3489,6 @@ Protocollo, è accreditata sul conto di questa parte contraente presso l’Uffic
 oppure nel mese che segue quello dell’iscrizione del pagamento della seconda rata
 della tassa individuale.
 
-194
-
-Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 30 set. 2008,
-in vigore dal 1° set. 2009 (RU 2015 3959).
-195 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
-
-62
-
-Registrazione internazionale dei marchi. RE comune dell’Acc. di Madrid
-
-0.232.112.21
-
 Capitolo 9:
 Disposizioni diverse
 Regola 39
@@ -3525,7 +3504,21 @@ dell’Accordo, del Protocollo o di entrambi da parte dello Stato successore, qu
 registrazione internazionale che era in vigore nella parte contraente predecessora alla
 data stabilita in conformità dell’alinea 2) produce i suoi effetti nello Stato successore
 se sono osservate le condizioni seguenti:196
+
+195
+
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
+196 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 3 ott. 2006,
+in vigore dal 3 ott. 2006 (RU 2007 2865).
+
+62
+
+Registrazione internazionale dei marchi. RE comune dell’Acc. di Madrid
+
 i)
+
+0.232.112.21
 
 deposito presso l’Ufficio internazionale, entro i sei mesi che seguono un
 parere indirizzato in tal senso dall’Ufficio internazionale al titolare della
@@ -3546,23 +3539,7 @@ confronti dell’estensione territoriale alla parte contraente predecessora e se
 5) Questa regola non si applica alla Federazione russa, né a uno Stato che abbia
 depositato presso il Direttore generale una dichiarazione in cui affermi di essere il
 prosecutore della personalità giuridica di una parte contraente.199
-196
-
-Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 3 ott. 2006,
-in vigore dal 3 ott. 2006 (RU 2007 2865).
-197 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 3 ott. 2006,
-in vigore dal 3 ott. 2006 (RU 2007 2865).
-198 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 3 ott. 2006,
-in vigore dal 3 ott. 2006 (RU 2007 2865).
-199 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 3 ott. 2006,
-in vigore dal 3 ott. 2006 (RU 2007 2865).
-
-63
-
-0.232.112.21
 Regola 40
-
-Proprietà industriale
 
 Entrata in vigore; disposizioni transitorie
 
@@ -3576,7 +3553,26 @@ i) una domanda internazionale di cui è stata ricevuta la richiesta di presentaz
 in virtù della regola 11.1)a) oppure c), dall’Ufficio d’origine prima del
 1° aprile 1996, è considerata, nei limiti in cui essa soddisfa le condizioni richieste dal regolamento d’esecuzione dell’Accordo, soddisfare
 le condizioni applicabili ai sensi della regola 14;
-ii) una domanda di iscrizione di una modifica in virtù della regola 20 del
+
+197
+
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 3 ott. 2006,
+in vigore dal 3 ott. 2006 (RU 2007 2865).
+198 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 3 ott. 2006,
+in vigore dal 3 ott. 2006 (RU 2007 2865).
+199 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 3 ott. 2006,
+in vigore dal 3 ott. 2006 (RU 2007 2865).
+200 [RU 1989 102, 1994 834]
+
+63
+
+0.232.112.21
+
+Proprietà industriale
+
+ii)
+
+una domanda di iscrizione di una modifica in virtù della regola 20 del
 regolamento d’esecuzione dell’Accordo inviata dall’Ufficio d’origine o
 da un altro Ufficio interessato all’Ufficio internazionale prima del
 1° aprile 1996, o la cui data di ricezione da parte dell’Ufficio d’origine
@@ -3598,24 +3594,9 @@ di una parte contraente designata prima del 1° aprile 1996 è considerata,
 nei limiti in cui soddisfa le condizioni richieste dal regolamento
 d’esecuzione dell’Accordo, soddisfare le condizioni applicabili ai sensi
 della regola 17.4) e 5) o della regola 19.2).
-
 b)201 Ai sensi della regola 34.7), gli emolumenti e tasse in vigore a qualsiasi data
 antecedente al 1° aprile 1996 sono gli emolumenti e tasse prescritti dalla
 regola 32 del regolamento di esecuzione dell’Accordo.
-
-200
-201
-
-64
-
-[RU 1989 102, 1994 834]
-Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
-
-Registrazione internazionale dei marchi. RE comune dell’Acc. di Madrid
-
-0.232.112.21
-
 c)202 Nonostante la regola 10.1), quando, in conformità della regola 34.7)a), gli
 emolumenti e tasse pagati per il deposito di una domanda internazionale
 sono gli emolumenti e tasse prescritti per 20 anni dalla regola 32 del regolamento di esecuzione dell’Accordo, non è dovuto un secondo versamento.
@@ -3627,12 +3608,28 @@ l’alinea 3).
 gli emolumenti e tasse richiesti sono stati pagati per 20 anni]
 a)
 
+201
+
 Quando una registrazione internazionale per la quale gli emolumenti e tasse
-richiesti erano stati pagati per 20 anni è oggetto di una designazione successiva in virtù della regola 24 e quando il termine di protezione in corso di
+richiesti erano stati pagati per 20 anni è oggetto di una designazione succes-
+
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
+202 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
+203 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
+in vigore dal 1° apr. 2002 (RU 2004 5131).
+
+64
+
+Registrazione internazionale dei marchi. RE comune dell’Acc. di Madrid
+
+0.232.112.21
+
+siva in virtù della regola 24 e quando il termine di protezione in corso di
 questa registrazione internazionale scade più di dieci anni dopo la data di
 entrata in vigore della designazione successiva quale era stata stabilita in
 conformità della regola 24.6), si applicano le disposizioni dei punti b) e c).
-
 b)
 
 Sei mesi prima della scadenza del primo periodo di dieci anni del termine di
@@ -3662,24 +3659,7 @@ L’Ufficio internazionale notifica agli Uffici delle parti contraenti designate
 che sono interessate il fatto che il pagamento è stato effettuato o meno per il
 secondo periodo di dieci anni e informa contemporaneamente il titolare.
 
-4)204 [Disposizioni transitorie riguardanti le lingue]
-
-202
-
-Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
-203 Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001,
-in vigore dal 1° apr. 2002 (RU 2004 5131).
-204 Introdotto dalla Dec. dell’Assemblea dell’Unione di Madrid del 1° ott. 2003
-(RU 2005 111). Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del
-3 ott. 2007, in vigore dal 1° set. 2008 (RU 2009 591).
-
-65
-
-0.232.112.21
-
-Proprietà industriale
-
+4) [Disposizioni transitorie riguardanti le lingue]
 a)
 
 La regola 6 così come era in vigore prima del 1° aprile 2004 continua ad
@@ -3699,11 +3679,16 @@ b)
 Ai fini del presente alinea, una domanda internazionale è considerata depositata alla data alla quale la richiesta di presentazione della domanda internazionale all’Ufficio internazionale è stata ricevuta o è considerata essere
 stata ricevuta, in conformità della regola 11.1)a) o c), dall’Ufficio di origine
 e una registrazione internazionale è considerata essere oggetto di una designazione successiva alla data alla quale la designazione successiva è presentata all’Ufficio internazionale, se è presentata direttamente dal titolare, o alla
+65
+
+0.232.112.21
+
+Proprietà industriale
+
 data alla quale la richiesta di presentazione della designazione successiva è
 stata consegnata all’Ufficio della parte contraente del titolare, se è presentata
-dall’intermediario di questo Ufficio.
-
-5)205 [Disposizione transitoria relativa alle dichiarazioni di concessione della protezione] Nessun Ufficio è tenuto a inviare dichiarazioni di concessione della protezione secondo la regola 18ter.1) prima del 1° gennaio 2011.
+dall’intermediario di questo Ufficio. 204
+5) [Disposizione transitoria relativa alle dichiarazioni di concessione della protezione] Nessun Ufficio è tenuto a inviare dichiarazioni di concessione della protezione secondo la regola 18ter.1) prima del 1° gennaio 2011. 205
 Regola 41206
 
 Istruzioni amministrative
@@ -3723,19 +3708,6 @@ relativi all’applicazione del presente regolamento di esecuzione.
 2) [Controllo dell’Assemblea] L’Assemblea può invitare il Direttore generale a
 modificare qualsiasi disposizione delle istruzioni amministrative, e il Direttore
 generale agisce in conseguenza.
-205
-
-Introdotto dalla Dec. dell’Assemblea dell’Unione di Madrid del 30 set. 2008, in vigore dal
-1° set. 2009 (RU 2015 3959).
-206 Introdotta dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001, in vigore dal
-1° apr. 2002 (RU 2004 5131).
-
-66
-
-Registrazione internazionale dei marchi. RE comune dell’Acc. di Madrid
-
-0.232.112.21
-
 3) [Pubblicazione ed entrata in vigore]
 a)
 
@@ -3752,11 +3724,21 @@ sua pubblicazione nel bollettino.
 delle istruzioni amministrative, da un canto, e una disposizione dell’Accordo, del Protocollo o del presente regolamento di esecuzione, dall’altro,
 quest’ultima prevale.
 
-67
+204
+
+Introdotto dalla Dec. dell’Assemblea dell’Unione di Madrid del 1° ott. 2003
+(RU 2005 111). Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del
+3 ott. 2007, in vigore dal 1° set. 2008 (RU 2009 591).
+205 Introdotto dalla Dec. dell’Assemblea dell’Unione di Madrid del 30 set. 2008, in vigore dal
+1° set. 2009 (RU 2015 3959).
+206 Introdotta dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001, in vigore dal
+1° apr. 2002 (RU 2004 5131).
+
+66
+
+Registrazione internazionale dei marchi. RE comune dell’Acc. di Madrid
 
 0.232.112.21
-
-Proprietà industriale
 
 Elenco delle tasse e degli emolumenti207
 1. Domande internazionali assoggettate esclusivamente
@@ -3831,14 +3813,14 @@ tassa individuale (vedasi il punto 2.4 qui di seguito)
 
 207
 
-68
-
 Aggiornato giusta la Dec. dell’Assemblea dell’Unione di Madrid del 3 ott. 2007,
 in vigore dal 1° set. 2008 (RU 2009 591).
 
-Registrazione internazionale dei marchi. RE comune dell’Acc. di Madrid
+67
 
 0.232.112.21
+
+Proprietà industriale
 
 Franchi
 svizzeri
@@ -3904,6 +3886,8 @@ dei servizi
 Le seguenti tasse devono essere pagate (regola 12.1)b)):
 4.1
 
+68
+
 Quando i prodotti e servizi non sono raggruppati per
 classi
 
@@ -3911,11 +3895,9 @@ classi
 ogni termine
 oltre i 20
 
-69
+Registrazione internazionale dei marchi. RE comune dell’Acc. di Madrid
 
 0.232.112.21
-
-Proprietà industriale
 
 Franchi
 svizzeri
@@ -3985,11 +3967,11 @@ devono essere pagate tasse individuali (vedasi il punto
 
 100
 
-70
-
-Registrazione internazionale dei marchi. RE comune dell’Acc. di Madrid
+69
 
 0.232.112.21
+
+Proprietà industriale
 
 Franchi
 svizzeri
@@ -4056,6 +4038,8 @@ medesima domanda
 8. Informazioni riguardanti le registrazioni internazionali
 8.1
 
+70
+
 Compilazione di un estratto autenticato del Registro
 internazionale consistente in un’analisi della situazione
 di una registrazione internazionale (estratto autenticato
@@ -4066,11 +4050,9 @@ per ogni pagina oltre la terza
 155
 10
 
-71
+Registrazione internazionale dei marchi. RE comune dell’Acc. di Madrid
 
 0.232.112.21
-
-Proprietà industriale
 
 Franchi
 svizzeri
@@ -4088,6 +4070,10 @@ ad una registrazione internazionale (estratto autenticato
 semplice),
 fino a tre pagine
 per ogni pagina oltre la terza
+
+77
+2
+
 Dichiarazione singola o informazione singola fornita per
 iscritto
 per una sola registrazione internazionale
@@ -4101,22 +4087,19 @@ registrazione internazionale, per pagina
 
 5
 
+77
+
 9. Servizi speciali
 L’Ufficio internazionale è autorizzato a percepire una tassa, il cui
 ammontare sarà fissato dall’Ufficio medesimo, per le operazioni
 che devono essere effettuate d’urgenza e per i servizi che non sono
 coperti da questa tabella degli emolumenti e tasse.
 
-72
-
-77
-2
-
-77
-
-Registrazione internazionale dei marchi. RE comune dell’Acc. di Madrid
+71
 
 0.232.112.21
+
+Proprietà industriale
 
 Istruzioni amministrative per l’applicazione dell’Accordo di Madrid
 concernente la registrazione internazionale dei marchi e del Protocollo
@@ -4192,18 +4175,18 @@ Istruzione 19
 
 208
 
+72
+
 Pagamento degli emolumenti e tasse
 Modalità di pagamento
 
 Introdotte dalla Dec. dell’Assemblea dell’Unione di Madrid del 26 set. 2001 (RU 2004
 5131). Aggiornate delle Dec. dell’Assemblea dell’Unione di Madrid del 1° ott. 2003
-(RU 2005 111) e del 3 ott. 2007 (RU 2009 283).
+(RU 2005 111) e del 3 ott. 2007, in vigore dal 1° gen. 2008 (RU 2009 283).
 
-73
+Registrazione internazionale dei marchi. RE comune dell’Acc. di Madrid
 
 0.232.112.21
-
-Proprietà industriale
 
 Parte prima:
 Definizioni
@@ -4252,8 +4235,6 @@ Designazione successiva alla registrazione internazionale
 Una designazione successiva deve essere fatta sul modulo MM4.
 Istruzione 4
 
-74
-
 Altri moduli ufficiali
 
 a)
@@ -4285,9 +4266,11 @@ f)
 Una domanda d’iscrizione di una licenza deve essere fatta sul modulo
 MM13.
 
-Registrazione internazionale dei marchi. RE comune dell’Acc. di Madrid
+73
 
 0.232.112.21
+
+Proprietà industriale
 
 g)
 
@@ -4359,12 +4342,13 @@ interessato. Trattandosi di comunicazioni elettroniche di cui all’istruzione 1
 una firma può essere sostituita da un modo di identificazione da determinare
 dall’Ufficio internazionale.
 
-75
+74
 
-0.232.112.21
+Registrazione internazionale dei marchi. RE comune dell’Acc. di Madrid
+
 Istruzione 8
 
-Proprietà industriale
+0.232.112.21
 
 Comunicazioni per telecopia
 
@@ -4414,8 +4398,6 @@ i)
 
 ii)
 
-76
-
 Comunicazioni elettroniche; ricevuta e data di ricezione da parte
 dell’Ufficio internazionale di una trasmissione elettronica
 
@@ -4423,10 +4405,11 @@ Se un Ufficio lo desidera, le comunicazioni tra tale Ufficio e l’Ufficio
 internazionale, compresa la presentazione della domanda internazionale, saranno effettuate attraverso mezzi elettronici in base alle modalità convenute tra l’Ufficio internazionale e l’Ufficio interessato.
 Le comunicazioni tra l’Ufficio internazionale e i depositanti e i titolari
 possono essere effettuate attraverso mezzi elettronici nel momento e
-
-Registrazione internazionale dei marchi. RE comune dell’Acc. di Madrid
+75
 
 0.232.112.21
+
+Proprietà industriale
 
 secondo modalità stabiliti dall’Ufficio internazionale, le cui prescrizioni
 dettagliate sono pubblicate nel Bollettino.
@@ -4480,11 +4463,11 @@ indirizzi diversi, deve essere indicato un indirizzo unico per la corrispondenza
 Quando tale indirizzo non è indicato, l’indirizzo per la corrispondenza è l’indirizzo
 della persona che è nominata per prima.
 
-77
+76
+
+Registrazione internazionale dei marchi. RE comune dell’Acc. di Madrid
 
 0.232.112.21
-
-Proprietà industriale
 
 Parte quinta:
 Notifica di rifiuti provvisori
@@ -4522,9 +4505,6 @@ iscritti e l’Ufficio internazionale potrà disporne.
 Parte sesta:
 Numerazione delle registrazioni internazionali
 Istruzione 16 Numerazione risultante da un cambiamento parziale di titolare
-
-78
-
 a)
 
 La cessione o qualsiasi altro trasferimento della registrazione internazionale
@@ -4534,11 +4514,11 @@ della registrazione internazionale di cui una parte è stata ceduta o trasferita
 
 b)
 
-Qualsiasi parte ceduta o trasferita è radiata sotto il numero di detta registrazione internazionale ed è oggetto di una registrazione internazionale separa-
-
-Registrazione internazionale dei marchi. RE comune dell’Acc. di Madrid
+Qualsiasi parte ceduta o trasferita è radiata sotto il numero di detta registrazione internazionale ed è oggetto di una registrazione internazionale separa77
 
 0.232.112.21
+
+Proprietà industriale
 
 ta. Tale registrazione internazionale separata porta il numero, unito ad una
 lettera maiuscola, della registrazione internazionale di cui una parte è stata
@@ -4571,10 +4551,4 @@ iii) per mezzo di una carta di credito, quando, nel caso di una comunicazione
 elettronica menzionata nell’istruzione 11, un’interfaccia elettronica è stata
 messa a disposizione dall’Ufficio internazionale per un pagamento in linea.
 
-79
-
-0.232.112.21
-
-80
-
-Proprietà industriale
+78
