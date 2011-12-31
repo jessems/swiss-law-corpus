@@ -1,183 +1,208 @@
 ---
 jurisdiction: "SZ"
 number: "312.421"
-title: "Verordnung zur Kantonalen Vollzugsverordnung zum Bundesgesetz über die Bekämpfung von Tierseuchen"
+title: "Vollzugsverordnung zur Veterinärverordnung"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/82025/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/82026/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16642"
 format: "pdf"
 ---
 
 312.421
-Verordnung zur Kantonalen Vollzugsverordnung zum Bundesgesetz über die
-Bekämpfung von Tierseuchen 1
-(Vom 5. Februar 1992)
+Vollzugsverordnung zur Veterinärverordnung
 
-Der Regierungsrat des Kantons Schwyz,
-gestützt auf § 27 der Kantonalen Vollzugsverordnung zum Bundesgesetz über
-die Bekämpfung von Tierseuchen vom 28. November 1991, 2
-
-beschliesst:
-I. Organisation und Zuständigkeit
-§13
-
-Departement
-
-Das für den Vollzug zuständige Departement ist das Departement des Innern.
-§2
-
-Viehinspektoratskreise
-
-Der Bezirk Einsiedeln wird in sieben und die Gemeinden Arth, Unteriberg,
-Schübelbach, Tuggen, Freienbach und Feusisberg werden in je zwei Viehinspektoratskreise aufgeteilt. Das Departement legt die Grenzen fest.
-2
-Alle übrigen Gemeinden bilden je einen einzigen Viehinspektoratskreis.
 1
 
+(Vom 14. Februar 2012)
+
+Der Regierungsrat des Kantons Schwyz,
+gestützt auf § 46 Abs. 1 der Veterinärverordnung vom 26. Oktober 2011,2
+
+beschliesst:
+§1
+
+Ausschluss oder Herabsetzung der Entschädigung bei Tierverlusten
+
+Die Entschädigung für Tierverluste wird über die Ausschluss- und Herabsetzungsgründe gemäss Bundesgesetzgebung hinaus verweigert oder herabgesetzt,
+wenn:
+a) den kranken Tieren nicht die nötige Behandlung und Pflege zuteilwurde,
+insbesondere wenn kein Tierarzt zugezogen oder Haltevorschriften missachtet wurden;
+b) der Verwertungsertrag durch fahrlässiges Verhalten des Tierhalters beeinträchtigt wurde;
+c) bei umgestandenen oder geschlachteten Tieren Unterlagen zur Sicherung
+der Diagnose, wie tierärztliche Befunde, Sektionsberichte, Laborbefunde
+oder für die Schätzung nötige Unterlagen bezüglich Abstammung, Milchleistung, Trächtigkeit usw. nicht oder nur teilweise vorliegen;
+d) Tierhalterbeiträge nicht entrichtet werden.
+§2
+
+Datenbank für die Registrierung von Hunden
+
+Die Datenbank für die Registrierung von im Kanton Schwyz gehaltenen Hunden
+ist die Animal Identity Service AG (ANIS).
 §3
 
-Bieneninspektoratskreise
+Anlagen zur Tierkörperbeseitigung
 
-Der Kanton wird in drei Bieneninspektoratskreise aufgeteilt:
-a) Kreis 1: Bezirk Schwyz ohne die Gemeinden Oberiberg, Unteriberg und
-Alpthal, Bezirk Gersau und Bezirk Küssnacht;
-b) Kreis 2: Bezirk Einsiedeln, Bezirk Höfe und die Gemeinden Oberiberg, Unteriberg und Alpthal;
-c) Kreis 3: Bezirk March.
-II. Einrichtungen
+Regionale Tierkörpersammelstellen befinden sich in:
+a) Altendorf: für die Bezirke March, Höfe und Einsiedeln sowie die Gemeinden
+Unteriberg, Oberiberg und Alpthal;
+b) Schwyz: für die übrigen Gemeinden des Bezirks Schwyz und die Bezirke
+Gersau und Küssnacht.
+2
+Die Tierkörperbeseitigungsanlage ist die Tiermehlfabrik Bazenheid.
+1
+
 §4
 
 Notschlachtlokale
 
-1
-Regionale Notschlachtlokale bestehen in:
-a) Schwyz: für den Bezirk Schwyz ohne die Gemeinden Oberiberg, Unteriberg
-und Alpthal sowie die Bezirke Gersau und Küssnacht;
-b) Einsiedeln: für den Bezirk Einsiedeln und die Gemeinden Oberiberg, Unteriberg und Alpthal;
-c) Schübelbach: für den Bezirk March;
-d) Samstagern: für den Bezirk Höfe.
-2
-Die Träger der Notschlachtlokale regeln die Benützung und setzen die Gebühren fest.
-
-SRSZ 1.2.2009
+Notschlachtlokale bestehen in:
+a) Einsiedeln: für den Bezirk Einsiedeln und die Gemeinden Unteriberg, Oberiberg und Alpthal;
+b) Schwyz: für die übrigen Gemeinden des Bezirks Schwyz sowie die Bezirke
+Gersau und Küssnacht;
+SRSZ 1.2.2013
 
 1
 
 312.421
-Die ungedeckten Betriebskosten sind unter Vorlage der Jahresrechnung beim
-Departement geltend zu machen. Sie werden übernommen, soweit angemessene
-Gebühren erhoben worden sind.
-3
-
+c) Schübelbach: für den Bezirk March;
+d) Samstagern: für den Bezirk Höfe.
 §5
 
-Regionale Sammelstellen
+Massnahmen bei verhaltensauffälligen Hunden
 
-Regionale Sammelstellen, wo die Tierkörper aus den Gemeindesammelstellen
-nach Weisung des Departementes abzuliefern sind, bestehen in:
-a) Schwyz;
-b) Altendorf.
-2
-Die Träger der regionalen Sammelstellen regeln die Benützung und erheben
-die Gebühren. Die ungedeckten Betriebskosten sind unter Vorlage der Jahresrechnung beim Departement geltend zu machen.
+Der Kantonstierarzt ordnet die erforderlichen Massnahmen an, wenn:
+a) die Halter von Hunden ihren Pflichten nicht nachkommen;
+b) Bissverletzungen gemeldet werden;
+c) ein schwerwiegender Verdacht einer Bedrohung besteht;
+d) Verhaltensauffälligkeiten festgestellt werden.
+2 Er kann insbesondere:
+a) Weisungen über Erziehung, Pflege oder Unterbringung des Hundes erlassen;
+b) Weisungen über Beaufsichtigung einschliesslich Leinen- und Maulkorbzwang
+erlassen;
+c) einen Hund zulasten des Halters unter Beobachtung stellen;
+d) einen Wesenstest des Hundes anordnen;
+e) den Besuch eines Erziehungskurses für Hunde anordnen;
+f) in schwerwiegenden Fällen die Hundehaltung verbieten oder die Beseitigung
+des Hundes anordnen.
 1
 
 §6
 
-Direkte Entsorgung
+Bewilligungspflichtige Tiergesundheitsberufe
 
-Ganze Tierkörper von verendetem Grossvieh oder grosse Mengen von verendetem
-Kleinvieh werden direkt ab Gehöft entsorgt. Der Tierhalter meldet das Bedürfnis
-dem Kontrolltierarzt, der das Begehren beurteilt und den Abholdienst mit der
-Tierkörperbeseitigungsanlage vereinbart.
+Eine Berufsausübungsbewilligung des Kantonstierarztes benötigen:
+a) Tierärzte;
+b) Besamungstechniker.
 §7
 
-Tierkörperbeseitigung
+Besamungstechniker
 
-Die Tierkörperbeseitigungsanlage, wo die Tierkörper abzuliefern und zu beseitigen sind, ist die ECOREC SURSEE AG.
-2
-Der zuständige Kontrolltierarzt kann das Vergraben von Tierkörpern ausserhalb
-von Grundwasserschutzzonen und von Quelleneinzugsgebieten bewilligen, wenn
-die Bergung und der Transport der Tierkörper in die Beseitigungsanlage unzumutbar sind.
 1
+Besamungstechniker sind berechtigt, die Besamungstauglichkeit festzustellen
+und Samen zu übertragen.
+2
+Sie sind nicht berechtigt, weitere Diagnosen zu stellen oder weitere Eingriffe
+und Behandlungen durchzuführen.
+3
+Sie üben ihre Tätigkeit innerhalb ihrer Kompetenzen sorgfältig aus. Bei Verdacht auf Krankheiten haben sie einen Tierarzt beizuziehen.
 
 §8
 
-Besondere Abfälle
+Privatapotheken von Praxisgemeinschaften
 
-Das gewerbsmässige Einsammeln und Verwertung von Tierkörpern, Metzgerei-,
-Fleisch-, Fisch-, Küchen- und Speiseabfällen sowie von Rückständen aus der
-Milchverarbeitung als Tierfutter ist nur gestattet, wenn der Kantonstierarzt eine
-Bewilligung erteilt hat.
-2
-Die Verursacher von Schlachtnebenprodukten haben Metzgerei- und Fleischabfälle, Schlachtnebenprodukte sowie Stoffwechselprodukte auf eigene Kosten zu
-entsorgen. Sie haben dem Departement den Nachweis über eine langfristig
-gesicherte Entsorgung vorzulegen.
-1
-
-III. Beiträge
+Dem Kantonstierarzt sind zu melden:
+a) die Mitglieder der Praxisgemeinschaft und die fachtechnisch verantwortliche
+Person, wenn mehrere Tierärzte gemeinsam eine Privatapotheke betreiben;
+b) wesentliche betriebliche Änderungen, wie Änderungen des Standorts, der
+räumlichen Verhältnisse, der Mitglieder oder der fachtechnisch verantwortlichen Person einer gemeinsam geführten Privatapotheke.
 §9
 
-Untersuchungskosten
+Kosten der Tierseuchenbekämpfung
 
-Der Kanton trägt die Untersuchungskosten für alle vom Bund als anzeigepflichtig erklärten Tierkrankheiten, sofern ein Seuchenverdacht besteht und dieser
-dem Kantonstierarzt ordnungsgemäss gemeldet worden ist.
+1
+Als Kosten der Tierseuchenbekämpfung gelten insbesondere die Aufwendungen für:
+
 2
 
 312.421
+a) amtliche Vollzugsorgane, Tierärzte und Hilfspersonen der im Rahmen der
+Tierseuchenbekämpfung und Überwachung angeordneten Massnahmen;
+b) Untersuchungen, die vom Kantonstierarzt angeordnet oder mit dessen Zustimmung durchgeführt wurden;
+c) Arzneimittel bei angeordneten Impfungen oder Behandlungen;
+d) Desinfektionsmittel bei angeordneten Desinfektionen;
+e) Transport, Schätzung und Verwertung im Rahmen der Tierseuchenbekämpfung;
+f) Entsorgung tierischer Nebenprodukte bei Seuchenfällen.
+2
+Die Kosten der Tierseuchenbekämpfung werden bis zu 80% dem Tierhalter
+übertragen, wenn:
+a) die Massnahme eine Seuche betrifft, für die das Bekämpfungsziel keine
+Ausrottung vorsieht;
+b) die Massnahme vom Tierhalter im Rahmen seiner Eigenkontrolle zu treffen
+ist;
+c) die Massnahme auf Antrag oder in Zusammenhang mit einem Antrag des
+Tierhalters getroffen wird;
+d) die Massnahme durch eine besondere Tätigkeit des Tierhalters, wie insbesondere Aus- oder Einfuhr von Tieren, Ausstellungen und Märkte, Viehhandel
+oder dem Betrieb einer Besamungsstation verursacht wird;
+e) der Tierhalter seuchenpolizeiliche Anordnungen missachtet, seine Meldepflicht nicht befolgt oder eine Seuche in anderer Weise mitverschuldet hat.
+3
+Anstände über die Kostentragung entscheidet der Kantonstierarzt.
 § 10
 
-Tierverluste
+Kostenbeteiligung an regionalen Tierkörpersammelstellen
 
-Entschädigungen für Tierverluste werden unter Anrechnung eines allfälligen
-Verwertungserlöses nach folgenden Prozentsätzen des Schatzungswertes ausgerichtet:
-a) 90 Prozent bei folgenden Tierkrankheiten:
-Rinderpest, Lungenseuche der Rinder, Maul- und Klauenseuche, Milzbrand,
-Rauschbrand, Tuberkulose, Brucellose Tollwut, Rickettsiosen, Leptospirosen, Sallmonellosen, Aujeszkyscher Krankheit der Rinder, Schafe und Ziegen, Infektiöser Bovine Rhinotracheitis - infektiöser Pustulöse Vulvovaginitis
-(IBR-lPV), Spongiforme Enzephalopathie der Wiederkäuer (VSEW);
-b) 80 Prozent bei folgenden Tierkrankheiten:
-Infektiöser Agalaktie der Schafe und Ziegen, bösartiger Faulbrut der Bienen,
-Sauerbrut der Bienen;
-c) 70 Prozent bei folgenden Tierkrankheiten:
-Rotz, klassischer und afrikanischer Viruspest der Schweine, Vesikulärkrankheit der Schweine, Aujeszkyscher Krankheit der Schweine.
-2
-Bei Schafen, Ziegen und Schweinen wird die Entschädigung des Tiereigentümers auf jene Zahl der Tiere beschränkt, für die Ietztmals ein Tierseuchenbeitrag bezahlt wurde.
-1
-
+Die Gemeinden, welche keine eigene Gemeindesammelstelle betreiben und ihre
+tierischen Nebenprodukte direkt in die regionale Sammelstelle bringen, haben
+dem Kanton jährlich pro Einwohner einen Beitrag von Fr. 2.50 zu entrichten.
 § 11
 
-Tiergesundheitsdienste
+Tierhalterbeiträge
 
-Der Kanton leistet Beiträge an folgende Tiergesundheitsdienste:
-a) Schweinegesundheitsdienst (SGD);
-b) Ziegengesundheitsdienst (ZGD).
-IV. Schlussbestimmungen
+1
+Von den Tierhaltern werden jährlich folgende Beiträge erhoben, sofern die
+Gesamtsumme der einzufordernden Beiträge Fr. 20.-- übersteigt:
+a) je Grossvieheinheit
+Fr. 6.-b) je Bienenvolk
+Fr. 1.-2
+Für die Anzahl der Grossvieheinheiten ist die Berechnungsmethode der Landwirtschaftlichen Begriffsverordnung3 und der Direktzahlungsverordnung4 massgebend.
+
 § 12
 
 Aufhebung bisherigen Rechts
 
-Die Weisung des Regierungsrates über das Rechnungswesen bei der Bekämpfung von Tierseuchen vom 24. Horner 1954 4 wird aufgehoben.
+Mit Inkrafttreten dieser Verordnung werden aufgehoben:
+a) Verordnung zur Kantonalen Vollzugsverordnung zum Bundesgesetz über die
+Bekämpfung von Tierseuchen vom 5. Februar 1992;5
+b) Verordnung über die Gebühren und Entschädigungen für die amtliche
+Fleischkontrolle vom 16. Dezember 1997.6
+SRSZ 1.2.2013
+
+3
+
+312.421
 § 13
 
 Inkrafttreten, Veröffentlichung
 
-Diese Verordnung tritt rückwirkend auf 1. Januar 1992 in Kraft.5
+Diese Verordnung tritt rückwirkend auf den 1. Januar 20127 in Kraft.
 Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 1
 2
 
 1
 
-GS 18-212 mit Änderung vom 17. Juni 2008 (GS 22-22k).
+GS 23-26.
 SRSZ 312.420.
 3
-Fassung vom 17. Juni 2008.
+SR 910.91.
 4
-GS 13-504.
+SR 910.13.
 5
-Änderung vom 17. Juni 2008 ist am 1. Juli 2008 (Abl 2008 1339) in Kraft getreten.
+SRSZ 312.421; GS 18-212.
+6
+SRSZ 582.312; GS 19-270.
+7
+Abl 2012 533.
 2
 
-SRSZ 1.2.2009
-
-3
+4
