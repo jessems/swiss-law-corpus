@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "722.2"
 title: "Einführungsgesetz zum Nationalstrassengesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/128089/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/128092/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22845"
 format: "pdf"
 ---
@@ -17,15 +17,13 @@ Einführungsgesetz
 zum Nationalstrassengesetz (EG NSG)16
 (vom 24. März 1963)1
 I. Allgemeine Bestimmungen
-§ 1. Nationalstrassen im Sinne der nachfolgenden Bestimmungen Nationalsind die Strassenverbindungen im Gebiete des Kantons Zürich, die von strassen;
+§ 1. Nationalstrassen im Sinne der nachfolgenden Bestimmungen Nationalsind die Strassenverbindungen im Gebiete des Kantons Zürich, die strassen;
 Begriff
-der Bundesversammlung zu Nationalstrassen erklärt werden.
-§ 2. 1 Die Nationalstrassen stehen unter Vorbehalt der Befug- Hoheit und
+von der Bundesversammlung zu Nationalstrassen erklärt werden.
+§ 2. 1 Die Nationalstrassen stehen unter Vorbehalt der Befugnisse Hoheit und
 Eigentum
-nisse des Bundes unter der Hoheit des Staates.
-2 Die Nationalstrassen und alle Anlagen, die zu ihrer technisch
-richtigen Ausgestaltung erforderlich sind, stehen im Eigentum des
-Staates.
+des Bundes unter der Hoheit des Staates.
+2 Die Nationalstrassen und alle Anlagen, die zu ihrer technisch richtigen Ausgestaltung erforderlich sind, stehen im Eigentum des Staates.
 
 II. Bau der Nationalstrassen
 § 3. 1 Dem Regierungsrat obliegt die Wahrung der Interessen des Planung und
@@ -33,18 +31,20 @@ Kantons vor den Behörden des Bundes bei der Planung und Projektie- Projektierun
 rung, insbesondere die Stellungnahme zur allgemeinen Linienführung
 und Klassierung der Nationalstrassen, zum Bauprogramm sowie zu den
 generellen Projekten und den Ausführungsprojekten.
-2 Die technische Zusammenarbeit mit dem Bundesamt für Strassenbau bei der Planung und der generellen Projektierung der Nationalstrassen sowie die Ausarbeitung der Ausführungsprojekte sind
-Sache der Direktion der öffentlichen Bauten. Der Regierungsrat kann
-die Ausarbeitung der Projekte für die Teilstrecken im Gebiete der
-Städte Zürich und Winterthur diesen Städten übertragen.
+2 Die technische Zusammenarbeit mit dem Bundesamt für Strassenbau bei der Planung und der generellen Projektierung der Nationalstrassen sowie die Ausarbeitung der Ausführungsprojekte sind Sache
+der Direktion der öffentlichen Bauten. Der Regierungsrat kann die
+Ausarbeitung der Projekte für die Teilstrecken im Gebiete der Städte
+Zürich und Winterthur diesen Städten übertragen.
 3 Die Wahrung von Gemeindeinteressen obliegt dem Gemeinderat.
 § 4. 1 Über die Zulässigkeit baulicher Massnahmen innerhalb der Bauliche
 Projektierungszonen und der Baulinien für Nationalstrassen entschei- Massnahmen
 det nach Anhörung des Bundesamtes die zuständige Direktion.18
 2 Die polizeiliche Prüfung der Projekte aufgrund des eidgenössischen, kantonalen und des Gemeinderechtes durch die zuständigen
 Behörden bleibt vorbehalten.
-
-1. 7. 10 - 69
+§ 5.18 Der Regierungsrat entscheidet, ob das für den Bau der Natio- Landerwerb
+nalstrassen erforderliche Land durch ein Landumlegungsverfahren zu
+beschaffen ist.
+1. 1. 12 - 75
 
 1
 
@@ -52,30 +52,24 @@ Behörden bleibt vorbehalten.
 
 Einführungsgesetz zum Nationalstrassengesetz (EG NSG)
 
-Landerwerb
-
-§ 5.18 Der Regierungsrat entscheidet, ob das für den Bau der
-Nationalstrassen erforderliche Land durch ein Landumlegungsverfahren zu beschaffen ist.
-
 Umlegungen
 von Kulturland
 und Wald
 
 § 6. Für Landumlegungen in landwirtschaftlichem Gebiet und im
-Waldgebiet finden die Vorschriften über die Güterzusammenlegung des
-Gesetzes betreffend die Förderung der Landwirtschaft7 Anwendung
-mit Ausnahme der Bestimmungen, die der besondern Zweckbestimmung
-der Zusammenlegung beim Bau von Nationalstrassen nicht entsprechen.
-Die ergänzenden Vorschriften werden durch Verordnung8 festgelegt.
+Waldgebiet finden die Vorschriften über die Güterzusammenlegung
+des Gesetzes betreffend die Förderung der Landwirtschaft7 Anwendung
+mit Ausnahme der Bestimmungen, die der besondern Zweckbestimmung der Zusammenlegung beim Bau von Nationalstrassen nicht entsprechen. Die ergänzenden Vorschriften werden durch Verordnung8
+festgelegt.
 
 Baulandumlegungen
 
 § 7. 1 Umlegungen von Bauland können sich auf das Gebiet beidseits der Nationalstrassen erstrecken. Sie können alle Massnahmen
 umfassen, die im Interesse des Strassenbaues liegen und der bestimmungsgemässen Verwendung und Bewirtschaftung des Bodens dienen,
-wie Grenzveränderungen, Abtausch von Parzellen, Festlegung von Erschliessungsstrassen und nötigenfalls Zusammenlegung und Neueinteilung sämtlicher Grundstücke. Der Staat ist befugt, Restparzellen in
-die Umlegung einzuwerfen.
-2 Für das Verfahren finden sinngemäss die Bestimmungen des
-Planungs- und Baugesetzes2 und der Quartierplanverordnung3 über die
+wie Grenzveränderungen, Abtausch von Parzellen, Festlegung von
+Erschliessungsstrassen und nötigenfalls Zusammenlegung und Neueinteilung sämtlicher Grundstücke. Der Staat ist befugt, Restparzellen
+in die Umlegung einzuwerfen.
+2 Für das Verfahren finden sinngemäss die Bestimmungen des Planungs- und Baugesetzes2 und der Quartierplanverordnung3 über die
 Aufstellung amtlicher Quartierpläne Anwendung mit Ausnahme der
 Bestimmungen, die der besondern Zweckbestimmung der Umlegung
 beim Bau von Nationalstrassen nicht entsprechen. Die ergänzenden
@@ -96,9 +90,8 @@ Stellung
 des Staates
 in Umlegungsverfahren
 
-§ 10. Der Staat hat in Landumlegungsverfahren gemäss den §§ 6, 7
-und 9 die Stellung eines Beteiligten, auch wenn er nur Land anzutreten
-hat.
+§ 10. Der Staat hat in Landumlegungsverfahren gemäss den §§ 6,
+7 und 9 die Stellung eines Beteiligten, auch wenn er nur Land anzutreten hat.
 
 Vorsorglicher
 Landerwerb
@@ -122,8 +115,7 @@ Einführungsgesetz zum Nationalstrassengesetz (EG NSG)
 722.2
 
 2 Der Regierungsrat kann den Bau der im Gebiete der Städte
-Zürich und Winterthur liegenden Teilstrecken diesen Städten übertragen; er trifft die erforderlichen Anordnungen zur Wahrung der
-Interessen des Gesamtwerkes.
+Zürich und Winterthur liegenden Teilstrecken diesen Städten übertragen; er trifft die erforderlichen Anordnungen zur Wahrung der Interessen des Gesamtwerkes.
 
 § 13. Zur Erteilung der Rechte für den Bau, die Erweiterung und Nebenanlagen
 den Betrieb der Nebenanlagen ist der Regierungsrat unter Vorbehalt
@@ -154,7 +146,7 @@ Rechtsstellung
 sierten Gemeinden die Zufahrtsstrassen zu den Nationalstrassen.
 2 . . .13
 
-1. 7. 10 - 69
+1. 1. 12 - 75
 
 3
 
@@ -166,8 +158,9 @@ Kostentragung
 Einführungsgesetz zum Nationalstrassengesetz (EG NSG)
 
 § 18. 1 An die Kosten des Neu- oder Ausbaues der Zufahrtsstrassen zu den Nationalstrassen leisten die angeschlossenen Gemeinden
-nach Massgabe ihres Interesses und ihrer finanziellen Leistungsfähigkeit einen Beitrag von 10 bis 35% Prozent der gesamten Aufwendungen für die Strassenzüge. In besonderen Fällen kann der Mindestansatz unterschritten werden. Die Festsetzung der Beiträge ist Sache
-des Regierungsrates.
+nach Massgabe ihres Interesses einen Beitrag von höchstens 10% der
+gesamten Aufwendungen für die Strassenzüge. Der Regierungsrat setzt
+die Beiträge fest.20
 2 Für die Städte Zürich und Winterthur finden die Bestimmungen
 des Strassengesetzes4 über den Bau und den Unterhalt von Strassen
 mit überkommunaler Bedeutung Anwendung.14
@@ -203,6 +196,7 @@ Vollzug
 ergänzenden Vorschriften5 und trifft die Anordnungen für den Vollzug
 des Bundesgesetzes über die Nationalstrassen9 und des Einführungsgesetzes.
 2 Die Verordnung5 ist vom Kantonsrat zu genehmigen.
+
 4
 
 Einführungsgesetz zum Nationalstrassengesetz (EG NSG)
@@ -241,8 +235,10 @@ Kraft seit 1. Januar 2008.
 2010.
 19 Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
+20 Fassung gemäss Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl
+2009, 172). In Kraft seit 1. Januar 2012.
 2
 
-1. 7. 10 - 69
+1. 1. 12 - 75
 
 5
