@@ -4,8 +4,8 @@ sr: "641.613"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/134"
 title: "Ordonnance du 30 janvier 2008 sur l'adaptation des taux d'impôt sur les huiles minérales applicables à l'essence"
 lang: "fr"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/134/20101001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-134-20101001-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/134/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-134-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 sur l’adaptation des taux d’impôt sur les huiles minérales
 applicables à l’essence
-du 30 janvier 2008 (Etat le 1er octobre 2010)
+du 30 janvier 2008 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 12c de la loi du 21 juin 1996 sur l’imposition des huiles minérales1,
@@ -22,7 +22,7 @@ Art. 12
 
 Taux d’impôt
 
-Pour les marchandises du numéro 2710.1111 du tarif des douanes3:
+Pour les marchandises du numéro 2710.12113 du tarif des douanes4:
 a.
 
 le taux d’impôt est de 431 fr. 20 par 1000 litres à 15 °C;
@@ -46,6 +46,9 @@ RS 641.61
 Nouvelle teneur selon le ch. I de l’O du 18 juin 2010, en vigueur depuis le 1er oct. 2010
 (RO 2010 3215).
 3
+Nouveau numéro selon le ch. 14 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif des
+douanes, en vigueur depuis le 1er janv. 2012 (RO 2011 3331).
+4
 RS 632.10 annexe
 
 1
