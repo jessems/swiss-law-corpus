@@ -3,13 +3,13 @@ jurisdiction: "NW"
 number: "214.1"
 title: "Gesetz über das Grundbuch"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/67257/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/67259/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13105"
 format: "pdf"
 ---
 
-214.1 Gesetz über das Grundbuch
+214.1 Gesetz über das Grundbuch (Grundbuchgesetz, GBG) 14
 vom 26. April 1964 1
 Die Landsgemeinde,
 gestützt auf Art. 52 des Schlusstitels des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 2 ,
@@ -204,10 +204,17 @@ Die nicht im Privateigentum stehenden und die dem öffentlichen Gebrauch dienend
 sind in das Grundbuch aufzunehmen (Art. 944 ZGB 4 ).
 Art. 20
 
-Öffentlichrechtliche Eigentumsbeschränkungen
+Öffentlich-rechtliche Eigentumsbeschränkungen 14
 
-Die öffentlichrechtlichen Eigentumsbeschränkungen bestehen ohne Eintrag im Grundbuch, sind aber auf Verlangen der
-zuständigen Behörde im Grundbuch anzumerken.
+1 Die durch Verwaltungsverfügung oder durch einen verwaltungsrechtlichen Vertrag für ein einzelnes privates
+Grundstück angeordneten öffentlich-rechtlichen Eigentumsbeschränkungen in den Rechtsgebieten gemäss Art. 129 der
+Verordnung über das Grundbuch (GBV) 5 sind im Grundbuch anzumerken. Die Kosten gehen zu Lasten der
+Veranlasserin beziehungsweise des Veranlassers des Verwaltungsverfahrens.
+2 Die weiteren verfügten oder vereinbarten öffentlich-rechtlichen Eigentumsbeschränkungen bestehen ohne Eintrag im
+Grundbuch, sind aber auf Verlangen der zuständigen Behörde im Grundbuch anzumerken. Die Kosten gehen zu Lasten
+des entsprechenden Gemeinwesens.
+3 Die Direktion erstellt eine Liste mit allen Anmerkungstatbeständen und teilt sie dem Bund mit.
+
 Art. 21
 
 Anpassung alter Rechte an das Grundbuchrecht
@@ -217,8 +224,8 @@ Anpassung alter Rechte an das Grundbuchrecht
 werden können, sind in eine eintragungsfähige Form überzuführen.
 2 Ist dies nicht möglich, sind sie im Grundbuch anzumerken oder abzulösen.
 3 Die alten Reallasten, wie Zehnten und Bodenzinse, sind im Bereinigungsverfahren abzulösen, sofern sie nicht in
-Grundlasten nach Art. 782 ZGB 4 umgewandelt werden können.
 
+Grundlasten nach Art. 782 ZGB 4 umgewandelt werden können.
 Art. 22
 
 Bereinigung der Pfandrechte
@@ -245,6 +252,7 @@ Art. 24
 Inkraftsetzung des Grundbuches
 
 1 Der Regierungsrat setzt nach Abschluss des Bereinigungsverfahrens und der Anlegung des Grundbuches den
+
 Zeitpunkt der Inkraftsetzung für die betreffende Gemeinde fest; er hat diesen Beschluss öffentlich bekannt zu machen 8 .
 2 Sofern die Verhältnisse dies rechtfertigen, kann das Grundbuch auch für einzelne Gemeindeteile in Kraft erklärt
 werden.
@@ -254,10 +262,10 @@ Art. 25
 Folgen der Nichteintragung
 
 1 Nach Ablauf von zwei Jahren seit der Inkraftsetzung des Grundbuches für eine politische Gemeinde (bei
-
 gebietsweiser Einführung seit der Inkraftsetzung des Grundbuches für das restliche Gemeindegebiet) erlöschen alle
 dinglichen Rechte, die noch nicht eingetragen, aber eintragungspflichtig sind, sofern sie, unter Vorbehalt von Art. 44
 Abs.1 des Schlusstitels zum ZGB 4 , nicht während dieser Zeit zur Eintragung beim Grundbuchamt angemeldet werden.
+
 9
 2 Der Regierungsrat hat in seiner Bekanntmachung den Zeitpunkt anzugeben, von dem an diese Verwirkungsfrist zu
 laufen beginnt, und die Folgen ihrer Nichtbeachtung anzudrohen.
@@ -273,16 +281,29 @@ Pfandsumme der altrechtlichen Pfandtitel, mindestens aber Fr. 30.– je Grundst�
 3 Die Politischen Gemeinden haben der Bereinigungsbeamtin oder dem Bereinigungsbeamten kostenlos die für die
 Verhandlungen mit den Eigentümerinnen und Eigentümern erforderlichen Räumlichkeiten zur Verfügung zu stellen.
 
+ÖFFENTLICHES BEREINIGUNGSVERFAHREN 14
+
+IV.
+
+Art. 26a
+
+Allgemein 14
+
+1 Der Regierungsrat ist zuständig für die Anordnung der Bereinigung gemäss Art. 976c ZGB 2 . Die Voraussetzungen
+
+richten sich nach dem Bundesrecht.
+2 Der Regierungsrat regelt die Einzelheiten und das Verfahren in einer Verordnung.
+
+SCHLUSSBESTIMMUNGEN 14
+
+V.
+
 Vollzug 13
 
 Art. 27
 
 Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen, insbesondere den
 Gebührentarif.
-IV.
-
-SCHLUSSBESTIMMUNGEN
-
 Art. 28
 
 Aufhebung bestehender Vorschriften
@@ -354,3 +375,8 @@ vom Bund genehmigt am 24. Januar 2000
 13
 
 Fassung gemäss Landratsbeschluss vom 27. Juni 2001, A 2001, 935, 1252; in Kraft seit 1. Januar 2002
+
+14
+
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1769; A 2012, 558, in Kraft seit 1. Januar 2012;
+vom Bund genehmigt am 25. Mai 2012
