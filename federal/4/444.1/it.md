@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/317"
 title: "Legge federale del 20 giugno 2003 sul trasferimento internazionale dei beni culturali (Legge sul trasferimento dei beni culturali, LTBC)"
 short: "LTBC"
 lang: "it"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/317/20050601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-317-20050601-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/317/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-317-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul trasferimento internazionale dei beni culturali
 444.1
 
 (Legge sul trasferimento dei beni culturali, LTBC)
-del 20 giugno 2003 (Stato 3 maggio 2005)
+del 20 giugno 2003 (Stato 1° gennaio 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 69 capoverso 2 e 95 capoverso 1 della Costituzione federale1;
@@ -283,10 +283,6 @@ Rilascio
 restituzione.
 2 La garanzia di restituzione può essere rilasciata se:
 
-4
-
-4
-
 a.
 
 nessuno ha fatto valere, mediante opposizione, un titolo di proprietà sui beni
@@ -296,20 +292,23 @@ b.
 
 l’importazione dei beni culturali non è illecita;
 
-RS 172.021
-
-Legge sul trasferimento dei beni culturali
-
 c.
-
-444.1
 
 nel contratto di prestito è concordato che a conclusione dell’esposizione i beni
 culturali ritornano nello Stato contraente da cui sono stati prestati.
 
 3 Il Consiglio federale può stabilire condizioni supplementari.
+4
+
+4
+
+RS 172.021
+
+Legge sul trasferimento dei beni culturali
 
 Art. 13
+
+444.1
 
 Effetto
 
@@ -320,6 +319,9 @@ Svizzera.
 Sezione 5:
 Aiuti finanziari a favore del mantenimento del patrimonio culturale
 Art. 14
+
+Aiuti finanziari5
+
 1 La Confederazione può concedere aiuti finanziari:
 
 a.
@@ -349,6 +351,13 @@ b.
 sotto gli auspici dell’UNESCO o di un’altra organizzazione internazionale
 dedita alla protezione dei beni culturali.
 
+Art. 14a6
+
+Finanziamento
+
+Il finanziamento degli aiuti finanziari secondo l’articolo 14 è retto dall’articolo 27
+della legge dell’11 dicembre 20097 sulla promozione della cultura.
+
 Sezione 6: Trasferimento di beni culturali
 Art. 15
 
@@ -358,8 +367,24 @@ Trasferimento a istituzioni della Confederazione
 
 a.
 
+5
+6
+7
+
 rubati, andati persi contro la volontà del proprietario o rinvenuti con scavi
 illeciti;
+
+Introdotto dal n. II 4 dell’all. alla LF dell’11 dic. 2009 sulla promozione della
+cultura, in vigore dal 1° gen. 2012 (RU 2011 6127; FF 2007 4421 4459).
+Introdotto dal n. II 4 dell’all. alla LF dell’11 dic. 2009 sulla promozione della
+cultura, in vigore dal 1° gen. 2012 (RU 2011 6127; FF 2007 4421 4459).
+RS 442.1
+
+5
+
+444.1
+
+Lingue. Arti. Cultura
 
 b.
 
@@ -369,13 +394,6 @@ illecitamente.
 2 Le istituzioni della Confederazione alle quali sono offerti simili beni culturali
 
 avvertono immediatamente il Servizio specializzato.
-
-5
-
-444.1
-
-Lingue. Arti. Cultura
-
 Art. 16
 
 Obblighi di diligenza
@@ -415,7 +433,7 @@ fornire al Servizio specializzato tutte le informazioni necessarie per l’ademp
 
 3 I registri e i documenti giustificativi sono conservati per 30 anni. L’articolo 962
 
-capoverso 2 del Codice delle obbligazioni5 si applica per analogia.
+capoverso 2 del Codice delle obbligazioni8 si applica per analogia.
 Art. 17
 
 Controllo
@@ -434,10 +452,15 @@ Art. 18
 Servizio specializzato
 
 Per l’esecuzione della presente legge la Confederazione designa un Servizio specializzato che adempie in particolare i compiti seguenti:
-
-5
+8
 
 6
+
+RS 220
+
+Legge sul trasferimento dei beni culturali
+
+444.1
 
 a.
 
@@ -448,12 +471,6 @@ b.
 
 consiglia le autorità cantonali riguardo al trasferimento dei beni culturali e
 collabora con esse;
-
-RS 220
-
-Legge sul trasferimento dei beni culturali
-
-444.1
 
 c.
 
@@ -519,7 +536,6 @@ Assistenza amministrativa in Svizzera
 Le autorità federali, cantonali e comunali competenti si comunicano tutti i dati
 necessari all’esecuzione della presente legge e li trasmettono alle rispettive autorità di
 vigilanza.
-
 7
 
 444.1
@@ -584,20 +600,10 @@ Rapporto con la legge sull’assistenza internazionale in materia penale
 In caso di infrazione alla presente legge, alle autorità estere competenti può essere
 concessa assistenza giudiziaria. Simili infrazioni non sono considerate reati di politica
 monetaria, commerciale o economica ai sensi dell’articolo 3 capoverso 3 della legge
-federale del 20 marzo 1981 6 sull’assistenza internazionale in materia penale; le
+federale del 20 marzo 1981 9 sull’assistenza internazionale in materia penale; le
 disposizioni procedurali di tale legge rimangono nondimeno applicabili.
 
-Sezione 9: Disposizioni penali
-Art. 24
-
-Delitti
-
-1 Salvo che per il reato sia comminata una pena più severa in virtù di un’altra dispo-
-
-sizione, è punito con la detenzione fino a un anno o con la multa fino a 100 000 franchi
-chiunque, intenzionalmente:
-
-6
+9
 
 8
 
@@ -607,6 +613,15 @@ Legge sul trasferimento dei beni culturali
 
 444.1
 
+Sezione 9: Disposizioni penali10
+Art. 24
+
+Delitti
+
+1 Salvo che per il reato sia comminata una pena più severa in virtù di un’altra dispo-
+
+sizione, è punito con la detenzione fino a un anno o con la multa fino a 100 000 franchi
+chiunque, intenzionalmente:
 a.
 
 importa, vende, distribuisce, procura per mediazione, acquista o esporta beni
@@ -614,7 +629,7 @@ culturali rubati o andati persi contro la volontà del proprietario;
 
 b.
 
-si appropria di prodotti di scavi ai sensi dell’articolo 724 del Codice civile7;
+si appropria di prodotti di scavi ai sensi dell’articolo 724 del Codice civile11;
 
 c.
 
@@ -651,38 +666,42 @@ Art. 26
 Infrazioni commesse nell’azienda
 
 Alle infrazioni commesse nell’azienda sono applicabili gli articoli 6 e 7 della legge
-federale del 22 marzo 19748 sul diritto penale amministrativo.
+federale del 22 marzo 197412 sul diritto penale amministrativo.
 Art. 27
 
 Perseguimento penale
 
 Il perseguimento e il giudizio dei reati secondo la presente legge competono ai
 Cantoni.
+
+10
+
+11
+12
+
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la
+chiave di conversione dell’art. 333 cpv. 26 del Codice penale (RS 311.0), nel testo della
+LF del 13 dic. 2002 (RU 2006 3459; FF 1999 1669).
+RS 210
+RS 313.0
+
+9
+
+444.1
 Art. 28
+
+Lingue. Arti. Cultura
 
 Confisca di beni culturali e valori patrimoniali
 
 I beni culturali e valori patrimoniali confiscati secondo gli articoli 58 e 59 del Codice
-penale9 sono devoluti alla Confederazione. Il Consiglio federale ne disciplina l’impiego. A tal fine tiene conto degli obiettivi della presente legge.
+penale13 sono devoluti alla Confederazione. Il Consiglio federale ne disciplina l’impiego. A tal fine tiene conto degli obiettivi della presente legge.
 Art. 29
 
 Obbligo d’informare
 
 Le autorità doganali e quelle competenti per il perseguimento penale informano il
 Servizio specializzato in merito alle infrazioni alla presente legge.
-7
-8
-9
-
-RS 210
-RS 313.0
-RS 311.0
-
-9
-
-444.1
-
-Lingue. Arti. Cultura
 
 Sezione 10: Rimedi giuridici e protezione dei dati
 Art. 30
@@ -703,42 +722,7 @@ Art. 32
 
 Modifica del diritto vigente
 
-Gli atti legislativi qui appresso sono modificati come segue:
-1. Codice civile 10
-Art. 724 cpv. 1 e 1bis
-...
-Art. 728 cpv. 1ter11
-...
-Art. 934 cpv. 1bis
-...
-2. Codice delle obbligazioni 12
-Art. 196a
-...
-Art. 210 cpv. 1bis
-...
-
-10
-11
-12
-
-10
-
-RS 210. Le modificazioni qui appresso sono state inserite nel Codice menzionato.
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale. (art. 58, cpv. 1,
-LParl; RS 171.10).
-RS 220. Le modificazioni qui appresso sono state inserite nel Codice menzionato.
-
-Legge sul trasferimento dei beni culturali
-
-444.1
-
-3. Legge federale del 18 dicembre 1987 13 sul diritto internazionale privato
-Art. 98a
-...
-4. Legge federale del 1° luglio 1966 14 sulla protezione della natura
-e del paesaggio
-Art. 24 cpv. 1 lett. c
-...
+...14
 Art. 33
 
 Irretroattività
@@ -758,14 +742,8 @@ Data dell’entrata in vigore: 1° giugno 200515
 14
 15
 
-RS 291. La modificazione qui appresso é stata inserita nella LF menzionata.
-RS 451. La modificazione qui appresso é stata inserita nella LF menzionata.
-DCF del 13 apr. 2005 (RU 2005 1880).
+10
 
-11
-
-444.1
-
-12
-
-Lingue. Arti. Cultura
+RS 311.0. Ora: gli art. 69–72.
+Le modifiche possono essere consultate alla RU 2005 1869.
+DCF del 13 apr. 2005

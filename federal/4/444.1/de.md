@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/317"
 title: "Bundesgesetz vom 20. Juni 2003 über den internationalen Kulturgütertransfer (Kulturgütertransfergesetz, KGTG)"
 short: "KGTG"
 lang: "de"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/317/20050601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-317-20050601-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/317/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-317-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 444.1
 
 (Kulturgütertransfergesetz, KGTG)
-vom 20. Juni 2003 (Stand am 3. Mai 2005)
+vom 20. Juni 2003 (Stand am 1. Januar 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 69 Absatz 2 und 95 Absatz 1 der Bundesverfassung1,
@@ -192,8 +192,7 @@ Gegenstand der Vereinbarung muss ein Kulturgut von wesentlicher Bedeutung für d
 
 b.
 
-das Kulturgut muss im jeweiligen Vertragsstaat Ausfuhrbestimmungen
-unterliegen, die den Schutz des kulturellen Erbes bezwecken; und
+das Kulturgut muss im jeweiligen Vertragsstaat Ausfuhrbestimmungen unterliegen, die den Schutz des kulturellen Erbes bezwecken; und
 
 c.
 
@@ -277,10 +276,9 @@ genaue Beschreibung des Kulturguts und seiner Herkunft.
 der Antrag die Bedingungen für die Erteilung einer Rückgabegarantie
 offensichtlich nicht, so wird er abgelehnt und nicht veröffentlicht.
 
-3 Wer nach den Bestimmungen des Verwaltungsverfahrensgesetzes vom 20. Dezem-
+3 Wer nach den Bestimmungen des Bundesgesetzes vom 20. Dezember 19684 über
 
-ber 19684 Partei ist, kann innert 30 Tagen bei der Fachstelle schriftlich Einsprache
-erheben. Die Frist beginnt mit der Veröffentlichung.
+das Verwaltungsverfahren Partei ist, kann innert 30 Tagen bei der Fachstelle schriftlich Einsprache erheben. Die Frist beginnt mit der Veröffentlichung.
 4 Wer keine Einsprache erhoben hat, ist vom weiteren Verfahren ausgeschlossen.
 4
 
@@ -325,6 +323,9 @@ Schweiz befindet.
 5. Abschnitt:
 Finanzhilfen zu Gunsten der Erhaltung des kulturellen Erbes
 Art. 14
+
+Finanzhilfen5
+
 1 Der Bund kann Finanzhilfen gewähren:
 
 a.
@@ -344,6 +345,9 @@ in Ausnahmefällen, um die Wiedererlangung des kulturellen Erbes von Vertragssta
 2 Finanzhilfen nach Absatz 1 Buchstabe a können nur ausgerichtet werden, wenn die
 
 treuhänderische Aufbewahrung:
+
+5
+
 a.
 
 im Einvernehmen mit den Behörden des anderen Staates stattfindet; oder
@@ -353,11 +357,21 @@ b.
 unter der Schirmherrschaft der UNESCO oder einer anderen internationalen
 Organisation zum Schutz von Kulturgut steht.
 
+Eingefügt durch Anhang Ziff. II 4 des Kulturförderungsgesetzes vom 11. Dez. 2009, in
+Kraft seit 1. Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
+
 5
 
 444.1
 
 Sprache. Kunst. Kultur
+
+Art. 14a6
+
+Finanzierung
+
+Die Finanzierung der Finanzhilfen nach Artikel 14 richtet sich nach Artikel 27 des
+Kulturförderungsgesetzes vom 11. Dezember 20097.
 
 6. Abschnitt: Übertragung von Kulturgut
 Art. 15
@@ -397,6 +411,11 @@ nicht rechtswidrig eingeführt worden ist.
 
 2 Die im Kunsthandel und im Auktionswesen tätigen Personen sind verpflichtet:
 
+6
+7
+
+6
+
 a.
 
 die Identität der einliefernden Personen oder der Verkäuferin oder des Verkäufers festzustellen und von diesen eine schriftliche Erklärung über deren
@@ -408,30 +427,25 @@ ihre Kundschaft über bestehende Ein- und Ausfuhrregelungen von Vertragsstaaten 
 
 c.
 
-über die Beschaffung von Kulturgut Buch zu führen und namentlich den
-Ursprung des Kulturgutes, soweit er bekannt ist, und den Namen und die
-Adresse der einliefernden Person oder der Verkäuferin oder des Verkäufers,
-die Beschreibung sowie den Ankaufspreis des Kulturguts aufzuzeichnen;
+über die Beschaffung von Kulturgut Buch zu führen und namentlich den Ursprung des Kulturgutes, soweit er bekannt ist, und den Namen und die Adresse der einliefernden Person oder der Verkäuferin oder des Verkäufers, die
+Beschreibung sowie den Ankaufspreis des Kulturguts aufzuzeichnen;
+
+Eingefügt durch Anhang Ziff. II 4 des Kulturförderungsgesetzes vom 11. Dez. 2009, in
+Kraft seit 1. Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
+SR 442.1
+
+Kulturgütertransfergesetz
 
 d.
+
+444.1
 
 der Fachstelle alle nötigen Auskünfte über die Erfüllung dieser Sorgfaltspflichten zu erteilen.
 
 3 Die Aufzeichnungen und Belege sind während 30 Jahren aufzubewahren. Arti-
 
-kel 962 Absatz 2 des Obligationenrechts5 gilt sinngemäss.
-
-5
-
-6
-
-SR 220
-
-Kulturgütertransfergesetz
-
+kel 962 Absatz 2 des Obligationenrechts8 gilt sinngemäss.
 Art. 17
-
-444.1
 
 Kontrolle
 
@@ -451,6 +465,9 @@ Art. 18
 Fachstelle
 
 Für den Vollzug dieses Gesetzes bezeichnet der Bund eine Fachstelle, die namentlich folgende Aufgaben übernimmt:
+
+8
+
 a.
 
 sie berät und unterstützt die Bundesbehörden in Fragen des Kulturgütertransfers und koordiniert die Arbeiten;
@@ -471,8 +488,7 @@ sie arbeitet mit den Behörden anderer Staaten zusammen, um deren kulturelles Er
 
 e.
 
-sie erteilt den im Kunsthandel und im Auktionswesen tätigen Personen
-sowie weiteren interessierten Kreisen Auskünfte in Fragen des Kulturgütertransfers;
+sie erteilt den im Kunsthandel und im Auktionswesen tätigen Personen sowie weiteren interessierten Kreisen Auskünfte in Fragen des Kulturgütertransfers;
 
 f.
 
@@ -492,6 +508,14 @@ i.
 sie kontrolliert die Einhaltung der Sorgfaltspflichten der im Kunsthandel und
 Auktionswesen tätigen Personen (Art. 16 und 17).
 
+SR 220
+
+7
+
+444.1
+
+Sprache. Kunst. Kultur
+
 Art. 19
 
 Zoll
@@ -503,13 +527,7 @@ zurückzubehalten und den Strafverfolgungsbehörden Anzeige zu erstatten.
 3 Die Einlagerung von Kulturgut in Zolllagern gilt als Einfuhr im Sinne dieses
 
 Gesetzes.
-
-7
-
-444.1
 Art. 20
-
-Sprache. Kunst. Kultur
 
 Strafverfolgungsbehörden
 
@@ -566,6 +584,10 @@ chen des ausländischen Staates bekannt geben, wenn der betreffende Staat:
 
 8
 
+Kulturgütertransfergesetz
+
+444.1
+
 a.
 
 Gegenrecht hält;
@@ -580,20 +602,16 @@ c.
 zusichert, dass die Daten nur dann in einem Strafverfahren verwendet werden, wenn die Rechtshilfe in Strafsachen wegen der Art der Tat nicht ausgeschlossen wäre; in diesem Fall entscheidet vorgängig die zuständige Verwaltung des Bundes nach Rücksprache mit dem Bundesamt für Justiz, ob die
 Rechtshilfe in Strafsachen möglich ist.
 
-Kulturgütertransfergesetz
-
 Art. 23
-
-444.1
 
 Verhältnis zum Rechtshilfegesetz
 
 Bei Widerhandlungen gegen dieses Gesetz kann den zuständigen ausländischen
 Behörden Rechtshilfe geleistet werden. Solche Widerhandlungen gelten nicht als
 währungs-, handels- oder wirtschaftspolitische Delikte im Sinne von Artikel 3
-Absatz 3 des Rechtshilfegesetzes vom 20. März 19816; dessen Verfahrensbestimmungen bleiben anwendbar.
+Absatz 3 des Rechtshilfegesetzes vom 20. März 19819; dessen Verfahrensbestimmungen bleiben anwendbar.
 
-9. Abschnitt: Strafbestimmungen
+9. Abschnitt: Strafbestimmungen10
 Art. 24
 
 Vergehen
@@ -610,7 +628,7 @@ erwirbt oder ausführt;
 
 b.
 
-sich Grabungsfunde im Sinne von Artikel 724 des Zivilgesetzbuches7 aneignet;
+sich Grabungsfunde im Sinne von Artikel 724 des Zivilgesetzbuches11 aneignet;
 
 c.
 
@@ -628,6 +646,23 @@ Franken.
 3 Handelt die Täterin oder der Täter gewerbsmässig, so ist die Strafe Gefängnis bis
 
 zu zwei Jahren oder Busse bis zu 200 000 Franken.
+9
+10
+
+11
+
+SR 351.1
+Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
+von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
+SR 210
+
+9
+
+444.1
+
+Sprache. Kunst. Kultur
+
 Art. 25
 
 Übertretungen
@@ -646,22 +681,11 @@ die Kontrolle vereitelt (Art. 17).
 2 Versuch und Gehilfenschaft sind strafbar.
 3 In leichten Fällen kann von der Bestrafung abgesehen werden.
 
-6
-7
-
-SR 351.1
-SR 210
-
-9
-
-444.1
 Art. 26
-
-Sprache. Kunst. Kultur
 
 Widerhandlung in Geschäftsbetrieben
 
-Für Widerhandlungen in Geschäftsbetrieben gelten die Artikel 6 und 7 des Bundesgesetzes vom 22. März 19748 über das Verwaltungsstrafrecht.
+Für Widerhandlungen in Geschäftsbetrieben gelten die Artikel 6 und 7 des Bundesgesetzes vom 22. März 197412 über das Verwaltungsstrafrecht.
 Art. 27
 
 Strafverfolgung
@@ -672,7 +696,7 @@ Art. 28
 
 Einziehung von Kulturgütern und Vermögenswerten
 
-Die nach den Artikeln 58 und 59 des Strafgesetzbuches9 eingezogenen Kulturgüter
+Die nach den Artikeln 58 und 59 des Strafgesetzbuches13 eingezogenen Kulturgüter
 und Vermögenswerte fallen an den Bund. Der Bundesrat regelt ihre Verwendung. Er
 berücksichtigt dabei die Ziele dieses Gesetzes.
 Art. 29
@@ -691,72 +715,36 @@ sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
 
 Datenschutz.
 
+12
+13
+
+10
+
+SR 313.0
+SR 311.0. Heute: nach den Art. 69–72.
+
+Kulturgütertransfergesetz
+
+444.1
+
 11. Abschnitt: Schlussbestimmungen
 Art. 31
 
 Vollzug
 
 Der Bundesrat erlässt die Ausführungsbestimmungen.
-
-8
-9
-
-10
-
-SR 313.0
-SR 311.0
-
-Kulturgütertransfergesetz
-
 Art. 32
-
-444.1
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
-1. Zivilgesetzbuch10
-Art. 724 Abs. 1 und 1bis
-...
-Art. 728 Abs. 1ter11
-...
-Art. 934 Abs. 1bis
-...
-2. Obligationenrecht12
-Art. 196a
-...
-Art. 210 Abs. 1bis
-...
-3. Bundesgesetz vom 18. Dezember 198713 über das Internationale Privatrecht
-Art. 98a
-....
-4. Bundesgesetz vom 1. Juli 196614 über den Natur- und Heimatschutz
-Art. 24 Abs. 1 Bst. c
-...
+…14
 Art. 33
 
 Verbot der Rückwirkung
 
 Dieses Gesetz ist nicht rückwirkend anwendbar. Insbesondere findet es keine Anwendung auf Erwerbsvorgänge, die vor dessen Inkrafttreten stattgefunden haben.
-
-10
-11
-12
-13
-14
-
-SR 210. Die hiernach aufgeführte Änd. sind eingefügt im genannten Erlass.
-Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
-SR 220. Die hiernach aufgeführte Änd. sind eingefügt im genannten Erlass.
-SR 291. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 451. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-
-11
-
-444.1
 Art. 34
-
-Sprache. Kunst. Kultur
 
 Referendum und Inkrafttreten
 
@@ -765,8 +753,16 @@ Referendum und Inkrafttreten
 
 Datum des Inkrafttretens: 1. Juni 200515
 
+14
 15
+
+Die Änderungen können unter AS 2005 1869 konsultiert werden.
+BRB vom 13. April 2005
+
+11
+
+444.1
 
 12
 
-BRB vom 13. April 2005 (AS 2005 1881)
+Sprache. Kunst. Kultur

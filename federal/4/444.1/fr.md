@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/317"
 title: "Loi fédérale du 20 juin 2003 sur le transfert international des biens culturels (Loi sur le transfert des biens culturels, LTBC)"
 short: "LTBC"
 lang: "fr"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/317/20050601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-317-20050601-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/317/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-317-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,14 @@ sur le transfert international des biens culturels
 444.1
 
 (Loi sur le transfert des biens culturels, LTBC)
-du 20 juin 2003 (Etat le 3 mai 2005)
+du 20 juin 2003 (Etat le 1er janvier 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 69, al. 2, et 95, al. 1, de la Constitution1,
 en exécution de la Convention de l’UNESCO du 14 novembre 1970 concernant
-les mesures à prendre pour interdire et empêcher l’importation, l’exportation et
-le transfert de propriété illicites des biens culturels (convention de l’UNESCO
-de 1970)2,
+les mesures à prendre pour interdire et empêcher l’importation, l’exportation
+et le transfert de propriété illicites des biens culturels
+(Convention de l’UNESCO de 1970)2,
 vu le message du Conseil fédéral du 21 novembre 20013,
 arrête:
 
@@ -40,8 +40,7 @@ Objet et but
 exportation ainsi que le retour des biens culturels qui se trouvent en Suisse.
 2 Par la présente loi, la Confédération entend contribuer à protéger le patrimoine
 
-culturel de l’humanité et prévenir le vol, le pillage ainsi que l’exportation et
-l’importation illicites des biens culturels.
+culturel de l’humanité et prévenir le vol, le pillage ainsi que l’exportation et l’importation illicites des biens culturels.
 Art. 2
 
 Définitions
@@ -59,7 +58,9 @@ catégories prévues à l’art. 4 de la convention de l’UNESCO de 1970.
 4 Par service spécialisé, on entend l’unité administrative chargée de l’exécution des
 
 tâches prévues à l’art. 18.
+5 Par importation illicite, on entend une importation qui contrevient à un accord au
 
+sens de l’art. 7 ou à une mesure au sens de l’art. 8, al. 1, let. a.
 RO 2005 1869
 1
 RS 101
@@ -73,9 +74,6 @@ FF 2002 505
 444.1
 
 Langues. Arts. Culture
-
-5 Par importation illicite, on entend une importation qui contrevient à un accord au
-sens de l’art. 7 ou à une mesure au sens de l’art. 8, al. 1, let. a.
 
 Section 2
 
@@ -141,12 +139,6 @@ que ceux-ci y consentent.
 ne peuvent faire l’objet d’une prescription acquisitive ni être acquis de bonne foi et
 que le droit à la restitution n’est pas soumis à prescription.
 
-2
-
-Loi sur le transfert des biens culturels
-
-444.1
-
 Section 3
 
 Importation et exportation
@@ -162,14 +154,19 @@ fédéral doit obtenir l’autorisation du service spécialisé.
 
 a.
 
+2
+
 que le bien culturel soit exporté temporairement, et
+
+L sur le transfert des biens culturels
 
 b.
 
-que l’exportation s’effectue à des fins de recherche, de conservation, d’exposition ou pour des raisons analogues.
-
 Art. 6
 
+444.1
+
+que l’exportation s’effectue à des fins de recherche, de conservation, d’exposition ou pour des raisons analogues.
 Actions en retour intentées par la Suisse
 
 1 Si un bien culturel inscrit dans l’inventaire fédéral a été exporté illicitement, le
@@ -225,12 +222,7 @@ convention de l’UNESCO de 1970.
 
 2 Ces mesures doivent être temporaires.
 
-3
-
-444.1
 Art. 9
-
-Langues. Arts. Culture
 
 Actions en retour fondées sur des accords
 
@@ -242,8 +234,14 @@ significative pour son patrimoine culturel et qu’il y a eu importation illicit
 2 Le tribunal peut différer l’exécution du retour jusqu’à ce que le bien culturel ne
 
 soit plus mis en danger par ce retour.
-3 Les frais découlant des mesures nécessaires à la protection, à la préservation et au
 
+3
+
+444.1
+
+Langues. Arts. Culture
+
+3 Les frais découlant des mesures nécessaires à la protection, à la préservation et au
 retour du bien culturel sont à la charge de l’Etat requérant.
 4 L’action en retour de l’Etat requérant se prescrit par un an à compter du moment
 
@@ -287,17 +285,8 @@ garantie de restitution, elle est rejetée et n’est pas publiée.
 1968 sur la procédure administrative4 peut faire opposition par écrit dans les
 30 jours auprès du service spécialisé. Le délai court à partir de la date de publication.
 4 Quiconque n’a pas fait opposition est exclu de la suite de la procédure.
-4
-
-4
-
-RS 172.021
-
-Loi sur le transfert des biens culturels
 
 Art. 12
-
-444.1
 
 Octroi
 
@@ -306,8 +295,18 @@ Octroi
 
 a.
 
+4
+
+4
+
 personne n’a fait opposition en se prévalant d’un titre de propriété sur le bien
 culturel;
+
+RS 172.021
+
+L sur le transfert des biens culturels
+
+444.1
 
 b.
 
@@ -330,13 +329,15 @@ faire valoir aucune prétention sur le bien culturel tant qu’il se trouve en S
 Section 5
 Aides financières pour la préservation du patrimoine culturel
 Art. 14
+
+Aides financières5
+
 1 La Confédération peut allouer des aides financières:
 
 a.
 
 à des musées ou à des institutions similaires en Suisse pour la garde en dépôt
-temporaire à titre fiduciaire et la conservation de biens culturels faisant partie du patrimoine culturel d’autres Etats et qui, en raison d’événements
-extraordinaires, sont mis en danger sur leur territoire;
+temporaire à titre fiduciaire et la conservation de biens culturels faisant partie du patrimoine culturel d’autres Etats et qui, en raison d’événements extraordinaires, sont mis en danger sur leur territoire;
 
 b.
 
@@ -358,6 +359,23 @@ a lieu avec l’accord des autorités de l’autre Etat, ou
 b.
 
 est placé sous l’égide de l’UNESCO ou d’une autre organisation internationale œuvrant en faveur de la protection du patrimoine culturel.
+
+Art. 14a6
+
+Financement
+
+Le financement des aides financières visées à l’art. 14 se fonde sur l’art. 27 de la loi
+du 11 décembre 2009 sur l’encouragement de la culture7.
+
+5
+6
+7
+
+Introduit par le ch. II 4 de l’annexe à la L du 11 déc. 2009 sur l’encouragement de la
+culture, en vigueur depuis le 1er janv. 2012 (RO 2011 6127; FF 2007 4579 4617).
+Introduit par le ch. II 4 de l’annexe à la L du 11 déc. 2009 sur l’encouragement de la
+culture, en vigueur depuis le 1er janv. 2012 (RO 2011 6127; FF 2007 4579 4617).
+RS 442.1
 
 5
 
@@ -432,7 +450,7 @@ de fournir au service spécialisé tous les renseignements nécessaires concerna
 3 Les
 
 enregistrements et les pièces justificatives doivent être conservés pendant
-30 ans. L’art. 962, al. 2, du code des obligations5 est applicable par analogie.
+30 ans. L’art. 962, al. 2, du code des obligations8 est applicable par analogie.
 
 Art. 17
 
@@ -442,13 +460,13 @@ Contrôle
 
 à pénétrer dans les locaux commerciaux et les dépôts des commerçants d’art et des
 personnes pratiquant la vente aux enchères.
-5
+8
 
 6
 
 RS 220
 
-Loi sur le transfert des biens culturels
+L sur le transfert des biens culturels
 
 444.1
 
@@ -551,8 +569,8 @@ Les autorités compétentes de la Confédération, des cantons et des communes s
 transmettent les données nécessaires à l’exécution de la présente loi et les communiquent aux autorités de surveillance compétentes.
 Art. 22
 
-Entraide administrative et judiciaire entre des autorités suisses et
-des autorités étrangères
+Entraide administrative et judiciaire entre des autorités suisses et des
+autorités étrangères
 
 1 Les autorités fédérales chargées de l’exécution de la présente loi peuvent collabo-
 
@@ -606,7 +624,7 @@ l’administration fédérale compétente, après avoir consulté l’Office fé
 la justice, de décider si l’entraide judiciaire en matière pénale peut être
 accordée.
 
-Loi sur le transfert des biens culturels
+L sur le transfert des biens culturels
 
 Art. 23
 
@@ -617,12 +635,12 @@ Rapport avec la loi sur l’entraide pénale internationale
 En cas d’infractions à la présente loi, l’entraide judiciaire peut être accordée aux
 autorités étrangères compétentes. Ces infractions ne sont pas considérées comme des
 actes contrevenant à des mesures monétaires, économiques ou commerciales au sens
-de l’art. 3, al. 3, de la loi du 20 mars 1981 sur l’entraide pénale internationale6; les
+de l’art. 3, al. 3, de la loi du 20 mars 1981 sur l’entraide pénale internationale9; les
 dispositions procédurales de cette dernière sont applicables.
 
 Section 9
 
-Dispositions pénales
+Dispositions pénales10
 
 Art. 24
 
@@ -639,7 +657,7 @@ volés ou dont le propriétaire s’est trouvé dessaisi sans sa volonté;
 
 b.
 
-s’approprie le produit de fouilles au sens de l’art. 724 du code civil7;
+s’approprie le produit de fouilles au sens de l’art. 724 du code civil11;
 
 c.
 
@@ -673,26 +691,29 @@ empêche le contrôle (art. 17).
 2 La tentative et la complicité sont punissables.
 3 Dans les cas de peu de gravité, le juge peut renoncer à toute peine.
 
-Art. 26
+9
+10
 
-Infractions dans les entreprises
-
-Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif8 sont
-applicables aux infractions commises dans les entreprises.
-6
-7
-8
+11
 
 RS 351.1
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l’art. 333 al. 2 à 6 du CP, dans la teneur de la LF du
+13 déc. 2002 (RO 2006 3459; FF 1999 1787 ).
 RS 210
-RS 313.0
 
 9
 
 444.1
-Art. 27
+Art. 26
 
 Langues. Arts. Culture
+
+Infractions dans les entreprises
+
+Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif12
+sont applicables aux infractions commises dans les entreprises.
+Art. 27
 
 Poursuite pénale
 
@@ -702,9 +723,8 @@ Art. 28
 
 Confiscation de biens culturels et de valeurs
 
-Les biens culturels et les valeurs confisqués en vertu des art. 58 et 59 du code pénal9
-sont dévolus à la Confédération. Le Conseil fédéral règle leur affectation. Il tient
-compte à cet effet des buts de la présente loi.
+Les biens culturels et les valeurs confisqués en vertu des art. 58 et 59 du code pénal13 sont dévolus à la Confédération. Le Conseil fédéral règle leur affectation. Il
+tient compte à cet effet des buts de la présente loi.
 Art. 29
 
 Obligation de dénoncer
@@ -734,40 +754,26 @@ Exécution
 
 Le Conseil fédéral édicte les dispositions d’exécution.
 Art. 32
+
 Modification du droit en vigueur
-Les actes législatifs suivants sont modifiés comme suit:
-1. Code civil10
-Art. 724, al. 1 et 1bis
-...
 
-9
+...14
+
+12
+13
+14
+
 10
 
-10
+RS 313.0
+RS 311.0. Actuellement: art. 69–72.
+Les mod. peuvent être consultées au RO 2005 1869.
 
-RS 311.0
-RS 210. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
+L sur le transfert des biens culturels
 
-Loi sur le transfert des biens culturels
+Art. 33
 
 444.1
-
-Art. 728, al. 1ter11
-...
-Art. 934, al. 1bis
-...
-2. Code des obligations12
-Art. 196a
-...
-Art. 210, al. 1bis
-...
-3. Loi du 18 décembre 1987 sur le droit international privé13
-Art. 98a
-...
-4. Loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage14
-Art. 24, al. 1, let. c
-...
-Art. 33
 
 Interdiction de la rétroactivité
 
@@ -781,17 +787,9 @@ Référendum et entrée en vigueur
 
 Date de l’entrée en vigueur: 1er juin 200515
 
-11
-12
-13
-14
 15
 
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl – RS 171.10).
-RS 220. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
-RS 291. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 451. La modification mentionnée ci-dessous est insérée dans ladite loi.
-ACF du 13 avril 2005 (RO 2005 1881).
+ACF du 13 avr. 2005
 
 11
 
