@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "811.15"
-title: "Regierungsbeschluss über Tarife der Quellensteuer für die Steuerperiode 2011"
+title: "Regierungsbeschluss über Tarife der Quellensteuer für die Steuerperiode 2012"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/78286/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/78287/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15707"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 811.15
 
 Regierungsbeschluss
-über Tarife der Quellensteuer für die Steuerperiode 2011
-vom 7. Dezember 2010 1
+über Tarife der Quellensteuer für die Steuerperiode 2012
+vom 13. Dezember 2011 1
 Die Regierung des Kantons St.Gallen
 erlässt
 in Anwendung von Art. 107, Art. 108 Abs. 1 und Abs. 2 und Art. 109 des
@@ -25,30 +25,30 @@ Art. 1.
 1 Die Quellensteuer auf Einkünften von natürlichen Personen mit
 steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton wird erhoben:
 a) für Steuerpflichtige nach Art. 55 Abs. 1 Bst. a der Steuerverordnung4 nach
-dem Tarif A5 2011 (mit und ohne Kirchensteuer);
+dem Tarif A5 2012 (mit und ohne Kirchensteuer);
 b) für Steuerpflichtige nach Art. 55 Abs. 1 Bst. b der Steuerverordnung6 nach
-dem Tarif B7 2011 (mit und ohne Kirchensteuer);
+dem Tarif B7 2012 (mit und ohne Kirchensteuer);
 c) für Steuerpflichtige nach Art. 55 Abs. 1 Bst. c der Steuerverordnung8 nach
-dem Tarif C9 2011 (mit und ohne Kirchensteuer);
+dem Tarif C9 2012 (mit und ohne Kirchensteuer);
 d) für Steuerpflichtige nach Art. 55 Abs. 1 Bst. d und e der
 Steuerverordnung10 zu einem Satz von 9 Prozent der steuerbaren
-Einkünfte nach dem Tarif D 2011.
+Einkünfte nach dem Tarif D 2012.
 Art. 2.
 1 Steuerpflichtig nach Art. 55 Abs. 1 Bst. d der Steuerverordnung ist, wessen
 wöchentliche Arbeitszeit weniger als 15 Stunden und wessen monatliches
 Bruttoeinkommen weniger als Fr. 2000.- beträgt.
 Art. 3.
-1 Der Regierungsbeschluss über Tarife der Quellensteuer vom 8. Dezember
-200911 wird aufgehoben.
+1 Der Regierungsbeschluss über Tarife der Quellensteuer vom 7. Dezember
+201011 wird aufgehoben.
 Art. 4.
-1 Dieser Erlass wird ab 1. Januar 2011 angewendet.
-Der Präsident der Regierung:
-Willi Haag
+1 Dieser Erlass wird ab 1. Januar 2012 angewendet.
+Die Präsidentin der Regierung:
+Karin Keller-Sutter
 Der Staatssekretär:
 Canisius Braun
 
-1 Im Amtsblatt veröffentlicht am 20. Dezember 2010, ABl 2010, 3955; in
-Vollzug ab 1. Januar 2011.
+1 Im Amtsblatt veröffentlicht am 27. Dezember 2011; ABl 2011, 3604; in
+Vollzug ab 1. Januar 2012.
 2 sGS 811.1.
 3 sGS 811.11.
 4 sGS 811.11.
@@ -64,4 +64,4 @@ oder über www.steuern.sg.ch.
 kantonalen Steueramt, Materialzentrale, Davidstrasse 41, 9001 St.Gallen,
 oder über www.steuern.sg.ch.
 10 sGS 811.11.
-11 nGS 45-21 (sGS 811.15).
+11 nGS 46-32 (sGS 811.15).
