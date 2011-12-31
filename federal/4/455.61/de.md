@@ -4,8 +4,8 @@ sr: "455.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/563"
 title: "Verordnung vom 1. September 2010 über das Informationssystem im Bereich der Tierversuche (Animex-ch-Verordnung)"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/563/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-563-20110101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/563/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-563-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zur Verwaltung der Tierversuche
 455.61
 
 (VerTi-V)
-vom 1. September 2010 (Stand am 1. Januar 2011)
+vom 1. September 2010 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 32 Absatz 1 des Tierschutzgesetzes vom 16. Dezember 20051
@@ -104,7 +104,6 @@ Bundesamt für Veterinärwesen
 1 Das Bundesamt für Veterinärwesen (BVET) sorgt für den Aufbau und den Betrieb
 
 des Informationssystems E-Tierversuche.
-
 2 Es:
 
 a.
@@ -208,12 +207,10 @@ Gemeinsamer Ausschuss
 
 BVET und der Kantone. Das BVET leitet den Ausschuss. Im Übrigen organisiert er
 sich selbst.
-
 2 Er berät das BVET im Hinblick auf fachliche Aspekte des Betriebs und der Wei-
 
 terentwicklung des Informationssystems E-Tierversuche.
 3 Er kann der Fachstelle Aufträge erteilen.
-
 4 Für die Behandlung spezifischer Fragestellungen kann er externe Expertinnen und
 
 Experten beiziehen.
@@ -296,7 +293,6 @@ oder von Personenrollen im System ermöglichen.
 2 Die kantonalen Behörden, die Mitglieder der kantonalen Tierversuchskommissio-
 
 nen und das BVET können Arbeitsnotizen zu den einzelnen Geschäften anbringen.
-
 3 Die im Informationssystem E-Tierversuche enthaltenen Daten sind in Anhang 1
 
 Ziffer 5 abschliessend aufgeführt.
@@ -307,9 +303,7 @@ Art. 11
 Erteilen der Zugriffsrechte
 
 1 Die Zugriffsrechte sind in Anhang 1 geregelt.
-2 Die Erteilung oder die Änderung der Zugriffsrechte erfolgt aufgrund entsprechen-
-
-der Gesuche der kantonalen Behörden, der Institute, Laboratorien und Versuchstierhaltungen über das Informationssystem E-Tierversuche an die Fachstelle.
+2 Die Erteilung oder die Änderung der Zugriffsrechte erfolgt aufgrund entsprechender Gesuche der kantonalen Behörden, der Institute, Laboratorien und Versuchstierhaltungen über das Informationssystem E-Tierversuche an die Fachstelle.
 
 4
 
@@ -369,8 +363,8 @@ b.
 Daten, die im Zusammenhang mit der Erfüllung ihrer Aufgaben als Tierschutzbeauftragte erforderlich sind.
 
 3 Die Mitarbeiterinnen und Mitarbeiter der kantonalen Behörden haben Zugriff im
-Abrufverfahren auf:
 
+Abrufverfahren auf:
 a.
 
 Daten, die sie selber in das Informationssystem eingegeben haben;
@@ -401,8 +395,9 @@ b.
 Daten, die im Zusammenhang mit der Durchführung der Vollzugsaufgaben
 der eigenen Tierversuchskommission angefallen sind.
 
-5 Die Mitarbeiterinnen und Mitarbeiter der Fachstelle haben Zugriff im Abrufverfahren auf:
+5 Die Mitarbeiterinnen und Mitarbeiter der Fachstelle haben Zugriff im Abrufverfah-
 
+ren auf:
 a.
 
 Daten, die sie selber in das Informationssystem eingegeben haben;
@@ -428,7 +423,6 @@ Datenschnittstelle
 1 Institute, Laboratorien und Versuchstierhaltungen, die über eigene Informations-
 
 systeme zur Verwaltung ihrer Tierversuche verfügen, können Daten über eine sichere Datenschnittstelle mit dem Informationssystem E-Tierversuche austauschen.
-
 2 Das BVET schliesst mit ihnen entsprechende Nutzungsvereinbarungen ab. Diese
 
 sehen insbesondere Massnahmen zur Gewährleistung des Datenschutzes und der
@@ -478,10 +472,9 @@ Elektronisches Informationssystem zur Verwaltung der Tierversuche
 2 Will eine betroffene Person Rechte geltend machen, so muss sie sich über ihre
 
 Identität ausweisen und ein schriftliches Gesuch bei der Vollzugsbehörde des Kantons, in dem sie ihren Wohnsitz hat, oder beim BVET einreichen.
-
 3 Die jeweilige kantonale Behörde und das BVET informieren sich gegenseitig über
-eingegangene Gesuche.
 
+eingegangene Gesuche.
 Art. 19
 
 Berichtigung von Daten
@@ -496,7 +489,6 @@ Informatiksicherheit
 1 Die Massnahmen zur Gewährleistung der Informatiksicherheit richten sich nach
 
 der Bundesinformatikverordnung vom 26. September 20034.
-
 2 Das BVET sorgt dafür, dass die Bestimmungen über die Informatiksicherheit Teil
 
 der Nutzungsvereinbarungen mit den Kantonen und mit den Instituten, Laboratorien
@@ -794,388 +786,369 @@ Das System enthält folgende Referenzlisten:
 
 11
 
+455.61
+
+Natur- und Heimatschutz
+
+5. Im Informationssystem E-Tierversuche enthaltene Daten sowie Zugriffsrechte der Anwenderinnen und Anwender
+
+Tierschutzbeauftragte/r
+
+Mitarbeiter/in
+Kanton
+
+Mitglied Tierversuchskommission
+
+Mitarbeiter/in
+BVET
+
+Administrator/in
+
+R
+
+W
+
+R
+
+R
+
+R
+
+W
+
+R
+
+W
+
+W
+
+INST, VH,
+KT
+
+W
+
+R
+
+W
+
+R
+
+R
+
+R
+
+W
+
+R
+
+W
+
+W
+
+Zugehörigkeit zum Institut, Laboratorium oder zur
+Versuchstierhaltung
+
+INST, VH,
+KT
+
+W
+
+R
+
+W
+
+R
+
+R
+
+R
+
+W
+
+R
+
+W
+
+W
+
 Rolle(n) im Informationssystem E-Tierversuche
 
+INST, VH,
+KT
+
+W
+
+R
+
+W
+
+R
+
+R
+
+W
+
+W
+
+R
+
+W
+
+W
+
+Bereichsleiter/in
+
+W
+
+Mitarbeiter/in
+Versuchstierhaltung
+
+Versuchsdurchführende Person
+
+Datenherkunft
+
+Versuchsleiter/in
+
+Objekt
+
+Leiter/in Versuchstierhaltung
+
+Haben während eines Bearbeitungsschrittes mehrere Personen ein Mutationsrecht, so können sie entweder gleichzeitig oder sequentiell zugreifen.
+Die entsprechende Regelung ist im Informationssystem E-Tierversuche technisch vorgegeben.
+
+5.1
+
+Angaben zum Institut, Laboratorium oder zur Versuchstierhaltung (Art. 10 Abs. 1 Bst. a)
+
+5.1.1
+
+Name, Adresse, Sprache, Telefon, Fax, E-Mail, BUR-Nr.
+INST, VH,
+nach Art. 3 Abs. 2 Bst. c der Verordnung vom 30. Juni 19938 KT
+über das Betriebs- und Unternehmensregister
+
+5.2
+
+Angaben zur Person (Art. 10 Abs. 1 Bst. a)
+
+5.2.1
+
+Name, Vorname, Sprache, Geburtsdatum, Büro-Nr., Tel.,
+Fax, Mobiltelefon, E-Mail
+
+5.2.2
 5.2.3
+
+8
 
 12
 
 SR 431.903
 
-Zugehörigkeit zum Institut, Laboratorium oder zur
-Versuchstierhaltung
-
-5.2.2
-
-8
-
-Name, Vorname, Sprache, Geburtsdatum, Büro-Nr., Tel.,
-Fax, Mobiltelefon, E-Mail
-
-5.2.1
-
-W
-
-W
-
-INST, VH,
-KT
-INST, VH,
-KT
-
-W
-
-INST, VH,
-KT
-
-R
-
-R
-
-R
-
-W
-
-W
-
-W
-
-W
-
-Angaben zur Person (Art. 10 Abs. 1 Bst. a)
-
-R
-
-5.2
-
-W
-
-INST, VH,
-Name, Adresse, Sprache, Telefon, Fax, E-Mail, BUR-Nr.
-nach Art. 3 Abs. 2 Bst. c der Verordnung vom 30. Juni 19938 KT
-über das Betriebs- und Unternehmensregister
-
-Leiter/in Versuchstierhaltung
-
-5.1.1
-
-Mitarbeiter/in
-Versuchstierhaltung
-
-Angaben zum Institut, Laboratorium oder zur Versuchstierhaltung (Art. 10 Abs. 1 Bst. a)
-
-Datenherkunft
-Bereichsleiter/in
-
-5.1
-
-Objekt
-Versuchsleiter/in
-
-R
-
-R
-
-R
-
-R
+455.61
 
 Versuchsdurchführende Person
 
-R
-
-R
-
-R
-
-R
-
 Tierschutzbeauftragte/r
-
-W
-
-R
-
-R
-
-R
 
 Mitarbeiter/in
 Kanton
 
-W
-
-W
-
-W
-
-W
-
 Mitglied Tierversuchskommission
-
-R
-
-R
-
-R
-
-R
-
-W
-
-W
-
-W
-
-W
 
 Mitarbeiter/in
 BVET
-
-455.61
-
-Haben während eines Bearbeitungsschrittes mehrere Personen ein Mutationsrecht, so können sie entweder gleichzeitig oder sequentiell zugreifen.
-Die entsprechende Regelung ist im Informationssystem E-Tierversuche technisch vorgegeben.
-
-5. Im Informationssystem E-Tierversuche enthaltene Daten sowie Zugriffsrechte der Anwenderinnen und Anwender
-
-Natur- und Heimatschutz
-
-W
-
-W
-
-W
-
-W
 
 Administrator/in
 
-Arbeitsnotizen KT-MA
+5.3
 
-Rückfragen zu Form-A durch die kantonale Behörde oder die KT, KOM
-kantonale Tierversuchskommission (Kommission)
+Daten betreffend Bewilligungen von Tierversuchen (Art. 10 Abs. 1 Bst. b und 2)
 
-Rückfragen zu Form-A zur Beantwortung bei Institut oder
-Laboratorium
+5.3.1
 
-5.3.4
-
-5.3.5
-
-5.3.6
-
-13
-
-9
-10
-11
-
-Eingereichtes Gesuch bei der kantonalen Behörde (Form-A;
-inkl. Beilagen)
-
-5.3.3
+Gesuch (Form-A; inkl. Beilagen) während der Entwurfsphase INST
+beim Institut oder Laboratorium
 
 –
 
 –
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-Bereichsleiter/in
-
-W
-
-–
-
-–
-
-R
 
 W
 
 W
 
-Versuchsleiter/in
-
 W
-
-–
-
-–
-
-R
-
-–
-
-W
-
-Versuchsdurchführende Person
-
-W
-
-–
-
-–
-
-R
-
-–
-
-W
-
-Tierschutzbeauftragte/r
-
-W
-
-–
-
-–
-
-R
-
-W10
 
 W9
 
-Mitarbeiter/in
-Kanton
-
-R
-
-W
-
-W
-
-W11
-
-–
-
-–
-
-Mitglied Tierversuchskommission
-
-R
-
-W
-
-–
-
-R
-
 –
 
 –
 
 –
-
-–
-
-–
-
-–
-
-–
-
-–
-
-Mitarbeiter/in
-BVET
-
-455.61
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-Je nach Institut oder Laboratorium überprüft die oder der Tierschutzbeauftragte obligatorisch oder fakultativ die Gesuche.
-Je nach Institut oder Laboratorium reicht die oder der Tierschutzbeauftragte das Gesuch bei der kantonalen Behörde ein.
-Der Kanton hat lediglich bei 5 Feldern technischen Inhalts Schreibrechte, damit wenn nötig Korrekturen angebracht werden können: Gesuchstyp, Herkunftscode der Tiere, statistische Angaben (Versuchszweck, Zusammenhang mit Krankheiten, Zusammenhang mit gesetzlichen Bestimmungen).
-
-INST
-
-KT
-
-KT
-
-INST
-
-Einreichen des Gesuchs bei der kantonalen Behörde
 
 –
 
 5.3.2
 
+Einreichen des Gesuchs bei der kantonalen Behörde
+
+INST
+
 –
 
-Gesuch (Form-A; inkl. Beilagen) während der Entwurfsphase INST
-beim Institut oder Laboratorium
+–
 
-5.3.1
+W
 
-Leiter/in Versuchstierhaltung
+–
 
-Daten betreffend Bewilligungen von Tierversuchen (Art. 10 Abs. 1 Bst. b und 2)
+–
 
-Datenherkunft
-Mitarbeiter/in
-Versuchstierhaltung
+W10
 
-5.3
+–
 
-Objekt
+–
 
-Elektronisches Informationssystem zur Verwaltung der Tierversuche
+–
 
-Administrator/in
+–
+
+5.3.3
+
+Eingereichtes Gesuch bei der kantonalen Behörde (Form-A;
+inkl. Beilagen)
 
 KT
 
-Prüfauftrag an die Kommission (inkl. Beilagen)
-
-Arbeitsnotizen KOM-MA
-
-Entscheidantrag durch die Kommission an die kantonale
-Behörde (inkl. Beilagen)
-
-5.3.7
-
-5.3.8
-
-5.3.9
-
-R
 –
 
-5.3.11 Eröffnung Entscheid zu Tierversuch (Form-B; inkl. Beilagen) KT
-BVET
-BVET
+–
 
-5.3.12 Arbeitsnotizen BVET-MA
+R
 
-5.3.13 Bewilligungsstatus
+R
+
+R
+
+R
+
+W11
+
+R
+
+–
+
+–
+
+5.3.4
+
+Arbeitsnotizen KT-MA
+
+KT
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+–
+
+–
+
+5.3.5
+
+Rückfragen zu Form-A durch die kantonale Behörde oder die KT, KOM
+kantonale Tierversuchskommission (Kommission)
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+W
+
+–
+
+–
+
+5.3.6
+
+Rückfragen zu Form-A zur Beantwortung bei Institut oder
+Laboratorium
+
+–
+
+–
+
+W
+
+W
+
+W
+
+W
+
+R
+
+R
+
+–
+
+–
+
+9
+10
+11
+
+13
+
+INST
+
+Mitarbeiter/in
+Versuchstierhaltung
+
+Versuchsleiter/in
+
+Datenherkunft
+
+Bereichsleiter/in
+
+Objekt
+
+Leiter/in Versuchstierhaltung
+
+Elektronisches Informationssystem zur Verwaltung der Tierversuche
+
+Je nach Institut oder Laboratorium überprüft die oder der Tierschutzbeauftragte obligatorisch oder fakultativ die Gesuche.
+Je nach Institut oder Laboratorium reicht die oder der Tierschutzbeauftragte das Gesuch bei der kantonalen Behörde ein.
+Der Kanton hat lediglich bei 5 Feldern technischen Inhalts Schreibrechte, damit wenn nötig Korrekturen angebracht werden können: Gesuchstyp, Herkunftscode der Tiere, statistische Angaben (Versuchszweck, Zusammenhang mit Krankheiten, Zusammenhang mit gesetzlichen Bestimmungen).
+
+455.61
+
+Natur- und Heimatschutz
 
 Mitarbeiter/in
 Versuchstierhaltung
@@ -1184,55 +1157,217 @@ Bereichsleiter/in
 
 Versuchsleiter/in
 
+Versuchsdurchführende Person
+
+Tierschutzbeauftragte/r
+
+Mitarbeiter/in
+Kanton
+
+Mitglied Tierversuchskommission
+
+Mitarbeiter/in
+BVET
+
+Administrator/in
+
+Datenherkunft
+
+Leiter/in Versuchstierhaltung
+
+Objekt
+
+5.3.7
+
+Prüfauftrag an die Kommission (inkl. Beilagen)
+
+KT
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
 R
 
 –
 
+–
+
+5.3.8
+
+Arbeitsnotizen KOM-MA
+
+KOM
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
 W
+
+–
+
+–
+
+5.3.9
+
+Entscheidantrag durch die Kommission an die kantonale
+Behörde (inkl. Beilagen)
+
+KOM
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+R
+
+W
+
+–
+
+–
+
+KT
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+–
+
+–
+
+5.3.11 Eröffnung Entscheid zu Tierversuch (Form-B; inkl. Beilagen) KT
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
 
 W
 
 R
 
-–
-
-W
-
-14
-
-VH
-
-W
-
-W
-
-–
-
-W
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
 R
 
 –
 
+5.3.12 Arbeitsnotizen BVET-MA
+
+BVET
+
 –
 
-Einreichen des Gesuchs bei der kantonalen Behörde
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+5.3.13 Bewilligungsstatus
+
+BVET
 
 R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+W
+
+–
+
+5.3.10 Bearbeitung Entscheid zu Tierversuch durch die kantonale
+Behörde
+(Form-B; inkl. Beilagen)
+
+5.4
+
+Daten betreffend Bewilligungen von Versuchstierhaltungen (VT) und vereinfachte Bewilligungen zum Erzeugen
+von gentechnisch veränderten Tieren mit anerkannten Methoden (Art. 10 Abs. 1 Bst. b und 2)
+
+5.4.1
+
+Gesuch (inkl. Beilagen) während der Entwurfsphase bei der VT VH
+
+W
+
+W
+
+–
+
+–
 
 –
 
@@ -1248,27 +1383,9 @@ R
 
 5.4.2
 
-R
+Einreichen des Gesuchs bei der kantonalen Behörde
 
-–
-
-R
-
-–
-
-–
-
-–
-
-–
-
-Gesuch (inkl. Beilagen) während der Entwurfsphase bei der VT VH
-
-R
-
-–
-
-R
+W
 
 –
 
@@ -1277,226 +1394,59 @@ R
 –
 
 –
+
+–
+
+–
+
+–
+
+–
+
+–
+
+14
+
+VH
+
+455.61
+
+Elektronisches Informationssystem zur Verwaltung der Tierversuche
+
+Mitarbeiter/in
+Versuchstierhaltung
+
+Bereichsleiter/in
+
+Versuchsleiter/in
 
 Versuchsdurchführende Person
 
-5.4.1
-
-R
-
-–
-
-R
-
-–
-
-–
-
-–
-
-–
-
 Tierschutzbeauftragte/r
-
-Daten betreffend Bewilligungen von Versuchstierhaltungen (VT) und vereinfachte Bewilligungen zum Erzeugen
-von gentechnisch veränderten Tieren mit anerkannten Methoden (Art. 10 Abs. 1 Bst. b und 2)
-
-R
-
-–
-
-R
-
-–
-
-–
-
-–
-
-–
 
 Mitarbeiter/in
 Kanton
 
-5.4
-
-R
-
-–
-
-KT
-
-5.3.10 Bearbeitung Entscheid zu Tierversuch durch die kantonale
-Behörde
-(Form-B; inkl. Beilagen)
-
-–
-
-–
-
-–
-
-Leiter/in Versuchstierhaltung
-
-KOM
-
-KOM
-
-Datenherkunft
-
-Objekt
-
-Natur- und Heimatschutz
-
 Mitglied Tierversuchskommission
-
-–
-
-–
-
-R
-
-–
-
-R
-
-–
-
-W
-
-W
-
-R
 
 Mitarbeiter/in
 BVET
 
-–
-
-–
-
-W
-
-W
-
-R
-
-–
-
-–
-
-–
-
-–
-
-455.61
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
 Administrator/in
 
-Meldung über belastete Tierlinien und -stämme während
-der Entwurfsphase beim Institut oder Laboratorium
-(inkl. Beilagen)
+Datenherkunft
 
-Einreichen der Meldung über belastete Tierlinien und stämme bei der kantonalen Behörde
+Leiter/in Versuchstierhaltung
 
-Eingereichte Meldung über belastete Tierlinien und -stämme
-bei der kantonalen Behörde (inkl. Beilagen)
+Objekt
 
-5.5.1
+5.4.3
 
-5.5.2
-
-5.5.3
-
-15
-
-Daten betreffend Entscheid über die Zulässigkeit belasteter Linien und Stämme (Art. 10 Abs. 1 Bst. b und 2)
-
-W
-R
+Eingereichtes Gesuch bei der kantonalen Behörde (inkl.
+Beilagen)
 
 VH
 
-W
-
-VH
-
-VH, INST
-
-–
-
-R
-
-–
-
-W
-
-–
-
-R
-
-–
-
-W
-
-–
-
-–
-
-R
-
-–
-
-W
-
-–
-
-–
-
-R
-
-–
-
-W
-
-–
-
-–
-
-–
-
-R
-
-–
-
-–
-
-–
-
-R
-
-–
-
-–
-
 R
 
 R
@@ -1509,13 +1459,7 @@ R
 
 R
 
-W
-
-W
-
-5.5
-
-BVET
+R
 
 R
 
@@ -1523,19 +1467,9 @@ R
 
 –
 
-R
+5.4.4
 
-Arbeitsnotizen BVET-MA
-
-R
-
-–
-
-–
-
-–
-
-5.4.7
+Arbeitsnotizen KT-MA
 
 KT
 
@@ -1545,7 +1479,40 @@ KT
 
 –
 
-Eröffnung Entscheid zu VT (inkl. Beilagen)
+–
+
+–
+
+–
+
+W
+
+–
+
+–
+
+–
+
+5.4.5
+
+Bearbeitung Entscheid zu VT durch die kantonale Behörde
+(inkl. Beilagen)
+
+KT
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
 
 –
 
@@ -1555,502 +1522,589 @@ Eröffnung Entscheid zu VT (inkl. Beilagen)
 
 5.4.6
 
+Eröffnung Entscheid zu VT (inkl. Beilagen)
+
 KT
+
+R
+
+R
+
+–
+
+–
 
 –
 
 R
 
-Bearbeitung Entscheid zu VT durch die kantonale Behörde
+R
+
+R
+
+R
+
+–
+
+5.4.7
+
+Arbeitsnotizen BVET-MA
+
+BVET
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+5.5
+
+Daten betreffend Entscheid über die Zulässigkeit belasteter Linien und Stämme (Art. 10 Abs. 1 Bst. b und 2)
+
+5.5.1
+
+Meldung über belastete Tierlinien und -stämme während
+der Entwurfsphase beim Institut oder Laboratorium
 (inkl. Beilagen)
-
-KT
-
-R
-
-5.4.5
-
-Leiter/in Versuchstierhaltung
-
-Arbeitsnotizen KT-MA
-
-Mitarbeiter/in
-Versuchstierhaltung
-
-5.4.4
-
-Bereichsleiter/in
-
-VH
-
-Versuchsleiter/in
-
-Eingereichtes Gesuch bei der kantonalen Behörde (inkl.
-Beilagen)
-
-Versuchsdurchführende Person
-
-5.4.3
-
-Tierschutzbeauftragte/r
-
-Datenherkunft
-Mitarbeiter/in
-Kanton
-
-Objekt
-
-Elektronisches Informationssystem zur Verwaltung der Tierversuche
-
-Mitglied Tierversuchskommission
-
-R
-
-–
-
-–
-
-–
-
-R
-
-–
-
-–
-
-R
-
-Mitarbeiter/in
-BVET
-
-–
-
-–
-
-–
-
-W
-
-R
-
-–
-
-–
-
-–
-
-455.61
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-Administrator/in
-
-KT
-
-Arbeitsnotizen KT-MA
-
-Rückfragen zur Meldung durch die kantonale Behörde oder
-die Kommission
-
-Rückfragen zur Beantwortung bei Institut, Laboratorium
-oder Versuchstierhaltung
-
-Prüfauftrag an die Kommission (inkl. Beilagen)
-
-Arbeitsnotizen KOM-MA
-
-Entscheidantrag durch die Kommission an die kantonale
-Behörde (inkl. Beilagen)
-
-5.5.4
-
-5.5.5
-
-5.5.6
-
-5.5.7
-
-5.5.8
-
-5.5.9
-
-BVET
-
-5.5.12 Arbeitsnotizen BVET-MA
-
-16
-
-R
-
-KT
-
-5.5.11 Eröffnung Entscheid zu belasteten Tierlinien und stämmen(inkl. Beilagen)
-
-–
-
-–
-
-–
-
-–
-
-–
-
-W
-
-–
-
-–
-
-Leiter/in Versuchstierhaltung
-
-5.5.10 Bearbeitung Entscheid zu belasteten Tierlinien und -stämmen KT
-durch die kantonale Behörde (inkl. Beilagen)
-
-KOM
-
-KOM
-
-KT
 
 VH, INST
 
-KT, KOM
+W
 
-Datenherkunft
+W
 
-Objekt
+W
+
+W
+
+W
+
+–
+
+–
+
+–
+
+–
+
+–
+
+5.5.2
+
+Einreichen der Meldung über belastete Tierlinien und stämme bei der kantonalen Behörde
+
+VH
+
+W
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+5.5.3
+
+Eingereichte Meldung über belastete Tierlinien und -stämme VH
+bei der kantonalen Behörde (inkl. Beilagen)
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+–
+
+–
+
+15
+
+455.61
 
 Natur- und Heimatschutz
 
 Mitarbeiter/in
 Versuchstierhaltung
 
-–
-
-R
-
-–
-
-–
-
-–
-
-–
-
-W
-
-–
-
-–
-
 Bereichsleiter/in
-
-–
-
-R
-
-–
-
-–
-
-–
-
-–
-
-W
-
-–
-
-–
 
 Versuchsleiter/in
 
-–
-
-R
-
-–
-
-–
-
-–
-
-–
-
-W
-
-–
-
-–
-
 Versuchsdurchführende Person
 
-–
-
-R
-
-–
-
-–
-
-–
-
-–
-
-W
-
-–
-
-–
-
 Tierschutzbeauftragte/r
-
-–
-
-R
-
-–
-
-–
-
-–
-
-–
-
-R
-
-–
-
-–
 
 Mitarbeiter/in
 Kanton
 
-–
-
-R
-
-W
-
-R
-
-–
-
-W
-
-R
-
-W
-
-W
-
 Mitglied Tierversuchskommission
-
-–
-
-R
-
-–
-
-W
-
-W
-
-R
-
-R
-
-W
-
-–
 
 Mitarbeiter/in
 BVET
-
-W
-
-R
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-455.61
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
 
 Administrator/in
 
+Datenherkunft
+
 Leiter/in Versuchstierhaltung
+
+Objekt
+
+5.5.4
+
+Arbeitsnotizen KT-MA
+
+KT
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+–
+
+–
+
+5.5.5
+
+Rückfragen zur Meldung durch die kantonale Behörde oder
+die Kommission
+
+KT, KOM
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+W
+
+–
+
+–
+
+5.5.6
+
+Rückfragen zur Beantwortung bei Institut, Laboratorium
+oder Versuchstierhaltung
+
+VH, INST
+
+W
+
+W
+
+W
+
+W
+
+W
+
+R
+
+R
+
+R
+
+–
+
+–
+
+5.5.7
+
+Prüfauftrag an die Kommission (inkl. Beilagen)
+
+KT
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+R
+
+–
+
+–
+
+5.5.8
+
+Arbeitsnotizen KOM-MA
+
+KOM
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+–
+
+5.5.9
+
+Entscheidantrag durch die Kommission an die kantonale
+Behörde (inkl. Beilagen)
+
+KOM
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+R
+
+W
+
+–
+
+–
+
+5.5.10 Bearbeitung Entscheid zu belasteten Tierlinien und -stämmen KT
+durch die kantonale Behörde (inkl. Beilagen)
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+–
+
+–
+
+5.5.11 Eröffnung Entscheid zu belasteten Tierlinien und stämmen(inkl. Beilagen)
+
+KT
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+–
+
+5.5.12 Arbeitsnotizen BVET-MA
+
+BVET
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+16
+
+455.61
+
+Versuchsdurchführende Person
+
+Tierschutzbeauftragte/r
+
 Mitarbeiter/in
-Versuchstierhaltung
-
-Bereichsleiter/in
-
-17
-
-12
-13
-
-Prüfung/Annahme der Aus-, Weiter- und Fortbildungsnachweise
-
-5.6.7
-
-R
-
-W
-
-R
-
-W
-
-R
-
-W
-
-R
-
-R
-
-W
-
-R
-
-R
-
-W
-
-R
-
-–
-
-R
-
-W12
-
-R
-
-–
-
-W
-
-W
-
-W
-
-–
-
-W
-
-W
-
-W
-
-R
+Kanton
 
 Mitglied Tierversuchskommission
-
-R
-
-W13
-
-R
-
-W
-
-–
-
-W
-
-R
-
-R
-
-R
-
-R
-
-R
-
-–
-
-–
-
-–
-
-–
-
-W
 
 Mitarbeiter/in
 BVET
 
-Je nach Institut, Laboratorium und Kanton kann die oder der Tierschutzbeauftragte das Management der Aus-, Weiter- und Fortbildung übernehmen.
-Je nach Kanton übernimmt die Tierversuchskommission das Management der Aus-, Weiter- und Fortbildung.
+Administrator/in
+
+BVET
+
+Versuchsleiter/in
+
+5.5.13 Bewilligungsstatus
+
+Bereichsleiter/in
+
+Datenherkunft
+
+Mitarbeiter/in
+Versuchstierhaltung
+
+Objekt
+
+Leiter/in Versuchstierhaltung
+
+Elektronisches Informationssystem zur Verwaltung der Tierversuche
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+W
+
+–
+
+5.6
+
+Daten betreffend Überwachung von Tierversuchen und Versuchstierhaltungen (Art. 10 Abs. 1 Bst. b und 2)
+
+5.6.1
+
+Inspektions-Planung (Datum, Inspektorinnen/Inspektoren,
+Betriebe etc.)
 
 KT
 
-INST, VH,
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+R
+
+–
+
+–
+
+5.6.2
+
+Inspektionsbericht inkl. festgestellte Mängel (inkl. Beilagen)
+
+KT, KOM
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+W
+
+W
+
+–
+
+–
+
+5.6.3
+
+Arbeitsnotizen KT-MA
+
+KT
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+–
+
+–
+
+5.6.4
+
+Arbeitsnotizen KOM-MA
+
+KT
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+–
+
+5.6.5
+
+Verfügung
+
 KT
 
 R
 
-–
-
-–
+R
 
 R
 
-–
-
-Angaben zur Aus-, Weiter- und Fortbildung (inkl. Beilagen)
+R
 
 R
 
-–
+R
 
-–
+W
+
+R
 
 R
 
@@ -2058,223 +2112,118 @@ R
 
 5.6.6
 
+Angaben zur Aus-, Weiter- und Fortbildung (inkl. Beilagen)
+
+INST, VH,
 KT
 
-–
+W
 
-–
+W
 
-R
+W
 
-–
+W
 
-Verfügung
+W
 
-–
+W12
 
-–
+W
 
-R
-
-–
-
-5.6.5
-
-KT
-
-–
+W13
 
 R
 
-–
-
-Arbeitsnotizen KOM-MA
-
-–
-
 R
 
-–
+5.6.7
 
-5.6.4
+Prüfung/Annahme der Aus-, Weiter- und Fortbildungsnachweise
 
 KT
 
-KT, KOM
-
-KT
-
-Arbeitsnotizen KT-MA
+R
 
 R
 
-5.6.3
+R
 
 R
 
-Inspektionsbericht inkl. festgestellte Mängel (inkl. Beilagen)
+R
 
 R
 
-5.6.2
+W
 
 R
+
+R
+
+–
+
+12
+13
+
+17
+
+Je nach Institut, Laboratorium und Kanton kann die oder der Tierschutzbeauftragte das Management der Aus-, Weiter- und Fortbildung übernehmen.
+Je nach Kanton übernimmt die Tierversuchskommission das Management der Aus-, Weiter- und Fortbildung.
+
+455.61
+
+Bereichsleiter/in
 
 Versuchsleiter/in
 
-Inspektions-Planung (Datum, Inspektorinnen/Inspektoren,
-Betriebe etc.)
-
-R
-
 Versuchsdurchführende Person
 
-5.6.1
-
-R
-
 Tierschutzbeauftragte/r
-
-Daten betreffend Überwachung von Tierversuchen und Versuchstierhaltungen (Art. 10 Abs. 1 Bst. b und 2)
-
-BVET
-
-5.5.13 Bewilligungsstatus
 
 Mitarbeiter/in
 Kanton
 
-5.6
+Mitglied Tierversuchskommission
 
-Datenherkunft
-
-Objekt
-
-Elektronisches Informationssystem zur Verwaltung der Tierversuche
-
-455.61
-
-–
-
-R
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
+Mitarbeiter/in
+BVET
 
 Administrator/in
 
-Bericht während der Entwurfsphase beim Institut oder
-Laboratorium (Form-C; inkl. Beilagen)
-
-Einreichen des Berichts bei der kantonalen Behörde
-
-Eingereichter Bericht bei der kantonalen Behörde (Form-C;
-inkl. Beilagen)
-
-Arbeitsnotizen KT-MA
-
-Rückfragen durch die kantonale Behörde
-
-Korrekturen durch Institut, Laboratorium oder Versuchstierhaltung
-
-Freigabe des Berichts durch die kantonale Behörde inkl.
-Korrekturmöglichkeit
-
-Arbeitsnotizen BVET-MA
-
-Korrekturen zur Statistik durch BVET-MA
-
-5.7.2
-
-5.7.3
-
-5.7.4
-
-5.7.5
-
-5.7.6
-
-5.7.7
-
-5.7.8
-
-5.7.9
-
-18
-
 Datenherkunft
 
-BVET
+Mitarbeiter/in
+Versuchstierhaltung
 
-BVET
-
-KT
-
-INST
-
-KT
-
-KT
-
-INST
-
-INST
-
-INST
-
-R
-
-–
-
-R
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
+Objekt
 
 Leiter/in Versuchstierhaltung
+
+Natur- und Heimatschutz
+
+5.7
 
 Daten aus den Berichten über Tierversuche (Art. 10 Abs. 1 Bst. b und 2)
 
 5.7.1
 
-5.7
+Bericht während der Entwurfsphase beim Institut oder
+Laboratorium (Form-C; inkl. Beilagen)
 
-Objekt
-
-Natur- und Heimatschutz
-
-Mitarbeiter/in
-Versuchstierhaltung
-
-R
-
-–
-
-R
+INST
 
 –
 
 –
 
-–
+W
+
+W
+
+W
+
+W
 
 –
 
@@ -2282,13 +2231,17 @@ R
 
 –
 
-Bereichsleiter/in
+–
 
-R
+5.7.2
+
+Einreichen des Berichts bei der kantonalen Behörde
+
+INST
 
 –
 
-R
+–
 
 W
 
@@ -2296,41 +2249,22 @@ W
 
 –
 
-R
-
-W
-
-W
-
-Versuchsleiter/in
-
-R
-
-–
-
-R
-
 W
 
 –
 
 –
 
-R
+–
 
 –
 
-W
+5.7.3
 
-Versuchsdurchführende Person
+Eingereichter Bericht bei der kantonalen Behörde (Form-C;
+inkl. Beilagen)
 
-R
-
-–
-
-R
-
-W
+INST
 
 –
 
@@ -2338,56 +2272,11 @@ W
 
 R
 
-–
-
-W
-
-Tierschutzbeauftragte/r
+R
 
 R
 
-–
-
 R
-
-W
-
-–
-
-–
-
-R
-
-W
-
-W
-
-Mitarbeiter/in
-Kanton
-
-R
-
-–
-
-W
-
-R
-
-W
-
-W
-
-R
-
-–
-
-–
-
-Mitglied Tierversuchskommission
-
-R
-
-–
 
 R
 
@@ -2397,110 +2286,406 @@ R
 
 –
 
-R
-
-–
-
-–
-
-Mitarbeiter/in
-BVET
-
-W
-
-W
-
-R
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-455.61
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-Administrator/in
+5.7.4
 
 Arbeitsnotizen KT-MA
 
+KT
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+–
+
+–
+
+5.7.5
+
 Rückfragen durch die kantonale Behörde
 
-Korrekturen durch die Versuchstierhaltung
+KT
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+–
+
+–
+
+5.7.6
+
+Korrekturen durch Institut, Laboratorium oder Versuchstierhaltung
+
+INST
+
+–
+
+–
+
+W
+
+W
+
+W
+
+W
+
+R
+
+R
+
+–
+
+–
+
+5.7.7
 
 Freigabe des Berichts durch die kantonale Behörde inkl.
 Korrekturmöglichkeit
 
+KT
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+W
+
+R
+
+R
+
+–
+
+5.7.8
+
 Arbeitsnotizen BVET-MA
+
+BVET
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+5.7.9
 
 Korrekturen zur Statistik durch BVET-MA
 
-5.8.4
+BVET
 
-5.8.5
+R
 
-5.8.6
+R
 
-5.8.7
+R
 
-5.8.8
+R
 
-5.8.9
+R
 
-19
+R
+
+R
+
+R
+
+W
+
+–
+
+18
+
+455.61
+
+Versuchsdurchführende Person
+
+Tierschutzbeauftragte/r
+
+Mitarbeiter/in
+Kanton
+
+Mitglied Tierversuchskommission
+
+Mitarbeiter/in
+BVET
+
+Administrator/in
+
+5.8
+
+Daten aus den Berichten über Versuchstierhaltungen (Art. 10 Abs. 1 Bst. b und 2)
+
+5.8.1
+
+Bericht während der Entwurfsphase bei der Versuchstierhaltung (inkl. Beilagen)
+
+VH
+
+W
+
+W
+
+–
+
+–
+
+–
+
+R
+
+–
+
+–
+
+–
+
+–
+
+5.8.2
+
+Einreichen des Berichts bei der kantonalen Behörde
+
+VH
+
+W
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+5.8.3
 
 Eingereichter Bericht bei der kantonalen Behörde (inkl.
 Beilagen)
 
-5.8.3
+VH
+
+R
+
+R
+
+–
+
+–
+
+–
+
+R
+
+R
+
+R
+
+–
+
+–
+
+5.8.4
+
+Arbeitsnotizen KT-MA
+
+KT
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+–
+
+–
+
+5.8.5
+
+Rückfragen durch die kantonale Behörde
+
+KT
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+–
+
+–
+
+5.8.6
+
+Korrekturen durch die Versuchstierhaltung
+
+VH
+
+W
+
+W
+
+–
+
+–
+
+–
+
+R
+
+R
+
+R
+
+–
+
+–
+
+5.8.7
+
+Freigabe des Berichts durch die kantonale Behörde inkl.
+Korrekturmöglichkeit
+
+KT
+
+R
+
+R
+
+–
+
+–
+
+–
+
+R
+
+W
+
+R
+
+R
+
+–
+
+5.8.8
+
+Arbeitsnotizen BVET-MA
 
 BVET
 
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+5.8.9
+
+Korrekturen zur Statistik durch BVET-MA
+
 BVET
 
-KT
-
-VH
-
-KT
-
-KT
-
-VH
-
-VH
+R
 
 R
 
 –
-
-R
-
-W
 
 –
 
@@ -2508,11 +2693,7 @@ W
 
 R
 
-W
-
 R
-
-–
 
 R
 
@@ -2520,265 +2701,44 @@ W
 
 –
 
-–
+19
 
-R
-
-–
-
-W
-
-Einreichen des Berichts bei der kantonalen Behörde
-
-W
-
-5.8.2
-
-VH
-
-Bericht während der Entwurfsphase bei der Versuchstierhaltung (inkl. Beilagen)
-
-5.8.1
-
-Leiter/in Versuchstierhaltung
-
-Daten aus den Berichten über Versuchstierhaltungen (Art. 10 Abs. 1 Bst. b und 2)
-
-Datenherkunft
 Mitarbeiter/in
 Versuchstierhaltung
 
-5.8
+Versuchsleiter/in
 
-Objekt
-
-Elektronisches Informationssystem zur Verwaltung der Tierversuche
+Datenherkunft
 
 Bereichsleiter/in
 
-–
+Objekt
 
-–
+Leiter/in Versuchstierhaltung
 
-–
+Elektronisches Informationssystem zur Verwaltung der Tierversuche
 
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-Versuchsleiter/in
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-Versuchsdurchführende Person
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-Tierschutzbeauftragte/r
-
-R
-
-–
-
-R
-
-R
-
-–
-
-–
-
-R
-
-–
-
-R
+455.61
 
 Mitarbeiter/in
 Kanton
 
-R
-
-–
-
-W
-
-R
-
-W
-
-W
-
-R
-
-–
-
-–
-
 Mitglied Tierversuchskommission
-
-R
-
-–
-
-R
-
-R
-
-–
-
-–
-
-R
-
-–
-
-–
 
 Mitarbeiter/in
 BVET
 
-W
-
-W
-
-R
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-455.61
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
 Administrator/in
 
-KT
-KT, BVET
-KT, BVET
-BVET
-SYSTEM
+5.9.1
 
-5.10.2 Aufwand- und Verrechnungsdaten
+Erstellen Datenblatt
 
-5.10.3 Angaben zur Systemeinstellung
+VH, INST
 
-5.10.4 Verwaltung der Adressen (Tierhaltung, Lieferantinnen/
-Lieferanten etc.)
+W
 
-5.10.5 Verwaltung der Tierarten, Tierlinien und Tierstämme
-
-5.10.6 Fehlermeldungen (Event Log)
-
-20
-
-BVET,
-SYSTEM
-
-5.10.1 Statistische Zusammenstellungen, vorbereitete Abfragen
-
-–
-
-R
-
-R
-
-–
-
-–
-
-–
-
-–
-
-R
-
-R
-
-–
-
-–
-
-–
-
-R
-
-–
-
-R
-
-R
-
-–
-
-–
-
-–
+W
 
 W
 
@@ -2788,317 +2748,356 @@ W
 
 R
 
-R
-
 –
 
 –
 
 –
 
-R
+–
 
-W
-
-Diverses (Art. 10 Abs. 1 Bst. c und d)
-
-W
-
-W
-
-5.10
-
-VH
-
-W
+5.9.2
 
 Einreichen Kopie des Datenblatts mit Gesuch, Bericht oder
 Meldung
 
-VH, INST
+VH
 
-5.9.2
+W
 
-Leiter/in Versuchstierhaltung
+R
 
-Erstellen Datenblatt
+W
 
-Mitarbeiter/in
-Versuchstierhaltung
+R
 
-5.9.1
+R
 
-Bereichsleiter/in
+R
+
+R
+
+R
+
+R
+
+–
+
+5.10
+
+Diverses (Art. 10 Abs. 1 Bst. c und d)
+
+5.10.1 Statistische Zusammenstellungen, vorbereitete Abfragen
+
+BVET,
+SYSTEM
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+R
+
+–
+
+R
+
+W
+
+5.10.2 Aufwand- und Verrechnungsdaten
+
+KT
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+W
+
+–
+
+–
+
+5.10.3 Angaben zur Systemeinstellung
+
+KT, BVET
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+W
+
+5.10.4 Verwaltung der Adressen (Tierhaltung, Lieferantinnen/
+Lieferanten etc.)
+
+KT, BVET
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+W
+
+R
+
+W
+
+–
+
+5.10.5 Verwaltung der Tierarten, Tierlinien und Tierstämme
+
+BVET
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+W
+
+–
+
+5.10.6 Fehlermeldungen (Event Log)
+
+SYSTEM
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+R
+
+20
+
+Versuchsleiter/in
 
 Datenblatt über gentechnisch veränderte Linien und belastete Stämme (Art. 10 Abs. 1 Bst. b)
 
-Datenherkunft
-Versuchsleiter/in
+Bereichsleiter/in
 
 5.9
-
-Objekt
-
-Natur- und Heimatschutz
-
-Versuchsdurchführende Person
-
-–
-
-R
-
-R
-
-–
-
-–
-
-–
-
-R
-
-–
-
-Tierschutzbeauftragte/r
-
-–
-
-R
-
-R
-
-–
-
-–
-
-–
-
-R
-
-R
-
-Mitarbeiter/in
-Kanton
-
-–
-
-R
-
-W
-
-–
-
-W
-
-R
-
-R
-
-–
-
-Mitglied Tierversuchskommission
-
-–
-
-R
-
-R
-
-–
-
-W
-
-–
-
-R
-
-–
-
-Mitarbeiter/in
-BVET
-
-–
-
-W
-
-W
-
-W
-
-–
-
-R
-
-R
-
-–
-
-455.61
-
-R
-
-–
-
-–
-
-W
-
-–
-
-W
-
-–
-
-–
-
-Administrator/in
-
-SYSTEM
-SYSTEM
-SYSTEM
-SYSTEM
-ALLE
-INST, KT,
-BVET
-
-5.10.7 Historisierungsdaten
-
-5.10.8 Parametereinstellungen
-
-5.10.9 Wartung der Hilfetexte und Fehlermeldungen
-
-5.10.10 Wartung der Sprachversionen
-
-5.10.11 Datenbankabfragen
-
-5.10.12 Referenzlisten
-
-21
-
-Datenherkunft
-
-Objekt
-
-Elektronisches Informationssystem zur Verwaltung der Tierversuche
-
-Leiter/in Versuchstierhaltung
-
-R
-
-–
-
-–
-
-–
-
-–
-
-R
 
 Mitarbeiter/in
 Versuchstierhaltung
 
-R
+Tierschutzbeauftragte/r
 
-–
-
-–
-
-–
-
-–
-
-R
-
-Bereichsleiter/in
-
-W
-
-–
-
-–
-
-–
-
-–
-
-R
-
-Versuchsleiter/in
-
-W
-
-–
-
-–
-
-–
-
-–
-
-R
+Datenherkunft
 
 Versuchsdurchführende Person
 
-W
+Objekt
 
-–
+Leiter/in Versuchstierhaltung
 
-–
+Natur- und Heimatschutz
 
-–
+455.61
 
-–
+Objekt
 
-R
+Datenherkunft
+
+Leiter/in Versuchstierhaltung
+
+Mitarbeiter/in
+Versuchstierhaltung
+
+Bereichsleiter/in
+
+Versuchsleiter/in
+
+Versuchsdurchführende Person
 
 Tierschutzbeauftragte/r
-
-W
-
-–
-
-–
-
-–
-
-–
-
-R
 
 Mitarbeiter/in
 Kanton
 
-W
-
-–
-
-–
-
-–
-
-–
-
-R
-
 Mitglied Tierversuchskommission
-
-R
-
-–
-
-–
-
-–
-
-–
-
-R
 
 Mitarbeiter/in
 BVET
 
+Administrator/in
+
+Elektronisches Informationssystem zur Verwaltung der Tierversuche
+
+5.10.7 Historisierungsdaten
+
+SYSTEM
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+–
+
+5.10.8 Parametereinstellungen
+
+SYSTEM
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
 W
+
+5.10.9 Wartung der Hilfetexte und Fehlermeldungen
+
+SYSTEM
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+5.10.10 Wartung der Sprachversionen
+
+SYSTEM
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+5.10.11 Datenbankabfragen
+
+ALLE
+
+–
+
+–
+
+–
+
+–
+
+–
 
 –
 
@@ -3109,22 +3108,37 @@ W
 –
 
 R
+
+5.10.12 Referenzlisten
+
+INST, KT,
+BVET
+
+R
+
+R
+
+W
+
+W
+
+W
+
+W
+
+W
+
+R
+
+W
+
+–
+
+21
 
 455.61
 
-–
-
-R
-
-W
-
-W
-
-W
-
-–
-
-Administrator/in
+Natur- und Heimatschutz
 
 Anhang 2
 (Art. 25)
@@ -3135,6 +3149,6 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 
 14
 
-Die Änderungen können unter AS 2010 3953 konsultiert werden.
-
 22
+
+Die Änderungen können unter AS 2010 3953 konsultiert werden.
