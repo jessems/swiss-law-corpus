@@ -1,278 +1,455 @@
 ---
 jurisdiction: "NE"
 number: "805.301"
-title: "Règlement d'exécution de la loi concernant le traitement des déchets solides"
+title: "Règlement d'exécution de la loi concernant le traitement des déchets"
 lang: "fr"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/55658/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/55659/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10487"
 format: "pdf"
 ---
 
 805.301
-16
-juillet
-1980
+1er
+juin
+2011
 
-Règlement d'exécution
-de la loi concernant le traitement
-des déchets solides (RLTD)1)
+Règlement
+d'exécution de la loi concernant le traitement des déchets
+(RLTD)
 
 Etat au
 er
-1 mars 2010
+1 janvier 2012
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi concernant le traitement des déchets solides, du 11 octobre 19782);
-sur la proposition du conseiller d'Etat, chef du département des Travaux
-publics,
+Le Conseil d’Etat de la République et Canton de Neuchâtel,
+vu la loi concernant le traitement des déchets (LTD), du 13 octobre 19861);
+vu la loi portant modification de la loi concernant le traitement des déchets
+(LTD), du 29 septembre 2010;
+vu le préavis de la Commission cantonale de gestion des déchets;
+sur la proposition du conseiller d'Etat, chef du Département de la gestion du
+territoire,
 arrête:
 
-Déchets solides
+CHAPITRE PREMIER
+Généralités
+But
 
-Article premier Les principaux déchets solides, polluants ou non polluants,
-visés par la loi, sont:
-a) les ordures ménagères usuellement produites;
-b) les détritus provenant directement, ou indirectement, des activités
-d'entreprises industrielles, artisanales et commerciales, notamment les
-déchets de fabrication, les scories, les boues, les gravats de chantiers, les
-matériaux de démolition, les emballages, les vieux papiers, etc.;
-c) les résidus laissés par l'épuration des eaux usées comprenant les matières
-et boues retirées des dépotoirs, grilles, bassins de rétention, autres fosses
-ou appareils servant au traitement des eaux.
+Article premier Le présent règlement fixe les conditions d'application de la loi
+concernant le traitement des déchets.
 
-Déchets polluants
+Principe
 
-Art. 23) 1Les déchets qui présentent un risque pour la santé publique ou
-l'environnement ne peuvent être traités, sans autorisation préalable du service
-cantonal de la protection de l’environnement (ci-après: le service). Ce dernier
-peut autoriser, avant l'élimination par des moyens appropriés, des dépôts
-intermédiaires à des endroits spécialement aménagés à cet effet.
+Art. 2 1Toute personne dépose ses déchets urbains incinérables dans sa
+commune de domicile.
 2
 
-Les producteurs de tels déchets sont tenus d'en indiquer leur composition.
-
-Recyclage et
-récupération
-
-Art. 34) 1Le recyclage des déchets consiste à les remettre dans le circuit
-économique sous une nouvelle forme, après transformation.
-2
-
-Peuvent notamment être recyclés: le papier, le verre, les matières plastiques,
-les textiles, les métaux ainsi que d'autres déchets, sous réserve de l'accord du
-service de l'énergie et de l'environnement.
+Les déchets valorisables sont déposés dans les points de collecte sélective
+ou à la déchèterie désignés par l'autorité compétente de la commune de
+domicile.
 3
 
-Le mode et les moyens de recyclage doivent satisfaire aux exigences de la
-protection de l'environnement et être agréés par le service.
-4
+Les accords entre communes sont réservés.
 
-La récupération consiste à réutiliser des objets sans transformation.
+CHAPITRE 2
+Définitions
+Déchets
 
+Art. 3 Les principaux déchets, polluants ou non polluants, visés par la loi
+sont:
+a) les déchets urbains tels que définis à l'article 4 de la loi;
+b) les déchets encombrants: déchets urbains, qui en raison de leur forme,
+volume, poids, ne peuvent pas être contenus dans des sacs poubelles
+officiels acceptés dans la commune;
+c) les déchets spéciaux selon les définitions de l'ordonnance fédérale sur les
+mouvements de déchets (OMoD), du 22 juin 20052);
+
+o
+
+FO 2011 N 23
 1)
-
-Teneur selon A du 22 février 2010 (FO 2010 N° 8)
-RLN VII 785
-2)
 RSN 805.30
-3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 février 2010 (FO 2010 N° 8)
+2)
+RS 814.610
 
 1
 
 805.301
-Mode d'élimination Art. 45)
+d) les déchets spéciaux des ménages: déchets spéciaux produits en petite
+quantité par les ménages;
+e) les déchets de chantier: déchets générés dans le cadre des activités de
+génie civil et du bâtiment;
+f) les résidus d'épuration des eaux usées: déchets qui résultent des activités
+des stations d'épuration, comprenant les matières et les boues retirées des
+dépotoirs, grilles, bassins de rétention, autres fosses ou appareils servant
+au traitement des eaux; ainsi que de la vidange des séparateurs de
+graisses (restauration).
 
-1
+CHAPITRE 3
+Traitement des déchets
+Déchets polluants
 
-L'élimination peut se faire par:
+Art. 4 1Les déchets qui présentent un risque pour la santé publique ou
+l'environnement ne peuvent être traités sans autorisation préalable du service
+cantonal de l'énergie et de l'environnement (ci-après: le service).
+2
 
-a) le compostage
+Le service peut autoriser, avant l'élimination par des moyens appropriés, des
+dépôts intermédiaires à des endroits spécialement aménagés à cet effet.
+3Les producteurs de tels déchets sont tenus d'en indiquer la composition.
+
+Valorisation
+
+Art. 5 1Le recyclage des déchets consiste à les remettre dans le circuit
+économique sous une nouvelle forme, après transformation.
+2Peuvent
+
+notamment être recyclés: le papier, le verre, les déchets
+compostables et méthanisables, les matières plastiques, les textiles, les
+métaux ainsi que d'autres déchets, sous réserve de l'accord du service.
+3Le mode et les moyens de recyclage doivent satisfaire aux exigences de la
+
+protection de l'environnement et être agréés par le service.
+4La récupération consiste à réutiliser des objets sans transformation.
+
+Élimination
+
+Art. 6
+
+1L'élimination peut se faire par:
+
+a) compostage
 
 – dégradation des déchets par voie aérobie;
 
-b) l'incinération
+b) méthanisation
+
+– dégradation des déchets par voie anaérobie;
+
+c) incinération
 
 – brûlage dans des installations appropriées,
 adaptées aux exigences de la protection de
 l'environnement;
 
-c) les décharges
+d) décharges
 
-– dépôts aménagés et réalisés conformément à
-l'article 5;
+– décharges
+contrôlées
+et
+dépôts
+conformément aux articles 10 et 11;
 
-d) d'autres systèmes
+e) autres systèmes
 
 – agréés par le Conseil d'Etat.
 
 2
 
-Dans tous les cas, l'élimination se fera conformément aux directives publiées
-par l'Office fédéral de la protection de l'environnement (OFPE) et aux
-décisions du Département de la gestion du territoire (ci-après: le
-département).
-Décharges
-I. conditions
+réalisés
 
-6)
-
-1
-
-Art. 5
-Seules les décharges aménagées
-exceptionnel, au sens de l'article 5 de la loi.
-
-sont
-
-autorisées
-
-à
-
-titre
+Dans tous les cas, l'élimination se fera conformément à la législation fédérale,
+aux directives publiées par l'Office fédéral de l'environnement (OFEV) et aux
+décisions du Département de la gestion du territoire (ci-après: le département).
 
 2
-
-Le service fixe dans chaque cas les conditions d'aménagement et
-d'exploitation. Il est tenu compte de la nature des déchets déposés, du terrain
-et des impératifs de la protection de l'air, des eaux et du paysage contre les
-nuisances; les directives de l'OFPE sont applicables.
-3
-
-Les décharges doivent recevoir gratuitement les déchets provenant du
-nettoyage des voies et places publiques.
-4
-
-Le département exigera une caution des entreprises ou des particuliers qui
-désirent exploiter une décharge, afin de couvrir les frais de remise en état des
-lieux si l'exploitant ne remplit pas ses obligations en cours d'exploitation ou à la
-cessation de celle-ci.
-II. surveillance
-
-Art. 6 Les communes doivent:
-a) prendre les mesures nécessaires afin d'éliminer les décharges non
-autorisées;
-b) veiller à ce que les déchets soient déposés dans des décharges prévues
-pour les recevoir;
-c) s'assurer par des contrôles réguliers que les conditions fixées dans
-l'autorisation sont respectées;
-d) signaler au département les décharges autorisées qui incommodent le
-voisinage.
-
-Installation de
-traitement
-I. autorisation
-
-Art. 7 1Toute installation de traitement des déchets solides, dont les
-décharges, est soumise à une autorisation spéciale du département, qui ne
-sera délivrée que si toutes les conditions exigées par la protection de
-l'environnement sont remplies.
-2
-
-La requête, ainsi qu'un rapport sur l'organisation et le mode d'exploitation
-projetés sont joints à la demande du permis de construire exigé par la loi sur
-les constructions (LC).
-5)
-6)
-
-2
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 805.301
-3
+CHAPITRE 4
+Installations de traitement
+Autorisation
 
-Toutes les communes, même celles au bénéfice d'une dispense selon l'article
-67, alinéa 2, LC, doivent détenir cette autorisation pour octroyer le permis de
-construire.
-4
+Art. 7 1Toute installation de traitement des déchets solides, y compris les
+décharges contrôlées et les dépôts, est soumise à une autorisation spéciale du
+département, qui ne sera délivrée que si toutes les conditions exigées par la
+législation sur la protection de l'environnement sont remplies.
+2La
 
-Le département peut requérir tous autres rapports et plans nécessaires à la
+requête, ainsi qu'un rapport sur l'organisation et le mode d'exploitation
+projetés, sont joints à la demande de permis de construire exigé par la loi sur
+les constructions (LConstr.), du 25 mars 19963).
+3Toutes
+
+les communes doivent détenir cette autorisation pour octroyer le
+permis de construire.
+4Le département peut requérir tous autres rapports et plans nécessaires à la
+
 compréhension du projet, notamment des études hydrogéologiques ou
 aérologiques.
-II. exploitation
+Exploitation
 
 Art. 8 1L'exploitation des installations de traitement des déchets solides est
 soumise à l'autorisation du département qui en fixe les conditions.
-2
+2Si celles-ci ne
 
-Si celles-ci ne sont pas observées ou si l'exploitant n'exécute pas, dans le
-délai qui lui est imparti, les travaux ou modifications demandés, le
-département peut retirer l'autorisation d'exploiter sans indemnité.
+sont pas observées ou si l'exploitant n'exécute pas, dans le
+délai qui lui est imparti, les travaux ou modifications demandés, le département
+peut retirer l'autorisation d'exploiter, sans allouer d'indemnités.
 Accès
 
-Art. 9 Les accès aux installations de traitement des déchets doivent garantir
+Art. 9 1Les accès aux installations de traitement des déchets doivent garantir
 la sécurité du trafic. La jonction du chemin d'accès au réseau routier cantonal
-ou communal doit être exécutée selon les règles de l'art. Les frais de ces
-aménagements incombent aux propriétaires des installations.
-
-Taxes
-
-Art. 107) Les taxes prévues à l'article 22 de la loi sont fixées selon les critères
-suivants:
-1. Pour les personnes physiques:
-a) par habitant;
-b) par ménage, avec pondération en fonction du nombre d'occupants, selon
-l'échelle suivante:
-1 unité pour 1 personne;
-1,8 unité pour 2 personnes;
-2,4 unités pour 3 personnes;
-2,8 unités pour 4 personnes;
-3 unités pour 5 personnes ou plus.
-2. Pour les établissements, commerces et entreprises:
-a) en fonction de la quantité, notamment par container;
-b) par genre d'activité et nombre d'employés.
-
-Mise en demeure
-
-Art. 11 1En cas de carence d'une communes, d'une association ou d'une
-entreprise, le Conseil d'Etat l'invite à remplir ses obligations légales ou
-contractuelles dans un délai convenable.
+ou communal doit être exécutée selon les règles de l'art.
 2
 
-A l'expiration du délai, le Conseil d'Etat peut faire exécuter ces obligations ou
-toute autre mesure utile, aux frais du défaillant.
-Pénalités
+Les frais et l'entretien de ces aménagements incombent aux propriétaires des
+installations.
 
-Art. 12 1Toute contravention au présent règlement est passible de la peine
-prévue à l'article 11 de la loi.
+CHAPITRE 5
+Décharges
+Conditions
+
+Art. 10 1Seules les décharges contrôlées sont autorisées au sens de l'article
+15 de la loi.
+2Le
+
+service fixe dans chaque cas les conditions d'aménagement et
+d'exploitation. Il est tenu compte de la nature des déchets déposés, du terrain
+et de la législation fédérale sur la protection des eaux et de l'environnement;
+les directives de l'OFEV sont applicables.
+Garanties
+financières
+
+Art. 11 1Le département exige une caution des entreprises ou des particuliers
+qui désirent exploiter une décharge, afin de couvrir les frais engendrés par le
+non-respect de leurs obligations en cours d'exploitation, notamment les coûts
+d'exécution par substitution, les coûts liés à la surveillance, à la fermeture
+définitive ou aux interventions ultérieures.
 2
 
-Le département est compétent pour engager les poursuites pénales.
+Le montant de la caution est fixé de cas en cas en tenant compte notamment
+de la nature et du volume des déchets entreposés, ainsi que des coûts liés à la
+fermeture définitive et aux interventions ultérieures.
+3
 
-7)
+La caution est une garantie bancaire établie au nom du département.
 
-Teneur selon A du 28 juin 2000 (FO 2000 N° 50) et A du 1
-86)
+3)
 
-er
-
-novembre 2004 (FO 2004 N°
+RSN 720.0
 
 3
 
 805.301
-Exécution
+4
 
-Art. 13 Le département est chargé d'assurer l'exécution du présent
-règlement.
+La part attribuée aux interventions ultérieures est constituée pour une durée
+définie dans l'autorisation d'exploiter.
+Responsabilité
+communale
 
-Entrée en vigueur
+Art. 12 Les communes doivent:
+a) prendre les mesures nécessaires afin d'éliminer les décharges non
+autorisées;
+b) veiller à ce que les déchets soient déposés dans des installations prévues
+pour les recevoir;
+c) s'assurer par des contrôles réguliers que les conditions fixées dans
+l'autorisation soient respectées;
+d) signaler au département les décharges autorisées qui incommodent le
+voisinage.
 
-Art. 14 Le présent règlement entre immédiatement en vigueur. Il sera publié
-dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+CHAPITRE 6
+Financement de la gestion des déchets urbains
+Taxe
+proportionnelle au
+volume
 
-Disposition transitoire à la modification du 26 juin 20018)
-Les communes ayant déjà introduit une taxe et dont la période de taxation ne
-correspond pas à l'année civile ont jusqu'à la prochaine échéance en 2001
-pour s'adapter au système de taxation fixé à l'article dix.
+Art. 13 1La taxe proportionnelle au volume (taxe au sac) est fixée comme
+suit, TVA comprise:
+Fr.
+17 litres ....................................................................................................... 1.00
+35 litres ....................................................................................................... 2.00
+60 litres ....................................................................................................... 3.40
+110 litres ..................................................................................................... 6.30
+2
 
-8)
+Les communes déterminent les volumes des sacs officiels admis sur leur
+territoire.
+Taxe proportionnelle au poids
+
+Art. 14 La taxe proportionnelle au poids est fixée, TVA comprise, à
+Fr. 0.4 par kilo.
+
+Calcul de la taxe
+de base
+
+Art. 15 1Le conseil communal fixe la taxe de base. Le montant de cette taxe
+est calculé chaque année (n) sur la base du dernier exercice comptable bouclé
+(n-2) et sert de base à la planification budgétaire (n+1).
+2
+
+Les communes informent le service des communes, avant le 31 octobre de
+l'année en cours, du montant de la taxe de base applicable l'année suivante et
+des bases de calcul.
+Taxe de base
+par logement
+
+Art. 16 1Si la taxe de base pour les personnes physiques est fixée selon le
+critère du logement, elle est facturée annuellement aux propriétaires.
+2
+
+Ces derniers la reportent sur leur(s) locataire(s) au prorata du temps
+d'occupation de l'objet pendant l'année.
+Taxe de base
+entreprises
+
+Art. 17 1La taxe de base pour les entreprises peut être fixée par entreprise ou
+sur la base d'un ou des critères suivants:
+a) le secteur économique: primaire, secondaire ou tertiaire;
+b) la taille et l'impact économique: petite, moyenne ou grande;
+c) le genre et la quantité de déchets produits.
 
 4
 
-FO 2000 N° 50
+805.301
+2
+
+Pour les entreprises locataires de leurs locaux d'exploitation, la taxe de base
+peut être facturée au propriétaire légal du bâtiment, qui la répercute sur les
+entreprises locataires, ou au locataire, au prorata du temps d'occupation de
+l'objet pendant l'année.
+3
+
+Les entreprises qui éliminent la totalité de leurs déchets urbains à leurs frais
+ne sont pas astreintes à payer la taxe de base.
+Perception de la
+taxe de base
+
+Art. 18 1La taxe de base des personnes physiques et des entreprises est
+facturée et perçue par les communes.
+2
+
+Elle est prélevée chaque année conformément à la situation des personnes
+physiques et des entreprises arrêtée au 31 décembre de l'année précédente.
+Perception de la
+taxe à la quantité
+
+Art. 19 1La taxe au sac est facturée et perçue par l'entreprise spécialisée
+conventionnellement chargée par le Conseil d'Etat de produire et distribuer les
+sacs poubelles.
+2
+
+La taxe au poids est facturée et perçue par les communes ou sous leur
+autorité.
+Sacs taxés
+
+Art. 20 1L'entreprise spécialisée produit et distribue les sacs poubelles
+officiels facilement identifiables, choisis par le département.
+2
+
+Seuls les sacs poubelles officiels sont autorisés pour l'évacuation des déchets
+urbains dans les communes assujetties à la taxe au sac.
+Répartition des
+coûts
+
+Art. 21 1L'impôt couvre 20 à 30% des coûts d'élimination des déchets urbains
+en provenance des ménages.
+2
+
+Les taxes à la quantité des ménages et des entreprises couvrent au moins les
+frais d'incinération des déchets urbains.
+3
+
+La taxe au sac sert également à couvrir les frais de fabrication et de
+distribution des sacs officiels.
+4
+
+Le solde, excédentaire ou déficitaire, entre les coûts d'incinération et le
+montant des taxes au sac perçu est réparti entre les communes,
+proportionnellement à la quantité de déchets incinérables livrés l'année
+précédente.
+5
+
+Les coûts d'élimination des déchets encombrants incinérables sont couverts
+par la taxe au sac ou au poids perçue sur les déchets urbains.
+Coûts des déchets Art. 22 1Les communes financent l'élimination des déchets incinérables
+incinérables de la collectés sur la voie publique (poubelles, littering, balayage) par le biais de
+voie publique
+
+l'impôt.
+2
+
+Elles organisent une collecte séparée des déchets de la voie publique, afin
+d'établir un décompte exact du coût de la gestion des déchets urbains
+incinérables produits sur le territoire communal.
+
+CHAPITRE 7
+Compétences
+Canton
+
+Art. 23 1Le département organise et gère la filière d'élimination des déchets
+spéciaux des ménages (DSM).
+5
+
+805.301
+2
+
+Les frais de collecte et d'élimination des DSM sont facturés aux communes en
+début d'année au prorata du nombre d'habitants.
+3
+
+Les factures sont établies sur la base des coûts et des statistiques cantonales
+de l'année précédente.
+Communes
+
+Art. 24 1Les communes veillent au respect de l'utilisation des sacs officiels et
+de leur dépôt aux lieux de collectes prévus à cet effet sur leur territoire.
+2
+
+Elles procèdent à des contrôles réguliers.
+
+3
+
+Elles sont compétentes pour sanctionner les contrevenants selon l'arrêté
+concernant les infractions pouvant être sanctionnées selon un tarif.
+4
+
+Elles dénoncent au Ministère public les contrevenants ainsi que toute
+élimination illégale de déchets sur leur territoire.
+Déchets de
+manifestations
+
+Art. 25 Les autorités compétentes définissent dans l'autorisation qu'elles
+délivrent aux organisateurs de manifestations le mode de collecte des déchets
+produits lors de leur déroulement, les filières d'élimination et le financement
+des coûts de ces opérations.
+
+Mise en demeure
+
+Art. 26 1En cas de carence d'une commune, le département l'invite à remplir
+ses obligations légales ou contractuelles dans un délai convenable.
+2
+
+A l'expiration du délai, le département intervient aux frais de la commune.
+
+CHAPITRE 8
+Dispositions finales
+Abrogation
+
+Art. 27 Le règlement d'exécution de la loi concernant le traitement des
+déchets solides, du 16 juillet 19804) est abrogé.
+
+Exécution
+
+Art. 28 Le département est chargé d'assurer l'exécution du présent
+règlement.
+
+Entrée en vigueur
+et publication
+
+Art. 29
+
+1
+
+Le présent règlement entre en vigueur au 1er janvier 2012.
+
+2
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+4)
+
+6
+
+RLN VII 785
