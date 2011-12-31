@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "400.111"
 title: "Vollzugsverordnung zum Planungs- und Baugesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/85682/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/85685/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17415"
 format: "pdf-layout"
 ---
@@ -433,7 +433,7 @@ Die Zeit für die Ergänzung von Baugesuchsunterlagen und für Fristerstreckunge
 
 <sup>2</sup> Die Frist wird mit dem Bezug der Baute ausgelöst.
 
-<sup>3</sup> Die Gemeinden sind für eine koordinierte Bauabnahme besorgt.
+<sup>3</sup> Die Gemeinden sind für eine koordinierte Bauabnahme besorgt. Sie stellen das Protokoll der Schnurgerüstabnahme und der Abnahme nach Bauvollendung umgehend der Baugesuchszentrale zu.
 
 # VII. Schlussbestimmungen
 
@@ -448,8 +448,7 @@ Die Zeit für die Ergänzung von Baugesuchsunterlagen und für Fristerstreckunge
 Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 
 - a) Regierungsratsbeschluss über die Errichtung einer kantonalen Baukontrolle vom 18. September 1972;[^46]
-
-### b) Verordnung zum Schutz der Seeufer im Kanton Schwyz vom 16. August 1978.[^47]
+- b) Verordnung zum Schutz der Seeufer im Kanton Schwyz vom 16. August 1978.[^47]
 
 ###### § 51[^48] Inkrafttreten
 
@@ -509,9 +508,8 @@ AFL ARE
 |---|---|---|
 | - Bodenveränderungen (eindeutig nichtlandwirtschaftlich) |  | x |
 | - Bodenveränderungen (übrige) | x |  |
-| - Panzersperren beseitigen: |  |  |
-| • landwirtschaftliche Nutzung | x |  |
-| • nichtlandwirtschaftliche Nutzung (Lagerplatz usw.) |  | x |
+| - Panzersperren beseitigen:  landwirtschaftliche Nutzung | x |  |
+|  nichtlandwirtschaftliche Nutzung (Lagerplatz usw.) |  | x |
 
 Vorabklärungen
 
@@ -526,7 +524,7 @@ Eingriffe in Gewässer Amt für Wasserbau
 
 (Gewässerverbauungen, Renaturieren von Bächen usw.); Anlagen in und an Bächen/Flüssen; Unterirdische Anlagen in Seen für Wasserentnahmen (Wärmepumpen); Anlagen zur Grundwasserentnahme.
 
-[^1]: GS 19-253 mit Änderungen vom 3. Juli 2001 (mit USG-VV; GS 20-157), vom 7. Januar 2002 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196), vom 23. September 2003 (GS 20-424, vom 21. Dezember 2004 (GS 20-625), vom 18. Juni 2008 (GS 22-19) und vom 31. August 2010 (GS 22-113).
+[^1]: GS 19-253 mit Änderungen vom 3. Juli 2001 (mit USG-VV; GS 20-157), vom 7. Januar 2002 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196), vom 23. September 2003 (GS 20-424, vom 21. Dezember 2004 (GS 20-625), vom 18. Juni 2008 (GS 22-19), vom 31. August 2010 (GS 22-113) und vom 21. Dezember 2011 (GS 23-24).
 [^2]: Ingress in der Fassung vom 18. Juni 2008.
 [^3]: SRSZ 400.100.
 [^4]: SR 700.
@@ -568,12 +566,12 @@ Eingriffe in Gewässer Amt für Wasserbau
 [^40]: Fassung vom 18. Juni 2008.
 [^41]: Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 1966, SR 451.
 [^42]: Neu eingefügt am 31. August 2010.
-[^43]: Neu eingefügt am 31. August 2010.
+[^43]: Neu eingefügt am 31. August 2010. Abs. 3 in der Fassung vom 21. Dezember 2011.
 [^44]: Fassung vom 18. Juni 2008 (bisheriger § 47 wird zu § 49).
 [^45]: Fassung vom 18. Juni 2008 (bisheriger § 48 wird zu § 50).
 [^46]: GS 16-161.
 [^47]: GS 17-72, 788, 18-124, 256.
 [^48]: Fassung vom 18. Juni 2008 (bisheriger § 49 wird zu § 51).
-[^49]: Änderungen vom 3. Juli 2001 sind am 1. Juli 2001 (Abl 2001 1197), vom 7. Januar 2002 am 1. Januar 2002 (Abl 2002 54), vom 23. September 2003 am 3. Oktober 2003 (Abl 2003 1538), vom 21. Dezember 2004 am 1. Januar 2005 (Abl 2004 2194, vom 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323) und vom 31. August 2010 am 1. Januar 2011 (Abl 2010 2034) in Kraft getreten.
+[^49]: Änderungen vom 3. Juli 2001 sind am 1. Juli 2001 (Abl 2001 1197), vom 7. Januar 2002 am 1. Januar 2002 (Abl 2002 54), vom 23. September 2003 am 3. Oktober 2003 (Abl 2003 1538), vom 21. Dezember 2004 am 1. Januar 2005 (Abl 2004 2194, vom 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323), vom 31. August 2010 am 1. Januar 2011 (Abl 2010 2034) und vom 21. Dezember 2011 am 1. Januar 2012 (Abl 2011 2739) in Kraft getreten.
 [^50]: Fassung vom 18. Juni 2008.
 [^51]: Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
