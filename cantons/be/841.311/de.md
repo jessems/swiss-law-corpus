@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "841.311"
 title: "Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/103552/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/103560/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19943"
 format: "pdf"
 ---
@@ -33,87 +33,103 @@ Haushalten (Heimverordnung, HEV) [BSG 862.51]oder die Pflegekinderverordnung vom
 2 Wurde die Erteilung der Betriebsbewilligung an eine kommunale Stelle delegiert, ist die durch die
 
 kommunale Stelle erteilte Betriebsbewilligung der kantonalen gleichgestellt.
-Art. 2 [Fassung vom 11. 8. 2010]
+Art. 2 [Fassung vom 26. 10. 2011]
 Höchstmöglich anrechenbare Heim- oder Spitalkosten
 1. Kategorien von Heimen und Spitälern
 Für die Festlegung der höchstmöglich anrechenbaren Kosten werden drei Kategorien von Heimen und
 Spitälern unterschieden:
 a
 
-Heime und Spitäler, die auf der Spital- und Pflegeheimliste aufgeführt sind (Art. 39 des
-Bundesgesetzes vom 18. März 1994 über die Krankenversicherung [KVG [SR 832.10]] und Art. 8
-des Gesetzes vom 6. Juni 2000 betreffend die Einführung der Bundesgesetze über die Kranken-,
-die Unfall- und die Militärversicherung [EG KUMV [BSG 842.11]]) und zwischen dem 1. Januar
-1991 und dem 31. Dezember 2010)
-1. keine Investitionsbeiträge des Kantons gemäss Sozialhilfegesetzgebung erhalten haben
-oder
-2. Investitionsbeiträge des Kantons gemäss Sozialhilfegesetzgebung erhalten und diese
-bis am 31. Januar 2011 zurückerstattet haben oder
-3. Investitionsbeiträge des Kantons gemäss Sozialhilfegesetzgebung erhalten und mit der
-Gesundheits- und Fürsorgedirektion eine Vereinbarung für deren Rückerstattung (Art.
-33a) abgeschlossen haben.
+Heime und Spitäler, die auf einer kantonalen Spital- und Pflegeheimliste nach Artikel 39 des
+Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG) [SR 832.10] aufgeführt
+sind und zwischen dem 1. Januar 1991 und dem 31. Dezember 2010
+1. keine Investitionsbeiträge des Kantons Bern gemäss Sozialhilfegesetzgebung erhalten
+haben oder
+2. Investitionsbeiträge des Kantons Bern gemäss Sozialhilfegesetzgebung erhalten und
+diese bis am 31. Januar 2011 zurückerstattet haben oder
+3. Investitionsbeiträge des Kantons Bern gemäss Sozialhilfegesetzgebung erhalten und
+mit der Gesundheits- und Fürsorgedirektion eine Vereinbarung für deren Rückerstattung
+(Art. 33a) abgeschlossen haben.
 
 b
 
-1. Heime und Spitäler, die auf der Spital- und Pflegeheimliste aufgeführt sind, zwischen
-dem 1. Januar 1991 und dem 31. Dezember 2010 Investitionsbeiträge des Kantons
-gemäss Sozialhilfegesetzgebung erhalten und diese weder bis am 31. Januar 2011
-zurückerstattet noch mit der Gesundheits- und Fürsorgedirektion eine Vereinbarung für
-deren Rückerstattung abgeschlossen haben und
+1. Heime und Spitäler, die auf der Spital- und Pflegeheimliste des Kantons Bern aufgeführt
+sind, zwischen dem 1. Januar 1991 und dem 31. Dezember 2010 Investitionsbeiträge
+des Kantons Bern gemäss Sozialhilfegesetzgebung erhalten und diese weder bis am
+31. Januar 2011 zurückerstattet noch mit der Gesundheits- und Fürsorgedirektion eine
+Vereinbarung für deren Rückerstattung abgeschlossen haben sowie
 2. alle übrigen Heime im Kanton Bern.
 
 c
 
-Heime und Spitäler ausserhalb des Kantons Bern.
+Heime ausserhalb des Kantons Bern, die der Interkantonalen Vereinbarung vom 20. September
+2002 für soziale Einrichtungen (IVSE) [BSG 862.71] unterstellt sind.
 
-Art. 3 [Fassung vom 11. 8. 2010]
-2. Heime und Spitäler nach Artikel 2 Buchstabe a
-1 Für Personen, die dauernd oder längere Zeit in einem Heim oder Spital nach Artikel 2 Buchstabe a
+Art. 3 [Fassung vom 26. 10. 2011]
+2. Heime und Spitäler der Spital- und Pflegeheimliste des Kantons Bern
+1 Für Personen, die dauernd oder längere Zeit in einem Heim oder Spital der Spital- und Pflegeheimliste
 
-leben, werden als Ausgaben folgende täglichen Höchstbeträge anerkannt:
+des Kantons Bern leben (Art. 2 Bst. a), werden als Ausgaben folgende täglichen Höchstbeträge anerkannt:
 CHF
 a
 
 Pflegestufe 0
 
-161.10
+160.95
 
 b
 
 Pflegestufe 1
 
-161.70
+162.05
 
 c
 
 Pflegestufe 2
 
-172.60
+173.70
 
 d
 
 Pflegestufe 3 bis 12
 
-182.70
+182.55
 
-2 Der Pflegeaufwand wird auf Grund eines im Kanton Bern anerkannten Bewohnerbeurteilungssystems
+2 Der Pflegeaufwand ist mit dem Bewohnerbeurteilungssystem BESA (Bewohnerinnen-Einstufungs- und
 
-erhoben.
-3 Als Bewohnerbeurteilungssysteme sind BESA (Bewohnerinnen-Einstufungs- und Abrechnungssystem)
+Abrechnungssystem) oder RAI/RUG (Resident Assessment Instrument/Resource Utilization Group) zu
+erheben.
+3 Bei Personen, die dauernd oder längere Zeit in einem Heim oder Spital der Spital- und Pflegeheimliste
 
-und RAI/RUG (Resident Assessment Instrument/Resource Utilization Group) anerkannt. Bei beiden
-Systemen ist Release 2.0 zugelassen.
+des Kantons Bern leben, hat die Einstufung bei BESA mit dem Leistungskatalog 2005 und die
+Ressourcenklärung mit dem Modul 2.0 oder höher zu erfolgen. Bei RAI/RUG hat die Einstufung mit der
+Version Bern 2003 zu erfolgen. Bei der Software ist die Version 2.0 oder höher einzusetzen.
 4 Das Ergebnis des erhobenen Pflegeaufwands wird anhand der Tabelle in Anhang 1 der entsprechenden
 
 Pflegestufe des zentralen Systems zugeordnet. Sie ist für die Berechnung der Ergänzungsleistungen
 massgebend.
-5 Die für die Berechnung der Ergänzungsleistungen erforderlichen Angaben sind auf einen Tarifausweis
+5 Die für die Berechnung der Ergänzungsleistungen erforderlichen Angaben sind für Personen, die
 
-zu übertragen, der von der Ausgleichskasse des Kantons Bern (AKB) anerkannt ist. Diese Angaben sind
-durch eine Ärztin oder einen Arzt sowie durch die Heim- beziehungsweise Spitalleitung auf dem
-Tarifausweis zu bestätigen.
+dauernd oder längere Zeit in einem Heim oder Spital der Spital- und Pflegeheimliste des Kantons Bern
+leben, auf einen Tarifausweis zu übertragen, der von der Ausgleichskasse des Kantons Bern (AKB)
+anerkannt ist. Diese Angaben sind durch eine Ärztin oder einen Arzt sowie durch die Heimbeziehungsweise Spitalleitung auf dem Tarifausweis zu bestätigen.
+Art. 3a [Eingefügt am 26. 10. 2011]
+3. Heime und Spitäler der Spital- und Pflegeheimliste eines andern Kantons
+1 Die höchstmöglich anrechenbaren Heimkosten für Personen, die dauernd oder längere Zeit in einem
+
+Heim oder Spital der Spital- oder Pflegeheimliste eines andern Kantons leben (Art. 2 Bst. a), richten sich
+nach Artikel 3 Absatz 1.
+2 Die Erhebung des Pflegeaufwands und die Zuordnung zu einer Pflegestufe hat bei Personen, die
+
+dauernd oder längere Zeit in einem Heim oder Spital der Spital- oder Pflegeheimliste eines andern
+Kantons leben, nach Artikel 3 Absatz 2 und 4 zu erfolgen.
+3 Die für die Berechnung der Ergänzungsleistungen erforderlichen Angaben sind für Personen, die
+
+dauernd oder längere Zeit in einem Heim oder Spital der Spital- und Pflegeheimliste eines andern Kantons
+leben, auf einen Tarifausweis zu übertragen, der vom jeweiligen Kanton anerkannt ist. Diese Angaben sind
+durch die vom jeweiligen Kanton vorgesehenen Personen auf dem Tarifausweis zu bestätigen.
 Art. 4 [Fassung vom 11. 8. 2010]
-3. Heime und Spitäler nach Artikel 2 Buchstabe b
+4. Heime und Spitäler nach Artikel 2 Buchstabe b [Fassung vom 26. 10. 2011]
 1 Für Personen, die dauernd oder längere Zeit in einem Heim oder Spital nach Artikel 2 Buchstabe b
 
 leben, wird als täglicher Höchstbetrag 135 Franken anerkannt.
@@ -122,9 +138,10 @@ leben, wird als täglicher Höchstbetrag 135 Franken anerkannt.
 zu übertragen, der von der Ausgleichskasse des Kantons Bern (AKB) anerkannt ist. Diese Angaben sind
 durch die Heim- beziehungsweise Spitalleitung zu bestätigen.
 Art. 5 [Fassung vom 11. 8. 2010]
-4. Heime und Spitäler nach Artikel 2 Buchstabe c
+5. Heime nach Artikel 2 Buchstabe c [Fassung vom 26. 10. 2011]
 Für Personen, die dauernd oder längere Zeit in einem Heim oder Spital nach Artikel 2 Buchstabe c leben,
 wird als täglicher Höchstbetrag 135 Franken anerkannt.
+
 Art. 6
 Persönliche Auslagen
 Für Personen, die dauernd oder längere Zeit in einem Heim oder Spital gemäss Artikel 3, 4 oder 5 leben,
@@ -141,7 +158,6 @@ nicht andere Versicherungen für die Kosten aufkommen.
 nicht als Kostenvergütung einer andern Versicherung.
 Art. 8
 Höhe der zu vergütenden Krankheits- und Behinderungskosten
-
 1. Grundsatz
 Für Krankheits- und Behinderungskosten werden pro Kalenderjahr höchstens die Beträge nach Artikel 14
 Absätze 3 bis 5 ELG und Artikel 19b der Verordnung des Bundesrates vom 15. Januar 1971 über die
@@ -183,6 +199,7 @@ Rechnungsstellung erfolgt ist.
 Art. 13
 Abklärung der Wirtschaftlichkeit und Zweckmässigkeit
 Die AKB kann im Einzelfall die Wirtschaftlichkeit und Zweckmässigkeit von Leistungen durch Fachstellen
+
 abklären lassen.
 2.2 Die einzelnen Kostenarten
 Art. 14
@@ -202,7 +219,6 @@ einzureichen.
 Art. 15
 Hilfe, Pflege und Betreuung zu Hause
 1. Pflege zu Hause
-
 1 Als Pflege gelten alle Leistungen gemäss Artikel 7 Absatz 2 der Verordnung des EDI vom 29.
 
 September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (KrankenpflegeLeistungsverordnung, KLV) [SR 832.112.31].
@@ -253,6 +269,7 @@ Franken pro Stunde und höchstens 4800 Franken pro Jahr.
 Art. 18
 4. Hilfe, Pflege und Betreuung von Personen mit schwerer oder mittelschwerer Hilflosigkeit durch direkt
 angestelltes Personal
+
 1 Kosten für arbeitsvertraglich direkt angestelltes Personal für Pflege und Betreuung werden zu Hause
 
 wohnenden Bezügerinnen und Bezügern einer Hilflosenentschädigung für schwere oder mittelschwere
@@ -277,7 +294,6 @@ Hilfe, Pflege und Betreuung von Behinderten in Tagesstrukturen
 1 Die Kosten für Hilfe, Pflege und Betreuung von Behinderten in Tagesheimen, Beschäftigungsstätten und
 
 ähnlichen Tagesstrukturen werden vergütet, wenn
-
 a
 
 sich die behinderte Person mehr als fünf Stunden pro Tag dort aufhält und
@@ -362,7 +378,6 @@ die voraussichtlichen Abgabegebühren oder Mietkosten höher sind als die Anscha
 3 Die Abgabegebühren, Miet- oder Anschaffungskosten von Pflegehilfsgeräten nach Ziffer 2 Anhang 2
 
 werden nur für die Hauspflege vergütet.
-
 Art. 24
 2. Bescheinigung
 1 Ist die Notwendigkeit, Wirtschaftlichkeit oder Zweckmässigkeit eines Hilfsmittels oder Pflegehilfsgeräts
@@ -402,6 +417,7 @@ Für die Vergütung der Reparatur-, Anpassungs-, Erneuerungs- und Gebrauchstrain
 Bestimmungen der HVI sinngemäss anwendbar.
 Art. 29
 Kostenbeteiligung nach Artikel 64 KVG
+
 1 Vergütet wird die Kostenbeteiligung nach Artikel 64 KVG für Leistungen, die die obligatorische
 
 Krankenversicherung nach Artikel 24 KVG übernimmt.
@@ -420,7 +436,6 @@ Bern (AKB) zuständig.
 2 Der Anspruch auf Ergänzungsleistungen ist schriftlich bei der AHV-Zweigstelle am Wohnsitz der
 
 Ansprecherin oder des Ansprechers geltend zu machen.
-
 3 Stellvertretung ist zulässig, falls die Ansprecherin oder der Ansprecher ihre oder seine Interessen nicht
 
 selber vertreten kann.
@@ -468,6 +483,7 @@ Erdbebenertüchtigung ausgerichtet worden sind.
 
 Fürsorgedirektion eine Rückerstattungsvereinbarung abzuschliessen. Diese tritt am 1. Januar 2011 in
 Kraft.
+
 3 Mit Abschluss der Rückerstattungsvereinbarung gelten insbesondere folgende Bedingungen:
 
 a
@@ -495,7 +511,6 @@ erhöht. Der Zuschlag beträgt im 2012 0.25 Prozent und erhöht sich in den Folg
 0.25 Prozent. Ab 2017 erhöht sich der Zuschlag nicht mehr.
 Art. 33b [Eingefügt am 11. 8. 2010]
 Dahinfallen der bedingten Rückerstattungspflicht
-
 Eine mit der Gewährung eines Investitionsbeitrags auferlegte Rückerstattungspflicht für den Fall der
 ganzen oder teilweisen Veräusserung des Heims oder Spitals oder dessen Zweckänderung oder der
 Einstellung oder Einschränkung des Betriebs fällt dahin, wenn
@@ -547,6 +562,7 @@ Art. 36
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 Bern, 16. September 2009
+
 Im Namen des Regierungsrates
 Der Präsident: Käser
 Der Staatsschreiber: Nuspliger
@@ -683,6 +699,18 @@ d
 
 Abspielgeräte für Tonträger
 
+Sofern die Eignung der
+versicherten Person als
+Führhundehalterin oder -halter
+erwiesen ist und sie sich dank
+dieser Hilfe ausserhalb des
+Hauses selbstständig
+fortbewegen kann.
+
+Zum Abspielen von auf
+Tonträgern gesprochener
+Literatur.
+
 1.4
 
 Hilfsmittel für den Kontakt mit der
@@ -719,18 +747,6 @@ Abspielgerät für Tonträger erfüllt
 und das Seitenwendegerät
 anstelle des Abspielgeräts
 benutzt.
-
-Sofern die Eignung der
-versicherten Person als
-Führhundehalterin oder -halter
-erwiesen ist und sie sich dank
-dieser Hilfe ausserhalb des
-Hauses selbstständig
-fortbewegen kann.
-
-Zum Abspielen von auf
-Tonträgern gesprochener
-Literatur.
 
 d
 
@@ -789,7 +805,12 @@ Anhang 3
 16.9.2009 EV
 BAG 09–108, in Kraft am 1. 1. 2010
 Änderungen
-11.11.2009 V
+11.11.2009 EV
 BAG 09–141, in Kraft am 1. 1. 2010
+11.8.2010 EV
+BAG 10–63, in Kraft am 1. 1. 2011
 8.12.2010 EV
+
 BAG 11–3, in Kraft am 1. 1. 2011
+26.10.2011 EV
+BAG 11–127, in Kraft am 1. 1. 2012
