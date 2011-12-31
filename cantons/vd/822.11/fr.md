@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "822.11"
 title: "LOI sur l'emploi"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/107154/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/107226/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20296"
 format: "pdf"
 ---
 
-Adopté le 05.07.2005, entrée en vigueur le 01.01.2006 - Etat au 01.01.2010 (en vigueur)
+Adopté le 05.07.2005, entrée en vigueur le 01.01.2006 - Etat au 01.01.2012 (en vigueur)
 
 LOI
 sur l'emploi
@@ -56,75 +56,64 @@ Chapitre I
 But et champ d'application de la loi
 
 Art. 1
-But 5, 6
+But 5, 6, 9
 1
 La présente loi s'inscrit dans une politique globale visant à créer des conditions-cadres favorisant l'emploi et un marché du
 travail équilibré.
 2
-
 Elle a pour but de :
 a.
-b.
-c.
-d.
-e.
-f.
-
 renforcer la collaboration entre l'Etat et les partenaires sociaux ;
-prévenir et combattre le chômage ;
-encourager l'insertion professionnelle des demandeurs d'emploi ;
-contribuer à la protection des travailleurs ;
-mettre en oeuvre des mesures d'accompagnement à la libre circulation des personnes ;
-mettre en oeuvre les mesures de lutte contre le travail au noir.
-
-Art. 2
-Champ d'application matériel 6
-1
-La présente loi règle et assure l'exécution dans le canton des législations et dispositions fédérales relatives :
-a.
 b.
+prévenir et combattre le chômage ;
+bbis. assurer les bénéficiaires d'indemnités de chômage contre la perte de gain en cas d'incapacité de travail pour des
+raisons de maladie ou de grossesse ;
 c.
+encourager l'insertion professionnelle des demandeurs d'emploi ;
 d.
+contribuer à la protection des travailleurs ;
 e.
+mettre en oeuvre des mesures d'accompagnement à la libre circulation des personnes ;
 f.
-
-au service de l'emploi et à la location de services ;
-à l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité ;
-à la procédure en matière de licenciements collectifs ;
-à la protection des travailleurs ;
-à l'examen de l'admission à une activité lucrative des personnes étrangères en provenance d'Etats qui ne
-sont pas partie à un accord bilatéral de libre circulation des personnes ;
-aux conditions minimales de travail et de salaire applicables aux travailleurs et travailleuses détachés en
+mettre en oeuvre les mesures de lutte contre le travail au noir.
 
 822.11
 
 L.emploi
 
-Suisse et aux mesures d'accompagnement à la libre circulation des personnes ;
+Art. 2
+Champ d'application matériel 6, 9
+1
+La présente loi règle et assure l'exécution dans le canton des législations et dispositions fédérales relatives :
+a. au service de l'emploi et à la location de services ;
+b. à l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité ;
+c. à la procédure en matière de licenciements collectifs ;
+d. à la protection des travailleurs ;
+e. à l'examen de l'admission à une activité lucrative des personnes étrangères en provenance d'Etats qui ne sont pas
+partie à un accord bilatéral de libre circulation des personnes ;
+f. aux conditions minimales de travail et de salaire applicables aux travailleurs et travailleuses détachés en Suisse
+et aux mesures d'accompagnement à la libre circulation des personnes ;
 g. à la lutte contre le travail au noir.
 2
 Elle institue des mesures cantonales relatives :
-a.
-
-à l'insertion professionnelle, conformément au revenu d'insertion (ci-après : RI) prévu par la loi
-du 2 décembre 2003 sur l'action sociale vaudoise (ci-après : LASV) A;
-b. ...
+a. à l'insertion professionnelle, conformément au revenu d'insertion (ci-après : RI) prévu par la loi sur l'action sociale
+vaudoise (ci-après : LASV) A ;
+b. à une assurance perte de gain maladie pour les bénéficiaires d'indemnités de chômage.
 3
+
 Elle prévoit la possibilité pour le Conseil d'Etat de signer des conventions avec des tiers, en particulier avec les partenaires
 sociaux.
 Art. 3
 Champ d'application personnel
 1
 La présente loi s'applique :
-a. aux demandeurs d'emploi et aux chômeurs qui résident dans le canton, ainsi qu'aux travailleurs exerçant une
-activité, régulière ou temporaire, dans le canton;
+a. aux demandeurs d'emploi et aux chômeurs qui résident dans le canton, ainsi qu'aux travailleurs exerçant une activité,
+régulière ou temporaire, dans le canton;
 b. aux entreprises ou aux employeurs :
 – exerçant une activité régulière ou temporaire dans le canton et/ou
 – ayant leur domicile, leur siège, une succursale ou un établissement dans le canton.
 2
-
 Les lois spéciales sont réservées.
-
 Art. 4
 Terminologie
 1
@@ -149,49 +138,39 @@ a. trois représentants d'associations patronales;
 b. trois représentants d'associations syndicales;
 c. trois représentants de l'Etat, dont le chef du Département, Président, et le chef du Service.
 2
-
 La Commission se réunit une fois par an au minimum. En outre, elle se réunit à la demande de trois de ses membres ou de
 son Président.
 3
-
 Un règlement du Conseil d'Etat fixe l'organisation et le fonctionnement de la Commission.
-
 Art. 7
 Compétences de la Commission cantonale tripartite pour l'emploi 6
 1
 La Commission cantonale tripartite pour l'emploi fait des propositions au Conseil d'Etat sur toutes les questions liées au
 marché du travail et à la politique de l'emploi, notamment :
-a.
-b.
-c.
-d.
-e.
-f.
-g.
+a. les mesures visant à la création d'emplois ;
+b. la gestion du chômage, ainsi que la prise en charge et la réinsertion des chômeurs en fin de droit ;
+c. la protection des travailleurs ;
+d. la gestion de la main-d'oeuvre étrangère ;
+e. les mesures d'accompagnement à la libre circulation des personnes ;
+f. la lutte contre le travail au noir ;
+g. la lutte contre toute forme de discriminations dans le domaine de l'emploi.
 
-les mesures visant à la création d'emplois ;
-la gestion du chômage, ainsi que la prise en charge et la réinsertion des chômeurs en fin de droit ;
-la protection des travailleurs ;
-la gestion de la main-d'oeuvre étrangère ;
-les mesures d'accompagnement à la libre circulation des personnes ;
-la lutte contre le travail au noir ;
-la lutte contre toute forme de discriminations dans le domaine de l'emploi.
+Protection des travailleurs
 
 Chapitre III
+
+822.11
 
 Base de données informatique 6
 
 Art. 7a
-Base de données informatique 6
+Base de données informatique 6, 9
 1
-Le Service gère une base de données unique pour tout le canton lui permettant d'assurer de manière efficace les tâches qui
-lui incombent en vertu de la présente loi.
+Le Service gère des bases de données pour tout le canton lui permettant d'assurer de manière efficace les tâches qui lui
+incombent en vertu de la présente loi.
 2
-
 La législation en matière de protection des données Aest réservée. Le règlement d'application Bfixe des règles relatives à la
-constitution, au contenu et aux conditions d'utilisation de la base de données.
-
-Protection des travailleurs
+constitution, au contenu et aux conditions d'utilisation des bases de données.
 
 TITRE II
 
@@ -200,8 +179,6 @@ EMPLOI ET AIDE AUX CHÔMEURS
 Chapitre I
 
 Placement privé et location de services
-
-822.11
 
 Art. 8
 Compétences du Service en matière de placement privé et location de services
@@ -215,11 +192,9 @@ caisses d'épargne, du 8 novembre 1934 B, ou d'un établissement d'assurance, et
 canton.
 
 Chapitre II
-
-Service public de l'emploi et chômage
-
 SECTION I
 
+Service public de l'emploi et chômage
 ORGANISATION
 
 Art. 10
@@ -232,7 +207,6 @@ Compétences du Service en matière de chômage
 1
 Le Service exerce les compétences dévolues à l'autorité cantonale en application de la LACI A.
 2
-
 Les compétences des offices régionaux de placement (ci-après : ORP), de la logistique des mesures relatives au marché du
 travail, de la caisse cantonale de chômage, organes rattachés au Service, et des commissions tripartites, sont réservées.
 Art. 12
@@ -241,73 +215,55 @@ Service en tant qu'autorité cantonale en matière de chômage
 Le Service exerce les compétences prévues par la LACI Aqui ne relèvent pas des ORP, de la logistique des mesures
 relatives au marché du travail et des caisses de chômage.
 2
-
 Il assure en outre les tâches suivantes :
 a. gérer et surveiller les ORP;
-b. coordonner et approuver les actions des ORP et établir les directives nécessaires. A cet effet, il peut en tout
-temps demander tout document ou information nécessaire;
+b. coordonner et approuver les actions des ORP et établir les directives nécessaires. A cet effet, il peut en tout temps
+demander tout document ou information nécessaire;
 c. veiller à la sélection, à la formation et au perfectionnement des collaborateurs des ORP;
 d. veiller à instaurer une collaboration efficace notamment :
 – entre les organes compétents en matière de placement et d'assurance-chômage;
-– avec les associations d'employeurs et de travailleurs ainsi qu'avec d'autres organisations professionnelles
-et spécialisées s'occupant de formation, d'insertion professionnelle et de placement;
+– avec les associations d'employeurs et de travailleurs ainsi qu'avec d'autres organisations professionnelles et
+spécialisées s'occupant de formation, d'insertion professionnelle et de placement;
 – avec les entreprises pratiquant le placement privé;
 e. encourager et développer la collaboration inter-institutionnelle avec les services, offices, institutions privées ou
 publiques, dans le but de favoriser, par la mise en réseau des compétences, l'intégration professionnelle des
 demandeurs d'emploi;
-f. réunir et analyser des informations permettant d'identifier, de définir et d'évaluer les besoins actuels et futurs
-des demandeurs d'emploi et des entreprises, aux fins d'adapter la politique cantonale de l'emploi à la situation
+f. réunir et analyser des informations permettant d'identifier, de définir et d'évaluer les besoins actuels et futurs des
+demandeurs d'emploi et des entreprises, aux fins d'adapter la politique cantonale de l'emploi à la situation
 structurelle et conjoncturelle du marché de l'emploi.
-
 Art. 13
 ORP 6
 1
 Les ORP sont à la disposition des personnes qui recherchent un emploi et des entreprises qui souhaitent engager des
 collaborateurs.
 2
-
 Ils exercent les compétences suivantes conformément à la LACI A:
-a.
-b.
-c.
-d.
-e.
-f.
-
-3
-
-conseiller et placer les chômeurs ;
-déterminer le caractère convenable des emplois proposés ;
-décider de l'octroi de mesures relatives au marché du travail ;
-vérifier l'aptitude des chômeurs à être placés et transmettre au Service, pour examen et décision, les cas dans
-lesquels l'aptitude au placement n'est pas clairement établie ;
-exécuter les prescriptions de contrôle édictées par le Conseil fédéral ;
-suspendre l'exercice du droit à l'indemnité dans les cas prévus à l'article 30, alinéas 2 et 4 LACI.
-
-Les ORP assurent en outre les tâches suivantes :
-a.
-b.
-
-gérer, dans le canton, les inscriptions, mutations et radiations des demandeurs d'emploi et des places vacantes
-dans le système électronique d'information de la Confédération ;
-assurer la prise en charge des demandeurs d'emploi au bénéfice du RI et, dans ce cadre, rendre les décisions
-sanctionnant les bénéficiaires qui ne respectent pas leurs devoirs octroyer les mesures cantonales d'insertion
+a. conseiller et placer les chômeurs ;
+b. déterminer le caractère convenable des emplois proposés ;
+c. décider de l'octroi de mesures relatives au marché du travail ;
 
 822.11
-c.
-d.
-e.
-f.
 
 L.emploi
 
+d. vérifier l'aptitude des chômeurs à être placés et transmettre au Service, pour examen et décision, les cas dans
+lesquels l'aptitude au placement n'est pas clairement établie ;
+e. exécuter les prescriptions de contrôle édictées par le Conseil fédéral ;
+f. suspendre l'exercice du droit à l'indemnité dans les cas prévus à l'article 30, alinéas 2 et 4 LACI.
+3
+
+Les ORP assurent en outre les tâches suivantes :
+a. gérer, dans le canton, les inscriptions, mutations et radiations des demandeurs d'emploi et des places vacantes dans
+le système électronique d'information de la Confédération ;
+b. assurer la prise en charge des demandeurs d'emploi au bénéfice du RI et, dans ce cadre, rendre les décisions
+sanctionnant les bénéficiaires qui ne respectent pas leurs devoirs octroyer les mesures cantonales d'insertion
 professionnelle au sens du chapitre III du présent titre ;
-collaborer, dans le cadre de l'application du revenu d'insertion, avec les organes compétents définis à
-l'article 5 de la LASV B;
-entretenir des contacts réguliers avec les entreprises de la région ;
-enregistrer et s'efforcer de pourvoir les places vacantes qui leur sont annoncées ;
-travailler en étroite collaboration avec les instances régionales poursuivant des buts parallèles, notamment avec
-les entreprises pratiquant le placement privé liées par convention avec le Service.
+c. collaborer, dans le cadre de l'application du revenu d'insertion, avec les organes compétents définis à l'article 5 de la
+LASV B;
+d. entretenir des contacts réguliers avec les entreprises de la région ;
+e. enregistrer et s'efforcer de pourvoir les places vacantes qui leur sont annoncées ;
+f. travailler en étroite collaboration avec les instances régionales poursuivant des buts parallèles, notamment avec les
+entreprises pratiquant le placement privé liées par convention avec le Service.
 
 Art. 14
 Organisation des ORP
@@ -315,11 +271,9 @@ Organisation des ORP
 Le Conseil d'Etat fixe le nombre et la situation des ORP après consultation des associations reconnues de communes
 vaudoises et des commissions tripartites concernées.
 2
-
 Les collaborateurs des ORP sont administrativement rattachés au Service. Ils sont soumis à la loi sur le personnel
 (LPers-VD) A, à l'exclusion des articles 54, lettre f), 62 et 63. La résiliation pour suppression de poste est régie par le CO B.
 3
-
 Les collaborateurs de l'ORP de la commune de Lausanne sont employés par ladite commune. Les articles 12 et 15 de la
 présente loi sont réservés.
 Art. 15
@@ -336,20 +290,15 @@ Caisse cantonale de chômage
 L'Etat de Vaud dispose d'une caisse de chômage chargée d'exécuter les tâches qui lui sont dévolues en application de la
 LACI A, ainsi que celles qui lui sont confiées par la présente loi.
 2
-
 La caisse cantonale est soustraite à la loi sur les finances (LFin) B.
-
 3
-
 Le contrôle de la gestion, les révisions des paiements et la surveillance sont effectués conformément à la LACI.
-
 Art. 17
 Commissions tripartites ORP
 1
 Le règlement Afixe le nombre, la composition, les tâches et le mode de fonctionnement des commissions tripartites
 prévues par la LACI B.
 2
-
 Le Conseil d'Etat désigne les membres des commissions tripartites.
 
 SECTION II
@@ -361,15 +310,18 @@ Fonds cantonal de lutte contre le chômage
 1
 L'Etat de Vaud gère un fonds de lutte contre le chômage.
 2
-
 Le capital et les revenus de celui-ci sont affectés, sur décision du Conseil d'Etat, au financement et au cofinancement :
-a. de projets de recherche relatifs au marché de l'emploi ou aux mesures de réinsertion professionnelle organisées
-par le canton;
+a. de projets de recherche relatifs au marché de l'emploi ou aux mesures de réinsertion professionnelle organisées par
+le canton;
 b. de mesures spécifiques en faveur de certaines catégories de chômeurs, notamment celle des chômeurs en fin de
 droit;
 c. de projets de collaboration interinstitutionnelle pour favoriser la réinsertion des demandeurs d'emploi;
 d. de dommages causés par les autorités d'exécution de la LACI Aet mis à charge du canton;
 e. de tout projet ou objet lié au marché du travail.
+
+Protection des travailleurs
+
+822.11
 
 Art. 19
 Alimentation du fonds
@@ -379,12 +331,256 @@ a. par un versement éventuel de l'Etat;
 b. par les intérêts du capital;
 c. par les dons et les legs.
 
-Chapitre III
-
-Revenu d'insertion (ci-après : RI) - Insertion professionnelle 6
-
+Chapitre IIa
 SECTION I
 
+Assurance perte de gain maladie pour les bénéficiaires d'indemnités de chômage 9
+GÉNÉRALITÉS
+
+Art. 19a
+Principe 9
+1
+L'assurance perte de gain maladie pour les bénéficiaires d’indemnités de chômage (ci-après : APGM) a pour but le
+versement de prestations complémentaires aux chômeurs en incapacité provisoire de travail, totale ou partielle, pour des
+raisons de maladie ou de grossesse, et qui ont épuisé leur droit aux indemnités de chômage, conformément à
+l'article 28 LACI.
+Art. 19b
+Compétences 9
+1
+Le Service est l'autorité compétente pour gérer et octroyer les prestations prévues par cette assurance.
+Art. 19c
+Personnes assurées 9
+1
+Sont obligatoirement assurés les chômeurs qui répondent aux conditions de l'article 8 LACI et qui sont indemnisés par
+une caisse de chômage active dans le canton.
+2
+Peuvent toutefois être dispensés de l'obligation d'assurance, sur demande, les chômeurs qui, au moment de leur inscription
+à l'assurance-chômage, disposent déjà d'une assurance perte de gain en cas de maladie, pour autant que les prestations
+prévues soient au moins équivalentes à celles offertes par l’APGM.
+Art. 19d
+Début et fin de l'assurance 9
+1
+L’APGM produit ses effets dès le jour où débute le délai-cadre d'indemnisation de l’assuré.
+2
+L’APGM cesse de produire ses effets :
+a. au terme du délai-cadre d’indemnisation de l’assuré ;
+b. lorsque l’assuré sort du régime de l’assurance-chômage avant le terme de son délai-cadre d’indemnisation. Un
+épuisement du droit à des indemnités de chômage est assimilé à une telle sortie ;
+c. lorsque l’assuré a épuisé son droit aux prestations de l’APGM.
+
+SECTION II
+
+PRESTATIONS
+
+Art. 19e
+Conditions du droit aux prestations 9
+1
+Peut demander les prestations de l’APGM l’assuré qui, cumulativement :
+a. se trouve en incapacité provisoire de travail, totale ou partielle, au sens de l'article 28 LACI ;
+b. a satisfait aux obligations de contrôle prévues par la LACI pendant un mois au moins, avant de solliciter les
+prestations de l’APGM ;
+c. séjourne dans son lieu de domicile. Le Conseil d'Etat peut prévoir des exceptions à cette exigence, lorsque la
+situation particulière de l’assuré le justifie.
+Art. 19f
+Montant des prestations 9
+1
+Le montant des prestations, après paiement des cotisations APGM, est équivalent au montant net des indemnités de
+chômage qui serait versé à l’assuré s'il n'était pas en incapacité de travail, totale ou partielle.
+2
+En cas de gain intermédiaire, les prestations sont équivalentes aux indemnités de chômage auxquelles l'assuré pourrait
+prétendre s'il n'était pas en gain intermédiaire, après déduction des éventuelles prestations dues par l'employeur ou par une
+assurance perte de gain.
+Art. 19g
+Exercice du droit aux prestations 9
+1
+L'assuré en incapacité de travail est informé par écrit par sa caisse de chômage de son droit à bénéficier des prestations de
+l’APGM.
+2
+A réception de l'information prévue à l'alinéa 1, il dispose d'un délai de 30 jours pour déposer sa demande de prestations
+auprès du Service. En cas de retard injustifié, le début de son droit aux prestations est repoussé d'autant.
+Art. 19h
+Délai d'attente et durée des prestations 9
+1
+Un délai d’attente de 5 jours ouvrables pendant lequel l’incapacité de travail ne donne pas droit à des prestations est
+observé à chaque demande.
+2
+Il n'y a pas de nouveau délai d'attente en cas de rechute de la même maladie dans les 12 mois.
+
+822.11
+
+L.emploi
+
+3
+
+Si l'assuré touche des prestations depuis plus de 20 jours civils consécutifs au sens de l'article 28 LACI au moment de
+faire valoir son droit à l'APGM, le délai d'attente n'est pas applicable.
+4
+Les prestations sont ensuite versées dans les limites de temps prévues par l'article 19d, alinéa 2, jusqu'à concurrence de :
+a. 270 jours ouvrables si l'assuré a droit à 400 ou 520 indemnités de chômage ;
+b. 170 jours ouvrables si l'assuré a droit à 260 indemnités de chômage ;
+c. 130 jours ouvrables si l'assuré a droit à 200 indemnités de chômage ;
+d. 60 jours ouvrables si l'assuré a droit à 90 indemnités de chômage.
+5
+Les jours d'incapacité partielle de travail comptent comme des jours entiers, tant pour le calcul du délai d'attente que pour
+celui de la durée du versement des prestations.
+Art. 19i
+Versement des prestations 9
+1
+Les prestations sont versées au terme de l'incapacité de travail en cause, mais au moins une fois par mois.
+2
+Chaque versement fait l'objet d'un décompte. Une décision est rendue :
+a. si l'assuré en fait la demande par écrit au plus tard dans les 90 jours qui suivent la notification du décompte en
+cause ;
+b. en cas de refus de tout ou partie des prestations.
+3
+Les prestations ne sont pas versées durant les périodes de délai d'attente (art. 18 LACI) ou de suspension des indemnités
+de chômage (art. 30 LACI).
+
+SECTION III
+
+OBLIGATIONS DE L'ASSURÉ
+
+Art. 19j
+Collaboration à l'établissement des faits 9
+1
+L’assuré qui fait valoir son droit aux prestations est tenu de fournir gratuitement tous les renseignements nécessaires pour
+établir ce droit et déterminer les prestations dues.
+2
+Il est notamment tenu d'autoriser dans des cas particuliers toutes les personnes ou institutions, notamment les employeurs,
+les médecins, les assurances et organes officiels, à fournir des renseignements, pour autant que ceux-ci soient nécessaires
+pour établir le droit aux prestations.
+3
+Il doit apporter la preuve de son incapacité de travail en produisant un certificat médical. Le Service peut en tout temps
+ordonner, aux frais de l'APGM, un examen médical par un médecin-conseil.
+4
+Si l’assuré refuse de collaborer dans la mesure prévue aux alinéas 1 à 3, le Service peut se prononcer en l’état du dossier.
+Au préalable, il doit avoir adressé à l’assuré une mise en demeure écrite l'avertissant des conséquences de son refus et lui
+impartissant un délai de réflexion convenable.
+Art. 19k
+Réduction de la durée et de l'étendue de l'incapacité de travail 9
+1
+L’assuré doit entreprendre tout ce qui peut raisonnablement être exigé de lui pour réduire la durée et l'étendue de
+l'incapacité de travail.
+2
+Si l’assuré manque aux obligations prévues par l’alinéa 1, le Service peut refuser ou réduire les prestations. Au préalable,
+il doit avoir adressé à l’assuré une mise en demeure écrite l’avertissant de ces conséquences et lui impartissant un délai de
+réflexion convenable.
+
+SECTION IV
+
+FINANCEMENT DE L'ASSURANCE
+
+Art. 19l
+Principe 9
+1
+Les prestations et le fonctionnement de l’APGM sont financés par les cotisations des assurés.
+Art. 19m
+Cotisation 9
+1
+La cotisation à l'assurance perte de gain est prélevée par :
+a. les caisses de chômage, au moyen d'une déduction du montant des indemnités de chômage versées aux assurés. Les
+caisses de chômage rétrocèdent ensuite ces montants au Service, selon des modalités fixées par le Conseil d’Etat ;
+b. le Service, au moyen d'une déduction du montant des prestations versées au titre de l’APGM.
+2
+Le Conseil d’Etat fixe le taux de cotisation, de manière à assurer l’équilibre financier de l’APGM.
+Art. 19n
+Fonds cantonal d'assurance perte de gain 9
+1
+Un fonds est créé au bilan de l'Etat dans le but de financer les prestations ainsi que les frais d'administration de l’APGM.
+2
+Le Conseil d'Etat définit quels sont les frais d'administration pris en compte et la manière dont ils sont calculés.
+3
+Le fonds ne jouit pas de la personnalité juridique mais possède sa propre comptabilité.
+4
+Le Service alimente le fonds en lui versant les cotisations perçues par les caisses de chômage et par lui-même, ainsi que
+les prestations restituées en application des articles 19q et 19r ; il y prélève les montants nécessaires pour payer les
+prestations et les frais d'administration de l’APGM.
+
+Protection des travailleurs
+
+822.11
+
+Art. 19o
+Equilibre annuel des comptes 9
+1
+Si les moyens prévus à l’article 19m ne suffisent pas pour couvrir les dépenses de l’APGM, l'Etat accorde les avances de
+trésorerie nécessaires. Il en fait de même pour le financement des frais de lancement du projet.
+2
+Si, à la fin d’un exercice budgétaire, la dette du fonds atteint ou dépasse 10% de la somme des cotisations encaissées, le
+Conseil d’Etat doit augmenter le taux de cotisation, dans un délai d’un an.
+3
+Si, à la fin d’un exercice budgétaire, le capital propre du fonds atteint ou dépasse 20% de la somme des cotisations
+encaissées, le Conseil d’Etat doit abaisser le taux de cotisation, dans un délai d’un an.
+
+SECTION V
+
+DISPOSITIONS DIVERSES
+
+Art. 19p
+Communication de données 9
+1
+Dans la mesure où aucun intérêt privé prépondérant ne s'y oppose, l'autorité compétente peut communiquer des données
+aux :
+a. autorités d'exécution de l'assurance-chômage ;
+b. autorités d'instruction pénale, lorsqu'il s'agit de dénoncer ou de prévenir un crime.
+2
+Dans des cas d'espèce, et sur demande écrite et motivée, l'autorité compétente peut communiquer des données aux :
+a. autorités d'exécution en matière d'assurances sociales et aux autorités compétentes en matière d'aide sociale si les
+informations sont nécessaires pour fixer ou modifier des prestations, en exiger la restitution ou prévenir des
+versements indus ;
+b. aux tribunaux civils, lorsqu'elles leur sont nécessaires pour régler un litige relevant du droit de la famille ou des
+successions ;
+c. aux tribunaux pénaux et organes d'instruction pénale, lorsqu'elles sont nécessaires pour établir des faits en cas de
+crime ou de délit ;
+d. aux offices des poursuites en application de la loi fédérale sur la poursuite pour dettes et la faillite (LP) ;
+e. aux autorités fiscales, lorsqu'elles leur sont nécessaires pour appliquer les lois fiscales.
+3
+Les données nécessaires à la lutte contre le travail au noir peuvent être communiquées conformément aux
+articles 11 et 12 de la loi fédérale sur le travail au noir (LTN).
+Art. 19q
+Subsidiarité des prestations de l’APGM 9
+1
+Les prestations de l’APGM sont subsidiaires à celles versées à l’assuré par d’autres assurances sociales ou privées ou par
+des employeurs en couverture d’une diminution de sa capacité de gain durant la période concernée (prestations de tiers).
+L’assuré qui bénéficie de prestations de tiers doit en informer immédiatement le Service.
+2
+Le montant des prestations de tiers versées à l’assuré est déduit du montant des prestations de l’APGM auxquelles il a
+droit pour la période concernée. Si l’assuré reçoit des prestations de l’APGM et que son droit à des prestations de tiers pour
+la même période est établi ultérieurement, la part des prestations de l’APGM qui correspond à une surindemnisation doit
+être restituée.
+3
+Les prestations qui doivent être restituées en vertu de l’alinéa 2 sont considérées comme des avances de l’APGM sur les
+prestations de tiers dont l’assuré bénéficie. Pour obtenir leur remboursement, le Service peut :
+a. en réclamer la restitution à l’assuré. L’article 19r est applicable ;
+b. demander aux assurances sociales ou privées ou aux employeurs concernés de lui verser directement des prestations
+qu’ils doivent à l’assuré, à concurrence du montant des avances faites par l’APGM sur ces prestations, l’Etat étant
+alors subrogé aux droits de l’assuré envers ces organismes pour ce montant.
+Art. 19r
+Restitution 9
+1
+Le Service exige la restitution des prestations touchées indûment.
+2
+Il renonce toutefois à exiger la restitution lorsque le bénéficiaire était de bonne foi et que la restitution le mettrait dans une
+situation financière difficile.
+3
+Le Service peut compenser les prestations dues par l’APGM à l’assuré avec les créances en restitution qu’il détient à
+l’encontre de ce dernier.
+4
+L'article 25, alinéa 2 de la loi fédérale sur la partie générale du droit des assurances sociales (LPGA) est applicable par
+analogie.
+Art. 19s
+Effet suspensif 9
+1
+Les décisions prises en application du présent chapitre sont directement exécutoires. Les réclamations et recours n'ont pas
+d'effet suspensif.
+
+822.11
+Chapitre III
+SECTION I
+
+L.emploi
+
+Revenu d'insertion (ci-après : RI) - Insertion professionnelle 6
 GÉNÉRALITÉS
 
 Art. 20
@@ -392,31 +588,22 @@ Autorités compétentes
 1
 Le département en charge de l'aide sociale et le Service sont respectivement compétents pour l'insertion sociale et
 professionnelle des bénéficiaires du RI.
-
-Protection des travailleurs
-
-822.11
-
 Art. 21
 Attributions du Service
 1
 Le Service est compétent en matière d'insertion professionnelle des bénéficiaires du RI.
 2
-
 Il organise :
-a. la prise en charge des demandeurs d'emploi aptes au placement et au bénéfice du RI, pour toutes les questions
-liées à l'emploi conformément aux chapitres 1 et 2 du présent titre;
+a. la prise en charge des demandeurs d'emploi aptes au placement et au bénéfice du RI, pour toutes les questions liées à
+l'emploi conformément aux chapitres 1 et 2 du présent titre;
 b. les mesures cantonales d'insertion professionnelle.
-
 Art. 22
 Collaboration des services
 1
 Le département en charge de l'aide sociale et le Service coordonnent leurs actions en matière d'insertion sociale et
 professionnelle dans leur domaine respectif.
 2
-
 Ils organisent la collaboration entre les organes d'application.
-
 Art. 23
 Communication et renseignements
 1
@@ -432,25 +619,19 @@ Devoirs des bénéficiaires RI 6
 1
 Les demandeurs d'emploi au bénéfice du RI doivent, avec l'assistance de leur ORP, tout mettre en oeuvre pour favoriser
 leur retour à l'emploi. En leur qualité de demandeurs d'emploi, ils sont soumis aux mêmes devoirs que les demandeurs
-d'emploi pris en charge par la LACI A.
+d'emploi pris en charge par la LACI.
 2
-
 En particulier, il leur incombe d'effectuer des recherches d'emploi et d'en apporter la preuve. Ils sont tenus d'accepter tout
 emploi convenable qui leur est proposé et, lorsque l'ORP le leur enjoint, ils ont l'obligation de :
-a.
-b.
-c.
-
-participer aux mesures d'insertion professionnelle qui leur sont octroyées ;
-participer aux entretiens de conseil et de contrôle, ainsi qu'aux réunions d'information ;
-fournir les renseignements et documents permettant de juger s'ils sont aptes au placement ou si le travail
-proposé est convenable.
-
+a. participer aux mesures d'insertion professionnelle qui leur sont octroyées ;
+b. participer aux entretiens de conseil et de contrôle, ainsi qu'aux réunions d'information ;
+c. fournir les renseignements et documents permettant de juger s'ils sont aptes au placement ou si le travail proposé
+est convenable.
 Art. 23b
 Sanctions 6
 1
 Le non-respect par les bénéficiaires de leurs devoirs dans le cadre de leur prise en charge par l'ORP est sanctionné par une
-réduction des prestations financières au sens de la LASV A.
+réduction des prestations financières au sens de la LASV.
 Art. 23c
 Effet suspensif 8
 1
@@ -466,68 +647,60 @@ Buts 6
 Les mesures cantonales d'insertion professionnelle visent à améliorer l'aptitude au placement des demandeurs d'emploi et
 à favoriser le retour en emploi par des activités qualifiantes servant la concrétisation d'un projet professionnel réaliste.
 2
-
 Elles sont octroyées selon les mêmes critères que les mesures du marché du travail prévues par la LACI A.
-
 Art. 25
 Ayants droit
 1
 Peuvent bénéficier des mesures cantonales d'insertion professionnelle, les demandeurs d'emploi qui :
 a. sont de nationalité suisse ou étrangère au bénéfice d'une autorisation de séjour permettant d'exercer une activité
-lucrative;
-b. sont domiciliés dans le canton;
-c. n'ont pas ou plus droit aux indemnités LACI A;
-d. sont bénéficiaires du RI (art. 27 et ss LASV) B;
-e. sont inscrits auprès d'un ORP;
-f. ne peuvent pas être assignés à un emploi convenable;
-g. sont aptes au placement;
-h. se conforment aux prescriptions de contrôle des offices régionaux de placement.
-2
-3
+lucrative ;
+b. sont domiciliés dans le canton ;
+c. n'ont pas ou plus droit aux indemnités LACI ;
+d. sont bénéficiaires du RI (art. 27 et ss LASV) ;
+e. sont inscrits auprès d'un ORP ;
+f. ne peuvent pas être assignés à un emploi convenable ;
 
-Les conditions spécifiques liées à chaque mesure demeurent réservées.
-
-Le règlement Cpeut prévoir l'octroi de mesures d'insertion professionnelle à des personnes qui ne bénéficient pas de la
-prestation financière du RI, lorsque l'intérêt de ces personnes et leur insertion rapide l'exigent.
+Protection des travailleurs
 
 822.11
 
-L.emploi
+g. sont aptes au placement ;
+h. se conforment aux prescriptions de contrôle des offices régionaux de placement.
+2
+
+Les conditions spécifiques liées à chaque mesure demeurent réservées.
+Le règlement peut prévoir l'octroi de mesures d'insertion professionnelle à des personnes qui ne bénéficient pas de la
+prestation financière du RI, lorsque l'intérêt de ces personnes et leur insertion rapide l'exigent.
+3
 
 Art. 26
-Mesures cantonales d'insertion professionnelle
+Mesures cantonales d'insertion professionnelle 9
 1
 Sont considérées comme mesures cantonales d'insertion professionnelle :
-a. les stages professionnels cantonaux;
-b. les allocations cantonales d'initiation au travail;
-c. les prestations cantonales de formation;
-d. le soutien à la prise d'activité indépendante;
-e. les allocations cantonales à l'engagement;
-f. les emplois d'insertion.
+a. les stages professionnels cantonaux ;
+b. les allocations cantonales d'initiation au travail ;
+c. les prestations cantonales de formation ;
+d. le soutien à la prise d'activité indépendante ;
+e. ...
+f. les programmes d'insertion.
 2
 
 Le Conseil d'Etat peut mettre sur pied, sous forme d'expérience pilote, d'autres mesures propres à favoriser l'insertion
 professionnelle des demandeurs d'emploi.
 
 Sous-section I
-
 Stages professionnels cantonaux
-
 Art. 27
 Stages professionnels cantonaux
 1
 Le Service organise des stages professionnels cantonaux. Cette mesure consiste en un emploi de durée déterminée au sein
-d'une entreprise privée ou publique. Le règlement Afixe les modalités de la participation financière de l'entreprise qui
+d'une entreprise privée ou publique. Le règlement fixe les modalités de la participation financière de l'entreprise qui
 accueille le stagiaire.
 2
-
 Les stages professionnels cantonaux font l'objet d'un contrat de travail rémunéré entre le stagiaire et l'entreprise d'une
 durée maximale de 6 mois non renouvelable dans un délai de 2 ans.
-
 Sous-section II
-
 Allocations cantonales d'initiation au travail
-
 Art. 28
 Allocations cantonales d'initiation au travail
 1
@@ -535,31 +708,22 @@ Des allocations cantonales d'initiation au travail peuvent être versées en fav
 est difficile et, lorsqu'au terme d'une période de mise au courant, il peut escompter un engagement aux conditions usuelles
 dans la branche et la région.
 2
-
 Pendant cette période, le demandeur d'emploi est mis au courant par l'employeur et reçoit de ce fait un salaire réduit.
-
 3
-
 Le demandeur d'emploi présente la demande d'allocation à l'autorité compétente avant le début de la prise d'emploi.
-
 Art. 29
 Montant et durée
 1
 Les allocations cantonales d'initiation au travail couvrent la différence entre le salaire effectif et le salaire normal auquel le
-travailleur peut prétendre au terme de sa mise au courant. Le règlement Afixe les modalités relatives aux financements.
+travailleur peut prétendre au terme de sa mise au courant. Le règlement fixe les modalités relatives aux financements.
 2
-
 Les allocations sont versées pour six mois au plus.
-
 3
-
 Les allocations sont versées par l'intermédiaire de l'employeur, en complément du salaire convenu. L'employeur doit
 payer les cotisations usuelles aux assurances sociales sur l'intégralité du salaire et prélever la part du travailleur.
 
 Sous-section III
-
 Prestations cantonales de formation
-
 Art. 30
 Prestations cantonales de formation
 1
@@ -568,103 +732,71 @@ a. des cours dispensés par des instituts agréés par le Service;
 b. des stages dans les entreprises d'entraînement du canton;
 c. des mesures visant la clarification des aptitudes professionnelles.
 2
-
 Les prestations cantonales de formation incluent la prise en charge des frais indispensables liés à l'écolage et le matériel
 de cours. Les frais sont remboursés directement à l'institut.
-
 Sous-section IV
-
 Soutien à la prise d'activité indépendante
-
 Art. 31
 Soutien à la prise d'activité indépendante 1
 1
 Les demandeurs d'emploi, qui souhaitent créer une entreprise, peuvent bénéficier d'un soutien à la prise d'activité
 indépendante par le biais :
-a.
-b.
-c.
-
-d'une formation adéquate ;
-... ;
-d'un suivi par l'ORP.
-
-Protection des travailleurs
-
-Sous-section V
-Art. 33 6
+a. d'une formation adéquate ;
+b. ... ;
+c. d'un suivi par l'ORP.
 
 822.11
+Art. 32
 
-... 6
+L.emploi
 
 …
 
+Sous-section V
+Art. 33 6
+…
+
+... 6
+
 Sous-section VI
-
-Emplois d'insertion
-
+Programmes d'insertion 9
 Art. 34
-Emplois d'insertion
+Programmes d'insertion 9
 1
-Un emploi d'insertion peut être octroyé aux demandeurs d'emploi difficiles à placer afin de favoriser leur insertion
-professionnelle.
+…
 2
-
-L'emploi d'insertion remplit les caractéristiques suivantes :
-a.
-b.
-c.
-d.
-e.
-f.
-
+Le Service met en oeuvre des programmes d'insertion qui remplissent les caractéristiques suivantes :
+a. il sont mis en place par des institutions publiques ou privées à but non lucratif ;
+b. ils ne doivent pas faire concurrence à l'économie privée ;
+c. ...
+d. ...
+e. ...
+f. ...
+g. ils consistent en des activités s'approchant d'une situation de travail ;
+h. ils doivent inclure de la formation pratique et/ou théorique.
 3
-
-il est mis en place par des institutions publiques ou privées à but non lucratif ;
-il ne doit pas faire concurrence à l'économie privée ;
-il fait l'objet d'un contrat de travail de durée déterminée ;
-il consiste en un emploi rémunéré à plein temps ; le règlement Apeut prévoir des exceptions ;
-il peut inclure de la formation ;
-il ne peut pas être suivi en parallèle à une autre mesure cantonale d'insertion professionnelle prévue par la
-présente loi.
-
-Le règlement détermine le salaire et la durée de l'emploi d'insertion.
-
-Art. 35
-Ayants droit
-1
-L'emploi d'insertion est accordé au demandeur d'emploi :
-a. si aucune autre mesure cantonale visée aux articles 26 et ss n'apparaît indiquée en vue de favoriser le retour en
-emploi et
-b. s'il n'en a pas bénéficié au cours des 5 années précédentes.
-2
-
-L'abandon injustifié de l'emploi ou le licenciement pour faute grave avérée de l'employé entraîne la perte du droit de
-participer à un nouvel emploi d'insertion.
-3
-
-En cas de détérioration conjoncturelle ou pénurie de mesures, le Conseil d'Etat peut restreindre l'accès à un emploi
-d'insertion à certaines catégories de bénéficiaires.
+La durée des programmesd'insertion est définie en fonction de la stratégie de réinsertion et de l'atteinte des objectifs
+poursuivis.
+Art. 35 9
 
 SECTION III
+
+…
 
 SUPPRESSION DES MESURES CANTONALES D'INSERTION PROFESSIONNELLE
 
 Art. 36
-Suppression et restitution
+Suppression et restitution 9
 1
-La violation des obligations liées à l'octroi des mesures cantonales d'insertion professionnelle peut donner lieu à leur
-suppression et à la restitution des sommes perçues indûment, avec intérêt et frais. L'article 41 de la LASV Ademeure
-réservé.
+La violation des obligations liées à l'octroi des mesures cantonales d'insertion professionnelle mentionnées à l'article 26,
+alinéa 1, lettres a et b, peut donner lieu à leur suppression et à la restitution des sommes perçues indûment, avec intérêt et
+frais. L'article 41de la LASV demeure réservé.
 2
-
 L'autorité compétente réclame, par voie de décision, au bénéficiaire ou à sa succession, le remboursement de toutes
 prestations perçues indûment.
 3
-
 La décision entrée en force est assimilée à un jugement exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite
-pour dettes et la faillite (LP) B.
+pour dettes et la faillite (LP).
 Art. 37
 Remise
 1
@@ -682,19 +814,54 @@ SECTION IV
 EVALUATION
 
 Art. 39
-Evaluation des effets de l'exécution des dispositions du présent chapitre
+Evaluation des effets de l'exécution des dispositions du pr¿sent chapitre
 1
 Les effets de l'exécution des mesures d'insertion professionnelle du présent chapitre sont évalués périodiquement.
 2
-
 Le service cantonal en charge de la recherche et de l'information statistiques est chargé, en collaboration avec le Service,
 de définir, traiter et analyser les données collectées par les organismes responsables de l'application du présent chapitre
 auprès des personnes concernées.
 
-822.11
-Chapitre IV
+SECTION V
 
-L.emploi
+SUBVENTIONNEMENT 9
+
+Art. 39a
+Subventions 9
+1
+Les mesures cantonales d'insertion professionnelle visées à l'article 26, alinéa 1, lettres c, d et f sont allouées par le biais
+de subventions.
+2
+Les subventions sont accordées sous forme de prestations financières. Elles sont octroyées sur la base d'une décision ou
+d'une convention qui fixe les charges et les conditions auxquelles la subvention est subordonnée. La subvention est
+accordée pour une durée maximale de cinq ans. La subvention peut être renouvelée.
+3
+Le Conseil d'Etat fixe dans un règlement les modalités d'octroi des subventions.
+4
+Seuls les frais attestés et reconnus comme indispensables par le Service pour l'organisation des mesures cantonales
+d'insertion professionnelle visées à l'alinéa 1 peuvent faire l'objet d'une subvention.
+
+Protection des travailleurs
+
+822.11
+
+5
+
+Le Service est l'autorité compétente pour le suivi et le contrôle des subventions qu'il octroie. Il s'assure que les
+subventions accordées sont utilisées conformément à l'affectation prévue et que les conditions et charges auxquelles elles
+sont soumises sont respectées par le bénéficiaire de la subvention. A cette fin, le Service peut requérir tout document utile.
+6
+A la clôture de l'exercice comptable, l'organisme subventionné présente au Service un décompte final des frais
+occasionnés par la réalisation de la mesure au cours de l'année écoulée. Pour le surplus, le bénéficiaire de la subvention est
+soumis à l'obligation de renseigner, conformément à l'article 19 de la loi sur les subventions (ci-après : LSubv).
+7
+Le Service demande la restitution des montants qui ont été versés en trop au titre des mesures cantonales d'insertion
+professionnelle visées à l'alinéa 1.
+8
+Le Service supprime ou réduit la subvention ou en exige la restitution totale ou partielle aux conditions des
+articles 29 à 31 LSubv.
+
+Chapitre IV
 
 Financement et contrôles
 
@@ -720,7 +887,6 @@ Annonce des licenciements et des fermetures d'entreprises
 Les employeurs annoncent au Service les licenciements et les fermetures d'entreprise, conformément à la LSE Aet son
 ordonnance d'exécution B.
 2
-
 Le Service informe dans les meilleurs délais la Commission cantonale tripartite pour l'emploi des fermetures ou
 licenciements au sens du présent article.
 Art. 43
@@ -735,11 +901,9 @@ TITRE III
 PROTECTION DES TRAVAILLEURS
 
 Chapitre I
-
-Dispositions générales
-
 SECTION I
 
+Dispositions générales
 AUTORITÉS COMPÉTENTES
 
 Art. 44
@@ -753,21 +917,17 @@ Inspection du travail de la commune de Lausanne
 L'Inspection du travail de la commune de Lausanne est chargée d'exécuter sur son territoire toutes les tâches attribuées au
 Service sur la base des sections 2 à 6 du présent chapitre.
 2
-
 Le Service assure la surveillance des activités de l'inspection susmentionnée. Dans le cadre des compétences déléguées, il
 veille à une harmonisation cantonale de l'application des tâches ainsi que de l'étendue des contrôles et édicte des directives
 à cet effet.
 3
-
 Le Service peut, sur demande et contre remboursement des frais, assumer intégralement ou partiellement certaines tâches
 incombant à la dite inspection si celle-ci se trouve, faute de personnel, de formation ou d'infrastructure, dans l'impossibilité
 d'y faire face.
 4
-
 Le financement des activités est à la charge de la commune. Pour ces activités, celle-ci est astreinte, par analogie, aux
 obligations incombant au canton en vertu des articles 79 et 80 de l'ordonnance 1 relative à la LTr A.
 5
-
 L'autorité communale transmet annuellement un rapport d'activité au Service.
 
 SECTION II
@@ -778,6 +938,11 @@ Art. 46
 Compétences du Service en matière de LTr
 1
 Le Service est l'autorité chargée de l'exécution de la LTr Aet de ses ordonnances d'exécution.
+
+822.11
+
+L.emploi
+
 2
 
 A ce titre, il est en particulier habilité à exercer des tâches de contrôle, de conseil et d'information, notamment dans les
@@ -789,21 +954,14 @@ domaines suivants :
 allaitent, ainsi qu'aux travailleurs ayant des responsabilités familiales;
 – règlement d'entreprise.
 3
-
 Il peut prescrire toutes les mesures de protection de la santé dont l'expérience a démontré la nécessité, que l'état de la
 technique permet d'appliquer et qui sont adaptées aux conditions d'exploitation de l'entreprise.
-
-Protection des travailleurs
-
-822.11
-
 Art. 47
 Jours fériés 4
 1
 Les jours fériés assimilés aux dimanches au sens de la LTr Asont : le Nouvel-An, le 2 janvier, le Vendredi-Saint, le lundi
 de Pâques, l'Ascension, le lundi de Pentecôte, le 1er août, le lundi du Jeûne fédéral et Noël.
 2
-
 Les conventions collectives de travail et les contrats-types de travail peuvent introduire des jours de congé
 supplémentaires aux jours fériés susmentionnés."
 Art. 48 6
@@ -817,7 +975,6 @@ Toute construction, transformation ou agrandissement d'une entreprise industriel
 assimilée au sens de la LTr Adoit faire l'objet d'une approbation préalable des plans selon la procédure prévue par
 l'ordonnance 4 relative à la LTr B.
 2
-
 Les autres entreprises occupant au moins un travailleur ont la possibilité de faire examiner leurs plans auprès du Service
 afin de s'assurer de leur conformité.
 Art. 50
@@ -828,7 +985,6 @@ A
 lorsque la construction, la transformation ou l'agrandissement est conforme aux prescriptions fédérales et cantonales. La
 demande d'autorisation d'exploiter lui est adressée par l'intermédiaire de l'employeur.
 2
-
 Il peut, à la demande d'une commune ou s'il l'estime nécessaire en vertu des circonstances, délivrer une attestation de
 conformité des locaux aux autres entreprises occupant au moins un travailleur.
 
@@ -844,7 +1000,6 @@ de travail (art. 81 et ss LAA du 20 mars 1981 Aet ses ordonnances d'exécution B
 médecins du travail et autres spécialistes de la sécurité au travail, à moins qu'un autre organe d'exécution au sens des
 articles 48 et ss de l'ordonnance sur la prévention des accidents (ci-après : OPA) Cne soit compétent.
 2
-
 Il peut prescrire toutes les mesures de prévention des accidents professionnels dont l'expérience a démontré la nécessité,
 que l'état de la technique permet d'appliquer et qui sont adaptées aux conditions données.
 
@@ -857,7 +1012,6 @@ Compétences du Service en matière de LSIT
 1
 Le Service participe à l'exécution de la LSIT Aet de son ordonnance d'exécution B.
 2
-
 A ce titre, il veille à ce que les employeurs utilisent des installations et appareils techniques répondant aux normes de
 sécurité.
 
@@ -871,14 +1025,16 @@ Mesures de contrainte administrative
 Dans le cadre des activités qui lui incombent en vertu des articles 46 et 51 de la présente loi, le Service est l'autorité
 compétente en matière de mesures de contrainte administrative au sens des articles 52 LTr Aet 86 LAA B.
 2
-
 Le Département est seul compétent pour ordonner la fermeture d'une entreprise pour une période déterminée en
 application des articles 52, alinéa 2 LTr et 86, alinéa 2 LAA.
 3
-
 Les autorités mentionnées aux alinéas précédents peuvent requérir l'intervention de la police.
 
+Protection des travailleurs
+
 SECTION VI
+
+822.11
 
 COORDINATION ET COLLABORATION
 
@@ -890,15 +1046,10 @@ les prescriptions de police relevant de la compétence d'autres départements, i
 art. 104 OPA B) et peut solliciter leur intervention dans l'exercice de ses tâches. Est en particulier réservée la loi vaudoise
 sur l'aménagement du territoire et les constructions (LATC) Cet son règlement d'application (RATC) D.
 2
-
 Dans le cadre de ses compétences d'exécution, le Service collabore avec la Commission Fédérale de Coordination pour la
 Sécurité au Travail (CFST), le seco et la Caisse nationale suisse d'assurance en cas d'accidents (suva) et peut solliciter la
 coopération de toute autre institution reconnue dans le domaine de la protection de la santé, de la sécurité des travailleurs et
 de la médecine du travail.
-
-822.11
-
-L.emploi
 
 SECTION VII
 
@@ -910,16 +1061,13 @@ Principe
 Tout employeur qui occupe et loge du personnel doit mettre à sa disposition des locaux qui répondent aux exigences
 légales et réglementaires notamment en matière d'hygiène, de salubrité, de sécurité, de police du feu et des constructions.
 2
-
 Le règlement Aprécise différentes normes à respecter en la matière.
-
 Art. 56
 Autorisation
 1
 Tout aménagement, construction ou transformation de locaux pour loger du personnel par les employeurs doit faire l'objet
 d'une autorisation du Service.
 2
-
 Le Service est compétent pour approuver les plans des constructions servant au logement du personnel par les
 employeurs, après consultation du service en charge de l'économie, du logement et du tourisme. Il requiert le préavis du
 Laboratoire cantonal pour les cantines et réfectoires soumis à patente pour les aspects liés à l'hygiène.
@@ -938,7 +1086,6 @@ Compétences du Service en matière de travail à domicile
 1
 Le Service est l'autorité cantonale d'exécution de la LTrD Aet de son ordonnance d'exécution B.
 2
-
 Il est en outre l'autorité compétente chargée d'exécuter les activités qui lui sont dévolues en vertu de l'arrêté fédéral
 tendant à encourager le travail à domicile Cet de son ordonnance d'exécution D.
 
@@ -953,7 +1100,6 @@ Compétences du Service en matière d'OTR1 et 2
 Le Service est l'autorité cantonale compétente pour contrôler l'exécution des ordonnances relatives à la durée du travail et
 du repos des conducteurs professionnels de véhicules automobiles (OTR1 Aet OTR2 B) dans les entreprises.
 2
-
 La loi vaudoise sur la circulation routière (LVCR) Cet son règlement d'application (RLVCR) Dsont réservés.
 
 ... 6
@@ -988,6 +1134,11 @@ vigueur et la durée de validité;
 c. prononcer les modifications des clauses étendues et l'extension de nouvelles clauses;
 d. proroger, remettre en vigueur ou abroger les décisions d'extension;
 e. publier la décision dans la feuille officielle du canton.
+
+822.11
+
+L.emploi
+
 2
 
 Pour le surplus, le Service est l'autorité compétente afin d'appliquer la procédure fixée par la LECCT A, y compris les
@@ -998,14 +1149,8 @@ Institution de contrats-types de travail
 Le Conseil d'Etat est l'autorité compétente pour instituer, modifier ou abroger des contrats-types de travail, ainsi que pour
 publier la décision dans la feuille officielle du canton.
 2
-
 Pour le surplus, le Service est l'autorité compétente afin d'appliquer la procédure fixée par les articles 359 et ss CO A.
-
-Protection des travailleurs
 3
-
-822.11
-
 Le Service veille aussi à effectuer des contrôles visant au respect des conditions des contrats-types de travail.
 
 TITRE IV
@@ -1020,18 +1165,13 @@ Art. 64
 Compétences du Service en matière de LEtr 6
 1
 Le Service est l'autorité du marché du travail au sens de la LEtr A. A ce titre, il est notamment compétent pour :
-a.
-b.
-c.
-
-préaviser ou décider, après examen des demandes déposées par les entreprises ou les travailleurs étrangers,
-de l'octroi d'une autorisation d'exercer une activité lucrative salariée ou indépendante, ainsi que des
-changements d'emploi ou de canton ;
-contrôler la conformité des conditions d'emploi prévues dans les contrats de travail présentés à l'appui des
+a. préaviser ou décider, après examen des demandes déposées par les entreprises ou les travailleurs étrangers, de
+l'octroi d'une autorisation d'exercer une activité lucrative salariée ou indépendante, ainsi que des changements
+d'emploi ou de canton ;
+b. contrôler la conformité des conditions d'emploi prévues dans les contrats de travail présentés à l'appui des
 demandes, au regard des normes des conventions collectives de travail, des contrats-types de travail et des
 usages professionnels et locaux, ainsi que du principe de la priorité de la main-d'oeuvre résidente ;
-décider si une activité doit être considérée comme lucrative.
-
+c. décider si une activité doit être considérée comme lucrative.
 Art. 65
 Compétences du Service en matière d'OLCP
 1
@@ -1039,19 +1179,16 @@ Le Service participe à l'exécution de l'ordonnance sur l'introduction progress
 la Confédération suisse et la Communauté européenne et ses Etats membres, ainsi que les Etats membres de l'Association
 européenne de libre-échange (OLCP) A. A ce titre, il est compétent pour :
 a. examiner les demandes d'autorisation de plus de 90 jours formées par les prestataires de services. A cet effet, il
-vérifie leur conformité au regard des principes de priorité indigène et de respect des usages professionnels et
-locaux et rend les décisions nécessaires;
-b. appliquer les mesures transitoires prévues aux citoyens de l'Union européenne qui souhaitent l'autorisation
-d'exercer une activité lucrative dans le canton;
+vérifie leur conformité au regard des principes de priorité indigène et de respect des usages professionnels et locaux
+et rend les décisions nécessaires;
+b. appliquer les mesures transitoires prévues aux citoyens de l'Union européenne qui souhaitent l'autorisation d'exercer
+une activité lucrative dans le canton;
 c. recevoir et traiter les annonces de prise d'une activité limitée à trois mois par année civile.
-Art. 66
-Base de données informatique
-1
-Le Service crée et exploite une base de données pour le recensement et le traitement des demandes qui lui sont transmises
-comme objet de sa compétence par les employeurs, les indépendants et les travailleurs étrangers, visant à l'octroi d'une
-autorisation d'exercer une activité lucrative salariée ou indépendante.
+Art. 66 9
 
 Chapitre II
+
+…
 
 Mesures d'accompagnement
 
@@ -1065,7 +1202,6 @@ Commission tripartite cantonale
 1
 Il est constitué une commission tripartite cantonale au sens de l'article 360b, alinéa 1 CO A.
 2
-
 Le Conseil d'Etat détermine dans un règlement Bla composition, les attributions et les modalités de fonctionnement de la
 commission tripartite cantonale.
 Art. 69
@@ -1082,13 +1218,10 @@ Travail détaché
 1
 Le Service est l'autorité compétente au sens de l'article 7, alinéa 1, lettre d) LDET A.
 2
-
 Il est compétent pour recevoir les annonces de travail détaché et transmet les documents et renseignements y relatifs aux
 commissions paritaires instituées ou aux partenaires sociaux parties à une convention collective de travail étendue.
 
-822.11
-
-L.emploi
+Protection des travailleurs
 
 TITRE V
 
@@ -1098,26 +1231,25 @@ Chapitre I
 
 ... 6
 
+822.11
+
 Art. 72
+Organe de contrôle 6
 1
 …
 2
-
-Organe de contrôle 6
-
 Le Service est l'organe de contrôle cantonal compétent au sens de la LTN A.
-
 3
-
 …
-
 Art. 73 6
 
 …
 
-Art. 74 6
+6
 
 …
+
+Art. 74
 
 ... 6
 
@@ -1130,14 +1262,10 @@ Les contrôles sont exécutés conformément à la LTN A.
 2
 
 …
-
-3
-
 …
-
 4
-
 Si les spécificités du cas le requièrent, il peut être fait appel aux services d'experts extérieurs.
+3
 
 Art. 76 6
 
@@ -1160,17 +1288,12 @@ Emoluments 6
 Les émoluments prévus par la LTN Aet son ordonnance d'application B, y compris les honoraires d'experts extérieurs, sont
 mis à la charge des personnes physiques ou morales contrevenantes par voie de décision.
 2
-
 …
-
 Art. 80
+Obligation des autorités administratives et judiciaires 6
 1
 …
-
-Obligation des autorités administratives et judiciaires 6
-
 2
-
 Les autorités administratives ou judiciaires, qui prononcent les sanctions ou mesures administratives selon les dispositions
 applicables au domaine concerné, informent le Service de leurs décisions et jugements entrés en force.
 
@@ -1184,18 +1307,17 @@ Collaboration 6
 Le Conseil d'Etat collabore avec les partenaires sociaux ou d'autres organismes souhaitant contribuer à un meilleur
 équilibre et un meilleur contrôle du marché du travail. Il peut conclure des conventions avec eux.
 2
-
 La convention détermine notamment le champ d'application des contrôles et les compétences des parties signataires, ainsi
 que le mode de financement. Elle prévoit la création d'une commission de surveillance, ainsi que les tâches qui lui sont
 attribuées.
 3
-
 …
+
+PROCÉDURE 9
 
 TITRE VI
 Art. 82 7
 
-DÉCISIONS, OPPOSITIONS ET RECOURS
 …
 
 Art. 83
@@ -1203,30 +1325,31 @@ Procédure en matière d'assurances sociales 2, 5, 7
 1
 Les décisions rendues par les ORP en application de la LACI Apeuvent faire l'objet d'une opposition auprès du Service.
 2
-
 Les décisions rendues par le Service en application de la LAA Bpeuvent faire l'objet d'une opposition.
 
-Protection des travailleurs
-
 822.11
+
+L.emploi
 
 3
 
 …
 
+Art. 83a
+Réclamations 9
+1
+Les décisions rendues en application du titre II, chapitre IIa de la présente loi peuvent faire l’objet d’une réclamation
+auprès du Service.
 Art. 84
 Recours administratifs 7
 1
 Les décisions rendues en application du titre II, chapitre 3, de la présente loi peuvent faire l'objet d'un recours auprès du
 Service.
 2
-
 Les décisions rendues en application du titre III, chapitre 1, article 46 de la loi peuvent faire l'objet d'un recours auprès du
 Département.
 3
-
 La loi sur la procédure administrative Aest applicable.
-
 Art. 85
 Recours externes 3, 6, 7
 1
@@ -1235,23 +1358,20 @@ LTrD D, de la LTN E, de la LEtr Fet des dispositions fédérales applicables en 
 (art. 67), à la procédure de recours auprès du Service en application du titre II, chapitre 3, ainsi qu'aux recours contre
 lesdites décisions.
 2
-
 …
 
 TITRE VII
 
 DISPOSITION PÉNALE
-
 Art. 86
-Disposition pénale 6
+Disposition pénale 6, 9
 1
-Les infractions aux dispositions de la présente loi relatives au RI (Revenu d'insertion - Insertion professionnelle) et au
-logement sont passibles d'une amende de vingt mille francs au plus. Elles sont réprimées conformément à la loi cantonale
-sur les contraventions (LContr) A.
+Les infractions aux dispositions de la présente loi relatives à l'APGM (assurance perte de gain maladie pour les
+bénéficiaires d'indemnités de chômage), au RI (Revenu d'insertion – Insertion professionnelle) et au logement sont
+passibles d'une amende de vingt mille francs au plus. Elles sont réprimées conformément à la loi sur les contraventions
+(LContr) A.
 2
-
 Demeurent réservées les sanctions prévues par les législations spécifiques.
-
 TITRE VIII
 
 DISPOSITION FINALE ET EXÉCUTION
@@ -1269,27 +1389,18 @@ Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publier
 lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 Entrée en vigeur : 01.01.2006
 
+en vigueur
+Etat au 01.01.2012
+
 Tableau des modifications ( LEmp )
 
 822.11
-
-en vigueur
-Etat au 01.01.2010
-
 Loi sur l'emploi (LEmp)
 du 05.07.2005
 EMPL :
 31.05.2005 am 812
 
-822.11-01
-
 (RA/FAO 05.08.2005)
-
-modif. en
-
-(RA/FAO 10.11.2006)
-
-(RA/FAO 23.12.2005)
 
 ev le 01.01.2006
 
@@ -1298,14 +1409,17 @@ ev le 01.01.2006
 31.05.2005 am 906 pm 1049 14.06.2005 am 1386 pm 1424 28.06.2005 am 1765,
 pm 1776
 
+(RA/FAO 23.12.2005)
 3ème débat :
 05.07.2005 am 2046
 
-ev le 01.01.2007
+822.11-01
 
-(RA/FAO 16.01.2007)
-
+modif. en
 bloc le 03.10.2006
+
+(RA/FAO 10.11.2006)
+
 EMPL :
 27.09.2006 am 4185
 
@@ -1318,83 +1432,117 @@ pm 4355
 
 Art.
 31
-32
 
 En vigueur le
 
 Etat
 Abrogation
+
+historique
+
 Abrogation
+
+historique
 
 Alinéa(s)
 1b
 
+32
+
 822.11-02
 
 modif. en
+bloc le 12.06.2007
 
 (RA/FAO 29.06.2007)
 
-historique
-historique
+ev le 01.01.2007
 
-ev le 01.01.2008
+ev le 31.12.2007
+
+(RA/FAO 16.01.2007)
 
 (RA/FAO 21.08.2007)
-
-bloc le 12.06.2007
 Actes liés
+
 Art.
-83
 83
 
 Alinéa(s)
 t
-3
-
-822.11-03
 
 En vigueur le
-
-modif. en
+01.01.2008
 
 Etat
 Modification
+
+historique
+
+83
+
+3
+
+01.01.2008
+
 Introduction
+
+historique
+
+modif. en
+bloc le 12.06.2007
 
 (RA/FAO 29.06.2007)
 
-historique
-historique
+822.11-03
+
+1er débat :
+EMPL :
+TOME Mai-juin 2007 Grand
+Législature 2002-2007,
+TOME Mai-juin 2007 Conseil Conseil 422
+d'Etat 558
 
 ev le 01.01.2008
 
-(RA/FAO 21.08.2007)
+2ème débat :
+TOME Mai-juin 2007 Grand
+Conseil 523
 
-bloc le 12.06.2007
+(RA/FAO 21.08.2007)
 Actes liés
+
+Les modiﬁcations 2 et 3 entrent en vigueur au 1er janvier 2008. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur diﬀérentes
+sont mentionnées.
 Art.
 85
 
 Alinéa(s)
 1
 
-822.11-04
-
 En vigueur le
-
-modif. en
 
 Etat
 Modification
 
 historique
 
+822.11-04
+
+modif. en
+bloc le 17.06.2007
+
 (RA/FAO 09.03.2007)
 
 ev le 01.09.2007
 
 (RA/FAO 21.08.2007)
+
+EMPL :
+06.02.2007 pm 8428
+
+1er débat :
+06.02.2007 pm 8428
 
 2ème débat :
 13.02.2007 am 8597
@@ -1404,285 +1552,743 @@ ev le 01.09.2007
 
 Actes liés
 
-bloc le 17.06.2007
-EMPL :
-06.02.2007 pm 8428
-
-1er débat :
-06.02.2007 pm 8428
-
 Cette modification résulte d' une initiative législative acceptée en votation le 17 juin 2007.
 Art.
+47
+
 Alinéa(s)
+
 En vigueur le
+
 Etat
 Modification
-47
 
 822.11-05
 
 modif. en
+bloc le 06.05.2008
 
 (RA/FAO 20.05.2008)
 
-historique
+EMPL :
+Législature 2007-2012,
+TOME 4 Conseil d'Etat 217
 
-ev le 01.01.2009
+1er débat :
+TOME 4 Grand Conseil 497
 
-(RA/FAO 12.09.2008)
+2ème débat :
+TOME 5 Grand Conseil 17
 
-bloc le 06.05.2008
-Actes liés
 Art.
 83
 
-Alinéa(s)
-3
-
-822.11-06
-
 En vigueur le
-
-modif. en
+01.01.2009
 
 Etat
 Abrogation
 
-(RA/FAO 15.07.2008)
+Alinéa(s)
+3
 
 historique
 
-ev le 01.11.2008
+ev le 31.12.2008
 
-(RA/FAO 31.10.2008)
-
-bloc le 01.07.2008
+(RA/FAO 12.09.2008)
 Actes liés
+
+historique
+
+822.11-06
+
+modif. en
+bloc le 01.07.2008
+
+(RA/FAO 15.07.2008)
+
+EMPL :
+Législature 2007-2012,
+TOME 5 Conseil d'Etat 152
+
+1er débat :
+TOME 5 Grand Conseil 559
+
+2ème débat :
+TOME 5 Grand Conseil 671
+
 Art.
 T1, C3
-T2, C3
-
-Alinéa(s)
 
 En vigueur le
 
 Etat
 Introduction
-Modification
 
 historique
+
+T2, C3
+
+Modification
+
 historique
 
 T2, C3, S2,
 Ss5
 T3, C1, S10
+
+Abrogation
+
+historique
+
+Abrogation
+
+historique
+
 T4, C1
+
+Modification
+
+historique
+
 T5
+
+Modification
+
+historique
+
 T5, C1
+
+Abrogation
+
+historique
+
 T5, C2
+
+Abrogation
+
+historique
+
 T5, C3
+
+Abrogation
+
+historique
+
 T5bis
+
+Introduction
+
+historique
+
+Alinéa(s)
+
+ev le 01.11.2008
+
+(RA/FAO 31.10.2008)
+
+Actes liés
+
 1
-2
-2
-2
-7
-7a
-13
-23a
-23b
-24
-33
-48
-60
-64
-72
-72
-73
-74
-75
-75
-76
-77
-78
-79
-79
-80
-80
-81
-81
-85
-86
 
 2f
+
+Modification
+
+historique
+
+2
+
 1
+
+Modification
+
+historique
+
+2
+
 2b
+
+Abrogation
+
+historique
+
+2
+
 3
+
+Introduction
+
+historique
+
+7
+
 1f
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+23a
+
+Introduction
+
+historique
+
+23b
+
+Introduction
+
+historique
+
+Introduction
+
+historique
+
+33
+
+Abrogation
+
+historique
+
+48
+
+Abrogation
+
+historique
+
+60
+
+Abrogation
+
+historique
+
+7a
+13
+
+24
+
 2 d,3 b
 
 2
 
+64
+
 1 a,c
+
+Modification
+
+historique
+
+72
+
 t,2
+
+Modification
+
+historique
+
+72
+
 1,3
 
-1
-2-3
+Abrogation
+
+historique
+
+73
+
+Abrogation
+
+historique
+
+74
+
+Abrogation
+
+historique
+
+75
 
 1
-2
+
+Modification
+
+historique
+
+75
+
+2-3
+
+Abrogation
+
+historique
+
+76
+
+Abrogation
+
+historique
+
+77
+
+Abrogation
+
+historique
+
+78
+
+Abrogation
+
+historique
+
+79
+
 1
+
+Modification
+
+historique
+
+79
+
 2
+
+Abrogation
+
+historique
+
+80
+
+1
+
+Abrogation
+
+historique
+
+80
+
+2
+
+Modification
+
+historique
+
+81
+
 1-2
+
+Modification
+
+historique
+
+81
+
 3
+
+Abrogation
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+85
+86
+
 1
 
 822.11-07
 
 modif. en
+bloc le 28.10.2008
 
-Abrogation
+EMPL :
+Législature 2007-2012,
+TOME 6 Conseil d'Etat 368
 
-historique
-
-Abrogation
-Modification
-Modification
-Abrogation
-Abrogation
-Abrogation
-Introduction
-Modification
-Modification
-Abrogation
-Introduction
-Modification
-Introduction
-Modification
-Introduction
-Introduction
-Introduction
-Abrogation
-Abrogation
-Abrogation
-Modification
-Modification
-Abrogation
-Abrogation
-Abrogation
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-Abrogation
-Abrogation
-Modification
-Modification
-Abrogation
-Modification
-Modification
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
+1er débat :
+2ème débat :
+TOME 6 Grand Conseil 356, TOME 6 Grand Conseil 499
+414
 
 (RA/FAO 11.11.2008)
 
 ev le 01.01.2009
 
 (RA/FAO 30.12.2008)
-
-bloc le 28.10.2008
 Actes liés
+
+Les modiﬁcations 5 et 7 entrent en vigueur au 1er janvier 2009. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur diﬀérentes
+sont mentionnées.
 Art.
 82
-83
-84
-85
-85
 
 Alinéa(s)
 
-En vigueur le
+83
 
 1-2
+
+84
+85
+
 1
+
+En vigueur le
+
+Etat
+Abrogation
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+85
+
 2
 
 822.11-08
 
-modif. en
+Abrogation
 
-Etat
-Abrogation
-Modification
-Modification
-Modification
-Abrogation
+modif. en
+bloc le 09.12.2009
 
 (RA/FAO 25/29.12.2009)
 
-historique
-historique
-historique
-historique
 historique
 
 ev le 01.01.2010
 
 (RA/FAO 19.02.2010)
-
-bloc le 09.12.2009
 Actes liés
+
 Art.
 23c
 
 Alinéa(s)
+
+822.11-09
+Art.
+T2a, C2a
 
 En vigueur le
 
 Etat
 Introduction
 
+modif. diff. le 01.11.2011 (RA/FAO 15.11.2011)
+Alinéa(s)
+
+En vigueur le
+01.04.2012
+
 historique
+
+ev le 01.01.2012
+
+(RA/FAO 17.01.2012)
+
+Etat
+Introduction
+
+historique
+
+T2, C3, S2,
+Ss6
+T2, C3, S5
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
+T6
+
+Modification
+
+historique
+
+1
+
+1 bbis
+
+01.04.2012
+
+Introduction
+
+historique
+
+2
+
+2
+
+01.04.2012
+
+Modification
+
+historique
+
+7a
+
+1,2
+
+01.04.2012
+
+Modification
+
+historique
+
+19a
+
+01.04.2012
+
+Introduction
+
+historique
+
+19b
+
+01.04.2012
+
+Introduction
+
+historique
+
+19c
+
+01.04.2012
+
+Introduction
+
+historique
+
+19d
+
+01.04.2012
+
+Introduction
+
+historique
+
+19e
+
+01.04.2012
+
+Introduction
+
+historique
+
+19g
+
+01.04.2012
+
+Introduction
+
+historique
+
+19h
+
+01.04.2012
+
+Introduction
+
+historique
+
+19i
+
+01.04.2012
+
+Introduction
+
+historique
+
+19j
+
+01.04.2012
+
+Introduction
+
+historique
+
+19k
+
+01.04.2012
+
+Introduction
+
+historique
+
+19l
+
+01.04.2012
+
+Introduction
+
+historique
+
+19m
+
+01.04.2012
+
+Introduction
+
+historique
+
+19n
+
+01.04.2012
+
+Introduction
+
+historique
+
+19o
+
+01.04.2012
+
+Introduction
+
+historique
+
+19p
+
+01.04.2012
+
+Introduction
+
+historique
+
+19q
+
+01.04.2012
+
+Introduction
+
+historique
+
+19r
+
+01.04.2012
+
+Introduction
+
+historique
+
+19s
+
+01.04.2012
+
+Introduction
+
+historique
+
+26
+
+1f
+
+Modification
+
+historique
+
+26
+
+1e
+
+Abrogation
+
+historique
+
+34
+
+1,2 c-f
+
+Abrogation
+
+historique
+
+34
+
+2h
+
+Introduction
+
+historique
+
+34
+
+2 a,b,g,3
+
+Modification
+
+historique
+
+Abrogation
+
+historique
+
+Modification
+
+historique
+
+39a
+
+Introduction
+
+historique
+
+66
+
+Abrogation
+
+historique
+
+83a
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+35
+36
+
+86
+
+1
+
+1
 
 Tableau des commentaires (LEmp)
 
@@ -1694,6 +2300,7 @@ lien vers acte en vigueur
 
 Loi sur l'emploi (LEmp)
 du 05.07.2005
+
 Préambule
 Comm. A : Loi fédérale du 06.10.1989 sur le service de l'emploi et la location de services (RS 823.11)
 Comm. B : Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
@@ -1721,13 +2328,13 @@ Comm. O : Accord du 21.06.1999 entre la Confédération suisse, d’une part, et
 européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes (RS
 0.142.112.681)
 Comm. P : Convention du 04.01.1960 instituant l’Association européenne de Libre-Echange (RS 0.632.31)
-Comm. Q : Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
+Comm. Q : Constitution du Canton de Vaud du 14.04.2003 (RSV 101.01)
 
 Art. 2
 
 lien vers article
 
-Comm. A : Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
+Comm. A : Loi du 02.12.2003 sur l'action sociale vaudoise (RSV 850.051)
 
 Art. 7a
 
@@ -1775,13 +2382,13 @@ lien vers article
 
 Comm. A : Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
 d’insolvabilité (RS 837.0)
-Comm. B : Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
+Comm. B : Loi du 02.12.2003 sur l'action sociale vaudoise (RSV 850.051)
 
 Art. 14
 
 lien vers article
 
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
 Comm. B : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
 
 Art. 15
@@ -1797,7 +2404,7 @@ lien vers article
 
 Comm. A : Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
 d’insolvabilité (RS 837.0)
-Comm. B : Loi du 20.09.2005 sur les finances ( RSV 610.11)
+Comm. B : Loi du 20.09.2005 sur les finances (RSV 610.11)
 
 Art. 17
 
@@ -1814,59 +2421,12 @@ lien vers article
 Comm. A : Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
 d’insolvabilité (RS 837.0)
 
-Art. 23a
-
-lien vers article
-
-Comm. A : Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
-d’insolvabilité (RS 837.0)
-
-Art. 23b
-
-lien vers article
-
-Comm. A : Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
-
 Art. 24
 
 lien vers article
 
-Comm. A : Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
-d’insolvabilité (RS 837.0)
-
-Art. 25
-
-lien vers article
-
-Comm. A : Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
-d’insolvabilité (RS 837.0)
-Comm. B : Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
-Comm. C : Règlement du 07.12.2005 d'application de la loi du 05.07.2005 sur l'emploi ( RSV 822.11.1)
-
-Art. 27
-
-lien vers article
-
-Comm. A : Règlement du 07.12.2005 d'application de la loi du 05.07.2005 sur l'emploi ( RSV 822.11.1)
-
-Art. 29
-
-lien vers article
-
-Comm. A : Règlement du 07.12.2005 d'application de la loi du 05.07.2005 sur l'emploi ( RSV 822.11.1)
-
-Art. 34
-
-lien vers article
-
-Comm. A : Règlement du 07.12.2005 d'application de la loi du 05.07.2005 sur l'emploi ( RSV 822.11.1)
-
-Art. 36
-
-lien vers article
-
-Comm. A : Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
-Comm. B : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+Comm. A : Loi fédérale du 25.06.1982 sur l'assurance-chômage obligatoire et l'indemnité en cas
+d'insolvabilité (RS 837.0)
 
 Art. 40
 
@@ -1950,9 +2510,9 @@ lien vers article
 Comm. A : Loi fédérale du 13.03.1964 sur le travail dans l’industrie, l’artisanat et le commerce (RS 822.11)
 Comm. B : Ordonnance du 19.12.1983 sur la prévention des accidents et des maladies professionnelles
 (RS 832.30)
-Comm. C : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
+Comm. C : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
 Comm. D : Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire
-et les constructions ( RSV 700.11.1)
+et les constructions (RSV 700.11.1)
 
 Art. 55
 
@@ -1975,11 +2535,10 @@ lien vers article
 
 Comm. A : Ordonnance du 19.06.1995 sur la durée du travail et du repos des conducteurs professionnels
 de véhicules automobiles (RS 822.221)
-
 Comm. B : Ordonnance du 06.05.1981 sur la durée du travail et du repos des conducteurs professionnels
 de véhicules légers aﬀectés au transport de personnes et de voitures de tourisme lourdes (RS
 822.222)
-Comm. C : Loi du 25.11.1974 sur la circulation routière ( RSV 741.01)
+Comm. C : Loi du 25.11.1974 sur la circulation routière (RSV 741.01)
 Comm. D : Règlement du 02.11.1977 d'application de la loi vaudoise sur la circulation routière ( RSV
 741.01.1)
 
@@ -2079,6 +2638,20 @@ Comm. A : Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et
 d’insolvabilité (RS 837.0)
 Comm. B : Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
 
+Art. 83
+
+lien vers article
+
+Comm. A : Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
+d’insolvabilité (RS 837.0)
+Comm. B : Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
+
+Art. 84
+
+lien vers article
+
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
+
 Art. 84
 
 lien vers article
@@ -2097,8 +2670,20 @@ Comm. E : Loi fédérale du 17.06.2005 concernant des mesures en matière de lut
 noir (RS 822.41)
 Comm. F : Loi fédérale du 16.12.2005 sur les étrangers (RS 142.20)
 
+Art. 85
+
+lien vers article
+
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
+Comm. B : Loi fédérale du 06.10.1989 sur le service de l'emploi et la location de services (RS 823.11)
+Comm. C : Loi fédérale du 13.03.1964 sur le travail dans l'industrie, l'artisanat et le commerce (RS 822.11)
+Comm. D : Loi fédérale du 20.03.1981 sur le travail à domicile (RS 822.31)
+Comm. E : Loi fédérale du 17.06.2005 concernant des mesures en matière de lutte contre le travail au
+noir (RS 822.41)
+Comm. F : Loi fédérale du 16.12.2005 sur les étrangers (RS 142.20)
+
 Art. 86
 
 lien vers article
 
-Comm. A : Loi du 19.05.2009 sur les contraventions ( RSV 312.11)
+Comm. A : Loi du 19.05.2009 sur les contraventions (RSV 312.11)
