@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "750.11"
 title: "Verordnung zum Energiegesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/7173/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/7179/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1990"
 format: "pdf"
 ---
@@ -13,12 +13,12 @@ format: "pdf"
 
 Verordnung
 zum Energiegesetz
-(Energieverordnung)
-vom 18. Dezember 2001 (Stand 1. Januar 2008)
+(Energieverordnung; kEnV)
+vom 18. Dezember 2001 (Stand 1. Januar 2012)
 
-Der Regierungsrat des Kantons Appenzell A.Rh.,
+Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 24 des Energiegesetzes vom 24. September 20011),
-verordnet:
+beschliesst:
 
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 1
@@ -31,106 +31,167 @@ Stand der Technik
 Soweit nichts anderes bestimmt ist, gelten als Stand der Technik:
 
 a)
+b) *
+c) *
+
+d) *
+e) *
+f) *
+g) *
+h) *
+i) *
 
 Norm SIA 180 «Wärme- und Feuchteschutz im Hochbau», Ausgabe
 1999;
-b) * Norm SIA 380/1 «Thermische Energie im Hochbau», Ausgabe 2007;
-c) * Norm SIA 416/1 «Kennzahlen für die Gebäudetechnik - Bauteilabmessungen, Bezugsgrössen und Kennzahlen für Bauphysik, Energie- und
+Norm SIA 380/1 «Thermische Energie im Hochbau», Ausgabe 2009;
+Norm SIA 416/1 «Kennzahlen für die Gebäudetechnik - Bauteilabmessungen, Bezugsgrössen und Kennzahlen für Bauphysik, Energie- und
 Gebäudetechnik», Ausgabe 2007;
-d) * Norm SIA 382/1 «Lüftungs- und Klimaanlagen – Allgemeine Grundlagen und Anforderungen», Ausgabe 2007;
-e)
-Norm SIA 384/1 «Zentralheizungen», Ausgabe 1991;
-f) * Norm SIA 384/201 «Heizungsanlagen in Gebäuden - Verfahren zur
+Norm SIA 382/1 «Lüftungs- und Klimaanlagen – Allgemeine Grundlagen und Anforderungen», Ausgabe 2007;
+Norm SIA 384/1 «Zentralheizungen», Ausgabe 2009;
+Norm SIA 384/201 «Heizungsanlagen in Gebäuden - Verfahren zur
 Berechnung der Norm-Heizlast», Ausgabe 2003;
-g) * Merkblatt SIA 2024 «Standard-Nutzungsbedingungen für Energie- und
+Merkblatt SIA 2024 «Standard-Nutzungsbedingungen für Energie- und
 Gebäudetechnik», Ausgabe 2006;
-h)
-EnFK Empfehlung Nr. 5 «Gewächshäuser», Ausgabe Januar 1993.
+EnFK Vollzugshilfe EN-7 «Beheizte Gewächshäuser», Ausgabe 2003;
+EnFK Vollzugshilfe EN-8 «Beheizte Traglufthallen», Ausgabe 2007;
 
 1)
 
-kant. EnG (bGS 750.1)
-
-762
+kEnG (bGS 750.1)
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 762
 
 1
 
 750.11
-Art. 2
+j) *
+k) *
 
 Ausserrhodische Gesetzessammlung
+
+Norm SIA 380/4 «Elektrische Energie im Hochbau», Ausgabe 2006;
+Merkblatt SIA 2028 «Klimadaten für Bauphysik, Energie- und Gebäudetechnik», Ausgabe 2008.
+
+Art. 2
 
 Begriffe
 
 1
 
-Die Begriffsdefinitionen von Art. 1 Energieverordnung 1) sowie von Ziff. 1
-(«Verständigung») der SIA-Norm 380/12) gelten analog.
+Die Begriffsdefinitionen von Art. 1 Energieverordnung1) sowie von Ziff. 1
+(«Verständigung») der SIA-Norm 380/1 «Thermische Energie im Hochbau»,
+Ausgabe 2009, gelten analog. *
 2
 
 Darüber hinaus bedeuten:
 
 a)
 
-b)
-
-c)
-
-d)
-
-e)
-
-f)
-
-g)
-
 Bauten/Gebäude: Im Erdboden eingelassene oder darauf stehende,
 künstlich geschaffene, auf Dauer angelegte bauliche Einrichtungen,
 die einen Raum zum Schutze von Menschen und Sachen gegen äussere, namentlich atmosphärische Einflüsse mehr oder weniger vollständig abschliessen. Darunter fallen auch Fahrnisbauten, sofern sie
-über einen längeren Zeitraum
-ortsfest verwendet werden.
+über einen längeren Zeitraum ortsfest verwendet werden.
+b)
 Einem Neubau gleichzustellende Umbauten und Anbauten: Darunter
 fallen insbesondere Auskernungen von Gebäuden und dergleichen sowie das Anfügen von Gebäuden an bestehende Gebäude.
+c)
 Anlagen: Künstlich geschaffene und auf Dauer angelegte Einrichtungen, die in fester Beziehung zum Erdboden stehen und keine Baute
 darstellen.
+d)
 Ausstattungen und Ausrüstungen (Haustechnik): Energierelevante Installationen, die in Zusammenhang mit einer Baute oder Anlage stehen.
+e)
 Energierelevante Umbauten: Ein energierelevanter Umbau liegt vor,
 wenn bauliche Änderungen am Wärmedämmperimeter vorgenommen
 werden. Oberflächenauffrischungs- oder Reparaturarbeiten sind ausgenommen.
+f)
 Energierelevante Umnutzungen: Eine energierelevante Umnutzung
 liegt vor, wenn durch sie die Temperaturdifferenz aufgrund der Standardnutzung verändert wird.
-Probelauf von geringer Dauer3): Als Probelauf von geringer Dauer gilt
+g) * Probelauf von geringer Dauer: Als Probelauf von geringer Dauer gilt
 ein Zeitraum von höchstens 50 Stunden pro Jahr.
 
-2. Abschnitt: Private Kontrolle4)
-Art. 3 *
 1)
-
-…
-
-EnV (SR 730.01)
-Ausgabe 2001
-3)
-Vgl. Art. 16 Abs. 2 lit. b kant. EnG
-4)
-Art. 6 Abs. 3 kant. EnG
-2)
 
 2
 
-(2.)
+EnV (SR 730.01)
 
 Ausserrhodische Gesetzessammlung
+
+Art. 2a *
+1
+
+750.11
+
+Anwendungsbereich der Anforderungen
+
+Die Anforderungen nach dieser Verordnung gelten für:
+
+a)
+b)
+c)
+d)
+
+Neubauten, die beheizt, belüftet, gekühlt oder befeuchtet werden;
+Umbauten und Umnutzungen von bestehenden Bauten, die beheizt,
+belüftet, gekühlt oder befeuchtet werden;
+Neuinstallationen haustechnischer Anlagen zur Aufbereitung und Verteilung von Wärme, Kälte, Warmwasser und Raumluft;
+Erneuerung, Umbau oder Änderung haustechnischer Anlagen.
+
+2
+
+Einem Neubau gleichzustellende Umbauten und Anbauten gelten ausser in
+Bagatellfällen als Neubauten und haben die Anforderungen für Neubauten
+zu erfüllen.
+3
+
+Die Anforderungen nach dieser Verordnung gelten auch dann, wenn die
+Massnahmen baurechtlich nicht bewilligungspflichtig sind.
+4
+
+Die zuständige Behörde kann die Anforderungen in den Fällen von Abs. 1
+lit. b-d reduzieren, wenn dadurch ein öffentliches Interesse besser geschützt
+werden kann.
+Art. 2b *
+
+Nachweis
+
+1
+
+Die Bauenden haben nachzuweisen, dass die Anforderungen nach dieser
+Verordnung und nach Art. 10 Abs. 1 des Gesetzes erfüllt werden.
+2
+
+Kein Nachweis ist erforderlich:
+
+a)
+b)
+
+wenn das Amt für Umwelt bestätigt, dass der MINERGIE-Standard eingehalten wird;
+bei baurechtlich nicht bewilligungspflichtigen Massnahmen.
+
+2. Abschnitt: Private Kontrolle1)
+Art. 3 *
+
+…
 
 Art. 4 *
 
 …
 
-Art. 5
+1)
 
-Aufgaben; Nachkontrolle
+(2.)
+
+Art. 6 Abs. 3 kant. EnG
+
+3
 
 750.11
+Art. 5
+
+Ausserrhodische Gesetzessammlung
+
+Aufgaben; Nachkontrolle
 
 1
 
@@ -156,128 +217,171 @@ Art. 7 *
 …
 
 3. Abschnitt: Energiesparmassnahmen
-I. Anforderungen an den Wärme- und Kälteschutz sowie die
-Haustechnik von Bauten
-Art. 8
-1
+I. Wärme- und Kälteschutz von Bauten *
+Art. 8 *
+
+…
+
+Art. 9 *
+
+…
+
+Art. 10
+
+Winterlicher Wärmeschutz *
 
 (3.)
 
 (3.1.)
 
-Minergie
-
-Ein Minergielabel gilt als Nachweis im Sinne von Art. 8 kant. EnG.
-
-Art. 9
-
-Anwendungsbereich
-
 1
 
-Der Anwendungsbereich von Art. 10 Abs. 2 kant. EnG umfasst auch baurechtlich nicht bewilligungspflichtige Massnahmen. Ein Nachweis ist in diesen Fällen nicht erforderlich.
+Die Anforderungen an den winterlichen Wärmeschutz von Bauten richten
+sich nach der Norm SIA 380/1 «Thermische Energie im Hochbau», Ausgabe
+2009. Für Kühlräume, Gewächshäuser und Traglufthallen bleiben die Anforderungen nach Art. 12 und 13 vorbehalten. *
 2
 
-Die zuständige Behörde kann die Anforderungen in den Fällen von Art. 10
-Abs. 2 kant. EnG reduzieren, wenn dadurch ein öffentliches Interesse besser geschützt werden kann.
-
-3
-
-750.11
-Art. 10
+Der Nachweis eines ausreichenden winterlichen Wärmeschutzes erfolgt
+durch: *
+a) * Einzelbauteilnachweis (Einhaltung der Einzelanforderungen an die
+Wärmedämmung der einzelnen Teile der Gebäudehülle):
+1.
+für Neubauten und für neue Bauteile bei Umbauten und Umnutzungen gelten die Anforderungen gemäss Anhang 6a;
+4
 
 Ausserrhodische Gesetzessammlung
 
-Wärmeschutz von Gebäuden
-a) Anforderungen und Nachweis
+750.11
 
-1
+2.
 
-Die Anforderungen an den Wärmeschutz von Gebäuden richten sich – ausser bei Kühlräumen und Gewächshäusern – nach der Norm SIA 380/1
-«Thermische Energie in Hochbauten»1). *
-2
-
-Für den Nachweis sind die Daten der Klimastation St.Gallen (Notkersegg)
-zu verwenden.
+für alle vom Umbau oder von der Umnutzung betroffenen Bauteile gelten die Anforderungen gemäss Anhang 6b; oder
+b) * Systemnachweis (Einhaltung einer Systemanforderung in Form eines
+spezifischen Heizwärmebedarfs):
+1.
+Berechnung und Anforderungen gemäss Anhang 6c.
 3
 
-Der Systemnachweis umfasst alle Räume mit energierelevanten Umnutzungen und Umbauten. Nicht betroffene Räume können ebenfalls in den
-Systemnachweis einbezogen werden. Der Heizwärmebedarf darf den in früher erteilten Baubewilligungen direkt oder indirekt über Einzelanforderungen
-geforderten Grenzwert nicht überschreiten.
+Der Systemnachweis für Umbauten und Umnutzungen hat alle Räume zu
+umfassen, die Bauteile aufweisen, die vom Umbau oder von der Umnutzung
+betroffen sind. Die vom Umbau oder der Umnutzung nicht betroffenen Räume können in den Systemnachweis einbezogen werden. Der Heizwärmebedarf darf den in früher erteilten Baubewilligungen direkt oder indirekt über
+Einzelanforderungen geforderten Grenzwert nicht überschreiten. *
 4
 
-Die Einzelanforderungen gelten bei energierelevanten Umbauten und Umnutzungen für alle davon betroffenen Bauteile. Für neue Bauteile gelten die
-Einzelanforderungen für Neubauten.
+…*
+
+Art. 10a * Sommerlicher Wärmeschutz
+1
+
+Die Anforderungen an den sommerlichen Wärmeschutz von Bauten richten
+sich nach der Norm SIA 382/1 «Lüftungs- und Klimaanlagen - Allgemeine
+Grundlagen und Anforderungen», Ausgabe 2007.
+2
+
+Bei gekühlten Räumen oder bei Räumen, bei welchen eine Kühlung notwendig oder erwünscht ist, sind die Anforderungen an den Gesamtenergiedurchlassgrad (g-Wert), die Steuerung und die Windfestigkeit des Sonnenschutzes nachzuweisen.
+3
+
+Bei den übrigen Räumen sind die Anforderungen an den g-Wert des Sonnenschutzes nachzuweisen.
+Art. 10b * Klimadaten
+1
+
+Beim Systemnachweis sind die Daten der Klimastation St. Gallen nach
+dem Merkblatt SIA 2028 «Klimadaten für Bauphysik, Energie- und Gebäudetechnik», Ausgabe 2008, zu verwenden. Es gilt der für eine Jahresmitteltemperatur von 8.5 °C errechnete Grenzwert gemäss Anhang 6c. Pro Kelvin höherer oder tieferer Jahresmitteltemperatur der Klimastation ist der Grenzwert
+um 8 Prozent zu reduzieren bzw. zu erhöhen.
+2
+
+Beim Einzelbauteilnachweis wird auf eine Klimakorrektur der Grenzwerte
+bei den Einzelanforderungen verzichtet.
+
+5
+
+750.11
 Art. 11
 
-b) Befreiung/Erleichterungen
+Ausserrhodische Gesetzessammlung
+
+Erleichterungen und Befreiung von den Anforderungen *
 
 1
 
-Von den Anforderungen an den Wärmeschutz der Gebäudehülle sind befreit:
+Erleichterungen von den Anforderungen an den winterlichen Wärmeschutz
+nach Art. 10 können gewährt werden bei: *
 a)
-b)
-c)
-d)
 
 Bauten, die auf weniger als 10 °C aktiv beheizt werden, ausgenommen
 Kühlräume;
+b)
 Kühlräume, die nicht auf unter 8 °C aktiv gekühlt werden;
+c)
 Bauten, deren Baubewilligung auf maximal 3 Jahre befristet ist (provisorische Bauten);
-Umnutzungen, wenn damit keine Erhöhung oder Absenkung der
-Raumlufttemperaturen verbunden ist und somit keine höhere Temperaturdifferenz am Wärmedämmperimeter entsteht.
-
-Die Bauenden haben der zuständigen Behörde vor Baubeginn eine entsprechende Bestätigung einzureichen.
+d) * …
 2
 
-Bei regelmässig für die Heizsaison errichteten Bauten können auf ein begründetes Gesuch hin Abweichungen von den Anforderungen gewährt werden, wenn die Einhaltung unverhältnismässig wäre.
+Von den Anforderungen an den winterlichen Wärmeschutz nach Art. 10 befreit sind Umnutzungen, wenn damit keine Erhöhung oder Absenkung der
+Raumlufttemperaturen verbunden ist und somit keine höhere Temperaturdifferenz bei der thermischen Gebäudehülle entsteht. *
+3
 
-1)
-
-4
-
-Ausgabe 2007
-
-Ausserrhodische Gesetzessammlung
-
-Art. 12
-
-750.11
-
-c) Kühlräume
-
-1
-
-Bei Kühl- und Tiefkühlräumen, die auf weniger als 8 °C gekühlt werden,
-darf der mittlere Wärmezufluss durch die umschliessenden Bauteile 5 W/m²
-nicht überschreiten. Für die entsprechende Berechnung ist von der Auslegungstemperatur des Kühlraums einerseits und den folgenden Umgebungstemperaturen andererseits auszugehen:
+Von den Anforderungen an den sommerlichen Wärmeschutz nach Art. 10a
+sind befreit: *
 a)
 b)
 c)
 
-in beheizten Räumen:
+Bauten, deren Baubewilligung auf maximal 3 Jahre befristet ist (provisorische Bauten);
+Umnutzungen, wenn damit keine Räume geschaffen werden, deren
+Kühlung notwendig oder erwünscht ist;
+Vorhaben, für die mit einem dem Stand der Technik entsprechenden
+Rechenverfahren nachgewiesen wird, dass kein erhöhter Energieverbrauch auftreten wird.
+
+4
+
+Das Gesuch um Befreiung oder Erleichterung von den Anforderungen haben die Bauenden vor Baubeginn der zuständigen Behörde einzureichen.
+Das Gesuch ist zu begründen. *
+Art. 12
+
+Kühlräume *
+
+1
+
+Wird ein Raum auf unter 8 °C gekühlt, darf der mittlere Wärmezufluss
+durch die umschliessenden Bauteile pro Temperaturzone 5 W/m² nicht überschreiten. Für die Berechnung massgebend sind die Auslegungstemperatur
+des gekühlten Raums und die Umgebungstemperaturen. Als Umgebungstemperatur gilt gegen: *
+a) * beheizte Räume:
 Auslegungstemperatur für die Beheizung;
-gegen Aussenklima:
+b) * Aussenklima:
 20 °C;
-gegen Erdreich oder unbeheizte Räume:
+c) * Erdreich oder unbeheizte Räume:
 10 °C.
+
+6
+
+Ausserrhodische Gesetzessammlung
+
+750.11
 
 2
 
-Für Kühl- und Tiefkühlräume mit weniger als 30 m³ Nutzvolumen sind die
-Anforderungen auch erfüllt, wenn die umschliessenden Bauteile einen mittleren U-Wert von U ≤ 0,15 W/m²K einhalten.
+Die Anforderungen nach Abs. 1 gelten nicht für gekühlte Räume mit weniger als 30 m³ Nutzvolumen, deren umschliessende Bauteile einen mittleren
+U-Wert von höchstens 0.15 W/m²K einhalten. *
 Art. 13
 
-d) Gewächshäuser
+Gewächshäuser und beheizte Traglufthallen *
 
 1
 
 Für gewerbliche und landwirtschaftliche Gewächshäuser, in denen für die
-Aufzucht, Produktion oder Vermarktung von Pflanzen vorgegebene Wachstumsbedingungen aufrecht erhalten werden müssen, gelten die Anforderungen gemäss Empfehlung EnFK Nr. 5 «Gewächshäuser»1).
+Aufzucht, Produktion oder Vermarktung von Pflanzen vorgegebene Wachstumsbedingungen aufrecht erhalten werden müssen, gelten die Anforderungen gemäss der Empfehlung EN-7 «Beheizte Gewächshäuser» der EnFK,
+Ausgabe 2003. *
+2
+
+Für beheizte Traglufthallen gelten die Anforderungen gemäss der Empfehlung EN-8 «Beheizte Traglufthallen» der EnFK, Ausgabe 2007. *
+Ia. Haustechnische Anlagen *
 Art. 14
 
-Anforderungen an haustechnische Anlagen
-a) Wassererwärmer und Wärmespeicher
+(3.1a.)
+
+Wärmeerzeugung und –speicherung
+a) Wassererwärmer und Wärmespeicher *
 
 1
 
@@ -286,48 +390,86 @@ Bundesrecht keine energetischen Anforderungen bestehen, dürfen hinsichtlich all
 unterschreiten.
 2
 
-Wassererwärmer sind für eine Betriebstemperatur von maximal 60 °C auszulegen. Ausgenommen sind Wassererwärmer, deren Temperatur aus betrieblichen oder hygienischen Gründen höher sein muss.
+Wassererwärmer sind für eine Betriebstemperatur von maximal 60 °C auszulegen. Ausgenommen sind Wassererwärmer, deren Temperatur aus
+betrieblichen oder hygienischen Gründen höher sein muss.
+3
 
-1)
+Der Einbau einer direkt-elektrischen Erwärmung des Brauchwarmwassers
+in Wohnbauten ist zulässig, wenn: *
+a)
+b)
 
-Ausgabe Januar 1993
+das Brauchwarmwasser während der Heizperiode mit dem Wärmeerzeuger für die Raumheizung erwärmt oder vorgewärmt wird; oder
+das Brauchwarmwasser primär mit erneuerbarer Energie oder nicht
+anders nutzbarer Abwärme erwärmt wird.
 
-5
+Art. 14a * b) Wärmeerzeugung
+1
+
+Neu installierte mit fossilen Brennstoffen betriebene Heizkessel mit einer
+Absicherungstemperatur von weniger als 110 °C müssen die Kondenswärme ausnützen können.
+
+7
 
 750.11
-Art. 15
 
 Ausserrhodische Gesetzessammlung
 
-b) Wärmeverteilung und -abgabe
+2
+
+Davon ausgenommen ist der Anlagenersatz, soweit die Ausnutzung der
+Kondensationswärme technisch nicht möglich oder wirtschaftlich nicht tragbar ist.
+Art. 14b * c) Ortsfeste elektrische Widerstandsheizungen
+1
+
+Neuinstallationen ortsfester elektrischer Widerstandsheizungen können bewilligt werden als:
+a)
+b)
+c)
+
+Ersatz einer defekten ortsfesten elektrischen Widerstandsheizung
+ohne Wasserverteilsystem;
+Notheizungen bei Wärmepumpen für Aussentemperaturen unter der
+nach dem Stand der Technik massgebenden Auslegetemperatur;
+Notheizungen bei handbeschickten Holzheizungen bis zu einer Leistung von 50 Prozent des nach dem Stand der Technik berechneten
+Leistungsbedarfs.
+
+Art. 15
+
+Wärmeverteilung und -abgabe *
 
 1
 
 Die Vorlauftemperaturen für neue oder ersetzte Wärmeabgabesysteme
-dürfen bei der massgebenden Auslegetemperatur höchstens 50 °C betragen. Ausgenommen sind Hallenheizungen mittels Bandstrahler sowie Heizungssysteme für Gewächshäuser und Ähnliches, sofern diese nachgewiesenermassen eine höhere Vorlauftemperatur benötigen.
+dürfen bei der massgebenden Auslegetemperatur höchstens 50 °C, bei
+Fussbodenheizungen höchstens 35 °C betragen. Ausgenommen sind Hallenheizungen mittels Bandstrahler sowie Heizungssysteme für Gewächshäuser und Ähnliches, sofern diese eine höhere Vorlauftemperatur benötigen. *
 2
 
 Folgende neue oder im Rahmen eines Umbaus neu erstellte Installationen
 inklusive Armaturen und Pumpen sind durchgehend mindestens mit den
 Dämmstärken gemäss Anhang 2 gegen Wärmeverluste zu dämmen:
-a)
-b)
+a) * Verteilleitungen der Heizung in unbeheizten Räumen und im Freien;
+b) * Warmwasserleitungen in unbeheizten Räumen und im Freien, ausgenommen Stichleitungen ohne Begleitheizungen zu einzelnen Zapfstellen;
 c)
-d)
-
-Verteilleitungen der Heizung in unbeheizten Räumen;
-Warmwasserleitungen in unbeheizten Räumen, ausgenommen Stichleitungen ohne Begleitheizungen zu einzelnen Zapfstellen;
 Warmwasserleitungen von Zirkulationssystemen oder Warmwasserleitungen mit Begleitheizungen in beheizten Räumen;
+d)
 Warmwasserleitungen vom Speicher bis zum Verteiler (inkl. Verteiler).
-
 3
 
 In begründeten Fällen wie etwa bei Kreuzungen, Wand- und Deckendurchbrüchen, bei maximalen Vorlauftemperaturen von 30 °C und bei Armaturen,
 Pumpen etc. können die Dämmstärken reduziert werden. Die angegebenen
-Dämmstärken gelten für Betriebstemperaturen bis 90 °C, bei höheren Betriebstemperaturen sind die Dämmstärken angemessen zu erhöhen.
+Dämmstärken gelten für Betriebstemperaturen bis 90 °C, bei höheren
+Betriebstemperaturen sind die Dämmstärken angemessen zu erhöhen.
+
+8
+
+Ausserrhodische Gesetzessammlung
+
+750.11
+
 4
 
-Bei erdverlegten Leitungen dürfen die UR-Werte gemäss Anhang 3 nicht
+Bei erdverlegten Leitungen dürfen die U_R-Werte gemäss Anhang 3 nicht
 überschritten werden.
 5
 
@@ -337,32 +479,29 @@ Beim Ersatz des Wärmeerzeugers sind frei zugängliche Leitungen den Anforderung
 In beheizten Räumen sind Einrichtungen zu installieren, die es ermöglichen, die Raumlufttemperatur einzeln einzustellen und selbsttätig zu regeln.
 Ausgenommen sind Räume, die überwiegend mittels träger Flächenheizungen mit einer Vorlauftemperatur von höchstens 30 °C beheizt werden.
 Art. 16
-1
 
-c) Abwärmenutzung
+Abwärmenutzung *
+
+1
 
 Im Gebäude anfallende Abwärme, insbesondere jene aus Kälteerzeugung
 sowie aus gewerblichen und industriellen Prozessen, ist zu nutzen, soweit
 dies technisch und betrieblich möglich und wirtschaftlich tragbar ist.
-
-6
-
-Ausserrhodische Gesetzessammlung
-
 Art. 17
 
-750.11
-
-d) Lüftungstechnische Anlagen
+Lüftung und Klimatisierung
+a) Lüftungstechnische Anlagen *
 
 1
 
-Lüftungstechnische Anlagen mit Aussenluft und Fortluft sind mit einer Wärmerückgewinnung auszurüsten.
+Lüftungstechnische Anlagen mit Aussenluft und Fortluft sind mit einer Wärmerückgewinnung auszurüsten, die einen Temperatur-Änderungsgrad nach
+dem Stand der Technik aufweist. *
 2
 
-Mechanische Abluftanlagen von beheizten Räumen sind entweder mit einer kontrollierten Zuführung der Ersatzluft und einer Wärmerückgewinnung
-oder einer Nutzung der Wärme der Abluft auszurüsten, sofern der Abluftvolumenstrom mehr als 2 500 m³/h beträgt und die Betriebsdauer mehr als
-500 h/a beträgt.
+Einfache Abluftanlagen von beheizten Räumen sind entweder mit einer
+kontrollierten Zuführung der Ersatzluft und einer Wärmerückgewinnung oder
+einer Nutzung der Wärme der Abluft auszurüsten, sofern der Abluftvolumenstrom mehr als 1000 m³/h und die Betriebsdauer mehr als 500 h/a beträgt.
+Dabei gelten mehrere getrennte einfache Abluftanlagen im gleichen Gebäude als eine Anlage. *
 3
 
 Die Luftgeschwindigkeiten dürfen in Apparaten, bezogen auf die Nettofläche, 2 m/s und im massgebenden Strang der Kanäle folgende Werte nicht
@@ -371,18 +510,26 @@ a)
 b)
 c)
 d)
-e)
 
 bis 1 000 m³/h
 bis 2 000 m³/h
 bis 4 000 m³/h
 bis 10 000 m³/h
-über 10 000 m³/h
 
 3 m/s;
 4 m/s;
 5 m/s;
 6 m/s;
+
+9
+
+750.11
+e)
+
+Ausserrhodische Gesetzessammlung
+
+über 10 000 m³/h
+
 7 m/s.
 
 Grössere Luftgeschwindigkeiten sind zulässig, wenn mit einer fachgerechten
@@ -392,49 +539,133 @@ sind.
 4
 
 Lufttechnische Anlagen für Räume oder Raumgruppen mit wesentlich abweichenden Nutzungen oder Betriebszeiten sind Einrichtungen zu installieren, die einen individuellen Betrieb ermöglichen.
+Art. 17a * b) Wärmedämmung von lüftungstechnischen Anlagen
+1
+
+Luftkanäle, Rohre und Geräte von Lüftungs- und Klimaanlagen sind je
+nach Temperaturdifferenz im Auslegungsfall und nach Wärmeleitfähigkeitswert des Dämmmaterials gemäss Anhang 7 gegen Wärmeübertragung
+(Wärmeverlust und Wärmeaufnahme) zu schützen.
+2
+
+In begründeten Fällen, wie bei Kreuzungen, Wand- und Deckendurchbrüchen, wenig benutzten Leitungen mit Klappen im Bereich der thermischen
+Hülle sowie bei Platzproblemen bei Ersatz und Erneuerungen, können die
+Dämmstärken reduziert werden.
+Art. 17b * c) Anlagen zur Kühlung, Befeuchtung und Entfeuchtung
+1
+
+Neue sowie der Ersatz bestehender Anlagen zur Kühlung, Befeuchtung
+und Entfeuchtung entsprechen dem Stand der Technik.
+2
+
+Ihr elektrischer Leistungsbedarf für Medienförderung und -aufbereitung inklusive Kühlung, Befeuchtung, Entfeuchtung und Wasseraufbereitung beträgt:
+a)
+b)
+
+in Neubauten höchstens 7 W/m²;
+in bestehenden Bauten höchstens 12 W/m².
+
+3
+
+Bei Anlagen für die Komfortkühlung, die die Anforderungen nach Abs. 2
+nicht einhalten, sind die Kaltwassertemperaturen und die Leistungszahlen
+für die Kälteerzeugung nach dem Stand der Technik auszulegen und zu betreiben.
+4
+
+Bei Anlagen für die Befeuchtung, die die Anforderungen nach Abs. 2 nicht
+einhalten, ist die Befeuchtung nach dem Stand der Technik auszulegen und
+zu betreiben.
+
+10
+
+Ausserrhodische Gesetzessammlung
+
+Ib. Höchstanteil an nicht erneuerbaren Energien *
 Art. 18
 
-Weitere Anforderungen an Neubauten1)
-a) Berechnungsregeln
+750.11
+(3.1b.)
+
+Berechnungsregeln *
 
 1
 
 Der zulässige Wärmebedarf für Neubauten ergibt sich aus dem Grenzwert
-für den Heizwärmebedarf und dem Wärmebedarf für Warmwasser entsprechend der Standardnutzung gemäss SIA-Norm 380/12). *
+für den Heizwärmebedarf gemäss Art. 10 und dem Wärmebedarf für Warmwasser entsprechend der Standardnutzung gemäss Norm SIA 380/1 «Thermische Energie im Hochbau», Ausgabe 2009. *
 2
 
-Die zu Heizzwecken benötigte Elektrizität wird mit dem Faktor 2 gewichtet.
-Die für die Aufbereitung des Warmwassers benötigte Elektrizität wird nicht
-gewichtet.
-
-1)
-2)
-
-Vgl. Art. 10 Abs. 1 kant. EnG
-Ausgabe 2007
-
-7
-
-750.11
-
-Ausserrhodische Gesetzessammlung
+Elektrizität wird mit dem Faktor 2 gewichtet. *
 
 3
 
 Bei Bauten mit mechanischen Lüftungsanlagen kann bei der Berechnung
-des Heizwärmebedarfs der effektive Energiebedarf für Lüftung einschliesslich des Energiebedarfs für Luftförderung eingesetzt werden. Der mittlere
-Luftwechsel muss mindestens dem Luftwechsel der Standardnutzung entsprechen.
+des Heizwärmebedarfs der effektive Energiebedarf für Lüftung einschliesslich des Energiebedarfs für Luftförderung eingesetzt werden. Der hygienisch
+notwendige Aussenluftvolumenstrom ist dabei zu gewährleisten. *
 Art. 19
 
-b) Standardlösungen
+Nachweis mittels Standardlösung *
 
 1
 
-Bestätigen die Bauenden der zuständigen Behörde, dass eine der im Anhang 4 aufgeführten Standardlösungen fachgerecht ausgeführt und keine
-Widerstandsheizung eingesetzt wird, gilt der Nachweis für den Höchstanteil
-an nichterneuerbaren Energien als erbracht.
+Die Anforderung nach Art. 10 des Gesetzes gilt als erfüllt, wenn eine der im
+Anhang 4 aufgeführten Standardlösungen fachgerecht ausgeführt und keine
+elektrische Widerstandsheizung eingesetzt wird. *
+Art. 19a * Befreiung von den Anforderungen
+1
 
-II. Verbrauchsabhängige Heizkostenabrechnung
+Von den Anforderungen gemäss Art. 10 des Gesetzes befreit sind einem
+Neubau gleichzustellende Umbauten und Anbauten, wenn die neu geschaffene Energiebezugsfläche:
+a)
+b)
+
+weniger als 50 m² beträgt; oder
+höchstens 20 Prozent der Energiebezugsfläche des bestehenden Gebäudeteils und nicht mehr als 1000 m² beträgt.
+
+Ic. Elektrizitätsbedarf für Beleuchtung und Belüftung *
+
+(3.1c.)
+
+Art. 19b *
+1
+
+Für Bauten mit einer Energiebezugsfläche von mehr als 1000 m² sind die
+Grenzwerte für den jährlichen Elektrizitätsbedarf nach der Norm SIA 380/4
+«Elektrische Energie im Hochbau», Ausgabe 2006, nachzuweisen für:
+a)
+
+Beleuchtung E’_Li;
+
+11
+
+750.11
+b)
+
+Ausserrhodische Gesetzessammlung
+
+Lüftung E’_Vi oder Lüftung/Klimatisierung E’_VCH.
+
+Davon ausgenommen sind Wohnbauten oder Teile davon.
+2
+
+Auf den Nachweis der Einhaltung des Grenzwertes für den jährlichen Elektrizitätsbedarf für Beleuchtung kann verzichtet werden, wenn die Einhaltung
+des Zielwertes der spezifischen Leistung für die Beleuchtung p_Li nachgewiesen wird.
+3
+
+Auf den Nachweis der Einhaltung des Grenzwertes für den jährlichen Elektrizitätsbedarf für Lüftung kann verzichtet werden, wenn:
+a)
+b)
+
+die Einhaltung des Grenzwertes der spezifischen Leistung für die Lüftung p_V nachgewiesen wird;
+die mechanisch belüftete Nettofläche weniger als 500 m² beträgt.
+
+4
+
+Auf den Nachweis der Einhaltung des Grenzwertes für den jährlichen Elektrizitätsbedarf für Lüftung und Klimatisierung kann verzichtet werden, wenn
+der elektrische Leistungsbedarf für Lüftung und Klimatisierung für eine neue
+Anlage höchstens 7 W/m² oder für eine bestehende und sanierte Anlage
+höchstens 12 W/m² beträgt.
+
+II. Verbrauchsabhängige Heiz- und
+Warmwasserkostenabrechnung *
 Art. 20
 
 (3.2.)
@@ -443,83 +674,189 @@ Flächenheizungen
 
 1
 
-Bei Flächenheizungen ist für den beheizten Bauteil zwischen der Wärmeabgabe und der angrenzenden Nutzeinheit ein U-Wert von maximal 0.8
-W/m²K einzuhalten.
+Bei Flächenheizungen in Neubauten gemäss Art. 11 des Gesetzes ist für
+den beheizten Bauteil zwischen der Wärmeabgabe und der angrenzenden
+Nutzeinheit ein U-Wert von höchstens 0.7 W/m²K einzuhalten. *
 Art. 21
 
-Abrechnung
+Anforderungen *
 
 1
 
-Für die Abrechnungen dürfen nur Geräte verwendet werden, welche vom
-Bundesamt für Metrologie und Akkreditierung (metas) für den jeweiligen Einsatz zugelassen sind.
+Für die Abrechnungen dürfen nur Geräte verwendet werden, deren Übereinstimmung mit den EN-Normen durch das Bundesamt für Metrologie anerkannt ist. *
 2
 
-Die im Abrechnungsmodell1) des Bundesamtes für Energie formulierten
-Grundsätze sind einzuhalten.
-Art. 22
-1
+Für die Verteilung der Kosten sind die im Abrechnungsmodell des Bundesamtes für Energie formulierten Grundsätze einzuhalten. *
 
-Von der Ausrüstungs- und Abrechnungspflicht befreit sind Bauten,
-
-a)
-b)
-c)
-1)
-
-8
-
-Befreiung
-
-deren installierte Wärmeerzeugerleistung (inkl. Warmwasser) weniger
-als 30 W/m² Energiebezugsfläche beträgt;
-mit einem Anteil von mindestens 50% erneuerbarer Energie am Energiebedarf für Heizung und Warmwasser;
-die den MINERGIE-Standard einhalten.
-
-Zu beziehen beim: Bundesamt für Bauten und Logistik, 3003 Bern
+12
 
 Ausserrhodische Gesetzessammlung
 
-III. Anlagen zur Kühlung oder Befeuchtung
-Art. 23
+Art. 22
 
 750.11
+
+Ausnahmen von der Ausrüstungs- und Abrechnungspflicht *
+
+1
+
+Von der Ausrüstungs- und Abrechnungspflicht befreit sind Bauten und Gebäudegruppen, *
+a) * deren installierte Wärmeerzeugerleistung (inkl. Warmwasser) weniger
+als 20 W/m² Energiebezugsfläche beträgt;
+b) * …
+c)
+die den MINERGIE-Standard einhalten.
+III. Anlagen zur Kühlung oder Befeuchtung
+Art. 23 *
+
+…
+
+Art. 24 *
+
+…
+
+IV. Thermische Elektrizitätserzeugungsanlagen *
+
 (3.3.)
 
-Bedarfsnachweis
+(3.4.)
 
+Art. 24a * Ausnahmen von der Bewilligungspflicht
 1
 
-Der Bedarf für eine Kühlung oder Befeuchtung bestimmter Räume ist gegeben, wenn trotz baulicher Massnahmen angemessene Komfortbedingungen oder die einem allfälligen speziellen Verwendungszeck entsprechenden
-Raumklimabedingungen nicht sichergestellt werden können. Die baulichen
-Massnahmen richten sich nach der Norm SIA 1801); bei bestehenden Gebäuden sind sie zu realisieren, soweit sie technisch möglich, der Aufwand
-wirtschaftlich tragbar und keine überwiegenden Interessen des Denkmalschutzes entgegenstehen.
-Art. 24
+Keiner Bewilligung nach Art. 12a des Gesetzes bedürfen Elektrizitätserzeugungsanlagen, wenn sie zur Notstromerzeugung einschliesslich Probeläufe
+von geringer Dauer betrieben werden.
+Art. 24b * Ausnahmen von der Wärmenutzung
 1
 
-Verzicht auf Bedarfsnachweis
+Von den Anforderungen nach Art. 12b des Gesetzes sind befreit:
 
-Kein Bedarfsnachweis ist erforderlich für:
+a)
+b)
 
+c)
+
+Elektrizitätserzeugungsanlagen, wenn sie zur Notstromerzeugung einschliesslich Probeläufe von geringer Dauer betrieben werden;
+mit fossilen Brennstoffen betriebene Elektrizitätserzeugungsanlagen,
+wenn eine Verbindung zum öffentlichen Elektrizitätsverteilnetz weder
+besteht, noch mit verhältnismässigem Aufwand hergestellt werden
+kann;
+mit erneuerbaren gasförmigen Brennstoffen betriebene Elektrizitätserzeugungsanlagen, wenn nur ein beschränkter Anteil nichtlandwirtschaftliches Grüngut verwertet wird und eine Verbindung zum öffentlichen Gasverteilnetz weder besteht, noch mit verhältnismässigem Aufwand hergestellt werden kann.
+
+13
+
+750.11
+
+Ausserrhodische Gesetzessammlung
+
+V. Besondere Bestimmungen *
+
+(3.5.)
+
+Art. 24c * Grossverbraucher
+a) Zumutbare Massnahmen
+1
+
+Die aufgrund einer Verbrauchsanalyse zu realisierenden Massnahmen sind
+zumutbar, wenn sie:
 a)
 b)
 c)
 
+dem Stand der Technik entsprechen;
+über die Nutzungsdauer der Investition wirtschaftlich sind;
+nicht mit wesentlichen betrieblichen Nachteilen verbunden sind.
+
+Art. 24d * b) Vereinbarungen
+1
+
+In Vereinbarungen mit Grossverbrauchern werden mindestens festgelegt:
+
+a)
+b)
+c)
+d)
+
+Ausgangslage und Verbrauchsziele;
+Kontrolle der Einhaltung;
+Berichterstattung;
+Gültigkeitsdauer.
+
+Art. 24e * c) Befreiung
+1
+
+Auf Grossverbraucher werden für die Dauer der Vereinbarung die auf folgende Bereiche bezogenen Vorschriften dieser Verordnung und des Gesetzes nicht angewendet:
+a)
+b)
+c)
 d)
 e)
+f)
 
-die Kühlung, wenn die gesamte Kälteleistung eines Gebäudes weniger
-als 20 kW beträgt;
-die Kühlung, wenn die Kälteleistung mit erneuerbaren Energien bereitgestellt wird;
-die Kühlung, wenn die spezifische elektrische Leistung für Kälteerzeugung und Medienförderung zusammen 5 W/m² gekühlter Nutzfläche
-nicht übersteigt;
-die Befeuchtung, wenn die dafür notwendige gesamte Heizleistung
-weniger als 20 kW beträgt;
-Bauten, die den MINERGIE-Standard erfüllen.
+1)
+
+ortsfeste elektrische Widerstandsheizungen1);
+Wassererwärmer und Wärmespeicher2);
+Wärmeverteilung und -abgabe3);
+Abwärmenutzung4);
+lüftungstechnische Anlagen und deren Wärmedämmung5);
+Anlagen zur Kühlung, Befeuchtung oder Entfeuchtung6);
+
+Art. 12a Abs. 1 lit. b und Art. 12c kEnG; Art. 14b kEnV
+Art. 14 und 14a kEnV
+Art. 15 kEnV
+4)
+Art. 16 kEnV
+5)
+Art. 17 und 17a kEnV
+6)
+Art. 17b kEnV
+2)
+3)
+
+14
+
+Ausserrhodische Gesetzessammlung
+
+g)
+h)
+i)
+j)
+k)
+
+750.11
+
+Höchstanteil an nicht erneuerbaren Energien7);
+Wärmenutzung bei thermischen Elektrizitätserzeugungsanlagen8);
+Grenzwerte für den Elektrizitätsbedarf9);
+ortsfeste Heizung im Freien10);
+beheizte Freiluftbäder11).
+
+Art. 24f *
+
+d) Zusammenschluss von Grossverbrauchern
+
+1
+
+Grossverbraucher können sich zu Gruppen zusammenschliessen. Sie organisieren sich selber und regeln die Aufnahme und den Ausschluss von
+Mitgliedern.
+2
+
+Schliessen sich Grossverbraucher zusammen, bezeichnen sie eine
+gemeinsame Vertretung.
+3
+
+Der Austritt oder Ausschluss bedarf der Zustimmung des Amtes für Umwelt.
+Art. 24g * Gebäudeenergieausweis
+1
+
+Die Ausstellung von Gebäudeenergieausweisen richtet sich nach den Vorgaben der Konferenz kantonaler Energiedirektoren und des eidgenössischen Energiegesetzes12).
 
 4. Abschnitt: Förderung
 Art. 25
 1
+
+(4.)
 
 Förderungsprogramme
 
@@ -529,18 +866,27 @@ a)
 b)
 c)
 d)
-1)
-
-(4.)
 
 Zielsetzungen;
 Förderungsmassnahmen;
 Adressatenkreis;
 Voraussetzungen für die Gewährung von Beiträgen;
 
-Ausgabe 1999, Ziffer 5.1
+7)
 
-9
+Art. 10 kEnG; Art. 18, 19, 19b und Anhang 4 kEnV
+Art. 12a Abs. 1 lit. a und Art. 12b kEnG
+Art. 19b kEnV
+10)
+Art. 12a Abs. 1 lit. c und Art. 12d kEnG
+11)
+Art. 12a Abs. 1 lit. d und Art. 12e kEnG
+12)
+EnG (SR 730.0)
+8)
+9)
+
+15
 
 750.11
 e)
@@ -570,7 +916,7 @@ Das Departement Bau und Umwelt entscheidet über die Gesuche in Form
 einer anfechtbaren Beitragszusicherung. Es kann die Zusicherung an Auflagen und Bedingungen knüpfen.
 3
 
-Werden auch Förderungsbeiträge durch Dritte ausgerichtet, wird der kantonale Beitrag entsprechend gekürzt. Die gesuchstellende Person ist verpflichtet, auf allfällige Förderungsbeiträge von Dritten hinzuweisen.
+Werden auch Förderungsbeiträge durch Dritte ausgerichtet, wird der kantonale Beitrag entsprechend gekürzt. Davon ausgenommen sind Förderungsbeiträge der Gemeinden. Die gesuchstellende Person ist verpflichtet, auf allfällige Förderungsbeiträge von Dritten hinzuweisen. *
 Art. 27
 
 Ausrichtung der Förderungsbeiträge
@@ -591,22 +937,24 @@ Stellt sich heraus, dass bei der Realisierung des Vorhabens geringfügig
 vom Gesuch abgewichen wurde, wird der zugesicherte Förderungsbeitrag
 entsprechend angepasst. Bei weitergehenden Abweichungen entfällt der
 Beitrag.
+
+16
+
+Ausserrhodische Gesetzessammlung
+
 Art. 28
-1
+
+750.11
 
 Rückzahlung des Förderungsbeitrages
+
+1
 
 Fallen innerhalb von fünf Jahren nach Auszahlung des Beitrages eine oder
 mehrere Voraussetzungen für die Gewährung von Beiträgen weg, oder wird
 die Anlage oder Einrichtung innert dieser Frist entfernt, zweckentfremdet
 oder ausser Betrieb gesetzt, kann das Departement Bau und Umwelt von
 der jeweiligen Eigentümerin oder dem jeweiligen Eigentümer die Rückzahlung des Beitrages verlangen.
-10
-
-Ausserrhodische Gesetzessammlung
-
-750.11
-
 2
 
 Der Förderungsbeitrag ist durch die jeweilige Eigentümerin oder den jeweiligen Eigentümer in jedem Fall dann zurückzubezahlen, wenn er durch
@@ -647,7 +995,7 @@ Diese Verordnung tritt gleichzeitig mit dem Energiegesetz1) in Kraft.
 
 1. Januar 2002 (RRB vom 18. Dezember 2001)
 
-11
+17
 
 750.11
 
@@ -660,6 +1008,52 @@ Beschluss
 03.10.2006
 03.10.2006
 11.12.2007
+11.12.2007
+11.12.2007
+11.12.2007
+11.12.2007
+11.12.2007
+11.12.2007
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+
+18
 
 Inkrafttreten
 01.01.2007
@@ -667,6 +1061,50 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
 
 Element
 Art. 3
@@ -674,48 +1112,50 @@ Art. 4
 Art. 6
 Art. 7
 Art. 1 Abs. 1, b)
-
-11.12.2007
-
-01.01.2008
-
-Art. 1 Abs. 1, c) geändert
-
-11.12.2007
-
-01.01.2008
-
-Art. 1 Abs. 1, d) geändert
-
-11.12.2007
-
-01.01.2008
-
-Art. 1 Abs. 1, f) geändert
-
-11.12.2007
-
-01.01.2008
-
-Art. 1 Abs. 1, g) geändert
-
-11.12.2007
-
-01.01.2008
-
+Art. 1 Abs. 1, c)
+Art. 1 Abs. 1, d)
+Art. 1 Abs. 1, f)
+Art. 1 Abs. 1, g)
 Art. 10 Abs. 1
-
-geändert
-
-11.12.2007
-
-01.01.2008
-
 Art. 18 Abs. 1
-
-geändert
-
-12
+Art. 1 Abs. 1, b)
+Art. 1 Abs. 1, e)
+Art. 1 Abs. 1, h)
+Art. 1 Abs. 1, i)
+Art. 1 Abs. 1, j)
+Art. 1 Abs. 1, k)
+Art. 2 Abs. 1
+Art. 2 Abs. 2, g)
+Art. 2a
+Art. 2b
+Titel 3.1.
+Art. 8
+Art. 9
+Art. 10
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 10 Abs. 2, a)
+Art. 10 Abs. 2, b)
+Art. 10 Abs. 3
+Art. 10 Abs. 4
+Art. 10a
+Art. 10b
+Art. 11
+Art. 11 Abs. 1
+Art. 11 Abs. 1, d)
+Art. 11 Abs. 2
+Art. 11 Abs. 3
+Art. 11 Abs. 4
+Art. 12
+Art. 12 Abs. 1
+Art. 12 Abs. 1, a)
+Art. 12 Abs. 1, b)
+Art. 12 Abs. 1, c)
+Art. 12 Abs. 2
+Art. 13
+Art. 13 Abs. 1
+Art. 13 Abs. 2
+Titel 3.1a.
 
 Änderung
 aufgehoben
@@ -723,119 +1163,873 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
 
-Fundstelle
-957
-957
-957
-957
-1057 / Abl.
-2007, S. 1430
-1057 / Abl.
-2007, S. 1430
-1057 / Abl.
-2007, S. 1430
-1057 / Abl.
-2007, S. 1430
-1057 / Abl.
-2007, S. 1430
-1057 / Abl.
-2007, S. 1430
-1057 / Abl.
-2007, S. 1430
+Lf. Nr. / Abl.
+957 / 2006, S. 852
+957 / 2006, S. 852
+957 / 2006, S. 852
+957 / 2006, S. 852
+1057 / 2007, S. 1430
+1057 / 2007, S. 1430
+1057 / 2007, S. 1430
+1057 / 2007, S. 1430
+1057 / 2007, S. 1430
+1057 / 2007, S. 1430
+1057 / 2007, S. 1430
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
 
 Ausserrhodische Gesetzessammlung
 
+Beschluss
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+
+Inkrafttreten
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+
+Element
+Art. 14
+Art. 14 Abs. 3
+Art. 14a
+Art. 14b
+Art. 15
+Art. 15 Abs. 1
+Art. 15 Abs. 2, a)
+Art. 15 Abs. 2, b)
+Art. 16
+Art. 17
+Art. 17 Abs. 1
+Art. 17 Abs. 2
+Art. 17a
+Art. 17b
+Titel 3.1b.
+Art. 18
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 18 Abs. 3
+Art. 19
+Art. 19 Abs. 1
+Art. 19a
+Titel 3.1c.
+Art. 19b
+Titel 3.2.
+Art. 20 Abs. 1
+Art. 21
+Art. 21 Abs. 1
+Art. 21 Abs. 2
+Art. 22
+Art. 22 Abs. 1
+Art. 22 Abs. 1, a)
+Art. 22 Abs. 1, b)
+Art. 23
+Art. 24
+Titel 3.4.
+Art. 24a
+Art. 24b
+Titel 3.5.
+Art. 24c
+Art. 24d
+Art. 24e
+Art. 24f
+Art. 24g
+Art. 26 Abs. 3
+Anhang 4
+Anhang 6
+Anhang 7
+
+Änderung
+Titel geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+Inhalt geändert
+eingefügt
+eingefügt
+
 750.11
+Lf. Nr. / Abl.
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+
+19
+
+750.11
+
+Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Artikel
 Element
-Beschluss
-Art. 1 Abs. 1, b) 11.12.2007
-
-Inkrafttreten
-01.01.2008
-
-Änderung
-geändert
-
-Art. 1 Abs. 1, c) 11.12.2007
-
-01.01.2008
-
-geändert
-
-Art. 1 Abs. 1, d) 11.12.2007
-
-01.01.2008
-
-geändert
-
-Art. 1 Abs. 1, f) 11.12.2007
-
-01.01.2008
-
-geändert
-
-Art. 1 Abs. 1, g) 11.12.2007
-
-01.01.2008
-
-geändert
-
+Art. 1 Abs. 1, b)
+Art. 1 Abs. 1, b)
+Art. 1 Abs. 1, c)
+Art. 1 Abs. 1, d)
+Art. 1 Abs. 1, e)
+Art. 1 Abs. 1, f)
+Art. 1 Abs. 1, g)
+Art. 1 Abs. 1, h)
+Art. 1 Abs. 1, i)
+Art. 1 Abs. 1, j)
+Art. 1 Abs. 1, k)
+Art. 2 Abs. 1
+Art. 2 Abs. 2, g)
+Art. 2a
+Art. 2b
 Art. 3
 Art. 4
 Art. 6
 Art. 7
+Titel 3.1.
+Art. 8
+Art. 9
+Art. 10
 Art. 10 Abs. 1
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 10 Abs. 2, a)
+Art. 10 Abs. 2, b)
+Art. 10 Abs. 3
+Art. 10 Abs. 4
+Art. 10a
+Art. 10b
+Art. 11
+Art. 11 Abs. 1
+Art. 11 Abs. 1, d)
+Art. 11 Abs. 2
+Art. 11 Abs. 3
+Art. 11 Abs. 4
+Art. 12
+Art. 12 Abs. 1
+Art. 12 Abs. 1, a)
+Art. 12 Abs. 1, b)
+Art. 12 Abs. 1, c)
+Art. 12 Abs. 2
+Art. 13
+Art. 13 Abs. 1
+Art. 13 Abs. 2
+Titel 3.1a.
+Art. 14
 
-03.10.2006
-03.10.2006
-03.10.2006
-03.10.2006
+20
+
+Beschluss
 11.12.2007
+06.12.2011
+11.12.2007
+11.12.2007
+06.12.2011
+11.12.2007
+11.12.2007
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+03.10.2006
+03.10.2006
+03.10.2006
+03.10.2006
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+11.12.2007
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
 
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
+Inkrafttreten
 01.01.2008
+01.01.2012
+01.01.2008
+01.01.2008
+01.01.2012
+01.01.2008
+01.01.2008
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2008
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
 
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
 geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
 
+Lf. Nr. / Abl.
+1057 / 2007, S. 1430
+1197 / 2011, S. 1422
+1057 / 2007, S. 1430
+1057 / 2007, S. 1430
+1197 / 2011, S. 1422
+1057 / 2007, S. 1430
+1057 / 2007, S. 1430
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+957 / 2006, S. 852
+957 / 2006, S. 852
+957 / 2006, S. 852
+957 / 2006, S. 852
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1057 / 2007, S. 1430
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+
+Ausserrhodische Gesetzessammlung
+
+Element
+Art. 14 Abs. 3
+Art. 14a
+Art. 14b
+Art. 15
+Art. 15 Abs. 1
+Art. 15 Abs. 2, a)
+Art. 15 Abs. 2, b)
+Art. 16
+Art. 17
+Art. 17 Abs. 1
+Art. 17 Abs. 2
+Art. 17a
+Art. 17b
+Titel 3.1b.
+Art. 18
 Art. 18 Abs. 1
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 18 Abs. 3
+Art. 19
+Art. 19 Abs. 1
+Art. 19a
+Titel 3.1c.
+Art. 19b
+Titel 3.2.
+Art. 20 Abs. 1
+Art. 21
+Art. 21 Abs. 1
+Art. 21 Abs. 2
+Art. 22
+Art. 22 Abs. 1
+Art. 22 Abs. 1, a)
+Art. 22 Abs. 1, b)
+Art. 23
+Art. 24
+Titel 3.4.
+Art. 24a
+Art. 24b
+Titel 3.5.
+Art. 24c
+Art. 24d
+Art. 24e
+Art. 24f
+Art. 24g
+Art. 26 Abs. 3
+Anhang 4
+Anhang 6
+Anhang 7
 
+Beschluss
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
 11.12.2007
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
 
+Inkrafttreten
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
 01.01.2008
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
 
+Änderung
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
 geändert
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+Inhalt geändert
+eingefügt
+eingefügt
 
-Fundstelle
-1057 / Abl.
-2007, S. 1430
-1057 / Abl.
-2007, S. 1430
-1057 / Abl.
-2007, S. 1430
-1057 / Abl.
-2007, S. 1430
-1057 / Abl.
-2007, S. 1430
-957
-957
-957
-957
-1057 / Abl.
-2007, S. 1430
-1057 / Abl.
-2007, S. 1430
+750.11
+Lf. Nr. / Abl.
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1057 / 2007, S. 1430
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
+1197 / 2011, S. 1422
 
-13
+21
 
 750.11
 
@@ -989,181 +2183,88 @@ Anhang 4
 
 750.11
 
-Anhang: Nachweis mittels Standardlösung(vgl. Art. 19)
-(Stand: 01.01.2008)
-a) Verbesserte Wärmedämmung der Gebäudehülle:
-– U-Werte der Einzelbauteile gemäss Tabelle 1 von Anhang 4
-b) Verbesserte Wärmedämmung der Gebäudehülle und erneuerbare Energien für Warmwasser bei Wohnbauten:
-– U-Werte der Einzelbauteile gemäss Tabelle 2 von Anhang 4
-– Wahlweise Sonnenkollektoranlage mit einer verglasten Absorberfläche von min. 2 % der Energiebezugsfläche oder Wassererwärmung
-mit Wärmepumpe
-c) Verbesserte Wärmedämmung der Gebäudehülle und mechanische Lüftung:
-– U-Werte der Einzelbauteile gemäss Tabelle 2 von Anhang 4
-– • Mechanische Lüftung mit Wärmerückgewinnung. Der hygienisch
-notwendige Aussenluftvolumenstrom ist zu gewährleisten.
-d) Wärmepumpe:
-– Elektro-Wärmepumpe für min. 50 % des zulässigen Wärmebedarfes
-für Heizung und Warmwasser
-e) Holzfeuerung:
-– Einzelholzfeuerung für 100 % des Heizwärmebedarfes oder Holzheizkessel mit dazugehöriger Infrastruktur für min. 20 % des zulässigen Wärmebedarfes für Heizung und Warmwasser
-f) Sonnenkollektoren für Wohnbauten:
-– Sonnenkollektoranlage mit einer verglasten Absorberfläche von min.
-7 % der Energiebezugsfläche für Warmwasser und Heizungsunterstützung.
-g) Abwärmenutzung:
-– Direkte Nutzung von Abwärme aus Kälteanlagen, industriellen oder
-gewerblichen Prozessen für min. 30 % des zulässigen Wärmebedarfes für Heizung und Warmwasser
-h) Fernwärme mit KVA- respektive ARA-Abwärme:
-– Anschluss an ein Fernwärmenetz mit Nutzung von Abwärme aus
-Kehrichtverbrennungs-, respektive Abwasserreinigungsanlagen
+Anhang 4: Nachweis mittels Standardlösung (vgl. Art. 19)
+1)
 
+Verbesserte Wärmedämmung:
+2
+● U-Wert opake Bauteile gegen aussen ≤ 0,12 W/m K und U-Wert
+2
+Fenster ≤ 1,0 W/m K.
+
+2)
+
+Verbesserte Wärmedämmung und Komfortlüftung:
+2
+● U-Wert opake Bauteile gegen aussen ≤ 0,15 W/m K und U-Wert
+2
+Fenster ≤ 1,0 W/m K.
+● Komfortlüftung mit Zuluft, Abluft und Wärmerückgewinnung.
+
+3)
+
+Verbesserte Wärmedämmung und Solaranlage:
+2
+● U-Wert opake Bauteile gegen aussen ≤ 0,15 W/m K und U-Wert
+2
+Fenster ≤ 1,0 W/m K.
+● Sonnenkollektoren für Wassererwärmung mindestens 2 Prozent
+der EBF; als Mass der Sonnenkollektorfläche gilt die Fläche von
+verglasten, selektiv beschichteten Absorbern.
+
+4)
+
+Holzfeuerung und Solaranlage:
+● Holzfeuerung für Heizung.
+● Sonnenkollektoren für Wassererwärmung mindestens 2 Prozent
+der EBF; als Mass der Sonnenkollektorfläche gilt die Fläche von
+verglasten, selektiv beschichteten Absorbern.
+
+5)
+
+Automatische Holzfeuerung:
+● Automatische Holzfeuerung für Heizung und Wassererwärmung
+ganzjährig (z.B. Pelletheizung).
+
+6)
+
+Wärmepumpe mit Erdsonde oder Wasser:
+● Elektrisch angetriebene Sole-Wasser-Wärmepumpe mit Erdwärmesonde oder Wasser-Wasser-Wärmepumpe mit Grund- oder
+Oberflächenwasser als Wärmequelle, für Heizung und Wassererwärmung ganzjährig.
+
+7)
+
+Wärmepumpe mit Aussenluft:
+● Elektrisch angetriebene Aussenluft-Wasser-Wärmepumpe für Heizung und Wassererwärmung ganzjährig. Die Luft-WasserWärmepumpe ist so auszulegen, dass der Wärmeleistungsbedarf
+für das ganze Gebäude und für die Wassererwärmung ohne zusätzliche elektrische Nachwärmung erbracht werden kann. Maximale Vorlauftemperatur von 35°C für die Heizung.
+
+8)
+
+Komfortlüftung und Solaranlage:
 1
 
 750.11
+●
+●
+
+9)
 
 Anhang 4
 
-Tabelle 1
-Grenzwerte Uli in W/(m2 K)
-Grenzwerte Uli in W/(m2 K)
-mit Wärmebrückennachweis
-ohne Wärmebrückennachweis
-Bauteil gegen Aussenklima Unbeheizte Räume Aussenklima oder Unbeheizte Räume
-oder weniger als oder mehr als 2 m weniger als 2 m im oder mehr als 2 m
-2 m im Erdreich
-im Erdreich
-Erdreich
-im Erdreich
+Komfortlüftung mit Zuluft, Abluft und Wärmerückgewinnung.
+Sonnenkollektoren für Wassererwärmung mindestens 5 Prozent
+der EBF; als Mass der Sonnenkollektorfläche gilt die Fläche von
+verglasten, selektiv beschichteten Absorbern.
 
-Bauteil
-opake Bauteile (Decke, Wand,
-Boden)
-opake Bauteile mit Flächenheizung
+Solaranlage:
+● Sonnenkollektoren für Heizung und Wassererwärmung mindestens
+7 Prozent der EBF; als Mass der Sonnenkollektorfläche gilt die Fläche von verglasten, selektiv beschichteten Absorbern.
 
-0.20
-
-0.30
-
-0.20
-
-0.25
-
-0.20
-
-0.25
-
-0.20
-
-0.20
-
-Fenster, Fenstertüren und Türen
-Fenster mit vorgelagerten Heizkörpern
-
-1.0
-
-1.2
-
-1.0
-
-1.2
-
-0.7
-
-1.0
-
-0.7
-
-1.0
-
-Tore (Türen grösser 6 m2)
-Storenkasten
-
-1.7
-0.60
-
-2.0
-0.60
-
-1.7
-0.50
-
-2.0
-0.50
-
-Grenzwerte für flächenbezogene Wärmedurchgangskoeffizienten U in W/(m2 K), bei 20°C
-Raumtemperatur und bei Jahresmitteltemperaturen zwischen 7 °C und 10 °C (Schweizer
-Mittelland)
-
-Tabelle 2
-Grenzwerte Uli in W/(m2 K)
-Grenzwerte Uli in W/(m2 K)
-mit Wärmebrückennachweis
-ohne Wärmebrückennachweis
-Bauteil gegen Aussenklima Unbeheizte Räume Aussenklima oder Unbeheizte Räume
-oder weniger als oder mehr als 2 m weniger als 2 m im oder mehr als 2 m
-2 m im Erdreich
-im Erdreich
-Erdreich
-im Erdreich
-
-Bauteil
-opake Bauteile (Decke, Wand,
-Boden)
-opake Bauteile mit Flächenheizung
-
-0.20
-
-0.30
-
-0.20
-
-0.25
-
-0.20
-
-0.25
-
-0.20
-
-0.20
-
-Fenster, Fenstertüren und Türen
-Fenster mit vorgelagerten Heizkörpern
-
-1.2
-
-1.4
-
-1.2
-
-1.4
-
-0.9
-
-1.2
-
-0.9
-
-1.2
-
-Tore (Türen grösser 6 m2)
-
-1.7
-0.60
-
-2.0
-0.60
-
-1.7
-0.50
-
-2.0
-0.50
-
-Storenkasten
-
-Grenzwerte für flächenbezogene Wärmedurchgangskoeffizienten U in W/(m2 K), bei 20°C
-Raumtemperatur und bei Jahresmitteltemperaturen zwischen 7 °C und 10 °C (Schweizer
-Mittelland)
+10) Abwärme:
+● Nutzung von Abwärme z.B. Fernwärme aus KVA, warme Fernwärme aus ARA oder Abwärme aus Industrie; für Heizung und Wassererwärmung ganzjährig.
+11) Wärmekraftkopplung:
+● Wärmekraftkopplungsanlage mit einem elektrischen Wirkungsgrad
+von mindestens 30 Prozent für mindestens 70 Prozent des Wärmebedarfs für Heizung und Warmwasser.
 
 2
 
@@ -1217,3 +2318,209 @@ Watt
 2
 
 Anhang 5
+
+750.11
+
+Anhang 6
+
+Anhang 6a: U-Wert-Grenzwert bei Neubauten (vgl. Art. 10 Abs. 2
+lit. a)
+Grenzwerte Uli in W/(m2K)
+Grenzwerte Uli in W/(m2K)
+mit Wärmebrückennachweis
+ohne Wärmebrückennachweis
+Bauteil gegen Aussenklima oder
+unbeheizte
+Aussenklima oder unbeheizte Räume
+weniger als 2 m Räume oder mehr weniger als 2 m oder mehr als 2 m
+im Erdreich
+als 2 m im Erdim Erdreich
+im Erdreich
+Bauteil
+reich
+opake Bauteile
+0,20
+0,17
+0,25
+- Dach, Decke
+0,25
+- Wand, Boden
+0,28
+opake Bauteile mit Flächenheizungen
+0,20
+0,25
+0,17
+0,25
+Fenster, Fenstertüren und Türen
+1,3
+1,6
+1,3
+1,6
+Fenster mit vorgelagerten Heizkörpern
+1,0
+1,3
+1,0
+1,3
+Tore (Türen grösser 6 m2)
+1,7
+2,0
+1,7
+2,0
+Storenkasten
+0,50
+0,50
+0,50
+0,50
+Längenbezogener
+Wärmedurchgangskoeffizient ψ
+Typ 1: Auskragungen in Form von Platten oder Riegeln
+Typ 2: Unterbrechung der Wärmedämmschicht durch Wände, Böden oder Decken
+Typ 3: Unterbrechung der Wärmedämmschicht an horizontalen oder vertikalen
+Gebäudekanten
+Typ 5: Fensteranschlag
+Punktbezogener
+Wärmedurchgangskoeffizient χ
+Punktuelle Durchdringungen der Wärmedämmung
+
+Grenzwert
+W/(mK)
+0,30
+0,20
+0,20
+0,10
+Grenzwert
+W/K
+0,30
+
+Anhang 6b: U-Wert-Grenzwert bei Umbauten und Umnutzungen
+(vgl. Art. 10 Abs. 2 lit. a)
+Grenzwerte Uli in W/(m2K)
+Bauteil gegen Aussenklima oder weniger als unbeheizte Räume oder mehr
+2 m im Erdreich
+als 2 m im Erdreich
+Bauteil
+opake Bauteile
+- Dach, Decke
+- Wand, Boden
+opake Bauteile mit Flächenheizungen
+Fenster, Fenstertüren und Türen
+Fenster mit vorgelagerten Heizkörpern
+Tore (Türen grösser 6 m2)
+Storenkasten
+
+0,25
+
+0,25
+1,3
+1,0
+1,7
+0,50
+
+0,28
+0,30
+0,28
+1,6
+1,3
+2,0
+0,50
+
+1
+
+750.11
+
+Anhang 6
+
+Anhang 6c: Grenzwerte für den Heizwärmebedarf pro Jahr von
+Neubauten, Umbauten und Umnutzungen (vgl. Art. 10 Abs. 2 lit.
+b)
+Gebäudekategorie
+
+I
+II
+III
+IV
+V
+VI
+VII
+VIII
+IX
+X
+XI
+XII
+
+Wohnen MFH
+Wohnen EFH
+Verwaltung
+Schulen
+Verkauf
+Restaurants
+Versammlungslokale
+Spitäler
+Industrie
+Lager
+Sportbauten
+Hallenbäder
+
+Grenzwerte für
+Neubauten
+Qh,li0
+MJ/m2
+55
+65
+65
+70
+50
+95
+95
+80
+60
+60
+75
+70
+
+∆Qh,li
+MJ/m2
+65
+65
+85
+70
+65
+75
+75
+80
+70
+70
+70
+90
+
+Grenzwerte für Umbauten und
+Umnutzungen
+Qh,li_Umbauten/Umnutzungen
+MJ/m2
+
+Grenzwerte für den Heizwärmebedarf pro Jahr (bei 8,5 °C Jahresmitteltemperatur)
+
+2
+
+1,25*Qh,li_Neubauten
+
+750.11
+
+Anhang 7
+
+Anhang 7: Minimale Dämmstärken bei Luftkanälen, Rohren und
+Geräten von Lüftungs- und Klimaanlagen (vgl. Art. 17a Abs. 1)
+Temperaturdifferenz in K im Auslegungsfall
+Dämmstärken in mm
+bei λ > 0.03 W/mK bis λ ≤ 0.05 W/mK
+
+5
+30
+
+10
+60
+
+15 oder mehr
+100
+
+1
