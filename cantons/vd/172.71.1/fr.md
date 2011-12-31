@@ -1,18 +1,18 @@
 ---
 jurisdiction: "VD"
 number: "172.71.1"
-title: "RÈGLEMENT sur l'utilisation de la Cathédrale de Lausanne par des particuliers"
+title: "RÈGLEMENT sur l'utilisation de la Cathédrale de Lausanne"
 lang: "fr"
-version: "2002-04-22"
-source: "https://www.lexfind.ch/tolv/126236/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/126254/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22585"
 format: "pdf"
 ---
 
-Adopté le 03.09.1997, entrée en vigueur le 03.09.1997 - Etat au 01.04.2004 (en vigueur)
+Adopté le 03.09.1997, entrée en vigueur le 03.09.1997 - Etat au 01.01.2012 (en vigueur)
 
 RÈGLEMENT
-sur l'utilisation de la Cathédrale de Lausanne par des particuliers
+sur l'utilisation de la Cathédrale de Lausanne2
 (RUCL)
 
 172.71.1
@@ -24,20 +24,20 @@ LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 vu le préavis du Département de l'instruction publique et des cultes A
 arrête
 
-Art. 1
+Art. 1 2
 1
 
 La Cathédrale de Lausanne, propriété de l'Etat de Vaud, est une église mise à la disposition de l'Eglise évangélique
 réformée du Canton de Vaud, conformément à l'article 20 de la loi du 9 janvier 2007 sur les relations entre l'Etat et les
-Eglises reconnues de droit public.
-Art. 2
+Eglises reconnues de droit public A.
+Art. 2 2
 1
 
 Lorsqu'elle n'est pas utilisée par l'Eglise évangélique réformée du Canton de Vaud, par l'Etat ou par la paroisse ou encore
 dans le cadre des concerts organisés par la Société des Concerts de la Cathédrale, la Cathédrale peut être mise à la
-disposition de personnes physiques ou morales par le département en charge des affaires religieuses. Le préavis du
-département en charge de l'entretien de la Cathédrale est requis.
-Art. 3
+disposition de personnes physiques ou morales par le département en charge des affaires religieuses A. Le préavis du
+département en charge de l'entretien de la Cathédrale Best requis.
+Art. 3 2
 1
 
 L'utilisation de la Cathédrale à des fins religieuses, est laissée à l'appréciation du Conseil synodal de l'Eglise évangélique
@@ -61,34 +61,45 @@ Art. 6
 
 La demande d'autorisation doit être adressée par écrit à l'Intendance de la Cathédrale, à l'intention de la Commission
 d'utilisation de la Cathédrale, au plus tard six mois avant la date prévue pour la manifestation.
-Art. 7 1
+Art. 7 1, 2
 1
 
 La Commission d'utilisation de la Cathédrale est composée :
 –
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
-du chef du service en charge des relations avec les églises et les communautés religieuses, qui assure la
+du chef du service en charge des relations avec les Eglises et les communautés religieuses, qui assure la
 présidence,
-– du chef du service en charge des affaires culturelles,
-– du président de la commission technique,
-– de l'adjoint du chef du service en charge des relations avec les églises et les communautés religieuses, avec
+du chef du service en charge des affaires culturelles,
+du président de la commission technique,
+de l'adjoint du chef du service en charge des relations avec les Eglises et les communautés religieuses, avec
 voix consultative,
-– de l'intendant de la Cathédrale, avec voix consultative,
-– de l'organiste de la Cathédrale,
-– du président du Conseil de la paroisse de Chailly-la Cathédrale,
-– du pasteur en charge de l'animation cultuelle de la Cathédrale,
-– d'un représentant de l'Eglise évangélique réformée du Canton de Vaud désigné par le Conseil synodal,
-– du chef du Service de la culture de la Ville de Lausanne,
-– d'un représentant de la Ville de Lausanne.
-2
-Le secrétariat de la commission est assuré par le service en charge des relations avec les églises et les communautés
-religieuses.
+de l'intendant de la Cathédrale, avec voix consultative,
+de l'organiste de la Cathédrale,
+du président du Conseil de la paroisse de Chailly-la Cathédrale,
+du pasteur en charge de l'animation cultuelle de la Cathédrale,
+d'un représentant de l'Eglise évangélique réformée du Canton de Vaud désigné par le Conseil synodal,
+du chef du Service de la culture de la Ville de Lausanne,
+d'un représentant de la Ville de Lausanne.
 
 172.71.1
 
 R. Cathédrale de Lausanne
 
-Art. 7a
+2
+
+Le secrétariat de la commission est assuré par le service en charge des relations avec les Eglises et les communautés
+religieuses.
+Art. 7a 2
 1
 
 La commission d'utilisation édicte des prescriptions d'utilisation qui s'appliquent à tous les utilisateurs.
@@ -100,7 +111,7 @@ La Commission d'utilisation de la Cathédrale statue librement sur les demandes.
 
 2
 
-Elle peut déléguer une partie de ses compétences à un bureau composé de membres de la Commission.
+Elle peut déléguer une partie de ses compétences à un bureau composé de membres de la commission.
 
 3
 
@@ -117,28 +128,32 @@ elle doit être de bonne qualité,
 elle doit être dépourvue de tout caractère polémique ou politique,
 elle ne doit pas avoir un but lucratif.
 
-Art. 9
+Art. 9 2
 1
 
-Le nombre de places disponibles est indiqué dans le plan de location officiel annexé remis aux intéressés seuls les espaces
-figurant sur le plan officiel sont mis à disposition de l'organisateur et du public. Les autres parties de l'édifice sont exclues
-d'accès.
-Art. 10
+Le nombre de places disponibles est indiqué dans le plan de location officiel annexé remis aux intéressés ; seuls les
+espaces figurant sur le plan officiel sont mis à disposition de l'organisateur et du public. Les autres parties de l'édifice sont
+exclues d'accès.
+Art. 10 2
 1
 
 L'utilisation de la Cathédrale donne lieu à la perception d'une taxe d'utilisation selon le tarif suivant :
 –
+–
+
+2
 
 Fr. 500.- pour les membres de la Conférence des sociétés chorales vaudoises de concerts (CSCVC) et pour
 d'autres organismes bénéficiant d'un soutien financier de l'Etat de Vaud,
-– Fr. 1'500.- pour les autres utilisateurs.
-2
+Fr. 1'500.- pour les autres utilisateurs.
+
 Les répétitions générales payantes sont considérées comme des manifestations.
+
 3
 
 La commission d'utilisation peut renoncer à percevoir l'émolument pour des manifestations à caractère caritatif. Les frais
 effectifs restent dus.
-Art. 11
+Art. 11 2
 1
 
 Les frais effectifs tels que la disposition des chaises, le montage des estrades, la sonorisation, l'éclairage supplémentaire,
@@ -146,9 +161,9 @@ la sécurité, la surveillance et la remise en ordre après la manifestation, y 
 charge des organisateurs.
 2
 
-Ces prestations doivent être confiées à des entreprises agréées par le département en charge de l'entretien de l'édifice.
+Ces prestations doivent être confiées à des entreprises agréées par le département en charge de l'entretien de l'édifice A.
 
-Art. 12
+Art. 12 2
 1
 
 L'autorisation peut être retirée en tout temps et sans aucune indemnité ni dommages et intérêts par la commission
@@ -162,8 +177,10 @@ si l'organisateur ne se conforme pas exactement au programme annoncé,
 s'il ne prend pas toutes les mesures pour respecter le caractère religieux de l'édifice,
 s'il ne se conforme pas aux prescriptions d'utilisation fournies par l'intendant touchant à l'utilisation des lieux et
 du mobilier.
+
 2
-Les prescriptions d'utilisation font l'objet d'un document approuvé par la Commission d'utilisation et signé par
+
+Les prescriptions d'utilisation font l'objet d'un document approuvé par la commission d'utilisation et signé par
 l'organisateur.
 Art. 13
 1
@@ -179,14 +196,14 @@ Art. 14
 
 Le for en cas de litige est à Lausanne.
 
+Patrimoine administratif et immobilier de l'Etat
+
+172.71.1
+
 Art. 15
 1
 
 Le présent règlement abroge celui du 30 mai 1986.
-
-Patrimoine administratif et immobilier de l'Etat
-
-172.71.1
 
 Art. 16
 1
@@ -208,15 +225,14 @@ Orchestre
 Configuration concert
 env. 900 places
 
+en vigueur
+Etat au 01.01.2012
+
 Tableau des modifications ( RUCL )
 
 172.71.1
 
-en vigueur
-Etat au 01.04.2004
-
-Règlement sur l'utilisation de la Cathédrale de Lausanne par des
-particuliers (RUCL)
+Règlement sur l'utilisation de la Cathédrale de Lausanne (RUCL)
 
 172.71.1-01
 
@@ -263,53 +279,122 @@ bloc le 12.10.2011
 Actes liés
 Art.
 Titre
-Annexe
-1
-2
-3
-7
-7a
-9
-10
-11
-12
 
 Alinéa(s)
 
+En vigueur le
+
+Annexe
+
+Etat
+Modification
+
+historique
+
+Introduction
+
+historique
+
 1
+
 1
-1
-1,2
-1
-3
+
+Modification
+
+historique
+
 2
+
 1
+
+Modification
+
+historique
+
+3
+
+1
+
+Modification
+
+historique
+
+7
+
+1,2
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
+7a
+9
+
+1
+
+Modification
+
+historique
+
+10
+
+3
+
+Modification
+
+historique
+
+11
+
+2
+
+Modification
+
+historique
+
+12
+
+1
+
+Modification
+
+historique
+
+172.71.1-03
+
+modif. en
+
+(RA/FAO 15.11.2013)
+
+ev le 01.12.2013
+
+(RA/FAO 15.11.2013)
+
+bloc le 06.11.2013
+Actes liés
+Art.
+7
+
+Alinéa(s)
+1 tt1, 2
+
+7
+
+1 tt4
 
 En vigueur le
 
 Etat
 Modification
-Introduction
-Modification
-Modification
-Modification
-Modification
-Introduction
-Modification
-Modification
-Modification
-Modification
 
 historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
+
+Abrogation
+
 historique
 
 172.71.1
@@ -320,18 +405,31 @@ en vigueur
 
 lien vers acte en vigueur
 
-Règlement sur l'utilisation de la Cathédrale de Lausanne par des
-particuliers (RUCL)
+Règlement sur l'utilisation de la Cathédrale de Lausanne (RUCL)
 du 03.09.1997
+
 Préambule
 Comm. A : Actuellement Département de l'intérieur
 
-Art. 3
+Art. 1
 
 lien vers article
 
-Comm. A : Actuellement loi du 09.01.2007 sur l'Eglise évangélique réformée du Canton de Vaud ( RSV
-180.11)
+Comm. A : Loi du 09.01.2007 sur les relations entre l’Etat et les Eglises reconnues de droit public ( RSV
+180.05)
+
+Art. 2
+
+lien vers article
+
+Comm. A : Actuellement Département de l'intérieur
+Comm. B : Actuellement Département des infrastructures et des ressources humaines
+
+Art. 11
+
+lien vers article
+
+Comm. A : Actuellement Département des infrastructures et des ressources humaines
 
 Choeur
 
