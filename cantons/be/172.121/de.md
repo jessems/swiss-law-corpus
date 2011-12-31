@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "172.121"
 title: "Beschluss des Regierungsrates betreffend die amtliche Schreibweise der Gemeindenamen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/122439/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/122446/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22081"
 format: "pdf"
 ---
@@ -681,7 +681,7 @@ Amtsbezirk Schwarzenburg
 313. Schwarzenburg [Fassung vom 1. 12. 2010]
 Amtsbezirk Seftigen
 314. Belp
-315. Belpberg
+315. ... [Aufgehoben am 14. 12. 2011]
 316. Burgistein
 317. ... [Aufgehoben am 14. 1. 2004]
 318. Gelterfingen
@@ -836,3 +836,5 @@ BAG 09–143, in Kraft am 1. 1. 2010
 BAG 10–106, in Kraft am 1. 1. 2011
 22.12.2010 RRB
 BAG 11–7, in Kraft am 1. 1. 2011
+14.12.2011 V
+über die Regionalkonferenzen, BAG 12–8 (II.), in Kraft am 1. 1. 2012
