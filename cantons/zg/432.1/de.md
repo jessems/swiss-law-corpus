@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "432.1"
 title: "Gesetz über den Natur- und Landschaftsschutz"
 lang: "de"
-version: "2008-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/432.1/versions/166/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/432.1/versions/673/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19978"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über den Natur- und Landschaftsschutz
 
-Vom 1. Juli 1993 (Stand 1. Januar 2008)
+Vom 1. Juli 1993 (Stand 1. Januar 2012)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -43,18 +43,19 @@ beschliesst:
 
 ###### § 3 Zuständigkeiten Kantonsbehörden
 
-<sup>1</sup> Der Kantonsrat beschliesst den Teilrichtplan über die Naturschutzgebiete von regionaler Bedeutung. Dabei sind auch die Biotope von nationaler Bedeutung zu berücksichtigen.
+<sup>1</sup> … \*
 
 <sup>2</sup> Der Regierungsrat
 
-- a) erlässt, gestützt auf den kantonalen Teilrichtplan und die Bundesvorschriften, Schutzpläne über die Naturschutzgebiete;
+- a) \* erlässt, gestützt auf den kantonalen Richtplan und die Bundesvorschriften, Schutzpläne über die Naturschutzgebiete;
 - b) erlässt, gestützt auf den kantonalen Richtplan und die Bundesvorschriften, Landschaftsschutzzonen;
 - c) beschliesst Massnahmen für den ökologischen Ausgleich ausserhalb des Siedlungsgebietes, soweit sie nicht aufgrund der Landwirtschaftsgesetzgebung erfolgen;
 - d) trifft in Ausführung und Ergänzung der Bundesvorschriften Massnahmen für den Schutz einzelner Pflanzen- und Tierarten;
 - e) beschliesst Massnahmen zur Erhaltung von Naturobjekten von regionaler Bedeutung;
 - f) legt die Nutzung und Pflege der in den Schutzplänen enthaltenen Gebiete auf dem Verordnungsweg fest;
 - g) erlässt Richtlinien für die Abgeltung von Pflegeleistungen und Nutzungseinschränkungen in Natur- und Landschaftsschutzgebieten, bei Naturobjekten und bei ökologischen Ausgleichsmassnahmen (Abgeltungsrichtlinien).
-- h) \* ist zuständig für den Abschluss von Programmvereinbarungen im Sinne des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966.
+- h) \* ist zuständig für den Abschluss von Programmvereinbarungen im Sinne des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966;
+- j) \* wählt eine sieben Mitglieder zählende Kommission für Natur- und Landschaftsschutz zur Beratung der Behörden von Kanton und Gemeinden.
 
 <sup>3</sup> Im Übrigen sind vollziehende Behörden
 
@@ -238,13 +239,21 @@ GS 24, 273
 | 22.12.1998 | 01.01.1999 | § 8 Abs. 2 | geändert | GS 26, 191 |
 | 26.11.2006 | 01.01.2008 | § 15 Abs. 2 | geändert | GS 29, 33 |
 | 05.07.2007 | 01.01.2008 | § 3 Abs. 2, h) | eingefügt | GS 29, 332 |
+| 30.06.2011 | 01.01.2012 | § 3 Abs. 1 | aufgehoben | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 3 Abs. 2, a) | geändert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 3 Abs. 2, h) | geändert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 3 Abs. 2, j) | eingefügt | GS 31, 221 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 01.07.1993 | 01.01.1994 | Erstfassung | GS 24, 273 |
+| § 3 Abs. 1 | 30.06.2011 | 01.01.2012 | aufgehoben | GS 31, 221 |
+| § 3 Abs. 2, a) | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
 | § 3 Abs. 2, h) | 05.07.2007 | 01.01.2008 | eingefügt | GS 29, 332 |
+| § 3 Abs. 2, h) | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
+| § 3 Abs. 2, j) | 30.06.2011 | 01.01.2012 | eingefügt | GS 31, 221 |
 | § 3 Abs. 3, b) | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 4 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 8 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
