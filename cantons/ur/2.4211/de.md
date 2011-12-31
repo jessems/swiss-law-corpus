@@ -3,15 +3,15 @@ jurisdiction: "UR"
 number: "2.4211"
 title: "PERSONALVERORDNUNG"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/89849/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/89851/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18118"
 format: "pdf"
 ---
 
 2.4211
 PERSONALVERORDNUNG (PV)
-(vom 15. Dezember 1999 1 ; Stand am 1. August 2009)
+(vom 15. Dezember 1999 1 ; Stand am 1. Januar 2012)
 
 Der Landrat des Kantons Uri,
 gestützt auf Artikel 90 Absatz 2 der Kantonsverfassung 2 ,
@@ -134,7 +134,7 @@ c) Landrat
 
 1 Der Landrat wählt jene Angestellten, die die Verfassung oder die besonde-
 
-re Gesetzgebung seiner Wahl unterstellt. Er wählt zudem die Kanzleidirektorin oder den Kanzleidirektor.
+re Gesetzgebung seiner Wahl unterstellt. Er wählt zudem die Kanzleidirektorin oder den Kanzleidirektor sowie die Leiterin oder den Leiter der Finanzkontrolle. 7
 2 Das Antragsrecht liegt ausschliesslich beim Regierungsrat.
 3 Dem Landrat sind alle Bewerbungen mitzuteilen, die bis zur Antragstellung
 nicht zurückgezogen worden sind.
@@ -175,14 +175,19 @@ der Kündigung begründet.
 2 Befristete Arbeitsverhältnisse dürfen längstens für ein Jahr begründet und
 
 höchstens um ein weiteres Jahr verlängert werden. Für Lehrkräfte kann das
-befristete Arbeitsverhältnis darüber hinaus verlängert werden, wenn das
-variable Pensenangebot es erfordert.
-3 Bei Lehrverträgen gilt die Dauer des Lehrverhältnisses als Dauer des Arbeitsverhältnisses.
+___________
+7
+
+Fassung gemäss LRB vom 21. Oktober 2010, in Kraft gesetzt auf den 1. Januar 2012
+(AB vom 30. Oktober 2009).
+
 3
 
 2.4211
+befristete Arbeitsverhältnis darüber hinaus verlängert werden, wenn das
+variable Pensenangebot es erfordert.
+3 Bei Lehrverträgen gilt die Dauer des Lehrverhältnisses als Dauer des Arbeitsverhältnisses.
 4 Für Angestellte, die vom Volk gewählt werden, gelten bezüglich der Dauer
-
 des Arbeitsverhältnisses die Bestimmungen der Kantonsverfassung über
 die Amtsdauer.
 Artikel 13
@@ -223,14 +228,16 @@ b) ab dem 10. Anstellungsjahr vier Monate;
 c) für Lehrpersonen generell vier Monate.
 4 Für Angehörige des höheren Kaders beträgt die Kündigungsfrist sechs
 Monate. Der Regierungsrat bezeichnet das höhere Kader.
-5 Das Arbeitsverhältnis kann jeweils auf Ende eines Monats, bei Lehrpersonen jeweils auf Ende eines Schuljahres gekündigt werden.
-
 4
 
 2.4211
-6 Kündigungen zur Unzeit im Sinne des Obligationenrechts 7 sind nichtig.
+5 Das Arbeitsverhältnis kann jeweils auf Ende eines Monats, bei Lehrperso-
+
+nen jeweils auf Ende eines Schuljahres gekündigt werden.
+zur Unzeit im Sinne des Obligationenrechts 8 sind nichtig.
 Die Rechtsfolgen einer solchen Kündigung richten sich sinngemäss nach
-den Bestimmungen des Obligationenrechts 8 . Eine fortgesetzte Kündigungsfrist verlängert sich jedoch höchstens bis zum nächstfolgenden Monatsende.
+den Bestimmungen des Obligationenrechts 9 . Eine fortgesetzte Kündigungsfrist verlängert sich jedoch höchstens bis zum nächstfolgenden Monatsende.
+6 Kündigungen
 
 Artikel 16
 
@@ -238,7 +245,7 @@ b) Kündigungsschutz
 
 1 Die Kündigung durch den Kanton setzt einen sachlich zureichenden Grund
 
-voraus. Sie darf insbesondere nicht missbräuchlich im Sinne des Obligationenrechts 9 sein.
+voraus. Sie darf insbesondere nicht missbräuchlich im Sinne des Obligationenrechts 10 sein.
 2 Ein sachlich zureichender Grund liegt namentlich vor:
 a) wenn die angestellte Person längerfristig oder dauernd an der Aufgabenerfüllung verhindert ist;
 b) wenn die Arbeitsstelle aufgehoben oder geänderten organisatorischen
@@ -254,26 +261,25 @@ nach Treu und Glauben mit der konkreten Aufgabenerfüllung nicht vereinbar ist.
 begründen.
 4 Kündigt der Kanton ohne sachlich zureichenden Grund und wird der oder
 die Angestellte nicht wieder eingestellt, richtet der Kanton der entlassenen
-Person eine Entschädigung aus. Deren Höhe bemisst sich nach den Bestimmungen des Obligationenrechts 10 über die missbräuchliche Kündigung;
+Person eine Entschädigung aus. Deren Höhe bemisst sich nach den Bestimmungen des Obligationenrechts 11 über die missbräuchliche Kündigung;
 sie beträgt jedoch mindestens drei Monatslöhne. Die Ausrichtung einer Abgangsentschädigung bleibt vorbehalten.
-
 ___________
-7
+8
 
 SR 220
-SR 220
-9
 SR 220
 10
 SR 220
-8
+11
+SR 220
+9
 
 5
 
 2.4211
 5 Kündigt die angestellte Person missbräuchlich, hat sie dem Kanton eine
 
-Entschädigung nach den Bestimmungen des Obligationenrechts 11 über die
+Entschädigung nach den Bestimmungen des Obligationenrechts 12 über die
 missbräuchliche Kündigung zu bezahlen.
 Artikel 17
 
@@ -295,7 +301,7 @@ Entlassung ist schriftlich zu begründen, wenn die entlassene Person dies
 verlangt.
 4 Erweist sich die Entlassung als nicht gerechtfertigt und wird die betroffene
 Person nicht wieder eingestellt, hat ihr der Kanton eine Entschädigung nach
-den Bestimmungen des Obligationenrechts 12 über die ungerechtfertigte fristlose Entlassung zu bezahlen, mindestens aber drei Monatslöhne. Die Ausrichtung einer Abgangsentschädigung bleibt vorbehalten.
+den Bestimmungen des Obligationenrechts 13 über die ungerechtfertigte fristlose Entlassung zu bezahlen, mindestens aber drei Monatslöhne. Die Ausrichtung einer Abgangsentschädigung bleibt vorbehalten.
 5 Löst der oder die Angestellte das Arbeitsverhältnis ohne wichtigen Grund
 fristlos auf, hat der Kanton Anspruch auf eine Entschädigung, die einem
 Viertel des Lohnes für einen Monat entspricht. Ausserdem hat er Anspruch
@@ -312,36 +318,36 @@ Erreichen der Altersgrenze, vorzeitiger Altersrücktritt
 
 1 Das Arbeitsverhältnis endigt mit dem Altersrücktritt zwischen dem 58. und
 
-dem 65. Altersjahr nach der Verordnung über die Pensionskasse Uri. Lehrpersonen haben das angefangene Schuljahr in der Regel zu beenden. 13
+dem 65. Altersjahr nach der Verordnung über die Pensionskasse Uri. Lehrpersonen haben das angefangene Schuljahr in der Regel zu beenden. 14
 2 Der Regierungsrat kann angestellte Personen, die das 58. Altersjahr erfüllt
 haben, in den Ruhestand versetzen. In diesem Fall leistet der Kanton der
 ___________
-11
+12
 
 SR 220
 SR 220
-13
+14
 Fassung gemäss LRB vom 16. November 2005, in Kraft gesetzt auf den 1. Januar 2006
 (AB vom 25. November 2005).
-12
+13
 
 6
 
 2.4211
 Pensionskasse Uri für die versicherte Person 50 Prozent der wegen der
 Entlassung fehlenden Altersgutschriften, jedoch ohne Zins. Diese Leistung
-endigt mit dem erfüllten 62. Altersjahr. 14
+endigt mit dem erfüllten 62. Altersjahr. 15
 3 In ausgewiesenen Härtefällen kann der Regierungsrat beschliessen, den
 Beitrag des Kantons an die Pensionskasse Uri nach Absatz 2 angemessen
-zu erhöhen. 15
+zu erhöhen. 16
 4 Entscheidet sich der Regierungsrat entgegen dem Willen der betroffenen
 Person für die vorzeitige Pensionierung, sind die Bestimmungen über die
 Kündigungsfristen, den Kündigungsschutz und die Abgangsentschädigung
 sinngemäss anzuwenden.
 5 Der Regierungsrat kann angestellte Personen, die das 58. Altersjahr erfüllt
 haben, auf deren Wunsch gemäss der Verordnung über die Pensionskasse
-Uri in den Ruhestand versetzen. 16
-Artikel 21 17
+Uri in den Ruhestand versetzen. 17
+Artikel 21 18
 
 Dauernde volle Arbeitsunfähigkeit
 
@@ -368,11 +374,8 @@ Seine Verfügungen über die Beendigung des Arbeitsverhältnisses bedürfen,
 um gültig zu sein, der Genehmigung durch den Landrat.
 
 ___________
-14
-
-Fassung gemäss LRB vom 16. November 2005, in Kraft gesetzt auf den 1. Januar 2006
-(AB vom 25. November 2005).
 15
+
 Fassung gemäss LRB vom 16. November 2005, in Kraft gesetzt auf den 1. Januar 2006
 (AB vom 25. November 2005).
 16
@@ -381,11 +384,14 @@ Fassung gemäss LRB vom 16. November 2005, in Kraft gesetzt auf den 1. Januar 20
 17
 Fassung gemäss LRB vom 16. November 2005, in Kraft gesetzt auf den 1. Januar 2006
 (AB vom 25. November 2005).
+18
+Fassung gemäss LRB vom 16. November 2005, in Kraft gesetzt auf den 1. Januar 2006
+(AB vom 25. November 2005).
 
 7
 
 2.4211
-Artikel 24 18
+Artikel 24 19
 
 Abgangsentschädigung
 
@@ -435,7 +441,7 @@ Arbeitsleistung
 Aufgaben sorgfältig, gewissenhaft und wirtschaftlich auszuführen. Dabei
 haben sie die Gesamtinteressen des Kantons zu wahren.
 ___________
-18
+19
 
 Fassung gemäss LRB vom 8. Juni 2005, in Kraft gesetzt auf den 1. Januar 2006
 (AB vom 17. Juni 2005).
@@ -443,8 +449,8 @@ Fassung gemäss LRB vom 8. Juni 2005, in Kraft gesetzt auf den 1. Januar 2006
 8
 
 2.4211
-Artikel 26a 19 Auftrag der Lehrpersonen
-Der Regierungsrat erlässt nach Anhörung der Schulkommissionen ein Reglement über den beruflichen Auftrag der Lehrpersonen 20 .
+Artikel 26a 20 Auftrag der Lehrpersonen
+Der Regierungsrat erlässt nach Anhörung der Schulkommissionen ein Reglement über den beruflichen Auftrag der Lehrpersonen 21 .
 Artikel 27
 
 Amtsgeheimnis
@@ -477,23 +483,23 @@ d) der 24. Dezember Nachmittag;
 e) der 31. Dezember ab 16.00 Uhr.
 3 Der Regierungsrat erlässt nähere Vorschriften über die Arbeitszeit. Er
 kann individuelle und flexible Arbeitsformen und die Möglichkeit der Arbeitsteilung einführen.
-4 Vorbehalten bleibt Artikel 29a. 21
+4 Vorbehalten bleibt Artikel 29a. 22
 
 ___________
-19
+20
 
 Eingefügt durch LRB vom 5. November 2007, in Kraft gesetzt auf den 1. August 2008
 (AB vom 16. November 2007).
-20
-RB 10.1219
 21
+RB 10.1219
+22
 Eingefügt durch LRB vom 5. November 2007, in Kraft gesetzt auf den 1. August 2008
 (AB vom 16. November 2007).
 
 9
 
 2.4211
-Artikel 29a 22 Pflichtlektionen der Lehrpersonen
+Artikel 29a 23 Pflichtlektionen der Lehrpersonen
 1 Eine Lektion entspricht einer Zeiteinheit von 45 Minuten pro Woche über
 
 ein ganzes Schuljahr.
@@ -538,7 +544,7 @@ Versetzung
 Volk oder vom Landrat gewählt sind, jederzeit eine den Fähigkeiten und der
 Eignung entsprechende andere Funktion zugewiesen werden.
 ___________
-22
+23
 
 Eingefügt durch LRB vom 5. November 2007, in Kraft gesetzt auf den 1. August 2008
 (AB vom 16. November 2007).
@@ -742,9 +748,9 @@ Mitwirkung des zuständigen Amtes
 1 Bei der Einreihung, Neubewertung, Neueinreihung oder Beförderung von
 
 Angestellten, die das Volk, der Landrat oder der Regierungsrat wählt bzw.
-anstellt, ist das zuständige Amt 23 vorgängig anzuhören.
+anstellt, ist das zuständige Amt 24 vorgängig anzuhören.
 2 In den übrigen Fällen unterbreitet die Anstellungsbehörde ihren Vorschlag
-zur Einreihung, Neubewertung, Neueinreihung oder Beförderung dem zuständigen Amt 24 . Können sie sich nicht einigen, entscheidet der Regierungsrat.
+zur Einreihung, Neubewertung, Neueinreihung oder Beförderung dem zuständigen Amt 25 . Können sie sich nicht einigen, entscheidet der Regierungsrat.
 2. Abschnitt:
 
 Zulagen, Dienstaltersgeschenk und
@@ -760,8 +766,8 @@ fektiv geleisteten Dienstjahren ein Dienstaltersgeschenk im Betrag einer
 Monatsbesoldung ausgerichtet. Nach 25 Jahren beträgt die Gratifikation
 einmalig anderthalb und nach 40 Jahren einmalig zwei Monatslöhne.
 ___________
-23
 24
+25
 
 Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
 Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
@@ -783,7 +789,7 @@ Familien- und Haushaltszulage
 1 Die Familienzulagen werden als Geburts- und als Kinderzulagen ausge-
 
 richtet. Anspruch und Höhe dieser Zulagen richten sich nach dem Gesetz
-über die Familienzulagen 25 .
+über die Familienzulagen 26 .
 2 Angestellte, die Anspruch auf eine Kinderzulage haben, erhalten jährlich
 eine Haushaltszulage von 1200 Franken.
 Artikel 51
@@ -803,7 +809,7 @@ Der Regierungsrat regelt die Entschädigung für:
 a) Überzeit, Nacht-, Sonntags- und Pikettdienst;
 b) Dienstleistungen, die die Mitarbeit von Familienangehörigen oder Drittpersonen erfordern;
 c) Stellvertretungs- und andere Aufgaben ausserhalb des Arbeitsplatzwertes;
-d) besondere Aufgaben der Lehrpersonen, wie Klassenlehrperson, Betreuung von Matura- und selbstständigen Vertiefungsarbeiten. 26
+d) besondere Aufgaben der Lehrpersonen, wie Klassenlehrperson, Betreuung von Matura- und selbstständigen Vertiefungsarbeiten. 27
 3. Abschnitt:
 
 Entlöhnung während der Verhinderung
@@ -822,12 +828,12 @@ Zivildienstes wird die volle Besoldung ausgerichtet, sofern die Dienstleistung
 die Dienstleistung je Kalenderjahr die Dauer von
 30 Arbeitstagen, gilt folgender reduzierter Lohnanspruch:
 ___________
-25
+26
 
 RB 20.2511
 Eingefügt durch LRB vom 5. November 2007, in Kraft gesetzt auf den 1. August 2008
 (AB vom 16. November 2007).
-26
+27
 
 15
 
@@ -842,11 +848,11 @@ oder Unterhaltspflicht
 80 %
 c)
 für verheiratete oder in eingetragener Partnerschaft lebende
-Personen ohne Kind 27
+Personen ohne Kind 28
 d)
 für verheiratete oder in eingetragener Partnerschaft lebende
 90 %
-Personen mit Kind 28
+Personen mit Kind 29
 3 Für freiwillige Dienstleistung ist die Zustimmung der zuständigen Direktion
 erforderlich.
 4 Die Erwerbsausfallentschädigung fällt dem Kanton zu, soweit sie den
@@ -881,11 +887,11 @@ der erlangt wird oder bis ein Rechtsanspruch entsteht, der die gleichen Leistung
 Anspruch jedoch längstens während 365 Tagen.
 3 Die Taggeldleistungen der Unfallversicherung fallen dem Kanton zu.
 ___________
-27
+28
 
 Fassung gemäss LRB vom 20. September 2006, in Kraft gesetzt auf den 1. Januar 2007
 (AB vom 6. Oktober 2006).
-28
+29
 Fassung gemäss LRB vom 20. September 2006, in Kraft gesetzt auf den 1. Januar 2007
 (AB vom 6. Oktober 2006).
 
@@ -914,14 +920,14 @@ Abtretung von Versicherungs- und Ersatzansprüchen
 
 Im Umfang der krankheits- oder unfallbedingten Lohnfortzahlung gehen die
 Ansprüche der angestellten Person gegenüber einer staatlichen Sozialversicherung, einer vom Kanton abgeschlossenen Unfall- oder Krankenversicherung sowie gegenüber haftpflichtigen Dritten auf den Kanton über.
-Artikel 59 29
+Artikel 59 30
 
 Bezahlter Mutterschaftsurlaub
 
 1 Mitarbeiterinnen,
 
 welche während der neun Monate unmittelbar vor der
-Niederkunft im Sinne des AHVG 30 obligatorisch versichert waren und in dieser Zeit mindestens fünf Monate lang eine Erwerbstätigkeit ausgeübt haben,
+Niederkunft im Sinne des AHVG 31 obligatorisch versichert waren und in dieser Zeit mindestens fünf Monate lang eine Erwerbstätigkeit ausgeübt haben,
 haben während 14 Wochen Anspruch auf bezahlten Mutterschaftsurlaub.
 2 Die Entschädigung für den bezahlten Mutterschaftsurlaub beträgt 80 Prozent des durchschnittlichen Erwerbseinkommens, höchstens aber 172
 Franken pro Tag. Zur Berechnung des massgeblichen Erwerbseinkommens
@@ -932,11 +938,11 @@ ist die Regelung der Mutterschaftsentschädigung gemäss der Bundesgesetzgebung 
 Für Mitarbeiterinnen, die den Schwangerschafts- oder Mutterschaftsurlaub beim Inkrafttreten dieser Änderung bereits angetreten haben, gilt das bisherige Recht.
 
 ___________
-29
+30
 
 Fassung gemäss LRB vom 14. Juni 2006, in Kraft gesetzt auf den 1. November 2006
 (AB vom 7. Juli 2006).
-30
+31
 SR 831.10
 
 17
@@ -1008,7 +1014,7 @@ zu. Sie üben dieses Recht durch ihre Personalverbände aus.
 lichen und betrieblichen Interessen möglichst frühzeitig über Tatsachen und
 Vorhaben, die für ihre Tätigkeit von Bedeutung sind.
 3 Der Regierungsrat fördert das Vorschlagswesen.
-Artikel 64 31
+Artikel 64 32
 
 Personalvorsorge
 
@@ -1023,7 +1029,7 @@ Datenschutz
 Personalverwaltung beauftragten Stellen sind berechtigt, zu
 diesem Zweck notwendige Personendaten zu erheben und zu bearbeiten.
 2 Der Datenschutz, namentlich das Einsichtsrecht in die persönlichen Daten
-der Angestellten, richtet sich nach dem Gesetz über den Schutz von Personendaten 32 .
+der Angestellten, richtet sich nach dem Gesetz über den Schutz von Personendaten 33 .
 5. Abschnitt:
 
 Diskriminierungsverbot
@@ -1047,19 +1053,19 @@ und den vorgesetzten Stellen geeignete Empfehlungen erteilt.
 3 Der Regierungsrat kann der Ombudsstelle weitere Aufgaben im Zusammenhang mit dem Diskriminierungsverbot übertragen.
 
 ___________
-31
+32
 
 Fassung gemäss LRB vom 16. November 2005, in Kraft gesetzt auf den 1. Januar 2006
 (AB vom 25. November 2005).
-32
+33
 RB 2.2511
 
 19
 
 2.4211
-5a. Abschnitt: Gesundheitsschutz 33
-Artikel 67a 34
-Die Bestimmungen des Arbeitsgesetzes 35 zum Gesundheitsschutz im Allgemeinen und bei Mutterschaft bleiben vorbehalten.
+5a. Abschnitt: Gesundheitsschutz 34
+Artikel 67a 35
+Die Bestimmungen des Arbeitsgesetzes 36 zum Gesundheitsschutz im Allgemeinen und bei Mutterschaft bleiben vorbehalten.
 6. Abschnitt:
 
 Ausnahmen
@@ -1082,7 +1088,7 @@ Kommission für Personalfragen
 1 Die Kommission für Personalfragen ist Gesprächspartnerin und beraten-
 
 des Organ des Regierungsrates in Personalangelegenheiten, namentlich
-beim Vollzug der Personalverordnung 36 .
+beim Vollzug der Personalverordnung 37 .
 2 Der Regierungsrat und die Personalverbände bezeichnen je die Hälfte der
 Kommission.
 3 Der Regierungsrat ordnet das Nähere in einem Reglement.
@@ -1090,24 +1096,24 @@ Artikel 70
 
 Zuständiges Amt
 
-1 Das zuständige Amt 37
+1 Das zuständige Amt 38
 
 berät die Verwaltung und koordiniert in Personalund Organisationsfragen. Es sorgt für eine einheitliche Anwendung der arbeits-rechtlichen Bestimmungen und erarbeitet die Grundlagen für die Personalpolitik. Diese Grundlagen berücksichtigen die Gleichstellung von Frau
 und Mann sowie die Anliegen behinderter Personen.
 
 ___________
-33
+34
 
 Eingefügt durch LRB vom 26. September 2001, in Kraft gesetzt auf den 1. Februar 2002
 (AB vom 5. Oktober 2001).
-34
+35
 Eingefügt durch LRB vom 26. September 2001, in Kraft gesetzt auf den 1. Februar 2002
 (AB vom 5. Oktober 2001).
-35
-SR 822.11
 36
-RB 2.4211
+SR 822.11
 37
+RB 2.4211
+38
 Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
 
 20
@@ -1129,7 +1135,7 @@ Personalrechtliche Verfügungen
 bei Streitigkeiten aus dem Arbeitsverhältnis keine Einigung zu
 Stande, erlässt die Anstellungsbehörde eine personalrechtliche Verfügung.
 2 Solche Verfügungen sind nach den Bestimmungen der Verordnung über
-die Verwaltungsrechtspflege 38 zu erlassen und direkt mit Verwaltungsgerichtsbeschwerde beim Obergericht anfechtbar.
+die Verwaltungsrechtspflege 39 zu erlassen und direkt mit Verwaltungsgerichtsbeschwerde beim Obergericht anfechtbar.
 3 Verfügungen über eine Neubewertung nach Artikel 46 sind zuerst mit Einsprache anfechtbar.
 Artikel 72
 
@@ -1147,8 +1153,8 @@ Kostenlosigkeit und Verfahren
 
 1 Streitigkeiten aus dem Arbeitsverhältnis sind für beide Parteien kostenlos,
 
-sofern der Streitwert die in Artikel 343 des schweizerischen Obligationenrechts 39 festgelegte Streitwertgrenze nicht übersteigt.
-2 Im Übrigen richtet sich das Verfahren nach den Bestimmungen der Verordnung über die Verwaltungsrechtspflege 40 .
+sofern der Streitwert die in Artikel 343 des schweizerischen Obligationenrechts 40 festgelegte Streitwertgrenze nicht übersteigt.
+2 Im Übrigen richtet sich das Verfahren nach den Bestimmungen der Verordnung über die Verwaltungsrechtspflege 41 .
 7. Kapitel:
 
 SCHLUSS- UND ÜBERGANGSBESTIMMUNGEN
@@ -1160,9 +1166,9 @@ Vollzug
 Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
 
 ___________
-38
 39
 40
+41
 
 RB 2.2345
 SR 220
@@ -1176,7 +1182,7 @@ Artikel 75
 Aufhebung bisherigen Rechts
 
 Die Dienst- und Besoldungsverordnung für die Mitarbeiter der kantonalen
-Verwaltung vom 12. Juli 1962 41 wird aufgehoben.
+Verwaltung vom 12. Juli 1962 42 wird aufgehoben.
 Artikel 76
 
 Änderung bisherigen Rechts
@@ -1193,7 +1199,7 @@ Angestellte, deren Amtsdauer beim Inkrafttreten dieser Verordnung
 noch nicht abgelaufen ist, gilt bis zum Ablauf der Amtsdauer das alte Recht.
 2 Die Wahlbehörde kann mit der nächsten Wiederwahl auf eine Amtsdauer
 den Vorbehalt verbinden, dass das alte Recht und die Amtsdauer nur gilt,
-bis die Personalverordnung 42 in Kraft ist.
+bis die Personalverordnung 43 in Kraft ist.
 3 Die Überführung der einzelnen Angestellten vom bisherigen in das neue
 Gehaltsystem hat möglichst kostenneutral zu erfolgen. Bei der Überführung
 wird der Lohn des Vorjahres garantiert.
@@ -1203,9 +1209,9 @@ Artikel 78
 Inkrafttreten
 
 1 Diese Verordnung untersteht dem fakultativen Referendum.
-2 Der Regierungsrat bestimmt, wann sie in Kraft tritt 43 . Er kann sie, gesamt-
+2 Der Regierungsrat bestimmt, wann sie in Kraft tritt 44 . Er kann sie, gesamt-
 
-haft oder für einzelne Angestelltengruppen, schrittweise in Kraft setzen 44 .
+haft oder für einzelne Angestelltengruppen, schrittweise in Kraft setzen 45 .
 
 Im Namen des Landrates
 Der Präsident: Josef Gisler-Gamma
@@ -1216,16 +1222,16 @@ Anhänge
 – Lohntabelle für das Lehrpersonal (Anhang 2)
 – Änderung bisherigen Rechts (Anhang 3)
 ___________
-41
+42
 
 RB 2.4211
 RB 2.4211
-43
-Vom Regierungsrat in Kraft gesetzt auf den 1. Januar 2001 (AB vom 9. Juni 2000).
 44
+Vom Regierungsrat in Kraft gesetzt auf den 1. Januar 2001 (AB vom 9. Juni 2000).
+45
 Art. 40 Abs. 3 vom Regierungsrat in Kraft gesetzt auf den 1. Januar 2002
 (AB vom 9. Juni 2000).
-42
+43
 
 22
 
@@ -1235,10 +1241,10 @@ Anhang 1
 23
 
 2.4211
-Anhang 2 45
+Anhang 2 46
 
 ___________
-45
+46
 
 Fassung gemäss LRB vom 3. September 2008, in Kraft gesetzt auf den 1. August 2009
 (AB vom 19. September 2008).
@@ -1249,10 +1255,10 @@ Fassung gemäss LRB vom 3. September 2008, in Kraft gesetzt auf den 1. August 20
 Anhang 3
 (Art. 76)
 Änderung bisherigen Rechts
-Die nachstehend erwähnten Rechtserlasse werden wie folgt geändert: 46
+Die nachstehend erwähnten Rechtserlasse werden wie folgt geändert: 47
 
 ___________
-46
+47
 
 Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
 
