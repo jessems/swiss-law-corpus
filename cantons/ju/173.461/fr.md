@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.461"
 title: "Ordonnance concernant le remboursement des dépenses des magistrats, fonctionnaires et employés de la République et Canton du Jura"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/45154/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/45156/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8417"
 format: "pdf"
 ---
@@ -53,9 +53,9 @@ Art. 4 1 Tout déplacement de service empêchant le fonctionnaire de
 prendre ses repas ou de loger au lieu habituel donne droit aux
 indemnités suivantes :
 a) 24 francs pour chaque repas principal;
-b) jusqu'à 100 francs pour la nuitée et le petit-déjeuner contre quittance;
-c) 15 francs par jour pour les dépenses accessoires lorsque son
-absence du lieu de travail habituel dure plus de douze heures.
+b)3) jusqu'à 150 francs au maximum pour la nuitée et le petit-déjeuner
+contre quittance;
+c)3) 15 francs lorsque le fonctionnaire passe une nuitée à l'extérieur.
 
 1
 
@@ -244,9 +244,12 @@ Le chancelier : Joseph Boinay
 1)
 2)
 
+3)
+
 RSJU 173.411
 Nouvelle teneur selon le ch. l de l'ordonnance du 28 janvier 2003, en vigueur depuis
 le 1er janvier 2003. Nouvelle teneur selon le ch. I de l'ordonnance du 9 décembre
-2008, en vigueur depuis le 1er janvier 2009
+Nouvelle teneur selon le ch. l de l'ordonnance du 29 novembre 2011, en vigueur
+depuis le 1er janvier 2012
 
 4
