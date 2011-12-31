@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "812.1"
 title: "Gewässergesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/20016/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/20018/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4612"
 format: "pdf"
 ---
@@ -29,23 +29,16 @@ beschliesst:
 1. KAPITEL
 Allgemeine Bestimmungen
 Art. 1
-
 Gegenstand
-
-1
-
-Dieses Gesetz regelt den Vollzug der Bundesgesetzgebung über den
+1 Dieses Gesetz regelt den Vollzug der Bundesgesetzgebung über den
 Schutz der Gewässer und den Wasserbau und enthält die kantonalen
 Bestimmungen über die Gewässerbewirtschaftung.
 2 Die Trinkwasserkontrolle und -verteilung sowie die Nutzbarmachung der
 Wasserkraft der Fliessgewässer werden unter Vorbehalt der Artikel 10 und
 11 durch die Spezialgesetzgebung geregelt.
 Art. 2
-
 Gewässerbewirtschaftung
-
 1 Als Gewässerbewirtschaftung gelten alle Massnahmen, die den Schutz der
-
 ober- und unterirdischen Gewässer, den Schutz der Wasservorkommen
 sowie die Nutzung der Gewässer und den Wasserbau an Fliessgewässern
 und Seen betreffen.
@@ -113,10 +106,8 @@ Gewässergesetz
 
 Raumplanung gilt sinngemäss für den Richtplan der Einzugsgebiete.
 5 Der Richtplan wird überprüft, wenn sich die Situation merklich verändert
-
 hat, mindestens aber alle 10 Jahre.
 6 Er beinhaltet auch den regionalen Entwässerungsplan (REP) nach Artikel
-
 4 GSchV.
 Art. 5
 Aufsicht
@@ -336,13 +327,10 @@ Die Inhaberinnen und Inhaber von Grundwasserfassungen oder
 -anreicherungsanlagen stellen sicher, dass der Plan und das Reglement der
 Grundwasserschutzzonen beachtet werden.
 Art. 20
-
 Grundwasserschutzareale
-
 1 Der Staat erstellt die Pläne der Grundwasserschutzareale (Art. 21 Abs. 1
-
 GSchG).
-Das Genehmigungsverfahren für die kantonalen Nutzungspläne nach
+2 Das Genehmigungsverfahren für die kantonalen Nutzungspläne nach
 Artikel 22 RPBG gilt sinngemäss für die Grundwasserschutzareale. Nach
 Abschluss des Verfahrens werden die Areale zur Information in den
 Zonennutzungsplan übertragen.
@@ -352,8 +340,6 @@ späteren Inhaberinnen und Inhaber der Grundwasserfassungen oder
 -anreicherungsanlagen überwälzt (Art. 21 Abs. 2 GSchG).
 4 In einem Grundwasserschutzareal dürfen keine neuen Arbeitszonen
 ausgeschieden werden.
-2
-
 Art. 21
 
 Schadendienst und Gewässerschutzpolizei (Art. 49 GSchG)
@@ -405,11 +391,8 @@ Die Fliessgewässer und Seen sowie ihre Ufer werden über den
 Zonennutzungsplan als Schutzzonen nach Raumplanungsgesetzgebung
 definiert.
 Art. 25
-
 Minimaler Raumbedarf von Fliessgewässern
-
 1 Der minimale Raumbedarf von Fliessgewässern dient dem Schutz vor
-
 Hochwasser und der Gewährleistung der natürlichen Funktionen des
 Gewässers. Er wird vom Staat festgelegt.
 2 Ist der minimale Raumbedarf eines Fliessgewässers nicht festgelegt, so
@@ -522,11 +505,10 @@ angefertigt werden.
 2 Die Eigentumsübertragungen nach diesem Artikel sind von Grundbuchund Handänderungsgebühren befreit.
 Art. 33
 b) Anmerkung
+1
 Die provisorische schriftliche Vereinbarung zwischen der
 Eigentümerschaft und dem Gemeinwesen über den Landerwerb für
 Wasserbauarbeiten kann im Grundbuch angemerkt werden.
-
-1
 
 10
 
@@ -538,10 +520,10 @@ Gewässergesetz
 
 Der Anmeldung ist eine Kopie der Vereinbarung beizufügen.
 3 Bei der Eintragung des Eigentumsübergangs löscht die Verwalterin oder
-
 der Verwalter des Grundbuchs die Anmerkung von Amtes wegen.
 2. ABSCHNITT
 Wasserbaupolizei
+
 Art. 34
 Verbote
 Es ist untersagt:
@@ -557,7 +539,7 @@ e) die Schifffahrt oder den freien Durchgang auf den öffentlichen Sachen
 durch Arbeiten oder sonst wie zu behindern.
 Art. 35
 Massnahmen
-Der Staat kann anordnen, dass Bauten, Anlagen und Lager, die ohne
+1 Der Staat kann anordnen, dass Bauten, Anlagen und Lager, die ohne
 Bewilligung erstellt wurden, beseitigt werden und der ursprüngliche
 Zustand wiederhergestellt wird; die fehlbare Person trägt die entstehenden
 Kosten.
@@ -569,8 +551,6 @@ Eigentümers abgebrochen oder instand gesetzt werden.
 nicht mehr zweckgemäss genutzt, so kann der Staat anordnen, dass sie
 aufgehoben und die Örtlichkeiten instand gestellt werden und dass der
 Wasserlauf nötigenfalls an seinem alten Ort wiederhergestellt wird.
-1
-
 Art. 36
 
 Materialgewinnung aus öffentlichen Gewässern
@@ -579,6 +559,7 @@ Materialgewinnung aus öffentlichen Gewässern
 
 Bewilligung nach Artikel 44 GSchG und Artikel 21 Abs. 1 des Gesetzes
 vom 4. Februar 1972 über die öffentlichen Sachen.
+
 11
 
 Gewässergesetz
@@ -611,11 +592,8 @@ Unterhaltsarbeiten an Wasserläufen verwendet.
 3. ABSCHNITT
 Bauwerke für die konzessionierte Schifffahrt
 Art. 37
-
 Bau- und Erhaltungspflicht
-
 1 Die Häfen und Anlegestellen, die von Schiffen eines konzessionierten
-
 Schifffahrtsunternehmens
 benützt
 werden,
@@ -654,8 +632,11 @@ daraus abgeleiteten Massnahmen, für die der Staat zuständig ist;
 d) die Überwachung des Zustands der ober- und unterirdischen Gewässer;
 e) die Information, Schulung und Beratung.
 Art. 39
+
 Aufgaben des Einzugsgebiets
+
 1 Die Gemeinden des Einzugsgebiets finanzieren:
+
 a) die Ausarbeitung des Richtplans des Einzugsgebiets;
 b) den Aufbau der Strukturen, die für die Verwaltung des Richtplans des
 Einzugsgebiets nötig sind;
@@ -710,11 +691,8 @@ gesamten Grundstücks zu einer untragbaren Belastung führen würde.
 4 Bei nicht überbauten, jedoch anschliessbaren Grundstücken wird eine
 Vorzugslast erhoben, die höchstens 70 % der Anschlussgebühr beträgt.
 Art. 42
-
 c) Jährliche Grundgebühr
-
 1 Die jährliche Grundgebühr dient der Finanzierung:
-
 a) der Fixkosten (Schuldentilgung und Zinsen) und der später anfallenden
 Kosten für den Werterhalt der Abwasseranlagen;
 b) der Kosten für die im GEP vorgesehenen Abwasseranlagen
@@ -751,24 +729,17 @@ e) festgelegt.
 2. ABSCHNITT
 Wasserbau an Fliessgewässern und Seen
 Art. 45
-
 Kosten
-
 1 Die Kosten der Grundlagenbeschaffung nach Artikel 27 WBV werden
-
 vom Staat getragen.
 2 Die Kosten der Ausbau-, Instandsetzungs- und Unterhaltsarbeiten gehen
-
 zu Lasten der betroffenen Gemeinde. Diese kann von den betroffenen
 Drittpersonen eine Beteiligung verlangen.
 3 Die Kosten der Arbeiten nach Artikel 27 Abs. 3 und 4 werden von der
 Betreiberin oder vom Betreiber des künstlichen Sees getragen.
 Art. 46
-
 Beteiligung von Drittpersonen
-
 1 Von einer Drittperson kann eine finanzielle Beteiligung verlangt werden,
-
 wenn die Ausbau-, Instandsetzungs- und Unterhaltsarbeiten:
 a) ihr einen besonderen Vorteil verschaffen, oder
 b) erforderlich oder teurer werden, weil sich Bauten oder Anlagen in
@@ -870,14 +841,10 @@ Subvention nicht überschreiten.
 3. ABSCHNITT
 Bauwerke für die konzessionierte Schifffahrt
 Art. 53
-
 Kosten
-
 1 Die Erstellungskosten der Bauwerke für die konzessionierte Schifffahrt
-
 (Art. 37) werden von der Gemeinde getragen.
 2 Stellt ein Hafen oder ein Anlegeplatz für andere Gemeinden oder Dritte
-
 einen besonderen Vorteil dar, so wird eine finanzielle Beteiligung verlangt.
 Diese Beteiligung wird aufgrund der entstehenden Vorteile festgelegt. Der
 Perimeter und die anwendbaren Kriterien werden im Ausführungsreglement
@@ -896,7 +863,6 @@ die Gewässer
 1 Die Kosten für eine Massnahme, die wegen einer nachteiligen Einwirkung
 nötig wurde, werden von der Verursacherin oder vom Verursacher getragen
 (Art. 59 des Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz).
-
 17
 
 Gewässergesetz
@@ -906,6 +872,7 @@ Gewässergesetz
 2 Bei mehreren Verursacherinnen und Verursachern werden die Kosten im
 
 Verhältnis ihrer Verantwortung aufgeteilt.
+3
 Sind die Verursacherinnen und Verursacher unbekannt oder
 zahlungsunfähig, so werden die Kosten je zur Hälfte vom Staat und von der
 Gemeinde getragen, auf deren Gebiet der Schaden verursacht wurde.
@@ -913,25 +880,16 @@ Gemeinde getragen, auf deren Gebiet der Schaden verursacht wurde.
 näher geregelt.
 5 Die Kosten werden auf der Basis des vom Staatsrat festgelegten Tarifs
 berechnet.
-3
-
 Art. 56
 
 Gesetzliches Grundpfandrecht
 
 Die in diesem Gesetz oder einem Gemeindereglement vorgesehenen
-Gebühren, Abgaben, Steuern, Beiträge und Kosten sind durch ein
-gesetzliches Grundpfandrecht sichergestellt. Diese Pfandrechte werden
-nicht eingetragen, sind unter sich im selben Rang und gehen allen
-eingetragenen Grundpfandrechten gemäss Artikel 324 Ziff. 5 des
-Einführungsgesetzes vom 22. November 1911 zum Schweizerischen
-Zivilgesetzbuch für den Kanton Freiburg vor.
+Gebühren, Abgaben, Steuern, Beiträge und Kosten werden durch ein
+gesetzliches Grundpfandrecht sichergestellt (Art. 324 EGZGB).
 Art. 57
-
 Gebühren
-
 1 Für die Bewilligungen, Kontrollen, Analysen und übrigen Leistungen, die
-
 in diesem Gesetz und in den entsprechenden Ausführungsbestimmungen
 vorgesehen sind, werden Gebühren erhoben.
 2 Die Höhe der kantonalen Gebühren wird vom Staatsrat festgelegt,
@@ -948,22 +906,24 @@ Abrufverfahren zur Verfügung gestellt werden.
 2 Im Ausführungsreglement wird festgelegt, welche Daten zur Verfügung
 gestellt und welche Instanzen mit der Übermittlung beauftragt werden.
 Art. 59
+
 Enteignung
+
 Folgende Werke und Massnahmen entsprechen einem öffentlichen
 Interesse im Sinne des Gesetzes über die Enteignung:
 a) die Anlagen und Einrichtungen, die dem Gewässerschutz, der Ableitung
 oder der Reinigung des Abwassers dienen;
+b) die Grundwasserschutzareale und -zonen sowie die besonders
+gefährdeten Gewässerschutzbereiche;
+c) der Ausbau und die Revitalisierung von Fliessgewässern.
 
 18
 
 Gewässergesetz
 
-812.1
-
-b) die Grundwasserschutzareale und -zonen sowie die besonders
-gefährdeten Gewässerschutzbereiche;
-c) der Ausbau und die Revitalisierung von Fliessgewässern.
 Art. 60
+
+812.1
 
 Ausführungsreglement
 
@@ -984,7 +944,6 @@ zuständigen Dienststelle übertragen.
 Strafbestimmungen
 Art. 61
 1 Mit Busse wird bestraft, wer:
-
 a) den in den Plänen und Reglementen der Grundwasserschutzzonen
 festgelegten Bestimmungen zuwiderhandelt (Art. 17);
 b) die Arbeiten an Ufern von künstlichen Seen nicht ausführt (Art. 27 Abs.
@@ -1040,11 +999,8 @@ Gesuch um eine Bundessubvention eingereicht wurde.
 getroffen wurden, bleiben gültig, doch müssen die Bauarbeiten innerhalb
 der Frist beendet werden, die in der Verfügung festgelegt ist.
 Art. 64
-
 Wasserbauunternehmen
-
 1 Die nach bisherigem Recht bestehenden Wasserbauunternehmen müssen
-
 aufgelöst oder in Gemeindeverbände umgewandelt werden. Ihre Rechte und
 Pflichten werden von den betroffenen Gemeinden übernommen.
 2 Wasserbauunternehmen, die wichtige Wasserbauarbeiten durchführen,
@@ -1121,8 +1077,11 @@ Inkrafttreten und Referendum
 
 1 Der Staatsrat setzt das Inkrafttreten dieses Gesetzes fest. 1)
 2 Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht
-
 dem Finanzreferendum.
 1) Datum des Inkrafttretens: 1. Januar 2011 (StRB 23.2.2010).
+
+Genehmigung
+Die Änderung vom 8.9.2011 ist vom Eidgenössischen Justiz- und
+Polizeidepartement am 21.12.2011 genehmigt worden.
 
 22
