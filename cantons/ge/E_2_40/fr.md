@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 40"
 title: "Loi concernant le traitement et la retraite des magistrats du pouvoir judiciaire"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/176075/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/176076/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31475"
 format: "pdf"
 ---
@@ -27,38 +27,34 @@ Art. 1 (33) Principe
 1 Les traitements des magistrats du pouvoir judiciaire (ci-après : magistrats) sont déterminés selon l’échelle prévue à l’article 2 de la loi concernant le traitement et les diverses
 prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers (36), du 21 décembre 1973 (ci-après : la loi sur les traitements).
 2 Ils sont adaptés conformément aux dispositions prévues par l’article 14 de la loi sur les traitements.
-3 Les articles 10 et 12 de la loi sur les traitements sont également applicables aux magistrats.
-Art. 2 (25) Traitements
-1 Les traitements sont fixés comme suit :
-a) procureur général : classe 33, position 17; (35)
-b) premiers procureurs, procureurs, juges titulaires au Tribunal civil, juges titulaires au Tribunal pénal, juges titulaires au Tribunal tutélaire et Justice de paix, juges titulaires au
-Tribunal des mineurs, juges titulaires au Tribunal administratif de première instance, juges titulaires à la Cour de justice : classe 31.(37)
-2 L'article 11, alinéa 2, phrase 2, de la loi sur les traitements s'applique. (33)
-3 L'article 13 de la loi sur les traitements s'applique pour les magistrats issus de la fonction publique. (33)
+Art. 2 (41) Traitements
+1 Le traitement du procureur général correspond à la classe 33, position 22.
+2 Le traitement initial des autres magistrats titulaires correspond à la position 10 de la classe 32. Au début de chaque année civile et après 6 mois au moins d’activité dans leur charge,
+les magistrats ont droit, jusqu’au moment où le maximum de leur classe de fonction est atteint, à l’augmentation annuelle prévue par l’échelle des traitements.
+3 Le traitement est payé en 13 mensualités égales, représentant chacune le 1/13 du traitement annuel fixé selon les dispositions qui précèdent. La 13 e mensualité est versée avec le
+traitement du mois de décembre. Elle est calculée prorata temporis pour les magistrats qui sont entrés en fonction ou qui la quittent en cours d’année.
 Art. 3 (31)
 Art. 4 (22) Indemnités
 1 Les magistrats qui exercent une des charges désignées ci-après ont droit, en plus de leur traitement, à une indemnité annuelle fixée à :
-a) 5% du minimum de la classe 31, à l’exclusion du 13 e salaire, pour le président du Tribunal civil, du Tribunal pénal, du Tribunal tutélaire et Justice de paix, du Tribunal des
-mineurs, du Tribunal administratif de première instance, de la Cour de justice;(37)
-b) 3% du minimum de la classe 31, à l’exclusion du 13 e salaire, pour les premiers procureurs, pour les vice-présidents du Tribunal civil, du Tribunal pénal, du Tribunal tutélaire et
-Justice de paix, du Tribunal des mineurs, de la Cour de justice.(37)
+a) 5% de la classe 32, position 10, à l’exclusion du 13 e salaire, pour les présidents de juridiction;
+b) 3% de la classe 32, position 10, à l’exclusion du 13 e salaire, pour les premiers procureurs et les vice-présidents de juridiction;
+c) 5% de la classe 32, position 10, à l’exclusion du 13 e salaire, pour les juges de la Cour de justice. (41)
 2 Il n’est pas tenu compte de ces indemnités dans le calcul de la pension de retraite.
-Art. 5 (37) Autres indemnités
+3 L’indemnité prévue à l’alinéa 1, lettre c, est cumulée, le cas échéant, avec celles des lettres a et b. (41)
+Art. 5 (39) Indemnités aux juges de la Cour d’appel du pouvoir judiciaire, aux juges suppléants et aux juges assesseurs
 Un règlement du Conseil d’Etat fixe le montant des indemnités que reçoivent :
-a) (38)
-b) les juges de la Cour d’appel du pouvoir judiciaire;
-c) les juges assesseurs;
-d) les juges suppléants.
+a) les juges de la Cour d’appel du pouvoir judiciaire;
+b) les juges suppléants;
+c) les juges assesseurs.
 
 Chapitre II(26) Caisse de prévoyance
 Art. 6 (26) Statut
-1 Il est institué une caisse de prévoyance des magistrats du pouvoir judiciaire (ci-après : caisse de prévoyance).
+1 Il est institué une caisse de prévoyance des magistrats du pouvoir judiciaire (ci-après : la caisse de prévoyance).
 2 La caisse de prévoyance est une institution de droit public, possédant la personnalité juridique et ayant son siège à Genève, à l’office du personnel de l’Etat. Sa durée est
 indéterminée.
 3 La caisse de prévoyance a pour but d’assurer les magistrats du pouvoir judiciaire contre les risques économiques de la vieillesse, de l’invalidité et de la mort.
-4 La caisse de prévoyance est inscrite dans le registre de la prévoyance professionnelle auprès du service de surveillance des fondations et des institutions de prévoyance et s’engage
-à appliquer les dispositions de la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité, du 25 juin 1982 (ci-après : loi fédérale), ainsi que ses ordonnances
-d’application.
+4 La caisse de prévoyance est soumise à la surveillance de la prévoyance professionnelle et est inscrite au registre légal. Elle s'engage à appliquer les dispositions de la loi fédérale sur
+la prévoyance professionnelle vieillesse, survivants et invalidité, du 25 juin 1982 (ci-après : la loi fédérale), ainsi que ses ordonnances d'application. (42)
 Art. 7 (26) Administration(30)
 1 La caisse de prévoyance est gérée par une commission composée de 4 membres dont 2 sont nommés par le Conseil d’Etat, les 2 autres étant désignés par la Commission de
 gestion du pouvoir judiciaire. Les membres sont désignés avant le 1er mars de l’année qui suit l’élection générale des membres du pouvoir judiciaire. (30)
@@ -74,11 +70,11 @@ Art. 9 (26) Affiliation et contributions
 1 Le magistrat du pouvoir judiciaire (ci-après : magistrat) est affilié à la caisse de prévoyance dès le début de sa magistrature.
 2 Le traitement assuré par la caisse de prévoyance correspond à 12,26/13 du dernier traitement de base selon l'échelle des traitements à l'exclusion de toute autre prime ou indemnité.
 Le traitement assuré tient compte du taux d'activité du magistrat et sert de base au calcul des cotisations fixées par équivalence avec le taux du personnel de l'Etat (CIA).(35)
-3 Le traitement assuré déterminant (ci-après : le traitement déterminant) sert de base pour le calcul des prestations et des rachats. Il correspond au dernier traitement assuré, ramené à
+3 Le traitement assuré déterminant (ci-après : traitement déterminant) sert de base pour le calcul des prestations et des rachats. Il correspond au dernier traitement assuré, ramené à
 100%, multiplié par le taux moyen d’activité. Le taux moyen d’activité correspond à la moyenne arithmétique des taux d’activité enregistrés chaque mois à dater de l’affiliation à la
 caisse de prévoyance.(30)
-4 Le traitement assuré déterminant projeté (ci-après : le traitement déterminant projeté) sert de base au calcul des pensions d’invalidité; il correspond au dernier traitement assuré,
-ramené à 100%, multiplié par le taux moyen d’activité acquis à l’ouverture de la pension et projeté jusqu’à l’âge de 65 ans. (30)
+4 Le traitement assuré déterminant projeté (ci-après : traitement déterminant projeté) sert de base au calcul des pensions d’invalidité; il correspond au dernier traitement assuré, ramené
+à 100%, multiplié par le taux moyen d’activité acquis à l’ouverture de la pension et projeté jusqu’à l’âge de 65 ans.(30)
 5 L’Etat de Genève garantissant le paiement des prestations dues, aucune fortune n’est constituée. La retenue effectuée sur le traitement assuré du magistrat, à titre de contribution à
 la constitution des pensions, entre dans les recettes de l’Etat de même que les éventuels rachats.(31)
 Art. 10(26) Pension de retraite
@@ -89,17 +85,18 @@ traitement déterminant. (30)
 santé satisfaisant. Les conditions de la transformation sont fixées par la commission.
 4 Lorsqu’un magistrat qui a été mis au bénéfice d’une pension en vertu de la présente loi ou de la loi concernant le traitement et la retraite des conseillers d’Etat et du chancelier d’Etat,
 du 17 décembre 1976, est réélu, sa pension de retraite est supprimée. Pour le calcul de la future pension de retraite, les années et fractions d’années afférentes à la précédente
-
 magistrature sont prises en considération.
 5 Le magistrat qui ne peut obtenir un taux de rente de 64% à l’âge de 65 ans peut présenter une demande de rachat d’années d’assurance jusqu’à l’âge de 55 ans ou dans un délai de
 6 mois à dater de son élection. En cas de rachat, l’âge de retraite est fixé à 65 ans sauf lorsque le rachat résulte du transfert de la prestation de libre passage d’une autre institution de
-prévoyance enregistrée.Le taux par mois de rachat est fixé de façon uniforme à 1,4% du traitement déterminant enregistré au moment de la date du calcul. (30)
-6 Lorsque le bénéficiaire, âgé de moins de 65 ans, occupe un emploi public fédéral, cantonal ou municipal (y compris les fonctions électives) et que le cumul de la pension et du
-traitement dépasse 100% du traitement du magistrat dans la même fonction, la pension est diminuée de l’excédent.
+prévoyance enregistrée. Le taux par mois de rachat est fixé de façon uniforme à 1,4% du traitement déterminant enregistré au moment de la date du calcul. (30)
+
+6 Lorsque le bénéficiaire occupe un emploi public fédéral, cantonal ou municipal (y compris les fonctions électives) ou lorsqu'il perçoit une prestation de retraite versée par une autre
+caisse de prévoyance publique suite à un tel emploi, et que le cumul de la pension due en vertu de la présente loi et du traitement (ou de la prestation) dépasse 100% du traitement
+assuré du magistrat, la pension est diminuée de l'excédent.(40)
 7 Lorsque le droit à la pension s’ouvre avant l’âge de 60 ans révolus, la pension est réduite de 1% de son montant pour chaque année ou fraction d’année de différence entre l’âge du
 bénéficiaire à la date d’ouverture de la pension et l’âge de 60 ans révolus.
 8 Le magistrat dont le droit à la pension s’ouvre avant l’âge de 60 ans peut demander que sa pension ne soit servie qu’à partir de l’âge de 60 ans révolus. Dans ce cas, la pension ne
-subit pas de réduction prévue par l’alinéa 7 ci-dessus.
+subit pas de réduction prévue par l’alinéa 7 ci‑dessus.
 Art. 11(26) Pension d’invalidité
 1 Le magistrat qui, par suite de maladie ou d’accident, est de manière durable incapable d’exercer partiellement ou totalement son mandat ou qui touche une rente de l’assuranceinvalidité fédérale a droit à une pension d’invalidité complète.
 2 La pension d’invalidité est calculée sur la base du dernier traitement assuré déterminant, du degré d’invalidité et du taux de pension de retraite auquel le magistrat aurait eu droit s’il
@@ -135,6 +132,9 @@ sens de l’assurance-invalidité fédérale, n’est pas encore capable d’exe
 Cumul(30)
 5 Les pensions de conjoint ou de partenaire enregistré survivant et d’orphelin ne peuvent, au total, excéder 64% du dernier traitement déterminant du défunt; si celui-ci était pensionné
 (retraité ou invalide), l’échelle des traitements en vigueur lors du décès est prise en compte pour le calcul du cumul. (34)
+Art. 13A(41) Autres prestations aux survivants
+Lors du décès d’un magistrat, son conjoint ou partenaire enregistré survivant, ses enfants mineurs ou, à défaut, toute personne qui constituait pour lui une charge légale complète de
+famille, reçoivent une allocation globale égale à 3 mois du dernier traitement du défunt, en sus de celui du mois courant.
 Art. 14(26) Responsabilité d’un tiers
 Lorsqu’un événement assuré engage la responsabilité d’un tiers, le membre ou ses ayants droit sont tenus de céder, avec effet à la date de survenance de l’événement assuré, leurs
 droits à la caisse de prévoyance, à concurrence de ses prestations.
@@ -169,8 +169,8 @@ reste acquis à la caisse de prévoyance.(28)
 sont déduits du capital. Le solde éventuel est soumis aux dispositions des alinéas 3 à 7.(28)
 Art. 17(26) Dispositions communes
 1 Dans le calcul des pensions de retraite ou d’invalidité prévues par la présente loi, les années de magistrature sont comptées à partir de la date d’entrée en fonction, une année
-entamée étant comptée pour une année entière.
 
+entamée étant comptée pour une année entière.
 2 Les pensions et indemnités doivent être au moins équivalentes aux prestations prévues par la loi fédérale. L’administration de la caisse de prévoyance tient compte des avoirs de
 vieillesse au sens de cette loi et communique leur montant aux bénéficiaires lors de l’attribution d’une prestation.
 3 Lorsque le bénéficiaire d’une pension de retraite ou d’invalidité reçoit également une pension d’une corporation de droit public autre que l’Etat de Genève ou d’une institution de
@@ -199,6 +199,11 @@ Modification du 13 novembre 2008
 6 Toutefois, dans l'hypothèse où le montant du traitement mensuel ainsi déterminé, part du 13 e salaire incluse, serait moins élevé que le montant du traitement calculé sur la base de
 l'échelle 2008 indexée, part de la prime fidélité incluse, la différence ainsi calculée et indexée sera versée en sus du traitement mensuel.(35)
 7 Les modalités de calcul de la différence de traitement sont définies par voie réglementaire. (35)
+Modification du 23 juin 2011
+
+8 Le traitement des magistrats visés à l’article 2, alinéa 2, en fonction au 1 er juillet 2011, est augmenté d’autant de positions que le magistrat comptait d’années de magistrature sans
+interruption au 30 juin 2011, sous réserve des années de blocage des annuités. La date déterminante est celle de l’entrée en fonction, une durée de 6 mois comptant pour une année
+entière. En cas d’interruption puis de reprise de l’activité de magistrat, les fractions d’années sont additionnées.(41)
 
 RSG
 
@@ -299,10 +304,18 @@ Entrée en vigueur
 31.08.2010
 26.09.2010
 28.11.2010
+27.05.2011
+10.06.2011
+23.06.2011
+14.10.2011
 
 31.08.2010
 01.01.2011
 01.01.2011
+27.09.2011
+30.08.2011
+01.07.2011
+01.01.2012
 
 Modifications :
 1. n.t. : 1/7°
@@ -349,3 +362,7 @@ n.t. : 2/1a, 4/1, 9/2, 16/1, 16A/2
 36. n.t. : rectification selon 7C/1, B 2 05 (1/1, 15/1)
 37. n.t. : 2/1b, 4/1a, 4/1b, 5
 38. a. : 5/a
+39. n.t. : 5
+40. n.t. : 10/6
+41. n. : 4/3, 13A, 18/8; n.t. : 2, 4/1; a. : 1/3
+42. n.t. : 6/4
