@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "140.1"
 title: "Staatsverwaltungsgesetz"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/76488/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/76491/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15305"
 format: "pdf"
 ---
@@ -971,10 +971,8 @@ a) die Generalsekretäre;
 b) die Leiter von Ämtern und Anstalten;
 c) ...;
 d) den Leiter des Dienstes für politische Planung und Controlling;
-e) Chefärzte und leitende Ärzte der kantonalen psychiatrischen Dienste und
-Laboratorien.
-2
-Sie kann sich weitere Wahlen vorbehalten.
+e) ... .
+2 Sie kann sich weitere Wahlen vorbehalten.
 b) Departemente und Staatskanzlei
 Art. 91.110
 1 Departemente und Staatskanzlei wählen, soweit keine andere Behörde
@@ -1138,7 +1136,8 @@ Bund und Kantonen vom 23. September 2007, nGS 43-40 (sGS 813.6); IV.
 Nachtrag vom 10. Juni 2008, nGS 43-108; V. Nachtrag vom 10. Juni 2008,
 nGS 43-109; Art. 41 des Datenschutzgesetzes vom 20. Januar 2009, nGS 4437 (sGS 142.1); VI. Nachtrag vom 16. November 2010, nGS 46-1; Art. 27
 des G über Aktenführung und Archivierung vom 19. April 2011, nGS 46-68
-(sGS 147.1).
+(sGS 147.1); Art. 19 des G über die Psychiatrieverbunde vom 25. Januar
+2011, nGS 46-108 (sGS 320.5).
 2 ABl 1993, 758.
 3 Aufgehoben; nGS 25-61 (sGS 111.1).
 4 Überholt; nGS 18-2 (sGS 111.11).
@@ -1179,8 +1178,8 @@ Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen.
 38 Aufgehoben durch III. Nachtrag.
 39 Fassung gemäss VI. Nachtrag.
 40 Aufgehoben durch IV. Nachtrag.
-41 Aufgehoben durch IV. Nachtrag.
 
+41 Aufgehoben durch IV. Nachtrag.
 42 Eingefügt durch III. Nachtrag.
 43 Eingefügt durch III. Nachtrag.
 44 Eingefügt durch III. Nachtrag.
@@ -1250,10 +1249,10 @@ Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
 106 In Vollzug ab 1. Juli 1996.
 107 In Vollzug ab 1. Juli 1996.
 108 Fassung gemäss IV. Nachtrag.
-109 Fassung gemäss IV. Nachtrag.
+109 Geändert durch G über die Psychiatrieverbunde.
 110 Geändert durch V. Nachtrag zur VRP.
-111 Fassung gemäss IV. Nachtrag.
 
+111
 112
 113
 114
@@ -1275,6 +1274,7 @@ Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
 130
 131
 
+Fassung gemäss IV. Nachtrag.
 In Vollzug ab 1. Juli 1996.
 Fassung gemäss III. Nachtrag.
 Geändert durch G über Aktenführung und Archivierung.
