@@ -4,8 +4,8 @@ sr: "632.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/1984/1447_1447_1447"
 title: "Verordnung vom 3. Dezember 1984 über die Durchführung des GATT-Übereinkommens über den Handel mit Zivilluftfahrzeugen"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1447_1447_1447/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1447_1447_1447-20070101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1447_1447_1447/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1447_1447_1447-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über die Durchführung des GATT-Übereinkommens
 über den Handel mit Zivilluftfahrzeugen
-vom 3. Dezember 1984 (Stand am 2. August 2006)
+vom 3. Dezember 1984 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 in Ausführung des Übereinkommens vom 12. April 19791
@@ -52,7 +52,6 @@ Nr.5
 
 Bezeichnung der Ware
 
-Luftfahrzeuge und deren Teile, zur Verwendung in der Zivilluftfahrt
 3917.
 2100/
 3100
@@ -92,14 +91,18 @@ Luftfahrzeuge und deren Teile, zur Verwendung in der Zivilluftfahrt
 7007.
 2100
 
+Rohre und Schläuche mit Zubehör ausgerüstet (z. B. Nippel, Bogen,
+Verbindungsstücke), steife oder biegsame, aus Kunststoffen; Zubehör davon,
+aus Kunststoffen
+
+Luftfahrzeuge und deren Teile, zur Verwendung in der Zivilluftfahrt
+
 4
+
 5
 
 2
 
-Rohre und Schläuche mit Zubehör ausgerüstet (z. B. Nippel, Bogen,
-Verbindungsstücke), steife oder biegsame, aus Kunststoffen; Zubehör davon,
-aus Kunststoffen
 Andere Waren aus Kunststoffen
 Profile aus kompaktem, vulkanisiertem Weichkautschuk, auf bestimmte Längen
 zugeschnitten
@@ -118,8 +121,9 @@ Reibungsbeläge, nicht montiert, für Bremsen, Kupplungen oder dergleichen, auf
 der Grundlage von Asbest oder anderen mineralischen Stoffen
 Windschutzscheiben aus mehrschichtigem Sicherheitsglas
 
-Fassung gemäss Anhang 4 Ziff. II 6 der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 2995).
+Fassung gemäss Anhang 4 Ziff. II 6 der V vom 28. Juni 2006 (AS 2006 2995). Bereinigt
+gemäss Anhang 3 Ziff. 8 der V vom 22. Juni 2011 über die Änderung des Zolltarifs, in
+Kraft seit 1. Jan. 2012 (AS 2011 3331).
 SR 632.10 Anhang
 
 Handel mit Zivilluftfahrzeugen – Durchführung des GATT-Übereinkommens
@@ -298,6 +302,7 @@ andere Gasturbinen
 – speziell für Luftfahrzeuge hergerichtete Toilettenblöcke
 
 Handel mit Zivilluftfahrzeugen – Durchführung des GATT-Übereinkommens
+
 Ex Tarif
 Nr.
 
@@ -339,12 +344,11 @@ Nr.
 8010/
 8093
 8518.
-1010/
+1090/
+2200
+2990
+3090/
 5000
-8520.
-9000
-8521.
-1000
 
 632.231
 
@@ -381,9 +385,6 @@ Entfrosten
 Mikrofone und Haltevorrichtungen dazu; Lautsprecher, auch in Gehäuse
 eingebaut; Kopf- und Ohrhörer, auch mit Mikrofon kombiniert; elektrische
 Tonfrequenzverstärker; elektrische Tonverstärker-Einrichtungen
-Magnetbandgeräte und andere Tonaufnahmegeräte, ohne eingebaute
-Tonwiedergabevorrichtung
-Videomagnetbandgeräte zur Bild- und Tonaufnahme- oder -wiedergabe
 
 5
 
@@ -396,6 +397,10 @@ Nr.
 
 Bezeichnung der Ware
 
+8519.
+8100
+8521.
+1000
 8522.
 9090
 8526.
@@ -405,10 +410,7 @@ Bezeichnung der Ware
 1000
 9090
 
-Baugruppen und Untergruppen für Waren der Nr. 8520.9000, bestehend aus
-zwei oder mehr als zwei zusammengesetzten Teilen
-Geräte für Funkmessung und -ortung (Radar), Geräte für Funknavigation und
-Geräte für Funkfernsteuerung
+Tonaufnahmegeräte, ohne eingebaute Tonwiedergabevorrichtung
 
 8531.
 1000/
@@ -422,8 +424,8 @@ Geräte für Funkfernsteuerung
 8544.
 3000
 8801.
-1000/
-9000
+0010/
+0090
 8802.
 1100/
 4000
@@ -441,13 +443,14 @@ Geräte für Funkfernsteuerung
 1000/
 2000
 9000
-9020.
-0000
-9023.
-0000
 
 6
 
+Videomagnetbandgeräte zur Bild- und Tonaufnahme- oder -wiedergabe
+Baugruppen und Untergruppen für Waren der Nr. 8519.8100, bestehend aus
+zwei oder mehr als zwei zusammengesetzten Teilen
+Geräte für Funkmessung und -ortung (Radar), Geräte für Funknavigation und
+Geräte für Funkfernsteuerung
 Antennen und Antennenreflektoren aller Art, als ausschliesslich oder hauptsächlich für Geräte der Nrn. 8525 bis 8527 bestimmt erkennbar; Baugruppen und
 Untergruppen für Geräte der Nr. 8526, bestehend aus zwei oder mehr als zwei
 zusammengesetzten Teilen, ihrer Beschaffenheit nach zum Einbau in zivile Luftfahrzeuge bestimmt
@@ -470,10 +473,6 @@ gefasst, ausgenommen solche aus optisch nicht bearbeitetem Glas,
 für Instrumente, Apparate oder Geräte
 Kompasse, einschliesslich Navigationskompasse; Instrumente, Apparate und
 Geräte für die Luftnavigation; Teile und Zubehör davon
-Atmungsapparate und -geräte und Gasmasken, ausgenommen Schutzmasken
-ohne mechanische Teile und ohne auswechselbares Filterelement; ausgenommen
-Teile davon
-Simulatoren für die Bodenwartung
 
 Handel mit Zivilluftfahrzeugen – Durchführung des GATT-Übereinkommens
 
@@ -484,6 +483,16 @@ Nr.
 
 Bezeichnung der Ware
 
+9020.
+0000
+
+Atmungsapparate und -geräte und Gasmasken, ausgenommen Schutzmasken
+ohne mechanische Teile und ohne auswechselbares Filterelement; ausgenommen
+Teile davon
+Simulatoren für die Bodenwartung
+
+9023.
+0000
 9025.
 1190/
 9000
@@ -493,7 +502,7 @@ Bezeichnung der Ware
 9090
 9030.
 1000/
-4000
+3900
 8400/
 8900
 9090
@@ -506,7 +515,7 @@ Bezeichnung der Ware
 9104.
 0000
 9109.
-1900/
+1000/
 9000
 9405.
 1000
