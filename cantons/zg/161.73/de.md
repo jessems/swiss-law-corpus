@@ -3,59 +3,114 @@ jurisdiction: "ZG"
 number: "161.73"
 title: "Verordnung über die Rückzahlung von Kosten in Zivil- und Strafverfahren"
 lang: "de"
-version: "2006-01-28"
-source: "https://www.lexfind.ch/tolv/107794/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/243075/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20377"
 format: "pdf"
 ---
 
+Kanton Zug
+
 161.73
 
 Verordnung
-über die Rückerstattung von Kosten
-in Zivil- und Strafverfahren
-vom 17. Januar 20061)
+über die Rückzahlung von Kosten in Zivil- und
+Strafverfahren
+(Rückzahlungsverordnung)
+Vom 15. Dezember 2011 (Stand 1. Januar 2012)
+
 Das Obergericht des Kantons Zug,
-gestützt auf § 51bis in Verbindung mit § 229 Abs. 1 der Zivilprozessordnung
-für den Kanton Zug vom 3. Oktober 19402) sowie § 10ter Abs. 5 und § 11bis
-Abs. 2 der Strafprozessordnung für den Kanton Zug vom 3. Oktober 19403),
+gestützt auf Art. 123 der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember 20081) und auf Art. 135 Abs. 4 lit. a
+der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom
+5. Oktober 20072),
 beschliesst:
-§1
+§ 1
 Grundsatz
 1
-Die Gerichte und Ämter der Zivil- und Strafrechtspflege bzw. die Gerichtskasse erinnern die Parteien, welchen die unentgeltliche Rechtspflege
-oder ein unentgeltlicher Rechtsbeistand bewilligt worden ist, nach rechtskräftigem Abschluss des Verfahrens periodisch an die vorläufig erlassenen
-Kosten. Sie fordern sie auf, die offenen Beträge zu bezahlen oder mit geeigneten Belegen nachzuweisen, dass sie nicht zu Vermögen gekommen sind.
+Die Obergerichtskanzlei, vertreten durch die Gerichtskasse, prüft regelmässig, ob Parteien, denen die unentgeltliche Rechtspflege oder die amtliche Verteidigung bewilligt wurde, zur Rückzahlung im Sinne von Art. 123
+ZPO bzw. Art. 135 Abs. 4 lit. a StPO in der Lage sind. Zu diesem Zweck
+fordert sie die Parteien auf, die offenen Beträge zu bezahlen oder nachzuweisen, dass eine Rückzahlung nicht möglich ist.
 2
-Das Gleiche gilt für den Fall, dass das Gericht bzw. Amt Kenntnis von
-einem Vermögensanfall erhält.
-§2
-Zuständigkeit
-Über das Vorhandensein von Vermögen gemäss § 51bis ZPO und darüber,
-ob und in welchem Umfang die erlassenen bzw. vorgeschossenen Kosten zurückzuerstatten sind, entscheidet im Streitfall das Kantonsgerichtspräsidium
-in Zivilsachen bzw. das Strafgerichtspräsidium in Strafsachen.
-GS 28, 599
-BGS 222.1
-3)
-BGS 321.1
+Die Parteien sind zur Mitwirkung verpflichtet. Reichen sie trotz Mahnung
+die verlangten Belege nicht ein, wird angenommen, sie seien zur Rückzahlung in der Lage.
+3
+Leisten die Parteien entsprechende Nachforderungen nicht freiwillig, leitet
+die Gerichtskasse das Betreibungsverfahren ein oder stellt bei der zuständigen Behörde Antrag auf Erlass eines nachträglichen Entscheides.
+4
+Das Gleiche gilt für den Fall, dass das Gericht bzw. die Staatsanwaltschaft
+Kenntnis von einer Verbesserung der wirtschaftlichen Verhältnisse erhält.
+
 1)
 2)
 
+SR 272
+SR 312.0
+
+GS 31, 361
+
 1
-2. A. – 1. 1. 2007 – 0
 
 161.73
-§3
+§ 2
+Zuständigkeit
+1
+Im Streitfall entscheiden in Zivilsachen die Einzelrichterin bzw. der Einzelrichter des Kantonsgerichts und in Strafsachen die zuständige Behörde
+nach Artikel 363 StPO darüber, ob und in welchem Umfang die wirtschaftlichen Verhältnisse einer Partei die Rückzahlung erlauben.
+§ 3
 Verfahren
-Das Verfahren richtet sich sinngemäss nach den Bestimmungen über das
-summarische Verfahren gemäss § 126 ff. ZPO.
-§4
-Inkrafttreten
-Diese Verordnung tritt am Tag nach der Publikation im Amtsblatt in
-Kraft1).
+1
+Das Verfahren bei bestrittener Rückzahlungsforderung richtet sich in Zivilsachen sinngemäss nach Art. 119 ZPO und in Strafsachen nach Art. 363
+ff. StPO.
+§ 4
+Übergangsbestimmungen und Inkrafttreten
+1
+Diese Verordnung tritt am 1. Januar 2012 in Kraft. Sie ist auch auf hängige Verfahren anwendbar.
+2
+Die Verordnung des Obergerichts über die Rückerstattung der Kosten in
+Zivil- und Strafverfahren vom 17. Januar 20063) wird aufgehoben.
 
-1)
+3)
 
 2
 
-Inkrafttreten am 28. Januar 2006
+GS 28, 599
+
+161.73
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+15.12.2011
+
+Inkrafttreten
+01.01.2012
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+GS Fundstelle
+GS 31, 361
+
+3
+
+161.73
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+
+4
+
+Beschluss
+15.12.2011
+
+Inkrafttreten
+01.01.2012
+
+Änderung
+Erstfassung
+
+GS Fundstelle
+GS 31, 361
