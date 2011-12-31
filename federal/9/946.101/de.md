@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/669"
 title: "Verordnung vom 25. Oktober 2006 über die Schweizerische Exportrisikoversicherung (SERV-V)"
 short: "SERV-V"
 lang: "de"
-version: "2011-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20111101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-669-20111101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-669-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 946.101
 
 (SERV-V)
-vom 25. Oktober 2006 (Stand am 1. November 2011)
+vom 25. Oktober 2006 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 11 Absatz 2, 17 Absatz 2, 29 Absatz 5 und 31 Absatz 5
@@ -135,7 +135,7 @@ Nicht anwendbar vom 1. Mai 2009 bis zum 31. Dez. 2015 (Ziff. II der Änd. vom
 Eingefügt durch Ziff. I der V vom 22. April 2009 (AS 2009 1625). Aufgehoben durch
 Ziff. I der V vom 12. Okt. 2011, mit Wirkung seit 1. Nov. 2011 (AS 2011 4601).
 
-Schweizerische Exportrisikoversicherung. V
+Schweizerische Exportrisikoversicherung - V
 
 Art. 8
 
@@ -279,7 +279,7 @@ allgemeinen Geschäftsbedingungen festgelegt.
 
 4
 
-Schweizerische Exportrisikoversicherung. V
+Schweizerische Exportrisikoversicherung - V
 
 946.101
 
@@ -416,13 +416,14 @@ in der Vergangenheit beruhen, gebildet.
 pflichtungen führen können, werden durch das Eigenkapital abgedeckt. Die Grundsätze zur Ermittlung des für die Gewährleistung einer nachhaltigen Risikofähigkeit
 der SERV notwendigen Eigenkapitals und die entsprechende Berechnung werden im
 Anhang der Jahresrechnung offen gelegt.
+
 6
 
 6
 
 [AS 1996 1651, 2000 1157, 2008 5945 Ziff. II. AS 2009 6137 Ziff. II 1]
 
-Schweizerische Exportrisikoversicherung. V
+Schweizerische Exportrisikoversicherung - V
 
 Art. 22
 
@@ -558,9 +559,9 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [AS 2002 2782, 2004 1269]
 [AS 1999 1542]
 [AS 1999 1543]
-Die Änderungen können AS 2006 4403 unter konsultiert werden.
+Die Änderungen können unter AS 2006 4403 konsultiert werden.
 
-Schweizerische Exportrisikoversicherung. V
+Schweizerische Exportrisikoversicherung - V
 
 Art. 31
 

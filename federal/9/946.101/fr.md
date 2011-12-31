@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/669"
 title: "Ordonnance du 25 octobre 2006 sur l'Assurance suisse contre les risques à l'exportation (OASRE)"
 short: "OASRE"
 lang: "fr"
-version: "2011-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20111101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-669-20111101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-669-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’Assurance suisse contre les risques à l’exportation
 (OASRE)
-du 25 octobre 2006 (Etat le 1er novembre 2011)
+du 25 octobre 2006 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 11, al. 2, 17, al. 2, 29, al. 5, et 31, al. 5, de la loi fédérale du
@@ -133,10 +133,10 @@ longer.
 
 2
 
-Cet alinéa n’est pas applicable du 1er mai 2009 au 31 déc. 2015 (ch. II des mod.
-du 22 avril 2009 - RO 2009 1625 et du 19 oct. 2011 - RO 2011 4601).
+Cet al. n’est pas applicable du 1er mai 2009 au 31 déc. 2015 (ch. II des mod. du
+22 avril 2009 – RO 2009 1625 et du 19 oct. 2011 – RO 2011 4601).
 
-Assurance suisse contre les risques à l’exportation
+Assurance suisse contre les risques à l'exportation
 
 Art. 8
 
@@ -147,8 +147,8 @@ Devoir d’information et de diligence
 Le requérant s’engage:
 a.
 
-à fournir à l’ASRE toutes les informations importantes pour la conclusion du
-contrat d’assurance, notamment en ce qui concerne la corruption et
+à fournir à l’ASRE toutes les informations importantes pour la conclusion
+du contrat d’assurance, notamment en ce qui concerne la corruption et
 l’environnement;
 
 b.
@@ -291,7 +291,7 @@ du contrat d’assurance. Les modalités sont réglées dans les conditions gén
 
 4
 
-Assurance suisse contre les risques à l’exportation
+Assurance suisse contre les risques à l'exportation
 
 Section 4
 
@@ -395,7 +395,7 @@ conseil d’administration.
 compte de ce profil et veille à la représentation appropriée des intérêts de la Confédération.
 3 La durée de la fonction des membres et leur âge limite sont régis par les art. 15 et
 
-16 de l’ordonnance du 3 juin 1996 sur les commissions5.
+16 de l’ordonnance du 3 juin 1996 sur les commissions5..
 Art. 19
 
 Organe de révision
@@ -438,7 +438,7 @@ référence pour les évaluations sont publiés dans l’annexe des comptes annu
 
 [RO 1996 1651, 2000 1157, 2008 5949. RO 2009 6137 ch. II 1]
 
-Assurance suisse contre les risques à l’exportation
+Assurance suisse contre les risques à l'exportation
 
 946.101
 
@@ -584,7 +584,7 @@ contre les risques à l’exportation9;
 [RO 1999 617]
 [RO 2002 2782, 2004 1269]
 
-Assurance suisse contre les risques à l’exportation
+Assurance suisse contre les risques à l'exportation
 
 946.101
 
@@ -644,7 +644,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2007.
 
 [RO 1999 1542]
 [RO 1999 1543]
-Les modifications peuvent être consultées au RO 2006 4403.
+Les mod. peuvent être consultées au RO 2006 4403 et 4703.
 [RO 1959 409, 1973 1024, 1978 1985, 1981 56, 1992 288 annexe ch. 63, 1996 2444.
 RO 2006 1801 art. 37 al. 1]
 
