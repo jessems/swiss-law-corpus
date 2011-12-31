@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.77"
 title: "Verfügung über die Zeichnungsberechtigung und die Delegation von Zuständigkeiten in der Finanzdirektion"
 lang: "de"
-version: "2010-04-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.77/versions/57/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.77/versions/511/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20665"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfügung über die Zeichnungsberechtigung und die Delegation von Zuständigkeiten in der Finanzdirektion
 
-Vom 3. März 2010 (Stand 1. April 2010)
+Vom 1. Dezember 2011 (Stand 1. Januar 2012)
 
 Die Finanzdirektion des Kantons Zug,
 
@@ -42,9 +42,9 @@ verfügt:
 - a) für den ganzen Aufgabenbereich der Finanzdirektion:
   -  die Direktionsvorsteherin oder der Direktionsvorsteher;
   -  die stellvertretende Direktionsvorsteherin oder der stellvertretende Direktionsvorsteher;
-  -  die Generalsekretärin oder der Generalsekretär bis zu einem Betrag von 50’000 Franken;
+  -  die Generalsekretärin oder der Generalsekretär bis zu einem Betrag von 150’000 Franken;
 - b) für den Aufgabenbereich eines Amtes:
-  -  die Amtsleiterinnen oder Amtsleiter bis zu einem Betrag von 50’000 Franken.
+  -  die Amtsleiterinnen oder Amtsleiter bis zu einem Betrag von 150’000 Franken.
 
 ###### § 4 Amtsinterne Zeichnungsberechtigungen
 
@@ -54,7 +54,7 @@ verfügt:
 
 ###### § 5 Personalgeschäfte
 
-<sup>1</sup> Die Amtsleiterinnen und Amtsleiter entscheiden unter Vorbehalt von § 2 Abs. 2 und 3 der Delegationsverordnung[^6] über individuelle Personalgeschäfte der ihnen unterstellten Mitarbeiterinnen und Mitarbeiter gestützt auf das Personalgesetz und die Vollziehungsverordnung zum Gesetz über das Arbeitsverhältnis des Staatspersonals (Personalverordnung, PV)[^7]. Ausgenommen sind folgende Personalgeschäfte
+<sup>1</sup> Die Amtsleiterinnen und Amtsleiter entscheiden unter Vorbehalt von § 2 Abs. 2 und 3 der Delegationsverordnung[^6] über individuelle Personalgeschäfte der ihnen unterstellten Mitarbeiterinnen und Mitarbeiter gestützt auf das Personalgesetz, die Vollziehungsverordnung zum Gesetz über das Arbeitsverhältnis des Staatspersonals (Personalverordnung, PV)[^7] sowie die Verordnung über die Arbeitszeit (Arbeitszeitverordnung)[^8]. Ausgenommen sind folgende Personalgeschäfte
 
 - a) Anstellung der stellvertretenden Amtsleiterinnen und Amtsleiter, der Abteilungsleiterinnen und Abteilungsleiter sowie der Bereichsleiterinnen und Bereichsleiter;
 - b) Beförderungen;
@@ -69,29 +69,29 @@ verfügt:
 
 ###### § 7 Vorbehalt weiterer Vorschriften
 
-<sup>1</sup> In allen Fällen bleiben die Zeichnungsvorschriften des Finanzhaushaltgesetzes, der Verordnung über die Zeichnungs- und Anweisungsberechtigung sowie der Weisung der Finanzdirektion zum Anweisungsverfahren im Zahlungsverkehr vom 5. Januar 2007 vorbehalten.
+<sup>1</sup> In allen Fällen bleiben die Zeichnungsvorschriften des Finanzhaushaltgesetzes, der Verordnung über die Zeichnungs- und Anweisungsberechtigung sowie der Weisung der Finanzdirektion zum Anweisungsverfahren im Zahlungsverkehr vom 7. September 2011 vorbehalten.
 
 ###### § 8 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verfügung über die Zeichnungsberechtigung und die Delegation von Zuständigkeiten in der Finanzdirektion vom 26. Februar 2007[^8] wird aufgehoben.
+<sup>1</sup> Die Verfügung über die Zeichnungsberechtigung und die Delegation von Zuständigkeiten in der Finanzdirektion vom 3. März 2010[^9] wird aufgehoben.
 
 ###### § 9 In-Kraft-Treten
 
-<sup>1</sup> Diese Verfügung tritt am 1. April 2010 in Kraft.
+<sup>1</sup> Diese Verfügung tritt am 1. Januar 2012 in Kraft.
 
-GS 30, 453
+GS 31, 315
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| 03.03.2010 | 01.04.2010 | Erlass | Erstfassung | GS 30, 453 |
+| 01.12.2011 | 01.01.2012 | Erlass | Erstfassung | GS 31, 315 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| Erlass | 03.03.2010 | 01.04.2010 | Erstfassung | GS 30, 453 |
+| Erlass | 01.12.2011 | 01.01.2012 | Erstfassung | GS 31, 315 |
 
 [^1]: BGS 153.1
 [^2]: BGS 154.21
@@ -100,4 +100,5 @@ GS 30, 453
 [^5]: BGS 153.7
 [^6]: BGS 153.3
 [^7]: BGS 154.211
-[^8]: GS 29, 109
+[^8]: BGS 154.214
+[^9]: GS 30, 453
