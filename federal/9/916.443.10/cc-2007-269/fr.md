@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/269"
 title: "Ordonnance du 18 avril 2007 concernant l'importation, le transit et l'exportation d'animaux et de produits animaux (OITE)"
 short: "OITE"
 lang: "fr"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/269/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-269-20110701-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/269/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-269-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 concernant l’importation, le transit
 et l’exportation d’animaux et de produits animaux
 (OITE)
-du 18 avril 2007 (Etat le 1er juillet 2011)
+du 18 avril 2007 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 14 et 15 de la loi du 16 décembre 2005 sur la protection des animaux1,
@@ -687,7 +687,7 @@ l’annexe 11 de l’Accord.
 Nouvelle teneur selon le ch. II 6 de l’annexe 8 à l’O du 25 mai 2011 concernant
 l’élimination des sous-produits animaux, en vigueur depuis le 1er juillet 2011
 (RO 2011 2699).
-http://www.bvet.admin.ch/ein_ausfuhr/01707/01712/index.html?lang=fr
+www.bvet.admin.ch/ein_ausfuhr/01707/01712/index.html?lang=fr
 Nouvelle teneur selon le ch. II 6 de l’annexe 8 à l’O du 25 mai 2011 concernant
 l’élimination des sous-produits animaux, en vigueur depuis le 1er juillet 2011
 (RO 2011 2699).
@@ -868,7 +868,7 @@ Art. 24
 
 Les œufs à couver et les emballages utilisés pour l’expédition de ces œufs vers les
 Etats membres de l’Union européenne doivent être munis d’un code de provenance
-composé des lettres CH-… et du numéro de l’exploitation d’origine.
+composé des lettres CH-... et du numéro de l’exploitation d’origine.
 Art. 2558
 
 Sous-produits animaux
@@ -1158,14 +1158,14 @@ des vétérinaires officiels; et
 
 d.
 
-des auxiliaires officiels.
+des assistants officiels68.
 
 3 Les vétérinaires officiels dirigeants sont responsables de l’exploitation du poste
 
 d’inspection frontalier et des contrôles qui y sont effectués. Ils veillent à disposer
-d’un nombre suffisant de vétérinaires officiels et si nécessaire d’auxiliaires officiels
+d’un nombre suffisant de vétérinaires officiels et si nécessaire d’assistants officiels
 pour effectuer les contrôles.
-4 Le vétérinaire officiel peut faire appel à des auxiliaires officiels pour:
+4 Le vétérinaire officiel peut faire appel à des assistants officiels pour:
 
 a.
 
@@ -1203,15 +1203,20 @@ e.
 
 les rapports à fournir à l’OVF et à l’OFSP.
 
-6 L’OVF fixe les heures de présence du Service vétérinaire de frontière.68
+6 L’OVF fixe les heures de présence du Service vétérinaire de frontière.69
 
 67
 68
+
+69
 
 16
 
 Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 1er oct. 2008
 (RO 2008 4157).
+Nouvelle expression selon le ch. II 7 de l’annexe 2 à l’O du 16 nov. 2011 (Formation des
+personnes travaillant dans le secteur vétérinaire public), en vigueur depuis le
+1er janv. 2012 (RO 2011 5803). Il a été tenu compte de cette mod. dans tout le texte.
 Introduit par le ch. I de l’O du 27 août 2008, en vigueur depuis le 1er oct. 2008
 (RO 2008 4157).
 
@@ -1226,16 +1231,17 @@ Service vétérinaire de frontière
 
 1 Les personnes visées à l’art. 34, al. 2, let. b à d, doivent avoir suivi une formation
 
-au sens de l’ordonnance du 24 janvier 2007 sur la formation de base, la formation
-qualifiante et la formation continue des personnes travaillant dans le Service vétérinaire public69.
-2 Les auxiliaires officiels sont formés par les vétérinaires officiels.
+au sens de l’ordonnance du 16 novembre 2011 concernant la formation de base, la
+formation qualifiante et la formation continue des personnes travaillant dans le
+secteur vétérinaire public70.71
+2 Les assistants officiels sont formés par les vétérinaires officiels.
 3 Les vétérinaires officiels dirigeants tiennent un registre des formations.
 4 L’OVF organise avec l’OFSP et l’Administration des douanes des cours de forma-
 
 tion et de perfectionnement pour le Service vétérinaire de frontière relatifs à
 l’exécution de la législation sur les épizooties, la protection des animaux, les denrées
 alimentaires et les douanes.
-Art. 3670
+Art. 3672
 
 Poste d’inspection frontaliers agréés
 
@@ -1252,7 +1258,7 @@ faire.
 3 Les postes d’inspection frontaliers doivent se situer sur l’emplacement officiel
 
 d’un bureau de douane au sens de l’art 29, al. 1, let. c, de la loi du 18 mars 2005 sur
-les douanes71.
+les douanes73.
 4 Un poste d’inspection frontalier doit disposer des installations nécessaires pour
 
 effectuer le contrôle vétérinaire. Ces installations doivent être aménagées de manière
@@ -1269,11 +1275,16 @@ les installations nécessaires. L’OVF paye un loyer approprié à l’exploita
 moyens de transport, des installations, des équipements et des appareils, et interdire
 l’utilisation de moyens de transport inappropriés.
 
-69
 70
 71
 
+72
+73
+
 RS 916.402
+Nouvelle teneur selon le ch. II 7 de l’annexe 2 à l’O du 16 nov. 2011 (Formation des
+personnes travaillant dans le secteur vétérinaire public), en vigueur depuis le
+1er janv. 2012 (RO 2011 5803).
 Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 1er oct. 2008
 (RO 2008 4157).
 RS 631.0
@@ -1338,7 +1349,7 @@ Art. 39
 
 Contrôle vétérinaire de frontière
 
-1 Le DFE détermine les rubriques du tarif des douanes72 qui doivent faire l’objet
+1 Le DFE détermine les rubriques du tarif des douanes74 qui doivent faire l’objet
 
 d’un contrôle vétérinaire de frontière.
 2 Le contrôle vétérinaire de frontière comprend un contrôle documentaire, un contrô-
@@ -1351,7 +1362,7 @@ responsable de la décision finale.
 
 relatives à la provenance et à la destination du lot, à l’exploitation ou entreprise
 d’origine et à d’éventuelles contestations.
-72
+74
 
 18
 
@@ -1379,7 +1390,7 @@ d’un lot provenant d’un pays tiers par une inscription dans le DVCE.
 
 a.
 
-…73
+...75
 
 b.
 
@@ -1420,16 +1431,16 @@ assujettie à l’obligation de déclarer.
 4 Les mesures qui peuvent être prises sont régies par l’ordonnance du 18 avril 2007
 
 concernant l’importation et le transit d’animaux par voie aérienne en provenance de
-pays tiers74 et par l’ordonnance du 18 avril 2007 concernant l’importation et le
-transit de produits animaux par voie aérienne en provenance de pays tiers75.
+pays tiers76 et par l’ordonnance du 18 avril 2007 concernant l’importation et le
+transit de produits animaux par voie aérienne en provenance de pays tiers77.
 5 Le Service vétérinaire de frontière annule les certificats en apposant, à chaque page
 
 du certificat, un cachet portant en rouge la mention «REFOULÉ» dans un cadre,
 avec des lettres d’une hauteur de 15 mm.
 
-73
-74
 75
+76
+77
 
 Abrogée par le ch. I de l’O du 27 août 2008, avec effet au 1er oct. 2008
 (RO 2008 4157).
@@ -1456,13 +1467,13 @@ renforcement des contrôles sur tous les lots de même origine. Il ordonne le s�
 des dix lots suivants et leur libération uniquement si les résultats des analyses de
 laboratoire sont favorables. L’OVF coopère avec les dirigeants des postes
 d’inspection frontaliers de l’Union européenne et coordonne l’enregistrement des
-dix lots successifs à séquestrer.76
+dix lots successifs à séquestrer.78
 3 En cas de risque élevé que le pays ou la région d’origine ne soit pas en mesure de
 
 respecter les règles d’hygiène alimentaire, l’OVF peut ordonner une analyse de
 laboratoire des produits animaux provenant du pays ou de la région en question lors
 de chaque importation ou transit par un Etat membre de l’Union européenne, et leur
-libération uniquement si les résultats des analyses sont favorables.77
+libération uniquement si les résultats des analyses sont favorables.79
 
 Chapitre 7
 
@@ -1471,20 +1482,20 @@ Emoluments
 Art. 43
 1 Les émoluments pour les prestations de l’OVF sont régis par l’ordonnance du
 
-30 octobre 1985 concernant les émoluments perçus par l’Office vétérinaire fédéral78.
+30 octobre 1985 concernant les émoluments perçus par l’Office vétérinaire fédéral80.
 1bis L’importateur supporte tous les frais inhérents aux mesures et aux contrôles
 ordonnés par la Confédération et les cantons au moment de l’importation ou du
 transit. Il doit aussi payer les analyses de laboratoire prescrites à l’art. 42, al. 2 et 3,
 ainsi que les analyses ordonnées dans le cadre des contrôles par sondage si les
-résultats de ces dernières sont défavorables.79
+résultats de ces dernières sont défavorables.81
 2 Le Service vétérinaire de frontière ne libère les lots que lorsque le paiement des
 
 frais pour les opérations suivantes est assuré:
 
-76
-77
 78
 79
+80
+81
 
 20
 
@@ -1520,9 +1531,9 @@ e.
 916.443.10
 
 le stockage, la réexportation, l’élimination ou l’éventuel traitement visant à
-réduire le risque résiduel.80
+réduire le risque résiduel.82
 
-3 Les analyses de laboratoire sont facturées par le laboratoire qui les a effectuées.81
+3 Les analyses de laboratoire sont facturées par le laboratoire qui les a effectuées.83
 4 Les cantons peuvent prélever des émoluments sur la base du droit cantonal pour les
 prestations fournies en application de la présente ordonnance. L’art. 45 de la loi du
 9 octobre 1992 sur les denrées alimentaires est réservé.
@@ -1535,7 +1546,7 @@ Art. 44
 
 Décisions
 
-Les autorisations et les autres décisions sont régies par la loi fédérale du 20 décembre 1968 sur la procédure administrative82.
+Les autorisations et les autres décisions sont régies par la loi fédérale du 20 décembre 1968 sur la procédure administrative84.
 Art. 45
 
 Voies de droit
@@ -1544,11 +1555,11 @@ Voies de droit
 
 des produits animaux contestés peuvent former opposition auprès de l’OVF contre la
 décision du Service vétérinaire de frontière dans les cinq jours et par écrit. L’opposition n’a pas d’effet suspensif; ce dernier peut être accordé par l’OVF sur
-demande.83
+demande.85
 2 Les recours et oppositions relevant du champ d’application de la loi du 9 octobre
 
 1992 sur les denrées alimentaires sont régis par les art. 52 et 55 de ladite loi.
-Art. 46 84
+Art. 46 86
 
 Importations, transits et exportations illégaux d’animaux
 et de produits animaux
@@ -1565,11 +1576,11 @@ une importation illégale d’animaux ou de produits animaux, elle contacte l’
 compétente du canton dans lequel la fraude est suspectée. Cette autorité séquestre les
 animaux ou les produits animaux et prend les mesures qui s’imposent pour protéger
 la santé humaine et animale.
-80
-81
 82
 83
 84
+85
+86
 
 Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 1er oct. 2008
 (RO 2008 4157).
@@ -1602,7 +1613,7 @@ de l’animal; dans tous ces cas, il faut tenir compte du bien-être de l’anim
 
 b.
 
-pour les produits animaux: l’examen, le traitement, l’élimination conformément aux dispositions de l’OESPA85 ou le refoulement.
+pour les produits animaux: l’examen, le traitement, l’élimination conformément aux dispositions de l’OESPA87 ou le refoulement.
 
 5 En cas d’importations illégales visées aux al. 1 à 3, une poursuite pénale au sens de
 
@@ -1646,13 +1657,13 @@ Poursuite pénale
 infractions à la présente ordonnance commises à la frontière douanière suisse.
 L’art. 31, al. 2, de la loi du 16 décembre 2005 sur la protection des animaux
 s’applique aux infractions aux art. 16, al. 2, let. l, et 22, al. 1, let. b, de l’ordonnance
-du 23 avril 2008 sur la protection des animaux86. S’il y a simultanément infraction à
-la loi du 18 mars 2005 sur les douanes87, l’Administration des douanes mène
-l’enquête, le cas échéant avec la collaboration de l’OVF.88
-85
-86
+du 23 avril 2008 sur la protection des animaux88. S’il y a simultanément infraction à
+la loi du 18 mars 2005 sur les douanes89, l’Administration des douanes mène
+l’enquête, le cas échéant avec la collaboration de l’OVF.90
 87
 88
+89
+90
 
 22
 
@@ -1669,7 +1680,7 @@ Importation, transit et exportation d’animaux et de produits animaux
 2 L’Administration des douanes notifie et exécute, à la demande de l’OVF ou des
 
 autorités cantonales compétentes, les mandats de répression et les prononcés pénaux
-pour les infractions ayant fait l’objet d’une enquête par l’Administration des douanes.89
+pour les infractions ayant fait l’objet d’une enquête par l’Administration des douanes.91
 
 Chapitre 9
 
@@ -1691,13 +1702,13 @@ Art. 50
 Abrogation du droit en vigueur
 
 L’ordonnance du 20 avril 1988 concernant l’importation, le transit et l’exportation
-d’animaux et de produits animaux90 est abrogée, sous réserve de l’art. 53, al. 3.
+d’animaux et de produits animaux92 est abrogée, sous réserve de l’art. 53, al. 3.
 Art. 51
 
 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée dans l’annexe 3.
-Art. 5291
+Art. 5293
 
 Dispositions transitoires
 
@@ -1707,13 +1718,13 @@ ordonnance, exercent la fonction de vétérinaire de frontière visée à l’ar
 let. b et c, peuvent rattraper la formation définie à l’art. 35, al. 1, d’ici au 30 juin
 2012 au plus tard. L’OVF peut délier de l’obligation de formation les personnes qui
 ont 57 ans révolus le 1er octobre 2008.
-2 …92
-
-89
-90
+2 ...94
 
 91
 92
+
+93
+94
 
 Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 1er oct. 2008
 (RO 2008 4157).
@@ -1740,10 +1751,10 @@ et 3.
 2 Les art. 23 à 30 entrent en vigueur le 1er mai 2007.
 3 Les art. 64 à 75 de l’ordonnance du 20 avril 1988 concernant l’importation, le
 
-transit et l’exportation d’animaux et de produits animaux93 sont abrogés le 1er mai
+transit et l’exportation d’animaux et de produits animaux95 sont abrogés le 1er mai
 2007.
 
-93
+95
 
 24
 
@@ -1813,14 +1824,14 @@ service de contrôle de l’autorité compétente du pays expéditeur.
 
 Agriculture
 
-Annexe 294
+Annexe 296
 (art. 36, al. 5)
 
 Conditions d’agrément des postes d’inspection frontaliers
 A. Pour les animaux
 Les postes d’inspection frontaliers doivent disposer:
 
-94
+96
 
 26
 
@@ -1986,7 +1997,7 @@ par le biais de Traces;
 k.
 
 des services d’une entreprise apte à procéder aux traitements prévus par
-l’OESPA95;
+l’OESPA97;
 
 l.
 
@@ -1999,7 +2010,7 @@ m. d’installations pour l’entreposage temporaire des échantillons sous cont
 de la température dans l’attente de leur envoi au laboratoire, ainsi que de
 conteneurs adaptés au transport de ces échantillons.
 
-95
+97
 
 28
 
@@ -2013,11 +2024,11 @@ Annexe 3
 
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…96
+...98
 
-96
+98
 
-Les modifications peuvent être consultées au RO 2007 1847.
+Les mod. peuvent être consultées au RO 2007 1847.
 
 29
 
