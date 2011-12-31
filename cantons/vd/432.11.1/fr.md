@@ -1,366 +1,390 @@
 ---
 jurisdiction: "VD"
 number: "432.11.1"
-title: "RÈGLEMENT pour les Archives cantonales vaudoises"
+title: "RÈGLEMENT d’application de la loi du 14 juin 2011 sur l’archivage"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/94319/fr"
+version: "2012-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b143d18e-e4ee-4b3f-8daf-348fb1b429df/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18716"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 06.10.1989, entrée en vigueur le 06.10.1989 - Etat au 01.01.2005 (en vigueur)
-
 RÈGLEMENT
-pour les Archives cantonales vaudoises
-(RACV)
 
-432.11.1
+d'application de la loi du 14 juin 2011 sur l'archivage
 
-du 6 octobre 1989
+(RLArch)
+
+du 19 décembre 2011
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu les articles 7 à 14 de la loi du 19 septembre 1978 sur les activités culturelles A
-vu le préavis du Département de l'instruction publique et des cultes B
+vu la loi du 14 juin 2011 sur l'archivage
+
+vu le préavis du Département de l'intérieur
+
 arrête
 
-SECTION I
-Art. 1
-1
+# Chapitre I Dispositions générales
 
-DISPOSITIONS GÉNÉRALES
+###### Art. 1 But
 
-2
+<sup>1</sup> Le présent règlement a pour but de compléter et de préciser les dispositions de la loi du 14 juin 2011 sur l'archivage (ci-après : LArch)[^1] , sous réserve de règlements particuliers.
 
-Les Archives cantonales vaudoises sont rattachées à la Chancellerie d'Etat.
+###### Art. 2 Définitions
 
-Art. 2
-1
+<sup>1</sup> On entend dans le présent règlement par:
 
-Les Archives cantonales ont pour mission:
-a. de conserver et de classer les documents d'archives appartenant ou confiés à l'Etat de Vaud;
-b. de permettre une consultation normale de ces documents, tant pour les besoins administratifs que pour la
-recherche historique.
+- a. autorité : l'une des autorités énumérées à l'article 2 LArch[^1] ;
+- b. instrument de recherche : un outil nécessaire pour identifier, trouver, consulter et comprendre les documents, tel qu'un répertoire, un inventaire, un fichier ou un index, sur support analogique ou électronique ;
+- c. calendrier de conservation : une liste, organisée logiquement, des différentes catégories de documents créés ou reçus par une autorité, indiquant la durée pendant laquelle ceux-ci doivent être conservés par cette autorité, pour des motifs administratifs ou légaux, et leur sort final à l'échéance de ce délai, soit l'élimination ou le versement aux Archives cantonales vaudoises ;
+- d. évaluer : déterminer si un document a une valeur archivistique justifiant qu'il soit versé aux Archives cantonales vaudoises ;
+- e. évaluation : l'action d'évaluer ;
+- f. verser : transférer aux Archives cantonales vaudoises des documents destinés à y être archivés définitivement ;
+- g. versement : action de verser ; également, ensemble des documents transférés en une opération ;
+- h. papiers de corbeille : documents de toutes natures n'ayant pas vocation à être conservés car dépourvus d'intérêt juridique ou administratif, en particulier:
+  - 1. documents reçus pour information et sans utilité pour l'ouverture d'une procédure ou le traitement d'une affaire,
+  - 2. courriers sans importance pour l'activité de l'autorité,
+  - 3. pièces inutiles à la compréhension d'un dossier,
+  - 4. brouillons, notes et copies de travail, après transcription du texte définitif,
+  - 5. doubles de documents conservés,
+  - 6. matériel imprimé périmé ou en surnombre ;
+- i. document électronique : document conservé au moyen de technologies numériques ; il peut s'agir d'un document nativement numérique ou d'un document analogique à l'origine qui a été numérisé.
 
-Art. 3
-1
+<sup>2</sup> Pour le surplus, les définitions qui figurent à l'article 3 de la loi s'appliquent au présent règlement.
 
-L'administration et la garde des archives sont confiées à un directeur assisté du personnel scientifique, administratif et
-technique permanent ou temporaire mis à la disposition des Archives cantonales.
+# Chapitre II Organisation de l'archivage
 
-SECTION II
-Art. 4
+###### Art. 3 Gestion, classement et conservation des documents (art. 4, al. 2 et 3 LArch)
 
-1
+<sup>1</sup> Chaque autorité fixe par écrit les procédures de gestion, de classement et de conservation de ses documents.
 
-CONSERVATION ET CLASSEMENT DES ARCHIVES
-…
+<sup>2</sup> Elle s'assure que ses documents permettent en tout temps de vérifier ses activités et d'en rendre compte. A cette fin, elle ne conserve que des documents complets et fiables, et prête un soin particulier à la tenue à jour et à la conservation des instruments de recherche.
 
-Art. 5
-1
+<sup>3</sup> Elle conserve ses documents à l'abri du feu, de l'eau, de l'humidité, de la poussière et du vol. Elle prend les mesures organisationnelles et techniques nécessaires pour éviter toute perte, détérioration ou falsification.
 
-Les archives antérieures à 1803 sont conservées intégralement.
+<sup>4</sup> Elle veille à ce que les personnes non autorisées n'aient pas accès aux documents.
 
-Art. 6
-1
+<sup>5</sup> La direction de l'autorité contrôle régulièrement l'application de ces procédures par l'ensemble de son personnel.
 
-Les archives postérieures à 1803 sont essentiellement constituées par les archives spécifiques des divers services et offices
-de l'administration cantonale.
-2
+###### Art. 4 Préposé à la gestion des archives
 
-Les documents sont remis aux Archives cantonales lorsqu'ils sont devenus inutiles pour l'usage administratif courant.
+<sup>1</sup> Chaque autorité désigne parmi son personnel un préposé à la gestion des archives, chargé d'appliquer ou de faire appliquer les directives en la matière. Elle en communique le nom aux Archives cantonales vaudoises et informe celles-ci de tout changement de titulaire.
 
-Art. 7
-1
+<sup>2</sup> Le préposé assure le contact avec les Archives cantonales vaudoises, qui lui fournissent la formation, les conseils et l'appui nécessaires. Il est en particulier chargé de la rédaction et de la tenue à jour du calendrier de conservation, ainsi que de la préparation des éliminations et des versements.
 
-Les Archives cantonales sont chargées de l'entretien et, s'il y a lieu, de la restauration des documents qu'elles conservent.
+<sup>3</sup> Ces responsabilités sont mentionnées dans le cahier des charges du préposé, auquel l'autorité accorde le temps, les moyens et l'appui hiérarchique nécessaires à l'exercice de sa tâche.
 
-Art. 8
-1
+###### Art. 5 Calendrier de conservation (art. 4, al. 4 LArch)
 
-Lorsqu'une remise d'archives est demandée par un service ou un office cantonal, le directeur des Archives détermine
-quelles pièces doivent être transférées dans les dépôts des Archives cantonales.
-Art. 9
-1
+<sup>1</sup> Chaque autorité rédige et tient à jour un calendrier de conservation, en collaboration avec les Archives cantonales vaudoises.
 
-Les documents dont la conservation est prescrite par le directeur des Archives sont transportés dans les dépôts des
-Archives cantonales aux frais des services ou offices qui veulent s'en séparer.
-2
-3
+<sup>2</sup> Le calendrier de conservation n'entre en vigueur qu'après signature par la direction des deux parties.
 
-Les registres et les cartons doivent être en bon état.
+<sup>3</sup> Les procédures de gestion, de classement et de conservation des documents, ainsi que les instruments de recherche, sont conçus ou adaptés de façon à faciliter l'application des règles définies dans le calendrier de conservation.
 
-Un inventaire sommaire est établi en deux exemplaires par les soins du service ou de l'office versant et accompagne les
-documents; le second exemplaire, signé par l'administration des Archives, sert de reçu et de décharge.
+###### Art. 6 Echéance de l'obligation de proposer les documents (art. 5, al. 1 LArch)
 
-432.11.1
+<sup>1</sup> Les documents sont proposés aux Archives cantonales vaudoises au terme du délai de conservation mentionné dans le calendrier de conservation.
 
-R. Archives cantonales vaudoises
+<sup>2</sup> A défaut de calendrier de conservation ou d'indication à leur sujet dans celui-ci, les documents sont proposés lorsque l'autorité n'en a plus besoin pour des motifs juridiques ou administratifs, soit en principe 10 ans après leur clôture pour les dossiers et 10 ans après leur création pour les documents isolés.
 
-Art. 10
-1
+<sup>3</sup> Les Archives cantonales vaudoises peuvent allonger ce délai si l'autorité justifie d'un besoin prolongé, pour des motifs juridiques ou administratifs.
 
-Les Archives cantonales veillent autant que possible à ce qu'aucun document historique de valeur, se trouvant en
-possession des communes, d'institutions privées, de familles ou de particuliers, ne coure le risque d'être perdu.
-2
+###### Art. 7 Evaluation (art. 5, al. 2 LArch)
 
-Elles proposent toutes mesures utiles pour en assurer la conservation et, le cas échéant, le don ou le dépôt aux Archives
-cantonales.
-Art. 11
-1
+<sup>1</sup> Les documents proposés sont préparés de façon à pouvoir être évalués et, s'il y a lieu, versés sans surcroît de travail.
 
-Les Archives cantonales sont chargées d'inspecter périodiquement les archives des diverses autorités cantonales et
-communales.
-2
+<sup>2</sup> Les Archives cantonales vaudoises ont accès à tous les instruments de recherche et autres informations nécessaires à une évaluation objective et complète des documents.
 
-Elles proposent toutes mesures utiles à la conservation et au classement des documents.
+<sup>3</sup> Elles évaluent les documents en fonction de critères archivistiques, d'un point de vue historique et de témoignage, en collaboration avec l'autorité.
 
-Art. 12
-1
+<sup>4</sup> Elles effectuent l'évaluation et répondent à la proposition dans les meilleurs délais. Les documents sont alors versés ou éliminés, selon les procédures prévues aux articles 8 et 10 du présent règlement.
 
-Les communes, les institutions privées ou semi-privées et les particuliers ont la faculté de remettre leurs archives aux
-Archives cantonales.
-2
+<sup>5</sup> Lorsque l'évaluation a été effectuée de manière anticipée et son résultat consigné dans un calendrier de conservation, les documents proposés sont directement mentionnés dans un bordereau de versement ou d'élimination.
 
-Ces dernières ne sont tenues d'accepter les documents que s'ils présentent un intérêt historique évident.
+###### Art. 8 Versement (art. 5, al. 3 LArch)
 
-3
+<sup>1</sup> Seuls sont versés les documents auxquels les Archives cantonales vaudoises ont attribué une valeur archivistique et qui doivent dès lors être conservés définitivement. Le versement pour conservation temporaire de documents destinés à être éliminés à terme est exclu.
 
-La remise peut se faire sous forme de don ou de dépôt.
+<sup>2</sup> L'autorité et les Archives cantonales vaudoises collaborent pour planifier et réaliser les versements de la façon la plus rationnelle. Elles favorisent en principe des versements globaux et exhaustifs, regroupant l'ensemble des documents à conserver d'une même période.
 
-Art. 13
-1
+<sup>3</sup> Les Archives cantonales vaudoises déterminent le support sur lequel les documents sont versés, d'entente avec l'autorité.
 
-En cas de dépôt, un contrat en double exemplaire, signé par les parties, précise les conditions qui régissent la remise.
+<sup>4</sup> Un bordereau de versement est soumis aux Archives cantonales vaudoises pour contrôle avant le versement. Il décrit de façon concise les documents concernés et précise leurs dates extrêmes.
 
-2
+<sup>5</sup> Les documents susceptibles d'être soumis à un délai de protection spécial au sens de l'article 12 de la loi sont signalés.
 
-Dans la mesure du possible, et en tout cas s'il existe des conditions particulières, la donation fait aussi l'objet d'un contrat
-écrit.
-Art. 14
-1
+<sup>6</sup> Les documents et leurs contenants doivent être en bon état, classés et clairement identifiés. Ils doivent être accompagnés de leurs instruments de recherche et des éventuels autres outils ou métadonnées nécessaires à leur repérage et à leur compréhension.
 
-Les inventaires des séries d'archives sont tenus à jour, et complétés selon les besoins et les possibilités.
+<sup>7</sup> L'autorité est responsable du transfert des documents et en assume les frais.
 
-SECTION III
+<sup>8</sup> Après contrôle, un exemplaire du bordereau signé est retourné à l'autorité. Il sert de reçu et d'inventaire provisoire.
 
-UTILISATION DES ARCHIVES
+###### Art. 9 Archivage autonome (art. 5, al. 5 LArch)
 
-Art. 15
-1
+<sup>1</sup> Les organismes cités à l'article 5, alinéa 5 de la loi qui souhaitent conserver eux-mêmes leurs archives historiques en font la demande aux Archives cantonales vaudoises.
 
-Les Archives cantonales répondent par écrit ou oralement aux demandes de recherches et de consultation présentées par
-les administrations et les particuliers.
-Art. 16
-1
+<sup>2</sup> L'autorisation est accordée dans la mesure où l'organisme prouve qu'il dispose des ressources nécessaires en personnel, en locaux et en moyens financiers pour assurer cet archivage autonome dans le respect de la loi.
 
-Les recherches effectuées pour répondre aux demandes des administrations publiques sont gratuites.
+<sup>3</sup> L'autorisation prend la forme d'une convention avec les Archives cantonales vaudoises dans laquelle l'organisme s'engage à constituer, conserver et communiquer ses archives historiques conformément aux dispositions de la loi. Cette convention précise quels sont les principaux documents qui doivent être conservés définitivement et prévoit pour les Archives cantonales vaudoises un droit de contrôle incluant l'éventuelle inspection des locaux où sont conservés les documents.
 
-Art. 17
-1
+<sup>4</sup> En cas de non respect de la convention, les Archives cantonales vaudoises mettent l'organisme en demeure de s'y conformer. Si le problème n'est pas résolu dans le délai fixé, elles peuvent dénoncer la convention.
 
-Les travaux demandés par des particuliers sont effectués seulement s'ils n'entraînent pas de longues recherches.
+<sup>5</sup> En cas de renonciation à l'archivage autonome ou de dénonciation de la convention, les archives historiques de l'organisme sont versées aux Archives cantonales vaudoises conformément à la procédure usuelle. Il en va de même en cas de dissolution de l'organisme, sauf reprise des archives par un éventuel successeur après signature d'une nouvelle convention.
 
-2
+###### Art. 10 Elimination : principe (art. 6, al. 1 LArch)
 
-Ils sont soumis, ainsi que les extraits certifiés conformes, à une taxe déterminée selon le règlement fixant les émoluments
-en matière administrative.
-3
+<sup>1</sup> Les autorités procèdent régulièrement à l'élimination des documents dont elles n'ont plus besoin pour des motifs juridiques ou administratifs et auxquels les Archives cantonales vaudoises n'ont pas attribué de valeur archivistique.
 
-Le montant approximatif de l'émolument est indiqué au requérant avant le début du travail.
+<sup>2</sup> Cette élimination requiert l'autorisation écrite préalable des Archives cantonales vaudoises, quel que soit le support des documents concernés.
 
-Art. 18
-1
+<sup>3</sup> L'autorisation est accordée sur la base d'un bordereau d'élimination, soumis aux Archives cantonales vaudoises pour contrôle avant l'élimination. Ce bordereau décrit sommairement les documents concernés et précise leurs dates extrêmes.
 
-Le directeur des Archives peut accorder une exemption de l'émolument pour certains travaux destinés exclusivement à des
-publications scientifiques.
-Art. 19
-1
+<sup>4</sup> Après contrôle, un exemplaire du bordereau signé est retourné à l'autorité, qui le conserve pour faire preuve de l'autorisation et conserver la trace des documents éliminés.
 
-Les travaux techniques (photos, photocopies, microfilms) effectués pour des particuliers ou des administrations sont
-facturés selon le tarif du règlement fixant les émoluments en matière administrative A.
-Art. 20
-1
+<sup>5</sup> L'indication dans le calendrier de conservation qu'un type de document est éliminable à terme ne dispense pas de cette procédure.
 
-La consultation des documents inventoriés qui se trouvent aux Archives est en principe libre; des conditions particulières
-peuvent être mises de cas en cas à la consultation de pièces précieuses ou fragiles afin d'en assurer la conservation et la
-sécurité.
-2
+<sup>6</sup> Les imprimés officiels et autres documents librement accessibles au public peuvent être éliminés sans précaution particulière. Tous les autres documents doivent l'être par incinération, broyage, effacement irréversible des données ou tout autre moyen préservant définitivement la confidentialité des informations qu'ils contiennent.
 
-Les archives déposées par les services et offices publics sont consultables aux conditions fixées par le déposant; après un
-délai de cinquante ans qui peut être allongé ou raccourci par ce dernier, ces archives suivent le régime général.
+<sup>7</sup> L'autorité est responsable de l'exécution conforme de l'élimination et en assume les frais.
 
-432.11.1
+###### Art. 11 Elimination : exception (art. 6, al. 2 LArch)
 
-Archives
-3
+<sup>1</sup> Les papiers de corbeille, tels que définis à l'article 2, peuvent être éliminés en tout temps sans autorisation écrite ni bordereau.
 
-Les archives données ou déposées par des particuliers ou par des institutions privées ou semi-privées sont consultables
-aux conditions fixées par le contrat de donation ou de dépôt; en l'absence de telles conditions, ces pièces suivent le régime
-général des documents inventoriés se trouvant aux Archives.
-Art. 21
-1
+<sup>2</sup> Les documents électroniques analogues aux papiers de corbeille sont assimilés à ceux-ci et soumis à la même règle. Il s'agit notamment des versions électroniques de documents qui ont été imprimés et dont la version papier est conservée.
 
-La consultation des documents par le public a lieu uniquement dans la salle de lecture des Archives sous la surveillance
-du personnel de service.
-2
+<sup>3</sup> Dans le doute quant à l'éventuelle nature de papier de corbeille d'un document, l'autorité se renseigne auprès des Archives cantonales vaudoises. Une liste des papiers de corbeille spécifiques à une autorité peut être incluse dans son calendrier de conservation.
 
-Un règlement de la salle de lecture, approuvé par le chef du Département de l'instruction publique et des cultes, fixe les
-modalités de consultation.
-Art. 22
-1
+###### Art. 12 Documents électroniques (art. 7, al. 1 LArch)
 
-La consultation des documents dans la salle de lecture est gratuite.
+<sup>1</sup> Les Archives cantonales vaudoises, dans leur rôle de maître de l'ouvrage, et la Direction des systèmes d'information, dans son rôle de maître d'œuvre, sont chargées, dans le respect du règlement sur l'informatique cantonale[^2] , de concevoir et de mettre en application des normes, cahiers des charges, procédures et directives permettant d'assurer l'évaluation, la sélection, le versement ou l'élimination et la conservation définitive des documents électroniques, sans perte, détérioration ou falsification.
 
-Art. 23
-1
+<sup>2</sup> Les Archives cantonales vaudoises doivent être consultées dès la planification de tout nouveau système de gestion électronique des données, afin d'évaluer les documents qui seront traités par ce système et de déterminer les moyens et les procédures qui seront nécessaires pour assurer le versement de ceux auxquels elles attribueront une valeur archivistique. Dans la mesure exigée par la réalisation de cet objectif, elles doivent être impliquées dans les projets et avoir accès à toutes les natures d'informations nécessaires à leur décision.
 
-L'accès aux dépôts est interdit au public.
+<sup>3</sup> Lors de l'introduction de nouveaux systèmes, l'autorité veille, avec l'appui de la Direction des systèmes d'information, à ce que l'intégrité et l'exploitation des documents provenant des systèmes remplacés restent garanties, sans dégradation du fait des migrations.
 
-Art. 24
-1
+<sup>4</sup> La Direction des systèmes d'information est chargée d'élaborer et tenir régulièrement à jour la liste des formats standard ouverts en se fondant dans toute la mesure du possible sur les normes internationales et suisses. Cette compétence vaut pour tous types de documents susceptibles d'être archivés (texte, image, son, vidéo, bases de données, etc.).
 
-Les Archives entretiennent une bibliothèque historique destinée à faciliter le travail des lecteurs.
+###### Art. 13 Archivage historique de documents électroniques par l'autorité ou par un tiers spécialisé (art. 7, al. 2 LArch)
 
-Art. 25
-1
+<sup>1</sup> Les Archives cantonales vaudoises assurent l'archivage historique des documents électroniques des autorités cantonales mentionnées à l'article 2, alinéa 1, lettres a, b, c et e de la loi au même titre que celui de leurs documents analogiques. A cette fin, elles développent et gèrent, avec l'appui de la Direction des systèmes d'information, un centre d'archivage électronique.
 
-Les Archives tiennent à jour un registre des consultations. Chaque document consulté y est inscrit avec sa cote et avec le
-nom de la personne qui l'a demandé.
-Art. 26
-1
+<sup>2</sup> Exceptionnellement et notamment si elles ne sont temporairement pas en mesure d'assumer cette tâche pour des raisons techniques, les Archives cantonales vaudoises peuvent la déléguer à l'autorité concernée ou à un tiers spécialisé, après signature d'une convention garantissant que les documents seront conservés et communiqués conformément aux dispositions de la loi. Un droit de contrôle et de libre accès aux documents doit être prévu, ainsi, en principe, qu'une reprise à terme de ceux-ci par les Archives cantonales vaudoises.
 
-Les Archives cantonales sont autorisées à pratiquer exceptionnellement le prêt à l'extérieur aux conditions suivantes:
-a. Le bénéficiaire du prêt ne peut être qu'un service d'archives suisse ou une bibliothèque publique suisse
-disposant d'un cabinet des manuscrits assimilable à des archives;
-b. le bénéficiaire doit accorder expressément la réciprocité aux Archives cantonales;
-c. la consultation ne peut avoir lieu que dans les bureaux ou les salles de lecture des institutions qui empruntent et
-sous leur responsabilité expresse;
-d. les Archives cantonales se font délivrer un reçu des pièces sorties et tiennent un registre des prêts;
-e. la durée du prêt est en règle générale d'un mois; elle peut être réduite si les besoins du service l'exigent ou
-prolongée sur une nouvelle demande de l'emprunteur;
-f. les frais de transport et d'assurance sont à la charge de l'emprunteur;
-g. s'agissant de documents particulièrement précieux ou d'une grande fragilité, le directeur des Archives prévoit
-des conditions spéciales assurant la sécurité et la conservation des pièces. Le cas échéant, il peut refuser le prêt
-purement et simplement;
-h. le prêt à des fins d'exposition est en principe refusé. Le directeur des Archives peut toutefois, de cas en cas et
-après consultation du Service des activités culturelles, faire des exceptions lorsqu'il s'agit de manifestations
-sortant de l'ordinaire.
+<sup>3</sup> La mutualisation durable des ressources en matière d'archivage électronique avec d'autres collectivités publiques est réservée.
 
-Art. 27
-1
+###### Art. 14 Archives des communes (art. 8 LArch)
 
-Les Archives peuvent, pour leurs besoins propres ou ceux des usagers, emprunter des documents conservés dans d'autres
-services d'archives ou bibliothèques publiques suisses.
-2
+<sup>1</sup> Le syndic peut en particulier déléguer l'exercice de tout ou partie des attributions mentionnées à l'article 8, alinéa 3 de la loi au secrétaire municipal ou à un archiviste professionnel. Il conserve la responsabilité générale de la bonne gestion des archives de la commune.
 
-Sauf dispositions plus rigoureuses prescrites par le prêteur la consultation se fait dans les locaux des Archives cantonales
-exclusivement.
-3
+<sup>2</sup> Les communes peuvent collaborer notamment en regroupant leurs archives historiques dans des locaux sécurisés communs ou en employant ensemble un archiviste professionnel.
 
-Lorsque le bénéficiaire de l'emprunt est un particulier, les frais occasionnés sont à sa charge.
+<sup>3</sup> Les archives des communes qui fusionnent doivent être closes le jour de la fusion. Elles constituent des unités archivistiques distinctes et inaliénables, qui ne doivent pas être mélangées.
 
-SECTION IV
+###### Art. 15 Relations des Archives cantonales vaudoises avec les autorités cantonales (art. 9, al. 1, lettres a et b LArch)
 
-DISPOSITIONS FINALES
+<sup>1</sup> Les Archives cantonales vaudoises fournissent aux autorités des conseils en matière de gestion des archives, notamment sous la forme de cours, de guides pratiques, de modèles d'instruments de gestion et de visites.
 
-Art. 28
-1
+<sup>2</sup> Elles règlent dans des directives les détails des procédures décrites dans la loi et le présent règlement, et contrôlent leur application.
 
-Le présent règlement abroge et remplace celui du 2 mars 1959 pour les Archives cantonales vaudoises.
+<sup>3</sup> A la demande de l'autorité ou d'entente avec elle, elles inspectent les locaux et matériels dévolus à la gestion et à la conservation des archives. Elles ont accès à toutes les informations nécessaires à leur expertise.
 
-Art. 29
-1
+<sup>4</sup> Elles proposent toute mesure utile à la bonne gestion et conservation des archives. En cas de constat de situation non conforme à la loi ou à la réglementation, elles font rapport à la direction de l'autorité concernée, avec leurs recommandations ; au besoin, elles en informent le chef du département concerné ou le Conseil d'Etat.
 
-Le Département de l'instruction publique et des cultes A est chargé de l'exécution du présent règlement qui entre en
-vigueur immédiatement.
+###### Art. 16 Traitement et communication des archives historiques (art. 9, al. 1, lettres c et d LArch)
 
-Tableau des modifications ( RACV )
+<sup>1</sup> Les Archives cantonales vaudoises assurent la conservation des archives qui leur sont versées et l'accès le plus large possible à celles-ci.
 
-432.11.1
+<sup>2</sup> A ces fins, elles gèrent un dépôt sécurisé selon les normes professionnelles, une salle de consultation ouverte à tout public et une bibliothèque spécialisée.
 
-en vigueur
-Etat au 01.01.2005
+<sup>3</sup> Elles gèrent également un atelier de conservation et restauration, ainsi qu'un atelier de reprographie. Ceux-ci sont exclusivement au service de l'institution.
 
-Règlement pour les Archives cantonales vaudoises (RACV)
+<sup>4</sup> Afin de favoriser leur diffusion, les inventaires d'archives sont réalisés conformément aux normes générales et internationales, au moyen d'instruments permettant leur consultation par Internet.
 
-432.11.1-01
+###### Art. 17 Collaborations professionnelles (art. 9, al. 1, lettre e LArch)
 
-du 06.10.1989
+<sup>1</sup> Les Archives cantonales vaudoises s'entendent avec les institutions dont les missions sont proches, notamment les services d'archives, bibliothèques et musées publics, pour se répartir rationnellement la responsabilité de la conservation du patrimoine, en fonction de la nature de celui-ci, de sa provenance géographique ou d'autres critères.
 
-(RA/FAO 1989 408)
+<sup>2</sup> Elles collaborent également avec ces institutions dans tous les domaines utiles, tels que la formation professionnelle, l'achat ou la gestion d'équipements, la mise en réseau d'instruments de recherche ou l'entraide en cas de catastrophe.
 
-ev le 06.10.1989
+<sup>3</sup> Elles participent activement à la vie associative professionnelle.
 
-(RA/FAO 1989 408)
+###### Art. 18 Armoiries communales (art. 9, al. 1, lettre f LArch)
 
-modif. en
+<sup>1</sup> Les Archives cantonales vaudoises conseillent les communes en matière d'armoiries, en particulier dans le cadre de fusions.
 
-(RA/FAO 2001 496)
+<sup>2</sup> Elles expertisent les projets d'armoiries et leur blasonnement, vérifient leur compatibilité avec les règles de l'héraldique et adressent au département concerné un préavis à leur sujet.
 
-ev le 13.08.2001
+<sup>3</sup> Elles tiennent le fichier central des armoiries communales du canton de Vaud.
 
-(RA/FAO 2001 496)
+<sup>4</sup> Elles peuvent dénoncer toute utilisation abusive d'armoiries communales.
 
-bloc le 13.08.2001
-Art.
-4
+###### Art. 19 Appui aux communes (art. 9, al. 3 LArch)
 
-Alinéa(s)
+<sup>1</sup> Les Archives cantonales vaudoises soutiennent les communes en matière de gestion et de conservation des archives, notamment par la mise à disposition de guides pratiques et de modèles d'instruments de gestion.
 
-432.11.1-02
+<sup>2</sup> Sur demande, elles dispensent des conseils, à distance ou dans le cadre de visites locales. Elles peuvent également organiser des cours pour les élus et le personnel communaux, en particulier les personnes en charge de la gestion des archives.
 
-En vigueur le
+<sup>3</sup> Sollicitées par une commune, elles peuvent accueillir temporairement ses archives, entre autres en cas de dégâts ou de travaux dans le local qui les abrite. Les modalités pratiques et financières sont réglées par convention.
 
-modif. en
+<sup>4</sup> En cas de suspicion de problème grave, en particulier à la demande du préfet, elles peuvent inspecter les locaux et matériels dévolus à la gestion et à la conservation des archives. Elles ont accès à tous les lieux et informations nécessaires à leur expertise. Elles font rapport à la Municipalité, avec leurs recommandations, et tiennent informés le préfet et le service en charge des relations avec les communes.
 
-Etat
-Abrogation
+<sup>5</sup> Elles favorisent, par toutes mesures utiles, la collaboration et la mutualisation des ressources des communes en matière de gestion, de conservation et de communication des archives.
 
-(RA/FAO 2004 646)
+###### Art. 20 Archives privées (art. 9, al. 4 LArch)
 
-historique
+<sup>1</sup> Les Archives cantonales vaudoises s'efforcent de collecter, en complément des fonds d'archives officiels qui leurs sont versés, des fonds provenant de personnes, familles, associations, entreprises et autres personnes physiques ou morales privées, représentatifs du canton de Vaud dans ses différentes dimensions, naturelle, sociale, économique, scientifique, culturelle ou autre.
 
-ev le 01.01.2005
+<sup>2</sup> Elles n'acceptent que les fonds ayant une valeur archivistique justifiant leur conservation définitive et dirigent vers d'autres institutions ceux n'ayant pas un lien suffisamment significatif avec le canton de Vaud.
 
-(RA/FAO 2004 646)
+<sup>3</sup> Les fonds ne sont en principe acceptés qu'à titre gratuit, sous le statut de la donation, exceptionnellement sous celui du dépôt.
 
-bloc le 25.08.2004
-Art.
-1
+<sup>4</sup> La signature d'une convention précisant les conditions de la remise du fonds et de sa consultation est obligatoire en cas de dépôt. En cas de donation, une telle convention est en principe également signée. En cas d'impossibilité, elle doit être remplacée par un échange de correspondance ou tout autre document attestant au minimum du transfert de la propriété au canton de Vaud.
 
-Alinéa(s)
+<sup>5</sup> La conclusion de conventions prévoyant des réserves de consultation générales ou à long terme est exclue.
 
-En vigueur le
+# Chapitre III Accès aux archives
 
-Etat
-Modification
+###### Art. 21 Demande de consultation pendant le délai de protection (art. 10 LArch)
 
-historique
+<sup>1</sup> La demande de consultation, pendant le délai de protection défini aux articles 11 et 12 de la loi, d'un document versé par une autorité et conservé par les Archives cantonales vaudoises est formulée par écrit auprès de celles-ci.
 
-Tableau des commentaires (RACV)
+<sup>2</sup> Les Archives cantonales vaudoises transmettent la demande, avec leur préavis, à l'autorité qui a versé le document ou à celle qui lui a succédé dans l'exercice de la même compétence. Elles tiennent le document à disposition de l'autorité ou, d'entente avec celle-ci, lui en font parvenir la copie ou l'original.
 
-432.11.1
+<sup>3</sup> S'agissant des fonds privés dépourvus de convention et auxquels sont appliquées par analogie les règles de consultation prévues par la loi pour les documents versés par les autorités, il appartient aux Archives cantonales vaudoises de rendre la décision en cas de demande de consultation pendant le délai de protection.
 
-en vigueur
+###### Art. 22 Délai de protection ordinaire (art. 11 LArch)
 
-lien vers acte en vigueur
+<sup>1</sup> Le délai de protection vaut pour l'ensemble du dossier concerné.
 
-Règlement pour les Archives cantonales vaudoises (RACV)
-du 06.10.1989
-Préambule
-Comm. A : Loi du 19.09.1978 sur les activités culturelles ( RSV 446.11)
-Comm. B : Actuellement Département de l'intérieur
+<sup>2</sup> Il se calcule en principe à partir de la date du document le plus récent contenu dans celui-ci. Il n'est cependant pas tenu compte des documents qui ont été ajoutés postérieurement à la conclusion de l'affaire concernée et qui ne sont pas en rapport direct avec le but dans lequel le dossier a été constitué, notamment ceux en relation avec des demandes de consultation ou d'attestations, ou constituant une documentation sur l'objet traité.
 
-Art. 19
+###### Art. 23 Délai de protection spécial (art. 12 LArch)
 
-lien vers article
+<sup>1</sup> Il appartient à celui qui demande à consulter un document correspondant à la définition de l'article 12, alinéa 1 de la loi d'établir que les conditions légales de cette consultation sont remplies.
 
-Comm. A : Règlement du 08.01.2001 fixant les émoluments en matière administrative ( RSV 172.55.1)
+<sup>2</sup> Les catégories d'archives soumises à un délai de protection prolongé en application de l'article 12, alinéa 3 de la loi sont mentionnées en annexe du présent règlement, avec l'indication du délai fixé.
 
-Art. 29
+###### Art. 24 Recherche d'un document soumis à un délai de protection
 
-lien vers article
+<sup>1</sup> Les recherches dans les fonds soumis à un délai de protection sont effectuées par le personnel des Archives cantonales vaudoises.
 
-Comm. A : Actuellement Département de l'intérieur
+<sup>2</sup> La personne requérante est tenue de fournir des indications suffisantes pour permettre d'identifier le document demandé.
+
+<sup>3</sup> Au delà de deux heures de recherche, un émolument peut être perçu.
+
+<sup>4</sup> Il est renoncé à la recherche si le travail occasionné s'avère manifestement disproportionné au sens des articles 16, alinéa 2, lettre c de la loi sur l'information[^3] et 24 de son règlement d'application[^4] .
+
+<sup>5</sup> Si le document est trouvé, les Archives cantonales vaudoises en informent la personne requérante sans lui en révéler le contenu précis et appliquent la procédure prévue à l'article 21 du présent règlement.
+
+###### Art. 25 Contestation de données archivées (art. 14 LArch)
+
+<sup>1</sup> La demande d'adjoindre à un document conservé par les Archives cantonales vaudoises la mention de son caractère litigieux ou la preuve de son inexactitude doit être présentée par écrit. La personne requérante doit justifier de son identité.
+
+<sup>2</sup> La demande n'est prise en compte que dans la mesure où le document en cause est identifié précisément.
+
+<sup>3</sup> Le document à joindre doit indiquer expressément qu'il s'agit d'une contestation, comporter le lieu, la date, le nom et la signature de la personne requérante.
+
+<sup>4</sup> La décision appartient aux Archives cantonales vaudoises. En cas d'acceptation, la rectification est jointe au document contesté de façon à apparaître à tout lecteur de celui-ci.
+
+# Chapitre IV Modalités de la consultation
+
+###### Art. 26 Publicité des fonds et des instruments de recherche
+
+<sup>1</sup> Les Archives cantonales vaudoises signalent au public l'existence de tous les fonds versés par les autorités qu'elles conservent, y compris ceux qui ne sont pas consultables pour un motif quelconque ou qui ne le sont que sur autorisation.
+
+<sup>2</sup> Il en va de même pour les fonds privés. Exceptionnellement, la convention de donation ou de dépôt peut prévoir que l'existence d'un fonds ne sera pas signalée pendant une durée limitée.
+
+<sup>3</sup> Sous réserve de l'alinéa 4, les Archives cantonales vaudoises signalent au public l'existence de tous les inventaires et autres instruments de recherche dont elles disposent. Elles les mettent à disposition en libre accès en salle de lecture, sauf si leur état impose des conditions de consultation particulières. Elles les publient sur Internet dans toute la mesure du possible.
+
+<sup>4</sup> Les inventaires et autres instruments de recherche qui, en tant que tels, contiennent des données personnelles sensibles ou des profils de la personnalité au sens de l'article 12 de la loi, ne sont consultables qu'aux conditions prévues par celui-ci. Leur existence est signalée.
+
+###### Art. 27 Consultation en salle de lecture
+
+<sup>1</sup> L'accès aux Archives cantonales vaudoises est libre et gratuit, sous réserve du respect des dispositions légales et réglementaires.
+
+<sup>2</sup> Des copies peuvent être fournies à la place des originaux afin de protéger ceux-ci.
+
+<sup>3</sup> Si l'état des documents ou celui de leur classement l'impose, leur consultation peut être restreinte, soumise à conditions ou refusée. Dans ce dernier cas, les Archives cantonales vaudoises s'efforcent de proposer une solution alternative.
+
+<sup>4</sup> Le nombre de documents délivrés à chaque usager peut être limité s'il excède la capacité d'encadrement du personnel de surveillance ou pour des motifs de sécurité des documents.
+
+###### Art. 28 Aide aux usagers
+
+<sup>1</sup> Le personnel des Archives cantonales vaudoises fournit aux usagers une aide gratuite et impartiale.
+
+<sup>2</sup> En salle de lecture, il les conseille et les oriente dans leurs recherches. Il n'effectue pas celles-ci à leur place.
+
+<sup>3</sup> Il répond aux demandes de renseignements reçues de l'extérieur dans la mesure où celles-ci n'entraînent pas plus de deux heures de recherches.
+
+<sup>4</sup> Des recherches supplémentaires peuvent être effectuées contre émolument, dans la mesure compatible avec l'aide de base aux usagers, qui est prioritaire.
+
+<sup>5</sup> Il peut être renoncé à l'émolument dans le cas de recherches scientifiques d'intérêt général.
+
+<sup>6</sup> Les recherches effectuées à la demande des autorités publiques sont gratuites.
+
+###### Art. 29 Reproductions
+
+<sup>1</sup> La reproduction par tout moyen des documents conservés par les Archives cantonales vaudoises est soumise à l'autorisation de celles-ci et à la condition qu'il n'en résulte aucun dommage pour les originaux.
+
+<sup>2</sup> Les éventuels droits d'auteur détenus par les Archives cantonales vaudoises ou par des tiers sont réservés.
+
+<sup>3</sup> La reproduction d'unités complètes (fonds, séries) par des personnes privées n'est pas autorisée, sauf dans le cadre de projets présentant un intérêt public et approuvés par les Archives cantonales vaudoises.
+
+###### Art. 30 Prêt
+
+<sup>1</sup> Le prêt des documents conservés par les Archives cantonales vaudoises est exclu, en particulier le prêt à domicile. Sont réservés les cas mentionnés aux alinéas qui suivent.
+
+<sup>2</sup> Les documents versés par une autorité lui sont prêtés à sa demande, pour une durée déterminée qui peut être renouvelée en cas de besoin.
+
+<sup>3</sup> Les documents des fonds privés peuvent être prêtés à leur donateur ou déposant si la convention le prévoit.
+
+<sup>4</sup> Des documents peuvent être prêtés à un autre service d'archives ou à une institution analogue à des fins de recherche scientifique, dans la mesure où leur traitement approprié est garanti.
+
+<sup>5</sup> Des documents peuvent être prêtés pour exposition si l'emprunteur et le lieu d'exposition présentent les garanties nécessaires en matière de sécurité et de conditions de conservation. La conclusion d'un contrat d'assurance est exigée.
+
+<sup>6</sup> Le prêt de documents à l'étranger est soumis à l'autorisation du Conseil d'Etat, sur préavis des Archives cantonales vaudoises.
+
+###### Art. 31 Utilisation à des fins commerciales
+
+<sup>1</sup> L'utilisation à des fins commerciales des documents conservés par les Archives cantonales vaudoises requiert l'autorisation écrite de celles-ci.
+
+<sup>2</sup> Cette autorisation peut être subordonnée à la conclusion d'un contrat précisant l'étendue de l'utilisation et prévoyant une éventuelle participation de l'Etat aux gains.
+
+###### Art. 32 Exemplaire justificatif
+
+<sup>1</sup> Les Archives cantonales vaudoises ont droit à un exemplaire justificatif gratuit de toute oeuvre ou publication qui se fonde entièrement ou partiellement sur l'utilisation des documents qu'elles conservent.
+
+###### Art. 33 Règlement d'utilisation et émoluments
+
+<sup>1</sup> Les Archives cantonales vaudoises fixent les détails de la consultation dans un règlement d'utilisation.
+
+<sup>2</sup> Elles perçoivent des émoluments conformément aux articles 11 à 14 du règlement fixant les émoluments en matière administrative[^5] , en particulier pour les recherches dépassant deux heures, la délivrance de copies, la certification de conformité à l'original et les frais de port.
+
+###### Art. 34 Interdiction d'accès
+
+<sup>1</sup> Les usagers qui contreviennent gravement ou de façon répétée à la loi, au présent règlement, au règlement d'utilisation ou aux directives du personnel des Archives cantonales vaudoises peuvent se voir interdire par celles-ci l'accès à leurs locaux.
+
+<sup>2</sup> En cas de dégradation ou de vol de documents, ils peuvent être dénoncés à l'autorité compétente.
+
+# Chapitre V Dispositions finales
+
+###### Art. 35 Abrogations
+
+<sup>1</sup> Le présent règlement abroge :
+
+- a. le règlement du 6 octobre 1989 pour les Archives cantonales vaudoises ;
+- b. le règlement du 13 août 2001 interdisant l'élimination de documents.
+
+###### Art. 36 Exécution et entrée en vigueur
+
+<sup>1</sup> Le Département de l'intérieur est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2012.
+
+[^1]: Loi du 14.06.2011 sur l'archivage (BLV 432.11)
+[^2]: Règlement du 21.01.2009 relatif à l'informatique cantonale (BLV 172.62.1)
+[^3]: Loi du 24.09.2002 sur l'information (BLV 170.21)
+[^4]: Règlement du 25.09.2003 d’application de la loi du 24.09.2002 sur l’information (BLV 170.21.1)
+[^5]: Règlement du 08.01.2001 fixant les émoluments en matière administrative (BLV 172.55.1)
+[^6]: Voir l'organigramme de l'Etat de Vaud
