@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "133.15"
 title: "Verordnung über die Abschreibungen nach betriebswirtschaftlichen Gesichtspunkten"
 lang: "de"
-version: "2009-01-01"
-source: "https://zh.odat.ch/cc/133.15-067.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/133.15-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21841"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -77,9 +77,24 @@ verfügt:
 
 <sup>3</sup> Hat ein Dritter der Gemeinde Land im Baurecht abgegeben und erstellt die Gemeinde darauf als Bauberechtigte Bauten der Wohnbauförderung, werden die Erstellungskosten nach § 23 Abs. 3 Satz 3 WBFV[^8] abgeschrieben. Ist ein Grundstück der Gemeinde mit einem Baurecht belastet, das der Wohnbauförderung dient, so entfallen nach § 23 Abs. 1 WBFV[^8] in Verbindung mit Art. 957–964 OR[^10] die Abschreibungen.
 
-<sup>4</sup> Bei der buchungsmässigen Erfassung der Anlagen können neben den Anforderungen gemäss WBFG[^9] und WBFV[^8] insbesondere die Bestimmungen dieser Verordnung über die Führung eines Spezialfinanzierungskontos gemäss § 1 Abs. 2 und der Verbuchung gemäss §§ 2ff. angewendet werden. In diesem Fall gilt als Zinssatz gemäss § 27 Abs. 3 der Verordnung über den Gemeindehaushalt vom 26. September 1984[^3] der Referenzzinssatz des eidgenössischen Mietrechts.
+<sup>4</sup> Bei der buchungsmässigen Erfassung der Anlagen können neben den Anforderungen gemäss WBFG[^9] und WBFV[^8] insbesondere die Bestimmungen dieser Verordnung über die Führung eines Spezialfinanzierungskontos gemäss § 1 Abs. 2 und der Verbuchung gemäss §§ 2ff. angewendet werden. In diesem Fall gilt als Zinssatz gemäss § 27 Abs. 3 der Verordnung über den Gemeindehaushalt vom 26. September 1984[^11] der Referenzzinssatz des eidgenössischen Mietrechts.
 
 <sup>5</sup> Die Gemeinde führt über die Anlagen ein Verzeichnis mit allen wesentlichen Angaben, insbesondere über den Beschluss des zuständigen Gemeindeorgans sowie Art, Höhe, Gegenstand und Wirkungen der Leistungen.
+
+###### § 5c[^12] Neubewertung der Anlagen der Alters- und Pflegeheime
+
+<sup>1</sup> Für Anlagen der Alters- und Pflegeheime kann beim Wechsel der Abschreibungsmethode eine Neubewertung der Anlagen und Anlagenteile erfolgen.
+
+<sup>2</sup> Anstelle des Restbuchwertes nach § 137 Abs. 2 des Gemeindegesetzes[^3] können die Anlagen und Anlagenteile zu dem Wert bewertet werden, der sich ergibt, wenn seit Anschaffung oder Erstellung betriebswirtschaftliche Abschreibungen vorgenommen worden wären. In diesem Fall ist für die seit 1986 erstellten Anlagen die Neubewertung nach effektiven Anschaffungs- und Herstellkosten zwingend.
+
+###### § 5d[^12] Neubewertung der Anlagen der Spitäler
+
+<sup>1</sup> Für Anlagen der Spitäler kann beim Wechsel der Abschreibungsmethode eine Neubewertung der Anlagen und Anlagenteile erfolgen.
+
+<sup>2</sup> Anstelle des Restbuchwertes nach § 137 Abs. 2 des Gemeindegesetzes[^3] können die Anlagen und Anlagenteile zu dem Wert bewertet werden,
+
+- a. der sich für die Kostenanteile des Kantons und der Gemeinden gemäss §§ 29 und 30 Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011[^13] ergibt, oder
+- b. der sich ergibt, wenn seit Anschaffung oder Erstellung betriebswirtschaftliche Abschreibungen vorgenommen worden wären. In diesem Fall ist für die seit 1986 erstellten Anlagen die Neubewertung nach effektiven Anschaffungs- und Herstellkosten zwingend.
 
 ###### § 6 Anlagekartei
 
@@ -99,7 +114,11 @@ Diese Verordnung[^1] tritt am 1. Januar 2000 in Kraft.
 
 # Übergangsbestimmung zur Änderung vom 10. Februar 2006
 
-(OS 61, 72)
+(
+
+OS 61, 72;
+
+ABl 2006, 213)
 
 Wurde bei Alterswohnungen bereits vor Inkrafttreten dieser Verordnungsänderung begonnen, sie nach betriebswirtschaftlichen Gesichtspunkten abzuschreiben, so sind die Abschreibungssätze des neuen Anhangs 3 erstmals im Rechnungsjahr 2007 anzuwenden.
 
@@ -107,41 +126,43 @@ Wurde bei Alterswohnungen bereits vor Inkrafttreten dieser Verordnungsänderung 
 
 (OS 64, 897)
 
-Die Gemeinden ordnen die Anlagen der Wohnbauförderung spätestens per 1. Januar 2011 gemäss § 5 b Abs. 2 dieser Verordnung dem Verwaltungsvermögen zu.
+Die Gemeinden ordnen die Anlagen der Wohnbauförderung spätestens per 1. Januar 2011 gemäss § 5b Abs. 2 dieser Verordnung dem Verwaltungsvermögen zu.
 
-# Anhang 1
+# Anhang 1[^14] Spezialfinanzierte Aufgabenbereiche mit Branchenregelung
+
+(§ 1 Abs. 1 und 2)
 
 Aufgrund der nachfolgend aufgeführten Branchenregelungen können lineare Abschreibungen erfolgen:
 
-# Abwasserentsorgung
+# 1. Abwasserentsorgung[^14]
 
-Fachorganisation für Entsorgung und Strassenunterhalt, FES
+Fachorganisation für Entsorgung und Strassenunterhalt, FES Verband Schweizer Abwasser- und Gewässerschutzfachleute, VSA
 
-Richtlinie 3.04.01, Ausgabe 1991, Anhang 3.1
+Richtlinie über die Finanzierung auf Gemeinde- und Verbandsebene (Erläuterungen, Modul 1, Punkt C), VSA/FES, 1994.
 
-Hinweise zur kalkulatorischen Einsatz- und Nutzungsdauer von Bauten, Maschinen und Mobilien.
-
-# Elektrizitätsversorgung
+# 2. Elektrizitätsversorgung[^14]
 
 Verband Schweizerischer Elektrizitätswerke, VSE
 
-Handbuch für das betriebliche Rechnungswesen von Elektrizitätswerken, 2.6d-99, 1. Auflage 1999.
+Handbuch für das betriebliche Rechnungswesen von Elektrizitätsunternehmen, Auflage 2.1, 2004.
 
-# Gasversorgung
+# 3. Gasversorgung
 
 Auf die Abschreibung von Anlagen der Gasversorgung findet die Branchenregelung der Wasserversorgung sinngemäss Anwendung.
 
-# Verkehrsbetriebe und Transportunternehmungen im Rahmen des Ortsverkehrs
+# 4. Verkehrsbetriebe und Transportunternehmungen im Rahmen des Ortsverkehrs
 
 Verordnung des EVED über das Rechnungswesen der konzessionierten Transportunternehmungen vom 18. Dezember 1995 (REVO), SR 742.221.
 
-# Wasserversorgung
+# 5. Wasserversorgung[^14]
 
 Schweizerischer Verein des Gas- und Wasserfaches, SVGW
 
-Wegleitung für die Gestaltung des Rechnungswesens von Wasserversorgungen, 23 d/f, Ausgabe 1981; Zürich, 16. Oktober 1980, Anhang 4, Abschreibungen für Wasserversorgungsanlagen.
+Empfehlung zur Finanzierung der Wasserversorgung; W1006 (in Kraft seit 1. Januar 2009, Kapitel 4.2.2.1).
 
-# Anhang 2
+# Anhang 2[^14] Spezialfinanzierte Aufgabenbereiche ohne Branchenregelung
+
+(§ 1 Abs. 1 und 2)
 
 # Mangels Branchenregelungen sind folgende Vorgaben entsprechend anzuwenden: Fernwärmeversorgung
 
@@ -173,76 +194,66 @@ Parkhäuser sind entsprechend einer Nutzungsdauer von 25 Jahren abzuschreiben. F
 | Wärmeverteilung | 33 Jahre | 3% |
 | HKW-Gebäude, Fernwärmestollen | 50 Jahre | 2% |
 
-# Anhang 2.2[^9]
+# Anhang 2.2[^11]
 
 # Anlagen der Kehrichtverbrennung und Kehrichtentsorgung
 
 | Anlagekategorie | Nutzungsdauer | Abschreibungssatz |
 |---|---|---|
 | A. Neuanlagen |  |  |
-| Bauliche Anlagenteile | 33 Jahre | 3%\* |
-| Mechanische Anlagenteile | 20 Jahre | 5%\* |
-| \*Mindestabschreibungssatz |  |  |
-| B. Ersatzinvestitionen |  |  |
-| Abschreibungen grundsätzlich in Abhängigkeit von der mutmasslichen Nutzungsdauer: | bis 5 Jahre | 20% |
-|  | 5 bis 10 Jahre | 10% |
-| über 10 Jahre | 6% |  |
+| Bauliche Anlagenteile | 33 Jahre | 3% \* |
+| Mechanische Anlagenteile | 20 Jahre | 5% \* |
 
-# Anhang 3[^6]
+\*Mindestabschreibungssatz
 
-# 1. Alterswohnungen, Alters- und Pflegeheime
+## B. Ersatzinvestitionen
 
-Die Gemeinden legen Aktivierungsgrenzen wie folgt fest:
+| Abschreibungen grundsätzlich in Abhängigkeit von der |  |  |
+|---|---|---|
+| mutmasslichen Nutzungsdauer: | bis 5 Jahre | 20% |
+| 5 bis 10 Jahre | 10% |  |
+|  | über 10 Jahre | 6% |
 
-- a. für Einzelgüterinvestitionen bei höchstens Fr. 5 000,
-- b. für Massgüterinvestitionen bei höchstens Fr. 20 000.
+## Anhang 3[^14] Weitere Aufgabenbereiche
 
-|  | Anlagekategorie | Nutzungsdauer | Abschreibungssatz |
-|---|---|---|---|
-| 1.1 | Grundstücke | 100 Jahre | 1% |
-| 1.2 | Gebäude | 33 Jahre | 3% |
-| 1.3 | Immobile Kulturgüter, Kunst am Bau | 33 Jahre | 3% |
-| 1.4 | Umgebungsarbeiten, Gartenanlagen | 20 Jahre | 5% |
-| 1.5 | Energieverteilungsanlagen | 20 Jahre | 5% |
-| 1.6 | Heizung und Sanitärinstallationen | 20 Jahre | 5% |
-| 1.7 | Notstrom- und Brandschutzanlagen | 10 Jahre | 10% |
-| 1.8 | Glasfasernetze | 10 Jahre | 10% |
-| 1.9 | Lagereinrichtungen | 10 Jahre | 10% |
-| 1.10 | Laboreinrichtungen | 10 Jahre | 10% |
-| 1.11 | Mobiliar (Möbel, mobile Beleuchtungskörper usw.) | 10 Jahre | 10% |
-| 1.12 | Maschinen, Instrumente, Apparate, Werkzeuge | 10 Jahre | 10% |
-| 1.13 | Medizinische Geräte | 10 Jahre | 10% |
-| 1.14 | Last- und Nutzfahrzeuge über 3,5 t | 10 Jahre | 10% |
-| 1.15 | Mobile Kulturgüter | 10 Jahre | 10% |
-| 1.16 | Büromaschinen (z. B. Fotokopierer) | 5 Jahre | 20% |
-| 1.17 | Telekommunikationseinrichtungen | 5 Jahre | 20% |
-| 1.18 | Server | 5 Jahre | 20% |
-| 1.19 | Personenwagen, Last- und Nutzfahrzeuge bis 3,5 t | 5 Jahre | 20% |
-| 1.20 | Personalcomputer einschliesslich Zubehör und Peripherie | 3 Jahre | 33,3% |
+(§ 1 Abs. 1 und 2)
+
+### 1. Alters- und Pflegeheime, Alterswohnungen[^14]
+
+Koordinationsgruppe Langzeitpflege Schweiz (KGL)
+
+Handbuch Anlagebuchhaltung für Alters- und Pflegeheime 2011.
+
+### 2. Informatikanlagen der Verwaltung[^14]
 
 | Anlagekategorie | Nutzungsdauer | Abschreibungssatz |
 |---|---|---|
-| 1.21 Software | 3 Jahre | 33,3% |
-| 1.22 Mietwäsche, Textilien | 3 Jahre | 33,3% |
-| 1.23 Geschirr | 3 Jahre | 33,3% |
-
-# 2. Anlagen der Informatik und Telekommunikation
-
-| Anlagekategorie | Nutzungsdauer | Abschreibungssatz |
-|---|---|---|
-| 2.1 Personalcomputer einschliesslich Zubehör, Peripherie | 3 Jahre | 33,3% |
+| 2.1 Personalcomputer einschliesslich |  |  |
+| Zubehör, Peripherie | 3 Jahre | 33,3% |
 | 2.2 Glasfasernetze | 10 Jahre | 10% |
 | 2.3 Übrige Informatikanlagen und Telekommunikationseinrichtungen | 5 Jahre | 20% |
 
-# Übergangsbestimmung zur Änderung vom 10. Februar 2006
+### 3. Telekommunikationsversorgung[^12]
 
-(
+| Anlagekategorie | Nutzungsdauer | Abschreibungssatz |
+|---|---|---|
+| 3.1 Glasfaserleitungen | 15 Jahre | 6,67% |
+| 3.2 Informatikanlagen (Elektronik) | 5 Jahre | 20,00% |
+| 3.3 Betriebseinrichtungen | 20 Jahre | 5,00% |
+| 3.4 Gebäude | 25 Jahre | 4,00% |
+| 3.5 Leitungsnetze (Kabelkanäle, Rohranlagen) | 50 Jahre | 2,00% |
 
-OS 61, 72;
+### 4. Spitäler[^12]
 
-ABl 2006, 213)
+H+ Die Spitäler der Schweiz (vormals VESKA)
 
-Wurde bei Alterswohnungen bereits vor Inkrafttreten dieser Verordnungsänderung begonnen, sie nach betriebswirtschaftlichen Gesichtspunkten abzuschreiben, so sind die Abschreibungssätze des neuen Anhangs 3 erstmals im Rechnungsjahr 2007 anzuwenden.
+Kosten- und Leistungsrechnung der schweizerischen Krankenhäuser, 3. Auflage 1992.
+
+### 5. Spitex[^12]
+
+Spitex Verband Schweiz
+
+Finanzmanual – Das Handbuch zum Rechnungswesen, 3., überarbeitete Auflage, 2011.
 
 [^1]: Fassung gemäss Vfg. vom 10. Februar 2006 (OS 61, 72; ABl 2006, 213). In Kraft seit 1. März 2006.
 [^2]: OS 55, 513.
@@ -254,4 +265,8 @@ Wurde bei Alterswohnungen bereits vor Inkrafttreten dieser Verordnungsänderung 
 [^8]: LS 841.1.
 [^9]: LS 841.
 [^10]: SR 220.
-[^11]: Fassung gemäss Vfg. vom 5. Dezember 2000 (OS 56, 432). In Kraft seit 1. Januar 2001.
+[^11]: LS 133.1.
+[^12]: Eingefügt durch Vfg. vom 26. August 2011 (OS 66, 851; ABl 2011, 2852). In Kraft seit 1. Januar 2012.
+[^13]: LS 813.20.
+[^14]: Fassung gemäss Vfg. vom 26. August 2011 (OS 66, 851; ABl 2011, 2852). In Kraft seit 1. Januar 2012.
+[^15]: Fassung gemäss Vfg. vom 5. Dezember 2000 (OS 56, 432). In Kraft seit 1. Januar 2001.
