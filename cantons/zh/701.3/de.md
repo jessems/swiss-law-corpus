@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "701.3"
 title: "Verordnung über Staatsbeiträge für den Natur- und Heimatschutz und für kommunale Erholungsgebiete"
 lang: "de"
-version: "2011-11-01"
-source: "https://www.lexfind.ch/tolv/121440/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/121442/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21952"
 format: "pdf"
 ---
@@ -53,42 +53,20 @@ I. Allgemein
 
 Verordnung über Staatsbeiträge für den Natur- und Heimatschutz
 
-§ 6. Staatsbeiträge an die Gemeinden gemäss § 1 werden wie folgt
+§ 6.8 Staatsbeiträge an die Gemeinden gemäss § 1 werden wie folgt
 bemessen:
-a. Kostenanteile an überkommunale Ortsbilder
-Finanzkraftindex
-
-%
-
-bis 104
-105–108
-109 und mehr
-
-60
-30
-15
-
-b. Subventionen an kommunale Objekte
-Finanzkraftindex
-
-%
-
-bis 104
-105–112
-113 und mehr
-
-30
-15
-0
-
+a. Kostenanteile an überkommunale Ortsbilder bis höchstens 60%,
+b. Subventionen an kommunale Objekte bis höchstens 30%.
 § 7.3
+
 III. Zusätzliche
 Subventionen
 
-§ 8. Bei besonders starker Steuerbelastung und besonders umfangreichen und kostspieligen Aufgaben der Gemeinde im Bereich des
-Natur- und Heimatschutzes und der Erholungsgebiete kann zusätzlich
-zu den Beiträgen gemäss §§ 6 und 7 eine Subvention bis zu 30% aus
-dem Denkmalpflegekredit gewährt werden.
+§ 8.8 Bei besonders umfangreichen und kostspieligen Aufgaben
+der Gemeinde im Bereich des Natur- und Heimatschutzes und der
+Erholungsgebiete kann zusätzlich zu den Beiträgen gemäss §§ 6 und 7
+eine Subvention bis zu 30% aus dem Denkmalpflegefonds gewährt
+werden.
 
 B. Private
 I. Kostenanteile
@@ -115,19 +93,26 @@ Empfänger
 § 11. Körperschaften, Stiftungen und selbstständigen Anstalten
 des öffentlichen und privaten Rechts, denen aus der Selbstbindung
 gemäss § 204 PBG2 erhebliche Kosten erwachsen, können Subventionen bis zu 50% gewährt werden.
+
+Beitragsgesuch
+
+§ 12.6 Beitragsgesuche sind mit den für die Beurteilung erforderlichen Unterlagen an die Baudirektion zu richten.
+
+Aufsicht
+
+§ 13.6 Die Baudirektion überwacht die Durchführung der unterstützten Massnahmen.
+
+Anwendbares
+Recht
+
+§ 14. Beim Inkrafttreten dieser Verordnung hängige Beitragsgesuche werden nach neuem Recht behandelt.
+
 2
 
 Verordnung über Staatsbeiträge für den Natur- und Heimatschutz
 
 701.3
 
-§ 12.6 Beitragsgesuche sind mit den für die Beurteilung erforder- Beitragsgesuch
-lichen Unterlagen an die Baudirektion zu richten.
-§ 13.6 Die Baudirektion überwacht die Durchführung der unter- Aufsicht
-stützten Massnahmen.
-§ 14. Beim Inkrafttreten dieser Verordnung hängige Beitrags- Anwendbares
-Recht
-gesuche werden nach neuem Recht behandelt.
 § 15. Diese Verordnung tritt am 1. Februar 1992 in Kraft. Auf den Inkrafttreten
 gleichen Zeitpunkt wird die Verordnung über Staatsbeiträge an nachgeordnete Planungen und an Massnahmen für den Natur- und Heimatschutz und für kommunale Erholungsgebiete vom 6. Juli 1977 aufgehoben.
 
@@ -145,6 +130,8 @@ LS 700.1.
 seit 15. Mai 2006.
 7 Fassung gemäss RRB vom 24. August 2011 (OS 66, 601; ABl 2011, 2320). In
 Kraft seit 1. November 2011.
+8 Fassung gemäss RRB vom 28. Januar 2009 (OS 66, 787; ABl 2009, 172). In
+Kraft seit 1. Januar 2012.
 2
 
 1. 1. 12 - 75
