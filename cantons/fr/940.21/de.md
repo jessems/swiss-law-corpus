@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "940.21"
 title: "Verordnung über die Ausübung der Prostitution"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/31168/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/31173/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6440"
 format: "pdf"
 ---
@@ -22,8 +22,11 @@ auf Antrag der Sicherheits- und Justizdirektion,
 
 beschliesst:
 Art. 1
+
 Gegenstand und zuständige Direktion
+
 1 Diese Verordnung enthält die Vollzugsbestimmungen zum Gesetz über
+
 die Ausübung der Prostitution. Sie regelt insbesondere:
 a) das Verfahren für die Meldung der berufsmässigen Sexanbietenden;
 b) das Bewilligungsverfahren für die Bereitstellung von Räumlichkeiten,
@@ -35,12 +38,8 @@ und sie unterstützen, und der Projekte mit diesem Zweck.
 2 Die Sicherheits- und Justizdirektion (die Direktion) vollzieht die
 Gesetzgebung über die Ausübung der Prostitution.
 Art. 2
-
 Meldung
-
-1
-
-Jede Person, die beabsichtigt, im Kanton die Prostitution auszuüben,
+1 Jede Person, die beabsichtigt, im Kanton die Prostitution auszuüben,
 meldet sich vorher und persönlich bei der für die Sittlichkeitsdelikte
 zuständigen Brigade der Kriminalpolizei.
 2 Sie muss folgende Unterlagen und Auskünfte liefern:
@@ -155,7 +154,6 @@ c) Anlegung der Akten und Stellungnahme
 
 die für die Prüfung des Gesuches notwendigen Akten an.
 2 Hierzu holt es die Stellungnahmen folgender Behörden ein:
-
 a) der Gemeindebehörde und des Oberamtes;
 b) der Kantonspolizei.
 3 Bevor ein Bewilligungsgesuch für einen neuen Prostitutions-Salon oder
@@ -189,17 +187,12 @@ Franken zu entrichten.
 Erneuerung einer Bewilligung erhebt die Direktion eine Gebühr von 200
 bis 1000 Franken.
 Art. 8
-
 f) Gültigkeit
-
 1 Die Gültigkeitsdauer der Bewilligungen läuft am 31. Dezember ab; der
-
 Artikel 10 Abs. 2 des Gesetzes bleibt vorbehalten.
 2 Bevor das Amt eine Bewilligung erneuert, holt es die Stellungnahme der
-
 Gemeindebehörde, des Oberamtes und der Kantonspolizei ein.
 3 Die Direktion kann die neue Bewilligung mit Auflagen und Bedingungen
-
 versehen.
 Art. 9
 
@@ -319,15 +312,15 @@ sich, dass die Informationen von den Adressatinnen und Adressaten richtig
 und vollständig verstanden wurden.
 3 Die Kantonspolizei kann ausserdem Informationssitzungen organisieren;
 sie arbeitet dabei mit den betroffenen Verwaltungsstellen zusammen,
-namentlich mit dem Dienst für Familienplanung und Sexualinformation,
-dem Kantonsarztamt, dem Amt für Gesundheit, dem Büro für die
-Gleichstellung und für Familienfragen, dem Kantonalen Sozialamt, dem
-Amt für Bevölkerung und Migration und den privaten Organisationen, die
-beauftragt sind, Personen in schwierigen Situationen Hilfe zu leisten.
+namentlich mit dem Kantonsarztamt und seinem Sektor für
+Familienplanung und Sexualinformation, dem Amt für Gesundheit, dem
+Büro für die Gleichstellung und für Familienfragen, dem Kantonalen
+Sozialamt, dem Amt für Bevölkerung und Migration und den privaten
+Organisationen, die beauftragt sind, Personen in schwierigen Situationen
+Hilfe zu leisten.
 4 Die Inhaberin oder der Inhaber einer Bewilligung für den Betrieb eines
 Prostitutions-Salons muss an einem sichtbaren und allen im Salon tätigen
 Personen zugänglichen Ort ein von der Kantonspolizei ausgearbeitetes
-
 6
 
 Ausübung der Prostitution – V
@@ -402,18 +395,15 @@ diesem Rahmen ausgerichteten Beiträge sicher.
 3 Die Beitragshöhe deckt höchstens die Hälfte der anrechenbaren
 Ausgaben.
 Art. 18
-
 d) Kontrolle
-
 1 Die Direktion gewährleistet die Kontrolle der Projekte für Prävention und
-
 gesundheitliche und soziale Betreuung der Personen, die die Prostitution
 ausüben, sowie der Institutionen, die sie konzipieren, durchführen und
 evaluieren.
 2 Wenn nötig, kann sie die Mitarbeit folgender Stellen anfordern:
 a) Kantonsarztamt;
 b) Amt für Gesundheit;
-c) Dienst für Familienplanung und Sexualinformation;
+c) …
 d) Amt für den Arbeitsmarkt;
 e) Amt für Berufsberatung und Erwachsenenbildung.
 Art. 19
@@ -463,9 +453,9 @@ Art. 22
 
 d) Entschädigungen
 
-Die Kommissionsmitglieder werden nach den Bestimmungen des
-Staatsratsbeschlusses betreffend die Entschädigungen der Mitglieder der
-Kommissionen der Staatsverwaltung entschädigt.
+Die Kommissionsmitglieder werden nach den Bestimmungen der
+Verordnung über die Entschädigung der Mitglieder der Kommissionen des
+Staates entschädigt.
 Art. 23
 
 Übergangsrecht
