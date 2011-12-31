@@ -5,535 +5,299 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/1662_1662_1662"
 title: "Ordonnance du 22 juin 1998 sur le «fonds de garantie LPP» (OFG)"
 short: "OFG"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1662_1662_1662/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1662_1662_1662-20080101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1662_1662_1662/20120101/fr/xml/fedlex-data-admin-ch-eli-cc-1998-1662_1662_1662-20120101-fr-xml-5.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur le «fonds de garantie LPP»
-
 831.432.1
+
+Ordonnance<br>sur le «fonds de garantie LPP»
 
 (OFG)
-du 22 juin 1998 (Etat le 1er janvier 2008)
+
+du 22 juin 1998 (État le 1<sup>er</sup> janvier 2012)
 
 Le Conseil fédéral suisse,
-vu les art. 56, al. 3 et 4, 59, al. 2, et 97, al. 1, de la loi fédérale
-du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité
-(LPP) 1,
+
+vu les art. 56, al. 3 et 4, 59, al. 2, et 97, al. 1, de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)[^1],
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 Organisation
 
-Organisation
+###### Art. 1 Nom, forme juridique et siège
 
-Art. 1
+<sup>1</sup> Sous le nom «fonds de garantie LPP», il existe une fondation de droit public ayant une personnalité juridique propre.
 
-Nom, forme juridique et siège
+<sup>2</sup> Le siège de la fondation est à Berne.
 
-1 Sous le nom «fonds de garantie LPP», il existe une fondation de droit public ayant
+###### Art. 2 But et tâches
 
-une personnalité juridique propre.
-2 Le siège de la fondation est à Berne.
+<sup>1</sup> La fondation fonctionne comme fonds de garantie au sens de l’art. 54, al. 2, let. a, LPP.
 
-Art. 2
+<sup>2</sup> Elle remplit ses tâches conformément à l’art. 56 LPP.
 
-But et tâches
+###### Art. 3 Surveillance
 
-1 La fondation fonctionne comme fonds de garantie au sens de l’art. 54, al. 2, let. a,
+La fondation est soumise à la surveillance de la Commission de haute surveillance.[^2]
 
-LPP.
-2 Elle remplit ses tâches conformément à l’art. 56 LPP.
+###### Art. 4 Conseil de fondation
 
-Art. 3
+Le conseil de fondation est l’organe supérieur de la fondation. Il se compose de trois représentants des salariés, de trois représentants des employeurs, de deux représentants de l’administration publique ainsi que d’un membre qui n’appartient à aucun de ces milieux.
 
-Surveillance
+###### Art. 5 Nomination du conseil de fondation
 
-La fondation est soumise à la surveillance de l’Office fédéral des assurances sociales
-(OFAS).
-Art. 4
+<sup>1</sup> Le Conseil fédéral nomme les représentants des salariés et des employeurs sur proposition des organisations faîtières correspondantes et les représentants de l’administration publique sur proposition du Département fédéral de l’intérieur.
 
-Conseil de fondation
+<sup>2</sup> Il nomme le neuvième membre du conseil de fondation sur proposition des membres déjà nommés.
 
-Le conseil de fondation est l’organe supérieur de la fondation. Il se compose de trois
-représentants des salariés, de trois représentants des employeurs, de deux représentants de l’administration publique ainsi que d’un membre qui n’appartient à aucun de
-ces milieux.
+###### Art. 6 Organe de direction du fonds de garantie
 
-RO 1998 1662
-1
-RS 831.40
+<sup>1</sup> Un organe de direction mandaté par le conseil de fondation administre le fonds de garantie. La direction prend toutes mesures utiles pour exécuter le mandat qui lui est confié. Elle représente le fonds de garantie dans ses relations avec les tiers.
 
-1
+<sup>2</sup> Les rapports entre le conseil de fondation et la direction font l’objet d’un contrat. Celui-ci est soumis à l’approbation de la Commission de haute surveillance.[^3]
 
-831.432.1
-Art. 5
+<sup>3</sup> La direction communique son organisation aux autorités de surveillance, à l’institution supplétive et aux institutions de prévoyance soumises à la loi du 17 décembre 1993 sur le libre passage (LFLP)[^4] ainsi que la procédure à suivre pour percevoir les cotisations et prétendre des prestations.
 
-Prévoyance professionnelle, vieillesse, survivants et invalidité
+###### Art. 7[^5] Organe de révision et expert en matière de prévoyance professionnelle
 
-Nomination du conseil de fondation
+<sup>1</sup> L’organe de révision du fonds de garantie contrôle chaque année la gestion, les comptes et les placements de la fortune du fonds.
 
-1 Le Conseil fédéral nomme les représentants des salariés et des employeurs sur pro-
+<sup>2</sup> Lorsque le fonds de garantie assume lui-même des risques de nature actuarielle, l’expert en matière de prévoyance professionnelle examine périodiquement si le fonds offre la garantie de remplir ses engagements.
 
-position des organisations faîtières correspondantes et les représentants de l’administration publique sur proposition du Département fédéral de l’intérieur.
-2 Il nomme le neuvième membre du conseil de fondation sur proposition des mem-
+###### Art. 8[^6] Rapport
 
-bres déjà nommés.
-Art. 6
+Le conseil de fondation remet le rapport de l’organe de révision à la Commission de haute surveillance et à l’expert en matière de prévoyance professionnelle.
 
-Organe de direction du fonds de garantie
+###### Art. 9 Liste des institutions de prévoyance
 
-1 Un organe de direction mandaté par le conseil de fondation administre le fonds de
+<sup>1</sup> La direction du fonds de garantie tient une liste des institutions de prévoyance soumises à la LFLP[^7].
 
-garantie. La direction prend toutes mesures utiles pour exécuter le mandat qui lui est
-confié. Elle représente le fonds de garantie dans ses relations avec les tiers.
-2 Les rapports entre le conseil de fondation et la direction font l’objet d’un contrat.
+<sup>2</sup> La liste contient le nom et l’adresse des institutions de prévoyance soumises à la LFLP et indique si une institution de prévoyance est enregistrée.
 
-Celui-ci est soumis à l’approbation de l’OFAS.
-3 La direction communique son organisation aux autorités de surveillance, à l’insti-
+<sup>3</sup> Les autorités de surveillance et la Commission de haute surveillance ont accès à cette liste.[^8]
 
-tution supplétive et aux institutions de prévoyance soumises à la loi du 17 décembre
-1993 sur le libre passage (LFLP)2 ainsi que la procédure à suivre pour percevoir les
-cotisations et prétendre des prestations.
-Art. 7
+###### Art. 10 Devoir d’information des autorités de surveillance
 
-Organe de contrôle du fonds de garantie
+Les autorités de surveillance annoncent dans les trois mois à la direction du fonds de garantie les mutations dont ont fait l’objet des institutions de prévoyance soumises à la LFLP[^9]. En particulier, elles lui communiquent les créations d’institutions, les fusions, les dissolutions ou les changements de nom.
 
-L’organe de contrôle du fonds de garantie contrôle chaque année l’administration et
-les comptes du fonds de garantie ainsi que les placements de la fortune du fonds.
-Art. 8
+###### Art. 11 Devoir d’information des institutions de prévoyance non soumises à contrôle
 
-Rapport
+Les institutions de prévoyance soumises à la LFLP[^10] mais non soumises à contrôle annoncent dans les trente jours à la direction du fonds de garantie les mutations les concernant. En particulier, elles lui communiquent les créations d’institutions, les fusions, les dissolutions ou les changements de nom.
 
-1 Le fonds de garantie remet chaque année à l’OFAS, à l’attention du Conseil fédé-
+# Chapitre 2 Financement
 
-ral, un rapport de gestion et un état des comptes.
-2 L’organe de contrôle du fonds de garantie remet chaque année son rapport d’exa-
+###### Art. 12 Financement du fonds de garantie
 
-men à l’Office fédéral des assurances sociales.
-Art. 9
+Le fonds de garantie est financé par les cotisations annuelles des institutions de prévoyance soumises à la LFLP[^11] et par le rendement de sa fortune.
 
-Liste des institutions de prévoyance
+###### Art. 12a[^12] Financement de la Centrale du 2<sup>e</sup> pilier
 
-1 La direction du fonds de garantie tient une liste des institutions de prévoyance
+<sup>1</sup> Le fonds de garantie finance la Centrale du 2<sup>e</sup> pilier (art. 56, al. 1, let. f, LPP) au moyen des avoirs déposés sur des comptes ou des polices de libre passage au sens de l’art. 10 de l’ordonnance du 3 octobre 1994 sur le libre passage[^13] et qui ont été transférés au fonds de garantie conformément à l’art. 41, al. 3 et 4, LPP.
 
-soumises à la LFLP3.
-2 La liste contient le nom et l’adresse des institutions de prévoyance soumises à la
+<sup>2</sup> Si ces avoirs ne suffisent pas, le financement s’effectue selon l’art. 12.
 
-LFLP et indique si une institution de prévoyance est enregistrée.
-3 Les autorités de surveillance ont accès à cette liste.
+###### Art. 13 Placement de la fortune et comptabilité
 
-2
-3
+La fortune du fonds de garantie est placée conformément aux art. 49 et suivants de l’ordonnance du 18 avril 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité (OPP 2)[^14]. Les art. 47 et 48 OPP 2 sont applicables en matière de comptabilité et d’établissement des comptes.
 
-2
+###### Art. 14 Système de cotisations
 
-RS 831.42
-RS 831.42
+<sup>1</sup>
 
-Fonds de garantie LPP
+Sont financés par les cotisations des institutions de prévoyance enregistrées:[^15]
 
-Art. 10
+- a. les subsides pour structure d’âge défavorable (art. 56, al. 1, let. a, LPP);
+- b. les indemnités versées à l’institution supplétive pour le contrôle de la réaffiliation à une institution de prévoyance (art. 56, al. 1, let. d, LPP);
+- c. les indemnités versées aux caisses de compensation AVS (art. 56, al. 1, let. h, LPP).
 
-831.432.1
+<sup>1bis</sup> Les autres prestations (art. 56, al. 1, let. b, c, e, f et g, LPP) sont financées par les cotisations de l’ensemble des institutions de prévoyance soumises à la LFLP[^16].[^17]
 
-Devoir d’information des autorités de surveillance
+<sup>2</sup> Les bases de calcul des cotisations sont fixées pour l’année civile pour laquelle celles-ci sont effectivement dues.
 
-Les autorités de surveillance annoncent dans les trois mois à la direction du fonds de
-garantie les mutations dont ont fait l’objet des institutions de prévoyance soumises à
-la LFLP4. En particulier, elles lui communiquent les créations d’institutions, les
-fusions, les dissolutions ou les changements de nom.
-Art. 11
+###### Art. 15 Cotisations au titre de subsides et de dédommagements[^18]
 
-Devoir d’information des institutions de prévoyance non soumises
-à contrôle
+<sup>1</sup> Le calcul des cotisations au titre de subsides pour structure d’âge défavorable, de dédommagement de l’institution supplétive pour le contrôle de la réaffiliation et de dédommagement des caisses de compensation AVS se fonde sur la somme des salaires coordonnés de tous les assurés tenus, en vertu de l’art. 8 LPP, de payer des cotisations pour les prestations de vieillesse.[^19]
 
-Les institutions de prévoyance soumises à la LFLP5 mais non soumises à contrôle
-annoncent dans les trente jours à la direction du fonds de garantie les mutations les
-concernant. En particulier, elles lui communiquent les créations d’institutions, les
-fusions, les dissolutions ou les changements de nom.
+<sup>2</sup> En cas d’entrée ou de sortie en cours d’année civile, le salaire coordonné d’un assuré est calculé au prorata.
 
-Chapitre 2
+###### Art. 16 Cotisations au titre de prestations pour insolvabilité et d’autres prestations
 
-Financement
+<sup>1</sup> Le calcul des cotisations au titre de prestations pour insolvabilité et d’autres prestations se fonde sur la somme
 
-Art. 12
+- a. des prestations de sortie réglementaires de tous les assurés selon l’art. 2 LFLP[^20] établies au 31 décembre et
+- b. des rentes, telles qu’elles apparaissent dans le compte d’exploitation, multipliées par dix.
 
-Financement du fonds de garantie
+<sup>2</sup> Si les prestations de sortie réglementaires n’ont pas été établies au 31 décembre, le calcul se fonde sur les dernières valeurs correspondantes selon l’art. 24 LFLP.
 
-Le fonds de garantie est financé par les cotisations annuelles des institutions de prévoyance soumises à la LFLP6 et par le rendement de sa fortune.
-Art. 12a7
+###### Art. 17 Communication des bases de calcul des cotisations
 
-Financement de la Centrale du 2e pilier
+<sup>1</sup>
 
-1 Le fonds de garantie finance la Centrale du 2e pilier (art. 56, al. 1, let. f, LPP) au
-moyen des avoirs déposés sur des comptes ou des polices de libre passage au sens de
-l’art. 10 de l’ordonnance du 3 octobre 1994 sur le libre passage8 et qui ont été transférés au fonds de garantie conformément à l’art. 41, al. 3 et 4, LPP.
-2 Si ces avoirs ne suffisent pas, le financement s’effectue selon l’art. 12.
+Les institutions de prévoyance enregistrées communiquent à l’organe de direction du fonds de garantie:
 
-Art. 13
+- a. la somme des salaires coordonnés;
+- b. la somme des bonifications de vieillesse pour une année civile;
+- c. la somme des prestations de sortie réglementaires selon l’art. 2 LFLP[^21];
+- d. la somme des rentes en cours selon le compte d’exploitation.
 
-Placement de la fortune et comptabilité
+<sup>2</sup>
 
-La fortune du fonds de garantie est placée conformément aux art. 49 et suivants de
-l’ordonnance du 18 avril 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité (OPP 2) 9. Les art. 47 et 48 OPP 2 sont applicables en matière de
-comptabilité et d’établissement des comptes.
+Les institutions de prévoyance soumises à la LFLP, non enregistrées communiquent à l’organe de direction du fonds de garantie:
 
-4
-5
-6
-7
-8
-9
+- a. la somme des prestations de sortie réglementaires selon l’art. 2 LFLP;
+- b. la somme des rentes en cours selon le compte d’exploitation.
 
-RS 831.42
-RS 831.42
-RS 831.42
-Introduit par le ch. 2 de l’annexe à l’O du 18 août 2004, en vigueur depuis le
-1er janv. 2005 (RO 2004 4279 4653).
-RS 831.425
-RS 831.441.1
+<sup>3</sup> Les informations pour l’année civile doivent être communiquées tous les ans, jusqu’au 30 juin de l’année civile suivante, dans la forme prescrite par l’organe de direction.
 
-3
+<sup>4</sup> L’organe de révision de l’institution de prévoyance atteste que les données fournies sont exactes et complètes.[^22]
 
-831.432.1
-Art. 14
+<sup>5</sup>
 
-Prévoyance professionnelle, vieillesse, survivants et invalidité
+L’organe de direction du fonds de garantie peut demander aux institutions de prévoyance qui lui sont affiliées de lui communiquer les données suivantes afin de fixer les taux de cotisation:
 
-Système de cotisations
+- a. la part de l’avoir de vieillesse LPP dans les prestations de sortie;
+- b. le taux de couverture;
+- c. le taux d’intérêt technique.[^23]
 
-1 Les subsides pour structure d’âge défavorable (art. 56, al. 1, let. a, LPP) et les
+###### Art. 18 Taux des cotisations
 
-dédommagements des caisses de compensation (art. 56, al. 1, let. h, LPP) sont
-financés par les cotisations des institutions de prévoyance enregistrées; les autres
-prestations (art. 56, al. 1, let. b à g, LPP) sont financées par les cotisations de
-l’ensemble des institutions de prévoyance soumises à la LFLP10.11
-2 Les bases de calcul des cotisations sont fixées pour l’année civile pour laquelle
+<sup>1</sup> Le conseil de fondation fixe chaque année les taux de cotisation et les soumet à la Commission de haute surveillance pour approbation.[^24]
 
-celles-ci sont effectivement dues.
-Art. 15
+<sup>2</sup> Le conseil de fondation communique jusqu’au 31 octobre aux institutions de prévoyance les taux applicables pour l’année civile suivante.
 
-Cotisations au titre de subsides pour structure d’âge défavorable et
-de dédommagements des caisses de compensation12
+###### Art. 19 Echéance des cotisations
 
-1 Le calcul des cotisations au titre de subsides pour structure d’âge défavorable et de
+<sup>1</sup> Les cotisations de l’année civile arrivent à échéance le 30 juin de l’année suivante. Elles sont débitées à cette date ou payables jusqu’à cette échéance.
 
-dédommagements des caisses de compensation se fonde sur la somme des salaires
-coordonnés de tous les assurés tenus, selon l’art. 8 LPP, de payer des cotisations
-pour les prestations de vieillesse.13
-2 En cas d’entrée ou de sortie en cours d’année civile, le salaire coordonné d’un
+<sup>2</sup> Les différences constatées lors de la vérification du décompte sont soit réclamées soit bonifiées.
 
-assuré est calculé au prorata.
-Art. 16
+# Chapitre 3 Prestations
 
-Cotisations au titre de prestations pour insolvabilité
-et d’autres prestations
+## Section 1 Présentation des demandes
 
-1 Le calcul des cotisations au titre de prestations pour insolvabilité et d’autres pres-
+###### Art. 20
 
-tations se fonde sur la somme
-a.
+<sup>1</sup> Les demandes de prestations à l’égard du fonds de garantie doivent être adressées à la direction du fonds de garantie dans la forme prescrite par la direction.
 
-des prestations de sortie réglementaires de tous les assurés selon l’art. 2
-LFLP14 établies au 31 décembre et
+<sup>2</sup> Le demandeur est tenu de remettre à la direction du fonds de garantie tous les documents nécessaires à l’examen de la demande et de lui fournir les renseignements souhaités.
 
-b.
+<sup>3</sup> La direction du fonds de garantie examine si les conditions légales ouvrant un droit aux prestations sont remplies et, à la demande de l’institution de prévoyance, rend une décision écrite.
 
-des rentes, telles qu’elles apparaissent dans le compte d’exploitation, multipliées par dix.
+## Section 2 Subsides pour structure d’âge défavorable
 
-2 Si les prestations de sortie réglementaires n’ont pas été établies au 31 décembre, le
+###### Art. 21 Communication et paiement
 
-calcul se fonde sur les dernières valeurs correspondantes selon l’art. 24 LFLP.
-Art. 17
+<sup>1</sup> Les demandes de subsides pour structure d’âge défavorable doivent être présentées jusqu’au 30 juin qui suit l’année civile déterminante. L’organe de révision de l’institution de prévoyance atteste que les données fournies sont exactes et complètes.[^25]
 
-Communication des bases de calcul des cotisations
+<sup>2</sup> La direction du fonds de garantie décompte les subsides avec les cotisations et rétrocède les éventuels soldes créditeurs.
 
-1 Les institutions de prévoyance enregistrées communiquent à l’organe de direction
+###### Art. 22 Affiliation d’un employeur à une seule institution de prévoyance
 
-du fonds de garantie:
+<sup>1</sup> Si l’employeur est affilié à une seule institution de prévoyance, la demande de subsides est présentée par l’institution de prévoyance. L’employeur confirme à l’institution de prévoyance que tout son personnel est assuré auprès d’elle.
 
-10
-11
-12
-13
-14
+<sup>2</sup> Si plusieurs employeurs sont affiliés à l’institution de prévoyance, celle-ci doit désigner l’employeur pour le personnel duquel elle requiert des subsides. Lorsque le fonds de garantie le demande, l’institution de prévoyance est tenue de présenter les salaires coordonnés et les bonifications vieillesse de tous les assurés de l’employeur concerné.
 
-4
+###### Art. 23 Affiliation d’un employeur à plusieurs institutions de prévoyance
 
-a.
+<sup>1</sup> Si l’employeur est affilié à plusieurs institutions de prévoyance, la demande de subsides est présentée par lui-même.
 
-la somme des salaires coordonnés;
+<sup>2</sup> L’employeur doit communiquer à toutes les institutions de prévoyance concernées qu’il est affilié à plusieurs institutions.
 
-b.
+<sup>3</sup> Les institutions de prévoyance communiquent à l’employeur le montant des salaires coordonnés et la somme des bonifications de vieillesse de ses employés dans la forme prescrite par la direction du fonds de garantie. L’organe de révision de l’institution de prévoyance atteste que les données fournies sont exactes et complètes.[^26]
 
-la somme des bonifications de vieillesse pour une année civile;
+<sup>4</sup> Si le personnel d’un employeur est affilié auprès de plusieurs institutions de prévoyance, la structure d’âge est déterminée compte tenu de l’ensemble du personnel.
 
-RS 831.42
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 18 août 2004, en vigueur depuis le
-1er janv. 2005 (RO 2004 4279 4653).
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 18 août 2004, en vigueur depuis le
-1er janv. 2005 (RO 2004 4279 4653).
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 18 août 2004, en vigueur depuis le
-1er janv. 2005 (RO 2004 4279 4653).
-RS 831.42
+<sup>5</sup> La direction du fonds de garantie verse les subsides directement aux institutions de prévoyance concernées.
 
-Fonds de garantie LPP
+## Section 3 Garantie au titre d’insolvabilité d’une institution de prévoyance
 
-831.432.1
+###### Art. 24 Demandeur
 
-c.
+<sup>1</sup> Le demandeur de prestations du fonds de garantie est l’institution de prévoyance devenue insolvable ou le détenteur des droits du collectif d’assurés devenu insolvable.
 
-la somme des prestations de sortie réglementaires selon l’art. 2 LFLP15;
+<sup>2</sup> L’autorité de surveillance atteste, à l’attention du fonds de garantie, que l’institution de prévoyance fait l’objet d’une procédure de liquidation ou de faillite ou d’une procédure analogue.
 
-d.
+###### Art. 25 Insolvabilité
 
-la somme des rentes en cours selon le compte d’exploitation.
+<sup>1</sup> Une institution de prévoyance ou un collectif d’assurés est réputé insolvable lorsque l’institution ou le collectif ne peut pas fournir les prestations légales ou réglementaires dues et lorsqu’un assainissement est devenu impossible.
 
-2 Les institutions de prévoyance soumises à la LFLP, non enregistrées communi-
+<sup>2</sup>
 
-quent à l’organe de direction du fonds de garantie:
-a.
+Un assainissement est réputé impossible lorsque:
 
-la somme des prestations de sortie réglementaires selon l’art. 2 LFLP;
+- a. une institution de prévoyance fait l’objet d’une procédure de faillite, d’une procédure de liquidation ou d’une procédure analogue;
+- b.[^27] dans le cas d’un collectif d’assurés, l’employeur fait l’objet d’une procédure de mise en faillite ou d’une procédure analogue.
 
-b.
+<sup>3</sup> Si une procédure de liquidation, une procédure de faillite ou une procédure analogue a été ouverte contre une institution de prévoyance, l’autorité de surveillance en informe la direction du fonds de garantie.
 
-la somme des rentes en cours selon le compte d’exploitation.
+###### Art. 26 Forme et étendue de la garantie
 
-3 Les informations pour l’année civile doivent être communiquées tous les ans,
-jusqu’au 30 juin de l’année civile suivante, dans la forme prescrite par l’organe de
-direction.
-4 L’organe de contrôle de l’institution de prévoyance certifie que les indications
+<sup>1</sup> Le fonds de garantie est engagé jusqu’à concurrence du montant permettant à l’institution de prévoyance de remplir ses engagements légaux ou réglementaires. Il peut accorder des avances jusqu’à la clôture de la procédure de faillite ou de liquidation.
 
-fournies sont exactes et complètes.
-Art. 18
+<sup>2</sup> La direction du fonds de garantie détermine pour chaque cas particulier la forme de garantie la plus appropriée.
 
-Taux des cotisations
+<sup>3</sup> Le fonds de garantie fournit la garantie, conformément à son affectation, à l’institution de prévoyance devenue insolvable. L’administration de la faillite ou de la liquidation est tenue de gérer les ressources reçues à titre de garantie séparément de la masse en faillite ou en liquidation. Si les assurés sont affiliés à une nouvelle institution de prévoyance ou à une institution au sens de l’art. 4, al. 1, LFLP[^28], l’administration de la faillite ou de la liquidation a le devoir de transmettre les ressources reçues à titre de garantie à ladite institution.
 
-1 Le conseil de fondation fixe chaque année les taux de cotisation et les soumet à
+<sup>4</sup> Le fonds de garantie peut reprendre à son compte les cas de prestations gérés par des institutions de prévoyance insolvables. Le conseil de fondation peut édicter un règlement à cette fin; celui-ci doit être soumis à la Commission de haute surveillance pour approbation.[^29]
 
-l’OFAS pour approbation.
-2 Le conseil de fondation communique jusqu’au 31 octobre aux institutions de pré-
+###### Art. 26a[^30] Garantie d’avoirs oubliés
 
-voyance les taux applicables pour l’année civile suivante.
-Art. 19
+Le fonds de garantie garantit le montant des avoirs oubliés laissés dans des institutions de prévoyance liquidées dans la mesure où l’assuré justifie l’existence de l’avoir auprès de l’institution de prévoyance liquidée.
 
-Echéance des cotisations
+# Chapitre 4 Dispositions finales
 
-1 Les cotisations de l’année civile arrivent à échéance le 30 juin de l’année suivante.
-
-Elles sont débitées à cette date ou payables jusqu’à cette échéance.
-2 Les différences constatées lors de la vérification du décompte sont soit réclamées
-
-soit bonifiées.
-
-Chapitre 3
-Section 1
-
-Prestations
-Présentation des demandes
-
-Art. 20
-1 Les demandes de prestations à l’égard du fonds de garantie doivent être adressées à
-
-la direction du fonds de garantie dans la forme prescrite par la direction.
-2 Le demandeur est tenu de remettre à la direction du fonds de garantie tous les
-
-documents nécessaires à l’examen de la demande et de lui fournir les renseignements souhaités.
-3 La direction du fonds de garantie examine si les conditions légales ouvrant un droit
-aux prestations sont remplies et, à la demande de l’institution de prévoyance, rend
-une décision écrite.
-
-15
-
-RS 831.42
-
-5
-
-831.432.1
-
-Prévoyance professionnelle, vieillesse, survivants et invalidité
-
-Section 2
-
-Subsides pour structure d’âge défavorable
-
-Art. 21
-
-Communication et paiement
-
-1 Les demandes de subsides pour structure d’âge défavorable doivent être présentées
-
-jusqu’au 30 juin qui suit l’année civile déterminante. L’organe de contrôle de l’institution de prévoyance atteste que les données fournies sont exactes et complètes.
-2 La direction du fonds de garantie décompte les subsides avec les cotisations et
-
-rétrocède les éventuels soldes créditeurs.
-Art. 22
-
-Affiliation d’un employeur à une seule institution de prévoyance
-
-1 Si l’employeur est affilié à une seule institution de prévoyance, la demande de sub-
-
-sides est présentée par l’institution de prévoyance. L’employeur confirme à l’institution de prévoyance que tout son personnel est assuré auprès d’elle.
-2 Si plusieurs employeurs sont affiliés à l’institution de prévoyance, celle-ci doit
-
-désigner l’employeur pour le personnel duquel elle requiert des subsides. Lorsque le
-fonds de garantie le demande, l’institution de prévoyance est tenue de présenter les
-salaires coordonnés et les bonifications vieillesse de tous les assurés de l’employeur
-concerné.
-Art. 23
-
-Affiliation d’un employeur à plusieurs institutions de prévoyance
-
-1 Si l’employeur est affilié à plusieurs institutions de prévoyance, la demande de
-
-subsides est présentée par lui-même.
-2 L’employeur doit communiquer à toutes les institutions de prévoyance concernées
-
-qu’il est affilié à plusieurs institutions.
-3 Les institutions de prévoyance communiquent à l’employeur le montant des salaires
-
-coordonnés et la somme des bonifications vieillesse de ses employés dans la forme
-prescrite par la direction du fonds de garantie. L’organe de contrôle de l’institution de
-prévoyance atteste que les données fournies sont exactes et complètes.
-4 Si le personnel d’un employeur est affilié auprès de plusieurs institutions de pré-
-
-voyance, la structure d’âge est déterminée compte tenu de l’ensemble du personnel.
-5 La direction du fonds de garantie verse les subsides directement aux institutions de
-
-prévoyance concernées.
-
-Section 3
-Garantie au titre d’insolvabilité d’une institution de prévoyance
-Art. 24
-
-Demandeur
-
-1 Le demandeur de prestations du fonds de garantie est l’institution de prévoyance
-
-devenue insolvable ou le détenteur des droits du collectif d’assurés devenu insolvable.
-
-6
-
-Fonds de garantie LPP
-
-831.432.1
-
-2 L’autorité de surveillance atteste, à l’attention du fonds de garantie, que l’insti-
-
-tution de prévoyance fait l’objet d’une procédure de liquidation ou de faillite ou
-d’une procédure analogue.
-Art. 25
-
-Insolvabilité
-
-1 Une institution de prévoyance ou un collectif d’assurés est réputé insolvable lors-
-
-que l’institution ou le collectif ne peut pas fournir les prestations légales ou réglementaires dues et lorsqu’un assainissement est devenu impossible.
-2 Un assainissement est réputé impossible lorsque:
-
-a.
-
-une institution de prévoyance fait l’objet d’une procédure de faillite, d’une
-procédure de liquidation ou d’une procédure analogue;
-
-b.
-
-dans le cas d’un collectif d’assurés, l’employeur est en retard dans le paiement des primes dues et fait l’objet d’une procédure de mise en faillite ou
-d’une procédure analogue.
-
-3 Si une procédure de liquidation, une procédure de faillite ou une procédure analo-
-
-gue a été ouverte contre une institution de prévoyance, l’autorité de surveillance en
-informe la direction du fonds de garantie.
-Art. 26
-
-Forme et étendue de la garantie
-
-1 Le fonds de garantie est engagé jusqu’à concurrence du montant permettant à
-
-l’institution de prévoyance de remplir ses engagements légaux ou réglementaires. Il
-peut accorder des avances jusqu’à la clôture de la procédure de faillite ou de liquidation.
-2 La direction du fonds de garantie détermine pour chaque cas particulier la forme de
-
-garantie la plus appropriée.
-3 Le
-
-fonds de garantie fournit la garantie, conformément à son affectation, à
-l’institution de prévoyance devenue insolvable. L’administration de la faillite ou de
-la liquidation est tenue de gérer les ressources reçues à titre de garantie séparément
-de la masse en faillite ou en liquidation. Si les assurés sont affiliés à une nouvelle
-institution de prévoyance ou à une institution au sens de l’art. 4, al. 1, LFLP16,
-l’administration de la faillite ou de la liquidation a le devoir de transmettre les ressources reçues à titre de garantie à ladite institution.
-Art. 26a17
-
-Garantie d’avoirs oubliés
-
-Le fonds de garantie garantit le montant des avoirs oubliés laissés dans des institutions de prévoyance liquidées dans la mesure où l’assuré justifie l’existence de
-l’avoir auprès de l’institution de prévoyance liquidée.
-
-16
-17
-
-RS 831.42
-Introduit par le ch. II de l’O du 19 avril 1999 (RO 1999 1773).
-
-7
-
-831.432.1
-
-Prévoyance professionnelle, vieillesse, survivants et invalidité
-
-Chapitre 4
-
-Dispositions finales
-
-Art. 27
-
-Abrogation du droit en vigueur
+###### Art. 27 Abrogation du droit en vigueur
 
 Sont abrogés:
-a.
 
-l’ordonnance du 17 décembre 1984 sur la création de la fondation «fonds de
-garantie LPP» (OFG 1)18;
+- a. l’ordonnance du 17 décembre 1984 sur la création de la fondation «fonds de garantie LPP» (OFG 1)[^31];
+- b. l’ordonnance du 7 mai 1986 sur l’administration du «fonds de garantie LPP» (OFG 2)[^32];
+- c. le règlement du 23 juin 1986 des cotisations et des prestations de la fondation «fonds de garantie LPP»[^33].
 
-b.
+###### Art. 28 Modification du droit en vigueur
 
-l’ordonnance du 7 mai 1986 sur l’administration du «fonds de garantie LPP»
-(OFG 2)19;
+…[^34]
 
-c.
+###### Art. 29[^35]
 
-le règlement du 23 juin 1986 des cotisations et des prestations de la fondation «fonds de garantie LPP» 20.
+###### Art. 30 Entrée en vigueur
 
-Art. 28
+La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 1998.
 
-Modification du droit en vigueur
-
-L’ordonnance du 29 juin 1983 sur la surveillance et l’enregistrement des
-institutions de prévoyance professionnelle (OPP 1)21 est modifié comme suit:
-Art. 10, al. 2
-Abrogé
-Art. 2922
-Art. 30
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er juillet 1998.
-
-18
-19
-20
-21
-22
-
-8
-
-[RO 1985 12]
-[RO 1986 867, 1989 1900, 1996 2243 ch. I 2.12 3451]
-[RO 1986 1703]
-RS 831.435.1
-Abrogé par le ch. IV 49 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^1]: RS 831.40
+[^2]: Nouvelle teneur selon le ch. 1 de l’annexe à l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
+[^3]: Nouvelle teneur selon le ch. 1 de l’annexe à l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
+[^4]: RS 831.42
+[^5]: Nouvelle teneur selon le ch. 1 de l’annexe à l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
+[^6]: Nouvelle teneur selon le ch. 1 de l’annexe à l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
+[^7]: RS 831.42
+[^8]: Nouvelle teneur selon le ch. 1 de l’annexe à l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
+[^9]: RS 831.42
+[^10]: RS 831.42
+[^11]: RS 831.42
+[^12]: Introduit par le ch. 2 de l’annexe à l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4279, 4653).
+[^13]: RS 831.425
+[^14]: RS 831.441.1
+[^15]: Nouvelle teneur selon le ch. 1 de l’annexe à l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
+[^16]: RS 831.42
+[^17]: Introduit par le ch. 1 de l’annexe à l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
+[^18]: Nouvelle teneur selon le ch. 1 de l’annexe à l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
+[^19]: Nouvelle teneur selon le ch. 1 de l’annexe à l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
+[^20]: RS 831.42
+[^21]: RS 831.42
+[^22]: Nouvelle teneur selon le ch. 1 de l’annexe à l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
+[^23]: Introduit par le ch. 1 de l’annexe à l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
+[^24]: Nouvelle teneur selon le ch. 1 de l’annexe à l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
+[^25]: Nouvelle teneur selon le ch. 1 de l’annexe à l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
+[^26]: Nouvelle teneur selon le ch. 1 de l’annexe à l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
+[^27]: Nouvelle teneur selon le ch. 1 de l’annexe à l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
+[^28]: RS 831.42
+[^29]: Introduit par le ch. 1 de l’annexe à l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
+[^30]: Introduit par le ch. II de l’O du 19 avril 1999 (RO 1999 1773).
+[^31]: [RO 1985 12]
+[^32]: [RO 1986 867; 1989 1900; 1996 2243 ch. I 2.12, 3451]
+[^33]: [RO 1986 1703]
+[^34]: La mod. peut être consultée au RO 1998 1662.
+[^35]: Abrogé par le ch. IV 49 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
