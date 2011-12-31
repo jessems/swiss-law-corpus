@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.117"
 title: "Übergangsverordnung zur BVG- und Stiftungsaufsicht im Kanton Aargau"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/5836/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/5838/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1537"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Übergangsverordnung zur BVG- und Stiftungsaufsicht im
 Kanton Aargau
-Vom 29. Juni 2011 (Stand 1. August 2011)
+Vom 29. Juni 2011 (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf Art. 61 des Bundesgesetzes über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge (BVG) vom 25. Juni 1982 1) und § 91 Abs. 2bis lit. b der
@@ -30,10 +30,8 @@ Die BVG- und Stiftungsaufsicht Aargau (BVSA) ist eine selbständige Anstalt des
 Die BVSA hat ihren Sitz in Aarau.
 § 2
 Zweck
-Die BVSA erfüllt die der Aufsichtsregion nach der Bundesgesetzgebung
-übertragenen Aufgaben bei Vorsorgeeinrichtungen sowie die Aufsicht über die
-Stiftungen mit Sitz im Kanton, die nicht auf dem Gebiet der Personalvorsorge tätig
-sind.
+Die BVSA erfüllt die der Aufsichtsregion nach der Bundesgesetzgebung übertragenen Aufgaben bei Vorsorgeeinrichtungen sowie die Aufsicht über die Stiftungen
+mit Sitz im Kanton, die nicht auf dem Gebiet der Personalvorsorge tätig sind.
 
 1
 
@@ -73,15 +71,12 @@ die Wahl des Geschäftsleiters beziehungsweise der Geschäftsleiterin,
 b)
 die Wahl der Revisionsstelle,
 c)
-die Genehmigung des Budgets und der Finanzplanung sowie der
-Jahresrechnung und des Jahresberichts,
+die Genehmigung des Budgets und der Finanzplanung sowie der Jahresrechnung und des Jahresberichts,
 d)
-die Zustellung der Jahresrechnung und des Jahresberichts sowie eine Beur–
-teilung des finanziellen Risikos zusammen mit dem Bericht der Revisions–
-stelle an den Regierungsrat,
+die Zustellung der Jahresrechnung und des Jahresberichts sowie eine Beurteilung des finanziellen Risikos zusammen mit dem Bericht der Revisionsstelle
+an den Regierungsrat,
 e)
-der Erlass personalrechtlicher Vorschriften im Rahmen der Personalgesetz–
-gebung,
+der Erlass personalrechtlicher Vorschriften im Rahmen der Personalgesetzgebung,
 f)
 der Erlass einer Gebührenordnung,
 g)
@@ -111,8 +106,7 @@ gewährleisten.
 2
 Sie prüft jährlich, ob
 a)
-die Jahresrechnung den gesetzlichen Vorschriften und den anerkannten
-Revisionsgrundsätzen entspricht,
+die Jahresrechnung den gesetzlichen Vorschriften und den anerkannten Revisionsgrundsätzen entspricht,
 b)
 ein internes Kontrollsystem besteht, das den spezifischen Risiken der BVSA
 Rechnung trägt.
@@ -132,10 +126,8 @@ Sie erhebt kostendeckende Gebühren.
 3
 
 Um den Betrieb sicherzustellen, stellt der Kanton der BVSA ein Dotationskapital
-von höchstens 2 Mio. Franken zur Verfügung. Die BVSA verzinst das
-Dotationskapital auf der Basis der Jahresdurchschnittsrendite der 10-jährigen
-Bundesanleihen. Die BVSA kann das Dotationskapital jederzeit teilweise oder
-vollumfänglich zurückzahlen.
+von höchstens 2 Mio. Franken zur Verfügung. Die BVSA verzinst das Dotationskapital auf der Basis der Jahresdurchschnittsrendite der 10-jährigen Bundesanleihen.
+Die BVSA kann das Dotationskapital jederzeit teilweise oder vollumfänglich zurückzahlen.
 
 § 8
 Überschussverwendung
@@ -150,17 +142,14 @@ Budget, Finanzplan und Rechnungslegung
 Die BVSA verfügt über ein Budget und einen Finanzplan sowie eine Finanz- und
 Betriebsbuchhaltung.
 2
-Die Jahresrechnung wird nach den Grundsätzen der ordnungsgemässen
-Rechnungslegung aufgestellt und gegliedert. Sie enthält eine Bilanz, eine
-Erfolgsrechnung und einen Anhang.
+Die Jahresrechnung wird nach den Grundsätzen der ordnungsgemässen Rechnungslegung aufgestellt und gegliedert. Sie enthält eine Bilanz, eine Erfolgsrechnung und einen Anhang.
 1
 
 § 10
 Aufsicht
 Der Regierungsrat übt die Aufsicht über die BVSA aus.
 2
-Die vom Verwaltungsrat beschlossenen Erlasse sind dem Regierungsrat zur
-Genehmigung zu unterbreiten.
+Die vom Verwaltungsrat beschlossenen Erlasse sind dem Regierungsrat zur Genehmigung zu unterbreiten.
 1
 
 2. Aufgaben
@@ -173,11 +162,9 @@ der kantonalen Aufsichtsbehörde fallen.
 § 12
 Stiftungen
 Die Aufsicht über Stiftungen, die nicht auf dem Gebiet der Personalvorsorge tätig
-sind, erfolgt nach den Verfahrensbestimmungen der Verordnung über die
-Stiftungsaufsicht vom 25. März 1985 1).
+sind, erfolgt nach den Verfahrensbestimmungen der Verordnung über die Stiftungsaufsicht vom 25. März 1985 1).
 2
-Die BVSA trifft die zur Behebung festgestellter Mängel erforderlichen
-Massnahmen.
+Die BVSA trifft die zur Behebung festgestellter Mängel erforderlichen Massnahmen.
 1
 
 1)
@@ -198,13 +185,11 @@ werden, soweit das Bundesrecht kein anderes Rechtsmittel vorschreibt.
 § 14
 Übergangsbestimmung
 1
-Bis zum Erlass einer neuen Gebührenordnung gemäss § 4 erhebt die BVSA
-Gebühren gemäss § 15 der Verordnung über die Stiftungsaufsicht vom 25. März
+Bis zum Erlass einer neuen Gebührenordnung gemäss § 4 erhebt die BVSA Gebühren gemäss § 15 der Verordnung über die Stiftungsaufsicht vom 25. März
 1985 1) beziehungsweise § 4 der Verordnung über die berufliche Vorsorge vom
 19. Dezember 1983 2).
 2
-Für eine Übergangszeit von maximal zwei Jahren nach Inkrafttreten dieser
-Bestimmungen stellt der Kanton Räume und Mobiliar sowie IT-Infrastruktur der
+Für eine Übergangszeit von maximal zwei Jahren nach Inkrafttreten dieser Bestimmungen stellt der Kanton Räume und Mobiliar sowie IT-Infrastruktur der
 BVSA ohne Entgelt zur Verfügung.
 § 15
 Geschäftsübergabe
@@ -220,9 +205,9 @@ Die vom Amt für Berufliche Vorsorge und Stiftungsaufsicht bis am 31. Dezember
 Inkrafttreten
 1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Die §§ 3, 4, 5, 7, 9,
-11, 15 und 16 treten am 1. August 2011 in Kraft und gelten längstens bis zum
-31. Juli 2013. Die übrigen Bestimmungen treten am 1. Januar 2012 in Kraft und
-gelten längstens bis zum 31. Juli 2013.
+11, 15 und 16 treten am 1. August 2011 in Kraft und gelten längstens bis zum 31.
+Juli 2013. Die übrigen Bestimmungen treten am 1. Januar 2012 in Kraft und gelten
+längstens bis zum 31. Juli 2013.
 
 Aarau, 29. Juni 2011
 
