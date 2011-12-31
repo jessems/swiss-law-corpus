@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "3.2211"
 title: "GESETZ über die direkten Steuern im Kanton Uri"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/89121/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/89124/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18010"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 3.2211
 GESETZ
 über die direkten Steuern im Kanton Uri
-(vom 26. September 2010 1 ; Stand am 1. Januar 2011)
+(vom 26. September 2010 1 ; Stand am 1. Januar 2012)
 
 Das Volk des Kantons Uri,
 gestützt auf Artikel 59 Absatz 1 Buchstabe a und Artikel 90 Absatz 1 der
@@ -1093,8 +1093,26 @@ Grundsatz
 
 Ermittlung des steuerbaren Vermögens werden vom Reinvermögen
 die Sozialabzüge nach Artikel 56 abgezogen.
-2 Das steuerbare Vermögen wird für die Steuerberechnung auf die nächsten
-1 000 Franken abgerundet.
+2 Für ursprünglich landwirtschaftlich genutzte Wohnungen, die gestützt auf
+Artikel 24d des Bundesgesetzes über die Raumplanung 18 umgebaut wurden
+und nicht mehr landwirtschaftlich genutzt werden, ist der Verkehrswert
+massgebend. 19
+
+___________
+18
+
+RPG, SR 700
+Fassung gemäss VA vom 13. Juni 2010, in Kraft gesetzt auf den 1. Januar 2012
+(AB vom 16. April 2010).
+19
+
+24
+
+3.2211
+3 Das steuerbare Vermögen wird für die Steuerberechnung auf die nächsten
+
+1 000 Franken abgerundet. 20
+
 Artikel 56
 
 Sozialabzüge
@@ -1103,9 +1121,6 @@ Sozialabzüge
 
 a) 200 000 Franken für Ehepaare, die in rechtlich und tatsächlich ungetrennter Ehe leben;
 b) 100 000 Franken für alle übrigen steuerpflichtigen Personen;
-24
-
-3.2211
 c) 30 000 Franken für jedes nicht selbstständig besteuerte Kind.
 2 Die Sozialabzüge werden nach den Verhältnissen am Ende der Steuerperiode oder der Steuerpflicht festgelegt.
 5. Abschnitt:
@@ -1136,6 +1151,15 @@ oder deren Kirchgemeinden zu.
 a) zwischen mehreren Eigentümerinnen und Eigentümern zu gleichen Teilen;
 b) zwischen mehreren Liegenschaftsgemeinden nach der Anzahl
 Grundstücke zu gleichen Teilen;
+___________
+20
+
+Eingefügt durch VA vom 13. Juni 2010, in Kraft gesetzt auf den 1. Januar 2012
+(AB vom 16. April 2010).
+
+25
+
+3.2211
 c) zwischen den Einwohnergemeinden und den Landeskirchen oder deren
 Kirchgemeinden im Verhältnis der Steuersätze gemäss Artikel 57 und
 der Steuerfüsse.
@@ -1147,9 +1171,6 @@ Artikel 59
 1 Jede aufgrund von Artikel 4 selbstständig besteuerte natürliche Person hat
 
 von dem Jahre an, in dem sie das 18. Altersjahr erfüllt, den Einwohnergemeinden jährlich eine Kopfsteuer von einheitlich 70 Franken zu entrichten.
-25
-
-3.2211
 In rechtlich und tatsächlich ungetrennter Ehe lebende Ehegatten entrichten
 nur eine Kopfsteuer.
 2 Die Mitglieder einer anerkannten Landeskirche entrichten zusätzlich eine
@@ -1171,10 +1192,9 @@ de festgesetzt und erhoben.
 2 Als Steuerperiode gilt das Kalenderjahr.
 
 Artikel 61
+1 Das
 
 Bemessung des Einkommens
-
-1 Das
 
 steuerbare Einkommen bemisst sich nach den Einkünften in der
 Steuerperiode.
@@ -1186,10 +1206,14 @@ wird.
 4 Besteht die Steuerpflicht nur während eines Teils der Steuerperiode, so
 werden die Steuern auf den in diesem Zeitraum erzielten Einkünften erhoben. Artikel 45 bleibt vorbehalten.
 5 Für die Abzüge gilt Absatz 4 sinngemäss.
+26
+
+3.2211
 Artikel 62
-1 Das
 
 Bemessung des Vermögens
+
+1 Das
 
 steuerbare Vermögen bemisst sich nach dem Stand am Ende der
 Steuerperiode oder der Steuerpflicht.
@@ -1199,13 +1223,8 @@ steuerbare Geschäftsvermögen nach dem Eigenkapital am Ende des in der
 Steuerperiode abgeschlossenen Geschäftsjahres.
 3 Besteht die Steuerpflicht nur während eines Teils der Steuerperiode, werden die diesem Zeitraum entsprechenden Steuern erhoben. Artikel 8 Absatz
 4 bleibt vorbehalten.
-26
-
-3.2211
 4 Für die Abzüge gilt Absatz 3 sinngemäss.
-5 Erben die steuerpflichtigen Personen während der Steuerperiode Vermö-
-
-gen oder entfällt die wirtschaftliche Zugehörigkeit zu einem anderen Kanton,
+5 Erben die steuerpflichtigen Personen während der Steuerperiode Vermögen oder entfällt die wirtschaftliche Zugehörigkeit zu einem anderen Kanton,
 gilt Absatz 3 sinngemäss.
 Artikel 63
 
@@ -1235,28 +1254,25 @@ Regel alle zwölf Jahre angeordnet. Der Landrat kann anstelle der Schätzung ein
 2 Der Landrat erlässt eine Verordnung über die Schätzung der Grundstücke
 und die Festlegung der Mietwerte. Er hat dabei folgende Grundsätze einzuhalten:
 a) der Regierungsrat kann eine Neuschätzung der Grundstücke in Teilgebieten des Kantons anordnen, wenn sich darin die Werte der Grundstücke wesentlich verändert haben;
-b) das zuständige Amt 18 nimmt eine Zwischenschätzung eines einzelnen
+b) das zuständige Amt 21 nimmt eine Zwischenschätzung eines einzelnen
 Grundstücks vor, wenn sich dessen Wert durch Änderung in Bestand,
-Beschaffenheit und Benützungsart oder aus anderen Gründen wesentlich verändert hat. Die Schätzung erfolgt von Amtes wegen oder auf Gesuch der Eigentümerin oder des Eigentümers zu den Bewertungsansätzen, die bei der allgemeinen Neuschätzung galten.
-3 Das zuständige Amt 19 legt die Steuerwerte und die Eigenmietwerte von
-Grundstücken in einer Verfügung fest.
-4 Gegen die Schätzungsverfügung kann die steuerpflichtige Person Einsprache erheben.
+Beschaffenheit und Benützungsart oder aus anderen Gründen wesentlich verändert hat. Die Schätzung erfolgt von Amtes wegen oder auf Ge___________
+21
 
-___________
-18
-19
-
-Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
 
 27
 
 3.2211
+such der Eigentümerin oder des Eigentümers zu den Bewertungsansätzen, die bei der allgemeinen Neuschätzung galten.
+3 Das zuständige Amt 22 legt die Steuerwerte und die Eigenmietwerte von
+Grundstücken in einer Verfügung fest.
+4 Gegen die Schätzungsverfügung kann die steuerpflichtige Person Einsprache erheben.
 Artikel 65
 
 Datenaustausch
 
-Die Fachstelle für Gebäudeschätzung und das zuständige Amt 20 geben einander im Einzelfall oder im Abrufverfahren die Daten weiter, die für die Erfüllung ihrer Aufgaben dienlich sein können.
+Die Fachstelle für Gebäudeschätzung und das zuständige Amt 23 geben einander im Einzelfall oder im Abrufverfahren die Daten weiter, die für die Erfüllung ihrer Aufgaben dienlich sein können.
 Artikel 66
 
 Anpassung Eigenmietwert
@@ -1264,9 +1280,9 @@ Anpassung Eigenmietwert
 1 Der Eigenmietwert wird alle vier Jahre der prozentualen Veränderung des
 
 Mietzinsniveaus im Kanton angepasst und richtet sich nach den ortsüblichen Verhältnissen. Das Verfahren richtet sich nach der Verordnung vom
-9. April 2003 21 über die steueramtliche Schätzung der Grundstücke.
-2 Das zuständige Amt 22 legt die Eigenmietwerte von Grundstücken und das
-Inkrafttreten gemäss Weisung der zuständigen Direktion 23 in einer Verfügung fest.
+9. April 2003 24 über die steueramtliche Schätzung der Grundstücke.
+2 Das zuständige Amt 25 legt die Eigenmietwerte von Grundstücken und das
+Inkrafttreten gemäss Weisung der zuständigen Direktion 26 in einer Verfügung fest.
 8. Kapitel:
 
 AUSGLEICH DER KALTEN PROGRESSION
@@ -1277,32 +1293,33 @@ Artikel 67
 den Steuern vom Einkommen und Vermögen natürlicher Personen
 werden die Folgen der kalten Progression durch Anpassung der in Frankenbeträgen festgesetzten Abzüge gemäss den Artikeln 26, 38, 41 und 56
 ausgeglichen. Die Beträge sind auf 100 Franken auf- oder abzurunden.
-2 Die zuständige Direktion 24 passt die Abzüge jährlich an den Landesindex
+2 Die zuständige Direktion 27 passt die Abzüge jährlich an den Landesindex
 der Konsumentenpreise an. Massgebend ist der Indexstand am 30. Juni vor
 Beginn der Steuerperiode. Bei negativem Teuerungsverlauf ist eine Anpassung ausgeschlossen. Der auf eine negative Teuerung folgende Ausgleich
 erfolgt auf Basis des letzten Ausgleichs. Ausgegangen wird vom Indexstand
 per 30. Juni 2010.
-3 Die zuständige Direktion 25 kann zwecks Koordination mit der direkten
-Bundessteuer bei Artikel 38 eine Anpassung ungeachtet der Voraussetzungen von Absatz 1 vornehmen.
 
 ___________
-20
+22
 
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-RB 3.2215
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-23
-Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
-24
-Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
+RB 3.2215
 25
+Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
+26
 Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
-21
-22
+27
+Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
+23
+24
 
 28
 
 3.2211
+3 Die zuständige Direktion 28 kann zwecks Koordination mit der direkten
+Bundessteuer bei Artikel 38 eine Anpassung ungeachtet der Voraussetzungen von Absatz 1 vornehmen.
+
 3. Titel:
 
 BESTEUERUNG DER JURISTISCHEN PERSONEN
@@ -1321,12 +1338,12 @@ a) die Kapitalgesellschaften (Aktiengesellschaften, Kommanditaktiengesellschafte
 b) die Vereine, die Stiftungen, die Korporationen und die übrigen juristischen Personen.
 2 Den übrigen juristischen Personen gleichgestellt sind:
 a) die kollektiven Kapitalanlagen mit direktem Grundbesitz nach Artikel 57
-KAG 26 und die Investmentgesellschaften mit festem Kapital nach Artikel
+KAG 29 und die Investmentgesellschaften mit festem Kapital nach Artikel
 110 KAG;
 b) die öffentlich-rechtlichen und kirchlichen Körperschaften und Anstalten
 sowie die Körperschaften des kantonalen Rechts im Sinne von Artikel 59
 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907
-(ZGB) 27 .
+(ZGB) 30 .
 3 Ausländische juristische Personen sowie nach Artikel 11 steuerpflichtige
 ausländische Handelsgesellschaften und andere ausländische Personengesamtheiten ohne juristische Persönlichkeit werden den inländischen juristischen Personen gleichgestellt, denen sie rechtlich oder tatsächlich am ähnlichsten sind.
 1. Abschnitt:
@@ -1338,6 +1355,19 @@ Artikel 69
 Persönliche Zugehörigkeit
 
 Juristische Personen sind aufgrund persönlicher Zugehörigkeit steuerpflichtig, wenn sich ihr Sitz oder ihre tatsächliche Verwaltung im Kanton befindet.
+
+___________
+28
+29
+30
+
+Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
+SR 951.31
+SR 210
+
+29
+
+3.2211
 Artikel 70
 
 Wirtschaftliche Zugehörigkeit
@@ -1347,16 +1377,6 @@ Wirtschaftliche Zugehörigkeit
 tung im Kanton haben, sind aufgrund wirtschaftlicher Zugehörigkeit steuerpflichtig, wenn sie:
 a) Teilhaberinnen an Geschäftsbetrieben im Kanton sind;
 b) im Kanton Betriebsstätten unterhalten;
-___________
-26
-27
-
-SR 951.31
-SR 210
-
-29
-
-3.2211
 c) an Grundstücken im Kanton Eigentum, dingliche oder diesen wirtschaftlich gleichkommende persönliche Nutzungsrechte haben.
 2 Juristische Personen mit Sitz und tatsächlicher Verwaltung im Ausland
 sind ausserdem steuerpflichtig, wenn sie:
@@ -1385,7 +1405,6 @@ sieben Geschäftsjahre Gewinne, so erfolgt in diesen Geschäftsjahren im
 Ausmass der im Betriebsstättestaat verrechneten Verlustvorträge eine Besteuerung. Verluste aus ausländischen Grundstücken können nur berücksichtigt werden, wenn im betreffenden Land auch eine Betriebsstätte unterhalten wird. Vorbehalten bleiben die in Doppelbesteuerungsabkommen enthaltenen Regelungen.
 4 Steuerpflichtige Personen mit Sitz und tatsächlicher Verwaltung im Ausland haben mindestens den im Kanton erzielten Gewinn und das im Kanton
 gelegene Kapital zu versteuern.
-
 30
 
 3.2211
@@ -1481,7 +1500,7 @@ gemeinnützigen Zweck untergeordnet ist und keine geschäftsleitenden
 Tätigkeiten ausgeübt werden;
 h) die juristischen Personen, die kantonal oder gesamtschweizerisch Kultuszwecke verfolgen, für den Gewinn und das Kapital, die ausschliesslich und unwiderruflich diesen Zwecken gewidmet sind;
 i) die ausländischen Staaten für ihre inländischen, ausschliesslich dem
-unmittelbaren Gebrauch der diplomatischen und konsularischen Vertretungen bestimmten Grundstücke sowie die von der Steuerpflicht befreiten institutionellen Begünstigten nach Artikel 2 Absatz 1 des Gaststaatgesetzes 28 für die Grundstücke, die Eigentum der institutionellen Begünstigten sind und die von deren Dienststellen benützt werden;
+unmittelbaren Gebrauch der diplomatischen und konsularischen Vertretungen bestimmten Grundstücke sowie die von der Steuerpflicht befreiten institutionellen Begünstigten nach Artikel 2 Absatz 1 des Gaststaatgesetzes 31 für die Grundstücke, die Eigentum der institutionellen Begünstigten sind und die von deren Dienststellen benützt werden;
 k) die kollektiven Kapitalanlagen mit direktem Grundbesitz, sofern deren
 Anlegerinnen oder Anleger ausschliesslich steuerbefreite Einrichtungen
 der beruflichen Vorsorge nach Buchstabe e oder steuerbefreite inländische Sozialversicherungs- und Ausgleichskassen nach Buchstabe f sind.
@@ -1517,7 +1536,7 @@ Gegenständen des Anlagevermögens
 – Einlagen in die Reserven
 – Einzahlungen auf das Eigenkapital aus Mitteln der juristischen Person, soweit sie nicht aus als Gewinn versteuerten Reserven erfolgen
 ___________
-28
+31
 
 SR 192.12
 
@@ -1719,7 +1738,7 @@ c) für die Landeskirchen oder deren Kirchgemeinden 1 Prozent des Reingewinns.
 Prozent des steuerbaren Reingewinns.
 4 Die Aufteilung der Steuerbeträge nach Absatz 1 Buchstabe c bestimmt
 sich nach den konfessionellen Anteilen der Bevölkerung in der Gemeinde, in
-der die juristische Person steuerpflichtig ist. Die zuständige Direktion 29 erlässt die erforderlichen Weisungen.
+der die juristische Person steuerpflichtig ist. Die zuständige Direktion 32 erlässt die erforderlichen Weisungen.
 Artikel 88
 
 Sonderfälle
@@ -1733,7 +1752,7 @@ a) zu mindestens 10 Prozent am Grundkapital einer anderen Gesellschaft
 beteiligt ist;
 b) zu mindestens 10 Prozent am Gewinn und an den Reserven einer anderen Gesellschaft beteiligt ist, oder
 ___________
-29
+32
 
 Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
 
@@ -1962,7 +1981,7 @@ Artikel 102
 
 Grundlage des Steuertarifs
 
-Die zuständige Direktion 30 bestimmt die Höhe des Steuerabzugs für den
+Die zuständige Direktion 33 bestimmt die Höhe des Steuerabzugs für den
 Kanton, die Einwohnergemeinden und die Landeskirchen oder deren Kirchgemeinden entsprechend den für die Einkommenssteuer natürlicher Personen geltenden Steuersätzen und Steuerfüssen.
 Artikel 103
 
@@ -1973,7 +1992,7 @@ Ausgestaltung des Steuertarifs
 nach Artikel 31 und Versicherungsprämien nach Artikel 38 Absatz 1 Buchstaben d, f und g sowie die Sozialabzüge nach Artikel 41 Absatz 1 Buchstaben a, e, f und g berücksichtigt. Die direkte Bundessteuer wird in den Tarif
 eingebaut.
 ___________
-30
+33
 
 Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
 
@@ -2144,7 +2163,7 @@ Trinkgeldern) die geschuldete Steuer von der steuerpflichtigen Person
 einzufordern;
 b) der steuerpflichtigen Person eine Aufstellung oder eine Bestätigung über
 den Steuerabzug auszustellen;
-c) die Steuern periodisch der Verwaltung der zuständigen Steuerbehörde 31
+c) die Steuern periodisch der Verwaltung der zuständigen Steuerbehörde 34
 abzuliefern, mit ihr darüber auf dem amtlichen Formular abzurechnen
 und den Steuerbehörden zur Kontrolle der Steuererhebung Einblick in alle Unterlagen zu gewähren.
 2 Der Steuerabzug ist auch vorzunehmen, wenn die steuerpflichtige Person
@@ -2177,7 +2196,7 @@ deren Kanton überweist die Steuerbehörde die eingegangenen Steuerbeträge der 
 2 Verlegt eine nach den Artikeln 100 bis 104 und 105 Absatz 2 steuerpflichtige Person innerhalb der Schweiz ihren Wohnsitz oder Aufenthalt, so steht
 dem Wohnsitz- oder Aufenthaltskanton das Besteuerungsrecht im Verhältnis zur Dauer der Steuerpflicht zu.
 ___________
-31
+34
 
 Verwaltung der Einwohnergemeinde
 
@@ -2193,7 +2212,7 @@ Verfügung
 die steuerpflichtige Person, die Schuldnerin oder der Schuldner der
 steuerbaren Leistung mit dem Steuerabzug nicht einverstanden, so kann bis
 Ende März des auf die Fälligkeit der Leistung folgenden Kalenderjahres von
-der zuständigen Steuerbehörde 32 eine Verfügung über Bestand und Umfang
+der zuständigen Steuerbehörde 35 eine Verfügung über Bestand und Umfang
 der Steuerpflicht verlangt werden.
 2 Die Schuldnerin oder der Schuldner der steuerbaren Leistung bleibt bis
 zum rechtskräftigen Entscheid zum Steuerabzug verpflichtet.
@@ -2211,7 +2230,7 @@ Nachforderung und Rückerstattung
 
 die Schuldnerin oder der Schuldner der steuerbaren Leistung den
 Steuerabzug nicht oder ungenügend vorgenommen, so verpflichtet sie oder
-ihn die zuständige Steuerbehörde 33 zur Nachzahlung. Der Rückgriff der
+ihn die zuständige Steuerbehörde 36 zur Nachzahlung. Der Rückgriff der
 Schuldnerin oder des Schuldners auf die steuerpflichtige Person bleibt vorbehalten.
 2 Hat die Schuldnerin oder der Schuldner der steuerbaren Leistung einen zu
 hohen Steuerabzug vorgenommen, so muss sie oder er der steuerpflichtigen Person die Differenz zurückzahlen.
@@ -2232,8 +2251,8 @@ ein Vorausanteil an der Quellensteuer von 20 Prozent zu.
 Grossbaustellen, sofern unter den betroffenen Gemeinden keine Einigung
 zustande kommt.
 ___________
-32
-33
+35
+36
 
 Verwaltung der Einwohnergemeinde
 Verwaltung der Einwohnergemeinde
@@ -2317,7 +2336,7 @@ Die Besteuerung wird aufgeschoben bei:
 a) Eigentumswechsel durch Erbgang (Erbfolge, Erbteilung, Vermächtnis),
 Erbvorbezug oder Schenkung;
 b) Eigentumswechsel unter Ehegatten im Zusammenhang mit dem Güterrecht sowie zur Abgeltung ausserordentlicher Beiträge eines Ehegatten
-an den Unterhalt der Familie (Art. 165 ZGB 34 ) und zur Abgeltung scheidungsrechtlicher Ansprüche, sofern beide Ehegatten einverstanden sind;
+an den Unterhalt der Familie (Art. 165 ZGB 37 ) und zur Abgeltung scheidungsrechtlicher Ansprüche, sofern beide Ehegatten einverstanden sind;
 c) Eigentumswechsel infolge Umstrukturierung im Sinne von Artikel 23 Absatz 1 sowie von Artikel 80 Absätze 1 und 3. Die aufgeschobene Besteuerung wird bei einer Verletzung der Sperrfrist in analoger Anwendung von Artikel 23 Absatz 2 sowie von Artikel 80 Absätze 2 und 4
 nachgeholt, wobei sich die Steuerbemessung nach den Artikeln 133 ff.
 und die Besitzesdauer nach Artikel 143 richtet;
@@ -2336,7 +2355,7 @@ b) vollständiger oder teilweiser Veräusserung eines zum betriebsnotwendigen An
 Absatz 3 oder Artikel 83 Absatz 4, soweit der Erlös innert angemessener
 Frist zum Erwerb eines neuen oder zur Verbesserung eines eigenen Ersatzgrundstücks in der Schweiz verwendet wird;
 ___________
-34
+37
 
 SR 210
 
@@ -2372,7 +2391,7 @@ b) der Kanton, die Einwohnergemeinden, die Ortsbürgergemeinden, die
 Korporationen Uri und Ursern, die Korporationsbürgergemeinden sowie
 die Landeskirchen oder deren Kirchgemeinden. Ebenfalls von der
 Grundstückgewinnsteuer befreit sind deren Anstalten und Zweckverbände für jene Grundstücke, die unmittelbar gemeinnützigen oder öffentlichen Zwecken oder Kultuszwecken gedient haben;
-c) die nach Artikel 2 Gaststaatgesetz 35 begünstigten natürlichen Personen
+c) die nach Artikel 2 Gaststaatgesetz 38 begünstigten natürlichen Personen
 und institutionellen Begünstigten, soweit das Bundesrecht eine Steuerbefreiung vorsieht.
 Artikel 133
 
@@ -2387,7 +2406,7 @@ Anlagekosten (Erwerbspreis und Aufwendungen) übersteigt.
 erbegründende Veräusserung ohne Steueraufschub.
 
 ___________
-35
+38
 
 SR 192.12
 
@@ -2403,7 +2422,7 @@ Artikel 134
 ren Leistungen der Erwerberin oder des Erwerbers.
 2 Wird kein Verkaufspreis festgelegt oder liegt ein Tausch vor, gilt die Ver-
 
-kehrswertschätzung des zuständigen Amtes 36 im Zeitpunkt der Veräusserung als Verkaufspreis.
+kehrswertschätzung des zuständigen Amtes 39 im Zeitpunkt der Veräusserung als Verkaufspreis.
 
 Artikel 135
 
@@ -2418,9 +2437,9 @@ gen der Erwerberin oder des Erwerbers.
 Steuerwert vor 25 Jahren, sofern kein höherer Erwerbspreis nachgewiesen
 wird.
 3 Hat die veräussernde Person das Grundstück im Zwangsverwertungsverfahren erworben und ist sie dabei als Pfandgläubigerin oder als Pfandbürgin
-zu Verlust gekommen, so kann sie als Erwerbspreis anstelle des Zuschlagspreises die Verkehrswertschätzung des zuständigen Amtes 37 auf
+zu Verlust gekommen, so kann sie als Erwerbspreis anstelle des Zuschlagspreises die Verkehrswertschätzung des zuständigen Amtes 40 auf
 den für die Gewinnermittlung massgebenden Zeitpunkt in Anrechnung bringen.
-4 Ist der Erwerbspreis nicht feststellbar, so gilt als solcher die Verkehrswertschätzung des zuständigen Amtes 38 auf den für die Gewinnermittlung
+4 Ist der Erwerbspreis nicht feststellbar, so gilt als solcher die Verkehrswertschätzung des zuständigen Amtes 41 auf den für die Gewinnermittlung
 massgebenden Zeitpunkt.
 Artikel 136
 
@@ -2441,9 +2460,9 @@ Schweiz versteuert worden sind oder werden.
 2 Bei der Einkommenssteuer bereits abgezogene Aufwendungen werden
 nicht angerechnet.
 ___________
-36
-37
-38
+39
+40
+41
 
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
@@ -2489,12 +2508,12 @@ Verlustverrechnung
 ger Veräusserung des Grundstücks den Anlagekosten der mit Gewinn veräusserten Parzellen anteilsmässig zugerechnet werden, soweit sie nicht
 bereits verrechnet wurden. Eine allfällige Steuerrückerstattung wird nicht
 verzinst.
-2 Die weitergehenden Verlustverrechnungsmöglichkeiten nach interkantonalem Recht bleiben vorbehalten und gelten auch innerkantonal. Das zuständige Amt 39 nimmt auf Antrag der steuerpflichtigen Person eine Revision der
+2 Die weitergehenden Verlustverrechnungsmöglichkeiten nach interkantonalem Recht bleiben vorbehalten und gelten auch innerkantonal. Das zuständige Amt 42 nimmt auf Antrag der steuerpflichtigen Person eine Revision der
 rechtskräftigen Grundstückgewinnsteuerveranlagung nach den Artikeln 210
 ff. vor.
 
 ___________
-39
+42
 
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
 
@@ -2609,7 +2628,7 @@ Artikel 145
 Mitwirkung
 
 Die steuerpflichtige Person hat jede Veräusserung, die nicht durch Eintrag
-in das Grundbuch erfolgt, dem zuständigen Amt 40 innert 30 Tagen schriftlich
+in das Grundbuch erfolgt, dem zuständigen Amt 43 innert 30 Tagen schriftlich
 zu melden.
 Artikel 146
 
@@ -2623,11 +2642,11 @@ Sicherung
 1 Zur
 
 Sicherstellung der Grundstückgewinnsteuern sowie allfälliger Verzugszinsen und Betreibungskosten steht dem Kanton an den betreffenden
-Grundstücken ein gesetzliches Pfandrecht nach Artikel 836 ZGB 41 zu.
+Grundstücken ein gesetzliches Pfandrecht nach Artikel 836 ZGB 44 zu.
 
 ___________
-40
-41
+43
+44
 
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
 SR 210
@@ -2639,11 +2658,11 @@ SR 210
 
 serung ohne Eintrag im Grundbuch. Die im Grundbuch im Zeitpunkt der
 Veräusserung bereits eingetragenen Pfandrechte gehen im Rang vor.
-3 Es erlischt nach Ablauf von zwölf Monaten seit der rechtskräftigen Veranlagung, wenn das zuständige Amt 42 innert dieser Frist keinen Eintrag im
+3 Es erlischt nach Ablauf von zwölf Monaten seit der rechtskräftigen Veranlagung, wenn das zuständige Amt 45 innert dieser Frist keinen Eintrag im
 Grundbuch verlangt.
 4 Die Urkundsperson hat die Parteien auf die Tragweite des gesetzlichen
 Pfandrechts aufmerksam zu machen und dies in der Urkunde festzuhalten.
-5 Das zuständige Amt 43 ist verpflichtet, auf Verlangen der Erwerberin oder
+5 Das zuständige Amt 46 ist verpflichtet, auf Verlangen der Erwerberin oder
 dem Erwerber eines Grundstücks über Steuerausstände aus früheren
 Handänderungen Auskunft zu geben.
 Artikel 148
@@ -2665,7 +2684,7 @@ Artikel 150
 Revisionsgründe bei Ersatzbeschaffungstatbeständen
 und Verlustverrechnung
 
-Das zuständige Amt 44 nimmt auf Antrag der steuerpflichtigen Person eine
+Das zuständige Amt 47 nimmt auf Antrag der steuerpflichtigen Person eine
 Anpassung einer rechtskräftigen Grundstückgewinnsteuerveranlagung vor:
 a) bei nachträglicher Ersatzbeschaffung im Sinne von Artikel 130, wenn der
 Antrag spätestens innert 90 Tagen nach Erwerb des Ersatzgrundstücks
@@ -2675,9 +2694,9 @@ der Antrag bei vollständiger Veräusserung spätestens innert Jahresfrist
 nach der letzten Teilveräusserung eingereicht wird.
 
 ___________
-42
-43
-44
+45
+46
+47
 
 Amt für Finanzen; siehe Organisationsreglement (RB 2.3322).
 Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
@@ -2808,7 +2827,7 @@ Bewertung
 Das übergehende Vermögen wird zum Verkehrswert im Zeitpunkt der Entstehung des Steueranspruchs bewertet. Für die Bewertung sind die Artikel
 47 ff. sinngemäss anwendbar. Vorbehalten bleiben folgende Bestimmungen:
 a) Grundstücke werden aufgrund der Verordnung über die steueramtliche
-Schätzung der Grundstücke 45 im Zeitpunkt der Entstehung des Steueranspruchs bewertet;
+Schätzung der Grundstücke 48 im Zeitpunkt der Entstehung des Steueranspruchs bewertet;
 b) Beim Übergang von noch nicht fälligen Versicherungen ist der Rückkaufswert der Versicherung im Zeitpunkt der Entstehung des Steueranspruchs massgebend;
 c) Für Nutzniessungen, Renten oder andere periodische Leistungen ist der
 Kapitalwert massgebend;
@@ -2828,7 +2847,7 @@ c) die Grabunterhaltskosten und die Kosten der Testamentsvollstreckung.
 werden die Gerichts- und Anwaltskosten für Ungültigkeits-, Herabsetzungsund Erbschaftsklagen abgezogen.
 
 ___________
-45
+48
 
 RB 3.2215
 
@@ -2909,7 +2928,7 @@ Zinsen und Bussen erhält der Kanton für seine Veranlagungs- und Bezugsaufgaben
 aufgeteilt:
 a) 50 Prozent fallen dem Kanton zu;
 b) 50 Prozent fallen den Einwohnergemeinden im Verhältnis der massgebenden Bevölkerung zu.
-2 Die zuständige Direktion 46 erlässt die erforderlichen Weisungen.
+2 Die zuständige Direktion 49 erlässt die erforderlichen Weisungen.
 7. Titel:
 
 VERFAHRENSRECHT
@@ -2924,10 +2943,10 @@ Steuerbehörden
 
 Als Steuerbehörden gelten:
 a) der Regierungsrat;
-b) die zuständige Direktion 47 ;
+b) die zuständige Direktion 50 ;
 c) das Obergericht;
 d) die kantonale Steuerkommission;
-e) das zuständige Amt 48 ;
+e) das zuständige Amt 51 ;
 f) die zuständige Verwaltung der Einwohnergemeinden.
 Artikel 169
 
@@ -2937,9 +2956,9 @@ Aufsicht
 Der Regierungsrat beaufsichtigt den Vollzug dieses Gesetzes.
 
 ___________
-46
-47
-48
+49
+50
+51
 
 Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
 Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
@@ -2952,9 +2971,9 @@ Artikel 170
 
 2. Zuständige Direktion
 
-Die zuständige Direktion 49 ist die unmittelbare Aufsichtsbehörde. Sie erlässt
+Die zuständige Direktion 52 ist die unmittelbare Aufsichtsbehörde. Sie erlässt
 die erforderlichen Weisungen und regelt insbesondere den elektronischen
-Datenaustausch zwischen den Steuerbezugsbehörden und dem zuständigen Amt 50 .
+Datenaustausch zwischen den Steuerbezugsbehörden und dem zuständigen Amt 53 .
 Artikel 171
 
 Rechtspflege
@@ -2967,7 +2986,7 @@ Artikel 172
 
 1 Die kantonale Steuerkommission entscheidet über Einsprachen gegen die
 
-Verfügungen des zuständigen Amtes 51 und der Einwohnergemeinden.
+Verfügungen des zuständigen Amtes 54 und der Einwohnergemeinden.
 2 Sie setzt sich aus der Präsidentin oder dem Präsidenten und vier weiteren
 Mitgliedern zusammen.
 3 Die kantonale Steuerkommission wird vom Regierungsrat gewählt. Bei der
@@ -2975,33 +2994,33 @@ Zusammensetzung sind die verschiedenen Regionen und wirtschaftlichen
 Gruppen nach Möglichkeit zu berücksichtigen.
 4 Die kantonale Steuerkommission ist beschlussfähig, wenn mindestens drei
 Mitglieder anwesend sind.
-5 Das zuständige Amt 52 führt das Sekretariat der Steuerkommission. Es
+5 Das zuständige Amt 55 führt das Sekretariat der Steuerkommission. Es
 bereitet insbesondere die Einspracheentscheide vor und stellt der kantonalen Steuerkommission Antrag.
 Artikel 173
 
 Vollzug
 1. Zuständiges Amt
 
-1 Das zuständige Amt 53 ist die Vollzugs- und Veranlagungsbehörde, soweit
+1 Das zuständige Amt 56 ist die Vollzugs- und Veranlagungsbehörde, soweit
 
 nichts anderes vorgesehen ist. Es sorgt für die richtige und einheitliche Veranlagung der in diesem Gesetz geregelten Steuern und trifft die hierfür erforderlichen Weisungen.
-2 Das zuständige Amt 54 führt ein Verzeichnis der steuerpflichtigen juristischen Personen, ergänzt dieses fortlaufend und erlässt Verfügungen zur
+2 Das zuständige Amt 57 führt ein Verzeichnis der steuerpflichtigen juristischen Personen, ergänzt dieses fortlaufend und erlässt Verfügungen zur
 Feststellung des Steuerdomizils dieser Personen.
 
 ___________
-49
+52
 
 Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322)
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-52
+55
+Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
+56
+Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
+57
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
 53
-Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
 54
-Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-50
-51
 
 62
 
@@ -3017,8 +3036,8 @@ ein Verzeichnis der steuerpflichtigen natürlichen Personen zu erstellen und
 fortlaufend zu ergänzen, bei der Datenerfassung mitzuwirken und die ihr
 übertragenen Steuerbezugsaufgaben zu erfüllen. Sie erlässt Verfügungen
 zur Feststellung des Steuerdomizils der natürlichen Personen.
-2 Der Einwohnergemeinderat bestimmt die zuständige Stelle. Die Einwohnergemeinde kann mit Zustimmung der zuständigen Direktion 55 ihre Aufgaben gemeinsam mit anderen Gemeinden lösen oder gegen Entschädigung
-an das zuständige Amt 56 übertragen.
+2 Der Einwohnergemeinderat bestimmt die zuständige Stelle. Die Einwohnergemeinde kann mit Zustimmung der zuständigen Direktion 58 ihre Aufgaben gemeinsam mit anderen Gemeinden lösen oder gegen Entschädigung
+an das zuständige Amt 59 übertragen.
 3 Der Regierungsrat regelt die Entschädigung und die Kostenbeteiligung der
 Gemeinden. Er berücksichtigt dabei die Aufgabenteilung zwischen dem
 Kanton und den Gemeinden.
@@ -3032,7 +3051,7 @@ Anwendbares Recht
 
 Soweit dieses Gesetz nichts anderes bestimmt, richtet sich das Verfahren
 vor den Steuerbehörden nach der Verordnung vom 23. März 1994 über die
-Verwaltungsrechtspflege 57 .
+Verwaltungsrechtspflege 60 .
 Artikel 176
 
 Amtspflichten
@@ -3051,9 +3070,9 @@ d) aus anderen Gründen in der Sache befangen sein könnte.
 angerufen werden.
 3 Ist ein Ausstandsgrund streitig, entscheidet die vorgesetzte Stelle. Bei Mitgliedern von Kollegialbehörden entscheidet die Kollegialbehörde.
 ___________
-55
-56
-57
+58
+59
+60
 
 Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
@@ -3071,7 +3090,7 @@ Artikel 177
 wird, muss über Tatsachen, die ihr oder ihm in Ausübung dieses Amtes bekannt werden, und über die Verhandlungen in den Behörden Stillschweigen
 bewahren und Dritten den Einblick in amtliche Akten verweigern.
 2 Eine Auskunft ist zulässig, soweit hierfür eine gesetzliche Grundlage gegeben ist. Fehlt eine solche Grundlage, ist eine Auskunft an Verwaltungsbehörden und Gerichte zulässig, soweit sie im öffentlichen Interesse geboten ist. Über entsprechende Auskunftsbegehren entscheidet die zuständige
-Direktion 58 . Sie kann für bestimmte Auskünfte generelle Ermächtigungen
+Direktion 61 . Sie kann für bestimmte Auskünfte generelle Ermächtigungen
 erteilen.
 Artikel 178
 
@@ -3097,11 +3116,11 @@ ungeachtet einer allfälligen Geheimhaltungspflicht auf Ersuchen hin kostenlos a
 können. Die Behörden und Gerichte haben von sich aus den Steuerbehörden Mitteilung zu machen, wenn nach Wahrnehmung in ihrer amtlichen Tätigkeit eine unvollständige Versteuerung wahrscheinlich ist.
 2 Die gleiche Pflicht zur Amtshilfe haben Organe von Körperschaften und
 Anstalten, soweit sie Aufgaben der öffentlichen Verwaltung wahrnehmen.
-3 Das Amt für Grundbuch hat dem zuständigen Amt 59 von jeder Eigentumsübertragung unentgeltlich Meldung zu erstatten.
+3 Das Amt für Grundbuch hat dem zuständigen Amt 62 von jeder Eigentumsübertragung unentgeltlich Meldung zu erstatten.
 
 ___________
-58
-59
+61
+62
 
 Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
@@ -3113,17 +3132,17 @@ Artikel 180
 
 Datenbearbeitung
 
-1 Das zuständige Amt 60
+1 Das zuständige Amt 63
 
 betreibt zur Erfüllung der Aufgaben nach diesem
 Gesetz ein Informationssystem. Dieses kann auch besonders schützenswerte Personendaten über administrative und strafrechtliche Sanktionen
 enthalten, die steuerrechtlich wesentlich sind.
-2 Das zuständige Amt 61 und die Behörden nach Artikel 178 sind berechtigt,
+2 Das zuständige Amt 64 und die Behörden nach Artikel 178 sind berechtigt,
 die Versichertennummer der Alters- und Hinterlassenenversicherung nach
 den Bestimmungen des Bundesgesetzes vom 20. Dezember 1946 über die
-Alters- und Hinterlassenenversicherung 62 für die Erfüllung ihrer gesetzlichen
+Alters- und Hinterlassenenversicherung 65 für die Erfüllung ihrer gesetzlichen
 Aufgaben systematisch zu verwenden.
-3 Das zuständige Amt 63 und die Behörden nach Artikel 178 geben einander
+3 Das zuständige Amt 66 und die Behörden nach Artikel 178 geben einander
 die Daten weiter, die für die Erfüllung ihrer Aufgaben dienlich sein können.
 Die Behörden nach Artikel 179 geben den mit dem Vollzug dieses Gesetzes
 betrauten Behörden die Daten weiter, die für die Durchführung dieses Gesetzes von Bedeutung sein können.
@@ -3146,15 +3165,15 @@ und Vernichtung der Daten.
 einigen, so entscheidet der Regierungsrat.
 
 ___________
-60
+63
 
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-62
+65
 SR 831.10
-63
+66
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-61
+64
 
 65
 
@@ -3361,7 +3380,7 @@ schriftlich Auskunft erteilen, Geschäftsbücher, Belege und weitere Bescheinigu
 3 Natürliche Personen mit Einkommen aus selbstständiger Erwerbstätigkeit
 und juristische Personen müssen Geschäftsbücher, Aufstellungen nach Artikel 192 Absatz 2 und sonstige Belege, die mit ihrer Tätigkeit in Zusammenhang stehen, während zehn Jahren aufbewahren. Die Art und Weise
 der Führung, der Aufbewahrung und der Edition richtet sich nach den Artikeln 957 und 963 Absatz 2 des Bundesgesetzes vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil:
-Obligationenrecht) 64 .
+Obligationenrecht) 67 .
 Artikel 194
 
 Bescheinigungspflicht Dritter
@@ -3382,7 +3401,7 @@ getätigt haben, über die beiderseitigen Ansprüche und Leistungen.
 Das gesetzlich geschützte Berufsgeheimnis bleibt vorbehalten.
 
 ___________
-64
+67
 
 SR 220
 
@@ -3419,7 +3438,7 @@ Artikel 197
 
 Durchführung
 
-1 Das zuständige Amt 65 prüft die Steuererklärung und nimmt die erforderli-
+1 Das zuständige Amt 68 prüft die Steuererklärung und nimmt die erforderli-
 
 chen Untersuchungen vor.
 die steuerpflichtige Person trotz Mahnung ihre Verfahrenspflichten
@@ -3437,7 +3456,7 @@ Eröffnung
 Veranlagungsbehörden setzen in der Veranlagungsverfügung die
 Steuerfaktoren (steuerbares Einkommen und steuerbares Vermögen bzw.
 ___________
-65
+68
 
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
 
@@ -3575,17 +3594,17 @@ Beschwerde an das Bundesgericht
 
 1 Gegen den Entscheid des Obergerichts können die steuerpflichtigen Per-
 
-sonen, das zuständige Amt 66 , die kantonale Steuerkommission und die Eid-
+sonen, das zuständige Amt 69 , die kantonale Steuerkommission und die Eid-
 
 ___________
-66
+69
 
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
 
 74
 
 3.2211
-genössische Steuerverwaltung gestützt auf Artikel 73 Absatz 1 StHG 67 Beschwerde in öffentlich-rechtlichen Angelegenheiten beim Bundesgericht
+genössische Steuerverwaltung gestützt auf Artikel 73 Absatz 1 StHG 70 Beschwerde in öffentlich-rechtlichen Angelegenheiten beim Bundesgericht
 erheben.
 2 Im Quellensteuerverfahren steht das Beschwerderecht auch der Schuldnerin und dem Schuldner der steuerbaren Leistung zu.
 Artikel 209
@@ -3603,9 +3622,9 @@ oder wenn sie die Untersuchung des Obergerichts durch trölerisches Verhalten er
 3 Wenn besondere Verhältnisse es rechtfertigen, kann von einer Kostenauflage abgesehen werden.
 4 Der ganz oder teilweise obsiegenden Partei ist auf Begehren eine Entschädigung für ihr erwachsene notwendige Kosten zuzusprechen.
 5 Die Höhe der Kosten und die Zusprechung der Parteientschädigung bestimmt sich nach der Verordnung über die Gebühren und Entschädigungen
-vor Gerichtsbehörden vom 16. Dezember 1987 68 und dem Reglement über
-die Gebühren und Entschädigungen vor Gerichtsbehörden vom 29. November 2005 69 .
-6 Im Übrigen richtet sich das Verfahren nach der Verordnung über die Verwaltungsrechtspflege 70 .
+vor Gerichtsbehörden vom 16. Dezember 1987 71 und dem Reglement über
+die Gebühren und Entschädigungen vor Gerichtsbehörden vom 29. November 2005 72 .
+6 Im Übrigen richtet sich das Verfahren nach der Verordnung über die Verwaltungsrechtspflege 73 .
 5. Kapitel:
 
 ÄNDERUNG RECHTSKRÄFTIGER VERFÜGUNGEN
@@ -3622,15 +3641,15 @@ Antrag oder von Amtes wegen zugunsten der steuerpflichtigen Person revidiert wer
 a) wenn erhebliche Tatsachen oder entscheidende Beweismittel entdeckt
 werden;
 ___________
-67
+70
 
 SR 642.14
 RB 2.3231
-69
+72
 RB 2.3232
-70
+73
 RB 2.2345
-68
+71
 
 75
 
@@ -3813,14 +3832,14 @@ gemeinderat zu bestimmende Stelle des Ortes zuständig, an dem die verstorbene P
 gehabt oder steuerbare Werte besessen hat.
 2 Ordnet die Vormundschaftsbehörde, die Richterin oder der Richter eine
 Inventaraufnahme an, so wird eine Ausfertigung des Inventars der Inventarbehörde zugestellt. Diese kann es übernehmen oder nötigenfalls ergänzen.
-3 Das zuständige Amt 71 informiert bei einem Todesfall unverzüglich die
+3 Das zuständige Amt 74 informiert bei einem Todesfall unverzüglich die
 Steuerbehörde am letzten steuerrechtlichen Wohnsitz oder Aufenthalt der
 verstorbenen Person.
-4 Die zuständige Direktion 72 erlässt die erforderlichen Weisungen.
+4 Die zuständige Direktion 75 erlässt die erforderlichen Weisungen.
 
 ___________
-71
-72
+74
+75
 
 Amt für Justiz; siehe Organisationsreglement (RB 2.3322).
 Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
@@ -3845,7 +3864,7 @@ Steuerbezugsbehörde
 a) die Kantons- und Einwohnergemeindesteuern der natürlichen Personen;
 b) die Quellensteuern.
 2 Die Landeskirchen oder deren Kirchgemeinden beziehen die Kirchensteuern der natürlichen Personen. Sie können den Steuerbezug gegen eine angemessene Entschädigung den Einwohnergemeinden übertragen.
-3 Das zuständige Amt 73 bezieht:
+3 Das zuständige Amt 76 bezieht:
 a) die Kantons-, Einwohnergemeinde- und Kirchensteuern der juristischen
 Personen;
 b) die Grundstückgewinnsteuern;
@@ -3870,7 +3889,7 @@ a) am Tag, an dem die steuerpflichtige Person, die das Land dauernd verlassen wi
 b) mit der Anmeldung zur Löschung einer steuerpflichtigen juristischen Person im Handelsregister;
 c) im Zeitpunkt, in dem die ausserkantonale oder ausländische steuerpflichtige Person ihren Geschäftsbetrieb oder ihre Beteiligung an einem Geschäftsbetrieb, ihre Betriebsstätte, ihren Grundbesitz oder ihre durch
 ___________
-73
+76
 
 Amt für Finanzen; siehe Organisationsreglement (RB 2.3322).
 
@@ -3989,13 +4008,13 @@ Erlass der Steuern
 der Steuern, eines Zinses oder einer Busse wegen Übertretung eine grosse
 Härte bedeuten würde, können die geschuldeten Beträge ganz oder teilweise erlassen werden.
 2 Das Erlassgesuch muss schriftlich begründet und mit den nötigen Beweismitteln bei der Verwaltung der zuständigen Einwohnergemeinde eingereicht werden.
-3 Über das Erlassgesuch entscheidet der Einwohnergemeinderat. Bei Kantonssteuern über 10 000 Franken pro Steuerjahr und bei Grundstückgewinn-, Erbschafts- und Schenkungssteuern über 10 000 Franken ist die Zustimmung der zuständigen Direktion 74 erforderlich.
+3 Über das Erlassgesuch entscheidet der Einwohnergemeinderat. Bei Kantonssteuern über 10 000 Franken pro Steuerjahr und bei Grundstückgewinn-, Erbschafts- und Schenkungssteuern über 10 000 Franken ist die Zustimmung der zuständigen Direktion 77 erforderlich.
 4 Im Erlassverfahren sind die gleichen Rechtsmittel gegeben wie gegen eine
 Veranlagungsverfügung.
 5 Das Erlassverfahren ist kostenfrei. Der gesuchstellenden Person können
 indessen die Kosten ganz oder teilweise auferlegt werden, wenn sie ein
 offensichtlich unbegründetes Gesuch eingereicht hat.
-6 Die zuständige Direktion 75 erlässt die erforderlichen Weisungen.
+6 Die zuständige Direktion 78 erlässt die erforderlichen Weisungen.
 Artikel 233
 
 Rückforderung bezahlter Steuern
@@ -4011,8 +4030,8 @@ eine Veranlagungsverfügung nach Artikel 199. Der Anspruch erlischt zehn
 Jahre nach Ablauf des Zahlungsjahres.
 
 ___________
-74
-75
+77
+78
 
 Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
 Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
@@ -4044,15 +4063,15 @@ Arrest
 
 Sicherstellungsverfügung gilt als Arrestbefehl nach Artikel 274 des
 Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und Konkurs
-(SchKG) 76 . Der Arrest wird durch das zuständige Betreibungsamt vollzogen.
-2 Die Einsprache gegen den Arrestbefehl nach Artikel 278 SchKG 77 ist nicht
+(SchKG) 79 . Der Arrest wird durch das zuständige Betreibungsamt vollzogen.
+2 Die Einsprache gegen den Arrestbefehl nach Artikel 278 SchKG 80 ist nicht
 zulässig.
 Artikel 236
 
 Zustimmung zur Löschung im Handelsregister
 
 Eine juristische Person darf im Handelsregister erst gelöscht werden, wenn
-das zuständige Amt 78 dem Handelsregisteramt angezeigt hat, dass die geschuldeten Steuern bezahlt oder sichergestellt sind.
+das zuständige Amt 81 dem Handelsregisteramt angezeigt hat, dass die geschuldeten Steuern bezahlt oder sichergestellt sind.
 Artikel 237
 
 Eintrag im Grundbuch
@@ -4062,29 +4081,29 @@ Eintrag im Grundbuch
 bzw. domiziliert ist und im Kanton ausschliesslich aufgrund von Grundbesitz
 nach Artikel 5 Absatz 1 Buchstabe c bzw. Artikel 70 Absatz 1 Buchstabe c
 steuerpflichtig ist, ein im Kanton gelegenes Grundstück, so darf die Erwerberin oder der Erwerber im Grundbuch nur mit schriftlicher Zustimmung des
-zuständigen Amtes 79 als Eigentümerin oder Eigentümer eingetragen werden.
+zuständigen Amtes 82 als Eigentümerin oder Eigentümer eingetragen werden.
 ___________
-76
+79
 
 SR 281.1
 SR 281.1
-78
+81
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-79
+82
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-77
+80
 
 84
 
 3.2211
-2 Das zuständige Amt 80
+2 Das zuständige Amt 83
 
 bescheinigt der veräussernden Person zuhanden
 des Amtes für das Grundbuch seine Zustimmung zum Eintrag, wenn die mit
 dem Besitz und der Veräusserung des Grundstücks in Zusammenhang stehenden Steuern bezahlt oder sichergestellt sind oder wenn feststeht, dass
 keine Steuern geschuldet sind oder die veräussernde Person hinreichend
 Gewähr für die Erfüllung der Steuerpflicht bietet.
-3 Verweigert das zuständige Amt 81 die Bescheinigung, so kann dagegen
+3 Verweigert das zuständige Amt 84 die Bescheinigung, so kann dagegen
 innert 30 Tagen nach Zustellung Verwaltungsgerichtsbeschwerde beim
 Obergericht erhoben werden.
 Artikel 238
@@ -4101,7 +4120,7 @@ für die Vermittlungstätigkeit geschuldeten Steuerbetrags zu hinterlegen.
 Steuerabrechnung und Steuerablieferung
 
 Artikel 239
-Für die Steuerabrechnung und Steuerablieferung zwischen den Steuerhoheiten erlässt die zuständige Direktion 82 die erforderlichen Weisungen.
+Für die Steuerabrechnung und Steuerablieferung zwischen den Steuerhoheiten erlässt die zuständige Direktion 85 die erforderlichen Weisungen.
 8. Titel:
 
 STEUERSTRAFRECHT
@@ -4121,9 +4140,9 @@ zes oder nach einer aufgrund dieses Gesetzes getroffenen Anordnung obliegt, trot
 a) die Steuererklärung oder die dazu verlangten Beilagen nicht einreicht;
 b) eine Bescheinigungs-, Auskunfts- oder Meldepflicht nicht erfüllt;
 ___________
-80
-81
-82
+83
+84
+85
 
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
@@ -4246,10 +4265,10 @@ b) sie die Veranlagungsbehörde bei der Festsetzung der Nachsteuern vorbehaltlos
 c) sie sich ernstlich um die Bezahlung der geschuldeten Nachsteuern bemüht.
 2 Die straflose Selbstanzeige kann auch eingereicht werden:
 a) nach einer Änderung der Firma oder einer Verlegung des Sitzes innerhalb der Schweiz;
-b) nach einer Umwandlung nach den Artikeln 53 bis 68 des Bundesgesetzes vom 3. Oktober 2003 über Fusion, Spaltung, Umwandlung und Vermögensübertragung (FusG) 83 durch die neue juristische Person für die
+b) nach einer Umwandlung nach den Artikeln 53 bis 68 des Bundesgesetzes vom 3. Oktober 2003 über Fusion, Spaltung, Umwandlung und Vermögensübertragung (FusG) 86 durch die neue juristische Person für die
 vor der Umwandlung begangenen Steuerhinterziehungen;
-c) nach einer Absorption nach Artikel 3 Absatz 1 Buchstabe a FusG 84 oder
-Abspaltung nach Artikel 29 Buchstabe b FusG 85 durch die weiter bestehende juristische Person für die vor der Absorption oder Abspaltung begangenen Steuerhinterziehungen.
+c) nach einer Absorption nach Artikel 3 Absatz 1 Buchstabe a FusG 87 oder
+Abspaltung nach Artikel 29 Buchstabe b FusG 88 durch die weiter bestehende juristische Person für die vor der Absorption oder Abspaltung begangenen Steuerhinterziehungen.
 3 Die straflose Selbstanzeige muss von den Organen oder der Vertretung
 der juristischen Person eingereicht werden. Von einer Strafverfolgung gegen diese Organe oder Vertretung wird abgesehen und ihre Solidarhaftung
 entfällt.
@@ -4258,9 +4277,9 @@ an und ist die Steuerhinterziehung keiner Steuerbehörde bekannt, so wird
 von einer Strafverfolgung der juristischen Person, sämtlicher aktueller und
 ausgeschiedener Mitglieder der Organe und sämtlicher aktueller und ausgeschiedener Vertretungen abgesehen. Ihre Solidarhaftung entfällt.
 ___________
-83
-84
-85
+86
+87
+88
 
 SR 221.301
 SR 221.301
@@ -4308,7 +4327,7 @@ Artikel 250
 
 3. Verfügung
 
-Nach Abschluss der Untersuchung erlässt das zuständige Amt 86 eine
+Nach Abschluss der Untersuchung erlässt das zuständige Amt 89 eine
 Einstellungs- oder Bussenverfügung.
 Artikel 251
 
@@ -4318,7 +4337,7 @@ Artikel 251
 
 mündlich. Zur Wahrung wesentlicher öffentlicher oder privater Interessen
 kann das Obergericht auf Antrag einer Partei die Öffentlichkeit von den Ver___________
-86
+89
 
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
 
@@ -4327,7 +4346,7 @@ Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
 3.2211
 handlungen ganz oder teilweise ausschliessen. Nach Anhörung der Parteien kann das Gericht auch ein Steuerstrafverfahren schriftlich durchführen.
 2 Gegen Entscheide des Obergerichts können die verurteilte Person, das
-zuständige Amt 87 , die kantonale Steuerkommission und die Eidgenössische
+zuständige Amt 90 , die kantonale Steuerkommission und die Eidgenössische
 Steuerverwaltung beim Bundesgericht Beschwerde in öffentlich-rechtlichen
 Angelegenheiten erheben. Die Strafgerichtsbarkeit ist ausgeschlossen.
 Artikel 252
@@ -4365,7 +4384,7 @@ Steuerbetrug
 243 gefälschte, verfälschte oder inhaltlich unwahre Urkunden wie Geschäftsbücher, Bilanzen, Erfolgsrechnungen oder Lohnausweise und andere Bescheinigungen Dritter zur Täuschung gebraucht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 2 Die Bestrafung wegen Steuerhinterziehung bleibt vorbehalten.
 ___________
-87
+90
 
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
 
@@ -4394,11 +4413,11 @@ Artikel 255
 
 Verfahren
 
-1 Vermutet das zuständige Amt 88 , es sei ein Vergehen nach den Artikeln
+1 Vermutet das zuständige Amt 91 , es sei ein Vergehen nach den Artikeln
 
 253 und 254 begangen worden, so erstattet es der für die Verfolgung des
-Steuervergehens zuständigen Behörde 89 Anzeige.
-2 Das Verfahren richtet sich nach den Bestimmungen der kantonalen Strafrechtspflege 90 .
+Steuervergehens zuständigen Behörde 92 Anzeige.
+2 Das Verfahren richtet sich nach den Bestimmungen der kantonalen Strafrechtspflege 93 .
 3 Letztinstanzliche Entscheide unterliegen der Beschwerde in Strafsachen
 an das Bundesgericht.
 Artikel 256
@@ -4415,9 +4434,9 @@ Täterin, dem Täter, der Anstifterin, dem Anstifter, der Gehilfin oder dem Gehi
 Sie kann aber insgesamt nicht um mehr als fünf Jahre hinausgeschoben
 werden.
 ___________
-88
-89
-90
+91
+92
+93
 
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
 RB 2.3221; RB 3.9222
@@ -4436,10 +4455,10 @@ Aufhebung bisherigen Rechts
 
 Folgende Gesetze werden aufgehoben:
 1. das Gesetz vom 17. Mai 1992 über die direkten Steuern im Kanton Uri
-(StG) 91 ,
+(StG) 94 ,
 2. das Gesetz vom 1. Dezember 1996 über die Grundstückgewinnsteuer
-(GStG) 92 ,
-3. das Gesetz vom 2. Juni 1991 über die Erbschafts- und Schenkungssteuer (ESchG) 93 .
+(GStG) 95 ,
+3. das Gesetz vom 2. Juni 1991 über die Erbschafts- und Schenkungssteuer (ESchG) 96 .
 Artikel 258
 
 Anwendbares Recht
@@ -4471,9 +4490,9 @@ Zeitlicher Geltungsbereich
 Für die zeitliche Abgrenzung des Geltungsbereichs dieses Gesetzes ist,
 vorbehältlich der folgenden Bestimmungen, für die periodischen Steuern die
 ___________
-91
-92
-93
+94
+95
+96
 
 RB 3.2211
 RB 3.2231
@@ -4597,7 +4616,7 @@ Wassen
 94
 
 3.2211
-Basis der rechtskräftigen Veranlagungen per 31. Dezember 2012. Die zuständige Direktion 94 regelt die Einzelheiten.
+Basis der rechtskräftigen Veranlagungen per 31. Dezember 2012. Die zuständige Direktion 97 regelt die Einzelheiten.
 Artikel 270
 
 Vollzug
@@ -4615,7 +4634,7 @@ Der Landammann: Markus Züst
 Der Kanzleidirektor: Dr. Peter Huber
 
 ___________
-94
+97
 
 Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
 
