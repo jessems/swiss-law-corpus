@@ -5,239 +5,135 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/835"
 title: "Reglement des Bundesgerichts vom 11. September 2006 betreffend die Aufsicht über das Bundesstrafgericht, das Bundesverwaltungsgericht und das Bundespatentgericht (Aufsichtsreglement des Bundesgerichts, AufRBGer)"
 short: "AufRBGer"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/835/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-835-20070101-de-pdf-a.pdf"
-format: "pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/835/20120101/de/xml/fedlex-data-admin-ch-eli-cc-2006-835-20120101-de-xml-5.xml"
+format: "akn"
 ---
 
 173.110.132
-Reglement des Bundesgerichts
-betreffend die Aufsicht über das
-Bundesstrafgericht und das Bundesverwaltungsgericht
+
+Reglement des Bundesgerichts<br>betreffend die Aufsicht über das Bundesstrafgericht, das Bundesverwaltungsgericht und das Bundespatentgericht[^1]
+
 (Aufsichtsreglement des Bundesgerichts, AufRBGer)
-vom 11. September 2006 (Stand am 27. Dezember 2006)
+
+vom 11. September 2006 (Stand am 1. Januar 2012)
 
 Das Schweizerische Bundesgericht,
-gestützt auf die Artikel 15 Absatz 1 Buchstabe a und 17 Absatz 4 Buchstabe g des
-Bundesgerichtsgesetzes vom 17. Juni 20051 (BGG),
+
+gestützt auf die Artikel 15 Absatz 1 Buchstabe a und 17 Absatz 4 Buchstabe g des Bundesgerichtsgesetzes vom 17. Juni 2005[^2] (BGG),
+
 beschliesst:
-Art. 1
 
-Zuständigkeit
+###### Art. 1 Zuständigkeit
 
-1 Die
+<sup>1</sup> Die administrative Aufsicht obliegt der Verwaltungskommission des Bundesgerichts. Diese wird durch das Generalsekretariat des Bundesgerichts unterstützt.
 
-administrative Aufsicht obliegt der Verwaltungskommission des Bundesgerichts. Diese wird durch das Generalsekretariat des Bundesgerichts unterstützt.
+<sup>2</sup> Die Verwaltungskommission kann für die Ausübung der Aufsicht notwendige Vorarbeiten und Untersuchungen einem Gerichtsmitglied übertragen, das ihr nicht angehört.
 
-2 Die
+<sup>3</sup> Die parlamentarische Oberaufsicht bleibt vorbehalten.
 
-Verwaltungskommission kann für die Ausübung der Aufsicht notwendige
-Vorarbeiten und Untersuchungen einem Gerichtsmitglied übertragen, das ihr nicht
-angehört.
+###### Art. 2 Gegenstand und Zweck der Aufsicht
 
-3 Die parlamentarische Oberaufsicht bleibt vorbehalten.
+<sup>1</sup> Der Aufsicht unterstehen alle Bereiche der Geschäftsführung, insbesondere die Gerichtsleitung, die Organisation, die Fallerledigung sowie das Personal- und Finanzwesen.
 
-Art. 2
+<sup>2</sup> Ausgenommen von der Aufsicht ist die Rechtsprechung.
 
-Gegenstand und Zweck der Aufsicht
+<sup>3</sup> Die Aufsicht bezweckt die gesetzmässige, zweckmässige und haushälterische Aufgabenerfüllung der beaufsichtigten Gerichte.
 
-1 Der Aufsicht unterstehen alle Bereiche der Geschäftsführung, insbesondere die
-
-Gerichtsleitung, die Organisation, die Fallerledigung sowie das Personal- und Finanzwesen.
-2 Ausgenommen von der Aufsicht ist die Rechtsprechung.
-3 Die
-
-Aufsicht bezweckt die gesetzmässige, zweckmässige und haushälterische
-Aufgabenerfüllung der beaufsichtigten Gerichte.
-Art. 3
-
-Aufsichtsinstrumente
+###### Art. 3 Aufsichtsinstrumente
 
 Die Verwaltungskommission übt ihre Aufsicht insbesondere durch folgende Instrumente aus:
-a.
 
-Prüfung des Geschäftsberichts;
+- a. Prüfung des Geschäftsberichts;
+- b. Aussprachen mit den Gerichtsleitungen und Kontrollen des Geschäftsgangs;
+- c. Finanzaufsicht;
+- d. Untersuchungen;
+- e. Mitteilungen an die Oberaufsicht;
+- f. Erledigung von Aufsichtseingaben.
 
-b.
+###### Art. 4 Geschäftsbericht
 
-Aussprachen mit den Gerichtsleitungen und Kontrollen des Geschäftsgangs;
+<sup>1</sup> Das Bundesstrafgericht, das Bundesverwaltungsgericht und das Bundespatentgericht reichen dem Bundesgericht ihren Geschäftsbericht ein.[^3]
 
-c.
+<sup>2</sup> Der Bericht gibt Auskunft über die Bildung der Spruchkörper, Art und Umfang der Fallerledigungen sowie über weitere aufsichtsrelevante Themen.
 
-Finanzaufsicht;
+###### Art. 5 Aussprachen und Kontrollen
 
-AS 2006 5659
-1
-SR 173.110
+<sup>1</sup> Die Verwaltungskommission führt mit dem Bundesstrafgericht, dem Bundesverwaltungsgericht und dem Bundespatentgericht periodisch Aussprachen und Kontrollen über den Gang der Geschäfte und gemeinsam interessierende Fragen durch.[^4]
 
-1
+<sup>2</sup> Die Gerichte haben die notwendigen Auskünfte zu erteilen.
 
-173.110.132
+<sup>3</sup> Sie teilen der Verwaltungskommission aufsichtsrelevante Vorgänge mit.
 
-Eidgenössische richterliche Behörden
-
-d.
-
-Untersuchungen;
-
-e.
-
-Mitteilungen an die Oberaufsicht;
-
-f.
-
-Erledigung von Aufsichtseingaben.
-
-Art. 4
-
-Geschäftsbericht
-
-1 Das Bundesstrafgericht und das Bundesverwaltungsgericht reichen dem Bundes-
-
-gericht ihren Geschäftsbericht ein.
-2 Der Bericht gibt Auskunft über die Bildung der Spruchkörper, Art und Umfang der
-
-Fallerledigungen sowie über weitere aufsichtsrelevante Themen.
-Art. 5
-
-Aussprachen und Kontrollen
-
-1 Die Verwaltungskommission führt mit dem Bundesstrafgericht und dem Bundes-
-
-verwaltungsgericht periodisch Aussprachen und Kontrollen über den Gang der
-Geschäfte und gemeinsam interessierende Fragen durch.
-2 Die Gerichte haben die notwendigen Auskünfte zu erteilen.
-3 Sie teilen der Verwaltungskommission aufsichtsrelevante Vorgänge mit.
-
-Art. 6
-
-Finanzaufsicht
+###### Art. 6 Finanzaufsicht
 
 Die Finanzaufsicht erfolgt durch:
-a.
 
-eine mehrjährige gemeinsame Finanzplanung;
+- a. eine mehrjährige gemeinsame Finanzplanung;
+- b. Prüfung und Besprechung der Entwürfe des Voranschlags und der Jahresrechnung;
+- c. technische Vorgaben zur Gestaltung von Budget und Rechnung.
 
-b.
+###### Art. 7 Untersuchungen
 
-Prüfung und Besprechung der Entwürfe des Voranschlags und der Jahresrechnung;
+<sup>1</sup> Zur Abklärung eines Sachverhaltes kann die Verwaltungskommission eine Untersuchung anordnen.
 
-c.
+<sup>2</sup> Die Mitglieder und Angestellten des betroffenen Gerichts sind zur Auskunft verpflichtet.
 
-technische Vorgaben zur Gestaltung von Budget und Rechnung.
+<sup>3</sup> Das Ergebnis der Untersuchung wird in einem Bericht festgehalten; das betroffene Gericht und gegebenenfalls die betroffenen Personen können zum Bericht Stellung nehmen.
 
-Art. 7
+###### Art. 8 Mitteilungen an die Oberaufsicht
 
-Untersuchungen
+<sup>1</sup> Fällt die Amtsenthebung eines Gerichtsmitglieds in Betracht, so kann die Verwaltungskommission eine Voruntersuchung anordnen.
 
-1 Zur Abklärung eines Sachverhaltes kann die Verwaltungskommission eine Unter-
+<sup>2</sup> Erscheint aufgrund von Feststellungen im Rahmen der Aufsichtstätigkeit oder des Ergebnisses einer Voruntersuchung die Einleitung eines Verfahrens auf Amtsenthebung als geboten, so gelangt die Verwaltungskommission an die zuständige Parlamentskommission.
 
-suchung anordnen.
-2 Die Mitglieder und Angestellten des betroffenen Gerichts sind zur Auskunft ver-
+###### Art. 9 Aufsichtseingaben
 
-pflichtet.
-3 Das Ergebnis der Untersuchung wird in einem Bericht festgehalten; das betroffene
+<sup>1</sup> Die Verwaltungskommission erledigt Eingaben, mit denen der Geschäftsgang des Bundesstrafgerichts, des Bundesverwaltungsgerichts oder des Bundespatentgerichts gerügt wird.[^5]
 
-Gericht und gegebenenfalls die betroffenen Personen können zum Bericht Stellung
-nehmen.
-Art. 8
+<sup>2</sup> Das Einreichen von Aufsichtseingaben begründet keine Parteirechte.
 
-Mitteilungen an die Oberaufsicht
+<sup>3</sup> Vorbehalten bleibt das Verfahren bei Rechtsverweigerung und Rechtsverzögerung gegen anfechtbare Entscheide gemäss Artikel 94 BGG.
 
-1 Fällt die Amtsenthebung eines Gerichtsmitglieds in Betracht, so kann die Verwal-
+###### Art. 10 Weisungen
 
-tungskommission eine Voruntersuchung anordnen.
+<sup>1</sup> Die Verwaltungskommission erlässt die zur ordnungsgemässen Durchführung der Aufsicht notwendigen Weisungen.
 
-2
+<sup>2</sup>
 
-Aufsichtsreglement des Bundesgerichts
+Die Weisungen betreffen insbesondere folgende Bereiche:
 
-173.110.132
+- a. Statistik;
+- b. Personalwesen;
+- c. Geschäftsbericht;
+- d. Voranschlag und Jahresrechnung;
+- e. Vorgaben für die Geschäftserledigung.
 
-2 Erscheint aufgrund von Feststellungen im Rahmen der Aufsichtstätigkeit oder des
+<sup>3</sup> Vor dem Erlass von Weisungen werden die Gerichte angehört.
 
-Ergebnisses einer Voruntersuchung die Einleitung eines Verfahrens auf Amtsenthebung als geboten, so gelangt die Verwaltungskommission an die zuständige Parlamentskommission.
-Art. 9
+###### Art. 11 Zusammenarbeit der Dienste
 
-Aufsichtseingaben
+<sup>1</sup> Die Verwaltungskommission kontrolliert, dass die Dienste der eidgenössischen Gerichte in administrativen Belangen, namentlich in den Bereichen Informatik, Statistik, Benchmarking, Gerichtsverwaltung und Personalmanagement, in geeigneter Weise zusammenarbeiten und Synergien nutzen.
 
-1 Die Verwaltungskommission erledigt Eingaben, mit denen der Geschäftsgang des
+<sup>2</sup> Der Generalsekretär oder die Generalsekretärin des Bundesgerichts erstattet jährlich über diese Zusammenarbeit Bericht.
 
-Bundesstrafgerichts oder des Bundesverwaltungsgerichts gerügt wird.
-2 Das Einreichen von Aufsichtseingaben begründet keine Parteirechte.
-3 Vorbehalten bleibt das Verfahren bei Rechtsverweigerung und Rechtsverzögerung
+<sup>3</sup> Das Bundesgericht vertritt die eidgenössischen Gerichte in der Human-Resources- Konferenz des Bundes.
 
-gegen anfechtbare Entscheide gemäss Artikel 94 BGG.
-Art. 10
-
-Weisungen
-
-1 Die Verwaltungskommission erlässt die zur ordnungsgemässen Durchführung der
-
-Aufsicht notwendigen Weisungen.
-2 Die Weisungen betreffen insbesondere folgende Bereiche:
-
-a.
-
-Statistik;
-
-b.
-
-Personalwesen;
-
-c.
-
-Geschäftsbericht;
-
-d.
-
-Voranschlag und Jahresrechnung;
-
-e.
-
-Vorgaben für die Geschäftserledigung.
-
-3 Vor dem Erlass von Weisungen werden die Gerichte angehört.
-
-Art. 11
-
-Zusammenarbeit der Dienste
-
-1 Die Verwaltungskommission kontrolliert, dass die Dienste der eidgenössischen
-
-Gerichte in administrativen Belangen, namentlich in den Bereichen Informatik,
-Statistik, Benchmarking, Gerichtsverwaltung und Personalmanagement, in geeigneter
-Weise zusammenarbeiten und Synergien nutzen.
-2 Der Generalsekretär oder die Generalsekretärin des Bundesgerichts erstattet jährlich
-
-über diese Zusammenarbeit Bericht.
-3 Das Bundesgericht vertritt die eidgenössischen Gerichte in der Human-Resources-
-
-Konferenz des Bundes.
-Art. 12
-
-Berichterstattung
+###### Art. 12 Berichterstattung
 
 Das Bundesgericht informiert in seinem Geschäftsbericht über seine Aufsichtstätigkeit.
 
-3
+###### Art. 13 Verfahren
 
-173.110.132
-Art. 13
+Soweit dieses Reglement nichts anderes bestimmt, richtet sich das Verfahren sinngemäss nach dem Bundesgesetz vom 20. Dezember 1968[^6] über das Verwaltungsverfahren.
 
-Eidgenössische richterliche Behörden
-
-Verfahren
-
-Soweit dieses Reglement nichts anderes bestimmt, richtet sich das Verfahren sinngemäss nach dem Bundesgesetz vom 20. Dezember 19682 über das Verwaltungsverfahren.
-Art. 14
-
-Inkrafttreten
+###### Art. 14 Inkrafttreten
 
 Dieses Reglement tritt am 1. Januar 2007 in Kraft.
 
-2
-
-4
-
-SR 172.021
+[^1]: Fassung gemäss Ziff. I der V des BGer vom 6. Okt. 2010, in Kraft seit 1. Jan. 2012 (AS 2011 2239).
+[^2]: SR 173.110
+[^3]: Fassung gemäss Ziff. I der V des BGer vom 6. Okt. 2010, in Kraft seit 1. Jan. 2012 (AS 2011 2239).
+[^4]: Fassung gemäss Ziff. I der V des BGer vom 6. Okt. 2010, in Kraft seit 1. Jan. 2012 (AS 2011 2239).
+[^5]: Fassung gemäss Ziff. I der V des BGer vom 6. Okt. 2010, in Kraft seit 1. Jan. 2012 (AS 2011 2239).
+[^6]: SR 172.021
