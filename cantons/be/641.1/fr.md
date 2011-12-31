@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "641.1"
 title: "Staatsbeitragsgesetz"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/110487/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/110499/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20642"
 format: "pdf"
 ---
@@ -491,16 +491,16 @@ travail)
 162.71
 
 Décret du 9. 11. 71 sur les tribunaux du travail
-
 Art. 57 (subventions versées aux tribunaux du
 travail)
+
 168.11 [Teneur du 28. 3. 2006]
 
 Loi du 28 mars 2006 sur les avocats et les
 avocates (LA)
 
 Art. 42 (rémunération des avocats et avocates
-commis d’office)
+commis d'office)
 172.111
 Art. 13 (subventions versées au titre de la fusion
 de petites communes)
@@ -572,21 +572,6 @@ Art. 8 (attribution de distinctions en vue de la
 promotion de la vie culturelle)
 Art. 9 (attribution de distinctions pour des services
 rendus à la culture en général)
-423.413
-Art. 11 (contributions aux frais des écoles de
-musique)
-Art. 13 (subventions cantonales consistant en un
-montant forfaitaire)
-Art. 21 (subventions aux frais des conservatoires)
-
-Décret du 24. 11. 83 sur les écoles de musique et
-les conservatoires
-
-Art. 25 (soutien des écoles de musique à buts
-spéciaux)
-Art. 26 (soutien des cours organisés par les
-organisations cantonales de musique pour
-instrument à vent et de chant)
 426.41
 
 Loi du 16. 3. 02 sur la conservation des objets
@@ -648,7 +633,6 @@ Art. 19 (subventions versées aux associations
 d'enseignants et autres organisations [qui mettent
 régulièrement sur pied des cours facultatifs de
 perfectionnement])
-
 Art. 20 (prise en charge des frais d'expériences
 scolaires ou préparation et évaluation de telles
 expériences)
@@ -723,13 +707,20 @@ perfectionnement
 
 Art. 9 (subventions cantonales aux installations et
 à l'exploitation de classes de perfectionnement)
+432.31 [Introduit le 8. 6. 2011]
+
+Loi du 8 juin 2011 sur les écoles de musique
+(LEMu)
+Art. 10 (subventions cantonales)
+Art. 13 (autres subventions)
+
 432.41
+Art. 8 (subventions pour le matériel
+d'enseignement et les fournitures scolaires)
 
 Loi du 6. 12. 25 sur les écoles complémentaires
 et l'enseignement ménager
 
-Art. 8 (subventions pour le matériel
-d'enseignement et les fournitures scolaires)
 Art. 23 (subventions aux frais des cours de
 perfectionnement ménager, pour la fréquentation
 d'écoles complémentaires ménagères, pour les
@@ -787,14 +778,14 @@ adultes
 Art. 1er ss (subventions en faveur de la formation
 des adultes)
 435.11
-
-Loi du 9. 11. 81 sur la formation professionnelle
-
 Art. 10 ss
 Art. 51 (subventions en faveur du
 perfectionnement professionnel)
 Art. 52/55/56 (subventions à l'orientation et à la
 formation professionnelles)
+
+Loi du 9. 11. 81 sur la formation professionnelle
+
 Art. 54 (subventions versées aux centres
 d'orientation professionnelle et pour la formation
 et le perfectionnement des conseillers en
@@ -845,22 +836,23 @@ pour les jeunes»)
 Art. 8 (subventions aux frais d'investissement et
 d'exploitation)
 438.31
-Art. 1er ss (subsides de formation)
 
 Loi du 18. 11. 04 sur l'octroi de subsides de
 formation (LSF) [Teneur du 18. 11. 2004]
 
+Art. 1er ss (subsides de formation)
 521.1
-
-Loi du 11. 9. 85 sur les secours en cas de
-catastrophe et la défense générale dans le canton
-de Berne
 
 Art. 25a (subventions aux frais du SSC)
 Art. 39 (subventions aux frais de protection civile
 des communes)
 Art. 40 (subventions aux frais de protection civile
 des entreprises)
+
+Loi du 11. 9. 85 sur les secours en cas de
+catastrophe et la défense générale dans le canton
+de Berne
+
 Art. 46 (subventions aux frais de protection des
 biens culturels)
 525.1
@@ -922,19 +914,23 @@ Art. 138 à 140 (subventions aux frais de
 l'aménagement local et régional, de l'équipement,
 etc.)
 741.1
+
+Loi du 14. 5. 81 sur l'énergie [Abrogée par L
+cantonale du 15. 5. 2011 sur l'énergie (LCEn); RSB
+741.1]
+
 Art. 24 à 26 (subventions versées en faveur des
 mesures d'encouragement)
-
-Loi du 14. 5. 81 sur l'énergie
-
 741.61
 
 Décret du 4. 2. 87 sur les prestations financières
 consenties par l'Etat pour l'approvisionnement en
-énergie
+énergie [Abrogée par L cantonale du 15. 5. 2011 sur
+l'énergie (LCEn); RSB 741.1]
 
 Art. 1er ss (subventions versées pour
 l'approvisionnement en énergie)
+
 751.11
 
 Loi du 14. 2. 89 sur l'entretien et sur
@@ -1000,22 +996,23 @@ maladies
 Art. 1er (subventions versées pour la lutte contre
 les maladies et pour les soins de santé publique)
 815.611
-Art. 1er, 2 et 2a (subventions versées
-conformément à la loi sur le Fonds de lutte contre
-les maladies)
 
 Décret du 5. 2. 79 sur le Fonds de lutte contre les
 maladies
 
+Art. 1er, 2 et 2a (subventions versées
+conformément à la loi sur le Fonds de lutte contre
+les maladies)
 821.61
+
+Art. 15 (subventions en faveur de l'élimination des
+eaux usées)
 
 Décret du 7. 2. 73 concernant les subventions de
 l'Etat en faveur de l'élimination des eaux usées et
 des déchets, ainsi que de l'approvisionnement en
 eau
 
-Art. 15 (subventions en faveur de l'élimination des
-eaux usées)
 Art. 18 (subventions versées pour la construction
 d'installations de traitement des ordures
 ménagères)
@@ -1068,22 +1065,22 @@ constituent des réserves de crise au sens de la loi
 fédérale du 3. 10. 51 sur la constitution de
 réserves de crise par l'économie privée)
 836.13
+
+Loi du 7. 11. 89 sur les réserves de crise
+bénéficiant d'allégements fiscaux
+
 Art. 1er (subventions accordées sous forme
 d'allégements fiscaux aux entreprises qui
 constituent des réserves au sens de la loi fédérale
 du 20. 12. 85 sur la constitution de réserves de
 crise bénéficiant d'allégements fiscaux)
-
-Loi du 7. 11. 89 sur les réserves de crise
-bénéficiant d'allégements fiscaux
-
 836.31
+Art. 4 (subventions en faveur des services
+régionaux de placement)
 
 Loi du 30. 8. 89 sur le service de l'emploi,
 l'assurance-chômage et l'aide aux chômeurs
 
-Art. 4 (subventions en faveur des services
-régionaux de placement)
 Art. 8 (subventions en faveur des offices
 communaux du travail et des services privés de
 placement)
@@ -1101,7 +1098,7 @@ d'administration de la Caisse de compensation)
 
 Loi du 27 novembre 2008 portant introduction de
 la loi fédérale sur les prestations complémentaires
-à l’AVS et à l’AI
+à l'AVS et à l'AI
 
 Art. 1er ss (prestations complémentaires)
 842.11
@@ -1143,13 +1140,12 @@ remboursables pour compléter les mesures prises
 par la Confédération)
 854.13
 
-Art. 1/4 (subventions aux frais d'amélioration des
-logements)
-
 Décret du 10. 11. 80 sur l'amélioration de l'habitat
 dans les régions de montagne (Décret II relatif à
 la loi sur l'amélioration de l'offre de logements)
 
+Art. 1/4 (subventions aux frais d'amélioration des
+logements)
 854.14
 
 Décret du 11. 11. 80 sur la réservation de terrain
@@ -1228,13 +1224,13 @@ vue de parer à des dommages imminents causés
 par les éléments et participation à des campagnes
 de secours publiques et privées)
 875.1
+Art. 4 (subsides aux frais du service de défense
+contre le feu et contre les dommages dus aux
+éléments)
 
 Loi du 6. 7. 52 sur la défense contre le feu et
 autres dommages
 
-Art. 4 (subsides aux frais du service de défense
-contre le feu et contre les dommages dus aux
-éléments)
 875.11
 
 Décret du 26. 5. 53 relatif à la défense contre le
@@ -1294,15 +1290,14 @@ Art. 44 (mesures destinées à relever l'état
 d'employé)
 910.2
 
-Art. 1 à 17 (contributions de surface et d'estivage)
-Art. 18 à 25 (contributions pour les stations
-sèches et les zones humides)
-
 Loi du 27. 8. 81 sur l'introduction de la loi fédérale
 instituant des contributions à l'exploitation agricole
 du sol et l'octroi de contributions cantonales à
 l'exploitation
 
+Art. 1 à 17 (contributions de surface et d'estivage)
+Art. 18 à 25 (contributions pour les stations
+sèches et les zones humides)
 910.215
 
 Décret du 14. 9. 89 sur l'octroi de contributions en
@@ -1369,13 +1364,13 @@ Art. 8 (subventions versées pour la formation et le
 perfectionnement des maîtres)
 Art. 9 (montant des subventions)
 916.141.1
-
-Loi du 9. 11. 83 sur la viticulture
-
 Art. 12 (subventions allouées pour la
 reconstitution du vignoble)
 Art. 14 (subventions aux primes de l'assurance
 contre la grêle)
+
+Loi du 9. 11. 83 sur la viticulture
+
 Art. 21 (contributions destinées aux actions
 publicitaires)
 916.141.21
@@ -1501,19 +1496,20 @@ Art. 3 ss (contributions allouées en faveur
 – des installations
 – des mesures de protection)
 –
+
+Loi du 16. 2. 92 sur les vapeurs à aubes
+
 Art. 2 (garantie du déficit d'exploitation des
 vapeurs à aubes)
 Appendice
 16.9.1992 L
 ROB 94–27; en vigueur dès le 1. 6. 1994
 Modifications
-
-Loi du 16. 2. 92 sur les vapeurs à aubes
-
 24.3.1994 L
 ROB 94–89; L sur les finances de l'Etat de Berne (II); en vigueur dès le 1. 1. 1995
 11.6.2002 L
 ROB 02–92 (art. 16); L sur les marchés publics (LCMP); en vigueur dès le 1. 1. 2003
+
 19.4.2004 L
 ROB 04–71; en vigueur dès le 1. 1. 2005
 22.11.2005 L
@@ -1529,3 +1525,5 @@ ROB 08–131 (art. 96); L sur les routes (LR); en vigueur dès le 1. 1. 2009
 27.11.2008 Li
 ROB 09–62 (art. 16); L portant introduction de la loi fédérale sur les prestations complémentaires à l'AVS
 et à l'AI (LiLPC); en vigueur dès le 1. 1. 2010
+8.6.2011 L
+ROB 11–115 (art. 21); L sur les écoles de musique (LEMu); en vigueur dès le 1. 1. 2012
