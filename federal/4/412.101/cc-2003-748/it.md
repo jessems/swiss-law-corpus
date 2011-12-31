@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Ordinanza del 19 novembre 2003 sulla formazione professionale (OFPr)"
 short: "OFPr"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20110101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla formazione professionale
 412.101
 
 (OFPr)
-del 19 novembre 2003 (Stato 1° gennaio 2011)
+del 19 novembre 2003 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 65 capoverso 1 della legge del 13 dicembre 20021
@@ -325,32 +325,44 @@ g.
 l’organizzazione, la durata e le materie d’insegnamento dei corsi interaziendali e di altri luoghi di formazione equivalenti, nonché il loro coordinamento
 con la formazione scolastica.
 
-2 Di regola è prevista una seconda lingua. Essa è disciplinata in base alle necessità
+1bis Esse disciplinano inoltre la composizione e i compiti delle commissioni svizzere
+per lo sviluppo professionale e la qualità nelle professioni interessate. Le commissioni devono essere composte in modo che:
 
-della rispettiva formazione di base.
+a.
+
+sia garantita una rappresentanza della Confederazione;
 
 5
 
 412.101
+b.
 
 Istruzione professionale
 
+le regioni linguistiche siano equamente rappresentate.2
+
+1ter Le commissioni di cui al capoverso 1bis non sono commissioni extraparlamentari
+ai sensi dell’articolo 57a LOGA. Esse sono nominate dalle organizzazioni del
+mondo del lavoro. I loro membri sono indennizzati da tali organizzazioni.3
+2 Di regola è prevista una seconda lingua. Essa è disciplinata in base alle necessità
+
+della rispettiva formazione di base.
 3 Le prescrizioni sulla formazione che derogano agli articoli 47, 48 lettera b e 49
 
-della legge del 13 marzo 19642 sul lavoro necessitano del consenso della Segreteria
-di Stato dell’economia (SECO)3.
+della legge del 13 marzo 19644 sul lavoro necessitano del consenso della Segreteria
+di Stato dell’economia (SECO)5.
 4 Le ordinanze in materia di formazione possono prevedere norme di promozione.
 
 Queste tengono conto della formazione professionale pratica e della formazione
 scolastica.
-5 L’insegnamento dello sport è oggetto dell’ordinanza del 14 giugno 19764 sull’edu-
+5 L’insegnamento dello sport è oggetto dell’ordinanza del 14 giugno 19766 sull’edu-
 
 cazione fisica nelle scuole professionali e dell’ordinanza dell’UFFT del 1° giugno
-19785 sull’educazione fisica nelle scuole professionali.
+19787 sull’educazione fisica nelle scuole professionali.
 6 Le prescrizioni concernenti le formazioni in radioprotezione volte ad acquisire la
 
-competenza o la perizia giusta l’ordinanza del 22 giugno 19946 sulla radioprotezione
-necessitano del consenso dell’Ufficio federale della sanità pubblica (UFSP).7
+competenza o la perizia giusta l’ordinanza del 22 giugno 19948 sulla radioprotezione
+necessitano del consenso dell’Ufficio federale della sanità pubblica (UFSP).9
 Art. 13
 
 Richiesta ed emanazione
@@ -370,28 +382,20 @@ Cantoni. In caso di mancato accordo decide l’Ufficio federale tenendo conto
 dell’utilità generale per la formazione professionale e di eventuali disciplinamenti
 delle parti sociali.
 
-Sezione 3: Formazione professionale pratica
-Art. 14
-
-Rete di aziende di tirocinio
-(art. 16 cpv. 2 lett. a LFPr)
-
-1 Le aziende che partecipano a una rete di aziende di tirocinio disciplinano le loro
-
-competenze e responsabilità in un contratto scritto.
-2 Esse designano un’azienda o organizzazione di riferimento che stipula il contratto
-
-di tirocinio e rappresenta la rete verso l’esterno.
 2
 3
-
 4
 5
+
 6
 7
+8
+9
 
 6
 
+Introdotto dal n. I 6.3 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+Introdotto dal n. I 6.3 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
 RS 822.11
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta
@@ -405,6 +409,18 @@ Formazione professionale. O
 
 412.101
 
+Sezione 3: Formazione professionale pratica
+Art. 14
+
+Rete di aziende di tirocinio
+(art. 16 cpv. 2 lett. a LFPr)
+
+1 Le aziende che partecipano a una rete di aziende di tirocinio disciplinano le loro
+
+competenze e responsabilità in un contratto scritto.
+2 Esse designano un’azienda o organizzazione di riferimento che stipula il contratto
+
+di tirocinio e rappresenta la rete verso l’esterno.
 3 L’autorizzazione per la formazione dispensata dalla rete di aziende di tirocinio è
 
 rilasciata all’azienda o organizzazione di riferimento.
@@ -451,6 +467,13 @@ Scuola professionale di base
 dopo aver sentito le organizzazioni competenti del mondo del lavoro. Essa tiene
 conto in tale contesto del legame fra i contenuti delle attività professionali come
 anche delle peculiarità delle persone in formazione.
+
+7
+
+412.101
+
+Istruzione professionale
+
 2 Essa designa le persone di riferimento per le persone in formazione ed eventual-
 
 mente per la loro azienda di tirocinio.
@@ -459,13 +482,7 @@ mente per la loro azienda di tirocinio.
 di base ad impostazione aziendale o in caso di comportamento inadeguato della
 persona in formazione, la scuola professionale di base prende contatto con l’azienda
 di tirocinio. Essa sente preventivamente la persona in formazione.
-
-7
-
-412.101
 Art. 18
-
-Istruzione professionale
 
 Formazione scolastica obbligatoria
 (art. 21 LFPr)
@@ -514,19 +531,18 @@ l’autorità cantonale.
 
 tivi e di ricupero. Esse offrono in particolare corsi facoltativi di lingue.
 
-Sezione 5: Corsi interaziendali e altri luoghi di formazione equivalenti
-Art. 21
-(art. 23 LFPr)
-1 I Cantoni sostengono le organizzazioni del mondo del lavoro nell’istituzione di
-
-organi responsabili dei corsi interaziendali e di altri luoghi di formazione equivalenti.
-
 8
 
 Formazione professionale. O
 
 412.101
 
+Sezione 5: Corsi interaziendali e altri luoghi di formazione equivalenti
+Art. 21
+(art. 23 LFPr)
+1 I Cantoni sostengono le organizzazioni del mondo del lavoro nell’istituzione di
+
+organi responsabili dei corsi interaziendali e di altri luoghi di formazione equivalenti.
 2 La partecipazione delle aziende ai costi dei corsi interaziendali e di altri luoghi di
 
 formazione equivalenti non può superare i costi integrali.
@@ -535,8 +551,8 @@ formazione equivalenti non può superare i costi integrali.
 persone in formazione ai corsi interaziendali e ad altri luoghi di formazione equivalenti.
 
 Sezione 6: Maturità professionale federale
-Art. 228
-La maturità professionale federale è disciplinata dall’ordinanza del 24 giugno 20099
+Art. 2210
+La maturità professionale federale è disciplinata dall’ordinanza del 24 giugno 200911
 sulla maturità professionale.
 
 Capitolo 3: Formazione professionale superiore
@@ -564,17 +580,9 @@ professionale superiore federale.
 2 Esse istituiscono un organo responsabile per l’offerta e lo svolgimento dell’esame
 
 federale di professione e dell’esame professionale federale superiore.
-3 Le
 
-organizzazioni che hanno un legame con l’esame corrispondente hanno la
-possibilità di far parte dell’organo responsabile.
-
-4 L’organo responsabile definisce i diritti e i doveri delle organizzazioni in esso
-
-rappresentate tenendo conto della loro grandezza e del loro potenziale economico.
-
-8
-9
+10
+11
 
 Nuovo testo giusta l'art. 35 cpv. 2 dell'O del 24 giu. 2009 sulla maturità professionale,
 in vigore dal 1° ago. 2009 (RU 2009 3447).
@@ -583,9 +591,18 @@ RS 412.103.1
 9
 
 412.101
-Art. 25
 
 Istruzione professionale
+
+3 Le
+
+organizzazioni che hanno un legame con l’esame corrispondente hanno la
+possibilità di far parte dell’organo responsabile.
+
+4 L’organo responsabile definisce i diritti e i doveri delle organizzazioni in esso
+
+rappresentate tenendo conto della loro grandezza e del loro potenziale economico.
+Art. 25
 
 Condizioni per l’approvazione di esami federali di professione
 ed esami professionali federali superiori
@@ -650,19 +667,20 @@ Vigilanza
 Se, nonostante diffida, un organo responsabile non rispetta il regolamento d’esame,
 l’Ufficio federale può affidare l’esame a un altro organo responsabile o revocare
 l’approvazione del regolamento d’esame.
+
+10
+
+Formazione professionale. O
+
 Art. 28
+
+412.101
 
 Scuole specializzate superiori
 (art. 29 cpv. 3 LFPr)
 
 Le scuole specializzate superiori sono disciplinate da un’ordinanza del Dipartimento
 concernente i cicli di formazione nelle scuole specializzate superiori.
-
-10
-
-Formazione professionale. O
-
-412.101
 
 Capitolo 4: Formazione professionale continua
 Art. 29
@@ -674,7 +692,7 @@ formazione continua utile a fini professionali.
 2 Le strutture e le offerte di formazione professionale finanziate dall’ente pubblico
 
 sono disponibili, per quanto possibile, per provvedimenti inerenti al mercato del
-lavoro conformemente alla legge federale del 25 giugno 198210 sull’assicurazione
+lavoro conformemente alla legge federale del 25 giugno 198212 sull’assicurazione
 obbligatoria contro la disoccupazione e l’indennità per insolvenza (LADI).
 
 Capitolo 5: Procedure di qualificazione, certificati e titoli
@@ -712,21 +730,22 @@ Altre procedure di qualificazione
 
 sono definite in atti normativi in materia di formazione ma sono idonee ad accertare
 le qualifiche richieste.
-2 Le procedure di qualificazione di cui al capoverso 1 possono essere standardizzate
 
-per particolari gruppi di persone e disciplinate negli atti normativi determinanti in
-materia di formazione.
-
-10
+12
 
 RS 837.0
 
 11
 
 412.101
-Art. 32
 
 Istruzione professionale
+
+2 Le procedure di qualificazione di cui al capoverso 1 possono essere standardizzate
+
+per particolari gruppi di persone e disciplinate negli atti normativi determinanti in
+materia di formazione.
+Art. 32
 
 Condizioni d’ammissione particolari
 (art. 34 cpv. 2 LFPr)
@@ -780,18 +799,17 @@ più tempo, questi gli vengono adeguatamente concessi.
 4 Nelle materie dispensate in due lingue, l’esame può svolgersi interamente o par-
 
 zialmente nella seconda lingua.
-5 Gli organi responsabili dell’organizzazione degli esami finali adottano una deci-
-
-sione formale sul conferimento degli attestati federali di capacità o dei certificati
-federali di formazione pratica.
 
 12
 
 Formazione professionale. O
 
-Art. 36
-
 412.101
+
+5 Gli organi responsabili dell’organizzazione degli esami finali adottano una decisione formale sul conferimento degli attestati federali di capacità o dei certificati
+federali di formazione pratica.
+
+Art. 36
 
 Esami federali di professione ed esami professionali
 federali superiori
@@ -851,21 +869,18 @@ Titoli
 1 L’Ufficio federale tiene un elenco dei titoli protetti nelle lingue nazionali. Esso può
 
 anche aggiungere una denominazione inglese se questa è univoca a livello internazionale.
-2 Su richiesta del titolare, l’Ufficio federale rilascia un documento contenente la
-descrizione in inglese del contenuto della formazione o della qualifica specifica.
-…11
-
-11
-
-Per. abrogato dal n. 2 dell’all. all’O dal 16 giu. 2006 sugli emolumenti dell’UFFT,
-con effetto dal 1° ago. 2006 (RU 2006 2639).
 
 13
 
 412.101
-Art. 39
 
 Istruzione professionale
+
+2 Su richiesta del titolare, l’Ufficio federale rilascia un documento contenente la
+descrizione in inglese del contenuto della formazione o della qualifica specifica.
+…13
+
+Art. 39
 
 Partecipazione ai costi
 (art. 41 LFPr)
@@ -914,6 +929,18 @@ attività ha cinque anni di tempo per conseguire le qualifiche corrispondenti.
 
 professionale decide l’autorità cantonale previa consultazione degli operatori della
 formazione corrispondente.
+
+13
+
+14
+
+Per. abrogato dal n. 2 dell’all. all’O dal 16 giu. 2006 sugli emolumenti dell’UFFT,
+con effetto dal 1° ago. 2006 (RU 2006 2639).
+
+Formazione professionale. O
+
+412.101
+
 4 Per
 
 la formazione dispensata in determinate professioni possono essere fissati
@@ -926,13 +953,7 @@ Docenti attivi nella formazione professionale superiore
 
 Il Dipartimento stabilisce i requisiti minimi per i docenti delle scuole specializzate
 superiori.
-14
-
-Formazione professionale. O
-
 Art. 42
-
-412.101
 
 Ore di studio
 
@@ -986,6 +1007,12 @@ Altri formatori
 I formatori attivi in corsi interaziendali e in altri luoghi di formazione equivalenti,
 nonché in scuole d’arti e mestieri e in altre istituzioni riconosciute per la formazione
 professionale pratica devono disporre di:
+15
+
+412.101
+
+Istruzione professionale
+
 a.
 
 un diploma della formazione professionale superiore o di una qualifica equivalente nel settore in cui dispensano la formazione;
@@ -1000,12 +1027,7 @@ una formazione pedagogico-professionale di:
 1. 600 ore di studio se operano a titolo principale,
 2. 300 ore di studio se operano a titolo accessorio.
 
-15
-
-412.101
 Art. 46
-
-Istruzione professionale
 
 Docenti attivi nella formazione scolastica di base e
 nella preparazione alla maturità professionale
@@ -1069,15 +1091,16 @@ aggiunta alla loro attività professionale nel rispettivo settore d’attività.
 2 L’attività professionale principale occupa almeno la metà dell’orario di lavoro
 
 settimanale.
-3 Chi insegna mediamente meno di quattro ore settimanali non è soggetto alle pre-
-
-scrizioni di cui agli articoli 45 lettera c e 46 capoverso 2 lettera b numero 2.
 
 16
 
 Formazione professionale. O
 
 412.101
+
+3 Chi insegna mediamente meno di quattro ore settimanali non è soggetto alle pre-
+
+scrizioni di cui agli articoli 45 lettera c e 46 capoverso 2 lettera b numero 2.
 
 Sezione 3: Formazione pedagogico-professionale
 Art. 48
@@ -1218,9 +1241,9 @@ Art. 53
 Composizione e organizzazione
 (art. 45, 46 e 48 cpv. 1 LFPr)
 
-1 Il Dipartimento istituisce una Commissione federale per i responsabili della forma-
+1 Il Consiglio federale istituisce una Commissione federale per i responsabili della
 
-zione professionale.
+formazione professionale.14
 2 La Commissione è composta di nove a undici membri. Essi rappresentano la Con-
 
 federazione, i Cantoni, le organizzazioni del mondo del lavoro e le istituzioni di
@@ -1268,15 +1291,21 @@ offerte di formazione e mediante comunicazioni e consulenza individuali.
 3 Nell’ambito della consulenza individuale sono elaborate le basi che consentono a
 
 chi chiede consulenza di prendere decisioni nell’ambito della professione, degli studi
-e della carriera in base alle proprie attitudini e predisposizioni e tenendo conto delle
-esigenze del mondo del lavoro.
+
+14
+
+Nuovo testo giusta il n. I 6.3 dell’O del 9 nov. 2011 (verifica delle commissioni
+extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
 
 19
 
 412.101
-Art. 56
 
 Istruzione professionale
+
+e della carriera in base alle proprie attitudini e predisposizioni e tenendo conto delle
+esigenze del mondo del lavoro.
+Art. 56
 
 Esigenze minime per i cicli di formazione per consulenti
 (art. 50 LFPr)
@@ -1338,7 +1367,14 @@ comprensione dei compiti: etica professionale, identità professionale, sviluppo
 2 Essa tiene conto delle diverse priorità dell’orientamento professionale dei giovani,
 
 dell’orientamento negli studi, dell’orientamento nella carriera degli adulti e dell’orientamento di persone portatrici di handicap.
+
+20
+
+Formazione professionale. O
+
 Art. 58
+
+412.101
 
 Ammissione alla procedura di qualificazione e diplomi
 (art. 50 LFPr)
@@ -1347,13 +1383,6 @@ Ammissione alla procedura di qualificazione e diplomi
 
 formazione. Essa tiene conto a tale scopo anche di qualifiche acquisite al di fuori
 della propria offerta di formazione.
-
-20
-
-Formazione professionale. O
-
-412.101
-
 2 Chi ha superato la procedura di qualificazione acquisisce un diploma dell’istitu-
 
 zione di formazione ed è autorizzato a portare il titolo di «orientatore professionale,
@@ -1405,6 +1434,13 @@ Ripartizione della quota della Confederazione
 (art. 52 cpv. 2 LFPr)
 
 La quota della Confederazione è suddivisa nel modo seguente:
+
+21
+
+412.101
+
+Istruzione professionale
+
 a.
 
 prestazioni della Confederazione ai sensi degli articoli 4 capoverso 2 e 48
@@ -1421,12 +1457,6 @@ contributi ai sensi dell’articolo 56 LFPr;
 d.
 
 contributi forfettari ai sensi dell’articolo 53 LFPr.
-
-21
-
-412.101
-
-Istruzione professionale
 
 Sezione 2: Contributi forfettari
 Art. 62
@@ -1451,7 +1481,7 @@ anni precedenti.
 3 A un Cantone che non assume compiti nel settore della formazione professionale
 
 superiore e della formazione professionale continua è versato un contributo forfettario conseguentemente inferiore.
-4 …12
+4 …15
 5 L’Ufficio federale versa i contributi annualmente in due rate.
 
 Sezione 3: Altri contributi federali
@@ -1464,6 +1494,18 @@ Contributi per lo sviluppo della formazione professionale
 
 dell’articolo 54 LFPr coprono al massimo il 60 per cento dei costi. In caso di eccezioni motivate possono raggiungere l’80 per cento.
 2 I contributi sono calcolati:
+
+15
+
+22
+
+Abrogato dal n. I 1 dell’O del 7 nov. 2007 (nuova impostazione della perequazione
+finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
+1° gen. 2008 (RU 2007 5823).
+
+Formazione professionale. O
+
+412.101
 
 a.
 
@@ -1479,20 +1521,7 @@ formazione professionale.
 3 I progetti non sono sostenuti per più di quattro anni. Il sostegno è prorogato al
 
 massimo di un anno.
-
-12
-
-22
-
-Abrogato dal n. I 1 dell’O del 7 nov. 2007 sulla Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, con effetto dal
-1° gen. 2008 (RU 2007 5823).
-
-Formazione professionale. O
-
 Art. 64
-
-412.101
 
 Contributi per prestazioni particolari di interesse pubblico
 (art. 55 LFPr)
@@ -1555,6 +1584,11 @@ tivo e sul rendiconto di progetti ai sensi degli articoli 54–56 LFPr.
 sottopone le richieste alla valutazione della Commissione federale della
 formazione professionale. I progetti di cui all’articolo 54 LFPr sono sottoposti alla
 Commissione se i loro costi superano i 250 000 franchi.
+23
+
+412.101
+
+Istruzione professionale
 
 3 Nella decisione relativa alla concessione di un contributo a un progetto ai sensi
 
@@ -1574,12 +1608,6 @@ il modo di procedere in caso di sviluppi imprevisti;
 d.
 
 la valutazione dei provvedimenti adottati.
-
-23
-
-412.101
-
-Istruzione professionale
 
 4 Per un progetto ai sensi dell’articolo 54 LFPr, nella decisione l’Ufficio federale
 
@@ -1607,7 +1635,7 @@ La riduzione è di al massimo un terzo.
 Sezione 5: Fondo per la formazione professionale
 Art. 68
 
-Richiesta di dichiarazione di obbligatorietà13
+Richiesta di dichiarazione di obbligatorietà16
 (art. 60 LFPr)
 
 1 Le richieste di dichiarazione di obbligatorietà della partecipazione a un fondo per
@@ -1626,6 +1654,11 @@ del ramo della loro regione.
 2 La domanda è presentata per scritto all’Ufficio federale e contiene segnatamente le
 
 seguenti indicazioni:
+
+16
+
+24
+
 a.
 
 i provvedimenti da incoraggiare;
@@ -1642,7 +1675,13 @@ d.
 
 se del caso, la delimitazione regionale;
 
+Introdotta dal n. I dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6005).
+
+Formazione professionale. O
+
 e.
+
+412.101
 
 la delimitazione delle prestazioni in rapporto ad altri fondi per la formazione
 professionale.
@@ -1654,19 +1693,9 @@ dell’articolo 60 capoverso 4 lettera b LFPr, se propone direttamente un’offe
 occupa prevalentemente di formazione e di formazione continua nel ramo o se
 partecipa a una simile offerta.
 
-13
+4 a 7 ...17
 
-24
-
-Introdotta dal n. I dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6005).
-
-Formazione professionale. O
-
-412.101
-
-4 a 7 ...14
-
-Art. 68a15
+Art. 68a18
 
 Riscossione dei contributi
 (art. 60 LFPr)
@@ -1684,8 +1713,8 @@ differenza è calcolata proporzionalmente ai contributi per la stessa prestazion
 decisione se l’azienda lo richiede o è inadempiente.
 4 Le decisioni sui contributi passate in giudicato sono parificate alle decisioni giudi-
 
-ziarie ai sensi dell’articolo 80 della legge federale dell’11 aprile 188916 sulla esecuzione e sul fallimento.
-Art. 68b17
+ziarie ai sensi dell’articolo 80 della legge federale dell’11 aprile 188919 sulla esecuzione e sul fallimento.
+Art. 68b20
 
 Verifica dell’utilizzazione delle risorse del fondo,
 tenuta dei conti e revisione
@@ -1695,32 +1724,16 @@ tenuta dei conti e revisione
 2 Per la tenuta dei conti dei fondi per la formazione professionale dichiarati obbliga-
 
 tori dal Consiglio federale si applicano le disposizioni di cui agli articoli 957–964
-del Codice delle obbligazioni18.
+del Codice delle obbligazioni21.
 3 I conti dei fondi dichiarati obbligatori dal Consiglio federale sono sottoposti
 annualmente a revisione da parte di servizi indipendenti. I rapporti di revisione sono
 trasmessi per conoscenza all’Ufficio federale.
 
-Capitolo 9: Diplomi e certificati esteri
-Art. 69
-
-Riconoscimento
-(art. 68 LFPr)
-
-1 L’Ufficio federale riconosce i diplomi e i certificati esteri se:
-
-14
-15
-16
 17
 18
-
-a.
-
-sono rilasciati o riconosciuti dallo Stato d’origine; e
-
-b.
-
-sono equipollenti a un certificato o a un titolo svizzero.
+19
+20
+21
 
 Abrogati dal n. I dell'O del 3 dic. 2010, con effetto dal 1° gen. 2011 (RU 2010 6005).
 Introdotto dal n. I dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6005).
@@ -1734,6 +1747,22 @@ RS 220
 412.101
 
 Istruzione professionale
+
+Capitolo 9: Diplomi e certificati esteri
+Art. 69
+
+Riconoscimento
+(art. 68 LFPr)
+
+1 L’Ufficio federale riconosce i diplomi e i certificati esteri se:
+
+a.
+
+sono rilasciati o riconosciuti dallo Stato d’origine; e
+
+b.
+
+sono equipollenti a un certificato o a un titolo svizzero.
 
 2 Un diploma o un certificato estero è equipollente a un diploma o a un certificato
 
@@ -1759,7 +1788,7 @@ il ciclo di formazione comprende, oltre a qualifiche teoriche, anche qualifiche 
 lieri.
 4 Sono fatti salvi gli accordi internazionali.
 
-Art. 69a19
+Art. 69a22
 Art. 70
 
 Provvedimenti di compensazione
@@ -1781,7 +1810,7 @@ al possesso di un determinato diploma o certificato.
 i cicli di formazione di adeguamento o altre procedure di qualificazione.
 4 I costi dei provvedimenti di compensazione sono addebitati ai candidati.
 
-19
+22
 
 26
 
@@ -1808,21 +1837,21 @@ altrimenti disciplinata.
 nell’ambito dell’esecuzione dei seguenti accordi internazionali:
 a.
 
-Accordo del 21 giugno 199920 tra la Confederazione Svizzera, da una parte,
+Accordo del 21 giugno 199923 tra la Confederazione Svizzera, da una parte,
 e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone;
 
 b.
 
-Convenzione del 4 gennaio 196021 istitutiva dell’Associazione europea di
+Convenzione del 4 gennaio 196024 istitutiva dell’Associazione europea di
 libero scambio (AELS).
 
-Art. 71a22
+Art. 71a25
 
 Emolumenti dell’Ufficio federale
 
 Gli emolumenti per le decisioni di prima istanza e le prestazioni riguardanti il campo
 d’attività dell’Ufficio federale sono disciplinati nell’ordinanza sugli emolumenti
-UFFT del 16 giugno 200623.
+UFFT del 16 giugno 200626.
 Art. 72
 
 Diritto d’accesso e obbligo d’informazione
@@ -1846,10 +1875,10 @@ perseguimento penale.
 
 zione nel registro pubblico è cancellata.
 
-20
-21
-22
 23
+24
+25
+26
 
 RS 0.142.112.681
 RS 0.632.31
@@ -1870,7 +1899,7 @@ Art. 74
 
 federale è competente dell’abrogazione dei regolamenti di tirocinio
 emanati dal Dipartimento in base all’articolo 12 della legge federale del 19 aprile
-197824 sulla formazione professionale.
+197827 sulla formazione professionale.
 
 Sezione 3: Disposizioni transitorie
 Art. 75
@@ -1902,16 +1931,16 @@ di applicazione del diritto anteriore
 
 1 I responsabili della formazione professionale non soggetti al campo di applicazione
 
-della legge federale del 19 aprile 197825 sulla formazione professionale che hanno
+della legge federale del 19 aprile 197828 sulla formazione professionale che hanno
 svolto un’attività formativa per almeno cinque anni sono considerati qualificati ai
 sensi degli articoli 44 e 45.
 2 La Commissione federale per i responsabili della formazione professionale verifica
 
 l’equipollenza delle qualifiche dei seguenti responsabili della formazione professionale:
 
-24
+27
 
-25
+28
 
 28
 
@@ -1953,10 +1982,10 @@ disciplinamento:
 a.
 
 i compiti di cui all’articolo 53 capoverso 2 LFPr per i quali finora la Confederazione ha versato contributi in base a una delle seguenti leggi sono sostenuti anche in seguito in base a tali leggi:
-1. legge federale del 19 aprile 197826 sulla formazione professionale,
-2. legge del 29 aprile 199827 sull’agricoltura,
-3. legge forestale del 4 ottobre 199128,
-4. legge federale del 19 giugno 199229 sugli aiuti finanziari alle scuole
+1. legge federale del 19 aprile 197829 sulla formazione professionale,
+2. legge del 29 aprile 199830 sull’agricoltura,
+3. legge forestale del 4 ottobre 199131,
+4. legge federale del 19 giugno 199232 sugli aiuti finanziari alle scuole
 superiori di lavoro sociale;
 
 b.
@@ -1978,10 +2007,10 @@ preliminare o un progetto di costruzione.
 2 Se è presentato un programma dei locali con piano d’occupazione o un progetto
 
 preliminare, i sussidi sono concessi conformemente al diritto anteriore soltanto se un
-26
-27
-28
 29
+30
+31
+32
 
 [RU 1979 1687]
 RS 910.1
@@ -2025,18 +2054,18 @@ Allegato
 
 Abrogazione e modifica del diritto vigente
 I
-L’ordinanza del 7 novembre 197930 sulla formazione professionale (OFP) è
+L’ordinanza del 7 novembre 197933 sulla formazione professionale (OFP) è
 abrogata.
 II
 Le seguenti ordinanze sono modificate come segue:
-...31
+...34
 
-30
-31
+33
+34
 
 [RU 1979 1712, 1985 670 n. I 1, 1993 7, 1996 208 art. 2 lett. b, 1998 1822 art. 26,
 2001 979 n. II].
-Le modifiche possono essere consultate alla RU 2003 5047.
+Le mod. possono essere consultate alla RU 2003 5047.
 
 31
 
