@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/249"
 title: "Loi du 18 mars 2005 sur les douanes (LD)"
 short: "LD"
 lang: "fr"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/249/20110601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-249-20110601-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/249/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-249-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les douanes
 631.0
 
 (LD)
-du 18 mars 2005 (Etat le 1er juin 2011)
+du 18 mars 2005 (Etat le 1er janvier 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 57, al. 2, 101, 121, al. 1, et 133 de la Constitution1,
@@ -275,7 +275,8 @@ l.
 
 le matériel d’emballage indigène;
 
-m. le matériel de guerre de la Confédération.
+m.6 le matériel de guerre de la Confédération et le matériel de protection civile
+de la Confédération et des cantons.
 Art. 9
 
 Marchandises en admission temporaire
@@ -305,17 +306,21 @@ lors de leur transformation sur le territoire douanier étranger.
 
 rées des droits de douane que si elles sont réimportées en franchise dans un délai de
 cinq ans à compter de leur exportation.
-4 Lors de la réimportation, les droits à l’exportation perçus sont remboursés et les
-
-droits à l’importation remboursés du fait de l’exportation sont perçus à nouveau.
+6
 
 4
 
+Nouvelle teneur selon le ch. II 3 de la LF du 17 juin 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5891; FF 2010 5489).
+
 Loi sur les douanes
 
-Art. 11
-
 631.0
+
+4 Lors de la réimportation, les droits à l’exportation perçus sont remboursés et les
+
+droits à l’importation remboursés du fait de l’exportation sont perçus à nouveau.
+Art. 11
 
 Marchandises étrangères en retour
 
@@ -371,16 +376,16 @@ Trafic de perfectionnement passif
 douane pour les marchandises réimportées qui ont été exportées temporairement
 pour être ouvrées, transformées ou réparées, si aucun intérêt public prépondérant ne
 s’y oppose.
-2 Aux mêmes conditions, elle accorde la réduction ou l’exonération des droits de
-
-douanes lorsque les marchandises exportées ont été remplacées à l’étranger par des
-marchandises en même quantité, dans le même état et de même qualité.
 5
 
 631.0
 
 Régime général
 
+2 Aux mêmes conditions, elle accorde la réduction ou l’exonération des droits de
+
+douanes lorsque les marchandises exportées ont été remplacées à l’étranger par des
+marchandises en même quantité, dans le même état et de même qualité.
 3 Le Conseil fédéral peut prévoir une autre base de calcul des droits de douane pour
 
 tenir compte de la valeur ajoutée résultant du perfectionnement lorsque la détermination des droits selon le surplus de poids ne permet pas de l’établir.
@@ -397,7 +402,7 @@ Marchandises bénéficiant d’allégements douaniers selon leur emploi
 leur emploi:
 a.
 
-lorsque la LTaD6 le prévoit;
+lorsque la LTaD7 le prévoit;
 
 b.
 
@@ -430,16 +435,8 @@ tarifaire doit être acquittée après coup.
 2 Le Conseil fédéral règle les modalités. Il peut prévoir que ces marchandises soient
 
 imputées sur des parts de contingents libérées.
-Art. 16
 
-Marchandises du trafic touristique
-
-1 Le Conseil fédéral peut exonérer totalement ou partiellement les marchandises du
-
-trafic touristique ou fixer des taux forfaitaires applicables à plusieurs redevances ou
-à diverses marchandises.
-
-6
+7
 
 6
 
@@ -447,29 +444,37 @@ RS 632.10
 
 Loi sur les douanes
 
+Art. 16
+
 631.0
 
+Marchandises du trafic touristique
+
+1 Le Conseil fédéral peut exonérer totalement ou partiellement les marchandises du
+
+trafic touristique ou fixer des taux forfaitaires applicables à plusieurs redevances ou
+à diverses marchandises.
 2 Les marchandises du trafic touristique sont celles qu’une personne transporte avec
 
 elle lorsqu’elle passe la frontière douanière ou qu’elle acquiert à l’arrivée de
 l’étranger dans une boutique hors taxes suisse, et qui ne sont pas destinées au
-commerce.7
+commerce.8
 Art. 17
 
 Boutiques hors taxes dans les aéroports; réserves de marchandises
-pour buffets de bord8
+pour buffets de bord9
 
 1 Le département peut autoriser les exploitants d’aérodromes avec bureau de douane
 occupé en permanence à exploiter des boutiques hors taxes.
 1bis Les voyageurs qui prennent un vol à destination de l’étranger ou qui arrivent de
 l’étranger peuvent acheter des marchandises en franchise dans les boutiques hors
-taxes. Le Conseil fédéral désigne ces marchandises. 9
+taxes. Le Conseil fédéral désigne ces marchandises. 10
 2 L’administration des douanes peut autoriser les compagnies aériennes et d’autres
 
 entreprises à entreposer sur les aérodromes douaniers ou à proximité de ces derniers
 des réserves de marchandises non dédouanées pour leurs buffets de bord et à se
 servir de ces réserves pour préparer des mets ou des boissons à emporter sur les vols
-à destination de l’étranger. 10
+à destination de l’étranger. 11
 3 L’autorisation n’est délivrée que si les mesures de contrôle et de sécurité nécessai-
 
 res sont assurées.
@@ -486,22 +491,14 @@ Base du placement sous régime douanier
 2 La déclaration en douane peut être rectifiée par le bureau de douane.
 3 Les marchandises non déclarées sont placées d’office sous régime douanier.
 
-Art. 19
-
-Détermination des droits
-
-1 Le montant des droits de douane est déterminé selon:
-
-a.
-7
-
 8
 
 9
 
 10
 
-le genre, la quantité et l’état de la marchandise au moment où elle est déclarée au bureau de douane;
+11
+
 Nouvelle teneur selon le ch. I 1 de la LF du 17 déc. 2010 sur l’achat de marchandises
 dans les boutiques hors taxes des aéroports, en vigueur depuis le 1er juin 2011
 (RO 2011 1743; FF 2010 1971).
@@ -518,8 +515,17 @@ dans les boutiques hors taxes des aéroports, en vigueur depuis le 1er juin 2011
 7
 
 631.0
+Art. 19
 
 Régime général
+
+Détermination des droits
+
+1 Le montant des droits de douane est déterminé selon:
+
+a.
+
+le genre, la quantité et l’état de la marchandise au moment où elle est déclarée au bureau de douane;
 
 b.
 
@@ -559,9 +565,13 @@ inexactes ou incomplètes du demandeur.
 4 Il perd son caractère contraignant lorsque les dispositions pertinentes sont modifiées.
 5 L’administration
 
+motifs.
+
+8
+
 des douanes peut révoquer le renseignement pour de justes
 
-motifs.
+Loi sur les douanes
 
 Titre 2
 Chapitre 1
@@ -573,27 +583,17 @@ Art. 21
 
 Obligation de conduire les marchandises
 
+631.0
+
 1 Quiconque introduit ou fait introduire des marchandises dans le territoire douanier
 
 ou les prend en charge par la suite doit les conduire ou les faire conduire sans délai
 et en l’état au bureau de douane le plus proche. Cette obligation s’applique également aux voyageurs arrivant de l’étranger qui acquièrent des marchandises dans une
-boutique hors taxes suisse. 11
+boutique hors taxes suisse. 12
 2 Quiconque achemine ou fait acheminer des marchandises vers le territoire douanier
 
 étranger doit préalablement les conduire au bureau de douane compétent et les
 exporter en l’état après la taxation.
-11
-
-8
-
-Phrase introduite par le ch. I 1 de la LF du 17 déc. 2010 sur l’achat de marchandises dans
-les boutiques hors taxes des aéroports, en vigueur depuis le 1er juin 2011
-(RO 2011 1743; FF 2010 1971).
-
-Loi sur les douanes
-
-631.0
-
 3 Les entreprises de transport sont également soumises à l’obligation de conduire au
 
 bureau de douane les marchandises qu’elles transportent à moins que les voyageurs,
@@ -639,6 +639,19 @@ Surveillance et contrôle douaniers
 1 A compter de leur introduction dans le territoire douanier jusqu’à leur réexporta-
 
 tion ou à leur mise en libre pratique, les marchandises sont soumises à la surveillance et au contrôle douaniers.
+
+12
+
+Phrase introduite par le ch. I 1 de la LF du 17 déc. 2010 sur l’achat de marchandises dans
+les boutiques hors taxes des aéroports, en vigueur depuis le 1er juin 2011
+(RO 2011 1743; FF 2010 1971).
+
+9
+
+631.0
+
+Régime général
+
 2 La surveillance douanière comprend l’action menée au plan général par l’admi-
 
 nistration des douanes en vue d’assurer le respect du droit douanier et des actes
@@ -663,12 +676,7 @@ l’administration des douanes.
 4 L’administration des douanes peut prescrire la forme de la présentation et de la
 
 déclaration sommaire.
-9
-
-631.0
 Art. 25
-
-Régime général
 
 Déclaration
 
@@ -689,6 +697,9 @@ Art. 26
 Personnes assujetties à l’obligation de déclarer
 
 Sont assujettis à l’obligation de déclarer:
+
+10
+
 a.
 
 les personnes assujetties à l’obligation de conduire les marchandises;
@@ -705,7 +716,11 @@ d.
 
 les personnes qui modifient l’emploi d’une marchandise.
 
+Loi sur les douanes
+
 Art. 27
+
+631.0
 
 Destination douanière
 
@@ -737,8 +752,6 @@ Forme de la déclaration
 
 1 La déclaration en douane peut être établie:
 
-10
-
 a.
 
 par un procédé électronique;
@@ -755,10 +768,6 @@ d.
 
 sous une autre forme d’expression de la volonté admise par l’administration
 des douanes.
-
-Loi sur les douanes
-
-631.0
 
 2 L’administration des douanes peut prescrire la forme de la déclaration; elle peut
 
@@ -802,6 +811,12 @@ l’objet d’une procédure de taxation.
 
 droit de contrôler prend fin un an après l’importation. L’ouverture d’une
 enquête pénale est réservée.
+11
+
+631.0
+
+Régime général
+
 Art. 31
 
 Contrôles à domicile
@@ -818,12 +833,6 @@ pour l’exécution de la présente loi.
 3 Le droit de contrôler prend fin cinq ans après l’importation. L’ouverture d’une
 
 enquête pénale est réservée.
-
-11
-
-631.0
-
-Régime général
 
 Chapitre 2
 
@@ -867,9 +876,15 @@ tion en douane acceptée tant que les marchandises sont encore présentées et q
 bureau de douane:
 a.
 
+12
+
 n’a pas constaté que les indications qui figurent dans la déclaration en douane ou dans les documents d’accompagnement sont inexactes, ou
 
+Loi sur les douanes
+
 b.
+
+631.0
 
 n’a pas ordonné de vérification.
 
@@ -887,21 +902,16 @@ doit présenter simultanément une déclaration en douane rectifiée.
 gation de déclarer prouve:
 a.
 
-12
-
 que les marchandises ont été déclarées par erreur pour le régime douanier
 indiqué dans la déclaration en douane, ou
 
-Loi sur les douanes
-
 b.
-
-Art. 35
-
-631.0
 
 que les conditions requises pour la nouvelle taxation demandée étaient déjà
 remplies lorsque la déclaration en douane a été acceptée et que les marchandises sont toujours en l’état.
+
+Art. 35
+
 Contrôle de la déclaration en douane acceptée
 
 1 Le bureau de douane peut contrôler la déclaration en douane acceptée et les docu-
@@ -935,6 +945,13 @@ Règles de la vérification
 résultat est valable pour l’ensemble des marchandises du même genre désignées
 dans la déclaration en douane. La personne assujettie à l’obligation de déclarer peut
 demander une vérification intégrale.
+
+13
+
+631.0
+
+Régime général
+
 2 La vérification des lots de marchandises doit être limitée au strict nécessaire et être
 
 opérée avec tout le soin requis. Si tel est le cas, les dépréciations et les frais qui en
@@ -956,13 +973,6 @@ Taxation provisoire
 1 Les marchandises dont la taxation définitive n’est ni judicieuse ni possible peuvent
 
 être taxées provisoirement.
-
-13
-
-631.0
-
-Régime général
-
 2 Sont exclues les marchandises dépourvues de permis d’importation ou d’expor-
 
 tation ou dont l’importation ou l’exportation est interdite.
@@ -997,6 +1007,10 @@ l’objet d’une conservation soigneuse et systématique et être protégés de
 
 server et règle les modalités.
 
+14
+
+Loi sur les douanes
+
 Chapitre 3
 
 Dispositions spéciales de procédure
@@ -1004,6 +1018,8 @@ Dispositions spéciales de procédure
 Art. 42
 
 Simplifications de la procédure douanière
+
+631.0
 
 1 Le Conseil fédéral peut prévoir des simplifications de la procédure douanière. Il
 
@@ -1030,18 +1046,11 @@ parties à la procédure douanière.
 nière ou procéder à des essais pilotes, conclure des accords avec des personnes qui
 sont parties à la procédure douanière, si ces accords ne portent pas notablement
 atteinte à la concurrence.
-
-14
-
-Loi sur les douanes
-
-631.0
-
 3 Les simplifications de la procédure douanière ne sont admises que si la sécurité
 
 douanière n’est pas compromise, en particulier si le montant des droits de douane
 n’est pas diminué.
-Art. 42a12
+Art. 42a13
 
 Opérateurs économiques agréés
 
@@ -1073,6 +1082,19 @@ risation.
 3 L’administration des douanes peut effectuer des contrôles de l’exploitation com-
 
 merciale des requérants et des opérateurs économiques agréés.
+
+13
+
+Introduit par l’art. 3 de l’AF du 18 juin 2010 portant approbation et mise en œuvre de
+l’ac. entre la Suisse et la CE sur la facilitation et la sécurité douanières, en vigueur depuis
+le 1er avril 2011 (RO 2011 981; FF 2009 8091).
+
+15
+
+631.0
+
+Régime général
+
 Art. 43
 
 Trafic dans la zone frontière
@@ -1104,19 +1126,6 @@ Trafic par rail, bateau, air et poste
 1 Le Conseil fédéral règle la procédure douanière applicable au trafic par rail, par
 
 bateau, par air et par poste.
-
-12
-
-Introduit par l’art. 3 de l’AF du 18 juin 2010 portant approbation et mise en œuvre de
-l’ac. entre la Suisse et la CE sur la facilitation et la sécurité douanières, en vigueur depuis
-le 1er avril 2011 (RO 2011 981; FF 2009 8091).
-
-15
-
-631.0
-
-Régime général
-
 2 Les entreprises de transport doivent permettre à l’administration des douanes de
 
 consulter tous les documents et relevés qui peuvent être importants pour le contrôle
@@ -1141,8 +1150,14 @@ Energie électrique
 
 Le Conseil fédéral règle la procédure douanière applicable à l’énergie électrique.
 
+16
+
+Loi sur les douanes
+
 Chapitre 4
 Section 1
+
+631.0
 
 Régimes douaniers
 Régimes douaniers admis
@@ -1185,13 +1200,7 @@ le régime de l’exportation.
 
 rées pour un autre régime.
 
-16
-
-Loi sur les douanes
-
 Section 2
-
-631.0
 
 Mise en libre pratique
 
@@ -1228,6 +1237,13 @@ Art. 49
 
 nier (transit) ou entre deux localités du territoire douanier doivent être déclarées
 pour le régime du transit.
+
+17
+
+631.0
+
+Régime général
+
 2 Le régime du transit implique:
 
 a.
@@ -1255,12 +1271,6 @@ douanier sont traitées comme les marchandises mises en libre pratique. Si ces m
 et que leur identification est prouvée. La demande doit être présentée dans les
 60 jours suivant l’échéance du délai fixé pour ce régime douanier.
 
-17
-
-631.0
-
-Régime général
-
 Section 4
 
 Régime de l’entrepôt douanier
@@ -1283,6 +1293,8 @@ Procédure
 
 dans un entrepôt douanier doivent être déclarées pour le régime de l’entrepôt douanier.
 2 Le régime de l’entrepôt douanier implique:
+
+18
 
 a.
 
@@ -1308,7 +1320,11 @@ e.
 la concrétisation dans la décision de taxation des charges fixées dans
 l’autorisation;
 
+Loi sur les douanes
+
 f.
+
+631.0
 
 l’application des actes législatifs de la Confédération autres que douaniers.
 
@@ -1325,8 +1341,6 @@ Entreposeur et entrepositaire
 1 L’entreposeur est la personne qui exploite l’entrepôt douanier.
 2 L’entrepositaire est:
 
-18
-
 a.
 
 la personne qui entrepose des marchandises dans l’entrepôt douanier et qui
@@ -1336,10 +1350,6 @@ l’entrepôt douanier;
 b.
 
 la personne à qui les droits et obligations de cette personne ont été transférés.
-
-Loi sur les douanes
-
-631.0
 
 3 L’entrepositaire doit veiller à ce que les obligations découlant du placement des
 
@@ -1384,7 +1394,13 @@ l’observation des charges fixées dans l’autorisation.
 6 L’administration des douanes peut exiger que l’entreposeur fournisse une sûreté
 
 pour l’observation des obligations visées à l’al. 5.
+
+19
+
+631.0
 Art. 54
+
+Régime général
 
 Autorisation d’exploiter un entrepôt douanier ouvert
 
@@ -1413,12 +1429,6 @@ b.
 
 prévoir que les marchandises à risque soient entreposées dans des locaux
 spéciaux.
-
-19
-
-631.0
-
-Régime général
 
 Art. 55
 
@@ -1458,7 +1468,13 @@ mation sont sorties de l’entrepôt lorsqu’elles sont placées sous un autre 
 douanier. En cas de mise en libre pratique, les droits à l’importation doivent être
 acquittés.
 
+20
+
+Loi sur les douanes
+
 Section 5
+
+631.0
 
 Régime de l’admission temporaire
 
@@ -1488,12 +1504,6 @@ l’application des actes législatifs de la Confédération autres que douanier
 
 à l’exportation fixés deviennent exigibles, à moins que les marchandises aient été
 réacheminées vers le territoire douanier étranger ou réintroduites dans le territoire
-20
-
-Loi sur les douanes
-
-631.0
-
 douanier dans le délai fixé et qu’elles soient identifiées. La demande doit être présentée dans les 60 jours suivant l’échéance du délai fixé pour ce régime douanier.
 
 Section 6
@@ -1528,6 +1538,12 @@ d.
 
 l’application des actes législatifs de la Confédération autres que douaniers.
 
+21
+
+631.0
+
+Régime général
+
 4 Si le régime du perfectionnement actif n’est pas apuré, les droits à l’importation
 
 deviennent exigibles, à moins qu’il soit prouvé que les marchandises ont été exportées dans le délai fixé. La demande doit être présentée dans les 60 jours suivant
@@ -1545,12 +1561,6 @@ en vue d’un perfectionnement passif doivent être déclarées pour le régime 
 
 du perfectionnement passif doit avoir une autorisation de l’administration des douanes. L’autorisation peut être assortie de charges et prévoir notamment des restrictions quantitatives et temporelles.
 3 Le régime du perfectionnement passif implique:
-
-21
-
-631.0
-
-Régime général
 
 a.
 
@@ -1580,7 +1590,13 @@ deviennent exigibles et le droit de réimporter les marchandises assorti d’une
 les marchandises ont été introduites dans le territoire douanier dans le délai fixé. La
 demande doit être présentée dans les 60 jours suivant l’échéance du délai fixé.
 
+22
+
+Loi sur les douanes
+
 Section 8
+
+631.0
 
 Régime de l’exportation
 
@@ -1588,7 +1604,7 @@ Art. 61
 1 Les marchandises en libre pratique qui doivent être acheminées vers le territoire
 
 douanier étranger ou dans une boutique hors taxes suisse doivent être déclarées pour
-placement sous le régime de l’exportation. 13
+placement sous le régime de l’exportation. 14
 2 Le régime de l’exportation implique:
 
 a.
@@ -1614,22 +1630,8 @@ l’application des actes législatifs de la Confédération autres que douanier
 
 minées réglementairement vers le territoire douanier étranger, dans un dépôt franc
 sous douane ou dans une boutique hors taxes suisse, ou placées sous le régime du
-transit. 14
+transit. 15
 4 Si le régime de l’exportation n’est pas apuré, il peut être révoqué.
-13
-
-14
-
-22
-
-Nouvelle teneur selon le ch. I 1 de la LF du 17 déc. 2010 sur l’achat de marchandises
-dans les boutiques hors taxes des aéroports, en vigueur depuis le 1er juin 2011
-(RO 2011 1743; FF 2010 1971).
-Nouvelle teneur selon le ch. I 1 de la LF du 17 déc. 2010 sur l’achat de marchandises
-dans les boutiques hors taxes des aéroports, en vigueur depuis le 1er juin 2011
-(RO 2011 1743; FF 2010 1971).
-
-Loi sur les douanes
 
 Chapitre 5
 
@@ -1638,8 +1640,6 @@ Dépôts francs sous douane
 Art. 62
 
 Définition et but
-
-631.0
 
 1 Les dépôts francs sous douane sont des parties du territoire douanier ou des locaux
 
@@ -1661,6 +1661,24 @@ entreposées.
 
 dans un dépôt franc sous douane si, après leur sortie de l’entrepôt, elles sont exportées. Le Conseil fédéral peut prévoir l’entreposage de marchandises qui ne seront
 pas exportées.
+
+14
+
+15
+
+Nouvelle teneur selon le ch. I 1 de la LF du 17 déc. 2010 sur l’achat de marchandises
+dans les boutiques hors taxes des aéroports, en vigueur depuis le 1er juin 2011
+(RO 2011 1743; FF 2010 1971).
+Nouvelle teneur selon le ch. I 1 de la LF du 17 déc. 2010 sur l’achat de marchandises
+dans les boutiques hors taxes des aéroports, en vigueur depuis le 1er juin 2011
+(RO 2011 1743; FF 2010 1971).
+
+23
+
+631.0
+
+Régime général
+
 3 Les marchandises entreposées ne sont soumises ni aux droits à l’importation ni aux
 
 mesures de politique commerciale.
@@ -1707,12 +1725,6 @@ c.
 il est garanti que le dépôt franc sous douane est en principe ouvert à tous aux
 mêmes conditions.
 
-23
-
-631.0
-
-Régime général
-
 3 L’autorisation peut:
 
 a.
@@ -1741,7 +1753,13 @@ dédouanées à l’exportation doivent être exportées.
 3 Le Conseil fédéral fixe les conditions auxquelles les marchandises entreposées
 
 peuvent être ouvrées.
+24
+
+Loi sur les douanes
+
 Art. 66
+
+631.0
 
 Surveillance et inventaire
 
@@ -1777,10 +1795,6 @@ Les marchandises sont sorties de l’entrepôt lorsqu’elles sont placées sous
 douanier admis pour l’introduction dans le territoire douanier ou l’importation de
 telles marchandises ou lorsqu’elles sont déclarées pour le régime du transit et exportées.
 
-24
-
-Loi sur les douanes
-
 Titre 3
 Chapitre 1
 
@@ -1790,8 +1804,6 @@ Dette douanière
 Art. 68
 
 Définition
-
-631.0
 
 La dette douanière est l’obligation de payer les droits de douane fixés par l’administration des douanes.
 Art. 69
@@ -1815,6 +1827,12 @@ franchissent la frontière douanière ou sont utilisées ou remises pour d’aut
 emplois (art. 14, al. 4), ou sont écoulées hors de la période libre (art. 15) ou,
 si aucune de ces dates ne peut être établie, au moment où l’omission est
 découverte;
+
+25
+
+631.0
+
+Régime général
 
 d.
 
@@ -1850,21 +1868,10 @@ dans le trafic postal, le destinataire lorsque l’expéditeur ne prend pas expr
 
 3 Les débiteurs répondent solidairement de la dette douanière. Le recours entre eux
 
-est régi par les dispositions du code des obligations15.
+est régi par les dispositions du code des obligations16.
 4 Les personnes qui établissent professionnellement des déclarations en douane ne
 
 répondent pas solidairement:
-
-15
-
-RS 220
-
-25
-
-631.0
-
-Régime général
-
 a.
 
 si la dette douanière est payée par prélèvement sur le compte de l’importateur en procédure centralisée de décompte de l’administration des douanes
@@ -1873,7 +1880,7 @@ si la dette douanière est payée par prélèvement sur le compte de l’importa
 b.
 
 si la dette douanière résulte de la notification d’une décision de perception
-subséquente selon la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)16 et qu’aucune infraction à la législation administrative fédérale
+subséquente selon la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)17 et qu’aucune infraction à la législation administrative fédérale
 ne peut être imputée à la personne qui a établi professionnellement la déclaration en douane; dans les cas de peu de gravité, le montant de la responsabilité solidaire peut être réduit.
 
 5 La dette douanière passe aux héritiers du débiteur même si elle n’était pas encore
@@ -1889,7 +1896,19 @@ Non-perception des droits de douane
 
 L’administration des douanes peut renoncer à la perception des droits de douane si
 celle-ci entraîne des frais administratifs manifestement supérieurs aux recettes.
+16
+17
+
+26
+
+RS 220
+RS 313.0
+
+Loi sur les douanes
+
 Art. 72
+
+631.0
 
 Exigibilité et force exécutoire
 
@@ -1920,18 +1939,10 @@ compter de son exigibilité.
 2 L’intérêt n’est pas dû:
 
 a.
-16
-
-26
 
 dans les cas spéciaux prévus par le Conseil fédéral;
-RS 313.0
-
-Loi sur les douanes
 
 b.
-
-631.0
 
 tant que la dette douanière est garantie par un dépôt d’espèces.
 
@@ -1955,7 +1966,17 @@ procédure de recours.
 4 La dette douanière se prescrit dans tous les cas par quinze ans à compter de la fin
 
 de l’année civile durant laquelle elle a pris naissance. Des délais de prescription plus
-longs selon les art. 11 et 12 DPA17 sont réservés.
+longs selon les art. 11 et 12 DPA18 sont réservés.
+
+18
+
+RS 313.0
+
+27
+
+631.0
+
+Régime général
 
 Chapitre 2
 Section 1
@@ -1987,16 +2008,6 @@ Suisse ou pour se faire radier du registre suisse du commerce.
 4 Le Conseil fédéral détermine les cas dans lesquels aucune sûreté n’est exigée ou
 
 seule une partie de la créance doit être garantie.
-
-17
-
-RS 313.0
-
-27
-
-631.0
-
-Régime général
 
 Section 2
 
@@ -2034,7 +2045,13 @@ sous la garde de l’administration des douanes sont remises à la caution contr
 
 tions que le débiteur. Tout titre exécutoire qui peut être produit contre ce dernier
 déploie également ses effets à l’égard de la caution.
+28
+
+Loi sur les douanes
+
 Art. 79
+
+631.0
 
 Extinction du cautionnement
 
@@ -2052,17 +2069,7 @@ Droit applicable
 1 Le statut juridique du débiteur et de la caution envers la Confédération est régi par
 
 les dispositions de la présente loi.
-2 Au surplus, les dispositions du code des obligations18 s’appliquent.
-
-18
-
-28
-
-RS 220
-
-Loi sur les douanes
-
-631.0
+2 Au surplus, les dispositions du code des obligations19 s’appliquent.
 
 Section 3
 Décision de réquisition de sûretés et droit de gage douanier
@@ -2079,7 +2086,7 @@ sif.
 3 La décision de réquisition de sûretés est assimilée à un jugement au sens de
 
 l’art. 80 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite
-(LP)19. Elle est réputée ordonnance de séquestre au sens de l’art. 274 LP. L’opposition à l’ordonnance de séquestre est exclue.
+(LP)20. Elle est réputée ordonnance de séquestre au sens de l’art. 274 LP. L’opposition à l’ordonnance de séquestre est exclue.
 Art. 82
 
 Contenu du droit de gage douanier
@@ -2104,6 +2111,18 @@ douanier sont éteintes dans l’ordre fixé par le Conseil fédéral.
 3 Le droit de gage douanier naît avec la créance douanière qu’il garantit et prime
 
 tous les autres droits réels afférents au gage.
+19
+20
+
+RS 220
+RS 281.1
+
+29
+
+631.0
+
+Régime général
+
 Art. 83
 
 Séquestre
@@ -2124,15 +2143,6 @@ Restitution
 
 contre sûretés.
 2 Les marchandises ou les choses sont restituées sans sûreté si le propriétaire:
-19
-
-RS 281.1
-
-29
-
-631.0
-
-Régime général
 
 a.
 
@@ -2163,6 +2173,9 @@ Remise des droits de douane
 1 L’administration des douanes ne perçoit pas de droits de douane ou en rembourse
 
 tout ou partie sur demande lorsque:
+
+30
+
 a.
 
 des marchandises sous sa garde ou placées sous le régime du transit, de
@@ -2180,7 +2193,11 @@ c.
 
 du fait de circonstances particulières, la perception subséquente des montants dus représenterait pour le débiteur une charge disproportionnée;
 
+Loi sur les douanes
+
 d.
+
+631.0
 
 du fait de circonstances extraordinaires non liées à la détermination des
 droits de douane, le paiement aurait un caractère particulièrement rigoureux.
@@ -2203,15 +2220,9 @@ Réalisation du gage douanier et vente des titres
 
 a.
 
-30
-
 lorsque la créance garantie est exécutoire, et
 
-Loi sur les douanes
-
 b.
-
-631.0
 
 lorsque le délai de paiement imparti au débiteur ou à la caution est échu.
 
@@ -2232,7 +2243,7 @@ Art. 88
 
 Poursuite pour dettes
 
-1 La poursuite par voie de saisie selon l’art. 42 LP20 est introduite:
+1 La poursuite par voie de saisie selon l’art. 42 LP21 est introduite:
 
 a.
 
@@ -2254,6 +2265,16 @@ jugement au sens de l’art. 80 LP.
 
 passée en force de l’administration des douanes fait défaut.
 
+21
+
+RS 281.1
+
+31
+
+631.0
+
+Régime général
+
 Chapitre 5
 
 Emoluments
@@ -2274,17 +2295,6 @@ ses prestations de service, notamment la mise à disposition de son infrastructu
 officiels accomplis par l’administration des douanes en application de la législation
 douanière.
 3 Il fixe le montant des émoluments.
-
-20
-
-RS 281.1
-
-31
-
-631.0
-
-Régime général
-
 4 Les dispositions des art. 68 à 88 concernant la perception, la garantie, la perception
 
 subséquente et la force exécutoire s’appliquent par analogie aux émoluments.
@@ -2317,9 +2327,15 @@ Administration des douanes
 des directions d’arrondissement et des bureaux de douane.
 2 Le Corps des gardes-frontière est une formation armée et portant l’uniforme.
 
+32
+
+Loi sur les douanes
+
 Art. 92
 
-Mesures internationales21
+631.0
+
+Mesures internationales22
 
 1 L’administration des douanes peut participer à des missions à l’étranger dans le
 
@@ -2329,31 +2345,11 @@ cadre de mesures internationales.
 volontaire.
 3 L’administration des douanes peut mettre du matériel de surveillance des frontières
 
-à la disposition d’Etats étrangers dans le cadre de mesures internationales.22
-
-21
-
-22
-
-32
-
-Nouvelle teneur selon l’art. 3 de l’AF du 3 oct. 2008 portant approbation et mise en
-œuvre des échanges de notes entre la Suisse et la CE concernant la reprise du règlement
-FRONTEX et du règlement RABIT, en vigueur depuis le 1er oct. 2009 (RO 2009 4583;
-FF 2008 1305).
-Introduit par l’art. 3 de l’AF du 3 oct. 2008 portant approbation et mise en œuvre des
-échanges de notes entre la Suisse et la CE concernant la reprise du règlement FRONTEX
-et du règlement RABIT, en vigueur depuis le 1er oct. 2009 (RO 2009 4583;
-FF 2008 1305).
-
-Loi sur les douanes
-
-631.0
-
+à la disposition d’Etats étrangers dans le cadre de mesures internationales.23
 4 Le
 
 Conseil fédéral peut conclure des traités internationaux de coopération sur
-l’engagement du personnel de l’administration des douanes au sein de l’Agence européenne pour la gestion de la coopération opérationnelle aux frontières extérieures.23
+l’engagement du personnel de l’administration des douanes au sein de l’Agence européenne pour la gestion de la coopération opérationnelle aux frontières extérieures.24
 
 Art. 93
 
@@ -2382,10 +2378,32 @@ Tâches non douanières
 des douanes participe à l’exécution d’actes législatifs de la
 Confédération autres que douaniers si ces actes le prévoient.
 
-1bis Elle soutient la lutte contre le blanchiment d’argent et le financement du terrorisme dans le cadre de ses tâches.24
+1bis Elle soutient la lutte contre le blanchiment d’argent et le financement du terrorisme dans le cadre de ses tâches.25
 2 Elle déduit ses frais de perception du produit brut des redevances à affectation
 
 spéciale.
+
+22
+23
+24
+25
+
+Nouvelle teneur selon l’art. 3 de l’AF du 3 oct. 2008 (Règlements FRONTEX et RABIT),
+en vigueur depuis le 1er oct. 2009 (RO 2009 4583; FF 2008 1305).
+Introduit par l’art. 3 de l’AF du 3 oct. 2008 (Règlements FRONTEX et RABIT), en
+vigueur depuis le 1er oct. 2009 (RO 2009 4583; FF 2008 1305).
+Introduit par l’art. 3 de l’AF du 3 oct. 2008 (Règlements FRONTEX et RABIT), en
+vigueur depuis le 1er oct. 2009 (RO 2009 4583; FF 2008 1305).
+Introduit par le ch. I 5 de la LF du 3 oct. 2008 sur la mise en œuvre des recommandations
+révisées du Groupe d’action financière, en vigueur depuis le 1er fév. 2009
+(RO 2009 361; FF 2007 5919).
+
+33
+
+631.0
+
+Régime général
+
 Art. 96
 
 Tâches de police de sécurité
@@ -2403,25 +2421,6 @@ Transfert de tâches de police cantonales dans l’espace frontalier
 1 Le département peut confier à l’administration des douanes l’exécution de tâches
 
 de police dans l’espace frontalier si un canton frontalier le demande.
-
-23
-
-24
-
-Introduit par l’art. 3 de l’AF du 3 oct. 2008 portant approbation et mise en œuvre des
-échanges de notes entre la Suisse et la CE concernant la reprise du règlement FRONTEX
-et du règlement RABIT, en vigueur depuis le 1er oct. 2009 (RO 2009 4583;
-FF 2008 1305).
-Introduit par le ch. I 5 de la LF du 3 oct. 2008 sur la mise en œuvre des recommandations
-révisées du Groupe d’action financière, en vigueur depuis le 1er fév. 2009
-(RO 2009 361; FF 2007 5919).
-
-33
-
-631.0
-
-Régime général
-
 2 Il conclut avec l’autorité cantonale un accord réglant les tâches et la prise en char-
 
 ge des frais.
@@ -2454,6 +2453,9 @@ Compétences générales
 de la circulation des personnes et des marchandises traversant la frontière douanière
 et pour contribuer à la sécurité intérieure du pays et à la protection de la population,
 l’administration des douanes peut notamment:
+
+34
+
 a.
 
 contrôler la circulation des personnes, en particulier:
@@ -2477,31 +2479,17 @@ e.
 
 surveiller l’espace frontalier.
 
-1bis Dans la mesure où la présente loi ne contient pas de dispositions sur l’usage de la
+Loi sur les douanes
 
-contrainte et de mesures policières, la loi du 20 mars 2008 sur l’usage de la contrainte25 est applicable.26
+631.0
+
+1bis Dans la mesure où la présente loi ne contient pas de dispositions sur l’usage de la
+contrainte et de mesures policières, la loi du 20 mars 2008 sur l’usage de la contrainte26 est applicable.27
 2 L’administration des douanes désigne le personnel autorisé à faire usage de la
 
 contrainte et de mesures policières et à exercer les compétences prévues aux art. 101
-à 105.27
-
-25
-26
-27
-
-34
-
-RS 364
-Introduit par le ch. 5 de l’annexe à la loi du 20 mars 2008 sur l’usage de la contrainte,
-en vigueur depuis le 1er janv. 2009 (RO 2008 5463; FF 2006 2429).
-Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 20 mars 2008 sur l’usage de la
-contrainte, en vigueur depuis le 1er janv. 2009 (RO 2008 5463; FF 2006 2429)
-
-Loi sur les douanes
-
+à 105.28
 Art. 101
-
-631.0
 
 Interrogatoire et palpation
 
@@ -2557,6 +2545,22 @@ si un autre acte législatif prévoit l’établissement de l’identité de per
 
 2 Le Conseil fédéral détermine les données biométriques pouvant être relevées.
 
+26
+27
+28
+
+RS 364
+Introduit par le ch. 5 de l’annexe à la loi du 20 mars 2008 sur l’usage de la contrainte,
+en vigueur depuis le 1er janv. 2009 (RO 2008 5463; FF 2006 2429).
+Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 20 mars 2008 sur l’usage de la
+contrainte, en vigueur depuis le 1er janv. 2009 (RO 2008 5463; FF 2006 2429)
+
+35
+
+631.0
+
+Régime général
+
 Art. 104
 
 Préservation des moyens de preuve et séquestre provisoire
@@ -2577,15 +2581,9 @@ Conduite au poste de douane et arrestation provisoire
 
 le des personnes soupçonnées d’avoir commis ou de s’apprêter à commettre une
 infraction grave. Elle peut les dénoncer à l’autorité compétente.
-35
-
-631.0
-
-Régime général
-
 2 S’il y a péril en la demeure ou en cas de résistance, elle peut arrêter provisoirement
 
-la personne conduite au poste selon l’art. 19 DPA28.
+la personne conduite au poste selon l’art. 19 DPA29.
 3 Elle conduit immédiatement la personne arrêtée provisoirement à l’autorité compé-
 
 tente.
@@ -2595,7 +2593,7 @@ Port et usage de l’arme
 
 1 Le personnel du Corps des gardes-frontière peut faire usage d’armes au sens de
 
-l’art. 4, al. 1, de la loi du 20 juin 1997 sur les armes29 ou d’autres moyens d’autodéfense ou de contrainte nécessaires à l’exécution de son mandat:
+l’art. 4, al. 1, de la loi du 20 juin 1997 sur les armes30 ou d’autres moyens d’autodéfense ou de contrainte nécessaires à l’exécution de son mandat:
 a.
 
 en cas de légitime défense;
@@ -2631,10 +2629,23 @@ sitionner des biens-fonds, aux fins de contrôle.
 2 Il peut également perquisitionner, aux fins de contrôle, des fonds clos et des cons-
 
 tructions contigus à la rive d’une eau frontière, hormis les logements.
-3 Les conditions prévues à l’art. 48 DPA30 s’appliquent à la perquisition dans des
 
+29
+30
+
+36
+
+RS 313.0
+RS 514.54
+
+Loi sur les douanes
+
+631.0
+
+3 Les conditions prévues à l’art. 48 DPA31 s’appliquent à la perquisition dans des
 logements et autres locaux ainsi que sur des fonds clos attenant à une maison ou
 dans des constructions.
+
 Art. 108
 
 Utilisation d’appareils de prises de vue, de relevé et d’autres
@@ -2643,13 +2654,6 @@ appareils de surveillance
 1 L’administration des douanes peut utiliser des appareils automatiques de prise de
 
 vue et de relevé, ainsi que d’autres appareils de surveillance:
-
-28
-29
-30
-
-36
-
 a.
 
 pour déceler à temps le franchissement illégal de la frontière ou des risques
@@ -2659,14 +2663,6 @@ b.
 
 notamment pour des recherches ainsi que pour la surveillance des dépôts
 francs sous douane et des locaux où sont gardées des valeurs ou des personnes conduites au poste de douane ou arrêtées provisoirement.
-
-RS 313.0
-RS 514.54
-RS 313.0
-
-Loi sur les douanes
-
-631.0
 
 2 Le Conseil fédéral règle les modalités.
 
@@ -2698,6 +2694,8 @@ données sensibles et des profils de la personnalité, lorsque cela est nécessa
 l’exécution des actes législatifs qu’elle doit appliquer.
 2 Elle peut gérer des systèmes d’information notamment pour:
 
+31
+
 a.
 
 fixer et percevoir des redevances;
@@ -2717,6 +2715,14 @@ traiter des demandes d’assistance administrative et d’entraide judiciaire;
 e.
 
 établir des statistiques;
+
+RS 313.0
+
+37
+
+631.0
+
+Régime général
 
 f.
 
@@ -2758,12 +2764,6 @@ f.
 
 l’archivage et la destruction des données.
 
-37
-
-631.0
-
-Régime général
-
 Art. 111
 
 Autres systèmes d’information
@@ -2789,6 +2789,9 @@ public (autorités suisses), lorsque cela est nécessaire à l’exécution des 
 2 Peuvent en particulier être communiquées les données et connexions de données
 
 suivantes, y compris des données sensibles et des profils de la personnalité:
+
+38
+
 a.
 
 indications sur l’identité de personnes;
@@ -2807,6 +2810,10 @@ d.
 
 indications sur l’introduction dans le territoire douanier, l’importation et
 l’exportation de marchandises;
+
+Loi sur les douanes
+
+631.0
 
 e.
 
@@ -2830,9 +2837,6 @@ données exclusivement dans le sens de la tâche qui a été confiée.
 
 données suivantes aux autorités mentionnées ci-après si elles sont nécessaires à
 l’exécution des actes législatifs que ces autorités doivent appliquer:
-
-38
-
 a.
 
 données des déclarations en douane, aux autorités suisses;
@@ -2842,11 +2846,7 @@ b.
 données des systèmes d’information de l’administration des douanes, aux
 divers services de cette dernière;
 
-Loi sur les douanes
-
 c.
-
-631.0
 
 données des systèmes d’information du Corps des gardes-frontière, aux
 autorités de police compétentes.
@@ -2859,7 +2859,7 @@ peuvent être communiquées et les buts dans lesquels elles peuvent l’être.
 données communiquées doivent être utilisées exclusivement de manière
 conforme au but assigné. Elles ne doivent pas être transmises à des tiers sans
 l’assentiment de l’administration des douanes. L’art. 6, al. 1, de la loi fédérale du
-19 juin 1992 sur la protection des données31 est réservé.
+19 juin 1992 sur la protection des données32 est réservé.
 
 Art. 113
 
@@ -2885,6 +2885,17 @@ tance administrative et se soutiennent mutuellement dans l’exécution de leurs
 
 compris des données sensibles et des profils de la personnalité, qui sont nécessaires
 à l’exécution des actes législatifs qu’elle doit appliquer.
+
+32
+
+RS 235.1
+
+39
+
+631.0
+
+Régime général
+
 Art. 115
 
 Assistance administrative internationale
@@ -2906,21 +2917,12 @@ elles sont soumises à un secret professionnel légal.
 4 Si le droit de refuser de témoigner est exercé, l’administration des douanes rend
 
 une décision sur l’obligation de coopérer et de produire des données et des documents.
-31
-
-RS 235.1
-
-39
-
-631.0
-
-Régime général
 
 Titre 7
 
 Voies de droit
 
-Art. 11632
+Art. 11633
 1 Les décisions des bureaux de douane peuvent faire l’objet d’un recours auprès des
 directions d’arrondissement.
 1bis Les décisions de première instance des directions d’arrondissement peuvent faire
@@ -2943,6 +2945,11 @@ Art. 117
 Infractions douanières
 
 Sont réputés infractions douanières:
+
+33
+
+40
+
 a.
 
 la soustraction douanière;
@@ -2950,6 +2957,11 @@ la soustraction douanière;
 b.
 
 la mise en péril douanière;
+
+Nouvelle teneur selon l’art. 50 de la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral (RO 2006 2197 1069; FF 2001 4000).
+
+Loi sur les douanes
 
 c.
 
@@ -2965,6 +2977,8 @@ le détournement du gage douanier.
 
 Art. 118
 
+631.0
+
 Soustraction douanière
 
 1 Est puni d’une amende pouvant atteindre le quintuple du montant des droits de
@@ -2979,24 +2993,11 @@ b.
 
 se procure ou procure à un tiers un avantage douanier illicite.
 
-2 L’art. 14 DPA33 est réservé.
+2 L’art. 14 DPA34 est réservé.
 3 En cas de circonstances aggravantes, le montant maximal de l’amende est augmen-
 
 té de moitié. Une peine privative de liberté d’un an au plus peut également être
 prononcée.
-32
-33
-
-40
-
-Nouvelle teneur selon l’art. 50 de la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral (RO 2006 2197 1069; FF 2001 4000).
-RS 313.0
-
-Loi sur les douanes
-
-631.0
-
 4 Si le montant des droits de douane soustrait ne peut être déterminé exactement, il
 
 est estimé dans le cadre de la procédure administrative.
@@ -3035,6 +3036,17 @@ b.
 se procure ou procure abusivement une autorisation à un tiers.
 
 2 Les dispositions pénales d’autres actes législatifs sont réservées.
+
+34
+
+RS 313.0
+
+41
+
+631.0
+
+Régime général
+
 3 En cas de circonstances aggravantes, le montant maximal de l’amende est augmen-
 
 té de moitié. Une peine privative de liberté d’un an au plus peut également être
@@ -3056,13 +3068,6 @@ dissimule, écoule, aide à écouler ou met en circulation des marchandises pass
 de droits de douane ou prohibées qu’il sait ou dont il doit présumer qu’elles font
 l’objet d’une soustraction ou qu’elles ont été introduites dans le territoire douanier
 ou importées en violation d’une interdiction ou d’une restriction.
-
-41
-
-631.0
-
-Régime général
-
 Art. 122
 
 Détournement du gage douanier
@@ -3093,6 +3098,9 @@ Art. 124
 Circonstances aggravantes
 
 Sont réputés circonstances aggravantes:
+
+42
+
 a.
 
 le fait d’embaucher une ou plusieurs personnes pour commettre une infraction douanière;
@@ -3101,41 +3109,32 @@ b.
 
 le fait de commettre des infractions douanières par métier ou par habitude.
 
+Loi sur les douanes
+
 Art. 125
+
+631.0
 
 Infractions commises dans une entreprise
 
 Si l’amende prévisible ne dépasse pas 100 000 francs et que l’enquête portant sur
-des personnes punissables en vertu de l’art. 6 DPA34 implique des mesures
+des personnes punissables en vertu de l’art. 6 DPA35 implique des mesures
 d’instruction hors de proportion avec la peine encourue, l’autorité peut renoncer à
 poursuivre ces personnes et condamner l’entreprise (art. 7 DPA) au paiement de
 l’amende.
 Art. 126
 
-Concours35
+Concours36
 
 1 Si une infraction constitue à la fois une soustraction ou une mise en péril et un
+
 trafic prohibé, la peine encourue est celle qui est prévue pour l’infraction la plus
 grave; elle peut être augmentée de façon appropriée.
 2 Si une infraction constitue à la fois une infraction douanière et une infraction dont
 
 la poursuite incombe à l’administration des douanes, la peine encourue est celle qui
 est prévue pour l’infraction la plus grave; elle peut être augmentée de façon appropriée.
-
-34
-35
-
-42
-
-RS 313.0
-Nouvelle teneur selon l’art. 44 de la LF du 6 oct. 2006 sur l’imposition de la bière,
-en vigueur depuis le 1er juillet 2007 (RO 2007 2895; FF 2005 5321).
-
-Loi sur les douanes
-
 Art. 127
-
-631.0
 
 Inobservation des prescriptions d’ordre
 
@@ -3160,19 +3159,36 @@ amende pouvant atteindre 2000 francs. La menace de la peine prévue au présent
 article n’est pas nécessaire.
 3 Le renvoi devant le juge de l’auteur d’une infraction à l’art. 285 ou 286 du code
 
-pénal36 est réservé.
+pénal37 est réservé.
 Art. 128
 
 Poursuite pénale
 
 1 Les infractions sont poursuivies et jugées conformément à la présente loi et à la
 
-DPA37.
+DPA38.
 2 L’autorité compétente pour poursuivre et juger est l’administration des douanes.
+
+35
+36
+37
+38
+
+RS 313.0
+Nouvelle teneur selon l’art. 44 de la LF du 6 oct. 2006 sur l’imposition de la bière,
+en vigueur depuis le 1er juillet 2007 (RO 2007 2895; FF 2005 5321).
+RS 311.0
+RS 313.0
+
+43
+
+631.0
+
+Régime général
 
 Art. 129
 Prescription de l’action pénale
-La prescription de l’action pénale fixée à l’art. 11, al. 2, DPA38 s’applique à toutes
+La prescription de l’action pénale fixée à l’art. 11, al. 2, DPA39 s’applique à toutes
 les infractions douanières.
 
 Titre 9
@@ -3184,35 +3200,21 @@ Exécution
 Le Conseil fédéral exécute la présente loi.
 Art. 131
 Abrogation et modification du droit en vigueur
-1 La loi fédérale du 1er octobre 1925 sur les douanes39 est abrogée.
+1 La loi fédérale du 1er octobre 1925 sur les douanes40 est abrogée.
 2 La modification du droit en vigueur est réglée en annexe.
-
-36
-37
-38
-39
-
-RS 311.0
-RS 313.0
-RS 313.0
-[RS 6 469; RO 1956 635, 1959 1397 art. 11 ch. III, 1973 644, 1974 1857 annexe ch. 7,
-1980 1793 ch. I 1, 1992 1670 ch. III, 1994 1634 ch. I 3, 1995 1816, 1996 3371 annexe 2
-ch. 2, 1997 2465 appendice ch. 13, 2000 1300 art. 92 1891 ch. VI 6, 2002 248 ch. I 1
-art. 41, 2004 4763 annexe ch. II 1, 2006 2197 annexe ch. 50]
-
-43
-
-631.0
-
-Régime général
-
 Art. 132
+
 Dispositions transitoires
+
 1 Les procédures douanières en suspens lors de l’entrée en vigueur de la présente loi
+
 sont liquidées selon l’ancien droit dans le délai imparti par celui-ci.
-2 Les autorisations et les accords en vigueur lors de l’entrée en vigueur de la présente loi restent valables deux ans au plus.
+2 Les autorisations et les accords en vigueur lors de l’entrée en vigueur de la présen-
+
+te loi restent valables deux ans au plus.
 3 Les entrepôts douaniers au sens des art. 42 et 46a de la loi fédérale du 1er octobre
-1925 sur les douanes40 peuvent être exploités selon l’ancien droit pendant deux ans
+
+1925 sur les douanes41 peuvent être exploités selon l’ancien droit pendant deux ans
 au plus à compter de l’entrée en vigueur de la présente loi.
 4 Les cautionnements douaniers en cours lors de l’entrée en vigueur de la présente
 loi restent valables; le nouveau droit leur est applicable.
@@ -3227,39 +3229,48 @@ douanes.
 7 Lorsqu’aucun intérêt prépondérant de l’économie indigène ne s’y oppose, l’administration des douanes accorde jusqu’à la fin de 2011 la réduction ou l’exonération
 des droits de douane pour les produits agricoles et les produits agricoles de base
 exportés temporairement.
+39
+40
+
+41
+
+44
+
+RS 313.0
+[RS 6 469; RO 1956 635, 1959 1397 art. 11 ch. III, 1973 644, 1974 1857 annexe ch. 7,
+1980 1793 ch. I 1, 1992 1670 ch. III, 1994 1634 ch. I 3, 1995 1816, 1996 3371 annexe 2
+ch. 2, 1997 2465 appendice ch. 13, 2000 1300 art. 92 1891 ch. VI 6, 2002 248 ch. I 1
+art. 41, 2004 4763 annexe ch. II 1, 2006 2197 annexe ch. 50]
+[RS 6 469; RO 1973 644, 1995 1816, 1996 3371 annexe 2 ch. 2]
+
+Loi sur les douanes
+
+631.0
 
 Art. 133
 Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-Date de l’entrée en vigueur: 1er mai 200741
-
-40
-41
-
-44
-
-[RS 6 469; RO 1973 644, 1995 1816, 1996 3371 annexe 2 ch. 2]
-ACF du 4 avril 2007
-
-Loi sur les douanes
-
-631.0
-Annexe
-(art.131, al. 2)
-
-Modification du droit en vigueur
-Les lois mentionnées ci-après sont modifiées comme suit:
-...42
+Date de l’entrée en vigueur: 1er mai 200742
 
 42
 
-Les modifications peuvent être consultées au RO 2007 1411.
+ACF du 4 avril 2007
 
 45
 
 631.0
 
+Régime général
+
+Annexe
+(art.131, al. 2)
+
+Modification du droit en vigueur
+...43
+
+43
+
 46
 
-Régime général
+Les mod. peuvent être consultées au RO 2007 1411.
