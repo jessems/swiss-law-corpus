@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/734"
 title: "Ordonnance du 4 novembre 2009 sur les activités déterminantes pour la sécurité dans le domaine ferroviaire (OASF)"
 short: "OASF"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/734/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-734-20100101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/734/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-734-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dans le domaine ferroviaire
 742.141.2
 
 (OASF)
-du 4 novembre 2009 (Etat le 1er janvier 2010)
+du 4 novembre 2009 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 16, al. 5, 17, al. 2, 80, 85, 86a, let. e, et 97 de la loi fédérale
@@ -526,25 +526,15 @@ b.
 après que la personne contrôlée s’est rincé la bouche, conformément aux
 indications éventuelles du fabricant de l’appareil.
 
-2 Les contrôles doivent être effectués au moyen d’éthylomètres qui:
+2 Les instruments utilisés pour contrôler le taux d’alcool au moyen de l’éthylomètre
 
-a.
+sont régis par l’ordonnance du 28 mars 2007 sur le contrôle de la circulation routière3, l’ordonnance du 15 février 2006 sur les instruments de mesure4 et les prescriptions d’exécution du Département fédéral de justice et police relatives à ces
+ordonnances.5
+3 L’OFT
 
-permettent des mesures dans une fourchette correspondant à une alcoolémie
-de 0,10 à 3,00 pour mille;
+règle la manipulation des instruments utilisés pour contrôler le taux
+d’alcool au moyen de l’éthylomètre. 6
 
-b.
-
-permettent des mesures d’une précision de 0,05 pour mille dans une fourchette correspondant à une alcoolémie de 0,02 à 1,00 pour mille, et
-
-c.
-
-convertissent le taux d’alcool mesuré dans l’haleine (mg/l) avec un facteur
-de 2000 en alcoolémie (g/kg).
-
-3 L’OFT règle dans une directive les exigences relatives aux appareils utilisés pour
-
-contrôler le taux d’alcool au moyen de l’éthylomètre et à leur manipulation.
 4 Il y a lieu d’effectuer deux mesures. Si elles divergent de plus de 0,10 pour mille, il
 
 convient de procéder à deux nouvelles mesures. Si la différence dépasse de nouveau
@@ -554,6 +544,17 @@ d’ordonner une analyse de sang.
 
 mesures correspond à une alcoolémie de 0,10 pour mille ou plus, mais de moins de
 0,50 pour mille, et si la personne concernée reconnaît cette valeur par sa signature.
+3
+4
+5
+6
+
+RS 741.013
+RS 941.210
+Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janvier
+2012 (RO 2011 2357).
+Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janvier
+2012 (RO 2011 2357).
 
 7
 
@@ -759,7 +760,7 @@ l’attestation ou ne remplit pas les conditions fixées à l’art. 8.
 2 Il empêche aussi l’exercice d’une activité déterminante pour la sécurité lorsqu’une
 
 grave infraction aux prescriptions sur la durée du travail et du repos figurant aux
-art. 4 à 11 de la loi du 8 octobre 1971 sur la durée du travail3 est constatée.
+art. 4 à 11 de la loi du 8 octobre 1971 sur la durée du travail7 est constatée.
 Art. 27
 
 Confiscation du permis d’élève conducteur ou du permis de conduire
@@ -769,7 +770,7 @@ et de l’attestation
 conduire et l’attestation (documents d’admission) sur-le-champ lorsqu’une personne,
 lors de l’exercice de son activité:
 
-3
+7
 
 10
 
