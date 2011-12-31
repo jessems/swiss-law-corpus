@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.051.1"
 title: "RÈGLEMENT d'application de la loi du 2 décembre 2003 sur l'action sociale vaudoise"
 lang: "fr"
-version: "2008-02-01"
-source: "https://www.lexfind.ch/tolv/122955/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/122966/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22130"
 format: "pdf"
 ---
 
-Adopté le 26.10.2005, entrée en vigueur le 01.01.2006 - Etat au 01.02.2008 (en vigueur)
+Adopté le 26.10.2005, entrée en vigueur le 01.01.2006 - Etat au 01.01.2012 (en vigueur)
 
 RÈGLEMENT
 d'application de la loi du 2 décembre 2003 sur l'action sociale vaudoise
@@ -201,11 +201,11 @@ SECTION III
 
 REVENU D'INSERTION
 
-Art. 17 2, 3
+Art. 17 2, 3, 5
 1
 
 Le RI est accordé sur demande signée par chaque membre majeur du ménage (conjoint, partenaire enregistré, personne
-menant de fait une vie de couple ci-après le concubin, et enfants encore à charge) ou son représentant légal.
+menant de fait une vie de couple ci-après le concubin) ou son représentant légal.
 2
 
 La demande est remise à l'autorité d'application compétente. Elle est accompagnée de toutes pièces utiles concernant
@@ -221,19 +221,18 @@ notamment les montants alloués pour le paiement du loyer.
 Le département définit par voie de directives les obligations de vérification incombant aux autorités d'application.
 
 Art. 18
-Limites de fortune (Art. 32 LASV) 2
+Limites de fortune (Art. 32 LASV) 2, 5
 1
 Le RI peut être accordé lorsque le patrimoine du requérant, de son conjoint, de son partenaire enregistré ou concubin
 comprend des actifs n'excédant pas les limites de fortune prévues par la Conférence suisse des institutions d'action sociale
 (CSIAS), savoir :
-– Fr. 4'000.- pour une personne seule
-– Fr. 8'000.- pour un couple marié ou concubins.
+– Fr. 4'000.-- pour une personne seule ;
+– Fr. 8'000.-- pour un couple marié ou concubins.
 2
-
-Ces limites sont augmentées de Fr. 2'000.-- par enfant à charge, mais ne peuvent pas dépasser Fr. 10'000.-- par famille.
-
+Ces limites sont augmentées de Fr. 2'000.-- par enfant mineur à charge, mais ne peuvent pas dépasser Fr. 10'000.-- par
+famille.
 Art. 19
-Fortune (Art. 32 LASV)
+Fortune (Art. 32 LASV) 4, 5
 1
 Sont notamment considérés comme fortune :
 a.
@@ -247,6 +246,10 @@ bancaires ou postaux ;
 c. les assurances-vie et vieillesse pour leur valeur de rachat.
 2
 Les immeubles grevés d'un usufruit ne sont pas considérés comme fortune ni pour le nu-propriétaire ni pour l'usufruitier.
+3
+
+A l'exception des dettes hypothécaires, les dettes ne sont pas déduites des éléments de fortune.
+
 Art. 20
 Biens immobiliers (Art. 37 LASV) 2
 1
@@ -283,28 +286,44 @@ revenus peut être considérée comme passagère.
 
 Le RI alloué ne prend pas en compte les frais de fonctionnement liés à l'entreprise.
 
+850.051.1
+
+R.d'applic.LASV
+
 Art. 22
-Prestations financières (Art. 31 LASV) 3
+Prestations financières (Art. 31 et 33 LASV) 3, 4, 5
 1
 Un barème des normes fixant les montants maximums pouvant être alloués aux bénéficiaires du RI est annexé au présent
 règlement. Ce barème comprend les postes suivants :
 a.
+b.
 
 le forfait pour l'entretien et l'intégration sociale adapté à la taille du ménage ;
+un supplément de Fr. 200.-- par personne dès la 3ème personne au-dessus de 16 ans dans le ménage (conjoints,
+partenaires enregistrés, concubins et leurs enfants mineurs à charge) ;
+c. les frais de logement plafonnés, charges en sus.
+2
+Peuvent en outre être alloués conformément à l'article 33 LASV :
+a.
+b.
+c.
 
-850.051.1
+les frais médicaux de base lorsque, exceptionnellement, le bénéficiaire n'est pas couvert par l'assurance-maladie
+obligatoire selon la LAMal A;
+les franchises et participations aux soins médicaux ;
+les frais dentaires.
+
+Art. 22a
+Frais de loyer 5
+1
+Lorsque le taux de vacance cantonal est inférieur à 1%, le département en charge de l'action sociale peut fixer un taux de
+majoration des frais de loyer d'au maximum 20%.
 2
 
-R.d'applic.LASV
-
-b. les frais de logement plafonnés, charges en sus.
-Peuvent en outre être alloués :
-a. les frais médicaux de base lorsque, exceptionnellement, le bénéficiaire n'est pas couvert par l'assurance-maladie
-obligatoire selon la LAMal A;
-b. les franchises et participations aux soins médicaux.
-
+Lorsque les frais de loyer dépassent le barème, taux de majoration compris, le loyer effectif est pris en charge au plus tard
+jusqu'à l'échéance du bail ou jusqu'à une année dès l'octroi du RI si le bail est conclu pour plus d'une année.
 Art. 23
-Frais particuliers (Art. 33 LASV)
+Frais particuliers (Art. 33 LASV) 5
 1
 Outre la prestation financière couvrant les besoins fondamentaux du ménage, le RI peut encore comprendre des frais
 particuliers versés en raison de problèmes spécifiques en rapport avec l'état de santé, la situation économique ou familiale
@@ -314,12 +333,12 @@ du bénéficiaire.
 Le département fixe par voie de directive la liste de ces frais particuliers et les limites dans lesquelles ils sont alloués par
 les autorités d'application.
 Art. 24
-Aide financière exceptionnelle (Art. 7, lettre l LASV)
+Aide financière exceptionnelle (Art. 7, lettre l LASV) 5
 1
-Des prestations ne figurant pas dans la liste des frais particuliers établie par le département ou dont le montant dépasse les
-limites fixées peuvent être en outre allouées à titre exceptionnel lorsque le requérant fait valoir un besoin particulier et
-impérieux en rapport avec son état de santé, sa situation économique ou familiale. Dans tous les cas, l'autorité d'application
-requiert l'accord du SPAS avant d'octroyer de telles prestations.
+Des prestations ne figurant pas à l'article 22, alinéa 2, ou dont le montant dépasse les limites fixées par le département
+peuvent être en outre allouées à titre exceptionnel lorsque le requérant fait valoir un besoin particulier et impérieux en
+rapport avec son état de santé, sa situation économique ou familiale. Dans tous les cas, l'autorité d'application requiert
+l'accord du SPAS avant d'octroyer de telles prestations.
 Art. 25
 Franchise (Art. 31 LASV) 2
 1
@@ -334,11 +353,11 @@ membres travaillent ou pour une famille monoparentale avec plus d'un enfant.
 Pour une famille monoparentale avec plus d'un enfant, le revenu provenant d'une activité lucrative qui dépasse Fr. 400.-est pris en compte intégralement pour le calcul de la franchise, jusqu'à concurrence de la limite maximale fixée au second
 alinéa de cet article.
 Art. 26
-Ressources (Art. 31 LASV) 2, 3
+Ressources (Art. 31 LASV) 2, 3, 4, 5
 1
 Après déduction de la franchise, le solde des ressources du requérant, de son conjoint, de son partenaire enregistré ou
-concubin faisant ménage commun avec lui et de ses enfants à charge est porté en déduction du montant alloué au titre du
-RI.
+concubin faisant ménage commun avec lui et de ses enfants mineurs à charge est porté en déduction du montant alloué au
+titre du RI.
 2
 
 Ces ressources comprennent notamment :
@@ -351,24 +370,30 @@ f.
 g.
 h.
 i.
+j.
 
 les revenus nets provenant d'une activité professionnelle du requérant, de son conjoint, de son partenaire
 enregistré ou concubin ;
-les revenus nets des enfants mineurs ou majeurs en formation après déduction d'un montant forfaitaire de
-Fr. 500.-- et d'un supplément pour d'éventuels frais d'écolage, par enfant et par mois ;
+les revenus nets des enfants mineurs en formation après déduction d'un montant forfaitaire de Fr. 500.-- et d'un
+supplément pour d'éventuels frais d'écolage, par enfant et par mois ;
 les revenus nets des enfants mineurs ne suivant pas de formation jusqu'à concurrence des frais qu'ils
 occasionnent et inscrits dans le budget d'aide du ménage ;
 le produit de la fortune mobilière et immobilière ;
-les allocations de maternité pour la part qui excède Fr. 200.-- ;
+les allocations de maternité pour la part qui excède Fr. 250.-- ;
 la part des allocations en faveur des familles s'occupant d'un mineur handicapé à domicile (AMINH) destinée à
 compenser partiellement le manque à gagner des parents ;
-les bourses d'études ou d'apprentissage pour la part qui couvre l'entretien du bénéficiaire ;
+les bourses d'études ou d'apprentissage des enfants mineurs pour la part qui couvre l'entretien du bénéficiaire ;
 les rentes, pensions, suppléments pour soins intenses au sens de l'article 42 ter alinéa 3 LAI Aet autres
 prestations périodiques ;
 les sommes reçues en vertu d'une obligation d'entretien du droit de la famille, y compris les avances faites par
-le Bureau de recouvrement et d'avances de pensions alimentaires (BRAPA).
+le Bureau de recouvrement et d'avances de pensions alimentaires (BRAPA) ;
+les allocations familiales.
 
-Art. 27 3
+850.051.1
+
+Aide sociale
+
+Art. 27 3, 5
 1
 
 Ne font pas partie des ressources soumises à déduction :
@@ -379,27 +404,23 @@ d.
 
 l'allocation de naissance ;
 l'allocation pour impotence à l'exclusion du supplément pour soins intenses ;
-les prestations ponctuelles provenant de personnes et d'institutions privées ayant manifestement le caractère
-d'assistance ;
+les dons des proches et les prestations ponctuelles provenant de personnes et d'institutions privées ayant
+manifestement le caractère d'assistance ainsi que les gains de loterie, jusqu'à concurrence d'un montant de
+Fr. 1'200.-- par année civile ;
 les rentes et les allocations familiales pour les enfants domiciliés à l'étranger pour autant qu'elles soient
 effectivement affectées à leur entretien.
 
 Art. 28
-Contribution 3
+Contribution 3, 4, 5
 1
 Lorsqu'un ménage bénéficiant du RI vit avec une ou plusieurs personnes non à charge, la prestation financière du RI est
 réduite en tenant compte d'une contribution de cette ou de ces personnes aux frais.
-
-Aide sociale
-
-850.051.1
-
 2
 
 Si le ménage élargi forme une communauté économique de type familial finançant les fonctions ménagères
 conventionnelles (gîte, couvert, lessive, entretien, télécommunications, etc.), la contribution consiste en un partage
-proportionnel des frais de logement et en une fraction du forfait selon le nombre total de personnes majeures et mineures
-dans le ménage.
+proportionnel des frais de logement et en une fraction du forfait entretien selon le nombre total de personnes majeures et
+mineures dans le ménage. Le supplément prévu à l'article 22 est accordé au ménage bénéficiaire du RI.
 3
 
 Si le ménage élargi ne forme pas une communauté de type familial, la contribution se limite au partage proportionnel des
@@ -450,9 +471,11 @@ La prestation financière du RI est versée au plus tôt pour le mois au cours d
 Elle est supprimée dès que l'une des conditions dont elle dépend n'est plus remplie.
 
 Art. 31a
-Remboursement (Art. 41 LASV) 3
+Remboursement (Art. 43 bis LASV) 3, 5
 1
-L'autorité d'application peut compenser les montants indument perçus avec les prestations futures.
+L'autorité d'application peut compenser les montants indument perçus avec les prestations futures en prélevant chaque
+mois sur le forfait entretien et cas échéant sur le supplément prévu par l'article 31, alinéa 2ter LASV un montant de 15%.
+Ce prélèvement ne touche pas la part affectée aux enfants mineurs à charge.
 2
 
 Le département définit par voie de directives les modalités de remboursement de l'aide indûment perçue.
@@ -461,6 +484,11 @@ Art. 32
 Décision erronée
 1
 Une décision erronée peut être révoquée en tout temps par l'autorité d'application.
+
+850.051.1
+
+R.d'applic.LASV
+
 Art. 33
 Dessaisissement (Art. 35 LASV)
 1
@@ -477,10 +505,7 @@ Réduction des prestations
 Lorsque le dessaisissement n'est pas réversible, l'autorité d'application réduit de 25% le forfait pour une durée fixée en
 fonction du montant du dessaisissement mais au maximum pour cinq ans.
 
-850.051.1
 SECTION IV
-
-R.d'applic.LASV
 
 MESURES D'INSERTION SOCIALE
 
@@ -535,7 +560,7 @@ SECTION V
 SANCTIONS
 
 Art. 42
-Conditions (Art. 45 LASV) 3
+Conditions (Art. 45 LASV) 3, 5
 1
 L'autorité d'application peut réduire, voire supprimer le RI lorsque le bénéficiaire dissimule l'exercice d'activités
 lucratives, ne signale pas des éléments de revenu ou de fortune qui dépassent les limites permettant de bénéficier du RI, ou
@@ -552,38 +577,43 @@ Obligation de renseigner (Art. 38 LASV)
 Après un avertissement écrit et motivé, l'autorité d'application peut réduire, cas échéant supprimer le RI, lorsque le
 bénéficiaire omet, refuse de fournir ou tarde à remettre les renseignements ou documents demandés dans le délai imparti.
 Art. 44
-Réduction des prestations (Art. 45 et 56 LASV) 3
+Réduction des prestations (Art. 45 et 56 LASV) 3, 5
 1
-Après un avertissement écrit et motivé, l'autorité d'application peut réduire le RI lorsque le bénéficiaire :
-a. fait preuve de mauvaise volonté réitérée pour retrouver son autonomie et participer à son insertion sociale ;
-b. ne donne pas suite aux injonctions de l'autorité ;
-c. ne respecte pas le contrat d'insertion conclu sans motif valable.
-2
-L'autorité d'application peut réduire le RI sans avertissement préalable lorsque le bénéficiaire refuse un emploi ou une
-mesure d'insertion sans motif valable.
-3
-
-L'autorité d'application peut supprimer le montant alloué au titre de maintien dans son propre logement au propriétaire
-d'un bien immobilier (art. 20) qui refuse de grever son immeuble d'un gage au profit de l'Etat ou qui refuse de le vendre.
+Après un avertissement écrit et motivé, l'autorité d'application peut réduire le RI et le supplément prévu par l'article 31,
+alinéa 2ter LASV lorsque le bénéficiaire :
 
 850.051.1
 
 Aide sociale
 
-Art. 45
-Réduction 3
+a. fait preuve de mauvaise volonté réitérée pour retrouver son autonomie et participer à son insertion sociale ;
+b. ne donne pas suite aux injonctions de l'autorité ;
+c. ne respecte pas le contrat d'insertion conclu sans motif valable.
+2
+L'autorité d'application peut réduire le RI et le supplément sans avertissement préalable lorsque le bénéficiaire refuse un
+emploi ou une mesure d'insertion sans motif valable.
+3
+
+L'autorité d'application peut supprimer le montant alloué au titre de maintien dans son propre logement au propriétaire
+d'un bien immobilier (art. 20) qui refuse de grever son immeuble d'un gage au profit de l'Etat ou qui refuse de le vendre.
+Art. 45 3, 5
 1
+
 Lorsque la réduction du RI est prononcée en vertu des articles 42, 43 et 44, l'autorité d'application peut, en fonction de la
 gravité ou de la répétition du manquement reproché au bénéficiaire :
-a. refuser d'accorder, réduire ou supprimer la prise en charge de frais particuliers;
-b. réduire de 15% le forfait pour une durée maximum de douze mois; après examen de la situation, cette mesure
-peut être reconduite;
-c. réduire de 25% le forfait pour une durée maximum de douze mois; après examen de la situation, cette mesure
-peut être reconduite.
-2
+a.
 
-La mesure prévue sous lettre a ci-dessus peut être combinée avec la réduction du forfait prévue sous lettres b ou c
-ci-dessus. La réduction du forfait ne touche pas la part affectée aux enfants à charge.
+réduire ou supprimer le montant forfaitaire destiné à couvrir les frais particuliers pour une durée maximum de
+douze mois ;
+b. réduire de 15% le forfait entretien, y compris le supplément accordé aux jeunes adultes visés par l'article 31,
+alinéa 2bis LASV suivis par l'ORP ou effectuant une mesure d'insertion ou un stage non rémunéré pour une
+durée maximum de douze mois ; après examen de la situation, cette mesure peut être reconduite ;
+c. réduire de 25% le forfait entretien, y compris le supplément accordé aux jeunes adultes inscrits à l'ORP ou
+effectuant une mesure d'insertion ou un stage non rémunéré pour une durée maximum de douze mois ; après
+examen de la situation, cette mesure peut être reconduite.
+2
+La mesure prévue sous lettre a) ci-dessus peut être combinée avec la réduction du forfait prévue sous lettres b) ou c)
+ci-dessus. La réduction du forfait entretien ne touche pas la part affectée aux enfants mineurs à charge.
 Art. 46
 1
 
@@ -591,7 +621,7 @@ Les sanctions doivent faire l'objet d'une décision motivée, indiquant les voie
 concernées.
 
 Chapitre III
-Art. 47 1
+1
 
 …
 
@@ -610,6 +640,8 @@ Art. 50 1
 Art. 51 1
 
 …
+
+Art. 47
 
 Art. 52
 
@@ -654,7 +686,10 @@ Révision (Art. 70 LASV)
 1
 Est un organe de révision reconnu tout membre de la Chambre fiduciaire vaudoise.
 
+850.051.1
 SECTION II
+
+R.d'applic.LASV
 
 RÉPARTITION DES CHARGES
 
@@ -674,10 +709,6 @@ Si les circonstances l'exigent, les avances peuvent être ajustées sur demande 
 4
 
 Des directives du département fixent les modalités.
-
-850.051.1
-
-R.d'applic.LASV
 
 Art. 55
 Charges non admises (Art. 72 LASV)
@@ -716,7 +747,7 @@ Le Département de la santé et de l'action sociale est chargé de l'exécution 
 janvier 2006.
 
 BARÈME RI
-FORFAIT : entretien et intégration sociale
+FORFAIT : entretien et intégration sociale (en vigueur jusqu'au 1er juillet 2012)
 Taille du ménage
 
 Forfait par mois
@@ -753,10 +784,9 @@ personne supplémentaire
 
 + 250.--
 
-Supplément de Fr. 200.-- par personne à charge dès la troisième personne au-dessus de 16 ans.
+Supplément de Fr. 200.-- par personne à charge dès la troisième personne au-dessus de 16 ans (en vigueur jusqu'au 31 décembre 2011)
 
-LOYER
-Les montants régionaux maximum admis sont les suivants :
+LOYER : les montants régionaux maximum admis sont les suivants : (en vigueur jusqu'au 31 décembre 2011)
 Régions
 
 1 pers.
@@ -782,15 +812,15 @@ Fr.
 Groupe 1
 Nyon-Rolle
 
-805
+805.--
 
-960
+960.--
 
-1415
+1'415.--
 
-1415
+1'415.--
 
-1790
+1'790.--
 
 Groupe 2
 Est lausannois
@@ -798,40 +828,183 @@ Morges-Aubonne
 Prilly-Echallens
 Lausanne
 Ouest lausannois
-Orbe-Cossonay-La Vallée
+Orbe-CossonayLa Vallée
 Riviera
 Yverdon-Grandson
 
-765
+765.--
 
-915
+915.--
 
-1350
+1'350.--
 
-1350
+1'350.--
 
-1700
+1'700.--
 
 Groupe 3
-Aigle-Bex-Pays-d’Enhaut
+Aigle-Bex-Paysd'Enhaut
 Broye
 
-670
+670.--
 
-800
+800.--
 
-1180
+1'180.--
 
-1180
+1'180.--
 
-1480
+1'480.--
+
+FORFAIT : entretien et intégration sociale (en vigueur dès le 1er juillet 2012)
+Taille du ménage
+
+Forfait par mois
+
+1 personne
+
+1'121.--
+
+2 personnes
+
+1'717.--
+
+3 personnes
+
+2'091.--
+
+4 personnes
+
+2'399.--
+
+5 personnes
+
+2'687.--
+
+6 personnes
+
+2'939.--
+
+7 personnes
+
+3'192.--
+
+personne supplémentaire
+
++ 253.--
+
+Supplément de Fr. 200.-- par personne dès la troisième personne âgée de 16 ans révolus dans le ménage
+(art. 22, al. 1, let. b) et 28) (en vigueur au 1er janvier 2012)
+FORFAIT : frais particuliers (en vigueur dès le 1er juillet 2012)
+Fr. 30.-- par personne adulte dans le ménage
+FORFAIT : entretien jeunes adultes 18-25 ans (en vigueur dès le 1er juillet 2012)
+Fr. 977.-Supplément forfaitaire Fr. 144.--
+
+LOYER : les montants régionaux maximum admis sont les suivants :
+Forfait jeune
+18-25 ans seul
+ou en colocation
+
+Personne seule
+ou en colocation
+
+Fr.
+680.00
+charges comprises
+
+1 pers.
+Fr.
+886.00
+charges en sus
+
+2 pers.
+Fr.
+1'056.00
+charges en sus
+
+3 pers.
+Fr.
+1'557.00
+charges en sus
+
+4 pers.
+Fr.
+1'557.00
+charges en sus
+
+5 pers. et +
+Fr.
+1'969.00
+charges en sus
+
+650.00
+charges comprises
+
+842.00
+charges en sus
+
+1'007.00
+charges en sus
+
+1'485.00
+charges en sus
+
+1'485.00
+charges en sus
+
+1'870.00
+charges en sus
+
+570.00
+charges comprises
+
+737.00
+charges en sus
+
+880.00
+charges en sus
+
+1'298.00
+charges en sus
+
+1'298.00
+charges en sus
+
+1'628.00
+charges en sus
+
+(art. 31 al. 1bis LASV) (en vigueur au
+1er janvier 2012)
+(en vigueur dès le
+er
+1 juillet 2012)
+
+Régions
+Groupe 1
+
+Ménage et communauté de type familial
+(en vigueur au 1er janvier 2012)
+
+Nyon-Rolle
+Groupe 2
+Est lausannois
+Morges-Aubonne
+Prilly-Echallens
+Lausanne
+Ouest lausannois
+Orbe-CossonayLa Vallée
+Riviera
+Yverdon-Grandson
+Groupe 3
+Aigle-Bex-Paysd'Enhaut
+Broye
 
 Tableau des modifications ( RLASV )
 
 850.051.1
 
 en vigueur
-Etat au 01.02.2008
+Etat au 01.01.2012
 
 Règlement d'application de la loi du 2 décembre 2003 sur l'action
 sociale vaudoise (RLASV)
@@ -1004,7 +1177,7 @@ historique
 (RA/FAO 30.04.2010)
 
 bloc le 14.04.2010
-L'article 19, alinéa 1 a fait l'objet d'un erratum, publié dans la FAO du 11 mai 2010.
+Cette modification a été abrogée par le règlement modifiant du 11.01.2012 (RSV 850.051.1)
 Art.
 Alinéa(s)
 En vigueur le
@@ -1040,6 +1213,145 @@ historique
 
 Modification
 
+850.051.1-05
+
+modif. diff. le 11.01.2012 (RA/FAO 17.01.2012)
+
+Art.
+Annexe
+Annexe
+17
+18
+19
+22
+22
+22
+22
+22a
+22b
+22c
+23
+24
+26
+27
+28
+31a
+42
+44
+45
+
+En vigueur le
+
+Alinéa(s)
+
+01.07.2012
+1
+2
+3
+1b
+1c,2c
+1c
+1d-g,2d-g,3
+
+01.07.2012
+01.07.2012
+01.07.2012
+01.07.2012
+01.07.2012
+
+1
+1,2b,e,g,j
+1c
+2
+1
+1
+1,2
+
+850.051.1-06
+
+modif. en
+
+historique
+
+ev le 01.01.2012
+
+Etat
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Introduction
+Modification
+Introduction
+Introduction
+Introduction
+Introduction
+Abrogation
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+
+(RA/FAO 29.06.2012)
+
+(RA/FAO 17.01.2012)
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+ev le 01.01.2013
+
+(RA/FAO 29.06.2012)
+
+bloc le 16.05.2012
+Actes liés
+Art.
+Annexe
+22
+22c
+24
+
+Alinéa(s)
+1 c,g
+1
+1
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+Modification
+
+historique
+historique
+historique
 historique
 
 Tableau des commentaires (RLASV)
@@ -1123,7 +1435,7 @@ Comm. A :
 Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
 
 BARÈME RI
-FORFAIT : entretien et intégration sociale
+FORFAIT : entretien et intégration sociale (en vigueur jusqu'au 1er juillet 2012)
 Taille du ménage
 
 Forfait par mois
@@ -1160,10 +1472,9 @@ personne supplémentaire
 
 + 250.--
 
-Supplément de Fr. 200.-- par personne à charge dès la troisième personne au-dessus de 16 ans.
+Supplément de Fr. 200.-- par personne à charge dès la troisième personne au-dessus de 16 ans (en vigueur jusqu'au 31 décembre 2011)
 
-LOYER
-Les montants régionaux maximum admis sont les suivants :
+LOYER : les montants régionaux maximum admis sont les suivants : (en vigueur jusqu'au 31 décembre 2011)
 Régions
 
 1 pers.
@@ -1189,15 +1500,15 @@ Fr.
 Groupe 1
 Nyon-Rolle
 
-805
+805.--
 
-960
+960.--
 
-1415
+1'415.--
 
-1415
+1'415.--
 
-1790
+1'790.--
 
 Groupe 2
 Est lausannois
@@ -1205,30 +1516,173 @@ Morges-Aubonne
 Prilly-Echallens
 Lausanne
 Ouest lausannois
-Orbe-Cossonay-La Vallée
+Orbe-CossonayLa Vallée
 Riviera
 Yverdon-Grandson
 
-765
+765.--
 
-915
+915.--
 
-1350
+1'350.--
 
-1350
+1'350.--
 
-1700
+1'700.--
 
 Groupe 3
-Aigle-Bex-Pays-d’Enhaut
+Aigle-Bex-Paysd'Enhaut
 Broye
 
-670
+670.--
 
-800
+800.--
 
-1180
+1'180.--
 
-1180
+1'180.--
 
-1480
+1'480.--
+
+FORFAIT : entretien et intégration sociale (en vigueur dès le 1er juillet 2012)
+Taille du ménage
+
+Forfait par mois
+
+1 personne
+
+1'121.--
+
+2 personnes
+
+1'717.--
+
+3 personnes
+
+2'091.--
+
+4 personnes
+
+2'399.--
+
+5 personnes
+
+2'687.--
+
+6 personnes
+
+2'939.--
+
+7 personnes
+
+3'192.--
+
+personne supplémentaire
+
++ 253.--
+
+Supplément de Fr. 200.-- par personne dès la troisième personne âgée de 16 ans révolus dans le ménage
+(art. 22, al. 1, let. b) et 28) (en vigueur au 1er janvier 2012)
+FORFAIT : frais particuliers (en vigueur dès le 1er juillet 2012)
+Fr. 30.-- par personne adulte dans le ménage
+FORFAIT : entretien jeunes adultes 18-25 ans (en vigueur dès le 1er juillet 2012)
+Fr. 977.-Supplément forfaitaire Fr. 144.--
+
+LOYER : les montants régionaux maximum admis sont les suivants :
+Forfait jeune
+18-25 ans seul
+ou en colocation
+
+Personne seule
+ou en colocation
+
+Fr.
+680.00
+charges comprises
+
+1 pers.
+Fr.
+886.00
+charges en sus
+
+2 pers.
+Fr.
+1'056.00
+charges en sus
+
+3 pers.
+Fr.
+1'557.00
+charges en sus
+
+4 pers.
+Fr.
+1'557.00
+charges en sus
+
+5 pers. et +
+Fr.
+1'969.00
+charges en sus
+
+650.00
+charges comprises
+
+842.00
+charges en sus
+
+1'007.00
+charges en sus
+
+1'485.00
+charges en sus
+
+1'485.00
+charges en sus
+
+1'870.00
+charges en sus
+
+570.00
+charges comprises
+
+737.00
+charges en sus
+
+880.00
+charges en sus
+
+1'298.00
+charges en sus
+
+1'298.00
+charges en sus
+
+1'628.00
+charges en sus
+
+(art. 31 al. 1bis LASV) (en vigueur au
+1er janvier 2012)
+(en vigueur dès le
+er
+1 juillet 2012)
+
+Régions
+Groupe 1
+
+Ménage et communauté de type familial
+(en vigueur au 1er janvier 2012)
+
+Nyon-Rolle
+Groupe 2
+Est lausannois
+Morges-Aubonne
+Prilly-Echallens
+Lausanne
+Ouest lausannois
+Orbe-CossonayLa Vallée
+Riviera
+Yverdon-Grandson
+Groupe 3
+Aigle-Bex-Paysd'Enhaut
+Broye
