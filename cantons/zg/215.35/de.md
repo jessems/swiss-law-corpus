@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "215.35"
 title: "Gesetz über den Gebührentarif im Grundbuchwesen"
 lang: "de"
-version: "2007-12-22"
-source: "https://bgs.zg.ch/api/de/texts_of_law/215.35/versions/110/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/215.35/versions/906/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20204"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Gebührentarif im Grundbuchwesen
 
 (Grundbuchgebührentarif)
 
-Vom 27. September 2007 (Stand 22. Dezember 2007)
+Vom 27. September 2007 (Stand 1. Januar 2012)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -92,7 +92,7 @@ beschliesst:
 
 ###### § 10 Rechnungsstellung und Inkasso
 
-<sup>1</sup> Das Grundbuch- und Vermessungsamt ist für die Berechnung der Gebühren und das Inkasso zuständig.
+<sup>1</sup> Das Grundbuch- und Vermessungsamt ist für die Berechnung der Gebühren zuständig. \*
 
 ###### § 11 Verjährung
 
@@ -163,12 +163,14 @@ GS 29, 577
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 27.09.2007 | 22.12.2007 | Erlass | Erstfassung | GS 29, 577 |
+| 25.08.2011 | 01.01.2012 | § 10 Abs. 1 | geändert | GS 31, 289 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.09.2007 | 22.12.2007 | Erstfassung | GS 29, 577 |
+| § 10 Abs. 1 | 25.08.2011 | 01.01.2012 | geändert | GS 31, 289 |
 
 [^1]: SR 210
 [^2]: BGS 111.1
