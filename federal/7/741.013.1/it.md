@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/352"
 title: "Ordinanza dell'USTRA del 22 maggio 2008 concernente l'ordinanza sul controllo della circolazione stradale (OOCCS-USTRA)"
 short: "OOCCS-USTR"
 lang: "it"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/352/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-352-20081001-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/352/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-352-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ della circolazione stradale
 741.013.1
 
 (OOCCS-USTRA)
-del 22 maggio 2008 (Stato 1° ottobre 2008)
+del 22 maggio 2008 (Stato 1° gennaio 2012)
 
 L’Ufficio federale delle strade (USTRA),
 d’intesa con la Direzione generale delle dogane, l’Ufficio federale di metrologia e
@@ -77,11 +77,12 @@ strumenti di misurazione e in eventuali ordinanze concernenti lo strumento di mi
 2 Chi utilizza un sistema di misurazione deve garantire che lo stesso sia conforme ai
 
 requisiti legali e che siano eseguite le procedure per il mantenimento della stabilità
-della misurazione. Questo concerne in particolare eventuali norme relative all’approvazione, alla verificazione e alla marcatura di sistemi di misurazione.
+della misurazione. Questo concerne in particolare eventuali norme relative
+all’approvazione, alla verificazione e alla marcatura di sistemi di misurazione.
 3 Vanno osservati gli impieghi previsti, le condizioni di funzionamento e gli oneri
 
 stabiliti nel quadro dell’approvazione, nonché le istruzioni del produttore.
-4 I requisiti relativi agli etilometri sono retti dagli articoli 17 e 18.
+4 …3
 
 Art. 4
 
@@ -93,7 +94,7 @@ in modo tale che i valori misurati possano essere attribuiti inequivocabilmente 
 solo veicolo o conducente.
 2 È considerato un accertamento di contravvenzioni mediante impianti di sorveglian-
 
-za automatici ai sensi dell’articolo 2 lettera b della legge del 24 giugno 19703 sulle
+za automatici ai sensi dell’articolo 2 lettera b della legge del 24 giugno 19704 sulle
 multe disciplinari l’accertamento fatto sulla scorta di materiale fotografico o filmico
 prodotto da un sistema di misurazione automatica.
 Art. 5
@@ -111,26 +112,28 @@ Art. 6
 Tipi di misurazione
 
 Per i controlli della velocità vanno adottati anzitutto i seguenti tipi di misurazione:
+a.
 
 2
 3
+4
 
 2
 
-a.
-
 rilevamenti con sistemi di misurazione stazionari sorvegliati da un addetto;
 
-b.
-
-rilevamenti con sistemi di misurazione stazionari che funzionano autonomamente;
-
 RS 941.210
+Abrogato dal n. I dell’O dell’USTRA del 7 nov. 2011, con effetto dal 1° gen. 2012
+(RU 2011 5645).
 RS 741.03
 
 Controllo della circolazione stradale. O dell’USTRA
 
 741.013.1
+
+b.
+
+rilevamenti con sistemi di misurazione stazionari che funzionano autonomamente;
 
 c.
 
@@ -188,19 +191,23 @@ per misurazioni stazionarie tramite radar in curva:
 1. 10 km/h per velocità fino a 100 km/h,
 2. 14 km/h per velocità superiori o uguali a 101 km/h;
 
-3
-
-741.013.1
-
-Circolazione stradale
-
 d.
 
 per misurazioni mobili ai sensi dell’articolo 6 lettera c numero 1 con radar
 (radar in movimento):
-1. 7 km/h per velocità fino a 100 km/h,
-2. 8 km/h per velocità comprese tra 101 e 150 km/h,
-3. 9 km/h per velocità superiori o uguali a 151 km/h;
+
+3
+
+741.013.1
+1.
+2.
+3.
+
+Circolazione stradale
+
+7 km/h per velocità fino a 100 km/h,
+8 km/h per velocità comprese tra 101 e 150 km/h,
+9 km/h per velocità superiori o uguali a 151 km/h;
 
 e.
 
@@ -233,7 +240,7 @@ margini di sicurezza:
 a.
 
 10 km/h per odocronografi analogici (art. 100 cpv. 1 lett. b dell’O del 19 giu.
-19954 concernente le esigenze tecniche per i veicoli stradali, OETV) e per
+19955 concernente le esigenze tecniche per i veicoli stradali, OETV) e per
 registratori di fine percorso analogici;
 
 b.
@@ -248,11 +255,6 @@ c.
 
 fase rossa dei semafori in combinazione a rivelatori ad anello non omologati, dalla
 velocità rilevata si deducono i seguenti margini di sicurezza:
-
-4
-
-4
-
 a.
 
 5 km/h per velocità fino a 50 km/h;
@@ -261,19 +263,22 @@ b.
 
 il 10 per cento per velocità superiori o uguali a 51 km/h.
 
-RS 741.41
-
-Controllo della circolazione stradale. O dell’USTRA
-
 Art. 9
-
-741.013.1
 
 Documentazione
 
 I valori misurati rilevati nell’ambito del superamento dei limiti di velocità devono
 essere documentati con supporti fotometrici assieme alla situazione del traffico. In
 casi motivati, l’USTRA può concedere deroghe.
+5
+
+4
+
+RS 741.41
+
+Controllo della circolazione stradale. O dell’USTRA
+
+741.013.1
 
 Sezione 2: Sistemi di sorveglianza della fase rossa dei semafori
 Art. 10
@@ -327,12 +332,6 @@ j.
 
 analisi statistiche e trasmissione di dati ad altri utilizzatori dei dati.
 
-5
-
-741.013.1
-
-Circolazione stradale
-
 Capitolo 4: Controllo del peso
 Art. 12
 
@@ -341,7 +340,13 @@ Controllo del funzionamento
 Prima del loro impiego, è necessario controllare il funzionamento dei sistemi di
 misurazione. Nel caso di bilance pesaruote va verificato inoltre che la precisione
 della misurazione dei due strumenti coincida.
+
+5
+
+741.013.1
 Art. 13
+
+Circolazione stradale
 
 Margine di sicurezza per pese a ponte e pese asse per asse
 
@@ -359,7 +364,8 @@ Margine di sicurezza per bilance pesaruote
 
 1 Dove non può essere superata la soglia di un determinato peso, per misurazioni con
 
-bilance pesaruote, dal carico degli assi rilevato o dal peso effettivo rilevato va dedotto un margine di sicurezza del 3 per cento. In tal ambito, per valore rilevato s’intende:
+bilance pesaruote, dal carico degli assi rilevato o dal peso effettivo rilevato va dedotto un margine di sicurezza del 3 per cento. In tal ambito, per valore rilevato
+s’intende:
 a.
 
 il valore della graduazione inferiore quando l’indicatore si trova tra due graduazioni;
@@ -377,12 +383,10 @@ un sistema di indicazione digitale.
 
 o ai pesi effettivi rilevati deve essere aggiunto un margine di sicurezza del 3 per
 cento. In tal ambito, per valore rilevato s’intende:
-
-6
-
 a.
 
-il valore della graduazione superiore quando l’indicatore si trova tra due graduazioni;
+il valore della graduazione superiore quando l’indicatore si trova tra due
+graduazioni;
 
 b.
 
@@ -391,10 +395,6 @@ il valore indicato quando l’indicatore si trova su una graduazione;
 c.
 
 il valore indicato, aggiungendo la metà della divisione reale, per gli strumenti con un sistema di indicazione digitale.
-
-Controllo della circolazione stradale. O dell’USTRA
-
-741.013.1
 
 Capitolo 5:
 Controllo delle dimensioni dei veicoli con impianti di misurazione
@@ -413,6 +413,10 @@ Margine di sicurezza
 Dai valori misurati tramite impianti di misurazione della sagoma, arrotondati per
 difetto al centimetro intero più vicino, per l’accertamento delle dimensioni di veicoli
 e combinazioni di veicoli devono essere dedotti i seguenti valori:
+6
+
+Controllo della circolazione stradale. O dell’USTRA
+
 a.
 
 altezza: 5 cm;
@@ -425,63 +429,31 @@ c.
 
 lunghezza: 10 cm.
 
+741.013.1
+
 Capitolo 6: Controllo dell’abilità alla guida
 Sezione 1: Misurazioni del tasso alcolico nell’aria espirata
-Art. 17
-
-Requisiti degli etilometri
-
-1 Gli etilometri utilizzati secondo l’articolo 11 capoverso 2 OCCS devono essere
-
-sottoposti a calibratura ogni sei mesi.
-2 Almeno un etilometro campione deve aver superato con successo una serie di test
-
-sull’esattezza della misurazione.
-3 La calibrazione, l’esecuzione della serie di test e gli ulteriori requisiti concernenti
-
-gli etilometri sono retti dalle istruzioni dell’USTRA.
-Art. 18
-
-Manutenzione degli apparecchi
-
-1 Gli etilometri devono essere controllati conformemente alle indicazioni del fabbri-
-
-cante, tuttavia almeno una volta all’anno.
-2 Ad ogni controllo occorre:
-
-a.
-
-calibrare lo strumento; e
-
-b.
-
-verificare l’esattezza della misurazione dell’apposita cellula e, se necessario,
-regolarla nuovamente o sostituirla.
-
-3 La data e il risultato del controllo, come pure le eventuali misure prese, devono
-essere registrati per scritto.
-
-7
-
-741.013.1
+Art. 17 e 186
 Art. 19
-
-Circolazione stradale
 
 Istruzioni per l’uso
 
-Gli etilometri devono essere impiegati in conformità alle istruzioni per l’uso fornite
-dal produttore.
+Gli apparecchi di rilevazione dell’alcolemia7 devono essere impiegati in conformità
+alle istruzioni per l’uso fornite dal produttore.
 Art. 20
 
 Margine di sicurezza
 
-Ai valori ottenuti con le misurazioni tramite etilometri non si applica alcuna deduzione.
-Art. 21
+Ai valori ottenuti con le misurazioni tramite apparecchi di rilevazione dell’alcolemia
+non si applica alcuna deduzione.
+Art. 218
 
 Difetti di funzionamento
 
-In caso di difetti di funzionamento o dubbi circa l’esattezza delle misurazioni, l’etilometro può essere impiegato nuovamente solo dopo essere stato sottoposto a controllo e a calibrazione.
+In caso di difetti di funzionamento o dubbi circa l’esattezza delle misurazioni,
+l’apparecchio può essere impiegato nuovamente solo dopo essere stato sottoposto a
+una manutenzione secondo l’articolo 7 capoverso 1 lettera b dell’ordinanza del
+DFGP del 28 maggio 20119 sugli strumenti di misurazione dell’alcol nell’aria espirata (OMAA) e a una regolazione secondo l’articolo 7 capoverso 1 lettera c OMAA.
 
 Sezione 2: Analisi del sangue e delle urine
 Art. 22
@@ -495,6 +467,25 @@ vendosi del rapporto di cui all’allegato 2.
 
 anche un ordine per le analisi della concentrazione del tasso di alcolemia nel sangue,
 quando esiste il sospetto che la persona interessata, oltre a stupefacenti e medicamenti, abbia consumato anche alcol.
+6
+7
+8
+9
+
+Abrogati dal n. I dell’O dell’USTRA del 7 nov. 2011, con effetto dal 1° gen. 2012
+(RU 2011 5645).
+Nuova espressione giusta il n. I dell’O dell’USTRA del 7 nov. 2011, in vigore dal 1° gen.
+2012 (RU 2011 5645). Di detta mod. è tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell’O dell’USTRA del 7 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5645).
+RS 941.210.4
+
+7
+
+741.013.1
+
+Circolazione stradale
+
 3 L’autorità deve trasmettere al laboratorio tutti i dati e le informazioni necessarie,
 
 segnatamente il rapporto di un’eventuale visita medica di cui all’allegato 3.
@@ -514,13 +505,6 @@ Controperizia
 1 Se ordina una controperizia sulle analisi, l’autorità competente dovrà informare il
 
 laboratorio incaricato dello svolgimento delle stesse che si tratta di una controperizia.
-
-8
-
-Controllo della circolazione stradale. O dell’USTRA
-
-741.013.1
-
 2 Il laboratorio che ha svolto le prime analisi sottoposte a verifica mette a disposi-
 
 zione dell’esperto incaricato dello svolgimento della controperizia il campione in
@@ -549,6 +533,12 @@ conservare per almeno cinque anni tutti i documenti e le registrazioni necessari
 d’esame o nella perizia.
 3 In casi particolari il mandante può esigere termini di conservazione più lunghi.
 
+8
+
+Controllo della circolazione stradale. O dell’USTRA
+
+741.013.1
+
 Sezione 3:
 Messa a verbale, consumo di alcol tra l’evento e il prelievo di sangue
 Art. 26
@@ -567,12 +557,6 @@ raccolte.
 3 Il rapporto dell’esame medico conformemente all’articolo 15 capoverso 1 OCCS si
 
 basa sull’allegato 3.
-
-9
-
-741.013.1
-
-Circolazione stradale
 
 Sezione 4: Riconoscimento dei laboratori
 Art. 27
@@ -612,15 +596,17 @@ e un audit.
 scimento provvisorio se il laboratorio prevede di soddisfare le condizioni richieste.
 3 L’USTRA stila un elenco dei laboratori riconosciuti.
 
+9
+
+741.013.1
 Art. 30
+
+Circolazione stradale
 
 Revoca del riconoscimento definitivo quale laboratorio
 
 L’USTRA può revocare il riconoscimento definitivo di un laboratorio segnatamente
 se questo:
-
-10
-
 a.
 
 non partecipa a una prova di attitudine senza fornire motivazione alcuna;
@@ -643,18 +629,15 @@ e.
 non soddisfa i requisiti della presente ordinanza o delle istruzioni
 dell’USTRA.
 
-Controllo della circolazione stradale. O dell’USTRA
-
 Art. 31
-
-741.013.1
 
 Riconoscimento quale capo di laboratorio
 
 1 L’USTRA riconosce quale capo di laboratorio e quale suo sostituto chi è titolare di
 
-un diploma universitario segnatamente in chimica, biochimica o farmacia, e vanta
-una particolare esperienza nel corrispondente campo specifico (analisi dell’alcolemia, tossicologia forense).
+un diploma di una scuola universitaria o di una scuola universitaria professionale
+segnatamente in chimica, biochimica o farmacia, e vanta una particolare esperienza
+nel corrispondente campo specifico (analisi dell’alcolemia, tossicologia forense).10
 2 La domanda di riconoscimento deve essere corredata di un curriculum vitae e da
 
 una documentazione sulle attività professionali svolte.
@@ -682,31 +665,32 @@ lari.
 2 Ogni laboratorio è sottoposto ad audit almeno ogni cinque anni. In caso di indizi di
 
 irregolarità, un audit può essere svolto in qualsiasi momento.
-3 I laboratori devono garantire agli ispettori il libero accesso a locali, apparecchi,
 
+10
+
+10
+
+Nuovo testo giusta il n. I dell’O dell’USTRA del 7 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5645).
+
+Controllo della circolazione stradale. O dell’USTRA
+
+741.013.1
+
+3 I laboratori devono garantire agli ispettori il libero accesso a locali, apparecchi,
 documenti e registri, nonché fornire informazioni su metodi, apparecchi e misure
 interne volte a incrementare la qualità.
 4 Se
 
 un laboratorio è accreditato dal servizio d’accreditamento svizzero di cui
-all’articolo 5 dell’ordinanza del 17 giugno 19965 sull’accreditamento e sulla designazione, non vengono effettuati audit ai sensi del capoverso 1. Il laboratorio deve
+all’articolo 5 dell’ordinanza del 17 giugno 199611 sull’accreditamento e sulla designazione, non vengono effettuati audit ai sensi del capoverso 1. Il laboratorio deve
 tuttavia presentare una lista di controllo dopo ogni audit conformemente alle istruzioni dell’USTRA. Sono fatti salvi gli audit supplementari organizzati dall’USTRA
 in caso di indizi di irregolarità.
-
-5
-
-RS 946.512
-
-11
-
-741.013.1
-
-Circolazione stradale
 
 Sezione 6: Prova della presenza di sostanze stupefacenti
 Art. 34
 La presenza delle sostanze stupefacenti di cui all’articolo 2 capoverso 2
-dell’ordinanza del 13 novembre 19626 sulle norme della circolazione stradale è
+dell’ordinanza del 13 novembre 196212 sulle norme della circolazione stradale è
 provata se i valori nel sangue raggiungono o superano i seguenti limiti:
 a.
 
@@ -764,7 +748,19 @@ luogo del rapporto di controllo è possibile rilasciare un certificato
 sull’esecuzione del controllo (certificato di controllo). Essa dovrà contenere almeno
 le indicazioni di cui ai punti 1–5, 9 e 13 del rapporto di controllo nell’allegato 4 e
 riportare eventuali contestazioni attestate.
+
+11
+12
+
+RS 946.512
+RS 741.11
+
+11
+
+741.013.1
 Art. 36
+
+Circolazione stradale
 
 Controllo delle merci pericolose: rapporto di controllo e certificato
 
@@ -775,16 +771,6 @@ Controllo delle merci pericolose: rapporto di controllo e certificato
 
 7 e 40 del rapporto di controllo nell’allegato 5 e riportare eventuali contestazioni
 attestate.
-
-6
-
-12
-
-RS 741.11
-
-Controllo della circolazione stradale. O dell’USTRA
-
-741.013.1
 
 Capitolo 8: Notifiche dei Cantoni
 Art. 37
@@ -814,9 +800,43 @@ impresa di trasporto stradale, le notifiche sono fatte mediante i moduli rilasci
 dall’Ufficio federale dei trasporti. Nei casi restanti, all’Ufficio federale dei trasporti
 è trasmessa una copia del rapporto di denuncia presentato all’autorità istruttoria.
 
-Capitolo 9: Entrata in vigore
+Capitolo 9: Disposizioni finali13
+Art. 38a14
+
+Disposizione transitoria della modifica del 7 novembre 2011
+
+Gli apparecchi di rilevazione dell’alcolemia che, secondo l’OMAA15, possono
+essere immessi sul mercato secondo il diritto previgente fino al 31 dicembre 2012
+devono soddisfare i requisiti di cui all’articolo 17 capoversi 2 e 3 del diritto previgente16.
+
+13
+14
+15
+16
+
+12
+
+Nuovo testo giusta il n. I dell’O dell’USTRA del 7 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5645).
+Introdotto dal n. I dell’O dell’USTRA del 7 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5645).
+RS 941.210.4
+RU 2008 2447
+
+Controllo della circolazione stradale. O dell’USTRA
+
 Art. 39
+
+741.013.1
+
+Entrata in vigore17
+
 La presente ordinanza entra in vigore il 1° ottobre 2008.
+
+17
+
+Introdotto dal n. I dell’O dell’USTRA del 7 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5645).
 
 13
 
@@ -824,7 +844,7 @@ La presente ordinanza entra in vigore il 1° ottobre 2008.
 
 Circolazione stradale
 
-Allegato 17
+Allegato 118
 (art. 8 cpv. 1 lett. g)
 
 Margine di sicurezza per misurazioni tramite veicolo inseguitore
@@ -873,8 +893,8 @@ Inoltre, deduzione dei propri
 errori iscritti nel verbale
 secondo certificato di
 verificazione.
-Valore medio su tutta la
 –
+Valore medio su tutta la
 lunghezza del tratto di misurazione o finestra di misurazione
 in linea per stabilire il percorso
 più rapido su tutta la lunghezza
@@ -884,8 +904,8 @@ Valore medio su tutta la
 lunghezza del tratto di misurazione. Distanza variabile,
 maggiore alla fine rispetto
 all’inizio della misurazione.
-Valore medio su tutta la
 15
+Valore medio su tutta la
 lunghezza del tratto di misurazione o finestra di misurazione
 in linea per stabilire il percorso
 più rapido su tutta la lunghezza
@@ -945,7 +965,7 @@ In caso di velocità rilevata inferiore o uguale a 100 km/h, la deduzione del ma
 sicurezza è effettuata in km/h; in caso di velocità rilevata superiore a 100 km/h la
 deduzione del margine di sicurezza è effettuata in percentuale.
 
-7
+18
 
 RU 2008 2733
 
@@ -955,7 +975,7 @@ RU 2008 2733
 
 Controllo della circolazione stradale. O dell’USTRA
 
-Allegato 2
+Allegato 219
 (art. 22 cpv. 1 e 26 cpv. 1)
 
 Rapporto in caso di sospetta inabilità alla guida
@@ -1022,10 +1042,6 @@ da
 
 a
 
-Fine dell’assunzione di alcol
-
-Dopo l’evento
-Che cosa/quanto?
 Come? (per stupefacenti/
 medicamenti)
 
@@ -1041,12 +1057,28 @@ a
 
 Fine dell’assunzione di alcol
 
+Dopo l’evento
+Che cosa/quanto?
+
 43
+
+19
+
+Fine dell’assunzione di alcol
 
 Dichiarazioni dell’interessato riguardo a un eventuale consumo di alcol
 tra l’evento e il prelievo di sangue
 
+Aggiornato dal n. II dell’O dell’USTRA del 7 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5645).
+
+15
+
+741.013.1
+
 5
+
+Circolazione stradale
 
 Dichiarazioni dell’interessato riguardo al sonno
 Ha dormito l’ultima volta il
@@ -1056,12 +1088,6 @@ Data
 dalle
 
 alle
-
-15
-
-741.013.1
-
-Circolazione stradale
 
 6
 
@@ -1089,31 +1115,33 @@ negativo
 
 Ora:
 
-Esame del tasso alcolico nell’aria espirata
+1a misurazione:
+
+‰
+
+Ora:
+
+2a misurazione:
+
+‰
+
+Ora:
+
+1a misurazione:
+
+‰
+
+Ora:
+
+2a misurazione:
+
+‰
+
+Ora:
+
+Esame del tasso alcolico
+nell’aria espirata
 1a serie di misurazioni:
-1a misurazione:
-
-‰
-
-Ora:
-
-2a misurazione:
-
-‰
-
-Ora:
-
-1a misurazione:
-
-‰
-
-Ora:
-
-2a misurazione:
-
-‰
-
-Ora:
 
 2a serie di misurazioni:
 
@@ -1126,28 +1154,29 @@ di un procedimento amministrativo (revoca della licenza, ammonimento o
 divieto di circolare) e penale (multa).
 Osservazione:
 Il sottoscritto riconosce il valore più basso delle misurazioni del tasso alcolico nell’aria espirata:
-a. se tali valori sono pari o superiori allo 0,50 ‰ ma inferiori allo 0,80 ‰ se
+a. se tali valori sono pari o superiori allo 0,50 ‰ ma inferiori allo 0,80 ‰, se
 era alla guida di un veicolo a motore;
-b. se tali valori sono pari o superiori allo 0,50 ‰ ma inferiori allo 1,10 ‰ se
+b. se tali valori sono pari o superiori allo 0,50 ‰ ma inferiori all’1,10 ‰, se
 era alla guida di un veicolo senza motore o un ciclomotore;
 c. se tali valori sono pari o superiori allo 0,10 ‰ ma inferiori allo 0,80 ‰, se
-stava svolgendo l’attività di maestro conducente.
-sì
-Misurazione del tasso
-alcolico nell’aria espirata,
-riconosciuta
-Luogo, data:
+stava svolgendo l’attività di maestro conducente;
+d. se tali valori sono pari o superiori allo 0,10 ‰ ma inferiori allo 0,80 ‰, se
 16
-
-Firma:
-
-no
 
 741.013.1
 
 Controllo della circolazione stradale. O dell’USTRA
 
+era alla guida di un veicolo a motore nel trasporto internazionale di viaggiatori concessionario o autorizzato.
+La misurazione del tasso sì
+alcolico nell’aria espirata è
+riconosciuta:
+Luogo, data:
 11
+
+no
+
+Firma:
 
 Stupefacenti, analisi preliminare
 no
@@ -1198,7 +1227,13 @@ Il medico è stato incaricato da … di prelevare un campione di sangue/urine
 conformemente all’articolo 12 dell’ordinanza del 28 marzo 2007 sul
 controllo della circolazione stradale (OCCS).
 
+17
+
+741.013.1
+
 14
+
+Circolazione stradale
 
 Esame supplementare di laboratorio riconosciuto dall’USTRA
 Anche le sostanze seguenti possono essere analizzate in relazione all’abilità
@@ -1209,12 +1244,6 @@ l’autorità istruttoria
 il capo picchetto
 
 Osservazioni
-17
-
-741.013.1
-
-Circolazione stradale
-
 Firma di chi ha richiesto il rapporto
 (autorità di controllo/ giudice istruttore):
 Va a:
@@ -1392,7 +1421,8 @@ normale
 
 confuso
 
-Amnesia riguardo all’evento:
+Amnesia riguardo
+all’evento:
 sì
 82
 
@@ -1403,22 +1433,24 @@ segni di iniezioni recenti
 
 odore di cannabis
 
-sì, quali?
-
-Occhi:
-movimenti normali
-nistagmo rotatorio
-pupille
-
-20
-
-perforato
-
 Sintomi di crisi
 d’astinenza:
 no
 
 86
+
+sì, quali?
+
+Occhi:
+movimenti normali
+
+sì
+
+nistagmo rotatorio
+pupille
+20
+
+perforato
 
 arrossato
 
@@ -1438,8 +1470,6 @@ nessuna anomalia
 no
 
 ristrette
-
-sì
 
 no
 
@@ -1661,23 +1691,23 @@ Sigle distintive di nazionalità e targa del rimorchio/semirimorchio:
 
 Classe del veicolo:
 a)
-Autocarri1 e trattori a sella
+ Autocarri1 e trattori a sella
 pesanti2 fino a 12 t
 b)
-Rimorchi3
+ Rimorchi3
 c)
-Autotreni5
+ Autotreni5
 d)
-Autobus7
+ Autobus7
 
 e)
 f)
 g)
 
-Autocarri e trattori a sella
+ Autocarri e trattori a sella
 pesanti oltre 12 t
-Semirimorchi4
-Autoarticolato6
+ Semirimorchi4
+ Autoarticolato6
 
 7.
 
@@ -1750,25 +1780,71 @@ Circolazione stradale
 controllato non
 non
 controllato conforme
+
+
+
 
 Impianto di frenatura e suoi
 componenti
 Impianto di scarico
+
 Opacità dei fumi (diesel)
+
 Emissioni gassose (benzina,
+
 gas naturale o gas di petrolio
 liquefatto)
 Sistema di sterzo
-Luci e dispositivi di illuminazione e di segnalazione
+
+Luci e dispositivi di illumina- 
+zione e di segnalazione
 Ruote/pneumatici
-Sospensione (presenza di difetti
+
+Sospensione (presenza di difetti 
 visibili)
 Telaio (presenza di difetti
+
 visibili)
 Odocronografo (montaggio)
+
 Limitatore di velocità
+
 (montaggio e funzione)
-Perdita di carburante e/o olio
+Perdita di carburante e/o olio 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Esito del controllo
 Sospensione dell’uso del veicolo che presenta difetti gravi;
@@ -1785,6 +1861,8 @@ Autorità, agente o ispettore addetto al controllo
 Firma dell’autorità, dell’agente o dell’ispettore addetto al controllo.
 
 24
+
+
 
 741.013.1
 
@@ -1810,110 +1888,45 @@ Sigle distintive di nazionalità e targhe del rimorchio/semirimorchio:
 Impresa di trasporto/indirizzo:
 Conducente:
 Lic. uff.:
-Sì
+ Sì
 Assistente del conducente:
 Lic. uff.:
-Sì
+ Sì
 8. Mittente, indirizzo, luogo di carico:1, 2
 9. Destinatario, indirizzo, luogo di scarico:1, 2
 10. Quantità complessiva delle merci per unità di trasporto (in tonnellate):
 11. Limite di quantità ADR 1.1.3.6 superato
-Sì
+ Sì
+ alla rinfusa
+ imballaggio
 12. Modalità di trasporto
-alla rinfusa
-imballaggio
 
-No
-No
+ No
+ No
 
-No
-cisterna
+ No
+ cisterna
 
 Documenti di bordo
 13. Documento di trasporto:
+ controllato  OMD notifica
 14. Istruzioni scritte:
-15. Accordo bilaterale/multilaterale,
+ controllato  OMD notifica
+15. Accordo bilaterale/multilaterale,  controllato
+ notifica
 autorizzazione nazionale:
-16. Certificato di omologazione dei
+16. Certificato di omologazione dei  controllato
+ notifica
 veicoli:
 17. Certificato di formazione del
+ controllato  OMD notifica
 conducente:
 
-controllato
-controllato
-controllato
-
-OMD
-OMD
-
-notifica
-notifica
-notifica
-
-non applicabile
-non applicabile
-non applicabile
-
-notifica
-
-non applicabile
-
-notifica
-
-non applicabile
-
-controllato
-
-notifica
-
-non applicabile
-
-controllato
-
-notifica
-
-non applicabile
-
-controllato
-
-notifica
-
-non applicabile
-
-controllato
-controllato
-controllato
-
-notifica
-notifica
-notifica
-
-non applicabile
-non applicabile
-non applicabile
-
-controllato
-
-notifica
-
-non applicabile
-
-controllato
-
-notifica
-
-non applicabile
-
-controllato
-
-notifica
-
-non applicabile
-
-controllato
-controllato
-
-OMD
+ non applicabile
+ non applicabile
+ non applicabile
+ non applicabile
+ non applicabile
 
 Operazione di trasporto
 18. Merce autorizzata per il
@@ -1932,60 +1945,47 @@ sull’imballaggio:
 26. Etichetta sulla cisterna/sul
 veicolo:
 
+ controllato
+
+ notifica  non applicabile
+
+ controllato
+
+ notifica  non applicabile
+
+ controllato
+
+ notifica  non applicabile
+
+ controllato
+ controllato
+ controllato
+
+ notifica  non applicabile
+ notifica  non applicabile
+ notifica  non applicabile
+
+ controllato
+
+ notifica  non applicabile
+
+ controllato
+
+ notifica  non applicabile
+
+ controllato
+
+ notifica  non applicabile
+
 25
 
 741.013.1
 
-27. Marcatura dell’unità di trasporto
-(targa arancione/temperatura
-elevata):
-
 Circolazione stradale
 
-controllato
-
-OMD
-
-notifica
-
-non applicabile
-
-controllato
-
-notifica
-
-non applicabile
-
-controllato
-
-notifica
-
-non applicabile
-
-controllato
-
-notifica
-
-non applicabile
-
-notifica
-
-non applicabile
-
-controllato
-
-notifica
-
-non applicabile
-
-controllato
-controllato
-
-notifica
-notifica
-
-non applicabile
-non applicabile
+27. Marcatura dell’unità di trasporto  controllato  OMD  notifica  non applicabile
+(targa arancione/temperatura
+elevata):
 
 Equipaggiamento
 28. Restante attrezzatura
@@ -1996,25 +1996,42 @@ secondo prescrizione speciale:
 scritte:
 31. Estintori:
 
-controllato
+ controllato
 
-OMD
+ notifica  non applicabile
+
+ controllato
+
+ notifica  non applicabile
+
+ controllato
+
+ notifica  non applicabile
+
+ controllato  OMD  notifica  non applicabile
 
 Disposizioni SDR
-32. Divieto di consumare bevande
+32. Divieto di consumare bevande  controllato
 alcoliche
-33. Responsabilità civile aumentata:
-34. Guida sulla corsia di sinistra in
+33. Responsabilità civile aumentata:  controllato
+34. Guida sulla corsia di sinistra in  controllato
 una galleria indicata con il
 segnale «galleria»:
 
+ notifica  non applicabile
+ notifica  non applicabile
+ notifica  non applicabile
+
 Indicazioni supplementari
 35. Se del caso, categoria di rischio più rilevante in
+ Cat. I  Cat. II  Cat. III
 relazione alle infrazioni constatate:
 36. Sanzione per infrazioni
-ammonimento
+ ammonimento ) multa (OMD)  altro (denuncia)
 constatate:
 37. Fermato:
+ Sì
+ No
 38. Osservazioni:
 39. Ora/fine del controllo:
 40. Autorità di controllo/ispettore:
@@ -2024,20 +2041,6 @@ constatate:
 3
 
 26
-
-Cat. I
-
-Cat. II
-
-Cat. III
-
-) multa (OMD)
-
-altro (denuncia)
-
-Sì
-
-No
 
 Da compilare solo se pertinente ai fini di un’infrazione
 Da inserire alla voce «osservazioni» nel caso di servizi di trasporto groupage
