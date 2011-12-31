@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "991.111"
 title: "Verordnung über den Vollzug des Strassenverkehrsrechtes"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/3156/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/3160/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/978"
 format: "pdf"
 ---
@@ -14,51 +14,38 @@ format: "pdf"
 Verordnung
 über den Vollzug des Strassenverkehrsrechtes
 (Strassenverkehrsverordnung, SVV)
-Vom 12. November 1984 (Stand 1. Januar 2011)
+Vom 12. November 1984 (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 2, 5 Abs. 2, 8 Abs. 1 sowie 10 Abs. 2 und 3 des Gesetzes
 über den Vollzug des Strassenverkehrsrechtes vom 6. März 1984 1) sowie § 15 des
-Dekrets
-über
-Gebühren
-für
-Amtshandlungen
-der
-Gemeinden
-(Gemeindegebührendekret, GGebD) vom 28. Oktober 1975 2), 3)
+Dekrets über Gebühren für Amtshandlungen der Gemeinden (Gemeindegebührendekret, GGebD) vom 28. Oktober 1975 2), *
 beschliesst:
 
 1. Allgemeines
 § 1
 Inhalt
 1
-Diese Verordnung regelt den Vollzug der Bundesvorschriften über den
-Strassenverkehr und des Gesetzes über den Vollzug des Strassenverkehrsrechtes
-vom 6. März 1984.
-§ 1a 4) Personenbezeichnungen
+Diese Verordnung regelt den Vollzug der Bundesvorschriften über den Strassenverkehr und des Gesetzes über den Vollzug des Strassenverkehrsrechtes vom
+6. März 1984.
+§ 1a * Personenbezeichnungen
 1
 Die in dieser Verordnung verwendeten Personenbezeichnungen beziehen sich auf
 beide Geschlechter.
 
 1)
 2)
-3)
-
-4)
 
 SAR 991.100
 SAR 661.710
-Fassung gemäss Verordnung vom 18. Februar 2003, in Kraft seit 1. April 2003 (AGS 2003
-S. 67).
-Eingefügt durch Verordnung vom 18. November 1998, in Kraft seit 1. Januar 1999
-(AGS 1998 S. 327).
 
+* Änderungstabellen am Schluss des Erlasses
 AGS Bd. 11 S. 405
 
 1
 
 991.111
+
 § 2
 Bezeichnungen
 1
@@ -69,102 +56,70 @@ b)
 VRV für Verordnung über die Strassenverkehrsregeln vom 13. November
 1962 2);
 c)
-SSV
-für
-Verordnung
-über
-die
-Strassensignalisation
-(Signalisationsverordnung) vom 5. September 1979 3);
-d) 4) VZV für Verordnung über die Zulassung von Personen und Fahrzeugen zum
-Strassenverkehr (Verkehrszulassungsverordnung) vom 27. Oktober 1976 5);
+SSV für Verordnung über die Strassensignalisation (Signalisationsverordnung) vom 5. September 1979 3);
+d) * VZV für Verordnung über die Zulassung von Personen und Fahrzeugen zum
+Strassenverkehr (Verkehrszulassungsverordnung) vom 27. Oktober 1976 4);
 e)
 GVS für Gesetz über den Vollzug des Strassenverkehrsrechtes vom 6. März
-1984 6);
-7)
-ARV 1 für Verordnung über die Arbeits- und Ruhezeit der berufsmässigen
-f)
+1984 5);
+f) * ARV 1 für Verordnung über die Arbeits- und Ruhezeit der berufsmässigen
 Motorfahrzeugführer und -führerinnen (Chauffeurverordnung) vom 19. Juni
-1995 8);
-9)
-g)
-ARV 2 für Verordnung über die Arbeits- und Ruhezeit der berufsmässigen
-Führer von leichten Personentransportfahrzeugen und schweren
-Personenwagen vom 6. Mai 1981 10);
-h) 11) SDR für Verordnung über die Beförderung gefährlicher Güter auf der Strasse
-vom 17. April 1985 12);
-11)
-GGBV für Verordnung über Gefahrgutbeauftragte für die Beförderung
-i)
-gefährlicher
-Güter
-auf
-Strasse,
-Schiene
-und
-Gewässern
-(Gefahrgutbeauftragtenverordnung) vom 15. Juni 2001 13).
+1995 6);
+g) * ARV 2 für Verordnung über die Arbeits- und Ruhezeit der berufsmässigen
+Führer von leichten Personentransportfahrzeugen und schweren Personenwagen vom 6. Mai 1981 7);
+h) * SDR für Verordnung über die Beförderung gefährlicher Güter auf der Strasse
+vom 17. April 1985 8);
+i) * GGBV für Verordnung über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern (Gefahrgutbeauftragtenverordnung) vom 15. Juni 2001 9).
 
-1)
-
-SR 741.01
-SR 741.11
-3)
-SR 741.21
-4)
-Fassung gemäss Verordnung vom 18. Februar 2003, in Kraft seit 1. April 2003 (AGS 2003
-S. 67).
-5)
-SR 741.51
-6)
-SAR 991.100
-7)
-Fassung gemäss Verordnung vom 18. November 1998, in Kraft seit 1. Januar 1999
-(AGS 1998 S. 327).
-8)
-SR 822.221
-9)
-Eingefügt durch Verordnung vom 18. November 1998, in Kraft seit 1. Januar 1999
-(AGS 1998 S. 327).
-10)
-SR 822.222
-11)
-Eingefügt durch Verordnung vom 20. Februar 2002, in Kraft seit 1. April 2002 (AGS 2002
-S. 69).
-12)
-SR 741.621 vom 29. November 2002
-13)
-SR 741.622
-2)
-
-2
-
-991.111
 2. Zuständigkeiten
-2.1. Departement Volkswirtschaft und Inneres 1)
+2.1. Departement Volkswirtschaft und Inneres *
 § 3
 Strassenverkehrsamt
 1
 Das Strassenverkehrsamt ist zuständig für den Vollzug des Strassenverkehrsrechtes, soweit nicht ausdrücklich eine andere Behörde als zuständig erklärt
 wird.
+
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
+
 2
+
+SR 741.01
+SR 741.11
+SR 741.21
+SR 741.51
+SAR 991.100
+SR 822.221
+SR 822.222
+SR 741.621 vom 29. November 2002
+SR 741.622
+
+991.111
+2
+
 Das Strassenverkehrsamt gibt die Kontrollschilder ab. Es kann besonders begehrte
-Kontrollschilder öffentlich versteigern. 2)
+Kontrollschilder öffentlich versteigern. *
+
 § 4
 Polizeikommando
-1
 Das Polizeikommando ist zuständig für
-a) 3) …
-b) 3) …
-c) 3) …
+a) * …
+b) * …
+c) * …
 d)
 die Bewilligung zur Verwendung von Lautsprechern an Motorfahrzeugen und
 Anhängern;
-e) 4) die Bewilligung motorsportlicher Veranstaltungen auf allen öffentlichen
+e) * die Bewilligung motorsportlicher Veranstaltungen auf allen öffentlichen
 Strassen gemäss Art. 52 SVG und Art. 94–95 VRV;
-ebis) 5) die Bewilligung anderer sportlicher sowie kultureller und kommerzieller
-Veranstaltungen auf Kantonsstrassen;
-eter) 5) Verkehrsanordnungen und Signalisationen von insgesamt max. 8 Tagen Dauer
+ebis) * die Bewilligung anderer sportlicher sowie kultureller und kommerzieller Veranstaltungen auf Kantonsstrassen;
+eter) * Verkehrsanordnungen und Signalisationen von insgesamt max. 8 Tagen Dauer
 gemäss Art. 3 Abs. 6 SVG und Art. 107 Abs. 4 SSV i.V.m. § 4 lit. e und ebis;
 f)
 die Bewilligung zur Durchführung von Versuchsfahrten im Sinne von Art. 53
@@ -176,236 +131,121 @@ h)
 die Bewilligung für Gesellschaftswagen im Linienverkehr zum Mitführen von
 Anhängern und für die Benützung von Strassen, die nicht für 2,5 m breite
 Fahrzeuge geöffnet sind;
-
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-Fassung gemäss Ziff. 123 der Verordnung 1 über die Umsetzung der Regierungsreform
-vom 10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 462).
-Eingefügt durch Verordnung vom 16. Juni 1999, in Kraft seit 1. September 1999
-(AGS 1999 S. 126).
-Aufgehoben durch Verordnung vom 12. Juli 2000, in Kraft seit 1. September 2000
-(AGS 2000 S. 146).
-Fassung gemäss Verordnung vom 14. März 2007, in Kraft seit 1. Mai 2007 (AGS 2007
-S. 31).
-Eingefügt durch Verordnung vom 14. März 2007, in Kraft seit 1. Mai 2007 (AGS 2007
-S. 31).
-
-3
-
-991.111
-i) 1) …
+i) * …
 k)
 die Kontrolle über die gewerbsmässige Vermietung von Motorfahrzeugen im
 Rahmen von Art. 70 VZV;
 l)
 die Meldung der Strassenverkehrsunfälle nach Art. 128 Abs. 3 VZV;
-m) 2) die Durchführung von Verkehrskontrollen nach Art. 130 ff. VZV, für die
+m) * die Durchführung von Verkehrskontrollen nach Art. 130 ff. VZV, für die
 Durchführung von Strassen- und Betriebskontrollen betreffend die Arbeits-,
-Lenk- und Ruhezeit der berufsmässigen Motorfahrzeugführer und führerinnen nach ARV 1 und ARV 2 sowie für die Kontrolle der
-Gefahrguttransporte auf der Strasse nach Art. 34 Abs. 2bis SDR;
-n) 3) …
-o) 4) den Vollzug sämtlicher übriger Vorschriften, in denen das
-Strassenverkehrsrecht des Bundes die Polizeiorgane als zuständig erklärt;
-vorbehalten bleiben besondere Abmachungen mit den Gemeinden und mit
-Privaten;
-p) 5) …
-q) 6) …
-§ 5 7)
+Lenk- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen nach ARV 1 und ARV 2 sowie für die Kontrolle der Gefahrguttransporte auf der Strasse nach Art. 34 Abs. 2bis SDR;
+n) * …
+o) * den Vollzug sämtlicher übriger Vorschriften, in denen das Strassenverkehrsrecht des Bundes die Polizeiorgane als zuständig erklärt; vorbehalten bleiben
+besondere Abmachungen mit den Gemeinden und mit Privaten;
+p) * …
+q) * …
+1
 
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-6)
-
-7)
-
-4
+§ 5*
 
 …
 
-Aufgehoben durch Verordnung vom 6. November 1996, in Kraft seit 1. Januar 1997
-(AGS 1996 S. 353).
-Fassung gemäss Verordnung vom 20. Februar 2002, in Kraft seit 1. April 2002 (AGS 2002
-S. 69).
-Aufgehoben durch Verordnung vom 8. November 2006, in Kraft seit 1. Januar 2007
-(AGS 2006 S. 234).
-Fassung gemäss Verordnung vom 19. April 2000, in Kraft seit 1. Juli 2000 (AGS 2000
-S. 76).
-Aufgehoben durch Verordnung vom 22. Januar 1990, in Kraft seit 1. März 1990
-(AGS Bd. 13 S. 215).
-Aufgehoben durch Verordnung vom 12. Juli 2000, in Kraft seit 1. September 2000
-(AGS 2000 S. 146).
-Aufgehoben durch Verordnung vom 18. November 1998, in Kraft seit 1. Januar 1999
-(AGS 1998 S. 327).
+3
 
 991.111
-2.2. Departement Bau, Verkehr und Umwelt 1)
-§ 6 2) Departement Bau, Verkehr und Umwelt 1)
+2.2. Departement Bau, Verkehr und Umwelt *
+§ 6*
+Departement Bau, Verkehr und Umwelt *
 1
-Das Departement Bau, Verkehr und Umwelt ist zuständig für 3)
-a) 4) die in die kantonale Zuständigkeit fallenden Verkehrsanordnungen,
-Signalisationen, inklusive sämtlicher Wegweisungen und Markierungen auf
-Kantonsstrassen gemäss § 1 des Gesetzes über den Vollzug des
-Strassenverkehrsrechtes 5);
+Das Departement Bau, Verkehr und Umwelt ist zuständig für *
+a) * die in die kantonale Zuständigkeit fallenden Verkehrsanordnungen, Signalisationen, inklusive sämtlicher Wegweisungen und Markierungen auf Kantonsstrassen gemäss § 1 des Gesetzes über den Vollzug des Strassenverkehrsrechtes 1);
 b)
 die Zustimmung zu Strassenreklamen im Sinne von § 3 Abs. 3 GVS;
 c)
 die Aufsicht über Verkehrsanordnungen, Signalisationen, Markierungen und
 Strassenreklamen auf Gemeindestrassen und privaten Strassen;
-d) 4) die Anschaffung, das Aufstellen, den Unterhalt und die Erneuerung der
-Signale und Markierungen auf Kantonsstrassen;
+d) * die Anschaffung, das Aufstellen, den Unterhalt und die Erneuerung der Signale und Markierungen auf Kantonsstrassen;
 e)
-die Bewilligung zum Aufbruch von Kantonsstrassen und zur Ablage von
-Materialien.
+die Bewilligung zum Aufbruch von Kantonsstrassen und zur Ablage von Materialien.
 
-2.2bis. Departement Gesundheit und Soziales 1)
-§ 6a 6) Kantonales Laboratorium 7)
+2.2bis. Departement Gesundheit und Soziales *
+§ 6a * Kantonales Laboratorium 2)
 1
-Das Kantonale Laboratorium 7) ist zuständig für den Vollzug der GGBV im Sinne
+Das Kantonale Laboratorium 3) ist zuständig für den Vollzug der GGBV im Sinne
 von Art. 25 Abs. 1 GGBV sowie für die Kontrollen im Sinne von Art. 34
-Abs. 2quinquies SDR 8).
+Abs. 2quinquies SDR 4).
 
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-6)
-
-7)
-8)
-
-Fassung gemäss Ziff. 123 der Verordnung 1 über die Umsetzung der Regierungsreform
-vom 10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 462).
-Fassung gemäss Verordnung vom 12. Juli 2000, in Kraft seit 1. September 2000 (AGS 2000
-S. 146).
-Fassung des Einleitungssatzes gemäss Ziff. 123 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS 2005
-S. 462).
-Fassung gemäss Verordnung vom 7. November 2007, in Kraft seit 1. Januar 2008
-(AGS 2007 S. 483).
-SAR 991.100
-Eingefügt durch Verordnung vom 20. Februar 2002, in Kraft seit 1. April 2002 (AGS 2002
-S. 69).
-Heute: Amt für Verbraucherschutz
-Heute: Art. 27 AbS. 4–6
-
-5
-
-991.111
 2.3. Gemeinden
 § 7
 Gemeinderat
 1
 Der Gemeinderat ist zuständig für:
 a)
-die Verkehrsanordnungen, Signalisationen und Markierungen auf
-Gemeindestrassen sowie privaten Strassen gemäss § 1 GVS;
+die Verkehrsanordnungen, Signalisationen und Markierungen auf Gemeindestrassen sowie privaten Strassen gemäss § 1 GVS;
 b)
 die Bewilligung von Strassenreklamen gemäss § 3 GVS;
 c)
-die Bewilligung für die Verwendung von Motorfahrzeugen und
-Motorfahrrädern
-abseits
-öffentlicher
-Strassen
-zu
-Sportund
-Vergnügungszwecken gemäss § 6 GVS;
+die Bewilligung für die Verwendung von Motorfahrzeugen und Motorfahrrädern abseits öffentlicher Strassen zu Sport- und Vergnügungszwecken gemäss
+§ 6 GVS;
 d)
 die Bewilligung für das Abstellen von Fahrzeugen ohne Kontrollschilder auf
 Gemeindestrassen gemäss Art. 20 Abs. 2 VRV;
-e) 1) …
-f) 2) den Vollzug von ARV 1 und ARV 2 wie folgt:
+1)
+2)
+3)
+4)
+
+4
+
+SAR 991.100
+Heute: Amt für Verbraucherschutz
+Heute: Amt für Verbraucherschutz
+Heute: Art. 27 und 28 der Verordnung über die Kontrolle des Strassenverkehrs (Strassenverkehrskontrollverordnung, SKV) vom 28. März 2007 (SR 741.013)
+
+991.111
+e) * …
+f) * den Vollzug von ARV 1 und ARV 2 wie folgt:
 1.
 Führung eines Verzeichnisses der unterstellten Betriebe;
 2.
 Überprüfung, ob die verlangten Kontrollmittel geführt werden;
 3.
-Abgabe der vorgeschriebenen Arbeitsbücher an die Unternehmer;
-Führen einer Liste über die jedem Unternehmer abgegebenen
-Arbeitsbücher, deren Nummern zu notieren sind;
+Abgabe der vorgeschriebenen Arbeitsbücher an die Unternehmer; Führen einer Liste über die jedem Unternehmer abgegebenen Arbeitsbücher, deren Nummern zu notieren sind;
 4.
-Berichterstattung am Ende jedes zweiten Jahres zuhanden des
-Polizeikommandos;
-g) 3) die Bewilligung für radsportliche Veranstaltungen auf Gemeindestrassen
-sowie auf öffentlichen Strassen privater Eigentümer.
+Berichterstattung am Ende jedes zweiten Jahres zuhanden des Polizeikommandos;
+g) * die Bewilligung für radsportliche Veranstaltungen auf Gemeindestrassen sowie auf öffentlichen Strassen privater Eigentümer.
 2
 Das Departement Volkswirtschaft und Inneres kann, sofern die personellen und
-fachlichen Voraussetzungen gegeben sind, den Gemeinderat ermächtigen, 4)
-a) 5) die Arbeits-, Lenk- und Ruhezeit der berufsmässigen Motorfahrzeugführer
+fachlichen Voraussetzungen gegeben sind, den Gemeinderat ermächtigen, *
+a) * die Arbeits-, Lenk- und Ruhezeit der berufsmässigen Motorfahrzeugführer
 und -führerinnen nach ARV 1 und ARV 2 selber zu kontrollieren. Werden
 Mängel festgestellt, erstattet die Gemeindebehörde Strafanzeige bei der
 Staatsanwaltschaft;
-
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-6
-
-Aufgehoben durch Verordnung vom 22. Januar 1990, in Kraft seit 1. März 1990
-(AGS Bd. 13 S. 215).
-Fassung gemäss Verordnung vom 18. November 1998, in Kraft seit 1. Januar 1999
-(AGS 1998 S. 327).
-Eingefügt durch Verordnung vom 18. Dezember 1989, in Kraft seit 1. Januar 1990
-(AGS Bd. 13 S. 167).
-Fassung gemäss Ziff. 123 der Verordnung 1 über die Umsetzung der Regierungsreform
-vom 10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 462).
-Fassung vom 23. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-12)
-
-991.111
-b) 1) im Innerortsbereich die Kontrollen nach Art. 130 ff. VZV vorzunehmen und
+b) * im Innerortsbereich die Kontrollen nach Art. 130 ff. VZV vorzunehmen und
 Anzeigen zu erstatten. In Ausnahmefällen kann für einzelne Strecken die
 Kontrollermächtigung auch für den Ausserortsbereich erteilt werden. Die
-Gemeinden melden periodisch die vorgesehenen Kontrollen. Die
-Kantonspolizei überwacht und koordiniert den Vollzug.
-§ 7bis 2) Einwohnerkontrolle
+Gemeinden melden periodisch die vorgesehenen Kontrollen. Die Kantonspolizei überwacht und koordiniert den Vollzug.
+§ 7bis * Einwohnerkontrolle
 1
-Die Einwohnerkontrollen prüfen die Identität der Gesuchstellerinnen und
-Gesuchsteller für einen Lernfahr- oder Führerausweis im Sinne von Art. 11 Abs. 1
-und 3 VZV, kleben deren Passfoto auf die Gesuchsunterlagen und leiten diese an das
+Die Einwohnerkontrollen prüfen die Identität der Gesuchstellerinnen und Gesuchsteller für einen Lernfahr- oder Führerausweis im Sinne von Art. 11 Abs. 1 und
+3 VZV, kleben deren Passfoto auf die Gesuchsunterlagen und leiten diese an das
 Strassenverkehrsamt weiter.
 2
 Sie erheben dafür eine Gebühr gemäss § 15 Abs. 1 lit. h GGebD.
 3
-Das Strassenverkehrsamt stellt den Einwohnerkontrollen Klebematerial und
-frankierte Antwortcouverts unentgeltlich zur Verfügung.
+Das Strassenverkehrsamt stellt den Einwohnerkontrollen Klebematerial und frankierte Antwortcouverts unentgeltlich zur Verfügung.
 4
-Für die Auflage der Gesuchsformulare auf den Gemeinden kann das
-Strassenverkehrsamt eine angemessene Entschädigung ausrichten.
+Für die Auflage der Gesuchsformulare auf den Gemeinden kann das Strassenverkehrsamt eine angemessene Entschädigung ausrichten.
 
-2.4. Private 3)
-§ 7a 3) Begleitung von Ausnahmetransporten
+2.4. Private *
+§ 7a * Begleitung von Ausnahmetransporten
 1
-Der Regierungsrat kann die Begleitung von Ausnahmetransporten Privaten
-übertragen.
+Der Regierungsrat kann die Begleitung von Ausnahmetransporten Privaten übertragen.
 
+5
+
+991.111
 3. Verkehrsanordnungen, Signalisationen und Markierungen
 § 8
 
@@ -413,44 +253,26 @@ Verkehrsanordnungen im Bereiche von Verzweigungen mit Kantons- und
 Gemeindestrassen
 1
 Verzweigungen im Sinne von § 1 Abs. 1 GVS sind Kreuzungen, Gabelungen oder
-Einmündungen von Fahrbahnen. Ihnen gleichgestellt sind Ausfahrten aus
-Parkplätzen, Tankstellen, Garagen, Fabriken, Höfen und dergleichen.
-
-1)
-
-2)
-
-3)
-
-Fassung gemäss Verordnung vom 6. November 1996, in Kraft seit 1. Januar 1997
-(AGS 1996 S. 353).
-Eingefügt durch Verordnung vom 18. Februar 2003, in Kraft seit 1. April 2003 (AGS 2003
-S. 67).
-Eingefügt durch Verordnung vom 19. April 2000, in Kraft seit 1. Juli 2000 (AGS 2000
-S. 76).
-
-7
-
-991.111
+Einmündungen von Fahrbahnen. Ihnen gleichgestellt sind Ausfahrten aus Parkplätzen, Tankstellen, Garagen, Fabriken, Höfen und dergleichen.
 2
-
 Verkehrsanordnungen, Signalisationen und Markierungen auf Gemeindestrassen
 und privaten Strassen fallen in die Zuständigkeit des Departements Bau, Verkehr
 und Umwelt, soweit sie sich auf Verzweigungen mit Kantonsstrassen beziehen oder
-die Verkehrssicherheit auf solchen Verzweigungen beeinträchtigen können. 1)
+die Verkehrssicherheit auf solchen Verzweigungen beeinträchtigen können. *
 3
 Verkehrsanordnungen, die wesentliche Auswirkungen auf Kantonsstrassen haben
-können, bedürfen der Zustimmung des Departements Bau, Verkehr und Umwelt. 1)
-
-§ 9 1) Zentrale Kartei
-1
+können, bedürfen der Zustimmung des Departements Bau, Verkehr und Umwelt. *
+§ 9*
+Zentrale Kartei
 Das Departement Bau, Verkehr und Umwelt führt über Verkehrsanordnungen im
 Kanton eine zentrale Kartei.
+
+1
+
 § 10
 Meldungen der Gemeinden
-Die Gemeinden melden Verkehrsanordnungen, die gemäss Art. 107 SSV
-veröffentlicht werden müssen, vor der Publikation dem Departement Bau, Verkehr
-und Umwelt. 1)
+Die Gemeinden melden Verkehrsanordnungen, die gemäss Art. 107 SSV veröffentlicht werden müssen, vor der Publikation dem Departement Bau, Verkehr und
+Umwelt. *
 2
 Bewilligungen für motorsportliche Veranstaltungen abseits öffentlicher Strassen
 sind jeweils auch dem Polizeikommando zuzustellen.
@@ -458,110 +280,64 @@ sind jeweils auch dem Polizeikommando zuzustellen.
 
 § 11
 Veröffentlichung
-Die Behörde, die eine Verkehrsanordnung erlassen hat, ist zuständig für die
-Veröffentlichung. Sie trägt die Kosten mit Ausnahme der Kosten bei
-Verkehrsanordnungen für private Ein- und Ausfahrten, die nach dem
-Verursacherprinzip zu verrechnen sind. 2)
+Die Behörde, die eine Verkehrsanordnung erlassen hat, ist zuständig für die Veröffentlichung. Sie trägt die Kosten mit Ausnahme der Kosten bei Verkehrsanordnungen für private Ein- und Ausfahrten, die nach dem Verursacherprinzip zu verrechnen
+sind. *
 2
-Die Gemeinden melden dem Departement Bau, Verkehr und Umwelt ihr
-kommunales Publikationsorgan für Verkehrsanordnungen. 3)
+Die Gemeinden melden dem Departement Bau, Verkehr und Umwelt ihr kommunales Publikationsorgan für Verkehrsanordnungen. *
 3
 Die Einsprachefrist richtet sich nach dem Datum der Publikation im kantonalen
 Amtsblatt.
 4
 In der Veröffentlichung im kommunalen Publikationsorgan ist auf das für den
-Fristenlauf massgebende Datum der Veröffentlichung im kantonalen Amtsblatt
-hinzuweisen.
+Fristenlauf massgebende Datum der Veröffentlichung im kantonalen Amtsblatt hinzuweisen.
 5
 Den von einem Fahr- oder Parkierungsverbot direkt betroffenen Grundeigentümern
-ist die Publikation rechtzeitig anzuzeigen, sofern dies ohne übermässige
-Verzögerung oder Erschwerung des Verfahrens möglich ist.
+ist die Publikation rechtzeitig anzuzeigen, sofern dies ohne übermässige Verzögerung oder Erschwerung des Verfahrens möglich ist.
 1
 
-1)
-
-2)
-
-3)
-
-8
-
-Fassung gemäss Ziff. 123 der Verordnung 1 über die Umsetzung der Regierungsreform
-vom 10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 462).
-Fassung gemäss Verordnung vom 12. Juli 2000, in Kraft seit 1. September 2000 (AGS 2000
-S. 146).
-Fassung gemäss Ziff. 123 der Verordnung 1 über die Umsetzung der Regierungsreform
-vom 10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 463).
+6
 
 991.111
 § 12
 Ausnahmen
 1
-Die Behörde, die eine Verkehrsanordnung erlassen hat, ist zuständig für die
-Bewilligung von Ausnahmen im Sinne von Art. 17 Abs. 1 SSV.
-§ 13 1) Beratung
-1
+Die Behörde, die eine Verkehrsanordnung erlassen hat, ist zuständig für die Bewilligung von Ausnahmen im Sinne von Art. 17 Abs. 1 SSV.
+§ 13 * Beratung
 Dem Departement Bau, Verkehr und Umwelt obliegt die Beratung der Gemeinden
-und Privaten. 2)
+und Privaten. *
 2
 Für die Kosten eines Verkehrsgutachtens gemäss Art. 108 Abs. 4 SSV und für die
 Beratung stellt das Departement Bau, Verkehr und Umwelt Gemeinden und Privaten
-Rechnung nach Aufwand. 2)
+Rechnung nach Aufwand. *
 3
 Der Kostenansatz liegt nach Massgabe der Tätigkeit pro Stunde zwischen Fr. 75.–
-und Fr. 190.–. Die Auslagen richten sich nach der Verordnung über Spesen,
-Sitzungsgelder und übrige Entschädigungen vom 31. Januar 2001 3). 4)
+und Fr. 190.–. Die Auslagen richten sich nach der Verordnung über Spesen, Sitzungsgelder und übrige Entschädigungen vom 31. Januar 2001 1). *
+1
 
 4. Strassenreklamen
-§ 14 5) Zustimmung des Departements Bau, Verkehr und Umwelt 5)
+§ 14 * Zustimmung des Departements Bau, Verkehr und Umwelt *
 1
-Gesuche für Strassenreklamen im Bereiche von Kantonsstrassen und
-Gemeindestrassen im Verzweigungsbereich mit Kantonsstrassen gemäss § 3 des
-Gesetzes über den Vollzug des Strassenverkehrsrechtes sind vom Gemeinderat samt
-den erforderlichen Unterlagen dem Departement Bau, Verkehr und Umwelt zur
-Zustimmung weiterzuleiten.
+Gesuche für Strassenreklamen im Bereiche von Kantonsstrassen und Gemeindestrassen im Verzweigungsbereich mit Kantonsstrassen gemäss § 3 des Gesetzes über
+den Vollzug des Strassenverkehrsrechtes sind vom Gemeinderat samt den erforderlichen Unterlagen dem Departement Bau, Verkehr und Umwelt zur Zustimmung weiterzuleiten.
 2
 Im Bereiche der Strassen nach Absatz 1 befinden sich Strassenreklamen, die der
 Fahrzeugführer auf Kantonsstrassen wahrnehmen kann.
-§ 14a 6) Ausnahmen von der Bewilligungspflicht
+§ 14a * Ausnahmen von der Bewilligungspflicht
 1
 Temporäre Strassenreklamen, die baurechtlich bewilligungsfrei sind, sind auch
 strassenverkehrsrechtlich nicht bewilligungspflichtig.
 
-1)
-
-2)
-
-3)
-4)
-
-5)
-
-6)
-
-Fassung gemäss Verordnung vom 12. Juli 2000, in Kraft seit 1. September 2000 (AGS 2000
-S. 146).
-Fassung gemäss Ziff. 123 der Verordnung 1 über die Umsetzung der Regierungsreform
-vom 10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 463).
-SAR 165.171
-Eingefügt durch Verordnung vom 10. September 2003, in Kraft seit 1. Januar 2004
-(AGS 2003 S. 309).
-Fassung gemäss Verordnung vom 7. November 2007, in Kraft seit 1. Januar 2008
-(AGS 2007 S. 483).
-Eingefügt durch Ziff. II. der Allgemeinen Verordnung zum Baugesetz (ABauV) vom
-18. November 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 500).
-
-9
-
-991.111
-5. Zulassung von Veteranenfahrzeugen 1)
-§ 15 2) Wechselkontrollschilder für Veteranenfahrzeuge
+5. Zulassung von Veteranenfahrzeugen *
+§ 15 * Wechselkontrollschilder für Veteranenfahrzeuge
 1
 Ein
 Wechselschild
 oder
 Wechselschilderpaar
 20 Veteranenfahrzeuge erteilt.
+§ 16 *
+
+1)
 
 wird
 
@@ -569,68 +345,139 @@ für
 
 maximal
 
-§ 16 3) …
-§ 17 3) …
-§ 18 3) …
+…
+
+SAR 165.171
+
+7
+
+991.111
+§ 17 *
+
+…
+
+§ 18 *
+
+…
 
 6. Verkehrsmedizinische Untersuchungen und
 Spezialuntersuchungen
 § 19
-Zuständigkeit
+Arten von Vertrauensärztinnen und Vertrauensärzten *
 1
-Für die verkehrsmedizinischen Untersuchungen sind zuständig:
-a)
-die Privatärzte für die ärztlichen Untersuchungen der Führerausweisinhaber
-von mehr als 70 Jahren;
-b)
-die Bezirksärzte und deren Stellvertreter für alle übrigen ärztlichen
-Untersuchungen;
-c)
-die Kliniken der Kantonsspitäler und die Psychiatrische Klinik Königsfelden
-für Spezialabklärungen.
+Vertrauensärztinnen und Vertrauensärzte der Stufe 1 führen die periodischen verkehrsmedizinischen Kontrolluntersuchungen von Personen über 70 Jahren durch, die
+über einen Führerausweis der 3. Gruppe gemäss Anhang 1 zur VZV verfügen. *
+a) * …
+b) * …
+c) * …
 2
-In besonderen Fällen kann das Strassenverkehrsamt weitere Spezialstellen mit
-Untersuchungen betrauen.
+Vertrauensärztinnen und Vertrauensärzte der Stufe 2 führen sämtliche vertrauensärztlichen Untersuchungen im Sinne der VZV durch. *
 3
-Das Strassenverkehrsamt bezeichnet die für die verkehrspsychologischen
-Eignungsuntersuchungen zuständigen Stellen.
+…*
+§ 19a * Weiterbildung
+Die Weiterbildung der Vertrauensärztinnen und Vertrauensärzte umfasst die für die
+Beurteilung der Fahreignung erforderlichen Teilgebiete aus insbesondere folgenden
+Themenbereichen: Strassenverkehrsrecht (medizinische Mindestanforderungen,
+Verfahrensabläufe usw.), Neurologie und Neuropsychologie, Psychiatrie, Ophtalmologie, Motorik, Kardiologie, Endokrinologie, Pneumologie, Diabetologie.
+2
+Die Weiterbildung für die Stufe 1 dauert mindestens acht Stunden, diejenige für
+die Stufe 2 zusätzlich mindestens vier Stunden.
+3
+Nach jeweils fünf Jahren ist eine zusätzliche Weiterbildung zu absolvieren. Diese
+dauert für die Stufe 1 mindestens acht Stunden, für die Stufe 2 mindestens zusätzlich
+vier Stunden.
+4
+Die Weiterbildung der Vertrauensärztinnen und Vertrauensärzte wird vom Strassenverkehrsamt unter der fachlichen Aufsicht des Kantonsspitals Aarau, des Kantonsspitals Baden, der Psychiatrischen Dienste Aargau oder von anderen geeigneten
+medizinischen Institutionen durchgeführt.
+1
 
-1)
+§ 19b * Ernennung
+Das Strassenverkehrsamt ernennt die Vertrauensärztinnen und Vertrauensärzte
+gemäss der VZV. Es bezeichnet die weiteren für die verkehrspsychologischen und
+verkehrsmedizinischen Eignungsuntersuchungen zuständigen Fachstellen oder
+Fachpersonen.
 
-2)
+1
 
-3)
-
-10
-
-Eingefügt durch Verordnung vom 28. September 1994, in Kraft seit 1. Oktober 1994
-(AGS Bd. 14 S. 658).
-Fassung gemäss Verordnung vom 24. Oktober 2001, in Kraft seit 1. Januar 2002
-(AGS 2001 S. 244).
-Aufgehoben durch Verordnung vom 22. Januar 1990, in Kraft seit 1. März 1990
-(AGS Bd. 13 S. 215).
+8
 
 991.111
+2
+
+Voraussetzungen für die Ernennung zur Vertrauensärztin oder zum Vertrauensarzt
+sind:
+a)
+Berufsausübungsbewilligung im Sinne der kantonalen Gesundheitsgesetzgebung,
+b)
+abgeschlossene Weiterbildung für die entsprechende Stufe,
+c)
+zweckmässige Räumlichkeiten und medizinische Ausrüstung, um die Untersuchungen fachgerecht durchführen zu können.
+3
+Die Liste der Vertrauensärztinnen und Vertrauensärzte wird vom Strassenverkehrsamt veröffentlicht.
+§ 19c * Aufsicht über die vertrauensärztliche Tätigkeit
+Das Strassenverkehrsamt kann die vertrauensärztliche Tätigkeit jederzeit einer
+Überprüfung unterziehen.
+
+1
+
+§ 19d * Ende der vertrauensärztlichen Tätigkeit
+Die vertrauensärztliche Tätigkeit endet
+a)
+mit dem Rücktritt der Vertrauensärztin oder des Vertrauensarztes,
+b)
+mit dem Widerruf der Ernennung durch das Strassenverkehrsamt bei Wegfall
+der Ernennungsvoraussetzungen, bei nicht besuchter Weiterbildung oder aus
+anderen triftigen Gründen,
+c)
+auf Ende des Jahres, in dem das 70. Altersjahr vollendet ist.
+
+1
+
+§ 19e * Mitwirkungs- und Meldepflichten
+Die zu untersuchende Person ist verpflichtet, Auskunft darüber zu erteilen, ob und
+mit welchem Ergebnis sie zum gleichen Zweck schon von einer anderen Ärztin oder
+einem anderen Arzt untersucht worden ist. Sie hat die Namen und Adressen der
+vorbehandelnden Ärztinnen und Ärzte anzugeben und bei der Beschaffung der notwendigen Unterlagen über die Behandlungen und deren Ergebnisse mitzuwirken.
+2
+Das Strassenverkehrsamt ist berechtigt, der Vertrauensärztin beziehungsweise dem
+Vertrauensarzt umfassende Akteneinsicht zu gewähren.
+3
+Vertrauensärztinnen und Vertrauensärzte sind verpflichtet, untersuchte Personen,
+bei denen die Eignung zum sicheren Führen von Motorfahrzeugen wegen körperlicher oder geistiger Krankheiten, Gebrechen oder Süchten nicht mehr besteht, unverzüglich dem Strassenverkehrsamt zu melden.
+4
+Fallen die Voraussetzungen für die Ernennung nachträglich weg, benachrichtigt die
+Vertrauensärztin oder der Vertrauensarzt umgehend das Strassenverkehrsamt.
+1
+
+§ 19f * Untersuchungskosten
+Die Kosten für die vertrauensärztlichen Untersuchungen sowie für allfällig notwendige Zusatzaufwendungen sind von der untersuchten Person zu tragen.
+
+1
+
+9
+
+991.111
+2
+
+Kostenabrechnungen erfolgen zwischen Vertrauensärztin oder Vertrauensarzt und
+untersuchter Person entsprechend den geltenden Arzttarifen.
+
 7. Verkehrsunterricht für fehlbare Fahrzeuglenker
 § 20
 Anordnung
 1
-Das Strassenverkehrsamt kann für Fahrzeugführer, die wiederholt in
-verkehrsgefährdender Weise gegen Verkehrsregeln verstossen haben,
-Verkehrsunterricht anordnen, insbesondere wegen Nichtbeherrschens des
-Fahrzeuges und wegen Fahrens in angetrunkenem Zustand (Art. 40 und 41 VZV).
+Das Strassenverkehrsamt kann für Fahrzeugführer, die wiederholt in verkehrsgefährdender Weise gegen Verkehrsregeln verstossen haben, Verkehrsunterricht anordnen, insbesondere wegen Nichtbeherrschens des Fahrzeuges und wegen Fahrens
+in angetrunkenem Zustand (Art. 40 und 41 VZV).
 
-7bis. Weitergabe von Daten 1)
-§ 20a 1) Zugriff auf Daten des Strassenverkehrsamtes
+7bis. Weitergabe von Daten *
+§ 20a * Zugriff auf Daten des Strassenverkehrsamtes
 1
 Die Gemeindepolizeistellen mit verkehrspolizeilichen Funktionen erhalten für die
-Kontrolle der Fahrberechtigung der Lenker und der Verkehrsberechtigung von
-Fahrzeugen sowie für die Identifikation der Halter im elektronischen Abrufverfahren
+Kontrolle der Fahrberechtigung der Lenker und der Verkehrsberechtigung von Fahrzeugen sowie für die Identifikation der Halter im elektronischen Abrufverfahren
 Lesezugriff auf die Daten des Strassenverkehrsamtes gemäss Anhang.
 2
-Das Strassenverkehrsamt kann zur Verminderung des Aufwandes für die
-Auskunftserteilung benachbarten kantonalen und kommunalen Polizeistellen sowie
-den Zollämtern im Kanton den Lesezugriff gemäss Absatz 1 gewähren.
+Das Strassenverkehrsamt kann zur Verminderung des Aufwandes für die Auskunftserteilung benachbarten kantonalen und kommunalen Polizeistellen sowie den
+Zollämtern im Kanton den Lesezugriff gemäss Absatz 1 gewähren.
 3
 Das Strassenverkehrsamt kann privaten und ausserkantonalen Prüfstellen, die im
 Auftrag des Kantons amtliche Nachkontrollen von Fahrzeugen durchführen, zum
@@ -638,11 +485,9 @@ Zwecke der Fahrzeugprüfung Daten gemäss den Ziffern 1, 2 und 4 des Anhangs im
 elektronischen Abrufverfahren zugänglich machen.
 4
 Es kann zudem den Versicherungsunternehmen, die in der Schweiz als Anbieter
-der Motorfahrzeughaftpflichtversicherung zugelassen sind, für deren eigene
-Versicherte zur Kontrolle der Angaben in hinterlegten Versicherungsnachweisen
-sowie zur Kontrolle der In- und Ausserverkehrsetzungen von Fahrzeugen im
-elektronischen Abrufverfahren Lesezugriff auf die Daten gemäss den Ziffern 1, 2
-und 4 des Anhangs gewähren. 2)
+der Motorfahrzeughaftpflichtversicherung zugelassen sind, für deren eigene Versicherte zur Kontrolle der Angaben in hinterlegten Versicherungsnachweisen sowie
+zur Kontrolle der In- und Ausserverkehrsetzungen von Fahrzeugen im elektronischen Abrufverfahren Lesezugriff auf die Daten gemäss den Ziffern 1, 2 und 4 des
+Anhangs gewähren. *
 
 8. Übergangs- und Schlussbestimmungen
 § 21
@@ -651,97 +496,69 @@ und 4 des Anhangs gewähren. 2)
 Die beim Inkrafttreten dieser Verordnung hängigen Verfahren werden nach altem
 Recht durchgeführt.
 
-1)
-
-2)
-
-Eingefügt durch Verordnung vom 18. November 1998, in Kraft seit 1. Januar 1999
-(AGS 1998 S. 327).
-Eingefügt durch Verordnung vom 24. Oktober 2001, in Kraft seit 1. Januar 2002
-(AGS 2001 S. 244).
-
-11
+10
 
 991.111
-§ 22 1) Weisungen
+§ 22 * Weisungen
 1
 Das Departement Volkswirtschaft und Inneres und das Departement Bau, Verkehr
-und Umwelt können für den Vollzug der Strassenverkehrsvorschriften interne
-Weisungen erlassen, insbesondere für die Ausnahmen von der Bewilligungspflicht
-gemäss § 3 Abs. 1 GVS, die Verkehrsanordnungen, Signalisationen und
-Markierungen.
+und Umwelt können für den Vollzug der Strassenverkehrsvorschriften interne Weisungen erlassen, insbesondere für die Ausnahmen von der Bewilligungspflicht gemäss § 3 Abs. 1 GVS, die Verkehrsanordnungen, Signalisationen und Markierungen.
 § 23
-Änderung geltenden Rechts 2)
+Änderung geltenden Rechts *
 Die Verordnung über die Delegation von Kompetenzen des Regierungsrates vom
-8. November 1982 3) wird wie folgt ergänzt:
+8. November 1982 1) wird wie folgt ergänzt:
 Text im betreffenden Erlass eingefügt.
 2
 Die Verordnung über die von der Kantonspolizei zu beziehenden Gebühren vom
-24. April 1996 4) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt. 5)
+24. April 1996 2) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt. *
 3
-Die Verordnung über die Gebühren auf dem Gebiete des Gesundheits- und
-Zivilschutzwesens vom 10. Juni 1991 6) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt. 7)
+Die Verordnung über die Gebühren auf dem Gebiete des Gesundheits- und Zivilschutzwesens vom 10. Juni 1991 3) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt. *
 1
 
 § 24
 Aufhebung bisherigen Rechts
-1
 Es sind aufgehoben:
 a)
 die Vollziehungsverordnung zum Bundesgesetz über den Motorfahrzeug- und
-Fahrradverkehr vom 12. Dezember 1932 8), ausgenommen § 29 Abs. 2;
+Fahrradverkehr vom 12. Dezember 1932 4), ausgenommen § 29 Abs. 2;
 b)
-die Verordnung über die Einführung des Verkehrsunterrichtes für
-Fahrzeugführer vom 13. März 1978 9);
+die Verordnung über die Einführung des Verkehrsunterrichtes für Fahrzeugführer vom 13. März 1978 5);
+c) * die Vollziehungsverordnung zur bundesrätlichen Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer vom 17. August
+1981 6).
+
+1
 
 1)
 
 2)
-
 3)
 
 4)
 5)
-
 6)
 
-7)
-
-8)
-9)
-
-12
-
-Fassung gemäss Ziff. 123 der Verordnung 1 über die Umsetzung der Regierungsreform
-vom 10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 463).
-Fassung gemäss Verordnung vom 18. November 1998, in Kraft seit 1. Januar 1999
-(AGS 1998 S. 327).
 AGS Bd. 10 S. 734; Bd. 11 S. 412; 1995 S. 75, 109, 1996 S. 79; 1997 S. 69; 1998 S. 118;
 1999 S. 42, 77; 2000 S. 73, 273; 2001 S. 20, 83, 111; 2002 S. 402; 2003 S. 69, 238, 240;
 2005 S. 117, 345, 351, 742; 2007 S. 22, 381; 2008 S. 239, 448, 523; 2009 S. 75, 334, 378,
 412; 2010 S. 75 (SAR 153.111)
 AGS 1996 S. 114; 1998 S. 317 (SAR 661.135)
-Eingefügt durch Verordnung vom 18. November 1998, in Kraft seit 1. Januar 1999
-(AGS 1998 S. 327).
 AGS Bd. 13 S. 514; 1995 S. 34; 1996 S. 381; 1997 S. 70; 1998 S. 147; 1999 S. 381
 (SAR 301.151)
-Eingefügt durch Verordnung vom 20. Februar 2002, in Kraft seit 1. April 2002 (AGS 2002
-S. 69).
 aufgehoben (AGS 1996 S. 356)
 AGS Bd. 9 S. 554
+AGS Bd. 10 S. 413
+
+11
 
 991.111
-c) 1) die Vollziehungsverordnung zur bundesrätlichen Verordnung über die
-Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer vom
-17. August 1981 2).
+
 § 25
 Inkrafttreten
+1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
 1. Januar 1985 in Kraft.
-
-1
 
 Aarau, den 12. November 1984
 
@@ -751,15 +568,853 @@ LAREIDA
 Staatsschreiber
 SIEBER
 
-1)
+12
 
-2)
+991.111
 
-Eingefügt durch Verordnung vom 7. August 1989, in Kraft seit 1. Oktober 1989
-(AGS Bd. 13 S. 89).
-AGS Bd. 10 S. 413
+Änderungstabelle - Nach Beschluss
+Beschluss
+07.08.1989
+18.12.1989
+22.01.1990
+22.01.1990
+22.01.1990
+22.01.1990
+22.01.1990
+28.09.1994
+06.11.1996
+06.11.1996
+18.11.1998
+18.11.1998
+18.11.1998
+18.11.1998
+18.11.1998
+18.11.1998
+18.11.1998
+18.11.1998
+18.11.1998
+18.11.1998
+16.06.1999
+19.04.2000
+19.04.2000
+19.04.2000
+12.07.2000
+12.07.2000
+12.07.2000
+12.07.2000
+12.07.2000
+12.07.2000
+12.07.2000
+24.10.2001
+24.10.2001
+20.02.2002
+20.02.2002
+20.02.2002
+20.02.2002
+20.02.2002
+18.02.2003
+18.02.2003
+18.02.2003
+10.09.2003
+10.08.2005
+10.08.2005
+10.08.2005
+10.08.2005
+10.08.2005
+10.08.2005
+10.08.2005
+10.08.2005
+10.08.2005
+10.08.2005
+10.08.2005
+10.08.2005
+10.08.2005
+10.08.2005
+08.11.2006
+14.03.2007
+14.03.2007
+14.03.2007
+07.11.2007
+07.11.2007
+
+Inkrafttreten
+01.10.1989
+01.01.1990
+01.03.1990
+01.03.1990
+01.03.1990
+01.03.1990
+01.03.1990
+01.10.1994
+01.01.1997
+01.01.1997
+01.01.1999
+01.01.1999
+01.01.1999
+01.01.1999
+01.01.1999
+01.01.1999
+01.01.1999
+01.01.1999
+01.01.1999
+01.01.1999
+01.09.1999
+01.07.2000
+01.07.2000
+01.07.2000
+01.09.2000
+01.09.2000
+01.09.2000
+01.09.2000
+01.09.2000
+01.09.2000
+01.09.2000
+01.01.2002
+01.01.2002
+01.04.2002
+01.04.2002
+01.04.2002
+01.04.2002
+01.04.2002
+01.04.2003
+01.04.2003
+01.04.2003
+01.01.2004
+01.09.2005
+01.09.2005
+01.09.2005
+01.09.2005
+01.09.2005
+01.09.2005
+01.09.2005
+01.09.2005
+01.09.2005
+01.09.2005
+01.09.2005
+01.09.2005
+01.09.2005
+01.09.2005
+01.01.2007
+01.05.2007
+01.05.2007
+01.05.2007
+01.01.2008
+01.01.2008
+
+Element
+§ 24 Abs. 1, lit. c)
+§ 7 Abs. 1, lit. g)
+§ 4 Abs. 1, lit. p)
+§ 7 Abs. 1, lit. e)
+§ 16
+§ 17
+§ 18
+Titel 5.
+§ 4 Abs. 1, lit. i)
+§ 7 Abs. 2, lit. b)
+§ 1a
+§ 2 Abs. 1, lit. f)
+§ 2 Abs. 1, lit. g)
+§5
+§ 7 Abs. 1, lit. f)
+§ 7 Abs. 2, lit. a)
+Titel 7bis.
+§ 20a
+§ 23
+§ 23 Abs. 2
+§ 3 Abs. 2
+§ 4 Abs. 1, lit. o)
+Titel 2.4.
+§ 7a
+§ 4 Abs. 1, lit. a)
+§ 4 Abs. 1, lit. b)
+§ 4 Abs. 1, lit. c)
+§ 4 Abs. 1, lit. q)
+§6
+§ 11 Abs. 1
+§ 13
+§ 15
+§ 20a Abs. 4
+§ 2 Abs. 1, lit. h)
+§ 2 Abs. 1, lit. i)
+§ 4 Abs. 1, lit. m)
+§ 6a
+§ 23 Abs. 3
+Ingress
+§ 2 Abs. 1, lit. d)
+§ 7bis
+§ 13 Abs. 3
+Titel 2.1.
+Titel 2.2.
+§6
+§ 6 Abs. 1
+Titel 2.2bis.
+§ 7 Abs. 2
+§ 8 Abs. 2
+§ 8 Abs. 3
+§9
+§ 10 Abs. 1
+§ 11 Abs. 2
+§ 13 Abs. 1
+§ 13 Abs. 2
+§ 22
+§ 4 Abs. 1, lit. n)
+§ 4 Abs. 1, lit. e)
+§ 4 Abs. 1, lit. ebis)
+§ 4 Abs. 1, lit. eter)
+§ 6 Abs. 1, lit. a)
+§ 6 Abs. 1, lit. d)
+
+Änderung
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+totalrevidiert
+geändert
+totalrevidiert
+totalrevidiert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+
+AGS Fundstelle
+AGS Bd. 13 S. 89
+AGS Bd. 13 S. 167
+AGS Bd. 13 S. 215
+AGS Bd. 13 S. 215
+AGS Bd. 13 S. 215
+AGS Bd. 13 S. 215
+AGS Bd. 13 S. 215
+AGS Bd. 14 S. 658
+AGS 1996 S. 353
+AGS 1996 S. 353
+AGS 1998 S. 327
+AGS 1998 S. 327
+AGS 1998 S. 327
+AGS 1998 S. 327
+AGS 1998 S. 327
+AGS 1998 S. 327
+AGS 1998 S. 327
+AGS 1998 S. 327
+AGS 1998 S. 327
+AGS 1998 S. 327
+AGS 1999 S. 126
+AGS 2000 S. 76
+AGS 2000 S. 76
+AGS 2000 S. 76
+AGS 2000 S. 146
+AGS 2000 S. 146
+AGS 2000 S. 146
+AGS 2000 S. 146
+AGS 2000 S. 146
+AGS 2000 S. 146
+AGS 2000 S. 146
+AGS 2001 S. 244
+AGS 2001 S. 244
+AGS 2002 S. 69
+AGS 2002 S. 69
+AGS 2002 S. 69
+AGS 2002 S. 69
+AGS 2002 S. 69
+AGS 2003 S. 67
+AGS 2003 S. 67
+AGS 2003 S. 67
+AGS 2003 S. 309
+AGS 2005 S. 462
+AGS 2005 S. 462
+AGS 2005 S. 462
+AGS 2005 S. 462
+AGS 2005 S. 462
+AGS 2005 S. 462
+AGS 2005 S. 462
+AGS 2005 S. 462
+AGS 2005 S. 463
+AGS 2005 S. 463
+AGS 2005 S. 463
+AGS 2005 S. 463
+AGS 2005 S. 463
+AGS 2005 S. 463
+AGS 2006 S. 234
+AGS 2007 S. 31
+AGS 2007 S. 31
+AGS 2007 S. 31
+AGS 2007 S. 483
+AGS 2007 S. 483
 
 13
+
+991.111
+Beschluss
+07.11.2007
+07.11.2007
+18.11.2009
+23.06.2010
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+
+14
+
+Inkrafttreten
+01.01.2008
+01.01.2008
+01.01.2010
+01.01.2011
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+
+Element
+§ 14
+§ 14
+§ 14a
+§ 7 Abs. 2, lit. a)
+§ 19
+§ 19 Abs. 1
+§ 19 Abs. 1, lit. a)
+§ 19 Abs. 1, lit. b)
+§ 19 Abs. 1, lit. c)
+§ 19 Abs. 2
+§ 19 Abs. 3
+§ 19a
+§ 19b
+§ 19c
+§ 19d
+§ 19e
+§ 19f
+
+Änderung
+totalrevidiert
+Titel geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+AGS Fundstelle
+AGS 2007 S. 483
+AGS 2007 S. 483
+AGS 2009 S. 500
+AGS 2010/5-12
+AGS 2011/5-1
+AGS 2011/5-1
+AGS 2011/5-1
+AGS 2011/5-1
+AGS 2011/5-1
+AGS 2011/5-1
+AGS 2011/5-1
+AGS 2011/5-1
+AGS 2011/5-1
+AGS 2011/5-1
+AGS 2011/5-1
+AGS 2011/5-1
+AGS 2011/5-1
+
+991.111
+
+Änderungstabelle - Nach Paragraph
+Element
+Ingress
+§ 1a
+§ 2 Abs. 1, lit. d)
+§ 2 Abs. 1, lit. f)
+§ 2 Abs. 1, lit. g)
+§ 2 Abs. 1, lit. h)
+§ 2 Abs. 1, lit. i)
+Titel 2.1.
+§ 3 Abs. 2
+§ 4 Abs. 1, lit. a)
+§ 4 Abs. 1, lit. b)
+§ 4 Abs. 1, lit. c)
+§ 4 Abs. 1, lit. e)
+§ 4 Abs. 1, lit. ebis)
+§ 4 Abs. 1, lit. eter)
+§ 4 Abs. 1, lit. i)
+§ 4 Abs. 1, lit. m)
+§ 4 Abs. 1, lit. n)
+§ 4 Abs. 1, lit. o)
+§ 4 Abs. 1, lit. p)
+§ 4 Abs. 1, lit. q)
+§5
+Titel 2.2.
+§6
+§6
+§ 6 Abs. 1
+§ 6 Abs. 1, lit. a)
+§ 6 Abs. 1, lit. d)
+Titel 2.2bis.
+§ 6a
+§ 7 Abs. 1, lit. e)
+§ 7 Abs. 1, lit. f)
+§ 7 Abs. 1, lit. g)
+§ 7 Abs. 2
+§ 7 Abs. 2, lit. a)
+§ 7 Abs. 2, lit. a)
+§ 7 Abs. 2, lit. b)
+§ 7bis
+Titel 2.4.
+§ 7a
+§ 8 Abs. 2
+§ 8 Abs. 3
+§9
+§ 10 Abs. 1
+§ 11 Abs. 1
+§ 11 Abs. 2
+§ 13
+§ 13 Abs. 1
+§ 13 Abs. 2
+§ 13 Abs. 3
+§ 14
+§ 14
+§ 14a
+Titel 5.
+§ 15
+§ 16
+§ 17
+§ 18
+§ 19
+§ 19 Abs. 1
+§ 19 Abs. 1, lit. a)
+§ 19 Abs. 1, lit. b)
+
+Beschluss
+18.02.2003
+18.11.1998
+18.02.2003
+18.11.1998
+18.11.1998
+20.02.2002
+20.02.2002
+10.08.2005
+16.06.1999
+12.07.2000
+12.07.2000
+12.07.2000
+14.03.2007
+14.03.2007
+14.03.2007
+06.11.1996
+20.02.2002
+08.11.2006
+19.04.2000
+22.01.1990
+12.07.2000
+18.11.1998
+10.08.2005
+12.07.2000
+10.08.2005
+10.08.2005
+07.11.2007
+07.11.2007
+10.08.2005
+20.02.2002
+22.01.1990
+18.11.1998
+18.12.1989
+10.08.2005
+18.11.1998
+23.06.2010
+06.11.1996
+18.02.2003
+19.04.2000
+19.04.2000
+10.08.2005
+10.08.2005
+10.08.2005
+10.08.2005
+12.07.2000
+10.08.2005
+12.07.2000
+10.08.2005
+10.08.2005
+10.09.2003
+07.11.2007
+07.11.2007
+18.11.2009
+28.09.1994
+24.10.2001
+22.01.1990
+22.01.1990
+22.01.1990
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+
+Inkrafttreten
+01.04.2003
+01.01.1999
+01.04.2003
+01.01.1999
+01.01.1999
+01.04.2002
+01.04.2002
+01.09.2005
+01.09.1999
+01.09.2000
+01.09.2000
+01.09.2000
+01.05.2007
+01.05.2007
+01.05.2007
+01.01.1997
+01.04.2002
+01.01.2007
+01.07.2000
+01.03.1990
+01.09.2000
+01.01.1999
+01.09.2005
+01.09.2000
+01.09.2005
+01.09.2005
+01.01.2008
+01.01.2008
+01.09.2005
+01.04.2002
+01.03.1990
+01.01.1999
+01.01.1990
+01.09.2005
+01.01.1999
+01.01.2011
+01.01.1997
+01.04.2003
+01.07.2000
+01.07.2000
+01.09.2005
+01.09.2005
+01.09.2005
+01.09.2005
+01.09.2000
+01.09.2005
+01.09.2000
+01.09.2005
+01.09.2005
+01.01.2004
+01.01.2008
+01.01.2008
+01.01.2010
+01.10.1994
+01.01.2002
+01.03.1990
+01.03.1990
+01.03.1990
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+
+Änderung
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+totalrevidiert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+eingefügt
+totalrevidiert
+Titel geändert
+eingefügt
+eingefügt
+totalrevidiert
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+
+AGS Fundstelle
+AGS 2003 S. 67
+AGS 1998 S. 327
+AGS 2003 S. 67
+AGS 1998 S. 327
+AGS 1998 S. 327
+AGS 2002 S. 69
+AGS 2002 S. 69
+AGS 2005 S. 462
+AGS 1999 S. 126
+AGS 2000 S. 146
+AGS 2000 S. 146
+AGS 2000 S. 146
+AGS 2007 S. 31
+AGS 2007 S. 31
+AGS 2007 S. 31
+AGS 1996 S. 353
+AGS 2002 S. 69
+AGS 2006 S. 234
+AGS 2000 S. 76
+AGS Bd. 13 S. 215
+AGS 2000 S. 146
+AGS 1998 S. 327
+AGS 2005 S. 462
+AGS 2000 S. 146
+AGS 2005 S. 462
+AGS 2005 S. 462
+AGS 2007 S. 483
+AGS 2007 S. 483
+AGS 2005 S. 462
+AGS 2002 S. 69
+AGS Bd. 13 S. 215
+AGS 1998 S. 327
+AGS Bd. 13 S. 167
+AGS 2005 S. 462
+AGS 1998 S. 327
+AGS 2010/5-12
+AGS 1996 S. 353
+AGS 2003 S. 67
+AGS 2000 S. 76
+AGS 2000 S. 76
+AGS 2005 S. 462
+AGS 2005 S. 462
+AGS 2005 S. 463
+AGS 2005 S. 463
+AGS 2000 S. 146
+AGS 2005 S. 463
+AGS 2000 S. 146
+AGS 2005 S. 463
+AGS 2005 S. 463
+AGS 2003 S. 309
+AGS 2007 S. 483
+AGS 2007 S. 483
+AGS 2009 S. 500
+AGS Bd. 14 S. 658
+AGS 2001 S. 244
+AGS Bd. 13 S. 215
+AGS Bd. 13 S. 215
+AGS Bd. 13 S. 215
+AGS 2011/5-1
+AGS 2011/5-1
+AGS 2011/5-1
+AGS 2011/5-1
+
+15
+
+991.111
+Element
+§ 19 Abs. 1, lit. c)
+§ 19 Abs. 2
+§ 19 Abs. 3
+§ 19a
+§ 19b
+§ 19c
+§ 19d
+§ 19e
+§ 19f
+Titel 7bis.
+§ 20a
+§ 20a Abs. 4
+§ 22
+§ 23
+§ 23 Abs. 2
+§ 23 Abs. 3
+§ 24 Abs. 1, lit. c)
+
+16
+
+Beschluss
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+18.11.1998
+18.11.1998
+24.10.2001
+10.08.2005
+18.11.1998
+18.11.1998
+20.02.2002
+07.08.1989
+
+Inkrafttreten
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.1999
+01.01.1999
+01.01.2002
+01.09.2005
+01.01.1999
+01.01.1999
+01.04.2002
+01.10.1989
+
+Änderung
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+totalrevidiert
+Titel geändert
+eingefügt
+eingefügt
+eingefügt
+
+AGS Fundstelle
+AGS 2011/5-1
+AGS 2011/5-1
+AGS 2011/5-1
+AGS 2011/5-1
+AGS 2011/5-1
+AGS 2011/5-1
+AGS 2011/5-1
+AGS 2011/5-1
+AGS 2011/5-1
+AGS 1998 S. 327
+AGS 1998 S. 327
+AGS 2001 S. 244
+AGS 2005 S. 463
+AGS 1998 S. 327
+AGS 1998 S. 327
+AGS 2002 S. 69
+AGS Bd. 13 S. 89
 
 Anhang
 
