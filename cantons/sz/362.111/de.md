@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "362.111"
 title: "Verordnung über die Beiträge an die Verwaltungskosten der Ausgleichskasse Schwyz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/86044/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/86045/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17504"
 format: "pdf-layout"
 ---
@@ -19,11 +19,11 @@ gestützt auf § 5 Abs. 2 Bst. f und g des Einführungsgesetzes vom 24. März 19
 
 beschliesst:
 
-###### § 1 Geltungsbereich
+###### § 1[^3] Geltungsbereich
 
 <sup>1</sup> Diese Verordnung gilt für die Mitglieder der Ausgleichskasse Schwyz und regelt deren Beiträge an die Verwaltungskosten.
 
-<sup>2</sup> Beitragspflichtige Mitglieder der Ausgleichskasse Schwyz sind Arbeitgeber, Selbstständigerwerbende und Nichterwerbstätige im Sinn von Art. 64 Abs. 2 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946 (AHVG).[^3]
+<sup>2</sup> Beitragspflichtige Mitglieder der Ausgleichskasse Schwyz sind Arbeitgeber, Selbstständigerwerbende, Nichterwerbstätige und versicherte Arbeitnehmer nicht beitragspflichtiger Arbeitgeber im Sinn von Art. 64 Abs. 2 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946 (AHVG).
 
 ###### § 2 Grundlage der Bemessung
 
@@ -44,17 +44,19 @@ Die Verwaltungskostenbeiträge bemessen sich in Prozenten der bundesrechtlich fe
 
 <sup>2</sup> Die Lohnsummen gemäss Abs. 1 werden der Lohn- und Preisentwicklung im Sinn von Art. 33<sup>ter</sup> AHVG[^5] angepasst, sofern sich dieser Wert jeweils um 10 Prozent ab Inkrafttreten verändert.
 
-###### § 4 Beiträge der Selbstständigerwerbenden
+###### § 4[^6] Beiträge der Selbstständigerwerbenden und der versicherten Arbeitnehmer nicht beitragspflichtiger Arbeitgeber
 
-Selbstständigerwerbende entrichten einen Verwaltungskostenbeitrag von 4 Prozent der Beitragssumme.
+<sup>1</sup> Selbstständigerwerbende entrichten einen Verwaltungskostenbeitrag von 4 Prozent der Beitragssumme.
+
+<sup>2</sup> Versicherte Arbeitnehmer nicht beitragspflichtiger Arbeitgeber entrichten einen Verwaltungskostenbeitrag von 4 Prozent der Beitragssumme.
 
 ###### § 5 Beiträge der Nichterwerbstätigen
 
-Nichterwerbstätige entrichten einen Verwaltungskostenbeitrag, der dem Höchstansatz gemäss der Verordnung des Eidgenössischen Departements des Innern über den Höchstansatz der Verwaltungskostenbeiträge in der AHV[^6] entspricht.
+Nichterwerbstätige entrichten einen Verwaltungskostenbeitrag, der dem Höchstansatz gemäss der Verordnung des Eidgenössischen Departements des Innern über den Höchstansatz der Verwaltungskostenbeiträge in der AHV[^7] entspricht.
 
 ###### § 6 Ermässigung der Verwaltungskostenbeiträge
 
-Für Selbstständigerwerbende und Arbeitgeber mit einer Beitragssumme von über 100'000 Franken, die gemäss den Weisungen der Ausgleichskasse einwandfrei und elektronisch abrechnen, kann die Ausgleichskasse den Verwaltungskostenbeitrag ermässigen.
+Für Selbstständigerwerbende und Arbeitgeber mit einer Beitragssumme von über 100 000 Franken, die gemäss den Weisungen der Ausgleichskasse einwandfrei und elektronisch abrechnen, kann die Ausgleichskasse den Verwaltungskostenbeitrag ermässigen.
 
 ###### § 7 Erhöhung der Verwaltungskostenbeiträge
 
@@ -62,14 +64,15 @@ Selbstständigerwerbende und Arbeitgeber, die ihren Mitwirkungs- und Zahlungsver
 
 ###### § 8 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2011 in Kraft.[^7]
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2011 in Kraft.[^8]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 22-124.
+[^1]: GS 22-124 mit Änderung vom 6. Dezember 2011 (GS 23-21).
 [^2]: SRSZ 362.100.
-[^3]: SR 831.10.
+[^3]: Abs. 2 in der Fassung vom 6. Dezember 2011.
 [^4]: SR 831.143.41.
 [^5]: SR 831.10.
-[^6]: SR 831.143.41.
-[^7]: Abl 2010 2600.
+[^6]: Fassung vom 6. Dezember 2011.
+[^7]: SR 831.143.41.
+[^8]: Abl 2010 2600. Änderung vom 6. Dezember 2011 ist am 1. Januar 2012 (Abl 2011 2610) in Kraft getreten.
