@@ -1,22 +1,22 @@
 ---
 jurisdiction: "ZH"
 number: "855.21"
-title: "Verordnung über Invalideneinrichtungen für erwachsene Personen"
+title: "Verordnung über Invalideneinrichtungen für erwachsene Personen und den Transport von mobilitätsbehinderten Personen"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/855.21-069.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/855.21-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23498"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über Invalideneinrichtungen für erwachsene Personen (IEV)
+Verordnung über Invalideneinrichtungen für erwachsene Personen und den Transport von mobilitätsbehinderten Personen (IEV)[^1]
 
-(vom 12. Dezember 2007)[^1]
+(vom 12. Dezember 2007)[^2]
 
 Der Regierungsrat,
 
-gestützt auf §§ 3 Abs. 2, 9 Abs. 3, 15 Abs. 3 und 16 Abs. 2 des Gesetzes über Invalideneinrichtungen für erwachsene Personen vom 1. Oktober 2007 (IEG)[^2],
+gestützt auf §§ 3 Abs. 2, 9 Abs. 3, 15 Abs. 3 und 16 Abs. 2 des Gesetzes über Invalideneinrichtungen für erwachsene Personen vom 1. Oktober 2007 (IEG)[^3],
 
 beschliesst:
 
@@ -30,7 +30,7 @@ beschliesst:
 
 ###### § 2 Einrichtungen für erwachsene invalide Menschen (§ 3 IEG) – a. Wohnheime
 
-Als Wohnheime und andere betreute kollektive Wohnformen im Sinne von Art. 3 Abs. 1 lit. b des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen vom 6. Oktober 2006 (IFEG)[^3] gelten Wohnheime und geleitete Haushalte, in denen mehr als fünf in der Mehrzahl invaliden Menschen während mindestens fünf Tagen pro Woche gegen Entgelt Unterkunft, Verpflegung und Betreuung gewährt wird.
+Als Wohnheime und andere betreute kollektive Wohnformen im Sinne von Art. 3 Abs. 1 lit. b des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen vom 6. Oktober 2006 (IFEG)[^4] gelten Wohnheime und geleitete Haushalte, in denen mehr als fünf in der Mehrzahl invaliden Menschen während mindestens fünf Tagen pro Woche gegen Entgelt Unterkunft, Verpflegung und Betreuung gewährt wird.
 
 ###### § 3 b. Werkstätten
 
@@ -51,7 +51,7 @@ Treffen die Voraussetzungen der §§ 2, 3 oder 4 nur für einen Teil einer Einri
 
 ###### § 6 Invalide Menschen
 
-Als invalide Menschen gelten volljährige Personen, die vor Erreichen des AHV-Alters invalid im Sinne von Art. 8 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000 (ATSG)[^4] geworden sind.
+Als invalide Menschen gelten volljährige Personen, die vor Erreichen des AHV-Alters invalid im Sinne von Art. 8 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000 (ATSG)[^5] geworden sind.
 
 # B. Einrichtungen
 
@@ -99,7 +99,7 @@ Neben den Regelungen gemäss § 14 Abs. 2 IEG enthalten die mit den Einrichtunge
 - b. die Finanzierung des Bauvorhabens oder der Anschaffung sichergestellt ist,
 - c. bei Bauvorhaben der Bau und die Räumlichkeiten den Bedürfnissen der invaliden Menschen entsprechen und einer zweckmässigen und wirtschaftlichen Betriebsführung dienen.
 
-###### § 13[^5] b. Subventionen
+###### § 13[^6] b. Subventionen
 
 <sup>1</sup> Mit der Genehmigung des Bauvorhabens oder der Anschaffung werden die anrechenbaren Ausgaben und die Beitragshöhe durch das Kantonale Sozialamt festgelegt.
 
@@ -144,6 +144,77 @@ Neben den Regelungen gemäss § 14 Abs. 2 IEG enthalten die mit den Einrichtunge
 
 <sup>3</sup> Das Kantonale Sozialamt schliesst mit den Organisationen Leistungsvereinbarungen gemäss § 14 IEG ab.
 
+# E. Transport mobilitätsbehinderter Personen[^7]
+
+###### § 16a[^7] Dachorganisation
+
+<sup>1</sup> Die Umsetzung des Anspruchs auf ergänzende individuelle Transportdienstleistungen für mobilitätsbehinderte Personen wird der Zürcher Stiftung für Behindertentransporte (ProMobil) übertragen.
+
+<sup>2</sup> Der Zürcher Verkehrsverbund und das Kantonale Sozialamt schliessen mit ProMobil eine Leistungsvereinbarung ab. Diese regelt insbesondere
+
+- a. das Leistungsangebot von ProMobil,
+- b. die Zahl der beitragsberechtigten Fahrten und das Kostendach pro Person und Jahr,
+- c. die Höhe des Selbstbehalts und den Grenzbetrag pro Fahrt gemäss § 16 d lit. b und c,
+- d. den Kostenanteil an ProMobil gemäss § 22 b Abs. 4 IEG.
+
+###### § 16b[^7] Nachweis der Mobilitätsbehinderung
+
+Das Kantonale Sozialamt regelt das Verfahren zum Nachweis der Mobilitätsbehinderung.
+
+###### § 16c[^7] Einkommens- und Vermögensgrenzen
+
+<sup>1</sup> Die Beurteilung der finanziellen Verhältnisse einer mobilitätsbehinderten Person richtet sich nach dem steuerbaren Einkommen
+
+- dieser Person, oder
+- des Ehepaares, wenn sie in ungetrennter Ehe lebt, oder
+- der eingetragenen Partner, wenn sie in einer eingetragenen Partnerschaft lebt, oder
+- der Eltern oder des Elternteils, bei dem sie lebt, wenn sie minderjährig ist.
+
+<sup>2</sup> Dieses steuerbare Einkommen, vermehrt um <sup>1</sup>⁄<sub>10</sub> des Fr. 100 000 übersteigenden entsprechenden steuerbaren Vermögens, bildet das massgebliche Einkommen für die Bestimmung der Fahransprüche.
+
+<sup>3</sup> Fahransprüche bestehen unter folgenden Voraussetzungen:
+
+- a. bei mobilitätsbehinderten Personen und bei Elternteilen mit mobilitätsbehinderten Kindern:
+  - 1. vor Erreichen des AHV-Alters: massgebliches Einkommen höchstens Fr. 80 000 pro Jahr,
+  - 2. danach: massgebliches Einkommen höchstens Fr. 50 000 pro Jahr,
+- b. bei Ehepaaren und Personen in einer eingetragenen Partnerschaft, bei denen mindestens eine Person mobilitätsbehindert ist oder die ein mobilitätsbehindertes Kind haben:
+  - 1. vor Erreichen des AHV-Alters: massgebliches Einkommen höchstens Fr. 100 000 pro Jahr,
+  - 2. danach: massgebliches Einkommen höchstens Fr. 59 000 pro Jahr.
+
+<sup>4</sup> Für Ehepaare und Personen in einer eingetragenen Partnerschaft gilt Abs. 3 lit. b Ziff. 2, sobald beide Personen das AHV-Alter erreicht haben.
+
+<sup>5</sup> Personen, die bereits vor Erreichen des AHV-Alters anspruchsberechtigt waren, behalten im AHV-Alter die Anspruchsberechtigung gemäss bisherigen Einkommens- und Vermögensgrenzen.
+
+###### § 16d[^7] Beteiligung der anspruchsberechtigten Person an den Kosten
+
+Der Anteil an den Kosten der Transportdienstleistung, den die anspruchsberechtigte Person selbst tragen muss, setzt sich zusammen aus
+
+- a. einem Grundbetrag in der Höhe eines Einzelbilletts für Erwachsene für 1–2 Zonen, 2. Klasse, des Zürcher Verkehrsverbundes,
+- b. einem Selbstbehalt von höchstens 15% der Kosten, soweit diese unter dem vereinbarten Grenzbetrag liegen,
+- c. den Kosten, soweit sie den Grenzbetrag übersteigen.
+
+###### § 16e[^7] Beitragsberechtigte Fahrten
+
+Beitragsberechtigt sind Freizeitfahrten von mobilitätsbehinderten Personen, soweit die Transportdienstleistungen unter Beachtung der Voraussetzungen von § 16 f Abs. 1 erbracht werden.
+
+###### § 16f[^7] Anschluss bei ProMobil
+
+<sup>1</sup> Anbieter von Transportdienstleistungen können sich bei ProMobil anschliessen, wenn sie
+
+- a. eine Taxikonzession besitzen oder gemeinnützig tätig sind,
+- b. Transportdienstleistungen zugunsten von mobilitätsbehinderten Personen wirtschaftlich erbringen und
+- c. über die zum Transport von mobilitätsbehinderten Personen erforderlichen Fahrzeuge und das dafür geschulte Personal verfügen.
+
+<sup>2</sup> ProMobil schliesst mit den Anbietern Leistungsvereinbarungen ab. Diese regeln das Nähere insbesondere über Inhalt und Umfang der Dienstleistungen sowie deren Entschädigung. Sie enthalten zudem Bestimmungen über Sicherheit, Tarife, Qualität und administrative Abläufe.
+
+###### § 16g[^7] Weitere Anbieter
+
+<sup>1</sup> Für Organisationen, die Transportdienstleistungen anbieten und gemäss § 22 b Abs. 5 IEG um Subventionen ersuchen, gelten die Voraussetzungen von § 16 f Abs. 1 lit. a–c sinngemäss.
+
+<sup>2</sup> Das Kantonale Sozialamt regelt das Nähere in Leistungsvereinbarungen.
+
+# F. Übergangsbestimmung[^1]
+
 ###### § 17 Übergangsbestimmung (§ 24 IEG)
 
 Hat eine Einrichtung nach bisherigem Recht Betriebsbeiträge von Bund und Kanton erhalten, werden diese bei gleichbleibenden Leistungen in der bisherigen Höhe bis Ende 2010 ausgerichtet.
@@ -152,8 +223,10 @@ Hat eine Einrichtung nach bisherigem Recht Betriebsbeiträge von Bund und Kanton
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-[^1]: OS 62, 604; Begründung siehe ABl 2007, 2363.
-[^2]: LS 855.2.
-[^3]: SR 831.26.
-[^4]: SR 830.1.
-[^5]: Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 388; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
+[^1]: Fassung gemäss RRB vom 28. September 2011 (OS 66, 870; ABl 2011, 2839). In Kraft seit 1. Januar 2012.
+[^2]: OS 62, 604; Begründung siehe ABl 2007, 2363.
+[^3]: LS 855.2.
+[^4]: SR 831.26.
+[^5]: SR 830.1.
+[^6]: Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 388; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
+[^7]: Eingefügt durch RRB vom 28. September 2011 (OS 66, 870; ABl 2011, 2839). In Kraft seit 1. Januar 2012.
