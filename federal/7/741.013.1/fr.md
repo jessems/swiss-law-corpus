@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/352"
 title: "Ordonnance de l'OFROU du 22 mai 2008 concernant l'ordonnance sur le contrôle de la circulation routière (OOCCR-OFROU)"
 short: "OOCCR-OFROU"
 lang: "fr"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/352/20081001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-352-20081001-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/352/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-352-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ la circulation routière
 741.013.1
 
 (OOCCR-OFROU)
-du 22 mai 2008 (Etat le 1er octobre 2008)
+du 22 mai 2008 (Etat le 1er janvier 2012)
 
 L’Office fédéral des routes (OFROU),
 en accord avec la Direction générale des douanes, l’Office fédéral de métrologie et
@@ -87,7 +87,7 @@ relatives à l’approbation, à la vérification et au marquage des systèmes d
 
 restrictions imposées dans le cadre de l’approbation ainsi que la notice d’emploi du
 fabricant.
-4 Les exigences posées à l’éthylomètre sont régies par les art. 17 et 18.
+4 ...3
 
 Art. 4
 
@@ -99,7 +99,7 @@ ce que les valeurs mesurées puissent être affectées sans le moindre doute à 
 2 Est considérée comme constatation d’une contravention au moyen d’installations
 
 automatiques de surveillance au sens de l’art. 2, let. b, de la loi du 24 juin 1970 sur
-les amendes d’ordre3 celle qui est fondée sur un cliché ou un film pris par un système de mesure automatique.
+les amendes d’ordre4 celle qui est fondée sur un cliché ou un film pris par un système de mesure automatique.
 Art. 5
 
 Transmission de données
@@ -120,10 +120,13 @@ les types de mesure suivants:
 
 2
 3
+4
 
 2
 
 RS 941.210
+Abrogé par le ch. I de l’O de l’OFROU du 7 nov. 2011, avec effet au 1er janv. 2012
+(RO 2011 5645).
 RS 741.03
 
 Contrôle de la circulation routière. O de l’OFROU
@@ -234,7 +237,7 @@ que d’enregistreurs de données, il convient de déduire de la vitesse enregis
 a.
 
 10 km/h, s’il s’agit de tachygraphes analogiques (art. 100, al. 1, let. b, de l’O
-du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers, OETV4) et d’enregistreurs de fin de parcours analogiques;
+du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers, OETV5) et d’enregistreurs de fin de parcours analogiques;
 
 b.
 
@@ -250,7 +253,7 @@ c.
 combinaison avec des détecteurs à boucle à induction non homologué, il convient de
 déduire de la vitesse mesurée:
 
-4
+5
 
 4
 
@@ -447,63 +450,46 @@ Section 1
 Contrôle de la capacité de conduire
 Mesures du taux d’alcool dans l’haleine
 
-Art. 17
-
-Exigences de l’éthylomètre
-
-1 Les éthylomètres, qui peuvent être utilisés au sens de l’art. 11, al. 2, OCCR, doi-
-
-vent être étalonnés tous les six mois.
-2 Une série d’essais portant sur la précision des mesurages doit avoir été réalisée
-
-avec succès sur au moins un échantillon.
-3 L’étalonnage, la réalisation de la série d’essais et les autres exigences relatives aux
-
-appareils se fondent sur les instructions de l’OFROU.
-Art. 18
-
-Service d’entretien des appareils
-
-1 Les éthylomètres doivent faire l’objet d’un service d’entretien conformément aux
-
-indications du fabricant, mais au moins une fois par an.
-2 Lors du service d’entretien, il faut:
-
-a.
-
-étalonner l’appareil, et
-
-b.
-
-vérifier la précision de mesure de la cellule de mesure et, le cas échéant,
-procéder à un nouveau réglage ou bien la remplacer.
-
-3 La date et le résultat du service d’entretien ainsi que les mesures éventuellement
-
-prises doivent être consignés par écrit.
-
-7
-
-741.013.1
+Art. 17 et 186
 Art. 19
-
-Circulation routière
 
 Notice d’emploi
 
-Les éthylomètres doivent être utilisés conformément à la notice d’emploi du fabricant.
+Les éthylotests7 doivent être utilisés conformément à la notice d’emploi du fabricant.
 Art. 20
 
 Marge de sécurité
 
 Aucune déduction ne sera faite aux valeurs mesurées à l’aide de l’éthylomètre.
-Art. 21
+Art. 218
 
 Dysfonctionnement de l’appareil
 
 En cas de dysfonctionnement de l’appareil ou de doutes quant à la précision des
-mesurages, l’appareil ne peut être utilisé à nouveau qu’après avoir subi un service
-d’entretien et un nouvel étalonnage.
+mesures, l’appareil ne peut être utilisé à nouveau qu’après avoir fait l’objet d’un
+entretien au sens de l’art. 7, al. 1, let. b, de l’ordonnance du DFJP du 28 mai 2011
+
+6
+7
+
+8
+
+Abrogés par le ch. I de l’O de l’OFROU du 7 nov. 2011, avec effet au 1er janv. 2012
+(RO 2011 5645).
+Nouvelle expression selon le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur depuis
+le 1er janv. 2012 (RO 2011 5645). Il a été tenu compte de cette modification dans tout le
+présent texte.
+Nouvelle teneur selon le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5645).
+
+7
+
+741.013.1
+
+Circulation routière
+
+sur les instruments de mesure d’alcool dans l’air expiré (OIAA)9 et d’un ajustage au
+sens de l’art. 7, al. 1, let. c, OIAA.
 
 Section 2
 
@@ -547,13 +533,6 @@ tenue de signaler au laboratoire mandaté qu’il doit réaliser une contre-expe
 chargé d’effectuer la contre-expertise l’échantillon en question ainsi que, si besoin
 est, les procès-verbaux de mesure de la série correspondante.
 3 L’expert doit commenter le résultat de la contre-expertise.
-
-8
-
-Contrôle de la circulation routière. O de l’OFROU
-
-741.013.1
-
 4 Si le résultat de la contre-expertise confirme celui de la première analyse, le résul-
 
 tat de la première analyse est valable pour constater l’état d’ébriété ou l’influence de
@@ -566,10 +545,19 @@ Conservation d’échantillons et d’enregistrements
 
 a.
 
+9
+
+8
+
 conserver, pendant au moins un an ou sur ordre de l’autorité d’enquête jusqu’à la fin de la procédure, les échantillons de sang et d’urine qui subsistent
+RS 941.210.4
+
+Contrôle de la circulation routière. O de l’OFROU
+
+741.013.1
+
 après les analyses, dans leur récipient d’origine, dans un congélateur à une
 température de moins 18 degrés Celsius ou inférieure;
-
 b.
 
 conserver pendant au moins cinq ans tous les documents et enregistrements
@@ -611,12 +599,6 @@ Dépôt de la demande
 demande de reconnaissance, accompagnée d’un dossier complet, doit être
 déposée conformément aux instructions de l’OFROU.
 
-9
-
-741.013.1
-
-Circulation routière
-
 2 La demande de reconnaissance du statut de directeur de laboratoire, de suppléant
 
 du directeur ou d’expert doit être déposée par le laboratoire ou par le service compétent.
@@ -631,6 +613,12 @@ titre provisoire.
 
 demande remplit les exigences formelles et que le laboratoire a réussi un examen
 d’aptitude.
+9
+
+741.013.1
+
+Circulation routière
+
 3 L’OFROU peut retirer la reconnaissance provisoire si le laboratoire ne remplit plus
 
 les conditions requises.
@@ -680,20 +668,21 @@ Reconnaissance de la direction d’un laboratoire
 
 1 L’OFROU reconnaît comme directeur d’un laboratoire ou comme suppléant du
 
-directeur les personnes qui possèdent une formation universitaire complète sanctionnée par un diplôme de préférence en chimie, en biochimie ou en pharmacie ainsi
-qu’une solide expérience dans leur domaine spécialisé (analyses d’alcoolémie,
-toxicologie médico-légale).
-
-10
-
-Contrôle de la circulation routière. O de l’OFROU
-
-741.013.1
-
+directeur les personnes qui possèdent une formation de haute école complète sanctionnée par un diplôme, de préférence en chimie, en biochimie ou en pharmacie, et
+une solide expérience dans leur domaine de spécialité (analyses d’alcoolémie, toxicologie médico-légale).10
 2 La demande de reconnaissance doit être accompagnée d’un curriculum vitae et des
 
 références sur le parcours professionnel de l’intéressé.
 3 L’OFROU peut autoriser des dérogations aux exigences de l’al. 1.
+
+10
+
+10
+
+Nouvelle teneur selon le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5645).
+
+Contrôle de la circulation routière. O de l’OFROU
 
 Section 5
 
@@ -702,6 +691,8 @@ Assurance qualité des laboratoires
 Art. 32
 
 Contrôles externes de la qualité
+
+741.013.1
 
 1 Les laboratoires doivent participer aux examens d’aptitude régulièrement organisés
 
@@ -728,7 +719,7 @@ locaux, aux appareils, aux dossiers et aux journaux et leur fournir des renseign
 qualité.
 4 Si un laboratoire est accrédité par le service d’accréditation suisse prévu à l’art. 5
 
-de l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation5, il n’est pas
+de l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation11, il n’est pas
 procédé aux audits au sens de l’al. 1. Le laboratoire doit cependant déposer après
 chaque audit une liste de vérification conforme aux instructions de l’OFROU. Les
 audits organisés par l’OFROU en cas d’indices d’irrégularités demeurent réservés.
@@ -739,20 +730,11 @@ Preuve de la présence de stupéfiants dans le sang
 
 Art. 34
 La présence de stupéfiants au sens de l’art. 2, al. 2, de l’ordonnance du 13 novembre
-1962 sur les règles de la circulation routière6 est considérée comme prouvée lorsque
+1962 sur les règles de la circulation routière12 est considérée comme prouvée lorsque
 leur quantité dans le sang atteint ou dépasse les valeurs suivantes:
 
-5
-6
-
-RS 946.512
-RS 741.11
-
 11
-
-741.013.1
-
-Circulation routière
+12
 
 a.
 
@@ -790,7 +772,16 @@ MDEA
 
 15 µg/L
 
+RS 946.512
+RS 741.11
+
+11
+
+741.013.1
+
 g.
+
+Circulation routière
 
 MDMA
 
@@ -848,12 +839,6 @@ l’année suivante.
 2 Sont réservés les délais qui ne sont pas conformes à l’al. 1 et qui se fondent sur un
 accord sur les prestations conclu avec l’OFROU.
 
-12
-
-741.013.1
-
-Contrôle de la circulation routière. O de l’OFROU
-
 Art. 38
 
 Forme des communications adressées à l’Office fédéral
@@ -864,18 +849,43 @@ licence des entreprises de transport, les communications doivent être transmise
 moyen des formulaires mis à disposition par l’Office fédéral des transports. Dans les
 autres cas, il convient de remettre à cet office une copie du rapport de dénonciation
 destiné à l’autorité d’enquête.
+12
 
-Chapitre 9
+Contrôle de la circulation routière. O de l’OFROU
 
-Entrée en vigueur
+741.013.1
 
+Chapitre 913 Dispositions finales14
+Art. 38a15
+
+Disposition transitoire de la modification du 7 novembre 2011
+
+Les éthylotests qui peuvent être mis sur le marché selon l’ancien droit jusqu’au
+31 décembre 2012 conformément à l’OIAA16 doivent satisfaire aux exigences de
+l’art. 17, al. 2 et 3, de l’ancien droit17.
 Art. 39
+
+Entrée en vigueur18
+
 La présente ordonnance entre en vigueur le 1er octobre 2008.
 
-22 mai 2008
+13
+14
+15
+16
+17
+18
 
-Office fédéral des routes:
-Rudolf Dieterle
+Nouvelle teneur selon le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5645).
+Nouvelle teneur selon le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5645).
+Introduit par le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5645).
+RS 941.210.4
+RO 2008 2447
+Introduit par le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5645).
 
 13
 
@@ -883,7 +893,7 @@ Rudolf Dieterle
 
 Circulation routière
 
-Annexe 17
+Annexe 119
 (art. 8, al. 1, let. g)
 
 Marge de sécurité lors de contrôles par véhicule-suiveur
@@ -986,7 +996,7 @@ du tronçon. Distance variable.
 La marge de sécurité est définie en km/h pour les vitesses inférieures ou égales
 à 100 km/h et en pour cent pour les vitesses supérieures à 100 km/h.
 
-7
+19
 
 RO 2008 2733
 
@@ -996,7 +1006,7 @@ RO 2008 2733
 
 Contrôle de la circulation routière. O de l’OFROU
 
-Annexe 2
+Annexe 220
 (art. 22, al. 1, et 26, al. 1)
 
 Rapport lorsqu’une personne est suspectée d’incapacité
@@ -1037,15 +1047,13 @@ Date de l’événement:
 Heure:
 Brève description (que s’est-il passé?):
 
-Autre:
-
 4
+41
+
+Autre:
 
 Déclarations de l’intéressé(e) concernant sa consommation d’alcool,
 de stupéfiants, de médicaments
-
-41
-
 Avant l’événement
 Quoi/quantité?
 
@@ -1078,6 +1086,7 @@ Après l’événement
 Quoi/quantité?
 
 43
+20
 
 de
 
@@ -1085,15 +1094,17 @@ Fin de la consommation
 d’alcool
 
 Déclarations de l’intéressé(e) quant à une éventuelle consommation
-ultérieure d’alcool
+Mise à jour selon le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5645).
 
 15
 
 741.013.1
 
-5
-
 Circulation routière
+
+ultérieure d’alcool
+5
 
 Déclarations de l’intéressé(e) quant au sommeil
 A dormi pour la dernière fois le
@@ -1160,15 +1171,18 @@ La reconnaissance de la valeur inférieure mesurée constitue une preuve aux
 conséquences juridiques. La constatation du taux d’alcool dans le sang
 entraîne l’introduction d’une procédure administrative (retrait du permis de
 conduire, avertissement ou interdiction de circuler) et pénale (amende).
-Remarque :
-Le/la soussigné(e) reconnaît la valeur inférieure de la mesure de l’air expiré,
-pour autant que le résultat soit :
-a. de 0,50 ‰ ou plus, mais de moins de 0,80 ‰, si l’intéressé(e) conduisait
-un véhicule automobile ;
-b. de 0,50 ‰ ou plus, mais de moins de 1,10 ‰, si l’intéressé(e) conduisait
-un véhicule non motorisé ou un cyclomoteur ;
-c. de 0,10 ‰ ou plus, mais de moins de 0,80 ‰, si l’intéressé(e) travaillait
-comme moniteur ou monitrice de conduite.
+Remarque:
+Le soussigné reconnaît la valeur inférieure de la mesure de l’air expiré, pour
+autant que le résultat soit:
+a. de 0,50 ‰ ou plus, mais de moins de 0,80 ‰, si l’intéressé conduisait un
+véhicule automobile;
+b. de 0,50 ‰ ou plus, mais de moins de 1,10 ‰, si l’intéressé conduisait un
+véhicule non motorisé ou un cyclomoteur;
+c. de 0,10 ‰ ou plus, mais de moins de 0,80 ‰, si l’intéressé travaillait
+comme moniteur de conduite;
+d. de 0,10 ‰ ou plus, mais de moins de 0,80 ‰, si l’intéressé conduisait un
+véhicule automobile pour effectuer un transport transfrontalier de
+personnes soumis à concession ou à autorisation.
 
 16
 
@@ -1491,23 +1505,22 @@ Contrôle de la circulation routière. O de l’OFROU
 
 Yeux:
 Mouvements normaux
+
+oui
+
 Nystagmus rotatoire
 
 oui
 
 non
 
-oui
+Pupilles
 
-non
+rétrécies
 
 normales
 
 dilatées
-
-Pupilles
-
-rétrécies
 
 Réaction à la lumière
 
@@ -1535,6 +1548,8 @@ Test de Romberg et évaluation du temps écoulé:
 Position:
 
 92
+
+non
 
 sûre
 
@@ -1629,11 +1644,10 @@ Circulation routière
 imprécise
 
 Compréhension verbale
-sans problèmes
-
-14
-
 problématique, motif:
+
+sans problèmes
+14
 
 Coopération
 bonne
@@ -1718,14 +1732,14 @@ Signe distinctif de nationalité et plaque de contrôle de la remorque/semiremor
 
 Catégorie de véhicule:
 a)
-Camion1 et tracteur à
+ Camion1 et tracteur à
 sellette lourd2 jusqu’à 12 t
 b)
-Remorque3
+ Remorque3
 c)
-Train routier5
+ Train routier5
 d)
-Autocar7
+ Autocar7
 
 1
 2
@@ -1741,12 +1755,13 @@ e)
 f)
 g)
 
-Camion et tracteur à sellette
+ Camion et tracteur à sellette
 lourd de plus de 12 t
-Semi-remorque4
-Véhicule articulé6
+ Semi-remorque4
+ Véhicule articulé6
 
 Les «camions» sont des véhicules à moteur lourds affectés au transport de marchandises
+
 (plus de 3,50 t) (catégories N2 ou N3).
 Les «tracteurs à sellette lourds» sont des véhicules à moteur construits pour la traction de
 remorques et ayant un poids garanti supérieur à 3,50 t (catégories N2 ou N3).
@@ -1810,31 +1825,76 @@ l)
 
 contrôlés
 
-non
-contrôlés
-
-non conformes
-
+
 Dispositif de freinage et
 éléments du dispositif de
 freinage
 Dispositif d’échappement
+
 Opacité de la fumée (diesel)
-Emissions gazeuses (essence,
+
+Emissions gazeuses (essence, 
 gaz naturel ou gaz de pétrole
 liquéfié)
 Système de direction
+
 Dispositifs d’éclairage et de
+
 signalisation
 Roues/pneus
+
 Suspension (défectuosités
+
 visibles)
-Châssis (défectuosités visibles)
+Châssis (défectuosités visibles) 
 Tachygraphe (installation)
+
 Limiteur de vitesse
+
 (installation et fonctionnement)
 Fuites de carburant et/ou
+
 d’huile
+
+non
+contrôlés
+
+
+non conformes
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Résultats du contrôle
 Le véhicule présente des défauts graves; son utilisation est
@@ -1847,6 +1907,8 @@ Divers/observations
 13.
 
 Autorité de contrôle: responsable ou contrôleur
+
+
 
 Signature de la personne qui a effectué le contrôle pour l’autorité (responsable ou
 contrôleur)
@@ -1876,14 +1938,14 @@ Heure:
 Signe distinctif de nationalité et plaque de contrôle du véhicule:
 Signe distinctif de nationalité et plaque de contrôle de la remorque/semi-remorque:
 Entreprise de transport/adresse:
-oui
-non
+ oui
+ non
 Conducteur/conductrice:
 permis officiel:
 Passager/passagère:
 permis officiel:
-oui
-non
+ oui
+ non
 
 8.
 9.
@@ -1895,12 +1957,12 @@ Expéditeur, adresse, lieu du chargement:1, 2
 Destinataire, adresse, lieu du déchargement:1, 2
 Quantité totale de marchandises dangereuses par unité de transport (en tonnes):
 Limite de quantité ADR 1.1.3.6 dépassée
-oui
-non
+ oui
+ non
 Mode de transport
-en vrac
-colis
-citerne
+ en vrac
+ colis
+ citerne
 
 Documents de bord
 13. Document de transport:
@@ -1911,103 +1973,147 @@ autorisation nationale:
 véhicule
 17. Certificat de formation du
 conducteur:
+
+ contrôlé
+ contrôlé
+ contrôlé
+
+ OAO  dénonciation
+ OAO  dénonciation
+ dénonciation
+
+ sans objet
+ sans objet
+ sans objet
+
+ contrôlé
+
+ dénonciation
+
+ sans objet
+
+ contrôlé
+
+ OAO  dénonciation
+
+ sans objet
+
+ dénonciation
+
+ sans objet
+
+ dénonciation
+
+ sans objet
+
+ dénonciation
+
+ sans objet
+
+ dénonciation
+
+ sans objet
+
+ dénonciation
+
+ sans objet
+
+ dénonciation
+
+ sans objet
+
+ dénonciation
+
+ sans objet
+
 Opération de transport
-18. Marchandise autorisée pour le
+18. Marchandise autorisée pour le  contrôlé
 transport:
+ contrôlé
 19. Véhicule autorisé pour les
 marchandises transportées:
-20. Marchandises autorisées en vrac,
+20. Marchandises autorisées en vrac,  contrôlé
 en colis, en citerne:
-21. Interdiction de chargement en
+21. Interdiction de chargement en  contrôlé
 commun:
 22. Chargement/arrimage de la
+ contrôlé
 charge3:
 23. Fuite de marchandises ou
+ contrôlé
 endommagement de colis3:
-24. Vérification/codage du colis ou
+24. Vérification/codage du colis ou  contrôlé
 de la citerne2, 3:
-
-contrôlé
-contrôlé
-contrôlé
-
-OAO
-OAO
-
-dénonciation
-dénonciation
-dénonciation
-
-sans objet
-sans objet
-sans objet
-
-dénonciation
-
-sans objet
-
-dénonciation
-
-sans objet
-
-contrôlé
-
-dénonciation
-
-sans objet
-
-contrôlé
-
-dénonciation
-
-sans objet
-
-contrôlé
-
-dénonciation
-
-sans objet
-
-contrôlé
-
-dénonciation
-
-sans objet
-
-contrôlé
-
-dénonciation
-
-sans objet
-
-contrôlé
-
-dénonciation
-
-sans objet
-
-contrôlé
-
-dénonciation
-
-sans objet
-
-contrôlé
-contrôlé
-
-OAO
 
 25
 
 741.013.1
 
+Circulation routière
+
 25. Numéro ONU et étiquette de
+ contrôlé
 danger sur le colis:
 26. Placardage des citernes/
+ contrôlé
 véhicules
-27. Marquage de l’unité de transport
+27. Marquage de l’unité de transport  contrôlé
 (panneau orange/température
 élevée):
+
+ dénonciation
+
+ sans objet
+
+ dénonciation
+
+ sans objet
+
+ OAO  dénonciation
+
+ sans objet
+
+ contrôlé
+
+ dénonciation
+
+ sans objet
+
+ contrôlé
+
+ dénonciation
+
+ sans objet
+
+ contrôlé
+
+ dénonciation
+
+ sans objet
+
+ contrôlé
+
+ OAO  dénonciation
+
+ sans objet
+
+Dispositions SDR
+32. Interdiction de l’alcool:
+ contrôlé
+33. Assurance RC augmentée:
+ contrôlé
+34. Circulation sur la voie de gauche  contrôlé
+dans un tunnel désigné par le
+signal «tunnel»:
+
+ dénonciation
+ dénonciation
+ dénonciation
+
+ sans objet
+ sans objet
+ sans objet
+
 Equipements à bord
 28. Equipements divers
 (partie 8 ADR):
@@ -2016,75 +2122,17 @@ selon prescription spéciale:
 30. Equipements indiqués dans les
 consignes écrites:
 31. Extincteurs d’incendie:
-Dispositions SDR
-32. Interdiction de l’alcool:
-33. Assurance RC augmentée:
-34. Circulation sur la voie de gauche
-dans un tunnel désigné par le
-signal «tunnel»:
-
-Circulation routière
-
-contrôlé
-
-dénonciation
-
-sans objet
-
-contrôlé
-
-dénonciation
-
-sans objet
-
-dénonciation
-
-sans objet
-
-contrôlé
-
-dénonciation
-
-sans objet
-
-contrôlé
-
-dénonciation
-
-sans objet
-
-contrôlé
-
-dénonciation
-
-sans objet
-
-dénonciation
-
-sans objet
-
-dénonciation
-dénonciation
-dénonciation
-
-sans objet
-sans objet
-sans objet
-
-contrôlé
-
-contrôlé
-contrôlé
-contrôlé
-contrôlé
 
 Indications supplémentaires
 35. Le cas échéant, catégorie du risque le plus grave de
+ cat. I
 l’infraction relevée:
 36. Sanction infligée pour les
-avertissement
+ avertissement  amende
+(OAO)
 infractions constatées:
 37. Mise à l’arrêt:
+ oui
 38. Remarques:
 39. Heure/fin du contrôle:
 40. Autorité de contrôle/agent chargé du contrôle:
@@ -2095,22 +2143,13 @@ infractions constatées:
 
 26
 
-OAO
+ cat. II
 
-OAO
+ cat. III
 
-cat. I
-amende
-(OAO)
-oui
-
-cat. II
-
-cat. III
-
-autres
+ autres
 (dénonciation)
-non
+ non
 
 Ne remplir que s’il y a un rapport avec une infraction
 A mentionner sous «remarques» pour les opérations de groupage de transports
