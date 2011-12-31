@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Ordinanza del 19 maggio 2010 concernente l'immissione in commercio di prodotti fabbricati conformemente a prescrizioni tecniche estere e la loro sorveglianza sul mercato (Ordinanza sull'immissione in commercio di prodotti conformi a prescrizioni tecniche estere, OIPPE)"
 short: "OIPPE"
 lang: "it"
-version: "2011-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20110801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20110801-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ fabbricati conformemente a prescrizioni tecniche estere e
 la loro sorveglianza sul mercato
 (Ordinanza sull’immissione in commercio di prodotti conformi
 a prescrizioni tecniche estere, OIPPE)
-del 19 maggio 2010 (Stato 1° agosto 2011)
+del 19 maggio 2010 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 16a capoverso 2 lettera e, nonché 31 capoverso 1 della
@@ -75,10 +75,11 @@ chimici, ORRPChim),
 pitture e lacche, sigillanti, prodotti tessili, materie plastiche e gomma
 che contengono cloroparaffine a catena breve vietate secondo l’allegato
 1.2 ORRPChim,
-sostanze e preparati pericolosi che non recano, sull’etichetta e sulla
-scheda di dati di sicurezza, l’indicazione di un fabbricante quale
-responsabile dell’immissione in commercio secondo l’articolo 39 capoverso 1 lettera b e l’allegato 2 numero 1 capoverso 1 lettera c in combinato disposto con l’articolo 2 capoverso 1 lettera c dell’ordinanza del
-18 maggio 20053 sui prodotti chimici,
+sostanze e preparati pericolosi che non recano sull’etichetta l’indicazione del fabbricante secondo l’articolo 39 capoverso 1 lettera b
+dell’ordinanza del 18 maggio 20054 sui prodotti chimici (OPChim),
+nonché sostanze e preparati secondo l’articolo 52 OPChim le cui schede
+di dati di sicurezza non contengono tutti i dati di cui all’articolo 53
+capoverso 1quater OPChim,
 sostanze stabili nell’aria nonché preparati e prodotti contenenti simili
 sostanze che non soddisfano le esigenze di cui agli allegati 1.5, 2.3, 2.9,
 2.10, 2.11 e 2.12 ORRPChim,
@@ -88,7 +89,7 @@ detersivi e prodotti di pulizia che contengono fosfati o componenti difficilment
 capoverso 1 lettere a–d nonché l’allegato 2.2 numero 2 capoverso 1 lettere a e b ORRPChim;
 
 2.
-3.
+3.3
 
 4.
 5.
@@ -108,43 +109,43 @@ b.
 
 le seguenti derrate alimentari:
 1. bevande alcoliche dolci per le quali non è indicato il tenore di alcool
-secondo l’articolo 3 capoverso 2 dell’ordinanza del DFI del 23 novembre 20054 sulle bevande alcoliche,
+secondo l’articolo 3 capoverso 2 dell’ordinanza del DFI del 23 novembre 20055 sulle bevande alcoliche,
 2. bevande distillate destinate al consumo sulla cui etichetta non è indicato
 il nome del produttore svizzero o dell’importatore secondo l’articolo 46
-dell’ordinanza del 12 maggio 19995 sull’alcool,
+dell’ordinanza del 12 maggio 19996 sull’alcool,
 3. tabacchi manufatti e prodotti di sostituzione il cui imballaggio per la
 vendita al minuto non reca il prezzo di vendita al minuto in franchi
 svizzeri e la ragione sociale o il numero dell’impegno di garanzia del
-fabbricante in Svizzera o dell’importatore secondo l’articolo 16 capoverso 1 lettere a e b della legge del 21 marzo 19696 sull’imposizione del
+fabbricante in Svizzera o dell’importatore secondo l’articolo 16 capoverso 1 lettere a e b della legge del 21 marzo 19697 sull’imposizione del
 tabacco in combinato disposto con l’articolo 31 dell’ordinanza del
-14 ottobre 20097 sull’imposizione del tabacco,
+14 ottobre 20098 sull’imposizione del tabacco,
 4. prodotti del tabacco e articoli per fumatori con succedanei del tabacco il
 cui imballaggio non reca le illustrazioni che completano le avvertenze
-secondo l’articolo 12 capoverso 5 dell’ordinanza del 27 ottobre 20048
 
 RS 814.81
+Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5821).
 RS 813.11
 RS 817.022.110
 RS 680.11
 RS 641.31
 RS 641.311
-RS 817.06
 
-Ordinanza sull’immissione in commercio di prodotti conformi
+O sull’immissione in commercio di prodotti conformi
 a prescrizioni tecniche estere
 
 946.513.8
 
+secondo l’articolo 12 capoverso 5 dell’ordinanza del 27 ottobre 20049
 sul tabacco in combinato disposto con l’ordinanza del DFI del
-10 dicembre 20079 concernente le avvertenze combinate sui prodotti
+10 dicembre 200710 concernente le avvertenze combinate sui prodotti
 del tabacco,
-5. derrate alimentari e materie prime senza menzione del Paese di produzione secondo gli articoli 15 e 16 dell’ordinanza del DFI del 23 novembre 200510 sulla caratterizzazione e la pubblicità delle derrate alimentari
-(OCDerr),
+5. ...11
 6. uova di consumo in guscio, uova al tegamino, uova cotte nonché uova
 cotte e sbucciate (uova contenute in preparazioni gastronomiche)
 provenienti da allevamento in batteria di pollame non autorizzato in
 Svizzera prive di una dichiarazione secondo gli articoli 2, 4 e 5
-dell’ordinanza del 26 novembre 200311 sulle dichiarazioni agricole
+dell’ordinanza del 26 novembre 200312 sulle dichiarazioni agricole
 (ODAgr),
 7. derrate alimentari prive di una dichiarazione riguardo alle miscele
 casuali con sostanze allergeniche secondo l’articolo 8 capoverso 3
@@ -152,12 +153,12 @@ OCDerr,
 8. derrate alimentari che recano una menzione riguardo alla fabbricazione
 senza ricorso alla tecnologia genetica non conforme alle esigenze di cui
 all’articolo 7 capoversi 8 e 9 dell’ordinanza del DFI del 23 novembre
-200512 concernente le derrate alimentari geneticamente modificate,
-9. derrate alimentari fabbricate con procedimenti soggetti ad autorizzazione secondo l’articolo 20 capoverso 1 dell’ordinanza del 23 novembre 200513 sulle derrate alimentari e gli oggetti d’uso, nonché derrate
+200513 concernente le derrate alimentari geneticamente modificate,
+9. derrate alimentari fabbricate con procedimenti soggetti ad autorizzazione secondo l’articolo 20 capoverso 1 dell’ordinanza del 23 novembre 200514 sulle derrate alimentari e gli oggetti d’uso, nonché derrate
 alimentari, additivi e coadiuvanti tecnologici che sono OGM, li contengono o ne sono stati ricavati e che necessitano dell’autorizzazione
 secondo l’articolo 22 della suddetta ordinanza,
 10. alimenti di complemento secondo l’articolo 20 e integratori alimentari
-secondo l’articolo 22 dell’ordinanza del DFI del 23 novembre 200514
+secondo l’articolo 22 dell’ordinanza del DFI del 23 novembre 200515
 sugli alimenti speciali che non soddisfano le prescrizioni della suddetta
 ordinanza,
 11. carne, preparazioni a base di carne e prodotti carnei di conigli domestici
@@ -172,12 +173,15 @@ c.
 13
 14
 15
+16
 
 i seguenti altri prodotti:
 1. tessili che non soddisfano le esigenze in materia di infiammabilità e di
-combustibilità dei materiali tessili di cui agli articoli 16–20 dell’ordinanza del DFI del 23 novembre 200515 sugli oggetti che vengono a contatto con il corpo umano,
+combustibilità dei materiali tessili di cui agli articoli 16–20 dell’ordinanza del DFI del 23 novembre 200516 sugli oggetti che vengono a contatto con il corpo umano,
+
+RS 817.06
 RS 817.064
-RS 817.022.21
+Abrogato dal n. I dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5821).
 RS 916.51
 RS 817.022.51
 RS 817.02
@@ -194,16 +198,16 @@ Commercio con l’estero
 
 infrastrutture ferroviarie e veicoli ferroviari non conformi alle prescrizioni tecniche svizzere rilevanti in materia di sicurezza previste dai
 seguenti atti normativi:
-– legge federale del 20 dicembre 195716 sulle ferrovie
-– ordinanza del 23 novembre 198317 sulle ferrovie
-– disposizioni d’esecuzione del 22 maggio 200618 dell’ordinanza
+– legge federale del 20 dicembre 195717 sulle ferrovie
+– ordinanza del 23 novembre 198318 sulle ferrovie
+– disposizioni d’esecuzione del 22 maggio 200619 dell’ordinanza
 sulle ferrovie, 6a revisione
-– legge del 24 giugno 190219 sugli impianti elettrici
-– ordinanza del 5 dicembre 199420 sulle installazioni elettriche delle
+– legge del 24 giugno 190220 sugli impianti elettrici
+– ordinanza del 5 dicembre 199421 sulle installazioni elettriche delle
 ferrovie
 – disposizioni d’esecuzione degli atti normativi menzionati nel presente numero,
 i seguenti apparecchi, nella misura in cui non soddisfano le esigenze di
-cui all’allegato 4 dell’ordinanza del 16 dicembre 198521 contro l’inquinamento atmosferico (OIAt):
+cui all’allegato 4 dell’ordinanza del 16 dicembre 198522 contro l’inquinamento atmosferico (OIAt):
 – bruciatori ad aria soffiata alimentati con olio da riscaldamento
 extra leggero o gas con una potenza termica pari o inferiore a
 350 kW
@@ -211,10 +215,10 @@ extra leggero o gas con una potenza termica pari o inferiore a
 – caldaie con bruciatore atmosferico alimentato con olio e gas con
 una potenza termica pari o inferiore a 350 kW,
 – caldaie a legna e a carbone con una potenza termica pari o inferiore a 350 kW,
-i lavori soggetti alla legge del 20 giugno 193322 sul controllo dei metalli
+i lavori soggetti alla legge del 20 giugno 193323 sul controllo dei metalli
 preziosi che non soddisfano le prescrizioni in materia di titoli e di designazione, caratterizzazione e composizione materiale di cui agli articoli 1–3 e 5–21 della suddetta legge,
 i seguenti apparecchi che non rispettano i valori limite secondo gli articoli 7, 10 e 11 e le appendici 2.1, 2.2, 2.5, 2.6, 2.7 e 2.9 dell’ordinanza
-sull’energia del 7 dicembre 199823:
+sull’energia del 7 dicembre 199824:
 – scaldacqua, serbatoi di accumulo dell’acqua calda e accumulatori
 di calore
 – frigoriferi e congelatori domestici elettrici con raccordo alla rete e
@@ -228,7 +232,6 @@ relative combinazioni
 
 5.
 
-16
 17
 18
 19
@@ -236,6 +239,7 @@ relative combinazioni
 21
 22
 23
+24
 
 4
 
@@ -248,17 +252,17 @@ RS 814.318.142.1
 RS 941.31
 RS 730.01
 
-Ordinanza sull’immissione in commercio di prodotti conformi
+O sull’immissione in commercio di prodotti conformi
 a prescrizioni tecniche estere
 
 946.513.8
 
 – forni elettrici con raccordo alla rete
 – set top box complessi con raccordo alla rete,
-6.24 legno e prodotti del legno soggetti all’ordinanza del 4 giugno 201025
+6.25 legno e prodotti del legno soggetti all’ordinanza del 4 giugno 201026
 sulla dichiarazione concernente il legno e i prodotti del legno, che non
 soddisfano le prescrizioni in materia di dichiarazione di cui agli articoli 2–4 di detta ordinanza;
-7.26 macchine di cantiere secondo l’articolo 19a OIAt27 se non soddisfano i
+7.27 macchine di cantiere secondo l’articolo 19a OIAt28 se non soddisfano i
 requisiti di cui all’allegato 4 numero 3 OIAt.
 Art. 3
 
@@ -306,10 +310,10 @@ il mercato interno.
 
 2 La domanda include:
 
-24
 25
 26
 27
+28
 
 a.
 
@@ -393,7 +397,7 @@ la salute delle persone.
 
 6
 
-Ordinanza sull’immissione in commercio di prodotti conformi
+O sull’immissione in commercio di prodotti conformi
 a prescrizioni tecniche estere
 
 946.513.8
@@ -403,12 +407,12 @@ a prescrizioni tecniche estere
 a.
 
 le disposizioni del diritto in materia di indicazioni di provenienza concernenti la valorizzazione della provenienza svizzera secondo la legge del
-28 agosto 199228 sulla protezione dei marchi;
+28 agosto 199229 sulla protezione dei marchi;
 
 b.
 
 le disposizioni sulla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli e dei prodotti agricoli trasformati
-secondo l’ordinanza DOP/IGP del 28 maggio 199729.
+secondo l’ordinanza DOP/IGP del 28 maggio 199730.
 
 Art. 7
 
@@ -427,7 +431,7 @@ generale e al suo passaggio in giudicato.
 SECO viene informata in merito.
 5 Per il resto, la procedura di autorizzazione è disciplinata dalla legge federale del
 
-20 dicembre 196830 sulla procedura amministrativa.
+20 dicembre 196831 sulla procedura amministrativa.
 Art. 8
 
 Contenuto delle decisioni di portata generale
@@ -459,9 +463,9 @@ derrate alimentari sono fabbricate in Svizzera.
 generica possibile. Può differire dalla denominazione specifica utilizzata dal diritto
 svizzero per designare la derrata alimentare corrispondente.
 
-28
 29
 30
+31
 
 RS 232.11
 RS 910.12
@@ -509,7 +513,44 @@ tale derrata deve essere conforme alle nuove prescrizioni.
 nente derrate alimentari sono modificate in modo tale da minacciare un interesse
 pubblico di cui all’articolo 4 capoverso 4 lettere a–e LOTC, l’UFSP revoca tale
 decisione.
+Art. 10a32
+
+Esclusione dell’autorizzazione per determinati prodotti agricoli
+
+Ai produttori in Svizzera non è rilasciata un’autorizzazione secondo l’articolo 16c
+LOTC per i seguenti prodotti agricoli:
+a.
+
+prodotti agricoli e derrate alimentari da essi ottenute, recanti una designazione conformemente all’ordinanza del 25 maggio 201133 sulle designazioni
+«montagna» e «alpe»;
+
+b.
+
+vini sottostanti all’ordinanza del DFI del 23 novembre 200534 sulle bevande
+alcoliche;
+
+c.
+prodotti e derrate alimentari, recanti una designazione conformemente
+all’ordinanza del 22 settembre 199735 sull’agricoltura biologica.
+
+32
+33
+34
+35
+
+8
+
+Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5821).
+RS 910.19
+RS 817.022.110
+RS 910.18
+
+O sull’immissione in commercio di prodotti conformi
+a prescrizioni tecniche estere
+
 Art. 11
+
+946.513.8
 
 Emolumenti
 
@@ -532,14 +573,6 @@ ne adeguato per presentare le prove, le informazioni e i campioni di cui all’a
 dichiarazione di chi immette un prodotto in commercio secondo cui il prodotto è
 conforme alle prescrizioni tecniche determinanti di cui all’articolo 16a capoverso 1
 lettera a LOTC; gli atti normativi corrispondenti e la relativa fonte ufficiale sono
-
-8
-
-Ordinanza sull’immissione in commercio di prodotti conformi
-a prescrizioni tecniche estere
-
-946.513.8
-
 indicati. Se tali prescrizioni prevedono una dichiarazione di conformità o un certificato di conformità, occorre presentare tale dichiarazione o certificato.
 3 L’organo di esecuzione può esigere che le prescrizioni tecniche determinanti siano
 
@@ -574,6 +607,12 @@ un prodotto in commercio.
 2 L’autorità della Confederazione si pronuncia entro due mesi sulle misure chieste
 
 dall’organo cantonale di esecuzione.
+9
+
+946.513.8
+
+Commercio con l’estero
+
 3 Se esiste un sospetto fondato che vi sia un pericolo immediato e grave per un
 
 interesse pubblico ai sensi dell’articolo 4 capoverso 4 lettere a–e LOTC, gli organi
@@ -594,12 +633,7 @@ b.
 domande riguardo all’omogeneità di una derrata alimentare conformemente
 all’articolo 9.
 
-9
-
-946.513.8
 Art. 15
-
-Commercio con l’estero
 
 Pubblicazione delle misure
 
@@ -647,7 +681,15 @@ LOTC.
 3 L’UFSP tiene e aggiorna l’elenco di cui all’articolo 31 capoverso 2 lettera b
 
 LOTC.
+
+10
+
+O sull’immissione in commercio di prodotti conformi
+a prescrizioni tecniche estere
+
 Art. 17
+
+946.513.8
 
 Aggiornamento dell’articolo 2
 
@@ -664,19 +706,12 @@ Disposizioni transitorie
 1 Le indicazioni sulla salute per le derrate alimentari immesse in commercio con-
 
 formemente all’articolo 16a capoverso 1 LOTC sono disciplinate fino al 31 dicembre 2010 secondo le esigenze della legislazione sulle derrate alimentari.
-
-10
-
-Ordinanza sull’immissione in commercio di prodotti conformi
-a prescrizioni tecniche estere
-
-946.513.8
-
-1bis La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2011.31
+1bis La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2011.36
+1ter La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2012.37
 2 Fino al 30 giugno 2011 le esigenze in materia di efficienza energetica dei motori
 
 elettrici normalizzati con raccordo alla rete con una potenza nominale tra 0.75 kW e
-375kW sono disciplinate dagli articoli 7, 10 e 11 e dall’appendice 2.10 dell’ordinanza del 7 dicembre 199832 sull’energia.
+375kW sono disciplinate dagli articoli 7, 10 e 11 e dall’appendice 2.10 dell’ordinanza del 7 dicembre 199838 sull’energia.
 Art. 20
 
 Entrata in vigore
@@ -684,10 +719,12 @@ Entrata in vigore
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° luglio 2010.
 2 L’articolo 2 lettera b numero 11 entra in vigore il 1° gennaio 2012.
 
-31
-32
+36
+37
+38
 
 Introdotto n. III dell’O del 13 ott. 2010, in vigore dal 1° nov. 2010 (RU 2010 4611).
+Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5821).
 RS 730.01
 
 11
@@ -700,10 +737,9 @@ Allegato
 (art. 18)
 
 Modifica del diritto vigente
-Le ordinanze qui appresso sono modificate come segue:
-… 33
+…39
 
-33
+39
 
 12
 
