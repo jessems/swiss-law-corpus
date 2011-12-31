@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.211"
 title: "Verordnung über die Regionalkonferenzen"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/130857/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/130865/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23257"
 format: "pdf"
 ---
@@ -630,7 +630,7 @@ Communes de la conférence régionale de Berne-Mittelland
 
 58. Mühlethurnen
 
-8. Belpberg
+8. ... [Abrogé le 14. 12. 2011]
 
 59. Mülchi
 
@@ -729,7 +729,7 @@ Communes de la conférence régionale de Berne-Mittelland
 32. Häutligen
 
 83. Schlosswil
-83a. Schlwarzenburg [Introduit le 1. 12. 2010]
+83a. Schwarzenburg [Introduit le 1. 12. 2010]
 
 33. Herbligen
 
@@ -1385,3 +1385,5 @@ ROB 09–142; en vigueur dès le 1. 10. 2009
 ROB 10–105; en vigueur dès le 1. 1. 2011
 22.12.2010 O
 ROB 11–6; en vigueur dès le 1. 1. 2011
+14.12.2011 O
+ROB 12–8; en vigueur dès le 1. 1. 2012
