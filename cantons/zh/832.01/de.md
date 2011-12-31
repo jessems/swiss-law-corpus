@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "832.01"
 title: "Einführungsgesetz zum Krankenversicherungsgesetz"
 lang: "de"
-version: "2011-09-01"
-source: "https://zh.odat.ch/cc/832.01-074.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/832.01-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23217"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -52,9 +52,7 @@ Der Regierungsrat regelt die Zuständigkeit für die Information, die Überwachu
 
 # III. Ausserkantonale Hospitalisation
 
-###### § 6 Zuständigkeit
-
-Die für das Gesundheitswesen zuständige Direktion überprüft die Voraussetzungen für die vom Wohnkanton zu übernehmenden Kosten für ausserkantonale Hospitalisationen und veranlasst die entsprechenden Zahlungen.
+###### § 6[^4]
 
 # IV. Tarifschutz
 
@@ -68,7 +66,7 @@ Die für das Gesundheitswesen zuständige Direktion überprüft die Voraussetzun
 
 # V. Prämienverbilligung
 
-###### § 8[^4] Grundsatz
+###### § 8[^5] Grundsatz
 
 <sup>1</sup> Personen in bescheidenen wirtschaftlichen Verhältnissen mit steuerrechtlichem Aufenthalt oder Wohnsitz und zivilrechtlichem Wohnsitz im Kanton haben Anspruch auf Prämienverbilligung.
 
@@ -76,7 +74,7 @@ Die für das Gesundheitswesen zuständige Direktion überprüft die Voraussetzun
 
 <sup>3</sup> Personen, die sich freiwillig dem Versicherungsobligatorium unterstellen oder davon befreien lassen, sowie Personen, deren Prämien vom Bund übernommen werden, haben keinen Anspruch auf Prämienverbilligung.
 
-###### § 9[^4] Massgebende Verhältnisse
+###### § 9[^5] Massgebende Verhältnisse
 
 <sup>1</sup> Wohnsitz und Aufenthalt bestimmen sich nach den persönlichen Verhältnissen am 1. Januar des dem Auszahlungsjahr vorangehenden Jahres.
 
@@ -86,9 +84,9 @@ Die für das Gesundheitswesen zuständige Direktion überprüft die Voraussetzun
 
 <sup>4</sup> Der Regierungsrat regelt die Einzelheiten durch Verordnung.
 
-###### § 10[^5]
+###### § 10[^6]
 
-###### § 11[^4] Sonderfälle – a. Personen bis zum vollendeten – 18. Altersjahr
+###### § 11[^5] Sonderfälle – a. Personen bis zum vollendeten – 18. Altersjahr
 
 <sup>1</sup> Für Neugeborene beginnt die Berechtigung am 1. Januar des der Geburt folgenden Jahres. Der Anspruch entsteht bereits mit dem der Geburt folgenden Monat, wenn die gesetzliche Vertretung dies bei der Gemeinde so beantragt.
 
@@ -100,39 +98,39 @@ Die für das Gesundheitswesen zuständige Direktion überprüft die Voraussetzun
 
 <sup>2</sup> Anspruchsberechtigte Personen ab dem vollendeten 18. Altersjahr erhalten eine Kinder-Prämienverbilligung, längstens aber bis zum vollendeten 25. Altersjahr. Bezahlen sie eine Erwachsenenprämie, erhalten sie eine Prämienverbilligung für Erwachsene.
 
-###### § 13[^4] c. Junge Erwachsene in Ausbildung
+###### § 13[^5] c. Junge Erwachsene in Ausbildung
 
 <sup>1</sup> Junge Erwachsene in Ausbildung zwischen dem vollendeten 18. und dem vollendeten 25. Altersjahr erhalten auf Antrag an die Sozialversicherungsanstalt eine Prämienverbilligung von mindestens 50% der regionalen Durchschnittsprämie für junge Erwachsene, sofern sie gemäss §§ 8 und 9 anspruchsberechtigt sind.
 
 <sup>2</sup> Besteht keine Anspruchsberechtigung und hat eine solche Person auch in keinem anderen Kanton Anspruch auf Prämienverbilligung, so erhalten ihre Eltern oder einer ihrer Elternteile auf Antrag an die Wohngemeinde die genannte Prämienverbilligung, wenn
 
 - a. die Eltern bzw. der Elternteil am 1. Januar des Auszahlungsjahres steuerrechtlichen Aufenthalt oder Wohnsitz sowie zivilrechtlichen Wohnsitz im Kanton haben bzw. hat,
-- b. ihnen bzw. ihm für die Person ein Kinderabzug nach § 34 Abs. 1 lit. a des Steuergesetzes[^6] zusteht,
+- b. ihnen bzw. ihm für die Person ein Kinderabzug nach § 34 Abs. 1 lit. a des Steuergesetzes[^7] zusteht,
 - c. das steuerbare Gesamteinkommen und -vermögen der Eltern bzw. des Elternteils und der Person die Einkommens- und Vermögensgrenzen gemäss § 8 Abs. 2 nicht übersteigen.
 
-<sup>3</sup> Als Ausbildung gilt jeder berufliche Erstausbildungsgang, für den ein Kinderabzug im Sinne von § 34 Abs. 1 lit. a des Steuergesetzes[^6] geltend gemacht werden kann.
+<sup>3</sup> Als Ausbildung gilt jeder berufliche Erstausbildungsgang, für den ein Kinderabzug im Sinne von § 34 Abs. 1 lit. a des Steuergesetzes[^7] geltend gemacht werden kann.
 
 ###### § 14 d. Personen, die Ergänzungsleistungen und Beihilfen zur AHV/IV beziehen
 
 <sup>1</sup> Personen, die Ergänzungsleistungen und Beihilfen zur AHV/IV beziehen, werden die Prämien der obligatorischen Krankenpflegeversicherung mit diesen Leistungen verbilligt.
 
-<sup>2</sup> Die Gemeinden stellen sicher, dass die Verbilligungsbeiträge nicht doppelt bezahlt werden. Stehen Prämienzahlungen aus, können sie die Beiträge direkt dem Versicherer zukommen lassen.[^4]
+<sup>2</sup> Die Gemeinden stellen sicher, dass die Verbilligungsbeiträge nicht doppelt bezahlt werden. Stehen Prämienzahlungen aus, können sie die Beiträge direkt dem Versicherer zukommen lassen.[^5]
 
 <sup>3</sup> Die über diese Leistungen ausgerichteten Prämienverbilligungen werden den auszahlenden Gemeinden zurückerstattet.
 
-<sup>4</sup> Der Regierungsrat regelt die Einzelheiten der Rückerstattung durch Verordnung[^7].
+<sup>4</sup> Der Regierungsrat regelt die Einzelheiten der Rückerstattung durch Verordnung[^8].
 
 ###### § 15 e. Quellensteuerpflichtige Personen
 
 <sup>1</sup> Bei Personen, die der Quellensteuer unterliegen, wird der Quellensteuerbetrag entsprechend dem im ordentlichen Einschätzungsverfahren massgebenden steuerbaren Gesamteinkommen umgerechnet.
 
-<sup>2</sup> Das kantonale Steueramt meldet den Gemeinden jährlich die quellensteuerpflichtigen Personen des Vorjahres. Die Gemeinden ermitteln aufgrund dieser Angaben die Personen, welche die Voraussetzungen zur Prämienverbilligung für das nachfolgende Auszahlungsjahr erfüllen, und melden diese der Sozialversicherungsanstalt.[^4]
+<sup>2</sup> Das kantonale Steueramt meldet den Gemeinden jährlich die quellensteuerpflichtigen Personen des Vorjahres. Die Gemeinden ermitteln aufgrund dieser Angaben die Personen, welche die Voraussetzungen zur Prämienverbilligung für das nachfolgende Auszahlungsjahr erfüllen, und melden diese der Sozialversicherungsanstalt.[^5]
 
 <sup>3</sup> Personen, die der Quellensteuer unterliegen und für die beim Steueramt keine Quellensteuerdaten vorliegen, können bei der Gemeinde im Auszahlungsjahr einen Antrag auf Prämienverbilligung stellen. Die Gemeinde informiert diese Personen über diese Möglichkeit.
 
 ###### § 16 f. Asylsuchende
 
-Der Regierungsrat bestimmt über die Anspruchsberechtigung von Personen, welche der Asylgesetzgebung[^8] unterstehen.
+Der Regierungsrat bestimmt über die Anspruchsberechtigung von Personen, welche der Asylgesetzgebung[^9] unterstehen.
 
 ###### § 16a[^3] g. Versicherte, die in einem Mitgliedstaat der EG, in Island oder in Norwegen wohnen
 
@@ -150,15 +148,15 @@ Der Regierungsrat bestimmt über die Anspruchsberechtigung von Personen, welche 
 
 ###### § 17 Kantonsbeitrag und Höhe der Prämienverbilligung
 
-<sup>1</sup> Der Regierungsrat legt den Kantonsbeitrag für die Prämienverbilligung fest. Dieser entspricht mindestens 80% des mutmasslichen Bundesbeitrages nach Art. 66 KVG[^9].[^10]
+<sup>1</sup> Der Regierungsrat legt den Kantonsbeitrag für die Prämienverbilligung fest. Dieser entspricht mindestens 80% des mutmasslichen Bundesbeitrages nach Art. 66 KVG[^10].[^11]
 
 <sup>2</sup> Der Regierungsrat setzt die Höhe der Prämienverbilligung für Erwachsene, junge Erwachsene in Ausbildung und Kinder fest.
 
 <sup>3</sup> Er kann die Beiträge nach Vermögen, Einkommen und Prämienregionen abstufen.
 
-<sup>4</sup> Für Kinder in bescheidenen wirtschaftlichen Verhältnissen nach Art. 65 Abs. 1 KVG[^9] ist eine einheitliche Verbilligung in Höhe von mindestens 85% der regionalen Durchschnittsprämie zu gewähren.
+<sup>4</sup> Für Kinder in bescheidenen wirtschaftlichen Verhältnissen nach Art. 65 Abs. 1 KVG[^10] ist eine einheitliche Verbilligung in Höhe von mindestens 85% der regionalen Durchschnittsprämie zu gewähren.
 
-###### § 18[^4] 5. Prämienübernahmen
+###### § 18[^5] 5. Prämienübernahmen
 
 <sup>1</sup> Die Gemeinde übernimmt die durch die Prämienverbilligung nicht gedeckten Prämien der obligatorischen Krankenpflegeversicherung von versicherten Personen mit steuerrechtlichem Aufenthalt oder Wohnsitz und zivilrechtlichem Wohnsitz in der Gemeinde, soweit das nach dem Sozialhilferecht berechnete soziale Existenzminimum nicht gewährleistet ist.
 
@@ -179,9 +177,9 @@ Der Regierungsrat bestimmt über die Anspruchsberechtigung von Personen, welche 
 
 <sup>3</sup> Die Sozialversicherungsanstalt teilt den Versicherern in dem dem Auszahlungsjahr vorangehenden Jahr die mutmasslich berechtigten Personen mit.
 
-<sup>4</sup> Im darauf folgenden Auszahlungsjahr richtet die Sozialversicherungsanstalt die Prämienverbilligung an die Versicherer aus. Diese schreiben den Betrag den individuellen Prämienkonti der berechtigten Personen in zwölf gleichen Monatsbeträgen gut.[^4]
+<sup>4</sup> Im darauf folgenden Auszahlungsjahr richtet die Sozialversicherungsanstalt die Prämienverbilligung an die Versicherer aus. Diese schreiben den Betrag den individuellen Prämienkonti der berechtigten Personen in zwölf gleichen Monatsbeträgen gut.[^5]
 
-<sup>5</sup> Ist eine Überweisung an den Versicherer oder eine Gutschreibung in zwölf gleichen Teilbeträgen nicht möglich, ist die Prämienverbilligung auf andere geeignete Weise auszurichten.[^4]
+<sup>5</sup> Ist eine Überweisung an den Versicherer oder eine Gutschreibung in zwölf gleichen Teilbeträgen nicht möglich, ist die Prämienverbilligung auf andere geeignete Weise auszurichten.[^5]
 
 ###### § 20 b. Rückforderung
 
@@ -191,7 +189,7 @@ Der Regierungsrat bestimmt über die Anspruchsberechtigung von Personen, welche 
 
 ###### § 21 c. Verjährung
 
-<sup>1</sup> Der Rückforderungsanspruch verjährt nach einem Jahr, seit dem die Sozialversicherungsanstalt bzw. die Gemeinde Kenntnis von der Unrechtmässigkeit der Ausrichtung oder von der zweckwidrigen Verwendung der Beiträge erhalten haben, spätestens nach Ablauf von fünf Jahren seit Ausrichtung der Beiträge.[^4]
+<sup>1</sup> Der Rückforderungsanspruch verjährt nach einem Jahr, seit dem die Sozialversicherungsanstalt bzw. die Gemeinde Kenntnis von der Unrechtmässigkeit der Ausrichtung oder von der zweckwidrigen Verwendung der Beiträge erhalten haben, spätestens nach Ablauf von fünf Jahren seit Ausrichtung der Beiträge.[^5]
 
 <sup>2</sup> Der Anspruch auf Prämienverbilligung verjährt innert zweier Jahre ab Beginn des für die Prämienverbilligung massgebenden Auszahlungsjahres.
 
@@ -217,43 +215,43 @@ Die Sozialversicherungsanstalt erhält für die Durchführung der Prämienverbil
 
 # VII. Rechtspflege
 
-###### § 26[^11] Verwaltungsinternes Verfahren
+###### § 26[^12] Verwaltungsinternes Verfahren
 
-In folgenden Bereichen richtet sich das verwaltungsinterne Verfahren nach dem Bundesgesetz vom 6. Oktober 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^12]:
+In folgenden Bereichen richtet sich das verwaltungsinterne Verfahren nach dem Bundesgesetz vom 6. Oktober 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^13]:
 
 - a. Zuteilung im Sinne von § 4 sowie Prämienverbilligung und Prämienübernahme durch die Gemeinde,
 - b. Prämienverbilligung durch die Sozialversicherungsanstalt,
 - c. Befreiung von der Versicherungspflicht sowie ausserkantonale Hospitalisation durch die für das Gesundheitswesen zuständige Direktion.
 
-###### § 27[^11] Beschwerde
+###### § 27[^12] Beschwerde
 
 Gegen Entscheide im Sinne von § 26 kann beim Sozialversicherungsgericht Beschwerde erhoben werden.
 
-###### § 28[^11] Entzug der aufschiebenden Wirkung
+###### § 28[^12] Entzug der aufschiebenden Wirkung
 
 Rechtsmitteln gegen die Zuteilung im Sinne von § 4 kommt keine aufschiebende Wirkung zu.
 
-###### § 29[^13]
+###### § 29[^14]
 
-###### § 29a[^11] Kosten und Entschädigung
+###### § 29a[^12] Kosten und Entschädigung
 
-Kosten und Entschädigung im Rechtsmittelverfahren von Versicherten richten sich nach Art. 61 lit. a und g ATSG[^12].
+Kosten und Entschädigung im Rechtsmittelverfahren von Versicherten richten sich nach Art. 61 lit. a und g ATSG[^13].
 
 # VIII. Schluss- und Übergangsbestimmungen
 
 ###### § 30
 
-Die Bestimmungen über die Prämienverbilligung der Einführungsverordnung zum Krankenversicherungsgesetz vom 6. Dezember 1995[^7] gehen im ersten Jahr nach Inkrafttreten dieses Gesetzes vor.
+Die Bestimmungen über die Prämienverbilligung der Einführungsverordnung zum Krankenversicherungsgesetz vom 6. Dezember 1995[^8] gehen im ersten Jahr nach Inkrafttreten dieses Gesetzes vor.
 
 # IX. Änderung bisherigen Rechts
 
 ###### § 31
 
-Das Gesundheitsgesetz vom 4. November 1962 wird wie folgt geändert: . . .[^14]
+Das Gesundheitsgesetz vom 4. November 1962 wird wie folgt geändert: . . .[^15]
 
 ###### § 32
 
-Das Gesetz über das Sozialversicherungsgericht vom 7. März 1993 wird wie folgt geändert: . . .[^14]
+Das Gesetz über das Sozialversicherungsgericht vom 7. März 1993 wird wie folgt geändert: . . .[^15]
 
 # Übergangsbestimmungen zur Änderung vom 8. Januar 2007
 
@@ -264,14 +262,15 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 [^1]: OS 55, 436. In Kraft seit 1. Januar 2001 (OS 55, 443).
 [^2]: ABl 1998, 783.
 [^3]: Eingefügt durch G vom 1. Oktober 2007 (OS 62, 579; ABl 2007, 928). In Kraft seit 1. Januar 2008.
-[^4]: Fassung gemäss G vom 1. Oktober 2007 (OS 62, 579; ABl 2007, 928). In Kraft seit 1. Januar 2008.
-[^5]: Aufgehoben durch G vom 1. Oktober 2007 (OS 62, 579; ABl 2007, 928). In Kraft seit 1. Januar 2008.
-[^6]: LS 631.1.
-[^7]: LS 832.1.
-[^8]: SR 142.31 ff.
-[^9]: SR 832.10.
-[^10]: Fassung gemäss G vom 17. Januar 2011 (OS 66, 431; ABl 2010, 2259). In Kraft seit 1. September 2011.
-[^11]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts vom 8. Januar 2007 (OS 62, 350; ABl 2006, 836). In Kraft seit 1. Januar 2008.
-[^12]: SR 830.1.
-[^13]: Aufgehoben durch G über die Anpassung des kantonalen Rechts an das Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts vom 8. Januar 2007 (OS 62, 350; ABl 2006, 836). In Kraft seit 1. Januar 2008.
-[^14]: Text siehe OS 55, 442.
+[^4]: Aufgehoben durch Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
+[^5]: Fassung gemäss G vom 1. Oktober 2007 (OS 62, 579; ABl 2007, 928). In Kraft seit 1. Januar 2008.
+[^6]: Aufgehoben durch G vom 1. Oktober 2007 (OS 62, 579; ABl 2007, 928). In Kraft seit 1. Januar 2008.
+[^7]: LS 631.1.
+[^8]: LS 832.1.
+[^9]: SR 142.31 ff.
+[^10]: SR 832.10.
+[^11]: Fassung gemäss G vom 17. Januar 2011 (OS 66, 431; ABl 2010, 2259). In Kraft seit 1. September 2011.
+[^12]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts vom 8. Januar 2007 (OS 62, 350; ABl 2006, 836). In Kraft seit 1. Januar 2008.
+[^13]: SR 830.1.
+[^14]: Aufgehoben durch G über die Anpassung des kantonalen Rechts an das Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts vom 8. Januar 2007 (OS 62, 350; ABl 2006, 836). In Kraft seit 1. Januar 2008.
+[^15]: Text siehe OS 55, 442.
