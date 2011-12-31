@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "110.000"
 title: "Verfassung des Kantons Aargau"
 lang: "de"
-version: "2011-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/110.000/versions/1067/show_as_json"
+version: "2012-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/110.000/versions/1172/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/25"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfassung<br>des Kantons Aargau
 
-Vom 25.06.1980 (Stand 01.07.2011)
+Vom 25.06.1980 (Stand 01.01.2012)
 
 Das Aargauer Volk,
 
@@ -644,7 +644,7 @@ gibt sich nachstehende Verfassung:
 - g) erlässt allgemein verbindliche Raumnutzungspläne des Kantons,
 - h) wählt die Mitglieder und Präsidenten kantonaler Gerichte,
 - i) verleiht das Kantonsbürgerrecht an Ausländer,
-- k) übt das Begnadigungsrecht aus.
+- k) übt das Begnadigungsrecht aus,
 - l) \* regelt durch Dekret das öffentliche Beschaffungswesen.
 
 <sup>2</sup> Weitere Zuständigkeiten können dem Grossen Rat durch Gesetz eingeräumt werden, sofern sie nicht Recht setzender Natur sind.
@@ -1062,11 +1062,15 @@ gibt sich nachstehende Verfassung:
 
 ###### § 132 Verschiedene Übergangsbestimmungen
 
-<sup>1</sup> Die Behörden und die Beamten beenden die bei Inkrafttreten dieser Verfassung laufende Amtsperiode nach bisherigem Recht.
+<sup>1</sup> … \*
 
-<sup>2</sup> Bis zum Erlass der Gesetzgebung gemäss § 69 Abs. 3 und 4 sowie § 130 Abs. 2 dieser Verfassung gelten für den Verwandtenausschluss in Behörden und für die Wählbarkeit in den Grossen Rat die Bestimmungen der bisherigen Verfassung.
+<sup>2</sup> … \*
 
-<sup>3</sup> Die Bezirksamtmann-Stellvertreter, die beim Inkrafttreten dieser Verfassung bereits im Amte stehen, unterliegen für ihre Wiederwahlen nicht § 61 Abs. 1 lit. g dieser Verfassung.
+<sup>3</sup> … \*
+
+<sup>4</sup> Das Amtsjahr 2013 der in § 61 Abs. 1 lit. a, c, e und f genannten Behördenmitglieder sowie der Arbeitsgerichtspräsidentinnen und Arbeitsgerichtspräsidenten, deren Stellvertretung und der Schulrätinnen und Schulräte wird um drei Monate verkürzt. Die Amtsperiode endet am 31. Dezember 2016. Die nachfolgende vierjährige Amtsperiode beginnt am 1. Januar 2017. \*
+
+<sup>5</sup> Die am 1. Oktober 2013 beginnende Amtsperiode der vom Grossen Rat gewählten Behörden und Mitarbeitenden des Kantons wird um 15 Monate bis 31. Dezember 2018 verlängert. Die nachfolgende vierjährige Amtsperiode beginnt am 1. Januar 2019. \*
 
 Aarau, den 25. Juni 1980
 
@@ -1155,6 +1159,11 @@ Bd. 10 S. 561
 | 23.03.2010 | 01.01.2011 | § 98 Abs. 1, lit. c<sup>bis</sup>) | eingefügt | 2010/5-06 |
 | 23.03.2010 | 01.01.2011 | § 98 Abs. 2 | geändert | 2010/5-06 |
 | 21.09.2010 | 01.07.2011 | § 103 Abs. 2 | geändert | 2011/3-03 |
+| 03.05.2011 | 01.01.2012 | § 132 Abs. 1 | aufgehoben | 2011/6-03 |
+| 03.05.2011 | 01.01.2012 | § 132 Abs. 2 | aufgehoben | 2011/6-03 |
+| 03.05.2011 | 01.01.2012 | § 132 Abs. 3 | aufgehoben | 2011/6-03 |
+| 03.05.2011 | 01.01.2012 | § 132 Abs. 4 | eingefügt | 2011/6-03 |
+| 03.05.2011 | 01.01.2012 | § 132 Abs. 5 | eingefügt | 2011/6-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1223,6 +1232,11 @@ Bd. 10 S. 561
 | § 108 Abs. 1 | 20.05.2003 | 01.01.2004 | geändert | 2003 S. 288 |
 | § 126a | 11.01.2005 | 01.08.2005 | eingefügt | 2005 S. 195 |
 | § 128 Abs. 5 | 18.12.2001 | 01.01.2003 | eingefügt | 2002 S. 335 |
+| § 132 Abs. 1 | 03.05.2011 | 01.01.2012 | aufgehoben | 2011/6-03 |
+| § 132 Abs. 2 | 03.05.2011 | 01.01.2012 | aufgehoben | 2011/6-03 |
+| § 132 Abs. 3 | 03.05.2011 | 01.01.2012 | aufgehoben | 2011/6-03 |
+| § 132 Abs. 4 | 03.05.2011 | 01.01.2012 | eingefügt | 2011/6-03 |
+| § 132 Abs. 5 | 03.05.2011 | 01.01.2012 | eingefügt | 2011/6-03 |
 
 [^1]: Inkrafttreten: 1. Januar 1982
 [^2]: AGS Bd. 1 S. 1; Bd. 5 S. 325; Bd. 7 S. 107, 197, 681, 804; Bd. 9 S. 248, 487; Bd. 10 S. 167
