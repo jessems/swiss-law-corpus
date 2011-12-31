@@ -4,8 +4,8 @@ sr: "641.712.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/638"
 title: "Ordinanza del DATEC del 27 settembre 2007 relativa al Registro nazionale dello scambio di quote di emissioni"
 lang: "it"
-version: "2007-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/638/20071015/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-638-20071015-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/638/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-638-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DATEC
 relativa al Registro nazionale dello scambio di quote
 di emissioni
-del 27 settembre 2007 (Stato 15 ottobre 2007)
+del 27 settembre 2007 (Stato 1° gennaio 2012)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
 delle comunicazioni (DATEC),
@@ -38,18 +38,19 @@ per gestori.
 2 Le imprese e le persone a cui non vengono attribuiti diritti di emissione devono
 
 disporre di un conto personale.
-Art. 3
+Art. 32
 
 Apertura del conto
 
-1 Le imprese e le persone di cui all’articolo 1 presentano una domanda di apertura
+1 Le imprese e le persone di cui all’articolo 1 devono presentare una domanda di
 
-del conto all’Ufficio federale dell’ambiente (UFAM).
-2 La domanda contiene:
+apertura del conto all’Ufficio federale dell’ambiente (UFAM).
+2 La domanda deve contenere:
 
 a.
 
-per le imprese, un estratto del registro di commercio;
+per le imprese, un estratto dal registro di commercio e un documento
+d’identità della persona autorizzata a rappresentare l’impresa;
 
 b.
 
@@ -61,16 +62,15 @@ nome e indirizzo postale ed elettronico del richiedente;
 
 d.
 
-nomi e indirizzi postali ed elettronici di almeno due ma al massimo tre titolari di una procura sul conto, e i loro documenti d’identità;
-
-e.
-
-una dichiarazione con la quale il richiedente accetta le condizioni generali
-relative al Registro.
+nomi e indirizzi postali ed elettronici nonché documenti d’identità di due
+titolari di una procura sul conto;
 
 RU 2007 4531
 1
 RS 641.712
+2
+Nuovo testo giusta il n. I dell'O del DATEC del 15 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6205).
 
 1
 
@@ -78,12 +78,47 @@ RS 641.712
 
 Imposte
 
-3 L’UFAM può esigere ulteriori documenti giustificativi necessari all’apertura del
+e.
+
+nome e indirizzo postale ed elettronico nonché documento d’identità della
+persona incaricata di convalidare le transazioni;
+
+f.
+
+una dichiarazione con la quale il richiedente accetta le condizioni generali
+relative al Registro.
+
+3 Le imprese con sede in uno Stato in cui non è tenuto alcun registro di commercio
+
+attestano la loro esistenza e l’autorizzazione a firmare della persona autorizzata a
+rappresentare l’impresa con un altro documento.
+4 L’UFAM può chiedere l’autenticazione dei documenti menzionati nei capoversi 2
+
+e 3.
+5 L’UFAM può esigere ulteriori documenti giustificativi necessari all’apertura del
 
 conto.
-4 L’UFAM apre il conto richiesto non appena i relativi emolumenti sono stati ver-
+6 L’UFAM apre il conto richiesto non appena i relativi emolumenti sono stati ver-
 
 sati.
+Art. 3a3
+
+Recapito
+
+Un’impresa o una persona di cui all’articolo 2 capoverso 2 può disporre di un conto
+personale solo se le seguenti persone hanno designato un recapito in Svizzera:
+a.
+
+per le imprese, la persona autorizzata a rappresentare l’impresa e per le persone, il titolare del conto;
+
+b.
+
+i due titolari di una procura sul conto; e
+
+c.
+
+la persona incaricata di convalidare le transazioni.
+
 Art. 4
 
 Revoca dei diritti di emissione
@@ -106,19 +141,32 @@ Iscrizione nel Registro
 1 Tutti i crediti di emissione devono essere iscritti nel Registro.
 2 Tutte le modifiche relative all’entità dei crediti di emissione sono effettuate attraverso il Registro.
 
-Art. 6
+3
+
+2
+
+Introdotto dal n. I dell'O del DATEC del 15 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6205).
+
+Registro nazionale dello scambio di quote di emissioni
+
+Art. 64
+
+641.712.2
 
 Trasferimento
 
 1 I crediti di emissione possono essere scambiati liberamente.
-2 I titolari di una procura di cui all’articolo 3 capoverso 2 lettera d hanno diritto a un
+2 I titolari di una procura sul conto e la persona incaricata di convalidare le transa-
 
-accesso protetto al Registro.
-3 In occasione di ogni ordine di trasferimento di crediti di emissione, i titolari di una
+zioni hanno diritto a un accesso protetto al Registro.
+3 Per ogni ordine di trasferimento di crediti di emissione i titolari di una procura
 
-procura indicano il conto di provenienza e il conto di destinazione, nonché il tipo e
-la quantità di crediti di emissione da trasferire.
-4 Il trasferimento è effettuato mediante una procedura standardizzata.
+indicano il conto di provenienza e il conto di destinazione, nonché il tipo e la quantità di crediti di emissione da trasferire.
+4 I crediti di emissione vengono trasferiti quando la persona incaricata di convalidare
+
+le transazioni approva il trasferimento.
+5 Il trasferimento è effettuato mediante una procedura standardizzata.
 
 Art. 7
 
@@ -131,26 +179,41 @@ bile.
 3 L’UFAM garantisce in qualsiasi momento, sulla base dei verbali relativi ai trasfe-
 
 rimenti, la possibilità di risalire a tutti gli elementi essenziali di ogni trasferimento.
+4 Oltre ai documenti inoltrati al momento dell’apertura del conto, l’UFAM può
 
-2
-
-Registro nazionale dello scambio di quote di emissioni
-
+esigere in ogni momento ulteriori documenti giustificativi necessari alla gestione
+sicura del Registro.5
 Art. 8
-
-641.712.2
 
 Esclusione della responsabilità
 
 La Confederazione non risponde dei danni causati da un trasferimento non corretto
 dei crediti di emissione, da un accesso limitato al Registro o da un utilizzo abusivo
 del Registro da parte di terzi.
-Art. 9
+Art. 96
 
 Sanzioni
 
-In caso di violazione delle disposizioni relative al Registro, l’UFAM dispone la
-revoca delle procure interessate e il blocco dei conti in questione.
+In caso di violazione delle disposizioni relative al Registro, l’UFAM blocca
+l’accesso agli utenti o ai conti in questione finché le esigenze della presente ordinanza e le condizioni generali relative al Registro di cui all’articolo 3 capoverso 2
+lettera f non sono nuovamente soddisfatte.
+
+4
+5
+6
+
+Nuovo testo giusta il n. I dell'O del DATEC del 15 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6205).
+Introdotto dal n. I dell'O del DATEC del 15 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6205).
+Nuovo testo giusta il n. I dell'O del DATEC del 15 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6205).
+
+3
+
+641.712.2
+
+Imposte
 
 Sezione 3: Emolumenti e protezione dei dati
 Art. 10
@@ -158,7 +221,7 @@ Art. 10
 Emolumenti
 
 La riscossione di emolumenti è retta dall’articolo 4 capoverso 2 dell’ordinanza del
-3 giugno 20052 sugli emolumenti dell’UFAM.
+3 giugno 20057 sugli emolumenti dell’UFAM.
 Art. 11
 
 Protezione dei dati
@@ -166,18 +229,34 @@ Protezione dei dati
 Per quanto non siano degni di particolare protezione, i dati iscritti nel Registro sono
 pubblicati elettronicamente.
 
-Sezione 4: Entrata in vigore
+Sezione 4: Disposizioni finali8
+Art. 11a9
+
+Disposizioni transitorie della modifica del 15 novembre 2011
+
+1 Le imprese e le persone che hanno aperto il loro conto prima dell’entrata in vigore
+
+della modifica del 15 novembre 2011 devono designare entro 90 giorni dall’entrata
+in vigore della stessa la persona incaricata di convalidare le transazioni.
+2 L’articolo 3a non si applica ai conti di cui al capoverso 1.
+
 Art. 12
+
+Entrata in vigore10
+
 La presente ordinanza entra in vigore il 15 ottobre 2007.
 
-2
-
-RS 814.014
-
-3
-
-641.712.2
+7
+8
+9
+10
 
 4
 
-Imposte
+RS 814.014
+Nuovo testo giusta il n. I dell'O del DATEC del 15 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6205).
+Introdotto dal n. I dell'O del DATEC del 15 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6205).
+Introdotto dal n. I dell'O del DATEC del 15 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6205).
