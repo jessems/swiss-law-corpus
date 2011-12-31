@@ -3,289 +3,375 @@ jurisdiction: "SG"
 number: "331.11"
 title: "Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung"
 lang: "de"
-version: "2010-04-20"
-source: "https://www.lexfind.ch/tolv/74717/de"
+version: "2012-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.11/versions/1163/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14811"
-format: "pdf"
+format: "lexwork"
 ---
 
 331.11
 
-Einführungsgesetz
-zur Bundesgesetzgebung über die Krankenversicherung
-vom 9. November 1995 1
+Einführungsgesetz<br>zur Bundesgesetzgebung über die Krankenversicherung
+
+(EG-KVG)
+
+vom 09.11.1995 (Stand 01.01.2012)
+
 Der Grosse Rat des Kantons St.Gallen
-hat von der Botschaft der Regierung vom 23. Mai 1995 2 Kenntnis genommen
-und
+
+hat von der Botschaft der Regierung vom 23. Mai 1995[^1] Kenntnis genommen und
+
 erlässt
-in Ausführung der Bundesgesetzgebung über die Krankenversicherung 3 (im
-folgenden Bundesgesetzgebung)
-als Gesetz:
 
-I. Zuständigkeit
-Regierung
-Art. 1.
-1 Die Regierung:
-a) plant eine bedarfsgerechte Spitalversorgung 4;
-b) setzt das Globalbudget für Spitäler und Pflegeheime fest 5.
-2 Sie erlässt Vollzugsbestimmungen und kann im Rahmen des Vollzugs mit
-anderen Kantonen und Staaten Vereinbarungen abschliessen.
-Departement
-Art. 2.
-1 Das zuständige Departement6 vollzieht die Bundes- und die kantonale
-Gesetzgebung über die Krankenversicherung, soweit dieses Gesetz keine
-andere Zuständigkeit vorsieht.
-Sozialversicherungsanstalt
-Art. 3.
-1 Die Sozialversicherungsanstalt des Kantons St.Gallen vollzieht die
-Bestimmungen über die Prämienverbilligung.
-Politische Gemeinde
-Art. 4.
-1 Die politische Gemeinde vollzieht die Bestimmungen über die
-Versicherungspflicht.
-2
-Sie wirkt beim Vollzug der Bestimmungen über die Prämienverbilligung
-mit.
-Versicherungsgericht
-Art. 5.
-1 Das Versicherungsgericht ist Schiedsgericht nach dem Bundesgesetz 7.
+in Ausführung der Bundesgesetzgebung über die Krankenversicherung[^2] (im folgenden Bundesgesetzgebung)
 
-II. Obligatorische Krankenversicherung
-1. Einhaltung der Versicherungspflicht
-Kontrollstelle
-Art. 6.
-1
-Die politische Gemeinde bezeichnet eine Kontrollstelle für
-Krankenversicherung.
-2 Diese fordert eine versicherungspflichtige Person, die keine Auskunft über
-ihre Versicherung erteilt oder nicht versichert ist, auf, sich unverzüglich
-versichern zu lassen.
-3 Sie weist eine versicherungspflichtige Person, die nicht innert vierzehn
-Tagen dieser Aufforderung nachgekommen ist, einem Versicherer zur
-Aufnahme zu.
-Auskunft
-a) versicherungspflichtige Person
-Art. 7.
-1
-Eine versicherungspflichtige Person erteilt der Kontrollstelle Auskunft, bei
-wem sie versichert ist.
+als Gesetz:[^3]
 
-b) Versicherer
-Art. 8.
-1 Der Versicherer erteilt der Kontrollstelle Auskunft, welche Personen bei
-ihm versichert sind.
+# (1.) I. Zuständigkeit
 
-2. Prämienverbilligung
-Grundsatz
-Art. 9.8
-1
-Der Kanton gewährt Versicherten in bescheidenen wirtschaftlichen
-Verhältnissen eine Prämienverbilligung.
-Voraussetzungen
-a) Personen
-Art. 10.
-1 Eine Prämienverbilligung wird Personen gewährt, die:
-a) im Kanton St.Gallen ihren steuerrechtlichen Wohnsitz haben;
-b) ein die Prämienverbilligung auslösendes Einkommen erzielen.
-2 Keine Prämienverbilligung wird gewährt:
-1. Quellensteuerpflichtigen, ausgenommen ausländischen Arbeitnehmern mit
-einer fremdenpolizeilichen Bewilligung zum Jahresaufenthalt;
-2. nicht versicherungspflichtigen Personen, die sich freiwillig der
-Bundesgesetzgebung unterstellen;
-3. in Ausbildung stehenden Personen bis zum vollendeten 25. Altersjahr, für
-deren Unterhalt die Eltern zur Hauptsache aufkommen.
-3
-Für Neugeborene und für Personen, die im Kanton St.Gallen Wohnsitz
-nehmen, bestimmt die Regierung den Beginn der Anspruchsberechtigung
-durch Verordnung.
-b) Einkommen
-Art. 11.
-1
-Die Regierung setzt das die Prämienverbilligung auslösende Einkommen
-unter teilweiser Berücksichtigung des steuerbaren Vermögens durch
-Verordnung fest.
-2 Grundlage bildet in der Regel die letzte definitive Steuerveranlagung.
-3 Entspricht das ermittelte Einkommen offensichtlich nicht der
-wirtschaftlichen Leistungsfähigkeit, wird auf diese abgestellt.
-Höhe
-Art. 12.
-1
-Die Regierung bestimmt die Höhe der Prämienverbilligung durch
-Verordnung.
-2
-Für Bezüger von Ergänzungsleistungen entspricht die Verbilligung den
-anrechenbaren Krankenversicherungsprämien.
-Rückerstattung
-Art. 13.
-1 Eine zu Unrecht bezogene Prämienverbilligung wird zurückerstattet.
-2 Der Rückerstattungsanspruch verjährt nach einem Jahr, seit die zuständige
-Behörde vom Sachverhalt Kenntnis erhalten hat, spätestens nach Ablauf von
-fünf Jahren seit Ausrichtung der Prämienverbilligung.
-Finanzierung
-Art. 14.9
-1
-Für die Prämienverbilligung werden eingesetzt:
-a) die Beiträge des Bundes;
-b) ein vom Kantonsrat mit dem Voranschlag festgelegter Kantonsbeitrag.
-2 Bundes- und Kantonsbeitrag einschliesslich der Vergütungen des Kantons
-an die politischen Gemeinden für Prämien und Verzugszinsen nach Art.
-14bis dieses Erlasses betragen im Jahr 2008 zusammen wenigstens 152 und
-höchstens 162 Mio. Franken. Diese Grenzwerte verändern sich in den
-folgenden Jahren im gleichen prozentualen Umfang, wie sich der
-Bundesbeitrag gegenüber dem jeweiligen Vorjahr verändert.
-3
-Unterschreitungen des unteren Grenzwerts werden in den Folgejahren im
-Ausmass von je einem Fünftel zum oberen und unteren Grenzwert
-hinzugezählt. Überschreitungen des oberen Grenzwerts werden in den
-Folgejahren im Ausmass von je einem Fünftel vom oberen und unteren
-Grenzwert abgezogen.
-4 Über- und Unterschreitungen werden unter Einbezug der Anpassungen nach
-Abs. 3 dieser Bestimmung jährlich ermittelt.
+###### Art. 1\* Regierung
 
-Ersatzleistungen
-Art. 14bis.10
-1
-Schiebt der Versicherer die Übernahme der Kosten für Leistungen auf, weil
-die versicherungspflichtige Person fällige Prämien oder Kostenbeteiligungen
-nicht bezahlt hat, übernimmt die politische Gemeinde Prämien und
-Kostenbeteiligungen sowie Betreibungskosten und Verzugszinsen, wenn:
-a) die Mittel der versicherungspflichtigen Person für den eigenen
-Lebensunterhalt und denjenigen ihrer Familienangehörigen nicht
-ausreichen;
-b) die Zahlungsunfähigkeit der versicherungspflichtigen Person
-nachgewiesen ist.
-2 Der Kanton vergütet der politischen Gemeinde die Kosten.
-Mitwirkung
-Art. 15.
-1 Die Regierung regelt die Mitwirkung der politischen Gemeinden durch
-Verordnung.
-2
-Sie kann die Versicherer zur Mitwirkung heranziehen.
-Einsprache
-Art. 16.11
-1
-Gegen Verfügungen der Sozialversicherungsanstalt kann innert dreissig
-Tagen seit Eröffnung schriftlich Einsprache erhoben werden. Im Übrigen
-werden die Verfahrensbestimmungen der Bundesgesetzgebung über den
-Allgemeinen Teil des Sozialversicherungsrechts12 sachgemäss angewendet.
+<sup>1</sup> Die Regierung:
 
-IIbis. Mammographie-Screening-Programm 13
-Mammographie-Screening-Programm
-Art. 16bis.14
-1 Der Kanton St.Gallen führt ein Mammographie- Screening-Programm nach
-der eidgenössischen Verordnung über die Qualitätssicherung bei Programmen
-zur Früherkennung von Brustkrebs durch Mammographie vom 23. Juni
-199915.
-2
-Die Regierung kann die Durchführung des Programms mit
-Leistungsvereinbarung einer privaten Organisation übertragen.
-Datenherausgabe
-Art. 16ter.16
-1 Die politischen Gemeinden liefern dem Kanton oder der von ihm
-bezeichneten privaten Organisation die zur Durchführung des Programms
-erforderlichen Personendaten.
+- a) …
+- b) setzt das Globalbudget für Pflegeheime fest.
 
-III. Schlussbestimmungen
-Änderung bisherigen Rechts
-a) G über die Verwaltungsrechtspflege
-Art. 17.
-17
+<sup>2</sup> Sie erlässt Vollzugsbestimmungen und kann im Rahmen des Vollzugs mit anderen Kantonen und Staaten Vereinbarungen abschliessen.
 
-b) EG zur Bundesgesetzgebung über die Alters-, Hinterlassenen- und
-Invalidenversicherung
-Art. 18.
-18
+###### Art. 2\* Departement
 
-Aufhebung bisherigen Rechts
-Art. 19.
-1
-Aufgehoben werden:
-a) das Gesetz über die Krankenversicherung vom 16. Oktober 1966 19;
-b) Art. 36ter Abs. 1 lit. d des Gesundheitsgesetzes vom 28. Juni 1979 20;
-c) Art. 25bis Abs. 2 des Gesetzes über die öffentliche Fürsorge vom 18. Mai
-196421.
-Übergangsbestimmungen
-a) Kantonsbeiträge zur Ermässigung der Kinderprämien
-Art. 20.22
-1
-Kantonsbeiträge zur Ermässigung der Kinderprämien werden den nach
-bisherigem Recht beitragsberechtigten Krankenkassen letztmals im Jahr 1995
+<sup>1</sup> Das zuständige Departement vollzieht die Bundes- und die kantonale Gesetzgebung über die Krankenversicherung, soweit dieses Gesetz sowie das Gesetz über die Spitalplanung und -finanzierung vom 31. Januar 2012[^4] keine andere Zuständigkeit vorsehen.
 
-ausgerichtet.
+###### Art. 3\* Sozialversicherungsanstalt
 
-b) Kantonsbeiträge für Leistungen an die spitalexterne Krankenpflege
-Art. 21.23
-1
-Kantonsbeiträge für Leistungen an die spitalexterne Krankenpflege werden
-den nach bisherigem Recht beitragsberechtigten Krankenkassen letztmals im
-Jahr 1996 ausgerichtet.
-2
-Grundlage bilden die anrechenbaren Leistungen des Jahres 1995.
-3
-Soweit Krankenkassen die bisherigen Leistungen ohne Verpflichtung durch
-die Bundesgesetzgebung erbringen, erhalten sie für weitere zwei Jahre
-Kantonsbeiträge nach bisherigem Recht.
-Vollzugsbeginn
-Art. 22.
-1
-Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.
+<sup>1</sup> Die Sozialversicherungsanstalt des Kantons St.Gallen (nachfolgend Sozialversicherungsanstalt) vollzieht die Bestimmungen über:
 
-Schlussbestimmungen des II. Nachtrags vom 29. Juli 200824
+- a) die Nichtbezahlung von Prämien und Kostenbeteiligungen;
+- b) die Prämienverbilligung.
+
+<sup>2</sup> Sie zahlt die Prämienverbilligung dem Versicherer aus, bei dem die Person versichert ist.
+
+<sup>3</sup> Der Kanton entschädigt die Sozialversicherungsanstalt für die erbrachten Leistungen.
+
+###### Art. 4 Politische Gemeinde
+
+<sup>1</sup> Die politische Gemeinde vollzieht die Bestimmungen über die Versicherungspflicht.
+
+<sup>2</sup> Sie wirkt beim Vollzug der Bestimmungen über die Prämienverbilligung mit.
+
+###### Art. 5 Versicherungsgericht
+
+<sup>1</sup> Das Versicherungsgericht ist Schiedsgericht nach dem Bundesgesetz.[^5]
+
+# (2.) II. Obligatorische Krankenversicherung
+
+## (2.1.) 1. Einhaltung der Versicherungspflicht
+
+###### Art. 6 Kontrollstelle
+
+<sup>1</sup> Die politische Gemeinde bezeichnet eine Kontrollstelle für Krankenversicherung.
+
+<sup>2</sup> Diese fordert eine versicherungspflichtige Person, die keine Auskunft über ihre Versicherung erteilt oder nicht versichert ist, auf, sich unverzüglich versichern zu lassen.
+
+<sup>3</sup> Sie weist eine versicherungspflichtige Person, die nicht innert vierzehn Tagen dieser Aufforderung nachgekommen ist, einem Versicherer zur Aufnahme zu.
+
+###### Art. 7 Auskunft a) versicherungspflichtige Person
+
+<sup>1</sup> Eine versicherungspflichtige Person erteilt der Kontrollstelle Auskunft, bei wem sie versichert ist.
+
+###### Art. 8 b) Versicherer
+
+<sup>1</sup> Der Versicherer erteilt der Kontrollstelle Auskunft, welche Personen bei ihm versichert sind.
+
+## (2.1<sup>bis</sup>.) 1bis. Nichtbezahlung von Prämien und Kostenbeteiligungen\*
+
+###### Art. 8a\* Meldeverfahren bei Betreibungen a) Meldung des Versicherers
+
+<sup>1</sup> Der Versicherer meldet der Sozialversicherungsanstalt die Schuldnerin oder den Schuldner, gegen die oder den er ein Betreibungsverfahren wegen ausstehender Prämien oder Kostenbeteiligungen eingeleitet hat, sowie die betroffenen versicherten Personen. Die Meldung erfolgt:
+
+- a) sobald die Voraussetzungen für das Fortsetzungsbegehren erfüllt sind;
+- b) bevor der Versicherer das Fortsetzungsbegehren stellt.
+
+<sup>2</sup> Der Versicherer gibt mit der Meldung Name, Vorname, Adresse, Geschlecht, Geburtsdatum und AHV-Versichertennummer der betroffenen versicherten Person bekannt.
+
+<sup>3</sup> Er setzt das Betreibungsverfahren bis zur Meldung der Sozialversicherungsanstalt über das Vorliegen eines dem Verlustschein gleichzusetzenden Rechtstitels nicht fort.
+
+###### Art. 8b\* b) Einbezug der politischen Gemeinde
+
+<sup>1</sup> Die Sozialversicherungsanstalt leitet die Meldung an die für die betroffene versicherte Person nach dem Sozialhilfegesetz vom 27. September 1998[^6] zuständige politische Gemeinde weiter.
+
+<sup>2</sup> Die zuständige politische Gemeinde teilt der Sozialversicherungsanstalt mit, ob die betroffene versicherte Person finanzielle Sozialhilfe bezieht.
+
+###### Art. 8c\* Liste der betriebenen versicherten Personen a) Aufnahme und Streichung
+
+<sup>1</sup> Die Sozialversicherungsanstalt führt eine Liste der versicherten Personen nach Art. 64 a Abs. 7 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^7], die ihrer Prämienpflicht trotz Betreibung nicht nachkommen.
+
+<sup>2</sup> Von der Aufnahme in die Liste sind ausgenommen:
+
+- a) versicherte Personen, die finanzielle Sozialhilfe[^8] beziehen;
+- b) versicherte Personen, die Ergänzungsleistungen beziehen;
+- c) Kinder bis zum vollendeten 18. Altersjahr.
+
+<sup>3</sup> Die Sozialversicherungsanstalt streicht die versicherte Person aus der Liste, nachdem der Versicherer die Aufhebung der Leistungssistierung mitgeteilt hat.
+
+###### Art. 8d\* b) Inhalt
+
+<sup>1</sup> Die Liste enthält:
+
+- a) Angaben über die versicherte Person nach Art. 8a Abs. 2 dieses Erlasses;
+- b) Name und Adresse des Versicherers sowie dessen Aufsichtsnummer beim Bundesamt für Gesundheit;
+- c) das Datum der verfügten Leistungssistierung.
+
+###### Art. 8e\* c) Information und Einsichtnahme
+
+<sup>1</sup> Die Sozialversicherungsanstalt informiert:
+
+- a) den Versicherer über:
+  -  das Vorliegen eines dem Verlustschein gleichzusetzenden Rechtstitels;
+  -  die Aufnahme in die Liste;
+- b) die versicherte Person über die Aufnahme in die und die Streichung aus der Liste.
+
+<sup>2</sup> Die für die Sozialhilfe zuständige Stelle der Gemeinde und die nach dem Bundesgesetz über die Krankenversicherung vom 18. März 1994[^9] zur Tätigkeit zulasten der obligatorischen Krankenversicherung zugelassenen Leistungserbringer sind berechtigt, die Angaben über die betroffene versicherte Person einzusehen.
+
+<sup>3</sup> Die Sozialversicherungsanstalt protokolliert die Einsichtnahme.
+
+<sup>4</sup> Die Einsichtnahme in die Liste ist kostenlos.
+
+###### Art. 8f\* d) Leistungssistierung
+
+<sup>1</sup> Der Versicherer sistiert die Leistungen, nachdem die Information der Sozialversicherungsanstalt über die Aufnahme der versicherten Person in die Liste erfolgt ist und im Betreibungsverfahren ein Fortsetzungsbegehren gestellt wurde.
+
+<sup>2</sup> Die Leistungssistierung beginnt am Tag der Mitteilung an die versicherte Person durch den Versicherer. Sie erfasst jene Leistungen, die während der Dauer der Sistierung erbracht werden.
+
+<sup>3</sup> Die Leistungssistierung endet:
+
+- a) mit dem Eintritt der versicherten Person in die finanzielle Sozialhilfe;
+- b) mit der Ausrichtung von Ergänzungsleistungen an die versicherte Person;
+- c) mit dem zustimmenden oder ablehnenden Entscheid der Sozialversicherungsanstalt über die Übernahme des nach Art. 64a Abs. 4 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^10] auf den Kanton fallenden Anteils der Forderung, die Gegenstand des Fortsetzungsbegehrens war.
+
+## (2.1<sup>ter</sup>.) 1ter. Uneinbringliche Prämien und Kostenbeteiligungen\*
+
+###### Art. 8g\* Meldeverfahren bei Ausstellung des Verlustscheins
+
+<sup>1</sup> Der Versicherer meldet der Sozialversicherungsanstalt den Gesamtbetrag der Forderungen, die zur Ausstellung des Verlustscheins oder eines diesem gleichzusetzenden Rechtstitels geführt haben.
+
+<sup>2</sup> Dem Verlustschein sind rechtskräftige Verfügungen über die Leistung finanzieller Sozialhilfe gleichgesetzt.
+
+###### Art. 8h\* Übernahme und Vergütung der ausstehenden Forderungen
+
+<sup>1</sup> Die Sozialversicherungsanstalt vergütet dem Versicherer den nach dem Bundesrecht festgelegten Anteil der ausstehenden Forderungen, nachdem die nach Art. 86 Abs. 1 der eidgenössischen Verordnung über die Krankenversicherung vom 27. Juni 1995[^11] bezeichnete externe Revisionsstelle des Versicherers die Richtigkeit der Daten bestätigt hat.
+
+<sup>2</sup> Sie vereinnahmt Rückzahlungen des Versicherers aus der Bewirtschaftung der Verlustscheine.
+
+<sup>3</sup> Der Sozialversicherungsanstalt werden die nach Abs. 1 und 2 dieser Bestimmung ermittelten Nettokosten vergütet:
+
+- a) durch den Kanton zu 77 Prozent;
+- b) durch die politischen Gemeinden zu 23 Prozent.
+
+<sup>4</sup> Der Anteil der politischen Gemeinden wird nach der mittleren Bevölkerung gemäss der letzten Erhebung der kantonalen Statistikstelle berechnet.
+
+## (2.2.) 2. Prämienverbilligung
+
+###### Art. 9\* Grundsatz
+
+<sup>1</sup> Der Kanton gewährt Versicherten in bescheidenen wirtschaftlichen Verhältnissen eine Prämienverbilligung.
+
+###### Art. 10 Voraussetzungen a) Personen
+
+<sup>1</sup> Eine Prämienverbilligung wird Personen gewährt, die:
+
+- a) im Kanton St.Gallen ihren steuerrechtlichen Wohnsitz haben;
+- b) ein die Prämienverbilligung auslösendes Einkommen erzielen.
+
+<sup>2</sup> Keine Prämienverbilligung wird gewährt:
+
+- 1. Quellensteuerpflichtigen, ausgenommen ausländischen Arbeitnehmern mit einer fremdenpolizeilichen Bewilligung zum Jahresaufenthalt;
+- 2. nicht versicherungspflichtigen Personen, die sich freiwillig der Bundesgesetzgebung unterstellen;
+- 3. in Ausbildung stehenden Personen bis zum vollendeten 25. Altersjahr, für deren Unterhalt die Eltern zur Hauptsache aufkommen.
+
+<sup>3</sup> Für Neugeborene und für Personen, die im Kanton St.Gallen Wohnsitz nehmen, bestimmt die Regierung den Beginn der Anspruchsberechtigung durch Verordnung.
+
+###### Art. 11 b) Einkommen
+
+<sup>1</sup> Die Regierung setzt das die Prämienverbilligung auslösende Einkommen unter teilweiser Berücksichtigung des steuerbaren Vermögens durch Verordnung fest.
+
+<sup>2</sup> Grundlage bildet in der Regel die letzte definitive Steuerveranlagung.
+
+<sup>3</sup> Entspricht das ermittelte Einkommen offensichtlich nicht der wirtschaftlichen Leistungsfähigkeit, wird auf diese abgestellt.
+
+###### Art. 12 Höhe
+
+<sup>1</sup> Die Regierung bestimmt die Höhe der Prämienverbilligung durch Verordnung.
+
+<sup>2</sup> Für Bezüger von Ergänzungsleistungen entspricht die Verbilligung den anrechenbaren Krankenversicherungsprämien.
+
+###### Art. 13 Rückerstattung
+
+<sup>1</sup> Eine zu Unrecht bezogene Prämienverbilligung wird zurückerstattet.
+
+<sup>2</sup> Der Rückerstattungsanspruch verjährt nach einem Jahr, seit die zuständige Behörde vom Sachverhalt Kenntnis erhalten hat, spätestens nach Ablauf von fünf Jahren seit Ausrichtung der Prämienverbilligung.
+
+###### Art. 14\* Finanzierung
+
+<sup>1</sup> Für die Prämienverbilligung werden eingesetzt:
+
+- a) die Beiträge des Bundes;
+- b) ein vom Kantonsrat mit dem Voranschlag festgelegter Kantonsbeitrag.
+
+<sup>2</sup> Bundes- und Kantonsbeitrag einschliesslich der Vergütungen des Kantons an die politischen Gemeinden für Prämien und Verzugszinsen nach Art. 14<sup>bis</sup> dieses Erlasses betragen im Jahr 2008 zusammen wenigstens 152 und höchstens 162 Mio. Franken. Diese Grenzwerte verändern sich in den folgenden Jahren im gleichen prozentualen Umfang, wie sich der Bundesbeitrag gegenüber dem jeweiligen Vorjahr verändert.
+
+<sup>3</sup> Unterschreitungen des unteren Grenzwerts werden in den Folgejahren im Ausmass von je einem Fünftel zum oberen und unteren Grenzwert hinzugezählt. Überschreitungen des oberen Grenzwerts werden in den Folgejahren im Ausmass von je einem Fünftel vom oberen und unteren Grenzwert abgezogen.
+
+<sup>4</sup> Über- und Unterschreitungen werden unter Einbezug der Anpassungen nach Abs. 3 dieser Bestimmung jährlich ermittelt.
+
+###### Art. 14a\* Kostenübernahme bei finanzieller Sozialhilfe
+
+<sup>1</sup> Die politische Gemeinde übernimmt fällige Prämien und Kostenbeteiligungen sowie Betreibungskosten und Verzugszinsen der versicherungspflichtigen Person, die finanzielle Sozialhilfe bezieht.
+
+<sup>2</sup> Der Kanton vergütet der politischen Gemeinde die ihr entstandenen Kosten aus der Übernahme von Prämien und Verzugszinsen.
+
+<sup>3</sup> Die Regierung kann die Zuständigkeit für die Auszahlung der Prämien an die Sozialversicherungsanstalt übertragen.
+
+###### Art. 14<sup>bis</sup>\* …
+
+###### Art. 15\* Verfahren und Mitwirkung
+
+<sup>1</sup> Die Regierung regelt das Verfahren der Durchführung der Prämienverbilligung sowie die Mitwirkung der politischen Gemeinden und der Versicherer durch Verordnung.
+
+###### Art. 16\* Einsprache
+
+<sup>1</sup> Gegen Verfügungen der Sozialversicherungsanstalt kann innert dreissig Tagen seit Eröffnung schriftlich Einsprache erhoben werden. Im Übrigen werden die Verfahrensbestimmungen der Bundesgesetzgebung über den Allgemeinen Teil des Sozialversicherungsrechts[^12] sachgemäss angewendet.
+
+# (2<sup>bis</sup>.) IIbis. Mammographie-Screening-Programm\*
+
+###### Art. 16<sup>bis</sup>\* Mammographie-Screening-Programm
+
+<sup>1</sup> Der Kanton St.Gallen führt ein Mammographie- Screening-Programm nach der eidgenössischen Verordnung über die Qualitätssicherung bei Programmen zur Früherkennung von Brustkrebs durch Mammographie vom 23. Juni 1999.[^13]
+
+<sup>2</sup> Die Regierung kann die Durchführung des Programms mit Leistungsvereinbarung einer privaten Organisation übertragen.
+
+###### Art. 16<sup>ter</sup>\* Datenherausgabe
+
+<sup>1</sup> Die politischen Gemeinden liefern dem Kanton oder der von ihm bezeichneten privaten Organisation die zur Durchführung des Programms erforderlichen Personendaten.
+
+# (3.) III. Schlussbestimmungen
+
+###### Art. 17 [^14]
+
+###### Art. 18 [^15]
+
+###### Art. 19 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Aufgehoben werden:
+
+- a) das Gesetz über die Krankenversicherung vom 16. Oktober 1966;[^16]
+- b) Art. 36<sup>ter</sup> Abs. 1 lit. d des Gesundheitsgesetzes vom 28. Juni 1979;[^17]
+- c) Art. 25<sup>bis</sup> Abs. 2 des Gesetzes über die öffentliche Fürsorge vom 18. Mai 1964.[^18]
+
+###### Art. 20\* Übergangsbestimmungen a) Kantonsbeiträge zur Ermässigung der Kinderprämien
+
+<sup>1</sup> Kantonsbeiträge zur Ermässigung der Kinderprämien werden den nach bisherigem Recht beitragsberechtigten Krankenkassen letztmals im Jahr 1995 ausgerichtet.
+
+###### Art. 21\* b) Kantonsbeiträge für Leistungen an die spitalexterne Krankenpflege
+
+<sup>1</sup> Kantonsbeiträge für Leistungen an die spitalexterne Krankenpflege werden den nach bisherigem Recht beitragsberechtigten Krankenkassen letztmals im Jahr 1996 ausgerichtet.
+
+<sup>2</sup> Grundlage bilden die anrechenbaren Leistungen des Jahres 1995.
+
+<sup>3</sup> Soweit Krankenkassen die bisherigen Leistungen ohne Verpflichtung durch die Bundesgesetzgebung erbringen, erhalten sie für weitere zwei Jahre Kantonsbeiträge nach bisherigem Recht.
+
+###### Art. 22 Vollzugsbeginn
+
+<sup>1</sup> Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.
+
+**Übergangsbestimmung des V. Nachtrags vom 26. Juni 2012**[^19]
+
 II.
-Die Regierung bestimmt den Vollzugsbeginn dieses Erlasses. Danach wird
-der Erlass solange angewendet, als die Krankenversicherer nach Bundesrecht
-verpflichtet sind, die Kosten der Screening-Mammographie zu übernehmen.25
 
-Schlussbestimmungen des III. Nachtrags vom 20. April 201026
-II.
-Die Grenzwerte werden erstmals auf der Grundlage der für das Jahr 2009
-ausgerichteten Prämienverbilligung nach Art. 14 Abs. 3 dieses Erlasses
-angepasst.
+Art. 14bis Abs. 1 Bst. b und Abs. 2 des Einführungsgesetzes zur Bundesgesetzgebung über die Krankenversicherung vom 9. November 1995 in der Fassung vor der Aufhebung durch diesen Erlass werden auf Prämien oder Kostenbeteiligungen mit Fälligkeit vor dem 1. Januar 2012 angewendet, wenn die erstmalige Betreibung im Kanton St.Gallen angehoben und ein Pfändungsverlustschein ausgestellt worden ist.
 
-1 nGS 30-121. Vom Grossen Rat erlassen am 28. September 1995; nach
-unbenützter Referendumsfrist rechtsgültig geworden am 9. November 1995;
-in Vollzug ab 1. Januar 1996. Geändert durch Abschnitt II Ziff. 9 des
-V. Nachtrags zur VRP vom 23. Januar 2007, nGS 42-55 (sGS 951.1);
-Nachtrag vom 29. November 2006, nGS 42-66; Art. 4 des G über die
-Umsetzung der Neugestaltung des Finanzausgleichs und der Aufgabenteilung
-zwischen Bund und Kantonen vom 23. September 2007, nGS 43-40 (sGS
-813.6); II. Nachtrag vom 29. Juli 2008, nGS 43-130; III. Nachtrag vom
-20. April 2010, nGS 45-49.
-2 ABl 1995, 1511.
-3 eidgKVG und eidgenössische Vollzugserlasse dazu.
-4 Art. 39 Abs. 1 lit. d des BG über die Krankenversicherung vom 18. März
-1994 (Referendumsvorlage BBl 1994 ll, 236).
-5 Art. 51 und 54 des BG über die Krankenversicherung vom 18. März 1994
-(Referendumsvorlage BBl 1994 ll, 236).
-6 Gesundheitsdepartement, Art. 26bis lit. o GeschR, sGS 141.3.
-7 Art. 89 des BG über die Krankenversicherung vom 18. März 1994
-(Referendumsvorlage BBl 1994 II, 236).
-8 Fassung gemäss Nachtrag.
-9 Fassung gemäss III. Nachtrag.
-10 Geändert durch G über die Umsetzung der Neugestaltung des
-Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen.
-11 Geändert durch V. Nachtrag zur VRP.
-12 Art. 52 des BG über den Allgemeinen Teil des Sozialversicherungsrechts
-vom 6. Oktober 2000, SR 830.1; Art. 10 bis 12 der eidgV über den
-Allgemeinen Teil des Sozialversicherungsrechts vom 11. September 2002, SR
-830.11.
-13 Eingefügt durch II. Nachtrag.
-14 Eingefügt durch II. Nachtrag.
-15 SR 832.102.4.
-16 Eingefügt durch II. Nachtrag.
-17 Überholt durch V. Nachtrag zum VRP, nGS 42-55 (sGS 951.1).
-18 Überholt durch SHG, nGS 33-104 (sGS 381.1).
-19 nGS 26-130 (sGS 331.11).
-20 sGS 311.1.
-21 sGS 381.1.
-22 Fassung gemäss Nachtrag.
+nGS 43–131
 
-23
-24
-25
-26
+# \* Änderungstabelle - Nach Bestimmung
 
-Fassung gemäss Nachtrag.
-nGS 43-130.
-Art. 12e Bst. c KLV, SR 832.112.31.
-nGS 45-49.
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 43–131 | 09.11.1995 | 01.01.1996 |
+| Art. 1 | geändert | 47–44 | 31.01.2012 | *keine Angabe* |
+| Art. 2 | geändert | 47–44 | 31.01.2012 | *keine Angabe* |
+| Art. 3 | geändert | 47–90 | 26.06.2012 | 01.01.2014 |
+| Gliederungstitel 2.1<sup>bis</sup>. | eingefügt | 47–90 | 26.06.2012 | *keine Angabe* |
+| Art. 8a | eingefügt | 47–90 | 26.06.2012 | 01.01.2013 |
+| Art. 8b | eingefügt | 47–90 | 26.06.2012 | 01.01.2013 |
+| Art. 8c | eingefügt | 47–90 | 26.06.2012 | 01.01.2015 |
+| Art. 8d | eingefügt | 47–90 | 26.06.2012 | 01.01.2015 |
+| Art. 8e | eingefügt | 47–90 | 26.06.2012 | 01.01.2015 |
+| Art. 8f | eingefügt | 47–90 | 26.06.2012 | 01.01.2015 |
+| Gliederungstitel 2.1<sup>ter</sup>. | eingefügt | 47–90 | 26.06.2012 | *keine Angabe* |
+| Art. 8g | eingefügt | 47–90 | 26.06.2012 | 01.01.2012 |
+| Art. 8h | eingefügt | 47–90 | 26.06.2012 | 01.01.2012 |
+| Art. 9 | geändert | 42–66 | 29.11.2006 | *keine Angabe* |
+| Art. 14 | geändert | 43–40 | 23.09.2007 | *keine Angabe* |
+| Art. 14 | geändert | 45–49 | 20.04.2010 | *keine Angabe* |
+| Art. 14a | eingefügt | 47–90 | 26.06.2012 | 01.01.2012 |
+| Art. 14<sup>bis</sup> | eingefügt | 43–40 | 23.09.2007 | *keine Angabe* |
+| Art. 14<sup>bis</sup> | aufgehoben | 47–90 | 26.06.2012 | 01.01.2012 |
+| Art. 15 | geändert | 47–90 | 26.06.2012 | 01.01.2012 |
+| Art. 16 | geändert | 42–55 | 23.01.2007 | *keine Angabe* |
+| Gliederungstitel 2<sup>bis</sup>. | eingefügt | 43–130 | 29.07.2008 | *keine Angabe* |
+| Art. 16<sup>bis</sup> | eingefügt | 43–130 | 29.07.2008 | *keine Angabe* |
+| Art. 16<sup>ter</sup> | eingefügt | 43–130 | 29.07.2008 | *keine Angabe* |
+| Art. 20 | geändert | 42–66 | 29.11.2006 | *keine Angabe* |
+| Art. 21 | geändert | 42–66 | 29.11.2006 | *keine Angabe* |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 09.11.1995 | 01.01.1996 | Erlass | Grunderlass | 43–131 |
+| 29.11.2006 | *keine Angabe* | Art. 9 | geändert | 42–66 |
+| 29.11.2006 | *keine Angabe* | Art. 20 | geändert | 42–66 |
+| 29.11.2006 | *keine Angabe* | Art. 21 | geändert | 42–66 |
+| 23.01.2007 | *keine Angabe* | Art. 16 | geändert | 42–55 |
+| 23.09.2007 | *keine Angabe* | Art. 14 | geändert | 43–40 |
+| 23.09.2007 | *keine Angabe* | Art. 14<sup>bis</sup> | eingefügt | 43–40 |
+| 29.07.2008 | *keine Angabe* | Gliederungstitel 2<sup>bis</sup>. | eingefügt | 43–130 |
+| 29.07.2008 | *keine Angabe* | Art. 16<sup>bis</sup> | eingefügt | 43–130 |
+| 29.07.2008 | *keine Angabe* | Art. 16<sup>ter</sup> | eingefügt | 43–130 |
+| 20.04.2010 | *keine Angabe* | Art. 14 | geändert | 45–49 |
+| 31.01.2012 | *keine Angabe* | Art. 1 | geändert | 47–44 |
+| 31.01.2012 | *keine Angabe* | Art. 2 | geändert | 47–44 |
+| 26.06.2012 | 01.01.2014 | Art. 3 | geändert | 47–90 |
+| 26.06.2012 | *keine Angabe* | Gliederungstitel 2.1<sup>bis</sup>. | eingefügt | 47–90 |
+| 26.06.2012 | 01.01.2013 | Art. 8a | eingefügt | 47–90 |
+| 26.06.2012 | 01.01.2013 | Art. 8b | eingefügt | 47–90 |
+| 26.06.2012 | 01.01.2015 | Art. 8c | eingefügt | 47–90 |
+| 26.06.2012 | 01.01.2015 | Art. 8d | eingefügt | 47–90 |
+| 26.06.2012 | 01.01.2015 | Art. 8e | eingefügt | 47–90 |
+| 26.06.2012 | 01.01.2015 | Art. 8f | eingefügt | 47–90 |
+| 26.06.2012 | *keine Angabe* | Gliederungstitel 2.1<sup>ter</sup>. | eingefügt | 47–90 |
+| 26.06.2012 | 01.01.2012 | Art. 8g | eingefügt | 47–90 |
+| 26.06.2012 | 01.01.2012 | Art. 8h | eingefügt | 47–90 |
+| 26.06.2012 | 01.01.2012 | Art. 14a | eingefügt | 47–90 |
+| 26.06.2012 | 01.01.2012 | Art. 14<sup>bis</sup> | aufgehoben | 47–90 |
+| 26.06.2012 | 01.01.2012 | Art. 15 | geändert | 47–90 |
+
+[^1]: ABl 1995, 1511.
+[^2]: eidgKVG und eidgenössische Vollzugserlasse dazu.
+[^3]: Abgekürzt EG-KVG. nGS 30–121. Vom Grossen Rat erlassen am 28. September 1995; nach unbenützter Referendumsfrist rechtsgültig geworden am 9. November 1995; in Vollzug ab 1. Januar 1996.
+[^4]: sGS 320.1.
+[^5]: Art. 89 des BG über die Krankenversicherung vom 18. März 1994 (Referendumsvorlage BBl 1994 II, 236).
+[^6]: sGS 381.1.
+[^7]: SR 832.10.
+[^8]: Art. 9 bis 27 des Sozialhilfegesetzes vom 27. September 1998, sGS 381.1.
+[^9]: SR 832.10.
+[^10]: SR 832.10.
+[^11]: SR 832.102.
+[^12]: Art. 52 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1; Art. 10 bis 12 der eidgV über den Allgemeinen Teil des Sozialversicherungsrechts vom 11. September 2002, SR 830.11.
+[^13]: SR 832.102.4.
+[^14]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^15]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^16]: nGS 26–130 (sGS 331.11).
+[^17]: sGS 311.1.
+[^18]: sGS 381.1.
+[^19]: nGS 47–90.
