@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "821.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Landwirtschaft"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/63911/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/63915/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12212"
 format: "pdf"
 ---
@@ -94,7 +94,7 @@ Art. 4
 
 Tierzucht
 
-1 ... 25
+1 … 25
 2 Der Kanton kann Ausstellungen von Nutztieren und weitere Massnahmen unterstützen. Er schliesst mit den
 Leistungserbringern Verträge ab.
 
@@ -200,7 +200,7 @@ Betriebsumstellungen oder Betriebsaufgaben Beiträge von höchstens 50 Prozent d
 Art. 14
 IV.
 
-... 22
+… 22
 
 STRUKTURVERBESSERUNGEN
 
@@ -260,7 +260,7 @@ vorbehalten. 22
 Art. 19
 V.
 
-... 22
+… 22
 
 WOHNBAUSANIERUNG 22
 
@@ -356,10 +356,11 @@ Handänderungen an der Wohneinheit, die innerhalb von 20 Jahren nach der Auszahl
 Grundbuchamt der Direktion zu melden.
 Art. 20e
 
-Gesetzliches Grundpfandrecht 22
+Gesetzliches Grundpfandrecht 26
 
 Der Kanton hat für seine Rückerstattungsansprüche ein gesetzliches, allen eingetragenen Belastungen vorgehendes
-Grundpfandrecht ohne Eintragung im Grundbuch.
+Grundpfandrecht ohne Eintragung im Grundbuch im Sinne von Art. 117 des Einführungsgesetzes zum Zivilgesetzbuch
+7.
 VI.
 
 WEITERBILDUNG UND BERATUNG 22
@@ -391,8 +392,8 @@ Bereitstellung der finanziellen Mittel
 1 Der Landrat beschliesst über die Kredite, die für die einzelnen Massnahmen nach diesem Gesetz zur Verfügung
 gestellt werden; er ist dabei nicht an die verfassungsmässigen Finanzkompetenzen gebunden.
 2 Der Landrat kann für die wichtigsten Aufgabenbereiche gestützt auf einen Bericht des Regierungsrates
-
 Rahmenkredite beschliessen. Diese sind in der Regel für eine Periode von vier Jahren festzulegen. 22
+
 Art. 22a
 
 Gebühren 23
@@ -459,6 +460,7 @@ Art. 28
 Gemeinden
 
 1 Die Gemeinden unterstützen den Kanton bei der Durchführung agrarpolitischer Massnahmen.
+
 2 Sie erfüllen die ihnen durch die Gesetzgebung übertragenen Aufgaben.
 
 Art. 29
@@ -506,25 +508,25 @@ Art. 33
 Änderung bisherigen Rechts
 1. EG zum Zivilgesetzbuch
 
-Art. 80 des Gesetz vom 24. April 1988 über die Einführung des Schweizerischen Zivilgesetzbuches (Einführungsgesetz
-zum Zivilgesetzbuch) 7 wird aufgehoben.
+Art. 80 des Gesetzes vom 24. April 1988 über die Einführung des Schweizerischen Zivilgesetzbuches
+(Einführungsgesetz zum Zivilgesetzbuch) 7 wird aufgehoben.
 Art. 34
 
 2. EG zum bäuerlichen Bodenrecht
 
 Das Einführungsgesetz vom 23. Oktober 1994 zum Bundesgesetz über das bäuerliche Bodenrecht 8 wird wie folgt
-geändert: ...
+geändert: …
 Art. 35
 
 3. Pachtverordnung
 
 Die Einführungsverordnung vom 24. Juni 1987 zum Bundesgesetz über die landwirtschaftliche Pacht (Pachtverordnung)
-9 wird wie folgt geändert: ...
+9 wird wie folgt geändert: …
 Art. 36
 
 4. Gesetz über die Viehversicherung
 
-Das Gesetz vom 28. April 1974 über die Viehversicherung 10 wird wie folgt geändert: ...
+Das Gesetz vom 28. April 1974 über die Viehversicherung 10 wird wie folgt geändert: …
 Art. 37
 
 Befristung kantonaler Massnahmen
@@ -547,14 +549,14 @@ Erhaltung des Bauernstandes (Kantonales Landwirtschaftsgesetz) 11 ;
 2.
 
 Vollziehungsverordnung vom 23. November 1994 zum Einführungsgesetz zur Bundesgesetzgebung über die
+
 Förderung und Erhaltung der Landwirtschaft und die Erhaltung des Bauernstandes (Landwirtschaftsverordnung)
 12 ;
-
 3.
 
 Einführungsverordnung vom 14. Oktober 1983 zur Bundesgesetzgebung über Bewirtschaftungsbeiträge an die
-
 Landwirtschaft mit erschwerten Produktionsbedingungen 13 ;
+
 4.
 
 Einführungsverordnung vom 22. Dezember 1962 zum Bundesgesetz über die Investitionskredite und Betriebshilfe
@@ -685,3 +687,9 @@ NG 265.5
 25
 
 Fassung gemäss Landratsbeschluss vom 24. Oktober 2007, A 2007, 1734, A 2008, 92; in Kraft seit 1. Januar 2008
+
+26
+
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1769; A 2012, 558, in Kraft seit 1. Januar 2012;
+
+vom Bund genehmigt am 25. Mai 2012
