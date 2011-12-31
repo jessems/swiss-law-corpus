@@ -4,133 +4,75 @@ sr: "432.304"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/790"
 title: "Ordonnance du 4 décembre 2009 sur le fonds des musées de l'Office fédéral de la culture"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/790/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-790-20100101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/790/20120101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-790-20120101-fr-xml-5.xml"
+format: "akn"
 ---
 
 432.304
-Ordonnance
-sur le fonds des musées de l’Office fédéral de la culture
-du 4 décembre 2009 (Etat le 1er janvier 2010)
+
+Ordonnance<br>sur le fonds des musées de l’Office fédéral de la culture
+
+du 4 décembre 2009 (État le 1<sup>er</sup> janvier 2012)
 
 Le Conseil fédéral suisse,
-vu l’art. 25, al. 3, de la loi du 12 juin 2009 sur les musées et les collections (LMC)1,
+
+vu l’art. 25, al. 3, de la loi du 12 juin 2009 sur les musées et les collections (LMC)[^1],
+
 arrête:
-Art. 1
 
-Objet et champ d’application
+###### Art. 1 Objet et champ d’application
 
-1 La présente ordonnance règle le fonds des musées directement gérés par l’Office
+<sup>1</sup> La présente ordonnance règle le fonds des musées directement gérés par l’Office fédéral de la culture (OFC).
 
-fédéral de la culture (OFC).
-2 Les musées directement gérés par l’OFC sont:
+<sup>2</sup>
 
-a.
+Les musées directement gérés par l’OFC sont:
 
-le Musée des automates à musique à Seewen;
+- a. le Musée des automates à musique à Seewen;
+- b. le Museo Vela à Ligornetto;
+- c. le Musée de la collection Oskar Reinhart «Am Römerholz» à Winterthour.
+- d.[^2] le musée du couvent Saint-Georges à Stein am Rhein.
 
-b.
+###### Art. 2 Alimentation
 
-le Museo Vela à Ligornetto;
+<sup>1</sup>
 
-c.
+Le fonds des musées est alimenté notamment par les recettes suivantes des musées:
 
-le Musée de la collection Oskar Reinhart «Am Römerholz» à Winterthour.
+- a. contributions des cantons et des communes dans lesquels se trouvent les musées;
+- b. dons de tiers;
+- c. recettes provenant de la vente d’objets de collections;
+- d. recettes provenant de la vente d’objets trouvés;
+- e. recettes provenant des entrées;
+- f. recettes provenant de prestations commerciales qui sont étroitement liées aux tâches des musées et n’entravent pas l’exécution de celles-ci;
+- g. recettes provenant de la gestion des droits d’auteur;
+- h. produit des intérêts sur les avoirs du fonds des musées.
 
-Art. 2
+<sup>2</sup> La vente d’objets de collections n’est possible qu’en vue du financement de l’achat de nouveaux objets de collections et est soumise à l’approbation de la direction de l’OFC.
 
-Alimentation
+###### Art. 3 Affectation
 
-1 Le fonds des musées est alimenté notamment par les recettes suivantes des musées:
+Les ressources du fonds des musées sont affectées à des projets qui sont en rapport direct avec l’exécution des tâches légales des musées. Les ressources sont attribuées aux musées qui les ont générées.
 
-a.
+###### Art. 4 Prélèvements
 
-contributions des cantons et des communes dans lesquels se trouvent les
-musées;
+<sup>1</sup> Les prélèvements sur le fonds des musées sont du ressort du responsable de la section Musées et collections de l’OFC.
 
-b.
+<sup>2</sup> L’approbation de la direction de l’OFC est requise si le montant d’un prélèvement excède 100 000 francs.
 
-dons de tiers;
+###### Art. 5 Gestion du patrimoine
 
-c.
+<sup>1</sup> Le patrimoine du fonds des musées est géré séparément par l’Administration fédérale des finances.
 
-recettes provenant de la vente d’objets de collections;
+<sup>2</sup> Les intérêts du patrimoine du fonds des musées sont régis par l’art. 70, al. 2, de l’ordonnance du 5 avril 2006 sur les finances[^3].
 
-d.
+<sup>3</sup> Le produit des intérêts est crédité chaque année au fonds des musées.
 
-recettes provenant de la vente d’objets trouvés;
+###### Art. 6 Entrée en vigueur
 
-e.
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2010.
 
-recettes provenant des entrées;
-
-f.
-
-recettes provenant de prestations commerciales qui sont étroitement liées
-aux tâches des musées et n’entravent pas l’exécution de celles-ci;
-
-g.
-
-recettes provenant de la gestion des droits d’auteur;
-
-h.
-
-produit des intérêts sur les avoirs du fonds des musées.
-
-2 La vente d’objets de collections n’est possible qu’en vue du financement de l’achat
-
-de nouveaux objets de collections et est soumise à l’approbation de la direction de
-l’OFC.
-
-RO 2009 6431
-1
-RS 432.30
-
-1
-
-432.304
-Art. 3
-
-Archives. Bibliothèques. Musées
-
-Affectation
-
-Les ressources du fonds des musées sont affectées à des projets qui sont en rapport
-direct avec l’exécution des tâches légales des musées. Les ressources sont attribuées
-aux musées qui les ont générées.
-Art. 4
-
-Prélèvements
-
-1 Les prélèvements sur le fonds des musées sont du ressort du responsable de la
-
-section Musées et collections de l’OFC.
-2 L’approbation de la direction de l’OFC est requise si le montant d’un prélèvement
-
-excède 100 000 francs.
-Art. 5
-
-Gestion du patrimoine
-
-1 Le
-
-patrimoine du fonds des musées est géré séparément par l’Administration
-fédérale des finances.
-
-2 Les intérêts du patrimoine du fonds des musées sont régis par l’art. 70, al. 2, de
-
-l’ordonnance du 5 avril 2006 sur les finances2.
-3 Le produit des intérêts est crédité chaque année au fonds des musées.
-
-Art. 6
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2010.
-
-2
-
-2
-
-RS 611.01
+[^1]: RS 432.30
+[^2]: Introduit par le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5873).
+[^3]: RS 611.01

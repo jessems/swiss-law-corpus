@@ -4,133 +4,75 @@ sr: "432.304"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/790"
 title: "Ordinanza del 4 dicembre 2009 concernente il Fondo del museo dell'Ufficio federale della cultura"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/790/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-790-20100101-it-pdf-a.pdf"
-format: "pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/790/20120101/it/xml/fedlex-data-admin-ch-eli-cc-2009-790-20120101-it-xml-5.xml"
+format: "akn"
 ---
 
-Ordinanza
-concernente il Fondo del museo dell’Ufficio federale
-della cultura
-
 432.304
 
-del 4 dicembre 2009 (Stato 1° gennaio 2010)
+Ordinanza<br>concernente il Fondo del museo dell’Ufficio federale <br>della cultura
+
+del 4 dicembre 2009 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
-visto l’articolo 25 capoverso 3 della legge del 12 giugno 20091 sui musei e
-le collezioni (LMC),
+
+visto l’articolo 25 capoverso 3 della legge del 12 giugno 2009[^1] sui musei e <br>le collezioni (LMC),
+
 ordina:
-Art. 1
 
-Oggetto e campo di applicazione
+###### Art. 1 Oggetto e campo di applicazione
 
-1 La presente ordinanza disciplina il fondo dei musei direttamente gestiti dall’Ufficio
+<sup>1</sup> La presente ordinanza disciplina il fondo dei musei direttamente gestiti dall’Ufficio federale della cultura (UFC).
 
-federale della cultura (UFC).
-2 Sono direttamente gestiti dall’UFC:
+<sup>2</sup>
 
-a.
+Sono direttamente gestiti dall’UFC:
 
-il Museo degli automi musicali di Seewen;
+- a. il Museo degli automi musicali di Seewen;
+- b. il Museo Vela di Ligornetto;
+- c. il Museo della Collezione Oskar Reinhart «Am Römerholz» di Winterthur;
+- d.[^2] il museo dell’Abbazia di St. Georgen a Stein am Rhein.
 
-b.
+###### Art. 2 Alimentazione
 
-il Museo Vela di Ligornetto;
+<sup>1</sup>
 
-c.
+Il Fondo del museo è alimentato segnatamente dalle seguenti entrate:
 
-il Museo della Collezione Oskar Reinhart «Am Römerholz» di Winterthur.
+- a. i contributi dei Cantoni e dei Comuni in cui hanno sede i musei;
+- b. le liberalità di terzi;
+- c. le entrate risultanti dalla vendita di oggetti delle collezioni;
+- d. le entrate risultanti dalla vendita di oggetti trovati;
+- e. le entrate risultanti dagli ingressi;
+- f. le entrate risultanti dalle prestazioni commerciali strettamente connesse con i compiti dei musei e che non ne pregiudicano l’adempimento;
+- g. le entrate risultanti dalla riscossione di diritti d’autore;
+- h. i proventi degli interessi sugli averi del Fondo del museo.
 
-Art. 2
+<sup>2</sup> La vendita di oggetti delle collezioni è ammessa solo in caso di acquisto di nuove collezioni e presuppone l’approvazione della Direzione dell’UFC.
 
-Alimentazione
+###### Art. 3 Utilizzazione
 
-1 Il Fondo del museo è alimentato segnatamente dalle seguenti entrate:
+I mezzi del Fondo del museo devono essere utilizzati per progetti strettamente connessi con l’adempimento dei compiti legali dei musei. I mezzi sono attribuiti ai musei che li hanno forniti.
 
-a.
+###### Art. 4 Prelievi
 
-i contributi dei Cantoni e dei Comuni in cui hanno sede i musei;
+<sup>1</sup> I prelievi dal Fondo del museo sono di competenza del responsabile della sezione Musei e collezioni dell’UFC.
 
-b.
+<sup>2</sup> Per i prelievi che superano i 100 000 franchi è necessaria l’approvazione della Direzione dell’UFC.
 
-le liberalità di terzi;
+###### Art. 5 Gestione del patrimonio
 
-c.
+<sup>1</sup> Il patrimonio del Fondo del museo è gestito separatamente dall’Amministrazione federale delle finanze.
 
-le entrate risultanti dalla vendita di oggetti delle collezioni;
+<sup>2</sup> La rimunerazione del patrimonio del Fondo del museo è retta dall’articolo 70 capoverso 2 dell’ordinanza del 5 aprile 2006[^3] sulle finanze della Confederazione.
 
-d.
+<sup>3</sup> I proventi degli interessi sono accreditati annualmente al Fondo del museo.
 
-le entrate risultanti dalla vendita di oggetti trovati;
-
-e.
-
-le entrate risultanti dagli ingressi;
-
-f.
-
-le entrate risultanti dalle prestazioni commerciali strettamente connesse con i
-compiti dei musei e che non ne pregiudicano l’adempimento;
-
-g.
-
-le entrate risultanti dalla riscossione di diritti d’autore;
-
-h.
-
-i proventi degli interessi sugli averi del Fondo del museo.
-
-2 La vendita di oggetti delle collezioni è ammessa solo in caso di acquisto di nuove
-
-collezioni e presuppone l’approvazione della Direzione dell’UFC.
-
-RU 2009 6431
-1
-RS 432.30
-
-1
-
-432.304
-Art. 3
-
-Archivi. Biblioteche. Musei
-
-Utilizzazione
-
-I mezzi del Fondo del museo devono essere utilizzati per progetti strettamente
-connessi con l’adempimento dei compiti legali dei musei. I mezzi sono attribuiti ai
-musei che li hanno forniti.
-Art. 4
-
-Prelievi
-
-1 I prelievi dal Fondo del museo sono di competenza del responsabile della sezione
-
-Musei e collezioni dell’UFC.
-2 Per i prelievi che superano i 100 000 franchi è necessaria l’approvazione della
-
-Direzione dell’UFC.
-Art. 5
-
-Gestione del patrimonio
-
-1 Il patrimonio del Fondo del museo è gestito separatamente dall’Amministrazione
-
-federale delle finanze.
-2 La rimunerazione del patrimonio del Fondo del museo è retta dall’articolo 70
-
-capoverso 2 dell’ordinanza del 5 aprile 20062 sulle finanze della Confederazione.
-3 I proventi degli interessi sono accreditati annualmente al Fondo del museo.
-
-Art. 6
-
-Entrata in vigore
+###### Art. 6 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2010.
 
-2
-
-2
-
-RS 611.01
+[^1]: RS 432.30
+[^2]: Introdotto dal n. I dell'O del 23 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5873).
+[^3]: RS 611.01

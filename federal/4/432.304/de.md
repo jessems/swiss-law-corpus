@@ -4,132 +4,75 @@ sr: "432.304"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/790"
 title: "Verordnung vom 4. Dezember 2009 über den Museumsfonds des Bundesamtes für Kultur"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/790/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-790-20100101-de-pdf-a.pdf"
-format: "pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/790/20120101/de/xml/fedlex-data-admin-ch-eli-cc-2009-790-20120101-de-xml-5.xml"
+format: "akn"
 ---
 
 432.304
-Verordnung
-über den Museumsfonds des Bundesamtes für Kultur
-vom 4. Dezember 2009 (Stand am 1. Januar 2010)
+
+Verordnung<br>über den Museumsfonds des Bundesamtes für Kultur
+
+vom 4. Dezember 2009 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 25 Absatz 3 des Museums- und Sammlungsgesetzes
-vom 12. Juni 20091 (MSG),
+
+gestützt auf Artikel 25 Absatz 3 des Museums- und Sammlungsgesetzes <br>vom 12. Juni 2009[^1] (MSG),
+
 verordnet:
-Art. 1
 
-Gegenstand und Geltungsbereich
+###### Art. 1 Gegenstand und Geltungsbereich
 
-1 Diese
+<sup>1</sup> Diese Verordnung regelt den Museumsfonds der vom Bundesamt für Kultur (BAK) direkt verwalteten Museen.
 
-Verordnung regelt den Museumsfonds der vom Bundesamt für Kultur
-(BAK) direkt verwalteten Museen.
+<sup>2</sup>
 
-2 Vom BAK direkt verwaltet werden:
+Vom BAK direkt verwaltet werden:
 
-a.
+- a. das Museum für Musikautomaten in Seewen;
+- b. das Museo Vela in Ligornetto;
+- c. das Museum der Sammlung Oskar Reinhart «Am Römerholz» in Winterthur;
+- d.[^2] das Klostermuseum St. Georgen in Stein am Rhein.
 
-das Museum für Musikautomaten in Seewen;
+###### Art. 2 Äufnung
 
-b.
+<sup>1</sup>
 
-das Museo Vela in Ligornetto;
+Der Museumsfonds wird insbesondere durch folgende Einnahmen der Museen geäufnet:
 
-c.
+- a. Beiträge der Standortkantone und der Standortgemeinden;
+- b. Zuwendungen Dritter;
+- c. Einnahmen aus dem Verkauf von Sammlungsgegenständen;
+- d. Einnahmen aus dem Verkauf von Fundgegenständen;
+- e. Einnahmen aus Eintritten;
+- f. Einnahmen aus gewerblichen Leistungen, die in einem engen Zusammenhang mit den Aufgaben der Museen stehen und die Aufgabenerfüllung nicht beeinträchtigen;
+- g. Einnahmen aus der Verwertung von Urheberrechten;
+- h. Zinserträge auf dem Guthaben des Museumsfonds.
 
-das Museum der Sammlung Oskar Reinhart «Am Römerholz» in Winterthur.
+<sup>2</sup> Der Verkauf von Sammlungsgegenständen ist nur zur Finanzierung neuer Sammlungsankäufe möglich und bedarf der Zustimmung der Direktion des BAK.
 
-Art. 2
+###### Art. 3 Verwendung
 
-Äufnung
+Die Mittel des Museumsfonds sind für Vorhaben zu verwenden, die in unmittelbarem Zusammenhang mit der Erfüllung der gesetzlichen Aufgaben der Museen stehen. Sie werden den Museen zugewiesen, die sie erarbeitet haben.
 
-1 Der Museumsfonds wird insbesondere durch folgende Einnahmen der Museen
+###### Art. 4 Entnahmen
 
-geäufnet:
-a.
+<sup>1</sup> Für Entnahmen aus dem Museumsfonds ist der Leiter oder die Leiterin der Sektion Museen und Sammlungen des BAK zuständig.
 
-Beiträge der Standortkantone und der Standortgemeinden;
+<sup>2</sup> Übersteigt eine einzelne Entnahme 100 000 Franken, so ist die Zustimmung der Direktion des BAK einzuholen.
 
-b.
+###### Art. 5 Vermögensverwaltung
 
-Zuwendungen Dritter;
+<sup>1</sup> Das Vermögen des Museumsfonds wird von der Eidgenössischen Finanzverwaltung separat verwaltet.
 
-c.
+<sup>2</sup> Die Verzinsung des Vermögens des Museumsfonds richtet sich nach Artikel 70 Absatz 2 der Finanzhaushaltverordnung vom 5. April 2006[^3].
 
-Einnahmen aus dem Verkauf von Sammlungsgegenständen;
+<sup>3</sup> Die Zinserträge werden dem Museumsfonds jährlich zur Verfügung gestellt.
 
-d.
-
-Einnahmen aus dem Verkauf von Fundgegenständen;
-
-e.
-
-Einnahmen aus Eintritten;
-
-f.
-
-Einnahmen aus gewerblichen Leistungen, die in einem engen Zusammenhang mit den Aufgaben der Museen stehen und die Aufgabenerfüllung nicht
-beeinträchtigen;
-
-g.
-
-Einnahmen aus der Verwertung von Urheberrechten;
-
-h.
-
-Zinserträge auf dem Guthaben des Museumsfonds.
-
-2 Der Verkauf von Sammlungsgegenständen ist nur zur Finanzierung neuer Samm-
-
-lungsankäufe möglich und bedarf der Zustimmung der Direktion des BAK.
-
-AS 2009 6431
-1
-SR 432.30
-
-1
-
-432.304
-Art. 3
-
-Archive. Bibliotheken. Museen
-
-Verwendung
-
-Die Mittel des Museumsfonds sind für Vorhaben zu verwenden, die in unmittelbarem Zusammenhang mit der Erfüllung der gesetzlichen Aufgaben der Museen
-stehen. Sie werden den Museen zugewiesen, die sie erarbeitet haben.
-Art. 4
-
-Entnahmen
-
-1 Für Entnahmen aus dem Museumsfonds ist der Leiter oder die Leiterin der Sektion
-
-Museen und Sammlungen des BAK zuständig.
-2 Übersteigt eine einzelne Entnahme 100 000 Franken, so ist die Zustimmung der
-
-Direktion des BAK einzuholen.
-Art. 5
-
-Vermögensverwaltung
-
-1 Das Vermögen des Museumsfonds wird von der Eidgenössischen Finanzverwal-
-
-tung separat verwaltet.
-2 Die Verzinsung des Vermögens des Museumsfonds richtet sich nach Artikel 70
-
-Absatz 2 der Finanzhaushaltverordnung vom 5. April 20062.
-3 Die Zinserträge werden dem Museumsfonds jährlich zur Verfügung gestellt.
-
-Art. 6
-
-Inkrafttreten
+###### Art. 6 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 
-2
-
-2
-
-SR 611.01
+[^1]: SR 432.30
+[^2]: Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1 Jan. 2012 (AS 2011 5873).
+[^3]: SR 611.01
