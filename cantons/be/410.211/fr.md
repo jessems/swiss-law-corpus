@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "410.211"
 title: "Dekret über die Wahl der Abgeordneten in die evangelisch-reformierte Kirchensynode"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/118826/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/118845/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21543"
 format: "pdf"
 ---
@@ -110,8 +110,9 @@ leur enjoignant de procéder à une élection publique.
 Assemblées paroissiales ou aux urnes, là où cela est prévu.
 3 Au demeurant les dispositions de l'ordonnance concernant les registres des votants ainsi que les
 
-élections et votations en matière ecclésiastique [Abrogée, actuellement O du 31. 5. 2006 sur l'élection des
-ecclésiastiques; RSB 410.131] seront appliquées par analogie.
+élections et votations en matière ecclésiastique [Abrogée, actuellement O du 19. 10. 2011 sur les rapports de
+travail des titulaires de poste d'ecclésiastique ou d'ecclésiastique auxiliaire (OREA); RSB 414.311] seront
+appliquées par analogie.
 Art. 9
 Deuxième tour de scrutin
 1 Si un deuxième tour de scrutin doit être organisé, le préfet prend les dispositions nécessaires.
@@ -182,10 +183,8 @@ Au nom du Grand Conseil,
 le président:Rentsch
 le vice-chancelier: Lundsgaard-Hansen
 Annexe I
-au décret du 11 décembre 1985 concernant l'élection des délégués au Synode de l'Eglise réformée
-évangélique
-La délimitation des cercles électoraux au sens de l'article 2 du présent décret est la suivante:
-
+à l'article 2, alinéa 3 [Teneur du 14. 12. 2011]
+Délimitation des cercles électoraux [Teneur du 14. 12. 2011]
 Cercle électoral
 
 Paroisses
@@ -235,7 +234,6 @@ Boltigen
 Lenk
 St. Stephan
 Zweisimmen
-Abländschen
 Gsteig
 Lauenen
 Saanen
@@ -279,12 +277,12 @@ Zimmerwald
 Seftigen
 Thoune
 
-6. Schwarzenburg
+[Teneur du 14. 12. 2011]
 
-Albligen
-Guggisberg
+6. Schwarzenburg [Teneur du 14. Guggisberg
+12. 2011]
 Rüschegg
-Wahlern
+Schwarzenburg
 
 Schwarzenburg
 
@@ -431,13 +429,13 @@ Neuenegg
 
 Laupen
 
-16. Aarberg
+16. Aarberg [Teneur du 14. 12.
 
 Aarberg
 Bargen BE
 Grossaffoltern
 Kallnach
-Kappelen
+Kappelen-Werdt
 Lyss
 Meikirch
 Radelfingen
@@ -450,8 +448,6 @@ Aarberg
 Nidau
 Fraubrunnen
 
-17. Büren
-
 Arch
 Büren a. d. A.
 Diessbach b. B.
@@ -463,73 +459,58 @@ Wengi
 
 Büren
 
-18. Seeland
+2011]
+
+17. Büren
+
+18. Seeland [Teneur du 14. 12.
+2011]
+
+19. Biel [Teneur du 14. 12. 2011]
 
 Erlach
 Gampelen
 Ins
 Siselen
 Vinelz
-Bürglen
 Gottstatt
-Ligerz
+Pilgerweg Bielersee
 Täuffelen
-Twann
 
 Cerlier
 Nidau
 
-19. Biel
-
-Biel-Stadt
-Biel-Bözingen
-Biel-Madretsch
-Biel-Mett
+Biel, Deutschsprachige
+Kirchgemeinde (GKG)
 Nidau
 Sutz
 
 Bienne
 Nidau
 
-20. Bienne-Jura bernois-Laufen
-
-Bienne-Ville
-Bienne-Madretsch
-Bienne-Mâche-Boujean
+20. Bienne-Jura bernois [Teneur Bienne, Paroisse française
+du 14. 12. 2011]
+(paroisse générale)
 Diesse
 La Neuveville
 Nods
 Corgémont-Cortébert
-Corgémont deutsch
 Courtelary-Cormoret
 La Ferrière
-Orvin
-Péry
 Renan BE
 Saint-Imier
-Saint-Imier deutsch
 Sonceboz-Sombeval
 Sonvilier
 Tramelan
-Vauffelin
 Villeret
 Bévilard
 Court
 Grandval
 Moutier
-Moutier deutsch
 Sornetan
 Reconvilier
+Rondchâtel
 Tavannes
-Tavannes deutsch
-Laufen
-
-Bienne
-La Neuveville
-Courtelary
-Moutier
-Laufon
-
 21. Bucheggberg
 
 Messen (bernisch-solothurnisch)
@@ -550,11 +531,16 @@ Grenchen-Bettlach
 
 Solothurn
 
+Bienne
+La Neuveville
+Courtelary
+Moutier
+Laufon
+
 Annexe II [Teneur du 28. 3. 2006]
 au décret du 11 décembre 1985 concernant l'élection des délégués au Synode de l'Eglise réformée
 évangélique
 Liste des préfectures compétentes
-
 Cercle électoral
 
 Préfecture
@@ -674,7 +660,6 @@ paroisses autonomes, Heimberg et Steffisburg (art. 5); en vigueur dès le 1. 7. 
 BL 1992/346; en vigueur dès le 15. 12. 1992
 10.11.1993 O
 BL 1993/714; en vigueur dès le 1. 1. 1994
-
 28.3.2006 D
 ROB 08–135; D sur la réforme de l'administration cantonale décentralisée; en vigueur dès le 1. 1. 2010
 (ROB 09–90) [ACE no 1248 du 1. 7. 2009]
@@ -683,3 +668,7 @@ ROB 08–123; O sur l'adaptation terminologique de lois et de décrets à la mod
 procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
 26.1.2010 D
 ROB 10–84 (II.); D sur les droits politiques (DDP); en vigueur dès le 1. 1. 2011
+14.12.2011 L
+
+ROB 12–7 (II.); L sur l'organisation du Conseil-exécutif et de l'administration (L d'organisation, LOCA); en
+vigueur dès le 1. 1. 2012
