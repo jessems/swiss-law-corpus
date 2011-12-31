@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "703.100"
 title: "Legge sui contributi di miglioria"
 lang: "it"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/110814/it"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/110820/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20668"
 format: "pdf"
 ---
@@ -191,8 +191,9 @@ Art. modificato dalla L 3.2.1998; in vigore dal 1.6.1998 - BU 1998, 149.
 1A garanzia del contributo spetta all’ente che esegue l’imposizione un’ipoteca legale a
 Art. 19
 carico dei fondi sottoposti a contributo.
-2L’avente diritto può far iscrivere l’ipoteca nel registro fondiario; l’ipoteca si estingue con il decorso di
-10 anni dall’esigibilità del contributo.
+2L’ipoteca richiede per la sua validità l’iscrizione nel registro fondiario e si estingue con il decorso di 10
+5
+anni dall’esigibilità del contributo.
 3L’inizio dei lavori può essere menzionato nel registro fondiario; la menzione deve essere cancellata
 con il pagamento del contributo e in ogni caso dopo 10 anni.
 
@@ -242,17 +243,21 @@ Disposizioni abrogative
 Art. 26
 La presente legge abroga la legge sui contributi di miglioria dell’8 marzo 1971.
 Entrata in vigore
-1Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
-Art. 27
-Bollettino ufficiale delle leggi e degli atti esecutivi.
+
+5
+
+Cpv. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 474.
 
 4
 
-2Il Consiglio di Stato fissa la data di entrata in vigore.5
+1Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
+Art. 27
+Bollettino ufficiale delle leggi e degli atti esecutivi.
+2Il Consiglio di Stato fissa la data di entrata in vigore.6
 
 Pubblicata nel BU 1990, 305.
 
-5
+6
 
 Entrata in vigore: 1° novembre 1990 - BU 1990, 305.
 
