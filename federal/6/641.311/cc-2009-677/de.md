@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/677"
 title: "Verordnung vom 14. Oktober 2009 über die Tabakbesteuerung (Tabaksteuerverordnung, TStV)"
 short: "TStV"
 lang: "de"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/677/20110601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-677-20110601-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/677/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-677-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 641.311
 
 (Tabaksteuerverordnung, TStV)
-vom 14. Oktober 2009 (Stand am 1. Juni 2011)
+vom 14. Oktober 2009 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Tabaksteuergesetz vom 21. März 19691 (TStG),
@@ -55,7 +55,7 @@ Tabakfabrikate
 1 Als
 
 Tabakfabrikate gelten die Erzeugnisse, die unter den Zolltarifnummern2
-2402.1000/9000, 2403.1000 und 2403.9910 aufgeführt sind.
+2402.1000/9000, 2403.1100/1900, 2403.9910 und 2403.9990 aufgeführt sind.3
 
 2 Als Zigarren gelten namentlich Kopfzigarren, Stumpen, Zigarillos, Kiele, Toscani
 
@@ -72,6 +72,9 @@ des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) in der AS nicht veröffe
 Der Text kann im Internet unter www.ezv.admin.ch eingesehen werden. Die Änderungen
 werden ebenfalls in den Zolltarif übernommen, der im Internet unter www.tares.ch
 konsultiert werden kann.
+3
+Fassung gemäss Anhang 3 Ziff. 12 der V vom 22. Juni 2011 über die Änderung des
+Zolltarifs, in Kraft seit 1. Jan. 2012 (AS 2011 3331).
 
 1
 
@@ -267,12 +270,11 @@ Rückerstattungsgesuch
 
 Artikel 24 Absatz 1 TStG auf amtlichem Formular innerhalb folgender Fristen bei
 der Oberzolldirektion einreichen:
-a.3 für Tabakfabrikate, die unter Zollüberwachung über die von der Zollverwaltung bestimmten Zollstellen ins Zollausland ausgeführt oder in einen
-inländischen Zollfreiladen nach Artikel 17 Absatz 1bis des Zollgesetzes vom
-18. März 20054 verbracht werden, innerhalb eines Jahres nach der Ausfuhrveranlagung;
+a.4 für Tabakfabrikate, die unter Zollüberwachung über die von der Zollverwaltung bestimmten Zollstellen ins Zollausland ausgeführt oder in einen inländischen Zollfreiladen nach Artikel 17 Absatz 1bis des Zollgesetzes vom
+18. März 20055 verbracht werden, innerhalb eines Jahres nach der Ausfuhrveranlagung;
 
-3
 4
+5
 
 4
 
@@ -333,10 +335,9 @@ Rückerstattung, Verrechnung und Erlass
 1 Gibt die Oberzolldirektion einem Rückerstattungsgesuch statt, so erstattet sie die
 
 zu viel bezahlte Steuer zurück oder verrechnet sie mit offenen Forderungen.
-2 In
+2 In Fällen nach Artikel 24 Absatz 1 Buchstabe c TStG oder nach Artikel 25 Ab-
 
-Fällen nach Artikel 24 Absatz 1 Buchstabe c TStG oder nach Artikel 25
-Absatz 1 TStG wird die Rückerstattung oder der Erlass nur gewährt, wenn für die
+satz 1 TStG wird die Rückerstattung oder der Erlass nur gewährt, wenn für die
 Steuer kein anderweitiger Vergütungsanspruch besteht.
 
 5
@@ -476,10 +477,9 @@ c.
 
 durch Eröffnung des Konkurses über den Betreiber.
 
-3 Die
+3 Die Steuerschuld entsteht im Zeitpunkt des Entzugs oder des Erlöschens der Be-
 
-Steuerschuld entsteht im Zeitpunkt des Entzugs oder des Erlöschens der
-Bewilligung.
+willigung.
 
 7
 
@@ -545,8 +545,7 @@ Verfahren
 
 a.
 
-für eingeführte Tabakfabrikate im Zeitpunkt, in dem die Zollstelle den
-Begleitschein oder die Handelsdokumente annimmt;
+für eingeführte Tabakfabrikate im Zeitpunkt, in dem die Zollstelle den Begleitschein oder die Handelsdokumente annimmt;
 
 b.
 
@@ -817,10 +816,10 @@ Art. 40
 
 Gebühren
 
-Die Gebührenerhebung richtet sich nach der Verordnung vom 4. April 20075 über
+Die Gebührenerhebung richtet sich nach der Verordnung vom 4. April 20076 über
 die Gebühren der Zollverwaltung.
 
-5
+6
 
 12
 
@@ -854,13 +853,13 @@ Art. 43
 
 Aufhebung bisherigen Rechts
 
-Die Tabaksteuerverordnung vom 15. Dezember 19696 wird aufgehoben.
+Die Tabaksteuerverordnung vom 15. Dezember 19697 wird aufgehoben.
 Art. 44
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…7
+…8
 Art. 45
 
 Übergangsbestimmungen
@@ -879,8 +878,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 
-6
 7
+8
 
 [AS 1969 1274, 1974 1021 Art. 4 Abs. 1, 1987 2474, 1993 331 Ziff. I 5, 1996 590,
 1997 376, 2003 2465, 2007 1469 Anhang 4 Ziff. 25, 2008 3159 Ziff. II]

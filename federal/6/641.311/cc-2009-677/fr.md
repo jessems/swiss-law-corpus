@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/677"
 title: "Ordonnance du 14 octobre 2009 sur l'imposition du tabac (OITab)"
 short: "OITab"
 lang: "fr"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/677/20110601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-677-20110601-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/677/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-677-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’imposition du tabac
 641.311
 
 (OITab)
-du 14 octobre 2009 (Etat le 1er juin 2011)
+du 14 octobre 2009 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 21 mars 1969 sur l’imposition du tabac (LTab)1,
@@ -54,7 +54,7 @@ Tabacs manufacturés
 
 1 Sont réputés tabacs manufacturés les produits mentionnés au tarif des douanes sous
 
-les numéros2 2402.1000/9000, 2403.1000 et 2403.9910.
+les numéros2 2402.1000/9000, 2403.1100/1900, 2403.9910 et 2403.9990.3
 2 Sont notamment réputés cigares les bouts tournés, bouts, cigarillos, plumes, toscani
 
 et virginies, dont l’intérieur se compose en tout ou en partie de tabac avec ou sans
@@ -67,9 +67,11 @@ RS 641.31
 2
 RS 632.10 annexe. Selon l’art. 5, al. 1, de la loi du 18 juin 2004 sur les publications
 officielles (RS 170.512), le tarif général et ses modifications ne sont pas publiés dans le
-RO. Le texte peut être consulté sur Internet à l’adresse www.ezv.admin.ch.
-Les modifications sont également reprises dans le tarif douanier, qui peut être consulté sur
-Internet à l’adresse www.tares.ch.
+RO. Le texte peut être consulté sur Internet à l’adresse www.ezv.admin.ch. Les modifications sont également reprises dans le tarif douanier, qui peut être consulté sur Internet à
+l’adresse www.tares.ch.
+3
+Nouvelle teneur selon le ch. 12 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif des
+douanes, en vigueur depuis le 1er janv. 2012 (RO 2011 3331).
 
 1
 
@@ -279,12 +281,12 @@ Demande de remboursement
 personne assujettie doit demander le remboursement de l’impôt fondé sur
 l’art. 24, al. 1, LTab à la Direction générale des douanes, sur formulaire officiel,
 dans les délais suivants:
-a.3 tabacs manufacturés exportés vers le territoire douanier étranger ou acheminés dans une boutique hors taxes indigène au sens de l’art. 17, al. 1bis, de la
-loi du 18 mars 2005 sur les douanes4 sous surveillance douanière et via les
+a.4 tabacs manufacturés exportés vers le territoire douanier étranger ou acheminés dans une boutique hors taxes indigène au sens de l’art. 17, al. 1bis, de la
+loi du 18 mars 2005 sur les douanes5 sous surveillance douanière et via les
 bureaux de douane désignés par l’administration des douanes: une année à
 compter de la taxation à l’exportation;
-3
 4
+5
 
 4
 
@@ -845,7 +847,7 @@ Art. 40
 Emoluments
 
 La perception d’émoluments est régie par l’ordonnance du 4 avril 2007 sur les
-émoluments de l’Administration fédérale des douanes5.
+émoluments de l’Administration fédérale des douanes6.
 Art. 41
 
 Exceptions à la perception de l’intérêt moratoire
@@ -878,13 +880,13 @@ Art. 43
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 15 décembre 1969 sur l’imposition du tabac6 est abrogée.
+L’ordonnance du 15 décembre 1969 sur l’imposition du tabac7 est abrogée.
 Art. 44
 
 Modification du droit en vigueur
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…7
+…8
 Art. 45
 
 Dispositions transitoires
@@ -895,9 +897,9 @@ Dispositions transitoires
 le prix de détail a été adapté en vertu de la modification de la LTab du 19 décembre
 2008 sont imposés sur la base du nouveau tarif d’impôt.
 
-5
 6
 7
+8
 
 RS 631.035
 [RO 1969 1286, 1974 1021 art. 4 al. 1, 1987 2321, 1993 331 ch. I 5, 1996 590, 1997 376,
