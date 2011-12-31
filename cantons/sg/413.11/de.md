@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "413.11"
 title: "Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über den Zivilschutz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/78568/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/78570/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15771"
 format: "pdf"
 ---
@@ -311,8 +311,10 @@ Erstellung und Kontrolle
 Art. 25.39
 1
 Die zuständige Abteilung des Amtes für Militär und Zivilschutz:
-a) genehmigt Projekte für öffentliche Schutzräume;
-b) kontrolliert die erstellten Anlagen und öffentlichen Schutzräume;
+a) genehmigt Projekte für öffentliche Schutzräume und
+Kulturgüterschutzräume;
+b) kontrolliert die erstellten Anlagen sowie die öffentlichen Schutzräume und
+Kulturgüterschutzräume;
 c) führt die periodische Anlagekontrolle durch.
 
 3. Sanitätsdienstliche Anlagen
@@ -336,11 +338,11 @@ Amt für Militär und Zivilschutz erlässt Weisungen über den Unterhalt und den
 technischen Betrieb.
 d) Einsatzbereitschaft
 Art. 30.44
-1
-Das Gesundheitsdepartement erlässt Weisungen über die personelle
+1 Das Gesundheitsdepartement erlässt Weisungen über die personelle
 Einsatzbereitschaft und den personellen Betrieb der sanitätsdienstlichen
 Anlagen und Einrichtungen.
-2 Die politischen Gemeinden stellen die für den Betrieb der
+2
+Die politischen Gemeinden stellen die für den Betrieb der
 sanitätsdienstlichen Anlagen und Einrichtungen nach der Phase des
 Aufwuchses notwendigen Schutzdienstpflichtigen.
 Art. 31.45
@@ -357,10 +359,12 @@ Art. 36.50
 Das Amt für Militär und Zivilschutz:
 a) ordnet Ersatzvornahmen bei Widerhandlung gegen die
 Schutzraumbaubewilligung an;
-b) legt nach Anhörung der politischen Gemeinde die Grenzen der Gebiete
-fest, in denen keine Schutzräume erstellt werden müssen oder in denen die
 
-Anzahl der Schutzplätze herabgesetzt werden kann (Ausgleichsgebiete);
+b) legt nach Anhörung der politischen Gemeinde die Grenzen der
+Beurteilungsgebiete nach Art. 20 Abs. 2 der eidgenössischen
+Zivilschutzverordnung vom 5. Dezember 2003 fest, in denen keine
+Schutzräume erstellt werden müssen oder in denen die Anzahl der
+Schutzplätze herabgesetzt werden kann;
 c) legt für die verschiedenen Schutzraumgrössen die Mehrkosten je
 Schutzplatz fest.
 
@@ -383,16 +387,16 @@ a) verfügt Ausnahmen von der Schutzraumbaupflicht, insbesondere für:
 2. Schutzräume in abgelegenen Gebäuden;
 3. Schutzräume in stark gefährdeten Gebieten;
 4. Schutzräume in Ferienhäusern;
-5. Gebäude mit weniger als fünf Schutzplätzen;
-6. die Herabsetzung der Schutzplatzzahl in Gebieten mit genügend
-Schutzplätzen;
+5. Gebäude mit weniger als 25 Schutzplätzen;
+6. die Herabsetzung der Schutzplatzzahl in Gebieten mit genügend Schutzplätzen;
 b) legt die Sicherheitsleistungen fest;
-c) kontrolliert die erstellten Schutzräume mit mehr als 50 Schutzplätzen, die
-erstellten speziellen Schutzräume und die erneuerten Schutzräume mit
-mehr als 50 Schutzplätzen.
+c) kontrolliert die erstellten Schutzräume mit mehr als 50 Schutzplätzen, die erstellten
+speziellen Schutzräume und die erneuerten Schutzräume mit mehr als 50
+Schutzplätzen;
 d) bewilligt die Aufhebung von Schutzräumen;
-e) ordnet Massnahmen zur Wiederherstellung bei unbewilligter
-Schutzraumaufhebung an.
+e) ordnet Massnahmen zur Wiederherstellung bei unbewilligter Schutzraumaufhebung
+an.
+
 c) politische Gemeinde
 Art. 39.53
 1 Die politische Gemeinde:
@@ -401,72 +405,93 @@ b) genehmigt Projekte für private Schutzräume und Projektänderungen,
 soweit nicht das Amt für Militär und Zivilschutz zuständig ist;
 c) kontrolliert die erstellten Schutzräume, soweit nicht das Amt für Militär
 und Zivilschutz zuständig ist;
-d) kontrolliert alle fünf Jahre den Zustand der Schutzräume und meldet das
+d) kontrolliert alle zehn Jahre den Zustand der Schutzräume und meldet das
 Ergebnis dem Amt für Militär und Zivilschutz;
 e) plant nach den Weisungen des Bundesamtes für Bevölkerungsschutz die
-Steuerung des Schutzraumbaus.
+Steuerung des Schutzraumbaus;
+f) zieht die Ersatzbeiträge im Rahmen des Baubewilligungsverfahrens ein
+und überweist sie quartalsweise dem Amt für Militär und Zivilschutz.
+Dieses entschädigt die politische Gemeinde für die Einziehung
+angemessen.
 Gemeindestelle für baulichen Zivilschutz
 Art. 40.54
-1 Die politische Gemeinde bezeichnet eine Gemeindestelle für den baulichen
+1
+Die politische Gemeinde bezeichnet eine Gemeindestelle für den baulichen
 Zivilschutz.
-2
-Die zuständige Abteilung des Amtes für Militär und Zivilschutz kann den
+2 Die zuständige Abteilung des Amtes für Militär und Zivilschutz kann den
 Leiter der Gemeindestelle für den baulichen Zivilschutz zu Rapporten und
 Weiterbildungskursen aufbieten. Der Staat trägt die Kosten der Durchführung.
-3
-Die Gemeindestelle für den baulichen Zivilschutz stellt der zuständigen
+3 Die Gemeindestelle für den baulichen Zivilschutz stellt der zuständigen
 Abteilung des Amtes für Militär und Zivilschutz die für die Kontrollführung
 notwendigen Daten zur Verfügung.
 
 5. Ersatzbeiträge
 Verwendung
 Art. 40bis.55
-1 Sind die vorgeschriebenen Schutzräume erstellt, erneuert und ausgerüstet,
-können Ersatzbeiträge verwendet werden zur Finanzierung:
+1 Für Schutzräume nicht benötigte Ersatzbeiträge können verwendet werden
+zur Finanzierung:
 a) der Steuerung des Schutzraumbaus;
+
 b) des betrieblichen und ausserordentlichen Unterhalts von
-Zivilschutzanlagen, soweit diese den jährlichen Pauschalbeitrag des
+Zivilschutzanlagen, soweit diese den jährlichen Pauschalbetrag des
 Bundes übersteigen;
 c) von Materialaufwand, insbesondere aus Entsorgung, Beschaffung und
 Unterhalt;
-d) der Sicherstellung der Telematiksysteme;
+d) der Sicherstelllung der Telematiksysteme;
 e) von Softwarelösungen für die Administration von Personen- und
-
-Schutzbautendaten.
-Das Amt für Militär und Zivilschutz erlässt Weisungen und verfügt einmal
-je Kalenderjahr die Verwendung der Ersatzbeiträge in der politischen
-Gemeinde.
-2
+Schutzbautendaten:
+2 Das Amt für Militär und Zivilschutz erlässt Weisungen und verfügt die
+Verwendung der Ersatzbeiträge in der politischen Gemeinde.
 
 Kontrollen
 Art. 41.56
 1 Das Amt für Gemeinden kontrolliert Bestand und Verwendung der
 Ersatzbeiträge.
 
+IIIbis. Material 57
+Amt für Militär und Zivilschutz
+Art. 41bis.58
+1
+Die zuständige Abteilung des Amtes für Militär und Zivilschutz:
+a) legt Art und Menge des zu beschaffenden Materials für die politischen
+Gemeinden (Zivilschutzorganisationen) fest;”
+b) kontrolliert die Betriebsbereitschaft und den Unterhalt des Materials.
+Politische Gemeinde
+Art. 41ter.59
+1 Die politische Gemeinde:
+a) unterhält das Material;
+b) stellt die Betriebsbereitschaft des Materials sicher.
+
 IV. Schlussbestimmungen
 Änderung geltenden Rechts
 Art. 42.
 1 Anhang B der Verordnung über die Vergütungen an Kommissionen und
-Experten der staatlichen Verwaltung vom 10. Februar 197057 wird wie folgt
-ergänzt:58
+Experten der staatlichen Verwaltung vom 10. Februar 197060 wird wie folgt
+ergänzt:61
 Aufhebung bisherigen Rechts
 Art. 43.
-1
-Aufgehoben werden:
+1 Aufgehoben werden:
 a) Regierungsratsbeschluss über den Vollzug der Bundesgesetzgebung über
-den Zivilschutz vom 6. Dezember 1994;59
+den Zivilschutz vom 6. Dezember 1994;62
 b) Verordnung über die geschützten sanitätsdienstlichen Anlagen vom 28.
-September 1976.60
+September 1976.63
 Vollzugsbeginn
 Art. 44.
-1
-Diese Verordnung wird ab 1. Januar 1997 angewendet.
+1 Diese Verordnung wird ab 1. Januar 1997 angewendet.
 
-Anhang61
+Schlussbestimmung des III. Nachtrags vom 6. März 201264
+II.
+Die bis 31. Dezember 2011 verfügten Ersatzbeiträge verbleiben der
+politischen Gemeinde, die sie verfügt hat. Sie bleiben zweckgebunden und
+werden nach den Weisungen des Amtes für Militär und Zivilschutz nach
+Art. 40bis dieses Erlasses verwendet.
+
+Anhang65
 Sanitätsdienstliches Dispositiv
 für Art und Ort der sanitätsdienstlichen Anlagen
 
 Tabelle 1
+
 Geschützte Spitäler mit Pflegeräumen
 Spitalträgerschaft
 
@@ -507,6 +532,8 @@ Kaltbrunn
 Uznach
 Rapperswil
 Wattwil
+Uzwil
+Flawil
 
 Schulhaus Steig
 Mühletobel
@@ -518,17 +545,13 @@ Mehrzweckhalle, Pfarreisaal
 kantonales Spital (vormaliges geschütztes Spital)
 Schulhaus Hanfländer
 kantonales Spital (vormaliges geschütztes Spital)
-
-Uzwil
-Flawil
-
 Pflegeheim Sonnmatt
 Enzenbüel
 
-1 nGS 31-126. In Vollzug ab 1. Januar 1997. Geändert durch Nachtrag vom
+1 nGS 31-126. In Vollzug ab 1. Januar1997. Geändert durch Nachtrag vom
 26. Juni 2001, nGS 36-69; II. Nachtrag vom 14. November 2006, nGS 42-17;
 Abschnitt II Ziff. 22 des VI. Nachtrags zum GeschR vom 30. Oktober 2007,
-nGS 42-101 (sGS 141.3).
+nGS 42-101 (sGS 141.3); III. Nachtrag vom 6. März 2012, nGS 47-56.
 2 BG über den Bevölkerungsschutz und den Zivilschutz (Bevölkerungs- und
 Zivilschutzgesetz) vom 4. Oktober 2002, SR 520.1; eidgV über den
 Zivilschutz (Zivilschutzverordnung) vom 5. Dezember 2003; BG über den
@@ -562,47 +585,85 @@ Schutz der Kulturgüter bei bewaffneten Konflikten vom 6. Oktober 1966, SR
 25 Art. 3 Abs. 3 der eidgV über den Schutz der Kulturgüter bei bewaffneten
 Konflikten (Kulturgüterschutzverordnung) vom 17. Oktober 1984, SR
 520.31.
-26 Eingefügt durch II. Nachtrag.
-27 Geändert durch VI. Nachtrag zum GeschR.
-28 Geändert durch VI. Nachtrag zum GeschR.
-29 Fassung gemäss Nachtrag.
-30 Eingefügt durch II. Nachtrag.
-31 Fassung gemäss II. Nachtrag.
-32 Fassung gemäss II. Nachtrag.
-33 Fassung gemäss II. Nachtrag.
-34 Fassung gemäss II. Nachtrag.
-35 Eingefügt durch II. Nachtrag.
-36 Geändert durch VI. Nachtrag zum GeschR.
-37 Fassung gemäss Nachtrag.
-38 Fassung gemäss Nachtrag.
-39 Fassung gemäss II. Nachtrag.
-40 Fassung gemäss II. Nachtrag.
-41 Aufgehoben durch II. Nachtrag.
-42 Aufgehoben durch II. Nachtrag.
-43 Fassung gemäss II. Nachtrag.
-44 Fassung gemäss II. Nachtrag.
-45 Aufgehoben durch II. Nachtrag.
-46 Aufgehoben durch II. Nachtrag.
-47 Aufgehoben durch II. Nachtrag.
-48 Aufgehoben durch II. Nachtrag.
-49 Aufgehoben durch II. Nachtrag.
-50 Fassung gemäss Nachtrag.
-51 Fassung gemäss Nachtrag.
-52 Fassung gemäss II. Nachtrag.
-53 Fassung gemäss II. Nachtrag.
-54 Fassung gemäss Nachtrag.
-55 Eingefügt durch II. Nachtrag.
 
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
 56
 57
 58
 59
 60
 61
+62
+63
+64
+65
 
+Eingefügt durch II. Nachtrag.
+Geändert durch VI. Nachtrag zum GeschR.
+Geändert durch VI. Nachtrag zum GeschR.
+Fassung gemäss Nachtrag.
+Eingefügt durch II. Nachtrag.
 Fassung gemäss II. Nachtrag.
+Fassung gemäss II. Nachtrag.
+Fassung gemäss II. Nachtrag.
+Fassung gemäss II. Nachtrag.
+Eingefügt durch II. Nachtrag.
+Geändert durch VI. Nachtrag zum GeschR.
+Fassung gemäss Nachtrag.
+Fassung gemäss Nachtrag.
+Fassung gemäss III. Nachtrag.
+Fassung gemäss II. Nachtrag.
+Aufgehoben durch II. Nachtrag.
+Aufgehoben durch II. Nachtrag.
+Fassung gemäss II. Nachtrag.
+Fassung gemäss II. Nachtrag.
+Aufgehoben durch II. Nachtrag.
+Aufgehoben durch II. Nachtrag.
+Aufgehoben durch II. Nachtrag.
+Aufgehoben durch II. Nachtrag.
+Aufgehoben durch II. Nachtrag.
+Fassung gemäss III. Nachtrag.
+Fassung gemäss Nachtrag.
+Fassung gemäss III. Nachtrag.
+Fassung gemäss III. Nachtrag.
+Fassung gemäss Nachtrag.
+Fassung gemäss III. Nachtrag.
+Fassung gemäss II. Nachtrag.
+Eingefügt durch III. Nachtrag.
+Eingefügt durch III. Nachtrag.
+Eingefügt durch III. Nachtrag.
 sGS 145.1.
 Überholt durch VI. Nachtrag zum GeschR, nGS 41-101 (sGS 141.3).
 nGS 30-17 (sGS 413.10).
 nGS 11-85 (sGS 413.16).
+nGS 47-56.
 Fassung gemäss II. Nachtrag.
