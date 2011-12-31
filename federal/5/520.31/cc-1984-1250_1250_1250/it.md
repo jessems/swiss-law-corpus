@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1250_1250_1250"
 title: "Ordinanza del 17 ottobre 1984 sulla protezione dei beni culturali in caso di conflitto armato (Ordinanza sulla protezione dei beni culturali, OPBC)"
 short: "OPBC"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1250_1250_1250/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1250_1250_1250-20070101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1250_1250_1250/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1250_1250_1250-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in caso di conflitto armato
 520.31
 
 (Ordinanza sulla protezione dei beni culturali [OPBC])
-del 17 ottobre 1984 (Stato 5 dicembre 2006)
+del 17 ottobre 1984 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 4, 5, 7, 32 e 33 della legge federale del 6 ottobre 19661
@@ -33,57 +33,64 @@ Designazione e riferimenti
 
 a.
 
-Dipartimento per il Dipartimento federale di giustizia e polizia;
+Dipartimento federale della difesa, della protezione della popolazione
+dello sport (DDPS)2;
+
+e
 
 b.
 
-Ufficio federale per l’Ufficio federale della protezione civile;
+Ufficio federale della protezione della popolazione3:
 
 c.
 
-...2
+...4
 
 d.
 
-convenzione, per la Convenzione dell’Aia del 14 maggio 19543 per la protezione dei beni culturali in caso di conflitto armato;
+convenzione, per la Convenzione dell’Aia del 14 maggio 19545 per la protezione dei beni culturali in caso di conflitto armato;
 
 e.
 
 legge, per la legge federale del 6 ottobre 1966 per la protezione dei beni culturali in caso di conflitto armato (LPBC);
 
-f.4
+f.6
 
-legge sulla protezione civile: legge federale del 17 giugno 19945 sulla protezione civile;
+legge sulla protezione civile: legge federale del 17 giugno 19947 sulla protezione civile;
 
-g.6 ordinanza sulla protezione civile: ordinanza del 19 ottobre 19947 sulla protezione civile.
-2 I riferimenti che figurano nei titoli intermedi rimandano agli articoli della legge.
-
+g.8 ordinanza sulla protezione civile: ordinanza del 19 ottobre 19949 sulla protezione civile.
 RU 1984 1250
 1
 RS 520.3
 2
-Abrogata dal n. I dell’O del 19 ott. 1994 (RU 1994 2678).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 3
-RS 0.520.3
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 4
+Abrogata dal n. I dell’O del 19 ott. 1994 (RU 1994 2678).
+5
+RS 0.520.3
+6
 Nuovo testo giusta il n. I dell’O del 19 ott. 1994, in vigore dal 1° gen. 1995
 (RU 1994 2678).
-5
+7
 [RU 1994 2626, 1995 1227 all. n. 9, 1996 1445 all. n. 14. RU 2003 4187 art. 76 n. 1 ].
 Vedi ora la LF del 4 ott. 2002 sulla protezione della popolazione e sulla protezione civile
 (RS 520.1).
-6
+8
 Introdotta dal n. I dell’O del 19 ott. 1994, in vigore dal 1° gen. 1995 (RU 1994 2678).
-7
-[RU 1994 2646, 1997 2779 II 33 2833 art. 67, 1998 2677, 1999 4 art. 28 cpv. 1, 2002 723
-all. 2 n. 6. RU 2003 5147 art. 42 lett. a]. Vedi ora l’O del 5 dic. 2003 (RS 520.11).
 
 1
 
 520.31
-Art. 28
 
 Protezione civile
+
+2 I riferimenti che figurano nei titoli intermedi rimandano agli articoli della legge.
+
+Art. 210
 
 Categorie di beni culturali
 (art. 1)
@@ -115,11 +122,9 @@ Inventario dei beni culturali
 regionale situati sul loro territorio.
 2 I beni culturali d’importanza nazionale e regionale designati dai Cantoni sono
 
-registrati, su proposta del Comitato svizzero per la protezione dei beni culturali, in un
-inventario generale approvato dal Consiglio federale.
-3 Il Cantone allestisce, d’intesa con i Comuni, un inventario dei beni culturali d’im-
-
-portanza locale. Esso può delegare questo compito ai Comuni.9
+registrati, su proposta del Comitato svizzero per la protezione dei beni culturali, in
+un inventario generale approvato dal Consiglio federale.
+3 Il Cantone allestisce, d’intesa con i Comuni, un inventario dei beni culturali d’importanza locale. Esso può delegare questo compito ai Comuni.11
 4 Gli inventari devono essere periodicamente aggiornati.
 
 Capo 2: Organizzazione
@@ -128,38 +133,39 @@ Art. 4
 Responsabilità
 (art. 4 e 5)
 
-1 La Confederazione, i Cantoni e i Comuni, come pure le persone giuridiche e fisiche
+1 La Confederazione, i Cantoni e i Comuni, come pure le persone giuridiche e fisi-
 
-(detentori) sono responsabili anzitutto della pianificazione ed esecuzione dei provvedimenti per la protezione dei loro propri beni culturali e di quelli a loro affidati.
+che (detentori) sono responsabili anzitutto della pianificazione ed esecuzione dei
+provvedimenti per la protezione dei loro propri beni culturali e di quelli a loro affidati.
 2 Il Comune crea, secondo le esigenze e d’intesa con il Cantone, un servizio di pro-
 
-tezione dei beni culturali in seno alla propria organizzazione di protezione civile.10
+tezione dei beni culturali in seno alla propria organizzazione di protezione civile.12
 3 I dipartimenti federali competenti designano, previo accordo con l’Ufficio federale,
 
 i beni culturali di proprietà della Confederazione per i quali devono essere adottate
-misure di protezione. L’Ufficio federale promuove, d’intesa con i Cantoni, la collaborazione tra i proprietari dei beni culturali e le organizzazioni di protezione civile
-interessate.11
-
-8
-9
+misure di protezione. L’Ufficio federale promuove, d’intesa con i Cantoni, la colla9
 10
 11
+12
 
 2
 
+[RU 1994 2646, 1997 2779 II 33 2833 art. 67, 1998 2677, 1999 4 art. 28 cpv. 1, 2002 723
+all. 2 n. 6. RU 2003 5147 art. 42 lett. a]. Vedi ora l’O del 5 dic. 2003 (RS 520.11).
 Nuovo testo giusta il n. I dell’O del 19 ott. 1994, in vigore dal 1° gen. 1995
 (RU 1994 2678).
 Nuovo testo giusta il n. I dell’O del 19 ott. 1994, in vigore dal 1° gen. 1995
 (RU 1994 2678).
-Introdotto dal n. I dell’O del 19 ott. 1994, in vigore dal 1° gen. 1995 (RU 1994 2678).
 Introdotto dal n. I dell’O del 19 ott. 1994, in vigore dal 1° gen. 1995 (RU 1994 2678).
 
-Protezione dei beni culturali in caso di conflitto armato – O
+Protezione dei beni culturali in caso di conflitto armato. O
 
 520.31
 
-Art. 512
-Art. 613
+borazione tra i proprietari dei beni culturali e le organizzazioni di protezione civile
+interessate.13
+Art. 514
+Art. 615
 
 Pianificazione ed esecuzione
 (art. 5 cpv. 3)
@@ -196,7 +202,7 @@ per la protezione dei beni culturali.
 protezione dei beni culturali.
 
 Capo 3: Personale
-Art. 714
+Art. 716
 
 Personale per la protezione dei beni culturali
 (art. 8)
@@ -212,22 +218,17 @@ b.
 
 le persone impiegate nella protezione dei beni culturali che non sono sottoposte agli obblighi militari o di protezione civile.
 
-2 Chi è tenuto a prestare servizio militare può essere dispensato dal servizio ausiliario
+2 Chi è tenuto a prestare servizio militare può essere dispensato dal servizio ausilia-
 
-o dal servizio attivo oppure fruire di un congedo per svolgere compiti importanti in
-seno alla protezione dei beni culturali.
-Art. 8
+rio o dal servizio attivo oppure fruire di un congedo per svolgere compiti importanti
+in seno alla protezione dei beni culturali.
 
-Statuto e identificazione
-
-1 Il personale della protezione dei beni culturali è considerato personale ai sensi
-
-dell’articolo 15 della convenzione.
-
-12
 13
 14
+15
+16
 
+Introdotto dal n. I dell’O del 19 ott. 1994, in vigore dal 1° gen. 1995 (RU 1994 2678).
 Abrogato dal n. I dell’O del 19 ott. 1994 (RU 1994 2678).
 Nuovo testo giusta il n. I dell’O del 19 ott. 1994, in vigore dal 1° gen. 1995
 (RU 1994 2678).
@@ -237,17 +238,23 @@ Nuovo testo giusta il n. I dell’O del 19 ott. 1994, in vigore dal 1° gen. 199
 3
 
 520.31
+Art. 8
 
 Protezione civile
 
+Statuto e identificazione
+
+1 Il personale della protezione dei beni culturali è considerato personale ai sensi
+
+dell’articolo 15 della convenzione.
 2 Porta un bracciale provvisto del contrassegno della protezione dei beni culturali
 
-(art. 17 cpv. 2 lett. b e c della convenzione e art. 21 del suo regolamento d’esecuzione del 14 mag. 195415). Il Cantone lo munisce di una carta d’identità fornita dal
+(art. 17 cpv. 2 lett. b e c della convenzione e art. 21 del suo regolamento d’esecuzione del 14 mag. 195417). Il Cantone lo munisce di una carta d’identità fornita dal
 Dipartimento.
-Art. 916
+Art. 918
 
 Capo 4: Istruzione
-Art. 1017
+Art. 1019
 (art. 5 cpv. 3 e 8 cpv. 3)
 
 I militi della protezione civile incorporati nel servizio di protezione dei beni culturali
@@ -264,17 +271,19 @@ Documenti
 
 dono affinché la documentazione relativa ai beni culturali mobili e immobili
 d’importanza internazionale, nazionale e regionale sia registrata su microfilm o per
-mezzo di altri supporti di dati.18
+mezzo di altri supporti di dati.20
 2 Per i beni culturali che non possono essere direttamente registrati su microfilm o
 
 per mezzo di altri supporti di dati devono essere allestiti dapprima documenti microfilmabili (descrizioni, piani, fotografie).
-3 La documentazione microfilmata dev’essere completata, se del caso, con altri
+3 La
+
+documentazione microfilmata dev’essere completata, se del caso, con altri
 documenti, come diapositive a colori, rilievi fotogrammetrici e supporti del suono.
 
-15
-16
 17
 18
+19
+20
 
 4
 
@@ -285,9 +294,9 @@ Nuovo testo giusta il n. I dell’O del 19 ott. 1994, in vigore dal 1° gen. 199
 Nuovo testo giusta il n. I dell’O del 19 ott. 1994, in vigore dal 1° gen. 1995
 (RU 1994 2678).
 
-Protezione dei beni culturali in caso di conflitto armato – O
+Protezione dei beni culturali in caso di conflitto armato. O
 
-Art. 1219
+Art. 1221
 
 520.31
 
@@ -309,10 +318,9 @@ Art. 13
 Limitazione dell’impiego
 
 I microfilm e i documenti per la compilazione dei quali la Confederazione concede
-sussidi possono essere impiegati solo a scopo di protezione dei beni culturali, nonché
-della natura, del patrimonio e dei monumenti storici. Per altri impieghi devono essere
-allestite copie di lavoro d’intesa con il detentore. Per la produzione di queste ultime
-la Confederazione non concede alcun sussidio.
+sussidi possono essere impiegati solo a scopo di protezione dei beni culturali, nonché della natura, del patrimonio e dei monumenti storici. Per altri impieghi devono
+essere allestite copie di lavoro d’intesa con il detentore. Per la produzione di queste
+ultime la Confederazione non concede alcun sussidio.
 Art. 14
 
 Manutenzione e aggiornamento
@@ -332,14 +340,12 @@ Costruzione e manutenzione
 
 1 Devono essere costruiti rifugi per i beni culturali mobili ovunque la sistemazione
 
-sicura di questi ultimi non sia garantita o non lo sia in modo sufficiente. Questi rifugi
-sono costruiti possibilmente in prossimità dei beni culturali da proteggere.
+sicura di questi ultimi non sia garantita o non lo sia in modo sufficiente. Questi rifugi sono costruiti possibilmente in prossimità dei beni culturali da proteggere.
 2 I detentori di rifugi sono tenuti a provvedere a una manutenzione e a un uso dei
+medesimi tali che sia garantita la possibilità di adibirli in qualsiasi momento e nel
+più breve lasso di tempo possibile alla protezione dei beni culturali.
 
-medesimi tali che sia garantita la possibilità di adibirli in qualsiasi momento e nel più
-breve lasso di tempo possibile alla protezione dei beni culturali.
-
-19
+21
 
 Nuovo testo giusta il n. I dell’O del 19 ott. 1994, in vigore dal 1° gen. 1995
 (RU 1994 2678).
@@ -369,60 +375,68 @@ Autorizzazione di far uso del contrassegno di protezione semplice
 siano muniti dello scudo semplice quale contrassegno di protezione.
 2 Su domanda dei Cantoni il Dipartimento sottopone le sue proposte al Consiglio
 
-federale. Consulta prima il Dipartimento federale dell’interno e il Dipartimento militare federale.
+federale. Consulta prima il Dipartimento federale dell’interno e il Dipartimento
+federale della difesa, della protezione della popolazione e dello sport (DDPS)22.
 3 Il Consiglio federale compila un elenco aggiornato per Cantone dei beni culturali
-che devono essere muniti dello scudo semplice dei beni culturali.
 
+che devono essere muniti dello scudo semplice dei beni culturali.
 Art. 18
 
 Autorizzazione di far uso del contrassegno di protezione ripetuto
 tre volte
 (art. 18 cpv. 1 e 20 cpv. 2)
 
-1 Il Consiglio federale può domandare al direttore generale dell’Organizzazione delle
+1 Il
 
-Nazioni Unite per l’educazione, la scienza e la cultura (UNESCO) di iscrivere nel
-«Registro internazionale dei beni culturali sotto protezione speciale» un numero
+Consiglio federale può domandare al direttore generale dell’Organizzazione
+delle Nazioni Unite per l’educazione, la scienza e la cultura (UNESCO) di iscrivere
+nel «Registro internazionale dei beni culturali sotto protezione speciale» un numero
 limitato di beni culturali immobili di altissima importanza e perciò di dare l’autorizzazione di munirli dello scudo ripetuto tre volte.
+
 2 Su domanda dei Cantoni, il Dipartimento sottopone al Consiglio federale le proprie
 
-proposte. Consulta prima il Dipartimento federale dell’interno e il Dipartimento
-militare federale.
+proposte. Consulta prima il Dipartimento federale dell’interno e il DDPS.
 Art. 19
 
 Visibilità dello scudo dei beni culturali
 (art. 19, 20 cpv. 1)
 
-Di concerto con il Dipartimento militare federale il Dipartimento disciplina l’apposizione dello scudo dei beni culturali come contrassegno di protezione e ne definisce
-le esigenze minime di visibilità ai sensi dell’articolo 20 del regolamento d’esecuzione del 14 maggio 195420 della convenzione.
+Di concerto con il DDPS il Dipartimento disciplina l’apposizione dello scudo dei
+beni culturali come contrassegno di protezione e ne definisce le esigenze minime di
+visibilità ai sensi dell’articolo 20 del regolamento d’esecuzione del 14 maggio
+195423 della convenzione.
 
-20
+22
+
+23
 
 6
 
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod.
+è tenuto conto in tutto il presente testo.
 RS 0.520.31
 
-Protezione dei beni culturali in caso di conflitto armato – O
+Protezione dei beni culturali in caso di conflitto armato. O
 
 Art. 20
 
 520.31
 
-Apposizione degli scudi dei beni culturali21
+Apposizione degli scudi dei beni culturali24
 
 1 Gli scudi della protezione dei beni culturali devono essere apposti per disposizione
+
 del Consiglio federale, ma al più tardi in caso di mobilitazione dell’armata o di una
 chiamata generale della protezione civile. Il Consiglio federale può delegare ai
 Cantoni la competenza di ordinare l’apposizione dello scudo.
-2 ...22
-3 Lo scudo singolo dei beni culturali è apposto agli oggetti d’importanza nazionale.23
-4 Lo scudo triplo dei beni culturali è apposto agli oggetti d’importanza internazio-
-
-nale.24
-5 Il Dipartimento emana le corrispondenti istruzioni.25
+2 ...25
+3 Lo scudo singolo dei beni culturali è apposto agli oggetti d’importanza nazionale.26
+4 Lo scudo triplo dei beni culturali è apposto agli oggetti d’importanza internazionale.27
+5 Il Dipartimento emana le corrispondenti istruzioni.28
 
 Sezione 4: Informazione
-Art. 2126
+Art. 2129
 (art. 2, 4 e 5)
 1 L’Ufficio federale, i Cantoni e i Comuni informano la popolazione sul senso e lo
 
@@ -430,7 +444,7 @@ scopo dei provvedimenti per proteggere i beni culturali.
 2 L’Ufficio federale può promuovere l’informazione da parte di organi privati.
 
 Capo 6: Chiamata e impiego
-Art. 2227
+Art. 2230
 
 Chiamata
 (art. 8 cpv. 3)
@@ -439,13 +453,13 @@ I militi della protezione civile incorporati nel servizio di protezione dei beni
 vengono convocati conformemente agli articoli 12 e 13 della legge sulla protezione
 civile e agli articoli 15–19 dell’ordinanza sulla protezione civile.
 
-21
-22
-23
 24
 25
 26
 27
+28
+29
+30
 
 Nuovo testo giusta il n. I dell’O del 19 ott. 1994, in vigore dal 1° gen. 1995
 (RU 1994 2678).
@@ -472,13 +486,13 @@ Trasferimento in luogo sicuro
 1 In caso di un aumento del pericolo il Consiglio federale può ordinare il trasferi-
 
 mento dei beni culturali mobili in rifugi.
-2 e 3 ...28
+2 e 3 ...31
 
-Art. 2429
+Art. 2432
 
 Aiuto militare
 
-Qualora si riveli indispensabile per proteggere e salvare beni culturali, un aiuto militare può essere richiesto in base ai principi dell’ordinanza del 16 novembre 199430
+Qualora si riveli indispensabile per proteggere e salvare beni culturali, un aiuto militare può essere richiesto in base ai principi dell’ordinanza del 16 novembre 199433
 concernente i compiti territoriali e il servizio territoriale. La decisione di accordare
 l’aiuto spetta all’autorità militare competente.
 
@@ -490,24 +504,25 @@ Principio
 
 1 Sono accordati sussidi federali per misure di protezione soltanto se queste ultime
 
-concernono beni culturali d’importanza internazionale, nazionale e regionale.31
+concernono beni culturali d’importanza internazionale, nazionale e regionale.34
 2 D’intesa con il Dipartimento federale delle finanze il Dipartimento determina le
-condizioni per il sussidiamento di misure edilizie di protezione o d’altra natura.
-3 ...32
 
-Art. 2633
+condizioni per il sussidiamento di misure edilizie di protezione o d’altra natura.
+3 ...35
+
+Art. 2636
 
 Assegnazione
 (art. 23 e 24)
 
 1 L’Ufficio federale può ridurre i sussidi o rifiutarne il versamento se:
 
-28
-29
-30
 31
 32
 33
+34
+35
+36
 
 8
 
@@ -529,21 +544,21 @@ non vengono rispettate le condizioni o gli oneri; l’inosservanza dev’essere
 constatata mediante decisione passata in giudicato.
 
 Abrogati dal n. I dell’O del 19 ott. 1994 (RU 1994 2678).
-Nuovo testo giusta l’art. 27 dell’O del 16 nov. 1994 conc. i compiti territoriali e il servizio
-territoriale, in vigore dal 1° gen. 1995 (RS 513.311.1).
-[RU 1995 207. RU 2003 4033 art. 10]. Vedi ora l’O del 29 ott. 2003 concernente i compiti
-territoriali dell’esercito (RS 513.311.1).
+Nuovo testo giusta l’art. 27 dell’O del 16 nov. 1994 concernente i compiti territoriali
+e il servizio territoriale, in vigore dal 1° gen. 1995 (RU 1995 207).
+[RU 1995 207. RU 2003 4033 art. 10]. Vedi ora l’O del 29 ott. 2003 concernente i
+compiti territoriali dell’esercito (RS 513.311.1).
 Nuovo testo giusta il n. I dell’O del 19 ott. 1994, in vigore dal 1° gen. 1995
 (RU 1994 2678).
 Abrogato dal n. I dell’O del 19 ott. 1994 (RU 1994 2678).
 Nuovo testo giusta il n. I dell’O del 19 ott. 1994, in vigore dal 1° gen. 1995
 (RU 1994 2678).
 
-Protezione dei beni culturali in caso di conflitto armato – O
+Protezione dei beni culturali in caso di conflitto armato. O
 
 520.31
 
-2 e 3 ...34
+2 e 3 ...37
 4 Il diritto al sussidio assegnato decade se le misure di protezione non sono avviate
 
 entro due anni dall’assegnazione.
@@ -585,9 +600,9 @@ gli interessi sul capitale;
 
 f.
 
-le spese di manutenzione.35
+le spese di manutenzione.38
 
-3 ...36
+3 ...39
 
 Art. 28
 
@@ -596,7 +611,7 @@ Acconti
 1 Su domanda sono versati acconti proporzionali ai lavori effettuati e nei limiti dei
 
 crediti disponibili.
-2 e 3 ...37
+2 e 3 ...40
 
 Art. 29
 
@@ -607,15 +622,12 @@ Liquidazione finale
 liquidazione saranno allegate, in originale, tutte le fatture e le ricevute, nonché,
 qualora si tratti di misure edilizie, il verbale del collaudo.
 
-34
-
-35
-36
 37
+38
+39
+40
 
-Abrogati dal n. II 42 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
-Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
-effetto dal 1° gen. 2007 (RU 2006 4705).
+Abrogati dal n. II 42 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione giudiziaria federale), con effetto dal 1° gen. 2007 (RU 2006 4705).
 Nuovo testo giusta il n. I dell’O del 19 ott. 1994, in vigore dal 1° gen. 1995
 (RU 1994 2678).
 Abrogato dal n. I dell’O del 19 ott. 1994 (RU 1994 2678).
@@ -633,14 +645,13 @@ del collaudo avvenuto sul posto, da parte dell’Ufficio federale o del servizio
 ha ricevuto l’incarico da quest’ultimo.
 3 La liquidazione finale dev’essere presentata all’Ufficio federale, per il tramite del
 
-Cantone, entro dodici mesi dopo il controllo e il collaudo del rifugio per beni culturali oppure dopo la conclusione delle misure di protezione di natura non edilizia.38
+Cantone, entro dodici mesi dopo il controllo e il collaudo del rifugio per beni culturali oppure dopo la conclusione delle misure di protezione di natura non edilizia.41
 4 In caso di ritardo nell’invio della liquidazione finale, il versamento del sussidio
-
 federale può essere differito di due anni al massimo; non vengono riscossi interessi
-di mora.39
-5 e 6 ...40
+di mora.42
+5 e 6 ...43
 
-Art. 29a41
+Art. 29a44
 
 Scadenza
 
@@ -669,12 +680,14 @@ vedimenti di protezione prescritti e da essi sussidiati.
 2 Il Consiglio federale e i governi cantonali possono fissare termini e un ordine di
 
 priorità per l’esecuzione dei provvedimenti prescritti.
+3 I Cantoni e i Comuni, nell’ambito della loro attività amministrativa, devono effet-
 
-38
-39
-40
-
+tuare regolari controlli sulla manutenzione dei rifugi onde garantirne la costante
+efficienza.
 41
+42
+43
+44
 
 10
 
@@ -682,109 +695,17 @@ Nuovo testo giusta il n. I dell’O del 19 ott. 1994, in vigore dal 1° gen. 199
 (RU 1994 2678).
 Nuovo testo giusta il n. I dell’O del 19 ott. 1994, in vigore dal 1° gen. 1995
 (RU 1994 2678).
-Abrogati dal n. II 42 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
-Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
-effetto dal 1° gen. 2007 (RU 2006 4705).
+Abrogati dal n. II 42 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione giudiziaria federale), con effetto dal 1° gen. 2007 (RU 2006 4705).
 Introdotto dal n. I dell’O del 19 ott. 1994, in vigore dal 1° gen. 1995 (RU 1994 2678).
 
-Protezione dei beni culturali in caso di conflitto armato – O
+Protezione dei beni culturali in caso di conflitto armato. O
 
 520.31
 
-3 I Cantoni e i Comuni, nell’ambito della loro attività amministrativa, devono effet-
+Capo 9: ...
+Art. 32 a 3445
 
-tuare regolari controlli sulla manutenzione dei rifugi onde garantirne la costante
-efficienza.
-
-Capo 9: Comitato svizzero per la protezione dei beni culturali
-Art. 32
-
-Istituzione, subordinazione amministrativa e regolamento
-(art. 9)
-
-1 Il Consiglio federale nomina i membri del «Comitato svizzero per la protezione dei
-
-beni culturali» (comitato) e ne designa il presidente.
-2 Il comitato dipende amministrativamente dal Dipartimento. La sua segreteria è
-
-gestita dall’Ufficio federale.
-3 Il Dipartimento emana il regolamento del comitato.
-
-Art. 33
-
-Composizione
-
-1 Il comitato consta di 25 membri al massimo; ciascuna delle istituzioni seguenti vi
-
-delega un rappresentante:
-a.
-
-Dipartimento federale degli affari esteri;
-
-b.
-
-Dipartimento federale dell’interno;
-
-c.
-
-Dipartimento federale di giustizia e polizia;
-
-d.
-
-Dipartimento militare federale;
-
-e.
-
-Dipartimento federale delle finanze;
-
-f.
-
-Conferenza svizzera dei direttori cantonali della pubblica educazione;
-
-g.
-
-Conferenza svizzera del direttori delle pubbliche costruzioni, della pianificazione del territorio e della protezione dell’ambiente;
-
-h.
-
-Conferenza dei capi dei Dipartimenti cantonali competenti in materia di protezione civile;
-
-i.
-
-Commissione federale dei monumenti storici.
-
-2 Devono inoltre essere rappresentati in seno al comitato gli uffici cantonali per la
-
-protezione dei beni culturali, gli uffici cantonali della protezione civile, i responsabili
-cantonali della difesa generale, come pure le principali organizzazioni di specialisti
-per la conservazione dei monumenti storici, della storia dell’arte, dell’archeologia,
-dei musei, delle biblioteche e degli archivi.
-Art. 34
-
-Compiti
-
-Il Comitato ha segnatamente i compiti seguenti:
-a.
-
-consiglia, su loro domanda, il Consiglio federale, il Dipartimento e l’Ufficio
-federale in merito a tutte le questioni concernenti la protezione dei beni culturali;
-11
-
-520.31
-
-Protezione civile
-
-b.
-
-sottopone proposte e presenta richieste relative a tutte le questioni concernenti la protezione dei beni culturali al Consiglio federale, al Dipartimento e
-all’Ufficio federale;
-
-c.
-
-incarica, su domanda del Consiglio federale, del Dipartimento o dell’Ufficio
-federale, esperti scelti nel suo seno della valutazione e trattazione di questioni specifiche relative alla protezione dei beni culturali.
-
-Capo 10:42 ...
+Capo 10:46 ...
 Art. 35
 
 Capo 11: Disposizioni finali
@@ -792,9 +713,9 @@ Art. 36
 
 Esecuzione
 
-1 Il Dipartimento emana le necessarie prescrizioni d’esecuzione e le istruzioni ammi-
+1 Il Dipartimento emana le necessarie prescrizioni d’esecuzione e le istruzioni am-
 
-nistrative tecniche.
+ministrative tecniche.
 2 L’esecuzione della presente ordinanza, ove non spetti al Consiglio federale, al
 
 Dipartimento, ai Cantoni o ai Comuni incombe all’Ufficio federale.
@@ -804,20 +725,25 @@ Art. 37
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 21 agosto 196843 per la protezione dei beni culturali in caso di conflitto armato è abrogata.
+L’ordinanza del 21 agosto 196847 per la protezione dei beni culturali in caso di conflitto armato è abrogata.
 Art. 38
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1985.
 
-42
+45
+46
+47
 
-43
+Abrogati dal n. I 4.6 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), con effetto dal 1° gen. 2012 (RU 2011 5227).
+Abrogato dal n. II 42 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione giudiziaria federale), con effetto dal 1° gen. 2007 (RU 2006 4705).
+[RU 1968 991, 1975 1851, 1978 1860 all. n. 3, 1983 1055 art. 1 e 6]
+
+11
+
+520.31
 
 12
 
-Abrogato dal n. II 42 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
-Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
-effetto dal 1° gen. 2007 (RU 2006 4705).
-[RU 1968 991, 1975 1851, 1978 1860 all. n. 3, 1983 1055 art. 1 e 6]
+Protezione civile

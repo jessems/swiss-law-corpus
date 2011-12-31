@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1250_1250_1250"
 title: "Ordonnance du 17 octobre 1984 sur la protection des biens culturels en cas de conflit armé (Ordonnance sur la protection des biens culturels, OPBC)"
 short: "OPBC"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1250_1250_1250/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1250_1250_1250-20070101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1250_1250_1250/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1250_1250_1250-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ en cas de conflit armé
 520.31
 
 (Ordonnance sur la protection des biens culturels, OPBC)
-du 17 octobre 1984 (Etat le 5 décembre 2006)
+du 17 octobre 1984 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 4, 5, 7, 32 et 33 de la loi fédérale du 6 octobre 19661 sur la protection des
@@ -36,7 +36,8 @@ Dénominations et références
 
 a.
 
-le département pour le Département fédéral de justice et police;
+le département pour le Département fédéral de la défense, de la protection de
+la population et des sports;
 
 b.
 
@@ -58,7 +59,7 @@ f.4
 
 la loi sur la protection civile pour la loi fédérale du 17 juin 19945 sur la protection civile;
 
-RO 1984 1250
+RO 1984 1260
 1
 RS 520.3
 2
@@ -155,7 +156,7 @@ Nouvelle teneur selon le ch. I de l’O du 19 oct. 1994, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 19 oct. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1994 2678).
 
-Biens culturels – O
+Biens culturels. O
 
 520.31
 
@@ -285,7 +286,7 @@ Abrogé par le ch. I de l’O du 19 oct. 1994 (RO 1994 2678).
 Nouvelle teneur selon le ch. I de l’O du 19 oct. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1994 2678).
 
-Biens culturels – O
+Biens culturels. O
 
 Chapitre 5
 Section 1
@@ -412,7 +413,7 @@ l’écusson des biens culturels isolé. Cette liste est remise aux cantons.
 
 6
 
-Biens culturels – O
+Biens culturels. O
 
 Art. 18
 
@@ -439,7 +440,7 @@ Visibilité de l’écusson des biens culturels
 En accord avec le Département militaire fédéral, le département règle l’apposition de
 l’écusson des biens culturels comme signe de protection et définit les exigences
 minimums concernant sa visibilité au sens de l’art.20 du règlement d’exécution du
-14 ai 195420 de la convention.
+14 mai 195420 de la convention.
 Art. 20
 
 Apposition des écussons des biens culturels21
@@ -538,11 +539,11 @@ Nouvelle teneur selon le ch. I de l’O du 19 oct. 1994, en vigueur depuis le 1e
 (RO 1994 2678).
 Abrogés par le ch. I de l’O du 19 oct. 1994 (RO 1994 2678).
 Nouvelle teneur selon l’art. 27 de l’O du 16 nov. 1994 sur les missions territoriales et le
-service territorial, en vigueur depuis le 1er janv. 1995 (RS 513.311.1).
+service territorial, en vigueur depuis le 1er janv. 1995 (RO 1995 207).
 [RO 1995 207. RO 2003 4033 art. 10]. Voir actuellement l’O du 29 oct. 2003 sur les
 missions territoriales de l’armée (RS 513. 311.1).
 
-Biens culturels – O
+Biens culturels. O
 
 Chapitre 7
 
@@ -616,9 +617,8 @@ Nouvelle teneur selon le ch. I de l’O du 19 oct. 1994, en vigueur depuis le 1e
 Abrogé par le ch. I de l’O du 19 oct. 1994 (RO 1994 2678).
 Nouvelle teneur selon le ch. I de l’O du 19 oct. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1994 2678).
-Abrogés par le ch. II 42 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
-Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
-(RO 2006 4705).
+Abrogés par le ch. II 42 de l’O du 8 nov. 2006 (Révision totale de la procédure fédérale),
+avec effet au 1er janv. 2007 (RO 2006 4705).
 
 9
 
@@ -702,11 +702,10 @@ Nouvelle teneur selon le ch. I de l’O du 19 oct. 1994, en vigueur depuis le 1e
 (RO 1994 2678).
 Nouvelle teneur selon le ch. I de l’O du 19 oct. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1994 2678).
-Abrogés par le ch. II 42 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
-Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
-(RO 2006 4705).
+Abrogés par le ch. II 42 de l’O du 8 nov. 2006 (Révision totale de la procédure fédérale),
+avec effet au 1er janv. 2007 (RO 2006 4705).
 
-Biens culturels – O
+Biens culturels. O
 
 Art. 29a41
 
@@ -747,118 +746,25 @@ fient régulièrement si les abris sont entretenus de manière appropriée et s�
 
 Chapitre 9
 
-Comité suisse de la protection des biens culturels
+...
 
-Art. 32
-
-Institution, subordination et règlement
-(art. 9)
-
-1 Le Conseil fédéral nomme les membres du «Comité suisse de la protection des
-
-biens culturels» (comité) et en désigne le président.
-2 Le comité relève administrativement du département. Son secrétariat est assuré par
-
-l’office fédéral.
-3 Le département arrête le règlement du comité.
+Art. 32 à 3442
 
 41
+42
 
 Introduit par le ch. I de l’O du 19 oct. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1994 2678).
+Abrogés par le ch. I 4.6 de l’O du 9 nov. 2011 (Réexamen des commissions extraparlementaires), avec effet au 1er janv. 2012 (RO 2011 5227).
 
 11
 
 520.31
-Art. 33
 
 Protection civile
 
-Composition
-
-1 Le comité comprend 25 membres au plus, chacune des institutions ci-dessous y
-
-déléguant un représentant:
-a.
-
-département fédéral des affaires étrangères;
-
-b.
-
-département fédéral de l’intérieur;
-
-c.
-
-département fédéral de justice et police;
-
-d.
-
-département militaire fédéral;
-
-e.
-
-département fédéral des finances;
-
-f.
-
-conférence suisse des directeurs cantonaux de l’instruction publique;
-
-g.
-
-conférence suisse des directeurs des travaux publics, de l’aménagement du
-territoire et de la protection de l’environnement;
-
-h.
-
-conférence des chefs des départements cantonaux responsables de la protection civile;
-
-i.
-
-commission fédérale des monuments historiques.
-
-2 Doivent en outre être représentés au sein du comité les offices cantonaux de la
-
-protection des biens culturels, les offices cantonaux de protection civile et les responsables cantonaux de la défense générale ainsi que les principales organisations
-dans les domaines de la conservation des monuments historiques, de l’histoire de
-l’art, de l’archéologie, des musées, des bibliothèques et des archives.
-Art. 34
-
-Tâches
-
-Le comité a notamment les tâches suivantes:
-a.
-
-il conseille, à leur demande, le Conseil fédéral, le département et l’office
-fédéral sur toutes les questions touchant la protection des biens culturels;
-
-b.
-
-il soumet des propositions et présente des demandes au Conseil fédéral, au
-département et à l’office fédéral sur toutes les questions touchant la protection des biens culturels;
-
-c.
-
-il charge, à la demande du Conseil fédéral, du département ou de l’office
-fédéral, des experts choisis en son sein d’apprécier et de traiter des questions
-spécifiques à la protection des biens culturels.
-
-Chapitre 1042
-
-...
-
-Art. 35
-
-42
-
-12
-
-Abrogé par le ch. II 42 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil
-fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
-(RO 2006 4705).
-
-Biens culturels – O
-
-520.31
+Chapitre 10 ...
+Art. 3543
 
 Chapitre 11 Dispositions finales
 Art. 36
@@ -877,7 +783,7 @@ Art. 37
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 21 août 196843 sur la protection des biens culturels en cas de conflit armé est abrogée.
+L’ordonnance du 21 août 196844 sur la protection des biens culturels en cas de conflit armé est abrogée.
 Art. 38
 
 Entrée en vigueur
@@ -885,13 +791,10 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 1985.
 
 43
+44
 
+12
+
+Abrogé par le ch. II 42 de l’O du 8 nov. 2006 (Révision totale de la procédure fédérale),
+avec effet au 1er janv. 2007 (RO 2006 4705).
 [RO 1968 1075, 1969 326, 1975 1851, 1978 1860 annexe ch. 3, 1983 1055 art. 1, 6]
-
-13
-
-520.31
-
-14
-
-Protection civile
