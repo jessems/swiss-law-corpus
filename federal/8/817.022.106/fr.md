@@ -4,8 +4,8 @@ sr: "817.022.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/799"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les champignons comestibles et la levure"
 lang: "fr"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/799/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-799-20080401-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/799/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-799-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur les champignons comestibles et la levure
 
 817.022.106
 
-du 23 novembre 2005 (Etat le 1er avril 2008)
+du 23 novembre 2005 (Etat le 1er janvier 2012)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 4, al. 2, 26, al. 2 et 5, et 27, al. 3, de l’ordonnance du 23 novembre 2005
@@ -80,7 +80,7 @@ RS 817.02
 
 817.022.106
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 g.
 
@@ -110,7 +110,7 @@ Art. 3
 1 Seuls les champignons énumérés à l’annexe 1 sont admis comme champignons
 
 comestibles.
-2 et 3 ...3
+2 et 3 …3
 
 Section 3
 
@@ -134,39 +134,41 @@ longtemps ou sont endommagés;
 b.4 lorsqu’ils sont moisis, ou piqués par des insectes ou des vers;
 c.
 
-lorsque les endroits piqués ne peuvent pas être coupés et enlevés.
-
-3 Les champignons frais destinés à la remise au consommateur peuvent être nettoyés
-
-par un procédé mécanique, mais uniquement à sec et en surface.
-
 2
 3
 4
 
 2
 
-Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
-Abrogés par le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
-Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
+lorsque les endroits piqués ne peuvent pas être coupés et enlevés.
 
-Champignons comestibles et levure
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le
+1er avril 2008 (RO 2008 995).
+Abrogés par le ch. I de l’O du DFI du 7 mars 2008, avec effet au 1er avril 2008
+(RO 2008 995).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le
+1er avril 2008 (RO 2008 995).
+
+Champignons comestibles et levure. O du DFI
 
 817.022.106
 
-4 Pour le transport et pour la remise au consommateur, les champignons frais doivent
-être disposés dans des contenants perméables à l’air.5
+3 Les champignons frais destinés à la remise au consommateur peuvent être nettoyés
 
+par un procédé mécanique, mais uniquement à sec et en surface.
+4 Pour le transport et pour la remise au consommateur, les champignons frais doivent
+
+être disposés dans des contenants perméables à l’air.5
 Art. 56
 Art. 6
 
 Champignons séchés
 
-1 et 2 ...7
+1 et 2 …7
 3 Les champignons séchés doivent rester macroscopiquement reconnaissables.8
 4 La part en fragments de champignons passant à travers un tamis à mailles de
 
-5 (±0,25) mm (débris de champignons) ne peut dépasser 6 % masse.
+5 (0,25) mm (débris de champignons) ne peut dépasser 6 % masse.
 5 La teneur en eau des champignons séchés ne peut excéder les valeurs suivantes:
 
 a.
@@ -180,9 +182,10 @@ champignons séchés à l’air: 12 % masse;
 c.
 
 champignons Shiitake séchés: 13 % masse.
-Poudres de champignons et granulés de champignons
 
 Art. 79
+
+Poudres de champignons et granulés de champignons
 
 La teneur en eau des poudres de champignons ne peut dépasser 9 % masse; celle des
 granulés de champignons ne peut dépasser 13 % masse.
@@ -192,6 +195,14 @@ Champignons en conserve
 
 Sont exclusivement admis pour le blanchiment des champignons destinés à être mis
 en conserve:
+
+5
+6
+7
+8
+9
+10
+
 a.
 
 le sel comestible;
@@ -201,6 +212,25 @@ b.
 les additifs admis conformément à l’ordonnance du 23 novembre 2005 sur
 les additifs10.
 
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le
+1er avril 2008 (RO 2008 995).
+Abrogé par le ch. I de l’O du DFI du 7 mars 2008, avec effet au 1er avril 2008
+(RO 2008 995).
+Abrogés par le ch. I de l’O du DFI du 7 mars , avec effet au 1er avril 2008
+(RO 2008 995).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le
+1er avril 2008 (RO 2008 995).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le
+1er avril 2008 (RO 2008 995).
+[RO 2005 6191. RO 2007 2977 art. 7]. Voir actuellement l’O du 22 juin 2007
+(RS 817.022.31).
+
+3
+
+817.022.106
+
+Denrées alimentaires et objets usuels
+
 Art. 9 et 1011
 Art. 11
 
@@ -209,32 +239,6 @@ Jus de truffes
 1 Le «jus de truffes» est le liquide extrait lors de la première stérilisation de truffes
 
 entières ou en morceaux des espèces Tuber visées à l’annexe 1.12
-
-5
-6
-7
-8
-9
-10
-11
-12
-
-Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
-Abrogé par le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
-Abrogés par le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
-Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
-Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
-[RO 2005 6191. RO 2007 2977 art. 7]. Voir actuellement l'O du 22 juin 2007
-(RS 817.022.31).
-Abrogés par le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
-Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
-
-3
-
-817.022.106
-
-Denrées alimentaires et divers objets usuels
-
 2 L’adjonction de sel comestible (au maximum 5 % masse), d’épices ou d’eau-de-vie
 
 est admise.
@@ -249,13 +253,13 @@ par adjonction de sel comestible.
 2 Les concentrés de champignons sont des extraits de champignons comestibles
 rendus conservables par concentration jusqu’à obtention d’un liquide visqueux, avec
 adjonction éventuelle de sel comestible.
-3 à 6 ...13
+3 à 6 …13
 
 Art. 13
 
 Mets pré-cuisinés contenant des champignons
 
-1 ...14
+1 …14
 2 La préparation des champignons comestibles destinés à entrer dans la composition
 
 d’un met pré-cuisiné doit satisfaire, par analogie, aux exigences des art. 2, al. 4, et 4
@@ -265,6 +269,15 @@ Art. 14
 Champignons préemballés
 
 Les champignons préemballés destinés à être remis au consommateur doivent satisfaire aux exigences suivantes:
+
+11
+12
+13
+14
+15
+
+4
+
 a.
 
 dans les emballages de champignons frais ou surgelés et dans les conserves
@@ -276,7 +289,22 @@ b.
 les emballages de champignons frais, surgelés, séchés ou en conserve ne
 contenant que des chapeaux entiers sont admis;
 
+Abrogés par le ch. I de l’O du DFI du 7 mars 2008, avec effet au 1er avril 2008
+(RO 2008 995).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le
+1er avril 2008 (RO 2008 995).
+Abrogés par le ch. I de l’O du DFI du 7 mars 2008, avec effet au 1er avril 2008
+(RO 2008 995).
+Abrogé par le ch. I de l’O du DFI du 7 mars 2008, avec effet au 1er avril 2008
+(RO 2008 995).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le
+1er avril 2008 (RO 2008 995).
+
+Champignons comestibles et levure. O du DFI
+
 c.
+
+817.022.106
 
 les emballages ne contenant que des pieds de champignons ne peuvent être
 remis au consommateur.
@@ -288,18 +316,6 @@ Tolérances
 Les champignons comestibles commercialisés à titre professionnel doivent respecter
 les tolérances fixées à l’annexe 2.
 
-13
-14
-15
-
-4
-
-Abrogés par le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
-Abrogé par le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
-Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
-
-Champignons comestibles et levure
-
 Section 4
 
 Etiquetage
@@ -308,38 +324,60 @@ Art. 16
 
 Dénomination spécifique
 
-817.022.106
-
 1 Les récipients et les emballages contenant des champignons comestibles doivent
 
 porter le nom de l’espèce. Si une telle désignation n’existe pas dans une langue
 officielle ou qu’elle n’est pas claire, on indiquera la dénomination latine.
 1bis Les espèces Boletus aereus, Boletus aestivalis (Boletus reticulatus), Boletus
-edulis, Boletus mamorensis et Boletus pinophilus peuvent porte la dénomination
-«cèpe». Si une de ces espèces est indiquée comme dénomination spécifique, seule
-cette espèce peut être remise au consommateur.16
-2 ...17
+edulis, Boletus mamorensis et Boletus pinophilus peuvent porter la dénomination
+«cèpe» ou «bolet».16 Si une de ces espèces est indiquée comme dénomination spécifique, seule cette espèce peut être remise au consommateur.17
+2 …18
 3 La dénomination spécifique des champignons préemballés en chapeaux entiers est
 
 «Chapeau de X» (X = nom de l’espèce).
-4 ...18
+4 …19
 5 La dénomination spécifique des extraits de champignons et des concentrés de
 
-champignons est «Extrait de X» ou «Concentré de X» (X = nom de l’espèce).19
+champignons est «Extrait de X» ou «Concentré de X» (X = nom de l’espèce).20
 Art. 17
 
 Indications complémentaires
 
 1 Les indications requises à l’art. 2 de l’ordonnance du DFI du 23 novembre 2005
 
-sur l’étiquetage et la publicité des denrées alimentaires20 doivent être complétées par
+sur l’étiquetage et la publicité des denrées alimentaires21 doivent être complétées par
 les informations suivantes:
 a.
+
+16
+17
+18
+19
+20
+21
 
 dans le cas des produits à base de champignons séchés: une mention telle
 que «fabriqué à partir de champignons séchés»;
 
-b.21 dans le cas des champignons comestibles cultivés frais: la mention «champignon de culture» ou «champignon cultivé».
+Nouvelle teneur selon le ch. I de l’O du DFI du 25 oct. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 4847).
+Introduit par le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le 1er avril 2008
+(RO 2008 995).
+Abrogé par le ch. I de l’O du DFI du 7 mars 2008, avec effet au 1er avril 2008
+(RO 2008 995).
+Abrogé par le ch. I de l’O du DFI du 7 mars 2008, avec effet au 1er avril 2008
+(RO 2008 995).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le
+1er avril 2008 (RO 2008 995).
+RS 817.022.21
+
+5
+
+817.022.106
+
+Denrées alimentaires et objets usuels
+
+b.22 dans le cas des champignons comestibles cultivés frais: la mention «champignon de culture» ou «champignon cultivé».
 2 Les denrées alimentaires contenant des truffes doivent être étiquetées comme suit:
 
 a.
@@ -356,29 +394,7 @@ b.
 
 rapport au produit fini ne peuvent porter d’indication suggérant la présence de
 truffes.
-4 ...22
-
-16
-17
-18
-19
-20
-21
-22
-
-Introduit par le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
-Abrogé par le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
-Abrogé par le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
-Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
-RS 817.022.21
-Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
-Abrogé par le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
-
-5
-
-817.022.106
-
-Denrées alimentaires et divers objets usuels
+4 …23
 
 Chapitre 3
 
@@ -416,6 +432,21 @@ auxiliaire de filtrage et 0,3 % masse de l’huile comestible utilisée pour sa 
 
 masse, celle de la levure de boulangerie sèche instantanée d’au moins 93 % masse.
 3 La teneur en eau de la levure de boulangerie liquide ne peut dépasser 80 % masse.
+
+22
+23
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le
+1er avril 2008 (RO 2008 995).
+Abrogé par le ch. I de l’O du DFI du 7 mars 2008, avec effet au 1er avril 2008
+(RO 2008 995).
+
+Champignons comestibles et levure. O du DFI
+
+817.022.106
+
 4 L’extrait de levure remis comme tel au consommateur ne peut contenir plus de
 
 25 % masse d’eau, ni plus de 15 % masse de sel comestible. Sa teneur en azote
@@ -426,13 +457,8 @@ Chapitre 4
 Modification des annexes
 
 Art. 20
-L’Office fédéral de la santé publique adapte régulièrement les annexes de la présente
-ordonnance selon l’évolution des connaissances scientifiques et techniques et des
-législations des principaux partenaires commerciaux de la Suisse.
-
-6
-
-Champignons comestibles et levure
+L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires24 adapte régulièrement les annexes de la présente ordonnance selon l’évolution des connaissances
+scientifiques et techniques et des législations des principaux partenaires commerciaux de la Suisse.
 
 Chapitre 5
 
@@ -442,24 +468,25 @@ Art. 21
 
 Abrogation du droit en vigueur
 
-817.022.106
-
-L’ordonnance du 26 juin 1995 sur les champignons23 est abrogée.
+L’ordonnance du 26 juin 1995 sur les champignons25 est abrogée.
 Art. 22
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-Disposition transitoire de la modification du 7 mars 200824
+Disposition transitoire de la modification du 7 mars 200826
 Les denrées alimentaires concernées par la modification de la présente ordonnance
 peuvent encore être importées, fabriquées et déclarées selon l’ancien droit jusqu’au
 31 mars 2009. Elles peuvent être remises aux consommateurs jusqu’à épuisement
 des stocks.
 
-23
 24
+25
+26
 
+La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 [RO 1995 3337, 1997 1483, 2002 781, 2004 1099]
 RO 2008 995
 
@@ -467,9 +494,9 @@ RO 2008 995
 
 817.022.106
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
-Annexe 125
+Annexe 127
 (art. 3 et 11, al. 1)
 
 Liste des champignons admis comme champignons comestibles
@@ -536,10 +563,7 @@ Albatrellus ovinus
 Scutiger ovinus
 (Schaeff.) Murill
 
-Amanita
-Amanita caesarea (Scop.)
-Pers.
-25
+27
 
 8
 
@@ -562,21 +586,17 @@ spores, Agaric boule de
 neige
 Agrocybe
 Agrocybe du peuplier
+Polypore
+Polypore des brebis
+
+Nouvelle teneur selon le ch. II de l’O du DFI du 7 mars 2008, en vigueur depuis le
+1er avril 2008 (RO 2008 995).
 
 A
 
-Polypore
-Polypore des brebis
-Amanite
-Amanite des Césars
-
-Nouvelle teneur selon le ch. II de l'O du DFI du 7 mars 2008 (RO 2008 995).
-
-C
-
 817.022.106
 
-Champignons comestibles et levure
+Champignons comestibles et levure. O du DFI
 
 Nom latin
 
@@ -586,10 +606,13 @@ Nom français
 
 Remarques
 
+Amanita
+Amanita caesarea (Scop.)
+Pers.
 Amanita rubescens Pers.
 
-Amanite vineuse
-(Golmotte)
+Amanite
+Amanite des Césars
 
 Armillaria
 Armillaria mellea (Vahl)
@@ -611,6 +634,9 @@ Auricularia auricula-judae
 (Fr.) Quél.
 Auricularia polytricha
 (Mont.) Sacc.
+
+Amanite vineuse
+(Golmotte)
 
 Hirneola auriculajudae (L.) Berk.
 
@@ -640,8 +666,8 @@ Cantharellus tubaeformis
 Chroogomphus
 Chroogomphus helveticus
 (Singer) M.M. Moser
-Chroogomphus rutilus
-(Schaeff.) O. K. Mill.
+
+Oreille de bois poilue
 
 A
 
@@ -663,7 +689,7 @@ Calvatia
 Calvatia utriformis (Bull.)
 Jaap
 
-Oreille de bois poilue
+C
 
 Bolet à pied rouge
 Cèpe de Mamora
@@ -692,7 +718,6 @@ Chanterelle grise
 Chanterelle en tube
 Gomphide
 Gomphide helvétique
-Gomphide rutilant
 
 9
 
@@ -700,11 +725,18 @@ Gomphide rutilant
 
 Nom latin
 
-Denrées alimentaires et divers objets usuels
+Chroogomphus rutilus
+(Schaeff.) O. K. Mill.
+
+Denrées alimentaires et objets usuels
 
 Synonyme nom latin
 
 Nom français
+
+Remarques
+
+Gomphide rutilant
 
 Clitocybe
 Clitocybe geotropa (Bull.)
@@ -718,8 +750,6 @@ Clitopilus prunulus (Scop.)
 P. Kumm.
 
 Meunier
-
-Remarques
 
 Coprinus
 Coprinus comatus (forma
@@ -813,7 +843,7 @@ Hygrophore de mars
 
 817.022.106
 
-Champignons comestibles et levure
+Champignons comestibles et levure. O du DFI
 
 Nom latin
 
@@ -941,7 +971,7 @@ Lepista nuda (Bull.) Cooke
 Lepista saeva (Fr.)
 P.D. Orton
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 Synonyme nom latin
 
@@ -984,8 +1014,7 @@ Lyophyllum aggregatum (Schaeff.) Kühner
 A
 
 Hypsizygus ulmarium
-(Bull.) Redhead,
-Hypsizygus tessulatus
+(Bull.) Redhead, Hypsizygus tessulatus
 
 Lyophylle
 Lyophylle aggrégé,
@@ -999,8 +1028,8 @@ A
 Lépiote
 Lépiote élevée,
 Coulemelle
-Macrolepiota rachodes
 Lépiote déguenillée
+Macrolepiota rachodes
 Chlorophyllum
 rhacodes (Vittad.)
 Vellinga
@@ -1061,7 +1090,7 @@ B
 
 817.022.106
 
-Champignons comestibles et levure
+Champignons comestibles et levure. O du DFI
 
 Nom latin
 
@@ -1192,7 +1221,7 @@ Tricholoma matsutake
 Tricholoma portentosum
 (Fr.) Quél.
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 Synonyme nom latin
 
@@ -1282,9 +1311,9 @@ B
 
 817.022.106
 
-Champignons comestibles et levure
+Champignons comestibles et levure. O du DFI
 
-Annexe 226
+Annexe 228
 (art. 15)
 
 Défauts de qualité tolérés dans les champignons
@@ -1369,7 +1398,7 @@ séchés
 2
 2
 
-d)
+0,5
 
 2
 
@@ -1403,7 +1432,7 @@ y compris pâtes de champignons
 – sauvages
 0,2
 
-0,5
+d)
 
 a)
 b)
@@ -1415,9 +1444,10 @@ y compris le compost adhérent
 espèces du genre Boletus
 jusqu’à concurrence de 15 % de la totalité des défauts
 
-26
+28
 
-Nouvelle teneur selon le ch. II de l'O du DFI du 7 mars 2008 (RO 2008 995).
+Nouvelle teneur selon le ch. II de l’O du DFI du 7 mars 2008, en vigueur depuis le
+1er avril 2008 (RO 2008 995).
 
 15
 
@@ -1425,4 +1455,4 @@ Nouvelle teneur selon le ch. II de l'O du DFI du 7 mars 2008 (RO 2008 995).
 
 16
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
