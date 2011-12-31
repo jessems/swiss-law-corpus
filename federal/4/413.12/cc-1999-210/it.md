@@ -4,8 +4,8 @@ sr: "413.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/210"
 title: "Ordinanza del 7 dicembre 1998 sull'esame svizzero di maturità"
 lang: "it"
-version: "2011-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/210/20111101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-210-20111101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/210/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-210-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sull’esame svizzero di maturità
 
 413.12
 
-del 7 dicembre 1998 (Stato 1° novembre 2011)
+del 7 dicembre 1998 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 39 capoverso 2 della legge federale del 4 ottobre 19911
@@ -73,14 +73,17 @@ Scuole medie
 
 Capitolo 2: Disposizioni speciali
 Sezione 1: Sessioni d’esame, iscrizione e condizioni d’ammissione
-Art. 3
+Art. 36
 
 Sessioni d’esame
 
-Le sessioni d’esame si svolgono ogni anno in primavera e in autunno nella Svizzera
-tedesca e nella Svizzera francese, in estate e in inverno nella Svizzera italiana. Le sedi
-e le date sono pubblicate nel Foglio federale.
-Art. 4
+1 Le sessioni d’esame si svolgono due volte all’anno nella Svizzera tedesca, francese e
+
+italiana.
+2 Le sedi e le date, nonché i termini d’iscrizione sono pubblicati sul sito Internet della
+
+Segreteria di Stato7.
+Art. 48
 
 Iscrizione
 
@@ -97,30 +100,16 @@ modulo con le generalità del candidato;
 
 c.
 
-ultima pagella rilasciata da una scuola di maturità, se gli attestati di maturità
-conferiti da quest’ultima sono riconosciuti in virtù dell’ORM6;
+modulo che informa sui campi speciali di studio;
 
 d.
 
-attestato comprovante le note ottenute dal candidato in esami anteriormente
-sostenuti davanti alla Commissione;
+lavoro di maturità di cui all’articolo 15.
 
-e.
-
-modulo che informa sui campi speciali di studio;
-
-f.
-
-lavoro di maturità di cui nell’articolo 15;
-
-g.
-
-...7
-
-2 Per le indicazioni secondo il capoverso 1 lettere a, b, d ed e devono essere utilizzati i
+2 Per le indicazioni secondo il capoverso 1 lettere a, b e c devono essere utilizzati i
 
 moduli della Segreteria di Stato.
-Art. 58
+Art. 59
 
 Ammissione
 
@@ -138,22 +127,27 @@ giovane può essere ammesso con l’autorizzazione della Segreteria di Stato.
 6
 7
 8
+9
 
 2
 
-RS 413.11
-Abrogata dal n. I dell’O del 13 feb. 2002 (RU 2002 363).
-Nuovo testo giusta il n. I dell’O del 13 feb. 2002, in vigore dal 1° gen. 2003 (RU 2002 363).
+Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° gen. 2012
+(RU 2009 1749).
+www.sbf.admin.ch Temi>Educazione generale>Maturità
+Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° gen. 2012
+(RU 2009 1749).
+Nuovo testo giusta il n. I dell’O del 13 feb. 2002, in vigore dal 1° gen. 2003
+(RU 2002 363).
 
 Esame svizzero di maturità
 
-Art. 79
+Art. 710
 
 413.12
 
 Tasse d’iscrizione e d’esame
 
-Le tasse d’iscrizione e d’esame sono regolate dall’ordinanza del 3 novembre 201010
+Le tasse d’iscrizione e d’esame sono regolate dall’ordinanza del 3 novembre 201011
 sulle tasse e le indennità per l’esame svizzero di maturità e gli esami complementari.
 
 Sezione 2: Esame e attestato di maturità
@@ -164,11 +158,11 @@ Scopo dell’esame
 1 L’esame deve permettere di accertare se il candidato possiede la maturità necessaria
 
 agli studi universitari.
-2 La maturità necessaria agli studi universitari presuppone:
+2 La maturità necessaria agli studi universitari secondo il capoverso 1 presuppone:
 
 a.
 
-solide conoscenze fondamentali del livello secondario II;
+solide conoscenze fondamentali del livello secondario II secondo l’articolo 9;
 
 b.
 
@@ -179,8 +173,7 @@ lingua è il vettore;
 
 c.
 
-apertura intellettuale, una capacità di giudizio indipendente, intelligenza
-pronunciata, sensibilità etica ed estetica;
+apertura intellettuale, una capacità di giudizio indipendente, nonché sensibilità etica ed estetica;
 
 d.
 
@@ -194,8 +187,7 @@ dimensioni svizzere e internazionali, attuali e storiche;
 
 f.
 
-la capacità di dialogare e un atteggiamento critico e aperto nei confronti della
-comunicazione e dell’informazione.
+la capacità di dialogare, in particolare la capacità di argomentare e di difendere le proprie opinioni.12
 
 Art. 9
 
@@ -210,13 +202,29 @@ Art. 10
 
 Direttive
 
-1 La Commissione emana, a complemento della presente ordinanza, direttive per gli
+1 La Commissione emana direttive per gli esami nella Svizzera tedesca, francese e
 
-esami nella Svizzera tedesca, francese e italiana. Esse contengono:
-
-9
-
+italiana. Esse contengono:13
 10
+
+11
+12
+13
+
+Nuovo testo giusta l'art. 11 cpv. 2 n. 1 dell'O del 3 nov. 2010 sulle tasse e le indennità
+per l’esame svizzero di maturità e gli esami complementari, in vigore dal 1° nov. 2011
+(RU 2010 5787).
+RS 172.044.13
+Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° gen. 2012
+(RU 2009 1749).
+Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° gen. 2012
+(RU 2009 1749).
+
+3
+
+413.12
+
+Scuole medie
 
 a.
 
@@ -229,16 +237,6 @@ gli obiettivi e i programmi delle singole materie;
 c.
 
 le procedure d’esame e i criteri di valutazione;
-Nuovo testo giusta l'art. 11 cpv. 2 n. 1 dell'O del 3 nov. 2010 sulle tasse e le indennità
-per l’esame svizzero di maturità e gli esami complementari, in vigore dal 1° nov. 2011
-(RU 2010 5787).
-RS 172.044.13
-
-3
-
-413.12
-
-Scuole medie
 
 d.
 
@@ -248,17 +246,18 @@ e.
 
 la lista delle opere letterarie da scegliere;
 
-f.
-
-la lista degli strumenti di lavoro e delle opere autorizzati agli esami.
-
+f.14 la lista degli strumenti di lavoro autorizzati agli esami;
+g.15 le possibili sequenze degli esami, sia per l’esame completo che per gli esami
+parziali (art. 20), in caso di ripetizione.
 2 Le direttive sottostanno all’approvazione del Dipartimento federale dell’interno.
 
 Art. 11
 
-Direzione degli esami
+Presidenza degli esami16
 
-1 Gli esami sono diretti da un membro della Commissione (presidente della sessione).
+1 Gli esami sono presieduti da un membro della Commissione (presidente della
+
+sessione).17
 2 Il presidente della sessione rappresenta la Commissione nella procedura d’esame e
 
 prende tutte le disposizioni necessarie allo svolgimento degli esami, a meno che non
@@ -277,28 +276,58 @@ Esaminatori ed esperti
 1 Gli esaminatori correggono gli elaborati scritti di esame. Preparano, conducono e
 
 valutano gli esami orali.
-2 Gli esperti assistono agli esami orali delle diverse materie e prendono conoscenza
+2 Gli esperti prendono visione delle prestazioni scritte del secondo esame parziale (art.
 
-delle prestazioni scritte. Procedono a una valutazione globale dei candidati in base ai
-risultati degli esami orali e scritti.
+20) e assistono agli esami orali delle diverse materie. Partecipano alla valutazione
+delle prestazioni dei candidati.18
 Art. 13
 
 Accesso all’esame
 
 L’accesso di terzi agli esami è subordinato all’autorizzazione della direzione della
 sessione.
+14
+15
+16
+17
+18
+
+4
+
+Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° gen. 2012
+(RU 2009 1749).
+Introdotta dal n. I dell’O del 22 apr. 2009, in vigore dal 1° gen. 2012 (RU 2009 1749).
+Nuovo testo giusta il n. I dell’O del 9 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6125).
+Nuovo testo giusta il n. I dell’O del 9 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6125).
+Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° gen. 2012
+(RU 2009 1749).
+
+Esame svizzero di maturità
+
 Art. 14
+
+413.12
 
 Materie e combinazione delle materie
 
-1 Conformemente all’articolo 9 capoverso 1 ORM11, l’esame comprende nove mate-
+1 Conformemente all’articolo 9 capoverso 1 ORM 19 , l’esame comprende dodici
 
-rie, ossia sette materie fondamentali, un’opzione specifica e un’opzione complementare.
-2 Le sette materie fondamentali sono:
+materie, ossia:
+a.
 
-11
+dieci materie fondamentali;
 
-4
+b.
+
+un’opzione specifica;
+
+c.
+
+un’opzione complementare.20
+
+2 Le dieci materie fondamentali sono:
 
 a.
 
@@ -314,26 +343,31 @@ una terza lingua (italiano, francese, tedesco, inglese, latino o greco);
 
 d.
 
-la matematica;
-
-RS 413.11
-
-Esame svizzero di maturità
-
-413.12
+matematica;
 
 e.
 
-le scienze sperimentali (biologia, chimica e fisica);
+biologia;
 
 f.
 
-le scienze umane e sociali (storia, geografia, introduzione all’economia e al
-diritto);
+chimica;
 
 g.
 
-le arti visive o la musica.
+fisica;
+
+h.
+
+storia;
+
+i.
+
+geografia;
+
+j.
+
+arti visive o musica.21
 
 3 L’opzione specifica è scelta tra le materie o gruppi di materie seguenti:
 
@@ -372,6 +406,10 @@ musica.
 
 4 L’opzione complementare è scelta tra le materie seguenti:
 
+19
+20
+21
+
 a.
 
 fisica;
@@ -383,6 +421,17 @@ chimica;
 c.
 
 biologia;
+RS 413.11
+Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° gen. 2012
+(RU 2009 1749).
+Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° gen. 2012
+(RU 2009 1749).
+
+5
+
+413.12
+
+Scuole medie
 
 d.
 
@@ -418,26 +467,37 @@ musica;
 
 l.
 
-sport.
+sport;
 
-5 Una lingua scelta come materia fondamentale non può essere scelta contempora-
+m. informatica.22
+5 Le combinazioni di materie devono rispettare le regole seguenti:
 
-neamente come opzione specifica. È pure escluso che la stessa materia sia scelta come
-opzione specifica e opzione complementare. La scelta delle arti visive o della musica
-come opzione specifica esclude quella della musica, delle arti visive o dello sport
-come opzione complementare; una stessa materia non può inoltre essere scelta come
-opzione complementare se già è stata scelta come materia fondamentale.12
+a.
 
-12
+la stessa lingua non può essere scelta contemporaneamente come materia
+fondamentale e come opzione specifica;
 
-Nuovo testo del per. 3 giusta il n. I dell’O dell’8 mar. 1999, in vigore dal 1° gen. 2003
-(RU 2000 1424).
+b.
 
-5
+la stessa materia non può essere scelta contemporaneamente come opzione
+specifica e come opzione complementare; lo stesso vale per le opzioni specifiche che raggruppano diverse materie:
+1. «fisica» o «applicazioni della matematica» non possono essere scelte
+come opzioni complementari se «fisica e applicazioni della matematica»
+è stata scelta come opzione specifica,
+2. «biologia» o «chimica» non possono essere scelte come opzioni complementari se «biologia e chimica» è stata scelta come opzione specifica,
+3. «filosofia» o «pedagogia/psicologia» non possono essere scelte come
+opzioni complementari se «filosofia/pedagogia/psicologia» è stata scelta
+come opzione specifica;
 
-413.12
+c.
 
-Scuole medie
+«arti visive», «musica» o «sport» non possono essere scelte come opzioni
+complementari se «arti visive» o «musica» sono state scelte come opzioni
+specifiche;
+
+d.
+
+una delle due materie «arti visive» o «musica» non può essere scelta contemporaneamente come materia fondamentale e come opzione complementare.23
 
 6 In una materia fondamentale l’esame si svolge a un livello di competenza superiore.
 
@@ -445,14 +505,31 @@ Il candidato sceglie a tal fine una materia del gruppo seconda lingua nazionale,
 lingua e matematica.
 7 Il candidato sceglie la combinazione delle materie rispettando le condizioni summenzionate e tenendo conto delle materie ammesse nelle direttive.
 
+22
+23
+
+6
+
+Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° gen. 2012
+(RU 2009 1749).
+Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° gen. 2012
+(RU 2009 1749).
+
+Esame svizzero di maturità
+
 Art. 15
+
+413.12
 
 Lavoro scritto di maturità
 
 1 Prima di iscriversi all’esame, il candidato redige personalmente un lavoro autonomo
 
 di una certa importanza.
-2 Questo lavoro è valutato nel quadro dell’esame.
+2 Questo lavoro è valutato nel quadro dell’esame dall’esaminatore e dall’esperto. La
+
+nota attribuita è presa in considerazione nel totale dei punti (art. 21) e nei criteri per il
+superamento dell’esame (art. 22).24
 3 Gli obiettivi, i criteri e le procedure di valutazione sono precisati nelle direttive.
 
 Art. 16
@@ -465,26 +542,29 @@ d’esame siano considerati, assieme, prima lingua.
 2 Entrambe le materie sono oggetto di un esame scritto e di un esame orale e deter-
 
 minano in parti uguali la nota nella prima lingua.
-Art. 1713
+Art. 1725
 
 Maturità bilingue
 
 1 Il candidato può conseguire un attestato con la menzione «maturità bilingue» se
 
 presenta tre materie d’esame in una seconda lingua.
-2 Come materie possono essere scelte:
+2 Le tre materie sono:
 
 a.
 
-storia, geografia, introduzione all’economia e al diritto, biologia, chimica e
-fisica tra le materie fondamentali;
+la materia fondamentale storia;
 
 b.
 
-storia, geografia, economia e diritto, biologia, chimica, fisica, filosofia e
-pedagogia/psicologia tra le opzioni complementari.
+la materia fondamentale geografia;
 
-3 Almeno una materia deve appartenere all’ambito delle scienze umane e sociali.
+c.
+
+a scelta del candidato, una delle opzioni complementari biologia, filosofia o
+economia e diritto.26
+
+3 ...27
 4 La seconda lingua può essere scelta tra le lingue nazionali tedesco, francese e ita-
 
 liano. La Segreteria di Stato può autorizzare la scelta dell’inglese.
@@ -498,34 +578,42 @@ nelle direttive le materie che possono essere scelte e la procedura
 
 d’esame.
 
-13
+24
+25
+26
+27
 
-6
+Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° gen. 2012
+(RU 2009 1749).
+Nuovo testo giusta il n. I dell’O del 13 feb. 2002, in vigore dal 1° gen. 2003
+(RU 2002 363).
+Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° gen. 2012
+(RU 2009 1749).
+Abrogato dal n. I dell’O del 22 apr. 2009, con effetto dal 1° gen. 2012 (RU 2009 1749).
 
-Nuovo testo giusta il n. I dell’O del 13 feb. 2002, in vigore dal 1° gen. 2003 (RU 2002 363).
-
-Esame svizzero di maturità
-
-Art. 18
+7
 
 413.12
+
+Scuole medie
+
+Art. 18
 
 Genere di esami
 
 1 Gli esami nelle materie fondamentali prima lingua, seconda lingua nazionale, terza
 
 lingua e matematica e nell’opzione specifica sono scritti e orali.
-2 Gli esami nelle materie fondamentali scienze sperimentali nonché scienze umane e
+2 Gli esami nelle materie fondamentali biologia, chimica, fisica, storia e geografia
 
-sociali sono scritti.
+sono scritti.28
 3 Nell’opzione complementare l’esame è orale.
 4 Nella materia arti visive gli esami sono scritti e pratici. Se tale materia è opzione
 
 specifica, vi è anche un esame orale. Gli esami di musica comprendono un’interpretazione strumentale o vocale e una prova orale. Se tale materia è opzione specifica,
 vi è anche un esame scritto.
-5 Le materie raggruppate e valutate con un’unica nota sull’attestato sono esaminate
+5 ...29
 
-congiuntamente.
 Art. 19
 
 Durata, procedura e criteri di valutazione, strumenti di lavoro
@@ -545,30 +633,58 @@ completo) o ripartito in due sessioni (esame parziale).
 
 a.
 
-scienze naturali;
+biologia;
 
 b.
 
-scienze umane e sociali;
+chimica;
 
 c.
 
-arti figurative o musica.14
+fisica;
+
+d.
+
+storia;
+
+e.
+
+geografia;
+
+f.
+
+arti visive o musica.30
 
 4 Il secondo esame parziale verte:
 
-14
-15
-
 a.
+
+28
+29
+30
+
+8
 
 sulle materie fondamentali:
 1. prima lingua,
 2. seconda lingua nazionale,
-3. terza lingua,
-4. matematica;
 
+Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° gen. 2012
+(RU 2009 1749).
+Abrogato dal n. I dell’O del 22 apr. 2009, con effetto dal 1° gen. 2012 (RU 2009 1749).
+Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° gen. 2012
+(RU 2009 1749).
+
+Esame svizzero di maturità
+
+3.
+4.
 b.
+
+413.12
+
+terza lingua,
+matematica;
 
 sull’opzione specifica;
 
@@ -578,51 +694,80 @@ sull’opzione complementare e
 
 d.
 
-sulla presentazione del lavoro di maturità.15
+sulla presentazione del lavoro di maturità.31
 
-Nuovo testo giusta il n. I dell’O del 13 feb. 2002, in vigore dal 1° gen. 2003 (RU 2002 363).
-Nuovo testo giusta il n. I dell’O del 13 feb. 2002, in vigore dal 1° gen. 2003 (RU 2002 363).
+5 Nelle direttive (art. 10 cpv. 1 lett. g) è regolamentata la sequenza degli esami in caso
 
-7
-
-413.12
+di ripetizione dell’esame completo o di un esame parziale.32
 Art. 21
-
-Scuole medie
 
 Note, loro ponderazione e totale dei punti
 
-1 Le prestazioni in ognuna delle nove materie sono espresse in punti e mezzi punti. La
+1 Le prestazioni in ognuna delle dodici materie e nel lavoro di maturità sono espresse
 
-nota migliore è 6, la peggiore 1; le note al di sotto di 4 indicano prestazioni
-insufficienti.
+in punti e mezzi punti. La nota migliore è 6, la peggiore 1; le note inferiori a 4
+indicano prestazioni insufficienti.33
 2 Ogni nota degli esami orali è attribuita congiuntamente dall’esperto e dall’esami-
 
 natore. Nelle discipline sottoposte a parecchi tipi di esami, la nota finale è la media,
 arrotondata se necessario.
-3 Il totale dei punti è dato dalla somma ponderata delle note nelle nove materie. Le
+3 l totale dei punti è dato dalla somma ponderata delle note nelle dodici materie e nel
 
-note nelle materie seconda lingua nazionale, terza lingua, matematica, arti visive,
-musica e nell’opzione complementare contano il doppio. Le note nelle materie prima
-lingua, scienze sperimentali, scienze umane e sociali, nell’opzione specifica e nella
-materia fondamentale implicante un livello di competenza superiore contano il triplo.
+lavoro di maturità. Per la ponderazione sono applicati i coefficienti seguenti:
+a.
+
+alle note nelle materie fondamentali biologia, chimica, fisica, storia, geografia, arti visive o musica, nell’opzione complementare e nel lavoro di maturità:
+coefficiente 1;
+
+b.
+
+alle note nella prima lingua e nell’opzione specifica: coefficiente 3;
+
+c.
+
+alle note nella materia fondamentale scelta dal gruppo di cui all’articolo 14
+capoverso 6 per l’esame a un livello di competenza superiore: coefficiente 3,
+alle note nelle altre due materie di questo gruppo: coefficiente 2.34
+
 Art. 22
 
 Superamento dell’esame
 
-1 L’esame è superato se il candidato;
+1 L’esame è superato se il candidato:
 
 a.
 
-ha ottenuto un totale di almeno 115 punti, o
+ha ottenuto un totale di almeno 105 punti; o
 
 b.
 
-ha ottenuto tra 92 e 114,5 punti, non ha note insufficienti in più di tre materie
-e la somma degli scarti di punto in rapporto a 4 in queste discipline è inferiore
-o uguale a 7.
+ha ottenuto tra 84 e 104,5 punti, non ha note insufficienti in più di quattro
+materie e la somma degli scarti di punto in rapporto a 4 in queste discipline è
+inferiore o uguale a 7.35
 
 2 L’esame non è superato se il candidato:
+
+31
+32
+33
+34
+35
+
+Nuovo testo giusta il n. I dell’O del 13 feb. 2002, in vigore dal 1° gen. 2003
+(RU 2002 363).
+Introdotto dal n. I dell’O del 22 apr. 2009, in vigore dal 1° gen. 2012 (RU 2009 1749).
+Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° gen. 2012
+(RU 2009 1749).
+Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° gen. 2012
+(RU 2009 1749).
+Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° gen. 2012
+(RU 2009 1749).
+
+9
+
+413.12
+
+Scuole medie
 
 a.
 
@@ -641,28 +786,28 @@ d.
 
 senza autorizzazione, non continua entro un anno gli esami incominciati.
 
-Art. 23
+Art. 2336
 
 Sanzioni
 
-1 Il candidato che porta seco o impiega strumenti di lavoro non autorizzati o si com-
+1 Nei casi di cui all’articolo 22 capoverso 2 lettera c, il candidato è immediatamente
 
-porta in altro modo sleale è immediatamente escluso dalla sessione. L’esclusione gli è
-notificata dal presidente della sessione. In questo caso, l’esame è considerato non
-superato.
-2 Nei casi particolarmente gravi, la Commissione può pronunciare l’esclusione per un
+escluso dalla sessione d’esame.
+2 Nei casi di cui all’articolo 22 capoverso 2 lettere b e c, l’esame è considerato non
+
+superato e tutte le note ottenute durante la sessione sono annullate.
+3 In caso di plagio del lavoro di maturità sono applicate le stesse sanzioni, eventual-
+
+mente anche retroattivamente, dopo la conclusione della sessione d’esame.
+4 Nei casi particolarmente gravi di cui all’articolo 22 capoverso 2 lettera c, inclusi i
+
+casi di plagio, la Commissione può pronunciare l’esclusione del candidato per un
 tempo determinato.
-3 Le disposizioni del presente articolo sono espressamente comunicate ai candidati
+5 La sanzione è notificata al candidato dal presidente della sessione.
+6 Le disposizioni del presente articolo sono espressamente comunicate ai candidati
 
 prima dell’inizio degli esami.
-
-8
-
-Esame svizzero di maturità
-
 Art. 24
-
-413.12
 
 Decisione sull’esame
 
@@ -671,7 +816,7 @@ Decisione sull’esame
 
 dall’esperto e dal presidente della sessione. Inoltre, in ogni singolo caso si constata se
 l’esame è superato o no.
-3 Il presidente della sessione proclama la maturità.
+3 ...37
 
 Art. 25
 
@@ -688,14 +833,24 @@ b.
 
 la data e la sede della sessione;
 
-c.
+c.38 le note delle dodici materie di maturità;
+36
+37
+38
 
-le note delle nove materie di maturità secondo l’articolo 14;
+10
 
-d.
+Nuovo testo giusta il n. I dell’O del 9 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6125).
+Abrogato dal n. I dell’O del 22 apr. 2009, con effetto dal 1° gen. 2012 (RU 2009 1749).
+Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° gen. 2012
+(RU 2009 1749).
 
-il titolo e la valutazione del lavoro di maturità;
+Esame svizzero di maturità
 
+413.12
+
+d.39 il titolo e la nota del lavoro di maturità;
 e.
 
 se è il caso, la menzione «maturità bilingue», con indicazione della seconda
@@ -712,19 +867,44 @@ il riferimento alla presente ordinanza.
 2 Le note del primo esame parziale e le note di esami non superati sono pure comu-
 
 nicati per iscritto all’interessato dal presidente della Commissione.
-Art. 26
+Art. 2640
 
 Ripetizione dell’esame
 
-1 Il candidato ha diritto a due tentativi per ciascuna fase di esami parziali e per l’esame
+1 Il candidato che, dopo aver sostenuto l’esame completo o i due esami parziali, non
 
-completo. Al secondo tentativo può cambiare l’opzione specifica e l’opzione complementare.
-2 Il candidato che si ripresenta entro due anni dalla sessione in cui è stato respinto è
-dispensato dagli esami nelle materie in cui la prima volta ha ottenuto almeno la nota 5.
-Deve rifare gli esami nelle materie in cui non ha ottenuto almeno la nota 4 e può
-scegliere di rifarli nelle materie in cui ha ottenuto la nota 4 o 4,5. Conta l’ultima nota
-ottenuta.
-3 In
+ha superato l’esame ha diritto a un secondo tentativo.41
+2 Per il secondo tentativo può cambiare le materie seguenti:
+
+a.
+
+l’opzione specifica;
+
+b.
+
+l’opzione complementare;
+
+c.
+
+la materia della materia fondamentale «arti visive o musica»;
+
+d.
+
+la materia fondamentale scelta per l’esame a un livello di competenza superiore.
+
+3 Nel secondo tentativo il candidato deve ripetere gli esami in tutte le materie in cui ha
+ottenuto una nota inferiore a 4 nel primo tentativo. Deve inoltre redigere e presentare
+un nuovo lavoro di maturità se per il lavoro presentato nel primo tentativo ha ottenuto
+una nota inferiore a 4. Le note pari o superiori a 4 restano acquisite per due anni dopo
+la conclusione del tentativo d’esame; se non si ripresenta entro due anni dalla conclusione del primo tentativo d’esame, il candidato deve ripetere anche gli esami in cui
+ha ottenuto note pari o superiori a 4 e presentare un nuovo lavoro di maturità.
+4 È possibile ripetere gli esami o presentare un nuovo lavoro di maturità se la nota
+
+ottenuta è 4 o 4,5.
+5 Se si ripete un esame o si presenta un nuovo lavoro di maturità è presa in conside-
+
+razione la nota ottenuta nel secondo tentativo.
+6 In
 
 caso di ripetizione dell’esame, il candidato deve pagare di nuovo la tassa
 d’iscrizione e la tassa d’esame (art. 7).
@@ -734,26 +914,36 @@ Disposizioni d’eccezione
 
 Nella misura in cui circostanze particolari lo esigano (p. es. nel caso di candidati
 andicappati), la Commissione può, su domanda debitamente motivata, accordare
-deroghe alle disposizioni della presente ordinanza. In ogni caso, lo scopo dell’esame
-secondo l’articolo 8 deve essere rispettato.
+39
+40
+41
 
-9
+Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° gen. 2012
+(RU 2009 1749).
+Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° gen. 2012
+(RU 2009 1749).
+Nuovo testo giusta il n. I dell’O del 9 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6125).
+
+11
 
 413.12
 
 Scuole medie
 
+deroghe alle disposizioni della presente ordinanza. In ogni caso, lo scopo dell’esame
+secondo l’articolo 8 deve essere rispettato.
+
 Capitolo 3: Esami complementari
 Art. 28
 1 Nel quadro dell’esame svizzero di maturità, la Commissione può organizzare esami
-
-complementari, a destinazione, in particolare, di titolari di maturità estere o professionali.
+complementari. Questi esami sono destinati in particolare a titolari di maturità estere.42
 2 Il genere e numero di materie da esaminare sono retti dai disciplinamenti speciali
 
 degli organi competenti.
 
 Capitolo 4: Procedura di ricorso
-Art. 2916
+Art. 2943
 La procedura di ricorso contro decisioni della Commissione è retta dalle disposizioni
 generali concernenti l’organizzazione giudiziaria.
 
@@ -762,43 +952,38 @@ Art. 30
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 17 dicembre 197317 degli esami federali di maturità è abrogata.
+L’ordinanza del 17 dicembre 197344 degli esami federali di maturità è abrogata.
 Art. 31
 
 Disposizioni transitorie
 
-1 Agli esami di maturità fino al 31 dicembre 2002 si applica il diritto previgente.
+1 Agli esami di maturità fino al 31 dicembre 2011 si applica il diritto previgente.45
 2 Qualsiasi esame cominciato nelle condizioni definite dal vecchio diritto può essere
-terminato secondo questo diritto entro la fine del 2005. Tuttavia:
-
-a.
-
-gli esami scritti nella seconda e terza lingua nazionali, in inglese, in spagnolo
-e in russo nonché quelli di matematica dei tipi A, B, D, E sono organizzati e
-valutati secondo gli obiettivi, i programmi, le procedure e i criteri di valutazione definiti nelle Direttive per il livello di competenza normale;
-
-b.
-
-gli esami scritti di matematica di tipo C sono organizzati e valutati secondo gli
-obiettivi, il programma, le procedure e i criteri di valutazione definiti nelle
-Direttive per il livello di competenza superiore.18
-
+terminato secondo questo diritto entro la fine del 2014.46
 3 La Commissione può introdurre progressivamente le opzioni specifiche e le opzioni
 
 complementari definite nell’articolo 14 capoversi 3 e 4. Le materie offerte sono
 fissate nelle direttive.
-16
 
-17
-18
+42
+43
 
-10
+44
+45
+46
 
+12
+
+Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° gen. 2012
+(RU 2009 1749).
 Nuovo testo giusta il n. II 27 dell’O dell’8 nov. 2006 concernente l’adeguamento di
 ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
 federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 [RU 1974 196, 1982 2274, 1986 949, 1990 691]
-Nuovo testo giusta il n. I dell’O del 13 feb. 2002, in vigore dal 1° gen. 2003 (RU 2002 363).
+Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° gen. 2012
+(RU 2009 1749).
+Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° gen. 2012
+(RU 2009 1749).
 
 Esame svizzero di maturità
 
@@ -810,10 +995,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2003.
 
-11
+13
 
 413.12
 
-12
+14
 
 Scuole medie
