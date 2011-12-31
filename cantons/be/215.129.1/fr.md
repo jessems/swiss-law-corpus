@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.129.1"
 title: "Verordnung über die amtliche und ausseramtliche Schätzung von Grundstücken"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/121277/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/121282/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21931"
 format: "pdf"
 ---
@@ -86,11 +86,11 @@ Les régions d’estimation correspondent aux cinq régions administratives que 
 Seeland, l’Emmental-Haute-Argovie, Berne-Mittelland et l’Oberland.
 Art. 7
 Commission d'estimation
-1 Deux commissions d’estimation des lettres de rente sont instituées pour la région d’estimation de Berne-
+1 Deux commissions d'estimation des lettres de rente sont instituées pour la région d'estimation de Berne-
 
-Mittelland. Une seule commission d’estimation des lettres de rentes est instituée pour chacune des autres
-régions d’estimation. [Teneur du 28. 10. 2009]
-2 Chaque commission d’estimation des lettres de rente se compose des membres suivants: [Teneur du
+Mittelland. Une seule commission d'estimation des lettres de rentes est instituée pour chacune des autres
+régions d'estimation. [Teneur du 28. 10. 2009]
+2 Chaque commission d'estimation des lettres de rente se compose des membres suivants: [Teneur du
 
 28. 10. 2009]
 
@@ -108,29 +108,23 @@ c
 
 d
 
-deux estimateurs ou estimatrices communaux par commune.
+... [Abrogée le 26. 10. 2011]
 
 3 Le président ou la présidente et les membres sont sélectionnés parmi des experts ou expertes en
 
-bâtiment et des experts ou expertes agricoles. Les estimateurs ou estimatrices communaux désignés
-seront l’un expert ou experte en bâtiment, l’autre, expert ou experte agricole. En cas de besoin, la
-commission d’estimation des lettres de rente peut faire appel à d’autres spécialistes conformément à
-l’article 9. [Teneur du 28. 10. 2009]
-4 Plusieurs communes peuvent s'unir pour désigner leurs experts ou expertes qui sont recrutés, dans la
+bâtiment et des experts ou expertes agricoles. En cas de besoin, la commission d'estimation des lettres de
+rente peut faire appel à d'autres spécialistes conformément à l'article 9, alinéa 6. [Teneur du 26. 10. 2011]
+4 ... [Abrogé le 26. 10. 2011]
 
-mesure du possible, parmi les personnes dont dispose l'Intendance des impôts pour les questions
-d'évaluation des immeubles.
 Art. 8
 Nomination
 1 Le Conseil-exécutif nomme les présidents ou présidentes et les membres des commissions sur
 
 proposition de la Direction des finances. [Teneur du 28. 10. 2009]
-2 Les communes désignent leurs estimateurs ou estimatrices au cas par cas et en fonction des besoins
+2 ... [Abrogé le 26. 10. 2011]
+3 Sauf exception, les membres des commissions d'estimation des lettres de rentes sont domiciliés dans
 
-de la commission d'estimation des lettres de rente.
-3 Sauf exception, les membres des commissions d’estimation des lettres de rentes sont domiciliés dans
-
-leur région d’estimation ou y exercent régulièrement leur activité professionnelle. [Teneur du 28. 10. 2009]
+leur région d'estimation ou y exercent régulièrement leur activité professionnelle. [Teneur du 28. 10. 2009]
 4 La période de fonction des membres est de quatre ans renouvelable. Elle se termine à la fin du mois où
 
 l'estimateur ou l'estimatrice atteint 65 ans révolus. Une personne est nommée en remplacement pour le
@@ -146,7 +140,6 @@ compose d'au moins deux membres y compris le président ou la présidente.
 3 Pour procéder aux estimations extra-officielles, le président ou la présidente décide au cas par cas avec
 
 le mandant ou la mandante de la composition de la commission et du nombre de ses membres.
-
 4 Pour l'estimation d'immeubles non agricoles, la commission est présidée par une experte ou un expert
 
 en bâtiment. Pour l'estimation d'exploitations et d'immeubles agricoles, la commission est présidée par
@@ -154,6 +147,7 @@ une experte ou un expert agricole.
 5 L'Intendance cantonale des impôts peut instituer une commission extraordinaire dans des cas
 
 particuliers en vue des estimations officielles.
+
 6 Dans des cas particuliers, l'Intendance cantonale des impôts ou la commission d'estimation des lettres
 
 de rente peut faire appel à d'autres spécialistes.
@@ -208,7 +202,6 @@ demandes.
 2 Elle est habilitée à exiger des avances de frais.
 
 Art. 15
-
 Visite des lieux
 1 En règle générale, toute estimation est précédée d'une visite des immeubles. Tous les requérants et
 
@@ -293,12 +286,12 @@ Emolument
 1 Pour les estimations officielles qu'elle a ordonnées au sens de l'article 2, 2e alinéa, l'Intendance des
 
 impôts perçoit un émolument comprenant aussi les honoraires et les frais des membres de la commission.
-
 2 Lorsqu'un expert ou une experte au sens de l'article 12, 3e alinéa est chargée d'effectuer l'estimation,
 
 l'Intendance des impôts perçoit un émolument pour la procédure d'examen et d'approbation.
 Art. 21
 Réglementation des honoraires
+
 1 Des honoraires de 175 francs [Teneur du 28. 10. 2009] par heure sont dus pour tous les travaux des
 
 membres des commissions d'estimation des lettres de rente qui sont liés à des estimations officielles au
@@ -365,15 +358,17 @@ Art. 26
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 1996, après son approbation par le Conseil
 fédéral.
-
 Berne, 20 septembre 1995
 Au nom du Conseil-exécutif,
 la présidente: Schaer
 le chancelier: Nuspliger
 Approuvée par le Conseil fédéral le 21 novembre 1995
+
 Appendice
 20.9.1995 O
 ROB 95–108; en vigueur dès le 1. 1. 1996
-Modification
+Modifications
 28.10.2009 O
 ROB 09–131; en vigueur dès le 1. 1. 2010
+26.10.2011 O
+ROB 11–122; en vigueur dès le 1. 1. 2012
