@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/67327/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/67328/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13123"
 format: "pdf"
 ---
@@ -75,6 +75,9 @@ die Bestellung einer Vertreterin oder eines Vertreters für die Erbengemeinschaf
 
 die öffentliche Versteigerung oder Versteigerung unter Erbinnen und Erben (Art. 612 Abs. 3 ZGB);
 
+6a. 43
+die Anordnung der erforderlichen Massnahmen bei unauffindbaren Eigentümerinnen und Eigentümern oder
+Dienstbarkeitsberechtigten sowie bei Fehlen derer vorgeschriebenen Organe (Art. 666a, 666b und 781a ZGB 2 )
 7.
 
 die Anordnung der Mitwirkung bei Feststellung einer ungewissen Grenze (Art. 669 ZGB);
@@ -99,6 +102,11 @@ die Aufnahme eines Inventars (Art. 763 ZGB);
 
 die Abtretung von Forderungen, die in Nutzniessung stehen (Art. 775 ZGB).
 
+13. 43 die Anordnung der erforderlichen Massnahmen bei unauffindbaren Grundpfandgläubigerinnen und –gläubigern
+(Art. 823 ZGB 2 );
+14. 43 die Entgegennahme von Zahlungen der Grundpfandschuldnerin oder des Grundpfandschuldners im Sinne von
+
+Art. 851 Abs. 2 ZGB 2 .
 Art. 4
 
 … 41
@@ -109,9 +117,9 @@ Weitere Gerichtsbehörden 41
 
 Für die weiteren im Schweizerischen Zivilgesetzbuch dem Gericht zugewiesenen Angelegenheiten richtet sich die
 Zuständigkeit der mit dem Vollzug der Zivilgerichtsbarkeit beauftragten Behörden nach dem Gerichtsgesetz.
-B.
-
 Verwaltungsbehörden und Amtsstellen 28
+
+B.
 
 Art. 6
 
@@ -193,10 +201,10 @@ Erfüllung der weitern ihr durch die Gesetzgebung zugewiesenen Aufgaben.
 
 Art. 9
 
-Kantonales Steueramt 40
+Kantonales Steueramt 43
 
-Dem Kantonalen Steueramt obliegt die Schatzung des Wertes eines Grundstückes oder Unterpfandes gemäss Art. 618
-und 848 ZGB; es hat die weiteren ihm durch die Gesetzgebung zugewiesenen Aufgaben zu erfüllen.
+Dem kantonalen Steueramt obliegt die Schätzung des Wertes eines Grundstückes oder Unterpfandes gemäss Art. 618
+ZGB 2 ; es hat die weiteren ihm durch die Gesetzgebung zugewiesenen Aufgaben zu erfüllen.
 Art. 10
 
 Abteilung für öffentliche Inventarisationen 28
@@ -264,13 +272,12 @@ Entgegennahme von Anzeigen über den Fund von Tieren (Art. 720a Abs. 2 ZGB);
 3.
 
 Erfüllung weiterer ihr durch die Gesetzgebung zugewiesener Aufgaben.
+Amtsnotariat 43
 
 Art. 11
 
-Amtsnotariat
-
-Dem kantonalen Amtsnotariat obliegt die Beaufsichtigung der Auslosung von Gülten, die zurückbezahlt werden (Art. 882
-ZGB); es hat die weitern ihm durch die Gesetzgebung zugewiesenen Aufgaben zu erfüllen.
+Dem kantonalen Amtsnotariat obliegt die Beaufsichtigung der Auslosung von Gülten, die zurückbezahlt werden; es hat
+die weiteren ihm durch die Gesetzgebung zugewiesenen Aufgaben zu erfüllen.
 Zentralschweizer BVG- und Stiftungsaufsicht 34
 
 Art. 12
@@ -311,10 +318,8 @@ Erfüllung der weitern ihr durch die Gesetzgebung zugewiesenen Aufgaben.
 
 Art. 14
 
-Kantonalbank
+… 43
 
-Zur Entgegennahme von Zahlungen des Grundpfandschuldners im Sinne von Art. 861 Abs. 2 ZGB ist die Nidwaldner
-Kantonalbank zuständig.
 Art. 15
 
 Regierungsrat
@@ -551,7 +556,6 @@ Abstimmungen
 1 Alle stimmberechtigten Mitglieder haben das gleiche Stimmrecht; die Alpgenossenschaften können in ihren
 Satzungen vorsehen, dass dem Vorsitzenden der Stichentscheid zusteht, auch wenn er nicht Alpgenosse der
 betreffenden Alp ist.
-
 2 Die Beschlüsse werden mit absoluter Mehrheit der Stimmenden gefasst.
 3 Über Gegenstände, die nicht gehörig angekündigt sind, darf ein Beschluss nur dann gefasst werden, wenn dies in
 den Satzungen oder Statuten ausdrücklich vorgesehen ist.
@@ -714,7 +718,6 @@ Art. 38
 Rechtsmittel 25
 
 1 Gegen die Beschlüsse der Vormundschaftsbehörde kann binnen 10 Tagen nach erfolgter Zustellung bei der
-
 zuständigen Direktion Beschwerde erhoben werden. 28
 2 Gegen Anordnungen und Entscheide der zuständigen Direktion kann binnen 20 Tagen nach erfolgter Zustellung
 beim Verwaltungsgericht Beschwerde erhoben werden; die bundesrechtlichen Rechtsmittel gemäss dem Bundesgesetz
@@ -738,6 +741,7 @@ Art. 40
 Bestellung
 
 Die Bestellung eines vormundschaftlichen Amtes (Vormund, Beistand, Beirat) erfolgt gemäss Art. 380 und 381 ZGB.
+
 Art. 41
 
 Ablehnung
@@ -750,7 +754,6 @@ Art. 42
 Amtsvormund 27
 
 1 Mit der Führung des vormundschaftlichen Amtes kann die Vormundschaftsbehörde Mitarbeiterinnen und Mitarbeiter
-
 der zuständigen Direktion beauftragen.
 2 Die Kosten der Amtsvormundschaft trägt der Kanton.
 
@@ -772,8 +775,8 @@ Bevormundeten entrichtet und vom Gemeinderat für jede Rechnungsperiode festgese
 2 Ist kein Vermögen vorhanden, ist die Entschädigung durch die politische Gemeinde zu entrichten; die politische
 Gemeinde kann diese Kosten bei den gemäss Art. 328 ZGB unterstützungspflichtigen Verwandten geltend machen.
 3 Ist die Führung eines vormundschaftlichen Amtes einem Amtsvormund übertragen worden, fällt die Entschädigung
-
 gemäss Abs. 1 in die Staatskasse. 27
+
 Art. 45
 
 Haftung
@@ -893,6 +896,7 @@ Art. 53
 2. bedingte Einweisung und Entlassung, Rückversetzung
 
 1 Die Vormundschaftsbehörde kann den Vollzug der Einweisung für ein bis zwei Jahre aufschieben, wenn das
+
 Verhalten der betroffenen Person erwarten lässt, sie werde weiteres Fehlverhalten, das eine Einweisung nötig machen
 würde, unterlassen; sie vollzieht die Einweisung, wenn sich der bedingt Eingewiesene nicht bewährt und eine
 Freiheitsentziehung unumgänglich wird.
@@ -967,6 +971,7 @@ Kostendeckung
 1 Die infolge des Einschreitens der Vormundschaftsbehörden und der angeordneten Massnahmen entstehenden
 Kosten haben die Eltern und, wenn diese dazu nicht in der Lage sind, nach Ermessen der Vormundschaftsbehörden das
 Kind zu tragen.
+
 2 Verfügen die Eltern und das Kind über kein Vermögen, sind die Kosten durch die politische Gemeinde zu tragen; die
 politische Gemeinde kann diese Kosten auf dem zivilrechtlichen Weg bei den gemäss Art. 328 ZGB
 unterstützungspflichtigen Verwandten geltend machen.
@@ -978,8 +983,8 @@ Verfahren 35
 1 Die Vormundschaftsbehörde stellt den Sachverhalt von Amtes wegen fest; sie befragt jene Personen, Behörden und
 Fachstellen, die über die Verhältnisse Auskunft geben können.
 2 Die Eltern sind über das Ergebnis der Untersuchung in einem persönlichen Gespräch zu unterrichten. Es ist ihnen
-
 Gelegenheit zu geben, sich mündlich zu Protokoll zu äussern oder binnen 20 Tagen eine Vernehmlassung einzureichen.
+
 Art. 62
 
 Ergänzende Bestimmungen 25
@@ -991,6 +996,7 @@ Art. 63
 Entscheid
 
 1 Die Vormundschaftsbehörde entscheidet über die Anordnung geeigneter Massnahmen zum Schutze des Kindes
+
 sowie über die Entziehung der elterlichen Sorge, wenn ein Grund gemäss Art. 312 ZGB vorliegt 28 .
 2 Liegt ein Grund gemäss Art. 311 ZGB vor, übermittelt die Vormundschaftsbehörde die Akten der
 vormundschaftlichen Aufsichtsbehörde.
@@ -1053,6 +1059,7 @@ Nottestament
 1 Jede mündliche letztwillige Verfügung im Sinne von Art. 506 ZGB ist durch einen der Zeugen sofort beim
 Kantonsgerichtspräsidenten abzugeben.
 2 Der Kantonsgerichtspräsident hat die von den Zeugen verfasste Urkunde dem kantonalen Amtsnotariat zur
+
 Aufbewahrung zu übergeben.
 3 Benachrichtigen die beiden Zeugen den Kantonsgerichtspräsidenten mündlich über ein Nottestament, hat er das
 darüber aufgenommene Protokoll dem kantonalen Amtsnotariat zur Aufbewahrung zu übergeben.
@@ -1066,7 +1073,6 @@ Art. 69
 Anzeige des Todesfalles 32
 
 Die Einwohnerkontrolle der Gemeinde leitet der kommunalen Teilungsbehörde jede Meldung eines Todesfalls ohne
-
 Verzug weiter.
 Art. 70
 
@@ -1163,7 +1169,6 @@ durch das kantonale Steueramt bestimmt. 40
 2 Das Verfahren richtet sich nach den Bestimmungen der Steuerverordnung 12 beziehungsweise des Bundesgesetzes
 
 über das bäuerliche Bodenrecht 13 . 35
-
 7.
 
 Rechtsschutz
@@ -1248,6 +1253,7 @@ Verfahren 22
 1 Bewerber um eine Verleihung haben beim zuständigen Departement zuhanden des Regierungsrates ein
 Verleihungsgesuch einzureichen.
 2 Form und Inhalt des Gesuches und der Verleihungsurkunde ordnet der Landrat in einer Verordnung.
+
 3 Bauten und feste Einrichtungen gemäss Art. 83c bedürfen zusätzlich einer Bewilligung nach dem Baugesetz 14 .
 
 Art. 83e
@@ -1354,8 +1360,8 @@ Art. 90
 sich behalten; der Nachbar ist verpflichtet, überragende Äste und eindringende Wurzeln fruchttragender Bäume auf nicht
 überbauten Boden zu dulden, er hat aber das Recht auf die an den überragenden Ästen wachsenden Früchte.
 2 Auf öffentliche Strassen fallende Früchte gehören dem Eigentümer des Baumes; er ist verpflichtet, die überragenden
-
 Äste auf Verlangen der zuständigen Behörde derart zu schneiden, dass der Freiraum über der Strasse 5 m beträgt.
+
 3.
 
 Einfriedungen
@@ -1421,6 +1427,7 @@ Hecken
 
 1 Bei einer bereits bestehenden Hecke darf ein neuer Baum oder Strauch als Ersatz eines entfernten Baumes oder
 Strauches an die Grenze gepflanzt werden.
+
 2 Der Nachbar ist berechtigt, überragende Äste bis auf eine Höhe von 3 m zu schneiden, sofern dadurch der
 betreffende Baum oder Strauch nicht im Bestand gefährdet wird.
 
@@ -1431,9 +1438,9 @@ Beschaffenheit
 1 Für Einfriedungen darf entlang von öffentlichen Strassen kein Draht mit eisernen Spitzen, Stacheln oder dergleichen
 verwendet werden.
 2 Entlang von öffentlichen Fusswegen und Kirchwegen darf eine Einfriedung nur derart angebracht werden, dass der
-
 Freiraum mindestens 0,90 m beträgt; wird beidseits des Weges Draht mit eisernen Spitzen, Stacheln oder dergleichen
 verwendet, muss der Abstand vom Wegrand mindestens 1 m betragen.
+
 4.
 
 Kantonale Wegrechte (Art. 695 ZGB)
@@ -1514,7 +1521,6 @@ November bis zum 1. März, wenn der Boden mit Schnee bedeckt oder gefroren ist.
 diesem Zeitpunkt auch über schneefreien Boden gereistet werden.
 3 Bei der Ausübung des Reistwegrechts sind die schon bestehenden und nächstgelegenen Reistzüge zu benützen; ist
 dies unmöglich oder ausserordentlich erschwert, darf vom Stock gerade hinunter gereistet werden.
-
 4 Ist der Holztransport auf einer Strasse möglich und zumutbar, kann das Reistwegrecht nur bis zu dieser Strasse
 geltend gemacht werden; das Holz ist auf der Strasse abzuführen.
 
@@ -1648,15 +1654,14 @@ Gemeinde ausgeführten Arbeiten.
 
 2 Gelangen mehrere gesetzliche Grundpfandrechte zur Eintragung, haben sie, auch wenn sie von verschiedenem
 Datum sind, untereinander den gleichen Anspruch auf Befriedigung aus dem Pfand.
+3 Nicht im Grundbuch eingetragene, gesetzliche Grundpfandrechte von über 1'000 Franken, die nicht binnen vier
+Monaten nach der Fälligkeit der zugrunde liegenden Forderung, spätestens jedoch binnen zweier Jahre seit der
+Entstehung der Forderung in das Grundbuch eingetragen werden, können nach Ablauf der Eintragungsfrist Dritten, die
+sich in gutem Glauben auf das Grundbuch verlassen, nicht mehr entgegengehalten werden. 43
 
 Art. 118
 
-Amtliche Schatzung
-
-1 Die für die Errichtung einer Gült gestützt auf Art. 848 ZGB geltende Belastungsgrenze richtet sich nach dem durch
-
-das kantonale Steueramt festgesetzten Schatzungswert. 40
-2 Die Schatzung der für die Grundstücke massgebenden Werte richtet sich nach der Steuerverordnung 12 . 35
+… 43
 
 Art. 119
 
@@ -1695,10 +1700,10 @@ Heimatschutzverordnung
 
 … 20
 Art. 124
+… 21
 
 Reklameverordnung
 
-… 21
 IV.
 
 ÜBERGANGSBESTIMMUNGEN
@@ -1713,8 +1718,8 @@ wieder an.
 Art. 126
 
 Güterrechtsregister
-
 1. allgemein
+
 1 In das Güterrechtsregister im Sinne von Art. 248 ZGB in der Fassung vom 10. Dezember 1907 kann von jedermann
 weiterhin beim Handels- und Güterrechtsregisteramt Einsicht genommen werden.
 2 Das Verzeichnis der Beibehaltserklärungen gemäss Art. 127 Ziff. 1 kann von jedermann eingesehen werden; das
@@ -1783,6 +1788,7 @@ Art. 131
 Änderung des Bürgerrechtsgesetzes
 
 Art. 4 des Gesetzes vom 27. April 1969 über Erwerb und Verlust des Kantons- und Gemeindebürgerrechts
+
 (Bürgerrechtsgesetz) 19 wird aufgehoben.
 Art. 132
 
@@ -1799,8 +1805,8 @@ Annahme durch die Landsgemeinde in Kraft.
 2 Art. 131 tritt rückwirkend auf den 1. Januar 1988 in Kraft.
 3 Dieses Gesetz ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
 4 Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 30. April
-1911 betreffend die Einführung des schweizerischen Zivilgesetzbuches 18 ; vorbehalten bleibt Art. 130.
 
+1911 betreffend die Einführung des schweizerischen Zivilgesetzbuches 18 ; vorbehalten bleibt Art. 130.
 Endnoten
 1
 
@@ -1936,8 +1942,8 @@ Fassung gemäss Landratsbeschluss vom 24. Oktober 2001, A 2001, 1459, A 2002, 6;
 32
 
 Fassung gemäss Landratsbeschluss vom 25. Juni 2003, A 2003, 825, 1221; in Kraft seit 1. Oktober 2003; vom Bund
-
 genehmigt am 19. August 2003
+
 33
 
 vgl. NG 741.41
@@ -1979,3 +1985,8 @@ Fassung gemäss Landratsbeschluss vom 9. Juni 2010, A 2010, 1031, 1575; in Kraft
 42
 
 SR 272
+
+43
+
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1769; A 2012, 558, in Kraft seit 1. Januar 2012;
+vom Bund genehmigt am 25. Mai 2012
