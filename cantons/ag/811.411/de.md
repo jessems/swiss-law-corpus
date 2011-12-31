@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "811.411"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung sowie zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/4077/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/4082/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1187"
 format: "pdf"
 ---
@@ -15,9 +15,9 @@ Verordnung
 zum Einführungsgesetz zum Bundesgesetz über die
 obligatorische Arbeitslosenversicherung und die
 Insolvenzentschädigung sowie zum Bundesgesetz über die
-Arbeitsvermittlung und den Personalverleih
-(V EG AVIG/AVG)
-Vom 15. Dezember 2004 (Stand 1. Januar 2010)
+Arbeitsvermittlung und den Personalverleih (V EG
+AVIG/AVG)
+Vom 15. Dezember 2004 (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 1–3, 7 und 11 des Einführungsgesetzes zum Bundesgesetz über
@@ -47,12 +47,12 @@ Kantonale Amtsstelle ist das AWA.
 
 SAR 811.400
 
+* Änderungstabellen am Schluss des Erlasses
 AGS 2005 S. 73
 
 1
 
 811.411
-
 § 3
 
 Übertragung von Aufgaben und Kompetenzen
@@ -75,7 +75,7 @@ d)
 Beibringung von Bewerbungsunterlagen und Lieferung von Unterlagen für die
 Beurteilung der Vermittlungsfähigkeit oder der Zumutbarkeit einer Arbeit
 gemäss Art. 17 Abs. 3 lit. c AVIG;
-e) 2) Einstellung in der Anspruchsberechtigung gemäss Art. 30 Abs. 1 lit. c und d
+e) * Einstellung in der Anspruchsberechtigung gemäss Art. 30 Abs. 1 lit. c und d
 sowie Abs. 2 AVIG von bis zu 30 Tagen.
 2
 Die LAM-Stelle ist zum Erteilen von Weisungen und dem Erlass von Verfügungen
@@ -84,14 +84,11 @@ a)
 Teilnahme an arbeitsmarktlichen Massnahmen gemäss Art. 17 Abs. 3 lit. a
 AVIG in den von der kantonalen Amtsstelle festgelegten Bereichen;
 b)
-Einstellung in der Anspruchsberechtigung gemäss Art. 30 Abs. 1 lit. d
-(betreffend arbeitsmarktlicher Massnahmen) und lit. g sowie Abs. 2 AVIG
-von bis zu 30 Tagen bei Missachtung von Verfügungen und Weisungen der
-LAM-Stelle.
+Einstellung in der Anspruchsberechtigung gemäss Art. 30 Abs. 1 lit. d (betreffend arbeitsmarktlicher Massnahmen) und lit. g sowie Abs. 2 AVIG von bis
+zu 30 Tagen bei Missachtung von Verfügungen und Weisungen der LAMStelle.
 3
-Die kantonale Amtsstelle kann statt den in Abs. 1 und 2 aufgeführten Stellen
-Weisungen erteilen und Verfügungen erlassen, wenn dies zur Sicherung der Qualität
-der Rechtsanwendung erforderlich ist.
+Die kantonale Amtsstelle kann statt den in Abs. 1 und 2 aufgeführten Stellen Weisungen erteilen und Verfügungen erlassen, wenn dies zur Sicherung der Qualität der
+Rechtsanwendung erforderlich ist.
 § 4
 Standorte der RAV und Zuteilung der Gemeinden
 1
@@ -99,90 +96,78 @@ Standorte der RAV sind Baden, Brugg, Rheinfelden, Suhr, Wohlen, Zofingen.
 2
 Die Grundzuordnung der Gemeinden auf die RAV-Standorte richtet sich nach dem
 Anhang zu dieser Verordnung.
+3
+…*
+4
+…*
+5
+…*
 
 1)
-2)
 
 2
 
 SR 837.0
-Fassung gemäss Verordnung vom 21. Oktober 2009, in Kraft seit 1. Januar 2010
-(AGS 2009 S. 349).
 
 811.411
-3
-
+§ 4a * Vorübergehende Massnahmen
+1
+Im Rahmen von befristeten Massnahmen zur Wiedereingliederung von Stellensuchenden in den Arbeitsmarkt, namentlich infolge Überlastung einzelner RAVStandorte, kann der Regierungsrat temporäre RAV schaffen und Gemeinden in Abweichung von der Grundzuordnung einem temporären RAV zuweisen. Die Dauer
+der Massnahme und die Standorte der temporären RAV sowie die Umteilung und
+deren Aufhebung sind im Amtsblatt zu publizieren.
+2
 Bei erheblichen Kapazitätsengpässen in einzelnen RAV kann das Departement
 Volkswirtschaft und Inneres zum vorübergehenden Belastungsausgleich einzelne
 Gemeinden mit deren Einverständnis für maximal sechs Monate einem anderen
-RAV zuordnen. Die Umteilung und deren Aufhebung sind im Amtsblatt zu
-publizieren. 1)
-4
-Bei Überlastung einzelner RAV-Standorte kann der Regierungsrat temporäre RAV
-schaffen. Die Dauer der Massnahme und die Standorte der temporären RAV sind im
-Amtsblatt zu publizieren. 2)
-5
-Bei erheblichen Kapazitätsengpässen in einzelnen RAV kann das AWA
-Stellensuchende in Abweichung von der Grundzuordnung einem temporären RAV
-beziehungsweise einem anderen RAV zuweisen. 3)
-§ 5 4) Tripartite Kommission
-1
+RAV zuordnen. Die Umteilung und deren Aufhebung sind im Amtsblatt zu publizieren.
+3
+Bei erheblichen Kapazitätsengpässen in einzelnen RAV kann das AWA Stellensuchende in Abweichung von der Grundzuordnung einem temporären RAV beziehungsweise einem anderen RAV zuweisen.
+§ 5*
+Tripartite Kommission
 Die in der Vollziehungsverordnung zur Bundesgesetzgebung über die in die
 Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer (VEA) vom 15. Oktober
-2003 5) erwähnte Tripartite Kommission nimmt auch die Aufgaben der Tripartiten
+2003 1) erwähnte Tripartite Kommission nimmt auch die Aufgaben der Tripartiten
 Kommission gemäss § 7 EG AVIG/AVG wahr.
+1
+
 § 6
 Vollzug des Arbeitsvermittlungsgesetzes
 1
-Arbeitsamt im Sinne von Art. 32 Abs. 2 des Bundesgesetzes über die
-Arbeitsvermittlung und den Personalverleih (Arbeitsvermittlungsgesetz, AVG) vom
-6. Oktober 1989 6) ist das AWA.
+Arbeitsamt im Sinne von Art. 32 Abs. 2 des Bundesgesetzes über die Arbeitsvermittlung und den Personalverleih (Arbeitsvermittlungsgesetz, AVG) vom 6. Oktober
+1989 2) ist das AWA.
 2
 Das Bewilligungsgesuch für die Arbeitsvermittlung und den Personalverleih ist
 beim AWA einzureichen.
 3
-Kautionen für Personalverleiher sind beim AWA zu hinterlegen. Die Konten
-werden von der Staatsbuchhaltung geführt.
+Kautionen für Personalverleiher sind beim AWA zu hinterlegen. Die Konten werden von der Staatsbuchhaltung geführt.
+§ 7
+Aufhebung bisherigen Rechts
+Die Verordnung zum Einführungsgesetz zum Bundesgesetz über die obligatorische
+Arbeitslosenversicherung und die Insolvenzentschädigung (Verordnung EG AVIG)
+vom 24. März 1986 3) wird aufgehoben.
+2
+Die Verordnung über die regionalen Arbeitsvermittlungszentren (RAVVerordnung) vom 17. April 1996 4) wird aufgehoben.
+1
 
 1)
-
 2)
-
 3)
-
 4)
 
-5)
-6)
-
-Fassung gemäss Ziff. 100 der Verordnung 1 über die Umsetzung der Regierungsreform
-vom 10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 443).
-Eingefügt durch Verordnung vom 21. Oktober 2009, in Kraft seit 1. Januar 2010
-(AGS 2009 S. 349).
-Eingefügt durch Verordnung vom 21. Oktober 2009, in Kraft seit 1. Januar 2010
-(AGS 2009 S. 349).
-Fassung gemäss Ziff. II. der Vollziehungsverordnung zur Bundesgesetzgebung über die in
-die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer (VEA) vom 17. Juni 2009, in
-Kraft seit 1. September 2009 (AGS 2009 S. 175).
 SAR 811.621
 SR 823.11
+AGS Bd. 12 S. 40; 1996 S. 109, 110
+AGS 1996 S. 107; 1997 S. 390; 2003 S. 80
 
 3
 
 811.411
-§ 7
-Aufhebung bisherigen Rechts
-1
-Die Verordnung zum Einführungsgesetz zum Bundesgesetz über die obligatorische
-Arbeitslosenversicherung und die Insolvenzentschädigung (Verordnung EG AVIG)
-vom 24. März 1986 1) wird aufgehoben.
-2
-Die Verordnung über die regionalen Arbeitsvermittlungszentren (RAVVerordnung) vom 17. April 1996 2) wird aufgehoben.
 3
+
 Die Verordnung über die Einführung der Meldepflicht bei Arbeitsmangel vom
-14. April 1975 3) wird aufgehoben.
+14. April 1975 1) wird aufgehoben.
 4
-Die Verordnung über den Fonds für Arbeitslosenhilfe vom 23. Juli 1979 4) wird
+Die Verordnung über den Fonds für Arbeitslosenhilfe vom 23. Juli 1979 2) wird
 aufgehoben.
 § 8
 Publikation und Inkrafttreten
@@ -203,15 +188,131 @@ Vom Bund genehmigt am 22. Februar 2005
 
 1)
 2)
-3)
-4)
 
 4
 
-AGS Bd. 12 S. 40; 1996 S. 109, 110
-AGS 1996 S. 107; 1997 S. 390; 2003 S. 80
 AGS Bd. 9 S. 101
 AGS Bd. 10 S. 89
+
+811.411
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+10.08.2005
+17.06.2009
+21.10.2009
+21.10.2009
+21.10.2009
+31.08.2011
+31.08.2011
+31.08.2011
+31.08.2011
+
+Inkrafttreten
+01.09.2005
+01.09.2009
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+
+Element
+§ 4 Abs. 3
+§5
+§ 3 Abs. 1, lit. e)
+§ 4 Abs. 4
+§ 4 Abs. 5
+§ 4 Abs. 3
+§ 4 Abs. 4
+§ 4 Abs. 5
+§ 4a
+
+Änderung
+geändert
+totalrevidiert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+
+AGS Fundstelle
+AGS 2005 S. 443
+AGS 2009 S. 175
+AGS 2009 S. 349
+AGS 2009 S. 349
+AGS 2009 S. 349
+AGS 2011/5-8
+AGS 2011/5-8
+AGS 2011/5-8
+AGS 2011/5-8
+
+5
+
+811.411
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 3 Abs. 1, lit. e)
+§ 4 Abs. 3
+§ 4 Abs. 3
+§ 4 Abs. 4
+§ 4 Abs. 4
+§ 4 Abs. 5
+§ 4 Abs. 5
+§ 4a
+§5
+
+6
+
+Beschluss
+21.10.2009
+10.08.2005
+31.08.2011
+21.10.2009
+31.08.2011
+21.10.2009
+31.08.2011
+31.08.2011
+17.06.2009
+
+Inkrafttreten
+01.01.2010
+01.09.2005
+01.01.2012
+01.01.2010
+01.01.2012
+01.01.2010
+01.01.2012
+01.01.2012
+01.09.2009
+
+Änderung
+geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+totalrevidiert
+
+AGS Fundstelle
+AGS 2009 S. 349
+AGS 2005 S. 443
+AGS 2011/5-8
+AGS 2009 S. 349
+AGS 2011/5-8
+AGS 2009 S. 349
+AGS 2011/5-8
+AGS 2011/5-8
+AGS 2009 S. 175
 
 Anhang
 
