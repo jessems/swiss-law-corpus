@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.111"
 title: "Verordnung über die Organisation und die Aufgaben der Volkswirtschaftsdirektion"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/127859/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/127864/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22801"
 format: "pdf"
 ---
@@ -366,8 +366,8 @@ des milchwirtschaftlichen Kontroll- und Beratungswesens,
 
 f
 
-der Tierproduktion, der Tiergesundheit, des Tierschutzes, der Fleischhygiene, der
-Tierversicherung und des Viehhandels,
+der Tierproduktion, der Tiergesundheit, der Tierarzneimittel, des Tierschutzes, der
+Fleischhygiene, der Tierversicherung und des Viehhandels, [Fassung vom 21. 9. 2011]
 
 g
 
@@ -595,3 +595,5 @@ BAG 07–8, in Kraft am 1. 2. 2007
 29.10.2008 V
 über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion, BAG 08–125 (II.), in
 Kraft am 1. 1. 2009
+21.9.2011 V
+Kantonale Verordnung über die Tierarzneimittel, BAG 11–111 (Art. 17), in Kraft am 1. 1. 2012

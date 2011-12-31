@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.111"
 title: "Verordnung über die Organisation und die Aufgaben der Volkswirtschaftsdirektion"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/127859/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/127864/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22801"
 format: "pdf"
 ---
@@ -363,17 +363,18 @@ du contrôle et de la consultation en matière d'économie laitière,
 
 f
 
-de la production animale, de la santé et de la protection des animaux, de l'hygiène des viandes,
-de l'assurance et du commerce du bétail,
+de la production animale, de la santé et de la protection des animaux, des médicaments
+vétérinaires [Teneur du 21. 9. 2011] , de l'hygiène des viandes, de l'assurance et du commerce du
+bétail,
 
 g
 
 de la direction spécialisée de la protection du sol et de la mise en œuvre de cette dernière dans
-les domaines de l’agriculture et de l’exploitation forestière, [Teneur du 29. 10. 2008]
+les domaines de l'agriculture et de l'exploitation forestière, [Teneur du 29. 10. 2008]
 
 h
 
-du droit foncier agricole, du droit en matière de bail à ferme agricole, de l’aménagement du
+du droit foncier agricole, du droit en matière de bail à ferme agricole, de l'aménagement du
 territoire et de la construction en zone agricole ainsi que de la réparation des dommages causés
 par les éléments, [Teneur du 29. 10. 2008]
 
@@ -565,8 +566,8 @@ Modifications
 11.12.1996 O
 ROB 97–11; en vigueur dès le 1. 1. 1998
 29.10.1997 O
-ROB 97–104; en vigueur dès le 1. 1. 1998
 
+ROB 97–104; en vigueur dès le 1. 1. 1998
 22.12.1999 O
 ROB 00–10 (II.); O sur l'organisation et les tâches de la Chancellerie d'Etat; en vigueur dès le 1. 3. 2000
 20.9.2000 O
@@ -589,8 +590,11 @@ ROB 04–91 (art. 60); O sur la protection de la population (OPP); en vigueur d�
 8.11.2006 O
 ROB 07–8; en vigueur dès le 1. 2. 2007
 14.5.2008 O
-ROB 08–60 (II.); O sur l’organisation et les tâches de la Direction de la police et des affaires militaires (O
-d’organisation POM, OO POM); en vigueur dès le 1. 8. 2008
+ROB 08–60 (II.); O sur l'organisation et les tâches de la Direction de la police et des affaires militaires (O
+d'organisation POM, OO POM); en vigueur dès le 1. 8. 2008
 29.10.2008 O
-ROB 08–125 (II.); O sur l’organisation et les tâches de la Direction des travaux publics, des transports et
-de l’énergie (O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2009
+ROB 08–125 (II.); O sur l'organisation et les tâches de la Direction des travaux publics, des transports et
+de l'énergie (O d'organisation TTE, OO TTE); en vigueur dès le 1. 1. 2009
+21.9.2011 O
+ROB 11–111 (art. 17); O cantonale sur les médicaments vétérinaires (OCMédV); en vigueur dès le 1. 1.
+2012
