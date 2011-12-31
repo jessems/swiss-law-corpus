@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/510"
 title: "Bundesgesetz vom 6. Oktober 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)"
 short: "ATSG"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-510-20110101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-510-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Sozialversicherungsrechts
 830.1
 
 (ATSG)
-vom 6. Oktober 2000 (Stand am 1. Januar 2011)
+vom 6. Oktober 2000 (Stand am 1. Januar 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 112 Absatz 1, 114 Absatz 1 und 117 Absatz 1
@@ -1421,14 +1421,19 @@ c.
 Invalidenrenten beziehungsweise an deren Stelle ausgerichtete Altersrenten
 und Ersatz für Erwerbsunfähigkeit;
 
-d.
-
-Leistungen für Hilflosigkeit und Vergütungen für Pflegekosten sowie andere
-aus der Hilflosigkeit erwachsende Kosten;
-
+d.33 Leistungen für Hilflosigkeit, Assistenzbeitrag und Vergütungen für Pflegekosten sowie andere aus der Hilflosigkeit erwachsende Kosten;
 e.
+33
 
 Integritätsentschädigung und Genugtuung;
+Fassung gemäss Anhang Ziff. 3 des BG vom 18. März 2011 (6. IV-Revision, erstes
+Massnahmepaket), in Kraft seit 1. Jan. 2012 (AS 2011 5659; BBl 2010 1817).
+
+21
+
+830.1
+
+Sozialversicherung
 
 f.
 
@@ -1437,12 +1442,8 @@ Hinterlassenenrenten und Ersatz für Versorgerschaden;
 g.
 
 Bestattungs- und Todesfallkosten.
-21
 
-830.1
 Art. 75
-
-Sozialversicherung
 
 Einschränkung des Rückgriffs
 
@@ -1458,7 +1459,7 @@ und gegen dessen Arbeitnehmerinnen und Arbeitnehmer.
 3 Die Einschränkung des Rückgriffsrechts des Versicherungsträgers entfällt, wenn
 
 und soweit die Person, gegen welche Rückgriff genommen wird, obligatorisch
-haftpflichtversichert ist.33
+haftpflichtversichert ist.34
 
 6. Kapitel: Verschiedene Bestimmungen
 Art. 76
@@ -1488,23 +1489,21 @@ Versicherungsträgern einer versicherten Person oder Dritten widerrechtlich zuge
 wurden, haften die öffentlichen Körperschaften, privaten Trägerorganisationen oder
 Versicherungsträger, die für diese Organe verantwortlich sind.
 2 Die zuständige Behörde entscheidet durch Verfügung über Ersatzforderungen.
-3 Die subsidiäre Haftung des Bundes für ausserhalb der ordentlichen Bundesverwal-
 
-tung stehende Organisationen richtet sich nach Artikel 19 des Verantwortlichkeitsgesetzes vom 14. März 195834.
-
-33
 34
 
 22
 
 Eingefügt durch Anhang Ziff. 2 des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
-SR 170.32
 
 Allgemeiner Teil des Sozialversicherungsrechts
 
 830.1
 
+3 Die subsidiäre Haftung des Bundes für ausserhalb der ordentlichen Bundesverwal-
+
+tung stehende Organisationen richtet sich nach Artikel 19 des Verantwortlichkeitsgesetzes vom 14. März 195835.
 4 Für die Verfahren nach den Absätzen 1 und 3 gelten die Bestimmungen dieses
 
 Gesetzes. Ein Einspracheverfahren wird nicht durchgeführt. Die Artikel 3–9, 11, 12,
@@ -1513,15 +1512,15 @@ sinngemäss anwendbar.
 5 Personen, die als Organe oder Funktionäre eines Versicherungsträgers, einer Revi-
 
 sions- oder Kontrollstelle handeln oder denen durch die Einzelgesetze bestimmte
-Aufgaben übertragen wurden, unterliegen der gleichen strafrechtlichen Verantwortlichkeit wie Behördemitglieder und Beamte nach dem Strafgesetzbuch35.
+Aufgaben übertragen wurden, unterliegen der gleichen strafrechtlichen Verantwortlichkeit wie Behördemitglieder und Beamte nach dem Strafgesetzbuch36.
 Art. 79
 
 Strafbestimmungen
 
-1 Die Bestimmungen des Allgemeinen Teils des Strafgesetzbuches36 sowie Artikel 6
+1 Die Bestimmungen des Allgemeinen Teils des Strafgesetzbuches37 sowie Artikel 6
 
-des Bundesgesetzes vom 22. März 197437 über das Verwaltungsstrafrecht finden
-Anwendung.38
+des Bundesgesetzes vom 22. März 197438 über das Verwaltungsstrafrecht finden
+Anwendung.39
 2 Die Strafverfolgung ist Sache der Kantone.
 
 Art. 80
@@ -1550,7 +1549,9 @@ Der Bundesrat wird mit dem Vollzug beauftragt. Er erlässt die Ausführungsbesti
 36
 37
 38
+39
 
+SR 170.32
 SR 311.0
 SR 311.0
 SR 313.0
@@ -1572,7 +1573,7 @@ laufenden Leistungen und festgesetzten Forderungen nicht anwendbar. Wegen
 Selbstverschulden gekürzte oder verweigerte Invaliden- oder Hinterlassenenrenten
 werden jedoch auf Antrag überprüft und gegebenenfalls frühestens vom Inkrafttreten
 dieses Gesetzes an auf Grund von Artikel 21 Absatz 1 und 2 neu festgesetzt.
-2 ...39
+2 ...40
 
 Art. 83
 
@@ -1594,11 +1595,11 @@ Referendum und Inkrafttreten
 
 Ablauf der Referendumsfrist oder mit seiner Annahme in der Volksabstimmung in
 Kraft.
-Datum des Inkrafttretens:40 1. Januar 2003
+Datum des Inkrafttretens:41 1. Januar 2003
 Art. 83 Abs. 2: 1. März 2001
 
-39
 40
+41
 
 24
 
@@ -1612,9 +1613,9 @@ Allgemeiner Teil des Sozialversicherungsrechts
 Anhang
 
 Änderung bisherigen Rechts
-…41
+…42
 
-41
+42
 
 Die Änd. können unter AS 2002 3453 3472 3475 3371 konsultiert werden.
 
