@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "415.219"
 title: "Vertrag zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt und Solothurn über die Fachhochschule Nordwestschweiz (FHNW)"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/79828/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/79829/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16114"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Vertrag zwischen den Kantonen Aargau,
 Basel-Landschaft, Basel-Stadt und
 Solothurn über die Fachhochschule
 Nordwestschweiz (FHNW)
-vom 9./10. November 2004
+vom 9./10. November 2004 (Stand 1. Januar 2012)
 
 Die Kantone Aargau, Basel-Landschaft, Basel-Stadt und Solothurn vereinbaren:
 
@@ -23,8 +23,7 @@ Erstes Kapitel: Allgemeine Bestimmungen
 Fachhochschule Nordwestschweiz FHNW
 1
 Die Kantone Aargau, Basel-Landschaft, Basel-Stadt und Solothurn (nachfolgend Vertragskantone) führen gemeinsam die Fachhochschule Nordwestschweiz (nachfolgend FHNW) im Sinne der Bundesgesetzgebung und
-der interkantonalen Vereinbarung über die Anerkennung von Ausbil1
-dungsabschlüssen ).
+der interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen1).
 2
 Die FHNW ist eine interkantonale öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit und mit dem Recht auf Selbstverwaltung im
 Rahmen dieses Vertrags und des Leistungsauftrags.
@@ -32,27 +31,27 @@ Rahmen dieses Vertrags und des Leistungsauftrags.
 Die FHNW hat ihren Sitz in Windisch.
 § 2.
 Verankerung der FHNW in den Vertragskantonen
-1
 Die FHNW hat in jedem Vertragskanton mindestens einen Standort.
 2
 In jedem Vertragskanton liegt der Schwerpunkt mindestens eines Fachbereichs.
 3
 Die Zuordnung der Fachbereiche und Schwerpunkte auf die Vertragskantone erfolgt im Leistungsauftrag.
+1
+
 § 3.
 Koordination und Zusammenarbeit
-1
 Die FHNW arbeitet mit anderen in- und ausländischen Bildungs- und
 Forschungseinrichtungen zusammen, insbesondere mit der Universität
 Basel und dem Paul Scherrer-Institut (PSI).
 2
-Sie koordiniert die Lehrangebote, die Forschungsbereiche und die
-Dienstleistungen mit anderen Institutionen der Bildung und Forschung auf
-Hochschulstufe.
+Sie koordiniert die Lehrangebote, die Forschungsbereiche und die Dienstleistungen mit anderen Institutionen der Bildung und Forschung auf Hochschulstufe.
 3
 Sie fördert den Austausch von studierenden, lehrenden und forschenden
 Personen aus dem In- und Ausland.
+1
 
 ________________
+
 1
 
 )
@@ -66,20 +65,18 @@ Vom 18. Februar 1993 (SR 413.21).
 
 Förderung der Forschung und Entwicklung und des
 Wissenstransfers
+1
 Die FHNW fördert den Wissenstransfer zu Unternehmen und Institutionen.
 2
 Die FHNW kann sich zur Förderung der Forschung und Entwicklung sowie
 des Wissenstransfers im Rahmen des Leistungsauftrages an Unternehmen
 beteiligen.
-1
-
 § 5.
 Freiheit von Lehre, Forschung und Kunst
 Die FHNW wahrt bei allen ihren Tätigkeiten ihre Unabhängigkeit sowie
 die Freiheit von Lehre, Forschung und Kunst.
 § 6.
 Leistungsauftrag
-1
 Die Vertragskantone erteilen der FHNW einen mehrjährigen Leistungsauftrag.
 2
 Der Leistungsauftrag legt insbesondere fest:
@@ -99,6 +96,7 @@ b, e, f und g genannten Inhalten bis zur Erneuerung des Leistungsauftrages weite
 Die FHNW kann Bildungsangebote im Auftrag eines einzelnen Vertragskantons führen.
 5
 Über die Erfüllung des Leistungsauftrages, die Verwendung der Finanzierungsbeiträge und den Rechnungsabschluss erstattet die FHNW den Vertragskantonen jährlich Bericht.
+1
 
 Zweites Kapitel: Diplomstudien und
 Weiterbildungsangebot der FHNW
@@ -130,7 +128,6 @@ Studienbewerber und Studienbewerberinnen.
 
 § 9.
 Gebühren
-1
 Die FHNW erlässt eine Gebührenordnung für ihr Studienangebot. Die
 Höhe der Gebühren richtet sich nach den Studiengebühren an anderen
 Hochschulen in der Schweiz.
@@ -145,6 +142,7 @@ Die Gebühren für die Weiterbildung legt die FHNW fest.
 5
 Die FHNW kann von den Studierenden auch für soziale und kulturelle
 Leistungen Gebühren erheben.
+1
 
 Drittes Kapitel: Angehörige der FHNW
 § 10. Angehörige und deren Mitwirkung
@@ -154,7 +152,6 @@ Angehörige der FHNW sind Studierende und Mitarbeitende.
 Die Angehörigen der FHNW haben Anspruch auf angemessene Information und Mitwirkung. Die Ausgestaltung erfolgt im Organisationsstatut
 der FHNW.
 § 11. Gleichstellung der Geschlechter
-1
 Frauen und Männer sind auf allen Ebenen und in allen Prozessen der
 FHNW gleichberechtigt und auf allen Hierarchiestufen ausgewogen vertreten.
 2
@@ -162,6 +159,8 @@ Die FHNW trifft geeignete Massnahmen zur Förderung der Gleichstellung
 der Geschlechter.
 3
 Die FHNW unterstützt die Vereinbarkeit von Studium, Beruf und Familie.
+1
+
 § 12. Soziale und kulturelle Einrichtungen
 Die FHNW kann für ihre Angehörigen soziale und kulturelle Einrichtungen
 führen oder unterstützen.
@@ -183,11 +182,11 @@ Arbeitsverträge.
 Der Fachhochschulrat schliesst mit einer Pensionskasse eines Vertragskantons einen Anschlussvertrag zur Versicherung aller Mitarbeitenden der
 FHNW.
 § 14. Disziplinarordnung für Studierende
-1
 Der Fachhochschulrat erlässt eine Disziplinarordnung, welche die Massnahmen bei disziplinarischen Verstössen von Studierenden regelt.
 2
 Als äusserste Massnahme ist in schwerwiegenden Fällen der dauernde
 Ausschluss vom Studium an der FHNW möglich.
+1
 
 Viertes Kapitel: Zuständigkeit kantonaler Behörden
 § 15. Parlamente der Vertragskantone
@@ -202,7 +201,6 @@ d) Wahl ihrer Mitglieder in der Interparlamentarischen Kommission.
 Beschlüsse gemäss Abs. 1 lit. a-c kommen nur zustande, wenn ihnen alle
 Parlamente zustimmen.
 § 16. Interparlamentarische Kommission
-1
 Die Kantone setzen eine Interparlamentarische Kommission (IPK) ein.
 2
 Jeder Vertragskanton wählt für die Dauer der jeweiligen kantonalen
@@ -214,6 +212,8 @@ zuhanden der in den Kantonen zuständigen parlamentarischen Kommissionen vor und
 4
 Die Interparlamentarische Kommission gibt sich eine Geschäftsordnung,
 die insbesondere die Organisation und das Abstimmungsverfahren regelt.
+1
+
 5
 
 Die interparlamentarische Kommission ist Organ der gemeinsamen
@@ -223,6 +223,7 @@ Parlamenten Bericht;
 b) Sie prüft die Berichterstattung zum Leistungsauftrag durch die
 Staatsvertragskantone und nimmt den Geschäftsbericht und den
 Revisionsbericht zur Kenntnis;
+
 4
 
 415.219
@@ -237,7 +238,6 @@ Ihr können von jedem Parlament der Vertragskantone im Rahmen
 des Oberaufsichtsrechts weitere Aufgaben und Befugnisse übertragen
 werden.
 § 17. Regierungen der Vertragskantone
-1
 Die Regierungen der Vertragskantone haben die gemeinsame Aufsicht
 über die FHNW. Ihnen obliegen folgende Aufgaben:
 a) Wahl der kantonalen Vertreterinnen und Vertreter in den Regierungsausschuss;
@@ -253,8 +253,9 @@ i) Beschluss über die Berichterstattung zum Leistungsauftrag;
 j) Genehmigung der Anstellungsbedingungen.
 2
 Beschlüsse gemäss lit. b-j kommen nur zustande, wenn ihnen alle Regierungen zustimmen.
-§ 18. Regierungsausschuss der Vertragskantone
 1
+
+§ 18. Regierungsausschuss der Vertragskantone
 Der Regierungsausschuss setzt sich zusammen aus je einer Vertreterin
 oder einem Vertreter der Vertragskantone.
 2
@@ -269,6 +270,8 @@ d) Genehmigung der Zulassungsbeschränkungen der FHNW zu den Diplomstudien.
 4
 Anträge an die Regierungen der Vertragskantone müssen einstimmig
 erfolgen. Beschlüsse gemäss Abs. 3 lit. b-d erfolgen mit einfachem Mehr.
+1
+
 § 19. Finanzaufsicht
 1
 Die Finanzkontrollen der Vertragskantone können in Ausübung der Finanzaufsicht jederzeit in alle Akten und Daten Einsicht nehmen.
@@ -362,13 +365,13 @@ g) Fonds, Schenkungen, Legate und weitere Drittmittel.
 2
 Dienstleistungen sind grundsätzlich kostendeckend und zu branchenüblichen Ansätzen zu erbringen.
 § 26. Finanzierungsbeiträge der Vertragskantone
-1
 Der von den Vertragskantonen insgesamt zu leistende Beitrag ergibt sich
 aus dem geplanten Aufwand der FHNW abzüglich der geplanten Einnahmen gemäss § 25 Abs. 1 lit. b-g. Die von den Vertragskantonen im Leistungsauftrag festgelegten jährlichen Finanzierungsbeiträge bilden zusammen den Globalbeitrag der Vertragskantone. Der Globalbeitrag wird
 wie folgt unter den Vertragskantonen aufgeteilt:
 a) 80 % des Betrages werden nach Massgabe der Zahl der Studierenden
 der FHNW in den Diplomstudiengängen mit stipendienrechtlichem
 Wohnsitz in den Vertragskantonen aufgeteilt.
+1
 
 7
 
@@ -402,18 +405,20 @@ Die FHNW kann Verpflichtungen über die Dauer einer Leistungsauftragsperiode hin
 nötig ist. Benötigt sie neben dem Globalbeitrag zusätzliche ausserordentliche Mittel, beantragt sie den Regierungen ausserordentliche Beiträge
 gemäss den kantonalen Vorschriften.
 § 28. Rechnungswesen
-1
 Das Rechnungswesen der FHNW wird nach anerkannten kaufmännischen
 Grundsätzen geführt. Die FHNW richtet sich dabei nach den Vorgaben des
 Bundes.
 2
 Für die nur von einem einzelnen Vertragskanton finanzierten Leistungsangebote sind die Kosten und Erträge separat auszuweisen.
-§ 29. Umgang mit Ertrags- und Aufwandüberschüssen
 1
+
+§ 29. Umgang mit Ertrags- und Aufwandüberschüssen
 Erzielt die FHNW einen Ertragsüberschuss, so werden daraus Rücklagen
 gebildet.
 2
 Kann ein Aufwandüberschuss nicht durch Auflösung von Rücklagen gedeckt werden, wird er auf das kommende Jahr vorgetragen. Er ist innerhalb von drei Jahren abzutragen.
+1
+
 § 30. Steuerfreiheit
 Die FHNW ist in den Vertragskantonen von allen kantonalen und kommunalen Steuern befreit.
 
@@ -441,24 +446,47 @@ einschliesslich Präsidentin oder Präsident.
 2
 Die Vertragskantone werden je durch mindestens ein Mitglied in der
 Beschwerdekommission vertreten.
+2bis
+Die Beschwerdekommission organisiert sich selbst.1)
 3
 Für das Verfahren gilt das Recht des Kantons Aargau.
 4
 Die Beschwerdekommission befindet über Beschwerden gegen Verfügungen der FHNW und entscheidet in personalrechtlichen Streitigkeiten.
+Sie entscheidet gültig mit mindestens drei Mitgliedern.2)
 5
 Mit der Beschwerde können alle Mängel des Verfahrens und der angefochtenen Verfügungen geltend gemacht werden. Bei Beschwerden gegen
 Prüfungsentscheide ist die Rüge der Unangemessenheit der Bewertung
 jedoch ausgeschlossen.
+5bis
+Entscheide der Beschwerdekommission in personalrechtlichen Streitigkeiten sind kostenlos. Es werden keine Parteikosten ersetzt.3)
 6
-Beschwerdeentscheide über das Ergebnis von Prüfungen sind endgültig.
-Die übrigen Beschwerdeentscheide können mit verwaltungsgerichtlicher
-Beschwerde an das Verwaltungsgericht des Kantons Aargau weitergezogen werden.
+Entscheide der Beschwerdekommission können an das Verwaltungsgericht des Kantons Aargau weiter gezogen werden.4)
 7
 Entscheide der Beschwerdekommission in personalrechtlichen Streitigkeiten können an das Personalrekursgericht des Kantons Aargau weitergezogen werden.
 8
 Die Beschwerdekommission informiert den Fachhochschulrat jährlich
 summarisch über die erledigten Verfahren.
 
+________________
+
+1
+
+)
+)
+3
+)
+4
+)
+2
+
+§ 33 Absatz 2bis eingefügt im Juni 2011.
+§ 33 Absatz 4 Fassung vom Juni 2011.
+§ 33 Absatz 5bis eingefügt im Juni 2011.
+§ 33 Absatz 6 Fassung vom Juni 2011.
+
+9
+
+415.219
 Achtes Kapitel: Schluss- und Übergangsbestimmungen
 § 34. Übergang der bisherigen Fachhochschulen
 1
@@ -467,9 +495,6 @@ a) der Fachhochschule Aargau (FHA) mit den Fachbereichen Technik,
 Wirtschaft, Gestaltung und Kunst, Soziale Arbeit und Pädagogik;
 b) der Fachhochschule beider Basel (FHBB) mit den Fachbereichen Bau,
 Industrie (inkl. Chemie), Wirtschaft, Gestaltung und Kunst;
-9
-
-415.219
 c) der Fachhochschule Solothurn (FHSO) mit den Fachbereichen Technik,
 Wirtschaft und Soziale Arbeit (inkl. angewandte Psychologie);
 d) der Hochschule für Pädagogik und Soziale Arbeit beider Basel (HPSABB);
@@ -509,6 +534,9 @@ Der Fachhochschulrat der FHNW erlässt mit Zustimmung der Regierungen
 Ist die Ausfertigung neuer Arbeitsverträge für die Mitarbeitenden der
 FHNW bis zum Gründungstermin der FHNW nicht möglich, gelten die zu
 diesem Zeitpunkt bestehenden Arbeitsverträge und die damit verbundenen Versicherungsverhältnisse mit den bisherigen Pensionskassen bis zu
+10
+
+415.219
 dem von den Regierungen gemeinsam festgelegten Termin weiter. Neu
 eintretende Mitarbeitende werden nach den bisher am Arbeitsort geltenden Bedingungen angestellt.
 9
@@ -519,11 +547,7 @@ Die FHNW übernimmt alle vertraglichen Verpflichtungen der in Abs. 1
 und 2 genannten Vorgängerinstitutionen.
 11
 Die Einberufung der Eröffnungssitzung der IPK erfolgt durch das Parlamentsbüro desjenigen Kantons, in dem die FHNW ihren Sitz hat.
-10
-
-415.219
 12
-
 Mit dem Inkrafttreten dieses Vertrages bzw. mit der Integration der
 heutigen Fachhochschulen in die FHNW enden alle Amtsperioden der an
 den bisherigen Institutionen eingesetzten Gremien.
@@ -542,21 +566,13 @@ Abschreibungsdauer richtet sich nach der vertraglichen Mindestmietdauer.
 5
 Zur Optimierung von Standorten und zur Bereitstellung von Zusatzflächen auf Grund steigender Studierendenzahlen können die Vertragskantone der FHNW bis spätestens zehn Jahre nach Inkrafttreten dieses Vertrages und unter Vorbehalt von Abs. 6 Flächen im nachfolgend definierten
 Umfang vermieten:
-2
-a) Kanton Aargau: 24'500 m Hauptnutzfläche am Standort Brugg2
-Windisch als Ersatz von 20'000 m Hauptnutzfläche;
-2
-b) Kantone Basel-Landschaft und Basel-Stadt: 12'000 m Hauptnutzfläche
-2
-als Ersatz von 9'100 m Hauptnutzfläche (Gestaltung und Kunst) und
-2
-2
-16'800 m Hauptnutzfläche als Ersatz von 15’070 m (Pädagogik und
+a) Kanton Aargau: 24'500 m2 Hauptnutzfläche am Standort BruggWindisch als Ersatz von 20'000 m2 Hauptnutzfläche;
+b) Kantone Basel-Landschaft und Basel-Stadt: 12'000 m2 Hauptnutzfläche
+als Ersatz von 9'100 m2 Hauptnutzfläche (Gestaltung und Kunst) und
+16'800 m2 Hauptnutzfläche als Ersatz von 15’070 m2 (Pädagogik und
 Soziale Arbeit).
-2
-c) Kanton Solothurn: 10'000 m Hauptnutzfläche am Standort Olten, als
-2
-Ersatz von 3'000 m Hauptnutzfläche;
+c) Kanton Solothurn: 10'000 m2 Hauptnutzfläche am Standort Olten, als
+Ersatz von 3'000 m2 Hauptnutzfläche;
 6
 Voraussetzung für die Vermietung der in Abs. 5 lit. a-c definierten Flächen ist:
 a) ein positiver Subventionsentscheid durch den Bund für diejenigen
@@ -566,6 +582,9 @@ eingehalten werden für diejenigen Bereiche, die nicht der Bundesgesetzgebung un
 7
 Ist die Voraussetzung in Abs. 6 erfüllt, ist die FHNW zum Abschluss von
 langfristigen Mietverträgen zu marktgerechten Mietpreisen mit den Vertragskantonen für die in Abs. 6 lit. a-c definierten neuen Flächen verpflichtet.
+11
+
+415.219
 § 36. Pensionskasse
 1
 Für eine Übergangsfrist von höchstens 5 Jahren bleiben die Mitarbeitenden der FHNW bei ihrer bisherigen Pensionskasse versichert und neu eintretende Mitarbeitende werden bei derjenigen Pensionskasse versichert,
@@ -574,21 +593,18 @@ die mit ihrer Arbeit die engste Verbindung aufweist.
 Im Zeitpunkt des Übertritts von der bisherigen Pensionskasse in diejenige
 Pensionskasse eines Vertragskantons, mit der die FHNW einen Anschlussvertrag für alle Mitarbeitenden abgeschlossen hat, gleichen alle Kantone
 eine allfällige Deckungslücke in der bisherigen Pensionskasse aus.
-11
-
-415.219
 3
-
 Die Mitarbeitenden treten mit ihrer reglementarischen Austrittsleistung
 in diejenige Pensionskasse ein, mit der die FHNW einen Anschlussvertrag
 für alle Mitarbeitenden abgeschlossen hat.
 4
-Der Kanton Aargau gleicht der Aargauischen Pensionskasse die Dekkungslücke für die aktiven Versicherten und für die Rentner der FHA aus.
+Der Kanton Aargau gleicht der Aargauischen Pensionskasse die Deckungslücke für die aktiven Versicherten und für die Rentner der FHA aus.
 Die Kantone Basel-Landschaft und Basel-Stadt gleichen der Basellandschaftlichen Pensionskasse die Deckungslücke für die aktiven Versicherten
 und für die Rentner der FHBB und der HPSA-BB aus. Der Kanton Solothurn
 gleicht der Pensionskasse des Kantons Solothurn die Deckungslücke für die
 aktiven Versicherten der FHSO und der PHSO aus. Der Kanton Basel-Stadt
-gleicht der Pensionskasse des Kantons Basel-Stadt eine allfällige Dekkungslücke für die aktiven Versicherten und für die Rentner der Musikakademie der Stadt Basel aus.
+gleicht der Pensionskasse des Kantons Basel-Stadt eine allfällige Deckungslücke für die aktiven Versicherten und für die Rentner der Musikakademie
+der Stadt Basel aus.
 5
 Die Kantone überweisen auf den Zeitpunkt der Überführung den Betrag
 für die geschätzte Deckungslücke. Die Differenz zwischen der geschätzten
@@ -599,8 +615,9 @@ für Anleihen der Kantone gemäss Ausweis der Schweizerischen Nationalbank zur A
 Die Kantone Basel-Landschaft und Basel-Stadt einigen sich in einer separaten Vereinbarung über den Ausgleich der Deckungslücke der Basellandschaftlichen Pensionskasse für die aktiven Versicherten und Rentner der
 ehemaligen FHBB und HPSA-BB.
 7
-Der Anschlussvertrag zwischen der FHNW und der Pensionskasse legt fest,
-wie die Renten angepasst werden und wie die daraus entstehenden Kosten zwischen der FHNW und der Pensionskasse aufgeteilt werden.
+Der Anschlussvertrag zwischen der FHNW und der Pensionskasse legt
+fest, wie die Renten angepasst werden und wie die daraus entstehenden
+Kosten zwischen der FHNW und der Pensionskasse aufgeteilt werden.
 8
 Die Kantone Basel-Landschaft und Basel-Stadt übernehmen ab dem Zeitpunkt der Errichtung der FHNW die Kosten für die Gewährung des Teuerungsausgleichs auf die Renten der ehemaligen FHBB- und HPSAMitarbeitenden. Über die Aufteilung der Kosten einigen sich die beiden
 Kantone in einer separaten Vereinbarung.
@@ -608,7 +625,6 @@ Kantone in einer separaten Vereinbarung.
 Die Kantone stellen sicher, dass die Berechnung der Deckungslücken in
 den betroffenen Pensionskassen auf einer vergleichbaren Grundlage erfolgt.
 § 37. Beilegung von Streitigkeiten
-1
 Streitigkeiten aus diesem Vertrag zwischen den Vertragskantonen sollen
 womöglich einvernehmlich beigelegt werden.
 2
@@ -616,26 +632,44 @@ Ist eine einvernehmliche Beilegung einer Streitigkeit nicht möglich, entscheide
 3
 Die Regierungen der Vertragskantone bezeichnen im Streitfall je eine
 Richterin oder einen Richter, die zusammen eine Vorsitzende oder einen
+1
+
+12
+
+415.219
 Vorsitzenden bestimmen. Können sie sich nicht einigen, so wird die vorsitzende Richterperson von der Präsidentin oder vom Präsidenten des
 Schweizerischen Bundesgerichts bestimmt.
 § 38. Vertragsbeginn und Ende
 1
-Nach der Genehmigung des Vertrags durch die Parlamente der Vertragskantone und nach Annahme in allfälligen Volksabstimmungen sowie nach
-der Genehmigung des ersten Leistungsauftrags durch die Parlamente
+Nach der Genehmigung des Vertrags durch die Parlamente der Vertragskantone und nach Annahme in allfälligen Volksabstimmungen sowie
+nach der Genehmigung des ersten Leistungsauftrags durch die Parlamente
 bestimmen die Regierungen der Vertragskantone im gegenseitigen Einvernehmen den Zeitpunkt des Inkrafttretens des Vertrags.
-12
-
-415.219
 2
-
 Der Vertrag gilt ab Inkrafttreten für zwei Leistungsauftragsperioden fest.
 Anschliessend ist er jeweils auf das Ende einer Leistungsauftragsperiode
 kündbar. Einigen sich die Vertragskantone nach Ablauf einer Leistungsauftragsperiode nicht auf einen neuen Leistungsauftrag, ist er auf das Ende
 eines Kalenderjahres kündbar. Die Kündigungsfrist beträgt zwei Jahre.
 3
 Im Falle der Kündigung einigen sich die Regierungen der Vertragskantone über die Modalitäten der Auflösung der FHNW. Dabei ist den bestehenden Verpflichtungen und den Anteilen der von den Kantonen eingebrachten Güter Rechnung zu tragen.
-Vom Kantonsrat genehmigt mit KRB SGB 229/2004 vom 4. Mai 2005.
-Inkrafttreten am 1. Januar 2006.
+Vom Kantonsrat genehmigt mit KRB Nr. SGB 229/2004 vom 4. Mai 2005.1)
+Inkrafttreten am 1. Januar 2006.2)
 Publiziert im Amtsblatt vom 2. September 2005.
+
+________________
+
+1
+
+)
+
+2
+
+)
+
+Genehmigung der Änderungen vom:
+- Juni 2011 (AG 27. Juni 2011, BL 7. Juni 2011, BS 7. Juni 2011, SO 28. Juni 2011)
+mit KRB Nr. SGB 113/2011 am 2. November 2011.
+Inkrafttreten der Änderungen vom:
+- Juni 2011 (AG 27. Juni 2011, BL 7. Juni 2011, BS 7. Juni 2011, SO 28. Juni 2011)
+am 1. Januar 2012.
 
 13
