@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung (Berufsbildungsgesetz, BBG)"
 short: "BBG"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20110101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 412.10
 
 (Berufsbildungsgesetz, BBG)
-vom 13. Dezember 2002 (Stand am 1. Januar 2011)
+vom 13. Dezember 2002 (Stand am 1. Januar 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 63 der Bundesverfassung1,
@@ -107,9 +107,7 @@ Dieses Gesetz fördert und entwickelt:
 a.
 
 ein Berufsbildungssystem, das den Einzelnen die berufliche und persönliche
-Entfaltung und die Integration in die Gesellschaft, insbesondere in die
-Arbeitswelt, ermöglicht und das ihnen die Fähigkeit und die Bereitschaft
-vermittelt, beruflich flexibel zu sein und in der Arbeitswelt zu bestehen;
+Entfaltung und die Integration in die Gesellschaft, insbesondere in die Arbeitswelt, ermöglicht und das ihnen die Fähigkeit und die Bereitschaft vermittelt, beruflich flexibel zu sein und in der Arbeitswelt zu bestehen;
 
 b.
 
@@ -124,8 +122,7 @@ Benachteiligungen von Menschen mit Behinderungen;
 d.
 
 die Durchlässigkeit zwischen verschiedenen Bildungsgängen und -formen
-innerhalb der Berufsbildung sowie zwischen der Berufsbildung und den
-übrigen Bildungsbereichen;
+innerhalb der Berufsbildung sowie zwischen der Berufsbildung und den übrigen Bildungsbereichen;
 
 e.
 
@@ -460,11 +457,10 @@ die Qualifikationsverfahren, Ausweise und Titel.
 3 Die Qualifikationsverfahren für die nicht formalisierten Bildungen orientieren sich
 
 an den entsprechenden Bildungsverordnungen.
-4 Die
+4 Die Bildungsverordnungen werden in Form eines Verweises nach Artikel 5 Ab-
 
-Bildungsverordnungen werden in Form eines Verweises nach Artikel 5
-Absatz 2 des Publikationsgesetzes vom 18. Juni 20045 in der Amtlichen Sammlung
-des Bundesrechts veröffentlicht.6
+satz 2 des Publikationsgesetzes vom 18. Juni 20045 in der Amtlichen Sammlung des
+Bundesrechts veröffentlicht.6
 
 3. Abschnitt: Anbieter
 Art. 20
@@ -533,14 +529,10 @@ bedarfsgerechtes Angebot an Berufsfachschulen.
 
 Freikurse ohne Lohnabzug besuchen. Der Besuch erfolgt im Einvernehmen mit dem
 Betrieb. Bei Uneinigkeit entscheidet der Kanton.
-4 Ist
+4 Ist eine lernende Person im Hinblick auf eine erfolgreiche Absolvierung der Be-
 
-eine lernende Person im Hinblick auf eine erfolgreiche Absolvierung der
-Berufsfachschule auf Stützkurse angewiesen, so kann die Berufsfachschule im
-Einvernehmen mit dem Betrieb und mit der lernenden Person den Besuch solcher
-Kurse anordnen. Bei Uneinigkeit entscheidet der Kanton. Der Besuch erfolgt ohne
-Lohnabzug.
-
+rufsfachschule auf Stützkurse angewiesen, so kann die Berufsfachschule im Einvernehmen mit dem Betrieb und mit der lernenden Person den Besuch solcher Kurse
+anordnen. Bei Uneinigkeit entscheidet der Kanton. Der Besuch erfolgt ohne Lohnabzug.
 5 Das Bundesamt bewilligt auf Antrag der Berufsverbände die Durchführung von
 
 interkantonalen Fachkursen, wenn dadurch das Bildungsziel besser erreicht und die
@@ -740,8 +732,7 @@ Gegenstand
 Die berufsorientierte Weiterbildung dient dazu, durch organisiertes Lernen:
 a.
 
-bestehende berufliche Qualifikationen zu erneuern, zu vertiefen und zu
-erweitern oder neue berufliche Qualifikationen zu erwerben;
+bestehende berufliche Qualifikationen zu erneuern, zu vertiefen und zu erweitern oder neue berufliche Qualifikationen zu erwerben;
 
 b.
 
@@ -761,8 +752,7 @@ Massnahmen des Bundes
 
 a.
 
-Personen bei Strukturveränderungen in der Berufswelt den Verbleib im
-Erwerbsleben zu ermöglichen;
+Personen bei Strukturveränderungen in der Berufswelt den Verbleib im Erwerbsleben zu ermöglichen;
 
 b.
 
@@ -852,13 +842,11 @@ Art. 39
 
 Eidgenössisches Berufsmaturitätszeugnis
 
-1 Das
+1 Das eidgenössische Berufsmaturitätszeugnis erhält, wer ein eidgenössisches Fä-
 
-eidgenössische Berufsmaturitätszeugnis erhält, wer ein eidgenössisches
-Fähigkeitszeugnis besitzt und die vom Bund anerkannte Berufsmaturitätsprüfung
+higkeitszeugnis besitzt und die vom Bund anerkannte Berufsmaturitätsprüfung
 bestanden oder ein gleichwertiges Qualifikationsverfahren erfolgreich durchlaufen
 hat.
-
 2 Es berechtigt nach den Bestimmungen des Fachhochschulgesetzes vom 6. Oktober
 
 199510 zum prüfungsfreien Zugang an eine Fachhochschule.
@@ -988,8 +976,7 @@ Bildung und Weiterbildung von Berufsbildungsverantwortlichen, insbesondere von L
 
 b.
 
-Forschung, Studien, Pilotversuche und Dienstleistungen im Bereich der
-Berufsbildung und der berufsorientierten Weiterbildung.
+Forschung, Studien, Pilotversuche und Dienstleistungen im Bereich der Berufsbildung und der berufsorientierten Weiterbildung.
 
 3 Der Bundesrat kann das Institut mit weiteren Aufgaben von gesamtschweizeri-
 
@@ -999,8 +986,7 @@ schem Interesse betrauen.
 auf die Bedürfnisse der Kantone und der Sprachregionen Rücksicht.
 5 Für Rechnung, Voranschlag und Finanzplanung des Instituts gilt das Finanzhaus-
 
-haltsgesetz vom 6. Oktober 198912. Der Bundesrat kann in besonderen Fällen
-Abweichungen vorsehen, soweit es die Aufgaben des Instituts rechtfertigen.
+haltsgesetz vom 6. Oktober 198912. Der Bundesrat kann in besonderen Fällen Abweichungen vorsehen, soweit es die Aufgaben des Instituts rechtfertigen.
 6 Für Bildungsangebote und Dienstleistungen des Instituts kann eine Gebühr erho-
 
 ben werden. Der Bundesrat erlässt die Ausführungsbestimmungen.
@@ -1167,9 +1153,7 @@ Art. 54
 Beiträge für Projekte zur Entwicklung der Berufsbildung
 und zur Qualitätsentwicklung
 
-Die Beiträge für Projekte zur Entwicklung der Berufsbildung nach Artikel 4
-Absatz 1 und die Beiträge für Projekte zur Qualitätsentwicklung nach Artikel 8
-Absatz 2 sind befristet.
+Die Beiträge für Projekte zur Entwicklung der Berufsbildung nach Artikel 4 Absatz 1 und die Beiträge für Projekte zur Qualitätsentwicklung nach Artikel 8 Absatz 2 sind befristet.
 
 15
 
@@ -1266,13 +1250,13 @@ b.
 
 zweckmässig organisiert ist;
 
-c.
-
-ausreichende Massnahmen zur Qualitätsentwicklung einschliesst.
-
 Berufsbildungsgesetz
 
+c.
+
 412.10
+
+ausreichende Massnahmen zur Qualitätsentwicklung einschliesst.
 
 2 Der Bundesrat kann weitere Bedingungen und Auflagen vorsehen. Er regelt die
 
@@ -1319,7 +1303,6 @@ Weiterbildung unterstützen.
 3 Der Bundesrat kann auf Antrag der zuständigen Organisation deren Berufsbil-
 
 dungsfonds für alle Betriebe der Branche verbindlich erklären und diese zur Entrichtung von Bildungsbeiträgen verpflichten. Dabei gelten sinngemäss die Bestimmungen des Bundesgesetzes vom 28. September 195616 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen.
-4 Voraussetzung für die Verbindlicherklärung ist, dass:
 
 16
 
@@ -1331,11 +1314,11 @@ SR 221.215.311
 
 Spezialausbildung
 
+4 Voraussetzung für die Verbindlicherklärung ist, dass:
+
 a.
 
-sich mindestens 30 Prozent der Betriebe mit mindestens 30 Prozent der
-Arbeitnehmenden und der Lernenden dieser Branche bereits finanziell am
-Bildungsfonds beteiligen;
+sich mindestens 30 Prozent der Betriebe mit mindestens 30 Prozent der Arbeitnehmenden und der Lernenden dieser Branche bereits finanziell am Bildungsfonds beteiligen;
 
 b.
 
@@ -1542,7 +1525,7 @@ Art. 71
 
 Eidgenössische Berufsmaturitätskommission
 
-Das Departement setzt eine eidgenössische Berufsmaturitätskommission ein. Die
+Der Bundesrat setzt eine eidgenössische Berufsmaturitätskommission ein.21 Die
 Kommission ist beratendes Organ in Fragen der Berufsmaturität, insbesondere in
 Fragen der Anerkennung von Qualifikationsverfahren.
 
@@ -1574,10 +1557,12 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 200421
+Datum des Inkrafttretens: 1. Januar 200422
 
 21
+22
 
+Fassung gemäss Ziff. I 6.2 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
 BRB vom 19. Nov. 2003
 
 23
@@ -1594,20 +1579,20 @@ I
 Folgende Erlasse werden aufgehoben:
 1.
 
-Bundesgesetz vom 19. April 197822 über die Berufsbildung
+Bundesgesetz vom 19. April 197823 über die Berufsbildung
 
 2.
 
-Bundesgesetz vom 19. Juni 199223 über Finanzhilfen an die Höheren Fachschulen im Sozialbereich
+Bundesgesetz vom 19. Juni 199224 über Finanzhilfen an die Höheren Fachschulen im Sozialbereich
 
 II
 Die nachstehenden Erlasse werden wie folgt geändert:
-…24
-
-22
+…25
 
 23
+
 24
+25
 
 24
 
