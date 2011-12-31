@@ -3,13 +3,13 @@ jurisdiction: "NW"
 number: "631.1"
 title: "Gesetz über die Rechte am Wasser"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/65087/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/65089/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12588"
 format: "pdf"
 ---
 
-631.1 Gesetz über die Rechte am Wasser (Wasserrechtsgesetz)
+631.1 Gesetz über die Rechte am Wasser (Wasserrechtsgesetz, WRG) 19
 vom 30. April 1967 1
 Die Landsgemeinde,
 gestützt auf Art. 52 der Kantonsverfassung, in Ausführung der Bundesgesetzgebung betreffend die Wasserbaupolizei
@@ -409,7 +409,7 @@ Art. 28
 Der Bewilligung des Regierungsrates bedürfen insbesondere:
 1.
 
-... 11
+… 11
 
 2.
 
@@ -434,15 +434,15 @@ wird;
 
 4.
 
-... 18
+… 18
 
 5.
 
-... 18
+… 18
 
 6.
 
-... 18
+… 18
 
 7.
 
@@ -908,10 +908,8 @@ Für die öffentlichen Wasserversorgungen haben die Gemeinden ein Reglement zu e
 
 Schiffahrt
 
-Art. 71 –73
+Art. 71 –73 … 14
 V.
-
-... 14
 
 FINANZIELLE BESTIMMUNGEN
 
@@ -973,7 +971,7 @@ b) übrige öffentliche Gewässer
 1 Die Kosten des gemäss Art. 19 Abs. 1 durch die Gemeinden zu besorgenden Unterhalts der öffentlichen Gewässer
 sind durch den Regierungsrat auf die Gemeinden zu verteilen, die daraus Nutzen ziehen.
 
-2 ... 10
+2 … 10
 
 Art. 78
 
@@ -983,7 +981,7 @@ Für die Korrektion bestehender und die Erstellung neuer öffentlicher Gewässer
 die Bauleitung, die Bauausführung und die Anpassungsarbeiten beitragsberechtigt.
 Art. 79
 
-... 15
+… 15
 
 Art. 80
 
@@ -1166,25 +1164,9 @@ Art. 98
 
 Anmerkung im Grundbuch
 
-1 Der Regierungsrat kann folgende öffentlichrechtliche Beschränkungen des Grundeigentums, sowie die einem
-Grundeigentümer mit Bedingungen und Auflagen bewilligten Abweichungen von solchen, im Grundbuch anmerken
-lassen:
-
-1.
-
-Duldung des Durchflusses eines überdeckten oberirdischen Gewässers (Art. 6);
-
-2.
-
-Bewilligung von Uferschutzbauten und Anlagen von Stützmauern, Brücken, Stegen und dergleichen (Art. 28 Ziff. 7);
-
-3.
-
-Unterhalts- und Perimeterpflicht an öffentlichen Gewässern (Art. 19 und Art. 74 bis 77);
-
-4.
-
-Verleihungen und Bewilligungen zur Nutzung der Gewässer (Art. 26 und Art. 28 Ziff. 2).
+1 Die zuständige Behörde oder Amtsstelle hat die zum Zweck des Vollzugs der Wasserrechtsgesetzgebung verfügten
+oder vereinbarten öffentlich-rechtlichen Eigentumsbeschränkungen gemäss Art. 20 Abs. 1 des Gesetzes über das
+Grundbuch 20 im Grundbuch anmerken zu lassen. 19
 2 Der Gemeinderat kann die Errichtung von Schutzzonen (Art. 61) im Grundbuch anmerken lassen.
 
 Art. 99
@@ -1299,3 +1281,12 @@ Fassung gemäss Landratsbeschluss vom 24. Oktober 2007, A 2007, 1734, A 2008, 92
 18
 
 Fassung gemäss Landratsbeschluss vom 1. April 2009, A 2009, 517, 1288; in Kraft seit 1. August 2009
+
+19
+
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1769; A 2012, 558, in Kraft seit 1. Januar 2012;
+vom Bund genehmigt am 25. Mai 2012
+
+20
+
+NG 214.1
