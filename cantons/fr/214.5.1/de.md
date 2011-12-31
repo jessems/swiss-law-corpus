@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "214.5.1"
 title: "Gesetz über das Grundbuch"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/26167/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/26170/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5730"
 format: "pdf"
 ---
@@ -32,20 +32,20 @@ Organisation
 1. KAPITEL
 Grundbuchkreise und Ämter
 Art. 1
+
 1. Grundbuchkreise
-1 Für die Führung des Grundbuches werden ein oder mehrere Kreise
+
+1
+
+Für die Führung des Grundbuches werden ein oder mehrere Kreise
 gebildet.
 2 Jeder Kreis umfasst ein für die Grundbuchführung zuständiges Amt 1) (das
 Amt).
 1) Heute: Grundbuchämter der Bezirke.
 
 Art. 2
-
 2. Ämter
-
-1
-
-Jedes Amt wird von einer Grundbuchverwalterin oder einem
+1 Jedes Amt wird von einer Grundbuchverwalterin oder einem
 Grundbuchverwalter geleitet.
 1
 
@@ -58,7 +58,7 @@ Grundbuch – G
 Die Grundbuchverwalterinnen und Grundbuchverwalter werden nach
 Stellungnahme der Aufsichtsbehörde über das Grundbuch (die
 Aufsichtsbehörde) angestellt; sie müssen im Besitz eines schweizerischen
-Lizentiats der Rechtswissenschaften sein.
+Lizenziats oder Masters der Rechtswissenschaften sein.
 3 In administrativen Belangen sind die Ämter von der zuständigen
 Direktion 1) (die Direktion) abhängig.
 1) Heute: Finanzdirektion.
@@ -91,7 +91,14 @@ Grundbuchverwalterin oder des Grundbuchverwalters und der
 Aufsichtsbehörde festgelegt werden.
 2 Als Adjunktin oder Adjunkt kann jede Person ernannt werden, die sich in
 einem Grundbuchamt die erforderliche Ausbildung angeeignet hat oder im
-Besitz eines Lizentiates der Rechtswissenschaften ist.
+Besitz
+eines
+schweizerischen
+Lizenziats
+oder
+Masters
+der
+Rechtswissenschaften ist.
 Art. 6 und 7
 …
 
@@ -197,7 +204,6 @@ Art. 14
 für eine Gemeinde oder einen Teil derselben.
 2 Dieser Beschluss wird vom Amt veröffentlicht.
 3 Mit der Veröffentlichung werden namentlich diejenigen Personen, die vor
-
 dem Inkrafttreten des Zivilgesetzbuches (1. Januar 1912) begründete, aber
 nicht eingetragene Rechte geltend machen, aufgerufen, die Eintragung zu
 
@@ -234,11 +240,8 @@ Die betroffenen Grundeigentümer sind verpflichtet, bei den Arbeiten für die
 Anlegung des eidgenössischen Grundbuches mitzuwirken.
 II. Vorbereitung der Anerkennungen
 Art. 17
-
 1. Ergänzung und Nachführung des Übergangskatasters
-
 1 Der Übergangskataster, der gemäss der Gesetzgebung über die amtliche
-
 Vermessung angelegt worden ist, wird von den Grundbuchverwalterinnen
 oder den Grundbuchverwaltern ergänzt und nachgeführt, indem sie:
 a) die Angaben über die Rechte auf dem Übergangskataster prüfen,
@@ -332,7 +335,7 @@ oder der Grundbuchverwalter, den Wert der Grundlasten in den
 III. Anerkennungsverfahren
 Art. 23
 1. Vorladung
-Die Grundbuchverwalterin oder der Grundbuchverwalter lädt zu den
+1 Die Grundbuchverwalterin oder der Grundbuchverwalter lädt zu den
 Anerkennungssitzungen vor:
 a) die Eigentümerinnen und Eigentümer der im Perimeter gelegenen
 Liegenschaften,
@@ -351,8 +354,6 @@ bestimmt.
 vorgeladen.
 4 In einfachen Fällen stellt die Grundbuchverwalterin oder der
 Grundbuchverwalter den vorzuladenden Personen eine Kopie des sie
-1
-
 7
 
 Grundbuch – G
@@ -406,19 +407,35 @@ Art. 26
 
 4. Öffentliche Urkunden
 
-Wenn die Bereinigung der Rechte oder die Begründung eines neuen
-Rechtes infolge Geltendmachung eines nicht eingetragenen Rechtes
-öffentliche Beurkundung erfordert, so kann die Grundbuchverwalterin oder
-der Grundbuchverwalter beurkunden und wendet dafür analog die
-Gesetzgebung über das Notariat an; die Urschrift dient dem Grundbuch als
-Beleg.
+1 Erfordert die Bereinigung der Rechte oder die Begründung eines neuen
+
+Rechtes infolge Geltendmachung eines nicht eingetragenen Rechtes eine
+öffentliche Beurkundung, so kann die Grundbuchverwalterin oder der
+Grundbuchverwalter beurkunden.
+
 8
 
 Grundbuch – G
 
-Art. 27
-
 214.5.1
+
+2 Als Ausschliessungsgründe gelten sinngemäss die Gründe nach Artikel 21
+
+des Gesetzes vom 20. September 1967 über das Notariat.
+3 Die öffentliche Urkunde besteht in einer Vereinbarung und, soweit nach
+Artikel 732 Abs. 2 ZGB erforderlich, in einem Plan. Die Vereinbarung
+kann die Form eines Blattes des Übergangskatasters haben. In der
+Vereinbarung werden das Datum, die Grundbuchverwalterin oder der
+Grundbuchverwalter und die Parteien oder ihre Vertreterinnen und
+Vertreter sowie die betreffenden Grundstücke, der Gegenstand der
+Vereinbarung, der Preis oder die Ausgleichszahlung und die Zahlungsart
+angegeben.
+4 Die Vereinbarung und gegebenenfalls der Plan werden von den Parteien
+unterzeichnet. Die Grundbuchverwalterinnen oder Grundbuchverwalter
+bescheinigen, dass die Vereinbarung in ihrer Anwesenheit abgeschlossen
+worden ist, und unterzeichnen die Urkunde.
+5 Die Urschrift der Urkunde dient dem Grundbuch als Beleg.
+Art. 27
 
 5. Schluss des Anerkennungsverfahrens
 
@@ -454,11 +471,19 @@ d) keine Fälle mehr hängig sind.
 Anerkennungskommission gegengezeichnet.
 IV. Auflage des eidgenössischen Grundbuches
 Art. 28
+
 1. Grundsatz
+
 Die Grundbuchverwalterin oder der Grundbuchverwalter erstellt, gestützt
 auf den anerkannten Übergangskataster, das eidgenössische Grundbuch und
 legt es nach Abschluss des Anerkennungsverfahrens öffentlich auf.
+9
+
+Grundbuch – G
+
 Art. 29
+
+214.5.1
 
 2. Veröffentlichungen
 
@@ -476,15 +501,7 @@ Rechte, sofern ihre Zustimmung eingeholt werden musste, und
 und
 5. die Eigentümerinnen und Eigentümer der an den Perimeter
 angrenzenden Liegenschaften.
-9
-
-Grundbuch – G
-
-214.5.1
-
-2
-
-Den Personen, die vor Inkrafttreten des ZGB begründete, aber nicht
+2 Den Personen, die vor Inkrafttreten des ZGB begründete, aber nicht
 eingetragene Rechte geltend gemacht haben, teilt die Grundbuchverwalterin
 oder der Grundbuchverwalter mit, ob diese eingetragen wurden.
 3 Für Personen, deren Adresse dem Grundbuch nicht bekannt ist und weder
@@ -495,12 +512,9 @@ Amtsblatt als Mitteilung.
 1) Heute: Kantonale Steuerverwaltung.
 
 Art. 30
-
 3. Dauer und Auflageakten
-
 1 Die Auflage dauert dreissig Tage.
 2 Die Auflageakten werden beim Amt hinterlegt. Sie enthalten namentlich:
-
 a) das Grundbuchblatt,
 b) den Übergangskataster und
 c) die Pläne.
@@ -513,6 +527,12 @@ Art. 31
 
 Die Auflage beschränkt sich auf die Übereinstimmung des Inhaltes des
 eidgenössischen Grundbuches mit
+10
+
+Grundbuch – G
+
+214.5.1
+
 a) der Liegenschaftsbeschreibung des Übergangskatasters und
 b) den Eintragungen, Vormerkungen und Anmerkungen des kantonalen
 Katasters unter Vorbehalt
@@ -529,20 +549,10 @@ Einsprache erheben.
 2 Einsprachen sind während der Auflage an die Grundbuchverwalterin oder
 den Grundbuchverwalter zu richten. Sie müssen begründet sein und klare
 Begehren enthalten.
-
-10
-
-Grundbuch – G
-
-214.5.1
-
 3 Nach der Auflage erhobene Einsprachen werden nur entgegengenommen,
-
 wenn die Verspätung begründet ist.
 4 Einsprachen können mündlich oder schriftlich erhoben werden.
-5
-
-Die Grundbuchverwalterin oder der Grundbuchverwalter führt ein
+5 Die Grundbuchverwalterin oder der Grundbuchverwalter führt ein
 Einsprachenverzeichnis mit den gefällten Entscheiden. Wird die Einsprache
 mündlich angebracht, so unterzeichnet die Einsprecherin oder der
 Einsprecher in diesem Verzeichnis.
@@ -553,7 +563,9 @@ b) Entscheid
 1 Die Grundbuchverwalterin oder der Grundbuchverwalter entscheidet über
 
 die Einsprachen.
+
 2 Betrifft die Gutheissung einer Einsprache den Inhalt von Rechten Dritter,
+
 so holt die Grundbuchverwalterin oder der Grundbuchverwalter, unter
 Vorbehalt gesetzlicher Ausnahmen, deren Zustimmung ein. Wird die
 Zustimmung verweigert, so wird die Einsprache abgewiesen.
@@ -562,7 +574,14 @@ mündlich angebrachte und sofort gutgeheissene Einsprachen. Wird die
 Einsprache abgewiesen, so wird dies mit einem begründeten Entscheid mit
 Angabe der Beschwerdeinstanz und der Beschwerdefrist gegen
 Empfangsschein mitgeteilt.
+
+11
+
+Grundbuch – G
+
 Art. 34
+
+214.5.1
 
 6. Beschwerde
 
@@ -576,21 +595,18 @@ Appellationshof des Kantonsgerichts angefochten werden; der Artikel 75a
 Abs. 2 ist anwendbar.
 V. Inkraftsetzung des eidgenössischen Grundbuches und Kosten
 Art. 35
+
 1. Beschluss
-Sobald die Entscheide über Einsprachen gefällt sind, beschliesst der
-Staatsrat die Inkraftsetzung des eidgenössischen Grundbuches für die
-betroffene Gemeinde oder den Teil derselben.
-2 Der Beschluss wird im Amtsblatt veröffentlicht. Er enthält:
-a) das Datum der Inkraftsetzung des eidgenössischen Grundbuches,
-b) die Mitteilung, dass die hängigen Beschwerden vorbehalten sind, und
+
 1
 
-11
-
-Grundbuch – G
-
-214.5.1
-
+Sobald die Entscheide über Einsprachen gefällt sind, beschliesst die
+Grundbuchverwalterin oder der Grundbuchverwalter die Inkraftsetzung des
+eidgenössischen Grundbuches und der neuen Parzellarvermessung für die
+betroffene Gemeinde oder den betroffenen Gemeindeteil.
+2 Der Beschluss wird im Amtsblatt veröffentlicht. Er enthält:
+a) das Datum der Inkraftsetzung,
+b) die Mitteilung, dass die hängigen Beschwerden vorbehalten sind, und
 c) die Mitteilung, dass die im Grundbuch nicht eingetragenen dinglichen
 Rechte gemäss Artikel 36 aufgehoben werden, sofern sie nicht
 innerhalb von zwei Monaten ab Veröffentlichung eingetragen oder
@@ -615,6 +631,13 @@ vom Staat übernommen. Ausgenommen sind die Kosten für
 a) die Anwesenheit der Person, die die Gemeinde an den
 Anerkennungssitzungen vertritt; diese werden von der Gemeinde
 übernommen,
+
+12
+
+Grundbuch – G
+
+214.5.1
+
 b) die Ausfertigung von Urkunden oder Plänen; diese werden von den
 Begünstigten übernommen,
 c) die Nachführung und Neuausfertigung der Grundpfandtitel und
@@ -633,21 +656,11 @@ amtliche Vermessung inbegriffen.
 2. KAPITEL
 Verfahren nach erfolgter Güterzusammenlegung
 Art. 38
-
 1. Anwendungsbereich
-
 1 Die folgenden Bestimmungen sind anwendbar, wenn das eidgenössische
-
 Grundbuch nach erfolgter Güterzusammenlegung angelegt wird.
 2 Die Bestimmungen der Gesetzgebung über die Bodenverbesserungen und
-
 über die amtliche Vermessung bleiben vorbehalten.
-12
-
-Grundbuch – G
-
-214.5.1
-
 Art. 39
 
 2. Anlegung des Übergangsregisters
@@ -669,6 +682,12 @@ Gesetzgebung über die Bodenverbesserungen:
 a) kontrolliert die Grundbuchverwalterin oder der Grundbuchverwalter
 den Wortlaut der rechtlichen Angaben aus dem Übergangskataster und
 ergänzt ihn nötigenfalls,
+13
+
+Grundbuch – G
+
+214.5.1
+
 b) bereinigt die Grundbuchverwalterin oder der Grundbuchverwalter die
 dinglichen Rechte, die Vormerkungen und Anmerkungen, sofern diese
 nicht bereits von der Schätzungskommission behandelt wurden, und
@@ -692,13 +711,6 @@ Unmittelbar nach Beendigung der Anerkennungen wird das
 sinngemäss.
 2 Die Auflage beschränkt sich auf die Übereinstimmung des Inhaltes des
 Übergangsregisters:
-
-13
-
-Grundbuch – G
-
-214.5.1
-
 a) unter Vorbehalt von Artikel 39 Abs. 4 Bst. c mit den Angaben, die
 Gegenstand der Auflage des Übergangskatasters und der Auflage der
 Grundpfandrechte waren, und
@@ -712,15 +724,18 @@ Löschungen und neuen Eintragungen.
 Auflage des Übergangsregisters auch auf die Übertragung der
 Grundpfandrechte.
 Art. 42
-
 d) Inkraftsetzung
-
-1 Sobald die Entscheide über die Einsprachen gefällt sind, beschliesst der
-
-Staatsrat die Inkraftsetzung des Übergangsregisters.
+1 Sobald die Entscheide über die Einsprachen gefällt sind, beschliesst die
+Grundbuchverwalterin oder der Grundbuchverwalter die Inkraftsetzung des
+Übergangsregisters.
 2 Der Beschluss wird im Amtsblatt veröffentlicht. Er enthält
-
 a) das Datum der Inkraftsetzung,
+14
+
+Grundbuch – G
+
+214.5.1
+
 b) die Mitteilung, dass die hängigen Beschwerden vorbehalten sind, und
 c) die
 Aufforderung
@@ -751,24 +766,12 @@ Ergebnis
 der
 neuen
 Parzellarvermessung.
-
-14
-
-214.5.1
-
-Grundbuch – G
-
 Art. 44
-
 b) Inkraftsetzung
-
-Der Staatsrat beschliesst die Inkraftsetzung
-Grundbuches. Artikel 35 ist analog anwendbar.
+Die Grundbuchverwalterin oder der Grundbuchverwalter beschliesst die
+Inkraftsetzung des eidgenössischen Grundbuches und der neuen
+Parzellarvermessung nach Artikel 35, der sinngemäss gilt.
 Art. 45
-
-des
-
-eidgenössischen
 
 4. Kosten
 
@@ -786,7 +789,15 @@ des Grundbuchs und erstellt zu diesem Zweck neue Blätter; Artikel 17 Abs.
 1 und 2 gilt sinngemäss.
 2 Die neuen Blätter werden öffentlich aufgelegt. Die Artikel 29–34 gelten
 sinngemäss, mit Ausnahme von Artikel 29 Bst. b.
+
+15
+
+Grundbuch – G
+
+214.5.1
+
 3
+
 Die Auflage beschränkt sich auf die Übereinstimmung der
 Liegenschaftsbeschreibung
 mit
@@ -795,39 +806,59 @@ Ergebnis
 der
 neuen
 Parzellarvermessung.
-4 Der Staatsrat beschliesst die Inkraftsetzung der Änderungen gemäss
-Artikel 35, der sinngemäss gilt.
+4 Die Grundbuchverwalterin oder der Grundbuchverwalter beschliesst die
+Inkraftsetzung der Änderungen nach Artikel 35, der sinngemäss gilt.
+ZWEITER TITEL b
+Öffentliche Bereinigungsverfahren
+Art. 45b
+1 Der Staatsrat ordnet die öffentlichen Bereinigungsverfahren an (Art. 976c
+Abs. 1 ZGB).
+2 Die Grundbuchverwalterin oder der Grundbuchverwalter erstellt für die
+betroffenen Grundstücke einen Übergangskataster nach den Vorschriften,
+die für das Verfahren zur Anlegung des eidgenössischen Grundbuchs
+gelten.
+3 Die Artikel 14–37 gelten sinngemäss für das Verfahren und die Kosten,
+unter folgenden Vorbehalten:
+a) Weigern sich Grundeigentümerinnen und Grundeigentümer oder
+Berechtigte offensichtlich ohne triftigen Grund, der von der
+Grundbuchverwalterin oder vom Grundbuchverwalter vorgeschlagenen
+Bereinigung der Eintragungen zuzustimmen, so kann diese oder dieser
+ihnen mit einer Verfügung eröffnen, dass diese Bereinigung
+vorgenommen wird.
+b) Diese Verfügung kann innert 30 Tagen mit einer schriftlichen und
+begründeten Einsprache an die Grundbuchverwalterin oder den
+Grundbuchverwalter angefochten werden.
+c) Der Einspracheentscheid kann innert 30 Tagen mit Beschwerde ans
+Gericht angefochten werden.
+
+16
+
+Grundbuch – G
+
+214.5.1
+
 DRITTER TITEL
 Führung des Eidgenössischen Grundbuches
 1. KAPITEL
 Dokumente des Grundbuches
 Art. 46
-
 1. Im Allgemeinen
-
-1 Die Dokumente des Grundbuches werden nach Gemeinden geführt.
-2 Das Tagebuch, das Pfändungsregister, das Register mit den vorläufigen
-
-Eintragungen, das Berichtigungsregister und das Register für die
-Korrespondenz werden bezirksweise geführt. Die Belege werden
-bezirksweise klassiert.
-
-15
-
-Grundbuch – G
-
+1 Die Dokumente des Grundbuches werden nach Gemeinden oder
+Gemeindeteilen geführt.
+2 Das Tagebuch und das Register mit den vorläufigen Eintragungen werden
+bezirksweise geführt. Die Belege werden bezirksweise klassiert.
+3 Das Tagebuch und das Hauptbuch werden elektronisch geführt. Die
+Einzelheiten werden im Ausführungsreglement festgelegt.
 Art. 47
-
-214.5.1
 
 2. Sprache
 
-1 Die gemeindeweisen Register werden nur in einer Sprache geführt.
-2 Diese Sprache wird im Ausführungsreglement bestimmt. Massgebend ist
+1 Die Register nach Gemeinden oder Gemeindeteilen werden nur in einer
 
+Sprache geführt.
+2 Diese Sprache wird im Ausführungsreglement bestimmt. Massgebend ist
 insbesondere die Sprache der Mehrheit der Gemeindeeinwohner.
 3 Das Ausführungsreglement kann diesbezüglich geändert werden, wenn
-
 die betreffende Gemeindebehörde dies verlangt und eine wesentliche und
 vermutlich dauernde Änderung in der sprachlichen Zusammensetzung der
 Einwohner der Gemeinde eingetreten ist. Die Übersetzung der Register
@@ -839,12 +870,30 @@ Art. 48
 
 3. Sicherheit
 
-1 Es sind die notwendigen Massnahmen zu treffen, um die Dokumente vor
+1 Es sind die notwendigen Massnahmen zu treffen, um die Grundbuchdaten
 
-Verlust und Zerstörung zu schützen. Insbesondere ist periodisch ein Doppel
-der wichtigsten Dokumente anzulegen.
-2 Die Einzelheiten werden durch Weisungen der Aufsichtsbehörde geregelt.
+vor Verlust und Zerstörung zu schützen.
+2
+Die
+Sicherung
+der
+digitalen
+Daten
+wird
+gemäss
+Informatiksicherheitskonzept des Staates gewährleistet.
+3
+Periodisch ist in Papierform ein Doppel der wichtigsten
+Grundbuchdokumente anzulegen. Die Einzelheiten werden in Weisungen
+der Aufsichtsbehörde geregelt.
+
+17
+
+Grundbuch – G
+
 Art. 49
+
+214.5.1
 
 4. Hauptbuch
 
@@ -854,30 +903,28 @@ Art. 50
 
 5. Ergänzende Dokumente
 a) Plan
-Die Pläne nach Artikel 942 ZGB werden gemäss der Gesetzgebung über die
-amtliche Vermessung erstellt.
+
+…
 Art. 51
+
 b) Belege
+
+1
+
 Die Belege werden nach der zeitlichen Reihenfolge ihrer Einreichung
 numeriert und klassiert.
 2…
+Art. 52
+
+c) Liegenschaftsbeschreibung
+
 1
 
-Art. 52
-c) Liegenschaftsbeschreibung
 Die Liegenschaftsbeschreibung wird auf dem Blatt des Hauptbuches
 eingetragen.
 2 Sie enthält insbesondere
 a) die Plannummern,
 b) den Lokal- oder Strassennamen,
-1
-
-16
-
-Grundbuch – G
-
-214.5.1
-
 c) die Gebäudebeschreibung und die Gebäudenummer,
 d) die Bemerkungen betreffend die Parzellarvermessung gemäss der
 Gesetzgebung über die amtliche Vermessung und
@@ -887,17 +934,22 @@ Beschreibung der Liegenschaften oder selbständigen und dauernden Rechte
 an.
 4…
 Art. 53
+
 6. Hilfsregister
-Die Vorschriften für die Hilfsregister nach Bundesgesetzgebung werden im
-Ausführungsreglement festgelegt.
-Art. 53a 7. Technische Hilfsmittel
-Der Staatsrat kann beschliessen, dass das Grundbuch mit Hilfe der
-elektronischen Datenverarbeitung durchgeführt wird.
+
+Das Ausführungsreglement kann die Führung von Hilfsregistern vorsehen.
+Art. 53a 7. Abfrage über das Internet
+1…
 1bis Jedermann kann direkt über das Internet abfragen, wer im Grundbuch
 als Eigentümer eines Grundstücks eingetragen ist, und die
 Liegenschaftsbeschreibung einsehen.
 2 Das Ausführungsreglement regelt die Einzelheiten.
-1
+
+18
+
+Grundbuch – G
+
+214.5.1
 
 2. KAPITEL
 Grundbuchliche Verrichtungen
@@ -913,37 +965,38 @@ vorsehen.
 3…
 Art. 55
 b) Stockwerkeinheiten
-1 Werden Stockwerkeinheiten vor Erstellung des Gebäudes aufgenommen
-(Art. 33c Grundbuchverordnung), so sorgt die Grundbuchverwalterin oder
-der Grundbuchverwalter dafür, dass ihr oder ihm die Fertigstellung des
-Gebäudes von den Eigentümerinnen und Eigentümern mitgeteilt wird,
-17
+Die amtliche Bestätigung nach Artikel 68 Abs. 2 GBV wird von der
+Oberamtfrau oder vom Oberamtmann ausgestellt.
+Art. 55a 1bis. Gesamtpfandrechte
+Ein Gesamtpfandrecht auf mehreren Grundstücken in verschiedenen
+Grundbuchkreisen wird von der Grundbuchverwalterin oder von dem
+Grundbuchverwalter errichtet, bei der oder dem die Eintragung angemeldet
+wird (Art. 61 Abs. 1).
+Art. 55b
+
+1ter. Gesetzliche Grundpfandrechte
+
+1
+
+Die gesetzlichen Pfandrechte werden gleich dargestellt wie die
+vertraglichen Pfandrechte.
+2 Gehen diese Pfandrechte den vertraglichen Pfandrechten im Rang vor, so
+ist der Rang wie folgt anzugeben: «Rang 0».
+Art. 55c 1quater. Entkräftete Titel
+Entkräftete oder gelöschte Titel, die der berechtigten Person nicht
+ausgehändigt werden (Art. 152 Abs. 3 und 4 GBV), werden vernichtet.
+Art. 56
+2. Vorläufige Eintragungen
+Die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident urteilt
+über Begehren um vorläufige Eintragungen im Grundbuch.
+
+19
 
 Grundbuch – G
 
-214.5.1
-
-allenfalls mit dem Aufteilungsplan und der amtlichen Bestätigung nach
-Artikel 33b Abs. 2 Grundbuchverordnung. Die amtliche Bestätigung wird
-von der Oberamtfrau oder vom Oberamtmann ausgestellt.
-2 Wird innerhalb von drei Monaten der Aufforderung nach Artikel 33c
-Abs. 4 Grundbuchverordnung nicht nachgekommen, so verlangt die
-Grundbuchverwalterin
-oder
-der
-Grundbuchverwalter
-von
-der
-Bezirksgerichtspräsidentin oder vom Bezirksgerichtspräsidenten die
-Ermächtigung, das Stockwerkeigentum in gewöhnliches Miteigentum
-zurückzuführen.
-Art. 56
-
-2. Vorläufige Eintragungen
-
-Die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident urteilt
-über Begehren um vorläufige Eintragungen im Grundbuch.
 Art. 57
+
+214.5.1
 
 3. Anzeigen
 
@@ -954,13 +1007,19 @@ Art. 58
 
 4. Bescheinigungen
 
-Auf Verlangen versieht das Amt eine oder mehrere Kopien des Beleges mit
-dem Datum und in Kurzform mit dem Inhalt der vorgenommenen
+1
+
+Auf Verlangen versieht das Amt eine oder mehrere Kopien des Beleges
+mit dem Datum und in Kurzform mit dem Inhalt der vorgenommenen
 Verrichtungen.
+2 Ist die Ausfertigung in elektronischer Form abgegeben worden, so erfolgt
+die Mitteilung auf elektronischem Weg (Art. 38 Bst. b Ziff. 2 GBV).
 Art. 59
+
 5. Berichtigungen
+
 Die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident ist die
-gemäss den Artikeln 976 und 977 ZGB zuständige richterliche Instanz.
+gemäss den Artikeln 976b und 977 ZGB zuständige richterliche Instanz.
 Art. 59a
 
 6. Veröffentlichungen
@@ -976,12 +1035,6 @@ Geometer beziehungsweise von der Grundbuchverwalterin oder vom
 Grundbuchverwalter beurkundet wird;
 c) der Erwerb von Miteigentumsanteilen oder Stockwerkeigentum von
 geringer Bedeutung, insbesondere wenn diese der Inhaberin oder dem
-18
-
-Grundbuch – G
-
-214.5.1
-
 Inhaber nur die Nutzung eines Parkplatzes, einer Garage, eines Kellers
 oder eines ähnlichen Lokals einräumen.
 Art. 59b
@@ -995,6 +1048,13 @@ Erklärung mit den zu veröffentlichenden Angaben beigelegt werden; die
 Direktion entwirft zu diesem Zweck ein Formular.
 2 Fehlt diese Erklärung, so schiebt die Grundbuchverwalterin oder der
 Grundbuchverwalter die Eintragung auf, die in einer Frist von zehn Tagen
+
+20
+
+Grundbuch – G
+
+214.5.1
+
 zu ergänzen ist. Wird die Erklärung erneut nicht eingereicht, so weist der
 Grundbuchverwalter das Eintragungsbegehren ab.
 3 Im Übrigen wird das Verfahren im Ausführungsreglement geregelt.
@@ -1003,51 +1063,41 @@ Voraussetzungen für grundbuchliche Verrichtungen
 Art. 60
 
 1. Anmeldungen
-a) Unzulässigkeit
-Die Grundbuchverwalterin oder der Grundbuchverwalter erklärt die
-Anmeldung insbesondere dann als unzulässig, wenn:
-a) sie nicht klar ist,
-b) für Verrichtungen nicht getrennte Eintragungsbegehren gestellt werden,
-c) sie nicht unterzeichnet ist, oder
-d) trotz Aufforderung das Eintragungsbegehren nicht fristgerecht in der
-Sprache des Hauptbuches nachgereicht wird.
+a) Sprache
+Die Grundbuchverwalterin oder der Grundbuchverwalter kann auf ein
+Begehren, das in der anderen Amtssprache des Kantons eingereicht wird,
+eintreten.
 Art. 61
-
 b) Anmeldungen zur Eintragung von Gesamtpfandrechten
-
 1 Soll ein Gesamtpfandrecht auf mehreren Grundstücken in verschiedenen
-
-Grundbuchkreisen errichtet werden, so ist die Eintragung zuerst bei dem
-Amt anzumelden, in dessen Zuständigkeit die grössere Fläche der zu
-verpfändenden Grundstücke liegt. Die betreffende Grundbuchverwalterin
-oder der betreffende Grundbuchverwalter veranlasst von Amtes wegen die
-Eintragung in den anderen Grundbuchkreisen.
+Grundbuchkreisen
+errichtet
+werden,
+so
+veranlasst
+die
+Grundbuchverwalterin oder der Grundbuchverwalter, bei der bzw. bei dem
+die Eintragung angemeldet worden ist (Art. 110 Abs. 2 GBV), von Amtes
+wegen die Eintragung in den anderen Grundbuchkreisen (Art. 110 Abs. 4
+GBV).
 2 Das Datum der ersten Anmeldung ist für alle Grundstücke das Datum der
 Eintragung.
-
-19
-
-Grundbuch – G
-
 Art. 62
-
-214.5.1
 
 c) Anmeldungen in Zusammenhang mit öffentlichen Urkunden
 
 1 Die mit der öffentlichen Beurkundung beauftragten Personen melden die
 
 von ihnen beurkundeten Geschäfte zur Eintragung an.
+
 2...
 
 Art. 63
 
 2. Urkunde
 a) Sprache
-Werden Urkunden zur Eintragung angemeldet, die weder in französischer
-noch in deutscher Sprache abgefasst sind, so kann die
-Grundbuchverwalterin oder der Grundbuchverwalter die Übersetzung in
-eine der beiden Sprachen verlangen.
+
+…
 Art. 64
 
 b) Notarielle Urkunden – Urkunden von Behörden
@@ -1060,6 +1110,13 @@ Ausnahmefällen beglaubigte Kopien von Beilagen zu Urkunden verlangen
 2 Werden durch Urkunden Liegenschaften abgeändert, geteilt oder vereinigt
 oder wird ein selbständiges und dauerndes Baurecht auf einem Grundstück
 aufgenommen oder abgeändert, so ist der für das Amt bestimmten
+
+21
+
+Grundbuch – G
+
+214.5.1
+
 Ausfertigung ein Verbal beizulegen; dieses muss gemäss der Gesetzgebung
 über die amtliche Vermessung erstellt werden.
 3 Begehren, Ermächtigungen und andere Erklärungen von Behörden sind
@@ -1069,58 +1126,57 @@ Art. 65
 c) Privaturkunden
 
 1 Privaturkunden sind im Original oder in beglaubigter Kopie einzureichen.
-2
+2…
 
-Sind die Unterschriften der Grundbuchverwalterin oder dem
-Grundbuchverwalter nicht bekannt und nicht vor ihr oder ihm hingesetzt
-worden, so kann sie oder er deren Beglaubigung verlangen.
 Art. 66
 
 3. Entscheide über Unzulässigkeit und Abweisungen
 
-1
-
-Muss eine Anmeldung von der Grundbuchverwalterin oder vom
-Grundbuchverwalter als unzulässig erklärt oder abgewiesen werden, so ist
-dies der anmeldenden Person und allen Betroffenen unter Angabe der
-Gründe, der Beschwerdeinstanz und der Beschwerdefrist gegen
-Empfangsschein mitzuteilen.
-2 Nach erfolgter Abweisung schiebt die Grundbuchverwalterin oder der
-Grundbuchverwalter die Eintragung von Anmeldungen ins Hauptbuch auf,
-wenn diese Anmeldungen das Recht der abgewiesenen Anmeldung
-einschränken, und zwar:
-
-20
-
-Grundbuch – G
-
-214.5.1
-
-a) während vierzig Tagen nach der Abweisung, wenn die Anmeldungen
-innert dieser Frist erfolgen, oder
-b) bei Beschwerden bis zum rechtskräftigen Beschwerdeentscheid.
+…
+3 a. KAPITEL
+Elektronischer Geschäftsverkehr
+Art. 66a
+1 Das Amt kann den Geschäftsverkehr nach Artikel 38 GBV auf
+elektronischem Weg abwickeln.
+2 Die Zustellungen nach Artikel 38 Bst. b GBV dürfen nur dann auf
+elektronischem Weg erfolgen, wenn auch die Eingabe elektronisch
+übermittelt worden ist und sich die Zustellung an die Gesuchstellenden
+richtet.
+3 Bei elektronischen Eingaben ist eine gemischte Einreichung von
+elektronischen Belegen und solchen in Papierform (Art. 42 GBV) nicht
+zulässig.
 4. KAPITEL
 Beschwerde an die Aufsichtsbehörde
 Art. 67
-
 1. Vertretung
-
 1 Die Beschwerde führende Person kann selbst Beschwerde einreichen oder
-
 sich vertreten lassen von:
 a) einer Notarin oder einem Notar oder einer zur Ausübung des
 Anwaltsberufs im Kanton befugten Person, oder
 b) einer amtlichen Geometerin oder einem amtlichen Geometer, wenn
 diese oder dieser eine für unzulässig erklärte oder abgewiesene
 Urkunde ausgefertigt hat.
-2 Die beauftragte Person weist sich über ihre Befugnisse mit einer
+
+22
+
+Grundbuch – G
+
+214.5.1
+
+2
+
+Die beauftragte Person weist sich über ihre Befugnisse mit einer
 schriftlichen Vollmacht aus, die mit der Beschwerde einzureichen ist. Weist
 sie sich nicht durch Vollmacht aus, so setzt ihr das mit der Abklärung
 beauftragte Mitglied der Aufsichtsbehörde (die mit der Abklärung
 beauftragte Person) unter Androhung der Verwirkung eine kurze Frist, die
 Vollmacht nachzureichen.
 Art. 68
+
 2. Berechnung der Fristen
+
+1
+
 Die Beschwerdefrist beginnt mit dem Tag nach der Zustellung des
 Entscheides zu laufen.
 2 Die Beschwerdefrist ist gewahrt, wenn die Beschwerde spätestens am
@@ -1134,23 +1190,11 @@ Werktag.
 können Fristen aufgeschoben werden.
 5 Die Frist kann gemäss der Gesetzgebung über das Verfahren für
 Verwaltungsbeschwerden wiederhergestellt werden.
-1
-
-21
-
-Grundbuch – G
-
 Art. 69
-
-214.5.1
-
 3. Form
-
 1 Die Beschwerdeschrift ist in drei Ausfertigungen mit der Post an den Sitz
-
 der Aufsichtsbehörde zu senden oder dort einzureichen.
 2 Die Beschwerdeschrift muss insbesondere
-
 a) den angefochtenen Entscheid nennen,
 b) Begehren enthalten,
 c) begründet sein,
@@ -1163,7 +1207,13 @@ Beschwerdeschrift beizulegen.
 Inhalt, so setzt die mit der Abklärung beauftragte Person der Beschwerde
 führenden Person unter Androhung der Verwirkung eine kurze Frist, um
 das Versäumte nachzuholen.
+23
+
+Grundbuch – G
+
 Art. 70
+
+214.5.1
 
 4. Kostenvorschuss
 
@@ -1175,11 +1225,8 @@ leisten.
 3 Wird der Kostenvorschuss nicht innert der festgesetzten Frist geleistet, so
 wird die Beschwerde für unzulässig erklärt.
 Art. 71
-
 5. Stellungnahmen
-
 1
-
 Wird ein Entscheid der Grundbuchverwalterin oder des
 Grundbuchverwalters angefochten oder die Amtsführung gerügt, so wird
 ihr oder ihm eine Ausfertigung der Beschwerde zugestellt. Die
@@ -1190,15 +1237,7 @@ b) das Aktenheft, insbesondere den Empfangsschein des Entscheides der
 Abweisung oder der Unzulässigkeit und
 c) die Angaben betreffend Identität der Personen, deren Interessen bei
 Gutheissung der Beschwerde betroffen sein könnten.
-
-22
-
-Grundbuch – G
-
-214.5.1
-
 2 Ist die Beschwerde nicht offensichtlich unzulässig oder unbegründet, so
-
 wird sie den Personen, deren Rechte mit der Gutheissung der Beschwerde
 betroffen werden, zur Stellungnahme zugestellt.
 Art. 72
@@ -1208,13 +1247,11 @@ Art. 72
 1 Die mit der Abklärung beauftragte Person trifft die Massnahmen für die
 
 Entscheidfindung.
-Die Aufsichtsbehörde entscheidet ohne Verhandlung und kann eine
+2 Die Aufsichtsbehörde entscheidet ohne Verhandlung und kann eine
 offensichtlich unzulänglich begründete Beschwerde mit summarisch
 begründetem Entscheid abweisen.
 3 Der Entscheid kann auf dem Zirkularweg getroffen werden, sofern nicht
 ein Mitglied die Besprechung verlangt.
-2
-
 Art. 72a
 
 7. Präsidialentscheid
@@ -1226,11 +1263,16 @@ Beschwerde;
 b) Verfahren als erledigt zu erklären, die infolge Rückzugs oder Einigung
 unter den Parteien oder aus anderen Gründen gegenstandslos geworden
 sind.
+24
+
+Grundbuch – G
+
+214.5.1
+
 2 Der Präsidialentscheid kann summarisch begründet werden.
+
 Art. 73
-
 8. Wirkung des Entscheides
-
 Wird die Beschwerde gutgeheissen, so hebt die Aufsichtsbehörde den
 angefochtenen Entscheid auf und verlangt von der Grundbuchverwalterin
 oder vom Grundbuchverwalter, dem Begehren nachzukommen.
@@ -1249,14 +1291,7 @@ d) bei Abweisung der Beschwerde, die eine Verrichtung im Grundbuch
 verlangte, den übrigen betroffenen Personen.
 2 Die Aufsichtsbehörde sorgt dafür, dass diese Entscheide in neutraler Form
 veröffentlicht werden.
-
-23
-
-Grundbuch – G
-
 Art. 75
-
-214.5.1
 
 10. Kosten
 
@@ -1275,18 +1310,22 @@ die Umstände rechtfertigen.
 4 Gegen die Kostenfestsetzungsentscheide der Aufsichtsbehörde kann
 vorgängig bei dieser Behörde Einsprache erhoben werden, sofern nur dieser
 Teil des Entscheides angefochten wird.
+
+25
+
+Grundbuch – G
+
+214.5.1
+
 KAPITEL 4a
 Beschwerde an das Kantonsgericht
 Art. 75a
 1 Die Entscheide der Aufsichtsbehörde können mit Beschwerde an einen
-
 Appellationshof des Kantonsgerichts angefochten werden.
+2
 Das Verfahren richtet sich nach dem Gesetz über die
 Verwaltungsrechtspflege; der Artikel 67 dieses Gesetzes ist jedoch
 anwendbar.
-
-2
-
 5. KAPITEL
 Gebühren
 Art. 76
@@ -1299,16 +1338,9 @@ a) bei Eigentumsübertragung
 1. unter Lebenden (Kauf, Tausch, Schenkung, Abtretung, Teilung,
 Fusion von Gesellschaften usw.), oder
 2. von Todes wegen bei Vermächtnissen;
-b) bei Errichtung von Grundpfandrechten.
-24
-
-Grundbuch – G
-
-214.5.1
-
-2
-
-Der Erwerb dinglicher Rechte im Erbgang oder der gesetzlichen
+b) bei Errichtung von Grundpfandrechten, mit Ausnahme der Pfandrechte
+zur Sicherung öffentlich-rechtlicher Forderungen.
+2 Der Erwerb dinglicher Rechte im Erbgang oder der gesetzlichen
 Nutzniessung sowie Berichtigungen der Titulatur (Namensänderung infolge
 Heirat, Namensänderung einer Firma) sind von verhältnismässigen
 Gebühren befreit.
@@ -1324,7 +1356,15 @@ b) Grundpfandrechte: auf dem grundpfandgesicherten Betrag.
 2 Sie werden festgesetzt für
 a) einen Wert bis Fr. 200 000.– auf 1,5‰
 b) einen Wert ab Fr. 200 000.– auf 1‰
+
+26
+
+Grundbuch – G
+
+214.5.1
+
 3 Die Beträge, auf denen die verhältnismässige Gebühr erhoben wird, sind
+
 auf die nächsten Fr. 1000.– aufzurunden.
 4 Für Tauschverträge wird die verhältnismässige Gebühr einzig auf dem
 höheren Wert oder dem höheren Steuerwert erhoben.
@@ -1345,7 +1385,6 @@ b) Feste Gebühren
 
 wenn die verhältnismässige Gebühr geschuldet ist.
 2…
-
 Art. 79
 
 2. Schuldnerin oder Schuldner
@@ -1359,12 +1398,6 @@ Art. 80
 Die Gebühren sind innert dreissig Tagen zahlbar. Nach Ablauf dieser Frist
 wird ein Verzugszins geschuldet, dessen Satz dem in Anwendung von
 Artikel 207 Abs. 3 des Gesetzes vom 6. Juni 2000 über die direkten
-25
-
-Grundbuch – G
-
-214.5.1
-
 Kantonssteuern festgesetzten Satz entspricht. Die Inkassokosten gehen
 ebenfalls zu Lasten der Schuldnerin oder des Schuldners.
 Art. 81
@@ -1380,6 +1413,13 @@ schriftlich an das Amt zu richten.
 Einspracheentscheid des Amtes wird schriftlich eröffnet;
 ausgenommen sind mündlich angebrachte und sofort gutgeheissene
 Einsprachen. Wird die Einsprache abgewiesen, so wird dies mit einem
+
+27
+
+214.5.1
+
+Grundbuch – G
+
 begründeten Entscheid mit Angabe der Beschwerdeinstanz und der
 Beschwerdefrist gegen Empfangsschein mitgeteilt.
 Art. 82
@@ -1393,12 +1433,9 @@ Art. 83
 c) Wirkungen
 
 …
-Art. 83a
-
-5. Gesetzliches Grundpfand
-
-Die Gebühren werden durch ein gesetzliches Grundpfand ohne Eintragung
-garantiert, das sämtlichen eingetragenen Grundpfandrechten vorgeht.
+Art. 83a 5. Gesetzliches Grundpfandrecht
+Die Gebühren werden durch ein gesetzliches Grundpfandrecht ohne
+Eintragung garantiert (Art. 324 EGZGB).
 VIERTER TITEL
 Übergangs- und Schlussbestimmungen
 1. KAPITEL
@@ -1406,21 +1443,32 @@ VIERTER TITEL
 I. Anlegung des eidgenössischen Grundbuches
 Art. 84–94
 …
+Ia. Informatisierung des eidgenössischen Grundbuches
+Art. 94a
+1 Wo das Grundbuch am 1. Januar 2003 gemäss dem eidgenössischen
+System geführt wird, wird es innert zehn Jahren informatisiert.
+2 Das Verfahren wird im Ausführungsreglement geregelt.
 
-26
+Ib. Elektronischer Geschäftsverkehr
+Art. 94b
+Der Staatsrat bestimmt das
+Geschäftsverkehr möglich ist.
+
+Datum,
+
+ab
+
+dem
+
+der
+
+elektronische
+
+28
 
 Grundbuch – G
 
 214.5.1
-
-Ia. Informatisierung des eidgenössischen Grundbuches
-Art. 94a
-1
-
-Wo das Grundbuch am 1. Januar 2003 gemäss dem eidgenössischen
-System geführt wird, wird es innert zehn Jahren informatisiert.
-
-2 Das Verfahren wird im Ausführungsreglement geregelt.
 
 II. Grundbuchführung
 Art. 95
@@ -1439,11 +1487,8 @@ Gemeindebehörden namentlich betreffend der Kostenaufteilung die
 2 Die Direktion bestimmt auf Antrag der Aufsichtsbehörde eine
 Übersetzerin oder einen Übersetzer.
 Art. 96
-
 b) Verfahren
-
 1 Wird das Grundbuch bei der Anlegung des eidgenössischen Grundbuches
-
 übersetzt, so geschieht dies bei der Vorbereitung der Anerkennung (Artikel
 17 bis 22, 39). Die Übersetzung ist ebenfalls Gegenstand der Auflage des
 eidgenössischen Grundbuches (Artikel 28 bis 34) oder des
@@ -1460,12 +1505,6 @@ a) Anwendbares Recht
 Die Bestimmungen betreffend die Führung des eidgenössischen
 Grundbuches sind analog auf die Führung des kantonalen Katasters
 anwendbar. Vorbehalten bleiben die nachfolgenden Bestimmungen.
-27
-
-Grundbuch – G
-
-214.5.1
-
 Art. 98
 
 b) Hauptbuch
@@ -1474,6 +1513,12 @@ aa) Bestandteile und Wirkungen
 gemäss Artikel 942 ZGB:
 a) der Kataster,
 b) das Grundpfandregister,
+29
+
+Grundbuch – G
+
+214.5.1
+
 c) das Casier.
 2 Die Eintragungen in diese Register haben die gleiche Wirkung wie
 diejenigen ins eidgenössische Grundbuch. Hingegen können sich Dritte
@@ -1489,17 +1534,10 @@ bb) Kataster
 
 geführt. Auf einem Blatt sind ein oder mehrere Grundstücke aufgeführt.
 2 Das Folio enthält für jedes Grundstück
-
-a)
-b)
-c)
-d)
-
-die Beschreibung des Grundstückes,
-die Dienstbarkeiten,
-die Vormerkungen und
-die Anmerkungen.
-
+a) die Beschreibung des Grundstückes,
+b) die Dienstbarkeiten,
+c) die Vormerkungen und
+d) die Anmerkungen.
 Art. 100
 
 cc) Grundpfandregister und Casier
@@ -1518,25 +1556,22 @@ b) die Grundpfandrechte mit
 3. der allfälligen Vormerkung des Rechtes auf freie Pfandstellen sowie
 c) dem allfälligen Verweis auf das Pfändungsregister oder auf das Register
 der vorläufigen Eintragungen.
-
-28
-
-214.5.1
-
-Grundbuch – G
-
 Art. 101
 
 3. Führung der Register nach eidgenössischem System in
 Buchform
 
 …
+
+30
+
+214.5.1
+
+Grundbuch – G
+
 2. KAPITEL
 Schlussbestimmungen
-Art. 102
-
-1. Aufhebung
-
+Art. 102 1. Aufhebung
 Das Dekret vom 5. Juli 1848 betreffend die Hypothekar-Register ist
 aufgehoben.
 Art. 103
@@ -1546,24 +1581,15 @@ a) Einführungsgesetz zum ZGB
 Das Gesetz vom 22. November 1911 betreffend das Einführungsgesetz zum
 ZGB für den Kanton Freiburg wird wie folgt geändert:
 …
-Art. 104
-
-b) Gesetz über das Notariat
-
+Art. 104 b) Gesetz über das Notariat
 Das Gesetz vom 20. September 1967 über das Notariat wird wie folgt
 geändert:
 …
-Art. 105
-
-c) Gesetz über die öffentlichen Sachen
-
+Art. 105 c) Gesetz über die öffentlichen Sachen
 Das Gesetz vom 4. Februar 1972 über die öffentlichen Sachen wird wie
 folgt geändert:
 …
-Art. 106
-
-3. Ausführungsreglement
-
+Art. 106 3. Ausführungsreglement
 Der Staatsrat erlässt das Ausführungsreglement zum vorliegenden Gesetz.
 Art. 107
 
@@ -1572,20 +1598,21 @@ Art. 107
 1 Der Staatsrat ist mit dem Vollzug dieses Gesetzes beauftragt. Er bestimmt
 
 den Zeitpunkt der Inkraftsetzung. 1)
-2 Er ist ermächtigt, an diesem Gesetz für die Genehmigung durch die
+Er ist ermächtigt, an diesem Gesetz für die Genehmigung durch die
 Bundesbehörden die notwendigen Änderungen vorzunehmen.
+2
+
 1) Datum des Inkrafttretens: 1. Januar 1987 (StRB 1.7.1986).
 
 ———————
 
-29
+Genehmigung
+Dieses Gesetz ist vom Bundesrat am 15.5.1986 genehmigt worden.
 
-214.5.1
+31
 
 Grundbuch – G
 
-Genehmigung
-Dieses Gesetz ist vom Bundesrat am 15.5.1986 genehmigt worden.
 Folgende Änderungen sind genehmigt worden:
 1. Gesetz vom 28.9.1993, vom Eidgenössischen
 Polizeidepartement genehmigt am 3.6.1994
@@ -1595,6 +1622,10 @@ Polizeidepartement genehmigt am 3.1.1996
 Polizeidepartement genehmigt am 11.12.1998
 4. Gesetz vom 7.10.2003, vom Eidgenössischen
 Polizeidepartement genehmigt am 22.12.2003
+5. Gesetz vom 8.9.2011, vom Eidgenössischen
+Polizeidepartement genehmigt am 21.12.2011
+
+214.5.1
 
 Justiz-
 
@@ -1612,4 +1643,8 @@ Justiz-
 
 und
 
-30
+Justiz-
+
+und
+
+32
