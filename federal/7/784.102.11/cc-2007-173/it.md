@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/173"
 title: "Ordinanza dell'UFCOM del 9 marzo 2007 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione (OOGC)"
 short: "OOGC"
 lang: "it"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20111001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20111001-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di radiocomunicazione
 
 784.102.11
 
-del 9 marzo 2007 (Stato 1° ottobre 2011)
+del 9 marzo 2007 (Stato 1° gennaio 2012)
 
 L’Ufficio federale delle comunicazioni,
 visti gli articoli 8 capoverso 2, 10 capoverso 4, 12, 16 capoverso 1, 32 e
@@ -26,15 +26,16 @@ e sulle concessioni di radiocomunicazione (OGC),
 ordina:
 
 Capitolo 1: Utilizzazione delle frequenze
-Art. 1
+Art. 12
 
 Eccezioni all’obbligo di concessione
 
-1 Le eccezioni all’obbligo di concessione giusta l’articolo 8 capoverso 1 lettere a–d
+1 Le eccezioni all’obbligo di concessione giusta l’articolo 8 capoverso 1 lettere a, b e
 
-OGC sono disciplinate nell’allegato 1 della presente ordinanza.
-2 …2
+d OGC sono disciplinate nell’allegato 1 della presente ordinanza.
+2 L’utilizzazione dello spettro delle frequenze al di sotto dei 9 kHz non soggiace
 
+all’obbligo di concessione.
 Art. 2
 
 Utilizzazione di impianti di radiocomunicazione a bordo
@@ -63,8 +64,8 @@ RU 2007 1023
 1
 RS 784.102.1
 2
-Abrogato dal n. I dell’O dell’UFCOM del 30 nov. 2007, con effetto dal 1° gen. 2008
-(RU 2007 7087).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 14 nov. 2011, in vigore dal
+1° gen. 2012 (RU 2011 5267).
 
 1
 
@@ -121,8 +122,8 @@ radioamatori 1 o 2:
 
 2
 
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 18 mar. 2009, in vigore dal 1°apr. 2009
-(RU 2009 1089).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 18 mar. 2009, in vigore dal
+1°apr. 2009 (RU 2009 1089).
 
 Gestione delle frequenze e concessioni di radiocomunicazione.
 O dell’UFCOM
@@ -470,9 +471,8 @@ Art. 9
 Condizioni di ammissione
 
 1 Sono ammessi i candidati che hanno pagato le tasse prima dell’esame.
-2 L’età minima per sostenere l’esame per l’ottenimento del certificato di radiotelefo-
+2 ...5
 
-nista OUC per la navigazione interna è di 15 anni.
 Art. 10
 
 Svolgimento degli esami
@@ -498,6 +498,11 @@ Condizione per superare l’esame
 
 1 Supera l’esame il candidato che ottiene un risultato sufficiente in ogni materia.
 2 Una prova superata con almeno 70 punti su 100 è considerata sufficiente.
+
+5
+
+Abrogato dal n. I dell’O dell’UFCOM del 14 nov. 2011, con effetto dal 1° gen. 2012
+(RU 2011 5267).
 
 5
 
@@ -531,7 +536,7 @@ Riscossione delle tasse
 
 1 Le tasse di cui agli articoli 6–9 dell’ordinanza dell’Ufficio federale delle comuni-
 
-cazioni del 22 dicembre 19975 sulle tasse nel settore delle telecomunicazioni devono
+cazioni del 22 dicembre 19976 sulle tasse nel settore delle telecomunicazioni devono
 essere versate al più tardi 8 giorni prima dell’esame.
 2 I candidati che non si presentano all’esame devono pagare la tassa di base se non
 
@@ -545,7 +550,7 @@ Art. 17
 
 Diritto previgente: abrogazione
 
-L’ordinanza dell’Ufficio federale delle comunicazioni del 9 dicembre 19976 sulla
+L’ordinanza dell’Ufficio federale delle comunicazioni del 9 dicembre 19977 sulla
 gestione delle frequenze e sulle concessioni di radiocomunicazione è abrogata.
 Art. 18
 
@@ -553,8 +558,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 2007.
 
-5
 6
+7
 
 6
 
@@ -566,16 +571,16 @@ RS 784.106.11
 
 Gestione delle frequenze e concessioni di radiocomunicazione. O dell’UFCOM
 
-Allegato 17
+Allegato 18
 (art. 1 cpv. 1)
 
 Lista delle eccezioni all’obbligo di concessione secondo l’articolo 8 capoverso 1 lettere a–d OGC
 Gamma di frequenze
 (frequenze collettive)
 
-7
-
 8
+
+9
 
 7
 
@@ -584,7 +589,7 @@ o valore di campo massimo
 
 Utilizzo
 
-RIR8
+RIR9
 
 9,000 –
 
@@ -672,10 +677,11 @@ Applicazioni induttive
 
 Applicazioni induttive
 
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 17 set. 2007 (RU 2007 4429). Aggiornato dal n. II dell’O dell’UFCOM del 30 nov. 2007 (RU 2007 7087), dai
-n. I delle O dell’UFCOM del 28 apr. 2008 (RU 2008 1915), del 5 dic. 2008 (RU 2008 6475), dal n. II cpv. 1 dell’O dell’UFCOM del 18 mar. 2009 (RU 2009
-1089), dai n. I delle O dell’UFCOM del 17 ago. 2009 (RU 2009 4231), del 4 dic. 2009 (RU 2009 6545), del 15 mar. 2010 (RU 2010 961), del 16 ago. 2010
-(RU 2010 3551), del 1° nov. 2010 (RU 2010 5069), del 7 apr. 2011 (RU 2011 1395) e del 5 set. 2011, in vigore dal 1° ott. 2011 (RU 2011 4341).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 17 set. 2007 (RU 2007 4429). Aggiornato dal n. II dell’O dell’UFCOM del 30 nov. 2007 (RU 2007 7087),
+dai n. I delle O dell’UFCOM del 28 apr. 2008 (RU 2008 1915), del 5 dic. 2008 (RU 2008 6475), dal n. II cpv. 1 dell’O dell’UFCOM del 18 mar. 2009
+(RU 2009 1089), dai n. I delle O dell’UFCOM del 17 ago. 2009 (RU 2009 4231), del 4 dic. 2009 (RU 2009 6545), del 15 mar. 2010 (RU 2010 961), dai n. II
+delle O dell’UFCOM del 16 ago. 2010 (RU 2010 3551), del 1° nov. 2010 (RU 2010 5069), del 7 apr. 2011 (RU 2011 1395), del 5 set. 2011 (RU 2011 4341)
+e del 14 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5267).
 Vedi RS 784.101.21, all. 2.
 
 784.102.11
@@ -759,6 +765,8 @@ Apparecchi per la ricerca di vittime di valanghe
 
 1005-10
 
+Applicazioni induttive
+
 5000,000 – 30000,000 kHz
 
 –20 dBµA/m (10m)
@@ -820,8 +828,6 @@ Dispositivi medici impiantati
 Applicazioni induttive
 
 1005-04
-
-Applicazioni induttive
 
 13553,000 – 13567,000 kHz
 
@@ -2390,6 +2396,9 @@ Gamma di frequenze
 
 9500,000 – 9975,000 MHz
 
+Potenza massima o densità massima
+o valore di campo massimo
+
 Utilizzo
 
 RIR
@@ -2499,13 +2508,6 @@ Radiolocalizzazione civile (sicurezza stradale)
 
 1108-02
 
-10,450 –
-
-20
-
-Potenza massima o densità massima
-o valore di campo massimo
-
 57,000 –
 
 64,000 GHz
@@ -2548,6 +2550,16 @@ Applicazioni non specifiche a corta portata
 
 1008-14
 
+64,010 –
+
+65,990 GHz
+
+55 dBW EIRP
+
+Ponti radio punto a punto
+
+0302-45
+
 75,000 –
 
 85,000 GHz
@@ -2557,6 +2569,25 @@ Applicazioni non specifiche a corta portata
 Cisterna con rilevamento di livello via radio
 
 1004-13
+
+10,450 –
+
+dBm EIRP
+
+30 dBW EIRP/MHz
+
+20
+
+784.102.11
+
+Gestione delle frequenze e concessioni di radiocomunicazione. O dell’UFCOM
+
+Gamma di frequenze
+(frequenze collettive)
+
+Utilizzo
+
+RIR
 
 76,000 –
 
@@ -2577,19 +2608,6 @@ Telematica dei trasporti e del traffico stradali
 Telematica dei trasporti e del traffico stradali
 
 1012-04
-
-dBm EIRP
-
-784.102.11
-
-Gestione delle frequenze e concessioni di radiocomunicazione. O dell’UFCOM
-
-Gamma di frequenze
-(frequenze collettive)
-
-Utilizzo
-
-RIR
 
 122,000 –
 
@@ -2622,10 +2640,10 @@ o valore di campo massimo
 
 Telecomunicazioni
 
-Allegato 29
+Allegato 210
 (art. 13)
 
-Elenco delle prescrizioni d’esame10
+Elenco delle prescrizioni d’esame11
 N.
 
 Titolo delle prescrizioni d’esame
@@ -2649,9 +2667,9 @@ radioamatori principianti
 03
 04
 
-9
-
 10
+
+11
 
 22
 

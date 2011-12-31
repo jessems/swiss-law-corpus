@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/173"
 title: "Ordonnance de l'OFCOM du 9 mars 2007 sur la gestion des fréquences et les concessions de radiocommunication (OOGC)"
 short: "OOGC"
 lang: "fr"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20111001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20111001-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de radiocommunication
 
 784.102.11
 
-du 9 mars 2007 (Etat le 1er octobre 2011)
+du 9 mars 2007 (Etat le 1er janvier 2012)
 
 L’Office fédéral de la communication,
 vu les art. 8, al. 2, 10, al. 4, 12, 16 al. 1, 32, et 56, al. 2, de l’ordonnance du
@@ -29,14 +29,14 @@ Chapitre 1
 
 Utilisation des fréquences
 
-Art. 1
+Art. 12
 
 Exceptions au régime de la concession
 
-1 Les exceptions au régime de la concession au sens de l’art. 8, al. 1, let. a à d, OGC
+1 Les exceptions au régime de la concession au sens de l’art. 8, al. 1, let. a, b et d,
 
-sont réglées dans l’annexe 1 de la présente ordonnance.
-2 …2
+OGC sont réglées dans l’annexe 1 de la présente ordonnance.
+2 L’utilisation des fréquences en dessous de 9 kHz ne nécessite pas de concession.
 
 Art. 2
 
@@ -72,8 +72,8 @@ RO 2007 1023
 1
 RS 784.102.1
 2
-Abrogé par le ch. I de l’O de l’OFCOM du 30 nov. 2007, avec effet au 1er janv. 2008
-(RO 2007 7087).
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 14 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5267).
 
 1
 
@@ -458,7 +458,8 @@ oblique.
 3 Le concessionnaire qui exploite son installation de radiocommunication dans la
 
 Principauté de Liechtenstein avec une concession de radioamateur CEPT ou une
-
+concession de radioamateur 1 ou 2 doit faire précéder son indicatif d’appel de
+l’adjonction «HBØ/» (HB zéro barre oblique).
 4
 
 4
@@ -470,8 +471,6 @@ Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
 
 784.102.11
 
-concession de radioamateur 1 ou 2 doit faire précéder son indicatif d’appel de
-l’adjonction «HBØ/» (HB zéro barre oblique).
 4 Le concessionnaire qui exploite son installation de radiocommunication dans la
 
 Principauté de Liechtenstein avec une concession de radioamateur 3 doit faire
@@ -497,9 +496,8 @@ Art. 9
 Conditions d’admission
 
 1 Sont admis à l’examen les candidats qui ont acquitté les taxes avant l’examen.
-2 L’âge minimum requis pour s’inscrire à l’examen en vue d’obtenir le certificat de
+2 ...5
 
-radiotéléphoniste OUC de la navigation intérieure est fixé à quinze ans.
 Art. 10
 
 Organisation des examens
@@ -532,6 +530,11 @@ pline.
 
 5
 
+Abrogé par le ch. I de l’O de l’OFCOM du 14 nov. 2011, avec effet au 1er janv. 2012
+(RO 2011 5267).
+
+5
+
 784.102.11
 Art. 13
 
@@ -541,16 +544,17 @@ Prescriptions d’examen
 
 L’annexe 2 règle en détail les examens pour l’obtention des certificats au sens de
 l’art. 56, al. 1, OGC.
-Art. 14
+Art. 146
 
-Examen complémentaire
+Examen de rattrapage
 
-1 Toute personne qui a échoué à l’examen peut passer un examen complémentaire
+1 Toute personne qui a échoué à l’examen peut passer un examen de rattrapage dans
 
-dans le délai d’un an. Elle sera réexaminée dans les disciplines où elle n’a pas obtenu un résultat suffisant.
-2 Toute personne qui a échoué à l’examen complémentaire peut repasser l’examen.
+le délai d’un an. Elle sera réexaminée dans les disciplines où elle n’a pas obtenu un
+résultat suffisant.
+2 Toute personne qui a échoué à l’examen de rattrapage peut repasser l’examen. Elle
 
-Elle sera réexaminée dans toutes les disciplines.
+sera réexaminée dans toutes les disciplines.
 Art. 15
 
 Certificat de capacité
@@ -562,7 +566,7 @@ Perception des émoluments
 
 1 Les émoluments au sens des art. 6 à 9 de l’ordonnance de l’Office fédéral de la
 
-communication du 22 décembre 1997 sur les redevances dans le domaine des télécommunications5 doivent être versés au plus tard 8 jours avant l’examen.
+communication du 22 décembre 1997 sur les redevances dans le domaine des télécommunications7 doivent être versés au plus tard 8 jours avant l’examen.
 2 Les candidats qui ne se présentent pas à l’examen doivent acquitter l’émolument
 
 de base, à moins qu’ils ne se désistent par écrit au plus tard 8 jours avant l’examen.
@@ -579,18 +583,21 @@ Art. 17
 Abrogation du droit en vigueur
 
 L’ordonnance de l’Office fédéral de la communication du 9 décembre 1997 sur la
-gestion des fréquences et les concessions de radiocommunication6 est abrogée.
+gestion des fréquences et les concessions de radiocommunication8 est abrogée.
 Art. 18
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er avril 2007.
 
-5
 6
+7
+8
 
 6
 
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 14 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5267).
 [RO 1998 514, 1999 385, 2000 1099 3034, 2002 2128, 2003 4779, 2005 5147,
 2006 4671, 2007 1051. RO 2007 7101 art. 32 let. b].
 [RO 1998 494, 1999 602, 2000 1090 3021, 2001 3392, 2002 2122, 2003 5197,
@@ -600,16 +607,16 @@ La présente ordonnance entre en vigueur le 1er avril 2007.
 
 Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
 
-Annexe 17
+Annexe 19
 (art. 1, al. 1)
 
-Liste des exceptions au régime de la concession au sens de l’art. 8, al. 1, let. a à d, OGC
+Liste des exceptions au régime de la concession au sens de l’art. 8, al. 1, let. a, b et d, OGC
 Gamme de fréquences
 (fréquences collectives)
 
-7
+9
 
-8
+10
 
 7
 
@@ -618,7 +625,7 @@ ou valeur de champ maximale
 
 Utilisation
 
-RIR8
+RIR10
 
 9,000
 
@@ -767,8 +774,8 @@ Applications inductives
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 17 sept. 2007 (RO 2007 4429). Mise à jour selon le ch. II de l’O de l’OFCOM du 30 nov. 2007,
 (RO 2007 7087), le ch. I des O de l’OFCOM du 28 avril 2008 (RO 2008 1915) du 5 déc. 2008 (RO 2008 6475), le ch. II al. 1 de l’O de l’OFCOM du
 18 mars 2009 (RO 2009 1089), le ch. I des O de l’OFCOM du 17 août 2009 (RO 2009 4231), du 4 déc. 2009 (RO 2009 6545), du 15 mars 2010 (RO 2010 961),
-du 16 août 2010 (RO 2010 3551), du 1er nov. 2010 (RO 2010 5069), du 7 avril 2011 (RO 2011 1395) et du 5 sept. 2011, en vigueur depuis le 1er oct. 2011
-(RO 2011 4341).
+du 16 août 2010 (RO 2010 3551), du 1er nov. 2010 (RO 2010 5069), du 7 avril 2011 (RO 2011 1395), du 5 sept. 2011 (RO 2011 4341) et le ch. II de l’O de
+l’OFCOM du 14 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5267).
 Voir RS 784.101.21 annexe 2
 
 784.102.11
@@ -3218,8 +3225,6 @@ Réflecteurs radar actifs
 
 9500,000
 
-20
-
 – 9975,000
 
 MHz
@@ -3457,6 +3462,42 @@ Applications à courte portée non spécifiques
 
 1008-14
 
+65,990
+
+GHz
+
+55
+
+dBW EIRP
+
+Faisceaux hertziens point à point
+
+0302-45
+
+30
+
+dBW EIRP/MHz
+
+64,010
+
+20
+
+784.102.11
+
+Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
+
+Gamme de fréquences
+(fréquences collectives)
+
+21
+
+Puissance maximale ou densité maximale
+ou valeur de champ maximale
+
+Utilisation
+
+RIR
+
 75,000
 
 –
@@ -3488,22 +3529,6 @@ W peak EIRP
 Télématique des transports et du trafic routiers
 
 1012-03
-
-784.102.11
-
-Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
-
-Gamme de fréquences
-(fréquences collectives)
-
-21
-
-Puissance maximale ou densité maximale
-ou valeur de champ maximale
-
-Utilisation
-
-RIR
 
 77,000
 
@@ -3557,10 +3582,10 @@ Applications à courte portée non spécifiques
 
 Télécommunications
 
-Annexe 29
+Annexe 211
 (art.13)
 
-Liste des prescriptions d’examen10
+Liste des prescriptions d’examen12
 No
 
 Titre des prescriptions d’examen
@@ -3583,9 +3608,9 @@ radioamateur novice
 03
 04
 
-9
+11
 
-10
+12
 
 22
 
