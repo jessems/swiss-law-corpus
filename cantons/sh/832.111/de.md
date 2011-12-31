@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "832.111"
 title: "Verordnung über den Vollzug des Krankenversicherungsgesetzes"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/71177/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/71178/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14093"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Abs. 1 des Dekrets.
 Amtsblatt 1996, S. 939.
 Schaffhauser Rechtsbuch 1997
 
-1/2007
+1/2012
 
 1
 
@@ -92,19 +92,17 @@ d) die Mitwirkung bei der Überprüfung unvollständiger Anträge auf
 Prämienverbilligung;
 e) die Mitwirkung bei der Information der Bezugsberechtigten und
 der Bevölkerung.
-f) die Prüfung der Verlustscheine für nicht bezahlte Prämien bei
-bis
-13)
-Zahlungen im Sinne von § 19 dieser Verordnung.
-g) die Entgegennahme von Meldungen über den Leistungsaufschub im Sinne von Art. 64a Abs. 2 des Bundesgesetzes über
-25)
-die Krankenversicherung vom 18. März 1994 (KVG).
+33)
+f) …
+33)
+g) …
 2 Die Gemeinde meldet der AHV-Ausgleichskasse die Stellen, denen die Aufgaben gemäss Abs. 1 übertragen werden.
 § 4
 Leistungserbringer, welche im Sinne von Art. 44 Abs. 2 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994
 3)
 (KVG) in den Ausstand treten wollen, haben dem Departement
 des Innern zeitgerecht Meldung zu erstatten.
+
 Schaffhauser Rechtsbuch 1997
 
 Verordnung über den Vollzug des Krankenversicherungsgesetzes
@@ -116,10 +114,11 @@ II.
 Versicherungspflicht
 
 § 5
-1 Die Gemeinde weist Personen, welche neu in der Schweiz Wohn- Versicherungssitz nehmen, sowie die gesetzlichen Vertreter von Neugeborenen nachweis
-schriftlich auf die Versicherungspflicht hin und fordert sie auf, innert 60 Tagen einen Versicherungsnachweis beizubringen bzw. ein
-Gesuch um Befreiung von der Versicherungspflicht im Sinne von §
-6 einzureichen.
+1 Die Gemeinde weist Personen, welche neu in der Schweiz VersicherungsWohnsitz nehmen, sowie die gesetzlichen Vertreter von Neugebo- nachweis
+renen schriftlich auf die Versicherungspflicht hin und fordert sie
+auf, innert 60 Tagen einen Versicherungsnachweis beizubringen
+bzw. ein Gesuch um Befreiung von der Versicherungspflicht im
+Sinne von § 6 einzureichen.
 2 Werden die eingeforderten Unterlagen innert 60 Tagen nicht beigebracht, mahnt die Gemeinde die Betroffenen schriftlich unter
 ausdrücklichem Hinweis auf die Bestimmungen von § 6.
 3 Dasselbe gilt für Personen, welche auf Grund des Abkommens
@@ -237,16 +236,15 @@ Bei Personen, denen Beiträge aufgrund provisorischer Steuerdaten ausbezahlt wur
 Steuerdaten abgewiesen wurde, wird von Amtes wegen eine Neuberechnung vorgenommen und eine Rückforderung bzw. Nachzahlung veranlasst, wenn sich das anrechenbare Einkommen gemäss definitiver Veranlagung für das massgebliche Basisjahr gegenüber dem angerechneten provisorischen Wert um mehr als 25
 Prozent, mindestens aber 5'000 Franken, erhöht bzw. reduziert.
 § 14
-Personen, die für die im Regelfall massgebliche Steuerperiode Ausschlussdrei Monate nach Ablauf der ordentlichen Frist ohne bewilligte gründe
+1 Personen, die für die im Regelfall massgebliche Steuerperiode Ausschlussdrei Monate nach Ablauf der ordentlichen Frist ohne bewilligte gründe
 Fristverlängerung keine Steuererklärung eingereicht haben, obwohl sie dazu verpflichtet wären, haben keinen Anspruch auf Prämienverbilligung.
 2
 Liegt die letzte definitive Steuerveranlagung mehr als drei Jahre
 zurück, kann das Verfahren sistiert werden.
-1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2007
+1/2012
 
 5
 
@@ -291,10 +289,9 @@ Die Auszahlung erfolgt in der Regel bargeldlos in einem Betrag an
 inländische Zahlungsadressen. Haben mehrere Personen einen
 Gesamtanspruch, können die Beiträge auf Gesuch der anspruchsberechtigten Personen getrennt ausbezahlt werden.
 § 19
-1 Bei Personen, welche durch die Sozialhilfe unterstützt werden,
-wird die Richtprämie gemäss § 19 des Dekrets vollumfänglich erstattet für die Zeit, in welcher der Unterstützungsbedarf gegeben
-ist. Massgeblich im Sinne von § 9 Abs. 3 des Dekrets sind dabei
-die aktuellen persönlichen Verhältnisse.
+1 Bei Personen, welche durch die Sozialhilfe gemäss § 19 des
+Dekrets unterstützt werden, werden maximal 90 Prozent der anre32)
+chenbaren Prämien erstattet.
 2 Zur Gewährleistung der zweckmässigen Verwendung der Beiträge kann die unterstützende Stelle bei der AHV-Ausgleichskasse
 eine Drittauszahlung verlangen. Liegt keine schriftliche Zustimmung der anspruchsberechtigten Person vor, kann eine Drittauszahlung nur erfolgen, wenn die unterstützende Stelle nachweist,
 dass sie die Prämien direkt bezahlt hat.
@@ -307,56 +304,25 @@ Schaffhauser Rechtsbuch 1997
 
 Verordnung über den Vollzug des Krankenversicherungsgesetzes
 
+§ 19
+
 832.111
 
-bis 9)
+bis 33)
 
-§ 19
-1 Übernimmt die Gemeinde bei zahlungsunfähigen Personen die Nicht bezahlte
-Nachzahlung offener Forderungen, um ein Ruhen der Leistungs- Prämien
-pflicht des Versicherers im Sinne von Art. 64a Abs. 2 KVG zu vermeiden, so werden ihr die effektiv angefallenen Kosten, soweit sie
-die Richtprämien des Auszahlungsjahres nicht übersteigen, erstat26)
-tet, wenn ein Verlustschein vorliegt.
-2 Wurden für die gleiche Person für die gleiche Zeit bereits Prämienverbilligungsbeiträge ausbezahlt, so können diese durch die
-29)
-AHV-Ausgleichskasse zurückgefordert werden.
-3 Bei Personen, für die eine Prämienzahlung im genannten Sinne
-erforderlich wurde, hat die Gemeinde für die folgenden Jahre die
-Geltendmachung des Anspruchs sowie die zweckmässige Verwendung der Beiträge sicherzustellen. Sie kann dazu eine Drittauszahlung gemäss § 18 des Dekrets ohne schriftliche Zustimmung der anspruchsberechtigten Person beantragen.
-4 Die Gemeinden haben der AHV-Ausgleichskasse Personen mit
-Leistungsaufschub im Sinne von Art. 64a KVG quartalsweise zu
-25)
-melden.
 § 20
 1 An Personen, die Ergänzungsleistungen beziehen, werden keine ErgänzungsAntragsformulare verschickt. Die AHV-Ausgleichskasse orientiert leistungen
 22)
 die betroffenen Personen.
 2 Bei Personen, die während des Jahres einen Anspruch auf Ergänzungsleistungen erwerben, werden allfällige für dieses Jahr bereits geltend gemachte Prämienverbilligungsbeiträge nicht angerechnet.
-3
-Personen, die während des Jahres den Anspruch auf Ergänzungsleistungen verlieren, können einen Anspruch auf Prämienverbilligungsbeiträge bis zum 31. Dezember des gleichen Jahres
+3 Personen, die während des Jahres den Anspruch auf Ergänzungsleistungen verlieren, können einen Anspruch auf Prämienverbilligungsbeiträge bis zum 31. Dezember des gleichen Jahres
 geltend machen. Die bei der Berechnung der Ergänzungsleistungen bereits berücksichtigten Beiträge werden bei der Berechnung
 der Prämienverbilligungsbeiträge angerechnet.
-4
-Die Höhe der Prämienverbilligungsbeiträge an Bezugsberechtigte
-von Ergänzungsleistungen bemisst sich nach den vom Eidgenössischen Departement des Innern gestützt auf Art. 54a Abs. 3 der
-Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELV) festgelegten Durch11)
-schnittsprämien.
-
-Schaffhauser Rechtsbuch 1997
-
-1/2009
-
-7
-
-832.111
-
-Quellensteuer,
-Beitragsberechtigung
-
-Verordnung über den Vollzug des Krankenversicherungsgesetzes
-
+4 … 33)
 § 21
-Bei Personen, die an der Quelle besteuert werden, wird das anrechenbare Einkommen aufgrund von 75 Prozent des der Quellensteuer zugrundeliegenden Einkommens zuzüglich 10 Prozent
+1 Bei Personen, die an der Quelle besteuert werden, wird das an- Quellensteuer,
+rechenbare Einkommen aufgrund von 75 Prozent des der Quel- Beitragsberechtigung
+lensteuer zugrundeliegenden Einkommens zuzüglich 10 Prozent
 des steuerpflichtigen Vermögens berechnet.
 2 In der Regel ist das Einkommen massgebend, welches im zweiten dem Zahlungsjahr vorangehenden Jahr erzielt wurde. In besonderen Fällen kann auf das Einkommen des Vorjahres oder das
 zu erwartende Einkommen des laufenden Jahres abgestellt wer29)
@@ -364,43 +330,73 @@ den.
 3 Bei Personen, die sich nicht ganzjährig in der Schweiz aufhalten
 7)
 (Saisonniers), werden die Beiträge anteilsmässig ausbezahlt.
-1
-
 bis 16)
 
-EG-Bewohner,
-Beitragsberechtigung
-
-Quellensteuer,
-Verfahren
-
-8
-
 § 21
-1 Anspruchsberechtigte Personen, die in einem Mitgliedstaat der
-Europäischen Gemeinschaft wohnen, haben zusammen mit ihren
+1 Anspruchsberechtigte Personen, die in einem Mitgliedstaat der EG-Bewohner,
+Europäischen Gemeinschaft wohnen, haben zusammen mit ihren Beitragsberechtigung
 anspruchsberechtigten Familienangehörigen einen gemeinschaftlichen Anspruch.
 2 Für die Berechnung des anrechenbaren Einkommens sind 75
 Prozent des in die Kaufkraft des Wohnlandes umgerechneten
 quellensteuerpflichtigen Einkommen zuzüglich 10 Prozent des
 steuerpflichtigen Vermögens dieser Personen massgebend. Beantragt eine Person Prämienverbilligung auch für Familienangehörige, so werden auch Einkommen und Vermögen der Familie einbezogen.
-3 Massgebend sind die vom Bund festgelegten Richtprämien des
+Schaffhauser Rechtsbuch 1997
+
+1/2012
+
+7
+
+832.111
+
+Verordnung über den Vollzug des Krankenversicherungsgesetzes
+
+3
+Massgebend sind die vom Bund festgelegten Richtprämien des
 jeweiligen Mitgliedstaates.
 4
 § 21 Abs. 2 und 3 gelten sinngemäss.
-5
-Anspruchsberechtigte Personen werden durch die AHVAusgleichskasse über das Verfahren zur Geltendmachung der
+5 Anspruchsberechtigte Personen werden durch die AHVAusgleichskasse über das Verfahren zur Geltendmachung der
 20)
 Prämienverbilligung orientiert.
+
+Quellensteuer,
+Verfahren
+
 § 22
-1
-Quellensteuerpflichtige Personen erhalten in der Regel ein Antragsformular zugestellt. Personen, die kein Antragsformular erhalten haben, können ein solches bei der AHV-Ausgleichskasse be29)
+1 Quellensteuerpflichtige Personen erhalten in der Regel ein Antragsformular zugestellt. Personen, die kein Antragsformular erhalten haben, können ein solches bei der AHV-Ausgleichskasse be29)
 ziehen.
 2 Die eingegangenen Gesuche werden durch die AHV-Ausgleichs29)
 kasse geprüft.
 3 Die Anträge werden durch die kantonale Steuerverwaltung um die
 massgeblichen Einkommenswerte ergänzt und anschliessend an
 die AHV-Ausgleichskasse weitergeleitet.
+4 Die AHV-Ausgleichskasse sorgt in Zusammenarbeit mit der kantonalen Steuerverwaltung für die Information der Betroffenen.
+5)
+
+Asylsuchende,
+vorläufig
+Aufgenommene
+
+Anhang
+
+§ 23
+Das kantonale Sozialamt unterstützt die AHV-Ausgleichskasse mit
+den nötigen Angaben betreffend die asylsuchenden und vorläufig
+aufgenommenen Personen, deren Krankenversicherung durch den
+Bund gewährleistet wird (§ 9 Abs. 4 des Dekretes).
+§ 24
+Der massgebliche Anteil der anrechenbaren Prämien am anrechenbaren Einkommen gemäss § 10 des Dekrets, die Richtprämien gemäss § 11 des Dekrets und andere jährlich zu überprüfende Bestimmungen werden im Rahmen eines Anhanges zu dieser
+Verordnung geregelt.
+
+IV. Übergangs- und Schlussbestimmungen
+Versicherungspflicht
+
+8
+
+§ 25
+1 Im Laufe des Jahres 1996 überprüfen die Gemeinden den Versicherungsschutz sämtlicher Gemeindeeinwohnerinnen und -einwohner.
+2 Versicherungspflichtige Personen, bei denen das Bestehen eines
+genügenden Versicherungsschutzes nicht aufgrund der Mitgliederlisten der Krankenversicherer erkannt werden kann, sind durch die
 
 Schaffhauser Rechtsbuch 1997
 
@@ -408,28 +404,6 @@ Verordnung über den Vollzug des Krankenversicherungsgesetzes
 
 832.111
 
-4
-Die AHV-Ausgleichskasse sorgt in Zusammenarbeit mit der kantonalen Steuerverwaltung für die Information der Betroffenen.
-
-5)
-
-§ 23
-Das kantonale Sozialamt unterstützt die AHV-Ausgleichskasse mit Asylsuchende,
-den nötigen Angaben betreffend die asylsuchenden und vorläufig vorläufig
-Aufgenommene
-aufgenommenen Personen, deren Krankenversicherung durch den
-Bund gewährleistet wird (§ 9 Abs. 4 des Dekretes).
-§ 24
-Der massgebliche Anteil der anrechenbaren Prämien am anre- Anhang
-chenbaren Einkommen gemäss § 10 des Dekrets, die Richtprämien gemäss § 11 des Dekrets und andere jährlich zu überprüfende Bestimmungen werden im Rahmen eines Anhanges zu dieser
-Verordnung geregelt.
-
-IV. Übergangs- und Schlussbestimmungen
-§ 25
-1 Im Laufe des Jahres 1996 überprüfen die Gemeinden den Versi- Versicherungscherungsschutz sämtlicher Gemeindeeinwohnerinnen und -ein- pflicht
-wohner.
-2 Versicherungspflichtige Personen, bei denen das Bestehen eines
-genügenden Versicherungsschutzes nicht aufgrund der Mitgliederlisten der Krankenversicherer erkannt werden kann, sind durch die
 Gemeinden vor Ablauf des 3. Quartals schriftlich aufzufordern, einen Versicherungsnachweis beizubringen bzw. ein Gesuch um Befreiung von der Versicherungspflicht einzureichen.
 3
 Die Gemeinden sorgen dafür, dass sämtliche Personen, welche
@@ -442,15 +416,13 @@ gung der Krankenversicherungsprämien vom 20. Juni 1995 wird bisherigen
 Rechts
 aufgehoben.
 § 27
-1
-Diese Verordnung tritt rückwirkend auf den 1. Januar 1996 in Inkrafttreten
+1 Diese Verordnung tritt rückwirkend auf den 1. Januar 1996 in Inkrafttreten
 Kraft.
-12)
-2
-Sie ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
+2 Sie ist im Amtsblatt zu veröffentlichen 12) und in die kantonale Gesetzessammlung aufzunehmen.
+
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2012
 
 9
 
@@ -461,44 +433,61 @@ Verordnung über den Vollzug des Krankenversicherungsgesetzes
 Anhang
 
 Durchführung der Prämienverbilligung im
-Jahre 2011 32)
+Jahre 2012 32)
 1.
+
+Selbstbehalt
+
+Ein Anspruch auf Beiträge zur Prämienverbilligung kann geltend
+gemacht werden, wenn die anrechenbaren Prämien 17,5 Prozent
+des anrechenbaren Einkommens übersteigen.
+
+2.
 
 Berechnungsgrundlagen, ordentliches
 Verfahren
 
-1 Die Richtprämien gemäss § 11 des Dekretes (Jahresprämien)
-werden für die Prämienregion 1 (Stadt Schaffhausen, ohne Hemmental, und Gemeinde Neuhausen am Rheinfall) wie folgt festgelegt:
-a) Personen der Jahrgänge 1985 und älter
-Fr. 3’780.-b) Personen der Jahrgänge 1986 - 1992
-Fr. 3’504.-c) Kinder (Jahrgänge 1993 und jünger)
-Fr. 852.-2 Für Personen mit Wohnsitz in der Prämienregion 2 (übrige Gemeinden, inkl. Hemmental) gelten folgende Richtprämien:
-a) Personen der Jahrgänge 1985 und älter
-Fr. 3’540.-b) Personen der Jahrgänge 1986 - 1992
-Fr. 3’204.-c) Kinder (Jahrgänge 1993 und jünger)
-Fr. 780.-3
-Der maximale Beitrag im Sinne von § 13 Abs. 3 des Dekretes
-wird auf 75 Prozent der Richtprämie festgelegt.
-4 Zur Bestimmung des anrechenbaren Einkommens im Sinne von
-§ 12 der Verordnung wird auf die Steuerfaktoren abgestellt, die an
-einem von den Steuerbehörden nach den technischen Erfordernissen des Vollzugs festzulegenden Datum im Januar 2011 verfügbar
+1 Die Richtprämien gemäss § 11 des Dekrets (Jahresprämien)
+werden für die Prämienregion 1 (Stadt Schaffhausen und Gemeinde Neuhausen am Rheinfall) wie folgt festgelegt:
+a) Personen der Jahrgänge 1986 und älter
+Fr. 4’488.—
+b) Personen der Jahrgänge 1987 - 1993
+Fr. 4’092.—
+c) Kinder (Jahrgänge 1994 und jünger)
+Fr. 1’068.—
+2 Für Personen mit Wohnsitz in der Prämienregion 2 (übrige Gemeinden) gelten folgende Richtprämien:
+a) Personen der Jahrgänge 1986 und älter
+Fr. 4’200.—
+b) Personen der Jahrgänge 1987 - 1993
+Fr. 3’780.—
+c) Kinder (Jahrgänge 1994 und jünger)
+Fr. 996.—
+3 Zur Bestimmung des anrechenbaren Einkommens im Sinne von
+§ 12 des Dekretes wird auf die Steuerfaktoren abgestellt, die an
+einem von den Steuerbehörden nach den technischen Erfordernissen des Vollzugs festzulegenden Datum im Januar 2012 verfügbar
 sind.
 
-2.
+3.
 
-Richtprämien Sozialhilfe
+Versand Antragsformulare
 
-Die Richtprämien für Personen, die durch die öffentliche Sozialhilfe unterstützt werden (§ 19 des Dekretes, § 19 der Verordnung,
-Jahresprämien) werden für die Prämienregion 1 (Stadt Schaffhausen, ohne Hemmental, und Gemeinde Neuhausen am Rheinfall)
-wie folgt festgelegt:
-a) Personen der Jahrgänge 1985 und älter
-Fr. 4’080.-b) Personen der Jahrgänge 1986 - 1992
-Fr. 3’726.-c) Kinder (Jahrgänge 1993 und jünger)
-Fr. 954.-2 Für Personen mit Wohnsitz in der Prämienregion 2 (übrige Gemeinden), die durch die Sozialhilfe unterstützt werden, gelten folgende Richtprämien:
-a) Personen der Jahrgänge 1985 und älter
-Fr. 3’810.-b) Personen der Jahrgänge 1986-1992
-Fr. 3’420.-c) Kinder (Jahrgänge 1993 und jünger)
-Fr. 882.-1
+Antragsformulare sind durch die AHV-Ausgleichskasse in der
+Prämienregion 1 zumindest jenen direkt besteuerten Personen zuzustellen, deren anrechenbares Einkommen im Sinne von § 12
+des Dekrets die folgenden Grenzwerte unterschreitet:
+a) Alleinstehende Jahrgang 1986 und älter
+Fr. 25’075.—
+b) Alleinstehende Jahrgang 1987 bis 1991
+Fr. 22’815.—
+c) Verheiratete (gemeinsam besteuert)
+Fr. 50’720.—
+d) Zuschlag pro Kind Jahrgang 1994 und jünger
+Fr. 6'105.—
+e) Zuschlag pro Kind Jahrgang 1992 / 1993
+Fr. 23’385.—
+2 Für die Prämienregion 2 gelten folgende Grenzwerte:
+a) Alleinstehende Jahrgang 1986 und älter
+Fr. 23’430.—
+1
 
 10
 
@@ -506,61 +495,38 @@ Schaffhauser Rechtsbuch 1997
 
 Verordnung über den Vollzug des Krankenversicherungsgesetzes
 
-3.
+b) Alleinstehende Jahrgang 1987 bis 1991
+c) Verheiratete (gemeinsam besteuert)
+d) Zuschlag pro Kind Jahrgang 1994 und jünger
+e) Zuschlag pro Kind Jahrgang 1992 / 1993
+
+4.
 
 832.111
 
-Versand Antragsformulare
-
-Antragsformulare sind durch die AHV-Ausgleichskasse in der
-Prämienregion 1 zumindest jenen direkt besteuerten Personen zuzustellen, deren anrechenbares Einkommen im Sinne von § 12
-des Dekrets über den Vollzug des Krankenversicherungsgesetzes
-die folgenden Grenzwerte unterschreitet:
-a) Alleinstehende Jahrgang 1985 und älter
-Fr. 31’250.-b) Alleinstehende Jahrgang 1986 bis 1990
-Fr. 28’950.-c) Verheiratete (gemeinsam besteuert)
-Fr. 62’750.-d) Zuschlag pro Kind Jahrgang 1993 und jünger
-Fr. 7'100.-e) Zuschlag pro Kind Jahrgang 1991 / 1992
-Fr. 29’200.-2 Für die Prämienregion 2 gelten folgende Grenzwerte:
-a) Alleinstehende Jahrgang 1985 und älter
-Fr. 29’250.-b) Alleinstehende Jahrgang 1986 bis 1990
-Fr. 26’450.-c) Verheiratete (gemeinsam besteuert)
-Fr. 58’750.-d) Zuschlag pro Kind Jahrgang 1993 und jünger
-Fr. 6'500.-e) Zuschlag pro Kind Jahrgang 1991 / 1992
-Fr. 26’700.-1
-
-4.
+Fr. 21’030.—
+Fr. 47’430.—
+Fr. 5'695.—
+Fr. 21’600.—
 
 Fristen
 
 Für das Antragsverfahren gelten die folgenden Termine:
-a) Versand der Antragsformulare an ordentlich besteuerte Personen bis 31. Januar 2011;
-b) ordentliche Frist zur Einreichung der Anträge: 30. September
-2011;
+a) Versand der Antragsformulare an ordentlich besteuerte Personen bis 31. Januar 2012;
+b) ordentliche Frist zur Einreichung der Anträge: 30. Juni 2012;
 c) letzte Nachfrist bei wichtigen Gründen gemäss § 15 Abs. 2:
-15. November 2011.
+15. August 2012.
 
 5.
 
 Auszahlung
 
 Die Prämienverbilligungsbeiträge werden grundsätzlich an die
-Krankenversicherer ausbezahlt. Die Auszahlung an die Versicherten erfolgt nur in Ausnahmefällen, insbesondere wenn der Krankenversicherer der anspruchsberechtigten Person sich nicht am
-Verfahren beteiligt oder in Fällen mit besonderem Klärungsbedarf.
+Krankenversicherer ausbezahlt. Die Auszahlung an die Versicherten erfolgt nur in Ausnahmefällen, insbesondere in Fällen mit besonderem Klärungsbedarf.
 2 Bei Personen, die durch die öffentliche Sozialhilfe unterstützt
 werden, werden die Prämienverbilligungsbeiträge in der Regel an
 die Sozialhilfebehörden ausbezahlt.
 1
-
-Schaffhauser Rechtsbuch 1997
-
-1/2011
-
-11
-
-832.111
-
-Verordnung über den Vollzug des Krankenversicherungsgesetzes
 
 Fussnoten:
 1) SHR 832.110.
@@ -576,31 +542,41 @@ den 1. Januar 1997 (Amtsblatt 1997, S. 137).
 11) Eingefügt durch RRB vom 16. Dezember 1997, in Kraft getreten am
 1. Januar 1998 (Amtsblatt 1997, S. 1731).
 12) Amtsblatt 1996, S. 939.
-13) Eingefügt durch RRB vom 21. Dezember 1999, in Kraft getreten am
-1. Januar 2000 (Amtsblatt 1999, S. 1900).
 16) Eingefügt durch RRB vom 11. Juni 2002, in Kraft getreten am 1. Juni 2002 (Amtsblatt 2002, S. 893).
-17) Fassung gemäss RRB vom 11. Juni 2002, in Kraft getreten am 1.
-Juni 2002 (Amtsblatt 2002, S. 893).
+17) Fassung gemäss RRB vom 11. Juni 2002, in Kraft getreten am
+1. Juni 2002 (Amtsblatt 2002, S. 893).
+Schaffhauser Rechtsbuch 1997
+
+1/2012
+
+11
+
+832.111
+
+Verordnung über den Vollzug des Krankenversicherungsgesetzes
+
 19) Aufgehoben durch RRB vom 20. Dezember 2002, in Kraft getreten
 am 1. Januar 2003 (Amtsblatt 2002, S. 2067).
 20) Eingefügt durch RRB vom 20. Dezember 2002, in Kraft getreten am
 1. Januar 2003 (Amtsblatt 2002, S. 2067).
-22) Fassung gemäss RRB vom 18. Januar 2005, in Kraft getreten am 1.
-Januar 2005 (Amtsblatt 2005, S. 117).
+22) Fassung gemäss RRB vom 18. Januar 2005, in Kraft getreten am
+1. Januar 2005 (Amtsblatt 2005, S. 117).
 23) Aufgehoben durch RRB vom 18. Januar 2005, in Kraft getreten am
 1. Januar 2005 (Amtsblatt 2005, S. 117).
-25) Eingefügt durch RRB vom 3. Oktober 2006, in Kraft getreten am 1.
-Oktober 2006 (Amtsblatt 2006, S. 1359).
-26) Fassung gemäss RRB vom 3. Oktober 2006, in Kraft getreten am 1.
-Oktober 2006 (Amtsblatt 2006, S. 1359).
+25) Eingefügt durch RRB vom 3. Oktober 2006, in Kraft getreten am
+1. Oktober 2006 (Amtsblatt 2006, S. 1359).
+26) Fassung gemäss RRB vom 3. Oktober 2006, in Kraft getreten am
+1. Oktober 2006 (Amtsblatt 2006, S. 1359).
 28) Fassung gemäss RRB vom 18. Dezember 2007, in Kraft getreten
 am 1. Januar 2008 (Amtsblatt 2007, S. 1929, 2008, S. 84).
 29) Fassung gemäss RRB vom 2. Dezember 2008, in Kraft getreten am
 1. Januar 2009 (Amtsblatt 2008, S. 1789).
 31) Fassung von Satz 2 gemäss RRB vom 2. September 2009, in Kraft
 getreten am 1. März 2010 (Amtsblatt 2009, S. 1807).
-32) Fassung gemäss RRB vom 2. November 2010, in Kraft getreten am
-1. Januar 2011 (Amtsblatt 2010, S. 1581).
+32) Fassung gemäss RRB vom 13. Dezember 2011, in Kraft getreten
+am 1. Januar 2012 (Amtsblatt 2011, S. 1736).
+33) Aufgehoben durch RRB vom 13. Dezember 2011, in Kraft getreten
+am 1. Januar 2012 (Amtsblatt 2011, S. 1736).
 
 12
 
