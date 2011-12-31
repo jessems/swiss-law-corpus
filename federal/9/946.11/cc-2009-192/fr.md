@@ -4,8 +4,8 @@ sr: "946.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/192"
 title: "Loi fédérale du 20 mars 2009 sur l'extension provisoire des prestations de l'Assurance suisse contre les risques à l'exportation"
 lang: "fr"
-version: "2009-03-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/192/20090321/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-192-20090321-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/192/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-192-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ l’Assurance suisse contre les risques à l’exportation
 
 946.11
 
-du 20 mars 2009 (Etat le 21 mars 2009)
+du 20 mars 2009 (Etat le 1er janvier 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 100, al. 1, et 101, al. 1, de la Constitution1,
@@ -89,9 +89,13 @@ Référendum et entrée en vigueur
 
 tution. Elle est sujette au référendum prévu par l’art. 141, al. 1, let. b, de la Constitution.
 2 Elle entre en vigueur le 21 mars 2009 et a effet jusqu’au 31 décembre 2011.
+3 La présente loi est prorogée jusqu’au 31 décembre 2015.4
 
 3
+4
 
 2
 
 RS 946.10
+Introduit par le ch. I de la LF du 30 sept. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2012 509; FF 2011 2175).

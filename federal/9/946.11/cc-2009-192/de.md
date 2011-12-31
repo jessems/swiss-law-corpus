@@ -4,8 +4,8 @@ sr: "946.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/192"
 title: "Bundesgesetz vom 20. März 2009 über die befristete Ergänzung der Versicherungsleistungen der Schweizerischen Exportrisikoversicherung"
 lang: "de"
-version: "2009-03-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/192/20090321/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-192-20090321-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/192/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-192-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Bundesgesetz
 über die befristete Ergänzung der Versicherungsleistungen
 der Schweizerischen Exportrisikoversicherung
-vom 20. März 2009 (Stand am 21. März 2009)
+vom 20. März 2009 (Stand am 1. Januar 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 100 Absatz 1 und 101 Absatz 1 der Bundesverfassung1,
@@ -87,9 +87,13 @@ Referendum und Inkrafttreten
 erklärt. Es untersteht nach Artikel 141 Absatz 1 Buchstabe b der Bundesverfassung
 dem fakultativen Referendum.
 2 Es tritt am 21. März 2009 in Kraft und gilt bis zum 31. Dezember 2011.
+3 Die Geltungsdauer dieses Gesetzes wird bis zum 31. Dezember 2015 verlängert.4
 
 3
+4
 
 2
 
 SR 946.10
+Eingefügt durch Ziff. I des BG vom 30. Sept. 2011, in Kraft seit 1. Jan. 2012
+(AS 2012 509; BBl 2011 2337).
