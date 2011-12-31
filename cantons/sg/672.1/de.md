@@ -1,109 +1,475 @@
 ---
 jurisdiction: "SG"
 number: "672.1"
-title: "Grossratsbeschluss über die Umweltverträglichkeitsprüfung"
+title: "Einführungsgesetz zur eidgenössischen Umweltschutzgesetzgebung"
 lang: "de"
-version: "1996-07-01"
-source: "https://www.lexfind.ch/tolv/78253/de"
+version: "2012-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/672.1/versions/948/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15698"
-format: "pdf"
+format: "lexwork"
 ---
 
 672.1
 
-Grossratsbeschluss
-über die Umweltverträglichkeitsprüfung
-vom 9. November 1995 1
-Der Grosse Rat des Kantons St.Gallen
-hat von der Botschaft des Regierungsrates vom 11. Oktober 1994 2 Kenntnis
-genommen und
+Einführungsgesetz<br>zur eidgenössischen Umweltschutzgesetzgebung
+
+(EG-USG)
+
+vom 19.04.2011 (Stand 01.01.2012)
+
+Der Kantonsrat des Kantons St.Gallen
+
+hat von der Botschaft der Regierung vom 29. Juni 2010[^1] Kenntnis genommen und
+
 erlässt
-in Vollzug von Art. 36 des eidgenössischen Umweltschutzgesetzes vom 7.
-Oktober 19833 und Art. 5 der eidgenössischen Verordnung über die
-Umweltverträglichkeitsprüfung vom 19. Oktober 19884
-als Beschluss:
 
-Geltungsbereich
-Art. 1.
-1 Dieser Beschluss regelt die Durchführung der
-Umweltverträglichkeitsprüfung.
-Zuständige Behörde
-Art. 2.
-1 Die Behörde des Staates prüft die Umweltverträglichkeit, wenn der Staat
-das Vorhaben öffentlich auflegt, die Gemeindebehörde in den übrigen Fällen.
-Massgebliches Verfahren
-Art. 3.
-1 Die Umweltverträglichkeit wird in einem Verfahren geprüft, in dem das
-Vorhaben öffentlich aufgelegt wird.
-2 Wird das Vorhaben in mehreren Verfahren öffentlich aufgelegt, wird die
-Umweltverträglichkeit im ersten Verfahren geprüft, das eine umfassende
-Prüfung ermöglicht.
-Einbezug des kantonalen Umweltschutzrechts
-Art. 4.
-1 In die Umweltverträglichkeitsprüfung wird die Prüfung des Vorhabens nach
-kantonalem Umweltschutzrecht einbezogen.
-Bekanntmachung
-a) öffentliche Auflage
-Art. 5.
-1
-Die öffentliche Auflage wird im kantonalen Amtsblatt und im amtlichen
-Publikationsorgan der politischen Gemeinde bekannt gemacht.
-b) Entscheid
-Art. 6.
-1 Die zuständige Behörde macht im kantonalen Amtsblatt und im amtlichen
-Publikationsorgan der politischen Gemeinde bekannt, wo Bericht und
-Entscheid über die Umweltverträglichkeit eingesehen werden können.
-Umweltschutzfachstelle
-Art. 7.
-1 Die Regierung bezeichnet die Umweltschutzfachstelle und regelt die
-Zusammenarbeit mit anderen Stellen durch Verordnung.
-Staatsbeiträge
-Art. 8.
-1 Über Staatsbeiträge an Vorhaben, die der Umweltverträglichkeitsprüfung
-unterliegen, wird nach Abschluss der Prüfung entschieden.
-2 Das Ergebnis der Prüfung wird berücksichtigt.
-Übergangsbestimmung
-Art. 9.
-1 Die Umweltschutzfachstelle der politischen Gemeinde beurteilt den Bericht
-und stellt der Gemeindebehörde Antrag, wenn:
-a) vor Vollzugsbeginn dieses Beschlusses die Gemeindebehörde zuständig
-war;
-b) das Vorhaben bei Vollzugsbeginn dieses Beschlusses bereits öffentlich
+in Ausführung von Art. 36 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983[^2]
 
-aufgelegt war;
-c) die Gemeindebehörde dieses Vorgehen vorschlägt und der Gesuchsteller
-zustimmt.
+als Gesetz:[^3]
 
-Vollzugsbeginn
-Art. 10.
-1 Die Regierung bestimmt den Vollzugsbeginn dieses Beschlusses. 5
-Referendum
-Art. 11.
-1 Dieser Beschluss untersteht dem fakultativen Gesetzesreferendum 6.
-Die Präsidentin des Grossen Rates:
-Verena Koller
-Der Staatssekretär:
-Dr. Dieter J. Niedermann
-Landammann und Regierung des Kantons St.Gallen
-erklären:7
-Der Grossratsbeschluss über die Umweltverträglichkeitsprüfung wurde am 9.
-November 1995 rechtsgültig, nachdem innerhalb der Referendumsfrist vom 9.
-Oktober bis 8. November 1995 kein Begehren um Anordnung einer
-Volksabstimmung gestellt worden ist.
-Der Grossratsbeschluss wird ab 1. Juli 1996 angewendet.
-St.Gallen, 21. November 1995/12. März 1996
-Der Landammann:
-lic. iur. Peter Schönenberger
-Im Namen der Regierung,
-Der Staatssekretär:
-Dr. Dieter J. Niedermann
+# (1.) I. Allgemeine Bestimmungen
 
-1 Vom Grossen Rat erlassen am 28. September 1995; nach unbenützter
-Referendumsfrist rechtsgültig geworden am 9. November 1995; in Vollzug ab
-1. Juli 1996.
-2 ABl 1994, 2367.
-3 SR 814.01.
-4 SR 814.011.
-5 1. Juli 1996.
-6 Art. 5 lit. b RIG, sGS 125.1.
-7 ABl 1995, 2844 und ABl 1996, 1147.
+## (1.1.) 1. Geltungsbereich
+
+###### Art. 1 Umfang
+
+<sup>1</sup> Dieser Erlass regelt den Vollzug des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983[^4] und der dazugehörigen Verordnungen, insbesondere die Aufgabenteilung zwischen Kanton und Gemeinden.
+
+## (1.2.) 2. Kantonale Umweltschutzfachstelle
+
+###### Art. 2 Bezeichnung und Zuständigkeit
+
+<sup>1</sup> Die Regierung bezeichnet die kantonale Umweltschutzfachstelle.
+
+<sup>2</sup> Die kantonale Umweltschutzfachstelle vollzieht die eidgenössische Umweltschutzgesetzgebung, soweit keine besonderen Vorschriften gelten.
+
+###### Art. 3 Zusammenarbeit und Verkehr mit Fachstellen anderer Gemeinwesen
+
+<sup>1</sup> Die kantonale Umweltschutzfachstelle ist zuständig für Zusammenarbeit und Verkehr mit den Umweltschutzfachstellen von Bund, Kantonen und Nachbarstaaten, soweit keine besonderen Vorschriften gelten.
+
+## (1.3.) 3. Zusammenarbeit von Kanton und Gemeinden
+
+###### Art. 4 Grundsatz
+
+<sup>1</sup> Kanton und politische Gemeinden arbeiten beim Vollzug der eidgenössischen Umweltschutzgesetzgebung eng zusammen.
+
+<sup>2</sup> Der Kanton unterstützt und berät die politischen Gemeinden.
+
+<sup>3</sup> Die politischen Gemeinden unterstützen den Kanton. Sie können von der kantonalen Umweltschutzfachstelle für Sachverhaltsabklärungen und Kontrollen beigezogen werden.
+
+###### Art. 5 Übertragung zusätzlicher Aufgaben an die politischen Gemeinden
+
+<sup>1</sup> Die Regierung kann der politischen Gemeinde St.Gallen durch Verordnung Aufgaben des Kantons übertragen, wenn sie dies beantragt.
+
+<sup>2</sup> Sie kann Aufgaben des Kantons durch Verordnung allen politischen Gemeinden übertragen, wenn:
+
+- a) der Vollzug vereinfacht wird;
+- b) angenommen werden darf, dass die politischen Gemeinden mehrheitlich einverstanden sind. Die politischen Gemeinden werden angehört.
+
+###### Art. 6 Reglemente
+
+<sup>1</sup> Der Gemeinderat hört die zuständige Stelle des Kantons an, bevor er über Vorschriften auf dem Gebiet des Umweltschutzes beschliesst.
+
+## (1.4.) 4. Vollzug
+
+###### Art. 7 Beizug Dritter
+
+<sup>1</sup> Kanton und politische Gemeinden können für die Erfüllung ihrer Aufgaben öffentlich-rechtliche Körperschaften und Anstalten sowie Private beiziehen oder ihnen einzelne Aufgaben übertragen.
+
+<sup>2</sup> Die Regierung kann durch Verordnung Anforderungen an Dritte, die zum Vollzug beigezogen werden, festlegen.
+
+<sup>3</sup> Der Kanton kann Aufgaben im Zuständigkeitsbereich der politischen Gemeinden Dritten, insbesondere Branchenvereinigungen, übertragen, wenn:
+
+- a) es im Interesse eines wirtschaftlichen und wirksamen Vollzugs zweckmässig erscheint;
+- b) angenommen werden darf, dass die politischen Gemeinden mehrheitlich einverstanden sind. Die politischen Gemeinden werden angehört.
+
+###### Art. 8 Beteiligungen und Mitgliedschaften
+
+<sup>1</sup> Der Kanton kann sich an der Finanzierung von Organisationen, die einen wichtigen Beitrag zur Vollzugsunterstützung leisten, beteiligen und deren Mitglied werden.
+
+###### Art. 9 Interkantonale und internationale Vereinbarungen
+
+<sup>1</sup> Die Regierung kann mit Kantonen und Nachbarstaaten gemeinsame Umweltschutzmassnahmen vereinbaren.
+
+###### Art. 10 Herausgabe amtlicher Akten
+
+<sup>1</sup> Im Rahmen von Strafuntersuchungsverfahren wegen möglicher Verstösse gegen die eidgenössische oder kantonale Umweltschutzgesetzgebung entscheidet die zuständige Stelle des Kantons über die Herausgabe amtlicher Akten und die Erteilung von Auskünften an die Behörden der Strafrechtspflege.
+
+###### Art. 11 Gesetzliches Grundpfandrecht
+
+<sup>1</sup> Für die Kosten einer Ersatzvornahme besteht auf dem Grundstück, auf dem sie durchgeführt werden muss, ein den übrigen Pfandrechten im Rang vorgehendes gesetzliches Pfandrecht ohne Eintrag im Grundbuch[^5]. Das gesetzliche Pfandrecht entsteht mit der Rechtskraft der Kostenverfügung.
+
+## (1.5.) 5. Gefahrenabwehr
+
+###### Art. 12 Schadenwehr
+
+<sup>1</sup> Für die Schadenwehr wird die Feuerschutzgesetzgebung[^6] sachgemäss angewendet.
+
+<sup>2</sup> Die Regierung bezeichnet die für die Aufgaben des Kantons bei der Schadenwehr zuständige Stelle.
+
+###### Art. 13 Vorsorgliche Massnahmen der kantonalen Umweltschutzfachstelle
+
+<sup>1</sup> Die kantonale Umweltschutzfachstelle kann zur Abwendung unmittelbar drohender Umweltschäden vorsorgliche Massnahmen anordnen, wenn die politische Gemeinde nicht von sich aus tätig wird.
+
+## (1.6.) 6. Vorbildfunktion des Gemeinwesens
+
+###### Art. 14 Grundsatz
+
+<sup>1</sup> Kanton und Gemeinde übernehmen im Umweltschutz eine Vorbildfunktion.
+
+<sup>2</sup> Die Regierung kann nach Anhörung der politischen Gemeinden Weisungen erlassen.
+
+# (2.) II. Umweltverträglichkeitsprüfung
+
+###### Art. 15 Zuständige Behörde
+
+<sup>1</sup> Die Behörde des Kantons prüft die Umweltverträglichkeit, wenn der Kanton das Vorhaben öffentlich auflegt, die Gemeindebehörde in den übrigen Fällen.
+
+###### Art. 16 Massgebliches Verfahren
+
+<sup>1</sup> Die Umweltverträglichkeit wird in einem Verfahren geprüft, in dem das Vorhaben öffentlich aufgelegt wird.
+
+<sup>2</sup> Wird das Vorhaben in mehreren Verfahren öffentlich aufgelegt, wird die Umweltverträglichkeit im ersten Verfahren geprüft, das eine umfassende Prüfung ermöglicht.
+
+###### Art. 17 Kantonales Umweltschutzrecht
+
+<sup>1</sup> In die Umweltverträglichkeitsprüfung wird die Prüfung des Vorhabens nach kantonalem Umweltschutzrecht, einschliesslich Vorschriften über eine sparsame, rationelle und umweltschonende Energienutzung, einbezogen.
+
+###### Art. 18 Bekanntmachung a) öffentliche Auflage
+
+<sup>1</sup> Die öffentliche Auflage wird im kantonalen Amtsblatt und im amtlichen Publikationsorgan der politischen Gemeinde bekannt gemacht.
+
+###### Art. 19 b) Entscheid
+
+<sup>1</sup> Die zuständige Behörde macht im kantonalen Amtsblatt und im amtlichen Publikationsorgan der politischen Gemeinde bekannt, wo der Bericht über die Umweltverträglichkeit, die Beurteilung der Umweltschutzfachstelle, die Ergebnisse einer allfälligen Anhörung des Bundesamtes für Umwelt und der Entscheid über die Umweltverträglichkeit eingesehen werden können.
+
+###### Art. 20 Behandlungsfristen
+
+<sup>1</sup> Die Behandlungsfristen für Voruntersuchung und Pflichtenheft sowie für den Bericht über die Umweltverträglichkeit richten sich nach der Gesetzgebung über Verfahrenskoordination in Bausachen.[^7]
+
+###### Art. 21 Zusammenarbeit der Umweltschutzfachstelle mit anderen Stellen
+
+<sup>1</sup> Die Regierung regelt die Zusammenarbeit der kantonalen Umweltschutzfachstelle mit anderen Stellen durch Verordnung.
+
+###### Art. 22 Im grenzüberschreitenden Rahmen
+
+<sup>1</sup> Die kantonale Umweltschutzfachstelle nimmt bei ausländischen Projekten, von denen fest steht oder zu erwarten ist, dass die Schweiz von erheblichen grenzüberschreitenden Auswirkungen betroffen ist, die Rechte und Pflichten der Schweiz nach dem Übereinkommen über die Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen vom 25. Februar 1991[^8] wahr, soweit nicht das Bundesamt für Umwelt zuständig ist.
+
+###### Art. 23 Kantonsbeiträge
+
+<sup>1</sup> Über Kantonsbeiträge an Vorhaben, die der Umweltverträglichkeitsprüfung unterliegen, wird nach Abschluss der Prüfung entschieden.
+
+# (3.) III. Luftreinhaltung
+
+###### Art. 24 Zuständigkeit a) Kanton
+
+<sup>1</sup> Der Kanton vollzieht die eidgenössischen Vorschriften über die Luftreinhaltung, soweit keine besonderen Vorschriften gelten.
+
+###### Art. 25 b) politische Gemeinde
+
+<sup>1</sup> Die politische Gemeinde vollzieht die Vorschriften über die Luftreinhaltung:
+
+- a) bei Feuerungsanlagen für Kohle oder Holzbrennstoffe mit einer Feuerungswärmeleistung bis 70 kW;
+- b) bei Feuerungsanlagen für Heizöl «Extra leicht» oder Gas mit einer Feuerungswärmeleistung bis 1 MW;
+- c) bei Tierhaltungsbetrieben, ausgenommen bei Hofdüngeranlagen;
+- d) bei Tiefgaragen und Parkhäusern;
+- e) bei gastgewerblich genutzten Anlagen;
+- f) bei Verkehrsanlagen, welche die politische Gemeinde bewilligt, ausgenommen wenn eine kantonale Stelle nach der Gesetzgebung über den Arbeitnehmerschutz für die Anlage zuständig ist. Vorbehalten bleiben die Zuständigkeiten nach der Strassenverkehrsgesetzgebung;
+- g) bei Baustellen, ausgenommen bei kantonalen Gewässern und Kantonsstrassen;
+- h) im Zusammenhang mit dem Verbrennen von Abfällen im Freien.
+
+<sup>2</sup> Vorbehalten bleiben kurzfristige Massnahmen des Kantons nach Art. 27 dieses Erlasses.
+
+<sup>3</sup> Die politische Gemeinde regelt die Organisation der Feuerungskontrolle durch Reglement.
+
+###### Art. 26 Massnahmenplan
+
+<sup>1</sup> Die Regierung erlässt Massnahmenpläne und stellt dem Bundesrat Antrag.
+
+<sup>2</sup> Sie gibt die Massnahmenpläne vor deren Erlass in die Vernehmlassung.
+
+###### Art. 27 Massnahmen bei ausserordentlich hohen Luftbelastungen
+
+<sup>1</sup> Der Kanton trifft befristete Massnahmen zur Verminderung ausserordentlich hoher Luftbelastungen.
+
+<sup>2</sup> Die Regierung regelt Voraussetzungen und Massnahmen, insbesondere den Erlass von Nutzungsbeschränkungen und -verboten, durch Verordnung.
+
+# (4.) IV. Lärm
+
+###### Art. 28 Politische Gemeinde
+
+<sup>1</sup> Die politische Gemeinde vollzieht die eidgenössischen Vorschriften über den Lärmschutz, soweit keine besonderen Vorschriften gelten.
+
+###### Art. 29 Kanton a) Aufgaben
+
+<sup>1</sup> Aufgaben des Kantons sind:
+
+- a) Erstellung des Lärmbelastungskatasters;
+- b) Erstellung der Sanierungsprojekte für Kantonsstrassen;
+- c) Berichterstattung an den Bund über den Stand der ausgeführten und geplanten Sanierungen und Schallschutzmassnahmen;
+- d) Abschluss von Vereinbarungen mit dem Bund über die Mittelzuteilung für Kantons- und Gemeindestrassen als Finanzierungsprogramme;
+- e) Sanierungen und Schallschutzmassnahmen bei Verkehrsanlagen des Kantons;
+- f) Verfügungen und Abschluss von Vereinbarungen mit Grundeigentümern über Schallschutzmassnahmen, wenn der Bund für Emissionsbegrenzung und Sanierung zuständig ist;
+- g) Verfügungen betreffend Lärm aus Industrie und Gewerbe, wenn eine kantonale Stelle nach der Gesetzgebung über den Arbeitnehmerschutz für die Anlage zuständig ist.
+
+###### Art. 30 b) Anhörung der politischen Gemeinde
+
+<sup>1</sup> Der Kanton hört die politische Gemeinde an bei:
+
+- a) Erstellung und Nachführung des Lärmbelastungskatasters;
+- b) Erstellung von Sanierungsprojekten für Kantonsstrassen.
+
+###### Art. 31 Planverfahren
+
+<sup>1</sup> Für Sanierungen und Schallschutzmassnahmen bei Strassen wird das Planverfahren nach dem Strassengesetz vom 12.Juni 1988[^9] sachgemäss durchgeführt.
+
+<sup>2</sup> Die zuständige Stelle verfügt Schallschutzmassnahmen.
+
+<sup>3</sup> Die Baubewilligung bleibt vorbehalten.
+
+###### Art. 32 Empfindlichkeitsstufen a) Grundsatz
+
+<sup>1</sup> Es werden zugeordnet:
+
+| Zonenart nach Baugesetz | Empfindlichkeitsstufe |
+|---|---|
+| Kurzonen und Grünzonen, die in Baureglement, Zonenplan oder Schutzverordnung besonders bezeichnet werden | I |
+| Wohnzonen, Kurzonen, Grünzonen sowie Zonen für öffentliche Bauten und Anlagen | II |
+| Wohn-Gewerbe-Zonen, Gewerbe-Industrie-Zonen, Kernzonen, Weilerzonen, Landwirtschaftszonen und übriges Gemeindegebiet | III |
+| Industriezonen und Intensiverholungszonen | IV |
+
+<sup>2</sup> Erfordert es die bestehende oder die geplante Nutzung, so kann in Baureglement, Zonenplan, Überbauungsplan, Gestaltungsplan oder Schutzverordnung eine andere Zuordnung festgelegt werden für:
+
+- a) Kurzonen;
+- b) Grünzonen;
+- c) Zonen für öffentliche Bauten und Anlagen;
+- d) Intensiverholungszonen;
+- e) übriges Gemeindegebiet.
+
+<sup>3</sup> In Zonen für Skiabfahrts- und Skiübungsgelände gilt die Empfindlichkeitsstufe der zugrunde liegenden Zone.
+
+###### Art. 33 b) Zuordnung zur höheren Stufe
+
+<sup>1</sup> Teile von Zonen der Empfindlichkeitsstufe II, die mit Lärm vorbelastet sind, können in Baureglement, Zonenplan, Überbauungsplan, Gestaltungsplan oder Schutzverordnung der Empfindlichkeitsstufe III zugeordnet werden.
+
+# (5.) V. Erschütterungen
+
+###### Art. 34 Zuständigkeit
+
+<sup>1</sup> Der Kanton vollzieht die eidgenössischen Vorschriften über den Schutz vor Erschütterungen, soweit keine besonderen Vorschriften gelten.
+
+# (6.) VI. Nicht ionisierende Strahlung, einschliesslich Licht
+
+###### Art. 35 Zuständigkeit a) politische Gemeinde
+
+<sup>1</sup> Die politische Gemeinde vollzieht die eidgenössischen Vorschriften über den Schutz vor nicht ionisierender Strahlung, einschliesslich Licht, soweit keine besonderen Vorschriften gelten.
+
+###### Art. 36 b) Kanton
+
+<sup>1</sup> Der Kanton unterstützt die politische Gemeinde, insbesondere bei der Überwachung und Kontrolle.
+
+# (7.) VII. Katastrophenschutz und Störfallvorsorge
+
+###### Art. 37 Zuständigkeit
+
+<sup>1</sup> Der Kanton vollzieht die eidgenössischen Vorschriften über den Katastrophenschutz und die Störfallvorsorge.
+
+###### Art. 38 Instrumente der Katastrophenvorsorge
+
+<sup>1</sup> Die zuständige Stelle des Kantons wendet beim Vollzug von Art. 10 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983[^10], soweit nicht die eidgenössische Störfallverordnung gilt, deren Verfahrensregelung für Erhebung, Bewertung und Beurteilung sachgemäss an.
+
+# (8.) VIII. Umweltgefährdende Stoffe
+
+###### Art. 39 Vollzug
+
+<sup>1</sup> Der Vollzug der Vorschriften über umweltgefährdende Stoffe richtet sich nach der Einführungsgesetzgebung zur eidgenössischen Chemikaliengesetzgebung.
+
+# (9.) IX. Umweltgefährdende Organismen
+
+###### Art. 40 Zuständigkeit
+
+<sup>1</sup> Der Kanton vollzieht die eidgenössischen Vorschriften über den Umgang mit umweltgefährdenden Organismen, soweit keine besonderen Vorschriften gelten.
+
+# (10.) X. Abfälle
+
+###### Art. 41 Kanton a) Grundsatz
+
+<sup>1</sup> Der Kanton vollzieht die eidgenössischen Vorschriften über Abfälle, soweit keine besonderen Vorschriften gelten.
+
+###### Art. 42 b) Abfallplanung
+
+<sup>1</sup> Die Regierung erlässt die Abfallplanung.
+
+<sup>2</sup> Sie hört vor Erlass die politischen Gemeinden an.
+
+###### Art. 43 c) Einzugsgebiete
+
+<sup>1</sup> Die Regierung legt Einzugsgebiete für Siedlungsabfälle, Abfälle aus dem öffentlichen Strassenunterhalt und der öffentlichen Abwasserreinigung im Richtplan fest.
+
+<sup>2</sup> Sie kann, soweit erforderlich, Einzugsgebiete für die übrigen Abfälle durch Verordnung festlegen.
+
+###### Art. 44 Politische Gemeinde a) Vollzug
+
+<sup>1</sup> Der politischen Gemeinde obliegen:
+
+- a) die Entsorgung von Siedlungsabfällen;
+- b) die Entsorgung von Abfällen aus dem öffentlichen Strassenunterhalt bei Gemeindestrassen und bei Geh- und Radwegen entlang von Kantonsstrassen;
+- c) die Entsorgung von Abfällen aus der öffentlichen Abwasserreinigung;
+- d) der Vollzug der Vorschriften über Bauabfälle;
+- e) die Entsorgung von Abfällen, deren Inhaber nicht ermittelt werden kann oder zahlungsunfähig ist. Sie trägt dafür die Kosten. Ausgenommen sind Abfälle aus Betrieben, denen der Kanton eine abfallrechtliche Betriebsbewilligung erteilt hat.
+
+###### Art. 45 b) Reglement
+
+<sup>1</sup> Die politische Gemeinde regelt durch Reglement:
+
+- a) die Abfallbewirtschaftung in ihrem Zuständigkeitsbereich;
+- b) die Finanzierung der Abfallbewirtschaftung durch Gebühren.
+
+###### Art. 46 Sonder- und Giftabfälle a) Sammelstellen
+
+<sup>1</sup> Die politische Gemeinde sammelt Kleinmengen von Sonder- und Giftabfällen aus Produkten des Kleinverkaufs.
+
+<sup>2</sup> Der Kanton betreibt regionale Sammelstellen.
+
+<sup>3</sup> Die Regierung regelt durch Verordnung Art und Menge der betrieblichen Sonder- und Giftabfälle, die den regionalen Sammelstellen zugeführt werden können.
+
+###### Art. 47 b) Kostenverteilung
+
+<sup>1</sup> Die politischen Gemeinden erstatten dem Kanton nach Einwohnerzahl die Hälfte der Kosten für Errichtung und Betrieb der regionalen Sammelstellen sowie für die Entsorgung der Sonder- und Giftabfälle.
+
+###### Art. 48 Abfallanlagen a) Betriebsbewilligung
+
+<sup>1</sup> Wer eine Abfallanlage betreiben will, von der eine besondere Gefahr für die Umwelt ausgehen kann, benötigt eine Bewilligung der zuständigen Stelle des Kantons. Die Regierung bezeichnet diese Abfallanlagen, soweit sie nicht nach Bundesrecht einer abfallrechtlichen Betriebsbewilligung bedürfen.
+
+<sup>2</sup> Die zuständige Stelle des Kantons erteilt die Bewilligung, wenn die umweltverträgliche Behandlung der Abfälle nach dem Stand der Technik gewährleistet ist.
+
+<sup>3</sup> Die Bewilligung wird für längstens zehn Jahre erteilt.
+
+###### Art. 49 b) Sicherstellung
+
+<sup>1</sup> Die zuständige Stelle des Kantons kann die abfallrechtliche Betriebsbewilligung von einer angemessenen Sicherheitsleistung abhängig machen:
+
+- a) für die Erfüllung von Bedingungen und Auflagen nach diesem Erlass oder nach der Bundesgesetzgebung über den Umweltschutz;
+- b) für die Kosten möglicher Schadenfälle;
+- c) für die Kosten einer allfälligen Ersatzvornahme.
+
+# (11.) XI. Belastete Standorte
+
+###### Art. 50 Zuständigkeit
+
+<sup>1</sup> Der Kanton vollzieht die eidgenössischen Vorschriften über die Sanierung von belasteten Standorten, soweit keine besonderen Vorschriften gelten.
+
+###### Art. 51 Ausfallkosten
+
+<sup>1</sup> Kanton und politische Gemeinde tragen die nach Abzug von allfälligen Beiträgen Dritter verbleibenden Kosten für Untersuchung, Überwachung und Sanierung von belasteten Standorten je zur Hälfte, wenn die Verursacher nicht ermittelt werden können oder zahlungsunfähig sind.
+
+# (12.) XII. Bodenschutz
+
+###### Art. 52 Zuständigkeit a) Kanton
+
+<sup>1</sup> Der Kanton vollzieht die eidgenössischen Vorschriften über Belastungen des Bodens, soweit keine besonderen Vorschriften gelten.
+
+###### Art. 53 b) politische Gemeinde
+
+<sup>1</sup> Die politische Gemeinde vollzieht die Vorschriften über:
+
+- a) die Vermeidung von Bodenverdichtung beim Bauen, ausgenommen bei kantonalen Gewässern und Kantonsstrassen;
+- b) den Umgang mit ausgehobenem Boden, ausgenommen bei Terrainveränderungen oder Bodenverbesserungen ausserhalb der Bauzone.
+
+# (13.) XIII. Schlussbestimmungen
+
+###### Art. 54 Strafbestimmungen a) Busse
+
+<sup>1</sup> Mit Busse bis zu 30 000 Franken wird bestraft, wer:
+
+- a) nach diesem Erlass bewilligungspflichtige Abfallanlagen ohne Bewilligung betreibt;
+- b) angeordnete Massnahmen zur Verminderung ausserordentlich hoher Luftbelastungen missachtet.
+
+###### Art. 55 b) juristische Personen
+
+<sup>1</sup> Werden die Widerhandlungen mit Wirkung für eine juristische Person begangen, wird die juristische Person gebüsst.
+
+<sup>2</sup> Die Bestrafung der handelnden Organe oder Vertreter bleibt vorbehalten.
+
+###### Art. 56 [^11]
+
+###### Art. 57 [^12]
+
+###### Art. 58 [^13]
+
+###### Art. 59 Aufhebung bisherigen Rechts a) Grossratsbeschluss über Luftreinhaltemassnahmen
+
+<sup>1</sup> Der Grossratsbeschluss über Luftreinhaltemassnahmen vom 8. Januar 1987[^14] wird aufgehoben.
+
+###### Art. 60 b) Grossratsbeschluss über den Lärmschutz
+
+<sup>1</sup> Der Grossratsbeschluss über den Lärmschutz vom 8. November 1990[^15] wird aufgehoben.
+
+###### Art. 61 c) Grossratsbeschluss über umweltgefährdende Stoffe und Anlagen
+
+<sup>1</sup> Der Grossratsbeschluss über umweltgefährdende Stoffe und Anlagen vom 6. April 1989[^16] wird aufgehoben.
+
+###### Art. 62 d) Grossratsbeschluss über die Umweltverträglichkeitsprüfung
+
+<sup>1</sup> Der Grossratsbeschluss über die Umweltverträglichkeitsprüfung vom 9. November 1995[^17] wird aufgehoben.
+
+###### Art. 63 e) Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz
+
+<sup>1</sup> Das Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz vom 2. Dezember 1973[^18] wird aufgehoben.
+
+###### Art. 64 Übergangsbestimmungen a) Erlasse von Gemeinden und Zweckverbänden
+
+<sup>1</sup> Diesem Erlass widersprechende Bestimmungen in Erlassen von Gemeinden und Zweckverbänden werden ab Vollzugsbeginn dieses Erlasses nicht mehr angewendet.
+
+<sup>2</sup> Die Erlasse werden innert drei Jahren seit Vollzugsbeginn dieses Erlasses angepasst.
+
+<sup>3</sup> Das zuständige Departement kann die Frist im Einzelfall verlängern, wenn:
+
+- a) wichtige Gründe vorliegen;
+- b) die Anpassung innert Frist unmöglich ist.
+
+###### Art. 65 b) Zuständigkeit und Verfahren
+
+<sup>1</sup> Die nach bisherigem Recht zuständige Behörde oder Stelle schliesst bei Vollzugsbeginn dieses Erlasses hängige Verfahren nach bisherigem Recht ab.
+
+###### Art. 66 c) bestehende Abfallanlagen
+
+<sup>1</sup> Wer eine Abfallanlage betreibt, die vor Vollzugsbeginn dieses Erlasses nach dem Baugesetz vom 6. Juni 1972[^19] rechtskräftig bewilligt wurde, benötigt innert zwei Jahren eine Betriebsbewilligung nach Art. 48 dieses Erlasses, wenn von der Anlage eine besondere Gefahr für die Umwelt ausgehen kann und die umweltverträgliche Behandlung nach dem Stand der Technik anderweitig nicht gewährleistet ist.
+
+###### Art. 67 Vollzugsbeginn
+
+<sup>1</sup> Die Regierung bestimmt den Vollzugsbeginn dieses Erlasses.
+
+nGS 47–21
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 47–21 | 19.04.2011 | 01.01.2012 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 19.04.2011 | 01.01.2012 | Erlass | Grunderlass | 47–21 |
+
+[^1]: ABl 2010, 2299 ff.
+[^2]: SR 814.01.
+[^3]: Abgekürzt EG-USG. Vom Kantonsrat erlassen am 16. Februar 2011; nach unbenützter Referendumsfrist rechtsgültig geworden am 19. April 2011; in Vollzug ab 1. Januar 2012.
+[^4]: SR 814.01.
+[^5]: Art. 836 ZGB.
+[^6]: sGS 871.1.
+[^7]: sGS 731.2 und sGS 731.21.
+[^8]: SR 0.814.06 (Espoo-Konvention).
+[^9]: sGS 732.1.
+[^10]: SR 814.01.
+[^11]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^12]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^13]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^14]: nGS 22–17 (sGS 672.32).
+[^15]: nGS 25–86 (sGS 672.43).
+[^16]: nGS 43–105 (sGS 672.53).
+[^17]: nGS 31–65 (sGS 672.1).
+[^18]: nGS 32–49 (sGS 752.1).
+[^19]: sGS 731.1.
