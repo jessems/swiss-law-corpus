@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "812.1"
 title: "Gewässergesetz"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/20016/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/20018/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4612"
 format: "pdf"
 ---
@@ -37,11 +37,8 @@ les dispositions cantonales sur la gestion des eaux.
 force hydraulique des cours d’eau, sous réserve des articles 10 et 11, sont
 régis par la législation spéciale.
 Art. 2
-
 Gestion des eaux
-
 1 Par gestion des eaux, on entend toutes les mesures liées à la protection des
-
 eaux superficielles et souterraines, à la protection des ressources en eau, à
 l’utilisation des eaux ainsi qu’à l’aménagement des cours d’eau et des lacs.
 2 Elle doit être effectuée de manière globale, économique et efficace ; elle
@@ -60,7 +57,7 @@ concernées, notamment celles des cantons voisins lorsque le bassin versant
 s’étend au-delà du territoire cantonal.
 Art. 3
 Planification cantonale
-Pour assurer une gestion coordonnée des eaux, l’Etat établit,
+1 Pour assurer une gestion coordonnée des eaux, l’Etat établit,
 conformément à la loi sur l’aménagement du territoire et les constructions
 (LATeC), les études de base et plans sectoriels de la gestion des eaux,
 portant sur :
@@ -80,8 +77,6 @@ celui qui résulte de l’alinéa 2, est intégré au plan directeur cantonal et
 la procédure relative à ce plan.
 4 La planification est réexaminée lorsque les circonstances se sont
 notablement modifiées, mais au moins tous les dix ans.
-1
-
 Art. 4
 
 Plan directeur de bassin versant
@@ -143,9 +138,9 @@ accomplit toutes les tâches découlant de la législation fédérale ou cantona
 qui ne sont pas expressément confiées à un autre organe d’exécution.
 1) Actuellement :
 
-Direction de l’aménagement, de l’environnement et des
-
 constructions.
+
+Direction de l’aménagement, de l’environnement et des
 
 Art. 8
 Commission consultative pour la gestion des eaux
@@ -342,12 +337,10 @@ CHAPITRE 4
 Aménagement des cours d’eau et des lacs
 SECTION 1
 Planification et travaux
+
 Art. 22
-
 Principes
-
 1 L’aménagement des cours d’eau et des lacs a pour but la protection contre
-
 les crues et la revitalisation.
 
 7
@@ -412,9 +405,9 @@ Eaux – L
 
 dans l’espace minimal nécessaire.
 7 Des aménagements extérieurs légers sont permis entre l’espace minimal
-
 nécessaire et la distance de construction à la condition que la circulation
 puisse s’y effectuer librement.
+
 Art. 26
 Service d’alerte
 Les communes exposées à un danger organisent un service d’alerte pour
@@ -446,12 +439,11 @@ Les aménagements de cours d’eau sont soumis à la procédure de permis de
 construire.
 Art. 30
 d) Mesures urgentes
-En cas de danger immédiat, la commune prend les mesures urgentes
+1 En cas de danger immédiat, la commune prend les mesures urgentes
 commandées par les circonstances. Elle en informe immédiatement le
 service compétent et, le cas échéant, l’association de communes concernée.
 2 Les frais pour les mesures urgentes sont réglés par la commune, qui peut
 les répartir, en tout ou partie, entre les propriétaires concernés.
-1
 
 9
 
@@ -562,9 +554,9 @@ tronçons de cours d’eau présentant un déficit de matériaux charriés, à l
 
 11
 
-812.1
-
 Eaux – L
+
+812.1
 
 condition que cela soit techniquement possible et économiquement
 supportable.
@@ -577,11 +569,8 @@ bassin versant concerné.
 SECTION 3
 Ouvrages pour la navigation concessionnée
 Art. 37
-
 Obligation de construire et de conserver
-
 1 L’obligation de construire, de reconstruire et de conserver les ports et
-
 débarcadères utilisés par les bateaux d’une entreprise de navigation
 concessionnée incombe à la commune du lieu de situation du port.
 2 Les môles, digues, ouvrages et travaux destinés à assurer le maintien de la
@@ -649,11 +638,8 @@ b) taxe de base annuelle ;
 c) taxe d’exploitation.
 Art. 41
 b) Taxe de raccordement et charge de préférence
-La taxe de raccordement sert à couvrir les coûts de construction des
+1 La taxe de raccordement sert à couvrir les coûts de construction des
 installations publiques d’évacuation et d’épuration des eaux existantes.
-
-1
-
 13
 
 812.1
@@ -662,13 +648,13 @@ Eaux – L
 2 Pour les fonds bâtis, la taxe est perçue en entier.
 
 3 Pour des terrains en zone à bâtir partiellement construits et exploités à des
-
 fins agricoles, les communes peuvent calculer la taxe de raccordement des
 bâtiments faisant partie du domaine agricole en fonction d’une surface
 théorique, lorsque la prise en compte de l’ensemble du terrain constituerait
 une charge financière excessive.
 4 Pour les fonds non construits mais raccordables, une charge de préférence,
 correspondant au maximum à 70 % de la taxe de raccordement, est perçue.
+
 Art. 42
 
 c) Taxe de base annuelle
@@ -793,7 +779,6 @@ Travaux urgents
 
 fonds pour le financement des travaux urgents.
 2 Cette aide financière ne doit pas excéder le montant de la subvention
-
 cantonale prévisible.
 
 16
@@ -821,11 +806,8 @@ de réfection. Le taux est fixé par le règlement d’exécution.
 CHAPITRE 6
 Exécution
 Art. 55
-
 Frais d’intervention en cas d’atteinte nuisible aux eaux
-
 1 Les frais d’intervention résultant d’une atteinte nuisible (art. 59 de la loi
-
 fédérale du 7 octobre 1983 sur la protection de l’environnement) sont mis à
 la charge de celui ou celle qui a provoqué l’intervention (le perturbateur ou
 la perturbatrice).
@@ -841,10 +823,9 @@ règlement d’exécution.
 Art. 56
 Hypothèque légale
 Les taxes, redevances, impôts, contributions et frais prévus par la présente
-loi ou par un règlement communal sont garantis par une hypothèque légale,
-sans inscription et de même rang, qui prime tous les gages immobiliers
-inscrits, conformément à l’article 324 ch. 5 de la loi du 22 novembre 1911
-d’application du code civil suisse pour le canton de Fribourg.
+loi ou par un règlement communal sont garantis par une hypothèque légale
+(art. 324 LACC).
+
 17
 
 812.1
@@ -863,11 +844,8 @@ donnent lieu à la perception d’émoluments.
 2 Le tarif des émoluments cantonaux est fixé par le Conseil d’Etat et celui
 des émoluments communaux, par la commune.
 Art. 58
-
 Accès aux données
-
 1 Les données personnelles nécessaires à la mise en œuvre de la présente loi
-
 doivent être rendues accessibles au service compétent. Si ces données sont
 traitées par système informatique, elles peuvent être rendues accessibles au
 moyen d’une procédure d’appel électronique.
@@ -889,7 +867,6 @@ Règlement d’exécution
 
 de la présente loi et de la législation fédérale.
 2 Il peut prescrire l’application de normes, directives ou recommandations
-
 édictées en matière de protection et d’aménagement des eaux par des
 organismes spécialisés tels que :
 a) l’Association suisse des professionnels de la protection des eaux
@@ -900,9 +877,9 @@ compétent.
 
 18
 
-812.1
-
 Eaux – L
+
+812.1
 
 CHAPITRE 7
 Dispositions pénales
@@ -926,11 +903,8 @@ sur la justice.
 CHAPITRE 8
 Dispositions transitoires et finales
 Art. 62
-
 Délais
-
 1 La planification cantonale (art. 3) est établie dans le délai de quatre ans
-
 suivant l’entrée en vigueur de la présente loi. Dans le même délai, les
 périmètres des bassins versants sont fixés par le Conseil d’Etat, et les
 communes se groupent conformément à l’article 9 al. 2.
@@ -1039,5 +1013,9 @@ Entrée en vigueur et referendum
 2 La présente loi est soumise au referendum législatif. Elle n’est pas
 soumise au referendum financier.
 1) Date d’entrée en vigueur : 1er janvier 2011 (ACE 23.2.2010).
+
+Approbation
+La modification du 8.9.2011 a été approuvée par le Département fédéral de
+justice et police le 21.12.2011.
 
 21
