@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "662.1"
 title: "Gesetz über die Erbschafts- und Schenkungssteuer"
 lang: "fr"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/109157/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/109161/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20524"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ format: "pdf"
 23 novembre 1999
 
 Loi
-concernant l’impôt sur les successions et donations (LISD)
+concernant l'impôt sur les successions et donations (LISD)
 Le Grand Conseil du canton de Berne,
-vu l’article 103, 2 e alinéa de la Constitution cantonale [RSB 101.1],
+vu l'article 103, 2 e alinéa de la Constitution cantonale [RSB 101.1],
 sur proposition du Conseil-exécutif,
 arrête:
 I. Souveraineté fiscale
@@ -45,19 +45,19 @@ Art. 3
 Relations internationales
 1 Il y a imposition lorsque des biens mobiliers sis dans le canton de Berne sont acquis, et doivent être, en
 
-vertu d’une convention internationale, imposés dans l’Etat du lieu de situation ou de l’établissement stable.
-2 La commune d’origine constitue le domicile fiscal en Suisse des personnes physiques domiciliées à
+vertu d'une convention internationale, imposés dans l'Etat du lieu de situation ou de l'établissement stable.
+2 La commune d'origine constitue le domicile fiscal en Suisse des personnes physiques domiciliées à
 
-l’étranger qui, en raison de leur activité pour le compte de la Confédération ou d’autres corporations ou
-établissements de droit public suisses, seraient de ce fait exonérées de l’impôt sur les successions et
-donations. Lorsqu’une telle personne possède plusieurs droits de cité, l’imposition est effectuée dans la
-commune dont elle a acquis le droit de cité en dernier lieu. Si elle n’a pas la nationalité suisse, elle est
-assujettie à l’impôt au siège de son employeur. Cette disposition s’applique également au conjoint ou à la
-conjointe et aux enfants de ces personnes ainsi qu’à la personne à laquelle elles sont liées par partenariat
+l'étranger qui, en raison de leur activité pour le compte de la Confédération ou d'autres corporations ou
+établissements de droit public suisses, seraient de ce fait exonérées de l'impôt sur les successions et
+donations. Lorsqu'une telle personne possède plusieurs droits de cité, l'imposition est effectuée dans la
+commune dont elle a acquis le droit de cité en dernier lieu. Si elle n'a pas la nationalité suisse, elle est
+assujettie à l'impôt au siège de son employeur. Cette disposition s'applique également au conjoint ou à la
+conjointe et aux enfants de ces personnes ainsi qu'à la personne à laquelle elles sont liées par partenariat
 enregistré. [Teneur du 8. 9. 2005]
 3 Dans tous les cas, les dispositions énoncées dans les conventions internationales sont réservées.
 
-II. Assujettissement à l’impôt
+II. Assujettissement à l'impôt
 Art. 4
 Généralités
 1 Est assujettie à l’impôt la personne qui acquiert une libéralité provenant
@@ -99,7 +99,7 @@ l’acquisition de la libéralité, remplissent les conditions d’exonération 
 
 bénéficier de l’exonération prévue par la loi sur les impôts ou lorsqu’elles sont exonérées dans le canton
 où se trouve leur siège.
-III. Objet de l’impôt
+III. Objet de l'impôt
 Art. 7
 Impôt sur les successions
 L’impôt sur les successions a pour objet l’acquisition de biens pour cause de mort (succession légale,
@@ -236,7 +236,7 @@ montant de ces libéralités n’est accordée qu’une seule fois sur une péri
 dispositions de la présente loi.
 3 ... [Abrogé le 23. 11. 2004]
 
-VI. Calcul de l’impôt
+VI. Calcul de l'impôt
 Art. 18 [Teneur du 13. 8. 2008]
 Barème
 Le barème de l’impôt sur les successions et donations est le suivant:
@@ -411,15 +411,11 @@ la totalité de l’impôt grevant la succession, y compris celui grevant les le
 2 Le donateur ou la donatrice répond solidairement avec la personne assujettie du paiement de l’impôt sur
 
 les donations.
-Art. 31
+Art. 31 [Teneur du 16. 6. 2011]
 Hypothèque légale
-1 Une hypothèque légale sans inscription au registre foncier en faveur du canton de Berne garantit le
-
-paiement de l’impôt dû sur l’immeuble acquis pour cause de mort ou par donation. Cette hypothèque
-prime tout autre droit de gage.
-2 L’hypothèque légale s’éteint au bout de six mois après l’entrée en force de la taxation si elle n’a pas été
-
-inscrite au registre foncier dans ce délai.
+Une hypothèque légale en faveur du canton, au sens de l'article 109, lettre c de la loi du 28 mai 1911 sur
+l'introduction du Code civil suisse (LiCCS) [RSB 211.1] grevant les immeubles acquis pour cause de mort
+ou par donation garantit le paiement de l'impôt sur les successions et donations.
 Art. 32
 Imputation et remboursement
 1 Dans les cas de libéralités entre vifs soumises au rapport, l’impôt sur les donations déjà perçu est
@@ -430,6 +426,7 @@ imputé sans intérêts; si un impôt trop élevé a été versé, il est rembou
 le revenu, les impôts sur les successions et donations prélevés sur la différence entre la valeur nominale
 des parts et la valeur déterminante selon l’article 14, 2e alinéa sont remboursés sans intérêts, pour autant
 que la liquidation soit achevée dans un délai de dix ans à compter de l’ouverture de la succession.
+
 Art. 33
 Part des communes
 1 Les communes municipales dans lesquelles étaient domiciliés au regard du droit fiscal le défunt, la
@@ -479,9 +476,11 @@ Modifications
 ROB 05–27 (II.); L sur les impôts (LI); en vigueur dès le 1. 1. 2006
 8.9.2005 L
 ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur le partenariat enregistré entre
-
 personnes du même sexe; en vigueur dès le 1. 1. 2007
 24.2.2008 L
 ROB 08–28 (II.); L sur les impôts (LI); en vigueur dès le 1. 1. 2008
+
 13.8.2008 L
 ROB 08–87; en vigueur dès le 1. 6. 2008
+16.6.2011 L
+ROB 11–116 (II.); L sur l'introduction du Code civil suisse (LiCCS); en vigueur dès le 1. 1. 2012
