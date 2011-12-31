@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.121"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2011-09-01"
-source: "https://www.lexfind.ch/tolv/8811/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/8813/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2437"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 zum Regierungs- und
 Verwaltungsorganisationsgesetz
 (Organisationsverordnung, OrV)
-vom 31. Mai 2005 (Stand 1. September 2011)
+vom 31. Mai 2005 (Stand 1. Januar 2012)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf das Regierungs- und Verwaltungsorganisationsgesetz vom
@@ -868,6 +868,8 @@ i)
 j)
 4
 
+142.121
+
 Administration der Ausbildungs- und Studienbeiträge
 Führung einer Mittelschule und Planung der Rahmenbedingungen
 Führung einer Berufsfachschule und Planung der Rahmenbedingungen
@@ -876,59 +878,56 @@ Dem Departement Gesundheit sind folgende Aufgaben zugeteilt: *
 
 a)
 b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-k)
-l)
-m)
-n)
-o)
-p)
-q)
-r)
-s)
-t)
-u)
-v)
-5
-
-142.121
 
 Gesundheitsplanung
 Planung und Sicherstellung der ambulanten und stationären Gesundheitsversorgung
+c)
 Planung der Alters- und Pflegeheimplätze
-Führung des Spitalverbundes Appenzell Ausserrhoden und Planung
-der Rahmenbedingungen
+d) * Aufsicht über den Spitalverbund Appenzell Ausserrhoden
+e)
 Bewilligung der ausserkantonalen Hospitalisation
+f)
 Bewilligungen für und Aufsicht über die Institutionen des Gesundheitswesens
+g)
 Bewilligungen für und Aufsicht über die Gesundheitsfachpersonen
-Durchführung der kantonalen Prüfung für Heilpraktikerinnen und Heilpraktiker
+h)
+Durchführung der kantonalen Prüfung für Heilpraktikerinnen und
+Heilpraktiker
+i)
 Aufsicht über den schulärztlichen Dienst
+j)
 Aufsicht über den schulzahnärztlichen Dienst
+k)
 Gesundheitsförderung und Prävention
+l)
 Führung einer Beratungsstelle für Suchtfragen
-Heilmittelkontrolle
+m) Heilmittelkontrolle
+n)
 Lebensmittelkontrolle
+o)
 Kontrolle der Leichenschauen
+p)
 Sicherstellung des Rettungswesens
+q)
 Sicherstellung des Notfalldienstes
+r)
 Vollzug Epidemiegesetz
+s)
 Vollzug Prämienverbilligung
+t)
 Sozialmedizinische Statistik
+u)
 Bewilligungen, Aufsicht und finanzielles Controlling der sozialen Einrichtungen
+v)
 Führung der IVSE-Verbindungsstelle
+5
 
 Dem Departement Bau und Umwelt sind folgende Aufgaben zugeteilt: *
 
 a)
 
 Planung, Bau und Unterhalt der Kantonsstrassen
+
 15
 
 142.121
@@ -1457,91 +1456,25 @@ Diese Verordnung tritt mit dem Regierungs- und Verwaltungsorganisationsgesetzin 
 
 1. Juni 2005 (RRB vom 31. Mai 2005)
 
-142.121
-
 Ausserrhodische Gesetzessammlung
+
+142.121
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-24.04.2007
+15.02.2001
 
 Inkrafttreten
-01.05.2007
+01.03.2011
 
 Änderung
 geändert
 
-Lf. Nr. / Abl.
-983
-
-geändert
-
-984
-
-geändert
-
-984
-
-geändert
-eingefügt
-geändert
-geändert
-
-1065
-1065
-1065
-1065
-
-geändert
-
-1065
-
-eingefügt
-eingefügt
-Titel geändert
-eingefügt
-geändert
-
-1065
-1065
-1065
-1065
-1065
-
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-1065
-1065
-1065
-1065
-1065
-1065
-1065
-1065
-
-geändert
-
-1065
-
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-01.01.2011
+01.01.2008
 
 Element
+Art. 44 Abs. 5,
+a), 2.
 Art. 44 Abs. 4,
 a)
 Art. 44 Abs. 1,
@@ -1549,138 +1482,195 @@ a)
 Art. 44 Abs. 2,
 a)
 Art. 8 Abs. 2, c)
+
+24.04.2007
+
+01.05.2007
+
+01.05.2007
+
+01.05.2007
+
+01.05.2007
+
+01.05.2007
+
+11.12.2007
+11.12.2007
+
+01.01.2008
+
 Art. 14a
+
+eingefügt
+
+11.12.2007
+
+01.01.2008
+
 Art. 16 Abs. 1
+
+geändert
+
+11.12.2007
+
+01.01.2008
+
+geändert
+
+11.12.2007
+
+01.01.2008
+
+11.12.2007
+
+01.01.2008
+
 Art. 19 Abs. 1,
 a)
 Art. 19 Abs. 1,
 b)
 Art. 27a
+
+11.12.2007
+
+01.01.2008
+
 Art. 39 Abs. 2
+
+eingefügt
+
+11.12.2007
+
+01.01.2008
+
 Art. 41
+
+Titel geändert
+
+11.12.2007
+
+01.01.2008
+
 Art. 41a
+
+eingefügt
+
+11.12.2007
+
+01.01.2008
+
+geändert
+
+11.12.2007
+
+01.01.2008
+
 Art. 42 Abs. 1,
 a)
 Art. 42 Abs. 2
+
+11.12.2007
+
+01.01.2008
+
 Art. 42 Abs. 3
+
+geändert
+
+11.12.2007
+
+01.01.2008
+
 Art. 42 Abs. 4
+
+geändert
+
+11.12.2007
+
+01.01.2008
+
 Art. 42 Abs. 5
+
+geändert
+
+11.12.2007
+
+01.01.2008
+
 Art. 42 Abs. 7
+
+geändert
+
+11.12.2007
+
+01.01.2008
+
 Art. 42 Abs. 8
+
+geändert
+
+11.12.2007
+
+01.01.2008
+
 Art. 43 Abs. 1
-Art. 44 Abs. 1,
-a)
-Art. 44 Abs. 6,
-a)
-Art. 44 Abs. 7
-Art. 44 Abs. 8
-Titel 4a.
-Art. 45a
-Art. 45b
-Art. 45c
-Art. 45d
-Art. 44 Abs. 2,
-a), 6.
-Art. 44 Abs. 8
-
-01.05.2007
-
-01.05.2007
-
-01.05.2007
-
-01.05.2007
-
-11.12.2007
-11.12.2007
-11.12.2007
-11.12.2007
-
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-
-11.12.2007
-
-01.01.2008
-
-11.12.2007
-11.12.2007
-11.12.2007
-11.12.2007
-11.12.2007
-
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-
-11.12.2007
-11.12.2007
-11.12.2007
-11.12.2007
-11.12.2007
-11.12.2007
-11.12.2007
-11.12.2007
-
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-
-11.12.2007
-
-01.01.2008
-
-11.12.2007
-11.12.2007
-11.12.2007
-11.12.2007
-11.12.2007
-11.12.2007
-11.12.2007
-26.05.2010
-
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2011
-
-01.01.2011
-
-Art. 15 Abs. 1
 
 geändert
 
-1065
-1065
-1065
-1065
-1065
-1065
-1065
-1158 / Abl.
-2010, 628
-Abl. 2009, S.
-1060
-1181 / Abl.
-2010, S. 1507
-
-31.08.2010
-07.12.2010
+geändert
+geändert
+geändert
+geändert
 
 geändert
+eingefügt
+
+geändert
+
+Lf. Nr. / Abl.
+1185 / Abl.
+2011, S. 168
+983 / Abl.
+2007, S. 378
+984 / Abl.
+2007, S. 392
+984 / Abl.
+2007, S. 392
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
 
 25
 
@@ -1689,15 +1679,104 @@ geändert
 Ausserrhodische Gesetzessammlung
 
 Beschluss
-07.12.2010
+11.12.2007
 
 Inkrafttreten
-01.01.2011
-
-Element
-Art. 15 Abs. 3
+01.01.2008
 
 Änderung
+geändert
+
+01.01.2008
+
+Element
+Art. 44 Abs. 1,
+a)
+Art. 44 Abs. 6,
+a)
+Art. 44 Abs. 7
+
+11.12.2007
+
+01.01.2008
+
+11.12.2007
+11.12.2007
+
+01.01.2008
+
+Art. 44 Abs. 8
+
+geändert
+
+11.12.2007
+
+01.01.2008
+
+Titel 4a.
+
+eingefügt
+
+11.12.2007
+
+01.01.2008
+
+Art. 45a
+
+eingefügt
+
+11.12.2007
+
+01.01.2008
+
+Art. 45b
+
+eingefügt
+
+11.12.2007
+
+01.01.2008
+
+Art. 45c
+
+eingefügt
+
+11.12.2007
+
+01.01.2008
+
+Art. 45d
+
+eingefügt
+
+26.05.2010
+
+01.01.2011
+
+eingefügt
+
+31.08.2010
+
+01.01.2011
+
+Art. 44 Abs. 2,
+a), 6.
+Art. 44 Abs. 8
+
+07.12.2010
+
+01.01.2011
+
+Art. 15 Abs. 1
+
+geändert
+
+07.12.2010
+
+01.01.2011
+
+Art. 15 Abs. 3
+
 geändert
 
 07.12.2010
@@ -1749,10 +1828,6 @@ geändert
 01.01.2011
 
 geändert
-
-07.12.2010
-
-01.01.2011
 
 07.12.2010
 
@@ -1774,7 +1849,82 @@ Art. 44 Abs. 4,
 a)
 Art. 44 Abs. 5,
 a)
+
+26
+
+geändert
+geändert
+
+geändert
+
+geändert
+geändert
+
+geändert
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
+1158 / Abl.
+2010, 628
+1171 / Abl.
+2010, S. 1060
+1181 / Abl.
+2010, S. 1507
+1181 / Abl.
+2010, S. 1507
+1181 / Abl.
+2010, S. 1507
+1181 / Abl.
+2010, S. 1507
+1181 / Abl.
+2010, S. 1507
+1181 / Abl.
+2010, S. 1507
+1181 / Abl.
+2010, S. 1507
+1181 / Abl.
+2010, S. 1507
+1181 / Abl.
+2010, S. 1507
+1181 / Abl.
+2010, S. 1507
+1181 / Abl.
+2010, S. 1507
+1181 / Abl.
+2010, S. 1507
+
+Ausserrhodische Gesetzessammlung
+
+Beschluss
+07.12.2010
+
+Inkrafttreten
+01.01.2011
+
+Element
 Art. 44 Abs. 6
+
+Änderung
+geändert
 
 07.12.2010
 
@@ -1790,36 +1940,25 @@ geändert
 
 geändert
 
-15.02.2011
-
-01.03.2011
-
-Art. 44 Abs. 8,
-a)
-Art. 44 Abs. 5,
-a), 2.
-
 03.05.2011
 
 01.09.2011
 
+13.12.2011
+
+01.01.2012
+
+Art. 44 Abs. 8,
+a)
 Art. 42 Abs. 3,
+d)
+Art. 42 Abs. 4,
 d)
 
 geändert
-
-26
-
-geändert
 geändert
 
-geändert
-geändert
-geändert
-geändert
-
-geändert
-
+142.121
 Lf. Nr. / Abl.
 1181 / Abl.
 2010, S. 1507
@@ -1827,57 +1966,42 @@ Lf. Nr. / Abl.
 2010, S. 1507
 1181 / Abl.
 2010, S. 1507
-1181 / Abl.
-2010, S. 1507
-1181 / Abl.
-2010, S. 1507
-1181 / Abl.
-2010, S. 1507
-1181 / Abl.
-2010, S. 1507
-1181 / Abl.
-2010, S. 1507
-1181 / Abl.
-2010, S. 1507
-1181 / Abl.
-2010, S. 1507
-1181 / Abl.
-2010, S. 1507
-1181 / Abl.
-2010, S. 1507
-1181 / Abl.
-2010, S. 1507
-1181 / Abl.
-2010, S. 1507
-lf. Nr. 1185 /
-Abl. 2011, S.
-168
 1194 / Abl.
 2011, S. 989
+1200 / 2011, S.
+1452
 
-Ausserrhodische Gesetzessammlung
+27
 
 142.121
 
+Ausserrhodische Gesetzessammlung
+
 Änderungstabelle - Nach Artikel
 Element
-Art. 8 Abs. 2, c)
-Art. 14a
-Art. 15 Abs. 1
-
 Beschluss
-11.12.2007
-11.12.2007
-07.12.2010
+Art. 8 Abs. 2, c) 11.12.2007
 
 Inkrafttreten
 01.01.2008
-01.01.2008
-01.01.2011
 
 Änderung
 geändert
+
+Art. 14a
+
+11.12.2007
+
+01.01.2008
+
 eingefügt
+
+Art. 15 Abs. 1
+
+07.12.2010
+
+01.01.2011
+
 geändert
 
 Art. 15 Abs. 3
@@ -1889,14 +2013,61 @@ Art. 15 Abs. 3
 geändert
 
 Art. 16 Abs. 1
+
+11.12.2007
+
+01.01.2008
+
+geändert
+
 Art. 19 Abs. 1,
 a)
 Art. 19 Abs. 1,
 b)
 Art. 27a
+
+11.12.2007
+
+01.01.2008
+
+geändert
+
+11.12.2007
+
+01.01.2008
+
+geändert
+
+11.12.2007
+
+01.01.2008
+
+eingefügt
+
 Art. 39 Abs. 2
+
+11.12.2007
+
+01.01.2008
+
+eingefügt
+
 Art. 41
+
+11.12.2007
+
+01.01.2008
+
+Titel geändert
+
 Art. 41a
+
+11.12.2007
+
+01.01.2008
+
+eingefügt
+
 Art. 42 Abs. 1,
 a)
 Art. 42 Abs. 1,
@@ -1904,185 +2075,183 @@ a), 13.
 Art. 42 Abs. 1,
 b)
 Art. 42 Abs. 2
+
+11.12.2007
+
+01.01.2008
+
+geändert
+
+07.12.2010
+
+01.01.2011
+
+eingefügt
+
+07.12.2010
+
+01.01.2011
+
+geändert
+
+11.12.2007
+
+01.01.2008
+
+geändert
+
 Art. 42 Abs. 2
 
-11.12.2007
-11.12.2007
-
-01.01.2008
-01.01.2008
-
-geändert
-geändert
-
-Lf. Nr. / Abl.
-1065
-1065
-1181 / Abl.
-2010, S. 1507
-1181 / Abl.
-2010, S. 1507
-1065
-1065
-
-11.12.2007
-
-01.01.2008
-
-geändert
-
-1065
-
-11.12.2007
-11.12.2007
-11.12.2007
-11.12.2007
-11.12.2007
-
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-
-eingefügt
-eingefügt
-Titel geändert
-eingefügt
-geändert
-
-1065
-1065
-1065
-1065
-1065
-
 07.12.2010
 
 01.01.2011
 
-eingefügt
-
-07.12.2010
-
-01.01.2011
-
-geändert
-
-11.12.2007
-07.12.2010
-
-01.01.2008
-01.01.2011
-
-geändert
 geändert
 
 Art. 42 Abs. 3
+
+11.12.2007
+
+01.01.2008
+
+geändert
+
 Art. 42 Abs. 3,
 d)
 Art. 42 Abs. 4
-Art. 42 Abs. 5
-Art. 42 Abs. 5
 
-11.12.2007
 03.05.2011
 
-01.01.2008
 01.09.2011
 
 geändert
+
+11.12.2007
+
+01.01.2008
+
+geändert
+
+Art. 42 Abs. 4,
+d)
+Art. 42 Abs. 5
+
+13.12.2011
+
+01.01.2012
+
 geändert
 
 11.12.2007
-11.12.2007
-07.12.2010
 
 01.01.2008
-01.01.2008
-01.01.2011
 
 geändert
-geändert
-geändert
 
-Art. 42 Abs. 7
-Art. 42 Abs. 7
+28
 
-11.12.2007
-07.12.2010
-
-01.01.2008
-01.01.2011
-
-geändert
-geändert
-
-Art. 42 Abs. 8
-Art. 42 Abs. 8
-
-11.12.2007
-07.12.2010
-
-01.01.2008
-01.01.2011
-
-geändert
-geändert
-
-Art. 43 Abs. 1
-Art. 44 Abs. 1,
-a)
-Art. 44 Abs. 1,
-a)
-
-11.12.2007
-01.05.2007
-
-01.01.2008
-01.05.2007
-
-geändert
-geändert
-
+Lf. Nr. / Abl.
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
 1181 / Abl.
 2010, S. 1507
 1181 / Abl.
 2010, S. 1507
-1065
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
 1181 / Abl.
 2010, S. 1507
-1065
+1181 / Abl.
+2010, S. 1507
+1065 / Abl.
+2007, S. 1419
+1181 / Abl.
+2010, S. 1507
+1065 / Abl.
+2007, S. 1419
 1194 / Abl.
 2011, S. 989
-1065
-1065
-1181 / Abl.
-2010, S. 1507
-1065
-1181 / Abl.
-2010, S. 1507
-1065
-1181 / Abl.
-2010, S. 1507
-1065
-984
-
-11.12.2007
-
-01.01.2008
-
-geändert
-
-1065
-
-27
-
-142.121
+1065 / Abl.
+2007, S. 1419
+1200 / 2011, S.
+1452
+1065 / Abl.
+2007, S. 1419
 
 Ausserrhodische Gesetzessammlung
 
 Element
+Art. 42 Abs. 5
+
+Beschluss
+07.12.2010
+
+Inkrafttreten
+01.01.2011
+
+Änderung
+geändert
+
+Art. 42 Abs. 7
+
+11.12.2007
+
+01.01.2008
+
+geändert
+
+Art. 42 Abs. 7
+
+07.12.2010
+
+01.01.2011
+
+geändert
+
+Art. 42 Abs. 8
+
+11.12.2007
+
+01.01.2008
+
+geändert
+
+Art. 42 Abs. 8
+
+07.12.2010
+
+01.01.2011
+
+geändert
+
+Art. 43 Abs. 1
+
+11.12.2007
+
+01.01.2008
+
+geändert
+
+Art. 44 Abs. 1,
+a)
+Art. 44 Abs. 1,
+a)
 Art. 44 Abs. 1,
 a)
 Art. 44 Abs. 2,
@@ -2099,14 +2268,24 @@ Art. 44 Abs. 5,
 a)
 Art. 44 Abs. 5,
 a), 2.
+Art. 44 Abs. 6
 
-Beschluss
+01.05.2007
+
+01.05.2007
+
+geändert
+
+11.12.2007
+
+01.01.2008
+
+geändert
+
 07.12.2010
 
-Inkrafttreten
 01.01.2011
 
-Änderung
 geändert
 
 01.05.2007
@@ -2145,13 +2324,11 @@ geändert
 
 geändert
 
-15.02.2011
+15.02.2001
 
 01.03.2011
 
 geändert
-
-Art. 44 Abs. 6
 
 07.12.2010
 
@@ -2162,42 +2339,45 @@ geändert
 Art. 44 Abs. 6,
 a)
 Art. 44 Abs. 7
+
+11.12.2007
+
+01.01.2008
+
+geändert
+
+11.12.2007
+
+01.01.2008
+
+geändert
+
 Art. 44 Abs. 7
 
-11.12.2007
-
-01.01.2008
-
-geändert
-
-11.12.2007
 07.12.2010
 
-01.01.2008
 01.01.2011
 
 geändert
-geändert
 
-Art. 44 Abs. 8
 Art. 44 Abs. 8
 
 11.12.2007
-31.08.2010
 
 01.01.2008
-01.01.2011
 
 geändert
+
+Art. 44 Abs. 8
+
+31.08.2010
+
+01.01.2011
+
 geändert
 
 Art. 44 Abs. 8,
 a)
-Titel 4a.
-Art. 45a
-Art. 45b
-Art. 45c
-Art. 45d
 
 07.12.2010
 
@@ -2205,55 +2385,115 @@ Art. 45d
 
 geändert
 
-11.12.2007
-11.12.2007
-11.12.2007
-11.12.2007
-11.12.2007
-
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-28
-
+142.121
 Lf. Nr. / Abl.
 1181 / Abl.
 2010, S. 1507
-984
+1065 / Abl.
+2007, S. 1419
+1181 / Abl.
+2010, S. 1507
+1065 / Abl.
+2007, S. 1419
+1181 / Abl.
+2010, S. 1507
+1065 / Abl.
+2007, S. 1419
+984 / Abl.
+2007, S. 392
+1065 / Abl.
+2007, S. 1419
+1181 / Abl.
+2010, S. 1507
+984 / Abl.
+2007, S. 392
 1158 / Abl.
 2010, 628
 1181 / Abl.
 2010, S. 1507
-983
+983 / Abl.
+2007, S. 378
 1181 / Abl.
 2010, S. 1507
 1181 / Abl.
 2010, S. 1507
-lf. Nr. 1185 /
-Abl. 2011, S.
-168
+1185 / Abl.
+2011, S. 168
 1181 / Abl.
 2010, S. 1507
-1065
-1065
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
 1181 / Abl.
 2010, S. 1507
-1065
-Abl. 2009, S.
-1060
+1065 / Abl.
+2007, S. 1419
+1171 / Abl.
+2010, S. 1060
 1181 / Abl.
 2010, S. 1507
-1065
-1065
-1065
-1065
-1065
+
+29
+
+142.121
+
+Ausserrhodische Gesetzessammlung
+
+Element
+Titel 4a.
+
+Beschluss
+11.12.2007
+
+Inkrafttreten
+01.01.2008
+
+Änderung
+eingefügt
+
+Art. 45a
+
+11.12.2007
+
+01.01.2008
+
+eingefügt
+
+Art. 45b
+
+11.12.2007
+
+01.01.2008
+
+eingefügt
+
+Art. 45c
+
+11.12.2007
+
+01.01.2008
+
+eingefügt
+
+Art. 45d
+
+11.12.2007
+
+01.01.2008
+
+eingefügt
+
+30
+
+Lf. Nr. / Abl.
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
+1065 / Abl.
+2007, S. 1419
