@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.210"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/115759/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/115763/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21173"
 format: "pdf"
 ---
@@ -797,7 +797,7 @@ unterrichtliche Massnahmen zu treffen. Das Nähere regelt der Regierungsrat [Fas
 
 oder durch zusätzlichen Unterricht. Die Organisation des gymnasialen Unterrichts im neunten Schuljahr
 richtet sich nach der Mittelschulgesetzgebung. [Fassung vom 27. 3. 2007]
-Art. 47
+Art. 47 [Fassung vom 1. 2. 2011]
 Gemeindebeschlüsse
 1 Die Gemeinden beschliessen über [Absatz 1 Fassung vom 5. 9. 2001]
 
@@ -813,22 +813,23 @@ c
 
 die Einführung und Aufhebung von Bildungsangeboten gemäss Artikel 17 Absatz 2.
 
-2 Beschlüsse gemäss Absatz 1 unterliegen der Genehmigung durch die zuständige Stelle der
+2 Der Gemeinderat ist für Beschlüsse gemäss Absatz 1 Buchstabe a zuständig, wenn die Gemeinde keine
+
+andere Regelung trifft.
+3 Beschlüsse gemäss Absatz 1 unterliegen der Genehmigung durch die zuständige Stelle der
 
 Erziehungsdirektion. Der Regierungsrat [Fassung vom 16. 6. 1997] kann anstelle von Einzelgenehmigungen
 Rahmenbestimmungen über Klassen- und Lektionenzahlen erlassen, innerhalb deren die Gemeinde ihre
 Beschlüsse gemäss Absatz 1 selbständig fasst.
-3 Für die Bereiche gemäss Absatz 1 kann der Regierungsrat [Fassung vom 16. 6 .1997] Richtlinien
+4 Für die Bereiche gemäss Absatz 1 kann der Regierungsrat [Fassung vom 16. 6 .1997] Richtlinien
 
 erlassen, insbesondere auch für die Schülerzahlen.
-4 Die Erziehungsdirektion kann anstelle der Gemeinde verfügen, sofern deren Beschlüsse gemäss Absatz
+5 Die Erziehungsdirektion kann anstelle der Gemeinde verfügen, sofern deren Beschlüsse gemäss Absatz
 
 1 nicht den Richtlinien entsprechen.
-5 Die zuständige Stelle der Erziehungsdirektion entscheidet auf Antrag der Gemeinde über die Einführung
+6 Die zuständige Stelle der Erziehungsdirektion entscheidet auf Antrag der Gemeinde über die Einführung
 
 und Aufhebung von Förder- und Niveauunterricht an der Sekundarstufe I.
-6 ... [Aufgehoben am 29. 1. 2008]
-
 Art. 48
 Schulanlagen
 1 Die Gemeinden sorgen für Erstellung, Unterhalt und Betrieb der Schulanlagen und deren Ausrüstung.
@@ -1655,4 +1656,6 @@ ergehen, kann beim Regierungsrat Verwaltungsbeschwerde geführt werden, soweit n
 Verwaltungsgerichtsbeschwerde an das Verwaltungsgericht möglich ist.
 11.6.2009 EG
 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung, BAG 09–148 (Art.
-97),[BAG 10–5], in Kraft am 1. 1. 2011
+97), [BAG 10–5],in Kraft am 1. 1. 2011
+1.2.2011 G
+über den Finanz- und Lastenausgleich, BAG 11–105 (II.), in Kraft am 1. 1. 2012

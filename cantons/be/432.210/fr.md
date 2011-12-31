@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.210"
 title: "Volksschulgesetz"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/115759/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/115763/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21173"
 format: "pdf"
 ---
@@ -843,24 +843,25 @@ c
 la mise en place ou la suppression de mesures compensatoires ou de mesures favorisant le
 développement d'aptitudes au sens de l'article 17, 2 e alinéa.
 
-2 Les décisions qui relèvent du premier alinéa sont soumises à l'approbation du service compétent de la
+2 Le conseil communal est compétent pour arrêter les décisions qui relèvent du premier alinéa, lettre a,
+
+lorsqu'aucune autre réglementation n'a été adoptée par la commune. [Teneur du 1. 2. 2011]
+3 Les décisions qui relèvent du premier alinéa sont soumises à l'approbation du service compétent de la
 
 Direction de l'instruction publique. Au lieu d'approuver ces décisions cas par cas, le Conseil-exécutif
 [Teneur du 16. 6. 1997] peut édicter des dispositions-cadres régissant le nombre de classes et de leçons
 dans les limites desquelles la commmune prendra des décisions autonomes sur les domaines visés au
-premier alinéa.
-3 Le Conseil-exécutif [Teneur du 16. 6. 1997] peut édicter des directives sur les domaines visés au premier
+premier alinéa. [Anciens alinéas 2 à 5]
+4 Le Conseil-exécutif [Teneur du 16. 6. 1997] peut édicter des directives sur les domaines visés au premier
 
-alinéa, notamment sur les effectifs des classes.
-4 La Direction de l'instruction publique peut statuer en lieu et place de la commune si les décisions prises
+alinéa, notamment sur les effectifs des classes. [Anciens alinéas 2 à 5]
+5 La Direction de l'instruction publique peut statuer en lieu et place de la commune si les décisions prises
 
-en vertu du premier alinéa ne sont pas conformes aux directives.
-5 Le service compétent de la Direction de l'instruction publique statue, sur proposition de la commune, sur
+en vertu du premier alinéa ne sont pas conformes aux directives. [Anciens alinéas 2 à 5]
+6 Le service compétent de la Direction de l'instruction publique statue, sur proposition de la commune, sur
 
 la mise en place ou la suppression de cours d'approfondissement ou de cours à niveaux dans
-l'enseignement secondaire du premier degré.
-6 ... [Abrogé le 29. 1. 2008]
-
+l'enseignement secondaire du premier degré. [Anciens alinéas 2 à 5]
 Art. 48
 Installations scolaires
 1 Les communes pourvoient à la construction, à l'entretien, au fonctionnement et à l'équipement des
@@ -881,7 +882,6 @@ Art. 49
 1 Le canton peut octroyer aux communes des subventions destinées au financement des bibliothèques et
 
 des médiathèques. Le Conseil-exécutif fixe les modalités de détail par voie d'ordonnance. [Teneur du 5. 9.
-
 2001]
 2 Le Conseil-exécutif autorise l'octroi des subventions sous réserve de la compétence de la Direction de
 
@@ -949,8 +949,8 @@ romanche dans la limite des places disponibles. Elle peut exceptionnellement dé
 
 est insuffisant. Il tient compte en particulier des rapports de service des parents avec le canton ou avec la
 Confédération ainsi que des attaches des enfants avec la langue française et avec leur particularité
-culturelle.
 
+culturelle.
 Art. 49f [Introduit le 29. 1. 2008]
 Organisation
 1 Le Conseil-exécutif règle les principes régissant l’organisation de l’Ecole cantonale de langue française
@@ -1025,8 +1025,8 @@ contributions fédérales.
 3 Les frais de transport d’élèves sont pris en charge, le cas échéant, par les parents.
 
 X. Pilotage, compétences, surveillance et communication [Teneur du 29. 1. 2008]
-1. Pilotage [Teneur du 29. 1. 2008]
 
+1. Pilotage [Teneur du 29. 1. 2008]
 Art. 50 [Teneur du 29. 1. 2008]
 Canton [Teneur du 29. 1. 2008]
 Le canton fixe les contenus, les objectifs et les conditions générales de l’école obligatoire et veille à ce
@@ -1088,6 +1088,7 @@ Le service compétent de la Direction de l’instruction publique assure l’ex�
 l’école obligatoire, pour autant que la présente loi n’en dispose pas autrement.
 Art. 54 [Teneur du 29. 1. 2008]
 Communication et feuille d’avis officielle [Teneur du 29. 1. 2008]
+
 1 Le canton informe les communes et les écoles régulièrement, en particulier des développements
 
 récents dans le domaine de l’école obligatoire et des offres de soutien cantonales.
@@ -1148,6 +1149,7 @@ Service dentaire scolaire
 
 traitement à des coûts avantageux.
 2 Les communes organisent le service dentaire scolaire des écoles publiques et des écoles privées.
+
 3 Il incombe au service dentaire scolaire
 
 a
@@ -1223,10 +1225,10 @@ poursuite pénale compétente les crimes poursuivis d'office conformément à l'
 procédure pénale applicable aux mineurs (LiCPM) [RSB 271.1].
 4. Actions de formation périscolaires
 Art. 62
+
 1 Le canton peut appuyer les actions de formation périscolaires telles que les manifestations culturelles
 
 organisées par et pour les écoles, les lectures de classe et les jumelages de classes.
-
 2 Il peut prendre à sa charge tout ou partie des droits d'auteur dus par les écoles régies par la présente
 
 loi.
@@ -1300,8 +1302,8 @@ que les contenus et les objectifs d’enseignement permettent aux élèves d’a
 formation publiques d’Etats tiers.
 
 Art. 66b [Introduit le 29. 1. 2008]
-Surveillance et révocation de l’autorisation
 
+Surveillance et révocation de l’autorisation
 1 Les écoles privées sont placées sous la surveillance du service compétent de la Direction de
 
 l’instruction publique.
@@ -1379,6 +1381,7 @@ nom et l'adresse de leurs parents.
 2 Toute école privée qui admet ou renvoie en cours d'année un enfant soumis à l'obligation scolaire en
 
 avise la commission scolaire compétente par écrit dans un délai d'une semaine.
+
 3 Le propriétaire de l'école privée répond de toute violation des présentes dispositions.
 
 Art. 70
@@ -1449,10 +1452,10 @@ violation du droit. [Teneur du 29. 1. 2008]
 est applicable. [Teneur du 29. 1. 2008]
 Art. 73 [Teneur du 29. 1. 2008]
 Protection des données
+
 1 En vue de garantir la qualité des décisions d’orientation, les notes du bulletin des élèves peuvent être
 
 communiquées à la fin du premier semestre du cycle secondaire I aux directions d’école dont ils sont
-
 issus.
 2 La communication de données est régie par la législation sur la protection des données.
 3 De plus, les services de santé et de conseil, les membres du corps enseignant, les autres membres du
@@ -1524,8 +1527,8 @@ dans une école secondaire puissent continuer à enseigner dans une autre école
 la Direction de l'instruction publique prend les mesures de nature à assurer une activité professionnelle
 aux enseignants et enseignantes qui ne peuvent plus enseigner.
 Art. 76
-Modification de textes législatifs
 
+Modification de textes législatifs
 Les textes législatifs ci-après sont modifiés comme il suit:
 1. Loi du 3 mars 1957 sur les écoles moyennes [Abrogée, actuellement L du 27. 3. 2007 sur les écoles
 moyennes (LEM); RSB 433.12]
@@ -1598,8 +1601,8 @@ c
 le 1er août 1996: les articles 1, 10, 14c, 14d, 20, 21, 23 à 26, 33 à 36, 68, 69, 71 à 74.
 
 Appendice
-19.3.1992 L
 
+19.3.1992 L
 BL 1992/82; en vigueur dès le 1. 8. 1993
 Modifications
 20.1.1993 L
@@ -1651,8 +1654,8 @@ ROB 02–70 (art. 14); L sur la société anonyme Editions scolaires bernoises (
 7. 2002 (art. 14b) et le 1. 1. 2003
 23.6.2004 L
 ROB 05–14 (II.); L sur les communes (LCo); en vigueur dès le 1. 5. 2005
-8.9.2004 L
 
+8.9.2004 L
 ROB 05–65 (art. 81); L sur la Haute école pédagogique germanophone (LHEP); en vigueur dès le 1. 9.
 2005
 14.12.2004 L
@@ -1707,3 +1710,7 @@ qu'un recours de droit administratif auprès du Tribunal administratif ne soit p
 ROB 09–148 (art. 97); L portant introduction du code de procédure civile, du code de procédure pénale et
 de la loi sur la procédure pénale applicable aux mineurs (LiCPM); en vigueur dès le 1. 1. 2011 [ [ACE no
 591 du 21. 4. 2010; ROB 10–44]]
+
+1.2.2011 L
+ROB 11–105 (II.); L sur la péréquation financière et la compensation des charges (LPFC); en vigueur dès
+le 1. 1. 2012
