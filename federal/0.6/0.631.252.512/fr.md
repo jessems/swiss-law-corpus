@@ -4,8 +4,8 @@ sr: "0.631.252.512"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281"
 title: "Convention douanière du 14 novembre 1975 relative au transport international de marchandises sous le couvert de carnets TIR (Convention TIR) (avec annexes)"
 lang: "fr"
-version: "2009-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20091001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20091001-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 27 septembre 19771
 Instrument de ratification déposé par la Suisse le 3 février 1978
 Entrée en vigueur pour la Suisse le 3 août 1978
 
-(Etat le 1er octobre 2009)
+(Etat le 13 septembre 2012)
 
 Les Parties contractantes,
 désireuses de faciliter les transports internationaux de marchandises par véhicules
@@ -44,16 +44,20 @@ par «transport TIR»2, le transport de marchandises d’un bureau de douane de
 départ à un bureau de douane de destination, sous le régime, dit régime
 TIR3, établi par la présente Convention;
 
+b)4 par «opération TIR», la partie d’un transport TIR qui est effectuée dans une
+Partie contractante, d’un bureau de départ ou d’entrée (de passage) à un
+bureau de douane de destination ou de sortie (de passage);
 RO 1978 1281; FF 1977 I 1397
 1
 RO 1978 1280
 2
-Nouvelle expression selon la modification approuvée par le CF le 8 mars 2002 et en
-vigueur depuis le 12 mai 2002 (RO 2003 915). Il a été tenu compte de cette modification
-dans tout le présent texte.
+Nouvelle expression selon la mod. approuvée par le CF le 8 mars 2002, en vigueur depuis
+le 12 mai 2002 (RO 2003 915). Il a été tenu compte de cette mod. dans tout le texte.
 3
-Guillemets supprimés selon la modification approuvée par le CF le 8 mars 2002
-(RO 2003 915).
+Guillemets supprimés selon la mod. approuvée par le CF le 8 mars 2002 (RO 2003 915).
+4
+Introduite par la mod. approuvée par le CF le 8 mars 2002, en vigueur depuis le
+12 mai 2002 (RO 2003 915).
 
 1
 
@@ -61,9 +65,6 @@ Guillemets supprimés selon la modification approuvée par le CF le 8 mars 2002
 
 Régime général
 
-b)4 par «opération TIR», la partie d’un transport TIR qui est effectuée dans une
-Partie contractante, d’un bureau de départ ou d’entrée (de passage) à un
-bureau de douane de destination ou de sortie (de passage);
 c)5 par «début d’une opération TIR», le fait que le véhicule routier, l’ensemble
 de véhicules ou le conteneur ont été présentés, aux fins de contrôle, au
 bureau de douane de départ ou d’entrée (de passage), avec le chargement et
@@ -91,7 +92,11 @@ i) constituant un compartiment, totalement ou partiellement clos, destiné à
 contenir des marchandises;
 ii) ayant un caractère permanent et étant, de ce fait, suffisamment résistant
 pour permettre son usage répété;
-4
+iii) spécialement conçu pour faciliter le transport de marchandises, sans
+rupture de charge, par un ou plusieurs modes de transport;
+iv) conçu de manière à être aisément manipulé, notamment lors de son
+transbordement d’un mode de transport à un autre;
+v) conçu de façon à être facile à remplir et à vider; et
 5
 6
 7
@@ -102,28 +107,21 @@ pour permettre son usage répété;
 
 2
 
-Introduite par la modification approuvée par le CF le 8 mars 2002 et en vigueur depuis le
+Introduite par la mod. approuvée par le CF le 8 mars 2002, en vigueur depuis le
 12 mai 2002 (RO 2003 915).
-Introduite par la modification approuvée par le CF le 8 mars 2002 et en vigueur depuis le
+Introduite par la mod. approuvée par le CF le 8 mars 2002, en vigueur depuis le
 12 mai 2002 (RO 2003 915).
-Introduite par la modification approuvée par le CF le 8 mars 2002 et en vigueur depuis le
+Introduite par la mod. approuvée par le CF le 8 mars 2002, en vigueur depuis le
 12 mai 2002 (RO 2003 915).
-Introduite par la modification approuvée par le CF le 8 mars 2002 et en vigueur depuis le
-12 mai 2002 (RO 2003 915).
-Anciennement let. b)
-Anciennement let. c)
-Anciennement let. d)
-Anciennement let. e)
+Anciennement let. b
+Anciennement let. c
+Anciennement let. d
+Anciennement let. e
 
 Convention TIR 1975
 
 0.631.252.512
 
-iii) spécialement conçu pour faciliter le transport de marchandises, sans
-rupture de charge, par un ou plusieurs modes de transport;
-iv) conçu de manière à être aisément manipulé, notamment lors de son
-transbordement d’un mode de transport à un autre;
-v) conçu de façon à être facile à remplir et à vider; et
 vi) d’un volume intérieur d’au moins un mètre cube;
 Les «carrosseries amovibles» sont assimilées aux conteneurs;
 k)12 par «bureau de douane de départ», tout bureau de douane d’une Partie contractante où commence, pour tout ou partie du chargement, le transport TIR;
@@ -149,9 +147,11 @@ p)17 par «marchandises pondéreuses ou volumineuses», tout produit pondéreux
 ou volumineux qui, en raison de son poids, de ses dimensions ou de sa
 nature, n’est en général transporté ni dans un véhicule routier clos ni dans un
 conteneur clos;
-q)18 par «association garante», une association agréée par les autorités douanières
-d’une Partie contractante pour se porter caution des personnes qui utilisent le
-régime TIR.
+q)18 par «association garante», une association habilitée par les autorités douanières d’une Partie contractante à se porter garantie des personnes qui utilisent
+le régime TIR;
+r)19 par «organisation internationale», une organisation autorisée par le comité
+de gestion à assumer la responsabilité de l’organisation et du fonctionnement
+efficaces d’un système de garantie international.
 12
 13
 14
@@ -159,18 +159,22 @@ régime TIR.
 16
 17
 18
+19
 
-Anciennement let. f). Nouvelle teneur selon la modification approuvée par le CF
-le 8 mars 2002 et en vigueur depuis le 12 mai 2002 (RO 2003 915).
-Anciennement let. g). Nouvelle teneur selon la modification approuvée par le CF
-le 8 mars 2002 et en vigueur depuis le 12 mai 2002 (RO 2003 915).
-Anciennement let. h). Nouvelle teneur selon la modification approuvée par le CF
-le 8 mars 2002 et en vigueur depuis le 12 mai 2002 (RO 2003 915).
-Anciennement let. ij)
-Introduite par la modification approuvée par le CF le 8 mars 2002 et en vigueur depuis le
+Anciennement let. f. Nouvelle teneur selon la mod. approuvée par le CF le 8 mars 2002,
+en vigueur depuis le 12 mai 2002 (RO 2003 915).
+Anciennement let. g. Nouvelle teneur selon la mod. approuvée par le CF le 8 mars 2002,
+en vigueur depuis le 12 mai 2002 (RO 2003 915).
+Anciennement let. h. Nouvelle teneur selon la mod. approuvée par le CF le 8 mars 2002,
+en vigueur depuis le 12 mai 2002 (RO 2003 915).
+Anciennement let. ij
+Introduite par la mod. approuvée par le CF le 8 mars 2002, en vigueur depuis le
 12 mai 2002 (RO 2003 915).
-Anciennement let. k)
-Anciennement let. l
+Anciennement let. k
+Anciennement let. l. Nouvelle teneur selon la mod. approuvée par le CF le 8 juin 2012, en
+vigueur depuis le 13 sept. 2012 (RO 2012 4503).
+Introduite par la mod. approuvée par le CF le 8 juin 2012, en vigueur depuis le
+13 sept. 2012 (RO 2012 4503).
 
 3
 
@@ -184,8 +188,8 @@ La présente Convention vise les transports de marchandises effectués sans rupt
 charge, à travers une ou plusieurs frontières, d’un bureau de douane de départ d’une
 Partie contractante à un bureau de douane de destination d’une autre Partie contractante, ou de la même Partie contractante, dans des véhicules routiers, des ensembles
 de véhicules ou dans des conteneurs à condition qu’une partie du trajet entre le
-commencement du transport TIR19 et son achèvement se fasse par route.
-Art. 320
+commencement du transport TIR20 et son achèvement se fasse par route.
+Art. 321
 Afin d’appliquer les dispositions de la présente Convention:
 a)
 
@@ -212,15 +216,16 @@ c) Principe
 Art. 4
 Les marchandises transportées sous le régime TIR ne seront pas assujetties au paiement ou à la consignation des droits et taxes à l’importation ou à l’exportation aux
 bureaux de douane de passage.
-19
+
 20
+21
 
 4
 
-Nouveau membre de phrase selon la modification approuvée par le CF le 8 mars 2002 et
-en vigueur depuis le 12 mai 2002 (RO 2003 915).
-Nouvelle teneur selon la modification approuvée par le CF le 8 mars 2002 et en vigueur
+Nouveau membre de phrase selon la mod. approuvée par le CF le 8 mars 2002, en vigueur
 depuis le 12 mai 2002 (RO 2003 915).
+Nouvelle teneur selon la mod. approuvée par le CF le 8 mars 2002, en vigueur depuis le
+12 mai 2002 (RO 2003 915).
 
 Convention TIR 1975
 
@@ -236,37 +241,37 @@ Chapitre II
 Délivrance des carnets TIR
 Responsabilité des associations garantes
 Art. 6
-1.21 Aussi longtemps que les conditions et prescriptions minimales stipulées dans la
+1.22 Aussi longtemps que les conditions et prescriptions minimales stipulées dans la
 première partie de l’annexe 9 sont respectées, chaque Partie contractante peut habiliter des associations à délivrer les carnets TIR, soit directement, soit par l’intermédiaire d’associations correspondantes, et à se porter caution. L’habilitation est
 révoquée si les conditions et prescriptions minimales contenues dans la première
 par-tie de l’annexe 9 ne sont plus respectées.
 2. Une association ne pourra être agréée dans un pays que si sa garantie s’étend
 également aux responsabilités encourues dans ce pays à l’occasion d’opérations sous
 le couvert de carnets TIR délivrés par des associations étrangères affiliées à l’organisation internationale à laquelle elle est elle-même affiliée.
-2bis.22 Une organisation internationale, telle qu’elle est mentionnée au par. 2, sera
+2bis.23 Une organisation internationale, telle qu’elle est mentionnée au par. 2, sera
 autorisée par le Comité de gestion à assumer la responsabilité de l’organisation et du
 fonctionnement efficaces d’un système de garantie international pour autant qu’elle
 accepte cette responsabilité.
-3.23 Une association ne délivrera de carnets TIR qu’à des personnes dont l’accès au
+3.24 Une association ne délivrera de carnets TIR qu’à des personnes dont l’accès au
 régime TIR n’a pas été refusé par les autorités compétentes des Parties contractantes
 sur le territoire desquelles ces personnes sont établies ou domiciliées.
-4.24 Seules les personnes qui satisfont aux conditions et prescriptions minimales stipulées dans la deuxième partie de l’annexe 9 à la présente Convention pourront être
+4.25 Seules les personnes qui satisfont aux conditions et prescriptions minimales stipulées dans la deuxième partie de l’annexe 9 à la présente Convention pourront être
 habilitées à accéder au régime TIR. Sans préjuger les dispositions de l’art. 38,
 l’habilitation sera révoquée si le respect de ces critères n’est plus assuré.
 
-21
 22
 23
 24
+25
 
-Nouvelle teneur selon la modification du 27 juin 1997, approuvée par l’Ass. féd. le
-24 sept. 1998 et en vigueur depuis le 17 fév. 1999 (RO 2003 664 663; FF 1998 3293).
-Introduit par la modification approuvée par le CF le 8 mars 2002 et en vigueur depuis le
+Nouvelle teneur selon la mod. du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998,
+en vigueur depuis le 17 fév. 1999 (RO 2003 664 663; FF 1998 3293).
+Introduit par la mod. approuvée par le CF le 8 mars 2002, en vigueur depuis le
 12 mai 2002 (RO 2003 915).
-Introduit par la modification du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998 et
-en vigueur depuis le 17 fév. 1999 (RO 2003 664 663; FF 1998 3293).
-Introduit par la modification du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998 et
-en vigueur depuis le 17 fév. 1999 (RO 2003 664 663; FF 1998 3293).
+Introduit par la mod. du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998, en
+vigueur depuis le 17 fév. 1999 (RO 2003 664 663; FF 1998 3293).
+Introduit par la mod. du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998, en
+vigueur depuis le 17 fév. 1999 (RO 2003 664 663; FF 1998 3293).
 
 5
 
@@ -274,7 +279,7 @@ en vigueur depuis le 17 fév. 1999 (RO 2003 664 663; FF 1998 3293).
 
 Régime général
 
-5.25 L’accès au régime TIR sera accordé selon la procédure indiquée dans la
+5.26 L’accès au régime TIR sera accordé selon la procédure indiquée dans la
 deuxième partie de l’annexe 9 à la présente Convention.
 Art. 7
 Seront admis au bénéfice de la franchise des droits et taxes à l’importation ou à
@@ -282,10 +287,12 @@ l’exportation et ne seront soumis à aucune prohibition ou restriction d’imp
 d’exportation les formules de carnets TIR expédiés aux associations garantes par les
 associations étrangères correspondantes ou par des organisations internationales.
 Art. 8
-1. L’association garante s’engagera à acquitter les droits et taxes à l’importation ou
-à l’exportation exigibles, majorés, s’il y a lieu, des intérêts de retard qui auraient dû
-être acquittés en vertu des lois et règlements douaniers du pays dans lequel une irrégularité relative à l’opération TIR aura été relevée. Elle sera tenue, conjointement et
-solidairement avec les personnes redevables des sommes visées ci-dessus, au paiement de ces sommes.
+1.27 L’association garante s’engagera à acquitter les droits et taxes à l’importation
+ou à l’exportation exigibles jusqu’à concurrence du montant garanti, majorés, s’il y a
+lieu, des intérêts de retard qui auraient dû être acquittés en vertu des lois et règlements douaniers de la Partie contractante dans laquelle une irrégularité relative à une
+opération TIR entraînant une réclamation près l’association garante aura été établie.
+Elle sera tenue, conjointement et solidairement avec les personnes redevables des
+sommes visées ci-dessus, au paiement de ces sommes.
 2. Lorsque les lois et règlements d’une Partie contractante ne prévoient pas le paiement des droits et taxes à l’importation ou à l’exportation dans les cas prévus au
 par. 1 ci-dessus, l’association garante s’engagera à acquitter, dans les mêmes conditions, une somme égale au montant des droits et taxes à l’importation ou à
 l’exportation, majorés, s’il y a lieu, des intérêts de retard.
@@ -298,30 +305,32 @@ en charge par le bureau de douane. Dans les pays suivants traversés au cours d�
 opération de transport de marchandises sous le régime TIR, cette responsabilité
 commencera lorsque les marchandises entreront dans ces pays ou, en cas de suspension du transport TIR conformément aux dispositions des par. 1 et 2 de l’art. 26,
 lorsque le carnet TIR sera pris en charge par le bureau de douane où le transport TIR
-reprend.26
+reprend.28
 5. La responsabilité de l’association garante s’étendra non seulement aux marchandises énumérées sur le carnet TIR, mais aussi aux marchandises qui, tout en n’étant
 pas énumérées sur ce carnet, se trouveraient dans la partie scellée du véhicule routier
 ou dans le conteneur scellé; elle ne s’étendra à aucune autre marchandise.
-6. Pour déterminer les droits et taxes visés aux par. 1 et 2 du présent article, les
-indications relatives aux marchandises figurant au carnet TIR vaudront jusqu’à
-preuve du contraire.
-25
+
 26
+27
+28
 
 6
 
-Introduit par la modification du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998 et
-en vigueur depuis le 17 fév. 1999 (RO 2003 664 663; FF 1998 3293).
-Nouvelle teneur de la phrase selon la modification approuvée par le CF le 8 mars 2002 et
-en vigueur depuis le 12 mai 2002 (RO 2003 915).
+Introduit par la mod. du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998, en
+vigueur depuis le 17 fév. 1999 (RO 2003 664 663; FF 1998 3293).
+Nouvelle teneur selon la mod. approuvée par le CF le 8 juin 2012, en vigueur depuis le 13
+sept. 2012 (RO 2012 4503).
+Nouvelle teneur de la phrase selon la mod. approuvée par le CF le 8 mars 2002, en
+vigueur depuis le 12 mai 2002 (RO 2003 915).
 
 Convention TIR 1975
 
 0.631.252.512
 
-7. Lorsque les sommes visées aux par. 1 et 2 du présent article deviennent exigibles,
-les autorités compétentes doivent, dans la mesure du possible, en requérir le paiement de la (ou des) personne(s) directement redevables de ces sommes avant
-d’introduire une réclamation près l’association garante.
+6. Pour déterminer les droits et taxes visés aux par. 1 et 2 du présent article, les
+indications relatives aux marchandises figurant au carnet TIR vaudront jusqu’à
+preuve du contraire.
+7.29 ...
 Art. 9
 1. L’association garante fixe la période de validité du carnet TIR en spécifiant un
 dernier jour de validité au-delà duquel le carnet ne peut être présenté au bureau de
@@ -329,35 +338,41 @@ douane de départ pour la prise en charge.
 2. Pourvu qu’il ait été pris en charge au bureau de douane de départ, le dernier jour
 de validité, ou avant cette date, comme il est prévu au paragraphe 1 ci-dessus, le carnet demeurera valable jusqu’à l’achèvement de l’opération TIR au bureau de douane
 de destination.
-Art. 1027
+Art. 1030
 1. L’apurement d’une opération TIR doit avoir lieu sans retard.
-2. Lorsque les autorités douanières d’un pays ont apuré une opération TIR, elles ne
-peuvent plus réclamer à l’association garante le paiement des sommes visées aux
-par. 1 et 2 de l’art. 8, à moins que le certificat de fin de l’opération TIR n’ait été
-obtenu de façon abusive ou frauduleuse ou que la fin de l’opération n’ait pas eu lieu.
+2. Lorsque les autorités douanières d’une Partie contractante31 ont apuré une opération TIR, elles ne peuvent plus réclamer à l’association garante le paiement des
+sommes visées aux par. 1 et 2 de l’art. 8, à moins que le certificat de fin de
+l’opération TIR n’ait été obtenu de façon abusive ou frauduleuse ou que la fin de
+l’opération n’ait pas eu lieu.
 Art. 11
-1.28 En cas de non-apurement d’une opération TIR, les autorités compétentes
-n’auront pas le droit d’exiger de l’association garante le paiement des sommes
-visées aux par. 1 et 2 de l’art. 8 si, dans un délai d’un an, à compter de la date de la
-prise en charge du carnet TIR par ces autorités, elles n’ont pas avisé par écrit
-l’association du non-apurement. Cette disposition sera également applicable lorsque
-le certificat de fin de l’opération TIR aura été obtenu de façon abusive ou frauduleuse, mais alors le délai sera de deux ans.
-2. La demande de paiement des sommes visées aux par. 1 et 2 de l’art. 8 sera adressée à l’association garante au plus tôt trois mois à compter de la date à laquelle cette
-association a été avisée que l’opération TIR n’avait pas été apurée ou que le certificat de fin de l’opération TIR avait été obtenu de façon abusive ou frauduleuse, et au
-plus tard deux ans à compter de cette même date.29 Toutefois, en ce qui concerne les
-cas qui sont déférés à la justice dans le délai sus-indiqué de deux ans, la demande de
-paiement sera adressée dans un délai d’un an à compter de la date à laquelle la décision judiciaire est devenue exécutoire.
+1.32 En cas de non-apurement d’une opération TIR, les autorités compétentes doivent:
+a)
 
-27
-28
+notifier au titulaire du carnet TIR, à l’adresse indiquée dans ledit carnet, le
+non-apurement;
+
+b)
+
+notifier à l’association garante le non-apurement.
+
+Les autorités compétentes doivent envoyer la notification à l’association garante au
+plus tard un an à compter de la date à laquelle elles ont accepté le carnet TIR, ou
+dans un délai de deux ans lorsque le certificat de fin de l’opération TIR a été falsifié
+ou obtenu de façon abusive ou frauduleuse.
+
 29
+30
+31
+32
 
-Nouvelle teneur selon la modification approuvée par le CF le 8 mars 2002 et en vigueur
-depuis le 12 mai 2002 (RO 2003 915).
-Nouvelle teneur selon la modification approuvée par le CF le 8 mars 2002 et en vigueur
-depuis le 12 mai 2002 (RO 2003 915).
-Nouvelle teneur selon la modification approuvée par le CF le 8 mars 2002 et en vigueur
-depuis le 12 mai 2002 (RO 2003 915).
+Abrogé par la mod. approuvée par le CF le 8 juin 2012, avec effet au 13 sept. 2012
+(RO 2012 4503).
+Nouvelle expression selon la mod. approuvée par le CF le 8 mars 2002, en vigueur depuis
+le 12 mai 2002 (RO 2003 915).
+Nouvelle expression selon la mod. approuvée par le CF le 8 juin 2012, en vigueur depuis
+le 13 sept. 2012 (RO 2012 4503).
+Nouvelle teneur selon la mod. approuvée par le CF le 8 juin 2012, en vigueur depuis le 13
+sept. 2012 (RO 2012 4503).
 
 7
 
@@ -365,11 +380,27 @@ depuis le 12 mai 2002 (RO 2003 915).
 
 Régime général
 
-3. Pour acquitter les sommes exigées, l’association garante disposera d’un délai de
-trois mois à compter de la date de la demande de paiement qui lui aura été adressée.
-L’association obtiendra le remboursement des sommes versées si, dans les deux ans
-suivant la date de la demande de paiement, il a été établi à la satisfaction des autorités douanières qu’aucune irrégularité n’a été commise en ce qui concerne l’opération
-de transport en cause.
+2.33 Lorsque les sommes visées aux paragraphes 1 et 2 de l’art. 8 deviennent exigibles, les autorités compétentes doivent, dans la mesure du possible, en requérir le
+paiement de la ou des personnes redevables avant d’introduire une réclamation près
+l’association garante.
+3.34 La demande de paiement des sommes visées aux paragraphes 1 et 2 de l’art. 8
+sera adressée à l’association garante au plus tôt trois mois à compter de la date à
+laquelle cette association a été avisée que l’opération TIR n’avait pas été apurée ou
+que le certificat de fin de l’opération TIR avait été falsifié ou obtenu de façon
+abusive ou frauduleuse, et au plus tard deux ans à compter de cette même date.
+Toutefois, en ce qui concerne les cas d’opérations TIR qui font l’objet, dans le délai
+sus-indiqué de deux ans, d’un recours administratif ou d’une action en justice
+concernant l’obligation de paiement incombant à la ou aux personnes visées au
+paragraphe 2 du présent article, la demande de paiement sera adressée dans un délai
+d’un an à compter de la date à laquelle la décision des autorités compétentes ou des
+tribunaux est devenue exécutoire.
+4.35 L’association garante disposera d’un délai de trois mois à compter de la date de
+la demande de paiement qui lui aura été adressée pour acquitter les sommes exigées.
+5.36 L’association garante obtient le remboursement des sommes versées si, dans les
+deux ans suivant la date à laquelle la demande de paiement lui a été faite, il a été
+établi à la satisfaction des autorités douanières qu’aucune irrégularité n’a été
+commise en ce qui concerne l’opération TIR en cause. Le délai de deux ans peut être
+prolongé conformément à la législation nationale.
 
 Chapitre III
 Transport de marchandises sous carnet TIR
@@ -379,12 +410,33 @@ Pour bénéficier des dispositions des sections a) et b) du présent chapitre, c
 véhicule routier doit satisfaire, par sa construction et son équipement, aux conditions
 définies à l’annexe 2 de la présente Convention et doit avoir été agréé selon la procédure définie à l’annexe 3 de la présente Convention. Le certificat d’agrément doit
 être conforme au modèle de l’annexe 4.
+
+33
+34
+35
+36
+
+8
+
+Introduit par la mod. approuvée par le CF le 8 juin 2012, en vigueur depuis le
+13 sept. 2012 (RO 2012 4503).
+Anciennement par. 2. Nouvelle teneur selon la mod. approuvée par le CF le 8 juin 2012,
+en vigueur depuis le 13 sept. 2012 (RO 2012 4503).
+Anciennement par. 3. Nouvelle teneur selon la mod. approuvée par le CF le 8 juin 2012,
+en vigueur depuis le 13 sept. 2012 (RO 2012 4503).
+Introduit par la mod. approuvée par le CF le 8 juin 2012, en vigueur depuis le
+13 sept. 2012 (RO 2012 4503).
+
+Convention TIR 1975
+
+0.631.252.512
+
 Art. 13
 1. Pour bénéficier des dispositions des sections a) et b) du présent chapitre, les conteneurs doivent être construits conformément aux conditions définies dans la première partie de l’annexe 7 et doivent avoir été agréés selon la procédure définie dans
 la deuxième partie de cette annexe.
 2. Les conteneurs agréés pour le transport de marchandises sous scellement douanier en application de la Convention douanière relative aux containers de 1956, des
 accords passés sous l’égide des Nations Unies qui en ont découlé, de la Convention
-douanière relative aux conteneurs de 197230, ou de tous actes internationaux qui
+douanière relative aux conteneurs de 197237, ou de tous actes internationaux qui
 remplaceraient ou modifieraient cette dernière Convention, sont considérés comme
 répondant aux dispositions du paragraphe 1 ci-dessus et doivent être acceptés pour le
 transport sous le régime TIR sans nouvel agrément.
@@ -395,15 +447,6 @@ et ne créent aucun risque de fraude.
 2. Avant d’être réutilisé pour le transport de marchandises sous scellement douanier, le véhicule routier ou le conteneur qui ne répond plus aux conditions ayant
 motivé son agrément devra, soit être remis dans son état initial, soit faire l’objet d’un
 nouvel agrément.
-30
-
-8
-
-RS 0.631.250.112
-
-Convention TIR 1975
-
-0.631.252.512
 
 b) Procédure de transport sous couvert d’un carnet TIR
 Art. 15
@@ -415,7 +458,18 @@ le véhicule routier, l’ensemble de véhicules ou le conteneur.
 Partie contractante d’exiger l’accomplissement, au bureau de douane de destination,
 des formalités prescrites dans sa réglementation nationale, afin de garantir qu’une
 fois achevée l’opération TIR, le véhicule routier, l’ensemble de véhicules ou le conteneur seront réexportés.
-Art. 16 31
+
+37
+
+RS 0.631.250.112
+
+9
+
+0.631.252.512
+
+Régime général
+
+Art. 16 38
 Lorsqu’un transport TIR sera effectué par un véhicule routier ou par un ensemble de
 véhicules, une plaque rectangulaire portant l’inscription «TIR» et ayant les caractéristiques mentionnées à l’annexe 5 de la présente Convention sera placée à l’avant,
 et une autre identique à l’arrière du véhicule routier ou de l’ensemble de véhicules.
@@ -428,27 +482,9 @@ Art. 17
 TIR unique pourra cependant être établi pour un ensemble de véhicules ou pour plusieurs conteneurs chargés sur un seul véhicule routier ou sur un ensemble de véhicules. Dans ce cas, le manifeste des marchandises du carnet TIR devra reprendre
 séparément le contenu de chaque véhicule faisant partie d’un ensemble de véhicules
 ou de chaque conteneur.
-2.32 Le carnet TIR sera valable pour un seul voyage. Il contiendra au moins le nombre de volets détachables nécessaires pour le transport TIR en question.
-Art. 18 33
+2.39 Le carnet TIR sera valable pour un seul voyage. Il contiendra au moins le nombre de volets détachables nécessaires pour le transport TIR en question.
+Art. 18 40
 Un transport TIR pourra comporter plusieurs bureaux de douane de départ et de destination, mais le nombre total des bureaux de douane de départ et de destination ne
-
-31
-32
-33
-
-Nouvelle teneur selon la modification approuvée par le Conseil fédéral le 14 mars 1994,
-en vigueur depuis le 24 juin 1994 (RO 1994 1161).
-Nouvelle teneur selon la modification approuvée par le CF le 8 mars 2002 et en vigueur
-depuis le 12 mai 2002 (RO 2003 915).
-Nouvelle teneur selon la modification approuvée par le Conseil fédéral le 20 juin 1988,
-en vigueur depuis le 1er août 1988 (RO 1988 1304).
-
-9
-
-0.631.252.512
-
-Régime général
-
 pourra dépasser quatre. Le carnet TIR ne pourra être présenté aux bureaux de douane de destination que si tous les bureaux de douane de départ l’ont pris en charge.
 Art. 19
 Les marchandises et le véhicule routier, l’ensemble de véhicules ou le conteneur
@@ -456,6 +492,24 @@ seront présentés avec la carnet TIR au bureau de douane de départ. Les autori
 douanières du pays de départ prendront les mesures nécessaires pour s’assurer de
 l’exactitude du manifeste des marchandises et pour l’apposition des scellements
 douaniers, ou pour le contrôle des scellements douaniers apposés sous la responsabilité desdites autorités douanières par des personnes dûment autorisées.
+
+38
+39
+40
+
+10
+
+Nouvelle teneur selon la mod. approuvée par le CF le 14 mars 1994, en vigueur depuis le
+24 juin 1994 (RO 1994 1161).
+Nouvelle teneur selon la mod. approuvée par le CF le 8 mars 2002, en vigueur depuis le
+12 mai 2002 (RO 2003 915).
+Nouvelle teneur selon la mod. approuvée par le CF le 20 juin 1988, en vigueur depuis le
+1er août 1988 (RO 1988 1304).
+
+Convention TIR 1975
+
+0.631.252.512
+
 Art. 20
 Pour le parcours sur le territoire de leur pays, les autorités douanières pourront fixer
 un délai et exiger que le véhicule routier, l’ensemble de véhicules ou le conteneur
@@ -472,9 +526,6 @@ ajouter leurs propres scellements.
 2. Les scellements douaniers ainsi acceptés par une Partie contractante bénéficieront sur son territoire de la même protection juridique que les scellements nationaux.
 Art. 23
 Les autorités douanières ne doivent
-
-10
-
 –
 
 faire escorter, aux frais des transporteurs, les véhicules routiers, les ensembles de véhicules ou les conteneurs sur le territoire de leur pays,
@@ -484,10 +535,6 @@ faire escorter, aux frais des transporteurs, les véhicules routiers, les ensemb
 faire procéder, en cours de route, au contrôle et à la visite du chargement des
 véhicules routiers, des ensembles de véhicules ou des conteneurs, que dans
 des cas exceptionnels.
-
-Convention TIR 1975
-
-0.631.252.512
 
 Art. 24
 Si, en cours de route ou à un bureau de douane de passage, des autorités douanières
@@ -500,6 +547,12 @@ Si un scellement douanier est rompu en cours de route, dans des cas autres que c
 prévus aux art. 24 et 35, ou si des marchandises ont péri ou ont été endommagées
 sans qu’un tel scellement soit rompu, la procédure prévue à l’annexe 1 de la présente
 Convention pour l’utilisation du carnet TIR sera suivie, sans préjudice de
+11
+
+0.631.252.512
+
+Régime général
+
 l’application éventuelle des dispositions des législations nationales, et il sera dressé
 le procès-verbal de constat inséré dans le carnet TIR.
 Art. 26
@@ -509,32 +562,17 @@ transport TIR sera suspendu durant cette traversée. Dans ce cas les autorités 
 carnet TIR pour la reprise du transport TIR sous réserve que les scellements douaniers et/ou marques d’identification soient demeurés intacts. Lorsque les scellements
 douaniers ne sont plus intacts, les autorités douanières peuvent accepter le carnet
 TIR pour la reprise de l’opération de transport conformément aux dispositions de
-l’art. 25.34
+l’art. 25.41
 2. Il en sera de même pour la partie du trajet au cours de laquelle le carnet TIR n’est
 pas utilisé par le titulaire du carnet sur le territoire d’une Partie contractante en raison de l’existence de procédures plus simples de transit douanier ou lorsque
 l’utilisation d’un régime de transit douanier n’est pas nécessaire.
-3.35 Dans ces cas, les bureaux de douane ou le transport TIR est interrompu ou
+3.42 Dans ces cas, les bureaux de douane ou le transport TIR est interrompu ou
 reprend seront considérés respectivement comme bureaux de passage à la sortie ou à
 l’entrée.
 Art. 27
 Sous réserve des dispositions de la présente Convention, et en particulier de l’art. 18,
 un autre bureau de douane de destination pourra être substitué à un bureau de douane de destination initialement désigné.
-
-34
-35
-
-Phrase introduite par la modification approuvée par le CF le 26 mai 2004 et en vigueur
-depuis le 19 sept. 2004 (RO 2005 703).
-Nouvelle teneur selon la modification approuvée par le CF le 8 mars 2002 et en vigueur
-depuis le 12 mai 2002 (RO 2003 915).
-
-11
-
-0.631.252.512
-
-Régime général
-
-Art. 2836
+Art. 2843
 1. La fin d’une opération TIR doit être certifiée sans retard par les autorités douanières. Elles peuvent le faire avec ou sans réserves; lorsque des réserves sont émises,
 elles doivent être fondées sur des faits liés à l’opération TIR elle-même. Ces faits
 doivent être clairement notés dans le carnet TIR.
@@ -544,12 +582,29 @@ un autre système de surveillance douanière, toutes les irrégularités qui peu
 douanière ne doivent pas être attribuées au titulaire du carnet TIR en sa qualité de
 titulaire ou à toute autre personne agissant en son nom.
 
+41
+42
+43
+
+12
+
+Phrase introduite par la mod. approuvée par le CF le 26 mai 2004, en vigueur depuis le
+19 sept. 2004 (RO 2005 703).
+Nouvelle teneur selon la mod. approuvée par le CF le 8 mars 2002, en vigueur depuis le
+12 mai 2002 (RO 2003 915).
+Nouvelle teneur selon la mod. approuvée par le CF le 8 mars 2002, en vigueur depuis le
+12 mai 2002 (RO 2003 915).
+
+Convention TIR 1975
+
+0.631.252.512
+
 c) Dispositions relatives aux transports de marchandises pondéreuses
 ou volumineuses
 Art. 29
 1. Les dispositions de la présente section ne seront applicables qu’aux transports de
 marchandises pondéreuses ou volumineuses telles qu’elles sont définies à l’al. p) de
-l’art. 137 de la présente Convention.
+l’art. 144 de la présente Convention.
 2. Lorsque les dispositions de la présente section sont applicables, le transport de
 marchandises pondéreuses ou volumineuses peut, selon ce que les autorités du
 bureau de douane de départ décident, s’effectuer avec des véhicules ou des conteneurs non scellés.
@@ -566,20 +621,6 @@ marchandises pondéreuses ou volumineuses sous le régime TIR.
 Art. 31
 La responsabilité de l’association garante s’étendra non seulement aux marchandises
 énumérées sur les carnet TIR, mais aussi aux marchandises qui, tout en n’étant pas
-36
-37
-
-12
-
-Nouvelle teneur selon la modification approuvée par le CF le 8 mars 2002 et en vigueur
-depuis le 12 mai 2002 (RO 2003 915).
-Nouvelle référence selon la modification approuvée par le CF le 8 mars 2002 et
-en vigueur depuis le 12 mai 2002 (RO 2003 915).
-
-Convention TIR 1975
-
-0.631.252.512
-
 énumérées sur ce carnet, se trouveraient sur le plateau de chargement ou parmi les
 marchandises énumérées sur le carnet TIR.
 Art. 32
@@ -589,6 +630,17 @@ français.
 Art. 33
 Les autorités du bureau de douane de départ pourront exiger que des listes de colisage, des photos, des plans, etc. qui s’avèrent nécessaires pour l’identification des
 marchandises transportées soient annexés au carnet TIR. Dans ce cas, elles apposeront un visa sur ces documents, un exemplaire desdits documents sera attaché au
+44
+
+Nouvelle référence selon la mod. approuvée par le CF le 8 mars 2002, en vigueur depuis
+le 12 mai 2002 (RO 2003 915).
+
+13
+
+0.631.252.512
+
+Régime général
+
 verso de la page de couverture du carnet TIR et tous les manifestes du carnet feront
 mention desdits documents.
 Art. 34
@@ -609,20 +661,20 @@ Chapitre IV
 Irrégularités
 Art. 36
 Toute infraction aux dispositions de la présente Convention exposera le contrevenant, dans le pays où l’infraction a été commise, aux sanctions prévues par la législation de ce pays.
-
-13
-
-0.631.252.512
-
-Régime général
-
 Art. 37
 Lorsqu’il n’est pas possible de déterminer le territoire sur lequel une irrégularité a
 été commise, elle est réputée avoir été commise sur le territoire de la Partie contractante où elle a été constatée.
 Art. 38
 1. Chaque Partie contractante aura le droit d’exclure, temporairement ou à titre définitif, du bénéfice des dispositions de la présente Convention, toute personne coupable d’infraction grave aux lois ou règlements de douane applicables aux transports
 internationaux de marchandises.
-2.38 Cette exclusion sera notifiée sous une semaine aux autorités compétentes de la
+
+14
+
+Convention TIR 1975
+
+0.631.252.512
+
+2.45 Cette exclusion sera notifiée sous une semaine aux autorités compétentes de la
 Partie contractante sur le territoire de laquelle la personne en cause est établie ou
 domiciliée, à l’association (aux associations) du pays ou du territoire douanier dans
 lequel l’infraction aura été commise et à la Commission de contrôle TIR.
@@ -646,29 +698,29 @@ Art. 41
 Lorsqu’il est établi à la satisfaction des autorités douanières que les marchandises
 reprises au manifeste d’un carnet TIR ont péri ou ont été irrémédiablement perdues
 par accident ou par force majeure, ou qu’elles sont manquantes pour des causes
-
-38
-
-14
-
-Nouvelle teneur selon la modification du 27 juin 1997, approuvée par l’Ass. féd. le
-24 sept. 1998 et en vigueur depuis le 17 fév. 1999 (RO 2003 664 663; FF 1998 3293).
-
-Convention TIR 1975
-
-0.631.252.512
-
 tenant à leur nature, la dispense de paiement des droits et taxes normalement exigibles sera accordée.
 Art. 42
 Sur demande motivée d’une Partie contractante, les autorités compétentes des Parties contractantes intéressées par un transport TIR accepteront de communiquer à
 celle- ci toutes les informations disponibles qui seraient nécessaires pour l’application des dispositions des art. 39, 40 et 41 ci-dessus.
-Art. 42a39
+
+45
+
+Nouvelle teneur selon la mod. du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998,
+en vigueur depuis le 17 fév. 1999 (RO 2003 664 663; FF 1998 3293).
+
+15
+
+0.631.252.512
+
+Régime général
+
+Art. 42a46
 En étroite coopération avec les associations, les autorités compétentes prendront
 toutes les mesures nécessaires afin d’assurer une utilisation correcte des carnets TIR.
 Elles peuvent à cette fin prendre les mesures de contrôle nationales et internationales
 appropriées. Les mesures de contrôle nationales prises dans ce contexte par les autorités compétentes seront communiquées immédiatement à la Commission de contrôle TIR qui vérifiera qu’elles sont conformes aux dispositions de la Convention.
 Les mesures de contrôle internationales seront adoptées par le Comité de gestion.
-Art. 42b40
+Art. 42b47
 1. S’il y a lieu, les autorités compétentes des Parties contractantes fournissent aux
 associations agréées les informations dont elles ont besoin pour s’acquitter de
 leurs engagements conformément au par. 1 f) iii) de la première partie de l’annexe 9.
@@ -680,24 +732,16 @@ Art. 43
 Les notes explicatives figurant aux annexes 6 et 7 (troisième partie) donnent l’interprétation de certaines dispositions de la présente Convention et de ses annexes. Elles
 reprennent également certaines pratiques recommandées.
 
-39
-40
-
-Introduit par la modification du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998 et
-en vigueur depuis le 17 fév. 1999 (RO 2003 664 663; FF 1998 3293).
-Introduit par la modification, approuvée par le CF le 3 mai 2006 et en vigueur depuis le
-12 août 2006 (RO 2007 1187).
-
-15
-
-0.631.252.512
-
-Régime général
-
 Chapitre VI
 Dispositions diverses
 Art. 44
 Chaque Partie contractante octroiera des facilités aux associations garantes intéressées en ce qui concerne:
+
+46
+47
+
+16
+
 a)
 
 le transfert des devises nécessaires au règlement des sommes réclamées par
@@ -708,6 +752,15 @@ b)
 
 le transfert des devises nécessaires au paiement des formules de carnet TIR
 envoyées aux associations garantes par les associations étrangères correspondantes ou par les organisations internationales.
+
+Introduit par la mod. du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998, en
+vigueur depuis le 17 fév. 1999 (RO 2003 664 663; FF 1998 3293).
+Introduit par la mod., approuvée par le CF le 3 mai 2006, en vigueur depuis le
+12 août 2006 (RO 2007 1187).
+
+Convention TIR 1975
+
+0.631.252.512
 
 Art. 45
 Chaque Partie contractante fera publier la liste des bureaux de douane de départ, de
@@ -726,13 +779,6 @@ restrictions et contrôles dérivant des réglementations nationales et basés s
 d’autres dispositions nationales ou internationales réglementant les transports.
 Art. 48
 Aucune disposition de la présente Convention n’exclut le droit pour les Parties contractantes qui forment une union douanière ou économique d’adopter des règles particulières concernant les opérations de transport au départ ou à destination de leurs
-
-16
-
-Convention TIR 1975
-
-0.631.252.512
-
 territoires ou en transit par ceux-ci pour autant que ces règles ne diminuent pas les
 facilités prévues par la présente Convention.
 Art. 49
@@ -742,6 +788,13 @@ que les facilités ainsi accordées n’entravent pas l’application des dispos
 présente Convention, et en particulier le fonctionnement des opérations TIR.
 Art. 50
 Les Parties contractantes se communiqueront mutuellement, sur demande, les informations nécessaires à l’application des dispositions de la présente Convention,
+
+17
+
+0.631.252.512
+
+Régime général
+
 notamment celles relatives à l’agrément des véhicules routiers ou des conteneurs,
 ainsi qu’aux caractéristiques techniques de leur construction.
 Art. 51
@@ -777,12 +830,6 @@ dispositions des par. 1 et 2 du présent article, devenir Parties contractantes 
 présente Convention en même temps que tous leurs Etats membres ou à n’importe
 quel moment après que tous leurs Etats membres sont devenus Parties contractantes
 à ladite Convention. Toutefois, ces unions n’auront pas le droit de vote.
-17
-
-0.631.252.512
-
-Régime général
-
 4. Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion
 seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
 Art. 53
@@ -793,6 +840,13 @@ Entrée en vigueur
 des Etats mentionnés au par. 1 de l’art. 52 l’auront signée sans réserve de ratification, d’acceptation ou d’approbation, ou auront déposé leur instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
 2. Après que cinq des Etats mentionnés au par. 1 de l’art. 52 l’auront signée sans
 réserve de ratification, d’acceptation ou d’approbation ou auront déposé leur instrument de ratification, d’acceptation, d’approbation ou d’adhésion, la présente Convention entrera en vigueur, pour toutes les nouvelles Parties contractantes, six mois
+
+18
+
+Convention TIR 1975
+
+0.631.252.512
+
 après la date du dépôt de leur instrument de ratification, d’acceptation,
 d’approbation ou d’adhésion.
 3. Tout instrument de ratification, d’acceptation, d’approbation ou d’adhésion
@@ -818,20 +872,13 @@ Extinction
 Si, après l’entrée en vigueur de la présente Convention, le nombre des Etats qui sont
 Parties contractantes se trouve ramené à moins de cinq pendant une période quelconque de douze mois consécutifs, la présente Convention cessera de produire ses
 effets à partir de la fin de ladite période de douze mois.
-
-18
-
-Convention TIR 1975
-
 Art. 56
-
-0.631.252.512
 
 Abrogation de la Convention TIR (1959)
 
 1. A son entrée en vigueur, la présente Convention abrogera et remplacera, dans les
 relations entre les Parties contractantes à la présente Convention, la Convention TIR
-(1959)41.
+(1959)48.
 2. Les certificats d’agrément délivrés pour les véhicules routiers et les conteneurs
 selon les conditions de la Convention TIR (1959) seront acceptés, dans la limite de
 leur délai de validité, ou sous réserve de renouvellement, pour le transport de marchandises sous scellement douanier par les Parties contractantes à la présente Convention, pourvu que ces véhicules et ces conteneurs continuent de remplir les conditions selon lesquelles ils avaient été agréés à l’origine.
@@ -841,6 +888,16 @@ Règlement des différends
 
 1. Tout différend entre deux ou plusieurs Parties contractantes touchant l’interprétation ou l’application de la présente Convention sera, autant que possible, réglé
 par voie de négociation entre les Parties en litige ou d’une autre manière.
+48
+
+RS 0.631.252.511
+
+19
+
+0.631.252.512
+
+Régime général
+
 2. Tout différend entre deux ou plusieurs Parties contractantes concernant l’interprétation ou l’application de la présente Convention qui ne peut être réglé de la
 manière prévue au paragraphe 1 du présent article sera soumis, à la requête de l’une
 d’entre elles, à un tribunal arbitral composé de la façon suivante: chacune des parties
@@ -866,39 +923,44 @@ paragraphes envers toute Partie contractante qui aura formulé une telle réserv
 2. Toute Partie contractante qui aura formulé une réserve conformément au par. 1
 du présent article pourra à tout moment lever cette réserve par une notification
 adressée au Secrétaire général de l’Organisation des Nations Unies.
-41
-
-RS 0.631.252.511
-
-19
-
-0.631.252.512
-
-Régime général
-
 3. A l’exception des réserves prévues au par. 1 du présent article, aucune réserve à
 la présente Convention ne sera admise.
-Art. 58a42
+Art. 58a49
 
 Comité de gestion
 
 Un Comité de gestion composé de toutes les Parties contractantes sera créé. Sa
 composition, ses fonctions et son règlement intérieur sont indiqués à l’annexe 8.»
-Art. 58b43
+Art. 58b50
 
 Commission de contrôle TIR
 
 Le Comité de gestion créera une Commission de contrôle TIR en tant qu’organe
 subsidiaire qui, en son nom, exécutera les tâches qui lui sont confiées au titre de la
 Convention et par le Comité. Sa composition, ses fonctions et son règlement intérieur sont indiqués à l’annexe 8.
+
+49
+50
+
+20
+
+Introduit par la mod. du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998, en
+vigueur depuis le 17 fév. 1999 (RO 2003 664 663; FF 1998 3293).
+Introduit par la mod. du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998, en
+vigueur depuis le 17 fév. 1999 (RO 2003 664 663; FF 1998 3293).
+
+Convention TIR 1975
+
 Art. 59
+
+0.631.252.512
 
 Procédure d’amendement de la présente Convention
 
 1. La présente Convention y compris ses annexes pourra être modifiée sur proposition d’une Partie contractante suivant la procédure prévue dans le présent article.
 2. Tout amendement proposé à la présente Convention sera examiné par le Comité
 de gestion composé de toutes les Parties contractantes conformément au Règlement
-intérieur faisant l’objet de l’annexe 8.44 Tout amendement de cette nature examiné
+intérieur faisant l’objet de l’annexe 8.51 Tout amendement de cette nature examiné
 ou élaboré au cours de la réunion du Comité de gestion et adopté par le Comité à la
 majorité des deux tiers de ses membres présents et votants sera communiqué par le
 Secrétaire général de l’Organisation des Nations Unies aux Parties contractantes
@@ -910,40 +972,42 @@ mois suivant la date à laquelle la communication a été faite, si pendant cett
 aucune objection à l’amendement proposé n’a été notifiée au Secrétaire général de
 l’Organisation des Nations Unies par un Etat qui est Partie contractante.
 4. Si une objection à l’amendement proposé a été notifiée conformément aux dispositions du par. 3 du présent article, l’amendement sera réputé ne pas avoir été accepté et n’aura aucun effet.
-
-42
-43
-44
-
-20
-
-Introduit par la modification du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998 et
-en vigueur depuis le 17 fév. 1999 (RO 2003 664 663; FF 1998 3293).
-Introduit par la modification du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998 et
-en vigueur depuis le 17 fév. 1999 (RO 2003 664 663; FF 1998 3293).
-Nouvelle teneur selon la modification du 27 juin 1997, approuvée par l’Ass. féd. le
-24 sept. 1998 et en vigueur depuis le 17 fév. 1999 (RO 2003 664 663; FF 1998 3293).
-
-Convention TIR 1975
-
 Art. 60
 
-0.631.252.512
-
 Procédure spéciale d’amendement des annexes 1, 2, 3, 4, 5,
-6, 7, 8, 9 et 1045
+6, 7, 8, 9 et 1052
 
-1. Tout amendement proposé aux annexes 1, 2, 3, 4, 5, 6, 7, 8, 9 et 1046 examiné
+1. Tout amendement proposé aux annexes 1, 2, 3, 4, 5, 6, 7, 8, 9 et 1053 examiné
 conformément aux dispositions des par. 1 et 2 de l’art. 59, entrera en vigueur à une
 date qui sera fixée par le Comité de gestion au moment de son adoption, à moins
 qu’à une date antérieure, que fixera le Comité de gestion au même moment, un cinquième des Etats qui sont Parties contractantes ou cinq Etats qui sont Parties contractantes, si ce chiffre est inférieur, aient notifié au Secrétaire général de
 l’Organisation des Nations Unies qu’ils élèvent des objections contre
-l’amendement.47 Les dates visées au présent paragraphe seront fixées par le Comité
+l’amendement.54 Les dates visées au présent paragraphe seront fixées par le Comité
 de gestion à la majorité des deux tiers de ses membres présents et votants.
 2. A son entrée en vigueur, un amendement adopté conformément à la procédure
 prévue au par. 1 ci-dessus remplacera, pour toutes les Parties contractantes, toute
 disposition précédente à laquelle il se rapporte.
+
+51
+52
+53
+54
+
+Nouvelle teneur selon la mod. du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998,
+en vigueur depuis le 17 fév. 1999 (RO 2003 664 663; FF 1998 3293).
+Nouvelle teneur selon la mod., approuvée par le CF le 3 mai 2006, en vigueur depuis le
+12 août 2006 (RO 2007 1187).
+Nouvelle teneur de la partie de phrase selon la mod., approuvée par le CF le 3 mai 2006,
+en vigueur depuis le 12 août 2006 (RO 2007 1187).
+Nouvelle teneur selon la mod. du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998,
+en vigueur depuis le 17 fév. 1999 (RO 2003 664 663; FF 1998 3293).
+
+21
+
+0.631.252.512
 Art. 61
+
+Régime général
 
 Demandes, communications et objections
 
@@ -964,23 +1028,6 @@ Secrétaire général de l’Organisation des Nations Unies dès notification d�
 formuler une telle requête à la majorité de ses membres présents et votants.
 4. Si une conférence est convoquée en application des dispositions des par. 1 ou 3
 du présent article, le Secrétaire général de l’Organisation des Nations Unies en
-45
-46
-47
-
-Nouvelle teneur selon la modification, approuvée par le CF le 3 mai 2006 et en vigueur
-depuis le 12 août 2006 (RO 2007 1187).
-Nouvelle teneur de la partie de phrase selon la modification, approuvée par le CF le
-3 mai 2006 et en vigueur depuis le 12 août 2006 (RO 2007 1187).
-Nouvelle teneur selon la modification du 27 juin 1997, approuvée par l’Ass. féd. le
-24 sept. 1998 et en vigueur depuis le 17 fév. 1999 (RO 2003 664 663; FF 1998 3293).
-
-21
-
-0.631.252.512
-
-Régime général
-
 avisera toutes les Parties contractantes et les invitera à soumettre, dans un délai de
 trois mois, les propositions qu’elles voudraient voir examiner par la conférence. Le
 Secrétaire général de l’Organisation des Nations Unies fera tenir à toutes les Parties
@@ -992,6 +1039,9 @@ Notifications
 Outre les notifications et communications prévues aux art. 61 et 62, le Secrétaire
 général de l’Organisation des Nations Unies notifiera à tous les Etats visés à l’art.
 52:
+
+22
+
 a)
 
 les signatures, ratifications, acceptations, approbations et adhésions au titre
@@ -1014,7 +1064,11 @@ e)
 
 les réserves formulées au titre de l’art. 58.
 
+Convention TIR 1975
+
 Art. 64
+
+0.631.252.512
 
 Texte authentique
 
@@ -1025,14 +1079,15 @@ En foi de quoi, les soussignés, à ce dûment autorisés, ont signé la présen
 Fait à Genève, le quatorze novembre mil neuf cent soixante-quinze en un seul exemplaire, en langues anglaise, française et russe, les trois textes faisant également foi.
 (Suivent les signatures)
 
-22
-
-Convention TIR 1975
+23
 
 0.631.252.512
-Annexe 1 48
 
-Modèle du carnet TIR49
+Régime général
+
+Annexe 1 55
+
+Modèle du carnet TIR56
 Version 1
 1. Le carnet TIR est imprimé en français, à l’exception de la page 1 de la couverture
 dont les rubriques sont également imprimées en anglais; les «Règles relatives à
@@ -1053,26 +1108,24 @@ et «TOBACCO/ALCOHOL». Ces carnets doivent en outre donner, au moins en
 anglais et en français, des précisions concernant les catégories de tabac et d’alcool
 garanties, sur un feuillet séparé placé après la page 2 de la couverture.
 
-48
+55
 
-49
+56
 
-Nouvelle teneur selon la modification approuvée par le Conseil fédéral le 16 juin 1986
-(RO 1986 1395). Mise à jour selon les modifications approuvées par le Conseil fédéral
-le 20 juin 1988 (RO 1988 1304), le 29 juin 1994 (RO 1994 1921), le 12 mai 1995
-(RO 1997 881 ), le 8 mars 2002 (RO 2003 915) et le 21 déc. 2005, en vigueur depuis le
-1er avril 2006 (RO 2006 1157).
-Non publié au RS. Pour sa teneur, voir les publications du RO mentionnées
-à la note ci-dessus. Le modèle peut être obtenu auprès de la Direction générale
-des douanes, Section Franchises douanières et transits, 3003 Berne.
+24
 
-23
+Nouvelle teneur selon la mod. approuvée par le CF le 16 juin 1986 (RO 1986 1395). Mise
+à jour selon les mod. approuvées par le CF le 20 juin 1988 (RO 1988 1304), le 29 juin
+1994 (RO 1994 1921), le 12 mai 1995 (RO 1997 881 ), le 8 mars 2002 (RO 2003 915) et
+le 21 déc. 2005, en vigueur depuis le 1er avril 2006 (RO 2006 1157).
+Non publié au RS. Pour sa teneur, voir les publications du RO mentionnées à la note
+ci-dessus. Le modèle peut être obtenu auprès de la Direction générale des douanes,
+Section Franchises douanières et transits, 3003 Berne.
+
+Convention TIR 1975
 
 0.631.252.512
-
-Régime général
-
-Annexe 250
+Annexe 257
 
 Règlement
 sur les conditions techniques applicables
@@ -1107,9 +1160,7 @@ Structure du compartiment réservé au chargement
 
 1. Pour répondre aux prescriptions de l’article 1 du présent Règlement:
 
-50
-
-24
+57
 
 a)
 
@@ -1130,16 +1181,17 @@ remis en place de l’extérieur sans laisser de traces visibles ni la porte ou 
 fermeture être ouverte, sans rompre le scellement douanier. Ce dernier sera
 protégé de manière adéquate. Les toits ouvrants seront admis;
 
-Mise à jour selon les modifications en vigueur depuis 1er août 1979 (RO 1979 1258),
-approuvées par le Conseil fédéral le 16 juin 1986 (RO 1986 1395), le 23 mai 1990
-(RO 1990 1160), le 1er juillet 1992 (RO 1992 1408), le 29 juin 1994 (RO 1994 1921), le 2
-mai 2001 (RO 2002 2646) et le 14 sept. 2005 (RO 2006 2045).
+Mise à jour selon les mod. en vigueur depuis 1er août 1979 (RO 1979 1258), approuvées
+par le CF le 16 juin 1986 (RO 1986 1395), le 23 mai 1990 (RO 1990 1160),
+le 1er juil. 1992 (RO 1992 1408), le 29 juin 1994 (RO 1994 1921), le 2 mai 2001
+(RO 2002 2646) et le 14 sept. 2005 (RO 2006 2045).
 
-Convention TIR 1975
-
-c)
+25
 
 0.631.252.512
+c)
+
+Régime général
 
 les ouvertures de ventilation et d’écoulement seront munies d’un dispositif
 empêchant d’avoir accès à l’intérieur du compartiment réservé au chargement. Ce dispositif ne devra pas pouvoir être enlevé et remis en place de
@@ -1188,11 +1240,11 @@ dans l’autre et assemblés au moyen de deux coutures éloignées d’au moins 
 Ces coutures seront faites conformément au croquis no 1 joint au présent Règlement;
 toutefois, lorsque, pour certaines parties de la bâche (telles que rabats et angles renforcés), il n’est pas possible d’assembler les pièces de cette façon, il suffira de
 replier le bord de la partie supérieure et de faire les coutures conformément aux
-25
+26
+
+Convention TIR 1975
 
 0.631.252.512
-
-Régime général
 
 croquis no 2 ou no 2 a) joints au présent Règlement. L’une des coutures ne sera
 visible que de l’intérieur et la couleur du fil utilisé pour cette couture devra être de
@@ -1229,8 +1281,6 @@ moins 250 mm, mesurée à partir du centre des anneaux de fixation, sauf dans
 le cas où le système de construction du véhicule empêche par lui-même tout
 accès au compartiment réservé au chargement.
 
-26
-
 b)
 
 Lorsque le bord d’une bâche doit être attaché de manière permanente au
@@ -1241,10 +1291,11 @@ c)
 Si un système de verrouillage de la bâche est utilisé, il devra, en position
 verrouillée, unir étroitement la bâche à l’extérieur du compartiment réservé
 au chargement (voir à titre d’exemple le croquis no 6).
-
-Convention TIR 1975
+27
 
 0.631.252.512
+
+Régime général
 
 7. La bâche sera supportée par une superstructure adéquate (montants, parois,
 arceaux, lattes, etc.).
@@ -1294,15 +1345,16 @@ joint au présent Règlement).
 bâche, les deux surfaces seront jointes. On pourra utiliser les systèmes suivants:
 a)
 
+28
+
 Les deux bords de la bâche se chevaucheront de façon suffisante. En outre,
 leur fermeture sera assurée par:
 i) un rabat cousu ou soudé conformément aux par. 3 et 4 du présent article;
 ii) des anneaux et des œillets satisfaisant aux conditions du par. 8 du présent article; ces anneaux devront être fabriqués en métal; et
-27
+
+Convention TIR 1975
 
 0.631.252.512
-
-Régime général
 
 iii) une lanière) faite d’une matière appropriée, d’une seule pièce et non
 extensible, d’au moins 20 mm de largeur et 3 mm d’épaisseur, passant
@@ -1331,9 +1383,6 @@ s’appliquent aux véhicules à bâches coulissantes. En outre, ces véhicules 
 être conformes aux dispositions du présent article.
 2. Les bâches coulissantes, plancher, portes et autres éléments constitutifs du compartiment de chargement doivent être conformes soit aux prescriptions des par. 6, 8,
 9 et 11 de l’art. 3 de ce Règlement, soit à celles des al. a) à f) ci-après:
-
-28
-
 a)
 
 Les bâches coulissantes, plancher, portes et autres éléments constitutifs du
@@ -1355,11 +1404,16 @@ l’extérieur sans laisser de traces visibles. Le système de guidage de la bâ
 coulissante et les autres parties mobiles seront assemblés de manière qu’il
 soit impossible d’accéder au compartiment de chargement sans laisser de
 
-Convention TIR 1975
+29
 
 0.631.252.512
 
+Régime général
+
 traces visibles. Le système est décrit par le croquis No 9 figurant en appendice au présent Règlement.
+
+30
+
 d)
 
 La distance horizontale entre les sangles de tension, utilisées à des fins douanières, sur les éléments solides du véhicule ne dépassera pas 200 mm.
@@ -1379,27 +1433,16 @@ Les liens de fermeture utilisés pour assujettir les bâches aux éléments soli
 du véhicule seront conformes aux prescriptions du par. 9 de l’art. 3 de ce
 Règlement.»
 
-29
+Convention TIR 1975
 
 0.631.252.512
-
-Régime général
-
 Croquis no 1
+
 Bâche faite de plusieurs pièces assemblées par couture
 
 Lorsqu’il existe un dispositif spécial (chicane, etc.) empêchant d’avoir accès au
 compartiment réservé au chargement sans laisser de traces visibles, un rabat ne sera
 pas exigé.
-
-30
-
-Convention TIR 1975
-
-0.631.252.512
-Croquis no 2
-
-Bâche faite de plusieurs pièces assemblées par couture
 
 31
 
@@ -1407,7 +1450,7 @@ Bâche faite de plusieurs pièces assemblées par couture
 
 Régime général
 
-Croquis no 2a
+Croquis no 2
 Bâche faite de plusieurs pièces assemblées par couture
 
 32
@@ -1415,9 +1458,9 @@ Bâche faite de plusieurs pièces assemblées par couture
 Convention TIR 1975
 
 0.631.252.512
-Croquis no 3
+Croquis no 2a
 
-Bâche faite de plusieurs pièces assemblées par soudure
+Bâche faite de plusieurs pièces assemblées par couture
 
 33
 
@@ -1425,22 +1468,22 @@ Bâche faite de plusieurs pièces assemblées par soudure
 
 Régime général
 
-Croquis no 4
-Raccommodage de la bâche dure
-
-*)
+Croquis no 3
+Bâche faite de plusieurs pièces assemblées par soudure
 
 34
-
-Les fils visibles de l’intérieur devront être de couleur différente de celle des fils visibles
-de l’extérieur et de celle de la bâche.
 
 Convention TIR 1975
 
 0.631.252.512
-Croquis no 5
+Croquis no 4
 
-Spécimen d’embout
+Raccommodage de la bâche dure
+
+*)
+
+Les fils visibles de l’intérieur devront être de couleur différente de celle des fils visibles
+de l’extérieur et de celle de la bâche.
 
 35
 
@@ -1448,14 +1491,23 @@ Spécimen d’embout
 
 Régime général
 
-Croquis no 6
-Exemple de système de verrouillage de bâche
+Croquis no 5
+Spécimen d’embout
 
 36
 
 Convention TIR 1975
 
 0.631.252.512
+Croquis no 6
+
+Exemple de système de verrouillage de bâche
+
+37
+
+0.631.252.512
+
+Régime général
 
 Description
 Le présent système de verrouillage de bâche peut être autorisé à condition qu’il soit
@@ -1465,33 +1517,33 @@ pour permettre le passage de l’anneau. La saillie de la partie visible de l’
 métallique ne dépasse pas le double du diamètre maximal du câble de fermeture
 lorsque le système est verrouillé.
 
-37
+38
+
+Convention TIR 1975
 
 0.631.252.512
-
-Régime général
-
 Croquis no 7
+
 Exemple de bâche fixée à une armature spécialement conçue
 
 Description
 Cette fixation de la bâche aux véhicules est acceptable à condition que les anneaux
 soient encastrés dans le profil et que leur partie extérieure ne dépasse pas la profondeur maximum du profil. La largeur du profil doit être aussi réduite que possible.
 
-38
-
-Convention TIR 1975
-
-0.631.252.512
-Croquis no 8
-
-Bâche à ouverture de chargement et de déchargement
-
 39
 
 0.631.252.512
 
 Régime général
+
+Croquis no 8
+Bâche à ouverture de chargement et de déchargement
+
+40
+
+Convention TIR 1975
+
+0.631.252.512
 
 Description
 Avec ce système de verrouillage, les deux bords des ouvertures de la bâche utilisées
@@ -1512,11 +1564,11 @@ verrouillage pour laisser passer l’anneau. Cette ouverture est ovale et permet
 juste le passage de l’anneau (voir croquis 8.4). La corde ou le câble de fermeture
 TIR sont passés dans cet anneau pour bloquer la tige de verrouillage.
 
-40
+41
 
 0.631.252.512
 
-Convention TIR 1975
+Régime général
 
 Croquis No 9
 Modèle de construction d’un véhicule à bâches coulissantes
@@ -1597,15 +1649,14 @@ CÂBLE DE TIR
 ANNEAU SUR
 LONGRINE INFÉRIEURE
 
+42
+
 CROCHET DE SANGLE
 DE TENSION
 
-41
+Convention TIR 1975
 
 0.631.252.512
-
-Régime général
-
 Annexe 3
 
 Procédure d’agrément des véhicules routiers
@@ -1648,11 +1699,11 @@ l’exploitant ou le représentant de l’un ou de l’autre. L’autorité comp
 au contrôle du véhicule routier présenté en application des règles générales prévues
 aux par. 1 à 7 ci-dessus, s’assure qu’il satisfait aux conditions techniques prescrites à
 l’annexe 2 et délivre, après agrément, un certificat conforme au modèle de l’annexe 4.
-42
-
-Convention TIR 1975
+43
 
 0.631.252.512
+
+Régime général
 
 Procédure d’agrément par type de construction (séries de véhicules routiers)
 9. Lorsque les véhicules routiers sont fabriqués en série selon un même type de
@@ -1700,6 +1751,9 @@ d’agrément dûment visé par ses soins.
 17. Le titulaire du certificat d’agrément devra, avant toute utilisation du véhicule,
 pour le transport de marchandises sous le couvert de carnets TIR, compléter, en tant
 que de besoin, le certificat d’agrément par:
+
+44
+
 –
 
 l’indication du numéro d’immatriculation attribué au véhicule (rubrique
@@ -1710,11 +1764,9 @@ No 1), ou
 lorsqu’il s’agit d’un véhicule non soumis à l’immatriculation, l’indication de
 son nom et du siège de son établissement (rubrique No 8).
 
-43
+Convention TIR 1975
 
 0.631.252.512
-
-Régime général
 
 18. Lorsqu’un véhicule ayant fait l’objet d’un agrément par type de construction est
 exporté vers un autre pays, Partie contractante à la présente Convention, aucune
@@ -1739,27 +1791,27 @@ d’importance mineure qui ne créent aucun risque de fraude, la poursuite de l�
 TIR pourra être autorisée. Le porteur du certificat d’agrément sera avisé de cette
 défectuosité et devra faire remettre son véhicule en état dans des délais raisonnables.
 
-44
-
-Convention TIR 1975
-
-0.631.252.512
-Annexe 4
-
-Modèle du certificat d’agrément d’un véhicule routier51
-
-51
-
-Ce modèle, publié au RO 1997 881, n’est pas reproduit dans le présent recueil. Il peut être
-obtenu auprès de la Direction générale des douanes, Section Franchises douanières et
-transits, 3003 Berne.
-
 45
 
 0.631.252.512
 
 Régime général
 
+Annexe 4
+
+Modèle du certificat d’agrément d’un véhicule routier58
+
+58
+
+46
+
+Ce modèle, publié au RO 1997 881, n’est pas reproduit dans le présent recueil. Il peut être
+obtenu auprès de la Direction générale des douanes, Section Franchises douanières et
+transits, 3003 Berne.
+
+Convention TIR 1975
+
+0.631.252.512
 Annexe 5
 
 Plaques TIR
@@ -1768,12 +1820,13 @@ Plaques TIR
 leur trait une épaisseur d’au moins 20 mm. Elles seront de couleur blanche sur fond
 bleu.
 
-46
-
-Convention TIR 1975
+47
 
 0.631.252.512
-Annexe 652
+
+Régime général
+
+Annexe 659
 
 Notes explicatives
 Introduction
@@ -1814,26 +1867,28 @@ TIR réalisé entre deux bureaux de douane consécutifs, que ce soit des
 bureaux de départ, de destination ou de passage, peut être considéré
 comme une opération TIR.
 
-52
+59
 
-Mise à jour selon la modification en vigueur depuis le 1er août 1979 (RO 1979 1258),
-les modifications approuvées par le CF le 2 juin 1980 (RO 1980 1017), le 8 juillet 1981
-(RO 1981 1434), le 11 août 1982 (RO 1982 1994), le 11 avril 1984 (RO 1984 738), le
-14 août 1985 (RO 1985 1254), le 16 juin 1986 (RO 1986 1395), le 4 nov. 1987 (RO 1988
-216), le 23 mai 1990 (RO 1990 1163), le 18 déc. 1991 (RO 1992 86), le 29 juin 1994
-(RO 1994 1921), le 12 mai 1995 (RO 1997 881), par l’Ass. féd. le 24 sept. 1998 (RO
-2003 664 663; FF 1998 3293), par le CF le 8 mars 2002 (RO 2003 915), le 26 sept. 2003
-(RO 2004 2421), le 14 sept. 2005 (RO 2006 2045), la modification en vigueur depuis le
-12 août 2006 (RO 2007 1345), les modifications approuvées par le DFF le 3 oct. 2008
-(RO 2009 2507) et le 1er juillet 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4349.
+48
 
-47
+Mise à jour selon la mod. en vigueur depuis le 1er août 1979 (RO 1979 1258), les mod.
+approuvées par le CF le 2 juin 1980 (RO 1980 1017), le 8 juil. 1981 (RO 1981 1434), le
+11 août 1982 (RO 1982 1994), le 11 avril 1984 (RO 1984 738), le 14 août 1985
+(RO 1985 1254), le 16 juin 1986 (RO 1986 1395), le 4 nov. 1987 (RO 1988 216),
+le 23 mai 1990 (RO 1990 1163), le 18 déc. 1991 (RO 1992 86), le 29 juin 1994
+(RO 1994 1921), le 12 mai 1995 (RO 1997 881), par l’Ass. féd. le 24 sept. 1998
+(RO 2003 664 663; FF 1998 3293), par le CF le 8 mars 2002 (RO 2003 915),
+le 26 sept. 2003 (RO 2004 2421), le 14 sept. 2005 (RO 2006 2045), la mod. en vigueur
+depuis le 12 août 2006 (RO 2007 1345), les mod. approuvées par le DFF le 3 oct. 2008
+(RO 2009 2507), le 1er juil. 2009 (RO 2009 4349), la mod. en vigueur pour la Suisse
+depuis le 1er janv. 2012 (RO 2012 6925) et les mod. des 3 et 4 fév. 2011, en vigueur pour
+la Suisse depuis le 13 sept. 2013 (RO 2012 4567).
 
-0.631.252.512
+Convention TIR 1975
 
 0.1 f)
 
-Régime général
+0.631.252.512
 
 Les exceptions (redevances et impositions) visées à l’al. f) de l’art. 1
 s’entendent de toutes les sommes autres que les droits et taxes perçus
@@ -1898,12 +1953,11 @@ les autorités douanières du pays de départ exigent, en plus du carnet
 TIR, un document national destiné à assurer la libre réimportation des
 marchandises. Il est cependant recommandé que les autorités douanières évitent d’exiger un tel document et acceptent de le remplacer
 par une annotation spéciale sur le carnet TIR.
-
-48
-
-Convention TIR 1975
+49
 
 0.631.252.512
+
+Régime général
 
 0.2.2
 
@@ -1961,6 +2015,12 @@ dont elle est la correspondante.
 Les relations entre une organisation internationale et ses associations
 membres seront définies dans des accords écrits traitant du fonctionnement du système de garantie international.
 
+50
+
+Convention TIR 1975
+
+0.631.252.512
+
 0.6.2bis-2
 
 L’autorisation accordée en application de l’art. 6.2bis doit prendre
@@ -1968,12 +2028,6 @@ la forme d’un accord écrit entre la CEE-ONU et l’organisation
 internationale. Il sera indiqué dans l’accord que l’organisation
 internationale observera les dispositions pertinentes de la Convention,
 respectera les compétences des Parties contractantes à la Convention,
-49
-
-0.631.252.512
-
-Régime général
-
 se conformera aux décisions du Comité de gestion TIR et fera droit
 aux demandes présentées par la Commission de contrôle TIR.
 En signant l’accord, l’organisation internationale confirme qu’elle
@@ -1983,6 +2037,7 @@ régira aussi les responsabilités de l’organisation internationale
 délivrance centralisées de carnets TIR seraient assurées par
 l’organisation internationale susmentionnée. L’accord sera adopté par
 le Comité de gestion.
+
 0.8
 
 Art. 8
@@ -2000,16 +2055,13 @@ augmenté des intérêts de retard éventuels.
 
 0.8.3
 
-Il est recommandé aux autorités douanières de limiter à une somme
+Il est recommandé aux parties contractantes de limiter à une somme
 équivalente à 50 000 dollars des Etats-Unis par carnet TIR le montant
 maximum éventuellement exigible de l’association garante.
 Pour un transport d’alcool et de tabac, dont le détail est donné
 ci-après et qui excède les seuils définis ci-dessous, il est recommandé
 aux autorités douanières de porter le montant maximum éventuellement exigible des associations garantes à une somme équivalant à
 200 000 dollars des Etats-Unis:
-
-50
-
 1.
 
 Alcool éthylique non dénaturé d’un titre alcoométrique volumique de 80 % vol ou plus (code SH: 2207.10);
@@ -2020,6 +2072,12 @@ Alcool éthylique non dénaturé d’un titre alcoométrique volumique de moins 
 boissons spiritueuses; préparations alcooliques composées
 des types utilisés pour la fabrication des boissons (code SH:
 2208);
+
+51
+
+0.631.252.512
+
+Régime général
 
 3.
 
@@ -2033,10 +2091,6 @@ Cigarettes contenant du tabac (code SH: 2402.20);
 
 Tabac à fumer, même contenant des succédanés de tabac en
 toute proportion (code SH: 2403.10).
-
-Convention TIR 1975
-
-0.631.252.512
 
 Il est recommandé de limiter à une somme équivalant à 50 000 dollars des Etats-Unis le montant maximum éventuellement exigible des
 associations garantes, si les quantités ci-dessous ne sont pas dépassées pour les catégories de tabac et d’alcool définies ci-dessus:
@@ -2052,11 +2106,10 @@ du carnet TIR.
 
 0.8.6
 
-Si la caution est mise en cause pour des marchandises qui ne sont pas
-énumérées dans le carnet TIR, l’administration intéressée devrait
-mentionner les faits sur lesquels elle s’est fondée pour conclure que
-les marchandises étaient contenues dans le compartiment scellé du
-camion ou du conteneur.
+Si une demande de paiement est faite auprès de l’association garante
+pour des marchandises qui ne sont pas énumérées dans le carnet TIR,
+l’administration intéressée devrait mentionner les faits sur lesquels
+elle s’est fondée pour conclure que les marchandises étaient contenues dans le compartiment scellé du camion ou du conteneur.
 1.
 
 2.
@@ -2068,15 +2121,12 @@ appliqués, non pas à un taux forfaitaire sans relation avec la
 nature des marchandises, mais au taux le plus élevé applicable au genre de marchandises couvertes par les indications
 du carnet TIR.
 
-0.8.7
-
-Les mesures à prendre par les autorités compétentes pour requérir le
-paiement de la (ou des) personne(s) directement redevable(s) doivent
-au moins comporter une notification de non-apurement d’une opération TIR et/ou la transmission de la réclamation de paiement au titulaire du carnet TIR.
-
 0.10
 
 Art. 10
+
+0.10.1
+
 Le certificat de fin de l’opération TIR est considéré comme ayant été
 obtenu abusivement ou frauduleusement lorsque l’opération TIR a été
 effectuée au moyen de compartiments de chargement ou de
@@ -2085,11 +2135,17 @@ des manœuvres telles que l’emploi de document faux ou inexacts, la
 substitution de marchandises, la manipulation de scellements douaniers, etc., ou lorsque ce certificat aura été obtenu par d’autres
 moyens illicites.
 
-51
+0.10.2
+
+La proposition «ou que la fin de l’opération n’ait pas eu lieu»
+comprend les situations où le certificat de fin de l’opération a été
+falsifié.»
+
+52
+
+Convention TIR 1975
 
 0.631.252.512
-
-Régime général
 
 0.11
 
@@ -2097,17 +2153,18 @@ Art. 11
 
 0.11.1
 
-Outre la notification adressée à l’association garante, les autorités
-douanières devraient notifier au titulaire du carnet TIR, dès que possible, qu’une opération TIR n’a pas été apurée. Ceci pourrait se faire
-en même temps que la notification à l’association garante.
+Le choix de la méthode de notification par écrit est défini par la
+législation nationale.
 
 0.11.2
 
-Lorsqu’elles doivent prendre la décision de libérer ou non les marchandises ou le véhicule, les autorités douanières ne devraient pas se
-laisser influencer par le fait que l’association garante est responsable
-du paiement des droits, taxes ou intérêts de retard dus par le titulaire
-du carnet, si leur législation leur donne d’autres moyens d’assurer la
-protection des intérêts dont elles ont la charge.
+Les mesures à prendre par les autorités compétentes pour requérir le
+paiement de la ou des personnes directement redevables doivent au
+moins comporter l’envoi de la réclamation de paiement au titulaire du
+carnet TIR, à l’adresse indiquée dans ledit carnet, ou à la ou les
+personnes redevables si celles-ci ne sont pas la personne titulaire du
+carnet TIR, établie conformément à la législation nationale. La
+réclamation de paiement au titulaire du carnet TIR peut être combinée avec la notification mentionnée au par. 1 a) du présent article.
 
 0.11.3
 
@@ -2118,7 +2175,40 @@ question sur la base de leur réglementation nationale, car il s’agit
 alors d’une non-exécution d’un contrat de garantie souscrit par
 l’association garante en vertu de la législation nationale.
 
+0.11.3-1
+
+Lorsqu’elles doivent prendre la décision de libérer ou non les marchandises ou le véhicule, les autorités compétentes ne devraient pas
+se laisser influencer par le fait que l’association garante est responsable du paiement des droits, taxes ou intérêts de retard dus par le
+titulaire du carnet, si leur législation leur donne d’autres moyens
+d’assurer la protection des intérêts dont elles ont la charge.
+
+0.11.3-2
+
+Les autorités compétentes peuvent informer l’association garante
+qu’un recours administratif ou une action en justice concernant
+l’obligation de payer ont été engagés. Dans tous les cas, les autorités
+compétentes doivent informer l’association garante des procédures
+susmentionnées qui pourraient être terminées après l’expiration du
+délai de deux ans, avant l’expiration de ce délai.
+
+0.11.4
+
+Si l’association garante est priée, conformément à la procédure prévue dans le présent article, de verser les sommes visées aux par. 1
+et 2 de l’art. 8 et ne le fait pas dans le délai de trois mois prescrit par
+la Convention, les autorités compétentes peuvent exiger le paiement
+des sommes en question sur la base de leur réglementation nationale,
+car il s’agit alors d’une non-exécution d’un contrat de garantie souscrit par l’association garante en vertu de la législation nationale. Le
+délai s’applique aussi lorsque l’association garante, à réception de la
+demande, consulte l’organisation internationale visée au par. 2 de
+l’art. 6 sur sa position concernant ladite demande.
+
+53
+
+0.631.252.512
+
 0.15
+
+Régime général
 
 Art. 15
 La dispense de document douanier d’importation temporaire peut
@@ -2147,12 +2237,6 @@ indiquées dans le manifeste correspondent au total des marchandises
 chargées dans l’ensemble des véhicules ou dans les conteneurs couverts par le carnet TIR, on ne devra pas, en principe, considérer qu’il
 y a violation des dispositions douanières.
 
-52
-
-Convention TIR 1975
-
-0.631.252.512
-
 0.17.2
 
 Dans le cas de déménagements, on pourra faire application de la procédure prévue au par. 10 c) des règles relatives à l’utilisation du
@@ -2173,7 +2257,7 @@ demande.
 
 0.18.2
 
-0.19
+54
 
 1.
 
@@ -2184,12 +2268,18 @@ sans qu’il soit nécessaire de décharger l’autre lot ou les autres
 lots de marchandises destinés à être déchargés aux autres
 lieux de déchargement.
 
+Convention TIR 1975
+
+0.631.252.512
+
 2.
 
 Dans le cas d’un transport comportant déchargement dans
 plusieurs bureaux, il est nécessaire, dès qu’un déchargement
 partiel a eu lieu, d’en faire mention sur tous les manifestes
 restants du carnet TIR dans la case 12 et d’y préciser en même temps sur les volets restants et sur les souches correspondantes que de nouveaux scellements ont été apposés.
+
+0.19
 
 Art. 19
 L’obligation, pour le bureau de douane de départ, de s’assurer de
@@ -2210,14 +2300,9 @@ leur territoire, les autorités douanières doivent également tenir compte, ent
 doivent se conformer, et notamment des règlements relatifs aux
 heures de travail et aux périodes de repos obligatoire des conducteurs
 de véhicules routiers. Il est recommandé que ces autorités douanières
-53
-
-0.631.252.512
-
-Régime général
-
 ne fassent usage de leur droit de fixer l’itinéraire que lorsqu’elles le
 jugent indispensable.
+
 0.21
 
 Art. 21
@@ -2240,12 +2325,31 @@ Si, lors des opérations de contrôle, les autorités douanières prélèvent
 des échantillons de marchandises, elles doivent porter sur le manifeste des marchandises du carnet TIR une annotation contenant toutes
 précisions utiles sur les marchandises prélevées.
 
+55
+
+0.631.252.512
+
+Régime général
+
 0.28
 
 Art. 28
+
+0.28.1.
+
 L’usage du carnet TIR doit être limité aux fonctions qui lui sont propres, c’est-à-dire le transit. Le carnet TIR ne doit pas servir, par
 exemple, à couvrir le stationnement des marchandises sous douane à
 destination.
+
+0.28.2
+
+Cet article dispose que la fin d’une opération TIR intervient sous
+réserve que les marchandises aient été placées sous un autre régime
+douanier ou sous un autre système de surveillance douanière. Il peut
+s’agir d’un dédouanement pour consommation intérieure (intégralement ou à titre conditionnel), d’un transfert au-delà d’une frontière
+vers un pays tiers (exportation) ou vers une zone franche, ou d’un
+entreposage en un lieu agréé par les autorités douanières en attendant
+la déclaration en vue d’un autre régime.
 
 0.29
 
@@ -2274,7 +2378,7 @@ Il est recommandé aux Parties contractantes d’ouvrir le plus grand
 nombre possible de bureaux de douane aux opérations TIR, qu’il
 s’agisse de bureaux intérieurs ou de bureaux frontière.
 
-54
+56
 
 0.631.252.512
 
@@ -2333,22 +2437,23 @@ possible de déplacer et remettre en place les éléments constitutifs ainsi ass
 choix et la pose des autres dispositifs d’assemblage ne sont
 soumis à aucune restriction.
 
+57
+
+0.631.252.512
+
+2.2.1 b)
+
+Régime général
+
 c)
 
 Les dispositifs d’assemblage qui peuvent être enlevés et remplacés sans laisser de traces visibles par action sur un seul
 côté, c’est-à-dire sans qu’il soit nécessaire d’intervenir de part
 et d’autre des éléments à assembler, ne seront pas admis au
 sens de l’alinéa a) de la présente note. Il s’agit, en particulier,
-55
-
-0.631.252.512
-
-Régime général
-
 des rivets à expansion, des rivets «aveugles» et similaires.
-d)
 
-2.2.1 b)
+d)
 
 Les modes d’assemblage décrits ci-dessus s’appliquent aux
 véhicules spéciaux, par exemple aux véhicules isothermes,
@@ -2378,26 +2483,22 @@ des fentes d’au moins 11 mm de long sur 3 mm de large,
 et
 iv) présenter une sûreté égale quel que soit le type de scellement utilisé.
 
+58
+
+Convention TIR 1975
+
+0.631.252.512
+
 b)
-
-53
-
-56
 
 Les charnières, pentures, gonds et autres dispositifs d’attache
 des portes, etc. devront être fixés conformément aux prescriptions de l’al. a) i) et ii) de la présente note. De plus, les
 différentes parties constitutives des dispositifs d’attache (axes
 ou tiges des charnières ou des gonds, par exemple), pour autant qu’elles soient indispensables pour garantir la sécurité
 douanière du compartiment réservé au chargement, seront
-agencées de manière à ne pas pouvoir être enlevées ou démontées sans laisser de traces visibles lorsque le compartiment réservé au chargement est fermé et scellé.53 Toutefois,
+agencées de manière à ne pas pouvoir être enlevées ou démontées sans laisser de traces visibles lorsque le compartiment réservé au chargement est fermé et scellé.60 Toutefois,
 lorsque le dispositif d’attache n’est pas accessible de l’extérieur, il suffira que la porte, etc., une fois fermée et scellée, ne
 puisse être retirée de ce dispositif sans laisser de traces visibles. Lorsque la porte ou le système de fermeture comporte
-
-Voir croquis no 1 a joint à cette annexe.
-
-Convention TIR 1975
-
-0.631.252.512
 plus de deux gonds, seuls les deux gonds qui sont les plus
 proches des extrémités de la porte doivent être fixés conformément aux prescriptions de l’al. a) i) et ii) ci-dessus.
 
@@ -2417,7 +2518,20 @@ manière qu’elles soient complètement déformées et que
 l’on ne puisse enlever les boulons ou les vis de fixation
 sans laisser de traces visibles (voir croquis no 1 joint à la
 présente annexe).
-ii) Un dispositif de fixation introduit de l’intérieur de la
+
+60
+
+Voir croquis no 1 a joint à cette annexe.
+
+59
+
+0.631.252.512
+
+Régime général
+
+ii)
+
+Un dispositif de fixation introduit de l’intérieur de la
 porte isolée, sous réserve:
 que la tige de fixation et le collier de blocage du dispositif soient assemblés au moyen d’un outillage pneumatique ou hydraulique et soient fixés derrière une plaque
 ou un dispositif analogue inséré entre le revêtement extérieur de la porte et l’isolant; et
@@ -2427,9 +2541,14 @@ qu’un nombre suffisant de colliers de blocage et de tiges
 de fixation soient soudés ensemble et qu’il ne soit pas
 possible d’enlever les dispositifs sans laisser de traces
 visibles (voir croquis no 5 joint à la présente annexe).
+
 Le terme «compartiment calorifugé réservé au chargement»
 doit être interprété comme s’appliquant aux compartiments
 frigorifiques et isothermes réservés au chargement.
+
+2.2.1 c)–1
+
+60
 
 d)
 
@@ -2438,17 +2557,7 @@ telles que vannes, robinets, trous d’homme, flasques, etc.,
 seront aménagés de manière à limiter, autant que possible, le
 nombre de scellements douaniers. A cet effet, les fermetures
 voisines les unes des autres seront reliées par un dispositif
-57
-
-0.631.252.512
-
-Régime général
-
 commun exigeant un seul scellement ou pourvues d’un couvercle répondant au même but.
-
-2.2.1 c)–1
-
-58
 
 e)
 
@@ -2473,7 +2582,16 @@ Les ouvertures permettant l’accès direct au compartiment
 réservé au chargement seront obturées:
 i) par une toile métallique ou une plaque métallique perforée (dimension maximale des trous: 3 mm dans les deux
 cas) et protégée par un grillage métallique soudé (dimension maximale des mailles: 10 mm); ou
-ii) par une plaque métallique perforée unique d’épaisseur
+
+0.631.252.512
+
+Convention TIR 1975
+
+ii)
+
+2.2.1 c)-2
+
+par une plaque métallique perforée unique d’épaisseur
 suffisante (dimension maximale des trous: 3 mm; épaisseur de la plaque: au moins 1 mm).
 
 c)
@@ -2500,19 +2618,11 @@ agrandis sensiblement sans détérioration visible. En outre le
 dispositif d’aération ne doit pas pouvoir être remplacé en
 agissant d’un seul côté de la bâche.
 
-Convention TIR 1975
-
-0.631.252.512
-
 f)
 
 L’ouverture de ventilation peut être équipée d’un dispositif de
 protection. Ce dispositif sera fixé à la bâche de façon à permettre un contrôle douanier de cette ouverture. Il sera fixé à
 la bâche à une distance d’au moins 5 cm de l’écran de l’ouverture de ventilation.
-
-2.2.1 c)-2
-
-2.2.3
 
 Al. 1 c) – Ouvertures d’écoulement
 a)
@@ -2534,6 +2644,14 @@ dispositifs visés à l’alinéa b) de la présente note ne seront pas
 exigés, à condition que les ouvertures soient pourvues d’un
 système sûr de chicanes, facilement accessible de l’intérieur
 du compartiment réservé au chargement.
+
+61
+
+0.631.252.512
+
+2.2.3
+
+Régime général
 
 Par. 3 – Verre de sécurité
 Un verre sera considéré comme verre de sécurité s’il n’y a pas de risque qu’il soit détruit sous l’action de l’un quelconque des facteurs qui
@@ -2566,18 +2684,13 @@ Al. 6 a) – Véhicules à anneaux coulissants
 Des anneaux de fixation en métal coulissant sur les barres métalliques
 fixées aux véhicules sont acceptables aux fins du présent paragraphe
 (voir croquis no 2 joint à la présente annexe) à condition
+
+2.3.6 a)–2
+
 a)
 
 que les barres soient fixées au véhicule à des intervalles maximaux de 60 cm, de telle manière qu’on ne puisse les enlever
 et les remettre en place sans laisser de traces visibles,
-
-59
-
-0.631.252.512
-
-2.3.6 a)–2
-
-Régime général
 
 b)
 
@@ -2594,7 +2707,7 @@ Al. 6 a – Véhicules munis de pontets-tourniquets
 Des pontets-tourniquets métalliques, dont chacun pivote dans un
 étrier métallique fixé au véhicule, sont acceptables aux fins du présent paragraphe (voir le croquis no 2a ci-joint), à condition:
 
-2.3.6 b)
+62
 
 a)
 
@@ -2605,6 +2718,12 @@ b)
 
 que le ressort de chaque étrier soit complètement enfermé
 dans un couvercle métallique en forme de cloche.
+
+0.631.252.512
+
+Convention TIR 1975
+
+2.3.6 b)
 
 Al. 6 b) – Bâches attachées de manière permanente
 Lorsqu’un ou plusieurs bords de la bâche sont fixés de manière permanente à la carrosserie du véhicule, la bâche sera maintenue par une
@@ -2633,14 +2752,8 @@ pourquoi il est recommandé de ne pas autoriser l’utilisation de rabats
 de ce type. Ils peuvent être remplacés par les dispositifs suivants:
 a)
 
-60
-
 rabats de tension d’un type semblable, fixés à l’intérieur de la
 bâche; ou
-
-Convention TIR 1975
-
-0.631.252.512
 
 b)
 
@@ -2666,6 +2779,12 @@ ou caoutchouté, à condition qu’elles ne puissent être soudées
 ou reconstituées après rupture sans laisser de traces visibles.
 En outre la matière plastique de recouvrement des lanières
 sera transparente et sa surface sera lisse.
+
+63
+
+0.631.252.512
+
+Régime général
 
 2.3.11 a)-3
 
@@ -2708,12 +2827,6 @@ dans la rubrique no 11 prévue à cet effet, la mention «Défectuosités
 réparées», le nom, la signature et le cachet de l’autorité compétente
 intéressée.
 
-61
-
-0.631.252.512
-
-Régime général
-
 8
 
 Annexe 8
@@ -2735,7 +2848,13 @@ des dispositions financières initiales si un financement de
 l’Organisation des Nations Unies ou d’autres sources venait à faire
 défaut.
 
+64
+
+Convention TIR 1975
+
 8.13.1–2
+
+0.631.252.512
 
 Fonctionnement de la Commission de contrôle TIR
 Les travaux des membres de la Commission de contrôle TIR seront
@@ -2761,32 +2880,25 @@ approuvé par le Comité de gestion.
 
 Annexe 9
 
-9.I.1 a)
-
-Organisation
-Les dispositions du par. 1a de la première partie de l’annexe 9 portent
-sur les organisations qui participent au commerce international des
-marchandises, y compris les chambres de commerce.
-
 9.II.3
 
 Comité d’habilitation
 II est recommandé d’établir des comités nationaux d’habilitation
 comprenant des représentants des autorités compétentes, des associations nationales et des autres organisations concernées.
 
-62
+65
+
+0.631.252.512
+
+66
+
+Régime général
 
 Convention TIR 1975
 
 0.631.252.512
-
-63
-
-0.631.252.512
-
-Régime général
-
 Croquis no 1a
+
 Exemple de charnière ne nécessitant pas de protection particulière
 de la tige
 La charnière représentée ci-après est conforme aux exigences énoncées dans la
@@ -2794,55 +2906,23 @@ deuxième phrase du par. b) de la note 2.2.1 b). La conception de la lame et du 
 rend superflue toute protection particulière de la tige, étant donné que les becquets
 de la lame remontent jusque derrière les extrémités du pontet. Ces becquets empêchent ainsi que la porte scellée par la douane puisse être ouverte au niveau du dispositif d’attache sans laisser de traces visibles même si la tige non protégée a été enlevée.
 
-64
-
-Convention TIR 1975
-
-0.631.252.512
-Croquis no 2
-
-Véhicules bâchés à anneaux coulissants
-
-65
-
-0.631.252.512
-
-Régime général
-
-Croquis no 2a
-Exemple de pontet-tourniquet (modèle «D»)
-
-66
-
-Convention TIR 1975
-
-0.631.252.512
-Croquis no 3
-
-Exemple de dispositif de fermeture d’une bâche de véhicule
-Le dispositif reproduit ci-dessous répond aux prescriptions du dernier alinéa du
-par. 11 a) de l’art. 3 de l’annexe 2. Il répond aussi aux prescriptions du par. 6 de
-l’art. 3 de l’annexe 2.
-
 67
 
 0.631.252.512
 
 Régime général
 
-Croquis no 4
-Dispositif de fermeture d’une bâche
-Le dispositif reproduit ci-dessous répond aux prescriptions de l’al. a) du par. 6 de
-l’art. 3 de l’annexe 2.
+Croquis no 2
+Véhicules bâchés à anneaux coulissants
 
 68
 
 Convention TIR 1975
 
 0.631.252.512
-Croquis no 5
+Croquis no 2a
 
-Exemple de dispositif de fixation introduit de l’intérieurde la porte isolée
+Exemple de pontet-tourniquet (modèle «D»)
 
 69
 
@@ -2850,7 +2930,38 @@ Exemple de dispositif de fixation introduit de l’intérieurde la porte isolée
 
 Régime général
 
-Annexe 754
+Croquis no 3
+Exemple de dispositif de fermeture d’une bâche de véhicule
+Le dispositif reproduit ci-dessous répond aux prescriptions du dernier alinéa du
+par. 11 a) de l’art. 3 de l’annexe 2. Il répond aussi aux prescriptions du par. 6 de
+l’art. 3 de l’annexe 2.
+
+70
+
+Convention TIR 1975
+
+0.631.252.512
+Croquis no 4
+
+Dispositif de fermeture d’une bâche
+Le dispositif reproduit ci-dessous répond aux prescriptions de l’al. a) du par. 6 de
+l’art. 3 de l’annexe 2.
+
+71
+
+0.631.252.512
+
+Régime général
+
+Croquis no 5
+Exemple de dispositif de fixation introduit de l’intérieurde la porte isolée
+
+72
+
+Convention TIR 1975
+
+0.631.252.512
+Annexe 761
 
 Annexe relative à l’agrément des conteneurs
 Première partie
@@ -2884,9 +2995,7 @@ Structure des conteneurs
 
 1. Pour répondre aux prescriptions de l’art. 1 du présent Règlement:
 
-54
-
-70
+61
 
 a)
 
@@ -2905,22 +3014,23 @@ remis en place de l’extérieur sans laisser de traces visibles ni la porte ou 
 fermeture être ouverte, sans rompre le scellement douanier. Ce dernier sera
 protégé de manière adéquate. Les toits ouvrants seront admis;
 
-Mise à jour selon les modifications approuvées par le Conseil fédéral le 4 nov. 1987
-(RO 1988 216), le 23 mai 1990 (RO 1990 1160), le 1er juillet 1992 (RO 1992 1408),
-le 29 juin 1994 (RO 1994 1921), le 2 mai 2001 (RO 2002 2646) et le 14 sept. 2005
-(RO 2006 2045).
-
-Convention TIR 1975
-
 c)
-
-0.631.252.512
 
 les ouvertures de ventilation et d’écoulement seront munies d’un dispositif
 empêchant d’avoir accès à l’intérieur du conteneur. Ce dispositif ne devra
+
+Mise à jour selon les mod. approuvées par le CF le 4 nov. 1987 (RO 1988 216),
+le 23 mai 1990 (RO 1990 1160), le 1er juil. 1992 (RO 1992 1408), le 29 juin 1994
+(RO 1994 1921), le 2 mai 2001 (RO 2002 2646) et le 14 sept. 2005 (RO 2006 2045).
+
+73
+
+0.631.252.512
+
+Régime général
+
 pas pouvoir être enlevé et remis en place de l’extérieur sans laisser de traces
 visibles.
-
 2. Nonobstant les dispositions de l’al. c) de l’art. 1 du présent Règlement, les éléments constitutifs du conteneur qui, pour des raisons pratiques, doivent comporter
 des espaces vides (par exemple, entre les cloisons d’une paroi double), seront admis.
 Afin que ces espaces ne puissent être utilisés pour y dissimuler des marchandises:
@@ -2965,11 +3075,12 @@ Ils seront en outre conformes aux dispositions du présent article.
 2. La bâche sera soit en forte toile, soit en tissu recouvert de matière plastique ou
 caoutchouté, non extensible et suffisamment résistant. Elle sera en bon état et confectionnée de manière qu’une fois placé le dispositif de fermeture, on ne puisse avoir
 accès au chargement sans laisser de traces visibles.
-71
+
+74
+
+Convention TIR 1975
 
 0.631.252.512
-
-Régime général
 
 3. Si la bâche est faite de plusieurs pièces, les bords de ces pièces seront repliés l’un
 dans l’autre et assemblés au moyen de deux coutures éloignées d’au moins 15 mm.
@@ -3012,11 +3123,11 @@ moins 250 mm, mesurée à partir du centre des anneaux de fixation, sauf dans
 le cas où le système de construction du conteneur empêcherait par lui-même
 tout accès aux marchandises.
 
-72
-
-Convention TIR 1975
+75
 
 0.631.252.512
+
+Régime général
 
 b)
 
@@ -3076,12 +3187,13 @@ s’assurer que ce câble ou cette corde est bien d’une seule pièce (voir le 
 joint au présent Règlement).
 11. Aux ouvertures servant au chargement et au déchargement pratiquées dans la
 bâche, les deux surfaces seront jointes. On pourra utiliser les systèmes suivants:
-73
+76
 
-0.631.252.512
+Convention TIR 1975
+
 a)
 
-Régime général
+0.631.252.512
 
 Les deux bords de la bâche se chevaucheront de façon suffisante. En outre,
 leur fermeture sera assurée par:
@@ -3122,9 +3234,6 @@ s’appliquent aux conteneurs à bâches coulissantes. En outre, ces conteneurs 
 être conformes aux dispositions du présent article.
 2. Les bâches coulissantes, plancher, portes et autres éléments constitutifs du conteneur doivent être conformes soit aux prescriptions des par. 6, 8, 9 et 11 de l’art. 4 de
 ce Règlement, soit à celles des al. a) à f) ci-après:
-
-74
-
 a)
 
 Les bâches coulissantes, plancher, portes et autres éléments constitutifs du
@@ -3134,14 +3243,17 @@ b)
 
 La bâche recouvrira les éléments solides du haut du conteneur d’au moins ¼
 de la distance effective entre les sangles de tension. La bâche recouvrira d’au
-moins 50 mm les éléments solides du bas du conteneur. L’ouverture horizontale entre la bâche et les éléments solides du conteneur ne pourra dépas-
-
-Convention TIR 1975
+moins 50 mm les éléments solides du bas du conteneur. L’ouverture horizontale entre la bâche et les éléments solides du conteneur ne pourra dépas77
 
 0.631.252.512
 
+Régime général
+
 ser 10 mm perpendiculairement à l’axe longitudinal du conteneur, une fois
 ce dernier fermé et scellé pour la douane.
+
+78
+
 c)
 
 Le système de guidage de la bâche coulissante et les autres parties mobiles
@@ -3170,26 +3282,6 @@ Les liens de fermeture utilisés pour assujettir les bâches aux éléments soli
 du conteneur seront conformes aux prescriptions du par. 9 de l’art. 4 de ce
 Règlement.
 
-75
-
-0.631.252.512
-
-76
-
-Régime général
-
-Convention TIR 1975
-
-0.631.252.512
-
-77
-
-0.631.252.512
-
-78
-
-Régime général
-
 Convention TIR 1975
 
 0.631.252.512
@@ -3205,33 +3297,52 @@ Régime général
 Convention TIR 1975
 
 0.631.252.512
-Croquis no 6
-
-Exemple de système de verrouillage de bâche
 
 81
 
 0.631.252.512
 
-Régime général
-
-Croquis no 7
-Exemple de bâche fixée à une armature spécialement conçue
-
 82
+
+Régime général
 
 Convention TIR 1975
 
 0.631.252.512
-Croquis no 8
-
-Bâche à ouverture de chargement et de déchargement
 
 83
 
 0.631.252.512
 
 Régime général
+
+Croquis no 6
+
+Exemple de système de verrouillage de bâche
+
+84
+
+Convention TIR 1975
+
+0.631.252.512
+Croquis no 7
+
+Exemple de bâche fixée à une armature spécialement conçue
+
+85
+
+0.631.252.512
+
+Régime général
+
+Croquis no 8
+Bâche à ouverture de chargement et de déchargement
+
+86
+
+Convention TIR 1975
+
+0.631.252.512
 
 Description
 Avec ce système de verrouillage, les deux bords des ouvertures de la bâche utilisées
@@ -3252,11 +3363,11 @@ verrouillage pour laisser passer l’anneau. Cette ouverture est ovale et permet
 juste le passage de l’anneau (voir croquis 8.4). La corde ou le câble de fermeture
 TIR sont passés dans cet anneau pour bloquer la tige de verrouillage.
 
-84
+87
 
 0.631.252.512
 
-Convention TIR 1975
+Régime général
 
 Croquis No 9
 Modèle de construction d’un véhicule à bâches coulissantes
@@ -3337,14 +3448,14 @@ CÂBLE DE TIR
 ANNEAU SUR
 LONGRINE INFÉRIEURE
 
+88
+
 CROCHET DE SANGLE
 DE TENSION
 
-85
+Convention TIR 1975
 
 0.631.252.512
-
-Régime général
 
 Deuxième partie
 Procédures relatives à l’agrément des conteneurs satisfaisant
@@ -3400,11 +3511,11 @@ agrément, il devra, avant de pouvoir être utilisé pour le transport de marcha
 sous scellement douanier, être remis dans l’état qui lui avait valu l’agrément, de
 manière à satisfaire à nouveau à ces conditions techniques.
 
-86
-
-Convention TIR 1975
+89
 
 0.631.252.512
+
+Régime général
 
 7. Lorsque les caractéristiques essentielles d’un conteneur sont modifiées, ce conteneur ne sera plus couvert par l’agrément accordé et devra être agréé de nouveau par
 l’autorité compétente avant de pouvoir être utilisé pour le transport de marchandises
@@ -3452,11 +3563,11 @@ présente partie et valable pour tous les conteneurs qui seront construits confo
 apposer, sur chaque conteneur de la série du type, la plaque d’agrément du modèle
 décrit au par. 5 de la présente partie.
 
-87
+90
+
+Convention TIR 1975
 
 0.631.252.512
-
-Régime général
 
 Dispositions particulières à l’agrément à un stade postérieur à la fabrication
 15. Lorsque l’agrément n’a pas été demandé au stade de la fabrication, le propriétaire, l’exploitant ou le représentant de l’un ou de l’autre pourront demander l’agrément à l’autorité compétente à laquelle il leur est possible de présenter le conteneur
@@ -3469,49 +3580,49 @@ jugera nécessaire et délivrera, après avoir constaté que ce conteneur ou ces
 d’agrément conforme au modèle No III reproduit à l’appendice 3 de la présente partie et valable uniquement pour le nombre de conteneurs agréés. Ce certificat, qui
 portera le numéro ou les numéros d’ordre du constructeur du conteneur ou des conteneurs auxquels il se rapporte, autorisera le demandeur à apposer sur chaque conteneur agréé la plaque d’agrément prévue au par. 5 de la présente partie.
 
-88
-
-Convention TIR 1975
-
-0.631.252.512
-
-89
-
-0.631.252.512
-
-90
-
-Régime général
-
-Convention TIR 1975
-
-0.631.252.512
-Appendice 2 de la deuxième partie
-
-Modèle No II 55
-
-55
-
-Ce modèle, publié au RO 1978 1281, n’est pas reproduit dans le présent recueil.
-
 91
 
 0.631.252.512
 
+92
+
 Régime général
 
-Appendice 3 de la deuxième partie
-Modèle No III 56
+Convention TIR 1975
 
-56
+0.631.252.512
 
-92
+93
+
+0.631.252.512
+
+Régime général
+
+Appendice 2 de la deuxième partie
+Modèle No II 62
+
+62
+
+94
 
 Ce modèle, publié au RO 1978 1281, n’est pas reproduit dans le présent recueil.
 
 Convention TIR 1975
 
 0.631.252.512
+Appendice 3 de la deuxième partie
+
+Modèle No III 63
+
+63
+
+Ce modèle, publié au RO 1978 1281, n’est pas reproduit dans le présent recueil.
+
+95
+
+0.631.252.512
+
+Régime général
 
 Troisième partie
 Notes explicatives
@@ -3535,18 +3646,19 @@ recouvert d’une seule bâche et satisfaisant aux conditions de transport sous
 scellement douanier, il ne sera pas exigé de certificat d’agrément distinct ou
 de plaque d’agrément distincte pour cet ensemble.
 
-93
-
-0.631.252.512
-
-94
-
-Régime général
+96
 
 Convention TIR 1975
 
 0.631.252.512
-Annexe 8 57
+
+97
+
+0.631.252.512
+
+Régime général
+
+Annexe 8 64
 
 Composition, fonctions et règlement intérieur du comité
 de gestion et de la Commission de contrôle TIR
@@ -3580,18 +3692,18 @@ Le Secrétaire général de l’Organisation des Nations Unies convoque le Comit
 les auspices de la Commission économique pour l’Europe tous les ans, ainsi que sur
 la demande des administrations compétentes d’au moins cinq Etats qui sont Parties
 contractantes.
-57
+64
 
-Mise à jour selon la modification approuvée par le CF le 14 mars 1994 (RO 1994 1161),
-la modification du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998 (RO 2003 664
-663; FF 1998 3293) et la modification approuvée par le DFF le 3 oct. 2008, en vigueur
-depuis le 1er janv. 2009 (RO 2009 2507).
+98
 
-95
+Mise à jour selon la mod. approuvée par le CF le 14 mars 1994 (RO 1994 1161), la mod.
+du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998 (RO 2003 664 663;
+FF 1998 3293) et la mod. approuvée par le DFF le 3 oct. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2009 2507).
+
+Convention TIR 1975
 
 0.631.252.512
-
-Régime général
 
 Art. 5
 Les propositions sont mises aux voix. Chaque Etat qui est Partie contractante représenté à la session dispose d’une voix. Les propositions autres que les amendements à
@@ -3621,14 +3733,14 @@ Art. 10
 La Commission de contrôle TIR:
 a)
 
-96
-
 supervise l’application de la Convention, y compris le fonctionnement du
 système de garantie, et exerce les fonctions qui lui sont confiées par le Comité de gestion;
 
-Convention TIR 1975
+99
 
 0.631.252.512
+
+Régime général
 
 b)
 
@@ -3684,11 +3796,11 @@ est fait référence dans l’art. 6 de la Convention. Ces organisations interna
 le droit de participer aux sessions de la Commission de contrôle TIR en qualité
 d’observateurs, à moins que le Président n’en décide autrement. Si nécessaire, toute
 autre organisation peut, à l’invitation du Président, participer en qualité d’observateur aux sessions de la Commission.
-97
+100
+
+Convention TIR 1975
 
 0.631.252.512
-
-Régime général
 
 Art. 12
 Le Secrétaire de la Convention TIR est un membre du secrétariat de la Commission
@@ -3703,112 +3815,129 @@ montant doit être approuvé par le Comité de gestion.
 (2) Les modalités du financement du fonctionnement de la Commission de contrôle
 TIR et du secrétariat TIR doivent être approuvées par le Comité de gestion.
 
-98
-
-Convention TIR 1975
-
-0.631.252.512
-Annexe 958
-
-Accès au régime TIR
-Première partie
-Habilitation des associations à délivrer des carnets TIR
-Conditions et prescriptions minimales
-(1) Pour être habilitée par les Parties contractantes à délivrer des carnets TIR et à se
-porter caution selon l’art. 6 de la Convention, une association devra satisfaire aux
-conditions et prescriptions minimales ci-après:
-
-58
-
-a)
-
-Preuve qu’elle opère officiellement en tant qu’organisation représentative
-des intérêts du secteur des transports depuis au moins un an.
-
-b)
-
-Preuve de la solidité de sa situation financière et de l’existence des moyens
-logistiques lui permettant de remplir les obligations qui lui incombent au titre de la Convention.
-
-c)
-
-Preuve que son personnel possède les connaissances pour appliquer la Convention comme il convient.
-
-d)
-
-Absence d’infractions graves ou répétées à rencontre de la législation douanière ou fiscale.
-
-e)
-
-Etablissement d’un accord écrit ou de tout autre instrument juridique entre
-elle et les autorités compétentes de la Partie contractante sur le territoire de
-laquelle elle est établie. Une copie certifiée conforme de l’accord écrit ou de
-tout autre instrument juridique avec, le cas échéant, une traduction certifiée
-exacte, en anglais, français ou russe, sera déposée auprès de la Commission
-de contrôle TIR. Toute modification de cet accord écrit ou de tout autre instrument juridique sera immédiatement portée à l’attention de la Commission
-de contrôle TIR.
-
-f)
-
-Un engagement, dans l’accord écrit ou tout autre instrument juridique visé à
-l’alinéa e ci-dessus, que l’association:
-i) respectera les obligations stipulées à l’art. 8 de la Convention;
-ii) acceptera le montant maximum par carnet TIR, déterminé par la Partie
-contractante, que l’on peut exiger d’elle conformément au par. 3 de
-l’art. 8 de la Convention;
-iii) vérifiera continûment et, en particulier, avant de demander que des personnes soient habilitées à accéder au régime TIR, le respect par ces personnes des conditions et prescriptions minimales stipulées dans la
-deuxième partie de la présente annexe;
-iv) accordera sa garantie à toutes les responsabilités encourues, dans le
-pays sur le territoire duquel elle est établie, à l’occasion des opérations
-effectuées sous couvert des carnets TIR qu’elle a elle-même délivrés ou
-Introduite par la modification du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998,
-(RO 2003 664; FF 1998 3293). Mise à jour selon la modification approuvée par le CF le
-21 déc. 2005, en vigueur depuis le 1er avril 2006 (RO 2006 1157).
-
-99
+101
 
 0.631.252.512
 
 Régime général
 
-qui l’auront été par des associations étrangères affiliées à l’organisation
-internationale à laquelle elle est elle-même affiliée;
-v) couvrira ses responsabilités à la satisfaction des autorités compétentes
-des Parties contractantes sur le territoire desquelles elle est établie
-auprès d’une compagnie d’assurance, d’un groupe d’assureurs ou d’une
-institution financière. Le(s) contrat(s) d’assurance ou de garantie financière couvrira (couvriront) la totalité de ses responsabilités en rapport
-avec les opérations effectuées sous couvert des carnets TIR qu’elle a elle-même délivrés ou qui l’auront été par des associations étrangères affiliées à la même organisation internationale que celle à laquelle elle est
-elle-même affiliée.
-Les délais de notification de l’annulation des contrats d’assurance ou de
-garantie financière ne seront pas inférieurs à ceux de la notification
-d’annulation de l’accord écrit ou de tout autre instrument juridique visé
-à l’alinéa e). Une copie certifiée conforme du (des) contrat(s) d’assurance ou de garantie financière ainsi que de tous les avenants ultérieurs
-à ces documents sera déposée auprès de la Commission de contrôle TIR
-ainsi qu’une traduction certifiée exacte, le cas échéant, en anglais, français ou russe.
-vi) permettra aux autorités compétentes de vérifier tous les dossiers et les
-comptes tenus quant à l’administration du régime TIR;
-vii) acceptera une procédure pour le règlement efficient des différends liés à
-l’utilisation indue ou frauduleuse des carnets TIR;
-viii) acceptera que tout manquement grave ou répété aux présentes conditions et prescriptions minimales entraîne la révocation de l’habilitation
-à émettre des carnets TIR;
-ix) respectera strictement les décisions des autorités compétentes de la Partie contractante sur le territoire de laquelle elle est établie en ce qui concerne l’exclusion de personnes conformément à l’art. 38 de la Convention et à la deuxième partie de la présente annexe;
-x) acceptera d’appliquer scrupuleusement toutes les décisions adoptées par
-le Comité de gestion et la Commission de contrôle TIR, dans la mesure
-où les autorités compétentes des Parties contractantes sur le territoire
-desquelles elle est établie les auront acceptées.
-(2) Les Parties contractantes sur le territoire desquelles l’association est établie
-révoqueront l’habilitation à émettre des carnets TIR en cas de manquement grave ou
-répété aux présentes conditions et prescriptions minimales.
-(3) L’habilitation d’une association dans lés conditions énoncées ci-dessus ne préjugera pas les responsabilités et engagements incombant à cette association en vertu de
-la Convention.
-(4) Les conditions et prescriptions minimales stipulées plus haut ne préjugent pas
-les conditions et prescriptions supplémentaires que les Parties contractantes souhaiteraient éventuellement prescrire.
+Annexe 965
 
-100
+Accès au régime TIR
+Première partie
+Habilitation des associations à délivrer des carnets TIR
+et à se porter caution
+Conditions et prescriptions
+(1) Pour être habilitée par les Parties contractantes à délivrer des carnets TIR et à se
+porter caution selon l’art. 6 de la Convention, une association devra satisfaire aux
+conditions et prescriptions ci-après:
+a)
+
+Preuve qu’elle opère officiellement en tant qu’organisation établie sur le territoire de la Partie contractante où l’habilitation a été délivrée depuis au
+moins un an.
+
+b)
+
+Preuve de la solidité de sa situation financière et de l’existence des moyens
+logistiques lui permettant de remplir les obligations qui lui incombent au
+titre de la Convention.
+
+c)
+
+Absence d’infractions graves ou répétées à l’encontre de la législation douanière ou fiscale.
+
+d)
+
+Établissement d’un accord écrit ou de tout autre instrument juridique entre
+elle et les autorités compétentes de la Partie contractante sur le territoire de
+laquelle elle est établie, y compris l’acceptation par l’association de ses
+devoirs tels qu’ils sont définis au par. 3.
+
+(2) Une copie certifiée conforme de l’accord écrit ou de l’un quelconque des instruments juridiques mentionnés à l’al. d) du par. 1, accompagnée, si nécessaire,
+d’une traduction certifiée exacte, en anglais, français ou russe, sera déposée auprès
+de la Commission de contrôle TIR. Toute modification sera immédiatement portée à
+l’attention de la Commission de contrôle TIR.
+(3) Les devoirs de l’association sont les suivants:
+i)
+
+respecter les obligations stipulées à l’art. 8 de la Convention;
+
+ii)
+
+accepter le montant maximum par carnet TIR, déterminé par les Parties
+contractantes, que l’on peut exiger d’elle conformément au par. 3 de l’art. 8
+de la Convention;
+
+iii) vérifier continûment et, en particulier, avant de demander que des personnes
+soient habilitées à accéder au régime TIR, le respect par ces personnes des
+conditions et prescriptions minimales stipulées dans la deuxième partie de la
+présente annexe;
+
+65
+
+102
+
+Introduite par la mod. du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998,
+(RO 2003 664; FF 1998 3293). Mise à jour selon la mod. en vigueur pour la Suisse depuis
+le 1er janv. 2012 (RO 2012 6925).
 
 Convention TIR 1975
 
 0.631.252.512
+
+iv) accorder ses garanties à toutes les responsabilités encourues, dans le pays sur
+le territoire duquel elle est établie, à l’occasion des opérations effectuées
+sous couvert des carnets TIR qu’elle a elle-même délivrés ou qui l’ont été
+par des associations étrangères affiliées à l’organisation internationale à
+laquelle elle est elle-même affiliée;
+v)
+
+couvrir ses responsabilités à la satisfaction des autorités compétentes de la
+Partie contractante sur le territoire de laquelle elle est établie auprès d’une
+compagnie d’assurances, d’un groupe d’assureurs ou d’une institution financière. Le ou les contrats d’assurance ou de garantie financière doivent couvrir la totalité de ses responsabilités en rapport avec les opérations effectuées
+sous le couvert de carnets TIR qu’elle a elle-même délivrés ou qui l’ont été
+par des associations étrangères affiliées à l’organisation internationale à
+laquelle elle est elle-même affiliée;
+Les délais de notification de l’annulation des contrats d’assurance ou de
+garantie financière ne seront pas inférieurs à ceux de la notification d’annulation de l’accord écrit ou de tout autre instrument juridique visé à l’al. d) du
+par. (1). Une copie certifiée conforme du ou des contrats d’assurance ou de
+garantie financière ainsi que de tous les avenants ultérieurs à ces documents
+sera déposée auprès de la Commission de contrôle TIR, ainsi qu’une traduction certifiée exacte, le cas échéant, en anglais, français ou russe.
+
+vi) communiquer à la Commission de contrôle TIR, le 1er mars de chaque
+année, le prix de chacun des types de carnets TIR qu’elle délivre;
+vii) permettre aux autorités compétentes de vérifier tous les dossiers et les comptes tenus quant à l’administration du régime TIR;
+viii) accepter une procédure pour le règlement efficace des différends liés à
+l’utilisation indue ou frauduleuse des carnets TIR, chaque fois que possible
+sans recourir aux tribunaux;
+ix) respecter strictement les décisions des autorités compétentes de la Partie
+contractante sur le territoire de laquelle elle est établie en ce qui concerne la
+révocation ou le retrait de l’habilitation conformément à l’art. 6 de la
+Convention et à la deuxième partie de la présente annexe, ou l’exclusion de
+personnes conformément à l’art. 38 de la Convention;
+x)
+
+accepter d’appliquer scrupuleusement toutes les décisions adoptées par le
+Comité de gestion et la Commission de contrôle TIR, dans la mesure où les
+autorités compétentes de la Partie contractante sur le territoire de laquelle
+elle est établie les auront acceptées.
+
+(4) Lorsqu’une association garante est priée, conformément à la procédures prévue
+à l’art. 11, de verser les sommes visées aux par. 1 et 2 de l’art. 8, elle doit, conformément aux accords écrits visés à la note explicative 0.6.2bis-1 au par. 2bis de l’art. 6,
+informer l’organisation internationale de la réception de la demande.
+
+103
+
+0.631.252.512
+
+Régime général
+
+(5) La Partie contractante sur le territoire de laquelle l’association est établie révoquera l’habilitation à émettre des carnets TIR et à se porter caution en cas de manquement aux présentes conditions et prescriptions. Dans le cas où une Partie contractante décidera de révoquer l’habilitation, la décision deviendra effective au plus tôt
+trois (3) mois après la date de la révocation.
+(6) L’habilitation d’une association dans les conditions énoncées ci dessus ne préjugera pas les responsabilités et engagements incombant à cette association en vertu de
+la Convention.
+(7) Les conditions et prescriptions stipulées plus haut ne préjugent pas les conditions et prescriptions supplémentaires que les Parties contractantes souhaiteraient
+éventuellement prescrire.
 
 Deuxième partie
 Habilitation des personnes physiques et morales à utiliser
@@ -3845,6 +3974,13 @@ iii) dans la mesure où la législation nationale le permet, autorisera les asso
 (2) Les autorités compétentes des Parties contractantes et les associations ellesmêmes peuvent introduire des conditions et des prescriptions supplémentaires et
 plus restrictives pour l’accès au régime TIR, à moins que les autorités compétentes
 n’en décident autrement.
+
+104
+
+0.631.252.512
+
+Convention TIR 1975
+
 Procédure
 (3) Les Parties contractantes décideront, conformément à la législation nationale,
 des procédures à suivre pour accéder au régime TIR sur la base des conditions et
@@ -3859,12 +3995,6 @@ autorités compétentes en communiquent une copie à la Commission de contrôle
 TIR.
 (6) L’autorisation d’accéder au régime TIR ne constitue pas en soi un droit
 d’obtenir des carnets TIR auprès des associations.
-101
-
-0.631.252.512
-
-Régime général
-
 (7) L’habilitation d’une personne à utiliser les carnets TIR conformément aux conditions et prescriptions minimales énoncées ci-dessus ne préjuge pas des responsabilités et engagements de cette personne en vertu de la Convention.
 
 Formule type d’habilitation (FTH)
@@ -3921,6 +4051,13 @@ le cas échéant
 Pour toute personne faisant l’objet d’une demande d’habilitation transmise par
 l’association agréée, les informations ci-après, au minimum, devront être fournies
 aux autorités compétentes:
+
+105
+
+0.631.252.512
+
+Régime général
+
 –
 
 Numéro d’identification individuel et unique attribué à la personne par
@@ -3948,12 +4085,12 @@ ou autre (si disponible).
 (Le cas échéant) Retrait d’habilitation précédent, y compris la date, la durée
 et la nature de ce retrait.
 
-102
+106
 
 Convention TIR 1975
 
 0.631.252.512
-Annexe 1059
+Annexe 1066
 
 Informations que les Parties contractantes doivent fournir
 aux associations agréées (conformément à l’art. 42b)
@@ -3972,7 +4109,7 @@ administrations douanières. Pour permettre aux associations de s’acquitter pl
 système de contrôle conformément à la procédure qui suit:
 1)
 
-59
+66
 
 Les autorités douanières transmettent à une organisation internationale ou
 aux associations garantes nationales, si possible par le biais de bureaux centraux ou régionaux, par le moyen de communication disponible le plus
@@ -3991,10 +4128,10 @@ douane de destination sans préjudice des art. 8 et 11 de la Convention;
 g) Autres renseignements ou documents (facultatif);
 h) Numéro de la page.
 
-Introduite par la modification approuvée par le CF le 3 mai 2006 et en vigueur depuis le
+Introduite par la mod. approuvée par le CF le 3 mai 2006, en vigueur depuis le
 12 août 2006 (RO 2007 1187).
 
-103
+107
 
 0.631.252.512
 2)
@@ -4021,7 +4158,7 @@ Une organisation internationale donne aux autorités douanières l’accès à l
 base de données des carnets TIR terminés ainsi qu’à celle des carnets TIR
 invalidés.
 
-104
+108
 
 0.631.252.512
 
@@ -4120,7 +4257,7 @@ de colis
 
 Autres:
 
-105
+109
 
 0.631.252.512
 
@@ -4206,7 +4343,7 @@ signature
 Date:
 *
 
-106
+110
 
 Veuillez noter que ces données se réfèrent au bureau de douane de destination où
 l’opération TIR s’est terminée.»
@@ -4215,7 +4352,7 @@ l’opération TIR s’est terminée.»
 
 Convention TIR 1975
 
-Champ d’application le 10 janvier 200760
+Champ d’application le 10 janvier 200767
 Etats parties
 
 Ratification
@@ -4242,8 +4379,6 @@ Bulgarie
 Canada
 Chili
 Chypre
-Communauté européenne
-(CE/UE/CEE)**
 Corée (Sud)
 Croatie
 Danemark* **
@@ -4265,6 +4400,8 @@ Jordanie
 Kazakhstan
 Kirghizistan
 Koweït
+Lettonie
+Liban
 
 23 septembre 1982 A
 4 janvier
@@ -4289,6 +4426,42 @@ Koweït
 1982 A
 7 août
 1981 A
+29 janvier
+1982 A
+3 août
+1992 S
+20 décembre 1982
+20 décembre 1982
+11 août
+1982 A
+21 septembre 1992 A
+18 septembre 1981 A
+27 février
+1978
+30 décembre 1976 Si
+24 mars
+1994 A
+15 mai
+1980
+9 mars
+1978
+11 octobre
+1989 A
+16 août
+1984 A
+20 décembre 1982
+14 février
+1984 A
+20 décembre 1982
+24 décembre 1985 A
+17 juillet
+1995 A
+2 avril
+1998 A
+23 novembre 1983 A
+19 avril
+1993 A
+25 novembre 1997 A
 
 23 mars
 4 juillet
@@ -4304,46 +4477,6 @@ Koweït
 21 avril
 6 avril
 7 février
-
-1983
-1985
-1989
-1983
-1994
-1978
-1996
-1993
-1983
-1992
-1978
-1981
-1983
-1982
-
-20 décembre
-29 janvier
-3 août
-20 décembre
-20 décembre
-11 août
-21 septembre
-18 septembre
-27 février
-30 décembre
-24 mars
-15 mai
-9 mars
-11 octobre
-16 août
-20 décembre
-14 février
-20 décembre
-24 décembre
-17 juillet
-2 avril
-23 novembre
-
-20 juin
 29 juillet
 8 octobre
 20 juin
@@ -4365,8 +4498,25 @@ Koweït
 17 janvier
 2 octobre
 23 mai
+19 octobre
+25 mai
+
+67
 
 1983
+1985
+1989
+1983
+1994
+1978
+1996
+1993
+1983
+1992
+1978
+1981
+1983
+1982
 1982
 1991
 1983
@@ -4388,36 +4538,13 @@ Koweït
 1996
 1998
 1984
-
-60
-
-1982
-1982 A
-1992 S
-1982
-1982
-1982 A
-1992 A
-1981 A
-1978
-1976 Si
-1994 A
-1980
-1978
-1989 A
-1984 A
-1982
-1984 A
-1982
-1985 A
-1995 A
-1998 A
-1983 A
+1993
+1998
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv/index_t.html.)
+(www.dfae.admin.ch/traites).
 
-107
+111
 
 0.631.252.512
 
@@ -4433,10 +4560,6 @@ Signature sans
 réserve de ratification
 (Si)
 
-Entrée en vigueur
-
-Lettonie
-Liban
 Libéria
 Lituanie
 Luxembourg*
@@ -4471,10 +4594,10 @@ Tadjikistan
 Tunisie
 Turkménistan
 Turquie
+Union européenne
+(CE/UE/CEE)**
 Ukraine
 
-19 avril
-25 novembre
 16 septembre
 26 février
 20 décembre
@@ -4509,50 +4632,7 @@ Ukraine
 13 octobre
 18 septembre
 12 novembre
-11 octobre
 
-19 octobre
-25 mai
-16 mars
-26 août
-20 juin
-17 septembre
-20 mars
-30 septembre
-26 novembre
-1er avril
-3 juin
-11 juillet
-28 mars
-20 juin
-20 juin
-1er janvier
-23 juin
-13 août
-1er janvier
-14 août
-8 avril
-8 avril
-8 avril
-8 avril
-8 avril
-8 décembre
-27 avril
-1er janvier
-25 juin
-20 mars
-3 août
-11 juillet
-11 mars
-13 avril
-18 mars
-12 mai
-12 septembre
-
-108
-
-1993 A
-1997 A
 2005 A
 1993 A
 1982
@@ -4587,10 +4667,56 @@ Ukraine
 1977
 1996 A
 1984 A
+
+16 mars
+26 août
+20 juin
+17 septembre
+20 mars
+30 septembre
+26 novembre
+1er avril
+3 juin
+11 juillet
+28 mars
+20 juin
+20 juin
+1er janvier
+23 juin
+13 août
+1er janvier
+14 août
+8 avril
+8 avril
+8 avril
+8 avril
+8 avril
+8 décembre
+27 avril
+1er janvier
+25 juin
+20 mars
+3 août
+11 juillet
+11 mars
+13 avril
+18 mars
+12 mai
+
+20 décembre
+11 octobre
+
+1982
 1994 S
 
-1993
-1998
+20 juin
+1983
+12 septembre 1991
+
+112
+
+Entrée en vigueur
+
 2006
 1993
 1983
@@ -4625,7 +4751,6 @@ Ukraine
 1978
 1997
 1985
-1991
 
 0.631.252.512
 
@@ -4663,10 +4788,10 @@ et en anglais pourront être consultés à l’adresse du site Internet des Nati
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 
-109
+113
 
 0.631.252.512
 
-110
+114
 
 Régime général
