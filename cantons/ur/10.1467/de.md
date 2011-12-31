@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.1467"
 title: "REGLEMENT über die Absenzen und Beurlaubungen für Schülerinnen und Schüler"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/86552/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/86553/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17599"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 10.1467
 REGLEMENT
 über die Absenzen und Beurlaubungen für Schülerinnen und Schüler
-(vom 28. Juni 2000 1 ; Stand am 1. August 2008)
+(vom 28. Juni 2000 1 ; Stand am 1. Januar 2012)
 
 Der Erziehungsrat des Kantons Uri,
 gestützt auf Artikel 24 Absatz 4 und 25 Absatz 5 der Schulverordnung 2 ,
@@ -45,7 +45,8 @@ und begründen sie.
 2 Die Meldung kann mündlich oder schriftlich erfolgen.
 3 Bei Absenzen von mehr als fünf Schultagen legen die Eltern der zuständi-
 
-gen Lehrperson bei Krankheit oder Unfall ein Arztzeugnis und in den übrigen Fällen eine schriftliche Begründung vor. Die Lehrperson leitet diese Unterlagen auf Ersuchen des Schulrates an diesen weiter.
+gen Lehrperson bei Krankheit oder Unfall ein Arztzeugnis und in den übrigen Fällen eine schriftliche Begründung vor. Die Lehrperson leitet diese
+Unterlagen auf Ersuchen des Schulrates an diesen weiter.
 4 Absenzen, die nicht innerhalb von drei Tagen seit der Absenz begründet
 werden, gelten als unentschuldigt. Vorbehalten bleiben triftige Gründe für
 die Unterlassung.
@@ -141,6 +142,21 @@ dem Klassenunterricht, sind die Schülerinnen und Schüler vom Klassenunterricht
 3 Die Befreiung umfasst höchstens einen halben Tag pro Woche.
 4 Der Unterrichtsbesuch und allfällige Noten sind im Zeugnis einzutragen.
 Die Abwesenheit hingegen nicht.
+Artikel 8a 5
+
+c) Dispensation vom Französischunterricht
+
+1 Schülerinnen und Schüler können vom Französischunterricht dispensiert
+
+werden:
+a) wenn sie angepasste Lernziele in Deutsch oder Englisch aufweisen;
+b) wenn sie im Durchschnitt der Fächer Deutsch und Englisch eine ungenügende Note aufweisen und eine Gesamtbeurteilung der Schülerin
+oder des Schülers den Unterricht in Französisch nicht als sinnvoll erscheinen lässt.
+2 Die Dispensation für Schülerinnen und Schüler gemäss Buchstabe a kann
+im Rahmen des Übertritts von der 6. Klasse in die Oberstufe erfolgen.
+3 Im Übrigen erfolgen die Dispensationen frühestens nach einem Semester
+Schulbesuch in der Oberstufe. Die Dispensation wird durch die Klassenlehrperson mit Zustimmung der Schulleitung und der Eltern vorgenommen.
+4 Für dispensierte Schülerinnen und Schüler sind Ersatzangebote bereitzustellen.
 Artikel 9
 
 Weitere Fälle
@@ -148,6 +164,18 @@ Weitere Fälle
 1 Die Beurlaubung wird bewilligt:
 
 a) bei voraussehbaren, dringenden persönlichen und familiären Angelegenheiten;
+___________
+4
+
+Fassung gemäss ERB vom 13. Februar 2008, in Kraft gesetzt auf den 1. August 2008
+(AB vom 23. Mai 2008).
+5
+Eingefügt durch ERB vom 7. Dezember 2011, in Kraft gesetzt auf den 1. Januar 2012
+(AB vom 6. Januar 2012).
+
+3
+
+10.1467
 b) bei Erkrankung eines Elternteils, wenn die Mithilfe zu Hause unentbehrlich ist;
 c) bei ansteckenden Krankheiten von Personen, die im gleichen Haushalt
 wohnen.
@@ -167,19 +195,9 @@ Beurlaubungsgesuch ein und begründen es.
 2 Die zuständige Lehrperson beziehungsweise der Schulrat teilt den Eltern
 
 den Entscheid schriftlich mit.
-
-___________
-4
-
-Fassung gemäss ERB vom 13. Februar 2008, in Kraft gesetzt auf den 1. August 2008
-(AB vom 23. Mai 2008).
-
-3
-
-10.1467
 3 Jede Lehrperson führt Kontrolle über die erteilten Beurlaubungen und trägt
 
-sie als entschuldigte Abwesenheit ins Zeugnis ein. 5
+sie als entschuldigte Abwesenheit ins Zeugnis ein. 6
 
 4. Kapitel:
 
@@ -205,7 +223,19 @@ oder zusammenhängend bezogen werden. Die Übertragung nicht bezogener Schulhalb
 Schulrat kann weitere Einschränkungen der Selbstdispensation beschliessen.
 4 Die zuständige Lehrperson führt Kontrolle über die in Selbstdispensation
 bezogenen Schulhalbtage und trägt sie als entschuldigte Abwesenheit ins
-Zeugnis ein. 6
+Zeugnis ein. 7
+___________
+6
+
+Fassung gemäss ERB vom 13. Februar 2008, in Kraft gesetzt auf den 1. August 2008
+(AB vom 23. Mai 2008).
+7
+Fassung gemäss ERB vom 13. Februar 2008, in Kraft gesetzt auf den 1. August 2008
+(AB vom 23. Mai 2008).
+
+4
+
+10.1467
 5. Kapitel:
 
 RECHTSSCHUTZ
@@ -214,7 +244,7 @@ Artikel 13
 
 Rechtsschutz
 
-Der Rechtsschutz richtet sich nach dem Schulgesetz 7 .
+Der Rechtsschutz richtet sich nach dem Schulgesetz 8 .
 6. Kapitel:
 
 SCHLUSSBESTIMMUNGEN
@@ -226,20 +256,6 @@ Aufhebung bisherigen Rechts
 Folgende Erlasse des Erziehungsrates werden aufgehoben:
 a) Richtlinien vom 29. September 1983 für die Erteilung von Dispensen für
 die Mithilfe in Landwirtschaftsbetrieben;
-___________
-5
-
-Fassung gemäss ERB vom 13. Februar 2008, in Kraft gesetzt auf den 1. August 2008
-(AB vom 23. Mai 2008).
-6
-Fassung gemäss ERB vom 13. Februar 2008, in Kraft gesetzt auf den 1. August 2008
-(AB vom 23. Mai 2008).
-7
-RB 10.1111
-
-4
-
-10.1467
 b) Richtlinien vom 14. November 1980 zur Schuldispensation von Schülern
 in Sportkadern.
 Artikel 15
@@ -247,7 +263,7 @@ Artikel 15
 
 Änderung bisherigen Rechts
 
-8
+9
 
 Artikel 16
 
@@ -261,7 +277,9 @@ Der Sekretär: Dr. Peter Horat
 
 ___________
 8
+9
 
+RB 10.1111
 Die Änderungen wurden in den entsprechenden Erlass eingefügt.
 
 5
