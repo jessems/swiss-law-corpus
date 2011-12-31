@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 07.01"
 title: "Règlement sur les agents de la police municipale"
 lang: "fr"
-version: "2011-10-20"
-source: "https://www.lexfind.ch/tolv/179602/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/179603/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31839"
 format: "pdf"
 ---
@@ -73,34 +73,33 @@ conformément aux indications de ces dernières.
 Chapitre IV Compétence matérielle
 Art. 8 Droit cantonal
 Les agents de la police municipale sont habilités à faire appliquer les dispositions suivantes de droit cantonal :
-a) loi générale sur les contributions publiques, du 9 novembre 1887, articles 392, 394 à 396;
-b) loi pénale genevoise, du 17 novembre 2006, articles 11A et 11B; (3)
-c) règlement concernant la tranquillité publique, du 8 août 1956;
-d) règlement sur la propreté, la salubrité et la sécurité publiques, du 17 juin 1955;
-e) loi sur les procédés de réclame, du 9 juin 2000, et son règlement d'application;
-f) règlement sur les bains publics, du 12 avril 1929;
-g) loi d'application de la législation fédérale sur la circulation routière, du 18 décembre 1987, et son règlement d'exécution;
-h) règlement relatif à la restriction temporaire de la circulation motorisée en cas de pollution de l'air, du 9 février 1989;
-i) règlement sur la fourrière des véhicules, du 29 septembre 1986;
-j) loi sur la restauration, le débit de boissons et l'hébergement, du 17 décembre 1987, et son règlement d'application;
-k) loi sur la vente à l'emporter des boissons alcooliques, du 22 janvier 2004;
-l) loi sur les spectacles et les divertissements, du 4 décembre 1992, et son règlement d'application;
-m) loi sur l'interdiction de fumer dans les lieux publics, du 22 janvier 2009, et son règlement d'application;
-n) règlement sur la protection contre le bruit et les vibrations, du 12 février 2003;
-o) loi sur la gestion des déchets, du 20 mai 1999, et son règlement d'application;
-p) loi sur l'énergie, du 18 septembre 1986;
-q) règlement sur la police rurale, du 20 décembre 1955;
-r) règlement d'application de la loi fédérale sur les épizooties, du 30 mai 1969;
-s) loi sur les chiens, du 18 mars 2011, et son règlement d'application, du 27 juillet 2011, et règlement de la fourrière cantonale, du 2 mai 1990. (2)
+a) loi pénale genevoise, du 17 novembre 2006, articles 11A et 11B; (4)
+b) règlement concernant la tranquillité publique, du 8 août 1956; (4)
+c) règlement sur la propreté, la salubrité et la sécurité publiques, du 17 juin 1955; (4)
+d) loi sur les procédés de réclame, du 9 juin 2000, et son règlement d'application; (4)
+e) règlement sur les bains publics, du 12 avril 1929; (4)
+f) loi d'application de la législation fédérale sur la circulation routière, du 18 décembre 1987, et son règlement d'exécution; (4)
+g) règlement relatif à la restriction temporaire de la circulation motorisée en cas de pollution de l'air, du 9 février 1989; (4)
+h) règlement sur la fourrière des véhicules, du 29 septembre 1986; (4)
+i) loi sur la restauration, le débit de boissons et l'hébergement, du 17 décembre 1987, et son règlement d'application; (4)
+j) loi sur la vente à l'emporter des boissons alcooliques, du 22 janvier 2004; (4)
+k) loi sur les spectacles et les divertissements, du 4 décembre 1992, et son règlement d'application; (4)
+l) loi sur l'interdiction de fumer dans les lieux publics, du 22 janvier 2009, et son règlement d'application; (4)
+m) règlement sur la protection contre le bruit et les vibrations, du 12 février 2003; (4)
+n) loi sur la gestion des déchets, du 20 mai 1999, et son règlement d'application; (4)
+o) loi sur l'énergie, du 18 septembre 1986; (4)
+p) règlement sur la police rurale, du 20 décembre 1955; (4)
+q) règlement d'application de la loi fédérale sur les épizooties, du 30 mai 1969; (4)
+r) loi sur les chiens, du 18 mars 2011, et son règlement d'application, du 27 juillet 2011, et règlement de la fourrière cantonale, du 2 mai 1990. (4)
 Art. 9 Droit fédéral sur la circulation routière
 1 Les agents de la police municipale sont habilités à infliger les amendes d'ordre figurant dans l'annexe 1 de l'ordonnance sur les amendes d'ordre, du 4 mars 1996, à l'exception de
 celles prévues aux chiffres 100, numéros 4 et 6, 101 à 106, 226, 227, 233, 300, 303, 304, numéros 19 et 24, 327, 328, 400, numéros 2 à 5, et 904 de ladite annexe.
 2 Si la durée de l'infraction dépasse celle mentionnée dans l'ordonnance précitée, les agents de la police municipale sont habilités à la dénoncer en application du droit fédéral (loi
+
 fédérale sur la circulation routière, du 19 décembre 1958, ordonnance sur les règles de la circulation routière, du 13 novembre 1962, ordonnance sur la signalisation routière, du
 5 septembre 1979).
 3 Les agents de la police municipale sont habilités à faire appliquer les articles 18 (arrêt) et 19 (parcage en général) de l'ordonnance sur les règles de la circulation routière, du 13
 novembre 1962.
-
 Art. 10 Enlèvement de véhicules
 Les agents de la police municipale peuvent procéder aux enlèvements de véhicules en application des procédures du corps de police.
 Art. 11 Circulation
@@ -164,12 +163,15 @@ Entrée en vigueur
 10.03.2010
 27.07.2011
 12.10.2011
+30.05.2012
 
 01.06.2010
 30.08.2011
 20.10.2011
+01.01.2012
 
 Modifications :
 1. n.t. : 14/1; a. : 14/3
 2. n.t. : 8/s
 3. n.t. : 8/b
+4. a. : 8/a (d. : 8/b-s >> 8/a-r)
