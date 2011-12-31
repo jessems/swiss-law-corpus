@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "115.11"
 title: "Verordnung zum Gesetz über die wirkungsorientierte Verwaltungsführung"
 lang: "de"
-version: "2009-05-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/115.11/versions/3757/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/115.11/versions/3896/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14983"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Gesetz über die wirkungsorientierte Verwaltungsführung
 
 (WoV-VO)
 
-Vom 06.07.2004 (Stand 01.05.2009)
+Vom 06.07.2004 (Stand 01.01.2012)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -31,9 +31,9 @@ beschliesst:
 
 ###### § 2\* Geltung für die Gerichtsverwaltung, die Parlamentsdienste, die Finanzkontrolle und den Beauftragten oder die Beauftragte für Information und Datenschutz
 
-<sup>1</sup> Die Verordnung gilt sinngemäss für die Gerichtsverwaltung, die Parlamentsdienste, die Finanzkontrolle und den Beauftragten oder die Beauftragte für Information und Datenschutz.
+<sup>1</sup> Die Verordnung gilt sinngemäss für die Gerichtsverwaltung, die Parlamentsdienste, die Finanzkontrolle, den Beauftragten oder die Beauftragte für Information und Datenschutz und die BVG- und Stiftungsaufsicht.\*
 
-<sup>2</sup> Die Gerichtsverwaltungskommission, die Ratsleitung, die Finanzkontrolle und der Beauftragte oder die Beauftragte für Information und Datenschutz bestimmen über die Aufgaben, die in dieser Verordnung dem Departement und dem Regierungsrat zugeordnet sind.
+<sup>2</sup> Die Gerichtsverwaltungskommission, die Ratsleitung, die Finanzkontrolle, der Beauftragte oder die Beauftragte für Information und Datenschutz und die Aufsichtskommission der BVG- und Stiftungsaufsicht bestimmen über die Aufgaben, die in dieser Verordnung dem Departement und dem Regierungsrat zugeordnet sind.\*
 
 # 2. Wirkungsorientierte Führung
 
@@ -177,7 +177,7 @@ beschliesst:
 - b) die geforderte Qualität erreicht wird;
 - c) der Rechtsschutz gewährleistet ist.
 
-<sup>2</sup> Der Regierungsrat entscheidet über die Vergabe von Teilleistungen an Dritte, welche den Betrag von 50‘000 Franken übersteigen.
+<sup>2</sup> Der Regierungsrat entscheidet über die Vergabe von Teilleistungen an Dritte, welche den Betrag von 100‘000 Franken übersteigen.\*
 
 ###### § 22 Selbständige Leistung (§ 32 WoVG)
 
@@ -215,7 +215,7 @@ beschliesst:
 
 ###### § 28 Rechnungsarten (§ 35 WoVG)
 
-<sup>1</sup> Die finanzwirtschaftliche Rechnung setzt sich zusammen aus der Erfolgsrechnung, der Investitionsrechnung und der Bilanz.
+<sup>1</sup> Die finanzwirtschaftliche Rechnung setzt sich zusammen aus der Erfolgsrechnung, der Investitionsrechnung, der Bilanz, der Geldflussrechnung und dem Anhang.\*
 
 <sup>2</sup> Die betriebswirtschaftliche Rechnung basiert auf der Erfolgs- und der Investitionsrechnung. Die Erfolgsrechnung wird ergänzt mit den internen Verrechnungen sowie den Abgrenzungskosten.
 
@@ -232,22 +232,9 @@ beschliesst:
 
 <sup>1</sup> Verlustvorträge nach § 43 Absatz 3 WoVG sind durch zukünftige Ertragsüberschüsse der Spezialfinanzierungen in der Regel innert 3 Jahren nach der erstmaligen Bilanzierung abzutragen.
 
-###### § 31 Anhang (§ 45 WoVG)
+<sup>2</sup> Der Saldo von Aktiven und Passiven der Bilanz ergibt das Eigenkapital oder den Verlustvortrag der Spezialfinanzierung.\*
 
-<sup>1</sup> Der Anhang der Jahresrechnung enthält insbesondere
-
-- a) einen Hinweis auf das zugrunde liegende Regelwerk und die Abweichungen davon;
-- b) eine Beschreibung des Rechnungskreises der Jahresrechnung;
-- c) die Bürgschaften, Eventualverpflichtungen und –guthaben sowie Pfandbestellungen zugunsten Dritter;
-- d) die nichtbilanzierten Leasingverpflichtungen;
-- e) die Verbindlichkeiten gegenüber Vorsorgeeinrichtungen;
-- f) die Beteiligungen und Darlehen des Finanz- und Verwaltungsvermögens;
-- g) die mittel- und langfristigen Schulden;
-- h) die Rückstellungen und Reserven;
-- i) die zugesicherten, noch nicht ausbezahlten Staatsbeiträge nach Aufgabenbereichen;
-- j) die Mietverträge mit einer Laufzeit von 20 und mehr Jahren;
-- k) die Finanzinstrumente;
-- l) ergänzende Informationen zu Positionen der Jahresrechnung sowie zusätzliche Angaben, die für die Beurteilung der Vermögens-, Finanz- und Ertragslage von Bedeutung sind.
+###### § 31\* …
 
 ###### § 32\* Beteiligungsstrategie und Public Corporate Governance
 
@@ -257,7 +244,7 @@ beschliesst:
 
 ###### § 33 Bewertungsgrundsätze (§ 46 WoVG)
 
-<sup>1</sup> Wird Finanzvermögen ins Verwaltungsvermögen übertragen, ist diesem neben dem Beschaffungs- oder Herstellungswert eine angemessene Verzinsung zu belasten. Der Übertragungswert darf den Verkehrswert nicht übersteigen.
+<sup>1</sup> …\*
 
 <sup>2</sup> Die Verluste oder die Veräusserungsgewinne aus den vorsorglich erworbenen Liegenschaften aus Mitteln einer Spezialfinanzierung sind dieser zu belasten oder gutzuschreiben.
 
@@ -265,7 +252,7 @@ beschliesst:
 
 <sup>4</sup> Vermögenswerte sind an Dritte zum Verkehrswert zu veräussern, soweit keine öffentlichen Interessen eine Vergünstigung rechtfertigen.
 
-<sup>5</sup> Der Regierungsrat beschliesst einheitliche Kriterien zur Bewertung des Finanzvermögens. Er bestimmt gestützt darauf alle vier Jahre den Verkehrswert des Finanzvermögens.
+<sup>5</sup> …\*
 
 ###### § 34 Besondere Rechnungsmodelle (§ 49 WoVG)
 
@@ -275,7 +262,7 @@ beschliesst:
 
 ###### § 35 Vollzug Voranschlag
 
-<sup>1</sup> Die Departemente können über ihre Voranschlagskredite selbständig verfügen, sofern die einzelne Ausgabe den Betrag von 100'000 Franken nicht übersteigt oder Betrag und Empfänger eindeutig bestimmt sind. Für die Vergabe von Teilleistungen gilt § 21 Abs. 2.
+<sup>1</sup> Die Departemente können über ihre Voranschlagskredite selbständig verfügen, sofern die einzelne Ausgabe den Betrag von 100'000 Franken nicht übersteigt oder Betrag und Empfänger eindeutig bestimmt sind.\*
 
 <sup>2</sup> Die Departemente können ihre Befugnisse nach Absatz 1 vollständig oder teilweise an ihre Dienststellen delegieren.
 
@@ -338,7 +325,7 @@ beschliesst:
 
 ###### § 44\* Vermögensverwaltung, Zahlungsverkehr und Inventarisierung
 
-<sup>1</sup> Das Finanzdepartement regelt und leitet die Vermögensverwaltung, den Zahlungsverkehr und die Inventarisierung.
+<sup>1</sup> Das Finanzdepartement regelt und leitet die Vermögensverwaltung und den Zahlungsverkehr.\*
 
 ###### § 45 Anlagen und Fremdmittelaufnahme
 
@@ -390,6 +377,16 @@ GS 99, 210
 | 02.03.2009 | 01.05.2009 | § 42 Abs. 3 | geändert | - |
 | 02.03.2009 | 01.05.2009 | § 44 | totalrevidiert | - |
 | 02.03.2009 | 01.05.2009 | § 45 Abs. 3 | eingefügt | - |
+| 31.10.2011 | 01.01.2012 | § 2 Abs. 1 | geändert | GS 2011, 55 |
+| 31.10.2011 | 01.01.2012 | § 2 Abs. 2 | geändert | GS 2011, 55 |
+| 31.10.2011 | 01.01.2012 | § 21 Abs. 2 | geändert | GS 2011, 55 |
+| 31.10.2011 | 01.01.2012 | § 28 Abs. 1 | geändert | GS 2011, 55 |
+| 31.10.2011 | 01.01.2012 | § 30 Abs. 2 | eingefügt | GS 2011, 55 |
+| 31.10.2011 | 01.01.2012 | § 31 | aufgehoben | GS 2011, 55 |
+| 31.10.2011 | 01.01.2012 | § 33 Abs. 1 | aufgehoben | GS 2011, 55 |
+| 31.10.2011 | 01.01.2012 | § 33 Abs. 5 | aufgehoben | GS 2011, 55 |
+| 31.10.2011 | 01.01.2012 | § 35 Abs. 1 | geändert | GS 2011, 55 |
+| 31.10.2011 | 01.01.2012 | § 44 Abs. 1 | geändert | GS 2011, 55 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -397,17 +394,27 @@ GS 99, 210
 |---|---|---|---|---|
 | Erlass | 06.07.2004 | 01.07.2004 | Erstfassung | GS 99, 210 |
 | § 2 | 02.03.2009 | 01.05.2009 | totalrevidiert | - |
+| § 2 Abs. 1 | 31.10.2011 | 01.01.2012 | geändert | GS 2011, 55 |
+| § 2 Abs. 2 | 31.10.2011 | 01.01.2012 | geändert | GS 2011, 55 |
 | § 3 Abs. 3 | 02.03.2009 | 01.05.2009 | geändert | - |
 | § 9 | 02.03.2009 | 01.05.2009 | totalrevidiert | - |
 | § 10 Abs. 2 | 02.03.2009 | 01.05.2009 | geändert | - |
 | § 11 Abs. 2, a) | 02.03.2009 | 01.05.2009 | aufgehoben | - |
 | § 16 Abs. 3 | 02.03.2009 | 01.05.2009 | aufgehoben | - |
 | § 16 Abs. 4 | 02.03.2009 | 01.05.2009 | eingefügt | - |
+| § 21 Abs. 2 | 31.10.2011 | 01.01.2012 | geändert | GS 2011, 55 |
 | § 27 | 02.03.2009 | 01.05.2009 | totalrevidiert | - |
+| § 28 Abs. 1 | 31.10.2011 | 01.01.2012 | geändert | GS 2011, 55 |
+| § 30 Abs. 2 | 31.10.2011 | 01.01.2012 | eingefügt | GS 2011, 55 |
+| § 31 | 31.10.2011 | 01.01.2012 | aufgehoben | GS 2011, 55 |
 | § 32 | 02.03.2009 | 01.05.2009 | totalrevidiert | - |
+| § 33 Abs. 1 | 31.10.2011 | 01.01.2012 | aufgehoben | GS 2011, 55 |
+| § 33 Abs. 5 | 31.10.2011 | 01.01.2012 | aufgehoben | GS 2011, 55 |
+| § 35 Abs. 1 | 31.10.2011 | 01.01.2012 | geändert | GS 2011, 55 |
 | § 40 | 02.03.2009 | 01.05.2009 | totalrevidiert | - |
 | § 42 Abs. 3 | 02.03.2009 | 01.05.2009 | geändert | - |
 | § 44 | 02.03.2009 | 01.05.2009 | totalrevidiert | - |
+| § 44 Abs. 1 | 31.10.2011 | 01.01.2012 | geändert | GS 2011, 55 |
 | § 45 Abs. 3 | 02.03.2009 | 01.05.2009 | eingefügt | - |
 
 [^1]: BGS 115.1.
