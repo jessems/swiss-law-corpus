@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "832.10"
 title: "Loi portant introduction de la loi fédérale sur l'assurance-maladie"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/46269/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/46273/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8657"
 format: "pdf"
 ---
@@ -51,18 +51,16 @@ l’affiliation
 Art. 4 1 Le contrôle de l'affiliation des personnes obligées de s'assurer
 incombe aux communes qui l'exercent dans le cadre du contrôle des
 habitants.
-2
+2 Le contrôle des habitants peut exiger une attestation d'assurance de la
 
-Le contrôle des habitants peut exiger une attestation d'assurance de la
 part de toute personne domiciliée dans la commune.
 
 1
 
 832.10
 
-3
+3 La Caisse de compensation de la République et Canton du Jura donne
 
-La Caisse de compensation de la République et Canton du Jura donne
 les instructions nécessaires aux communes.
 Affiliation d’office
 
@@ -74,9 +72,8 @@ par la commune.
 Tout fournisseur de prestations peut signaler à la Caisse de
 compensation une personne tenue de s'assurer qui ne serait pas affiliée à
 l'assurance obligatoire.
-3
+3 En principe, la Caisse de compensation choisit parmi les dix assureurs
 
-En principe, la Caisse de compensation choisit parmi les dix assureurs
 affiliés à la Fédération jurassienne des caisses-maladie qui offrent, sur
 l'ensemble du territoire cantonal, les primes les plus avantageuses aux
 assurés.
@@ -107,12 +104,12 @@ chargée de stimuler, coordonner et évaluer des mesures de promotion de
 la santé et de prévention des maladies.
 SECTION 4 : Statistiques
 
-Statistiques
-d’assurance
-(art. 23 LAMal)
+Concours du
+Canton
 
-Art. 9 Le Service de la santé et la Caisse de compensation participent à
-l'élaboration des statistiques d'assurance.
+Art. 915) Le Service de la santé publique est compétent pour procéder aux
+examens, selon l'article 21, alinéa 3, LAMal, lorsque ces tâches sont
+confiées au Canton.
 
 2
 
@@ -132,54 +129,36 @@ Planification
 hospitalière
 (art. 39 LAMal)
 
-Art. 11 1 La planification hospitalière est régie par la loi du 22 juin 1994
-sur les hôpitaux4).
+Art. 1115) 1 La planification hospitalière est régie par la loi sur les
+établissements hospitaliers4).
+2 Elle est intégrée à la planification sanitaire cantonale.
+3
 
+Le Service de la santé publique tient la liste des établissements
+hospitaliers.
 Hospitalisation
 hors Canton
 (art. 41 LAMal)
 
-2
+Art. 1215) 1 Les hospitalisations hors du Canton sont régies selon les
+dispositions de la loi sur les établissements hospitaliers4).
+2 Le Service de la santé publique exerce le droit de recours qui échoit au
 
-Elle est intégrée au plan sanitaire cantonal.
-
-3
-
-Le Service de la santé tient la liste des établissements hospitaliers.
-
-Art. 12 1 Si, pour des raisons médicales, l'assuré recourt aux services d'un
-hôpital public ou subventionné par les pouvoirs publics situé hors du
-Canton, la différence entre les coûts facturés et les tarifs que cet
-établissement applique aux résidents du canton est prise en charge par le
-Service de la santé.
-2
-
-Le Service de la santé exerce le droit de recours qui échoit au canton de
-résidence de l'assuré.
-3
-
-Le contrôle des hospitalisations hors Canton incombe au médecin
-cantonal selon les dispositions de la loi sur les hôpitaux5).
+canton de résidence de l'assuré.
 Récusation
 (art. 44 LAMal)
 
 Art. 13 1 Le fournisseur de prestations qui refuse de fournir des
 prestations conformément à la LAMal doit l'annoncer au Service de la
 santé.
-2
+2 Le Service de la santé informe rapidement le Gouvernement lorsque, du
 
-Le Service de la santé informe rapidement le Gouvernement lorsque, du
 fait de la récusation de fournisseurs de prestations, le traitement des
 assurés n'est pas garanti conformément à la LAMal.
 3
 
 Il lui propose, le cas échéant, les mesures de garantie du traitement
 conforme à la LAMal.
-
-3
-
-832.10
-
 Approbation des
 conventions
 tarifaires
@@ -196,6 +175,10 @@ tarifaire
 Art. 15 1 En l'absence de convention tarifaire, le Gouvernement cantonal
 fixe le tarif sur la base de la proposition préparée par le Département de la
 Santé et des Affaires sociales (dénommé ci-après : "le Département").
+
+3
+
+832.10
 2
 
 Le Département organise les consultations parmi les fournisseurs de
@@ -218,19 +201,18 @@ médico-sociaux
 (art. 49 et 50
 LAMal)
 
-Art. 17 1 Le Service de la santé veille à ce que les hôpitaux et les
-établissements médico-sociaux tiennent une comptabilité analytique et une
-statistique de leurs prestations.
-2
+Art. 1715) 1 Le Service de la santé publique veille à ce que les
+établissements hospitaliers et les établissements médico-sociaux tiennent
+une comptabilité analytique et une statistique de leurs prestations.
+2 Il fournit les données nécessaires en vue de la comparaison des coûts et
 
-Il fournit les données nécessaires en vue de la comparaison des frais
-d'exploitation entre hôpitaux et entre établissements médico-sociaux.
-
+de la qualité des résultats médicaux entre établissements hospitaliers et
+entre établissements médico-sociaux.
 Budget global
 (art. 51 LAMal)
 
-Art. 18 Le Parlement peut instituer l'instrument de gestion du budget
-global en adoptant une loi.
+Art. 1815) Le Gouvernement peut fixer, par voie d'ordonnance, un budget
+global en tant qu'instrument de gestion.
 
 Mesures
 extraordinaires
@@ -252,26 +234,25 @@ Principes
 
 Art. 20 1 Les assurés de condition économique modeste bénéficient de
 réduction de primes.
+2 La condition économique des assurés est définie, par leur revenu, leur
 
-4
-
-832.10
-
-2
-
-La condition économique des assurés est définie, par leur revenu, leur
 fortune et leur situation familiale; elle est déterminée, en général, sur la
 base des taxations fiscales.
 3
 
 Le Gouvernement règle les détails par voie d'ordonnance. Il fixe les
 limites de revenu qui déterminent le droit à la réduction des primes.
+
+4
+
+832.10
+
 Répartition du
 subside cantonal
 
 Art. 2112) Les montants versés à titre de subside cantonal destiné à la
 réduction des primes sont répartis entre l'Etat et les communes selon les
-dispositions de la loi concernant la péréquation financière13).
+dispositions de la loi concernant la péréquation financière 13).
 
 Application de la
 réduction des
@@ -291,9 +272,8 @@ Art. 23 1 Les autorités administratives et judiciaires du Canton et des
 communes, les assureurs et les employeurs fournissent gratuitement les
 renseignements et documents nécessaires qui leur sont demandés en vue
 de l'application de la présente loi.
-2
+2 Le Service des contributions transmet gratuitement toutes les données
 
-Le Service des contributions transmet gratuitement toutes les données
 fiscales nécessaires au calcul de la réduction des primes à la Caisse de
 compensation.
 3
@@ -310,18 +290,18 @@ d'affiliation et de gestion des subsides qui lui sont confiées en vertu de
 l'article 63, alinéa 4, de la loi fédérale sur l'assurance-vieillesse et
 survivants6).
 
-5
-
-832.10
-
 Avances
 
 Art. 25
 L'Etat verse les montants nécessaires à la Caisse de
 compensation afin de lui permettre d'accomplir ces tâches administratives
 et de payer les subsides aux assureurs.
-SECTION 9 : Tribunal des assurances
 
+5
+
+832.10
+
+SECTION 9 : Tribunal des assurances
 Organisation
 (art. 86 LAMal)
 
@@ -347,35 +327,31 @@ Organisation
 
 Art. 29 1 Les litiges entre assureurs et fournisseurs de prestations sont
 jugés par le tribunal arbitral.
-2
+2 Le tribunal arbitral se compose d'un président, d'un vice-président et d'un
 
-Le tribunal arbitral se compose d'un président, d'un vice-président et d'un
 nombre égal de représentants des assureurs et des fournisseurs de
 prestations. Le président et le vice-président sont choisis parmi les juges
 permanents du Tribunal cantonal.
-3
+3 Le Gouvernement désigne le président et le vice-président du tribunal
 
-Le Gouvernement désigne le président et le vice-président du tribunal
 arbitral; il en nomme les membres sur proposition des associations des
 assureurs et des fournisseurs de prestations. Ils font la promesse
 solennelle devant le chef du Département de la Justice.
-
-6
-
-832.10
-
 Composition
 
 Art. 30 Le tribunal arbitral siège dans une composition de trois membres :
 le président ou le vice-président, un représentant des assureurs et un
 représentant des fournisseurs de prestations concernés.
 
+6
+
+832.10
+
 Procédure
 
 Art. 31 1 La procédure devant le tribunal arbitral est simple et rapide.
-2
+2 Pour le surplus, la procédure est soumise aux règles posées par le Code
 
-Pour le surplus, la procédure est soumise aux règles posées par le Code
 de procédure administrative.
 SECTION 11 : Dispositions finales
 Modification
@@ -393,56 +369,48 @@ dispositions
 légales
 
 Art. 33 Les textes suivants sont abrogés :
-a) la loi du 26 octobre 1978 portant introduction de la loi fédérale du 13
-juin 1911 sur l'assurance-maladie;
-b) la loi du 9 novembre 1978 concernant l'assurance en cas de maladie;
-c) le décret du 6 décembre 1978 sur l'assurance-maladie.
-
-7
-
-832.10
 
 Entrée en
 vigueur
 
 Art. 34 La présente loi entre en vigueur le 1er janvier 1997.
+
+a) la loi du 26 octobre 1978 portant introduction de la loi fédérale du 13
+juin 1911 sur l'assurance-maladie;
+b) la loi du 9 novembre 1978 concernant l'assurance en cas de maladie;
+c) le décret du 6 décembre 1978 sur l'assurance-maladie.
+
 Delémont, le 20 décembre 1996
 AU NOM DU PARLEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 Le président : Hubert Ackermann
 Le vice-chancelier : Jean-Claude Montavon
 
+7
+
+832.10
+
 1)
 
 RS 832.10
 RSJU 810.01, art. 3 ss
-3)
-RSJU 812.21
-4)
-RSJU 810.11
-5)
-RSJU 810.11, art. 55
-6)
-RS 831.10
-7)
-RSJU 181.1
-8)
-RSJU 175.1
-9)
-Art. 47 de la loi fédérale du 23 juin 1978 sur la surveillance des institutions d'assurance
+3) RSJU 812.21
+4) RSJU 810.11
+5) RSJU 810.11, art. 55
+6) RS 831.10
+7) RSJU 181.1
+8) RSJU 175.1
+9) Art. 47 de la loi fédérale du 23 juin 1978 sur la surveillance des institutions d'assurance
 privées (RS 961.01)
-10)
-RSJU 831.30
-11)
-Texte inséré dans ladite loi
-12)
-Nouvelle teneur selon le ch. l de la loi du 26 septembre 2007, en vigueur depuis le
+10) RSJU 831.30
+11) Texte inséré dans ladite loi
+12) Nouvelle teneur selon le ch. l de la loi du 26 septembre 2007, en vigueur depuis le
 1er janvier 2008
-13)
-RSJU 651
-14)
-Abrogé par l'article 17, chiffre 6, de la loi d'introduction du Code de procédure civile
+13) RSJU 651
+14) Abrogé par l'article 17, chiffre 6, de la loi d'introduction du Code de procédure civile
 suisse du 16 juin 2010 (RSJU 271.1), en vigueur depuis le 1er janvier 2011
+15) Nouvelle teneur selon l'article 61, alinéa 2, de la loi du 26 octobre 2011 sur les
+établissements hospitaliers, en vigueur depuis le 1er janvier 2012 (RSJU 810.11)
 2)
 
 8
