@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.31"
 title: "Lehrpersonalgesetz"
 lang: "de"
-version: "2009-08-16"
-source: "https://www.lexfind.ch/tolv/130358/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/130361/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23168"
 format: "pdf"
 ---
@@ -16,14 +16,16 @@ Lehrpersonalgesetz
 Lehrpersonalgesetz14
 (vom 10. Mai 1999)1
 Der Kantonsrat,
-nach Einsichtnahme in den Antrag des Regierungsrates vom 8. Juli
-1998,
+nach Einsichtnahme in den Antrag des Regierungsrates vom 8. Juli 1998,
 beschliesst:
 
 I. Allgemeine Bestimmungen
-§ 1.12 Diesem Gesetz unterstehen die an der Volksschule tätigen Geltungsbereich
+§ 1.12 1 Diesem Gesetz unterstehen die an der Volksschule tätigen Geltungsbereich
 Lehrpersonen, die im Lehrplan vorgesehene Fächer mit einem Mindestpensum gemäss § 6 unterrichten. Sie werden von den Gemeinden
 gemäss kantonalem Recht beschäftigt.
+2 §§ 24, 24 a und 24 b gelten auch für weitere Lehrpersonen, die
+eine Lehrtätigkeit im Rahmen der Volksschulgesetzgebung ausüben.18
+3 §§ 24 a und 24 b gelten für alle Lehrpersonen mit einem Lehrdiplom, das zu einer Lehrtätigkeit im Rahmen der Volksschulgesetzgebung berechtigt.18
 § 2. Enthält dieses Gesetz keine ausdrückliche Regelung, richtet Verhältnis zum
 sich das Arbeitsverhältnis der Lehrpersonen, einschliesslich der beruf- Personalgesetz
 lichen Vorsorge, nach den für das übrige Staatspersonal anwendbaren
@@ -37,11 +39,8 @@ kann besondere Verhältnisse einer Schulgemeinde berücksichtigen.
 Die Verordnung regelt die Zuteilungsberechnung.
 2 Die Schulpflegen legen in einem Stellenplan die Aufteilung der
 Vollzeiteinheiten auf die Abteilungen und Klassen fest.
-3 Bei geänderten Verhältnissen kann die Anzahl der Vollzeiteinheiten während des Jahres auf Antrag oder nach Anhören der Schulpflege
-angepasst werden.
-§ 4.16
 
-1. 10. 09 - 66
+1. 1. 12 - 75
 
 1
 
@@ -49,6 +48,10 @@ angepasst werden.
 
 Lehrpersonalgesetz
 
+3 Bei geänderten Verhältnissen kann die Anzahl der Vollzeiteinheiten während des Jahres auf Antrag oder nach Anhören der Schulpflege
+angepasst werden.
+
+§ 4.16
 Anstellungsverhältnis
 
 § 5. 1 Die Lehrpersonen werden grundsätzlich unbefristet angestellt.15
@@ -76,8 +79,8 @@ für die Schulleitungen eine entsprechende Zusatzausbildung voraus.
 Kündigung
 
 § 8. 1 Die Schulpflege11 ist für die Kündigung des Arbeitsverhältnisses zuständig.
-2 Diese kann von der Schulpflege11 und der Lehrperson auf das
-Ende eines Schuljahres unter Einhaltung der folgenden Fristen erfolgen:
+2 Diese kann von der Schulpflege11 und der Lehrperson auf das Ende
+eines Schuljahres unter Einhaltung der folgenden Fristen erfolgen:
 a. im ersten bis neunten Dienstjahr: vier Monate,
 b. ab dem zehnten Dienstjahr: sechs Monate.
 3 Infolge Stellenabbaus kann die Schulpflege während des Schuljahres die Kündigung aussprechen. Es gelten die Kündigungsfristen
@@ -115,21 +118,26 @@ und der Schulleitungen.12
 2 Der ortsübliche Mietwert einer von der Gemeinde zur Verfügung
 gestellten Dienstwohnung und andere Vergünstigungen durch die
 Gemeinde werden an die Entlöhnung angerechnet.
-§ 14. 1 Die für das Bildungswesen zuständige Direktion nimmt die Einstufung bei
-Lohneinstufung der einzelnen Lehrpersonen und Schulleitungen vor.12 der Anstellung
+§ 14. 1 Die für das Bildungswesen zuständige Direktion nimmt Einstufung bei
+die Lohneinstufung der einzelnen Lehrpersonen und Schulleitungen der Anstellung
+vor.12
 2 Die Direktion kann den Vollzug der Einstufung an die Gemeinden delegieren.
 3 Die Verordnung5 regelt die Grundsätze der Einstufung im Sinne
 möglichster Gleichbehandlung durch die Gemeinden.
-§ 15. 1 Die Löhne und Zulagen werden vom Staat ausgerichtet. Lohnauszahlung
-2 Für die Lohnadministration leisten die Gemeinden eine jährliche
-Pauschale. Die Verordnung5 regelt deren Höhe.9
-1. 10. 09 - 66
+
+1. 1. 12 - 75
 
 3
 
 412.31
 
 Lehrpersonalgesetz
+
+Lohnauszahlung
+
+§ 15. 1 Die Löhne und Zulagen werden vom Staat ausgerichtet.
+2 Für die Lohnadministration leisten die Gemeinden eine jährliche
+Pauschale. Die Verordnung5 regelt deren Höhe.9
 
 Niederlassungsfreiheit
 
@@ -152,12 +160,11 @@ achtet die Persönlichkeit der Kinder.
 Eltern, der Schulleitung, den Behörden und weiteren Personen im
 Umfeld der Schule zusammen.
 4 Die Lehrperson bildet sich gemäss den gesetzlichen Bestimmungen über die Lehrerbildung für ihren Beruf regelmässig weiter. Der
-Besuch von obligatorischen Weiterbildungsveranstaltungen ausserhalb der Unterrichtszeit im Umfang von bis zu vier Wochen pro Jahr
-berechtigt zu keinen zusätzlichen Lohnansprüchen.
+Besuch von obligatorischen Weiterbildungsveranstaltungen ausserhalb
+der Unterrichtszeit im Umfang von bis zu vier Wochen pro Jahr berechtigt zu keinen zusätzlichen Lohnansprüchen.
 5 Die Lehrperson ist zur Erfüllung der administrativen Arbeiten im
-Zusammenhang mit dem eigenen Tätigkeitsbereich verpflichtet und
-hat sich für Aufgaben im Schulwesen angemessen zur Verfügung zu
-stellen.
+Zusammenhang mit dem eigenen Tätigkeitsbereich verpflichtet und hat
+sich für Aufgaben im Schulwesen angemessen zur Verfügung zu stellen.
 
 Lektionenzahl
 
@@ -172,27 +179,22 @@ periodische Beurteilung der Lehrpersonen.
 2 Die Beurteilung bezweckt insbesondere, die fachliche und soziale
 Kompetenz der Lehrpersonen zu fördern.13
 
-Aufsicht der
-Schulpflege
-1. Allgemeines
-
-§ 21.11 1 Die Schulpflege und die Schulleitung üben die Aufsicht
-über die Erfüllung der Berufspflichten der Lehrpersonen aus. Die
-Schulpflege bestimmt überdies den Umfang der administrativen Arbeiten und der Zusammenarbeit der Schulen.
-
 4
 
 Lehrpersonalgesetz
 
 412.31
 
+§ 21.11 1 Die Schulpflege und die Schulleitung üben die Aufsicht Aufsicht der
+über die Erfüllung der Berufspflichten der Lehrpersonen aus. Die Schul- Schulpflege
+pflege bestimmt überdies den Umfang der administrativen Arbeiten 1. Allgemeines
+und der Zusammenarbeit der Schulen.
 2 Die Schulpflege kann die Teilnahme an Anlässen, Konventen und
 Weiterbildungsveranstaltungen der ganzen Gemeinde, die Schulleitung
 die Teilnahme an schulinternen Anlässen, Konventen und Weiterbildungsveranstaltungen für obligatorisch erklären.
 3 Entschädigungen durch die Gemeinde sind nur gestattet, soweit
 sie ein angemessenes Entgelt für ausserordentliche Aufwendungen
 darstellen. Dasselbe gilt für den Ersatz dienstlicher Auslagen.
-
 § 22. Die Ausübung einer Nebenbeschäftigung oder eines öffent- 2. Nebenlichen Amtes kann von der Schulpflege11 untersagt werden, wenn die beschäftigungen
 öffentliche
 Ausübung sich nicht mit dem Lehramt vereinbaren lässt oder die Lehr- und
@@ -201,9 +203,9 @@ person übermässig in Anspruch nimmt.
 § 23.11 1 Die Schulpflege und die Schulleitung sorgen dafür, dass 3. Einhaltung
 des Stundendie Lehrpersonen den Unterricht gemäss Stundenplan erteilen.
 plans
-2 Die Einstellung des Unterrichts und die Änderung der Unterrichtszeiten sind nur im Ausnahmefall gestattet. Die Unterrichtseinstellung einer einzelnen Lehrperson bedarf der Erlaubnis durch die
-Schulleitung, die Unterrichtseinstellung ganzer Schulen der Erlaubnis
-durch die Schulpflege. Vorbehalten bleiben die gesetzlich vorgesehenen Unterrichtseinstellungen.
+2 Die Einstellung des Unterrichts und die Änderung der Unterrichtszeiten sind nur im Ausnahmefall gestattet. Die Unterrichtseinstellung
+einer einzelnen Lehrperson bedarf der Erlaubnis durch die Schulleitung, die Unterrichtseinstellung ganzer Schulen der Erlaubnis durch
+die Schulpflege. Vorbehalten bleiben die gesetzlich vorgesehenen Unterrichtseinstellungen.
 3 Ausgefallene Lektionen werden nicht nachgeholt. Die Kompensation von zusätzlichem Unterricht ausserhalb des Stundenplans mit
 Freizeit ist nicht gestattet.
 4 Die Lehrperson oder die Schulleitung informieren die Eltern
@@ -218,10 +220,8 @@ Mitarbeiterbeurteilung gemäss § 19 Abs. 2 des Personalgesetzes3 treten.
 Gefährdung von Schülerinnen und Schülern zu befürchten ist, kann
 die für das Bildungswesen zuständige Direktion eine Lehrperson vom
 Schuldienst freistellen und ein Vikariat errichten.
-4 Wird während der Freistellung die Besoldung ausgerichtet, kann
-sie nachträglich zurückgefordert werden, wenn die freigestellte Lehrperson wiederholt oder schwer ihre Berufspflichten verletzt oder in
-anderer Weise, insbesondere wegen Verurteilung zu einer Freiheitsstrafe infolge eines Verbrechens oder Vergehens, ihre Vertrauenswürdigkeit schwer beeinträchtigt hat.
-1. 10. 09 - 66
+
+1. 1. 12 - 75
 
 5
 
@@ -229,51 +229,83 @@ anderer Weise, insbesondere wegen Verurteilung zu einer Freiheitsstrafe infolge 
 
 Lehrpersonalgesetz
 
-III. Besondere Bestimmungen für Vikariate
-Anstellung
+4 Wird während der Freistellung die Besoldung ausgerichtet, kann
+sie nachträglich zurückgefordert werden, wenn die freigestellte Lehrperson ihre Berufspflichten wiederholt oder schwer verletzt hat oder
+wenn ihre Vertrauenswürdigkeit in anderer Weise schwer beeinträchtigt erscheint. Letzteres gilt insbesondere bei Verurteilungen zu einer
+Freiheitsstrafe infolge eines Verbrechens oder Vergehens gegen die
+sexuelle Integrität von Kindern oder Abhängigen.19
 
-§ 25. 1 In der Regel ordnet die für das Bildungswesen zuständige
+Beschäftigungsverbot
+
+§ 24 a.18 1 Die für das Bildungswesen zuständige Direktion kann
+ein Beschäftigungsverbot für längstens drei Jahre aussprechen, wenn
+a. eine Lehrperson ihre Berufspflichten wiederholt oder schwer verletzt hat oder
+b. es das Wohl der Schule verlangt, insbesondere wenn eine Gefährdung der Schülerinnen und Schüler zu befürchten ist.
+2 Eine Wiederbeschäftigung kann befristet oder unbefristet erfolgen. Sie kann mit Auflagen wie Supervision, Therapie, Begutachtung
+oder Verhaltensanweisungen verbunden werden.
+
+Entzug des
+Lehrdiploms
+
+§ 24 b.18 1 Die für das Bildungswesen zuständige Direktion kann
+ein im Kanton Zürich verliehenes Lehrdiplom entziehen, wenn eine
+Lehrperson ihre Berufspflichten wiederholt oder schwer verletzt hat
+oder wenn ihre Vertrauenswürdigkeit in anderer Weise schwer beeinträchtigt erscheint, insbesondere wegen Verurteilung zu einer Freiheitsoder Geldstrafe infolge eines Verbrechens oder Vergehens.
+2 Bei einer Verurteilung infolge eines Verbrechens oder Vergehens
+gegen die sexuelle Integrität von Kindern oder Abhängigen erfolgt der
+Entzug des Lehrdiploms zwingend.
+3 Einer Lehrperson mit ausserkantonalem oder ausländischem Lehrdiplom wird unter den Voraussetzungen von Abs. 1 und 2 die Zulassung
+zum Schuldienst im Kanton Zürich verweigert oder entzogen.
+4 Die Massnahmen gemäss Abs. 1–3 können befristet oder unbefristet angeordnet werden. Befristete Massnahmen können mit Auflagen wie Supervision, Therapie, Begutachtung oder Verhaltensanweisungen verbunden werden.
+5 Die Direktion meldet die Verweigerung oder den Entzug der
+Zulassung zum Schuldienst der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren und jener Instanz, die das Lehrdiplom
+ausstellte. Den Entzug des Lehrdiploms meldet sie der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren.
+6 Die Direktion regelt das Administrativverfahren.
+
+6
+
+Lehrpersonalgesetz
+
+412.31
+
+III. Besondere Bestimmungen für Vikariate
+§ 25. 1 In der Regel ordnet die für das Bildungswesen zuständige Anstellung
 Direktion die Vikarinnen und Vikare ab.
 2 Die Stellen werden nicht ausgeschrieben.
 3 Es werden nach Möglichkeit Vikarinnen und Vikare eingesetzt,
 die gemäss den gesetzlichen Bestimmungen über die Lehrerbildung
 zum Schuldienst zugelassen sind.
-
-Beendigung
-
-§ 26. 1 Bei Vikariaten endet das Arbeitsverhältnis in der Regel
+§ 26. 1 Bei Vikariaten endet das Arbeitsverhältnis in der Regel Beendigung
 durch Ablauf der Anstellungsdauer oder Wegfall des Abordnungsgrundes.
 2 Die Vikarin oder der Vikar und die für das Bildungswesen zuständige Direktion können zudem das Arbeitsverhältnis unter Einhaltung
 einer Frist von drei Tagen kündigen. Eine Anhörung wird in der Regel
 nachträglich durchgeführt.
 3 §§ 19 und 20 des Personalgesetzes3 sind nicht anwendbar.
-
-Lohn
-
-§ 27. 1 Die Verordnung5 regelt die Entlöhnung der Vikarinnen
-und Vikare.
+§ 27. 1 Die Verordnung5 regelt die Entlöhnung der Vikarinnen und Lohn
+Vikare.
 2 Die Gemeinden tragen die Kosten für ein Vikariat, soweit diese
 von der für das Bildungswesen zuständigen Direktion nicht Dritten
 auferlegt werden.15
 
 IV. Schlussbestimmungen
-Vollzug
-
-§ 28. 1 Der Regierungsrat erlässt eine Verordnung5 zum Vollzug
+§ 28. 1 Der Regierungsrat erlässt eine Verordnung5 zum Vollzug Vollzug
 des Gesetzes.
 2 Bestimmungen in Ausführung von § 13 Abs. 1 bedürfen der Genehmigung durch den Kantonsrat.
-
-Überführung ins
-Angestelltenverhältnis
-
-§ 29.2 1 Die bei Inkrafttreten des Gesetzes gewählten Lehrpersonen behalten den Wahlstatus bis zum Ablauf der Amtsperiode.
+§ 29.2 1 Die bei Inkrafttreten des Gesetzes gewählten Lehrperso- Überführung ins
+Angestelltennen behalten den Wahlstatus bis zum Ablauf der Amtsperiode.
+verhältnis
 2 Ihr Dienstverhältnis wandelt sich in diesem Zeitpunkt in ein Anstellungsverhältnis im Sinne dieses Gesetzes um, sofern das Dienstverhältnis nicht bis zum 15. Februar 2000 gekündigt wird.
 3 Die Bestimmungen des Personalgesetzes3 über die Abfindung
 sind auf diese Kündigungen anwendbar.
 
-6
+1. 1. 12 - 75
 
-Lehrpersonalgesetz
+7
+
+412.31
+Änderung bisherigen Rechts
+
+Aufhebung bisherigen Rechts
 
 a.
 b.
@@ -281,7 +313,7 @@ c.
 d.
 e.
 
-412.31
+Lehrpersonalgesetz
 
 § 30. Die nachstehenden Gesetze werden wie folgt geändert:
 das Wahlgesetz vom 4. September 1983: . . .2, 7
@@ -290,10 +322,7 @@ das Volksschulgesetz vom 11. Juni 1899: . . .7
 das Schulleistungsgesetz vom 2. Februar 1919: . . .7
 das Lehrerbildungsgesetz vom 24. September 1978: . . .7
 
-Änderung bisherigen Rechts
-
-§ 31. Mit dem Inkrafttreten dieses Gesetzes wird das Lehrer- Aufhebung bisherigen Rechts
-besoldungsgesetz vom 3. Juli 1949 aufgehoben.
+§ 31. Mit dem Inkrafttreten dieses Gesetzes wird das Lehrerbesoldungsgesetz vom 3. Juli 1949 aufgehoben.
 
 1
 
@@ -324,8 +353,12 @@ seit 20. August 2007.
 2005, 412). In Kraft seit 1. Januar 2008 (OS 61, 219).
 17 Fassung gemäss G vom 5. November 2007 (OS 63, 493; ABl 2006, 449). In
 Kraft seit 16. August 2009.
+18 Eingefügt durch G über die Administrativmassnahmen bei Lehrpersonen an
+der Volksschule und an den Mittel- und Berufsfachschulen vom 16. Mai 2011
+(OS 66, 586; ABl 2010, 2980). In Kraft seit 1. Januar 2012.
+19 Fassung gemäss G über die Administrativmassnahmen bei Lehrpersonen an
+der Volksschule und an den Mittel- und Berufsfachschulen vom 16. Mai 2011
+(OS 66, 586; ABl 2010, 2980). In Kraft seit 1. Januar 2012.
 2
 
-1. 10. 09 - 66
-
-7
+8
