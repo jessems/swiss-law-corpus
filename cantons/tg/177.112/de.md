@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.112"
 title: "Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/90018/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/90021/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18147"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ und abweichenden Rechts
 
 1) SR 220
 
-1/2011
+1/2012
 
 1
 
@@ -114,7 +114,7 @@ zeitlich beschränkte Ausnahmen bewilligt werden.
 
 2
 
-1/2011
+1/2012
 
 Rechtsstellung des Staatspersonals - RRV
 
@@ -172,7 +172,7 @@ und Gerichte
 gemäss RRV vom 23. November 2010, in Kraft gesetzt auf den
 1. Januar 2011.
 
-1/2011
+1/2012
 
 3
 
@@ -233,7 +233,7 @@ Finanzen und Soziales Vorschläge dazu unterbreiten.
 
 4
 
-1/2011
+1/2012
 
 Rechtsstellung des Staatspersonals - RRV
 
@@ -279,7 +279,7 @@ befristet angestellt.
 Befristete Dienstverhältnisse sind insbesondere bei zeitlich eingrenzbaren Projekten, zur Überbrückung von ausserordentlichem Arbeitsanfall
 oder längerer Krankheitsabsenzen vorzusehen.
 
-1/2011
+1/2012
 
 Stellenausschreibung
 
@@ -350,7 +350,7 @@ gemäss RRV vom 23. November 2010, in Kraft gesetzt auf den
 
 6
 
-1/2011
+1/2012
 
 Rechtsstellung des Staatspersonals - RRV
 
@@ -406,7 +406,7 @@ im Besonderen
 
 1) 170.1
 
-1/2011
+1/2012
 
 7
 
@@ -469,7 +469,7 @@ bei Vorliegen eines wichtigen Grundes jederzeit fristlos aufgelöst werden.
 
 8
 
-1/2011
+1/2012
 
 Rechtsstellung des Staatspersonals - RRV
 
@@ -511,7 +511,7 @@ Die genannten Sperrfristen finden keine Anwendung während der
 Probezeit, bei einer fristlosen Auflösung des Dienstverhältnisses oder
 einer mit sofortiger Wirkung ausgesprochenen disziplinarischen Entlassung.
 
-1/2011
+1/2012
 
 Kündigung zur
 Unzeit
@@ -570,7 +570,7 @@ nuar 2008.
 
 10
 
-1/2011
+1/2012
 
 Rechtsstellung des Staatspersonals - RRV
 
@@ -614,7 +614,7 @@ Einvernehmen
 Im gegenseitigen Einvernehmen kann das Dienstverhältnis mit
 schriftlicher Vereinbarung abweichend von den Bestimmungen dieser Verordnung aufgelöst werden.
 
-1/2011
+1/2012
 
 Einvernehmliche
 Auflösung
@@ -671,7 +671,7 @@ Formvorschriften für Kündigungen analog.
 
 12
 
-1/2011
+1/2012
 
 Rechtsstellung des Staatspersonals - RRV
 
@@ -725,7 +725,7 @@ möglich ist. Eine solche Entlassung ist mindestens drei Monate im Voraus
 anzuzeigen.
 1
 
-1/2011
+1/2012
 
 Beendigung
 zufolge Nichtwiederwahl
@@ -783,7 +783,7 @@ nuar 2008.
 
 14
 
-1/2011
+1/2012
 
 Rechtsstellung des Staatspersonals - RRV
 
@@ -833,7 +833,7 @@ Personendaten
 
 1) 170.7
 
-1/2011
+1/2012
 
 15
 
@@ -889,7 +889,7 @@ Für die Versicherung gegen Nichtberufsunfälle haben die Mitarbeiterinnen und M
 
 16
 
-1/2011
+1/2012
 
 Rechtsstellung des Staatspersonals - RRV
 
@@ -935,7 +935,7 @@ Ferienbezug
 
 nuar 2008.
 
-1/2011
+1/2012
 
 17
 
@@ -1001,7 +1001,7 @@ und Mutterschaft, so wird der Ferienanspruch anteilsmässig gekürzt.
 Gekürzt wird die 90 beziehungsweise 120 Kalendertage übersteigende
 Anzahl Tage.
 
-1/2011
+1/2012
 
 Rechtsstellung des Staatspersonals - RRV
 
@@ -1051,7 +1051,7 @@ zugesprochen werden.
 Für J+S Aus- und Fortbildungskurse, für die ein Anspruch auf Entschädigung aus der Erwerbsersatzordnung geltend gemacht werden kann,
 wird bezahlter Urlaub bis zu fünf Tagen pro Kalenderjahr gewährt.
 
-1/2011
+1/2012
 
 Urlaub allgemein
 
@@ -1136,7 +1136,7 @@ Liegt der Urlaubsgrund vorwiegend im Interesse der Mitarbeiterin oder
 des Mitarbeiters, kann unbezahlter Urlaub bis zu einer Dauer von zwölf
 Monaten gewährt werden.
 
-1/2011
+1/2012
 
 Rechtsstellung des Staatspersonals - RRV
 
@@ -1186,7 +1186,7 @@ Beurteilungsprädikate
 1) 177.22
 2) 177.223
 
-1/2011
+1/2012
 
 21
 
@@ -1251,7 +1251,7 @@ ersuchen, haben vor Beginn der Weiterbildung ein begründetes Gesuch
 bei der Leiterin oder dem Leiter des Amtes, der Anstalt, des Gerichtes
 oder dem Departement einzureichen.
 
-1/2011
+1/2012
 
 Rechtsstellung des Staatspersonals - RRV
 
@@ -1299,7 +1299,7 @@ gemäss RRV vom 23. November 2010, in Kraft gesetzt auf den
 
 2) Fassung
 
-1/2011
+1/2012
 
 23
 
@@ -1351,7 +1351,7 @@ gemäss RRV vom 23. November 2010, in Kraft gesetzt auf den
 
 24
 
-1/2011
+1/2012
 
 Rechtsstellung des Staatspersonals - RRV
 
@@ -1406,7 +1406,7 @@ Sofern keine einvernehmliche Lösung erzielt werden kann, kann die
 In begründeten Fällen können Mitarbeiterinnen und Mitarbeiter ohne
 Einfluss auf die Lohnfortzahlung von der Arbeit freigestellt werden.
 
-1/2011
+1/2012
 
 Änderungen
 des Dienstverhältnisses
@@ -1430,16 +1430,24 @@ Wenn bei einer Freistellung während laufender Kündigungsfrist eine
 neue Stelle angetreten wird, ist die Auflösung des Dienstverhältnisses
 beim Kanton nachträglich so festzusetzen, dass nicht zwei Arbeitsverhältnisse gleichzeitig bestehen.
 
+Internet und
+E-Mail am
+Arbeitsplatz
+
+§ 64a 1)
+1
+Der Regierungsrat regelt in einer Weisung die Überwachung und Nutzung von Internet und E-Mail am Arbeitsplatz. Er kann für die Überwachung arbeitsplatzbezogene Auswertungen vornehmen.
+2
+Die Überwachung erfolgt unter Berücksichtigung der Bestimmungen
+über den Persönlichkeitsschutz, den Datenschutz, das Arbeitsrecht sowie
+das Amtsgeheimnis.
+3
+Bei Missbrauch der Internet- und E-Mail-Dienste kann gegen fehlbare
+Personen eine Administrativuntersuchung eingeleitet werden.
+
 2. Arbeitszeit
 Arbeitszeit im
 Allgemeinen
-
-Jahresarbeitszeit
-
-Arbeitszeitsaldo
-bei Jahresarbeitszeit
-
-26
 
 § 65
 1
@@ -1456,6 +1464,17 @@ erforderlich, können die Leiterinnen und Leiter der Departemente, der
 Staatskanzlei, der Ämter, Anstalten und Gerichte auch andere Arbeitszeitmodelle, namentlich die Wochenarbeitszeit, wählen.
 4
 Das Personalamt erlässt Richtlinien.
+
+1) Fassung gemäss RRV vom 13. Dezember 2011, in Kraft gesetzt auf den 1. Ja-
+
+nuar 2012.
+
+26
+
+1/2012
+
+Rechtsstellung des Staatspersonals - RRV
+
 § 66
 1
 Bei der Jahresarbeitszeit berechnet das Personalamt die JahresSollstunden der Mitarbeiterinnen und Mitarbeiter unter Berücksichtigung
@@ -1463,17 +1482,10 @@ der Kalenderlage der Feier- und öffentlichen Ruhetage jährlich neu.
 2
 Die Jahresarbeitszeit setzt die Erfassung der Arbeitszeit voraus.
 § 67
-1
 Der Arbeitszeitsaldo während des Kalenderjahres darf bei
 vollzeitbeschäftigten Personen höchstens plus 200 beziehungsweise minus
 100 Stunden betragen. Die Kompensation eines positiven Arbeitszeitsaldos ist mit der vorgesetzten Person abzusprechen; sie kann aus betrieblichen Gründen angeordnet werden.
-
-1/2011
-
-Rechtsstellung des Staatspersonals - RRV
-
-177.112
-
+2
 Der Arbeitszeitsaldo darf beim Übertrag auf das folgende Kalenderjahr
 bei vollzeitbeschäftigten Personen höchstens plus 42 Stunden beziehungsweise minus 20 Stunden betragen. Die Leiterinnen und Leiter der Departemente, der Staatskanzlei, der Ämter, Anstalten und Gerichte können den
 Zeitpunkt des Übertrages aus betrieblichen Gründen um bis zu sechs
@@ -1487,14 +1499,41 @@ auszugleichen. Ein positiver Saldo kann finanziell abgegolten werden,
 wenn ein Abbau aus betrieblichen oder triftigen persönlichen Gründen bis
 zum Austritt nicht erfolgen kann. Ein negativer Arbeitszeitsaldo wird in
 der Regel mit der Besoldung verrechnet.
-2
+1
 
 § 68
 Bei der Wochenarbeitszeit beträgt die tatsächliche Arbeitszeit in der Regel
 42,5 Stunden pro Woche. Die Differenz zwischen den tatsächlich geleisteten Arbeitsstunden und der Normalarbeitszeit im Jahresdurchschnitt
 wird durch Gewährung zusätzlicher Freitage zur Brückenbildung zwischen öffentlichen Ruhetagen oder durch andere Formen flexibler Arbeitsgestaltung ausgeglichen.
+
+1/2012
+
+177.112
+
+Jahresarbeitszeit
+
+Arbeitszeitsaldo
+bei Jahresarbeitszeit
+
+Arbeitszeit und
+Brückentagregelung bei
+Wochenarbeitszeit
+
+27
+
+177.112
+
+Überstunden
+bei Wochenarbeitszeit
+
+Grundsätze
+der Arbeitszeitgestaltung
+
+28
+
+Rechtsstellung des Staatspersonals - RRV
+
 § 69
-1
 Es gelten jene Arbeitsstunden als Überstunden, welche auf vorgängige
 Anordnung oder bei nachträglicher Bewilligung der vorgesetzten Person
 über die vereinbarte Regelarbeitszeit hinaus geleistet werden. Sie sind
@@ -1507,31 +1546,10 @@ Ein Anspruch auf Entschädigung der Überstunden oder auf eine Überstundenzulag
 4
 Leiterinnen und Leiter der Departemente, der Staatskanzlei, der Ämter,
 Anstalten und Gerichte können in begründeten Ausnahmefällen mit Zustimmung des Personalamtes eine Entschädigung der Überstunden gewähren.
-
-1/2011
-
-Arbeitszeit und
-Brückentagregelung bei
-Wochenarbeitszeit
-
-Überstunden
-bei Wochenarbeitszeit
-
-27
-
-177.112
-
-Grundsätze
-der Arbeitszeitgestaltung
-
-Anrechenbare
-Arbeitszeit
-
-28
-
-Rechtsstellung des Staatspersonals - RRV
+1
 
 § 70
+1
 Mitarbeiterinnen und Mitarbeiter können ihre Arbeitszeit unter Berücksichtigung des geltenden Arbeitszeitmodells und der nachfolgenden
 Grundsätze sowie der Erfordernisse der Departemente, der Staatskanzlei,
 der Ämter, der Anstalten oder der Gerichte selbst bestimmen.
@@ -1554,7 +1572,10 @@ Die Leiterinnen und Leiter der Departemente, der Staatskanzlei, der
 Ämter, Anstalten und Gerichte können in begründeten Fällen für einzelne
 Betriebe oder Mitarbeiterinnen und Mitarbeiter Ausnahmen von den
 Regeln in Absatz 2 vorsehen.
-1
+
+1/2012
+
+Rechtsstellung des Staatspersonals - RRV
 
 § 71
 1
@@ -1572,13 +1593,7 @@ vorgesetzte Person die anrechenbare Arbeitszeit.
 4
 Arzt- und Zahnarztbesuche sowie Therapien sind nach Möglichkeit auf
 Randzeiten zu legen und gelten in der Regel nicht als Arbeitszeit beziehungsweise krankheits- oder unfallbedingte Ausfallzeit.
-
-1/2011
-
-Rechtsstellung des Staatspersonals - RRV
-
 § 72
-1
 Feier- und öffentliche Ruhetage gemäss § 1 Ziffern 2 und 3 des Gesetzes
 über die öffentlichen Ruhetage 1) werden an die Arbeitszeit angerechnet,
 sofern sie nicht auf Samstage oder Sonntage fallen.
@@ -1592,8 +1607,12 @@ können kompensiert werden. Vorausgesetzt ist, dass diese Ruhetage nicht
 auf einen Samstag oder Sonntag zu liegen kommen.
 4
 In Urlaube sowie in Schwangerschafts- und Mutterschaftsurlaube fallende Ruhetage werden nicht nachgewährt.
+1
 
 177.112
+
+Anrechenbare
+Arbeitszeit
 
 Feier- und
 öffentliche
@@ -1608,7 +1627,21 @@ Wenn es die betrieblichen Bedürfnisse zulassen, kann Telearbeit bewilligt werde
 
 Arbeitsort
 
+1) 822.9
+
+1/2012
+
+29
+
+177.112
+
+Rechtsstellung des Staatspersonals - RRV
+
 4. Nebenbeschäftigungen, öffentliche Ämter
+Informationspflicht
+
+Bewilligungspflicht
+
 § 74
 1
 Die Ausübung von Nebenbeschäftigungen und die Übernahme
@@ -1617,22 +1650,8 @@ und keine Interessenkollisionen zur Folge haben.
 2
 Mitarbeiterinnen und Mitarbeiter haben ihre vorgesetzte Stelle zu
 informieren, bevor sie ein öffentliches Amt übernehmen oder eine Nebenbeschäftigung aufnehmen. Vorbehalten bleiben Ämter mit Amtszwang.
-
-Informationspflicht
-
-1) 822.9
-
-1/2011
-
-29
-
-177.112
-
-Bewilligungspflicht
-
-Rechtsstellung des Staatspersonals - RRV
-
 § 75
+1
 Mitarbeiterinnen und Mitarbeiter bedürfen zur Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes einer schriftlichen Bewilligung der anstellenden beziehungsweise wählenden Instanz oder des
 zuständigen Departementes, wenn damit ein wesentlicher Nebenerwerb
 angestrebt oder erzielt wird, wenn ein Teil der Arbeitszeit beansprucht
@@ -1646,7 +1665,6 @@ beim Kanton bezogenen Jahresbesoldung angestrebt oder erzielt wird.
 Wird ein Teil der Arbeitszeit beansprucht, ist in der Regel eine Kürzung
 des Beschäftigungsgrades vorzunehmen oder es kann Urlaub gewährt
 werden.
-1
 
 5. Diverse Pflichten aus dem Dienstverhältnis
 Amtsgeheimnis
@@ -1666,7 +1684,13 @@ ermächtigt.
 3
 Die Pflicht zur Verschwiegenheit bleibt auch nach Beendigung des
 Dienstverhältnisses oder der Amtstätigkeit bestehen.
-4
+
+1/2012
+
+Rechtsstellung des Staatspersonals - RRV
+
+177.112
+
 Mitarbeiterinnen und Mitarbeiter dürfen sich als Partei, Zeuginnen oder
 Zeugen, gerichtliche Sachverständige oder Auskunftspersonen nur äussern, wenn die zuständige Stelle dazu die Ermächtigung erteilt hat. Davon
 ausgenommen sind Fälle, bei welchen die Geheimhaltungspflicht aufgrund einer gesetzlichen Auskunfts- oder Anzeigepflicht entfällt.
@@ -1674,10 +1698,7 @@ ausgenommen sind Fälle, bei welchen die Geheimhaltungspflicht aufgrund einer ge
 Die Entbindung vom Amtsgeheimnis erfolgt durch das Departement oder
 die Leiterinnen und Leiter der Staatskanzlei, der Ämter, Anstalten und
 Gerichte.
-
-1/2011
-
-Rechtsstellung des Staatspersonals - RRV
+4
 
 § 77
 Die Ausstandspflicht der Mitarbeiterinnen und Mitarbeiter richtet sich,
@@ -1703,13 +1724,6 @@ ausgeschlossen werden sollen, können die Leiterinnen und Leiter der
 Ämter, Anstalten und Gerichte in Absprache mit dem Personalamt eine
 vertrauensärztliche Untersuchung der Mitarbeiterinnen und Mitarbeiter
 anordnen.
-§ 81
-Von Mitarbeiterinnen und Mitarbeitern im Rahmen ihres Dienstverhältnisses erstellte Werke sind Eigentum des Kantons. Urheberrechte und alle
-sonstigen Rechte an den Werken werden vollumfänglich auf den Kanton
-übertragen und können zu keinem Zeitpunkt von Mitarbeiterinnen und
-Mitarbeitern geltend gemacht werden.
-
-177.112
 
 Ausstandspflicht
 
@@ -1721,20 +1735,25 @@ Meldepflicht
 Vertrauensärztliche
 Untersuchung
 
-Urheberrecht
-
 1) 170.1
 
-1/2011
+1/2012
 
 31
 
 177.112
 
+Urheberrecht
+
 Wohnsitzpflicht
 
 Rechtsstellung des Staatspersonals - RRV
 
+§ 81
+Von Mitarbeiterinnen und Mitarbeitern im Rahmen ihres Dienstverhältnisses erstellte Werke sind Eigentum des Kantons. Urheberrechte und alle
+sonstigen Rechte an den Werken werden vollumfänglich auf den Kanton
+übertragen und können zu keinem Zeitpunkt von Mitarbeiterinnen und
+Mitarbeitern geltend gemacht werden.
 § 82
 Sofern es die Aufgabenerfüllung erfordert, kann den Mitarbeiterinnen und
 Mitarbeitern von der Wahl- oder Anstellungsinstanz ein bestimmter
@@ -1770,7 +1789,7 @@ Rechtsschutz betreffend personalrechtlicher Entscheide nach dem Gesetz
 
 32
 
-1/2011
+1/2012
 
 Rechtsstellung des Staatspersonals - RRV
 
@@ -1825,7 +1844,7 @@ Inkrafttreten dieser Verordnung als solche weiter geführt.
 
 nuar 2008.
 
-1/2011
+1/2012
 
 33
 
@@ -1856,4 +1875,4 @@ Diese Verordnung tritt auf den 1. Juni 2004 in Kraft.
 
 34
 
-1/2011
+1/2012
