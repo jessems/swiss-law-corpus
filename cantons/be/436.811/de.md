@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.811"
 title: "Verordnung über die Berner Fachhochschule"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/113765/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/113768/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20975"
 format: "pdf"
 ---
@@ -951,9 +951,9 @@ am Departement für Wirtschaft und Verwaltung, Gesundheit, Soziale Arbeit 200 Fr
 
 Art. 72
 Studiengebühren für das Bachelor- und Masterstudium [Fassung vom 28. 6. 2006]
-1 Die Studiengebühr für das Bachelor- und Masterstudium [Fassung vom 28. 6. 2006] beträgt 600 Franken
+1 Die Studiengebühr für das Bachelor- und Masterstudium [Fassung vom 28. 6. 2006] beträgt 750 Franken
 
-pro Semester.
+[Fassung vom 9. 11. 2011] pro Semester.
 2 Für Studierende aus Kantonen, mit denen keine interkantonale Vereinbarung besteht, richtet sich die
 
 Gebühr nach dem Tarif der Interkantonalen Fachhochschulvereinbarung [GRB vom 23. 11. 2004 über den
@@ -1177,3 +1177,8 @@ Personalverordnung, BAG 08–114 (II.), in Kraft am 1. 1. 2009
 über die Universität, BAG 09–12 (II.), in Kraft am 1. 1. 2009
 25.5.2011 V
 BAG 11–49, in Kraft am 1. 8. 2011
+9.11.2011 V
+über die Gebühren der Kantonsverwaltung, BAG 11–134 (II.), in Kraft am 1. 1. 2012
+Übergangsbestimmungen
+2. Die Gebühren gemäss Ziffer II 5. werden erstmals für das Frühjahressemester 2012 nach dem neuen
+Tarif erhoben.
