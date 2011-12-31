@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "921.111.1"
 title: "Ordonnance sur les forêts"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/47687/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/47688/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8977"
 format: "pdf"
 ---
@@ -695,35 +695,27 @@ volumes indiqués sous lettre b pour les autres partenaires;
 b) dans les autres forêts, le volume moyen des coupes martelées durant
 les cinq exercices précédents.
 
-Subside pour
-l'amélioration de
-la gestion
-(art. 15, al. 3,
-DFOR)
+Aide financière
+pour l'amélioration de la
+gestion (art. 15,
+al. 3, DFOR)
 
-Art. 50 1 Est considéré comme effort visant à améliorer l’efficacité de la
-gestion au sens de l’article 15, alinéa 3, du décret sur les forêts, le transfert
-à la commission de triage, par les autorités exécutives de tous les
-signataires de la convention de triage, des compétences dans les
-domaines suivants :
-a) adjudication des coupes de bois;
-b) vente des produits;
-c) attribution des soins culturaux;
-d) attribution des travaux de maintenance de la desserte carrossable.
+Art. 5011) 1 Une aide financière peut être octroyée à un triage dans le but
+d'améliorer l'efficacité de sa gestion lorsque celui-ci prend des mesures
+concrètes tendant notamment à :
+a) une mise en commun de l'exploitation et de la gestion financière des
+forêts;
+b) une coordination accrue des travaux forestiers;
+c) la mise sur pied d'outils de gestion, tels une comptabilité analytique.
 2
 
-La surface gérée par le garde de triage, dans le cadre de contrats de
-gestion conclu entre le triage et les propriétaires, sera également prise en
-compte.
+Le Département de l'Environnement et de l'Equipement définit et adapte
+les conditions d'octroi et les modalités de calcul des aides financières, ainsi
+que la manière de les demander.
 3
 
-Le Département de l'Environnement et de l'Equipement précise les
-formes requises pour solliciter ce subside.
-4
-
-Ce subside est octroyé dans les limites budgétaires. Le Département de
-l'Environnement et de l'Equipement peut limiter la durée durant laquelle il
-est versé.
+Cette aide financière est octroyée dans les limites budgétaires. Le
+Département peut limiter la durée durant laquelle elle est versée.
 
 13
 
@@ -850,6 +842,9 @@ Nouvelle dénomination selon le ch. I de la modification du décret d'organisati
 Gouvernement et de l'administration cantonale du 20 juin 2007, en vigueur depuis le
 1er janvier 2008 (RSJU 172.111). Il a été tenu compte de cette modification dans toute
 la présente ordonnance
+11)
+Nouvelle teneur selon le ch. I de l'ordonnance du 27 septembre 2011, en vigueur
+depuis le 1er janvier 2012
 2)
 
 16
