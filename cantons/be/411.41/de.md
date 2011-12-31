@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.41"
 title: "Grossratsbeschluss betreffend die Umschreibung der christkatholischen Kirchgemeinden des Kantons Bern"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/118287/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/118289/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21483"
 format: "pdf"
 ---
@@ -28,9 +28,9 @@ Die Amtsbezirke Bern, Aarwangen, Burgdorf, Fraubrunnen, Laupen, Schwarzenburg, S
 Trachselwald, Wangen, sowie die Gemeinden Allmendingen b. Bern, Arni, Biglen, Bowil, Freimettigen,
 Grosshöchstetten, Häutligen, Konolfingen, Landiswil, Mirchel, Münsingen, Niederhünigen, Oberhünigen,
 Oberthal, Rubigen, Schlosswil, Tägertschi, Trimstein, Walkringen, Worb, Zäziwil des Amtsbezirks
-Konolfingen und Belp, Belpberg, Gelterfingen, Gerzensee, Kaufdorf, Kehrsatz, Kirchenthurnen, Lohnstorf,
-Mühledorf, Mühlethurnen, Niedermuhlern, Riggisberg, Rüeggisberg, Rümligen, Toffen und Wald (BE) des
-Amtsbezirks Seftigen. [Fassung vom 5. 8. 2008]
+Konolfingen und Belp, Gelterfingen, Gerzensee, Kaufdorf, Kehrsatz, Kirchenthurnen, Lohnstorf, Mühledorf,
+Mühlethurnen, Niedermuhlern, Riggisberg, Rüeggisberg, Rümligen, Toffen und Wald (BE) des
+Amtsbezirks Seftigen. [Fassung vom 14. 12. 2011]
 Kirchgemeinde Biel
 Die Amtsbezirke Biel, Aarberg, Erlach, Nidau, Büren und La Neuveville.
 Kirchgemeinde St. Immer
@@ -70,3 +70,5 @@ BAG 96–27, in Kraft am 1. 7. 1996
 BAG 08–105, in Kraft am 1. 1. 2009
 5.8.2008 GRB
 BAG 08–104, in Kraft am 1. 1. 2010
+14.12.2011 G
+über die Organisation des Regierungsrates und der Verwaltung, BAG 12–7 (II.), in Kraft am 1. 1. 2012
