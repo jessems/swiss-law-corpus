@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.412"
 title: "Verordnung über die Teilkonferenz Kulturförderung Bern-Mittelland"
 lang: "de"
-version: "2011-03-15"
-source: "https://www.lexfind.ch/tolv/117600/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/117611/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21385"
 format: "pdf"
 ---
@@ -154,7 +154,7 @@ Belp
 
 7.
 
-Belpberg
+... [Aufgehoben am 14. 12. 2011]
 
 8.
 
@@ -202,8 +202,8 @@ Bolligen
 45. Mühledorf (BE)
 46. Mühlethurnen
 47. Münchenbuchsee
-
 48. Münchringen
+
 49. Münsingen
 50. Muri bei Bern
 51. Neuenegg
@@ -244,8 +244,8 @@ Anhang 2
 BAG 09–136, in Kraft am 1. 1. 2010
 Änderungen
 1.12.2010 V
-
 über die Regionalkonferenzen, BAG 10–105 (II.), in Kraft am 1. 1. 2011
+
 9.3.2011 V
 BAG 11–29, in Kraft am 15. 3. 2011
 Übergangsbestimmungen
@@ -253,3 +253,5 @@ BAG 11–29, in Kraft am 15. 3. 2011
 abgeschlossen.
 2. Die laufenden Subventionsverträge mit der Theatergenossenschaft Bern und der Stiftung Berner
 Symphonieorchester bleiben bestehen bis am 30. Juni 2011.
+14.12.2011 V
+über die Regionalkonferenzen, BAG 12–8 (II.), in Kraft am 1. 1. 2012
