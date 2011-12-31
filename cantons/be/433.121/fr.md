@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.121"
 title: "Mittelschulverordnung"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/131613/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/131619/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23415"
 format: "pdf"
 ---
@@ -15,8 +15,8 @@ format: "pdf"
 Ordonnance
 sur les écoles moyennes (OEM)
 Le Conseil-exécutif du canton de Berne,
-vu l’article 69 de la loi du 27 mars 2007 sur les écoles moyennes (LEM) [RSB 433.12], sur proposition de la
-Direction de l’instruction publique,
+vu l'article 69 de la loi du 27 mars 2007 sur les écoles moyennes (LEM) [RSB 433.12], sur proposition de la
+Direction de l'instruction publique,
 arrête:
 1. Dispositions générales
 Art. 1
@@ -25,13 +25,26 @@ Champ d’application
 2 Elle s’applique aux formations dispensées par des institutions privées pour autant que les dispositions
 
 ci-après le prévoient expressément.
-Art. 2
+Art. 2 [Teneur du 21. 9. 2011]
 Période de fonction des commissions
 1 La période de fonction des membres des commissions cantonales nommés en vertu de la présente
 
-ordonnance dure quatre ans. Elle commence le 1er août de l’année qui suit l’élection du Grand Conseil.
-2 Les mandats sont renouvelables deux fois.
+ordonnance dure quatre ans. Elle commence
+a
 
+le 1er août de l'année qui suit l'élection du Grand Conseil pour les membres des commissions
+scolaires;
+
+b
+
+le 1er janvier de l'année qui suit l'élection du Grand Conseil pour les membres de la Commission
+cantonale de maturité et de la Commission cantonale d'examen pour les écoles de culture
+générale.
+
+2 Les mandats des membres des commissions scolaires sont renouvelables deux fois.
+3 Il n'y pas de limitation du nombre de mandats que peuvent accomplir les membres de la Commission
+
+cantonale de maturité et de la Commission cantonale d'examen pour les écoles de culture générale
 Art. 3
 Collaboration entre le cycle secondaire II et le cycle tertiaire
 1 Les écoles moyennes cantonales d’une part, l’Université de Berne, la Haute école spécialisée bernoise
@@ -137,6 +150,7 @@ Admission
 
 une recommandation de l’école obligatoire, et dans la partie francophone du canton, à une évaluation de
 l’école obligatoire ou à un examen ou à une formation préalable reconnue.
+
 2 Pour l’admission à des formations à vocation particulière, les aptitudes correspondantes peuvent être
 
 vérifiées.
@@ -144,16 +158,12 @@ vérifiées.
 
 d’ordonnance.
 Art. 10
-Limites d’âge
-1 Sont admis à la procédure d’admission pour les formations gymnasiales ordinaires les candidats et
+Limites d'âge
+1 Des limites d'âge sont fixées pour l'admission dans les filières gymnasiales. [Teneur du 21. 9. 2011]
+2 La Direction de l'instruction publique règle les limites d'âge par voie d'ordonnance. [Teneur du 21. 9.
 
-candidates dont l’âge à l’entrée dans la formation ne dépasse pas de plus de trois ans l’âge de référence
-
-pour le degré en question.
-2 Les candidats et candidates à une formation gymnasiale spécifiquement axée sur les besoins des
-
-adultes doivent en règle générale être âgés de 19 ans au moins à l’entrée dans la formation.
-3 Dans des cas particuliers, la direction d’école peut autoriser des exceptions.
+2011]
+3 ... [Abrogé le 21. 9. 2011]
 
 Art. 11
 Lieu de la formation
@@ -213,6 +223,7 @@ reconnu.
 3 Les membres de la CCM évaluent la formation dispensée dans les gymnases en fonction de la mise en
 
 oeuvre des objectifs de formation définis dans les plans d’études pour les formations gymnasiales. A ce
+
 titre, ils ont le droit d’inspecter l'enseignement.
 4 La CCM est consultée par la Direction de l’instruction publique sur des questions de principe concernant
 
@@ -222,7 +233,6 @@ d’admission dans les hautes écoles et la reconnaissance de certificats de mat
 
 formation professionnelle.
 6 Elle statue sur la réussite ou l’échec aux examens de maturité et délivre les certificats de maturité.
-
 7 Après avoir consulté la Conférence des directions de gymnase, la CCM édicte des directives sur le
 
 déroulement et l’étendue des examens.
@@ -285,17 +295,18 @@ Formations
 
 social ou dans une combinaison des deux en conformité avec le Règlement du 12 juin 2003 de la CDIP
 concernant la reconnaissance des certificats délivrés par les écoles de culture générale [RSB 439.181.10].
-2 Elles font suite à l’enseignement de 9e année et durent trois ans jusqu’au certificat d’école de culture
+
+2 Elles font suite à l'enseignement de 9e année et durent trois ans jusqu'au certificat d'école de culture
 
 générale. [Teneur du 7. 5. 2008]
-3 Un module de maturité spécialisée fait suite à la formation en école de culture générale. Il dure au
+3 Un module de maturité spécialisée fait suite à la formation en école de culture générale et mène à la
 
-maximum une année et se présente sous la forme d’un stage accompagné et donnant lieu à un travail
-d’analyse personnel jusqu’à la maturité spécialisée. [Teneur du 7. 5. 2008]
-4 La direction d’école peut prolonger, selon les cas, jusqu’à six ans la durée des formations en école de
+maturité spécialisée. Il dure au maximum une année et se présente sous la forme d'un stage accompagné
+et donnant lieu à un travail d'analyse personnel. Si le module est intégré dans une formation tertiaire, sa
+durée dépend du plan d'études de l'institution tertiaire dispensant cette formation. [Teneur du 21. 9. 2011]
+4 La direction d'école peut prolonger, selon les cas, jusqu'à six ans la durée des formations en école de
 
 culture générale pour les élèves possédant des talents particuliers. [Ancien alinéa 3]
-
 Art. 19
 Mesures de soutien
 1 Dans les formations en école de culture générale, des cours de soutien peuvent être proposés pour
@@ -331,11 +342,11 @@ culture générale; le candidat ou la candidate doit en plus pouvoir justifier d
 4 La Direction de l’instruction publique règle les autres conditions, la procédure et la sélection en fonction
 
 des aptitudes par voie d’ordonnance. [Ancien alinéa 3]
-Art. 22
-Limite d’âge
-Sont admis à la procédure d’admission pour les formations en école de culture générale les candidats et
-candidates dont, en règle générale, l’âge à l’entrée dans la formation ne dépasse pas de plus de trois ans
-l’âge de référence pour le degré en question.
+Art. 22 [Teneur du 21. 9. 2011]
+Limite d'âge
+1 Des limites d'âge sont fixées pour l'admission aux formations en école de culture générale.
+2 La Direction de l'instruction publique règle les limites d'âge par voie d'ordonnance.
+
 Art. 23
 Lieu de la formation
 1 Les élèves fréquentent en principe l’école de culture générale choisie à l’inscription.
@@ -359,33 +370,32 @@ l’intérêt d’équilibrer les effectifs de classe.
 Art. 24
 Promotions
 La Direction de l’instruction publique règle les promotions par voie d’ordonnance.
-3.2 Commission cantonale d’examen pour les écoles de culture générale (CCECG)
+3.2 Commission cantonale d'examen pour les écoles de culture générale (CCECG)
 Art. 25
-
 Composition, organisation
-1 La CCECG se compose de
+1 La CCECG se compose de [Alinéa 1 selon teneur du 21. 9. 2011]
 
 a
 
-deux experts principaux ou expertes principales,
+des experts principaux et des expertes principales;
 
 b
 
-deux représentants ou représentantes d’établissements de formation du degré tertiaire dans les
-branches professionnelles concernées et
+d'un membre de la commission scolaire de chaque école de culture générale;
 
 c
 
-d’un membre de la commission scolaire de chaque école de culture générale.
+d'autres membres pouvant établir et entretenir les contacts avec les institutions tertiaires qui
+accueilleront les élèves après la fin de la formation.
 
-2 La Direction de l’instruction publique nomme les membres et désigne le président ou la présidente. Au
+2 La Direction de l'instruction publique nomme les membres et désigne le président ou la présidente. Au
 
 surplus, la commission se constitue elle-même.
-3 Un représentant ou une représentante de l’Office de l’enseignement secondaire du 2e degré et de la
+3 Un représentant ou une représentante de l'Office de l'enseignement secondaire du 2e degré et de la
 
-formation professionnelle et de la Conférence des directions d’école de culture générale prennent part aux
+formation professionnelle et de la Conférence des directions d'école de culture générale prennent part aux
 séances de la CCECG avec voix consultative.
-4 L’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle assure le
+4 L'Office de l'enseignement secondaire du 2e degré et de la formation professionnelle assure le
 
 secrétariat.
 Art. 26
@@ -393,29 +403,29 @@ Tâches
 1 La CCECG exerce les tâches et les attributions suivantes pour les formations en école de culture
 
 générale cantonales et pour les formations en école de culture générale dispensées par des institutions
-privées délivrant des titres de fin d’études reconnus.
+privées délivrant des titres de fin d'études reconnus.
 2 Elle dirige et coordonne les examens finaux et assure la qualité des titres délivrés.
 3 Les membres de la CCECG, les experts principaux et les expertes principales évaluent la formation
 
 dispensée dans les écoles de culture générale en fonction de la mise en œuvre des objectifs de formation
-définis dans les plans d’études pour les formations en école de culture générale. A ce titre, ils ont le droit
-d’inspecter l’enseignement.
-4 La CCECG est consultée par la Direction de l’instruction publique sur des questions de principe
+définis dans les plans d'études pour les formations en école de culture générale. A ce titre, ils ont le droit
+d'inspecter l'enseignement.
+4 La CCECG est consultée par la Direction de l'instruction publique sur des questions de principe
 
 concernant la formation en école de culture générale, la préparation et le déroulement des examens
-finaux, les conditions d'admission aux formations tertiaires et la reconnaissance de titres de fin d’études
-d’école de culture générale.
-5 La CCECG peut soumettre des propositions à l’Office de l’enseignement secondaire du 2e degré et de
+finaux, les conditions d'admission aux formations tertiaires et la reconnaissance de titres de fin d'études
+d'école de culture générale.
+5 La CCECG peut soumettre des propositions à l'Office de l'enseignement secondaire du 2e degré et de la
 
-la formation professionnelle.
-6 Elle statue sur la réussite ou l’échec aux examens finaux sanctionnant les formations des écoles de
+formation professionnelle.
+6 Elle statue sur la réussite ou l'échec aux examens finaux sanctionnant les formations des écoles de
 
-culture générale et délivre les titres de fin d’études ou les certificats correspondants.
-7 Elle désigne les experts principaux et les expertes principales pour les disciplines d’examen.
-8 Après avoir consulté la Conférence cantonale des directions d’école de culture générale, la CCECG
+culture générale et délivre les titres de fin d'études ou les certificats correspondants.
+7 ... [Abrogé le 21. 9. 2011]
+8 Après avoir consulté la Conférence cantonale des directions d'école de culture générale, la CCECG
 
-édicte des directives sur le déroulement et l’étendue des examens.
-9 Elle autorise les objectifs d’apprentissage individuels, pour autant qu’ils soient pertinents pour l’examen
+édicte des directives sur le déroulement et l'étendue des examens.
+9 Elle autorise les objectifs d'apprentissage individuels, pour autant qu'ils soient pertinents pour l'examen
 
 final.
 Art. 27
@@ -449,7 +459,7 @@ discussions sur les examens.
 2 Ils exercent également ces tâches et ces attributions pour les formations en école de culture générale
 
 dispensées par des institutions privées délivrant des titres de fin d’études reconnus.
-3.3 Examens de certificat d’école de culture générale et examens de maturité spécialisée [Teneur du
+3.3 Examens de certificat d'école de culture générale et examens de maturité spécialisée [Teneur du
 7. 5. 2008]
 
 Art. 28
@@ -473,8 +483,8 @@ examens de maturité spécialisée par voie d’ordonnance. [Teneur du 7. 5. 200
 
 de maturité spécialisée s’appliquent également aux formations dispensées par des institutions privées
 délivrant des titres de fin d’études d’école de culture générale reconnus. [Teneur du 7. 5. 2008]
-4. Autres formations générales débouchant sur des titres de fin d’études reconnus d’enseignement
-général du cycle secondaire II et formations spéciales préparant à l’entrée dans des filières de
+4. Autres formations générales débouchant sur des titres de fin d'études reconnus d'enseignement
+général du cycle secondaire II et formations spéciales préparant à l'entrée dans des filières de
 hautes écoles déterminées
 Art. 29
 Passerelle maturité professionnelle – Université
@@ -503,6 +513,7 @@ musique.
 
 écoles dans les domaines de la technique et des technologies de l’information, de l’architecture, de la
 construction et de la planification ainsi que de la santé si le monde du travail ne peut offrir suffisamment de
+
 places de stage permettant d’acquérir les qualifications nécessaires.
 3 L’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle décide des cours
 
@@ -511,7 +522,6 @@ Art. 31
 2. Compétences
 1 La Direction de l’instruction publique édicte les plans d’études pour les cours préparatoires.
 2 Elle règle la procédure d’admission et éventuellement la procédure d’examen par voie d’ordonnance.
-
 3 Dans la procédure d’admission, les aptitudes particulières peuvent être vérifiées.
 
 5. Ecoles moyennes cantonales
@@ -535,17 +545,18 @@ La Direction de l’instruction publique fixe par voie d’ordonnance les modali
 l’enseignement, en particulier au début de l’année scolaire, ainsi qu’à l’organisation de l’enseignement et
 des classes.
 Art. 34
-Temps d’enseignement
-1 L’année scolaire dans les écoles moyennes comprend 39 semaines d’école.
-2 Dans les écoles moyennes, l’enseignement a lieu en 12e année jusqu’aux examens finaux, au minimum
+Temps d'enseignement
+1 L'année scolaire dans les écoles moyennes comprend 39 semaines d'école.
+2 L'enseignement a lieu en 12e année jusqu'aux examens finaux, au minimum toutefois pendant 32
 
-toutefois pendant 32 semaines d’école.
-3 Dans les écoles de culture générale, la direction d’école peut déclarer obligatoire pour les élèves un
+semaines d'école. [Teneur du 21. 9. 2011]
+3 Durant la formation, la direction d'école peut prévoir qu'au maximum quatre semaines des vacances
 
-stage en cours de formation de quatre semaines au maximum pendant les vacances scolaires.
-4 Ce temps d’enseignement vaut également pour les formations dispensées par des institutions privées
+scolaires soient consacrées à des modules de formation et déclarer ces derniers obligatoires. [Teneur du
+21. 9. 2011]
+4 Ce temps d'enseignement vaut également pour les formations dispensées par des institutions privées
 
-subventionnées délivrant des titres de fin d’études reconnus.
+subventionnées délivrant des titres de fin d'études reconnus.
 Art. 35
 Règlement d’école
 Le règlement d’école règle en particulier
@@ -571,6 +582,7 @@ l’édiction d’autres règlements internes à l’école.
 
 Art. 36
 Conseil et surveillance
+
 1 La Section des écoles moyennes de l’Office de l’enseignement secondaire du 2e degré et de la
 
 formation professionnelle conseille et surveille les écoles moyennes.
@@ -580,9 +592,8 @@ responsable de la vérification périodique des objectifs.
 3 En tant qu’autorité de surveillance, elle a en tout temps accès aux écoles moyennes et est habilitée à
 
 consulter les dossiers tenus par celles-ci.
-5.2 Direction d’école, conférences des directions d’école
+5.2 Direction d'école, conférences des directions d'école
 Art. 37
-
 Direction d’école
 1. Membres assumant la responsabilité générale
 1 L’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle nomme les
@@ -741,6 +752,7 @@ femmes, de la zone de recrutement des écoles, ainsi que des particularités ré
 2 Le nombre de commissions scolaires, leurs compétences et le nombre de leurs membres sont réglés
 
 dans le chiffre 2 de l’annexe.
+
 3 Les membres sont nommés par la Direction de l’instruction publique sur proposition des partis
 
 cantonaux. La commission scolaire se constitue elle-même. Elle désigne le président ou la présidente et le
@@ -827,6 +839,7 @@ assumer la collaboration au niveau cantonal.
 
 Art. 48
 Collèges cantonaux de discipline
+
 1 Les enseignants et enseignantes spécialisés dans une discipline et leurs homologues des institutions
 
 privées se réunissent en collège cantonal.
@@ -835,7 +848,6 @@ privées se réunissent en collège cantonal.
 les questions relatives à l’enseignement de la discipline considérée et contribue à la mise en oeuvre des
 plans d’études cantonaux.
 Art. 49
-
 Fonction de maître ou de maîtressse de classe
 1 La direction de l’école désigne pour chaque classe un maître ou une maîtresse de classe qui, en vertu
 
@@ -902,6 +914,7 @@ Participation
 1 Les élèves ont un droit d’intervention approprié dans la définition du programme de formation et
 
 l’organisation de la vie scolaire.
+
 2 Ils envoient à la Conférence du corps enseignant et à la commission scolaire une délégation dont le
 
 nombre de participants correspond au quota fixé par le règlement de l’école.
@@ -909,7 +922,6 @@ Art. 53
 Participation à des manifestations scolaires
 La direction d’école peut déclarer obligatoire la participation à des manifestations scolaires en dehors de
 l’horaire des leçons.
-
 Art. 54
 Absences et dispenses dès la 10e année
 La Direction de l’instruction publique règle les absences et les dispenses par voie d’ordonnance.
@@ -950,7 +962,7 @@ la direction d’école ou des enseignants ou enseignantes.
 
 pourra être donnée que si toutes les mesures pédagogiques n’ont pas permis d’atteindre le but fixé ou si le
 succès de la formation ou la santé de l’élève paraissent menacés.
-6. Reconnaissance de titres de fin d’études délivrés par des institutions privées
+6. Reconnaissance de titres de fin d'études délivrés par des institutions privées
 Art. 58
 Demandes de reconnaissance
 1 Les demandes de reconnaissance de titres de fin d’études délivrés par des institutions privées sont
@@ -1037,7 +1049,7 @@ si le résultat du contrôle de qualité est à plusieurs reprises insatisfaisan
 
 7. Octroi de subventions
 Art. 62
-Formations sanctionnées par des titres de fin d’études reconnus
+Formations sanctionnées par des titres de fin d'études reconnus
 1. Principe
 1 Les subventions sont versées sous forme de montant forfaitaire par élève dont le domicile légal en
 
@@ -1045,24 +1057,24 @@ matière de subsides de formation est situé dans le canton de Berne.
 2 Les montants forfaitaires pour les subventions sont définis sur la base du coût moyen des formations
 
 cantonales correspondantes.
-3 L’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle fixe le coût moyen
+3 L'Office de l'enseignement secondaire du 2e degré et de la formation professionnelle fixe le coût moyen
 
 périodiquement. Si une formation cantonale correspondante fait défaut, il le fixe par appréciation.
-4 Sont reconnus comme frais en particulier les frais de personnel, les frais de matériel et les frais
+4 ... [Abrogé le 21. 9. 2011]
+5 ... [Abrogé le 21. 9. 2011]
 
-occasionnés par les prestations de service, les coûts d’utilisation des locaux, les provisions ainsi que les
-intérêts prévisionnels et les amortissements.
-5 La dotation totale des leçons pour les diverses disciplines prévues dans les plans d’études pour les
+Art. 63 [Teneur du 21. 9. 2011]
+2. Affectation et provisions autorisées [Teneur du 21. 9. 2011]
+1 Les institutions privées effectuent un calcul des marges contributives distinguant entre les formations
 
-formations cantonales correspondantes doit être respectée. Si la dotation est inférieure, les subventions
-doivent être réduites en conséquence.
-Art. 63
-2. Dépenses
-Les subventions ne peuvent être utilisées qu’au cours de l’exercice concerné et doivent être affectées à la
-formation correspondante.
+subventionnées et les formations non subventionnées, qu'elles soumettent au service compétent de la
+Direction de l'instruction publique.
+2 L'école peut disposer librement des excédents éventuels réalisés dans la formation gymnasiale. Ceux-ci
+
+peuvent être pris en compte pour la prochaine période de subventionnement au moment de
+l'établissement du taux de subventionnement.
 Art. 64
 Autres subventions
-
 1 Des subventions pour des formations spéciales d’institutions privées préparant à des filières de hautes
 
 écoles déterminées peuvent être versées aux conditions suivantes:
@@ -1157,6 +1169,7 @@ k
 les modalités et l’étendue de la collecte des données.
 
 Art. 67
+
 Contrats de prestations avec des institutions privées
 Les contrats de prestations conclus avec des institutions privées contiennent les indications suivantes:
 a
@@ -1267,7 +1280,6 @@ une ouverture nécessaire en soirée.
 
 delà des prestations nécessaires doivent couvrir les coûts et ne peuvent pas concurrencer les prestataires
 privés.
-
 Art. 72
 Pool de direction
 1 Pour l’accomplissement des tâches de direction, chaque école a un pool de direction exprimé en
@@ -1326,6 +1338,7 @@ et de la formation professionnelle, la direction d’école peut affecter des re
 informatique à d’autres formes d’engagement ou pour assumer d’autres tâches.
 Art. 76
 Pool spécial
+
 Pour les tâches qui ne peuvent être attribuées au pool de direction, au pool général ou au pool
 informatique, l’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle peut
 mettre à disposition des écoles, pour une durée déterminée, un pool spécial exprimé en pourcentage de
@@ -1335,12 +1348,12 @@ Art. 77
 Taxes de scolarité et de cours
 1 Les taxes de scolarité ou de cours pour les formations gymnasiales spécifiquement axées sur les
 
-besoins des adultes s’élèvent à 600 francs par semestre.
-2 Les taxes afférentes à la préparation aux examens complémentaires pour l’admission à des hautes
+besoins des adultes s'élèvent à 600 francs par semestre.
+2 Les taxes afférentes à la préparation aux examens complémentaires pour l'admission à des hautes
 
 écoles universitaires de titulaires de certificats de maturité professionnelle (passerelle maturité
-professionnelle – Université) s’élèvent à 1600 francs [Teneur du 7. 5. 2008] par semestre.
-3 Les taxes pour d’autres formations spéciales s’élèvent à:
+professionnelle – Université) s'élèvent à 1600 francs [Teneur du 7. 5. 2008] par semestre.
+3 Les taxes pour d'autres formations spéciales s'élèvent à:
 
 a
 
@@ -1355,8 +1368,13 @@ c
 
 1600 francs le premier semestre pour les cours préparatoires donnant accès aux filières de
 hautes écoles spécialisées dans les domaines de la technique et des technologies de
-l’information, de l’architecture ainsi que de la construction et de la planification. [Introduite le 17. 6.
-2009]
+l'information, de l'architecture ainsi que de la construction et de la planification; [Teneur du 21. 9.
+2011]
+
+d
+
+500 francs le cours pour les cours préparatoires donnant accès aux filières francophones de
+hautes écoles spécialisées dans le domaine de la santé. [Introduite le 21. 9. 2011]
 
 4 Les taxes de scolarité et de cours sont exigibles au début du semestre. Dans des cas motivés, les taxes
 
@@ -1414,7 +1432,6 @@ Conférence des directions d’école de culture générale.
 ou une remplaçante, le canton assume les frais de remplacement.
 10. Collaboration intercantonale
 Art. 82
-
 Elèves dont le domicile légal en matière de subsides de formation est situé hors du canton
 1 La direction d’école autorise les élèves dont le domicile légal en matière de subsides de formation est
 
@@ -1442,42 +1459,45 @@ l’écolage est pris en charge par les élèves, leurs parents ou des tiers.
 le 15 mai pour le solde.
 Art. 83
 Elèves invités
-1 La direction d’école décide de l’acceptation d’élèves invités dans les limites des places disponibles.
+1 La direction d'école peut autoriser des élèves invités à fréquenter les cours dans les limites des places
+
+disponibles. [Teneur du 21. 9. 2011]
 2 Les élèves qui fréquentent une école moyenne cantonale pendant douze mois au maximum dans le
 
-cadre d’échanges scolaires ne paient pas d’écolage.
+cadre d'échanges scolaires ne paient pas d'écolage.
 Art. 84
 Fréquentation scolaire extracantonale
-1 La Section des écoles moyennes de l’Office de l’enseignement secondaire du 2e degré et de la
+1 La Section des écoles moyennes de l'Office de l'enseignement secondaire du 2e degré et de la
 
 formation professionnelle peut sur demande, pour des élèves ayant achevé la scolarité obligatoire et dont
 le domicile légal en matière de subsides de formation est situé dans le canton, assumer tout ou partie des
-frais afférents à la fréquentation d’une formation extracantonale sanctionnée par un titre de fin d’études
+frais afférents à la fréquentation d'une formation extracantonale sanctionnée par un titre de fin d'études
 reconnu au niveau suisse, pour autant que la formation soit publique ou à vocation particulière.
-2 La demande doit être déposée auprès de la Section des écoles moyennes de l’Office de l’enseignement
+2 La demande doit être déposée auprès de la Section des écoles moyennes de l'Office de l'enseignement
 
-secondaire du 2e degré et de la formation professionnelle au plus tard soixante jours avant le début de la
-formation. Elle doit être accompagnée:
+secondaire du 2e degré et de la formation professionnelle au plus tard 120 jours [Teneur du 21. 9. 2011]
+avant le début de la formation. Elle doit être accompagnée:
 a
 
-d’une attestation qu’une admission dans la formation cantonale correspondante est possible;
+d'une attestation qu'une admission dans la formation cantonale correspondante est possible;
 
 b
 
-d’une attestation d’admission possible délivrée par l’école extracantonale précisant le montant de
-l’écolage annuel et
+d'une attestation d'admission possible délivrée par l'école extracantonale précisant le montant de
+l'écolage annuel et
 
 c
 
-d’une attestation de domicile délivrée par la commune de domicile.
+d'une attestation de domicile délivrée par la commune de domicile.
 
-3 La Section des écoles moyennes de l’Office de l’enseignement secondaire du 2e degré et de la
+3 La Section des écoles moyennes de l'Office de l'enseignement secondaire du 2e degré et de la
 
-formation professionnelle délivre la garantie de participation aux frais pour la fréquentation d’une école
-extracantonale lorsque celle-ci est beaucoup plus accessible avec les transports publics que l’école située
-dans le canton, si la formation permet de mieux encourager des talents particuliers ou s’il existe des motifs
+formation professionnelle délivre la garantie de participation aux frais pour la fréquentation d'une école
+extracantonale lorsque celle-ci est beaucoup plus accessible avec les transports publics que l'école située
+dans le canton, si la formation permet de mieux encourager des talents particuliers ou s'il existe des motifs
+
 subjectifs importants.
-4 Les dispositions de l’ordonnance sur les écolages sont applicables aux élèves faisant partie de la
+4 Les dispositions de l'ordonnance sur les écolages sont applicables aux élèves faisant partie de la
 
 scolarité obligatoire.
 11. Protection des données
@@ -1488,7 +1508,6 @@ et l’étendue des données personnelles saisies dans les écoles moyennes.
 Art. 86
 Traitement des données personnelles
 La direction d’école est responsable de l’observation des dispositions de la loi du 19 février 1986 sur la
-
 protection des données (LCPD) [RSB 152.04] lors du traitement des données personnelles à l’école.
 Art. 87
 Communication de données personnelles
@@ -1587,7 +1606,6 @@ Les règlements d’école adoptés en vertu de l’ancien droit doivent être a
 31 juillet 2010 au plus tard.
 Art. 90
 Subvention, conventions et contrats de prestations
-
 Les décisions de subvention ainsi que les conventions et contrats de prestations régis par les anciennes
 dispositions seront adaptés à la nouvelle législation à leur expiration.
 Art. 91
@@ -1626,6 +1644,7 @@ Art. 94
 Abrogation d’actes législatifs
 Les actes législatifs suivants sont abrogés:
 1. ordonnance du 27 novembre 1996 sur les écoles de maturité (OEMa) (RSB 433.111),
+
 2. ordonnance du 5 avril 2005 sur les écoles cantonales de maturité spécialisée (OEMSp) (RSB
 433.515),
 3. ordonnance du 23 juin 2004 réglant l’admission et la promotion dans les écoles cantonales
@@ -1638,7 +1657,6 @@ Au nom du Conseil-exécutif,
 le président: Gasche
 le chancelier: Nuspliger
 Annexe
-
 1. Ecoles moyennes cantonales, formations délivrées, communes-sièges (art. 32, al. 3)
 Les écoles moyennes cantonales et les formations proposées se répartissent comme suit dans le canton:
 Région
@@ -1654,6 +1672,8 @@ Bienne-Seeland
 
 Bienne-Jura
 bernois
+
+Formations
 
 Communes-sièges
 
@@ -1700,7 +1720,7 @@ gymnasiale
 Formation en
 école de
 commerce au
-sens de l’article
+sens de l'article
 63 OFOP
 
 Bienne
@@ -1719,10 +1739,15 @@ gymnasiale
 Formation en
 école de
 commerce au
-sens de l’article
+sens de l'article
 63 OFOP
 
 Bienne
+
+Classes
+décentralisées
+
+Moutier
 
 Emmental-Haute- Gymnasium
 Argovie
@@ -1731,8 +1756,6 @@ Gymnasium
 Oberaargau
 
 Oberland
-
-Formations
 
 Formation
 gymnasiale
@@ -1753,15 +1776,10 @@ gymnasiale
 Formation en
 école de
 commerce au
-sens de l’article
+sens de l'article
 63 OFOP
 
 Thoune
-
-Classes
-décentralisées
-
-Moutier
 
 Gymnasium
 Seefeld
@@ -1821,7 +1839,7 @@ une commission scolaire de sept membres pour le Gymnasium Burgdorf;
 i
 
 une commission scolaire de cinq membres pour le Gymnasium Oberaargau, complétée par
-d’autres personnes pour les affaires relatives au centre de formation du degré secondaire II,
+d'autres personnes pour les affaires relatives au centre de formation du degré secondaire II,
 Langenthal;
 
 k
@@ -1841,3 +1859,12 @@ Modifications
 ROB 08–57; en vigueur dès le 1. 8. 2008
 17.6.2009 O
 ROB 09–69; en vigueur dès le 1. 8. 2009
+21.9.2011 O
+ROB 11–108; en vigueur dès le 1. 1. 2012
+Dispositions transitoires
+
+1. La période de fonction des membres de la Commission cantonale de maturité et de la
+Commission cantonale d'examen pour les écoles de culture générale commencée le 1er août
+2011 est prolongée jusqu'au 31 décembre 2015.
+2. Les changements nécessités par la présente modification dans la composition de la Commission
+cantonale d'examen pour les écoles de culture générale sont effectués le 1er janvier 2012.

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.121"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/131613/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/131619/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23415"
 format: "pdf"
 ---
@@ -24,13 +24,25 @@ Geltungsbereich
 2 Sie gilt für die Bildungsgänge privater Anbieter, soweit die folgenden Bestimmungen dies ausdrücklich
 
 vorsehen.
-Art. 2
+Art. 2 [Fassung vom 21. 9. 2011]
 Amtsdauer der Kommissionen
 1 Die Amtsdauer der aufgrund dieser Verordnung ernannten Mitglieder kantonaler Kommissionen beträgt
 
-vier Jahre. Sie beginnt am 1. August des auf die Wahl des Grossen Rates folgenden Jahres.
-2 Zweimalige Wiederernennungen sind möglich.
+vier Jahre. Sie beginnt
+a
 
+für die Mitglieder der Schulkommissionen am 1. August des auf die Wahl des Grossen Rates
+folgenden Jahres,
+
+b
+
+für die Mitglieder der Kantonalen Maturitätskommission und der Kantonalen Prüfungskommission
+Fachmittelschulen am 1. Januar des auf die Wahl des Grossen Rates folgenden Jahres.
+
+2 Die Amtsdauer der Mitglieder der Schulkommissionen kann zweimal erneuert werden.
+3 Für die Mitglieder der Kantonalen Maturitätskommission und der Kantonalen Prüfungskommission
+
+Fachmittelschulen besteht keine Amtszeitbeschränkung.
 Art. 3
 Zusammenarbeit zwischen der Sekundarstufe II und der Tertiärstufe
 1 Die kantonalen Mittelschulen einerseits, die Universität Bern, die Berner Fachhochschule und die
@@ -62,6 +74,7 @@ Bildungsangebot
 Schwerpunktfächern gemäss dem Reglement vom 16. Januar 1995 über die Anerkennung von
 gymnasialen Maturitätsausweisen (Maturitäts-Anerkennungsreglement, MAR [BSG 439.181.2]) angeboten
 oder sichergestellt.
+
 2 Das Bildungsangebot umfasst weiter gymnasiale Bildungsgänge, die
 
 a
@@ -141,19 +154,16 @@ Volksschule oder aufgrund einer Prüfung oder einer anerkannten Vorbildung.
 2 Für die Aufnahme in besondere Bildungsgänge kann zusätzlich die entsprechende Eignung abgeklärt
 
 werden.
+
 3 Die Erziehungsdirektion regelt das Verfahren und die Eignungsabklärung durch Verordnung.
 
 Art. 10
 Altersgrenzen
-1 Zum Aufnahmeverfahren für die ordentlichen gymnasialen Bildungsgänge werden Bewerberinnen und
+1 Für die Aufnahme in gymnasiale Bildungsgänge werden Altersgrenzen festgelegt. [Fassung vom 21. 9.
 
-Bewerber zugelassen, deren Alter beim Eintritt nicht mehr als drei Jahre über dem Referenzalter für die
-betreffende Stufe liegt.
-
-2 Bewerberinnen und Bewerber für einen gymnasialen Bildungsgang, der spezifisch auf die Bedürfnisse
-
-Erwachsener ausgerichtet ist, müssen beim Eintritt in der Regel mindestens 19 Jahre alt sein.
-3 In besonderen Fällen kann die Schulleitung Ausnahmen bewilligen.
+2011]
+2 Die Erziehungsdirektion regelt die Altersgrenzen durch Verordnung. [Fassung vom 21. 9. 2011]
+3 ... [Aufgehoben am 21. 9. 2011]
 
 Art. 11
 Schulungsort
@@ -217,6 +227,7 @@ gymnasialen Bildungsgänge, die Vorbereitung und die Durchführung der Maturitä
 Bedingungen für die Aufnahme an die Hochschulen und die Anerkennung gymnasialer
 Ausbildungsabschlüsse betreffen.
 5 Die KMK kann Anträge an das Mittelschul- und Berufsbildungsamt stellen.
+
 6 Sie entscheidet über das Bestehen oder Nichtbestehen der Maturitätsprüfungen und stellt die
 
 Maturitätsausweise aus.
@@ -284,9 +295,12 @@ der Abschlüsse von Fachmittelschulen vom 12. Juni 2003 [BSG 439.181.10] angebot
 2 Sie schliessen an den Unterricht im 9. Schuljahr an und dauern bis zum Abschluss mit
 
 Fachmittelschulausweis drei Jahre. [Fassung vom 7. 5. 2008]
-3 Im Anschluss daran führt ein höchstens ein Jahr dauerndes Fachmaturitätsmodul in Form eines
+3 Im Anschluss daran führt ein Fachmaturitätsmodul in Form eines begleiteten und reflektierten
 
-begleiteten und reflektierten Praktikums zum Abschluss mit Fachmaturität. [Fassung vom 7. 5. 2008]
+Praktikums zum Abschluss mit Fachmaturität. Das Fachmaturitätsmodul dauert höchstens ein Jahr. Ist das
+Fachmaturitätsmodul in eine tertiäre Ausbildung integriert, richtet sich die Dauer nach dem Studienplan der
+betreffenden tertiären Institution. [Fassung vom 21. 9. 2011]
+
 4 Für besonders Begabte, die einen Fachmittelschulbildungsgang besuchen, kann die Schulleitung die
 
 Dauer individuell bis höchstens sechs Jahre verlängern. [Entspricht dem bisherigen Absatz 3]
@@ -323,11 +337,11 @@ zudem muss die Bewerberin oder der Bewerber einen Praktikumsplatz vorweisen kön
 4 Die Erziehungsdirektion regelt die weiteren Voraussetzungen, das Verfahren und die Eignungsabklärung
 
 durch Verordnung. [Entspricht dem bisherigen Absatz 3]
-Art. 22
+Art. 22 [Fassung vom 21. 9. 2011]
 Altersgrenze
-Zum Aufnahmeverfahren für die Fachmittelschulbildungsgänge werden Bewerberinnen und Bewerber
-zugelassen, deren Alter beim Eintritt in der Regel nicht mehr als drei Jahre über dem Referenzalter für die
-betreffende Stufe liegt.
+1 Für die Aufnahme in Fachmittelschulbildungsgänge werden Altersgrenzen festgelegt.
+2 Die Erziehungsdirektion regelt die Altersgrenzen durch Verordnung.
+
 Art. 23
 Schulungsort
 1 Die Schülerinnen und Schüler besuchen grundsätzlich die bei der Anmeldung gewählte
@@ -354,22 +368,23 @@ Art. 24
 Promotionen
 Die Erziehungsdirektion regelt die Promotionen durch Verordnung.
 3.2 Kantonale Prüfungskommission Fachmittelschulen (KPFMS)
+
 Art. 25
 Zusammensetzung, Organisation
-1 Die KPFMS setzt sich zusammen aus
+1 Die KPFMS setzt sich zusammen aus [Absatz 1 Fassung vom 21. 9. 2011]
 
 a
 
-zwei Hauptexpertinnen oder Hauptexperten,
+den Hauptexpertinnen und Hauptexperten,
 
 b
 
-zwei Vertreterinnen oder Vertretern von tertiären Ausbildungsstätten aus dem Bereich der
-Berufsfelder und
+je einem Mitglied der Schulkommission pro Fachmittelschule,
 
 c
 
-je einem Mitglied der Schulkommission pro Fachmittelschule.
+weiteren Mitgliedern, die eine Vernetzung mit den abnehmenden tertiären Institutionen
+ermöglichen.
 
 2 Die Erziehungsdirektion ernennt die Mitglieder und bestimmt die Präsidentin oder den Präsidenten. Im
 
@@ -400,7 +415,7 @@ Fachmittelschulabschlüssen betreffen.
 6 Sie entscheidet über das Bestehen oder Nichtbestehen der Abschlussprüfungen der
 
 Fachmittelschulbildungsgänge und stellt die entsprechenden Ausweise oder Zeugnisse aus.
-7 Sie bezeichnet die Hauptexpertinnen und Hauptexperten für die Prüfungsfächer.
+7 ... [Aufgehoben am 21. 9. 2011]
 8 Sie erlässt nach Anhören der Konferenz der Leitungen der Fachmittelschulen Weisungen zum
 
 Prüfungsablauf und Prüfungsumfang.
@@ -437,6 +452,7 @@ können die Fachlehrkräfte zu Besprechungen über die Prüfungen aufbieten.
 
 Anbieter mit anerkannten Abschlüssen wahr.
 3.3 Fachmittelschulausweis- und Fachmaturitätsprüfungen [Fassung vom 7. 5. 2008]
+
 Art. 28
 1 Die Fachmittelschulausweisprüfungen finden in sechs Fächern statt. In Sprachfächern wird schriftlich
 
@@ -445,7 +461,6 @@ und mündlich, in den übrigen Fächern schriftlich oder mündlich geprüft.
 
 Fachmittelschulbildungsgangs durchgeführt. Die Erziehungsdirektion kann durch Verordnung für
 Bildungsgänge mit besonderen Aufgaben angepasste Regelungen treffen.
-
 3 Für die Fachmittelschulausweis- und die Fachmaturitätsprüfungen gelten die Bestehensnormen nach
 
 Artikel 13 und 17 des Reglements vom 12. Juni 2003 über die Anerkennung der Abschlüsse von
@@ -516,12 +531,12 @@ Schuljahresbeginn, zur Unterrichts- und Klassenorganisation.
 Art. 34
 Unterrichtszeit
 1 Die jährliche Unterrichtszeit an den Mittelschulen beträgt 39 Schulwochen.
-2 An Mittelschulen findet der Unterricht im 12. Schuljahr bis zu den Abschlussprüfungen, mindestens
+2 Der Unterricht findet im 12. Schuljahr bis zu den Abschlussprüfungen, mindestens jedoch während 32
 
-jedoch während 32 Schulwochen statt.
-3 An Fachmittelschulen kann die Schulleitung im Verlauf der Ausbildung während der Schulferien für
+Schulwochen statt. [Fassung vom 21. 9. 2011]
+3 Im Verlauf der Ausbildung kann die Schulleitung höchstens vier Wochen der Schulferien für besondere
 
-Schülerinnen und Schüler höchstens vier Praktikumswochen als obligatorisch erklären.
+Ausbildungsmodule vorsehen und für obligatorisch erklären. [Fassung vom 21. 9. 2011]
 4 Diese Unterrichtszeit gilt auch für Bildungsgänge privater Anbieter mit anerkanntem Abschluss, sofern
 
 sie Beiträge erhalten.
@@ -569,6 +584,7 @@ Schulleitung
 Schulleitung ein Mitglied, welches die Schule gegen aussen vertritt.
 Art. 38
 2. Aufgaben
+
 1 Die Schulleitung ist verantwortlich für die Leitung der Schule gemäss Artikel 89 der Verordnung vom 28.
 
 März 2007 über die Anstellung der Lehrkräfte (LAV [BSG 430 251.0])
@@ -664,6 +680,7 @@ Konferenz der Leitungen der Fachmittelschulen (KLFMS)
 
 Leitungen der privaten Fachmittelschulen mit kantonal anerkanntem Fachmittelschulabschluss bilden die
 Konferenz der Leitungen der Fachmittelschulen.
+
 2 Die Konferenz der Leitungen der Fachmittelschulen gibt sich ein Geschäftsreglement, das vom
 
 Mittelschul- und Berufsbildungsamt genehmigt wird.
@@ -759,6 +776,7 @@ vermittelt im Falle von Konflikten zwischen Schulleitung und Lehrkräften oder z
 Schulleitung und Schülerinnen und Schülern.
 
 3 Sie nimmt die Aufgaben der Volksschulgesetzgebung für Klassen innerhalb der Schulpflicht wahr.
+
 4 Vor wichtigen Beschlüssen, die den Aufgabenkreis der Lehrerkonferenz betreffen, holt die
 
 Schulkommission deren Stellungnahme ein.
@@ -766,7 +784,6 @@ Schulkommission deren Stellungnahme ein.
 
 Art. 46
 Schweigepflicht
-
 Wer an einer Schulkommissionssitzung teilnimmt, hat über Angelegenheiten, die ihrer Natur nach oder
 Kraft besonderer Vorschrift geheim zu halten sind, Dritten gegenüber zu schweigen. Dies gilt ebenfalls für
 Personen, die durch ihre Delegation oder das Protokoll über die Verhandlungen orientiert werden.
@@ -833,13 +850,13 @@ und Wahlrecht.
 
 Gestaltung des Bildungsgangs und den Schulbetrieb betreffen, mit vollem Stimm- und Wahlrecht teil. Die
 Vertretung nimmt nicht teil bei Geschäften, die Lehrkräfte, Schülerinnen oder Schüler persönlich betreffen.
+
 Art. 51
 2. Aufgaben
 1 Die Lehrerkonferenz befasst sich mit allen grundsätzlichen Fragen, die sich auf die Schule als Ganzes
 
 oder auf einzelne Schülerinnen und Schüler beziehen. Sie behandelt insbesondere Fragen der Qualität
 des Unterrichts und der Schulentwicklung.
-
 2 Sie stellt der Schulleitung die Anträge zu den Promotionen.
 3 Sie bestimmt die im Schulreglement festgelegte Anzahl Vertreterinnen und Vertreter in der
 
@@ -894,6 +911,7 @@ Information
 
 die Ausbildung, insbesondere über den Lehrplan, die Schulanlässe, die Promotionen, die Prüfungen und
 die Abschlussbestimmungen.
+
 2 Sie nehmen bei ungenügenden Leistungen oder auffälligem Verhalten der Schülerinnen und Schüler
 
 Kontakt mit den Eltern auf.
@@ -903,7 +921,6 @@ Verhalten ihrer Kinder zu informieren.
 4 Bei mündigen Schülerinnen und Schülern erfolgt die Information mit deren Zustimmung. Fehlt sie, darf
 
 eine Information nur erfolgen, wenn alle pädagogischen Massnahmen nicht zum Ziel geführt haben und
-
 der Bildungserfolg oder die Gesundheit der Schülerin oder des Schülers gefährdet erscheint.
 6. Anerkennen von Ausbildungsabschlüssen privater Anbieter
 Art. 58
@@ -987,6 +1004,7 @@ das Ergebnis der Qualitätsprüfung wiederholt negativ ausgefallen ist.
 
 7. Gewähren von Beiträgen
 Art. 62
+
 Bildungsgänge mit anerkannten Ausbildungsabschlüssen
 1. Grundsatz
 1 Die Beiträge werden pauschal pro Schülerin und Schüler mit stipendienrechtlichem Wohnsitz im Kanton
@@ -998,17 +1016,18 @@ entsprechenden kantonalen Bildungsangebote.
 3 Das Mittelschul- und Berufsbildungsamt bestimmt die durchschnittlichen Kosten periodisch. Fehlt ein
 
 entsprechendes kantonales Angebot, legt es diese durch eine Schätzung fest.
-4 Als Kosten werden insbesondere Personal-, Sach- und Dienstleistungskosten, Raumkosten,
+4 ... [Aufgehoben am 21. 9. 2011]
+5 ... [Aufgehoben am 21. 9. 2011]
 
-Rückstellungen sowie kalkulatorische Zinsen und Abschreibungen einbezogen.
-5 Die in den Lehrplänen für die entsprechenden kantonalen Bildungsgänge vorgesehene Summe der
+Art. 63 [Fassung vom 21. 9. 2011]
+2. Zweckbindung und zulässige Rückstellungen
+1 Die privaten Anbieter führen eine Deckungsbeitragsrechnung, in der zwischen den subventionierten und
 
-Lektionendotationen für die einzelnen Fachbereiche ist einzuhalten. Bei einer geringeren Dotation erfolgt
-eine entsprechende Kürzung der Beiträge.
-Art. 63
-2. Ausgaben
-Beiträge dürfen nur im betreffenden Rechnungsjahr verwendet und müssen für den entsprechenden
-Bildungsgang eingesetzt werden.
+nicht subventionierten Bildungsgängen unterschieden wird, und legen diese der zuständigen Stelle der
+Erziehungsdirektion offen.
+2 Über allfällige Überschüsse im gymnasialen Bildungsgang kann die Schule frei verfügen. Sie können bei
+
+der Festlegung des Subventionssatzes für die nächste Subventionsperiode mitberücksichtigt werden.
 Art. 64
 Weitere Beiträge
 1 Beiträge an spezielle Bildungsgänge privater Anbieter, die auf bestimmte Hochschulstudiengänge
@@ -1179,6 +1198,7 @@ orientiert sich dabei an den kantonalen Qualitätsstandards.
 9.1 Allgemeine Bestimmungen
 Art. 70
 Kantonale Anbieterinnen und Anbieter
+
 Der Kanton trägt die Kosten des Leistungsangebots nach Abzug der Beiträge anderer Kantone, der
 Schul- und Kursgebühren sowie weiterer Erlöse.
 Art. 71
@@ -1258,13 +1278,13 @@ zur Verfügung gestellt.
 2 Das Mittelschul- und Berufsbildungsamt berechnet die Ressourcen des Informatikpools einer Schule
 
 nach der Anzahl unterstützungsberechtigter Informatikgeräte.
+
 3 Mit Bewilligung der Abteilung Mittelschulen des Mittelschul- und Berufsbildungsamts kann die
 
 Schulleitung Ressourcen aus dem Informatikpool für andere Anstellungsformen oder für die Wahrnehmung
 weiterer Aufgaben einsetzen.
 Art. 76
 Sonderpool
-
 Für Aufgaben, die nicht dem Schulleitungspool, dem Schulpool oder dem Informatikpool zugeordnet
 werden können, kann das Mittelschul- und Berufsbildungsamt den Schulen zeitlich befristet einen
 Sonderpool in Beschäftigungsgradprozenten zur Verfügung stellen.
@@ -1293,7 +1313,12 @@ c
 
 für Vorbereitungskurse auf Fachhochschulstudiengänge in den Bereichen Technik und
 Informationstechnologie, Architektur, Bau- und Planungswesen 1600 Franken im ersten
-Semester. [Eingefügt am 17. 6. 2009]
+Semester, [Fassung vom 21. 9. 2011]
+
+d
+
+für Vorbereitungskurse auf französischsprachige Fachhochschulstudiengänge im Bereich
+Gesundheit 500 Franken für den ganzen Kurs. [Eingefügt am 21. 9. 2011]
 
 4 Die Schul- und Kursgebühren werden auf Semesterbeginn fällig. In begründeten Fällen können die
 
@@ -1321,6 +1346,7 @@ Weitere Gebühren
 Für weitere Gebühren gelten die kantonalen Gebührenvorschriften gemäss GebV.
 9.3 Entschädigungen und Spesen
 Art. 81
+
 Kommissionen, Expertinnen und Experten
 1 Die Erziehungsdirektion regelt durch Verordnung die Entschädigungen und Spesen
 
@@ -1379,9 +1405,9 @@ die Schülerinnen und Schüler, deren Eltern oder Dritte das Schulgeld übernehm
 für den Restbetrag.
 Art. 83
 Gastschülerinnen und Gastschüler
-1 Die Schulleitung entscheidet über die Aufnahme von Gastschülerinnen und Gastschülern im Rahmen
+1 Die Schulleitung kann im Rahmen der verfügbaren Plätze den Besuch des Unterrichts für
 
-der verfügbaren Plätze.
+Gastschülerinnen und Gastschüler bewilligen. [Fassung vom 21. 9. 2011]
 2 Gastschülerinnen und Gastschüler, welche im Rahmen des Jugendaustausches für höchstens zwölf
 
 Monate eine kantonale Mittelschule besuchen, zahlen kein Schulgeld.
@@ -1392,9 +1418,9 @@ Ausserkantonaler Schulbesuch
 ausserhalb der Schulpflicht mit stipendienrechtlichem Wohnsitz im Kanton auf Gesuch hin die Kosten für
 den Besuch eines ausserkantonalen Bildungsgangs mit schweizerisch anerkanntem Abschluss ganz oder
 teilweise übernehmen, sofern der Bildungsgang öffentlich ist oder besondere Aufgaben erfüllt.
-2 Das Gesuch ist spätestens 60 Tage vor Ausbildungsbeginn bei der Abteilung Mittelschulen des
+2 Das Gesuch ist spätestens 120 Tage [Fassung vom 21. 9. 2011] vor Ausbildungsbeginn bei der Abteilung
 
-Mittelschul- und Berufsbildungsamts einzureichen. Dem Gesuch sind beizulegen
+Mittelschulen des Mittelschul- und Berufsbildungsamts einzureichen. Dem Gesuch sind beizulegen
 a
 
 eine Bestätigung, dass eine Aufnahme in den entsprechenden kantonalen Bildungsgang möglich
@@ -1417,7 +1443,6 @@ Ausbildung verbinden lässt oder wenn wichtige subjektive Gründe vorliegen.
 4 Für Schülerinnen und Schüler innerhalb der Schulpflicht gelten die Bestimmungen der
 
 Schulgeldverordnung.
-
 11. Datenschutz
 Art. 85
 Datensammlung
@@ -1560,13 +1585,13 @@ Berufsberatung (BerV) [BSG 435.111]
 Art. 94
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
+
 1. Maturitätsschulverordnung vom 27. November 1996 (MaSV) (BSG 433.111)
 2. Verordnung vom 5. April 2005 über die kantonalen Fachmittelschulen mit Fachmaturität (FMSV)
 (BSG 433.515)
 3. Verordnung vom 23. Juni 2004 über die Aufnahmen und Promotionen an den kantonalen
 Fachmittelschulen mit Fachmaturität (AFMSV) (BSG 433.521).
 Art. 95
-
 Inkrafttreten
 Diese Verordnung tritt am 1. August 2008 in Kraft.
 Bern, 7. November 2007
@@ -1693,9 +1718,10 @@ Gymnasialer Bildungsgang
 
 Interlaken
 
+2. Schulkommissionen (Art. 44 Abs. 2)
+
 Saanen
 
-2. Schulkommissionen (Art. 44 Abs. 2)
 Für die kantonalen Mittelschulen werden die folgenden Schulkommissionen eingesetzt:
 a
 
@@ -1752,3 +1778,13 @@ BAG 08–9, in Kraft am 1. 8. 2008
 BAG 08–57, in Kraft am 1. 8. 2008
 17.6.2009 V
 BAG 09–69, in Kraft am 1. 8. 2009
+21.9.2011 V
+BAG 11–108, in Kraft am 1. 1. 2012
+Übergangsbestimmungen
+1. Die seit dem 1. August 2011 laufende Amtsdauer der Mitglieder der Kantonalen
+Maturitätskommission und der Kantonalen Prüfungskommission Fachmittelschulen wird bis am
+31. Dezember 2015 verlängert.
+2
+
+Die aufgrund dieser Änderung nötige Ergänzung der Kantonalen Prüfungskommission
+Fachmittelschulen wird auf den 1. Januar 2012 vorgenommen.
