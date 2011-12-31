@@ -4,8 +4,8 @@ sr: "410.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/107"
 title: "Legge federale del 5 ottobre 2007 concernente i sussidi a progetti comuni della Confederazione e dei Cantoni per la gestione dello spazio formativo svizzero"
 lang: "it"
-version: "2008-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/107/20080225/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-107-20080225-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/107/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-107-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ dello spazio formativo svizzero
 
 410.1
 
-del 5 ottobre 2007 (Stato 25 febbraio 2008)
+del 5 ottobre 2007 (Stato 1° gennaio 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 61a capoverso 2 e 65 capoverso 1 della Costituzione federale1;
@@ -70,17 +70,22 @@ FF 2007 1131
 1
 
 410.1
+
+Spazio formativo svizzero
+
 Art. 4
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 3 La presente legge ha effetto sino al 31 dicembre 2011.
+4 La durata di validità della presente legge è prorogata sino al 31 dicembre 2012.3
 
-Data d'entrata in vigore: 25 febbraio 20083
+Data d'entrata in vigore: 25 febbraio 20084
 
 3
+4
 
 2
 
-DCF del 13 feb. 2008 (RU 2008 430).
-
-Spazio formativo svizzero
+Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
+(RU 2012 1187; FF 2011 689).
+DCF del 13 feb. 2008.
