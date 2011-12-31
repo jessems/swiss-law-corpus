@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/670"
 title: "Ordinanza del 26 settembre 2008 sulla tassa per il risanamento dei siti contaminati (OTaRSi)"
 short: "OTaRSi"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/670/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-670-20090101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/670/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-670-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla tassa per il risanamento dei siti contaminati
 814.681
 
 (OTaRSi)
-del 26 settembre 2008 (Stato 1° gennaio 2009)
+del 26 settembre 2008 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 32e capoversi 1, 2 e 5 della legge del 7 ottobre 19831 sulla protezione
@@ -470,27 +470,7 @@ il ricavato della tassa.
 lare, provvedono a informarlo tempestivamente quando accertano che persone
 soggette all’obbligo di pagare la tassa hanno fornito dichiarazioni incomplete o non
 veritiere.
-Art. 18
-
-Commissione tecnica
-
-1 Per fornire consulenza all’UFAM nella trattazione delle richieste d’indennità viene
-
-istituita una commissione.
-2 La
-
-commissione valuta le questioni di principio riguardanti la compatibilità
-ambientale, l’economicità e la tecnica dei provvedimenti d’indagine, di sorveglianza
-e di risanamento.
-
-3 Nella
-
-commissione sono rappresentati l’UFAM (due membri e presidenza), i
-Cantoni (quattro membri) e l’economia (quattro membri).
-
-4 Il DATEC nomina i membri della commissione. L’UFAM convoca quest’ultima
-
-secondo le necessità.
+Art. 187
 
 Capitolo 5: Disposizioni finali
 Art. 19
@@ -518,66 +498,38 @@ b.
 i rifiuti che, dopo essere stati esportati per essere riciclati o trattati, vengono
 depositati a titolo definitivo all’estero entro il 31 dicembre 2009.
 
-7
-
-814.681
 Art. 21
-
-Protezione dell'equilibrio ecologico
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2009.
 
-8
+7
 
-Tassa per il risanamento dei siti contaminati
+Abrogato dal n. I 7.3 dell’O del 9 nov. 2011 (Verifica delle commissioni
+extraparlamentari), con effetto dal 1° gen. 2012 (RU 2011 5227).
+
+7
 
 814.681
+
+Protezione dell'equilibrio ecologico
+
 Allegato
 (art. 19)
 
 Abrogazione e modifica del diritto vigente
 I
-L’ordinanza del 5 aprile 20007 sulla tassa per il risanamento dei siti contaminati è
+L’ordinanza del 5 aprile 20008 sulla tassa per il risanamento dei siti contaminati è
 abrogata.
 II
 Le ordinanze sotto riportate sono modificate come segue:
+…9
 
-1. Ordinanza tecnica del 10 dicembre 19908 sui rifiuti
-Art. 3 cpv. 7
-…
-Art. 9 cpv. 1 lett. a
-Concerne soltanto i testi tedesco e francese.
-Art. 16 cpv. 2 lett. f e cpv. 3 lett. d
-Concerne soltanto i testi tedesco e francese.
-Allegati 1–3
-…
-
-2. Ordinanza del 26 agosto 19989 sul risanamento dei siti inquinati
-Art. 12
-…
-Art. 16
-…
-
-7
 8
 9
 
+8
+
 [RU 2000 1398, 2007 4525 n. II. 6]
-RS 814.600. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 814.680. Le modifiche qui appresso sono inserite nell’O menzionata.
-
-9
-
-814.681
-Art. 19
-…
-Art. 21 cpv. 1 e 1bis
-…
-Allegati 1 e 3
-…
-
-10
-
-Protezione dell'equilibrio ecologico
+La mod. può essere consultata alla RU 2008 4771.
