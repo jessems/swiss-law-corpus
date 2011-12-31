@@ -1,24 +1,24 @@
 ---
 jurisdiction: "BS"
 number: "772.420"
-title: "Ausführungsbestimmungen der IWB Industrielle Werke Basel betreffend Netznutzungsentgelte"
+title: "Gebührentarif der IWB Industrielle Werke Basel betreffend die Nutzung des Netzes für elektrische Energie"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/19991/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/19993/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4609"
 format: "pdf"
 ---
 
-Netznutzungsentgelte: AB
+Netznutzung elektrische Energie: Gebührentarif
 
 772.420
 
-Ausführungsbestimmungen der IWB Industrielle Werke Basel
-betreffend Netznutzungsentgelte 1)
-Vom 10. Dezember 2010 (Stand 1. Januar 2011)
+Gebührentarif der IWB Industrielle Werke Basel betreffend
+die Nutzung des Netzes für elektrische Energie 1)
+Vom 4. Juli 2011 (Stand 1. Januar 2012)
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 gestützt auf § 10 Abs. 2 lit. h und § 23 Abs. 1 lit. b des Gesetzes
-über die Industriellen Werke Basel (IWBGesetz) vom 11. Februar
+über die Industriellen Werke Basel (IWB-Gesetz) vom 11. Februar
 2009 2),
 beschliesst:
 
@@ -37,7 +37,6 @@ sind in den Ausführungsbestimmungen betreffend die Abgabe von
 Elektrizität festgelegt.
 3
 Über die Zuteilung einer Verbrauchsstelle zu einer Netzebene entscheiden die IWB aufgrund netztopologischer Anforderungen abschliessend.
-
 1
 
 § 2.
@@ -47,28 +46,22 @@ Grundsätze der Tarifgestaltung
 Die Tarife für die Netznutzung bestehen entweder aus Einfachtarifen in Rp./kWh oder aus nach Zeiten differenzierten Doppeltarifen
 (Normal und Spartarif) in Rp./kWh.
 2
-Für Bezugsstellen mit einer Bezügersicherung kleiner 100A ist für
+Für Bezugsstellen mit einer Bezügersicherung kleiner 100 A ist für
 die Bemessung des Netznutzungsentgelts die Höhe des Wirkenergieverbrauchs massgebend.
 3
-Für Bezugsstellen mit einer Bezügersicherung gleich 100A ist für die
-Bemessung des Netznutzungsentgelts zusätzlich die höchste monatlich
-beanspruchte viertelstündige Wirkleistung während der Normaltarifzeit massgebend.
+Für Bezugsstellen mit einer Bezügersicherung gleich 100 A ist für
+die Bemessung des Netznutzungsentgelts zusätzlich die höchste monatlich beanspruchte viertelstündige Wirkleistung während der Normaltarifzeit massgebend.
 4
-Für Bezugsstellen mit einer Bezügersicherung grösser 100A kann für
-die Bemessung des Netznutzungsentgelts zusätzlich die Höhe des
+Für Bezugsstellen mit einer Bezügersicherung grösser 100 A kann
+für die Bemessung des Netznutzungsentgelts zusätzlich die Höhe des
 Blindenergieverbrauchs berücksichtigt werden.
-
 1
 
 1)
 2)
 
-Vom Regierungsrat genehmigt am 22. 2. 2011.
-SG 772.300.
-
-1.1.2011
-
-86
+Vom Regierungsrat genehmigt am 30. 8. 2011.
+SG 772.300
 
 1
 
@@ -76,16 +69,16 @@ SG 772.300.
 
 Energie- und Wasserversorgung
 
-5
 Für Bezugsstellen ohne oder mit sehr geringem Energieverbrauch
 wird für die Bemessung des Netznutzungsentgelts ein Minimalentgelt
 in Rechnung gestellt.
 6
 Die Tarife für elektrische Energie sind im Gebührentarif für elektrische Energie geregelt.
 7
-Die IWB können zu gross oder zu klein dimensionierte Messeinrichtungen von Netznutzerinnen und Netznutzern auf die tatsächlich bezogene Leistung jederzeit zu Lasten der Netznutzerin resp. des Netznutzers umbauen lassen. Die jährliche Höchstleistung bei einer Bezügersicherung von grösser oder gleich 300A muss mindestens 145 kW
+Die IWB können zu gross oder zu klein dimensionierte Messeinrichtungen von Netznutzerinnen und Netznutzern auf die tatsächlich bezogene Leistung jederzeit zu Lasten der Netznutzerin resp. des Netznutzers umbauen lassen. Die jährliche Höchstleistung bei einer Bezügersicherung von grösser oder gleich 300 A muss mindestens 145 kW
 betragen. Wird dies nicht erreicht, so wird der Tarif in diesem Fall
 entsprechend angepasst.
+5
 
 § 3.
 
@@ -115,7 +108,6 @@ Bestimmung der Höchstleistung
 
 Die beanspruchte viertelstündige Höchstleistung wird monatlich
 während der Normaltarifzeit ermittelt.
-
 1
 
 § 6.
@@ -124,7 +116,6 @@ Blindenergiebezug
 
 Ist der Blindenergiebezug grösser als 50% des Wirkenergiebezuges,
 wird der die Hälfte des Wirkenergiebezuges übersteigende Blindenergiebezug mit 3.00 Rp./kVarh in Rechnung gestellt.
-
 1
 
 § 7.
@@ -139,14 +130,13 @@ Kanton zusätzlich eine Förderabgabe.
 3
 Gemäss §§ 17–27 Energiegesetz vom 9. September 1998 erhebt der
 Kanton zusätzlich eine Lenkungsabgabe in Rp./kWh.
-
 1
 
 2
 
 772.420
 
-Netznutzungsentgelte: AB
+Netznutzung elektrische Energie: Gebührentarif
 
 Die Finanzierung der bundesrechtlich vorgeschriebenen kostendekenden Einspeisevergütung (KEV) wird zusätzlich zu den Netznutzungsentgelten erhoben.
 4
@@ -170,22 +160,23 @@ Netzebene 5
 c)
 Netzebene 7
 0.46 Rp./kWh
-(mit Leistungsmessung und Absicherung >=300A)
+(mit Leistungsmessung und Absicherung >=300 A)
 d)
 Netzebene 7
 0.80 Rp./kWh
-(mit Leistungsmessung und Absicherung <300A und >100A)
+(mit Leistungsmessung und Absicherung <300 A und >100 A)
 e)
 Netzebene 7
 0.80 Rp./kWh
-(ohne Leistungsmessung und Absicherung <100A Zone 1)
+(ohne Leistungsmessung und Absicherung <100 A Zone 1)
 f)
 Netzebene 7
 0.80 Rp./kWh
-(ohne Leistungsmessung und Absicherung <100A Zone 2)
+(ohne Leistungsmessung und Absicherung <100 A Zone 2)
 3
 Kosten für Systemdienstleistungen an die Swissgrid:
-– Systemdienstleistung 0.77 Rp./kWh
+- Systemdienstleistung
+0.46 Rp./kWh
 1
 
 II. Netznutzungsentgelt Netzebene 7 (Niederspannungsebene)
@@ -195,13 +186,17 @@ A. Netzebene 7 ohne Leistungsmessung
 Definition
 
 Diese Netzebene entspricht dem Verteilnetz kleiner 1000 Volt AC
-mit direktem Anschluss an das öffentliche Versorgungsnetz sowie einer Bezugstelle mit einer Bezügersicherung kleiner 100A. Die Tarife
+mit direktem Anschluss an das öffentliche Versorgungsnetz sowie einer Bezugstelle mit einer Bezügersicherung kleiner 100 A. Die Tarife
 richten sich nach den folgenden §§ 10 bis 12.
-
 1
 
 § 10.
 1
+
+§ 11.
+1
+
+Einfachtarif
 
 Der Einfachtarif beträgt
 a)
@@ -209,10 +204,8 @@ bis und mit 7500 kWh
 b)
 ab 7500 kWh
 
-§ 11.
-1
-
-Einfachtarif
+11.00 Rp./kWh
+9.80 Rp./kWh
 
 Doppeltarif
 
@@ -220,14 +213,7 @@ Der Doppeltarif beträgt
 a)
 als Normaltarif bis und mit 4500 kWh
 
-1.1.2011
-
-11.80 Rp./kWh
-10.60 Rp./kWh
-
-86
-
-12.90 Rp./kWh
+12.00 Rp./kWh
 
 3
 
@@ -247,13 +233,11 @@ als Spartarif ab 4500 kWh
 
 Minimalentgelt
 
-11.70 Rp./kWh
-4.40 Rp./kWh
-4.00 Rp./kWh
+10.90 Rp./kWh
+4.10 Rp./kWh
+3.70 Rp./kWh
 
-Für jede Bezugsstelle werden mindestens CHF 8.00 pro Monat in
-Rechnung gestellt.
-
+Für jede Bezugsstelle werden mindestens CHF 8 pro Monat in Rechnung gestellt.
 1
 
 B. Netzebene 7 mit Leistungsmessung
@@ -264,8 +248,7 @@ Definition
 
 Die Bestimmungen dieser Netzebene kommen beim Verteilnetz
 kleiner 1000 Volt AC mit direktem Anschluss an das öffentliche Versorgungsnetz sowie einer Bezugsstelle mit einer Bezügersicherung
-grösser oder gleich 100A bis kleiner 300A zur Anwendung. Die Tarife
-richten sich nach den folgenden §§ 14 bis 16.
+grösser oder gleich 100 A bis kleiner 300 A zur Anwendung. Die Tarife richten sich nach den folgenden §§ 14 bis 16.
 1
 
 § 14.
@@ -284,14 +267,13 @@ als Spartarif
 Leistungstarif
 
 Die viertelstündige monatliche
-8.40 CHF/kW verrechnet.
-
+7.70 CHF/kW verrechnet.
 1
 
 § 16.
 
-7.50 Rp./kWh
-3.50 Rp./kWh
+6.90 Rp./kWh
+3.20 Rp./kWh
 
 Höchstleistung
 
@@ -301,9 +283,8 @@ mit
 
 Minimalentgelt
 
-Für jede Bezugsstelle werden mindestens CHF 50.00 pro Monat in
+Für jede Bezugsstelle werden mindestens CHF 50 pro Monat in
 Rechnung gestellt.
-
 1
 
 2. Absicherungen grösser oder gleich 300 A
@@ -322,7 +303,7 @@ Wird die Messung auf der Mittelspannungsebene (Netzebene 5) vorgenommen, werden 
 
 772.420
 
-Netznutzungsentgelte: AB
+Netznutzung elektrische Energie: Gebührentarif
 
 § 18.
 1
@@ -340,14 +321,13 @@ als Spartarif
 Leistungstarif
 
 Die viertelstündige monatliche
-5.20 CHF/kW verrechnet.
-
+5.00 CHF/kW verrechnet.
 1
 
 § 20.
 
-4.50 Rp./kWh
-2.20 Rp./kWh
+4.30 Rp./kWh
+2.10 Rp./kWh
 
 Höchstleistung
 
@@ -357,9 +337,8 @@ mit
 
 Minimalentgelt
 
-Für jede Bezugsstelle werden mindestens CHF 50.00 pro Monat in
+Für jede Bezugsstelle werden mindestens CHF 50 pro Monat in
 Rechnung gestellt.
-
 1
 
 C. Baustellen und temporäre Netznutzerinnen und Netznutzer auf
@@ -370,7 +349,6 @@ Definition
 
 Baustellen und temporäre Netznutzerinnen und Netznutzer werden
 immer auf der Netzebene 7 mit Energie versorgt.
-
 1
 
 § 22.
@@ -378,32 +356,26 @@ immer auf der Netzebene 7 mit Energie versorgt.
 Einfachtarif
 
 Für Baustellen und temporäre Netznutzerinnen und Netznutzer mit
-einer Bezugstelle mit einer Bezügersicherung bis und mit 100A wird
-ein Einfachtarif festgelegt. Er beträgt 11.80 Rp./kWh.
+einer Bezugstelle mit einer Bezügersicherung bis und mit 100 A wird
+ein Einfachtarif festgelegt. Er beträgt 11.00 Rp./kWh.
 1
 
 § 23.
 
 Minimalentgelt
 
-Für jede Bezugsstelle werden mindestens CHF 8.00 pro Monat in
-Rechnung gestellt.
+Für jede Bezugsstelle werden mindestens CHF 8 pro Monat in Rechnung gestellt.
 1
 
 § 24.
 
 Besondere Bestimmungen
 
-Für Anschlüsse auf Baustellen oder von temporären Netznutzerinnen und Netznutzern mit Bezügersicherungen von grösser 100A können die IWB eine Leistungsmessung verlangen. In diesem Fall kommen die Tarife gemäss § 14 bis § 20 zur Anwendung.
+Für Anschlüsse auf Baustellen oder von temporären Netznutzerinnen und Netznutzern mit Bezügersicherungen von grösser 100 A können die IWB eine Leistungsmessung verlangen. In diesem Fall kommen die Tarife gemäss § 14 bis § 20 zur Anwendung.
 2
 Die Kosten der Montage und Demontage der Messeinrichtungen
 werden von den IWB zusätzlich in Rechnung gestellt.
-
 1
-
-1.1.2011
-
-86
 
 5
 
@@ -425,9 +397,8 @@ III. Netznutzungsentgelt Netzebene 5 (Mittelspannungsebene)
 Definition
 
 Die Bestimmungen der Netzebene 5 kommen zur Anwendung, wenn
-die Netznutzerinnen und Netznutzer die Energie direkt ab Mittelspannung (11'700 VoltAC) beziehen und eine eigene Transformatorenstation nutzen. Die Tarife richten sich nach den folgenden §§ 27
+die Netznutzerinnen und Netznutzer die Energie direkt ab Mittelspannung (11'700 Volt AC) beziehen und eine eigene Transformatorenstation nutzen. Die Tarife richten sich nach den folgenden §§ 27
 bis 29.
-
 1
 
 § 27.
@@ -443,16 +414,22 @@ als Spartarif
 
 § 28.
 
-4.20 Rp./kWh
-2.10 Rp./kWh
-
 Leistungstarif
 
-Die viertelstündige monatliche Höchstleistung wird mit 4.90
-CHF/kW verrechnet.
+Die viertelstündige monatliche
+4.50 CHF/kW verrechnet.
 1
 
 § 29.
+
+3.80 Rp./kWh
+2.00 Rp./kWh
+
+Höchstleistung
+
+wird
+
+mit
 
 Minimalentgelt
 
@@ -468,14 +445,13 @@ Anwendung
 Die Bestimmungen der Netzebene 3 kommen zur Anwendung, wenn
 die Netznutzerinnen und Netznutzer die Energie direkt ab Hochspannung (50'000/150'000 Volt AC) beziehen und ein eigenes Unterwerk
 mit Transformierung nutzen. Die Tarife richten sich nach den folgenden §§ 31 bis 33.
-
 1
 
 6
 
 772.420
 
-Netznutzungsentgelte: AB
+Netznutzung elektrische Energie: Gebührentarif
 
 § 31.
 1
@@ -493,14 +469,13 @@ als Spartarif
 Leistungstarif
 
 Die viertelstündige monatliche
-3.30 CHF/kW verrechnet.
-
+2.90 CHF/kW verrechnet.
 1
 
 § 33.
 
-2.40 Rp./kWh
-1.50 Rp./kWh
+2.20 Rp./kWh
+1.40 Rp./kWh
 
 Höchstleistung
 
@@ -510,7 +485,7 @@ mit
 
 Minimalentgelt
 
-Für jede Bezugsstelle werden mindestens CHF 1000 pro Monat in
+Für jede Bezugsstelle werden mindestens CHF 1'000 pro Monat in
 Rechnung gestellt.
 1
 
@@ -520,26 +495,22 @@ V. Netznutzungsentgelt Netzebene «öffentlicher Verkehr»
 Die IWB schliessen mit Netznutzerinnen und Netznutzern auf der
 Netzebene «öffentlicher Verkehr» individuelle Netznutzungsverträge
 ab.
-
 1
 
 VI. Übergangs und Schlussbestimmungen
+§ 35.
+
+Übergangsbestimmung
 
 Die Verrechnung von Bezügen, die vor und nach Wirksamwerden
 dieser Änderung getätigt wurden, beruht auf der Annahme eines
 gleichmässigen Verbrauchs über die gesamte Abrechnungsperiode.
-Die Aufteilung erfolgt in einen Anteil vor dem 1. Januar 2011, der zu
+Die Aufteilung erfolgt in einen Anteil vor dem 1. Januar 2012, der zu
 den damals gültigen Tarifen in Rechnung gestellt wird, und in einen
-Anteil nach dem 1. Januar 2011, welcher mit den in diesen Ausführungsbestimmungen festgelegten Tarifen in Rechnung gestellt wird.
-Diese Ausführungsbestimmungen sind zu publizieren. Sie werden per
-1. Januar 2011 wirksam. 3)
+Anteil nach dem 1. Januar 2012, welcher mit den in diesen Ausführungsbestimmungen festgelegten Tarifen in Rechnung gestellt wird.
+1
 
-3)
-
-Publiziert am 26. 2. 2011.
-
-1.1.2011
-
-86
+Schlussbestimmung
+Der Gebührentarif ist zu publizieren. Er wird per 1. Januar 2012 wirksam. Auf den gleichen Zeitpunkt werden die Ausführungsbestimmungen der IWB Industrielle Werke Basel betreffend Netznutzungsentgelte vom 10. Dezember 2010 aufgehoben.
 
 7
