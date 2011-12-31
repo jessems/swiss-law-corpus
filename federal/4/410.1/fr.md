@@ -4,8 +4,8 @@ sr: "410.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/107"
 title: "Loi fédérale du 5 octobre 2007 relative aux contributions en faveur de projets communs de la Confédération et des cantons en vue du pilotage de l'espace suisse de formation"
 lang: "fr"
-version: "2008-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/107/20080225/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-107-20080225-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/107/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-107-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ en vue du pilotage de l’espace suisse de formation
 
 410.1
 
-du 5 octobre 2007 (Etat le 25 février 2008)
+du 5 octobre 2007 (Etat le 1er janvier 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 61a, al. 2, et 65, al. 1, de la Constitution1,
@@ -70,17 +70,22 @@ FF 2007 1149
 1
 
 410.1
+
+Espace suisse de formation
+
 Art. 4
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 3 La présente loi a effet jusqu’au 31 décembre 2011.
+4 La durée de validité de la présente loi est prolongée jusqu’au 31 décembre 2012.3
 
-Date de l'entrée en vigueur: 25 février 20083
+Date de l’entrée en vigueur: 25 février 20084
 
 3
+4
 
 2
 
-ACF du 13 fév. 2008 (RO 2008 430).
-
-Espace suisse de formation
+Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
+(RO 2012 1187; FF 2011 715).
+ACF du 13 fév. 2008

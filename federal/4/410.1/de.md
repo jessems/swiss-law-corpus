@@ -4,8 +4,8 @@ sr: "410.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/107"
 title: "Bundesgesetz vom 5. Oktober 2007 über Beiträge an gemeinsame Projekte von Bund und Kantonen zur Steuerung des Bildungsraums Schweiz"
 lang: "de"
-version: "2008-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/107/20080225/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-107-20080225-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/107/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-107-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Bundesgesetz
 über Beiträge an gemeinsame Projekte von Bund
 und Kantonen zur Steuerung des Bildungsraums Schweiz
-vom 5. Oktober 2007 (Stand am 25. Februar 2008)
+vom 5. Oktober 2007 (Stand am 1. Januar 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 61a Absatz 2 und 65 Absatz 1 der Bundesverfassung1,
@@ -64,17 +64,22 @@ BBl 2007 1223
 1
 
 410.1
+
+Bildungsraum Schweiz
+
 Art. 4
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 3 Dieses Gesetz gilt bis zum 31. Dezember 2011.
+4 Die Geltungsdauer dieses Gesetzes wird bis zum 31. Dezember 2012 verlängert.3
 
-Datum des Inkrafttretens: 25. Februar 20083
+Datum des Inkrafttretens: 25. Februar 20084
 
 3
+4
 
 2
 
-BRB vom 13. Febr. 2008 (AS 2008 430).
-
-Bildungsraum Schweiz
+Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2012 1187; BBl 2011 757).
+BRB vom 13. Febr. 2008
