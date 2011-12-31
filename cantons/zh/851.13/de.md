@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.13"
 title: "Asylfürsorgeverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://zh.odat.ch/cc/851.13-055.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/851.13-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22372"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -22,13 +22,12 @@ beschliesst:
 
 # I. Allgemeines
 
-###### § 1 Begriff
+###### § 1[^3] Begriff
 
 Als Asylsuchende im Sinne dieser Verordnung gelten
 
-- a. [^3] Personen mit hängigem Asylverfahren, ihre Ehegatten, ihre eingetragenen Partnerinnen oder Partner und ihre minderjährigen Kinder,
-- b. vorläufig Aufgenommene,
-- c. Schutzbedürftige ohne Aufenthaltsbewilligung.
+- a. [^4] Personen mit hängigem Asylverfahren, ihre Ehegatten, ihre eingetragenen Partnerinnen oder Partner und ihre minderjährigen Kinder,
+- b. Schutzbedürftige ohne Aufenthaltsbewilligung.
 
 ###### § 2 Leistungen an Asylsuchende
 
@@ -42,7 +41,7 @@ Als Asylsuchende im Sinne dieser Verordnung gelten
 
 ###### § 3 Bemessung der Unterstützung
 
-<sup>1</sup> Die Sicherheitsdirektion[^4] bestimmt die Kriterien für die Bemessung der den Asylsuchenden zu gewährenden Unterstützung auf der Grundlage der vom Bund festgelegten Beiträge.
+<sup>1</sup> Die Sicherheitsdirektion[^5] bestimmt die Kriterien für die Bemessung der den Asylsuchenden zu gewährenden Unterstützung auf der Grundlage der vom Bund festgelegten Beiträge.
 
 <sup>2</sup> Sie berücksichtigt dabei
 
@@ -57,7 +56,7 @@ Das kantonale Sozialamt vollzieht die dem Kanton in der Betreuung, Unterbringung
 
 ###### § 5 Aufsicht
 
-Die Sicherheitsdirektion[^4] ist für die Aufsicht über die Betreuung, Unterbringung und Unterstützung von Asylsuchenden zuständig.
+Die Sicherheitsdirektion[^5] ist für die Aufsicht über die Betreuung, Unterbringung und Unterstützung von Asylsuchenden zuständig.
 
 # II. Aufgaben von Kanton und Gemeinden
 
@@ -75,7 +74,7 @@ Die Sicherheitsdirektion[^4] ist für die Aufsicht über die Betreuung, Unterbri
 
 <sup>3</sup> Der Zuweisungsentscheid kann von den Asylsuchenden nur mit der Begründung angefochten werden, er verletze den Grundsatz der Einheit der Familie.
 
-###### § 8[^5] Aufnahmequote
+###### § 8[^6] Aufnahmequote
 
 Für ganz oder teilweise sozialhilfeabhängige Asylsuchende legt die Sicherheitsdirektion eine Aufnahmequote für die Gemeinden in Prozenten ihrer Bevölkerungszahl fest.
 
@@ -91,7 +90,7 @@ Kommt eine Gemeinde ihren Pflichten nicht nach, so ordnet das kantonale Sozialam
 
 ###### § 11 Gesundheitsversorgung
 
-Der Kanton sorgt für die Kranken- und Unfallversicherung der ganz oder teilweise sozialhilfeabhängigen Asylsuchenden. Er kann die Wahl des Versicherers und der Leistungserbringer gemäss Art. 26 Abs. 4 der Asylverordnung 2[^6] einschränken.
+Der Kanton sorgt für die Kranken- und Unfallversicherung der ganz oder teilweise sozialhilfeabhängigen Asylsuchenden. Er kann die Wahl des Versicherers und der Leistungserbringer gemäss Art. 26 Abs. 4 der Asylverordnung 2[^7] einschränken.
 
 ###### § 12 Asylsuchende mit besonderen Bedürfnissen
 
@@ -101,7 +100,7 @@ Der Kanton sorgt für die Kranken- und Unfallversicherung der ganz oder teilweis
 
 ###### § 13 Unbegleitete minderjährige Asylsuchende
 
-<sup>1</sup> Das Amt für Jugend und Berufsberatung erfüllt die Aufgaben nach Art. 7 Abs. 2 der Asylverordnung 1[^7]. Entscheide in der Kompetenz der Vormundschaftsbehörde sind vorbehalten.
+<sup>1</sup> Das Amt für Jugend und Berufsberatung erfüllt die Aufgaben nach Art. 7 Abs. 2 der Asylverordnung 1[^8]. Entscheide in der Kompetenz der Vormundschaftsbehörde sind vorbehalten.
 
 <sup>2</sup> Zur Finanzierung der Aufgaben gemäss Abs. 1 erhebt das Amt für Jugend und Berufsberatung von den Gemeinden einen nach der Bevölkerungszahl abgestuften Beitrag.
 
@@ -170,10 +169,17 @@ Der Kanton sorgt für die Kranken- und Unfallversicherung der ganz oder teilweis
 
 Diese Verordnung tritt auf den 1. Juli 2005 in Kraft.
 
+# Übergangsbestimmung zur Änderung vom 26. Oktober 2011
+
+(OS 66, 926)
+
+Das Kantonale Sozialamt und die Gemeinden können die Leistungen an die vorläufig Aufgenommenen bis spätestens 30. April 2012 weiterhin nach dieser Verordnung bemessen.
+
 [^1]: OS 60, 168.
 [^2]: LS 851.1.
-[^3]: Fassung gemäss RRB vom 29. November 2006 (OS 61, 500; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
-[^4]: Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft seit 1. Mai 2006.
-[^5]: Fassung gemäss RRB vom 25. Oktober 2006 (OS 61, 371; ABl 2006, 1493). In Kraft seit 1. Januar 2007.
-[^6]: SR 142.312.
-[^7]: SR 142.311.
+[^3]: Fassung gemäss RRB vom 26. Oktober 2011 (OS 66, 926; ABl 2011, 3171). In Kraft seit 1. Januar 2012.
+[^4]: Fassung gemäss RRB vom 29. November 2006 (OS 61, 500; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
+[^5]: Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft seit 1. Mai 2006.
+[^6]: Fassung gemäss RRB vom 25. Oktober 2006 (OS 61, 371; ABl 2006, 1493). In Kraft seit 1. Januar 2007.
+[^7]: SR 142.312.
+[^8]: SR 142.311.
