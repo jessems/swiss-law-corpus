@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.326.2"
 title: "Gesetz betreffend die Handänderungssteuer"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/120904/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/120907/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21875"
 format: "pdf"
 ---
@@ -254,9 +254,10 @@ Art. 22
 1 Vor der Bezahlung der Steuer darf kein Eintrag ins Hauptbuch erfolgen; Artikel 25 Absatz 3 bleibt
 
 vorbehalten.
-2 Für die Steuer besteht ein gesetzliches Pfandrecht, das allen privatrechtlichen Belastungen vorgeht und
+2 Für die Steuer besteht ein gesetzliches Grundpfandrecht im Sinne von Artikel 109 Absatz 1 Buchstabe d
 
-im Grundbuch angemerkt werden kann.
+des Gesetzes vom 28. Mai 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches (EG
+ZGB) [BSG 211.1]. [Fassung vom 16. 6. 2011]
 Art. 23 [Fassung vom 9. 4. 2009]
 Erlass und Stundung
 1. Durch die Justiz-, Gemeinde- und Kirchendirektion
@@ -375,3 +376,7 @@ BAG 08–123, in Kraft am 1. 1. 2009
 BAG 09–99, in Kraft am 1. 10. 2009
 17.11.2009 B
 BAG 09–145, in Kraft am 1. 1. 2010
+
+16.6.2011 G
+betreffend die Einführung des Schweizerischen Zivilgesetzbuches, BAG 11–116 (II.), in Kraft am 1. 1.
+2012
