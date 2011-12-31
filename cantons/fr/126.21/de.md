@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "126.21"
 title: "Tarif der Verwaltungsgebühren"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/23179/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/23182/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5274"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Tarif
 vom 9. Januar 1968
 
 der Verwaltungsgebühren
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 9. Februar 1924 betreffend den Tarif der
 Kanzleigebühren;
@@ -32,11 +31,7 @@ Fr.
 
 1.
 2.
-
 3.
-
-4.
-5.
 
 Wasserrechtskonzession
 oder
@@ -53,6 +48,10 @@ Erteilung oder Erneuerung der in der Gesetzgebung über die
 a) ...
 b) ...
 c) ...
+
+4.
+5.
+
 …
 Bewilligung an Gemeinden und juristische
 Personen des öffentlichen Rechts, die der
@@ -68,16 +67,16 @@ Fr.
 staatlichen Aufsicht unterstehen (Bewilligungen
 für Finanzierungen oder für Geschäfte mit
 Finanzcharakter)
-a)
 Prüfung
 und
 Genehmigung
 von
+a)
 Bebauungs-, Alignements-, Baugrenzen-,
 Parzellierungs- und andern ähnlichen
 Plänen und deren Änderung
-b)
 Prüfung und Genehmigung von Plänen
+b)
 betreffend
 Bau,
 Wiederaufbau,
@@ -86,46 +85,56 @@ Gemeindestrassen, Trottoirs, Brücken,
 Kanalisationen, städtebauliche Objekte
 auf Kantonsstrassen usw.
 c)
-...
 d)
+e)
+
+...
 Bewilligung von dauernden Verkehrsbeschränkungen auf Gemeindestrassen
 und öffentlichen Zufahrtswegen
-e)
 Studien betreffend Signalisation von
 Gemeindestrassen
 und
 öffentlichen
 Zufahrtswegen
+
 f)
+
 ...
+
 g)
+
 ...
+
 h)
+
 ...
-i)
 Erteilung einer Bewilligung oder eines
 Antrags für die Erstellung oder die
 Inbetriebnahme einer Seilbahn oder eines
 Skilifts und Kontrolle der Einrichtungen
-j)
 Erstellung von Berichten, Dokumenten
 und
 Anträgen
 betreffend
 die
 Luftsicherheit
-k)
 Erteilung einer Bewilligung oder einer
 Stellungnahme für die Erstellung oder
 den Betrieb von Rohrleitungsanlagen zur
 Beförderung flüssiger oder gasförmiger
 Brenn- oder Treibstoffe
-l)
 Entscheid zur Abfallbewirtschaftung
 (Bewilligung
 zum
 Erstellen
 und
+
+i)
+
+j)
+k)
+
+l)
 
 150–3500
 
@@ -134,7 +143,6 @@ und
 100–2000
 
 100–2000
-
 100–2000
 
 150–3000
@@ -144,14 +152,11 @@ und
 
 2
 
+126.21
+
 Verwaltungsgebühren – T
 
-126.21
 Fr.
-
-7.
-
-8.
 
 Betreiben von Deponien, Betrieb von
 Entsorgungsanlagen,
@@ -159,61 +164,83 @@ Transport
 von
 Sonderabfällen, Entleerung, Sanierung
 usw.)
+7.
+
+8.
+
+100–5 000
+
 Bewilligungen an Private:
 a)
+
 ...
+
 b)
+
 ...
+
 c)
+
 ...
+
 d)
+
 …
+
 e)
+
 …
+
 f)
+
 …
+
 Bewilligungen betreffend das Privateigentum:
-a)
 Übertragung des Enteignungsrechts oder
+a)
 Bewilligung zum Enteignen auf dem
 Gebiet einer Drittgemeinde
-b)
 Entscheid über Einsprachen gegen die
+b)
 Enteignung
-c)
 Erstellung, Wiedererstellung und Umbau
-eines Gebäudes
+c)
+eines
+Gebäudes
 in
 ungesetzlicher
 Entfernung
 von
 öffentlichen
 Verkehrswegen oder Wäldern
-d)
 Strassenpolizeiliche Bewilligung für eine
+d)
 dauernde oder zeitweilige Einrichtung
-e)
 Bewilligungsgesuch
 (Standort,
 Bau,
+e)
 Abbruch, Materialabbau), Prüfung und
 Entscheid
-Für das Bau- und Raumplanungsamt:
-– Grundgebühr pro Dossier
-– Gebühr nach Betrag der projektierten
-Arbeiten:
-• bis 2 000 000 Franken
-• von 2 000 000 bis 5 000 000
-Franken
-• feste Gebühr für projektierte
-
-100–5 000
 
 100–500
 50–2000
 
 50–1300
 50–1300
+
+Für das Bau- und Raumplanungsamt:
+– Grundgebühr pro Dossier
+– Gebühr nach Betrag der projektierten
+Arbeiten:
+•
+•
+•
+
+bis 2 000 000 Franken
+von 2 000 000 bis 5 000 000
+Franken
+feste Gebühr für projektierte
 
 80
 
@@ -222,12 +249,11 @@ Franken
 
 3
 
+126.21
+
 Verwaltungsgebühren – T
 
-126.21
 Fr.
-
-9.
 
 Arbeiten über 5 000 000 Franken
 Werden mehrere gleiche Projekte
@@ -240,61 +266,86 @@ Projekten kann die Gebühr um bis zu
 50 % erhöht werden.
 Für die anderen Verwaltungsstellen
 f)
-...
 g)
-Ablenkung einer Quelle oder eines
-Flusslaufes
 h)
+
+Quelle
+
+oder
+
+100–10 000
+eines
+
 Rodungsbewilligung
-i)
 Genehmigung
-von
 Waldbewirtschaftungsplänen
+
+von
+
 Verschiedene Bewilligungen:
+Exequatur für Gerichtsurteile
 a)
-Exequatur für Gerichtsurteile oder
 Kostenlisten
-b)
+
+oder
+
+i)
+9.
+
 ...
+Ablenkung einer
+Flusslaufes
+
+...
+
 c)
+
 …
+
 d)
+
 …
-e)
 Darlehensgewährung
 gegen
 Viehverpfändung
-f)
 Genehmigung
 von
 Statuten
 oder
 Reglementen sowie der Änderungen
-g)
 Anerkennung der landwirtschaftlichen
 Betriebe, Sömmerungsbetriebe, Betriebsund Tierhaltungsgemeinschaften
+
+f)
+g)
 h)
-...
-i)
-Bewilligung für die Aufnahme von
-Kindern in einer familienergänzenden
-Betreuungseinrichtung
-j)
-…
-
-7000
-
-100–10 000
 
 50–500
 100–500
+
+b)
+
+e)
+
+7000
+
+i)
+
+...
+Bewilligung für die Aufnahme von
+Kindern in einer familienergänzenden
+Betreuungseinrichtung
+
+j)
+
+…
+
 100–200
 
 50–300
 
 100
 50–3000
-
 150–250
 
 50–500
@@ -308,62 +359,85 @@ Fr.
 
 Einbürgerung und Bürgerrechtsentlassung
 10.
+
 ...
+
 11.
+
 ...
+
 Patente
 12.
+
 …
-bis
-12 .
+
+12bis.
+
 …
-ter
-12 .
+
+12ter.
+
 …
+
 13.
+
 …
+
 13bis.
+
 …
+
 14.
+
 …
+
 15.
+
 ...
+
 16.
+
 ...
+
 17.
-Ernennung zum Notar und Notariatspatent
 18.
-Bewilligung für ein Notariatspatent
+
+Ernennung zum Notar und Notariatspatent
+Bewilligung für ein Notariatspraktikum
 Erneuerung der Bewilligung
-19.
-Geometerpatent
-Beglaubigungen
-20.
-Beglaubigung
-von
-Heimatscheinen
-und
-Zivilstandsurkunden
-21.
-Beglaubigung von notariellen Urkunden,
-Vollmachten, Bescheinigungen, usw.
-Für Abschriften (Doppel) wird die Gebühr auf
-die Hälfte ermässigt.
-Bescheinigungen
-22.
-Ausfertigung eines Zeugnisses über geltendes
-Recht, betreffend Staatszugehörigkeit, usw.
-23.
-Andere
-Bescheinigungen
-der
-Verwaltungsstellen
-oder der Staatskanzlei
 
 600
 100
 100
+
+19.
+
+Geometerpatent
+
 450
+
+Beglaubigungen
+Beglaubigung
+von
+Heimatscheinen
+und
+20.
+Zivilstandsurkunden
+Beglaubigung von notariellen Urkunden,
+21.
+Vollmachten, Bescheinigungen, usw.
+Für Abschriften (Doppel) wird die Gebühr auf
+die Hälfte ermässigt.
+Bescheinigungen
+Ausfertigung eines Zeugnisses über geltendes
+22.
+Recht, betreffend Staatszugehörigkeit, usw.
+Andere
+Bescheinigungen
+der
+23.
+Verwaltungsstellen
+oder der Staatskanzlei
 
 5
 10–200
@@ -383,13 +457,7 @@ Fr.
 25.
 
 26.
-
 27.
-
-28.
-
-29.
-30.
 
 Gutachten
 gegenüber
@@ -408,23 +476,30 @@ Verrichtungen der kantonalen Verwaltung im
 Interesse von Gemeinden oder Privaten und
 Konsultationen ähnlicher Natur
 a)
+
+3–5
+1
+0.50
+
+50–1500
+
 Übergabe einer Gemeindekasse
-b)
 Finanzplanung einer Gemeinde oder eines
 Gemeindeverbandes
-c)
+
+200–3000
+
 Steuer- oder Buchführungsexpertisen
-d)
 Einrichtung einer Gemeindebuchhaltung
 auf Informatik
-e)
 Hilfe beim Rechnungsabschluss einer
+e)
 Gemeinde
-f)
 Prüfung eines Gemeindereglements ohne
+f)
 abschliessende Stellungnahme
-g)
 Erstellung eines Rechtsgutachtens auf
+g)
 Verlangen einer Gemeinde oder eines
 Gemeindeverbands (Kostenbeteiligung)
 Beschluss des Staatsrates, einer Direktion oder
@@ -438,22 +513,31 @@ Berücksichtigung der besonderen Auslagen
 Augenschein,
 Reisespesen,
 Drucklegung, Ausfertigung, Porti, Telefon usw.)
+
+200–50 000
+
+b)
+c)
+
+d)
+
+28.
+
+50–1500
+
+29.
+
 ...
+
+30.
+
 Amtliche Übersetzung, je Seite
 
-50–1500
-3–5
-1
-0.50
-
-50–1500
-200–3000
 200–6000
-200–50 000
+
 200–6000
 150–2000
 50–3000
-
 150–3500
 
 50–5000
@@ -467,49 +551,7 @@ Verwaltungsgebühren – T
 Fr.
 
 Aufsicht über die Vorsorgeeinrichtungen und die Stiftungen
-31.
-Dossiereröffnung
-50
-32.
-Überprüfung einer Stiftungsurkunde, von
-Statuten oder eines Reglementes, der
-Gründungsurkunde einer Vorsorgeeinrichtung
-50–500
-33.
-Überprüfung der Konten, der Bilanz und des
-Jahresberichtes
-50–2000
-34.
-Provisorische
-Registrierung
-einer
-Vorsorgeeinrichtung
-150
-35.
-Definitive Registrierung
-150–2000
-36.
-Änderung oder Löschung eines Vermerks im
-Register
-100
-37.
-Auszug aus dem Register
-30
-38.
-Mitgliedschaft von Amtes wegen eines
-Arbeitgebers
-50–300
-39.
-Diverse Verwaltungshandlungen die Verwaltung
-oder Liquidation betreffend, Mahnung
-50–2000
-40.
-Buchhaltungsoder
-versicherungs- vom
-mathematische Expertise
-Experten
-fakturierter
-Betrag
+31.–40. …
 Art. 2
 Die Gebühren mit Mindest- oder Höchstansatz werden von der Direktion
 oder von der Staatskanzlei vorgeschlagen, bzw. festgesetzt. Diese Behörden
@@ -527,13 +569,6 @@ erstellen
 allvierteljährlich
 die
 Einnahmenausweise.
-
-7
-
-Verwaltungsgebühren – T
-
-126.21
-
 Art. 4
 Vom Gesuchsteller kann nach Massgabe des Gesetzes über die
 Verwaltungsrechtspflege ein Kostenvorschuss verlangt werden.
@@ -547,4 +582,4 @@ Dieser Tarif, der sofort in Kraft tritt, ist im Amtsblatt zu veröffentlichen, i
 die Amtliche Gesetzessammlung aufzunehmen und im Sonderdruck
 herauszugeben.
 
-8
+7
