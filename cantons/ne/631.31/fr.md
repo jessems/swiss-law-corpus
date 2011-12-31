@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "631.31"
 title: "Règlement concernant l'impôt à la source"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/56499/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/56500/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10643"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement
 concernant l'impôt à la source
 
 Etat au
-24 mai 2006
+er
+1 janvier 2012
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les contributions directes (LCdir), du 21 mars 20001);
@@ -61,24 +62,22 @@ imposables sont inférieurs à:
 –
 
 –
-
 –
-
 –
 
 pour les artistes, sportifs et
-conférenciers (art. 149 ss LCdir) ..........
+conférenciers (art. 149 ss LCdir) ...........
 
 300 francs au total par débiteur
 de la prestation imposable
 
 pour les administrateurs
-(art. 152 LCdir) ......................................
+(art. 152 LCdir) .....................................
 
 300 francs par année civile
 
 pour les créanciers hypothécaires
-(art. 153 LCdir) ......................................
+(art. 153 LCdir) .....................................
 
 300 francs par année civile
 
@@ -86,7 +85,9 @@ pour les rentes (art. 154 LCdir) .............
 
 1000 francs par année civile
 
-FO 2000 No 85
+o
+
+FO 2000 N 85
 1)
 RSN 631.0
 
@@ -97,26 +98,30 @@ Décompte relatif
 aux impôts à la
 source
 
-Art. 4 1Pour permettre aux débiteurs des prestations imposables de satisfaire
-à leurs obligations, le service des contributions met à leur disposition un
-formulaire de décompte de l'impôt à la source.
+Art. 42) 1Pour permettre aux débiteurs des prestations imposables de
+satisfaire à leurs obligations, le service des contributions met à leur disposition
+un formulaire de décompte de l'impôt à la source.
 2
 
 Le décompte doit être retourné au service des contributions dans le délai de
 paiement des retenues d'impôt.
+3
+
+La transmission du décompte par voie électronique est autorisée.
+
 Caractère définitif
 du décompte
 
-Art. 5 Sous réserve d'une décision subséquente du service des contributions,
-le décompte du prélèvement de l'impôt à la source, dans lequel le débiteur de
-la prestation imposable constate l'obligation de payer l'impôt, détermine la
-matière imposable et le montant de l'impôt, est assimilé à une décision de
-taxation définitive.
+Art. 53) Sous réserve d'une décision subséquente du service des
+contributions, le décompte du prélèvement de l'impôt à la source, dans lequel
+le débiteur de la prestation imposable constate l'obligation de payer l'impôt,
+détermine la matière imposable et le montant de l'impôt, est assimilé à une
+décision de taxation définitive. Il en va de même pour le décompte transmis
+par voie électronique.
 
 Exigibilité des
 Art. 6 1Les retenues d'impôt prélevées auprès des contribuables mentionnés
-retenues, délais de
-aux articles 127, 147, 148 et 154 LCdir pour les prestations périodiques de
+retenues, délais de aux articles 127, 147, 148 et 154 LCdir pour les prestations périodiques de
 paiement, intérêt
 prévoyance, sont exigibles trimestriellement les 31 mars, 30 juin, 30 septembre
 moratoire
@@ -140,8 +145,8 @@ L'intérêt moratoire prévu par la loi sur les contributions directes, du 21 ma
 Commission de
 perception
 
-Art. 7 1Le taux de la commission de perception mentionnée aux articles 143
-et 160 LCdir est de 3%.
+Art. 74) 1Le taux de la commission de perception mentionnée aux articles 143
+et 160 LCdir est de 2%.
 2
 
 La commission de perception est supportée par les différentes collectivités
@@ -170,16 +175,30 @@ articles 146, alinéa 3, et 163, alinéa 3, lettre a, LCdir est fixée selon le 
 existant entre le coefficient de l'impôt communal direct sur le revenu et le
 coefficient de l'impôt cantonal direct sur le revenu.
 
-Abrogation
-
-Art. 11 L'arrêté d'exécution concernant
-21 novembre 19942), est abrogé.
-
 2)
+3)
+4)
 
 2
 
-FO 1994 N° 91
+er
+
+Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 janvier 2012
+er
+Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 janvier 2012
+er
+Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 janvier 2012
+
+631.31
+Abrogation
+
+Art. 11 L'arrêté d'exécution concernant
+21 novembre 19945), est abrogé.
+
+Entrée en vigueur
+et exécution
+
+Art. 126)
 
 l'impôt
 
@@ -191,12 +210,6 @@ source,
 
 du
 
-631.31
-Entrée en vigueur
-et exécution
-
-Art. 123)
-
 1
 
 Le présent règlement entrera en vigueur le 1er janvier 2001.
@@ -207,8 +220,10 @@ Le Département de la justice, de la sécurité et des finances est chargé de
 veiller à l'exécution du présent règlement, qui sera publié dans la Feuille
 officielle et inséré au Recueil de la législation neuchâteloise.
 
-3)
+5)
+6)
 
+FO 1994 N° 91
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 3
