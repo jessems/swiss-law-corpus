@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordinanza del 21 maggio 2008 sulla geoinformazione (OGI)"
 short: "OGI"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20110101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,12 @@ sulla geoinformazione
 510.620
 
 (OGI)
-del 21 maggio 2008 (Stato 1° gennaio 2011)
+del 21 maggio 2008 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
-visti gli articoli 3 capoverso 2, 5, 6, 9 capoverso 2, 12 capoverso 2, 13
-capoversi 1–4, 14 capoverso 2, 15 capoverso 3 nonché 46 capoversi 1 e 4
-della legge federale del 5 ottobre 20071 sulla geoinformazione (LGI),
+visti gli articoli 3 capoverso 2, 5, 6, 9 capoverso 2, 12 capoverso 2,
+13 capoversi 1–4, 14 capoverso 2, 15 capoverso 3, nonché 46 capoversi 1 e 4
+della legge federale del 5 ottobre 20071 sulla geoinformazione (LGI),2
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -67,6 +67,9 @@ pubbliche, istituti, commissioni e enti analoghi;
 RU 2008 2809
 1
 RS 510.62
+2
+Nuovo testo giusta il n. 3 dell’all. all’O del 23 set. 2011 sul registro fondiario, in vigore
+dal 1° gen. 2012 (RU 2011 4659).
 
 1
 
@@ -311,7 +314,7 @@ Archiviazione
 
 1 Se la competenza ai sensi dell’articolo 8 capoverso 1 LGI spetta a un servizio della
 
-Confederazione, l’archiviazione si basa sulla legge federale del 26 giugno 19982
+Confederazione, l’archiviazione si basa sulla legge federale del 26 giugno 19983
 sull’archiviazione e sulle relative prescrizioni di esecuzione.
 2 Se la competenza spetta ai Cantoni, questi ultimi designano mediante atto legisla-
 
@@ -324,14 +327,14 @@ Concezione in materia di archiviazione
 
 1 Se la competenza ai sensi dell’articolo 8 capoverso 1 LGI spetta a un servizio della
 
-Confederazione, l’archiviazione si basa sulla legge federale del 26 giugno 19983
+Confederazione, l’archiviazione si basa sulla legge federale del 26 giugno 19984
 sull’archiviazione e sulle relative prescrizioni di esecuzione.
 2 Se la competenza spetta ai Cantoni, il servizio competente per l’archiviazione
 
 elabora una concezione in materia di archiviazione per tutti i geodati di base interessati. Quest’ultimo stabilisce in maniera vincolante almeno quanto segue:
 
-2
 3
+4
 
 a.
 
@@ -590,7 +593,7 @@ Art. 28
 Utilizzazione per uso privato
 
 All’utilizzazione per uso privato si applicano per analogia le pertinenti disposizioni
-della legge del 9 ottobre 19924 sul diritto d’autore.
+della legge del 9 ottobre 19925 sul diritto d’autore.
 Art. 29
 
 Protezione dei dati
@@ -604,7 +607,7 @@ verso 1 LGI e l’incaricato federale della protezione dei dati e della traspare
 misure adottate per garantire l’osservanza delle prescrizioni in materia di protezione
 dei dati.
 
-4
+5
 
 8
 
@@ -808,7 +811,7 @@ c.
 
 entità stimata delle riscossioni di emolumenti.
 
-Art. 42a5
+Art. 42a6
 
 Organizzazioni internazionali
 
@@ -820,7 +823,7 @@ diritto internazionale è considerato scambio di dati tra autorità.
 Sezione 11:
 Principi su cui si fonda la riscossione dell’emolumento
 da parte della Confederazione
-Art. 436
+Art. 437
 
 Campo di applicazione della sezione
 
@@ -828,11 +831,11 @@ Campo di applicazione della sezione
 
 riscossi emolumenti conformemente alla presente ordinanza.
 
-5
 6
+7
 
-Introdotto dal n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-Nuovo testo giusta il n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010
+Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6189).
 
 11
@@ -845,13 +848,13 @@ Organizzazione e amministrazione
 
 LGI né all’utilizzazione da parte di autorità nel quadro del rispettivo mandato legale.
 È fatto salvo l’articolo 41.
-Art. 43a7
+Art. 43a8
 
 Applicabilità dell’ordinanza generale sugli emolumenti
 
 Nella misura in cui la presente ordinanza non preveda disciplinamenti speciali, sono
-applicabili le disposizioni dell’ordinanza generale dell’8 settembre 20048 sugli emolumenti.
-Art. 449
+applicabili le disposizioni dell’ordinanza generale dell’8 settembre 20049 sugli emolumenti.
+Art. 4410
 
 Calcolo dell’emolumento
 
@@ -897,25 +900,25 @@ presso terzi.
 
 prodotto finale entro 12 mesi o entro un termine più lungo convenuto per contratto è
 tenuto al pagamento dell’emolumento di base conformemente al capoverso 2 lettera a.
-Art. 4510
+Art. 4511
 
 Sconti
 
 1 Nelle tariffe degli emolumenti del Dipartimento possono essere previsti sconti in
 
 base:
-7
 8
 9
 10
+11
 
 12
 
-Introdotto dal n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
 RS 172.041.1
-Nuovo testo giusta il n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6189).
-Nuovo testo giusta il n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6189).
 
 Geoinformazione. O
@@ -946,7 +949,7 @@ alla cifra d’affari.
 
 sconto. Possono essere cumulati, tranne in presenza di diversi sconti in base a diversi
 generi particolari di utilizzazione.
-Art. 45a11
+Art. 45a12
 
 Sconti in caso di utilizzazione per uso privato
 
@@ -956,7 +959,7 @@ sità della loro utilizzazione per uso privato o in seguito a una loro trasforma
 concesso uno sconto.
 2 Per gli abbonati è applicato un fattore di sconto particolare.
 
-Art. 45b12
+Art. 45b13
 
 Sconti in caso di utilizzazione commerciale
 
@@ -989,15 +992,15 @@ e.
 
 utilizza i dati per trasmetterli ad abbonati: 0,3.
 
-Art. 45c13
+Art. 45c14
 
 Sconti in base alla quantità e alla cifra d’affari
 
 1 Sono concessi sconti di quantità in base:
 
-11
 12
 13
+14
 
 a.
 
@@ -1011,9 +1014,9 @@ c.
 
 al numero di transazioni.
 
-Introdotto dal n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-Introdotto dal n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-Introdotto dal n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
 
 13
 
@@ -1026,7 +1029,7 @@ Organizzazione e amministrazione
 base alla cifra d’affari per anno civile.
 3 Gli sconti giusta il capoverso 1 lettere a e c non possono essere cumulati.
 
-Art. 45d14
+Art. 45d15
 
 Costi di approntamento fissi
 
@@ -1041,7 +1044,7 @@ b.
 approntamento in rete (online) in forma digitale: 30 franchi al massimo per
 ogni ordinazione pervenuta o 3000 franchi al massimo l’anno per ogni collegamento.
 
-Art. 45e15
+Art. 45e16
 
 Costi di approntamento variabili
 
@@ -1067,7 +1070,7 @@ del Dipartimento.
 3 Con gli abbonati e con gli utenti commerciali può essere convenuto per contratto
 
 un emolumento forfettario per un numero determinato o illimitato di unità di informazione o di utilizzazioni di un geoservizio.
-Art. 45f16
+Art. 45f17
 
 Costi di trasporto
 
@@ -1076,16 +1079,16 @@ Costi di trasporto
 
 trasporto ha luogo da parte di altri fornitori di servizi di trasporto, sono fatturati i
 costi di trasporto effettivi.
-Art. 4617
+Art. 4618
 
 Emolumenti forfettari
 
 1 Sono riscossi emolumenti forfettari per:
 
-14
 15
 16
 17
+18
 
 14
 
@@ -1097,10 +1100,10 @@ b.
 
 casi particolari di pubblicazione di geodati di base;
 
-Introdotto dal n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-Introdotto dal n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-Introdotto dal n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-Nuovo testo giusta il n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010
+Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6189).
 
 Geoinformazione. O
@@ -1152,7 +1155,7 @@ i costi di trasporto conformemente all’articolo 45f.
 
 3 Le rimanenti disposizioni degli articoli 44–45f non sono applicabili.
 
-Art. 46a18
+Art. 46a19
 
 Tariffe degli emolumenti
 
@@ -1184,7 +1187,7 @@ utilizzazioni, ad eccezione della trasmissione a terzi.
 
 accesso e di utilizzazione:
 
-18
+19
 
 a.
 
@@ -1195,7 +1198,7 @@ b.
 necessitano di un onere di elaborazione straordinario, ad esempio perché
 implicanti vaste ricerche, particolari procedimenti di riproduzione o una particolare elaborazione elettronica.
 
-Introdotto dal n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
 
 15
 
@@ -1211,7 +1214,7 @@ Organo di coordinamento
 1 Per il coordinamento nel settore della geoinformazione della Confederazione è
 
 istituito un organo di coordinamento ai sensi dell’articolo 55 della legge del
-21 marzo 199719 sull’organizzazione del Governo e dell’Amministrazione.
+21 marzo 199720 sull’organizzazione del Governo e dell’Amministrazione.
 2 L’organo di coordinamento ha i compiti seguenti:
 
 a.
@@ -1262,7 +1265,7 @@ Infrazioni e perseguimento penale
 
 1 È punito con la multa fino a 5000 franchi chi:
 
-19
+20
 
 16
 
@@ -1306,8 +1309,8 @@ Disposizioni transitorie
 di cinque anni dall’entrata in vigore della presente ordinanza. Se la presente ordinanza rimanda a norme e ad altri criteri tecnici non ancora esistenti al momento
 della sua entrata in vigore, il termine transitorio è valevole a partire dal momento in
 cui dette norme e direttive sono comunicate ai Cantoni.
-1bis Per i geodati di base che rappresentano restrizioni di diritto pubblico della proprietà si applicano gli articoli 25–30 dell’ordinanza del 2 settembre 200920 sul
-Catasto delle restrizioni di diritto pubblico della proprietà.21
+1bis Per i geodati di base che rappresentano restrizioni di diritto pubblico della proprietà si applicano gli articoli 25–30 dell’ordinanza del 2 settembre 200921 sul
+Catasto delle restrizioni di diritto pubblico della proprietà.22
 2 Per
 
 il passaggio del sistema e del quadro di riferimento planimetrici da
@@ -1323,7 +1326,7 @@ per il passaggio nell’ambito dei rimanenti geodati di base: entro il 31 dicemb
 
 3 L’articolo 4 capoverso 1 lettera a sarà abrogato il 1° gennaio 2021.
 
-Art. 53a22
+Art. 53a23
 
 Disposizioni transitorie della modifica del 18 novembre 2009
 
@@ -1335,14 +1338,14 @@ emolumenti vigenti prima dell’entrata in vigore della presente modifica.
 modifica e concernenti l’utilizzazione di geodati di base, l’utilizzazione di geoservizi
 e i pertinenti emolumenti da versare sono efficaci sino alla fine della durata convenuta, al più tardi tuttavia sino al 31 dicembre 2014.
 
-20
 21
 22
+23
 
 RS 510.622.4
 Introdotto dal n. 2 dell’all. all’O del 2 set. 2009 sul Catasto delle restrizioni di diritto
 pubblico della proprietà, in vigore dal 1° ott. 2009 (RU 2009 4723).
-Introdotto dal n. I dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
 
 17
 
@@ -1361,7 +1364,7 @@ La presente ordinanza entra in vigore il 1° luglio 2008.
 
 Geoinformazione. O
 
-Allegato 123
+Allegato 124
 (art. 1 cpv. 2)
 
 Servizio
@@ -1419,10 +1422,12 @@ allegati 11 e 15
 RS 0.748.0
 art. 37,
 allegato 15
-RS 210 art. 949a
-cpv. 3, 970
+RS 210
+art. 949a cpv. 3,
+970 cpv. 2
 RS 211.432.1
-art. 106a
+art. 26 cpv. 1
+lett. a, 27
 
 ARE
 UFAC
@@ -1458,10 +1463,12 @@ Dati della navigazione
 aerea
 Dati elettronici sugli
 ostacoli e sul terreno
-Registro fondiario: informazioni pubblicamente
-accessibili
+Registro fondiario: designazione del fondo,
+descrizione del fondo,
+proprietario, forma di
+proprietà, data di acquisto
 
-23
+24
 
 Catasto delle restrizioni di
 diritto pubblico della proprietà
@@ -1477,23 +1484,28 @@ all’accesso
 
 Catalogo dei geodati di base del diritto federale
 
-Aggiornato dal n. II dell’O del 6 mag. 2009 (RU 2009 1835), dal n. 2 dell’all. all’'O del
+Aggiornato dal n. II dell’O del 6 mag. 2009 (RU 2009 1835), dal n. 2 dell’all. all’’O del
 2 set. 2009 sul Catasto delle restrizioni di diritto pubblico della proprietà (RU 2009 4723),
-dal n. I dell'O del 14 apr. 2010 (RU 2010 1649), dal n. 4 dell’all. all’O del 14 apr. 2010
+dal n. I dell’O del 14 apr. 2010 (RU 2010 1649), dal n. 4 dell’all. all’O del 14 apr. 2010
 riguardante l’inventario federale delle vie di comunicazione storiche della Svizzera
-(RU 2010 1593), dal n. III dell'O del 30 giu. 2010 (RU 2010 3223) e dall'art. 20 n. 6
-dell'O del 20 ott. 2010 sulla protezione d’emergenza in prossimità degli impianti nucleari,
-in vigore dal 1° gen. 2011 (RU 2010 5191 5445).
+(RU 2010 1593), dal n. III dell’O del 30 giu. 2010 (RU 2010 3223), dall’art. 20 n. 6
+dell’O del 20 ott. 2010 sulla protezione d’emergenza in prossimità degli impianti nucleari
+(RU 2010 5191 5445) e dal n. 3 dell’all. all’O del 23 set. 2011 sul registro fondiario, in
+vigore dal 1° gen. 2012 (RU 2011 4659).
 
 19
 
 510.620
 
-Registro fondiario: ulteRS 210 art. 949a
-riori dati conformemente a cpv. 3, 970
+Registro fondiario: ulterio- RS 210
+ri dati conformemente a
+art. 949a cpv. 3,
 eGRISDM
+970
 RS 211.432.1
-art. 6 segg.
+art. 26 cpv. 1
+lett. b e c, 98,
+101 segg.
 Registro federale degli
 RS 431.01
 edifici e delle abitazioni
@@ -1515,15 +1527,15 @@ RS 431.012.1
 della Svizzera
 allegato
 Censimento della circola- RS 431.012.1
-zione stradale sulla rete
 allegato
+zione stradale sulla rete
 superiore
 Censimento della circola- RS 431.012.1
 allegato
 zione stradale sulla rete
 regionale e locale
-RS 431.112
 Censimenti federali della
+RS 431.112
 popolazione
 art. 1 segg.
 Inventario federale delle
@@ -3032,34 +3044,9 @@ Carta ed elenco degli
 ostacoli alla navigazione
 aerea
 
-24
+25
 
 28
-
-RS 742.101
-art. 18n
-RS 742.101
-art. 18q
-RS 742.121
-art. 524
-RS 743.011
-art. 10
-RS 747.201
-art. 3, 5
-RS 747.219.1
-art. 5
-RS 748.0
-art. 37a cpv. 5
-RS 748.131.1
-art. 3a
-RS 700.1
-art. 14 segg.
-RS 748.0
-art. 37n–p
-RS 748.0
-art. 37q–s
-RS 748.131.1
-art. 60, 61
 
 Identificatore
 
@@ -3097,6 +3084,17 @@ X
 94
 
 95
+
+RS 742.101
+art. 18n
+RS 742.101
+art. 18q
+RS 742.121
+art. 525
+RS 743.011
+art. 10
+RS 747.201
+art. 3, 5
 
 UFT
 
@@ -3142,6 +3140,21 @@ A
 X
 
 100
+
+RS 747.219.1
+art. 5
+RS 748.0
+art. 37a cpv. 5
+RS 748.131.1
+art. 3a
+RS 700.1
+art. 14 segg.
+RS 748.0
+art. 37n–p
+RS 748.0
+art. 37q–s
+RS 748.131.1
+art. 60, 61
 
 ARE
 
@@ -3228,8 +3241,7 @@ RS 814.012
 art. 17
 Catasto dei rischi
 RS 814.01
-(rilevamenti dei Cantoni)
-art. 10
+(rilevamenti dei Cantoni) art. 10
 RS 814.012
 art. 16
 Impianti di trattamento
@@ -3951,29 +3963,6 @@ Cantoni
 [UFAG]
 
 A
-A
-
-153
-
-Cantoni
-[UFAG]
-
-C
-
-154
-
-UFV
-
-A
-
-155
-
-Cantoni
-[UFAM]
-
-A
-
-156
 
 Registro delle denominazioni d’origine protetta
 (DOP) e delle indicazioni
@@ -4025,20 +4014,6 @@ cpv. 4
 RS 921.01
 art. 41
 
-Cantoni
-[UFAM]
-Cantoni
-[UFAM]
-
-X
-
-Cantoni
-[UFAM]
-Cantoni
-[UFAM]
-
-X
-
 Identificatore
 
 RS 814.911
@@ -4084,6 +4059,44 @@ X
 149
 
 152
+
+A
+
+153
+
+Cantoni
+[UFAG]
+
+C
+
+154
+
+UFV
+
+A
+
+155
+
+Cantoni
+[UFAM]
+
+A
+
+156
+
+Cantoni
+[UFAM]
+Cantoni
+[UFAM]
+
+X
+
+Cantoni
+[UFAM]
+Cantoni
+[UFAM]
+
+X
 
 A
 
@@ -4425,10 +4438,10 @@ Allegato 2
 
 Modifica del diritto vigente
 Le seguenti ordinanze sono modificate come segue:
-…25
+…26
 
-25
+26
 
 36
 
-Le modifiche possono essere consultate alla RU 2008 2809.
+Le mod. possono essere consultate alla RU 2008 2809.
