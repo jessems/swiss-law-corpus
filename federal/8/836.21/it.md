@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/52"
 title: "Ordinanza del 31 ottobre 2007 sugli assegni familiari (OAFami)"
 short: "OAFami"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/52/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-52-20110101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/52/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-52-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli assegni familiari
 836.21
 
 (OAFami)
-del 31 ottobre 2007 (Stato 1° gennaio 2011)
+del 31 ottobre 2007 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 4 capoverso 3, 13 capoverso 4, 21b capoverso 1, 21e e
@@ -51,14 +51,6 @@ a.
 
 sussiste un diritto agli assegni familiari secondo la LAFam; e
 
-b.
-
-nei nove mesi immediatamente precedenti la nascita del figlio la madre ha
-avuto in Svizzera il suo domicilio o la sua dimora abituale ai sensi
-dell’articolo 13 della legge federale del 6 ottobre 20005 sulla parte generale
-del diritto delle assicurazioni sociali; se la nascita avviene prematuramente,
-la durata richiesta del domicilio o della dimora abituale è ridotta conforme-
-
 RU 2008 145
 1
 RS 836.2
@@ -69,17 +61,21 @@ Nuovo testo giusta il n. I dell'O dell’8 set. 2010, in vigore dal 15 ott. 2010
 RS 831.10
 4
 Abrogato dal n. I dell'O del 24 set. 2010, con effetto dal 1° gen. 2011 (RU 2010 4591).
-5
-RS 830.1
 
 1
 
 836.21
+b.
 
 Assegni familiari
 
-mente all’articolo 27 dell’ordinanza del 24 novembre 20046 sulle indennità
+nei nove mesi immediatamente precedenti la nascita del figlio la madre ha
+avuto in Svizzera il suo domicilio o la sua dimora abituale ai sensi
+dell’articolo 13 della legge federale del 6 ottobre 20005 sulla parte generale
+del diritto delle assicurazioni sociali; se la nascita avviene prematuramente,
+la durata richiesta del domicilio o della dimora abituale è ridotta conformemente all’articolo 27 dell’ordinanza del 24 novembre 20046 sulle indennità
 di perdita di guadagno.
+
 4 Qualora più persone abbiano diritto all’assegno di nascita per il medesimo figlio,
 
 l’assegno spetta alla persona che ha diritto agli assegni familiari per il figlio in
@@ -127,20 +123,15 @@ domestica del patrigno o della matrigna o vi ha vissuto fino alla maggiore età.
 2 Sono considerati figliastri anche i figli del partner ai sensi della legge del 18 giu-
 
 gno 20048 sull’unione domestica registrata.
-Art. 5
 
-Affiliati
-(art. 4 cpv. 1 lett. c LAFam)
-
-Gli affiliati danno diritto agli assegni familiari se i genitori affilianti si sono assunti
-gratuitamente e durevolmente le spese di mantenimento e d’educazione conforme-
-
+5
 6
 7
 8
 
 2
 
+RS 830.1
 RS 834.11
 RS 211.222.338
 RS 211.231
@@ -149,7 +140,13 @@ RS 211.231
 
 Ordinanza
 
-mente all’articolo 49 capoverso 1 dell’ordinanza del 31 ottobre 19479 sull’assicurazione per la vecchiaia e per i superstiti.
+Art. 5
+
+Affiliati
+(art. 4 cpv. 1 lett. c LAFam)
+
+Gli affiliati danno diritto agli assegni familiari se i genitori affilianti si sono assunti
+gratuitamente e durevolmente le spese di mantenimento e d’educazione conformemente all’articolo 49 capoverso 1 dell’ordinanza del 31 ottobre 19479 sull’assicurazione per la vecchiaia e per i superstiti.
 Art. 6
 
 Fratelli, sorelle e abiatici; assunzione della parte prevalente del
@@ -169,37 +166,23 @@ versa per il mantenimento del bambino, che non vive nella sua economia
 domestica, un contributo pari almeno all’importo massimo della rendita
 completa per orfani dell’AVS.
 
-Art. 7
+Art. 710
 
-Figli residenti all’estero; condizioni del diritto
-(art. 4 cpv. 3 LAFam)
+Figli residenti all’estero
+(art.4 cpv. 3 LAFam)
 
-1 Per i figli residenti all’estero, gli assegni familiari sono versati unicamente nella
+1 Per i figli residenti all’estero, gli assegni familiari sono versati unicamente se lo
 
-misura in cui lo prescrivono accordi internazionali e a condizione che:
-a.
+prescrivono accordi internazionali.
+1bis Se i figli lasciano la Svizzera per seguire una formazione, si presume che conti-
 
-il diritto ad un assegno familiare non sussista anche all’estero;
+nuino a essere domiciliati in Svizzera al massimo per cinque anni. Il termine decorre
+al più presto dal compimento del 16° anno d’età.
+2I
 
-b.
-
-il diritto in Svizzera derivi da un’attività lucrativa;
-
-c.
-
-l’assegno familiare sia destinato ad un figlio nei confronti del quale sussiste
-un rapporto di filiazione ai sensi del Codice civile10 (art. 4 cpv. 1 lett. a
-LAFam); e
-
-d.
-
-il figlio non abbia ancora compiuto il 16° anno d’età.
-
-2 Per i salariati assicurati obbligatoriamente all’AVS conformemente all’articolo 1a
-
-capoverso 1 lettera c o capoverso 3 lettera a LAVS11 o in virtù di un accordo internazionale, il diritto agli assegni familiari per figli residenti all’estero sussiste anche
-in assenza di obblighi internazionali, sempre che siano adempiute le condizioni di
-cui al capoverso 1 lettere a e c.
+salariati assicurati obbligatoriamente all’AVS conformemente all’articolo 1a
+capoverso 1 lettera c o capoverso 3 lettera a LAVS11 o in virtù di un accordo internazionale hanno diritto agli assegni familiari per figli residenti all’estero anche in
+assenza di obblighi internazionali.
 Art. 8
 
 Figli residenti all’estero; adeguamento degli assegni familiari al
@@ -220,7 +203,8 @@ due terzi del potere d’acquisto in Svizzera, è versato il 100 per cento
 dell’importo minimo legale;
 
 RS 831.101
-RS 210
+Nuovo testo giusta il n. I dell'O del 26 ott. 2011, in vigore dal 1° gen. 2012
+(RU 2011 4951).
 RS 831.10
 
 3
@@ -269,8 +253,19 @@ all’estinzione del diritto allo stipendio; coordinamento
 lo 324a capoversi 1 e 3 del Codice delle obbligazioni (CO)12, gli assegni familiari
 sono versati ancora per il mese in cui è iniziato l’impedimento al lavoro e per i tre
 mesi seguenti, anche se il diritto legale al salario è estinto.
+1bis Se il salariato prende un congedo non pagato, gli assegni familiari sono versati
+ancora per il mese in cui è iniziato il congedo e per i tre mesi successivi.13
+1ter Dopo un’interruzione giusta il capoverso 1 o 1bis il diritto agli assegni familiari
+
+sussiste dal primo giorno del mese in cui il salariato riprende il lavoro.14
 2 Il diritto agli assegni familiari continua a sussistere anche senza diritto legale allo
 stipendio durante:
+
+12
+13
+14
+
+4
 
 a.
 
@@ -280,27 +275,23 @@ b.
 
 un congedo giovanile secondo l’articolo 329e capoverso 1 CO.
 
-3 Se il salariato decede, gli assegni familiari sono versati ancora per il mese corrente
-
-e per i tre mesi successivi.
-
-12
-
-4
-
 RS 220
+Introdotto dal n. I dell'O del 26 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4951).
+Introdotto dal n. I dell'O del 26 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4951).
 
 836.21
 
 Ordinanza
 
+3 Se il salariato decede, gli assegni familiari sono versati ancora per il mese corrente
+
+e per i tre mesi successivi.
 Art. 11
 
 Cassa di compensazione per assegni familiari competente
 (art. 13 cpv. 4 lett. b LAFam)
 
 1 Se una persona è impiegata presso più datori di lavoro, è competente la cassa di
-
 compensazione per assegni familiari del datore di lavoro che versa il salario più
 elevato.
 2 L’Ufficio federale delle assicurazioni sociali emana direttive per la determinazione
@@ -347,19 +338,18 @@ di compensazione
 Art. 15
 1 La Cassa federale di compensazione (CFC) gestisce una cassa di compensazione
 
-per assegni familiari per l’Amministrazione federale, i tribunali della Confederazione e le aziende federali. Vi possono essere affiliate anche altre istituzioni sottoposte
-all’alta vigilanza della Confederazione o aventi stretti rapporti con essa.
-
-5
+per assegni familiari per l’Amministrazione federale, i tribunali della Confederazio5
 
 836.21
 
 Assegni familiari
 
+ne e le aziende federali. Vi possono essere affiliate anche altre istituzioni sottoposte
+all’alta vigilanza della Confederazione o aventi stretti rapporti con essa.
 2 La cassa di compensazione per assegni familiari della CFC è un fondo speciale
 
 della Confederazione ai sensi dell’articolo 52 della legge federale del 7 ottobre
-200513 sulle finanze della Confederazione.
+200515 sulle finanze della Confederazione.
 3 La Confederazione mette a disposizione della cassa di compensazione per assegni
 
 familiari della CFC il personale, i locali e i mezzi d’esercizio necessari contro
@@ -381,7 +371,7 @@ Art. 16
 Persone prive di attività lucrativa
 (art. 19 cpv. 1 LAFam)
 
-Non sono considerati persone prive di attività lucrativa ai sensi della LAFam:14
+Non sono considerati persone prive di attività lucrativa ai sensi della LAFam:16
 a.
 
 le persone che percepiscono una rendita di vecchiaia AVS dopo aver raggiunto l’età ordinaria di pensionamento;
@@ -393,20 +383,20 @@ le persone non separate il cui coniuge esercita un’attività lucrativa indipen
 c.
 
 le persone i cui contributi all’AVS sono ritenuti pagati conformemente
-all’articolo 3 capoverso 3 LAVS15;
+all’articolo 3 capoverso 3 LAVS17;
 
-d.16 i richiedenti l’asilo, gli stranieri ammessi a titolo provvisorio, le persone
+d.18 i richiedenti l’asilo, gli stranieri ammessi a titolo provvisorio, le persone
 bisognose di protezione non titolari di un permesso di dimora e le persone
 colpite da una decisione di allontanamento che hanno diritto al soccorso
 d’emergenza conformemente all’articolo 82 della legge del 26 giugno
-199817 sull’asilo i cui contributi secondo l’articolo 14 capoverso 2bis LAVS
+199819 sull’asilo i cui contributi secondo l’articolo 14 capoverso 2bis LAVS
 non sono ancora stati fissati.
 
-13
-14
 15
 16
 17
+18
+19
 
 6
 
@@ -426,7 +416,7 @@ Art. 17
 Determinazione del reddito delle persone prive di attività lucrativa
 (art. 19 cpv. 2 LAFam)
 
-Per la determinazione del reddito delle persone prive di attività lucrativa è determinante il reddito imponibile secondo la legge federale del 14 dicembre 199018
+Per la determinazione del reddito delle persone prive di attività lucrativa è determinante il reddito imponibile secondo la legge federale del 14 dicembre 199020
 sull’imposta federale diretta.
 Art. 18
 
@@ -434,7 +424,7 @@ Regolamentazioni cantonali più favorevoli
 
 I Cantoni possono stabilire regolamentazioni più favorevoli per gli aventi diritto.
 
-Sezione 4a:19 Registro degli assegni familiari
+Sezione 4a:21 Registro degli assegni familiari
 Art. 18a
 
 Contenuto del registro degli assegni familiari
@@ -496,8 +486,8 @@ I seguenti servizi sono autorizzati ad accedere al registro degli assegni famili
 mediante procedura di richiamo:
 a.
 
-18
-19
+20
+21
 
 i servizi di cui all’articolo 21c LAFam;
 
@@ -528,7 +518,7 @@ periodo LAVS;
 e.
 
 la Segreteria di Stato dell’economia, nell’esercizio delle funzioni di cui
-all’articolo 83 capoverso 1 della legge del 25 giugno 198220 sull’assicurazione contro la disoccupazione.
+all’articolo 83 capoverso 1 della legge del 25 giugno 198222 sull’assicurazione contro la disoccupazione.
 
 Art. 18c
 
@@ -571,7 +561,7 @@ dati richiesti entro un determinato termine.
 
 sociali ne informa la competente autorità di vigilanza.
 
-20
+22
 
 8
 
@@ -611,17 +601,17 @@ Protezione dei dati e sicurezza informatica
 
 a.
 
-dall’ordinanza del 14 giugno 199321 relativa alla legge federale sulla protezione dei dati;
+dall’ordinanza del 14 giugno 199323 relativa alla legge federale sulla protezione dei dati;
 
 b.
 
-dagli articoli 8–10 dell’ordinanza del 26 settembre 200322 concernente
+dagli articoli 8–10 dell’ordinanza del 26 settembre 200324 concernente
 l’informatica e la telecomunicazione nell’Amministrazione federale;
 
 c.
 
 dalle istruzioni del Consiglio informatico della Confederazione del
-27 settembre 200423 sulla sicurezza informatica nell’Amministrazione federale.
+27 settembre 200425 sulla sicurezza informatica nell’Amministrazione federale.
 
 2 L’Ufficio centrale di compensazione, i servizi di cui all’articolo 21c LAFam e i
 datori di lavoro adottano le misure organizzative e tecniche necessarie a garantire la
@@ -637,14 +627,14 @@ rere dal mese in cui termina il diritto all’assegno familiare; alla scadenza d
 sono sottoposti all’Archivio federale per l’archiviazione.
 2 I dati giudicati privi di valore archivistico dall’Archivio federale sono distrutti.
 
-21
-22
 23
+24
+25
 
 RS 235.11
 RS 172.010.58
 Disponibili in forma elettronica sul sito Internet del CIC:
-http://www.isb.admin.ch/themen/sicherheit/00150/00836/index.html?lang=it
+www.isb.admin.ch/themen/sicherheit/00150/00836/index.html?lang=it
 
 9
 
@@ -723,7 +713,7 @@ se, all’entrata in vigore della LAFam, supera l’importo delle uscite annue m
 zione per assegni familiari della CFC rimborsa alla Confederazione le spese per la
 propria istituzione più un interesse conforme al mercato. La cassa addossa le spese
 ai datori di lavoro.
-Art. 23a24
+Art. 23a26
 
 Disposizioni transitorie della modifica dell’8 settembre 2010
 
@@ -742,7 +732,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2009.
 
-24
+26
 
 Introdotto dal n. I dell'O dell’8 set. 2010, in vigore dal 15 ott. 2010 (RU 2010 4495).
 
@@ -757,10 +747,10 @@ Allegato
 
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
-...25
+...27
 
-25
+27
 
 12
 
-Le modifiche possono essere consultate alla RU 2008 145.
+Le mod. possono essere consultate alla RU 2008 145.
