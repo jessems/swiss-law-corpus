@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "132.2"
 title: "Staatsbeitragsgesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/127795/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/127798/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22798"
 format: "pdf"
 ---
@@ -35,8 +35,8 @@ a. durch Gesetz der Subventionszweck und der Höchstsatz festgelegt
 sind,
 b. sie aus einem im Gesetz vorgesehenen Rahmenkredit geleistet
 werden,
-c. das Gesetz die Bewilligung durch einen Voranschlagskredit vorsieht und Zusicherung, Abwicklung und Auszahlung im gleichen
-Rechnungsjahr erfolgen.
+c. das Gesetz die Bewilligung durch einen Voranschlagskredit vorsieht
+und Zusicherung, Abwicklung und Auszahlung im gleichen Rechnungsjahr erfolgen.
 3 Die übrigen Subventionen unterliegen als neue Ausgaben den
 Bestimmungen der Staatsverfassung über das Finanzreferendum.
 § 4. Der Regierungsrat beschliesst über die Beitragsberechtigung Befristung
@@ -45,7 +45,7 @@ Privater für die Dauer von längstens acht Jahren.
 II. Bemessung
 § 5. 1 Gesuche werden nach dem im Zeitpunkt der Zusicherung Allgemeines
 geltenden Recht behandelt.
-1. 7. 10 - 69
+1. 1. 12 - 75
 
 1
 
@@ -53,41 +53,19 @@ geltenden Recht behandelt.
 
 Staatsbeitragsgesetz
 
-2 Staatsbeiträge werden grundsätzlich nach der finanziellen Leistungsfähigkeit und dem Ausmass des öffentlichen Interesses gewährt.
-Der Regierungsrat regelt die Bemessungsweise, insbesondere beitragsberechtigte Ausgaben, Mindestbeiträge und Pauschalierung.
+2 Staatsbeiträge werden nach dem Ausmass des öffentlichen Interesses gewährt. Der Regierungsrat regelt die Bemessungsweise, insbesondere beitragsberechtigte Ausgaben und Pauschalierung.14
 3 An Investitionen wird in der Regel ein fester Betrag ausgerichtet.
 
 Wirkungsorientierte
 Verwaltungsführung
 
-§ 5 a.7 1 Staatsbeiträge können im Rahmen von Versuchsprojekten gemäss § 164 des Gemeindegesetzes2 oder im Rahmen kantonaler
-Projekte der Wirkungsorientierten Verwaltungsführung in Abweichung
+§ 5 a.7 1 Staatsbeiträge können im Rahmen von Versuchsprojekten
+gemäss § 164 des Gemeindegesetzes2 oder im Rahmen kantonaler Projekte der Wirkungsorientierten Verwaltungsführung in Abweichung
 von bestehenden gesetzlichen Grundlagen zeitlich befristet pauschaliert werden. Der Regierungsrat regelt die Pauschalierung solcher
 Staatsbeiträge in einer Verordnung.
 2 Die Pauschalierung darf die Belastung des Staates und der
 Gemeinden nicht wesentlich verändern.
-
-Finanzkraftindex
-
-§ 6. 1 Die finanzielle Leistungsfähigkeit der Gemeinden wird im
-Finanzkraftindex ausgedrückt. Dieser berechnet sich zu drei Teilen aus
-einem Steuerfusswert und zu einem Teil aus der relativen Steuerkraft.
-2 Der Steuerfusswert beträgt 240, vermindert um das Mittel der
-effektiven Steuerfüsse der letztbekannten drei Jahre.5
-3 Der Regierungsrat kann die Zahl 240 zur Stabilisierung des Beitragsvolumens um höchstens 10% verändern. Eine weitergehende
-Veränderung beschliesst der Kantonsrat auf Antrag des Regierungsrates.
-4 Der für die Steuerkraft der Gemeinden massgebende Wert ergibt
-sich aus der relativen berichtigten Steuerkraft der letztbekannten drei
-Jahre, ausgedrückt in Prozenten des Kantonsmittels.
-5 Der Finanzkraftindex der Gemeindeverbindungen ergibt sich aus
-dem mit der Einwohnerzahl gewogenen Mittel der Finanzkraftindizes
-der beteiligten Gemeinden.
-
-Beitragsstufen
-
-§ 7. Staatsbeiträge an Gemeinden und Gemeindeverbindungen,
-die nach der finanziellen Leistungsfähigkeit ausgerichtet werden, umfassen drei Beitragsstufen. Bewirken die Staatsbeiträge einen erheblichen Finanzausgleich, können zusätzliche Beitragsstufen festgelegt
-werden.
+§§ 6 und 7.15
 
 Anrechenbare
 Aufwendungen
@@ -97,72 +75,70 @@ wirksame, wirtschaftliche und sparsame Aufgabenerfüllung erforderlich sind und 
 nicht übersteigen.12
 2 Abgaben, Bau- und Kapitalzinsen sind nur anrechenbar, soweit
 die Gesetzgebung dies bestimmt.
-
-2
-
-Staatsbeitragsgesetz
-
-132.2
-
 3 Ist der Erwerb von Grundeigentum beitragsberechtigt, werden
 die tatsächlichen Aufwendungen angerechnet, höchstens aber der Verkehrswert.
 4 Bei der Übertragung vom Finanz- ins Verwaltungsvermögen werden der Erwerbspreis und seine angemessene Verzinsung sowie wertvermehrende Aufwendungen für die Liegenschaft, vermindert um
 deren Erträge, angerechnet, höchstens aber der Verkehrswert.
 
 III. Verfahren
-§ 9. Die Leistung von Staatsbeiträgen setzt voraus, dass der Voraussetzungen
+Voraussetzungen
+
+§ 9. Die Leistung von Staatsbeiträgen setzt voraus, dass der
 Gesuchsteller
 a. ein schriftliches Gesuch mit den erforderlichen Unterlagen gestellt
 hat,
 b. in der Lage ist, die Auflagen zu erfüllen,
 c. zumutbare Eigenleistungen erbringt.
-§ 10. 1 Über Gesuche wird durch Beschluss oder Verfügung ent- Entscheid
-schieden. Der Regierungsrat kann den Entscheid den Direktionen
+
+Entscheid
+
+§ 10. 1 Über Gesuche wird durch Beschluss oder Verfügung entschieden. Der Regierungsrat kann den Entscheid den Direktionen
 oder Amtsstellen übertragen.
-2 Im Entscheid werden insbesondere aufgeführt:
+2
+
+Staatsbeitragsgesetz
+
+132.2
+
+2
+
+Im Entscheid werden insbesondere aufgeführt:
 a. Rechtsgrundlage,
 b. Berechnung, Höchstbetrag und Geltungsdauer,
 c. weitere Bedingungen und Auflagen zur bestimmungsgemässen
 Verwendung des Staatsbeitrags.
 3 Bei der erstmaligen Zusicherung von Subventionen ist ein Vorbehalt der Kreditbewilligung im Rahmen des Voranschlags anzubringen.
 4 Staatsbeiträge für Investitionen werden gekürzt, wenn der Gesuchsteller vor der Zusicherung finanzielle Verpflichtungen ohne Ermächtigung der für den Entscheid zuständigen Stelle eingegangen ist.
-§ 11. 1 Die Staatsbeiträge werden ausbezahlt, wenn die Bedin- Auszahlung
-gungen und Auflagen erfüllt sind und die Berechnungsgrundlagen vorliegen.
+§ 11. 1 Die Staatsbeiträge werden ausbezahlt, wenn die Bedingun- Auszahlung
+gen und Auflagen erfüllt sind und die Berechnungsgrundlagen vorliegen.
 2 Die Staatsbeiträge werden gekürzt oder verweigert, wenn
 a. die Bedingungen und Auflagen nicht, nicht mehr oder nicht vollständig erfüllt sind,
 b. nicht sämtliche Berechnungsgrundlagen vorliegen,
+c. sie die Aufwendungen übersteigen,
+d. die Auszahlungen die vom Regierungsrat festgelegten Mindestbeträge nicht erreichen.
+3 Der Regierungsrat erlässt Bestimmungen über Teilzahlungen.
+4 Die Schlusszahlung wird verfügt, wenn die Schlussabrechnung
+durch die Subventionsbehörde genehmigt ist.
+§ 11 a.8 Staatsbeitragsempfänger haben der Finanzkontrolle die Finanzaufsicht
+für die Prüfung der Beitragsleistungen notwendigen Unterlagen auf
+Verlangen zur Verfügung zu stellen und die erforderlichen Auskünfte
+zu erteilen.
 
-1. 7. 10 - 69
+IV. Sicherung des Beitragszwecks
+§ 12. Die Staatsbeiträge müssen ihrem Zweck entsprechend und Zweckbindung
+unter Einhaltung der Bedingungen und Auflagen verwendet werden.
+§ 13. Der Regierungsrat kann, wenn die Beitragsvoraussetzun- Befreiung
+gen nicht mehr erfüllt sind oder andere wichtige Gründe vorliegen, die
+Zweckentfremdung oder die Veräusserung vorzeitig bewilligen oder
+von einzelnen Bedingungen und Auflagen befreien. Er erlässt Bestimmungen über die Rückforderung.
+
+1. 1. 12 - 75
 
 3
 
 132.2
 
 Staatsbeitragsgesetz
-
-c. sie die Aufwendungen übersteigen,
-d. die Auszahlungen die vom Regierungsrat festgelegten Mindestbeträge nicht erreichen.
-3 Der Regierungsrat erlässt Bestimmungen über Teilzahlungen.
-4 Die Schlusszahlung wird verfügt, wenn die Schlussabrechnung
-durch die Subventionsbehörde genehmigt ist.
-Finanzaufsicht
-
-§ 11 a.8 Staatsbeitragsempfänger haben der Finanzkontrolle die
-für die Prüfung der Beitragsleistungen notwendigen Unterlagen auf
-Verlangen zur Verfügung zu stellen und die erforderlichen Auskünfte
-zu erteilen.
-
-IV. Sicherung des Beitragszwecks
-Zweckbindung
-
-§ 12. Die Staatsbeiträge müssen ihrem Zweck entsprechend und
-unter Einhaltung der Bedingungen und Auflagen verwendet werden.
-
-Befreiung
-
-§ 13. Der Regierungsrat kann, wenn die Beitragsvoraussetzungen nicht mehr erfüllt sind oder andere wichtige Gründe vorliegen, die
-Zweckentfremdung oder die Veräusserung vorzeitig bewilligen oder
-von einzelnen Bedingungen und Auflagen befreien. Er erlässt Bestimmungen über die Rückforderung.
 
 Unrechtmässig
 zugesicherte
@@ -188,16 +164,12 @@ Verjährung
 verjähren mit Ablauf von fünf Jahren.
 2 Die Verjährung beginnt mit der Fälligkeit des Anspruchs oder der
 Entstehung des Rückforderungsanspruchs.
-
-4
-
-Staatsbeitragsgesetz
-
-132.2
-
 § 16.13
+
+Strafbestimmung
+
 § 17. 1 Mit Busse bis zu Fr. 20 000 wird bestraft,
-Strafa. wer zur Erlangung eines Staatsbeitrags über erhebliche Tatsachen bestimmung
+a. wer zur Erlangung eines Staatsbeitrags über erhebliche Tatsachen
 unrichtige und unvollständige Angaben macht,
 b. wer eine Amtsstelle über erhebliche Tatsachen im Zusammenhang
 mit der Leistung eines Staatsbeitrags in Unkenntnis lässt.
@@ -206,10 +178,16 @@ Fr. 50 000 bestraft.
 3 Fahrlässiges Handeln ist nicht strafbar.
 4 Anstiftung und Gehilfenschaft sind strafbar.
 
-IV a. Staatsbeitragscontrolling11
+IVa. Staatsbeitragscontrolling11
 § 17 a.11 1 Das Staatsbeitragscontrolling dient der Zielfestlegung,
 Planung und Steuerung der Staatsbeiträge.
 2 Das Staatsbeitragscontrolling ist Aufgabe der Direktionen.
+
+4
+
+Staatsbeitragsgesetz
+
+132.2
 
 V. Änderung bisherigen Rechts
 § 18. Die nachstehenden Gesetze werden wie folgt geändert: . . .4 Änderung bisherigen Rechts
@@ -227,20 +205,8 @@ rungsrat bestimmt den Zeitpunkt des Inkrafttretens6.
 OS 51, 77.
 LS 131.1.
 3 LS 175.2.
-2
-
-1. 7. 10 - 69
-
-5
-
-132.2
-
-4
-
-Staatsbeitragsgesetz
-
-Text siehe OS 51, 81.
-Vgl. § 4 Abs. 3 der Staatsbeitragsverordnung vom 19. Dezember 1990 (LS
+4 Text siehe OS 51, 81.
+5 Vgl. § 4 Abs. 3 der Staatsbeitragsverordnung vom 19. Dezember 1990 (LS
 132.21).
 6 In Kraft seit 1. Januar 1991 (OS 51, 350).
 7 Eingefügt durch Verwaltungsreformrahmengesetz vom 1. Dezember 1996
@@ -249,12 +215,18 @@ Vgl. § 4 Abs. 3 der Staatsbeitragsverordnung vom 19. Dezember 1990 (LS
 Kraft seit 1. Juli 2001 (OS 56, 500).
 9 Eingefügt durch Gesetz über die Schaffung rechtlicher Grundlagen für Kostenbeiträge vom 7. März 2005 (OS 60, 277). In Kraft seit 1. Januar 2006.
 10 Fassung gemäss Gesetz über die Schaffung rechtlicher Grundlagen für Kostenbeiträge vom 7. März 2005 (OS 60, 277). In Kraft seit 1. Januar 2006.
-11 Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006
-(OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
+11 Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar
+2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
 12 Fassung gemäss EG BBG vom 14. Januar 2008 (OS 64, 195; ABl 2006, 1153).
 In Kraft seit 17. August 2009 (OS 64, 389).
 13 Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
-5
+14 Fassung gemäss Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl
+2009, 172). In Kraft seit 1. Januar 2012.
+15 Aufgehoben durch Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl
+2009, 172). In Kraft seit 1. Januar 2012.
+2
 
-6
+1. 1. 12 - 75
+
+5
