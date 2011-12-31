@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "213.512"
 title: "Gebührentarif für Notare und Grundbuchverwalter sowie freiberufliche Urkundspersonen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/81646/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/81648/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16564"
 format: "pdf-layout"
 ---
@@ -65,10 +65,14 @@ beschliesst:
 |---|---|---|
 | 2 | Errichtung und Erhöhung von Grundpfandrechten je Fr. 50 000.-- bzw. Bruchteile davon Bei einer Pfandsumme von über 8 Mio. Franken wird die Gebühr auf dem Mehrbetrag um 50% reduziert. Die Gebühr beträgt insgesamt höchstens Fr. 10 350.--. | 45.- |
 
-| 3 | Aufnahme von Geschäften jeder Art im Urkundenprotokoll, je Seite | 6.- | bis | 20.- |
-|---|---|---|---|---|
-| 4 | Ausfertigung von Schuldbriefen, je Seite | 8.- | bis | 20.- |
+| 3 Aufnahme von Geschäften jeder Art im Urkundenprotokoll, je Seite | 6.- | bis | 20.- |
+|---|---|---|---|
+| 4 Ausfertigung von Papier-Schuldbriefen, je Seite | 8.- | bis | 20.- |
+| 4a Umwandlung von Papier-Schuldbriefen in Register-Schuldbriefe | 50.- | bis | 100.- |
+| 4b Gläubigerwechsel bei Register-Schuldbriefen | 20.- | bis | 50.- |
+
 | 5 | Eintragungen, Vormerkungen, Anmerkungen, Bemerkungen und Löschungen im Grundbuch |  |  | 8.- |
+|---|---|---|---|---|
 | 6 | Neuanlage (Beschrieb) oder Löschung eines Grundbuchblattes |  |  | 35.- |
 | 7 | Beurkundung von öffentlichen letztwilligen Verfügungen, Eheverträgen, Erbverträgen, Verpfründungsverträgen und ähnlichen Rechtsgeschäften | 50.- | bis | 800.- |
 | 8 | Beurkundung und Gründung einer Aktiengesellschaft oder einer anderen juristischen Person | 200.- | bis | 1300.- |
@@ -76,10 +80,10 @@ beschliesst:
 | 10 | Bürgschaft, pro Beurkundungsakt vom verbürgten Höchstbetrag |  |  | 0.50 ‰ |
 |  | im Rahmen von | 50.- | bis | 1000.- |
 | 11 | Registratur eines Beleges, einer Quittung oder ähnliche Verrichtungen je Seite (A 4) |  |  | 3.- |
-| 12 | Eintrag oder Löschung in den Hilfsregistern gemäss Art. 108 der Grundbuchverordnung |  |  | 7.- |
+| 12 | Eintrag oder Löschung in den Hilfsregistern gemäss Art. 11 ff. der Grundbuchverordnung |  |  | 7.- |
+| Nr. |  |  |  | Fr. |
 | 13 | Neben den Gebühren gemäss Nrn. 1, 2, 7, 8, 9 und 10 wird der Arbeitsaufwand, welcher die Dauer von zwei Stunden übersteigt, je nach Schwierigkeit und Verantwortung berechnet und zwar pro Stunde | 50.- | bis | 200.- |
 |  | Diese Gebühren kommen auch zur Anwendung für Geschäfte und Amtshandlungen, die im Tarif nicht besonders genannt sind. |  |  |  |
-| Nr. |  |  |  | Fr. |
 | 14 | Aufbewahrung und Ausrichtung von Depositen aller Art, je Ein- oder Auszahlung: bis Fr. 50 000.- |  |  | 20.- |
 |  | über Fr. 50 000.- |  |  | 40.- |
 | 15 | Veröffentlichung der Eigentumsübertragung von Grundstücken |  |  | 20.- |
@@ -104,15 +108,15 @@ Die Verordnung über die Veröffentlichung von Eigentumsübertragungen von Grund
 
 <sup>2</sup> Er tritt mit der Veröffentlichung in Kraft.[^12]
 
-[^1]: GS 16-653 mit Änderungen vom 10. Juli 1984 (GS 17-498), vom 7. August 1990 (GS 18-66), vom 30. November 1993 (GS 18-373), vom 1. Juni 1999 (GS 19-398), vom 20. Dezember 2005 (GS 21-52), vom 23. Juni 2009 (GS 22-68) und vom 7. Dezember 2010 (Umsetzung JV, GS 22-129d).
+[^1]: GS 16-653 mit Änderungen vom 10. Juli 1984 (GS 17-498), vom 7. August 1990 (GS 18-66), vom 30. November 1993 (GS 18-373), vom 1. Juni 1999 (GS 19-398), vom 20. Dezember 2005 (GS 21-52), vom 23. Juni 2009 (GS 22-68), vom 7. Dezember 2010 (Umsetzung JV, GS 22-129d) und vom 13. Dezember 2011 (Umsetzung Teilrevision ZGB, GS 23-23d).
 [^2]: Titel in der Fassung vom 1. Juni 1999.
 [^3]: Ingress in der Fassung vom 7. Dezember 2010.
 [^4]: Abs. 1 in der Fassung vom und Abs. 2 und 3 neu eingefügt am 1. Juni 1999.
 [^5]: SRSZ 173.111.
 [^6]: Abs. 1 in der Fassung vom 1. Juni 1999. Abs. 2 neu eingefügt am 20. Dezember 2005; bisheriger Abs. 2 wird zu Abs. 3.
 [^7]: Abs. 2 neu eingefügt am 7. August 1990.
-[^8]: Abs. 1 Nrn. 1, 2 und 13 und Abs. 2 in der Fassung vom 23. Juni 2009. Abs. 1 Nrn. 16 - 18 in der Fassung vom 20. Dezember 2005.
+[^8]: Abs. 1 Nrn. 1, 2 und 13 und Abs. 2 in der Fassung vom 23. Juni 2009. Abs. 1 Nrn. 16 - 18 in der Fassung vom 20. Dezember 2005. Abs. 1 Nrn. 4 und 12 in der Fassung vom und Nrn. 4a und 4b neu eingefügt am 13. Dezember 2011.
 [^9]: Neu eingefügt am 1. Juni 1999.
 [^10]: SRSZ 213.211.
 [^11]: In der Fassung vom 1. Juni 1999 wird der bisherige § 6 zu § 7.
-[^12]: 31. Januar 1975; Änderungen vom 1. Juni 1999 am 1. Juli 1999 (Abl 1999 855), vom 20. Dezember 2005 am 1. Januar 2006 (Abl 2005 2085), vom 23. Juni 2009 am 1. Juli 2009 (Abl 2009 1466) und vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2719) in Kraft gesetzt.
+[^12]: 31. Januar 1975; Änderungen vom 1. Juni 1999 am 1. Juli 1999 (Abl 1999 855), vom 20. Dezember 2005 am 1. Januar 2006 (Abl 2005 2085), vom 23. Juni 2009 am 1. Juli 2009 (Abl 2009 1466), vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2719) und vom 13. Dezember 2011 am 1. Januar 2012 (Abl 2011 2676) in Kraft gesetzt.
