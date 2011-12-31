@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676"
 title: "Loi fédérale du 20 mars 1981 sur l'assurance-accidents (LAA)"
 short: "LAA"
 lang: "fr"
-version: "2009-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676/20090601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1676_1676_1676-20090601-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1676_1676_1676-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance-accidents
 832.20
 
 (LAA)
-du 20 mars 1981 (Etat le 1er juin 2009)
+du 20 mars 1981 (Etat le 1er janvier 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 34bis de la constitution1;2
@@ -49,8 +49,8 @@ la procédure régissant les contestations pécuniaires entre assureurs (art. 78
 
 RO 1982 1676
 1
-[RS 1 3]. A la disposition mentionnée correspond actuellement l’art. 117
-de la Constitution du 18 avril 1999 (RS 101).
+[RS 1 3]. A la disp. mentionnée correspond actuellement l’art. 117 de la Cst. du
+18 avril 1999 (RS 101).
 2
 Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis
 le 1er janv. 2001 (RO 2000 2760; FF 2000 219).
@@ -58,7 +58,8 @@ le 1er janv. 2001 (RO 2000 2760; FF 2000 219).
 FF 1976 III 143
 4
 Introduit par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit
-des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II
+181 888, 1994 V 897, 1999 4168).
 5
 RS 830.1
 
@@ -137,7 +138,7 @@ Anciennement tit. 1.
 Anciennement art. 1.
 RS 192.12
 Nouvelle teneur selon le ch. II 12 de l’annexe à la loi du 22 juin 2007 sur l’Etat hôte,
-en vigueur depuis le 1er janv. 2008 (RS 192.12).
+en vigueur depuis le 1er janv. 2008 (RO 2007 6637; FF 2006 7603).
 
 832.20
 
@@ -210,7 +211,8 @@ liée à son activité professionnelle.
 
 RS 830.1
 Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
 
 3
 
@@ -254,6 +256,32 @@ professionnel dès le jour où elle s’est déclarée. Une maladie professionne
 réputée déclarée dès que la personne atteinte doit se soumettre pour la première fois
 à un traitement médical ou est incapable de travailler (art. 6 LPGA).16
 
+12
+13
+
+14
+15
+
+16
+
+4
+
+RS 830.1
+Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
+RS 830.1
+Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
+Nouvelle teneur de la phrase selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la
+partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003
+(RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+
+832.20
+
+Loi fédérale
+
 Titre 3
 Chapitre 1
 
@@ -267,28 +295,6 @@ Traitement médical
 1 L’assuré a droit au traitement médical approprié des lésions résultant de l’accident,
 
 à savoir:
-12
-13
-14
-15
-16
-
-4
-
-RS 830.1
-Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-RS 830.1
-Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-Nouvelle teneur de la phrase selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la
-partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003
-(RS 830.1).
-
-832.20
-
-Loi fédérale
-
 a.
 
 au traitement ambulatoire dispensé par le médecin, le dentiste ou, sur leur
@@ -345,6 +351,12 @@ Frais de voyage, de transport et de sauvetage
 où ils sont nécessaires.
 2 Le Conseil fédéral peut limiter le remboursement des frais à l’étranger.
 
+5
+
+832.20
+
+Assurance-accidents
+
 Art. 14
 
 Frais de transport du corps et frais funéraires
@@ -355,12 +367,6 @@ où il doit être enseveli sont remboursés. Le Conseil fédéral peut limiter l
 2 Les frais d’ensevelissement sont remboursés dans la mesure où ils n’excèdent pas
 
 sept fois le montant maximum du gain journalier assuré.
-
-5
-
-832.20
-
-Assurance-accidents
 
 Chapitre 2
 Section 1
@@ -380,6 +386,12 @@ l’art. 18 LPGA17, il désigne les gains accessoires et les prestations de remp
 qui en font partie.18 Ce faisant, il veille à ce que, en règle générale, au moins 92 %,
 mais pas plus de 96 % des travailleurs assurés soient couverts pour le gain intégral.
 Il édicte des prescriptions sur le gain assuré pris en considération dans des cas spéciaux, notamment:
+
+17
+18
+
+6
+
 a.
 
 lorsque l’assuré a droit pendant une longue période aux indemnités journalières;
@@ -395,6 +407,15 @@ lorsque l’assuré ne gagne pas, ou pas encore, le salaire usuel dans sa profes
 d.
 
 lorsque l’assuré est occupé de manière irrégulière.
+
+RS 830.1
+Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
+
+832.20
+
+Loi fédérale
 
 Section 2
 
@@ -416,29 +437,6 @@ est versée ou dès que l’assuré décède.
 droit à une indemnité journalière de l’assurance-invalidité ou à une allocation de
 maternité selon la loi du 25 septembre 1952 sur les allocations pour perte de
 gain21.22
-17
-18
-19
-20
-21
-22
-
-6
-
-RS 830.1
-Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-RS 830.1
-Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-RS 834.1
-Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 3 oct. 2003, en vigueur depuis le
-1er juillet 2005 (RO 2005 1429 1437; FF 2002 6998, 2003 1032 2595).
-
-832.20
-
-Loi fédérale
-
 Art. 17
 
 Montant
@@ -462,6 +460,42 @@ Invalidité
 1 Si l’assuré est invalide (art. 8 LPGA26) à 10 % au moins par suite d’un accident, il
 
 a droit à une rente d’invalidité.27
+
+19
+20
+
+21
+22
+23
+24
+
+25
+26
+27
+
+RS 830.1
+Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
+RS 834.1
+Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 3 oct. 2003, en vigueur depuis le
+1er juillet 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
+RS 830.1
+Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
+Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+RS 830.1
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 3453; FF 2002 763).
+
+7
+
+832.20
+
+Assurance-accidents
+
 2 Le Conseil fédéral règle l’évaluation du degré de l’invalidité dans des cas spéciaux.
 
 Il peut à cette occasion déroger à l’art. 16 LPGA.28
@@ -482,37 +516,7 @@ nité en capital, lorsqu’elle est rachetée ou lorsque l’assuré décède. �
 
 rentes lorsque l’on ne peut plus attendre de la continuation du traitement médical
 une sensible amélioration de l’état de l’assuré, mais que la décision de l’assuranceinvalidité quant à la réadaptation professionnelle intervient plus tard.
-
-23
-24
-25
-26
-27
-28
-29
-30
-
-RS 830.1
-Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
-RS 830.1
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
-Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-Phrase abrogée par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
-droit des assurances sociales (RS 830.1).
-Phrase abrogée par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
-droit des assurances sociales (RS 830.1).
-
-7
-
-832.20
 Art. 20
-
-Assurance-accidents
 
 Montant
 
@@ -531,6 +535,35 @@ l’assurance-invalidité ou de l’assurance-vieillesse et survivants accordée
 membres de la famille.
 3 Le Conseil fédéral édicte des prescriptions détaillées, notamment sur le calcul des
 rentes complémentaires dans les cas spéciaux.
+
+28
+
+29
+
+30
+
+31
+32
+
+8
+
+Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
+Phrase abrogée par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales (RO 2002 3371; FF 1991 II 181 888, 1994 V 897,
+1999 4168).
+Phrase abrogée par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales (RO 2002 3371; FF 1991 II 181 888, 1994 V 897,
+1999 4168).
+RS 830.1
+Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
+
+832.20
+
+Loi fédérale
 
 Art. 21
 
@@ -564,30 +597,14 @@ subisse une notable détérioration.
 reprise du traitement médical, le bénéficiaire de la rente peut prétendre, outre la
 rente, les prestations pour soins et remboursement de frais (art. 10 à 13). Si le gain
 de l’intéressé diminue pendant cette période, celui-ci a droit à une indemnité journalière dont le montant est calculé sur la base du dernier gain réalisé avant le nouveau traitement médical.
-
-31
-32
-33
-
-8
-
-RS 830.1
-Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-Phrase abrogée par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
-droit des assurances sociales (RS 830.1).
-
-832.20
-
-Loi fédérale
-
 Art. 2234
 
 Révision de la rente
 
-En dérogation à l’art. 17, al. 1, LPGA35, la rente ne peut plus être révisée après le
-mois durant lequel les hommes ont eu leur 65e anniversaire et les femmes leur
-62e anniversaire.
+En dérogation à l’art. 17, al. 1, LPGA35, la rente ne peut plus être révisée à compter
+du mois au cours duquel l’ayant droit perçoit une rente de vieillesse de l’AVS, mais
+au plus tard lorsqu’il atteint l’âge de la retraite fixé à l’art. 21 de la loi fédérale du
+20 décembre 1946 sur l’assurance-vieillesse et survivants36.
 Art. 23
 
 Indemnité en capital
@@ -601,6 +618,26 @@ montant maximum de trois fois le gain annuel assuré.
 
 réduite continue à être versée.
 
+33
+
+34
+35
+36
+
+Phrase abrogée par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales (RO 2002 3371; FF 1991 II 181 888, 1994 V 897,
+1999 4168).
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 17 juin 2011 (Amélioration de la
+mise en oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
+RS 830.1
+RS 831.10
+
+9
+
+832.20
+
+Assurance-accidents
+
 Section 4
 
 Indemnité pour atteinte à l’intégrité
@@ -612,7 +649,7 @@ Droit
 1 Si, par suite de l’accident, l’assuré souffre d’une atteinte importante et durable à
 
 son intégrité physique, mentale ou psychique, il a droit à une indemnité équitable
-pour atteinte à l’intégrité.36
+pour atteinte à l’intégrité.37
 2 L’indemnité est fixée en même temps que la rente d’invalidité ou, si l’assuré ne
 
 peut prétendre une rente, lorsque le traitement médical est terminé.
@@ -626,22 +663,6 @@ tal. Elle ne doit pas excéder le montant maximum du gain annuel assuré à l’
 de l’accident et elle est échelonnée selon la gravité de l’atteinte à l’intégrité.
 2 Le Conseil fédéral édicte des prescriptions détaillées sur le calcul de l’indemnité.
 
-34
-35
-36
-
-Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-RS 830.1
-Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 21 mars 2003 (4e révision AI),
-en vigueur depuis le 1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
-
-9
-
-832.20
-
-Assurance-accidents
-
 Section 5
 
 Allocation pour impotent
@@ -650,10 +671,10 @@ Art. 26
 
 Droit
 
-1 En cas d’impotence (art. 9 LPGA37), l’assuré a droit à une allocation pour impo-
+1 En cas d’impotence (art. 9 LPGA38), l’assuré a droit à une allocation pour impo-
 
-tent.38
-2 …39
+tent.39
+2 …40
 
 Art. 27
 
@@ -661,7 +682,34 @@ Montant
 
 L’allocation pour impotent est fixée selon le degré d’impotence. Son montant mensuel atteint au moins le double du salaire journalier assuré maximum et au plus le
 sextuple de celui-ci. L’art. 22 est applicable par analogie à la révision de l’allocation
-pour impotent (art. 17 LPGA40).41
+pour impotent (art. 17 LPGA41).42
+
+37
+38
+39
+
+40
+41
+42
+
+10
+
+Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 21 mars 2003 (4e révision AI),
+en vigueur depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
+RS 830.1
+Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
+Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+RS 830.1
+Nouvelle teneur de la phrase selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la
+partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003
+(RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+
+832.20
+
+Loi fédérale
 
 Section 6
 
@@ -692,35 +740,13 @@ capital lorsqu’elle ne remplit pas les conditions d’octroi d’une rente.
 4 Le conjoint divorcé est assimilé à la veuve ou au veuf lorsque l’assuré victime de
 
 l’accident était tenu à aliments envers lui.
-37
-38
-39
-40
-41
-
-10
-
-RS 830.1
-Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
-RS 830.1
-Nouvelle teneur de la phrase selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la
-partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003
-(RS 830.1).
-
-832.20
-
-Loi fédérale
-
 5 La rente ou l’indemnité en capital du conjoint survivant peut, en dérogation à
 
-l’art. 21, al. 2, LPGA42, être réduite ou refusée lorsqu’il a gravement manqué à ses
-devoirs envers les enfants.43
+l’art. 21, al. 2, LPGA43, être réduite ou refusée lorsqu’il a gravement manqué à ses
+devoirs envers les enfants.44
 6 Le droit à la rente prend naissance le mois qui suit le décès de l’assuré ou lorsque
 
-le conjoint survivant devient invalide aux deux tiers au moins. Il s’éteint par le remariage ou le décès de l’ayant droit ou par le rachat de la rente. …44.
+le conjoint survivant devient invalide aux deux tiers au moins. Il s’éteint par le remariage ou le décès de l’ayant droit ou par le rachat de la rente. …45.
 Art. 30
 
 Droit des enfants
@@ -735,12 +761,31 @@ et de mère.
 
 enfants recueillis et dans les cas où l’assuré décédé était tenu au versement d’une
 pension alimentaire.
+43
+44
+
+45
+
+RS 830.1
+Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
+Phrase abrogée par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales (RO 2002 3371; FF 1991 II 181 888, 1994 V 897,
+1999 4168).
+
+11
+
+832.20
+
+Assurance-accidents
+
 3 Le droit à la rente prend naissance le mois qui suit le décès de l’assuré ou celui du
 
 parent qui a survécu. Il s’éteint par l’accomplissement de la 18e année, par le décès
-de l’orphelin ou par le rachat de la rente.45 Pour les enfants qui font un apprentissage
+de l’orphelin ou par le rachat de la rente.46 Pour les enfants qui font un apprentissage
 ou des études, le droit à la rente dure jusqu’à la fin de l’apprentissage ou des études,
-mais au plus tard jusqu’à l’âge de 25 ans révolus. …46.
+mais au plus tard jusqu’à l’âge de 25 ans révolus. …47.
 Art. 31
 
 Montant des rentes
@@ -759,35 +804,12 @@ mais au plus à la contribution d’entretien qui est due.
 du gain assuré pour le conjoint survivant et les enfants ou plus de 90 % lorsqu’il
 existe en outre une rente pour conjoint divorcé. L’extinction de la rente d’un de ces
 survivants profite aux autres, proportionnellement et dans la limite de leurs droits.
-
-42
-43
-44
-45
-46
-
-RS 830.1
-Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-Phrase abrogée par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
-droit des assurances sociales (RS 830.1).
-Nouvelle teneur de la phrase selon le ch. II 6 de la LF du 7 oct. 1994, en vigueur depuis le
-1er janv. 1996 (RO 1995 1126 1132; FF 1993 I 1093).
-Phrase abrogée par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
-droit des assurances sociales (RS 830.1).
-
-11
-
-832.20
-
-Assurance-accidents
-
 4 Si les survivants ont droit à des rentes de l’assurance-vieillesse et survivants ou de
 
 l’assurance-invalidité, l’assurance-accidents leur alloue une rente complémentaire
-dont le montant correspond, en dérogation à l’art. 69 LPGA47 à la différence entre
+dont le montant correspond, en dérogation à l’art. 69 LPGA48 à la différence entre
 90 % du gain assuré et la rente de l’assurance-vieillesse et survivants ou de
-l’assurance-invalidité, mais au plus au montant prévu à l’al. 1.48 La rente complémentaire allouée au conjoint divorcé correspond à la différence entre la pension alimentaire due et la rente de l’assurance-vieillesse et survivants, mais au plus au
+l’assurance-invalidité, mais au plus au montant prévu à l’al. 1.49 La rente complémentaire allouée au conjoint divorcé correspond à la différence entre la pension alimentaire due et la rente de l’assurance-vieillesse et survivants, mais au plus au
 montant prévu à l’al. 2. La rente complémentaire est fixée au moment où les rentes
 précitées concourent pour la première fois et n’est adaptée qu’aux modifications
 éventuelles du cercle des ayants droit aux rentes de l’assurance-vieillesse et survivants ou de l’assurance-invalidité.
@@ -795,6 +817,29 @@ précitées concourent pour la première fois et n’est adaptée qu’aux modif
 
 plémentaires ainsi que des rentes pour orphelins de père et de mère lorsque les
 parents étaient tous deux assurés.
+
+46
+47
+
+48
+49
+
+12
+
+Nouvelle teneur de la phrase selon le ch. II 6 de la LF du 7 oct. 1994, en vigueur depuis le
+1er janv. 1996 (RO 1995 1126; FF 1993 I 1093).
+Phrase abrogée par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
+droit des assurances sociales (RO 2002 3371; FF 1991 II 181 888, 1994 V 897,
+1999 4168).
+RS 830.1
+Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
+
+832.20
+
+Loi fédérale
+
 Art. 32
 
 Montant de l’indemnité en capital
@@ -830,23 +875,7 @@ Art. 34
 pour compenser le renchérissement. Celles-ci font partie intégrante de la rente.
 2 Le Conseil fédéral fixe les allocations en se fondant sur l’indice suisse des prix à la
 
-consommation. Les rentes sont adaptées au même terme que les rentes de l’assurance-vieillesse et survivants.49
-
-47
-48
-49
-
-12
-
-RS 830.1
-Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-Nouvelle teneur selon le ch. I de la LF du 13 déc. 1991 (RO 1992 1327 1328;
-FF 1991 I 193).
-
-832.20
-
-Loi fédérale
+consommation. Les rentes sont adaptées au même terme que les rentes de l’assurance-vieillesse et survivants.50
 
 Section 8
 
@@ -864,12 +893,23 @@ qu’avec le consentement de l’ayant droit et s’il est patent que ses intér
 imputable à l’accident s’accroît dans une mesure importante après le rachat de la
 rente, l’assuré peut prétendre une rente d’invalidité correspondant à cet accroissement. Le rachat d’une rente d’invalidité est sans effet sur le droit à une rente de survivants.
 
+50
+
+Nouvelle teneur selon le ch. I de la LF du 13 déc. 1991 (RO 1992 1327 1328;
+FF 1991 I 193).
+
+13
+
+832.20
+
+Assurance-accidents
+
 Chapitre 3
 Réduction et refus des prestations d’assurance
-pour des raisons particulières50
+pour des raisons particulières51
 Art. 36
 
-Concours de diverses causes de dommages51
+Concours de diverses causes de dommages52
 
 1 Les prestations pour soins, les remboursements de frais ainsi que les indemnités
 
@@ -882,7 +922,7 @@ décès ne sont que partiellement imputables à l’accident. Toutefois, en réd
 rentes, on ne tiendra pas compte des états antérieurs qui ne portaient pas atteinte à la
 capacité de gain.
 
-…52
+…53
 Art. 37
 
 Faute de l’assuré
@@ -890,93 +930,115 @@ Faute de l’assuré
 1 Si l’assuré a provoqué intentionnellement l’atteinte à la santé ou le décès, aucune
 
 prestation d’assurance n’est allouée, sauf l’indemnité pour frais funéraires.
-
-50
-51
-52
-
-Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-Introduit par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit
-des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
-
-13
-
-832.20
-
-Assurance-accidents
-
 2 Si l’assuré a provoqué l’accident par une négligence grave, les indemnités jour-
 
 nalières versées pendant les deux premières années qui suivent l’accident sont, en
-dérogation à l’art. 21, al. 1, LPGA53, réduites dans l’assurance des accidents non
+dérogation à l’art. 21, al. 1, LPGA54, réduites dans l’assurance des accidents non
 professionnels. La réduction ne peut toutefois excéder la moitié du montant des
 prestations lorsque l’assuré doit, au moment de l’accident, pourvoir à l’entretien de
-proches auxquels son décès ouvrirait le droit à des rentes de survivants.54
+proches auxquels son décès ouvrirait le droit à des rentes de survivants.55
 3 Si l’assuré a provoqué l’accident en commettant, non intentionnellement, un crime
 
 ou un délit, les prestations en espèces peuvent, en dérogation à l’art. 21, al. 1, LPGA,
 être réduites ou, dans les cas particulièrement graves, refusées. Si l’assuré doit, au
 moment de l’accident, pourvoir à l’entretien de proches auxquels son décès ouvrirait
 le droit à une rente de survivants, les prestations en espèces sont réduites au plus de
-moitié. S’il décède des suites de l’accident, les prestations en espèces pour les survivants peuvent, en dérogation à l’art. 21, al. 2, LPGA, aussi être réduites au plus de
-moitié.55
-Art. 3856
+moitié. S’il décède des suites de l’accident, les prestations en espèces pour les sur-
 
-…57
-Art. 3958
+51
 
-Dangers extraordinaires et entreprises téméraires
-
-Le Conseil fédéral peut désigner les dangers extraordinaires et les entreprises téméraires qui motivent dans l’assurance des accidents non professionnels le refus de
-toutes les prestations ou la réduction des prestations en espèces. La réglementation
-des cas de refus ou de réduction peut déroger à l’art. 21, al. 1 à 3, LPGA59.
+52
 
 53
 54
 55
-56
-57
-58
-59
 
 14
 
+Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
+Introduit par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit
+des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II
+181 888, 1994 V 897, 1999 4168).
+Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
 RS 830.1
 Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
-Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
-Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-RS 830.1
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
 
 832.20
 
 Loi fédérale
 
-…60
-Art. 4061
+vivants peuvent, en dérogation à l’art. 21, al. 2, LPGA, aussi être réduites au plus de
+moitié.56
+Art. 3857
 
-…62
-Art. 4163
-Art. 4264
+…58
+Art. 3959
+
+Dangers extraordinaires et entreprises téméraires
+
+Le Conseil fédéral peut désigner les dangers extraordinaires et les entreprises téméraires qui motivent dans l’assurance des accidents non professionnels le refus de
+toutes les prestations ou la réduction des prestations en espèces. La réglementation
+des cas de refus ou de réduction peut déroger à l’art. 21, al. 1 à 3, LPGA60.
+
+…61
+Art. 4062
+
+…63
+Art. 4164
+
+56
+
+57
+58
+59
+
+60
+61
+62
+63
+64
+
+Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
+Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
+RS 830.1
+Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+
+15
+
+832.20
+Art. 4265
+
+Assurance-accidents
 
 Etendue de la subrogation
 
-En cas de subrogation au sens des art. 72 à 75 LPGA65, l’art. 73, al. 2, LPGA, est
+En cas de subrogation au sens des art. 72 à 75 LPGA66, l’art. 73, al. 2, LPGA, est
 également applicable si la réduction est opérée conformément aux art. 37, al. 2 et 3,
 ou 39 de la présente loi, dans la mesure où la réduction a été opérée parce que
 l’accident a été causé par la faute de l’assuré.
-Art. 43 et 4466
+Art. 43 et 4467
 
-Chapitre 467 Fixation et allocation des prestations
+Chapitre 468 Fixation et allocation des prestations
 Section 1
 Constatation de l’accident
 Art. 45
@@ -991,42 +1053,7 @@ qui ont droit à des prestations.
 2 L’employeur doit aviser sans retard l’assureur dès qu’il apprend qu’un assuré de
 
 son entreprise a été victime d’un accident qui nécessite un traitement médical ou
-provoque une incapacité de travail (art. 6 LPGA68) ou le décès.69
-60
-61
-62
-63
-64
-65
-66
-67
-68
-69
-
-Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
-Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
-Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
-Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
-Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-RS 830.1
-Abrogés par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
-Anciennement chap. 5.
-RS 830.1
-Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-
-15
-
-832.20
-
-Assurance-accidents
-
+provoque une incapacité de travail (art. 6 LPGA69) ou le décès.70
 3 L’assuré exerçant une activité lucrative indépendante doit aviser sans retard l’assu-
 
 reur de tout accident qui nécessite un traitement médical ou provoque une incapacité
@@ -1043,10 +1070,36 @@ de la moitié au plus des prestations en espèces pour le temps précédant l’
 2 L’assureur peut réduire de moitié toute prestation si, par suite d’un retard inexcu-
 
 sable dû à l’assuré ou à ses survivants, il n’a pas été avisé dans les trois mois de l’accident ou du décès de l’assuré; il peut refuser la prestation lorsqu’une fausse déclaration d’accident lui a été remise intentionnellement.
+65
+
+66
+67
+68
+69
+70
+
+16
+
+Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
+RS 830.1
+Abrogés par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+Anciennement chap. 5.
+RS 830.1
+Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
+
+832.20
+
+Loi fédérale
+
 3 Si l’employeur omet de manière inexcusable de déclarer l’accident, il peut être
 
 tenu pour responsable par l’assureur des conséquences pécuniaires qui en résultent.
-Art. 4770
+Art. 4771
 
 Autopsie
 
@@ -1065,40 +1118,52 @@ Traitement approprié
 1 L’assureur peut prendre les mesures qu’exige le traitement approprié de l’assuré en
 
 tenant compte équitablement des intérêts de celui-ci et de ses proches.
-2 …71
+2 …72
 
-Art. 4972
+Art. 4973
 
 Versement des indemnités journalières
 
 Les assureurs peuvent confier le versement des indemnités journalières à l’employeur.
-
-70
-71
-72
-
-16
-
-Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
-Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-
-832.20
-
-Loi fédérale
-
-Art. 5073
+Art. 5074
 
 Compensation des prestations
 
 Les créances découlant de la présente loi et les créances en restitution de rentes et
 d’indemnités journalières de l’assurance-vieillesse et survivants, de l’assuranceinvalidité, de l’assurance militaire, de l’assurance-chômage et de l’assurancemaladie, ainsi que de prestations complémentaires à l’assurance-vieillesse, survivants et invalidité peuvent être compensées avec des prestations échues.
 
-…74
-Art. 51 et 5275
+…75
+
+71
+
+72
+73
+
+74
+
+75
+
+Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
+Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
+Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
+Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+
+17
+
+832.20
+
+Assurance-accidents
+
+Art. 51 et 5276
 
 Titre 4
 Droit régissant les activités dans le domaine médical et les tarifs
@@ -1121,36 +1186,34 @@ frais de l’assurance-accidents.
 2 Le Conseil fédéral règle les conditions auxquelles les établissements hospitaliers,
 
 les établissements de cure ainsi que le personnel paramédical et les laboratoires peuvent exercer une activité indépendante à la charge de l’assurance-accidents.
-
-73
-74
-75
-
-Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
-Abrogés par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
-
-17
-
-832.20
 Art. 54
-
-Assurance-accidents
 
 Limites du traitement
 
 Lorsqu’ils soignent des assurés, leur prescrivent ou leur fournissent des médicaments, prescrivent ou appliquent un traitement ou font des analyses, ceux qui pratiquent aux frais de l’assurance-accidents doivent se limiter à ce qui est exigé par le
 but du traitement.
-Art. 54a76
+Art. 54a77
 
 Devoir d’information du fournisseur de prestations
 
 Le fournisseur de prestations remet à l’assureur une facture détaillée et compréhensible. Il lui transmet également toutes les indications nécessaires pour qu’il puisse se
 prononcer sur le droit à prestations et vérifier le calcul de la rémunération et le
 caractère économique de la prestation.
+
+76
+77
+
+18
+
+Abrogés par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2760; FF 2000 219).
+
+832.20
+
+Loi fédérale
+
 Art. 55
 
 Exclusion
@@ -1169,7 +1232,7 @@ Art. 56
 
 activité dans le domaine médical ainsi qu’avec les établissements hospitaliers et les
 établissements de cure afin de régler leur collaboration et de fixer les tarifs. Ils peuvent confier le traitement des assurés aux seuls signataires de ces conventions. Celui
-qui remplit les conditions posées peut adhérer à ces conventions.77
+qui remplit les conditions posées peut adhérer à ces conventions.78
 2 Le Conseil fédéral veille à la coordination avec les réglementations tarifaires d’au-
 
 tres branches des assurances sociales et peut les déclarer applicables. Il règle le remboursement dû aux assurés qui se rendent dans un établissement hospitalier auquel
@@ -1178,20 +1241,6 @@ l’accord tarifaire n’est pas applicable.
 
 après avoir consulté les parties.
 4 Les taxes doivent être les mêmes pour tous les assurés de l’assurance-accidents.
-
-76
-77
-
-18
-
-Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2760; FF 2000 219).
-Voir aussi l’art. 1 de l’O du 17 sept. 1986 sur les tarifs des établissements hospitaliers et
-de cure dans l’assurance-accidents (RS 832.206.2).
-
-832.20
-
-Loi fédérale
 
 Chapitre 3
 
@@ -1210,13 +1259,25 @@ manente d’une de ces personnes ou d’un de ces établissements.
 n’ait déjà été soumis à un organisme de conciliation prévu par convention, le tribunal arbitral ne peut être saisi sans procédure de conciliation préalable. Le tribunal
 arbitral se compose d’un président neutre et de représentants des parties en nombre
 égal.
+
+78
+
+Voir aussi l’art. 1 de l’O du 17 sept. 1986 sur les tarifs des établissements hospitaliers et
+de cure dans l’assurance-accidents (RS 832.206.2).
+
+19
+
+832.20
+
+Assurance-accidents
+
 4 Les jugements contiennent les motifs retenus et l’indication des voies de droit et
 
 sont communiqués par écrit aux parties.
 5 Les jugements rendus par le tribunal arbitral peuvent faire l’objet d’un recours
 
 devant le Tribunal fédéral, conformément à la loi du 17 juin 2005 sur le Tribunal
-fédéral78.79
+fédéral79.80
 
 Titre 5
 Chapitre 1
@@ -1245,20 +1306,6 @@ d’une entreprise dont les travailleurs sont soumis à l’assurance obligatoir
 
 entre l’employeur ou la personne exerçant une activité lucrative indépendante et
 l’assureur ou sur l’appartenance à une caisse résultant des rapports de travail.
-
-78
-79
-
-RS 173.110
-Introduit par le ch. 111 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-
-19
-
-832.20
-
-Assurance-accidents
-
 3 Si un travailleur soumis à l’assurance obligatoire n’est pas assuré au moment où
 
 survient un accident, la caisse supplétive lui alloue les prestations légales d’assurance.
@@ -1268,14 +1315,28 @@ Consultation des organisations d’employeurs et de travailleurs
 
 Les assureurs consultent les organisations intéressées d’employeurs et de travailleurs
 sur la fixation des tarifs de primes et leur échelonnement en classes et degrés.
-Art. 60a80
+
+79
+80
+
+20
+
+RS 173.110
+Introduit par le ch. 111 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+
+832.20
+
+Loi fédérale
+
+Art. 60a81
 
 Numéro d’assuré AVS
 
 La CNA, les assureurs enregistrés selon l’art. 68, al. 2, et les tiers impliqués dans
 l’application de la présente loi sont habilités à utiliser systématiquement le numéro
 d’assuré AVS pour l’accomplissement de leurs tâches légales, conformément à la loi
-fédérale du 20 décembre 1946 sur l’assurance-vieillesse, survivants et invalidité81.
+fédérale du 20 décembre 1946 sur l’assurance-vieillesse, survivants et invalidité82.
 
 Section 2
 
@@ -1291,21 +1352,13 @@ son siège à Lucerne.
 2 La CNA pratique l’assurance selon le principe de la mutualité.
 3 La CNA est soumise à la haute surveillance de la Confédération, exercée par le
 
-Conseil fédéral (art. 76 LPGA82).83 Ses règlements organiques, ses rapports et ses
+Conseil fédéral (art. 76 LPGA83).84 Ses règlements organiques, ses rapports et ses
 comptes annuels doivent être soumis à l’approbation du Conseil fédéral.
 Art. 62
 
 Organes
 
 Les organes de la CNA sont:
-
-80
-81
-82
-83
-
-20
-
 –
 
 le conseil d’administration et ses commissions,
@@ -1317,17 +1370,6 @@ la direction,
 –
 
 les agences.
-
-Introduit par le ch. 12 de l’annexe à la LF du 23 juin 2006 (Nouveau numéro d’assuré
-AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
-RS 831.10
-RS 830.1
-Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-
-832.20
-
-Loi fédérale
 
 Art. 63
 
@@ -1354,10 +1396,29 @@ Conseil fédéral nomme les membres du conseil d’administration pour une
 période de six ans. Il tient compte des différentes régions du pays et des diverses
 catégories professionnelles; avant de nommer les représentants des travailleurs et des
 employeurs, il consulte leurs associations. L’art. 6a, al. 1 à 5, de la loi du 24 mars
-2000 sur le personnel de la Confédération84 s’applique par analogie aux honoraires
-et aux autres conditions contractuelles convenues avec les membres du Conseil
-d’administration.85
 
+81
+82
+83
+84
+
+Introduit par le ch. 12 de l’annexe à la LF du 23 juin 2006 (Nouveau numéro d’assuré
+AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
+RS 831.10
+RS 830.1
+Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
+
+21
+
+832.20
+
+Assurance-accidents
+
+2000 sur le personnel de la Confédération85 s’applique par analogie aux honoraires
+et aux autres conditions contractuelles convenues avec les membres du Conseil
+d’administration.86
 3 Le conseil d’administration se constitue lui-même et nomme ses commissions.
 4 Le conseil d’administration est notamment chargé:
 
@@ -1368,7 +1429,7 @@ d’édicter les règlements organiques de la CNA et ceux qui concernent le stat
 b.
 
 de faire des propositions au Conseil fédéral touchant la composition et la
-nomination de la direction;86
+nomination de la direction;87
 
 c.
 
@@ -1392,7 +1453,7 @@ de fixer les tarifs de primes;
 
 h.
 
-…87
+…88
 
 i.
 
@@ -1401,27 +1462,7 @@ de surveiller la marche de la CNA.
 5 Le règlement organique de la CNA détermine les autres attributions du conseil
 
 d’administration.
-
-84
-85
-
-86
-87
-
-RS 172.220.1
-Phrase introduite par le ch. I 5 de la LF du 20 juin 2003 sur la rémunération et sur d’autres
-conditions contractuelles convenues avec les cadres du plus haut niveau hiérarchique et
-les membres des organes dirigeants des entreprises et établissements de la Confédération,
-en vigueur depuis le 1er fév. 2004 (RO 2004 297 300; FF 2002 6972 6990).
-Introduit par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
-Abrogée par le ch. 38 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461).
-
-21
-
-832.20
 Art. 64
-
-Assurance-accidents
 
 Direction
 
@@ -1429,10 +1470,39 @@ Direction
 
 nistration, pour une période de six ans qui débute trois ans après celle du conseil
 d’administration; la proposition du conseil d’administration ne lie pas le Conseil
-fédéral.88
+fédéral.89
 2 La direction gère et administre la CNA et la représente.
-3 L’art. 6a, al. 1 à 5, de la loi du 24 mars 2000 sur le personnel de la Confédération89
-s’applique par analogie au salaire et aux autres conditions contractuelles.90
+3 L’art. 6a, al. 1 à 5, de la loi du 24 mars 2000 sur le personnel de la Confédération90
+s’applique par analogie au salaire et aux autres conditions contractuelles.91
+
+85
+86
+
+87
+88
+89
+90
+91
+
+22
+
+RS 172.220.1
+Phrase introduite par le ch. I 5 de la LF du 20 juin 2003 sur la rémunération et sur d’autres
+conditions contractuelles convenues avec les cadres du plus haut niveau hiérarchique et
+les membres des organes dirigeants des entreprises et établissements de la Confédération,
+en vigueur depuis le 1er fév. 2004 (RO 2004 297; FF 2002 6972 6990).
+Introduit par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
+Abrogée par le ch. 38 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461).
+Introduit par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
+RS 172.220.1
+Introduit par le ch. I 5 de la LF du 20 juin 2003 sur la rémunération et sur d’autres
+conditions contractuelles convenues avec les cadres du plus haut niveau hiérarchique et
+les membres des organes dirigeants des entreprises et établissements de la Confédération,
+en vigueur depuis le 1er fév. 2004 (RO 2004 297; FF 2002 6972 6990).
+
+832.20
+
+Loi fédérale
 
 Art. 65
 
@@ -1446,18 +1516,9 @@ Domaine d’activité
 1 Sont assurés à titre obligatoire auprès de la CNA les travailleurs des entreprises et
 
 administrations suivantes:
-
-88
-89
-90
-
-91
-
-22
-
 a.
 
-entreprises industrielles selon l’art. 5 de la loi du 13 mars 1964 sur le travail91;
+entreprises industrielles selon l’art. 5 de la loi du 13 mars 1964 sur le travail92;
 
 b.
 
@@ -1499,18 +1560,6 @@ k.
 
 entreprises qui fabriquent des boissons;
 
-Introduit par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
-RS 172.220.1
-Introduit par le ch. I 5 de la LF du 20 juin 2003 sur la rémunération et sur d’autres
-conditions contractuelles convenues avec les cadres du plus haut niveau hiérarchique et
-les membres des organes dirigeants des entreprises et établissements de la Confédération,
-en vigueur depuis le 1er fév. 2004 (RO 2004 297 300; FF 2002 6972 6990).
-RS 822.11
-
-832.20
-
-Loi fédérale
-
 l.
 
 entreprises de distribution d’électricité, de gaz et d’eau ainsi que les entreprises d’enlèvement des ordures et d’épuration des eaux;
@@ -1538,9 +1587,17 @@ aux let. b à m.
 rance obligatoire et définit le domaine d’activité de la CNA pour les travailleurs:
 a.
 
-des entreprises auxiliaires ou accessoires d’entreprises soumises à l’assurance obligatoire;
+92
 
+des entreprises auxiliaires ou accessoires d’entreprises soumises à l’assurance obligatoire;
+RS 822.11
+
+23
+
+832.20
 b.
+
+Assurance-accidents
 
 d’entreprises dont seules les entreprises auxiliaires ou accessoires sont visées
 à l’al. 1;
@@ -1565,35 +1622,19 @@ d’une association professionnelle lorsque cette institution garantit une couve
 assurés à titre obligatoire auprès d’elle ainsi que celle des membres de la famille
 collaborant à l’entreprise de ces employeurs (art. 4 et 5). Le Conseil fédéral peut
 autoriser la CNA à assurer à titre facultatif les personnes exerçant une activité lucrative indépendante qui exercent une des professions visées ci-dessus mais n’emploient pas de travailleur.
-Art. 6792
+Art. 6793
 
 Gestion de l’assurance militaire
 
 1 Si le Conseil fédéral transfère à la CNA la gestion de l’assurance militaire en vertu
 
 de l’art. 81, al. 2, de la loi fédérale du 19 juin 1992 sur l’assurance militaire
-(LAM)93, la CNA gère l’assurance militaire comme une assurance sociale à part
+(LAM)94, la CNA gère l’assurance militaire comme une assurance sociale à part
 entière avec une comptabilité distincte.
-92
-
-93
-
-Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1). Nouvelle teneur selon le ch. I 2 de la LF du 18 mars 2005
-sur le transfert à la CNA de la gestion de l’assurance militaire, en vigueur depuis le
-1er juillet 2005 (RO 2005 2881 2883; FF 2004 2659).
-RS 833.1
-
-23
-
-832.20
-
-Assurance-accidents
-
 2 La CNA organise l’assurance militaire de manière à ce que celle-ci puisse accom-
 
 plir ses tâches conformément à la LAM et que l’établissement de rapports annuels et
-de statistiques selon l’art. 77 LPGA94 soit garanti.
+de statistiques selon l’art. 77 LPGA95 soit garanti.
 
 Section 3
 
@@ -1607,16 +1648,36 @@ Catégories et inscription au registre
 
 à la présente loi, être assurées contre les accidents par une des entreprises désignées
 ci-après:
-a.95 entreprises d’assurance privées soumises à la loi du 17 décembre 2004 sur la
+a.96 entreprises d’assurance privées soumises à la loi du 17 décembre 2004 sur la
 surveillance des assurances (LSA);
+93
+
+94
+95
+96
+
+24
+
+Nouvelle teneur selon le ch. I 2 de la LF du 18 mars 2005 sur le transfert à la CNA de la
+gestion de l’assurance militaire, en vigueur depuis le 1er juillet 2005 (RO 2005 2881;
+FF 2004 2659).
+RS 833.1
+RS 830.1
+Nouvelle teneur selon le ch. II 5 de l’annexe à la loi du 17 déc. 2004 sur la surveillance
+des assurances, en vigueur depuis le 1er janv. 2006 (RO 2005 5269; FF 2003 3353).
+
+832.20
+
+Loi fédérale
+
 b.
 
 caisses publiques d’assurance-accidents;
 
-c.96 caisses-maladie au sens de la loi fédérale du 18 mars 1994 sur l’assurancemaladie97.
+c.97 caisses-maladie au sens de la loi fédérale du 18 mars 1994 sur l’assurancemaladie98.
 2 Les assureurs qui désirent participer à la gestion de l’assurance-accidents obliga-
 
-toire doivent s’inscrire dans un registre tenu par l’Office fédéral de la santé publique98. Ce registre est public.99
+toire doivent s’inscrire dans un registre tenu par l’Office fédéral de la santé publique99. Ce registre est public.100
 Art. 69
 
 Choix de l’assureur
@@ -1635,41 +1696,47 @@ dans la présente loi aux personnes assurées à titre obligatoire ou facultatif
 
 les dommages matériels, les frais de voyage, de transport et de secours ainsi que
 l’assurance d’une indemnité journalière. Elles sont tenues de passer un accord
-
-94
-95
-96
-97
-98
-
-99
-
-24
-
-RS 830.1
-Nouvelle teneur selon le ch. II 5 de l’annexe à la loi du 17 déc. 2004 sur la surveillance
-des assurances, en vigueur depuis le 1er janv. 2006 (RS 961.01).
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 18 mars 1994 sur l’assurancemaladie, en vigueur depuis le 1er janv. 1996 (RS 832.10, 832.101 art. 1).
-RS 832.10
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
-de cette modification dans tout le présent texte.
-Voir aussi l’art. 2 de l’O du 20 sept. 1982 sur la mise en vigueur et l’introduction de la loi
-sur l’assurance-accidents [RO 1982 1724].
-
-832.20
-
-Loi fédérale
-
-réglant leur collaboration avec l’assureur qui alloue les autres prestations d’assurance.100
-Art. 71101
+réglant leur collaboration avec l’assureur qui alloue les autres prestations d’assurance.101
+Art. 71102
 
 Exemption d’impôts limitée
 
-En dérogation à l’art. 80, al. 1, LPGA102, les assureurs ne sont exonérés des impôts
+En dérogation à l’art. 80, al. 1, LPGA103, les assureurs ne sont exonérés des impôts
 directs fédéraux, cantonaux et communaux pour les montants qu’ils affectent aux
 réserves mathématiques, que dans la mesure où celles-ci servent exclusivement à
 garantir des droits fondés sur la présente loi.
+
+97
+
+98
+99
+
+100
+101
+102
+
+103
+
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 18 mars 1994 sur l’assurancemaladie, en vigueur depuis le 1er janv. 1996 (RO 1995 1328 1367 art. 1 al. 1; FF 1992 I
+77).
+RS 832.10
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette mod. dans tout le présent texte.
+Voir aussi l’art. 2 de l’O du 20 sept. 1982 sur la mise en vigueur et l’introduction de la loi
+sur l’assurance-accidents (RO 1982 1724).
+Voir aussi l’art. 2 de l’O du 20 sept. 1982 sur la mise en vigueur et l’introduction de la loi
+sur l’assurance-accidents (RO 1982 1724).
+Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF
+1991 II 181 888, 1994 V 897, 1999 4168).
+RS 830.1
+
+25
+
+832.20
+
+Assurance-accidents
 
 Section 4
 
@@ -1691,7 +1758,7 @@ financer toutes les dépenses qui ne sont pas couvertes par des recettes directe
 constituer des réserves convenables pour les prestations de longue durée.
 3 Le Conseil fédéral crée la caisse supplétive si les assureurs ne l’ont pas fait. Il
 
-édicte les prescriptions nécessaires si les assureurs ne peuvent s’entendre sur la gestion de la caisse.103
+édicte les prescriptions nécessaires si les assureurs ne peuvent s’entendre sur la gestion de la caisse.104
 Art. 73
 
 Domaine d’activité
@@ -1704,35 +1771,36 @@ des assureurs désignés à l’art. 68 qui sont devenus insolvables.
 2 La caisse supplétive peut attribuer à un assureur les employeurs qui, malgré som-
 
 mation, n’ont pas assuré leurs travailleurs.
+2bis L’al. 2 ne s’applique pas aux employeurs qui occupent exclusivement des travail-
 
-100
-
-Voir aussi l’art. 2 de l’O du 20 sept. 1982 sur la mise en vigueur et l’introduction de la loi
-sur l’assurance-accidents [RO 1982 1724].
-101 Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-102 RS 830.1
-103 Voir aussi l’art. 4 de l’O du 20 sept. 1982 sur la mise en vigueur et l’introduction de la loi
-sur l’assurance-accidents [RO 1982 1724].
-
-25
-
-832.20
-
-Assurance-accidents
-
-2bis L’al. 2 ne s’applique pas aux employeurs qui occupent exclusivement des travailleurs dont la rémunération est de minime importance au sens de l’art. 14, al. 5, de la
-loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants104.105
+leurs dont la rémunération est de minime importance au sens de l’art. 14, al. 5, de la
+loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants105.106
 3 Le Conseil fédéral peut confier à la caisse supplétive des tâches qui ne relèvent pas
 
 du domaine d’activité des autres assureurs.
-Art. 74106
+Art. 74107
+
+104
+
+Voir aussi l’art. 4 de l’O du 20 sept. 1982 sur la mise en vigueur et l’introduction de la loi
+sur l’assurance-accidents (RO 1982 1724).
+105 RS 831.10
+106 Introduit par le ch. 7 de l’annexe à la loi du 17 juin 2005 sur le travail au noir,
+en vigueur depuis le 1er janv. 2008 (RO 2007 359; FF 2002 3371).
+107 Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+
+26
+
+832.20
+
+Loi fédérale
 
 Section 5
 
 Dispositions communes
 
-Art. 75107
+Art. 75108
 
 Droit des administrations publiques de choisir leur assureur
 
@@ -1767,30 +1835,15 @@ cas de maladie professionnelle, l’assureur auprès duquel le travailleur étai
 moment où sa santé a été mise en danger la dernière fois par des substances nocives
 ou certains travaux ou par l’exercice d’une activité professionnelle doit allouer les
 prestations.
-
-104
-105
-
-RS 831.10
-Introduit par le ch. 7 de l’annexe à la loi du 17 juin 2005 sur le travail au noir,
-en vigueur depuis le 1er janv. 2008 (RS 822.41).
-106 Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
-107 Voir aussi l’art. 3 de l’O du 20 sept. 1982 sur la mise en vigueur et l’introduction de la loi
-sur l’assurance-accidents [RO 1982 1724].
-
-26
-
-832.20
-
-Loi fédérale
-
 2 En cas d’accident non professionnel, il incombe à l’assureur auprès duquel la vic-
 
 time de l’accident était aussi assurée en dernier lieu contre les accidents professionnels, d’allouer les prestations.
 3 Le Conseil fédéral édicte des prescriptions sur l’obligation d’allouer les prestations
 
 et sur la collaboration des assureurs:
+
+108
+
 a.
 
 pour les assurés qui travaillent pour plusieurs employeurs;
@@ -1808,8 +1861,17 @@ d.
 
 lorsque la cause d’une maladie professionnelle s’est manifestée dans plusieurs entreprises relevant de divers assureurs.
 
-Art. 78108
-Art. 78a109
+Voir aussi l’art. 3 de l’O du 20 sept. 1982 sur la mise en vigueur et l’introduction de la loi
+sur l’assurance-accidents (RO 1982 1724).
+
+27
+
+832.20
+
+Assurance-accidents
+
+Art. 78109
+Art. 78a110
 
 Contestations
 
@@ -1824,43 +1886,22 @@ Art. 79
 
 Tâches de la Confédération
 
-1 Les autorités de surveillance (art. 76 LPGA110) veillent à une application uniforme
+1 Les autorités de surveillance (art. 76 LPGA111) veillent à une application uniforme
 
 du droit. A cet effet, elles peuvent demander des renseignements aux assureurs. Elles
 prennent les mesures nécessaires pour remédier aux manquements et veillent
 notamment à ce que les statistiques soient établies de manière uniforme afin de
 pouvoir être utilisées en particulier pour l’établissement de bases actuarielles, pour le
-calcul des primes et pour la prévention des accidents et des maladies professionnelles.111
+calcul des primes et pour la prévention des accidents et des maladies professionnelles.112
 2 Les assureurs désignés à l’art. 68 peuvent être privés du droit de pratiquer l’as-
 
 surance-accidents obligatoire s’ils ont gravement manqué aux prescriptions légales.
 3 La caisse supplétive est placée sous la surveillance de la Confédération (art. 84
 
-CC112).
+CC113).
 4 Les dispositions spéciales sur la surveillance des assureurs sont réservées.
-108
-109
 
-110
-111
-112
-
-Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
-Introduit par le ch. 21 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les décisions
-peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
-en vigueur depuis le 1er janv. 1994 [RO 1993 901].
-RS 830.1
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
-RS 210
-
-27
-
-832.20
 Art. 80
-
-Assurance-accidents
 
 Tâches des cantons
 
@@ -1868,6 +1909,29 @@ Les cantons renseignent les employeurs sur leur obligation d’assurer les trava
 et veillent à ce que cette obligation soit respectée. Ils peuvent charger leurs caisses
 de compensation de l’assurance-vieillesse et survivants de collaborer au contrôle
 exercé sur l’observation de ladite obligation.
+
+109
+110
+
+111
+112
+113
+
+28
+
+Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+Introduit par le ch. 21 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les décisions
+peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
+en vigueur depuis le 1er janv. 1994 (RO 1993 901).
+RS 830.1
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 3453; FF 2002 763).
+RS 210
+
+832.20
+
+Loi fédérale
 
 Titre 6
 Chapitre 1
@@ -1880,7 +1944,7 @@ Champ d’application
 Art. 81
 1 Les prescriptions sur la prévention des accidents et maladies professionnels s’ap-
 
-pliquent à toutes les entreprises qui emploient des travailleurs en Suisse.113
+pliquent à toutes les entreprises qui emploient des travailleurs en Suisse.114
 2 Le Conseil fédéral peut limiter ou exclure l’application de ces prescriptions pour
 
 certaines catégories d’entreprises ou de travailleurs.
@@ -1916,17 +1980,6 @@ médicales et d’autre nature destinées à prévenir les accidents et maladies
 2 Le Conseil fédéral règle la coopération des médecins du travail et autres spécialis-
 
 tes de la sécurité du travail dans les entreprises.
-113
-
-28
-
-Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis
-le 1er janv. 1994 (RO 1993 3136 3137; FF 1993 I 757).
-
-832.20
-
-Loi fédérale
-
 Art. 84
 
 Compétences des organes d’exécution
@@ -1937,6 +1990,17 @@ d’exécution peuvent ordonner certaines mesures visant à prévenir les accide
 maladies professionnels. L’employeur doit permettre à ces organes d’accéder à tous
 les locaux et emplacements de travail de l’entreprise et les autoriser à effectuer des
 vérifications et à prélever des échantillons.
+114
+
+Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis
+le 1er janv. 1994 (RO 1993 3136; FF 1993 I 757).
+
+29
+
+832.20
+
+Assurance-accidents
+
 2 Les organes d’exécution peuvent exclure d’un travail qui les mettrait en danger, les
 
 assurés particulièrement exposés aux accidents et maladies professionnels. Le Conseil fédéral règle la question des indemnités à verser aux assurés qui, par suite de
@@ -1952,7 +2016,7 @@ Art. 85
 
 Compétence et coordination
 
-1 Les organes d’exécution de la loi du 13 mars 1964 sur le travail114 et la CNA exé-
+1 Les organes d’exécution de la loi du 13 mars 1964 sur le travail115 et la CNA exé-
 
 cutent les prescriptions sur la prévention des accidents et maladies professionnels.
 Le Conseil fédéral règle la compétence des organes d’exécution et leur collaboration. Il tient compte de leurs possibilités matérielles et techniques ainsi que de leurs
@@ -1960,7 +2024,7 @@ ressources en personnel.
 2 Le Conseil fédéral nomme une commission de coordination de neuf à onze mem-
 
 bres et désigne comme président un représentant de la CNA. La commission se
-compose pour une moitié de représentants des assureurs et pour une moitié de représentants des organes d’exécution de la loi sur le travail.115
+compose pour une moitié de représentants des assureurs et pour une moitié de représentants des organes d’exécution de la loi sur le travail.116
 3 La commission de coordination délimite les différents domaines d’exécution, dans
 
 la mesure où le Conseil fédéral n’a pas édicté de dispositions; elle veille à l’application uniforme, dans les entreprises, des prescriptions sur la prévention des accidents
@@ -1972,30 +2036,32 @@ contrats concernant certaines tâches spéciales d’exécution dans le domaine 
 d’exécution de la loi sur le travail.
 5 Le Conseil fédéral surveille l’activité de la commission de coordination (art. 76
 
-LPGA116).117
-
-114
-115
-
-RS 822.11
-Voir aussi l’art. 5 de l’O du 20 sept. 1982 sur la mise en vigueur et l’introduction de la loi
-sur l’assurance-accidents [RO 1982 1724].
-116 RS 830.1
-117 Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-
-29
-
-832.20
+LPGA117).118
 Art. 86
-
-Assurance-accidents
 
 Mesures de contrainte administrative
 
 1 Les cantons accordent l’entraide judiciaire pour l’exécution des décisions prises
 
 par les organes d’exécution et qui ont passé en force, ainsi que des mesures qui doivent être ordonnées immédiatement.
+
+115
+116
+
+RS 822.11
+Voir aussi l’art. 5 de l’O du 20 sept. 1982 sur la mise en vigueur et l’introduction de la loi
+sur l’assurance-accidents (RO 1982 1724).
+117 RS 830.1
+118 Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
+
+30
+
+832.20
+
+Loi fédérale
+
 2 Lorsque l’inobservation de prescriptions de sécurité met sérieusement en danger la
 
 vie et la santé des travailleurs, l’autorité cantonale interdit l’utilisation de locaux ou
@@ -2039,12 +2105,6 @@ prime attribué à la prévention des accidents non professionnels.
 
 pour promouvoir la prévention des accidents non professionnels.
 
-30
-
-832.20
-
-Loi fédérale
-
 Titre 7
 Chapitre 1
 
@@ -2058,6 +2118,13 @@ Normes comptables et classification des comptes
 1 Des normes comptables uniformes doivent être appliquées dans la gestion de l’as-
 
 surance-accidents. Le Conseil fédéral édicte les directives.
+
+31
+
+832.20
+
+Assurance-accidents
+
 2 Les assureurs tiennent un compte distinct:
 
 a.
@@ -2111,19 +2178,19 @@ nels sont à la charge de l’employeur.
 
 la charge du travailleur. Les conventions contraires en faveur du travailleur sont
 réservées.
-
-31
-
-832.20
-
-Assurance-accidents
-
 3 L’employeur doit la totalité des primes. Il déduit la part du travailleur de son
 
 salaire. Cette déduction ne peut être opérée, pour une période de salaire, que sur le
 salaire de cette période ou de la période qui suit immédiatement. Toute convention
 contraire en défaveur du travailleur est nulle.
-Art. 92118
+
+32
+
+832.20
+
+Loi fédérale
+
+Art. 92119
 
 Fixation des primes
 
@@ -2134,7 +2201,7 @@ administratifs, aux frais de prévention des accidents et des maladies professio
 et aux allocations de renchérissement qui ne sont pas financées par des excédents
 d’intérêts. Les assureurs peuvent prélever pour chacune des branches de l’assurance
 obligatoire une prime minimale indépendamment du risque couvert; le Conseil
-fédéral fixe la limite supérieure des primes minimales.119
+fédéral fixe la limite supérieure des primes minimales.120
 2 En vue de la fixation des primes pour l’assurance des accidents professionnels, les
 
 entreprises sont classées dans l’une des classes du tarif des primes et, à l’intérieur de
@@ -2157,31 +2224,33 @@ début de l’exercice comptable.
 6 En vue de la fixation des primes pour l’assurance des accidents non professionnels,
 
 les assurés peuvent être répartis en classes de tarif. Les primes ne peuvent toutefois
-être échelonnées en fonction du sexe des personnes assurées.120
+être échelonnées en fonction du sexe des personnes assurées.121
 7 Le supplément de prime destiné aux frais administratifs doit couvrir les dépenses
 
 ordinaires résultant de la pratique de l’assurance-accidents. Le Conseil fédéral peut
 fixer les taux maximaux de ce supplément. Il détermine le délai pour modifier les
 tarifs de primes et pour procéder à une nouvelle répartition des entreprises en classes
 et degrés. Il édicte des dispositions sur le calcul des primes dans des cas spéciaux,
-118
+notamment pour les assurés facultatifs et pour ceux qui sont assurés auprès d’une
+caisse-maladie reconnue.122
+
+119
 
 Voir aussi l’art. 7 de l’O du 20 sept. 1982 sur la mise en vigueur et l’introduction de la loi
-sur l’assurance-accidents [RO 1982 1724].
-119 Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004, en vigueur depuis le 1er janv. 2006
-(RO 2005 5259 5260; FF 2003 5443 5536).
-120 Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis
-le 1er janv. 1994 (RO 1993 3136 3137; FF 1993 I 757).
+sur l’assurance-accidents (RO 1982 1724).
+120 Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004, en vigueur depuis le 1er janv. 2006
+(RO 2005 5259; FF 2003 5443 5536).
+121 Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis
+le 1er janv. 1994 (RO 1993 3136; FF 1993 I 757).
+122 Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004, en vigueur depuis le 1er janv. 2006
+(RO 2005 5259; FF 2003 5443 5536).
 
-32
+33
 
 832.20
-
-Loi fédérale
-
-notamment pour les assurés facultatifs et pour ceux qui sont assurés auprès d’une
-caisse-maladie reconnue.121
 Art. 93
+
+Assurance-accidents
 
 Perception des primes
 
@@ -2216,7 +2285,7 @@ l’assurance-vieillesse et survivants de percevoir les primes et d’assumer d�
 tâches dans le cadre de l’assurance-accidents obligatoire.
 7 Il peut édicter des dispositions spéciales pour les petites entreprises et les ménages.
 
-Art. 94122
+Art. 94123
 Art. 95
 
 Primes spéciales
@@ -2225,28 +2294,26 @@ Primes spéciales
 
 ture de son entreprise ou, de toute autre manière, s’est dérobé à son obligation de
 payer les primes, la CNA ou la caisse supplétive perçoit auprès de lui, pour la durée
-de son omission, mais pour cinq ans au plus, des primes spéciales s’élevant au mon121
-
-Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004, en vigueur depuis le 1er janv. 2006
-(RO 2005 5259 5260; FF 2003 5443 5536).
-122 Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
-
-33
-
-832.20
-
-Assurance-accidents
-
-tant des primes dues. Ce montant est doublé lorsque d’une manière inexcusable,
+de son omission, mais pour cinq ans au plus, des primes spéciales s’élevant au montant des primes dues. Ce montant est doublé lorsque d’une manière inexcusable,
 l’employeur s’est dérobé à l’obligation d’assurer ses travailleurs ou de payer les
 primes. En cas de récidive de la part de l’employeur, les primes spéciales peuvent
 être d’un montant de trois à dix fois celui des primes dues. Lorsque le montant des
 primes spéciales s’élève au montant simple des primes dues, des intérêts moratoires
+123
+
+34
+
+Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+
+832.20
+
+Loi fédérale
+
 sont perçus. L’employeur ne peut déduire les primes spéciales du salaire des travailleurs.
 1bis L’employeur qui occupe exclusivement des travailleurs dont la rémunération est
 de minime importance au sens de l’art. 14, al. 5, de la loi fédérale du 20 décembre
-1946 sur l’assurance-vieillesse et survivants123 n’est tenu de payer des primes spéciales qu’en cas d’accidents assurés. L’al. 1, 2e et 3e phrases, n’est pas applicable.124
+1946 sur l’assurance-vieillesse et survivants124 n’est tenu de payer des primes spéciales qu’en cas d’accidents assurés. L’al. 1, 2e et 3e phrases, n’est pas applicable.125
 2 La CNA et la caisse supplétive se renseignent mutuellement sur les décisions con-
 
 cernant les primes spéciales.
@@ -2254,18 +2321,14 @@ cernant les primes spéciales.
 Titre 8
 Dispositions diverses
 Chapitre 1
-Traitement et communication de données, assistance administrative125
-Art. 96126
+Traitement et communication de données, assistance administrative126
+Art. 96127
 
 Traitement de données personnelles
 
 Les organes chargés d’appliquer la présente loi, d’en contrôler ou surveiller
 l’exécution sont habilités à traiter et à faire traiter les données personnelles, y compris les données sensibles et les profils de la personnalité, qui leur sont nécessaires
-pour accomplir les tâches que leur assigne la présente loi, notamment pour:127
-
-123
-124
-
+pour accomplir les tâches que leur assigne la présente loi, notamment pour:128
 a.
 
 calculer et percevoir les primes;
@@ -2284,22 +2347,6 @@ d.
 
 faire valoir une prétention récursoire contre le tiers responsable;
 
-RS 831.10
-Introduit par le ch. 7 de l’annexe à la loi du 17 juin 2005 sur le travail au noir,
-en vigueur depuis le 1er janv. 2008 (RS 822.41).
-125 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
-126 Anciennement art. 97a. Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis
-le 1er janv. 2001 (RO 2000 2760; FF 2000 219).
-127 Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 23 juin 2006 (Nouveau numéro
-d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
-
-34
-
-832.20
-
-Loi fédérale
-
 e.
 
 surveiller l’exécution de la présente loi;
@@ -2308,14 +2355,40 @@ f.
 
 établir des statistiques;
 
-g.128 attribuer ou vérifier le numéro d’assuré AVS.
-Art. 97129
+g.129 attribuer ou vérifier le numéro d’assuré AVS.
+
+124
+125
+126
+127
+128
+129
+
+RS 831.10
+Introduit par le ch. 7 de l’annexe à la loi du 17 juin 2005 sur le travail au noir,
+en vigueur depuis le 1er janv. 2008 (RO 2007 359; FF 2002 3371).
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 3453; FF 2002 763).
+Anciennement art. 97a. Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis
+le 1er janv. 2001 (RO 2000 2760; FF 2000 219).
+Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 23 juin 2006 (Nouveau numéro
+d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
+Introduite par le ch. 12 de l’annexe à la LF du 23 juin 2006 (Nouveau numéro d’assuré
+AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
+
+35
+
+832.20
+
+Assurance-accidents
+
+Art. 97130
 
 Communication de données
 
 1 Dans la mesure où aucun intérêt privé prépondérant ne s’y oppose, les organes
 
-chargés d’appliquer la présente loi ou d’en contrôler ou surveiller l’application peuvent communiquer des données, en dérogation à l’art. 33 LPGA130:
+chargés d’appliquer la présente loi ou d’en contrôler ou surveiller l’application peuvent communiquer des données, en dérogation à l’art. 33 LPGA131:
 a.
 
 à d’autres organes chargés d’appliquer la présente loi ou d’en contrôler ou
@@ -2327,10 +2400,8 @@ b.
 aux organes d’une autre assurance sociale, lorsque, en dérogation à l’art. 32,
 al. 2, LPGA, l’obligation de les communiquer résulte d’une loi fédérale;
 
-bbis.131 aux organes d’une autre assurance sociale, en vue d’attribuer ou de vérifier le numéro d’assuré AVS;
+bbis.132 aux organes d’une autre assurance sociale, en vue d’attribuer ou de vérifier le numéro d’assuré AVS;
 
-128
-129
 130
 131
 132
@@ -2338,62 +2409,63 @@ bbis.131 aux organes d’une autre assurance sociale, en vue d’attribuer ou de
 134
 135
 136
-
 137
+
+138
+139
+
+36
 
 c.
 
 aux autorités compétentes en matière d’impôt à la source, conformément aux
 art. 88 et 100 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral
-direct132 et aux dispositions cantonales correspondantes;
+direct133 et aux dispositions cantonales correspondantes;
 
 d.
 
 aux autorités chargées d’appliquer la loi fédérale du 12 juin 1959 sur la taxe
-d’exemption de l’obligation de servir133, conformément à l’art. 24 de ladite
+d’exemption de l’obligation de servir134, conformément à l’art. 24 de ladite
 loi;
 
 e.
 
 aux organes de la statistique fédérale, conformément à la loi du 9 octobre
-1992 sur la statistique fédérale134;
+1992 sur la statistique fédérale135;
 
 f.
 
 aux organes d’exécution de la loi fédérale du 19 mars 1976 sur la sécurité
-d’installations et d’appareils techniques135, de la loi du 21 mars 1969 sur les
-toxiques136, de la loi fédérale du 7 octobre 1983 sur la protection de
-l’environnement137 et de l’ordonnance du 22 juin 1994 sur la radioprotec-
+d’installations et d’appareils techniques136, de la loi du 21 mars 1969 sur les
+toxiques137, de la loi fédérale du 7 octobre 1983 sur la protection de
+l’environnement138 et de l’ordonnance du 22 juin 1994 sur la radioprotection139, lorsque les données sont nécessaires à l’accomplissement des tâches
+que leur assignent ces actes législatifs;
 
-Introduite par le ch. 12 de l’annexe à la LF du 23 juin 2006 (Nouveau numéro d’assuré
-AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
+g.
+
+à l’institution chargée, en vertu de l’art. 88, al. 1, de promouvoir la prévention des accidents non professionnels, lorsqu’elles sont nécessaires à
+l’accomplissement de cette tâche;
+
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
+1er janv. 2003 (RO 2002 3453; FF 2002 763).
 RS 830.1
 Introduite par le ch. 12 de l’annexe à la LF du 23 juin 2006 (Nouveau numéro d’assuré
-AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
+AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
 RS 642.11
 RS 661
 RS 431.01
-RS 819.1
+[RO 1977 2370, 1995 2766, 2006 2197 annexe ch. 97. RO 2010 2573 art. 20 al. 1]. Voir
+actuellement la loi du 12 juin 2009 sur la sécurité des produits (RS 930.11).
 [RO 1972 435, 1977 2249 ch. I 541, 1982 1676 annexe ch. 10, 1984 1122 art. 66 ch. 4,
 1985 660 ch. I 41, 1991 362 ch. II 403, 1997 1155 annexe ch. 4, 1998 3033 annexe ch. 7.
 RO 2004 4763 annexe ch. I, 2005 2293]. Voir actuellement la loi du 15 déc. 2000 sur les
 produits chimiques (RS 813.1).
 RS 814.01
+RS 814.501
 
-35
+Loi fédérale
 
 832.20
-
-Assurance-accidents
-
-tion138, lorsque les données sont nécessaires à l’accomplissement des tâches
-que leur assignent ces actes législatifs;
-g.
-
-à l’institution chargée, en vertu de l’art. 88, al. 1, de promouvoir la prévention des accidents non professionnels, lorsqu’elles sont nécessaires à
-l’accomplissement de cette tâche;
 
 h.
 
@@ -2410,14 +2482,14 @@ litige relevant du droit de la famille ou des successions;
 3. aux tribunaux pénaux et aux organes d’instruction pénale, lorsqu’elles
 leur sont nécessaires pour établir les faits en cas de crime ou de délit;
 4. aux offices des poursuites, conformément aux art. 91, 163 et 222 de la
-loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite139.
+loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite140.
 
 1bis Les données nécessaires à la lutte contre le travail au noir peuvent être communiquées conformément aux art. 11 et 12 de la loi du 17 juin 2005 sur le travail au
-noir140.141
+noir141.142
 2 En dérogation à l’art. 33 LPGA, des données peuvent également être communi-
 
 quées à l’autorité fiscale compétente dans le cadre de la procédure de déclaration
-prévue à l’art. 19 de la loi fédérale du 13 octobre 1965 sur l’impôt anticipé142.
+prévue à l’art. 19 de la loi fédérale du 13 octobre 1965 sur l’impôt anticipé143.
 3 En dérogation à l’art. 33 LPGA, des données personnelles se rapportant à un acci-
 
 dent ou à une maladie professionnelle peuvent exceptionnellement être communiquées à des tiers lorsqu’il s’agit d’écarter un danger pour la vie ou la santé. Les intérêts privés prépondérants doivent être sauvegardés.
@@ -2432,24 +2504,6 @@ LPGA, communiquer à l’employeur et aux organes visés à l’art. 85, al. 1, 
 que la santé et la sécurité de celui-ci ou des autres travailleurs constituent un intérêt
 prépondérant et que son consentement ne puisse être obtenu. Le travailleur doit dans
 tous les cas être informé.
-138
-139
-140
-141
-
-RS 814.501
-RS 281.1
-RS 822.41
-Introduit par le ch. 7 de l’annexe à la loi du 17 juin 2005 sur le travail au noir,
-en vigueur depuis le 1er janv. 2008 (RS 822.41).
-142 RS 642.21
-
-36
-
-832.20
-
-Loi fédérale
-
 6 Dans les autres cas, des données peuvent être communiquées à des tiers, en déro-
 
 gation à l’art. 33 LPGA:
@@ -2458,7 +2512,22 @@ a.
 s’agissant de données non personnelles, lorsqu’un intérêt prépondérant le
 justifie;
 
+140
+141
+142
+
+RS 281.1
+RS 822.41
+Introduit par le ch. 7 de l’annexe à la loi du 17 juin 2005 sur le travail au noir,
+en vigueur depuis le 1er janv. 2008 (RO 2007 359; FF 2002 3371).
+143 RS 642.21
+
+37
+
+832.20
 b.
+
+Assurance-accidents
 
 s’agissant de données personnelles, lorsque la personne concernée y a, en
 l’espèce, consenti par écrit ou, s’il n’est pas possible d’obtenir son consentement, lorsque les circonstances permettent de présumer qu’il en va de
@@ -2476,7 +2545,7 @@ particulièrement importants.
 aux spécialistes de la sécurité au travail des faits ayant trait à l’entreprise ou à des
 personnes, son identité doit également être tenue secrète à l’égard de l’employeur.
 
-Art. 98143
+Art. 98144
 
 Assistance administrative dans des cas particuliers
 
@@ -2486,51 +2555,60 @@ nécessaires pour veiller à la prévention des accidents et des maladies profes
 
 Chapitre 2
 
-Exécution forcée et responsabilité144
+Exécution forcée et responsabilité145
 
-Art. 99145
+Art. 99146
 
 Exécution forcée des décomptes de primes
 
 Les décomptes de primes fondés sur des décisions entrées en force sont exécutoires
-conformément à l’art. 54 LPGA146.
-
-143
-
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
-144 Introduit par le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
-145 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
-146 RS 830.1
-
-37
-
-832.20
-Art. 100147
-
-Assurance-accidents
+conformément à l’art. 54 LPGA147.
+Art. 100148
 
 Responsabilité découlant de dommages
 
-Les demandes en réparation au sens de l’art. 78 LPGA148 doivent être déposées
+Les demandes en réparation au sens de l’art. 78 LPGA149 doivent être déposées
 auprès de l’assureur, qui statue par décision.
-Art. 101149
-Art. 102150
-Art. 102a151
+
+144
+145
+146
+147
+148
+149
+
+38
+
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 3453; FF 2002 763).
+Introduit par le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 3453; FF 2002 763).
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 3453; FF 2002 763).
+RS 830.1
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 3453; FF 2002 763).
+RS 830.1
+
+832.20
+
+Loi fédérale
+
+Art. 101150
+Art. 102151
+Art. 102a152
 
 Chapitre 3
 
-Relations avec d’autres assurances sociales152
+Relations avec d’autres assurances sociales153
 
-Art. 103153
+Art. 103154
 
 Assurance militaire
 
 1 Lorsqu’un assuré a droit à la fois aux prestations de l’assurance militaire et à celles
 
-de l’assurance-accidents, chaque assurance verse une fraction des rentes, des indemnités pour atteinte à l’intégrité et des allocations pour impotent ainsi que, en dérogation à l’art. 65, let. a, LPGA154, des indemnités pour frais funéraires correspondant à
+de l’assurance-accidents, chaque assurance verse une fraction des rentes, des indemnités pour atteinte à l’intégrité et des allocations pour impotent ainsi que, en dérogation à l’art. 65, let. a, LPGA155, des indemnités pour frais funéraires correspondant à
 la part du dommage total lui incombant. Pour les autres prestations, seul intervient
 l’assureur tenu directement à prestations selon la législation applicable.
 2 Le Conseil fédéral peut prévoir des dérogations et édicter des dispositions particu-
@@ -2538,72 +2616,70 @@ l’assureur tenu directement à prestations selon la législation applicable.
 lières sur l’obligation d’allouer des prestations en cas de rechutes, de lésions
 d’organes pairs et de pneumoconioses. Il peut régler la coordination des indemnités
 journalières des deux assurances.
-Art. 104155
+Art. 104156
 
 Autres assurances sociales
 
 Le Conseil fédéral peut régler la coordination des indemnités journalières de
 l’assurance-accidents avec celles des autres assurances sociales.
 
-147
-148
-149
 150
 151
 152
 153
 154
+
 155
+156
 
-38
-
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
-RS 830.1
 Abrogé par le ch. I de l’O de l’Ass. féd. du 21 juin 2002 (RO 2002 3453; FF 2002 763).
 Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
+assurances sociales (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
 Introduit par le ch. I de la LF du 23 juin 2000 (RO 2000 2760; FF 2000 219). Abrogé
 par le ch. I de l’O de l’Ass. féd. du 21 juin 2002 (RO 2002 3453; FF 2002 763).
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
+1er janv. 2003 (RO 2002 3453; FF 2002 763).
 Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
 RS 830.1
 Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
+
+39
 
 832.20
 
-Loi fédérale
+Assurance-accidents
 
 Titre 9
 Chapitre 1
 
 Voies de droit et dispositions pénales
-Dispositions spéciales relatives aux voies de droit156
+Dispositions spéciales relatives aux voies de droit157
 
-Art. 105157
+Art. 105158
 
 Opposition à des décomptes de primes
 
 Les décomptes de primes fondés sur des décisions peuvent également être attaqués
-par voie d’opposition (art. 52 LPGA158).
-Art. 105a159
+par voie d’opposition (art. 52 LPGA159).
+Art. 105a160
 
 Exclusion de l’opposition
 
 S’il y a péril en la demeure, l’institution qui rend la décision peut ordonner des
 mesures destinées à prévenir les accidents ou les maladies professionnels sans
-qu’elles soient attaquables par voie d’opposition (art. 52 LPGA160). Le recours prévu
+qu’elles soient attaquables par voie d’opposition (art. 52 LPGA161). Le recours prévu
 à l’art. 109 est réservé.
-Art. 106161
-Art. 107 et 108162
-Art. 109163
+Art. 106162
+Art. 107 et 108163
+Art. 109164
 
 Recours au Tribunal administratif fédéral
 
-En dérogation à l’art. 58, al. 1, LPGA164, le Tribunal administratif fédéral statue sur
+En dérogation à l’art. 58, al. 1, LPGA165, le Tribunal administratif fédéral statue sur
 les recours contre les décisions prises sur opposition concernant:
 a.
 
@@ -2618,41 +2694,48 @@ c.
 
 les mesures destinées à prévenir les accidents et maladies professionnels.
 
-156
+157
 
 Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
 Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
 RS 830.1
 Introduit par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit
-des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II
+181 888, 1994 V 897, 1999 4168).
 RS 830.1
 Abrogé par le ch. 111 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+fédéral, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 Abrogés par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
+assurances sociales (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
 Nouvelle teneur selon le ch. 111 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069;
+FF 2001 4000).
 RS 830.1
 
-157
 158
+
 159
 160
+
 161
 162
 163
 164
 
-39
+165
+
+40
 
 832.20
 
-Assurance-accidents
+Loi fédérale
 
-Art. 110165
-Art. 111166
+Art. 110166
+Art. 111167
 
 Effet suspensif
 
@@ -2663,7 +2746,7 @@ ou le tribunal l’accorde et que la décision le mentionne.
 
 Chapitre 2
 
-Dispositions pénales167
+Dispositions pénales168
 
 Art. 112
 
@@ -2678,7 +2761,7 @@ celle de garder le secret, ou aura abusé de sa fonction au détriment d’un ti
 procurer un avantage ou pour procurer à un tiers un avantage illicite,
 celui qui, en qualité d’employeur, aura contrevenu intentionnellement ou par négligence aux prescriptions sur la prévention des accidents et des maladies professionnels ou celui qui, en qualité de travailleur, aura contrevenu à ces prescriptions intentionnellement ou par négligence, mettant ainsi gravement en danger d’autres personnes,
 sera puni, à moins qu’il ne s’agisse d’un crime ou d’un délit passible d’une peine
-plus lourde selon le code pénal suisse168, de l’emprisonnement pour six mois au plus
+plus lourde selon le code pénal suisse169, de l’emprisonnement pour six mois au plus
 ou d’une amende.
 Art. 113
 
@@ -2689,51 +2772,50 @@ Contraventions
 ments inexacts ou refusé de fournir des renseignements,
 celui qui n’aura pas rempli les formules prescrites ou ne les aura pas remplies conformément à la vérité,
 
-165
+166
 
 Abrogé par le ch. 111 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-166 Nouvelle teneur selon le ch. 111 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-167 A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+fédéral, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+167 Nouvelle teneur selon le ch. 111 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069;
+FF 2001 4000).
+168 A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
 selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
-de la LF du 13 déc. 2002 (RO 2006 3459).
-168 RS 311.0
+de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
+169 RS 311.0
 
-40
+41
 
 832.20
 
-Loi fédérale
+Assurance-accidents
 
 celui qui, en qualité de travailleur, aura contrevenu aux prescriptions sur la prévention des accidents et des maladies professionnelles sans mettre en danger d’autres
 personnes,
 sera, s’il a agi intentionnellement, puni des arrêts ou de l’amende.
 2 Si l’auteur a agi par négligence, il sera passible de l’amende.
 
-Art. 114 et 115169
+Art. 114 et 115170
 
-Titre 10170
+Titre 10171
 
 Relation avec le droit européen
 
-Art. 115a171
+Art. 115a172
 1 Sont
 
 également applicables aux personnes visées à l’art. 2 du Règlement
-no 1408/71172 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement
+no 1408/71173 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement
 tant qu’elles sont comprises dans le champ d’application matériel de la présente loi:
-a.173 l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
+a.174 l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
 d’autre part, la Communauté européenne et ses Etats membres sur la libre
-circulation des personnes (accord sur la libre circulation des personnes)174
-dans la version des protocoles du 26 octobre 2004175 et du 27 mai 2008176
+circulation des personnes (accord sur la libre circulation des personnes)175
+dans la version des protocoles du 26 octobre 2004176 et du 27 mai 2008177
 relatifs à l’extension de l’accord sur la libre circulation des personnes
 aux nouveaux Etats membres de la CE, son annexe II et les règlements
-nos 1408/71 et 574/72177 dans leur version adaptée;
+nos 1408/71 et 574/72178 dans leur version adaptée;
 
-169
 170
-
 171
 
 172
@@ -2741,18 +2823,22 @@ nos 1408/71 et 574/72177 dans leur version adaptée;
 173
 
 174
+
 175
 176
 177
+178
+
+42
 
 Abrogés par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
+assurances sociales (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
 Introduit par le ch. I 10 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part,
 la Confédération suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation
-des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
+des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701; FF 1999 5440).
 Nouvelle teneur selon l’art. 2 ch. 12 de l’AF du 17 déc. 2004 (extension de l’ac. sur la
 libre circulation des personnes aux nouveaux Etats membres de la CE et mesures
-d’accompagnement, en vigueur depuis le 1er avril 2006 (RO 2006 979 994;
+d’accompagnement, en vigueur depuis le 1er avril 2006 (RO 2006 979;
 FF 2004 5523 6187).
 Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des
 régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux
@@ -2761,7 +2847,7 @@ version en vigueur selon l’accord sur la libre circulation des personnes
 (RS 0.831.109.268.1) et la Convention AELE révisée.
 Nouvelle teneur selon l’art. 3 ch. 7 de l’AF du 13 juin 2008 (reconduction et extension de
 l’accord sur la libre circulation des personnes à la Bulgarie et à la Roumanie), en vigueur
-depuis le 1er juin 2009 (RO 2009 2411 2420; FF 2008 1927).
+depuis le 1er juin 2009 (RO 2009 2411; FF 2008 1927).
 RS 0.142.112.681
 RO 2006 995
 RS 0.142.112.681.1
@@ -2772,13 +2858,11 @@ famille qui se déplacent à l’intérieur de la Communauté; dans la dernière
 vigueur selon l’accord sur la libre circulation des personnes (RS 0.831.109.268.11) et la
 Convention AELE révisée.
 
-41
-
 832.20
 
-Assurance-accidents
+Loi fédérale
 
-b.178 la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange179 dans la version de l’Accord du 21 juin 2001 amendant la
+b.179 la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange180 dans la version de l’Accord du 21 juin 2001 amendant la
 Convention, son annexe K, l’appendice 2 de l’annexe K et les règlements
 nos 1408/71 et 574/72 dans leur version adaptée.
 2 Lorsque les expressions «Etats membres de la Communauté européenne» et «Etats
@@ -2786,7 +2870,7 @@ nos 1408/71 et 574/72 dans leur version adaptée.
 de la Communauté européenne» figurent dans la présente loi, elles désignent les
 Etats auxquels s’applique l’accord cité à l’al. 1, let. a.
 
-Titre 11180
+Titre 11181
 Chapitre 1
 
 Dispositions finales
@@ -2800,18 +2884,18 @@ Abrogations
 
 a.
 
-le deuxième et le troisième titres de la loi fédérale du 13 juin 1911 sur l’assurance en cas de maladie et d’accidents181;
+le deuxième et le troisième titres de la loi fédérale du 13 juin 1911 sur l’assurance en cas de maladie et d’accidents182;
 
 b.
 
 la loi fédérale du 18 juin 1915 complétant la loi fédérale du 13 juin 1911 sur
-l’assurance en cas de maladie et d’accidents182;
+l’assurance en cas de maladie et d’accidents183;
 
 c.
 
 la loi fédérale du 20 décembre 1962 relative au paiement d’allocations de
 renchérissement aux rentiers de la Caisse nationale suisse d’assurance en cas
-d’accidents et du service du travail, militaire ou civil183.
+d’accidents et du service du travail, militaire ou civil184.
 
 2 Sont aussi abrogées les dispositions cantonales sur l’assurance-accidents obliga-
 
@@ -2835,25 +2919,25 @@ Dispositions transitoires
 
 l’entrée en vigueur de la présente loi et pour les maladies professionnelles qui se
 sont déclarées avant cette date sont régies par l’ancien droit.
-178
 179
 180
 181
+182
 
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl – RS 171.10).
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
 RS 0.632.31
 Anciennement Titre 10.
 [RS 8 283; RO 1959 888, 1964 961, 1968 66, 1971 1481 ch. II art. 6 ch. 2 disp. fin. et
 trans. tit. X, 1977 2249 ch. I 611, 1978 1836 annexe ch. 4, 1982 196 1676 annexe ch. 1
 2184 art. 114, 1990 1091, 1991 362 ch. II 412, 1992 288 annexe ch. 37, 1995 511]
-182 [RS 8 320; RS 3 521 in fine, disp. fin. mod. 20 déc. 1968 al. 1 ch. 2]
-183 [RO 1963 268]
+183 [RS 8 320; RS 3 521 in fine, disp. fin. mod. 20 déc. 1968 al. 1 ch. 2]
+184 [RO 1963 268]
 
-42
-
-Loi fédérale
+43
 
 832.20
+
+Assurance-accidents
 
 2 Dans les cas mentionnés à l’al. 1, les assurés de la CNA sont toutefois soumis, dès
 
@@ -2896,35 +2980,36 @@ aux frais de la Confédération.
 3 Lorsque l’assuré décédé était tenu, par décision judiciaire ou par convention, de
 
 verser des contributions d’entretien à un enfant illégitime au sens du code civil dans
-sa teneur du 10 décembre 1907184, cet enfant est assimilé à un enfant de l’assuré
+sa teneur du 10 décembre 1907185, cet enfant est assimilé à un enfant de l’assuré
 pour l’allocation d’une rente d’orphelin.
 4 Les prestations d’assurance allouées pour les accidents non professionnels qui sont
 
-survenus avant l’entrée en vigueur de la modification du 9 octobre 1998185 sont
+survenus avant l’entrée en vigueur de la modification du 9 octobre 1998186 sont
 régies par l’ancien droit. Les prestations en espèces seront toutefois servies selon le
 nouveau droit si la prétention naît après l’entrée en vigueur de la modification du
-9 octobre 1998.186
+9 octobre 1998.187
 5 Si la prétention naît avant l’entrée en vigueur de la modification du 15 décembre
 
-2000, la rente d’invalidité est allouée d’après l’ancien droit.187
+2000, la rente d’invalidité est allouée d’après l’ancien droit.188
 
-184
 185
 186
+187
 
 [RS 2 3]
 RO 1999 1321
 Introduit par le ch. I de la LF du 9 oct. 1998, en vigueur depuis le 1er janv. 1999
-(RO 1999 1321 1322; FF 1997 III 572 581).
-187 Introduit par le ch. I de la LF du 15 déc. 2000, en vigueur depuis le 1er juillet 2001
-(RO 2001 1491 1492; FF 2000 1253 1263).
+(RO 1999 1321; FF 1997 III 572 581).
+188 Introduit par le ch. I de la LF du 15 déc. 2000, en vigueur depuis le 1er juillet 2001
+(RO 2001 1491; FF 2000 1253 1263).
 
-43
+44
 
 832.20
-Art. 119
 
-Assurance-accidents
+Loi fédérale
+
+Art. 119
 
 Contrats d’assurance
 
@@ -2936,7 +3021,7 @@ Art. 120
 1 La présente loi est soumise au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 1984188
+Date de l’entrée en vigueur: 1er janvier 1984189
 Art. 57, al. 3: 1er octobre 1982
 Art. 60: 1er octobre 1982
 Art. 63, al. 2: 1er octobre 1982
@@ -2951,46 +3036,9 @@ Art. 107, al. 1: 1er octobre 1982
 Art. 108, al. 2: 1er octobre 1982
 Art. 109, al. 2: 1er octobre 1982
 
-188
-
-44
-
-Art. 1 de l’O du 20 sept. 1982 [RO 1982 1724].
-
-Loi fédérale
-
-832.20
-Annexe
-
-Modifications du droit fédéral
-1. Loi fédérale du 13 juin 1911 sur l’assurance en cas de maladie et
-d’accidents189
-Titre
-...
-Intitulé du Titre premier: …
-Abrogé
-Art. 26, al. 4
-…
-Art. 41
-…
-
-2. Loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et
-survivants (LAVS)190
-Modification de termes et de renvois
-…
-Art. 27
-…
-Art. 28
-…
-Art. 33, al. 2
-…
-
 189
 
-[RS 8 283; RO 1959 888, 1964 961, 1968 66, 1971 1481 ch. II art. 6 ch. 2 disp. fin. et
-trans. tit. X, 1977 2249 ch. I 611, 1978 1836 annexe ch. 4, 1982 196 1676 annexe ch. 1
-2184 art. 114, 1990 1091, 1991 362 ch. II 412, 1992 288 annexe ch. 37, 1995 511]
-190 RS 831.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+Art. 1 de l’O du 20 sept. 1982 (RO 1982 1724).
 
 45
 
@@ -2998,183 +3046,13 @@ trans. tit. X, 1977 2249 ch. I 611, 1978 1836 annexe ch. 4, 1982 196 1676 annexe
 
 Assurance-accidents
 
-Art. 43bis, al. 1 et 4bis
-…
-Art. 48
-Abrogé
-Dispositions transitoires
-…
+Annexe
 
-3. Loi fédérale du 25 septembre 1952 sur le régime des allocations pour
-perte de gain en faveur des personnes astreintes au service militaire
-ou à la protection civile (LAPG)191
-Art. 6, al. 2
-…
-Dispositions transitoires
-…
+Modifications du droit fédéral
+...190
 
-4. Loi fédérale du 19 juin 1959 sur l’assurance-invalidité192
-Art. 25bis
-…
-Art. 42, al. 1 et 4
-…
-Art. 44
-…
-Art. 45
-Abrogé
-
-191
-
-RS 834.1. Actuellement «LF sur les allocations pour perte de gain en cas de service et de
-maternité». Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-192 RS 831.20. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+190
 
 46
 
-Loi fédérale
-
-832.20
-
-5. Loi fédérale du 20 septembre 1949 sur l’assurance militaire193
-Art. 25bis
-…
-Art. 49, al. 2
-…
-Chapitre VI: Assurance militaire et autres assurances sociales
-Art. 51
-…
-Art. 52
-…
-Art. 53 et 54
-Abrogés
-
-6. Loi fédérale du 3 octobre 1951 sur l’agriculture194
-Art. 98
-…
-Art. 99 et 100
-Abrogés
-
-193
-
-[RO 1949 1775, 1956 815, 1959 316, 1964 245 ch. I, II, 1968 588, 1979 909 art. 15 ch. 1,
-1982 1676 annexe ch. 5 2184 art. 116, 1990 1882 appendice ch. 9, 1991 362 ch. II 414 .
-RO 1993 3043 annexe ch. 1].
-194 [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1971 1481 ch. II art. 6 ch. 7 disp.
-fin. et trans. tit. X, 1974 763, 1975 1088, 1977 2249 ch. I 921 942 931, 1979 2060,
-1982 1676 annexe ch. 6, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 857
-appendice ch. 25 2611, 1992 1860 art. 75 ch. 5 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4
-1571 2080 annexe ch. 11, 1994 28, 1995 1469 art. 59 ch. 3 1837 3517 ch. I 2,
-1996 2588 annexe ch. 2, 1997 1187 1190, 1998 1822 art. 15. RO 1998 3033 annexe
-let. c].
-
-47
-
-832.20
-
-Assurance-accidents
-
-7. Loi fédérale du 19 décembre 1958 sur la circulation routière195
-Art. 78
-Abrogé
-Art. 80
-…
-
-8. Loi fédérale du 23 décembre 1959 sur l’utilisation pacifique de
-l’énergie atomique et la protection contre les radiations196
-Art. 20, al. 1
-…
-
-9. Loi du 13 mars 1964 sur le travail197
-II. Hygiène et approbation des plans
-Art. 6
-…
-Art. 7
-…
-Art. 8
-…
-Art. 59
-…
-Art. 60
-…
-
-195
-196
-
-RS 741.01. La modification mentionnée ci-dessous est insérée dans ladite loi.
-[RO 1960 585, 1983 1886 art. 36 ch. 2, 1987 544, 1993 901 annexe ch. 9,
-1994 1933 art. 48 ch. 1, 1995 4954, 2002 3673 art. 17 ch. 3, 2004 3503 annexe ch. 4].
-197 RS 822.11. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-48
-
-Loi fédérale
-
-832.20
-
-Art. 61
-…
-
-10. Loi fédérale du 21 mars 1969 sur le commerce des toxiques198
-Art. 15, al. 4
-…
-Art. 17, al. 2
-…
-Art. 27
-…
-
-11. Loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la
-faillite199
-Art. 219, al. 4, deuxième classe, let. c
-…
-
-12. Code des obligations200
-Art. 324b, al. 3
-…
-Art. 327b, al. 3
-Abrogé
-
-198
-
-[RO 1972 435, 1977 2249 ch. I 541, 1982 1676 annexe ch. 10, 1984 1122 art. 66 ch. 4,
-1985 660 ch. I 41, 1991 362 ch. II 403, 1997 1155 annexe ch. 4, 1998 3033 annexe ch. 7.
-RO 2004 4763 annexe ch. I, 2005 2293]
-199 RS 281.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
-200 RS 220. La modification mentionnée ci-dessous est insérée dans ledit code.
-
-49
-
-832.20
-
-Assurance-accidents
-
-13. Loi fédérale d’organisation judiciaire du 16 décembre 1943201
-Art. 129, al. 1, let. e
-…
-
-14. Loi fédérale du 25 mars 1977 sur les explosifs202
-Art. 23, al. 2
-…
-Art. 30, al. 3
-…
-Art. 34
-…
-Art. 40, al. 4
-…
-
-201
-
-[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
-1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
-1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1983 1886 art. 36 ch. 1, 1986 926
-art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe ch. II 1, 1989 504 art. 33
-let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1 1945 annexe ch. 1,
-1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750 art. 17 1445 annexe
-ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice ch. 5, 1998 2847 annexe
-ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2, 2000 273 annexe ch. 6 416
-ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art. 40 ch. 3 1029 art. 11
-al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch. 1, 2003 2133 annexe
-ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985 annexe ch. II 1 4719
-annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003 ch. III. RO 2006 1205 art. 131 al. 1].
-202 RS 941.41. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-50
+Les mod. peuvent être consultées au RO 1982 1676.
