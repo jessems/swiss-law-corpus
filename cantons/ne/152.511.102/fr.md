@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.102"
 title: "Arrêté réglant les modalités de validation et de rémunération du service de piquet dans l'administration cantonale"
 lang: "fr"
-version: "2011-10-01"
-source: "https://www.lexfind.ch/tolv/64082/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/64084/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12252"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ service de piquet dans l'administration cantonale
 
 Etat au
 er
-1 octobre 2011
+1 janvier 2012
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -46,17 +46,17 @@ disposition.
 Champ
 d'application
 
-Art. 23) 1Le présent arrêté s'applique aux services et offices de
-l'administration cantonale, à l'exception de la police neuchâteloise et des
-titulaires de fonctions publiques concernés par le règlement concernant les
-conditions de travail du personnel du garage de l'Etat, du personnel du garage
-du centre d'entretien routier N 5 et des cantonniers de l'Etat, du 14 juillet 1982.
+Art. 23) Le présent arrêté s'applique aux services et offices de l'administration
+cantonale, à l'exception des titulaires de fonctions publiques concernés par le
+règlement concernant les conditions de travail du personnel du garage de
+l'Etat, du personnel du garage du centre d'entretien routier N 5 et des
+cantonniers de l'Etat, du 14 juillet 1982.
 
 Définition
 
 Art. 3 1Lorsque l'organisation du service ou des évènements particuliers
 l'exigent, des membres du personnel de l’administration cantonale peuvent
-êtres astreints à accomplir un service de piquet en dehors des horaires de
+être astreints à accomplir un service de piquet en dehors des horaires de
 service normaux de l'administration et être atteignables et disponibles pour
 intervenir en cas de besoin.
 2
@@ -76,7 +76,9 @@ RSN 152.510
 RSN 152.511.10
 3)
 er
-Teneur selon A du 6 septembre 2011 (FO 2011 N° 36) avec effet au 1 octobre 2011
+Teneur selon A du 6 septembre 2011 (FO 2011 N° 36) avec effet au 1 octobre 2011 et A du
+er
+14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
 
 1
 
@@ -89,7 +91,7 @@ cantonale astreints à un service de piquet est fonction de sa valorisation en
 point conformément au tableau II annexé.
 2
 
-La valeur du point est fixée à Fr. 25.-.
+La valeur du point est fixée à 25 francs.
 
 3
 
@@ -103,8 +105,8 @@ Art. 5 1En cas de sollicitation durant un service de piquet, le temps
 d'intervention est comptabilisé comme temps de travail.
 2
 
-Il est octroyé un supplément de traitement de Fr. 5.- par heure d'intervention.
-
+Il est octroyé un supplément de traitement de 5 francs par heure
+d'intervention.
 3
 
 Un éventuel déplacement pendant le service de piquet sera indemnisé.
@@ -118,7 +120,7 @@ conjointement responsables pour toutes demandes liées au présent arrêté.
 Entrée en vigueur
 
 Art. 7
-2010
+2010.
 
 1
 
@@ -182,11 +184,11 @@ Faible
 
 2
 
-Blessures humaines ou perte > Fr. 100'000.-
+Blessures humaines ou perte > 100.000 francs
 
 3
 
-Mort d'homme ou perte > 1'000'000.-
+Mort d'homme ou perte > 1.000.000 francs
 
 4
 
