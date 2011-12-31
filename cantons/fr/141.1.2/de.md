@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "141.1.2"
 title: "Chronologisches Verzeichnis der Gemeindezusammenschlüsse, -aufteilungen und -namensänderungen"
 lang: "de"
-version: "2010-11-12"
-source: "https://www.lexfind.ch/tolv/31338/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/31341/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6467"
 format: "pdf"
 ---
@@ -585,6 +585,20 @@ der Gemeinden Corbières und Villarvolard
 
 119
 
+78. G vom 4. November 2011 über den Zusammenschluss der
+Gemeinden Ursy und Vuarmarens
+
+2011
+
+120
+
+79. G vom 4. November 2011 über den Zusammenschluss der
+Gemeinden Estavayer-le-Lac und Font
+
+2011
+
+121
+
 1922
 
 257
@@ -627,3 +641,9 @@ NV
 3.
 
 6
+
+Gemeindezusammenschlüsse, -aufteilungen und -namensänderungen
+
+141.1.2
+
+7

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "141.1.2"
 title: "Chronologisches Verzeichnis der Gemeindezusammenschlüsse, -aufteilungen und -namensänderungen"
 lang: "fr"
-version: "2010-11-12"
-source: "https://www.lexfind.ch/tolv/31338/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/31341/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6467"
 format: "pdf"
 ---
@@ -120,7 +120,7 @@ de Marly et de Chésalles
 
 1
 
-Gemeindezusammenschlüsse, -aufteilungen und -namensänderungen
+Liste des fusions, divisions et changements de nom des communes
 
 141.1.2
 
@@ -238,7 +238,7 @@ Franex et Murist
 
 2
 
-Gemeindezusammenschlüsse, -aufteilungen und -namensänderungen
+Liste des fusions, divisions et changements de nom des communes
 
 141.1.2
 
@@ -349,7 +349,7 @@ de Maules, Romanens, Rueyres-Treyfayes et Sâles
 
 3
 
-Gemeindezusammenschlüsse, -aufteilungen und -namensänderungen
+Liste des fusions, divisions et changements de nom des communes
 
 141.1.2
 
@@ -464,7 +464,7 @@ Villaraboud
 
 4
 
-Gemeindezusammenschlüsse, -aufteilungen und -namensänderungen
+Liste des fusions, divisions et changements de nom des communes
 
 141.1.2
 
@@ -582,7 +582,7 @@ d’Agriswil et Ried bei Kerzers
 
 5
 
-Gemeindezusammenschlüsse, -aufteilungen und -namensänderungen
+Liste des fusions, divisions et changements de nom des communes
 
 141.1.2
 
@@ -599,6 +599,20 @@ de Corbières et Villarvolard
 2010
 
 119
+
+78. L du 4 novembre 2011 relative à la fusion des communes
+d’Ursy et Vuarmarens
+
+2011
+
+120
+
+79. L du 4 novembre 2011 relative à la fusion des communes
+d’Estavayer-le-Lac et Font
+
+2011
+
+121
 
 1922
 
