@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "213.411"
 title: "Gebührentarif für die Bereinigung der dinglichen Rechte und die Anlage des eidgenössischen Grundbuches"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/82649/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/82651/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16756"
 format: "pdf-layout"
 ---
@@ -31,6 +31,7 @@ Für die Bereinigung der dinglichen Rechte und die Anlage des eidgenössischen G
 | 4 | Abschluss eines neuen Rechtgeschäftes (§ 18 der Verordnung) | 15.- | bis | 100.- |
 | 5 | Eintrag der Bereinigung in einem Pfandrecht (§ 45 der Verordnung) | 8.- | bis | 30.- |
 | 6 | Neuausstellung eines Pfandrechts, je Seite (§§ 45 bis 57 der Verordnung) | 8.- | bis | 20.- |
+|  | 6a Umwandlung von Papier-Schuldbriefen in Register-Schuldbriefe | 50.- | bis | 100.- |
 |  | 7 Anlage eines Hauptbuchblattes mit allen Eintragungen, An- und Vorbemerkungen (§§ 49 bis 55 der Verordnung) | 50.- | bis | 120.- |
 | 8 | Anlage der Hilfsregister, je Anlage und Eintrag (§ 57 der Verordnung) | 6.- | bis | 10.- |
 | 9 | Schliessen eines kantonalen Grundbuchblattes (§ 67 der Verordnung) | 8.- | bis | 25.- |
@@ -75,11 +76,11 @@ Der Regierungsrat verteilt die Kosten gemäss § 4 des Gesetzes über die Einfü
 
 <sup>3</sup> Auf diesen Zeitpunkt wird der Gebührentarif vom 9. August 1971 über die Bereinigung der dinglichen Rechte und die Anlage des eidgenössischen Grundbuches[^8] aufgehoben.
 
-[^1]: GS 16-651 mit Änderungen vom 1. Juni 1999 (GS 19-395) und vom 7. Dezember 2010 (Umsetzung JV, GS 22-129c).
+[^1]: GS 16-651 mit Änderungen vom 1. Juni 1999 (GS 19-395), vom 7. Dezember 2010 (Umsetzung JV, GS 22-129c) und vom 13. Dezember 2011 (Umsetzung Teilrevision ZGB, GS 23-23b).
 [^2]: Ingress in der Fassung vom 7. Dezember 2010.
 [^3]: SRSZ 213.410.
 [^4]: Fassung vom 1. Juni 1999.
 [^5]: Abs. 2 in der Fassung vom 1. Juni 1999.
 [^6]: Abs. 2 in der Fassung vom 1. Juni 1999.
-[^7]: 31. Januar 1975. Änderung vom 1. Juni 1999 ist am 1. Juli 1999 (Abl 1999 857) und vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2719) in Kraft getreten.
+[^7]: 31. Januar 1975. Änderungen vom 1. Juni 1999 sind am 1. Juli 1999 (Abl 1999 857), vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2719) und vom 13. Dezember 2011 am 1. Januar 2012 (Abl 2011 2676) in Kraft getreten.
 [^8]: GS 16-71.
