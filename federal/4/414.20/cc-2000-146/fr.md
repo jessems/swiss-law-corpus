@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/146"
 title: "Loi fédérale du 8 octobre 1999 sur l'aide aux universités et la coopération dans le domaine des hautes écoles (Loi sur l'aide aux universités, LAU)"
 short: "LAU"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/146/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-146-20080801-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/146/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-146-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ dans le domaine des hautes écoles
 414.20
 
 (Loi sur l’aide aux universités, LAU)
-du 8 octobre 1999 (Etat le 1er août 2008)
+du 8 octobre 1999 (Etat le 1er janvier 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 63 et 64 de la Constitution fédérale1,
-vu le message du Conseil fédéral du 25 novembre 19982,
+vu l’art. 63a, al. 2 et 4, de la Constitution1,
+vu le message du Conseil fédéral du 25 novembre 19982,3
 arrête:
 
 Chapitre 1
@@ -65,7 +65,7 @@ a.
 
 permettre aux étudiants d’entreprendre les études de leur choix, sous réserve
 des conditions d’immatriculation et des dispositions y relatives de l’accord
-intercantonal universitaire du 20 février 19973;
+intercantonal universitaire du 20 février 19974;
 
 b.
 
@@ -79,8 +79,11 @@ RO 2000 948
 1
 RS 101
 2
-FF 1999 271
+FF 1999 269
 3
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5871; FF 2011 715).
+4
 RO 1999 1503
 
 1
@@ -97,10 +100,10 @@ e.
 
 assurer la comparabilité des coûts, des prestations et des filières d’études;
 
-f.4
+f.5
 
 renforcer le droit de participation des étudiants et du corps intermédiaire
-dans les universités5.
+dans les universités6.
 
 2 Elle applique ce faisant le principe de l’unité de l’enseignement et de la recherche.
 
@@ -148,8 +151,8 @@ domaine des EPF) et des cantons dans le domaine des hautes écoles universitaire
 Le Conseil fédéral est autorisé à conclure cette convention.
 2 La Conférence universitaire suisse est composée:
 
-4
 5
+6
 
 2
 
@@ -165,11 +168,11 @@ c.
 
 de deux représentants des cantons non universitaires.
 Introduite par le ch. I de la LF du 3 oct. 2003, en vigueur depuis le 1er mai 2004
-(RO 2004 2013 2014; FF 2003 2067).
-Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 al. 1 LREC –
-RO 1974 1051].
+(RO 2004 2013; FF 2003 2067).
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 al. 1 LREC;
+RO 1974 1051).
 
-Aide aux universités - Loi
+Aide aux universités. LF
 
 414.20
 
@@ -339,7 +342,7 @@ c.
 
 appliquent le principe de la reconnaissance mutuelle des unités de cours;
 
-Aide aux universités - Loi
+Aide aux universités. LF
 
 414.20
 
@@ -454,11 +457,11 @@ Dispositions d’exécution
 calcul et définit le poids relatif des critères d’allocation.
 2 Il consulte la Conférence universitaire suisse.
 
-Art. 176
+Art. 177
 
 Contributions forfaitaires allouées aux institutions
 
-Le Secrétariat d’Etat à l’éducation et à la recherche7 peut conclure des contrats de
+Le Secrétariat d’Etat à l’éducation et à la recherche8 peut conclure des contrats de
 prestations avec les institutions ayant droit à des subventions et leur allouer une
 contribution forfaitaire pour la couverture de leurs frais en lieu et place d’une subvention au sens de l’art. 15. La contribution ne peut excéder 45 % des frais
 d’exploitation effectifs.
@@ -475,19 +478,19 @@ Principes
 
 allouées pour l’enseignement, la recherche et d’autres services dans les universités.
 
-6
-
 7
+
+8
 
 6
 
 Nouvelle teneur selon le ch. II 3 de l’annexe à la LF du 22 mars 2002 sur l’adaptation des
 dispositions du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003
-(RO 2003 187 188; FF 2001 3657).
+(RO 2003 187; FF 2001 3657).
 La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
-Aide aux universités - Loi
+Aide aux universités. LF
 
 414.20
 
@@ -509,7 +512,7 @@ dépasse 300 000 francs.
 pes de la répartition des tâches et de la collaboration entre les hautes écoles.
 4 La contribution maximale de la Confédération s’élève à 30 % des dépenses; elle
 
-s’élève à 45 % lorsqu’il s’agit d’une institution ayant droit aux subventions.8
+s’élève à 45 % lorsqu’il s’agit d’une institution ayant droit aux subventions.9
 5 Ne donnent pas droit à une contribution, en particulier:
 
 a.
@@ -557,11 +560,10 @@ projet durant une période déterminée.
 2 Les cantons universitaires, les universités et les institutions participant au projet
 
 doivent fournir, en principe, une contribution appropriée.
-8
+9
 
-Nouvelle teneur selon le ch. II 5 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+Nouvelle teneur selon le ch. II 5 de la LF du 6 oct. 2006 (Réforme de la péréquation
+financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 
 7
 
@@ -618,25 +620,22 @@ Art. 24
 
 Abrogation du droit en vigueur
 
-La loi fédérale du 22 mars 1991 sur l’aide aux universités9 est abrogée.
+La loi fédérale du 22 mars 1991 sur l’aide aux universités10 est abrogée.
 Art. 25
 
 Modification du droit en vigueur
 
-La loi fédérale du 9 octobre 1992 sur la statistique fédérale10 est modifiée comme
-suit:
-Art. 10, al. 3ter
-…
+...11
 
-9
 10
+11
 
 8
 
 [RO 1992 1027, 1993 2080 annexe ch. 8, 1994 1634 ch. I 2, 1996 565]
-RS 431.01. La modification mentionnée ci-dessous est insérée dans ladite loi.
+La mod. peut être consultée au RO 2000 948.
 
-Aide aux universités - Loi
+Aide aux universités. LF
 
 414.20
 
@@ -656,7 +655,7 @@ et tant que cette condition est remplie.
 
 ses tâches, le Conseil fédéral prend des mesures garantissant l’octroi des aides
 financières.
-Art. 27 et 2811
+Art. 27 et 2812
 
 Section 3
 
@@ -666,36 +665,28 @@ Art. 29
 1 La présente loi est sujette au référendum facultatif.
 2 Elle a effet jusqu’au 31 décembre 2007.
 3 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-4 La présente loi est prorogée jusqu’au 31 décembre 2011.12
+4 La présente loi est prorogée jusqu’au 31 décembre 2011.13
+5 La durée de validité de la présente loi est prolongée jusqu’au 31 décembre 2016.14
 
-Date de l’entrée en vigueur: 1er avril 200013
+Date de l’entrée en vigueur: 1er avril 200015
 
-11
 12
 13
+14
+15
 
 Abrogés par le ch. II 18 de la LF du 20 mars 2008 relative à la mise à jour formelle du
 droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2008 307; FF 2007 1149).
-ACF du 13 mars 2000 (RO 2000 957)
+Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5871; FF 2011 715).
+ACF du 13 mars 2000.
 
 9
 
 414.20
 
 10
-
-Haute école
-
-Aide aux universités - Loi
-
-414.20
-
-11
-
-414.20
-
-12
 
 Haute école

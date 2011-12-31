@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/146"
 title: "Bundesgesetz vom 8. Oktober 1999 über die Förderung der Universitäten und über die Zusammenarbeit im Hochschulbereich (Universitätsförderungsgesetz, UFG)"
 short: "UFG"
 lang: "de"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/146/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-146-20080801-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/146/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-146-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ und über die Zusammenarbeit im Hochschulbereich
 414.20
 
 (Universitätsförderungsgesetz, UFG)
-vom 8. Oktober 1999 (Stand am 1. August 2008)
+vom 8. Oktober 1999 (Stand am 1. Januar 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 63 und 64 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 25. November 19982,
+gestützt auf Artikel 63a Absätze 2 und 4 der Bundesverfassung1,
+nach Einsicht in die Botschaft des Bundesrates vom 25. November 19982,3
 beschliesst:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -61,12 +61,7 @@ Besondere Förderungsziele des Bundes
 a.
 
 den Studierenden das Studium ihrer Wahl unter Vorbehalt der Voraussetzungen für die Immatrikulation und der entsprechenden Bestimmungen in der
-Interkantonalen Universitätsvereinbarung vom 20. Februar 19973 ermöglichen;
-
-b.
-
-die Gleichstellung zwischen Frauen und Männern auf allen universitären
-Stufen verwirklichen;
+Interkantonalen Universitätsvereinbarung vom 20. Februar 19974 ermöglichen;
 
 AS 2000 948
 1
@@ -74,13 +69,20 @@ SR 101
 2
 BBl 1999 297
 3
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5871; BBl 2011 757).
+4
 AS 1999 1503
 
 1
 
 414.20
+b.
 
 Hochschule
+
+die Gleichstellung zwischen Frauen und Männern auf allen universitären
+Stufen verwirklichen;
 
 c.
 
@@ -94,7 +96,7 @@ e.
 
 die Vergleichbarkeit von Kosten, Leistungen und Studiengängen herstellen;
 
-f.4
+f.5
 
 die Mitwirkungsrechte der Studierenden und des Mittelbaus an den Universitäten verstärken.
 
@@ -139,9 +141,14 @@ der Tätigkeiten von Bund (einschliesslich des ETH-Bereichs) und Kantonen im uni
 Vereinbarung abzuschliessen.
 2 Die Schweizerische Universitätskonferenz setzt sich zusammen aus:
 
-4
+5
 
 2
+
+Eingefügt durch Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 2013; BBl 2003 2363).
+
+Universitätsförderungsgesetz
 
 a.
 
@@ -154,10 +161,6 @@ je einer Vertreterin oder einem Vertreter jedes Universitätskantons;
 c.
 
 zwei Vertreterinnen oder Vertretern der Nichtuniversitätskantone.
-Eingefügt durch Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Mai 2004
-(AS 2004 2013 2014; BBl 2003 2363).
-
-Universitätsförderungsgesetz
 
 414.20
 
@@ -229,16 +232,17 @@ Akkreditierung prüft.
 3 Die Zusammenarbeitsvereinbarung regelt die Einzelheiten, insbesondere die Orga-
 
 nisation und die Finanzierung.
-4 Der Bund trägt höchstens 50 Prozent des beitragsberechtigten Aufwands für die
-
-Überwachung der Qualitätssicherung und für die Akkreditierung.
 
 3
 
 414.20
-Art. 8
 
 Hochschule
+
+4 Der Bund trägt höchstens 50 Prozent des beitragsberechtigten Aufwands für die
+
+Überwachung der Qualitätssicherung und für die Akkreditierung.
+Art. 8
 
 Zusammenarbeit mit dem gemeinsamen Organ der Leitungen
 der schweizerischen universitären Hochschulen
@@ -303,21 +307,21 @@ ihre Eingliederung in eine bestehende Universität nicht zweckmässig ist.
 
 3 Finanzhilfen können an Universitäten oder Institutionen gewährt werden, die:
 
-4
-
 a.
+
+4
 
 qualitativ hochstehende Leistungen erbringen, die vom Organ für Qualitätssicherung überprüft und von der Schweizerischen Universitätskonferenz
 anerkannt sind;
+
+Universitätsförderungsgesetz
+
+414.20
 
 b.
 
 sich in die von der Schweizerischen Universitätskonferenz vorgeschlagene
 Arbeitsteilung einfügen;
-
-Universitätsförderungsgesetz
-
-414.20
 
 c.
 
@@ -424,24 +428,24 @@ Ausführungsbestimmungen
 Berechnungsgrundlagen sowie die Gewichtung der Bemessungskriterien fest.
 2 Er hört die Schweizerische Universitätskonferenz an.
 
-Art. 175
+Art. 176
 
 Feste Beiträge an Institutionen
 
-Das Staatssekretariat für Bildung und Forschung6 kann mit beitragsberechtigten
+Das Staatssekretariat für Bildung und Forschung7 kann mit beitragsberechtigten
 Institutionen Leistungsverträge abschliessen und ihnen an Stelle von Beiträgen nach
 Artikel 15 feste Beträge an den Betriebsaufwand ausrichten. Dieser Betrag darf
 45 Prozent der tatsächlichen Betriebsaufwendungen nicht übersteigen.
 
-5
-
 6
+
+7
 
 6
 
 Fassung gemäss Anh. Ziff. II 3 des BG vom 22. März 2002 über die Anpassung von
 Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003
-(AS 2003 187 188; BBl 2001 3845).
+(AS 2003 187; BBl 2001 3845).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
@@ -473,7 +477,7 @@ im Einzelfall 300 000 Franken übersteigen.
 nisse der Arbeitsteilung und Zusammenarbeit unter den Hochschulen erfüllen.
 4 Der vom Bund finanzierte Anteil beträgt höchstens 30 Prozent der Aufwendungen;
 
-für beitragsberechtigte Institutionen beträgt er höchstens 45 Prozent.7
+für beitragsberechtigte Institutionen beträgt er höchstens 45 Prozent.8
 5 Nicht beitragsberechtigt sind insbesondere:
 
 a.
@@ -509,10 +513,10 @@ Grundsatz
 Der Bund unterstützt im Rahmen der bewilligten Kredite Kooperationsprojekte sowie
 Innovationen von gesamtschweizerischer Bedeutung. Er kann auch solche anregen.
 
-7
+8
 
 Fassung gemäss Ziff. II 5 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 
 7
 
@@ -575,9 +579,9 @@ Art. 24
 
 Aufhebung bisherigen Rechts
 
-Das Hochschulförderungsgesetz vom 22. März 19918 wird aufgehoben.
+Das Hochschulförderungsgesetz vom 22. März 19919 wird aufgehoben.
 
-8
+9
 
 8
 
@@ -591,9 +595,7 @@ Art. 25
 
 Änderung bisherigen Rechts
 
-Das Bundesstatistikgesetz vom 9. Oktober 19929 wird wie folgt geändert:
-Art. 10 Abs. 3ter
-…
+…10
 
 2. Abschnitt: Einführungs- und Übergangsbestimmungen
 Art. 26
@@ -608,28 +610,32 @@ Vertragswerk beigetreten sind.
 2 Wenn die Schweizerische Universitätskonferenz ihre Aufgaben nicht aufnehmen
 
 oder erfüllen kann, trifft der Bundesrat Massnahmen für die Ausrichtung der Finanzhilfen.
-Art. 27 und 2810
+Art. 27 und 2811
 
 3. Abschnitt: Referendum, Inkrafttreten und Geltungsdauer
 Art. 29
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Das Gesetz gilt bis zum 31. Dezember 2007.
 3 Der Bundesrat bestimmt das Inkrafttreten.
-4 Die Geltungsdauer dieses Gesetzes wird bis zum 31. Dezember 2011 verlängert.11
+4 Die Geltungsdauer dieses Gesetzes wird bis zum 31. Dezember 2011 verlängert.12
+5 Die Geltungsdauer dieses Gesetzes wird bis zum 31. Dezember 2016 verlängert.13
 
-Datum des Inkrafttretens: 1. April 200012
+Datum des Inkrafttretens: 1. April 200014
 
-9
 10
 11
 12
+13
+14
 
-SR 431.01. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+Die Änderung kann unter AS 2000 948 konsultiert werden.
 Aufgehoben durch Ziff. II 18 des BG vom 20. März 2008 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2008 307; BBl 2007 1223).
-BRB vom 13. März 2000 (AS 2000 957)
+Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5871; BBl 2011 757).
+BRB vom 13. März 2000
 
 9
 
