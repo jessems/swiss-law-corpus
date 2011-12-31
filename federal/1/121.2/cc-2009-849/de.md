@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/849"
 title: "Verordnung vom 4. Dezember 2009 über die Informationssysteme des Nachrichtendienstes des Bundes (ISV-NDB)"
 short: "ISV-NDB"
 lang: "de"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/849/20110401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-849-20110401-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/849/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-849-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Informationssysteme des Nachrichtendienstes
 des Bundes
 (ISV-NDB)
-vom 4. Dezember 2009 (Stand am 1. April 2011)
+vom 4. Dezember 2009 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 5 Absätze 1 und 4 des Bundesgesetzes vom 3. Oktober 20081
@@ -93,8 +93,7 @@ Kurzabfrage: eingeschränkte Online-Abfrage zur Feststellung, ob eine Person in 
 
 i.
 
-Drittperson: Person oder Organisation, die nur über den Bezug zu einem
-Objekt eine Staatsschutzrelevanz hat;
+Drittperson: Person oder Organisation, die nur über den Bezug zu einem Objekt eine Staatsschutzrelevanz hat;
 
 j.
 
@@ -175,16 +174,17 @@ Informatisiertes Analyse- und Auswertungstool
 Die Benutzerinnen und Benutzer der Informationssysteme des NDB können im
 Rahmen ihrer Zugriffsberechtigungen mittels eines informatisierten Analyse- und
 Auswertungstools auf alle Informationssysteme des NDB gleichzeitig zugreifen.
-Art. 7
+Art. 74
 
-SILAN
+SiLAN
 
-1 Das SILAN ist ein chiffriert betriebenes Kommunikationssystem innerhalb des
+1 Der NDB betreibt ein chiffriertes Kommunikationssystem (SiLAN) zur Bearbei-
 
-NDB zur Bearbeitung von geheim klassifizierten Daten.
-2 Der NDB stellt dieses System ausschliesslich den Benutzerinnen und Benutzern
+tung von bis zu geheim klassifizierten Daten.
+2 SiLAN steht ausschliesslich den Benutzerinnen und Benutzern des NDB und des
 
-des NDB zur Verfügung.
+Nachrichtendienstes der Armee mit den entsprechenden Bearbeitungsrechten zur
+Verfügung.
 Art. 8
 
 Intranet NDB
@@ -217,8 +217,7 @@ Informationen über Länder sowie gesellschaftliche und politische Hintergründe
 
 d.
 
-wissenschaftlichen und technischen Informationen im Arbeitsgebiet der
-Sicherheitsbehörden.
+wissenschaftlichen und technischen Informationen im Arbeitsgebiet der Sicherheitsbehörden.
 
 2 Er betreibt zur Nutzung öffentlich zugänglicher Quellen ein personalisiertes Portal
 
@@ -234,10 +233,10 @@ Weitergabe von Personendaten
 1 Der NDB kann die in seinen Informationssystemen bearbeiteten Personendaten an
 
 die Behörden und Amtsstellen nach Anhang 3 der Verordnung vom 4. Dezember
-20094 über den Nachrichtendienst des Bundes (V-NDB) weitergeben, zu den in
 4
 
-SR 121.1
+Fassung gemäss Ziff. I der V vom 9. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6081).
 
 3
 
@@ -245,6 +244,7 @@ SR 121.1
 
 Sicherheit der Eidgenossenschaft
 
+20095 über den Nachrichtendienst des Bundes (V-NDB) weitergeben, zu den in
 diesem Anhang aufgeführten Zwecken und unter den dort festgelegten Bedingungen.
 2 Für die Weitergabe an das Ausland gelten:
 
@@ -304,19 +304,24 @@ Bilddaten und Aufträge) werden der gesamte Datensatz sowie ein allfällig vorha
 4 Zur Vernichtung vorgesehene Daten werden in das Archivierungsmodul übertra-
 
 gen; vorbehalten bleibt Artikel 13 Absatz 2.
+
+5
+
+4
+
+SR 121.1
+
+Informationssysteme des NDB
+
 Art. 13
+
+121.2
 
 Archivierung
 
 1 Der NDB bietet nicht mehr benötigte oder zur Vernichtung bestimmte Daten und
 
 Akten dem Bundesarchiv zur Archivierung an.
-4
-
-Informationssysteme des NDB
-
-121.2
-
 2 Er bietet die aus dem direkten Verkehr mit ausländischen Sicherheitsdiensten und
 
 aus der operativen Beschaffung stammenden klassifizierten Daten und Akten nicht
@@ -334,17 +339,16 @@ Datensicherheit und Protokollierung
 
 a.
 
-Artikel 20 der Verordnung vom 14. Juni 19935 zum Bundesgesetz über den
+Artikel 20 der Verordnung vom 14. Juni 19936 zum Bundesgesetz über den
 Datenschutz;
 
 b.
 
-die Verordnung vom 26. September 20036 über die Informatik und Telekommunikation in der Bundesverwaltung;
+die Verordnung vom 26. September 20037 über die Informatik und Telekommunikation in der Bundesverwaltung;
 
 c.
 
-die vom VBS nach Artikel 28 festzulegenden Voraussetzungen für den
-Anschluss der kantonalen Organe zur Wahrung der inneren Sicherheit.
+die vom VBS nach Artikel 28 festzulegenden Voraussetzungen für den Anschluss der kantonalen Organe zur Wahrung der inneren Sicherheit.
 
 2 Der NDB regelt in Bearbeitungsreglementen:
 
@@ -374,13 +378,9 @@ des NDB.
 5 Der EDV-Leistungserbringer sorgt für den Betrieb, den Unterhalt und die Sicher-
 
 heit.
-6 Die Datenschutzberaterin oder der Datenschutzberater des NDB kann einzelfall-
 
-weise die Bearbeitung von Daten in seinen Informationssystemen auf die Einhaltung
-der Datenschutzvorschriften überprüfen.
-
-5
 6
+7
 
 SR 235.11
 SR 172.010.58
@@ -388,9 +388,14 @@ SR 172.010.58
 5
 
 121.2
-Art. 16
 
 Sicherheit der Eidgenossenschaft
+
+6 Die Datenschutzberaterin oder der Datenschutzberater des NDB kann einzelfall-
+
+weise die Bearbeitung von Daten in seinen Informationssystemen auf die Einhaltung
+der Datenschutzvorschriften überprüfen.
+Art. 16
 
 Technische Anforderungen
 
@@ -402,14 +407,14 @@ zerinnen und Benutzer genügen müssen.
 Bearbeitungsreglemente für die jeweiligen Informationssysteme legen die
 Einzelheiten fest.
 
-3. Abschnitt:7 Informationssystem Äussere Sicherheit (ISAS)
+3. Abschnitt:8 Informationssystem Äussere Sicherheit (ISAS)
 Art. 17
 
 Pilotbetrieb ISAS
 
 1 ISAS wird im Rahmen eines befristeten Pilotbetriebes im Sinne von Artikel 17a
 
-des Bundesgesetzes vom 19. Juni 19928 über den Datenschutz geführt.
+des Bundesgesetzes vom 19. Juni 1992 über den Datenschutz geführt.
 2 Der NDB legt dem Bundesrat innert zwei Jahren nach Inbetriebnahme von ISAS
 
 einen Evaluationsbericht vor.
@@ -419,119 +424,38 @@ regulären Betrieb.
 4 Die Bestimmungen des 1. und 2. Abschnitts (Art. 1–16) sind für den Pilotbetrieb
 
 von ISAS anwendbar.
-Art. 18
+Art. 189
 
-Datenbanken
+Daten in ISAS
 
-1 ISAS besteht aus den folgenden Datenbanken:
+1 ISAS enthält sicherheitspolitisch bedeutsame Daten über das Ausland und wird in
 
-a.
+SiLAN betrieben.
+2 Die elektronisch verfügbaren Informationen des ehemaligen Strategischen Nach-
 
-Rohdaten (RD);
+richtendienstes zu den Themen Terrorismus und Nonproliferation werden in ISAS
+migriert.
+3 Das VBS regelt die einzelnen Datenfelder.
 
-b.
+Art. 1910
 
-Extremismus (EX);
-
-c.
-
-Terrorismus (TE);
-
-d.
-
-Non-Proliferation (NP);
-
-e.
-
-Nachrichtendienst (ND);
-
-f.
-
-Militär (MI);
-
-g.
-
-Wirtschaft und Ressourcen (WR);
-
-h.
-
-internationale Politik und Strategie (IPS);
-
-i.
-
-Dokumentation (DO).
-
-2 Die Datenbanken enthalten die folgenden für die Aufgabenerfüllung des NDB
-
-gemäss Artikel 1 ZNDG bedeutsamen Informationen über das Ausland:
-
-7
 8
+9
+10
 
 6
 
-a.
-
-RD: OCR-Daten in unstrukturierter oder semi-strukturierter Form, die in
-EX, TE, NP, ND, MI, WR, IPS und DO bearbeitet werden können;
-
-b.
-
-EX: personen- und ereignisbezogene Informationen in strukturierter Form
-aus dem Bereich des gewalttätigen Extremismus;
-
 Gilt nur bis zum 31. Dez. 2014.
-SR 235.1
+Fassung gemäss Ziff. I der V vom 9. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6081).
+Aufgehoben durch Ziff. I der V vom 9. Dez. 2011, mit Wirkung seit 1. Jan. 2012
+(AS 2011 6081).
 
 Informationssysteme des NDB
 
-121.2
-
-c.
-
-TE: personen- und ereignisbezogene Informationen in strukturierter Form
-aus dem Bereich des Terrorismus;
-
-d.
-
-NP: personen- und ereignisbezogene Informationen in strukturierter Form
-aus dem Bereich der Non-Proliferation; die Informationen können auch solche über das Inland umfassen;
-
-e.
-
-ND: personen- und ereignisbezogene Informationen in strukturierter Form
-aus dem Bereich des verbotenen Nachrichtendienstes;
-
-f.
-
-MI: personen-, ereignis- und sachbezogene Informationen in strukturierter
-Form aus dem Bereich Militär;
-
-g.
-
-WR: personen- und ereignisbezogene Informationen in strukturierter Form
-aus dem Bereich Wirtschaft und Ressourcen;
-
-h.
-
-IPS: personen- und ereignisbezogene Informationen in strukturierter Form
-aus dem Bereich internationale Politik und Strategie;
-
-i.
-
-DO: personen- und ereignisbezogene dokumentarische Informationen aus
-der präventiven Staatsschutztätigkeit sowie Informationen aus öffentlich zugänglichen Quellen gemäss Artikel 9.
-
-Art. 19
-
-Bearbeitete Daten
-
-1 Die ISAS-Datenbanken EX, TE, NP, ND, MI, WR, IPS und DO sind nach Mel-
-
-dungen, Objekten und Relationen strukturiert.
-2 Das VBS regelt die einzelnen Datenfelder.
-
 Art. 20
+
+121.2
 
 Abfrageberechtigungen
 
@@ -544,30 +468,16 @@ Dateneingabe und Qualitätskontrolle
 1 In ISAS dürfen nur Informationen bearbeitet werden, die den Zweckbestimmungen
 
 nach Artikel 3 entsprechen.
-2 Die Voranalyse des NDB gibt die Daten in ISAS ein.
-3 Zusätzlich können die folgenden Personen Daten in die nachstehenden Datenban-
+2 …11
+3 Die
 
-ken eingeben und die Meldungskategorien festlegen:
-a.
-
-die Mitarbeiterinnen und Mitarbeiter des ComCenters des NDB: Daten in
-die Datenbank RD;
-
-b.
-
-die Mitarbeiterinnen und Mitarbeiter der Auswertung des NDB: Daten in die
-Datenbanken EX, TE, NP, ND, MI, WR, IPS und DO.
+für die Durchführung des Pilotbetriebs zuständigen Mitarbeiterinnen und
+Mitarbeiter des NDB geben die Informationen in ISAS ein.12
 
 4 Die Direktorin oder der Direktor des NDB beziehungsweise die Stellvertreterin
 
 oder der Stellvertreter kann die Qualitätssicherung ISIS mit einer Überprüfung der
-ISAS-Datenbanken beauftragen.
-7
-
-121.2
-
-Sicherheit der Eidgenossenschaft
-
+ISAS-Daten beauftragen.13
 Art. 22
 
 Aktenablage
@@ -586,7 +496,7 @@ Art. 23
 Auskunftsrecht von betroffenen Personen
 
 Das Auskunftsrecht richtet sich nach den Bestimmungen des Bundesgesetzes vom
-19. Juni 19929 über den Datenschutz.
+19. Juni 1992 über den Datenschutz.
 Art. 24
 
 Aufbewahrungsdauer
@@ -596,6 +506,23 @@ Aufbewahrungsdauer
 Bearbeitung an längstens 30 Jahre aufbewahrt werden.
 2 Die maximale Aufbewahrungsfrist beträgt 45 Jahre.
 
+11
+12
+13
+
+Aufgehoben durch Ziff. I der V vom 9. Dez. 2011, mit Wirkung seit 1. Jan. 2012
+(AS 2011 6081).
+Fassung gemäss Ziff. I der V vom 9. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6081).
+Fassung gemäss Ziff. I der V vom 9. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6081).
+
+7
+
+121.2
+
+Sicherheit der Eidgenossenschaft
+
 4. Abschnitt: Informationssystem Innere Sicherheit (ISIS)
 Art. 25
 
@@ -603,40 +530,24 @@ Systeme und Datenbanken
 
 1 ISIS besteht aus den folgenden Subsystemen und Datenbanken:
 
-9
-
-8
-
-a.
-
-«ISIS00 Allgemein» mit der Aktenablage, Auftragsverwaltung, Risikoanalyse, Statistik und dem Archivierungsmodul;
-
-b.
-
-«ISIS01 Staatsschutz» mit den Datenbanken:
+a.14 «ISIS00 Allgemein» mit dem Archivierungsmodul;
+b.15 «ISIS01 Staatsschutz» mit der Auftragsverwaltung, Risikoanalyse und den
+Datenbanken:
 1. «Staatsschutz»,
 2. «Verwaltungspolizei»,
 3. «Dokumentation»,
 4. «Nummernsystem»;
-
 c.
 
 «ISIS02 Verwaltung» mit der Datenbank «Verwaltung»;
 
-d.
+d.16
 
-«ISIS05 News» mit den Datenbanken:
+«ISIS05 News» mit der Statistik und den Datenbanken:
 1. «NEWS»,
-2. «ELIS»,
-3. «IPIS»,
-4. «Infopress»,
-5. «ISIS-Info»;
-
-SR 235.1
-
-Informationssysteme des NDB
-
-121.2
+2. «IPIS»,
+3. «Infopress»,
+4. «ISIS-Info»;
 
 e.
 
@@ -644,11 +555,26 @@ e.
 
 f.
 
-«ISIS07 Sicherheitspolitik» mit der Datenbank «Sicherheitspolitik».
+«ISIS07 Sicherheitspolitik» mit der Datenbank «Sicherheitspolitik»;
 
-2 Die Datenbanken enthalten die folgenden für die Aufgabenerfüllung des NDB
+g.17
 
-gemäss Artikel 1 ZNDG bedeutsamen Informationen über das Inland:
+«Elektronische Lagedarstellung»;
+
+h.18 «Informatikmodul P4».
+2 Die nachstehenden Datenbanken enthalten die folgenden für die Aufgabenerfül-
+
+lung des NDB nach Artikel 1 ZNDG bedeutsamen Informationen über das Inland:19
+
+14
+15
+16
+17
+18
+19
+
+8
+
 a.
 
 «Staatsschutz» (ST): personen- und ereignisbezogene Informationen aus der
@@ -658,6 +584,23 @@ b.
 
 «Verwaltungspolizei» (VP): personen- und ereignisbezogene Informationen
 aus dem Bereich der verwaltungspolizeilichen Zentralstellen des Bundesamtes für Polizei (fedpol);
+
+Fassung gemäss Ziff. I der V vom 9. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6081).
+Fassung gemäss Ziff. I der V vom 9. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6081).
+Fassung gemäss Ziff. I der V vom 9. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6081).
+Eingefügt durch Ziff. I der V vom 9. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6081).
+Eingefügt durch Ziff. I der V vom 9. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6081).
+Fassung gemäss Ziff. I der V vom 9. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6081).
+
+Informationssysteme des NDB
+
+121.2
 
 c.
 
@@ -676,9 +619,9 @@ f.
 
 «NEWS»: staatsschutzrelevante Pressemeldungen aus dem Internet;
 
-g.
+g.20
 
-«ELIS»: elektronische Lagedarstellung der inneren Sicherheit;
+«Elektronische Lagedarstellung» (ELD): personen-, ereignis- und sachbezogene Informationen des Bundeslagezentrums;
 
 h.
 
@@ -700,8 +643,9 @@ k.
 l.
 
 «ISIS07 Sicherheitspolitik» (SIPOL): sicherheitspolitisch bedeutsame Informationen zu Militär, Wirtschaft, Ressourcen, internationaler Politik und
-Strategie.
+Strategie;
 
+m.21 «Informatikmodul P4» (P4): personenbezogene Informationen zu Grenzübertritten von ausländischen Staatsangehörigen bestimmter Länder.
 Art. 26
 
 Bearbeitete Daten
@@ -719,6 +663,18 @@ Abfrageberechtigungen
 1 ISIS kann von den folgenden Behörden und Amtsstellen abgefragt werden, soweit
 
 dies zur Erfüllung ihrer gesetzlichen Aufgaben notwendig ist:
+a.
+
+20
+21
+
+von den Mitarbeiterinnen und Mitarbeitern des NDB und der kantonalen Organe zur Wahrung der inneren Sicherheit; sie sind über ein Abrufverfahren
+an das System angeschlossen;
+
+Fassung gemäss Ziff. I der V vom 9. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6081).
+Eingefügt durch Ziff. I der V vom 9. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6081).
 
 9
 
@@ -726,20 +682,16 @@ dies zur Erfüllung ihrer gesetzlichen Aufgaben notwendig ist:
 
 Sicherheit der Eidgenossenschaft
 
-a.
-
-von den Mitarbeiterinnen und Mitarbeitern des NDB und der kantonalen
-Organe zur Wahrung der inneren Sicherheit; sie sind über ein Abrufverfahren an das System angeschlossen;
-
 b.
 
 von den Mitarbeiterinnen und Mitarbeitern des Bundessicherheitsdienstes
 (BSD), der Bundeskriminalpolizei (BKP), der Operativen Polizeikooperation, der Einsatzzentrale und der für den Erlass von Verfügungen von Fernhaltemassnahmen nach den Artikeln 67 Absatz 2 und 68 des Bundesgesetzes
-vom 16. Dezember 200510 über die Ausländerinnen und Ausländer zuständigen Stelle von fedpol; sie können mittels Abrufverfahren Kurzabfragen
+vom 16. Dezember 200522 über die Ausländerinnen und Ausländer zuständigen Stelle von fedpol; sie können mittels Abrufverfahren Kurzabfragen
 vornehmen;
 
-c.11 von den Mitarbeiterinnen und Mitarbeitern der für die Personensicherheitsprüfung beim Bund zuständigen Stellen; sie können mittels Abrufverfahren
-Kurzabfragen vornehmen.
+c.23 von den Mitarbeiterinnen und Mitarbeitern der für die Personensicherheitsprüfung beim Bund zuständigen Stellen; sie können mittels Abrufverfahren
+Kurzabfragen vornehmen;
+d.24 von den für das Informatikmodul P4 zuständigen Mitarbeiterinnen und Mitarbeitern; sie können mittels Abrufverfahren Abfragen vornehmen.
 2 Den kantonalen Organen zur Wahrung der inneren Sicherheit werden die klassifi-
 
 zierten Daten aus dem direkten Verkehr mit ausländischen Sicherheitsbehörden
@@ -761,38 +713,44 @@ Dateneingabe und Qualitätskontrolle
 1 In ISIS dürfen nur Informationen bearbeitet werden, die den Zweckbestimmungen
 
 nach Artikel 3 entsprechen.
-2 Die Voranalyse des NDB gibt die Daten in ISIS ein und legt die Meldungskate-
+2 Die Voranalyse des NDB gibt die Informationen in ISIS ein und legt die Mel-
 
-gorie fest.
-3 Zusätzlich können die folgende Personen die nachstehenden Daten eingeben und
+dungskategorie fest. Vor der Erfassung einer neuen Information ist zwingend zu
+beurteilen, ob diese Information die Staatsschutzrelevanz der sie betreffenden Person oder Institution bestätigt oder verneint.25
+3 Zusätzlich können die folgenden Personen die nachstehenden Informationen ein-
 
-die Meldungskategorien festlegen:
+geben und die Meldungskategorien festlegen:26
+a.27 die Mitarbeiterinnen und Mitarbeiter der Fachgruppe P4: Informationen des
+Informatikmoduls P4;
+22
+23
+24
+25
+26
+27
 
 10
-11
-
-10
-
-a.
-
-die Mitarbeiterinnen und Mitarbeiter des Ausländerdienstes des NDB: Daten
-aus der Fotopasskontrolle;
-
-b.
-
-die Mitarbeiterinnen und Mitarbeiter der Auswertung des NDB: Faktenblätter;
-
-c.
-
-die Mitarbeiterinnen und Mitarbeiter des Bereichs Personensicherheitsprüfungen: Daten der Datenbank PSP.
 
 SR 142.20
 Fassung gemäss Anhang 3 Ziff. 2 der V vom 4. März 2011 über die Personensicherheitsprüfungen, in Kraft seit 1. April 2011 (AS 2011 1031).
+Eingefügt durch Ziff. I der V vom 9. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6081).
+Fassung gemäss Ziff. I der V vom 9. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6081).
+Fassung gemäss Ziff. I der V vom 9. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6081).
+Fassung gemäss Ziff. I der V vom 9. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6081).
 
 Informationssysteme des NDB
 
+b.
+
 121.2
 
+die Mitarbeiterinnen und Mitarbeiter der Auswertung des NDB: Faktenblätter;
+
+c.28 die Mitarbeiterinnen und Mitarbeiter des Bereichs Personensicherheitsprüfungen: Informationen der Datenbank PSP.
 4 Informationen
 
 der Datenbank ST werden vorerst provisorisch eingegeben
@@ -812,8 +770,7 @@ namentlich die Quellenangabe, die Bewertung der Information und das Datum der
 nächsten Gesamtbeurteilung, und bestätigt die definitive Erfassung der Daten («k»Code).
 6 Die Direktorin oder der Direktor des NDB oder die Stellvertreterin oder der Stell-
 
-vertreter kann die Qualitätssicherung ISIS mit einer Überprüfung der übrigen
-Datenbanken beauftragen.
+vertreter kann die Qualitätssicherung ISIS mit einer Überprüfung der übrigen Datenbanken beauftragen.
 Art. 30
 
 Aktenablage
@@ -833,7 +790,10 @@ Art. 31
 
 Auskunftsrecht betroffener Personen
 
-Das Auskunftsrecht betroffener Personen richtet sich nach Artikel 18 BWIS.
+1 Das Auskunftsrecht betroffener Personen richtet sich nach Artikel 18 BWIS.
+2 Für das Informatikmodul P4 und die Elektronische Lagedarstellung gelten die
+
+Artikel 8 und 9 des Bundesgesetzes vom 19. Juni 1992 über den Datenschutz.29
 Art. 32
 
 Periodische Gesamtbeurteilung der Daten in der Datenbank ST
@@ -842,6 +802,21 @@ Periodische Gesamtbeurteilung der Daten in der Datenbank ST
 
 ersten Meldung eines Datensatzes und drei Jahre nach der letzten Gesamtbeurteilung
 eine neue Gesamtbeurteilung des betreffenden Datensatzes durch.
+
+28
+29
+
+Fassung gemäss Ziff. I der V vom 9. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6081).
+Eingefügt durch Ziff. I der V vom 9. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6081).
+
+11
+
+121.2
+
+Sicherheit der Eidgenossenschaft
+
 2 Sie beurteilt unter Berücksichtigung der aktuellen Gefahren und Risiken, ob die in
 
 einem Datensatz erfassten Meldungen und Objekte bezüglich des Risikos für die
@@ -858,12 +833,6 @@ b.
 
 die Direktorin oder der Direktor des NDB oder die Stellvertreterin oder der
 Stellvertreter diese Bearbeitung bewilligt hat.
-
-11
-
-121.2
-
-Sicherheit der Eidgenossenschaft
 
 4 Bei der Weiterverwendung noch benötigter Daten ist die Gesamtbeurteilung zu
 
@@ -891,10 +860,7 @@ c.
 
 für Daten über Einreiseverbote: bis 10 Jahre nach deren Ablauf;
 
-d.
-
-für Daten aus Personensicherheitsprüfungsverfahren: 5 Jahre;
-
+d.30 für Daten aus Personensicherheitsprüfungen: 10 Jahre;
 e.
 
 für Daten aus der Korrespondenz mit Amtsstellen: 30 Jahre;
@@ -906,11 +872,30 @@ für Daten aus der Korrespondenz mit Privaten: 10 Jahre;
 g.
 
 für Daten der Datenbanken DO, NEWS, IPIS, Infopress und ISIS-Info:
-45 Jahre.
+45 Jahre;
 
+h.31 für Daten der ELD: 3 Jahre;
+i.32 für Daten des Informatikmoduls P4: 5 Jahre.
 2 Nach Ablauf ihrer Aufbewahrungsdauer sind die Daten und Akten zu vernichten.
 
+30
+31
+32
+
+12
+
+Fassung gemäss Ziff. I der V vom 9. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6081).
+Eingefügt durch Ziff. I der V vom 9. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6081).
+Eingefügt durch Ziff. I der V vom 9. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6081).
+
+Informationssysteme des NDB
+
 Art. 34
+
+121.2
 
 Daten und Akten der kantonalen Organe zur Wahrung der inneren
 Sicherheit
@@ -930,8 +915,6 @@ Finanzierung
 Kantonen.
 2 Die Kantone übernehmen:
 
-12
-
 a.
 
 die Anschaffungs- und Unterhaltskosten ihrer Geräte;
@@ -940,16 +923,12 @@ b.
 
 die Installations- und Betriebskosten für ihr Feinverteilungsnetz.
 
-Informationssysteme des NDB
-
-121.2
-
 5. Abschnitt: Schlussbestimmungen
 Art. 36
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 30. November 200112 über das Staatsschutz-InformationsSystem wird aufgehoben.
+Die Verordnung vom 30. November 200133 über das Staatsschutz-InformationsSystem wird aufgehoben.
 Art. 37
 
 Inkrafttreten und Geltungsdauer
@@ -959,7 +938,7 @@ Inkrafttreten und Geltungsdauer
 
 2014.
 
-12
+33
 
 [AS 2001 3173, 2004 3495 4813 Anhang Ziff. 2, 2006 921, 2008 4943 Ziff. I 2
 5525 Anhang 4 Ziff. II 1 6305 Anhang Ziff. 3]

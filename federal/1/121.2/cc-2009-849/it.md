@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/849"
 title: "Ordinanza del 4 dicembre 2009 sui sistemi d'informazione del Servizio delle attività informative della Confederazione (OSI-SIC)"
 short: "OSI-SIC"
 lang: "it"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/849/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-849-20110401-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/849/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-849-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ informative della Confederazione
 121.2
 
 (OSI-SIC)
-del 4 dicembre 2009 (Stato 1° aprile 2011)
+del 4 dicembre 2009 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 5 capoversi 1 e 4 della legge federale del 3 ottobre 20081
@@ -177,15 +177,16 @@ Strumento informatizzato di analisi e valutazione
 Mediante uno strumento informatizzato di analisi e valutazione, gli utenti dei sistemi
 d’informazione del SIC possono, nel quadro delle rispettive autorizzazioni
 d’accesso, accedere contemporaneamente a tutti i sistemi d’informazione del SIC.
-Art. 7
+Art. 74
 
-SILAN
+SiLAN
 
-1 Il sistema SILAN è un sistema di comunicazione criptato interno al SIC per il
+1 Il SIC gestisce un sistema di comunicazione criptato (SiLAN) per il trattamento di
 
-trattamento di dati classificati SEGRETO.
-2 Il SIC mette a disposizione il sistema SILAN unicamente agli utenti del SIC.
+dati classificati sino al livello di classificazione SEGRETO.
+2 Il sistema SiLAN è esclusivamente a disposizione degli utenti del SIC e del Servi-
 
+zio informazioni dell’esercito in possesso dei relativi diritti di trattamento.
 Art. 8
 
 Intranet SIC
@@ -236,11 +237,13 @@ Comunicazione di dati personali
 
 1 Il SIC può comunicare i dati personali trattati nei suoi sistemi d’informazione alle
 
-autorità e agli uffici di cui all’allegato 3 dell’ordinanza del 4 dicembre 20094 sul
-Servizio delle attività informative della Confederazione (O-SIC), per gli scopi menzionati e alle condizioni stabilite in detto allegato.
+autorità e agli uffici di cui all’allegato 3 dell’ordinanza del 4 dicembre 20095 sul
 
 4
+5
 
+Nuovo testo giusta il n. I dell’O del 9 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6081).
 RS 121.1
 
 3
@@ -249,6 +252,7 @@ RS 121.1
 
 Sicurezza della Confederazione
 
+Servizio delle attività informative della Confederazione (O-SIC), per gli scopi menzionati e alle condizioni stabilite in detto allegato.
 2 Per quanto concerne la comunicazione dei dati all’estero sono applicabili:
 
 a.
@@ -310,20 +314,20 @@ schede informative.
 4 I dati destinati alla distruzione sono trasferiti nel modulo di archiviazione; è fatto
 
 salvo l’articolo 13 capoverso 2.
+
+4
+
+Sistemi d’informazione del SIC
+
 Art. 13
+
+121.2
 
 Archiviazione
 
 1 Il SIC propone all’Archivio federale per l’archiviazione i dati e i documenti non
 
 più necessari o destinati alla distruzione.
-
-4
-
-Sistemi d’informazione del SIC
-
-121.2
-
 2 Il SIC non propone per l’archiviazione dati e documenti classificati derivanti da
 
 relazioni dirette con servizi di sicurezza esteri o provenienti dalla ricerca di informazioni operativa. Esso conserva internamente tali dati e documenti d’intesa con
@@ -340,12 +344,12 @@ Sicurezza dei dati e verbalizzazione automatica
 
 a.
 
-l’articolo 20 dell’ordinanza del 14 giugno 19935 relativa alla legge federale
+l’articolo 20 dell’ordinanza del 14 giugno 19936 relativa alla legge federale
 sulla protezione dei dati;
 
 b.
 
-l’ordinanza del 26 settembre 20036 concernente l’informatica e la telecomunicazione nell’Amministrazione federale;
+l’ordinanza del 26 settembre 20037 concernente l’informatica e la telecomunicazione nell’Amministrazione federale;
 
 c.
 
@@ -380,12 +384,8 @@ DDPS.
 5 Il fornitore di prestazioni informatiche è responsabile della gestione, della manu-
 
 tenzione e della sicurezza.
-6 Nel singolo caso il consulente per la protezione dei dati del SIC può verificare la
-
-conformità del trattamento dei dati nei sistemi d’informazione del SIC alle prescrizioni sulla protezione dei dati.
-
-5
 6
+7
 
 RS 235.11
 RS 172.010.58
@@ -396,6 +396,9 @@ RS 172.010.58
 
 Sicurezza della Confederazione
 
+6 Nel singolo caso il consulente per la protezione dei dati del SIC può verificare la
+
+conformità del trattamento dei dati nei sistemi d’informazione del SIC alle prescrizioni sulla protezione dei dati.
 Art. 16
 
 Requisiti tecnici
@@ -407,14 +410,14 @@ degli utenti.
 
 il trattamento dei dati.
 
-Sezione 3:7 Sistema d’informazione Sicurezza esterna (ISAS)
+Sezione 3:8 Sistema d’informazione Sicurezza esterna (ISAS)
 Art. 17
 
 Esercizio pilota del sistema ISAS
 
 1 Il sistema ISAS è gestito nel quadro di un esercizio pilota di durata limitata ai sensi
 
-dell’articolo 17a della legge federale del 19 giugno 19928 sulla protezione dei dati.
+dell’articolo 17a della legge federale del 19 giugno 1992 sulla protezione dei dati.
 2 Il SIC presenta un rapporto di valutazione al Consiglio federale al più tardi due
 
 anni dopo l’attivazione del sistema ISAS.
@@ -424,148 +427,57 @@ ISAS all’esercizio regolare.
 4 Le disposizioni delle sezioni 1 e 2 (art. 1–16) sono applicabili all’esercizio pilota
 
 del sistema ISAS.
-Art. 18
+Art. 189
 
-Banche dati
+Dati nel sistema ISAS
 
-1 Il sistema ISAS si compone delle banche dati seguenti:
+1 Il sistema ISAS contiene dati concernenti l’estero rilevanti sotto il profilo della
 
-a.
+politica di sicurezza ed è gestito nel sistema SiLAN.
+2 Le
 
-«Dati grezzi» (RD);
+informazioni disponibili in forma elettronica dell’ex Servizio informazioni
+strategico concernenti le tematiche «terrorismo» e «non proliferazione» sono trasferite nel sistema ISAS.
 
-b.
+3 Il DDPS disciplina i singoli campi di dati.
 
-«Estremismo» (EX);
-
-c.
-
-«Terrorismo» (TE);
-
-d.
-
-«Non proliferazione» (NP);
-
-e.
-
-«Attività informative» (ND);
-
-f.
-
-«Questioni militari» (MI);
-
-g.
-
-«Economia e risorse» (WR);
-
-h.
-
-«Politica internazionale e questioni strategiche» (IPS);
-
-i.
-
-«Documentazione» (DO).
-
-2 Le banche dati contengono le seguenti informazioni concernenti l’estero rilevanti
-
-per l’adempimento dei compiti del SIC ai sensi dell’articolo 1 LSIC:
-
-7
-8
-
-6
-
-a.
-
-RD: dati OCR, in forma non strutturata o semistrutturata, che possono essere
-trattati in EX, TE, NP, ND, MI, WR, IPS e DO;
-
-b.
-
-EX: informazioni in forma strutturata, su persone ed eventi, relative al settore dell’estremismo violento;
-
-In vigore sino al 31 dic. 2014.
-RS 235.1
-
-Sistemi d’informazione del SIC
-
-121.2
-
-c.
-
-TE: informazioni in forma strutturata, su persone ed eventi, relative al settore del terrorismo;
-
-d.
-
-NP: informazioni in forma strutturata, su persone ed eventi, relative al settore della non proliferazione; possono comprendere anche informazioni concernenti la Svizzera;
-
-e.
-
-ND: informazioni in forma strutturata, su persone ed eventi, relative al settore dello spionaggio;
-
-f.
-
-MI: informazioni in forma strutturata, su persone, eventi e cose, relative al
-settore delle questioni militari;
-
-g.
-
-WR: informazioni in forma strutturata, su persone ed eventi, relative al settore dell’economia e delle risorse;
-
-h.
-
-IPS: informazioni in forma strutturata, su persone ed eventi, relative al settore della politica internazionale e delle questioni strategiche;
-
-i.
-
-DO: informazioni documentarie, su persone ed eventi, provenienti dalle attività preventive di protezione dello Stato nonché informazioni provenienti da
-fonti pubblicamente accessibili ai sensi dell’articolo 9.
-
-Art. 19
-
-Dati trattati
-
-1 Le banche dati ISAS EX, TE, NP, ND, MI, WR, IPS e DO sono strutturate
-
-secondo le comunicazioni, gli oggetti e le relazioni.
-2 Il DDPS disciplina i singoli campi di dati.
-
+Art. 1910
 Art. 20
 
 Autorizzazioni di consultazione
 
 I collaboratori del SIC competenti per l’esercizio pilota possono consultare il
 sistema ISAS per quanto necessario per l’adempimento dei loro compiti legali.
+
+8
+9
+10
+
+6
+
+In vigore sino al 31 dic. 2014.
+Nuovo testo giusta il n. I dell’O del 9 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6081).
+Abrogato dal n. I dell’O del 9 dic. 2011, con effetto dal 1° gen. 2012 (RU 2011 6081).
+
+Sistemi d’informazione del SIC
+
 Art. 21
+
+121.2
 
 Immissione dei dati e controllo della qualità
 
 1 Nel sistema ISAS possono essere trattate soltanto informazioni corrispondenti agli
 
 scopi di cui all’articolo 3.
-2 Il settore Analisi preventiva del SIC immette i dati nel sistema ISAS.
-3 Nelle banche dati indicate di seguito sono inoltre autorizzate a immettere dati, e a
+2 ...11
+3 I collaboratori del SIC competenti per lo svolgimento dell’esercizio pilota immet-
 
-determinare la categoria delle comunicazioni, le persone seguenti:
-a.
-
-i collaboratori del settore ComCenter del SIC: dati per la banca dati RD;
-
-b.
-
-i collaboratori del settore Valutazione del SIC: dati per le banche dati EX,
-TE, NP, ND, MI, WR, IPS e DO.
-
+tono le informazioni nel sistema ISAS.12
 4 Il direttore del SIC o il suo sostituto può incaricare il settore Controllo della qualità
 
-ISIS di verificare le banche dati del sistema ISAS.
-
-7
-
-121.2
-
-Sicurezza della Confederazione
-
+ISIS di verificare i dati del sistema ISAS.13
 Art. 22
 
 Deposito dei documenti
@@ -584,7 +496,7 @@ Art. 23
 Diritto d’essere informati delle persone interessate
 
 Il diritto d’essere informati è retto dalle disposizioni della legge federale del
-19 giugno 19929 sulla protezione dei dati.
+19 giugno 1992 sulla protezione dei dati.
 Art. 24
 
 Durata di conservazione dei dati
@@ -601,53 +513,64 @@ Sistemi e banche dati
 
 1 Il sistema ISIS si compone dei sottosistemi e delle banche dati seguenti:
 
-9
+a.14 «ISIS00 Generale» con il modulo di archiviazione;
 
-8
+11
+12
+13
+14
 
-a.
+Abrogato dal n. I dell’O del 9 dic. 2011, con effetto dal 1° gen. 2012 (RU 2011 6081).
+Nuovo testo giusta il n. I dell’O del 9 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6081).
+Nuovo testo giusta il n. I dell’O del 9 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6081).
+Nuovo testo giusta il n. I dell’O del 9 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6081).
 
-«ISIS00 Generale» con il deposito dei documenti, la gestione dei mandati,
-l’analisi dei rischi, la statistica e il modulo di archiviazione;
+7
 
-b.
+121.2
 
-«ISIS01 Protezione dello Stato» con le banche dati:
+Sicurezza della Confederazione
+
+b.15 «ISIS01 Protezione dello Stato» con la gestione dei mandati, l’analisi dei
+rischi e le banche dati:
 1. «Protezione dello Stato»,
 2. «Polizia amministrativa»,
 3. «Documentazione»,
 4. «Sistema numerico»;
-
 c.
 
 «ISIS02 Amministrazione» con la banca dati «Amministrazione»;
 
-d.
-
-«ISIS05 News» con le banche dati:
+d.16 «ISIS05 News» con la statistica e le banche dati:
 1. «NEWS»,
-2. «ELIS»,
-3. «IPIS»,
-4. «Infopress»,
-5. «ISIS-Info»;
-
-RS 235.1
-
-Sistemi d’informazione del SIC
-
-121.2
-
+2. «IPIS»,
+3. «Infopress»,
+4. «ISIS-Info»;
 e.
 
 «ISIS06 Controlli di sicurezza relativi alle persone» con la banca dati «Controlli di sicurezza relativi alle persone»;
 
 f.
 
-«ISIS07 Politica di sicurezza» con la banca dati «Politica di sicurezza».
+«ISIS07 Politica di sicurezza» con la banca dati «Politica di sicurezza»;
 
-2 Le banche dati contengono le seguenti informazioni concernenti la Svizzera rile-
+g.17 «Presentazione elettronica della situazione»;
+h.18 «Modulo informatico P4».
+2 Le banche dati qui appresso contengono le seguenti informazioni concernenti la
+Svizzera rilevanti per l’adempimento dei compiti del SIC secondo
+l’articolo 1 LSIC:19
 
-vanti per l’adempimento dei compiti del SIC ai sensi dell’articolo 1 LSIC:
+15
+16
+17
+18
+19
+
+8
+
 a.
 
 «Protezione dello Stato» (ST): informazioni su persone ed eventi, provenienti dalle attività preventive di protezione dello Stato;
@@ -671,16 +594,26 @@ e.
 
 «Amministrazione» (VE): informazioni necessarie per il controllo delle pratiche;
 
+Nuovo testo giusta il n. I dell’O del 9 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6081).
+Nuovo testo giusta il n. I dell’O del 9 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6081).
+Introdotta dal n. I dell’O del 9 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6081).
+Introdotta dal n. I dell’O del 9 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6081).
+Nuovo testo giusta il n. I dell’O del 9 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6081).
+
+Sistemi d’informazione del SIC
+
 f.
+
+121.2
 
 «NEWS»: comunicati stampa provenienti da Internet rilevanti ai fini della
 protezione dello Stato;
 
-g.
-
-«ELIS»: descrizione in forma elettronica della situazione della sicurezza
-interna;
-
+g.20 «Presentazione elettronica della situazione» (PES): informazioni del Centro
+federale di situazione concernenti persone, eventi e cose;
 h.
 
 «IPIS»: comunicati di agenzie di stampa rilevanti ai fini della protezione
@@ -704,8 +637,9 @@ l.
 
 «ISIS07 Politica di sicurezza» (SIPOL): informazioni rilevanti in materia di
 politica di sicurezza concernenti l’esercito, l’economia, le risorse, la politica
-internazionale e questioni strategiche.
+internazionale e questioni strategiche;
 
+m.21 «Modulo informatico P4» (P4): informazioni su persone concernenti passaggi del confine da parte di cittadini stranieri di determinati Paesi.
 Art. 26
 
 Dati trattati
@@ -718,12 +652,6 @@ secondo le materie, nella misura in cui sia sensato per il dispositivo d’acces
 oggetti e alle relazioni.
 3 Il DDPS disciplina i singoli campi di dati.
 
-9
-
-121.2
-
-Sicurezza della Confederazione
-
 Art. 27
 
 Autorizzazioni di consultazione
@@ -734,18 +662,34 @@ ISIS può essere consultato dalle autorità e dai servizi seguenti:
 a.
 b.
 
+20
+21
+22
+
 collaboratori del SIC e degli organi cantonali incaricati di salvaguardare la
 sicurezza interna; essi sono collegati al sistema per mezzo di una procedura
 di richiamo;
 collaboratori del Servizio federale di sicurezza (SFS), della Polizia giudiziaria federale (PGF), della Cooperazione operativa di polizia, della Centrale
 operativa e del servizio di fedpol competente per l’emanazione di decisioni
 in merito a misure di respingimento ai sensi degli articoli 67 capoverso 2 e
-68 della legge federale del 16 dicembre 200510 sugli stranieri; essi possono
+68 della legge federale del 16 dicembre 200522 sugli stranieri; essi possono
 effettuare consultazioni brevi mediante una procedura di richiamo;
 
-c.11 collaboratori dei servizi competenti per i controlli di sicurezza relativi alle
+Nuovo testo giusta il n. I dell’O del 9 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6081).
+Introdotta dal n. I dell’O del 9 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6081).
+RS 142.20
+
+9
+
+121.2
+
+Sicurezza della Confederazione
+
+c.23 collaboratori dei servizi competenti per i controlli di sicurezza relativi alle
 persone presso la Confederazione; essi possono effettuare consultazioni
-brevi mediante una procedura di richiamo.
+brevi mediante una procedura di richiamo;
+d.24 collaboratori competenti per il Modulo informatico P4; essi possono effettuare consultazioni per mezzo di una procedura di richiamo.
 2 Gli organi cantonali incaricati di salvaguardare la sicurezza interna non hanno
 
 accesso ai dati classificati provenienti da relazioni dirette con autorità di sicurezza
@@ -767,42 +711,46 @@ Immissione dei dati e controllo della qualità
 1 Nel sistema ISIS possono essere trattate soltanto informazioni corrispondenti agli
 
 scopi di cui all’articolo 3.
-2 Il settore Analisi preventiva del SIC immette i dati nel sistema ISIS e determina la
+2 Il settore Analisi preventiva del SIC immette le informazioni nel sistema ISIS e
 
-categoria delle comunicazioni.
-3 Sono inoltre autorizzate a immettere i dati indicati di seguito, e a determinare la
+determina la categoria delle comunicazioni. Prima di registrare una nuova informazione è obbligatorio valutare se tale informazione, relativamente alla persona o
+all’istituzione a cui si riferisce, è rilevante ai fini della protezione dello Stato.25
+3 Sono inoltre autorizzate a immettere le informazioni indicate di seguito, e a deter-
 
-categoria delle comunicazioni, le persone seguenti:
-
-10
-11
-
-10
-
-a.
-
-i collaboratori del Servizio degli stranieri del SIC: dati provenienti dal controllo delle fotografie dei passaporti;
-
+minare la categoria delle comunicazioni, le persone seguenti:26
+a.27 i collaboratori del gruppo specialistico P4: informazioni provenienti dal
+Modulo informatico P4;
 b.
 
 i collaboratori del settore Valutazione del SIC: schede informative;
 
-c.
-
-i collaboratori del settore Controlli di sicurezza relativi alle persone: dati
-della banca dati PSP.
-
-RS 142.20
-Nuovo testo giusta il n. 2 dell’all. 3 dell’O del 4 mar. 2011 sui controlli di sicurezza
-relativi alle persone, in vigore dal 1° apr. 2011 (RU 2011 1031).
-
-Sistemi d’informazione del SIC
-
-121.2
-
+c.28 i collaboratori del settore Controlli di sicurezza relativi alle persone: informazioni della banca dati PSP.
 4 Le informazioni della banca dati ST sono in un primo tempo immesse provviso-
 
 riamente (codice «p») e, secondo la provenienza, il modo di trasmissione, il contenuto e le conoscenze già disponibili, valutate come segue:
+23
+24
+25
+26
+27
+28
+
+10
+
+Nuovo testo giusta il n. 2 dell’all. 3 dell’O del 4 mar. 2011 sui controlli di sicurezza
+relativi alle persone, in vigore dal 1° apr. 2011 (RU 2011 1031).
+Introdotta dal n. I dell’O del 9 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6081).
+Nuovo testo giusta il n. I dell’O del 9 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6081).
+Nuovo testo giusta il n. I dell’O del 9 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6081).
+Nuovo testo giusta il n. I dell’O del 9 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6081).
+Nuovo testo giusta il n. I dell’O del 9 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6081).
+
+Sistemi d’informazione del SIC
+
 a.
 
 con il codice «g» per le comunicazioni attendibili;
@@ -810,6 +758,8 @@ con il codice «g» per le comunicazioni attendibili;
 b.
 
 con il codice «u» per le comunicazioni poco attendibili.
+
+121.2
 
 5 Il settore Controllo della qualità ISIS verifica il contenuto delle registrazioni prov-
 
@@ -837,7 +787,13 @@ Art. 31
 
 Diritto d’essere informati delle persone interessate
 
-Il diritto d’essere informati è retto dall’articolo 18 LMSI.
+1 Il diritto d’essere informati è retto dall’articolo 18 LMSI.
+2 Al
+
+Modulo informatico P4 e alla Presentazione elettronica della situazione si
+applicano gli articoli 8 e 9 della legge federale del 19 giugno 1992 sulla protezione
+dei dati.29
+
 Art. 32
 
 Valutazione globale periodica dei dati nella banca dati ST
@@ -855,6 +811,9 @@ per le ulteriori attività di protezione dello Stato.
 
 anni (codice «u») possono continuare a essere trattate come tali fino alla successiva
 valutazione globale soltanto se:
+
+29
+
 a.
 
 sono necessarie per l’adempimento dei compiti legali; e
@@ -863,9 +822,7 @@ b.
 
 il direttore del SIC o il suo sostituto ne ha autorizzato il trattamento.
 
-4 In caso di utilizzazione ulteriore di dati ancora necessari ne va annotata la valuta-
-
-zione globale.
+Introdotto dal n. I dell’O del 9 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6081).
 
 11
 
@@ -873,7 +830,11 @@ zione globale.
 
 Sicurezza della Confederazione
 
+4 In caso di utilizzazione ulteriore di dati ancora necessari ne va annotata la valuta-
+
+zione globale.
 5 Gli oggetti che da più di tre anni sono contrassegnati come dati concernenti terzi
+
 sono cancellati in occasione della valutazione globale.
 6 Il settore Controllo della qualità ISIS cancella i dati che non sono più necessari.
 
@@ -896,9 +857,9 @@ c.
 
 per i dati concernenti divieti d’entrata: fino a 10 anni dopo la loro scadenza;
 
-d.
+d.30
 
-per dati provenienti da procedure di controllo di sicurezza relative alle persone: 5 anni;
+per dati provenienti dai controlli di sicurezza relativi alle persone: 10 anni;
 
 e.
 
@@ -910,8 +871,13 @@ per dati provenienti dalla corrispondenza con privati: 10 anni;
 
 g.
 
-per i dati delle banche dati DO, NEWS, IPIS, Infopress e ISIS-Info: 45 anni.
+per i dati delle banche dati DO, NEWS, IPIS, Infopress e ISIS-Info: 45 anni;
 
+h.31
+
+per dati della PES: 3 anni;
+
+i.32 per dati del Modulo informatico P4: 5 anni.
 2 Scaduta la durata di conservazione, i dati e i documenti sono distrutti.
 
 Art. 34
@@ -934,6 +900,10 @@ Finanziamento
 mento dei Cantoni.
 2 I Cantoni assumono le spese:
 
+30
+31
+32
+
 12
 
 a.
@@ -944,6 +914,11 @@ b.
 
 per l’installazione e la gestione della propria rete di distribuzione capillare.
 
+Nuovo testo giusta il n. I dell’O del 9 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6081).
+Introdotta dal n. I dell’O del 9 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6081).
+Introdotta dal n. I dell’O del 9 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6081).
+
 Sistemi d’informazione del SIC
 
 121.2
@@ -953,7 +928,7 @@ Art. 36
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 30 novembre 200112 sul sistema per il trattamento dei dati relativi
+L’ordinanza del 30 novembre 200133 sul sistema per il trattamento dei dati relativi
 alla protezione dello Stato è abrogata.
 Art. 37
 
@@ -962,7 +937,7 @@ Entrata in vigore e validità
 1 La presente ordinanza entra in vigore il 1° gennaio 2010.
 2 Le disposizioni della sezione 3 (art. 17–24) si applicano sino al 31 dicembre 2014.
 
-12
+33
 
 [RU 2001 3173, 2004 3495 4813 all. n. 2, 2006 921, 2008 4943 I 2 5525 all. 4 n. II 1
 6305 all. n. 3]
