@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "711.61"
 title: "Kantonale Bauverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/79692/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/79701/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16075"
 format: "pdf"
 ---
 
 711.61
 Kantonale Bauverordnung*
-Vom 3. Juli 1978 (Stand 1. Januar 2008)
+Vom 3. Juli 1978 (Stand 1. Januar 2012)
 
 Der Kantonsrat von Solothurn
 gestützt auf § 131 des Planungs- und Baugesetzes vom 3. Juli 1978 1) nach
@@ -287,7 +287,8 @@ Ist die Baubewilligung rechtskräftig, so ist dem Bauherrn ein von der Baubehör
 Die Baubehörde kann die Bewilligung unter Auflagen oder Bedingungen
 erteilen. Diese können auf ihre Anmeldung hin im Grundbuch angemerkt
 werden. Die Behörde hat die Anmerkung im Grundbuch löschen zu lassen,
-wenn die Baubewilligung nach § 10 dahingefallen ist.
+wenn die Baubewilligung nach § 10 dahingefallen ist. Im Übrigen gilt für
+die Anmerkung § 299 EG ZGB.*
 6
 Die Baubehörde kann die Bewilligung von der Sicherstellung der geschuldeten Erschliessungsbeiträge und -gebühren abhängig machen.
 
@@ -555,7 +556,8 @@ störendem Betrieb im Einvernehmen mit der Solothurnischen Gebäudeversicherung 
 Grenz- und Gebäudeabstandsvorschriften gestatten und diese an Auflagen
 und Bedingungen knüpfen. Die Auflagen und Bedingungen können auf
 Anmeldung der Baubehörden hin im Grundbuch angemerkt werden. Ausnahmen gegenüber einer Liegenschaft eines Nachbars sind nur zulässig,
-wenn dieser ein Näherbaurecht gewährt, das als Dienstbarkeit im Grundbuch eingetragen wird. Gegenüber einer andern Zone ist der Grenzabstand nach § 24 Absatz 2 einzuhalten.
+wenn dieser ein Näherbaurecht gewährt, das als Dienstbarkeit im Grundbuch eingetragen wird. Gegenüber einer anderen Zone ist der Grenzabstand nach § 24 Absatz 2 einzuhalten. Im Übrigen gilt für die Anmerkung
+§ 299 EG ZGB.*
 § 31
 Doppel- und Reihenhäuser
 1
@@ -588,7 +590,6 @@ Fläche des Baugrundstückes im Sinne von Anhang III, 1.
 2
 Als Grünfläche gelten auch humusierte und begrünte Flächen über Einstellhallen, Sockelgeschossen und ähnlichen Bauten sowie nicht verdichtete
 Wege, Mergel- und Spielplätze, sofern diese Flächen den Zweck der Grünflächen erfüllen und entsprechend wirken.
-
 11
 
 711.61
@@ -693,7 +694,7 @@ a)
 sich entweder an einem Gemeinschaftsunternehmen zur Schaffung
 von Parkraum zu beteiligen;
 b)
-oder nach § 43 der Grundeigentümerbeitragsverordnung2) eine Ersatzabgabe zu entrichten, welche von der Gemeinde für öffentliche
+oder nach § 43 der Grundeigentümerbeitragsverordnung 2) eine Ersatzabgabe zu entrichten, welche von der Gemeinde für öffentliche
 Abstellflächen und für Ausgaben des öffentlichen Verkehrs zu verwenden ist.
 3
 
@@ -722,7 +723,8 @@ Sofern durch Nutzungspläne (Baulinien) nichts anderes bestimmt ist, müssen Bau
 gelten auch für unterirdische Bauten, Umbauten und den Wiederaufbau
 abgebrochener oder zerstörter Gebäude.*
 2
-Als Strassengrenze gilt die äusserste Linie des öffentlichen Grundes gemäss Nutzungsplan, soweit der öffentliche Grund zum Bau von Strassen, Trottoirs, Radfahrerstreifen und andern Verkehrsanlagen benötigt wird.
+Als Strassengrenze gilt die äusserste Linie des öffentlichen Grundes gemäss Nutzungsplan, soweit der öffentliche Grund zum Bau von Strassen,
+Trottoirs, Radfahrerstreifen und andern Verkehrsanlagen benötigt wird.
 § 47
 Ausnahmebewilligung für provisorische Bauten
 1
@@ -747,10 +749,7 @@ An bestehenden oder im Nutzungsplan enthaltenen Strassen dürfen vorspringende B
 § 49* Einfriedigungen und Stützmauern
 1
 Einfriedigungen dürfen nicht vor die künftige Grenze einer projektierten
-oder im Nutzungsplan vorgesehenen Strasse gestellt werden. An Kantonsstrassen dürfen sie die Höhe von 1,50m nicht übersteigen, wenn sie weniger
-als 3m von dieser Grenze entfernt stehen. Ausnahmen sind insbesondere
-zum Zwecke des Lärmschutzes zu gestatten, wenn dies mit dem Orts- und
-Strassenbild vereinbar ist.
+oder im Nutzungsplan vorgesehenen Strasse gestellt werden. An Kantonsstrassen dürfen sie die Höhe von 1,50m nicht übersteigen, wenn sie weniger als 3m von dieser Grenze entfernt stehen. Ausnahmen sind insbesondere zum Zwecke des Lärmschutzes zu gestatten, wenn dies mit dem Ortsund Strassenbild vereinbar ist.
 2
 An Kantonsstrassen ist zwischen dem Rand der Fahrbahn und der Einfriedigung ein Abstand von mindestens 0,50m (Bankett) einzuhalten. Der Eigentümer kann die Übernahme des Landstreifens verlangen, welcher
 durch das Zurückversetzen der Einfriedigung entsteht. Die Gemeinden
@@ -773,7 +772,7 @@ Sichtzonen festlegen, um bei Strasseneinmündungen, Kurven und Ausfahrten freie 
 In den Sichtzonen darf die freie Sicht in der Höhe zwischen 0.50m und 3m
 nicht beeinträchtigt sein.
 3
-Die Vorschriften der Verordnung über den Strassenverkehr1) bleiben vorbehalten.
+Die Vorschriften der Verordnung über den Strassenverkehr 1) bleiben vorbehalten.
 § 51
 Strassenbankett
 1
@@ -801,7 +800,7 @@ Bau-Departement zuständig.
 4
 Die Ausnahmebewilligungen können mit Auflagen und Bedingungen,
 insbesondere gegen Revers mit oder ohne Mehrwertsverzicht, erteilt werden, die auf Anmeldung der Behörde im Grundbuch angemerkt werden
-können.
+können. Im Übrigen gilt für die Anmerkung § 299 EG ZGB.*
 2
 
 3.8. Zufahrt und Ausfahrt
@@ -872,7 +871,7 @@ und Bewohner sowie Nachbarschaft nicht durch übermässigen Lärm gestört werde
 Die Baubehörde kann bei Umbauten, durch die eine verbesserte Energienutzung erreicht wird, insbesondere für Isolationen, Ausnahmen von den
 Vorschriften dieser Verordnung gestatten, wenn keine erheblichen öffentlichen oder nachbarlichen Interessen beeinträchtigt werden und die Verbesserung anders nicht zweckmässig erreicht werden kann.
 2
-Die Ausnahmebewilligung kann mit Auflagen oder Bedingungen verbunden werden, weIche auf Anmeldung der Baubehörde im Grundbuch angemerkt werden können.
+Die Ausnahmebewilligung kann mit Auflagen oder Bedingungen verbunden werden, weIche auf Anmeldung der Baubehörde im Grundbuch angemerkt werden können. Im Übrigen gilt für die Anmerkung § 299 EG ZGB.*
 
 3.11. Gesundheitsschutz; Hygiene
 § 57
@@ -922,7 +921,7 @@ Bestehende Bauten und Anlagen
 Die Baubehörde kann Bauten und bauliche Anlagen, die eine Gefahr für
 die Gesundheit von Personen oder Tieren bilden, abändern oder entfernen
 lassen, sofern die Gefahr nicht auf andere Weise beseitigt werden kann.
-Anwendbar ist das Gesetz über den Rechtsschutz in Verwaltungssachen3).
+Anwendbar ist das Gesetz über den Rechtsschutz in Verwaltungssachen 3).
 
 3.12. Schutz der Nachbarschaft
 § 61* Verbot übermässiger Einwirkungen
@@ -945,7 +944,7 @@ BGS 124.11.
 Terrainauffüllungen und Abgrabungen
 1
 Bei Terrainauffüllungen oder Abgrabungen ist gegenüber der benachbarten Liegenschaft eine Böschung zu errichten. Beim Böschungswinkel darf
-das Verhältnis von Höhe zur Grundlinie nicht grösser als 2:3 sein (Zeichnung Anhang VI). Ausnahmen sind mit schriftlicher Zustimmung des Nachbars zulässig.
+das Verhältnis von Höhe zur Grundlinie nicht grösser als 2:3 sein (Zeich nung Anhang VI). Ausnahmen sind mit schriftlicher Zustimmung des Nachbars zulässig.
 2
 An der Grenze darf eine Stützmauer von maximal 0.50m Höhe errichtet
 werden. Zurückgesetzte Mauern dürfen bergseitig die von der Grenze in
@@ -1051,7 +1050,7 @@ zu publizieren.
 3
 Ausnahmen können mit Bedingungen und Auflagen verbunden werden,
 die als öffentlich-rechtliche Eigentumsbeschränkung auf Anmeldung der
-Baubehörde im Grundbuch angemerkt werden können (§ 138 PBG).
+Baubehörde im Grundbuch angemerkt werden können (§ 138 PBG). Im Übrigen gilt für die Anmerkung § 299 EG ZGB.*
 
 6. Straf-, Übergangs- und Schlussbestimmungen
 § 68
@@ -1081,7 +1080,8 @@ Hängige Fälle
 Ist bei Inkrafttreten dieser Verordnung eine Baubewilligung rechtskräftig,
 so gilt sie weiterhin, auch wenn die bewilligte Baute oder Anlage den Vorschriften dieser Verordnung nicht entspricht.
 2
-Ist bei Inkrafttreten dieser Verordnung über ein Baugesuch nicht rechtskräftig entschieden, so sind die Vorschriften dieser Verordnung anwendbar.
+Ist bei Inkrafttreten dieser Verordnung über ein Baugesuch nicht
+rechtskräftig entschieden, so sind die Vorschriften dieser Verordnung anwendbar.
 3
 Der Regierungsrat ist ermächtigt, für die in den Absätzen 1 und 2 nicht
 geregelten Fälle eine übergangsrechtliche Ordnung zu treffen.
@@ -1096,7 +1096,7 @@ bedürfen zu ihrer Gültigkeit der Genehmigung durch den Bundesrat.
 § 73
 Inkrafttreten
 1
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens dieser Verordnung. Mit diesem Zeitpunkt gelten abweichende Vorschriften, insbesondere das Normalbaureglement vom 28. Oktober 19591), als aufgehoben.
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens dieser Verordnung. Mit diesem Zeitpunkt gelten abweichende Vorschriften, insbesondere das Normalbaureglement vom 28. Oktober 1959 1), als aufgehoben.
 Inkrafttreten am 1. Juli 1979.
 Vom Schweizerischen Bundesrat am 28. Mai 1979 genehmigt.
 
@@ -1107,7 +1107,7 @@ Vom Schweizerischen Bundesrat am 28. Mai 1979 genehmigt.
 GS 81, 199.
 
 711.61
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 01.07.1981
 12.09.1990
@@ -1336,6 +1336,11 @@ Beschluss
 26.06.2007
 26.06.2007
 26.06.2007
+24.08.2011
+24.08.2011
+24.08.2011
+24.08.2011
+24.08.2011
 
 24
 
@@ -1353,6 +1358,11 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
 
 Element
 § 49 Abs. 3
@@ -1368,6 +1378,11 @@ Element
 § 42
 § 46 Abs. 1
 § 58
+§ 9 Abs. 5
+§ 30 Abs. 1
+§ 52 Abs. 4
+§ 56bis Abs. 2
+§ 67 Abs. 3
 
 Änderung
 geändert
@@ -1383,12 +1398,21 @@ aufgehoben
 totalrevidiert
 geändert
 totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
--
+GS 2011, 20
+GS 2011, 20
+GS 2011, 20
+GS 2011, 20
+GS 2011, 20
 
 711.61
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 Erlasstitel
 § 1 Abs. 2
@@ -1401,6 +1425,7 @@ Erlasstitel
 § 5 Abs. 1, m)
 § 5 Abs. 3
 § 9 Abs. 2
+§ 9 Abs. 5
 § 10 Abs. 1
 § 15
 § 16
@@ -1419,6 +1444,7 @@ Erlasstitel
 § 27
 § 28
 § 29
+§ 30 Abs. 1
 § 33
 § 34
 § 35
@@ -1437,9 +1463,7 @@ Erlasstitel
 § 49
 § 49 Abs. 3
 § 52
-§ 53
-§ 53 Abs. 5
-§ 53bis
+§ 52 Abs. 4
 
 Beschluss
 26.02.1992
@@ -1453,6 +1477,7 @@ Beschluss
 26.02.1992
 12.09.1990
 12.09.1990
+24.08.2011
 12.09.1990
 25.06.1996
 12.09.1990
@@ -1471,6 +1496,7 @@ Beschluss
 12.09.1990
 12.09.1990
 12.09.1990
+24.08.2011
 12.09.1990
 12.09.1990
 12.09.1990
@@ -1489,9 +1515,7 @@ Beschluss
 12.09.1990
 25.06.1996
 25.06.1996
-12.09.1990
-25.06.1996
-25.06.1996
+24.08.2011
 
 Inkrafttreten
 01.09.1992
@@ -1505,6 +1529,7 @@ Inkrafttreten
 01.09.1992
 01.01.1991
 01.01.1991
+01.01.2012
 01.01.1991
 01.01.1997
 01.01.1991
@@ -1523,6 +1548,7 @@ Inkrafttreten
 01.01.1991
 01.01.1991
 01.01.1991
+01.01.2012
 01.01.1991
 01.01.1991
 01.01.1991
@@ -1541,9 +1567,7 @@ Inkrafttreten
 01.01.1991
 01.01.1997
 01.01.1997
-01.01.1991
-01.01.1997
-01.01.1997
+01.01.2012
 
 Änderung
 geändert
@@ -1558,6 +1582,7 @@ eingefügt
 aufgehoben
 geändert
 geändert
+geändert
 aufgehoben
 totalrevidiert
 totalrevidiert
@@ -1575,6 +1600,7 @@ totalrevidiert
 totalrevidiert
 totalrevidiert
 totalrevidiert
+geändert
 totalrevidiert
 totalrevidiert
 totalrevidiert
@@ -1593,19 +1619,23 @@ totalrevidiert
 totalrevidiert
 geändert
 totalrevidiert
-totalrevidiert
-aufgehoben
-eingefügt
+geändert
 
 GS Fundstelle
--
+GS 2011, 20
+GS 2011, 20
+GS 2011, 20
 
 25
 
 711.61
 Element
+§ 53
+§ 53 Abs. 5
+§ 53bis
 § 56
 § 56bis
+§ 56bis Abs. 2
 § 58
 § 61
 § 63
@@ -1616,13 +1646,18 @@ Element
 § 64bis
 § 66bis
 § 67
+§ 67 Abs. 3
 § 70
 
 26
 
 Beschluss
 12.09.1990
+25.06.1996
+25.06.1996
+12.09.1990
 01.07.1981
+24.08.2011
 26.06.2007
 12.09.1990
 26.02.1992
@@ -1633,11 +1668,16 @@ Beschluss
 25.06.1996
 27.09.1992
 25.06.1996
+24.08.2011
 12.09.1990
 
 Inkrafttreten
 01.01.1991
+01.01.1997
+01.01.1997
+01.01.1991
 09.07.1981
+01.01.2012
 01.01.2008
 01.01.1991
 01.09.1992
@@ -1648,11 +1688,16 @@ Inkrafttreten
 01.01.1997
 01.01.1993
 01.01.1997
+01.01.2012
 01.01.1991
 
 Änderung
 totalrevidiert
+aufgehoben
 eingefügt
+totalrevidiert
+eingefügt
+geändert
 totalrevidiert
 totalrevidiert
 totalrevidiert
@@ -1663,56 +1708,49 @@ geändert
 eingefügt
 aufgehoben
 totalrevidiert
+geändert
 totalrevidiert
 
 GS Fundstelle
+GS 2011, 20
+GS 2011, 20
 -
 
-Anhang I
-
 711.61
-
+Anhang I
 Geschosszahl und Gebäudehöhe
 Abb. 1: Anrechenbarkeit des Kellergeschosses (§ 17)
+Am Hang
 
 Abb. 2:
+In der Ebene
 
 Abb. 3: Anrechenbarkeit des Dachgeschosses (§ 17bis Abs. 1)
 Die Kniewandhöhe im Dachgeschoss
-beträgt maximal 0,80 m; der Dach­
-ausbau wird somit nicht an die Ge­
-schosszahl angerechnet.
+beträgt maximal 0,80 m; der Dachausbau wird somit nicht an die Geschosszahl angerechnet.
 
 1
 
 711.61
-
 Abb. 4: Anrechenbarkeit des Attikageschosses (§ 17bis Abs. 3)
-
-Das Attikageschoss ist auf einer Seite
-um mindestens 4,00 m (A) respektive
-auf 2 Seiten um mindestens 2,00 m
-(B) von der Fassade zurückgesetzt
-Trifft dies bei jeder Wohneinheit zu,
-wird das Attikageschoss nicht an die
-Geschosszahl angerechnet.
+Das Attikageschoss ist auf einer
+Seite um mindestens 4,00 m (A)
+respektive auf 2 Seiten um mindestens 2,00 m (B) von der Fassade zurückgesetzt Trifft dies bei
+jeder Wohneinheit zu, wird das
+Attikageschoss nicht an die Geschosszahl angerechnet.
 
 Abb. 5: Messen der Gebäudehöhe (§ 18 Abs. 2)
 
 2
 
-Abb. 6: Messen der Gebäudehöhe (§ 18 Abs. 2)
-
 711.61
+Abb. 6: Messen der Gebäudehöhe (§ 18 Abs. 2)
 
 Abb. 7. Messen der Gebäudehöhe bei Gebäuden mit Attika (§ 18 Abs. 3)
 Diese Gebäudehöhe
 ist auf allen Seiten
-des Gebäudes mass­
-gebend und darf
-auch durch die Brüs­
-tung nicht über­
-schritten werden.
+des Gebäudes massgebend und darf
+auch durch die Brüstung nicht überschritten werden.
 
 Abb. 8: Messen der Gebäudehöhe bei einer Dachneigung von über 45 Grad
 (§ 18 Abs. 4)
@@ -1720,40 +1758,27 @@ Abb. 8: Messen der Gebäudehöhe bei einer Dachneigung von über 45 Grad
 3
 
 711.61
-
-Abb. 9. Messen der Gebäudelänge (GL) ( § 21)
+Abb. 9. Messen der Gebäudelänge (GL) (§ 21)
 
 4
 
 711.61
-
 Anhang II
 Grenz- und Gebäudeabstände
-
-Grenzabstand: Gegenüber der Nachbar- oder Zonengrenze sind in Abhän­
-gigkeit von Geschosszahl und Gebäudelänge die Grenzabstände gemäss
-nachstehender Tabelle einzuhalten (für Industrie- und Gewerbebauten vgl.
-§ 24 KBV).
-
-G = Geschosszahl
-ge
-
-GA = Grenzabstand
-
-MGL = massgebende Gebäudelän­
+Grenzabstand: Gegenüber der Nachbar- oder Zonengrenze sind in Abhängigkeit von Geschosszahl und Gebäudelänge die Grenzabstände gemäss
+nachstehender Tabelle einzuhalten (für Industrie- und Gewerbebauten
+vgl. § 24 KBV).
 
 1
 
-711.611.2
-
+711.61
 Erläuterungen
 Grenzabstand :
-Der Grenzabstand ist für jede Fassade separat zu ermitteln. Die Grenzab­
-standslinien dürfen an keiner Stelle über die Parzellengrenzen hinausragen.
+Der Grenzabstand ist für jede Fassade separat zu ermitteln. Die Grenzabstandslinien dürfen an keiner Stelle über die Parzellengrenzen hinausragen.
 Gebäudeabstand :
-Der Gebäudeabstand entspricht der Summe der Grenzabstände. Die Grenz­
-abstandslinien dürfen an keiner Stelle jene eines Nachbargebäudes überde­
-cken.
+Der Gebäudeabstand entspricht der Summe der Grenzabstände. Die
+Grenzabstandslinien dürfen an keiner Stelle jene eines Nachbargebäudes
+überdecken.
 
 Abb. 1: einfache Baukörper
 
@@ -1769,6 +1794,7 @@ massgebende Geschosszahl 3 G
 massgebende Gebäudelänge 36 m
 GA 2 gemäss Tabelle = 8,60 m
 
+711.61
 Abb. 2: lagemässig gestaffelte Baukörper
 
 Grenzabstand GA 1
@@ -1776,37 +1802,26 @@ massgebende Geschosszahl 3 G
 massgebende Gebäudelänge 12 m*
 GA 1 gemäss Tabelle = 4,20 m
 
-711.61
-
 Grenzabstand GA 2
 massgebende Geschosszahl 3 G
 massgebende Gebäudelänge 36 m
 GA 2 gemäss Tabelle = 8,60 m
 
 * Beträgt das Mass der Staffelung (a) gleich viel oder mehr als die vordere
-Fassadenlänge (b), ist für den Grenzabstand dieses Fassadenteils nur die Ge­
-bäudelänge b massgebend.
+Fassadenlänge (b), ist für den Grenzabstand dieses Fassadenteils nur die
+Gebäudelänge b massgebend.
 
 3
 
-711.611.2
-
+711.61
 Abb. 3: höhenmässig gestaffelte Baukörper
-Bei höhenmässig gestaffelten Ge­
-bäuden ist für jede Geschosszahl mit
-der dafür massgebenden Gebäude­
-länge der Grenzabstand separat zu
+Bei höhenmässig gestaffelten Gebäuden ist für jede Geschosszahl mit
+der dafür massgebenden Gebäudelänge der Grenzabstand separat zu
 bestimmen. Im vorliegenden Beispiel
 also für.
-5 Geschosse auf
-4 Geschosse auf
-3 Geschosse auf
-
-12 m Länge
-24 m Länge
-36 m
-Länge
-
+5 Geschosse auf 12 m Länge
+4 Geschosse auf 24 m Länge
+3 Geschosse auf 36 m Länge
 Einzuhalten ist der jeweils sich ergebende grösste Abstand
 
 Grenzabstand GA 1
@@ -1827,7 +1842,7 @@ GA 3 gemäss Tabelle 8,10 m*
 Grenzabstand GA 4
 massgebende Geschosszahl 5 G
 massgebende Gebäudelänge 12 m
-GA.4 gemäss Tabelle 7,20 m*
+GA 4 gemäss Tabelle 7,20 m*
 
 Grenzabstand GA 5
 massgebende Geschosszahl 5 G
@@ -1873,21 +1888,17 @@ GA 4 gemäss Tabelle 7,20 m*
 
 5
 
-Anhang III
-
 711.61
-
+Anhang III
 Ausnützungsziffer
 1. Anrechenbare Landfläche (§ 34 Abs. 1)
-Bei der Berechnung der Ausnützungsziffer wird als anrechenbare Landflä­
-che
+Bei der Berechnung der Ausnützungsziffer wird als anrechenbare Landfläche
 1. eingerechnet:
 Grundstückfläche in der Bauzone mit Ausnahme der Flächen unter 2.,
 insbesondere :
 •
-Grundstückteil im Baulinienabstand sowie innerhalb des gesetzli­
-chen Abstandes entlang öffentlichen Strassen, Plätzen und öffent­
-lichen Wasserläufen
+
+Grundstückteil im Baulinienabstand sowie innerhalb des gesetzlichen Abstandes entlang öffentlichen Strassen, Plätzen und öffentlichen Wasserläufen
 •
 Grundstückteil im Waldabstand
 •
@@ -1895,27 +1906,25 @@ private Zugangswege, Plätze und Zufahrten ohne öffentlichen
 Charakter
 2. nicht eingerechnet:
 •
+•
+•
+•
+•
+
 private, der Erschliessung dienende Fahrbahnen, Zufahrts- und
 Trottoirflächen, welche auch der Öffentlichkeit offen stehen
-•
 projektierte Verkehrsanlagen, sofern sie in einem Nutzungsplan
 enthalten sind oder das Verfahren für die Aufnahme in den Plan
 eingeleitet ist
-•
 Grundstückflächen, die in einer Zone für öffentliche Bauten und
 Anlagen liegen
-•
 Wald
-•
-öffentliche Gewässer, die im Grundbuchplan als solche ausgeschie­
-den sind.
+öffentliche Gewässer, die im Grundbuchplan als solche ausgeschieden sind.
 
 2. Anrechenbare Bruttogeschossfläche (§ 34 Abs. 3)
-1. Bei der Berechnung der Ausnützungsziffer werden als Bruttogeschoss­
-fläche folgende Flächen inklusive Wandquerschnitte voll angerechnet:
+1. Bei der Berechnung der Ausnützungsziffer werden als Bruttogeschossfläche folgende Flächen inklusive Wandquerschnitte voll angerechnet:
 alle Flächen von Geschossen, welche an die Geschosszahl angerechnet
-werden, abzüglich Wintergärten, offene Erdgeschosshallen, überdeckte
-offene Dachterrassen sowie offene ein- und vorspringende Balkone.
+werden, abzüglich Wintergärten, offene Erdgeschosshallen, überdeckte offene Dachterrassen sowie offene ein- und vorspringende Balkone.
 2. Aufgrund detaillierter Abklärungen können bei Mehrfamilienhäusern
 und Wohnsiedlungen folgende Flächen abgezogen werden:
 Allgemein zugängliche oder öffentliche Räume, wie:
@@ -1925,13 +1934,11 @@ Gemeinschafts-Bastelräume
 Spiel- und Freizeiträume
 •
 Kindergartenräume.
-
 1
 
 711.61
-
 3. Transport von Überbauungs und Ausnützungsziffer
-( § 38)
+(§ 38)
 
 Grundstück
 Nr. 1
@@ -1990,7 +1997,6 @@ Nr. 2
 AZ = 0,22
 
 711.61
-
 Anhang IV (Stand 1. Januar 2008)
 Richtwerte für Abstellplätze für
 Motorfahrzeuge (§ 42)
@@ -2034,10 +2040,10 @@ Buchhandlung
 Haushaltsgeschäft, Eisenwaren
 Uhren, Schmuck
 Möbel
+Fachmärkte
 
 Bezugseinheit
-(Bruttogeschoss­
-fläche BGF)
+(Bruttogeschossfläche BGF)
 Pro 100 m2 BGF
 oder pro Wohnung
 Pro 100 m2 BGF
@@ -2083,10 +2089,9 @@ Pro 100 m2 VF
 1
 
 711.61
+
 Art der Nutzung
 
-Einfamilien- und Mehrfamilienhäuser
-Fachmärkte
 Gastbetriebe
 Hotel
 Jugendherberge
@@ -2102,7 +2107,6 @@ Diskothek
 
 Kirche, Moschee, Synagoge
 Friedhof
-
 Schulen, Spitäler, Kirchen, Sportanlagen,
 Stadien Einkaufszentren, Supermärkte,
 Bahnhofstationen u.a.
@@ -2110,34 +2114,17 @@ Bahnhofstationen u.a.
 2
 
 Bezugseinheit
-(Bruttogeschoss­
-fläche BGF)
-Pro 100 m2 BGF
-oder pro Wohnung
-
+(Bruttogeschossfläche BGF)
 Pro Bett
 Pro Bett
 Pro Sitzplatz
 Pro Bett
 Pro Bett
-Pro Sitzplatz
-Pro Sitzplatz
-Pro 100 m2 Fläche
-Pro 100 m2 Fläche
-Pro Sitzplatz bzw.
-pro 100 m2 Tanzflä­
-che
-Pro Besucherpark­
-platz
-Pro 100 m2 Fläche
 
 Parkfelder
 Angebot
 Personal Besucher,
 Kunden
-1,0
-0,1
-
 0,5
 0,1
 0,2
@@ -2146,89 +2133,81 @@ Kunden
 
 0,5
 0,3
-0,2
-0,2
-1,0
-1,0
-0,3
-0,1
-0,1
 
+Pro Sitzplatz
+0,2
+Pro Sitzplatz
+0,2
+Pro 100 m2 Fläche
+1,0
+Pro 100 m2 Fläche
+1,0
+Pro Sitzplatz bzw.
+pro 100 m2 Tanzflä0,3
+che
+Pro Besucherpark0,1
+platz
+Pro 100 m2 Fläche
+0,1
 Siehe SN 640281 «Parkieren, Angebot an
 Parkfeldern für Personenwagen» erhältlich
 beim Schweizerischen Verband der Strassenund Verkehrsfachleute VSS, Seefeldstrasse 9,
 8008 Zürich. In der Norm sind weitere Details
 geregelt.
 
-Anhang 5
-
 711.61
-
+Anhang V
 Abstände von öffentlichen
 Verkehrsanlagen, Zufahrt und Ausfahrt
-Abb. 1: Terrainauffüllungen und Abgrabungen entlang öffentlichen Stras­
-sen (§ 49 Abs. 3)
+Abb. 1: Terrainauffüllungen und Abgrabungen entlang öffentlichen Strassen (§ 49 Abs. 3)
 
 Abb. 2: Ausfahrten von Garagen und Vorplätzen auf öffentliche Strassen
 und Plätze (§ 53 Abs. 4)
 
 1
 
-Anhang VI
-
 711.61
-
+Anhang VI
 Terrainauffüllungen und Abgrabungen
 entlang benachbarter Liegenschaften
 (§ 62)
 
 1
 
-Anhang VII
-
 711.61
-
+Anhang VII
 Dachaufbauten und -einschnitte (§ 64)
 
 1
 
-Anhang VIII
-
 711.61
-
+Anhang VIII
 Hinweise auf andere Gesetze und
 Verordnungen des öffentlichen Rechts
 und des Privatrechts
 
 § 3 Abs. 2/22 Abs. 6 (unterirdische Bauten)
 Art. 685 ZGB
-Bei Grabungen und Bauten darf der Eigentümer die nachbarlichen Grund­
-stücke nicht dadurch schädigen, dass er ihr Erdreich in Bewegung bringt
+Bei Grabungen und Bauten darf der Eigentümer die nachbarlichen Grundstücke nicht dadurch schädigen, dass er ihr Erdreich in Bewegung bringt
 oder gefährdet oder vorhandene Vorrichtungen beeinträchtigt.
-Auf Bauten, die den Vorschriften des Nachbarrechtes zuwiderlaufen, finden
-die Bestimmungen betreffend überragende Bauten Anwendung.
+Auf Bauten, die den Vorschriften des Nachbarrechtes zuwiderlaufen, finden die Bestimmungen betreffend überragende Bauten Anwendung.
 § 253 EG ZGB
-Anlagen, die auf die Umgebung einen schädigenden Einfluss ausüben, dür­
-fen vorbehältlich der Bestimmungen der Baugesetzgebung nur in einem
-Abstand von wenigstens 2 m von der Grenze errichtet werden. Der Eigentü­
-mer hat überdies auf seinem Grundstück die notwendigen Vorkehren zur
-Vermeidung von Schaden zu treffen.
-§ 3 Abs.2 (Einfriedigungen)
+Anlagen, die auf die Umgebung einen schädigenden Einfluss ausüben,
+dürfen vorbehältlich der Bestimmungen der Baugesetzgebung nur in einem Abstand von wenigstens 2 m von der Grenze errichtet werden. Der
+Eigentümer hat überdies auf seinem Grundstück die notwendigen Vorkehren zur Vermeidung von Schaden zu treffen.
+§ 3 Abs. 2 (Einfriedigungen)
 § 262 EG ZGB
 Wenn der Eigentümer sein Grundstück als Weide benützt, so hat er zum
-Schutze der Nachbargrundstücke die erforderlichen Einfriedigungen zu er­
-stellen und zu unterhalten.
-Den Strassen, Wegen und Fusswegen entlang darf ein Grundstück mit Sta­
-cheldraht oder andern Einrichtungen nur eingefriedet werden, wenn die
+Schutze der Nachbargrundstücke die erforderlichen Einfriedigungen zu
+erstellen und zu unterhalten.
+Den Strassen, Wegen und Fusswegen entlang darf ein Grundstück mit Stacheldraht oder andern Einrichtungen nur eingefriedet werden, wenn die
 Einzäunung auf der Strassenseite so abgeschirmt wird, dass Menschen und
 Tiere sich nicht verletzen können. Diese Bestimmung ist auf Berggebiete
 nicht anwendbar.
 Mangels gegenteiliger Vereinbarung dürfen neue Einfriedigungen, die auf
 der Grundstückgrenze oder in einem Abstand von weniger als 3 m von der
-Grenze entfernt stehen, eine Höhe von höchstens 2 m erreichen. Der Regie­
-rungsrat kann im Interesse der Verkehrssicherheit über den Abstand von
-Bäumen und Sträuchern sowie über die zulässige Höhe von Einfriedigungen
-längs öffentlichen Strassen besondere Vorschriften aufstellen.
+Grenze entfernt stehen, eine Höhe von höchstens 2 m erreichen. Der Regierungsrat kann im Interesse der Verkehrssicherheit über den Abstand
+von Bäumen und Sträuchern sowie über die zulässige Höhe von Einfriedigungen längs öffentlichen Strassen besondere Vorschriften aufstellen.
 Die besonderen strassenpolizeilichen Vorschriften bleiben vorbehalten.
 (Für Einfriedigungen und Stützmauern längs öffentlichen Strassen vgl. § 49
 der kantonalen Bauverordnung.)
@@ -2236,118 +2215,95 @@ der kantonalen Bauverordnung.)
 1
 
 711.61
-
 § 3 Abs. 2 (Skiliftanlagen und Luftseilbahnen)
 Konkordat über die nicht eidgenössisch konzessionierten Luftseilbahnen
 und Skilifte vom 15. Oktober 19511)
 § 61 (Verbot übermässiger Einwirkungen)
 Art. 684 ZGB
-Jedermann ist verpflichtet, bei der Ausübung seines Eigentums, wie na­
-mentlich bei dem Betrieb eines Gewerbes auf seinem Grundstück, sich aller
+Jedermann ist verpflichtet, bei der Ausübung seines Eigentums, wie namentlich bei dem Betrieb eines Gewerbes auf seinem Grundstück, sich aller
 übermässigen Einwirkungen auf das Eigentum der Nachbarn zu enthalten.
-Verboten sind insbesondere alle schädlichen und nach Lage und Beschaffen­
-heit der Grundstücke oder nach Ortsgebrauch nicht gerechtfertigten Ein­
-wirkungen durch Rauch oder Russ, lästige Dünste, Lärm oder Erschütterung.
+Verboten sind insbesondere alle schädlichen und nach Lage und Beschaffenheit der Grundstücke oder nach Ortsgebrauch nicht gerechtfertigten
+Einwirkungen durch Rauch oder Russ, lästige Dünste, Lärm oder Erschütterung.
 § 66 (Benützung fremden Eigentums)
 § 259 EG ZGB
-Der Eigentümer muss sich das Betreten oder die vorübergehende Benüt­
-zung seines Bodens gefallen lassen, wenn der Nachbar dieses Recht unbe­
-dingt in Anspruch nehmen muss, um ein Gebäude zu errichten oder zu un­
-terhalten, an der Grenze gelegene Brunnen, Dünger-, Jauche- und Abtritt­
-gruben und ähnliche Anlagen zu reinigen oder wieder herzustellen, Grenz­
-mauern instand zu steIlen und an der Grenze stehende Grünhecken zuzu­
-schneiden.
-Der Nachbar, der von diesem Rechte Gebrauch machen will, hat den Eigen­
-tümer vorzeitig zu benachrichtigen.
+Der Eigentümer muss sich das Betreten oder die vorübergehende Benützung seines Bodens gefallen lassen, wenn der Nachbar dieses Recht unbedingt in Anspruch nehmen muss, um ein Gebäude zu errichten oder zu
+unterhalten, an der Grenze gelegene Brunnen, Dünger-, Jauche- und Abtrittgruben und ähnliche Anlagen zu reinigen oder wieder herzustellen,
+Grenzmauern instand zu steIlen und an der Grenze stehende Grünhecken
+zuzuschneiden.
+Der Nachbar, der von diesem Rechte Gebrauch machen will, hat den Eigentümer vorzeitig zu benachrichtigen.
 Er haftet ihm für allen Schaden.
 Im Streitfall entscheidet der Amtsgerichtspräsident über den Bestand des
 Rechts.
 
 1
 
-2
-
 )
+
+2
 
 BGS 738.1.
 
-Allgemeine Hinweise
-
 711.61
-
+Allgemeine Hinweise
 Bauten an öffentlichen Gewässern
 Gesetz über die Rechte am Wasser vom 27. September 1959
-§ 42. 1 Neubauten und Umbauten müssen von Flüssen und Seen mindes­
-tens 10 m und von öffentlichen Bächen mindestens 4 m entfernt sein. Der
-Regierungsrat kann für bestimmte Bäche oder Bachstrecken den Bauab­
-stand bis auf 8 m erhöhen.
+§ 42.
+1
+Neubauten und Umbauten müssen von Flüssen und Seen mindestens 10
+m und von öffentlichen Bächen mindestens 4 m entfernt sein. Der Regierungsrat kann für bestimmte Bäche oder Bachstrecken den Bauabstand bis
+auf 8 m erhöhen.
 2
-Der Abstand ist bei vermessenen Gewässern von der Grenze des öffentli­
-chen Eigentums und bei nicht vermessenen Gewässern von der Uferlinie des
-mittleren Wasserstandes aus zu messen. Bei der Emme gilt die Vorlandzone
-als Flussgebiet.
+Der Abstand ist bei vermessenen Gewässern von der Grenze des öffentlichen Eigentums und bei nicht vermessenen Gewässern von der Uferlinie
+des mittleren Wasserstandes aus zu messen. Bei der Emme gilt die Vorlandzone als Flussgebiet.
 3
-Erlasse über den Natur- und Heimatschutz mit weitergehenden Vorschrif­
-ten bleiben vorbehalten.
+Erlasse über den Natur- und Heimatschutz mit weitergehenden Vorschriften bleiben vorbehalten.
 4
-In besonderen Fällen kann die zuständige Behörde unter sichernden Aufla­
-gen und Bedingungen die Unterschreitung des vorgeschriebenen Bauab­
-standes bewilligen.
+In besonderen Fällen kann die zuständige Behörde unter sichernden Auflagen und Bedingungen die Unterschreitung des vorgeschriebenen Bauabstandes bewilligen.
 Tret- und Radwenderecht (§ 35 PBG)
 § 260 EG ZGB
 Wo das Tret- oder das Radwenderecht in Geltung steht, ist der Berechtigte
 befugt, auf das Grundstück seines Nachbarn so weit hinauszutreten oder
 hinauszufahren, als zur Ausübung des Rechtes erforderlich ist und dadurch
-die Kulturen des Nachbarn nicht wesentlich Schaden leiden. Für den Trakto­
-renbetrieb beschränken sich diese Rechte auf das Pflügen der Grenzfur­
-chen. Für Schaden, der durch übermässige oder ordnungswidrige Ausübung
-dieses Rechtes entsteht, hat der Berechtigte Ersatz zu leisten.
-Der Kantonsrat kann das Tret- und Radwenderecht einzeln oder zusammen
-längs der Strassen I. und II. Klasse aufheben.
+die Kulturen des Nachbarn nicht wesentlich Schaden leiden. Für den Traktorenbetrieb beschränken sich diese Rechte auf das Pflügen der Grenzfurchen. Für Schaden, der durch übermässige oder ordnungswidrige Ausübung dieses Rechtes entsteht, hat der Berechtigte Ersatz zu leisten.
+Der Kantonsrat kann das Tret- und Radwenderecht einzeln oder zusammen längs der Strassen I. und II. Klasse aufheben.
 Anpflanzungen
 § 255 EG ZGB
-Für Bäume, ausgenommen Spalierbäume, muss in städtischen Verhältnissen
-ein Abstand von mindestens 2 m, in ländlichen Verhältnissen von mindes­
-tens 3 m von der Grundstückgrenze und von öffentlichen Strassen eingehal­
-ten werden.
+Für Bäume, ausgenommen Spalierbäume, muss in städtischen Verhältnissen ein Abstand von mindestens 2 m, in ländlichen Verhältnissen von mindestens 3 m von der Grundstückgrenze und von öffentlichen Strassen eingehalten werden.
 Bei Zuwiderhandlung kann innert 3 Jahren die Wegschaffung der Bäume
 verlangt werden.
 § 256 EG ZGB
-Mangels abweichender Vereinbarung ist bei Neuanpflanzungen von Wal­
-dungen von dem offenen Lande des Nachbarn ein Abstand von wenigstens
-5 m und, wenn die Anpflanzungen auf der Südseite geschehen, von wenigs­
-tens 9 m zu beachten.
-Die nämlichen Bestimmungen gelten für Waldungen, die an öffentlichen
-Strassen angelegt werden.
+Mangels abweichender Vereinbarung ist bei Neuanpflanzungen von Waldungen von dem offenen Lande des Nachbarn ein Abstand von wenigstens
+5 m und, wenn die Anpflanzungen auf der Südseite geschehen, von wenigstens 9 m zu beachten.
+
 3
 
 711.61
-
-Bei der Wiederverjüngung bestehender Waldungen, die in geringern als
-den in Absatz 1 angegebenen Abständen angelegt sind, muss bei Anpflan­
-zungen der bisherige Abstand, in allen Fällen jedoch ein solcher von we­
-nigstens 2 m und, wo Wald an Wald grenzt, von wenigstens 1 m von der
+Die nämlichen Bestimmungen gelten für Waldungen, die an öffentlichen
+Strassen angelegt werden.
+Bei der Wiederverjüngung bestehender Waldungen, die in geringeren als
+den in Absatz 1 angegebenen Abständen angelegt sind, muss bei Anpflanzungen der bisherige Abstand, in allen Fällen jedoch ein solcher von wenigstens 2 m und, wo Wald an Wald grenzt, von wenigstens 1 m von der
 Grenze beachtet werden.
 § 257 EG ZGB
 1
-Bei Strassen I. und II. Klasse können die Eigentümer angrenzender, bereits
-bestehender Waldungen durch das Bau- und Justizdepartement verpflichtet
-werden, im Rahmen der in § 256 genannten Abstände für eine angemesse­
-ne Durchlichtung zu sorgen, soweit dies im Interesse der Verkehrssicherheit
-oder des Strassenunterhaltes notwendig ist. Zuständig zur Anordnung ist
-bei Kantonsstrassen das Bau-und Justizdepartement und bei Gemeinde­
-strassen der Gemeinderat.1)
+Bei Strassen I. und II. Klasse können die Eigentümer angrenzender, bereits bestehender Waldungen durch das Bau- und Justizdepartement verpflichtet werden, im Rahmen der in § 256 genannten Abstände für eine
+angemessene Durchlichtung zu sorgen, soweit dies im Interesse der Verkehrssicherheit oder des Strassenunterhaltes notwendig ist. Zuständig zur
+Anordnung ist bei Kantonsstrassen das Bau-und Justizdepartement und
+bei Gemeindestrassen der Gemeinderat.1)
 2
-Der Strasseneigentümer hat für allfälligen Schaden eine Entschädigung zu
-entrichten, die mangels Einigung im Schätzungsverfahren festgelegt wird.2)
+Der Strasseneigentümer hat für allfälligen Schaden eine Entschädigung
+zu entrichten, die mangels Einigung im Schätzungsverfahren festgelegt
+wird.2)
 
 1
+
+)
+
 2
+
+)
 
 4
 
-)
 § 257 Absatz 1 Fassung vom 20. Mai 1979. Satz 1 mit den Ergänzungen des
 § 8 DelG vom 5. April 1981; GS 88, 683.
-)
 § 257 Absatz 2 Fassung vom 20. Mai 1979.
