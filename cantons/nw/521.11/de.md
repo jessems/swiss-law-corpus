@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "521.11"
 title: "Vollzugsverordnung zum Gesetz über die Steuern des Kantons und der Gemeinden"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/181027/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/181028/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32117"
 format: "pdf"
 ---
@@ -421,8 +421,7 @@ Biomasse inklusive Holz oder Biogas.
 
 3 Werden die in Abs. 1 und 2 erwähnten Massnahmen durch öffentliche Gemeinwesen subventioniert, kann der Abzug
 nur auf dem Teil geltend gemacht werden, der von der steuerpflichtigen Person selbst zu tragen ist.
-4 Die Abzugsquote für Massnahmen zur rationellen Energieverwendung und zur Nutzung erneuerbarer Energien
-beträgt in den ersten 5 Jahren nach Anschaffung 50 Prozent, nachher 100 Prozent.
+4 … 27
 
 § 31
 
@@ -604,7 +603,7 @@ a) nichtlandwirtschaftliche Grundstücke
 Schweizerischen Schätzerhandbuches der Schweizerischen Vereinigung kantonaler Grundstückbewertungsexperten,
 der Schweizerischen Schätzungsexperten-Kammer sowie des Schweizerischen Verbandes der Immobilien-Treuhänder
 in der jeweils aktuellen Auflage. 25
-2 Soweit die allgemeine Schätzertoleranz von 10 Prozent nicht über-schritten wird, dürfen vereinfachte Verfahren
+2 Soweit die allgemeine Schätzertoleranz von 10 Prozent nicht überschritten wird, dürfen vereinfachte Verfahren
 angewendet werden.
 
 § 44
@@ -616,7 +615,7 @@ b) landwirtschaftliche Grundstücke
 Fassung der Anleitung für die Schätzung des landwirtschaftlichen Ertragswertes 8 . 24
 2 Landwirtschaftliche Grundstücke, die in untergeordneter Weise nichtlandwirtschaftlich genutzt werden, sind
 anteilsmässig gemäss Art. 50 und 51 des Steuergesetzes nach der Nutzungsart zu bewerten.
-3 Als nichtlandwirtschaftliche Gebäude sind Wohnhäuser von landwirt-schaftlichen Grundstücken zu bewerten, wenn
+3 Als nichtlandwirtschaftliche Gebäude sind Wohnhäuser von landwirtschaftlichen Grundstücken zu bewerten, wenn
 die Bewirtschaftung des landwirtschaftlichen Grundstückes oder Gewerbes weniger als 100 Standardarbeitstage
 erfordert.
 4 Landwirtschaftlich genutzte Grundstücke innerhalb der Bauzone, die eine Fläche von weniger als 2 500 m²
@@ -644,7 +643,7 @@ verbindlich, welche für die Vermögensbesteuerung gelten.
 D.
 § 46
 
-Zeitliche Bemessung
+ZEITLICHE BEMESSUNG
 Bemessung des Einkommens
 
 Für die Satzbestimmung werden bei unterjähriger Steuerpflicht die regelmässig fliessenden Einkünfte auf 12 Monate
@@ -724,7 +723,7 @@ Strafsteuer Anwendung.
 Steuererleichterungen
 
 Steuererleichterungen können nur Unternehmen gewährt werden, die der ordentlichen Besteuerung unterliegen. Im
-Übrigen findet § 6 sinnge-mäss Anwendung.
+Übrigen findet § 6 sinngemäss Anwendung.
 § 53
 
 Geschäftsmässig begründeter Aufwand 25
@@ -742,8 +741,8 @@ Umstrukturierungen
 den Status einer Holding- oder Verwaltungsgesellschaft werden die stillen Reserven im Zeitpunkt des Übertrags
 festgehalten. Die steuerpflichtige Gesellschaft hat zu diesem Zweck eine Steuerbilanz zu erstellen.
 
-6 Eine allfällige spätere Besteuerung beschränkt sich auf den festge-haltenen Bestand an stillen Reserven, soweit sie
-im Zeitpunkt der Reali-sierung noch vorhanden sind.
+6 Eine allfällige spätere Besteuerung beschränkt sich auf den festgehaltenen Bestand an stillen Reserven, soweit sie
+im Zeitpunkt der Realisierung noch vorhanden sind.
 7 … 19
 
 § 55
@@ -849,7 +848,7 @@ Die in den Steuertarifen berücksichtigten Abzüge für Berufsauslagen und Sozia
 Ergänzende ordentliche Veranlagung
 
 Bei der Ermittlung der ergänzenden ordentlichen Veranlagung werden sämtliche Abzüge nur gewährt, soweit sie nicht
-bereits im Quellen-steuertarif berücksichtigt wurden.
+bereits im Quellensteuertarif berücksichtigt wurden.
 § 62
 
 Nachträgliche ordentliche Veranlagung
@@ -948,7 +947,7 @@ Anwendbares Recht 20
 1 Sofern sich aus Art. 42a des Steuergesetzes sowie aus Abs. 2 nichts anderes ergibt, gelten die Bestimmungen des
 Steuergesetzes und der Steuerverordnung über die Quellensteuer sinngemäss auch im Verfahren der vereinfachten
 Abrechnung.
-2 Im Übrigen richtet sich das Verfahren sinngemäss nach Art. 17b-d der Verordnung über die Quellensteuer bei der
+2 Im Übrigen richtet sich das Verfahren sinngemäss nach Art. 17b–d der Verordnung über die Quellensteuer bei der
 
 direkten Bundessteuer (Quellensteuerverordnung) 21 .
 IV.
@@ -1051,9 +1050,9 @@ Verwaltungskosten
 Gesamtsteuerertrag des Kantons und der Gemeinden belastet. 19
 2 Die Verwaltungskosten beinhalten:
 
-1.
+1. 27
 
-die Personal- und Sachkosten des kantonalen Steueramtes und der Güterschatzungskommission;
+die Personal- und Sachkosten des kantonalen Steueramtes;
 
 2.
 
@@ -1095,11 +1094,10 @@ das Grundbuchamt: jede Handänderung an das kantonale Steueramt;
 das Handelsregisteramt: jede Eintragung und Löschung im Handelsregister an das kantonale Steueramt;
 
 4. 22
+5.
 
 das Amt für Justiz, Abteilung Migration: jede erteilte ausländerrechtliche Bewilligung sowie Mutationen an das
-
 kantonale Steueramt;
-5.
 
 das Landwirtschaftsamt: jede Leistung von Bundesbeiträgen und Kantonsbeiträgen an Landwirtschaftsbetriebe und
 Einzelpersonen an das kantonale Steueramt;
@@ -1169,8 +1167,8 @@ D.
 Schatzungsverfahren
 Revisionsschatzung
 
-1 Eine wesentliche Änderung des Landwertes oder des Zeitwertes liegt vor, wenn sich der Wert der letzten
-allgemeinen oder teilweisen Neuschatzung um mehr als 20 Prozent verändert. Als wesentlich gelten auch Um- und
+1 Eine wesentliche Änderung des Landwertes oder des Zeitwertes liegt vor, wenn sich der Wert der letzten allgemeinen
+oder teilweisen Neuschatzung um mehr als 20 Prozent verändert. Als wesentlich gelten auch Um- und
 Erneuerungsbauten, wenn der aufgewendete Betrag 20 Prozent des Neuwertes übersteigt. 25
 2 Bei mehreren kleineren Veränderungen ist eine Revisionsschatzung vorzunehmen, wenn die Summe aller
 Veränderungen die 20 Prozentmarke erreicht hat.
@@ -1249,11 +1247,11 @@ Es können sämtliche Forderungen und Guthaben unabhängig von Steuerperiode und
 werden. Die Gesetzgebung über die Verrechnungssteuer 9 bleibt vorbehalten.
 § 86a
 
-Steuererlass 23
+Steuererlass 27
 
 Steuerpflichtige Personen, die am Ende der Steuerperiode beziehungsweise am Ende der Steuerpflicht in einem Heim
 wohnen und Ergänzungsleistungen zur AHV/IV beziehen oder die dauernd wirtschaftliche Sozialhilfe beziehen und ein
-Reinvermögen von weniger als Fr. 25 000.– (Alleinstehende) beziehungsweise Fr. 40 000.– (Verheiratete) besitzen,
+Reinvermögen von weniger als Fr. 37 500.– (Alleinstehende) beziehungsweise Fr. 60 000.– (Verheiratete) besitzen,
 haben Anspruch auf vollständigen Erlass der laufenden Steuern. Das steuerbare Einkommen wird mit Null veranlagt.
 F.
 § 87
@@ -1482,3 +1480,7 @@ Fassung gemäss Regierungsratsbeschluss vom 16. November 2010, A 2010, 2003; in 
 26
 
 NG 323.1
+
+27
+
+Fassung gemäss Regierungsratsbeschluss vom 6. Dezember 2011, A 2011, 1659, in Kraft seit 1. Januar 2012
