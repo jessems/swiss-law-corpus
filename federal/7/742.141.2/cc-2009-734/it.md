@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/734"
 title: "Ordinanza del 4 novembre 2009 sulle attività rilevanti per la sicurezza nel settore ferroviario (OASF)"
 short: "OASF"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/734/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-734-20100101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/734/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-734-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ nel settore ferroviario
 742.141.2
 
 (OASF)
-del 4 novembre 2009 (Stato 1° gennaio 2010)
+del 4 novembre 2009 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 16 capoverso 5, 17 capoverso 2, 80, 85, 86a lettera e e 97
@@ -500,27 +500,15 @@ b.
 dopo che la persona controllata si è sciacquata la bocca, conformemente alle
 eventuali indicazioni del fabbricante dell’apparecchio.
 
-2 Le analisi dell’alito vanno eseguite con apparecchi che:
+2 Gli apparecchi utilizzati per eseguire le analisi dell’alito sono retti dall’ordinanza
 
-a.
-
-permettono di misurare valori corrispondenti a un tasso alcolemico compreso almeno tra lo 0,10 e il 3,00 per mille;
-
-b.
-
-permettono di misurare valori corrispondenti a un tasso alcolemico tra lo
-0,02 e l’1,00 per mille con un’imprecisione al massimo dello 0,05 per
-mille; e
-
-c.
-
-convertono con un fattore di 2000 il tasso alcolico dell’alito (mg/l) nel tasso
-alcolemico (g/kg).
-
+del 28 marzo 20073 sul controllo della circolazione stradale, dall’ordinanza del
+15 febbraio 20064 sugli strumenti di misurazione e dalle pertinenti disposizioni di
+esecuzione del Dipartimento federale di giustizia e polizia.5
 3 L’UFT
 
-stabilisce in una direttiva i requisiti riguardanti gli apparecchi per
-l’esecuzione dell’analisi dell’alito e il loro impiego.
+stabilisce in una direttiva l’impiego gli apparecchi per l’esecuzione
+dell’analisi dell’alito.6
 
 4 Per l’analisi sono necessarie due misurazioni. Se queste differiscono di oltre lo
 
@@ -531,6 +519,18 @@ uno stato d’ebrietà, deve essere ordinato un esame del sangue.
 
 due misurazioni corrisponde a un tasso alcolemico pari o superiore allo 0,10 per
 mille ma inferiore allo 0,50 per mille e la persona interessata riconosce con la propria firma questo valore.
+
+3
+4
+5
+6
+
+RS 741.013
+RS 941.210
+Nuovo testo giusta il n. I dell'O dell'11 mag. 2011, in vigore dal 1° gen. 2012
+(RU 2011 2357).
+Nuovo testo giusta il n. I dell'O dell'11 mag. 2011, in vigore dal 1° gen. 2012
+(RU 2011 2357).
 
 7
 
@@ -718,7 +718,7 @@ non osserva la limitazione iscritta nella licenza o nel certificato o non adempi
 2 Il servizio competente vieta inoltre a un persona di svolgere un’attività rilevante
 per la sicurezza se nello svolgimento di tale attività sono violate gravemente le
 disposizioni sulla durata del lavoro e del riposo di cui agli articoli 4–11 della legge
-dell’8 ottobre 19713 sulla durata del lavoro.
+dell’8 ottobre 19717 sulla durata del lavoro.
 
 Art. 27
 
@@ -730,7 +730,7 @@ certificato
 za e il certificato (documenti di abilitazione), se nello svolgimento della relativa
 attività la persona:
 
-3
+7
 
 10
 
