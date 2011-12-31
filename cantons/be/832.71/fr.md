@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "832.71"
 title: "Gesetz über die Familienzulagen"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/104115/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/104120/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20006"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Loi cantonale
 sur les allocations familiales (LCAFam)
 Le Grand Conseil du canton de Berne,
-vu l’article 26 de la loi fédérale du 24 mars 2006 sur les allocations familiales (loi sur les allocations
+vu l'article 26 de la loi fédérale du 24 mars 2006 sur les allocations familiales (loi sur les allocations
 familiales, LAFam) [RS 836.2],
 sur proposition du Conseil-exécutif,
 arrête:
@@ -44,7 +44,7 @@ c
 offrir des prestations visant à soutenir les militaires et la protection de la famille.
 
 2. Allocations familiales pour les personnes exerçant une activité lucrative
-2.1 Régimes d’allocations familiales
+2.1 Régimes d'allocations familiales
 Art. 3
 Ayants droit
 1 Les salariés exerçant une activité lucrative non agricole et les personnes exerçant une activité lucrative
@@ -147,7 +147,7 @@ affaires communales et des affaires ecclésiastiques. Ce dernier fixe la date de
 
 la reconnaissance, de l’exclusion de l’exécution du régime d’allocations et de la dissolution de caisses de
 compensation pour allocations familiales ainsi que sur la procédure
-2.2.2 Caisse d’allocations familiales du canton de Berne
+2.2.2 Caisse d'allocations familiales du canton de Berne
 Art. 11
 Création et gestion
 1 La «Caisse d’allocations familiales du canton de Berne» (CAB) est un établissement indépendant de
@@ -374,19 +374,19 @@ Berne d’accéder par une procédure d’appel aux données du registre de la g
 (GCP) nécessaires à l’exécution du régime d’allocations pour les personnes sans activité lucrative.
 3.3 Financement
 Art. 25
-1 Les charges qu’implique le régime d’allocations pour les personnes sans activité lucrative sont
+1 Les charges qu'implique le régime d'allocations pour les personnes sans activité lucrative sont
 
-assumées par le canton et les communes de manière conjointe par l’intermédiaire de la compensation des
-charges, conformément à l’article 25 de la loi du 27 novembre 2000 sur la péréquation financière et la
-compensation des charges (LPFC) [RSB 631.1].
+assumées par le canton et les communes de manière conjointe par l'intermédiaire de la compensation des
+charges, conformément à l'article 29a [Teneur du 1. 2. 2011] de la loi du 27 novembre 2000 sur la
+péréquation financière et la compensation des charges (LPFC) [RSB 631.1].
 2 Le service compétent de la Direction des finances calcule les parts de charges que les communes
 
 doivent assumer, en application des dispositions de la loi sur la péréquation financière et la compensation
 des charges.
 3 Le service compétent de la Direction de la justice, des affaires communales et des affaires
 
-ecclésiastiques notifie aux communes au moyen d’une décision les parts de charges dont elles doivent
-s’acquitter.
+ecclésiastiques notifie aux communes au moyen d'une décision les parts de charges dont elles doivent
+s'acquitter.
 4. Voies de droit et droit complémentaire
 Art. 26
 Voies de droit
@@ -446,3 +446,7 @@ Le Département fédéral de l'intérieur a pris acte de la présente loi le ...
 Appendice
 11.6.2008 L
 ROB 08–133; en vigueur dès le 1. 1. 2009
+Modification
+1.2.2011 L
+ROB 11–105 (II.); L sur la péréquation financière et la compensation des charges (LPFC); en vigueur dès
+le 1. 1. 2012

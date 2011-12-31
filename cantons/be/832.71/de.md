@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "832.71"
 title: "Gesetz über die Familienzulagen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/104115/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/104120/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20006"
 format: "pdf"
 ---
@@ -360,8 +360,8 @@ Personenregisters (ZPV) durch ein Abrufverfahren zugänglich.
 Art. 25
 1 Die Aufwendungen für die Zulagenordnung für Nichterwerbstätige werden von Kanton und Gemeinden
 
-gemeinsam über den Lastenausgleich nach Artikel 25 des Gesetzes vom 27. November 2000 über den
-Finanz- und Lastenausgleich (FILAG) [BSG 631.1] getragen.
+gemeinsam über den Lastenausgleich nach Artikel 29a [Fassung vom 1. 2. 2011] des Gesetzes vom 27.
+November 2000 über den Finanz- und Lastenausgleich (FILAG) [BSG 631.1] getragen.
 2 Die zuständige Stelle der Finanzdirektion berechnet die von den einzelnen Gemeinden zu tragenden
 
 Lastenanteile nach den Bestimmungen des FILAG.
@@ -424,3 +424,6 @@ Vom Eidgenössischen Departement des Innern zur Kenntnis genommen am ...
 Anhang
 11.6.2008 G
 BAG 08–133, in Kraft am 1. 1. 2009
+Änderungen
+1.2.2011 G
+über den Finanz- und Lastenausgleich, BAG 11–105 (II.), in Kraft am 1. 1. 2012
