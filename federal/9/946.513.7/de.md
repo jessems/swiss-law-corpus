@@ -2,238 +2,128 @@
 jurisdiction: "CH"
 sr: "946.513.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/177"
-title: "Verordnung vom 10. März 2006 über die Gebühren der Schweizerischen Akkreditierungsstelle (GebV-Akk)"
+title: "Verordnung vom 10. März 2006 über die Gebühren des Staatssekretariats für Wirtschaft im Bereich der Akkreditierung (GebV-Akk)"
 short: "GebV-Akk"
 lang: "de"
-version: "2007-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/177/20071201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-177-20071201-de-pdf-a.pdf"
-format: "pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/177/20120101/de/xml/fedlex-data-admin-ch-eli-cc-2006-177-20120101-de-xml-5.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Gebühren des Staatssekretariats für
-Wirtschaft im Bereich der Akkreditierung
-
 946.513.7
+
+Verordnung<br>über die Gebühren des Staatssekretariats für <br>Wirtschaft im Bereich der Akkreditierung
 
 (GebV-Akk)
-vom 10. März 2006 (Stand am 1. Dezember 2007)
+
+vom 10. März 2006 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 16 des Bundesgesetzes vom 6. Oktober 19951 über
-die technischen Handelshemmnisse (THG),
+
+gestützt auf Artikel 16 des Bundesgesetzes vom 6. Oktober 1995[^1] über <br>die technischen Handelshemmnisse (THG),
+
 verordnet:
-Art. 1
 
-Gegenstand und Geltungsbereich
+###### Art. 1 Gegenstand und Geltungsbereich
 
-1 Diese Verordnung regelt die Gebühren für Verfügungen und Dienstleistungen des
+<sup>1</sup> Diese Verordnung regelt die Gebühren für Verfügungen und Dienstleistungen des Staatssekretariats für Wirtschaft (SECO) bzw. der Schweizerischen Akkreditierungsstelle (SAS) auf dem Gebiet der Akkreditierung.[^2]
 
-Staatssekretariats für Wirtschaft (SECO) auf dem Gebiet der Akkreditierung.
-2 Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestim-
+<sup>2</sup> Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^3].
 
-mungen der Allgemeinen Gebührenverordnung vom 8. September 20042.
-Art. 1a3
+###### Art. 1a[^4] Gebührenpflicht
 
-Gebührenpflicht
+<sup>1</sup> Wer im Bereich der Akkreditierung eine Verfügung veranlasst oder eine Dienstleistung beansprucht, muss eine Gebühr bezahlen.[^5]
 
-1 Wer eine Verfügung des SECO veranlasst oder eine Dienstleistung des SECO
+<sup>2</sup> Die Gebührenpflicht gilt auch für Kantone und Gemeinden.
 
-beansprucht, muss eine Gebühr bezahlen.
-2 Die Gebührenpflicht gilt auch für Kantone und Gemeinden.
+###### Art. 2 Gebührenzuschlag
 
-Art. 2
+Das SECO kann folgende Gebührenzuschläge zum ordentlichen Gebührensatz erheben:
 
-Gebührenzuschlag
+- a. bis zu 50 Prozent für Tätigkeiten, die auf Ersuchen hin dringlich oder ausserhalb der normalen Arbeitszeit verrichtet werden; und
+- b. bis zu 100 Prozent für Tätigkeiten, zu deren Erledigung besondere Erfahrungen aus früheren Tätigkeiten genutzt werden, so dass die gebührenpflichtige Person ohne Gebührenzuschlag im Vergleich zu Vorgängern einen ungerechtfertigten Gebührenvorteil hätte.
 
-Das SECO kann folgende Gebührenzuschläge zum ordentlichen Gebührensatz
-erheben:
-a.
+###### Art. 3[^6] Auslagen
 
-bis zu 50 Prozent für Tätigkeiten, die auf Ersuchen hin dringlich oder ausserhalb der normalen Arbeitszeit verrichtet werden; und
+<sup>1</sup> Auslagen sind Bestandteil der Gebühr und werden gesondert berechnet.
 
-b.
+<sup>2</sup> Als Auslagen gelten insbesondere die Kosten, die für eine einzelne gebührenpflichtige Tätigkeit zusätzlich anfallen, namentlich Kosten für besondere Versuchsmaterialien, Zusatzeinrichtungen, Unterlagen und Software, die nur einmal verwendet werden können.
 
-bis zu 100 Prozent für Tätigkeiten, zu deren Erledigung besondere Erfahrungen aus früheren Tätigkeiten genutzt werden, so dass die gebührenpflichtige
-Person ohne Gebührenzuschlag im Vergleich zu Vorgängern einen ungerechtfertigten Gebührenvorteil hätte.
+<sup>3</sup> Bei Wiederverwendung besonderer Versuchsmaterialien, Zusatzeinrichtungen, Unterlagen und Software können die Kosten auf die Antragstellenden aufgeteilt werden.
 
-AS 2006 975
-1
-SR 946.51
-2
-SR 172.041.1
-3
-Eingefügt durch Ziff. I der V vom 7. Nov. 2007 (AS 2007 5757).
-
-1
-
-946.513.7
-Art. 3
-
-Aussenhandel
-
-Auslagen
-
-1 Als Auslagen gelten insbesondere auch die Kosten, die für eine einzelne gebühren-
-
-pflichtige Tätigkeit zusätzlich anfallen, namentlich Kosten für besondere Versuchsmaterialien, Zusatzeinrichtungen, Unterlagen und Software, die nur einmal verwendet werden können.
-2 Bei Wiederverwendung können die Kosten aufgeteilt werden.
-
-Art. 4
-
-Voranschlag
+###### Art. 4 Voranschlag
 
 Das SECO unterrichtet die gebührenpflichtige Person vorgängig über die voraussichtlich anfallenden Kosten.
-Art. 5
 
-Teilrechnungen
+###### Art. 5 Teilrechnungen
 
-1 Für länger dauernde Arbeiten kann das SECO Teilleistungen in Rechnung stellen.
-2 Verursacht
+<sup>1</sup> Für länger dauernde Arbeiten kann das SECO Teilleistungen in Rechnung stellen.
 
-die gebührenpflichtige Person einen Unterbruch oder Abbruch der
-gebührenpflichtigen Tätigkeit, so werden die bereits angefallenen Gebühren in
-Rechnung gestellt.
+<sup>2</sup> Verursacht die gebührenpflichtige Person einen Unterbruch oder Abbruch der gebührenpflichtigen Tätigkeit, so werden die bereits angefallenen Gebühren in Rechnung gestellt.
 
-3 Bei Zahlungsrückstand kann die Ausführung der gebührenpflichtigen Tätigkeit
+<sup>3</sup> Bei Zahlungsrückstand kann die Ausführung der gebührenpflichtigen Tätigkeit abgebrochen werden.
 
-abgebrochen werden.
-Art. 6
-
-Gebühren nach Zeitaufwand
+###### Art. 6[^7] Gebühren nach Zeitaufwand
 
 Der Gebührenansatz für eine Arbeitsstunde beträgt:
-Franken
 
-a.
+|  |  | Franken |
+|---|---|---|
+| a. | für Mitarbeiterinnen und Mitarbeiter des Administrativbereichs | 130.– |
+| b. | für leitende Begutachterinnen und Begutachter des Akkreditierungsbereichs | 220.– |
 
-für Mitarbeiterinnen und Mitarbeiter des Administrativbereichs
+###### Art. 7 Einschreibegebühr
 
-120.–
+<sup>1</sup> Mit dem Akkreditierungsantrag hat die antragstellende Person für die anfallenden Arbeiten (Eröffnung des Dossiers, Information, Dokumentation, Auskünfte) eine Einschreibegebühr von 1500 Franken zu bezahlen.[^8]
 
-b.
+<sup>2</sup> Die Gebühr wird unmittelbar nach dem Eingang der Anmeldung in Rechnung gestellt.
 
-für leitende Begutachterinnen und Begutachter des Akkreditierungsbereichs
+<sup>3</sup> Bei Abbruch des Akkreditierungsverfahrens bleibt die volle Einschreibegebühr geschuldet.
 
-190.–
+###### Art. 8[^9] Jahresgebühren
 
-Art. 7
+<sup>1</sup>
 
-Einschreibegebühr
+Für jährlich wiederkehrende administrative Arbeiten zugunsten der akkreditierten Stellen erhebt das SECO jährlich eine Gebühr, namentlich für:
 
-1 Mit dem Akkreditierungsantrag hat die antragstellende Person für die anfallenden
+- a. die Nachführung der Dossiers der akkreditierten Stellen;
+- b. die Vertretung der Interessen der akkreditierten Stellen im In- und Ausland;
+- c. die Unterstützung und Information der akkreditierten Stellen.
 
-Arbeiten (Eröffnung des Dossiers, Information, Dokumentation, Gespräche) eine
-Einschreibegebühr von 1800 Franken zu bezahlen. Für jeden weiteren Antrag derselben Person ermässigt sich dieser Ansatz auf 900 Franken.
-2 Die Gebühr wird unmittelbar nach dem Eingang der Anmeldung in Rechnung
+<sup>2</sup> Die Jahresgebühr beträgt für:
 
-gestellt.
-3 Bei Abbruch des Akkreditierungsverfahrens bleibt die volle Einschreibegebühr
+|  |  | Franken |
+|---|---|---|
+| a. | Inspektions- und Zertifizierungsstellen für Produkte und Personen sowie Hersteller von Referenzmaterialien | 3850.– |
+| b. | Kalibrierstellen und Prüfstellen Typ A | 2000.– |
+| c. | Prüfstellen Typ B | 2450.– |
+| d. | Prüfstellen Typ C, Anbieter von Eignungsprüfungen sowie Personalzertifizierungsstellen | 3100.– |
+| e. | Zertifizierungsstellen für Managementsysteme | 2000.– |
+| f. | und zusätzlich für jedes gültige Zertifikat der Stelle | 25.– |
 
-geschuldet.
+<sup>3</sup> Kalibrier-, Prüf-, Inspektions- und Zertifizierungsstellen für Produkte und Personen bezahlen für jede Geschäftsstelle zusätzlich eine Jahresgebühr von 500 Franken.
 
-2
+<sup>4</sup>
 
-Gebühren des Staatssekretariats für Wirtschaft im Bereich der Akkreditierung
+Organisationen mit mehreren akkreditierten Stellen nach Absatz 2 Buchstaben a–d erhalten folgende Rabatte:
 
-Art. 8
+- a. 20 Prozent der Jahresgebühren, wenn sie zwei akkreditierte Stellen haben;
+- b. 30 Prozent der Jahresgebühren, wenn sie drei oder mehr akkreditierte Stellen haben.
 
-946.513.7
+<sup>5</sup> Die Jahresgebühren dürfen pro Organisation 35 000 Franken nicht überschreiten.
 
-Jahresgebühren
+<sup>6</sup> Verzichtet eine Stelle auf ihre Akkreditierung oder wird ihr diese entzogen, so muss sie die Gebühren für das laufende Jahr *pro rata temporis* innerhalb von 60 Tagen nach Verzicht auf die Akkreditierung beziehungsweise nach rechtskräftigem Entzug der Akkreditierung entrichten.
 
-1 Für jährlich wiederkehrende administrative Arbeiten zu Gunsten der akkreditierten
-
-Stellen erhebt das SECO jährlich eine Gebühr, namentlich für:
-a.
-
-die Nachführung der Dossiers der akkreditierten Stellen;
-
-b.
-
-die Vertretung der Interessen der akkreditierten Stellen im In- und Ausland;
-
-c.
-
-die Unterstützung und Information der akkreditierten Stellen.
-
-2 Die Jahresgebühr beträgt für:
-Franken
-
-a.4 Inspektions- und Zertifizierungsstellen für Produkte sowie
-Hersteller von Referenzmaterialien
-
-3500.–
-
-b.
-
-Kalibrierstellen und Prüfstellen Typ A
-
-1800.–
-
-c.
-
-Prüfstellen Typ B
-
-2200.–
-
-d.5 Prüfstellen Typ C, Anbieter von Eignungsprüfungen sowie
-Personalzertifizierungsstellen
-
-2800.–
-
-e.
-
-Zertifizierungsstellen für Managementsysteme
-
-1800.–
-
-f.
-
-und zusätzlich für jedes gültige Zertifikat der Stelle
-
-20.–
-
-2bis Kalibrier-, Prüf-, Inspektions- und Zertifizierungsstellen für Produkte bezahlen
-für jede Geschäftsstelle zusätzlich eine Jahresgebühr von Fr. 500.–.6
-3 Organisationen mit mehreren akkreditierten Stellen nach Absatz 2 Buchstaben a–d
-
-erhalten folgende Rabatte:
-a.
-
-Organisationen mit zwei Stellen
-
-25 Prozent der Jahresgebühren
-
-b.
-
-mit drei oder mehr Stellen
-
-40 Prozent der Jahresgebühren.
-
-4 Die Jahresgebühren dürfen pro Organisation 30 000 Franken nicht überschreiten.
-5 Verzichtet eine Stelle auf ihre Akkreditierung oder wird ihr diese entzogen, so
-
-muss sie die Gebühren für das laufende Jahr pro rata temporis innerhalb von
-60 Tagen entrichten.
-Art. 9
-
-Inkrafttreten
+###### Art. 9 Inkrafttreten
 
 Diese Verordnung tritt am 1. April 2006 in Kraft.
 
-4
-5
-6
-
-Fassung gemäss Ziff. I der V vom 7. Nov. 2007 (AS 2007 5757).
-Fassung gemäss Ziff. I der V vom 7. Nov. 2007 (AS 2007 5757).
-Eingefügt durch Ziff. I der V vom 7. Nov. 2007 (AS 2007 5757).
-
-3
-
-946.513.7
-
-4
-
-Aussenhandel
+[^1]: SR 946.51
+[^2]: Fassung gemäss Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3463).
+[^3]: SR 172.041.1
+[^4]: Eingefügt durch Ziff. I der V vom 7. Nov. 2007, in Kraft seit 1. Dez. 2007 (AS 2007 5757).
+[^5]: Fassung gemäss Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3463).
+[^6]: Fassung gemäss Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3463).
+[^7]: Fassung gemäss Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3463).
+[^8]: Fassung gemäss Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3463).
+[^9]: Fassung gemäss Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3463).

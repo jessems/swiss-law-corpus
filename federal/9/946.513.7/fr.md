@@ -2,241 +2,128 @@
 jurisdiction: "CH"
 sr: "946.513.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/177"
-title: "Ordonnance du 10 mars 2006 sur les émoluments du Service d’accréditation suisse (OEmol-Acc)"
-short: "OEmol-Acc"
+title: "Ordonnance du 10 mars 2006 sur les émoluments du Secrétariat d'Etat à l'économie dans le domaine de l'accréditation (Oem-Acc)"
+short: "Oem-Acc"
 lang: "fr"
-version: "2007-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/177/20071201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-177-20071201-fr-pdf-a.pdf"
-format: "pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/177/20120101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-177-20120101-fr-xml-5.xml"
+format: "akn"
 ---
 
 946.513.7
-Ordonnance
-sur les émoluments du Secrétariat d’Etat à l’économie
-dans le domaine de l’accréditation
+
+Ordonnance <br>sur les émoluments du Secrétariat d’Etat à l’économie dans le domaine de l’accréditation
+
 (Oem-Acc)
-du 10 mars 2006 (Etat le 1er décembre 2007)
+
+du 10 mars 2006 (État le 1<sup>er</sup> janvier 2012)
 
 Le Conseil fédéral suisse,
-vu l’art. 16 de la loi fédérale du 6 octobre 1995 sur les entraves techniques
-au commerce (LETC)1,
+
+vu l’art. 16 de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce (LETC)[^1],
+
 arrête:
-Art. 1
 
-Objet et champ d’application
+###### Art. 1 Objet et champ d’application
 
-1 La présente ordonnance régit les émoluments à verser lorsque le Secretariat d’Etat
+<sup>1</sup> La présente ordonnance régit les émoluments à verser lorsque le Secrétariat d’Etat à l’économie (SECO), ou le Service d’accréditation suisse (SAS), prend une décision ou fournit des prestations de services qui relèvent du domaine de l’accréditation.[^2]
 
-à l’économie (SECO) prend une décision ou fournit des prestations de services qui
-relèvent du domaine de l’accréditation.
-2 Pour autant que la présente ordonnance n’en dispose pas autrement, les dispo-
+<sup>2</sup> Pour autant que la présente ordonnance n’en dispose pas autrement, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^3] sont ap-plicables.
 
-sitions de l’ordonnance générale du 8 septembre 2004 sur les émoluments2 sont applicables.
-Art. 1a3
+###### Art. 1a[^4] Régime des émoluments
 
-Régime des émoluments
+<sup>1</sup> Quiconque occasionne une décision administrative ou a recours aux prestations doit payer un émolument.[^5]
 
-1 Quiconque occasionne une décision administrative du SECO ou a recours aux
+<sup>2</sup> Le régime des émoluments vaut également pour les cantons et les communes.
 
-prestations du SECO doit payer un émolument.
-2 Le régime des émoluments vaut également pour les cantons et les communes.
-
-Art. 2
-
-Supplément sur les émolument
+###### Art. 2 Supplément sur les émoluments
 
 Le SECO peut percevoir les suppléments suivants sur les émoluments:
-a.
 
-jusqu’à 50 % pour des travaux qui sont fournis sur demande d’urgence ou en
-dehors des heures normales de travail; et
+- a. jusqu’à 50 % pour des travaux qui sont fournis sur demande d’urgence ou en dehors des heures normales de travail; et
+- b. jusqu’à 100 % lorsqu’il s’agit de travaux qui sont effectués sut la base d’ex-périences acquises, et ce pour éviter que l’assujetti ne profite d’avantages indus par rapport aux assujettis précédents.
 
-b.
+###### Art. 3[^6] Débours
 
-jusqu’à 100 % lorsqu’il s’agit de travaux qui sont effectués sut la base d’expériences acquises, et ce pour éviter que l’assujetti ne profite d’avantages
-indus par rapport aux assujettis précédents.
+<sup>1</sup> Les débours font partie intégrante d’un émolument et sont calculés séparément.
 
-RO 2006 975
-1
-RS 946.51
-2
-RS 172.041.1
-3
-Introduit par le ch I de l'O du 7 nov. 2007 (RO 2007 5757).
+<sup>2</sup> Sont considérés comme des débours les frais supplémentaires qui résultent d’une activité donnant lieu au paiement d’un émolument, notamment les frais pour des dispositifs d’essai, des installations complémentaires, de la documentation spéciale et des logiciels utilisables une seule fois.
 
-1
+<sup>3</sup> En cas de réutilisation des dispositifs d’essai, des installations complémentaires, de la documentation spéciale et des logiciels, les frais peuvent être répartis entre les requérants.
 
-946.513.7
-Art. 3
-
-Commerce extérieur
-
-Débours
-
-1 Sont considérés comme des débours également les frais supplémentaires qui résul-
-
-tent d’une activité donnant lieu au paiement d’un émolument, notamment les frais
-pour des dispositifs d’essai, des installations complémentaires, de la documentation
-spéciale et des logiciels utilisables une seule fois.
-2 En cas de réutilisation les frais peuvent être partagés.
-
-Art. 4
-
-Devis
+###### Art. 4 Devis
 
 Le SECO informe préalablement l’assujetti du montant des coûts à prévoir.
-Art. 5
 
-Factures partielles
+###### Art. 5 Factures partielles
 
-1 Le SECO peut facturer des prestations partielles si les travaux s’étendent sur une
+<sup>1</sup> Le SECO peut facturer des prestations partielles si les travaux s’étendent sur une durée assez longue.
 
-durée assez longue.
-2 Si l’activité donnant lieu au paiement d’un émolument est interrompue ou arrêtée
+<sup>2</sup> Si l’activité donnant lieu au paiement d’un émolument est interrompue ou arrêtée par la faute de l’assujetti, les émoluments déjà dus seront facturés.
 
-par la faute de l’assujetti, les émoluments déjà dus seront facturés.
-3 Un retard dans le paiement peut interrompre l’activité donnant lieu au paiement
+<sup>3</sup> Un retard dans le paiement peut interrompre l’activité donnant lieu au paiement d’un émolument.
 
-d’un émolument.
-Art. 6
-
-Emoluments facturés à l’heure
+###### Art. 6[^7] Emoluments facturés à l’heure
 
 Le tarif horaire se monte à:
-Francs
 
-a.
+|  |  | Francs |
+|---|---|---|
+| a. | pour le personnel du secteur administratif | 130.– |
+| b. | pour les responsables d’évaluation du secteur accréditation | 220.– |
 
-pour le personnel du secteur administratif
+###### Art. 7 Finance d’inscription
 
-120.–
+<sup>1</sup> Avec la demande d’accréditation, une finance d’inscription de 1500 francs pour les travaux y relatifs (ouverture du dossier, informations, documentation, entretiens) doit être payée par le requérant.[^8]
 
-b.
+<sup>2</sup> Le montant de la finance d’inscription est facturé immédiatement après le dépôt de la demande d’accréditation.
 
-pour les responsables d’audit du secteur accréditation
+<sup>3</sup> En cas d’arrêt de la procédure d’accréditation, la totalité de la finance d’inscription reste due.
 
-190.–
+###### Art. 8[^9] Primes annuelles
 
-Art. 7
+<sup>1</sup>
 
-Finance d’inscription
+Pour les travaux administratifs effectués chaque année en faveur des organismes accrédités, le SECO perçoit une prime annuelle notamment pour:
 
-1 Avec la demande d’accréditation, une finance d’inscription de 1800 francs pour les
+- a. la mise à jour des dossiers des organismes accrédités;
+- b. la représentation et la défense des intérêts des organismes accrédités, en Suisse et à l’étranger;
+- c. le soutien et l’information des organismes accrédités.
 
-travaux y relatifs (ouverture du dossier, informations, documentation, entretiens)
-doit être payée par la personne ayant adressé la requête. Pour toute demande supplémentaire de la même personne, la finance d’inscription passe à 900 francs.
-2 Le montant de la finance d’inscription est facturé immédiatement après le dépôt de
-la demande d’accréditation.
-3 En cas d’arrêt de la procédure d’accréditation, la totalité de la finance d’inscription
+<sup>2</sup> La prime annuelle est de:
 
-reste due.
-Art. 8
+|  |  | Francs |
+|---|---|---|
+| a. | pour les organismes d’inspection et les organismes de certification des produits ainsi que les producteurs de matériaux de référence | 3850.– |
+| b. | pour les laboratoires d’étalonnage et laboratoires d’essais de type A | 2000.– |
+| c. | pour les laboratoires d’essais de type B | 2450.– |
+| d. | pour les laboratoires d’essais de type C, les organisateurs d’essais | 3100.– |
+| e. | pour les organismes de certification des systèmes de management | 2000.– |
+| f. | pour chaque certificat valide supplémentaire | 25.– |
 
-Primes annuelles
+<sup>3</sup> Les laboratoires d’étalonnage et d’essai, les organismes d’inspection et de certification de produit et de personnes payent pour chaque site une prime annuelle additionnelle de 500 francs.
 
-1 Pour les travaux administratifs effectués chaque année en faveur des organismes
+<sup>4</sup>
 
-accrédités, le SECO perçoit une prime annuelle notamment pour:
+Les organisations ayant plusieurs des organismes visés à l’al. 2, let. a à d, bénéficient des rabais suivants:
 
-2
+- a. 20 % des primes annuelles si elles possèdent deux sites;
+- b. 30 % des primes annuelles si elles possèdent trois sites ou plus.
 
-Emoluments du Secrétariat d'Etat à l'économie dans le domaine de l'accréditation
+<sup>5</sup> Les primes annuelles d’une même organisation sont plafonnées à 35 000 francs.
 
-946.513.7
+<sup>6</sup> En cas de renonciation d’un organisme à son accréditation ou en cas de retrait de l’accréditation, les primes pour l’année courante doivent être acquittées, *pro rata temporis* dans les 60 jours après la renonciation ou après le retrait exécutoire de l’accréditation.
 
-a.
+###### Art. 9 Entrée en vigueur
 
-la mise à jour des dossiers des organismes accrédités;
+La présente ordonnance entre en vigueur le 1<sup>er</sup> avril 2006.
 
-b.
-
-la représentation et la défense des intérêts des organismes accrédités, en
-Suisse et à l’étranger;
-
-c.
-
-le soutien et l’information des organismes accrédités.
-
-2 La prime annuelle est de:
-Francs
-
-a.4 pour les organismes d’inspection et de certification des produits
-et les producteurs de matériaux de référence
-
-3500.–
-
-b.
-
-pour les laboratoires d’étalonnage et d’essais de type A
-
-1800.–
-
-c.
-
-pour les laboratoires d’essais de type B
-
-2200.–
-
-d.5 pour les laboratoires d’essais de type C, les organisateurs d’essais
-d’aptitude et les organismes de certification de personnes
-
-2800.–
-
-e
-
-pour les organismes de certification des systèmes de management
-
-1800.–
-
-f.
-
-et pour chaque certificat valide supplémentaire
-
-20.–
-
-2bis Les
-
-laboratoires d’étalonnage et d’essais, les organismes d’inspection et de
-certification des produits payent pour chaque site une prime annuelle additionnelle
-de 500 francs.6
-3 Les organisations ayant plusieurs des organismes visées à al. 2, let. a à d, bénéficient des rabais suivants:
-
-a.
-
-pour les organisations ayant deux organismes
-
-25 % des primes annuelles
-
-b.
-
-pour les organisations ayant trois organismes
-ou plus
-
-40 % des primes annuelles.
-
-4 Les primes annuelles d’une même organisation sont plafonnées à 30 000 francs.
-5 En cas de renonciation d’un organisme à son accréditation ou en cas de retrait de
-
-l’accréditation, les primes pour l’année courante doivent être acquittées dans les
-60 jours, au prorata du temps.
-Art. 9
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er avril 2006.
-
-4
-5
-6
-
-Nouvelle teneur selon le ch. I de l'O du 7 nov. 2007 (RO 2007 5757).
-Nouvelle teneur selon le ch. I de l'O du 7 nov. 2007 (RO 2007 5757).
-Introduit par le ch I de l'O du 7 nov. 2007 (RO 2007 5757).
-
-3
-
-946.513.7
-
-4
-
-Commerce extérieur
+[^1]: RS 946.51
+[^2]: Nouvelle teneur selon le ch. I de l’O du 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3463).
+[^3]: RS 172.041.1
+[^4]: Introduit par le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 5757).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3463).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3463).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3463).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3463).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3463).
