@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 08.05"
 title: "Règlement relatif à la compensation des effets de la progression à froid"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/179634/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/179635/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31842"
 format: "pdf"
 ---
@@ -19,21 +19,20 @@ Tableau historique
 du 30 novembre 2009
 (Entrée en vigueur : 1 er janvier 2010)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 67 de la loi sur l’imposition des personnes physiques, du 27 septembre 2009 (ci-après : la loi),
 arrête :
 
 Chapitre I Adaptation au renchérissement
-Art. 1 (1) Indice de renchérissement
-L'indice de renchérissement est, pour la période fiscale 2011 (année t), de 103,7.
+Art. 1 (2) Indice de renchérissement
+L'indice de renchérissement est, pour la période fiscale 2012 (année t), de 104,2.
 Art. 2 Indexation des barèmes
 1 Le coefficient d’indexation équivaut au quotient de l’indice pour l’année t par l’indice pour l’année de référence fixé à l’article 72, alinéa 4, de la loi.
 2 Les tranches indexées sont arrondies au franc le plus proche.
 
 Chapitre II Barèmes indexés
-Art. 3 Taux de l’impôt sur le revenu (art. 41 de la loi) –
-année fiscale 2011 (1)
-1 L’impôt de base pour une année fiscale est calculé, par tranche, selon le barème ci-après :
+Art. 3 Taux de l’impôt sur le revenu (art. 41 de la loi) – année fiscale 2012 (2)
+1 L'impôt de base pour une année fiscale est calculé, par tranche, selon le barème ci-après :
 Revenu déterminant Taux de la tranche
 F
 
@@ -43,107 +42,113 @@ F
 
 0 à
 
-17 629
+17 714
 
 0,00
 
-17 630 à
+17 715 à
 
-21 240
+21 342
 
 8,00
 
-21 241 à
+21 343 à
 
-23 364
+23 477
 
 9,00
 
-23 365 à
+23 478 à
 
-25 488
+25 611
 
 10,00
 
-25 489 à
+25 612 à
 
-27 612
+27 745
 
 11,00
 
-27 613 à
+27 746 à
 
-32 922
+33 081
 
 12,00
 
-32 923 à
+33 082 à
 
-37 170
+37 349
 
 13,00
 
-37 171 à
+37 350 à
 
-41 419
+41 618
 
 14,00
 
-41 420 à
+41 619 à
 
-45 666
+45 886
 
 14,50
 
-45 667 à
+45 887 à
 
-73 278
+73 632
 
 15,00
 
-73 279 à 120 007
+73 633 à 120 585
 
 15,50
 
-120 008 à 161 424
+120 586 à 162 203
 
 16,00
 
-161 425 à 182 665
+162 204 à 183 546
 
 16,50
 
-182 666 à 261 253
+183 547 à 262 513
 
 17,00
 
-261 254 à 278 246
+262 514 à 279 587
 
 17,50
 
-278 247 à 391 880
+279 588 à 393 770
 
 18,00
 
-391 881 à 613 838
+393 771 à 616 798
 
 18,50
 
-Plus de 613 838
+Plus de 616 798
 
-19,00(1)
+19,00(2)
 
 2 Pour les époux vivant en ménage commun, le taux appliqué à leur revenu est celui qui correspond à 50% de ce dernier.
 3 L’alinéa 2 est également applicable aux contribuables célibataires, veufs, divorcés, séparés de corps ou de fait, qui font ménage commun avec leurs enfants mineurs ou majeurs ou un
 proche qui constituent des charges de famille, au sens de l’article 39, alinéa 2, de la loi, et dont ils assurent pour l’essentiel l’entretien.
-Art. 4 Taux de l’impôt sur la fortune (art. 59 de la loi) –
-année fiscale 2011 (1)
+Art. 4 Taux de l’impôt sur la fortune (art. 59 de la loi) – année fiscale 2012 (2)
 1 La fortune de chaque contribuable célibataire, veuf, séparé de corps ou de fait ou divorcé est divisée en tranches taxées conformément au tableau suivant. Il en est de même de la
 fortune des époux vivant en ménage commun.
 Tranches
+
 F
 
-Taux de la tranche Impôt maximum de la tranche Impôt total
+Taux de la tranche
+
+Impôt maximum
+de la tranche
+
+Impôt total
+
 F
 
 ‰
@@ -152,100 +157,135 @@ F
 
 F
 
-1 à
+1
 
-111 922
+à
+
+112 462
 
 1,75
 
-195,85
+196,80
 
-195,85
+196,80
 
-111 923 à
+112 463
 
-223 844
+à
+
+224 923
 
 2,25
 
-251,80
+253,05
 
-447,65
+449,85
 
-223 845 à
+224 924
 
-335 766
+à
+
+337 385
 
 2,75
 
-307,80
+309,25
 
-755,45
+759,10
 
-335 767 à
+337 386
 
-447 688
+à
+
+449 846
 
 3,00
 
-335,75
+337,40
 
-1 091,20
+1 096,50
 
-447 689 à
+449 847
 
-671 533
+à
+
+674 770
 
 3,25
 
-727,50
+731,00
 
-1 818,70
+1 827,50
 
-671 534 à
+674 771
 
-895 376
+à
+
+899 694
 
 3,50
 
-783,45
+787,25
 
-2 602,15
+2 614,75
 
-895 377 à 1 119 220
+899 695
+
+à
+
+1 124 617
 
 3,75
 
-839,40
+843,45
 
-3 441,55
+3 458,20
 
-1 119 221 à 1 343 064
+1 124 618
+
+à
+
+1 349 540
 
 4,00
 
-895,40
+899,70
 
-4 336,95
+4 357,90
 
-1 343 065 à 1 678 830
+1 349 541
+
+à
+
+1 686 925
 
 4,25
 
-1 427,00
+1 433,90
 
-5 763,95
+5 791,80
 
-plus de 1 678 830
+plus de 1 686 925
 
-4,50(1)
+4,50(2)
 
-2 La fortune de chaque contribuable célibataire, veuf, séparé de corps ou de fait ou divorcé est en outre divisée en tranches soumises à un impôt supplémentaire, conformément
-au tableau suivant. Il en est de même de la fortune des époux vivant en ménage commun.
+2 La fortune de chaque contribuable célibataire, veuf, séparé de corps ou de fait ou divorcé est en outre divisée en tranches soumises à un impôt supplémentaire, conformément au
+tableau suivant. Il en est de même de la fortune des époux vivant en ménage commun.
 Tranches
+
 F
 
-Impôt maximum de la tranche Impôt total Taux de chaque tranche Taux réel du maximum de la tranche
+Impôt maximum
+de la tranche
+
+Impôt total
+
+Taux de
+chaque tranche
+
+Taux réel du maximum
+de la tranche
+
 F
 
 F
@@ -256,9 +296,11 @@ F
 
 ‰
 
-1 à
+1
 
-111 922
+à
+
+112 462
 
 0,00
 
@@ -268,101 +310,127 @@ F
 
 0,0000
 
-111 923 à
+112 463
 
-223 844
+à
 
-12,60
+224 923
 
-12,60
+12,65
+
+12,65
 
 0,1125
 
-0,0563
+0,0562
 
-223 845 à
+224 924
 
-335 766
+à
 
-15,40
+337 385
 
-28,00
+15,45
+
+28,10
 
 0,1375
 
-0,0834
+0,0833
 
-335 767 à
+337 386
 
-447 688
+à
 
-33,60
+449 846
 
-61,60
+33,75
+
+61,85
 
 0,3000
 
-0,1376
+0,1375
 
-447 689 à
+449 847
 
-671 533
+à
 
-72,75
+674 770
 
-134,35
+73,10
+
+134,95
 
 0,3250
 
-0,2001
+0,2000
 
-671 534 à
+674 771
 
-895 376
+à
 
-117,50
+899 694
 
-251,85
+118,10
+
+253,05
 
 0,5250
 
 0,2813
 
-895 377 à 1 119 220
+899 695
 
-125,90
+à
 
-377,75
+1 124 617
+
+126,50
+
+379,55
 
 0,5625
 
 0,3375
 
-1 119 221 à 1 343 064
+1 124 618
 
-179,10
+à
 
-556,85
+1 349 540
+
+179,95
+
+559,50
 
 0,8000
 
 0,4146
 
-1 343 065 à 1 678 830
+1 349 541
 
-285,40
+à
 
-842,25
+1 686 925
+
+286,80
+
+846,30
 
 0,8500
 
 0,5017
 
-1 678 831 à 3 357 661
+1 686 926
 
-1 888,70
+à
 
-2 730,95
+3 373 850
+
+1 897,80
+
+2 744,10
 
 1,1250
 
@@ -370,9 +438,9 @@ F
 
 1,3500
 
-tendant vers 1,3500 (1)
+tendant vers 1,3500 (2)
 
-plus de 3 357 661
+plus de 3 373 850
 
 Il n’est perçu aucun centime additionnel sur cet impôt supplémentaire sur la fortune.
 
@@ -405,8 +473,11 @@ Entrée en vigueur
 01.01.2010
 
 24.11.2010
+23.11.2011
 
 01.01.2011
+01.01.2012
 
 Modifications :
 1. n.t. : 1, 3 (note), 3/1, 4 (note), 4/1 (tableau), 4/2 (tableau)
+2. n.t. : 1, 3 (note), 3/1, 4 (note), 4/1 (tableau), 4/2 (tableau)
