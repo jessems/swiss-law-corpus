@@ -4,8 +4,8 @@ sr: "916.472"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727"
 title: "Verordnung vom 30. Oktober 1985 über die Gebühren des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (Gebührenverordnung BLV)"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20110101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für Veterinärwesen
 916.472
 
 (Gebührenverordnung BVET)1
-vom 30. Oktober 1985 (Stand am 1. Januar 2011)
+vom 30. Oktober 1985 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 7 Absatz 2 des Tierschutzgesetzes vom 16. Dezember 20052,
@@ -25,9 +25,7 @@ Artikel 56 des Tierseuchengesetzes vom 1. Juli 19664,
 Artikel 46a des Regierungs- und Verwaltungsorganisationsgesetzes
 vom 21. März 19975,
 Artikel 65 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 20006 und
-Anhang 11 des Abkommens vom 21. Juni 19997 zwischen der Europäischen
-Gemeinschaft und der Schweizerischen Eidgenossenschaft über den Handel mit
-landwirtschaftlichen Erzeugnissen,8
+Anhang 11 des Abkommens vom 21. Juni 19997 zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über den Handel mit landwirtschaftlichen Erzeugnissen,8
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -515,12 +513,28 @@ Art. 23
 Art. 24
 
 8. Abschnitt:44
-Weiterbildung und Prüfungen für Funktionen im öffentlichen
-Veterinärdienst
+Weiterbildung und Prüfung für Funktionen im öffentlichen
+Veterinärwesen45
 Art. 24a
-1 Das Bundesamt erhebt für die Weiterbildung im öffentlichen Veterinärdienst
-höchstens folgendes Kursgeld:
+1 Das
+
+Bundesamt erhebt für die Weiterbildung im öffentlichen Veterinärwesen
+höchstens folgende Gebühr:46
 Fr.
+
+42
+43
+44
+
+45
+
+46
+
+47
+
+48
+
+8
 
 a.
 
@@ -540,11 +554,39 @@ für amtliche Fachexpertinnen und Fachexperten
 
 2500.–
 
-d.
-
-für amtliche Fachassistentinnen und Fachassistenten
+d.47 für amtliche Fachassistentinnen und Fachassistenten
+Schlachttier- und Fleischuntersuchung
 
 1000.–
+
+e.48 für amtliche Fachassistentinnen und Fachassistenten
+für weitere Aufgaben
+
+1000.–
+
+Aufgehoben durch Ziff. I der V vom 27. Aug. 2008, mit Wirkung seit 1. Okt. 2008
+(AS 2008 4193).
+Aufgehoben durch Ziff. I der V vom 8. März 2002 (AS 2002 1422).
+Eingefügt durch Ziff. I der Fleischhygieneverordnung vom 1. März 1995 (AS 1995 1666).
+Fassung gemäss Anhang 2 Ziff. 6 der V vom 24. Jan. 2007 über die Aus-, Weiter- und
+Fortbildung der Personen im öffentlichen Veterinärdienst, in Kraft seit 1. April 2007
+(AS 2007 561).
+Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und
+Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012
+(AS 2011 5803).
+Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und
+Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012
+(AS 2011 5803).
+Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und
+Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012
+(AS 2011 5803).
+Eingefügt durch Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und
+Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012
+(AS 2011 5803).
+
+Gebühren des Bundesamtes für Veterinärwesen
+
+916.472
 
 2 Es erhebt für die Prüfung folgende Gebühren:
 
@@ -566,41 +608,89 @@ für amtliche Fachexpertinnen und Fachexperten
 
 600.–
 
-d.
-
-für amtliche Fachassistentinnen und Fachassistenten
-(vorbehältlich Bst. e)
+d.49 für amtliche Fachassistentinnen und Fachassistenten
+Schlachttier- und Fleischuntersuchung
 
 400.–
 
-e.
+e.50 für amtliche Fachassistentinnen und Fachassistenten
+für weitere Aufgaben
 
-für amtliche Fachassistentinnen und Fachassistenten,
-die nur Trichinellenkontrollen machen
-
-100.–
+400.–
 
 3 Es erhebt für das Ausstellen des Fähigkeitszeugnisses nach bestandener Prüfung
 
 eine Gebühr von 50 Franken.
 
-42
-43
-44
+9. Abschnitt:51 Benutzung des Informationssystems E-Tierversuche
+Art. 24b
+1 Das Bundesamt erhebt für die Benutzung des Informationssystems E-Tierversuche
 
-8
+von den Kantonen folgende Gebühren:
+Fr.
 
-Aufgehoben durch Ziff. I der V vom 27. Aug. 2008, mit Wirkung seit 1. Okt. 2008
-(AS 2008 4193).
-Aufgehoben durch Ziff. I der V vom 8. März 2002 (AS 2002 1422).
-Eingefügt durch Ziff. I der Fleischhygieneverordnung vom 1. März 1995 (AS 1995 1666).
-Fassung gemäss Anhang 2 Ziff. 6 der V vom 24. Jan. 2007 über die Aus-, Weiter- und
-Fortbildung der Personen im öffentlichen Veterinärdienst, in Kraft seit 1. April 2007
-(AS 2007 561).
+a.
 
-Gebühren des Bundesamtes für Veterinärwesen
+Abwicklung von Bewilligungen für Tierversuche oder
+Versuchstierhaltungen, einschliesslich Berichte
+
+200.– bis 300.–
+
+b.
+
+Abwicklung von Bewilligungen für die Ergänzung eines
+Tierversuchs oder einer Versuchstierhaltung
+
+60.– bis 80.–
+
+c.
+
+Abwicklung von Entscheiden zu belasteten Linien und
+Stämmen (Art. 127 TSchV)
+
+200.– bis 300.–
+
+d.
+
+Abwicklung von Ergänzungen zu Entscheiden zu belasteten
+Linien und Stämmen (Art. 127 TSchV)
+
+60.– bis 80.–
+
+e.
+
+jährlich für die Akkreditierung einer Person einschliesslich
+des fortlaufenden Managements der Aus-, Weiter- und
+Fortbildung
+
+60.– bis 80.–
+
+2 Übernimmt das Bundesamt die Aufgaben eines Kantons, der selbst nicht mit dem
+
+Informationssystem E-Tierversuche arbeitet, so beträgt die Gebühr das Zweifache
+des Betrages nach Absatz 1.
+
+49
+
+50
+
+51
+
+Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und
+Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012
+(AS 2011 5803).
+Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und
+Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012
+(AS 2011 5803).
+Eingefügt durch Anhang 2 Ziff. 2 der V vom 1. Sept. 2010 über das elektronische
+Informationssystem zur Verwaltung der Tierversuche, in Kraft seit 1. Jan. 2012
+(AS 2010 3953).
+
+9
 
 916.472
+
+Landwirtschaft
 
 3. Kapitel: Schlussbestimmungen
 Art. 25
@@ -611,27 +701,30 @@ Es werden aufgehoben:
 1.
 
 die Gebührenverordnung des Bundesamtes für Veterinärwesen vom 13. Juni
-197745;
+197752;
 
 2.
 
-der Gebührentarif vom 1. April 197246 für die grenztierärztliche Untersuchung von vorübergehend in die Bundesrepublik Deutschland oder nach Österreich ausgeführtem Sömmerungs- und Winterungsvieh.
+der Gebührentarif vom 1. April 197253 für die grenztierärztliche Untersuchung von vorübergehend in die Bundesrepublik Deutschland oder nach
+Österreich ausgeführtem Sömmerungs- und Winterungsvieh.
 
 Art. 26
 
 Übergangsbestimmung
 
 Für Dienstleistungen, die vor dem Inkrafttreten dieser Verordnung erbracht worden
-sind, gilt die bisherige Gebührenverordnung47.
+sind, gilt die bisherige Gebührenverordnung54.
 Art. 27
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1986 in Kraft.
 
-45
-46
-47
+52
+53
+54
+
+10
 
 [AS 1977 1230, 1979 2634 Art. 2 Ziff. 7, 1981 1248 Art. 24 Ziff. 2,
 1986 1408 Art. 72 Ziff. 5]
@@ -639,17 +732,20 @@ Diese Verordnung tritt am 1. Januar 1986 in Kraft.
 [AS 1977 1230, 1979 2634 Art. 2 Ziff. 7, 1981 1248 Art. 24 Ziff. 2,
 1986 1408 Art. 72 Ziff. 5]
 
-9
+Gebühren des Bundesamtes für Veterinärwesen
 
 916.472
+Anhang55
 
-Landwirtschaft
-
-Anhang48
-
-48
-
-10
+55
 
 Eingefügt durch Ziff. II der V vom 8. März 2002 (AS 2002 1422). Aufgehoben durch
 Ziff. I der V vom 18. April 2007, mit Wirkung seit 1. Juli 2007 (AS 2007 2785).
+
+11
+
+916.472
+
+12
+
+Landwirtschaft
