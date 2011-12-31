@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/882"
 title: "Ordinanza del 27 ottobre 2010 sulla protezione dei vegetali (OPV)"
 short: "OPV"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/882/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-882-20110101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/882/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-882-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione dei vegetali
 916.20
 
 (OPV)
-del 27 ottobre 2010 (Stato 1° gennaio 2011)
+del 27 ottobre 2010 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 148a capoverso 3, 149 capoverso 2, 152, 153, 168, 177 e 180
@@ -7268,11 +7268,10 @@ flavescence dorée MLO.
 
 Zona(e) protetta(e)
 
-916.20
-
 Protezione dei vegetali
 
-Allegato 5
+916.20
+Allegato 527
 (art. 2, 8–10, 15, 25, 29 e 32)
 
 Parte A
@@ -7292,7 +7291,7 @@ Vegetali e prodotti vegetali
 Vegetali di Abies Mill., Cedrus Trew, Larix Mill., Picea A. Dietr., Pinus L.,
 Pseudotsuga Carr. e Tsuga Carr., ad eccezione dei frutti e delle sementi,
 originari delle zone delimitate del Portogallo conformemente alla decisione
-della Commissione europea 2006/133/CE27.
+della Commissione europea 2006/133/CE28.
 
 1.1
 
@@ -7334,7 +7333,10 @@ e
 b. corrisponde a una delle seguenti descrizioni:
 
 27
+28
 
+Aggiornata dal n. 17 dell’all. 3 all’O del 22 giu. 2010 concernente la modifica della tariffa
+doganale, in vigore dal 1° gen. 2012 (RU 2011 3331).
 Vedi nota a piè di pagina relativa al n. 3.1 dell'all. 4 pt. A sez. II.
 
 99
@@ -7347,7 +7349,7 @@ Codice NC
 
 4401.10 00
 4401.22 00
-ex 4401.30 00
+ex 4401.39 00
 4403.10 00
 ex 4403.99
 
@@ -7368,7 +7370,7 @@ conservazione, anche scortecciato, privato dell’alburno o
 squadrato
 Legno grezzo, diverso da quello di conifere, esclusi i legni
 tropicali definiti nella nota 1 di sottovoci del capitolo 44 della
-tariffa doganale28 e altri legni tropicale, quercia (Quercus
+tariffa doganale29 e altri legni tropicale, quercia (Quercus
 spp.) e faggio (Fagus spp.), anche scortecciato, privato
 dell’alburno o squadrato, non trattato con tinte, creosoto o
 altri agenti di conservazione
@@ -7384,7 +7386,7 @@ testa, di spessore superiore a 6 mm
 1.8
 
 Legname e cortecce isolate di conifere (Coniferales), escluse quelle di Thuja
-L., originari delle zone delimitate del Portogallo29 conformemente alla decisione della Commissione europea 2006/133/CE30.
+L., originari delle zone delimitate del Portogallo30 conformemente alla decisione della Commissione europea 2006/133/CE31.
 
 2.
 
@@ -7402,10 +7404,10 @@ ad eccezione delle sementi di Abies Mill., Apium graveolens L., Argyranthemum sp
 Gerbera Cass., Gypsophila L., tutte le varietà di ibridi della Nuova Guinea
 di Impantiens L., Lactuca spp., Larix Mill., Leucanthemum L., Lupinus L.,
 
-28
 29
-
 30
+
+31
 
 100
 
@@ -7588,8 +7590,8 @@ Codice NC
 ex
 ex
 
-4401.30 00
-4401.30 00
+4401.39 00
+4401.39 00
 4403.10 00
 
 ex
@@ -7920,7 +7922,7 @@ Allegato 10
 
 Esigenze per il trattamento e la marchiatura dei materiali
 da imballaggio in legno non lavorato
-(secondo la norma internazionale FAO per le misure fitosanitarie n. 1531)
+(secondo la norma internazionale FAO per le misure fitosanitarie n. 1532)
 
 1
 
@@ -7966,7 +7968,7 @@ Deve essere apposta in maniera chiaramente visibile.
 
 Non deve contenere i colori rosso e arancione.
 
-31
+32
 
 110
 
