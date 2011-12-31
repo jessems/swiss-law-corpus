@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.051"
 title: "LOI sur l'action sociale vaudoise"
 lang: "fr"
-version: "2011-10-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/1b327caf-240e-4eae-875d-23c7c793d19b/html"
+version: "2012-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a711e19f-fd14-4ef7-aa09-84ca779d6b14/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21037"
 format: "portal-html"
 ---
@@ -170,9 +170,9 @@ décrète
 
 <sup>2</sup> Le CSIR est compétent pour appliquer l'action sociale :
 
-- a. aux personnes réfugiées statutaires au bénéfice d'une autorisation de séjour ou d'établissement depuis moins de cinq ans dès la décision d'octroi d'asile ;
-- b. aux personnes réfugiées au bénéfice d'une admission provisoire depuis moins de cinq ans ;
-- c. aux personnes apatrides au bénéfice d'une autorisation de séjour ou d'une admission provisoire depuis moins de cinq ans dès la reconnaissance de leur statut.
+- a. aux personnes réfugiées statutaires et apatrides au bénéfice d'une autorisation de séjour ou d'établissement au maximum durant cinq ans dès la date d'entrée en Suisse ;
+- b. aux personnes réfugiées au bénéfice d'une admission provisoire au maximum durant sept ans dès la date d'entrée en Suisse ;
+- c. aux personnes apatrides au bénéfice d'une admission provisoire au maximum durant sept ans dès la date d'entrée en Suisse.
 
 ###### Art. 17 Organisation
 
@@ -271,25 +271,25 @@ décrète
 
 ###### Art. 31 Définition[^20]
 
-<sup>1</sup> La prestation financière est composée d'un montant forfaitaire et d'un supplément correspondant au loyer effectif dans les limites fixées par le règlement[^21] .
+<sup>1</sup> La prestation financière est composée d'un montant forfaitaire pour l'entretien, d'un montant forfaitaire destiné à couvrir les frais particuliers pour les adultes et d'un supplément correspondant au loyer effectif dans les limites fixées par le règlement[^21] .
 
 <sup>1bis</sup> …
 
-<sup>2</sup> La prestation financière est accordée dans les limites d'un barème établi par le règlement, après déduction des ressources du requérant, de son conjoint ou partenaire enregistré ou de la personne qui mène de fait une vie de couple avec lui et de ses enfants à charge.
+<sup>2</sup> La prestation financière est accordée dans les limites d'un barème établi par le règlement, après déduction des ressources du requérant, de son conjoint ou partenaire enregistré ou de la personne qui mène de fait une vie de couple avec lui et de ses enfants mineurs à charge.
 
-<sup>2bis</sup> Le barème peut prévoir des limites inférieures s'agissant du loyer effectif et du montant forfaitaire alloués aux jeunes adultes âgés de 18 à 25 ans révolus, vivant seuls, sans charge de famille et sans activité lucrative. Le montant forfaitaire ne peut toutefois être inférieur au forfait pour l'entretien recommandé par la Conférence suisse des institutions d'action sociale (CSIAS).
+<sup>2bis</sup> Le barème peut prévoir des limites inférieures s'agissant du montant forfaitaire pour l'entretien alloué aux jeunes adultes âgés de 18 à 25 ans révolus, vivant seuls, sans charge de famille et sans activité lucrative, ainsi qu'un montant forfaitaire pour le loyer et les charges. Le montant forfaitaire pour l'entretien ne peut toutefois être inférieur au forfait pour l'entretien recommandé par la Conférence suisse des institutions d'action sociale (CSIAS).
 
 <sup>2ter</sup> Le barème peut prévoir un supplément forfaitaire lorsque le jeune adulte visé par l'alinéa 2bis est inscrit à l'ORP ou effectue une mesure d'insertion sociale ou professionnelle, ou un stage non rémunéré.
 
-<sup>3</sup> Une franchise est prise en compte lors de la déduction de ces ressources lorsque celles-ci proviennent d'une activité lucrative, à condition que cette activité ne constitue pas une mesure d'insertion professionnelle. Le règlement fixe les modalités et le montant de la franchise.
+<sup>3</sup> Une franchise est prise en compte lors de la déduction de ces ressources lorsque celles-ci proviennent d'une activité lucrative, à condition que cette activité ne constitue pas une mesure d'insertion sociale ou professionnelle. Le règlement fixe les modalités et le montant de la franchise.
 
 ###### Art. 32 Limites de fortune[^22]
 
 <sup>1</sup> Cette prestation financière est versée selon les conditions de ressources prévues par la Conférence suisse des institutions d'action sociale (CSIAS).
 
-###### Art. 33 Frais particuliers et charges[^23]
+###### Art. 33 Frais hors forfait[^23]
 
-<sup>1</sup> Selon les cas, certaines charges peuvent être déduites du revenu et des frais particuliers peuvent être payés en raison de problèmes en relation, notamment, avec l'état de santé, la situation économique, professionnelle et familiale du bénéficiaire.
+<sup>1</sup> Les frais d'acquisition de revenu et d'insertion, de santé, de logement et les frais relatifs aux enfants mineurs dans le ménage, dûment justifiés, peuvent être payés en sus des forfaits entretien et frais particuliers.
 
 ###### Art. 34 Bénéficiaires
 
@@ -379,7 +379,7 @@ décrète
 
 <sup>1</sup> L'obligation de remboursement se prescrit par dix ans à compter du jour où la dernière prestation a été versée. A l'égard des héritiers de la personne aidée, l'obligation de remboursement se prescrit par une année dès la dévolution de la succession.
 
-<sup>2</sup> Lorsqu'un bénéficiaire a induit en erreur l'autorité compétente sur sa situation financière, le délai de prescription court dès que l'erreur a été découverte. Toutefois la prescription est acquise dans tous les cas après vingt ans à compter du jour où la dernière prestation a été versée.
+<sup>2</sup> …
 
 ###### Art. 45 Sanctions[^33]
 
@@ -393,9 +393,9 @@ décrète
 
 ###### Art. 46 Subrogation[^35]
 
-<sup>1</sup> Le bénéficiaire qui a déposé ou qui dépose une demande de prestations d'assurances sociales ou privées ou d'avances sur pensions alimentaires ou de bourses d'études en informe sans délai l'autorité compétente. Si ces prestations d'assurance sont octroyées rétroactivement, le bénéficiaire est tenu de restituer les montants reçus au titre de prestations du RI (y compris les frais particuliers ou circonstanciels).
+<sup>1</sup> Le bénéficiaire qui a déposé ou qui dépose une demande de prestations d'assurances sociales ou privées ou d'avances sur pensions alimentaires ou de bourses d'études ou de prestations complémentaires cantonales pour famille ou de prestations cantonales de la rente-pont en informe sans délai l'autorité compétente. Si ces prestations d'assurance sont octroyées rétroactivement, les montants reçus au titre de prestations du RI sont considérés comme des avances et le bénéficiaire est tenu de les restituer (y compris les frais particuliers ou exceptionnels).
 
-<sup>2</sup> L'autorité ayant octroyé le RI est subrogée dans les droits du bénéficiaire à concurrence des montants versés par elle.
+<sup>2</sup> L'autorité ayant octroyé le RI est subrogée dans les droits du bénéficiaire à concurrence des montants versés par elle et peut demander aux assurances concernées que les arrérages des rentes soient versés en ses mains jusqu'à concurrence des prestations allouées.
 
 <sup>3</sup> L'Etat est subrogé aux droits des bénéficiaires créanciers de contributions au titre de l'obligation d'entretien ou de la dette alimentaire.
 
