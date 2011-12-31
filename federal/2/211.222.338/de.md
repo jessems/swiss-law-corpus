@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1977/1931_1931_1931"
 title: "Verordnung vom 19. Oktober 1977 über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO)"
 short: "PAVO"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1931_1931_1931/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1931_1931_1931-20080101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1931_1931_1931/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1931_1931_1931-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ zur Adoption
 211.222.338
 
 (PAVO)1
-vom 19. Oktober 1977 (Stand am 1. Januar 2008)
+vom 19. Oktober 1977 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 316 Absatz 2 des Zivilgesetzbuches (ZGB)2,
@@ -84,8 +84,7 @@ im Bereich der Familien-, Heim- und Tagespflege die Vormundschaftsbehörde am Or
 
 b.
 
-im Bereich der Aufnahme zur Adoption die nach Artikel 316 Absatz 1bis
-ZGB bezeichnete einzige Behörde im Wohnsitzkanton des Gesuchstellers.
+…7
 
 2 Die Kantone können die Aufgaben nach Absatz 1 Buchstabe a anderen geeigneten
 
@@ -119,7 +118,7 @@ Bewilligungspflicht
 
 als drei Monate oder für unbestimmte Zeit entgeltlich oder unentgeltlich zur Pflege
 und Erziehung in seinen Haushalt aufnehmen will, benötigt eine Bewilligung der
-Behörde.7
+Behörde.8
 2 Die Bewilligungspflicht besteht auch:
 
 a.
@@ -133,14 +132,16 @@ wenn es das Wochenende nicht in der Pflegefamilie verbringt.
 3 Die Kantone können die Bewilligungspflicht für die Aufnahme verwandter Kinder
 
 aufheben.
-
 6
 7
+8
 
 2
 
 Fassung gemäss Ziff. I der V vom 29. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4167).
+Aufgehoben durch Anhang Ziff. II 1 der Adoptionsverordnung vom 29. Juni 2011, mit
+Wirkung seit 1. Jan. 2012 (AS 2011 3637).
 Fassung gemäss Ziff. I der V vom 29. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4167).
 
@@ -158,11 +159,11 @@ nossen nach Persönlichkeit, Gesundheit und erzieherischer Eignung sowie nach de
 Wohnverhältnissen für gute Pflege, Erziehung und Ausbildung des Kindes Gewähr
 bieten und das Wohl anderer im der Pflegefamilie lebender Kinder nicht gefährdet
 wird.
-2 und 3 ...8
+2 und 3 …9
+
+Art. 610
 
 Aufnahme ausländischer Kinder
-
-Art. 69
 
 1 Wird keine Adoption angestrebt, so kann ein ausländisches Kind, das bisher im
 
@@ -180,13 +181,20 @@ Pflegeeltern müssen sich schriftlich verpflichten, ohne Rücksicht auf die
 Entwicklung des Pflegeverhältnisses für den Unterhalt des Kindes in der Schweiz
 wie für den eines eigenen aufzukommen und dem Gemeinwesen die Kosten zu
 ersetzen, die es an ihrer Stelle für den Unterhalt des Kindes getragen hat.
-Art. 6a10
+Art. 6a11
 
-Art. 6b11
+Art. 6b12
 
 Erleichterte Aufnahme ausländischer Kinder
 
-Die Voraussetzungen nach Artikel 6 gelten nicht für die Aufnahme eines ausländischen Kindes, das bisher im Ausland gelebt hat, wenn:12
+Die Voraussetzungen nach Artikel 6 gelten nicht für die Aufnahme eines ausländischen Kindes, das bisher im Ausland gelebt hat, wenn:13
+
+9
+10
+11
+12
+13
+
 a.
 
 seine Eltern eine Aufenthalts- oder Niederlassungsbewilligung in der
@@ -195,19 +203,6 @@ Schweiz besitzen;
 b.
 
 es auf Anordnung oder durch Vermittlung einer Bundesbehörde untergebracht wird.
-
-Art. 7
-
-Untersuchung
-
-1 Die Behörde hat die Verhältnisse in geeigneter Weise, vorab durch Hausbesuche
-
-und nötigenfalls unter Beizug von Sachverständigen, abzuklären.
-8
-9
-10
-11
-12
 
 Aufgehoben durch Ziff. I der V vom 29. Nov. 2002 (AS 2002 4167).
 Fassung gemäss Ziff. I der V vom 29. Nov. 2002, in Kraft seit 1. Jan. 2003
@@ -221,10 +216,16 @@ Fassung gemäss Ziff. I der V vom 29. Nov. 2002, in Kraft seit 1. Jan. 2003
 3
 
 211.222.338
+Art. 7
 
 Ergänzungs- und Ausführungserlasse zum ZGB
 
-2 ...13
+Untersuchung
+
+1 Die Behörde hat die Verhältnisse in geeigneter Weise, vorab durch Hausbesuche
+
+und nötigenfalls unter Beizug von Sachverständigen, abzuklären.
+2 …14
 
 Art. 8
 
@@ -236,12 +237,12 @@ Bewilligung
 mit Auflagen und Bedingungen verbunden werden.
 3 Das Kind muss gegen die Folgen von Krankheit, Unfall und Haftpflicht angemes-
 
-sen versichert werden.14
+sen versichert werden.15
 4 Die Bewilligung für die Aufnahme eines ausländischen Kindes, das bisher im
 
 Ausland gelebt hat (Art. 6), wird erst wirksam, wenn das Visum erteilt oder die
-Aufenthaltsbewilligung zugesichert ist (Art. 8a).15
-Art. 8a16
+Aufenthaltsbewilligung zugesichert ist (Art. 8a).16
+Art. 8a17
 
 Kantonale Ausländerbehörde
 
@@ -252,7 +253,7 @@ kantonalen Ausländerbehörde.
 2 Die kantonale Ausländerbehörde entscheidet über das Visum oder die Zusicherung
 
 der Aufenthaltsbewilligung für das Kind und teilt ihren Entscheid der Behörde mit.
-Art. 8b17
+Art. 8b18
 
 Meldepflicht
 
@@ -269,18 +270,12 @@ Kindes.
 2 Sie haben auch den gesetzlichen Vertreter oder den Versorger von wichtigen Vor-
 
 kommnissen zu benachrichtigen.
-Art. 10
 
-Aufsicht
-
-1 Die Behörde bezeichnet eine geeignete Person, welche die Pflegefamilie sooft als
-
-nötig, jährlich aber wenigstens einmal besucht.
-13
 14
 15
 16
 17
+18
 
 4
 
@@ -295,8 +290,15 @@ der V vom 29. Nov. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 4167).
 
 Aufnahme von Kindern zur Pflege und zur Adoption
 
+Art. 10
+
 211.222.338
 
+Aufsicht
+
+1 Die Behörde bezeichnet eine geeignete Person, welche die Pflegefamilie sooft als
+
+nötig, jährlich aber wenigstens einmal besucht.
 2 Der Besucher vergewissert sich, ob die Voraussetzungen für die Weiterführung des
 
 Pflegeverhältnisses erfüllt sind; er berät die Pflegeeltern und hilft ihnen, Schwierigkeiten zu überwinden.
@@ -305,7 +307,7 @@ Pflegeverhältnisses erfüllt sind; er berät die Pflegeeltern und hilft ihnen, 
 oder Versorger genügend überwacht wird, oder erscheint eine Gefährdung aus andern Gründen ausgeschlossen so kann die Behörde die Besuche aussetzen.
 4 Die Behörde wacht darüber, dass die gesetzliche Vertretung des Kindes ordnungs-
 
-gemäss geregelt ist.18
+gemäss geregelt ist.19
 Art. 11
 
 Widerruf der Bewilligung
@@ -316,46 +318,29 @@ chen Vertreter oder dem Versorger nicht behoben werden und erscheinen andere
 Massnahmen zur Abhilfe nutzlos, so entzieht die Behörde die Bewilligung und fordert den gesetzlichen Vertreter oder den Versorger auf, das Kind binnen angemessener Frist anderswo unterzubringen.
 2 Bleibt diese Aufforderung erfolglos, so benachrichtigt die Behörde die Vormund-
 
-schaftsbehörde am Wohnsitz und gegebenenfalls am Aufenthaltsort des Kindes (Art.
-315 ZGB19 ).
+schaftsbehörde am Wohnsitz und gegebenenfalls am Aufenthaltsort des Kindes
+(Art. 315 ZGB).
 3 Liegt Gefahr im Verzug, so nimmt die Behörde das Kind unter Anzeige an die
 
 Vormundschaftsbehörde sofort weg und bringt es vorläufig anderswo unter.
 
-2a Abschnitt:20 Aufnahme zur Adoption
-Art. 11a
+2a Abschnitt:20 …
+Art. 11a–11j
+Aufgehoben
 
-Bewilligungspflicht
+3. Abschnitt: Tagespflege
+Art. 12
+1 Wer sich allgemein anbietet, Kinder unter zwölf Jahren gegen Entgelt regelmässig
 
-Wer ein Kind zur Adoption aufnimmt, benötigt eine Bewilligung der Behörde.
-Art. 11b
+tagsüber in seinem Haushalt zu betreuen, muss dies der Behörde melden.
 
-Voraussetzungen für die Bewilligung
-
-1 Die Bewilligung darf nur erteilt werden, wenn:
-
-a.
-
-die künftigen Adoptiveltern und ihre Hausgenossen nach Persönlichkeit, Gesundheit und erzieherischer Eignung sowie nach den Wohnverhältnissen für
-gute Pflege, Erziehung und Ausbildung des Kindes Gewähr bieten und das
-Wohl anderer Kinder der künftigen Adoptiveltern nicht gefährdet wird; und
-
-b.
-
-der Adoption keine rechtlichen Hindernisse entgegenstehen und die gesamten Umstände, namentlich die Beweggründe der künftigen Adoptiveltern,
-erwarten lassen, dass die Adoption dem Wohl des Kindes dient.
-
-2 Der Eignung der künftigen Adoptiveltern ist besondere Beachtung zu schenken,
-
-wenn Umstände vorliegen, die ihre Aufgabe erschweren können, namentlich wenn:
-18
 19
 20
 
 Eingefügt durch Ziff. I der V vom 21. Dez. 1988 (AS 1989 54).
-SR 210
-Eingefügt durch Ziff. I der V vom 29. Nov. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 4167).
+Eingefügt durch Ziff. I der V vom 29. Nov. 2002 (AS 2002 4167). Aufgehoben durch
+Anhang Ziff. II 1 der Adoptionsverordnung vom 29. Juni 2011, mit Wirkung seit
+1. Jan. 2010 (AS 2011 3637).
 
 5
 
@@ -363,209 +348,6 @@ Eingefügt durch Ziff. I der V vom 29. Nov. 2002, in Kraft seit 1. Jan. 2003
 
 Ergänzungs- und Ausführungserlasse zum ZGB
 
-a.
-
-zu befürchten ist, dass das Kind wegen seines Entwicklungsstandes oder seines Alters, insbesondere wenn es älter als sechs Jahre ist, Schwierigkeiten
-haben könnte, sich in die neue Umgebung einzuleben;
-
-b.
-
-das Kind körperlich oder geistig behindert ist;
-
-c.
-
-gleichzeitig mehrere Kinder aufgenommen werden sollen;
-
-d.
-
-bereits mehrere Kinder in der Familie leben.
-
-3 Das Interesse des Kindes wird besonders gewürdigt, wenn:
-
-a.
-
-der Altersunterschied zwischen dem Kind und dem künftigen Adoptivvater
-oder der künftigen Adoptivmutter mehr als vierzig Jahre beträgt;
-
-b.
-
-die Adoptivbewerberin oder der Adoptivbewerber nicht verheiratet ist oder
-nicht mit dem Ehegatten gemeinschaftlich adoptieren kann.
-
-Art. 11c
-
-Zusätzliche Bewilligungsvoraussetzungen für die Aufnahme eines
-Kindes aus dem Ausland
-
-1 Soll ein Kind, das bisher im Ausland gelebt hat, zur späteren Adoption aufgenom-
-
-men werden, so müssen die künftigen Adoptiveltern zusätzlich zu den Voraussetzungen nach Artikel 11b bereit sein, das Kind in seiner Eigenart anzunehmen und es
-entsprechend seinem Alter mit seinem Herkunftsland vertraut zu machen.
-2 Es müssen ferner vorliegen:
-
-a.
-
-ein ärztlicher Bericht über die Gesundheit des Kindes;
-
-b.
-
-ein Bericht, der die bisherige Lebensgeschichte des Kindes, soweit sie bekannt ist, darstellt;
-
-c.
-
-die Zustimmung der Eltern des Kindes zur Adoption oder die Erklärung
-einer Behörde seines Herkunftslandes, weshalb diese Zustimmung nicht beigebracht werden kann;
-
-d.
-
-die Erklärung einer nach dem Recht des Herkunftslandes des Kindes zuständigen Behörde, dass es Pflegeeltern in der Schweiz anvertraut werden darf.
-
-3 Sind die Unterlagen nach Absatz 2 nicht in einer schweizerischen Amtssprache
-
-abgefasst, so kann die Behörde eine Übersetzung verlangen.
-Art. 11d
-
-Untersuchung
-
-Die Behörde lässt die Verhältnisse in geeigneter Weise abklären:
-a.
-
-durch eine Person, die Sachverstand in Sozialarbeit oder Psychologie und
-Berufserfahrung im Pflegekinder- oder Adoptionswesen hat; oder
-
-b.
-
-durch eine geeignete Adoptionsvermittlungsstelle.
-
-Art. 11e
-
-Vorbereitungskurs
-
-Die Behörde kann den künftigen Adoptiveltern den Besuch eines geeigneten Vorbereitungskurses empfehlen.
-
-6
-
-Aufnahme von Kindern zur Pflege und zur Adoption
-
-Art. 11f
-
-211.222.338
-
-Bewilligung
-
-1 Die künftigen Adoptiveltern müssen die Bewilligung vor der Aufnahme des Kin-
-
-des einholen.
-2 Die
-
-Bewilligung kann befristet und mit Bedingungen und Auflagen verknüpft
-werden.
-
-3 Das Kind muss gegen die Folgen von Krankheit, Unfall und Haftpflicht angemes-
-
-sen versichert werden.
-4 Bei der Aufnahme von Kindern aus dem Ausland muss die Behörde auf die Unter-
-
-haltspflicht nach Artikel 20 BG-HAÜ aufmerksam machen.
-5 Die Bewilligung für die Aufnahme eines ausländischen Kindes wird erst wirksam,
-
-wenn das Visum erteilt oder die Aufenthaltsbewilligung zugesichert ist.
-Art. 11g
-
-Vorläufige Bewilligung zur Aufnahme eines Kindes,
-das bisher im Ausland gelebt hat
-
-1 Erfüllen die künftigen Adoptiveltern die Voraussetzungen der Artikel 11b und 11c
-
-Absatz 1, so kann ihnen die Aufnahme eines Kindes, das bisher im Ausland gelebt
-hat, zur Adoption vorläufig bewilligt werden, auch wenn das Kind noch nicht bestimmt ist.
-2 Die künftigen Adoptiveltern müssen im Gesuch angeben:
-
-a.
-
-das Herkunftsland des Kindes;
-
-b.
-
-die schweizerische oder ausländische Stelle oder Person, deren Hilfe bei der
-Suche nach dem Kind in Anspruch genommen werden soll;
-
-c.
-
-Bedingungen in Bezug auf das Alter des Kindes;
-
-d.
-
-allfällige Bedingungen in Bezug auf Geschlecht oder Gesundheit des
-Kindes.
-
-3 Die vorläufige Bewilligung kann befristet und mit Bedingungen und Auflagen
-
-verknüpft werden.
-4 Das Kind darf von den künftigen Adoptiveltern in der Schweiz erst aufgenommen
-
-werden, wenn das Visum erteilt oder die Aufenthaltsbewilligung zugesichert ist.
-5 Die Behörde entscheidet nach der Einreise des Kindes, ob die Bewilligung endgül-
-
-tig erteilt wird.
-Art. 11h
-
-Kantonale Ausländerbehörde
-
-1 Die Behörde überweist die vorläufige oder die endgültige Bewilligung zur Auf-
-
-nahme eines ausländischen Kindes, das bisher im Ausland gelebt hat, mit ihrem
-Bericht über die künftige Adoptivfamilie der kantonalen Ausländerbehörde.
-2 Die kantonale Ausländerbehörde entscheidet über das Visum oder die Zusicherung
-
-der Aufenthaltsbewilligung für das Kind. Sie teilt ihren Entscheid der Behörde mit.
-3 Liegt nur eine vorläufige Bewilligung vor, so darf die kantonale Ausländerbehörde
-
-oder, mit ihrem Einverständnis, die schweizerische Vertretung im Herkunftsland des
-7
-
-211.222.338
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
-Kindes das Visum oder die Zusicherung der Aufenthaltsbewilligung erst ausstellen,
-wenn sie festgestellt hat, dass:
-a.
-
-die Unterlagen nach Artikel 11c Absatz 2 vorliegen;
-
-b.
-
-allfällige Bedingungen und Auflagen erfüllt sind;
-
-c.
-
-die künftigen Adoptiveltern der Aufnahme des Kindes schriftlich zugestimmt haben.
-
-Art. 11i
-
-Meldepflicht
-
-1 Die künftigen Adoptiveltern müssen der Behörde innerhalb von zehn Tagen die
-
-Einreise des Kindes melden.
-2 Die
-
-Behörde benachrichtigt die Vormundschaftsbehörde im Hinblick auf die
-Ernennung eines Vormundes (Art. 18 BG-HAÜ) und gegebenenfalls die kantonale
-Ausländerbehörde.
-Art. 11j
-
-Verweis
-
-Die Artikel 9–11 gelten sinngemäss für die Änderung der Verhältnisse, die Aufsicht
-und den Widerruf der Bewilligung.
-
-3. Abschnitt: Tagespflege
-Art. 12
-1 Wer sich allgemein anbietet, Kinder unter zwölf Jahren gegen Entgelt regelmässig
-
-tagsüber in seinem Haushalt zu betreuen, muss dies der Behörde melden.
 2 Die Aufsicht der Behörde richtet sich sinngemäss nach den Bestimmungen über
 
 die Familienpflege (Art. 5 und 10).
@@ -581,9 +363,6 @@ Bewilligungspflicht
 1 Einer Bewilligung der Behörde bedarf der Betrieb von Einrichtungen, die dazu
 
 bestimmt sind,
-
-8
-
 a.
 
 mehrere Unmündige zur Erziehung, Betreuung, Ausbildung, Beobachtung
@@ -592,10 +371,6 @@ oder Behandlung tags- und nachtsüber aufzunehmen;
 b.
 
 mehrere Kinder unter zwölf Jahren regelmässig tagsüber zur Betreuung aufzunehmen (Kinderkrippen, Kinderhorte u. dgl.).
-
-Aufnahme von Kindern zur Pflege und zur Adoption
-
-211.222.338
 
 2 Von der Bewilligungspflicht sind ausgenommen:
 
@@ -625,9 +400,10 @@ Art. 14
 
 Bewilligungsgesuch
 
-1 Das Gesuch muss alle sachdienlichen, mindestens aber folgende Angaben ent-
+1 Das Gesuch muss alle sachdienlichen, mindestens aber folgende Angaben enthalten:
 
-halten:
+6
+
 a.
 
 Zweck, rechtliche Form und finanzielle Grundlage des Heims;
@@ -644,6 +420,10 @@ Personalien und Ausbildung des Leiters, Anzahl und Ausbildung der Mitarbeiter;
 d.
 
 Anordnung und Einrichtung der Wohn-, Unterrichts- und Freizeiträume.
+
+Aufnahme von Kindern zur Pflege und zur Adoption
+
+211.222.338
 
 2 Ist der Träger des Heims eine juristische Person, so sind die Statuten beizulegen
 
@@ -667,7 +447,8 @@ die Zahl der Mitarbeiter für die zu betreuenden Unmündigen genügt;
 
 c.
 
-wenn für gesunde und abwechslungsreiche Ernährung und für ärztliche Überwachung gesorgt ist;
+wenn für gesunde und abwechslungsreiche Ernährung und für ärztliche
+Überwachung gesorgt ist;
 
 d.
 
@@ -678,12 +459,7 @@ e.
 
 wenn das Heim eine gesicherte wirtschaftliche Grundlage hat;
 
-9
-
-211.222.338
 f.
-
-Ergänzungs- und Ausführungserlasse zum ZGB
 
 wenn eine angemessene Kranken-, Unfall- und Haftpflichtversicherung der
 Unmündigen gewährleistet ist.
@@ -728,6 +504,12 @@ d.
 
 Datum des Eintritts und des Austritts,
 
+7
+
+211.222.338
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
 e.
 
 ärztliche Feststellungen und Anordnungen,
@@ -756,14 +538,7 @@ Unfälle und Todesfälle.
 
 terhin gewährleistet ist; sie ist gegebenenfalls zu ändern und mit neuen Auflagen und
 Bedingungen zu verbinden.
-
-10
-
-Aufnahme von Kindern zur Pflege und zur Adoption
-
 Art. 19
-
-211.222.338
 
 Aufsicht
 
@@ -793,6 +568,12 @@ ungenügend, so entzieht die Behörde die Bewilligung, trifft rechtzeitig die zu
 Schliessung des Heims erforderlichen Anordnungen und unterstützt nötigenfalls die
 Versorger bei der Unterbringung der Unmündigen; liegt Gefahr im Verzug, so verfügt sie die sofortige Schliessung des Heims.
 
+8
+
+Aufnahme von Kindern zur Pflege und zur Adoption
+
+211.222.338
+
 5. Abschnitt: Verfahren
 Art. 21
 
@@ -817,18 +598,7 @@ c.
 3 Das Eidgenössische Justiz- und Polizeidepartement kann statistische Erhebungen
 
 über die Pflegekinder anordnen und die nötigen Bestimmungen erlassen; das Bundesamt für Statistik führt die Erhebungen durch.22
-21
-22
-
-Fassung gemäss Ziff. I der V vom 21. Dez. 1988 (AS 1989 54).
-Eingefügt durch Ziff. I der V vom 21. Dez. 1988 (AS 1989 54).
-
-11
-
-211.222.338
 Art. 22
-
-Ergänzungs- und Ausführungserlasse zum ZGB
 
 Schweigepflicht
 
@@ -851,7 +621,19 @@ Rechtshilfe
 
 Die mit der Pflegekinderaufsicht betrauten Behörden und die übrigen für den Schutz
 des Kindes verantwortlichen Behörden leisten einander Amts- und Rechtshilfe.
+
+21
+22
+
+Fassung gemäss Ziff. I der V vom 21. Dez. 1988 (AS 1989 54).
+Eingefügt durch Ziff. I der V vom 21. Dez. 1988 (AS 1989 54).
+
+9
+
+211.222.338
 Art. 25
+
+Ergänzungs- und Ausführungserlasse zum ZGB
 
 Unentgeltlichkeit
 
@@ -871,37 +653,20 @@ erlassenen Verfügung ergeben, vorsätzlich oder fahrlässig verletzt, wird von 
 Behörde mit einer Ordnungsbusse bis zu 1000 Franken belegt.25
 2 Wird eine Ordnungsbusse ausgesprochen, so kann die Behörde für die vorsätzliche
 
-Wiederholung Bestrafung mit Haft oder Busse wegen Ungehorsams gegen eine
-amtliche Verfügung nach Artikel 292 des Strafgesetzbuches26 androhen.
+Wiederholung Bestrafung mit Busse wegen Ungehorsams gegen eine amtliche
+Verfügung nach Artikel 292 des Strafgesetzbuches26 androhen.27
 3 Behörden oder Beamte, die in ihrer dienstlichen Tätigkeit eine Widerhandlung ge-
 
 gen Bestimmungen dieser Verordnung wahrnehmen oder davon Kenntnis erhalten,
 sind verpflichtet, sie der Behörde sofort anzuzeigen.
-
-23
-24
-25
-26
-
-12
-
-Eingefügt durch Ziff. I der V vom 21. Dez. 1988 (AS 1989 54).
-Fassung gemäss Ziff. I der V vom 21. Dez. 1988 (AS 1989 54).
-Fassung gemäss Ziff. I der V vom 21. Dez. 1988 (AS 1989 54).
-SR 311.0
-
-Aufnahme von Kindern zur Pflege und zur Adoption
-
 Art. 27
-
-211.222.338
 
 Beschwerdeverfahren
 
 1 Verfügungen, welche die Vormundschaftsbehörde gestützt auf diese Verordnung
 
 erlässt, unterliegen der Beschwerde an die vormundschaftlichen Aufsichtsbehörden
-(Art. 420 ZGB27 ).
+(Art. 420 ZGB).
 2 Sind andere Stellen mit den Befugnissen der Behörde betraut, so richtet sich die
 
 Weiterziehung der Verfügung nach kantonalem Recht.
@@ -915,6 +680,26 @@ Bestehende Pflegeverhältnisse
 
 erteilt worden und auch in dieser Verordnung vorgeschrieben sind, bleiben in Kraft;
 sie sind, soweit nötig, bis zum 31. Dezember 1978 dem neuen Recht anzupassen.
+
+23
+24
+25
+26
+27
+
+10
+
+Eingefügt durch Ziff. I der V vom 21. Dez. 1988 (AS 1989 54).
+Fassung gemäss Ziff. I der V vom 21. Dez. 1988 (AS 1989 54).
+Fassung gemäss Ziff. I der V vom 21. Dez. 1988 (AS 1989 54).
+SR 311.0
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+
+Aufnahme von Kindern zur Pflege und zur Adoption
+
+211.222.338
+
 2 Die Aufsicht richtet sich in jedem Fall nach den Bestimmungen dieser Verordnung.
 3 Für Pflegeverhältnisse, die nach dem bisherigen Recht keiner Bewilligungspflicht
 unterlagen, für die aber das neue Recht eine Bewilligung verlangt, ist das Bewilligungsgesuch bis zum 30. Juni 1978 einzureichen; das gilt sinngemäss für Meldungen, die das neue Recht vorschreibt.
@@ -926,7 +711,7 @@ Aufhebung kantonalen Rechts
 1 Mit dem Inkrafttreten dieser Verordnung sind die kantonalen Bestimmungen über
 
 den Schutz von Unmündigen, die ausserhalb des Elternhauses leben, aufgehoben,
-soweit nicht bundesrechtlich etwas anderes vorgesehen ist (Art. 51 SchlT ZGB28).
+soweit nicht bundesrechtlich etwas anderes vorgesehen ist (Art. 51 SchlT ZGB).
 2 Bestehende
 
 kantonale Bestimmungen über die Organisation des Schutzes von
@@ -938,16 +723,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1978 in Kraft.
 
-27
-28
-
-SR 210
-SR 210
-
-13
+11
 
 211.222.338
 
-14
+12
 
 Ergänzungs- und Ausführungserlasse zum ZGB
