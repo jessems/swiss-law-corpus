@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/163"
 title: "Ordinanza del 23 febbraio 2005 concernente i veicoli della Confederazione e i loro conducenti (OVCC)"
 short: "OVCC"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-163-20070101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-163-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ i loro conducenti
 514.31
 
 (OVCC)
-del 23 febbraio 2005 (Stato 5 dicembre 2006)
+del 23 febbraio 2005 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 e 47 della legge federale del 21 marzo 19971 sull’organizzazione
@@ -157,7 +157,8 @@ e.
 per impiegati federali, le persone legate alla Confederazione da un rapporto di
 lavoro in virtù di un contratto a tempo determinato o indeterminato.
 
-RS 510.211.1
+[RU 1986 910. RU 2007 6801 art. 35 lett. a, 2008 547]. Vedi ora: l’O del 6 dic. 2007 sul
+materiale dell’esercito (RS 514.20).
 RS 510.710
 RS 171.10
 RS 510.710
@@ -263,7 +264,7 @@ ai propri impiegati.
 10
 
 RS 0.741.621
-RS 510.212
+RS 513.74
 
 3
 
@@ -322,10 +323,14 @@ Passeggeri
 sportare terze persone, salvo nei casi previsti al capoverso 2 della presente disposizione.
 2 È permesso trasportare terze persone se la cosa è direttamente legata allo scopo del
 viaggio di servizio, e così pure in caso d’urgenza, per prestare soccorso o nel quadro
-di impieghi della truppa autorizzati conformemente all’OIMC. Per trasportare terze
+di impieghi della truppa autorizzati conformemente all’OIMC11. Per trasportare terze
 persone ad altri fini è necessario il consenso dell’UCNEs.
 
+11
+
 4
+
+RS 513.74
 
 Veicoli della Confederazione e loro conducenti
 
@@ -567,7 +572,7 @@ Segreteria generale del DDPS (Centro danni) dev’essere coinvolta nella liquida
 del sinistro.
 2 La Segreteria generale del DDPS (Centro danni) decide in prima sede in merito alle
 
-azioni di rivalsa nei confronti di impiegati della Confederazione e alla loro partecipazione alle spese per i sinistri in cui sono coinvolti veicoli della Confederazione. ...11
+azioni di rivalsa nei confronti di impiegati della Confederazione e alla loro partecipazione alle spese per i sinistri in cui sono coinvolti veicoli della Confederazione. ...12
 3 Ai
 
 conducenti di veicoli della Confederazione non è consentito firmare alcun
@@ -583,7 +588,7 @@ o dell’UCNEs.
 Sezione 6:
 Acquisizione, ammissione alla circolazione e manutenzione
 dei veicoli della Confederazione
-Art. 2312
+Art. 2313
 
 Acquisizione di veicoli dell’amministrazione
 
@@ -595,16 +600,17 @@ dei servizi interessati.
 
 veicoli, se tali modalità d’acquisizione risultano più convenienti dal profilo economico ed ecologico.
 
-11
-
 12
+
+13
 
 8
 
 Per. abrogato dal n. II 39 dell'O dell'8 nov. 2006 concernente l’adeguamento di ordinanze
 del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
 effetto dal 1° gen. 2007 (RU 2006 4705).
-Nuovo testo giusta il n. I dell’O del 22 feb. 2006, in vigore dal 1° gen. 2007 (RU 2006 793).
+Nuovo testo giusta il n. I dell’O del 22 feb. 2006, in vigore dal 1° gen. 2007
+(RU 2006 793).
 
 Veicoli della Confederazione e loro conducenti
 
@@ -614,10 +620,10 @@ Veicoli della Confederazione e loro conducenti
 
 particolare sul principio di efficienza energetica. Non è permessa l’acquisizione di
 veicoli classificati dall’etichetta Energia nelle classi E, F e G (Appendice 3.6 dell’O
-del 7 dic. 199813 sull’energia).
+del 7 dic. 199814 sull’energia).
 4 L’acquisizione di veicoli di servizio personali è retta dall’articolo 71 dell’ordinanza
 
-del 3 luglio 200114 sul personale federale.
+del 3 luglio 200115 sul personale federale.
 Art. 24
 
 Immatricolazione ed esame dei veicoli dell’amministrazione
@@ -650,45 +656,43 @@ Manutenzione dei veicoli dell’amministrazione
 
 veicoli dell’amministrazione che hanno in dotazione. Incaricano i concessionari
 ufficiali di tutti i lavori di manutenzione. I crediti corrispondenti devono essere iscritti
-nel preventivo del servizio interessato.15
+nel preventivo del servizio interessato.16
 2 In linea di massima, gli esercizi logistici della BLEs non forniscono prestazioni ai
 
 servizi civili di cui all’articolo 2 capoverso 1; tuttavia, possono concedere delle
 eccezioni in presenza di giustificati motivi oppure per veicoli equipaggiati con
 strumenti sensibili o classificati.
-Art. 2616
 
-Messa fuori servizio di veicoli dell’amministrazione
-
-1 I servizi di cui all’articolo 2 capoverso 1 sono responsabili della messa fuori ser-
-
-vizio.
-
-13
 14
 15
 16
 
 RS 730.01
 RS 172.220.111.3
-Nuovo testo giusta il n. I dell’O del 22 feb. 2006, in vigore dal 1° gen. 2007 (RU 2006 793).
-Nuovo testo giusta il n. I dell’O del 22 feb. 2006, in vigore dal 1° gen. 2007 (RU 2006 793).
+Nuovo testo giusta il n. I dell’O del 22 feb. 2006, in vigore dal 1° gen. 2007
+(RU 2006 793).
 
 9
 
 514.31
+Art. 2617
 
 Equipaggiamento
 
+Messa fuori servizio di veicoli dell’amministrazione
+
+1 I servizi di cui all’articolo 2 capoverso 1 sono responsabili della messa fuori ser-
+
+vizio.
 2 Essi realizzano i veicoli messi fuori servizio secondo i criteri e le tariffe usuali di
 
 mercato.
-Art. 27
+Art. 2718
 
-Messa in circolazione di motocicli e cicli
+Messa in circolazione di motocicli
 
-L’UCNEs mette in circolazione motocicli e cicli provvisti di targhe di controllo della
-Posta e delle imprese in regìa (targhe PR).
+L’UCNEs mette in circolazione motocicli provvisti di targhe di controllo della Posta e
+delle imprese in regìa (targhe PR).
 Art. 28
 
 Veicoli militari
@@ -720,18 +724,24 @@ Art. 31
 
 Entrata in vigore
 
-La presente ordinanza entra in vigore il 15 marzo 200517.
+La presente ordinanza entra in vigore il 15 marzo 200519.
 
 17
+18
+19
 
 10
 
+Nuovo testo giusta il n. I dell’O del 22 feb. 2006, in vigore dal 1° gen. 2007
+(RU 2006 793).
+Nuovo testo giusta il n. I dell'O del 12 ott. 2011, in vigore dal 1° gen. 2012
+(RU 2011 4923).
 RU 2005 1635
 
 Veicoli della Confederazione e loro conducenti
 
 514.31
-Appendice18
+Appendice20
 (art. 30)
 
 Abrogazione e modifica del diritto previgente
@@ -739,47 +749,43 @@ I
 Sono abrogati:
 1.
 
-l’ordinanza del 31 marzo 1971 19 concernente gli autoveicoli della Confederazione e i loro conducenti (OACC);
+l’ordinanza del 31 marzo 1971 21 concernente gli autoveicoli della Confederazione e i loro conducenti (OACC);
 
 2.
 
-l’ordinanza del 5 dicembre 197820 concernente gli autoveicoli del Servizio di
+l’ordinanza del 5 dicembre 197822 concernente gli autoveicoli del Servizio di
 sicurezza dell’esercito e i loro conducenti;
 
 3.
 
-l’ordinanza del 21 novembre 1990 21 concernente l’impiego di veicoli di
+l’ordinanza del 21 novembre 1990 23 concernente l’impiego di veicoli di
 noleggio e di rappresentanza da parte di agenti della Confederazione;
 
 4.
 
-l’ordinanza del 20 dicembre 197822 concernente la concessione di sussidi per
+l’ordinanza del 20 dicembre 197824 concernente la concessione di sussidi per
 i veicoli a motore utilizzabili dall’esercito;
 
 5.
 
-il decreto del Consiglio federale del 29 novembre 194923 che regola la consegna di autoveicoli di servizio;
+il decreto del Consiglio federale del 29 novembre 194925 che regola la consegna di autoveicoli di servizio;
 
 6.
 
-l’ordinanza del Dipartimento militare federale del 16 gennaio 196724 concernente la consegna di autoveicoli di servizio.
+l’ordinanza del Dipartimento militare federale del 16 gennaio 196726 concernente la consegna di autoveicoli di servizio.
 
 II
 Le ordinanze in appresso sono modificate come segue:
+...27
 
-1. Ordinanza del 30 dicembre 195825 concernente la legge
-sulla responsabilità
-Art. 5 cpv. 1
-...
-
-18
-19
 20
 21
 22
 23
 24
 25
+26
+27
 
 RU 2005 1587
 [RU 1971 399, 1983 627 art. 88 n. 2, 1985 907, 1989 937, 1990 1838 art. 8,
@@ -789,93 +795,12 @@ RU 2005 1587
 [RU 1979 61, 1985 254, 1988 565, 1990 16]
 [RU 1949 1632, 1953 153 184, 1971 359]
 [RU 1967 88]
-RS 170.321. La modifica qui appresso é inserita nell’O menzionata.
+Le mod. possono essere consultate alla RU 2005 1167.
 
 11
 
 514.31
 
-Equipaggiamento
-
-2. Ordinanza del 20 novembre 195926 sull’assicurazione
-dei veicoli (OAV)
-Art. 5 cpv. 1 lett. b
-...
-Allegato 3 lettera B
-...
-
-3. Ordinanza del 19 giugno 199527 concernente le esigenze tecniche per i
-veicoli stradali (OETV)
-Art. 29 cpv. 3
-...
-Art. 33 cpv. 5
-...
-
-4. Ordinanza del 27 ottobre 197628 sull’ammissione alla circolazione
-di persone e veicoli (OAC)
-Art. 63
-Abrogato
-Art. 64 cpv. 2 e 3
-2 Abrogato
-3 ...
-
-Art. 69
-...
-Art. 71 cpv. 1 lett. a
-...
-
-26
-27
-28
-
 12
-
-RS 741.31. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 741.41. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 741.51. Le modifiche qui appresso sono inserite nell’O menzionata.
-
-Veicoli della Confederazione e loro conducenti
-
-514.31
-
-Art. 84 cpv. 3
-...
-Art. 151g29
-...
-
-5. Ordinanza del 25 novembre 199830 sulla concessione per il trasporto
-di viaggiatori (OCTV)
-Art. 25a
-...
-Art. 26 cpv. 1
-...
-Art. 27
-...
-Art. 31 cpv. 2
-...
-
-6. Ordinanza del 6 giugno 195131 sulle filovie
-Art. 15 cpv. 5
-...
-
-7. Ordinanza del 19 giugno 199532 per gli autisti (OLR 1)
-Art. 4 cpv. 2 lett. c
-...
-
-29
-30
-31
-32
-
-RU 2005 1587
-RS 744.11. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 744.211. La modifica qui appresso é inserita nell’O menzionata.
-RS 822.221. La modifica qui appresso é inserita nell’O menzionata.
-
-13
-
-514.31
-
-14
 
 Equipaggiamento
