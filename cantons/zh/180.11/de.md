@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "180.11"
 title: "Verordnung zum Kirchengesetz und zum Gesetz über die anerkannten jüdischen Gemeinden"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/133135/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/133139/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23720"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ der Einhaltung des für diese massgebenden kantonalen Rechts.
 11 Abs. 4 KiG,
 § 13 Abs. 2 GjG)
 
-1. 1. 10 - 67
+1. 1. 12 - 75
 
 1
 
@@ -78,9 +78,9 @@ die an sie ergangen sind, der Wohnsitzgemeinde mit.
 Meldung über ihre Konfessions- oder Religionszugehörigkeit vor, teilt
 die Einwohnerkontrolle dies der Kirchgemeinde oder anerkannten
 jüdischen Gemeinde mit, der ein Elternteil angehört.
-3 Gehören nicht alle Personen einer Familie, einer faktischen
-Lebensgemeinschaft oder einer eingetragenen Partnerschaft derselben kantonalen kirchlichen Körperschaft an, sind die betreffenden
-Kirchgemeinden befugt, über diese Personen aus dem Einwohnerregister die Angaben gemäss § 15 Abs. 1 KiG zu beziehen.
+3 Gehören nicht alle Personen einer Familie, einer faktischen Lebensgemeinschaft oder einer eingetragenen Partnerschaft derselben
+kantonalen kirchlichen Körperschaft an, sind die betreffenden Kirchgemeinden befugt, über diese Personen aus dem Einwohnerregister
+die Angaben gemäss § 15 Abs. 1 KiG zu beziehen.
 
 Zuständigkeit
 bei Zweckänderungen
@@ -94,8 +94,7 @@ Kirchgemeinden gemäss Verträgen und Anmerkungen im Grundbuch
 dem Regierungsrat zugewiesen, wird sie an die Exekutiven der kantonalen kirchlichen Körperschaften übertragen.
 
 Zulassung zur
-seelsorgerischen
-Tätigkeit
+seelsorgerischen Tätigkeit
 (§ 16 KiG,
 § 10 GjG)
 
@@ -108,17 +107,20 @@ die betreffende kantonale kirchliche Körperschaft oder anerkannte
 jüdische Gemeinde.
 3 Weist eine Einrichtung das Begehren um Zulassung zur seelsorgerischen Tätigkeit ab, erlässt sie eine Verfügung.
 
+Rechtsschutz
+a. Allgemein
+(§ 18 Abs. 1
+KiG)
+
+§ 7. 1 Anordnungen kirchlicher Organe sind bei den staatlichen
+Organen anfechtbar, wenn die Verletzung von unmittelbar anwendbarem kantonalem Recht geltend gemacht wird.
+
 2
 
 Verordnung zum KiG und zum GjG
 
 180.11
 
-§ 7. 1 Anordnungen kirchlicher Organe sind bei den staatlichen Rechtsschutz
-Organen anfechtbar, wenn die Verletzung von unmittelbar anwend- a. Allgemein
-(§ 18 Abs. 1
-barem kantonalem Recht geltend gemacht wird.
-KiG)
 2 Wird die Verletzung kirchlich-körperschaftlichen Rechts geltend
 gemacht, richtet sich der Rechtsweg nach den Bestimmungen der kantonalen kirchlichen Körperschaften.
 3 Werden beide Rechtswege beschritten, regeln die zuständigen
@@ -126,6 +128,7 @@ Instanzen in einem Meinungsaustausch das Vorgehen.
 4 Anordnungen der Organe der Christkatholischen Kirchgemeinde
 sind auch dann bei den staatlichen Organen anfechtbar, wenn sie sich
 auf kirchlich-körperschaftliches Recht stützen.
+
 § 8. Der Bezirksrat entscheidet Streitigkeiten zwischen Kirch- b. Schulräume
 gemeinden oder anerkannten jüdischen Gemeinden und politischen (§ 14 KiG, § 11
 Gemeinden oder Schulgemeinden über die Benützung von Schul- GjG)
@@ -143,14 +146,15 @@ Erlasse und Anordnungen unentgeltlich zur Verfügung.
 
 2. Abschnitt: Finanzen
 A. Grundsätze
-§ 11. 1 Die kirchlichen Körperschaften führen ihre Haushalte Finanzhaushalt
-nach den Grundsätzen der Gesetzmässigkeit, der Sparsamkeit und der
-Wirtschaftlichkeit.
+§ 11. 1 Die kirchlichen Körperschaften führen ihre Haushalte nach Finanzhaushalt
+den Grundsätzen der Gesetzmässigkeit, der Sparsamkeit und der Wirtschaftlichkeit.
 2 Die kantonalen kirchlichen Körperschaften verwenden zur Steuerung ihres Finanzhaushalts anerkannte Steuerungs- und Führungsinstrumente.
 3 Sie sorgen dafür, dass die Kirchgemeinden diese Instrumente in
 geeigneter Weise für sich einsetzen.
+§ 12. 1 Die kirchlichen Körperschaften folgen bei der Rechnungs- Rechnungslegung den Grundsätzen der Transparenz, der Vergleichbarkeit und legung
+der Öffentlichkeit.
 
-1. 1. 10 - 67
+1. 1. 12 - 75
 
 3
 
@@ -158,10 +162,6 @@ geeigneter Weise für sich einsetzen.
 
 Verordnung zum KiG und zum GjG
 
-Rechnungslegung
-
-§ 12. 1 Die kirchlichen Körperschaften folgen bei der Rechnungslegung den Grundsätzen der Transparenz, der Vergleichbarkeit und
-der Öffentlichkeit.
 2 Die Evangelisch-reformierte Landeskirche und die Römischkatholische Körperschaft fassen die wesentlichen Teile der Rechnungen ihrer Kirchgemeinden sowie der kantonalen kirchlichen Körperschaft zu einer Gesamtrechnung zusammen.
 
 Vergleichbarkeit
@@ -179,8 +179,7 @@ Erhebung
 der Wohnbevölkerung
 
 § 15. Die Mitglieder der anspruchsberechtigten Körperschaften
-werden bei der Erhebung der Wohnbevölkerung gesondert gemäss
-Verordnung zum Finanzausgleichsgesetz vom 29. November 19782 erfasst.
+werden bei der Erhebung der Wohnbevölkerung gesondert gemäss Verordnung zum Finanzausgleichsgesetz vom 29. November 19782 erfasst.
 
 B. Staatliche Leistungen
 Tätigkeitsprogramme
@@ -203,18 +202,21 @@ b. Eingabefrist
 Tätigkeitsprogramme der Direktion bis Ende März des zweitletzten
 Jahres vor Beginn einer Beitragsperiode ein.
 
+c. Stellungnahme der
+Direktion
+(§ 19 Abs. 4
+KiG)
+
+§ 18. 1 Die Direktion nimmt bis Ende April zu den von den anspruchsberechtigten Körperschaften eingereichten Tätigkeitsprogrammen Stellung.
+2 Sie holt dazu eine besondere Stellungnahme jener Direktionen
+des Regierungsrates ein, deren Aufgabenbereich von den in den Programmen erfassten Tätigkeiten betroffen ist.
+
 4
 
 Verordnung zum KiG und zum GjG
 
 180.11
 
-§ 18. 1 Die Direktion nimmt bis Ende April zu den von den c. Stellunganspruchsberechtigten Körperschaften eingereichten Tätigkeitspro- nahme der
-Direktion
-grammen Stellung.
-(§ 19 Abs. 4
-2 Sie holt dazu eine besondere Stellungnahme jener Direktionen KiG)
-des Regierungsrates ein, deren Aufgabenbereich von den in den Programmen erfassten Tätigkeiten betroffen ist.
 § 19. 1 Weichen die Direktion und eine anspruchsberechtigte Kör- d. Bereinigungsperschaft in der Beurteilung des Umfangs und des Inhalts eines Tätig- verfahren
 keitsprogramms voneinander ab, versuchen sie, eine Einigung zu erzielen.
 2 Kommt keine Einigung zustande, entscheidet der Regierungsrat
@@ -241,9 +243,16 @@ Anteile. Die anspruchsberechtigten Körperschaften können abweichende Anträge 
 anspruchsberechtigten Körperschaften am jährlichen Anteil des Rah- Kostenbeiträge
 (§ 21 KiG)
 menkredits für das Folgejahr fest.
-2 Die Anteile werden nach der Anzahl Mitglieder der anspruchsberechtigten Körperschaften bemessen, wie sie in der jüngsten Erhebung zur Wohnbevölkerung ausgewiesen wurde.
+2 Die Anteile werden nach der Anzahl Mitglieder der anspruchsberechtigten Körperschaften bemessen. Massgebend ist die Zahl der
+Personen, die gemäss § 1 der Finanzausgleichsverordnung vom 17. August 20112 zum Einwohnerbestand einer Gemeinde gehören und deren
+Zugehörigkeit zur betreffenden Körperschaft am Stichtag in den Einwohnerregistern erfasst ist.7
+3 Die Tätigkeitsprogramme der anspruchsberechtigten Körperschaften werden bei der Festlegung der Anteile an den Kostenbeiträgen
+insbesondere berücksichtigt, wenn:
+a. der Unterschied im Umfang vergleichbarer Tätigkeiten trotz geringer Unterschiede bei den Mitgliederzahlen erheblich ist,
+b. vergleichbare Tätigkeiten trotz erheblicher Unterschiede bei den
+Mitgliederzahlen in ähnlichem Umfang erbracht werden.
 
-1. 1. 10 - 67
+1. 1. 12 - 75
 
 5
 
@@ -251,13 +260,9 @@ menkredits für das Folgejahr fest.
 
 Verordnung zum KiG und zum GjG
 
-3 Die Tätigkeitsprogramme der anspruchsberechtigten Körperschaften werden bei der Festlegung der Anteile an den Kostenbeiträgen
-insbesondere berücksichtigt, wenn:
-a. der Unterschied im Umfang vergleichbarer Tätigkeiten trotz geringer Unterschiede bei den Mitgliederzahlen erheblich ist,
-b. vergleichbare Tätigkeiten trotz erheblicher Unterschiede bei den
-Mitgliederzahlen in ähnlichem Umfang erbracht werden.
-4 In solchen Fällen kann die Direktion die jährlichen Anteile an
-den Kostenbeiträgen abweichend vom Verhältnis der Mitgliederzahlen festlegen. Sie hört vorgängig die anspruchsberechtigten Körperschaften an.
+4 In solchen Fällen kann die Direktion die jährlichen Anteile an den
+Kostenbeiträgen abweichend vom Verhältnis der Mitgliederzahlen festlegen. Sie hört vorgängig die anspruchsberechtigten Körperschaften
+an.
 
 Berichterstattung
 (§§ 20 Abs. 3
@@ -301,18 +306,22 @@ KiG)
 § 26. Die Rückerstattung von Kostenbeiträgen richtet sich nach
 dem Staatsbeitragsgesetz vom 1. April 19903.
 
+C. Steuern natürlicher und juristischer Personen
+Negative
+Zweckbindung
+(§ 25 Abs. 2
+KiG)
+
+§ 27. 1 Die kantonalen kirchlichen Körperschaften weisen in der
+Gesamtrechnung die Steuererträge von natürlichen und juristischen
+Personen getrennt aus.
+
 6
 
 Verordnung zum KiG und zum GjG
 
 180.11
 
-C. Steuern natürlicher und juristischer Personen
-§ 27. 1 Die kantonalen kirchlichen Körperschaften weisen in der Negative
-Gesamtrechnung die Steuererträge von natürlichen und juristischen Zweckbindung
-(§ 25 Abs. 2
-Personen getrennt aus.
-KiG)
 2 Sie weisen aufgrund ihrer Gesamtrechnung in Form von Pauschalrechnungen vergleichbar nach, dass die kirchlichen Erträge (Einnahmen abzüglich der Steuern der juristischen Personen und der Kostenbeiträge) den Aufwand für kultische Zwecke decken oder übersteigen.
 Der Nachweis ist im Rahmen des Jahresberichts durch die Revisionsstelle zu bestätigen.
 3 Die kantonalen kirchlichen Körperschaften überprüfen die Grundlagen der Pauschalrechnung periodisch und passen die Pauschalrechnungen bei Bedarf an.
@@ -333,31 +342,25 @@ bisherigen Zuständigkeitsordnung zu Ende geführt.
 nach der bisherigen Zuständigkeitsordnung.
 2 Die in diesem Zeitpunkt hängigen Verfahren werden gemäss der
 bisherigen Zuständigkeitsordnung zu Ende geführt.
+§ 30. 1 Die kantonalen kirchlichen Körperschaften erstellen erst- Finanzrechtliche
+Mindestmals für 2011 eine Gesamtrechnung.
+anforderungen
+2 Sie weisen die Erträge aus den Steuern von natürlichen und juristischen Personen ab dem Rechnungsjahr 2011 gemäss § 27 Abs. 1 und 2
+aus.
+§ 31. Die Kostenbeiträge von jährlich 50 Mio. Franken für die Beitragsperiode
+Beitragsperiode 2010–2013 werden ohne Tätigkeitsprogramme auf der 2010–2013
+Grundlage der beim Inkrafttreten des Kirchengesetzes als gesamt- a. Festlegung
+ohne Tätigkeitsgesellschaftlich bedeutsam eingestuften Tätigkeiten ausgerichtet.
+programme
+(§ 29 KiG)
 
-1. 1. 10 - 67
+1. 1. 12 - 75
 
 7
 
 180.11
 
 Verordnung zum KiG und zum GjG
-
-Finanzrechtliche
-Mindestanforderungen
-
-§ 30. 1 Die kantonalen kirchlichen Körperschaften erstellen erstmals für 2011 eine Gesamtrechnung.
-2 Sie weisen die Erträge aus den Steuern von natürlichen und juristischen Personen ab dem Rechnungsjahr 2011 gemäss § 27 Abs. 1 und 2
-aus.
-
-Beitragsperiode
-2010–2013
-a. Festlegung
-ohne Tätigkeitsprogramme
-(§ 29 KiG)
-
-§ 31. Die Kostenbeiträge von jährlich 50 Mio. Franken für die
-Beitragsperiode 2010–2013 werden ohne Tätigkeitsprogramme auf der
-Grundlage der beim Inkrafttreten des Kirchengesetzes als gesamtgesellschaftlich bedeutsam eingestuften Tätigkeiten ausgerichtet.
 
 b. Abstufung
 der Kostenbeiträge
@@ -379,8 +382,9 @@ Dienstaltersgeschenke der
 Pfarrerinnen
 und Pfarrer
 
-§ 34. Soweit Pfarrerinnen und Pfarrer der Evangelisch-reformierten Landeskirche 2010 und 2011 Anspruch auf ein Dienstaltersgeschenk haben, übernimmt, im Verhältnis zu den gemäss bisherigem
-Recht bis Ende 2009 anrechenbaren Dienstjahren, der Kanton folgende Kosten:
+§ 34. Soweit Pfarrerinnen und Pfarrer der Evangelisch-reformierten Landeskirche 2010 und 2011 Anspruch auf ein Dienstaltersgeschenk
+haben, übernimmt, im Verhältnis zu den gemäss bisherigem Recht bis
+Ende 2009 anrechenbaren Dienstjahren, der Kanton folgende Kosten:
 a. bei einer Barauszahlung den bisherigen Anteil von 63% der Entlöhnung der Pfarrerinnen und Pfarrer,
 b. bei einem Ferienbezug die Vergütung für die Stellvertretung durch
 ein Vikariat.
@@ -390,12 +394,6 @@ Bauprojekte
 
 § 35. Die zuständigen Stellen der Baudirektion führen im Zeitpunkt des Inkrafttretens des Kirchengesetzes hängige Begutachtungen
 von Bauprojekten für Kirchen und Pfarrhäuser nach bisheriger Zuständigkeitsordnung zu Ende.
-
-8
-
-Verordnung zum KiG und zum GjG
-
-180.11
 
 B. Inkrafttreten
 § 36. Diese Verordnung tritt am 1. Januar 2010 in Kraft.
@@ -408,8 +406,8 @@ LS 132.11.
 4 LS 180.1.
 5 LS 184.1.
 6 LS 631.1.
+7 Fassung gemäss RRB vom 17. August 2011 (OS 66, 786; ABl 2011, 2425). In
+Kraft seit 1. Januar 2012.
 2
 
-1. 1. 10 - 67
-
-9
+8
