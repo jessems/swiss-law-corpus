@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.3"
 title: "Gesamtarbeitsvertrag"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/77945/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/77946/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15653"
 format: "pdf"
 ---
 
 126.3
 Gesamtarbeitsvertrag (GAV)
-vom 25. Oktober 2004 (Stand 1. August 2011)
+vom 25. Oktober 2004 (Stand 1. Januar 2012)
 
 zwischen dem Kanton Solothurn
 vertreten durch den Regierungsrat
@@ -2359,8 +2359,10 @@ werden.
 § 177. Anspruch auf Krankentaggeld (§ 47 Abs. 3 StPG)
 1
 Nach Ablauf der Lohnfortzahlung nach § 174 GAV haben unbefristet
-angestellte Arbeitnehmende während 12 Monaten Anspruch auf ein Krankentaggeld in der Höhe von 70 Prozent des im letzten Monat der Anstellung ausgerichteten Lohnes; § 174 Absatz 3 GAV ist anwendbar. Leistungen der Invalidenversicherung, der Kantonalen Pensionskasse Solothurn
-und anderer Pensionskassen sind anzurechnen.
+angestellte Arbeitnehmende während 12 Monaten Anspruch auf ein Krankentaggeld in der Höhe von 70 Prozent eines Zwölftels des im letzten Jahr
+der Anstellung ausgerichteten Bruttolohnes ohne Leistungsbonus; § 174
+Absatz 3 GAV ist anwendbar. Leistungen der Invalidenversicherung, der
+Kantonalen Pensionskasse Solothurn und anderer Pensionskassen sind anzurechnen.2)
 2
 Die ausgerichteten Taggelder und die Verwaltungskosten sind je zur
 Hälfte durch die Arbeitgeber und die Gesamtheit der dem GAV unterstellten Arbeitnehmenden zu finanzieren. Der Anteil der Arbeitgeber ist im
@@ -2370,20 +2372,25 @@ und die Einwohnergemeinden aufzuteilen.
 Im Umfang der Fortzahlung des Lohnes nach § 174 Absatz 1 und § 40
 GAV gehen die Ansprüche der Arbeitnehmenden gegenüber einer staatlichen Sozialversicherung, einer vom Kanton mitfinanzierten Kranken- und
 Unfallversicherung sowie gegenüber haftpflichtigen Dritten auf den Kanton über.
-4
-Anspruch auf ein Krankentaggeld nach Absatz 1 haben die versicherten
-Personen, nämlich:
-a) die unbefristet angestellten Arbeitnehmenden des Kantons nach Ablauf der Probezeit;
 
 1
 
 )
+)
+
+2
 
 § 176 Absatz 1 Buchstabe d angefügt am 8. Juni 2010.
+§ 177 Absatz 1 Fassung vom 8. Mai 2012.
 
 49
 
 126.3
+4
+
+Anspruch auf ein Krankentaggeld nach Absatz 1 haben die versicherten
+Personen, nämlich:
+a) die unbefristet angestellten Arbeitnehmenden des Kantons nach Ablauf der Probezeit;
 b) die unbefristet angestellten Lehrpersonen an der Volksschule und
 kommunalen Kindergärten nach Ablauf der Probezeit.
 5
@@ -2429,17 +2436,14 @@ Die Jahresrechnung ist im Anhang zum Geschäftsbericht des Kantons zu
 veröffentlichen.
 1
 
+50
+
+126.3
 § 182. Rechnungsprüfung Krankentaggeldversicherung
 Die kantonale Finanzkontrolle prüft:
 a) die Jahresrechnung der mit dem Vollzug der Krankentaggeldversicherung beauftragten Stelle;
 b) im Rahmen ihrer ordentlichen Revisionstätigkeit, ob die kantonalen
 Dienststellen mit Lohnbuchhaltung (kantonale Verwaltung, selbständige
-
-1
-
-50
-
-126.3
 und unselbständige Anstalten) die Prämien für die Krankentaggeldversicherung richtig erheben und an die Vollzugsstelle überweisen.
 2
 Das Rechnungsprüfungsorgan der Einwohnergemeinden und der Zweckverbände prüft im Rahmen seiner ordentlichen Revisionstätigkeit, ob die
@@ -2449,6 +2453,8 @@ Vollzug der Krankentaggeldversicherung beauftragte Stelle überweisen.
 Die kantonale Finanzkontrolle kann von der GAV-Kommission mit Prüfungshandlungen beauftragt werden, wenn ein begründeter Verdacht
 besteht, dass das Rechnungsprüfungsorgan einer Einwohnergemeinde
 oder eines Zweckverbandes seiner Aufgabe nicht oder unvollständig nachkom mt.
+1
+
 § 183. Übergangsbestimmung Krankentaggeldversicherung
 Anspruch auf Krankentaggeldleistungen haben versicherte Personen,
 deren Lohnfortzahlung am 31. Dezember 2004 oder später endet.
@@ -2474,22 +2480,15 @@ Die Prämie für die obligatorische Nichtberufsunfallversicherung geht zu
 Lasten der Arbeitnehmenden.
 4
 In der obligatorischen Nichtberufsunfallversicherung zahlen die Arbeitnehmenden, unabhängig von Geschlecht und Versicherer, die gleichen
-Prämienanteile. Die individuellen Prämienanteile werden monatlich vom
-Lohn abgezogen.1)
 1
-
-1
-
-)
-
-§ 185 Absatz 4 angefügt am 3. Dezember 2007.
 
 51
 
 126.3
+Prämienanteile. Die individuellen Prämienanteile werden monatlich vom
+Lohn abgezogen.1)
 3. Militär-, Zivil- und Zivilschutzdienst
 § 186. Grundsatz
-1
 Bei Arbeitsverhinderung wegen obligatorischen schweizerischen Militär-,
 Zivil- oder Zivilschutzdienstes bestehen folgende Ansprüche:
 a) während der Rekrutenschule oder des Zivildienstes, soweit dieser der
@@ -2503,6 +2502,8 @@ ausgerichtet, sofern eine EO-Entschädigung ausgerichtet wird.
 3
 Soweit die EO-Entschädigung den Anspruch nach Absatz 1 (einschliesslich
 13. Monatslohn) übersteigt, fällt sie dem Arbeitnehmenden zu.
+1
+
 § 187. Leistungsübergang
 Die Leistungen aus der Erwerbsersatzordnung fallen dem Arbeitgeber zu.
 Der Lohn wird nur ausgerichtet, wenn die EO-Meldekarte vorgelegt wird.
@@ -2515,12 +2516,7 @@ eingeteilt sind.
 4. Mutterschaftsurlaub
 § 190. Anspruch (§ 48 StPG)
 Die Arbeitnehmerinnen haben im unbefristeten Anstellungsverhältnis
-Anspruch auf einen bezahlten Mutterschaftsurlaub von insgesamt 16 Wochen.1)
-2
-Im befristeten Anstellungsverhältnis besteht folgender Anspruch auf
-bezahlten Mutterschaftsurlaub:
-a) im ersten und im zweiten Dienstjahr für die Dauer von 14 Wochen;
-b) ab dem 3. Dienstjahr wie beim unbefristeten Anstellungsverhältnis.2)
+Anspruch auf einen bezahlten Mutterschaftsurlaub von insgesamt 16 Wochen.2)
 1
 
 1
@@ -2532,15 +2528,19 @@ b) ab dem 3. Dienstjahr wie beim unbefristeten Anstellungsverhältnis.2)
 
 52
 
+§ 185 Absatz 4 angefügt am 3. Dezember 2007.
 § 190 Absatz 1 Fassung vom 4. November 2008.
-§ 190 Absatz 2 Fassung vom 6. Dezember 2005.
 
 126.3
+2
+Im befristeten Anstellungsverhältnis besteht folgender Anspruch auf
+bezahlten Mutterschaftsurlaub:
+a) im ersten und im zweiten Dienstjahr für die Dauer von 14 Wochen;
+b) ab dem 3. Dienstjahr wie beim unbefristeten Anstellungsverhältnis.1)
 2bis
-
 Solange die Anspruchsberechtigte bezahlten Mutterschaftsurlaub erhält, darf sie keine Mutterschaftsentschädigung im Sinne von Artikel 17
 Absatz 1 Buchstabe b Bundesgesetz über den Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz, EOG, SR 834.1) geltend
-machen.1)
+machen.2)
 3
 Der Anspruch auf bezahlten Mutterschaftsurlaub erlischt in jedem Fall
 am Ende des Anstellungsverhältnisses.
@@ -2552,7 +2552,8 @@ Beginn des Urlaubs.
 Wechselt die Arbeitnehmende während des Mutterschaftsurlaubs die
 Stelle, so dauert dieser an, sofern der Stellenwechsel ohne Unterbruch und
 innerhalb des Geltungsbereichs dieses GAV stattfindet.
-§ 191.2) Beginn und Dauer
+
+§ 191.3) Beginn und Dauer
 Der Mutterschaftsurlaub beginnt mit der Niederkunft.
 2
 Feiertage und Urlaube, die in die Zeit des Mutterschaftsurlaubs fallen,
@@ -2585,9 +2586,11 @@ von höchstens drei weiteren Monatslöhnen gewähren.
 
 )
 )
-
+3
+)
 2
 
+§ 190 Absatz 2 Fassung vom 6. Dezember 2005.
 § 190 Absatz 2bis eingefügt am 6. Dezember 2005.
 § 191 Fassung vom 6. Dezember 2005.
 
@@ -3320,15 +3323,17 @@ ten
 LK 31
 
 LK 30
-LK 29
+LK
+291)
 
-LK 28
+LK
+282)
 
-LK 27
+LK
+275)
 
-LK 26
-
-LK 25
+LK
+267)
 
 1
 
@@ -3342,6 +3347,10 @@ LK 25
 )
 6
 )
+7
+)
+8
+)
 2
 
 - Oberrichter/in (max. LK 31)
@@ -3351,28 +3360,24 @@ LK 25
 - Amtsgerichtspräsident/in
 - Chef/in Amt für Finanzen
 - Hauptabteilungsleiter/in
-- Chef Finanzkontrolle1)
+- Oberstaatsanwalt/anwältin
+- Chef Finanzkontrolle3)
 - Departementssekretär/in I
 - Hauptabteilungsleiter/in
 - Polizeioffizier I
-- Staatsanwalt/anwältin
+- OberstaatsanwaltStellvertreter/in
 - Departementssekretär/in I
 - Hauptabteilungsleiter/in
+- Leitende/r Staatsanwalt/anwältin
 - Polizeioffizier I
 - Abteilungsleiter/in I
-- Departementssekretär/in I
+- Amtschreiber/in
 - Departementssekretär/in II
 - Jugendanwalt/anwältin
 - Polizeioffizier I
+- Staatsanwalt/anwältin
 - Ratssekretär/in
-- Untersuchungsrichter/in
 - Wissenschafl. Sachbearb. I
-- Abteilungsleiter/in I
-- Amtschreiber/in5)
-- Departementssekretär/in II
-- Polizeioffizier I
-- Untersuchungsrichter/in
-- Wissenschaftl. Sachbearb. I
 
 Fr.
 
@@ -3385,39 +3390,37 @@ Fr.
 - Chefarzt/ärztin
 - Leitender/e Arzt/Ärztin
 - Oberarzt/ärztin
+
+112'384
+107'359
+
 - Leitender/e Arzt/Ärztin
 - Oberarzt/ärztin
 
-112'384
-
-- Oberarzt/ärztin
-
-107'359
-
-- Schulleiter/in
-Mittel- und Berufsschule2)
-
-102'509
-
-- Schulleiter/in
-Mittel- und Berufsschule3)
 - Schulleiter/in
 Mittel- und Berufsschule4)
 
-97'834
+102'509
+
+- Oberarzt/ärztin
 
 - Schulleiter/in
 Mittel- und Berufsschule6)
 
-88'998
+97'834
+
+- Schulleiter/in
+Mittel- und Berufsschule8)
 
 93'330
 
+LK 29 Spalte 1 (Personal der Verwaltung) Fassung vom 8. Mai 2012.
+LK 28 Spalte 1 (Personal der Verwaltung) Fassung vom 8. Mai 2012.
 Eingefügt am 26. September 2006.
 Fassung vom 20. Juni 2011.
+LK 27 Spalte 1 (Personal der Verwaltung) Fassung vom 8. Mai 2012.
 Fassung vom 20. Juni 2011.
-Fassung vom 20. Juni 2011.
-Eingefügt am 22. April 2008.
+LK 26 Spalte 1 (Personal der Verwaltung) Fassung vom 8. Mai 2012.
 Fassung vom 20. Juni 2011.
 
 69
@@ -3449,6 +3452,8 @@ lohn in
 
 ten
 
+LK 25
+
 LK 24
 
 LK 23
@@ -3465,10 +3470,20 @@ LK 22
 )
 5
 )
+6
+)
+7
+)
 2
 
 70
 
+- Abteilungsleiter/in I
+- Amtschreiber/in1)
+- Departementssekretär/in II
+- Polizeioffizier I
+- Staatsanwalt/anwältin
+- Wissenschaftl. Sachbearb. I
 - Abteilungsleiter/in I
 - Amtschreiber/in
 - Departementssekretär/in II
@@ -3479,13 +3494,13 @@ LK 22
 - wissenschaftl. Sachbearb. I
 - Abteilungsleiter/in I
 - Amtschreiber/in
-- ...2)
+- ...4)
 - Polizeioffizier II
 - wissenschaftl. Sachbearbeiter/in I
 
 - Abteilungsleiter/in II
 - Admin. Sachbearbeiter/in I
-- Amtsgerichtsschreiber/in4)
+- Amtsgerichtsschreiber/in6)
 - Gerichtsschreiber/in I
 - Polizeioffizier II
 - Techn. Sachbearbeiter/in I
@@ -3495,6 +3510,8 @@ LK 22
 
 - Leiter/in Pflegedienst
 
+Eingefügt am 22. April 2008.
+Fassung vom 20. Juni 2011.
 Fassung vom 20. Juni 2011.
 Aufgehoben am 26. September 2006.
 Fassung vom 20. Juni 2011.
@@ -3504,7 +3521,12 @@ Fassung vom 20. Juni 2011.
 Fr.
 
 - Schulleiter/in
-Mittel- und Berufsschule1)
+Mittel- und Berufsschule2)
+
+88'998
+
+- Schulleiter/in
+Mittel- und Berufsschule3)
 
 84'832
 
@@ -3513,7 +3535,7 @@ Mittel- und Berufsschule1)
 höherer Fachschule
 - Mittelschullehrperson
 - Schulleiter/in
-Mittel- und Berufsschule3)
+Mittel- und Berufsschule5)
 - Berufsfachschullehrperson
 - Lehrperson an
 höherer Fachschule
@@ -3522,7 +3544,7 @@ Mittel- und Berufsschule
 - Lehrbeauftragte/r
 an Berufsfachschule
 - Lehrbeauftragte/r
-an höherer Fachschule5)
+an höherer Fachschule7)
 
 80'833
 
@@ -8586,6 +8608,7 @@ Bst. a);
 - 8. Juni 2010 am 1. Juli 2010 und am 1. August 2010 (§ 49 und § 176 Abs. 1
 Bst. d);
 - 9. Mai 2011 am 1. August 2011;
-- 20. Juni 2011 am 1. August 2011.
+- 20. Juni 2011 am 1. August 2011;
+- 8. Mai 2012 (§ 177 Abs. 1 und § 239 LK 29 -25 Spalte 1) am 1. Januar 2012.
 
 149
