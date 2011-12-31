@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "214.6.1"
 title: "Gesetz über die amtliche Vermessung"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/20043/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/20045/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4614"
 format: "pdf"
 ---
@@ -50,7 +50,6 @@ Mensuration officielle – L
 
 par le droit fédéral à la compétence des cantons.
 3 Dans ce domaine, elle régit notamment les activités :
-
 a) des géomètres brevetés, répondant aux conditions de l’article 9 ;
 b) des géomètres officiels, répondant aux conditions de l’article 32 ;
 c) des géomètres dépositaires, répondant aux conditions de l’article 76.
@@ -170,9 +169,9 @@ b) Indépendance et surveillance
 
 1 La Commission est indépendante dans l’exercice de ses attributions.
 2 Elle est placée sous la surveillance du Conseil de la magistrature et fait
-
 chaque année rapport à cette autorité conformément à la législation
 spéciale.
+
 Art. 8
 
 Commissions de nomenclature
@@ -181,7 +180,6 @@ Commissions de nomenclature
 
 de nomenclature, rattachée administrativement à la Direction.
 2 Chaque Commission est composée de trois membres et de deux membres
-
 suppléants, nommés individuellement par le Conseil d’Etat ; elle s’organise
 elle-même.
 3 Le Service coordonne les travaux des Commissions.
@@ -200,6 +198,7 @@ Géomètres brevetés
 a) Condition
 Ont qualité de géomètres brevetés les titulaires du brevet fédéral
 d’ingénieur-e géomètre ou d’un titre jugé équivalent par la Confédération.
+
 Art. 10
 b) Fonctions
 Sous réserve des compétences attribuées au Service et de l’article 13, la
@@ -267,21 +266,16 @@ Dispositions communes à la nouvelle mensuration et à la conservation
 SECTION 1
 Points fixes de mensuration
 Art. 17
-
 Etablissement
-
 1 Les propriétaires sont tenus de tolérer l’établissement de points fixes de
-
 mensuration (art. 46 OTEMO) sur leurs fonds.
-Si les points fixes ne sont pas situés sur la limite, l’organe de la
+2 Si les points fixes ne sont pas situés sur la limite, l’organe de la
 mensuration officielle prend en considération autant que possible les vœux
 des propriétaires quant à l’emplacement des points ; en cas d’opposition, le
 Service statue sous réserve de recours au Tribunal cantonal.
 3 Une indemnité n’est due qu’en cas de restriction importante à la
 jouissance de l’immeuble ; en cas de litige, l’indemnité est fixée selon la
 procédure d’expropriation.
-2
-
 Art. 18
 
 Mention
@@ -290,7 +284,6 @@ Mention
 
 du domaine public sont mentionnés au registre foncier.
 2 L’organe chargé de l’établissement des points fixes en fait d’office la
-
 réquisition.
 
 6
@@ -415,13 +408,10 @@ b) Noms locaux et noms de rues
 
 communal.
 2 Les noms de rues sont adoptés par le conseil communal conformément à
-
 la législation sur les routes.
 3 La Commission de nomenclature examine les noms locaux et de rues et en
-
 arrête l’orthographe.
 4 Elle peut intervenir auprès des communes pour sauvegarder des noms
-
 ayant une valeur historique ou pour éviter des noms manifestement
 inadaptés.
 5 Les règles établies par la Commission en matière d'orthographe des noms
@@ -432,11 +422,8 @@ statue sous réserve de recours au Conseil d’Etat.
 7 Sont réservées les prescriptions fédérales concernant les noms des lieux,
 des communes et des gares.
 Art. 26
-
 Communes fusionnées
-
 1 A l’occasion des travaux de mensuration parcellaire, de renouvellement et
-
 de numérisation, les documents cadastraux des communes fusionnées sont
 adaptés à la nouvelle entité communale ; les frais y relatifs sont intégrés
 dans les frais de l’entreprise.
@@ -454,7 +441,6 @@ concernée, aux frais de celle-ci.
 SECTION 4
 Système d’information du territoire
 Art. 27
-
 1 Le système de l’Etat en matière d’information du territoire a pour but
 
 d’assurer la gestion rationnelle, la pérennité et l’utilisation optimale des
@@ -514,7 +500,6 @@ Art. 31
 
 mensuration officielle et provenant de tiers.
 2 Ce fonds est alimenté par :
-
 a) les indemnités fédérales ;
 b) la participation des propriétaires fonciers et des communes ;
 c) toute autre somme consacrée à l’exécution de la mensuration officielle.
@@ -554,8 +539,9 @@ Feuille officielle ; le Service tient à jour la liste des géomètres patentés
 publie dans l’Annuaire officiel de l’Etat. La législation sur la protection des
 données s’applique pour le surplus.
 4 Les géomètres officiels peuvent recevoir des actes authentiques dans les
-cas prévus par l’article 33 ainsi que lorsqu’une loi le prévoit expressément ;
-l’article 21 de la loi sur le notariat est applicable aux cas d’inhabilité.
+cas prévus par les articles 33 et 33a ainsi que lorsqu’une loi le prévoit
+expressément ; l’article 21 de la loi du 20 septembre 1967 sur le notariat est
+applicable par analogie aux cas d’inhabilité.
 Art. 33
 
 En cas de régularisation de limites
@@ -574,6 +560,28 @@ soulte ou un prix de vente éventuels sont inférieurs à 13 000 francs ; le
 Conseil d’Etat peut adapter ces montants en tenant compte de l’évolution
 du coût de la vie.
 4 Les transferts sont exonérés des droits de mutation.
+Art. 33a
+
+Actes constitutifs d’une servitude
+
+Les géomètres officiels peuvent recevoir un acte constitutif ou modificatif
+d’une servitude :
+a) en cas de nouvelle mensuration parcellaire, lorsque les conditions de
+l’article 58 sont remplies ;
+b) dans le domaine de la conservation, lorsque la constitution ou la
+modification de la servitude est liée à un transfert de propriété reposant
+sur un acte authentique instrumenté par le ou la géomètre officiel-le ;
+c) dans le domaine de la conservation, lorsque la constitution ou la
+modification de la servitude est justifiée par la modification de limites
+de biens-fonds prévue par un verbal de mutation et que cette
+modification ne doit pas reposer sur un acte notarié ;
+12
+
+Mensuration officielle – L
+
+214.6.1
+
+d) lorsque la servitude a pour objet le passage de conduites.
 SECTION 2
 Forme
 Art. 34
@@ -583,17 +591,10 @@ officiel-le agissant en personne.
 2 Il est reçu en la forme ordinaire ; toutefois, il peut l’être en la forme
 simplifiée lorsqu’il est passé dans le cadre de la nouvelle mensuration
 parcellaire.
-
-12
-
-Mensuration officielle – L
-
-214.6.1
-
 Art. 35
 
-Forme ordinaire
-a) Eléments
+Eléments de la forme ordinaire
+a) En cas de transfert de propriété
 1 L’acte authentique reçu en la forme ordinaire consiste dans un verbal de
 mutation et une convention.
 2 Le verbal de mutation se compose :
@@ -616,21 +617,6 @@ répartition des frais.
 5 Le verbal de mutation et la convention sont signés par les parties ; le ou la
 géomètre officiel-le atteste que la convention a été passée par-devant sa
 personne et signe l’acte.
-6 Dans les trente jours qui suivent la date à laquelle les conditions de
-l’inscription sont remplies, le ou la géomètre officiel-le requiert
-l’inscription de l’acte au registre foncier.
-Art. 36
-
-b) Consentements
-
-1 Lorsque des consentements au sens de l’article 964 du code civil sont
-
-nécessaires, le ou la géomètre officiel-le pourvoit à leur obtention.
-2 Toutefois, le service chargé de la tenue du registre foncier 1) requiert les
-
-consentements des titulaires de droits de gage et procède à une éventuelle
-répartition des gages.
-1) Actuellement : Registres fonciers de district.
 
 13
 
@@ -638,10 +624,38 @@ Mensuration officielle – L
 
 214.6.1
 
+6
+
+Dans les trente jours qui suivent la date à laquelle les conditions de
+l’inscription sont remplies, le ou la géomètre officiel-le requiert
+l’inscription de l’acte au registre foncier.
+Art. 35a
+
+b) En matière de servitudes
+
+1 L’acte authentique relatif à la constitution ou à la modification d’une
+
+servitude consiste en une convention et, dans la mesure exigée par l’article
+732 al. 2 CC, en un plan.
+2 L’article 35 al. 3 et 6 est applicable. Le plan de servitude et la convention
+sont signés par les parties ; le ou la géomètre officiel-le atteste que la
+convention a été passée en sa présence et signe l’acte.
+Art. 36
+
+c) Consentements
+
+1 Lorsque des consentements au sens de l’article 964 du code civil sont
+
+nécessaires, le ou la géomètre officiel-le pourvoit à leur obtention.
+2 Toutefois, le service chargé de la tenue du registre foncier 1) requiert les
+consentements des titulaires de droits de gage et procède à une éventuelle
+répartition des gages.
+1) Actuellement : Registres fonciers de district.
+
 Art. 37
 
-Forme simplifiée
-a) Eléments
+Eléments de la forme simplifiée
+a) En cas de transfert de propriété
 1 L’acte authentique reçu en la forme simplifiée consiste dans un plan des
 modifications et une convention.
 2 La convention précise la date, l’identité du ou de la géomètre officiel-le et
@@ -659,9 +673,27 @@ présence et signe l’acte.
 5 Une description détaillée des mutations intervenues et une mise à jour des
 documents cadastraux et du registre foncier ne sont effectuées que si les
 propriétaires le demandent et en supportent les frais.
+
+14
+
+Mensuration officielle – L
+
+Art. 37a
+
+214.6.1
+
+b) En matière de servitudes
+
+1 L’acte authentique relatif à la constitution ou à la modification d’une
+
+servitude consiste en une convention et, dans la mesure exigée par l’article
+732 al. 2 CC, en un plan.
+2 L’article 37 al. 2 et 5 est applicable. Le plan de servitude et la convention
+sont signés par les parties ; le ou la géomètre officiel-le atteste que la
+convention a été passée en sa présence et signe l’acte.
 Art. 38
 
-b) Consentements
+c) Consentements
 
 Le service chargé de la tenue du registre foncier 1) pourvoit à l’obtention
 des consentements nécessaires selon l’article 964 du code civil.
@@ -679,13 +711,6 @@ a) En général
 a) pour remplacer les plans et états descriptifs du cadastre cantonal, en vue
 de l’établissement du registre foncier fédéral ; il s’agit du premier
 relevé, au sens de l’article 18 al. 1 OMO ou
-
-14
-
-Mensuration officielle – L
-
-214.6.1
-
 b) lorsqu’elle est nécessaire pour renouveler des mensurations effectuées
 selon les dispositions fédérales, notamment après un remaniement
 parcellaire.
@@ -703,7 +728,13 @@ sauf dans les cas visés à l’article 13 al. 2 let. d et e de la loi sur le re
 foncier, d’abord procédé à l’établissement de nouveaux plans et états
 descriptifs.
 2 Les articles 57 à 69 sont applicables par analogie.
+15
+
+Mensuration officielle – L
+
 Art. 41
+
+214.6.1
 
 Subrogation
 
@@ -721,6 +752,7 @@ Avis aux géomètres
 1 Le service chargé de la tenue du registre foncier 1) avise les géomètres
 
 chargés de la mensuration de tout transfert de propriété.
+
 2 L’avis doit avoir lieu dans les dix jours qui suivent l’inscription.
 1) Actuellement : Registres fonciers de district.
 
@@ -738,24 +770,14 @@ Avis aux propriétaires
 
 a) les propriétaires des biens-fonds situés dans le périmètre et les titulaires
 des servitudes immatriculées ;
-15
-
-Mensuration officielle – L
-
-214.6.1
-
 b) les propriétaires des biens-fonds limitrophes du périmètre.
 2 Le règlement d’exécution fixe les modalités relatives à la forme et au
 contenu de l’avis.
 Art. 45
-
 Obligations des propriétaires
-
 1 Les propriétaires ont l’obligation de rendre visibles, dans le délai imparti
-
 par les géomètres, les signes de démarcation existants.
 2 Sur demande des géomètres, les propriétaires sont tenus de collaborer à la
-
 délimitation.
 Art. 46
 
@@ -764,12 +786,18 @@ Soumission et adjudication
 1 La soumission et l’adjudication des travaux de nouvelle mensuration ont
 
 lieu selon la législation sur les marchés publics.
-Elles sont effectuées par les soins du Service ; toutefois, lorsque les
-travaux sont combinés avec un remaniement parcellaire, elles sont
-effectuées par le syndicat, en collaboration avec le Service.
+
+16
+
+Mensuration officielle – L
+
+214.6.1
 
 2
 
+Elles sont effectuées par les soins du Service ; toutefois, lorsque les
+travaux sont combinés avec un remaniement parcellaire, elles sont
+effectuées par le syndicat, en collaboration avec le Service.
 Art. 47
 
 Contrat
@@ -778,7 +806,6 @@ Contrat
 
 passé entre le ou la géomètre adjudicataire et l’Etat.
 2 L’Etat fait les avances de fonds nécessaires au financement des travaux.
-
 Art. 48
 
 Mention
@@ -787,9 +814,7 @@ Le Service requiert l’inscription de la mention « Nouvelle mensuration
 parcellaire en cours » sur le feuillet de chaque immeuble compris dans le
 périmètre.
 Art. 49
-
 Information des propriétaires
-
 Dès que le ou la géomètre adjudicataire et le coût des travaux sont connus,
 les propriétaires des biens-fonds compris dans le périmètre et les titulaires
 des servitudes immatriculées sont informés à l’occasion d’une assemblée
@@ -798,18 +823,9 @@ cette assemblée par une lettre circulaire.
 CHAPITRE 3
 Exécution des travaux
 Art. 50
-
 Plan-inventaire du domaine et des passages publics
-
 1 Les géomètres établissent un plan-inventaire du domaine et des passages
-
 publics, qui comprend :
-16
-
-Mensuration officielle – L
-
-214.6.1
-
 a) les lacs et les cours d’eau du domaine public ;
 b) les routes, chemins et autres voies, qui sont du domaine public cantonal
 ou communal (y compris les chemins publics de dévestiture au sens de
@@ -822,7 +838,13 @@ code civil.
 géomètre pour l’établissement du plan-inventaire du domaine et des
 passages publics ; les géomètres répartissent les frais proportionnellement
 au temps consacré.
+17
+
+Mensuration officielle – L
+
 Art. 51
+
+214.6.1
 
 Mise au point
 
@@ -838,9 +860,9 @@ enquêtes nécessaires, conformément à la législation spéciale.
 certains tronçons afin de l’adapter à la situation ou à l’utilisation effectives.
 1) Actuellement :
 
-Direction de l’aménagement, de l’environnement et des
-
 constructions.
+
+Direction de l’aménagement, de l’environnement et des
 
 Art. 52
 Nomenclature
@@ -856,13 +878,6 @@ a) Définitions
 a) les améliorations de limites prévues par la législation sur les
 améliorations foncières et la législation sur l’aménagement du territoire,
 y compris les groupements parcellaires ;
-
-17
-
-Mensuration officielle – L
-
-214.6.1
-
 b) les régularisations de limites destinées à adapter celles-ci à l’état des
 lieux ou à réduire le nombre des bornes ;
 c) les réunions de biens-fonds contigus, appartenant aux mêmes
@@ -881,7 +896,15 @@ b) Modalités d’exécution
 Les géomètres invitent les propriétaires qui veulent procéder à des
 améliorations ou des régularisations de limites à s’annoncer au début des
 travaux.
-2 Lorsque, à l’évidence, des limites devraient faire l’objet d’une
+18
+
+Mensuration officielle – L
+
+214.6.1
+
+2
+
+Lorsque, à l’évidence, des limites devraient faire l’objet d’une
 régularisation au sens de l’article 33, les géomètres la proposent aux
 propriétaires intéressés.
 3 Les géomètres procèdent d’office aux régularisations qui sont de minime
@@ -895,7 +918,6 @@ c) Réunions de biens-fonds
 
 mêmes propriétaires sont réunis, conformément à la procédure ci-après.
 2 Les géomètres ne déterminent pas les limites séparant ces fonds, à moins
-
 que ceux-ci ne constituent manifestement des entités économiques
 différentes.
 3 A l’occasion de la mise à l’enquête des travaux de mensuration,
@@ -908,14 +930,7 @@ d’obtenir le consentement des bénéficiaires de droits affectant
 différemment les biens-fonds dont la limite commune n’a pas été
 déterminée, notamment des bénéficiaires de droits de gage ou de servitudes,
 les géomètres déterminent la limite antérieure.
-
-18
-
-Mensuration officielle – L
-
 Art. 56
-
-214.6.1
 
 Contrôle et rétablissement des points-limites
 
@@ -923,7 +938,6 @@ Contrôle et rétablissement des points-limites
 
 rétablissent d’office lorsqu’ils sont faux.
 2 Sur demande des propriétaires et aux frais des requérants, ils rétablissent
-
 les points-limites manquants ; lorsqu’ils ne peuvent obtenir l’accord des
 parties, ils fixent, en vue de l’enquête, le point qui leur semble le plus
 plausible vu les éléments techniques en leur possession.
@@ -936,7 +950,14 @@ a) Principe
 Les géomètres chargés de la nouvelle mensuration parcellaire établissent un
 cadastre transitoire ; la forme et le contenu de celui-ci sont définis par le
 règlement.
+
+19
+
+Mensuration officielle – L
+
 Art. 58
+
+214.6.1
 
 b) Servitudes
 
@@ -962,14 +983,7 @@ c) le plan-inventaire du domaine et des passages publics ;
 d) les éventuels verbaux de modification des biens-fonds limitrophes.
 2 Le règlement d’exécution fixe les autres documents qui sont disponibles
 lors de l’enquête.
-
-19
-
-Mensuration officielle – L
-
 Art. 60
-
-214.6.1
 
 b) Objet
 
@@ -983,9 +997,20 @@ d) les limites du domaine public des eaux ;
 e) les modifications de minime importance et les réunions de biens-fonds
 effectuées d’office par les géomètres ;
 f) la matérialisation, lorsqu’elle a lieu.
+
+20
+
+Mensuration officielle – L
+
 Art. 61
+
+214.6.1
+
 c) Publications
-1 Le dossier est déposé pendant trente jours dans un local de
+
+1
+
+Le dossier est déposé pendant trente jours dans un local de
 l’administration communale.
 2 La publication se fait :
 a) par insertion dans la Feuille officielle, avant le début de l’enquête ;
@@ -1010,19 +1035,9 @@ a) Forme
 une réclamation.
 2 Les réclamations sont adressées pendant la durée de l’enquête à la
 commune, à l’intention du ou de la géomètre ; elles doivent être motivées.
-
-20
-
-Mensuration officielle – L
-
 Art. 63
-
-214.6.1
-
 b) Liquidation
-
 1 Les géomètres cherchent avec la personne qui réclame, et, au besoin,
-
 moyennant le consentement de tierces personnes intéressées, à liquider la
 réclamation par un arrangement.
 2 Si aucune entente n’intervient, les géomètres rendent une décision
@@ -1036,13 +1051,17 @@ a) Principe
 1 La décision sur réclamation peut être portée, dans le délai de trente jours à
 compter de sa notification, devant la Commission de recours en matière de
 nouvelle mensuration parcellaire.
+21
+
+Mensuration officielle – L
+
+214.6.1
+
 2 Le recours doit être motivé et contenir des conclusions.
+
 Art. 65
-
 b) Instruction
-
 1 Une copie du recours est communiquée au ou à la géomètre ; lorsque le
-
 recours n’est pas manifestement irrecevable ou mal fondé, il est également
 communiqué aux personnes dont les intérêts sont opposés à ceux de la
 personne qui recourt.
@@ -1060,33 +1079,20 @@ intéressés qui ont été appelés à présenter leurs observations et
 jours avant la séance de la Commission.
 2 La Commission procède même en l’absence de la personne qui recourt ou
 des tierces personnes intéressées.
+
 Art. 67
-
 d) Contestation ou non d’un droit réel
-
 1 Lorsque le recours implique la contestation d’un droit réel, la Commission
-
 tente de concilier les parties.
 2 A défaut d’entente, elle renvoie les parties devant la juridiction civile.
 3 Si, en cas de conciliation, les parties ne peuvent s’entendre sur les frais et
-
 dépens, elles peuvent charger la Commission de statuer ; la décision est
 sans recours.
-21
-
-Mensuration officielle – L
-
-214.6.1
-
 4 Lorsque le recours n’implique pas la contestation d’un droit réel et qu’un
-
 arrangement n’est pas trouvé, la Commission rend une décision.
 Art. 68
-
 e) Décision
-
 1 La Commission peut, par une décision sommairement motivée, écarter un
-
 recours qui est manifestement irrecevable ou rejeter un recours à l’évidence
 mal fondé.
 2 La décision est notifiée avec accusé de réception à la personne qui
@@ -1094,19 +1100,24 @@ recourt, au ou à la géomètre et aux intéressés qui ont été appelés à pr
 leurs observations.
 3 La Commission met à la charge du recourant ou de la recourante qui
 succombe un émolument et tout ou partie des frais de procédure.
+
+22
+
+Mensuration officielle – L
+
 Art. 69
+
+214.6.1
 
 Effets de l’enquête
 
 1 Lorsque les réclamations et recours sont liquidés, l’abornement devient
 
 définitif.
-Les propriétaires jouissent alors des immeubles dans leurs nouvelles
+2 Les propriétaires jouissent alors des immeubles dans leurs nouvelles
 limites.
 3 Les nouvelles limites, y compris les limites communales, entrent en
 vigueur lors de la mise en vigueur du nouveau plan du registre foncier.
-2
-
 Art. 70
 
 Approbation technique et dépôt au service chargé de la tenue du
@@ -1122,21 +1133,16 @@ droits prévue par la législation sur le registre foncier.
 1) Actuellement : Registres fonciers de district.
 
 Art. 71
+
 Mise en vigueur
-1 Le Conseil d’Etat met en vigueur par voie d’arrêté la nouvelle
-mensuration parcellaire en même temps que le registre foncier fédéral ou,
-dans les cas où celui-ci est déjà introduit, en même temps que l’adaptation
-des documents du registre foncier à la nouvelle mensuration.
+
+1 La mise en vigueur de la nouvelle mensuration parcellaire a lieu en même
+
+temps que celle du registre foncier fédéral ou, dans les cas où celui-ci est
+déjà introduit, en même temps que l’adaptation des documents du registre
+foncier à la nouvelle mensuration.
 2 La décision est publiée dans la Feuille officielle.
-
-22
-
-Mensuration officielle – L
-
-214.6.1
-
 3 Les frais de géomètre liés à la mise à jour des anciens documents, pour la
-
 période s’écoulant entre la fin de la deuxième année dès l’approbation
 technique par la Direction et la mise en vigueur de la nouvelle mensuration
 parcellaire, sont supportés par l’Etat.
@@ -1147,10 +1153,15 @@ Art. 72
 Répartition entre le canton, la commune et les propriétaires
 
 1 L’Etat et la commune supportent leurs propres frais administratifs.
-2
-
-Les autres frais sont, après déduction d’une éventuelle participation
+2 Les autres frais sont, après déduction d’une éventuelle participation
 fédérale, supportés :
+
+23
+
+Mensuration officielle – L
+
+214.6.1
+
 a) pour un tiers par l’Etat ;
 b) pour un tiers par la commune ;
 c) pour un tiers par les propriétaires actuels des biens-fonds privés
@@ -1182,13 +1193,6 @@ Perception
 a) Facturation et voies de droit
 1 Lorsque la nouvelle mensuration est approuvée par la Confédération, le
 Service adresse aux propriétaires un bordereau de leurs parts aux frais ; en
-
-23
-
-Mensuration officielle – L
-
-214.6.1
-
 cas de mensuration liée à un remaniement parcellaire, le bordereau est
 adressé directement au syndicat.
 2 Ce bordereau tient compte des frais prévisibles de géomètre liés à
@@ -1203,12 +1207,17 @@ b) Effets
 
 1…
 2 Les frais sont payables dans les trente jours ; passé ce délai, il est dû un
-
 intérêt moratoire dont le taux correspond à celui qui est fixé en application
+
+24
+
+Mensuration officielle – L
+
+214.6.1
+
 de l’article 207 al. 3 de la loi sur les impôts cantonaux directs. Au surplus,
 les frais de perception sont à la charge du débiteur ou de la débitrice.
-3 Les créances sont garanties par une hypothèque légale, valable sans
-inscription et primant tous les gages immobiliers inscrits.
+3 Les créances sont garanties par une hypothèque légale (art. 324 LACC).
 4 La réclamation et le recours suspendent l’exigibilité de la créance mais
 non le cours de l’intérêt moratoire ; la décision peut être revue, même au
 détriment de la personne qui recourt.
@@ -1217,11 +1226,8 @@ Conservation
 CHAPITRE PREMIER
 Désignation et attributions des géomètres dépositaires
 Art. 76
-
 Principe
-
 1 Chaque commune désigne, après avoir consulté le Service, un ou une
-
 géomètre officiel-le auprès de qui les documents de la mensuration
 parcellaire sont déposés (géomètre dépositaire) ; exceptionnellement, la
 désignation peut concerner une partie de commune.
@@ -1231,23 +1237,12 @@ géomètres dépositaires des communes ou parties de communes situées dans
 le périmètre de ces entreprises pour la durée des travaux, pour autant qu’ils
 soient géomètres officiels ; à ce défaut, le Service désigne les géomètres
 dépositaires compétents, pour la durée des travaux.
-
-24
-
-Mensuration officielle – L
-
-214.6.1
-
 3 Le Service tient à jour la liste des géomètres dépositaires et la publie dans
-
 l’Annuaire officiel de l’Etat. La législation sur la protection des données
 s’applique pour le surplus.
 Art. 77
-
 Convention
-
 1 Les rapports entre les géomètres dépositaires et l’Etat, propriétaire de
-
 l’œuvre cadastrale, sont réglés par convention de droit public entre le ou la
 géomètre dépositaire, le Service et la commune.
 2 La convention est renouvelable et peut être assortie de conditions.
@@ -1259,6 +1254,13 @@ Modifications
 
 a) lorsqu’un ou une géomètre dépositaire ne remplit plus les conditions de
 l’article 76 ;
+
+25
+
+Mensuration officielle – L
+
+214.6.1
+
 b) lorsque le dépôt des documents d’une commune doit être retiré au ou à
 la géomètre dépositaire en application de l’article 79 al. 1 ;
 c) lorsqu’un ou une géomètre renonce à être dépositaire des documents
@@ -1267,11 +1269,8 @@ d) lorsque la commune concernée le décide, après consultation du Service.
 2 Le Service prend des mesures provisoires, qui ne préjugent pas la
 modification définitive de l’attribution.
 Art. 79
-
 Equipement et transfert des documents
-
 1 Les géomètres dépositaires complètent, s’il y a lieu, l’équipement de leur
-
 bureau dans l’année qui suit leur désignation, sous peine de retrait du dépôt
 des documents d’une ou de plusieurs communes.
 2 Le transfert des documents de la mensuration parcellaire a lieu par
@@ -1291,18 +1290,19 @@ mensuration officielle et exécutent les tâches qui leur sont dévolues par la
 présente loi.
 2 Pour les immeubles compris dans une entreprise de remaniement ou de
 nouvelle mensuration parcellaire, de renouvellement ou de numérisation
-25
-
-Mensuration officielle – L
-
-214.6.1
-
 préalable, les géomètres attributaires de ces entreprises sont seuls habilités
 à procéder aux opérations liées à la conservation, dès la conclusion du
 contrat portant sur ces travaux et jusqu’à l’approbation technique de ceuxci. Lorsqu’ils ne sont pas géomètres officiels, la compétence pour
 instrumenter des actes authentiques appartient au ou à la géomètre
 dépositaire. Les travaux de conservation sont effectués selon le tarif
 fédéral.
+
+26
+
+Mensuration officielle – L
+
+214.6.1
+
 CHAPITRE 2
 Modifications et mise à jour
 SECTION 1
@@ -1322,30 +1322,21 @@ Art. 82
 
 b) Radiation ou modification de droits
 
-1
+1 Les géomètres proposent aux propriétaires des biens-fonds modifiés ou
 
-S’il ressort clairement de la situation des lieux ou du plan que des
-servitudes ne s’exercent ou ne peuvent s’exercer sur les biens-fonds
-modifiés ou créés, les géomètres proposent aux propriétaires de ces biensfonds de requérir leur radiation, au sens des articles 743 et 744 du code
-civil.
+créés de requérir les inscriptions qui doivent être reportées et celles qui
+doivent être radiées (art. 974a al. 2 CC).
 2 Les réquisitions sont opérées sur le verbal ; les géomètres attestent sur
-celui-ci que les conditions de fait posées par les articles précités sont
-réalisées.
+celui-ci que les conditions de fait prévues par l’article 743 al. 2 du code
+civil sont remplies.
 3 Le verbal peut contenir d’autres réquisitions relatives à la radiation ou à la
-modification des droits ; dans ce cas, les consentements nécessaires, au sens
-de l’article 964 du code civil, sont portés sur le verbal ou joints à celui-ci.
+modification des droits ; dans ce cas, les consentements nécessaires au sens
+de l’article 964 du code civil sont portés sur le verbal ou joints à celui-ci ;
+la conclusion d’un acte authentique est réservée.
 Art. 83
-
 c) Matérialisation
-
 Sauf dans les cas prévus par le droit fédéral, le verbal de mutation doit être
 établi après la pose des signes de démarcation.
-26
-
-Mensuration officielle – L
-
-214.6.1
-
 Art. 84
 
 Cas particuliers
@@ -1355,6 +1346,12 @@ préalables que :
 a) si les lieux ne sont pas accessibles pour effectuer ces opérations et s’il
 n’est pas possible d’enlever les obstacles sans causer des dégâts
 importants, ou
+27
+
+Mensuration officielle – L
+
+214.6.1
+
 b) si des morcellements importants sont effectués en relation avec un plan
 d’aménagement de détail dont la réalisation est imminente.
 2 Les géomètres indiquent sur le verbal que l’abornement et le levé
@@ -1390,12 +1387,6 @@ ce défaut, en cas d’accord des propriétaires concernés sur la modification
 de la limite. L’article 84 al. 3 et 4 est applicable.
 1) Actuellement : Registres fonciers de district.
 
-27
-
-Mensuration officielle – L
-
-214.6.1
-
 SECTION 2
 Bâtiments
 Art. 86
@@ -1403,7 +1394,14 @@ Verbal de bâtiment
 1 A l’occasion des estimations, l’Etablissement cantonal d’assurance des
 bâtiments avise le Service de toute construction, modification ou
 démolition d’un bâtiment assuré.
+28
+
+Mensuration officielle – L
+
+214.6.1
+
 2 Le Service charge le ou la géomètre breveté-e désigné-e par le ou la
+
 propriétaire de la cadastration ou de la radiation du bâtiment ; à défaut
 d’une telle désignation ou dans les cas prévus à l’article 80, il charge le ou
 la géomètre dépositaire de ces travaux.
@@ -1440,28 +1438,24 @@ Perception
 
 bâtiments.
 2 Les articles 74 et 75 sont applicables par analogie.
-
-28
-
-Mensuration officielle – L
-
-214.6.1
-
 3 Le droit d’établir un bordereau des frais se prescrit par cinq ans à compter
-
 de la date d’établissement du verbal de bâtiment ; il s’éteint en tous les cas
 dix ans à compter de la fin de la construction ou de la modification du
 bâtiment.
 4 La créance des frais de cadastration se prescrit par cinq ans à compter de
 son entrée en force.
+
+29
+
+Mensuration officielle – L
+
+214.6.1
+
 SECTION 3
 Autres éléments de la mensuration
 Art. 89
-
 Changements
-
 1 Les géomètres brevetés ou, dans la mesure autorisée par le droit fédéral,
-
 les autres spécialistes en mensuration sont chargés de procéder à la
 cadastration des autres éléments de la mensuration officielle :
 a) par les services et établissements de l’Etat, les communes, les
@@ -1475,33 +1469,37 @@ changements lorsqu’ils établissent un verbal de mutation ou de bâtiment et
 qu’ils constatent sur les immeubles touchés par le verbal des changements
 aux environs de l’objet de la mutation.
 Art. 90
+
 Frais
+
+1
+
 Les frais de cadastration des changements sont supportés par les
 personnes qui les ont requis et, en cas de cadastration d’office, sauf
 convention contraire, par les propriétaires concernés.
 2 Dans le cas de changements résultant de travaux privés soumis à
 autorisation, la commune peut se faire rembourser les frais de cadastration
 auprès des propriétaires concernés.
+Art. 91
+
+Mise à jour périodique
+
 1
 
-Art. 91
-Mise à jour périodique
 Le Conseil d’Etat ordonne l’exécution des travaux de mise à jour
 périodique.
 2 Les frais de la mise à jour périodique sont, après déduction d’une
 éventuelle participation fédérale, à la charge de l’Etat.
-1
+3 Toutefois, les frais liés à la cadastration d’éléments qui auraient dû être
+cadastrés en vertu de changements résultant de travaux privés soumis à
+autorisation sont mis à la charge de la commune.
 
-29
+30
 
 Mensuration officielle – L
 
 214.6.1
 
-3 Toutefois, les frais liés à la cadastration d’éléments qui auraient dû être
-
-cadastrés en vertu de changements résultant de travaux privés soumis à
-autorisation sont mis à la charge de la commune.
 SECTION 4
 Mise à jour des documents
 Art. 92
@@ -1523,46 +1521,34 @@ Verbaux de mutation non inscrits
 
 trois ans qui suivent son établissement est caduc.
 2 Les géomètres procèdent alors à l’arrachage des bornes et à l’annulation
-
 des modifications dans les documents de la mensuration.
 3 Les frais sont à la charge de la personne qui a commandé le verbal.
 4 Pour de justes motifs, le Service peut prolonger ce délai de trois ans au
-
 maximum.
 SECTION 5
 Rectifications
 Art. 95
-
 Principe
-
 1 Lorsque les géomètres brevetés constatent une erreur dans les documents
-
 de la mensuration officielle, ils en informent le Service.
 2 Le Service veille à ce que l’erreur soit corrigée.
 
 Art. 96
 Limites
-Lorsque la rectification porte sur la limite d’un bien-fonds ou d’une
+1 Lorsque la rectification porte sur la limite d’un bien-fonds ou d’une
 servitude et qu’elle implique une modification du plan du registre foncier,
 elle ne peut être effectuée qu’avec le consentement des intéressés.
-
-1
-
-30
+2 A défaut de consentement, le Service est autorisé à provoquer l’ouverture
+d’une action civile en rectification.
+3 Le président ou la présidente du Tribunal d’arrondissement est
+compétent-e.
+31
 
 Mensuration officielle – L
 
-214.6.1
-
-2 A défaut de consentement, le Service est autorisé à provoquer l’ouverture
-
-d’une action civile en rectification.
-Le président ou la présidente du Tribunal d’arrondissement est
-compétent-e.
-
-3
-
 Art. 97
+
+214.6.1
 
 Autres éléments
 
@@ -1570,7 +1556,6 @@ Autres éléments
 
 officielle, elle est opérée d’office.
 2 Lorsque la rectification modifie l’état descriptif, le service chargé de la
-
 tenue du registre foncier 1) en est informé.
 3 Lorsque la rectification porte sur la surface ou sur le numéro d’un
 immeuble, les propriétaires concernés en sont également informés.
@@ -1592,7 +1577,6 @@ SECTION 1
 Repères
 Art. 99
 1 Les propriétaires des biens-fonds veillent à l’état des repères des points
-
 fixes établis sur leurs immeubles ; il en est de même de l’Etat, des
 communes, des établissements de droit public et des entreprises
 concessionnaires, lorsqu’ils exécutent des travaux sur fonds d’autrui.
@@ -1600,18 +1584,17 @@ concessionnaires, lorsqu’ils exécutent des travaux sur fonds d’autrui.
 a) ils effectuent des travaux d’exploitation ou de construction qui
 menacent ces points ou ces repères ou
 b) ils constatent que ces repères ont été enlevés, déplacés ou endommagés.
-
-31
-
-Mensuration officielle – L
-
-214.6.1
-
 SECTION 2
 Signes de démarcation
 Art. 100 Principe
 Les propriétaires doivent maintenir en bon état les signes de démarcation de
 leurs immeubles ; il en est de même de l’Etat, des communes, des
+32
+
+Mensuration officielle – L
+
+214.6.1
+
 établissements de droit public et des entreprises concessionnaires lorsqu’ils
 exécutent des travaux sur fonds d’autrui.
 Art. 101
@@ -1644,30 +1627,25 @@ commune concernée.
 quatre acomptes annuels, dont le premier l’année qui suit la conclusion du
 contrat de renouvellement.
 Art. 104 Renouvellement décidé par les communes
-Les communes peuvent, avec l’accord du Conseil d’Etat, décider
+1 Les communes peuvent, avec l’accord du Conseil d’Etat, décider
 l’exécution d’un renouvellement si elles se chargent des frais qui ne sont
 pas couverts par une éventuelle participation fédérale.
+2 Le Conseil d’Etat peut toutefois leur accorder un subside qui n’excédera
+pas le quart des frais, déduction faite d’une éventuelle participation
+fédérale.
 
-1
-
-32
+33
 
 Mensuration officielle – L
 
 214.6.1
 
-2 Le Conseil d’Etat peut toutefois leur accorder un subside qui n’excédera
-
-pas le quart des frais, déduction faite d’une éventuelle participation
-fédérale.
 SECTION 4
 Numérisation préalable
 Art. 105
 1 La numérisation préalable au sens de l’article 56 al. 2 OMO et des articles
-
 89 et suivants OTEMO est décidée par le Conseil d’Etat.
 2 Les frais d’une numérisation préalable sont supportés, après déduction
-
 d’une éventuelle participation fédérale, pour un quart par l’Etat et pour trois
 quarts par la commune concernée.
 3 Les articles 103 al. 3 et 104 al. 2 sont applicables.
@@ -1676,9 +1654,8 @@ Publicité des documents – Diffusion d’extraits et de restitutions de la
 mensuration officielle
 Art. 106
 1 Seuls le Service et les géomètres officiels sont autorisés à diffuser des
-
 extraits et restitutions de la mensuration officielle.
-Le règlement définit l’accès direct par ordinateur aux données de la
+2 Le règlement définit l’accès direct par ordinateur aux données de la
 mensuration officielle ; l’utilisation de ces données par les communes, pour
 leurs propres besoins, est dispensée d’émolument.
 3 Le règlement fixe également le montant de l’émolument ainsi que les
@@ -1687,21 +1664,24 @@ l’émolument est payé.
 4 Le règlement arrête également les dispositions de droit cantonal réservées
 par l’ordonnance fédérale sur la reproduction des données de la
 mensuration officielle.
-2
-
-33
-
-Mensuration officielle – L
-
-214.6.1
 
 TITRE IV
 Dispositions transitoires et finales
 CHAPITRE PREMIER
 Dispositions transitoires
-Art. 107 Mensurations fédérales en vigueur
+Art. 107
+
+Mensurations fédérales en vigueur
+
 1 Dans les communes où une mensuration parcellaire a été exécutée après
+
 l’entrée en vigueur du code civil et approuvée avant l’entrée en vigueur de
+34
+
+Mensuration officielle – L
+
+214.6.1
+
 la présente loi, la cadastration du domaine public est effectuée selon le
 programme prévu par la législation sur le registre foncier ainsi qu’à
 l’occasion de renouvellements ou de numérisations préalables.
@@ -1737,14 +1717,7 @@ Nouvelles mensurations parcellaires en cours d’exécution
 Les nouvelles mensurations pour lesquelles une révision générale des
 limites a eu lieu ou est en cours au moment de l’entrée en vigueur de la
 présente loi continuent d’être réalisées selon les anciennes dispositions.
-
-34
-
-Mensuration officielle – L
-
 Art. 110
-
-214.6.1
 
 Renouvellement de la patente
 
@@ -1755,7 +1728,14 @@ la requête dans le délai de deux mois dès la date d’entrée en vigueur de
 celle-ci, en prouvant qu’ils remplissent toutes les conditions nécessaires à
 son octroi.
 2 L’émolument perçu est fixé forfaitairement à 100 francs.
+
+35
+
+Mensuration officielle – L
+
 Art. 111
+
+214.6.1
 
 Frais de cadastration des bâtiments
 
@@ -1797,21 +1777,21 @@ d) Loi sur les routes
 La loi du 15 décembre 1967 sur les routes (RSF 741.1) est modifiée comme
 il suit :
 …
-
-35
-
-Mensuration officielle – L
-
 Art. 117
-
-214.6.1
 
 e) Loi d’application de la loi fédérale sur les routes nationales
 
 La loi du 14 février 1961 d’application de la loi fédérale du 8 mars 1960 sur
 les routes nationales (RSF 741.8) est modifiée comme il suit :
 …
+
+36
+
+Mensuration officielle – L
+
 Art. 118
+
+214.6.1
 
 f) Loi sur l’aménagement des eaux
 
@@ -1831,12 +1811,13 @@ Entrée en vigueur
 
 1 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi. 1)
 2 Il est autorisé à apporter à la présente loi les modifications nécessaires
-
 exigées, le cas échéant, par l'autorité fédérale pour l’approbation.
 1) Date d’entrée en vigueur : 1er février 2004 (ACE 6.1.2004).
 
 Approbation
 Les articles 32 à 38 de la présente loi ont été approuvés par le Département
 fédéral de justice et police le 21.1.2004.
+La modification du 8.9.2011 a été approuvée par le Département fédéral de
+justice et police le 21.12.2011.
 
-36
+37
