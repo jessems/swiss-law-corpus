@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05.04"
 title: "Règlement sur l'utilisation des eaux superficielles et souterraines"
 lang: "fr"
-version: "2010-09-23"
-source: "https://www.lexfind.ch/tolv/176243/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/176244/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31496"
 format: "pdf"
 ---
@@ -156,8 +156,8 @@ Art. 23 Mode de calcul de la redevance annuelle
 1 La redevance annuelle est calculée :
 a) pour l'utilisation de l'eau comme force motrice, conformément à la loi fédérale sur l'utilisation des forces hydrauliques, du 22 décembre 1916, et au règlement du Conseil
 fédéral concernant le calcul des redevances en matière de droits d'eau, du 12 février 1918;
-b) pour le prélèvement dans les eaux superficielles à des fins industrielles, agricoles ou hydrothermiques à raison de 2,20 F par litre/minute de capacité de la pompe, le montant
-de la redevance ne devant dans tous les cas pas être inférieur à 100 F;
+b) pour le prélèvement dans les eaux superficielles à des fins industrielles, agricoles ou hydrothermiques à raison de 2,50 F par litre/minute de capacité de la pompe, le montant
+de la redevance ne devant dans tous les cas pas être inférieur à 100 F;(1)
 c) pour le captage des eaux souterraines du domaine public, à raison de 2 centimes par m 3 d'eau prélevée quel qu'en soit l'usage.
 2 Le produit de ces redevances annuelles alimente le fonds cantonal de renaturation.
 Art. 24 Eau potable
@@ -205,10 +205,17 @@ L 2 05.04
 
 R sur l'utilisation des eaux superficielles et souterraines
 
-Modification : néant
-
 Date d'adoption
-15.09.2010
 
 Entrée en vigueur
+
+15.09.2010
+
 23.09.2010
+
+14.12.2011
+
+01.01.2012
+
+Modification :
+1. n.t. : 23/1b
