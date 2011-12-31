@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.20.22"
 title: "Verordnung über die Ethikkommission für Forschung"
 lang: "fr"
-version: "2010-03-09"
-source: "https://www.lexfind.ch/tolv/26321/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/26323/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5757"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Ordonnance
 du 9 mars 2010
 
 sur la Commission d’éthique de recherche
-
 Le Conseil d’Etat du canton de Fribourg
 Vu l’article 57 al. 4 de la loi fédérale du 15 décembre 2000 sur les
 médicaments et les dispositifs médicaux (LPTh) ;
@@ -26,8 +25,10 @@ Direction de l'instruction publique, de la culture et du sport,
 
 Arrête :
 Art. 1
+
 Constitution et composition
-1 Une Commission d’éthique cantonale (ci-après : la Commission) est
+
+Une Commission d’éthique cantonale (ci-après : la Commission) est
 instituée.
 2 Elle compte parmi ses membres au moins trois médecins disposant d’une
 expérience approfondie dans l’évaluation de l’efficacité et de la sécurité des
@@ -41,15 +42,16 @@ connaissances spécialisées lui font défaut pour suivre un projet, elle est
 tenue de le faire.
 4 Le président ou la présidente est désigné-e par le Conseil d’Etat parmi les
 membres de la Commission.
-Art. 2
-
-Organisation et indemnités
-
 1
 
+Art. 2
+Organisation et indemnités
 Sous réserve des dispositions de la législation fédérale sur les essais
 cliniques de produits thérapeutiques, la Commission peut arrêter son
 organisation dans un règlement approuvé par le Conseil d’Etat. A défaut,
+
+1
+
 1
 
 Commission d'éthique de recherche – O
@@ -58,17 +60,11 @@ Commission d'éthique de recherche – O
 
 l’organisation de la Commission est régie par les dispositions du règlement
 sur l’organisation et le fonctionnement des commissions de l’Etat.
-2 Les membres de la Commission sont indemnisés conformément aux
-dispositions de l’arrêté sur les indemnités dues aux membres des
-commissions de l’Etat ainsi qu’à celles de l’arrêté fixant la rémunération
-horaire pour les travaux hors séance des membres de certaines commissions
-de l’Etat et les travaux de personnes chargées d’exécuter un mandat.
+2 Les membres de la Commission sont indemnisés conformément à
+l’ordonnance concernant la rémunération des membres des commissions de
+l’Etat.
 Art. 3
-
 Compétences
-
-1
-
 Les commissions d’éthique désignées par un autre canton sont
 compétentes pour vérifier les projets de recherche biomédicale effectués
 dans le canton de Fribourg.
@@ -76,6 +72,8 @@ dans le canton de Fribourg.
 projets déjà autorisés par Swissmedic ou par une commission d’éthique
 désignée par un autre canton. Elle en assure le suivi sur le ou les sites
 fribourgeois concernés.
+1
+
 Art. 4
 Procédure
 Les projets de recherche déjà autorisés par Swissmedic ou par une
@@ -107,6 +105,8 @@ recherche ainsi qu’à leur suivi font l’objet d’un émolument perçu aupr�
 des investigateurs au sens de l'OClin. Les émoluments sont fixés selon un
 tarif établi par la Commission ; ils dépendent du travail qu’implique le
 traitement des dossiers. La Commission peut exceptionnellement renoncer
+à la perception d’un émolument ou en réduire le montant, notamment en
+cas de projet non financé par un promoteur.
 
 2
 
@@ -114,14 +114,12 @@ Commission d'éthique de recherche – O
 
 821.20.22
 
-à la perception d’un émolument ou en réduire le montant, notamment en
-cas de projet non financé par un promoteur.
 2 L’Etat prend en charge les frais non couverts liés à l’exécution de la
+
 présente ordonnance.
+
 Art. 7
-
 Abrogation
-
 L’arrêté du 12 septembre 1995 concernant les essais cliniques sur l’être
 humain (RSF 821.20.22) est abrogé.
 Art. 8
