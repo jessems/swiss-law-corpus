@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.215.1.1"
 title: "ARRÊTÉ sur la composition des départements et les noms des services de l'administration"
 lang: "fr"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/124543/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/124550/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22358"
 format: "pdf"
 ---
@@ -137,11 +137,15 @@ Le Département des finances et des relations extérieures comprend les services
 
 – Secrétariat général
 – Administration cantonale des impôts
-– Service d’analyse et de gestion financières
-– Service du personnel de l’Etat de Vaud
-– Service de recherche et d’information statistiques.
+– Service d'analyse et de gestion financières
+– Service du personnel de l'Etat de Vaud
+– ...
+1bis
+Ce département comprend l'entité stratégique suivante : Statistique Vaud.
 2
+
 La Chancellerie d’Etat et le Contrôle cantonal des finances sont rattachés administrativement à ce département.
+
 Art. 8
 1
 
@@ -186,6 +190,35 @@ Actes liés
 Art.
 1
 1
+
+Alinéa(s)
+1
+1bis
+
+172.215.1.1-02
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+Introduction
+
+(RA/FAO 09.12.2011)
+
+historique
+historique
+
+ev le 01.01.2012
+
+(RA/FAO 09.12.2011)
+
+bloc le 30.11.2011
+Actes liés
+Art.
+7
+7
 
 Alinéa(s)
 1
