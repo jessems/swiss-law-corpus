@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "831.0.11"
 title: "Ausführungsreglement zum Sozialhilfegesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/23977/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/23978/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5404"
 format: "pdf"
 ---
@@ -23,15 +23,22 @@ auf Antrag der Gesundheits- und Sozialfürsorgedirektion,
 
 beschliesst:
 Art. 1
+
 Eigene Mittel (Art. 3 SHG)
+
 1 Als eigene Mittel gelten insbesondere das Nettoerwerbseinkommen, die
+
 Leistungen der Sozialversicherungen, die familienrechtlichen Unterhaltsund Unterstützungsbeiträge sowie das Vermögen und die daraus
 stammenden Einkünfte.
 2 Unter dem Nettoerwerbseinkommen ist das Einkommen nach Abzug der
 Soziallasten zu verstehen.
 Art. 2
+
 Soziale Eingliederungsmassnahme (Art. 4 Abs. 5 SHG)
-1 Mit der sozialen Eingliederungsmassnahme sollen die folgenden Ziele
+
+1 Mit
+
+der sozialen Eingliederungsmassnahme sollen die folgenden Ziele
 gemeinsam erreicht werden:
 a) Stärkung der sozialen Kompetenzen: persönliche Kompetenzen,
 Beziehungsfähigkeit und Anpassungsfähigkeit;
@@ -126,8 +133,8 @@ Materielle Hilfe (Art. 18 Abs. 2 Bst. b SHG)
 
 1 Die Gesuche um materielle Hilfe werden vom Sozialdienst geprüft.
 2 Der Sozialdienst stützt sich auf die vom Staatsrat erlassenen Richtsätze
-für die Berechnung der materiellen Hilfe.
 
+für die Berechnung der materiellen Hilfe.
 Art. 9
 
 Sozialhilfeanzeigen (Art. 18 Abs. 2 Bst. d SHG)
@@ -178,9 +185,8 @@ Präsidentin oder der Präsident wird unter den Mitgliedern bezeichnet.
 Führung der paritätischen Kommission und das Verfahren. Die
 Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (VRG) sind
 vorbehalten.
-4 Die Mitglieder werden nach dem Beschluss vom 28. November 1983
-betreffend die Entschädigungen der Mitglieder der Kommissionen der
-Staatsverwaltung entschädigt.
+4 Die Mitglieder werden nach der Verordnung über die Entschädigung der
+Mitglieder der Kommissionen des Staates entschädigt.
 Art. 13
 
 b) Verfahren
@@ -210,9 +216,7 @@ politischen, wirtschaftlichen und sozialen Kreisen zu wählen.
 2 Eine Vertreterin oder ein Vertreter des Kantonalen Sozialamtes kann mit
 beratender Stimme an den Sitzungen der Sozialkommission teilnehmen.
 Art. 15
-
 b) Aufgaben (Art. 20 Abs. 1bis SHG)
-
 Die Sozialkommission schliesst die folgenden Verträge ab:
 a) einen Eingliederungsvertrag mit der Person, die in den Genuss der
 sozialen Eingliederungsmassnahme kommt;
@@ -314,7 +318,6 @@ Inkrafttreten und Veröffentlichung
 
 1 Dieses Reglement tritt am 1. Januar 2000 in Kraft.
 2
-
 Es wird im Amtsblatt veröffentlicht
 Gesetzessammlung aufgenommen.
 
