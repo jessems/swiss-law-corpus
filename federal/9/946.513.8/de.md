@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Verordnung vom 19. Mai 2010 über das Inverkehrbringen von nach ausländischen technischen Vorschriften hergestellten Produkten und über deren Überwachung auf dem Markt (Verordnung über das Inverkehrbringen von Produkten nach ausländischen Vorschriften, VIPaV)"
 short: "VIPaV"
 lang: "de"
-version: "2011-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20110801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20110801-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ hergestellten Produkten und
 
 (Verordnung über das Inverkehrbringen von Produkten
 nach ausländischen Vorschriften, VIPaV)
-vom 19. Mai 2010 (Stand am 1. August 2011)
+vom 19. Mai 2010 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 16a Absatz 2 Buchstabe e und 31 Absatz 1
@@ -71,6 +71,7 @@ SR 946.51
 5
 6
 7
+8
 
 2
 
@@ -86,10 +87,9 @@ Produkte:
 2. Anstrichfarben und Lacke, Dichtungsmassen, Textilien, Kunststoffe
 und Gummi, die verbotene kurzkettige Chlorparaffine nach Anhang 1.2
 ChemRRV enthalten,
-3. gefährliche Stoffe und Zubereitungen, die auf der Etikette oder dem Sicherheitsdatenblatt keine Angabe eines Herstellers als verantwortliche
-Person für das Inverkehrbringen nach Artikel 39 Absatz 1 Buchstabe b
-und Anhang 2 Ziffer 1 Absatz 1 Buchstabe c in Verbindung mit Artikel 2 Absatz 1 Buchstabe c der Chemikalienverordnung vom 18. Mai
-20053 enthalten,
+3.3 gefährliche Stoffe und Zubereitungen, die auf der Etikette keine Angabe des Herstellers nach Artikel 39 Absatz 1 Buchstabe b der Chemikalienverordnung vom 18. Mai 20054 (ChemV) enthalten, und Stoffe und
+Zubereitungen nach Artikel 52 ChemV, die im Sicherheitsdatenblatt
+nicht alle Angaben nach Artikel 53 Absatz 1quater ChemV enthalten,
 4. in der Luft stabile Stoffe sowie Zubereitungen und Produkte mit solchen Stoffen, welche die Anforderungen nach den Anhängen 1.5, 2.3,
 2.9, 2.10, 2.11 und 2.12 ChemRRV nicht erfüllen,
 5. Holz und Holzwerkstoffe, welche die Anforderungen nach Anhang 2.4
@@ -100,16 +100,17 @@ ChemRRV enthalten;
 b.
 
 die folgenden Lebensmittel:
-1. alkoholische Süssgetränke, welche keinen Hinweis auf den Alkoholgehalt nach Artikel 3 Absatz 2 der Verordnung des EDI vom 23. November 20054 über alkoholische Getränke aufweisen,
-2. gebrannte Wasser zu Trinkzwecken, die auf der Etikette nicht den
-Namen des schweizerischen Produktionsbetriebs oder des Importeurs
-nach Artikel 46 der Alkoholverordnung vom 12. Mai 19995 enthalten,
+1. alkoholische Süssgetränke, welche keinen Hinweis auf den Alkoholgehalt nach Artikel 3 Absatz 2 der Verordnung des EDI vom 23. November 20055 über alkoholische Getränke aufweisen,
+2. gebrannte Wasser zu Trinkzwecken, die auf der Etikette nicht den Namen des schweizerischen Produktionsbetriebs oder des Importeurs nach
+Artikel 46 der Alkoholverordnung vom 12. Mai 19996 enthalten,
 3. Tabakfabrikate und Ersatzprodukte, deren Detailverkaufspackung nicht
 mit dem Kleinhandelspreis in Schweizerfranken und der Firmenbezeichnung oder Reversnummer des inländischen Herstellers oder des
-Importeurs nach Artikel 16 Absatz 1 Buchstaben a und b des Tabaksteuergesetzes vom 21. März 19696 in Verbindung mit Artikel 31 der
-Tabaksteuerverordnung vom 14. Oktober 20097 versehen sind,
+Importeurs nach Artikel 16 Absatz 1 Buchstaben a und b des Tabaksteuergesetzes vom 21. März 19697 in Verbindung mit Artikel 31 der
+Tabaksteuerverordnung vom 14. Oktober 20098 versehen sind,
 
 SR 814.81
+Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5821).
 SR 813.11
 SR 817.022.110
 SR 680.11
@@ -124,27 +125,23 @@ Inverkehrbringen von Produkten nach ausländischen Vorschriften
 
 Tabakerzeugnisse und Raucherwaren mit Tabakersatzstoffen, deren
 Verpackungen nicht mit die Warnhinweise ergänzenden Abbildungen
-nach Artikel 12 Absatz 5 der Tabakverordnung vom 27. Oktober 20048
-in Verbindung mit der Verordnung des EDI vom 10. Dezember 20079
+nach Artikel 12 Absatz 5 der Tabakverordnung vom 27. Oktober 20049
+in Verbindung mit der Verordnung des EDI vom 10. Dezember 200710
 über kombinierte Warnhinweise auf Tabakprodukten versehen sind,
-5. Lebensmittel und Rohstoffe, die keine Angabe des Produktionslandes
-nach den Artikeln 15 und 16 der Verordnung des EDI vom 23. November 200510 über die Kennzeichnung und Anpreisung von Lebensmitteln
-(LKV) aufweisen,
+5. …11
 6. Konsumeier in der Schale, Spiegeleier, gekochte Eier sowie gekochte
 und geschälte Eier (Traiteureier) aus in der Schweiz nicht zugelassener
 Käfighaltung von Hühnern und ohne Deklaration nach den Artikeln 2,
-4 und 5 der Landwirtschaftlichen Deklarationsverordnung vom
-26. November 200311 (LDV),
+4 und 5 der Landwirtschaftlichen Deklarationsverordnung vom 26. November 200312 (LDV),
 7. Lebensmittel ohne Deklaration hinsichtlich unbeabsichtigter Vermischungen mit allergenen Substanzen nach Artikel 8 Absatz 3 LKV,
 8. Lebensmittel, die einen Hinweis auf die Herstellung ohne Gentechnik
-tragen, der den Anforderungen nach Artikel 7 Absätze 8 und 9 der Verordnung des EDI vom 23. November 200512 über gentechnisch veränderte Lebensmittel nicht genügt,
+tragen, der den Anforderungen nach Artikel 7 Absätze 8 und 9 der Verordnung des EDI vom 23. November 200513 über gentechnisch veränderte Lebensmittel nicht genügt,
 9. Lebensmittel, die mit Verfahren hergestellt wurden, die nach Artikel 20
 Absatz 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom
-23. November 200513 bewilligungspflichtig sind, sowie Lebensmittel,
-Zusatzstoffe und Verarbeitungshilfsstoffe, die GVO sind, solche enthalten oder daraus gewonnen wurden und die nach Artikel 22 der
-genannten Verordnung bewilligungspflichtig sind,
+23. November 200514 bewilligungspflichtig sind, sowie Lebensmittel,
+Zusatzstoffe und Verarbeitungshilfsstoffe, die GVO sind, solche enthalten oder daraus gewonnen wurden und die nach Artikel 22 der genannten Verordnung bewilligungspflichtig sind,
 10. Ergänzungsnahrung nach Artikel 20 und Nahrungsergänzungsmittel
-nach Artikel 22 der Verordnung des EDI vom 23. November 200514
+nach Artikel 22 der Verordnung des EDI vom 23. November 200515
 über Speziallebensmittel, welche die Vorschriften dieser Verordnung
 nicht erfüllen,
 11. Fleisch, Fleischzubereitungen und Fleischerzeugnisse von Hauskaninchen aus in der Schweiz nicht zugelassener Haltungsform und ohne
@@ -152,7 +149,6 @@ Deklaration nach den Artikeln 2, 3 und 5 LDV;
 
 c.
 
-8
 9
 10
 11
@@ -160,13 +156,16 @@ c.
 13
 14
 15
+16
 
 die folgenden übrigen Produkte:
 1. Textilien, welche die Anforderungen bezüglich Entflammbarkeit und
-Brennbarkeit textiler Materialien nach den Artikeln 16–20 der Verordnung des EDI vom 23. November 200515 über Gegenstände für den Humankontakt nicht erfüllen,
+Brennbarkeit textiler Materialien nach den Artikeln 16–20 der Verordnung des EDI vom 23. November 200516 über Gegenstände für den Humankontakt nicht erfüllen,
+
 SR 817.06
 SR 817.064
-SR 817.022.21
+Aufgehoben durch Ziff. I der V vom 16. Nov. 2011, mit Wirkung seit 1. Jan. 2012
+(AS 2011 5821).
 SR 916.51
 SR 817.022.51
 SR 817.02
@@ -183,35 +182,39 @@ Aussenhandel
 
 Eisenbahninfrastruktur und Eisenbahnfahrzeuge, die nicht den schweizerischen sicherheitsrelevanten Produktevorschriften gemäss folgenden
 Erlassen entsprechen:
-– Eisenbahngesetz vom 20. Dezember 195716
-– Eisenbahnverordnung vom 23. November 198317
-– Ausführungsbestimmungen vom 22. Mai 200618 zur Eisenbahnverordnung, 6. Revision
-– Elektrizitätsgesetz vom 24. Juni 190219
-– Verordnung vom 5. Dezember 199420 über elektrische Anlagen
+– Eisenbahngesetz vom 20. Dezember 195717
+– Eisenbahnverordnung vom 23. November 198318
+– Ausführungsbestimmungen vom 22. Mai 200619 zur Eisenbahnverordnung, 6. Revision
+– Elektrizitätsgesetz vom 24. Juni 190220
+– Verordnung vom 5. Dezember 199421 über elektrische Anlagen
 von Bahnen
-– Ausführungsbestimmungen zu den in dieser Ziffer genannten
-Erlassen,
-3. die folgenden Geräte, sofern sie die Anforderungen nach Anhang 4 der
-Luftreinhalte-Verordnung vom 16. Dezember 198521 (LRV) nicht erfüllen:
+– Ausführungsbestimmungen zu den in dieser Ziffer genannten Erlassen,
+die folgenden Geräte, sofern sie die Anforderungen nach Anhang 4 der
+Luftreinhalte-Verordnung vom 16. Dezember 198522 (LRV) nicht erfüllen:
 – Gebläsebrenner für Heizöl extraleicht oder Gas bis 350 kW
 – Heizkessel für Gebläsebrenner für Heizöl extraleicht oder Gas bis
 350 kW
 – Heizkessel mit atmosphärischen Brennern für Öl und Gas bis
 350 kW
 – Heizkessel für Holz und Kohle bis 350 kW,
-4. dem Edelmetallkontrollgesetz vom 20. Juni 193322 unterstellte Waren,
+dem Edelmetallkontrollgesetz vom 20. Juni 193323 unterstellte Waren,
 welche die Vorschriften betreffend Feingehalte und betreffend die Bezeichnung, Kennzeichnung und materielle Zusammensetzung nach den
 Artikeln 1–3 und 5–21 des Edelmetallkontrollgesetzes nicht erfüllen,
-5. die folgenden Geräte, welche die Grenzwerte gemäss den Artikeln 7, 10
-und 11 sowie der Anhänge 2.1, 2.2, 2.5, 2.6, 2.7 und 2.9 der Energieverordnung vom 7. Dezember 199823 nicht einhalten:
+die folgenden Geräte, welche die Grenzwerte gemäss den Artikeln 7, 10
+und 11 sowie der Anhänge 2.1, 2.2, 2.5, 2.6, 2.7 und 2.9 der Energieverordnung vom 7. Dezember 199824 nicht einhalten:
 – Wassererwärmer, Warmwasser- und Wärmespeicher
 – netzbetriebene elektrische Haushaltskühl-, Tiefkühl- und Gefriergeräte sowie deren Kombination
 – netzbetriebene elektrische Haushaltswäschetrockner (Tumbler)
 – netzbetriebene kombinierte Haushalts-Wasch-Trocken-Automaten
 – netzbetriebene Elektrobacköfen
 – netzbetriebene komplexe Set-Top-Boxen,
-6.24 der Verordnung vom 4. Juni 201025 über die Deklaration von Holz und
-Holzprodukten unterstellte Hölzer und Holzprodukte, welche die Vor16
+
+3.
+
+4.
+
+5.
+
 17
 18
 19
@@ -220,7 +223,6 @@ Holzprodukten unterstellte Hölzer und Holzprodukte, welche die Vor16
 22
 23
 24
-25
 
 4
 
@@ -232,16 +234,14 @@ SR 734.42
 SR 814.318.142.1
 SR 941.31
 SR 730.01
-Eingefügt durch Art. 10 der V vom 4. Juni 2010 über die Deklaration von Holz und
-Holzprodukten, in Kraft seit 1. Okt. 2010 (AS 2010 2873).
-SR 944.021
 
 Inverkehrbringen von Produkten nach ausländischen Vorschriften
 
 946.513.8
 
-schriften zur Deklaration nach den Artikeln 2–4 der genannten Verordnung nicht erfüllen,
-7.26 Baumaschinen nach Artikel 19a der LRV, sofern sie die Anforderungen
+6.25 der Verordnung vom 4. Juni 201026 über die Deklaration von Holz und
+Holzprodukten unterstellte Hölzer und Holzprodukte, welche die Vorschriften zur Deklaration nach den Artikeln 2–4 der genannten Verordnung nicht erfüllen,
+7.27 Baumaschinen nach Artikel 19a der LRV, sofern sie die Anforderungen
 nach Anhang 4 Ziffer 3 LRV nicht erfüllen.
 Art. 3
 
@@ -286,7 +286,9 @@ Markt produzieren.
 
 2 Das Gesuch muss enthalten:
 
+25
 26
+27
 
 a.
 
@@ -298,15 +300,9 @@ b.
 ein Verpackungsmuster mit Etikette in Originalform oder eine Abbildung
 davon in gedruckter oder elektronischer Form;
 
-c.
-
-Angaben über die Zusammensetzung sowie die wesentlichen Spezifikationen des Lebensmittels;
-
-d.
-
-Angaben darüber, welche Bestimmungen des schweizerischen Rechts nicht
-eingehalten sind;
-
+Eingefügt durch Art. 10 der V vom 4. Juni 2010 über die Deklaration von Holz und
+Holzprodukten, in Kraft seit 1. Okt. 2010 (AS 2010 2873).
+SR 944.021
 Eingefügt durch Ziff. I 4 der V vom 29. Juni 2011 über Anpassungen von Verordnungen
 im Umweltbereich, in Kraft seit 1. Aug. 2011 (AS 2011 3379).
 
@@ -315,6 +311,15 @@ im Umweltbereich, in Kraft seit 1. Aug. 2011 (AS 2011 3379).
 946.513.8
 
 Aussenhandel
+
+c.
+
+Angaben über die Zusammensetzung sowie die wesentlichen Spezifikationen des Lebensmittels;
+
+d.
+
+Angaben darüber, welche Bestimmungen des schweizerischen Rechts nicht
+eingehalten sind;
 
 e.
 
@@ -363,26 +368,21 @@ nur verlangen, wenn das Lebensmittel sonst die Sicherheit oder die Gesundheit vo
 Personen gefährden würde.
 3 Vorbehalten bleiben:
 
-27
-
 6
-
-a.
-
-die herkunftsrechtlichen Bestimmungen über die Auslobung der schweizerischen Herkunft nach dem Markenschutzgesetz vom 28. August 199227;
-
-b.
-
-die Bestimmungen zum Schutz von Ursprungsbezeichnungen und geografischen Angaben für landwirtschaftliche Erzeugnisse und verarbeitete land-
-
-SR 232.11
 
 Inverkehrbringen von Produkten nach ausländischen Vorschriften
 
 946.513.8
 
-wirtschaftliche Erzeugnisse nach der GUB/GGA-Verordnung vom 28. Mai
-199728.
+a.
+
+die herkunftsrechtlichen Bestimmungen über die Auslobung der schweizerischen Herkunft nach dem Markenschutzgesetz vom 28. August 199228;
+
+b.
+
+die Bestimmungen zum Schutz von Ursprungsbezeichnungen und geografischen Angaben für landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse nach der GUB/GGA-Verordnung vom 28. Mai
+199729.
+
 Art. 7
 
 Allgemeinverfügungen
@@ -400,7 +400,7 @@ den Eintritt von deren Rechtskraft.
 mitgeteilt.
 5 Im Übrigen richtet sich das Bewilligungsverfahren nach dem Bundesgesetz vom
 
-20. Dezember 196829 über das Verwaltungsverfahren.
+20. Dezember 196830 über das Verwaltungsverfahren.
 Art. 8
 
 Inhalt von Allgemeinverfügungen
@@ -433,16 +433,12 @@ Art. 9
 Wirkung der Allgemeinverfügung
 
 Die Allgemeinverfügung gilt für gleichartige Lebensmittel:
-a.
 
 28
 29
+30
 
-aus einem EU- oder EWR-Mitgliedstaat, welche die folgenden Voraussetzungen erfüllen:
-1. sie entsprechen der das Lebensmittel identifizierenden Beschreibung
-der Allgemeinverfügung,
-2. sie entsprechen den der Allgemeinverfügung zugrunde liegenden technischen Vorschriften, und
-
+SR 232.11
 SR 910.12
 SR 172.021
 
@@ -452,14 +448,16 @@ SR 172.021
 
 Aussenhandel
 
-3.
+a.
 
-sie sind in dem EU- oder EWR-Mitgliedstaat, auf dessen Vorschriften
+aus einem EU- oder EWR-Mitgliedstaat, welche die folgenden Voraussetzungen erfüllen:
+1. sie entsprechen der das Lebensmittel identifizierenden Beschreibung
+der Allgemeinverfügung,
+2. sie entsprechen den der Allgemeinverfügung zugrunde liegenden technischen Vorschriften, und
+3. sie sind in dem EU- oder EWR-Mitgliedstaat, auf dessen Vorschriften
 Bezug genommen wird, rechtmässig in Verkehr;
 
 b.
-
-Art. 10
 
 aus der Schweiz, welche die folgenden Voraussetzungen erfüllen:
 1. sie entsprechen der das Lebensmittel identifizierenden Beschreibung
@@ -467,6 +465,9 @@ der Allgemeinverfügung,
 2. sie entsprechen den der Allgemeinverfügung zugrunde liegenden technischen Vorschriften, und
 3. bei ihrer Herstellung werden die schweizerischen Vorschriften über den
 Arbeitnehmer- und den Tierschutz eingehalten.
+
+Art. 10
+
 Änderung der technischen Vorschriften
 
 1 Ändern die technischen Vorschriften für ein Lebensmittel, so hat dieses den neuen
@@ -477,7 +478,47 @@ Vorschriften zu entsprechen.
 technischen Vorschriften in einer Weise geändert, dass öffentliche Interessen nach
 Artikel 4 Absatz 4 Buchstaben a–e THG gefährdet sind, so widerruft das BAG die
 Allgemeinverfügung.
+Art. 10a31
+
+Ausschluss von Bewilligungen für bestimmte landwirtschaftliche
+Erzeugnisse
+
+Herstellern in der Schweiz wird für die folgenden landwirtschaftlichen Erzeugnisse
+keine Bewilligung nach Artikel 16c THG erteilt:
+
+31
+32
+33
+34
+
+8
+
+a.
+
+landwirtschaftliche Erzeugnisse und daraus hergestellte Lebensmittel, die
+nach der Berg- und Alp-Verordnung vom 25. Mai 201132 gekennzeichnet
+werden;
+
+b.
+
+Wein, der unter die Verordnung des EDI vom 23. November 200533 über
+alkoholische Getränke fällt;
+
+c.
+
+Erzeugnisse und Lebensmittel, die nach der Bio-Verordnung vom 22. September 199734 gekennzeichnet werden.
+
+Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5821).
+SR 910.19
+SR 817.022.110
+SR 910.18
+
+Inverkehrbringen von Produkten nach ausländischen Vorschriften
+
 Art. 11
+
+946.513.8
 
 Gebühren
 
@@ -510,12 +551,6 @@ Form und Verfahren der Marktüberwachung
 1 Massnahmen gegen Produkte, die gestützt auf Artikel 16a Absatz 1 THG in der
 
 Schweiz in Verkehr gebracht werden, werden in Form einer Allgemeinverfügung
-8
-
-Inverkehrbringen von Produkten nach ausländischen Vorschriften
-
-946.513.8
-
 nach den Artikeln 19 Absatz 7 und 20 Absatz 5 THG getroffen. Betrifft eine Massnahme lediglich einzelne Exemplare oder eine Serie eines Produkts, so kann die
 Massnahme in Form einer Einzelverfügung getroffen werden.
 2 Erfolgt das Inverkehrbringen eines Produktes gestützt auf einen Staatsvertrag, so
@@ -533,6 +568,13 @@ Massnahmen kantonaler Vollzugsorgane
 1 Das kantonale Vollzugsorgan, das bei der zuständigen Behörde des Bundes den
 
 Erlass einer Allgemeinverfügung beantragen will, hört den Inverkehrbringer vorgängig an.
+
+9
+
+946.513.8
+
+Aussenhandel
+
 2 Die Behörde des Bundes entscheidet innerhalb von zwei Monaten über die vom
 
 kantonalen Vollzugsorgan beantragten Massnahmen.
@@ -571,12 +613,6 @@ diese im Bundesblatt.
 Vollzugsorgan, das SECO und die Wettbewerbskommission über die Eröffnung
 einer Allgemeinverfügung und den Eintritt von deren Rechtskraft.
 
-9
-
-946.513.8
-
-Aussenhandel
-
 5. Abschnitt: Schlussbestimmungen
 Art. 16
 
@@ -604,7 +640,13 @@ Produkten, die einem Einfuhrverbot unterliegen.
 2 Das SECO führt die Liste gemäss Artikel 31 Absatz 2 Buchstabe a THG nach.
 3 Das BAG führt die Liste gemäss Artikel 31 Absatz 2 Buchstabe b THG nach.
 
+10
+
+Inverkehrbringen von Produkten nach ausländischen Vorschriften
+
 Art. 17
+
+946.513.8
 
 Nachführung von Artikel 2
 
@@ -622,13 +664,14 @@ Art. 19
 1 Gesundheitsbezogene Angaben für nach Artikel 16a Absatz 1 THG in Verkehr
 
 gebrachte Lebensmittel richten sich bis zum 31. Dezember 2010 nach den Anforderungen der Lebensmittelgesetzgebung.
-1bis Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2011 verlängert.30
+1bis Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2011 verlängert.35
+1ter Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2012 verlängert.36
 2 Energieeffizienzvorschriften
 
 für netzbetriebene, elektrische Normmotoren im
 Leistungsbereich von 0,75 bis 375 kW richten sich bis zum 30. Juni 2011 nach den
 Artikeln 7, 10 und 11 sowie Anhang 2.10 der Energieverordnung vom 7. Dezember
-199831.
+199837.
 
 Art. 20
 
@@ -637,33 +680,31 @@ Inkrafttreten
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Juli 2010 in Kraft.
 2 Artikel 2 Buchstabe b Ziffer 11 tritt am 1. Januar 2012 in Kraft.
 
-30
-31
-
-10
+35
+36
+37
 
 Eingefügt durch Ziff. III der V vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
 (AS 2010 4611).
+Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5821).
 SR 730.01
-
-Inverkehrbringen von Produkten nach ausländischen Vorschriften
-
-946.513.8
-Anhang
-(Art. 18)
-
-Änderung bisherigen Rechts
-Die nachstehenden Verordnungen werden wie folgt geändert:
-…32
-
-32
-
-Die Änd. können unter AS 2010 2631 konsultiert werden.
 
 11
 
 946.513.8
 
+Aussenhandel
+
+Anhang
+(Art. 18)
+
+Änderung bisherigen Rechts
+Die nachstehenden Verordnungen werden wie folgt geändert:
+…38
+
+38
+
 12
 
-Aussenhandel
+Die Änd. können unter AS 2010 2631 konsultiert werden.

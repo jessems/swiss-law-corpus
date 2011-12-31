@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Ordonnance du 19 mai 2010 réglant la mise sur le marché de produits fabriqués selon des prescriptions techniques étrangères et la surveillance du marché de ceux-ci (Ordonnance sur la mise sur le marché de produits fabriqués selon des prescriptions étrangères, OPPEtr)"
 short: "OPPEtr"
 lang: "fr"
-version: "2011-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20110801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20110801-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ selon des prescriptions techniques étrangères
 et la surveillance du marché de ceux-ci
 (Ordonnance sur la mise sur le marché de produits fabriqués selon
 des prescriptions étrangères, OPPEtr)
-du 19 mai 2010 (Etat le 1er août 2011)
+du 19 mai 2010 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 16a, al. 2, let. e, et 31, al. 1, de la loi fédérale du 6 octobre 1995
@@ -79,10 +79,12 @@ les peintures et les vernis contenant du plomb ainsi que les produits traités a
 la réduction des risques liés aux produits chimiques, ORRChim2),
 les peintures et les vernis, les mastics, les textiles, les matières plastiques et les caoutchoucs contenant des paraffines chlorées à chaînes
 courtes interdites conformément à l’annexe 1.2 ORRChim,
-les substances et les préparations dangereuses dont ni l’étiquette ni la
-fiche de données de sécurité ne mentionnent le fabricant comme responsable de la mise sur le marché, comme le prévoient l’art. 39, al. 1,
-let. b, et l’annexe 2, ch. 1, al. 1, let. c, en relation avec l’art. 2, al. 1,
-let. c, de l’ordonnance du 18 mai 2005 sur les produits chimiques3,
+les substances et les préparations dangereuses dont l’étiquette ne fait
+pas mention du fabricant conformément à l’art. 39, al. 1, let. b, de
+l’ordonnance du 18 mai 2005 sur les produits chimiques (OChim)4, et
+les substances et les préparations visées à l’art. 52 OChim dont la fiche
+de données de sécurité ne contient pas toutes les indications définies à
+l’art. 53, al. 1quater, OChim,
 les substances stables dans l’air ainsi que les préparations et les produits
 contenant de telles substances qui ne satisfont pas aux exigences énoncées aux annexes 1.5, 2.3, 2.9, 2.10, 2.11 et 2.12 ORRChim,
 le bois et les matériaux en bois qui ne satisfont pas aux exigences énoncées aux annexes 2.4, ch. 1, et 2.17 ORRChim,
@@ -92,7 +94,7 @@ aux annexes 2.1, ch. 2, al. 1, let. a à d, et 2.2, ch. 2, al. 1, let. a et b,
 ORRChim;
 
 2.
-3.
+3.3
 
 4.
 5.
@@ -113,58 +115,57 @@ b.
 les denrées alimentaires suivantes:
 1. les boissons alcoolisées sucrées dont l’étiquette ne fait pas mention de
 la teneur en alcool conformément à l’art. 3, al. 2, de l’ordonnance du
-DFI du 23 novembre 2005 sur les boissons alcooliques4,
+DFI du 23 novembre 2005 sur les boissons alcooliques5,
 2. les boissons distillées destinées à la consommation dont l’étiquette ne
 mentionne pas, comme le prévoit l’art. 46 de l’ordonnance du 12 mai
-1999 sur l’alcool5, le nom du producteur suisse ou de l’importateur,
+1999 sur l’alcool6, le nom du producteur suisse ou de l’importateur,
 3. les produits du tabac et les produits contenant des succédanés de tabac
 dont l’emballage de vente au détail n’indique pas, comme le prévoit
 l’art. 16, al. 1, let. a et b, de la loi fédérale du 21 mars 1969 sur
-l’imposition du tabac6, en relation avec l’art. 31 de l’ordonnance du
-14 octobre 2009 sur l’imposition du tabac7, le prix de vente au détail en
+l’imposition du tabac7, en relation avec l’art. 31 de l’ordonnance du
+14 octobre 2009 sur l’imposition du tabac8, le prix de vente au détail en
 francs suisses, ni la raison sociale ou le numéro de revers du fabricant
 en Suisse ou de l’importateur,
 4. les produits du tabac et les produits contenant des succédanés de tabac
 destinés à être fumés dont l’emballage ne comporte pas les illustrations
 complétant les mises en garde, comme le prévoit l’art. 12, al. 5, de
-l’ordonnance du 27 octobre 2004 sur le tabac8, en relation avec
 
 RS 814.81
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5821).
 RS 813.11
 RS 817.022.110
 RS 680.11
 RS 641.31
 RS 641.311
-RS 817.06
 
 Ordonnance sur la mise sur le marché de produits fabriqués selon
 des prescriptions étrangères
 
 946.513.8
 
+l’ordonnance du 27 octobre 2004 sur le tabac9, en relation avec
 l’ordonnance du DFI du 10 décembre 2007 concernant les mises en
-garde combinées sur les produits du tabac9,
-5. les denrées alimentaires et les matières premières qui ne sont pas assorties de l’indication du pays de production conformément aux art. 15 et
-16 de l’ordonnance du DFI du 23 novembre 2005 sur l’étiquetage et la
-publicité des denrées alimentaires (OEDAl)10,
+garde combinées sur les produits du tabac10,
+5. ...11
 6. les œufs de consommation en coquille, les œufs au plat, les œufs cuits
 ainsi que les œufs cuits écalés (contenus dans des préparations gastronomiques) provenant d’élevages en batteries non admis en Suisse, qui
 ne sont pas assortis d’une déclaration conforme aux art. 2, 4 et 5 de
 l’ordonnance agricole du 26 novembre 2003 sur la déclaration
-(OAgrD)11,
+(OAgrD)12,
 7. les denrées alimentaires qui ne sont pas assorties d’une déclaration relative aux mélanges involontaires avec des substances allergènes conformément à l’art. 8, al. 3, OEDAl,
 8. les denrées alimentaires portant l’indication «produit sans recours au
 génie génétique» qui ne satisfont pas aux exigences formulées à l’art. 7,
 al. 8 et 9, de l’ordonnance du DFI du 23 novembre 2005 sur les denrées
-alimentaires génétiquement modifiées12,
+alimentaires génétiquement modifiées13,
 9. les denrées alimentaires fabriquées selon des procédés soumis à autorisation en vertu de l’art. 20, al. 1, de l’ordonnance du 23 novembre 2005
-sur les denrées alimentaires et les objets usuels13, ainsi que les denrées
+sur les denrées alimentaires et les objets usuels14, ainsi que les denrées
 alimentaires, les additifs et les auxiliaires technologiques qui sont des
 OGM, qui contiennent de tels organismes ou qui en sont issus, et qui
 sont soumis à autorisation en vertu de l’art. 22 de ladite ordonnance,
 10. les aliments d’appoint et les compléments alimentaires respectivement
 au sens des art. 20 et 22 de l’ordonnance du DFI du 23 novembre 2005
-sur les aliments spéciaux14 qui ne sont pas conformes aux prescriptions
+sur les aliments spéciaux15 qui ne sont pas conformes aux prescriptions
 de ladite ordonnance,
 11. la viande, les préparations de viande et les produits à base de viande
 provenant de lapins domestiques élevés selon un mode d’élevage non
@@ -179,12 +180,15 @@ c.
 13
 14
 15
+16
 
 les autres produits suivants:
 1. les textiles qui ne satisfont pas aux exigences en matière d’inflammabilité et de combustibilité des produits textiles formulées aux art. 16
-à 20 de l’ordonnance du DFI du 23 novembre 2005 sur les objets destinés à entrer en contact avec le corps humain15,
+à 20 de l’ordonnance du DFI du 23 novembre 2005 sur les objets destinés à entrer en contact avec le corps humain16,
+
+RS 817.06
 RS 817.064
-RS 817.022.21
+Abrogé par le ch. I de l’O du 16 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 5821).
 RS 916.51
 RS 817.022.51
 RS 817.02
@@ -202,17 +206,17 @@ Commerce extérieur
 les infrastructures ferroviaires et les véhicules de chemins de fer non
 conformes aux prescriptions techniques suisses pertinentes en matière
 de sécurité telles qu’elles sont prévues par:
-– la loi fédérale du 20 décembre 1957 sur les chemins de fer16
-– l’ordonnance du 23 novembre 1983 sur les chemins de fer17
+– la loi fédérale du 20 décembre 1957 sur les chemins de fer17
+– l’ordonnance du 23 novembre 1983 sur les chemins de fer18
 – les dispositions d’exécution du 22 mai 2006 de l’ordonnance sur
-les chemins de fer, 6e révision18
-– la loi du 24 juin 1902 sur les installations électriques19
+les chemins de fer, 6e révision19
+– la loi du 24 juin 1902 sur les installations électriques20
 – l’ordonnance du 5 décembre 1994 sur les installations électriques
-des chemins de fer20
+des chemins de fer21
 – les dispositions d’exécution des actes législatifs mentionnés au
 présent chiffre,
 les appareils suivants, dans la mesure où ils ne satisfont pas aux exigences prévues à l’annexe 4 de l’ordonnance du 16 décembre 1985 sur la
-protection de l’air (OPair)21:
+protection de l’air (OPair)22:
 – les brûleurs à air pulsé pour huile «extralégère» ou gaz jusqu’à
 350 kW
 – les chaudières équipées de brûleurs à air pulsé pour huile «extralégère» ou gaz jusqu’à 350 kW
@@ -220,11 +224,11 @@ protection de l’air (OPair)21:
 gaz jusqu’à 350 kW
 – les chaudières à bois ou à charbon jusqu’à 350 kW,
 les ouvrages soumis à la loi du 20 juin 1933 sur le contrôle des métaux
-précieux22 qui ne sont pas conformes aux prescriptions concernant les
+précieux23 qui ne sont pas conformes aux prescriptions concernant les
 titres et à celles concernant la désignation, le marquage et la composition matérielle énumérées aux art. 1 à 3 et 5 à 21 de ladite loi,
 les appareils suivants qui ne respectent pas les valeurs limites prévues
 aux art. 7, 10 et 11 et aux appendices 2.1, 2.2, 2.5, 2.6, 2.7 et 2.9 de
-l’ordonnance du 7 décembre 1998 sur l’énergie23:
+l’ordonnance du 7 décembre 1998 sur l’énergie24:
 – les chauffe-eau, les réservoirs d’eau chaude et les accumulateurs
 de chaleur
 – les réfrigérateurs et les congélateurs à usage ménager alimentés par
@@ -241,7 +245,6 @@ alimentées par le secteur
 
 5.
 
-16
 17
 18
 19
@@ -249,6 +252,7 @@ alimentées par le secteur
 21
 22
 23
+24
 
 4
 
@@ -266,10 +270,10 @@ des prescriptions étrangères
 
 946.513.8
 
-6.24 les bois et les produits en bois soumis à l’ordonnance du 4 juin 2010 sur
-la déclaration concernant le bois et les produits en bois25 qui ne satisfont pas aux prescriptions relatives à la déclaration énoncées aux art. 2
+6.25 les bois et les produits en bois soumis à l’ordonnance du 4 juin 2010 sur
+la déclaration concernant le bois et les produits en bois26 qui ne satisfont pas aux prescriptions relatives à la déclaration énoncées aux art. 2
 à 4 de ladite ordonnance.
-7.26 les machines de chantier visées à l’art. 19a de l’OPair27, si elles ne satisfont pas aux exigences énoncées à l’annexe 4, ch. 3, OPair.
+7.27 les machines de chantier visées à l’art. 19a de l’OPair28, si elles ne satisfont pas aux exigences énoncées à l’annexe 4, ch. 3, OPair.
 Art. 3
 
 Vérification des exceptions énumérées à l’art. 2
@@ -317,10 +321,10 @@ pour le marché domestique.
 
 a.
 
-24
 25
 26
 27
+28
 
 le nom et l’adresse du requérant et une adresse de notification en Suisse;
 
@@ -409,12 +413,12 @@ des prescriptions étrangères
 a.
 
 les dispositions concernant la mise en avant de la provenance suisse selon la
-loi du 28 août 1992 sur la protection des marques28;
+loi du 28 août 1992 sur la protection des marques29;
 
 b.
 
 les dispositions concernant la protection des appellations d’origine et des indications géographiques des produits agricoles et des produits agricoles
-transformés de l’ordonnance du 28 mai 1997 sur les AOP et les IGP29.
+transformés de l’ordonnance du 28 mai 1997 sur les AOP et les IGP30.
 
 Art. 7
 
@@ -432,7 +436,7 @@ force.
 SECO en est informé.
 5 Au surplus, la procédure d’autorisation est régie par la loi fédérale du 20 décembre
 
-1968 sur la procédure administrative30.
+1968 sur la procédure administrative31.
 Art. 8
 
 Contenu des décisions de portée générale
@@ -463,9 +467,9 @@ denrée alimentaire est fabriquée en Suisse.
 peut différer de la dénomination spécifique que le droit suisse utilise pour désigner
 la denrée alimentaire correspondante.
 
-28
 29
 30
+31
 
 RS 232.11
 RS 910.12
@@ -513,7 +517,47 @@ celle-ci doit satisfaire aux nouvelles prescriptions.
 des denrées alimentaires sont modifiées de telle sorte que des intérêts publics visés à
 l’art. 4, al. 4, let. a à e, LETC sont menacés, l’OFSP révoque la décision de portée
 générale.
+Art. 10a32
+
+Autorisations exclues pour certains produits agricoles
+
+1 Aucune autorisation prévue à l’art. 16c LETC n’est délivrée aux producteurs en
+
+Suisse pour les produits agricoles suivants:
+
+32
+33
+34
+35
+
+8
+
+a.
+
+les produits agricoles et les denrées alimentaires qui en sont issues désignés
+conformément à l’ordonnance du 25 mai 2011 sur les dénominations «montagne» et «alpage»33;
+
+b.
+
+le vin soumis à l’ordonnance du DFI du 23 novembre 2005 sur les boissons
+alcooliques34;
+
+c.
+
+les produits et les denrées alimentaires désignés conformément à l’ordonnance du 22 septembre 1997 sur l’agriculture biologique35.
+
+Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5821).
+RS 910.19
+RS 817.022.110
+RS 910.18
+
+Ordonnance sur la mise sur le marché de produits fabriqués selon
+des prescriptions étrangères
+
 Art. 11
+
+946.513.8
 
 Emolument
 
@@ -538,13 +582,6 @@ ponsable de la mise sur le marché selon laquelle le produit est conforme aux pr
 législatifs correspondants et leurs références officielles doivent être indiqués. Si une
 déclaration de conformité ou une attestation de conformité est nécessaire en vertu de
 ces prescriptions, elle doit être présentée.
-8
-
-Ordonnance sur la mise sur le marché de produits fabriqués selon
-des prescriptions étrangères
-
-946.513.8
-
 3 L’organe d’exécution peut exiger que les prescriptions techniques déterminantes
 
 soient traduites dans une des langues officielles de la Confédération ou en anglais.
@@ -576,8 +613,14 @@ générale.
 2 L’autorité fédérale se prononce dans les deux mois sur les mesures demandées par
 
 l’organe d’exécution cantonal.
-3 Si des soupçons sérieux donnent à penser qu’un danger grave et immédiat menace
 
+9
+
+946.513.8
+
+Commerce extérieur
+
+3 Si des soupçons sérieux donnent à penser qu’un danger grave et immédiat menace
 un intérêt public au sens de l’art. 4, al. 4, let. a à e, LETC, les organes d’exécution
 cantonaux prennent des mesures provisionnelles. Ils en informent sans délai l’autorité fédérale compétente.
 4 Les mesures provisionnelles prises par un organe d’exécution cantonal sont appli-
@@ -604,12 +647,6 @@ Publication des mesures
 
 la forme d’une décision de portée générale conformément à l’art. 19, al. 7, LETC, la
 décision est publiée dans la Feuille fédérale.
-9
-
-946.513.8
-
-Commerce extérieur
-
 2 L’entrée en force de la décision de portée générale est publiée dans la Feuille
 
 fédérale.
@@ -654,7 +691,14 @@ Adaptation de l’art. 2
 
 Le DFE adapte l’art. 2 de la présente ordonnance aux modifications des ordonnances
 auxquelles il est fait référence.
+10
+
+Ordonnance sur la mise sur le marché de produits fabriqués selon
+des prescriptions étrangères
+
 Art. 18
+
+946.513.8
 
 Modification du droit en vigueur
 
@@ -666,32 +710,28 @@ Dispositions transitoires
 1 Les allégations de santé relatives aux denrées alimentaires mises sur le marché
 
 conformément à l’art. 16a, al. 1, LETC sont régies par les prescriptions de la législation sur les denrées alimentaires jusqu’au 31 décembre 2010.
-1bis La durée d’application de l’al. 1 est prolongée jusqu’au 31 décembre 2011.31
+1bis La durée d’application de l’al. 1 est prolongée jusqu’au 31 décembre 2011.36
+1ter La durée d’application de l’al. 1 est prolongée jusqu’au 31 décembre 2012.37
 2 Jusqu’au 30 juin 2011, les exigences relatives à l’efficacité énergétique des mo-
 
 teurs électriques standard alimentés par le secteur d’une puissance nominale oscillant entre 0,75 kW et 375 kW sont celles fixées aux art. 7, 10 et 11 ainsi qu’à
-l’appendice 2.10 de l’ordonnance du 7 décembre 1998 sur l’énergie32.
-
-31
-32
-
-10
-
-Introduit par le ch. III de l’O du 13 oct. 2010, en vigueur depuis le 1er nov. 2010
-(RO 2010 4611).
-RS 730.01
-
-Ordonnance sur la mise sur le marché de produits fabriqués selon
-des prescriptions étrangères
-
+l’appendice 2.10 de l’ordonnance du 7 décembre 1998 sur l’énergie38.
 Art. 20
-
-946.513.8
 
 Entrée en vigueur
 
 1 La présente ordonnance entre en vigueur le 1er juillet 2010, sous réserve de l’al. 2.
 2 L’art. 2, let. b, ch. 11, entre en vigueur le 1er janvier 2012.
+
+36
+37
+38
+
+Introduit par le ch. III de l’O du 13 oct. 2010, en vigueur depuis le 1er nov. 2010
+(RO 2010 4611).
+Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5821).
+RS 730.01
 
 11
 
@@ -704,9 +744,9 @@ Annexe
 
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…33
+...39
 
-33
+39
 
 12
 
