@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/615"
 title: "Bundesgesetz vom 12. Juni 2009 über die Mehrwertsteuer (Mehrwertsteuergesetz, MWSTG)"
 short: "MWSTG"
 lang: "de"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20110601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-615-20110601-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-615-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 641.20
 
 (Mehrwertsteuergesetz, MWSTG)
-vom 12. Juni 2009 (Stand am 1. Juni 2011)
+vom 12. Juni 2009 (Stand am 1. Januar 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 130 der Bundesverfassung1,
@@ -1457,7 +1457,7 @@ aus steuerbaren Leistungen erzielt und im gleichen Zeitraum nicht mehr als
 18
 19
 
-Noch nicht in Kraft.
+Noch nicht in Kraft (s. Art. 116 Abs. 2 hiervor und AS 2011 4737).
 Fassung gemäss Ziff. I der V vom 21. April 2010 über die Anhebung der Mehrwertsteuersätze zur befristeten Zusatzfinanzierung der Invalidenversicherung, in Kraft von
 1. Jan. 2011 bis 31. Dez. 2017 (AS 2010 2055).
 
@@ -2644,21 +2644,21 @@ Unterlagen durch die ESTV.
 Kontrolle ist schriftlich anzukündigen. In begründeten Fällen kann ausnahmsweise von der Ankündigung einer Kontrolle abgesehen werden.
 
 4 Die steuerpflichtige Person kann mittels begründeten Gesuchs die Durchführung
-einer Kontrolle verlangen. Die Kontrolle ist innerhalb von zwei Jahren durchzuführen.40
+einer Kontrolle verlangen. Die Kontrolle ist innerhalb von zwei Jahren durchzuführen.
 5 Die Kontrolle ist innert 360 Tagen seit Ankündigung mit einer Einschätzungsmit-
 
 teilung abzuschliessen; diese hält den Umfang der Steuerforderung in der kontrollierten Periode fest.
 6 Die anlässlich einer Kontrolle nach den Absätzen 1–4 bei einer Bank oder Sparkasse
 
-im Sinne des Bankengesetzes vom 8. November 193441, bei der Schweizerischen
+im Sinne des Bankengesetzes vom 8. November 193440, bei der Schweizerischen
 Nationalbank oder bei einer Pfandbriefzentrale oder bei einer Börse, einem Effektenhändler oder einer anerkannten Revisionsstelle im Sinne des Börsengesetzes vom
-24. März 199542 gemachten Feststellungen betreffend Dritte dürfen ausschliesslich für
+24. März 199541 gemachten Feststellungen betreffend Dritte dürfen ausschliesslich für
+die Durchführung der Mehrwertsteuer verwendet werden. Das Bankgeheimnis und das
+Berufsgeheimnis des Börsengesetzes vom 24. März 1995 sind zu wahren.
 
 40
 41
-42
 
-Noch nicht in Kraft.
 SR 952.0
 SR 954.1
 
@@ -2668,8 +2668,6 @@ SR 954.1
 
 Steuern
 
-die Durchführung der Mehrwertsteuer verwendet werden. Das Bankgeheimnis und das
-Berufsgeheimnis des Börsengesetzes vom 24. März 1995 sind zu wahren.
 Art. 79
 
 Ermessenseinschätzung
@@ -2695,7 +2693,7 @@ Art. 81
 
 Grundsätze
 
-1 Die Vorschriften des VwVG43 sind anwendbar. Artikel 2 Absatz 1 VwVG findet
+1 Die Vorschriften des VwVG42 sind anwendbar. Artikel 2 Absatz 1 VwVG findet
 
 auf das Mehrwertsteuerverfahren keine Anwendung.
 2 Die Behörden stellen den rechtserheblichen Sachverhalt von Amtes wegen fest.
@@ -2710,7 +2708,7 @@ Verfügungen der ESTV
 
 alle für die Steuererhebung erforderlichen Verfügungen, insbesondere wenn:
 
-43
+42
 
 42
 
@@ -2734,17 +2732,19 @@ die steuerpflichtige Person oder Mithaftende die Steuer nicht entrichten;
 e.
 
 sonstige Pflichten nicht anerkannt oder nicht erfüllt werden, die sich aus diesem Gesetz oder aus gestützt darauf ergangenen Verordnungen ergeben;
+
+f.
+
+für einen bestimmten Fall vorsorglich die amtliche Feststellung der Steuerpflicht, der Steuerforderung, der Grundlagen der Steuerbemessung, des an-
+
 SR 172.021
 
 Mehrwertsteuergesetz
 
-f.
-
 641.20
 
-für einen bestimmten Fall vorsorglich die amtliche Feststellung der Steuerpflicht, der Steuerforderung, der Grundlagen der Steuerbemessung, des anwendbaren Steuersatzes oder der Mithaftung beantragt wird oder als geboten
+wendbaren Steuersatzes oder der Mithaftung beantragt wird oder als geboten
 erscheint.
-
 2 Verfügungen werden der steuerpflichtigen Person schriftlich eröffnet. Sie müssen
 
 eine Rechtsmittelbelehrung sowie eine angemessene Begründung enthalten.
@@ -2790,10 +2790,10 @@ Art. 85
 Revision, Erläuterung und Berichtigung
 
 Auf die Revision, Erläuterung und Berichtigung von Einschätzungsmitteilungen,
-Verfügungen und Einspracheentscheiden der ESTV sind die Artikel 66–69 VwVG44
+Verfügungen und Einspracheentscheiden der ESTV sind die Artikel 66–69 VwVG43
 anwendbar.
 
-44
+43
 
 SR 172.021
 
@@ -2834,7 +2834,7 @@ nach pflichtgemässem Ermessen bestimmt, so kann gegen den Einspracheentscheid
 beim Bundesverwaltungsgericht Beschwerde geführt werden. Die Beschwerde hat
 keine aufschiebende Wirkung, es sei denn, das Gericht ordne diese auf begründetes
 Ersuchen hin an. Das Bundesverwaltungsgericht entscheidet endgültig.
-6 Artikel 85a des Bundesgesetzes vom 11. April 188945 über Schuldbetreibung und
+6 Artikel 85a des Bundesgesetzes vom 11. April 188944 über Schuldbetreibung und
 
 Konkurs (SchKG) ist nicht anwendbar.
 7 Der Einzug eines Steuerbetrags nach Absatz 2 berührt die Festsetzung der endgül-
@@ -2856,7 +2856,7 @@ Verzugszins
 Fehler beruht, der bei richtiger Abwicklung beim Bund zu keinem Steuerausfall
 geführt hätte.
 
-45
+44
 
 44
 
@@ -2914,7 +2914,7 @@ ist die ESTV zuständig.
 4 Rechtskräftige Verfügungen und Einspracheentscheide der ESTV über Steuern,
 
 Zinsen, Kosten und Bussen stehen vollstreckbaren gerichtlichen Urteilen nach
-Artikel 80 SchKG46 gleich.
+Artikel 80 SchKG45 gleich.
 5 Die Steuerforderung besteht unabhängig davon, ob sie in öffentliche Inventare oder
 
 auf Rechnungsrufe eingegeben wird.
@@ -2925,7 +2925,7 @@ Verwertungskosten dar.
 
 die Durchführung eines Betreibungsverfahrens keinen Erfolg bringen würde.
 
-46
+45
 
 SR 281.1
 
@@ -2978,7 +2978,7 @@ nen.
 der Anspruch rechtskräftig geworden ist.
 6 Wird über eine Steuerforderung ein Verlustschein ausgestellt, so richtet sich die
 
-Bezugsverjährung nach den Bestimmungen des SchKG47.
+Bezugsverjährung nach den Bestimmungen des SchKG46.
 Art. 92
 
 Steuererlass
@@ -2987,7 +2987,7 @@ Steuererlass
 
 wenn die steuerpflichtige Person:
 
-47
+46
 
 46
 
@@ -3083,7 +3083,7 @@ zustellenden Betrag und die Stelle, welche die Sicherheiten entgegennimmt, an-
 
 Steuern
 
-zugeben; sie gilt als Arrestbefehl im Sinne von Artikel 274 SchKG48. Die Einsprache gegen die Sicherstellungsverfügung ist ausgeschlossen.
+zugeben; sie gilt als Arrestbefehl im Sinne von Artikel 274 SchKG47. Die Einsprache gegen die Sicherstellungsverfügung ist ausgeschlossen.
 4 Gegen die Verfügung kann beim Bundesverwaltungsgericht Beschwerde geführt
 
 werden.
@@ -3136,7 +3136,7 @@ Eine juristische Person oder eine Betriebsstätte eines ausländischen Unternehm
 darf im schweizerischen Handelsregister erst dann gelöscht werden, wenn die ESTV
 dem für die Führung des Registers zuständigen Amt angezeigt hat, dass die geschuldete Steuer bezahlt oder sichergestellt ist.
 
-48
+47
 
 48
 
@@ -3199,12 +3199,12 @@ Art. 97
 
 Strafzumessung und qualifizierte Steuerhinterziehung
 
-1 Die Busse wird in Anwendung von Artikel 106 Absatz 3 des Strafgesetzbuches49
+1 Die Busse wird in Anwendung von Artikel 106 Absatz 3 des Strafgesetzbuches48
 
 (StGB) bemessen; dabei kann Artikel 34 StGB sinngemäss herangezogen werden.
 Sofern der durch die Tat erzielte Steuervorteil höher ist als die Strafdrohung, kann
 
-49
+48
 
 SR 311.0
 
@@ -3292,7 +3292,7 @@ Art. 100
 
 Widerhandlung im Geschäftsbetrieb
 
-Fällt eine Busse von höchstens 100 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 VStrR50 strafbaren Personen Untersuchungsmassnahmen
+Fällt eine Busse von höchstens 100 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 VStrR49 strafbaren Personen Untersuchungsmassnahmen
 bedingen, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären, so
 kann die Behörde von einer Verfolgung dieser Personen absehen und an ihrer Stelle
 den Geschäftsbetrieb (Art. 7 VStrR) zur Bezahlung der Busse verurteilen.
@@ -3300,7 +3300,7 @@ Art. 101
 
 Konkurrenz
 
-1 Die Artikel 7, 9, 11 und 12 Absatz 4 und 13 VStrR51 sind nicht anwendbar.
+1 Die Artikel 7, 9, 11 und 12 Absatz 4 und 13 VStrR50 sind nicht anwendbar.
 2 Eine Bestrafung nach Artikel 98 Buchstabe a dieses Gesetzes schliesst eine Bestra-
 
 fung nach den Artikeln 96 und 97 nicht aus.
@@ -3338,13 +3338,13 @@ Gesetz begangen oder an einer solchen teilgenommen hat, die Widerhandlung an, so
 wird von einer Strafverfolgung abgesehen.
 3 Die Selbstanzeige einer juristischen Person erfolgt durch ihre Organe oder Vertre-
 
-ter und Vertreterinnen. Die Solidarhaftung gemäss Artikel 12 Absatz 3 VStrR52 der
+ter und Vertreterinnen. Die Solidarhaftung gemäss Artikel 12 Absatz 3 VStrR51 der
 Organe oder der Vertreter und Vertreterinnen wird aufgehoben und von einer Strafverfolgung wird abgesehen.
 4 Eine Korrektur der Abrechnung nach Artikel 72 Absatz 2 gilt als Selbstanzeige.
 
+49
 50
 51
-52
 
 SR 313.0
 SR 313.0
@@ -3362,7 +3362,7 @@ Strafverfolgung
 
 1 Auf die Strafverfolgung ist mit Ausnahme der Artikel 63 Absätze 1 und 2, 69
 
-Absatz 2, 73 Absatz 1 letzter Satz sowie 77 Absatz 4 das VStrR53 anwendbar.
+Absatz 2, 73 Absatz 1 letzter Satz sowie 77 Absatz 4 das VStrR52 anwendbar.
 2 Die
 
 Strafverfolgung obliegt bei der Inlandsteuer und bei der Bezugsteuer der
@@ -3374,7 +3374,7 @@ der ESTV als auch die der EZV gegeben ist, kann die ESTV im Einvernehmen mit
 der EZV die Vereinigung der Strafverfolgung bei einer der beiden Behörden beschliessen.
 4 Die Strafverfolgung kann unterbleiben, wenn Schuld und Tatfolgen gering sind
 
-(Art. 52 StGB54). In diesen Fällen wird eine Nichtanhandnahme- oder Einstellungsverfügung erlassen.
+(Art. 52 StGB53). In diesen Fällen wird eine Nichtanhandnahme- oder Einstellungsverfügung erlassen.
 5 Hat die zuständige Behörde auch andere strafbare Handlungen, für welche das
 
 VStrR anwendbar ist, zu untersuchen oder zu beurteilen, so gilt Absatz 1 für alle
@@ -3404,8 +3404,8 @@ Verfolgungsverjährung
 
 1 Das Recht, eine Strafuntersuchung einzuleiten, verjährt:
 
+52
 53
-54
 
 52
 
@@ -3434,7 +3434,7 @@ Mehrwertsteuergesetz
 
 641.20
 
-bei Straftaten nach Artikel 99 und nach den Artikeln 14–17 VStrR55: sieben
+bei Straftaten nach Artikel 99 und nach den Artikeln 14–17 VStrR54: sieben
 Jahre nach Ablauf der betreffenden Steuerperiode.
 
 e.
@@ -3463,7 +3463,7 @@ Bezug und Verjährung der Bussen und Kosten
 
 1 Die im Steuerstrafverfahren auferlegten Bussen und Kosten werden im Verfahren
 
-nach den Artikeln 86–90 bezogen. Artikel 36 StGB56 ist anwendbar.
+nach den Artikeln 86–90 bezogen. Artikel 36 StGB55 ist anwendbar.
 2 Die Bezugsverjährung richtet sich nach Artikel 91.
 
 7. Titel: Schlussbestimmungen
@@ -3477,7 +3477,7 @@ Bundesrat
 a.
 
 regelt die Entlastung von der Mehrwertsteuer für Begünstigte nach Artikel 2
-des Gaststaatgesetzes vom 22. Juni 200757, die von der Steuerpflicht befreit
+des Gaststaatgesetzes vom 22. Juni 200756, die von der Steuerpflicht befreit
 sind;
 
 b.
@@ -3494,9 +3494,9 @@ Besteuerung der Umsätze und der Einfuhr von Münz- und Feingold erlassen.
 
 3 Der Bundesrat erlässt die Vollzugsvorschriften.
 
+54
 55
 56
-57
 
 SR 313.0
 SR 311.0
@@ -3546,16 +3546,16 @@ Art. 110
 
 Aufhebung bisherigen Rechts
 
-Das Mehrwertsteuergesetz vom 2. September 199958 wird aufgehoben.
+Das Mehrwertsteuergesetz vom 2. September 199957 wird aufgehoben.
 Art. 111
 
 Änderung bisherigen Rechts
 
-…59
+…58
+
+57
 
 58
-
-59
 
 54
 
@@ -3636,10 +3636,10 @@ der Liefer- und Dienstleistungsverträge richten.
 
 4. Kapitel: Referendum und Inkrafttreten
 Art. 116
-1 Dieses Gesetz untersteht dem fakultativen Referendum.60
+1 Dieses Gesetz untersteht dem fakultativen Referendum.59
 2 Es tritt unter Vorbehalt von Absatz 3 am 1. Januar 2010 in Kraft. Der Bundesrat
 
-bestimmt das Inkrafttreten der Artikel 34 Absatz 3 und 78 Absatz 4.
+bestimmt das Inkrafttreten der Artikel 34 Absatz 3 und 78 Absatz 4.60
 3 Wird das Referendum ergriffen und wird das Gesetz in der Volksabstimmung
 
 angenommen, so bestimmt der Bundesrat das Inkrafttreten.
@@ -3651,6 +3651,7 @@ der Arbeitslosenversicherung untereinander sowie Leistungen, die diese Durchfüh
 oder die der beruflichen und sozialen Vorsorge sowie der beruflichen Aus- und
 Weiterbildung dienen.
 
+59
 60
 61
 
@@ -3658,4 +3659,5 @@ Weiterbildung dienen.
 
 Die Referendumsfrist für dieses Gesetz ist am 1. Oktober 2009 unbenützt abgelaufen
 (BBl 2009 4407).
+Art. 78 Abs. 4 tritt am 1. Jan. 2012 in Kraft (AS 2011 4737).
 AS 2011 1167; BBl 2008 7733
