@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 06"
 title: "Loi sur le revenu déterminant le droit aux prestations sociales cantonales"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/178919/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/178921/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31752"
 format: "pdf"
 ---
@@ -125,22 +125,23 @@ c) prestations tarifaires : il s'agit de prestations en nature qui sont accordé
 lesquelles des rabais sont accordés en fonction du revenu.
 Art. 13 Hiérarchie des prestations sociales
 1 Les prestations catégorielles et de comblement doivent être demandées dans l'ordre suivant :
-a) Les prestations catégorielles:
-1° les subsides de l'assurance-maladie;
-2° les allocations de logement et les subventions personnalisées HM (habitations mixtes);
-3° les allocations familiales pour cas spéciaux.
-b) Les prestations de comblement :
-1° le revenu minimum cantonal d'aide sociale;
+a) les prestations catégorielles :
+1° les subsides de l'assurance-maladie,
+2° les allocations de logement et les subventions personnalisées HM (habitations mixtes),
+3° les allocations familiales pour cas spéciaux,
+4° les bourses et prêts d’études; (2)
+b) les prestations de comblement :
+1° le revenu minimum cantonal d'aide sociale,
 2° l'aide sociale.
 2 Les prestations tarifaires comprennent notamment l'accès à un logement subventionné, la surtaxe, l'assistance juridique gratuite, les prestations de la clinique dentaire de la
-jeunesse, de l'école de médecine dentaire, de la fondation des services d'aide et de soins à domicile ou du service des loisirs. Elles sont calculées, respectivement attribuées, sur la
-base du revenu déterminant de l'intéressé, tel que défini par la présente loi, additionné des prestations catégorielles et de comblement obtenues, ainsi que, le cas échéant, des
-prestations fédérales et cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité. Elles peuvent être demandées en fonction de la situation et
-n'entrent pas dans le calcul du revenu déterminant.
+jeunesse, de l'école de médecine dentaire, de l'Institution de maintien, d'aide et de soins à domicile ou du service des loisirs. Elles sont calculées, respectivement attribuées, sur la base
+du revenu déterminant de l'intéressé, tel que défini par la présente loi, additionné des prestations catégorielles et de comblement obtenues, ainsi que, le cas échéant, des prestations
+fédérales et cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité. Elles peuvent être demandées en fonction de la situation et n'entrent pas dans
+le calcul du revenu déterminant.(3)
 
 Chapitre IV Dispositions finales et transitoires
 Art. 14 Evaluation
-1 Les effets de la présente loi sont évalués deux ans après son entrée en vigueur, puis tous les cinq ans par une instance extérieure désignée par le Conseil d’Etat.
+1 Les effets de la présente loi sont évalués deux ans après son entrée en vigueur, puis tous les 5 ans par une instance extérieure désignée par le Conseil d’Etat.
 2 L’évaluation porte notamment sur la possibilité d’étendre le champ d’application de la loi aux prestations provisoirement exclues en vertu de l’article 2 de la présente loi. Elle porte
 aussi sur les conséquences organisationnelles et financières d’une automatisation complète de l’octroi des prestations.
 3 Le Conseil d’Etat présente au Grand Conseil un rapport communiquant les résultats de cette évaluation.
@@ -171,7 +172,15 @@ Entrée en vigueur
 
 01.01.2010
 
+17.12.2009
+18.03.2011
+
+01.06.2012
+01.01.2012
+
 Modifications :
 1. n. : 4/b phr. 2, 4/d phr. 2, 4/r, 4/s;
 n.t. : 3/1, 4/a, 4/b, 4/d, 4/e, 4/f, 4/g, 4/i, 4/j, 4/k, 4/l, 4/m, 4/n, 4/o, 4/p, 4/q, 5/a, 5/c, 5/d, 5/e, 5/f, 6 phr.1, 6/g, 7 phr. 1;
 a. : 7/a
+2. n. : 13/1a 4°
+3. n.t. : 13/2
