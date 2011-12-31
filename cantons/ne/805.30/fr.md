@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "805.30"
 title: "Loi concernant le traitement des déchets"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/59268/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/59270/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11218"
 format: "pdf"
 ---
@@ -19,11 +19,11 @@ concernant le traitement des déchets (LTD)
 
 Etat au
 er
-1 janvier 2011
+1 janvier 2012
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-vu la loi fédérale sur la protection des eaux, du 8 octobre 19711),
-vu la loi fédérale sur la protection de l'environnement, du 7 octobre 19832),
+vu la loi fédérale sur la protection des eaux, du 8 octobre 19711);
+vu la loi fédérale sur la protection de l'environnement, du 7 octobre 19832);
 sur la proposition du Conseil d'Etat, du 3 septembre 1986,
 décrète:
 
@@ -44,7 +44,11 @@ Les dispositions de la loi concernant l'élimination des véhicules automobiles,
 du 18 octobre 19713), sont réservées.
 Interdiction
 
-Art. 2 Il est interdit de déposer ou de déverser des déchets dans des
+Art. 24) 1Il est interdit de déposer ou de déverser des déchets en dehors des
+lieux et des installations de collecte prévus à cet effet.
+2
+
+Il est également interdit de déposer ou de déverser des déchets dans des
 canalisations, des stations d'épuration, des installations de traitement des
 déchets ou des décharges:
 a) s'ils peuvent nuire à l'existence, au fonctionnement ou à la capacité de
@@ -62,10 +66,6 @@ La valorisation et l'élimination des déchets doivent être conformes aux
 prescriptions de la Confédération et du canton, lesquelles définissent les
 conditions de transport, les méthodes de traitement et les types d'installation
 nécessaires.
-3
-
-Les prescriptions doivent être régulièrement adaptées aux conditions et à
-l'état de l'évolution de la technique du traitement des déchets.
 
 RLN XII 259
 1)
@@ -74,52 +74,62 @@ RS 814.20
 RS 814.01
 3)
 RSN 761.60
+4)
+er
+Teneur selon L du 29 septembre 2010 (FO 2010 N° 41) avec effet au 1 janvier 2012
 
 1
 
 805.30
+3
+
+Les prescriptions doivent être régulièrement adaptées aux conditions et à
+l'état de l'évolution de la technique du traitement des déchets.
 4
 
 Les prescriptions servent de critères de décision pour les mesures prises en
 vertu de la présente loi.
 
-A. Ordures ménagères
-Définition
+A. Déchets urbains5)
+Définitions
 
-Art. 4 Sont considérés comme ordures ménagères les détritus ménagers, les
-objets volumineux à usage domestique et les ordures provenant des
-entreprises industrielles, artisanales et commerciales assimilables à des
-détritus ménagers.
-
-Tâches des
-communes
-a) ramassage
-
-Art. 5 1Les communes assument le service de ramassage des ordures
-ménagères et leur transport jusqu'aux installations de traitement.
+Art. 46) 1Sont des déchets urbains, les déchets ménagers et autres déchets
+de composition analogue provenant des entreprises.
 2
 
-Elles procèdent à des ramassages séparés, chaque fois que cela est
-possible.
+Ils se composent des ordures mélangées et des objets encombrants, qui sont
+éliminés dans les usines d’incinération des ordures ménagères et des déchets
+urbains collectés séparément, qui sont soit valorisés, soit traités.
+Tâches des
+communes
+a) collecte et
+transport
+
+Art. 57) 1Les communes assument le service de collecte des déchets urbains
+et leur transport jusqu’aux installations de tri, de valorisation, de traitement ou
+d’élimination.
+2
+
+Elles procèdent à des collectes séparées, chaque fois que cela est possible.
+
 b) valorisation et
 élimination
 
-Art. 6 Les installations nécessaires à la valorisation ou à l'élimination des
-ordures ménagères sont du ressort des communes.
+Art. 68) Les installations nécessaires à la valorisation ou à l’élimination des
+déchets urbains sont du ressort des communes, y compris les déchets
+spéciaux provenant des ménages.
 
-Collaboration
-entre communes
-ou avec des tiers
-
-Art. 7 Les communes peuvent collaborer entre elles pour l'exécution de leurs
+Collaboration entre Art. 7 Les communes peuvent collaborer entre elles pour l'exécution de leurs
+communes ou
 tâches ou confier celles-ci à des tiers.
+avec des tiers
 
 B. Déchets spéciaux
 Définition
 
 Art. 8 Sont considérés comme déchets spéciaux:
-a) les déchets dangereux au sens de la législation fédérale sur la protection
-de l'environnement;
+a) les déchets dangereux au sens de la législation fédérale sur la protection de
+l'environnement;
 b) les déchets et résidus, sous quelque forme que ce soit, qui ne peuvent être
 valorisés ou éliminés dans des installations de traitement ou des stations
 d'épuration conventionnelles, ni être entreposés dans des décharges, à
@@ -147,6 +157,25 @@ b) soit en les acheminant vers un centre de réception et de traitement.
 
 Le détenteur de déchets spéciaux doit s'assurer que les déchets qu'il confie à
 des tiers sont pris en charge par des entreprises autorisées.
+
+5)
+6)
+7)
+8)
+
+2
+
+er
+
+Teneur selon L du 29 septembre 2010 (FO 2010 N° 41) avec effet au 1 janvier 2012
+er
+Teneur selon L du 29 septembre 2010 (FO 2010 N° 41) avec effet au 1 janvier 2012
+er
+Teneur selon L du 29 septembre 2010 (FO 2010 N° 41) avec effet au 1 janvier 2012
+er
+Teneur selon L du 29 septembre 2010 (FO 2010 N° 41) avec effet au 1 janvier 2012
+
+805.30
 Autorisation
 a) ramassage
 
@@ -160,39 +189,39 @@ présenter l'autorisation de leur canton.
 b) entreposage et
 traitement
 
-2
-
-805.30
 Art. 11 Toute personne qui assure l'entreposage ou le traitement de déchets
 spéciaux doit être au bénéfice d'une autorisation si l'installation se trouve dans
 le canton ou si elle doit y être construite.
+
 Besoin
 
 Art. 12 1L'autorisation est accordée si le besoin d'une installation
 d'entreposage ou de traitement est prouvé et s'il est garanti que le traitement
-des déchets spéciaux et l'élimination des résidus se dérouleront
-conformément aux prescriptions.
+des déchets spéciaux et l'élimination des résidus se dérouleront conformément
+aux prescriptions.
 2
 
 Le besoin n'est pas établi, notamment lorsque des installations adéquates
 d'intérêt général sont déjà en place ou en cours d'aménagement et que
 l'élimination des déchets dans la région ou le canton est ainsi assurée de
 manière compatible avec l'environnement.
-Collaboration des
-communes
+Frais des déchets
+spéciaux des
+ménages
 
-Art. 13 Les communes organisent un service de ramassage des petites
-quantités de déchets spéciaux, sous la surveillance de l'Etat qui prend à sa
-charge leur élimination.
+Art. 139) Les frais de transport, depuis les points de collecte, et d'élimination
+des déchets spéciaux provenant des ménages sont payés par l'Etat au
+repreneur, puis facturés aux communes, en proportion du nombre de leurs
+habitants.
 
 C. Autres déchets et matériaux
 Elimination
 
-Art. 14 Les déchets qui n'entrent pas dans la catégorie des ordures
-ménagères et des déchets spéciaux sont à éliminer par leur détenteur
-conformément aux prescriptions, notamment les matériaux provenant de
-démolition ou d'excavation, les boues d'épuration, les déchets naturels
-provenant de jardins, d'entreprises agricoles, horticoles, viticoles et sylvicoles.
+Art. 1410) Les déchets qui n'entrent pas dans la catégorie des déchets urbains
+et des déchets spéciaux sont à éliminer par leur détenteur conformément aux
+prescriptions, notamment les matériaux provenant de démolition ou
+d'excavation, les boues d'épuration, les déchets naturels provenant de jardins,
+d'entreprises agricoles, horticoles, viticoles et sylvicoles.
 
 III. Décharges
 Principe
@@ -218,10 +247,22 @@ y seront déposés.
 La délivrance de l'autorisation peut dépendre de la condition que la décharge
 soit ouverte à des tiers.
 
-IIIbis. Assainissement des sites pollués4)
+9)
+10)
+
+er
+
+Teneur selon L du 29 septembre 2010 (FO 2010 N° 41) avec effet au 1 janvier 2012
+er
+Teneur selon L du 29 septembre 2010 (FO 2010 N° 41) avec effet au 1 janvier 2012
+
+3
+
+805.30
+IIIbis. Assainissement des sites pollués11)
 Principe
 
-Art. 16a5) L’Etat veille à l’assainissement des décharges contrôlées et des
+Art. 16a12) L’Etat veille à l’assainissement des décharges contrôlées et des
 autres sites pollués par des déchets, conformément aux exigences du droit
 fédéral.
 
@@ -229,41 +270,28 @@ Prise en charge
 des frais:
 a) principe
 
-Art. 16b6) Celui qui est à l’origine des mesures nécessaires assume les frais
+Art. 16b13) Celui qui est à l’origine des mesures nécessaires assume les frais
 d’investigation, de surveillance et d’assainissement du site pollué.
-
-4)
-5)
-6)
-
-Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008
-Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008
-Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008
-
-3
-
-805.30
-7)
 
 b) décision
 
-Art. 16c L’Etat prend une décision de répartition des coûts lorsqu’une
+Art. 16c14) L’Etat prend une décision de répartition des coûts lorsqu’une
 personne concernée l’exige ou qu’une autorité prend des mesures elle-même.
 
 c) par l’Etat
 
-Art. 16d8) 1L'Etat prend à sa charge, sous déduction des montants versés par
-la Confédération:
-a) les frais relatifs aux sites pollués ayant servi au stockage définitif de
-déchets urbains ou accueillant des stands de tir, pour l’investigation, la
-surveillance et l’assainissement de ces sites;
+Art. 16d15) 1L'Etat prend à sa charge, sous déduction des montants versés
+par la Confédération:
+a) les frais relatifs aux sites pollués ayant servi au stockage définitif de déchets
+urbains ou accueillant des stands de tir, pour l’investigation, la surveillance
+et l’assainissement de ces sites;
 b) les mesures urgentes d’investigation et de sécurisation; l’action récursoire
 contre les tiers responsables demeure réservée;
 c) la part de frais due par les personnes à l’origine des mesures, qui ne
 peuvent être identifiées ou qui sont insolvables;
 d) les frais d’investigations, de surveillance et d’assainissement du site,
-lorsque le détenteur du site n’assume pas de frais si, en appliquant le
-devoir de diligence, il n’a pu avoir connaissance de la pollution.
+lorsque le détenteur du site n’assume pas de frais si, en appliquant le devoir
+de diligence, il n’a pu avoir connaissance de la pollution.
 2
 
 Les frais incombant à l’Etat sont financés par le biais d'une demande de crédit
@@ -271,7 +299,7 @@ au Grand Conseil.
 Mesures
 provisionnelles
 
-Art. 16e9) 1En cas d’urgence ou si cela paraît nécessaire pour assurer la
+Art. 16e16) 1En cas d’urgence ou si cela paraît nécessaire pour assurer la
 sécurité des personnes et des biens, l’autorité compétente peut prendre des
 mesures provisionnelles sans audition préalable et sans délai d’exécution.
 2
@@ -285,7 +313,7 @@ L’opposition ne suspend pas l’exécution des mesures prises.
 Exécution par
 substitution
 
-Art. 16f10) 1L’autorité compétente peut décider de faire exécuter les décisions
+Art. 16f17) 1L’autorité compétente peut décider de faire exécuter les décisions
 entrées en force aux frais de celui qui est à l’origine des mesures.
 2
 
@@ -295,45 +323,41 @@ son insoumission.
 
 Les frais d’exécution font l’objet d’une décision.
 
-Inscription d’une
-hypothèque légale
-
-Art. 16g11) Les frais d’exécution par substitution sont garantis par une
-hypothèque légale, valable sans inscription, conformément aux articles 836 du
-code civil suisse12) et 99 de la loi concernant l’introduction du code civil suisse,
-du 22 mars 191013).
-
-Mesures
-d'information
-
-Art. 16h14)
-
-7)
-
-Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008
-Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008 et modifiée
-er
-er
-par L du 1 octobre 2008 (FO 2008 N° 48) avec effet au 1 février 2009
-9)
-Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008
-10)
-Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008
 11)
+
+Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008
+Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008
+13)
+Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008
+14)
+Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008
+15)
+Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008 et modifiée par
+er
+er
+L du 1 octobre 2008 (FO 2008 N° 48) avec effet au 1 février 2009
+16)
+Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008
+17)
 Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008
 12)
-RS 210
-13)
-RSN 211.1
-14)
-er
-er
-Abrogé par L du 1 octobre 2008 (FO 2008 N° 48) avec effet au 1 février 2009
-8)
 
 4
 
 805.30
+Inscription d’une
+hypothèque légale
+
+Art. 16g18) Les frais d’exécution par substitution sont garantis par une
+hypothèque légale, valable sans inscription, conformément aux articles 836 du
+code civil suisse19) et 99 de la loi concernant l’introduction du code civil suisse,
+du 22 mars 191020).
+
+Mesures
+d'information
+
+Art. 16h21)
+
 IV. Collaboration intercantonale
 Accords
 
@@ -344,9 +368,7 @@ Confédération, avec d'autres cantons lorsque des raisons techniques ou
 V. Financement
 Principe
 
-1
-
-Art. 18 Quiconque est en possession de déchets spéciaux supporte le coût
+Art. 18 1Quiconque est en possession de déchets spéciaux supporte le coût
 de leur ramassage ou de leur traitement.
 2
 
@@ -356,83 +378,185 @@ construction et l'exploitation.
 
 Il en va de même pour l'équipement et les véhicules du service de
 ramassage.
-Subventions
-cantonales
-a) construction
-d'installations
-de réception et
-traitement
+Art. 19 à 2122)
+Taxes
+communales
+a) principes
 
-Art. 19 1L'Etat peut accorder des subventions pour la construction,
-l'agrandissement ou la transformation d'installations de réception ou de
-traitement de déchets aux conditions prévues par la loi sur la protection des
-eaux, du 15 octobre 198415).
+Art. 2223) 1Sous déduction d’une part de 20 à 30% financée par l’impôt, les
+communes sont tenues de couvrir la totalité des coûts d’élimination des
+déchets urbains, y compris les déchets spéciaux provenant des ménages,
+ainsi que les autres frais dus à la gestion de ces déchets, par la perception
+d’une taxe de base et d’une taxe proportionnelle au volume ou au poids des
+déchets.
 2
 
-En cas de conditions difficiles ou de dépenses particulièrement élevées mais
-nécessaires à la protection de l'environnement, des prestations
-supplémentaires peuvent être accordées, des prêts supplémentaires consentis
-ou des cautionnements pris en charge.
+Toutefois, les coûts d'élimination réels, éventuellement estimés, des déchets
+provenant des entreprises sont exclusivement couverts par les montants de la
+taxe de base et de la taxe à la quantité qu'elles versent, sans participation de
+l'impôt.
+3
 
-b) exploitation des Art. 20 L'Etat peut accorder, pour le traitement des déchets spéciaux, des
-installations
-subventions ou des facilités de remboursement d'emprunts pour l'exploitation
-pour les
-d'installations d'intérêt général liées à la protection de l'environnement dont les
-déchets
-spéciaux
-frais ne peuvent être couverts en totalité auprès du détenteur de ces déchets.
-Modalités
+Le montant de la taxe de base est réévalué chaque année. Il est tenu compte
+des excédents et des déficits de l'année précédente. Le Conseil d'Etat fixe
+dans le règlement d'exécution les modalités.
+4
 
-Art. 21 1Le financement des subventions pour la construction d'installations
-est régi par l'article 24 de la loi sur la protection des eaux, du 15 octobre 1984.
-2
+Les communes publient chaque année les éléments et les chiffres sur
+lesquels elles se basent pour déterminer le montant et les modalités des taxes.
 
-Les dépenses pour la couverture des frais d'exploitation incombant à l'Etat
-sont inscrites au budget.
-Frais des
-communes
-a) en général
+18)
 
-Art. 2216) 1Les communes sont tenues de couvrir les frais de ramassage et
-d'incinération des déchets par la perception de taxes de nature causale,
-proportionnées en principe à la quantité de déchets produits.
-2
-
-Les autres frais liés au traitement des déchets, notamment ceux résultant du
-tri et de la valorisation, sont couverts par l'impôt.
-b) exploitation des Art. 23 1Lorsque l'Etat engage des dépenses pour la couverture des frais
-installations
-d'exploitation des installations visées à l'article 20, les communes sont tenues
-pour les
-de prendre en charge la moitié de ces dépenses.
-déchets
-spéciaux
-2
-
-La part incombant aux communes est répartie entre elles en proportion du
-nombre de leurs habitants.
-
-15)
-16)
-
-RSN 805.10
+Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008
+RS 210
+20)
+RSN 211.1
+21)
 er
-Teneur selon L du 23 juin 1999 (FO 1999 N° 50) avec effet au 1 janvier 2001
+er
+Abrogé par L du 1 octobre 2008 (FO 2008 N° 48) avec effet au 1 février 2009
+22)
+er
+Abrogés par L du 29 septembre 2010 (FO 2010 N° 41) avec effet au 1 janvier 2012
+23)
+er
+Teneur selon L du 23 juin 1999 (FO 1999 N° 50) avec effet au 1 janvier 2001 et L 29
+er
+septembre 2010 (FO 2010 N° 41) avec effet au 1 janvier 2012
+19)
 
 5
 
 805.30
+b) taxe à la
+quantité
+
+Art. 22a24) 1La taxe, proportionnelle au volume, est prélevée sur les sacs
+poubelles qui font l’objet, pour les diverses contenances, d’un modèle unique
+pour l’ensemble du canton ou par conteneur.
+2
+
+La taxe, proportionnelle au poids, est calculée sur la base des résultats du
+pesage des sacs et des conteneurs.
+3
+
+Le montant de la taxe, fixé par le Conseil d’Etat, ne peut pas être supérieur à
+0,07 franc par litre ou par 0,143 kg.
+4
+
+La taxe au volume et la taxe au poids couvrent au moins les coûts
+d’incinération des déchets urbains.
+c) taxe de base:
+1. principe
+
+Art. 22b25) La taxe de base et la part d’impôt couvrent les autres frais,
+notamment les coûts dus à la collecte et au transport des déchets à valoriser
+ou à traiter, à l’information, aux conseils, ainsi qu’aux charges de personnel et
+aux charges administratives.
+
+2.
+
+Art. 22c26) 1Pour les personnes physiques, la taxe de base est fixée selon l'un
+des critères suivants:
+
+personnes
+physiques
+
+a) par habitant;
+b) par ménage, avec pondération en fonction du nombre d'occupants, selon
+l'échelle suivante:
+1 unité pour 1 personne;
+1,8 unités pour 2 personnes,
+2,4 unités pour 3 personnes;
+2,8 unités pour 4 personnes;
+3 unités pour 5 personnes ou plus;
+c) par logement.
+2
+
+La taxe par logement peut être facturée au propriétaire légal du bâtiment à la
+date de la facturation qui la répercute sur les locataires.
+3
+
+Pour les bâtiments et appartements utilisés comme résidence secondaire, le
+montant de la taxe de base est appliqué à 100%.
+3.
+
+entreprises
+
+Art. 22d27) 1Pour les entreprises, elle est fixée par entreprise ou par
+catégories, établies selon le type ou l’importance de l’entreprise et le genre de
+déchets produits.
+2
+
+Pour les entreprises louant des locaux, la taxe de base peut être facturée au
+propriétaire légal du bâtiment à la date de la facturation qui la répercute sur le
+locataire.
+d) exonération et
+centres
+commerciaux
+
+Art. 22e28) 1Si une entreprise produit des déchets, assimilables aux déchets
+urbains, en très grandes quantités, ou que ces déchets sont difficiles à traiter
+par la commune en fonction des équipements à disposition, la commune peut
+autoriser, voire obliger l'entreprise à les éliminer elle-même à ses frais et
+l’exempter de la taxe à la quantité et de la taxe de base.
+24)
+
+er
+
+Introduit par L du 29 septembre 2010 (FO 2010 N° 41) avec effet au 1 janvier 2012
+er
+Introduit par L du 29 septembre 2010 (FO 2010 N° 41) avec effet au 1 janvier 2012
+26)
+er
+Introduit par L du 29 septembre 2010 (FO 2010 N° 41) avec effet au 1 janvier 2012
+27)
+er
+Introduit par L du 29 septembre 2010 (FO 2010 N° 41) avec effet au 1 janvier 2012
+28)
+er
+Introduit par L du 29 septembre 2010 (FO 2010 N° 41) avec effet au 1 janvier 2012
+25)
+
+6
+
+805.30
+2
+
+En outre, s’il s’agit d’un centre commercial, ou d’une entreprise analogue, la
+commune peut également exiger qu’il mette, à ses frais, à disposition de ses
+clients les installations nécessaires à la collecte, au tri et à l’élimination des
+déchets provenant du genre de produits qu’il vend.
+e) échéance
+
+Art. 22f29)
+
+1
+
+Les taxes sont payables dans les 30 jours suivant leur facturation.
+
+2
+
+Un intérêt de retard de 5%, courant dès la date du rappel, est perçu sur les
+taxes impayées.
+3
+
+D'autres frais de rappel complémentaires prévus par les communes sont
+réservés.
+Art. 2330)
+
 VI. Exécution
 Conseil d'Etat
 
-Art. 2417) 1Le Conseil d'Etat est chargé d'édicter les dispositions d'application
+Art. 2431) 1Le Conseil d'Etat est chargé d'édicter les dispositions d'application
 de la présente loi; il arrête notamment les dispositions concernant:
 a) la détermination des déchets à valoriser ou à éliminer en se basant sur leur
 genre et leur nature;
 b) le mode d'élimination des déchets;
 c) les émoluments cantonaux;
 d) les bases servant au calcul des taxes et émoluments communaux.
+e) pour les déchets urbains, le montant et le mode de perception de la taxe au
+sac, ainsi que le modèle des sacs valable pour l’ensemble du canton.
 2
 
 Le Conseil d'Etat peut édicter des prescriptions concernant des méthodes
@@ -445,9 +569,7 @@ En outre, le Conseil d'Etat pourvoit à l'exécution de la présente loi. Il est
 notamment compétent pour:
 1. fixer et accorder les prestations financières pour la construction
 d'installations au sens de l'article 19;
-2. engager chaque année, dans le cadre du budget, les dépenses
-nécessaires pour la couverture des frais d'exploitation des installations
-visées à l'article 20;
+2. abrogé;
 3. conclure les accords de collaboration intercantonale;
 4. acquérir à l'amiable ou par voie d'expropriation les immeubles nécessaires;
 5. décréter obligatoire l'adhésion à un syndicat intercommunal neuchâtelois.
@@ -460,6 +582,22 @@ de ses propres compétences et de celles des communes.
 
 Le pouvoir de décision peut être délégué à une autorité subordonnée.
 
+29)
+
+er
+
+Introduit par L du 29 septembre 2010 (FO 2010 N° 41) avec effet au 1 janvier 2012
+er
+Abrogé par L du 29 septembre 2010 (FO 2010 N° 41) avec effet au 1 janvier 2012
+31)
+Teneur selon L du 5 octobre 1988 (RLN XIV 58) et L du 29 septembre 2010 (FO 2010 N° 41)
+er
+avec effet au 1 janvier 2012
+30)
+
+7
+
+805.30
 Communes
 
 Art. 26 1Les communes exécutent les tâches qui leur incombent en vertu de
@@ -481,23 +619,16 @@ Les emplacements nécessaires pour la construction d'installations
 d'entreposage et de traitement des déchets sont d'intérêt public.
 3
 
-Le droit d'expropriation est régi par la loi fédérale sur l'expropriation, du 20
-juin 193018), complétée par l'article 58 de la loi fédérale sur la protection de
-l'environnement, du 7 octobre 198319).
-17)
-
-6
-
-Teneur selon L du 5 octobre 1988 (RLN XIV 58)
-
-805.30
+Le droit d'expropriation est régi par la loi fédérale sur l'expropriation, du 20 juin
+193032), complétée par l'article 58 de la loi fédérale sur la protection de
+l'environnement, du 7 octobre 198333).
 Obligation de
 renseigner et
 secret de fonction
 
 Art. 28 L'obligation de renseigner les autorités et le secret de fonction auquel
-sont liées ces dernières sont régis par les articles 46 et 47 de la loi fédérale
-sur la protection de l'environnement, du 7 octobre 1983.
+sont liées ces dernières sont régis par les articles 46 et 47 de la loi fédérale sur
+la protection de l'environnement, du 7 octobre 1983.
 
 Obligation aux
 communes
@@ -508,8 +639,7 @@ pas observée ou décèle un autre état de fait illicite, elle en informe
 immédiatement l'autorité cantonale compétente.
 
 Rétablissement de Art. 30 1L'autorité cantonale compétente ordonne à l'obligé de rétablir l'état
-l'état conforme aux
-de fait illicite conformément aux prescriptions.
+l'état conforme aux de fait illicite conformément aux prescriptions.
 prescriptions
 2
 a) aux frais de
@@ -534,13 +664,30 @@ Emoluments
 Art. 32 Les autorités cantonales et communales perçoivent des émoluments
 pour les autorisations, les mesures de contrôle et les prestations spéciales.
 
-VII. Procédure – voies de droit20)
+VII. Procédure – voies de droit34)
 Procédure – voies
 de droit
 
-Art. 3321) 1La procédure et les voies de droit sont régies par la loi sur la
-22)
-procédure et la juridiction administratives (LPJA), du 27 juin 1979 .
+Art. 3335) 1La procédure et les voies de droit sont régies par la loi sur la
+procédure et la juridiction administratives (LPJA), du 27 juin 197936).
+
+32)
+
+RS 711
+RS 814.01
+34)
+er
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+35)
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+36)
+RSN 152.130
+33)
+
+8
+
+805.30
 2
 
 Les décisions des autorités communales ou de l'autorité subordonnée au
@@ -560,33 +707,13 @@ protection de l'environnement, du 7 octobre 1983.
 VIII. Pénalités
 Amendes
 
-Art. 3523) 1Celui qui, intentionnellement ou par négligence, aura contrevenu à
+Art. 3537) 1Celui qui, intentionnellement ou par négligence, aura contrevenu à
 la présente loi ou à ses dispositions d'exécution, sera passible de l'amende
 jusqu'à 40.000 francs.
 2
 
 La tentative et la complicité sont punissables.
 
-18)
-
-RS 711
-RS 814.01
-20)
-er
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-21)
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-22)
-RSN 152.130
-23)
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-19)
-
-7
-
-805.30
 3
 
 Abrogé
@@ -604,7 +731,7 @@ compter de la date d'entrée en vigueur de la présente loi.
 Abrogation
 
 Art. 37 La loi concernant le traitement des déchets solides, du 11 octobre
-197824), est abrogée.
+197838), est abrogée.
 
 Référendum et
 entrée en vigueur
@@ -624,22 +751,30 @@ Loi promulguée par le Conseil d'Etat le 11 février 1987. L'entrée en vigueur 
 fixée avec effet au 1er février 1987.
 Loi approuvée par le Conseil fédéral le 15 janvier 1987.
 
-Disposition transitoire à la modification du 23 juin 199925)
+Disposition transitoire à la modification du 23 juin 199939)
 1
 
 Si à cette date une commune n'a pas édicté un arrêté instituant une taxe
 conforme à la présente loi et à sa réglementation d'exécution, son Conseil
-général sera tenu d'adopter un tel arrêté d'urgence, sous la seule réserve de
-la sanction du Conseil d'Etat.
+général sera tenu d'adopter un tel arrêté d'urgence, sous la seule réserve de la
+sanction du Conseil d'Etat.
+
+37)
+
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+RLN VII 139
+39)
+FO 1999 N° 50
+38)
+
+9
+
+805.30
 2
 
 A défaut, le Conseil d'Etat édictera un arrêté qui restera applicable jusqu'à
 l'entrée en vigueur d'un nouvel arrêté communal en bonne et due forme.
 
-24)
-25)
-
-8
-
-RLN VII 139
-FO 1999 N° 50
+10
