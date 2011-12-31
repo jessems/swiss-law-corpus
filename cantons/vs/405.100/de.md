@@ -1,0 +1,255 @@
+---
+jurisdiction: "VS"
+number: "405.100"
+title: "Reglement über den Gemeindeanteil an den Gehältern des Personals der obligatorischen Schulzeit und an den Betriebsausgaben der spezialisierten Institutionen"
+lang: "de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/182065/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/32195"
+format: "pdf"
+---
+
+405.100
+-1-
+
+Reglement
+über den Gemeindeanteil an den Gehältern des
+Personals der obligatorischen Schulzeit und an den
+Betriebsausgaben der spezialisierten Institutionen
+vom 20. Juni 2012
+Der Staatsrat des Kantons Wallis
+eingesehen Artikel 57 der Kantonsverfassung vom 8. März 1907;
+eingesehen das Gesetz vom 14. September 2011 über den Gemeindeanteil an
+den Gehältern des Personals der obligatorischen Schulzeit und an den
+Betriebsausgaben der spezialisierten Institutionen;
+auf Antrag des Departements für Erziehung, Kultur und Sport,
+verordnet:
+Art. 1
+Zweck
+Das vorliegende Reglement hat zum Zweck, die Bestimmungen des Gesetzes
+vom 14. September 2011 über den Gemeindeanteil an den Gehältern des
+Personals der obligatorischen Schulzeit und an den Betriebsausgaben der
+spezialisierten Institutionen, insbesondere was die Fakturierungsmodalitäten
+der Beiträge vonseiten des Kantons an die Adresse der Gemeinden betrifft, zu
+ergänzen und zu präzisieren.
+
+1. Abschnitt:
+
+Allgemeines und Definitionen
+
+Art. 2
+Besoldung des Personals der obligatorischen Schulzeit
+Die Besoldung des Personals der obligatorischen Schulzeit schliesst die
+gesamte Lohnsumme [d.h. die Bruttolohnsumme einschliesslich des
+Arbeitgeberanteils an den Sozialkosten nach Abzug der Lohnzusätze
+(Krankentaggeldversicherung oder andere)] ein, die der Staat für das
+Unterrichtswesen anerkennt:
+a) Unterricht der Primarstufe (einschliesslich Kindergarten);
+b) Unterricht der Sekundarstufe I;
+c) Sonderschulunterricht in den kommunalen / regionalen Schulstrukturen
+der obligatorischen Schulzeit;
+d) Sonderschulunterricht der obligatorischen Schulzeit in spezialisierten
+Institutionen.
+Art. 3
+Betriebsausgaben der spezialisierten Institutionen
+Betriebsausgaben der spezialisierten Institutionen umfassen:
+a) die Betriebsausgaben (ohne die Besoldung des Personals der
+obligatorischen Schulzeit) der heilpädagogischen und sozialpädagogischen
+Institutionen innerhalb des Kantons;
+b) die Betriebsausgaben (ohne die Besoldung des Personals der
+obligatorischen Schulzeit), die dem Staat für die Betreuung von
+
+405.100
+-2Jugendlichen in ausserkantonalen Einrichtungen in Rechnung gestellt
+werden.
+Art. 4
+Betriebsausgaben der heilpädagogischen Institutionen
+1
+Zu den heilpädagogischen Institutionen zählen:
+a) Institut Insieme – Heilpädagogische Schule in Brig-Glis;
+b) Institut Kinderdorf – St. Antonius in Leuk;
+c) Institut Notre-Dame-de-Lourdes in Siders;
+d) Institut St-Raphaël in Grimisuat;
+e) Institut Don Bosco – St-Joseph in Sitten;
+f) Institut Ste-Agnès in Sitten;
+g) Institut La Castalie in Monthey.
+2
+Die Betriebsausgaben (ohne die Besoldung des Personals der obligatorischen
+Schulzeit) der unter Absatz 1 erwähnten heilpädagogischen Einrichtungen
+entsprechen dem vom Departement für Erziehung (nachstehend „das
+Departement“) als subventionsberechtigt anerkannten Betrag.
+Art. 5
+Betriebsausgaben der sozialpädagogischen Institutionen
+1
+Zu den sozialpädagogischen Institutionen zählen:
+a) Institut Anderledy in Brig-Glis;
+b) Institut St-Raphaël in Grimisuat;
+c) Institut Cité Printemps in Sitten;
+d) Institut La Fontanelle in Mex;
+e) Institut La Chaloupe in Collombey;
+f) Ilot d’Accueil in Port-Valais.
+2
+Die Betriebsausgaben (ohne die Besoldung des Personals der obligatorischen
+Schulzeit) der unter Absatz 1 erwähnten sozialpädagogischen Einrichtungen
+entsprechen dem Betrag, der das Departement für Erziehung (nachstehend
+„das Departement“) für die Schüler, die in diesen Einrichtungen die
+obligatorische Schulzeit absolvieren, als subventionsberechtigt anerkennt.
+Art. 6
+Schülerzahlen der obligatorischen Schulzeit
+Zum Schülerbestand der obligatorischen Schulzeit und der spezialisierten
+Institutionen zählen sämtliche Schüler, die im Wallis in einer Schule der
+folgenden Stufe eingeschult sind:
+a) Primarstufe, einschliesslich Kindergarten;
+b) Orientierungsstufe und
+c) spezialisierte Institutionen (heilpädagogische und sozialpädagogische
+Einrichtungen), wie im vorliegenden Reglement aufgelistet, an denen die
+obligatorische Schulzeit absolviert werden kann.
+Art. 7
+Durchschnittskosten pro Schüler
+1
+Die Durchschnittskosten pro Schüler an der Besoldung des Personals der
+obligatorischen Schulzeit erhält man, indem man die unter Artikel 2 definierte
+Besoldung des Personals der obligatorischen Schulzeit durch den unter Artikel
+6 definierten Schülerbestand der obligatorischen Schulzeit dividiert.
+2
+Die Durchschnittskosten pro Schüler an den Betriebsausgaben der
+spezialisierten Institutionen erhält man, indem man die unter Artikel 3, 4 und
+
+405.100
+-35 definierten Betriebsausgaben der spezialisierten Institutionen durch den
+unter Artikel 6 definierten Schülerbestand der obligatorischen Schulzeit
+dividiert.
+
+2. Abschnitt:
+
+Aufgaben, Verantwortlichkeit und Anteil der
+Gemeinden
+
+Art. 8
+Aufgaben und Verantwortlichkeit der Gemeinden
+1
+Die Gemeinden sind insbesondere verantwortlich für Aufgaben, die im
+Zusammenhang mit dem Grundsatz der Bürgernähe und mit der Logistik der
+Schulen der obligatorischen Schulzeit stehen.
+2
+Die persönlichen Daten der Schüler werden nach Unterrichtsstufe
+(Unterstufe inkl. Kindergarten, Orientierungsstufe, spezialisierte Institutionen)
+in die Datenbank zur Schulverwaltung erfasst, wofür die Schuldirektionen
+bzw. die Schulkommissionen, die Gemeinden oder Gemeindevereinigungen
+die Verantwortung tragen.
+3
+Die Schuldirektion bzw. die Schulkommission, die Gemeinde oder die
+Gemeindevereinigung muss die Liste mit den per 31. Dezember in ihrer/n
+Schule/n eingeschulten Schülern innerhalb der gegebenen Fristen auf der
+Datenbank zur Schulverwaltung aktualisieren.
+4
+Jede Gemeinde erstellt anschliessend mithilfe der Datenbank eine nominative
+Liste sämtlicher Schüler, die in der Gemeinde ihren Wohnsitz haben. Die
+Gemeinde ist dafür verantwortlich, die Anzahl Schüler, die in der Gemeinde
+per 31. Dezember ihren Wohnsitz haben und im Kanton eingeschult sind,
+innerhalb der gegebenen Fristen zu bestätigen. Bei Fehlern muss die
+Gemeinde die betroffene Schuldirektion resp. die Schulkommission, die
+Gemeinde oder die Gemeindevereinigung kontaktieren, damit die Änderungen
+innerhalb der gegebenen Fristen vorgenommen werden. Bei Streitfällen
+entscheidet das Departement.
+5
+Die Gemeinden sind dafür verantwortlich, die Schülerliste, wie in Absatz 3
+beschrieben, zu bestätigen, da diese Listen dem Kanton als Grundlage für die
+Fakturierung der Gemeindebeiträge dienen.
+6
+Die Gemeinden sind dafür verantwortlich, ihre Beiträge für die
+verschiedenen
+Unterrichtsstufen
+(Unterstufe
+inkl.
+Kindergarten,
+Orientierungsstufe, spezialisierte Institutionen) basierend auf dem geltenden
+harmonisierten Rechnungsmodell zu budgetieren und zu verbuchen.
+7
+Die Gemeinden müssen ihre Beiträge gemäss den Bestimmungen der
+Verordnung zum Inkasso- und Eintreibungsverfahren vom 28. Juni 2006
+innerhalb der gegebenen Fristen bezahlen.
+Art. 9
+Gemeindeanteil
+1
+Der Anteil der Gemeinden an den Durchschnittskosten pro Schüler an der
+Besoldung des Personals der obligatorischen Schulzeit beträgt 30 Prozent.
+2
+Der Anteil der Gemeinden an den Durchschnittskosten pro Schüler an den
+Betriebsausgaben der spezialisierten Institutionen (ohne Besoldung des
+Personals der obligatorischen Schulzeit) beträgt 70 Prozent.
+
+405.100
+-4Der Gesamtanteil der Gemeinden an den Durchschnittskosten pro Schüler
+entspricht der Summe der unter Absatz 1 und 2 definierten Anteile der
+Gemeinden.
+4
+Die Beiträge der Gemeinden erhält man, indem man den unter Absatz 3
+definierten Anteil mit der Anzahl Schüler sämtlicher Unterrichtsstufen
+multipliziert, die in der Gemeinde ihren Wohnsitz haben.
+3
+
+3. Abschnitt:
+
+Aufgaben, Verantwortlichkeit und Anteil des
+Kantons
+
+Art. 10
+Aufgaben und Verantwortlichkeit des Kantons
+1
+Das Departement verrechnet jeder Gemeinde des Kantons jährlich vor dem
+31. Mai die Beiträge für die per 31. Dezember in der Gemeinde wohnhaften
+Schüler der Unterstufe (inkl. Kindergarten), Orientierungsstufe und der
+spezialisierten Institutionen.
+2
+Diese Jahresrechnung beinhaltet die provisorischen Beiträge für das laufende
+Jahr sowie den Saldo für die provisorische und definitive Abrechnung des
+Vorjahres. Dieser Saldo wird zur provisorischen Rechnung des laufenden
+Jahres addiert oder von ihr substrahiert.
+3
+Die Finanzdaten der provisorischen und definitiven Rechnungen stammen
+aus dem Voranschlag und der Jahresrechnung des Staates.
+4
+Der Staat stellt den Schuldirektionen und den Gemeinden die nötigen
+Instrumente und Anweisungen zur Nutzung der Datenbank zur
+Schulverwaltung zur Verfügung.
+5
+Das Departement lässt den Gemeinden jedes Jahr die nötigen Informationen
+zur Ausarbeitung des Budgets zukommen.
+Art. 11
+Beiträge des Kantons
+1
+Der Anteil des Kantons an den Durchschnittskosten pro Schüler an der
+Besoldung des Personals der obligatorischen Schulzeit beträgt 70 Prozent.
+2
+Der Anteil des Kantons an den Durchschnittskosten pro Schüler an den
+Betriebsausgaben der spezialisierten Institutionen (ohne Besoldung des
+Personals der obligatorischen Schulzeit) beträgt 30 Prozent.
+3
+Der Gesamtanteil des Kantons an den Durchschnittskosten pro Schüler
+entspricht der Summe der unter Absatz 1 und 2 definierten Anteile des
+Kantons.
+4
+Den Beitrag des Kantons erhält man, indem man den unter Absatz 3
+definierten Anteil mit dem unter Artikel 6 definierten Schülerbestand der
+obligatorischen Schulzeit multipliziert.
+
+4. Abschnitt:
+
+Schlussbestimmungen
+
+Art. 12
+Übergangsbestimmungen
+Die Rechnung für das Jahr 2012 wird den Gemeinden nach Annahme des
+vorliegenden Reglements zugestellt.
+
+405.100
+-5Art. 13
+Inkrafttreten
+Das vorliegende Reglement wird im Amtsblatt veröffentlicht und tritt
+rückwirkend auf den 1. Januar 2012 in Kraft.
+So beschlossen im Staatsrat zu Sitten, den 20. Juni 2012.
+Die Präsidentin des Staatsrats: Esther Waeber-Kalbermatten
+Der Staatskanzler: Philipp Spörri
+
+Powered by TCPDF (www.tcpdf.org)
