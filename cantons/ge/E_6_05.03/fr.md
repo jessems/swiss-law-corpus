@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 05.03"
 title: "Règlement sur les émoluments des notaires"
 lang: "fr"
-version: "2011-05-17"
-source: "https://www.lexfind.ch/tolv/176160/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/176161/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31484"
 format: "pdf"
 ---
@@ -160,8 +160,9 @@ codicille
 100 F
 
 2 L’émolument peut être réduit ou supprimé si la succession est insolvable ou si le testament est caduc, révoqué ou sans objet.
-3 Un avis à un exécuteur testamentaire ou une communication de dispositions testamentaires en vertu des articles 517 et 558 du code civil suisse donne lieu à un émolument de 25 F.
-4 La préparation d’une insertion dans la Feuille d’avis officielle donne lieu, en sus des frais d’insertion, à un émolument de 30 F.
+3 Un avis à un exécuteur testamentaire ou une communication de dispositions testamentaires en vertu des articles 517 et 558 du code civil suisse donne lieu à un émolument de
+50 F.(8)
+4 La préparation d'une insertion dans la Feuille d'avis officielle donne lieu, en sus des frais d'insertion, à un émolument de 50 F. (8)
 Art. 20 Mutation
 Pour la mutation d’immeubles après décès, l’émolument est de 200 à 1 000 F.
 Art. 21(6)
@@ -235,7 +236,6 @@ Art. 26A(7) Etablissement et notification de titres authentiques exécutoires
 des premiers 100 000 F, au minimum 350 F
 
 2,5‰ de 100 001 à 400 000 F
-
 1,2‰ de 400 001 à 1 000 000 F
 0,75‰ de 1 000 001 à 5 000 000 F
 0,5‰ au-dessus de 5 000 000 F.
@@ -281,6 +281,7 @@ Entrée en vigueur
 09.04.1997
 27.08.2003
 04.05.2011
+30.11.2011
 
 09.02.1989
 21.02.1991
@@ -289,6 +290,7 @@ Entrée en vigueur
 17.04.1997
 04.09.2003
 17.05.2011
+01.01.2012
 
 Modifications :
 1. n.t. : 1°cons., 9/1; a. : 1/2 phr. 2
@@ -298,3 +300,4 @@ Modifications :
 5. n. : 19A; n.t. : 19, 22/1
 6. a. : 21
 7. n. : 26A
+8. n.t. : 19A/3, 19A/4
