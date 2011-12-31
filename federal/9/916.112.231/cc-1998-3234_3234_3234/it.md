@@ -4,8 +4,8 @@ sr: "916.112.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234"
 title: "Ordinanza del DEFR del 7 dicembre 1998 concernente le agevolazioni doganali, i valori di resa e le ricette standard"
 lang: "it"
-version: "2010-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20100715/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20100715-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,12 +13,12 @@ format: "pdf"
 Ordinanza del DFE
 concernente le agevolazioni doganali, i valori di resa e le
 ricette standard1
-del 7 dicembre 1998 (Stato 15 luglio 2010)
+del 7 dicembre 1998
 
 Il Dipartimento federale dell’economia,
 visto l’articolo 20 capoverso 6 della legge del 29 aprile 19982 sull’agricoltura;
-visti gli articoli 5b capoverso 5 e 22b capoversi 3 e 4 dell’ordinanza del
-7 dicembre 19983 sulle importazioni agricole,4
+visti gli articoli 6 capoverso 5 e 28 capoversi 3 e 4 dell’ordinanza del
+26 ottobre 20113 sulle importazioni agricole,4
 ordina:
 Art. 1
 
@@ -50,8 +50,8 @@ RS 910.1
 3
 RS 916.01
 4
-Nuovo testo giusta il n. I dell’O del DFE del 25 giu. 2008, in vigore dal 1° lug. 2009
-(RU 2008 3827).
+Nuovo testo giusta il n. I dell’O del DFE del 26 ott. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6497).
 5
 Nuovo testo giusta il n. I dell’O del DFE del 16 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6261).
@@ -154,22 +154,23 @@ Base: raffinati
 3120
 3220
 1201.
-0021
-0023
-0024
-0026
-0027
+9021
+9023
+9024
+9026
+9027
 1202.
-1021
-1023
-1024
-1026
-1027
-2021
-2023
-2024
-2026
-2027
+
+4121
+4123
+4124
+4126
+4127
+4221
+4223
+4224
+4226
+4227
 11
 
 Altre frutta a guscio, fresche o secche, anche
@@ -186,32 +187,37 @@ sgusciate:
 per la fabbricazione di oli
 Fave di soia, anche frantumate:
 per la fabbricazione dell’olio:
-per l’alimentazione di animali
+per l’alimentazione di animali:
 per la fabbricazione di oli commestibili:
 tramite estrazione
 17
-13
 tramite pressatura
+13
 altri:
 tramite estrazione
 tramite pressatura
 Arachidi non tostate né altrimenti cotte,
-anche sgusciate o frantumate, con guscio:
+anche sgusciate o frantumate:
+con guscio:
 per la fabbricazione dell’olio:
-per l’alimentazione di animali
+per l’alimentazione di animali:
 per la fabbricazione di oli commestibili:
 tramite estrazione
+35
+30
 tramite pressatura
-altre:
+altri:
 tramite estrazione
 tramite pressatura
 sgusciate o frantumate:
 per la fabbricazione dell’olio:
-per l’alimentazione di animali
+per l’alimentazione di animali:
 per la fabbricazione di oli commestibili:
 tramite estrazione
+43
+39.5
 tramite pressatura
-altre:
+altri:
 tramite estrazione
 tramite pressatura
 
@@ -229,25 +235,18 @@ oleosi/estrazione
 82
 
 55
-35
-30
-
 50
 55
 50
 55
 55.5
-
-43
-39,5
-
 52
-55,5
+55.5
 52
-55,5
+55.5
 
-Aggiornato dal n. I dell’O del DFE del 2 mag. 2005 (RU 2005 2153) e del 18 nov. 2009
-in vigore dal 1° gen. 2010 (RU 2009 6359).
+Aggiornato dal n. I delle O del DFE del 2 mag. 2005 (RU 2005 2153), del 18 nov. 2009
+(RU 2009 6359) e dal n. II del 26 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 6497).
 
 3
 
@@ -434,11 +433,11 @@ Base: raffinati
 1024
 1026
 1027
-2021
-2023
-2024
-2026
-2027
+2921
+2923
+2924
+2926
+2927
 3021
 3023
 
@@ -480,7 +479,7 @@ tramite estrazione
 tramite pressatura
 Semi di cotone:
 per la fabbricazione dell’olio:
-per l’alimentazione di animali
+per l’alimentazione di animali:
 per la fabbricazione di oli commestibili:
 tramite estrazione
 tramite pressatura
@@ -573,6 +572,11 @@ Designazione della merce
 6024
 6026
 6027
+7021
+7023
+7024
+7026
+7027
 9113
 9114
 9115
@@ -580,11 +584,6 @@ Designazione della merce
 9117
 9922
 9923
-9924
-9925
-9926
-9993
-9994
 
 6
 
@@ -621,6 +620,15 @@ tramite pressatura
 altri:
 tramite estrazione
 tramite pressatura
+Semi di melone:
+per la fabbricazione dell’olio:
+per l’alimentazione di animali:
+per la fabbricazione di oli commestibili:
+tramite estrazione
+tramite pressatura
+altri:
+tramite estrazione
+tramite pressatura
 Semi di papavero:
 per la fabbricazione dell’olio:
 per l’alimentazione di animali
@@ -630,15 +638,6 @@ tramite pressatura
 tramite estrazione
 tramite pressatura
 Semi di karité:
-per la fabbricazione dell’olio:
-per l’alimentazione di animali
-per la fabbricazione di oli commestibili:
-tramite estrazione
-tramite pressatura
-altri:
-tramite estrazione
-tramite pressatura
-altri:
 per la fabbricazione dell’olio:
 per l’alimentazione di animali
 per la fabbricazione di oli commestibili:
@@ -685,6 +684,15 @@ oleosi/estrazione
 75
 70
 75
+65
+
+50
+45
+
+45
+50
+45
+50
 60
 
 40
@@ -697,17 +705,8 @@ oleosi/estrazione
 65
 
 35
-30
 
 60
-65
-60
-65
-50
-
-50
-
-45
 
 916.112.231
 
@@ -719,10 +718,27 @@ di tariffa
 
 Designazione della merce
 
-9995
-9996
-9997
+9924
+9925
+9926
 
+9983
+9984
+9985
+9986
+9987
+
+tramite pressatura
+altri:
+tramite estrazione
+tramite pressatura
+altri:
+per la fabbricazione dell’olio:
+altri:
+per la fabbricazione dell’olio:
+per l’alimentazione di animali:
+per la fabbricazione di oli commestibili:
+tramite estrazione
 tramite pressatura
 altri:
 tramite estrazione
@@ -737,8 +753,17 @@ Base: raffinati
 Panelli e grumi
 oleosi/estrazione
 
+30
+
+65
+60
+65
+
+65
+50
 45
 
+45
 50
 45
 50
@@ -758,31 +783,36 @@ Designazione della merce
 
 0713.
 
-Legumi da granella,
-interi, non lavorati:
+Legumi da granella, interi,
+non lavorati:
 per usi tecnici
-per la fabbricazione
-di derrate alimentari
+10
+per la fabbricazione di derrate 5
+alimentari:
 
 1012, 1019
 2012, 2019
+
+1001.
+
 3112, 3119
 3212, 3219
 3312, 3319
+3412, 3419
+3512, 3519
 3912, 3919
 4012, 4019
 5013, 5019
-9012, 9019
-1001.
-1070, 9070
+6012, 6019
+9022, 9029
+1940, 9940
+
 1002.
 1003.
 
-0070
-0030
-0040
-0061
-0080
+9040
+9020
+9030
 
 1004.
 
@@ -794,8 +824,10 @@ di derrate alimentari
 
 8
 
-0031
-0050
+9041
+9060
+9021
+9040
 
 Onere
 all’importazione
@@ -803,96 +835,106 @@ in % dell’aliquota di dazio
 per l’alimentazione degli
 animali
 
-Smercio minimo Mancato
-kg/100 della
-raggiungimento
-merce non
-gravato con
-utilizzata per l’ali-l’aliquota
-mentazione
-della voce
+Frumento (grano) e frumento
+segalato:
+per usi tecnici
+10
+Segale:
+per usi tecnici
+Orzo:
+malto poco germogliato o
+per la fabbricazione di malto
+per la fabbricazione di
+succedanei del caffè
+per l’alimentazione umana
+per usi tecnici
+Avena:
+per l’alimentazione umana
+per usi tecnici
+
+Smercio minimo
+in kg per 100 kg
+della merce non
+utilizzata per
+l’alimentazione
 degli animali
 (valori di resa)
 
-10
-5
+Mancato
+raggiungimento
+gravato con
+l’aliquota della
+voce di tariffa
 
 75
 80
-
-Frumento (grano) e frumento
-segalato, denaturati:
-per usi tecnici
-10
-Segale, denaturata:
-per usi tecnici
-10
-Orzo:
-malto poco germogliato o per 50
-la fabbricazione di malto
-per la fabbricazione
-3
-di succedanei del caffè
-per l’alimentazione umana
-23
-per usi tecnici
-15
-Avena:
-per l’alimentazione umana
-18
-per usi tecnici
-25
 
 0713.1011
 0713.2011
 0713.3111
 0713.3211
 0713.3311
+0713.3411
+0713.3511
 0713.3911
 0713.4011
 0713.5012
-0713.9011
+0713.6011
+0713.9021
 
 80
 
-1001.1060,
-9060
+1001.1930,
+9930
+
+10
 
 80
 
-1002.0060
+1002.9030
+
+50
 
 33
 
 1104.2933
 
+3
+
 80
 
-1003.0070
+1003.9050
+
+23
+15
 
 6213
+
 75
 
-1003.0070
-1003.0070
+1003.9050
+1003.9050
+
+18
+25
 
 5014
 60
 
-1004.0040
-1004.0040
+1004.9030
+1004.9030
 
-Aggiornato dal n. II dell’O del DFE del 18 dic. 2002 (RU 2003 131), dal n. I dell’O del
-DFE del 17 mar. 2006 (RU 2006 1137) e dal n. II dell’O del DFE del 25 giu. 2008,
-in vigore dal 1° lug. 2009 (RU 2008 3827).
-In caso di uno smercio minimo inferiore al 15 per cento, per la quantità mancante giusta
-l’art. 4 cpv. 1bis dell’O del 7 dic. 1998 sull’importazione di cereali e di alimenti per
-animali (RU 2002 4060) va pagata posticipatamente l’aliquota di dazio fuori del
-contingente per l’orzo della voce di tariffa 1003.0069.
-In caso di uno smercio minimo inferiore al 15 per cento, per la quantità mancante giusta
-l’art. 4 cpv. 1bis dell’O del 7 dic. 1998 sull’importazione di cereali e di alimenti per
-animali (RU 2002 4060) va pagata posticipatamente l’aliquota di dazio fuori del
-contingente per l’avena della voce di tariffa 1004.0039.
+Aggiornato dal n. II delle O del DFE del 18 dic. 2002 (RU 2003 131), dal n. I del 17 mar.
+2006 (RU 2006 1137), dal n. II del 25 giu. 2008 (RU 2008 3827) e dal n. II del 26 ott.
+2011, in vigore dal 1° gen. 2012 (RU 2011 6497).
+In caso di uno smercio minimo inferiore al 15 per cento, per la quantità mancante
+di cui all’art. 32 cpv. 2 dell’O del 26 ott. 2011 sulle importazioni agricole (RS 916.01)
+dev’essere versata posticipatamente l’aliquota di dazio fuori contingente per l’orzo della
+voce di tariffa 1003.9049.
+In caso di uno smercio minimo inferiore al 15 per cento, per la quantità mancante
+di cui all’art. 32 cpv. 2 dell’O del 26 ott. 2011 sulle importazioni agricole (RS 916.01)
+dev’essere versata posticipatamente l’aliquota di dazio fuori contingente per l’avena della
+voce di tariffa 1004.9029.
 
 916.112.231
 
@@ -911,59 +953,64 @@ per l’alimentazione umana
 per usi tecnici
 10
 Riso:
-riso greggio (riso paddy
-o risone) per la trasformazione
+riso greggio (riso paddy o
+risone) per la trasformazione
 industriale in riso pronto per il
 consumo, per l’alimentazione
 umana
-riso decorticato (riso cargo
-o riso bruno) per la trasformazione industriale in riso pronto
+riso decorticato (riso cargo o
+riso bruno) per la trasformazione industriale in riso pronto
 per il consumo, per
 l’alimentazione umana
 Sorgo a grani:
-per l’alimentazione
-50
-umana
-per scopi tecnici
-3
-Grano saraceno:
-per l’alimentazione
-50
-umana
-per scopi tecnici
-3
-Miglio:
-per l’alimentazione
-50
-umana
-per scopi tecnici
-3
-Scagliola:
-per l’alimentazione
-50
-umana
-per scopi tecnici
-3
-Altri cereali:
-– Triticale:
 per l’alimentazione umana
 50
-per scopi tecnici
-10
-– altro:
-per l’alimentazione
+per usi tecnici
+3
+Grano saraceno:
+per l’alimentazione umana
 50
-umana
-per scopi tecnici
-03
+per usi tecnici
+3
+Miglio:
+per l’alimentazione umana
+50
+per usi tecnici
+3
+Scagliola:
+per l’alimentazione umana
+50
+per usi tecnici
+3
+Fonio (Digitaria spp.):
+per l’alimentazione umana
+50
+per usi tecnici
+3
+Quinoa (Chenopodium
+quinoa):
+per l’alimentazione umana
+50
+per usi tecnici
+3
+Triticale:
+per l’alimentazione umana
+50
+per usi tecnici
+10
+Altri cereali:
+per l’alimentazione umana
+50
+per usi tecnici
+3
 Cereali mondati, per
 l’alimentazione umana:
-di orzo:
-60
 di avena:
 60
 50
 di miglio:
+di orzo:
+60
 
 1006.
 
@@ -974,27 +1021,30 @@ di miglio:
 2090
 
 1007.
-
-0029
-0040
-
 1008.
 
+9029
+9040
 1029
 1040
-2029
-2040
+2929
+2940
 3020
 3040
-9028
-9034
-9059
-9071
+4029
+4040
+5029
+5040
+6039
+6050
 
 1104.
-2120
+
+9027
+9040
 2220
 2922
+2932
 
 15
 
@@ -1004,16 +1054,19 @@ in % dell’aliquota di dazio
 per l’alimentazione degli
 animali
 
-Smercio minimo Mancato
-kg/100 della
-raggiungimento
-merce non
-gravato con
-utilizzata per l’ali-l’aliquota
-mentazione
-della voce
+Smercio minimo
+in kg per 100 kg
+della merce non
+utilizzata per
+l’alimentazione
 degli animali
 (valori di resa)
+
+Mancato
+raggiungimento
+gravato con
+l’aliquota della
+voce di tariffa
 
 5515
 80
@@ -1030,63 +1083,65 @@ degli animali
 1006.2020
 
 20
-
-1007.0030
-
 80
 
-1007.0030
+1007.9030
+1007.9030
 
 20
-
-1008.1030
-
 80
 
 1008.1030
+1008.1030
 
 20
+80
 
 1104.2923
-
-80
-
-1008.2030
+1008.2930
 
 20
-
-1008.3030
-
 80
 
+1008.3030
 1008.3030
 
 20
 80
 
-1008.9033
-1008.9033
+1008.4030
+1008.4030
 
 20
-
-1008.9061
-
 80
 
-1008.9061
+1008.5030
+1008.5030
 
-28
+20
+80
+
+1008.6040
+1008.6040
+
+20
+80
+
+1008.9030
+1008.9030
+
 28
 36
+28
 
-1104.2130
 1104.2230
 1104.2923
+1104.2933
 
-In caso di uno smercio minimo inferiore al 45 per cento, per la quantità mancante giusta
-l’art. 4 cpv. 1bis dell’O del 7 dic. 1998 sull’importazione di cereali e di alimenti per
-animali (RU 2002 4060) va pagata posticipatamente l’aliquota di dazio fuori del
-contingente per il granoturco della voce di tariffa 1005.9029.
+In caso di uno smercio minimo inferiore al 45 per cento, per la quantità mancante
+di cui all’art. 32 cpv. 2 dell’O del 26 ott. 2011 sulle importazioni agricole (RS 916.01)
+dev’essere versata posticipatamente l’aliquota di dazio fuori contingente per il granoturco
+della voce di tariffa 1005.9029.
 
 9
 
@@ -1101,21 +1156,12 @@ Designazione della merce
 1107.
 
 Malto, anche torrefatto:
-per l’alimentazione
-umana
-Fave di soia, anche
-frantumate:
-per la fabbricazione
-di derrate alimentari
-Semi, frutti e spore
-per usi tecnici:
-di vecce e di lupino
-semi di tamarindo
+per l’alimentazione umana
 
 1012, 2012
 
 1201.
-0091
+9091
 1209.
 2912
 9912
@@ -1126,16 +1172,19 @@ in % dell’aliquota di dazio
 per l’alimentazione degli
 animali
 
-Smercio minimo Mancato
-kg/100 della
-raggiungimento
-merce non
-gravato con
-utilizzata per l’ali-l’aliquota
-mentazione
-della voce
+Smercio minimo
+in kg per 100 kg
+della merce non
+utilizzata per
+l’alimentazione
 degli animali
 (valori di resa)
+
+Mancato
+raggiungimento
+gravato con
+l’aliquota della
+voce di tariffa
 
 53
 
@@ -1144,14 +1193,9 @@ degli animali
 1107.1013,
 2013
 
-10
-
 75
 
-1201.0010
-
-10
-10
+1201.9010
 
 80
 80
@@ -1159,14 +1203,25 @@ degli animali
 1209.2911
 1209.9911
 
+Fave di soia, anche
+frantumate:
+per la fabbricazione di derrate 10
+alimentari
+Semi, frutti e spore per usi
+tecnici:
+10
+di vecce e di lupino
+semi di tamarindo
+10
+
 2 Valori di resa dei cereali per l’alimentazione umana
 Voce di tariffa
 
 1101. 0043
 0048
-1102. 1049
-2010
+1102. 2010
 9011
+9044
 9051
 9061
 1103. 1119
@@ -1188,58 +1243,57 @@ Voce di tariffa
 
 Designazione della merce
 
-Farina:
-di spelta
-di frumento (grano) o di frumento segalato
-di segale
-di granoturco
-di triticale
-di riso
-di altri cereali
-Semole e semolini:
-di grano duro
-di altri tipi di frumento (grano)
-di granoturco
-di segale, di frumento segalato o di triticale
-di avena
-di riso
-di frumento (grano, spelta compresa), di segale, di frumento
-segalato o di triticale
-di altri cereali
-Agglomerati in forma di pellets:
-di frumento (grano)
-di segale, di frumento segalato o di triticale
-di altri cereali
-Cereali schiacciati o in fiocchi:
-di avena
-di frumento (grano), di segale, di frumento segalato o di
-triticale
-di orzo
-
 Onere all’importazione in per cento
 per 100 kg di
 merce grezza
 
+Farina:
+di spelta
 52.5
 75.0
-75.0
+di frumento (grano) o di frumento segalato
+di granoturco
 70.0
+di triticale:
 75.0
+75.0
+di segale
+di riso
 76.0
+di altri cereali
 75.0
+Semole e semolini:
 64.0
+di grano duro
+di altri tipi di frumento (grano)
 75.0
 50.0
+di granoturco
+di segale, di frumento segalato o di triticale
 75.0
+di avena
 62.0
+di riso
 70.0
 75.0
+di frumento (grano, spelta compresa), di segale, di frumento
+segalato o di triticale
+di altri cereali
+75.0
+Agglomerati in forma di pellets:
+di frumento (grano)
 75.0
 75.0
+di segale, di frumento segalato o di triticale
+di altri cereali
 75.0
-75.0
+Cereali schiacciati o in fiocchi:
+di avena
 60.0
+di frumento (grano), di segale, di frumento segalato o di
 75.0
+triticale
+di orzo
 70.0
 
 Agevolazioni doganali applicabili agli alimenti per animali
@@ -1347,26 +1401,26 @@ Piselli proteici
 Frumento
 Orzo
 Avena
-Granturco
+Granoturco
 Rotture di riso
 Altri alimenti per animali
 Grassi
 Melassa
 Crusche
-Glutine di granturco
+Glutine di granoturco
 Residui solidi di soia
-Residui solidi o panelli di soia
+Residui solidi o panelli di colza
 Premiscele
 Amidi e fecole
 
 0713.1011
-1001.9060
-1003.0070
-1004.0040
-1005.9030
-1006.4020
+1001.9939
+1003.9059
+1004.9039
+1005.9039
+1006.4029
 1107.1013
-1502.0012
+1502.1011
 1703.9091
 2302.3020
 2303.1018
@@ -1400,7 +1454,8 @@ Totale
 100.00
 
 Introdotto dal n. II dell’O del DFE del 9 giu. 2006 (RU 2006 2523, 2010 509). Aggiornato
-dal n. I dell'O del DFE del 16 nov. 2009, in vigore dal 1° dic. 2009 (RU 2009 5881.
+dal n. I delle O del DFE del 16 nov. 2009 (RU 2009 5881) e dal n. II del 26 ott. 2011, in
+vigore dal 1° gen. 2012 (RU 2011 6497).
 
 916.112.231
 

@@ -4,8 +4,8 @@ sr: "916.112.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234"
 title: "Ordonnance du DEFR du 7 décembre 1998 sur les régimes douaniers préférentiels, les valeurs de rendement et les recettes standard"
 lang: "fr"
-version: "2010-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20100715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20100715-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,12 +13,11 @@ format: "pdf"
 Ordonnance du DFE
 sur les régimes douaniers préférentiels,
 les valeurs de rendement et les recettes standard1
-du 7 décembre 1998 (Etat le 15 juillet 2010)
+du 7 décembre 1998 (Etat le 1er janvier 2012)
 
 Le Département fédéral de l’économie,
 vu l’art. 20, al. 6, de la loi du 29 avril 1998 sur l’agriculture2,
-vu les art. 5b, al. 5, et 22b, al. 3 et 4, de l’ordonnance du 7 décembre 1998 sur
-les importations agricoles3,4
+vu les art. 6, al. 5, et 28, al. 3 et 4, de l’ordonnance du 26 octobre 2011 sur les importations agricoles3,4
 arrête:
 Art. 15
 
@@ -46,8 +45,8 @@ RS 910.1
 3
 RS 916.01
 4
-Nouvelle teneur selon le ch. I de l’O du DFE du 25 juin 2008, en vigueur depuis le
-1er juillet 2009 (RO 2008 3827).
+Nouvelle teneur selon le ch. I de l’O du DFE du 26 oct. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6497).
 5
 Nouvelle teneur selon le ch. I de l’O du DFE du 22 juin 2010, en vigueur depuis le
 15 juillet 2010 (RO 2010 2857).
@@ -150,21 +149,21 @@ Base: raffinées
 3120
 3220
 1201.
-0021
-0023
-0024
-0026
-0027
+9021
+9023
+9024
+9026
+9027
 1202.
-1021
-1023
-1024
-1026
-1027
-2021
-2023
-2024
-2026
+
+4121
+4123
+4124
+4126
+4127
+4221
+4223
+4224
 11
 
 Autres fruits à coques, frais ou secs, même sans leurs
@@ -191,8 +190,9 @@ par pressage
 autres:
 par extraction
 par pressage
-Arachides non grillées ni autrement cuites, même
-décortiquées ou concassées:
+Arachides non grillées ni autrement cuites,
+même décortiquées ou concassées:
+en coques:
 pour la fabrication d’huile:
 pour l’alimentation des animaux
 pour la fabrication d’huile comestible:
@@ -203,16 +203,14 @@ par pressage
 autres:
 par extraction
 par pressage
-décortiquées, ou concassées:
-pour la fabrication d’huile
+décortiquées, même concassées:
+pour la fabrication d’huile:
 pour l’alimentation des animaux
-pour la fabrication d’huile comestible
+pour la fabrication d’huile comestible:
 par extraction
 43
 par pressage
-39,5
-autres:
-par extraction
+39.5
 
 Tourteaux
 pression/
@@ -234,13 +232,13 @@ extraction
 55
 50
 55
-55,5
+55.5
 52
-55,5
-52
+55.5
 
-Mise à jour selon le ch. I des O du DFE du 2 mai 2005 (RO 2005 2153) et du 18 nov.
-2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6359).
+Mise à jour selon le ch. I des O du DFE du 2 mai 2005 (RO 2005 2153), du 18 nov. 2009
+(RO 2009 6359) et le ch. II de l’O du DFE du 26 oct. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6497).
 
 3
 
@@ -259,7 +257,8 @@ marchandise brute
 Huiles/graisses
 Base: raffinées
 
-2027
+4226
+4227
 1203.
 0021
 0023
@@ -289,10 +288,11 @@ Base: raffinées
 9023
 9024
 9026
-9027
 
 4
 
+autres:
+par extraction
 par pressage
 Coprah:
 pour la fabrication d’huile:
@@ -352,14 +352,13 @@ par pressage
 32
 autres:
 par extraction
-par pressage
-Graines de colza:
 
 Tourteaux
 pression/
 extraction
 
-55,5
+52
+55.5
 41
 37
 41
@@ -386,7 +385,6 @@ extraction
 58
 63
 58
-63
 
 916.112.231
 
@@ -404,6 +402,7 @@ marchandise brute
 Huiles/graisses
 Base: raffinées
 
+9027
 9051
 9053
 9054
@@ -427,13 +426,14 @@ Base: raffinées
 1024
 1026
 1027
-2021
-2023
-2024
-2026
-2027
-3021
+2921
+2923
+2924
+2926
+2927
 
+par pressage
+Graines de colza:
 pour la fabrication d’huile:
 pour l’alimentation des animaux
 pour la fabrication d’huile comestible:
@@ -481,14 +481,12 @@ par pressage
 autres:
 par extraction
 par pressage
-Graines de ricin:
-pour la fabrication d’huile:
-pour l’alimentation des animaux
 
 Tourteaux
 pression/
 extraction
 
+63
 58
 42
 37
@@ -524,7 +522,7 @@ extraction
 58
 53
 58
-58
+80
 
 20
 15
@@ -533,7 +531,6 @@ extraction
 80
 75
 80
-55
 
 5
 
@@ -542,6 +539,17 @@ extraction
 Numéro
 du tarif
 
+Agriculture
+
+Désignation de la marchandise
+
+Charges sur les importations
+Rendement par 100 kg de
+marchandise brute
+Huiles/graisses
+Base: raffinées
+
+3021
 3023
 3024
 3026
@@ -561,23 +569,20 @@ du tarif
 6024
 6026
 6027
+7021
+7023
+7024
+7026
+7027
 9113
 9114
 9115
-9116
-9117
-9922
-9923
-9924
-9925
-9926
 
 6
 
-Agriculture
-
-Désignation de la marchandise
-
+Graines de ricin:
+pour la fabrication d’huile:
+pour l’alimentation des animaux
 pour la fabrication d’huile comestible:
 par extraction
 par pressage
@@ -611,6 +616,15 @@ par pressage
 autres:
 par extraction
 par pressage
+Graines de melon:
+pour la fabrication d’huile:
+pour l’alimentation des animaux
+pour la fabrication d’huile comestible:
+par extraction
+par pressage
+autres:
+par extraction
+par pressage
 Graines de pavot:
 pour la fabrication d’huile:
 pour l’alimentation des animaux
@@ -618,29 +632,12 @@ pour la fabrication d’huile comestible:
 par extraction
 par pressage
 autres:
-par extraction
-par pressage
-Graines de karité:
-pour la fabrication d’huile:
-pour l’alimentation des animaux
-pour la fabrication d’huile comestible:
-par extraction
-par pressage
-autres:
-par extraction
-par pressage
-autres:
-
-Charges sur les importations
-Rendement par 100 kg de
-marchandise brute
-Huiles/graisses
-Base: raffinées
 
 Tourteaux
 pression/
 extraction
 
+55
 45
 40
 
@@ -675,6 +672,15 @@ extraction
 75
 70
 75
+65
+
+50
+45
+
+45
+50
+45
+50
 60
 
 40
@@ -682,17 +688,6 @@ extraction
 
 55
 60
-55
-60
-65
-
-35
-30
-
-60
-65
-60
-65
 
 916.112.231
 
@@ -710,12 +705,32 @@ marchandise brute
 Huiles/graisses
 Base: raffinées
 
-9993
-9994
-9995
-9996
-9997
+9116
+9117
+9922
+9923
+9924
+9925
+9926
+9983
+9984
+9985
+9986
+9987
 
+par extraction
+par pressage
+Graines de karité:
+pour la fabrication d’huile:
+pour l’alimentation des animaux
+pour la fabrication d’huile comestible:
+par extraction
+par pressage
+autres:
+par extraction
+par pressage
+autres:
+pour la fabrication d’huile:
 pour l’alimentation des animaux
 pour la fabrication d’huile comestible:
 par extraction
@@ -728,7 +743,18 @@ Tourteaux
 pression/
 extraction
 
+55
+60
 65
+35
+30
+
+60
+65
+60
+65
+65
+
 50
 45
 
@@ -751,21 +777,42 @@ Numéro du tarif
 
 Désignation de la marchandise
 
-Légumes à cosse, écossés ou
-non:
-1012, 1019 pour usages techniques
-2012, 2019 pour la fabrication de
-denrées alimentaires
+0713.
+1012, 1019
+2012, 2019
 3112, 3119
 3212, 3219
 3312, 3319
+3412, 3419
+3512, 3519
 3912, 3919
 4012, 4019
 5013, 5019
-9012, 9019
+6012, 6019
+9022, 9029
 1001.
-Froment (blé) et méteil:
-1070, 9070 pour usages techniques
+1002.
+1003.
+
+1940, 9940
+9040
+9020
+9030
+9041
+9060
+
+1004.
+
+12
+
+13
+
+14
+
+8
+
+9021
+9040
 
 Charges lors de
 l’importation en
@@ -789,47 +836,35 @@ animaux
 (valeurs de
 rendement)
 
+Légumes à cosse, écossés ou
+non:
+pour usages techniques
+pour la fabrication de denrées
+alimentaires
+
 10
 5
 
 75
 80
 
-0713.
+Froment (blé) et méteil:
+pour usages techniques
 
-1002.
-1003.
-
-0070
-0030
-0040
-0061
-0080
-
-1004.
-
-12
-
-13
-
-14
-
-8
-
-0031
-0050
+10
 
 0713.1011
 0713.2011
 0713.3111
 0713.3211
 0713.3311
+0713.3411
+0713.3511
 0713.3911
 0713.4011
 0713.5012
-0713.9011
-
-10
+0713.6011
+0713.9021
 
 Seigle:
 pour usages techniques
@@ -837,10 +872,11 @@ pour usages techniques
 Orge:
 prémaltée ou pour la fabrication 50
 d’orge prémaltée
-pour la fabrication de succédanés 3
-du café
+pour la fabrication de
+3
+succédanés du café
 pour l’alimentation humaine
-57
+23
 pour usages techniques
 15
 Avoine:
@@ -851,12 +887,12 @@ pour usages techniques
 
 80
 
-1001.1060,
-9060
+1001.1930,
+9930
 
 80
 
-1002.0060
+1002.9030
 
 33
 
@@ -864,31 +900,30 @@ pour usages techniques
 
 80
 
-1003.0070
+1003.9050
 
 6213
 75
 
-1003.0070
-1003.0070
+1003.9050
+1003.9050
 
 5014
 60
 
-1004.0040
-1004.0040
+1004.9030
+1004.9030
 
 Mise à jour selon le ch. II de l’O du DFE du 18 déc. 2002 (RO 2003 131), le ch. I de
-l’O du DFE du 17 mars 2006 (RO 2006 1137) et le ch. II de l'O du 25 juin 2008,
-en vigueur depuis le 1er juillet 2009 (RO 2008 3827).
-Si la quantité minimale selon l’art. 4, al. 1bis, de l’O du 7 déc. 1998 sur l’importation de
-céréales et de matières fourragères (RO 2002 4060) est inférieure à 15 %, le taux hors
-contingent prévu pour l’orge au no 1003.0069 du tarif douanier devra être versé
-ultérieurement.
-Si la quantité minimale selon l’art. 4, al. 1bis, de l’O du 7 déc. 1998 sur l’importation de
-céréales et de matières fourragères (RO 2002 4060) est inférieure à 15 %, le taux hors
-contingent prévu pour l’avoine no 1004.0039 du tarif douanier devra être versé
-ultérieurement.
+l’O du DFE du 17 mars 2006 (RO 2006 1137), le ch. II de l'O du 25 juin 2008
+(RO 2008 3827) et le ch. II de l’O du DFE du 26 oct. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6497).
+Si la quantité minimale selon l’art. 32, al. 2, de l’O du 26 oct. 2011 sur les importations
+agricoles (RS 916.01) est inférieure à 15 % le taux hors contingent prévu pour l’orge au
+no 1003.9049 du tarif douanier devra être versé ultérieurement.
+Si la quantité minimale selon l’art. 32, al. 2, de l’O du 26 oct. 2011 sur les importations
+agricoles (RS 916.01) est inférieure à 15 % le taux hors contingent prévu pour l’avoine au
+no 1004.9029 du tarif douanier devra être versé ultérieurement.
 
 916.112.231
 
@@ -912,10 +947,7 @@ transformation industrielle en riz
 prêt à la consommation pour
 l’alimentation humaine
 Riz décortiqué (riz cargo ou riz
-brun) pour transformation
-industrielle en riz prêt à la
-consommation pour
-l’alimentation humaine
+brun) pour transformation industrielle en riz prêt à la consommation pour l’alimentation humaine
 Sorgho à grains:
 pour l’alimentation humaine
 50
@@ -936,13 +968,22 @@ pour l’alimentation humaine
 50
 pour usages techniques
 3
-Autres céréales:
-– Triticale:
+Fonio (Digitaria spp.):
+pour l’alimentation humaine
+50
+pour usages techniques
+3
+Quinoa (Chenopodium quinoa):
+pour l’alimentation humaine
+50
+pour usages techniques
+3
+Triticale:
 pour l’alimentation humaine
 50
 pour usages techniques
 10
-– autres:
+Autres céréales:
 pour l’alimentation humaine
 50
 pour usages techniques
@@ -950,11 +991,9 @@ pour usages techniques
 Grains de céréales autrement
 travaillés, pour l’alimentation
 humaine:
-d’orge:
+d’avoine
 60
-d’avoine:
-60
-de millet:
+de millet
 50
 
 1006.
@@ -968,24 +1007,26 @@ de millet:
 1007.
 1008.
 
-0029
-0040
+9029
+9040
 1029
 1040
-2029
-2040
+2929
+2940
 3020
 3040
-9028
-9034
-9059
-9071
+4029
+4040
+5029
+5040
+6039
+6050
+9027
+9040
 
 1104.
-2120
 2220
 2922
-
 15
 
 Charges lors de
@@ -1027,8 +1068,8 @@ rendement)
 20
 80
 
-1007.0030
-1007.0030
+1007.9030
+1007.9030
 
 20
 80
@@ -1040,7 +1081,7 @@ rendement)
 80
 
 1104.2923
-1008.2030
+1008.2930
 
 20
 80
@@ -1051,58 +1092,49 @@ rendement)
 20
 80
 
-1008.9033
-1008.9033
+1008.4030
+1008.4030
 
 20
 80
 
-1008.9061
-1008.9061
+1008.5030
+1008.5030
 
-28
+20
+80
+
+1008.6040
+1008.6040
+
+20
+80
+
+1008.9030
+1008.9030
+
 28
 36
 
-1104.2130
 1104.2230
 1104.2923
 
-Si la quantité minimale selon l’art. 4, al. 1bis, de l’O du 7 déc. 1998 sur l’importation de
-céréales et de matières fourragères (RO 2002 4060) est inférieure à 45 %, le taux hors
-contingent prévu pour le maïs au no 1005.9029 du tarif douanier devra être versé
-ultérieurement.
+Si la quantité minimale selon l’art. 32, al. 2, de l’O du 26 oct. 2011 sur les importations
+agricoles (RS 916.01) est inférieure à 45 %, le taux hors contingent prévu pour le maïs au
+no 1005.9029 du tarif douanier devra être versé ultérieurement.
 
 9
 
 916.112.231
 
-Numéro du tarif
-
 Agriculture
 
-Désignation de la marchandise
+Numéro du tarif
 
 1107.
-
-Malt, même torréfié:
-1012, 2012 pour l’alimentation humaine
-
 1201.
 
-Fèves de soja, même
-concassées:
-pour la fabrication de
-denrées alimentaires
-Graines, fruits et spores, pour
-usages techniques:
-de vesces et de lupins
-graines de tamarins
-
-0091
-1209.
-2912
-9912
+Désignation de la marchandise
 
 Charges lors de
 l’importation en
@@ -1126,6 +1158,21 @@ animaux
 (valeurs de
 rendement)
 
+2932
+
+d’orge
+
+60
+
+28
+
+1104.2933
+
+1012, 2012
+
+Malt, même torréfié:
+pour l’alimentation humaine
+
 53
 
 33
@@ -1133,14 +1180,9 @@ rendement)
 1107.1013,
 2013
 
-10
-
 75
 
-1201.0010
-
-10
-10
+1201.9010
 
 80
 80
@@ -1148,14 +1190,31 @@ rendement)
 1209.2911
 1209.9911
 
+9091
+
+1209.
+2912
+9912
+
+Fèves de soja, même concassées:
+pour la fabrication de denrées
+10
+alimentaires
+Graines, fruits et spores,
+pour usages techniques:
+10
+de vesces et de lupins
+Graines de tamarins
+10
+
 2 Valeurs de rendement des céréales destinées à l’alimentation humaine
 Numéro du tarif
 
 1101. 0043
 0048
-1102. 1049
-2010
+1102. 2010
 9011
+9044
 9051
 9061
 1103. 1119
@@ -1177,9 +1236,9 @@ Désignation de la marchandise
 Farine:
 d’épeautre
 de froment (blé) ou de méteil
-de seigle
 de maïs
 de triticale
+de seigle
 de riz
 d’autres céréales
 Gruaux et semoule:
@@ -1203,8 +1262,8 @@ marchandise brute
 
 52.5
 75.0
-75.0
 70.0
+75.0
 75.0
 76.0
 75.0
@@ -1322,8 +1381,8 @@ Numéro du tarif
 
 Pourcentage
 conformément à la
-recette standard pour la
-taxation douanière
+recette standard pour
+la taxation douanière
 %
 
 Pois protéagineux
@@ -1344,13 +1403,13 @@ Prémélanges
 Amidons et fécules
 
 0713.1011
-1001.9060
-1003.0070
-1004.0040
-1005.9030
-1006.4020
+1001.9939
+1003.9059
+1004.9039
+1005.9039
+1006.4029
 1107.1013
-1502.0012
+1502.1011
 1703.9091
 2302.3020
 2303.1018
@@ -1386,8 +1445,8 @@ Total
 100.00
 
 Introduite par le ch. II de l’O du DFE du 9 juin 2006 (RO 2006 2523, 2010 509).
-Mise à jour selon le ch. I de l'O du DFE du 16 nov. 2009, en vigueur depuis le
-1er déc. 2009 (RO 2009 5881).
+Nouvelle teneur selon le ch. II de l’O du DFE du 26 oct. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6497).
 
 Régime douanier préférentiel accordé aux aliments pour animaux
 et aux oléagineux
