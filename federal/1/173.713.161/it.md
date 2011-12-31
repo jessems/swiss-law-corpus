@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/825"
 title: "Regolamento del 31 agosto 2010 sull'organizzazione del Tribunale penale federale (Regolamento sull'organizzazione del TPF, ROTPF)"
 short: "ROTPF"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/825/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-825-20110101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/825/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-825-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Regolamento
 sull’organizzazione del Tribunale penale federale
 (Regolamento sull’organizzazione del TPF, ROTPF)
-del 31 agosto 2010 (Stato 1° gennaio 2011)
+del 31 agosto 2010 (Stato 1° gennaio 2012)
 
 Il Tribunale penale federale,
 visti gli articoli 51 e 53 capoverso 2 lettera a della legge federale del 19 marzo 20101
@@ -379,14 +379,14 @@ cancelliere eventualmente coadiuvante. In caso di impedimento, firma il presiden
 della corte o un altro membro del Tribunale; nelle procedure dinanzi ad un’autorità
 giudicante monocratica, la supplenza del cancelliere è effettuata da un altro cancelliere.
 
-Sezione 2: Corti penali
+Sezione 2: Corte penale5
 Art. 18
 
-Compiti delle corti penali
+Compiti della Corte penale6
 
-1 Alle corti penali competono i compiti loro assegnati dall’articolo 35 LOAP o da
+1 Alla Corte penale competono i compiti assegnatile dall’articolo 35 LOAP o da
 
-altre leggi federali.
+altre leggi federali.7
 2 La
 
 Corte penale giudica in composizione monocratica o quale collegio di tre
@@ -397,30 +397,37 @@ preceduta da un dibattimento può essere presa mediante circolazione degli atti 
 caso d’unanimità e se nessun membro né il cancelliere del collegio giudicante chiede
 la seduta di discussione.
 
-Sezione 3: Corti dei reclami penali
-Art. 19
-
-Compiti delle corti dei reclami penali
-
-1 Alla I Corte dei reclami penali competono i compiti di cui agli articoli 37 capo-
-
-versi 1 e 2 lettere b e d–g nonché 65 capoverso 3 LOAP.
-2 Alla II Corte dei reclami penali competono i compiti di cui all’articolo 37 capo-
-
-verso 2 lettere a e c LOAP.
 4
+5
+6
+7
 
 6
 
 RS 312.0
+Nuovo testo giusta il n. I dell'O del 23 ago. 2011, in vigore dal 1° gen. 2012
+(RU 2011 4495).
+Nuovo testo giusta il n. I dell'O del 23 ago. 2011, in vigore dal 1° gen. 2012
+(RU 2011 4495).
+Nuovo testo giusta il n. I dell'O del 23 ago. 2011, in vigore dal 1° gen. 2012
+(RU 2011 4495).
 
 R sull’organizzazione del TPF
 
 173.713.161
 
+Sezione 3: Corte dei reclami penali8
+Art. 19
+
+Compiti della Corte dei reclami penali9
+
+1 Alla Corte dei reclami penali competono i compiti assegnatile dagli articoli 37 e 65
+
+capoverso 3 LOAP o da altre leggi federali.10
+2 ...11
 3 La Corte dei reclami penali giudica nella composizione di tre giudici, nella misura
 
-in cui non è competente la direzione della procedura (art. 395 CPP5 e 38 LOAP).
+in cui non è competente la direzione della procedura (art. 395 CPP12 e 38 LOAP).
 Essa può prendere decisioni mediante circolazione degli atti in caso d’unanimità e se
 nessun membro né il cancelliere del collegio giudicante chiede la seduta di discussione.
 
@@ -446,54 +453,67 @@ della giustizia
 
 1 Secondo l’articolo 64 LOAP e le eccezioni ivi elencate si applica per analogia
 
-l’ordinanza del 24 maggio 20066 sulla trasparenza.
+l’ordinanza del 24 maggio 200613 sulla trasparenza.
 2 Il segretario generale può permettere l’accesso a un documento relativo all’ammi-
 
-nistrazione della giustizia conformemente alla legge del 17 dicembre 20047 sulla
-trasparenza. Di regola, le richieste devono essere presentate per iscritto. Il richiedente deve firmare una nota che attesta la concessione del permesso d’accesso.
-3 Se l’accesso è limitato, rinviato o rifiutato, il segretario generale ne informa il
+nistrazione della giustizia conformemente alla legge del 17 dicembre 200414 sulla
 
-richiedente mediante decisione soggetta a ricorso ai sensi dell’articolo 5 della legge
-federale del 20 dicembre 19688 sulla procedura amministrativa. Non vi è nessuna
-procedura di conciliazione. La possibilità d’interporre ricorso è disciplinata dagli
-articoli 82–89 della legge del 17 giugno 20059 sul Tribunale federale.
-4 Per la riscossione degli emolumenti sono applicabili le disposizioni del regola-
-
-mento del 31 marzo 200610 sulle tasse amministrative del Tribunale federale. Se
-quest’ultima non contiene nessuna disposizione, gli emolumenti sono stabiliti
-secondo il tariffario allegato all’ordinanza del 24 maggio 2006 sulla trasparenza.
-5
-6
-7
 8
 9
 10
+11
+12
+13
+14
 
+Nuovo testo giusta il n. I dell'O del 23 ago. 2011, in vigore dal 1° gen. 2012
+(RU 2011 4495).
+Nuovo testo giusta il n. I dell'O del 23 ago. 2011, in vigore dal 1° gen. 2012
+(RU 2011 4495).
+Nuovo testo giusta il n. I dell'O del 23 ago. 2011, in vigore dal 1° gen. 2012
+(RU 2011 4495).
+Abrogato dal n. I dell'O del 23 ago. 2011, con effetto dal 1° gen. 2012 (RU 2011 4495).
 RS 312.0
 RS 152.31
 RS 152.3
-RS 172.021
-RS 173.110
-RS 173.110.210.2
 
 7
 
 173.713.161
-Art. 23
 
 Autorità giudiziarie federali
 
+trasparenza. Di regola, le richieste devono essere presentate per iscritto. Il richiedente deve firmare una nota che attesta la concessione del permesso d’accesso.
+3 Se l’accesso è limitato, rinviato o rifiutato, il segretario generale ne informa il
+
+richiedente mediante decisione soggetta a ricorso ai sensi dell’articolo 5 della legge
+federale del 20 dicembre 196815 sulla procedura amministrativa. Non vi è nessuna
+procedura di conciliazione. La possibilità d’interporre ricorso è disciplinata dagli
+articoli 82–89 della legge del 17 giugno 200516 sul Tribunale federale.
+4 Per la riscossione degli emolumenti sono applicabili le disposizioni del regola-
+
+mento del 31 marzo 200617 sulle tasse amministrative del Tribunale federale. Se
+quest’ultima non contiene nessuna disposizione, gli emolumenti sono stabiliti
+secondo il tariffario allegato all’ordinanza del 24 maggio 2006 sulla trasparenza.
+Art. 23
+
 Diritto previgente: abrogazione
 
-Il regolamento del Tribunale penale federale del 20 giugno 200611 è abrogato.
+Il regolamento del Tribunale penale federale del 20 giugno 200618 è abrogato.
 Art. 24
 
 Entrata in vigore
 
 Il presente regolamento entra in vigore il 1° gennaio 2011.
 
-11
+15
+16
+17
+18
 
 8
 
+RS 172.021
+RS 173.110
+RS 173.110.210.2
 [RU 2006 4459, 2008 2115]

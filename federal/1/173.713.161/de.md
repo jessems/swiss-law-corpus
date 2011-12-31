@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/825"
 title: "Organisationsreglement vom 31. August 2010 für das Bundesstrafgericht (Organisationsreglement BStGer, BStGerOR)"
 short: "BStGerOR"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/825/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-825-20110101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/825/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-825-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für das Bundesstrafgericht
 173.713.161
 
 (Organisationsreglement BStGer, BStGerOR)1
-vom 31. August 2010 (Stand am 1. Januar 2011)
+vom 31. August 2010 (Stand am 1. Januar 2012)
 
 Das Bundesstrafgericht,
 gestützt auf die Artikel 51 und 53 Absatz 2 Buchstabe a des Bundesgesetzes
@@ -53,11 +53,6 @@ einer Richterin im Sinne von Artikel 50 Absatz 2 StBOG und den Entscheid
 zur Fortsetzung der gegen einen Richter oder eine Richterin bereits angeordneten Haft oder betreffend Vorladungen zu Verhandlungen im Sinne von
 Artikel 50 Absatz 3 StBOG;
 
-c.
-
-die Wahl von höchstens drei weiteren Richtern und Richterinnen als Mitglieder der Verwaltungskommission im Sinne von Artikel 54 Absatz 3
-StBOG.
-
 AS 2010 5809
 1
 AS 2011 633
@@ -67,8 +62,12 @@ SR 173.71
 1
 
 173.713.161
+c.
 
 Eidgenössische richterliche Behörden
+
+die Wahl von höchstens drei weiteren Richtern und Richterinnen als Mitglieder der Verwaltungskommission im Sinne von Artikel 54 Absatz 3
+StBOG.
 
 3 Jedes Gerichtsmitglied kann beim Präsidium unter Angabe des Gegenstandes die
 
@@ -127,13 +126,13 @@ b.
 die Anstellung und Entlassung der übrigen Angestellten (Art. 54 Abs. 4
 StBOG) auf Antrag des Generalsekretariats;
 
-c.
-
-sämtliche personellen Angelegenheiten der Gerichtsmitglieder und der Angestellten, soweit sie nicht an das Präsidium oder das Generalsekretariat delegiert sind;
-
 Organisationsreglement BStGer
 
 173.713.161
+
+c.
+
+sämtliche personellen Angelegenheiten der Gerichtsmitglieder und der Angestellten, soweit sie nicht an das Präsidium oder das Generalsekretariat delegiert sind;
 
 d.
 
@@ -203,18 +202,16 @@ c.
 
 die Einberufung des Gesamtgerichts und der Verwaltungskommission sowie
 der Entscheid über die Anwendung des Zirkulationsverfahrens;
+3
 
+173.713.161
 d.
+
+Eidgenössische richterliche Behörden
 
 die Erledigung der ihm oder ihr von der Verwaltungskommission übertragenen Geschäfte.
 
 2 Die Unterschriftsbefugnis richtet sich nach Artikel 11.
-
-3
-
-173.713.161
-
-Eidgenössische richterliche Behörden
 
 4. Abschnitt: Das Generalsekretariat
 Art. 9
@@ -275,7 +272,6 @@ tin fallen, zeichnet dieser oder diese allein.
 3 In den übrigen Verwaltungsangelegenheiten zeichnet der Generalsekretär oder die
 
 Generalsekretärin allein. Gleiches gilt für die Stellvertretung in ihrem Aufgabenbereich.
-
 4
 
 Organisationsreglement BStGer
@@ -335,10 +331,6 @@ Spruchkörper und Geschäftsverteilung
 1 Die Kammerpräsidenten und -präsidentinnen verteilen die Geschäfte und bestim-
 
 men die Zusammensetzung des Spruchkörpers und dessen Vorsitz.
-2 Bei der Zuteilung der Geschäfte und der Bildung der Spruchkörper berücksichtigen
-
-sie namentlich die folgenden Kriterien: Sprache des Geschäfts, Beschäftigungsgrad
-der Richter und Richterinnen, Belastung durch die Mitarbeit in Gerichtsgremien,
 
 3
 4
@@ -352,6 +344,10 @@ SR 312.0
 
 Eidgenössische richterliche Behörden
 
+2 Bei der Zuteilung der Geschäfte und der Bildung der Spruchkörper berücksichtigen
+
+sie namentlich die folgenden Kriterien: Sprache des Geschäfts, Beschäftigungsgrad
+der Richter und Richterinnen, Belastung durch die Mitarbeit in Gerichtsgremien,
 fachliche Eignung, Mitwirkung an früheren Entscheiden im gleichen Sachgebiet,
 Bezug zu anderen Fällen und Abwesenheiten.
 3 Der Kammerpräsident oder die Kammerpräsidentin kann einen Einzelrichter oder
@@ -393,15 +389,6 @@ Einzelrichterverfahren kann der Gerichtsschreiber oder die Gerichtsschreiberin
 durch einen andern Gerichtsschreiber oder eine andere Gerichtsschreiberin vertreten
 werden.
 
-2. Abschnitt: Strafkammern
-Art. 18
-
-Aufgaben der Strafkammern
-
-1 Den Strafkammern obliegen die Aufgaben, die ihnen nach Artikel 35 StBOG oder
-
-nach anderen Bundesgesetzen zugewiesen sind.
-
 5
 
 6
@@ -412,6 +399,13 @@ Organisationsreglement BStGer
 
 173.713.161
 
+2. Abschnitt: Aufgaben der Strafkammer6
+Art. 18
+
+Aufgaben der Strafkammer7
+
+1 Der Strafkammer obliegen die Aufgaben, die ihr nach Artikel 35 StBOG oder nach
+anderen Bundesgesetzen zugewiesen sind.8
 2 Die Strafkammer urteilt in der Einzelrichterbesetzung oder in der Besetzung mit
 
 drei Richtern oder Richterinnen im Sinne von Artikel 36 StBOG.
@@ -420,23 +414,52 @@ drei Richtern oder Richterinnen im Sinne von Artikel 36 StBOG.
 keine Hauptverhandlung vorangehen muss, kann auf dem Zirkulationsweg gefällt
 werden, wenn sich Einstimmigkeit ergibt und weder ein Mitglied noch der Gerichtsschreiber oder die Gerichtsschreiberin des Spruchkörpers die Beratung verlangt.
 
-3. Abschnitt: Beschwerdekammern
+3. Abschnitt: Beschwerdekammer9
 Art. 19
 
-Aufgaben der Beschwerdekammern
+Aufgaben der Beschwerdekammer10
 
-1 Der I. Beschwerdekammer obliegen die Aufgaben, die ihr nach den Artikeln 37
+1 Der Beschwerdekammer obliegen die Aufgaben, die ihr nach den Artikeln 37 und
 
-Absätze 1 und 2 Buchstaben b und d–g und 65 Absatz 3 StBOG zugewiesen sind.
-2 Der II. Beschwerdekammer obliegen die Aufgaben, die ihr nach Artikel 37 Ab-
-
-satz 2 Buchstaben a und c StBOG zugewiesen sind.
+65 Absatz 3 StBOG sowie weiteren Bundesgesetzen zugewiesen sind.11
+2 …12
 3 Die
 
 Beschwerdekammer entscheidet in der Besetzung mit drei Richtern oder
-Richterinnen, soweit nicht die Verfahrensleitung zuständig ist (Art. 395 StPO6 bzw.
+Richterinnen, soweit nicht die Verfahrensleitung zuständig ist (Art. 395 StPO13 bzw.
 Art. 38 StBOG). Sie kann auf dem Zirkulationsweg entscheiden, wenn sich Einstimmigkeit ergibt und weder ein Mitglied noch der Gerichtsschreiber oder die
 Gerichtsschreiberin des Spruchkörpers die Beratung verlangt.
+
+6
+7
+8
+9
+10
+11
+12
+13
+
+Fassung gemäss Ziff. I der V vom 23. Aug. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4495).
+Fassung gemäss Ziff. I der V vom 23. Aug. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4495).
+Fassung gemäss Ziff. I der V vom 23. Aug. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4495).
+Fassung gemäss Ziff. I der V vom 23. Aug. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4495).
+Fassung gemäss Ziff. I der V vom 23. Aug. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4495).
+Fassung gemäss Ziff. I der V vom 23. Aug. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4495).
+Aufgehoben durch Ziff. I der V vom 23. Aug. 2011, mit Wirkung seit 1. Jan. 2012
+(AS 2011 4495).
+SR 312.0
+
+7
+
+173.713.161
+
+Eidgenössische richterliche Behörden
 
 2. Titel: Gerichtsbetrieb
 Art. 20
@@ -452,57 +475,36 @@ Zu den öffentlichen Sitzungen des Gerichts erscheinen die Gerichtsmitglieder, d
 Gerichtsschreiber und -schreiberinnen sowie die Vertreter und Vertreterinnen der
 Parteien in dunkler und dezenter Kleidung.
 
-6
-
-SR 312.0
-
-7
-
-173.713.161
-
-Eidgenössische richterliche Behörden
-
 3. Titel: Schlussbestimmungen
 Art. 22
 
 Öffentlichkeitsprinzip in Bezug auf die Justizverwaltung
 
-1 Die Öffentlichkeitsverordnung vom 24. Mai 20067 wird gemäss Artikel 64 StBOG
+1 Die
 
-sinngemäss angewendet.
+Öffentlichkeitsverordnung vom 24. Mai 200614 wird gemäss Artikel 64
+StBOG sinngemäss angewendet.
 2 Der Generalsekretär oder die Generalsekretärin kann für ein Dokument aus dem
 
 Bereich der Justizverwaltung den Zugang nach dem Öffentlichkeitsgesetz vom
-17. Dezember 20048 gewähren. Gesuche sind in der Regel schriftlich zu stellen.
+17. Dezember 200415 gewähren. Gesuche sind in der Regel schriftlich zu stellen.
 Über den gewährten Zugang ist eine Aktennotiz zu erstellen, die von der ersuchenden Person zu unterzeichnen ist.
 3 Wird der Zugang beschränkt, aufgeschoben oder verweigert, so teilt der General-
 
 sekretär oder die Generalsekretärin dies der ersuchenden Person in Form einer
 beschwerdefähigen Verfügung nach Artikel 5 des Verwaltungsverfahrensgesetzes
-vom 20. Dezember 19689 mit. Es wird kein Schlichtungsverfahren durchgeführt. Die
-Beschwerdemöglichkeit richtet sich nach den Artikeln 82–89 des Bundesgerichtsgesetzes vom 17. Juni 200510.
-4 Für die Gebührenerhebung gilt das Reglement vom 31. März 200611 über die
+vom 20. Dezember 196816 mit. Es wird kein Schlichtungsverfahren durchgeführt.
+Die Beschwerdemöglichkeit richtet sich nach den Artikeln 82–89 des Bundesgerichtsgesetzes vom 17. Juni 200517.
+4 Für die Gebührenerhebung gilt das Reglement vom 31. März 200618 über die
 Verwaltungsgebühren des Bundesgerichts. Soweit dieses keine Bestimmung enthält,
 richten sich die Gebühren nach dem Tarif im Anhang zur Öffentlichkeitsverordnung
 vom 24. Mai 2006.
 
-Art. 23
-
-Aufhebung bisherigen Rechts
-
-Das Reglement für das Bundesstrafgericht vom 20. Juni 200612 wird aufgehoben.
-Art. 24
-
-Inkrafttreten
-
-Dieses Reglement tritt am 1. Januar 2011 in Kraft.
-
-7
-8
-9
-10
-11
-12
+14
+15
+16
+17
+18
 
 8
 
@@ -511,4 +513,30 @@ SR 152.3
 SR 172.021
 SR 173.110
 SR 173.110.210.2
+
+Organisationsreglement BStGer
+
+Art. 23
+
+173.713.161
+
+Aufhebung bisherigen Rechts
+
+Das Reglement für das Bundesstrafgericht vom 20. Juni 200619 wird aufgehoben.
+Art. 24
+
+Inkrafttreten
+
+Dieses Reglement tritt am 1. Januar 2011 in Kraft.
+
+19
+
 [AS 2006 4459, 2008 2115]
+
+9
+
+173.713.161
+
+10
+
+Eidgenössische richterliche Behörden
