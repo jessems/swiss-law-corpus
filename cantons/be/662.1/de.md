@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "662.1"
 title: "Gesetz über die Erbschafts- und Schenkungssteuer"
 lang: "de"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/109157/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/109161/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20524"
 format: "pdf"
 ---
@@ -397,15 +397,12 @@ Haftung
 jeweiligen Erbgang einschliesslich der auf die Vermächtnisse entfallenden Steuern.
 2 Für die Schenkungssteuer haftet die schenkende Person solidarisch mit der steuerpflichtigen Person.
 
-Art. 31
+Art. 31 [Fassung vom 16. 6. 2011]
 Gesetzliches Pfandrecht
-1 Ein gesetzliches Grundpfandrecht besteht ohne Eintragung in das Grundbuch zu Gunsten des Kantons
-
-Bern für die Erbschafts- oder Schenkungssteuer auf den von Todes wegen oder durch Schenkung
-erworbenen Grundstücken. Es geht allen andern Pfandrechten vor.
-2 Das gesetzliche Pfandrecht erlischt, wenn es nicht innerhalb von sechs Monaten nach Eintritt der
-
-Rechtskraft der Veranlagung im Grundbuch eingetragen wird.
+Zu Gunsten des Kantons besteht ein gesetzliches Grundpfandrecht im Sinne von Artikel 109 Buchstabe c
+des Gesetzes vom 28. Mai 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches (EG
+ZGB) [BSG 211.1] zur Sicherung der Erbschafts- oder Schenkungssteuer an den von Todes wegen oder
+durch Schenkung erworbenen Grundstücken.
 Art. 32
 Anrechnung und Rückerstattung
 1 Soweit Zuwendungen zu Lebzeiten im Erbfall auszugleichen sind, wird die bezahlte Schenkungssteuer
@@ -429,8 +426,8 @@ Schenkers ausserhalb des Kantons, so fällt der Anteil an die Einwohnergemeinden
 steuerpflichtiger Weise erworbenen Grundstücke oder Rechte daran liegen.
 IX. Übergangs- und Schlussbestimmungen
 Art. 34
-
 Altrechtliche Fälle
+
 1 Für Steuerfälle, bei denen der Steueranspruch vor Inkrafttreten dieses Gesetzes entstanden ist, gelten
 
 die Bestimmungen des bisherigen Rechts.
@@ -471,3 +468,6 @@ BAG 06–39, in Kraft am 1. 1. 2007
 Steuergesetz, BAG 08–28 (II.), in Kraft am 1. 1. 2008
 13.8.2008 G
 BAG 08–87, in Kraft am 1. 6. 2008
+16.6.2011 G
+betreffend die Einführung des Schweizerischen Zivilgesetzbuches, BAG 11–116 (II.), in Kraft am 1. 1.
+2012
