@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "861.21"
 title: "Verordnung über die Subventionen der Gebäudeversicherungsanstalt an den Brandschutz"
 lang: "de"
-version: "2009-06-01"
-source: "https://www.lexfind.ch/tolv/120489/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/120492/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21811"
 format: "pdf"
 ---
@@ -22,11 +22,11 @@ Feuerwehrwesen vom 24. September 19783,
 beschliesst:
 
 I. Subventionen an die Brandverhütung5
-§ 1. Die Gebäudeversicherungsanstalt gewährt an die Erstel- Verbesserungen
-lungskosten freiwillig erstellter, vorschriftsgemässer Brandschutzmass- des
-nahmen eine einmalige Subvention, sofern der Personen- oder Ge- Brandschutzes
-bäudeschutz dadurch wesentlich verbessert wird und das Gebäude bei
-ihr versichert ist.
+§ 1. Die Gebäudeversicherungsanstalt gewährt an die Erstellungs- Verbesserungen
+kosten freiwillig erstellter, vorschriftsgemässer Brandschutzmassnah- des
+men eine einmalige Subvention, sofern der Personen- oder Gebäude- Brandschutzes
+schutz dadurch wesentlich verbessert wird und das Gebäude bei ihr
+versichert ist.
 § 2. 1 Subventionsberechtigt sind insbesondere die Errichtung Subventionsvon Brandmauern, Brandunterteilungen und Fluchtwegen sowie der berechtigung
 und -ansätze
 Einbau von Brandmelde- und automatischen Löschanlagen.
@@ -39,7 +39,7 @@ werden, namentlich wenn die Verbesserung den Eigentümer unverhältnismässig be
 Ausbildung der Gemeindefeuerpolizei und die Brandschutzaufklä- Aufklärung
 rung, soweit sie dabei mitwirkt. Sie kann die Ausbildung im Brandschutz allgemein unterstützen.
 
-1. 7. 09 - 65
+1. 1. 12 - 75
 
 1
 
@@ -53,13 +53,8 @@ Subventionsempfänger
 und -ansätze
 a. Gemeinden
 
-§ 4.5 1 Die Gebäudeversicherungsanstalt gewährt den Gemeinden an die anrechenbaren Kosten Subventionen von 50% für Anschaffungen und von 10% für Bauten.
-2 Subventionen an Anschaffungen können in besonderen Fällen bis
-75% erhöht werden.
-3 Ein besonderer Fall liegt vor, wenn die Anschaffung von Tanklöschfahrzeugen, Autodrehleitern oder Hubrettungsfahrzeugen den
-Betrag von Fr. 100 000 im Einzelfall übersteigt und die gesuchstellende
-Gemeinde im Zeitpunkt der Antragstellung Steuerfussausgleich bezieht.
-4 Die Gebäudeversicherungsanstalt setzt die weiteren Bedingungen der Subventionsleistung fest.
+§ 4.11 1 Die Gebäudeversicherungsanstalt gewährt den Gemeinden an die anrechenbaren Kosten Subventionen von 50% für Anschaffungen und von 10% für Bauten.
+2 Die Gebäudeversicherungsanstalt setzt die weiteren Bedingungen der Subventionsleistung fest.
 
 b. Betriebsfeuerwehren,
 Betriebslöschzüge
@@ -73,10 +68,8 @@ Subventionsberechtigung
 
 § 6. 1 Ausrüstungen der Feuerwehr sind subventionsberechtigt,
 wenn sie den Vorschriften entsprechen, welche die Kantonale Feuerwehr erlässt.5
-2 An Ausrüstungen, die über die Bedürfnisse der Feuerwehr hinausgehen oder unwirtschaftlich sind, werden keine Subventionen
-gewährt.
-3 Bei Auflösung einer Betriebsfeuerwehr oder eines Betriebslöschzuges sind früher ausgerichtete Subventionen an Bauten unter Berücksichtigung einer ordentlichen Amortisation zurückzuerstatten.
-Subventionierte Ausrüstungen gehen vollumfänglich ins Eigentum der
+2 An Ausrüstungen, die über die Bedürfnisse der Feuerwehr hinausgehen oder unwirtschaftlich sind, werden keine Subventionen gewährt.
+3 Bei Auflösung einer Betriebsfeuerwehr oder eines Betriebslöschzuges sind früher ausgerichtete Subventionen an Bauten unter Berücksichtigung einer ordentlichen Amortisation zurückzuerstatten. Subventionierte Ausrüstungen gehen vollumfänglich ins Eigentum der
 Gebäudeversicherungsanstalt über.9
 §§ 7 und 8.6
 
@@ -84,20 +77,19 @@ Gebäudeversicherungsanstalt über.9
 Subventionsempfänger
 a. Grundsatz
 
-§ 9.7 1 Die Gebäudeversicherungsanstalt beschafft auf eigene
-Kosten für die Gemeinden, Wasserversorgungsgenossenschaften und
--korporationen sowie Private die Überflurhydranten. Werden die
-Hydranten nicht durch sie beschafft, kann die Gebäudeversicherungsanstalt Pauschalabgeltungen pro Hydrant ausrichten.
+§ 9.7 1 Die Gebäudeversicherungsanstalt beschafft auf eigene Kosten für die Gemeinden, Wasserversorgungsgenossenschaften und -korporationen sowie Private die Überflurhydranten. Werden die Hydranten nicht durch sie beschafft, kann die Gebäudeversicherungsanstalt
+Pauschalabgeltungen pro Hydrant ausrichten.
+2 Die Gebäudeversicherungsanstalt ist für die Kontrollwartung
+besorgt.
+3 Der Unterhalt der Hydranten erfolgt durch die Gemeinden.
+4 Auf Antrag der Hydranteneigentümer kann die Kontrollwartung
+oder der Unterhalt an Dritte übertragen werden.
+
 2
 
 V – Subventionen der Gebäudeversicherungsanstalt
 
 861.21
-
-2 Die Gebäudeversicherungsanstalt ist für die Kontrollwartung besorgt.
-3 Der Unterhalt der Hydranten erfolgt durch die Gemeinden.
-4 Auf Antrag der Hydranteneigentümer kann die Kontrollwartung
-oder der Unterhalt an Dritte übertragen werden.
 
 § 10.10
 §§ 11–13.8
@@ -128,17 +120,16 @@ bei der Subventionierung einer Neubaute oder Neuanschaffung angemessen angerechn
 meine Gebühren, Provisorien, Reparaturen und Unterhaltsarbeiten subventionsberechtigte
 sind nicht subventionsberechtigt.
 Kosten
+§ 20 a.4 Im Übrigen sind die Verfahrensbestimmungen des Staats- Verweisung
+beitragsgesetzes vom 1. April 19902 sinngemäss anwendbar.
 
-1. 7. 09 - 65
+1. 1. 12 - 75
 
 3
 
 861.21
-Verweisung
 
 V – Subventionen der Gebäudeversicherungsanstalt
-
-§ 20 a.4 Im Übrigen sind die Verfahrensbestimmungen des Staatsbeitragsgesetzes vom 1. April 19902 sinngemäss anwendbar.
 
 IV. Schlussbestimmung
 Inkrafttreten
@@ -167,6 +158,8 @@ LS 132.2.
 seit 1. Juni 2009.
 10 Aufgehoben durch RRB vom 22. April 2009 (OS 64, 194; ABl 2009, 642). In
 Kraft seit 1. Juni 2009.
+11 Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 907; ABl 2011, 2886). In
+Kraft seit 1. Januar 2012.
 2
 
 4
