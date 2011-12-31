@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/818"
 title: "Ordonnance du 14 novembre 2007 sur les contributions d'estivage (OCest)"
 short: "OCest"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/818/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-818-20110101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/818/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-818-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les contributions d’estivage
 910.133
 
 (OCest)
-du 14 novembre 2007 (Etat le 1er janvier 2011)
+du 14 novembre 2007 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 77, al. 2 et 3, 168, 170, al. 3, et 177, al. 1, de la loi du 29 avril 1998
@@ -261,19 +261,18 @@ a.
 les animaux peuvent être pâturés au plus tôt vingt jours après la fonte des
 neiges;
 
+3
+
+910.133
 b.
+
+Agriculture
 
 des filets synthétiques ne peuvent être utilisés que pour clôturer les places
 pour la nuit ainsi que, dans des terrains difficiles ou en cas de forte pression
 de pacage, comme aide au pacage pendant la présence autorisée des animaux; après tout changement d’enclos, les filets synthétiques doivent être retirés immédiatement. Si l’utilisation de filets synthétiques pose des problèmes aux animaux sauvages, le canton peut imposer des charges concernant
-
-3
-
-910.133
-
-Agriculture
-
 l’installation d’une clôture et, si nécessaire, limiter l’utilisation de filets synthétiques sur les places pour la nuit.
+
 5 En cas de pacage d’animaux après le 1er août, les cantons peuvent, s’ils respectent
 
 les autres exigences, renoncer aux restrictions d’utilisation visées à l’al. 2, let. d, sur
@@ -331,18 +330,18 @@ plans d’eau, etc.).
 5 S’il existe un plan d’exploitation selon l’art. 4, le canton se réfère aux chiffres qu’il
 
 contient pour fixer la charge usuelle.
-6 Pour ce qui concerne les exploitations d’estivage, de pâturage ou de pâturages com-
-
-munautaires, affectées pour la première fois à l’estivage, c’est le canton qui fixe provisoirement la charge usuelle sur la base des effectifs réellement alpés. Après une période de trois ans, il fixe de manière définitive la charge usuelle en tenant compte de la
-charge moyenne de ces trois années et des exigences en vue d’une exploitation durable.
 
 4
 
 Contributions d'estivage
 
-Art. 8
-
 910.133
+
+6 Pour ce qui concerne les exploitations d’estivage, de pâturage ou de pâturages com-
+
+munautaires, affectées pour la première fois à l’estivage, c’est le canton qui fixe provisoirement la charge usuelle sur la base des effectifs réellement alpés. Après une période de trois ans, il fixe de manière définitive la charge usuelle en tenant compte de la
+charge moyenne de ces trois années et des exigences en vue d’une exploitation durable.
+Art. 8
 
 Restrictions
 
@@ -726,9 +725,10 @@ communautaires et, à des fins de contrôle, met les données à la disposition 
 cantons et de l’OFAG avant le 15 août de l’année de contributions. L’OFAG fixe la
 nature des données en collaboration avec l’exploitant de la banque de données et les
 cantons.
-4 Les contrôles sont régis par l’ordonnance du 14 novembre 2007 sur la coordination
+4 La fréquence, la coordination des contrôles et l’enregistrement des données relati-
 
-des inspections7.
+ves aux contrôles sont régis par l’ordonnance du 26 octobre 2011 sur la coordination
+des contrôles7.8
 
 Section 7
 
@@ -739,15 +739,6 @@ Art. 25
 Réduction ou refus des contributions
 
 1 Le canton réduit ou refuse les contributions lorsque le requérant:
-
-7
-8
-9
-10
-11
-12
-
-10
 
 a.
 
@@ -761,33 +752,38 @@ c.
 
 ne dépose pas à temps sa demande de contributions;
 
-d.
-
-ne peut pas présenter les documents sur le trafic des animaux selon l’ordonnance du 23 novembre 2005 sur la BDTA8;
-
+d.9 ne peut pas présenter les documents d’accompagnement selon l’art. 12 de
+l’ordonnance du 27 juin 1995 sur les épizooties10;
 e.
+
+7
+8
+9
+10
+
+10
 
 ne respecte pas ou pas entièrement les conditions de la présente ordonnance
 ni d’autres charges liées à l’estivage qui lui sont imposées;
 
-f.
-
-ne respecte pas les dispositions pertinentes pour l’agriculture de la loi fédérale du 4 octobre 1991 sur les forêts9, de la loi fédérale du 24 janvier 1991
-sur la protection des eaux10, de la loi fédérale du 7 octobre 1983 sur la protection de l’environnement11, de la loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage12 ou de la loi fédérale du 9 mars 1978 sur
-
 RS 910.15
-RS 916.404
-RS 921.0
-RS 814.20
-RS 814.01
-RS 451
+Nouvelle teneur selon le ch. 4 de l’annexe 2 à l’O du 26 oct. 2011 sur la coordination des
+contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
+Nouvelle teneur selon le ch. II 4 de l’annexe 2 à l’O du 26 oct. 2011 relative à la banque
+de données sur le trafic des animaux, en vigueur depuis le 1er janv. 2012 (RO 2011 5453).
+RS 916.401
 
 Contributions d'estivage
 
 910.133
 
-la protection des animaux13 et que ces violations ont été constatées par la
+f.
+
+ne respecte pas les dispositions pertinentes pour l’agriculture de la loi fédérale du 4 octobre 1991 sur les forêts11, de la loi fédérale du 24 janvier 1991
+sur la protection des eaux12, de la loi fédérale du 7 octobre 1983 sur la protection de l’environnement13, de la loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage14 ou de la loi fédérale du 9 mars 1978 sur
+la protection des animaux15 et que ces violations ont été constatées par la
 voie d’une décision ayant force exécutoire;
+
 g.
 
 enfreint, le cas échéant, les prescriptions cantonales ou communales sur
@@ -807,6 +803,12 @@ Force majeure
 
 sont respectées que partiellement pour cause de force majeure, le canton peut renoncer à la réduction ou à la suppression des contributions.
 2 Sont notamment considérés comme cas de force majeure:
+
+11
+12
+13
+14
+15
 
 a.
 
@@ -844,6 +846,20 @@ h.
 
 la prise de possession de surfaces d’estivage dans le cadre d’un regroupement d’alpages ou d’un remaniement parcellaire.
 
+RS 921.0
+RS 814.20
+RS 814.01
+RS 451
+[RO 1981 562 1064, 1991 2345, 1995 1469 art. 59 ch. 1, 2003 4181 4803 annexe ch. 3,
+2006 2197 annexe ch. 45. RO 2008 2965 art. 43]. Voir actuellement la LF du
+16 déc. 2005 (RS 455).
+
+11
+
+910.133
+
+Agriculture
+
 3 Les cas de force majeure et les preuves afférentes doivent être communiqués, par
 
 écrit, à l’autorité cantonale compétente dans un délai de dix jours à partir du moment
@@ -854,17 +870,6 @@ Notification des décisions
 
 Le canton notifie à l’OFAG ses décisions prises sur recours. Les décisions relatives
 à l’octroi de contributions sont notifiées sur demande.
-13
-
-[RO 1981 562 1064, 1991 2345, 1995 1469 art. 59 ch. 1, 2003 4181 4803 annexe ch. 3,
-2006 2197 annexe ch. 45. RO 2008 2965 art. 43]. Voir actuellement la LF du
-16 déc. 2005 (RS 455).
-
-11
-
-910.133
-
-Agriculture
 
 Section 8
 
@@ -883,29 +888,29 @@ Art. 29
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 29 mars 2000 sur l’estivage14 est abrogée.
+L’ordonnance du 29 mars 2000 sur l’estivage16 est abrogée.
 Art. 30
 
 Modification du droit en vigueur
 
-…15
+…17
 Art. 31
 
 Dispositions transitoires
 
-La charge usuelle fixée sur la base de l’ordonnance du 29 mars 2000 sur les contributions d’estivage16 reste valable aussi longtemps qu’aucune adaptation selon
+La charge usuelle fixée sur la base de l’ordonnance du 29 mars 2000 sur les contributions d’estivage18 reste valable aussi longtemps qu’aucune adaptation selon
 l’art. 9 n’intervient.
-Art. 31a17
+Art. 31a19
 Art. 32
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2009.
 
-14
-15
 16
 17
+18
+19
 
 12
 
