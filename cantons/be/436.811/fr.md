@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.811"
 title: "Verordnung über die Berner Fachhochschule"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/113765/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/113768/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20975"
 format: "pdf"
 ---
@@ -967,15 +967,15 @@ b
 
 Art. 72
 Taxe pour les études de bachelor et de master [Teneur du 28. 6. 2006]
-1 La taxe prélevée pour les études de bachelor et de master [Teneur du 28. 6. 2006] se monte à 600 francs
+1 La taxe prélevée pour les études de bachelor et de master [Teneur du 28. 6. 2006] se monte à 750
 
-par semestre.
-2 Les étudiants et les étudiantes issus de cantons avec lesquels il n’existe pas de convention
+[Teneur du 9. 11. 2011] francs par semestre.
+2 Les étudiants et les étudiantes issus de cantons avec lesquels il n'existe pas de convention
 
-intercantonale acquittent une taxe au tarif de l’accord intercantonal sur les hautes écoles spécialisées
+intercantonale acquittent une taxe au tarif de l'accord intercantonal sur les hautes écoles spécialisées
 [AGC du 23.11.2004 concernant l'adhésion du canton de Berne à l' Accord intercantonal du 12 juin 2003 sur les
 hautes écoles spécialisées (AHES); RSB 439.21].
-3 En cas d’interruption des études, la taxe n’est en règle générale pas remboursée. Les exceptions
+3 En cas d'interruption des études, la taxe n'est en règle générale pas remboursée. Les exceptions
 
 relèvent du ou de la responsable de département. [Introduit le 28. 6. 2006]
 Art. 72a [Introduit le 12. 3. 2008]
@@ -1193,3 +1193,6 @@ ROB 08–114 (II.); O sur le personnel (OPers); en vigueur dès le 1. 1. 2009
 ROB 09–12 (II.); O sur l'Université (OUni); en vigueur dès le 1. 1. 2009
 25.5.2011 O
 ROB 11–49; en vigueur dès le 1. 8. 2011
+9.11.2011 O
+ROB 11–134 (II.); O fixant les émoluments de l'administration cantonale (O sur les émoluments; OEmo);
+en vigueur dès le 1. 1. 2012
