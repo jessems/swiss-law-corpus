@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "823.201.1"
 title: "Arrêté fixant les limites financières et les montants d'aide des mesures d'intégration professionnelle"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/53391/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/53392/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10043"
 format: "pdf"
 ---
@@ -18,6 +18,10 @@ Arrêté
 fixant les limites financières et les montants d'aide
 des mesures d'intégration professionnelle (AMIP)
 
+Etat au
+er
+1 janvier 2012
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'emploi et l'assurance-chômage (LEmpl), du 25 mai 20041);
 vu le règlement concernant les mesures d’intégration professionnelle, du
@@ -30,11 +34,11 @@ Mesures en faveur des demandeurs d’emploi
 Section 1: Subventionnement de programmes d'emplois temporaires ou
 de stages (stages MIP) pour demandeurs d’emploi financés par le fonds
 d’intégration professionnelle
-Mesure concernée Article premier
-
 Le demandeur d’emploi souhaitant être mis au bénéfice d'un
 programme d'emploi temporaire doit remplir les conditions financières définies
 ci-après.
+
+Mesure concernée Article premier
 
 Conditions
 financières
@@ -63,12 +67,10 @@ suivants.
 
 Le revenu des enfants provenant d'une formation professionnelle est exclu du
 calcul du revenu déterminant au sens des articles 4 et suivants.
-3
 
-La famille comprend les conjoints ou le détenteur de l'autorité parentale
-(famille monoparentale), ainsi que les enfants à charge ou résidant au domicile
-de la famille.
-FO 2006 No 98
+o
+
+FO 2006 N 98
 1)
 RSN 813.10
 2)
@@ -77,6 +79,11 @@ RSN 823.201
 1
 
 823.201.1
+3
+
+La famille comprend les conjoints ou le détenteur de l'autorité parentale
+(famille monoparentale), ainsi que les enfants à charge ou résidant au domicile
+de la famille.
 4
 
 Les alinéas 1 à 3 du présent article s'appliquent aux personnes vivant en
@@ -131,9 +138,12 @@ Les autorités compétentes peuvent déroger aux critères fiscaux lorsque leur
 application conduirait à une décision manifestement inéquitable.
 Cas particuliers
 
+2
+
 Art. 7 Dans des circonstances exceptionnelles, le département peut déroger
 aux principes des articles 2 et suivants.
 
+823.201.1
 Rémunération
 1. emploi
 temporaire
@@ -141,10 +151,6 @@ temporaire
 Art. 8 1La rémunération mensuelle brute versée au bénéficiaire d’un emploi
 temporaire correspond au montant nécessaire pour combler l’écart entre la
 limite de revenu (art. 2) et le revenu mensuel déterminant (art. 5 et suivants).
-
-2
-
-823.201.1
 2
 
 La rémunération mensuelle brute calculée selon l’alinéa 1 est cependant fixée
@@ -208,6 +214,9 @@ par le service de l’emploi.
 
 Les articles 11 à 13 sont également applicables par analogie.
 
+3
+
+823.201.1
 Section 3: Subventionnement en faveur de participants aux cours de
 reclassement et de perfectionnement professionnels et prestations en
 faveur des organisateurs
@@ -216,9 +225,6 @@ Montant de l’aide
 Art. 15 1Le bénéficiaire qui fréquente un cours de reclassement ou de
 perfectionnement professionnel avec l’assentiment de l’autorité compétente
 peut obtenir la prise en charge des frais d’écolage.
-3
-
-823.201.1
 2
 
 L’article 11 est applicable par analogie.
@@ -245,11 +251,7 @@ fixé par le Conseil fédéral pour l’allocation de formation fédérale.
 Section 5: Aide en cas d'insolvabilité de l'employeur
 Montant de l’aide
 
-Art. 17 Les indemnités versées en cas d'insolvabilité de l'employeur couvrent
-les créances de salaire relatives au 13e salaire et portant sur les six mois
-précédant la période couverte en application de l'article 52, alinéa 2, LACI,
-calculées sur un salaire mensuel plafonné à 4500 francs brut augmenté de 750
-francs par enfant à charge.
+Art. 173)
 
 CHAPITRE 2
 Mesures en faveur des employeurs
@@ -283,24 +285,29 @@ d'usage prévu aux alinéas 2, 3 et 4 est applicable.
 
 Le salaire d'usage correspond aux salaires versés dans une branche d'activité
 et une région particulières selon les usages locaux. Il tiendra compte de
+3)
+
+4
+
+er
+
+Abrogé par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
+
+823.201.1
 l'expérience professionnelle acquise précédemment et pourra être déterminé
 selon la méthode de l'équation des salaires (développée par l'Observatoire
 Genevois du Marché du Travail) basée sur l'enquête suisse sur les salaires
 (ESS) de l'Office fédéral de la statistique.
-
-4
-
-823.201.1
 3
 
 Dans tous les cas, il ne pourra être inférieur aux montants suivants (base:
 douze salaires par année):
-a) Personnel faiblement ou non qualifié .................. Fr.
+a) Personnel faiblement ou non qualifié ................. Fr.
 
 3200.– par mois
 
 b) Personnel qualifié (niveau CFC 3 ou 4 ans ou
-équivalent) ........................................................... Fr.
+équivalent) .......................................................... Fr.
 
 3600.– par mois
 
@@ -362,24 +369,20 @@ charges salariales
 Art. 24 1Le montant de la participation ne peut excéder le 50% des charges
 salariales supportées par l'employeur pour les jours durant lesquels le
 travailleur participe à la formation.
+
+5
+
+823.201.1
 2
 
 Dans des cas particuliers, le département peut décider de porter la
 participation figurant au premier alinéa à 75% afin de soutenir notamment des
 manifestations visant à promouvoir la formation continue.
 Critères pour la
-Art. 25
+Art. 25 1Le montant de la participation est déterminé en tenant compte:
 fixation du montant
-de la participation
+de la participation a) du degré de fragilité de la situation professionnelle de la personne prenant
 
-1
-
-Le montant de la participation est déterminé en tenant compte:
-
-5
-
-823.201.1
-a) du degré de fragilité de la situation professionnelle de la personne prenant
 part à la formation;
 b) du degré d'adéquation de la formation aux attentes du marché du travail;
 c) de la participation qui peut être raisonnablement attendue de la part de
@@ -410,7 +413,7 @@ font l'objet d'une révision en regard du nouveau droit.
 Abrogation
 
 Art. 27 L’arrêté fixant les limites financières et les montants d'aide des
-mesures de crise, du 20 janvier 19993), est abrogé.
+mesures de crise, du 20 janvier 19994), est abrogé.
 
 Exécution, entrée
 en vigueur et
@@ -425,7 +428,7 @@ Le présent arrêté entre en vigueur le 1er janvier 2007.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-3)
+4)
 
 6
 
