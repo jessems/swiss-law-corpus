@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "831.31"
 title: "Zusatzleistungsverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/831.31-071.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/831.31-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22508"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -39,15 +39,18 @@ Der Betrag für persönliche Auslagen wird nach den persönlichen Bedürfnissen 
 
 # B. Krankheits- und Behinderungskosten
 
-###### § 3 Allgemeines – a. Verhältnis zu anderen Versicherungen
+###### § 3[^9] Allgemeines – a. Verhältnis zu Leistungen anderer Versicherungen
 
-<sup>1</sup> Anspruch auf Vergütung der Kosten besteht nur, soweit nicht andere Versicherungen für die Kosten aufkommen. Der Bezug einer Hilflosenentschädigung der AHV, der IV, der Unfall- oder der Militärversicherung wird nicht berücksichtigt.
+<sup>1</sup> Anspruch auf Vergütung der Kosten besteht nur, soweit nicht Leistungen anderer Versicherungen die Kosten decken. Der Bezug folgender Leistungen wird nicht berücksichtigt:
 
-<sup>2</sup> Erhöht sich der Betrag der Kostenvergütung nach Art. 14 Abs. 4 des Ergänzungsleistungsgesetzes vom 6. Oktober 2006 (ELG)[^9] oder nach Art. 19 b ELV[^3], so wird die Hilflosenentschädigung der IV und der Unfallversicherung von den ausgewiesenen Pflege- und Betreuungskosten nach §§ 11–13 abgezogen. Der Höchstbetrag nach Art. 14 Abs. 3 lit. a ELG[^9] darf jedoch nicht unterschritten werden.
+- a. Hilflosenentschädigung der AHV, der IV, der Unfall- oder Militärversicherung,
+- b. Assistenzbeitrag der IV.
 
-<sup>3</sup> Hat die Krankenversicherung für ihre Vergütung von Pflege- und Betreuungskosten zu Hause die Hilflosenentschädigung der IV oder der Unfallversicherung angerechnet, so wird die Hilflosenentschädigung im Umfang der Anrechnung nicht von den ausgewiesenen Kosten abgezogen.
+<sup>2</sup> Erhöht sich der Betrag der Kostenvergütung nach Art. 14 Abs. 4 des Ergänzungsleistungsgesetzes vom 6. Oktober 2006 (ELG)[^10] oder nach Art. 19 b ELV[^3], werden die Hilflosenentschädigung der IV und der Unfallversicherung sowie der Assistenzbeitrag der IV von den ausgewiesenen Pflege- und Betreuungskosten nach §§ 11–13 abgezogen. Der Höchstbetrag nach Art. 14 Abs. 3 lit. a ELG[^10] darf jedoch nicht unterschritten werden.
 
-<sup>4</sup> Bei Anwendung von Art. 14 Abs. 5 ELG[^9] gelten Abs. 2 und 3 sinngemäss.
+<sup>3</sup> Hat die Krankenversicherung für ihre Vergütung von Pflege- und Betreuungskosten zu Hause die Hilflosenentschädigung der IV oder der Unfallversicherung oder den Assistenzbeitrag der IV angerechnet, werden diese im Umfang der Anrechnung nicht von den ausgewiesenen Kosten abgezogen.
+
+<sup>4</sup> Bei Anwendung von Art. 14 Abs. 5 ELG[^10] gelten Abs. 2 und 3 sinngemäss.
 
 ###### § 4 b. Im Ausland entstandene Kosten
 
@@ -71,11 +74,11 @@ Ist eine Person gestorben, die in die Berechnung der jährlichen Ergänzungsleis
 
 ###### § 7 Kosten aus KVG
 
-<sup>1</sup> Die Beteiligung der Versicherten nach Art. 64 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 (KVG)[^10] an Kosten für Leistungen, welche die obligatorische Krankenpflegeversicherung übernimmt, wird vergütet.
+<sup>1</sup> Die Beteiligung der Versicherten nach Art. 64 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 (KVG)[^11] an Kosten für Leistungen, welche die obligatorische Krankenpflegeversicherung übernimmt, wird vergütet.
 
 <sup>2</sup> Bei einem vorübergehenden Aufenthalt in einem Spital wird von der Kostenbeteiligung nach Abs. 1 ein angemessener Betrag für den Lebensunterhalt abgezogen.
 
-<sup>3</sup> Wird eine Versicherung mit höherer Franchise nach Art. 93 der Verordnung über die Krankenversicherung vom 27. Juni 1995 (KVV)[^11] gewählt, so wird eine Kostenbeteiligung von höchstens Fr. 1000 pro Jahr vergütet.
+<sup>3</sup> Wird eine Versicherung mit höherer Franchise nach Art. 93 der Verordnung über die Krankenversicherung vom 27. Juni 1995 (KVV)[^12] gewählt, so wird eine Kostenbeteiligung von höchstens Fr. 1000 pro Jahr vergütet.
 
 ###### § 8 Zahnbehandlungen
 
@@ -121,13 +124,17 @@ Ausgewiesene Mehrkosten für ärztlich verordnete lebensnotwendige Diät von Per
 - a. nicht in der Berechnung der Ergänzungsleistungen der bedürftigen Person eingeschlossen sind und
 - b. durch die Pflege und Betreuung eine länger dauernde, wesentliche Erwerbseinbusse erleiden.
 
+<sup>3</sup> Ein Anspruch auf einen Assistenzbeitrag der IV geht den Ansprüchen gemäss Abs. 1 und 2 vor.[^13]
+
 ###### § 13 c. Bei direkt angestelltem Pflegepersonal
 
-<sup>1</sup> Werden die Leistungen durch direkt angestelltes Pflege- und Betreuungspersonal erbracht und bezieht die hilfsbedürftige Person eine Hilflosenentschädigung für schwere oder mittelschwere Hilflosigkeit, wird jener Teil der Pflege und Betreuung vergütet, der nicht durch eine anerkannte Spitex-Organisation im Sinne von Art. 51 KVV[^11] erbracht werden kann.
+<sup>1</sup> Werden die Leistungen durch direkt angestelltes Pflege- und Betreuungspersonal erbracht und bezieht die hilfsbedürftige Person eine Hilflosenentschädigung für schwere oder mittelschwere Hilflosigkeit, wird jener Teil der Pflege und Betreuung vergütet, der nicht durch eine anerkannte Spitex-Organisation im Sinne von Art. 51 KVV[^12] erbracht werden kann.
 
 <sup>2</sup> Das Kantonale Sozialamt legt gegenüber den Durchführungsorganen im Einzelfall den Bedarf an Pflege und Betreuung und das Anforderungsprofil der anzustellenden Personen fest. Es wird dabei von einem Fachgremium beraten. Wird das Kantonale Sozialamt nicht beigezogen oder werden seine Vorgaben nicht eingehalten, werden keine Kosten vergütet.
 
-<sup>3</sup> Bei Personen ohne Zulassung nach Art. 39 oder Art. 45–49 KVV[^11] werden höchstens Fr. 30 brutto pro Stunde, bei Personen mit Zulassung höchstens Fr. 45 brutto pro Stunde vergütet.
+<sup>3</sup> Bei Personen ohne Zulassung nach Art. 39 oder Art. 45–49 KVV[^12] werden höchstens Fr. 30 brutto pro Stunde, bei Personen mit Zulassung höchstens Fr. 45 brutto pro Stunde vergütet.
+
+<sup>4</sup> Ein Anspruch auf einen Assistenzbeitrag der IV geht den Ansprüchen gemäss Abs. 1–3 vor.[^13]
 
 ###### § 14 Behinderte in Tagesstrukturen
 
@@ -137,7 +144,7 @@ Ausgewiesene Mehrkosten für ärztlich verordnete lebensnotwendige Diät von Per
 - b. die Tagesstruktur von einem öffentlichen oder gemeinnützigen Träger betrieben wird und
 - c. die Entlöhnung für eine Beschäftigung der behinderten Person in Geld höchstens Fr. 100 pro Monat beträgt.
 
-<sup>2</sup> Bei einem Heimaufenthalt mit Berechnung der Ergänzungsleistungen nach Art. 10 Abs. 2 ELG[^9] werden keine Kosten vergütet.
+<sup>2</sup> Bei einem Heimaufenthalt mit Berechnung der Ergänzungsleistungen nach Art. 10 Abs. 2 ELG[^10] werden keine Kosten vergütet.
 
 ###### § 15 Transporte
 
@@ -145,7 +152,7 @@ Ausgewiesene Mehrkosten für ärztlich verordnete lebensnotwendige Diät von Per
 
 - a. Notfalltransporte und notwendige Verlegungen in der Schweiz,
 - b. Transporte zum nächstgelegenen geeigneten medizinischen Behandlungsort,
-- c. Transporte zu Einrichtungen, die Tagesstrukturen nach Art. 14 Abs. 1 lit. b ELG[^9] und § 14 dieser Verordnung anbieten.
+- c. Transporte zu Einrichtungen, die Tagesstrukturen nach Art. 14 Abs. 1 lit. b ELG[^10] und § 14 dieser Verordnung anbieten.
 
 <sup>2</sup> In Fällen von Abs. 1 lit. b und c werden die Kosten vergütet, die den Preisen der öffentlichen Transportmittel für Fahrten auf dem direkten Weg entsprechen. Ist die Person wegen ihrer Behinderung auf die Benützung eines andern Transportmittels angewiesen, so werden diese Kosten vergütet.
 
@@ -157,7 +164,7 @@ Ausgewiesene Mehrkosten für ärztlich verordnete lebensnotwendige Diät von Per
 
 <sup>3</sup> Vergütet werden:
 
-- a. ein Drittel des Kostenbeitrages der AHV für Hilfsmittel gemäss der Verordnung über die Abgabe von Hilfsmitteln durch die Altersversicherung vom 28. August 1978 (HVA)[^12],
+- a. ein Drittel des Kostenbeitrages der AHV für Hilfsmittel gemäss der Verordnung über die Abgabe von Hilfsmitteln durch die Altersversicherung vom 28. August 1978 (HVA)[^14],
 - b. die Kosten für weitere, vom Kantonalen Sozialamt bezeichnete Hilfsmittel, Pflegehilfs- und Behandlungsgeräte,
 - c. die Kosten für Ersatzteile und Behelfe, die im Rahmen eines chirurgischen Eingriffes eingesetzt werden.
 
@@ -179,7 +186,7 @@ Ausgewiesene Mehrkosten für ärztlich verordnete lebensnotwendige Diät von Per
 
 <sup>1</sup> Die Berechnung der Beihilfe für Ehepaare und Paare in eingetragener Partnerschaft richtet sich nach §§ 13 ff. ZLG[^2].
 
-<sup>2</sup> Bei Ehepaaren und Paaren in eingetragener Partnerschaft mit einem Ergänzungsleistungsanspruch nach Art. 1 oder Art. 1a ELV[^3] und Recht auf Beihilfe hat jede Person Anspruch auf Beihilfe für Alleinstehende.
+<sup>2</sup> Bei Ehepaaren und Paaren in eingetragener Partnerschaft mit einem Ergänzungsleistungsanspruch nach Art. 1 oder Art. 1 a ELV[^3] und Recht auf Beihilfe hat jede Person Anspruch auf Beihilfe für Alleinstehende.
 
 ###### § 19 Haushalte mit mehreren Personen
 
@@ -189,17 +196,17 @@ Bei Mehrpersonenhaushalten wird der rechnerische Anspruch auf Beihilfe um denjen
 
 ###### § 20 Anspruch
 
-<sup>1</sup> Zuschüsse nach § 19 a ZLG[^2] werden an Personen ausgerichtet, welche die Anspruchsvoraussetzungen von Art. 4, 5 und 32 ELG[^9] sowie von § 13 ZLG[^2] erfüllen und deren tatsächlicher Aufenthalt und zivilrechtlicher Wohnsitz sich im Kanton Zürich befinden.
+<sup>1</sup> Zuschüsse nach § 19 a ZLG[^2] werden an Personen ausgerichtet, welche die Anspruchsvoraussetzungen von Art. 4, 5 und 32 ELG[^10] sowie von § 13 ZLG[^2] erfüllen und deren tatsächlicher Aufenthalt und zivilrechtlicher Wohnsitz sich im Kanton Zürich befinden.
 
 <sup>2</sup> Das Kantonale Sozialamt kann Weisungen über Ausnahmen und zur Anrechenbarkeit von Kosten erlassen.
 
-<sup>3</sup> Bei Zuschüssen an in anerkannten Heimen oder Spitälern lebende Personen gemäss Art. 10 Abs. 2 ELG[^9] sind die Karenzfrist von § 13 ZLG[^2] betreffend die Wohnsitzdauer im Kanton Zürich und das Erfordernis des tatsächlichen Aufenthalts im Kanton Zürich nicht anwendbar.[^13]
+<sup>3</sup> Bei Zuschüssen an in anerkannten Heimen oder Spitälern lebende Personen gemäss Art. 10 Abs. 2 ELG[^10] sind die Karenzfrist von § 13 ZLG[^2] betreffend die Wohnsitzdauer im Kanton Zürich und das Erfordernis des tatsächlichen Aufenthalts im Kanton Zürich nicht anwendbar.[^15]
 
-<sup>4</sup> Bei Zuschüssen an invalide Personen nach Art. 7 des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen vom 6. Oktober 2006 (IFEG)[^14] sind die Karenzfristen von Art. 5 ELG[^9] und § 13 ZLG[^2] betreffend die Wohnsitzdauer in der Schweiz oder im Kanton Zürich und das Erfordernis des tatsächlichen Aufenthalts im Kanton Zürich nicht anwendbar.
+<sup>4</sup> Bei Zuschüssen an invalide Personen nach Art. 7 des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen vom 6. Oktober 2006 (IFEG)[^16] sind die Karenzfristen von Art. 5 ELG[^10] und § 13 ZLG[^2] betreffend die Wohnsitzdauer in der Schweiz oder im Kanton Zürich und das Erfordernis des tatsächlichen Aufenthalts im Kanton Zürich nicht anwendbar.
 
 ###### § 21 Verzicht auf Einkommen und Vermögen
 
-Auf Einkommens- und Vermögensverzichte sind Art. 11 Abs. 1 lit. g ELG[^9] und Art. 17 a ELV[^3] anwendbar.
+Auf Einkommens- und Vermögensverzichte sind Art. 11 Abs. 1 lit. g ELG[^10] und Art. 17 a ELV[^3] anwendbar.
 
 ###### § 22 Rückerstattung
 
@@ -211,7 +218,7 @@ Die Rückerstattung von Zuschüssen richtet sich nach den Bestimmungen für die 
 
 <sup>1</sup> Die Gemeinden melden dem Kantonalen Sozialamt auf den von ihm festgesetzten Zeitpunkt die zur Beitragsberechnung erforderlichen Angaben.
 
-<sup>2</sup> Das Kantonale Sozialamt setzt die Kostenanteile gemäss §§ 33 Abs. 2 und 34 Abs. 2 ZLG[^2] fest und richtet sie aus.[^15]
+<sup>2</sup> Das Kantonale Sozialamt setzt die Kostenanteile gemäss §§ 33 Abs. 2 und 34 Abs. 2 ZLG[^2] fest und richtet sie aus.[^17]
 
 # F. Schlussbestimmung
 
@@ -227,10 +234,12 @@ Diese Verordnung tritt rückwirkend auf den 1. Januar 2008 in Kraft.
 [^6]: LS 412.100.
 [^7]: LS 852.21.
 [^8]: LS 852.22.
-[^9]: SR 831.30.
-[^10]: SR 832.10.
-[^11]: SR 832.102.
-[^12]: SR 831.135.1.
-[^13]: Eingefügt durch RRB vom 18. August 2010 (OS 65, 698; ABl 2010, 1783). In Kraft seit 1. Januar 2011.
-[^14]: SR 831.26.
-[^15]: Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 385; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
+[^9]: Fassung gemäss RRB vom 28. September 2011 (OS 66, 865; ABl 2011, 2833). In Kraft seit 1. Januar 2012.
+[^10]: SR 831.30.
+[^11]: SR 832.10.
+[^12]: SR 832.102.
+[^13]: Eingefügt durch RRB vom 28. September 2011 (OS 66, 865; ABl 2011, 2833). In Kraft seit 1. Januar 2012.
+[^14]: SR 831.135.1.
+[^15]: Eingefügt durch RRB vom 18. August 2010 (OS 65, 698; ABl 2010, 1783). In Kraft seit 1. Januar 2011.
+[^16]: SR 831.26.
+[^17]: Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 385; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
