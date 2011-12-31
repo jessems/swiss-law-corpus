@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "932.11"
 title: "Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2010-04-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/932.11/versions/311/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/932.11/versions/312/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20409"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Jagd und den Schutz wildlebender Säugetiere und Vögel
 
 (Jagdverordnung)
 
-Vom 21. Mai 1991 (Stand 1. April 2010)
+Vom 21. Mai 1991 (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -36,7 +36,7 @@ beschliesst:
 
 ###### § 2 Gesuch um Patenterteilung
 
-<sup>1</sup> Wer sich um ein Jagdpatent bewirbt, hat beim Amt für Fischerei und Jagd folgende Unterlagen einzureichen: \*
+<sup>1</sup> Wer sich um ein Jagdpatent bewirbt, hat beim Amt für Wald und Wild folgende Unterlagen einzureichen: \*
 
 - a) Patentgesuch;
 - b) Jagdpass oder Prüfungsausweis;
@@ -53,7 +53,7 @@ beschliesst:
 
 <sup>3</sup> Die Gültigkeit einer anerkannten Jagdprüfung verfällt, wenn kein Nachweis erbracht werden kann, dass die gesuchstellende Person innerhalb den vergangenen zehn Jahren die Jagd aktiv ausgeübt hat.
 
-<sup>4</sup> Erfüllt eine von der gesuchstellenden Person bestandene Jagdprüfung die Anforderungen nach Abs. 1 nicht vollumfänglich, so können die fehlenden Teile ergänzt werden. Das Amt für Fischerei und Jagd legt Art und Umfang der Ergänzung im Einzelfall und unter Berücksichtigung der nach der Prüfung erworbenen Jagdpraxis fest. \*
+<sup>4</sup> Erfüllt eine von der gesuchstellenden Person bestandene Jagdprüfung die Anforderungen nach Abs. 1 nicht vollumfänglich, so können die fehlenden Teile ergänzt werden. Das Amt für Wald und Wild legt Art und Umfang der Ergänzung im Einzelfall und unter Berücksichtigung der nach der Prüfung erworbenen Jagdpraxis fest. \*
 
 ###### § 3 Dokumentierung
 
@@ -63,11 +63,11 @@ beschliesst:
 - b) Jagdgesetzgebung des Kantons;
 - c) Jagdgebietskarte.
 
-<sup>2</sup> Das Amt für Fischerei und Jagd kann den Patentinhabern weitere sachdienliche Unterlagen abgeben.
+<sup>2</sup> Das Amt für Wald und Wild kann den Patentinhabern weitere sachdienliche Unterlagen abgeben. \*
 
 ###### § 4 Gastkarte mit und ohne Waffe
 
-<sup>1</sup> Wer das 14. Altersjahr vollendet hat, kann beim Amt für Fischerei und Jagd eine Gastkarte beantragen. \*
+<sup>1</sup> Wer das 14. Altersjahr vollendet hat, kann beim Amt für Wald und Wild eine Gastkarte beantragen. \*
 
 <sup>2</sup> Die Gastkarte berechtigt den Inhaber zur Ausübung der Jagd an einem vorbestimmten Tag unter Aufsicht eines Patentinhabers. Personen ohne anerkannte Jagdprüfung können eine Gastkarte ohne Waffe lösen. \*
 
@@ -79,7 +79,7 @@ beschliesst:
 
 ###### § 5 Sonderbewilligungen
 
-<sup>1</sup> Für ausserordentliche Hege- und Reduktionsabschüsse, für Sonderfänge mit Lebendfallen oder für die Beizjagd (Falknerei) kann das Amt für Fischerei und Jagd nach Massgabe der eidgenössischen und kantonalen Vorschriften Sonderbewilligungen erteilen. \*
+<sup>1</sup> Für ausserordentliche Hege- und Reduktionsabschüsse, für Sonderfänge mit Lebendfallen oder für die Beizjagd (Falknerei) kann das Amt für Wald und Wild nach Massgabe der eidgenössischen und kantonalen Vorschriften Sonderbewilligungen erteilen. \*
 
 <sup>2</sup> Sonderbewilligungen dürfen nur an Personen erteilt werden, welche die Voraussetzungen für den Erwerb eines Jagdpatents und die fachlichen Qualifikationen für die anzuwenden den Jagdmethoden erfüllen. \*
 
@@ -187,7 +187,7 @@ beschliesst:
 
 <sup>3</sup> Je Patentinhaber darf höchstens ein Jagdhund eingesetzt werden. Am Bau darf gleichzeitig nur ein Hund zum Einsatz gelangen. \*
 
-<sup>4</sup> Das Amt für Fischerei und Jagd kann Jägern die Bewilligung erteilen, ihre Hunde zwecks Anlernung oder Prüfung in den ersten drei Augustwochen im Jagdgebiet nach Wild suchen zu lassen. \*
+<sup>4</sup> Das Amt für Wald und Wild kann Jägern die Bewilligung erteilen, ihre Hunde zwecks Anlernung oder Prüfung in den ersten drei Augustwochen im Jagdgebiet nach Wild suchen zu lassen. \*
 
 ###### § 18 \* …
 
@@ -219,15 +219,15 @@ beschliesst:
 
 ###### § 23 Vorweisung und Rückbehalt von Trophäen und anderen tierischen Teilen
 
-<sup>1</sup> Im Interesse von Untersuchungen über Populationsstruktur, Vitalität, Gesundheit und Lebensraumqualität kann das Amt für Fischerei und Jagd Teile von erlegten Wildtieren, wie Gehörne, Gebisse und dergleichen einfordern und vorübergehend zurückbehalten.
+<sup>1</sup> Im Interesse von Untersuchungen über Populationsstruktur, Vitalität, Gesundheit und Lebensraumqualität kann das Amt für Wald und Wild Teile von erlegten Wildtieren, wie Gehörne, Gebisse und dergleichen einfordern und vorübergehend zurückbehalten. \*
 
 ###### § 24 Jagdstatistik / Schussmeldung
 
-<sup>1</sup> Jeder Patentinhaber hat innert zehn Tagen nach Beendigung der Jagd dem Amt für Fischerei und Jagd eine korrekt ausgefüllte Abschussstatistik über das Resultat der Federwildbejagung abzuliefern. \*
+<sup>1</sup> Jeder Patentinhaber hat innert zehn Tagen nach Beendigung der Jagd dem Amt für Wald und Wild eine korrekt ausgefüllte Abschussstatistik über das Resultat der Federwildbejagung abzuliefern. \*
 
 <sup>2</sup> Wer gemahnt werden muss, hat eine Gebühr von Fr. 20.– zu entrichten. \*
 
-<sup>3</sup> Jeder Beschuss eines Säugetieres ist gleichentags mittels vollständig ausgefüllter Schussmeldekarte dem Amt für Fischerei und Jagd zu melden. \*
+<sup>3</sup> Jeder Beschuss eines Säugetieres ist gleichentags mittels vollständig ausgefüllter Schussmeldekarte dem Amt für Wald und Wild zu melden. \*
 
 # 3. Wildschutz
 
@@ -261,11 +261,11 @@ beschliesst:
 
 ###### § 29 Schalenwildfütterungen
 
-<sup>1</sup> Schalenwildfütterungen dürfen nur in Absprache mit dem Amt für Fischerei und Jagd durchgeführt werden; sie sollen artgerecht und massvoll erfolgen. \*
+<sup>1</sup> Schalenwildfütterungen dürfen nur in Absprache mit dem Amt für Wald und Wild durchgeführt werden; sie sollen artgerecht und massvoll erfolgen. \*
 
 ###### § 30 Halten und Aussetzen von Wildtieren
 
-<sup>1</sup> Wildlebende einheimische Säugetiere und Vögel dürfen nur mit Bewilligung des Amtes für Fischerei und Jagd gefangengehalten werden. \*
+<sup>1</sup> Wildlebende einheimische Säugetiere und Vögel dürfen nur mit Bewilligung des Amtes für Wald und Wild gefangengehalten werden. \*
 
 <sup>2</sup> Wildlebende Säugetiere und Vögel dürfen nur mit Bewilligung der Direktion des Innern ausgesetzt werden. \*
 
@@ -305,7 +305,7 @@ beschliesst:
 
 <sup>3</sup> Selbsthilfemassnahmen gegen Vögel sind nur ausserhalb der Brutzeit zulässig.
 
-<sup>4</sup> Das Abwehrrecht darf nur mit Zustimmung des Amtes für Fischerei und Jagd auf Dritte übertragen werden. Erlegtes Haarraubwild ist dem Amt für Fischerei und Jagd innert zwei Tagen zu melden. \*
+<sup>4</sup> Das Abwehrrecht darf nur mit Zustimmung des Amtes für Wald und Wild auf Dritte übertragen werden. Erlegtes Haarraubwild ist dem Amt für Wald und Wild innert zwei Tagen zu melden. \*
 
 ###### § 36 Hilfsmittel
 
@@ -319,7 +319,7 @@ beschliesst:
 
 <sup>1</sup> Die Direktion des Innern richtet nach Massgabe der Arbeits- und Materialaufwendungen, des Wildschadenrisikos sowie der Verhältnismässigkeit Beiträge an Wildschadenverhütungsmassnahmen aus. \*
 
-<sup>2</sup> Wildschadenverhütungsmassnahmen im Wald sind nur beitragsberechtigt, wenn sie vom Kantonsforstamt angeordnet worden sind. \*
+<sup>2</sup> Wildschadenverhütungsmassnahmen im Wald sind nur beitragsberechtigt, wenn sie vom Amt für Wald und Wild angeordnet worden sind. \*
 
 <sup>3</sup> Bei Massnahmen, die Kosten von mutmasslich über Fr. 2000.– verursachen, ist das Beitragsgesuch im Voraus einzureichen.
 
@@ -331,11 +331,11 @@ beschliesst:
 
 ###### § 39 Verfahren
 
-<sup>1</sup> Gesuche um Beiträge an Wildschadenverhütungsmassnahmen sowie Wildschadenmeldungen sind zu begründen und mit den sachdienlichen Unterlagen dem Amt für Fischerei und Jagd einzureichen. \*
+<sup>1</sup> Gesuche um Beiträge an Wildschadenverhütungsmassnahmen sowie Wildschadenmeldungen sind zu begründen und mit den sachdienlichen Unterlagen dem Amt für Wald und Wild einzureichen. \*
 
-<sup>2</sup> Das Amt für Fischerei und Jagd führt nötigenfalls einen Augenschein durch und kann Sachverständige beiziehen. \*
+<sup>2</sup> Das Amt für Wald und Wild führt nötigenfalls einen Augenschein durch und kann Sachverständige beiziehen. \*
 
-<sup>3</sup> Das Amt für Fischerei und Jagd stellt der Direktion des Innern Antrag. Gegen den Entscheid der Direktion des Innern kann Einsprache erhoben werden. Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen vom 1. April 1976[^5]. \*
+<sup>3</sup> Das Amt für Wald und Wild stellt der Direktion des Innern Antrag. Gegen den Entscheid der Direktion des Innern kann Einsprache erhoben werden. Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen vom 1. April 1976[^5]. \*
 
 # 5. Vollzug und Aufsicht
 
@@ -355,7 +355,7 @@ beschliesst:
 
 ###### § 42 Mitteilung von Strafurteilen
 
-<sup>1</sup> Dem Amt für Fischerei und Jagd ist von jedem rechtskräftigen Strafurteil betreffend Verletzung von Jagdvorschriften eine Urteilskopie zuzustellen. \*
+<sup>1</sup> Dem Amt für Wald und Wild ist von jedem rechtskräftigen Strafurteil betreffend Verletzung von Jagdvorschriften eine Urteilskopie zuzustellen. \*
 
 ###### § 43 Schadenersatz
 
@@ -507,6 +507,23 @@ GS 23, 825
 | 15.12.2009 | 01.04.2010 | § 2<sup>bis</sup> Abs. 4 | geändert | GS 30, 395 |
 | 15.12.2009 | 01.04.2010 | § 6 Abs. 2 | geändert | GS 30, 395 |
 | 15.12.2009 | 01.04.2010 | § 6 Abs. 3 | eingefügt | GS 30, 395 |
+| 08.03.2011 | 01.01.2012 | § 2 Abs. 1 | geändert | GS 31, 71 |
+| 08.03.2011 | 01.01.2012 | § 2<sup>bis</sup> Abs. 4 | geändert | GS 31, 71 |
+| 08.03.2011 | 01.01.2012 | § 3 Abs. 2 | geändert | GS 31, 71 |
+| 08.03.2011 | 01.01.2012 | § 4 Abs. 1 | geändert | GS 31, 71 |
+| 08.03.2011 | 01.01.2012 | § 5 Abs. 1 | geändert | GS 31, 71 |
+| 08.03.2011 | 01.01.2012 | § 17 Abs. 4 | geändert | GS 31, 71 |
+| 08.03.2011 | 01.01.2012 | § 23 Abs. 1 | geändert | GS 31, 71 |
+| 08.03.2011 | 01.01.2012 | § 24 Abs. 1 | geändert | GS 31, 71 |
+| 08.03.2011 | 01.01.2012 | § 24 Abs. 3 | geändert | GS 31, 71 |
+| 08.03.2011 | 01.01.2012 | § 29 Abs. 1 | geändert | GS 31, 71 |
+| 08.03.2011 | 01.01.2012 | § 30 Abs. 1 | geändert | GS 31, 71 |
+| 08.03.2011 | 01.01.2012 | § 35 Abs. 4 | geändert | GS 31, 71 |
+| 08.03.2011 | 01.01.2012 | § 37 Abs. 2 | geändert | GS 31, 71 |
+| 08.03.2011 | 01.01.2012 | § 39 Abs. 1 | geändert | GS 31, 71 |
+| 08.03.2011 | 01.01.2012 | § 39 Abs. 2 | geändert | GS 31, 71 |
+| 08.03.2011 | 01.01.2012 | § 39 Abs. 3 | geändert | GS 31, 71 |
+| 08.03.2011 | 01.01.2012 | § 42 Abs. 1 | geändert | GS 31, 71 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -514,16 +531,21 @@ GS 23, 825
 |---|---|---|---|---|
 | Erlass | 21.05.1991 | 01.06.1991 | Erstfassung | GS 23, 825 |
 | § 2 Abs. 1 | 09.12.1998 | 01.01.1999 | geändert | GS 26, 251 |
+| § 2 Abs. 1 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 | § 2 Abs. 1, d) | 18.05.2004 | 10.07.2004 | eingefügt | GS 28, 155 |
 | § 2<sup>bis</sup> | 18.05.2004 | 10.07.2004 | eingefügt | GS 28, 155 |
 | § 2<sup>bis</sup> Abs. 1 | 15.12.2009 | 01.04.2010 | geändert | GS 30, 395 |
 | § 2<sup>bis</sup> Abs. 2 | 15.12.2009 | 01.04.2010 | geändert | GS 30, 395 |
 | § 2<sup>bis</sup> Abs. 4 | 15.12.2009 | 01.04.2010 | geändert | GS 30, 395 |
+| § 2<sup>bis</sup> Abs. 4 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
+| § 3 Abs. 2 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 | § 4 Abs. 1 | 18.05.2004 | 10.07.2004 | geändert | GS 28, 155 |
+| § 4 Abs. 1 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 | § 4 Abs. 2 | 18.05.2004 | 10.07.2004 | geändert | GS 28, 155 |
 | § 4 Abs. 4 | 18.05.2004 | 10.07.2004 | eingefügt | GS 28, 155 |
 | § 4 Abs. 5 | 18.05.2004 | 10.07.2004 | eingefügt | GS 28, 155 |
 | § 5 Abs. 1 | 18.05.2004 | 10.07.2004 | geändert | GS 28, 155 |
+| § 5 Abs. 1 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 | § 5 Abs. 2 | 18.05.2004 | 10.07.2004 | geändert | GS 28, 155 |
 | § 6 Abs. 1, a) | 03.06.2008 | 01.01.2009 | geändert | GS 29, 771 |
 | § 6 Abs. 1, b) | 03.06.2008 | 01.01.2009 | geändert | GS 29, 771 |
@@ -558,32 +580,44 @@ GS 23, 825
 | § 17 Abs. 3 | 18.05.2004 | 10.07.2004 | geändert | GS 28, 155 |
 | § 17 Abs. 4 | 07.09.1994 | 07.09.1994 | eingefügt | GS 24, 473 |
 | § 17 Abs. 4 | 18.05.2004 | 10.07.2004 | geändert | GS 28, 155 |
+| § 17 Abs. 4 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 | § 18 | 18.05.2004 | 10.07.2004 | aufgehoben | GS 28, 155 |
 | § 19 Abs. 1 | 18.05.2004 | 10.07.2004 | geändert | GS 28, 155 |
 | § 20 | 18.05.2004 | 10.07.2004 | totalrevidiert | GS 28, 155 |
 | § 20 Abs. 1 | 07.09.1994 | 07.09.1994 | geändert | GS 24, 473 |
 | § 21 Abs. 2 | 18.05.2004 | 10.07.2004 | geändert | GS 28, 155 |
 | § 21 Abs. 3 | 18.05.2004 | 10.07.2004 | eingefügt | GS 28, 155 |
+| § 23 Abs. 1 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 | § 24 Abs. 1 | 18.05.2004 | 10.07.2004 | geändert | GS 28, 155 |
+| § 24 Abs. 1 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 | § 24 Abs. 2 | 18.05.2004 | 10.07.2004 | geändert | GS 28, 155 |
 | § 24 Abs. 3 | 18.05.2004 | 10.07.2004 | eingefügt | GS 28, 155 |
+| § 24 Abs. 3 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 | § 25 Abs. 1, c) | 07.09.1994 | 07.09.1994 | geändert | GS 24, 473 |
 | § 26 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 27 | 23.02.1999 | 01.04.1999 | aufgehoben | GS 26, 327 |
 | § 28 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 29 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 29 Abs. 1 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 | § 30 Abs. 1 | 09.12.1998 | 01.01.1999 | geändert | GS 26, 251 |
+| § 30 Abs. 1 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 | § 30 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 31 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 35 Abs. 4 | 09.12.1998 | 01.01.1999 | geändert | GS 26, 251 |
+| § 35 Abs. 4 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 | § 37 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 37 Abs. 2 | 23.02.1999 | 01.04.1999 | geändert | GS 26, 327 |
+| § 37 Abs. 2 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 | § 38 Abs. 2 | 07.09.1994 | 07.09.1994 | geändert | GS 24, 473 |
 | § 39 Abs. 1 | 09.12.1998 | 01.01.1999 | geändert | GS 26, 251 |
+| § 39 Abs. 1 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 | § 39 Abs. 2 | 09.12.1998 | 01.01.1999 | geändert | GS 26, 251 |
+| § 39 Abs. 2 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 | § 39 Abs. 3 | 09.12.1998 | 01.01.1999 | geändert | GS 26, 251 |
 | § 39 Abs. 3 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 39 Abs. 3 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 | § 42 Abs. 1 | 09.12.1998 | 01.01.1999 | geändert | GS 26, 251 |
+| § 42 Abs. 1 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 | § 43 Abs. 1, d) | 03.06.2008 | 01.01.2009 | geändert | GS 29, 771 |
 | § 43 Abs. 1, e) | 03.06.2008 | 01.01.2009 | geändert | GS 29, 771 |
 | § 43 Abs. 1, f) | 03.06.2008 | 01.01.2009 | geändert | GS 29, 771 |
