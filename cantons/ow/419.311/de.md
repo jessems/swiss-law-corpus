@@ -3,148 +3,116 @@ jurisdiction: "OW"
 number: "419.311"
 title: "Reglement über den Kathriner-Egger-Fonds"
 lang: "de"
-version: "2007-02-01"
-source: "https://www.lexfind.ch/tolv/69604/de"
+version: "2012-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/419.311/versions/753/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13630"
-format: "pdf"
+format: "lexwork"
 ---
 
 419.311
-Reglement
-über den Kathriner-Egger-Fonds
-vom 6. Februar 20071
+
+Reglement<br>über den Kathriner-Egger-Fonds
+
+vom 06.02.2007 (Stand 01.01.2012)
 
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 76 Absatz 2 Ziffer 9 der Kantonsverfassung vom 19. Mai
-19682,
+
+gestützt auf Artikel 76 Absatz 2 Ziffer 9 der Kantonsverfassung vom 19. Mai 1968[^1],
+
 beschliesst:
-Art. 1
 
-Name und Herkunft
+###### Art. 1 Name und Herkunft
 
-1
+<sup>1</sup> Der „Kathriner-Egger-Fonds“ beruht auf einer Vergabung von Bertha Kathriner-Egger, 1895 bis 1960, Sursee, zugunsten des Kantons laut letztwilliger Verfügung vom 16. März 1960.
 
-Der „Kathriner-Egger-Fonds“ beruht auf einer Vergabung von Bertha
-Kathriner-Egger, 1895 bis 1960, Sursee, zugunsten des Kantons laut
-letztwilliger Verfügung vom 16. März 1960.
-2
-Die Bestände folgender Fonds, insgesamt Fr. 175 826.35, wurden per
-31. Januar 2006 dem Kathriner-Egger-Fonds überführt: Ausbildungsfonds
-für die berufliche Ausbildung von körperlich und geistig Behinderten,
-Bannerherr Spichtig-Stiftung, Hauptmann Fanger-Stiftung, Landammann
-Franz Wirz-Stiftung.
+<sup>2</sup> Die Bestände folgender Fonds, insgesamt Fr. 175 826.35, wurden per 31. Januar 2006 dem Kathriner-Egger-Fonds überführt: Ausbildungsfonds für die berufliche Ausbildung von körperlich und geistig Behinderten, Bannerherr Spichtig-Stiftung, Hauptmann Fanger-Stiftung, Landammann Franz Wirz-Stiftung.
 
-Art. 2
+###### Art. 2 Zweck
 
-Zweck
+<sup>1</sup> Der Fonds bezweckt die Unterstützung von Personen in Ausbildung und Familien mit Kindern in Ausbildung, für welche keine oder ungenügend kantonale Stipendien gesprochen werden können und die finanziell schlecht gestellt sind.
 
-1
+<sup>2</sup> Die Unterstützung erfolgt in Form von jährlichen Ausbildungsbeiträgen, welche auf schriftliches Gesuch hin zugesprochen werden können. Es besteht kein Anspruch auf einen Ausbildungsbeitrag.
 
-Der Fonds bezweckt die Unterstützung von Personen in Ausbildung und
-Familien mit Kindern in Ausbildung, für welche keine oder ungenügend
-kantonale Stipendien gesprochen werden können und die finanziell schlecht
-gestellt sind.
-2
+###### Art. 3 Voraussetzungen
 
-Die Unterstützung erfolgt in Form von jährlichen Ausbildungsbeiträgen,
-welche auf schriftliches Gesuch hin zugesprochen werden können. Es
-besteht kein Anspruch auf einen Ausbildungsbeitrag.
-Art. 3
+<sup>1</sup> Ausbildungsbeiträge im Sinne dieses Reglements werden nur Personen zugesprochen, die zivilrechtlichen Wohnsitz im Kanton haben.
 
-Voraussetzungen
+<sup>2</sup> Personen, die gesetzlich verpflichtet sind, die Ausbildungskosten zu tragen oder sich daran zu beteiligen, wird eine den Verhältnissen entsprechende Eigenleistung zugemutet.
 
-1
+<sup>3</sup> Gesuchstellende müssen den Nachweis erbringen, dass andere Möglichkeiten der Mitfinanzierung der entsprechenden Ausbildung ausgeschöpft sind (kantonaler Stipendienentscheid, Beitragsentscheide von Fonds und/oder Stiftungen, Empfehlungen eines Sozialamtes usw.).
 
-Ausbildungsbeiträge im Sinne dieses Reglements werden nur Personen
-zugesprochen, die zivilrechtlichen Wohnsitz im Kanton haben.
-2
+###### Art. 4 Mittelverwendung
 
-Personen, die gesetzlich verpflichtet sind, die Ausbildungskosten zu tragen
-oder sich daran zu beteiligen, wird eine den Verhältnissen entsprechende
-Eigenleistung zugemutet.
-3
+<sup>1</sup> Für die Jahre 2012 bis 2016 dürfen dem Fonds höchstens Fr. 150 000.– entnommen werden. Pro Jahr können somit durchschnittlich Fr. 30 000.– an Ausbildungsbeiträgen ausgeschüttet werden. \*
 
-Gesuchstellende müssen den Nachweis erbringen, dass andere
-Möglichkeiten der Mitfinanzierung der entsprechenden Ausbildung
-ausgeschöpft sind (kantonaler Stipendienentscheid, Beitragsentscheide von
-Fonds und/oder Stiftungen, Empfehlungen eines Sozialamtes usw.).
-Art. 4
+<sup>2</sup> Die in einem Kalenderjahr anfallenden Zinsen werden dem Fondsvermögen zugeschlagen.
 
-Mittelverwendung
+<sup>3</sup> Über die Mittelverwendung ab 2017 wird im Jahre 2016 neu entschieden. \*
 
-1
-Für die Jahre 2007 bis 2011 dürfen dem Fonds höchstens Fr. 150 000.–
-entnommen werden. Pro Jahr können somit durchschnittlich Fr. 30 000.– an
-Ausbildungsbeiträgen ausgeschüttet werden.
-2
+###### Art. 5 \* Ausbildungsbeiträge
 
-Die in einem Kalenderjahr anfallenden Zinsen werden dem Fondsvermögen zugeschlagen.
-3
+<sup>1</sup> Über die Zusprechung von Ausbildungsbeiträgen wird jährlich einmal entschieden. Pro Gesuch werden höchstens Fr. 5 000.– gesprochen. Die Gesuche werden in der Reihenfolge des Eingangs bearbeitet.
 
-Über die Mittelverwendung ab 2012 wird im Jahre 2011 neu entschieden.
+###### Art. 6 Verwaltung
 
-Reglement über den Kathriner-Egger-Fonds
+<sup>1</sup> Das Bildungs- und Kulturdepartement hat folgende Aufgaben:
 
-Art. 5
+- a. Information der Öffentlichkeit über den Kathriner-Egger-Fonds;
+- b. Prüfung der Beitragsgesuche im Sinne von Art. 2 und 3 dieses Reglements;
+- c. Zusprechung der Ausbildungsbeiträge im Sinne von Art. 4 und 5 dieses Reglements gestützt auf die Anträge der Fachstelle für Ausbildungsbeiträge;
+- d. Veranlassung der Auszahlung der zugesprochenen Ausbildungsbeiträge.
 
-419.311
+<sup>2</sup> Die Finanzverwaltung hat folgende Aufgaben:
 
-Ausbildungsbeiträge
+- a. Auszahlung der zugesprochenen Ausbildungsbeiträge,
+- b. Rechnungsführung des Fonds,
+- c. Anlage des Fondsvermögens.
 
-Über die Zusprechung von Ausbildungsbeiträgen wird jährlich einmal
-entschieden. Pro Gesuch werden höchstens Fr. 3 000.– gesprochen. Die
-Gesuche werden in der Reihenfolge des Eingangs bearbeitet.
-Art. 6
+<sup>3</sup> Der Fonds wird in der Staatsrechnung gesondert ausgewiesen.
 
-Verwaltung
+###### Art. 7 Aufsicht und Evaluation
 
-1
+<sup>1</sup> Der Kathriner-Egger-Fonds untersteht der Aufsicht des Regierungsrats.
 
-Das Bildungs- und Kulturdepartement hat folgende Aufgaben:
-a. Information der Öffentlichkeit über den Kathriner-Egger-Fonds,
-b. Prüfung der Beitragsgesuche im Sinne von Art. 2 und 3 dieses
-Reglements,
-c. Zusprechung der Ausbildungsbeiträge im Sinne von Art. 4 und 5 dieses
-Reglements gestützt auf die Anträge der Fachstelle für Ausbildungsbeiträge,
-d. Veranlassung der Auszahlung der zugesprochenen Ausbildungsbeiträge.
-2
+<sup>2</sup> Das Bildungs- und Kulturdepartement hat das vorliegende Reglement zu evaluieren, dem Regierungsrat bis Mitte 2016 Bericht zu erstatten und insbesondere gemäss Art. 4 Abs. 3 dieses Reglements Antrag zu stellen. \*
 
-Die Finanzverwaltung hat folgende Aufgaben:
-a. Auszahlung der zugesprochenen Ausbildungsbeiträge,
-b. Rechnungsführung des Fonds,
-c. Anlage des Fondsvermögens.
-3
+###### Art. 8 Aufhebung des bisherigen Reglements
 
-Der Fonds wird in der Staatsrechnung gesondert ausgewiesen.
+<sup>1</sup> Das Reglement über den Kathriner-Egger-Fonds vom 12. April 1983[^2] wird aufgehoben.
 
-Art. 7
-1
+###### Art. 9 Inkrafttreten
 
-Aufsicht und Evaluation
+<sup>1</sup> Das Reglement tritt rückwirkend auf den 1. Februar 2007 in Kraft.
 
-Der Kathriner-Egger-Fonds untersteht der Aufsicht des Regierungsrats.
+**Informationen zum Erlass**
 
-2
+Ursprüngliche Fundstelle: OGS 2007, 7
 
-Das Bildungs- und Kulturdepartement hat das vorliegende Reglement zu
-evaluieren, dem Regierungsrat bis Mitte 2011 Bericht zu erstatten und
-insbesondere gemäss Art. 4 Abs. 3 dieses Reglements Antrag zu stellen.
-Art. 8
+geändert durch
 
-Aufhebung des bisherigen Reglements
+- Nachtrag vom 29. November 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 71)
 
-Das Reglement über den Kathriner-Egger-Fonds vom 12. April 19833 wird
-aufgehoben.
-Art. 9
+OGS 2007, 7
 
-Inkrafttreten
+# Änderungstabelle - Nach Beschluss
 
-Das Reglement tritt rückwirkend auf den 1. Februar 2007 in Kraft.
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 06.02.2007 | 01.02.2007 | Erlass | Erstfassung | OGS 2007, 7 |
+| 29.11.2011 | 01.01.2012 | Art. 4 Abs. 1 | geändert | OGS 2011, 71 |
+| 29.11.2011 | 01.01.2012 | Art. 4 Abs. 3 | geändert | OGS 2011, 71 |
+| 29.11.2011 | 01.01.2012 | Art. 5 | totalrevidiert | OGS 2011, 71 |
+| 29.11.2011 | 01.01.2012 | Art. 7 Abs. 2 | geändert | OGS 2011, 71 |
 
-1
-2
-3
+# Änderungstabelle - Nach Artikel
 
-ABl 2007, 185
-GDB 101
-Nicht veröffentlicht
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 06.02.2007 | 01.02.2007 | Erstfassung | OGS 2007, 7 |
+| Art. 4 Abs. 1 | 29.11.2011 | 01.01.2012 | geändert | OGS 2011, 71 |
+| Art. 4 Abs. 3 | 29.11.2011 | 01.01.2012 | geändert | OGS 2011, 71 |
+| Art. 5 | 29.11.2011 | 01.01.2012 | totalrevidiert | OGS 2011, 71 |
+| Art. 7 Abs. 2 | 29.11.2011 | 01.01.2012 | geändert | OGS 2011, 71 |
+
+[^1]: GDB 101.0
+[^2]: Nicht veröffentlicht
