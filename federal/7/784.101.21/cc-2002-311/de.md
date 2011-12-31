@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Verordnung des Bundesamtes für Kommunikation vom 14. Juni 2002 über Fernmeldeanlagen"
 lang: "de"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20111001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20111001-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des Bundesamtes für Kommunikation
 
 784.101.21
 
-vom 14. Juni 2002 (Stand am 1. Oktober 2011)
+vom 14. Juni 2002 (Stand am 1. Januar 2012)
 
 Das Bundesamt für Kommunikation,
 gestützt auf Artikel 31 Absätze 2 und 5 des Fernmeldegesetzes vom 30. April 19971
@@ -593,14 +593,14 @@ Funkortung
 4
 1
 8
-10
+11
 6
-14
+15
 9
 5
 5
 3
-8
+9
 3
 6
 5
@@ -609,7 +609,7 @@ Funkortung
 4
 3
 5
-7
+8
 1
 6
 6
@@ -625,9 +625,9 @@ Funkortung
 Fassung gemäss Ziff. I der V des BAKOM vom 5. Dez 2008 (AS 2008 6471). Bereinigt
 gemäss Ziff. II der V des BAKOM vom 17. Aug. 2009 (AS 2009 4229), Ziff. I der V des
 BAKOM vom 30. Nov. 2009 (AS 2009 6543), vom 15. März 2010 (AS 2010 959), vom
-16. Aug. 2010 (AS 2010 3549), vom 1. Nov. 2010 (AS 2010 5067) und Ziff. II der V des
-BAKOM vom 7. April 2011 (AS 2011 1391) und vom 5. Sept. 2011, in Kraft seit
-1. Okt. 2011 (AS 2011 4339).
+16. Aug. 2010 (AS 2010 3549), vom 1. Nov. 2010 (AS 2010 5067), Ziff. II der V des
+BAKOM vom 7. April 2011 (AS 2011 1391), vom 5. Sept. 2011 (AS 2011 4339) und
+Ziff. I der V des BAKOM vom 14. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5265).
 Die vorgeschriebenen Schnittstellen können beim Bundesamt für Kommunikation,
 Zukunftstrasse 44, Postfach, 2501 Biel, oder unter www.bakom.ch > Das BAKOM >
 Rechtliche Grundlagen > Vollzugspraxis > Geräte & Anlagen > Technische Schnittstellenanforderungen (RIR) bezogen werden.
@@ -671,15 +671,15 @@ CB-Funkanlagen
 Funkortung (zivil)
 
 7
-6
+7
 4
 9
 14
 9
 7
 5
-8
-6
+9
+7
 
 RIR1022
 RIR1023
