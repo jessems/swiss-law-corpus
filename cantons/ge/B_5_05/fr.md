@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05"
 title: "Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/174232/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/174234/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31310"
 format: "pdf"
 ---
@@ -33,7 +33,8 @@ c) aux fonctionnaires de la prison, sous réserve des dispositions particulière
 d) aux membres du personnel du pouvoir judiciaire;
 e) au personnel des établissements publics médicaux, sous réserve des dispositions particulières applicables au personnel médical énoncées dans les règlements des services
 médicaux adoptés par les établissements publics médicaux;
-f) au personnel de l'office cantonal des assurances sociales et des établissements qu'il regroupe, ainsi que de l'Hospice général.
+f) au personnel de l'office cantonal des assurances sociales et des établissements qu'il regroupe, ainsi que de l'Hospice général;
+g) au personnel de l'Institution de maintien, d'aide et de soins à domicile. (22)
 2 Les fonctions qui relèvent des lois :
 a) sur l’instruction publique, du 6 novembre 1940;
 b) sur l’université, du 13 juin 2008, en tant qu’elles ne sont pas exercées par des membres du corps administratif et technique,
@@ -89,8 +90,8 @@ Art. 9 Personnel en formation
 1 Est un apprenti le membre du personnel engagé en cette qualité pour acquérir une formation professionnelle définie dans un règlement fédéral ou cantonal d’apprentissage.
 2 Est un stagiaire le membre du personnel engagé en cette qualité pour, notamment, acquérir ou compléter une formation professionnelle.
 Art. 9A (4) Secret de fonction
-1 Les membres du personnel de la fonction publique sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la
 
+1 Les membres du personnel de la fonction publique sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la
 mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(18), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui.
 2 L’obligation de garder le secret subsiste après la cessation des rapports de service.
 3 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires.
@@ -207,7 +208,7 @@ genevoise, un établissement public genevois, une fondation de droit public gene
 
 Section 3 Autres membres du personnel
 Art. 24 Résiliation
-1 Les rapports de service prennent fin à l’échéance ducontrat conclu pour une durée déterminée.
+1 Les rapports de service prennent fin à l’échéance du contrat conclu pour une durée déterminée.
 2 Lorsque le contrat est conclu pour une durée indéterminée, chacune des parties peut mettre fin aux rapports de service en respectant le délai de congé. L’intéressé est entendu par
 l’autorité compétente; il peut demander que le motif de la résiliation lui soit communiqué.
 
@@ -251,6 +252,7 @@ effet immédiat peut cependant agir rétroactivement au jour de l'ouverture de l
 Art. 29 Coordination avec d’autres procédures administrative, civile et pénale
 1 Lorsque les faits reprochés à un membre du personnel relèvent également d’une autre autorité disciplinaire administrative, celle-ci est saisie préalablement.
 2 Lorsque les faits reprochés à un membre du personnel peuvent faire l’objet d’une sanction civile ou pénale, l’autorité disciplinaire administrative applique, dans les meilleurs délais, les
+
 dispositions des articles 16, 21 et 27, sans préjudice de la décision de l’autorité judiciaire civile ou pénale saisie.
 
 Section 2 Contentieux
@@ -358,6 +360,8 @@ n.t. : intitulé de la loi, 2A phr. 1, 6/2, 10, 15/1, 16, 17/1, 23/1, 23/5, 26, 
 28.11.2010
 21. n.t. : rectification selon 7C/1, B 2 05 (30/2, 30/3, 31/1, 31/2, 31/3, 31A, 32/1, 32/3, 32/4, 32/5, 32/6)
 01.01.2011
+22. n. : 1/1g
+18.03.2011
 
 01.01.2000
 16.08.2001
@@ -384,3 +388,4 @@ Modifications :
 02.09.2010
 01.01.2011
 01.01.2011
+01.01.2012
