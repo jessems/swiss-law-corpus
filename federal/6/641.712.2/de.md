@@ -4,8 +4,8 @@ sr: "641.712.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/638"
 title: "Verordnung des UVEK vom 27. September 2007 über das nationale Emissionshandelsregister"
 lang: "de"
-version: "2007-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/638/20071015/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-638-20071015-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/638/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-638-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des UVEK
 
 641.712.2
 
-vom 27. September 2007 (Stand am 15. Oktober 2007)
+vom 27. September 2007 (Stand am 1. Januar 2012)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation (UVEK),
@@ -38,7 +38,7 @@ berkonto verfügen.
 2 Unternehmen und Personen, denen keine Emissionsrechte zugeteilt werden, müs-
 
 sen über ein Personenkonto verfügen.
-Art. 3
+Art. 32
 
 Kontoeröffnung
 
@@ -49,29 +49,27 @@ beim Bundesamt für Umwelt (BAFU) beantragen.
 
 a.
 
-für Unternehmen einen Auszug aus dem Handelsregister;
+für Unternehmen: einen Auszug aus dem Handelsregister sowie einen Identitätsnachweis der zur Vertretung des Unternehmens berechtigten Person;
 
 b.
 
-für Personen einen Identitätsnachweis;
+für Personen: einen Identitätsnachweis;
 
 c.
 
-Name, postalische und elektronische Adresse der Antragstellerin oder des
+Namen, postalische und elektronische Adresse der Antragstellerin oder des
 Antragstellers;
 
 d.
 
-Namen, postalische und elektronische Adressen von mindestens zwei,
-höchstens drei Kontobevollmächtigten und deren Identitätsnachweis;
-
-e.
-
-eine Erklärung, wonach die Antragstellerin oder der Antragsteller die allgemeinen Bedingungen für das Register anerkennt.
+Namen, postalische und elektronische Adressen von zwei Kontobevollmächtigten sowie deren Identitätsnachweise;
 
 AS 2007 4531
 1
 SR 641.712
+2
+Fassung gemäss Ziff. I der V des UVEK vom 15. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6205).
 
 1
 
@@ -79,10 +77,45 @@ SR 641.712
 
 Steuern
 
-3 Das BAFU kann zusätzliche Nachweise verlangen, sofern es diese für die Konto-
+e.
 
-eröffnung benötigt.
-4 Es eröffnet das beantragte Konto, sobald die Gebühren dafür entrichtet wurden.
+Namen, postalische und elektronische Adressen der Transaktionsvalidiererin
+oder des Transaktionsvalidierers sowie deren oder dessen Identitätsnachweis;
+
+f.
+
+eine Erklärung, wonach die Antragstellerin oder der Antragsteller die allgemeinen Bedingungen für das Register anerkennt.
+
+3 Unternehmen mit Sitz in einem Staat, in dem kein Handelsregister geführt wird,
+
+bestätigen ihre Existenz und die Zeichnungsberechtigung der zur Vertretung des
+Unternehmens berechtigten Person durch einen anderen Nachweis.
+4 Das BAFU kann verlangen, dass die Angaben nach Absatz 2 und 3 beglaubigt
+
+werden.
+5 Es kann zusätzliche Nachweise verlangen, sofern es diese für die Kontoeröffnung
+
+benötigt.
+6 Es eröffnet das beantragte Konto, sobald die Gebühren dafür entrichtet wurden.
+
+Art. 3a3
+
+Zustellungsdomizil
+
+Ein Unternehmen oder eine Person nach Artikel 2 Absatz 2 kann über ein Personenkonto nur dann verfügen, wenn die folgenden Personen ein Zustellungsdomizil in
+der Schweiz bezeichnet haben:
+a.
+
+bei Unternehmen die zur Vertretung des Unternehmens berechtigte Person
+oder bei Personen die Kontoinhaberin oder der Kontoinhaber;
+
+b.
+
+die zwei Kontobevollmächtigten; und
+
+c.
+
+die Transaktionsvalidiererin oder der Transaktionsvalidierer.
 
 Art. 4
 
@@ -104,21 +137,37 @@ Art. 5
 Eintrag im Register
 
 1 Sämtliche Emissionsgutschriften müssen im Register aufgezeichnet sein.
+
+3
+
+2
+
+Eingefügt durch Ziff. I der V des UVEK vom 15. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6205).
+
+Nationales Emissionshandelsregister
+
+641.712.2
+
 2 Alle Veränderungen im Bestand der Emissionsgutschriften werden über das Regis-
 
 ter vorgenommen.
-Art. 6
+Art. 64
 
 Übertragung
 
 1 Die Emissionsgutschriften sind frei handelbar.
-2 Die Kontobevollmächtigten nach Artikel 3 Absatz 2 Buchstabe d haben Anspruch
+2 Die Kontobevollmächtigten und die Transaktionsvalidiererin oder der Transak-
 
-auf einen gesicherten Zugang zum Register.
-3 Sie müssen bei jeder Anordnung zur Übertragung von Emissionsgutschriften das
+tionsvalidierer haben Anspruch auf einen gesicherten Zugang zum Register.
+3 Die Kontobevollmächtigten müssen bei jeder Anordnung zur Übertragung von
 
-Quell- und das Zielkonto sowie Art und Menge der zu übertragenden Emissionsgutschriften angeben.
-4 Die Übertragung erfolgt nach einem standardisierten Verfahren.
+Emissionsgutschriften das Quell- und das Zielkonto sowie Art und Menge der zu
+übertragenden Emissionsgutschriften angeben.
+4 Die Emissionsgutschriften werden übertragen, wenn die Transaktionsvalidiererin
+
+oder der Transaktionsvalidierer der Übertragung zustimmt.
+5 Die Übertragung erfolgt nach einem standardisierten Verfahren.
 
 Art. 7
 
@@ -131,31 +180,48 @@ Registerführung
 3 Es stellt sicher, dass anhand der bei der Übertragung erstellten Protokolle alle für
 
 die Übertragung wesentlichen Elemente jederzeit nachvollzogen werden können.
+4 Es
 
-2
-
-Nationales Emissionshandelsregister
-
+kann zusätzlich zu den bei der Kontoeröffnung eingereichten Nachweisen
+jederzeit weitere Nachweise verlangen, wenn dies für den sicheren Betrieb des
+Registers notwendig ist.5
 Art. 8
-
-641.712.2
 
 Haftungsausschluss
 
 Der Bund haftet nicht für Schäden wegen mangelhafter Übertragung der Emissionsgutschriften, wegen eingeschränkten Zugangs zum Register oder wegen Missbrauchs des Registers durch Dritte.
-Art. 9
+Art. 96
 
 Sanktionen
 
-Bei Verstössen gegen die Vorschriften über das Register verfügt das BAFU den
-Entzug der betroffenen Vollmachten und die Sperrung der betroffenen Konti.
+Bei Verstössen gegen die Vorschriften über das Register sperrt das BAFU die
+betroffenen Nutzerzugänge oder Konti. Die Nutzerzugänge und Konti bleiben so
+lange gesperrt, bis die Anforderungen dieser Verordnung und der allgemeinen
+Bedingungen für das Register nach Artikel 3 Absatz 2 Buchstabe f wieder erfüllt
+sind.
+4
+5
+6
+
+Fassung gemäss Ziff. I der V des UVEK vom 15. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6205).
+Eingefügt durch Ziff. I der V des UVEK vom 15. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6205).
+Fassung gemäss Ziff. I der V des UVEK vom 15. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6205).
+
+3
+
+641.712.2
+
+Steuern
 
 3. Abschnitt: Gebühren und Datenschutz
 Art. 10
 
 Gebühren
 
-Die Erhebung von Gebühren richtet sich nach Artikel 4 Absatz 2 der Gebührenverordnung BAFU vom 3. Juni 20052.
+Die Erhebung von Gebühren richtet sich nach Artikel 4 Absatz 2 der Gebührenverordnung BAFU vom 3. Juni 20057.
 Art. 11
 
 Datenschutz
@@ -163,18 +229,33 @@ Datenschutz
 Die Registerdaten werden elektronisch veröffentlicht, soweit sie nicht besonders
 schützenswert sind.
 
-4. Abschnitt: Inkrafttreten
+4. Abschnitt: Schlussbestimmungen8
+Art. 11a9
+
+Übergangsbestimmungen zur Änderung vom 15. November 2011
+
+1 Unternehmen und Personen, die ihr Konto vor Inkrafttreten der Änderung vom
+
+15. November 2011 eröffnet haben, müssen bis spätestens 90 Tage nach Inkrafttreten eine Transaktionsvalidiererin oder einen Transaktionsvalidierer bezeichnen.
+2 Für Konti nach Absatz 1 gilt Artikel 3a nicht.
+
 Art. 12
+
+Inkrafttreten10
+
 Die Verordnung tritt am 15. Oktober 2007 in Kraft.
 
-2
-
-SR 814.014
-
-3
-
-641.712.2
+7
+8
+9
+10
 
 4
 
-Steuern
+SR 814.014
+Fassung gemäss Ziff. I der V des UVEK vom 15. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6205).
+Eingefügt durch Ziff. I der V des UVEK vom 15. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6205).
+Eingefügt durch Ziff. I der V des UVEK vom 15. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6205).
