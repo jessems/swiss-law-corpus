@@ -1,0 +1,299 @@
+---
+jurisdiction: "SG"
+number: "320.1"
+title: "Gesetz über die Spitalplanung und -finanzierung"
+lang: "de"
+version: "2012-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.1/versions/1381/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/17049"
+format: "lexwork"
+---
+
+320.1
+
+Gesetz<br>über die Spitalplanung und -finanzierung
+
+(SPFG)
+
+vom 31.01.2012 (Stand 01.01.2012)
+
+Der Kantonsrat des Kantons St.Gallen
+
+hat von der Botschaft der Regierung vom 24. Mai 2011[^1] Kenntnis genommen und
+
+erlässt
+
+in Ausführung der Bundesgesetzgebung über die Krankenversicherung[^2]
+
+als Gesetz:[^3]
+
+# (1.) I. Allgemeine Bestimmungen
+
+###### Art. 1 Stationäre Gesundheitsversorgung
+
+<sup>1</sup> Der Kanton stellt eine bedarfsgerechte und zeitgemässe stationäre Gesundheitsversorgung unter Berücksichtigung von Qualität und Wirtschaftlichkeit sicher.
+
+<sup>2</sup> Er fördert:
+
+- a) die Aus-, Fort- und Weiterbildung des Spitalpersonals;
+- b) medizinische Netzwerke;
+- c) die Zusammenarbeit von Spitälern;
+- d) Projekte der anwendungsorientierten Forschung.
+
+###### Art. 2 Begriffe
+
+<sup>1</sup> In diesem Erlass bedeuten:
+
+- a) Spital: Gesamtheit der Institutionen, einschliesslich Geburtshäuser, oder deren Abteilungen, die der stationären Behandlung akuter Krankheiten oder der stationären Durchführung von Massnahmen der medizinischen Rehabilitation dienen;
+- b) medizinische Leistungseinheit: Zusammenzug von medizinisch verwandten Diagnosen und Behandlungen;
+- c) Leistungsgruppe: Zusammenzug von medizinischen Leistungseinheiten nach medizinischen und wirtschaftlichen Kriterien für die Vergabe von Leistungsaufträgen;
+- d) Zusatzleistungen: Leistungen bei stationärer Behandlung von Patientinnen und Patienten, die über die obligatorischen Leistungen nach der Sozialversicherungsgesetzgebung des Bundes hinausgehen.
+
+# (2.) II. Zuständigkeiten
+
+###### Art. 3 Kantonsrat
+
+<sup>1</sup> Der Kantonsrat:
+
+- a) übt die Oberaufsicht über die stationäre Gesundheitsversorgung aus;
+- b) beschliesst im Rahmen des Voranschlags Kantonsbeiträge für die stationäre Gesundheitsversorgung sowie für gemeinwirtschaftliche Leistungen;
+- c) beschliesst zusätzliche kantonale Beiträge zur Sicherstellung versorgungspolitisch notwendiger Leistungen.
+
+###### Art. 4 Regierung
+
+<sup>1</sup> Die Regierung:
+
+- a) übt die Aufsicht über die stationäre Gesundheitsversorgung aus;
+- b) erlässt und überprüft periodisch Spitalplanung und Spitalliste;
+- c) erteilt Leistungsaufträge und legt damit verbundene Auflagen und Bedingungen fest;
+- d) genehmigt die Tarifverträge nach dem Bundesgesetz über die Krankenversicherung vom 18. März 1994;[^4]
+- e) setzt die Tarife fest, wenn keine Einigung zwischen den Tarifpartnern zustande kommt;
+- f) kann nach Art. 51 und 54 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^5] ein Globalbudget für die Finanzierung der Spitäler aufstellen.
+
+###### Art. 5 Zuständiges Departement
+
+<sup>1</sup> Das zuständige Departement erfüllt die Aufgaben der Spitalplanung und der Spitalfinanzierung, die nicht einem anderen Organ zugewiesen sind.
+
+<sup>2</sup> Dem zuständigen Departement obliegen insbesondere:
+
+- a) Erstellung und periodische Überprüfung der Spitalplanung sowie der Spitalliste zuhanden der Regierung;
+- b) Durchführung des Evaluationsverfahrens zur Vergabe der Leistungsaufträge und ihre Verhandlung mit den Spitälern;
+- c) Überprüfung von Qualität, Wirksamkeit und Wirtschaftlichkeit der vereinbarten Leistungen;
+- d) Überprüfung der Einhaltung der Voraussetzungen, Auflagen und Bedingungen für die Vergabe der Leistungsaufträge;
+- e) Überprüfung der Voraussetzungen und Bewilligung einer Kostenübernahme für stationäre Behandlungen von st.gallischen Patientinnen und Patienten in ausserkantonalen Spitälern und in Spitälern, die nicht auf der Spitalliste aufgeführt sind, sowie Festlegung der Kostenbeteiligung des Kantons unter Vorbehalt der bundesrechtlichen Vorgaben;
+- f) Festlegung des Referenztarifs nach Art. 41 Abs. 1<sup>bis</sup> des Bundesgesetzes über die Krankenversicherung vom 18. März 1994.[^6]
+
+<sup>3</sup> Das zuständige Departement beachtet bei seiner Prüfungstätigkeit den Grundsatz der Kosteneffizienz und Verhältnismässigkeit.
+
+# (3.) III. Spitalplanung und Spitalliste
+
+###### Art. 6 Ziel
+
+<sup>1</sup> Ziel der Spitalplanung ist die Sicherstellung einer bedarfsgerechten und zeitgemässen medizinischen, pflegerischen und therapeutischen stationären Spitalversorgung für die Bevölkerung des Kantons St.Gallen unter Berücksichtigung von Qualität und Wirtschaftlichkeit der Leistungserbringung, Zugang von Patientinnen und Patienten zur Behandlung innert nützlicher Frist sowie der langfristigen Versorgungssicherheit.
+
+###### Art. 7 Inhalt und Grundlagen
+
+<sup>1</sup> Die Spitalplanung umfasst insbesondere die Bereiche Untersuchung, Behandlung und Pflege von Kranken einschliesslich medizinische Prävention, Rehabilitation und Palliation.
+
+<sup>2</sup> Grundlagen der Spitalplanung bilden:
+
+- a) die Ziele und der aktuelle Stand der stationären Spitalversorgung;
+- b) der zukünftige Bedarf und die voraussichtlichen Angebote im Bereich der stationären Spitalversorgung.
+
+###### Art. 8 Spitalliste
+
+<sup>1</sup> Die Spitalliste gliedert sich in Leistungsbereiche und -gruppen.
+
+<sup>2</sup> Voraussetzung für die Aufnahme auf die Spitalliste ist die Erteilung eines Leistungsauftrags durch die Regierung.
+
+###### Art. 9 Veröffentlichung im Amtsblatt
+
+<sup>1</sup> Die Spitalliste wird im Amtsblatt veröffentlicht.
+
+<sup>2</sup> Die Publikation kann auf die Verteilung der Leistungsgruppen auf die Spitäler beschränkt werden.
+
+###### Art. 10 Leistungsauftrag a) Inhalt
+
+<sup>1</sup> Der Leistungsauftrag:
+
+- a) umschreibt Zweck und Dauer des Auftrags;
+- b) bestimmt die Leistungen der Vertragsparteien und deren Verantwortlichkeiten;
+- c) bezeichnet gemeinwirtschaftliche Leistungen und deren Entschädigung;
+- d) beziffert kantonale Beiträge zur Sicherstellung der Versorgung;
+- e) legt die Modalitäten des Entgelts der Leistungen fest;
+- f) enthält allfällige Auflagen und Bedingungen;
+- g) bestimmt die Folgen einer Schlecht- oder Nichterfüllung.
+
+<sup>2</sup> Der Leistungsauftrag wird befristet.
+
+###### Art. 11 b) Voraussetzungen
+
+<sup>1</sup> Der Leistungsauftrag wird auf der Grundlage von medizinischen Leistungseinheiten und -gruppen erteilt.
+
+<sup>2</sup> Er kann Spitälern erteilt werden, welche:
+
+- a) die Planungsziele nach Art. 6 dieses Erlasses am besten erfüllen;
+- b) sich im Rahmen ihres Leistungsauftrags und ihrer Kapazitäten verpflichten, Patientinnen und Patienten mit Wohnsitz im Kanton sowie ausserkantonale Patientinnen und Patienten, soweit eine Vereinbarung vorliegt, aufzunehmen;
+- c) für die vereinbarten Leistungen über eine ausreichende Zahl von entsprechend qualifizierten Mitarbeiterinnen und Mitarbeitern verfügen, deren Arbeitsbedingungen angemessen sind.
+
+###### Art. 12 c) Auflagen und Bedingungen
+
+<sup>1</sup> Der Leistungsauftrag kann mit Auflagen und Bedingungen verbunden werden, insbesondere:
+
+- a) Vorgaben über die Zweckmässigkeit, Wirksamkeit und Wirtschaftlichkeit der Leistungen;
+- b) Verpflichtung zur Zusammenfassung medizinischer Leistungen zu integral zu erbringenden Leistungsgruppen;
+- c) Verpflichtung zur Erbringung von Leistungen in Kooperation mit einem anderen Spital im Kanton oder ausserhalb des Kantons;
+- d) Vorgaben über Indikatoren für das Reporting und weitere Grundsätze für das Controlling;
+- e) Einhaltung von Mindestfallzahlen für bestimmte medizinische Leistungen;
+- f) Sicherstellung einer Notfallaufnahme;
+- g) Festlegung eines Mindestanteils an Patientinnen und Patienten mit Wohnsitz im Kanton, für deren stationären Behandlungen keine Zusatzleistungen in Rechnung gestellt werden;
+- h) Bereitstellung einer unter Berücksichtigung der Betriebsgrösse und des kantonalen Bedarfs angemessenen Zahl an Aus- und Weiterbildungsplätzen für Fachleute in Berufen des Gesundheitswesens.
+
+###### Art. 13 d) Öffentliches Beschaffungswesen
+
+<sup>1</sup> Spitäler auf der Spitalliste des Kantons unterliegen im Anwendungsbereich der Leistungsaufträge der Gesetzgebung über das öffentliche Beschaffungswesen.
+
+###### Art. 14 e) Auslagerung von medizinischen Leistungen
+
+<sup>1</sup> Die Auslagerung von medizinischen Leistungen an Dritte ausserhalb des Spitals ist ausgeschlossen.
+
+<sup>2</sup> Die Auslagerung von medizinischen Supportleistungen ist zulässig, soweit die Versorgungssicherheit nicht gefährdet wird.
+
+###### Art. 15 f ) Sanktionen
+
+<sup>1</sup> Bei Nichterfüllung oder Verletzung des Leistungsauftrags können als Sanktionen angeordnet werden:
+
+- a) durch das zuständige Departement eine Verwarnung oder eine Geldleistung bis Fr. 200 000.–;
+- b) durch die Regierung ein teilweiser oder vollständiger Entzug des Leistungsauftrags.
+
+###### Art. 16 Zusätzliche Leistungen
+
+<sup>1</sup> Spitäler können weitere Leistungen anbieten, soweit die Erfüllung des kantonalen Leistungsauftrags und die langfristige Gesundheitsversorgung nicht beeinträchtigt werden.
+
+###### Art. 17 Leistungsverpflichtung
+
+<sup>1</sup> Die Regierung kann, soweit dies zur Sicherstellung der Gesundheitsversorgung notwendig ist, Spitäler im Kanton verpflichten, bestimmte Leistungen zu erbringen.
+
+###### Art. 18 Daten a) Umfang
+
+<sup>1</sup> Spitäler liefern dem zuständigen Departement die notwendigen medizinischen, qualitätsbezogenen und finanziellen Daten für:
+
+- a) die Spitalplanung;
+- b) das Erstellen der Spitalliste;
+- c) die Vergabe der Leistungsaufträge;
+- d) die Überprüfung der Einhaltung der gesetzlichen Voraussetzungen für die Erteilung des Leistungsauftrags sowie der mit dem Leistungsauftrag verbundenen Auflagen und Bedingungen.
+
+<sup>2</sup> Die Daten werden zeitgerecht, vollständig und unentgeltlich geliefert.
+
+###### Art. 19 b) Bearbeitung
+
+<sup>1</sup> Betriebsbezogene Daten können in nicht anonymisierter Form veröffentlicht werden. Das Geschäftsgeheimnis des Spitals wird gewahrt.
+
+<sup>2</sup> Patientenbezogene Daten werden nach der Erhebung anonymisiert, soweit sie nicht für die Rechnungskontrolle oder die Kodierrevision verwendet werden. Die Daten werden ausschliesslich in anonymisierter Form veröffentlicht. Sie lassen keine Rückschlüsse auf Personen zu.
+
+###### Art. 20 Kosten der Bundesstatistiken
+
+<sup>1</sup> Spitälern mit Standort im Kanton St.Gallen werden die Kosten für die Durchführung der Erhebung der Bundesstatistiken in Rechnung gestellt.
+
+# (4.) IV. Finanzierung
+
+###### Art. 21 Finanzierungsanteil des Kantons[^7]
+
+<sup>1</sup> Der Anteil des Kantons an den Abgeltungen der stationären Leistungen nach Art. 49 a des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^8] beträgt 55 Prozent.
+
+###### Art. 22 Genehmigung der Tarifverträge
+
+<sup>1</sup> Tarifverträge werden genehmigt, wenn sie den Anforderungen von Art. 46 Abs. 4 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^9] entsprechen.
+
+<sup>2</sup> Die Wirtschaftlichkeit wird durch einen interkantonalen Vergleich der schweregradbereinigten Kosten überprüft, wenn ein schweregradabhängiges Tarifsystem vorliegt.
+
+###### Art. 23 Betriebs- und Investitionskostenbeiträge
+
+<sup>1</sup> Für die Sicherstellung versorgungspolitisch notwendiger stationärer Pflichtleistungen der obligatorischen Krankenpflegeversicherung können den Spitälern mit Standort im Kanton St.Gallen im Rahmen der Spitalplanung zusätzlich zur Abgeltung der Leistungen nach Art. 49 Abs. 1 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^10] Beiträge an die Betriebs- und Investitionskosten gewährt werden.
+
+<sup>2</sup> Die Gewährung von Beiträgen kann mit Bedingungen und Auflagen verbunden werden.
+
+###### Art. 24 Zusätzliche kantonale Beiträge
+
+<sup>1</sup> Wo kostendeckende Vergütungssysteme fehlen, können den Spitälern mit Standort im Kanton St.Gallen Beiträge an die ungedeckten Kosten gewährt werden für:
+
+- a) versorgungspolitisch sinnvolle und notwendige ambulante Pflichtleistungen der obligatorischen Krankenpflegeversicherung;
+- b) versorgungspolitisch sinnvolle und notwendige ambulante oder stationäre Pflichtleistungen der Unfall-, Invaliden- und Militärversicherung;
+- c) Leistungen innovativer Versorgungsmodelle der Psychiatrie;
+- d) Nichtpflichtleistungen im Rahmen neuer Untersuchungs- und Behandlungsmethoden.
+
+<sup>2</sup> Beiträge können gewährt werden, wenn:
+
+- 1. die Leistung wirtschaftlich erbracht wird;
+- 2. die ungedeckten Kosten nicht durch Gewinne aus Zusatzleistungen gedeckt werden können.
+
+<sup>3</sup> Die Gewährung von Beiträgen kann mit Bedingungen und Auflagen verbunden werden.
+
+###### Art. 25 Darlehen
+
+<sup>1</sup> Die Regierung kann den Spitälern mit Standort im Kanton St.Gallen für die Erfüllung der Leistungsaufträge Darlehen gewähren.
+
+<sup>2</sup> Darlehen werden gesichert, verzinst und amortisiert.
+
+# (5.) V. Schlussbestimmungen
+
+###### Art. 26 [^11]
+
+###### Art. 27 [^12]
+
+###### Art. 28 [^13]
+
+###### Art. 29 [^14]
+
+###### Art. 30 [^15]
+
+###### Art. 31 [^16]
+
+###### Art. 32 [^17]
+
+###### Art. 33 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Es werden aufgehoben:
+
+- a) der Kantonsratsbeschluss über die Finanzierung der Geriatrischen Klinik des Bürgerspitals St.Gallen vom 22. Januar 2008;[^18]
+- b) der Grossratsbeschluss über die Beteiligung des Staates an der Klinik Stephanshorn vom 17. Juni 1976;[^19]
+- c) der Grossratsbeschluss über die Errichtung der Stiftung Klinik Valens und die Staatsbeiträge an Ausbau und Betrieb der Klinik Valens vom 8. Dezember 1991.[^20]
+
+###### Art. 34 Vollzugsbeginn
+
+<sup>1</sup> Art. 21 dieses Erlasses wird ab 1. Januar 2017, die übrigen Bestimmungen werden ab 1. Januar 2012 angewendet.
+
+nGS 47–44
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 47–44 | 31.01.2012 | 01.01.2012 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 31.01.2012 | 01.01.2012 | Erlass | Grunderlass | 47–44 |
+
+[^1]: ABl 2011, 1519 ff.
+[^2]: SR 832.10.
+[^3]: Abgekürzt SPFG. Vom Kantonsrat erlassen am 30. November 2011; nach unbenützter Referendumsfrist rechtsgültig geworden am 31. Januar 2012; Art. 21 in Vollzug ab 1. Januar 2017, übrige Bestimmungen in Vollzug ab 1. Januar 2012.
+[^4]: SR 832.10.
+[^5]: SR 832.10.
+[^6]: SR 832.10.
+[^7]: In Vollzug ab 1. Januar 2017.
+[^8]: SR 832.10.
+[^9]: SR 832.10.
+[^10]: SR 832.10.
+[^11]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^12]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^13]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^14]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^15]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^16]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^17]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^18]: nGS 43–60 (sGS 323.962).
+[^19]: nGS 11–35 (sGS 325.916).
+[^20]: nGS 27–11 (sGS 325.917).
