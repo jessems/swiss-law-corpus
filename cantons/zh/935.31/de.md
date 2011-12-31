@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "935.31"
 title: "Gesetz über die Märkte und das Reisendengewerbe"
 lang: "de"
-version: "2007-07-01"
-source: "https://zh.odat.ch/cc/935.31-057.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/935.31-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22428"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -51,11 +51,13 @@ Ein Markt im Sinne dieses Gesetzes ist eine von der zuständigen Behörde angese
 
 <sup>3</sup> Wer eine Sammlung ohne Bewilligung durchführt, wird mit Busse bestraft.
 
+<sup>4</sup> Ist bei einer öffentlichen Sammlung für gemeinnützige Zwecke nicht für die Verwaltung oder Verwendung des Sammelvermögens gesorgt, so ordnet die für die Bewilligung der Sammlung zuständige Behörde das Erforderliche an.[^4]
+
 # III. Reisendengewerbe
 
 ###### § 4 Kantonale Behörde
 
-Der Regierungsrat bezeichnet eine Direktion als kantonale Behörde gemäss dem Bundesgesetz über das Gewerbe der Reisenden[^4].
+Der Regierungsrat bezeichnet eine Direktion als kantonale Behörde gemäss dem Bundesgesetz über das Gewerbe der Reisenden[^5].
 
 ###### § 5 Benützung öffentlichen Grundes
 
@@ -65,7 +67,7 @@ Die Bewilligung zur Ausübung eines Reisendengewerbes begründet keinen Anspruch
 
 <sup>1</sup> An hohen Feiertagen im Sinne des Ruhetags- und Ladenöffnungsgesetzes[^3] darf das Reisendengewerbe nicht ausgeübt werden.
 
-<sup>2</sup> An den übrigen öffentlichen Ruhetagen darf das Reisendengewerbe nur auf Märkten ausgeübt werden. Die Verordnung[^5] kann Ausnahmen vorsehen.
+<sup>2</sup> An den übrigen öffentlichen Ruhetagen darf das Reisendengewerbe nur auf Märkten ausgeübt werden. Die Verordnung[^6] kann Ausnahmen vorsehen.
 
 <sup>3</sup> Die Gemeinden können das Reisendengewerbe in der Form des Umherziehens von Haus zu Haus an Werktagen zeitlich einschränken.
 
@@ -79,7 +81,7 @@ Die Bewilligung zur Ausübung eines Reisendengewerbes begründet keinen Anspruch
 
 ###### § 8 Befugnisse der Aufsichtsorgane
 
-<sup>1</sup> Sind die Voraussetzungen für einen Bewilligungsentzug gemäss Art. 10 des Bundesgesetzes über das Gewerbe der Reisenden[^4] erfüllt, entziehen die Aufsichtsorgane der oder dem Reisenden die Bewilligung vorläufig und nehmen die Ausweiskarte ab. Sie orientieren sie oder ihn schriftlich und unter Gegenzeichnung über die Wirkung dieser Massnahmen.
+<sup>1</sup> Sind die Voraussetzungen für einen Bewilligungsentzug gemäss Art. 10 des Bundesgesetzes über das Gewerbe der Reisenden[^5] erfüllt, entziehen die Aufsichtsorgane der oder dem Reisenden die Bewilligung vorläufig und nehmen die Ausweiskarte ab. Sie orientieren sie oder ihn schriftlich und unter Gegenzeichnung über die Wirkung dieser Massnahmen.
 
 <sup>2</sup> Die Aufsichtsorgane übermitteln die Ausweiskarte zusammen mit einem Rapport der kantonalen Behörde. Diese entscheidet unverzüglich über den Fortbestand des vorläufigen Bewilligungsentzugs und ordnet weitere vorläufige Massnahmen an. Danach entscheidet sie über den Entzug der Bewilligung und die Einstellung des Betriebs.
 
@@ -87,7 +89,7 @@ Die Bewilligung zur Ausübung eines Reisendengewerbes begründet keinen Anspruch
 
 ###### § 9 Strafverfolgung
 
-Die Statthalterämter untersuchen und beurteilen Widerhandlungen gegen das Bundesgesetz über das Gewerbe der Reisenden[^4] und gegen dieses Gesetz.
+Die Statthalterämter untersuchen und beurteilen Widerhandlungen gegen das Bundesgesetz über das Gewerbe der Reisenden[^5] und gegen dieses Gesetz.
 
 # IV. Schlussbestimmung
 
@@ -98,5 +100,6 @@ Das Gesetz über die Märkte und Wandergewerbe vom 18. Februar 1979 wird aufgeho
 [^1]: OS 62, 146.
 [^2]: ABl 2004, 651.
 [^3]: LS 822.4.
-[^4]: SR 943.1.
-[^5]: LS 935.311.
+[^4]: Eingefügt durch G über die BVG- und Stiftungsaufsicht vom 11. Juli 2011 (OS 66, 645; ABl 2011, 696). In Kraft seit 1. Januar 2012.
+[^5]: SR 943.1.
+[^6]: LS 935.311.
