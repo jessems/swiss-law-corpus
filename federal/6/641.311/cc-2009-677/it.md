@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/677"
 title: "Ordinanza del 14 ottobre 2009 sull'imposizione del tabacco (OImT)"
 short: "OImT"
 lang: "it"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/677/20110601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-677-20110601-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/677/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-677-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’imposizione del tabacco
 641.311
 
 (OImT)
-del 14 ottobre 2009 (Stato 1° giugno 2011)
+del 14 ottobre 2009 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 21 marzo 19691 sull’imposizione del tabacco (LImT),
@@ -54,12 +54,8 @@ Tabacchi manufatti
 
 1 Per
 
-«tabacchi manufatti» s’intendono i prodotti menzionati
-2402.1000/9000, 2403.1000 e 2403.9910 della tariffa doganale2.
-
-alle
-
-voci
+«tabacchi manufatti» s’intendono i prodotti menzionati alle voci2
+2402.1000/9000, 2403.1100/1900, 2403.9910 e 2403.9990 della tariffa doganale.3
 
 2 Per «sigari» s’intendono i sigari Avana, i sigari spuntati, i cigarillos, i sigari a
 
@@ -71,10 +67,14 @@ RU 2009 5577
 1
 RS 641.31
 2
-RS 632.10 all. Ai sensi dell’art. 5 cpv. 1 della L del 18 giu. 2004 sulle pubblicazioni
-ufficiali (RS 170.512), la tariffa generale non è pubblicata nella RU. Il testo può
-essere consultato in Internet al sito www.ezv.admin.ch. Le modifiche sono parimenti
-riprese nella tariffa doganale, consultabile in Internet al sito www.tares.ch.
+RS 632.10, allegato. Giusta l’art. 5 cpv. 1 della L del 18 giu. 2004 sulle pubblicazioni
+ufficiali (RS 170.512), la tariffa generale e le sue mod. non sono pubblicate nella RU.
+Il testo può essere consultato su Internet all’indirizzo www.dogana.admin.ch
+Le mod. saranno parimenti riprese nella tariffa doganale, consultabile su Internet
+all’indirizzo www.tares.ch
+3
+Nuovo testo giusta il n. 12 dell’all. 3 all'O del 22 giu. 2011 concernente la modifica della
+tariffa doganale, in vigore dal 1° gen. 2012 (RU 2011 3331).
 
 1
 
@@ -274,11 +274,11 @@ Domanda di rimborso
 1 Il contribuente deve presentare le domande di rimborso dell’imposta conforme-
 
 mente all’articolo 24 capoverso 1 LImT alla Direzione generale delle dogane utilizzando il modulo ufficiale e rispettando i seguenti termini:
-a.3 per i tabacchi manufatti esportati in territorio doganale estero, o introdotti in
-un negozio in zona franca di tasse in Svizzera ai sensi dell’articolo 17 capoverso 1bis della legge del 18 marzo 20054 sulle dogane, sotto vigilanza doganale, per il tramite degli uffici doganali designati dall’Amministrazione delle
+a.4 per i tabacchi manufatti esportati in territorio doganale estero, o introdotti in
+un negozio in zona franca di tasse in Svizzera ai sensi dell’articolo 17 capoverso 1bis della legge del 18 marzo 20055 sulle dogane, sotto vigilanza doganale, per il tramite degli uffici doganali designati dall’Amministrazione delle
 dogane, entro un anno dall’imposizione all’esportazione;
-3
 4
+5
 
 4
 
@@ -822,7 +822,7 @@ Art. 40
 
 Emolumenti
 
-La riscossione degli emolumenti si fonda sull’ordinanza del 4 aprile 20075 sugli
+La riscossione degli emolumenti si fonda sull’ordinanza del 4 aprile 20076 sugli
 emolumenti dell’Amministrazione federale delle dogane.
 Art. 41
 
@@ -836,7 +836,7 @@ alcun interesse di mora.
 richiesta, l’Amministrazione delle dogane può rinunciare alla riscossione
 dell’interesse di mora se per il fabbricante il pagamento è insostenibile.
 
-5
+6
 
 12
 
@@ -858,13 +858,12 @@ Art. 43
 
 Abrogazione del diritto vigente
 
-L’ordinanza del 15 dicembre 19696 sull’imposizione del tabacco è abrogata.
+L’ordinanza del 15 dicembre 19697 sull’imposizione del tabacco è abrogata.
 Art. 44
 
 Modifica del diritto vigente
 
-Le ordinanze qui appresso sono modificate come segue:
-...7
+...8
 Art. 45
 
 Disposizioni transitorie
@@ -883,8 +882,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2010.
 
-6
 7
+8
 
 [RU 1969 1286, 1974 1021 art. 4 cpv. 1, 1987 2321, 1993 331 n. I 5, 1996 590, 1997 376,
 2003 2465, 2007 1469 all. 4 n. 25, 2008 3159].
