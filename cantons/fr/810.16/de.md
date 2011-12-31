@@ -1,143 +1,131 @@
 ---
 jurisdiction: "FR"
 number: "810.16"
-title: "Beschluss über die Gebühren des Amtes für Umwelt"
+title: "Verordnung über die Gebühren des Amtes für Umwelt"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/19825/de"
+version: "2012-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.16/versions/7433/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4581"
-format: "pdf"
+format: "lexwork"
 ---
 
 810.16
-Beschluss
-vom 24. März 1992
 
-über die Gebühren des Amtes für Umwelt
+Verordnung über die Gebühren des Amtes für Umwelt
+
+vom 20.12.2011 (Fassung in Kraft getreten am 01.01.2012)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf Artikel 48 des Bundesgesetzes vom 7. Oktober 1983 über den
-Umweltschutz;
-gestützt auf Artikel 5 Abs. 4 des Ausführungsgesetzes vom 22. Mai 1974
-zum Bundesgesetz vom 8. Oktober 1971 über den Schutz der Gewässer
-gegen Verunreinigung;
-gestützt auf den Beschluss vom 28. Dezember 1984 über die Schaffung
-eines kantonalen Amtes für Umweltschutz;
-auf Antrag der Baudirektion,
+
+gestützt auf Artikel 48 des Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz;
+
+gestützt auf Artikel 26 des Gesetzes vom 13. November 1996 über die Abfallbewirtschaftung;
+
+gestützt auf Artikel 57 des Gewässergesetzes vom 18. Dezember 2009;
+
+auf Antrag der Raumplanungs-, Umwelt- und Baudirektion,
 
 beschliesst:
-Art. 1
-Die Gebühren, die für die Leistungen des Amtes für Umwelt
-(Dossierprüfung, Gutachten, Expertise, Probenahme, Analyse, technische
-Messung, Kontrolle, Entscheid und weitere spezielle Leistungen) erhoben
-werden, umfassen:
-a) Personalkosten;
-b) Gerätekosten;
-c) Analysekosten;
-d) Kanzleigebühren.
-Art. 2
-1 Für das Personal werden berechnet:
 
-a)
-b)
-c)
-d)
-e)
+###### Art. 1
 
-wissenschaftlicher Verantwortlicher
-Ingenieur
-Techniker
-Laborant
-qualifizierter technischer Angestellter
+<sup>1</sup> Die Gebühren, die für die Leistungen des Amtes für Umwelt (Dossierprüfung, Gutachten, Expertise, Probenahme, Analyse, technische Messung, Kontrolle, Entscheid und weitere spezielle Leistungen) erhoben werden, umfassen:
 
-Fr./Std.
+- a) Personalkosten;
+- b) Gerätekosten;
+- c) Analysekosten;
+- d) Sekretariatskosten.
 
-86.–
-68.–
-61.–
-42.–
-42.–
-1
+###### Art. 2
 
-Amt für Umwelt, Gebühren – B
+<sup>1</sup> Für das Personal werden berechnet (pro Stunde):
 
-810.16
+- a) wissenschaftliche/r Verantwortliche/r:
+- b) Ingenieur/in:
+- c) Techniker/in:
+- d) Laborant/in:
+- e) qualifizierte/r technische/r Angestellte/r:
+- f) Sekretär/in:
 
-f) Sekretärin
-34.–
-2 Der Stundentarif der Personalkosten wird jedes Jahr an den Landesindex
-der Konsumentenpreise angepasst, sofern sich dieser Index um mindestens
-5 % (Referenzindex: November 1991 = 131.5) verändert hat.
-3 Die Reisekosten werden pauschal auf 50 Franken festgelegt.
-Art. 3
-Die täglichen Gerätekosten betragen:
-Fr.
-a) für einen Immissionsmesswagen, je nach der Zahl der
-gemessenen Parameter
-300 bis 700.–
-b) für den Emissionsmesswagen, je nach Aufwand
-200 bis 500.–
-c) für
-die
-leichte
-Ausrüstung
-für
-schnelle
-Emissionsmessungen, je nach eingesetztem Gerät
-30 bis 200.–
-d) für die Ausrüstung zur Messung und Registrierung des
-Lärmpegels, je nach Umfang der eingesetzten Geräte
-50 bis 200.–
-Art. 4
-Die Wasser-, Luft-, Boden- und Abfallanalysen werden aufgrund der
-aufgewendeten Zeit, des eingesetzten Materials und der verwendeten
-Produkte fakturiert. Sie dürfen jedoch einen Höchstbetrag von 600 Franken
-pro Parameter nicht übersteigen.
-Art. 5
-Die Kosten der ausgeführten Analysen setzen sich aus der Summe der
-Kosten für jeden gemessenen Parameter zusammen.
-Art. 6
-Die Kanzleigebühren betragen:
-a) für einen Bericht oder eine Kopie des Berichtes, je Seite
-b) für die Ausstellung einer Bescheinigung oder einer
-Expertise
+<sup>2</sup> Der Stundentarif der Personalkosten wird jedes Jahr an den Landesindex der Konsumentenpreise angepasst, sofern sich dieser Index um mindestens 5 % (Referenzindex: November 2011 = 109,0 Pkt.) verändert hat.
 
-Fr.
+<sup>3</sup> Die Reisekosten betragen pauschal 50 Franken pro Fahrt.
 
-6.–
-50.–
+###### Art. 3
 
-Art. 7
-Für die Arbeiten, die in diesem Beschluss nicht vorgesehen sind, werden
-die Gebühren nach Zeit- und Materialaufwand berechnet.
-Art. 8
-Muss im Streitfall eine Leistung wiederholt werden, so wird letztere
-ebenfalls fakturiert.
+<sup>1</sup> Die Gerätekosten betragen (pro Tag):
 
-2
+- a) für einen Immissionsmesswagen, je nach der Zahl der gemessenen Parameter:
+- b) für den Emissionsmesswagen, je nach Aufwand:
+- c) für die leichte Ausrüstung für schnelle Emissionsmessungen, je nach eingesetztem Gerät:
+- d) für die Ausrüstung zur Messung und Registrierung des Lärmpegels, je nach Umfang der eingesetzten Geräte:
+- e) für die Ausrüstung zur Entnahme von Wasser- und Abwasserproben, je nach eingesetztem Gerät:
 
-Amt für Umwelt, Gebühren – B
+###### Art. 4
 
-810.16
+<sup>1</sup> Die Analysekosten umfassen:
 
-Art. 9
-Für Gesuche von Behörden oder Betrieben des Bundes, des Kantons, einer
-Gemeinde oder einer gemeinnützigen Institution können die Gebühren um
-bis zu 50 % reduziert werden.
-Art. 10
-Bei Leistungen, die das Amt für Umwelt für Dritte ausführt, werden die
-tatsächlichen Kosten berechnet.
-Art. 11
-Es werden aufgehoben:
-a) der Tarif vom 23. Dezember 1986 über die vom Amt für Umweltschutz
-durchgeführten Abwasser- und Abfallanalysen;
-b) der Beschluss vom 7. Dezember 1987 über die Gebühren für
-Messungen von Luftschadstoffen.
-Art. 12
-1 Dieser Beschluss tritt am 1. April 1992 in Kraft.
-2
+- a) die Personalkosten nach Artikel 2;
+- b) die Amortisierungskosten für die Ausrüstung;
+- c) die Betriebskosten (Verbrauchsmaterial).
 
-Er ist im Amtsblatt zu veröffentlichen, in die Gesetzessammlung
-aufzunehmen und im Sonderdruck herauszugeben.
+<sup>2</sup> Sie betragen jedoch höchstens 600 Franken pro Parameter.
 
-3
+<sup>3</sup> Multiparameteranalysen werden mit einer Maximalpauschale von 400 Franken pro Serie fakturiert.
+
+<sup>4</sup> Zur Berechnung der Analysekosten werden die Kosten je nach der für jeden gemessenen Parameter angewandten Technik addiert.
+
+###### Art. 5
+
+<sup>1</sup> Für das Sekretariat werden berechnet:
+
+- a) Fotokopie, pro Seite, abhängig von Format und Farbe:
+- b) Material:
+
+###### Art. 6
+
+<sup>1</sup> Bei Bewilligungsgesuchen beträgt die Gebühr mindestens 100 Franken.
+
+###### Art. 7
+
+<sup>1</sup> Muss im Streitfall eine Leistung wiederholt werden, so wird diese ebenfalls fakturiert.
+
+###### Art. 8
+
+<sup>1</sup> Die Gebühren können in den vom Gesetz über die Verwaltungsrechtspflege vorgesehenen Fällen gekürzt oder erlassen werden.
+
+###### Art. 9
+
+<sup>1</sup> Muss das Amt für Umwelt zur Erbringung einer Leistung eine externe Fachperson beiziehen, so werden die entsprechenden Kosten der Leistungsempfängerin oder dem Leistungsempfänger in Rechnung gestellt.
+
+###### Art. 10
+
+<sup>1</sup> Der Beschluss vom 24. März 1992 über die Gebühren des Amtes für Umwelt (SGF 810.16) wird aufgehoben.
+
+###### Art. 11
+
+<sup>1</sup> Der Ausführungsbeschluss vom 10. April 1990 zur Stoffverordnung des Bundesrates (SGF 810.13) wird wie folgt geändert:
+
+...
+
+<sup>2</sup> Der Ausführungsbeschluss vom 23. Juni 1992 zur Störfallverordnung des Bundes (SGF 810.14) wird wie folgt geändert:
+
+...
+
+###### Art. 12
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2012 in Kraft.
+
+2011_155
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 20.12.2011 | Erlass | Grunderlass | 01.01.2012 | 2011_155 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 20.12.2011 | 01.01.2012 | 2011_155 |
