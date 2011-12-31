@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "822.11.1"
 title: "RÈGLEMENT d'application de la loi du 5 juillet 2005 sur l'emploi"
 lang: "fr"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/100183/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/100187/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19551"
 format: "pdf"
 ---
 
-Adopté le 07.12.2005, entrée en vigueur le 01.01.2006 - Etat au 01.11.2008 (en vigueur)
+Adopté le 07.12.2005, entrée en vigueur le 01.01.2006 - Etat au 01.01.2012 (en vigueur)
 
 RÈGLEMENT
 d'application de la loi du 5 juillet 2005 sur l'emploi
@@ -305,7 +305,7 @@ des mesures cantonales d'insertion professionnelle.
 R.d'applic. Lemp
 
 Art. 14
-Mesures cantonales d'insertion professionnelle (Art. 26 LEmp)
+Mesures cantonales d'insertion professionnelle (Art. 26 LEmp) 5
 1
 L'ORP octroie les mesures cantonales d'insertion professionnelle visées aux articles 26 et suivants de la loi sur l'emploi
 (ci-après : la loi) Aaprès avoir déterminé un projet professionnel et la stratégie de réinsertion y relative.
@@ -315,8 +315,8 @@ Le projet professionnel et la stratégie de réinsertion sont définis au moyen 
 parcours professionnel, la situation personnelle du bénéficiaire et les conditions du marché du travail.
 3
 
-Les mesures cantonales d'insertion professionnelle visées à l'article 26 lettres a), b), c) et e) de la loi font l'objet d'une
-demande déposée à l'ORP au plus tard 10 jours avant le début de la mesure.
+Les mesures cantonales d'insertion professionnelle visées à l'article 26, lettres a) et b) de la loi font l'objet d'une demande
+déposée à l'ORP au plus tard 10 jours avant le début de la mesure.
 Art. 15
 Stages professionnels cantonaux (Art. 27 LEmp)
 1
@@ -330,7 +330,7 @@ prévoit que le stagiaire peut être libéré à tout moment en cas de prise d'e
 L'employeur verse le salaire mensuel au stagiaire et transmet une copie du décompte au SDE. Celui-ci rembourse à
 l'employeur 80% du salaire brut, mais Frs. 2'800.- au maximum.
 Art. 16
-Allocations cantonales d'initiation au travail (Art. 28 LEmp)
+Allocations cantonales d'initiation au travail (Art. 28 LEmp) 5
 1
 Les allocations cantonales d'initiation au travail sont allouées pour la période de formation prévue. A cet effet,
 l'employeur soumet un plan de formation à l'ORP. L'employeur s'engage à former le bénéficiaire.
@@ -338,9 +338,9 @@ l'employeur soumet un plan de formation à l'ORP. L'employeur s'engage à former
 
 L'octroi des allocations est soumis à la conclusion d'un contrat de travail de durée indéterminée ou de 12 mois au
 minimum. Le contrat de travail doit prévoir des conditions d'emploi et de salaire conformes aux usages professionnels et
-locaux. Le temps d'essai est fixé à 1 mois. Après la fin de la période d'essai et pendant la période pour laquelle une
-allocation cantonale d'initiation au travail est versée, le contrat de travail ne peut être résilié que pour de justes motifs
-conformément à l'article 337 du Code des obligations du 20 mars 1911 (ci-après : CO) A.
+locaux. Après la fin de la période d'essai et pendant la période pour laquelle une allocation cantonale d'initiation au travail
+est versée, le contrat de travail ne peut être résilié que pour de justes motifs conformément à l'article 337 du Code des
+obligations du 20 mars 1911 (ci-après : CO) A.
 3
 
 La demande d'allocation cantonale d'initiation au travail est accompagnée des pièces nécessaires, notamment le contrat de
@@ -377,46 +377,47 @@ Art. 21 4
 …
 
 Art. 22
-Emplois d'insertion (Art. 34 LEmp)
+Programmes d'insertion (Art. 34 LEmp) 5
 1
-Seules des institutions reconnues par le SDE peuvent mettre en place des emplois d'insertion.
+Seules des institutions reconnues par le SDE peuvent mettre en place des programmes d'insertion.
 2
 
-Le SDE fixe les conditions relatives à la durée, à la qualité, au nombre et au financement de ces emplois.
+Le SDE fixe les conditions relatives à la durée, à la qualité, au nombre et au financement de ces programmes.
 
 3
 
-L'institution est l'employeur du bénéficiaire.
+…
 
 Art. 23
-Taux d'occupation des emplois d'insertion (Art. 34, al. 2, lettre d) LEmp)
+Taux d'occupation des emplois d'insertion (Art. 34, al. 2, lettre d) LEmp) 5
 1
 L'emploi d'insertion peut consister en un emploi à temps partiel pour :
 a. les personnes justifiant d'une activité professionnelle à temps partiel;
 b. les demandeurs d'emploi de plus de 50 ans;
 c. les demandeurs d'emploi au bénéfice d'une rente partielle de l'assurance-invalidité fédérale.
-Art. 24
-Formation (Art. 34, al. 2, lettre e) LEmp)
-1
-L'emploi d'insertion peut inclure de la formation jusqu'à 40% du temps de travail. Celle-ci doit servir directement à
-l'insertion du bénéficiaire. Elle doit être en adéquation avec son projet professionnel et le poste occupé.
 
 Protection des travailleurs
 
 822.11.1
 
-Art. 25
-Salaire et durée des emplois d'insertion (Art. 34, al. 3 et 35 LEmp)
+Art. 24
+Formation (Art. 34, al. 2, lettre e) LEmp) 5
 1
-L'employeur fixe le salaire de l'emploi d'insertion selon un barème défini par le SDE.
+La formation théorique intégrée dans les programmes d'insertion est en adéquation avec les activités déployées et avec le
+projet professionnel du bénéficiaire. Elle a pour objectif de servir directement à l'insertion professionnelle de ce dernier. La
+formation pratique est généralement dispensée sur le lieu de déroulement de l'activité.
+Art. 25 5
+
+…
+
+Art. 26
+Conditions de participation (Art. 34 LEmp) 5
+1
+Le bénéficiaire se conforme aux exigences de l'organisateur.
 2
 
-Le contrat de travail est conclu pour une durée déterminée de 3 mois maximum et, pour les bénéficiaires âgés de plus de
-50 ans, de 12 mois maximum. Il prévoit des conditions d'emploi conformes aux usages professionnels et locaux.
-Art. 26
-Ayants droit (Art. 35 LEmp)
-1
-Le bénéficiaire reste disponible au placement pendant la durée de l'emploi d'insertion.
+Il reste disponible au placement pendant la durée du programme d'insertion et soumis aux devoirs prévus par l'article 23a
+de la loi.
 
 SECTION III
 
@@ -447,6 +448,34 @@ au plus tard 30 jours à compter de l'entrée en force de la décision de restit
 
 La remise fait l'objet d'une décision.
 
+SECTION IV
+
+SUBVENTIONNEMENT 5
+
+Art. 28a
+Modalités d'octroi de la subvention (Art. 39a, al. 3 LEmp) 5
+1
+L'organisateur désirant bénéficier d'une subvention doit formuler, par écrit, une demande de subvention et fournir les
+documents jugés utiles par le SDE.
+2
+
+La demande doit notamment indiquer le type de prestations fournies par l'organisateur, le coût des prestations ainsi que la
+manière dont ce coût est établi.
+3
+
+Le SDE met à disposition des organisateurs la liste des documents qui doivent être transmis.
+
+4
+
+Le SDE peut émettre des directives destinées à préciser, compléter et adapter les modalités d'octroi des subventions.
+
+Art. 28b
+Conditions d'octroi de la subvention (Art. 39a, al. 3 LEmp) 5
+1
+L'organisateur, qui est inscrit de manière obligatoire ou volontaire au Registre du commerce, ne peut prétendre à l'octroi
+d'une subvention que s'il respecte les dispositions légales sur la comptabilité commerciale prévues par le Code des
+obligations (CO).
+
 TITRE III
 
 PROTECTION DES TRAVAILLEURS
@@ -470,6 +499,11 @@ canton et de fixer des émoluments selon les mêmes critères que le canton.
 La commune n'est pas compétente pour contrôler l'application de la loi fédérale sur le travail (ci-après : LTr) B, de la loi
 fédérale sur l'assurance-accidents Cet de la loi fédérale sur la sécurité d'installations et d'appareils techniques Ddans les
 structures de l'administration publique cantonale se trouvant sur son territoire.
+
+822.11.1
+
+R.d'applic. Lemp
+
 Art. 30
 Approbation des plans (Art. 49 LEmp)
 1
@@ -493,10 +527,6 @@ le dépôt de la demande.
 
 Le SDE fixe l'étendue et l'objet du contrôle. Celui-ci intervient en principe dans les 30 jours qui suivent la désignation de
 l'organe spécial de contrôle.
-
-822.11.1
-
-R.d'applic. Lemp
 
 TITRE IV
 
@@ -568,6 +598,10 @@ législature.
 
 Ils peuvent être proposés et désignés successivement pour plusieurs périodes.
 
+Protection des travailleurs
+
+822.11.1
+
 Art. 35
 Présidence (Art. 68 LEmp)
 1
@@ -593,10 +627,6 @@ Les décisions font l'objet d'un procès-verbal.
 2
 
 La commission peut occasionnellement inviter d'autres personnes à participer aux séances en fonction de l'ordre du jour.
-
-Protection des travailleurs
-
-822.11.1
 
 Art. 38
 Quorum et décisions (Art. 68 LEmp)
@@ -662,16 +692,19 @@ TITRE V
 Art. 44
 1
 …
+2
 
 LUTTE CONTRE LE TRAVAIL AU NOIR 4
 Emoluments (Art. 79 LEmp) 4
 
-2
-
 Les personnes contrôlées qui n'ont pas respecté leurs obligations en matière d'annonce et d'autorisation visées à
 l'article 6 LTN As'acquittent d'un émolument d'un montant de CHF 100.- par heure.
 
+822.11.1
+
 TITRE VI
+
+R.d'applic. Lemp
 
 DISPOSITIONS FINALES
 
@@ -697,7 +730,7 @@ Tableau des modifications ( RLEmp )
 822.11.1
 
 en vigueur
-Etat au 01.11.2008
+Etat au 01.01.2012
 
 Règlement d'application de la loi du 5 juillet 2005 sur
 l'emploi (RLEmp)
@@ -821,6 +854,10 @@ t,2
 
 En vigueur le
 
+822.11.1-05
+
+modif. en
+
 Etat
 Introduction
 Modification
@@ -845,6 +882,70 @@ historique
 historique
 historique
 historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+(RA/FAO 17.01.2012)
+
+ev le 01.01.2012
+
+(RA/FAO 17.01.2012)
+
+bloc le 11.01.2012
+Actes liés
+Art.
+T2, C2, S4
+14
+16
+22
+22
+23
+
+Alinéa(s)
+3
+2
+t,1,2
+3
+
+En vigueur le
+
+Etat
+Introduction
+Modification
+Modification
+Modification
+Abrogation
+Abrogation
+
+historique
+historique
+historique
+historique
+historique
+historique
+
+24
+25
+26
+26
+28a
+28b
+
+1
+t,1
+2
+
+Modification
+Abrogation
+Modification
+Introduction
+Introduction
+Introduction
+
 historique
 historique
 historique
