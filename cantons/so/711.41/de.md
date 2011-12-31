@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "711.41"
 title: "Kantonale Verordnung über Grundeigentümerbeiträge und -gebühren"
 lang: "de"
-version: "2010-09-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/711.41/versions/3271/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/711.41/versions/3905/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15585"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonale Verordnung über Grundeigentümerbeiträge und -gebühren\*
 
-Vom 03.07.1978 (Stand 01.09.2010)
+Vom 03.07.1978 (Stand 01.01.2012)
 
 Der Kantonsrat von Solothurn
 
@@ -204,9 +204,9 @@ beschliesst:
 
 ###### § 24 7. Grundpfandrecht
 
-<sup>1</sup> Die Gemeinde kann für nicht bezahlte Beiträge innerhalb von 3 Monaten seit Fälligkeit ein gesetzliches Grundpfandrecht (§ 284 lit. a und § 285 EG ZGB) eintragen lassen.
+<sup>1</sup> Die Gemeinde kann für nicht bezahlte Beiträge ein gesetzliches Grundpfandrecht (§ 284 EG ZGB) eintragen lassen.\*
 
-<sup>2</sup> Im Falle der Weigerung des Eigentümers hat die Gemeinde beim Amtsgerichtspräsidenten die vorläufige Eintragung (§ 285 Abs.4 EG ZGB) zu verlangen, welche innert derselben Frist zu erfolgen hat.
+<sup>2</sup> …\*
 
 ###### § 25 8. Härtefälle a) allgemein
 
@@ -424,10 +424,10 @@ GS 87, 501
 
 # Anhänge
 
-- [Anhang 1: Verkehrsanlage/Beitragsplan](https://bgs.so.ch/api/annex_document_dictionaries/54)
-- [Anhang 2: Verkehrsanlage/Beitragsberechnung](https://bgs.so.ch/api/annex_document_dictionaries/55)
-- [Anhang 3: Abwasserbeseitigungsanlage/Beitragsplan](https://bgs.so.ch/api/annex_document_dictionaries/56)
-- [Anhang 4: Abwasserbeseitigungsanlage/Beitragsberechnung](https://bgs.so.ch/api/annex_document_dictionaries/57)
+- [Anhang 1: Verkehrsanlage/Beitragsplan](https://bgs.so.ch/api/annex_document_dictionaries/391)
+- [Anhang 2: Verkehrsanlage/Beitragsberechnung](https://bgs.so.ch/api/annex_document_dictionaries/392)
+- [Anhang 3: Abwasserbeseitigungsanlage/Beitragsplan](https://bgs.so.ch/api/annex_document_dictionaries/393)
+- [Anhang 4: Abwasserbeseitigungsanlage/Beitragsberechnung](https://bgs.so.ch/api/annex_document_dictionaries/394)
 
 # \* Änderungstabelle - Nach Beschluss
 
@@ -464,6 +464,8 @@ GS 87, 501
 | 17.03.2010 | 01.09.2010 | § 2 Abs. 1, c) | geändert | - |
 | 17.03.2010 | 01.09.2010 | § 47 Abs. 1 | geändert | - |
 | 17.03.2010 | 01.09.2010 | § 51 | totalrevidiert | - |
+| 24.08.2011 | 01.01.2012 | § 24 Abs. 1 | geändert | GS 2011, 20 |
+| 24.08.2011 | 01.01.2012 | § 24 Abs. 2 | aufgehoben | GS 2011, 20 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -487,6 +489,8 @@ GS 87, 501
 | § 14 Abs. 2, a) | 26.02.1992 | 01.09.1992 | geändert | - |
 | § 21 | 26.02.1992 | 01.09.1992 | totalrevidiert | - |
 | § 22 Abs. 1 | 26.02.1992 | 01.09.1992 | geändert | - |
+| § 24 Abs. 1 | 24.08.2011 | 01.01.2012 | geändert | GS 2011, 20 |
+| § 24 Abs. 2 | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 20 |
 | § 26 | 26.02.1992 | 01.09.1992 | aufgehoben | - |
 | § 28 Abs. 2 | 26.06.2007 | 01.01.2008 | geändert | - |
 | § 29 Abs. 2 | 26.06.2007 | 01.01.2008 | geändert | - |
