@@ -4,8 +4,8 @@ sr: "0.232.112.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2810_2810_2810"
 title: "Gemeinsame Ausführungsordnung vom 18. Januar 1996 zum Madrider Abkommen über die internationale Registrierung von Marken und zum Protokoll zu diesem Abkommen (mit Gebührenverzeichnis und Verwaltungsvorschriften)"
 lang: "de"
-version: "2009-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2810_2810_2810/20090901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2810_2810_2810-20090901-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2810_2810_2810/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2810_2810_2810-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ zu diesem Abkommen
 Angenommen von der Versammlung des Madrider Verbands am 18. Januar 1996
 In Kraft getreten am 1. April 1996
 
-(Stand am 1. September 2009)
+(Stand am 1. Januar 2012)
 
 Verzeichnis der Regeln2
 Kapitel 1:
@@ -410,7 +410,7 @@ SR 0.232.112.8
 SR 0.232.112.9
 Eingefügt durch Beschluss der Versammlung des Madrider Verbands vom 26. Sept. 2001
 (AS 2004 5131). Fassung gemäss Beschluss der Versammlung des Madrider Verbands
-vom 3. Okt. 2006 (AS 2007 2865).
+vom 3. Okt. 2006, in Kraft seit 3. Okt. 2006 (AS 2007 2865).
 Eingefügt durch Beschluss der Versammlung des Madrider Verbands vom 26. Sept. 2001,
 in Kraft seit 1. April 2002 (AS 2004 5131).
 
@@ -3276,20 +3276,17 @@ iii) Erklärungen nach Artikel 8 Absatz 7 des Protokolls;
 iv)179 jede Mitteilung nach Regel 34 Absatz 2 Buchstabe b oder Absatz 3 Buchstabe a;
 v)180 eine Aufstellung der Tage, an denen das Internationale Büro im laufenden
 und im folgenden Kalenderjahr für die Öffentlichkeit nicht geöffnet hat.
-3) [Anzahl der Exemplare für die Behörden der Vertragsparteien]
-a)
+3) Das Blatt wird auf der Internetseite der Weltorganisation für geistiges Eigentum
+veröffentlicht.181
 
 176
 177
 178
 179
 180
+181
 
 58
-
-Das Internationale Büro übersendet jeder Behörde Exemplare des Blattes.
-Jede Behörde hat Anspruch auf zwei kostenlose Exemplare und, falls die
-Anzahl der in einem bestimmten Kalenderjahr für diese Vertragspartei ein-
 
 Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 26. Sept. 2001,
 in Kraft seit 1. April 2002 (AS 2004 5131).
@@ -3301,20 +3298,12 @@ Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 26. Sept. 20
 in Kraft seit 1. April 2002 (AS 2004 5131).
 Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 26. Sept. 2001,
 in Kraft seit 1. April 2002 (AS 2004 5131).
+Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 5. Okt. 2011,
+in Kraft seit 1. Jan. 2012 (AS 2015 3965).
 
 Internationale Registrierung von Marken. Gemeinsame Ausführungsordnung
 
 0.232.112.21
-
-getragenen Benennungen die Zahl 2000 übersteigt, auf ein weiteres
-Exemplar im darauffolgenden Jahr sowie auf weitere zusätzliche Exemplare
-für je 1000 Benennungen, welche die Zahl von 2000 Benennungen übersteigen. Jede Vertragspartei kann jährlich dieselbe Anzahl von Exemplaren, auf
-die sie kostenlos Anspruch hat, zum halben Abonnementpreis beziehen.
-b)
-
-Ist das Blatt in mehreren Formen erhältlich, so können die Behörden die
-Form wählen, in der sie die Exemplare, auf die sie Anspruch haben, zu
-beziehen wünschen.181
 
 4)182 …
 Regel 33
@@ -3339,18 +3328,30 @@ Regel 34
 
 Gebührenbetrag und Zahlung der Gebühren183
 
-1)184 [Gebührenbetrag] Die Beträge der nach dem Abkommen, dem Protokoll oder
+1) [Gebührenbetrag] Die Beträge der nach dem Abkommen, dem Protokoll oder
 dieser Ausführungsordnung zu entrichtenden Gebühren mit Ausnahme individueller
-181
+Gebühren ergeben sich aus dem Gebührenverzeichnis, das im Anhang zu dieser
+Ausführungsordnung erscheint und Bestandteil derselben ist.184
+2) [Zahlungen]185
+a)186 Die im Gebührenverzeichnis angegebenen Gebühren können vom Hinterleger oder Inhaber oder, falls die Behörde der Vertragspartei des Inhabers
+den Einzug und die Weiterleitung dieser Gebühren übernommen hat und der
 
-Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 3. Okt. 2006,
-in Kraft seit 1. April 2007 (AS 2009 279).
-182 Aufgehoben durch Beschluss der Versammlung des Madrider Verbands vom
+182
+183
+184
+185
+186
+
+Aufgehoben durch Beschluss der Versammlung des Madrider Verbands vom
 3. Okt. 2006, mit Wirkung seit 1. April 2007 (AS 2009 279).
-183 Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 26. Sept. 2001,
+Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 26. Sept. 2001,
 in Kraft seit 1. April 2002 (AS 2004 5131).
-184 Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 26. Sept. 2001
-(AS 2004 5131).
+Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 26. Sept. 2001,
+in Kraft seit 4. Okt. 2001 (AS 2004 5131).
+Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 26. Sept. 2001,
+in Kraft seit 1. April 2002 (AS 2004 5131).
+Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 26. Sept. 2001,
+in Kraft seit 1. April 2002 (AS 2004 5131).
 
 59
 
@@ -3358,11 +3359,6 @@ in Kraft seit 1. April 2002 (AS 2004 5131).
 
 Gerwerblicher Rechtsschutz
 
-Gebühren ergeben sich aus dem Gebührenverzeichnis, das im Anhang zu dieser
-Ausführungsordnung erscheint und Bestandteil derselben ist.
-2) [Zahlungen]185
-a)186 Die im Gebührenverzeichnis angegebenen Gebühren können vom Hinterleger oder Inhaber oder, falls die Behörde der Vertragspartei des Inhabers
-den Einzug und die Weiterleitung dieser Gebühren übernommen hat und der
 Hinterleger oder Inhaber dies wünscht, von dieser Behörde an das internationale Büro gezahlt werden.
 b)
 
@@ -3376,7 +3372,9 @@ iv) durch Barzahlung beim Internationalen Büro.
 
 3)187 [Individuelle Gebühr zahlbar in zwei Teilbeträgen]
 
-185
+187
+
+60
 
 a)
 
@@ -3400,24 +3398,11 @@ i) die Nummer der betreffenden internationalen Registrierung,
 ii) der Name des Inhabers,
 iii) das Datum, bis zu dem der zweite Teilbetrag der individuellen Gebühr
 zu entrichten ist,
-
-Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 26. Sept. 2001,
-in Kraft seit 1. April 2002 (AS 2004 5131).
-186 Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 26. Sept. 2001,
-in Kraft seit 1. April 2002 (AS 2004 5131).
-187 Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 26. Sept. 2001,
-in Kraft seit 1. April 2002 (AS 2004 5131).
-
-60
-
-Internationale Registrierung von Marken. Gemeinsame Ausführungsordnung
-
-0.232.112.21
-
 iv) sofern die Höhe des zweiten Teilbetrags der individuellen Gebühr von
 der Anzahl der Klassen der Waren und Dienstleistungen abhängt, für
 die die Marke in der betroffenen benannten Vertragspartei geschützt ist,
 die Anzahl dieser Klassen.
+
 d)
 
 Das Internationale Büro übersendet die Mitteilung an den Inhaber. Wird der
@@ -3425,9 +3410,16 @@ zweite Teilbetrag der individuellen Gebühr innerhalb der massgeblichen
 Frist entrichtet, so trägt das Internationale Büro die Zahlung in das internationale Register ein und unterrichtet die Behörde der betroffenen Vertragspartei entsprechend. Wird der zweite Teilbetrag der individuellen
 Gebühr nicht innerhalb der massgeblichen Frist entrichtet, so unterrichtet das
 Internationale Büro die Behörde der betroffenen Vertragspartei, löscht die
+
+Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 26. Sept. 2001,
+in Kraft seit 1. April 2002 (AS 2004 5131).
+
+Internationale Registrierung von Marken. Gemeinsame Ausführungsordnung
+
+0.232.112.21
+
 internationale Registrierung im internationalen Register in Bezug auf die
 betroffene Vertragspartei und unterrichtet den Inhaber entsprechend.
-
 4)188 [Zahlungsweise für Gebühren, die an das Internationale Büro entrichtet werden] Gebühren sind wie in den Verwaltungsvorschriften angegeben an das Internationale Büro zu entrichten.
 5)189 [Angaben bei der Zahlung] Bei jeder Gebührenzahlung an das Internationale
 Büro ist folgendes anzugeben:
@@ -3456,6 +3448,19 @@ Gebühr als an dem Tag an das Internationale Büro gezahlt, an dem ein internati
 einer Änderung oder ein Auftrag zur Erneuerung einer internationalen Registrierung beim Internationalen Büro eingeht.
 
 7)191 [Änderung des Gebührenbetrags]
+a)
+
+Tritt zwischen dem Datum, an dem bei der Ursprungsbehörde der Antrag auf
+Einreichung des internationalen Gesuchs beim Internationalen Büro eingeht
+oder nach Regel 11 Absatz 1 Buchstabe a oder c als bei der Ursprungsbehörde eingegangen gilt, und dem Eingangsdatum des internationalen Gesuchs beim Internationalen Büro hinsichtlich des für die Einreichung eines
+internationalen Gesuchs zu entrichtenden Gebührenbetrags eine Änderung
+ein, so findet die Gebühr Anwendung, die am ersteren Datum gilt.
+
+b)
+
+Wird von der Behörde der Vertragspartei des Inhabers eine Benennung nach
+Regel 24 eingereicht und tritt zwischen dem Eingangsdatum des Antrags des
+Inhabers auf Einreichung dieser Benennung bei der Behörde und dem Eingangsdatum der Benennung beim Internationalen Büro hinsichtlich des für
 
 188
 
@@ -3474,22 +3479,8 @@ in Kraft seit 1. April 2002 (AS 2004 5131).
 
 Gerwerblicher Rechtsschutz
 
-a)
-
-Tritt zwischen dem Datum, an dem bei der Ursprungsbehörde der Antrag auf
-Einreichung des internationalen Gesuchs beim Internationalen Büro eingeht
-oder nach Regel 11 Absatz 1 Buchstabe a oder c als bei der Ursprungsbehörde eingegangen gilt, und dem Eingangsdatum des internationalen Gesuchs beim Internationalen Büro hinsichtlich des für die Einreichung eines
-internationalen Gesuchs zu entrichtenden Gebührenbetrags eine Änderung
-ein, so findet die Gebühr Anwendung, die am ersteren Datum gilt.
-
-b)
-
-Wird von der Behörde der Vertragspartei des Inhabers eine Benennung nach
-Regel 24 eingereicht und tritt zwischen dem Eingangsdatum des Antrags des
-Inhabers auf Einreichung dieser Benennung bei der Behörde und dem Eingangsdatum der Benennung beim Internationalen Büro hinsichtlich des für
 diese Benennung zu entrichtenden Gebührenbetrags eine Änderung ein, so
 findet die Gebühr Anwendung, die am ersteren Datum gilt.
-
 c)
 
 Findet Absatz 3 Buchstabe a Anwendung, so findet der zweite Teilbetrag der
@@ -3512,17 +3503,10 @@ Regel 35
 
 Währung, in der die Zahlungen zu entrichten sind
 
-1)192 [Verpflichtung
-
-zur Zahlung in Schweizer Währung] Alle aufgrund dieser
+1)192 [Verpflichtung zur Zahlung in Schweizer Währung] Alle aufgrund dieser
 Ausführungsordnung fälligen Zahlungen sind in Schweizer Währung an das Internationale Büro zu entrichten, und zwar unabhängig davon, ob bei der Zahlung der
 Gebühren durch eine Behörde diese die Gebühren in einer anderen Währung eingezogen hat.
 2) [Festsetzung des Betrags der individuellen Gebühren in Schweizer Währung]
-
-192
-
-62
-
 a)
 
 Erklärt eine Vertragspartei nach Artikel 8 Absatz 7 Buchstabe a des Protokolls, dass sie eine individuelle Gebühr zu erhalten wünscht, so ist der gegenüber dem Internationalen Büro genannte Betrag der individuellen Gebühr
@@ -3533,21 +3517,27 @@ b)
 Ist die Gebühr in der unter Buchstabe a genannten Erklärung nicht in
 Schweizer Währung angegeben, so legt der Generaldirektor nach Beratung
 mit der Behörde der beteiligten Vertragspartei den Betrag der individuellen
-
-Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 26. Sept. 2001,
-in Kraft seit 1. April 2002 (AS 2004 5131).
-
-Internationale Registrierung von Marken. Gemeinsame Ausführungsordnung
-
-0.232.112.21
-
 Gebühr in Schweizer Währung auf der Grundlage des amtlichen Wechselkurses der Vereinten Nationen fest.
+
 c)193 Liegt der amtliche Wechselkurs der Vereinten Nationen für die Schweizer
 Währung und die andere Währung, in der eine Vertragspartei den Betrag der
 individuellen Gebühr angegeben hat, während eines Zeitraums von mehr als
 drei aufeinander folgenden Monaten mindestens 5 v. H. über oder unter dem
 letzten Wechselkurs, der bei der Festsetzung des Betrags der individuellen
-Gebühr in Schweizer Währung zu Grunde gelegt wurde, so kann die Behörde dieser Vertragspartei den Generaldirektor ersuchen, den Betrag der individuellen Gebühr in Schweizer Währung auf der Grundlage des am Tag vor
+Gebühr in Schweizer Währung zu Grunde gelegt wurde, so kann die Behörde dieser Vertragspartei den Generaldirektor ersuchen, den Betrag der indi192
+
+Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 26. Sept. 2001,
+in Kraft seit 1. April 2002 (AS 2004 5131).
+193 Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 26. Sept. 1997,
+in Kraft seit 1. Jan. 1998 (AS 2000 695).
+
+62
+
+Internationale Registrierung von Marken. Gemeinsame Ausführungsordnung
+
+0.232.112.21
+
+viduellen Gebühr in Schweizer Währung auf der Grundlage des am Tag vor
 der Einreichung des Antrags geltenden amtlichen Wechselkurses der Vereinten Nationen erneut festzulegen. Der Generaldirektor handelt entsprechend.
 Der neue Betrag gilt von einem vom Generaldirektor festgelegten Datum an,
 das jedoch zwischen einem Monat und zwei Monaten nach dem Datum der
@@ -3584,19 +3574,6 @@ jede Einschränkung im internationalen Gesuch selbst nach Regel 9 Absatz 4
 Buchstabe a Ziffer xiii oder in einer nachträglichen Benennung nach Regel 24 Absatz 3 Buchstabe a Ziffer iv,
 
 vi) jedes Ersuchen einer Behörde nach Artikel 6 Absatz 4 Satz 1 des Abkommens oder Artikel 6 Absatz 4 Satz 1 des Protokolls,
-193
-
-Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 26. Sept. 1997,
-in Kraft seit 1. Jan. 1998 (AS 2000 695).
-194 Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 26. Sept. 1997,
-in Kraft seit 1. Jan. 1998 (AS 2000 695).
-
-63
-
-0.232.112.21
-
-Gerwerblicher Rechtsschutz
-
 vii) ein gerichtliches Verfahren oder rechtskräftiges Urteil, welches das Basisgesuch oder die sich aus ihm ergebende Eintragung oder die Basiseintragung
 betrifft,
 viii)195 jede Schutzverweigerung nach den Regeln 17, 24 Absatz 9 oder 28 Absatz
@@ -3606,6 +3583,19 @@ ix) die Ungültigerklärung der internationalen Registrierung,
 x)
 
 nach Regel 20 übermittelte Informationen,
+
+194
+
+Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 26. Sept. 1997,
+in Kraft seit 1. Jan. 1998 (AS 2000 695).
+195 Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 30. Sept. 2008,
+in Kraft seit 1. Sept. 2009 (AS 2015 3959).
+
+63
+
+0.232.112.21
+
+Gerwerblicher Rechtsschutz
 
 xi) jede Mitteilung nach Regel 21 oder 23,
 xii) jede Berichtigung im internationalen Register.
@@ -3649,19 +3639,6 @@ Eintragung der internationalen Registrierung, der nachträglichen Benennung oder
 der Erneuerung erfolgt ist, für die diese Gebühr entrichtet wurde oder die Zahlung
 des zweiten Teilbetrags der individuellen Gebühr eingetragen wurde.
 
-195
-
-Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 30. Sept. 2008,
-in Kraft seit 1. Sept. 2009 (AS 2015 3959).
-196 Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 26. Sept. 2001,
-in Kraft seit 1. April 2002 (AS 2004 5131).
-
-64
-
-Internationale Registrierung von Marken. Gemeinsame Ausführungsordnung
-
-0.232.112.21
-
 Kapitel 9
 Verschiedenes
 Regel 39
@@ -3674,7 +3651,20 @@ des Staates Teil des Hoheitsgebiets einer Vertragspartei («Vorgängervertragspa
 war, beim Generaldirektor eine Weitergeltungserklärung hinterlegt, welche die
 Anwendung des Abkommens, des Protokolls oder sowohl des Abkommens als auch
 des Protokolls durch den Nachfolgestaat bewirkt, so wirkt sich eine internationale
-Registrierung mit einer in der Vorgängervertragspartei vor dem in Absatz 2 festgesetzten Datum wirksamen Ausdehnung des Schutzes im Nachfolgestaat erst aus,
+Registrierung mit einer in der Vorgängervertragspartei vor dem in Absatz 2 festge-
+
+196
+
+64
+
+Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 26. Sept. 2001,
+in Kraft seit 1. April 2002 (AS 2004 5131).
+
+Internationale Registrierung von Marken. Gemeinsame Ausführungsordnung
+
+0.232.112.21
+
+setzten Datum wirksamen Ausdehnung des Schutzes im Nachfolgestaat erst aus,
 wenn folgende Voraussetzungen erfüllt sind:197
 i)
 
@@ -3699,22 +3689,6 @@ oder c) des Protokolls anwendbare Frist bezüglich der territorialen Ausdehnung 
 Schutzes auf die Vorgängervertragspartei nicht abgelaufen ist und das Internationale
 Büro die Mitteilung über die Schutzverweigerung innerhalb dieser Frist erhalten
 hat.199
-
-197
-
-Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 3. Okt. 2006
-(AS 2007 2865).
-198 Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 3. Okt. 2006
-(AS 2007 2865).
-199 Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 3. Okt. 2006
-(AS 2007 2865).
-
-65
-
-0.232.112.21
-
-Gerwerblicher Rechtsschutz
-
 5) Diese Regel findet weder auf die Russische Föderation noch auf einen Staat, der
 beim Generaldirektor eine Erklärung abgegeben hat, er sei Rechtsnachfolger einer
 Vertragspartei, Anwendung.200
@@ -3727,11 +3701,33 @@ ersetzt von diesem Zeitpunkt an die am 31. März 1996 geltende Ausführungsordnu
 bezeichnet).
 2) [Allgemeine Übergangsbestimmungen]
 a)
-
+197
+198
+199
 200
+201
 
 Ungeachtet des Absatzes 1
-i) gilt ein internationales Gesuch, für das ein Antrag auf Einreichung beim
+
+Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 3. Okt. 2006,
+in Kraft seit 3. Okt. 2006 (AS 2007 2865).
+Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 3. Okt. 2006,
+in Kraft seit 3. Okt. 2006 (AS 2007 2865).
+Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 3. Okt. 2006,
+in Kraft seit 3. Okt. 2006 (AS 2007 2865).
+Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 3. Okt. 2006,
+in Kraft seit 3. Okt. 2006 (AS 2007 2865).
+[AS 1989 102, 1994 834]
+
+65
+
+0.232.112.21
+
+Gerwerblicher Rechtsschutz
+
+i)
+
+gilt ein internationales Gesuch, für das ein Antrag auf Einreichung beim
 Internationalen Büro bei der Ursprungsbehörde vor dem 1. April 1996
 eingegangen ist oder nach Regel 11 Absatz 1 Buchstabe a oder c als
 eingegangen gilt, in dem Umfang, in dem es die Erfordernisse der Ausführungsordnung zum Abkommen erfüllt, als mit den massgeblichen
@@ -3754,17 +3750,6 @@ iv) gilt eine Mitteilung über die Schutzverweigerung oder eine Mitteilung
 der Ungültigerklärung, die durch die Behörde einer benannten Vertragspartei vor dem 1. April 1996 übersandt worden ist, in dem
 Umfang, in dem sie die Erfordernisse der Ausführungsordnung zum
 Abkommen erfüllt, als mit den massgeblichen Erfordernissen für die
-
-Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 3. Okt. 2006
-(AS 2007 2865).
-201 [AS 1989 102, 1994 834]
-
-66
-
-Internationale Registrierung von Marken. Gemeinsame Ausführungsordnung
-
-0.232.112.21
-
 Zwecke der Regel 17 Absätze 4 und 5 oder Regel 19 Absatz 2 übereinstimmend.
 b)202 Für die Zwecke der Regel 34 Absatz 7 gelten die in Regel 32 der Ausführungsordnung zum Abkommen festgesetzten Gebühren als die vor dem
 1. April 1996 gültigen Gebühren.
@@ -3772,6 +3757,20 @@ c)203 Ungeachtet der Regel 10 Absatz 1 wird eine zweite Rate nicht fällig, wenn
 in Übereinstimmung mit Regel 34 Absatz 7 Buchstabe a die für die Einreichung des internationalen Gesuchs entrichteten Gebühren die in Regel 32
 der Ausführungsordnung zum Abkommen für einen Zeitraum von zwanzig
 Jahren festgesetzten Gebühren sind.
+
+202
+
+Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 26. Sept. 2001,
+in Kraft seit 1. April 2002 (AS 2004 5131).
+203 Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 26. Sept. 2001,
+in Kraft seit 1. April 2002 (AS 2004 5131).
+
+66
+
+Internationale Registrierung von Marken. Gemeinsame Ausführungsordnung
+
+0.232.112.21
+
 d)204 Absatz 3 ist nicht anwendbar, wenn in Übereinstimmung mit Regel 34
 Absatz 7 Buchstabe b die für eine nachträgliche Benennung entrichteten
 Gebühren die in Regel 32 der Ausführungsordnung zum Abkommen festgesetzten Gebühren sind.
@@ -3804,23 +3803,8 @@ d)
 
 Das Internationale Büro trägt die für den zweiten Zeitabschnitt von zehn
 Jahren erfolgte Zahlung an das Internationale Büro im internationalen Register ein. Das Eintragungsdatum ist das Datum des Ablaufs des ersten Zeitabschnitts von zehn Jahren, und zwar auch dann, wenn die erforderlichen
-
-202
-
-Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 26. Sept. 2001,
-in Kraft seit 1. April 2002 (AS 2004 5131).
-203 Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 26. Sept. 2001,
-in Kraft seit 1. April 2002 (AS 2004 5131).
-204 Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 26. Sept. 2001,
-in Kraft seit 1. April 2002 (AS 2004 5131).
-
-67
-
-0.232.112.21
-
-Gerwerblicher Rechtsschutz
-
 Gebühren innerhalb der in Artikel 7 Absatz 5 des Abkommens und in Artikel 7 Absatz 4 des Protokolls genannten Nachfrist gezahlt werden.
+
 e)
 
 Das Internationale Büro teilt den Behörden der beteiligten benannten Vertragsparteien die erfolgte Zahlung oder die Nichtzahlung für den zweiten
@@ -3832,7 +3816,23 @@ a)
 
 Regel 6 in der vor dem 1. April 2004 geltenden Fassung findet weiterhin
 Anwendung auf jedes internationale Gesuch, das vor diesem Datum eingereicht wurde und auf jedes zwischen diesem Datum und einschliesslich
-dem 31. August 2008 eingereichte internationale Gesuch, für das ausschliesslich das Abkommen massgebend ist sowie auf jede diesbezügliche
+dem 31. August 2008 eingereichte internationale Gesuch, für das aus-
+
+204
+
+Fassung gemäss Beschluss der Versammlung des Madrider Verbands vom 26. Sept. 2001,
+in Kraft seit 1. April 2002 (AS 2004 5131).
+205 Eingefügt durch Beschluss der Versammlung des Madrider Verbands vom 1. Okt. 2003
+(AS 2005 111). Fassung gemäss Beschluss der Versammlung des Madrider Verbands
+vom 3. Okt. 2007, in Kraft seit 1. Sept. 2008 (AS 2009 591).
+
+67
+
+0.232.112.21
+
+Gerwerblicher Rechtsschutz
+
+schliesslich das Abkommen massgebend ist sowie auf jede diesbezügliche
 Mitteilung und auf jede Mitteilung, Eintragung in das internationale Register
 oder Veröffentlichung im Blatt bezüglich der sich daraus ergebenden internationalen Registrierung, es sei denn:
 i) die internationale Registrierung ist zwischen dem 1. April 2004 und
@@ -3841,7 +3841,6 @@ dem Protokoll gewesen; oder
 ii) die internationale Registrierung ist am oder nach dem 1. September
 2008 Gegenstand einer nachträglichen Benennung; und
 iii) die nachträgliche Benennung ist in das internationale Register eingetragen.
-
 b)
 
 Für die Zwecke des vorliegenden Absatzes gilt ein internationales Gesuch
@@ -3856,22 +3855,7 @@ nachträglichen Benennung der Behörde der Vertragspartei des Inhabers
 
 (5)206 [Übergangsbestimmungen hinsichtlich der Erklärungen über die Schutzgewährung] Keine Behörde ist verpflichtet, Erklärungen über die Schutzgewährung
 nach Regel 18ter Absatz 1 vor dem 1. Januar 2011 zu übersenden.
-
-205
-
-Eingefügt durch Beschluss der Versammlung des Madrider Verbands vom 1. Okt. 2003
-(AS 2005 111). Fassung gemäss Beschluss der Versammlung des Madrider Verbands
-vom 3. Okt. 2007, in Kraft seit 1. Sept. 2008 (AS 2009 591).
-206 Eingefügt durch Beschluss der Versammlung des Madrider Verbands vom 30. Sept. 2008,
-in Kraft seit 1. Sept. 2009 (AS 2015 3959).
-
-68
-
-Internationale Registrierung von Marken. Gemeinsame Ausführungsordnung
-
 Regel 41207
-
-0.232.112.21
 
 Verwaltungsvorschriften
 
@@ -3889,6 +3873,19 @@ Einzelheiten der Anwendung dieser Ausführungsordnung.
 
 2) [Aufsicht der Versammlung] Die Versammlung kann den Generaldirektor auffordern, Bestimmungen der Verwaltungsvorschriften zu ändern; der Generaldirektor
 handelt entsprechend.
+206
+
+Eingefügt durch Beschluss der Versammlung des Madrider Verbands vom 30. Sept. 2008,
+in Kraft seit 1. Sept. 2009 (AS 2015 3959).
+207 Eingefügt durch Beschluss der Versammlung des Madrider Verbands vom 26. Sept. 2001,
+in Kraft seit 1. April 2002 (AS 2004 5131).
+
+68
+
+Internationale Registrierung von Marken. Gemeinsame Ausführungsordnung
+
+0.232.112.21
+
 3) [Veröffentlichung und Inkrafttreten]
 a)
 
@@ -3906,11 +3903,6 @@ Protokoll oder dieser Ausführungsordnung] Im Falle eines Widerspruchs zwischen
 einer Bestimmung der Verwaltungsvorschriften einerseits und einer Bestimmung des
 Abkommens, des Protokolls oder dieser Ausführungsordnung andererseits hat
 letztere Vorrang.
-
-207
-
-Eingefügt durch Beschluss der Versammlung des Madrider Verbands vom 26. Sept. 2001,
-in Kraft seit 1. April 2002 (AS 2004 5131).
 
 69
 
