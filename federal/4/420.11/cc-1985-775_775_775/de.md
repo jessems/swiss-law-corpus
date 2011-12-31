@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/775_775_775"
 title: "Verordnung vom 10. Juni 1985 zum Forschungs- und Innovationsförderungsgesetz (Forschungs- und Innovationsförderungsverordnung, V-FIFG)"
 short: "V-FIFG"
 lang: "de"
-version: "2011-10-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/775_775_775/20111013/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-775_775_775-20111013-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/775_775_775/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-775_775_775-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Forschungs- und Innovationsförderungsgesetz
 420.11
 
 (Forschungs- und Innovationsförderungsverordnung, V-FIFG)1
-vom 10. Juni 1985 (Stand am 13. Oktober 2011)
+vom 10. Juni 1985 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 16b Absatz 1 Buchstabe d und 32 des Forschungs- und
@@ -1159,46 +1159,12 @@ Produkte oder Verfahren.
 3 Direkte Beiträge an die Umsetzungspartner sind ausgeschlossen.
 
 Art. 10obis 44
-
-Ausserordentliche Massnahmen wegen der Frankenstärke
-(Art. 16b und 16f Abs. 1 FIFG)
-
-Die KTI kann ihre Fördermassnahmen befristet wie folgt ausweiten:
-a.
-
-ein Projekt in Abweichung von Artikel 10o Absatz 2 bis zum Markteintritt
-der Produkte oder Verfahren unterstützen;
-
-b.
-
-die Beteiligung des Umsetzungspartners an den gesamten Projektkosten ohne
-die Einschränkungen nach Artikel 10q Absatz 3 auf weniger als 50 Prozent
-festsetzen;
-
-c.
-
-die folgenden Kosten zu den anrechenbaren Gesamtprojektkosten zählen:
-1. in Abweichung von Artikel 10s Absatz 3 Buchstabe a die Kosten für die
-Optimierung des Produkts und der Herstellungsprozesse für die Serienfertigung,
-2. in Abweichung von Artikel 10s Absatz 3 Buchstabe c die Kosten für die
-Markteinführung;
-
-d.
-
-in Abweichung von Artikel 10s Absatz 6 sämtlichen beitragsberechtigten
-Forschungsinstitutionen Beiträge für Personalkosten nach Tarif C gemäss
-Anhang gewähren und ihnen zusätzlich einen Overhead in der Höhe von
-20 Prozent ausrichten.
-
 Art. 10p
 
 Beitragsberechtigte Forschungsinstitutionen
 (Art. 16b Abs. 1 FIFG)
 
 1 Beitragsberechtigte Hochschulen können sein:
-
-44
-45
 
 a.
 
@@ -1213,22 +1179,19 @@ c.
 
 die nach dem Fachhochschulgesetz vom 6. Oktober 199546 genehmigten
 Fachhochschulen;
-Eingefügt durch Ziff. I der V vom 12. Okt. 2011, in Kraft vom 13. Okt. 2011 bis zum
-31. Dez. 2011 (AS 2011 4541).
-SR 414.20
 
-17
-
-420.11
 d.
-
-Förderung der Forschung und Innovation
 
 die nach kantonalem Recht anerkannten pädagogischen Hochschulen.
 
 2 Die KTI beurteilt, ob eine Forschungsstätte beitragsberechtigt ist, nach den folgen-
 
 den Kriterien:
+
+44
+45
+46
+
 a.
 
 Die Forschungstätigkeit ist als Zweck der Forschungsstätte festgelegt;
@@ -1246,6 +1209,17 @@ d.
 
 Die Forschungsstätte arbeitet regelmässig mit Hochschulen nach Absatz 1
 zusammen.
+
+Eingefügt durch Ziff. I der V vom 12. Okt. 2011, in Kraft vom 13. Okt. 2011 bis zum
+31. Dez. 2011 (AS 2011 4541).
+SR 414.20
+SR 414.71
+
+17
+
+420.11
+
+Förderung der Forschung und Innovation
 
 Art. 10q
 
@@ -1272,13 +1246,6 @@ Forschungsinstitution zu leistende Forschung einen ausgeprägten Dienstleistungs
 3 Die KTI kann die Beteiligung des Umsetzungspartners an den gesamten Projekt-
 
 kosten ausnahmsweise auf weniger als 50 Prozent festsetzen, wenn:
-
-46
-47
-48
-
-18
-
 a.
 
 das Projekt überdurchschnittlich hohe Realisierungsrisiken und gleichzeitig
@@ -1293,17 +1260,7 @@ c.
 
 die Beteiligung des Umsetzungspartners zusammen mit einer Drittfinanzierung, die nicht aus Bundesmitteln stammt, mindestens eine hälftige Beteiligung ausmacht.
 
-SR 414.71
-Suspendiert bis zum 14. Juli 2012 durch Ziff. II der V vom 22. Juni 2011, mit Wirkung
-seit 15. Juli 2011 (AS 2011 3151).
-Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft vom 15. Juli 2011 bis zum
-14. Juli 2012 (AS 2011 3151).
-
-Forschungs- und Innovationsförderungsverordnung
-
 Art. 10r
-
-420.11
 
 Vorhaben ohne Umsetzungspartner
 (Art. 16b Abs. 2 FIFG)
@@ -1312,6 +1269,12 @@ Vorhaben ohne Umsetzungspartner
 
 mit bedeutendem Innovationspotenzial ohne Umsetzungspartner unterstützen, wenn
 diese Vorprojekte:
+
+47
+48
+
+18
+
 a.
 
 Ergebnisse namentlich in der Form von Computersimulationen, Modellrechnungen, experimentell gewonnenen Messergebnissen, statistischen Erhebungen sowie Berichten über präklinische und klinische Studien liefern;
@@ -1324,6 +1287,14 @@ von Forschungsresultaten sowie der damit verbundenen Risiken dienen; und
 c.
 
 in einer frühen Entwicklungsphase durchgeführt werden mit dem Ziel, potenzielle Umsetzungspartner von der Attraktivität einer wirtschaftlichen Nutzung der Forschungsresultate zu überzeugen.
+Suspendiert bis zum 14. Juli 2012 durch Ziff. II der V vom 22. Juni 2011, mit Wirkung
+seit 15. Juli 2011 (AS 2011 3151).
+Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft vom 15. Juli 2011 bis zum
+14. Juli 2012 (AS 2011 3151).
+
+Forschungs- und Innovationsförderungsverordnung
+
+420.11
 
 2 Sie
 
@@ -1372,20 +1343,30 @@ die Markteinführung.
 
 Absatz 2 Buchstabe a. In begründeten Fällen decken sie zudem die Kosten nach
 Absatz 2 Buchstabe b.
+5 Sie decken in jedem Fall höchstens die Hälfte der anrechenbaren Gesamtprojekt-
+
+kosten. Vorbehalten bleiben höhere KTI-Beiträge für Projekte nach den Artikeln 10q
+Absatz 3 Buchstaben a und b sowie 10r.49
+5bis …50
+6 Beiträge für indirekte Projektkosten (Overhead) können nur Fachhochschulen mit
+
+Vollkostenrechnung gewährt werden. Sie werden in die Beiträge für die Personalkosten eingerechnet.51
+7 Die Einzelheiten der Beitragsbemessung sind im Anhang geregelt.
+
+49
+50
+51
+
+Siehe auch die UeB Änd. 12.10.2011 hiernach.
+Eingefügt durch Ziff. I der V vom 12. Okt. 2011, in Kraft vom 13. Okt. 2011 bis zum
+31. Dez. 2011 (AS 2011 4541).
+Siehe auch die UeB Änd. 24.11.2010 hiernach.
 
 19
 
 420.11
 
 Förderung der Forschung und Innovation
-
-5 …49
-5bis Sie decken in jedem Fall höchstens die Hälfte der anrechenbaren Gesamtprojektkosten. Vorbehalten bleiben höhere KTI-Beiträge für Projekte nach den
-Artikeln 10obis Buchstabe b, 10q Absatz 3 Buchstaben a und b sowie 10r.50
-6 Beiträge für indirekte Projektkosten (Overhead) können nur Fachhochschulen mit
-
-Vollkostenrechnung gewährt werden. Sie werden in die Beiträge für die Personalkosten eingerechnet.51
-7 Die Einzelheiten der Beitragsbemessung sind im Anhang geregelt.
 
 Art. 10t
 
@@ -1416,12 +1397,6 @@ nehmerinnen und Unternehmer und zur Schulung von Jungunternehmerinnen und
 Jungunternehmern vor und nach der Unternehmensgründung unterstützen.
 2 Die Programme müssen mindestens die folgenden Voraussetzungen erfüllen:
 
-49
-50
-51
-
-20
-
 a.
 
 Die Instruktorinnen und Instruktoren können eine erfolgreiche praktische
@@ -1434,16 +1409,6 @@ Die Anbieterin oder der Anbieter des Programms legt klare Kriterien fest,
 nach denen die Teilnehmerinnen und Teilnehmer selektioniert werden. Dazu
 gehören namentlich das Engagement der Teilnehmenden und die Qualität ihrer Geschäftsidee.
 
-Suspendiert bis zum 31. Dez. 2011durch Ziff. III der V vom 12. Okt. 2011, mit Wirkung
-seit 13. Okt. 2011 (AS 2011 4541).
-Eingefügt durch Ziff. I der V vom 12. Okt. 2011, in Kraft vom 13. Okt. 2011 bis zum
-31. Dez. 2011 (AS 2011 4541).
-Siehe auch die UeB Änd. 24.11.2010 hiernach.
-
-Forschungs- und Innovationsförderungsverordnung
-
-420.11
-
 3 Die KTI vereinbart mit der Anbieterin oder dem Anbieter eines Programms, das sie
 unterstützen will, ein Kostendach im Rahmen der verfügbaren Mittel.
 
@@ -1455,6 +1420,9 @@ Gründung und Aufbau wissenschaftsbasierter Unternehmen
 1 Jungunternehmerinnen und Jungunternehmer können sich von der KTI begleiten,
 
 beraten und coachen lassen, wenn die folgenden Voraussetzungen erfüllt sind:
+
+20
+
 a.
 
 Der Sitz des Unternehmens ist in der Schweiz oder das Unternehmen soll in
@@ -1466,7 +1434,11 @@ Das Produkt, der Prozess oder das Geschäftsmodell:
 1. ist innovativ und wissenschaftsbasiert; und
 2. hat ein bedeutendes Marktpotenzial.
 
+Forschungs- und Innovationsförderungsverordnung
+
 c.
+
+420.11
 
 Das Gründungsteam zeigt ein grosses Engagement für das Projekt und hat
 die nötigen Kompetenzen für die Umsetzung.
@@ -1517,11 +1489,6 @@ den beantragten KTI-Beitrag;
 d.
 
 die Eigenleistungen der Umsetzungspartner.
-21
-
-420.11
-
-Förderung der Forschung und Innovation
 
 3 Der Projektbeschrieb muss eine ausreichende Grundlage für die fachlich-wissen-
 
@@ -1543,6 +1510,12 @@ die zur Bearbeitung des Projekts nötigen personellen und materiellen Ressourcen
 d.
 
 die Kompetenzen der Gesuchstellerinnen und Gesuchsteller, die zur erfolgreichen Durchführung des Projekts erforderlich sind.
+
+21
+
+420.11
+
+Förderung der Forschung und Innovation
 
 4 Ist die beteiligte Forschungsinstitution noch nicht bekannt, so kann ein Umset-
 
@@ -1590,21 +1563,10 @@ und die Nutzungsrechte vorlegen, oder reichen die Forschungs- und die Umsetzungs
 1 der KTI ein, so muss diese Vereinbarung namentlich festlegen:
 a.
 
-52
-53
-
-22
-
 dass die Umsetzungspartner im Bereich der Güter und Dienstleistungen, die
 auf den Ergebnissen des unterstützten Projekts basieren, das Recht auf die
 unentgeltliche Nutzung und Verwertung der Ergebnisse des unterstützten
 Projekts sowie auf das geistige Eigentum haben;
-Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft vom 15. Juli 2011 bis zum
-14. Juli 2013 (AS 2011 3151).
-Fassung gemäss Ziff. I der V vom 22. Juni 2011, in Kraft vom 15. Juli 2011 bis zum
-14. Juli 2013 (AS 2011 3151).
-
-Forschungs- und Innovationsförderungsverordnung
 
 b.
 
@@ -1613,8 +1575,6 @@ allfällige Entschädigungsansprüche;
 c.
 
 Geheimhaltungspflichten und Publikationsrechte.
-
-420.11
 
 3 In begründeten Fällen können die Forschungs- und die Umsetzungspartner in der
 
@@ -1627,6 +1587,20 @@ Patentanmeldung zu informieren.
 5 Heisst die KTI ein Gesuch um Kostengutsprache nach Artikel 10x Absatz 4 gut, so
 
 sichert sie mit Verfügung einen entsprechenden Höchstbetrag zu und legt die Frist
+52
+53
+
+22
+
+Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft vom 15. Juli 2011 bis zum
+14. Juli 2013 (AS 2011 3151).
+Fassung gemäss Ziff. I der V vom 22. Juni 2011, in Kraft vom 15. Juli 2011 bis zum
+14. Juli 2013 (AS 2011 3151).
+
+Forschungs- und Innovationsförderungsverordnung
+
+420.11
+
 fest, innert welcher ein Gesuch nach Artikel 10x Absätze 1–3 eingereicht werden
 muss. Sie kann die Verfügung mit weiteren Bedingungen und Auflagen versehen.
 Der für die Kostengutsprache zur Verfügung stehende Gesamtbetrag richtet sich
@@ -1655,9 +1629,6 @@ Es fördert die Information über internationale Programme.
 2 Die KTI hat im Bereich der internationalen Programme und Projekte die folgenden
 
 Aufgaben:
-
-54
-
 a.
 
 Sie wirkt in internationalen Gremien mit bei der Konzipierung, Planung und
@@ -1670,15 +1641,6 @@ b.
 
 Sie fördert die Information über Programme, soweit in den völkerrechtlichen
 Verträgen keine andere Zuständigkeit vorgesehen ist.
-
-Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft vom 15. Juli 2011 bis zum
-14. Juli 2013 (AS 2011 3151).
-
-23
-
-420.11
-
-Förderung der Forschung und Innovation
 
 4. Abschnitt: Forschungspolitische Planung
 (Art. 20–27 FIFG)
@@ -1694,7 +1656,24 @@ einzureichen hat.55
 2 Das EDI und das EVD führen in ihrem jeweiligen Zuständigkeitsbereich die Kon-
 
 sultation nach Artikel 22 Absatz 2 FIFG durch.56
+
+54
+55
+56
+
+Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft vom 15. Juli 2011 bis zum
+14. Juli 2013 (AS 2011 3151).
+Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1861).
+Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5461).
+
+23
+
+420.11
 Art. 12
+
+Förderung der Forschung und Innovation
 
 Mehrjahresprogramme
 
@@ -1734,8 +1713,15 @@ schungsorgan sein Mehrjahresprogramm auf dessen Gültigkeit.
 2 Das Forschungsorgan, mit Ausnahme der KTI, teilt dem EDI und die KTI dem
 
 EVD gegebenenfalls mit, aus welchen Gründen Änderungen erforderlich sind.60
-55
-56
+Art. 14
+
+Verteilungsplan der Institutionen der Forschungsförderung
+
+Der Verteilungsplan zeigt, wie die Mittel im kommenden Jahr verwendet werden
+sollen. Die Darstellung erfolgt in Franken und Anteilen am Gesamtaufwand; zum
+Vergleich werden die entsprechenden Zahlen der beiden Vorjahre angeführt. Die
+geplante Verteilung ist zu begründen.
+
 57
 58
 59
@@ -1743,10 +1729,6 @@ EVD gegebenenfalls mit, aus welchen Gründen Änderungen erforderlich sind.60
 
 24
 
-Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1861).
-Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5461).
 Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5461).
 SR 414.20
@@ -1757,16 +1739,7 @@ Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
 
 Forschungs- und Innovationsförderungsverordnung
 
-Art. 14
-
 420.11
-
-Verteilungsplan der Institutionen der Forschungsförderung
-
-Der Verteilungsplan zeigt, wie die Mittel im kommenden Jahr verwendet werden
-sollen. Die Darstellung erfolgt in Franken und Anteilen am Gesamtaufwand; zum
-Vergleich werden die entsprechenden Zahlen der beiden Vorjahre angeführt. Die
-geplante Verteilung ist zu begründen.
 
 5. Abschnitt: Gemeinsame Bestimmungen für die Forschungsorgane
 (Art. 28a, 31 und 31a FIFG)61
@@ -1796,6 +1769,7 @@ insbesondere folgende Punkte:
 62
 63
 64
+65
 
 a.
 
@@ -1812,21 +1786,6 @@ c.
 Der oder die Forschende und seine oder ihre arbeitgebende Institution verpflichten sich, die Verwertung von Immaterialgüterrechten an Forschungsresultaten nicht durch vorzeitige Veröffentlichungen oder in anderer Weise zu
 beeinträchtigen;
 
-Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1861).
-Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1861).
-Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1861).
-Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1861).
-
-25
-
-420.11
-
-Förderung der Forschung und Innovation
-
 d.
 
 Verwertet die arbeitgebende Institution Immaterialgüterrechte an Forschungsresultaten, so leistet sie dem oder der Forschenden eine angemessene
@@ -1837,6 +1796,22 @@ e.
 Verwertet die arbeitgebende Institution die Immaterialgüterrechte an den
 Forschungsresultaten nicht innerhalb von sechs Monaten nach erfolgter Information durch den oder die Forschende, kann der oder die Forschende die
 Rückübertragung der Immaterialgüterrechte verlangen;
+
+Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1861).
+Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1861).
+Fassung gemäss Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1861).
+Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1861).
+SR 220
+
+25
+
+420.11
+
+Förderung der Forschung und Innovation
 
 f.66 Werden in Ausübung einer mit Bundesmitteln sowie Mitteln Dritter finanzierten Tätigkeit immaterialgüterrechtlich relevante Forschungsresultate erzeugt, so ist die vom Bund unterstützte Institution mindestens im Verhältnis
 der Bundesmittel zu den Gesamtkosten des betreffenden Forschungsprojektes an den Immaterialgüterrechten beteiligt. Ausgenommen sind Projekte
@@ -1852,13 +1827,6 @@ Diese Verordnung tritt am 1. Juli 1985 in Kraft.
 
 Übergangsbestimmungen zur Änderung vom 26. September 200867
 Für das Jahr 2009 gilt Folgendes:
-
-65
-66
-67
-
-26
-
 a.
 
 Die Overheadbeiträge werden aufgrund von im Jahre 2009 bewilligten Projektbeiträgen ausgerichtet;
@@ -1867,15 +1835,6 @@ b.
 
 Die Auszahlung der Beiträge erfolgt einmalig spätestens Ende Jahr.
 
-SR 220
-Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5461).
-AS 2008 4617
-
-Forschungs- und Innovationsförderungsverordnung
-
-420.11
-
 Übergangsbestimmung zur Änderung vom 24. November 201068
 Overheadbeiträge können, abweichend von Artikel 10s Absatz 6, bis zum
 31. Dezember 2013 auch weiteren Forschungsinstitutionen nach Artikel 10p gewährt
@@ -1883,17 +1842,27 @@ werden, wenn sie eine Vollkostenrechnung aufweisen und vor dem Inkrafttreten der
 Änderung vom 24. November 2010 dieser Verordnung von der KTI Beiträge für
 Overhead erhalten haben.
 
+Übergangsbestimmung zur Änderung vom 12. Oktober 201169
+Artikel 10s Absatz 5 sowie Ziffer 3 des Anhangs werden für die Zeit der Geltung der
+Änderung vom 12. Oktober 2011 dieser Verordnung suspendiert.
+66
+67
 68
+69
 
+26
+
+Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5461).
+AS 2008 4617
 AS 2010 5461
-
-27
+AS 2011 4541
 
 420.11
 
-Förderung der Forschung und Innovation
+Forschungs- und Innovationsförderungsverordnung
 
-Anhang69
+Anhang70
 (Art. 10s Abs. 7)
 
 Bemessung der KTI-Beiträge für Projekte
@@ -1929,22 +1898,15 @@ und den Sozialzulagen zusammen. Im ETH-Bereich wird der Arbeitgeberanteil von 14
 
 3.
 
-…70
-
-3bis.
-
-Für die jeweilige Personalkategorie gilt folgender Maximalbetrag pro Stunde:
+Für die jeweilige Personalkategorie gilt folgender Maximalbetrag pro Stunde
+(mit und ohne Overhead):
 Kategorie
 
 Tarif A
-(inkl. Overhead)
+(mit Overhead)
 Fr.
 
 Tarif B
-(ohne Overhead)
-Fr.
-
-Tarif C
 (ohne Overhead)
 Fr.
 
@@ -1954,33 +1916,23 @@ Projektleiter/in
 
 105
 
-225
-
 stellv. Projektleiter/in
 
 127
 
 87
 
-184
-
-erfahrene Wissenschaftlerin/
-erfahrener Wissenschaftler
+erfahrene Wissenschaftlerin/erfahrener Wissenschaftler
 
 105
 
 71
 
-164
-
-wissenschaftliche Mitarbeiterin/
-wissenschaftlicher Mitarbeiter
+wissenschaftliche Mitarbeiterin/wissenschaftlicher Mitarbeiter
 
 84
 
 60
-
-144
 
 Techniker/in, Programmierer/in
 
@@ -1988,32 +1940,27 @@ Techniker/in, Programmierer/in
 
 54
 
-100
-
 Tarif A: Er wird für Fachhochschulen mit analytischer Buchhaltung/Vollkostenrechnung angewendet und schliesst Sozialzulagen des Arbeitgebers
 und projektbedingte Gemeinkosten (Overhead) ein. Vorbehalten bleibt die
 Übergangsbestimmung zur Änderung vom 24. November 2010.
-
-69
+Tarif B: Er wird für Hochschulen, die nicht unter den Tarif A fallen, sowie
+für nicht-gewinnorientierte Forschungsstätten angewendet und schliesst Sozialzulagen des Arbeitgebers ein. Vorbehalten bleibt die Übergangsbestimmung zur Änderung vom 24. November 2010.
 
 70
 
-28
+Eingefügt durch Ziff. II der V vom 24. Nov. 2010 (AS 2010 5461). Siehe auch die UeB
+Änd. 12.10.2011 hiervor.
 
-Eingefügt durch Ziff. II der V vom 24. Nov. 2010 (AS 2010 5461). Bereinigt gemäss
-Ziff. II und III der V vom 12. Okt. 2011, in Kraft vom 13. Okt. 2011 bis zum
-31. Dez. 2011 (AS 2011 4541).
-Suspendiert bis zum 31. Dez. 2011.
-
-Forschungs- und Innovationsförderungsverordnung
+27
 
 420.11
 
-Tarif B: Er wird für Hochschulen, die nicht unter den Tarif A fallen, sowie
-für nicht-gewinnorientierte Forschungsstätten angewendet und schliesst Sozialzulagen des Arbeitgebers ein. Vorbehalten bleibt die Übergangsbestimmung zur Änderung vom 24. November 2010.
-Tarif C: Er wird im Rahmen der ausserordentlichen Massnahmen wegen der
-Frankenstärke für sämtliche beitragsberechtigten Forschungsinstitutionen
-angewendet und schliesst Sozialzulagen des Arbeitgebers ein.
+Förderung der Forschung und Innovation
+
+3bis.
+
+…
+
 4.
 
 Die maximal anrechenbare Anzahl Arbeitsstunden sind:
@@ -2021,10 +1968,4 @@ a.
 152 Arbeitsstunden pro Person und Monat;
 b. 1824 Arbeitsstunden pro Person und Jahr.
 
-29
-
-420.11
-
-30
-
-Förderung der Forschung und Innovation
+28
