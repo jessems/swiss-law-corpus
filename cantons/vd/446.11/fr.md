@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "446.11"
 title: "LOI sur les activités culturelles"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/91610/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/91617/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18390"
 format: "pdf"
 ---
 
-Adopté le 19.09.1978, entrée en vigueur le 01.01.1979 - Etat au 01.01.2006 (en vigueur)
+Adopté le 19.09.1978, entrée en vigueur le 01.01.1979 - Etat au 01.01.2012 (en vigueur)
 
 LOI
 sur les activités culturelles
@@ -78,22 +78,21 @@ Organes consultatifs
 Le Conseil d'Etat nomme:
 – une Commission cantonale des activités culturelles A;
 – une Commission cantonale de la formation culturelle B.
+
+446.11
+
+L. activités culturelles
+
 2
 
 Ces commissions sont des organes consultatifs. Elles comprennent onze à quinze membres choisis dans les milieux
 intéressés à la vie et à la formation culturelles. Elles peuvent déléguer leurs compétences à des sous-commissions
 permanentes ou occasionnelles. Leur organisation est réglée par le Conseil d'Etat.
 
-446.11
-
-L. activités culturelles
-
 Chapitre II
-
-Institutions publiques
-
 SECTION I
 
+Institutions publiques
 DISPOSITIONS COMMUNES
 
 Art. 7
@@ -149,23 +148,31 @@ Animation
 Chacune de ces institutions veille à faire bénéficier l'ensemble du canton de son activité et de ses collections, notamment
 par le moyen d'expositions, de publications, etc.
 
+Culture, encouragement à la culture
+
 SECTION II
 
 ARCHIVES CANTONALES
 
-Art. 12
+Art. 12 9
 
 …
 
 Art. 13
 
+9
+
 …
 
 Art. 14
 
+9
+
 …
 
 SECTION III
+
+446.11
 
 BIBLIOTHÈQUE CANTONALE ET UNIVERSITAIRE
 
@@ -187,11 +194,6 @@ l'Etat.
 La Bibliothèque cantonale et universitaire peut aussi recevoir en dépôt des manuscrits précieux que leurs propriétaires
 désirent mettre en sécurité. Elle recueille et assure la conservation des documents (imprimés, éditions rares, manuscrits,
 etc.) qui lui sont confiés en vertu de la loi sur la dation en paiement d'impôts sur les successions et les donations C.
-
-Culture, encouragement à la culture
-
-446.11
-
 Art. 16
 Relations avec les universités
 1
@@ -244,6 +246,11 @@ Fonds du Musée des beaux-arts
 1
 Le Fonds du Musée cantonal des beaux-arts (anciennement Fonds des beaux-arts) est destiné à faciliter les achats
 d'oeuvres d'art et l'organisation des expositions temporaires spéciales.
+
+446.11
+
+L. activités culturelles
+
 2
 
 Il est alimenté:
@@ -276,10 +283,6 @@ Les autres musées cantonaux sont:
 2
 
 Le Conseil d'Etat peut créer d'autres musées.
-
-446.11
-
-L. activités culturelles
 
 Art. 22
 Mission
@@ -330,6 +333,11 @@ Art. 26
 Conseil de l'école 1
 1
 Le Conseil de l'Ecole cantonale d'art de Lausanne est nommé par le Conseil d'Etat.
+
+Culture, encouragement à la culture
+
+446.11
+
 2
 
 Il comprend onze à treize membres, soit:
@@ -361,11 +369,7 @@ Il est alimenté:
 
 Il est géré par le Département des finances.
 
-Culture, encouragement à la culture
-
 Chapitre III
-
-446.11
 
 Activités culturelles des communes et des personnes et institutions privées
 
@@ -403,13 +407,17 @@ Les crédits nécessaires aux aides de l'Etat destinées à encourager, selon le
 culturelles professionnelles ou non relevant des domaines énumérés à l'article 2, al. 1, sont votés par le Grand Conseil dans
 le cadre du budget annuel.
 2
+3
 
 Ils sont inscrits au budget du département.
 
-3
-
 Le Conseil d'Etat peut charger des institutions privées ou semi-publiques d'attribuer les aides de l'Etat dans certains
 domaines particuliers.
+
+446.11
+
+L. activités culturelles
+
 Art. 30
 Conditions
 1
@@ -457,10 +465,6 @@ expressément prévues au budget annuel.
 
 L'utilisation de ce fonds est réglée par le Conseil d'Etat.
 
-446.11
-
-L. activités culturelles
-
 Art. 34
 Ressources
 1
@@ -481,14 +485,16 @@ sont décidées par le département sur proposition de la Commission des activit
 
 …
 
+Art. 36
+
 Animation artistique 2
 a) des bâtiments de l'Etat
+
 1
+
 Les crédits accordés par le Grand Conseil pour les bâtiments édifiés ou rénovés par l'Etat et qui figurent au budget
 d'investissement comprennent, pour l'animation artistique de l'édifice, un montant proportionnel au coût des travaux de
 construction ou de rénovation.
-Art. 36
-
 2
 
 Ce montant est calculé, sur le coût de construction proprement dit, selon un barème fixé par le Conseil d'Etat. Celui-ci
@@ -506,9 +512,17 @@ culturelles (art. 33. et suivants).
 
 Les frais de restauration de bâtiments ou de parties de bâtiments considérés comme monuments historiques ne sont pas
 pris en compte pour le calcul du montant destiné à l'animation artistique.
-b) des bâtiments subsidés par l'Etat
+
+Culture, encouragement à la culture
+
 Art. 37
+
+446.11
+
+b) des bâtiments subsidés par l'Etat
+
 1
+
 Les subventions accordées par l'Etat pour la construction ou la rénovation des bâtiments d'utilité publique tiennent compte
 des sommes affectées à leur animation artistique.
 
@@ -551,11 +565,6 @@ Art. 41
 Participation des communes
 1
 L'Etat peut subordonner l'octroi de son aide à une participation financière appropriée de la ou des communes intéressées.
-
-Culture, encouragement à la culture
-
-446.11
-
 Art. 42
 Coordination
 1
@@ -588,19 +597,26 @@ Art. 45
 Règlements d'exécution
 1
 Le Conseil d'Etat arrête les règlements nécessaires à l'exécution de la présente loi.
+
+446.11
+
+L. activités culturelles
+
 Art. 46
 Entrée en vigueur
 1
 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2,
 de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
-Entrée en vigueur: 01.01.1979.
+Entrée en vigueur : 01.01.1979.
+
+en vigueur
+Etat au 01.01.2012
 
 Tableau des modifications ( LAC )
 
 446.11
 
-en vigueur
-Etat au 01.01.2006
+Actes liés
 
 Loi sur les activités culturelles (LAC)
 du 19.09.1978
@@ -630,11 +646,6 @@ modif. en
 
 ev le 04.02.1986
 
-(RA/FAO 1978 252)
-
-(RA/FAO 1985 536)
-
-bloc le 04.12.1985
 EMPL :
 02.12.1985 pm 1103
 
@@ -646,33 +657,49 @@ EMPL :
 
 Art.
 7
-24
-26
-27
 
 En vigueur le
 
 Etat
 Modification
+
+historique
+
 Modification
-Modification
-Modification
+
+historique
+
+(RA/FAO 1978 252)
+
+(RA/FAO 1985 536)
+
+bloc le 04.12.1985
 
 Alinéa(s)
 1
+
+24
+26
+
 1
+
+Modification
+
+historique
+
+27
+
 1
+
+Modification
+
+historique
 
 446.11-02
 
 modif. en
 
 (RA/FAO 1992 233)
-
-historique
-historique
-historique
-historique
 
 ev le 01.09.1992
 
@@ -698,12 +725,19 @@ Modification
 
 Alinéa(s)
 
-(RA/FAO 1995 339)
-
 446.11-03
 
 modif. en
 
+(RA/FAO 1995 339)
+
+historique
+
+ev le 01.01.1996
+
+(RA/FAO 1995 339)
+
+bloc le 12.09.1995
 EMPL :
 04.09.1995 pm 1324
 
@@ -722,22 +756,21 @@ En vigueur le
 Etat
 Modification
 
-historique
-
-ev le 01.01.1996
-
-(RA/FAO 1995 339)
-
-bloc le 12.09.1995
-
 Alinéa(s)
-
-(RA/FAO 1999 778)
 
 446.11-04
 
 modif. en
 
+(RA/FAO 1999 778)
+
+historique
+
+ev le 01.01.2001
+
+(RA/FAO 1999 778)
+
+bloc le 14.12.1999
 EMPL :
 29.11.1999 pm 5185
 
@@ -755,26 +788,12 @@ En vigueur le
 Etat
 Modification
 
-historique
-
-ev le 01.01.2001
-
-(RA/FAO 1999 778)
-
-bloc le 14.12.1999
-
 Alinéa(s)
 1 ch.1
 
 446.11-05
 
 modif. en
-
-EMPL :
-04.12.2001 pm 5840
-
-1er débat :
-04.12.2001 pm 6294
 
 (RA/FAO 2001 777)
 
@@ -785,24 +804,33 @@ ev le 01.01.2002
 (RA/FAO 2001 777)
 
 bloc le 05.12.2001
+EMPL :
+04.12.2001 pm 5840
+
+1er débat :
+04.12.2001 pm 6294
+
 2ème débat :
 05.12.2001 pm 6392, 6394
 
 il convient de consulter le décret du 5.12.2001 réglant le ﬁnancement transitoire des tâches transférées dans le cadre d¿EtaCom, publié au RA 2001
 815, qui modifie provisoirement cet article
 Art.
-Alinéa(s)
-En vigueur le
-Etat
-1 ch.1
-Modification
-historique
 38
+
+Alinéa(s)
+1 ch.1
+
+En vigueur le
+
+Etat
+Modification
+
+historique
 
 446.11-06
 
 modif. en
-bloc le 18.01.2005
 
 (RA/FAO 01.03.2005)
 
@@ -810,6 +838,7 @@ ev le 01.05.2005
 
 (RA/FAO 26.04.2005)
 
+bloc le 18.01.2005
 EMPL :
 08.12.2004 pm 5995
 
@@ -830,11 +859,23 @@ Modification
 Alinéa(s)
 2
 
+446.11-07
+
+modif. en
+
 historique
 
 (RA/FAO 21.10.2005)
 
 ev le 01.01.2006
+3ème débat :
+27.09.2005 am 4082
+
+(RA/FAO 13.12.2005)
+
+bloc le 27.09.2005
+EMPL :
+20.09.2005 am 3720
 
 1er débat :
 20.09.2005 pm 3764
@@ -842,41 +883,32 @@ ev le 01.01.2006
 2ème débat :
 27.09.2005 am 4082
 
-3ème débat :
-27.09.2005 am 4082
+Art.
+9
+
+Alinéa(s)
+1
 
 En vigueur le
 
 Etat
 Modification
-Modification
 
-446.11-07
+historique
 
-modif. en
-
-EMPL :
-20.09.2005 am 3720
-Art.
-9
 15
 
-(RA/FAO 13.12.2005)
-
-bloc le 27.09.2005
-
-Alinéa(s)
-1
 2
+
+Modification
+
+historique
 
 446.11-08
 
 modif. en
 
 (RA/FAO 22.11.2005)
-
-historique
-historique
 
 ev le 01.01.2006
 
@@ -887,32 +919,38 @@ EMPL :
 25.10.2005 pm 4407
 Art.
 5
-35
-35
 
 Alinéa(s)
 
+35
+35
+
 2ème débat :
 01.11.2005 am 4751
-En vigueur le
+Etat
+Modification
+
+historique
 
 1
+
+Modification
+
+historique
+
 2
+
+Abrogation
+
+historique
 
 446.11-09
 
+En vigueur le
+
 modif. en
 
-Etat
-Modification
-Modification
-Abrogation
-
 (RA/FAO 28.06.2011)
-
-historique
-historique
-historique
 
 ev le 01.01.2012
 
@@ -922,8 +960,42 @@ bloc le 14.06.2011
 Actes liés
 Art.
 12
+
+Alinéa(s)
+
+Etat
+Abrogation
+
+historique
+
 13
+
+Abrogation
+
+historique
+
 14
+
+Abrogation
+
+historique
+
+446.11-10
+
+En vigueur le
+
+modif. en
+
+(RA/FAO 28.06.2013)
+
+ev le 01.01.2015
+
+(RA/FAO 15.10.2013)
+
+bloc le 04.06.2013
+Actes liés
+Art.
+27
 
 Alinéa(s)
 
@@ -931,11 +1003,7 @@ En vigueur le
 
 Etat
 Abrogation
-Abrogation
-Abrogation
 
-historique
-historique
 historique
 
 446.11
@@ -948,30 +1016,25 @@ lien vers acte en vigueur
 
 Loi sur les activités culturelles (LAC)
 du 19.09.1978
+
 Art. 6 lien vers article
 Comm. A : Voir le règlement du 28.12.1979 de la Commission cantonale et du Fonds cantonal des activités
-culturelles ( RSV 446.11.1)
+culturelles (RSV 446.11.1)
 Comm. B : Voir art. 8-15 du règlement du 11.12.1981 concernant la formation culturelle ( RSV 446.11.2)
 
 Art. 7 lien vers article
 Comm. A : Actuellement Département de la sécurité et de l'environnement
 
 Art. 8 lien vers article
-Comm. A : Voir le règlement du 06.10.1989 pour les Archives cantonales vaudoises ( RSV 432.11.1)
+Comm. A : Règlement du 19.12.2011d'application de la loi sur l'archivage ( RSV 432.11.1)
 Comm. B : Voir l'ensemble de la section 172.300
 
 Art. 9 lien vers article
 Comm. A : Loi du 27.09.2005 sur la dation en paiement d'impôt sur les successions et donations ( RSV 648.21)
 
-Art. 12 lien vers article
-Comm. A : Voir le règlement du 06.10.1989 pour les Archives cantonales vaudoises ( RSV 432.11.1)
-
-Art. 14 lien vers article
-Comm. A : Voir le règlement du 06.10.1989 pour les Archives cantonales vaudoises ( RSV 432.11.1)
-
 Art. 15 lien vers article
 Comm. A : Voir le règlement du 27.08.2008 pour la Bibliothèque cantonale et universitaire ( RSV 433.11.1)
-Comm. B : Loi du 14.12.1937 sur la presse ( RSV 449.11)
+Comm. B : Loi du 14.12.1937 sur la presse (RSV 449.11)
 Comm. C : Loi du 27.09.2005 sur la dation en paiement d'impôt sur les successions et donations ( RSV 648.21)
 
 Art. 21 lien vers article
@@ -988,4 +1051,4 @@ Art. 38 lien vers article
 Comm. A : Voir volume 4
 
 Art. 40 lien vers article
-Comm. A : Règlement du 11.12.1981 concernant la formation culturelle ( RSV 446.11.2)
+Comm. A : Règlement du 11.12.1981 concernant la formation culturelle (RSV 446.11.2)
