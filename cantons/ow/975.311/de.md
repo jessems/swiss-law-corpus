@@ -3,44 +3,40 @@ jurisdiction: "OW"
 number: "975.311"
 title: "Ausführungsbestimmungen über Beiträge aus dem Swisslos-Fonds"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/69712/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/69713/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13665"
 format: "pdf"
 ---
 
 975.311
 Ausführungsbestimmungen
-über Beiträge aus dem Swisslos-Fonds1
-vom 4. Dezember 20072
+über Beiträge aus dem Swisslos-Fonds 1
+vom 4. Dezember 2007 2
 
 Der Regierungsrat des Kantons Obwalden,
 in Ausführung des Bundesgesetzes betreffend die Lotterien und die
-gewerbsmässigen Wetten vom 8. Juni 19233 sowie der Artikel 24 bis 28 der
+gewerbsmässigen Wetten vom 8. Juni 1923 3 sowie der Artikel 24 bis 28 der
 Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und
 Ertragsverwendung
 von
 interkantonal
 oder
 gesamtschweizerisch
-durchgeführten Lotterien und Wetten vom 7. Januar 20054,
-gestützt auf Artikel 3a Absatz 3 der Verordnung
-gewerbsmässige Wetten und Spiele vom 21. April 19775,
-
-über
-
-Lotterien,
-
+durchgeführten Lotterien und Wetten vom 7. Januar 2005 4,
+gestützt auf Artikel 2 Absatz 2 Buchstabe d des Sportförderungsgesetzes
+vom 27. Januar 2011 5 und Artikel 3a Absatz 3 der Verordnung über
+Lotterien, gewerbsmässige Wetten und Spiele vom 21. April 1977 6, 7
 beschliesst:
 
 I. Allgemeine Bestimmungen
-Art. 16
+Art. 1 8
 
 Herkunft der Mittel
 
 Der kantonale Lotterie- und Wettfonds gemäss Art. 3a Abs. 3 der
 Verordnung über Lotterien, gewerbsmässige Wetten und Spiele vom
-21. April 19777 (Swisslos-Fonds) äufnet sich aus dem jährlichen Anteil des
+21. April 1977 9 (Swisslos-Fonds) äufnet sich aus dem jährlichen Anteil des
 Reingewinns der durch die Interkantonale Landeslotterie SWISSLOS
 durchgeführten Lotterien und Wettspiele und den Zinserträgen aus den
 Fondsmitteln.
@@ -52,9 +48,9 @@ Der dem Kanton zufallende jährliche Anteil aus den Lotterieerträgnissen wird
 wie folgt zugewiesen:
 a. 0,5 Prozent an die zweckgebundene Verwendung für Präventionsmassnahmen zur Suchtbekämpfung,
 b. 2 Prozent an die Deckung des Verwaltungsaufwands,
-c. ein vom Regierungsrat festzulegender jährlicher Anteil an den
-kantonalen Sport-Toto-Fonds,
-d. die verbleibenden Lotterieerträgnisse an den Swisslos-Fonds.8
+c. ein vom Regierungsrat festzulegender jährlicher Anteil für Kultur sowie
+Sport, 10
+d. die verbleibenden Lotterieerträgnisse an den Swisslos-Fonds. 11
 
 II. Zuständigkeiten
 Art. 3
@@ -72,27 +68,37 @@ die verfügbaren Fondsmittel für die bestimmungsgemässe Verteilung zu.
 6
 7
 8
+9
+10
+11
 
-Titel geändert durch Nachtrag vom 14. Dezember 2010
+Titel geändert durch Nachtrag vom 14. Dezember 2010, und Nachtrag vom
+22. November 2011, in Kraft seit 1. Januar 2012 (ABl 2011, 2019)
 ABl 2007, 2020, geändert durch Nachtrag vom 14. Dezember 2010 (ABl 2010, 2456)
 SR 935.51
 GDB 975.42
+GDB 418.1
 GDB 975.31
+Ingress geändert durch Nachtrag vom 22. November 2011
 Fassung gemäss Nachtrag vom 14. Dezember 2010
 GDB 975.31
+Geädert durch Nachtrag vom 22. November 2011
 Geändert durch Nachtrag vom 14. Dezember 2010
 
 AB über Beiträge aus dem Swisslos-Fonds
 
 Art. 4
-1
 
 975.311
 
 Finanzdepartement
 
-Das Finanzdepartement verwaltet den kantonalen Swisslos-Fonds.9
+1
 
+Das Finanzdepartement:
+a. verwaltet den kantonalen Swisslos-Fonds;
+b. zahlt die zugesicherten Beiträge aus;
+c. besorgt das Inkasso der Rückforderungen. 12
 2
 
 Es bereitet die Berichterstattung zusammen mit den zuständigen Behörden
@@ -101,7 +107,7 @@ und Amtsstellen vor.
 3
 
 In der Regel nimmt der Vorsteher oder die Vorsteherin des
-Finanzdepartements die Vertretung in den institutionellen Organisationen10
+Finanzdepartements die Vertretung in den institutionellen Organisationen 13
 wahr.
 Art. 5
 
@@ -109,7 +115,7 @@ Zuständige Behörden und Amtsstellen
 
 Im Rahmen der ihnen jährlich zugeteilten Fondsmittel entscheiden die
 zuständigen Behörden und Amtsstellen über die Beiträge aus dem
-kantonalen Swisslos-Fonds.11
+kantonalen Swisslos-Fonds. 14
 
 III. Beitragsleistung
 Art. 6
@@ -119,7 +125,7 @@ Grundsätze für die Verwendung der Fondsmittel
 1
 
 Die Mittel aus dem Fonds werden ausschliesslich für wohltätige,
-gemeinnützige und/oder kulturelle Zwecke verwendet.
+gemeinnützige und/oder kulturelle und/oder sportliche Zwecke verwendet. 15
 
 2
 
@@ -168,7 +174,22 @@ Frist nicht eingefordert werden oder das Projekt innert dieser Frist nicht
 verwirklicht oder gestartet und planmässig fortgesetzt wird. Zugesicherte
 Beiträge verfallen ebenso, wenn die schriftlich verfügten Bedingungen und
 Auflagen nicht eingehalten werden.
+
+12
+13
+14
+15
+
+Abs. 1 geändert durch Nachtrag vom 22. November 2011
+Genossenschaftsrat Swisslos und Sport-Toto-Fonds, Mitglied der Fachdirektorenkonferenz Lotteriemarkt und Lotteriegesetz
+Geändert durch Nachtrag vom 14. Dezember 2010
+Geändert durch Nachtrag vom 22. November 2011
+
+AB über Beiträge aus dem Swisslos-Fonds
+
 Art. 7
+
+975.311
 
 Förderbereiche
 
@@ -178,33 +199,25 @@ Mit den Fondsmitteln werden folgende Bereiche gefördert:
 a. Kultur,
 b. Sport,
 c. Soziales,
-
-9
-10
-11
-
-Geändert durch Nachtrag vom 14. Dezember 2010
-Genossenschaftsrat Swisslos und Sport-Toto-Fonds, Mitglied der Fachdirektorenkonferenz Lotteriemarkt und Lotteriegesetz
-Geändert durch Nachtrag vom 14. Dezember 2010
-
-AB über Beiträge aus dem Swisslos-Fonds
-
-975.311
-
 d. Natur,
 e. Entwicklungs- und Katastrophenhilfe.
 2
 
-Die Förderung der Sportausbildung und -tätigkeit richtet sich nach den
-Ausführungsbestimmungen über Beiträge aus dem kantonalen Sport-TotoFonds12.
+Für die Förderung der Kultur sowie der Sportausbildung und -tätigkeit
+erlässt das Bildungs- und Kulturdepartement Vollzugsrichtlinien. 16
+Art. 7a 17
+
+Rechtsanspruch
+
+Es besteht kein Rechtsanspruch auf Beiträge aus dem Swisslos-Fonds.
 Art. 8
 
 Beitragsberechtigte
 
 Beiträge an Projekte, welche die Voraussetzungen von Art. 6 dieser
 Ausführungsbestimmungen erfüllen, werden ausgerichtet an:
-a. gemeinnützige, kulturelle und soziale Institutionen, Vereinigungen und
-Stiftungen,
+a. gemeinnützige, kulturelle, sportliche und soziale Institutionen,
+Vereinigungen und Stiftungen, 18
 b. Vereine,
 c. Einzelpersonen.
 Art. 9
@@ -238,14 +251,28 @@ enthalten.
 
 2
 
-Mit der Realisierung darf erst nach der Beitragszusicherung begonnen
-werden.
+... 19
 
 3
 
 Zugesicherte Beiträge können in begründeten Fällen widerrufen und
 zurückgefordert werden.
+
+16
+17
+18
+19
+
+Geändert durch Nachtrag vom 22. November 2011
+Eingefügt durch Nachtrag vom 22. November 2011
+Geändert durch Nachtrag vom 22. November 2011
+Aufgehoben durch Nachtrag vom 22. November 2011
+
+AB über Beiträge aus dem Swisslos-Fonds
+
 Art. 11
+
+975.311
 
 Rechenschaftsbericht
 
@@ -260,14 +287,6 @@ abgelegt.
 Jährlich wird der Interkantonalen Landeslotterie SWISSLOS eine generelle
 Auflistung mit den Vergaben nach Förderbereichen zur Veröffentlichung
 zugestellt.
-
-12
-
-GDB 610.511
-
-AB über Beiträge aus dem Swisslos-Fonds
-
-975.311
 
 V. Schlussbestimmungen
 Art. 12
