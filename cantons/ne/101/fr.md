@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "101"
 title: "Constitution de la République et Canton de Neuchâtel"
 lang: "fr"
-version: "2011-05-01"
-source: "https://www.lexfind.ch/tolv/53055/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/53056/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9978"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la République et Canton de Neuchâtel (Cst. NE)
 
 Etat au
 er
-1 mai 2011
+1 janvier 2012
 
 Le peuple du canton de Neuchâtel,
 conscient de ses responsabilités à l’égard de la personne humaine, de la
@@ -488,6 +488,14 @@ L’Etat et les communes tiennent compte des intérêts de la famille. Ils veill
 en particulier à la création de conditions qui favorisent la maternité et la
 paternité et qui permettent notamment de concilier la vie familiale et la vie
 professionnelle.
+Salaire minimum
+
+Art. 34a1) L'Etat institue un salaire minimum cantonal dans tous les domaines
+d'activité économique, en tenant compte des secteurs économiques ainsi que
+des salaires fixés dans les conventions collectives, afin que toute personne
+exerçant une activité salariée puisse disposer d'un salaire lui garantissant des
+conditions de vie décentes.
+
 Réalisation de
 l'égalité entre les
 femmes et les
@@ -514,6 +522,16 @@ mentale ou de faiblesse d’esprit:
 a) les Suissesses et les Suisses domiciliés dans le canton;
 b) les Suissesses et les Suisses de l’étranger qui sont inscrits dans le registre
 électoral d’une commune du canton en vertu de la législation fédérale;
+
+1)
+
+6
+
+Introduit par D accepté en votation populaire le 27 novembre 2011, promulgué le 18 janvier
+er
+2012 (FO 2011 N° 27) avec effet rétroactif au 1 janvier 2012
+
+101
 c) les étrangères et les étrangers ainsi que les apatrides qui sont au bénéfice
 d’une autorisation d’établissement en vertu de la législation fédérale et qui
 sont domiciliés dans le canton depuis au moins cinq ans.
@@ -526,18 +544,15 @@ Election du Grand
 Conseil et du
 Conseil d’Etat
 
-6
-
 Art. 38 Les électrices et les électeurs élisent les membres du Grand Conseil
 et les membres du Conseil d’Etat.
 
-101
 Election de la
 députation au
 Conseil des Etats
 suisse
 
-Art. 391) 1Les électrices et les électeurs élisent la députation du canton au
+Art. 392) 1Les électrices et les électeurs élisent la députation du canton au
 Conseil des Etats suisse.
 2
 
@@ -554,7 +569,7 @@ La loi règle la procédure électorale.
 
 Initiative populaire
 
-Art. 402) 1L’initiative populaire appartient à 4500 électrices ou électeurs, dont
+Art. 403) 1L’initiative populaire appartient à 4500 électrices ou électeurs, dont
 les signatures doivent être réunies dans un délai de six mois.
 2
 
@@ -579,7 +594,7 @@ ses membres.
 Référendum
 populaire facultatif
 
-Art. 423) 1La faculté de demander le vote populaire appartient à 4500
+Art. 424) 1La faculté de demander le vote populaire appartient à 4500
 électrices ou électeurs, dont les signatures doivent être réunies dans un délai
 de nonante jours à compter de la publication de l'acte attaqué.
 2
@@ -592,19 +607,11 @@ procédure d’annonce.
 La demande de vote populaire peut avoir pour objet un acte du Grand Conseil
 parmi les suivants:
 a) les lois;
-b) les décrets qui entraînent des dépenses;
-c) les décrets par lesquels le Grand Conseil adresse une initiative à
-l’Assemblée fédérale;
-d) les avis que le Grand Conseil donne à l’autorité fédérale au sujet de
-l’implantation d’une installation atomique;
-e) les décrets d’approbation des traités internationaux ou intercantonaux dont
-le contenu équivaut à l'un des actes mentionnés aux lettres a et b du
-présent alinéa;
-1)
-
 2)
 
 3)
+
+4)
 
 Modifié par D accepté en votation populaire le 26 septembre 2010, promulgué le 20 avril
 er
@@ -617,6 +624,14 @@ Modifié par D accepté en votation populaire le 17 juin 2007, promulgué le 15 
 7
 
 101
+b) les décrets qui entraînent des dépenses;
+c) les décrets par lesquels le Grand Conseil adresse une initiative à
+l’Assemblée fédérale;
+d) les avis que le Grand Conseil donne à l’autorité fédérale au sujet de
+l’implantation d’une installation atomique;
+e) les décrets d’approbation des traités internationaux ou intercantonaux dont
+le contenu équivaut à l'un des actes mentionnés aux lettres a et b du
+présent alinéa;
 f) les décrets d’approbation des concordats conclus avec les Eglises et les
 autres communautés religieuses reconnues;
 g) d’autres actes du Grand Conseil, si trente-cinq de ses membres en décident
@@ -678,10 +693,11 @@ séparation des pouvoirs.
 
 Dans l’exercice de leur charge, les autorités judiciaires sont indépendantes du
 Grand Conseil et du Conseil d’Etat.
+8
+
+101
 Conditions
 d’éligibilité
-
-8
 
 Art. 47 Sont éligibles comme membres des autorités cantonales les
 électrices et les électeurs de nationalité suisse. La loi peut étendre l’éligibilité
@@ -689,7 +705,6 @@ aux étrangères et aux étrangers pour les autorités judiciaires. Elle peut au
 déclarer éligibles au Conseil d’Etat et aux autorités judiciaires des personnes
 qui sont domiciliées dans un autre canton suisse.
 
-101
 Cas
 d’incompatibilité
 
@@ -756,6 +771,10 @@ représentation équitable des différentes parties du territoire du canton.
 
 La loi peut organiser une suppléance en vue du remplacement des membres
 empêchés.
+
+9
+
+101
 Durée de la
 législature
 
@@ -768,9 +787,6 @@ membres
 
 Art. 54 Les membres du Grand Conseil délibèrent et votent sans instructions.
 
-9
-
-101
 B. Compétences
 Législation
 
@@ -787,7 +803,7 @@ Il peut inviter le Conseil d'Etat à engager des négociations en vue de la
 conclusion d'un traité, ainsi qu'à dénoncer un traité existant.
 Finances
 
-Art. 574) 1Le Grand Conseil arrête le budget et approuve les comptes. Il
+Art. 575) 1Le Grand Conseil arrête le budget et approuve les comptes. Il
 autorise le recours à l’emprunt et fixe la limite de l’endettement.
 2
 
@@ -813,7 +829,7 @@ lui attribue.
 
 Haute surveillance
 
-Art. 595) 1Le Grand Conseil exerce la haute surveillance sur l’activité du
+Art. 596) 1Le Grand Conseil exerce la haute surveillance sur l’activité du
 Conseil d’Etat et de l’administration.
 2
 
@@ -834,15 +850,10 @@ Art. 61
 Le Grand Conseil:
 
 a) exerce les droits de participation que le droit fédéral confère aux cantons;
-b) donne l’avis du canton prévu par la législation fédérale au sujet de
-l’implantation d’une installation atomique;
-c) donne, s’il le veut, son avis lors d’autres consultations fédérales;
-d) traite les initiatives populaires et statue, en particulier, sur leur validité
-matérielle;
-
-4)
 
 5)
+
+6)
 
 10
 
@@ -854,6 +865,11 @@ Modifié par D accepté en votation populaire le 17 juin 2007; promulgué le 14 
 (FO 2007 N° 86)
 
 101
+b) donne l’avis du canton prévu par la législation fédérale au sujet de
+l’implantation d’une installation atomique;
+c) donne, s’il le veut, son avis lors d’autres consultations fédérales;
+d) traite les initiatives populaires et statue, en particulier, sur leur validité
+matérielle;
 e) approuve les concordats conclus avec les Eglises et les autres
 communautés religieuses reconnues;
 f) décrète l’amnistie et accorde la grâce;
@@ -914,6 +930,10 @@ d’élection
 
 Art. 66 1Le pouvoir gouvernemental et exécutif est attribué à un Conseil
 d’Etat de cinq membres.
+
+11
+
+101
 2
 
 Le Conseil d’Etat est élu par le peuple selon le système du scrutin majoritaire
@@ -926,9 +946,7 @@ Art. 67 Le Conseil d’Etat est élu pour quatre ans, en même temps que le
 Grand Conseil, et renouvelé intégralement. Sont réservées les élections
 complémentaires pour le cas de vacance pendant la période de quatre ans.
 Les membres du Conseil d’Etat sont rééligibles.
-11
 
-101
 B. Compétences
 Gouvernement
 
@@ -993,8 +1011,11 @@ e) statue sur les demandes de naturalisation;
 f) veille à la sécurité et à l’ordre publics et, lorsque ceux-ci sont sérieusement
 et directement menacés ou troublés, prend, même en l’absence de loi, les
 mesures qu’il faut pour les rétablir;
-g) exerce les autres compétences que lui attribuent les lois.
 
+12
+
+101
+g) exerce les autres compétences que lui attribuent les lois.
 Pouvoirs
 exceptionnels en
 cas de situations
@@ -1008,9 +1029,6 @@ toutes les mesures nécessaires pour protéger la population.
 La situation extraordinaire est constatée par le Grand Conseil, s'il peut se
 réunir.
 
-12
-
-101
 C. Organisation
 Autonomie du
 Conseil d’Etat
@@ -1087,6 +1105,10 @@ Par la recommandation, le Grand Conseil peut inviter le Conseil d'Etat à
 prendre une mesure qui relève de la compétence législative de celui-ci. La
 proposition de recommandation doit être signée par vingt membres du Grand
 Conseil.
+
+13
+
+101
 Participation du
 Conseil d’Etat aux
 séances du Grand
@@ -1096,10 +1118,6 @@ commissions
 Art. 82 Les membres du Conseil d’Etat peuvent participer aux séances du
 Grand Conseil et à celles de ses commissions, y prendre la parole et y faire
 des propositions.
-
-13
-
-101
 CHAPITRE 5
 
 Les autorités judiciaires
@@ -1107,7 +1125,7 @@ Organisation
 judiciaire et
 tribunaux
 
-Art. 836)
+Art. 837)
 
 1
 
@@ -1182,6 +1200,15 @@ Elles administrent leurs biens et gèrent les services publics locaux.
 
 Elles assument de surcroît les tâches que la législation cantonale et la
 législation fédérale leur confient.
+
+7)
+
+14
+
+Modifié par D accepté en votation populaire le 17 juin 2007; promulgué le 14 novembre 2007
+(FO 2007 N° 86)
+
+101
 Nombre et
 territoire
 
@@ -1195,14 +1222,6 @@ La loi fixe le nombre des communes et les énumère.
 
 Le territoire de chaque commune est défini conformément aux actes
 cadastraux.
-6)
-
-14
-
-Modifié par D accepté en votation populaire le 17 juin 2007; promulgué le 14 novembre 2007
-(FO 2007 N° 86)
-
-101
 Garantie de
 l’existence des
 communes
@@ -1300,6 +1319,10 @@ communaux.
 
 L’Etat peut se substituer aux autorités communales qui, après y avoir été
 dûment invitées, ne prendraient pas les mesures que la législation leur impose.
+
+15
+
+101
 TITRE VI
 
 Etat, Eglises reconnues et autres communautés religieuses
@@ -1307,10 +1330,6 @@ Principes
 
 Art. 97 1L'Etat tient compte de la dimension spirituelle de la personne
 humaine et de sa valeur pour la vie sociale.
-
-15
-
-101
 2
 
 L’Etat est séparé des Eglises et des autres communautés religieuses. Il peut
@@ -1376,9 +1395,13 @@ Si la révision doit être élaborée par une Assemblée constituante, celle-ci 
 composée conformément à l'article 52.
 Révision partielle
 
+16
+
 Art. 102 1La révision partielle peut être proposée par le Grand Conseil ou
 demandée par 6000 électrices ou électeurs agissant par la voie de l’initiative
 populaire.
+
+101
 2
 
 L’initiative populaire s’adresse au Grand Conseil. Elle revêt la forme d’un
@@ -1388,10 +1411,6 @@ projet rédigé ou celle d’une proposition générale.
 Lorsque l’initiative revêt la forme d’un projet rédigé, le Grand Conseil la
 soumet au vote populaire et décide s’il en recommande l’acceptation ou le
 rejet. Dans ce dernier cas, il peut lui opposer un contre-projet.
-
-16
-
-101
 4
 
 Lorsque l’initiative revêt la forme d’une proposition générale, le Grand Conseil
@@ -1419,11 +1438,11 @@ Abrogations
 
 Art. 105 Sont abrogés:
 a) la Constitution de la République et Canton de Neuchâtel, du 21 novembre
-18587);
-b) le décret concernant les couleurs cantonales, du 11 avril 18488);
+18588);
+b) le décret concernant les couleurs cantonales, du 11 avril 18489);
 c) le décret constitutionnel concernant l'application de la loi fédérale sur
 l'utilisation pacifique de l'énergie atomique et la protection contre les
-radiations, du 29 janvier 19799).
+radiations, du 29 janvier 197910).
 
 Adaptations
 formelles
@@ -1454,26 +1473,26 @@ Le Grand Conseil fixe la date de son entrée en vigueur.
 Constitution adoptée par le Grand Conseil le 25 avril 2000 et par le peuple les
 23 et 24 septembre 2000; garantie fédérale accordée les 17 et 20 septembre
 2001.
-Selon décret du Grand Conseil, du 19 juin 2001 (FO 2001 No 47), l'entrée en
-vigueur est fixée au 1er janvier 2002.
-
-7)
 8)
-9)
 
 RLN I 6
 RLN I 28
+10)
 RLN VII 224
+9)
 
 17
 
 101
-Disposition transitoire à la modification du 26 janvier 201010)
+Selon décret du Grand Conseil, du 19 juin 2001 (FO 2001 No 47), l'entrée en
+vigueur est fixée au 1er janvier 2002.
+
+Disposition transitoire à la modification du 26 janvier 201011)
 L'élection de la députation du canton au Conseil des Etats suisse selon le
 système de la représentation proportionnelle a lieu en même temps que la
 prochaine élection au Conseil national suisse.
 
-10)
+11)
 
 18
 
@@ -1573,9 +1592,10 @@ Buts et mandats sociaux
 Formation, travail, logement, protection sociale,
 famille .........................................................................................
 34
+Salaire minimum .........................................................................
+34a
 Réalisation de l'égalité entre les femmes et les hommes ............
 35
-
 19
 
 101
