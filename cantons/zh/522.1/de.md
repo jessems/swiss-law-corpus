@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "522.1"
 title: "Kantonale Zivilschutzverordnung"
 lang: "de"
-version: "2008-11-01"
-source: "https://zh.odat.ch/cc/522.1-063.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/522.1-076.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23594"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -185,18 +185,18 @@ Das Amt kontrolliert periodisch die von Bund und Kanton beschaffte Ausrüstung.
 
 ###### § 21 Gemeinsame Schutzräume
 
-<sup>1</sup> Die Gemeinden können bei Neubauten für zwei oder mehrere benachbarte Wohnhäuser und Wohnheime gemeinsame Schutzräume anordnen, wenn
+<sup>1</sup> Die Gemeinden können bei Neubauten für zwei oder mehrere benachbarte Wohnhäuser gemeinsame Schutzräume anordnen, wenn[^4]
 
-- a. ein Gebäude weniger als fünf Schutzplätze benötigt und
+- a. ein Gebäude weniger als 25 Schutzplätze benötigt und
 - b. die Neubauten in einem Gebiet mit zu wenig Schutzplätzen stehen.
 
 <sup>2</sup> Diese Auflage ist im Baubewilligungsverfahren zu verfügen.
 
 ###### § 22 Schutzraumbau
 
-<sup>1</sup> Ferien- und Personalhäuser, Kinder- und Jugendheime sowie Klöster und Internate sind Wohnhäusern im Sinne von Art. 46 Abs. 1 BZG[^3] in Verbindung mit Art. 17 Abs. 1 lit. a der Verordnung über den Zivilschutz vom 5. Dezember 2003 (ZSV)[^4] gleichgestellt. Bei Lofthäusern ist pro 40 m² Bruttogeschossfläche ein Schutzplatz zu erstellen.
+<sup>1</sup> Ferien- und Personalhäuser, Kinder- und Jugendheime sowie Klöster und Internate sind Wohnhäusern im Sinne von Art. 46 Abs. 1 BZG[^3] in Verbindung mit Art. 17 Abs. 1 lit. a der Verordnung über den Zivilschutz vom 5. Dezember 2003 (ZSV)[^5] gleichgestellt. Bei Lofthäusern ist pro 40 m² Bruttogeschossfläche ein Schutzplatz zu erstellen.
 
-<sup>2</sup> Als Spitäler und Heime im Sinne von Art. 46 Abs. 1 BZG[^3] in Verbindung mit Art. 17 Abs. 1 lit. b ZSV[^4] gelten auch
+<sup>2</sup> Als Spitäler und Heime im Sinne von Art. 46 Abs. 2 BZG[^3] in Verbindung mit Art. 17 Abs. 1 lit. b ZSV[^5] gelten auch[^4]
 
 - a. Sanatorien,
 - b. psychiatrische Kliniken,
@@ -210,13 +210,19 @@ Das Amt kontrolliert periodisch die von Bund und Kanton beschaffte Ausrüstung.
 - a. auf einem vorher nicht überbauten oder durch Abbruch neu überbaubar gemachten Baugrund erstellte Gebäude,
 - b. selbstständige Anbauten.
 
-<sup>5</sup> Als Areal im Sinne von Art. 17 Abs. 3 und 4 ZSV[^4] gelten mehrere aneinandergrenzende Grundstücke (Parzellen), die derselben Eigentümerin oder demselben Eigentümer bzw. derselben Baurechtnehmerin oder demselben Baurechtnehmer gehören. Strassen im Areal unterbrechen das Areal nicht.
+<sup>5</sup> Als Areal im Sinne von Art. 17 Abs. 3 und 4 ZSV[^5] gelten mehrere aneinandergrenzende Grundstücke (Parzellen), die derselben Eigentümerin oder demselben Eigentümer bzw. derselben Baurechtnehmerin oder demselben Baurechtnehmer gehören. Strassen im Areal unterbrechen das Areal nicht.
+
+###### § 22a[^6] Anzahl der Schutzplätze
+
+<sup>1</sup> Die Pflicht zur Erstellung von Schutzplätzen sowie deren Anzahl richtet sich nach Art. 17 ZSV[^5].
+
+<sup>2</sup> In Gemeinden oder Beurteilungsgebieten mit weniger als 1000 Einwohnerinnen und Einwohnern besteht eine Pflicht zur Erstellung von Schutzplätzen bereits bei Neubauten von Wohnhäusern ab acht Zimmern.
 
 ###### § 23 Ausnahmen
 
 Das Amt kann anstelle des Baus von Schutzräumen die Leistung eines Ersatzbeitrages verfügen. Dies gilt für
 
-- a. die in Art. 18 ZSV[^4] aufgeführten Fälle,
+- a. die in Art. 18 ZSV[^5] aufgeführten Fälle,
 - b. die Herabsetzung der Zahl der zu erstellenden Schutzplätze bei Neubauten,
 - c. nicht unterkellerte Gebäude.
 
@@ -247,17 +253,17 @@ Das Amt kann anstelle des Baus von Schutzräumen die Leistung eines Ersatzbeitra
 
 <sup>1</sup> Die Gemeinden legen die Pflicht zur Leistung von Ersatzbeiträgen im Baubewilligungsverfahren fest; das Amt verfügt deren Höhe.
 
-<sup>2</sup> Ersatzbeiträge bleiben im Eigentum der Gemeinde, in der sie geleistet wurden. Sie werden durch diese verwaltet. Das Amt genehmigt die Verwendung der Mittel.
+<sup>2</sup> Die Gemeinden nehmen das Inkasso der Ersatzbeiträge vor und überweisen diese dem Amt. Das Amt entschädigt die Gemeinden dafür angemessen.[^4]
 
 <sup>3</sup> Das Amt führt eine Liste über die verfügten und die verwendeten Ersatzbeiträge. Es teilt den Gemeinden jeweils auf Ende Jahr den Stand der Ersatzbeiträge mit. Differenzen sind innerhalb von 90 Tagen zu bereinigen.
 
 <sup>4</sup> Erfüllen Hauseigentümerinnen und -eigentümer die Schutzraumbaupflicht auf dem gleichen Areal innert fünf Jahren nach rechtskräftiger Festlegung des Ersatzbeitrages, können sie die zinslose Rückerstattung der Ersatzbeiträge verlangen.
 
-<sup>5</sup> Die Leistung der Ersatzbeiträge entfällt, wenn das Amt bei öffentlichen Bauvorhaben der Gemeinden eine Ausnahme von der Schutzraumbaupflicht im Sinne von § 23 gewährt.
+<sup>5</sup> ...[^7]
 
 ###### § 28 b. Verwendung
 
-Das Amt kann die Verwendung der Ersatzbeiträge namentlich für folgende weitere Aufgaben und Massnahmen des Zivilschutzes im Sinne von Art. 22 Abs. 1 ZSV[^4] bewilligen:
+Das Amt entscheidet auf Antrag der Gemeinde oder von Amtes wegen über die Verwendung der Ersatzbeiträge. Die Ersatzbeiträge können namentlich für folgende Massnahmen des Zivilschutzes gemäss Art. 22 Abs. 1 ZSV[^5] verwendet werden:[^4]
 
 - a. Aufwendungen für die Planung des Schutzraumbaus und die periodische Schutzraumkontrolle,
 - b. Erneuerung von bestehenden Schutzräumen, sofern dadurch die Erstellung von öffentlichen Schutzräumen vermieden werden kann,
@@ -274,17 +280,22 @@ Das Amt kann die Verwendung der Ersatzbeiträge namentlich für folgende weitere
 
 ###### § 30 b. Schutzanlagen
 
-<sup>1</sup> Das Amt kontrolliert die Schutzanlagen gemäss Art. 35 Abs. 1 ZSV[^4].
+<sup>1</sup> Das Amt kontrolliert die Schutzanlagen gemäss Art. 35 Abs. 1 ZSV[^5].
 
 <sup>2</sup> Mängel sind innert eines Jahres zu beheben.
 
 <sup>3</sup> Schutzbauten, die im sanitätsdienstlichen Bereich nicht mehr benötigt werden, stehen den Eigentümerinnen und Eigentümern im Rahmen der Bestimmungen des Bundes für ihre Bedürfnisse zur Verfügung, soweit sie nicht als geschützte Unterkunft für Partnerorganisationen benötigt werden.
 
-###### § 31 Aufhebung von Schutzbauten
+###### § 31[^4] Aufhebung von Schutzbauten
 
-<sup>1</sup> Das Amt entscheidet auf Antrag der Gemeinden über die Aufhebung von Schutzräumen im Sinne von Art. 29 ZSV[^4].
+<sup>1</sup> Das Amt entscheidet auf Antrag der Gemeinden über die Aufhebung von Schutzräumen im Sinne von Art. 29 ZSV[^5].
 
-<sup>2</sup> Die Gemeinden erstatten Staatsbeiträge für öffentliche Schutzräume und Schutzanlagen zurück, wenn sie die Bundesbeiträge gemäss Art. 55 Abs. 2 BZG[^3] zurückerstatten müssen.
+<sup>2</sup> Es kann Schutzräume aufheben, die nicht mehr den Mindestanforderungen entsprechen, sofern
+
+- a. im Beurteilungsgebiet genügend vollwertige Schutzplätze für die ständige Wohnbevölkerung zur Verfügung stehen oder
+- b. ein Umbau in bestehenden Gebäuden durch den Schutzraum unverhältnismässig erschwert oder verunmöglicht würde.
+
+<sup>3</sup> Die Gemeinden erstatten Staatsbeiträge für öffentliche Schutzräume und Schutzanlagen zurück, wenn sie die Bundesbeiträge gemäss Art. 55 Abs. 2 BZG[^3] sowie Art. 29 Abs. 3 und Art. 39 a ZSV[^5] zurückerstatten müssen.
 
 ###### § 32 Ersatzvornahme
 
@@ -304,7 +315,20 @@ Der Kanton und die Gemeinden sind im Rahmen ihrer Zuständigkeiten Dritten gegen
 
 Diese Verordnung tritt am 1. November 2008 in Kraft.
 
+# Übergangsbestimmungen zur Änderung vom 18. Januar 2012
+
+(OS 67, 74)
+
+<sup>1</sup> Die Ersatzbeiträge, die bis 31. Dezember 2011 verfügt wurden, werden von den Gemeinden verwaltet.
+
+<sup>2</sup> Die Verwendung der Ersatzbeiträge durch die Gemeinde bedarf einer Genehmigung des Amtes.
+
+<sup>3</sup> Die Verwendung von Ersatzbeiträgen gemäss § 28 erfolgt erst, wenn die Gemeinde selbst über keine Mittel aus Ersatzbeiträgen mehr verfügt.
+
 [^1]: OS 63, 535; Begründung siehe ABl 2008, 1545.
 [^2]: LS 522.
 [^3]: SR 520.1.
-[^4]: SR 520.11.
+[^4]: Fassung gemäss RRB vom 18. Januar 2012 (OS 67, 74; ABl 2012, 80). In Kraft seit 1. Januar 2012.
+[^5]: SR 520.11.
+[^6]: Eingefügt durch RRB vom 18. Januar 2012 (OS 67, 74; ABl 2012, 80). In Kraft seit 1. Januar 2012.
+[^7]: Aufgehoben durch RRB vom 18. Januar 2012 (OS 67, 74; ABl 2012, 80). In Kraft seit 1. Januar 2012.
