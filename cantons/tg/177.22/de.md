@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.22"
 title: "Verordnung des Grossen Rates über die Besoldung des Staatspersonals"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/91365/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/91367/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18370"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ Regierungsrates
 
 2004.
 
-1/2011
+1/2012
 
 1
 
@@ -112,7 +112,7 @@ Die Besoldung des Staatspersonals besteht aus:
 
 2
 
-1/2011
+1/2012
 
 Besoldungsverordnung - GRV
 
@@ -165,7 +165,7 @@ Besoldungsklassen
 
 1) Jetzt Familienzulagen; SR 836.2.
 
-1/2011
+1/2012
 
 3
 
@@ -222,7 +222,7 @@ höheren Prozentsatz.
 
 4
 
-1/2011
+1/2012
 
 Besoldungsverordnung - GRV
 
@@ -271,7 +271,7 @@ Leistungsprämien
 
 2) In Kraft gesetzt auf den 1. Januar 1999 gemäss RRB vom 8. Dezember 1998.
 
-1/2011
+1/2012
 
 5
 
@@ -332,7 +332,7 @@ Der Regierungsrat regelt die Einzelheiten.
 
 2006, in Kraft gesetzt auf den
 
-1/2011
+1/2012
 
 Besoldungsverordnung - GRV
 
@@ -382,7 +382,7 @@ gemäss GRV vom 13. September 2006, in Kraft gesetzt auf den
 2) Fassung gemäss GRV vom 22. Oktober 2003, in Kraft gesetzt auf den 1. Januar
 2004.
 
-1/2011
+1/2012
 
 7
 
@@ -439,7 +439,7 @@ werden.
 
 8
 
-1/2011
+1/2012
 
 Besoldungsverordnung - GRV
 
@@ -493,7 +493,7 @@ abgezogen.
 
 1
 
-1/2011
+1/2012
 
 Auszahlung
 
@@ -555,7 +555,7 @@ betreffen, zur Vernehmlassung eingeladen.
 
 10
 
-1/2011
+1/2012
 
 Besoldungsverordnung - GRV
 
@@ -610,7 +610,7 @@ Gerichte
 
 2008.
 
-1/2011
+1/2012
 
 11
 
@@ -662,7 +662,7 @@ geltenden Vorschriften angestellt und besoldet.
 
 12
 
-1/2011
+1/2012
 
 Besoldungsverordnung - GRV
 
@@ -720,7 +720,7 @@ Lohnklassen um 1 % erhöht.
 
 2004; Änderung bisherigen Rechtes, ABl. 2003, Seite 2281.
 
-1/2011
+1/2012
 
 13
 
@@ -746,7 +746,7 @@ Diese Verordnung tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpun
 
 14
 
-1/2011
+1/2012
 
 177.22
 
@@ -828,7 +828,7 @@ Hauspersonal
 
 2004.
 
-1/2011
+1/2012
 
 15
 
@@ -909,7 +909,7 @@ Erziehungspersonal
 15–19
 12–15
 
-1/2011
+1/2012
 
 177.22
 
@@ -920,7 +920,7 @@ Justiz und Polizei
 1)
 
 Generalstaatsanwalt oder Generalstaatsanwältin
-Polizei-Kommandant
+Polizei-Kommandant (Oberst)
 Hauptabteilungsleiter und Hauptabteilungsleiterinnen
 Präsidenten und Präsidentinnen der Bezirksgerichte
 Präsident oder Präsidentin des Zwangsmassnahmengerichtes
@@ -929,23 +929,20 @@ Ersatzmitglieder des Obergerichtes und des Verwaltungsgerichtes
 Vizepräsidenten und Vizepräsidentinnen der Bezirksgerichte
 Berufsrichter und Berufsrichterinnen der Bezirksgerichte
 Nebenamtliche Mitglieder des Zwangsmassnahmengerichtes
-Oberstaatsanwalt oder Oberstaatsanwältin
+Oberstaatsanwälte und Oberstaatsanwältinnen
 Leitender Jugendanwalt oder leitende Jugendanwältin
-Polizei-Hauptmann
+Stv. Polizeikommandant (Polizei-Oberstleutnant)
 Abteilungsleiter und Abteilungsleiterinnen
 Wissenschaftliche Sachbearbeiter und Sachbearbeiterinnen
 Präsidenten und Präsidentinnen der Rekurskommissionen
 Präsident oder Präsidentin der Enteignungskommission
-Jugendanwälte oder Jugendanwältinnen
-Staatsanwälte oder Staatsanwältinnen
-Polizei-Oberleutnant
-Nebenamtliche
-Mitglieder
-und
-Ersatzmitglieder
-der
-Bezirksgerichte
+Jugendanwälte und Jugendanwältinnen
+Staatsanwälte und Staatsanwältinnen
+Polizei-Major
+Polizei-Hauptmann
+Nebenamtliche Mitglieder und Ersatzmitglieder der Bezirksgerichte
 Mitglieder und Ersatzmitglieder der Rekurskommissionen
+Polizei-Oberleutnant
 Polizei-Leutnant
 Polizei-Adjutant
 Polizei-Feldweibel
@@ -953,7 +950,7 @@ Polizei-Wachtmeister m.b.A.
 Polizei-Wachtmeister
 Polizei-Korporal
 Polizei-Gefreiter
-Polizei-Beamter und Polizei-Beamtin
+Polizei-Beamter oder Polizei-Beamtin
 
 26-27
 26-27
@@ -975,8 +972,10 @@ Polizei-Beamter und Polizei-Beamtin
 23-24
 20-24
 22-23
+22-23
 22(*)
 22(*)
+20-21
 20-21
 19
 18
@@ -990,11 +989,11 @@ Polizei-Beamter und Polizei-Beamtin
 
 Feste Besoldung (145 % des Minimums)
 
-1) Fassung gemäss GRV vom 17. Juni 2009, in Kraft gesetzt auf den 1. Januar
+1) Fassung gemäss GRV vom 9. November 2011, in Kraft gesetzt auf den 1. Januar
 
-2011.
+2012.
 
-1/2011
+1/2012
 
 17
 
@@ -1100,4 +1099,4 @@ sind, teilbar durch 13, auf ganze Franken gerundet.
 
 18
 
-1/2011
+1/2012
