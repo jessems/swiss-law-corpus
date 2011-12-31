@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.3"
 title: "Verzeichnis der solothurnischen Gemeinden"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/131.3/versions/3392/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/131.3/versions/3922/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15308"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verzeichnis der solothurnischen Gemeinden
 
-Vom 28.10.1997 (Stand 01.01.2011)
+Vom 28.10.1997 (Stand 01.01.2012)
 
 Der Kantonsrat von Solothurn
 
@@ -61,7 +61,7 @@ beschliesst:
   -  Hofstetten-Flüh
 - g)\* Bezirk Wasseramt
   -  Heinrichswil-Winistorf (ohne Bürgergemeinde Winistorf)
-  -  Steinhof
+  -  …
   -  Hersiwil
 - h)\* Bezirk Gäu
   -  Oberbuchsiten
@@ -596,6 +596,7 @@ GS 94, 269
 | 26.01.2010 | 01.01.2010 | § 2 Abs. 1, i), 6. | aufgehoben | - |
 | 26.01.2010 | 01.01.2010 | § 3 Abs. 1, i), 6. | aufgehoben | - |
 | 08.12.2010 | 01.01.2011 | § 2 Abs. 1, b), 10. | aufgehoben | - |
+| 02.11.2011 | 01.01.2012 | § 1 Abs. 1, g), 2. | aufgehoben | GS 2011, 46 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -624,6 +625,7 @@ GS 94, 269
 | § 1 Abs. 1, g) | 05.01.2003 | 01.07.2003 | eingefügt | - |
 | § 1 Abs. 1, g), 1. | 05.11.2003 | 01.07.2003 | eingefügt | - |
 | § 1 Abs. 1, g), 2. | 15.05.2007 | 01.01.2007 | eingefügt | - |
+| § 1 Abs. 1, g), 2. | 02.11.2011 | 01.01.2012 | aufgehoben | GS 2011, 46 |
 | § 1 Abs. 1, g), 3. | 11.03.2008 | 01.01.2008 | eingefügt | - |
 | § 1 Abs. 1, h) | 11.03.2008 | 01.01.2008 | eingefügt | - |
 | § 1 Abs. 1, h), 1. | 11.03.2008 | 01.01.2008 | eingefügt | - |
