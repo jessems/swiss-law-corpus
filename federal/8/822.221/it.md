@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031"
 title: "Ordinanza del 19 giugno 1995 sulla durata del lavoro e del riposo dei conducenti professionali di veicoli a motore (Ordinanza per gli autisti, OLR 1)"
 short: "OLR 1"
 lang: "it"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20111001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20111001-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dei conducenti professionali di veicoli a motore1
 822.221
 
 (Ordinanza per gli autisti, OLR 1)
-del 19 giugno 1995 (Stato 1° ottobre 2011)
+del 19 giugno 1995 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 56 e 103 della legge del 19 dicembre 19582 sulla circolazione
@@ -29,8 +29,12 @@ Art. 1
 
 Oggetto
 
-La presente ordinanza disciplina la durata del lavoro, della guida e del riposo dei
+1 La presente ordinanza disciplina la durata del lavoro, della guida e del riposo dei
+
 conducenti professionali di veicoli a motore nonché i controlli cui essi sono assoggettati come pure gli obblighi dei datori di lavoro.
+2 Sono fatte salve le disposizioni della legge federale del 13 marzo 19643 sul lavoro, in
+particolare quelle relative alla compensazione del lavoro notturno.4
+
 Art. 2
 
 Definizioni
@@ -51,6 +55,23 @@ un eventuale contratto; sono pure considerati conducenti indipendenti il
 coniuge del proprietario dell’azienda, i suoi ascendenti o discendenti e i
 rispettivi coniugi come anche i figli del coniuge;
 
+RU 1995 4031
+1
+Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
+(RU 2006 1689).
+2
+RS 741.01
+3
+RS 822.11
+4
+Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2012 (RU 2010 3239 5087).
+
+1
+
+822.221
+
+Tutela dei lavoratori
+
 c.
 
 è lavoratore chi non è conducente indipendente, in particolare chi conduce un
@@ -61,77 +82,43 @@ d.
 è datore di lavoro chi, in quanto proprietario dell’azienda o superiore, ha
 facoltà di impartire ordini al conducente;
 
-RU 1995 4031
-1
-Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
-(RU 2006 1689).
-2
-RS 741.01
-
-1
-
-822.221
-
-Tutela dei lavoratori
-
-e.3 è posto di lavoro:
+e.5 è posto di lavoro:
 1. la sede dell’impresa per la quale il lavoratore presta servizio,
 2. il veicolo usato dal lavoratore per lo svolgimento della sua attività lavorativa,
 3. qualsiasi altro luogo in cui sono svolte attività connesse con il trasporto;
-f.4
+f.6
 
 è durata del lavoro il periodo durante il quale il lavoratore è sul posto di
 lavoro, a disposizione del datore di lavoro, ed esercita la sua funzione o le sue
 attività; la durata del lavoro comprende inoltre le pause di durata inferiore a 15
 minuti;
 
-g.5 è tempo di disponibilità il periodo durante il quale il lavoratore, pur non
+g.7 è tempo di disponibilità il periodo durante il quale il lavoratore, pur non
 essendo tenuto a rimanere sul posto di lavoro, deve tenersi a disposizione per
 rispondere a eventuali chiamate al fine di cominciare o riprendere la guida o di
 eseguire altri lavori;
-h.6 è attività professionale, per il lavoratore il tempo di lavoro, per il conducente
+h.8 è attività professionale, per il lavoratore il tempo di lavoro, per il conducente
 indipendente il tempo di guida nonché delle attività connesse con il trasporto;
-i.7
+i.9
 
 è periodo di riposo il periodo durante il quale il conducente può disporre
 liberamente del suo tempo;
 
-j.8
-
-è una settimana il periodo di tempo dalle 00.00 di lunedì alle 24.00 di
+j.10 è una settimana il periodo di tempo dalle 00.00 di lunedì alle 24.00 di
 domenica;
-
-k.9 è considerato equipaggio multiplo il caso in cui, durante il periodo di guida tra
+k.11 è considerato equipaggio multiplo il caso in cui, durante il periodo di guida tra
 due periodi di riposo, a bordo del veicolo sono presenti più conducenti che
 prendono parte alla guida.
 
-Sezione 2: Campo d’applicazione
-Art. 3
-
-Campo d’applicazione
-
-1 La presente ordinanza si applica ai conducenti di autoveicoli e combinazioni di
-
-veicoli:
-
-3
-4
 5
 6
 7
 8
 9
+10
+11
 
 2
-
-a.
-
-per il trasporto di cose, il cui peso totale supera, secondo la licenza di circolazione, le 3,5 t;
-
-b.
-
-per il trasporto di persone che, oltre a quello del conducente, hanno un numero
-di posti a sedere di oltre 8 persone.
 
 Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010
 (RU 2010 3239).
@@ -149,21 +136,41 @@ Ordinanza per gli autisti
 
 822.221
 
+Sezione 2: Campo d’applicazione
+Art. 3
+
+Campo d’applicazione
+
+1 La presente ordinanza si applica ai conducenti di autoveicoli e combinazioni di
+
+veicoli:
+a.
+
+per il trasporto di cose, il cui peso totale supera, secondo la licenza di circolazione, le 3,5 t;
+
+b.
+
+per il trasporto di persone che, oltre a quello del conducente, hanno un numero
+di posti a sedere di oltre 8 persone.
+
 2 Ai conducenti che circolano all’estero con un veicolo immatricolato in Svizzera la
 
 presente ordinanza si applica nella misura in cui le convenzioni internazionali ratificate dalla Svizzera non prevedano prescrizioni più severe.
 3 I conducenti che circolano in Svizzera con veicoli immatricolati all’estero devono
 
 osservare soltanto le prescrizioni di cui agli articoli 5, 7, 8 capoversi 1, 2, 4 e 5 nonché
-agli articoli 9–12, 14–14c e 18 capoverso 1.10
+agli articoli 9–12, 14–14c e 18 capoverso 1.12
 4 La presente ordinanza si applica ai datori di lavoro, alle aziende e alle officine
 
-soltanto nella misura in cui singole disposizioni lo prevedano espressamente.11
+soltanto nella misura in cui singole disposizioni lo prevedano espressamente.13
 Art. 4
 
 Eccezioni
 
 1 La presente ordinanza non si applica ai conducenti di veicoli:
+
+12
+13
 
 a.
 
@@ -202,65 +209,48 @@ h.
 con un peso totale fino a 7,5 t e combinazioni di veicoli con un peso totale fino
 a 7,5 t, non impiegati per trasporti commerciali di cose;
 
-i.
-
-di valore storico (veicoli d’epoca) e non usati per trasporti commerciali di
-cose o persone.12
-
-2 Nel traffico interno, la presente ordinanza non si applica inoltre ai conducenti che
-eseguono unicamente corse con i seguenti veicoli o combinazioni di veicoli:
-
-a.13 autoveicoli per il trasporto di persone che, oltre a quello del conducente,
-hanno un numero di posti a sedere non superiore a 16;
-
-10
-11
-12
-13
-
 Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011
 (RU 2011 3905).
 Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
 (RU 2006 1689).
-Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010
-(RU 2010 3239).
-Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
-(RU 2002 3324).
 
 3
 
 822.221
-b.
+i.
 
 Tutela dei lavoratori
+
+di valore storico (veicoli d’epoca) e non usati per trasporti commerciali di
+cose o persone.14
+
+2 Nel traffico interno, la presente ordinanza non si applica inoltre ai conducenti che
+eseguono unicamente corse con i seguenti veicoli o combinazioni di veicoli:
+
+a.15 autoveicoli per il trasporto di persone che, oltre a quello del conducente,
+hanno un numero di posti a sedere non superiore a 16;
+b.
 
 combinazioni di veicoli per il trasporto di cose, nella misura in cui il peso totale del veicolo trattore non superi le 3,5 t e, per i trattori a sella, nella misura in
 cui il peso totale del convoglio non supera 5 t giusta la licenza di circolazione;
 
-c.14 veicoli dell’amministrazione federale (art. 2 cpv. 1 dell’O del 23 feb. 200515
+c.16 veicoli dell’amministrazione federale (art. 2 cpv. 1 dell’O del 23 feb. 200517
 concernente i veicoli della Confederazione e i loro conducenti);
-d.16 veicoli equipaggiati specialmente per progetti mobili, essenzialmente
+d.18 veicoli equipaggiati specialmente per progetti mobili, essenzialmente
 destinati ad essere utilizzati, da fermi, per fini didattici;
-e.17 veicoli per la scuola guida, se non impiegati per trasporti commerciali di
+e.19 veicoli per la scuola guida, se non impiegati per trasporti commerciali di
 persone o cose;
-f.18 veicoli impiegati da maestri conducenti o centri di formazione periodica nel
+f.20 veicoli impiegati da maestri conducenti o centri di formazione periodica nel
 quadro della formazione pratica di guida o della formazione periodica pratica,
 a condizione che durante queste corse non vengano effettuati trasporti commerciali di persone o merci;
-g.19 veicoli usati dai servizi di canalizzazione, protezione contro le inondazioni,
+g.21 veicoli usati dai servizi di canalizzazione, protezione contro le inondazioni,
 manutenzione della rete stradale e nettezza urbana, dai servizi di approvvigionamento idrico, elettrico e di gas come anche veicoli usati da fornitori di
 servizi di telecomunicazione e di radiotelevisione nonché per la rilevazione di
 emittenti e riceventi radiotelevisivi;
-h.20 veicoli usati per il trasporto di materiale da circo o per fiere e mercati;
-i.21 veicoli assegnati soltanto al traffico interno di un’impresa, autorizzati a circolare su strada pubblica soltanto con il permesso dell’autorità (art. 33 dell’O
-del 20 nov. 195922 sull’assicurazione dei veicoli e art. 72 cpv. 1 lett. e dell’O
-del 27 ott. 1976 23 sull’ammissione alla circolazione di persone e veicoli,
-OAC), o usati esclusivamente su strade all’interno di centri di smistamento
-quali porti, interporti e terminali ferroviari.
-2bis Nel traffico interno, i conducenti che impiegano i veicoli di cui al capoverso 2
-lettera a per il trasporto professionale di persone sottostanno all’ordinanza del
-6 maggio 198124 sulla durata del lavoro e del riposo dei conducenti professionali di
-veicoli leggeri per il trasporto di persone e di automobili pesanti.25
-
+h.22 veicoli usati per il trasporto di materiale da circo o per fiere e mercati;
+i.23 veicoli assegnati soltanto al traffico interno di un’impresa, autorizzati a circolare su strada pubblica soltanto con il permesso dell’autorità (art. 33 dell’O
+del 20 nov. 195924 sull’assicurazione dei veicoli e art. 72 cpv. 1 lett. e dell’O
+del 27 ott. 1976 25 sull’ammissione alla circolazione di persone e veicoli,
 14
 15
 16
@@ -276,6 +266,10 @@ veicoli leggeri per il trasporto di persone e di automobili pesanti.25
 
 4
 
+Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010
+(RU 2010 3239).
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3324).
 Nuovo testo giusta il n. II 7 dell’all. all’O del 23 feb. 2005 concernente i veicoli della
 Confederazione e i loro conducenti (RU 2005 1167).
 RS 514.31
@@ -289,24 +283,28 @@ Introdotta dal n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2
 Introdotta dal n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
 RS 741.31
 RS 741.51
-RS 822.222
-Introdotto dal n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3324).
 
 Ordinanza per gli autisti
 
 822.221
 
+OAC), o usati esclusivamente su strade all’interno di centri di smistamento
+quali porti, interporti e terminali ferroviari.
+2bis Nel traffico interno, i conducenti che impiegano i veicoli di cui al capoverso 2
+lettera a per il trasporto professionale di persone sottostanno all’ordinanza del
+6 maggio 198126 sulla durata del lavoro e del riposo dei conducenti professionali di
+veicoli leggeri per il trasporto di persone e di automobili pesanti.27
 3 Nel traffico interno la presente ordinanza non si applica ai conducenti che sotto-
 
-stanno alla legge dell’8 ottobre 197126 sulla durata del lavoro ed eseguono unicamente
+stanno alla legge dell’8 ottobre 197128 sulla durata del lavoro ed eseguono unicamente
 trasporti contemplati in detta legge. Se vengono eseguiti altri trasporti suppletivi, per
 la loro attività professionale complessiva essi devono rispettare le prescrizioni degli
 articoli 5–12 relative alla durata del lavoro, della guida e del riposo e gestire i mezzi di
 controllo giusta gli articoli 14–16.
-4 ...27
+4 ...29
 
 Sezione 3: Periodi di guida, di lavoro, pause, periodi di riposo
-Art. 528
+Art. 530
 
 Periodo di guida
 
@@ -318,7 +316,7 @@ non può superare 9 ore. Può essere esteso a 10 ore due volte in una settimana.
 3 Il periodo complessivo di guida sull’arco di due settimane consecutive non può
 
 superare 90 ore.
-Art. 629
+Art. 631
 
 Durata del lavoro
 
@@ -331,26 +329,19 @@ estesa a 60 ore.
 Ogni datore di lavoro è tenuto a chiedere per scritto al lavoratore di presentargli la
 distinta delle ore di lavoro svolte presso un altro datore di lavoro. Il lavoratore fornisce
 tali informazioni per scritto.
-Art. 730
-
-Tempo di disponibilità
-
-1 Il tempo di disponibilità e la sua probabile durata devono essere conosciuti dal
-
-conducente anticipatamente affinché possa considerarlo tale. In caso contrario esso
-viene considerato durata del lavoro.
 
 26
 27
 28
 29
 30
+31
 
+RS 822.222
+Introdotto dal n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3324).
 RS 822.21
 Introdotto dal n. 4 dell’all. 1 all’O del 2 set. 1998 (RU 1998 2352). Abrogato dal n. I dell’O
 del 30 giu. 2010, con effetto dal 1° gen. 2010 (RU 2010 3239).
-Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010
-(RU 2010 3239).
 Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010
 (RU 2010 3239).
 Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010
@@ -359,12 +350,19 @@ Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 201
 5
 
 822.221
+Art. 732
 
 Tutela dei lavoratori
 
+Tempo di disponibilità
+
+1 Il tempo di disponibilità e la sua probabile durata devono essere conosciuti dal
+
+conducente anticipatamente affinché possa considerarlo tale. In caso contrario esso
+viene considerato durata del lavoro.
 2 Durante il tempo di disponibilità non possono essere effettuati né pause dal lavoro né
 
-periodi di riposo.31
+periodi di riposo.33
 Art. 8
 
 Pause
@@ -376,18 +374,18 @@ riposo giornaliero o settimanale.
 2 La pausa di cui al capoverso 1 può essere suddivisa in una pausa di almeno
 
 15 minuti, seguita da una pausa di almeno 30 minuti; queste pause vanno effettuate in
-modo da assicurare l’osservanza del capoverso 1.32
+modo da assicurare l’osservanza del capoverso 1.34
 3 I lavoratori non possono lavorare più di 6 ore senza effettuare una pausa. Se la durata
 
 complessiva del lavoro è di 6 – 9 ore la pausa deve essere di almeno 30 minuti, se
 supera le 9 ore la pausa deve essere di almeno 45 minuti. Le pause possono essere
-suddivise in periodi di almeno 15 minuti ciascuno.33
+suddivise in periodi di almeno 15 minuti ciascuno.35
 4 Durante le pause di cui ai capoversi 1–3, il conducente non può esercitare alcuna
 
-attività professionale.34
-5 Le pause di cui ai capoversi 1–3 non sono considerate periodi di riposo.35
+attività professionale.36
+5 Le pause di cui ai capoversi 1–3 non sono considerate periodi di riposo.37
 
-Art. 936
+Art. 938
 
 Periodo di riposo giornaliero
 
@@ -399,23 +397,19 @@ conducente deve effettuare un nuovo periodo di riposo giornaliero.
 complessiva di almeno 12 ore, può essere suddiviso in due parti. La prima deve essere
 di una durata ininterrotta di almeno 3 ore e la seconda di una durata ininterrotta di
 almeno 9 ore.
-3 Il conducente non può effettuare più di tre periodi di riposo giornaliero ridotto tra
 
-due periodi di riposo settimanale. La durata minima di un periodo di riposo giornaliero ridotto è di 9 ore.
-4 Se la parte di periodo di riposo giornaliero effettuata entro le previste 24 ore è
-
-inferiore a 11 ore, tale periodo di riposo è considerato un periodo di riposo giornaliero
-ridotto.
-
-31
 32
 33
 34
 35
 36
+37
+38
 
 6
 
+Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010
+(RU 2010 3239).
 Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011
 (RU 2011 3905).
 Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010
@@ -433,6 +427,13 @@ Ordinanza per gli autisti
 
 822.221
 
+3 Il conducente non può effettuare più di tre periodi di riposo giornaliero ridotto tra
+
+due periodi di riposo settimanale. La durata minima di un periodo di riposo giornaliero ridotto è di 9 ore.
+4 Se la parte di periodo di riposo giornaliero effettuata entro le previste 24 ore è
+
+inferiore a 11 ore, tale periodo di riposo è considerato un periodo di riposo giornaliero
+ridotto.
 5 Un periodo di riposo giornaliero può essere prolungato, in modo da far risultare un
 
 periodo di riposo settimanale regolare o un periodo di risposo settimanale ridotto.
@@ -444,8 +445,8 @@ giornaliero o settimanale.
 
 purché questo sia in sosta e dotato delle opportune attrezzature per il riposo di tutti i
 conducenti.
-Art. 1037
-Art. 1138
+Art. 1039
+Art. 1140
 
 Periodo di riposo settimanale
 
@@ -469,7 +470,20 @@ settimana successiva può essere conteggiato in una delle due, ma non in entramb
 
 veicolo, purché questo sia in sosta e dotato delle opportune attrezzature per il riposo di
 tutti i conducenti.
-Art. 11a39
+
+39
+40
+
+Abrogato dal n. I dell’O del 30 giu. 2010, con effetto dal 1° gen. 2010 (RU 2010 3239).
+Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010
+(RU 2010 3239).
+
+7
+
+822.221
+Art. 11a41
+
+Tutela dei lavoratori
 
 Rinvio del periodo di riposo settimanale durante corse circolari
 transfrontaliere
@@ -478,34 +492,17 @@ transfrontaliere
 
 di riposo settimanale fino a un massimo di dodici periodi di 24 ore consecutivi a
 partire dalla fine del precedente periodo di riposo settimanale regolare se:
-
-37
-38
-39
-40
-
 a.
 
 effettua un’unica corsa circolare transfrontaliera di persone (art. 8 cpv. 1 lett. f
-dell’O del 4 nov. 200940 sul trasporto di viaggiatori);
+dell’O del 4 nov. 200942 sul trasporto di viaggiatori);
 
 b.
 
 la corsa circolare ha una durata di almeno 24 ore consecutive in uno Stato
 diverso da quello in cui la corsa ha avuto inizio; e
 
-Abrogato dal n. I dell’O del 30 giu. 2010, con effetto dal 1° gen. 2010 (RU 2010 3239).
-Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010
-(RU 2010 3239).
-Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-RS 745.11
-
-7
-
-822.221
 c.
-
-Tutela dei lavoratori
 
 il veicolo è equipaggiato con un odocronografo digitale.
 
@@ -525,7 +522,7 @@ un periodo di riposo settimanale regolare e un periodo di riposo settimanale
 ridotto di almeno 24 ore; la riduzione deve essere compensata da un periodo di
 riposo equivalente e ininterrotto nel corso delle tre settimane seguenti.
 
-Art. 11b41
+Art. 11b43
 
 Viaggio di andata o di ritorno dal luogo di stazionamento del veicolo
 
@@ -539,7 +536,7 @@ considerata durata del lavoro.
 
 lavoratore su un treno o una nave traghetto e durante il quale il lavoratore dispone di
 una cuccetta, di una branda o di un posto dove stendersi.
-Art. 11c42
+Art. 11c44
 
 Equipaggio multiplo
 
@@ -549,7 +546,24 @@ cuccetta durante la corsa del veicolo è considerato tempo di disponibilità.
 2 Durante la prima ora di equipaggio multiplo la presenza di un altro o più conducenti
 
 è facoltativa, durante il periodo restante è obbligatoria.
-Art. 11d43
+
+41
+42
+43
+44
+
+8
+
+Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+RS 745.11
+Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+
+Ordinanza per gli autisti
+
+Art. 11d45
+
+822.221
 
 Trasporti combinati
 
@@ -561,13 +575,6 @@ cuccetta, di una branda o di un posto dove stendersi.
 2 In deroga all’articolo 9 capoverso 2 il conducente può interrompere questo periodo
 
 di riposo giornaliero al massimo due volte se:
-
-41
-42
-43
-
-8
-
 a.
 
 la durata complessiva delle interruzioni non supera l’ora; e
@@ -576,15 +583,7 @@ b.
 
 il periodo di riposo non viene accorciato.
 
-Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-
-Ordinanza per gli autisti
-
 Art. 12
-
-822.221
 
 Deroghe in caso d’emergenza
 
@@ -596,15 +595,20 @@ sicurezza delle persone trasportate, del veicolo o del suo carico.
 2 Il conducente deve menzionare sul disco per l’odocronografo analogico e su un
 
 foglio speciale per l’odocronografo digitale genere e motivo della deroga alle prescrizioni relative alla durata del lavoro, della guida e del riposo. L’articolo 14b
-capoverso 4 si applica per analogia.44
+capoverso 4 si applica per analogia.46
 
 Sezione 4: Disposizioni sul controllo
-Art. 1345
+Art. 1347
 
 Mezzi di controllo
 
 Per controllare se i periodi di guida, i periodi di lavoro, le pause e i periodi di riposo
 siano stati osservati (art. 5–11) occorrono segnatamente:
+
+45
+46
+47
+
 a.
 
 le indicazioni registrate dall’odocronografo analogico e le iscrizioni che
@@ -632,25 +636,29 @@ f.
 
 le iscrizioni nei rapporti giornalieri ad uso interno delle aziende e le date degli
 apparecchi di controllo del tempo di lavoro all’interno delle aziende;
+Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
+(RU 2006 1689).
+Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
+(RU 2006 1689).
 
+9
+
+822.221
 g.
+
+Tutela dei lavoratori
 
 le iscrizioni figuranti nel registro della durata del lavoro, della guida e del
 riposo.
 
-Art. 13a46
+Art. 13a48
 
 Carte per l’odocronografo
 
 1 Per il controllo dei periodi di lavoro, di guida e di riposo sono rilasciate le seguenti
 
-carte per l’odocronografo:47
-
-44
-45
-46
-47
-
+carte per l’odocronografo:49
 a.
 
 carte del conducente;
@@ -658,20 +666,6 @@ carte del conducente;
 b.
 
 carte dell’officina;
-
-Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
-(RU 2006 1689).
-Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
-(RU 2006 1689).
-Introdotto dal n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011
-(RU 2011 3905).
-
-9
-
-822.221
-
-Tutela dei lavoratori
 
 c.
 
@@ -708,13 +702,13 @@ consegna della nuova carta.
 4 La richiesta di rinnovo può essere inoltrata al più presto sei mesi prima della sca-
 
 denza della validità delle carte. Se la richiesta è inoltrata meno di 15 giorni prima della
-scadenza della validità, è rilasciata una nuova carta.48
+scadenza della validità, è rilasciata una nuova carta.50
 5 In caso di danneggiamento, cattivo funzionamento, smarrimento o furto di una carta
 
 per l’odocronografo, il titolare della carta deve darne notifica all’autorità competente
 entro sette giorni. Entro tale termine egli deve chiedere la sostituzione della carta. Con
 la notifica, la carta per l’odocronografo perde la sua validità.
-Art. 13b49
+Art. 13b51
 
 Carta del conducente
 
@@ -722,41 +716,38 @@ Carta del conducente
 
 allievo conducente o di una licenza di condurre in formato carta di credito (LCC) delle
 categorie B, C, D, delle sottocategorie C1 o D1 o della categoria speciale F (art. 3
-OAC50). Ai conducenti di veicoli provenienti dall’estero che hanno bisogno di una
-licenza di condurre svizzera (art. 42 cpv. 3bis OAC) non possono essere rilasciate carte
-del conducente se residenti in uno Stato dell’Unione europea.51
-2 La richiesta di una carta del conducente deve essere inoltrata all’Ufficio federale
-
-delle strade e contiene:52
-a.
-
+OAC52). Ai conducenti di veicoli provenienti dall’estero che hanno bisogno di una
 48
 49
 50
 51
 52
-53
 
 10
 
-i dati personali della persona richiedente secondo i numeri 1 e 2 dell’allegato
-dell’ordinanza del 29 marzo 200653 sul registro delle carte per l’odocronografo (ORECO);
-
+Introdotto dal n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011
+(RU 2011 3905).
 Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011
 (RU 2011 3905).
 Introdotto dal n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
 RS 741.51
-Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2191).
-Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011
-(RU 2011 3905).
-RS 822.223
 
 Ordinanza per gli autisti
 
-b.
-
 822.221
+
+licenza di condurre svizzera (art. 42 cpv. 3bis OAC) non possono essere rilasciate carte
+del conducente se residenti in uno Stato dell’Unione europea.53
+2 La richiesta di una carta del conducente deve essere inoltrata all’Ufficio federale
+
+delle strade e contiene:54
+a.
+
+i dati personali della persona richiedente secondo i numeri 1 e 2 dell’allegato
+dell’ordinanza del 29 marzo 200655 sul registro delle carte per l’odocronografo (ORECO);
+
+b.
 
 il numero della LCC rispettivamente della licenza per allievo conducente.
 
@@ -768,37 +759,28 @@ stessa è personale e non è trasferibile.
 
 rilasciata da uno Stato estero può presentare all’Ufficio federale delle strade una
 domanda di conversione della carta del conducente. La carta del conducente estera
-deve essere consegnata all’Ufficio federale delle strade.54
+deve essere consegnata all’Ufficio federale delle strade.56
 6 Le carte del conducente devono essere restituite all’Ufficio federale delle strade in
 
 caso di modifiche secondo l’articolo 13a capoverso 3, danneggiamento o cattivo
 funzionamento. Se una carta del conducente sostituita viene ritrovata, essa deve essere
 consegnata all’autorità entro 14 giorni. I dati memorizzati sulla carta devono essere
-preventivamente assicurati.55
+preventivamente assicurati.57
 7 Il furto di una carta del conducente deve essere denunciato alle autorità competenti
 
 dello Stato in cui è avvenuto.
-Art. 13c56
+Art. 13c58
 
 Carta dell’officina
 
 1 Le
 
 carte dell’officina sono rilasciate alle officine che dispongono di un permesso corrispondente dell’autorità di immatricolazione (art. 101 dell’O del 19 giu.
-199557 concernente le esigenze tecniche per i veicoli stradali, OETV) e non soddisfano le condizioni per il rilascio di una carta dell’azienda. In casi motivati le carte
+199559 concernente le esigenze tecniche per i veicoli stradali, OETV) e non soddisfano le condizioni per il rilascio di una carta dell’azienda. In casi motivati le carte
 dell’officina possono essere rilasciate anche alle officine che soddisfano le condizioni
 per il rilascio di una carta dell’azienda, se le loro attività aziendali non pregiudicano il
-sistema di sicurezza (art. 3 cpv. 1 lett. c ORECO58).59
-2 La richiesta di una carta dell’officina deve essere inoltrata all’Amministrazione
-
-federale delle dogane e contiene:
-a.
-
-nome, indirizzo e sede dell’officina, del fabbricante dell’odocronografo o del
-fabbricante del veicolo (n. 3 e 5 allegato ORECO);
-
-b.60 permesso d’immatricolazione secondo l’articolo 101 OETV;
-
+sistema di sicurezza (art. 3 cpv. 1 lett. c ORECO60).61
+53
 54
 55
 56
@@ -806,16 +788,13 @@ b.60 permesso d’immatricolazione secondo l’articolo 101 OETV;
 58
 59
 60
+61
 
-c.
-
-numero del certificato d’esame, data, autorità del rilascio;
-
-d.
-
-cognome, nome, data di nascita, luogo di origine, indirizzo del tecnico
-dell’officina autorizzato (n. 4 allegato ORECO).
-
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2191).
+Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011
+(RU 2011 3905).
+RS 822.223
 Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011
 (RU 2011 3905).
 Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011
@@ -825,14 +804,30 @@ RS 741.41
 RS 822.223
 Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010
 (RU 2010 3239).
-Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010
-(RU 2010 3239).
 
 11
 
 822.221
 
 Tutela dei lavoratori
+
+2 La richiesta di una carta dell’officina deve essere inoltrata all’Amministrazione
+
+federale delle dogane e contiene:
+a.
+
+nome, indirizzo e sede dell’officina, del fabbricante dell’odocronografo o del
+fabbricante del veicolo (n. 3 e 5 allegato ORECO);
+
+b.62 permesso d’immatricolazione secondo l’articolo 101 OETV;
+c.
+
+numero del certificato d’esame, data, autorità del rilascio;
+
+d.
+
+cognome, nome, data di nascita, luogo di origine, indirizzo del tecnico
+dell’officina autorizzato (n. 4 allegato ORECO).
 
 3 La carta dell’officina ha una durata di validità di un anno.
 4 La carta dell’officina è rilasciata all’officina e ai suoi tecnici autorizzati. Può essere
@@ -846,7 +841,7 @@ dogane in caso di modifiche secondo l’articolo 13a capoverso 3, danneggiamento
 cattivo funzionamento. Se viene ritrovata, una carta dell’officina sostituita deve essere
 consegnata all’autorità entro 14 giorni. I dati memorizzati sulla carta devono essere
 preventivamente salvati.
-Art. 13d61
+Art. 13d63
 
 Carta dell’azienda
 
@@ -856,34 +851,19 @@ ai noleggiatori di veicoli con odocronografo digitale.
 2 La richiesta di una carta dell’azienda deve essere inoltrata all’Ufficio federale delle
 
 strade e contiene il nome, l’indirizzo e la sede dell’azienda (n. 6, 7 e 10 allegato
-ORECO62).63
+ORECO64).65
 3 La carta dell’azienda ha una durata di validità di cinque anni.
 4 La carta dell’azienda è intestata all’azienda. A un’azienda possono essere rilasciate
 
 più carte dell’azienda.
-Art. 13e64
+Art. 13e66
 
 Carta di controllo
 
 1 Le carte di controllo sono rilasciate alle autorità preposte ai controlli stradali e
 
 aziendali dei Cantoni e dell’Amministrazione federale delle dogane.
-2 La domanda di una carta di controllo deve essere inoltrata all’autorità competente e
 
-contiene la designazione, la funzione e l’indirizzo dell’autorità di controllo (n. 8 e 9
-allegato ORECO65).
-3 La carta di controllo ha una durata di validità di cinque anni.
-4 La carta di controllo non è personale ed è trasferibile. A un’autorità possono essere
-
-rilasciate più carte di controllo.
-Art. 1466
-
-Odocronografo
-
-1 Finché si trova nel veicolo o nelle sue vicinanze, il conducente deve, durante la sua
-
-attività, tenere costantemente in funzione l’odocronografo e utilizzarlo in modo che
-61
 62
 63
 64
@@ -892,27 +872,41 @@ attività, tenere costantemente in funzione l’odocronografo e utilizzarlo in m
 
 12
 
+Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010
+(RU 2010 3239).
 Introdotto dal n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
 RS 822.223
 Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011
 (RU 2011 3905).
 Introdotto dal n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-RS 822.223
-Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
-(RU 2006 1689).
 
 Ordinanza per gli autisti
 
 822.221
 
+2 La domanda di una carta di controllo deve essere inoltrata all’autorità competente e
+
+contiene la designazione, la funzione e l’indirizzo dell’autorità di controllo (n. 8 e 9
+allegato ORECO67).
+3 La carta di controllo ha una durata di validità di cinque anni.
+4 La carta di controllo non è personale ed è trasferibile. A un’autorità possono essere
+
+rilasciate più carte di controllo.
+Art. 1468
+
+Odocronografo
+
+1 Finché si trova nel veicolo o nelle sue vicinanze, il conducente deve, durante la sua
+
+attività, tenere costantemente in funzione l’odocronografo e utilizzarlo in modo che
 siano registrati puntualmente i periodi di guida, gli altri periodi di lavoro, il tempo di
 disponibilità e le pause. In caso di equipaggio multiplo, i conducenti utilizzano
 l’odocronografo in modo che questi dati siano differenziati dall’apparecchio per
-ciascun conducente.67
+ciascun conducente.69
 2 Il datore di lavoro e il conducente provvedono al funzionamento ineccepibile e
 
 all’uso corretto dell’odocronografo.
-Art. 14a68
+Art. 14a70
 
 Uso dell’odocronografo analogico
 
@@ -946,11 +940,33 @@ eventualmente l’ora del cambio di veicolo.
 
 del veicolo, il conducente deve iscrivere costantemente sul disco i dati relativi ai
 periodi di lavoro e di riposo e ai tempi di disponibilità, a mano o in altro modo idoneo,
-in maniera leggibile. Le iscrizioni fatte a mano non devono pregiudicare le registrazioni dell’apparecchio.69
+in maniera leggibile. Le iscrizioni fatte a mano non devono pregiudicare le registrazioni dell’apparecchio.71
+
+67
+68
+69
+70
+71
+
+RS 822.223
+Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
+(RU 2006 1689).
+Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011
+(RU 2011 3905).
+Introdotto dal n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011
+(RU 2011 3905).
+
+13
+
+822.221
+
+Tutela dei lavoratori
+
 3 In caso di guasto o di funzionamento difettoso dell’odocronografo il conducente
 deve annotare sul disco o su un foglio speciale da accludere al disco i corrispondenti
 dati concernenti i periodi di lavoro, di guida, di riposo e i tempi di disponibilità che
-non sono più registrati in maniera ineccepibile.70
+non sono più registrati in maniera ineccepibile.72
 4 Nessun disco deve essere utilizzato per un periodo più lungo di quello per il quale è
 
 destinato.
@@ -962,25 +978,7 @@ registrazioni deve essere accluso al disco di riserva utilizzato per la sostituz
 6 Il datore di lavoro deve mettere gratuitamente a disposizione del lavoratore i dischi
 
 e, a richiesta, consegnargli una copia dei dischi utilizzati.
-67
-68
-69
-70
-
-Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011
-(RU 2011 3905).
-Introdotto dal n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011
-(RU 2011 3905).
-Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011
-(RU 2011 3905).
-
-13
-
-822.221
-Art. 14b71
-
-Tutela dei lavoratori
+Art. 14b73
 
 Uso dell’odocronografo digitale
 
@@ -1002,7 +1000,7 @@ nell’apparecchio durante l’intera durata dell’attività professionale.
 
 3 Se non è in grado di utilizzare l’odocronografo poiché non si trova nelle vicinanze
 del veicolo, il conducente deve, prima di riprendere la corsa, inserire manualmente
-nell’apparecchio i dati relativi ai periodi di lavoro e di riposo e ai tempi di disponibilità.72
+nell’apparecchio i dati relativi ai periodi di lavoro e di riposo e ai tempi di disponibilità.74
 4 In caso di guasto o di funzionamento difettoso dell’odocronografo il conducente
 deve annotare su un foglio speciale i corrispondenti dati concernenti i periodi di
 lavoro, di guida e di riposo e i tempi di disponibilità che non sono più registrati,
@@ -1010,19 +1008,38 @@ stampati o scaricati in maniera ineccepibile. Il foglio deve inoltre essere prov
 delle indicazioni sulla persona (cognome, nome, numero della carta del conducente o
 della licenza di condurre), del numero di targa del veicolo utilizzato, del luogo
 dell’inizio e della fine dell’attività professionale nonché della data e della firma.
-L’articolo 14c si applica per analogia.73
+L’articolo 14c si applica per analogia.75
 5 Se la carta del conducente è danneggiata, presenta guasti, è stata rubata o non si trova
 
 in possesso del conducente titolare, quest’ultimo deve stampare, all’inizio dell’attività
 professionale, i dati relativi al veicolo utilizzato e completare l’estratto con cognome,
-nome, numero della licenza di condurre, data e firma. Al termine dell’attività professionale il conducente deve stampare i dati registrati dall’odocronografo e completare
+nome, numero della licenza di condurre, data e firma. Al termine dell’attività profes72
+73
+74
+75
+
+14
+
+Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011
+(RU 2011 3905).
+Introdotto dal n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011
+(RU 2011 3905).
+Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011
+(RU 2011 3905).
+
+Ordinanza per gli autisti
+
+822.221
+
+sionale il conducente deve stampare i dati registrati dall’odocronografo e completare
 parimenti l’estratto con cognome, nome, numero della licenza di condurre, data e
 firma. Sono da annotare anche i periodi di tempo non registrati dall’odocronografo,
 durante i quali il conducente ha svolto altre mansioni rispetto alla guida, preso periodi
 di disponibilità, pause o periodi di riposo diversi rispetto all’estratto compilato
 all’inizio della sua attività lavorativa. Se durante l’attività professionale ha luogo un
 cambio di veicolo, per ogni veicolo deve essere allestito un estratto corrispondente.
-L’articolo 14c si applica per analogia.74
+L’articolo 14c si applica per analogia.76
 6 Nei casi di cui al capoverso 5 il conducente può proseguire la corsa senza carta del
 
 conducente per un periodo massimo di 15 giorni civili; un periodo più lungo è consentito soltanto se necessario per il rientro del veicolo.
@@ -1030,31 +1047,12 @@ conducente per un periodo massimo di 15 giorni civili; un periodo più lungo è 
 
 carta da stampa sporca, danneggiata o non ammessa per l’impiego dell’odocronografo
 e la deve proteggere adeguatamente.
-71
-72
-73
-74
-
-14
-
-Introdotto dal n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011
-(RU 2011 3905).
-Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011
-(RU 2011 3905).
-Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010
-(RU 2010 3239).
-
-Ordinanza per gli autisti
-
-822.221
-
 8 Il datore di lavoro deve mettere gratuitamente a disposizione del lavoratore la carta
 
 da stampa nonché gli altri strumenti necessari per scaricare i dati dalla carta del
 conducente e, a richiesta, consegnargli gratuitamente una copia degli estratti o dei dati
 restanti.
-Art. 14c75
+Art. 14c77
 
 Presentazione dei documenti o dei dati riguardanti l’odocronografo
 
@@ -1063,7 +1061,7 @@ Presentazione dei documenti o dei dati riguardanti l’odocronografo
 grado di presentare in qualsiasi momento all’autorità d’esecuzione il disco del giorno
 in corso e i dischi utilizzati nei precedenti 28 giorni nonché la carta del conducente,
 nel caso sia titolare di una tale carta; i dischi precedenti sono restituiti al datore di
-lavoro affinché li conservi (art. 18 cpv. 3).76
+lavoro affinché li conservi (art. 18 cpv. 3).78
 2 Se guida un veicolo con un odocronografo digitale, il conducente deve essere in
 
 grado di presentare in ogni momento all’autorità d’esecuzione la carta del conducente.
@@ -1071,6 +1069,12 @@ grado di presentare in ogni momento all’autorità d’esecuzione la carta del 
 
 odocronografo digitale, il conducente deve poter presentare in ogni momento
 all’autorità:
+
+76
+77
+78
+79
+
 a.
 
 il disco e gli estratti della giornata in corso conformemente all’articolo 14b
@@ -1083,9 +1087,22 @@ veicolo conformemente all’articolo 14b capoversi 4 e 5;
 
 c.
 
-la carta del conducente.77
+la carta del conducente.79
 
-Art. 14d78
+Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010
+(RU 2010 3239).
+Introdotto dal n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010
+(RU 2010 3239).
+Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010
+(RU 2010 3239).
+
+15
+
+822.221
+Art. 14d80
+
+Tutela dei lavoratori
 
 Odocronografo digitale per veicoli da noleggio
 
@@ -1099,30 +1116,10 @@ Libretto di lavoro
 
 1 Il lavoratore compila un libretto di lavoro indicante la durata del suo lavoro, se:
 
-a.79 non gli è dato di provarla con altri mezzi di controllo (dischi dell’odocronografo, carta del conducente, estratti, rapporti giornalieri e apparecchi di controllo del tempo di lavoro); o
+a.81 non gli è dato di provarla con altri mezzi di controllo (dischi dell’odocronografo, carta del conducente, estratti, rapporti giornalieri e apparecchi di controllo del tempo di lavoro); o
 b.
-75
-76
-77
-78
-79
 
 non esercita un’attività secondo un orario fisso di lavoro.
-
-Introdotto dal n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010
-(RU 2010 3239).
-Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010
-(RU 2010 3239).
-Introdotto dal n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
-(RU 2006 1689).
-
-15
-
-822.221
-
-Tutela dei lavoratori
 
 2 Il lavoratore può utilizzare soltanto un libretto di lavoro alla volta, anche se è
 
@@ -1144,6 +1141,12 @@ Registro dei periodi di lavoro, di guida e di riposo
 
 zione che siano state osservate le disposizioni sulla durata del lavoro, della guida e del
 riposo. A tale scopo iscrive in un registro, per ogni lavoratore, le seguenti indicazioni:
+
+80
+81
+
+16
+
 a.
 
 il periodo di guida giornaliero;
@@ -1166,9 +1169,17 @@ e.
 i giorni di riposo settimanali effettuati e, in caso di eventuale riduzione, la
 durata dei periodi di riposo ridotti;
 
+Introdotto dal n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
+(RU 2006 1689).
+
+Ordinanza per gli autisti
+
 f.
 
-eventuali periodi di lavoro presso altri datori di lavoro.80
+822.221
+
+eventuali periodi di lavoro presso altri datori di lavoro.82
 
 2 I conducenti indipendenti iscrivono in un registro le seguenti indicazioni:
 
@@ -1184,7 +1195,7 @@ riposo, la durata dei periodi parziali di riposo;
 c.
 
 i giorni di riposo settimanali effettuati e, in caso di eventuale riduzione, la
-durata dei periodi di riposo ridotti.81
+durata dei periodi di riposo ridotti.83
 
 3 Per i conducenti il cui periodo di guida giornaliero è manifestamente inferiore a
 
@@ -1193,28 +1204,13 @@ iscrivere nel registro la durata della guida.
 4 Al più tardi alla fine del mese, il registro previsto nei capoversi 1 e 2 deve contenere
 
 tutte le iscrizioni relative al penultimo mese. Per i conducenti che svolgono l’attività
-
-80
-81
-
-16
-
-Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010
-(RU 2010 3239).
-Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011
-(RU 2011 3905).
-
-Ordinanza per gli autisti
-
-822.221
-
-all’estero il registro deve essere compilato appena possibile dopo il rientro in Svizzera.82
+all’estero il registro deve essere compilato appena possibile dopo il rientro in Svizzera.84
 4bis Su richiesta del lavoratore, il datore di lavoro deve consegnargli una copia del
-registro.83
+registro.85
 5 I datori di lavoro e i conducenti indipendenti che fanno tenere da terzi il registro o la
 
 gestione dei dati memorizzati restano responsabili dell’esattezza delle iscrizioni, della
-sicurezza, della conservazione dei dati scaricati e della loro completezza.84
+sicurezza, della conservazione dei dati scaricati e della loro completezza.86
 6 L’autorità di esecuzione può dispensare dal compilare il registro dei periodi di
 
 lavoro, di guida e di riposo secondo i capoversi 1 e 2 il conducente che esercita
@@ -1223,8 +1219,8 @@ infrazione delle prescrizioni sulla durata del lavoro, della guida e del riposo.
 corrispondente decisione di dispensa, la cui validità è limitata a un anno, menziona
 l’orario e il nome del conducente ed eventualmente del datore di lavoro; non può
 essere prorogata se, durante il periodo di dispensa, il conducente ha effettuato oltre
-20 corse all’infuori dell’orario.85
-Art. 16a86
+20 corse all’infuori dell’orario.87
+Art. 16a88
 
 Scaricamento di dati dall’odocronografo digitale
 
@@ -1236,6 +1232,27 @@ indipendenti devono provvedere affinché:
 84
 85
 86
+87
+88
+
+Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010
+(RU 2010 3239).
+Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011
+(RU 2011 3905).
+Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010
+(RU 2010 3239).
+Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
+Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
+(RU 2006 1689).
+Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010
+(RU 2010 3239).
+Introdotto dal n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+
+17
+
+822.221
+
+Tutela dei lavoratori
 
 a.
 
@@ -1260,20 +1277,6 @@ c.
 
 i dati della carta dell’azienda siano scaricati al più tardi ogni tre mesi, a partire
 dal primo giorno della registrazione;
-Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010
-(RU 2010 3239).
-Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 3239).
-Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
-(RU 2006 1689).
-Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010
-(RU 2010 3239).
-Introdotto dal n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-
-17
-
-822.221
-
-Tutela dei lavoratori
 
 d.
 
@@ -1313,7 +1316,14 @@ indirizzo e la loro data di nascita nonché l’eventuale numero dei libretti di
 
 volume delle merci trasportate o ad altre prestazioni che compromettono la sicurezza
 della circolazione stradale.
+
+18
+
+Ordinanza per gli autisti
+
 Art. 18
+
+822.221
 
 Obbligo d’informazione
 
@@ -1325,59 +1335,33 @@ informazioni necessarie all’applicazione della presente ordinanza e ai control
 cuzione di accedere all’azienda e di procedere ai necessari chiarimenti.
 3 I datori di lavoro e i conducenti indipendenti devono conservare per tre anni, ordinati
 
-per conducente, presso la sede dell’azienda:87
+per conducente, presso la sede dell’azienda:89
 a.
 
 i dischi dell’odocronografo (art. 14);
 
-b.88 tutti i dati scaricati sia dalla memoria dell’odocronografo digitale sia dalle
+b.90
+
+tutti i dati scaricati sia dalla memoria dell’odocronografo digitale sia dalle
 carte del conducente e dell’azienda e le rispettive copie di sicurezza (art. 16a);
 il termine di conservazione decorre dal momento in cui il pacchetto di dati è
 scaricato;
-87
-88
 
-18
-
-Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
-(RU 2006 1689).
-Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
-(RU 2006 1689).
-
-Ordinanza per gli autisti
-
-822.221
-
-c.89 i fogli settimanali del libretto di lavoro, prove equivalenti e i libretti di lavoro
+c.91 i fogli settimanali del libretto di lavoro, prove equivalenti e i libretti di lavoro
 riempiti (art. 15);
-d.90 il registro dei periodi di lavoro, di guida e di risposo (art. 16);
-e.91 eventuali decisioni di dispensa (art. 16 cpv. 6).
+d.92 il registro dei periodi di lavoro, di guida e di risposo (art. 16);
+e.93 eventuali decisioni di dispensa (art. 16 cpv. 6).
 4 Le succursali che dispongono di veicoli in maniera autonoma conservano questi
 
-documenti e questi dati nella propria sede.92
+documenti e questi dati nella propria sede.94
 5 Su richiesta, i documenti e i dati devono essere presentati o inviati all’autorità
 
-d’esecuzione nella forma richiesta da quest’ultima.93
+d’esecuzione nella forma richiesta da quest’ultima.95
 6 Le informazioni a scopo di ricerca o di statistica si fondano sulle disposizioni della
 
-legge federale del 19 giugno 199294 sulla protezione dei dati e dell’ordinanza del
-14 giugno 199395 relativa alla legge federale sulla protezione dei dati nonché della
-legge federale del 9 ottobre 199296 sulla statistica federale.97
-
-Sezione 5: Disposizioni speciali
-Art. 19
-
-Apprendisti conducenti di autocarri
-
-1 La durata quotidiana del lavoro dell’apprendista conducente di autocarri (art. 6 cpv.
-
-2 OAC98) non può superare 9 ore; il tempo dedicato ai corsi obbligatori d’apprendista
-è considerato tempo di lavoro. Il tempo di lavoro deve essere compreso tra le ore
-05.00 e le ore 22.00; i Cantoni possono prevedere eccezioni nell’interesse della
-formazione professionale. Il periodo di riposo giornaliero di cui all’articolo 9 capoverso 1 non può essere ridotto.99
-2 Gli apprendisti e gli istruttori sottostanno alle prescrizioni in materia di controllo
-conformemente all’articolo 15.
-3 Durante le corse di guida d’apprendista, l’istruttore deve:
+legge federale del 19 giugno 199296 sulla protezione dei dati e dell’ordinanza del
+14 giugno 199397 relativa alla legge federale sulla protezione dei dati nonché della
+legge federale del 9 ottobre 199298 sulla statistica federale.99
 
 89
 90
@@ -1391,14 +1375,10 @@ conformemente all’articolo 15.
 98
 99
 
-a.
-
-iscrivere le sue iniziali accanto al nome dell’apprendista sul disco dell’odocronografo;
-
-b.
-
-utilizzare un proprio disco; oppure
-
+Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
+(RU 2006 1689).
+Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
+(RU 2006 1689).
 Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
 (RU 2006 1689).
 Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
@@ -1412,19 +1392,41 @@ RS 235.1
 RS 235.11
 RS 431.01
 Introdotto dal n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
-RS 741.51
-Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
-(RU 2006 1689).
 
 19
 
 822.221
-c.
 
 Tutela dei lavoratori
 
+Sezione 5: Disposizioni speciali
+Art. 19
+
+Apprendisti conducenti di autocarri
+
+1 La durata quotidiana del lavoro dell’apprendista conducente di autocarri (art. 6 cpv.
+
+2 OAC 100 ) non può superare 9 ore; il tempo dedicato ai corsi obbligatori
+d’apprendista è considerato tempo di lavoro. Il tempo di lavoro deve essere compreso
+tra le ore 05.00 e le ore 22.00; i Cantoni possono prevedere eccezioni nell’interesse
+della formazione professionale. Il periodo di riposo giornaliero di cui all’articolo 9
+capoverso 1 non può essere ridotto.101
+2 Gli apprendisti e gli istruttori sottostanno alle prescrizioni in materia di controllo
+conformemente all’articolo 15.
+3 Durante le corse di guida d’apprendista, l’istruttore deve:
+
+a.
+
+iscrivere le sue iniziali accanto al nome dell’apprendista sul disco dell’odocronografo;
+
+b.
+
+utilizzare un proprio disco; oppure
+
+c.
+
 inserire la sua carta del conducente nella sede dell’odocronografo digitale
-riservata per il secondo conducente.100
+riservata per il secondo conducente.102
 
 4 Le corse di guida degli apprendisti sono pure considerate periodo di guida per
 
@@ -1447,6 +1449,21 @@ casalinghe, l’autorità di esecuzione stabilisce un numero di ore come base di
 del lavoro, nella misura in cui ciò s’imponga a causa dell’occupazione nella loro
 professione principale.
 
+100
+101
+
+RS 741.51
+Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
+(RU 2006 1689).
+102 Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
+(RU 2006 1689).
+
+20
+
+Ordinanza per gli autisti
+
+822.221
+
 Sezione 6: Disposizioni penali e perseguimento penale
 Art. 21
 
@@ -1454,13 +1471,10 @@ Disposizioni penali
 
 1 Chiunque viola le disposizioni sulla durata del lavoro, della guida, delle pause, del
 
-riposo e del tempo di disponibilità (art. 5–11) è punito con la multa.101
+riposo e del tempo di disponibilità (art. 5–11) è punito con la multa.103
 2 È punito con la multa chiunque viola le disposizioni sul controllo (art. 13–18), in
 
-particolare chi:102
-
-100
-
+particolare chi:104
 a.
 
 non tiene o non tiene correttamente i mezzi di controllo (art. 13), non se ne
@@ -1486,35 +1500,22 @@ e.
 utilizza carte difettose, contraffatte o non valide o non usa nessuna carta per
 l’odocronografo digitale;
 
-Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
-(RU 2006 1689).
-101 Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011
-(RU 2011 3905).
-102 Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2191).
-
-20
-
-Ordinanza per gli autisti
-
-822.221
-
 f.
 
 mette a disposizione di terzi la sua carta per l’odocronografo oppure ne utilizza una di cui non è il titolare;
 
 g.
 
-...103
+...105
 
 h.
 
 manipola l’intero sistema dell’odocronografo digitale in modo tale che i dati
-da esso forniti sono errati.104
+da esso forniti sono errati.106
 
 3 Chiunque contravviene agli obblighi o alle prescrizioni da osservare secondo le
 
-disposizioni speciali (art. 19 e 20) è punito con la multa.105
+disposizioni speciali (art. 19 e 20) è punito con la multa.107
 4 Il datore di lavoro che induce un conducente a commettere un atto punibile ai sensi
 
 della presente ordinanza oppure non glielo impedisce, nei limiti delle sue possibilità, è
@@ -1527,41 +1528,82 @@ Perseguimento penale
 1 Il perseguimento penale spetta ai Cantoni. Oltre al Cantone nel quale è stata com-
 
 messa l’infrazione è competente anche il Cantone che l’accerta.
+103
+104
+105
+106
+107
+
+Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011
+(RU 2011 3905).
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2191).
+Abrogata dal n. I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 2191).
+Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
+(RU 2006 1689).
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2191).
+
+21
+
+822.221
+
+Tutela dei lavoratori
+
 2 Il perseguimento penale deve essere portato a conoscenza dell’autorità di esecuzione
 
 del Cantone nel quale il veicolo è immatricolato.
 
 Sezione 7: Esecuzione
-Art. 23106
+Art. 23108
 
 Compiti dei Cantoni
 
 1 I Cantoni applicano la presente ordinanza e designano le autorità competenti per
 
 l’esecuzione nonché gli uffici competenti per il rilascio, la revoca e la dichiarazione di
-non validità delle carte di controllo.107
+non validità delle carte di controllo.109
 2 Il controllo dei periodi di riposo e di lavoro sulla strada e nelle aziende è retto
 
-dall’ordinanza del 28 marzo 2007108 sul controllo della circolazione stradale.109
-3 ...110
+dall’ordinanza del 28 marzo 2007110 sul controllo della circolazione stradale.111
+3 ...112
 4 Le autorità d’esecuzione approntano un elenco delle aziende aventi la sede sociale o
 
 una succursale nel Cantone. Esse tengono un elenco dei libretti di lavoro rilasciati a
 ciascuna azienda.
-103
-104
-105
-106
-107
+Art. 24
+
+Compiti della Confederazione
+
+1 Il DATEC113 può emanare istruzioni generali per l’esecuzione della presente ordi-
+
+nanza.
+2 Nel caso particolare, l’Ufficio federale delle strade114 può autorizzare, per motivi
+
+impellenti, deroghe a singole disposizioni.
+3 L’Ufficio federale delle strade, in conformità con le prescrizioni internazionali, fissa
+
+la forma e l’aspetto delle carte per l’odocronografo e li pubblica.115
+4 L’Amministrazione federale delle dogane è competente per il rilascio, la revoca e la
+
+dichiarazione di non validità delle carte per le officine.116
+5 L’Ufficio federale delle strade è competente per il rilascio, la revoca e la dichiara-
+
+zione di non validità delle carte del conducente e dell’azienda.117
+
 108
 109
 110
+111
+112
+113
+114
+115
+116
+117
 
-Abrogata dal n. I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 2191).
-Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
-(RU 2006 1689).
-Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2191).
+22
+
 Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
 (RU 2006 1689).
 Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011
@@ -1570,57 +1612,6 @@ RS 741.013
 Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
 (RU 2007 2191).
 Abrogato dal n. I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 2191).
-
-21
-
-822.221
-Art. 24
-
-Tutela dei lavoratori
-
-Compiti della Confederazione
-
-1 Il DATEC111 può emanare istruzioni generali per l’esecuzione della presente ordi-
-
-nanza.
-2 Nel caso particolare, l’Ufficio federale delle strade112 può autorizzare, per motivi
-
-impellenti, deroghe a singole disposizioni.
-3 L’Ufficio federale delle strade, in conformità con le prescrizioni internazionali, fissa
-
-la forma e l’aspetto delle carte per l’odocronografo e li pubblica.113
-4 L’Amministrazione federale delle dogane è competente per il rilascio, la revoca e la
-
-dichiarazione di non validità delle carte per le officine.114
-5 L’Ufficio federale delle strade è competente per il rilascio, la revoca e la dichiara-
-
-zione di non validità delle carte del conducente e dell’azienda.115
-
-Sezione 8: Disposizioni transitorie116
-Art. 25117
-1 Fino al 31 dicembre 2013, il periodo di riposo di cui all’articolo 11a può essere
-
-rinviato anche se il veicolo è equipaggiato con un odocronografo analogico.
-2 Fino al 31 dicembre 2013, il periodo di guida di cui all’articolo 11a non deve
-
-obbligatoriamente essere ridotto a 3 ore in caso di guida tra le 22.00 e le 6.00.
-Art. 26 a 28118
-
-Sezione 9: Entrata in vigore
-Art. 29
-La presente ordinanza entra in vigore il 1° ottobre 1995.
-
-111
-112
-113
-114
-115
-116
-117
-118
-
-22
-
 Nuova espr. giusta l’art. 1 n. 21 dell’O del 22 giu. 1998, in vigore dal 1° gen. 1998
 (RU 1998 1796).
 Nuova espr. giusta l’art. 1 n. 21 dell’O del 22 giu. 1998, in vigore dal 1° gen. 1998
@@ -1628,8 +1619,37 @@ Nuova espr. giusta l’art. 1 n. 21 dell’O del 22 giu. 1998, in vigore dal 1°
 Introdotto dal n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
 Introdotto dal n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
 Introdotto dal n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3905).
+
+Ordinanza per gli autisti
+
+822.221
+
+Sezione 8: Disposizioni transitorie118
+Art. 25119
+1 Fino al 31 dicembre 2013, il periodo di riposo di cui all’articolo 11a può essere
+
+rinviato anche se il veicolo è equipaggiato con un odocronografo analogico.
+2 Fino al 31 dicembre 2013, il periodo di guida di cui all’articolo 11a non deve
+
+obbligatoriamente essere ridotto a 3 ore in caso di guida tra le 22.00 e le 6.00.
+Art. 26 a 28120
+
+Sezione 9: Entrata in vigore
+Art. 29
+La presente ordinanza entra in vigore il 1° ottobre 1995.
+
+118
+
 Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010
 (RU 2010 3239).
-Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010
+119 Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° gen. 2010
 (RU 2010 3239).
-Abrogati dal n. I dell’O del 29 mar. 2006, con effetto dal 1° nov. 2006 (RU 2006 1689).
+120 Abrogati dal n. I dell’O del 29 mar. 2006, con effetto dal 1° nov. 2006 (RU 2006 1689).
+
+23
+
+822.221
+
+24
+
+Tutela dei lavoratori
