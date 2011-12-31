@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "764.100"
 title: "Wassernutzungsgesetz"
 lang: "de"
-version: "2008-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/764.100/versions/724/show_as_json"
+version: "2012-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/764.100/versions/1421/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1379"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Wassernutzungsgesetz
 
 (WnG)
 
-Vom 11.03.2008 (Stand 01.09.2008)
+Vom 11.03.2008 (Stand 01.01.2012)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -124,7 +124,9 @@ beschliesst:
 
 ###### § 13 Eintrag im Grundbuch
 
-<sup>1</sup> Die Konzessions- oder Bewilligungsbehörde kann Nutzungsrechte und Nebenbestimmungen im Grundbuch anmerken oder eintragen und nach Beendigung wieder löschen lassen.
+<sup>1</sup> Die Konzessions- oder Bewilligungsbehörde hat Nutzungsrechte und Nebenbestimmungen im Grundbuch anmerken und nach Beendigung wieder löschen zu lassen. \*
+
+<sup>2</sup> Nutzungsrechte können, sofern sie Art. 59 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte (Wasserrechtsgesetz, WRG) vom 22. Dezember 1916[^4] entsprechen, als Grundstücke in das Grundbuch aufgenommen werden. \*
 
 ###### § 14 Inbetriebnahme
 
@@ -324,7 +326,7 @@ beschliesst:
 
 <sup>3</sup> Die Verfolgungsverjährung beträgt 5 Jahre.
 
-<sup>4</sup> Im Übrigen finden die Bestimmungen des allgemeinen Teils des Schweizerischen Strafgesetzbuchs[^4] Anwendung.
+<sup>4</sup> Im Übrigen finden die Bestimmungen des allgemeinen Teils des Schweizerischen Strafgesetzbuchs[^5] Anwendung.
 
 ###### § 42 Strafverfahren
 
@@ -374,7 +376,7 @@ i.V. Ommerli
 
 *§ 13 vom Bund genehmigt am: 5. Juni 2008*
 
-*Inkrafttreten: 1. September 2008*[^5]
+*Inkrafttreten: 1. September 2008*[^6]
 
 2008 S. 208
 
@@ -383,15 +385,20 @@ i.V. Ommerli
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 11.03.2008 | 01.09.2008 | Erlass | Erstfassung | 2008 S. 208 |
+| 24.05.2011 | 01.01.2012 | § 13 Abs. 1 | geändert | 2011/6-07 |
+| 24.05.2011 | 01.01.2012 | § 13 Abs. 2 | eingefügt | 2011/6-07 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.03.2008 | 01.09.2008 | Erstfassung | 2008 S. 208 |
+| § 13 Abs. 1 | 24.05.2011 | 01.01.2012 | geändert | 2011/6-07 |
+| § 13 Abs. 2 | 24.05.2011 | 01.01.2012 | eingefügt | 2011/6-07 |
 
 [^1]: SR 721.80
 [^2]: SR 814.20
 [^3]: SR 210
-[^4]: SR 311.0
-[^5]: RRB vom 4. Juni 2008
+[^4]: SR 721.80
+[^5]: SR 311.0
+[^6]: RRB vom 4. Juni 2008
