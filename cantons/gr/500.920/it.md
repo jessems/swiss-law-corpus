@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.920"
 title: "Verordnung zum Psychiatrie-Organisationsgesetz"
 lang: "it"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/45599/it"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/45601/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8508"
 format: "pdf"
 ---
@@ -27,8 +27,10 @@ Art. 1
 I Dipartimenti competenti sono il Dipartimento di giustizia, sicurezza e Competenze 3)
 sanità per i sussidi secondo la legislazione sull'assicurazione malattia e
 sulla cura degli ammalati e il Dipartimento dell'economia pubblica e
-socialità per i sussidi secondo la legislazione sugli andicappati. Il Dipartimento di giustizia, sicurezza e sanità è inoltre competente per la vigilanza
-e per i sussidi del Cantone, in qualità di ente responsabile dei Servizi psichiatrici dei Grigioni.
+socialità per i sussidi secondo la legislazione sull'integrazione dei disabili.
+Il Dipartimento di giustizia, sicurezza e sanità è inoltre competente per la
+vigilanza e per i sussidi del Cantone, in qualità di ente responsabile dei
+Servizi psichiatrici dei Grigioni.
 2 .
 ... 5)
 
@@ -48,12 +50,14 @@ operativi del conto globale.
 1) Testo giusta DG del 13 dic. 2005; entra in vigore il 31 dic. 2005
 2) Testo giusta DG del 13 dic. 2005; entra in vigore il 31 dic. 2005
 3) Testo giusta DG del 13 dic. 2005; entra in vigore il 31 dic. 2005
-4) Testo giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
+4) Testo giusta art. 35b n. 2 dell'ordinanza della legge sulla cura degli ammalati,
+
+CSC 506.060; entrato in vigore il 1° gennaio 2012
 5) Abrogazione giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
 6) Testo giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
 7) Abrogazione giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
 
-1.1.2008
+1.1.2012
 
 1
 
@@ -129,7 +133,7 @@ rapporto annuale devono essere indicati i principali dati relativi alle
 
 2
 
-1.1.2008
+1.1.2012
 
 Ordinanza relativa alla legge sull'organizzazione della psichiatria
 
@@ -142,19 +146,10 @@ III.
 
 Procedura di allestimento del bilancio preventivo
 
-Art. 9
-1 1)
-Il preventivo dei Servizi psichiatrici dei Grigioni deve essere allestito Direttive per
-del
-secondo le direttive del Dipartimento di giustizia, sicurezza e sanità. La l'allestimento
-preventivo
-documentazione relativa al preventivo deve essere completata con tutti i
-dati relativi alle prestazioni e alle finanze, nonché con gli indicatori, che
-soddisfino i requisiti posti al controllo dei sussidi ai sensi della legge sulla
-gestione finanziaria.
-2
-Le direttive di preventivo del Dipartimento devono essere consegnate ai
-Servizi psichiatrici dei Grigioni entro il 30 aprile dell'anno precedente.
+Art.
+
+9 1)
+
 Art. 10 2)
 1
 I Servizi psichiatrici dei Grigioni devono inoltrare all'Ufficio dell'igiene Inoltro del
@@ -162,115 +157,75 @@ pubblica entro il 15 agosto il progetto di preventivo ed entro il 15 ottobre pre
 il preventivo per le singole contabilità indipendenti approvato dalla
 Commissione amministrativa.
 2
-Il Dipartimento di giustizia, sicurezza e sanità chiede il credito di
-preventivo per il sussidio del Cantone alle cliniche psichiatriche
-conformemente alla legislazione sulla cura degli ammalati e per il sussidio
-del Cantone quale ente responsabile, il Dipartimento dell'economia
-pubblica e socialità quello per il sussidio del Cantone ai centri abitativi e
-occupazionali conformemente alla legislazione sugli andicappati.
-Art. 11
-3)Qualora il Governo o il Gran Consiglio riducano il richiesto sussidio Eliminazione
-cantonale ai Servizi psichiatrici dei Grigioni rispetto all'importo risultante delle differenze
-dalla progetto di preventivo rispettivamente dal preventivo dei Servizi
-psichiatrici dei Grigioni, questi ultimi devono rielaborare il loro preventivo, per quanto sia possibile in base agli impegni assunti, dimostrando
-eventualmente in che misura il mandato di prestazioni non può essere
-adempiuto.
-2 4)
-Il Dipartimento di giustizia, sicurezza e sanità e il Dipartimento
-dell'economia pubblica e socialità devono in seguito chiedere al Governo
-se e in quali ambiti i mandati di prestazioni attribuiti dal Governo ai Ser1
+... 3)
+Art.
 
-1) Testo giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
+11 4)
+
+IV.
+
+Determinazione del sussidio cantonale
+
+Art. 12 5)
+1
+Il sussidio cantonale viene calcolato per le cliniche dall'Ufficio Calcolo del
+dell'igiene pubblica e per i pensionati e i laboratori dall'Ufficio del sussidio
+servizio sociale entro il 15 giugno dell'anno seguente.
+2 6)
+L'Ufficio dell'igiene pubblica e l'Ufficio del servizio sociale
+coordinano dal punto di vista temporale il calcolo dei sussidi.
+Art. 13
+1 .
+... 7)
+2
+… 8)
+3
+… 9)
+
+Risultato
+d'esercizio
+
+1) Abrogazione giusta art. 35b n. 2 dell'ordinanza della legge sulla cura degli
+
+ammalati, CSC 506.060; entrata in vigore il 1° gennaio 2012
 2) Testo giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
-3) Testo giusta DG del 13 dic. 2005; entra in vigore il 31 dic. 2005
-4) Testo giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
+3) Abrogazione giusta art. 35b n. 2 dell'ordinanza della legge sulla cura degli
 
-1.1.2008
+ammalati, CSC 506.060; entrata in vigore il 1° gennaio 2012
+4) Abrogazione giusta art. 35b n. 2 dell'ordinanza della legge sulla cura degli
+
+ammalati, CSC 506.060; entrata in vigore il 1° gennaio 2012
+5) Testo giusta DG del 13 dic. 2005; entra in vigore il 31 dic. 2005
+6) Introduzione giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
+7) Abrogazione giusta art. 35b n. 2 dell'ordinanza della legge sulla cura degli
+
+ammalati, CSC 506.060; entrata in vigore il 1° gennaio 2012
+8) Abrogazione giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
+9) Abrogazione giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
+
+1.1.2012
 
 3
 
 500.920
 
 Ordinanza relativa alla legge sull'organizzazione della psichiatria
-vizi psichiatrici dei Grigioni per le cliniche psichiatriche rispettivamente
-per i centri abitativi e occupazionali debbano essere adeguati. Qualora
-l'adeguamento non sia sufficiente per una copertura totale del credito,
-deve essere richiesto, per quanto necessario, un credito suppletivo.
-
-IV.
-Calcolo del
-sussidio
-
-Risultato
-d'esercizio
-
-Determinazione del sussidio cantonale
-
-Art. 12 1)
-1
-Il sussidio cantonale viene calcolato per le cliniche dall'Ufficio
-dell'igiene pubblica e per i pensionati e i laboratori dall'Ufficio del
-servizio sociale entro il 15 giugno dell'anno seguente.
-2 2)
-L'Ufficio dell'igiene pubblica e l'Ufficio del servizio sociale
-coordinano dal punto di vista temporale il calcolo dei sussidi.
-Art. 13
-1 3)
-Per calcolare il risultato d'esercizio in senso stretto delle cliniche
-psichiatriche occorre procedere secondo le direttive dell'ordinanza della
-legge sulla cura degli ammalati per le istituzioni di psichiatria dei bambini
-e degli adolescenti. Devono inoltre essere dedotte spese derivanti da una
-gestione aziendale non economica. Devono anche essere aggiunti ricavi
-non conseguiti, nella misura in cui avrebbero potuto essere realizzati con
-una gestione aziendale economica.
-2
-… 4)
-3
-… 5)
 
 Determinazione
 del sussidio
 
 Art. 14
 1 .
-... 6)
+... 1)
 2
 Il Governo stabilisce il sussidio del Cantone quale ente responsabile dei
 Servizi psichiatrici dei Grigioni sulla base del conto complessivo.
+Art.
 
-Anticipi
+15 2)
 
-1
-
-Art. 15
-Nell'ambito del credito approvato, il Cantone versa ai Servizi psichiatrici
-dei Grigioni anticipi fino al 100 percento del presumibile sussidio
-d'esercizio del Cantone per l'anno in corso (senza sussidio ai costi
-d'affitto).
-
-1) Testo giusta DG del 13 dic. 2005; entra in vigore il 31 dic. 2005
-2) Introduzione giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
-3) Testo giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
-4) Abrogazione giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
-5) Abrogazione giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
-6) Abrogazione giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
-
-4
-
-1.1.2008
-
-Ordinanza relativa alla legge sull'organizzazione della psichiatria
-
-500.920
-
-2
-Gli anticipi devono essere adeguati per quanto possibile alle necessità di
-liquidità dei Servizi psichiatrici dei Grigioni.
-
-Art. 15a 1)
-1
-Accantonamenti e
-Per coprire perdite incombenti devono essere creati accantonamenti.
+Art. 15a 3)
+Accantonamenti e 1 Per coprire perdite incombenti devono essere creati accantonamenti.
 riserve
 2
 Se fondi autorizzati nel preventivo per acquisti o progetti non vengono
@@ -280,21 +235,15 @@ Gli accantonamenti e le riserve vincolate devono essere dichiarati singolarmente
 destinazione e sciolti non appena sono venuti meno i presupposti per la
 gestione.
 
+Competenze
+
 V.
 
 Consuntivo
 
-Art. 16
-1
-Nel conto annuale del Cantone deve essere registrato possibilmente Registrazione del
-sussidio
-l'intero sussidio d'esercizio per l'anno in corso.
-2
-Se, sulla base delle necessità di liquidità dei Servizi psichiatrici dei
-Grigioni, fino alla fine dell'anno sono necessari minori anticipi rispetto al
-presumibile sussidio d'esercizio, la differenza deve essere addebitata al
-consuntivo quale importo transitorio nei limiti del credito approvato. I
-Servizi psichiatrici dei Grigioni sono tenuti a comunicare il presunto risultato contabile entro la fine di gennaio dell'anno seguente.
+Art.
+
+16 4)
 
 VI.
 
@@ -302,7 +251,7 @@ Gestione mobiliare ed immobiliare
 
 Art. 17
 1
-I Servizi psichiatrici dei Grigioni sono competenti per la sorveglianza Competenze
+I Servizi psichiatrici dei Grigioni sono competenti per la sorveglianza
 dello stato di edifici ed impianti, nonché per la loro manutenzione.
 2
 Il controllo dello stato degli edifici ed impianti, nonché la pianificazione
@@ -311,40 +260,44 @@ psichiatrici dei Grigioni e dall'Ufficio edile.
 2
 Per i lavori di ripristino, di risanamento e di modifica di edifici ed
 impianti è competente l'Ufficio edile.
-4 2)
+4 5)
 I dettagli della collaborazione vengono disciplinati tra l'Ufficio edile e
 i Servizi psichiatrici dei Grigioni in appendice al contratto d'affitto.
 
-1) Introduzione giusta DG del 13 dic. 2005; entra in vigore il 31 dic. 2005
-2) Testo giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
+1) Abrogazione giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
+2) Abrogazione giusta art. 35b n. 2 dell'ordinanza della legge sulla cura degli
 
-1.1.2008
+ammalati, CSC 506.060; entrata in vigore il 1° gennaio 2012
+3) Introduzione giusta DG del 13 dic. 2005; entra in vigore il 31 dic. 2005
+4) Abrogazione giusta art. 35b n. 2 dell'ordinanza della legge sulla cura degli
 
-5
+ammalati, CSC 506.060; entrata in vigore il 1° gennaio 2012
+5) Testo giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
 
-500.920
+4
 
-Contratti d'affitto
+1.1.2012
 
 Ordinanza relativa alla legge sull'organizzazione della psichiatria
 
+500.920
+
 Art. 17a 1)
-I contratti d'affitto tra i Servizi psichiatrici dei Grigioni e terzi con un
+I contratti d'affitto tra i Servizi psichiatrici dei Grigioni e terzi con un Contratti d'affitto
 canone d'affitto superiore ai 50 000 franchi annui devono essere sottoposti
 per approvazione al Dipartimento di giustizia, sicurezza e sanità prima
 della conclusione.
 
 VII.
-Entrata in vigore
 
 Disposizione finale
 
 Art. 18
-Le presenti disposizioni esecutive entrano in vigore con effetto retroattivo
+Le presenti disposizioni esecutive entrano in vigore con effetto retroattivo Entrata in vigore
 al 1° gennaio 2002.
 
 1) Introduzione giusta DG del 13 nov. 2007; entra in vigore il 1° gen. 2008
 
-6
+1.1.2012
 
-1.1.2008
+5
