@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.131.6"
 title: "Règlement transitoire d'exécution de la loi fédérale concernant l’adoption et la modification d’actes dans le cadre de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT) en matière de formation scolaire spéciale"
 lang: "fr"
-version: "2011-09-21"
-source: "https://www.lexfind.ch/tolv/63330/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/63332/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12068"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ Confédération et les cantons (RPT) en matière de
 formation scolaire spéciale (REFOSCOS)
 
 Etat au
-21 septembre 2011
+1er janvier 2012
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l’arrêté fédéral concernant la réforme de la péréquation financière et de la
@@ -557,21 +557,24 @@ Participation des
 parents
 
 Art. 379) 1Le montant de la participation équitable des parents aux frais de
-pension d’un interne s’élève à 16 francs par jour, et à 8 francs par repas
+pension d’un interne s’élève à 22 francs par jour, et à 11.50 francs par repas
 principal pour un externe.
-2
 
-En outre, lorsqu’un interne perçoit une allocation pour impotent (API) ainsi que
-la contribution aux frais de pension de la part de l’assurance-invalidité, les
 9)
 
 8
 
 er
 
-Teneur selon A du 2 avril 2008 (FO 2008 N° 20) avec effet rétroactif au 1 avril 2008
+Teneur selon A du 2 avril 2008 (FO 2008 N° 20) avec effet rétroactif au 1 avril 2008 et A du
+er
+16 novembre 2011 (FO 2011 N° 46) avec effet au 1 janvier 2012
 
 410.131.6
+2
+
+En outre, lorsqu’un interne perçoit une allocation pour impotent (API) ainsi que
+la contribution aux frais de pension de la part de l’assurance-invalidité, les
 représentants légaux en versent l’intégralité à l’établissement qui l’accueille, au
 pro rata du nombre de jours de présence effectifs de l’enfant en internat.
 
@@ -616,7 +619,6 @@ L’arrêté concernant l’orthophonie, du 2 février 200518), est modifié com
 Article premier19)
 Art. 220)
 Art. 3, note marginale (nouvelle)21)
-Art. 422)
 
 10)
 
@@ -642,13 +644,12 @@ Texte inséré dans ledit A
 Texte inséré dans ledit A
 21)
 Texte inséré dans ledit A
-22)
-Texte inséré dans ledit A
 11)
 
 9
 
 410.131.6
+Art. 422)
 5
 
 Le règlement concernant l’exercice des professions médicales et des autres
@@ -673,12 +674,14 @@ Le présent règlement entre en vigueur le 1er janvier 2008.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-23)
+22)
 
+Texte inséré dans ledit A
 RSN 801.100
+24)
 Texte inséré dans ledit R
 25)
 RSN 410.106
-24)
+23)
 
 10
