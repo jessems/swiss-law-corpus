@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "451.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/72862/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/72865/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14416"
 format: "pdf"
 ---
@@ -407,10 +407,25 @@ a) zum Schutz wichtiger Polizeigüter, namentlich zur Gefahrenabwehr;
 b) um eine strafbare Handlung zu verhindern oder aufzuklären.
 2 Die Informationen dürfen in einer elektronischen Datensammlung bearbeitet
 werden. Sie werden zwei Jahre nach der Speicherung gelöscht.
+Information der Öffentlichkeit
+Art. 39ter.49
+1 Die Polizei kann in Form von Meldungen ohne Nennung von Namen die
+Öffentlichkeit über Unfälle, Straftaten und Ereignisse von allgemeinem
+Interesse informieren.
+2
+Sie gibt bei Straftaten die Staatsangehörigkeit und das Alter von
+Tatverdächtigen bekannt, wenn nicht die Gefahr besteht, dass Betroffene
+identifiziert werden könnten.
+3
+Bei Strassenverkehrsdelikten werden die Staatsangehörigkeit und das Alter
+in der Regel nur bei schweren Widerhandlungen bekannt gegeben.
+4 Eine frühere Staatsangehörigkeit wird bekannt gegeben, wenn diese Angabe
+der Information über die Hintergründe der Tat dient.
 Gewahrsam
 a) Gründe und Dauer
-Art. 40.49
-1 Die Polizei kann eine Person vorübergehend in Gewahrsam nehmen, wenn
+Art. 40.50
+1
+Die Polizei kann eine Person vorübergehend in Gewahrsam nehmen, wenn
 diese sich oder andere ernsthaft und unmittelbar gefährdet und die
 Gefährdung nicht auf andere Weise abgewendet werden kann.
 2 Die Person darf nicht länger als unbedingt notwendig in Gewahrsam
@@ -419,13 +434,15 @@ Stunden dauern. Ist bei Fremdgefährdung anzunehmen, dass der Gewahrsam
 länger als 24 Stunden notwendig ist, beantragt die Polizei dem
 Zwangsmassnahmengericht spätestens 24 Stunden nach dem Freiheitsentzug
 die Verlängerung des Gewahrsams.
+
 3
+
 Das Zwangsmassnahmengericht kann den Gewahrsam auf längstens acht
 Tage verlängern.
+
 b) Verfahren
-Art. 41.50
-1
-Kommen vormundschaftliche Massnahmen in Betracht, meldet die Polizei
+Art. 41.51
+1 Kommen vormundschaftliche Massnahmen in Betracht, meldet die Polizei
 den Gewahrsam so bald als möglich dem Amtsarzt oder der
 Vormundschaftsbehörde des Wohnorts oder, bei Gefahr im Verzug, des
 Aufenthaltsorts der in Gewahrsam genommenen Person.
@@ -434,56 +451,54 @@ Die Polizei teilt der in Gewahrsam genommenen Person die Gründe mit,
 sobald diese ansprechbar ist, und protokolliert deren Stellungnahme. Auf
 Verlangen der in Gewahrsam genommenen Person benachrichtigt sie so bald
 als möglich einen Angehörigen oder eine andere von ihr bezeichnete Person.
-
 3
-
 Das Zwangsmassnahmengericht entscheidet so bald als möglich, spätestens
 drei Tage nach dem Freiheitsentzug, über den Antrag auf Verlängerung des
 Gewahrsams. Die in Gewahrsam genommene Person erhält Gelegenheit, zum
 Antrag Stellung zu nehmen. Das Zwangsmassnahmengericht kann
 gefährdeten Personen Gelegenheit zur Stellungnahme geben oder eine
 mündliche Verhandlung anordnen.
-
 c) Vollzug
-Art. 42.51
-1 Der Gewahrsam wird in geeigneten Räumen vollzogen.
-2
-Der Amtsarzt sorgt für die ärztliche Betreuung der in Gewahrsam
+Art. 42.52
+1
+Der Gewahrsam wird in geeigneten Räumen vollzogen.
+2 Der Amtsarzt sorgt für die ärztliche Betreuung der in Gewahrsam
 genommenen Person.
 d) Beendigung
-Art. 42bis.52
-1
-Die Polizei entlässt die in Gewahrsam genommene Person nach Anordnung
+Art. 42bis.53
+1 Die Polizei entlässt die in Gewahrsam genommene Person nach Anordnung
 des Zwangsmassnahmengerichtes oder wenn von ihr keine Gefährdung mehr
 ausgeht. Vorbehalten bleiben vormundschaftliche Anordnungen oder eine
-freiheitsentziehende strafprozessuale Zwangsmassnahme53.
+freiheitsentziehende strafprozessuale Zwangsmassnahme54.
 2 Sie informiert gefährdete Personen auf Verlangen über die Entlassung.
 3
 Der in Gewahrsam genommenen Person werden auf Verlangen Datum
 sowie Zeitpunkt des Beginns und des Endes des Gewahrsams bescheinigt.
 e) Überprüfung und Entschädigung
-Art. 42ter.54
-1 Die in Gewahrsam genommene Person kann durch die Anklagekammer
+Art. 42ter.55
+1
+Die in Gewahrsam genommene Person kann durch die Anklagekammer
 überprüfen lassen, ob die Anordnung des Gewahrsams rechtmässig und ob
 dieser aufgrund der Sachlage zum Zeitpunkt der Überprüfung begründet war.
-2 Ungesetzlicher oder unverschuldeter Freiheitsentzug gibt ihr Anspruch auf
+2
+Ungesetzlicher oder unverschuldeter Freiheitsentzug gibt ihr Anspruch auf
 Schadenersatz und Genugtuung gegenüber dem Staat. Wer den
 Entschädigungsfall vorsätzlich oder grobfahrlässig verursacht hat, kann
 gegenüber dem Staat ersatzpflichtig erklärt werden. Vorbehalten bleiben
-Ansprüche nach dem Verantwortlichkeitsgesetz. 55
+Ansprüche nach dem Verantwortlichkeitsgesetz. 56
 3 Das Gesuch um Überprüfung oder Entschädigung ist der Anklagekammer
 innert eines Jahres nach Entlassung aus dem Gewahrsam schriftlich und
 begründet einzureichen. Die Anklagekammer gibt dem zuständigen
-Departement56 Gelegenheit zur Stellungnahme. Sie kann eigene Erhebungen
+Departement57 Gelegenheit zur Stellungnahme. Sie kann eigene Erhebungen
 durchführen. Sie entscheidet aufgrund der Akten abschliessend.
 Wegweisung und Rückkehrverbot bei häuslicher Gewalt
 a) Gründe und Dauer
-Art. 43.57
+Art. 43.58
 1 Die Polizei kann eine Person, die andere Personen ernsthaft gefährdet, aus
 deren Wohnung und ihrer unmittelbaren Umgebung wegweisen sowie die
 Rückkehr für zehn Tage verbieten.
 b) Information
-Art. 43bis.58
+Art. 43bis.59
 1 Die Polizei informiert die weggewiesene Person schriftlich:
 a) auf welchen räumlichen Bereich sich Wegweisung und Rückkehrverbot
 beziehen;
@@ -493,35 +508,34 @@ d) über Beratungs- und Therapieangebote. Sie übermittelt Namen und
 Adresse der weggewiesenen Person einer Beratungsstelle. Sie weist die
 weggewiesene Person vorher darauf hin, dass sie die Übermittlung
 ablehnen kann.
-2
 
-Sie informiert die gefährdete Person über:
+2 Sie informiert die gefährdete Person über:
+
 1. den Inhalt der Wegweisungsverfügung;
 2. geeignete Beratungsstellen. Sie übermittelt Namen und Adresse der
 gefährdeten Person einer Beratungsstelle. Sie weist die gefährdete Person
 vorher darauf hin, dass sie die Übermittlung ablehnen kann;
 3. die Möglichkeit zur Anrufung des Zivilrichters.
+3 Kommen vormundschaftliche Massnahmen in Betracht, meldet die Polizei
 
-3
-
-Kommen vormundschaftliche Massnahmen in Betracht, meldet die Polizei
 die Wegweisung so bald als möglich der Vormundschaftsbehörde des
 Wohnorts oder, bei Gefahr im Verzug, des Aufenthaltsorts der betroffenen
 Personen.
 
 c) Vollzug
-
-Art. 43ter.59
+Art. 43ter.60
 1
 Die Polizei nimmt der weggewiesenen Person alle Schlüssel zur Wohnung
 ab.
 2 Die weggewiesene Person erhält Gelegenheit, die nötigen Gegenstände des
 persönlichen Bedarfs mitzunehmen. Sie bezeichnet eine Zustelladresse.
-3 Die Polizei kann die Einhaltung des Rückkehrverbots von sich aus
+3
+Die Polizei kann die Einhaltung des Rückkehrverbots von sich aus
 kontrollieren.
 d) Genehmigung
-Art. 43quater.60
-1 Die Polizei reicht dem Zwangsmassnahmengericht innert 24 Stunden eine
+Art. 43quater.61
+1
+Die Polizei reicht dem Zwangsmassnahmengericht innert 24 Stunden eine
 Abschrift der Verfügung zur Genehmigung ein, es sei denn, die
 weggewiesene Person verzichte schriftlich darauf. Das
 Zwangsmassnahmengericht prüft die Verfügung aufgrund der Akten. Es kann
@@ -531,7 +545,7 @@ nicht erfüllt sind. Es begründet seinen Entscheid summarisch und eröffnet ihn
 den Betroffenen so bald als möglich, spätestens drei Tage nach der
 Wegweisung. Der Entscheid ist abschliessend.
 e) Verlängerung
-Art. 43quinquies. 61
+Art. 43quinquies. 62
 1
 Hat die gefährdete Person innert sieben Tagen nach Wegweisung beim
 Zivilrichter um Anordnung von Schutzmassnahmen ersucht, verlängert sich
@@ -542,8 +556,7 @@ Der Zivilrichter informiert die Polizei unverzüglich über den Eingang des
 Gesuchs. Die Polizei teilt die Verlängerung den Betroffenen mit.
 Körperlicher Zwang
 Art. 44.
-1
-Körperlicher Zwang darf nur angewendet werden, wenn er unmittelbar
+1 Körperlicher Zwang darf nur angewendet werden, wenn er unmittelbar
 geboten ist und weniger schwerwiegende Mittel sich nicht eignen.
 Waffengebrauch
 a) im allgemeinen
@@ -568,6 +581,7 @@ e) ein unmittelbar drohendes schweres Verbrechen an Einrichtungen
 verhindert werden kann, von denen bei Beschädigungen eine besondere
 Gefahr für die Allgemeinheit ausgeht.
 Schutz privater Ansprüche
+
 a) im allgemeinen
 Art. 47.
 1 Die Polizei kann ausnahmsweise zum Schutz privater Ansprüche
@@ -579,9 +593,7 @@ Art. 48.
 Unmündiger oder Entmündigter, der sich der elterlichen oder
 vormundschaftlichen Aufsicht entzieht, polizeilich zugeführt wird.
 2 Wenn Gefahr in Verzug ist, kann die Polizei auf Antrag unmittelbar
-
 handeln.
-
 Hilfeleistung
 Art. 49.
 1 Die Polizei leistet einem durch ihren Einsatz Verletzten Hilfe und Beistand.
@@ -593,22 +605,22 @@ Art. 50.
 zu einer zumutbaren Hilfeleistung verpflichten.
 2 Der Staat oder die Gemeinde haftet ohne Rücksicht auf ein Verschulden
 ihrer Organe für den Schaden, den Private bei der Hilfeleistung erleiden. Die
-Vorschriften des Verantwortlichkeitsgesetzes62 werden sachgemäss
+Vorschriften des Verantwortlichkeitsgesetzes63 werden sachgemäss
 angewendet.
 Überwachung des Fernmeldeverkehrs
-Art. 50bis.63
-1
-Der Kommandant der Kantonspolizei kann im Rahmen von Art. 3a des
+Art. 50bis.64
+1 Der Kommandant der Kantonspolizei kann im Rahmen von Art. 3a des
 Bundesgesetzes betreffend die Überwachung des Post- und
-Fernmeldeverkehrs vom 6. Oktober 200064 eine Überwachung des
-Fernmeldeverkehrs anordnen, um eine vermisste Person zu finden65.
+Fernmeldeverkehrs vom 6. Oktober 200065 eine Überwachung des
+Fernmeldeverkehrs anordnen, um eine vermisste Person zu finden66.
 2 Für Personen, die ab der Stadt St.Gallen vermisst werden, steht diese
 Befugnis dem Kommandanten der Stadtpolizei St.Gallen zu.
-Art. 50ter.66
+Art. 50ter.67
 Privatdetektive
 Art. 51.
-1 Wer sich gewerbsmässig als Privatdetektiv betätigt, bedarf einer
-Bewilligung des zuständigen Departementes67.
+1
+Wer sich gewerbsmässig als Privatdetektiv betätigt, bedarf einer
+Bewilligung des zuständigen Departementes68.
 2
 Die Bewilligung wird natürlichen Personen erteilt, die handlungsfähig sind
 und nach Vorleben und Ausbildung für eine einwandfreie Berufsausübung
@@ -616,10 +628,11 @@ hinreichend Gewähr bieten.
 3
 Die Bewilligung wird entzogen, wenn die Voraussetzungen zur Erteilung
 nicht mehr bestehen.
-4 Die Regierung 68 regelt die Einzelheiten durch Verordnung69.
+4 Die Regierung 69 regelt die Einzelheiten durch Verordnung70.
 Bewachungsunternehmen
-Art. 51bis.70
-1 Wer gewerbsmässig Bewachungsaufträge erfüllt oder andere Ordnungs- und
+Art. 51bis.71
+1
+Wer gewerbsmässig Bewachungsaufträge erfüllt oder andere Ordnungs- und
 Sicherheitsaufgaben ausübt, bedarf einer Bewilligung des Polizeikommandos.
 2
 Die Bewilligung wird erteilt, wenn:
@@ -636,41 +649,42 @@ Art. 52.
 1
 Wer polizeiliche Massnahmen verursacht, kann zum Ersatz der Kosten
 verpflichtet werden.
-2 Die Regierung 71 regelt durch Verordnung die Vergütung für Einsätze der
+
+2
+
+Die Regierung 72 regelt durch Verordnung die Vergütung für Einsätze der
 Kantonspolizei, insbesondere für:
 a) den Ordnungsdienst bei privaten Veranstaltungen,
 b) den besonderen Schutz Privater,
 c) Tatbestandsaufnahme und Ermittlung im Strafverfahren,
 d) die Suche nach vermissten Personen.
+
 Gästekontrolle
-Art. 52bis.72
+Art. 52bis.73
 1 In Beherbergungsbetrieben sind übernachtende Gäste zum vollständigen
 und wahrheitsgetreuen Ausfüllen des Hotelmeldescheins aufzufordern. Für
 Gästegruppen genügt die Teilnehmerliste des Veranstalters.
-
-2
-
-Hotelmeldeschein und Listen von Gästegruppen sind während fünf Jahren
+2 Hotelmeldeschein und Listen von Gästegruppen sind während fünf Jahren
 aufzubewahren und der Polizei auf Verlangen herauszugeben.
 
 V. Schlussbestimmungen
 Änderung bisherigen Rechts
 a) Verantwortlichkeitsgesetz
-Art. 53. 73
+Art. 53. 74
 b) Gesetz über die Verhütung und Bekämpfung des Alkoholmissbrauchs
-Art. 54. 74
+Art. 54. 75
 c) Einführungsgesetz zum Schweizerischen Strafgesetzbuch
-Art. 55. 75
+Art. 55. 76
 d) Gesetz über die Verwaltunsrechtspflege
-Art. 56. 76.
+Art. 56. 77.
 e) Gesetz über die Strafrechtspflege
-Art. 57. 77
+Art. 57. 78
 Aufhebung bisherigen Rechts
 Art. 58.
 1 Es werden aufgehoben:
-a) das Gesetz über die Kantonspolizei vom 9. August 1954 78;
+a) das Gesetz über die Kantonspolizei vom 9. August 1954 79;
 b) Art. 52, 53, 55 bis 57, 133 und 163 des Organisationsgesetzes vom 29.
-Dezember 194779;
+Dezember 194780;
 Übergangsbestimmung
 Art. 59.
 1
@@ -678,7 +692,7 @@ Die im Kantonsgebiet tätigen Privatdetektive haben innert eines Jahres nach
 Vollzugsbeginn dieses Gesetzes eine Bewilligung einzuholen.
 Vollzugsbeginn
 Art. 60.
-1 Die Regierung 80 bestimmt den Vollzugsbeginn dieses Gesetzes.
+1 Die Regierung 81 bestimmt den Vollzugsbeginn dieses Gesetzes.
 
 1 nGS 15-69; nGS 29-22; nGS 37-61. Vom Grossen Rat erlassen am
 27. Februar 1980; nach unbenützter Referendumsfrist rechtsgültig geworden
@@ -700,7 +714,9 @@ nGS 43-65; V. Nachtrag vom 18. September 2008, nGS 44-16; Abschnitt II
 Ziff. 3 des IV. Nachtrags zum GerG vom 1. Juni 2008, nGS 44-52 (sGS
 941.1); Art. 44 DSG vom 20. Januar 2009, nGS 44-37 (sGS 142.1); VI.
 Nachtrag vom 28. Juli 2009, nGS 44-111; Art. 79 EG-StPO vom 3. August
-2010, nGS 45-102 (sGS 962.1).
+2010, nGS 45-102 (sGS 962.1); VIII. Nachtrag vom 29. November 2011,
+
+nGS 47-17.
 2 ABl 1979, 855.
 3 nGS 25-61 (sGS 111.1).
 4 Fassung gemäss NG.
@@ -713,7 +729,6 @@ Nachtrag vom 28. Juli 2009, nGS 44-111; Art. 79 EG-StPO vom 3. August
 11 StP, sGS 962.1, und VV dazu, sGS 962.11.
 12 SR 741; sGS 711.
 13 Art. 8 PV, sGS 451.11.
-
 14 Fassung gemäss II. NG.
 15 Art. 3 PV, sGS 451.11.
 16 Art. 47 ff. PV, sGS 451.11.
@@ -750,36 +765,50 @@ Nachtrag vom 28. Juli 2009, nGS 44-111; Art. 79 EG-StPO vom 3. August
 46 Aufgehoben durch III. NG zum VRP.
 47 Geändert durch Datenschutzgesetz.
 48 Eingefügt durch III. Nachtrag.
-49 Geändert durch EG-StPO, sGS 962.1.
+49 Eingefügt durch VIII. Nachtrag.
 50 Geändert durch EG-StPO, sGS 962.1.
-51 Geändert durch V. Nachtrag zur VRP.
-52 Geändert durch EG-StPO, sGS 962.1.
-53 Art. 212 ff. der Schweizerischen Strafprozessordnung vom 5. Oktober
+51 Geändert durch EG-StPO, sGS 962.1.
+52 Geändert durch V. Nachtrag zur VRP.
+53 Geändert durch EG-StPO, sGS 962.1.
+54 Art. 212 ff. der Schweizerischen Strafprozessordnung vom 5. Oktober
 2007 (SR 312.0; abgekürzt StPO).
-54 Eingefügt durch II. NG.
-55 sGS 161.1.
-56 Sicherheits- und Justizdepartement; Art. 26 Bst. c GeschR, sGS 141.3.
-57 Fassung gemäss II. NG.
-58 Geändert durch IV. Nachtrag zum GerG; in Vollzug ab 1. Juli 2008.
-59 Eingefügt durch II. NG
-60 Geändert durch EG-StPO, sGS 962.1.
-61 Eingefügt durch II. NG.
-62 sGS 161.1.
-63 Fassung gemäss V. Nachtrag.
-64 SR 780.1.
-65 Art. 12 Bst. f dieses Erlasses.
-66 Aufgehoben durch V. Nachtrag.
-67 Sicherheits- und Justizdepartement; Art. 26 Bst. d GeschR, sGS 141.3.
-68 Fassung gemäss NG.
-69 Privatdetektivverordnung, sGS 451.13.
-70 Eingefügt durch III. Nachtrag.
-71 Fassung gemäss NG.
-72 Fassung gemäss IV. Nachtrag.
-73 Überholt durch II. NG zum VG, nGS 35-35 (sGS 161.1).
-74 Überholt durch Art. 15 lit. a des Suchtgesetzes, sGS 311.2.
-75 Überholt durch Art. 19 UeStG, sGS 921.1.
-76 Überholt durch III. NG zum VRP, nGS 31-27, (sGS 951.1
-77 Überholt durch Art. 346 StP, sGS 962.1.
-78 nGS 12-39 (sGS 451.1).
-79 nGS 16-52 (sGS 151.1).
-80 Fassung gemäss NG.
+55 Eingefügt durch II. NG.
+56 sGS 161.1.
+57 Sicherheits- und Justizdepartement; Art. 26 Bst. c GeschR, sGS 141.3.
+58 Fassung gemäss II. NG.
+59 Geändert durch IV. Nachtrag zum GerG; in Vollzug ab 1. Juli 2008.
+60 Eingefügt durch II. NG
+61 Geändert durch EG-StPO, sGS 962.1.
+62 Eingefügt durch II. NG.
+63 sGS 161.1.
+64 Fassung gemäss V. Nachtrag.
+65 SR 780.1.
+66 Art. 12 Bst. f dieses Erlasses.
+67 Aufgehoben durch V. Nachtrag.
+68 Sicherheits- und Justizdepartement; Art. 26 Bst. d GeschR, sGS 141.3.
+69 Fassung gemäss NG.
+70 Privatdetektivverordnung, sGS 451.13.
+
+71
+72
+73
+74
+75
+76
+77
+78
+79
+80
+81
+
+Eingefügt durch III. Nachtrag.
+Fassung gemäss NG.
+Fassung gemäss IV. Nachtrag.
+Überholt durch II. NG zum VG, nGS 35-35 (sGS 161.1).
+Überholt durch Art. 15 lit. a des Suchtgesetzes, sGS 311.2.
+Überholt durch Art. 19 UeStG, sGS 921.1.
+Überholt durch III. NG zum VRP, nGS 31-27, (sGS 951.1
+Überholt durch Art. 346 StP, sGS 962.1.
+nGS 12-39 (sGS 451.1).
+nGS 16-52 (sGS 151.1).
+Fassung gemäss NG.
