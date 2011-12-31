@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "215.31"
 title: "Verordnung über die amtliche Vermessung"
 lang: "de"
-version: "2009-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/215.31/versions/106/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/215.31/versions/902/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20758"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die amtliche Vermessung
 
-Vom 1. März 2005 (Stand 1. Januar 2009)
+Vom 1. März 2005 (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -144,7 +144,7 @@ beschliesst:
 <sup>1</sup> Die Nachführungsstellen haben Anspruch auf alle Informationen, die für die Nachführung benötigt werden. Es melden namentlich
 
 - a) die gemeindlichen Baubehörden: Bau- und Abbruchbewilligungen, sowie deren Verfall wegen Nichtbenützung, Bauabnahmen sowie Veränderungen an Gemeindestrassen;
-- b) das Kantonsforstamt: Waldfeststellungen, Aufforstungen, Rodungen und Änderungen im Waldwegnetz;
+- b) \* das Amt für Wald und Wild: Waldfeststellungen, Aufforstungen, Rodungen und Änderungen im Waldwegnetz;
 - c) das Tiefbauamt: Bauliche Veränderungen an öffentlichen Gewässern und Kantonsstrassen;
 - d) die Werkeigentümer: oberirdische Starkstromleitungen sowie Rohrleitungen gemäss der Bundesgesetzgebung;
 - e) \* das Grundbuch- und Vermessungsamt: die Eintragung von Grenzmutationen im Grundbuch.
@@ -232,6 +232,7 @@ GS 28, 321
 | 29.08.2006 | 01.01.2007 | § 21 Abs. 1 | geändert | GS 28, 771 |
 | 03.06.2008 | 01.01.2009 | § 10 Abs. 3 | aufgehoben | GS 29, 947 |
 | 03.06.2008 | 01.01.2009 | § 10<sup>bis</sup> | eingefügt | GS 29, 947 |
+| 08.03.2011 | 01.01.2012 | § 16 Abs. 1, b) | geändert | GS 31,71 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -246,6 +247,7 @@ GS 28, 321
 | § 10<sup>bis</sup> | 03.06.2008 | 01.01.2009 | eingefügt | GS 29, 947 |
 | § 11 Abs. 1 | 29.08.2006 | 01.01.2007 | geändert | GS 28, 771 |
 | § 13 Abs. 1 | 29.08.2006 | 01.01.2007 | geändert | GS 28, 771 |
+| § 16 Abs. 1, b) | 08.03.2011 | 01.01.2012 | geändert | GS 31,71 |
 | § 16 Abs. 1, e) | 29.08.2006 | 01.01.2007 | geändert | GS 28, 771 |
 | § 20 Abs. 3 | 29.08.2006 | 01.01.2007 | geändert | GS 28, 771 |
 | § 21 Abs. 1 | 29.08.2006 | 01.01.2007 | geändert | GS 28, 771 |
