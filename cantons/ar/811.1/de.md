@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "811.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/811.1/versions/493/show_as_json"
+version: "2012-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/811.1/versions/586/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2536"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesundheitsgesetz
 
-vom 25.11.2007 (Stand 01.01.2011)
+vom 25.11.2007 (Stand 01.01.2012)
 
 Die Stimmberechtigten von Appenzell Ausserrhoden,
 
@@ -29,13 +29,15 @@ beschliessen:
 
 <sup>2</sup> Es regelt die gesundheitsrelevanten Tätigkeiten der natürlichen und juristischen Personen des privaten und des öffentlichen Rechts.
 
+<sup>2<sup>bis</sup></sup> Es legt die Grundsätze für die Planung und die Gewährleistung der Versorgung der Bevölkerung durch Spitäler und ähnliche Institutionen des Gesundheitswesens fest. [^2] \*
+
 <sup>3</sup> Soweit nicht besondere Vorschriften bestehen, gilt es für den gesamten Gesundheitsbereich des Kantons und der Gemeinden.
 
 ###### Art. 2 Selbstverantwortung
 
 <sup>1</sup> Jede Person trägt im Umfang ihrer Fähigkeiten und Möglichkeiten Verantwortung für die eigene Gesundheit. Das öffentliche Gesundheitswesen unterstützt die Selbstverantwortung.
 
-# (2.) II. Aufgaben von Kanton und Gemeinden[^2]
+# (2.) II. Aufgaben von Kanton und Gemeinden[^3]
 
 ###### Art. 3 Gemeinsamer Grundauftrag
 
@@ -43,20 +45,22 @@ beschliessen:
 
 <sup>2</sup> Sie tragen bei der Erfüllung ihrer Aufgaben der Gesundheit der Bevölkerung Rechnung und unterstützen die Schaffung von Lebensbedingungen, die der Gesundheit zuträglich sind.
 
-<sup>3</sup> Sie finanzieren die spitalexterne Kranken- und Gesundheitspflege leistungsbezogen gemeinsam.[^3]
+<sup>3</sup> Sie finanzieren die spitalexterne Kranken- und Gesundheitspflege leistungsbezogen gemeinsam.[^4]
 
 ###### Art. 4 Aufgaben des Kantons
 
 <sup>1</sup> Der Kanton:
 
 - a) Stellt die ambulante und stationäre Gesundheitsversorgung einschliesslich der Rettungsdienste sicher, soweit nicht die Gemeinden zuständig sind;
+- a<sup>bis</sup>) \* finanziert insbesondere die stationäre medizinische Versorgung sowie die Akut- und Übergangspflege;
 - b) sorgt für die Gesundheitsförderung und Prävention;
 - c) fördert die Zusammenarbeit zwischen öffentlichen und privaten Einrichtungen im Kanton und in der Region und koordiniert die Tätigkeiten auf dem Gebiet des Gesundheitswesens;
 - d) regelt die Rechte der Patientinnen und Patienten;
 - e) beaufsichtigt die Gesundheitsfachpersonen;
 - f) legt die Rechte und Pflichten der Gesundheitsfachpersonen fest;
 - g) beaufsichtigt die Institutionen des Gesundheitswesens;
-- h) legt die Aufgaben des Spitalverbunds fest;
+- h) \* …
+- h<sup>bis</sup>) \* plant und regelt nach den Vorgaben des Bundes die Leistungen der Spitäler und ähnlicher Institutionen stationärer medizinischer und pflegerischer Versorgung.
 - i) leistet im Bereich der spitalexternen Kranken- und Gesundheitspflege maximal einen Drittel an die anerkannten ungedeckten Kosten, fördert die Aus-, Fort- und Weiterbildung und unterstützt kantonale Dachorganisationen. Das Nähere regelt die Verordnung;
 - j) überwacht das Heilmittelwesen;
 - k) nimmt die gesundheitspolizeilichen Aufgaben wahr;
@@ -89,21 +93,26 @@ beschliessen:
 <sup>1</sup> Der Kantonsrat:
 
 - a) genehmigt den Gesundheitsbericht;
-- b) bestimmt den Globalkredit des Spitalverbundes;
-- c) nimmt Kenntnis vom Geschäftsplan des Spitalverbundes.
+- b)–c) \* …
+- d) \* nimmt Kenntnis von der Spitalplanung und der Pflegeheimplanung;
+- e) \* bewilligt im Voranschlag oder durch besondere Beschlüsse, unter Vorbehalt der Finanzkompetenzen der Stimmberechtigten, Kredite für die Leistungen, den Betrieb oder die Investitionen der Spitäler und ähnlicher Institutionen des Gesundheitswesens, die Spital- und Pflegeleistungen erbringen;
+- f) \* nimmt im Rechenschaftsbericht Kenntnis von den Berichten der Spitäler und ähnlicher Institutionen des Gesundheitswesens, soweit sie vereinbarte Leistungen erbringen;
+- g) \* hat die Oberaufsicht über die Gesundheitsversorgung, die Gesundheitsförderung und die Prävention.
 
 ###### Art. 7 Regierungsrat
 
 <sup>1</sup> Der Regierungsrat:
 
 - a) Übt die Aufsicht über das Gesundheitswesen aus;
-- b) erlässt im Rahmen seiner verfassungsmässigen Zuständigkeiten Verordnungen und schliesst Vereinbarungen ab;[^4]
-- c) befindet über die Gesundheitsplanung und den Gesundheitsbericht sowie die Spital- und Pflegebettenplanung gemäss Bundesgesetz über die Krankenversicherung[^5];
-- d) erteilt Leistungsaufträge an Spitäler und Kliniken sowie andere Institutionen des Gesundheitswesens, soweit dazu nicht das Departement Gesundheit zuständig ist, und regelt deren Finanzierung;
-- e) wählt den Gesundheitsrat, die Ethikkommission und die Heimkommission;
-- f) wählt die Direktorin oder den Direktor und die übrigen Mitglieder der Geschäftsleitung des Spitalverbundes;
+- b) erlässt im Rahmen seiner verfassungsmässigen Zuständigkeiten Verordnungen und schliesst Vereinbarungen ab;[^5]
+- c) \* befindet über die Gesundheitsplanung und den Gesundheitsbericht;
+- c<sup>bis</sup>) \* bestimmt über die Spital- und die Pflegeheimplanung sowie über die Spitalliste und die Pflegeheimliste;
+- d) \* erteilt Leistungsaufträge an Spitäler und ähnliche Institutionen des Gesundheitswesens und regelt deren Finanzierung;
+- e) \* wählt den Gesundheitsrat sowie die Ethikkommission;
+- f) \* …
 - g) bezeichnet Amtsärztinnen oder Amtsärzte;
 - h) kann im Rahmen der Aufgaben des Kantons Organisations- und Qualitätsvorschriften erlassen oder entsprechende Verbandsrichtlinien verbindlich erklären.
+- i) \* legt nach Massgabe des Bundesgesetzes über die Krankenversicherung[^6] den für die Kantonseinwohnerinnen und -einwohner geltenden kantonalen Anteil zur Abgeltung der stationären Leistungen fest.
 
 ###### Art. 8 Departement Gesundheit
 
@@ -111,14 +120,24 @@ beschliessen:
 
 <sup>2</sup> Auf dem Gebiet des Gesundheitswesens erfüllt es alle Aufgaben, die nicht ausdrücklich einem anderen Organ zugewiesen sind, insbesondere:
 
-- a) Den Vollzug der internationalen Vereinbarungen, des Bundesrechts, der interkantonalen Vereinbarungen;
+- a) den Vollzug der internationalen Vereinbarungen, des Bundesrechts, der interkantonalen Vereinbarungen;
 - b) die Erstellung der Gesundheitsplanung zuhanden von Regierungsrat und Kantonsrat;
 - c) die Koordination sämtlicher Tätigkeiten auf dem Gebiet des Gesundheitswesens;
-- d) die Aufsicht über den Spitalverbund;
+- d) \* die Aufsicht über die Spitäler und ähnliche Institutionen;
 - e) die Aufsicht und Beratung im Bereich der Alters- und Pflegeheime und der spitalexternen Kranken- und Gesundheitspflege;
-- f) die Bezeichnung der Praxen und Spitäler, die zu Schwangerschaftsabbrüchen im Sinn des Schweizerischen Strafgesetzbuches[^6] berechtigt sind.
+- e<sup>bis</sup>) \* die Aufsicht über die Gesundheitsfachpersonen und die übrigen Institutionen des Gesundheitswesens;
+- f) die Bezeichnung der Praxen und Spitäler, die zu Schwangerschaftsabbrüchen im Sinn des Schweizerischen Strafgesetzbuches[^7] berechtigt sind.
 
-<sup>3</sup> Mittels Leistungsvereinbarungen kann das Departement Gesundheit Vollzugsaufgaben an öffentliche oder private Leistungserbringerinnen und -erbringer übertragen. Näheres dazu regelt die Verordnung.
+<sup>3</sup> Im Bereich der stationären Versorgung durch Spitäler und ähnliche Institutionen des Gesundheitswesens obliegt dem Departement zudem: \*
+
+- a) \* die Spital- und Pflegeheimplanung sowie die Spital- und Pflegeheimliste nach dem Bundesgesetz über die Krankenversicherung zuhanden des Regierungsrates zu erstellen;
+- b) \* Leistungsaufträge an Spitäler und ähnliche Institutionen des Gesundheitswesens zu erteilen, soweit der Regierungsrat das Departement damit beauftragt;
+- c) \* regelmässig zu überprüfen, wie die Spitäler und ähnlichen Institutionen des Gesundheitswesens die vereinbarten Leistungen erbringen, und darüber dem Regierungsrat Bericht zu erstatten;
+- d) \* die Sicherheit und Wirksamkeit der stationären medizinischen Versorgung und Pflege zu überprüfen;
+- e) \* die Einhaltung der Regeln über das Controlling bei den Leistungserbringern zu überwachen;
+- f) \* die Festlegung des für ausserkantonale Behandlungen nach Art. 41 Abs. 1<sup>bis</sup> des Bundesgesetzes über die Krankenversicherung[^8] geltenden Referenztarifs.
+
+<sup>4</sup> Mittels Leistungsvereinbarungen kann das Departement Gesundheit Vollzugsaufgaben an öffentliche oder private Leistungserbringer übertragen. Näheres dazu regelt die Verordnung. \*
 
 ###### Art. 9 Gesundheitsrat
 
@@ -146,11 +165,7 @@ beschliessen:
 
 <sup>5</sup> Die Ethikkommission kann weitere Fachleute beiziehen.
 
-###### Art. 11 Heimkommission
-
-<sup>1</sup> Die Heimkommission berät das Departement Gesundheit in Belangen des Heimwesens.
-
-<sup>2</sup> Sie besteht aus höchstens sieben Mitgliedern. Den Vorsitz führt die Departementsvorsteherin oder der Departementsvorsteher.
+###### Art. 11 \* …
 
 # (4.) IV. Gesundheitsplanung und Gesundheitsbericht
 
@@ -164,6 +179,8 @@ beschliessen:
 - b) enthält die Grundsätze zur Gesundheitsförderung und zur Verhütung von Krankheiten und Unfällen;
 - c) koordiniert die Tätigkeiten der verschiedenen Bereiche des Gesundheitswesens;
 - d) evaluiert Qualität und Wirksamkeit der erbrachten Leistungen hinsichtlich der Gesundheitsbedürfnisse und der Ziele der Gesundheitspolitik.
+
+<sup>3</sup> Der Regierungsrat koordiniert die Spital- und Pflegeheimplanung nach Art. 52b mit der Gesundheitsplanung und dem Gesundheitsbericht. \*
 
 ###### Art. 13 Statistik und Mitwirkung
 
@@ -242,7 +259,7 @@ beschliessen:
 
 <sup>3</sup> Sterbenden soll eine würdevolle Sterbebegleitung zukommen und ein würdevolles Abschiednehmen ermöglicht werden. Spitäler und Heime sorgen dafür, dass Sterbende von ihren Angehörigen begleitet werden können.
 
-###### Art. 23 Information
+###### Art. 23 Information und Datenschutz \*
 
 <sup>1</sup> Patientinnen und Patienten haben Anspruch darauf, in einer geeigneten, verständlichen und der Situation angepassten Weise über ihren Gesundheitszustand informiert zu werden. Die Information umfasst den Befund, die Art, den Zweck, die Modalitäten, die Risiken der in Frage kommenden diagnostischen oder therapeutischen Massnahmen und der Unterlassung einer derartigen Massnahme sowie die Übernahme der Kosten durch die Versicherung.
 
@@ -251,6 +268,8 @@ beschliessen:
 <sup>3</sup> Das Einsichtsrecht steht auch Personen zu, die die Patientinnen und Patienten gesetzlich vertreten. Vorbehalten bleibt eine andere Instruktion von urteilsfähigen Patientinnen und Patienten.
 
 <sup>4</sup> Musste in einer Notfallsituation eine genügende Information unterbleiben, wird sie so bald als möglich nachgeholt.
+
+<sup>5</sup> Im Übrigen gilt für die Bearbeitung von Daten von Patientinnen und Patienten durch öffentliche Institutionen des Gesundheitswesens das Datenschutzgesetz[^9]. Für die Datenbearbeitung durch private Institutionen des Gesundheitswesens und private Gesundheitsfachpersonen gilt das Bundesgesetz über den Datenschutz[^10]. \*
 
 ###### Art. 24 Einwilligung a) Urteilsfähige Personen
 
@@ -264,9 +283,28 @@ beschliessen:
 
 ###### Art. 25 b) Urteilsunfähige Personen
 
-<sup>1</sup> Bei einer urteilsunfähigen Person dürfen medizinische und pflegerische Massnahmen nur mit Zustimmung der Person getroffen werden, die sie gesetzlich vertritt.
+<sup>1</sup> Bei einer urteilsunfähigen Person dürfen medizinische und pflegerische Massnahmen nur mit Zustimmung des gesetzlichen Vertreters getroffen werden, sofern nicht in einer Patientenverfügung eine vertretungsberechtigte Person bezeichnet ist. \*
 
-<sup>2</sup> Ist eine urteilsunfähige Person ohne gesetzliche Vertretung oder kann diese nicht erreicht werden, entscheidet die zuständige Gesundheitsfachperson nach pflichtgemässem Ermessen. Sie holt, wenn möglich, die Meinung der Angehörigen ein und berücksichtigt den mutmasslichen Willen und die objektiven Interessen der Patientin oder des Patienten. In Zweifelsfällen konsultiert die Gesundheitsfachperson die Ethikkommission.
+<sup>2</sup> Die folgenden Personen sind der Reihe nach berechtigt, für eine urteilsunfähige erwachsene Person, die keine Vertretung gemäss Abs. 1 hat, die Zustimmung zu erteilen: \*
+
+- a) \* wer als Ehegatte, eingetragene Partnerin oder eingetragener Partner einen gemeinsamen Haushalt mit der urteilsunfähigen Person führt oder ihr regelmässig und persönlich Beistand leistet;
+- b) \* die Person, die mit der urteilsunfähigen Person einen gemeinsamen Haushalt führt und ihr regelmässig und persönlich Beistand leistet;
+- c) \* die Nachkommen, wenn sie der urteilsunfähigen Person regelmässig und persönlich Beistand leisten;
+- d) \* die Eltern, wenn sie der urteilsunfähigen Person regelmässig und persönlich Beistand leisten;
+- e) \* die Geschwister, wenn sie der urteilsunfähigen Person regelmässig und persönlich Beistand leisten.
+
+<sup>3</sup> Sind mehrere Personen vertretungsberechtigt, so dürfen die gutgläubige Ärztin oder der gutgläubige Arzt voraussetzen, dass jede im Einverständnis mit den anderen handelt. \*
+
+<sup>4</sup> Fehlen in einer Patientenverfügung Weisungen, so entscheidet die vertretungsberechtigte Person nach dem mutmasslichen Willen und den Interessen der urteilsunfähigen Person. \*
+
+<sup>5</sup> In dringenden Fällen ergreift die Ärztin oder der Arzt medizinische Massnahmen nach dem mutmasslichen Willen und den Interessen der urteilsunfähigen Person. \*
+
+<sup>6</sup> Der Arzt oder die Ärztin erstattet der Vormundschaftsbehörde Meldung, wenn: \*
+
+- a) keine vertretungsberechtigte Person vorhanden ist oder das Vertretungsrecht ausüben will;
+- b) unklar ist, wer vertretungsberechtigt ist;
+- c) die vertretungsberechtigten Personen unterschiedliche Auffassungen haben;
+- d) die Interessen der urteilsunfähigen Person gefährdet oder nicht mehr gewahrt sind.
 
 ###### Art. 26 Ausdehnung von Eingriffen
 
@@ -274,17 +312,19 @@ beschliessen:
 
 ###### Art. 27 Patientenverfügung a) Grundsätze
 
-<sup>1</sup> Jede urteilsfähige Person kann im Voraus bestimmen, welche medizinischen oder pflegerischen Massnahmen sie zu erhalten wünscht oder ablehnt, falls sie nicht mehr in der Lage sein sollte, ihren Willen auszudrücken. Dazu gehört auch der Verzicht auf lebensverlängernde Massnahmen und der Wunsch nach Sterbehilfe.
+<sup>1</sup> Jede urteilsfähige Person kann im Voraus in einer Patientenverfügung bestimmen, welchen medizinischen Massnahmen sie im Fall ihrer Urteilsunfähigkeit zustimmt oder nicht zustimmt. \*
 
-<sup>2</sup> Sie kann auch im Voraus bestimmen, welche handlungsfähige Person unter diesen Umständen an ihrer Stelle zu entscheiden hat. Dieser Person sind alle diesbezüglichen Informationen zu erteilen.
+<sup>2</sup> Sie kann auch eine natürliche Person bezeichnen, die im Fall ihrer Urteilsunfähigkeit mit der behandelnden Ärztin oder dem behandelnden Arzt die Massnahmen besprechen und in ihrem Namen entscheiden soll. Sie kann dieser Person Weisungen erteilen. \*
 
-<sup>3</sup> Patientenverfügungen können von der Verfasserin oder vom Verfasser jederzeit geändert oder aufgehoben werden.
+<sup>3</sup> Die Patientenverfügung ist schriftlich zu errichten, zu datieren und zu unterzeichnen. \*
+
+<sup>4</sup> Die Patientenverfügung kann jederzeit geändert oder aufgehoben werden. \*
 
 ###### Art. 28 b) Wirkungen
 
-<sup>1</sup> Patientenverfügungen sind für die Gesundheitsfachpersonen und Institutionen verbindlich, wenn sich die Patientin oder der Patient in einer darin vorgesehenen Situation befindet.
+<sup>1</sup> Die Ärztin oder der Arzt handelt gemäss der Patientenverfügung. Diese bleibt unberücksichtigt, wenn sie gegen gesetzliche Vorschriften verstösst oder wenn begründete Zweifel bestehen, dass die Patientenverfügung auf freiem Willen beruht oder noch dem mutmasslichen Willen der Patientin oder des Patienten entspricht. Die Ärztin oder der Arzt kann im Zweifel die Ethikkommission anhören. \*
 
-<sup>2</sup> Bestehen konkrete Anhaltspunkte dafür, dass die Patientenverfügung dem gegenwärtigen Willen der Patientin oder des Patienten nicht mehr entspricht, ist die Gesundheitsfachperson an die Verfügung nicht gebunden. Im Zweifel konsultiert sie die Ethikkommission.
+<sup>2</sup> Im Patientendossier ist festzuhalten, aus welchen Gründen der Patientenverfügung nicht entsprochen wird. \*
 
 ###### Art. 29 Zwangsmassnahmen a) Grundsatz und zulässige Massnahmen
 
@@ -308,13 +348,15 @@ beschliessen:
 
 ###### Art. 30 b) Patientenschutz
 
-<sup>1</sup> Zwangsmassnahmen sind zu befristen, schriftlich zu dokumentieren und unverzüglich aufzuheben, wenn ihr Grund weggefallen ist.
+<sup>1</sup> Unter Vorbehalt von Notfällen ist die betroffene Person im Voraus über die Gründe von Zwangsmassnahmen zu informieren. Die Zwangsmassnahmen sind zu befristen, schriftlich zu dokumentieren und unverzüglich aufzuheben, wenn ihr Grund weggefallen ist. \*
 
-<sup>2</sup> Während der Dauer einer Zwangsmassnahme ist die Patientin oder der Patient sorgfältig zu überwachen.
+<sup>1<sup>bis</sup></sup> Die betroffene Person, nächste Angehörige, gegebenenfalls die gesetzliche Vertreterin oder der gesetzliche Vertreter und andere nahestehende Personen sowie die Ethikkommission können eine schriftliche Begründung der Zwangsmassnahme und eine Rechtsmittelbelehrung verlangen. \*
 
-<sup>3</sup> Die Anordnung von Zwangsmassnahmen ist der Ethikkommission bekanntzugeben.
+<sup>2</sup> Während der Dauer einer Zwangsmassnahme ist die betroffene Person sorgfältig zu überwachen. \*
 
-<sup>4</sup> Die betroffene Person, ihr nahestehende Personen, das Betreuungs- und Pflegepersonal sowie Medizinalpersonen können die Ethikkommission ersuchen, eine Zwangsmassnahme zu überprüfen.
+<sup>3</sup> Die Anordnung von Zwangsmassnahmen nach Art. 29 Abs. 2 ist der Ethikkommission bekannt zu geben. \*
+
+<sup>4</sup> Die betroffene Person, nächste Angehörige, gegebenenfalls die gesetzliche Vertreterin oder der gesetzliche Vertreter und andere nahestehende Personen, das Betreuungs- und Pflegepersonal sowie Medizinalpersonen können die Ethikkommission ersuchen, eine Zwangsmassnahme zu überprüfen. \*
 
 <sup>5</sup> Erhebt die Ethikkommission Einspruch, ist die Zwangsmassnahme abzusetzen.
 
@@ -326,17 +368,19 @@ beschliessen:
 
 <sup>3</sup> Im Interesse der öffentlichen Gesundheit kann das Departement Gesundheit auch gegen den Willen der verstorbenen Person und deren Angehörigen eine Obduktion anordnen.
 
-<sup>4</sup> Die Bestimmungen der Schweizerischen Strafprozessordnung[^7] bleiben vorbehalten. \*
+<sup>4</sup> Die Bestimmungen der Schweizerischen Strafprozessordnung[^11] bleiben vorbehalten.
 
 ###### Art. 32 Entnahme von Organen, Geweben oder Zellen
 
-<sup>1</sup> Die Entnahme von Organen, Geweben und Zellen zu Transplantationszwecken richtet sich nach dem eidgenössischen Transplantationsgesetz[^8].
+<sup>1</sup> Die Entnahme von Organen, Geweben und Zellen zu Transplantationszwecken richtet sich nach dem eidgenössischen Transplantationsgesetz[^12].
 
-<sup>2</sup> Bei urteilsunfähigen oder unmündigen Personen ist vor der Entnahme die Zustimmung der Ethikkommission einzuholen[^9].
+<sup>2</sup> Bei urteilsunfähigen oder unmündigen Personen ist vor der Entnahme die Zustimmung der Ethikkommission einzuholen[^13].
 
 ###### Art. 33 Forschung
 
-<sup>1</sup> Forschungsvorhaben an Menschen bedürfen einer vorgängigen Bewilligung der Ethikkommission. Im Übrigen gelten die Richtlinien der Schweizerischen Akademie der medizinischen Wissenschaften und des eidgenössischen Heilmittelgesetzes.[^10]
+<sup>1</sup> Forschungsvorhaben an Menschen bedürfen einer vorgängigen Bewilligung der Ethikkommission. \*
+
+<sup>2</sup> Die Ethikkommission stellt bei ihrer Entscheidung insbesondere auf das geltende Völker- und Bundesrecht zur Forschung am Menschen sowie ergänzend auf die anerkannten Standesregeln der jeweiligen Forschungsdisziplin ab. \*
 
 # (7.) VII. Gesundheitsfachpersonen
 
@@ -415,7 +459,7 @@ beschliessen:
 
 <sup>2</sup> Die Gesundheitsfachperson kann durch die Patientin oder den Patienten oder durch das Departement Gesundheit von ihrer Schweigepflicht entbunden werden.
 
-<sup>3</sup> Vorbehalten bleiben die gesetzlichen Bestimmungen über die Auskunftspflicht gegenüber Behörden oder die Pflicht zur Aussage vor Gericht sowie das Berufsgeheimnis in der medizinischen Forschung nach Art. 321<sup>bis</sup> Abs. 2 des Schweizerischen Strafgesetzbuches[^11].
+<sup>3</sup> Vorbehalten bleiben die gesetzlichen Bestimmungen über die Auskunftspflicht gegenüber Behörden oder die Pflicht zur Aussage vor Gericht sowie das Berufsgeheimnis in der medizinischen Forschung nach Art. 321<sup>bis</sup> Abs. 2 des Schweizerischen Strafgesetzbuches[^14].
 
 ###### Art. 42 Notfall-, Präsenz- und Bereitschaftsdienst
 
@@ -484,7 +528,7 @@ beschliessen:
 
 <sup>3</sup> Jede Änderung der Voraussetzungen, unter denen die Bewilligung erteilt wurde, ist dem Departement Gesundheit unverzüglich zu melden.
 
-<sup>4</sup> Bezüglich Werbung unterliegen die Institutionen des Gesundheitswesens den nämlichen Bestimmungen wie die Berufe des Gesundheitswesens.[^12]
+<sup>4</sup> Bezüglich Werbung unterliegen die Institutionen des Gesundheitswesens den nämlichen Bestimmungen wie die Berufe des Gesundheitswesens.[^15]
 
 <sup>5</sup> Mit der Bewilligung kann die Auflage verbunden werden, dass sich die Institution im Rahmen ihrer Möglichkeiten an beruflichen Aus-, Fort- und Weiterbildungen beteiligt.
 
@@ -500,47 +544,152 @@ beschliessen:
 - d) bei schwerwiegenden Mängeln in der Organisation oder der angebotenen Leistungen;
 - e) bei Missachtung von Auflagen oder Bedingungen, die im Zusammenhang mit der Bewilligung verfügt wurden.
 
-###### Art. 51 Aufnahmepflicht
+###### Art. 51 Aufnahmepflichten \*
 
 <sup>1</sup> Die Institutionen des Gesundheitswesens sind verpflichtet, Personen aufzunehmen, die notfallmässig einer Behandlung bedürfen.
 
-# (10.) X. Öffentliche Spitäler
+<sup>2</sup> Spitäler und ähnliche Einrichtungen stationärer medizinischer und pflegerischer Versorgung sind im Rahmen des Leistungsauftrags und ihrer Kapazitäten verpflichtet: \*
 
-###### Art. 52 Spitalverbund
+- a) Patientinnen und Patienten mit Wohnsitz im Kanton ambulant oder stationär zu versorgen oder aufzunehmen;
+- b) Patientinnen und Patienten von ausserhalb des Kantons ambulant oder stationär zu versorgen oder aufzunehmen, soweit eine interkantonale oder internationale Vereinbarung dies vorsieht.
 
-<sup>1</sup> Der Kanton führt unter der Bezeichnung «Spitalverbund Appenzell Ausserrhoden» (Spitalverbund) in Herisau und Heiden je ein somatisches Spital und in Herisau ein psychiatrisches Zentrum.
+# (10.) X. Versorgung durch Spitäler und Pflegeheime \*
 
-<sup>2</sup> Der Spitalverbund:
+###### Art. 52 \* …
 
-- a) gewährleistet die stationäre Gesundheitsversorgung und die gemeinwirtschaftlichen Leistungen gemäss Leistungsauftrag;
-- b) stellt mit den Spitälern Herisau und Heiden die Untersuchung und Behandlung von akut Kranken und Verletzten sicher;
-- c) kann in den Spitälern Herisau und Heiden eine Abteilung für Geburtshilfe führen;
-- d) stellt im Psychiatrischen Zentrum Appenzell Ausserrhoden die Behandlung, Pflege, Betreuung und Rehabilitation von psychisch Kranken, psychisch und geistig Behinderten sowie psychiatrischen Alterspatientinnen und -patienten sicher;
-- e) kann zur Ergänzung des Angebotes der frei praktizierenden Ärztinnen und Ärzte und zur Erfüllung des Leistungs- und Ausbildungsauftrages ambulante Dienste führen;
-- f) kann nach Massgabe des Leistungsauftrages über die Grundversorgung hinausgehende Leistungen anbieten.
+###### Art. 52a \* Grundsätze a) Spitalleistungen
 
-<sup>3</sup> Der Spitalverbund ist zur Aufnahme von Patientinnen und Patienten, die einer unaufschiebbaren Behandlung, Betreuung oder Pflege bedürfen, verpflichtet. Über die Unaufschiebbarkeit entscheidet die ärztliche Leitung.
+<sup>1</sup> Ein Spital, eine Klinik, ein Geburtshaus oder ein Pflegeheim erbringt folgende Leistungen:
 
-<sup>4</sup> Der Regierungsrat:
+- a) stationäre und ambulante Leistungen, die durch die obligatorische Krankenversicherung und andere Sozialversicherungen gedeckt sind;
+- b) stationäre und ambulante Zusatzleistungen;
+- c) weitere Leistungen, die durch Gesetz, interkantonaler oder internationaler Vereinbarung oder Leistungsauftrag übertragen werden, wie insbesondere gemeinwirtschaftliche Leistungen sowie Leistungen in der Aus- und Weiterbildung von in Spitälern, Kliniken, Geburtshäusern und Pflegeheimen tätigen Berufsleuten.
 
-- a) legt den Leistungsauftrag und die Finanzierung fest;
-- b) genehmigt die Tarife;
-- c) regelt die Grundsätze der betrieblichen Organisation;
-- d) regelt die privatärztliche Tätigkeit und die Benützung der Spitaleinrichtungen.
+###### Art. 52b \* b) Spitalplanung und Pflegeheimplanung
 
-<sup>5</sup> Der Kanton fördert im Rahmen seiner Möglichkeiten die berufliche Aus-, Weiter- und Fortbildung.
+<sup>1</sup> Der Kanton erstellt nach dem Bundesgesetz über die Krankenversicherung eine mittel- und langfristige, jährlich fortgeschriebene Planung der stationären medizinischen und pflegerischen Versorgung der Einwohnerinnen und Einwohner. Er koordiniert nach dem Bundesgesetz über die Krankenversicherung die Planung mit den anderen Kantonen.
+
+<sup>2</sup> Die Planung umfasst insbesondere die Bereiche Untersuchung, Behandlung und Pflege von Kranken einschliesslich medizinische Prävention und Rehabilitation.
+
+<sup>3</sup> Als Planungsgrundlage dienen insbesondere der aktuelle Stand der Versorgung, der absehbare Bedarf, die voraussichtlichen Angebote und die Entwicklungsziele.
+
+<sup>4</sup> Für die Planung werden die Leistungsanbieter evaluiert, wobei namentlich die Standards und die Qualität der medizinischen Versorgung, die Wirtschaftlichkeit und Zweckmässigkeit des Angebots, der Zugänglichkeit der Leistungen für die Bevölkerung sowie die langfristige Sicherung der Leistungen berücksichtigt werden.
+
+<sup>5</sup> In Bereichen, wo Bedarf oder Kapazitäten innerhalb des Kantons gering oder nicht vorhanden sind, kann auf spezifische kantonale Planungsaussagen verzichtet und auf ausserkantonale Angebote und die Koordination mit diesen verwiesen werden.
+
+###### Art. 52c \* c) Spitalliste und Pflegeheimliste
+
+<sup>1</sup> Der Regierungsrat legt auf der Grundlage der Spitalplanung nach dem Bundesgesetz über die Krankenversicherung periodisch die Spitalliste fest. Diese umfasst die Spitäler, Kliniken und Geburtshäuser, die einen Leistungsauftrag für die stationäre medizinische Versorgung erhalten.
+
+<sup>2</sup> Er legt entsprechend die Liste der Pflegeheime fest, die einen Leistungsauftrag für die Pflege und medizinische Betreuung sowie der Rehabilitation von Langzeitpatientinnen und -patienten erhalten.
+
+<sup>3</sup> Er fordert periodisch die Spitäler und ähnlichen Einrichtungen stationärer Gesundheitsversorgung im Kanton öffentlich auf, ihre Leistungsangebote und entsprechenden Kostenberechnungen dem Departement Gesundheit innert Frist einzureichen.
+
+<sup>4</sup> Der Regierungsrat kann bei Bedarf für bestimmte Leistungen ausserkantonale Spitäler und ähnliche Institutionen des Gesundheitswesens zum Angebot einladen.
+
+<sup>5</sup> Die Spital- und die Pflegeheimliste wird veröffentlicht.
+
+###### Art. 52d \* d) Voraussetzungen für die Aufnahme in die Spital- und die Pflegeheimliste
+
+<sup>1</sup> In die Spitalliste aufgenommen werden Leistungserbringer im Kanton, die
+
+- a) nach der Evaluation der beanspruchten Leistungen einen entsprechenden Leistungsauftrag bekommen (Art. 52e);
+- b) die Aufnahmepflichten nach Art. 51 erfüllen;
+- c) für bestimmte medizinische Behandlungen und Pflegeleistungen eine Mindestfallzahl vorweisen oder Qualitätskriterien der Behandlungen erfüllen, soweit solche Mindestfallzahlen oder Qualitätskriterien einheitlich vereinbart werden oder allgemein anerkannt sind;
+- d) ihre Leistungsaufträge wirtschaftlich und wirksam erfüllen sowie über eine medizinisch und technisch zeitgemässe Infrastruktur verfügen;
+- e) für die vereinbarten Leistungen über eine ausreichende Zahl von entsprechend qualifizierten Mitarbeiterinnen und Mitarbeitern verfügen und deren Arbeitsbedingungen allgemeingültigen Gesamtarbeitsverträgen oder beim Fehlen solcher Verträge den orts- und berufsüblichen Bedingungen entsprechen;
+- f) eine im Verhältnis zur Betriebsgrösse und zum kantonalen Bedarf angemessene Zahl an Ausbildungsplätzen oder Weiterbildungsmöglichkeiten auf verschiedenen Bildungsstufen in für Spitäler und Pflegeheimen wichtigen Berufen nach Massgabe des Berufsbildungsrechts anbieten.
+
+<sup>2</sup> Der Regierungsrat kann die Aufnahme in die Spitalliste mit besonderen Auflagen verbinden, namentlich indem er:
+
+- a) von einem Leistungserbringer ein bestimmtes, integrales Leistungsspektrum zur Sicherstellung der Grundversorgung einer Region fordert;
+- b) von einem Leistungserbringer zur Sicherstellung der akutstationären Versorgung ausnahmsweise auch eine besondere Leistung verlangt, die nicht angeboten wurde;
+- c) die Sicherstellung des ärztlichen Dienstes im Haus während 24 Stunden fordert;
+- d) einen Leistungserbringer verpflichtet, mit einem oder mehreren anderen Leistungserbringern im Kanton oder ausserhalb des Kantons Leistungen in Kooperation zu erbringen;
+- e) einen Leistungserbringer verpflichtet, einen Seelsorgedienst anzubieten;
+- f) einen Leistungserbringer verpflichtet, einen Sozialdienst für die Beratung der Patientinnen und Patienten anzubieten;
+- g) einen Leistungserbringer verpflichten, die Rechte der Patientinnen und Patienten sowie den Datenschutz sicherzustellen.
+
+<sup>3</sup> Der Regierungsrat bestimmt die Voraussetzungen und allfälligen Auflagen für die Aufnahme in die Pflegeheimliste im Einzelnen.
+
+<sup>4</sup> Er kann bei Bedarf ausserkantonale Leistungserbringer in die Spital- oder die Pflegeheimliste aufnehmen.
+
+###### Art. 52e \* e) Leistungsauftrag
+
+<sup>1</sup> Der Leistungsauftrag umfasst insbesondere folgende Regelungen: Er
+
+- a) umschreibt den Zweck und die Ziele des Auftrages sowie dessen rechtliche Grundlagen;
+- b) bestimmt die einzelnen Leistungen der Vertragsparteien und deren Verantwortlichkeiten, einschliesslich der Modalitäten des Entgelts der medizinischen und pflegerischen Leistungen sowie besondere Bedingungen und Auflagen für diese Leistungen;
+- c) legt die Zusammenarbeit zwischen den Vertragsparteien sowie von diesen mit Dritten fest;
+- d) bestimmt die massgeblichen Indikatoren für das Reporting und Controlling sowie die Anforderungen an die Qualitätssicherung seitens der Leistungserbringer; dabei wirkt der Kanton auf einheitliche Kriterien hin;
+- e) regelt die Vertragsdauer, die möglichen Vertragsänderungen und die Vertragsauflösung;
+- f) bestimmt die Folgen einer Schlecht- oder Nichterfüllung;
+- g) bestimmt den Gerichtsstand, das anwendbare Recht und die Wege der Streitschlichtung und -entscheidung.
+
+<sup>2</sup> Der Regierungsrat kann mit ausserkantonalen Leistungserbringern Vereinbarungen abschliessen und ihnen darin Leistungsaufträge erteilen.
+
+###### Art. 52f \* f) Verpflichtung
+
+<sup>1</sup> Der Regierungsrat kann, soweit dies zur Sicherstellung der Gesundheitsversorgung nötig ist, Institutionen des Gesundheitswesens im Kanton verpflichten, bestimmte Leistungen zu erbringen.
+
+###### Art. 52g \* g) Einschränkung oder Entzug eines Leistungsauftrages
+
+<sup>1</sup> Der Regierungsrat kann in begründeten Fällen nach vorausgehender Mahnung an den Leistungserbringer einen laufenden Leistungsauftrag einschränken oder mit sofortiger Wirkung aufheben.
+
+###### Art. 52h \* Weitere Anforderungen a) Offenlegungspflicht
+
+<sup>1</sup> Die verantwortlichen kantonalen Organe und, soweit nötig, die Versicherer haben Einsicht in die Daten, insbesondere medizinische Leistungsdaten, Qualitätsdaten, Daten des Rechnungswesens und der Kostenrechnung, die für die Erteilung eines Leistungsauftrags und die Kontrolle der Auftragserfüllung relevant sind.
+
+<sup>2</sup> Die Leistungserbringer der Spitalliste und der Pflegeheimliste des Kantons sind verpflichtet, zeitgerecht und vollständig die Daten der medizinischen Statistik und der Krankenhausstatistik bzw. der Statistik der sozialmedizinischen Institutionen dem Bundesamt für Statistik und dem Departement Gesundheit zu liefern.
+
+<sup>3</sup> Der Kanton und die Versicherer wahren die Geschäftsgeheimnisse der Leistungserbringer sowie den Persönlichkeitsschutz der Patientinnen und Patienten.
+
+###### Art. 52i \* b) Berichterstattung und Evaluation
+
+<sup>1</sup> Die Leistungserbringer der Spitalliste und der Pflegeheimliste erstellen bezüglich der vereinbarten Leistungen jedes Jahr einen Bericht über die Geschäftstätigkeit zuhanden des Regierungsrates.
+
+<sup>2</sup> Die Spitäler und anderen Einrichtungen mit Leistungsauftrag liefern periodisch Daten an das Departement Gesundheit zur Evaluation des Leistungsauftrages.
+
+<sup>3</sup> Rechtsstreitigkeiten mit Patientinnen und Patienten sowie Haftungsklagen von diesen oder Dritten sind dem Departement Gesundheit mitzuteilen.
+
+<sup>4</sup> Die Informationen der Leistungserbringer werden soweit möglich anonymisiert übermittelt. Besonders schützenswerte Personendaten dürfen nur soweit nötig bearbeitet und nicht Dritten bekannt gegeben werden.
+
+<sup>5</sup> Das Departement Gesundheit evaluiert periodisch die erbrachten Leistungen und erstattet dem Regierungsrat darüber Bericht.
+
+###### Art. 52j \* Finanzielles a) Finanzierung
+
+<sup>1</sup> Für die Finanzierung von Leistungen der Spitäler und Pflegeheime, welche auf der kantonalen Spital- und Pflegeheimliste stehen, gelten die Bestimmungen des Bundesgesetzes über die Krankenversicherung[^16] sowie weiterer Sozialversicherungsgesetze des Bundes.
+
+<sup>2</sup> Vorbehalten bleiben besondere Vereinbarungen zwischen dem Kanton und den Leistungserbringern, soweit sie das Bundesrecht vorsieht oder zulässt.
+
+<sup>3</sup> Der Kanton kann gemeinwirtschaftliche Leistungen finanzieren. Der Regierungsrat bestimmt in den Leistungsaufträgen die Aufgaben der Leistungserbringer und deren Entschädigung. Die Entschädigung für gemeinwirtschaftliche Leistungen in Form von universitärer Lehre und Forschung wird in interkantonalen Vereinbarungen geregelt.
+
+<sup>4</sup> Der Kanton kann zur Sicherstellung einer ausreichenden Versorgung der Wohnbevölkerung den Leistungserbringern Beiträge an Investitionen und ausserordentliche Betriebsbeiträge gewähren.
+
+###### Art. 52k \* b) Ausweis der Investitions- und Kapitalkosten
+
+<sup>1</sup> Die Leistungserbringer der kantonalen Spitalliste weisen für die stationären Leistungen die vereinnahmten Beiträge zur Abgeltung der Investitions- und Kapitalkosten und deren Abschreibungen in der Ertragsrechnung und der Bilanz separat aus und legen darüber Rechenschaft ab.
+
+###### Art. 52l \* c) Beiträge an ungedeckte Kosten
+
+<sup>1</sup> Decken die Tarife die Kosten einer wirtschaftlichen Leistungserbringung nicht und können die ungedeckten Kosten nicht durch Gewinne aus Zusatzleistungen gedeckt werden, kann der Kanton Listenspitälern Beiträge an die ungedeckten Kosten gewähren für:
+
+- a) versorgungspolitisch sinnvolle ambulante Pflichtleistungen der obligatorischen Krankenversicherung in der Pädiatrie und der Psychiatrie;
+- b) versorgungspolitisch sinnvolle ambulante oder stationäre Pflichtleistungen der Unfall-, Invaliden- und Militärversicherung;
+- c) Leistungen innovativer Versorgungsmodelle der Pädiatrie und Psychiatrie;
+- d) Nichtpflichtleistungen im Rahmen neuer Untersuchungs- und Behandlungsmethoden.
 
 # (11.) XI. Heilmittel
 
 ###### Art. 53 Grundsatz
 
-<sup>1</sup> Der Umgang mit Heilmitteln (Arzneimittel und Medizinprodukte), namentlich die Herstellung und das Inverkehrbringen, richtet sich nach dem eidgenössischen Heilmittelgesetz[^13].
+<sup>1</sup> Der Umgang mit Heilmitteln (Arzneimittel und Medizinprodukte), namentlich die Herstellung und das Inverkehrbringen, richtet sich nach dem eidgenössischen Heilmittelgesetz[^17].
 
 ###### Art. 54 Bewilligungen
 
-<sup>1</sup> Der Regierungsrat regelt die Voraussetzungen und das Verfahren für die Erteilung der Betriebsbewilligungen (Art. 30 und Art. 34 Abs. 4 HMG).
+<sup>1</sup> Der Regierungsrat regelt die Voraussetzungen und das Verfahren für die Erteilung der Betriebsbewilligungen (Art. 30 und Art. 34 Abs. 4 HMG[^18]).
 
-<sup>2</sup> Das Departement Gesundheit erteilt die im Heilmittelgesetz vorgesehenen kantonalen Bewilligungen, insbesondere für:
+<sup>2</sup> Das Departement Gesundheit erteilt die im Heilmittelgesetz[^19] vorgesehenen kantonalen Bewilligungen, insbesondere für:
 
 - a) Die Herstellung von Arzneimitteln im Sinn von Art. 5 Abs. 2 lit. a HMG;
 - b) die Anwendung von verschreibungspflichtigen Arzneimitteln durch entsprechend ausgebildete Fachpersonen (Art. 24 Abs. 3 i.V.m. Art. 25 Abs. 1 lit. c HMG);
@@ -554,17 +703,17 @@ beschliessen:
 
 ###### Art. 55 Marktüberwachung und Inspektion
 
-<sup>1</sup> Die Überwachung des Marktes und die Durchführung von Inspektionen im Sinn von Art. 58 und Art. 60 HMG sind Sache des Departements Gesundheit.
+<sup>1</sup> Die Überwachung des Marktes und die Durchführung von Inspektionen im Sinn von Art. 58 und Art. 60 HMG[^20] sind Sache des Departements Gesundheit.
 
 <sup>2</sup> Dieses erstattet die Meldungen gemäss Art. 58 Abs. 5 HMG und trifft die in seinen Zuständigkeitsbereich fallenden Verwaltungsmassnahmen.
 
 ###### Art. 56 Gebühren
 
-<sup>1</sup> Für Bewilligungen, Kontrollen, Verfügungen und Dienstleistungen werden Gebühren nach Massgabe des Gesetzes über die Gebühren in Verwaltungssachen[^14] erhoben.
+<sup>1</sup> Für Bewilligungen, Kontrollen, Verfügungen und Dienstleistungen werden Gebühren nach Massgabe des Gesetzes über die Gebühren in Verwaltungssachen[^21] erhoben.
 
 ###### Art. 57 Verwaltungsmassnahmen
 
-<sup>1</sup> Das Departement Gesundheit trifft die zum Vollzug erforderlichen Verwaltungsmassnahmen nach Art. 66 Abs. 3 HMG.
+<sup>1</sup> Das Departement Gesundheit trifft die zum Vollzug erforderlichen Verwaltungsmassnahmen nach Art. 66 Abs. 3 HMG[^22].
 
 ###### Art. 58 Selbstdispensation
 
@@ -576,23 +725,23 @@ beschliessen:
 
 <sup>1</sup> Der Regierungsrat erlässt die erforderlichen Vorschriften zum Vollzug der gesundheitspolizeilichen Bestimmungen des Bundes, insbesondere in folgenden Bereichen:
 
-- a) Übertragbare Krankheiten;[^15]
-- b) Betäubungsmittel;[^16]
-- c) Lebensmittel und Gebrauchsgegenstände;[^17]
-- d) Tierseuchen;[^18]
-- e) Heilmittel[^19].
+- a) Übertragbare Krankheiten;[^23]
+- b) Betäubungsmittel;[^24]
+- c) Lebensmittel und Gebrauchsgegenstände;[^25]
+- d) Tierseuchen;[^26]
+- e) Heilmittel[^27].
 
 ###### Art. 60 Katastrophen und andere besondere Vorkommnisse
 
-<sup>1</sup> Bei Katastrophen und anderen besonderen Vorkommnissen trifft der Regierungsrat alle Massnahmen, die zur Sicherstellung der medizinischen Versorgung der Bevölkerung erforderlich sind.[^20]
+<sup>1</sup> Bei Katastrophen und anderen besonderen Vorkommnissen trifft der Regierungsrat alle Massnahmen, die zur Sicherstellung der medizinischen Versorgung der Bevölkerung erforderlich sind.[^28]
 
-<sup>2</sup> Das Bevölkerungsschutzgesetz[^21] und das Zivilschutzgesetz[^22] finden sinngemäss Anwendung.
+<sup>2</sup> Das Bevölkerungsschutzgesetz[^29] und das Zivilschutzgesetz[^30] finden sinngemäss Anwendung.
 
 <sup>3</sup> Der Regierungsrat kann insbesondere:
 
 - a) Die Angehörigen aller Berufe und alle Institutionen des Gesundheitswesens zum Einsatz verpflichten;
 - b) die freie Wahl der Gesundheitsfachpersonen und der Institutionen des Gesundheitswesens aufheben;
-- c) Impfungen obligatorisch erklären.[^23]
+- c) Impfungen obligatorisch erklären.[^31]
 
 # (13.) XIII. Rettungswesen
 
@@ -634,6 +783,22 @@ beschliessen:
 
 <sup>1</sup> Wer vorsätzlich oder fahrlässig dieses Gesetz oder die gestützt darauf erlassenen Verordnungen und Verfügungen übertritt oder bei deren Übertretung mitwirkt, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bis 20 000 Franken bestraft.
 
+# (15a.) XVa. Rechtspflege \*
+
+###### Art. 66a \* Rechtsschutz von Patientinnen und Patienten
+
+<sup>1</sup> Patientinnen und Patienten, ihnen nahestehende Personen oder nächste Angehörige sowie gegebenenfalls die gesetzliche Vertretung können wegen der Verletzung der Patientenrechte eine beschwerdefähige Verfügung verlangen. Sie haben sich dazu an die Leitung der Institutionen des Gesundheitswesens zu wenden. Ist die Verletzung durch eine Gesundheitsfachperson ausserhalb einer Institution des Gesundheitswesens zu verantworten, ist das Departement Gesundheit anzurufen.
+
+<sup>2</sup> Die Leitung der Institution oder die Aufsichtsbehörde versucht eine gütliche Einigung. Kann innert 30 Tagen keine gütliche Einigung erreicht werden, erlässt sie eine schriftliche, begründete Verfügung mit einer Rechtsmittelbelehrung.
+
+###### Art. 66b \* Rechtsschutz der Gesundheitsfachpersonen, der Institutionen des Gesundheitswesens oder Dritter
+
+<sup>1</sup> Entscheide der Gesundheitsbehörden gegenüber Gesundheitsfachpersonen, Institutionen des Gesundheitswesens oder betroffenen Dritten unterliegen dem Rekurs an das Departement, oder, wenn dieses entscheidet, an den Regierungsrat.
+
+<sup>2</sup> Streitigkeiten aus Leistungsaufträgen sind mittels verwaltungsgerichtlicher Klage nach Art. 57 des Gesetzes über die Verwaltungsrechtspflege[^32] vor Obergericht zu bringen.
+
+<sup>3</sup> Bewilligungen der Ethikkommission nach Art. 33 unterliegen dem Rekurs an das Departement Gesundheit.
+
 # (16.) XVI. Schluss- und Übergangsbestimmungen
 
 ###### Art. 67 Besitzstand
@@ -656,22 +821,22 @@ beschliessen:
 
 <sup>1</sup> Mit Inkrafttreten dieses Gesetzes werden aufgehoben:
 
-- a) Gesetz vom 24. April 1965 über das Gesundheitswesen[^24];
-- b) Verordnung vom 8. Dezember 1986 zum Gesundheitsgesetz[^25];
-- c) Prüfungsreglement für kantonal approbierte Zahnärzte vom 8. Juni 1993[^26];
-- d) Verordnung vom 9. September 1996 über die Heimaufsicht (Heimverordnung)[^27];
-- e) Gesetz vom 12. März 2000 über die öffentliche Krankenpflege[^28];
-- f) Verordnung vom 6. Dezember 1993 über die Rechtsstellung der Patienten und Patientinnen der kantonalen Spitäler[^29];
-- g) Verordnung vom 14. Juni 2004 über die Unterstützung der spitalexternen Kranken- und Gesundheitspflege (Spitex-Verordnung)[^30];
-- h) Verordnung vom 6. Dezember 1965 über den Verkehr mit Heilmitteln[^31];
-- i) Art. 7 des Einführungsgesetzes vom 30. April 1989 zum Bundesgesetz über die Betäubungsmittel[^32];
-- j) Art. 5 der Verordnung vom 19. Juni 1995 über das Bestattungswesen[^33].
+- a) Gesetz vom 24. April 1965 über das Gesundheitswesen[^33];
+- b) Verordnung vom 8. Dezember 1986 zum Gesundheitsgesetz[^34];
+- c) Prüfungsreglement für kantonal approbierte Zahnärzte vom 8. Juni 1993[^35];
+- d) Verordnung vom 9. September 1996 über die Heimaufsicht (Heimverordnung)[^36];
+- e) Gesetz vom 12. März 2000 über die öffentliche Krankenpflege[^37];
+- f) Verordnung vom 6. Dezember 1993 über die Rechtsstellung der Patienten und Patientinnen der kantonalen Spitäler[^38];
+- g) Verordnung vom 14. Juni 2004 über die Unterstützung der spitalexternen Kranken- und Gesundheitspflege (Spitex-Verordnung)[^39];
+- h) Verordnung vom 6. Dezember 1965 über den Verkehr mit Heilmitteln[^40];
+- i) Art. 7 des Einführungsgesetzes vom 30. April 1989 zum Bundesgesetz über die Betäubungsmittel[^41];
+- j) Art. 5 der Verordnung vom 19. Juni 1995 über das Bestattungswesen[^42].
 
 ###### Art. 70 Referendum und Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz untersteht dem obligatorischen Referendum[^34].
+<sup>1</sup> Dieses Gesetz untersteht dem obligatorischen Referendum[^43].
 
-<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten[^35].
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten[^44].
 
 Lf. Nr. / Abl. 1037
 
@@ -680,47 +845,206 @@ Lf. Nr. / Abl. 1037
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 25.11.2007 | 01.01.2008 | Erlass | Erstfassung | 1037 |
-| 13.09.2010 | 01.01.2011 | Art. 31 Abs. 4 | geändert | 1173 / 2010, S. 1124 |
+| 19.09.2011 | 01.01.2012 | Art. 1 Abs. 2<sup>bis</sup> | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 4 Abs. 1, a<sup>bis</sup>) | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 4 Abs. 1, h) | aufgehoben | 1199 / 2011, S. 1104 |
+| 19.09.2011 | 01.01.2012 | Art. 4 Abs. 1, h<sup>bis</sup>) | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 6 Abs. 1, b) | aufgehoben | 1199 / 2011, S. 1104 |
+| 19.09.2011 | 01.01.2012 | Art. 6 Abs. 1, c) | aufgehoben | 1199 / 2011, S. 1104 |
+| 19.09.2011 | 01.01.2012 | Art. 6 Abs. 1, d) | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 6 Abs. 1, e) | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 6 Abs. 1, f) | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 6 Abs. 1, g) | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 7 Abs. 1, c) | geändert | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 7 Abs. 1, c<sup>bis</sup>) | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 7 Abs. 1, d) | geändert | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 7 Abs. 1, e) | geändert | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 7 Abs. 1, f) | aufgehoben | 1199 / 2011, S. 1104 |
+| 19.09.2011 | 01.01.2012 | Art. 7 Abs. 1, i) | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 8 Abs. 2, d) | geändert | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 8 Abs. 2, e<sup>bis</sup>) | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 8 Abs. 3 | geändert | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 8 Abs. 3, a) | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 8 Abs. 3, b) | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 8 Abs. 3, c) | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 8 Abs. 3, d) | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 8 Abs. 3, e) | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 8 Abs. 3, f) | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 8 Abs. 4 | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 11 | aufgehoben | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 12 Abs. 3 | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 23 | Titel geändert | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 23 Abs. 5 | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 25 Abs. 1 | geändert | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 25 Abs. 2 | geändert | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 25 Abs. 2, a) | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 25 Abs. 2, b) | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 25 Abs. 2, c) | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 25 Abs. 2, d) | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 25 Abs. 2, e) | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 25 Abs. 3 | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 25 Abs. 4 | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 25 Abs. 5 | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 25 Abs. 6 | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 27 Abs. 1 | geändert | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 27 Abs. 2 | geändert | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 27 Abs. 3 | geändert | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 27 Abs. 4 | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 28 Abs. 1 | geändert | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 28 Abs. 2 | geändert | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 30 Abs. 1 | geändert | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 30 Abs. 1<sup>bis</sup> | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 30 Abs. 2 | geändert | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 30 Abs. 3 | geändert | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 30 Abs. 4 | geändert | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 33 Abs. 1 | geändert | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 33 Abs. 2 | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 51 | Titel geändert | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 51 Abs. 2 | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Titel 10. | geändert | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 52 | aufgehoben | 1199 / 2011, S. 1104 |
+| 19.09.2011 | 01.01.2012 | Art. 52 Abs. 3 | aufgehoben | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 52 Abs. 4 | aufgehoben | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 52 Abs. 5 | aufgehoben | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 52a | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 52b | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 52c | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 52d | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 52e | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 52f | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 52g | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 52h | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 52i | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 52j | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 52k | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 52l | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Titel 15a. | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 66a | eingefügt | 1198 / 2011, S. 1091 |
+| 19.09.2011 | 01.01.2012 | Art. 66b | eingefügt | 1198 / 2011, S. 1091 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 25.11.2007 | 01.01.2008 | Erstfassung | 1037 |
-| Art. 31 Abs. 4 | 13.09.2010 | 01.01.2011 | geändert | 1173 / 2010, S. 1124 |
+| Art. 1 Abs. 2<sup>bis</sup> | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 4 Abs. 1, a<sup>bis</sup>) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 4 Abs. 1, h) | 19.09.2011 | 01.01.2012 | aufgehoben | 1199 / 2011, S. 1104 |
+| Art. 4 Abs. 1, h<sup>bis</sup>) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 6 Abs. 1, b) | 19.09.2011 | 01.01.2012 | aufgehoben | 1199 / 2011, S. 1104 |
+| Art. 6 Abs. 1, c) | 19.09.2011 | 01.01.2012 | aufgehoben | 1199 / 2011, S. 1104 |
+| Art. 6 Abs. 1, d) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 6 Abs. 1, e) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 6 Abs. 1, f) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 6 Abs. 1, g) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 7 Abs. 1, c) | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
+| Art. 7 Abs. 1, c<sup>bis</sup>) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 7 Abs. 1, d) | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
+| Art. 7 Abs. 1, e) | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
+| Art. 7 Abs. 1, f) | 19.09.2011 | 01.01.2012 | aufgehoben | 1199 / 2011, S. 1104 |
+| Art. 7 Abs. 1, i) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 8 Abs. 2, d) | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
+| Art. 8 Abs. 2, e<sup>bis</sup>) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 8 Abs. 3 | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
+| Art. 8 Abs. 3, a) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 8 Abs. 3, b) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 8 Abs. 3, c) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 8 Abs. 3, d) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 8 Abs. 3, e) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 8 Abs. 3, f) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 8 Abs. 4 | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 11 | 19.09.2011 | 01.01.2012 | aufgehoben | 1198 / 2011, S. 1091 |
+| Art. 12 Abs. 3 | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 23 | 19.09.2011 | 01.01.2012 | Titel geändert | 1198 / 2011, S. 1091 |
+| Art. 23 Abs. 5 | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 25 Abs. 1 | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
+| Art. 25 Abs. 2 | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
+| Art. 25 Abs. 2, a) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 25 Abs. 2, b) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 25 Abs. 2, c) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 25 Abs. 2, d) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 25 Abs. 2, e) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 25 Abs. 3 | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 25 Abs. 4 | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 25 Abs. 5 | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 25 Abs. 6 | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 27 Abs. 1 | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
+| Art. 27 Abs. 2 | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
+| Art. 27 Abs. 3 | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
+| Art. 27 Abs. 4 | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 28 Abs. 1 | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
+| Art. 28 Abs. 2 | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
+| Art. 30 Abs. 1 | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
+| Art. 30 Abs. 1<sup>bis</sup> | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 30 Abs. 2 | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
+| Art. 30 Abs. 3 | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
+| Art. 30 Abs. 4 | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
+| Art. 33 Abs. 1 | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
+| Art. 33 Abs. 2 | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 51 | 19.09.2011 | 01.01.2012 | Titel geändert | 1198 / 2011, S. 1091 |
+| Art. 51 Abs. 2 | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Titel 10. | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
+| Art. 52 | 19.09.2011 | 01.01.2012 | aufgehoben | 1199 / 2011, S. 1104 |
+| Art. 52 Abs. 3 | 19.09.2011 | 01.01.2012 | aufgehoben | 1198 / 2011, S. 1091 |
+| Art. 52 Abs. 4 | 19.09.2011 | 01.01.2012 | aufgehoben | 1198 / 2011, S. 1091 |
+| Art. 52 Abs. 5 | 19.09.2011 | 01.01.2012 | aufgehoben | 1198 / 2011, S. 1091 |
+| Art. 52a | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 52b | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 52c | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 52d | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 52e | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 52f | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 52g | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 52h | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 52i | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 52j | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 52k | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 52l | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Titel 15a. | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 66a | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 66b | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
 
 [^1]: KV (bGS 111.1)
-[^2]: Vgl. Art. 48 KV
-[^3]: Art. 48 Abs. 4 KV
-[^4]: Vgl. Art. 87 Abs. 3 und 2 KV
-[^5]: Art. 39 KVG (SR 832.10)
-[^6]: Art. 119 StGB (SR 311.0)
-[^7]: Strafprozessordnung (StPO; SR 312.0)
-[^8]: SR 810.21
-[^9]: Art. 13 Abs. 2 lit. i Transplantationsgesetz (SR 810.21)
-[^10]: Art. 53 ff. HMG (SR 812.21)
-[^11]: StGB (SR311.0)
-[^12]: Vgl. Art. 46 Abs. 2
-[^13]: HMG (SR 812.21)
-[^14]: bGS 233.2)
-[^15]: Vgl. Epidemiengesetz (EpG; SR 818.101)
-[^16]: Vgl. Betäubungsmittelgesetz (BetmG; SR 812.121)
-[^17]: Vgl. Lebensmittelgesetz (LMG; SR 817.0)
-[^18]: Vgl. Tierseuchengesetz (TSG; SR 916.40)
-[^19]: Vgl. Heilmittelgesetz (HMG; SR 812.21)
-[^20]: Art. 90 KV
-[^21]: bGS 511.1
-[^22]: bGS 511.2
-[^23]: Art. 23 Epidemiengesetz (EpG; SR 818.101)
-[^24]: bGS 811.1 (lf. Nr. 222)
-[^25]: bGS 811.11 (lf. Nr. 237)
-[^26]: bGS 811.11.2 (lf. Nr. 449)
-[^27]: bGS 811.113 (lf. Nr. 606)
-[^28]: bGS 812.11 (lf. Nr. 727)
-[^29]: bGS 812.112 (lf. Nr. 470)
-[^30]: bGS 812.113 (lf. Nr. 471)
-[^31]: bGS 813.12 aGS III/434
-[^32]: bGS 813.21
-[^33]: bGS 816.31
-[^34]: Von den Stimmberechtigten am 25. November 2007 angenommen.
-[^35]: 1. Januar 2008.
+[^2]: Art. 39 BG über die Krankenversicherung (KVG; SR 832.10)
+[^3]: Vgl. Art. 48 KV
+[^4]: Art. 48 Abs. 4 KV
+[^5]: Vgl. Art. 87 Abs. 3 und 2 KV
+[^6]: KVG (SR 832.10)
+[^7]: Art. 119 StGB (SR 311.0)
+[^8]: KVG (SR 832.10)
+[^9]: bGS 146.1
+[^10]: DGS (SR 235.1)
+[^11]: Strafprozessordnung (StPO; SR 312.0)
+[^12]: SR 810.21
+[^13]: Art. 13 Abs. 2 lit. i Transplantationsgesetz (SR 810.21)
+[^14]: StGB (SR 311.0)
+[^15]: Vgl. Art. 46 Abs. 2
+[^16]: KVG (SR 832.10)
+[^17]: HMG (SR 812.21)
+[^18]: SR 812.21)
+[^19]: HMG (SR 812.21)
+[^20]: SR 812.21
+[^21]: bGS 233.2)
+[^22]: SR 812.21
+[^23]: Vgl. Epidemiengesetz (EpG; SR 818.101)
+[^24]: Vgl. Betäubungsmittelgesetz (BetmG; SR 812.121)
+[^25]: Vgl. Lebensmittelgesetz (LMG; SR 817.0)
+[^26]: Vgl. Tierseuchengesetz (TSG; SR 916.40)
+[^27]: Vgl. Heilmittelgesetz (HMG; SR 812.21)
+[^28]: Art. 90 KV
+[^29]: bGS 511.1
+[^30]: bGS 511.2
+[^31]: Art. 23 Epidemiengesetz (EpG; SR 818.101)
+[^32]: VRPG (bGS 143.1)
+[^33]: bGS 811.1 (lf. Nr. 222)
+[^34]: bGS 811.11 (lf. Nr. 237)
+[^35]: bGS 811.11.2 (lf. Nr. 449)
+[^36]: bGS 811.113 (lf. Nr. 606)
+[^37]: bGS 812.11 (lf. Nr. 727)
+[^38]: bGS 812.112 (lf. Nr. 470)
+[^39]: bGS 812.113 (lf. Nr. 471)
+[^40]: bGS 813.12 aGS III/434
+[^41]: bGS 813.21
+[^42]: bGS 816.31
+[^43]: Von den Stimmberechtigten am 25. November 2007 angenommen.
+[^44]: 1. Januar 2008.
