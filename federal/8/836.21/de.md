@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/52"
 title: "Verordnung vom 31. Oktober 2007 über die Familienzulagen (Familienzulagenverordnung; FamZV)"
 short: "FamZV"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/52/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-52-20110101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/52/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-52-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 836.21
 
 (Familienzulagenverordnung, FamZV)
-vom 31. Oktober 2007 (Stand am 1. Januar 2011)
+vom 31. Oktober 2007 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 4 Absatz 3, 13 Absatz 4, 21b Absatz 1, 21e und 27 Absatz 1
@@ -163,38 +163,22 @@ b.
 
 sie an den Unterhalt des Kindes, das nicht in ihrem Haushalt lebt, einen Betrag von mindestens der maximalen vollen Waisenrente der AHV zahlt.
 
-Art. 7
+Art. 710
 
-Kinder mit Wohnsitz im Ausland; Anspruchsvoraussetzungen
+Kinder im Ausland
 (Art. 4 Abs. 3 FamZG)
 
 1 Für Kinder mit Wohnsitz im Ausland werden die Familienzulagen nur ausgerich-
 
-tet, soweit zwischenstaatliche Vereinbarungen das vorschreiben und sofern:
-a.
+tet, sofern zwischenstaatliche Vereinbarungen das vorschreiben.
+1bis Bei Kindern, welche die Schweiz zu Ausbildungszwecken verlassen, wird wäh-
 
-nicht schon im Ausland ein Anspruch auf eine Familienzulage besteht;
-
-b.
-
-der Anspruch in der Schweiz auf einer Erwerbstätigkeit beruht;
-
-c.
-
-die Familienzulage für ein Kind bestimmt ist, zu dem ein Kindesverhältnis
-im Sinne des Zivilgesetzbuches10 besteht (Art. 4 Abs. 1 Bst. a FamZG); und
-
-d.
-
-das Kind das 16. Altersjahr noch nicht vollendet hat.
-
-2 Für Arbeitnehmerinnen und Arbeitnehmer, die nach Artikel 1a Absatz 1 Buch-
-
-stabe c oder Absatz 3 Buchstabe a AHVG11 oder aufgrund einer zwischenstaatlichen
-Vereinbarung obligatorisch in der AHV versichert sind, besteht der Anspruch auf
-Familienzulagen für Kinder mit Wohnsitz im Ausland auch ohne staatsvertragliche
-Verpflichtung, sofern die Bedingungen nach Absatz 1 Buchstaben a und c erfüllt
-sind.
+rend höchstens fünf Jahren vermutet, dass sie weiterhin in der Schweiz Wohnsitz
+haben. Diese Frist beginnt frühestens mit der Vollendung des 16. Altersjahres zu
+laufen.
+2 Arbeitnehmerinnen und Arbeitnehmer, die nach Artikel 1a Absatz 1 Buchstabe c
+oder Absatz 3 Buchstabe a AHVG11 oder aufgrund einer zwischenstaatlichen Vereinbarung obligatorisch in der AHV versichert sind, haben auch ohne staatsvertragliche Verpflichtung Anspruch auf Familienzulagen für Kinder mit Wohnsitz im
+Ausland.
 
 8
 9
@@ -203,7 +187,8 @@ sind.
 
 SR 211.231
 SR 831.101
-SR 210
+Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4951).
 SR 831.10
 
 3
@@ -277,6 +262,13 @@ SR 220
 
 Verordnung
 
+1bis Bezieht der Arbeitnehmer oder die Arbeitnehmerin einen unbezahlten Urlaub, so
+werden die Familienzulagen nach Antritt des Urlaubs noch während des laufenden
+Monats und der drei darauf folgenden Monate ausgerichtet.13
+1ter Nach einem Unterbruch nach Absatz 1 oder 1bis besteht der Anspruch auf Fami-
+
+lienzulagen ab dem ersten Tag des Monats, in dem die Arbeit wieder aufgenommen
+wird.14
 2 Der Anspruch auf Familienzulagen bleibt auch ohne gesetzlichen Lohnanspruch
 
 bestehen:
@@ -328,6 +320,20 @@ Lastenausgleich finanziert.
 
 höchstens 100 Prozent einer durchschnittlichen Jahresausgabe für Familienzulagen
 beträgt.
+13
+14
+
+Eingefügt durch Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4951).
+Eingefügt durch Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4951).
+
+5
+
+836.21
+
+Familienzulagen
+
 Art. 14
 
 Verwendung der Liquidationsüberschüsse
@@ -335,12 +341,6 @@ Verwendung der Liquidationsüberschüsse
 
 Ein bei einem Zusammenschluss oder bei einer Auflösung von Familienausgleichskassen im Sinne von Artikel 14 Buchstabe a oder c FamZG anfallender Überschuss
 wird für Familienzulagen verwendet.
-
-5
-
-836.21
-
-Familienzulagen
 
 3. Abschnitt:
 Familienausgleichskasse der Eidgenössischen Ausgleichskasse
@@ -352,9 +352,8 @@ können sich ihr auch andere Institutionen anschliessen, die der Oberaufsicht de
 Bundes unterstellt sind oder zum Bund in enger Beziehung stehen.
 2 Die Familienausgleichskasse der EAK ist ein Spezialfonds des Bundes im Sinne
 
-von Artikel 52 des Finanzhaushaltgesetzes vom 7. Oktober 200513.
+von Artikel 52 des Finanzhaushaltgesetzes vom 7. Oktober 200515.
 3 Der Bund stellt der Familienausgleichskasse der EAK das erforderliche Personal,
-
 die Räumlichkeiten und die Betriebsmittel gegen Entschädigung zur Verfügung. Die
 Entschädigung des Bundes und die übrigen Verwaltungskosten gehen zulasten der
 Arbeitgeber. Die Arbeitgeber beteiligen sich auch an der Bildung der Schwankungsreserve.
@@ -372,8 +371,7 @@ Nichterwerbstätige Personen
 
 Nicht als nichterwerbstätige Personen im Sinne des FamZG gelten:
 
-13
-14
+15
 
 6
 
@@ -388,20 +386,19 @@ Personen, die in ungetrennter Ehe leben und deren Ehemann oder Ehefrau
 selbstständigerwerbend im Sinne der AHV ist oder eine Altersrente der
 AHV bezieht;
 
-c.
-
-Personen, deren AHV-Beiträge nach Artikel 3 Absatz 3 AHVG14 als bezahlt
-gelten;
-
 SR 611.0
-SR 831.10
 
 836.21
 
 Verordnung
 
-d.15 Asylsuchende, vorläufig Aufgenommene, Schutzbedürftige ohne Aufenthaltsbewilligung und weggewiesene Personen mit Anspruch auf Nothilfe
-nach Artikel 82 des Asylgesetzes vom 26. Juni 199816, deren Beiträge nach
+Personen, deren AHV-Beiträge nach Artikel 3 Absatz 3 AHVG16 als bezahlt
+gelten;
+
+c.
+
+d.17 Asylsuchende, vorläufig Aufgenommene, Schutzbedürftige ohne Aufenthaltsbewilligung und weggewiesene Personen mit Anspruch auf Nothilfe
+nach Artikel 82 des Asylgesetzes vom 26. Juni 199818, deren Beiträge nach
 Artikel 14 Absatz 2bis des AHVG noch nicht festgesetzt sind.
 Art. 17
 
@@ -409,7 +406,7 @@ Bemessung des Einkommens der Nichterwerbstätigen
 (Art. 19 Abs. 2 FamZG)
 
 Für die Bemessung des Einkommens der Nichterwerbstätigen ist das steuerbare
-Einkommen nach dem Bundesgesetz vom 14. Dezember 199017 über die direkte
+Einkommen nach dem Bundesgesetz vom 14. Dezember 199019 über die direkte
 Bundessteuer massgebend.
 Art. 18
 
@@ -417,17 +414,18 @@ Vorbehalt von kantonalen Regelungen
 
 Die Kantone können für die Berechtigten günstigere Regelungen festlegen.
 
-4a. Abschnitt:18 Familienzulagenregister
+4a. Abschnitt:20 Familienzulagenregister
 Art. 18a
 
 Inhalt des Familienzulagenregisters
 
 1 Das Familienzulagenregister enthält die folgenden Daten:
 
-15
 16
 17
 18
+19
+20
 
 a.
 
@@ -461,14 +459,7 @@ h.
 
 die gesetzliche Grundlage der Familienzulage;
 
-i.
-
-den Beginn und das Ende des Anspruchs;
-
-j.
-
-den Arbeitgeber, sofern die Familienausgleichskasse, der er angeschlossen
-ist, dies verlangt.
+SR 831.10
 Eingefügt durch Ziff. I der V vom 28. Okt. 2009, in Kraft seit 8. Nov. 2009
 (AS 2009 5367).
 SR 142.31
@@ -481,6 +472,15 @@ Eingefügt durch Ziff. I der V vom 8. Sept. 2010, in Kraft seit 15. Okt. 2010
 836.21
 
 Familienzulagen
+
+i.
+
+den Beginn und das Ende des Anspruchs;
+
+j.
+
+den Arbeitgeber, sofern die Familienausgleichskasse, der er angeschlossen
+ist, dies verlangt.
 
 2 Das Bundesamt für Sozialversicherungen erlässt Weisungen über die Einzelheiten
 
@@ -510,7 +510,7 @@ das Bundesamt für Sozialversicherungen, soweit es Aufgaben nach Artikel 27 Absa
 
 e.
 
-das Staatssekretariat für Wirtschaft, soweit es Aufgaben nach Artikel 83 Absatz 1 des Arbeitslosenversicherungsgesetzes vom 25. Juni 198219 erfüllt.
+das Staatssekretariat für Wirtschaft, soweit es Aufgaben nach Artikel 83 Absatz 1 des Arbeitslosenversicherungsgesetzes vom 25. Juni 198221 erfüllt.
 
 Art. 18c
 
@@ -536,6 +536,16 @@ innerhalb eines Arbeitstages.
 Erfüllung der Meldepflicht nach Absatz 1 erforderlichen Daten. Erhalten sie Kenntnis von einer den Zulagenanspruch beeinflussenden Änderung, so melden sie diese
 innerhalb von zehn Arbeitstagen.
 
+21
+
+8
+
+SR 837.0
+
+836.21
+
+Verordnung
+
 Art. 18e
 
 Kontrolle der Meldepflicht
@@ -546,17 +556,6 @@ die Anzahl der eingegangenen Meldungen jeder Stelle nach Artikel 21c FamZG.
 2 Stellt es Mängel fest oder vermutet es Versäumnisse, so fordert es die betreffende
 
 Stelle unter Fristansetzung auf, die erforderlichen Daten nachzuliefern.
-
-19
-
-8
-
-SR 837.0
-
-836.21
-
-Verordnung
-
 3 Kommt die Stelle der Aufforderung nicht nach, so meldet das Bundesamt für
 
 Sozialversicherungen sie bei der zuständigen Aufsichtsbehörde.
@@ -591,19 +590,34 @@ Datenschutz und Informatiksicherheit
 
 a.
 
-der Verordnung vom 14. Juni 199320 zum Bundesgesetz über den Datenschutz;
+der Verordnung vom 14. Juni 199322 zum Bundesgesetz über den Datenschutz;
 
 b.
 
-den Artikeln 8–10 der Verordnung vom 26. September 200321 über die Informatik und Telekommunikation in der Bundesverwaltung;
+den Artikeln 8–10 der Verordnung vom 26. September 200323 über die Informatik und Telekommunikation in der Bundesverwaltung;
 
 c.
 
-den Weisungen des Informatikrates Bund vom 27. September 200422 über
+den Weisungen des Informatikrates Bund vom 27. September 200424 über
 die Informatiksicherheit in der Bundesverwaltung.
 
 2 Die Zentrale Ausgleichsstelle, die Stellen nach Artikel 21c FamZG und die Arbeitgeber treffen die notwendigen organisatorischen und technischen Massnahmen zur
 Sicherung der Daten.
+
+22
+23
+24
+
+SR 235.11
+SR 172.010.58
+Diese Weisungen sind in elektronischer Form auf der Internetseite des IRB abrufbar:
+http://www.isb.admin.ch/themen/sicherheit/00150/00836/index.html?lang=de.
+
+9
+
+836.21
+
+Familienzulagen
 
 Art. 18i
 
@@ -616,21 +630,6 @@ Frist werden sie dem Bundesarchiv zur Archivierung angeboten.
 2 Die vom Bundesarchiv als nicht archivwürdig eingestuften Daten werden vernich-
 
 tet.
-
-20
-21
-22
-
-SR 235.11
-SR 172.010.58
-Diese Weisungen sind in elektronischer Form auf der Internetseite des IRB abrufbar:
-http://www.isb.admin.ch/themen/sicherheit/00150/00836/index.html?lang=de.
-
-9
-
-836.21
-
-Familienzulagen
 
 5. Abschnitt: Beschwerdebefugnis der Behörden
 Art. 19
@@ -674,6 +673,12 @@ die anspruchsberechtigten Personen und die Kinder.
 für Sozialversicherungen erlässt Weisungen über die Erhebung der Daten und deren
 Zusammenstellung und Aufbereitung nach Kantonen.
 
+10
+
+836.21
+
+Verordnung
+
 7. Abschnitt: Schlussbestimmungen
 Art. 21
 
@@ -685,13 +690,6 @@ Art. 22
 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
-
-10
-
-836.21
-
-Verordnung
-
 Art. 23
 
 Übergangsbestimmungen
@@ -705,7 +703,7 @@ von drei Jahren abzubauen.
 Errichtung zuzüglich einer marktüblichen Verzinsung innerhalb von drei Jahren
 nach dem Inkrafttreten dieser Verordnung zurück. Sie überwälzt diese Kosten auf
 die Arbeitgeber.
-Art. 23a23
+Art. 23a25
 
 Übergangsbestimmungen zur Änderung vom 8. September 2010
 
@@ -724,7 +722,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
-23
+25
 
 Eingefügt durch Ziff. I der V vom 8. Sept. 2010, in Kraft seit 15. Okt. 2010
 (AS 2010 4495).
@@ -740,9 +738,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…24
+…26
 
-24
+26
 
 12
 
