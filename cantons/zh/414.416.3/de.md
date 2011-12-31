@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.416.3"
 title: "Verordnung über die Berufseinführung der Lehrpersonen der Volksschule"
 lang: "de"
-version: "2002-10-01"
-source: "https://zh.odat.ch/cc/414.416.3-040.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/414.416.3-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22144"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -20,11 +20,11 @@ Der Regierungsrat beschliesst:
 
 ###### § 1 Berufseinführung
 
-Lehrpersonen, welche die Lehrtätigkeit an der öffentlichen Volksschule aufnehmen, absolvieren eine Berufseinführung.
+<sup>1</sup> Lehrpersonen, welche die Lehrtätigkeit an der öffentlichen Volksschule aufnehmen, absolvieren eine Berufseinführung.
 
-Für Lehrpersonen ohne Berufserfahrung beginnt die Berufseinführung mit der Aufnahme der Lehrtätigkeit und dauert zwei Jahre. Sie umfasst neben der Berufstätigkeit die fachliche Begleitung der Unterrichtstätigkeit sowie die obligatorische und fakultative Weiterbildung.
+<sup>2</sup> Für Lehrpersonen ohne Berufserfahrung beginnt die Berufseinführung mit der Aufnahme der Lehrtätigkeit und dauert zwei Jahre. Sie umfasst neben der Berufstätigkeit die fachliche Begleitung der Unterrichtstätigkeit sowie die obligatorische und fakultative Weiterbildung.
 
-Lehrpersonen mit Berufserfahrung können während des ersten Jahres die fakultativen Angebote der Berufseinführung benützen.
+<sup>3</sup> Lehrpersonen mit Berufserfahrung können während des ersten Jahres die fakultativen Angebote der Berufseinführung benützen.
 
 ###### § 2 Trägerschaft
 
@@ -38,41 +38,41 @@ Die Berufseinführung ist für die Lehrpersonen unentgeltlich.
 
 ###### § 4 Fachbegleiterinnen und Fachbegleiter
 
-Die Fachbegleiterinnen und Fachbegleiter unterstützen die Lehrpersonen in ihren Aufgaben, insbesondere im organisatorischen und methodisch-didaktischen Bereich.
+<sup>1</sup> Die Fachbegleiterinnen und Fachbegleiter unterstützen die Lehrpersonen in ihren Aufgaben, insbesondere im organisatorischen und methodisch-didaktischen Bereich.
 
-Die Pädagogische Hochschule ist für die Aus- und Weiterbildung der Fachbegleiterinnen und Fachbegleiter zuständig. Diese findet in der unterrichtsfreien Zeit statt.
+<sup>2</sup> Die Pädagogische Hochschule ist für die Aus- und Weiterbildung der Fachbegleiterinnen und Fachbegleiter zuständig. Diese findet in der unterrichtsfreien Zeit statt.
 
 ###### § 5 Bezeichnung und Zuteilung
 
-Einzelne oder mehrere Gemeindeschulpflegen gemeinsam bezeichnen in Absprache mit der Pädagogischen Hochschule die Fachbegleiterinnen und Fachbegleiter.
+<sup>1</sup> Einzelne oder mehrere Gemeindeschulpflegen gemeinsam bezeichnen in Absprache mit der Pädagogischen Hochschule die Fachbegleiterinnen und Fachbegleiter.
 
-Die Zuteilung der Fachbegleiterinnen und Fachbegleiter erfolgt im Einvernehmen mit den Lehrpersonen.
+<sup>2</sup> Die Zuteilung der Fachbegleiterinnen und Fachbegleiter erfolgt im Einvernehmen mit den Lehrpersonen.
 
 ###### § 6 Finanzierung
 
-Die Fachbegleiterinnen und Fachbegleiter werden für ihren Aufwand gemäss Lohnklasse 22 Erfahrungsstufe 1 entschädigt. Die Pädagogische Hochschule legt den zulässigen Aufwand fest.
+<sup>1</sup> Die Fachbegleiterinnen und Fachbegleiter werden für ihren Aufwand gemäss Lohnklasse 22 Erfahrungsstufe 1 entschädigt. Die Pädagogische Hochschule legt den zulässigen Aufwand fest.
 
-Staat und Gemeinden tragen die Entschädigungen für die Fachbegleiterinnen und Fachbegleiter gemäss § 3 der Beitragsklassenverordnung[^2].
+<sup>2</sup> An die Entschädigungen für die Fachbegleiterinnen und Fachbegleiter leistet der Kanton einen Anteil gemäss § 61 Abs. 1 des Volksschulgesetzes vom 7. Februar 2005[^2].[^3]
 
 # III. Obligatorische Weiterbildung
 
 ###### § 7 Allgemeines Weiterbildungsangebot
 
-Die Pädagogische Hochschule legt Art und Umfang der obligatorischen Weiterbildung fest. Die Weiterbildung findet während der Unterrichtszeit statt und dauert längstens 25 Unterrichtstage.
+<sup>1</sup> Die Pädagogische Hochschule legt Art und Umfang der obligatorischen Weiterbildung fest. Die Weiterbildung findet während der Unterrichtszeit statt und dauert längstens 25 Unterrichtstage.
 
-Die obligatorische Weiterbildung wird in der Regel im zweiten Berufsjahr nach Aufnahme der Lehrtätigkeit besucht. Die Weiterbildung ist spätestens nach drei Berufsjahren abzuschliessen.
+<sup>2</sup> Die obligatorische Weiterbildung wird in der Regel im zweiten Berufsjahr nach Aufnahme der Lehrtätigkeit besucht. Die Weiterbildung ist spätestens nach drei Berufsjahren abzuschliessen.
 
 ###### § 8 Besondere Weiterbildungsveranstaltungen
 
-Die Bildungsdirektion kann für Lehrpersonen mit ausserkantonalen und ausländischen Studienabschlüssen sowie für Lehrpersonen mit einer stufenfremden Lehrbefähigung besondere Weiterbildungsveranstaltungen obligatorisch erklären.
+<sup>1</sup> Die Bildungsdirektion kann für Lehrpersonen mit ausserkantonalen und ausländischen Studienabschlüssen sowie für Lehrpersonen mit einer stufenfremden Lehrbefähigung besondere Weiterbildungsveranstaltungen obligatorisch erklären.
 
-Die Weiterbildung findet in der Regel während der Unterrichtszeit statt und dauert längstens fünf Unterrichtstage.
+<sup>2</sup> Die Weiterbildung findet in der Regel während der Unterrichtszeit statt und dauert längstens fünf Unterrichtstage.
 
 ###### § 9 Stellvertretung und Finanzierung
 
-Fällt der Unterricht zufolge der Weiterbildung aus, wird er so weit als möglich von Studierenden der Pädagogischen Hochschule übernommen, sonst von Vikarinnen und Vikaren.
+<sup>1</sup> Fällt der Unterricht zufolge der Weiterbildung aus, wird er so weit als möglich von Studierenden der Pädagogischen Hochschule übernommen, sonst von Vikarinnen und Vikaren.
 
-Die Entschädigungen für Studierende gehen zu Lasten der Pädagogischen Hochschule, jene für Vikarinnen und Vikare zu Lasten von Staat und Gemeinden.
+<sup>2</sup> Die Entschädigungen für Studierende gehen zulasten der Pädagogischen Hochschule, jene für Vikarinnen und Vikare zulasten von Staat und Gemeinden.
 
 ###### § 10 Erfüllung der obligatorischen Weiterbildung
 
@@ -91,4 +91,5 @@ Die fakultativen Angebote der Berufseinführung umfassen Beratung und Kurse. Die
 Diese Verordnung tritt rückwirkend auf den Beginn des Schuljahres 2002/2003 in Kraft.
 
 [^1]: OS 58, 16.
-[^2]: 412.322.
+[^2]: LS 412.100.
+[^3]: Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 900; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
