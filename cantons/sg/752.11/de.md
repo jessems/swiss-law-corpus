@@ -3,182 +3,381 @@ jurisdiction: "SG"
 number: "752.11"
 title: "Vollzugsverordnung zum Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/71634/de"
+version: "2012-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/752.11/versions/342/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14174"
-format: "pdf"
+format: "lexwork"
 ---
 
 752.11
 
-Vollzugsverordnung
-zum Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz
-vom 13. Mai 1975 1
+Vollzugsverordnung<br>zum Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz
+
+vom 13.05.1975 (Stand 13.12.2011)
+
 Landammann und Regierungsrat des Kantons St.Gallen
+
 erlassen
-in Anwendung von Art. 57 des Einführungsgesetzes zum eidgenössischen
-Gewässerschutzgesetz vom 2. Dezember 1973 (EG)2
-als Verordnung:
 
-I. Allgemeine Bestimmungen
-Art. 1 bis 13. 3
-1
+in Anwendung von Art. 57 des Einführungsgesetzes zum eidgenössischen Gewässerschutzgesetz vom 2. Dezember 1973 (EG)[^1]
 
-II. Bewilligungsverfahren
-Art. 14 bis 24. 4
-1
+als Verordnung:[^2]
 
-III. Besondere Bestimmungen
-1. Abwasserbeseitigung und Baubewilligungen
-Art. 25 bis 27. 5
-1
+# (1.) I. Allgemeine Bestimmungen
 
-2. Gebühren für Abfallbeseitigung (Art. 25 EG) 6
-Art. 28. 7
-Art. 29.8
-Art. 30.9
-Art. 31.10
-Art. 32.11
-Art. 33.12
-Art. 34.13
-Art. 35.14
+###### Art. 1\* …
 
-3. Schadendienst (Art. 29 und 30 EG)15
-Art. 36 bis 47. 16
-1
+###### Art. 2\* …
 
-Art. 48 und 49. 17
-1
+###### Art. 3\* …
 
-Art. 50 und 51. 18
-1
+###### Art. 4\* …
 
-Art. 52. 19
-1
+###### Art. 5\* …
 
-4. Gewässerschutzbereiche (Art. 31 EG) 20
-Art. 53 bis 55. 21
-1
+###### Art. 6\* …
 
-5. Gefährdende Anlagen
-Art. 56 bis 60. 22
-1
+###### Art. 7\* …
 
-6. Ablagerungen
-Art. 61 und 62. 23
-1
+###### Art. 8\* …
 
-Regionale Deponien
-Art. 63.24
-1 Das Amt für Umwelt und Energie kann nach Anhören der beteiligten
-Gemeinderäte die Einrichtung einer regionalen Deponie für Aushub-, Erdund Steinmaterial anordnen.
+###### Art. 9\* …
 
-IV. Staatsbeiträge (Art. 47 EG)25
-Beitragsgesuche
-Art. 64.26
-1
-Gesuche um Kantons- und Bundesbeiträge sind dem Amt für Umwelt und
-Energie einzureichen.
-2 Das Amt für Umwelt und Energie bestimmt, welche Unterlagen dem
-Beitragsgesuch beizugeben sind.
-Projektgenehmigung
-Art. 65.27
-1
-Das Amt für Umwelt und Energie genehmigt die zur Beitragsgewährung
-eingereichten Projekte.
-Beitragszusicherung
-a) des Kantons
-Art. 66.28
-1 Das Amt für Umwelt und Energie sichert unabhängig von der Beitragshöhe
-im Rahmen des Voranschlags Kantonsbeiträge zu.
-2
-Diese werden unter dem Vorbehalt zugesichert, dass auch der Bund für die
-gleichen Anlagen und Anlageteile Beiträge zusichert.
-b) des Bundes
-Art. 67.29
-1
-Das Amt für Umwelt und Energie holt die Beitragszusicherung des Bundes
-ein oder prüft allenfalls die eingereichten Projekte im Hinblick auf eine
-vorzeitige Ausführungsbewilligung.
-Art. 68. 30
-1
+###### Art. 10\* …
 
-Art. 69. 31
-1
+###### Art. 11\* …
 
-Abrechnung
-Art. 70.32
-1
-Nach Abschluss der Bauabrechnung sind dem Amt für Umwelt und Energie
-einzureichen:
-1. die Schlussabrechnung,
-2. die Ausführungszeichnungen,
-3. weitere Unterlagen gemäss Anordnung des Amtes für Umwelt und
-Energie.
-Auszahlung von Staatsbeiträgen
-Art. 71.
-1
-Staatsbeiträge können ausgerichtet werden, wenn eine vom Bund
-genehmigte Abrechnung vorliegt.
-2 Liegt eine solche Abrechnung nicht vor, kann der Regierungsrat im
-Einzelfall bestimmen, ob und in welcher Höhe Teilzahlungen geleistet
-werden. Die Auszahlung der Staatsbeiträge erfolgt im Rahmen der
-Budgetkredite und der jeweils verfügbaren Mittel.
+###### Art. 12\* …
 
-V. Schluss- und Übergangsbestimmungen
-Art. 72 und 73. 33
-1
+###### Art. 13\* …
 
-Vollzugsbeginn
-Art. 74.
+# (2.) II. Bewilligungsverfahren
 
-1 Diese Verordnung wird nach der Genehmigung des Bundesrates ab 1.
+###### Art. 14\* …
 
-September 1975 angewendet.
+###### Art. 15\* …
 
-Anhang
-Zusätzliche Befugnisse der Gemeinden 34
+###### Art. 16\* …
 
-1 nGS 10-55. Vom Bundesrat genehmigt am 19. Juni 1975; in Vollzug ab 1.
-September 1975. Geändert durch Abschnitt II des V. Nachtrags zur VV zum
-FSG, nGS 26-149 (sGS 871.11); Nachtrag vom 23. November 1993, nGS 28101; II. Nachtrag vom 1. März 1994, nGS 29-27; Abschnitt II Ziff. 40 des
-VII. Nachtrags zur EDBO-MS, nGS 31-31 (sGS 143.4); Art. 23 GschVV,
-nGS 32-23 (sGS 752.21); Art. 45 VöB vom 21. April 1998, nGS 33-50 (sGS
-841.11); Abschnitt II Ziff. 16 des III. Nachtrags zur Haushaltverordnung vom
-5. Dezember 2000, nGS 36-30 (sGS 151.53); Abschnitt III Ziff. 1 des
-Nachtrags zur GSchVV vom 2. Juli 2002, nGS 37-97 (sGS 752.21); Art. 7 der
-ErmV vom 22. Juni 2004, nGS 39-65 (sGS 141.41); Abschnitt II Ziff. 51 des
-VI. Nachtrags zum GeschR vom 30. Oktober 2007, nGS 42-101 (sGS 141.3).
-2 sGS 752.1.
-3 Aufgehoben durch GschVV.
-4 Aufgehoben durch GschVV.
-5 Aufgehoben durch GschVV.
-6 EG zum eidg Gewässerschutzgesetz, sGS 752.1.
-7 Aufgehoben durch Nachtrag zur GSchVV.
-8 Aufgehoben durch Nachtrag zur GSchVV.
-9 Aufgehoben durch Nachtrag zur GSchVV.
-10 Aufgehoben durch Nachtrag zur GSchVV.
-11 Aufgehoben durch Nachtrag zur GSchVV.
-12 Aufgehoben durch Nachtrag zur GSchVV.
-13 Aufgehoben durch Nachtrag zur GSchVV.
-14 Aufgehoben durch Nachtrag zur GSchVV.
-15 EG zum eidg Gewässerschutzgesetz, sGS 752.1
-16 Aufgehoben durch V. Nachtrag zur VV zum FSG.
-17 Aufgehoben durch GschVV.
-18 Aufgehoben durch V. Nachtrag zur VV zum FSG.
-19 Aufgehoben durch GschVV.
-20 EG zum eidg Gewässerschutzgesetz, sGS 752.1
-21 Aufgehoben durch GschVV.
-22 Aufgehoben durch GschVV.
-23 Aufgehoben durch GschVV.
-24 Geändert durch VI. Nachtrag zum GeschR.
-25 EG zum eidg Gewässerschutzgesetz, sGS 752.1
-26 Geändert durch VI. Nachtrag zum GeschR.
-27 Geändert durch VI. Nachtrag zum GeschR.
-28 Geändert durch VI. Nachtrag zum GeschR.
-29 Geändert durch VI. Nachtrag zum GeschR.
-30 Aufgehoben durch II. Nachtrag.
-31 Aufgehoben durch VöB.
-32 Geändert durch VI. Nachtrag zum GeschR.
-33 Aufgehoben durch GschVV.
-34 Überholt durch GschVV.
+###### Art. 17\* …
+
+###### Art. 18\* …
+
+###### Art. 19\* …
+
+###### Art. 20\*
+
+###### Art. 21\* …
+
+###### Art. 22\* …
+
+###### Art. 23\* …
+
+###### Art. 24\* …
+
+# (3.) III. Besondere Bestimmungen
+
+## (3.1.) 1. Abwasserbeseitigung und Baubewilligungen
+
+###### Art. 25\* …
+
+###### Art. 26\* …
+
+###### Art. 27\* …
+
+## (3.2.) 2. Gebühren für Abfallbeseitigung (Art. 25 EG)[^3]
+
+###### Art. 28\* …
+
+###### Art. 29\* …
+
+###### Art. 30\* …
+
+###### Art. 31\* …
+
+###### Art. 32\* …
+
+###### Art. 33\* …
+
+###### Art. 34\* …
+
+###### Art. 35\* …
+
+## (3.3.) 3. Schadendienst (Art. 29 und 30 EG)[^4]
+
+###### Art. 36\* …
+
+###### Art. 37\* …
+
+###### Art. 38\* …
+
+###### Art. 39\* …
+
+###### Art. 40\* …
+
+###### Art. 41\* …
+
+###### Art. 42\* …
+
+###### Art. 43\* …
+
+###### Art. 44\* …
+
+###### Art. 45\* …
+
+###### Art. 46\* …
+
+###### Art. 47\* …
+
+###### Art. 48\* …
+
+###### Art. 49\* …
+
+###### Art. 50\* …
+
+###### Art. 51\* …
+
+###### Art. 52\* …
+
+## (3.4.) 4. Gewässerschutzbereiche (Art. 31 EG)[^5]
+
+###### Art. 53\* …
+
+###### Art. 54\* …
+
+###### Art. 55\* …
+
+## (3.5.) 5. Gefährdende Anlagen
+
+###### Art. 56\* …
+
+###### Art. 57\* …
+
+###### Art. 58\* …
+
+###### Art. 59\* …
+
+###### Art. 60\*
+
+## (3.6.) 6. Ablagerungen
+
+###### Art. 61\* …
+
+###### Art. 62\* …
+
+###### Art. 63\* …
+
+# (4.) IV. Staatsbeiträge (Art. 47 EG)[^6]
+
+###### Art. 64\* Beitragsgesuche
+
+<sup>1</sup> Gesuche um Kantons- und Bundesbeiträge sind dem Amt für Umwelt und Energie einzureichen.
+
+<sup>2</sup> Das Amt für Umwelt und Energie bestimmt, welche Unterlagen dem Beitragsgesuch beizugeben sind.
+
+###### Art. 65\* Projektgenehmigung
+
+<sup>1</sup> Das Amt für Umwelt und Energie genehmigt die zur Beitragsgewährung eingereichten Projekte.
+
+###### Art. 66\* Beitragszusicherung a) des Kantons
+
+<sup>1</sup> Das Amt für Umwelt und Energie sichert unabhängig von der Beitragshöhe im Rahmen des Voranschlags Kantonsbeiträge zu.
+
+<sup>2</sup> Diese werden unter dem Vorbehalt zugesichert, dass auch der Bund für die gleichen Anlagen und Anlageteile Beiträge zusichert.
+
+###### Art. 67\* b) des Bundes
+
+<sup>1</sup> Das Amt für Umwelt und Energie holt die Beitragszusicherung des Bundes ein oder prüft allenfalls die eingereichten Projekte im Hinblick auf eine vorzeitige Ausführungsbewilligung.
+
+###### Art. 68\* …
+
+###### Art. 69\* …
+
+###### Art. 70\* Abrechnung
+
+<sup>1</sup> Nach Abschluss der Bauabrechnung sind dem Amt für Umwelt und Energie einzureichen:
+
+- 1. die Schlussabrechnung,
+- 2. die Ausführungszeichnungen,
+- 3. weitere Unterlagen gemäss Anordnung des Amtes für Umwelt und Energie.
+
+###### Art. 71 Auszahlung von Staatsbeiträgen
+
+<sup>1</sup> Staatsbeiträge können ausgerichtet werden, wenn eine vom Bund genehmigte Abrechnung vorliegt.
+
+<sup>2</sup> Liegt eine solche Abrechnung nicht vor, kann der Regierungsrat im Einzelfall bestimmen, ob und in welcher Höhe Teilzahlungen geleistet werden. Die Auszahlung der Staatsbeiträge erfolgt im Rahmen der Budgetkredite und der jeweils verfügbaren Mittel.
+
+# (5.) V. Schluss- und Übergangsbestimmungen
+
+###### Art. 72\* …
+
+###### Art. 73\* …
+
+###### Art. 74 Vollzugsbeginn
+
+<sup>1</sup> Diese Verordnung wird nach der Genehmigung des Bundesrates ab 1. September 1975 angewendet.
+
+nGS 10–55
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 10–55 | 13.05.1975 | 01.09.1975 |
+| Art. 1 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 2 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 3 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 4 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 5 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 6 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 7 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 8 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 9 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 10 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 11 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 12 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 13 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 14 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 15 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 16 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 17 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 18 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 19 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 20 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 21 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 22 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 23 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 24 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 25 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 26 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 27 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 28 | aufgehoben | 37–97 | 02.07.2002 | *keine Angabe* |
+| Art. 29 | aufgehoben | 37–97 | 02.07.2002 | *keine Angabe* |
+| Art. 30 | aufgehoben | 37–97 | 02.07.2002 | *keine Angabe* |
+| Art. 31 | aufgehoben | 37–97 | 02.07.2002 | *keine Angabe* |
+| Art. 32 | aufgehoben | 37–97 | 02.07.2002 | *keine Angabe* |
+| Art. 33 | aufgehoben | 37–97 | 02.07.2002 | *keine Angabe* |
+| Art. 34 | aufgehoben | 37–97 | 02.07.2002 | *keine Angabe* |
+| Art. 35 | aufgehoben | 37–97 | 02.07.2002 | *keine Angabe* |
+| Art. 36 | aufgehoben | 26–149 | 19.11.1991 | *keine Angabe* |
+| Art. 37 | geändert | 26–149 | 19.11.1991 | *keine Angabe* |
+| Art. 38 | geändert | 26–149 | 19.11.1991 | *keine Angabe* |
+| Art. 39 | aufgehoben | 26–149 | 19.11.1991 | *keine Angabe* |
+| Art. 40 | geändert | 26–149 | 19.11.1991 | *keine Angabe* |
+| Art. 41 | aufgehoben | 26–149 | 19.11.1991 | *keine Angabe* |
+| Art. 42 | aufgehoben | 26–149 | 19.11.1991 | *keine Angabe* |
+| Art. 43 | aufgehoben | 26–149 | 19.11.1991 | *keine Angabe* |
+| Art. 44 | aufgehoben | 26–149 | 19.11.1991 | *keine Angabe* |
+| Art. 45 | aufgehoben | 26–149 | 19.11.1991 | *keine Angabe* |
+| Art. 46 | aufgehoben | 26–149 | 19.11.1991 | *keine Angabe* |
+| Art. 47 | aufgehoben | 26–149 | 19.11.1991 | *keine Angabe* |
+| Art. 48 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 49 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 50 | aufgehoben | 26–149 | 19.11.1991 | *keine Angabe* |
+| Art. 51 | aufgehoben | 26–149 | 19.11.1991 | *keine Angabe* |
+| Art. 52 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 53 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 54 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 55 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 56 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 57 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 58 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 59 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 60 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 61 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 62 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 63 | aufgehoben | 47–22 | 13.12.2011 | *keine Angabe* |
+| Art. 64 | aufgehoben | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 65 | aufgehoben | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 66 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 67 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 68 | aufgehoben | 29–27 | 01.03.1994 | *keine Angabe* |
+| Art. 69 | aufgehoben | 33–50 | 21.04.1998 | *keine Angabe* |
+| Art. 70 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 72 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+| Art. 73 | aufgehoben | 32–23 | 21.01.1997 | *keine Angabe* |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 13.05.1975 | 01.09.1975 | Erlass | Grunderlass | 10–55 |
+| 19.11.1991 | *keine Angabe* | Art. 36 | aufgehoben | 26–149 |
+| 19.11.1991 | *keine Angabe* | Art. 37 | geändert | 26–149 |
+| 19.11.1991 | *keine Angabe* | Art. 38 | geändert | 26–149 |
+| 19.11.1991 | *keine Angabe* | Art. 39 | aufgehoben | 26–149 |
+| 19.11.1991 | *keine Angabe* | Art. 40 | geändert | 26–149 |
+| 19.11.1991 | *keine Angabe* | Art. 41 | aufgehoben | 26–149 |
+| 19.11.1991 | *keine Angabe* | Art. 42 | aufgehoben | 26–149 |
+| 19.11.1991 | *keine Angabe* | Art. 43 | aufgehoben | 26–149 |
+| 19.11.1991 | *keine Angabe* | Art. 44 | aufgehoben | 26–149 |
+| 19.11.1991 | *keine Angabe* | Art. 45 | aufgehoben | 26–149 |
+| 19.11.1991 | *keine Angabe* | Art. 46 | aufgehoben | 26–149 |
+| 19.11.1991 | *keine Angabe* | Art. 47 | aufgehoben | 26–149 |
+| 19.11.1991 | *keine Angabe* | Art. 50 | aufgehoben | 26–149 |
+| 19.11.1991 | *keine Angabe* | Art. 51 | aufgehoben | 26–149 |
+| 01.03.1994 | *keine Angabe* | Art. 68 | aufgehoben | 29–27 |
+| 21.01.1997 | *keine Angabe* | Art. 1 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 2 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 3 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 4 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 5 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 6 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 7 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 8 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 9 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 10 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 11 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 12 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 13 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 14 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 15 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 16 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 17 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 18 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 19 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 20 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 21 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 22 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 23 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 24 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 25 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 26 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 27 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 48 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 49 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 52 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 53 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 54 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 55 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 56 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 57 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 58 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 59 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 60 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 61 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 62 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 72 | aufgehoben | 32–23 |
+| 21.01.1997 | *keine Angabe* | Art. 73 | aufgehoben | 32–23 |
+| 21.04.1998 | *keine Angabe* | Art. 69 | aufgehoben | 33–50 |
+| 02.07.2002 | *keine Angabe* | Art. 28 | aufgehoben | 37–97 |
+| 02.07.2002 | *keine Angabe* | Art. 29 | aufgehoben | 37–97 |
+| 02.07.2002 | *keine Angabe* | Art. 30 | aufgehoben | 37–97 |
+| 02.07.2002 | *keine Angabe* | Art. 31 | aufgehoben | 37–97 |
+| 02.07.2002 | *keine Angabe* | Art. 32 | aufgehoben | 37–97 |
+| 02.07.2002 | *keine Angabe* | Art. 33 | aufgehoben | 37–97 |
+| 02.07.2002 | *keine Angabe* | Art. 34 | aufgehoben | 37–97 |
+| 02.07.2002 | *keine Angabe* | Art. 35 | aufgehoben | 37–97 |
+| 30.10.2007 | *keine Angabe* | Art. 64 | aufgehoben | 42–101 |
+| 30.10.2007 | *keine Angabe* | Art. 65 | aufgehoben | 42–101 |
+| 30.10.2007 | *keine Angabe* | Art. 66 | geändert | 42–101 |
+| 30.10.2007 | *keine Angabe* | Art. 67 | geändert | 42–101 |
+| 30.10.2007 | *keine Angabe* | Art. 70 | geändert | 42–101 |
+| 13.12.2011 | *keine Angabe* | Art. 63 | aufgehoben | 47–22 |
+
+[^1]: sGS 752.1.
+[^2]: nGS 10–55. Vom Bundesrat genehmigt am 19. Juni 1975; in Vollzug ab 1. September 1975.
+[^3]: EG zum eidg Gewässerschutzgesetz, sGS 752.1.
+[^4]: EG zum eidg Gewässerschutzgesetz, sGS 752.1.
+[^5]: EG zum eidg Gewässerschutzgesetz, sGS 752.1.
+[^6]: EG zum eidg Gewässerschutzgesetz, sGS 752.1.
