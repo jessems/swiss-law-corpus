@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "724.11"
 title: "Wasserwirtschaftsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/724.11-071.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/724.11-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22896"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -96,9 +96,7 @@ Dem Staat und den Gemeinden steht für Forderungen aus dem Hochwasserschutz und 
 
 <sup>1</sup> Die Oberflächengewässer sind so zu sichern, dass durch häufige Hochwasser keine Menschen unmittelbar gefährdet werden und keine unzumutbaren Schäden an öffentlichem und privatem Eigentum entstehen. Bei fliessenden Oberflächengewässern ist der Hochwasserschutz unter Berücksichtigung der Siedlungsentwässerung sicherzustellen.
 
-<sup>2</sup> Dem Hochwasserschutz dienen unter Beachtung des natürlichen Wasserhaushalts insbesondere:
-
-<sup>3</sup> Gewässerunterhalt, Gewässerausbau, Rückhaltung von Abflussspitzen, Entlastungsgerinne, Seeregulierung, Wildbachsperren und Hangsicherungen, Ausscheiden von Gefahrenbereichen, Versickerung von Meteorwasser.
+<sup>2</sup> Dem Hochwasserschutz dienen unter Beachtung des natürlichen Wasserhaushalts insbesondere: Gewässerunterhalt, Gewässerausbau, Rückhaltung von Abflussspitzen, Entlastungsgerinne, Seeregulierung, Wildbachsperren und Hangsicherungen, Ausscheiden von Gefahrenbereichen, Versickerung von Meteorwasser.
 
 ###### § 13 Aufgabenteilung
 
@@ -122,21 +120,15 @@ Dem Staat und den Gemeinden steht für Forderungen aus dem Hochwasserschutz und 
 
 <sup>5</sup> Öffentliche Hochwasserschutzmassnahmen, an welchen Dritte besonders interessiert sind, können durch die Interessierten vorfinanziert werden. Die Direktion oder die Wasserbaubehörde der Gemeinde entscheidet darüber auf Gesuch hin vor Durchführung des wasserbaupolizeilichen Bewilligungsverfahrens und regelt die zinslose Rückzahlung. Sie kann die Durchführung untergeordneter Massnahmen den Interessierten übertragen.[^1]
 
-###### § 15 Staatsbeiträge an Gemeinden – a. Grundsatz
+###### § 15[^6] Förderung – a. Grundsatz
 
-<sup>1</sup> Der Staat leistet den Gemeinden Kostenanteile an die verbleibenden Kosten von Hochwasserschutzmassnahmen sowie an Ausdolungen.
+<sup>1</sup> Der Staat kann Hochwasserschutzmassnahmen, Ausdolungen von Gewässern sowie Massnahmen zur Renaturierung von Gewässern mit Subventionen bis zu 30% der anrechenbaren Kosten fördern.
 
-<sup>2</sup> Unterhaltsarbeiten, wie Mähen der Böschungen, Durchforsten von Ufergehölzen und Reinigen der Gewässerbette, sowie das Erstellen von Eindolungen sind nicht beitragsberechtigt.
+<sup>2</sup> Der Regierungsrat regelt die Einzelheiten.
 
-###### § 16 b. Beitragshöhe
+###### § 16[^6] b. Rahmenkredit für Gewässerrenaturierungen
 
-<sup>1</sup> Der Kostenanteil darf zusammen mit allfälligen weiteren Staatsbeiträgen höchstens die Hälfte der beitragsberechtigten Ausgaben erreichen.
-
-<sup>2</sup> Zur Entlastung finanzschwacher Gemeinden und zur Unterstützung besonders aufwendiger Hochwasserschutzmassnahmen kann der Staat zusätzlich eine Subvention bis zu 25% der beitragsberechtigten Ausgaben gewähren.
-
-<sup>3</sup> Wird ein Bundesbeitrag ausgerichtet, so kann eine zusätzliche Subvention im Sinne von Abs. 2 um die Höhe des Bundesbeitrages gekürzt werden. Ist eine zusätzliche kantonale Subvention bereits in vollem Umfang ausgerichtet, so kann ein nachträglich ausgerichteter Bundesbeitrag bis zur Höhe der zusätzlichen kantonalen Subvention vom Staat beansprucht werden.
-
-<sup>4</sup> Der Regierungsrat regelt die Einzelheiten.
+Der Kantonsrat bewilligt einen Rahmenkredit, aus dem die zuständige Direktion Subventionen für Gewässerrenaturierungen gewähren kann.
 
 ###### § 17[^1] Zuständigkeit
 
@@ -154,13 +146,13 @@ Dem Staat und den Gemeinden steht für Forderungen aus dem Hochwasserschutz und 
 
 <sup>3</sup> Bewilligungen, die grössere Veränderungen an Oberflächengewässern zur Folge haben, können mit Auflagen zur Ausweitung des Abflussprofils verbunden werden. Es können auch andere Hochwasserschutzmassnahmen gemäss § 12 oder anteilmässige Kosten auferlegt werden.
 
-<sup>4</sup> Projekte des Staates für bauliche Veränderungen von Oberflächengewässern werden vom Regierungsrat festgesetzt. Die Direktion[^1] ist zuständig, wenn die Kreditbewilligung in ihrer Kompetenz liegt. Sie setzt überdies Projekte von Gemeinden fest. Mit der Projektfestsetzung ist das Enteignungsrecht erteilt.[^6]
+<sup>4</sup> Projekte des Staates für bauliche Veränderungen von Oberflächengewässern werden vom Regierungsrat festgesetzt. Die Direktion[^1] ist zuständig, wenn die Kreditbewilligung in ihrer Kompetenz liegt. Sie setzt überdies Projekte von Gemeinden fest. Mit der Projektfestsetzung ist das Enteignungsrecht erteilt.[^7]
 
-###### § 18a[^6] a . Verfahren
+###### § 18a[^7] a . Verfahren
 
 <sup>1</sup> Der Gemeinderat legt staatliche und kommunale Projekte für bauliche Veränderungen von Oberflächengewässern vor ihrer Festsetzung während 30 Tagen öffentlich auf und macht die Planauflage öffentlich bekannt. Die Projekte sind soweit darstellbar auszustecken.
 
-<sup>2</sup> Gegen das Projekt kann innerhalb der Auflagefrist Einsprache erhoben werden. Die Legitimation bestimmt sich nach der Rekurs- und Beschwerdelegitimation gemäss Verwaltungsrechtspflegegesetz[^7]. In ihren schutzwürdigen Interessen berührte Gemeinden haben ein selbstständiges Einspracherecht.
+<sup>2</sup> Gegen das Projekt kann innerhalb der Auflagefrist Einsprache erhoben werden. Die Legitimation bestimmt sich nach der Rekurs- und Beschwerdelegitimation gemäss Verwaltungsrechtspflegegesetz[^8]. In ihren schutzwürdigen Interessen berührte Gemeinden haben ein selbstständiges Einspracherecht.
 
 <sup>3</sup> Mit der Einsprache können alle Mängel des Projekts gerügt werden. Mit der Bekanntmachung der Auflage kann unter persönlicher Anzeige angeordnet werden, dass Einsprachen gegen die Enteignung sowie Entschädigungsbegehren, Bestreitungen von Beitragsforderungen und Begehren um Durchführung von Anpassungsarbeiten innert der Auflagefrist eingereicht werden müssen; die zusätzlich nötigen Projektunterlagen sind mit aufzulegen.
 
@@ -211,11 +203,11 @@ Dem Staat und den Gemeinden steht für Forderungen aus dem Hochwasserschutz und 
 
 ###### § 23 Rechtsschutz
 
-Streitigkeiten über die Anwendung von §§ 21 Abs. 1 und 22 Abs. 4 werden in erster Instanz durch das Baurekursgericht[^8] entschieden.
+Streitigkeiten über die Anwendung von §§ 21 Abs. 1 und 22 Abs. 4 werden in erster Instanz durch das Baurekursgericht[^9] entschieden.
 
-###### § 24[^9] Rechtsmittellegitimation
+###### § 24[^10] Rechtsmittellegitimation
 
-<sup>1</sup> Die Berechtigung zum Rekurs und zur Beschwerde bestimmt sich nach dem Verwaltungsrechtspflegegesetz[^7].
+<sup>1</sup> Die Berechtigung zum Rekurs und zur Beschwerde bestimmt sich nach dem Verwaltungsrechtspflegegesetz[^8].
 
 <sup>2</sup> Rekurs- und beschwerdeberechtigt gegen Massnahmen im Sinne von § 12 und Bewilligungen in Anwendung von § 18 sind sodann Natur-, Heimat-, Umwelt- und Fischereiorganisationen sowie andere Vereinigungen, die sich statutengemäss seit mindestens zehn Jahren gesamtkantonal mit Aufgaben des Gewässerschutzes und der Gewässernutzung befassen.
 
@@ -255,7 +247,11 @@ Trinkwasser ist haushälterisch zu verwenden. Es ist in der Regel nur über Mess
 
 <sup>3</sup> Es können anstelle von Erschliessungsbeiträgen auch nur Anschluss- und Benützungsgebühren oder Benützungsgebühren allein erhoben werden.
 
-<sup>4</sup> Im Übrigen finden die Bestimmungen des Einführungsgesetzes zum Gewässerschutzgesetz[^10] über die Beiträge und Gebühren Anwendung.
+<sup>4</sup> Im Übrigen finden die Bestimmungen des Einführungsgesetzes zum Gewässerschutzgesetz[^11] über die Beiträge und Gebühren Anwendung.
+
+###### § 29a[^12] Kostenbeteiligung von Gemeinwesen
+
+Das kostenpflichtige Gemeinwesen kann von einem anderen Gemeinwesen, das von Wasserversorgungsanlagen von regionaler oder überregionaler Bedeutung einen besonderen Nutzen hat, angemessene Beiträge an seine Kosten verlangen.
 
 ###### § 30 Aufgaben des Staates
 
@@ -279,17 +275,18 @@ Die Direktion[^1] kann Wasserversorgungsunternehmen auf privatem Grund Grabungen
 
 Die Eigentümer von Grundstücken im Einzugsbereich öffentlicher oder privater Wasserversorgungsanlagen sind verpflichtet, das Wasser aus diesen Anlagen zu beziehen, sofern sie nicht über eine anderweitige einwandfreie Wasserversorgung verfügen.
 
-###### § 34 Staatsbeiträge – a. Grundsatz
+###### § 34[^6] Förderung
 
-Der Staat fördert die Einrichtung von Wasserversorgungen von regionaler und überregionaler Bedeutung, insbesondere die Erstellung von Wasserverbundnetzen, sowie die Trinkwasserversorgung in Notlagen der Gemeinden durch Kostenanteile.
+<sup>1</sup> Liegt ein gewichtiges öffentliches Interesse vor, kann die zuständige Direktion
 
-###### § 35 b. Beitragshöhe
+- a. Massnahmen der Gemeinden und Dritter zugunsten der Wasserversorgung fördern,
+- b. Anlagen der Wasserversorgung bis zu 75% der anrechenbaren Kosten subventionieren.
 
-<sup>1</sup> Der Staatsbeitrag darf zusammen mit allfälligen weiteren Staatsbeiträgen, die aufgrund von kantonalen Gesetzen beansprucht werden können, höchstens die Hälfte der beitragsberechtigten Ausgaben erreichen.
-
-<sup>2</sup> Zur Entlastung finanzschwacher Wasserversorgungsunternehmen und zur Unterstützung besonders aufwendiger Anlagen kann der Regierungsrat die Beiträge um höchstens 25% der beitragsberechtigten Ausgaben erhöhen.
+<sup>2</sup> Es können insbesondere auch zinsgünstige Darlehen, Risikogarantien oder Bürgschaften gewährt werden.
 
 <sup>3</sup> Der Regierungsrat regelt die Einzelheiten.
+
+###### § 35[^13]
 
 # IV. Nutzung der Gewässer im allgemeinen
 
@@ -451,7 +448,7 @@ Nutzungsrechte können zur Wahrung wichtiger öffentlicher Interessen eingeschr�
 
 <sup>1</sup> Ein Konzessionär kann bei Vorliegen wichtiger Bedürfnisse eines anderen Berechtigten in der Ausübung seines Rechts eingeschränkt werden, wenn dies gesamthaft im öffentlichen Interesse liegt.
 
-<sup>2</sup> ...[^11]
+<sup>2</sup> ...[^14]
 
 ###### § 61 c. Arbeiten im öffentlichen Interesse
 
@@ -467,11 +464,11 @@ Das Recht der Fischerei in den Wasserkraft- und Speicheranlagen steht dem Staate
 
 ## 3. Rechtsschutz
 
-###### § 64[^9] Legitimation
+###### § 64[^10] Legitimation
 
-<sup>1</sup> Die Berechtigung zum Rekurs und zur Beschwerde bestimmt sich nach dem Verwaltungsrechtspflegegesetz[^7].
+<sup>1</sup> Die Berechtigung zum Rekurs und zur Beschwerde bestimmt sich nach dem Verwaltungsrechtspflegegesetz[^8].
 
-<sup>2</sup> Nicht legitimiert sind Personen, die keine Einsprache erhoben haben.[^12]
+<sup>2</sup> Nicht legitimiert sind Personen, die keine Einsprache erhoben haben.[^15]
 
 # V. Nutzung der Gewässer im einzelnen
 
@@ -567,7 +564,7 @@ Als Inanspruchnahme der Oberflächengewässer gilt deren räumliche Nutzung. Daz
 
 ###### § 79
 
-<sup>1</sup> Wer die Pflicht zur Einholung einer Konzession oder Bewilligung oder Nebenbestimmungen von Konzessionen und Bewilligungen verletzt, wird mit Busse bis Fr. 50 000, bei Gewinnsucht mit Busse in unbeschränkter Höhe, bestraft.[^13]
+<sup>1</sup> Wer die Pflicht zur Einholung einer Konzession oder Bewilligung oder Nebenbestimmungen von Konzessionen und Bewilligungen verletzt, wird mit Busse bis Fr. 50 000, bei Gewinnsucht mit Busse in unbeschränkter Höhe, bestraft.[^16]
 
 <sup>2</sup> Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu Fr. 5000.
 
@@ -581,10 +578,10 @@ Das Gesetz über die Gewässer (Wassergesetz) vom 15. Dezember 1901 wird aufgeho
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Das Planungs- und Baugesetz vom 7. September 1975: . . .[^14]
-- b. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^14]
-- c. Das Einführungsgesetz zum Gewässerschutzgesetz vom 8. Dezember 1974: . . .[^14]
-- d. Das Einführungsgesetz zum Zivilgesetzbuch (EG zum ZGB) vom 2. April 1911: . . .[^14]
+- a. Das Planungs- und Baugesetz vom 7. September 1975: . . .[^17]
+- b. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^17]
+- c. Das Einführungsgesetz zum Gewässerschutzgesetz vom 8. Dezember 1974: . . .[^17]
+- d. Das Einführungsgesetz zum Zivilgesetzbuch (EG zum ZGB) vom 2. April 1911: . . .[^17]
 
 ###### § 82 Übergangsbestimmungen – a. Verordnungen
 
@@ -602,20 +599,23 @@ Dieses Gesetz findet auf bestehende Konzessionen oder Bewilligungen Anwendung, s
 
 ###### § 85 Inkrafttreten
 
-Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^15].
+Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^18].
 
 [^1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^2]: OS 51, 719.
+[^2]: OS 51, 707.
 [^3]: SR 210.
 [^4]: LS 781.
 [^5]: SR 711.
-[^6]: Eingefügt durch Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
-[^7]: LS 175.2.
-[^8]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
-[^9]: Fassung gemäss Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
-[^10]: LS 711.1.
-[^11]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^12]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^13]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
-[^14]: Text siehe OS 51, 719.
-[^15]: In Kraft seit 1. Januar 1993 (OS 52, 255).
+[^6]: Fassung gemäss Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl 2009, 172). In Kraft seit 1. Januar 2012.
+[^7]: Eingefügt durch Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
+[^8]: LS 175.2.
+[^9]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
+[^10]: Fassung gemäss Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
+[^11]: LS 711.1.
+[^12]: Eingefügt durch Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl 2009, 172). In Kraft seit 1. Januar 2012.
+[^13]: Aufgehoben durch Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl 2009, 172). In Kraft seit 1. Januar 2012.
+[^14]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^15]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^16]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+[^17]: Text siehe OS 51, 719.
+[^18]: In Kraft seit 1. Januar 1993 (OS 52, 255).
