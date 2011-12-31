@@ -1,118 +1,144 @@
 ---
 jurisdiction: "FR"
 number: "211.5.11"
-title: "Verordnung betreffend die Aufsicht über die privatrechtlichen Stiftungen"
+title: "Verordnung über die Aufsicht über die Stiftungen"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/20074/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/20075/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4620"
 format: "pdf"
 ---
 
 211.5.11
 Verordnung
-vom 1. Dezember 1944
+vom 20. Dezember 2011
 
-betreffend die Aufsicht über die privatrechtlichen
-Stiftungen
+über die Aufsicht über die Stiftungen
 
 Der Staatsrat des Kantons Freiburg
-im Hinblick auf Artikel 80 ff. ZGB;
-im Hinblick auf die Artikel 31, 32 und 33 des freiburgischen
-Einführungsgesetzes zum ZGB;
-auf Antrag der Justiz- und Polizeidirektion,
+gestützt auf die Artikel 80 ff. des Schweizerischen Zivilgesetzbuches vom
+10. Dezember 1907 (ZGB);
+gestützt auf Artikel 31 des Einführungsgesetzes vom 22. November 1911
+zum Schweizerischen Zivilgesetzbuch für den Kanton Freiburg (EGZGB);
+auf Antrag der Sicherheits- und Justizdirektion,
 
 beschliesst:
 Art. 1
-Der gegenwärtigen Verordung sind sämtliche privatrechtlichen Stiftungen
-unterstellt, mit Ausnahme derjenigen, die ihrer Bestimmung nach der
-Eidgenossenschaft angehören und jener, die kraft Artikel 87 ZGB davon
-ausgenommen sind.
+Zuständige Behörde
+1 Die Aufsicht über die privatrechtlichen und die öffentlich-rechtlichen
+Stiftungen wird vom Generalsekretariat der Sicherheits- und Justizdirektion
+(die Aufsichtsbehörde) ausgeübt (Art. 84 ff. ZGB).
+2 Die Aufsichtsbehörde ist ausserdem dafür zuständig:
+a) die Organisation und den Zweck der Stiftung zu ändern (Art. 85 und
+86a ZGB);
+b) die Aufhebung der Stiftung zu verfügen und dafür zu sorgen, dass das
+verbleibende Vermögen den Statuten entsprechend eingesetzt wird (Art.
+88 und 89 ZGB).
+3 Die Aufsicht über die Einrichtungen, die nach ihrem Zweck der
+beruflichen Vorsorge dienen, und die Vorsorgeeinrichtungen, die in Form
+einer Stiftung errichtet worden sind (Art. 89bis ZGB), wird in der
+Spezialgesetzgebung geregelt.
 Art. 2
-Der Zweck einer Stiftung ist in klarer, genauer und ausführlicher Weise
-festzulegen.
-Art. 3
-Der Handelsregisterführer, dem das Begehren um Eintrag einer Stiftung
-eingereicht wird, meldet dies dem Amt für die Aufsicht über die Stiftungen
-und die berufliche Vorsorge (das Amt). Er übermacht dieser Behörde eines
-der beiden Exemplare der Stiftungsurkunde und der Statuten, die auf
-Stempelpapier ausgefertigt und vom Gesuchsteller eingereicht worden sind.
-Art. 4
-Ist der Zweck einer Stiftung widerrechtlich oder unsittlich geworden, so
-überweist die Aufsichtsbehörde die Akten der Staatsanwaltschaft, damit sie
-die Aufhebung der Stiftung veranlasse.
 
+Aufsichtsmittel
+a) Im Allgemeinen
+1 Die Aufsichtsbehörde stellt sicher, dass die Stiftungen gesetzeskonform
+und entsprechend ihren Statuten und Reglementen geführt werden.
+2 Sie verfügt dazu insbesondere über folgende Mittel:
+a) Prüfung der eingereichten Dokumente gemäss Artikel 3;
 1
 
 Aufsicht über die Stiftungen – V
 
 211.5.11
 
-Art. 5
-Die Stiftungen stehen unter der Aufsicht derjenigen Behörden, die durch
-Artikel 31 Abs. 1 und 2 des Einführungsgesetzes zum Schweizerischen
-Zivilgesetzbuch bezeichnet werden.
-Art. 6
-1 In jedem Fall gibt die mit der Aufsicht einer Stiftung beauftragte Behörde
-
-dem Handelsregisterführer hiervon Kenntnis.
-2 Gehört eine Stiftung ihrer Bestimmung nach der Eidgenossenschaft oder
-
-einem andern Kanton an, so veranlasst das Amt die erforderlichen
-Verfügungen seitens der eidgenössischen oder kantonalen Behörden.
-Art. 7
-…
-Art. 8
-Das Eingreifen der Aufsichtsbehörde hat weder eine Genehmigung noch
+b) gelegentliche Kontrollen;
+c) Untersuchungen und Buchprüfung;
+d) Inspektionen.
+3 Das Eingreifen der Aufsichtsbehörde hat weder eine Genehmigung noch
 eine Déchargeerteilung zur Folge. Sie befreit die statutarischen
-Kontrollorgane nicht von der Prüfung der Buchhaltung und der Verwaltung
-und entbindet keines der Stiftungorgane von seiner Verantwortlichkeit.
-Art. 9
-Die Verwaltung einer jeden dieser Verordnung unterstellten Stiftung ist
-gehalten, alljährlich der ihr übergeordneten Aufsichtsbehörde einen
-Rechenschaftsbericht, samt Bilanz und Rechnung zuzustellen. Besteht das
-Stiftungskapital in einer Forderung oder in einer Beteiligung an einer
-Gesellschaft, so können gemäss Artikel 704 OR die Bilanz und die
-Rechnung des Schuldners dieser Forderung oder der Gesellschaft
-einverlangt werden.
-Art. 10
-Wird eine Stiftung aufgehoben und tritt sie in Liquidation, so vergewissert
-sich die Aufsichtsbehörde, dass die Liquidation ordnungsgemäss vor sich
-geht, dass das Vermögen der in den Statuten und in der Stiftungsurkunde
-vorgesehenen Zweckbestimmung zugeführt und dass der Eintrag der
-Stiftung im Handelsregister gelöscht wird.
-Art. 11
-...
+Revisionsstellen nicht von der Prüfung der Buchhaltung und der
+Geschäftsführung und entbindet keines der Stiftungsorgane von seiner
+Verantwortlichkeit.
+Art. 3
 
+b) Jährliche Kontrolle
+
+1 Innerhalb von 6 Monaten nach Abschluss der Jahresrechnung muss der
+
+Stiftungsrat der Aufsichtsbehörde folgende Unterlagen einreichen:
+a) den Tätigkeitsbericht;
+b) die Jahresrechnung, bestehend aus der Bilanz, der Erfolgsrechnung und
+dem Anhang;
+c) den Bericht der Revisionsstelle oder das Deklarationsformular für
+revisionsbefreite Stiftungen (Art. 1 Abs. 3 der Verordnung des
+Bundesrats vom 24. August 2005 über die Revisionsstelle von
+Stiftungen);
+d) das Protokoll des Stiftungsrats über die Genehmigung der Rechnung
+und der Geschäftsführung.
+2 Besteht das Stiftungskapital in einer Forderung oder in einer Beteiligung
+an einer Gesellschaft, so können die Bilanz und die Rechnung des
+Schuldners dieser Forderung oder der Gesellschaft einverlangt werden.
+3 Die Aufsichtsbehörde ist jederzeit befugt, weitere Angaben, Berichte und
+Dokumente anzufordern oder diese am Sitz der Stiftung einzusehen.
+Art. 4
+Verwaltungsmassnahmen
+1 Die Aufsichtsbehörde kann den Stiftungen jederzeit Weisungen erteilen.
+2 Sie kann insbesondere folgende Massnahmen ergreifen:
+a) den Versand von Mahnungen;
+b) den Versand von Aufforderungen oder Verwarnungen;
+c) die Aufhebung oder Änderung von Entscheiden der Stiftungsorgane;
+d) die Ernennung eines fehlenden Organs oder eines Sachwalters (Art. 83d
+ZGB).
+Art. 5
+Gebühren
+1 Es werden folgende Gebühren zulasten der Stiftung erhoben:
 2
 
 Aufsicht über die Stiftungen – V
 
 211.5.11
+Fr.
 
-Art. 12
-1 Eine Gebühr von 50 bis 2000 Franken wird für jeden aufgrund dieser
+a) Übernahme der Stiftungsaufsicht
+200 – 1000.–
+b) Genehmigung von Änderungen der Stiftungsurkunden
+und der Statuten
+100 – 3000.–
+c) Genehmigung von Reglementen und von deren
+Änderungen
+100 – 1000.–
+d) Prüfung der Jahresrechnung, der Bilanz und der
+Berichte
+100 – 3000.–
+e) Weitere Entscheide (Aufforderungen, Verwarnungen,
+Aufhebung, Löschung, Befreiung von der Pflicht, eine
+Revisionsstelle zu bezeichnen, Vermögensübertragung,
+Fusion…)
+50 – 3000.–
+2 Die Auslagen (Kosten für Gutachten, …) werden zusätzlich in Rechnung
+gestellt.
+Art. 6
 
-Verordnung getroffenen Entscheid, für die Kontrolle einer
-Stiftungsurkunde, der Statuten und Reglemente einer Stiftung, sowie für die
-Kontrolle des Verwaltungsberichtes, der Bilanz und der Jahresrechnung
-erhoben.
-2 In der Regel ist sie von der der Aufsicht unterstellten Stiftung zu
-bezahlen. Sie kann jedoch durch begründete Verfügung der Behörde einem
-der schuldhaften Organe oder dem Urheber einer unbegründeten
-Beschwerde oder eines unbegründeten Rekurses auferlegt werden.
-3…
-4 Die Kosten, namentlich jene für Prüfungen durch Sachverständige und für
-Untersuchungen, können den verantwortlichen Anstalten oder Organen
-oder den Urhebern einer missbräuchlichen Beschwerde, oder jeder andern
-Person, welche die Nachforschungsmassnahmen notwendig machte,
-auferlegt werden.
-5 Die Behörde, welche die betreffenden Verfügungen trifft, setzt auch den
-Betrag der Gebühren fest und entscheidet über die Kosten.
-Art. 13
-Die Sicherheits- und Justizdirektion ist mit der Ausführung dieser
-Verordnung, die sofort in Kraft tritt, beauftragt. Sie ist im Amtsblatt zu
-veröffentlichen, in die Amtliche Gesetzessammlung aufzunehmen und im
-Sonderdruck herauszugeben.
+Aufhebung bisherigen Rechts
+
+Die Verordnung vom 1. Dezember 1944 betreffend die Aufsicht über die
+privatrechtlichen Stiftungen (SGF 211.5.11) wird aufgehoben.
+Art. 7
+
+Änderung bisherigen Rechts
+a) Bezeichnung der Verwaltungseinheiten
+Die Verordnung vom 9. Juli 2002 zur Bezeichnung der
+Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei
+(SGF 122.0.13) wird wie folgt geändert:
+...
+Art. 8
+b) Verwaltungsgebühren
+Der Tarif vom 9. Januar 1968 der Verwaltungsgebühren (SGF 126.21) wird
+wie folgt geändert:
+...
+Art. 9
+Inkrafttreten
+Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
 3

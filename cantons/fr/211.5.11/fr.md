@@ -1,107 +1,146 @@
 ---
 jurisdiction: "FR"
 number: "211.5.11"
-title: "Verordnung betreffend die Aufsicht über die privatrechtlichen Stiftungen"
+title: "Verordnung über die Aufsicht über die Stiftungen"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/20074/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/20075/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4620"
 format: "pdf"
 ---
 
 211.5.11
-Règlement
-du 1er décembre 1944
+Ordonnance
+du 20 décembre 2011
 
-sur la surveillance des fondations de droit privé
+concernant la surveillance des fondations
 
 Le Conseil d’Etat du canton de Fribourg
-Vu les articles 80 et suivants du CCS ;
-Vu les articles 31, 32 et 33 de la loi d’application fribourgeoise du CCS ;
-Sur la proposition de la Direction de justice et police,
+Vu les articles 80 et suivants du code civil suisse du 10 décembre 1907
+(CC) ;
+Vu l’article 31 de la loi du 22 novembre 1911 d’application du code civil
+suisse pour le canton de Fribourg (LACC) ;
+Sur la proposition de la Direction de la sécurité et de la justice,
 
 Arrête :
 Art. 1
-Sont soumises au présent règlement toutes les fondations de droit privé sauf
-les fondations qui relèvent de la Confédération et celles qui en sont
-dispensées par l’article 87 CCS.
+Autorité compétente
+1 La surveillance des fondations de droit privé et de droit public est exercée
+par le Secrétariat général de la Direction de la sécurité et de la justice (ciaprès : l’autorité de surveillance) (art. 84ss CC).
+2 L’autorité de surveillance est également compétente pour :
+a) modifier l’organisation et le but des fondations (art. 85 et 86a CC) ;
+b) prononcer la dissolution d’une fondation et veiller à ce que la fortune
+restante soit affectée conformément aux dispositions statutaires y
+relatives (art. 88 et 89 CC).
+3 La surveillance des institutions de prévoyance et des institutions qui
+servent à la prévoyance, constituées sous forme de fondations (art. 89bis
+CC), est régie par la législation spéciale.
 Art. 2
-Les buts d’une fondation doivent être indiqués d’une manière claire, précise
-et détaillée.
-Art. 3
-Le préposé au registre du commerce saisi d’une réquisition d’inscription
-l’annonce au Service de la surveillance des fondations et de la prévoyance
-professionnelle (ci-après : le Service). Il envoie à cette autorité un des deux
-exemplaires de l’acte de fondation et des statuts déposés par le requérant.
-Art. 4
-Si le but d’une fondation existante devient illicite ou contraire aux mœurs,
-l’autorité de surveillance transmet le dossier au Ministère public pour
-provoquer la dissolution de la fondation.
-Art. 5
-Les fondations sont placées sous la surveillance des autorités désignées à
-l’article 31 al. 1 et 2 de la loi d’application du code civil suisse.
+
+Moyens de surveillance
+a) En général
+1 L’autorité de surveillance s’assure que les fondations sont administrées
+conformément à la loi ainsi qu’à leurs statuts et règlements.
+2 Elle dispose, à cet effet, notamment des moyens suivants :
+a) examen des documents fournis conformément à l’article 3 ;
+b) contrôles occasionnels ;
 
 1
 
-Surveillance des fondations – R
+Surveillance des fondations – O
 
 211.5.11
 
-Art. 6
-1 Dans chaque cas, l’autorité chargée de la surveillance de la fondation en
-
-donne avis au préposé au registre du commerce.
-2 Si la fondation relève de la Confédération ou d’un autre canton, le Service
-
-provoque les décisions nécessaires des autorités fédérales ou cantonales.
-Art. 7
-...
-Art. 8
-L’intervention de l’autorité de surveillance ne comporte ni approbation ni
-décharge de sa part. Elle ne dispense pas les organes de contrôle statutaires
+c) enquêtes et expertises comptables ;
+d) inspections.
+3 L’intervention de l’autorité de surveillance ne comprend ni approbation ni
+décharge de sa part. Elle ne dispense pas les organes de révision statutaires
 de leur examen de la comptabilité et de la gestion et ne libère aucun organe
 de la fondation de sa responsabilité.
-Art. 9
-L’administration de toute fondation soumise au présent règlement est tenue
-d’envoyer, chaque année, à l’autorité de surveillance dont elle dépend, un
-rapport de gestion, accompagné du bilan et des comptes. Si le capital de la
-fondation consiste en une créance ou en une participation à une société, le
-bilan et les comptes du débiteur de la créance ou de la société peuvent être
-requis, conformément à l’article 704 CO.
-Art. 10
-Quand une fondation est dissoute et entre en liquidation, l’autorité de
-surveillance s’assure que cette liquidation s’opère régulièrement, que la
-fortune reçoit la destination prévue par les statuts et l’acte de fondation et
-que la fondation a été radiée au registre du commerce.
-Art. 11
-...
-Art. 12
-1 Un émolument de 50 à 2000 francs est perçu pour toute décision rendue
+Art. 3
+b) Contrôle annuel
+1 Dans les six mois qui suivent la clôture des comptes annuels, le conseil de
+fondation doit faire parvenir à l’autorité de surveillance :
+a) le rapport annuel d’activité ;
+b) les comptes annuels, composés du bilan, du compte de profits et pertes
+et de l’annexe ;
+c) le rapport de l’organe de révision ou la formule de déclaration pour les
+fondations dispensées de l’obligation de nommer un organe de révision
+(art. 1 al. 3 de l’ordonnance du Conseil fédéral du 24 août 2005
+concernant l’organe de révision des fondations);
+d) le procès-verbal du conseil de fondation approuvant les comptes et la
+gestion.
+2 Si l’actif de la fondation consiste en une créance ou une participation à
+une société, le bilan et les comptes du débiteur de la créance ou de la
+société peuvent être requis.
+3 L’autorité de surveillance est en tout temps habilitée à exiger d’autres
+indications, rapports et documents ou à consulter ceux-ci au siège de la
+fondation.
+Art. 4
+Mesures administratives
+1 L’autorité de surveillance peut en tout temps donner des directives aux
+fondations.
+2 Elle peut prendre notamment les mesures suivantes :
 
-en vertu du présent règlement, pour l’examen d’un acte de fondation, des
-statuts et des règlements d’une fondation, ainsi que pour l’examen du
-rapport de gestion, du bilan et des comptes annuels.
-2 En principe, il est payé par l’institution soumise à surveillance. Il peut,
-cependant, par décision motivée de l’autorité, être mis à la charge d’un
-organe trouvé en faute ou de la personne ayant adressé une plainte ou un
-recours mal fondés.
+a) l’envoi de rappels ;
+b) l’envoi de sommations ou d’avertissements ;
+c) l’annulation ou la modification de décisions prises par les organes de la
+fondation ;
+d) la nomination d’un organe qui fait défaut ou d’un commissaire (art. 83d
+CC).
+
 2
-
-Surveillance des fondations – R
 
 211.5.11
 
-3 ...
-4 Les frais, notamment ceux d’expertise ou d’enquête, peuvent être mis à la
+Surveillance des fondations – O
 
-charge de l’institution ou de l’organe fautif ou de l’auteur d’une plainte
-abusive, ou de toute autre personne ayant rendu nécessaires les mesures
-d’information.
-5 L’autorité qui prend les décisions fixe le montant de l’émolument et statue
-sur les frais.
-Art. 13
-La Direction de la sécurité et de la justice est chargée de l’exécution du
-présent règlement qui entre immédiatement en vigueur. Il sera publié dans
-la Feuille officielle, inséré au Bulletin des lois et imprimé en livrets.
+Art. 5
+
+Emoluments
+
+1 Les émoluments suivants sont perçus auprès de la fondation :
+
+Fr.
+
+a) assujettissement de la fondation à la surveillance
+b) approbation de modifications d’actes de fondation
+et de statuts
+c) approbation des règlements et de leur modification
+d) examen des comptes, des bilans et des rapports
+e) autres décisions (sommations, avertissements,
+dissolution, radiation, dispense de l’obligation
+de désigner un organe de révision, transfert
+de patrimoine, fusion, …)
+2 Les débours (frais d’expertises, …) sont facturés en sus.
+Art. 6
+
+200.– à 1000.–
+100.– à 3000.–
+100.– à 1000.–
+100.– à 3000.–
+
+50.– à 3000.–
+
+Abrogation
+
+Le règlement du 1er décembre 1944 sur la surveillance des fondations de
+droit privé (RSF 211.5.11) est abrogé.
+Art. 7
+
+Modifications
+a) Désignation des unités administratives
+L’ordonnance du 9 juillet 2002 désignant les unités administratives des
+Directions du Conseil d’Etat et de la Chancellerie d’Etat (RSF 122.0.13) est
+modifiée comme il suit :
+...
+Art. 8
+b) Emoluments administratifs
+Le tarif du 9 janvier 1968 des émoluments administratifs (RSF 126.21) est
+modifié comme il suit :
+...
+Art. 9
+Entrée en vigueur
+La présente ordonnance entre en vigueur le 1er janvier 2012.
 
 3
