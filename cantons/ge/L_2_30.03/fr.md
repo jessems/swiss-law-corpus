@@ -3,68 +3,55 @@ jurisdiction: "GE"
 number: "L 2 30.03"
 title: "Arrêté fixant le prix moyen du mégajoule par agent énergétique"
 lang: "fr"
-version: "2010-08-05"
-source: "https://www.lexfind.ch/tolv/179806/fr"
+version: "2012-01-01"
+source: "https://silgeneve.ch/legis/program/books/rsg/htm/rsg_l2_30p03.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31861"
-format: "pdf"
+format: "portal-html"
 ---
 
-Arrêté fixant le prix moyen du mégajoule par
-agent énergétique
-(ArPMAE)
+Arrêté fixant le prix moyen du mégajoule par agent énergétique<br>(ArPMAE)
 
-L 2 30.03
+du 21 décembre 2011
 
-Tableau historique
-du 28 juillet 2010
-(Entrée en vigueur : 5 août 2010)
+(Entrée en vigueur : 1<sup>er</sup> janvier 2012)
 
-Le CONSEIL D’ÉTAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT,
+
 vu la loi sur l’énergie, du 18 septembre 1986, notamment l’article 15, alinéa 14;
+
 vu le règlement d’application de la loi sur l’énergie, du 31 août 1988, notamment l’article 13K, alinéa 4;
+
 vu la méthode de calcul du prix moyen de référence par agent énergétique proposée par la commission du standard énergétique,
+
 arrête :
-1 Le prix moyen utile à la détermination du montant de la baisse prévisible des charges énergétiques, exprimé en centimes par mégajoule, est le suivant :
-Pour le mazout :
 
-2,13 ct./MJ
+<sup>1</sup> Le prix moyen utile à la détermination du montant de la baisse prévisible des charges énergétiques, exprimé en centimes par mégajoule (MJ), est le suivant :
 
-Pour le gaz naturel :
+| Pour le mazout : | 2,22 cts/MJ |
+|---|---|
+| Pour le gaz naturel : | 1,95 cts/MJ |
+| Pour la chaleur à distance produite à partir du gaz : | 2,83 cts/MJ |
+| Pour l’électricité alimentant des pompes à chaleur : | 4,99 cts/MJ |
+| Pour l’électricité alimentant des chauffages directs : | 5,29 cts/MJ |
+| Pour la chaleur à distance du réseau Cadiom : | 1,41 cts/MJ |
+| Pour les pellets de bois : | 1,88 cts/MJ |
+| Pour la chaleur à distance produite à partir du bois : | 3,19 cts/MJ |
 
-1,95 ct./MJ
+<sup>2</sup> Un mégajoule correspond à 1 000 kilojoules.
 
-Pour la chaleur à distance produite à partir du gaz : 2,68 ct./MJ
-Pour l’électricité alimentant des pompes à chaleur :
+<sup>3</sup> Le présent arrêté est publié à une reprise dans la Feuille d’avis officielle.
 
-4,97 ct./MJ
+<sup>4</sup> Il est également publié dans le recueil systématique de la législation genevoise.
 
-Pour l’électricité alimentant des chauffages directs : 5,29 ct./MJ
-Pour la chaleur à distance du réseau Cadiom :
+<sup>5</sup> Les prix moyens figurant ci-dessus sont valables jusqu’à la publication du prochain arrêté.
 
-1,34 ct./MJ
+<sup>6</sup> Le présent arrêté entre en vigueur le 1<sup>er</sup> janvier 2012.
 
-Pour les pellets de bois :
+<sup>7</sup> L’arrêté fixant le prix moyen du mégajoule par agent énergétique, du 28 juillet 2010, est abrogé.
 
-1,84 ct./MJ
+# Tableau des modifications
 
-Pour la chaleur à distance produite à partir du bois : 3,08 ct./MJ
-2 Un mégajoule correspond à 1 000 kilojoules.
-3 Le présent arrêté est publié à une reprise dans la Feuille d’avis officielle.
-4 Il est également publié dans le Recueil systématique de la législation genevoise.
-5 Les prix moyens figurant ci-dessus sont valables jusqu’à la publication du prochain arrêté.
-
-RSG
-
-Intitulé
-
-L 2 30.03
-
-A fixant le prix moyen du mégajoule par agent énergétique
-
-Modification : néant
-
-Date d'adoption
-28.07.2010
-
-Entrée en vigueur
-05.08.2010
+| RSG Intitulé | Date d'adoption | Entrée en vigueur |
+|---|---|---|
+| L 2 30.03 ACE fixant le prix moyen du mégajoule par agent énergétique | 21.12.2011 | 01.01.2012 |
+| Modification : néant |  |  |
