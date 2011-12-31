@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.112"
 title: "Mittel- und Berufsschullehrervollzugsverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/121981/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/121990/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22028"
 format: "pdf"
 ---
@@ -36,13 +36,13 @@ für die Schulleitungen fest.
 Anstellung
 a. Festsetzung des Lohnes,
 b. Gewährung der Zulagen gemäss §§ 13 und 14 Mittel- und Berufsschullehrerverordnung5.
-§ 6. Der Stellenantritt erfolgt in der Regel auf Beginn eines Stellenantritt
-Semesters.
+§ 6. Der Stellenantritt erfolgt in der Regel auf Beginn eines Semes- Stellenantritt
+ters.
 § 7. Die Kündigung ist beidseitig auf Ende eines Semesters mög- Kündigung
 lich.
 § 8. Der Altersrücktritt erfolgt auf Ende eines Semesters.
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 Altersrücktritt
 
@@ -154,7 +154,7 @@ sind nicht anwendbar.
 2 Den Lehrpersonen der Lehrwerkstätten steht im Kalenderjahr
 ein Ferienanspruch von sieben Wochen zu.
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 3
 
@@ -192,10 +192,8 @@ unbefristeten Anstellung auf Antrag der Schulleitung einen Urlaub bis
 zu einem Semester zur Weiterbildung bewilligen. Die Bildungsdirektion setzt den Lohnanteil fest. Innerhalb von sechs Jahren wird nur ein
 Urlaub bewilligt.
 4 Jede unbefristet angestellte Lehrperson ist grundsätzlich verpflichtet, zwischen dem vollendeten 12. und 20. Dienstjahr seit Beginn der
-unbefristeten Anstellung einen bezahlten fachbezogenen Weiterbildungsurlaub von in der Regel 10 Schulwochen zu absolvieren. Basis
-für die Berechnung des Lohns ist der durchschnittliche Beschäftigungsumfang der letzten fünf Jahre. Die Bildungsdirektion bewilligt
-den Weiterbildungsurlaub gestützt auf ein ausführliches Programm.
-Die Schulleitung bestimmt den Zeitpunkt.
+unbefristeten Anstellung einen bezahlten fachbezogenen Weiterbildungsurlaub von in der Regel 10 Schulwochen zu absolvieren. Basis für
+die Berechnung des Lohns ist der durchschnittliche Beschäftigungsumfang der letzten fünf Jahre. Die Bildungsdirektion bewilligt den Weiterbildungsurlaub gestützt auf ein ausführliches Programm. Die Schulleitung bestimmt den Zeitpunkt.
 5 Urlaube gemäss Abs. 3 und 4 werden längstens bis zum Erreichen
 des 58. Altersjahres gewährt.
 
@@ -225,6 +223,9 @@ Aufsichtskommission.
 § 25. Die Bildungsdirektion regelt den Ersatz von Auslagen für Dienstliche
 Auslagen
 Reisen mit Schülergruppen und Schulklassen.
+§ 25 a.11 Bietet eine Schule keine Verpflegungsmöglichkeit an, Verpflegungserhalten die dort tätigen Lehrpersonen, Vikarinnen und Vikare monat- zulage
+lich einen Beitrag an die Mittagsverpflegung. Dieser bemisst sich nach
+dem Umfang ihres Pensums und beträgt bei einem Vollpensum Fr. 100.
 § 26. Die Schulleitungen bewilligen die dienstlichen Reisen von Auslandreisen
 Lehrpersonen ins Ausland.
 
@@ -240,18 +241,21 @@ Abteilungsleiterin und Abteilungsleiter
 Stellvertreterin und Stellvertreter
 der Abteilungsleitungen an GewerblichIndustriellen Berufsschulen
 12
-§ 28. Für die Präsidien der Schulleiterkonferenzen und der Leh- Entlastungen
-rerinnen- und Lehrerkonferenzen werden durch die Bildungsdirektion für Präsidien
-Entlastungen bis zu je vier Wochenlektionen gewährt. Für die Vize- und Aktuariate
-präsidien sowie die Aktuariate beträgt die Entlastung je bis zu einer
-Wochenlektion.
-1. 1. 11 - 71
+
+1. 1. 12 - 75
 
 5
 
 413.112
+Entlastungen
+für Präsidien
+und Aktuariate
 
 Mittel- und Berufsschullehrervollzugsverordnung (MBVVO)
+
+§ 28. Für die Präsidien der Schulleiterkonferenzen und der Lehrerinnen- und Lehrerkonferenzen werden durch die Bildungsdirektion
+Entlastungen bis zu je vier Wochenlektionen gewährt. Für die Vizepräsidien sowie die Aktuariate beträgt die Entlastung je bis zu einer
+Wochenlektion.
 
 VII. Übergangs- und Schlussbestimmungen
 § 29.7
@@ -280,7 +284,7 @@ OS 55, 327.
 LS 177.10.
 3 LS 177.11.
 4 LS 177.111.
-5 LS 413.111.
+5 LS 413.111; heute: Mittelschul- und Berufsschullehrerverordnung (MBVO).
 6 Genehmigt am 7. Juni 1999.
 7 Aufgehoben durch RRB vom 5. Juli 2000 (OS 56, 186). In Kraft seit Beginn
 des Schuljahres 2000/2001.
@@ -290,6 +294,8 @@ Schuljahres 2003/2004.
 seit 1. Januar 2011.
 10 Aufgehoben durch RRB vom 5. Mai 2010 (OS 65, 890; ABl 2010, 2623). In
 Kraft seit 1. Januar 2011.
+11 Eingefügt durch RRB vom 7. Dezember 2011 (OS 66, 1015; ABl 2011, 3626).
+In Kraft seit 1. Januar 2012.
 2
 
 6
