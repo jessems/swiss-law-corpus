@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.1"
 title: "Gesetz über die Raumplanung und das öffentliche Baurecht"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/700.1-071.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/700.1-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23183"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -703,7 +703,7 @@ Der Erschliessungsplan gibt Aufschluss über die öffentlichen Werke und Anlagen
 
 <sup>2</sup> Der Regierungsrat kann auf Gesuch der Gemeinden die Fristen erstrecken,
 
-- a. wenn sich die den Bauzonen und dem Erschliessungsplan zu Grunde liegenden Annahmen über die Entwicklung oder über die wirtschaftlichen Möglichkeiten derart einschneidend ändern, dass die Erfüllung des Erschliessungsplans unzumutbar und seine Durchführung nach Abwägung aller Umstände nicht mehr vertretbar wäre,
+- a. wenn sich die den Bauzonen und dem Erschliessungsplan zugrunde liegenden Annahmen über die Entwicklung oder über die wirtschaftlichen Möglichkeiten derart einschneidend ändern, dass die Erfüllung des Erschliessungsplans unzumutbar und seine Durchführung nach Abwägung aller Umstände nicht mehr vertretbar wäre,
 - b. und wenn überdies diese veränderten Erwartungen nach den Verhältnissen im Zeitpunkt der Einzonung und der Festsetzung des Erschliessungsplans nicht vorausgesehen werden konnten.
 
 <sup>3</sup> Der Regierungsrat kann nötigenfalls Fristerstreckungen mit der Anweisung verbinden, die Bauzonen zu verkleinern.
@@ -1479,7 +1479,7 @@ Der Schutz erfolgt durch:
 
 ###### § 209 D. Vorsorgliche Schutzmassnahmen – I. Mit Inventar
 
-<sup>1</sup> . . .[^5]
+1 . . . 23
 
 <sup>2</sup> Die schriftliche Mitteilung an den Grundeigentümer über die Aufnahme seines Grundstücks in ein Inventar bewirkt das Verbot, am bezeichneten Objekt ohne Bewilligung der anordnenden Behörde tatsächliche Veränderungen vorzunehmen.
 
@@ -1499,7 +1499,7 @@ Vorsorgliche Schutzmassnahmen können im gleichen Verfahren und mit gleichen Rec
 
 <sup>2</sup> Der Gemeinderat trifft die Schutzmassnahmen für Objekte von kommunaler Bedeutung.[^7]
 
-<sup>3</sup> Der Staat kann von Gemeinden, die aus Schutzmassnahmen besondern Nutzen ziehen, unter Berücksichtigung ihrer Finanzkraft Beiträge an seine Kosten fordern.
+<sup>3</sup> Der Kanton kann von Gemeinden, die aus Schutzmassnahmen besonderen Nutzen ziehen, Beiträge an seine Kosten fordern.[^14]
 
 <sup>4</sup> Rechtsmitteln gegen Schutzmassnahmen kommt keine aufschiebende Wirkung zu.[^10]
 
@@ -1529,7 +1529,7 @@ Vorsorgliche Schutzmassnahmen können im gleichen Verfahren und mit gleichen Rec
 
 Kraft öffentlichen Rechts erworbene Schutzobjekte können vom Erwerber an Personen des öffentlichen oder des privaten Rechts übertragen werden, wenn dabei Gewähr für die Aufrechterhaltung der Schutzmassnahmen besteht. Dem früheren Eigentümer steht kein Rückforderungsrecht zu.
 
-###### § 216[^14] I. Beratung
+###### § 216[^15] I. Beratung
 
 <sup>1</sup> Der Regierungsrat bestellt eine oder mehrere Kommissionen von Sachverständigen, die das Gemeinwesen in Fragen des Natur- und Heimatschutzes beraten.
 
@@ -1537,16 +1537,16 @@ Kraft öffentlichen Rechts erworbene Schutzobjekte können vom Erwerber an Perso
 
 <sup>3</sup> Die Kommissionen können auf Anregung eines Dritten zu Fragen des Natur- und Heimatschutzes Stellung nehmen.
 
-###### § 217[^15] K. Kostenanteile
+###### § 217[^14] K. Kostenanteile
 
-<sup>1</sup> Der Staat leistet den Gemeinden nach ihrer finanziellen Leistungsfähigkeit Kostenanteile bis zu 60% der beitragsberechtigten Ausgaben für Massnahmen zur Erhaltung oder Pflege von Ortsbildern von kantonaler und regionaler Bedeutung.
+<sup>1</sup> Der Kanton leistet den Gemeinden für Massnahmen zur Erhaltung oder Pflege von Ortsbildern von kantonaler und regionaler Bedeutung Kostenanteile bis zu 60% der beitragsberechtigten Ausgaben.
 
-<sup>2</sup> Der Staat kann Subventionen gewähren
+<sup>2</sup> Der Kanton kann Subventionen gewähren
 
 - a. an Private und Institutionen bis zur vollen Höhe der beitragsberechtigten Ausgaben für Massnahmen zur Schaffung, Erhaltung, Erschliessung, Gestaltung oder Pflege von Objekten des Natur- und Heimatschutzes sowie von Erholungsgebieten,
-- b. an Gemeinden nach ihrer finanziellen Leistungsfähigkeit bis zur Hälfte der beitragsberechtigten Ausgaben für Massnahmen im Interesse von Objekten des Natur- und Heimatschutzes sowie von Erholungsgebieten,
-- c. an Gemeinden nach ihrer finanziellen Leistungsfähigkeit und Körperschaften, denen aus Selbstbindung gemäss § 204 PBG erhebliche Kosten erwachsen, bis zur Hälfte der beitragsberechtigten Ausgaben,
-- d. ohne Bindung an ein bestimmtes Objekt an Organisationen des Natur- und Heimatschutzes im Rahmen des Voranschlagskredits.
+- b. an Gemeinden bis zur Hälfte der beitragsberechtigten Ausgaben für Massnahmen im Interesse von Objekten des Natur- und Heimatschutzes sowie von Erholungsgebieten,
+- c. an Gemeinden und Körperschaften, denen aus Selbstbindung gemäss § 204 PBG erhebliche Kosten erwachsen, bis zur Hälfte der beitragsberechtigten Ausgaben,
+- d. ohne Bindung an ein bestimmtes Objekt an Organisationen des Natur- und Heimatschutzes im Rahmen des Budgets.
 
 <sup>3</sup> In besonderen Fällen kann der Regierungsrat Gemeinden zusätzlich Subventionen bis zu 30% der beitragsberechtigten Ausgaben gewähren.
 
@@ -2032,7 +2032,7 @@ Die baurechtliche Bewilligung bedarf der Genehmigung der Baudirektion.
 
 #### V. Die offene und die geschlossene Überbauung
 
-###### § 286[^3] A. Grund-ordnung
+###### § 286[^3] A. Grundordnung
 
 <sup>1</sup> Wo nichts anderes bestimmt ist, sind Gebäude in offener Überbauung zu erstellen.
 
@@ -2670,8 +2670,8 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 [^11]: LS 910.1.
 [^12]: SR 210.
 [^13]: SR 281.1.
-[^14]: Fassung gemäss G vom 15. März 2004 (OS 59, 488; ABl 2003, 1643). In Kraft seit 1. März 2005 (OS 60, 63).
-[^15]: Fassung gemäss Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
+[^14]: Fassung gemäss Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl 2009, 172). In Kraft seit 1. Januar 2012.
+[^15]: Fassung gemäss G vom 15. März 2004 (OS 59, 488; ABl 2003, 1643). In Kraft seit 1. März 2005 (OS 60, 63).
 [^16]: Fassung gemäss Abfallgesetz vom 25. September 1994 (OS 52, 950). In Kraft seit 1. Januar 1996 (OS 53, 46).
 [^17]: LS 700.5.
 [^18]: Fassung gemäss Energiegesetz vom 19. Juni 1983 (OS 48, 757). In Kraft seit 1. Juli 1986 (OS 49, 589).
@@ -2694,10 +2694,11 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 [^35]: Inkrafttreten: 1. April 1976 (OS 46, 41) und 1. Juli 1978 (OS 46, 833).
 [^36]: LS 131.1.
 [^37]: LS 161.
-[^38]: Fassung gemäss G vom 28. September 1997 (OS 54, 372). In Kraft seit 1. Januar 1998 (OS 54, 417).
-[^39]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
-[^40]: Fassung gemäss Gesetz über die politischen Rechte vom 1. September 2003 (OS 58, 289; ABl 2002, 1507). In Kraft seit 1. Januar 2005 (OS 59, 194).
-[^41]: Fassung gemäss Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung (OG RR) vom 6. Juni 2005 (OS 60, 334; ABl 2004, 41). In Kraft seit 1. Januar 2006 (OS 60, 344).
-[^42]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^43]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^44]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 586; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^38]: Fassung gemäss Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
+[^39]: Fassung gemäss G vom 28. September 1997 (OS 54, 372). In Kraft seit 1. Januar 1998 (OS 54, 417).
+[^40]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
+[^41]: Fassung gemäss Gesetz über die politischen Rechte vom 1. September 2003 (OS 58, 289; ABl 2002, 1507). In Kraft seit 1. Januar 2005 (OS 59, 194).
+[^42]: Fassung gemäss Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung (OG RR) vom 6. Juni 2005 (OS 60, 334; ABl 2004, 41). In Kraft seit 1. Januar 2006 (OS 60, 344).
+[^43]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^44]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^45]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 586; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
