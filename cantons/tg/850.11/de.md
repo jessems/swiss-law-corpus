@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "850.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/91555/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/91558/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18387"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Betreuung
 2) Vom Bundesrat genehmigt am 30. Dezember 1985.
 3) Fassung gemäss RRV vom 2. November 1999.
 
-1/2011
+1/2012
 
 1
 
@@ -104,7 +104,7 @@ wird voll angerechnet.
 
 2
 
-1/2011
+1/2012
 
 850.11
 
@@ -180,7 +180,7 @@ Integrationsbemühungen
 
 2006.
 
-1/2011
+1/2012
 
 3
 
@@ -234,7 +234,7 @@ Leistungsbezug, Arbeitsverweigerung sowie wiederholte grobe Pflichtverletzung.
 
 4
 
-1/2011
+1/2012
 
 Sozialhilfe - RRV
 
@@ -289,7 +289,7 @@ Kostengutsprache
 
 2) Fassung gemäss RRV vom 2. November 1999.
 
-1/2011
+1/2012
 
 5
 
@@ -349,7 +349,7 @@ Das Departement bezeichnet Art und Höhe dieser Leistungen.
 
 in Kraft gesetzt auf den
 
-1/2011
+1/2012
 
 Sozialhilfe - RRV
 
@@ -373,7 +373,7 @@ B. Besondere Massnahmen
 §§ 8 – 13 3)
 
 2. Inkassohilfe und Bevorschussung
-§§ 14-19 5)
+§§ 14 – 19 5)
 
 II. Finanzierung
 A. Rückerstattungen von Kantonen, Bund oder ausländischen Staaten
@@ -390,7 +390,7 @@ den 1. Januar 2008.
 Kinderalimenten (Alimentenhilfeverordnung), in Kraft gesetzt auf den 1. Januar
 2008.
 
-1/2011
+1/2012
 
 7
 
@@ -416,46 +416,14 @@ Das Kantonale Fürsorgeamt kann dem Gesetz nicht entsprechende
 Gesuche unter Fristansetzung zur Verbesserung zurückweisen.
 
 B. Rückerstattungen von Gemeinden
+§§ 22 – 24 3)
 
-Unterstützungsanzeige
+Lastenausgleich,
+Verfahren
 
-Heimatgemeinde
-als unterstützende
-Aufenthaltsgemeinde
-
-Mehrere
-Bürgerrechte
-
-§ 22
+§ 24a 4)
 1
-Die Fürsorgebehörde der kostenpflichtigen Gemeinde hat der rückerstattungspflichtigen Gemeinde jede Hilfeleistung innert 60 Tagen seit
-Beschlussfassung schriftlich anzuzeigen. Hat die Aufenthaltsgemeinde
-unaufschiebbare Hilfe zu leisten, so muss die Anzeige unverzüglich
-erfolgen.
-2
-Im Säumnisfall verwirkt der Anspruch auf Rückerstattung.
-3
-Muss die Unterstützung durch die kostenpflichtige Gemeinde nach
-einem Unterbruch von weniger als drei Monaten wieder aufgenommen
-werden, so ist keine neue Anzeige erforderlich.
-§ 23
-Ist die unterstützende Aufenthaltsgemeinde die Heimatgemeinde, so muss
-die Wohngemeinde die Kosten nur erstatten, wenn der Unterstützungswohnsitz seit mindestens sechs Monaten besteht.
-§ 24
-Für nicht in ihrer Heimatgemeinde wohnhafte Thurgauer Bürger mit mehreren Bürgerrechten, deren letzterworbenes Bürgerrecht nicht ermittelt
-werden kann, sind die rückerstattungspflichtigen Kosten von den Heimatgemeinden zu gleichen Teilen zu tragen.
-1) Fassung gemäss RRV vom 29. August 1995.
-2) SR 851.1
-
-8
-
-1/2011
-
-Sozialhilfe - RRV
-
-§ 24a 1)
-1
-Zur Berechnung des Lastenausgleichs gemäss § 20a des Gesetzes 2) bestimmt das kantonale Fürsorgeamt den Zeitpunkt für die Meldung der
+Zur Berechnung des Lastenausgleichs gemäss § 20a des Gesetzes 5) bestimmt das kantonale Fürsorgeamt den Zeitpunkt für die Meldung der
 jährlichen, anrechenbaren Ausgaben für anerkannte Flüchtlinge während
 fünf Jahren nach Erlangung der Niederlassungsbewilligung.
 2
@@ -463,31 +431,27 @@ Die Auszahlung erfolgt nach Meldung der notwendigen Angaben durch
 die jeweilige Gemeinde und nachdem diese auf ihre Richtigkeit überprüft
 worden sind. Für Aufwendungen, die nicht fristgerecht gemeldet werden,
 entfällt der Anspruch auf Ausgleich.
-§ 25
-1
-Die Fürsorgebehörde einer beteiligten Gemeinde kann eine Richtigstellung verlangen, wenn eine Unterstützung offensichtlich unrichtig
-geregelt oder beurteilt worden ist.
-2
-Der Anspruch auf Richtigstellung besteht nur für Unterstützungen, die in
-den letzten fünf Jahren vor dem Begehren ausgerichtet worden sind.
-§ 26
-1
-Anerkennt eine Fürsorgebehörde den Anspruch auf Rückerstattung oder
-die Abrechnung nicht, so muss sie innert 20 Tagen bei der fordernden
-Fürsorgebehörde Einsprache erheben.
-2
-Anerkennt die fordernde Fürsorgebehörde die Einsprache nicht, so muss
-sie sie unter Angabe von Gründen abweisen.
-3)3 ...
+§§ 25 – 26 3)
+
+1) Fassung gemäss RRV vom 29. August 1995.
+2) SR 851.1
+3) Fassung gemäss RRV vom 6. September 2011, in Kraft gesetzt auf den 1. Januar
+
+2012.
+
+4) Fassung gemäss RRV vom 13. November 2007, in Kraft gesetzt auf den 1. Ja-
+
+nuar 2008.
+
+5) 850.1
+
+8
+
+1/2012
+
+Sozialhilfe - RRV
 
 850.11
-
-Lastenausgleich,
-Verfahren
-
-Richtigstellung
-
-Rechtspflege
 
 C. Verwandtenunterstützung, Rückerstattungen Einzelner
 § 27
@@ -496,85 +460,72 @@ Verwandtenunterstützungen und Rückerstattungen Einzelner sind von
 der kostenpflichtigen Gemeinde geltend zu machen.
 2
 Für Alimentenvorschüsse darf nur von Alimentenverpflichteten Rückerstattung verlangt werden. Ausgenommen ist der Tatbestand gemäss § 19
-Absatz 3 des Gesetzes 2).
-
-Geltendmachung
-
-1) Fassung gemäss RRV vom 13. November 2007, in Kraft gesetzt auf den 1. Ja-
-
-nuar 2008.
-
-2) 850.1
-3) Aufgehoben
-
-durch § 26 RRV über die Tätigkeit der vormundschaftlichen
-Behörden vom 3. Dezember 1991; 211.241.
-
-1/2011
-
-9
-
-850.11
-
-Sozialhilfe - RRV
-
-1)3 Für Fürsorgeleistungen, die vorschussweise für Versicherungsleistungen ausgerichtet worden sind, ist die Zumutbarkeit zur Rückerstattung im
-Sinne von § 19 Absatz 2 Sozialhilfegesetz 2) in jedem Fall gegeben.
+Absatz 3 des Gesetzes 1).
+2)3 Für Fürsorgeleistungen, die vorschussweise für Versicherungsleistungen ausgerichtet worden sind, ist die Zumutbarkeit zur Rückerstattung im
+Sinne von § 19 Absatz 2 Sozialhilfegesetz 1) in jedem Fall gegeben.
 Bevorschusst die Fürsorge Versicherungsleistungen oder vermögensrechtliche Forderungen gegenüber Dritten, so gehen die betreffenden Ansprüche der Sozialhilfebedürftigen im Umfang der geleisteten Zahlungen
 mit allen Rechten auf die Fürsorge über. Diese kann verlangen, dass ihr
 diese Leistungen direkt ausbezahlt werden.
-
-Verjährung
-
 § 28
 Die Verjährung wird unterbrochen und beginnt neu zu laufen durch:
 1. Anerkennung der Forderung des zur Rückerstattung Verpflichteten;
 2. Schuldbetreibung, Klage oder Einrede vor Gericht sowie Eingabe im
 Konkurs und Ladung zu einem amtlichen Sühneversuch.
 
+Geltendmachung
+
+Verjährung
+
 D. Beiträge des Kantons
-
-Stationäre
-Aufenthalte
-
-Anerkannte
-Aufenthaltskosten
-
 § 28a 3)
 Der Kanton gewährt Beiträge im Sinne von § 21a Absatz 1 Ziffer 1 des
-Gesetzes 2), sofern
+Gesetzes 1), sofern
 1. die Plazierung fachlich notwendig und durch einen Fachbericht ausgewiesen ist;
 2. durch die Plazierung in der gewählten Institution das vorgesehene
 Ziel erreicht werden kann;
 3. die Kosten in einem angemessenen Verhältnis zum vorhandenen
 Angebot stehen.
-§ 28b 3)
-2
-Als Aufenthaltskosten werden anerkannt:
-1. die Tagestaxen;
-2. das anerkannte Restdefizit im Zeitpunkt der Rechnungsstellung;
-3. im Einzelfall angeordnete Therapien;
-4. vom Heim durchgeführte Lager und Ferienaktivitäten.
 
-1) Fassung gemäss RRV vom 12. März 2002.
-2) 850.1
+Stationäre
+Aufenthalte
+
+1) 850.1
+2) Fassung gemäss RRV vom 12. März 2002.
 3) Eingefügt durch RRV vom 29. August 1995.
 
-10
+1/2012
 
-1/2011
-
-Sozialhilfe - RRV
+9
 
 850.11
 
+Anerkannte Aufenthaltskosten
+
+Anrechenbare
+Beiträge
+
+Höhe der
+Beiträge
+
+Sozialhilfe - RRV
+
+§ 28b 1)
+1
+Als Aufenthaltskosten werden anerkannt:
+1. die Taxe pro Tag;
+2. die Aufenthaltskosten gemäss Interkantonaler Vereinbarung
+für soziale Einrichtungen (IVSE) 2) beziehungsweise
+Anhang zu den IVSE-Richtlinien zur Leistungsabgeltung
+und zur Kostenrechnung;
+3. im Einzelfall angeordnete Therapien;
+4. von einer Einrichtung durchgeführte Lager- und
+Ferienaktivitäten;
+2
 Nicht anerkannt als Aufenthaltskosten werden:
 1. das Taschengeld;
 2. die Kleideranschaffungen;
-3. weitere individuelle Leistungen.
-2
-
-§ 28c 1)
+3. weitere individuelle Auslagen.
+§ 28c 3)
 Als eigene Mittel und Leistungen Dritter werden insbesondere angerechnet:
 1. eigenes Einkommen;
 2. eigenes Vermögen;
@@ -584,44 +535,29 @@ Als eigene Mittel und Leistungen Dritter werden insbesondere angerechnet:
 6. Stipendien;
 7. Zuwendungen.
 § 28d 1)
-1
-Soweit die Höhe der anrechenbaren Unterhalts- und Unterstützungsbeiträge nicht durch gerichtliche oder vormundschaftliche Instanzen festgelegt ist, wird diese durch Richtlinien des Departementes für Finanzen
-und Soziales bestimmt.
-2
-Unterhalts- und Unterstützungsbeiträge werden in dem Masse berücksichtigt, wie sie effektiv geltend gemacht werden können.
+Unterhalts- und Unterstützungsbeiträge sind durch gerichtliche oder
+vormundschaftliche Instanzen festzulegen. Sie werden in dem Masse
+berücksichtigt, wie sie effektiv geltend gemacht werden können.
+
+1) Fassung gemäss RRV vom 6. September 2011, in Kraft gesetzt auf den 1. Januar
+
+2012.
+
+2) 850.6
+3) Eingefügt durch RRV vom 29. August 1995.
+
+10
+
+1/2012
+
+Sozialhilfe - RRV
+
 § 28e 1)
+1
 Über die Finanzierung eines Heimaufenthaltes und die Leistung einer
 Kostengutsprache entscheidet die Fürsorgebehörde.
 2)2 Kostengutsprachen für ausserkantonale Hospitalisationen erteilt der
 Kantonsarzt. Verfahren und Voraussetzungen richten sich nach den kantonalen Ausführungsbestimmungen zum Bundesgesetz über die Krankenversicherung.
-1
-
-Anrechenbare
-Beiträge
-
-Höhe der
-Beiträge
-
-Zuständigkeit
-
-1) Eingefügt durch RRV vom 29. August 1995.
-2) Fassung gemäss RRV vom 2. November 1999.
-
-1/2011
-
-11
-
-850.11
-
-Kantonsbeiträge
-
-Abrechnung
-
-Nicht versicherte
-Ausländer
-
-Sozialhilfe - RRV
-
 § 28f 1)
 1
 Macht die Fürsorgebehörde für die Heimplazierung Kantonsbeiträge
@@ -646,6 +582,33 @@ Die Fürsorgebehörde hat dem Kantonalen Fürsorgeamt wesentliche
 3
 Das Kantonale Fürsorgeamt hat die Beitragszusicherungen jährlich
 mindestens einmal zu überprüfen.
+
+850.11
+
+Zuständigkeit
+
+Kantonsbeiträge
+
+Abrechnung
+
+1) Eingefügt durch RRV vom 29. August 1995.
+2) Fassung gemäss RRV vom 2. November 1999.
+
+1/2012
+
+11
+
+850.11
+
+Nicht versicherte
+Ausländer
+
+Einrichtungen für
+Hilfsbedürftige,
+Voraussetzungen
+
+Sozialhilfe - RRV
+
 § 28h 1)
 1
 Bei nicht versicherten Ausländern ohne festen Wohnsitz in der Schweiz
@@ -661,16 +624,6 @@ dem Kantonalen Fürsorgeamt zur Genehmigung einzureichen.
 4
 Ist die Kostenpflicht ungewiss, hat die Fürsorgebehörde vorsorglich ein
 Gesuch zu stellen.
-1) Eingefügt durch RRV vom 29. August 1995.
-2) 850.1
-3) SR 851.1
-
-12
-
-1/2011
-
-Sozialhilfe - RRV
-
 § 29
 Der Kanton kann Beiträge an Erwerb, Bau und Betrieb von Einrichtungen
 für Hilfsbedürftige gewähren, wenn
@@ -691,94 +644,237 @@ zumutbaren Finanzquellen ausgeschöpft hat, die Finanzierungsmittel
 aber dennoch nicht ausreichen;
 7. mit der Beitragsgewährung die finanzielle Grundlage der Einrichtung
 langfristig gesichert erscheint.
+
+1) Eingefügt durch RRV vom 29. August 1995.
+2) 850.1
+3) SR 851.1
+
+12
+
+1/2012
+
+Sozialhilfe - RRV
+
 § 29a 1)
 1
-Einrichtungen, die erwachsene Menschen mit Behinderung betreuen und
-bis 2008 vom Bundesamt für Sozialversicherungen (BSV) Betriebs- und
-Investitionsbeiträge erhalten haben, können bis zur Neuregelung der
-Finanzierung beim kantonalen Fürsorgeamt ein Gesuch um Ausrichtung
-eines Betriebs- und Investitionsbeitrages stellen.
+Der Kanton leistet an Einrichtungen mit Leistungsvertrag für erwachsene Menschen mit Behinderung finanzielle Beiträge an die Betriebs- und
+Investitionskosten.
 2
-Die Voraussetzungen für die Ausrichtung eines Betriebs- und Investitionsbeitrages richten sich nach den bisherigen Kriterien beziehungsweise
-Kreisschreiben des BSV und basieren auf dem jeweiligen TagesansatzVertrag einer Einrichtung gemäss Entlastungsprogramm des Bundes
-(TAEP) ohne Teuerungsausgleich. Das kantonale Fürsorgeamt bezeichnet
-die massgebenden Richtlinien und erlässt übergangsrechtliche Weisungen
-für die Abgeltung der Auszahlung.
+Damit der Kanton mit einer Einrichtung für erwachsene Menschen mit
+Behinderung einen Leistungsvertrag abschliesst, müssen folgende Voraussetzungen erfüllt sein:
+1. Die Einrichtung verfügt über eine Betriebsbewilligung des Kantons;
+2. Angebot und Konzept der Einrichtung entsprechen einem ausgewiesenen qualitativen und quantitativen Bedarf des Kantons und stimmen mit seiner Angebotsplanung überein;
+3. die Einrichtung erfüllt die Voraussetzungen der Gemeinnützigkeit
+und bietet Gewähr für die zweckentsprechende und effiziente Verwendung der finanziellen Beiträge;
+4. die Einrichtung führt eine Kostenrechnung gemäss den Vorgaben des
+kantonalen Fürsorgeamtes.
+§ 29b 1)
+1
+Der Kanton ermittelt in einer Planperiode von vier Jahren den angemessenen qualitativen und quantitativen Bedarf an Angeboten für erwachsene
+Menschen mit Behinderung. Methode und Vorgehen bei der Bedarfsermittlung stimmt der Kanton namentlich mit den Kantonen der Ostschweiz
+ab.
+2
+Gestützt auf den ermittelten Bedarf sichert das Departement die
+erforderlichen Leistungsangebote.
+§ 29c 1)
+1
+Das Departement regelt die Form der Leistungsabgeltung für die Dauer
+der Planperiode in Leistungsverträgen.
+2
+Das Departement legt jährlich die Höhe der Leistungsabgeltung gegenüber den einzelnen Einrichtungen fest.
+3
+Das Fürsorgeamt überprüft die vereinbarten Leistungen anhand der jährlichen Berichterstattung der Einrichtungen und über periodische Audits
+vor Ort.
 
 850.11
 
-Einrichtungen für
-Hilfsbedürftige,
-Voraussetzungen
+Einrichtungen mit
+Leistungsvertrag
 
-Betriebs- und
-Investitionsbeitrag
+Angebotsplanung
 
-1) Fassung
+Leistungsvertrag
+und Leistungsabgeltung
 
-gemäss RRV vom 30. November 2010, in Kraft gesetzt auf den
-1. Januar 2011.
+1) Fassung gemäss RRV vom 6. September 2011, in Kraft gesetzt auf den 1. Januar
 
-1/2011
+2012.
+
+1/2012
 
 13
 
 850.11
 
+Leistungsangebote: Tagesstruktur und Wohnen
+
+Bemessung der
+Leistungsabgeltung
+
+Berechnung der
+Leistungsabgeltung
+
 Sozialhilfe - RRV
 
+§ 29d 1)
+1
+Der Kanton gilt den Einrichtungen ausschliesslich die beiden Angebote
+„Wohnen“ und „Tagesstruktur“ nach leistungsorientierten Kriterien ab.
+2
+„Wohnen“ beinhaltet den vertraglichen Aufenthalt einer Person in einer
+Einrichtung von maximal 365/366 Kalendertagen, beginnend mit dem Abendessen und endend nach dem Frühstück.
 3
-Die Leistungen, die eine Einrichtung erbringt, und die dafür zu entrichtende Abgeltung des Kantons sind in einer Leistungsvereinbarung
-zwischen dem Departement für Finanzen und Soziales und der Einrichtung zu regeln.
+„Tagesstruktur“ beinhaltet die physische Präsenz einer Person am Ort
+während maximal 365/366 Aufenthaltstagen beginnend nach dem Frühstück und endend vor dem Abendessen.
+§ 29e 1)
+1
+Die finanzielle Abgeltung des Kantons basiert auf einem objekt- und
+einem subjektorientierten Teil.
+2
+Der objektorientierte Teil umfasst im Wesentlichen die anrechenbaren
+Sach- und Anlagekosten abzüglich der anrechenbaren Erlöse.
+3
+Der subjektorientierte Teil beinhaltet im Wesentlichen die Abgeltung der
+Betreuungsleistungen an Hand der Einstufung des in Punkten berechneten
+individuellen Betreuungsbedarfs (IBB).
+§ 29f 1)
+1
+Von den budgetierten Mitteln des Kantons werden vorab die gesamten
+vom Kanton ermittelten anrechenbaren Sach- und Anlagekosten aller
+Einrichtungen mit Leistungsvertrag in Abzug gebracht.
+2
+Die verbleibenden Mittel stehen für die Abgeltung der Betreuungsleistungen zur Verfügung. Diese werden durch die IBB-Gesamtpunktezahl
+aller Einrichtungen geteilt, daraus resultiert ein Frankenbetrag pro IBBPunkt.
+3
+Das Departement erlässt Ausführungsbestimmungen zum Verfahren der
+IBB-Einstufung und die finanzielle Abgeltung der Einrichtungen mit Leistungsvertrag.
+
+1) Fassung gemäss RRV vom 6. September 2011, in Kraft gesetzt auf den 1. Januar
+
+2012.
+
+14
+
+1/2012
+
+Sozialhilfe - RRV
+
+§ 29g 1)
+1
+Betreute, die das Angebot einer Einrichtung in Anspruch nehmen, haben
+sich an den Kosten im Rahmen ihrer finanziellen Möglichkeiten bis hin
+zur Abgeltung der Vollkosten zu beteiligen.
+2
+In der Regel beteiligen sich die Betreuten an den Kosten für „Wohnen“
+mit ihrer Rente, Ergänzungsleistungen und Hilflosenentschädigung.
+3
+Personen ohne Anspruch auf maximale Ergänzungsleistungen beteiligen
+sich im gleichen Umfang an den Kosten wie Personen mit maximalen Ergänzungsleistungen.
+4
+An den Kosten für „Tagesstruktur“ haben sich die Betreuten nicht zu beteiligen.
+§ 29h 1)
+1
+Ergibt sich für eine Einrichtung auf Grund der Abgeltung ein Gewinn, ist
+dieser zu 100 % einem zweckgebundenen Schwankungsfonds zuzuweisen, der als zweckgebundenes Eigenkapital in der Bilanz der Einrichtung einzustellen ist. Er dient zum Ausgleich allfälliger Verluste.
+2
+Im Wohnbereich ist der Schwankungsfonds gegen oben auf 10 % und im
+Tagesstrukturbereich auf minimal 20 % beziehungsweise maximal 30 %
+des anfallenden Nettoaufwandes gemäss IVSE 2) beschränkt.
+3
+Ist der Plafond erreicht, behält der Kanton 50 % der anrechenbaren Gewinne zurück. Ist der Schwankungsfonds ausgeschöpft, sind Verluste mit
+Spenden und frei erarbeiteten Mitteln zu decken.
+§ 29i 1)
+Der Kanton beteiligt sich an den anrechenbaren Baukosten einer Einrichtung im Umfang von 55 %.
+2
+Der Kanton beteiligt sich an den anrechenbaren Betriebseinrichtungen
+einer Einrichtung im Umfang von 33 ⅓ %.
+3
+Der Regierungsrat erlässt Richtlinien bezüglich Vorgaben für Bauten
+(Richtraumprogramm) sowie für die Ausrichtung von Investitionsbeiträgen an Einrichtungen für Menschen mit Behinderung.
+1
+
+850.11
+
+Leistungsbeteiligung Betreute
+
+Schwankungsfonds
+
+Investitionsbeiträge an
+Einrichtungen mit
+Leistungsvertrag
+
+1) Fassung gemäss RRV vom 6. September 2011, in Kraft gesetzt auf den 1. Januar
+
+2012.
+
+2) 850.6
+
+1/2012
+
+15
+
+850.11
+
+Betreuung und
+Finanzierung im
+Einzelfall
 
 Mitwirkung,
 Sanktionen
 
-Rechnungslegung,
-Kontenplan
+Rechnungswesen
 
 Bedingungen,
 Auflagen
 
-§ 29b 1)
+Sozialhilfe - RRV
+
+§ 29k 1)
+1
+Eine Betreuung ausserhalb einer Einrichtung mit Leistungsvertrag, die
+einer Person mit Behinderung auf Grund ihrer besonderen Situation besser
+gerecht wird und nicht teurer als in einer Einrichtung mit Leistungsvertrag
+zu stehen kommt, kann der Kanton im Einzelfall mitfinanzieren.
+2
+Die betreffende Person hat sich im Rahmen ihrer finanziellen Möglichkeiten an den Kosten zu beteiligen.
+3
+Das Fürsorgeamt entscheidet im Einzelfall.
+§ 29l 1)
 1
 Die Einrichtungen haben die Anordnungen der kantonalen Stellen zu
-befolgen und ihnen Einsicht in die notwendigen Unterlagen zu gewähren.
-Dies gilt für alle physischen und elektronischen Belege, die der Leistungsüberprüfung in qualitativer und quantitativer Hinsicht dienen.
+befolgen, ihnen die gewünschten Unterlagen zuzustellen und ihnen uneingeschränkte Akteneinsicht zu gewähren. Dies gilt für alle physischen und
+elektronischen Belege, die der Leistungsüberprüfung in qualitativer und
+quantitativer Hinsicht dienen.
 2
-Der Finanzkontrolle sowie den Controlling- und Aufsichtsorganen des
-Kantons ist vor Ort zwecks Revision der Betriebs− und Investitionsbeiträge beziehungsweise zwecks Aufsicht Zugang zu den Unterlagen und Einsicht in die Akten zu gewähren. Die gewünschten Auskünfte
-sind zu erteilen.
+Den Controlling- und Aufsichtsorganen des Kantons ist vor Ort zwecks
+Revision der finanziellen Beiträge beziehungsweise zwecks Aufsicht Zugang zu den Unterlagen und Einsicht in die Akten zu gewähren. Die gewünschten Auskünfte sind zu erteilen.
 3
 Werden Anordnungen nicht befolgt oder die Mitwirkung verweigert,
-kann die Auszahlung von Betriebs− und Investitionsbeiträgen ganz oder
-teilweise verweigert werden.
-§ 29c 1)
-Der Regierungsrat bestimmt die Vorgaben für die Rechnungslegung und
-den Kontenplan.
+kann die Auszahlung von finanziellen Beiträgen ganz oder teilweise verweigert werden.
+§ 29m 1)
+Das Departement bestimmt die Vorgaben für die Rechnungslegung und erlässt Richtlinien.
 § 30
-1
 Der Bezug eines Kantonsbeitrages verpflichtet zur Aufnahme von hilfsbedürftigen Kantonseinwohnern nach Massgabe der Kostenbeteiligung
 des Kantons und der verfügbaren Plätze der Einrichtung.
 2
 Die Zusicherung von Kantonsbeiträgen kann an weitere Bedingungen
 geknüpft und mit Auflagen versehen werden.
-§ 31 2)
+1
 
-1) Fassung gemäss RRV vom 13. November 2007, in Kraft gesetzt auf den 1. Ja-
+1) Fassung gemäss RRV vom 6. September 2011, in Kraft gesetzt auf den 1. Januar
 
-nuar 2008.
+2012.
 
-2) Aufgehoben durch RRV vom 29. August 1995.
+16
 
-14
-
-1/2011
+1/2012
 
 Sozialhilfe - RRV
 
+850.11
+
+§ 31 1)
 § 32
-1
 Der Kanton kann Beiträge zurückverlangen, wenn sie auf Grund unrichtiger Angaben erlangt worden sind, wenn Vorschriften dieser Verordnung,
 Bedingungen, Auflagen, Weisungen missachtet und Beiträge zweckentfremdet verwendet werden oder der Betrieb der Einrichtung eingestellt
 wird.
@@ -786,62 +882,72 @@ wird.
 Der Rückerstattungsanspruch erlischt nach fünf Jahren seit Kenntnis des
 Rückerstattungsgrundes, jedenfalls aber nach Ablauf von 30 Jahren seit
 Auszahlung des Beitrages.
-§ 33
-Der Kanton richtet für die im Kanton gelegenen Einrichtungen vorab
-Baubeiträge aus.
-2
-Die Gewährung eines Baubeitrages schliesst in der Regel Betriebsbeiträge für die mit dem Baubeitrag reservierten Plätze aus.
 1
 
-§ 34
-Baubeiträge an ausserkantonale Einrichtungen werden nur ausgerichtet,
-wenn für eine Platzreservation ein dauerndes Bedürfnis besteht.
+§ 33 2)
+1
+Das Fürsorgeamt kann Aufenthalte in ausserkantonalen Einrichtungen
+für erwachsene Menschen mit Behinderung bewilligen.
 2
-Betriebsbeiträge an ausserkantonale, regional gelegene Einrichtungen
-können ausgerichtet werden, wenn im Kanton selbst keine zumutbaren
-Einrichtungen zur Verfügung stehen oder ausserkantonale Einrichtungen
-besser erreichbar sind.
-1)3 Restdefizite gemäss Heimvereinbarung 2) für erwachsene Behinderte
-werden durch den Kanton übernommen, sofern
-1. im Kanton kein geeigneter oder zumutbarer Platz zur Verfügung
-steht;
+Beiträge an den Aufenthalt in einer ausserkantonalen Einrichtung richten
+sich nach den Bestimmungen der IVSE 3). Der Kanton leistet Kostenübernahmegarantie, sofern
+1. im Kanton kein bedarfsgerechter Platz zur Verfügung steht und
 2. individuelle Leistungsansprüche, namentlich von Versicherungen,
-vollumfänglich ausgeschöpft sind;
-3. vor der Plazierung beim Kantonalen Fürsorgeamt eine Kostengutsprache eingeholt wird.
+vollumfänglich ausgeschöpft sind.
+§ 34 2)
 1
-
-§ 35 3)
+Die für die Betreuung und Pflege hauptverantwortliche Person muss
+einen anerkannten Abschluss im Erziehungs-, Gesundheits- oder Sozialbereich auf Sekundarstufe II und in diesen Bereichen eine mindestens zweijährige Berufserfahrung nachweisen.
+2
+Das Departement umschreibt in den Richtlinien die konkret in Frage
+kommenden Ausbildungen.
+§ 35 4)
 1
 Gesuche um Ausrichtung von Kantonsbeiträgen sind beim Departement
 für Finanzen und Soziales einzureichen.
 2
 Dieses regelt das Verfahren.
 
-850.11
-
 Rückerstattung
 
-Verhältnis von
-Baubeiträgen und
-Betriebsbeiträgen
-
 Ausserkantonale
-Einrichtungen
+Platzierungen
+
+Betreuungs- und
+Pflegeangebote
+zur Bewilligung
+der Politischen
+Gemeinde
 
 Zuständigkeit,
 Verfahren
 
-1) Eingefügt durch RRV vom 29. August 1995.
-2) Jetzt Interkantonale Vereinbarung für soziale Einrichtungen IVSE; 850.6.
-3) Fassung gemäss RRV vom 26. Februar 1991.
+1) Aufgehoben durch RRV vom 29. August 1995.
+2) Fassung gemäss RRV vom 6. September 2011, in Kraft gesetzt auf den 1. Januar
 
-1/2011
+2012.
 
-15
+3) 850.6
+4) Fassung gemäss RRV vom 26. Februar 1991.
+
+1/2012
+
+17
 
 850.11
 
+Schlichtungsstelle
+
+Datenschutz
+
 Sozialhilfe - RRV
+
+§ 35a 1)
+Das Departement bezeichnet eine Schlichtungsstelle, welche bei Auseinandersetzungen zwischen Einrichtungen und betreuten erwachsenen Menschen mit Behinderung oder den für sie zuständigen Behörden sowie Angehörigen zum Einsatz kommt, und regelt das Verfahren.
+§ 35b 1)
+Das Fürsorgeamt kann zur Erfüllung seiner gesetzlichen Aufgaben die
+notwendigen Personendaten einfordern, bearbeiten und dafür geeignete
+Informatiksysteme betreiben.
 
 III. Verfahrensbestimmungen
 Aktenführung,
@@ -858,26 +964,33 @@ melden.
 
 Verwarnung
 
-§ 37a 1)
-Die Verwarnung gemäss § 25 Absatz 3 des Gesetzes 2) muss in der Regel
+§ 37a 2)
+Die Verwarnung gemäss § 25 Absatz 3 des Gesetzes 3) muss in der Regel
 schriftlich erfolgen.
 
 Amtshilfe
 
-§ 37b 1)
+§ 37b 2)
 Fürsorgebehörden sind untereinander und gegenüber den Amtsstellen des
 Kantons zur Zusammenarbeit und Auskunftserteilung verpflichtet, soweit
 dies für die Aufgabenerfüllung notwendig ist.
 
+1) Fassung gemäss RRV vom 6. September 2011, in Kraft gesetzt auf den 1. Januar
+
+2012.
+
+2) Fassung gemäss RRV vom 2. November 1999.
+3) 850.1
+
+18
+
+1/2012
+
+Sozialhilfe - RRV
+
+850.11
+
 IV. Übergangs- und Schlussbestimmungen
-Kostenpflicht,
-Rückerstattungspflicht
-
-Bisherige
-Unterstützungen,
-anwendbares
-Recht
-
 § 38
 Die Kostenpflicht oder Rückerstattungspflicht für Hilfsbedürftige, die bei
 Inkrafttreten des Gesetzes unterstützt werden, geht nach Ablauf von sechs
@@ -888,27 +1001,21 @@ Die Rückerstattung von Unterstützungen, die auf Grund des Gesetzes
 über die öffentliche Fürsorge ausgerichtet worden sind, erfolgt nach
 neuem Recht, sofern das bisherige Recht für den Betroffenen nicht
 günstiger ist.
-
-1) Fassung gemäss RRV vom 2. November 1999.
-2) 850.1
-
-16
-
-1/2011
-
-Sozialhilfe - RRV
-
-850.11
-
+2
 Dasselbe gilt im Rekursverfahren vor Bezirksrat 1) für die Beurteilung
 von Art und Mass der Unterstützungen, die noch nach bisherigem Recht
 festgelegt worden sind.
-
-2
-
 § 40
 Für die bei Inkrafttreten des Gesetzes hängigen gerichtlichen Verfahren
 der fürsorgerischen Freiheitsentziehung gilt bisheriges Recht.
+
+Kostenpflicht,
+Rückerstattungspflicht
+
+Bisherige
+Unterstützungen,
+anwendbares
+Recht
 
 Fürsorgerische
 Freiheitsentziehung, anwendbares Recht
@@ -923,20 +1030,10 @@ Verordnung treten nach Genehmigung durch den Bundesrat am 1. Januar
 Für Personen, denen bei Inkrafttreten der neuen Verordnung bereits
 Unterstützung gewährt wird, richtet sich der Anspruch bis zum 31. März
 2006 nach bisherigem Recht.
-§ 43b 5)
-Gegenüber Kantonen, die der Interkantonalen Vereinbarung für soziale
-Einrichtungen (IVSE) in den Bereichen A und B beigetreten sind, gelten
-für die Zeit ab Inkrafttreten der IVSE bis zum Beitritt des Kantons
-Thurgau dieselben Rechte und Pflichten wie gegenüber Vereinbarungskantonen der Interkantonalen Vereinbarung über Vergütungen an
-Betriebsdefizite und die Zusammenarbeit zugunsten von Kinder- und
-Jugendheimen sowie von Behinderteneinrichtungen (Heimvereinbarung) 6).
 
 Inkrafttreten
 
 Übergangsbestimmung
-
-Intertemporale
-Regelung
 
 1) Jetzt Departement für Finanzen und Soziales.
 2) Fassung gemäss RRV vom 2. November 1999.
@@ -945,9 +1042,49 @@ Regelung
 
 2006.
 
-5) Fassung gemäss RRV vom 6. August 2007.
-6) 850.6
+1/2012
 
-1/2011
+19
 
-17
+850.11
+
+Intertemporale
+Regelung
+
+Sozialhilfe - RRV
+
+§ 43b 1)
+Gegenüber Kantonen, die der Interkantonalen Vereinbarung für soziale
+Einrichtungen (IVSE) in den Bereichen A und B beigetreten sind, gelten
+für die Zeit ab Inkrafttreten der IVSE bis zum Beitritt des Kantons
+Thurgau dieselben Rechte und Pflichten wie gegenüber Vereinbarungskantonen der Interkantonalen Vereinbarung über Vergütungen an
+Betriebsdefizite und die Zusammenarbeit zugunsten von Kinder- und
+Jugendheimen sowie von Behinderteneinrichtungen (Heimvereinbarung) 2).
+
+Regelung
+während der
+Übergangszeit
+2012 und 2013
+
+§ 43c 3)
+Ergibt sich im Rechnungsjahr 2012 eine Differenz zwischen dem zuletzt
+abgerechneten Betriebsbeitrag und dem nach dem neuen Finanzierungssystem errechneten Beitrag, so wird diese im Jahr 2012 zu einem Viertel
+und im Jahr 2013 zur Hälfte angerechnet.
+
+Rückerstattung
+Heimatgemeinden
+
+§ 43d 3)
+Für Sozialhilfekosten, die bis zum 31. Dezember 2011 entstanden sind,
+kann die Wohngemeinde bis zum 30. Juni 2012 von der Heimatgemeinde
+Rückerstattung verlangen. Für später angezeigte Leistungen ist die Rückerstattungspflicht verwirkt.
+
+1) Fassung gemäss RRV vom 6. August 2007.
+2) 850.6
+3) Fassung gemäss RRV vom 6. September 2011, in Kraft gesetzt auf den 1. Januar
+
+2012.
+
+20
+
+1/2012
