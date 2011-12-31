@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399"
 title: "Ordinanza del 3 ottobre 1994 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l'invalidità (Ordinanza sul libero passaggio, OLP)"
 short: "OLP"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20110101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per la vecchiaia, i superstiti e l’invalidità
 831.425
 
 (Ordinanza sul libero passaggio, OLP)
-del 3 ottobre 1994 (Stato 1° gennaio 2011)
+del 3 ottobre 1994 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 26 della legge del 17 dicembre 19931 sul libero passaggio (LFLP);
@@ -553,16 +553,17 @@ dall’Ufficio federale delle assicurazioni sociali (UFAS);
 
 b.
 
-dalle autorità cantonali di sorveglianza.
+dalle autorità cantonali di sorveglianza;
 
 Introdotto dal n. I dell’O del 19 apr. 1999 (RU 1999 1773).
 Originario art. 19a.
 
 Libero passaggio. O
 
-Art. 19c
-
 831.425
+
+c.42 dalla Commissione di alta vigilanza.
+Art. 19c
 
 Obbligo di annuncio
 
@@ -599,63 +600,67 @@ Finanziamento
 1 Il Fondo di garanzia copre i costi dell’Ufficio centrale del 2° pilastro, da contabi-
 
 lizzare separatamente nel rendiconto annuale, per mezzo dei contributi di cui
-all’articolo 16 dell’ordinanza del 22 giugno 199842 sul Fondo di garanzia LPP.
+all’articolo 16 dell’ordinanza del 22 giugno 199843 sul Fondo di garanzia LPP.
 2 Il Fondo di garanzia può riscuotere dagli istituti che gestiscono conti o polizze di
 
 libero passaggio, alla fine di ogni anno civile, un contributo destinato a coprire le
 spese risultanti dai casi trasmessi.
 
-Sezione 3: Disposizioni finali
-Art. 2043
-Art. 21
-
-Diritto previgente: abrogazione
-
-L’ordinanza del 12 novembre 198644 sul mantenimento della previdenza e del libero
-passaggio è abrogata.
 42
 43
-44
 
+Introdotta dal n. 2 dell'all. all'O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012
+(RU 2011 3435).
 RS 831.432.1
-Abrogato dal n. IV 48 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[RU 1986 2008]
 
 9
 
 831.425
-Art. 22
 
 Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
+Sezione 3: Disposizioni finali
+Art. 2044
+Art. 21
+
+Diritto previgente: abrogazione
+
+L’ordinanza del 12 novembre 198645 sul mantenimento della previdenza e del libero
+passaggio è abrogata.
+Art. 22
+
 Modifica del diritto vigente
 
-...45
-Art. 2346
-Art. 23a47
+...46
+Art. 2347
+Art. 23a48
 Art. 24
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1995.
 
-Disposizione finale della modifica del 19 settembre 200848
-Disposizione finale della modifica del 17 settembre 201049
+Disposizione finale della modifica del 19 settembre 200849
+Disposizione finale della modifica del 17 settembre 201050
 L’investimento dei fondi delle fondazioni di libero passaggio dev’essere adeguato
-entro il 1° gennaio 2012 alle disposizioni delle modifiche del 19 settembre 200850 e
+entro il 1° gennaio 2012 alle disposizioni delle modifiche del 19 settembre 200851 e
 del 17 settembre 2010.
 
+44
 45
 46
 47
-
 48
+
 49
 50
+51
 
 10
 
+Abrogato dal n. IV 48 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[RU 1986 2008]
 Le modifiche possono essere consultate alla RU 1994 2399.
 Abrogato dal n. IV 48 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
