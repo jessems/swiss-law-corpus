@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.211"
 title: "Vollziehungsverordnung zum Gesetz über das Arbeitsverhältnis des Staatspersonals"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/154.211/versions/18/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/154.211/versions/853/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19814"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollziehungsverordnung zum Gesetz über das Arbeitsverhältnis des Staatspersona
 
 (Personalverordnung)
 
-Vom 12. Dezember 1994 (Stand 1. Januar 2011)
+Vom 12. Dezember 1994 (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -125,13 +125,7 @@ beschliesst:
 
 <sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter sind verpflichtet, sich bei Abwesenheit nach den Weisungen der vorgesetzten Stelle gegenseitig zu vertreten. Daraus entsteht kein Anspruch auf Entschädigung. Vorbehalten bleiben abweichende Beschlüsse des Regierungsrates im Einzelfall bei längerfristigen Absenzen (z.B. langdauernde Krankheit oder Dienstleistung, Mutterschaftsurlaub).
 
-###### § 14 Arbeitszeit
-
-<sup>1</sup> Ausserhalb der Präsenzpflicht (Blockzeit) können die Mitarbeiterinnen und Mitarbeiter, soweit es der Arbeitsanfall gestattet, ihre Arbeitszeit in einem bestimmten Rahmen flexibel gestalten (Gleitzeit).
-
-<sup>2</sup> Vorbehalten bleiben besondere Arbeitszeitregelungen für bestimmte Personalkategorien (z.B. Polizei, Rettungsdienste, Strafvollzug, Strassenunterhaltsdienste, Lehrpersonal) und Arbeitsverhältnisse (z.B. Teilzeitbeschäftigung, Aushilfspersonal, Hilfskräfte).
-
-<sup>3</sup> Der Regierungsrat regelt das Nähere. Er setzt die Pflichtstundenzahl der Lehrerinnen und Lehrer fest.
+###### § 14 \* …
 
 ###### § 15 Öffentliche Nebenämter und Nebenerwerb
 
@@ -171,17 +165,7 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat regelt das Nähere.
 
-###### § 21 \* Überstundenarbeit
-
-<sup>1</sup> Als Überstundenarbeit gilt ausschliesslich die von den Leiterinnen und Leitern der Ämter und Abteilungen beim Vorliegen ausserordentlicher Umstände, insbesondere bei übermässigem Arbeitsanfall oder besonderer Dringlichkeit, zum Voraus angeordnete oder nachträglich genehmigte Arbeit während der arbeitsfreien Zeit.
-
-<sup>2</sup> Überstundenarbeit ist grundsätzlich durch Freizeit zu kompensieren. Durch geeignete Organisation und Verteilung der Arbeit ist für die Durchsetzung dieses Grundsatzes zu sorgen.
-
-<sup>3</sup> Soweit eine zeitliche Kompensation aus betrieblichen Gründen nicht möglich oder nicht angezeigt ist, wird bis und mit 19. Gehaltsklasse die Überstundenarbeit vergütet.
-
-<sup>4</sup> Der Regierungsrat regelt das Nähere in einem Reglement[^6].
-
-<sup>5</sup> Besondere Regelungen der Arbeitszeit und der Entschädigung von Überstundenarbeit für bestimmte Personalkategorien (z.B. Polizei, Rettungsdienste, Strafvollzug, Strassenunterhaltsdienst, Lehrerschaft) und Arbeitsverhältnisse (z.B. Teilzeitbeschäftigung, Aushilfspersonal, Hilfskräfte) bleiben vorbehalten.
+###### § 21 \* …
 
 ###### § 22 Vergütungen durch Dritte
 
@@ -217,27 +201,9 @@ beschliesst:
 
 ## 4.5. Ferien und Urlaub
 
-###### § 30 Berechnung des Ferienanspruchs
+###### § 30 \* …
 
-<sup>1</sup> Für die Berechnung des Ferienanspruchs wird eine Arbeitswoche 5 Arbeitstagen gleichgesetzt.
-
-<sup>2</sup> Bei Teilzeitarbeit oder Beginn oder Ende des Arbeitsverhältnisses während des Jahres besteht der Ferienanspruch anteilsmässig nach Massgabe des Teilpensums bzw. der Beschäftigungsdauer.
-
-<sup>3</sup> Der altersabhängige höhere Ferienanspruch beginnt mit dem Kalenderjahr, in welchem die Mitarbeiterin bzw. der Mitarbeiter das 50. Altersjahr erfüllt. Jugendlichen steht der höhere Ferienanspruch bis zum Ende des Kalenderjahres zu, in welchem sie das 20. Altersjahr erfüllen.
-
-<sup>4</sup> Beträgt der Arbeitsausfall einer Mitarbeiterin oder eines Mitarbeiters wegen Krankheit, Unfall oder freiwilliger gemeinnütziger Dienstleistung mehr als zwei Monate im Jahr, so kann die zuständige Direktion die Ferien bis auf die Hälfte des Anspruchs kürzen. Obligatorische Dienstleistungen und Beförderungsdienste haben keine Kürzung der Ferien zur Folge.
-
-###### § 31 Ferienbezug
-
-<sup>1</sup> Der Anspruch auf Ferienbezug entsteht grundsätzlich nach Ablauf des ersten halben Dienstjahres. Die Leiterinnen/Leiter der Ämter und Abteilungen können beim Vorliegen besonderer Gründe einen früheren Ferienbezug bewilligen.
-
-<sup>2</sup> Der Ferienbezug ist mit den Leiterinnen/Leitern der Ämter und Abteilungen rechtzeitig abzusprechen. Dabei ist auf die dienstlichen sowie auf die persönlichen Interessen angemessen Rücksicht zu nehmen. Bei Uneinigkeit entscheidet die Direktion.
-
-<sup>3</sup> In der Regel sollen vom gesetzlichen Ferienanspruch mindestens zwei Ferienwochen zusammenhängend bezogen werden. Beim Vorliegen besonderer Gründe können die Leiterinnen/Leiter der Ämter und Abteilungen den Bezug einzelner Ferientage bewilligen.
-
-<sup>4</sup> Grundsätzlich dürfen höchstens 10 Ferientage bis Ende April des folgenden Jahres übertragen werden. Beim Vorliegen besonderer Gründe können die Leiterinnen/Leiter der Ämter und Abteilungen Ausnahmen bewilligen.
-
-<sup>5</sup> Für nicht bezogene Ferien wird keine Entschädigung ausgerichtet, ausgenommen bei Beendigung des Arbeitsverhältnisses, wenn die Ferien aus dienstlichen Gründen nicht mehr vor Ablauf der Kündigungsfrist oder der Vertragsdauer bezogen werden können.
+###### § 31 \* …
 
 ###### § 32 Reisechecks
 
@@ -251,40 +217,17 @@ beschliesst:
 
 <sup>3</sup> Bei Teilzeitarbeit oder Beginn oder Ende des Arbeitsverhältnisses während des Jahres besteht der Anspruch auf Reisechecks anteilsmässig nach Massgabe des Teilpensums bzw. der Beschäftigungsdauer.
 
-###### § 33 Anspruch auf bezahlten Urlaub
+###### § 33 \* …
 
-<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter haben folgenden Anspruch auf bezahlten Urlaub:
-
-- a) \* drei Tage für die eigene Hochzeit oder die Eintragung der eigenen Partnerschaft; diese Bestimmung findet keine Anwendung auf Mitarbeiterinnen und Mitarbeiter, die sich in der Probezeit oder in gekündigter Stellung befinden, sowie auf Lehrerinnen und Lehrer;
-- b) drei Tage beim Tode der Lebenspartnerin/des Lebenspartners sowie von Kindern und Eltern;
-- c) \* ein Tag zur Hochzeit oder zur Eintragung der Partnerschaft eines Kindes oder Pflegekindes und von Geschwistern, beim Tod von Geschwistern, Grosseltern, Schwiegereltern, Schwager oder Schwägerin, Onkel oder Tante, bei Waffen- und Kleiderinspektion sowie bei Wohnungsumzug;
-- d) die erforderliche Zeit, höchstens aber 10 Arbeitstage pro Jahr, für die Mitwirkung an Veranstaltungen von «Jugend und Sport» als Leiterin/Leiter oder als Teilnehmerin/Teilnehmer gemäss Absprache mit den Leiterinnen/Leitern der Ämter und Abteilungen, die Erwerbsausfallentschädigung verbleibt dem Kanton.
-
-<sup>2</sup> Mitarbeiter haben Anspruch auf fünf Tage bezahlten Urlaub bei der Geburt eines Kindes. \*
-
-###### § 34 Bewilligung von Urlaub
-
-<sup>1</sup> Soweit kein Anspruch auf bezahlten Urlaub besteht, kann beim Vorliegen besonderer Umstände, vor allem aus gesundheitlichen und familiären Gründen, z.B. zur Betreuung kranker Angehöriger, ferner zum Zwecke der freiwilligen Fort- und Weiterbildung oder freiwilliger gemeinnütziger Dienstleistung, Urlaub wie folgt bewilligt werden:
-
-- a) bis zu 2 Tagen im Einzelfall, höchstens jedoch bis zu 5 Tagen pro Kalenderjahr, durch die Leiterinnen/Leiter der Ämter und Abteilungen;
-- b) bis zu 5 Tagen im Einzelfall, höchstens jedoch bis zu 10 Tagen pro Kalenderjahr, durch die zuständige Direktion;
-- c) \* über die Gewährung eines Urlaubes von längerer Dauer entscheiden die Direktionen bzw. die Gerichte. Der Entscheid ist der Finanzdirektion mitzuteilen.
-
-<sup>2</sup> Mit der Bewilligung des Urlaubs wird entschieden, ob und in welchem Umfange die Ferien an den Urlaub angerechnet werden oder ob das Gehalt zu kürzen ist. Bei Erholungsurlaub ist eine Anrechnung von Ferien oder eine Gehaltskürzung nur insoweit zulässig, als der Urlaub für die Mitarbeiterin oder den Mitarbeiter mit keinen nennenswerten Einschränkungen verbunden ist.
-
-<sup>3</sup> Vorbehalten bleiben die gesetzlichen Bestimmungen über den Mutterschaftsurlaub.
+###### § 34 \* …
 
 ## 4.6. Verhinderung an der Arbeitsleistung
 
 ###### § 35 \* …
 
-###### § 36 Mutterschaftsurlaub
+###### § 36 \* …
 
-<sup>1</sup> Der Bezug eines Mutterschaftsurlaubs ist der vorgesetzten Dienststelle spätestens drei Monate vor der voraussichtlichen Niederkunft anzuzeigen.
-
-###### § 37 Obligatorische Dienstleistung
-
-<sup>1</sup> Eine bevorstehende obligatorische Dienstleistung muss der vorgesetzten Dienststelle gemeldet werden, sobald die Mitarbeiterin bzw. der Mitarbeiter vom Zeitpunkt des Einrückens Kenntnis hat.
+###### § 37 \* …
 
 ## 4.7. Schluss- und Übergangsbestimmungen
 
@@ -294,9 +237,9 @@ beschliesst:
 
 ###### § 39 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden alle widersprechenden Vorschriften aufgehoben, insbesondere die Vollziehungsverordnung zum Gesetz über das Dienstverhältnis und die Besoldung der hauptamtlichen Beamten und Angestellten (Personalverordnung) vom 4. April 1967[^7].
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden alle widersprechenden Vorschriften aufgehoben, insbesondere die Vollziehungsverordnung zum Gesetz über das Dienstverhältnis und die Besoldung der hauptamtlichen Beamten und Angestellten (Personalverordnung) vom 4. April 1967[^6].
 
-###### § 40 [^8]
+###### § 40 [^7]
 
 ###### § 41 Besitzstandswahrung bei der Treue- und Erfahrungszulage
 
@@ -335,6 +278,14 @@ GS 24, 591
 | 10.08.2010 | 01.01.2011 | § 27 | aufgehoben | GS 30, 561 |
 | 10.08.2010 | 01.01.2011 | § 29 Abs. 1 | geändert | GS 30, 561 |
 | 14.12.2010 | 01.01.2011 | § 12 Abs. 3 | geändert | GS 30, 801 |
+| 04.10.2011 | 01.01.2012 | § 14 | aufgehoben | GS 31, 301 |
+| 04.10.2011 | 01.01.2012 | § 21 | aufgehoben | GS 31, 301 |
+| 04.10.2011 | 01.01.2012 | § 30 | aufgehoben | GS 31, 301 |
+| 04.10.2011 | 01.01.2012 | § 31 | aufgehoben | GS 31, 301 |
+| 04.10.2011 | 01.01.2012 | § 33 | aufgehoben | GS 31, 301 |
+| 04.10.2011 | 01.01.2012 | § 34 | aufgehoben | GS 31, 301 |
+| 04.10.2011 | 01.01.2012 | § 36 | aufgehoben | GS 31, 301 |
+| 04.10.2011 | 01.01.2012 | § 37 | aufgehoben | GS 31, 301 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -348,25 +299,32 @@ GS 24, 591
 | § 10 Abs. 2 | 03.06.2008 | 01.01.2009 | aufgehoben | GS 29, 947 |
 | § 10 Abs. 3 | 03.06.2008 | 01.01.2009 | aufgehoben | GS 29, 947 |
 | § 12 Abs. 3 | 14.12.2010 | 01.01.2011 | geändert | GS 30, 801 |
+| § 14 | 04.10.2011 | 01.01.2012 | aufgehoben | GS 31, 301 |
 | § 21 | 26.11.1996 | 01.01.1997 | totalrevidiert | GS 25, 429 |
+| § 21 | 04.10.2011 | 01.01.2012 | aufgehoben | GS 31, 301 |
 | § 23 | 10.08.2010 | 01.01.2011 | aufgehoben | GS 30, 561 |
 | § 24 | 10.08.2010 | 01.01.2011 | aufgehoben | GS 30, 561 |
 | § 25 | 10.08.2010 | 01.01.2011 | aufgehoben | GS 30, 561 |
 | § 26 | 10.08.2010 | 01.01.2011 | aufgehoben | GS 30, 561 |
 | § 27 | 10.08.2010 | 01.01.2011 | aufgehoben | GS 30, 561 |
 | § 29 Abs. 1 | 10.08.2010 | 01.01.2011 | geändert | GS 30, 561 |
+| § 30 | 04.10.2011 | 01.01.2012 | aufgehoben | GS 31, 301 |
+| § 31 | 04.10.2011 | 01.01.2012 | aufgehoben | GS 31, 301 |
 | § 32 Abs. 2, a) | 02.10.2007 | 01.01.2008 | geändert | GS 29, 349 |
+| § 33 | 04.10.2011 | 01.01.2012 | aufgehoben | GS 31, 301 |
 | § 33 Abs. 1, a) | 02.10.2007 | 01.01.2008 | geändert | GS 29, 349 |
 | § 33 Abs. 1, c) | 02.10.2007 | 01.01.2008 | geändert | GS 29, 349 |
 | § 33 Abs. 2 | 06.11.2007 | 01.01.2008 | geändert | GS 29, 397 |
+| § 34 | 04.10.2011 | 01.01.2012 | aufgehoben | GS 31, 301 |
 | § 34 Abs. 1, c) | 23.11.1999 | 01.01.2000 | geändert | GS 26, 471 |
 | § 35 | 03.06.2008 | 01.01.2009 | aufgehoben | GS 29, 947 |
+| § 36 | 04.10.2011 | 01.01.2012 | aufgehoben | GS 31, 301 |
+| § 37 | 04.10.2011 | 01.01.2012 | aufgehoben | GS 31, 301 |
 
 [^1]: BGS 154.21
 [^2]: SR 272
 [^3]: SR 312.0
 [^4]: BGS 161.1
 [^5]: BGS 162.1
-[^6]: BGS 154.214
-[^7]: GS 19, 293
-[^8]: erledigte Übergangsbestimmung
+[^6]: GS 19, 293
+[^7]: erledigte Übergangsbestimmung
