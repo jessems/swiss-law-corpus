@@ -4,8 +4,8 @@ sr: "842.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/60"
 title: "Ordonnance de l'OFL du 27 janvier 2004 concernant les limites de coûts et les montants des prêts en faveur des immeubles locatifs ou en propriété"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/60/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-60-20090101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/60/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-60-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance de l’OFL
 concernant les limites de coûts et les montants des prêts
 en faveur des immeubles locatifs ou en propriété
-du 27 janvier 2004 (Etat le 1er janvier 2009)
+du 27 janvier 2004 (Etat le 1er janvier 2012)
 
 L’Office fédéral du logement (OFL),
 vu les art. 8, al. 2, 16, al. 2, et 24, al. 4, de la loi fédérale du 21 mars 2003
@@ -43,7 +43,8 @@ Limites de coûts pour les logements locatifs
 1 Pour les prêts directs, les prêts du Fonds de roulement et les cautionnements accor-
 
 dés pour la construction de logements locatifs ou pour la rénovation de logements
-locatifs, les coûts de construction ou de rénovation pris en compte ne peuvent dépasser les limites de coûts suivantes:
+locatifs, les coûts de revient ou de rénovation pris en compte ne peuvent dépasser les
+limites de coûts suivantes:
 Taille du logement
 
 Niveau I
@@ -59,56 +60,54 @@ Niveau V
 Niveau VI
 
 1 pièce
-2 pièces
-3 pièces
-4 pièces
-5 pièces
+2 pièce
+3 pièce
+4 pièce
+5 pièce
 
-135 000
-195 000
-265 000
-330 000
-400 000
-
-160 000
-225 000
-295 000
-365 000
-450 000
-
-185 000
-255 000
-330 000
-405 000
-490 000
-
+140 000
 205 000
 280 000
-360 000
-445 000
-540 000
+345 000
+420 000
 
-225 000
-305 000
-390 000
-480 000
-575 000
+170 000
+235 000
+310 000
+385 000
+475 000
 
-250 000
-335 000
-425 000
-520 000
-620 0002
+190 000
+265 000
+345 000
+420 000
+510 000
 
-2 Les coûts sont pris en compte à l’intérieur des limites fixées à l’al. 1 en fonction
-des loyers demandés pour des logements comparables situés au même endroit.
+215 000
+290 000
+375 000
+465 000
+560 000
+
+230 000
+315 000
+400 000
+495 000
+590 000
+
+260 000
+345 000
+440 000
+535 000
+640 000
+2
 
 RO 2004 659
 1
 RS 842
 2
-Nouvelle teneur selon le ch. I de l'O de l'OFL du 9 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6147).
+Nouvelle teneur selon le ch. I de l’O de l’OFL du 7 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6263).
 
 1
 
@@ -116,9 +115,12 @@ Nouvelle teneur selon le ch. I de l'O de l'OFL du 9 déc. 2008, en vigueur depui
 
 Habitat
 
-Art. 43
+2 Les coûts sont pris en compte à l’intérieur des limites fixées à l’al. 1 en fonction
+des loyers demandés pour des logements comparables situés au même endroit.
 
 Limites de coûts pour les immeubles en propriété
+
+Art. 43
 
 1 Pour les prêts directs et les prêts du Fonds de roulement accordés pour l’acquisition
 
@@ -138,40 +140,41 @@ Niveau V
 
 Niveau VI
 
-2 pièces
-3 pièces
-4 pièces
-5 pièces
+2 pièce
+3 pièce
+4 pièce
+5 pièce
 
-245 000
-305 000
-365 000
-430 000
-
-270 000
-335 000
-405 000
-480 000
-
-300 000
-365 000
-445 000
-520 000
-
+265 000
 330 000
 400 000
-485 000
-570 000
+470 000
 
-360 000
-435 000
+295 000
+365 000
+440 000
+525 000
+
+325 000
+395 000
+480 000
+560 000
+
+355 000
+430 000
 525 000
 615 000
 
 385 000
 465 000
 560 000
-655 0004
+660 000
+
+410 000
+500 000
+600 000
+700 000
+4
 
 2 Pour les prêts directs et les prêts du Fonds de roulement accordés pour des maisons
 
@@ -191,33 +194,34 @@ Niveau V
 
 Niveau VI
 
-3 pièces
-4 pièces
-5 pièces
+3 pièce
+4 pièce
+5 pièce
 
-400 000
-450 000
-545 000
+430 000
+480 000
+585 000
 
-440 000
-505 000
-600 000
+470 000
+540 000
+640 000
 
-490 000
+520 000
+595 000
+705 000
+
 560 000
-665 000
+655 000
+770 000
 
-530 000
-620 000
-725 000
+600 000
+705 000
+820 000
 
-570 000
-670 000
-780 000
-
-615 000
-725 000
-845 0005
+645 000
+760 000
+885 000
+5
 
 3 En cas d’acquisition d’un objet en propriété de plus de cinq ans et normalement
 
@@ -238,14 +242,6 @@ c.
 
 ments accordés par des coopératives de cautionnement hypothécaire, l’OFL peut
 relever les limites de coûts jusqu’à 15 %.
-Art. 5
-
-Limites de coûts pour les places de parking et les locaux annexes
-
-1 Pour les places de parking et les locaux annexes des immeubles locatifs ou en pro-
-
-priété, les coûts de revient pris en compte ne peuvent dépasser les limites de coûts
-suivantes:
 
 3
 4
@@ -254,14 +250,23 @@ suivantes:
 2
 
 Nouvelle teneur selon le ch. I de l’O de l’OFL du 27 fév. 2007 (RO 2007 679).
-Nouvelle teneur selon le ch. I de l'O de l'OFL du 9 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6147).
-Nouvelle teneur selon le ch. I de l'O de l'OFL du 9 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6147).
+Nouvelle teneur selon le ch. I de l’O de l’OFL du 7 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6263).
+Nouvelle teneur selon le ch. I de l’O de l’OFL du 7 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6263).
 
 842.4
 
 Immeubles locatifs ou en propriété. Limites de coûts et montants des prêts
+
+Art. 5
+
+Limites de coûts pour les places de parking et les locaux annexes
+
+1 Pour les places de parking et les locaux annexes des immeubles locatifs ou en pro-
+
+priété, les coûts de revient pris en compte ne peuvent dépasser les limites de coûts
+suivantes:
 
 Garage ou box en sous-sol
 Place de parking couverte
@@ -274,20 +279,20 @@ Niveau III + IV
 
 Niveau V + VI
 
-26 000
-15 000
-5 000
-12 000
+27 000
+16 000
+6 000
+13 000
 
-29 000
-18 000
-7 000
-15 000
+30 000
+19 000
+8 000
+16 000
 
-32 000
-21 000
+33 000
+22 000
 10 000
-18 0006
+19 000 6
 
 2 En règle générale, les coûts de revient pris en compte pour les logements locatifs
 
@@ -303,15 +308,16 @@ Art. 67
 
 Augmentation des limites de coûts pour mesures spéciales
 
-1 Les limites de coûts fixées aux art. 3 et 4 sont majorées de 5 % au maximum pour:
+1 Les limites de coûts fixées aux art. 3 et 4 sont majorées de 10 % au maximum
 
+pour:
 a.
 
 des mesures spéciales permettant des économies d’énergie;
 
 b.
 
-des mesures de construction spéciales en faveur des personnes âgées ou handicapées.
+des mesures de construction spéciales en faveur des personnes âgées ou handicapées. 8
 
 2 Lorsque
 
@@ -329,6 +335,24 @@ Prêts pour les logements locatifs
 1 Pour la construction de logements locatifs neufs, sont accordés à titre de prêts les
 
 montants suivants:
+
+6
+7
+8
+
+Nouvelle teneur selon le ch. I de l’O de l’OFL du 7 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6263).
+Nouvelle teneur selon le ch. I de l'O de l'OFL du 9 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6147).
+Nouvelle teneur selon le ch. I de l’O de l’OFL du 7 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6263).
+
+3
+
+842.4
+
+Habitat
+
 a.
 
 pour un 2-pièces
@@ -356,25 +380,10 @@ pour un 5-pièces
 2 Un prêt n’est accordé qu’exceptionnellement pour les logements d’une pièce. Le
 
 montant du prêt s’élève alors au maximum à 50 000 francs.
-
-6
-7
-
-Nouvelle teneur selon le ch. I de l'O de l'OFL du 9 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6147).
-Nouvelle teneur selon le ch. I de l'O de l'OFL du 9 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6147).
-
-3
-
-842.4
-
-Habitat
-
 3 Pour la rénovation de logements locatifs, le montant des prêts s’élève au maximum
+
 à 75 % du montant des investissements créant une plus-value et reconnus comme
 tels par l’office compétent. Le montant des prêts fixé à l’al. 1 constitue la limite supérieure.
-
 Art. 8
 
 Prêts pour les objets en propriété
