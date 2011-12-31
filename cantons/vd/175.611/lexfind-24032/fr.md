@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "175.611"
 title: "DÉCRET sur l'incitation financière aux fusions de communes"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/134290/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/134302/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24032"
 format: "pdf"
 ---
 
-Adopté le 25.01.2005, entrée en vigueur le 01.01.2007 - Etat au 01.01.2010 (en vigueur)
+Adopté le 25.01.2005, entrée en vigueur le 01.01.2007 - Etat au 01.01.2012 (en vigueur)
 
 DÉCRET
 sur l'incitation financière aux fusions de communes
@@ -47,22 +47,20 @@ Art. 4
 Un second coefficient multiplicateur est appliqué à titre de prime à la fusion conformément à l'article 28 de la loi sur les
 fusions de communes A.
 Art. 5 1
-
-…
-
-Art. 5a 2
+Art. 5a
 1
-
-Un fonds destiné à l'incitation financière aux fusions des communes vaudoises est créé au bilan de l'Etat de Vaud.
-
 2
 
+…
+2
+
+Un fonds destiné à l'incitation financière aux fusions des communes vaudoises est créé au bilan de l'Etat de Vaud.
 Le Conseil d'Etat décidera du montant affecté au fonds lors du bouclement des comptes annuels.
 
-Art. 6
+Art. 6 3
 1
 
-Le présent décret est valable durant cinq ans dès son entrée en vigueur.
+Le présent décret est valable durant dix ans dès son entrée en vigueur.
 
 Art. 7
 1
@@ -71,12 +69,12 @@ Le Conseil d'Etat est chargé de l'exécution du présent décret. Il en publier
 lettre a), de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 Entrée en vigueur : 01.01.2007.
 
+en vigueur
+Etat au 01.01.2012
+
 Tableau des modifications ( DIFFusCom )
 
 175.611
-
-en vigueur
-Etat au 01.01.2010
 
 Décret sur l'incitation financière aux fusions de
 communes (DIFFusCom)
@@ -114,27 +112,22 @@ En vigueur le
 Inconnue
 
 Etat
-Introduction
+Caduc
 
 modif. en
+bloc le 07.10.2008
 
 (RA/FAO 31.10.2008)
 
 Cet article n'est jamais entré historique
 en vigueur. Il avait la teneur
-suivante : "Un fonds
-d'incitation aux fusions de
-communes est constitué et
-alimenté annuellement par
-l'équivalent de 0,5 point
-d'impôt".
+suivante :
 
 ev le 01.01.2009
 
 (RA/FAO 30.12.2008)
-
-bloc le 07.10.2008
 Actes liés
+
 Art.
 5
 
@@ -145,6 +138,7 @@ Alinéa(s)
 En vigueur le
 
 modif. en
+bloc le 09.12.2009
 
 Etat
 Abrogation
@@ -156,9 +150,8 @@ historique
 ev le 01.01.2010
 
 (RA/FAO 19.02.2010)
-
-bloc le 09.12.2009
 Actes liés
+
 Art.
 5a
 
@@ -169,6 +162,7 @@ Alinéa(s)
 En vigueur le
 
 modif. en
+bloc le 07.06.2011
 
 Etat
 Introduction
@@ -180,9 +174,8 @@ historique
 ev le 01.01.2012
 
 (RA/FAO 23.08.2011)
-
-bloc le 07.06.2011
 Actes liés
+
 Art.
 6
 
@@ -206,17 +199,18 @@ lien vers acte en vigueur
 
 Décret sur l'incitation financière aux fusions de communes (DIFFusCom)
 du 25.01.2005
+
 Préambule
 
 Art. 1
 
 Comm. A :
 
-Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
+Constitution du Canton de Vaud du 14.04.2003 (RSV 101.01)
 
 Comm. B :
 
-Loi du 07.12.2004 sur les fusions de communes ( RSV 175.61)
+Loi du 07.12.2004 sur les fusions de communes (RSV 175.61)
 
 lien vers article
 
@@ -230,12 +224,12 @@ Comm. A :
 
 Art. 4
 
-Loi du 07.12.2004 sur les fusions de communes ( RSV 175.61)
+Loi du 07.12.2004 sur les fusions de communes (RSV 175.61)
 
-Loi du 07.12.2004 sur les fusions de communes ( RSV 175.61)
+Loi du 07.12.2004 sur les fusions de communes (RSV 175.61)
 
 lien vers article
 
 Comm. A :
 
-Loi du 07.12.2004 sur les fusions de communes ( RSV 175.61)
+Loi du 07.12.2004 sur les fusions de communes (RSV 175.61)
