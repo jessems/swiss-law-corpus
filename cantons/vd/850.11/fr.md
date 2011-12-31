@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.11"
 title: "LOI d'aide aux personnes recourant à l'action médico-sociale"
 lang: "fr"
-version: "2011-10-01"
-source: "https://www.lexfind.ch/tolv/126759/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/126765/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22652"
 format: "pdf"
 ---
 
-Adopté le 24.01.2006, entrée en vigueur le 01.05.2006 - Etat au 01.10.2011 (en vigueur)
+Adopté le 24.01.2006, entrée en vigueur le 01.05.2006 - Etat au 01.01.2012 (en vigueur)
 
 LOI
 d'aide aux personnes recourant à l'action médico-sociale
@@ -49,13 +49,18 @@ insuffisantes pour couvrir les frais liés à l'action médico-sociale dispensé
 Elle peut octroyer des subventions à l'Association vaudoise d'aide et de soins à domicile (ci-après : AVASAD) ainsi
 qu'aux autres organismes favorisant le maintien à domicile au sens de l'article 10, alinéa 2, lettre b.
 Art. 3
-Champ d'application personnel
+Champ d'application personnel 6
 1
-La loi s'applique à toute personne domiciliée dans le canton et qui, en raison de son âge, de la maladie ou d'un handicap,
-nécessite notamment un appui social, une aide à l'intégration sociale ou un encadrement médico-social à domicile ou lors
-d'hébergement.
-2
+La loi s'applique à toute personne qui, en raison de son âge, de la maladie ou d'un handicap, nécessite notamment un appui
+social, une aide à l'intégration sociale ou un encadrement médico-social :
+a.
+b.
 
+à domicile, et pour autant qu'elle soit domiciliée dans le canton ;
+dans un établissement médico-social au sens de l'article 21 de la loi ou dans un home au sens de l'article 22 de
+la loi, et qui peut justifier dans le canton d'un domicile immédiatement avant l'admission dans l'établissement
+ou le home.
+2
 La loi s'applique également aux membres de l'entourage familial ou social qui contribuent de manière active et régulière
 au maintien à domicile de la personne âgée, malade ou handicapée.
 Art. 4
@@ -73,7 +78,7 @@ d'hébergement, définis aux titres II et III.
 Le règlement Aprécise les modalités.
 
 Art. 4a
-Délégation à l'AVASAD 3
+Délégation à l'AVASAD 3, 4
 1
 Dans le cadre de la subvention prévue à l'article 2, alinéa 2, le département délègue à l'AVASAD la compétence de
 réduire le coût de ses prestations d'aide à domicile mises à la charge des bénéficiaires, en fonction de leurs ressources. Le
@@ -115,7 +120,7 @@ particulier aux PC AVS/AI ainsi qu'aux autres ressources du requérant
 Les subventions accordées aux organismes favorisant le maintien à domicile au sens de la loi sont subsidiaires aux
 subventions fédérales en vigueur.
 Art. 7
-Contrôle et surveillance 4
+Contrôle et surveillance 5
 1
 Le département a notamment pour mission d'assurer le contrôle de la gestion et la surveillance des fournisseurs de
 prestations et organismes soumis à la loi, et de surveiller l’activité des organismes et établissements qu’il subventionne.
@@ -231,7 +236,7 @@ SECTION II
 UNITÉ D'ACCUEIL TEMPORAIRE
 
 Art. 13
-Définition 4
+Définition 5
 1
 Une Unité d'accueil temporaire (ci-après : UAT) est une "structure de soins de jour ou de nuit", au sens de l’article 26h
 LPFES A , reconnue d’intérêt public et assurant, en coordination avec un établissement médico-social ou un
@@ -249,7 +254,7 @@ L'UAT dispense notamment des prestations socio-hôtelières, de transport et d'a
 Le règlement Adéfinit le catalogue détaillé des prestations dispensées en UAT.
 
 Art. 15
-Aide individuelle 4
+Aide individuelle 5
 1
 Une aide financière individuelle peut être octroyée aux bénéficiaires des prestations dispensées dans une UAT partie à une
 convention tarifaire.
@@ -329,7 +334,7 @@ Chapitre II
 Subventions aux organismes favorisant le maintien à domicile
 
 Art. 20
-Subventions aux organismes favorisant le maintien à domicile 4
+Subventions aux organismes favorisant le maintien à domicile 5
 1
 Le département peut accorder une subvention aux organismes favorisant le maintien à domicile qui mettent en oeuvre des
 programmes permettant de réaliser les prestations prévues à l'article 10, alinéa 2, lettre b.
@@ -347,7 +352,7 @@ e. passer une convention avec le département.
 Le règlement Aprécise les modalités.
 
 Art. 20a
-Subventions aux établissements médico-sociaux pour les prestations de maintien à domicile 4
+Subventions aux établissements médico-sociaux pour les prestations de maintien à domicile 5
 1
 Le département peut accorder une subvention :
 a.
@@ -621,7 +626,7 @@ Tableau des modifications ( LAPRAMS )
 850.11
 
 en vigueur
-Etat au 01.10.2011
+Etat au 01.01.2012
 
 Loi d'aide aux personnes recourant à l'action médicosociale (LAPRAMS)
 EMPL :
@@ -735,12 +740,37 @@ Introduction
 Modification
 Modification
 
-(RA/FAO 14/17.06.2011)
+(RA/FAO 23.11.2010)
 
 historique
 historique
 historique
 historique
+historique
+
+ev le 01.01.2013
+
+(RA/FAO 19.06.2012)
+
+bloc le 09.11.2010
+Actes liés
+Art.
+4a
+
+Alinéa(s)
+2
+
+850.11-05
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 14/17.06.2011)
+
 historique
 
 ev le 01.10.2011
@@ -779,6 +809,31 @@ historique
 historique
 historique
 historique
+historique
+
+850.11-06
+
+modif. en
+
+(RA/FAO 23.12.2011)
+
+ev le 01.01.2012
+
+(RA/FAO 14.02.2012)
+
+bloc le 13.12.2011
+Actes liés
+Art.
+3
+
+Alinéa(s)
+1
+
+En vigueur le
+
+Etat
+Modification
+
 historique
 
 850.11
