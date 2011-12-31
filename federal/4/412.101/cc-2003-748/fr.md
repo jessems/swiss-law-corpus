@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)"
 short: "OFPr"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20110101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la formation professionnelle
 412.101
 
 (OFPr)
-du 19 novembre 2003 (Etat le 1er janvier 2011)
+du 19 novembre 2003 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 65, al. 1, de la loi du 13 décembre 2002 sur la formation professionnelle
@@ -331,18 +331,31 @@ g.
 l’organisation, la durée et le contenu des cours interentreprises et d’autres
 lieux de formation comparables ainsi que leur coordination avec la formation scolaire.
 
-2 L’enseignement d’une deuxième langue doit en règle générale être prévu. Il sera
-
-fonction des besoins de la formation initiale concernée.
-
 5
 
 412.101
 
 Formation professionnelle
 
+1bis Elles règlent au surplus la composition et les tâches des commissions suisses
+pour le développement professionnel et la qualité de la formation pour les différentes professions. La composition des commissions doit respecter les conditions suivantes:
+
+a.
+
+la Confédération doit y être représentée;
+
+b.
+
+les régions linguistiques doivent y être équitablement représentées.2
+
+1ter Les commissions visées à l’al. 1bis ne sont pas des commissions extraparlementaires au sens de l’art. 57a LOGA. Elles sont instituées par les organisations du
+monde du travail. Leurs membres sont indemnisés par ces organisations.3
+2 L’enseignement d’une deuxième langue doit en règle générale être prévu. Il sera
+
+fonction des besoins de la formation initiale concernée.
 3 Les prescriptions sur la formation dérogeant aux art. 47, 48, let. b, et 49, de la loi
-du 13 mars 1964 sur le travail2 doivent avoir été approuvées par le Secrétariat d’Etat
+
+du 13 mars 1964 sur le travail4 doivent avoir été approuvées par le Secrétariat d’Etat
 à l’économie (SECO).
 4 Les ordonnances sur la formation peuvent prévoir des procédures de promotion.
 
@@ -351,13 +364,13 @@ formation scolaire.
 5 L’enseignement
 
 du sport est régi par l’ordonnance du 14 juin 1976 sur
-l’enseignement de la gymnastique et des sports dans les écoles professionnelles3 et
+l’enseignement de la gymnastique et des sports dans les écoles professionnelles5 et
 par l’ordonnance du DFE du 1er juin 1978 concernant l’éducation physique dans les
-écoles professionnelles4.
+écoles professionnelles6.
 6 Les prescriptions sur la formation en radioprotection, visant l’acquisition des
 qualifications techniques ou de la qualité d’expert conformément à l’ordonnance du
-22 juin 1994 sur la radioprotection5 doivent être approuvées par l’Office fédéral de
-la santé publique (OFSP).6
+22 juin 1994 sur la radioprotection7 doivent être approuvées par l’Office fédéral de
+la santé publique (OFSP).8
 
 Art. 13
 
@@ -371,36 +384,20 @@ l’édiction d’une ordonnance sur la formation.
 3 L’élaboration et la mise en vigueur des ordonnances sur la formation par l’office
 
 présupposent la collaboration des cantons et des organisations du monde du travail.
-4 L’office assure la coordination avec les milieux intéressés et les cantons et entre les
-
-milieux intéressés et les cantons. Si aucun accord n’aboutit, il se prononce en tenant
-compte de l’utilité générale pour la formation professionnelle et des éventuels
-accords conclus par les partenaires sociaux.
-
-Section 3
-
-Formation à la pratique professionnelle
-
-Art. 14
-
-Réseau d’entreprises formatrices
-(art. 16, al. 2, let. a, LFPr)
-
-1 Les entreprises faisant partie d’un réseau d’entreprises formatrices règlent leurs
-
-attributions et leurs responsabilités respectives dans un contrat écrit.
-2 Elles désignent l’entreprise principale ou l’organisation principale qui est chargée
-
-de conclure le contrat d’apprentissage et de représenter le réseau auprès de tiers.
-
 2
 3
 4
 5
 6
+7
+8
 
 6
 
+Nouvelle teneur selon le ch. I 6.3 de l’O du 9 nov. 2007 (Réexamen des commissions
+extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
+Nouvelle teneur selon le ch. I 6.3 de l’O du 9 nov. 2007 (Réexamen des commissions
+extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
 RS 822.11
 RS 415.022
 RS 415.022.1
@@ -412,6 +409,25 @@ Introduit par le ch. II 1 de l’O du 24 oct. 2007, en vigueur depuis le 1er jan
 
 Ordonnance
 
+4 L’office assure la coordination avec les milieux intéressés et les cantons et entre les
+
+milieux intéressés et les cantons. Si aucun accord n’aboutit, il se prononce en tenant
+compte de l’utilité générale pour la formation professionnelle et des éventuels
+accords conclus par les partenaires sociaux.
+
+Section 3
+Art. 14
+
+Formation à la pratique professionnelle
+Réseau d’entreprises formatrices
+(art. 16, al. 2, let. a, LFPr)
+
+1 Les entreprises faisant partie d’un réseau d’entreprises formatrices règlent leurs
+
+attributions et leurs responsabilités respectives dans un contrat écrit.
+2 Elles désignent l’entreprise principale ou l’organisation principale qui est chargée
+
+de conclure le contrat d’apprentissage et de représenter le réseau auprès de tiers.
 3 L’autorisation de former accordée au réseau d’entreprises formatrices est délivrée à
 
 l’entreprise principale ou à l’organisation principale.
@@ -440,10 +456,18 @@ Formation à la pratique professionnelle dispensée en école
 Avant d’octroyer l’autorisation de dispenser une formation à la pratique professionnelle en école à une autre institution accréditée à cette fin, le canton vérifie en particulier, en collaboration avec les organisations compétentes du monde du travail, que
 le lien avec le monde du travail est assuré.
 
+7
+
+412.101
+
+Formation professionnelle
+
 Section 4
-Art. 17
 
 Formation scolaire
+
+Art. 17
+
 Ecole professionnelle
 (art. 21 LFPr)
 
@@ -459,13 +483,7 @@ cas échéant, de l’entreprise qui les forme.
 compromise par ses prestations scolaires ou si son comportement est inadéquat,
 l’école professionnelle prend contact avec l’entreprise formatrice. Auparavant, elle
 consulte la personne en formation.
-
-7
-
-412.101
 Art. 18
-
-Formation professionnelle
 
 Formation scolaire obligatoire
 (art. 21 LFPr)
@@ -505,6 +523,12 @@ prise sur le temps de travail.
 2 La nécessité pour une personne en formation de fréquenter les cours d’appui est
 
 réexaminée périodiquement.
+8
+
+412.101
+
+Ordonnance
+
 3 En cas de prestations insuffisantes ou de comportement inadéquat de la personne
 
 en formation à l’école professionnelle ou dans l’entreprise formatrice, l’école
@@ -513,12 +537,6 @@ désaccord, l’autorité cantonale tranche.
 4 Les écoles professionnelles veillent à ce que l’offre de cours facultatifs et de cours
 
 d’appui soit équilibrée. Elles proposent notamment des cours facultatifs de langues.
-
-8
-
-412.101
-
-Ordonnance
 
 Section 5
 Cours interentreprises et autres lieux de formation comparables
@@ -541,11 +559,11 @@ Section 6
 
 Maturité professionnelle fédérale
 
-Art. 227
+Art. 229
 (art. 25 LFPr)
 
 La maturité professionnelle fédérale est régie par l’ordonnance du 24 juin 2009 sur
-la maturité professionnelle fédérale8.
+la maturité professionnelle fédérale10.
 
 Chapitre 3
 Art. 23
@@ -559,6 +577,19 @@ Dispositions générales
 rieur sont proposés dans un même domaine professionnel, l’examen professionnel
 fédéral supérieur se différencie de l’examen professionnel fédéral par des exigences
 plus élevées.
+9
+10
+
+Nouvelle teneur selon l'art. 35 al. 2 de l'O du 24 juin 2009 sur la maturité professionnelle
+fédérale, en vigueur depuis le 1er août 2009 (RO 2009 3447).
+RS 412.103.1
+
+9
+
+412.101
+
+Formation professionnelle
+
 2 Les qualifications de la formation professionnelle supérieure sont à adapter aux
 
 normes internationales usuelles.
@@ -571,19 +602,6 @@ Organe responsable
 
 l’approbation d’un examen professionnel fédéral ou d’un examen professionnel
 fédéral supérieur.
-7
-8
-
-Nouvelle teneur selon l'art. 35 al. 2 de l'O du 24 juin 2009 sur la maturité professionnelle
-fédérale, en vigueur depuis le 1er août 2009 (RO 2009 3447).
-RS 412.103.1
-
-9
-
-412.101
-
-Formation professionnelle
-
 2 Elles constituent un organe responsable chargé de l’offre et de l’organisation d’un
 
 examen professionnel fédéral ou d’un examen professionnel fédéral supérieur.
@@ -642,6 +660,13 @@ fessions apparentées.
 3 L’office peut ordonner le regroupement d’examens dont la matière et l’orientation
 
 se recoupent largement.
+
+10
+
+412.101
+
+Ordonnance
+
 4 Si la demande est conforme aux conditions requises, l’office annonce dans la
 
 Feuille fédérale qu’une demande d’approbation d’un règlement d’examen lui a été
@@ -655,12 +680,6 @@ Surveillance
 
 Si, malgré un avertissement, un organe responsable ne respecte pas un règlement
 d’examen, l’office peut confier l’organisation de l’examen à un autre organe responsable ou annuler l’approbation du règlement d’examen.
-10
-
-412.101
-
-Ordonnance
-
 Art. 28
 
 Ecoles supérieures
@@ -681,7 +700,7 @@ ou dans une ou plusieurs régions linguistiques, la coordination, la qualité et
 2 Les structures et les offres de la formation professionnelle financées par les pou-
 
 voirs publics sont, si possible, mises au service des mesures relatives au marché du
-travail instituées par la loi du 25 juin 1982 sur l’assurance-chômage9.
+travail instituées par la loi du 25 juin 1982 sur l’assurance-chômage11.
 
 Chapitre 5
 Art. 30
@@ -691,6 +710,8 @@ Conditions relatives aux procédures de qualification
 (art. 33 et 34, al. 1, LFPr)
 
 1 Les procédures de qualification doivent répondre aux exigences suivantes:
+
+11
 
 a.
 
@@ -703,7 +724,14 @@ et pratiques en tenant compte des particularités du domaine de qualification
 correspondant et prendre en considération les notes obtenues à l’école et
 dans la pratique;
 
+RS 837.0
+
+11
+
+412.101
 c.
+
+Formation professionnelle
 
 utiliser des méthodes adéquates et adaptées aux groupes cibles pour vérifier
 les qualifications à évaluer.
@@ -720,17 +748,6 @@ Autres procédures de qualification
 
 rale, ne sont pas définies dans les prescriptions sur la formation, mais qui permettent
 néanmoins de vérifier les qualifications requises.
-
-9
-
-RS 837.0
-
-11
-
-412.101
-
-Formation professionnelle
-
 2 Les procédures de qualification visées à l’al. 1 peuvent être standardisées pour des
 
 groupes de personnes particuliers et réglées dans les prescriptions sur la formation
@@ -767,6 +784,13 @@ résultant des points d’appréciation fixés par les prescriptions sur la form
 3 Les
 
 prescriptions sur la formation peuvent prévoir d’autres systèmes d’appréciation.
+
+12
+
+412.101
+
+Ordonnance
+
 Art. 35
 
 Examens finaux sanctionnant la formation professionnelle initiale
@@ -786,12 +810,6 @@ ou de plus de temps, il en sera tenu compte de manière appropriée.
 
 les branches dans lesquelles un enseignement bilingue a été dispensé,
 l’examen peut se dérouler, en partie ou en totalité, dans la seconde langue.
-
-12
-
-412.101
-
-Ordonnance
 
 5 Les organes chargés de l’organisation des examens finaux accordent par voie de
 
@@ -843,6 +861,13 @@ l’année de l’examen.
 2 L’office peut rendre publiques, d’une manière appropriée, les données mentionnées
 
 à l’al. 1, let. a, d et e, ainsi que l’année de naissance du titulaire.
+
+13
+
+412.101
+
+Formation professionnelle
+
 3 Avant de publier les données visées à l’al. 2, il requiert l’accord du titulaire
 
 concerné. Celui-ci peut le refuser ou le retirer après coup sans avoir à en donner la
@@ -853,20 +878,12 @@ Titres
 (art. 19, al. 2, let. e, 28, al. 2, et 29, al. 3, LFPr)
 
 1 L’office tient la liste des titres protégés, dans les différentes langues nationales. Il
-
 peut également y ajouter les titres en anglais lorsque ceux-ci sont sans équivoque à
 l’échelle internationale.
-
-13
-
-412.101
-
-Formation professionnelle
-
 2 Sur demande du titulaire, l’office fournit à ce dernier un document décrivant en
 
 anglais le contenu de la formation ou de la qualification spécifique qu’il a acquise.
-…10
+…12
 Art. 39
 
 Participation aux frais
@@ -887,6 +904,17 @@ l’accord de l’office si ces procédures ne sont pas organisées par les cant
 des examens professionnels fédéraux supérieurs ne doivent pas dépasser la totalité
 des coûts incombant aux organes responsables, calculés sur une moyenne de six ans,
 compte tenu de la constitution d’une réserve appropriée.
+
+12
+
+14
+
+Phrase abrogée par le ch. 2 de l’annexe à l’O du 16 juin 2006 sur les émoluments de
+l’OFTT, avec effet au 1er août 2006 (RO 2006 2639).
+
+412.101
+
+Ordonnance
 
 Chapitre 6
 Section 1
@@ -918,18 +946,6 @@ males doivent acquérir la qualification correspondante dans un délai de cinq a
 
 statue sur l’équivalence des qualifications professionnelles des responsables de la
 formation professionnelle.
-
-10
-
-14
-
-Phrase abrogée par le ch. 2 de l’annexe à l’O du 16 juin 2006 sur les émoluments de
-l’OFTT, avec effet au 1er août 2006 (RO 2006 2639).
-
-412.101
-
-Ordonnance
-
 4 Des exigences plus élevées que les exigences prévues par la présente ordonnance
 
 peuvent être fixées pour la formation dispensée dans certaines professions. Elles
@@ -961,6 +977,12 @@ Formation continue
 La formation continue des responsables de la formation professionnelle fait l’objet
 des mesures de développement de la qualité visées à l’art. 8 LFPr.
 
+15
+
+412.101
+
+Formation professionnelle
+
 Section 2
 Exigences minimales à remplir par les formateurs et les enseignants
 de la formation professionnelle
@@ -989,13 +1011,7 @@ de formation.
 
 heures de formation visées à l’al. 1, let. c, peuvent être remplacées par
 40 heures de cours. Celles-ci sont validées par une attestation.
-
-15
-
-412.101
 Art. 45
-
-Formation professionnelle
 
 Autres formateurs
 (art. 45 LFPr)
@@ -1025,6 +1041,9 @@ professionnelle
 1 Les enseignants de la formation initiale scolaire et de la maturité professionnelle
 
 doivent être habilités à enseigner au degré secondaire II et posséder les qualifications suivantes:
+
+16
+
 a.
 
 avoir une formation à la pédagogie professionnelle du niveau d’une haute
@@ -1037,6 +1056,10 @@ avoir une formation spécialisée attestée par un diplôme du degré tertiaire;
 c.
 
 disposer d’une expérience en entreprise de six mois.
+
+412.101
+
+Ordonnance
 
 2 Pour être autorisé à enseigner les branches spécifiques à la profession, l’enseignant
 
@@ -1055,9 +1078,6 @@ une formation à la pédagogie professionnelle de:
 3 Pour enseigner la culture générale ou des branches qui demandent des études du
 
 niveau d’une haute école, l’enseignant doit:
-
-16
-
 a.
 
 être autorisé à enseigner à l’école obligatoire et avoir suivi en plus une formation complémentaire pour enseigner la culture générale selon le plan
@@ -1073,10 +1093,6 @@ c.
 
 avoir fait des études du niveau d’une haute école dans le domaine correspondant et avoir suivi en plus une formation à la pédagogie professionnelle de
 1800 heures de formation.
-
-412.101
-
-Ordonnance
 
 Art. 47
 
@@ -1112,6 +1128,12 @@ b.
 les personnes en formation: la socialisation professionnelle des jeunes et des
 adultes dans le cadre de l’entreprise, de l’école et de la société;
 
+17
+
+412.101
+
+Formation professionnelle
+
 c.
 
 l’enseignement et l’apprentissage: la planification, le déroulement et
@@ -1137,12 +1159,7 @@ g.
 les thèmes d’intérêt général tels que la culture du travail, les questions
 d’éthique, les questions de genre, la santé, le multiculturalisme, le développement durable, la sécurité sur le lieu de travail.
 
-17
-
-412.101
 Art. 49
-
-Formation professionnelle
 
 Plans d’études cadres
 (art. 45 et 46 LFPr)
@@ -1168,6 +1185,12 @@ L’office veille, en collaboration avec les cantons et les organisations du mon
 travail compétentes pour la procédure de qualification, à ce que des cours soient
 proposés aux experts aux examens et il se charge de les convoquer à ces cours.
 
+18
+
+412.101
+
+Ordonnance
+
 Section 5
 Reconnaissance fédérale des diplômes et attestations de cours
 Art. 51
@@ -1192,9 +1215,6 @@ aux formateurs en entreprise, proposées à l’échelle nationale.
 2 La demande de reconnaissance sera accompagnée de documents qui renseignent
 
 sur
-
-18
-
 a.
 
 l’offre de prestations;
@@ -1210,10 +1230,6 @@ le financement;
 d.
 
 le développement de la qualité.
-
-412.101
-
-Ordonnance
 
 Art. 52
 
@@ -1239,9 +1255,21 @@ Art. 53
 Composition et organisation
 (art. 45, 46 et 48, al. 1, LFPr)
 
-1 Le département institue une Commission fédérale pour les responsables de la for-
+1 Le Conseil fédéral institue une Commission fédérale pour les responsables de la
 
-mation professionnelle (commission).
+formation professionnelle (commission).13
+
+13
+
+Nouvelle teneur selon le ch. I 6.3 de l’O du 9 nov. 2007 (Réexamen des commissions
+extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
+
+19
+
+412.101
+
+Formation professionnelle
+
 2 La commission est composée de neuf à onze membres. Les membres représentent
 
 la Confédération, les cantons, les organisations du monde du travail et les institutions de formation. Les cantons peuvent proposer trois membres. Les régions linguistiques et les deux sexes sont représentés d’une manière appropriée.
@@ -1270,21 +1298,17 @@ reconnus par la Confédération.
 de la formation professionnelle et présenter d’autres propositions.
 
 Chapitre 7
-Art. 55
 
 Orientation professionnelle, universitaire et de carrière
+
+Art. 55
+
 Principes
 (art. 49 LFPr)
 
 1 L’orientation professionnelle, universitaire et de carrière offre, en collaboration
 
 avec d’autres partenaires, des prestations facilitant la préparation, le choix et la gestion de la carrière professionnelle.
-19
-
-412.101
-
-Formation professionnelle
-
 2 L’activité d’information consiste à fournir des informations générales sur les offres
 
 de formation, des renseignements et un conseil personnalisé.
@@ -1307,8 +1331,14 @@ l’office.
 
 a.
 
+20
+
 600 heures de formation pour les étudiants diplômés d’une haute école et
 1800 heures de formation pour les autres étudiants complétées par
+
+412.101
+
+Ordonnance
 
 b.
 
@@ -1356,12 +1386,6 @@ la compréhension des tâches: éthique et identité professionnelles, développ
 
 jeunes, de l’orientation universitaire, de l’orientation de carrière des adultes et de
 l’orientation des personnes handicapées.
-20
-
-412.101
-
-Ordonnance
-
 Art. 58
 
 Admission aux procédures de qualification et diplômes
@@ -1375,6 +1399,12 @@ cadre de son offre de formation.
 
 l’institution de formation et sont autorisées à porter le titre de «conseiller diplômé
 d’orientation professionnelle, universitaire et de carrière».
+
+21
+
+412.101
+
+Formation professionnelle
 
 Chapitre 8
 Participation de la Confédération aux coûts de la formation
@@ -1422,6 +1452,9 @@ Répartition de la part de la Confédération
 (art. 52, al. 2, LFPr)
 
 La part de la Confédération est répartie comme suit:
+
+22
+
 a.
 
 prestations de la Confédération au sens de l’art. 4, al. 2 et de l’art. 48 LFPr;
@@ -1429,11 +1462,6 @@ prestations de la Confédération au sens de l’art. 4, al. 2 et de l’art. 48
 b.
 
 subventions au sens des art. 54 et 55 LFPr;
-21
-
-412.101
-
-Formation professionnelle
 
 c.
 
@@ -1442,6 +1470,10 @@ subventions au sens de l’art. 56 LFPr;
 d.
 
 forfaits au sens de l’art. 53 LFPr.
+
+412.101
+
+Ordonnance
 
 Section 2
 
@@ -1469,7 +1501,7 @@ quatre années précédentes sert de base de calcul.
 
 formation continue à des fins professionnelle, le forfait qui lui est versé est réduit en
 conséquence.
-4 …11
+4 …14
 5 L’office verse les forfaits en deux tranches par année.
 
 Section 3
@@ -1488,10 +1520,6 @@ professionnelle, visées à l’art. 54 LFPr, couvrent au maximum 60 % des coût
 cas d’exceptions fondées, elles peuvent atteindre jusqu’à 80 % des coûts.
 2 Elles sont accordées comme suit:
 
-11
-
-22
-
 a.
 
 pour les études et les projets pilotes: selon leur capacité de mesurer la faisabilité et l’efficacité de nouvelles mesures de formation dans la pratique ou à
@@ -1503,18 +1531,21 @@ pour la mise en place de nouvelles structures porteuses: selon leur capacité
 de rassembler divers partenaires en un organe responsable autonome pour de
 nouveaux domaines de la formation professionnelle.
 
-Abrogé par le ch. I 1 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et
-de la répartition des tâches entre la Confédération et les cantons, avec effet au
-1er janv. 2007 (RO 2007 5823).
-
-412.101
-
-Ordonnance
-
 3 Les projets sont subventionnés sur une durée qui n’excède pas quatre ans. Le sou-
 
 tien peut être prolongé d’un an au maximum.
+
+14
+
+Abrogé par le ch. I 1 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec
+effet au 1er janv. 2007 (RO 2007 5823).
+
+23
+
+412.101
 Art. 64
+
+Formation professionnelle
 
 Subventions en faveur de prestations particulières d’intérêt public
 (art. 55 LFPr)
@@ -1576,6 +1607,9 @@ leurs coûts dépassent la somme de 250 000 francs.
 3 Dans ses décisions d’octroyer d’une subvention à un projet visé aux art. 54 à 56
 
 LFPr, l’office précise notamment:
+
+24
+
 a.
 
 le montant de la subvention allouée;
@@ -1591,11 +1625,10 @@ la procédure à suivre en cas de développements imprévus;
 d.
 
 l’évaluation des mesures prises.
-23
 
 412.101
 
-Formation professionnelle
+Ordonnance
 
 4 Pour les projets visés à l’art. 54 LFPr, l’office précise en outre dans ses décisions
 
@@ -1623,12 +1656,10 @@ de l’art. 58 LFPr sont décidés en fonction de la gravité de la violation de
 du montant de la subvention.
 
 Section 5
-
-Fonds en faveur de la formation professionnelle
-
 Art. 68
 
-Demande de déclaration de force obligatoire12
+Fonds en faveur de la formation professionnelle
+Demande de déclaration de force obligatoire15
 (art. 60 LFPr)
 
 1 Les demandes visant à déclarer obligatoire la cotisation à un fonds en faveur de la
@@ -1647,9 +1678,7 @@ entreprises de la branche de la région.
 
 2 La demande sera présentée par écrit à l’office et contiendra les données suivantes:
 
-12
-
-24
+15
 
 a.
 
@@ -1675,18 +1704,20 @@ formation professionnelle.
 Introduit par le ch. I de l'O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 6005).
 
+25
+
 412.101
 
-Ordonnance
+Formation professionnelle
 
 3 L’organisation dispose de sa propre institution de formation au sens de l’art. 60,
 
 al. 4, let. b, LFPr, si elle propose elle-même une offre portant essentiellement sur la
 formation et la formation continue dans la branche ou si elle participe à une telle
 offre.
-4 à 7 ...13
+4 à 7 ...16
 
-Art. 68a14
+Art. 68a17
 
 Perception des cotisations
 (art. 60 LFPr)
@@ -1708,8 +1739,8 @@ demande de l’entreprise ou lorsque celle-ci ne les verse pas.
 4 Une décision de cotisations exécutoires est assimilée à un jugement exécutoire au
 
 sens de l’art. 80 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la
-faillite15.
-Art. 68b16
+faillite18.
+Art. 68b19
 
 Examen de l’utilisation des ressources, comptabilité et révision
 (art. 60 LFPr)
@@ -1718,17 +1749,19 @@ Examen de l’utilisation des ressources, comptabilité et révision
 2 La tenue de la comptabilité du fonds en faveur de la formation professionnelle
 
 déclaré obligatoire par le Conseil fédéral est réglée par les dispositions des art. 957 à
-964 du code des obligations17.
+964 du code des obligations20.
 3 Les comptes du fonds déclaré obligatoire par le Conseil fédéral font l’objet d’une
 
 révision annuelle par des organes neutres. Les rapports de révision doivent être
 remis à l’office pour information.
 
-13
-14
-15
 16
 17
+18
+19
+20
+
+26
 
 Abrogés par le ch. I de l'O du 3 déc. 2010, avec effet au 1er janv. 2011 (RO 2010 6005).
 Introduit par le ch. I de l'O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
@@ -1738,18 +1771,14 @@ Introduit par le ch. I de l'O du 3 déc. 2010, en vigueur depuis le 1er janv. 20
 Les al. 5 à 7 de l’art. 68, avant révision, deviennent les al. 1 à 3 du présent art.
 RS 220
 
-25
-
 412.101
 
-Formation professionnelle
+Ordonnance
 
 Chapitre 9
-
-Diplômes et certificats étrangers
-
 Art. 69
 
+Diplômes et certificats étrangers
 Reconnaissance
 (art. 68 LFPr)
 
@@ -1789,7 +1818,7 @@ mais aussi pratiques.
 demande.
 4 Les accords de droit international public sont réservés.
 
-Art. 69a18
+Art. 69a21
 Art. 70
 
 Mesures de compensation
@@ -1808,17 +1837,17 @@ qu’il soit titulaire d’un diplôme ou d’un certificat donné.
 tude, des filières de mise à niveau et d’autres procédures de qualification.
 4 Les frais des mesures de compensation sont facturés aux participants.
 
-18
-
-26
+21
 
 Introduit par le ch. II de l’O du 14 sept. 2005 (RO 2005 4645). Abrogé par le ch. 2 de
 l’annexe à l’O du 16 juin 2006 sur les émoluments de l’OFTT, avec effet au 1er août 2006
 (RO 2006 2639).
 
+27
+
 412.101
 
-Ordonnance
+Formation professionnelle
 
 Chapitre 10 Dispositions finales
 Section 1
@@ -1837,20 +1866,20 @@ cadre de l’exécution:
 a.
 
 de l’Accord du 21 juin 1999 entre la Confédération suisse d’une part, et la
-Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes19;
+Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes22;
 
 b.
 
 de la Convention du 4 janvier 1960 instituant l’Association européenne de
-Libre-Echange (AELE)20.
+Libre-Echange (AELE)23.
 
-Art. 71a21
+Art. 71a24
 
 Emoluments perçus par l’office
 
 Les émoluments perçus pour les décisions rendues en première instance et pour les
 prestations fournies dans le domaine de l’office sont régis par l’ordonnance du
-16 juin 2006 sur les émoluments de l’OFFT22.
+16 juin 2006 sur les émoluments de l’OFFT25.
 Art. 72
 
 Droit d’accès et obligation de fournir des renseignements
@@ -1875,10 +1904,12 @@ suite pénale est réservée.
 décision exécutoire de retrait d’un titre est annoncée aux cantons; le cas
 échéant, l’inscription correspondante est radiée du registre officiel.
 
-19
-20
-21
 22
+23
+24
+25
+
+28
 
 RS 0.142.112.681
 RS 0.632.31
@@ -1886,13 +1917,11 @@ Introduit par le ch. 2 de l’annexe à l’O du 16 juin 2006 sur les émolument
 en vigueur depuis le 1er août 2006 (RO 2006 2639).
 RS 412.109.3
 
-27
-
 412.101
 
-Section 2
+Ordonnance
 
-Formation professionnelle
+Section 2
 
 Abrogation et modification du droit en vigueur
 
@@ -1900,15 +1929,13 @@ Art. 74
 1 L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 2 L’abrogation des règlements d’apprentissage promulgués par le département en
 
-vertu de l’art. 12 de la loi du 19 avril 1978 sur la formation professionnelle23
+vertu de l’art. 12 de la loi du 19 avril 1978 sur la formation professionnelle26
 incombe à l’office.
 
 Section 3
-
-Dispositions transitoires
-
 Art. 75
 
+Dispositions transitoires
 Diplômes de la formation professionnelle régis par le droit cantonal
 (art. 73, al. 2, LFPr)
 
@@ -1938,14 +1965,12 @@ du champ d’application de l’ancien droit
 
 1 Les formateurs qui n’entrent pas dans le champ d’application de la loi fédérale du
 
-19 avril 1978 sur la formation professionnelle24 mais qui ont encadré pendant au
+19 avril 1978 sur la formation professionnelle27 mais qui ont encadré pendant au
 moins cinq ans des personnes en formation sont réputés qualifiés au sens des art. 44
 et 45.
-23
+26
 
-24
-
-28
+27
 
 [RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4,
 1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1,
@@ -1955,10 +1980,12 @@ annexe ch. I 1]
 1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1,
 1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557
 annexe ch. I 1]
+
+29
 
 412.101
 
-Ordonnance
+Formation professionnelle
 
 2 La Commission fédérale pour les responsables de la formation professionnelle
 
@@ -1993,20 +2020,22 @@ ordonnance à partir de la cinquième année qui suit l’entrée en vigueur de 
 
 réglementations suivantes sont applicables:
 
-25
-
-26
-27
 28
+
+29
+30
+31
+
+30
 
 a.
 
 les tâches visées à l’art. 53, al. 2, LFPr pour lesquelles la Confédération a
 alloué des subventions en vertu d’une des bases légales citées ci-après continuent à être subventionnées selon ces bases légales:
-1. la loi fédérale du 19 avril 1978 sur la formation professionnelle25;
-2. la loi fédérale du 29 avril 1998 sur l’agriculture26;
-3. la loi fédérale du 4 octobre 1991 sur les forêts27;
-4. la loi fédérale du 19 juin 1992 sur les aides financières aux écoles supérieures de travail social28.
+1. la loi fédérale du 19 avril 1978 sur la formation professionnelle28;
+2. la loi fédérale du 29 avril 1998 sur l’agriculture29;
+3. la loi fédérale du 4 octobre 1991 sur les forêts30;
+4. la loi fédérale du 19 juin 1992 sur les aides financières aux écoles supérieures de travail social31.
 
 b.
 
@@ -2021,12 +2050,11 @@ RS 910.1
 RS 921.0
 [RO 1992 1973. RO 2003 4557 annexe ch. I 2]
 
-29
-
 412.101
-Art. 78
 
-Formation professionnelle
+Ordonnance
+
+Art. 78
 
 Projets de construction et loyers
 (art. 73, al. 3, LFPr)
@@ -2062,32 +2090,27 @@ Entrée en vigueur
 Art. 79
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-30
-
-Ordonnance
+31
 
 412.101
+
+Formation professionnelle
+
 Annexe
 (art. 74)
 
 Abrogation et modification du droit en vigueur
 I
-L’ordonnance du 7 novembre 1979 sur la formation professionnelle (OFPr)29 est
+L’ordonnance du 7 novembre 1979 sur la formation professionnelle (OFPr)32 est
 abrogée.
 II
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-...30
+...33
 
-29
-30
-
-[RO 1979 1712, 1985 670 ch. I 1, 1993 7, 1998 1822 art. 26, 2001 979 ch. II]
-Les modifications peuvent être consultées au RO 2003 5047.
-
-31
-
-412.101
+32
+33
 
 32
 
-Formation professionnelle
+[RO 1979 1712, 1985 670 ch. I 1, 1993 7, 1998 1822 art. 26, 2001 979 ch. II]
+Les mod. peuvent être consultées au RO 2003 5047.
