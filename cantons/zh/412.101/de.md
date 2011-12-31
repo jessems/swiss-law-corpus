@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.101"
 title: "Volksschulverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://zh.odat.ch/cc/412.101-063.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/412.101-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23319"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -39,13 +39,23 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 <sup>2</sup> Für das Verfahren gilt § 34 Abs. 3.
 
+###### § 3a[^4] Schulhausanlagen
+
+<sup>1</sup> Als Schulhausanlagen gelten Schulhäuser einschliesslich Kindergartenlokale, Turnhallen, für den Schulbetrieb notwendige Nebengebäude und die für den Schulunterricht erforderlichen Aussenanlagen.
+
+<sup>2</sup> Schulhausanlagen sind in einfacher und solider Bauart unter Berücksichtigung anerkannter Regeln der Baukunde zu erstellen.
+
+<sup>3</sup> Die Bildungsdirektion und die Baudirektion erlassen gemeinsame Empfehlungen über Mindestanforderungen, Richtraumflächen und weitere Erfordernisse an Schulhausanlagen.
+
+<sup>4</sup> Bei der Subventionierung von besonderen Privatschulen im Sinne von § 72 VSG[^2] sind die Empfehlungen gemäss Abs. 3 verbindlich.
+
 # 2. Teil: Öffentliche Volksschule
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
 
 ### A. Gliederung
 
-###### § 4[^4] Kindergartenstufe (§ 5 VSG)
+###### § 4[^5] Kindergartenstufe (§ 5 VSG)
 
 <sup>1</sup> Auf der Kindergartenstufe werden die Klassen in der Regel altersdurchmischt gebildet.
 
@@ -53,7 +63,7 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 <sup>3</sup> Der Unterricht samt begleiteten Pausen dauert jeden Vormittag mindestens drei Stunden.
 
-###### § 5[^5] Primarstufe (§ 6 VSG)
+###### § 5[^6] Primarstufe (§ 6 VSG)
 
 <sup>1</sup> Auf der Primarstufe werden die Schülerinnen und Schüler in der 1.–3. Klasse während je zehn Lektionen in Halbklassen oder im Teamteaching unterrichtet, den Unterricht in Handarbeit eingeschlossen.
 
@@ -94,7 +104,7 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 - a. der Wohnort der Schülerinnen und Schüler im Kanton liegt und
 - b. sich die Schülerinnen und Schüler an Wochentagen, auch während der Schulferien, tagsüber mehrheitlich in der andern Gemeinde aufhalten, insbesondere bei Tageseltern, in einem Tageshort oder einer anderen Betreuungsinstitution.
 
-<sup>3</sup> Können Schülerinnen und Schüler den Schulweg auf Grund der Länge oder Gefährlichkeit nicht selbstständig zurücklegen, ordnet die Schulpflege auf eigene Kosten geeignete Massnahmen an. Fälle nach Abs. 2 bleiben vorbehalten.
+<sup>3</sup> Können Schülerinnen und Schüler den Schulweg aufgrund der Länge oder Gefährlichkeit nicht selbstständig zurücklegen, ordnet die Schulpflege auf eigene Kosten geeignete Massnahmen an. Fälle nach Abs. 2 bleiben vorbehalten.
 
 ###### § 9 Generelle Zuteilung ausserhalb des Schulortes
 
@@ -112,9 +122,9 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 <sup>2</sup> Die Zuteilung einer Schülerin oder eines Schülers in eine andere Gemeinde erfordert die Zustimmung der aufnehmenden Gemeinde. Die aufnehmende Gemeinde legt das Schulgeld fest.
 
-<sup>3</sup> Das Schulgeld geht zu Lasten der Eltern, wenn die Schülerin oder der Schüler die Unzumutbarkeit zu vertreten hat und die Eltern die Zuteilung in eine andere Gemeinde beantragen.
+<sup>3</sup> Das Schulgeld geht zulasten der Eltern, wenn die Schülerin oder der Schüler die Unzumutbarkeit zu vertreten hat und die Eltern die Zuteilung in eine andere Gemeinde beantragen.
 
-<sup>4</sup> Auf Gesuch der Eltern kann eine Gemeinde eine Schülerin oder einen Schüler auch aus anderen Gründen aufnehmen. Das Schulgeld geht zu Lasten der Eltern.
+<sup>4</sup> Auf Gesuch der Eltern kann eine Gemeinde eine Schülerin oder einen Schüler auch aus anderen Gründen aufnehmen. Das Schulgeld geht zulasten der Eltern.
 
 ###### § 11 Schulgeld, Verpflegungsbeitrag (§ 11 VSG)
 
@@ -158,7 +168,7 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 ### E. Unterstützende Dienste
 
-###### § 15[^4] Schulpsychologische Dienste (§ 19 VSG)
+###### § 15[^5] Schulpsychologische Dienste (§ 19 VSG)
 
 <sup>1</sup> Die Gemeinden führen die schulpsychologischen Dienste.
 
@@ -174,7 +184,7 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 <sup>2</sup> Die Schulärztinnen und Schulärzte arbeiten mit den Gemeinden in Fragen der Gesundheitserziehung, Gesundheitsförderung und Prävention zusammen.
 
-###### § 17[^4] Schulärztliche Untersuchungen
+###### § 17[^5] Schulärztliche Untersuchungen
 
 <sup>1</sup> Die Gemeinden lassen auf ihre Kosten die Schülerinnen und Schüler auf der Kindergartenstufe und auf der Sekundarstufe schulärztlich untersuchen. In der 4. Klasse der Primarstufe wird der Impfstatus überprüft.
 
@@ -184,7 +194,7 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 <sup>4</sup> Die Privatärztin oder der Privatarzt teilt der Gemeinde die Durchführung der Untersuchungen mit.
 
-###### § 18[^4] Inhalt der Untersuchungen
+###### § 18[^5] Inhalt der Untersuchungen
 
 <sup>1</sup> Bei den Untersuchungen werden die Grösse und das Gewicht erfasst sowie das Seh- und Hörvermögen und der Impfstatus überprüft. An der Sekundarstufe kann die Untersuchung durch ein Gespräch ergänzt werden.
 
@@ -216,7 +226,7 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 ### B. Organisation
 
-###### § 21[^5] Klassengrösse (§ 26 Abs. 1 VSG)
+###### § 21[^6] Klassengrösse (§ 26 Abs. 1 VSG)
 
 <sup>1</sup> In der Regel dürfen folgende Klassengrössen nicht überschritten werden:
 
@@ -231,7 +241,7 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 <sup>2</sup> Auf der Sekundarstufe verringert sich die Schülerzahl bei mehrklassigen Klassen um zwei. Bei kombinierten Klassen gilt der tiefste Wert.
 
-###### § 22[^5] Überschreitung der Klassengrösse
+###### § 22[^6] Überschreitung der Klassengrösse
 
 <sup>1</sup> Werden die Schülerzahlen gemäss § 21 voraussichtlich während längerer Zeit um mehr als drei Schülerinnen und Schüler überschritten, richtet die Schulpflege im Rahmen des Stellenplans zusätzliche Lektionen für Halbklassenunterricht oder Teamteaching ein oder teilt die Klasse.
 
@@ -249,13 +259,13 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 <sup>2</sup> Wird der Schulbetrieb bei Kurs- und Projektwochen oder aus anderem Anlass durch Personen ohne Lehrerausbildung unterstützt, liegt die Verantwortung bei der Klassenlehrperson und bei klassenübergreifendem Einsatz bei der Schulleitung.
 
-###### § 25[^5] Zusammensetzung der Klassen
+###### § 25[^6] Zusammensetzung der Klassen
 
 <sup>1</sup> Bei der Zuteilung der Schülerinnen und Schüler zu den Schulen und Klassen ist auf die Länge und Gefährlichkeit des Schulwegs und auf eine ausgewogene Zusammensetzung zu achten. Berücksichtigt werden insbesondere die Leistungsfähigkeit und die soziale und sprachliche Herkunft der Schülerinnen und Schüler sowie die Verteilung der Geschlechter.
 
 <sup>2</sup> Schülerinnen und Schüler sind grundsätzlich in der zugeteilten Klasse zu unterrichten. Aus pädagogischen Gründen können in einzelnen Unterrichtsteilen nach Geschlechtern getrennte oder nach Interessen der Schülerinnen und Schüler zusammengesetzte Lerngruppen gebildet werden.
 
-###### § 26[^5] Stundenplan (§ 27 Abs. 2 VSG)
+###### § 26[^6] Stundenplan (§ 27 Abs. 2 VSG)
 
 <sup>1</sup> Der Unterricht und die Schulfächer sind für die Schülerinnen und Schüler ausgewogen auf die Schultage zu verteilen.
 
@@ -294,9 +304,9 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 - e. aussergewöhnlicher Förderbedarf von besonderen künstlerischen und sportlichen Begabungen,
 - f. Schnupperlehren und ähnliche Anlässe für die Berufsvorbereitung.
 
-<sup>3</sup> Die Dispensation von einzelnen Fächern ist nur ausnahmsweise und bei Vorliegen besonderer Umstände möglich.[^6]
+<sup>3</sup> Die Dispensation von einzelnen Fächern ist nur ausnahmsweise und bei Vorliegen besonderer Umstände möglich.[^7]
 
-###### § 30[^5] Jokertage
+###### § 30[^6] Jokertage
 
 <sup>1</sup> Die Schülerinnen und Schüler können dem Unterricht während zweier Tage pro Schuljahr ohne Vorliegen von Dispensationsgründen fernbleiben (Jokertage).
 
@@ -363,7 +373,7 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 ###### § 38 Überspringen einer Klasse
 
-Ist auf Grund der Leistung und des Entwicklungsstandes einer Schülerin oder eines Schülers zu erwarten, dass sie oder er dem entsprechenden Unterricht wird folgen können, kann sie oder er auf der Primar- und der Sekundarstufe eine Klasse überspringen.
+Ist aufgrund der Leistung und des Entwicklungsstandes einer Schülerin oder eines Schülers zu erwarten, dass sie oder er dem entsprechenden Unterricht wird folgen können, kann sie oder er auf der Primar- und der Sekundarstufe eine Klasse überspringen.
 
 ###### § 39 Übertritt an die Sekundarstufe
 
@@ -373,7 +383,7 @@ Ist auf Grund der Leistung und des Entwicklungsstandes einer Schülerin oder ein
 
 <sup>3</sup> Kann auch so keine Einigung erzielt werden, überweist die Schulleitung die Akten der für die Sekundarstufe zuständigen Schulpflege zur Entscheidung.
 
-<sup>4</sup> Die Zuteilung zu einer der Abteilungen erfolgt auf Grund einer Gesamtbeurteilung. Werden Anforderungsstufen geführt, erfolgt die Zuteilung zu einer der Anforderungsstufen nur auf Grund einer Leistungsbeurteilung im betreffenden Fach.
+<sup>4</sup> Die Zuteilung zu einer der Abteilungen erfolgt aufgrund einer Gesamtbeurteilung. Werden Anforderungsstufen geführt, erfolgt die Zuteilung zu einer der Anforderungsstufen nur aufgrund einer Leistungsbeurteilung im betreffenden Fach.
 
 ###### § 40 Wechsel innerhalb der Sekundarstufe
 
@@ -409,7 +419,7 @@ Ist auf Grund der Leistung und des Entwicklungsstandes einer Schülerin oder ein
 
 ###### § 44 Schulpflege (§ 42 VSG)
 
-<sup>1</sup> Jede Lehrperson mit einem Mindestpensum gemäss § 8 der Lehrpersonalverordnung[^7] wird mindestens einmal jährlich von einem Mitglied der Schulpflege während wenigstens einer Lektion besucht. Vorbehalten bleiben die Besuche im Rahmen der Mitarbeiterbeurteilung. Die Schulpflege bezeichnet weitere Veranstaltungen oder Anlässe, an denen sie oder einzelne Mitglieder teilnehmen.[^3]
+<sup>1</sup> Jede Lehrperson mit einem Mindestpensum gemäss § 8 der Lehrpersonalverordnung[^8] wird mindestens einmal jährlich von einem Mitglied der Schulpflege während wenigstens einer Lektion besucht. Vorbehalten bleiben die Besuche im Rahmen der Mitarbeiterbeurteilung. Die Schulpflege bezeichnet weitere Veranstaltungen oder Anlässe, an denen sie oder einzelne Mitglieder teilnehmen.[^3]
 
 <sup>2</sup> Die Schulpflege kann die in § 42 Abs. 3 VSG aufgeführten Kompetenzen nicht an ein anderes Organ delegieren. Sie kann die Vorbereitung ihrer Geschäfte einer Schulleitung oder mehreren Schulleitungen gemeinsam, dem Schulsekretariat oder einer anderen von ihr angestellten Person übertragen.
 
@@ -425,18 +435,18 @@ Ist auf Grund der Leistung und des Entwicklungsstandes einer Schülerin oder ein
 
 <sup>2</sup> Die Schulpflege regelt die Teilnahme und das Stimmrecht weiterer Mitarbeiterinnen und Mitarbeiter an den Sitzungen der Schulkonferenz.
 
-## 4. Abschnitt: Qualitätssicherung[^5]
+## 4. Abschnitt: Qualitätssicherung[^6]
 
-###### § 47[^5] Instrumente
+###### § 47[^6] Instrumente
 
 Die Qualitätssicherung erfolgt über
 
-- a. die Erhebung von Bildungsdaten an der Volksschule gemäss § 6 des Bildungsgesetzes[^8] vom 1. Juli 2002,
+- a. die Erhebung von Bildungsdaten an der Volksschule gemäss § 6 des Bildungsgesetzes[^9] vom 1. Juli 2002,
 - b. die schulinterne Qualitätssicherung,
 - c. die externe Beurteilung durch die Fachstelle für Schulbeurteilung,
-- d. die Mitarbeiterbeurteilungen gemäss der Lehrerpersonalgesetzgebung[^9].
+- d. die Mitarbeiterbeurteilungen gemäss der Lehrerpersonalgesetzgebung[^10].
 
-###### § 48[^5] Schulinterne Qualitätssicherung
+###### § 48[^6] Schulinterne Qualitätssicherung
 
 <sup>1</sup> Zu Beginn oder vor Ende eines Schuljahres überprüft die Schule, ob die vorgängige Jahresplanung eingehalten worden ist.
 
@@ -446,7 +456,7 @@ Die Qualitätssicherung erfolgt über
 
 <sup>4</sup> Der Bildungsrat regelt die Einzelheiten.
 
-###### § 49[^5] Externe Beurteilung (§ 48 VSG) – a. Inhalt und Verfahren
+###### § 49[^6] Externe Beurteilung (§ 48 VSG) – a. Inhalt und Verfahren
 
 <sup>1</sup> Die Schule erstellt als Grundlage für die externe Schulbeurteilung einen Bericht. Dieser umfasst Informationen und Dokumente zur Situation, zur Organisation, zu den pädagogischen Schwerpunkten sowie zur Planung und enthält eine Selbstbeurteilung der Schule.
 
@@ -461,13 +471,13 @@ Die Qualitätssicherung erfolgt über
 
 <sup>4</sup> Der Bildungsrat regelt das Weitere zum Inhalt und das Verfahren der externen Beurteilung.
 
-###### § 50[^5] b. Beurteilungsteam
+###### § 50[^6] b. Beurteilungsteam
 
 <sup>1</sup> Die Schulen werden von zwei oder drei Mitgliedern der Fachstelle für Schulbeurteilung beurteilt.
 
 <sup>2</sup> Die Beurteilungsteams werden so zusammengesetzt, dass die für die Beurteilung notwendigen Qualifikationen wie Erfahrung im Schulbereich, theoretisch-wissenschaftliche Kenntnisse und Evaluationserfahrung angemessen vertreten sind.
 
-###### § 51[^5] c. Berichterstattung und Massnahmen
+###### § 51[^6] c. Berichterstattung und Massnahmen
 
 <sup>1</sup> Die Fachstelle informiert die Schule über die Ergebnisse der Schulbeurteilung und die vorgeschlagenen Massnahmen mündlich und durch den Beurteilungsbericht. Dieser geht auch an die Schulpflege.
 
@@ -475,11 +485,11 @@ Die Qualitätssicherung erfolgt über
 
 <sup>3</sup> Die Schule legt auf der Grundlage der Beurteilungsergebnisse Massnahmen zur Weiterentwicklung fest. Nach der Genehmigung durch die Schulpflege informiert die Schulleitung die Fachstelle über diese Massnahmen.
 
-###### § 52[^5] d. Wesentliche Qualitätsmängel
+###### § 52[^6] d. Wesentliche Qualitätsmängel
 
 Stellt die Fachstelle wesentliche Qualitätsmängel fest, informiert die Schulpflege die Fachstelle innert vier Monaten nach Erhalt des Beurteilungsberichts über die ergriffenen Massnahmen.
 
-###### § 53[^5] e. Zusammenarbeit mit der Fachstelle
+###### § 53[^6] e. Zusammenarbeit mit der Fachstelle
 
 <sup>1</sup> Lehrpersonen, Schulleitung und Schulpflege arbeiten mit der Fachstelle für Schulbeurteilung zusammen. Sie halten sich insbesondere für Gespräche zur Verfügung und gewähren dem Beurteilungsteam die für die Beurteilung erforderliche Akteneinsicht.
 
@@ -568,7 +578,7 @@ Stehen mitwirkungspflichtige Beschlüsse oder wichtige Informationen an oder kö
 
 <sup>2</sup> Die Schulleitung informiert die Schulpflege rechtzeitig über die vorgesehene Veranstaltung.
 
-###### § 65[^4] Mitwirkung im Allgemeinen (§ 55 VSG)
+###### § 65[^5] Mitwirkung im Allgemeinen (§ 55 VSG)
 
 <sup>1</sup> Das Organisationsstatut regelt die Form der allgemeinen Mitwirkung der Eltern.
 
@@ -588,15 +598,15 @@ Stehen mitwirkungspflichtige Beschlüsse oder wichtige Informationen an oder kö
 
 <sup>2</sup> Die Verantwortung für die Schülerinnen und Schüler auf dem Schulweg liegt bei den Eltern.
 
-# 3. Teil: Privatschulen und Privatunterricht[^5]
+# 3. Teil: Privatschulen und Privatunterricht[^6]
 
-###### § 67[^5] Privatschulen (§ 68 VSG) – a. Gleichwertigkeit
+###### § 67[^6] Privatschulen (§ 68 VSG) – a. Gleichwertigkeit
 
 <sup>1</sup> Die Privatschulen gewährleisten, dass die Schülerinnen und Schüler in ihrer Leistung, Persönlichkeitsbildung sowie körperlichen und seelischen Entwicklung in einer Weise gefördert werden, die mit der Volksschulbildung vergleichbar ist.
 
 <sup>2</sup> Privatschulen orientieren sich an den Grundsätzen gemäss § 2 VSG und am Lehrplan. Sie können im Rahmen von § 68 Abs. 3 VSG Schwerpunkte setzen, insbesondere inhaltlicher, pädagogischer, weltanschaulicher, religiöser oder konfessioneller Art.
 
-###### § 68[^5] b. Bewilligungspflicht
+###### § 68[^6] b. Bewilligungspflicht
 
 <sup>1</sup> Der Bewilligungspflicht unterliegen alle Formen der privaten Schulung, die nicht als Privatunterricht gelten.
 
@@ -606,7 +616,7 @@ Stehen mitwirkungspflichtige Beschlüsse oder wichtige Informationen an oder kö
 - b. die Lehrpersonen für ihre Tätigkeit genügend ausgebildet sind,
 - c. für die Erteilung des Unterrichtes geeignete Räumlichkeiten samt Nebeneinrichtungen zur Verfügung stehen.
 
-###### § 69[^5] c. Auflagen, Befristung, Entzug
+###### § 69[^6] c. Auflagen, Befristung, Entzug
 
 <sup>1</sup> Mit der Bewilligung können Auflagen verbunden werden, insbesondere in Bezug auf die Lektionentafel, die Lehrpersonen und die Räumlichkeiten.
 
@@ -614,7 +624,7 @@ Stehen mitwirkungspflichtige Beschlüsse oder wichtige Informationen an oder kö
 
 <sup>3</sup> Sind die Bewilligungsvoraussetzungen nicht mehr gegeben, kann die Bewilligung auf Ende eines Schuljahres, in wichtigen Fällen jederzeit, entzogen werden.
 
-###### § 70[^5] d. Offenlegungspflicht
+###### § 70[^6] d. Offenlegungspflicht
 
 <sup>1</sup> Die Privatschulen geben der Bildungsdirektion bekannt:
 
@@ -626,11 +636,11 @@ Stehen mitwirkungspflichtige Beschlüsse oder wichtige Informationen an oder kö
 
 <sup>3</sup> Die Bildungsdirektion führt über die Angaben gemäss Abs. 1 lit. c ein öffentliches Register. Sie kann überdies die Schule verpflichten, diese Angaben in geeigneter Weise zu veröffentlichen, insbesondere in Werbe- und Informationsbroschüren zu erwähnen.
 
-###### § 71[^5] e. Meldepflicht
+###### § 71[^6] e. Meldepflicht
 
 Nimmt eine Privatschule Schülerinnen und Schüler auf oder entlässt sie solche, melden die zuständigen Organe der Trägerschaft der Schule dies der Schulpflege des Wohnorts der betreffenden Schülerinnen und Schüler.
 
-###### § 72[^5] f. Aufsicht (§ 70 VSG)
+###### § 72[^6] f. Aufsicht (§ 70 VSG)
 
 <sup>1</sup> Die Aufsicht durch die Bildungsdirektion erfolgt mittels Berichterstattung oder mittels Schulbesuchen. Die Schulen sind verpflichtet, der Bildungsdirektion Einsicht in die Unterlagen zu gewähren.
 
@@ -646,7 +656,7 @@ Nimmt eine Privatschule Schülerinnen und Schüler auf oder entlässt sie solche
 
 <sup>3</sup> Eine Schülerin oder ein Schüler darf während der Schulpflicht insgesamt nicht mehr als ein Jahr von Personen ohne abgeschlossene Lehrerausbildung unterrichtet werden.
 
-###### § 74[^5] b. Aufsicht
+###### § 74[^6] b. Aufsicht
 
 <sup>1</sup> Die Bildungsdirektion regelt die Aufsicht.
 
@@ -660,9 +670,9 @@ Anordnungen der Schulleitung gemäss § 74 VSG, nicht aber deren Begründung, m�
 
 # 5. Teil: Schlussbestimmungen
 
-###### § 76[^4] Aufhebung bisherigen Rechts
+###### § 76[^5] Aufhebung bisherigen Rechts
 
-Die Verordnung über die Volksschule und die Vorschulstufe vom 31. März 1900[^10] wird auf den 17. August 2008 aufgehoben.
+Die Verordnung über die Volksschule und die Vorschulstufe vom 31. März 1900[^11] wird auf den 17. August 2008 aufgehoben.
 
 ###### § 77 Inkrafttreten
 
@@ -675,11 +685,12 @@ Diese Verordnung tritt wie folgt in Kraft:
 [^1]: OS 61, 224; Begründung siehe ABl 2006, 796.
 [^2]: LS 412.100.
 [^3]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 629; ABl 2008, 2292). In Kraft seit 1. Januar 2009.
-[^4]: Inkrafttreten: 18. August 2008.
-[^5]: Inkrafttreten: 20. August 2007.
-[^6]: Eingefügt durch RRB vom 3. Dezember 2008 (OS 63, 629; ABl 2008, 2292). In Kraft seit 1. Januar 2009.
-[^7]: LS 412.311. Heute: Lehrpersonalverordnung.
-[^8]: LS 410.1.
-[^9]: LS 412.31. Heute: Lehrpersonalgesetz.
-[^10]: LS 412.111.
-[^11]: SR 210.
+[^4]: Eingefügt durch RRB vom 5. Oktober 2011 (OS 66, 895; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
+[^5]: Inkrafttreten: 18. August 2008.
+[^6]: Inkrafttreten: 20. August 2007.
+[^7]: Eingefügt durch RRB vom 3. Dezember 2008 (OS 63, 629; ABl 2008, 2292). In Kraft seit 1. Januar 2009.
+[^8]: LS 412.311. Heute: Lehrpersonalverordnung.
+[^9]: LS 410.1.
+[^10]: LS 412.31. Heute: Lehrpersonalgesetz.
+[^11]: LS 412.111.
+[^12]: SR 210.
