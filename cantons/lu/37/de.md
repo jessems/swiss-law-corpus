@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 lang: "de"
-version: "2011-09-01"
-source: "https://www.lexfind.ch/tolv/54340/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/54341/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10210"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 über die Aufgaben der Departemente
 und der Staatskanzlei sowie die Gliederung
 der Departemente in Dienststellen
-vom 6. Mai 2003* (Stand 1. September 2011)
+vom 6. Mai 2003* (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 24 Absatz 1, 27 und 33 Absatz 2 des Organisationsgesetzes vom
@@ -97,13 +97,13 @@ Finanzdepartement
 Zu den Aufgaben des Finanzdepartementes gehören insbesondere
 a. Führung des Finanzhaushaltes,
 b. Finanzaufsicht über die Gemeinden,
-c. Finanzausgleich, 7
+c. ... 7
 d. Erhebung von Steuern,
 e. Durchführung von Güterschatzungen,
 f. zentrale Bewirtschaftung der Verlustscheine, 8
 g. Personalwesen,
 h. Informatikdienstleistungen, 9
-i. … 10
+i. ... 10
 j. Förderung des sozialen Wohnungsbaus,
 k. Bewirtschaftung der staatlichen Liegenschaften,
 l. Beschaffung und Vertrieb von Lehrmitteln, Büromaterial und Büroapparaten,
@@ -121,7 +121,8 @@ d. Aufsicht über die universitären Medizinalberufe und die anderen Berufe im G
 e. Veterinärwesen,
 f. Lebensmittelkontrolle und Verbraucherschutz,
 g. Heilmittel-, Betäubungsmittel- und Chemikalienkontrolle,
-h. Gesellschaftsfragen in den Bereichen Jugend, Alter, Familie, Gleichstellung und Integration, soweit nicht andere Departemente zuständig sind,
+h. Gesellschaftsfragen in den Bereichen Jugend, Alter, Familie, Gleichstellung und
+Integration, soweit nicht andere Departemente zuständig sind,
 i. Sozialhilfe,
 j. Asylwesen,
 k. soziale Einrichtungen, soweit nicht andere Departemente zuständig sind,
@@ -129,7 +130,7 @@ l. Opferhilfe,
 
 7
 
-Fassung gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33).
+Aufgehoben durch Änderung vom 6. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 380).
 Gemäss Änderung vom 21. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 637), wurde
 ein neuer Unterabsatz f eingefügt. Die bisherigen Unterabsätze f–l wurden neu zu den Unterabsätzen
 g-m.
@@ -155,13 +156,15 @@ n. Arbeitsmarkt und Arbeitnehmerschutz.
 
 Justiz- und Sicherheitsdepartement
 Zu den Aufgaben des Justiz- und Sicherheitsdepartementes gehören insbesondere
-a. rechtsetzende Vorarbeiten in den Rechtsgebieten Verfassungsrecht, soweit nicht andere Departemente oder die Staatskanzlei zuständig sind, Organisationsrecht, Datenschutzrecht, Zivilrecht, Zivilprozessrecht, Verwaltungsrechtspflege, Strafrecht und
-Strafprozessrecht,
+a. rechtsetzende Vorarbeiten in den Rechtsgebieten Verfassungsrecht, soweit nicht
+andere Departemente oder die Staatskanzlei zuständig sind, Organisationsrecht,
+Datenschutzrecht, Zivilrecht, Zivilprozessrecht, Verwaltungsrechtspflege, Strafrecht
+und Strafprozessrecht,
 b. Instruktion der Rechtsmittelentscheide des Regierungsrates, welche Beschwerden
 oder Entscheide anderer Departemente betreffen,
 c. allgemeine Föderalismusfragen und allgemeine Zusammenarbeit mit andern Kantonen und dem Bund,
 d. Europafragen,
-e. … 13
+e. innerkantonaler Finanzausgleich, 13
 f. allgemeine Gemeindefragen sowie das Gemeindewesen, soweit nicht andere Departemente zuständig sind,
 g. Gemeindeförderung, 14
 h. Organisation und Durchführung von Wahlen und Abstimmungen,
@@ -185,7 +188,7 @@ x. Vollzug von Strafen und strafrechtlichen Massnahmen.
 
 13
 
-Aufgehoben durch Änderung vom 5. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 177).
+Eingefügt durch Änderung vom 6. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 380).
 Fassung gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33).
 Fassung gemäss Änderung der Verordnung über die Stiftungsaufsicht vom 29. November 2005, in
 Kraft seit dem 1. Januar 2006 (G 2005 404).
@@ -268,9 +271,7 @@ e. Justiz- und Sicherheitsdepartement
 7. Strassenverkehrsamt
 8. Dienststelle Militär, Zivilschutz und Justizvollzug 28
 9.–11. … 29
-Dienstaufsicht:
-12. Handelsregisteramt; Leitung: Handelsregisterführer oder -führerin 30
-13. Regierungsstatthalter und -statthalterinnen
+
 20
 
 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 497).
@@ -295,9 +296,6 @@ neu gefasst und die Ziffern 9–11 wurden aufgehoben.
 29
 Gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde Ziffer 8
 neu gefasst und die Ziffern 9–11 wurden aufgehoben.
-30
-Gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324), wurde
-Ziffer 1 neu gefasst, Ziffer 3 aufgehoben und Ziffer 12 neu eingefügt.
 21
 22
 
@@ -305,14 +303,17 @@ Nr. 37
 
 7
 
-14. Schlichtungsbehörde für Miete und Pacht
-15. Staatsanwaltschaft 31
+Dienstaufsicht:
+12. Handelsregisteramt; Leitung: Handelsregisterführer oder -führerin 30
+13. Regierungsstatthalter und -statthalterinnen
+14. ... 31
+15. Staatsanwaltschaft 32
 f.
 
 Staatskanzlei
 administrativ zugeordnet:
 – Finanzkontrolle
-– kantonaler Datenschutzbeauftragter oder kantonale Datenschutzbeauftragte 32
+– kantonaler Datenschutzbeauftragter oder kantonale Datenschutzbeauftragte 33
 
 IV. Schlussbestimmungen
 §9
@@ -320,12 +321,10 @@ IV. Schlussbestimmungen
 Aufhebung eines Erlasses
 
 Die Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
-Gliederung der Departemente in Dienststellen vom 14. August 2000 33 wird aufgehoben.
+Gliederung der Departemente in Dienststellen vom 14. August 2000 34 wird aufgehoben.
 
 § 10
-
 Inkrafttreten
-
 Die Verordnung tritt am 1. Juli 2003 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 6. Mai 2003
@@ -333,10 +332,16 @@ Im Namen des Regierungsrates
 Schultheiss: Margrit Fischer-Willimann
 Staatsschreiber: Viktor Baumeler
 
-31
-32
-33
+30
 
+Gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324), wurde
+Ziffer 1 neu gefasst, Ziffer 3 aufgehoben und Ziffer 12 neu eingefügt.
+Aufgehoben durch Änderung vom 9. Dezember 2011, in Kraft seit dem 1. Januar 2012
+(G 2011 395).
+32
 Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
+33
 Fassung gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324).
+34
 G 2000 280 (SRL Nr. 37)
+31
