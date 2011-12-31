@@ -3,68 +3,70 @@ jurisdiction: "FR"
 number: "958.15"
 title: "Verordnung über den Fonds der Lotterieabgaben"
 lang: "de"
-version: "2003-11-01"
-source: "https://www.lexfind.ch/tolv/29401/de"
+version: "2012-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/958.15/versions/5746/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6186"
-format: "pdf"
+format: "lexwork"
 ---
 
 958.15
-Verordnung
-vom 6. Oktober 2003
 
-über den Fonds der Lotterieabgaben
+Verordnung über den Fonds der Lotterieabgaben
+
+vom 06.10.2003 (Fassung in Kraft getreten am 01.01.2012)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf den Artikel 11 Abs. 4 des Lotteriegesetzes vom 14. Dezember
-2000;
-gestützt auf den Artikel 16 des Gesetzes vom 25. November 1994 über den
-Finanzhaushalt des Staates;
+
+gestützt auf den Artikel 11 Abs. 4 des Lotteriegesetzes vom 14. Dezember 2000;
+
+gestützt auf den Artikel 16 des Gesetzes vom 25. November 1994 über den Finanzhaushalt des Staates;
+
 in Erwägung:
-Der Ertrag aus den Lotterieabgaben muss ausschliesslich zur
-Subventionierung von kulturellen, sozialen und sportlichen Projekten
-verwendet werden. Der Staatsrat hat beschlossen, dass dieser Ertrag bis zu
-einem Betrag von 1,2 Millionen Franken jährlich zu gleichen Teilen auf
-diese drei Bereiche aufgeteilt werden soll. Darüber hinausgehende Beträge
-werden in den dem Staatsrat zur Verfügung stehenden Lotterieabgabefonds
-eingezahlt. Sie werden zur Finanzierung bedeutender, vom Staatsrat
-beschlossener kultureller, sozialer oder sportlicher Projekte verwendet.
+
+Der Ertrag aus den Lotterieabgaben muss ausschliesslich zur Subventionierung von kulturellen, sozialen und sportlichen Projekten verwendet werden. Dieser Ertrag soll bis zu dem in dieser Verordnung festgelegten Betrag jährlich zu gleichen Teilen auf diese drei Bereiche aufgeteilt werden. Darüber hinausgehende Beträge werden in den dem Staatsrat zur Verfügung stehenden Lotterieabgabefonds eingezahlt. Sie werden zur Finanzierung bedeutender, vom Staatsrat beschlossener kultureller, sozialer oder sportlicher Projekte verwendet.
+
 Auf Antrag der Finanzdirektion,
 
 beschliesst:
-Art. 1
-Fonds
-Es wird ein Fonds der Lotterieabgaben (der Fonds) geschaffen.
-Art. 2
 
-Zweck
+###### Art. 1 Fonds
 
-Der Fonds bezweckt die Förderung bedeutender kultureller, sozialer oder
-sportlicher Projekte über Subventionen.
-Art. 3
+<sup>1</sup> Es wird ein Fonds der Lotterieabgaben (der Fonds) geschaffen.
 
-Äufnung
+###### Art. 2 Zweck
 
-Der Fonds wird durch den Ertrag der Lotterieabgaben geäufnet, die über
-den jährlichen Betrag von 1,2 Millionen hinausgehen.
-Art. 4
+<sup>1</sup> Der Fonds bezweckt die Förderung bedeutender kultureller, sozialer oder sportlicher Projekte über Subventionen.
 
-Zuständigkeit
+###### Art. 3 Äufnung
 
-Der Staatsrat entscheidet über die Verwendung des Fonds.
-1
+<sup>1</sup> Der Fonds wird durch den Ertrag der Lotterieabgaben geäufnet, die über den jährlichen Betrag von 1,5 Millionen Franken hinausgehen.
 
-958.15
-Art. 5
+###### Art. 4 Zuständigkeit
 
-Verwaltung
+<sup>1</sup> Der Staatsrat entscheidet über die Verwendung des Fonds.
 
-Der Fonds wird von der Finanzverwaltung verwaltet. Er wird in der
-Staatsbilanz ausgewiesen.
-Art. 6
+###### Art. 5 Verwaltung
 
-Inkrafttreten
+<sup>1</sup> Der Fonds wird von der Finanzverwaltung verwaltet. Er wird in der Staatsbilanz ausgewiesen.
 
-Diese Verordnung tritt am 1. November 2003 in Kraft.
+###### Art. 6 Inkrafttreten
 
-2
+<sup>1</sup> Diese Verordnung tritt am 1. November 2003 in Kraft.
+
+2003_124
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 06.10.2003 | Erlass | Grunderlass | 01.11.2003 | 2003_124 |
+| 03.05.2011 | Ingress | geändert | 01.01.2012 | 2011_036 |
+| 03.05.2011 | Art. 3 | geändert | 01.01.2012 | 2011_036 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 06.10.2003 | 01.11.2003 | 2003_124 |
+| Ingress | geändert | 03.05.2011 | 01.01.2012 | 2011_036 |
+| Art. 3 | geändert | 03.05.2011 | 01.01.2012 | 2011_036 |
