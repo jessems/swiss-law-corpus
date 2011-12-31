@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.01"
 title: "Personalgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/126256/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/126264/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22583"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ zum Kanton stehen.
 
 und mit öffentlich-rechtlichem Vertrag begründet wird. [Fassung vom 2. 4. 2008]
 3 ... [Aufgehoben am 2. 4. 2008]
-4 Hauptamtliche Behördenmitglieder sowie Geistliche sind Mitarbeiterinnen und Mitarbeiter, deren
+4 Hauptamtliche Behördenmitglieder [Fassung vom 5. 4. 2011] sind Mitarbeiterinnen und Mitarbeiter, deren
 
 Arbeitsverhältnis durch Wahl auf eine bestimmte Amtsdauer begründet wird.
 5 Nebenamtlich tätig sind Personen, die eine Funktion für den Kanton ausüben, jedoch in keinem
@@ -299,7 +299,8 @@ abweichende Regelungen erlassen, namentlich für Personal in Ausbildung sowie f�
 Praktikanten.
 Art. 18 [Fassung vom 2. 4. 2008]
 Abweichende Regelungen im Einzelfall
-In begründeten Einzelfällen können von den Bestimmungen der Personalgesetzgebung punktuell
+1 In begründeten Einzelfällen können von den Bestimmungen der Personalgesetzgebung punktuell
+
 abweichende Arbeitsverträge abgeschlossen werden.
 2 Abweichungen sind insbesondere zulässig für Beendigungsfristen und -gründe, Folgen der Beendigung,
 
@@ -594,23 +595,22 @@ Finanzierung der Kosten
 Der Kanton ersetzt der BPK bzw. der BLVK die aus den besonderen Rentenansprüchen nach Artikel 33
 anfallenden Mehrleistungen und Mindereinnahmen sowie den damit verbundenen administrativen
 Mehraufwand.
-2.3 Arbeitsverhältnis der hauptamtlichen Behördenmitglieder und der Geistlichen
+2.3 Arbeitsverhältnis der hauptamtlichen Behördenmitglieder [Titel Fassung vom 5. 4. 2011]
 Art. 37
 Wahlorgane, Amtsdauer
-1 Wahlorgane der hauptamtlichen Behördenmitglieder sind das Volk oder der Grosse Rat [Fassung vom
+1 Wahlorgane der hauptamtlichen Behördenmitglieder sind das Volk oder der Grosse Rat. [Fassung vom
 
-11. 6. 2009]. Die Wahlorgane der Geistlichen werden durch die besondere Gesetzgebung bestimmt.
+5. 4. 2011]
 2 Das Arbeitsverhältnis der hauptamtlichen Behördenmitglieder wird unter Vorbehalt abweichender
 
 gesetzlicher Regelungen auf eine Amtsdauer von vier Jahren begründet. Erfolgt die Wahl während der
 Amtsdauer, so gilt sie bis zu deren Ablauf.
-Art. 38
+Art. 38 [Fassung vom 5. 4. 2011]
 Aufsichtsbehörde
-1 Aufsichtsbehörden über die hauptamtlichen Behördenmitglieder sind [Absatz 1 Fassung vom 11. 6. 2009]
-
+Aufsichtsbehörden über die hauptamtlichen Behördenmitglieder sind
 a
 
-die Justizkommission des Grossen Rates für die Mitglieder des Obergerichts und des
+die Justizkommission des Grossen Rates für die Mitglieder des Obergerichts, des
 Verwaltungsgerichts sowie für die Generalstaatsanwältin oder den Generalstaatsanwalt und die
 stellvertretenden Generalstaatsanwältinnen und Generalstaatsanwälte,
 
@@ -629,12 +629,12 @@ d
 
 die Oberaufsichtskommission des Grossen Rates für die Staatsschreiberin oder den
 Staatsschreiber, für die Ratssekretärin oder den Ratssekretär und für die Beauftragte oder den
-Beauftragten für Datenschutz,
+Beauftragten für Datenschutz, [Fassung vom 31. 3. 2008]
 
 e
 
-die Finanzkommission [Fassung vom 19. 1. 2009] des Grossen Rates für die Vorsteherin oder den
-Vorsteher der Finanzkontrolle,
+die Finanzkommission des Grossen Rates für die Vorsteherin oder den Vorsteher der
+Finanzkontrolle,
 
 f
 
@@ -644,21 +644,18 @@ g
 
 die durch die besondere Gesetzgebung bezeichneten Behörden.
 
-2 Aufsichtsbehörde über die Geistlichen ist die zuständige Stelle der Justiz-, Gemeinde- und
-
-Kirchendirektion.
 Art. 39
 Beendigung mit Ablauf der Amtsdauer
 1 Das Arbeitsverhältnis endet mit Ablauf der Amtsdauer.
-
 2 Wenn die Justizkommission gedenkt, dem Grossen Rat die Nichtwiederwahl eines hauptamtlichen
 
 Behördenmitglieds vorzuschlagen, setzt sie die davon betroffene Person vor Ablauf der Amtsdauer unter
+
 Angabe der Gründe in Kenntnis. [Fassung vom 11. 6. 2009]
 Art. 40
 Rücktritt während der Amtsdauer
-Hauptamtliche Behördenmitglieder und Geistliche, die während der Amtsdauer zurücktreten wollen,
-haben mindestens drei Monate vor dem gewünschten Austrittstermin bei der Aufsichtsbehörde den
+Hauptamtliche Behördenmitglieder [Fassung vom 5. 4. 2011] , die während der Amtsdauer zurücktreten
+wollen, haben mindestens drei Monate vor dem gewünschten Austrittstermin bei der Aufsichtsbehörde den
 Rücktritt einzureichen. Die Aufsichtsbehörde entscheidet über dessen Annahme. Er ist zu gewähren, wenn
 nicht zwingende öffentliche Interessen entgegenstehen. Der Rücktritt ist nur auf Ende eines Monats
 zulässig.
@@ -702,28 +699,14 @@ der Regierungsrat für die Regierungsstatthalterinnen und -statthalter.
 
 sie Anspruch auf Parteikostenersatz.
 Art. 42
-Abberufung von Geistlichen
-Die Justiz-, Gemeinde- und Kirchendirektion verfügt die Abberufung von Geistlichen auf Antrag des
-zuständigen Kirchgemeinderates oder der kirchlichen Oberbehörde.
-Art. 43
+... [Aufgehoben am 5. 4. 2011]
+Art. 43 [Fassung vom 5. 4. 2011]
 Folgen unverschuldeter Abberufung oder Nichtwiederwahl
-1 Im Falle einer unverschuldeten Abberufung oder Nichtwiederwahl gelten die Bestimmungen der Artikel
-
-31 bis 36. Unter Vorbehalt von Absatz 2 stellt das Abberufungsgericht fest, ob die Nichtwiederwahl oder
-die Auflösung vor Ablauf der Amtsdauer unverschuldet ist oder nicht.
-2 Für Geistliche obliegt die Verschuldensfeststellung dem Regierungsrat nach Anhörung der kirchlichen
-
-Oberbehörde und des zuständigen Kirchgemeinderats. [Fassung vom 2. 4. 2008]
+Im Falle einer unverschuldeten Abberufung oder Nichtwiederwahl gelten die Bestimmungen der Artikel 31
+bis 36. Das Abberufungsgericht stellt fest, ob die Nichtwiederwahl oder die Auflösung vor Ablauf der
+Amtsdauer unverschuldet ist oder nicht.
 Art. 44
-Besondere Lastenverteilung bei Geistlichen
-1 Bei unverschuldeter Nichtwiederwahl oder Abberufung von Geistlichen erstattet die Kirchgemeinde dem
-
-Kanton die von ihm gemäss Artikel 32 ausgerichtete Abgangsentschädigung oder den von ihm gemäss
-Artikel 36 geleisteten Ersatz der Mehrleistungen der BPK ganz oder teilweise zurück. [Fassung vom 2. 4.
-2008]
-
-2 Der Regierungsrat legt den durch die Kirchgemeinde dem Kanton zu erstattenden Anteil fest.
-
+... [Aufgehoben am 5. 4. 2011]
 3. Allgemeine Rechte und Pflichten der Mitarbeiterinnen und Mitarbeiter
 3.1 Rechte
 Art. 45
@@ -833,7 +816,6 @@ Amtsgeheimnis, Aussagen vor Gericht
 in ihrer dienstlichen Stellung zur Kenntnis gelangen und die ihrer Natur nach oder nach besonderer
 Vorschrift geheim zu halten sind. Diese Verpflichtung bleibt auch nach Beendigung des
 Arbeitsverhältnisses bestehen.
-
 2 Über diese Angelegenheiten dürfen Mitarbeiterinnen und Mitarbeiter vor Gerichten, vor andern
 
 verwaltungsunabhängigen Justizbehörden, in erstinstanzlichen Verwaltungsverfahren sowie im
@@ -911,7 +893,6 @@ anzunehmen oder sich versprechen zu lassen.
 4.1.1 Allgemeine Bestimmungen
 Art. 62
 Gehaltsanspruch
-
 1 Die Mitarbeiterinnen und Mitarbeiter haben während der Dauer des Arbeitsverhältnisses Anspruch auf
 
 ein Gehalt und gegebenenfalls auf Zulagen.
@@ -987,7 +968,6 @@ bisherigen Umfang längstens drei Monate weiter ausgerichtet.
 4.1.2 Gehaltssystem
 Art. 68
 Gehaltsbestandteile
-
 1 Das Gehalt setzt sich zusammen aus dem Grundgehalt und einem individuell festgelegten
 
 Gehaltsbestandteil.
@@ -1058,6 +1038,7 @@ Gehaltsaufstieg zur Verfügung steht.
 individuellen Gehaltsaufstieg bzw. den generellen Gehaltsaufstieg.
 4.1.3 Besondere Entschädigungen
 Art. 76
+
 Auslagenersatz
 1 Den Mitarbeiterinnen und Mitarbeitern werden Auslagen ersetzt, die bei der Aufgabenerfüllung
 
@@ -1115,7 +1096,6 @@ Generalstaatsanwalt sind in der höchsten Gehaltsklasse eingereiht. [Fassung vom
 jährliche Zulage von 4000 Franken. Der Regierungsrat kann diesen Betrag der Teuerung anpassen.
 Art. 82
 Staatsschreiberin oder Staatsschreiber
-
 1 Die Staatsschreiberin oder der Staatsschreiber ist in der höchsten Gehaltsklasse eingereiht.
 2 Sie oder er erhält eine persönliche Aufwandentschädigung von jährlich 5000 Franken. Der
 
@@ -1125,6 +1105,7 @@ Regierungsrat kann den Betrag der Teuerung anpassen.
 4.2 Zulagen
 4.2.1 Familienzulagen [Fassung vom 2. 4. 2008]
 Art. 83 [Fassung vom 2. 4. 2008]
+
 Kinder- und Ausbildungszulagen
 Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf Familienzulagen (Kinder- und
 Ausbildungszulagen) nach dem Bundesgesetz vom 24. März 2006 über die Familienzulagen
@@ -1137,7 +1118,7 @@ sich an einer Neugründung.
 Art. 85
 ... [Aufgehoben am 2. 4. 2008]
 4.2.2 Betreuungszulagen
-Art. 86 [ [Fassung vom 2. 4. 2008]]
+Art. 86 [Fassung vom 2. 4. 2008]
 1 Mitarbeiterinnen und Mitarbeiter, die einen Anspruch auf Familienzulagen nach Artikel 83 haben,
 
 erhalten zusätzlich eine Betreuungszulage. Diese wird vom Regierungsrat festgesetzt und beträgt jährlich
@@ -1184,7 +1165,6 @@ Aufgaben oder für die länger dauernde Vertretung eine funktionsbezogene Zulage
 Verordnung.
 4.2.4 Arbeitsmarktzulage
 Art. 88
-
 1 Lassen sich Anstellungen bei Angehörigen bestimmter Berufsgruppen oder einzelner Funktionen auf
 
 Grund der Arbeitsmarktlage nur durch entsprechende Erhöhung des Gehalts weiterführen oder neu
@@ -1196,6 +1176,7 @@ Ausrichtung der Arbeitsmarktzulage weiterhin gegeben sind.
 3 Der Regierungsrat regelt die Einzelheiten durch Verordnung, insbesondere, ob die Zulage für die
 
 berufliche Vorsorge massgebend ist oder nicht.
+
 4.3 Prämien
 Art. 89
 Leistungsprämien
@@ -1246,7 +1227,6 @@ nachgewiesen ist.
 die Form und die Modalitäten der Rückzahlungsverpflichtung.
 4.5 Vergünstigungen und weitere Leistungen [Fassung vom 2. 4. 2008]
 Art. 93a [Eingefügt am 2. 4. 2008]
-
 Vergünstigungen
 1 Der Regierungsrat kann den Mitarbeiterinnen und Mitarbeitern Vergünstigungen zukommen lassen,
 
@@ -1304,7 +1284,6 @@ werden.
 6. Haftung
 Art. 100
 Staatshaftung
-
 1 Der Kanton haftet für den Schaden, den die Mitarbeiterinnen und Mitarbeiter und die nebenamtlich
 
 Tätigen in Ausübung ihrer amtlichen Tätigkeit Dritten widerrechtlich zugefügt haben.
@@ -1315,6 +1294,7 @@ tragen.
 3 Für Verletzungen der körperlichen Integrität und schwere Persönlichkeitsverletzungen haben die
 
 Geschädigten Anspruch auf eine angemessene Genugtuung.
+
 Art. 101
 Haftung von Organisationen oder Personen ausserhalb der Kantonsverwaltung
 1 Öffentliche Organisationen des kantonalen Rechts und private Organisationen oder Personen, die
@@ -1369,7 +1349,6 @@ Art. 104a [Eingefügt am 10. 4. 2008]
 1 Hat sich der anspruchsbegründende Sachverhalt im Rahmen der Aufgabenerfüllung einer Organisation
 
 oder Person gemäss Artikel 101 ereignet, so sind Begehren auf Schadenersatz oder Genugtuung an die
-
 jeweilige Organisation oder Person zu richten. Diese erlässt eine Verfügung.
 2 Gegen die Verfügung kann beim Verwaltungsgericht Beschwerde nach den Vorschriften des VRPG
 
@@ -1379,6 +1358,7 @@ Art. 104b [Eingefügt am 10. 4. 2008]
 1 Ansprüche gegen den Kanton auf Schadenersatz oder Genugtuung aus der Amtstätigkeit von
 
 Mitgliedern des Regierungsrates und von Behördenmitgliedern gemäss Artikel 38 Absatz 1 sind durch
+
 Klage beim Verwaltungsgericht geltend zu machen. Vorbehalten bleibt Absatz 2.
 2 Entsprechende Ansprüche aus der Amtstätigkeit von Mitgliedern des Verwaltungsgerichts sind durch
 
@@ -1433,7 +1413,6 @@ haben keine aufschiebende Wirkung, ausser die instruierende Behörde ordne sie a
 
 8. Vollzug
 Art. 109
-
 Verordnung des Regierungsrates
 1 Der Regierungsrat erlässt die Ausführungsbestimmungen.
 2 Er kann Regelungsbefugnisse, die ihm durch dieses Gesetz übertragen sind, ganz oder teilweise an die
@@ -1442,6 +1421,7 @@ zuständige Direktion oder die Staatskanzlei, an eine selbstständige öffentlic
 Obergericht oder an das Verwaltungsgericht übertragen, soweit die Kantonsverfassung und dieses Gesetz
 die Übertragung nicht ausschliessen.
 Art. 110
+
 Gesamtarbeitsvertrag
 1 Der Regierungsrat kann, statt eine Verordnung zu erlassen, einen öffentlich-rechtlichen
 
@@ -1497,7 +1477,6 @@ Hängige Verfahren
 Hängige Verfahren werden von der nach bisherigem Recht zuständigen Behörde erledigt. Die
 Rechtsmittel richten sich nach neuem Recht.
 Art. 115
-
 Umsetzung des Ergebnisses der Volksabstimmung vom 28. November 2004
 1. Für den Fall, dass der am 16. April 2004 eingereichte «Volksvorschlag für ein gerechtes Lohnsystem»
 in der Volksabstimmung angenommen wird, tritt Artikel 72 mit folgendem Wortlaut in Kraft:
@@ -1508,6 +1487,7 @@ Regierungsrat legt den Wert der Gehaltsstufen durch Verordnung fest.
 
 nach Artikel 48 abhängig. Überdies kann eine für die Ausübung der Funktion dienliche Fort- und
 Weiterbildung für den Gehaltsaufstieg berücksichtigt werden.
+
 3 Ausnahmsweise kann einzelnen Mitarbeiterinnen und Mitarbeitern oder einer Berufsgruppe ein
 
 ausserordentlicher Gehaltsaufstieg gewährt werden, wenn es die besonderen Verhältnisse erfordern.
@@ -1559,12 +1539,12 @@ und Mann (EG GIG) [BSG 152.072]:
 (GOG) [Aufgehoben durch G vom 11. 6. 2009 über die Organisation der Gerichtsbehörden und der
 Staatsanwaltschaft; BSG 161.1]:
 6. Gemeindegesetz vom 16. März 1998 (GG) [BSG 170.11]:
-
 7. Gesetz vom 6. Mai 1945 über die bernischen Landeskirchen [BSG 410.11]:
 8. Gesetz vom 19. Februar 1990 über die Schifffahrt und die Besteuerung der Schiffe
 (Schifffahrtsgesetz): [BSG 767.1]
 9. Gesetz vom 5. März 1961 über Kinderzulagen für Arbeitnehmerinnen und Arbeitnehmer (KZG)
 [Aufgehoben durch G vom 11. 6. 2008 über die Familienzulagen; BSG 832.71] :
+
 10. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Alters- und
 Hinterlassenenversicherung (EG AHVG) [BSG 841.11]:
 11. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Invalidenversicherung (EG
@@ -1739,13 +1719,13 @@ III.
 1. Vor dem 31. Dezember 2008 mit Verfügung begründete Arbeitsverhältnisse werden ohne
 weiteres nach neuem Recht weitergeführt. Sie werden jedoch durch einen öffentlich-rechtlichen
 Vertrag ersetzt, wenn sie eine Änderung erfahren.
-
 2. Mitarbeitende, die mit der Neuregelung dieses Gesetzes für Familien- und Betreuungszulage ab
 1. Januar 2009 gegenüber der bisherigen Regelung für Kinder- und Betreuungszulage
 schlechtergestellt werden, haben für ihre vor dem 1. Januar 2009 geborenen Kinder Anspruch
 auf die Leistungen gemäss der bisherigen Regelung.
 3. Sie können die gesamthafte Differenz bei der zuständigen Stelle der Finanzdirektion nachfordern,
 sobald die Leistungspflicht des Kantons erlischt.
+
 4. Die Übergangsbestimmung betreffend Ziffern 2 und 3 gilt für zehn Jahre.
 Bereinigung von Gesetzen und Dekreten
 Der Regierungsrat wird ermächtigt, Änderungen von Gesetzen und Dekreten, die bloss die
@@ -1757,3 +1737,5 @@ Terminologie dieser Gesetzesänderung betreffen, durch Verordnung vorzunehmen.
 11.6.2009 G
 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft, BAG 09–147 (Art. 99), in Kraft
 am 1. 6. 2010 (Art. 19) bzw. 1. 1. 2011; RRB Nr. 591 vom 21. 4. 2010; BAG 10–44
+5.4.2011 G
+über die bernischen Landeskirchen, BAG 11–95 (II.), in Kraft am 1. 1. 2012
