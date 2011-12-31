@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "785.110"
 title: "Dekret über den Natur- und Landschaftsschutz"
 lang: "de"
-version: "2007-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/785.110/versions/773/show_as_json"
+version: "2012-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/785.110/versions/1996/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über den Natur- und Landschaftsschutz
 
 (NLD)
 
-Vom 26.02.1985 (Stand 01.01.2007)
+Vom 26.02.1985 (Stand 01.01.2012)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -96,7 +96,7 @@ beschliesst:
 
 ###### § 10 Anmerkung im Grundbuch
 
-<sup>1</sup> Naturschutzzonen und Naturobjekte werden auf Begehren des Gemeinwesens auf den Grundbuchblättern der erfassten Grundstücke angemerkt.
+<sup>1</sup> Das Gemeinwesen lässt Naturschutzzonen und Naturobjekte auf den Grundbuchblättern der erfassten Grundstücke anmerken. \*
 
 ###### § 11 Unterhalt von Naturschutzzonen
 
@@ -146,7 +146,7 @@ beschliesst:
 
 ###### § 14 \* Vereinbarungen über Bewirtschaftungsbeiträge
 
-<sup>1</sup> Vereinbarungen können durch das Bau-[^13] oder das Finanzdepartement[^14] in gegenseitiger Absprache abgeschlossen
+<sup>1</sup> Vereinbarungen können durch das Bau-[^13] oder das Finanzdepartement[^14] in gegenseitiger Absprache abgeschlossen werden:
 
 - a) zu Gunsten von Biotopen von nationaler und kantonaler Bedeutung;
 - b) für Massnahmen des ökologischen Ausgleichs.
@@ -164,6 +164,8 @@ beschliesst:
 ###### § 16 \* Beiträge an Dritte
 
 <sup>1</sup> Der Regierungsrat kann für schutzwürdige Biotope und Massnahmen des ökologischen Ausgleichs Beiträge an Dritte ausrichten.
+
+<sup>2</sup> Das zuständige Departement lässt die Rückerstattungspflicht im Grundbuch anmerken. \*
 
 ###### § 16a \* …
 
@@ -302,6 +304,8 @@ Bd. 11 S. 457
 | 27.06.2000 | 01.01.2001 | § 12a | eingefügt | 2000 S. 350 |
 | 27.06.2000 | 01.01.2001 | § 25 Abs. 2 | eingefügt | 2000 S. 350 |
 | 14.11.2006 | 01.01.2007 | § 24 Abs. 2 | geändert | 2006 S. 257 |
+| 24.05.2011 | 01.01.2012 | § 10 Abs. 1 | geändert | 2011/6-09 |
+| 24.05.2011 | 01.01.2012 | § 16 Abs. 2 | eingefügt | 2011/6-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -309,6 +313,7 @@ Bd. 11 S. 457
 |---|---|---|---|---|
 | Erlass | 26.02.1985 | 14.04.1985 | Erstfassung | Bd. 11 S. 457 |
 | Ingress | 27.06.2000 | 01.01.2001 | geändert | 2000 S. 350 |
+| § 10 Abs. 1 | 24.05.2011 | 01.01.2012 | geändert | 2011/6-09 |
 | § 11a | 15.11.1994 | 28.12.1994 | eingefügt | Bd. 14 S. 698 |
 | Titel 3a. | 27.06.2000 | 01.01.2001 | eingefügt | 2000 S. 350 |
 | § 12a | 27.06.2000 | 01.01.2001 | eingefügt | 2000 S. 350 |
@@ -317,6 +322,7 @@ Bd. 11 S. 457
 | § 14a | 03.11.1998 | 01.03.1999 | aufgehoben | 1999 S. 18 |
 | § 15 | 15.11.1994 | 28.12.1994 | totalrevidiert | Bd. 14 S. 698 |
 | § 16 | 15.11.1994 | 28.12.1994 | totalrevidiert | Bd. 14 S. 698 |
+| § 16 Abs. 2 | 24.05.2011 | 01.01.2012 | eingefügt | 2011/6-09 |
 | § 16a | 15.11.1994 | 28.12.1994 | aufgehoben | Bd. 14 S. 698 |
 | § 18 | 15.11.1994 | 28.12.1994 | aufgehoben | Bd. 14 S. 698 |
 | Titel 5a. | 12.06.1990 | 30.07.1990 | eingefügt | Bd. 13 S. 268 |
