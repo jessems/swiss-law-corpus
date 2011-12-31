@@ -4,8 +4,8 @@ sr: "632.111.722"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/63"
 title: "Ordinanza del 22 dicembre 2004 concernente gli elementi di protezione industriale e gli elementi mobili applicabili all'importazione di prodotti agricoli trasformati"
 lang: "it"
-version: "2010-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/63/20100901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-63-20100901-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/63/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-63-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 concernente gli elementi di protezione industriale
 e gli elementi mobili applicabili all’importazione
 di prodotti agricoli trasformati
-del 22 dicembre 2004 (Stato 1° settembre 2010)
+del 23 novembre 2011 (Stato 1° febbraio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 1 e 10 della legge federale del 13 dicembre 19741 su l’importazione e
@@ -24,8 +24,8 @@ Art. 1
 
 Principio
 
-I dazi doganali applicabili all’importazione di prodotti agricoli trasformati sono
-composti da un elemento di protezione industriale e da un elemento mobile; sono fatti
+Le aliquote di dazio applicabili all’importazione di prodotti agricoli trasformati sono
+composte da un elemento di protezione industriale e da un elemento mobile; sono fatti
 salvi i regimi preferenziali particolari.
 Art. 2
 
@@ -37,13 +37,13 @@ Art. 3
 
 Determinazione degli elementi mobili
 
-1 D’intesa con il Dipartimento federale dell’economia, il Dipartimento federale delle
+1 D’intesa con il Dipartimento federale dell’economia (DFE), il Dipartimento federale
 
-finanze fissa l’importo degli elementi mobili.
-2 L’importo degli elementi mobili viene esaminato ogni anno ed eventualmente
+delle finanze (DFF) stabilisce l’importo degli elementi mobili.
+2 L’importo degli elementi mobili è esaminato ogni anno e all’occorrenza ridefinito,
 
-ridefinito, sempre che variazioni di prezzo importanti o una modifica delle aliquote di
-dazio dei rispettivi prodotti di base non richiedano termini più brevi.2
+salvo che variazioni di prezzo importanti o una modifica delle aliquote di dazio dei
+rispettivi prodotti di base richiedano termini più brevi.
 Art. 4
 
 Calcolo degli elementi mobili per importazioni in regime
@@ -51,89 +51,90 @@ preferenziale da Paesi membri dell’UE
 
 1 Per le importazioni in regime preferenziale da Paesi membri dell’UE, l’elemento
 
-mobile viene stabilito in conformità delle disposizioni contenute nella tabella IV del
-protocollo n. 2 del 26 ottobre 20043 concernente determinati prodotti agricoli trasformati.
-2 Il
+mobile è calcolato secondo le disposizioni contenute nella tabella IV del Protocollo n.
+2 del 22 luglio 19722 riguardante taluni prodotti agricoli trasformati.
+2 Il DFF, d’intesa con il DFE, può adattare temporaneamente gli elementi mobili, in
 
-Dipartimento federale delle finanze, d’intesa con il Dipartimento federale
-dell’economia, può adattare temporaneamente gli elementi mobili, in base alla
-differenza tra i prezzi di mercato nazionali e quelli del mercato UE o a una modifica
-
-RU 2005 523
+base alla differenza tra i prezzi nazionali e i prezzi del mercato UE o a una modifica
+delle aliquote di dazio dei rispettivi prodotti di base. Gli importi di base secondo la
+tabella IV del Protocollo n. 2 del 22 luglio 1972 riguardante taluni prodotti agricoli
+trasformati non devono essere superati.
+RU 2011 5927
 1
 RS 632.111.72
 2
-Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 1° set. 2010 (RU 2010 3543).
-3
 RS 0.632.401.2
 
 1
 
 632.111.722
+Art. 5
 
 Tariffa doganale svizzera
-
-delle aliquote di dazio dei rispettivi prodotti di base. Gli importi di base secondo la
-tabella IV del protocollo n. 2 non devono essere superati.4
-Art. 5
 
 Calcolo degli elementi mobili per importazioni in regime
 preferenziale da Paesi non membri dell’UE
 
 1 Fatti salvi gli obblighi internazionali contrari, per le importazioni in regime prefe-
 
-renziale da Paesi non membri dell’UE l’elemento mobile è fissato in base alla differenza tra i prezzi nazionali e quelli del mercato mondiale nonché in funzione delle
-quantità medie dei prodotti di base (ricette standard) contenute nel prodotto trasformato, secondo quanto definito nell’allegato.
-2 Il Dipartimento federale dell’economia rileva i prezzi rappresentativi dei prodotti di
+renziale da Paesi non membri dell’UE l’elemento mobile è calcolato in base:
+a.
 
-base per calcolare l’importo degli elementi mobili.
-3 Per la farina di grano tenero la differenza tra i prezzi nazionali ed esteri deriva dalle
+alla differenza tra i prezzi nazionali e i prezzi del mercato mondiale; e
 
-differenze di prezzo del grano tenero.
-4 Per le uova, il grasso vegetale e lo zucchero cristallizzato si parte dal presupposto
+b.
 
-che la differenza tra i prezzi svizzeri ed esteri dei prodotti di base corrisponde ai tributi
-riscossi all’importazione di uova in guscio della voce 5 0407.0010, di altri grassi
-alimentari preparati, senza grasso butirico, della voce 1517.9099, rispettivamente di
-zucchero cristallizzato della voce 1701.9999 della tariffa doganale.
+alle quantità medie dei prodotti di base contenute nel prodotto trasformato
+(ricette standard), secondo quanto definito nell’allegato.
+
+2 La differenza tra i prezzi nazionali e i prezzi del mercato mondiale, determinante per
+
+il calcolo degli elementi mobili, non deve superare le aliquote di dazio applicabili
+all’importazione dei rispettivi prodotti di base, salvo che gli interessi dell’economia
+svizzera esigano elementi mobili più elevati.
+3 Il DFE rileva i prezzi rappresentativi dei prodotti di base per calcolare l’importo
+degli elementi mobili.
+4 Per calcolare il prezzo della farina di grano tenero sul mercato mondiale è deter-
+
+minante il prezzo del grano tenero sul mercato mondiale.
+5 Per le uova, il grasso vegetale e lo zucchero cristallizzato la differenza tra i prezzi
+
+nazionali e quelli esteri dei prodotti di base corrisponde ai tributi riscossi
+all’importazione di uova in guscio della voce 0407.2110, di olio di girasole o di
+cartamo della voce 1512.1998, rispettivamente di zucchero cristallizzato della voce
+1701.9999 della tariffa doganale.
 Art. 6
 
 Pubblicazione
 
 L’Amministrazione federale delle dogane pubblica le fonti rispettive dei prezzi
-rappresentativi dei prodotti di base nonché i prezzi svizzeri ed esteri dei prodotti di
+rappresentativi dei prodotti di base nonché i prezzi nazionali ed esteri dei prodotti di
 base su cui si fonda il calcolo degli elementi mobili.
 Art. 7
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 18 ottobre 1995 6 concernente il calcolo degli elementi mobili
-applicabili all’importazione di prodotti agricoli trasformati è abrogata.
+L’ordinanza del 22 dicembre 20043 concernente gli elementi di protezione industriale
+e gli elementi mobili applicabili all’importazione di prodotti agricoli trasformati è
+abrogata.
 Art. 8
 
 Entrata in vigore
 
-La presente ordinanza entra in vigore il 1° febbraio 2005.7
+La presente ordinanza entra in vigore il 1° febbraio 2012.
 
-4
-5
-6
-7
+3
 
 2
 
-Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 1° set. 2010 (RU 2010 3543).
-RS 632.10, All.
-[RU 1995 4798 5214 5692, 1998 1592 art. 2, 1999 303 n. I 7 314 art. 3 1514 art. 2 1517
-n. II 1653 1710 3579 n. II, 2001 2091 all. n. 8]
-Il D d’entrata in vigore è stato oggetto di una Dec. presidenziale del 26 gen. 2005.
-
-Elementi di protezione industriale
-ed elementi mobili applicabili all'importazione di prodotti agricoli trasformati
+[RU 2005 523, 2006 2861, 2010 3543]
 
 632.111.722
 
-Allegato8
+Elementi di protezione industriale e gli elementi mobili
+applicabili all’importazione di prodotti agricoli trasformati
+
+Allegato
 (art. 2 e 5 cpv. 1)
 
 Fr. per
@@ -166,9 +167,8 @@ lordi
 1704.1030
 1704.9010
 1704.9020
+1704.9031
 
-8
-
 10.—
 10.—
 10.—
@@ -193,6 +193,7 @@ lordi
 41.—
 41.—
 41.—
+53.—
 53.—
 53.—
 
@@ -209,11 +210,9 @@ Burro
 Latte scremato in
 polvere
 
-Latte intero in
-polvere
+Latte intero in polvere
 
-Farina di grano
-tenero
+Farina di grano tenero
 
 Mais
 
@@ -285,6 +284,7 @@ Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto fin
 40
 20
 21
+16
 
 80
 80
@@ -301,8 +301,7 @@ Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto fin
 52
 45
 53
-
-Aggiornato dal n. I dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2861).
+40
 
 3
 
@@ -312,7 +311,6 @@ Fr. per
 100 kg
 lordi
 
-1704.9031
 1704.9032
 1704.9041
 1704.9042
@@ -348,7 +346,6 @@ lordi
 
 4
 
-53.—
 1.—
 53.—
 53.—
@@ -395,11 +392,9 @@ Burro
 Latte scremato in
 polvere
 
-Latte intero in
-polvere
+Latte intero in polvere
 
-Farina di grano
-tenero
+Farina di grano tenero
 
 Mais
 
@@ -423,14 +418,12 @@ Tariffa doganale svizzera
 Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto finito
 
 16
-16
 24
 56
 72
 61
 61
 
-40
 10
 80
 60
@@ -536,7 +529,6 @@ lordi
 1901.2091
 1901.2092
 1901.2094
-1901.2095
 
 10.—
 10.—
@@ -566,7 +558,6 @@ lordi
 10.—
 10.—
 10.—
-20.—
 20.—
 20.—
 20.—
@@ -575,10 +566,6 @@ Grasso vegetale
 
 Patate fresche
 
-632.111.722
-
-Uova
-
 Zucchero cristallizzato
 
 Burro
@@ -586,11 +573,9 @@ Burro
 Latte scremato in
 polvere
 
-Latte intero in
-polvere
+Latte intero in polvere
 
-Farina di grano
-tenero
+Farina di grano tenero
 
 Mais
 
@@ -602,15 +587,19 @@ Grano duro
 
 Grano tenero
 
+Elemento di protezione industriale
+
 Voce della
 tariffa
 doganale
 svizzera
 
-Elemento di protezione industriale
+Uova
 
-Elementi di protezione industriale
-ed elementi mobili applicabili all'importazione di prodotti agricoli trasformati
+632.111.722
+
+Elementi di protezione industriale e gli elementi mobili
+applicabili all’importazione di prodotti agricoli trasformati
 
 Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto finito
 
@@ -643,7 +632,6 @@ Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto fin
 52
 50
 50
-55
 55
 
 50
@@ -699,14 +687,12 @@ Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto fin
 50
 22
 12
-6
 
 15
 15
 15
 25
 20
-20
 
 17
 12
@@ -738,7 +724,6 @@ Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto fin
 5
 5
 
-10
 10
 
 5
@@ -749,6 +734,7 @@ Fr. per
 100 kg
 lordi
 
+1901.2095
 1901.2096
 1901.2098
 1901.9011
@@ -780,11 +766,10 @@ lordi
 1901.9094
 1901.9095
 1901.9096
-1902.1110
-1902.1190
 
 6
 
+20.—
 20.—
 20.—
 5.—
@@ -816,8 +801,6 @@ lordi
 20.—
 20.—
 20.—
-3.—
-3.—
 
 Grasso vegetale
 
@@ -832,11 +815,9 @@ Burro
 Latte scremato in
 polvere
 
-Latte intero in
-polvere
+Latte intero in polvere
 
-Farina di grano
-tenero
+Farina di grano tenero
 
 Mais
 
@@ -860,22 +841,26 @@ Tariffa doganale svizzera
 Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto finito
 
 55
+55
 90
 60
 60
 60
 60
 
+6
 3
 
 20
 20
+20
 
 5
 5
 5
 5
 
+10
 10
 2
 2
@@ -927,9 +912,6 @@ Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto fin
 15
 30
 
-145
-30 115
-
 5
 15
 10
@@ -976,8 +958,6 @@ Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto fin
 20
 5
 8
-15
-15
 
 30
 
@@ -985,6 +965,8 @@ Fr. per
 100 kg
 lordi
 
+1902.1110
+1902.1190
 1902.1910
 1902.1990
 1902.2000
@@ -1014,11 +996,9 @@ lordi
 1905.3193
 1905.3194
 1905.3210
-1905.3220
-1905.4010
-1905.4021
-1905.4029
 
+3.—
+3.—
 3.—
 3.—
 44.—
@@ -1048,18 +1028,10 @@ lordi
 60.—
 60.—
 27.—
-60.—
-27.—
-60.—
-60.—
 
 Grasso vegetale
 
 Patate fresche
-
-632.111.722
-
-Uova
 
 Zucchero cristallizzato
 
@@ -1068,11 +1040,9 @@ Burro
 Latte scremato in
 polvere
 
-Latte intero in
-polvere
+Latte intero in polvere
 
-Farina di grano
-tenero
+Farina di grano tenero
 
 Mais
 
@@ -1084,18 +1054,24 @@ Grano duro
 
 Grano tenero
 
+Elemento di protezione industriale
+
 Voce della
 tariffa
 doganale
 svizzera
 
-Elemento di protezione industriale
+Uova
 
-Elementi di protezione industriale
-ed elementi mobili applicabili all'importazione di prodotti agricoli trasformati
+632.111.722
+
+Elementi di protezione industriale e gli elementi mobili
+applicabili all’importazione di prodotti agricoli trasformati
 
 Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto finito
 
+145
+30 115
 160
 30 130
 60
@@ -1105,6 +1081,9 @@ Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto fin
 60
 25
 35
+
+15
+15
 
 5
 
@@ -1153,10 +1132,6 @@ Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto fin
 50
 50
 95
-40
-90
-80
-40
 
 10
 8
@@ -1181,9 +1156,6 @@ Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto fin
 20
 20
 20
-20
-5
-25
 
 15
 
@@ -1194,10 +1166,6 @@ Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto fin
 13
 5
 2.5
-25
-5
-5
-15
 
 7
 
@@ -1207,6 +1175,10 @@ Fr. per
 100 kg
 lordi
 
+1905.3220
+1905.4010
+1905.4021
+1905.4029
 1905.9025
 1905.9029
 1905.9031
@@ -1235,14 +1207,13 @@ lordi
 2007.1000
 2007.9120
 2007.9921
-2007.9929
-2008.1110
-2008.9998
-2101.1211
-2101.1291
 
 8
 
+60.—
+27.—
+60.—
+60.—
 1.—
 1.—
 15.—
@@ -1271,11 +1242,6 @@ lordi
 10.—
 10.—
 10.—
-10.—
-44.—
-10.—
-44.—
-44.—
 
 Grasso vegetale
 
@@ -1290,11 +1256,9 @@ Burro
 Latte scremato in
 polvere
 
-Latte intero in
-polvere
+Latte intero in polvere
 
-Farina di grano
-tenero
+Farina di grano tenero
 
 Mais
 
@@ -1317,6 +1281,10 @@ Tariffa doganale svizzera
 
 Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto finito
 
+40
+90
+80
+40
 105
 95
 110
@@ -1337,6 +1305,16 @@ Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto fin
 16
 
 16
+
+20
+
+25
+5
+5
+15
+
+5
+25
 
 10
 10
@@ -1388,103 +1366,52 @@ Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto fin
 100
 100
 2
+10
+50
+50
 
 2
-
-10
-50
-50
-50
-25
-100
-20
-10
-
-45
-35
-
-15
-10
 
 Fr. per
 100 kg
 lordi
 
-2101.1299
-2101.2011
-2101.2091
-2101.2099
+2007.9929 10.—
+2008.1110 44.—
+2008.9998 10.—
+2101.1211 44.—
+2101.1291 44.—
+2101.1299 44.—
+2101.2011 44.—
+2101.2091 44.—
+2101.2099 44.—
 2104.2000
-2105.0010
-2105.0020
-2105.0030
-2105.0040
-2105.0051
-2105.0052
-2105.0053
-2106.1011
-2106.9021
-2106.9022
-2106.9023
-2106.9040
-2106.9050
-2106.9060
-2106.9061
-2106.9062
-2106.9063
-2106.9064
-2106.9065
-2106.9066
-2106.9067
-2106.9068
-2106.9069
-2106.9071
-2106.9072
-2106.9073
-2106.9074
-2106.9075
-
-44.—
-44.—
-44.—
-44.—
 2.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-44.—
-120.—
-120.—
-120.—
-44.—
-44.—
-44.—
-44.—
-44.—
-44.—
-44.—
-44.—
-44.—
-44.—
-44.—
-44.—
-44.—
-44.—
-44.—
-44.—
-44.—
+2105.0010 10.—
+2105.0020 10.—
+2105.0030 10.—
+2105.0040 10.—
+2105.0051 10.—
+2105.0052 10.—
+2105.0053 10.—
+2106.1011 44.—
+2106.9021 120.—
+2106.9022 120.—
+2106.9023 120.—
+2106.9040 44.—
+2106.9050 44.—
+2106.9060 44.—
+2106.9061 44.—
+2106.9062 44.—
+2106.9063 44.—
+2106.9064 44.—
+2106.9065 44.—
+2106.9066 44.—
+2106.9067 44.—
 
 Grasso vegetale
 
 Patate fresche
-
-632.111.722
-
-Uova
 
 Zucchero cristallizzato
 
@@ -1493,11 +1420,9 @@ Burro
 Latte scremato in
 polvere
 
-Latte intero in
-polvere
+Latte intero in polvere
 
-Farina di grano
-tenero
+Farina di grano tenero
 
 Mais
 
@@ -1509,28 +1434,41 @@ Grano duro
 
 Grano tenero
 
+Elemento di protezione industriale
+
 Voce della
 tariffa
 doganale
 svizzera
 
-Elemento di protezione industriale
+Uova
 
-Elementi di protezione industriale
-ed elementi mobili applicabili all'importazione di prodotti agricoli trasformati
+632.111.722
+
+Elementi di protezione industriale e gli elementi mobili
+applicabili all’importazione di prodotti agricoli trasformati
 
 Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto finito
 
+50
+25
+100
+20
+10
 6
 20
 10
 6
 
+45
+35
 5
 55
 35
 5
 
+15
+10
 10
 
 5
@@ -1581,8 +1519,6 @@ Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto fin
 10
 10
 10
-10
-10
 
 5
 100
@@ -1593,13 +1529,6 @@ Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto fin
 20
 12
 6
-10
-5
-20
-20
-15
-15
-10
 
 5
 
@@ -1611,26 +1540,10 @@ Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto fin
 5
 5
 5
-30
-30
-
-25
-25
-35
-
-6
-6
 
 30
 30
 30
-30
-30
-70
-50
-32
-18
-10
 
 9
 
@@ -1640,6 +1553,13 @@ Fr. per
 100 kg
 lordi
 
+2106.9068
+2106.9069
+2106.9071
+2106.9072
+2106.9073
+2106.9074
+2106.9075
 2106.9076
 2106.9094
 2106.9095
@@ -1652,6 +1572,13 @@ lordi
 
 10
 
+44.—
+44.—
+44.—
+44.—
+44.—
+44.—
+44.—
 44.—
 44.—
 44.—
@@ -1675,11 +1602,9 @@ Burro
 Latte scremato in
 polvere
 
-Latte intero in
-polvere
+Latte intero in polvere
 
-Farina di grano
-tenero
+Farina di grano tenero
 
 Mais
 
@@ -1703,15 +1628,32 @@ Tariffa doganale svizzera
 Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto finito
 
 10
+10
+
+10
+5
+20
+20
+15
+15
+10
+10
 5
 
+30
+30
+
+25
+25
+35
 35
 60
 35
 
 40
 
-5
+6
+6
 
 20
 300
@@ -1719,3 +1661,12 @@ Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto fin
 301
 301
 301
+
+30
+30
+70
+50
+32
+18
+10
+5
