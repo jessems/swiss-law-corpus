@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/391"
 title: "Ordonnance du 21 mai 2008 sur la géologie nationale (OGN)"
 short: "OGN"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/391/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-391-20080701-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/391/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-391-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la géologie nationale
 510.624
 
 (OGN)
-du 21 mai 2008 (Etat le 1er juillet 2008)
+du 21 mai 2008 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 5, 6, 9, al. 2, 12, al. 2, 15, al. 3, 19, al. 1, 26 et 27, al. 3, de la loi
@@ -260,9 +260,9 @@ Art. 10
 
 Prestations officielles
 
-1 Les prestations officielles des services spécialisés en charge de la géologie natio-
+1 Les prestations officielles des services spécialisés en charge de la géologie nationa-
 
-nale sont les suivantes:
+le sont les suivantes:
 a.
 
 les atlas nationaux et les cartes visés à l’art. 23 de l’ordonnance du 21 mai
@@ -383,23 +383,26 @@ Section 5
 
 Organisation
 
-Art. 14
+Art. 149
 
 Commission fédérale de géologie
 
-1 La Commission fédérale de géologie (CFG) est instituée par le Conseil fédéral à la
+1 Le
 
+Conseil fédéral institue une Commission fédérale de géologie (CFG) à la
 demande conjointe du Département fédéral de la défense, de la protection de la
-population et des sports (DDPS) et du Département fédéral de l’environnement, des
-transports, de l’énergie et de la communication (DETEC) en tant que commission
-consultative conformément à l’art. 5, al. 2, de l’ordonnance du 3 juin 1996 sur les
-commissions9. Le Conseil fédéral en nomme le président.
+population et des sports et du Département fédéral de l’environnement, des transports, de l’énergie et de la communication. La CFG est une commission consultative
+au sens de l’art. 8a, al. 2, de l’ordonnance du 25 novembre 1998 sur l’organisation
+du gouvernement et de l’administration10.
 
 8
 9
+10
 
 RS 510.620
-RS 172.31
+Nouvelle teneur selon le ch. I 4.4 de l’O du 9 nov. 2011 (Réexamen des commissions
+extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
+RS 172.010.1
 
 5
 
@@ -407,33 +410,18 @@ RS 172.31
 
 Organisation et administration
 
-2 La CFG accomplit les tâches suivantes:
+2 La CFG conseille le Conseil fédéral et l’administration fédérale sur toutes les
 
-a.
+questions liées à la géologie.
+3 Le Conseil fédéral définit les tâches de la commission dans l’acte d’institution.
 
-émettre des avis concernant des questions géologiques de principe, destinés
-au Conseil fédéral et aux départements de l’administration fédérale;
-
-b.
-
-mettre à disposition des bases géologiques pour des décisions d’importance;
-
-c.
-
-apprécier des expertises géologiques en toute neutralité.
-
-3 Le DDPS règle l’organisation et le fonctionnement de la commission.
-4 L’Office fédéral de topographie assure le secrétariat.
-5 Le DDPS et le DETEC peuvent, par décision conjointe, instituer des sous-com-
-
-missions.
 Art. 15
 
 Organe de coordination
 
 1 Un organe de coordination au sens de l’art. 55 de la loi du 21 mars 1997 sur l’orga-
 
-nisation du gouvernement et de l’administration (LOGA)10 est institué pour la coordination dans le domaine de la géologie nationale.
+nisation du gouvernement et de l’administration (LOGA)11 est institué pour la coordination dans le domaine de la géologie nationale.
 2 Il accomplit les tâches suivantes:
 
 a.
@@ -477,24 +465,27 @@ topographie.
 
 hydrogéologiques relevant de la géologie nationale.
 
-10
-
-6
-
-RS 172.010
-
-Géologie nationale
-
 Art. 17
-
-510.624
 
 Participation du service spécialisé
 
 Si un projet d’un service de la Confédération concerne le sous-sol géologique, ce
 service consulte le service spécialisé en charge de la géologie nationale, conformément à la concentration des procédures d’élaboration des décisions au sens de
-l’art. 62a LOGA11.
+l’art. 62a LOGA12.
+
+11
+12
+
+6
+
+RS 172.010
+RS 172.010
+
+Géologie nationale
+
 Art. 18
+
+510.624
 
 Participation des cantons
 
@@ -523,7 +514,7 @@ Jusqu’à l’entrée en vigueur d’un nouveau règlement régissant les émol
 les géoinformations, mais au plus tard jusqu’au 31 décembre 2009, les émoluments
 perçus pour les prestations de la géologie nationale sont calculés conformément aux
 dispositions de l’ordonnance du 3 juillet 2001 sur les émoluments de l’Office fédéral
-des eaux et de la géologie12 et aux listes de prix de l’Office fédéral de topographie
+des eaux et de la géologie13 et aux listes de prix de l’Office fédéral de topographie
 qui se fondent sur l’ordonnance précitée et qui sont en vigueur à l’entrée en vigueur
 de la présente ordonnance.
 Art. 21
@@ -532,11 +523,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2008.
 
-11
-12
+13
 
-RS 172.010
-RS 721.803
+[RO 2001 2133, 2003 3677, 2006 4705 ch. II 58 4889 annexe 2 ch. 1. RO 2009 6189
+ch. II 5]
 
 7
 
