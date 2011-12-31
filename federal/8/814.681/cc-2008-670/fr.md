@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/670"
 title: "Ordonnance du 26 septembre 2008 relative à la taxe pour l'assainissement des sites contaminés (OTAS)"
 short: "OTAS"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/670/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-670-20090101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/670/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-670-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des sites contaminés
 814.681
 
 (OTAS)
-du 26 septembre 2008 (Etat le 1er janvier 2009)
+du 26 septembre 2008 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 32e, al. 1, 2 et 5, de la loi du 7 octobre 1983 sur la protection
@@ -209,7 +209,8 @@ l’investigation, la surveillance et l’assainissement de sites pollués;
 
 b.
 
-l’investigation, la surveillance et l’assainissement de sites pollués à l’emplacement de stands de tir; et
+l’investigation, la surveillance et l’assainissement de sites pollués à
+l’emplacement de stands de tir; et
 
 c.
 
@@ -408,7 +409,8 @@ les données de base et les éléments essentiels du projet;
 
 c.
 
-une évaluation des autorités indiquant que les mesures respectent l’environnement, sont économiques et tiennent compte de l’évolution technologique;
+une évaluation des autorités indiquant que les mesures respectent
+l’environnement, sont économiques et tiennent compte de l’évolution technologique;
 
 d.
 
@@ -444,29 +446,26 @@ taxe.
 les mesures ont été commencées avant que l’allocation n’ait été accordée,
 l’OFEV peut, en application de l’art. 26, al. 3, 2e phrase, de la loi fédérale du
 5 octobre 1990 sur les aides financières et les indemnités (LSu)5, verser une indemnité:
+a.
 
 5
-6
 
 6
-
-a.
 
 si le coût d’une mesure d’investigation, de surveillance ou d’assainissement
 ne dépasse pas 250 000 francs; ou
 
+RS 616.1
+
+Taxe pour l’assainissement des sites contaminés
+
 b.
+
+814.681
 
 si, pendant le déroulement des travaux ou des mesures selon l’OSites6, de
 nouvelles données sont obtenues sur la pollution du site ou les coûts des
 mesures nécessaires.
-
-RS 616.1
-RS 814.680
-
-Taxe pour l’assainissement des sites contaminés
-
-814.681
 
 4 Si le produit de la taxe ne couvre pas la totalité des moyens financiers nécessaires,
 
@@ -493,25 +492,7 @@ est financé au moyen du produit de la taxe.
 3 Les cantons soutiennent l’OFEV dans l’exécution de la présente ordonnance. En
 
 particulier, ils l’informent immédiatement s’ils constatent que des personnes assujetties ont fourni des informations fausses ou incomplètes.
-Art. 18
-
-Commission spécialisée
-
-1 Une
-
-commission est instaurée pour conseiller l’OFEV lors du traitement des
-demandes d’indemnités.
-
-2 Elle évalue les aspects essentiels des mesures d’investigation, de surveillance et
-
-d’assainissement, du point de vue de leur compatibilité environnementale ainsi que
-de leur faisabilité économique et technique.
-3 La commission se compose de représentants de l’OFEV (deux représentants et le
-
-président), des cantons (quatre représentants) et de l’économie (quatre représentants).
-4 Le DETEC nomme les membres de la commission. L’OFEV les convoque en
-
-fonction des besoins.
+Art. 187
 
 Chapitre 5
 
@@ -530,30 +511,33 @@ Disposition transitoire
 
 entrée en vigueur mais n’ayant pas encore fait l’objet d’une décision exécutoire à
 cette date.
-
-7
-
-814.681
-
-Protection de l’équilibre écologique
-
 2 Sont exemptés de la taxe:
 
 a.
+
+6
+7
 
 les matériaux d’excavation et les déblais de découverte et de percement non
 pollués, qu’ils soient stockés définitivement sur une décharge contrôlée pour
 matériaux inertes en Suisse ou à l’étranger, et ce jusqu’au 31 décembre
 2013;
+RS 814.680
+Abrogé par le ch. I 7.3 de l’O du 9 nov. 2011 (Réexamen des commissions
+extraparlementaires), avec effet au 1er janv. 2012 (RO 2011 5227).
 
+7
+
+814.681
 b.
+
+Art. 21
+
+Protection de l’équilibre écologique
 
 les déchets exportés à l’étranger à des fins de valorisation ou de traitement,
 lorsqu’ils doivent ensuite être stockés définitivement, et ce jusqu’au
 31 décembre 2009.
-
-Art. 21
-
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2009.
@@ -569,47 +553,21 @@ Annexe
 Abrogation et modification du droit en vigueur
 I
 L’ordonnance du 5 avril 2000 relative à la taxe pour l’assainissement des sites
-contaminés7 est abrogée.
+contaminés8 est abrogée.
 II
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
+…9
 
-1. Ordonnance du 10 décembre 1990 sur le traitement des déchets8
-Art. 3, al. 7
-…
-Art. 9, al. 1, let. a
-…
-Art. 16, al. 2, let. f, et al. 3, let. d
-…
-Annexes 1 à 3
-…
-
-7
 8
+9
 
 [RO 2000 1398, 2007 4525 ch. II 6]
-RS 814.600. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
+Les mod. peuvent être consultées au RO 2008 4771.
 
 9
 
 814.681
 
-Protection de l’équilibre écologique
-
-2. Ordonnance du 26 août 1998 sur les sites contaminés9
-Art. 12
-…
-Art. 16
-…
-Art. 19
-…
-Art. 21, al. 1 et 1bis
-…
-Annexes 1 et 3
-…
-
-9
-
 10
 
-RS 814.680
+Protection de l’équilibre écologique
