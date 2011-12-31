@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/882"
 title: "Ordonnance du 27 octobre 2010 sur la protection des végétaux (OPV)"
 short: "OPV"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/882/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-882-20110101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/882/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-882-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection des végétaux
 916.20
 
 (OPV)
-du 27 octobre 2010 (Etat le 1er janvier 2011)
+du 27 octobre 2010 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 148a, al. 3, 149, al. 2, 152, 153, 168, 177 et 180, al. 3,
@@ -7842,7 +7842,7 @@ protégée
 
 Protection des végétaux
 
-Annexe 5
+Annexe 527
 (art. 2, 8 à 10, 15, 25, 29 et 32)
 
 Partie A
@@ -7862,7 +7862,7 @@ Végétaux et produits végétaux.
 Végétaux d’Abies Mill., de Cedrus Trew., de Larix Mill., de Picea A. Dietr.,
 de Pinus L., de Pseudotsuga Carr. et de Tsuga Carr., à l’exception des fruits
 et des semences, originaires de zones délimitées au Portugal au sens de la
-décision 2006/133/CE27
+décision 2006/133/CE28
 
 1.1
 
@@ -7904,7 +7904,10 @@ compris le bois qui n’a pas conservé sa surface ronde naturelle, et
 b. lorsqu’il correspond à l’une des désignations suivantes:
 
 27
+28
 
+Mise à jour selon le ch. 17 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif des
+douanes, en vigueur depuis le 1er janv. 2012 (RO 2011 3331).
 Voir note relative au ch. 3.1 de l’annexe 4, partie A, chap. II.
 
 99
@@ -7917,7 +7920,7 @@ Code SH
 
 4401.10
 4401.22
-ex 4401.30
+ex 4401.39
 4403.10
 ex 4403.99
 
@@ -7937,7 +7940,7 @@ d’autres agents de conservation, même écorcés, désaubiérés
 ou grossièrement équarris
 Bois autres que de conifères, à l’exception des bois tropicaux
 spécifiés à la note de sous-position 1 du chap. 44 du tarif des
-douanes28 et des autres bois tropicaux, des bois de chêne
+douanes29 et des autres bois tropicaux, des bois de chêne
 (Quercus spp.) ou des bois de hêtre (Fagus spp.), bruts,
 même écorcés, désaubiérés ou grossièrement équarris, non
 enduits de peinture, de teinture, de créosote ou d’autres
@@ -7955,8 +7958,8 @@ excédant 6 mm
 1.8
 
 Bois et écorces isolées de conifères (Coniferales) autres que Thuja L.,
-originaires de zones délimitées au Portugal29 au sens de la décision
-2006/133/CE30.
+originaires de zones délimitées au Portugal30 au sens de la décision
+2006/133/CE31.
 
 2.
 
@@ -7966,8 +7969,8 @@ sont préparés et prêts pour la vente au consommateur final, et pour lesquels
 il est garanti que leur production est nettement séparée de celle d’autres
 produits.
 
-28
 29
+30
 
 RS 632.10 annexe
 Pour le bois d’emballage au sens de l’annexe 4, partie A, chap. II, ch. 3.3 et 3.4, le le logo
@@ -7978,7 +7981,7 @@ consulté à l’adresse suivante:
 www.fao.org/docrep/010/a0785f/a0785f00.HTM
 Voir note relative au ch. 3.1 de l'annexe 4, partie A, chap. II.
 
-30
+31
 
 100
 
@@ -8170,8 +8173,8 @@ ex
 
 4401.21
 4401.22
-4401.30
-4401.30
+4401.39
+4401.39
 4403.10
 
 ex
@@ -8518,7 +8521,7 @@ Annexe 10
 Exigences à remplir en matière de traitement et marquage des
 matériaux d’emballage en bois non transformé
 (conformément à la norme internationale pour les mesures phytosanitaires no 15 de
-la FAO31)
+la FAO32)
 
 1
 
@@ -8560,7 +8563,7 @@ La marque doit être placée de façon à être bien visible.
 
 Les couleurs rouge et orange ne peuvent pas être utilisées.
 
-31
+32
 
 Directives pour la réglementation de matériaux d’emballage à base de bois dans le commerce international. Ce document peut être consulté à l’adresse suivante:
 www.fao.org/docrep/010/a0785f/a0785f00.HTM
