@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.41"
 title: "Gesetz über die Pädagogische Hochschule"
 lang: "de"
-version: "2007-08-01"
-source: "https://zh.odat.ch/cc/414.41-058.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/414.41-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22350"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -83,7 +83,7 @@ Voraussetzungen für die Zulassung für die Lehrkräfte der Primarstufe und der 
 
 <sup>2</sup> Wird der Bedarf an Lehrkräften nicht gedeckt, kann der Regierungsrat ein besonderes Aufnahmeverfahren und das Mindestalter für die Zulassung festlegen.[^7]
 
-<sup>3</sup> Der Kanton kann Kurse anbieten, die auf das Aufnahmeverfahren gemäss Ziffer 3 vorbereiten.
+<sup>3</sup> Der Kanton kann Kurse anbieten, die auf das Aufnahmeverfahren gemäss Ziff. 3 vorbereiten.
 
 <sup>4</sup> Die Zulassung zur Pädagogischen Hochschule berechtigt zum Besuch der entsprechenden fachwissenschaftlichen Ausbildung an der Universität.
 
@@ -127,13 +127,7 @@ Voraussetzungen für die Zulassung für die Lehrkräfte der Primarstufe und der 
 
 <sup>2</sup> Die für das Bildungswesen zuständige Direktion kann weitere Lehrdiplome anerkennen, sofern die dazu führenden Ausbildungen in inhaltlicher und qualitativer Hinsicht den zürcherischen Lehrdiplomen entsprechen.[^9]
 
-###### § 13 Entzug des Lehrdiploms
-
-<sup>1</sup> Die für das Bildungswesen zuständige Direktion kann ein im Kanton Zürich verliehenes Lehrdiplom entziehen, wenn eine Lehrkraft ihre Berufspflichten wiederholt oder schwer verletzt oder wenn ihre Vertrauenswürdigkeit in anderer Weise, insbesondere wegen Verurteilung zu einer Freiheitsstrafe infolge eines Verbrechens oder Vergehens, schwer beeinträchtigt erscheint.
-
-<sup>2</sup> Bei einer Lehrkraft mit ausserkantonalem Lehrdiplom kann in diesen Fällen die Zulassung für den Schuldienst im Kanton Zürich, unter Meldung an den Kanton, der das Diplom erteilt hat, verweigert oder entzogen werden.
-
-<sup>3</sup> Entzug und Verweigerung der Zulassung können befristet oder unbefristet erfolgen.
+###### § 13[^10]
 
 ###### § 14 Berufseinführung
 
@@ -203,7 +197,7 @@ Die Pädagogische Hochschule kann Vorbereitungskurse für die Wiederaufnahme der
 
 ###### § 24 Übergangsbestimmung
 
-Der Regierungsrat erlässt für die Einführung des Gesetzes eine Übergangsordnung[^10].
+Der Regierungsrat erlässt für die Einführung des Gesetzes eine Übergangsordnung[^11].
 
 ###### § 25 Aufhebung bisherigen Rechts
 
@@ -218,4 +212,5 @@ Das Lehrerbildungsgesetz vom 24. September 1978 wird aufgehoben.
 [^7]: Eingefügt durch G vom 19. November 2001 (OS 57, 146; ABl 2001, 772). In Kraft seit 1. Juli 2002 (OS 57, 233).
 [^8]: LS 410.4.
 [^9]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Juli 2003 (OS 58, 153).
-[^10]: LS 414.415.
+[^10]: Aufgehoben durch G über die Administrativmassnahmen bei Lehrpersonen an der Volksschule und an den Mittel- und Berufsfachschulen vom 16. Mai 2011 (OS 66, 586; ABl 2010, 2980). In Kraft seit 1. Januar 2012.
+[^11]: LS 414.415.
