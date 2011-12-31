@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 30"
 title: "Loi sur les droits d’enregistrement"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/175222/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/175223/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31401"
 format: "pdf"
 ---
@@ -1119,8 +1119,8 @@ Art. 136 Dispositions relatives au conservateur du registre foncier
 2 Sous réserve des exceptions prévues par la loi, il ne peut accepter aucune réquisition qui ne soit enregistrée ou qui ne résulte pas d’un titre enregistré.
 
 Art. 137 Dispositions relatives au service de surveillance des fondations et des institutions de prévoyance
-1 Le service de l’Etat chargé de la surveillance des fondations et des institutions de prévoyance est tenu d’informer l’administration de l’enregistrement et du timbre de toute libéralité
-faite aux institutions placées sous sa surveillance et ce dans le délai de 10 jours à compter de la date où il en a eu connaissance.
+1 L'autorité cantonale de surveillance des fondations et des institutions de prévoyance est tenue d'informer l'administration de l'enregistrement et du timbre de toute libéralité faite aux
+institutions placées sous sa surveillance et ce dans le délai de 10 jours à compter de la date où elle en a eu connaissance.(57)
 2 Ne font pas l’objet de cette communication, les versements et donations visés à l’article 29, alinéa 5.
 Art. 138 Dispositions relatives aux parties
 1 Les parties sont tenues de faire enregistrer tous les actes et opérations ainsi que les déclarations de transfert et d’autres opérations dont l’enregistrement est obligatoire en application
@@ -1203,8 +1203,8 @@ ou du remplaçant de celui-ci et sous l’autorité du conseiller d’Etat charg
 Art. 152 Dispositions relatives au préposé à l’enregistrement
 1 Dès le dépôt de la pièce à enregistrer ou de la déclaration relative aux opérations soumises à l’enregistrement, le préposé à l’enregistrement doit procéder :
 a) en vue de la perception des droits, au contrôle de la nature et de la valeur des éléments de l’acte ou de l’opération;
-b) à la transcription résumée de l’acte ou de l’opération sur un registre destiné à cet effet; il mentionne le droit afférent à chacune des dispositions donnant lieu à taxation.
 
+b) à la transcription résumée de l’acte ou de l’opération sur un registre destiné à cet effet; il mentionne le droit afférent à chacune des dispositions donnant lieu à taxation.
 Attestation d’enregistrement et de paiement
 
 2 La mention de l’enregistrement est apposée par le préposé à l’enregistrement sur les pièces et déclarations d’opérations. Elle comprend la date de l’enregistrement, le numéro du
@@ -1297,8 +1297,8 @@ Art. 164 Assistance judiciaire
 2 Le greffier verse ces droits à l’administration de l’enregistrement et du timbre, dans le délai prévu par la présente loi.
 Art. 165 Envoi d’un bordereau
 1 L’administration de l’enregistrement et du timbre envoie un bordereau dans les cas où la loi prévoit une telle notification, notamment pour le recouvrement des droits prévus aux
-articles 45, 57, alinéa 5, et 130, ainsi que dans le cas où cette administration le juge nécessaire.
 
+articles 45, 57, alinéa 5, et 130, ainsi que dans le cas où cette administration le juge nécessaire.
 2 Le délai de paiement des droits est de 30 jours au moins à compter de l’envoi du bordereau. Ce dernier indique les modalités de réclamation et de recours.
 3 Dans les cas visés ci-dessus, la mention de l’enregistrement n’est transcrite sur l’acte ou la déclaration d’opération que lorsque la totalité des droits a été acquittée.
 Art. 166 Solidarité
@@ -1383,8 +1383,8 @@ maximum égale au montant de la différence des droits dus par le fait du suppl�
 6 Est passible des mêmes pénalités que l’auteur des actes et omissions mentionnés au présent article, celui qui y incite ou qui intentionnellement ou par négligence y participe ou les
 favorise.
 Art. 176 Dispositions diverses
-1 Les pénalités prévues en cas d’inobservation des délais et en cas de fraude peuvent être cumulées.
 
+1 Les pénalités prévues en cas d’inobservation des délais et en cas de fraude peuvent être cumulées.
 2 Le directeur de l’administration de l’enregistrement et du timbre fixe la quotité des amendes prévues aux articles 174 et 175.
 3 Le recouvrement des amendes a lieu de la même manière que celui des droits d’enregistrement.
 Art. 177 Poursuite pénale
@@ -1473,8 +1473,8 @@ Art. 185 Prescription en matière fiscale
 1 Le droit de l’Etat d’assujettir aux droits d’enregistrement se prescrit par :
 a) 2 ans :
 1° à compter du jour de l’enregistrement de l’acte ou de l’opération, en cas de perception insuffisante à la suite d’une estimation erronée d’un élément de l’acte ou de
-l’opération enregistrée, d’une erreur de calcul ou de taxation, et en outre, en cas de donation, de fausse indication sur les qualités et degrés de parenté,
 
+l’opération enregistrée, d’une erreur de calcul ou de taxation, et en outre, en cas de donation, de fausse indication sur les qualités et degrés de parenté,
 2° à compter du jour de l’enregistrement d’un acte constatant une dette consécutive à une ouverture de crédit, sans égard à la date à laquelle le crédit a été effectivement
 réalisé,
 3° à compter du jour de la cessation d’exploitation en cas de reprise conformément à l’article 17A, alinéa 2, (13)
@@ -1598,6 +1598,7 @@ des personnes physiques, du 27 septembre 2009 » : 27A/2
 55. n.t. : 6/h, 6/n, 10/3, 121/o, 125/c, 125/g, 128/g, 133, 163/6, 173, 183/5;
 a. : 125/d, 180/3
 56. n.t. : rectification selon 7C/1, B 2 05 (chap. III du titre XIX, 134/2, 149/5b, 179 (note), 179/1, 179/2, 179/3, 179/5, 180 (note), 180/1, 184/4)
+57. n.t. : 137/1
 
 29.05.1970
 20.11.1970
@@ -1715,3 +1716,4 @@ a. : 125/d, 180/3
 26.09.2010 01.01.2011
 28.11.2010 01.01.2011
 01.01.2011 01.01.2011
+14.10.2011 01.01.2012
