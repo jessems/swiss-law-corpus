@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2011-10-01"
-source: "https://www.lexfind.ch/tolv/18749/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/18751/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -149,7 +149,7 @@ Gesundheit, der sozialen Arbeit und der bildenden Kunst sowie die
 berufsorientierte Weiterbildung;
 h) die höhere Berufsbildung und die Nachdiplomstudien in Technik und
 Wirtschaft;
-i) den öffentlichen Verkehr;
+i) …
 j) die Energie;
 k) die Beziehungen zu den Freiburgischen Elektrizitätswerken;
 l) die Statistik;
@@ -243,6 +243,7 @@ d) den Natur- und Landschaftsschutz;
 e) die Koordination der Schutzmassnahmen gegen Naturgefahren;
 f) den Wasserbau;
 g) die öffentlichen Sachen des Kantons;
+gbis) die Planung und Lenkung der Mobilität;
 h) die Strassen;
 i) die Strassensignalisation und die Reklamen;
 j) die Gebäude und das Mobiliar des Staates;
@@ -265,13 +266,13 @@ c) die Information und den Zugang zu den Dokumenten;
 cbis)den Datenschutz;
 d) die amtlichen Veröffentlichungen;
 e) den Sprachendienst;
-f) die Koordination der Aussenbeziehungen;
 6
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
 122.0.12
 
+f) die Koordination der Aussenbeziehungen;
 g) die Materialbeschaffung und die Drucksachen;
 h) die Wahlen und Abstimmungen;
 i) die Beglaubigungen;
@@ -300,3 +301,9 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
 7
+
+Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
+
+122.0.12
+
+8

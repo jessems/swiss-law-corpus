@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2011-10-01"
-source: "https://www.lexfind.ch/tolv/18749/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/18751/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -147,7 +147,7 @@ l’enseignement professionnel initial dans les domaines de l’artisanat, de
 l’industrie, du commerce, de la technique, de la santé, du social et des
 arts visuels, ainsi que le perfectionnement professionnel ;
 h) la formation supérieure et postgrade en technique et gestion ;
-i) la politique des transports publics ;
+i) …
 j) l’énergie ;
 k) les relations avec les Entreprises électriques fribourgeoises ;
 l) les statistiques ;
@@ -231,6 +231,7 @@ d) la protection de la nature et du paysage ;
 e) la coordination en matière de protection contre les dangers naturels ;
 f) l’aménagement des cours d’eau ;
 g) le domaine public cantonal ;
+gbis) la gestion de la mobilité ;
 h) les routes ;
 i) la signalisation routière et les réclames ;
 j) les bâtiments et le mobilier de l’Etat ;
@@ -252,13 +253,13 @@ c) l’information et le droit d’accès aux documents ;
 cbis)la protection des données ;
 d) les publications officielles ;
 e) le service des langues ;
-f) la coordination des relations extérieures ;
 6
 
 Attributions des Directions et de la Chancellerie – O
 
 122.0.12
 
+f) la coordination des relations extérieures ;
 g) les achats de matériel et les imprimés ;
 h) les élections et votations ;
 i) les légalisations ;
@@ -280,3 +281,9 @@ Entrée en vigueur
 Cette ordonnance entre en vigueur le 1er janvier 2003.
 
 7
+
+Attributions des Directions et de la Chancellerie – O
+
+122.0.12
+
+8
