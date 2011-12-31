@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "901"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/14055/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/14058/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3393"
 format: "pdf"
 ---
@@ -14,17 +14,22 @@ format: "pdf"
 901
 
 Gesundheitsgesetz (GesG)
+Vom 21. Februar 2008
+
+1
+
+GS 36.0808 – Vademekum dieses Erlasses
+
+Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1, § 110
+und § 111 der Kantonsverfassung vom 17. Mai 1984 2 , beschliesst:
+A.
+
+Allgemeine Bestimmungen
 
 2
 
 901
 
-2
-
-Der Kanton arbeitet beim Vollzug dieses Gesetzes mit dem Bund, mit anderen
-Kantonen, mit den Gemeinden und mit dem grenznahen Ausland zusammen.
-
-Vom 21. Februar 2008 1
 B.
 
 Gesundheitsbehörden
@@ -47,13 +52,17 @@ Qualitätssicherung von technischen Anwendungen.
 
 1
 
-GS 36.0808 – Vademekum dieses Erlasses
+§5
+Gesundheitsdienste
+Gesundheitsdienste der Direktion sind:
+a. der kantonsärztliche Dienst mit der Kantonsärztin oder dem Kantonsarzt;
+b. der kantonszahnärztliche Dienst mit der Kantonszahnärztin oder dem Kantonszahnarzt;
+c. der Kantonsapothekerdienst (Kontrollstelle für Heil- und Betäubungsmittel)
+mit der Kantonsapothekerin oder dem Kantonsapotheker;
+d. der Kantonsveterinärdienst mit der Kantonstierärztin oder dem Kantonstierarzt;
+e. das kantonale Laboratorium mit der Kantonschemikerin oder dem Kantonschemiker.
 
-Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1, § 110
-und § 111 der Kantonsverfassung vom 17. Mai 1984 2 , beschliesst:
-A.
-
-Allgemeine Bestimmungen
+1
 
 §1
 Ziele
@@ -79,18 +88,23 @@ regelmässig darüber.
 3
 Er kann die ambulante Gesundheitsversorgung der Bevölkerung mit geeigneten
 Massnahmen fördern.
-
-§5
-Gesundheitsdienste
-Gesundheitsdienste der Direktion sind:
-a. der kantonsärztliche Dienst mit der Kantonsärztin oder dem Kantonsarzt;
-b. der kantonszahnärztliche Dienst mit der Kantonszahnärztin oder dem Kantonszahnarzt;
-c. der Kantonsapothekerdienst (Kontrollstelle für Heil- und Betäubungsmittel)
-mit der Kantonsapothekerin oder dem Kantonsapotheker;
-d. der Kantonsveterinärdienst mit der Kantonstierärztin oder dem Kantonstierarzt;
-e. das kantonale Laboratorium mit der Kantonschemikerin oder dem Kantonschemiker.
+§3
+Vollzug
+Der Kanton vollzieht dieses Gesetz, sofern nicht ausdrücklich die Gemeinden
+als zuständig erklärt werden.
+2
+Der Kanton arbeitet beim Vollzug dieses Gesetzes mit dem Bund, mit anderen
+Kantonen, mit den Gemeinden und mit dem grenznahen Ausland zusammen.
 
 1
+
+1
+2
+
+Vom Landrat mit Vierfünftelmehr beschlossen (LRV 2007/151). Referendumsfrist unbenützt abgelaufen am 24. April 2008.
+GS 29.276, SGS 100
+
+89 - 1.9.2012
 
 2
 
@@ -105,34 +119,21 @@ b. die Ethikkommission,
 c. die Kommission für Drogenfragen,
 d. die Kommission für stationäre Drogentherapien,
 e. die Fachkommission Psychotherapie,
+f. die Rettungskommission,
+g. die Schulgesundheitskommission,
+h. die Kommission für Gesundheitsförderung und Prävention.
 
 1
 
-§3
-Vollzug
-Der Kanton vollzieht dieses Gesetz, sofern nicht ausdrücklich die Gemeinden
-als zuständig erklärt werden.
-
-1
-
-1
 2
 
-Vom Landrat mit Vierfünftelmehr beschlossen (LRV 2007/151). Referendumsfrist unbenützt abgelaufen am 24. April 2008.
-GS 29.276, SGS 100
-
-82 - 1.1.2009
+Der Regierungsrat ordnet die Zusammensetzung und Tätigkeit der Kommissio-
 
 3
 
 901
 
-f. die Rettungskommission,
-g. die Schulgesundheitskommission,
-h. die Kommission für Gesundheitsförderung und Prävention.
-2
-
-Der Regierungsrat ordnet die Zusammensetzung und Tätigkeit der Kommissionen. Er kann ihnen in ihren Fachbereichen eigenständige Entscheidbefugnisse
+nen. Er kann ihnen in ihren Fachbereichen eigenständige Entscheidbefugnisse
 zuweisen.
 3
 Der Regierungsrat kann gemeinsame Kommissionen mit anderen Kantonen
@@ -144,12 +145,41 @@ I.
 Berufe im Gesundheitswesen
 Bewilligungs- und meldepflichtige Tätigkeiten
 
-4
-
+§7
+Selbständige Tätigkeit
+Jede selbständige Tätigkeit, die auf Grund der für sie erforderlichen Ausbildung
+und Erfahrung in den Fachbereich eines Berufes fällt, der in diesem Gesetz
+geregelt ist, darf nur von Personen erbracht werden, die durch eine Bewilligung
+der Direktion zur Ausübung dieses Berufes berechtigt sind.
+§8
+Tätigkeit mit Mitteln der Telekommunikation
+Eine Bewilligung nach § 7 benötigt auch, wer
+a. Leistungen mit Mitteln der Telekommunikation vom Kanton Basel-Landschaft
+aus anbietet, auch wenn sich die Patientinnen und Patienten nicht im Kanton
+aufhalten;
+b. Dienstleistungen, welche mit Mitteln der Telekommunikation von ausserhalb
+des Kantons Basel-Landschaft angeboten werden, im Kanton an einer Verkaufsstelle oder einer ähnlichen Einrichtung der Öffentlichkeit zugänglich
+macht.
+§9
+Verhältnis zum Sozialversicherungsrecht
+Die Bewilligung ist gesundheitspolizeilicher Natur und berechtigt nur zur Erbringung von Leistungen zu Lasten der Sozialversicherungen, wenn dies vom
+Bundesrecht vorgesehen ist.
+§ 10
+Meldepflichtige Tätigkeiten
+1
+Von der Bewilligungspflicht ausgenommen, jedoch einer Meldepflicht unterstellt
+sind, Personen, die
 a. über eine ausserkantonale oder ausländische Berufsausübungsbewilligung
 verfügen und eine bewilligungspflichtige Tätigkeit in Anwendung des bilateralen Abkommens vom 21. Juni 1999 über die Personenfreizügigkeit während
 höchstens 90 Arbeitstagen pro Kalenderjahr im Kanton Basel-Landschaft
 ausüben.
+
+89 - 1.9.2012
+
+4
+
+901
+
 b. über eine ausserkantonale Berufsausübungsbewilligung verfügen und eine
 bewilligungspflichtige Tätigkeit im Kanton Basel-Landschaft ausüben, ohne
 eine Geschäftsniederlassung zu eröffnen.
@@ -161,43 +191,6 @@ Die für die bewilligungspflichtigen Tätigkeiten der jeweiligen Berufskategorie
 anwendbaren Bestimmungen gelten sinngemäss auch für meldepflichtige Tätigkeiten.
 4
 Der Regierungsrat regelt das Meldeverfahren.
-
-§7
-Selbständige Tätigkeit
-Jede selbständige Tätigkeit, die auf Grund der für sie erforderlichen Ausbildung
-und Erfahrung in den Fachbereich eines Berufes fällt, der in diesem Gesetz
-geregelt ist, darf nur von Personen erbracht werden, die durch eine Bewilligung
-der Direktion zur Ausübung dieses Berufes berechtigt sind.
-
-1
-
-§8
-Tätigkeit mit Mitteln der Telekommunikation
-Eine Bewilligung nach § 7 benötigt auch, wer
-a. Leistungen mit Mitteln der Telekommunikation vom Kanton Basel-Landschaft
-aus anbietet, auch wenn sich die Patientinnen und Patienten nicht im Kanton
-aufhalten;
-b. Dienstleistungen, welche mit Mitteln der Telekommunikation von ausserhalb
-des Kantons Basel-Landschaft angeboten werden, im Kanton an einer Verkaufsstelle oder einer ähnlichen Einrichtung der Öffentlichkeit zugänglich
-macht.
-
-2
-
-§9
-Verhältnis zum Sozialversicherungsrecht
-Die Bewilligung ist gesundheitspolizeilicher Natur und berechtigt nur zur Erbringung von Leistungen zu Lasten der Sozialversicherungen, wenn dies vom
-Bundesrecht vorgesehen ist.
-§ 10
-Meldepflichtige Tätigkeiten
-Von der Bewilligungspflicht ausgenommen, jedoch einer Meldepflicht unterstellt
-sind, Personen, die
-
-1
-
-82 - 1.1.2009
-
-901
-
 § 11
 Unselbständige Tätigkeit
 Einer Bewilligung der Direktion bedürfen:
@@ -206,6 +199,10 @@ und Zahnärzte sowie Tierärztinnen und Tierärzte für die Beschäftigung von
 Stellvertreterinnen und Stellvertretern sowie von Assistentinnen und Assistenten;
 b. Apothekerinnen und Apotheker sowie Drogistinnen und Drogisten für die
 Tätigkeit als Stellvertreterin oder Stellvertreter in einer Apotheke oder Drogerie.
+
+1
+
+2
 
 Stellvertreterinnen und Stellvertreter üben die Tätigkeit während einer zeitlich
 begrenzten Abwesenheit der Bewilligungsinhaberin oder des Bewilligungsinhabers aus. Im Falle des Todes der Bewilligungsinhaberin oder des Bewilligungsinhabers kann deren oder dessen Erben bewilligt werden, die Tätigkeit vorübergehend durch eine Stellvertreterin oder einen Stellvertreter ausüben zu
@@ -219,11 +216,6 @@ seiner Ausbildung her in der Lage sein, die Aufsicht auszuüben.
 Der Regierungsrat erlässt Ausführungsbestimmungen. Er kann dabei die Zahl
 der unselbständig tätigen Personen, welche eine selbstständig tätige Person
 anstellen darf, begrenzen.
-
-5
-
-901
-
 § 12
 
 Gesundheitsschutz bei nicht bewilligungspflichtigen
@@ -232,8 +224,11 @@ Tätigkeiten
 Die Direktion kann auch Personen und Institutionen, die nicht bewilligungspflichtige Tätigkeiten ausüben, beaufsichtigen und die zum Schutz der Gesundheit erforderlichen Massnahmen anordnen.
 2
 Der Regierungsrat kann für solche Tätigkeiten Vorschriften über die Berufsausübung erlassen, wenn dies zum Schutz der Gesundheit erforderlich ist.
+
+5
 II.
 
+901
 Erteilung, Verfall, Entzug und Einschränkung der Bewilligung
 
 § 13
@@ -269,22 +264,14 @@ Entzug oder Einschränkung der Bewilligung
 Die Bewilligung kann entzogen werden, wenn die Voraussetzungen für ihre
 Erteilung nicht mehr gegeben sind oder wenn die Bewilligungsinhaberin oder der
 Bewilligungsinhaber
-
-1
-
-82 - 1.1.2009
-
-6
-
-901
-
 a. schwerwiegend oder wiederholt Berufspflichten verletzt hat,
 b. die berufliche Stellung missbräuchlich ausgenützt hat,
 c. Handlungen vorgenommen hat, die mit ihrer oder seiner Vertrauensstellung
 nicht vereinbar sind.
-2
 
-In weniger schweren Fällen kann die Bewilligung eingeschränkt oder mit Auflagen versehen werden.
+6
+
+901
 
 III.
 
@@ -323,19 +310,17 @@ Bewilligungen und der Anordnung von Disziplinarmassnahme darf die Direktion
 Auskünfte von anderen Gerichts- und Verwaltungsbehörden einholen und den
 zuständigen Behörden des Bundes und anderer Kantone Meldungen erstatten
 und Auskünfte erteilen.
-1
 
 1
 
-SR 811.11
+1
 
-7
+2
 
-901
+In weniger schweren Fällen kann die Bewilligung eingeschränkt oder mit Auflagen versehen werden.
 
 § 18
 Register
-1
 Die Direktion führt ein Register derjenigen Personen, die über eine Bewilligung
 zur Ausübung eines Berufs nach diesem Gesetz verfügen, soweit ein solches
 Register nicht bereits von einer Bundesbehörde geführt wird.
@@ -343,7 +328,20 @@ Register nicht bereits von einer Bundesbehörde geführt wird.
 Die Bewilligungsinhaberinnen und -inhaber haben Änderungen, welche den
 Bewilligungsinhalt betreffen, unverzüglich der Direktion zu melden. Bei einer
 Verletzung der Meldepflicht kann die Direktion eine angemessene Umtriebsgebühr erheben.
+1
+
+1
+
+89 - 1.9.2012
+
+SR 811.11
+
+7
+
+901
+
 3
+
 Das Register kann in geeigneter Form der Öffentlichkeit zugänglich gemacht
 werden.
 4
@@ -355,6 +353,7 @@ Berufsausübung und Berufspflichten
 
 § 19
 Persönliche Berufsausübung
+1
 Die Bewilligungsinhaberin oder der Bewilligungsinhaber hat die bewilligte
 Tätigkeit persönlich und unmittelbar an der Patientin oder am Patienten auszuüben.
 2
@@ -369,33 +368,15 @@ Die delegierte Tätigkeit erfolgt unter der persönlichen Verantwortung und
 fachlichen Aufsicht der Bewilligungsinhaberin oder des Bewilligungsinhabers.
 Diese oder dieser muss von ihrer oder seiner Ausbildung her in der Lage sein,
 die Aufsicht auszuüben.
-1
-
 § 20
 Zweigpraxen
 Die Bewilligungsinhaberin oder der Bewilligungsinhaber kann mit Bewilligung der
 Direktion eine Zweigpraxis führen. Sämtliche Berufspflichten, insbesondere die
 persönliche Berufsausübung und die Teilnahme am Notfalldienst, gelten auch für
 die Zweigpraxis.
-§ 21
-Öffentlichen Apotheken und Drogerien
-1
-Apothekerinnen und Apotheker sowie Drogistinnen und Drogisten haben die
-bewilligte Tätigkeit hauptberuflich und persönlich auszuüben.
-2
-Apothekerinnen und Apotheker dürfen nur eine Apotheke, Drogistinnen und
-Drogisten nur eine Drogerie führen. Sie sind verpflichtet, während der Öffnungszeiten und des Notfalldienstes anwesend zu sein, soweit nicht bei zeitlich be82 - 1.1.2009
 
 8
 
-901
-
-grenzter Abwesenheit eine Stellvertreterin oder ein Stellvertreter mit Bewilligung
-beigezogen wird.
-3
-Die Apothekerin, der Apotheker, die Drogistin oder der Drogist muss sich, wenn
-sie oder er nicht zugleich Eigentümerin oder Eigentümer der Apotheke oder der
-Drogerie ist, die zur fachgerechten und gesetzeskonformen Führung erforderliche Unabhängigkeit vertraglich zusichern lassen.
 § 22
 Schweigepflicht
 Die Inhaberinnen und Inhaber einer Bewilligung und ihre Hilfspersonen wahren
@@ -424,6 +405,7 @@ zuständigen Strafverfolgungsbehörde.
 Von der Meldung darf im Interesse des Behandlungsauftrages abgesehen
 werden, wenn keine Gefahr für Dritte besteht. Ist das Opfer unmündig, ist auf
 jeden Fall die zuständige Vormundschaftsbehörde zu verständigen.
+
 § 24
 Patientendokumentation
 Über jede Patientin oder jeden Patienten ist eine Patientendokumentation zu
@@ -435,18 +417,37 @@ für besondere Informationen vorsehen.
 3
 Bei Aufbewahrung der Patientendokumentation mittels elektronischer Datenverarbeitung müssen die Eintragungen datiert, unabänderbar gespeichert und
 jederzeit abrufbar sein.
+4
+Der Regierungsrat erlässt weitere Vorschriften über die Führung, Aufbewahrung
+und Vernichtung der Patientendokumentation, insbesondere für den Fall einer
+Übergabe oder Schliessung der Praxis oder des Todes der Bewilligungsinhaberin
+oder des Bewilligungsinhabers.
 1
+
+§ 21
+Öffentlichen Apotheken und Drogerien
+1
+Apothekerinnen und Apotheker sowie Drogistinnen und Drogisten haben die
+bewilligte Tätigkeit hauptberuflich und persönlich auszuüben.
+2
+Apothekerinnen und Apotheker dürfen nur eine Apotheke, Drogistinnen und
+Drogisten nur eine Drogerie führen. Sie sind verpflichtet, während der Öffnungszeiten und des Notfalldienstes anwesend zu sein, soweit nicht bei zeitlich begrenzter Abwesenheit eine Stellvertreterin oder ein Stellvertreter mit Bewilligung
+beigezogen wird.
+3
+Die Apothekerin, der Apotheker, die Drogistin oder der Drogist muss sich, wenn
+sie oder er nicht zugleich Eigentümerin oder Eigentümer der Apotheke oder der
+Drogerie ist, die zur fachgerechten und gesetzeskonformen Führung erforderliche Unabhängigkeit vertraglich zusichern lassen.
+
+89 - 1.9.2012
+
+901
 
 9
 
 901
 
-4
+10
 
-Der Regierungsrat erlässt weitere Vorschriften über die Führung, Aufbewahrung
-und Vernichtung der Patientendokumentation, insbesondere für den Fall einer
-Übergabe oder Schliessung der Praxis oder des Todes der Bewilligungsinhaberin
-oder des Bewilligungsinhabers.
 § 25
 Infrastruktur
 Ausrüstung, Einrichtung und Räumlichkeiten müssen den Anforderungen an
@@ -455,34 +456,23 @@ eine sorgfältige Berufsausübung entsprechen.
 Der Regierungsrat kann für einzelne Tätigkeiten besondere Vorschriften über
 die Infrastruktur erlassen.
 
-10
-
-901
-
-2
-
-Der Regierungsrat legt die Tarife für solche Verrichtungen kostendeckend fest.
-Er orientiert sich dabei soweit möglich an den Sozialversicherungstarifen.
-
 VI.
 
+901
 Fachliche Bewilligungsvoraussetzungen
 
 1
 
 § 26
 Werbung
+1
 W erbung für medizinische und pflegerische Dienstleistungen darf nicht irreführend oder aufdringlich sein. Dies gilt auch für Dienstleistungen, die nach diesem
 Gesetz nicht bewilligungspflichtig sind.
 2
 Der Regierungsrat kann Ausführungsbestimmungen erlassen. Er kann dabei
 insbesondere die Verwendung von Diplomen, W eiterbildungstiteln und Schwerpunkttätigkeiten in der W erbung regeln.
-
-1
-
 § 27
 Notfälle, Notfalldienst
-1
 Die Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Tierärztinnen und
 Tierärzte sowie Apothekerinnen und Apotheker sind verpflichtet, in Notfällen Hilfe
 zu leisten.
@@ -499,14 +489,18 @@ beteiligen, auch wenn sie ihrer Berufsorganisation nicht angehören.
 5
 Personen, welche keinen Notfalldienst leisten, können von der Berufsorganisation zur Leistung einer angemessen Entschädigung herangezogen werden, auch
 wenn sie dieser nicht angehören. Die Berufsorganisation erlässt ein entsprechendes Reglement und reicht dieses der Direktion zur Genehmigung ein.
+1
+
 § 28
 Amtliche Verrichtungen
 Ärztinnen und Ärzte, Tierärztinnen und Tierärzte, Apothekerinnen und Apotheker sowie Pflegefachleute können bei Bedarf verpflichtet werden, amtsärztliche,
 amtstierärztliche und andere amtlich angeordnete gesundheitspolizeiliche Verrichtungen vorzunehmen.
-
+2
+Der Regierungsrat legt die Tarife für solche Verrichtungen kostendeckend fest.
+Er orientiert sich dabei soweit möglich an den Sozialversicherungstarifen.
 1
 
-82 - 1.1.2009
+89 - 1.9.2012
 
 § 29
 Universitäre Medizinalberufe
@@ -544,6 +538,10 @@ a. Studienabschluss in Psychologie als Hauptfach oder in einer entsprechenden
 Fächerverbindung an einer schweizerischen oder einer vergleichbaren ausländischen Universität;
 b. ausreichende theoretische Kenntnisse im Gesamtbereich der seelischen
 Störungen;
+c. eine in der Regel insgesamt einjährige praxisorientierte W eiterbildung in
+direktem fachlichem Kontakt mit psychisch kranken Personen, welche den
+Gesamtbereich psychopathologischer Zustände des Erwachsenen- oder des
+Kindes- und Jugendalters umfassen;
 
 1
 
@@ -551,21 +549,23 @@ Störungen;
 
 901
 
-c. eine in der Regel insgesamt einjährige praxisorientierte W eiterbildung in
-direktem fachlichem Kontakt mit psychisch kranken Personen, welche den
-Gesamtbereich psychopathologischer Zustände des Erwachsenen- oder des
-Kindes- und Jugendalters umfassen;
+12
+
 d. eine spezielle Ausbildung in Psychotherapie, welche auf einer wissenschaftlich anerkannten Psychotherapie-Methode basiert, deren Wirksamkeit sich
 über ein breites Anwendungsgebiet erstreckt.
+
+D.
+
 2
 
 Der Regierungsrat regelt die fachlichen Voraussetzungen im Einzelnen.
-3
 Über die Erteilung der Bewilligung entscheidet die Direktion auf Antrag der
 Fachkommission Psychotherapie. Der Regierungsrat regelt das Verfahren.
+
+3
+
 § 33
 Komplementärmedizin
-1
 Die Bewilligung zur selbständigen komplementärmedizinischen Tätigkeit in der
 Human- und Veterinärmedizin wird an Personen erteilt, welche eine kantonale
 Prüfung bestanden haben und eine ausreichende praktische Tätigkeit nachweisen.
@@ -577,6 +577,9 @@ Personen, welche eine genügende Ausbildung abgeschlossen haben, können
 ganz oder teilweise von der Prüfung befreit werden.
 4
 Der Regierungsrat regelt die Einzelheiten.
+
+1
+
 § 34
 Augenoptikerinnen und -optiker
 1
@@ -589,38 +592,17 @@ vierjährige Berufspraxis nach dem Lehrabschluss nachweisen.
 3
 Der Regierungsrat regelt die Befugnisse im Einzelnen und kann Bestimmungen
 über die Berufsausübung erlassen.
-§ 35
-Weitere gesamtschweizerisch anerkannte Gesundheitsberufe
-Die Bewilligung zur selbständigen Tätigkeit in weiteren Gesundheitsberufen,
-namentlich als Medizinische Masseurin oder Masseur, Podologin oder Podologe
-sowie als Dentalhygienikerin oder Dentalhygieniker, wird an Personen erteilt,
-welche über einen gesamtschweizerisch anerkannten Fähigkeitsausweis oder
-ein gesamtschweizerisch anerkanntes Diplom verfügen.
-2
-Der Regierungsrat kann für einzelne Berufe die fachlichen Voraussetzungen für
-
-82 - 1.1.2009
-
-12
 
 901
-
-die Erteilung der Bewilligung näher regeln und Bestimmungen über die Berufsausübung und Befugnisse erlassen.
-
-D.
-
 Institutionen im Gesundheitsbereich
 
-§ 36
-Privatspitäler
-Privatspitäler und Privatkliniken und deren Abteilungen und Disziplinen sind
-fachlich durch Ärztinnen oder Ärzte zu führen, die eine Bewilligung nach diesem
-Gesetz haben.
+§ 361
+Spitäler
+Spitäler und Kliniken sowie deren Abteilungen und Disziplinen sind fachlich
+durch Ärztinnen oder Ärzte zu führen, die eine Bewilligung nach diesem Gesetz
+haben.
 2
-Die Privatspitäler sind berechtigt, Assistentinnen und Assistenten unter der
-Verantwortung der Ärztinnen und Ärzte mit Bewilligung gemäss Absatz 1 zu
-beschäftigen, die mindestens über eine dem schweizerischen Hochschulstudium
-gleichwertige Ausbildung verfügen.
+Die Spitäler sind berechtigt, Assistentinnen und Assistenten unter der Verantwortung der Ärztinnen und Ärzte mit Bewilligung gemäss Absatz 1 zu beschäftigen, die mindestens über eine dem schweizerischen Hochschulstudium gleichwertige Ausbildung verfügen.
 
 1
 
@@ -648,23 +630,51 @@ d. die besonderen fachlichen Voraussetzungen gemäss Abs. 3 erfüllt.
 
 2
 
+§ 35
+Weitere gesamtschweizerisch anerkannte Gesundheitsberufe
+Die Bewilligung zur selbständigen Tätigkeit in weiteren Gesundheitsberufen,
+namentlich als Medizinische Masseurin oder Masseur, Podologin oder Podologe
+sowie als Dentalhygienikerin oder Dentalhygieniker, wird an Personen erteilt,
+welche über einen gesamtschweizerisch anerkannten Fähigkeitsausweis oder
+ein gesamtschweizerisch anerkanntes Diplom verfügen.
+2
+Der Regierungsrat kann für einzelne Berufe die fachlichen Voraussetzungen für
+die Erteilung der Bewilligung näher regeln und Bestimmungen über die Berufsausübung und Befugnisse erlassen.
+
 Die leitende Person muss die fachlichen und persönlichen Voraussetzungen für
 eine Bewilligung zur selbständigen Tätigkeit nach diesem Gesetz erfüllen, welche das Tätigkeitsgebiet der Institution abdeckt;
 3
 Die Bewilligung wird unter folgenden besonderen fachlichen Voraussetzungen
 erteilt:
-
-13
-
-901
-
 a. an Organisationen der spitalexternen Krankenpflege (Spitex), wenn sie die
 Voraussetzungen erfüllen, um Leistungen zu Lasten der obligatorischen
 Krankenpflegeversicherung zu erbringen;
 b. an Geburtshäuser, wenn sie die Voraussetzungen erfüllen, um Leistungen zu
 Lasten der obligatorischen Krankenpflegeversicherung zu erbringen;
+1
+
+89 - 1.9.2012
+
+Fassung vom 17. November 2011 (GS 37.876), in Kraft seit 1. Januar 2012.
+
+13
+
+901
+
 c. an medizinischen Laboratorien und Blutspendedienste, wenn sie die Voraussetzungen erfüllen, um Leistungen zu Lasten der obligatorischen Krankenpflegeversicherung zu erbringen, soweit das Bundesrecht nicht etwas anderes vorsieht;
 d. an Krankentransport- und Rettungsunternehmen, wenn sie gesamtschweizerisch anerkannten Qualitätsanforderungen entsprechen.
+
+14
+
+901
+
+c. allfällige Alternativen zu den beabsichtigten Massnahmen.
+3
+Ist eine vorherige Aufklärung infolge zeitlicher Dringlichkeit nicht möglich, ist sie
+so bald als möglich nachzuholen.
+4
+Eine Aufklärung unterbleibt insoweit, als urteilsfähige Patientinnen oder Patienten sich dagegen aussprechen. Sie bestätigen dies mit ihrer Unterschrift.
+
 4
 
 Im Übrigen gelten die Bestimmungen über die Erteilung und den Entzug der
@@ -673,6 +683,28 @@ Bewilligungen für die Berufsausübung im Gesundheitsbereich sinngemäss.
 E.
 
 Rechte und Pflichten der Patientinnen und Patienten
+
+§ 42
+Einwilligung, urteilsfähige Personen
+Urteilsfähige Patientinnen und Patienten dürfen nur mit deren Einwilligung behandelt werden.
+§ 43 Einwilligung, urteilsunfähige Personen
+Ist die Patientin oder der Patient urteilsunfähig und liegen keine gültigen, in
+urteilsfähigem Zustand getroffenen Anordnungen vor, ist die Einwilligung der
+gesetzlichen Vertretung einzuholen. Die Patientin oder der Patient ist nach
+Möglichkeit anzuhören.
+2
+Ein in urteilsfähigem Zustand geäusserter Wille wird berücksichtigt, wenn er klar
+dokumentiert ist, nicht gegen die Rechtsordnung verstösst und keine Anhaltspunkte dafür bestehen, dass er sich seit seiner Äusserung geändert hat.
+3
+Fehlt eine gesetzliche Vertretung oder kann deren Einwilligung nicht rechtzeitig
+eingeholt werden, ist das objektive Interesse und der mutmassliche W ille der
+Patientin oder des Patienten massgebend.
+4
+Verweigert eine gesetzliche Vertretung die Einwilligung, kann die Ärztin oder
+der Arzt an die Vormundschaftsbehörde gelangen, welche über die Einwilligung
+entscheidet.
+
+1
 
 § 39
 Geltungsbereich
@@ -685,14 +717,33 @@ nach diesem Gesetz.
 Vorbehalten bleiben gesetzlich vorgesehene Zwangsmassnahmen.
 § 40
 Elementare Rechte
-1
 Jede Patientin und jeder Patient hat Anspruch auf Achtung ihrer oder seiner
 W ürde.
 2
 Jede Patientin und jeder Patient hat das Recht auf Information und Selbstbestimmung bezüglich medizinischer und pflegerischer Massnahmen.
+
+1
+
+1
+
+§ 40a
+Information
+Die Patientinnen und Patienten bzw. ihre gesetzlichen Vertreter und die Angehörigen werden in geeigneter und verständlicher W eise über ihre Rechte und
+Pflichten sowie bei stationärer Behandlung über den Spital- oder Heimbetrieb
+und die Hausordnung informiert.
+
+§ 43a 1
+Lehre und Forschung
+Für den Einbezug in Lehrveranstaltungen bedarf es der ausdrücklichen Zustimmung der Patientin oder des Patienten.
+2
+Die Zustimmung zum ordentlichen klinischen Unterricht am Krankenbett wird
+vermutet.
+3
+Für Forschungsvorhaben an Menschen und an Verstorbenen ist die Zustimmung der Ethikkommission einzuholen.
+1
+
 § 41
 Aufklärung
-1
 Die Patientin oder der Patient ist rechtzeitig, angemessen und verständlich
 aufzuklären.
 2
@@ -700,39 +751,70 @@ Die Aufklärung umfasst insbesondere
 a. den Gesundheitszustand und die Diagnose;
 b. die beabsichtigten vorbeugenden, diagnostischen oder therapeutischen
 Massnahmen sowie deren Risiken, Vor- und Nachteile und Kosten;
-c. allfällige Alternativen zu den beabsichtigten Massnahmen.
 
-82 - 1.1.2009
+§ 43b 2
+Obduktionen
+Eine Obduktion kann durchgeführt werden, wenn die verstorbene Person vor
+ihrem Tod im Zustand der Urteilsfähigkeit oder nach ihrem Tod die nächsten
+Angehörigen ausdrücklich eingewilligt haben.
+2
+Vorbehalten bleibt die Anordnung einer Obduktion durch die Strafverfolgungsbehörden zur Aufdeckung strafbarer Handlungen und durch die Direktion zur
 
-14
+1
+
+1
+2
+
+1
+
+Ergänzung vom 17. November 2011 (GS 37.876), in Kraft seit 1. Januar 2012.
+
+89 - 1.9.2012
+
+1
+
+Ergänzung vom 17. November 2011 (GS 37.876), in Kraft seit 1. Januar 2012.
+Ergänzung vom 17. November 2011 (GS 37.876), in Kraft seit 1. Januar 2012.
+
+15
 
 901
 
+16
+
+901
+
+Sicherung der Diagnose, insbesondere bei Verdacht auf eine Krankheit, die eine
+Gefahr für die Allgemeinheit darstellt.
+
+b. medizinisch notwendige Auskünfte an die zuweisenden und nachbehandelnden Ärztinnen und Ärzte sowie an andere Fachpersonen, welche die Behandlung und Betreuung unmittelbar übernehmen.
+
+§ 43c 1
+Besuch
+1
+Bei stationärer Behandlung hat jede Patientin und jeder Patient das Recht,
+Besuch zu empfangen oder sich Besuche zu verbitten.
+2
+Die Besucher haben den Willen der Patientin oder des Patienten zu beachten
+und auf den Spital- oder Heimbetrieb Rücksicht zu nehmen.
+3
+Das Besuchsrecht kann aus medizinischen oder betrieblichen Gründen eingeschränkt werden.
+
 3
 
-Ist eine vorherige Aufklärung infolge zeitlicher Dringlichkeit nicht möglich, ist sie
-so bald als möglich nachzuholen.
+W urden von der Patientin oder vom Patienten keine Personen bezeichnet,
+gelten als Bezugspersonen in erster Linie die Lebenspartnerin oder der Lebenspartner sowie in zweiter Linie die nächsten Verwandten.
 4
-Eine Aufklärung unterbleibt insoweit, als urteilsfähige Patientinnen oder Patienten sich dagegen aussprechen. Sie bestätigen dies mit ihrer Unterschrift.
-§ 42
-Einwilligung, urteilsfähige Personen
-Urteilsfähige Patientinnen und Patienten dürfen nur mit deren Einwilligung behandelt werden.
-§ 43 Einwilligung, urteilsunfähige Personen
-Ist die Patientin oder der Patient urteilsunfähig und liegen keine gültigen, in
-urteilsfähigem Zustand getroffenen Anordnungen vor, ist die Einwilligung der
-gesetzlichen Vertretung einzuholen. Die Patientin oder der Patient ist nach
-Möglichkeit anzuhören.
+Vorbehalten bleiben gesetzliche Auskunftspflichten und -rechte sowie Auskünfte aufgrund einer Entbindung vom Berufsgeheimnis durch die Aufsichtsbehörde.
+§ 46
+Pflichten der Patientinnen und Patienten
+Die Patientinnen und Patienten bemühen sich, zum guten Verlauf ihrer Behandlung beizutragen, indem sie den behandelnden Fachpersonen die erforderlichen Auskünfte erteilen und deren Anordnungen befolgen.
 2
-Ein in urteilsfähigem Zustand geäusserter W ille wird berücksichtigt, wenn er klar
-dokumentiert ist, nicht gegen die Rechtsordnung verstösst und keine Anhaltspunkte dafür bestehen, dass er sich seit seiner Äusserung geändert hat.
+Sie nehmen Rücksicht auf die übrigen Patientinnen und Patienten sowie auf
+das Personal und befolgen die Hausordnung sowie die W eisungen des Personals.
 3
-Fehlt eine gesetzliche Vertretung oder kann deren Einwilligung nicht rechtzeitig
-eingeholt werden, ist das objektive Interesse und der mutmassliche Wille der
-Patientin oder des Patienten massgebend.
-4
-Verweigert eine gesetzliche Vertretung die Einwilligung, kann die Ärztin oder
-der Arzt an die Vormundschaftsbehörde gelangen, welche über die Einwilligung
-entscheidet.
+W er seine Pflichten in schwerwiegender W eise verletzt, kann aus einer Praxis
+oder Institution weggewiesen werden.
 1
 
 § 44
@@ -756,16 +838,31 @@ Der gesetzlichen Vertretung steht das Recht auf Einsicht und Herausgabe nur
 insoweit zu, als die urteilsfähigen Patientinnen und Patienten zustimmen.
 7
 Die Direktion darf ohne Einwilligung der Patientin oder des Patienten in Patientendokumentationen Einsicht nehmen:
-1
-
-15
-
-901
-
 a. im Rahmen eines aufsichtsrechtlichen Verfahrens gegen die Inhaberin oder
 den Inhaber einer Berufsausübungs- oder Betriebsbewilligung;
 b. wenn Massnahmen zur Bekämpfung von übertragbaren Krankheiten geprüft
 werden müssen.
+1
+
+§ 46a 1
+Ausführungsbestimmungen
+Der Regierungsrat erlässt Ausführungsbestimmungen über die Rechte und
+Pflichten der Patientinnen und Patienten.
+§ 47
+Veterinärmedizin
+Im Bereich der Veterinärmedizin werden die Rechte der Tiere im Verhältnis zu
+den behandelnden Fachpersonen durch ihre Halterinnen und Halter ausgeübt.
+
+F.
+
+§ 48
+Bewilligung für die Abgabe von Heilmitteln
+W er Heilmittel in öffentlichen Apotheken, in Praxisapotheken, in Drogerien, in
+öffentlichen und privaten Spitälern, in Heimen und weiteren Betrieben lagert und
+abgibt, bedarf einer Bewilligung der Direktion, sofern nicht das eidgenössische
+Heilmittelinstitut oder eine andere Bundesbehörde für die Bewilligungserteilung
+zuständig ist.
+
 § 45
 Auskünfte
 Auskünfte an Dritte über Patientinnen und Patienten dürfen nur mit deren
@@ -775,62 +872,36 @@ Sofern aus den Umständen nicht auf einen Geheimhaltungswillen der Patientin
 oder des Patienten geschlossen werden muss, wird die Zustimmung vermutet
 für:
 a. Auskünfte an Bezugspersonen;
-b. medizinisch notwendige Auskünfte an die zuweisenden und nachbehandelnden Ärztinnen und Ärzte sowie an andere Fachpersonen, welche die Behandlung und Betreuung unmittelbar übernehmen.
 
 1
 
-3
-
-W urden von der Patientin oder vom Patienten keine Personen bezeichnet,
-gelten als Bezugspersonen in erster Linie die Lebenspartnerin oder der Lebenspartner sowie in zweiter Linie die nächsten Verwandten.
-4
-Vorbehalten bleiben gesetzliche Auskunftspflichten und -rechte sowie Auskünfte aufgrund einer Entbindung vom Berufsgeheimnis durch die Aufsichtsbehörde.
-
-§ 46
-Pflichten der Patientinnen und Patienten
 1
-Die Patientinnen und Patienten bemühen sich, zum guten Verlauf ihrer Behandlung beizutragen, indem sie den behandelnden Fachpersonen die erforderlichen Auskünfte erteilen und deren Anordnungen befolgen.
-2
-Sie nehmen Rücksicht auf die übrigen Patientinnen und Patienten sowie auf
-das Personal und befolgen die Hausordnung sowie die W eisungen des Personals.
-3
-W er seine Pflichten in schwerwiegender W eise verletzt, kann aus einer Praxis
-oder Institution weggewiesen werden.
-§ 47
-Veterinärmedizin
-Im Bereich der Veterinärmedizin werden die Rechte der Tiere im Verhältnis zu
-den behandelnden Fachpersonen durch ihre Halterinnen und Halter ausgeübt.
 
-F.
+1
+
+1
+
+Ergänzung vom 17. November 2011 (GS 37.876), in Kraft seit 1. Januar 2012.
+
+89 - 1.9.2012
 
 Heilmittel
 
-§ 48
-Bewilligung für die Abgabe von Heilmitteln
-W er Heilmittel in öffentlichen Apotheken, in Praxisapotheken, in Drogerien, in
-
-82 - 1.1.2009
-
-16
-
-901
-
-öffentlichen und privaten Spitälern, in Heimen und weiteren Betrieben lagert und
-abgibt, bedarf einer Bewilligung der Direktion, sofern nicht das eidgenössische
-Heilmittelinstitut oder eine andere Bundesbehörde für die Bewilligungserteilung
-zuständig ist.
 § 49
 Weitere Bewilligungen
 Eine Bewilligung der Direktion ist erforderlich:
+Ergänzung vom 17. November 2011 (GS 37.876), in Kraft seit 1. Januar 2012.
+
+17
+
+901
+
 a. für die Herstellung von Arzneimitteln und die Beimischung von Arzneimitteln
 zu Futtermitteln;
 b. für den Versandhandel mit Arzneimitteln, der vom Kanton Basel-Landschaft
 aus betrieben wird;
 c. für die Lagerung von Blut- und Blutprodukten;
 d. für weitere Tätigkeiten, für welche das Bundesrecht eine kantonale Bewilligung vorsieht.
-
-1
-
 2
 
 Vorbehalten bleibt die Zuständigkeit des eidgenössische Heilmittelinstituts oder
@@ -844,18 +915,18 @@ Berufsausübung und der Arzneimittelsicherheit gemäss Heilmittelgesetz1
 genügt;
 b. über das für eine fachgerechte Tätigkeit erforderliche Personal verfügt;
 c. über ein geeignetes Qualitätssicherungssystem verfügt.
-
 2
 
 Der Regierungsrat regelt die fachlichen und betrieblichen Voraussetzungen für
 die Erteilung der Bewilligungen im Einzelnen, soweit sich diese nicht aus dem
 Bundesrecht ergeben, und das Verfahren. Er berücksichtigt dabei insbesondere
-die Arzneimittelsicherheit gemäss Heilmittelgesetz 2 .
+die Arzneimittelsicherheit gemäss Heilmittelgesetz2 .
 3
 Die Direktion kann die Dauer und den Umfang einer Bewilligung einschränken.
 
 § 51
 Kontrollen
+1
 Die Direktion führt periodisch und bei Bedarf Inspektionen der im Heilmittelbereich tätigen Betriebe durch, soweit der Kanton hierfür zuständig ist. Sie kann
 hierzu externe Fachleute beiziehen.
 2
@@ -863,45 +934,33 @@ Der Regierungsrat kann den Beitritt zu einem regionalen Heilmittelinspektorat
 beschliessen.
 3
 Die zuständigen Kontrollorgane haben jederzeit Zutritt zu den bewilligten Betrieben und haben Einsicht zu Daten und Informationen, die sie zur W ahrnehmung
-1
-
+ihrer Aufsichtspflicht benötigen. Sie können entschädigungslos Proben entnehmen.
+§ 52
+Sanktionen
+Die Direktion kann vorschriftswidrige, fehlerhaft hergestellte, verdorbene, unrechtmässig angepriesene oder zur unrechtmässigen Abgabe bestimmte Heilmittel sowie die dazugehörenden Packungen und Behälter oder zu deren Herstellung verwendete Ausgangsstoffe oder Einrichtungen ersatzlos beschlagnahmen und einem legalen Zweck zuführen oder vernichten.
 1
 2
 
 SR 812.21
 SR 812.21
 
-17
-
-901
+89 - 1.9.2012
 
 18
 
-ihrer Aufsichtspflicht benötigen. Sie können entschädigungslos Proben entnehmen.
+901
 
-G.
-
-Öffentliche Gesundheitsaufgaben
-
-I.
-
-Allgemeine Bestimmungen
-
-§ 52
-Sanktionen
-Die Direktion kann vorschriftswidrige, fehlerhaft hergestellte, verdorbene, unrechtmässig angepriesene oder zur unrechtmässigen Abgabe bestimmte Heilmittel sowie die dazugehörenden Packungen und Behälter oder zu deren Herstellung verwendete Ausgangsstoffe oder Einrichtungen ersatzlos beschlagnahmen und einem legalen Zweck zuführen oder vernichten.
 § 53
 Bewilligungsentzug
+1
 Die Bewilligungen können entzogen werden, wenn die Voraussetzungen für
 ihre Erteilung nicht mehr vorliegen.
 2
 Der Entzug kann für die ganze oder einen Teil der Tätigkeit und auf bestimmte
 oder unbestimmte Zeit erfolgen.
-
-1
-
 § 54
 Heilmittelabgabe im ambulanten Bereich
+1
 Ärztinnen und Ärzte, Chiropraktorinnen und Chiropraktoren, Zahnärztinnen und
 Zahnärzte sowie Tierärztinnen und Tierärzte sind im Rahmen ihrer Befugnis
 berechtigt, Heilmittel an ihre Patienten abzugeben, sofern sie über eine Bewilligung nach § 48 verfügen.
@@ -915,8 +974,6 @@ ist. Die Direktion kann solche Vereinbarungen allgemeinverbindlich erklären.
 4
 Vorbehalten bleiben die direkte Anwendung und die Abgabe von Heilmitteln in
 Notfällen.
-1
-
 § 55
 Heilmittelabgabe in Spitälern, Kliniken und Heimen
 Die Apotheken der öffentlichen und privaten Spitäler, Kliniken und Heime sind
@@ -927,16 +984,20 @@ Niedergelassenen Ärztinnen und Ärzten, Belegärztinnen und Belegärzten sowie
 konsiliarisch tätigen Ärztinnen und Ärzten ist die direkte Abgabe von Heilmitteln
 an die stationären Patientinnen und Patienten in Spitälern, Kliniken und Heimen
 untersagt. Der Regierungsrat kann Ausnahmen vorsehen.
-
 1
 
 § 56
 Ausführungsbestimmungen
 Der Regierungsrat erlässt Ausführungsbestimmungen zu diesem Abschnitt sowie
 zur eidgenössischen Heilmittelgesetzgebung.
-82 - 1.1.2009
 
-901
+G.
+
+Öffentliche Gesundheitsaufgaben
+
+I.
+
+Allgemeine Bestimmungen
 
 § 57
 
@@ -945,28 +1006,37 @@ Leistungserbringer
 1
 Die mit öffentlichen Gesundheitsaufgaben betrauten Privaten stehen unter
 staatlicher Aufsicht.
+
+19
+
+901
+
 2
+
 Für sie gelten hinsichtlich Melde- und Schweigepflicht und Haftung die gleichen
 Bestimmungen wie für die Mitarbeitenden des Kantons oder der Gemeinden.
 3
 Der Staat hat ihnen gegenüber ein Rückgriffsrecht. Zur Deckung ihrer Haftung
 haben die Privaten eine Haftpflichtversicherung abzuschliessen.
 
+20
+
+qualifiziertes Personal ein. Sie können diese Aufgabe an eine geeignete Institution übertragen. Der Regierungsrat regelt die Einzelheiten.
+
+III.
 II.
 
 Gesundheitsförderung und Prävention
 
 § 58
 Aufgaben des Kantons
+1
 Die kantonale Gesundheitsförderung und Prävention hat folgende Aufgaben:
 a. sie unterstützt die Behörden von Kanton und Gemeinden sowie private
 Organisationen und Fachleute darin, im Rahmen ihrer Tätigkeiten die Gesundheit der Einwohnerinnen und Einwohner zu verbessern und Lebensbedingungen zu schaffen, die der Gesundheit zuträglich sind;
 b. sie unterstützt die Menschen darin, für sich selbst und für andere zu sorgen
 und selber Entscheidungen über die eigenen Lebensumstände zu fällen;
 c. sie fördert Massnahmen, die Kindern und Jugendlichen ein gesundes Aufwachsen ermöglichen und die Eltern in ihrer Erziehungsaufgabe begleiten.
-
-1
-
 2
 
 Der Kanton erfüllt diese Aufgaben durch:
@@ -981,17 +1051,12 @@ d. Koordination und Vernetzung der Aktivitäten im Bereich Gesundheitsförderung
 Aufgaben der Gemeinden
 Die Gemeinden sorgen für Gesundheitsförderung und Prävention in ihrem
 Zuständigkeitsbereich.
+2
+Sie koordinieren Angebote, Aktivitäten und Projekte auf kommunaler Ebene und
+arbeiten mit dem Kanton zusammen.
 
 1
 
-19
-
-901
-
-2
-
-Sie koordinieren Angebote, Aktivitäten und Projekte auf kommunaler Ebene und
-arbeiten mit dem Kanton zusammen.
 § 60
 Mütter- und Väterberatung
 1
@@ -1001,33 +1066,6 @@ geistigen Entwicklung ihres Kindes in den ersten Lebensjahren und stärkt sie
 dabei in ihrer Aufgabe als Mutter und Vater.
 2
 Die Gemeinden sorgen für die Mütter- und Väterberatung und stellen dazu
-qualifiziertes Personal ein. Sie können diese Aufgabe an eine geeignete Institution übertragen. Der Regierungsrat regelt die Einzelheiten.
-
-III.
-
-20
-
-901
-
-§ 64
-Impfungen
-Der Kanton fördert die vom Bund empfohlenen Impfungen.
-2
-Der Regierungsrat kann Impfungen für obligatorisch erklären, soweit dies vom
-Bundesrecht vorgesehen ist.
-
-1
-
-§ 65
-Erregerfördernde Betriebe und Anlagen
-Für Betriebe und Anlagen, die das W achstum und die Verbreitung von Krankheitserregern fördern oder die für die Öffentlichkeit gesundheitsgefährdend sein
-könnten, kann der Regierungsrat eine Melde- und Kontrollpflicht einführen und
-Betriebsstandards erlassen.
-2
-Ergeben die Kontrollen eine wahrscheinliche Gefährdung durch Krankheitserreger, können zu deren Beseitigung Sanierungsmassnahmen angeordnet
-werden.
-
-1
 
 Bekämpfung übertragbarer Krankheiten des Menschen
 
@@ -1058,13 +1096,46 @@ Massnahmen einen Erwerbsausfall, so kann ihnen der Kanton eine Entschädigung au
 3
 Angeordnete mikrobiologische und serologische Untersuchungen gehen zu
 Lasten des Kantons, sofern es sich nicht um Pflichtleistungen der Krankenversicherung handelt.
+1
 
+§ 64
+Impfungen
+Der Kanton fördert die vom Bund empfohlenen Impfungen.
+2
+Der Regierungsrat kann Impfungen für obligatorisch erklären, soweit dies vom
+Bundesrecht vorgesehen ist.
+
+1
+
+§ 65
+Erregerfördernde Betriebe und Anlagen
+Für Betriebe und Anlagen, die das W achstum und die Verbreitung von Krankheitserregern fördern oder die für die Öffentlichkeit gesundheitsgefährdend sein
+
+1
+
+1
+
+89 - 1.9.2012
+
+901
+
+EG ZGB GS 36.153, SGS 211
+
+21
+
+901
+
+könnten, kann der Regierungsrat eine Melde- und Kontrollpflicht einführen und
+Betriebsstandards erlassen.
+2
+Ergeben die Kontrollen eine wahrscheinliche Gefährdung durch Krankheitserreger, können zu deren Beseitigung Sanierungsmassnahmen angeordnet
+werden.
 § 66
 Bäder und ähnliche Anlagen
 Der Kanton kontrolliert die öffentlich oder einem grösseren Personenkreis
 zugänglichen Schwimmbäder, Saunen, Solarien und ähnliche Anlagen.
 2
-Der Kanton überwacht dabei Hygiene, Wasseraufbereitung und W asserqualität
+Der Kanton überwacht dabei Hygiene, W asseraufbereitung und W asserqualität
 nach den allgemein anerkannten Normen. Er trifft bei Mängeln die notwendigen
 Massnahmen.
 3
@@ -1073,27 +1144,16 @@ deren Dokumentation. Sie haben Gesundheitsgefährdungen unverzüglich den
 zuständigen Behörden zu melden.
 4
 Sie tragen die Kosten der Analysen unabhängig vom Resultat.
-
 1
 
 § 67
 Badewasserqualität
+1
 Der Kanton kontrolliert die W asserqualität der Oberflächengewässer, die von
 der Öffentlichkeit zum Baden genutzt werden.
 2
 Er orientiert die Bevölkerung über die W asserqualität, kann Empfehlungen
 abgeben und das Baden verbieten.
-
-1
-
-1
-
-1
-
-EG ZGB GS 36.153, SGS 211
-
-82 - 1.1.2009
-
 § 68
 Aufgaben der Gemeinden im Infektionsschutz
 1
@@ -1103,15 +1163,64 @@ der zur Bekämpfung von Infektionen angeordneten Massnahmen.
 Sie sind zuständig für Kontrollen und Massnahmen im Zusammenhang mit
 wohnungshygienischen Problemen.
 
-21
 IV.
 
-901
 Therapien gegen Alkohol- und Drogensucht
+
+§ 69
+Alkoholtherapien
+Der Kanton bietet ambulante Therapien für alkoholkranke Personen an. Dies
+umfasst Frühkontakte zu alkoholkranken oder -gefährdeten Personen sowie
+Beratung, Begleitung und Stützung alkoholkranker Personen und ihrer Bezugspersonen.
+2
+Er bietet alkoholkranken Personen, die sich einer stationären Therapie unterziehen, sowie ihren Bezugspersonen Beratung, Begleitung und Stützung an.
+3
+Der Kanton kann diese Aufgaben aussenstehenden Fachstellen übertragen.
+
+1
+
+89 - 1.9.2012
 
 22
 
 901
+
+Die Personen dieser Fachstellen unterstehen der Schweigepflicht nach diesem
+Gesetz.
+§ 70
+Drogentherapien
+1
+Der Kanton bietet ambulante Therapien für drogenkranke Personen an.
+2
+Kanton und Gemeinden richten Unterstützungen für stationäre Therapien
+drogenkranker Personen aus. Die Einzelheiten richten sich nach der Sozialhilfegesetzgebung.
+
+V.
+
+Besondere Aufgaben des Kantons
+
+§ 71
+
+Kantonsbeiträge an gemeinnützige, im Gesundheitsbereich
+tätige Institutionen
+Der Kanton kann gemeinnützigen Institutionen, die sich auf kantonaler oder
+interkantonaler Ebene mit dem Gesundheitswesen befassen, Beiträge leisten.
+§ 72
+Rettungstransporte
+Der Regierungsrat unterteilt den Kanton für die Rettungstransporte in Einsatzgebiete. Er berücksichtigt dabei die Anfahrtszeiten der Rettungsmittel.
+2
+W o kantonseigene Rettungsmittel fehlen, kann die Direktion den Einsatz anderer Rettungsinstitutionen vorsehen und mit diesen Leistungsvereinbarungen
+abschliessen.
+
+1
+
+§ 73
+Krankentransporte
+Krankentransporte dürfen durch Krankentransportunternehmen mit Betriebsbewilligung nach diesem Gesetz durchgeführt werden.
+2
+Ausserkantonale Krankentransportunternehmen haben ihre Tätigkeit im Kanton
+Basel-Landschaft der Direktion anzuzeigen und unterstehen ihrer Aufsicht.
+1
 
 § 74
 Leichentransporte
@@ -1124,67 +1233,14 @@ Der Regierungsrat erlässt Ausführungsbestimmungen und unterteilt den Kanton
 in Einsatzgebiete.
 1
 
-§ 69
-Alkoholtherapien
-Der Kanton bietet ambulante Therapien für alkoholkranke Personen an. Dies
-umfasst Frühkontakte zu alkoholkranken oder -gefährdeten Personen sowie
-Beratung, Begleitung und Stützung alkoholkranker Personen und ihrer Bezugspersonen.
-2
-Er bietet alkoholkranken Personen, die sich einer stationären Therapie unterziehen, sowie ihren Bezugspersonen Beratung, Begleitung und Stützung an.
-3
-Der Kanton kann diese Aufgaben aussenstehenden Fachstellen übertragen.
-Die Personen dieser Fachstellen unterstehen der Schweigepflicht nach diesem
-Gesetz.
-
-1
-
 § 75
 Pilzkontrollkurse
 Der Kanton führt periodisch Kurse für die kommunalen Pilzkontrolleurinnen und Pilzkontrolleure durch.
 
-§ 70
-Drogentherapien
-1
-Der Kanton bietet ambulante Therapien für drogenkranke Personen an.
-2
-Kanton und Gemeinden richten Unterstützungen für stationäre Therapien
-drogenkranker Personen aus. Die Einzelheiten richten sich nach der Sozialhilfegesetzgebung.
-
+23
 VI.
 
-V.
-
-§ 77
-Überkantonale Zusammenarbeit
-Die Direktion stellt die Koordination mit den Behörden des Bundes, der Nachbarkantone, der Gemeinden und des grenznahen Auslandes bei der Vorbereitung
-auf und der Bewältigung von Katastrophen und Notlagen sicher. Sie bezeichnet
-die zuständige Person für die Belange des Koordinierten Sanitätsdienstes.
-
-Besondere Aufgaben des Kantons
-
-§ 71
-
-Kantonsbeiträge an gemeinnützige, im Gesundheitsbereich
-tätige Institutionen
-Der Kanton kann gemeinnützigen Institutionen, die sich auf kantonaler oder
-interkantonaler Ebene mit dem Gesundheitswesen befassen, Beiträge leisten.
-§ 72
-Rettungstransporte
-1
-Der Regierungsrat unterteilt den Kanton für die Rettungstransporte in Einsatzgebiete. Er berücksichtigt dabei die Anfahrtszeiten der Rettungsmittel.
-2
-W o kantonseigene Rettungsmittel fehlen, kann die Direktion den Einsatz anderer Rettungsinstitutionen vorsehen und mit diesen Leistungsvereinbarungen
-abschliessen.
-§ 73
-Krankentransporte
-1
-Krankentransporte dürfen durch Krankentransportunternehmen mit Betriebsbewilligung nach diesem Gesetz durchgeführt werden.
-2
-Ausserkantonale Krankentransportunternehmen haben ihre Tätigkeit im Kanton
-Basel-Landschaft der Direktion anzuzeigen und unterstehen ihrer Aufsicht.
-
-82 - 1.1.2009
-
+901
 Katastrophen und Notlagen
 
 § 76
@@ -1192,7 +1248,11 @@ Planung
 Der Kanton berücksichtigt bei der Gesundheitsplanung die Sicherstellung der
 medizinischen Versorgung in Katastrophen und Notlagen. Die Direktion arbeitet
 dabei mit den Partnerorganisationen des Bevölkerungsschutzes zusammen.
-
+§ 77
+Überkantonale Zusammenarbeit
+Die Direktion stellt die Koordination mit den Behörden des Bundes, der Nachbarkantone, der Gemeinden und des grenznahen Auslandes bei der Vorbereitung
+auf und der Bewältigung von Katastrophen und Notlagen sicher. Sie bezeichnet
+die zuständige Person für die Belange des Koordinierten Sanitätsdienstes.
 § 78
 Kantonale Führungsstäbe
 In Katastrophen und Notlagen vollziehen die Gesundheitsbehörden die W eisungen der kantonalen Führungsstäbe.
@@ -1201,40 +1261,17 @@ VII.
 
 Besondere Aufgaben der Gemeinden
 
-§ 79
-Spitex
-1
-Die Gemeinden stellen die Koordination und das Angebot der spitalexternen
-Haus- und Krankenpflege (Spitex) sicher. Sie tragen die daraus entstehenden
-Kosten nach Abzug der Beiträge Dritter und eines angemessenen Anteils der
-Leistungsbezüger.
-2
-Das Spitex-Angebot umfasst mindestens die Leistungen, welche durch die
-Sozialversicherungen als Pflichtleistungen vergütet werden, die erforderlichen
-
-23
+24
 
 901
 
-Hauswirtschaftsleistungen, die Betreuungsangebote, die Mahlzeitendienste
-sowie die Tages- und Nachtangebote.
-3
-Der Regierungsrat erlässt unter Mitwirkung der Gemeinden die erforderlichen
-Standards für eine kantonsweit einheitliche Qualitätssicherung. Er kann diesbezüglich bereits bestehende Qualitätsstandards von Fachorganisationen als
-verbindlich erklären.
-4
-Die Gemeinden vollziehen die Übergangsbestimmung zu Art. 101bis gemäss
-Ziffer 24 des Bundesgesetzes vom 6. Oktober 2006 1 über die Schaffung und die
-Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) und tragen die daraus entstehenden Kosten.
 § 80
 Lokale Gesundheitspolizei
+1
 Die Gemeinden sind für die lokale Gesundheitspolizei zuständig.
 2
 Bei öffentlichen Anlässen auf ihrem Gebiet setzen sie beim Veranstalter eine
 ausreichende Hygiene und medizinische Versorgung durch.
-
-1
-
 § 81
 Kommunale Pilzkontrolle
 Die Gemeinden betreiben einzeln oder gemeinsam eine Pilzkontrollstelle für
@@ -1246,40 +1283,58 @@ Schlussbestimmungen
 
 § 82
 Strafbestimmungen
-1
 Mit Busse wird bestraft, wer:
 a. eine nach diesem Gesetz bewilligungspflichtige Tätigkeit ausübt, ohne im
 Besitz der entsprechenden Bewilligung zu sein;
 b. eine nach diesem Gesetz anzeigepflichtige Tätigkeit ausübt, ohne die entsprechende Anzeige vorzunehmen;
 c. diesem Gesetz oder den auf ihm beruhenden Erlassen in anderer W eise
 zuwiderhandelt.
-2
-
-Mit Busse bis 100'000 Franken wird bestraft, wer einen Tatbestand nach Absatz
-1 erfüllt und dabei gewerbsmässig handelt oder die Gesundheit von Menschen
-gefährdet.
-§ 83
-Gebühren
-Für die Erteilung von Bewilligungen, die Durchführung von Kontrollen, Prüfungen und Inspektionen sowie für weitere Amtshandlungen aufgrund dieses Gesetzes werden kostendeckende Gebühren erhoben.
 
 1
+
+2
+
+§ 79
+Spitex
+1
+Die Gemeinden stellen die Koordination und das Angebot der spitalexternen
+Haus- und Krankenpflege (Spitex) sicher. Sie tragen die daraus entstehenden
+Kosten nach Abzug der Beiträge Dritter und eines angemessenen Anteils der
+Leistungsbezüger.
+2
+Das Spitex-Angebot umfasst mindestens die Leistungen, welche durch die
+Sozialversicherungen als Pflichtleistungen vergütet werden, die erforderlichen
+Hauswirtschaftsleistungen, die Betreuungsangebote, die Mahlzeitendienste
+sowie die Tages- und Nachtangebote.
+3
+Der Regierungsrat erlässt unter Mitwirkung der Gemeinden die erforderlichen
+Standards für eine kantonsweit einheitliche Qualitätssicherung. Er kann diesbezüglich bereits bestehende Qualitätsstandards von Fachorganisationen als
+verbindlich erklären.
+4
+Die Gemeinden vollziehen die Übergangsbestimmung zu Art. 101bis gemäss
+Ziffer 24 des Bundesgesetzes vom 6. Oktober 2006 1 über die Schaffung und die
+Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) und tragen die daraus entstehenden Kosten.
 
 1
 
 Bbl 2006 8341
 
-82 - 1.1.2009
+89 - 1.9.2012
 
-24
+Mit Busse bis 100'000 Franken wird bestraft, wer einen Tatbestand nach Absatz
+1 erfüllt und dabei gewerbsmässig handelt oder die Gesundheit von Menschen
+gefährdet.
 
-901
-
+§ 83
+Gebühren
+Für die Erteilung von Bewilligungen, die Durchführung von Kontrollen, Prüfungen und Inspektionen sowie für weitere Amtshandlungen aufgrund dieses Gesetzes werden kostendeckende Gebühren erhoben.
 2
-
 Für die Durchführung von Prüfungen werden Gebühren bis 3'000 Franken
 erhoben.
 3
 Der Regierungsrat erlässt eine Gebührenverordnung.
+1
+
 § 84
 Sofortige Vollstreckbarkeit bestimmter Verfügungen
 Verfügungen und Entscheide, welche die Abwendung einer unmittelbaren
@@ -1290,6 +1345,10 @@ W irkung zu. Auf Gesuch hin kann die Beschwerdeinstanz bei Vorliegen besonderer 
 wenn das Interesse des Gesundheitsschutzes nicht entgegensteht.
 
 1
+
+25
+
+901
 
 § 85
 
@@ -1302,6 +1361,26 @@ Kosten von Haus- und Heimgeburten.
 § 86
 Änderung des Spitalgesetzes
 Das Spitalgesetz vom 24. Juni 1976 2 wird wie folgt geändert: ...3
+
+Vademekum
+Erlasstitel
+
+Gesundheitsgesetz (GesG)
+
+SGS-Nr.
+
+901
+
+GS-Nr.
+
+36.0808
+
+Erlassdatum 21. Februar 2008
+In Kraft seit
+
+1. Januar 2009
+
+> Übersicht Systematische Gesetzessammlung des Kantons BL
 § 87
 Änderung des Umweltschutzgesetzes
 Das Umweltschutzgesetz vom 27. Februar 1991 4 wird wie folgt geändert: ...5
@@ -1332,25 +1411,8 @@ GS 25.379, SGS 901
 GS 28.499, SGS 961.1
 Vom Regierungsrat am 18. November 2008 auf den 1. Januar 2009 in Kraft gesetzt.
 
-Vademekum
-Erlasstitel
+89 - 1.9.2012
 
-Gesundheitsgesetz (GesG)
-
-SGS-Nr.
-
-901
-
-GS-Nr.
-
-36.0808
-
-Erlassdatum 21. Februar 2008
-In Kraft seit
-
-1. Januar 2009
-
-> Übersicht Systematische Gesetzessammlung des Kantons BL
 Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
 woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
 sind. > Mehr
@@ -1362,3 +1424,11 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+17.11.2011
+
+37.867
+
+01.01.2012
+
+wg. Spitalgesetz
