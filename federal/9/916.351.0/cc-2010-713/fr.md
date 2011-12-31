@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/713"
 title: "Ordonnance du 20 octobre 2010 sur le contrôle du lait (OCL)"
 short: "OCL"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-713-20110101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-713-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le contrôle du lait
 916.351.0
 
 (OCL)
-du 20 octobre 2010 (Etat le 1er janvier 2011)
+du 20 octobre 2010 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 15, al. 3, et 37, al. 1 de la loi du 9 octobre 1992 sur les denrées
@@ -242,14 +242,15 @@ les règles applicables aux médicaments sont respectées.
 3 En cas de soupçon qu’une bête ne remplit pas les exigences sanitaires ou les règles
 
 relatives aux médicaments, la bête sera examinée par un vétérinaire.
-4 Les cantons peuvent déléguer les inspections à des services accrédités conformé-
+4 Les cantons peuvent déléguer les contrôles à des services accrédités conformément
 
-ment à la norme ISO/IEC 17020 «Critères généraux pour le fonctionnement de
-différents types d’organismes procédant à l’inspection»5 et à l’ordonnance du
-17 juin 1996 sur l’accréditation et la désignation6.
-5 La saisie des données relatives aux contrôles ainsi que la fréquence des inspections
+à la norme ISO/IEC 17020 «Critères généraux pour le fonctionnement de différents
+types d’organismes procédant à l’inspection»5 et à l’ordonnance du 17 juin 1996 sur
+l’accréditation et la désignation6.7
+5 La fréquence, la coordination des contrôles et l’enregistrement des données relati-
 
-sont réglées dans l’ordonnance du 14 novembre 2007 sur la coordination des inspections7.
+ves aux contrôles sont régis par l’ordonnance du 26 octobre 2011 sur la coordination
+des contrôles8.9
 
 Section 5
 
@@ -263,22 +264,24 @@ a.
 
 4
 5
-
 6
 7
+8
+9
 
 4
 
 à la troisième contestation du nombre de germes dans le lait de vache
 (moyenne des résultats mensuels) en l’espace de quatre mois d’analyses;
-
 RS 946.512
-Le texte de cette norme est disponible auprès de l’Association suisse de normalisation,
+Le texte de cette norme peut être obtenu auprès de l’Association suisse de normalisation,
 Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
-La norme peut également être consultée gratuitement à l’Office vétérinaire fédéral,
-3003 Berne.
 RS 946.512
+Nouvelle teneur selon le ch. 8 de l’annexe 2 à l’O du 26 oct. 2011 sur la coordination des
+contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
 RS 910.15
+Nouvelle teneur selon le ch. 8 de l’annexe 2 à l’O du 26 oct. 2011 sur la coordination des
+contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
 
 916.351.0
 
@@ -310,13 +313,13 @@ Art. 17
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 23 novembre 2005 sur la qualité du lait8 est abrogée.
+L’ordonnance du 23 novembre 2005 sur la qualité du lait10 est abrogée.
 Art. 18
 
 Modification du droit en vigueur
 
 Les ordonnances suivantes sont modifiées comme suit:
-...9
+...11
 Art. 19
 
 Disposition transitoire
@@ -330,12 +333,12 @@ Entrée en vigueur
 1 La présente ordonnance entre en vigueur le 1er janvier 2011 sous réserve de l’al. 2.
 2 L’art. 11, al. 1 à 3, entre en vigueur le 1er janvier 2015.
 
-8
-9
+10
+11
 
 [RO 2005 5567, 2006 4863 5217 annexe ch. 5, 2007 6167 annexe ch. 2, 2008 565,
 2009 559]
-Les modifications peuvent être consultées au RO 2010 5019.
+Les mod. peuvent être consultées au RO 2010 5019.
 
 5
 
