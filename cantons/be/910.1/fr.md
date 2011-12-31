@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.1"
 title: "Kantonales Landwirtschaftsgesetz"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/101312/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/101317/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19751"
 format: "pdf"
 ---
@@ -537,10 +537,11 @@ Obligation de rembourser
 2 Si la législation fédérale prévoit une obligation de rembourser plus étendue, elle est appliquée par
 
 analogie aux subventions du canton.
-3 Une hypothèque légale de rang postérieur aux droits de gage existants est constituée au profit du
+3 Il existe, en faveur du canton et de la commune, une hypothèque légale au sens des articles 109, lettre f
 
-canton et de la commune sans inscription au registre foncier, garantissant le remboursement des
-subventions versées pour les améliorations structurelles.
+et 109a, lettre f de la loi du 28 mai 1911 sur l'introduction du Code civil suisse (LiCCS) [RSB 211.1] pour
+garantir le remboursement des subventions versées pour les améliorations structurelles. [Teneur du 16. 6.
+2011]
 4 Si le fait entraînant l'obligation de rembourser se produit dans le cours d'un processus d'amélioration
 
 structurelle, il est possible de renoncer totalement ou en partie au remboursement.
@@ -735,3 +736,6 @@ ROB 09–148 (art. 97); L portant introduction du code de procédure civile, du 
 
 de la loi sur la procédure pénale applicable aux mineurs (LiCPM); en vigueur dès le 1. 1. 2011 [ [ACE no
 591 du 21. 4. 2010; ROB 10–44]]
+
+16.6.2011 L
+ROB 11–116 (II.); L sur l'introduction du Code civil suisse (LiCCS); en vigueur dès le 1. 1. 2012
