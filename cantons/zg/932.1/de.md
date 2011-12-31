@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "932.1"
 title: "Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2008-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/932.1/versions/309/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/932.1/versions/310/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20684"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Jagd und den Schutz wildlebender Säugetiere und Vögel
 
 (Jagdgesetz)
 
-Vom 25. Oktober 1990 (Stand 1. Januar 2008)
+Vom 25. Oktober 1990 (Stand 1. Januar 2012)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -167,9 +167,9 @@ beschliesst:
 
 ###### § 19 Bauten und Anlagen, Bodenverbesserungen
 
-<sup>1</sup> Wenn durch die Bewilligung einer Baute oder Anlage ausserhalb einer Bauzone die Lebensräume des Wildes gefährdet erscheinen, hört die zuständige Direktion das Amt für Fischerei und Jagd an, bevor sie der Bewilligung zustimmt oder diese erteilt. \*
+<sup>1</sup> Wenn durch die Bewilligung einer Baute oder Anlage ausserhalb einer Bauzone die Lebensräume des Wildes gefährdet erscheinen, hört die zuständige Direktion das Amt für Wald und Wild an, bevor sie der Bewilligung zustimmt oder diese erteilt. \*
 
-<sup>2</sup> Besteht die Gefahr, dass durch Bodenverbesserungen aufgrund des Meliorationsgesetzes[^7] Lebensräume des Wildes beeinträchtigt werden könnten, hört das Landwirtschaftsamt vor der Ausführung das Amt für Fischerei und Jagd an. \*
+<sup>2</sup> Besteht die Gefahr, dass durch Bodenverbesserungen aufgrund des Meliorationsgesetzes[^7] Lebensräume des Wildes beeinträchtigt werden könnten, hört das Landwirtschaftsamt vor der Ausführung das Amt für Wald und Wild an. \*
 
 ###### § 20 Einzäunungen
 
@@ -221,13 +221,13 @@ beschliesst:
 
 <sup>1</sup> Die Bestände der wichtigsten Wildarten und ihre Entwicklung müssen regelmässig erfasst und ihre Einwirkungen auf landwirtschaftliche Kulturen, auf den Wald und auf andere Tierarten überwacht werden.
 
-<sup>2</sup> Das Amt für Fischerei und Jagd reguliert den Wildbestand so, dass er für die Landwirtschaft tragbar ist und die Erhaltung des Waldes, insbesondere seine natürliche Verjüngung mit standortgerechten Baumarten, ohne Schutzmassnahmen gewährleistet werden kann. Das Kantonsforstamt ist vorgängig anzuhören. \*
+<sup>2</sup> Das Amt für Wald und Wild reguliert den Wildbestand so, dass er für die Landwirtschaft tragbar ist und die Erhaltung des Waldes, insbesondere seine natürliche Verjüngung mit standortgerechten Baumarten, ohne Schutzmassnahmen gewährleistet werden kann. \*
 
 ###### § 29 Abwehrrecht
 
 <sup>1</sup> Der Regierungsrat regelt das Abwehrrecht von Grundeigentümern und Bewirtschaftern gegenüber schadenstiftendem Wild.
 
-<sup>2</sup> Das Amt für Fischerei und Jagd kann im Einzelfall jederzeit den Abschuss von schadenstiftendem Wild anordnen, sofern dem keine bundesrechtliche Bestimmungen entgegenstehen. \*
+<sup>2</sup> Das Amt für Wald und Wild kann im Einzelfall jederzeit den Abschuss von schadenstiftendem Wild anordnen, sofern dem keine bundesrechtliche Bestimmungen entgegenstehen. \*
 
 ###### § 30 Wildschadenverhütung
 
@@ -263,9 +263,9 @@ beschliesst:
 
 <sup>2</sup> Die Direktion des Innern wacht über den Vollzug dieses Gesetzes sowie der gestützt darauf erlassenen Ausführungsbestimmungen. \*
 
-<sup>3</sup> Dem Amt für Fischerei und Jagd obliegt der Vollzug dieses Gesetzes und seiner Ausführungserlasse. Vorbehalten bleibt die Zuständigkeit einer anderen Behörde. \*
+<sup>3</sup> Dem Amt für Wald und Wild obliegt der Vollzug dieses Gesetzes und seiner Ausführungserlasse. Vorbehalten bleibt die Zuständigkeit einer anderen Behörde. \*
 
-<sup>4</sup> Dem Amt für Fischerei und Jagd sind die Wildhüter und die Jagdaufseher unterstellt. \*
+<sup>4</sup> Dem Amt für Wald und Wild sind die Wildhüter und die Jagdaufseher unterstellt. \*
 
 ###### § 35 Jagdkommission
 
@@ -362,6 +362,12 @@ GS 23, 813
 | 22.12.2005 | 01.01.2007 | § 35 Abs. 2 | geändert | GS 28, 635 |
 | 22.12.2005 | 01.01.2007 | § 37 Abs. 1 | geändert | GS 28, 635 |
 | 05.07.2007 | 01.01.2008 | § 34 Abs. 1 | geändert | GS 29, 337 |
+| 08.03.2011 | 01.01.2012 | § 19 Abs. 1 | geändert | GS 31, 77 |
+| 08.03.2011 | 01.01.2012 | § 19 Abs. 2 | geändert | GS 31, 77 |
+| 08.03.2011 | 01.01.2012 | § 28 Abs. 2 | geändert | GS 31, 77 |
+| 08.03.2011 | 01.01.2012 | § 29 Abs. 2 | geändert | GS 31, 77 |
+| 08.03.2011 | 01.01.2012 | § 34 Abs. 3 | geändert | GS 31, 77 |
+| 08.03.2011 | 01.01.2012 | § 34 Abs. 4 | geändert | GS 31, 77 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -377,7 +383,9 @@ GS 23, 813
 | § 17 Abs. 1 | 01.07.1993 | 01.01.1994 | geändert | GS 24, 273 |
 | § 17 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 19 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 19 Abs. 1 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 77 |
 | § 19 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 19 Abs. 2 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 77 |
 | § 20 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 23 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 24 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
@@ -385,13 +393,17 @@ GS 23, 813
 | § 27 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 27 Abs. 3 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 28 Abs. 2 | 17.12.1998 | 01.04.1999 | geändert | GS 26, 311 |
+| § 28 Abs. 2 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 77 |
 | § 29 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 29 Abs. 2 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 77 |
 | § 32 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 33 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 34 Abs. 1 | 05.07.2007 | 01.01.2008 | geändert | GS 29, 337 |
 | § 34 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 34 Abs. 3 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 34 Abs. 3 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 77 |
 | § 34 Abs. 4 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 34 Abs. 4 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 77 |
 | § 35 Abs. 1 | 23.11.1999 | 01.01.2000 | geändert | GS 26, 471 |
 | § 35 Abs. 2 | 22.12.2005 | 01.01.2007 | geändert | GS 28, 635 |
 | § 37 Abs. 1 | 22.12.2005 | 01.01.2007 | geändert | GS 28, 635 |
