@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.11"
 title: "Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.11/versions/3781/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.11/versions/3907/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14917"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Staats- und Gemeindesteuern
 
 (Steuergesetz)
 
-Vom 01.12.1985 (Stand 01.01.2011)
+Vom 01.12.1985 (Stand 01.01.2012)
 
 Der Kantonsrat von Solothurn
 
@@ -718,7 +718,7 @@ Für Einkommen ab 310‘000 Franken beträgt die Steuer 10,50% des gesamten Eink
 
 <sup>3</sup> Das Pfandrecht bietet Sicherheit für die Steuerforderung, eingeschlossen allfällige Nachsteuern, für die Kosten der Betreibung und für die Verzugszinsen.
 
-<sup>4</sup> Das Pfandrecht erlischt, wenn es nicht innert drei Jahren seit der Veräusserung im Grundbuch eingetragen wird. Die Eintragung erfolgt auf schriftliche Anmeldung des Kantonalen Steueramtes.
+<sup>4</sup> Übersteigt das Pfandrecht den Betrag von 1000 Franken und wird es nicht innert vier Monaten nach der Fälligkeit der Steuer, spätestens jedoch innert zwei Jahren seit der Veräusserung in das Grundbuch eingetragen, so kann es nach Ablauf der Eintragungsfrist Dritten, die sich in gutem Glauben auf das Grundbuch verlassen, nicht mehr entgegengehalten werden. Die Eintragung erfolgt auf schriftliche Anmeldung des kantonalen Steueramtes.\*
 
 <sup>5</sup> Will das Kantonale Steueramt das Pfandrecht in Anspruch nehmen, erlässt es gegenüber dem Pfandeigentümer eine Pfandrechtsverfügung, mit der Bestand und Umfang des Pfandrechts festgestellt werden und der Pfandeigentümer zur Bezahlung der Grundstückgewinnsteuer aufgefordert wird.
 
@@ -818,15 +818,15 @@ Für Einkommen ab 310‘000 Franken beträgt die Steuer 10,50% des gesamten Eink
 
 ###### § 72\* 2. Steuersätze
 
-<sup>1</sup> Die Vermögenssteuer für ein Jahr beträgt
+<sup>1</sup> Die Vermögenssteuer für ein Jahr beträgt\*
 
 | Steuer | Vermögen |
 |---|---|
-| 1,00 Promille | von den ersten 50'000 Franken; |
-| 1,50 Promille | von den nächsten 50'000 Franken; |
-| 2,00 Promille | von den nächsten 50'000 Franken; |
+| 0,75 Promille\* | von den ersten 50'000 Franken; |
+| 1,00 Promille\* | von den nächsten 50'000 Franken; |
+| 1,25 Promille\* | von den nächsten 50'000 Franken; |
 
-Für Vermögen ab 150'000 Franken beträgt die Steuer 1,5 Promille.
+Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 
 ### 2.2.5. Personalsteuer
 
@@ -1073,7 +1073,7 @@ Für Vermögen ab 150'000 Franken beträgt die Steuer 1,5 Promille.
 
 ###### § 97\* II. Steuerberechnung 1. Kapitalgesellschaften und Genossenschaften im allgemeinen
 
-<sup>1</sup> Die Gewinnsteuer für Kapitalgesellschaften und Genossenschaften beträgt 5% auf den ersten 100'000 Franken Reingewinn und 9% auf dem verbleibenden Reingewinn.
+<sup>1</sup> Die Gewinnsteuer für Kapitalgesellschaften und Genossenschaften beträgt 5% auf den ersten 100'000 Franken Reingewinn und 8,5% auf dem verbleibenden Reingewinn.\*
 
 ###### § 98 2. Gesellschaften mit Beteiligungen
 
@@ -3191,12 +3191,17 @@ GS 90, 185
 | 21.10.2007 | 01.01.2008 | § 66 Abs. 2 | geändert | - |
 | 21.10.2007 | 01.01.2008 | § 67 Abs. 4 | geändert | - |
 | 21.10.2007 | 01.01.2008 | § 72 | totalrevidiert | - |
+| 21.10.2007 | 01.01.2012 | § 72 Abs. 1 | geändert | GS 102, 221 |
+| 21.10.2007 | 01.01.2012 | § 72 Abs. 1, Tabelle, "0,75 Promille" | umbenannt | GS 102, 221 |
+| 21.10.2007 | 01.01.2012 | § 72 Abs. 1, Tabelle, "1,00 Promille" | umbenannt | GS 102, 221 |
+| 21.10.2007 | 01.01.2012 | § 72 Abs. 1, Tabelle, "1,25 Promille" | umbenannt | GS 102, 221 |
 | 21.10.2007 | 01.01.2008 | § 84 Abs. 1 | geändert | - |
 | 21.10.2007 | 01.01.2008 | § 86<sup>bis</sup> | Sachüberschrift geändert | - |
 | 21.10.2007 | 01.01.2008 | § 86<sup>bis</sup> Abs. 1 | aufgehoben | - |
 | 21.10.2007 | 01.01.2008 | § 90 Abs. 1, l) | geändert | - |
 | 21.10.2007 | 01.01.2008 | § 95 | Sachüberschrift geändert | - |
 | 21.10.2007 | 01.01.2008 | § 95 Abs. 3 | geändert | - |
+| 21.10.2007 | 01.01.2012 | § 97 Abs. 1 | geändert | GS 102, 221 |
 | 21.10.2007 | 01.01.2008 | § 108 Abs. 1 | geändert | - |
 | 21.10.2007 | 01.01.2008 | § 114 Abs. 1 | geändert | - |
 | 21.10.2007 | 01.01.2008 | § 115 | totalrevidiert | - |
@@ -3292,6 +3297,7 @@ GS 90, 185
 | 17.03.2010 | 01.01.2011 | § 250 Abs. 1 | geändert | - |
 | 17.03.2010 | 01.01.2011 | § 258 Abs. 2 | geändert | - |
 | 17.03.2010 | 01.01.2011 | § 286 | eingefügt | - |
+| 24.08.2011 | 01.01.2012 | § 59<sup>bis</sup> Abs. 4 | geändert | GS 2011, 19 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -3435,6 +3441,7 @@ GS 90, 185
 | § 59 Abs. 3 | 22.05.2002 | 01.01.2004 | aufgehoben | - |
 | § 59 Abs. 4 | 22.05.2002 | 01.01.2004 | aufgehoben | - |
 | § 59<sup>bis</sup> | 22.05.2002 | 01.01.2004 | eingefügt | - |
+| § 59<sup>bis</sup> Abs. 4 | 24.08.2011 | 01.01.2012 | geändert | GS 2011, 19 |
 | § 60 Abs. 2 | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 63 | 12.06.1994 | 01.01.1995 | totalrevidiert | - |
 | § 65 Abs. 5 | 30.06.1999 | 01.01.2001 | geändert | - |
@@ -3449,6 +3456,10 @@ GS 90, 185
 | § 71 Abs. 1, c) | 13.12.2000 | 01.01.2001 | geändert | - |
 | § 71 Abs. 3 | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 72 | 21.10.2007 | 01.01.2008 | totalrevidiert | - |
+| § 72 Abs. 1 | 21.10.2007 | 01.01.2012 | geändert | GS 102, 221 |
+| § 72 Abs. 1, Tabelle, "0,75 Promille" | 21.10.2007 | 01.01.2012 | umbenannt | GS 102, 221 |
+| § 72 Abs. 1, Tabelle, "1,00 Promille" | 21.10.2007 | 01.01.2012 | umbenannt | GS 102, 221 |
+| § 72 Abs. 1, Tabelle, "1,25 Promille" | 21.10.2007 | 01.01.2012 | umbenannt | GS 102, 221 |
 | § 73 | 22.05.2002 | 01.01.2004 | totalrevidiert | - |
 | § 74 | 30.06.1999 | 01.01.2001 | totalrevidiert | - |
 | § 75 | 30.06.1999 | 01.01.2001 | totalrevidiert | - |
@@ -3498,6 +3509,7 @@ GS 90, 185
 | § 95 Abs. 3 | 21.10.2007 | 01.01.2008 | geändert | - |
 | § 96 Abs. 1 | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 97 | 22.05.2002 | 01.01.2004 | totalrevidiert | - |
+| § 97 Abs. 1 | 21.10.2007 | 01.01.2012 | geändert | GS 102, 221 |
 | § 98 Abs. 1 | 17.03.2010 | 01.01.2011 | geändert | - |
 | § 98 Abs. 2 | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 98 Abs. 3, a) | 30.06.1999 | 01.01.2001 | aufgehoben | - |
