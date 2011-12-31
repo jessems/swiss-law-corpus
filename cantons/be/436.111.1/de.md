@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.111.1"
 title: "Verordnung über die Universität"
 lang: "de"
-version: "2011-02-01"
-source: "https://www.lexfind.ch/tolv/114263/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/114271/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21035"
 format: "pdf"
 ---
@@ -2044,15 +2044,14 @@ Anmelde- und Einschreibgebühr
 
 Art. 111
 Studiengebühr
-1 Die Studiengebühr beträgt 600 Franken pro Semester.
+1 Die Studiengebühr beträgt 750 Franken [Fassung vom 9. 11. 2011] pro Semester.
 2 Für Studierende, welche die durch das Studienreglement vorgesehene Regelstudienzeit ohne wichtigen
 
 Grund überschreiten, kann die Universitätsleitung die Studiengebühr frühestens ab dem siebten Semester
 im Bachelorstudium und frühestens im vierten bzw. im fünften Semester im Masterstudium (90 bzw. 120
-ECTS-Punkte) für jedes zusätzliche Semester um jeweils 300 Franken erhöhen. Die Studiengebühr pro
-Semester beläuft sich auf maximal das Zehnfache der Studiengebühr gemäss Absatz 1. [Fassung vom 28.
-6. 2006]
-
+ECTS-Punkte) für jedes zusätzliche Semester um jeweils 375 Franken [Fassung vom 9. 11. 2011] erhöhen.
+Die Studiengebühr pro Semester beläuft sich auf maximal das Zehnfache der Studiengebühr gemäss
+Absatz 1. [Fassung vom 28. 6. 2006]
 Art. 112
 Semestergebühr
 1 Alle Studierenden bezahlen eine Semestergebühr von insgesamt 34 Franken.
@@ -2121,16 +2120,19 @@ Auskultantinnen und Auskultanten
 Auskultantinnen und Auskultanten bezahlen für den Besuch von Lehrveranstaltungen folgende Gebühren
 pro Semester:
 a
-b
-c
 
 bis zu zwei Semesterwochenstunden:
-drei bis fünf Semesterwochenstunden:
-ab sechs Semesterwochenstunden:
-
 100 Franken,
+
+b
+
+drei bis fünf Semesterwochenstunden:
 300 Franken,
-600 Franken.
+
+c
+
+ab sechs Semesterwochenstunden:
+750 Franken. [Fassung vom 9. 11. 2011]
 
 Art. 120
 Mitarbeiterinnen und Mitarbeiter
@@ -2162,10 +2164,10 @@ Habilitationen.
 
 5. Gebühren für ständige Dienstleistungen [Eingefügt am 3. 11. 2004]
 Art. 122a [Eingefügt am 3. 11. 2004]
+
 Die Universitätsleitung [Fassung vom 22. 12. 2010] erlässt Tarife für die ständigen Dienstleistungen der
 Universität gemäss Artikel 68 UniG [BSG 436.11]. Sie kann Tarifvereinbarungen verbindlich erklären, die
 zwischen Tarifpartnern im Gesundheitswesen und in der Tiermedizin getroffen werden.
-
 IXa. Studien- und Promotionsreglemente [Eingefügt am 22. 12. 2010]
 Art. 122b [Eingefügt am 22. 12. 2010]
 1. Inhalt der Reglemente
@@ -2243,7 +2245,6 @@ Wahl, Amtsdauer
 
 Art. 126
 Beschlussfähigkeit und -fassung
-
 1 Die Rekurskommission ist beschlussfähig, wenn mindestens drei Mitglieder anwesend sind.
 2 Sie entscheidet mit der Mehrheit der Stimmen der Anwesenden.
 3 Die Präsidentin oder der Präsident stimmt mit. Sie oder er hat bei Stimmengleichheit den Stichentscheid.
@@ -2287,11 +2288,11 @@ Folgende Erlasse werden aufgehoben:
 2. Verordnung vom 20. September 1978 über die Zulassung zum Studium an der Universität Bern,
 3. Verordnung vom 13. Dezember 1978 über das Institut für Leibeserziehung und Sport der
 Universität Bern,
+
 4. Verordnung vom 17. September 1980 über die Anstellung und Besoldung der Assistenten an der
 Universität,
 5. Verordnung vom 31. August 1982 über die Kollegiengelder und Gebühren an der Universität
 Bern,
-
 6. Verordnung vom 13. November 1984 über die Wahl von Professoren an der Universität,
 7. Verordnung vom 3. Juli 1985 über die Entschädigungen für Dienstreisen von Dozenten und
 Mitarbeitern der Universität,
@@ -2335,12 +2336,12 @@ Bachelorstudium an der Universität [Titel Fassung vom 22. 12. 2010]
 1.1 Nicht schweizerisch anerkannte gymnasiale Maturität, sofern von einer schweizerischen
 Hochschule für den Hochschulzugang anerkannt.
 1.2 ... [Aufgehoben am 22. 12. 2010]
+
 1.3 Sekundarlehrer- oder Bezirkslehrerpatent, sofern aufgrund einer Hochschulausbildung an einer
 schweizerischen Hochschule erworben.
 1.4 Bernisches Primarlehrerpatent mit fünfjähriger Ausbildung.
 1.5 Ausserkantonales Primarlehrerpatent mit fünfjähriger Ausbildung, sofern von einer
 schweizerischen Hochschule für den Hochschulzugang anerkannt.
-
 1.6 Stufendiplom der bernischen Lehrerinnen- und Lehrerbildung.
 1.7 ... [Aufgehoben am 22. 12. 2010]
 1.8 ... [Aufgehoben am 22. 12. 2010]
@@ -2392,8 +2393,8 @@ I. Einheiten mit medizinischem Leistungsauftrag am Inselspital
 2.2 Universitätsklinik für Kinderheilkunde
 2.3 Universitätsklinik für Kinderchirurgie
 2.4 Universitätspoliklinik für Endokrinologie, Diabetologie und Klinische Ernährung
-3. Departement Dermatologie, Urologie, Rheumatologie, Nephrologie (DURN)
 
+3. Departement Dermatologie, Urologie, Rheumatologie, Nephrologie (DURN)
 3.1 Universitätsklinik für Dermatologie
 3.2 Universitätsklinik für Rheumatologie, Klinische Immunologie und Allergologie
 3.3 Universitätsklinik für Urologie
@@ -2429,8 +2430,8 @@ I. Einheiten mit medizinischem Leistungsauftrag am Inselspital
 9.1 Universitätsinstitut für Diagnostische, Interventionelle und Pädiatrische Radiologie
 9.2 Universitätsinstitut für Diagnostische und Inverventionelle Neuroradiologie
 9.3 Universitätsklinik für Nuklearmedizin
-10. Klinik, welcher vorübergehend departementale Funktionen zukommen (DAIM)
 
+10. Klinik, welcher vorübergehend departementale Funktionen zukommen (DAIM)
 10.1 Universitätsklinik für Allgemeine Innere Medizin
 II. Weitere Einheiten mit medizinischem Dienstleistungsauftrag
 1. Spital Bern-Ziegler: Universitäre Klinik für Geriatrie des Kantons Bern
@@ -2492,8 +2493,8 @@ Der Vorbildungsausweis kann nachgereicht werden.
 festgelegten Anmeldefrist für das Medizinstudium in der Schweiz ein Asylgesuch gestellt haben.
 Das Gesuch muss spätestens am letzten Tag der Immatrikulationsfrist der Universität, an der sie
 einen Studienplatz zugeteilt erhalten, gutgeheissen worden sein.
-Die allgemeinen Zulassungsbedingungen der Universität Bern bleiben vorbehalten.
 
+Die allgemeinen Zulassungsbedingungen der Universität Bern bleiben vorbehalten.
 Anhang 4
 27.5.1998 V
 BAG 98–34, in Kraft am 1. 9. 1998
@@ -2544,11 +2545,11 @@ IV. Übergangsbestimmungen
 1. Ordentliche Professorinnen und Professoren, die im Monat Februar der Jahre 1943 bis 1945
 oder im Monat August der Jahre 1942 bis 1944 geboren wurden, können auf Ende des Monats in
 dem sie das 65. Altersjahr vollenden, zurücktreten.
+
 2. Lizenziate und Diplome, die von der Universität verliehen wurden, sind einem Masterabschluss
 gleichwertig. Die Universität bescheinigt auf Gesuch hin die Gleichwertigkeit. Inhaberinnen und
 Inhaber eines Lizenziats oder Diploms sind berechtigt, anstelle des bisherigen Titels den
 Mastertitel zu führen.
-
 Inkrafttreten*
 Diese Änderung tritt mit Ausnahme von Ziffer I Artikel 2 und Übergangsbestimmung Ziffer IV.1 am 1.
 September 2006 in Kraft. Ziffer I Artikel 2 und Übergangsbestimmung Ziffer IV.1 treten am 1. August 2007
@@ -2580,3 +2581,8 @@ Recht.
 3. Personen, die beim Inkrafttreten dieser Änderung in einem Studiengang der Human- oder
 Zahnmedizin studieren, bezahlen für das zukünftige Ablegen von Leistungskontrollen pro
 Studienjahr höchstens 200 Franken.
+9.11.2011 V
+über die Gebühren der Kantonsverwaltung, BAG 11–134 (II.), in Kraft am 1. 1. 2012
+Übergangsbestimmungen
+2. Die Gebühren gemäss Ziffer II 4. werden erstmals für das Frühjahressemester 2012 nach dem neuen
+Tarif erhoben.
