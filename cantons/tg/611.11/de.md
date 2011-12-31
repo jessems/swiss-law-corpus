@@ -3,536 +3,285 @@ jurisdiction: "TG"
 number: "611.11"
 title: "Verordnung des Regierungsrates zum Gesetz über den Finanzhaushalt"
 lang: "de"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/86398/de"
+version: "2012-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/611.11/versions/855/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17573"
-format: "pdf"
+format: "lexwork"
 ---
 
 611.11
 
-Verordnung des Regierungsrates zum Gesetz über
-den Finanzhaushalt 1)
-vom 26. Mai 1992
-
-I. Allgemeines
-§ 1 1)
-Das Gesetz über den Finanzhaushalt des Staates 2) und diese Verordnung
-finden Anwendung auf die Zentralverwaltung, die Bezirks- und Kreisverwaltungen sowie die unselbständigen Anstalten und die Gerichte.
-§ 2
-Die Verwaltungsrechnung setzt sich zusammen aus der Laufenden Rechnung und der Investitionsrechnung.
-§ 3
-Sondervermögen sind finanzielle Mittel, welche dem Kanton von Dritten
-mit bestimmten Auflagen zugewendet oder gestützt auf besondere rechtliche Grundlagen gebildet werden, mit Ausnahme der Spezialfinanzierungen.
-§ 4
-Die Vertretung in juristischen Personen wie Aktiengesellschaften, Korporationen oder Zweckverbänden, in denen der Kanton Mitglied oder
-beteiligt ist, obliegt der Finanzverwaltung, soweit der Regierungsrat
-nichts anderes bestimmt.
-
-Geltungsbereich
-
-Verwaltungsrechnung
-
-Sondervermögen
-
-Vertretung
-
-1) Fassung gemäss RRV vom 20. Dezember 1994.
-2) 611.1
-
-2/2009
-
-1
-
-611.11
-
-Finanzhaushalt - RRV
-
-II. Grundsätze der Rechnungsführung
-Rechnungsmodell,
-Controlling
-
-Kontenplan
-
-Kreditverantwortung
-
-§ 5 1)
-1
-Die Rechnungsführung erfolgt in Anlehnung an das von der Konferenz
-Kantonaler Finanzdirektoren empfohlene Rechnungsmodell für öffentliche Haushalte.
-2
-Der Regierungsrat kann für Ämter und Anstalten besondere Kontenpläne
-bewilligen.
-3
-Das Departement für Finanzen und Soziales legt Einzelheiten zur
-Kontenplangestaltung, insbesondere zur Führung von Betriebskostenrechnungen fest.
-4
-Die Departemente stellen die finanzielle Führung ihrer Ämter und Anstalten unter Berücksichtigung der Leistungs- und Wirkungsorientierung
-mittels Controllingmechanismen sicher. Auf Mitte und Ende Jahr ist ein
-interner Controllingbericht mit SOLL/IST-Vergleich zuhanden des Regierungsrates zu erstellen.
-§ 6
-1
-Die Finanzverwaltung legt den Kontenplan nach Absprache mit den
-betroffenen Amtsstellen fest.
-2
-Es sind verständliche, eindeutige und einheitliche Bezeichnungen der
-Abschnitte und Konten zu verwenden.
-§ 7 1)
-1
-Die Ämter und Anstalten sind im Rahmen ihrer Visumskompetenzen für
-die Verwendung der bewilligten Kredite im Sinne des Gesetzes über den
-Finanzhaushalt des Staates 2) verantwortlich.
-2
-Soweit nicht anders geregelt gelten folgende Verfügungsbeschränkungen
-über bewilligte Budgetkredite:
-Ämter, Anstalten
-bis
-Fr. 050 000.–
-Departemente, Staatskanzlei über
-Fr. 050 000.–
-3
-Für Kredite über Fr. 100 000.–, die der Weisung des Regierungsrates
-betreffend Zuständigkeiten und Ablauforganisation für das öffentliche
-Beschaffungswesen 3) der Zentralverwaltung und der unselbständigen
-kantonalen Anstalten unterliegen, ist der Regierungsrat zuständig.
-1) Fassung gemäss RRV vom 5. Februar 2002, in Kraft gesetzt auf den 1. Februar
-
-2002.
-
-2) 611.1
-3) 720.211
-
-2
-
-2/2009
-
-Finanzhaushalt - RRV
-
-611.11
-
-Die Departemente und die Staatskanzlei können die Verfügungsberechtigung ihrer Ämter und Anstalten ganz oder teilweise einschränken.
-4
-
-§ 7a 1)
-Die Departemente und die Staatskanzlei stellen im Rahmen von internen
-Kontrollsystemen die Kreditkontrolle sicher.
-§ 8
-Voranschlag und Rechnung werden für das Kalenderjahr erstellt.
-2
-Der Finanzplan wird für die drei an den Voranschlag anschliessenden
-Jahre erstellt.
-
-Kreditkontrolle
-
-1
-
-Zeitraum
-
-§ 9
-Die Verrechnung von Einnahmen und Ausgaben ist in der Regel unzulässig. Ausgenommen sind namentlich geringfügige Aufwand- und Ertragsminderungen.
-
-Bruttoverbuchung
-
-§ 10
-Aufwendungen und Erträge sind in der Regel in dem Zeitpunkt zu verbuchen, in welchem sie geschuldet sind.
-2)2 Die Zuständigkeit für Forderungserlasse liegt beim Departement für
-Finanzen und Soziales. Beträge bis Fr. 500.– können von den zuständigen
-Ämtern und Anstalten erlassen werden. Mit dem Forderungserlass erlischt
-die Forderung und sie ist gleichzeitig abzuschreiben.
-1)3 Die Kompetenz, Forderungen abzuschreiben, liegt beim in der Sache
-zuständigen Departement und bei der Staatskanzlei. Soweit die Uneinbringlichkeit ausgewiesen ist, können Beträge bis Fr. 1000.– durch die
-zuständigen Ämter und Anstalten abgeschrieben werden. Abgeschriebene
-Forderungen bleiben pro memoria in den Büchern, bis die Uneinbringlichkeit definitiv feststeht.
-1
-
-§ 11
-Investitionen über Fr. 100 000.– je Einzelobjekt sind in der Regel der
-Investitionsrechnung zu belasten.
-
-Sollverbuchung
-
-Investitionsrechnung
-
-1) Fassung gemäss RRV vom 5. Februar 2002, in Kraft gesetzt auf den 1. Februar
-
-2002.
-
-2) Fassung gemäss RRV vom 10. März 2009, in Kraft gesetzt auf den 1. April
-
-2009.
-
-2/2009
-
-3
-
-611.11
-
-Gliederung,
-Auswertungen
-
-Kostenrechnung
-
-Bonus / Malus
-
-Finanzhaushalt - RRV
-
-§ 12 1)
-Voranschlag und Rechnung werden institutionell nach Departementen,
-Ämtern und Anstalten sowie Gerichten gegliedert und ausgewertet.
-2
-Ämter und Anstalten mit einem vom Regierungsrat genehmigten
-Leistungsauftrag erstellen den Voranschlag in Form von Globalbudgets. In
-den Globalbudgets werden die Aufwendungen und Erträge, welche in
-direktem Zusammenhang mit der betrieblichen Leistungserstellung
-stehen, zusammengefasst.
-3
-Übrige Aufwendungen und Erträge werden in separaten Kontengruppen
-detailliert ausserhalb der Globalbudgets dargestellt. Dies sind insbesondere die allgemeinen Steuern, allgemeine Beiträge und durchlaufende
-Beiträge sowie Konzessionen und Regalien.
-4
-Im Übrigen gelten die ergänzenden Bestimmungen des Handbuches über
-das Führen mit Leistungsauftrag und Globalbudget.
-1
-
-§ 13 1)
-1
-Ämter und Anstalten mit Leistungsauftrag und Globalbudget ermitteln
-die Produktekosten mittels einer Kostenträgerrechnung.
-2
-Die internen Verrechnungen werden vom Regierungsrat im Handbuch
-über das Führen mit Leistungsauftrag und Globalbudget geregelt.
-3
-In der Regel werden diejenigen Kosten weiterverrechnet, welche durch
-das Amt verursacht und beeinflusst werden können.
-§ 13a 1)
-1
-Ämter und Anstalten mit Globalbudgets mit positiven Saldoabweichungen können bei Ausweisung eines positiven Ergebnisses Rückstellungen
-bilden.
-2
-Die Hälfte der Rückstellungen steht dem Amt für spezielle Aufwendungen zur Verfügung, die andere Hälfte bleibt zur Abdeckung künftiger
-Negativergebnisse gebunden.
-3
-Gleichermassen tragen die Ämter und Anstalten mit Globalbudgets
-allfällige Negativabweichungen mit. Soweit die zweckgebundenen Rückstellungen für die Verlustabdeckungen nicht ausreichen, ist der verbleibende Fehlbetrag zu aktivieren.
-4
-Die Bemessung, Handhabung und Verwendung von Saldoabweichungen
-richtet sich nach dem Handbuch über das Führen mit Leistungsauftrag
-und Globalbudget.
-1) Fassung gemäss RRV vom 5. Februar 2002, in Kraft gesetzt auf den 1. Februar
-
-2002.
-
-4
-
-2/2009
-
-Finanzhaushalt - RRV
-
-§ 14
-1
-Zu den Aktiv- und Passivkonten der Bestandesrechnung sind Bilanzausweise zu erstellen, soweit die Kontoauszüge nicht bereits genügend Aufschluss geben.
-1)2 Es sind in allen Ämtern und Anstalten Anlagebuchhaltungen nach dem
-Handbuch über das Führen mit Leistungsauftrag zu erstellen.
-§ 15
-1
-Die Mittelbewirtschaftung wird soweit möglich zentral betrieben.
-2
-Die Finanzverwaltung führt Verbindungskonti zu den einzelnen Rechnungsstellen und fasst deren Buchhaltung in der Staatsbuchhaltung
-zusammen.
-§ 16
-Ämter und Anstalten sowie Gerichte dürfen separate Bank- und Postcheckkonti nur mit Zustimmung der Finanzverwaltung mit begrenzten
-Beständen führen.
-§ 17
-Die Amtsstellen führen für bedingt rückzahlbare Forderungen sowie für
-Bürgschaften, Pfandbestellungen und Garantien des Staates ein Inventar
-und orientieren die Finanzverwaltung laufend über Mutationen.
-1)2 Im Bericht zur Jahresrechnung ist im Anhang eine Gesamtübersicht
-aufzulisten.
-1
-
-§ 18 1)
-Aus den Zahlungsanweisungen müssen der Rechnungssteller mit genauer
-Adresse, Forderungsbetrag, Forderungsgrund und Forderungsdatum, die
-Kontierung, das Rechnungsjahr sowie das Ausstellungsdatum ersichtlich
-sein.
-§ 18a 2)
-Für Arbeiten und Lieferungen, die der Staat in Auftrag gibt oder subventioniert, können Teilzahlungen vereinbart werden.
-
-1
-
-611.11
-
-Bilanzausweise
-
-Mittelbewirtschaftung
-
-Bank- und
-Postcheckkonti
-
-Eventualverpflichtungen
-und -guthaben
-
-Zahlungsanweisungen
-
-Teilzahlungen
-
-1) Fassung gemäss RRV vom 5. Februar 2002, in Kraft gesetzt auf den 1. Februar
-
-2002.
-
-2) Eingefügt durch RRV vom 1. Juli 1997.
-
-2/2009
-
-5
-
-611.11
-
-Finanzhaushalt - RRV
-
-2
-Ist der Kanton selber Auftraggeber, dürfen die Teilzahlungen höchstens
-90 % des Wertes der vertragsgemäss ausgeführten Arbeiten oder Lieferungen betragen.
-3
-Entrichtet der Kanton Subventionen, können höchstens 80 % des zugesicherten Subventionsbetrages als Teilzahlung geleistet werden.
-4
-Den Anweisungen sind Arbeitsnachweise, Leistungsausweise und entsprechende Unterlagen beizulegen, die fachlich kontrolliert und als richtig
-befunden sein müssen.
-5
-Die Restzahlungen erfolgen nach Genehmigung der Schlussabrechnung.
-
-Ertrag LSVA
-
-Ertrag Kontrollschilderauktion
-
-§ 18b 1)
-Der Kantonsanteil an der leistungsabhängigen Schwerverkehrsabgabe
-(LSVA) des Bundes gilt als frei verfügbare Einnahme und wird wie folgt
-verbucht:
-1. 45 % des Kantonsanteils werden zur Reduktion der Nettobelastung
-der Aufwendungen im Kantonsstrassenunterhalt eingesetzt;
-2. 45 % des Kantonsanteils werden zur Reduktion der Nettobelastung
-der Aufwendungen im regionalen Personenverkehr eingesetzt;
-3. 10 % des Kantonsanteils werden in eine Rückstellung, insbesondere
-für besondere Investitionsvorhaben des gemischten Verkehrs, überführt.
-§ 18c 2)
-Der Nettoertrag aus der Kontrollschilderauktion des Strassenverkehrsamtes wird in eine Spezialfinanzierung überführt, welche der Förderung
-der Verkehrssicherheit, insbesondere der Prävention im Strassenverkehr,
-dient.
-
-III. Visums- und Unterschriftenregelung
-Visumsberechtigung
-
-§ 19
-3)1 Die Visumsberechtigung ist die Befugnis, Buchhaltungsbelege (Zahlungsanweisungen, Einnahmebelege und Verrechnungsbelege) mittels
-persönlicher Unterschrift zum Vollzug freizugeben.
-2
-Visumsberechtigte sind die sachlich Verantwortlichen.
-1) Fassung gemäss RRV vom 16. Mai 2000, in Kraft gesetzt auf den 1. Januar
-
-2001.
-
-2) Fassung gemäss RRV vom 3. Februar 2004.
-3) Fassung gemäss RRV vom 20. Dezember 1994.
-
-6
-
-2/2009
-
-Finanzhaushalt - RRV
-
-611.11
-
-Sachlich verantwortlich sind die Departementschefs, der Staatsschreiber,
-die Präsidenten des Obergerichtes, des Verwaltungsgerichtes, der Bezirksgerichte und Rekurskommissionen sowie die gemäss Entscheid Visumsberechtigten für ihren Bereich.
-3
-
-§ 20
-1)1 In der Zentralverwaltung ist bei Beträgen von mehr als Fr. 50 000.–
-zusätzlich das Visum des Departementschefs, Staatsschreibers oder eines
-von diesen bevollmächtigten Stellvertreters, in der Regel des Departementssekretärs 2), erforderlich.
-2
-Dieses Visum kann in dringenden Fällen ausnahmsweise nachträglich
-eingeholt werden.
-3)3 Für Buchungen in der Bilanz sowie in der Sonderrechnung der Pensionskasse ist dieses Visum nicht erforderlich.
-§ 21
-Spezielle Visumsbestimmungen des Regierungsrates, wie diejenigen betreffend Informatikausgaben, bleiben vorbehalten.
-§ 22
-1
-Die Unterschriftsberechtigung ist die Befugnis, mittels persönlicher
-Unterschrift über Post- und Bankkonti zu verfügen oder Verrechnungen
-zuzustimmen.
-2
-Sie wird durch Kollektivunterschrift von zwei unterschriftsberechtigten
-Personen ausgeübt.
-3
-Die Unterschriftsberechtigung wird durch Entscheid erteilt.
-§ 23
-Visums- und Unterschriftsberechtigung erteilen die Departementschefs,
-der Staatsschreiber sowie die Präsidenten des Obergerichtes, des Verwaltungsgerichtes, der Bezirksgerichte, der Anklagekammer und der Rekurskommissionen für ihren Bereich.
-
-Zentralverwaltung
-
-Spezielle Visumsbestimmungen
-
-Unterschriftsberechtigung
-
-Visums- und
-Unterschriftsberechtigung
-gemäss Entscheid
-
-1) Fassung gemäss RRV vom 17. Dezember 1997.
-2) Jetzt Generalsekretär.
-3) Eingefügt durch RRV vom 20. Dezember 1994.
-
-2/2009
-
-7
-
-611.11
-
-Finanzhaushalt - RRV
-
-IV. Bewertung des Staatsvermögens
-Verwaltungsvermögen
-
-Finanzvermögen
-
-§ 24
-Im Verwaltungsvermögen sind zu bewerten:
-1. Sachgüter zum Anschaffungs- beziehungsweise Herstellungswert,
-höchstens aber zum Verkehrswert abzüglich Abschreibungen;
-2. Darlehen und Beteiligungen nach kaufmännischen Grundsätzen;
-3. Investitionsbeiträge zum Nominalbetrag abzüglich Abschreibungen.
-§ 25
-Im Finanzvermögen sind zu bewerten:
-1. flüssige Mittel zum Nominalwert;
-2. Guthaben zur Forderungshöhe, soweit nicht Abschreibungen notwendig sind;
-3. Anlagen nach kaufmännischen Grundsätzen.
-§ 26 1)
-
-Abschreibungen
-
-§ 27 2)
-1
-Die Abschreibungen werden so angesetzt, dass eine angemessene
-Selbstfinanzierung gewährleistet ist.
-2
-In der Regel gelten folgende Sätze vom jeweiligen Restbuchwert:
-1. Investitionen im Tief- und Hochbau mindestens
-10 %
-2. Investitionen in Mobilien, Maschinen, Werkzeuge
-mindestens
-20 %
-3. Investitionsbeiträge
-50-100 %
-3
-Sofern es aus betrieblicher Sicht sinnvoll erscheint, kann auch linear abgeschrieben werden. Die linearen Abschreibungen berechnen sich wie
-folgt vom Anschaffungswert:
-1. Investitionen im Tief- und Hochbau mindestens
-5%
-2. Investitionen in Mobilien, Maschinen, Werkzeuge
-mindestens
-10 %
-3. Informatikinvestitionen mindestens
-20 %
-
-1) Fassung gemäss RRV vom 5. Februar 2002, in Kraft gesetzt auf den 1. Februar
-
-2002.
-
-2) Fassung gemäss RRV vom 13. November 2007, in Kraft gesetzt auf den 1. Ja-
-
-nuar 2008.
-
-8
-
-2/2009
-
-Finanzhaushalt - RRV
-
-611.11
-
-V. Finanzkontrolle
-§ 28
-1)1 Die Finanzkontrolle verkehrt mit den Departementen, der Staatskanzlei
-und den Ämtern direkt.
-2
-Sie kann alle für eine einwandfreie Kontrolle erforderlichen Belege und
-Auskünfte verlangen.
-1)3 Die Departemente und die Staatskanzlei sowie die Ämter und
-Anstalten sind verpflichtet, alle Entscheide mit finanzieller Tragweite der
-Finanzkontrolle unverzüglich bekannt zu geben.
-§ 28a 1)
-Die Finanzkontrolle kann Sachverständige beiziehen, sofern die Durchführung ihrer Aufgaben besondere Fachkenntnisse erfordert oder mit
-ihrem eigenen Personal nicht gewährleistet werden kann.
-§ 29 1)
-Über ausgeführte Revisionen ist ein Bericht zu erstatten. Der Bericht
-geht im Original an das zuständige Departement, die Staatskanzlei, das
-Obergericht oder das Verwaltungsgericht. Die revidierten Ämter und
-Anstalten sowie das Departement für Finanzen und Soziales erhalten
-Kopien.
-2
-Unter der Aufsicht der Finanzkontrolle obliegt die Kontrolle der
-Notariate und Grundbuchämter dem Grundbuch- und Notariatsinspektor,
-diejenige der Betreibungsämter dem Konkursamt.
-3
-Das Departement für Finanzen und Soziales kann der Finanzkontrolle
-weitere Revisionsaufgaben übertragen.
-4
-In besonderen Fällen kann der Regierungsrat andere Stellen mit
-Prüfungsaufgaben betrauen.
-1
-
-§ 29a 1)
-1
-Werden unwesentliche Mängel, insbesondere Fehler formeller Art
-festgestellt, fordert die Finanzkontrolle die geprüfte Stelle auf, einen
-schriftlichen Bericht über die Behebung der Mängel zu erstatten.
-
-Zusammenarbeit
-
-Beizug von
-Sachverständigen
-
-Revisionsberichte
-
-Beanstandungen
-
-1) Fassung gemäss RRV vom 5. Februar 2002, in Kraft gesetzt auf den 1. Februar
-
-2002.
-
-2/2009
-
-9
-
-611.11
-
-Finanzhaushalt - RRV
-
-2
-Werden wesentliche Mängel festgestellt, setzt die Finanzkontrolle der
-geprüften Stelle eine Frist, um auf dem Dienstweg schriftlich dazu
-Stellung zu nehmen und Auskunft über die getroffenen oder eingeleiteten
-Massnahmen zu erteilen.
-
-§ 30 1)
-
-VI. Übergangs- und Schlussbestimmungen 2)
-§§ 30a – 30b 3)
-
-Inkrafttreten
-
-§ 31
-Diese Verordnung tritt am 1. Juni 1992 in Kraft.
-
-1) Aufhebung bisherigen Rechtes, ABl. 1992, Seite 1003.
-2) Eingefügt durch RRV vom 17. Dezember 1997.
-3) Fassung gemäss RRV vom 5. Februar 2002, in Kraft gesetzt auf den 1. Februar
-
-2002.
-
-10
-
-2/2009
+Verordnung des Regierungsrates zum Gesetz über den Finanzhaushalt
+
+vom 29.11.2011 (Stand 01.01.2012)
+
+# 1. Allgemeines und Grundsätze
+
+###### § 1 Geltungsbereich
+
+<sup>1</sup> Das Gesetz über den Finanzhaushalt des Staates[^1] und diese Verordnung finden auf die Ämter und Betriebe gemäss Organisationsplan sowie die Organe der Rechtspflege Anwendung.
+
+###### § 2 Kontenrahmen
+
+<sup>1</sup> Der Regierungsrat legt den Kontenrahmen aufgrund der Vorgaben des harmonisierten Rechnungsmodells fest.
+
+<sup>2</sup> Budget und Rechnung sind institutionell gegliedert.
+
+###### § 3 Neue Ausgaben
+
+<sup>1</sup> Der Regierungsrat bezeichnet im Budget und soweit möglich bereits im Finanzplan diejenigen Ausgabenpositionen, die nicht als gebunden gelten und somit gemäss § 23 der Kantonsverfassung[^2] dem obligatorischen oder fakultativen Referendum unterstehen.
+
+###### § 4 Rechnungsmodell
+
+<sup>1</sup> Die Rechnungsführung und -darstellung erfolgt in Anlehnung an die Empfehlungen gemäss Handbuch «Harmonisiertes Rechnungslegungsmodell für die Kantone und Gemeinden HRM2», herausgegeben von der Konferenz der Kantonalen Finanzdirektorinnen und Finanzdirektoren (FDK).
+
+###### § 5 Vertretung bei Beteiligungen
+
+<sup>1</sup> Die Vertretung in Organen juristischer Personen, deren Mitglied der Kanton ist oder an denen er finanziell beteiligt ist, obliegt der Finanzverwaltung, soweit der Regierungsrat nichts anderes bestimmt.
+
+###### § 6 Konzernkosten
+
+<sup>1</sup> Für Betriebe und Anstalten, die sich eigenwirtschaftlich finanzieren, legt der Regierungsrat die übergeordneten Konzernkosten und Konzessionsabgeltungen jährlich mit dem Budget fest.
+
+# 2. Haushaltsteuerung
+
+###### § 7 Rechnungsführung
+
+<sup>1</sup> Die Rechnungsführung richtet sich nach den anerkannten Regeln eines geordneten Rechnungswesens. Es gilt das vom Regierungsrat erlassene Handbuch über das Rechnungswesen des Kantons.
+
+###### § 8 Kontenplan
+
+<sup>1</sup> Die Finanzverwaltung bestimmt nach Anhörung der betroffenen Ämter den Kontenplan.
+
+###### § 9 Verfügung über Kredite
+
+<sup>1</sup> Die Departemente, die Staatskanzlei sowie die Ämter und Betriebe sind für die Verwendung der bewilligten Kredite verantwortlich.
+
+<sup>2</sup> Soweit nicht anders geregelt, gelten über bewilligte Budgetkredite die folgenden Verfügungskompetenzen:
+
+- 1. Ämter und Betriebe bis
+- 2. Departemente und Staatskanzlei über
+
+Für die Verfügung über Budgetkredite ab Fr. 100 000.– ist grundsätzlich der Regierungsrat zuständig. Er regelt die Einzelheiten.
+
+<sup>3</sup> Die Departemente und die Staatskanzlei können die Verfügungsberechtigung ihrer Ämter und Betriebe einschränken oder erhöhen.
+
+###### § 10 Spezialfinanzierungen
+
+<sup>1</sup> Die bilanzierten Saldi der Spezialfinanzierungen sind zu verzinsen.
+
+<sup>2</sup> Der Zinssatz wird jährlich festgelegt. Massgebend ist der Satz für fünf Jahres-Kassenobligationen der Thurgauer Kantonalbank. Vorbehalten bleiben übergeordnete gesetzliche Verzinsungsregelungen.
+
+###### § 11 Landkreditkonto
+
+<sup>1</sup> Für die Führung des Landkreditkontos gilt das vom Regierungsrat erlassene Reglement.
+
+###### § 12 Ausgabenstabilisierung
+
+<sup>1</sup> Der Nachweis der Einhaltung der Ausgabenstabilisierung ist im Rechnungsabschluss darzustellen.
+
+<sup>2</sup> Für das Budget ist das nominale BIP-Wachstum der letzten acht Jahre als Vorgabe massgebend.
+
+<sup>3</sup> Der Nachweis ist anhand des gleitenden Durchschnitts der zurückliegenden acht Jahre zu berechnen.
+
+<sup>4</sup> Das nationale nominale Bruttoinlandprodukt (BIP) dient solange als Orientierungsgrösse, bis ein offizielles regionales BIP vorliegt.
+
+###### § 13 Finanzkennzahlen
+
+<sup>1</sup> Die Finanzkennzahlen werden laut den anerkannten Formeln gemäss HRM2 berechnet.
+
+###### § 14 Zuordnung zur Investitionsrechnung
+
+<sup>1</sup> Ausgaben ab einem Gesamtkredit von Fr. 100 000.–, die zu einem Mehrwert mit mehrjähriger Nutzungsdauer führen, sind in der Regel der Investitionsrechnung zuzuordnen.
+
+###### § 15 Ertrag LSVA
+
+<sup>1</sup> Der Kantonsanteil an der leistungsabhängigen Schwerverkehrsabgabe des Bundes (LSVA) gilt als frei verfügbare Einnahme und wird wie folgt verbucht:
+
+- 1. 45 % des Kantonsanteils werden zur Reduktion der Nettobelastung der Aufwendungen im Kantonsstrassenunterhalt eingesetzt;
+- 2. 45 % des Kantonsanteils werden zur Reduktion der Nettobelastung der Aufwendungen im regionalen Personenverkehr eingesetzt;
+- 3. 10 % des Kantonsanteils werden in eine Rückstellung, insbesondere für besondere Vorhaben und Projekte des gemischten Verkehrs, überführt.
+
+###### § 16 Ertrag Kontrollschilderauktion
+
+<sup>1</sup> Der Nettoertrag aus der Kontrollschilderauktion des Strassenverkehrsamtes wird in eine Spezialfinanzierung überführt, die der Förderung der Verkehrssicherheit, insbesondere der Prävention im Strassenverkehr dient.
+
+###### § 17 Ertrag aus Swisslos
+
+<sup>1</sup> Über die zweckgebundenen Erträge von Swisslos entscheidet der Regierungsrat.
+
+<sup>2</sup> Der Gesamtertrag wird wie folgt aufgeteilt:
+
+- 1. 81 % an den Lotteriefonds Kultur, Natur, Gesellschaft;
+- 2. 19 % an den Sporttotofonds.
+
+<sup>3</sup> Das Departement für Finanzen und Soziales regelt die Einzelheiten des Vollzugs.
+
+# 3. Kreditrecht
+
+###### § 18 Verpflichtungskredite
+
+<sup>1</sup> Zu neu beantragten Verpflichtungskrediten ist in der Regel in der Budgetbotschaft eine Erläuterung zu verfassen.
+
+###### § 19 Kontrolle
+
+<sup>1</sup> Die Departemente und die Staatskanzlei führen die Kontrolle über alle laufenden Verpflichtungskredite.
+
+###### § 20 Abrechnung
+
+<sup>1</sup> Über abgeschlossene Verpflichtungskredite ist im entsprechenden Geschäftsbericht Rechenschaft abzulegen.
+
+###### § 21 Kreditüberschreitung
+
+<sup>1</sup> Im Geschäftsbericht begründet der Regierungsrat wesentliche Kreditüberschreitungen. Als wesentlich gelten in der Erfolgsrechnung Abweichungen von mehr als 10 % und mindestens Fr. 50 000.–, in der Investitionsrechnung Abweichungen von mehr als 10 % und mindestens Fr. 100 000.–.
+
+# 4. Rechnungslegung
+
+###### § 22 Inhalt der Jahresrechnung und Anhang
+
+<sup>1</sup> Die Jahresrechnung soll eine transparente und nachvollziehbare Darstellung der finanziellen Verhältnisse ermöglichen.
+
+<sup>2</sup> Im Anhang zur Bilanz sind folgende Informationen und Übersichten aufzulisten:
+
+- 1. Eigenkapitalnachweis;
+- 2. Eventualverpflichtungen;
+- 3. Verpflichtungskredite;
+- 4. Darlehen des Finanzvermögens;
+- 5. abzuschreibende Verwaltungsvermögen;
+- 6. Immobilienbestand;
+- 7. Beteiligungen;
+- 8. Fremdkapital;
+- 9. Rückstellungen;
+- 10. Spezialfinanzierungen.
+
+###### § 23 Abschreibungen und Bewertungen
+
+<sup>1</sup> Die Abschreibung des Verwaltungsvermögens erfolgt grundsätzlich linear, basierend auf der Nutzungsdauer. Es gelten folgende Mindestabschreibungssätze:
+
+- 1. Immobilien
+- 2. Mobilien
+- 3. Informatikinvestitionen
+- 4. Strassenbauten
+
+<sup>2</sup> Investitionsbeiträge und Strasseninvestitionen können sofort voll abgeschrieben werden.
+
+<sup>3</sup> Die Immobilien des Finanzvermögens sind mindestens alle zehn Jahre einer Neubewertung zu unterziehen.
+
+<sup>4</sup> Der Regierungsrat kann im Budget und im Rechnungsabschluss höhere Abschreibungssätze anwenden. Die Abweichungen sind zu begründen.
+
+# 5. Finanzielle Führung auf Verwaltungsebene
+
+###### § 24 Controlling
+
+<sup>1</sup> Die Departemente und die Staatskanzlei stellen in ihrem Verantwortungsbereich ein systematisches Controlling sicher. Auf Mitte und Ende Jahr ist dem Regierungsrat ein interner Gesamtcontrollingbericht zur Genehmigung vorzulegen.
+
+###### § 25 Risikominimierung
+
+<sup>1</sup> Die Departemente und die Staatskanzlei verlangen von allen Ämtern und Betrieben eine kontinuierliche Risikobeurteilung und erstatten dem Regierungsrat jeweils mit dem Controllingbericht per Ende Jahr darüber Bericht.
+
+<sup>2</sup> Das Departement für Finanzen und Soziales erlässt für die Risikobeurteilung Richtlinien.
+
+###### § 26 Internes Kontrollsystem
+
+<sup>1</sup> Die Departemente und die Staatskanzlei überprüfen jährlich die Angemessenheit der in ihrem Verantwortungsbereich eingesetzten internen Kontrollsysteme.
+
+###### § 27 Geldmittelbewirtschaftung
+
+<sup>1</sup> Das Departement für Finanzen und Soziales erlässt zuhanden der Finanzverwaltung ein Reglement über die Mittelbeschaffung und -bewirtschaftung und bringt es dem Regierungsrat zur Kenntnis.
+
+###### § 28 Interne Verrechnungen
+
+<sup>1</sup> Die internen Verrechnungen richten sich nach dem Handbuch über das Rechnungswesen.
+
+###### § 29 Kreditverantwortung
+
+<sup>1</sup> Die Departemente und die Staatskanzlei sowie die Ämter und Betriebe sind für die sachgerechte Verwendung der gesprochenen Kredite verantwortlich.
+
+<sup>2</sup> Sie organisieren die Auszahlungskompetenzen im Rahmen der übergeordneten Verfügungskompetenzen.
+
+###### § 30 Kostenrechnung
+
+<sup>1</sup> Ämter und Betriebe mit Leistungsauftrag und Globalbudget ermitteln die Leistungskosten mittels einer Kostenträgerrechnung.
+
+###### § 31 Bonus / Malus
+
+<sup>1</sup> Ämter und Betriebe mit Globalbudgets können gegen Nachweis einer positiven Saldoabweichung Rückstellungen bilden.
+
+<sup>2</sup> Das Handbuch für das Rechnungswesen regelt die Einzelheiten.
+
+###### § 32 Eventualverpflichtungen und Eventualguthaben
+
+<sup>1</sup> Die Ämter und Betriebe führen über bedingt rückzahlbare Forderungen sowie für Bürgschaften, Pfandbestellungen und Garantien des Staates ein Inventar und einen Gewährleistungsspiegel.
+
+<sup>2</sup> Die Departemente und die Staatskanzlei prüfen die Inventare und melden sie jeweils Ende Jahr an die Finanzverwaltung zuhanden des Geschäftsberichts.
+
+###### § 33 Zahlungsverkehr
+
+<sup>1</sup> Zwecks Optimierung der Mittelbewirtschaftung wird der Zahlungsverkehr in der Regel von der Finanzverwaltung geführt.
+
+<sup>2</sup> Die dezentrale Führung von Post- und Bankkonten bedarf der Zustimmung der Finanzverwaltung. Die Verfügungsberechtigung über Geldkonten hat grundsätzlich mit Kollektivunterschrift zu erfolgen.
+
+###### § 34 Forderungsabschreibungen
+
+<sup>1</sup> Die Kompetenz zur Abschreibung von Forderungen liegt beim in der Sache zuständigen Departement und der Staatskanzlei. Soweit die Uneinbringlichkeit ausgewiesen ist, können Beträge bis Fr. 1 000.– durch die zuständigen Ämter und Betriebe abgeschrieben werden. Abgeschriebene Forderungen bleiben pro memoria in den Büchern, bis die Uneinbringlichkeit definitiv feststeht.
+
+###### § 35 Teilzahlungen
+
+<sup>1</sup> Für Arbeiten und Lieferungen, die der Staat in Auftrag gibt oder subventioniert, können bei entsprechendem Leistungsnachweis Teilzahlungen vereinbart werden.
+
+###### § 36 Forderungserlasse
+
+<sup>1</sup> Die Zuständigkeit für Forderungserlasse liegt unter dem Vorbehalt spezialrechtlicher Bestimmungen beim Departement für Finanzen und Soziales. Beträge bis Fr. 500.– können von den zuständigen Ämtern und Betrieben erlassen werden. Mit dem Forderungserlass erlischt die Forderung; sie ist gleichzeitig abzuschreiben.
+
+###### § 37 Inkasso
+
+<sup>1</sup> Die Finanzverwaltung regelt das Inkasso für die zentrale und dezentrale Verwaltung. Sie erlässt die entsprechenden Richtlinien.
+
+# 6. Finanzkontrolle
+
+###### § 38 Zusammenarbeit
+
+<sup>1</sup> Die Finanzkontrolle verkehrt mit den Departementen, der Staatskanzlei sowie den Ämtern und Betrieben direkt.
+
+<sup>2</sup> Sie kann alle für eine einwandfreie Kontrolle des Rechnungswesens, einschliesslich der internen Kontrollsysteme, erforderlichen Belege und Auskünfte verlangen.
+
+<sup>3</sup> Die Departemente und die Staatskanzlei sowie die Ämter und Betriebe sind verpflichtet, alle Entscheide mit finanzieller Tragweite der Finanzkontrolle unverzüglich bekannt zu geben.
+
+###### § 39 Beizug von Sachverständigen
+
+<sup>1</sup> Die Finanzkontrolle kann Sachverständige beiziehen, sofern die Durchführung ihrer Aufgaben besondere Fachkenntnisse erfordert oder mit ihrem eigenen Personal nicht gewährleistet werden kann.
+
+###### § 40 Revisionsberichte
+
+<sup>1</sup> Über ausgeführte Revisionen wird ein Bericht erstellt. Der Bericht geht an die geprüfte Stelle, deren vorgesetzte Stelle (zuständiges Departement, Staatskanzlei, Obergericht oder Verwaltungsgericht) und an das Departement für Finanzen und Soziales.
+
+<sup>2</sup> Die Kontrolle der Grundbuchämter und Notariate obliegt dem Grundbuch- und Notariatsinspektorat, diejenige der Betreibungsämter dem Konkursamt und Betreibungsinspektorat. Die Finanzkontrolle führt Finanzrevisionen durch.
+
+<sup>3</sup> Das Departement für Finanzen und Soziales kann der Finanzkontrolle weitere Revisionsaufgaben übertragen. Die Finanzkontrolle kann Aufträge ablehnen, wenn die Abwicklung des ordentlichen Prüfprogramms oder ihre Unabhängigkeit gefährdet wird.
+
+<sup>4</sup> In besonderen Fällen kann der Regierungsrat andere Stellen mit Prüfungsaufgaben betrauen.
+
+###### § 41 Beanstandungen
+
+<sup>1</sup> Werden unwesentliche Mängel, insbesondere Fehler formeller Art festgestellt, werden diese von der geprüften Stelle unverzüglich behoben. Die Finanzkontrolle kann die geprüfte Stelle auffordern, einen schriftlichen Bericht über die Behebung der Mängel zu erstatten.
+
+<sup>2</sup> Werden wesentliche Mängel festgestellt, setzt die Finanzkontrolle der geprüften Stelle eine Frist um auf dem Dienstweg schriftlich dazu Stellung zu nehmen und Auskunft über die getroffenen oder eingeleiteten Massnahmen zu erteilen.
+
+###### § 42 Aufhebung bisherigen Rechtes
+
+<sup>1</sup> Die Verordnung des Regierungsrates zum Gesetz über den Finanzhaushalt vom 26. Mai 1992 wird aufgehoben.
+
+###### § 43 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung und das Gesetz über den Finanzhaushalt des Staates vom 15. Juni 2011 treten am 1. Januar 2012 in Kraft.
+
+ABl. 49/2011
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 29.11.2011 | 01.01.2012 | Erstfassung | ABl. 49/2011 |
+
+[^1]: 611.1
+[^2]: 101
