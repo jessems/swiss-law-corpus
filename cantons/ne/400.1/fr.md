@@ -1,146 +1,648 @@
 ---
 jurisdiction: "NE"
 number: "400.1"
-title: "Loi sur les structures d'accueil de la petite enfance"
+title: "Loi sur l'accueil des enfants"
 lang: "fr"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/53438/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/53440/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10055"
 format: "pdf"
 ---
 
 400.1
-6
-février
-2001
+28
+septembre
+2010
 
 Loi
-sur les structures d'accueil de la petite enfance
+sur l'accueil des enfants (LAE)
+
+Etat au
+er
+1 janvier 2012
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-sur la proposition du Conseil d'Etat, du 20 décembre 2000,
+vu l'initiative législative populaire cantonale "Pour un nombre approprié de
+structures d'accueil de qualité", déposée le 27 juillet 2007;
+sur la proposition du Conseil d'Etat, du 28 juin 2010,
 décrète:
 
-1. Dispositions générales
+CHAPITRE PREMIER
+Dispositions générales
 But
 
-Article premier La loi vise à permettre l'offre d'un nombre de places d'accueil
-en proportion avec la demande, pour les enfants dès leur naissance, jusqu'à
-leur entrée à l'école obligatoire, et au-delà, ainsi qu'à garantir la qualité des
-prestations offertes. Elle règle l'octroi de subventions aux structures d'accueil
-de la petite enfance.
+Article premier La présente loi a pour but:
+a) de développer l'accueil extrafamilial des enfants de leur naissance jusqu'à
+la fin du second cycle scolaire;
+b) de garantir la qualité et l'universalité de l'accueil extrafamilial;
+c) d'encourager le développement de l'accueil extrafamilial d'enfants à besoins
+spécifiques et la garde d'enfants malades;
+d) d'encourager le développement d'accueil familial de jour;
+e) d'encourager le développement préscolaire et parascolaire, de sorte à
+atteindre un taux de couverture de 30% pour l'accueil préscolaire et de 15%
+pour l'accueil parascolaire;
+f) de régler les modes de financement de l'accueil des enfants par l'Etat, les
+communes, les employeurs et les représentants légaux.
 
 Champ
 d'application
 
-Art. 2 La loi est applicable à toutes les structures d'accueil, qu'elles soient
-publiques ou privées, à but non lucratif, et qui:
+Art. 2 La présente loi est applicable à toutes les structures d'accueil
+extrafamilial à but non lucratif, qu'elles soient publiques ou privées, et qui:
 a) sont autorisées à exercer une activité, conformément à la législation
 fédérale sur le placement d'enfants hors du milieu familial;
 b) sont ouvertes à tous les enfants, sans discrimination, dans la mesure où
-elles sont équipées pour leur fournir un encadrement adéquat.
+elles sont équipées pour leur fournir un encadrement adéquat;
+c) bénéficient des subventions au sens de la présente loi.
 
-2. Rôle des communes
-Répartition des
-tâches
+Définitions
 
-Art. 3 1Il incombe aux communes de veiller à ce qu'il y ait un nombre adéquat
-de places d'accueil. Le département compétent coordonne les efforts dans le
-cadre d'un plan d'équipement cantonal et est à la disposition des communes
-pour les aider et les conseiller dans cette tâche.
+Art. 3 Dans la présente loi, on entend par:
+a) structures d'accueil préscolaire: les institutions qui accueillent les enfants de
+leur naissance jusqu'à leur scolarisation;
 
-Planification
+o
 
-2
-
-Chaque commune est tenue d'établir, en concertation avec les partenaires
-concernés (associations de parents, entreprises, structures d'accueil, etc.) une
-planification qui permette une couverture de ses besoins, tant quantitatifs que
-qualitatifs. Au besoin, les communes peuvent se regrouper.
-
-Structures privées
-
-3
-
-Dans l'établissement de sa planification, l'autorité communale tient compte de
-l'ensemble des structures constituant l'offre, tant publiques que privées.
-
-Collaboration
-intercommunale
-
-Art. 4 Dans le cadre du plan d'équipement cantonal, les structures d'accueil
-reconnues au sens de la loi acceptent les enfants domiciliés dans toutes les
-communes du canton. Elles facturent le prix de la journée à la commune du
-domicile légal des enfants, soit le prix coûtant diminué des subventions de
-l'Etat.
-
-FO 2001 No 35
+FO 2010 N 41
 
 1
 
 400.1
-3. Principes et conditions d'octroi des subventions cantonales
-Subvention
-cantonale
+b) structures d'accueil parascolaire: les institutions qui accueillent les enfants,
+dès leur scolarisation et jusqu'à la fin du second cycle scolaire, en dehors
+des horaires scolaires;
+c) structures d'accueil familial de jour: les organismes qui coordonnent
+l'accueil familial de jour;
+d) taux de couverture: le nombre de places d'accueil offertes pour 100 enfants
+pour la classe d'âge concernée;
+e) prix coûtant brut: ensemble des charges d'exploitation journalières
+reconnues par l'autorité; valant référence maximale cantonale;
+f) prix de référence de facturation: base pour la détermination de la
+participation des représentants légaux au coût de l'accueil;
+g) prix coûtant net: ensemble des charges d'exploitation journalières
+reconnues par l'autorité, pour chaque structure d'accueil extrafamilial,
+réduites de la participation du fonds pour les structures d'accueil
+extrafamilial.
 
-Art. 5 Une subvention cantonale ne peut être accordée que si la structure
-d'accueil remplit les exigences prévues par la loi; elle est subordonnée aux
-conditions prévues par les dispositions d'application édictées par le Conseil
-d'Etat (appelées ci-après dispositions d'application).
+CHAPITRE 2
+Rôle de l'Etat
+Principe
 
-Salaires
+Art. 4 1L’Etat soutient la création et le développement de structures d’accueil
+extrafamilial.
+2
 
-Art. 6 L'Etat prend en charge au moins 20% des salaires du personnel au
-bénéfice d'une formation reconnue, selon les dispositions d'application,
-notamment en ce qui concerne la proportion du personnel formé.
+Il coordonne l’action des communes et veille au respect des objectifs de la
+présente loi.
+Subventionnement Art. 5
 
-Formation de base Art. 7
+L’Etat subventionne les structures d’accueil extrafamilial.
 
-L'Etat prend en charge les frais de formation du personnel selon les
-dispositions d'application.
+Prix coûtant bruts
+et prix de
+référence de
+facturation
 
-Perfectionnement
+Art. 6 Les prix coûtant bruts et les prix de référence de facturation pour
+l’accueil préscolaire et pour l’accueil parascolaire sont arrêtés par le Conseil
+d’Etat, après consultation du Conseil consultatif intercommunal des structures
+d’accueil extrafamilial.
 
-Art. 8 L'Etat participe au financement des frais de perfectionnement du
-personnel selon les dispositions d'application.
+Conseil d'Etat
 
-4. Participation des responsables légaux
-Participation des
-responsables
-légaux
+Art. 7 Le Conseil d'Etat est compétent pour prendre toutes les dispositions
+nécessaires à l'exécution de la présente loi et qui ne sont pas attribuées à une
+autre autorité.
 
-Art. 9 La participation financière des responsables légaux est fixée par
-l'autorité communale de domicile de l'enfant, selon les dispositions
-d'application.
-
-5. Dispositions d'exécution et finales
 Département
-compétent
 
-Art. 10 Le Conseil d'Etat désigne le département compétent et arrête les
-dispositions nécessaires à l'exécution de la loi.
+Art. 8 Le département désigné par le Conseil d'Etat (ci-après: le
+département) est chargé de l'application de la présente loi et de ses
+dispositions d'exécution.
 
-Délai d'application
+Service des
+mineurs et des
+tutelles
 
-Art. 11 Les dispositions prévues par la présente loi doivent être exécutées
-dans les cinq ans à partir de son entrée en vigueur.
-Art. 12
+Art. 9 Le service des mineurs et des tutelles (ci-après: le service) est l'organe
+opérationnel du département; il est l'autorité au sens de la présente loi.
+
+CHAPITRE 3
+Rôle des communes
+Principe
+
+Art. 10 1Les communes assument les tâches qui leur sont attribuées par la
+présente loi.
+2
+
+A cet effet, elles peuvent se regrouper.
+
+2
+
+400.1
+Nombre de places
+
+Art. 11 Chaque commune veille à la réalisation des taux de couverture sur
+son territoire ou celui du groupement de communes auquel elle participe.
+
+Conseil consultatif Art. 12 1Le Conseil d'Etat nomme un Conseil consultatif intercommunal des
+intercommunal des structures d’accueil extrafamilial (ci-après: CISA) au début de chaque
+structures
+législature.
+d’accueil
+extrafamilial
+2
+Le CISA est composé de sept membres et de sept membres suppléants,
+1. Nomination
+
+nommés parmi les membres des Conseils communaux, sur proposition des
+communes.
+3
+
+Il se constitue et s'organise lui-même.
+
+2. Missions
+
+Art. 13
 
 1
 
-La loi est soumise au référendum financier obligatoire.
+Le CISA a pour missions:
 
-Référendum finan2
-cier
-obligatoire
-Entrée
-en vigueur Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution. Il
+a) d'être, pour les communes, l'interlocuteur du Conseil d'Etat en matière
+d'accueil extrafamilial;
+b) de donner son avis sur le barème cantonal relatif à l'accueil préscolaire et
+parascolaire;
+c) de préaviser les prix coûtant bruts et les prix de référence de facturation;
+d) de préaviser les modifications des normes prévues aux articles 25 et
+suivants.
+2
 
-fixe la date de son entrée en vigueur.
+Il est consulté, au besoin, sur toute question touchant le domaine de l’accueil
+extrafamilial.
 
-Loi acceptée en votation populaire le 10 juin 2001, par 39.136 oui contre
-10.937 non.
-Loi promulguée par le Conseil d'Etat le 27 juin 2001.
-L'entrée en vigueur est fixée avec effet au 1er janvier 2002.
+CHAPITRE 4
+Participation des employeurs
+Contribution
+
+Art. 14 1Les employeurs versent une contribution qui s’élève au plus à 0,18
+pour cent des salaires déterminants selon la loi fédérale sur l’assurancevieillesse et survivants (LAVS), du 20 décembre 19461), correspondant au
+maximum à 10 millions de francs indexés à l'IPC, base janvier 2011.
+2
+
+La contribution est fixée chaque année par le Conseil d’Etat.
+
+3
+
+Elle est versée dans le fonds pour les structures d’accueil extrafamilial (ciaprès: le fonds).
+Employeurs
+assujettis
+
+Art. 15 La contribution est due par les employeurs assujettis à la loi
+d'introduction de la loi fédérale sur les allocations familiales (LILAFam), du 3
+septembre 20082).
+
+Perception
+
+Art. 16 1La contribution est perçue par les caisses de compensation pour
+allocations familiales au sens de la LILAFam (ci-après: les caisses de
+compensation).
+2
+
+Le Conseil d'Etat règle les modalités de la perception et du transfert au fonds
+des montants prélevés, ainsi que la rémunération des caisses de
+compensation.
+1)
+2)
+
+RS 831.10
+RSN 822.10
+
+3
+
+400.1
+Compétences
+
+Art. 17 Les caisses de compensation sont compétentes pour:
+a) prendre les décisions relatives à la contribution;
+b) adresser les sommations aux employeurs qui ne remplissent pas les
+obligations prescrites;
+c) procéder au recouvrement de la contribution;
+d) adopter les décisions de taxation d'office lorsqu'un employeur tenu de payer
+la contribution néglige, après sommation, de fournir les indications
+nécessaires à son calcul.
+
+Obligation de
+renseigner
+
+Art. 18 L'employeur est tenu de fournir, sur demande des caisses de
+compensation, tous les renseignements nécessaires notamment à la fixation et
+à la perception de la contribution.
+
+Titre exécutoire
+
+Art. 19 Les décisions des caisses de compensation fixant le montant de la
+contribution due par les employeurs, passées en force, valent titre exécutoire,
+au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite
+(LP), du 11 avril 18893).
+
+Réduction de la
+contribution
+
+Art. 20 1Les employeurs qui financent, à titre volontaire, une ou plusieurs
+places d'accueil extrafamilial voient leur contribution au fonds pour les
+structures d'accueil extrafamilial réduite.
+2
+
+Le Conseil d'Etat décide du montant de la réduction sur proposition du
+Conseil de gestion du fonds pour les structures d'accueil extrafamilial.
+
+CHAPITRE 5
+Participation des représentants légaux
+Art. 21 1La participation des représentants légaux aux coûts de l’accueil
+extrafamilial est fixée selon leur capacité contributive.
+2
+
+Elle est calculée par la commune de domicile de l'enfant sur la base du
+barème cantonal arrêté par le Conseil d'Etat pour chaque type d'accueil.
+3
+
+Le Conseil d’Etat fixe les modalités de la participation des représentants
+légaux.
+
+CHAPITRE 6
+Structures d'accueil extrafamilial
+
+Section 1: Dispositions générales
+Universalité de
+l'accueil
+
+Art. 22 Les structures d’accueil extrafamilial subventionnées acceptent les
+enfants domiciliés dans toutes les communes du canton.
+
+Refus de
+subventionnement
+
+Art. 23 1Lorsque les taux de couverture prévus à l’article 1, lettre d sont
+atteints, le subventionnement au sens de la présente loi peut être refusé par
+l'autorité communale et/ou cantonale compétente.
+3)
+
+4
+
+RS 281.1
+
+400.1
+2
+
+Ces nouvelles places d'accueil extrafamilial n'ont pas un droit à l'obtention de
+ces subventions.
+3
+
+Ces subventions sont des aides financières au sens de l'article 3, alinéa 1,
+lettre b, de la loi sur les subventions (LSub), du 1er février 19994).
+Facturation
+
+Art. 24 1Les structures d’accueil extrafamilial subventionnées facturent aux
+communes et aux représentants légaux le coût de l’accueil qui leur incombe.
+2
+
+Elles facturent à la commune du domicile légal de l’enfant le prix coûtant net
+diminué de la participation des représentants légaux.
+3
+
+Une fois par année, le fonds pour les structures d'accueil extrafamilial adresse
+aux représentants légaux une information sur la part de l'Etat et des
+employeurs aux coûts de l'accueil extrafamilial.
+
+Section 2: Conditions environnementales
+Normes générales
+
+Art. 25 1L’environnement de la structure d'accueil extrafamilial et son
+organisation dans l’espace, y compris la disposition et l’équipement des
+bâtiments, doivent correspondre à ses objectifs.
+2
+
+Les structures d'accueil extrafamilial prennent toutes mesures utiles aux fins
+d’assurer la sécurité des enfants.
+3
+
+L’autorité peut fixer des mesures de sécurité propres à chaque structure.
+
+Espace
+
+Art. 26 1L’espace, la lumière et les équipements doivent être suffisants pour
+permettre aux enfants d’évoluer, aux parents d’être accueillis et au personnel
+de travailler.
+2
+
+Chaque enfant doit bénéficier d’un espace intérieur d’au moins trois mètres
+carrés.
+Autorisations
+
+Art. 27 Avant toute utilisation, l'ensemble des locaux de la structure d'accueil
+extrafamilial est soumis à l'autorisation des services communaux et cantonaux
+compétents.
+
+Personnel
+d’encadrement
+des enfants
+
+Art. 28 1Les enfants doivent être pris en charge selon un taux d’encadrement
+correspondant aux tranches d’âge suivantes:
+a) au moins un adulte pour 5 enfants accueillis de moins de 24 mois;
+b) au moins un adulte pour 8 enfants accueillis de 24 à 48 mois;
+c) au moins un adulte pour 12 enfants accueillis de 48 mois à 72 mois;
+d) au moins un adulte pour 18 enfants accueillis dès 72 mois.
+2
+
+La direction de la structure d'accueil extrafamilial doit assurer, selon les
+activités proposées, un encadrement des enfants adapté à leur âge et à leur
+autonomie.
+Personnel formé
+
+Art. 29 1Pour les structures d'accueil préscolaire et parascolaire ouvertes en
+continu, en équivalent plein temps, au moins deux tiers du personnel travaillant
+directement avec les enfants doit avoir une formation reconnue par l’autorité.
+Cette proportion doit être respectée en permanence auprès des enfants.
+
+4)
+
+RSN 601.8
+
+5
+
+400.1
+2
+
+Pour les structures d'accueil préscolaire et parascolaire ouvertes en continu,
+la directrice ou le directeur doit être au bénéfice d'une formation spécifique
+d'une école reconnue.
+3
+
+Pour les structures d'accueil parascolaire non-ouvertes en continu, la
+directrice ou le directeur doit être au bénéfice d'une formation en lien avec
+l'enfance et l'activité proposée.
+Dérogations
+
+Art. 30 1Si les circonstances le justifient, l’autorité cantonale peut accorder
+des dérogations relatives à l’espace intérieur prévu.
+2
+
+Si les circonstances le justifient, l'autorité cantonale peut également accorder
+des dérogations relatives au taux d'encadrement; elles sont toutefois
+strictement limitées dans le temps.
+
+CHAPITRE 7
+Fonds pour les structures d'accueil extrafamilial
+Section 1: Dispositions générales
+Fonds
+
+Art. 31
+
+1
+
+Il est constitué un fonds pour les structures d'accueil extrafamilial.
 
 2
+
+Ce fonds n'a pas la personnalité juridique.
+
+3
+
+Il est soumis à la surveillance du Conseil d'Etat.
+
+Buts
+
+Art. 32 Le fonds a pour buts:
+a) de financer des structures d'accueil extrafamilial;
+b) d'encourager la création de nouvelles places d'accueil extrafamilial.
+
+Section 2: Financement
+Ressources
+
+Art. 33 Les ressources du fonds proviennent des versements
+subventions de l'Etat et des contributions à charge des employeurs.
+
+Subventions de
+l'Etat
+
+Art. 34 Les subventions de l'Etat, sous forme d'indemnités au sens de l'article
+3, alinéa 1, lettre a, de la loi sur les subventions (LSub), du 1er février 1999,
+correspondent à la contribution du fonds après déduction de la contribution des
+employeurs.
+
+Contributions des
+employeurs
+
+Art. 35 Les contributions des employeurs sont définies aux articles 14 et
+suivants de la présente loi.
+
+des
+
+Section 3: Conseil de gestion
+Principe
+
+Art. 36 Un conseil de gestion gère le fonds.
+
+Nomination et
+composition
+
+Art. 37 1Au début de chaque législature, le Conseil d'Etat nomme le Conseil
+de gestion, sur proposition des communes et des employeurs.
+2
+
+Le Conseil de gestion est composé de sept membres représentant:
+
+6
+
+400.1
+a) l'Etat (une personne);
+b) les communes (deux personnes);
+c) les employeurs (quatre personnes dont une représentant les employeurs
+institutionnels).
+Organisation
+
+Art. 38 1Le Conseil de gestion se constitue et s'organise lui-même.
+2
+
+Dans l'exercice de ses compétences, il s'appuie sur les ressources
+administratives du département.
+Compétences
+
+Art. 39 Le Conseil de gestion exerce les compétences suivantes:
+a) encaisser les montants dus au fonds;
+b) procéder aux versements à charge du fonds;
+c) proposer annuellement au Conseil d'Etat le taux de la contribution à charge
+des employeurs, en fonction des dépenses prévues et planifiées;
+d) proposer au Conseil d'Etat la réduction de la contribution des employeurs
+au fonds pour les structures d'accueil extrafamilial;
+e) établir un rapport annuel de gestion à l'intention du Conseil d'Etat.
+
+Section 4: Utilisation du fonds
+Participation du
+fonds aux coûts
+des structures
+d’accueil
+
+Art. 40 1Le financement des structures d'accueil extrafamilial est assuré par
+le fonds, par place occupée, dans la mesure suivante:
+a) 27 pour cent du prix coûtant brut pour l'accueil préscolaire;
+b) 22 pour cent du prix coûtant brut pour l'accueil parascolaire.
+2
+
+L'indexation des prix coûtant bruts est arrêtée par le Conseil d'Etat, mais au
+minimum de l'IPC (base janvier 2014).
+3
+
+La contribution du fonds est versée directement aux structures d’accueil.
+
+CHAPITRE 8
+Disposition pénale
+Art. 41 Quiconque contrevient aux dispositions de la présente loi ou de ses
+dispositions d'exécution, notamment:
+a) quiconque élude ou tente d'éluder le paiement de la contribution;
+b) quiconque s'oppose au contrôle prescrit pour assurer l'application de la
+présente loi ou l'empêche;
+c) quiconque, étant astreint à donner des renseignements, en fournit
+sciemment de faux ou d'incomplets ou refuse d'en fournir sera puni de
+l'amende jusqu'à 40.000 francs.
+
+CHAPITRE 9
+Voies de droit et procédure
+Décisions du
+service
+
+Art. 42 1Les décisions du service peuvent faire l'objet d'un recours auprès du
+département.
+
+7
+
+400.1
+2
+
+Les décisions du département peuvent faire l'objet d'un recours au Tribunal
+cantonal.
+Décisions des
+communes
+
+Art. 43 Les décisions des communes peuvent faire l'objet d'un recours au
+Tribunal cantonal.
+
+Décisions des
+caisses de
+compensation
+
+Art. 44 1Les décisions des caisses de compensation peuvent faire l'objet d'un
+recours auprès du département.
+2
+
+Les décisions du département peuvent faire l'objet d'un recours au Tribunal
+cantonal.
+Décisions du
+conseil de gestion
+
+Art. 45 1Les décisions du Conseil de gestion peuvent faire l'objet d'un recours
+auprès du département.
+2
+
+Les décisions du département peuvent faire l'objet d'un recours au Tribunal
+cantonal.
+Procédure
+
+Art. 46 Les procédures de recours sont régies par la loi sur la procédure et la
+juridiction administratives (LPJA), du 27 juin 19795).
+
+CHAPITRE 10
+Dispositions transitoires et finales
+Réalisation des
+Art. 47 1Les communes ou les groupements de communes veillent à la
+taux de couverture réalisation des taux de couverture prévus par la présente loi dans un délai de
+
+quatre ans dès son entrée en vigueur.
+2
+
+Au 31 décembre 2012, les communes doivent offrir au moins un nombre de
+places correspondant à un taux de couverture de 25% pour l'accueil
+préscolaire et de 8% pour l'accueil parascolaire.
+3
+
+Le Conseil d'Etat veille à ce que les communes respectent cette planification;
+au besoin, il prend les mesures nécessaires.
+4
+
+A cette fin, il s'appuie sur le CISA.
+
+Programme
+d'impulsion
+
+Art. 48 1Pour atteindre les taux de couverture fixés par la loi, le Conseil de
+gestion met sur pied un programme d’impulsion visant à encourager la création
+de nouvelles places d’accueil extrafamilial.
+2
+
+Le programme consiste à verser aux structures d'accueil extrafamilial une
+somme forfaitaire pour la création de chaque nouvelle place d'accueil
+extrafamilial.
+3
+
+Les montants versés à ce titre par le fonds sont les suivants:
+
+a) dans le domaine préscolaire: 2500 francs pour chaque nouvelle place créée
+entre le 1er juillet 2010 et le 31 décembre 2013;
+b) dans le domaine parascolaire: 1500 francs pour chaque nouvelle place
+créée entre le 1er juillet 2010 et le 31 décembre 2013.
+4
+
+Le programme d'impulsion est financé par le fonds pour les structures
+d’accueil extrafamilial.
+5)
+
+8
+
+RSN 152.130
+
+400.1
+Reconnaissance
+
+Art. 49 Les structures d'accueil extrafamilial subventionnées au moment de
+l'entrée en vigueur de la loi sont réputées remplir les conditions prévues par
+celle-ci pour bénéficier des subventions.
+
+Abrogation du droit Art. 50 La loi sur les structures d'accueil de la petite enfance, du 6 février
+en vigueur
+20016), est abrogée.
+Promulgation et
+entrée en vigueur
+
+Art. 517)
+
+1
+
+Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi.
+
+2
+
+Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
+
+3
+
+Abrogé.
+
+4
+
+Abrogé.
+
+La loi, dans sa teneur modifiée par décret du 30 mars 2011 (FO 2011 N° 14), a
+été acceptée en votation populaire le 19 juin 2011, par 27.012 oui contre 9.043
+non.
+Loi promulguée par le Conseil d'Etat le 6 juillet 2011.
+L'entrée en vigueur est fixée avec effet au 1er janvier 2012.
+
+6)
+7)
+
+FO 2001 N° 35
+Teneur selon D du 30 mars 2011 (FO 2011 N° 14)
+
+9
