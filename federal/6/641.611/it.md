@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3393_3393_3393"
 title: "Ordinanza del 20 novembre 1996 sull'imposizione degli oli minerali (OIOm)"
 short: "OIOm"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3393_3393_3393/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3393_3393_3393-20080701-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3393_3393_3393/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3393_3393_3393-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’imposizione degli oli minerali
 641.611
 
 (OIOm)
-del 20 novembre 1996 (Stato 1° luglio 2008)
+del 20 novembre 1996 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 21 giugno 19961
@@ -63,7 +63,7 @@ Nuova voce giusta il n. 13 dell’all. all’O del 3 lug. 2001, in vigore dal 1�
 RS 632.10, All.
 4
 La norma svizzera è pubblicata dall’Associazione svizzera di normazione,
-Mühlenbachstrasse 54, 8008 Zurigo.
+Mühlenbachstrasse 54, 8008 Zurigo (www.snv.ch).
 5
 RS 746.1
 6
@@ -136,7 +136,7 @@ responsabilità.
 
 RS 170.32
 
-Imposizione degli oli minerali – O
+Imposizione degli oli minerali. O
 
 641.611
 
@@ -278,7 +278,7 @@ volumetrici oppure in chilogrammi per le merci misurate secondo la massa.
 
 RS 220
 
-Imposizione degli oli minerali – O
+Imposizione degli oli minerali. O
 
 641.611
 
@@ -329,13 +329,14 @@ prime rinnovabili
 1 L’agevolazione fiscale per carburanti provenienti da materie prime rinnovabili è
 
 concessa secondo la tariffa nell’allegato 2.
+2 Per carburanti provenienti da materie prime rinnovabili s’intendono:
 
 10
 11
 12
 
-[RU 1984 960, 2003 1126. RU 2007 1691]. Vedi ora l’O del 4 apr. 2007
-sugli emolumenti dell’Amministrazione federale delle dogane (RS 631.035).
+[RU 1984 960, 2003 1126. RU 2007 1691]. Vedi ora l’O del 4 apr. 2007 sugli
+emolumenti dell’Amministrazione federale delle dogane (RS 631.035).
 Nuova voce giusta il n. 13 dell’all. all’O del 3 lug. 2001, in vigore dal 1° gen. 2002
 (RU 2001 2091).
 Introdotta dal n. I dell’O del 30 gen. 2008, in vigore dal 1° lug. 2008 (RU 2008 583).
@@ -345,8 +346,6 @@ Introdotta dal n. I dell’O del 30 gen. 2008, in vigore dal 1° lug. 2008 (RU 2
 641.611
 
 Imposte
-
-2 Per carburanti provenienti da materie prime rinnovabili s’intendono:
 
 a.
 
@@ -427,7 +426,7 @@ dal presupposto che essi non soddisfano le esigenze minime di cui al capoverso 1
 La direttiva G13 è pubblicata dalla Società svizzera dell’industria del gas e delle acque
 (SSIGA), Eschenstrasse 10, 8603 Schwerzenbach (www.ssiga.ch).
 
-Imposizione degli oli minerali – O
+Imposizione degli oli minerali. O
 
 Art. 19c
 
@@ -497,7 +496,7 @@ d’intesa con l’Ufficio federale dell’ambiente e con la Segreteria di Stato
 
 14
 
-Convenzioni OIL n. 29 (RS 0.822.713.9), n. 87 (RS 0.822.719.7), n. 98 (RS 0.822.719.9),
+Conv. OIL n. 29 (RS 0.822.713.9), n. 87 (RS 0.822.719.7), n. 98 (RS 0.822.719.9),
 n. 100 (RS 0.822.720.0), n. 105 (RS 0.822.720.5), n. 111 (RS 0.822.721.1), n. 138
 (RS 0.822.723.8) e n. 182 (RS 0.822.728.2)
 
@@ -574,7 +573,7 @@ correttamente e in conformità della legge (impegno particolare); l’impegno, s
 
 8
 
-Imposizione degli oli minerali – O
+Imposizione degli oli minerali. O
 
 641.611
 
@@ -635,7 +634,7 @@ fattura.
 
 Nuovo testo giusta il n. I dell’O del 3 lug. 2002 (RU 2002 2084).
 Nuovo termine giusta il n. I dell’O del 30 gen. 2008, in vigore dal 1° lug. 2008
-(RU 2008 583). Di detta modifica è stato tenuto conto in tutto il presente testo.
+(RU 2008 583). Di detta mod. è tenuto conto in tutto il presente testo.
 Introdotto dal n. I dell’O del 3 lug. 2002 (RU 2002 2084).
 Nuovo testo giusta il n. I dell’O del 3 lug. 2002 (RU 2002 2084).
 Introdotto dal n. I dell’O del 3 lug. 2002 (RU 2002 2084).
@@ -714,18 +713,21 @@ g.
 
 i funzionari consolari di carriera;
 
+Nuovo testo giusta il n. 10 dell’all. dell’O del 7 dic. 2007 sullo Stato ospite
+(RU 2007 6657).
+RS 631.145.0
+Nuovo testo giusta il n. 10 dell’all. dell’O del 7 dic. 2007 sullo Stato ospite
+(RU 2007 6657).
+Nuovo testo giusta il n. 10 dell’all. dell’O del 7 dic. 2007 sullo Stato ospite
+(RU 2007 6657).
+
+Imposizione degli oli minerali. O
+
+641.611
+
 h.
 
 i presidenti delle conferenze e assemblee indette dalle organizzazioni internazionali;
-
-Nuovo testo giusta il n. 10 dell’all. dell’O del 7 dic. 2007 sullo Stato ospite (RS 192.121).
-RS 631.145.0
-Nuovo testo giusta il n. 10 dell’all. dell’O del 7 dic. 2007 sullo Stato ospite (RS 192.121).
-Nuovo testo giusta il n. 10 dell’all. dell’O del 7 dic. 2007 sullo Stato ospite (RS 192.121).
-
-Imposizione degli oli minerali – O
-
-641.611
 
 i.
 
@@ -795,6 +797,13 @@ ticolo 27 lettere b e c.
 3 La carta carburante dev’essere restituita immediatamente all’ufficio di emissione
 
 se:
+
+11
+
+641.611
+
+Imposte
+
 a.
 
 il veicolo menzionatovi è alienato;
@@ -802,12 +811,6 @@ il veicolo menzionatovi è alienato;
 b.
 
 il beneficiario perde il diritto all’esenzione.
-
-11
-
-641.611
-
-Imposte
 
 4 La Direzione generale delle dogane fissa la procedura applicabile all’olio da riscal-
 
@@ -862,9 +865,9 @@ impiegati nel traffico di linea sono esenti da imposta, sempre che siano utilizz
 
 RS 631.0
 Nuovo testo giusta il n. 29 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
+1° mag. 2007 (RU 2007 1469).
 
-Imposizione degli oli minerali – O
+Imposizione degli oli minerali. O
 
 a.
 
@@ -1017,7 +1020,7 @@ Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4565).
 
-Imposizione degli oli minerali – O
+Imposizione degli oli minerali. O
 
 641.611
 
@@ -1155,7 +1158,7 @@ mese che segue il giorno in cui l’imposta diventa esigibile.
 
 16
 
-Imposizione degli oli minerali – O
+Imposizione degli oli minerali. O
 
 Art. 45
 
@@ -1303,7 +1306,7 @@ Introdotta dal n. I dell’O del 30 gen. 2008, in vigore dal 1° lug. 2008 (RU 2
 Nuovo testo giusta il n. I dell’O del 3 lug. 2002 (RU 2002 2084).
 Introdotto dal n. I dell’O del 3 lug. 2002 (RU 2002 2084).
 
-Imposizione degli oli minerali – O
+Imposizione degli oli minerali. O
 
 Art. 47
 
@@ -1362,20 +1365,22 @@ b.
 
 menzionare separatamente le quantità utilizzate a scopi fruenti dell’agevolazione e quelle utilizzate ad altri scopi;
 
+c.
+
+contenere almeno i seguenti dati:
+1. il numero di litri e la data del rifornimento,
+2. la cifra segnata dal contachilometri o dal contatore delle ore di funzionamento al momento del rifornimento, e
 Nuovo testo giusta il n. I dell’O del 13 set. 2006, in vigore dal 1° gen. 2007
 (RU 2006 3925).
 
 19
 
 641.611
-c.
+3.
 
 Imposte
 
-contenere almeno i seguenti dati:
-1. il numero di litri e la data del rifornimento,
-2. la cifra segnata dal contachilometri o dal contatore delle ore di funzionamento al momento del rifornimento, e
-3. la quantità di chilometri percorsi o di ore di funzionamento.
+la quantità di chilometri percorsi o di ore di funzionamento.
 
 3 Per ogni genere di merce, l’impresa di trasporto deve registrare le entrate e le
 
@@ -1388,7 +1393,7 @@ Condizioni formali
 1 Le domande di restituzione devono essere inoltrate su modulo ufficiale alla Dire-
 
 zione generale delle dogane.
-2 Esse vertono sul consumo durante un periodo di un mese sino a dodici mesi.
+2 Esse vertono sul consumo durante un periodo di un mese sino a 12 mesi.
 
 Sezione 3: Restituzione dell’imposta per gli idrocarburi gassosi
 Art. 52
@@ -1429,17 +1434,7 @@ Calcolo dell’importo della restituzione
 secondo aliquote normalizzate fisse, in base al volume di carico.
 2 Il DFF fissa le norme.
 
-38
-
-20
-
-RS 814.318.142.1
-
-Imposizione degli oli minerali – O
-
 Art. 55
-
-641.611
 
 Procedura di restituzione
 
@@ -1448,6 +1443,17 @@ Procedura di restituzione
 zione generale delle dogane, unitamente alla dichiarazione fiscale periodica. Nella
 dichiarazione fiscale egli deduce dal volume imponibile la quantità fruente della
 restituzione.
+
+38
+
+20
+
+RS 814.318.142.1
+
+Imposizione degli oli minerali. O
+
+641.611
+
 2 Se il recupero durante l’operazione di carico non è garantito, non sarà concessa
 
 nessuna restituzione.
@@ -1476,14 +1482,12 @@ Genere e portata
 
 zioni normali per unità di superficie e genere di coltura (consumo secondo norma).39
 2 L’imposta è restituita ai gestori di aziende agricole; l’importo della restituzione è
+
 calcolato in base alla differenza tra l’aliquota normale e l’aliquota ridotta nonché sul
 consumo secondo norma.
 3 Il DFF fissa le norme; esso tiene conto a tal fine dei seguenti tipi d’attività e generi
 
 di trasporto:
-
-39
-
 a.
 
 lavori campestri;
@@ -1500,22 +1504,27 @@ d.
 
 trasporti dalla fattoria ai campi e viceversa;
 
-Nuovo testo giusta il n. I dell’O del 5 lug. 2006, in vigore dal 1° gen. 2007
-(RU 2006 3927).
-
-21
-
-641.611
 e.
-
-Imposte
 
 trasporti di legname dalla foresta a una strada accessibile agli autocarri che
 provvedono al trasporto.
 
 4 Il DFF fissa le aliquote d’imposta ridotte.40
 
+39
+40
+
+Nuovo testo giusta il n. I dell’O del 5 lug. 2006, in vigore dal 1° gen. 2007
+(RU 2006 3927).
+Nuovo testo giusta il n. I dell’O del 5 lug. 2006, in vigore dal 1° gen. 2007
+(RU 2006 3927).
+
+21
+
+641.611
 Art. 59
+
+Imposte
 
 Procedura di restituzione
 
@@ -1562,25 +1571,7 @@ trasporti nelle foreste, sino al posto di lavoro, di operai, materiale e macchin
 4 Il DFF stabilisce per quali veicoli e macchine è accordata la restituzione e fissa le
 
 aliquote d’imposta ridotte.
-
-40
-41
-42
-
-22
-
-Nuovo testo giusta il n. I dell’O del 5 lug. 2006, in vigore dal 1° gen. 2007
-(RU 2006 3927).
-Nuovo testo giusta il n. I dell’O del 5 lug. 2006, in vigore dal 1° gen. 2007
-(RU 2006 3927).
-Abrogato dal n. I dell’O del 5 lug. 2006, con effetto dal 1° gen. 2007
-(RU 2006 3927).
-
-Imposizione degli oli minerali – O
-
 Art. 62
-
-641.611
 
 Procedura di restituzione
 
@@ -1590,6 +1581,19 @@ zione generale delle dogane.
 2 Esse vertono sull’anno civile trascorso o sull’anno forestale; fa stato la situazione
 
 aziendale dell’ultimo giorno del sesto mese.
+
+41
+42
+
+22
+
+Nuovo testo giusta il n. I dell’O del 5 lug. 2006, in vigore dal 1° gen. 2007
+(RU 2006 3927).
+Abrogato dal n. I dell’O del 5 lug. 2006, con effetto dal 1° gen. 2007 (RU 2006 3927).
+
+Imposizione degli oli minerali. O
+
+641.611
 
 Sezione 6a:43
 Restituzione dell’imposta per l’estrazione della pietra da taglio naturale
@@ -1641,7 +1645,8 @@ Condizioni formali
 1 Le domande di restituzione devono essere inoltrate su modulo ufficiale alla Dire-
 
 zione generale delle dogane.
-2 Esse vertono sul consumo durante un periodo di un mese sino a dodici mesi.
+2 Esse vertono sul consumo durante un periodo di un mese sino a 12 mesi.
+
 43
 
 Introdotta dal n. I dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007 (RU 2007 2695).
@@ -1714,7 +1719,7 @@ presente ordinanza, deve comprovare le quantità che sono state utilizzate per s
 
 24
 
-Imposizione degli oli minerali – O
+Imposizione degli oli minerali. O
 
 641.611
 
@@ -1723,7 +1728,7 @@ del consumo) su le entrate, le uscite, il consumo e le scorte in deposito.44
 2 Le domande di restituzione devono essere inoltrate alla Direzione generale delle
 
 dogane. Esse vertono sul consumo o l’impiego di merci durante un periodo di un
-mese sino a dodici mesi.
+mese sino a 12 mesi.
 3 La Direzione generale prescrive la forma dei controlli del consumo e delle doman-
 
 de di restituzione.
@@ -1874,7 +1879,7 @@ rinunciare in singoli casi a determinate esigenze o accordare dei periodi di
 transizione per il loro adempimento, sempre che sia garantita la sicurezza
 fiscale;
 
-Imposizione degli oli minerali – O
+Imposizione degli oli minerali. O
 
 641.611
 
@@ -2015,7 +2020,7 @@ Il credito fiscale sorge nel momento in cui si estingue l’autorizzazione che c
 
 28
 
-Imposizione degli oli minerali – O
+Imposizione degli oli minerali. O
 
 641.611
 
@@ -2095,7 +2100,7 @@ c.
 essere tenuta in chilogrammi per le merci con base di calcolo fondata sulla
 massa;
 Nuovo testo giusta il n. 29 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
+1° mag. 2007 (RU 2007 1469).
 
 29
 
@@ -2114,7 +2119,7 @@ dell’uscita effettive;
 
 f.
 
-essere conservata per 10 anni unitamente ai rispettivi documenti giustificativi.
+essere conservata per dieci anni unitamente ai rispettivi documenti giustificativi.
 
 4 In casi debitamente motivati, la Direzione generale delle dogane può autorizzare la
 tenuta di una contabilità merci non informatizzata.
@@ -2177,7 +2182,7 @@ merci e i rapporti separatamente per ogni depositario.
 
 RS 531.215.41
 
-Imposizione degli oli minerali – O
+Imposizione degli oli minerali. O
 
 641.611
 
@@ -2286,13 +2291,6 @@ Miscelature nei depositi autorizzati
 altri oli minerali.
 2 All’atto della manipolazione le miscelature inevitabili sono tollerate, sempre che:
 
-48
-49
-50
-51
-
-32
-
 a.
 
 la percentuale dei generi di oli minerali aggiunti non superi lo 0,5 per cento
@@ -2302,19 +2300,27 @@ b.
 
 non ne derivi un vantaggio fiscale.
 
+3 A richiesta, la Direzione generale delle dogane può ammettere che per la pulitura
+
+di condotte, serbatoi, altri impianti e mezzi di trasporto nei depositi autorizzati, l’olio
+
+48
+49
+50
+51
+
+32
+
 Nuovo testo giusta il n. I dell’O del 3 lug. 2002 (RU 2002 2084). Vedi anche le disp.
 trans. alla fine di questo testo.
 Abrogato dal n. I dell’O del 3 lug. 2002 (RU 2002 2084).
 Introdotto dal n. I dell’O del 3 lug. 2002 (RU 2002 2084).
 Introdotto dal n. I dell’O del 3 lug. 2002 (RU 2002 2084).
 
-Imposizione degli oli minerali – O
+Imposizione degli oli minerali. O
 
 641.611
 
-3 A richiesta, la Direzione generale delle dogane può ammettere che per la pulitura
-
-di condotte, serbatoi, altri impianti e mezzi di trasporto nei depositi autorizzati, l’olio
 da riscaldamento extra leggero sia mescolato alla quantità di altri oli minerali necessaria al risciacquo. Il depositario autorizzato registra gli oli minerali mescolati.
 
 Sezione 2: Dispositivi per la colorazione e la marcatura
@@ -2373,6 +2379,7 @@ aventi la stessa funzione, che disinseriscono o bloccano le pompe e gli altri
 impianti per lo scarico, il carico o particolari misurazioni di olio da riscaldamento extra leggero, quando è interrotto il procedimento di colorazione e di
 marcatura; possono comprendere dispositivi che consentono la commutazione su un contatore utilizzato per un altro olio minerale (ad es. olio diesel)
 quando il processo di colorazione e di marcatura viene interrotto;
+
 33
 
 641.611
@@ -2445,7 +2452,7 @@ la presentazione dell’intero procedimento tecnico di colorazione e marcatura,
 inclusi i dispositivi previsti, come pure le sostanze per la colorazione e la
 marcatura (soluzioni);
 
-Imposizione degli oli minerali – O
+Imposizione degli oli minerali. O
 
 641.611
 
@@ -2608,7 +2615,7 @@ sito autorizzato o all’ufficio doganale menzionato nel bollettino di scorta, e
 termine previsto dall’articolo 103.
 36
 
-Imposizione degli oli minerali – O
+Imposizione degli oli minerali. O
 
 641.611
 
@@ -2742,9 +2749,9 @@ articoli 44 e 45 della legge.
 38
 
 Nuovo testo giusta il n. 29 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
+1° mag. 2007 (RU 2007 1469).
 
-Imposizione degli oli minerali – O
+Imposizione degli oli minerali. O
 
 Art. 108
 
@@ -2865,7 +2872,7 @@ La presente ordinanza entra in vigore il 1° gennaio 1997.
 all. n. II 1, 2006 2197 all. n. 50. RU 2007 1411 art. 131 cpv. 1]. Vedi ora la L del
 18 mar. 2005 (RS 631.0).
 
-Imposizione degli oli minerali – O
+Imposizione degli oli minerali. O
 
 641.611
 
@@ -2900,95 +2907,23 @@ b.
 
 l’ordinanza del 9 agosto 197260 concernente le aliquote ponderali e la restituzione del sopraddazio sui carburanti.
 
-2. L’ordinanza del 30 giugno 199361 sull’esecuzione di rilevazioni statistiche federali è modificata come segue:
-Allegato
-…
-3. L’ordinanza del 6 luglio 198362 concernente la costituzione di scorte obbligatorie
-di carburanti e combustibili liquidi è modificata come segue:
-Art. 7 cpv. 2
-…
-Art. 8
-Abrogato
-4. L’ordinanza del 22 agosto 198463 sulle tasse dell’amministrazione delle dogane è
-modificata come segue:
-Appendice
-…
+2. a 6. ...61
 
 59
 60
 61
-62
-63
 
 42
 
 [RU 1972 2817, 1987 2346]
 [RU 1972 1888, 1975 1711, 1985 826, 1986 350, 1987 2366]
-RS 431.012.1. La modifica qui appresso é inserita nell’O menzionata.
-RS 531.215.41. La modifica qui appresso é inserita nell’O menzionata.
-[RU 1984 960, 2003 1126. RU 2007 1691].
-
-Imposizione degli oli minerali – O
+Le mod. possono essere consultate alla RU 1996 3393.
 
 641.611
 
-5. L’ordinanza del 3 luglio 198564 concernente l’agevolazione doganale per la benzina senza piombo è modificata come segue:
-Titolo
-…
-Ingresso
-…
-Art. 1
-…
-Art. 3
-Abrogato
-6. Le ordinanze qui appresso vengono adeguate come segue dal punto di vista linguistico:
-a.
+Imposizione degli oli minerali. O
 
-ordinanza dell’8 aprile 198765 sulle strade principali;
-
-b.
-
-ordinanza del 25 aprile 199066 sui contributi per i provvedimenti resi necessari dal traffico stradale giusta l’ordinanza contro l’inquinamento atmosferico;
-
-c.
-
-ordinanza del 9 dicembre 198567 sulla ripartizione delle quote dei dazi d’entrata sui carburanti non direttamente vincolate alle opere;
-
-d.
-
-ordinanza del 6 novembre 199168 concernente i contributi per la soppressione o la sicurezza dei passaggi a livello e per altri provvedimenti intesi a
-separare i modi di traffico (Ordinanza sulla separazione dei modi di traffico);
-
-e.
-
-ordinanza del 30 aprile 198669 concernente i contributi per la costruzione di
-posteggi presso le stazioni dei trasporti pubblici (Ordinanza sui posteggi alle
-stazioni).
-
-L’espressione «legge federale concernente i dazi sui carburanti» è sostituita mediante adeguamento grammaticale dei rispettivi testi con «legge federale concernente
-l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata».
-
-64
-65
-66
-67
-68
-69
-
-[RU 1985 831, 1987 2321, 1988 2002, 1993 3195, 1997 2832. RU 1999 2498 II let. b]
-[RU 1987 725 1278, 1996 2243, 1999 2204 2387 n. I 3. RU 2007 5987 art. 34 n. 2]
-[RU 1990 695, 1997 1586, 2004 4623. RU 2007 5987 art. 34 n. 3]
-[RU 1985 1967, 1995 1327. RU 2007 5987 art. 34 n. 4]
-[RU 1991 2404, 1997 1599, 2004 4625. RU 2007 5987 art. 34 n. 5]
-[RU 1986 1201, 1987 874]
-
-43
-
-641.611
-
-Imposte
-
-Allegato 270
+Allegato 262
 (art. 19a cpv. 1)
 
 Tariffa d’imposta per i carburanti provenienti da materie prime
@@ -2999,11 +2934,9 @@ Voce di tariffa
 
 cap. 15
 2207. 1000
-3824. 9030
+3826. 0010
 
-70
-
-44
+62
 
 Designazione della merce
 
@@ -3046,4 +2979,14 @@ fr.
 0.00
 0.00
 
-Introdotto dal n. II dell’O del 30 gen. 2008, in vigore dal 1° lug. 2008 (RU 2008 583).
+Introdotto dal n. II dell’O del 30 gen. 2008 (RU 2008 583). Aggiornato dal n. 14 dall'all. 3
+all'O del 22 giu. 2011 concernente la modifica della tariffa doganale, in vigore dal
+1° gen. 2012 (RU 2011 3331).
+
+43
+
+641.611
+
+44
+
+Imposte
