@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "312.111"
 title: "Vollzugsverordnung zum Gesetz über die Landwirtschaft"
 lang: "de"
-version: "2010-05-01"
-source: "https://www.lexfind.ch/tolv/81761/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/81762/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16589"
 format: "pdf-layout"
 ---
@@ -77,22 +77,9 @@ Gesuche werden nach den Kriterien Innovation, Diversifikation, Marktorientierung
 
 <sup>3</sup> Das Beitragsgesuch ist jährlich einzureichen. Die Rechnung des Vorjahres sowie das Budget des Gesuchsjahres sind beizulegen.
 
-###### § 8[^5] Viehversicherungen
+###### § 8[^5]
 
-<sup>1</sup> Der Kanton unterstützt Viehversicherungen von bäuerlichen Organisationen, deren Mitglieder Bewirtschafterinnen oder Bewirtschafter mit Wohnsitz im Kanton Schwyz sind, mit jährlichen Beiträgen.
-
-<sup>2</sup> Die Beiträge betragen:
-
-- a) je Rindvieh: Fr. 3.50;
-- b) je Schaf, Ziege und Zuchtschwein: Fr. 1.--.
-
-<sup>3</sup> Die Viehversicherungen unterbreiten dem Amt für Landwirtschaft alljährlich bis 31. August die zur Berechnung der Beiträge erforderlichen Unterlagen.
-
-###### § 9[^6] Hagelversicherung
-
-<sup>1</sup> Die Schweizerische Hagelversicherungsgesellschaft in Zürich erhält zu Gunsten der versicherten landwirtschaftlichen Grundeigentümer im Kanton Schwyz einen jährlichen Beitrag von 10 % der Nettoprämien, abzüglich der Rückvergütungen.
-
-<sup>2</sup> Sie unterbreitet dem Amt für Landwirtschaft alljährlich die erforderlichen Unterlagen zur Berechnung des Kantonsbeitrages.
+###### § 9[^6]
 
 # IV. Besonders ökologische Produktionsformen
 
@@ -330,12 +317,12 @@ Die Verordnung zur Öko-Qualitätsverordnung vom 17. April 2002 (§§ 5 – 7)[^
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 20-593 mit Änderungen vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159), vom 17. Juni 2008 (GS 22-22j) und vom 20. April 2010 (GS 22-100).
+[^1]: GS 20-593 mit Änderungen vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159), vom 17. Juni 2008 (GS 22-22j), vom 20. April 2010 (GS 22-100) und vom 6. Dezember 2011 (GS 23-20).
 [^2]: SRSZ 312.100.
 [^3]: Abs. 1 in der Fassung vom 17. Juni 2008.
 [^4]: Abs. 2 aufgehoben am 17. Juni 2008.
-[^5]: Abs. 3 in der Fassung vom 17. Juni 2008.
-[^6]: Abs. 2 in der Fassung vom 17. Juni 2008.
+[^5]: Aufgehoben am 6. Dezember 2011.
+[^6]: Aufgehoben am 6. Dezember 2011.
 [^7]: Fassung vom 17. Juni 2008.
 [^8]: SR 910.13.
 [^9]: Fassung vom 17. Juni 2008.
@@ -359,4 +346,4 @@ Die Verordnung zur Öko-Qualitätsverordnung vom 17. April 2002 (§§ 5 – 7)[^
 [^27]: SR 221.213.2.
 [^28]: Fassung vom 17. Juni 2008.
 [^29]: SRSZ 312.220.
-[^30]: Abl 2004 1842. Änderungen vom 11. Dezember 2007 sind am 1. Januar 2008 (Abl 2007 2402), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339) und vom 20. April 2010 am 1. Mai 2010 (Abl 2010 064) in Kraft getreten.
+[^30]: Abl 2004 1842. Änderungen vom 11. Dezember 2007 sind am 1. Januar 2008 (Abl 2007 2402), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339), vom 20. April 2010 am 1. Mai 2010 (Abl 2010 064) und vom 6. Dezember 2011 am 1. Januar 2012 (Abl 2011 2611) in Kraft getreten.
