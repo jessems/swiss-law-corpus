@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "271.1"
 title: "Einführungsgesetz zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/120306/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/120310/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21761"
 format: "pdf"
 ---
@@ -162,7 +162,8 @@ Verfahren:
 Art. 611 Abs. 2: Losbildung bei der Erbteilung,
 Art. 612 Abs. 3: Anordnung der Art der Versteigerung von Erbschaftssachen,
 Art. 763: Anordnung der Inventaraufnahme bei der Nutzniessung,
-Art. 861 Abs. 2: Hinterlegung von geschuldeten Beträgen durch den Grundpfandschuldner,
+Art. 851 Abs. 2 [Fassung vom 16. 6. 2011] : Hinterlegung von geschuldeten Beträgen durch den
+Grundpfandschuldner,
 Art. 977: Berichtigung von Grundbucheintragungen.
 2. Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen
 Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) [SR 220] (OR)
@@ -1257,17 +1258,17 @@ Entziehen sich Jugendliche dem Vollzug der Sanktion durch Flucht oder widersetze
 beharrlich, kann die Jugendanwaltschaft sie für höchstens sieben Tage in Arrest setzen.
 Art. 90
 Beschwerde gegen disziplinarische Massnahmen
-1 Gegen die Verhängung einer Arreststrafe durch die Jugendanwaltschaft oder durch die Leitung einer
+1 Gegen die Verhängung einer Arreststrafe durch die Jugendanwaltschaft kann die oder der Jugendliche
 
-privaten Einrichtung kann die oder der Jugendliche oder die gesetzliche Vertretung unmittelbar im
-Anschluss an die Eröffnung, spätestens jedoch innert zehn Tagen nach Zustellung der schriftlichen
-Begründung bei der Präsidentin oder dem Präsidenten des Jugendgerichts schriftlich Beschwerde
-erheben.
+oder die gesetzliche Vertretung unmittelbar im Anschluss an die Eröffnung, spätestens jedoch innert zehn
+Tagen nach Zustellung der schriftlichen Begründung bei der Präsidentin oder dem Präsidenten des
+Jugendgerichts schriftlich Beschwerde erheben. [Fassung vom 16. 6. 2011]
 2 Die Beschwerde hat keine aufschiebende Wirkung, es sei denn, sie werde von der Präsidentin oder dem
 
 Präsidenten des Jugendgerichts ausdrücklich angeordnet.
-3 Die Präsidentin oder der Präsident des Jugendgerichts entscheidet endgültig.
+3 Gegen Beschwerdeentscheide der Präsidentin oder des Präsidenten des Jugendgerichts kann innert 30
 
+Tagen seit der Eröffnung beim Obergericht Beschwerde geführt werden. [Fassung vom 16. 6. 2011]
 4.5 Kosten
 Art. 91
 Verfahrenskosten (Art. 424 StPO)
@@ -1497,3 +1498,10 @@ BAG 09–147, in Kraft am 1. 1. 2010 bzw. 1. 1. 2011
 Änderungen
 15.3.2010 G
 über den Straf- und Massnahmenvollzug, BAG 10–74 (II.), in Kraft am 1. 1. 2011
+16.6.2011 G
+betreffend die Einführung des Schweizerischen Zivilgesetzbuches, BAG 11–116 (II.), in Kraft am 1. 1.
+
+2012
+16.6.2011 G
+über freiheitsbeschränkende Massnahmen im Vollzug von Jugendstrafen und -massnahmen und in der
+stationären Jugendhilfe, BAG 11–117 (Art. 25), in Kraft am 1. 1. 2012
