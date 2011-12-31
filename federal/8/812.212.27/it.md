@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/592"
 title: "Ordinanza del 18 agosto 2004 sui medicamenti per uso veterinario (Ordinanza sui medicamenti veterinari, OMVet)"
 short: "OMvet"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20110101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui medicamenti per uso veterinario
 812.212.27
 
 (Ordinanza sui medicamenti veterinari, OMVet)
-del 18 agosto 2004 (Stato 1° gennaio 2011)
+del 18 agosto 2004 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5 capoverso 2 lettera b, 42 capoverso 3, 44 e 82 capoverso 2
@@ -161,7 +161,7 @@ l’indicazione;
 
 Nuovo testo giusta il n. II 1 dell’all. 2 dell’O del 23 nov. 2005 sulle derrate alimentari e
 gli oggetti d’uso, in vigore dal 1° gen. 2006 (RU 2005 5451).
-Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° gen. 2011
 (RU 2010 2311).
 RS 812.212.1
 
@@ -600,7 +600,7 @@ designazione e numero di omologazione della premiscela per foraggi medicinali;
 
 Nuovo testo giusta il n. I dell’O del 24 mar. 2010, in vigore dal 15 apr. 2010
 (RU 2010 1299).
-Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° gen. 2011
 (RU 2010 2311).
 RS 916.401
 
@@ -765,7 +765,7 @@ zioni della legge federale del 12 giugno 200925 sulla sicurezza dei prodotti
 10
 
 RS 930.11
-Nuovo testo giusta il n. II 3 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti,
+Nuovo testo giusta il n. II 3 dell’all. 4 all’O del 19 mag. 2010 sulla sicurezza dei prodotti,
 in vigore dal 1° lug. 2010 (RU 2010 2583).
 
 Medicamenti veterinari
@@ -804,14 +804,15 @@ scaduti.
 2 Se tale conferma non può essere rilasciata, occorre consegnare una copia del gior-
 
 nale dei trattamenti e indicarvi per scritto il tipo di malattia o ferita.
-3 Queste indicazioni devono figurare, nel caso di animali ad unghia fessa, nel certifi-
+3 Queste indicazioni devono figurare, nel caso di animali ad unghia fessa, nel Queste
 
-cato d’accompagnamento di cui all’articolo 12 dell’ordinanza del 27 giugno 199527
-sulle epizoozie e, nel caso di equidi considerati animali da reddito, nel passaporto
-per equide. Per gli equidi macellati prima del 31 dicembre del rispettivo anno di
-nascita, queste indicazioni vanno riportate nell’attestato di registrazione di cui
-all’articolo 12b capoverso 2 dell’ordinanza del 23 novembre 200528 concernente la
-banca dati sul traffico di animali.29
+indicazioni devono figurare, nel caso di animali ad unghia fessa, nel certificato
+d’accompagnamento di cui all’articolo 12 dell’ordinanza del 27 giugno 199527 sulle
+epizoozie e, nel caso di equidi considerati animali da reddito, nel passaporto per
+equide. Per gli equidi macellati prima del 31 dicembre del rispettivo anno di nascita,
+queste indicazioni vanno riportate nell’attestato di registrazione di cui all’articolo 22
+capoverso 2 dell’ordinanza del 26 ottobre 201128 concernente la banca dati sul
+traffico di animali (BDTA).29
 Art. 24
 
 Particolari obblighi di diligenza nella produzione di derrate
@@ -828,9 +829,9 @@ scaduto il termine d’attesa per il medicamento veterinario utilizzato. Sono fa
 29
 
 RS 916.401
-RS 916.404
-Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° gen. 2011
-(RU 2010 2311).
+RS 916.404.1
+Nuovo testo giusta il n. II 1 dell’all. 2 dell’O BDTA del 26 ott. 2011, in vigore dal 1° gen.
+2012 (RU 2011 5453).
 
 11
 
@@ -976,6 +977,9 @@ il nome della persona autorizzata a dispensare medicamenti che ha prescritto, di
 
 distruzione di medicamenti secondo l’articolo 26, ad annotare in maniera chiara le
 seguenti indicazioni:
+
+33
+
 a.
 
 la data;
@@ -992,24 +996,21 @@ d.
 
 la ditta distributrice o la persona che riprende il medicamento.
 
-Art. 29
-
-Durata di conservazione
-
-1 I documenti di cui agli articoli 10, 19 e 26–28 come pure l’originale e le copie
-
-della prescrizione di foraggi medicinali e premiscele di medicamenti vanno conservati durante tre anni, ma almeno sino alla conclusione di una procedura in corso.34
-33
-
 Nuovo testo giusta il n. I dell’O del 24 mar. 2010, in vigore dal 15 apr. 2010
 (RU 2010 1299).
 
 13
 
 812.212.27
+Art. 29
 
 Sostanze terapeutiche
 
+Durata di conservazione
+
+1 I documenti di cui agli articoli 10, 19 e 26–28 come pure l’originale e le copie
+
+della prescrizione di foraggi medicinali e premiscele di medicamenti vanno conservati durante tre anni, ma almeno sino alla conclusione di una procedura in corso.34
 2 Sono fatti salvi termini di conservazione più lunghi secondo altri testi legislativi.
 
 Capitolo 5: Esecuzione
@@ -1018,9 +1019,9 @@ Art. 30
 
 Competenza e facoltà
 
-1 I veterinari cantonali sono responsabili per i controlli e le ispezioni, come pure per
+1 I veterinari cantonali sono responsabili per i controlli e per l’esecuzione della
 
-l’esecuzione della legislazione sugli agenti terapeutici in:
+legislazione sugli agenti terapeutici in:35
 a.
 
 farmacie veterinarie private;
@@ -1030,7 +1031,7 @@ b.
 altre aziende di commercio al dettaglio il cui assortimento di medicamenti è
 costituito prevalentemente da medicamenti veterinari;
 
-c.35 aziende registrate secondo l’articolo 3 capoverso 3 dell’ordinanza del 23 novembre 200536 sulla produzione primaria.
+c.36 aziende registrate secondo l’articolo 3 capoverso 3 dell’ordinanza del 23 novembre 200537 sulla produzione primaria.
 2 Essi possono in particolare:
 
 a.
@@ -1044,11 +1045,17 @@ consultare e mettere al sicuro tutti i registri e documenti, che devono essere
 allestiti o conservati conformemente alla presente ordinanza, come pure la
 contabilità;
 
-c.
+c.38 prescrivere, in casi singoli, visite all’azienda supplementari a quelle previste
+nella convenzione Mvet, se nel quadro di controlli vengono constatati difetti
+che mettono in pericolo la sicurezza alimentare o la salute degli animali;
 
-prescrivere, in casi singoli, visite all’azienda supplementari a quelle previste
-nella convenzione Mvet, se nel quadro di controlli o ispezioni vengono constatati difetti che mettono in pericolo la sicurezza alimentare o la salute degli
-animali;
+34
+35
+36
+37
+38
+
+14
 
 d.
 
@@ -1058,8 +1065,21 @@ foraggi;
 e.
 
 mettere al sicuro, sequestrare, custodire ufficialmente all’indirizzo dell’autorità competente o distruggere medicamenti veterinari nocivi per la salute,
-vietati, non conformi alle prescrizioni della legislazione sugli agenti terapeutici o acquisiti illecitamente;
 
+Nuovo testo giusta il n. I dell’O del 24 mar. 2010, in vigore dal 15 apr. 2010
+(RU 2010 1299).
+Nuovo testo giusta il n. 2 dell’all. 2 dall’O del 26 ott. 2011 sul coordinamento dei controlli, in vigore dal 1° gen. 2012 (RU 2011 5297).
+Nuovo testo giusta il n. 4 dell’all. all’O del 14 nov. 2007 sul coordinamento dei controlli,
+in vigore dal 1° gen. 2008 (RU 2007 6167).
+RS 916.020
+Nuovo testo giusta il n. 2 dell’all. 2 dall’O del 26 ott. 2011 sul coordinamento dei
+controlli, in vigore dal 1° gen. 2012 (RU 2011 5297).
+
+Medicamenti veterinari
+
+812.212.27
+
+vietati, non conformi alle prescrizioni della legislazione sugli agenti terapeutici o acquisiti illecitamente;
 f.
 
 controllare aziende e persone che riforniscono i detentori di animali da reddito di prodotti per il trattamento e la cura di animali.
@@ -1068,44 +1088,31 @@ controllare aziende e persone che riforniscono i detentori di animali da reddito
 
 scono ai veterinari cantonali, su richiesta, le indicazioni relative alle quantità di
 medicamenti veterinari consegnati ai singoli acquirenti nel loro settore di controllo.
-34
-35
-36
-
-14
-
-Nuovo testo giusta il n. I dell’O del 24 mar. 2010, in vigore dal 15 apr. 2010
-(RU 2010 1299).
-Nuovo testo giusta il n. 4 dell’all. all’O del 14 nov. 2007 sul coordinamento dei controlli,
-in vigore dal 1° gen. 2008 (RU 2007 6167).
-RS 916.020
-
-Medicamenti veterinari
-
-812.212.27
-
 4 D’intesa con l’UFV, l’UFAG, l’Ufficio federale della sanità pubblica (UFSP), il
 
 Servizio d’accreditamento svizzero (SAS) e gli organi di controllo, l’Istituto fissa in
 una direttiva tecnica forma e contenuto dei controlli. Con gli uffici federali competenti provvede a far sì che i controlli effettuati in virtù della presente ordinanza siano
 coordinati con i controlli nel settore di competenza di questi uffici.
-Art. 3137
+Art. 3139
 
 Frequenza e delega dei controlli
 
 1 Le aziende di commercio al dettaglio e le farmacie veterinarie private che tengono
 
 medicamenti per animali da reddito devono essere controllate almeno ogni cinque
-anni, mentre gli studi per soli animali domestici almeno ogni dieci anni.
-2 Controlli supplementari sono effettuati in funzione dei rischi.
-3 La frequenza dei controlli delle aziende di produzione primaria è stabilita in base
+anni, gli studi per soli animali domestici almeno ogni dieci anni.
+2 Controlli supplementari sono svolti in funzione dei rischi.
+3 La frequenza e il coordinamento dei controlli e la registrazione dei dati di controllo
 
-all’ordinanza del 14 novembre 200738 sul coordinamento dei controlli.
-4 Per i controlli i Cantoni possono avvalersi di organi di controllo accreditati secon-
+delle aziende di produzione primaria sono retti dall’ordinanza del 26 ottobre 201140
+sul coordinamento dei controlli.
+4 Per
 
-do la norma europea ISO/IEC 1702039 «Criteri generali per il funzionamento dei
-vari tipi di organismi che effettuano attività di ispezione» e secondo l’ordinanza del
-17 giugno 199640 sull’accreditamento e sulla designazione.
+i controlli i Cantoni possono avvalersi di organi di controllo accreditati
+secondo la norma europea ISO/IEC 1702041 «Criteri generali per il funzionamento
+dei vari tipi di organismi che effettuano attività di ispezione» e secondo l’ordinanza
+del 17 giugno 199642 sull’accreditamento e sulla designazione.
+
 Art. 32
 
 Obbligo di collaborazione
@@ -1132,16 +1139,28 @@ la collaborazione nel prelievo di campioni.
 
 2 La collaborazione durante i controlli non è indennizzata.
 
+39
+40
+41
+42
+
+Nuovo testo giusta il n. 2 dell’all. 2 dall’O del 26 ott. 2011 sul coordinamento dei
+controlli, in vigore dal 1° gen. 2012 (RU 2011 5297).
+RS 910.15
+Il testo di questa norma è ottenibile presso l’Associazione svizzera di normalizzazione,
+Bürglistrasse 29, 8400 Winterthur (www.snv.ch).
+RS 946.512
+
+15
+
+812.212.27
 Art. 33
+
+Sostanze terapeutiche
 
 Rapporto periodico all’Istituto
 
 1 Gli organi di controllo fanno periodicamente rapporto all’Istituto:
-
-37
-38
-39
-40
 
 a.
 
@@ -1159,38 +1178,24 @@ d.
 
 sulle denunce penali depositate.
 
-Nuovo testo giusta il n. 4 dell’all. all’O del 14 nov. 2007 sul coordinamento dei controlli,
-in vigore dal 1° gen. 2008 (RU 2007 6167).
-RS 910.15
-Il testo di questa norma può essere chiesto all’Associazione svizzera di normazione
-(SNV), Bürglistrasse 29, 8400 Winterthur (www.snv.ch).
-RS 946.512
-
-15
-
-812.212.27
-
-Sostanze terapeutiche
-
 2 L’Istituto valuta i rapporti e li pubblica in forma adeguata.
 3 Gli organi di controllo possono inoltrare i rapporti all’Ufficio cantonale di veteri-
 
-naria ai fini della registrazione nel sistema d’informazione centrale di cui all’articolo 65a dell’ordinanza del 27 giugno 199541 sulle epizoozie.42
-Art. 34
+naria ai fini della registrazione nel sistema d’informazione centrale di cui all’articolo 65a dell’ordinanza del 27 giugno 199543 sulle epizoozie.44
+Art. 3445
 
 Requisiti posti agli organi di controllo
 
-1 Gli organi di controllo incaricati di eseguire controlli e ispezioni in virtù della
+1 Gli organi di controllo incaricati di eseguire controlli in virtù della presente ordi-
 
-presente ordinanza devono disporre di un sistema di gestione della qualità secondo
-norme internazionali riconosciute ed essere accreditati conformemente all’ordinanza
-del 17 giugno 199643 sull’accreditamento e sulla designazione.
-2 Gli ispettori devono disporre, nel loro settore specifico, di una qualifica sufficiente
+nanza devono disporre di un sistema di gestione della qualità secondo norme internazionali riconosciute ed essere accreditati conformemente all’ordinanza del
+17 giugno 199646 sull’accreditamento e sulla designazione.
+2 I singoli controllori devono disporre, nel loro settore specifico, di una qualifica
 
-e di esperienza; devono inoltre perfezionarsi costantemente.
-3 Gli ispettori devono essere indipendenti dalle aziende che ispezionano. Nei casi di
+sufficiente e di esperienza; devono inoltre perfezionarsi costantemente.
+3 I controllori devono essere indipendenti dalle aziende che controllano. Nei casi di
 
-cui all’articolo 10 della legge federale del 20 dicembre 196844 sulla procedura
+cui all’articolo 10 della legge federale del 20 dicembre 196847 sulla procedura
 amministrativa devono ricusarsi.
 
 Sezione 2:
@@ -1201,6 +1206,15 @@ Art. 35
 Obbligo di comunicazione
 
 Su richiesta dell’Istituto:
+
+43
+44
+45
+46
+47
+
+16
+
 a.
 
 le persone soggette all’obbligo di tenere un registro dei medicamenti conformemente all’articolo 43 LATer devono mettere a disposizione i dati rilevati nell’ambito di questo obbligo;
@@ -1210,7 +1224,19 @@ b.
 le persone che prescrivono foraggi medicinali o premiscele di medicamenti
 devono mettere a disposizione i dati rilevati su modulo ufficiale;
 
+RS 916.401
+Introdotto dal n. 3 dell’all. all’O del 15 nov. 2006, in vigore dal 1° gen. 2009
+(RU 2006 5217, 2008 5587 cpv. 1 lett. b).
+Nuovo testo giusta il n. 2 dell’all. 2 dall’O del 26 ott. 2011 sul coordinamento dei
+controlli, in vigore dal 1° gen. 2012 (RU 2011 5297).
+RS 946.512
+RS 172.021
+
+Medicamenti veterinari
+
 c.
+
+812.212.27
 
 le competenti autorità e organizzazioni devono mettere a disposizione i dati
 necessari all’esecuzione della presente ordinanza.
@@ -1224,24 +1250,6 @@ Collezione di dati
 agli articoli 33 e 35. Esso allestisce in particolare una statistica del consumo di
 medicamenti veterinari allo scopo di sorvegliare la situazione relativa alla resistenza
 agli antibiotici.
-
-41
-42
-43
-44
-
-16
-
-RS 916.401
-Introdotto dal n. 3 dell'all. all'O del 15 nov. 2006, in vigore dal 1° gen. 2009
-(RU 2006 5217, 2008 5587 cpv. 1 lett. b).
-RS 946.512
-RS 172.021
-
-Medicamenti veterinari
-
-812.212.27
-
 2 Gli organi di controllo competenti secondo la presente ordinanza possono trattare
 
 autonomamente dati personali.
@@ -1249,7 +1257,7 @@ autonomamente dati personali.
 
 rilevati.
 4 I dati possono essere pubblicati in forma anonima.
-5 Tutti i trattamenti sottostanno alla legge federale del 19 giugno 199245 sulla protezione dei dati.
+5 Tutti i trattamenti sottostanno alla legge federale del 19 giugno 199248 sulla protezione dei dati.
 
 Capitolo 6: Disposizioni finali
 Art. 37
@@ -1267,29 +1275,18 @@ Art. 39
 
 Disposizione transitoria
 
-1 …46
+1 …49
 2 Gli organi di controllo devono soddisfare i requisiti di cui all’articolo 34 al più
 tardi entro cinque anni dall’entrata in vigore della presente ordinanza.
-3 …47
+3 …50
 4 Le premiscele di medicamenti, la cui informazione sul medicamento non contiene
 
 indicazioni sull’idoneità della miscela nel processo di lavorazione previsto (art. 19
 lett. c), possono essere utilizzate sino al 1° gennaio 2007.
-5 I medicamenti conservati dopo il 1° gennaio 2005 da una persona non autorizzata a
-dispensare medicamenti, devono essere muniti di etichetta e di istruzioni per l’uso
-conformemente agli articoli 4 e 5.
 
-Art. 40
-
-Entrata in vigore
-
-1 Fatti salvi i capoversi 2–4, la presente ordinanza entra in vigore il 1° settembre
-
-2004.
-
-45
-46
-47
+48
+49
+50
 
 RS 235.1
 Abrogato dal n. II 1 dell’all. 2 dell’O del 23 nov. 2005 sulle derrate alimentari e gli
@@ -1303,6 +1300,17 @@ oggetti d’uso, con effetto al 1° gen. 2006 (RU 2005 5451).
 
 Sostanze terapeutiche
 
+5 I medicamenti conservati dopo il 1° gennaio 2005 da una persona non autorizzata a
+dispensare medicamenti, devono essere muniti di etichetta e di istruzioni per l’uso
+conformemente agli articoli 4 e 5.
+
+Art. 40
+
+Entrata in vigore
+
+1 Fatti salvi i capoversi 2–4, la presente ordinanza entra in vigore il 1° settembre
+
+2004.
 2 Gli articoli 16 capoverso 1 e 25–29 entrano in vigore il 1° gennaio 2005.
 3 Gli articoli 9 e 18–21 entrano in vigore il 1° luglio 2005.
 4 Gli articoli 8 capoverso 2 e 11 capoverso 2 lettera c entrano in vigore il 1° gennaio
@@ -1381,7 +1389,7 @@ di cui all’articolo 27 capoverso 2. Vanno pure iscritte ulteriori visite dell�
 
 Sostanze terapeutiche
 
-Allegato 248
+Allegato 251
 (art. 12–14)
 
 Liste delle sostanze attive della medicina veterinaria
@@ -1410,7 +1418,7 @@ K
 Tr
 V
 
-48
+51
 
 20
 
@@ -1486,6 +1494,7 @@ Colecalciferolo (vitamina D)
 Corteccia di China, relativi estratti e
 preparati standardizzati
 Corteccia di tiglio
+Dexpantenolo
 
 V
 Ag
@@ -1556,8 +1565,10 @@ orale, parenterale
 orale
 
 D
+V
 
 orale
+orale, parenterale
 
 21
 
@@ -1571,7 +1582,6 @@ Scopo
 Modalità di sommi- Osservazioni
 dell’utilizzazione nistrazione
 
-Dexpantenolo
 Fenolo liquido (acido carbolico)
 Fiori di arnica
 Fiori di camomilla
@@ -1595,14 +1605,12 @@ Iodio come
 Iodio come
 – nonossinolo
 
-V
 Ai
 Ag
 D
 Ag
 V
 
-orale, parenterale
 topico
 topico
 orale, topico
@@ -1661,6 +1669,7 @@ Olio di eucaliptus
 Olio di lavanda
 Olio di lino
 Ossido di ferro
+Pepe di Cayenna
 
 22
 
@@ -1684,8 +1693,10 @@ Ag
 Ai
 Ai
 V
+Ag
 
 orale, parenterale
+topico
 topico
 topico
 topico
@@ -1707,7 +1718,6 @@ Scopo
 Modalità di sommi- Osservazioni
 dell’utilizzazione nistrazione
 
-Pepe di Cayenna
 Pepsina
 Piridossina (vitamina B6)
 Potassio come
@@ -1740,12 +1750,10 @@ Tannino
 Tiamina (vitamina B1)
 Timolo
 
-Ag
 D
 V
 V
 
-topico
 orale
 orale, parenterale
 orale, parenterale
@@ -1872,8 +1880,8 @@ Eucalyptus globulus
 
 Potenziamento
 
-Fiori, intera
 D1 o più
+Fiori, intera
 pianta o radici
 Rami e foglie
 Intera pianta D2 o più
@@ -2616,11 +2624,11 @@ Allegato 3
 
 Modifica del diritto vigente
 Le seguenti ordinanze sono modificate come segue:
-...49
+...52
 
-49
+52
 
-Le modifiche possono essere consultate alla RU 2004 4057.
+Le mod. possono essere consultate alla RU 2004 4057.
 
 31
 
@@ -2628,7 +2636,7 @@ Le modifiche possono essere consultate alla RU 2004 4057.
 
 Sostanze terapeutiche
 
-Allegato 450
+Allegato 453
 (art. 10a)
 
 Sostanze e preparati che non possono essere somministrati ad
@@ -2636,7 +2644,7 @@ animali da reddito
 Le sostanze e i preparati seguenti non possono essere somministrati ad animali da
 reddito:
 
-50
+53
 
 32
 
