@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/592"
 title: "Ordonnance du 18 août 2004 sur les médicaments vétérinaires (OMédV)"
 short: "OMédv"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20110101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les médicaments vétérinaires
 812.212.27
 
 (OMédV)
-du 18 août 2004 (Etat le 1er janvier 2011)
+du 18 août 2004 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 5, al. 2, let. b, 42, al. 3, 44 et 82, al. 2, de la loi du 15 décembre 2000
@@ -160,7 +160,7 @@ l’indication;
 
 Nouvelle teneur selon le ch. II 1 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées
 alimentaires et les objets usuels, en vigueur depuis le 1er janv. 2006 (RO 2005 5451).
-Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er janv. 2011
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 2311).
 RS 812.212.1
 
@@ -209,7 +209,7 @@ un médicament vétérinaire autorisé par l’Institut suisse des produits thé
 
 b.
 
-un médicament à usage humain autorisé par l’institut. 7
+un médicament à usage humain autorisé par l’institut.7
 
 3 Tout médicament homéopathique, anthroposophique ou phytothérapeutique auto-
 
@@ -222,17 +222,17 @@ aucun cas faire l’objet d’une reconversion.
 6 Pour des raisons de sécurité alimentaire ou de sécurité des médicaments, l’institut
 
 peut interdire l’utilisation, pour une reconversion, de médicaments au bénéfice d’une
-autorisation simplifiée ainsi que de principes actifs. 8
+autorisation simplifiée ainsi que de principes actifs.8
 
 6
 7
 8
 
-Nouvelle teneur selon le ch. I de l'O du 24 mars 2010, en vigueur depuis le 15 avril 2010
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 15 avril 2010
 (RO 2010 1299).
-Nouvelle teneur selon le ch. I de l'O du 24 mars 2010, en vigueur depuis le 15 avril 2010
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 15 avril 2010
 (RO 2010 1299).
-Introduit par le ch. I de l'O du 24 mars 2010, en vigueur depuis le 15 avril 2010
+Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 15 avril 2010
 (RO 2010 1299).
 
 3
@@ -267,7 +267,7 @@ cette autorisation porte sur l’indication correspondante; et
 d.
 
 l’institut n’a pas de doute sérieux et fondé concernant la sécurité du médicament et, pour ceux destinés à des animaux de rente, concernant la sécurité
-alimentaire. 9
+alimentaire.9
 
 2 Les personnes exerçant une profession médicale et titulaires d’une autorisation de
 
@@ -299,7 +299,7 @@ doivent être administrés exclusivement en présence du vétérinaire.
 
 4
 
-Nouvelle teneur selon le ch. I de l'O du 24 mars 2010, en vigueur depuis le 15 avril 2010
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 15 avril 2010
 (RO 2010 1299).
 RS 0.811.119.136/.163/.349/.454.1
 
@@ -500,7 +500,7 @@ l’animal considéré;
 
 Nouvelle teneur selon le ch. II 1 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées
 alimentaires et les objets usuels, en vigueur depuis le 1er janv. 2006 (RO 2005 5451).
-Introduit par le ch. I de l'O du 24 mars 2010, en vigueur depuis le 15 avril 2010
+Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 15 avril 2010
 (RO 2010 1299).
 
 7
@@ -567,9 +567,9 @@ comme animal de compagnie. Cette utilisation prévue ne peut plus être modifié
 
 8
 
-Nouvelle teneur selon le ch. I de l'O du 24 mars 2010, en vigueur depuis le 15 avril 2010
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 15 avril 2010
 (RO 2010 1299).
-Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er janv. 2011
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 2311).
 
 Médicaments vétérinaires
@@ -724,7 +724,7 @@ donner des instructions dans son domaine d’activité.
 10
 
 RS 812.212.1
-Nouvelle teneur selon le ch. I de l'O du 24 mars 2010, en vigueur depuis le 15 avril 2010
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 15 avril 2010
 (RO 2010 1299).
 
 Médicaments vétérinaires
@@ -792,7 +792,7 @@ dont il dispose sur site, conformément aux dispositions de conservation et de s
 26
 
 RS 930.11
-Nouvelle teneur selon le ch. II 3 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des
+Nouvelle teneur selon le ch. II 3 de l’annexe 4 à l’O du 19 mai 2010 sur la sécurité des
 produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
 
 11
@@ -826,11 +826,12 @@ journal des traitements et d’y consigner la maladie ou la blessure dont il s�
 3 S’agissant des animaux à onglons, ces données doivent être consignées dans le
 
 document d’accompagnement au sens de l’art. 12 de l’ordonnance du 27 juin 1995
-sur les épizooties27; s’agissant des équidés considérés comme des animaux de rente,
-elles doivent être consignées dans le passeport équin. Pour les équidés abattus avant
-le 31 décembre de leur année de naissance, ces indications doivent figurer dans la
-confirmation d’enregistrement visée à l’art. 12b, al. 2, de l’ordonnance du
-23 novembre 2005 concernant la banque de données sur le trafic des animaux28.29
+sur les épizooties27; s’agissant des équidés, considérés comme animaux de rente,
+elles doivent être consignées dans le passeport équin. Pour les équidés qui sont
+abattus avant le 31 décembre de leur année de naissance, ces indications doivent
+figurer dans la confirmation d’enregistrement visée à l’art. 22, al. 2, de l’ordonnance
+du 26 octobre 2011 relative à la banque de données sur le trafic des animaux
+(BDTA)28.29
 Art. 24
 
 Devoirs de diligence particuliers pour l’obtention de denrées
@@ -856,9 +857,9 @@ mêmes délais d’attente que pour le médicament correspondant.
 12
 
 RS 916.401
-RS 916.404
-Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 2311).
+RS 916.404.1
+Nouvelle teneur selon le ch. 1 de l’annexe 2 à l’O du 26 oct. 2011 relative à la BDTA, en
+vigueur depuis le 1er janv. 2012 (RO 2011 5453).
 RS 817.190
 Nouvelle teneur selon le ch. II 1 de l’annexe 2 à l’O du 23 nov. 2005 sur les denrées
 alimentaires et les objets usuels, en vigueur depuis le 1er janv. 2006 (RO 2005 5451).
@@ -957,7 +958,7 @@ Détenteurs d’animaux de rente
 1 Il incombe au détenteur d’animaux de rente de veiller à ce que les personnes qui
 
 utilisent un médicament vétérinaire visé à l’art. 26 consignent, dans un journal des
-traitements, les données suivantes: 33
+traitements, les données suivantes:33
 a.
 
 la date de la première et de la dernière utilisation;
@@ -1019,7 +1020,7 @@ Durée d’archivage
 1 Les documents visés aux art. 10, 19 et 26 à 28, ainsi que l’original et les copies de
 
 l’ordonnance pour aliments médicamenteux et prémélanges pour aliments médicamenteux, doivent être archivés pendant trois ans, mais au moins jusqu’à la fin de
-la procédure en cours. 34
+la procédure en cours.34
 2 Sont réservées les durées d’archivage plus longues stipulées par d’autres actes légi-
 
 slatifs.
@@ -1029,9 +1030,9 @@ slatifs.
 
 14
 
-Nouvelle teneur selon le ch. I de l'O du 24 mars 2010, en vigueur depuis le 15 avril 2010
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 15 avril 2010
 (RO 2010 1299).
-Nouvelle teneur selon le ch. I de l'O du 24 mars 2010, en vigueur depuis le 15 avril 2010
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 15 avril 2010
 (RO 2010 1299).
 
 Médicaments vétérinaires
@@ -1048,9 +1049,9 @@ Compétences et attributions
 
 812.212.27
 
-1 Les vétérinaires cantonaux sont responsables des contrôles et des inspections ainsi
+1 Les vétérinaires cantonaux sont responsables des contrôles et de l’exécution de la
 
-que de l’exécution de la législation sur les produits thérapeutiques:
+législation sur les produits thérapeutiques:35
 a.
 
 dans les pharmacies vétérinaires privées;
@@ -1059,7 +1060,7 @@ b.
 
 dans les commerces de détail dont l’assortiment médicamenteux est majoritairement constitué de médicaments vétérinaires;
 
-c.35 dans les exploitations enregistrées conformément à l’art. 3, al. 3, de l’ordonnance du 23 novembre 2005 sur la production primaire36.
+c.36 dans les exploitations enregistrées conformément à l’art. 3, al. 3, de l’ordonnance du 23 novembre 2005 sur la production primaire37.
 2 Ils sont notamment habilités:
 
 a.
@@ -1073,11 +1074,8 @@ b.
 présente ordonnance, ainsi que les comptabilités, et à mettre en sûreté les
 pièces justificatives;
 
-c.
-
-à prescrire, dans des cas particuliers, des visites des exploitations supplémentaires à celles qui sont prévues par la convention Médvét lorsque des
-contrôles ou des inspections font apparaître des manquements compromettant la sécurité alimentaire ou la santé des animaux;
-
+c.38 à prescrire, dans des cas particuliers, des visites des exploitations supplémentaires à celles qui sont prévues par la convention Médvét lorsque des
+contrôles font apparaître des manquements compromettant la sécurité alimentaire ou la santé des animaux;
 d.
 
 à prélever des échantillons d’animaux vivants ou abattus, de médicaments et
@@ -1098,16 +1096,18 @@ tels animaux.
 
 aux vétérinaires cantonaux, à leur demande, les données relatives aux quantités de
 médicaments vétérinaires remises aux différents acheteurs dans leurs secteurs respectifs de contrôle.
-4 Après entente avec l’OVF, l’OFAG, l’Office fédéral de la santé publique (OFSP),
-
-le Service d’accréditation suisse (SAS) et les organes de contrôle, l’institut fixe dans
-une directive technique la forme et le contenu des contrôles. En collaboration avec
 35
 36
+37
+38
 
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 26 oct. 2011 sur la coordination des
+contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
 Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 14 nov. 2007 sur la coordination des
 inspections, en vigueur depuis le 1er janv. 2008 (RO 2007 6167).
 RS 916.020
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 26 oct. 2011 sur la coordination des
+contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
 
 15
 
@@ -1115,27 +1115,32 @@ RS 916.020
 
 Substances thérapeutiques
 
+4 Après entente avec l’OVF, l’OFAG, l’Office fédéral de la santé publique (OFSP),
+
+le Service d’accréditation suisse (SAS) et les organes de contrôle, l’institut fixe dans
+une directive technique la forme et le contenu des contrôles. En collaboration avec
 les offices fédéraux compétents, il veille à ce que les contrôles prévus par la présente
 ordonnance soient coordonnés avec les contrôles relevant de la compétence desdits
 offices.
-Art. 3137
+Art. 3139
 
-Fréquence et délégation des inspections
+Fréquence et délégation des contrôles
 
 1 Les commerces de détail et les pharmacies vétérinaires privées qui détiennent des
 
-médicaments pour animaux de rente sont inspectés tous les cinq ans au minimum,
+médicaments pour animaux de rente sont contrôlés tous les cinq ans au minimum,
 les cabinets vétérinaires soignant uniquement des animaux de compagnie, tous les
 dix ans au minimum.
-2 Des inspections supplémentaires sont effectuées en fonction des risques.
-3 La fréquence des inspections effectuées dans les exploitations de production pri-
+2 Des contrôles supplémentaires sont effectués en fonction des risques.
+3 La fréquence, la coordination des contrôles et l’enregistrement des données relati-
 
-maire est fixée conformément à l’ordonnance du 14 novembre 2007 sur la coordination des inspections38.
-4 Les cantons peuvent déléguer les inspections à des services accrédités conformé-
+ves aux contrôles des exploitations actives dans la production primaire sont régis par
+l’ordonnance du 26 octobre 2011 sur la coordination des contrôles40.
+4 Les cantons peuvent déléguer les contrôles à des services accrédités conformément
 
-ment à la norme ISO/IEC 1702039 «Critères généraux pour le fonctionnement de
-différents types d’organismes procédant à l’inspection» et à l’ordonnance du 17 juin
-1996 sur l’accréditation et la désignation40.
+à la norme ISO/IEC 17020 «Critères généraux pour le fonctionnement de différents
+types d’organismes procédant à l’inspection»41 et à l’ordonnance du 17 juin 1996
+sur l’accréditation et la désignation42.
 Art. 32
 
 Obligation de collaborer
@@ -1168,10 +1173,10 @@ Comptes rendus périodiques à l’institut
 
 1 Les organes de contrôle rendent compte périodiquement à l’institut:
 
-37
-38
 39
 40
+41
+42
 
 16
 
@@ -1183,6 +1188,15 @@ b.
 
 du nombre et du type de contestations;
 
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 26 oct. 2011 sur la coordination des
+contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
+RS 910.15
+Le texte de cette norme peut être obtenu auprès de l’Association suisse de normalisation,
+Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
+RS 946.512
+
+Médicaments vétérinaires
+
 c.
 
 des mesures administratives ordonnées;
@@ -1191,39 +1205,28 @@ d.
 
 des plaintes pénales déposées.
 
-Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 14 nov. 2007 sur la coordination des
-inspections, en vigueur depuis le 1er janv. 2008 (RO 2007 6167).
-RS 910.15
-Le texte de cette norme est disponible auprès de l’Association suisse de normalisation,
-Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
-RS 946.512
-
-Médicaments vétérinaires
-
 812.212.27
 
 2 L’institut évalue ces comptes rendus et les publie sous une forme appropriée.
 3 Les organes de contrôle peuvent transmettre à l’office vétérinaire cantonal les
 
 rapports pour saisie dans le système d’information central au sens de l’art. 65a de
-l’ordonnance du 27 juin 1995 sur les épizooties41.42
-Art. 34
+l’ordonnance du 27 juin 1995 sur les épizooties43.44
+Art. 3445
 
 Exigences auxquelles doivent satisfaire les organes de contrôle
 
-1 Les organes qui procèdent à des contrôles et à des inspections en vertu de la pré-
+1 Les organes qui procèdent à des contrôles en vertu de la présente ordonnance
 
-sente ordonnance doivent disposer d’un système d’assurance-qualité conforme aux
-normes internationales reconnues et être accrédités conformément à l’ordonnance du
-17 juin 1996 sur l’accréditation et la désignation43.
-2 Les inspecteurs doivent justifier de qualifications professionnelles adéquates et
+doivent disposer d’un système d’assurance-qualité conforme aux normes internationales reconnues et être accrédités conformément à l’ordonnance du 17 juin 1996 sur
+l’accréditation et la désignation46.
+2 Les contrôleurs doivent justifier de qualifications professionnelles adéquates et
 
-d’une expérience pratique; ils doivent en outre suivre régulièrement une formation
+d’une expérience pratique; ils doivent au surplus suivre régulièrement une formation
 continue.
-3 Les inspecteurs doivent être indépendants des exploitations qu’ils inspectent. Ils
+3 Les contrôleurs doivent être indépendants des exploitations qu’ils contrôlent. Dans
 
-sont tenus de se récuser lorsqu’ils se trouvent dans l’un des cas prévus par l’art. 10
-de la loi fédérale du 20 décembre 1968 sur la procédure administrative44.
+les cas mentionnés à l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative47, ils doivent se récuser.
 
 Section 2
 Exigences relatives au traitement des données de consommation
@@ -1232,6 +1235,13 @@ Art. 35
 Devoir de communication
 
 L’institut peut demander la mise à disposition des données suivantes:
+
+43
+44
+45
+46
+47
+
 a.
 
 s’agissant des personnes soumises à l’obligation de tenir un registre des
@@ -1249,31 +1259,26 @@ c.
 s’agissant des autorités et des organismes concernés: les données nécessaires
 à l’exécution de la présente ordonnance.
 
-Art. 36
-
-Collections de données
-
-1 L’institut traite les données personnelles dont il dispose dans le cadre des art. 33 et
-
-35. Il établit notamment une statistique de la consommation des médicaments vétérinaires afin de surveiller l’évolution de la résistance aux antibiotiques.
-
-41
-42
-43
-44
-
 RS 916.401
 Introduit par le ch. 3 de l’annexe à l’O du 15 nov. 2006, en vigueur depuis le
 1er janv. 2009 (RO 2006 5217, 2008 5587 al. let. b).
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 26 oct. 2011 sur la coordination des
+contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
 RS 946.512
 RS 172.021
 
 17
 
 812.212.27
+Art. 36
 
 Substances thérapeutiques
 
+Collections de données
+
+1 L’institut traite les données personnelles dont il dispose dans le cadre des art. 33 et
+
+35. Il établit notamment une statistique de la consommation des médicaments vétérinaires afin de surveiller l’évolution de la résistance aux antibiotiques.
 2 Les organes de contrôle compétents en vertu de la présente ordonnance sont autori-
 
 sés à traiter les données personnelles de leur propre chef.
@@ -1283,7 +1288,7 @@ et de l’OFAG.
 4 Les données peuvent être publiées sous forme anonymisée.
 5 Le traitement des données personnelles est soumis à la loi fédérale du 19 juin 1992
 
-sur la protection des données45.
+sur la protection des données48.
 
 Chapitre 6
 
@@ -1304,11 +1309,11 @@ Art. 39
 
 Dispositions transitoires
 
-1 …46
+1 …49
 2 Les organes de contrôle doivent satisfaire aux exigences fixées à l’art. 34 dans un
 
 délai de cinq ans à compter de l’entrée en vigueur de la présente ordonnance.
-3 …47
+3 …50
 4 Les prémélanges pour aliments médicamenteux dont l’information n’indique pas si
 
 le mélange est adapté au procédé de préparation prévu (art. 19, let. c) peuvent encore
@@ -1317,17 +1322,9 @@ le mélange est adapté au procédé de préparation prévu (art. 19, let. c) pe
 habilitée à remettre des médicaments doivent être étiquetés et munis d’instructions
 d’utilisation conformément aux art. 4 et 5.
 
-Art. 40
-
-Entrée en vigueur
-
-1 La présente ordonnance entre en vigueur le 1er septembre 2004, sous réserve des
-
-al. 2 à 4.
-
-45
-46
-47
+48
+49
+50
 
 18
 
@@ -1339,8 +1336,15 @@ les objets usuels, avec effet au 1er janv. 2006 (RO 2005 5451).
 
 Médicaments vétérinaires
 
+Art. 40
+
 812.212.27
 
+Entrée en vigueur
+
+1 La présente ordonnance entre en vigueur le 1er septembre 2004, sous réserve des
+
+al. 2 à 4.
 2 Les art. 16, al. 1, et 25 à 29 entrent en vigueur le 1er janvier 2005.
 3 Les art. 9 et 18 à 21 entrent en vigueur le 1er juillet 2005.
 4 Les art. 8, al. 2, et 11, al. 2, let. c, entrent en vigueur le 1er janvier 2006.
@@ -1426,7 +1430,7 @@ consignée.
 
 Substances thérapeutiques
 
-Annexe 248
+Annexe 251
 (art. 12 à 14)
 
 Liste des principes actifs en médecine vétérinaire qui,
@@ -1454,7 +1458,7 @@ K
 Tr
 V
 
-48
+51
 
 22
 
@@ -1485,7 +1489,7 @@ Coccidiostatique
 Anesthésique/sédatif/tranquillisant
 Vitamines/minéraux
 
-Nouvelle teneur selon le ch. II de l'O du 24 mars 2010, en vigueur depuis le 15 avril 2010
+Nouvelle teneur selon le ch. II de l’O du 24 mars 2010, en vigueur depuis le 15 avril 2010
 (RO 2010 1299).
 
 812.212.27
@@ -2017,8 +2021,8 @@ Plante entière D3 ou supérieure
 Lobaria pulmonaria (= Sticta
 Lichen entier
 pulmonaria)
-Okoubaka aubrevillei
 Ecorce
+Okoubaka aubrevillei
 Phytolacca americana (= P. decandra)
 Racine
 D3 ou supérieure
@@ -2687,18 +2691,18 @@ Annexe 3
 
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-...49
+...52
 
-49
+52
 
 32
 
-Les modifications peuvent être consultées au RO 2004 4057
+Les mod. peuvent être consultées au RO 2004 4057
 
 Médicaments vétérinaires
 
 812.212.27
-Annexe 450
+Annexe 453
 (art. 10a)
 
 Substances et préparations dont l’administration
@@ -2706,7 +2710,7 @@ aux animaux de rente est interdite
 Il est interdit d’administrer aux animaux de rente les substances et les préparations
 suivantes:
 
-50
+53
 
 a.
 
