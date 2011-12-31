@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GE"
 number: "J 7 15.01"
-title: "Règlement d’application de la loi sur les prestations cantonales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité"
+title: "Règlement d’application de la loi sur les prestations cantonales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité --> J 4 25.03"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/170026/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/170027/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30902"
 format: "pdf"
 ---
@@ -78,7 +78,7 @@ Chapitre III(14)
 Chapitre IIIA(4) Autres avantages sociaux
 Art. 7A (4) Participation financière et modalités pour la remise des abonnements annuels UNIRESO des TPG
 1 La participation financière forfaitaire des bénéficiaires au coût de l'abonnement annuel UNIRESO des Transports publics genevois (ci-après : TPG), valable sur le territoire du canton,
-est de 60 F par année et par abonnement.
+est de 66 F par année et par abonnement.(16)
 2 Le service (9) communique aux TPG, par voie électronique, la liste des personnes pouvant bénéficier de la remise d'un abonnement.
 3 Les TPG sont chargés de la remise des abonnements aux ayants droit, sur présentation du justificatif du paiement de la participation financière.
 4 Les TPG communiquent au service (9), par voie électronique, la liste des personnes ayant effectivement bénéficié de la remise d'un abonnement et le type d'abonnement délivré.
@@ -205,6 +205,7 @@ survivants et à l’assurance-invalidité
 07.12.2010
 15.12.2010
 01.01.2011
+21.12.2011
 
 01.01.2005
 01.01.2007
@@ -218,6 +219,7 @@ survivants et à l’assurance-invalidité
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2012
 
 Modifications :
 1. n.t. : 3/1, 4/1, 13
@@ -237,3 +239,4 @@ n.t. : 9/4, 14, chap. IV
 13. n.t. : 2°cons., 3/1
 14. a. : chap. III, 6, 7
 15. n.t. : rectification selon 7C/1, B 2 05 (20/3)
+16. n.t. : 7A/1
