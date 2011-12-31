@@ -1,106 +1,80 @@
 ---
 jurisdiction: "VS"
 number: "405.1"
-title: "Gesetzüber den Beitrag der Gemeinden an die Gehälter des Lehrpersonals der Primar- und Orientierungsschulen"
+title: "Gesetz über den Gemeindeanteil an den Gehältern des Personals der obligatorischen Schulzeit und an den Betriebsausgaben der spezialisierten Institutionen"
 lang: "fr"
-version: "1996-05-01"
-source: "https://www.lexfind.ch/tolv/95977/fr"
+version: "2012-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/405.1/versions/1714/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18951"
-format: "pdf"
+format: "lexwork"
 ---
 
 405.1
--1-
 
-Loi
-concernant la contribution des communes
-au traitement du personnel enseignant dans les
-écoles primaires et les écoles du cycle d'orientation
-du 13 novembre 1974
+Loi<br>sur la contribution des communes au traitement du personnel de la scolarité obligatoire et aux charges d'exploitation des institutions spécialisées
+
+du 14.09.2011 (état 01.01.2012)
 
 Le Grand Conseil du canton du Valais
-vu les dispositions des articles 187 et 189 de la loi des finances du 6 février
-1960;
-vu les dispositions de la loi du 4 juillet 1962 sur l'instruction publique;
-vu la loi du 12 mai 1971 concernant l'organisation de l'école valaisanne;
-sur proposition du Conseil d'Etat,
+
+vu les articles 31 alinéa 1 lettre a et 42 alinéa 1 de la Constitution cantonale;
+
+sur la proposition du Conseil d’Etat,
+
 ordonne:
 
-1. Ecoles primaires
-Article premier
-Le paiement du traitement initial et des allocations de déplacement du personnel enseignant des classes primaires est à la charge des communes à concurrence de 10% des recettes d'impôt calculées au taux moyen de toutes les
-communes et du 2% des revenus spéciaux.
+###### Art. 1 Principes
 
-2. Ecoles du cycle d'orientation
-Art. 2
-Le paiement du traitement initial du personnel enseignant dans les écoles du
-cycle d'orientation est à la charge des communes à concurrence de 2% des
-recettes d'impôt calculées au taux moyen de toutes les communes.
-Toutefois, la contribution n'excède pas le 50% du traitement des maîtres nécessaires aux besoins de la commune, selon les modalités prévues à l'article 3
-de la présente loi.
-Art. 2bis1 Réserve de la loi sur les subventions
-Les dispositions de la loi cantonale sur les subventions du 13 novembre 1995
-sont applicables directement et dans leur intégralité aux subventions prévues
-par le présent texte légal. Les dispositions de ce dernier demeurent applicables
-dans la mesure où elles ne sont pas contraires à la loi sur les subventions.
+<sup>1</sup> Le canton est responsable des missions d’enseignement. À ce titre, il prend en charge les traitements du personnel exerçant dans les écoles publiques de la scolarité obligatoire et du personnel enseignant des institutions d’enseignement et d’éducation spécialisées reconnues (ci-après: les institutions spécialisées) dans les proportions prévues dans la présente loi.
 
-405.1
--2-
+<sup>2</sup> Les communes sont responsables des missions liées à la proximité et à la logistique des écoles de la scolarité obligatoire et du financement de l’encadrement social et éducatif dans les institutions spécialisées. À ce titre, elles prennent en charge les dépenses d’exploitation (hors traitement du personnel) des écoles de la scolarité obligatoire sous réserve des dispositions prévues dans la législation spéciale ainsi que les coûts liés à l’exploitation (hors traitement du personnel) des institutions spécialisées cantonales et du prix à la journée des jeunes en institutions hors canton dans les proportions prévues dans la présente loi.
 
-3. Dispositions spéciales
-Art. 3
-Le traitement servi au personnel enseignant des écoles intercommunales est
-réparti entre les communes au prorata du nombre d'élèves qu'elles y envoient.
-Art. 4
-Les subventions fédérales aux écoles du cycle d'orientation pour les cours
-ménagers restent acquises à l'Etat à l'exception de celles se rapportant aux
-investissements.
-Art. 5
-La gratuité de l'enseignement au sens de l'article 11 de la loi sur l'instruction
-publique est assurée aux élèves qui fréquentent l'école desservant officiellement le lieu où ils résident avec le consentement de leurs parents ou de leur
-tuteur.
-Demeurent réservées les dispositions de l'article 37 de la loi sur l'instruction
-publique.
-Art. 6
-Aucune classe nouvelle ne peut être créée sans l'approbation préalable du Département de l'instruction publique.
-Art. 7
-Le mode de rémunération du personnel enseignant est fixé conformément aux
-décrets et règlements en la matière.
-Art. 8
-La contribution des communes au traitement du personnel enseignant des écoles primaires et du cycle d'orientation est calculée sur la base des recettes fiscales de l'année précédente.
+<sup>3</sup> Les coûts de placement d’enfants et jeunes hors structure de la scolarité obligatoire sont pris en charge par le canton, après déduction de la part parentale aux frais de pension et au budget personnel.
 
-4. Dispositions transitoires et finales
-Art. 9
-La présente loi entre en vigueur le 1er septembre 1974 et abroge le décret du
-15 novembre 1960 sur le même objet.
-Art. 10
-Durant la période transitoire, les écoles ménagères et les écoles de promotion
-sont assimilées aux écoles du cycle d'orientation et soumises aux dispositions
-de l'article 2 de la présente loi.
-Art. 11
-Le Conseil d'Etat est chargé de l'application de la présente loi.
+###### Art. 2 Mode de calcul du coût moyen par élève du traitement du personnel
 
-405.1
--3Ainsi adopté en seconds débats, au Grand Conseil, à Sion, le 13 novembre
-1974.
-Le président du Grand Conseil: G. Berra
-Les secrétaires: E. Rossier, P. Pfammatter
-Intitulé et modifications
+<sup>1</sup> Le traitement du personnel concerne:
 
-Publication
+- a) l'enseignement de l'école enfantine et du primaire;
+- b) l'enseignement au secondaire du premier degré;
+- c) l'enseignement spécialisé dispensé dans les structures scolaires communales/régionales de la scolarité obligatoire;
+- d) l'enseignement spécialisé de la scolarité obligatoire dispensé en institutions spécialisées.
 
-L concernant la contribution des communes au
-traitement du personnel enseignant dans les
-écoles primaires et les écoles du cycle d'orientaRO/VS 1974, 126
-tion du 13 novembre 1974
-1
-L sur les subventions du 13 novembre 1995: n.:
-art. 2bis
-BO No 3/1996
-a.: abrogé; n .: nouveau; n.t.: nouvelle teneur
+<sup>2</sup> Un coût moyen du traitement du personnel est calculé annuellement sur la base de la masse salariale totale versée (masse salariale brute y.c. les charges sociales de l’employeur hors recapitalisation CPVAL) au personnel concerné divisée par l’effectif total des élèves de la scolarité obligatoire et des élèves des institutions spécialisées, selon les statistiques du Département de l’éducation, de la culture et du sport (ci-après: Département).
 
-Entrée en
-vigueur
+<sup>3</sup> La part des communes au coût moyen par élève du traitement du personnel tel que défini à l’alinéa 2 s’élève à 30 pour cent.
 
-1.9.1974
-1.5.1996
+###### Art. 3 Mode de calcul du coût moyen par élève des charges d'exploitation des institutions spécialisées
+
+<sup>1</sup> Un coût moyen des charges d’exploitation des institutions spécialisées est calculé annuellement sur la base du solde restant des charges d’exploitation (hors traitement du personnel) des institutions spécialisées divisé par l’effectif total des élèves de la scolarité obligatoire, selon les statistiques du Département. Les charges d’exploitation (hors traitement du personnel) liées à l’intégration des élèves handicapés sont incluses par analogie.
+
+<sup>2</sup> La part des communes au coût moyen par élève des charges d’exploitation des institutions spécialisées tel que défini à l’alinéa 1 s’élève à 70 pour cent.
+
+###### Art. 4 Contribution communale
+
+<sup>1</sup> Conformément aux principes prévus à l’article 1, l’Etat facture les deux parts communales telles que définies aux articles 2 et 3 en fonction du nombre d’élèves domiciliés sur le territoire communal, et ceci par commune et par année civile.
+
+###### Art. 5 Dispositions transitoires
+
+<sup>1</sup> Lors de la mise en application de la présente loi, il est tenu compte du solde de chaque commune selon l’ancien mode de facturation.
+
+###### Art. 6 Abrogations
+
+<sup>1</sup> La présente loi abroge toutes les dispositions contraires, notamment:
+
+- a) l'article 235 de la loi fiscale;
+- b) la loi sur la contribution des communes au traitement du personnel dans les écoles primaires et les écoles du cycle d'orientation du 13 novembre 1974.
+
+RCV BO/Abl. 52/2011
+
+# Tableau des modifications par date de décision
+
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 14.09.2011 | 01.01.2012 | Acte législatif | première version | BO/Abl. 52/2011 |
+
+# Tableau des modifications par disposition
+
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 14.09.2011 | 01.01.2012 | première version | BO/Abl. 52/2011 |
