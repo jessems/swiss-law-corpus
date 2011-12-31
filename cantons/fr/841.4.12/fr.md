@@ -1,98 +1,59 @@
 ---
 jurisdiction: "FR"
 number: "841.4.12"
-title: "Beschluss betreffend Inkraftsetzung und Einführung des Bundesgesetzes vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)"
+title: "Verordnung über die Aufsicht über die Einrichtungen der beruflichen Vorsorge"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/20926/fr"
+version: "2012-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/841.4.12/versions/5578/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4785"
-format: "pdf"
+format: "lexwork"
 ---
 
 841.4.12
-Arrêté
-du 3 octobre 1983
 
-concernant la mise en vigueur et l’introduction de la loi
-fédérale du 25 juin 1982 sur la prévoyance professionnelle
-vieillesse, survivants et invalidité (LPP)
+Ordonnance relative à la surveillance des institutions de prévoyance professionnelle
 
-Le Conseil d’Etat du canton de Fribourg
-Vu la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle
-vieillesse, survivants et invalidité (LPP) ;
-Vu l’ordonnance du 29 juin 1983 sur la surveillance et l’enregistrement des
-institutions de prévoyance professionnelle (OPP 1) ;
-Vu l’ordonnance du 29 juin 1983 sur la mise en vigueur et l’introduction de
-la loi sur la prévoyance professionnelle vieillesse, survivants et invalidité ;
-Vu la loi fédérale du 17 décembre 1993 sur le libre passage dans la
-prévoyance professionnelle vieillesse, survivants et invalidité (LFLP) et son
-ordonnance du 3 octobre 1994 (OLP) ;
-Considérant :
-...
-Sur la proposition de la Direction de la santé publique et des affaires
-sociales,
+du 20.12.2011 (version entrée en vigueur le 01.01.2012)
 
-Arrête :
-Art. 1
-1 La surveillance des institutions de prévoyance au sens des articles 61 al. 1
-LPP et 89bis CC est confiée au Service de la surveillance des fondations et
-de la prévoyance professionnelle (ci-après : l’autorité de surveillance).
-2 Les institutions de droit public sont soumises à surveillance pour les
-décisions qu’elles prennent en vertu de la LPP. Elles communiquent
-d’office ces décisions à l’autorité de surveillance.
+Le Conseil d'Etat du canton de Fribourg
 
-1
+Vu la modification du 19 mars 2010 des articles 61 et suivants de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité;
 
-Mise en vigueur et introduction de la LPP – A
+Considérant:
 
-841.4.12
+La réforme structurelle de la prévoyance professionnelle vieillesse, survivants et invalidité, adoptée le 19 mars 2010 par les Chambres fédérales, repose sur la volonté de renforcer la surveillance des institutions de prévoyance. Le droit fédéral exige que la surveillance soit confiée à un établissement de droit public doté de la personnalité juridique. Les cantons ne disposant pas d'un volume d'affaires suffisant pour satisfaire à cette exigence ont la possibilité d'opérer des regroupements afin de former des autorités régionales de surveillance.
 
-Art. 2
-1 L’autorité de surveillance exécute les tâches qui lui sont confiées par la
+La constitution d'un établissement répondant aux exigences du droit fédéral n'est pas réalisable dans le canton de Fribourg. La surveillance des institutions de prévoyance professionnelle doit dès lors être organisée sur un plan régional, conformément à la législation fédérale. A cet effet, le canton de Fribourg a conclu une convention avec le canton de Berne, prévoyant que la surveillance des institutions de prévoyance professionnelle ayant leur siège dans le canton de Fribourg sera confiée à l'Autorité bernoise de surveillance des institutions de prévoyance et des fondations.
 
-législation fédérale et cantonale en matière de prévoyance professionnelle.
-2 Elle tient le registre de la prévoyance professionnelle.
+Sur la proposition de la Direction de la sécurité et de la justice,
 
-Art. 3
-1 Les organes des institutions de prévoyance font parvenir chaque année à
+Arrête:
 
-l’autorité de surveillance, et dans les délais fixés par elle, un rapport annuel
-d’activité accompagné des pièces nécessaires au contrôle de la gestion et de
-la situation financière et actuarielle de l’institution.
-2 L’autorité de surveillance peut ordonner des expertises comptables ou
-actuarielles des institutions de prévoyance.
-3 Les décisions de l’autorité de surveillance sont sujettes à recours
-conformément aux dispositions du droit fédéral.
-Art. 3a
-1 Le Tribunal cantonal connaît des contestations au sens de l’article 73
+###### Art. 1
 
-LPP.
-2 Sous réserve des dispositions du droit fédéral, la procédure est régie par le
+<sup>1</sup> La surveillance des institutions de prévoyance et des institutions servant à la prévoyance est assurée par l'Autorité bernoise de surveillance des institutions de prévoyance et des fondations, conformément à la convention conclue le 1<sup>er</sup> décembre 2011 entre le canton de Berne et le canton de Fribourg relative à la surveillance des institutions de prévoyance professionnelle ayant leur siège dans le canton de Fribourg, annexée à la présente ordonnance.
 
-code de procédure et de juridiction administrative.
-Art. 4
-1 La poursuite et le jugement des infractions pénales prévues aux articles 75
+###### Art. 2
 
-à 78 LPP ont lieu conformément à la loi sur la justice.
-L’autorité de surveillance est compétente pour prononcer l’amende
-d’ordre prévue à l’article 79 LPP. L’amende est fixée entre 50 et 2000
-francs.
+<sup>1</sup> Sont abrogés:
 
-2
+- a) l'arrêté du 3 octobre 1983 concernant la mise en vigueur et l'introduction de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP) (RSF 841.4.12);
+- b) l'arrêté du 22 décembre 1992 relatif au placement de la fortune des fondations dites ordinaires ou classiques et des institutions de prévoyance en faveur du personnel visées à l'article 89<sup>bis</sup> al. 1 CC (RSF 841.4.17).
 
-Art. 5
-1 Cet arrêté entre en vigueur le 1er janvier 1984.
-2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
+###### Art. 3
 
-imprimé en livrets.
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2012.
 
-Approbation
-Cet arrêté a été approuvé par le Conseil fédéral le 6.1.1984.
+2011_151
 
-2
+# Tableau des modifications – Par date d'adoption
 
-Mise en vigueur et introduction de la LPP – A
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 20.12.2011 | Acte | acte de base | 01.01.2012 | 2011_151 |
 
-841.4.12
+# Tableau des modifications – Par article
 
-3
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 20.12.2011 | 01.01.2012 | 2011_151 |
