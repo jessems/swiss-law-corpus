@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/122178/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/122191/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22036"
 format: "pdf"
 ---
@@ -750,16 +750,18 @@ B. Successions en déshérence
 
 Les successions en deshérence sont dévolues à l'Etat. La moitié de la succession revient à la commune
 du dernier domicile du défunt.
-Art. 58
+Art. 58 [Teneur du 16. 6. 2011]
 C. Mesures conservatoires
 I. Apposition des scellés
 1. Dans quels cas elle a lieu
-La succession doit être mise sous scellés sans retard
-1. lorsqu'on trouve un testament;
-2. lorsque les héritiers connus ne sont pas tous présents ou représentés ou ne sont pas tous
-majeurs;
-3. lorsque l'un des héritiers demande le bénéfice d'inventaire;
-4. lorsque l'un des héritiers requiert expressément l'apposition des scellés.
+1 Lors d'un décès, l'autorité chargée d'apposer les scellés dresse un procès-verbal de l'opération.
+2 Elle peut apposer des scellés officiels si la fortune doit être protégée contre une modification contraire
+
+au droit ou contre une dissimulation ou si un héritier présumé ou une héritière présumée demande la mise
+sous scellés.
+3 Des objets de valeur, des papiers-valeurs, des pièces justificatives et d'autres biens peuvent être pris en
+
+dépôt provisoire, pour autant que cela soit opportun.
 Art. 59
 2. Mode de procéder
 1 Les héritiers du défunt, et s'ils ne sont pas connus ou présents, les personnes de sa famille et de sa
@@ -1123,43 +1125,20 @@ clôtures.
 2 Les dispositions y relatives seront réunies et précisées dans un décret du Grand Conseil. Les droits qui
 
 en découlent ne seront pas inscrits au registre foncier.
-Art. 83
+Art. 83 [Teneur du 16. 6. 2011]
 D. Restrictions de droit public
-I. Antiquités, monuments naturels, etc.
-1 Le Conseil-exécutif est autorisé à prendre par voie d'ordonnance les mesures nécessaires et à édicter
-
-des peines pour la protection et la conservation des antiquités, des monuments naturels, des plantes
-alpines et autres plantes rares, pour protéger contre toute altération les sites, l'aspect des localités et les
-points de vue et pour sauvegarder les sources d'eaux minérales.
-2 Aussi longtemps que et dans la mesure où le Conseil-exécutif ne fait pas usage de cette faculté, les
-
-communes peuvent l'exercer à sa place. Les ordonnances qu'elles rendent à cette fin sont soumises à
-l'approbation de l'Etat. [Teneur du 23. 6. 1993]
-3 L'Etat et les communes peuvent protéger et rendre accessibles par voie d'expropriation et en particulier
-
-par l'établissement de servitudes publiques, les antiquités, monuments naturels, sites, aspects et points de
-vue. Il leur est loisible de déléguer cette faculté à des associations et fondations d'utilité publique.
-4 Les droits conférés aux communes par les articles 9 ss de la loi du 9 juin 1985 sur les constructions (LC)
-
-[RSB 721.0] sont réservés. [Teneur du 11. 6. 2009]
-
+I. Liste des catégories de mentions [Teneur du 16. 6. 2011]
+La liste des catégories de mentions au sens de l'article 962, alinéa 3 CCS est établie et mise à jour par la
+Direction de la justice, des affaires communales et des affaires ecclésiastiques.
 Art. 84
-II. Ouvrages de protection contre les éléments
-L'Etat et les communes ont le droit d'exiger, contre pleine et entière indemnité, la cession des terrains et
-l'établissement des servitudes foncières qui sont nécessaires pour construire des ouvrages de protection
-contre les phénomènes naturels tels qu'avalanches, tourmentes de neige, éboulements, inondations, etc.
-Les ouvrages existants qui servent à pareille fin ne peuvent pas être supprimés sans l'assentiment du
-conseil municipal.
+... [Abrogé le 16. 6. 2011]
 Art. 85
-III. Clôtures de sécurité
-Les communes ont le droit d'édicter, afin de prévenir les accidents, des dispositions portant obligation
-d'entourer d'une clôture les canaux, fossés, etc., non couverts.
+... [Abrogé le 16. 6. 2011]
 Art. 86
 ... [Abrogé le 15. 1. 1996]
 Art. 87 à 100
 ... [Abrogés le 26. 5. 1963 ]
 Art. 101 [Teneur du 11. 6. 2009]
-
 E. Dérivation de sources
 La loi du 23 novembre 1997 sur l’utilisation des eaux (LUE) [RSB 752.41] est applicable au captage et à la
 dérivation des sources et des eaux souterraines.
@@ -1176,6 +1155,7 @@ I. Actes de disposition
 mis en gage ou grevés d'un droit de superficie avec l'assentiment des deux tiers des ayants droit présents
 à l'assemblée qui doivent en outre détenir, si l'alpage est divisé en droits d'alpage, au moins les deux tiers
 de ces droits représentés à l'assemblée.
+
 2 A la demande des communes ou du bureau [Teneur du 28. 3. 2006] du registre foncier, la Direction de la
 
 justice, des affaires communales et des affaires ecclésiastiques désigne les immeubles auxquels
@@ -1218,7 +1198,6 @@ Art. 107
 H. Gages immobiliers
 I. Purge hypothécaire
 1 La purge hypothécaire (art. 828 à 830 du CCS) est permise.
-
 2 Le montant de la purge peut être fixé par estimation officielle (art. 113 Li) si tous les créanciers en font la
 
 demande et que l'acquéreur y consent. [Teneur du 21. 6. 1995]
@@ -1226,82 +1205,175 @@ Art. 108
 II. Créances de la Caisse hypothécaire
 La loi sur la Caisse hypothécaire, du 18 juillet 1875 [Abrogée, actuellement L du 7. 2. 1990 sur la DezenniumFinanz AG (LDFAG); abrogée le 5. 11. 2003 (ROB 03–108); RSB 951.11], est, jusqu'à sa révision, modifiée et
 complétée comme il suit:
-Art. 109
+Art. 109 [Teneur du 16. 6. 2011]
 III. Hypothèques légales
-1 L'hypothèque légale que les associations syndicales d'améliorations foncières peuvent faire inscrire
+1. En faveur du canton [Teneur du 16. 6. 2011]
+Il existe une hypothèque légale en faveur du canton, indépendamment de toute inscription au registre
+foncier, pour garantir
 
-pour assurer le paiement des contributions des propriétaires aux frais des ouvrages (art. 93, 2e al. de la
-présente loi), prime tous les autres droits de gage immobilier.
-2 Il y a hypothèque légale, indépendamment de toute inscription au registre foncier:
-
-1. ... [Abrogé le 29. 10. 1944]
-2. ... [Abrogé le 29. 10. 1944]
-3. en faveur de l'Assurance immobilière du canton de Berne [Teneur du 10. 11. 1993] , en rang
-postérieur aux créances de l'Etat et de la commune pour l'impôt foncier, sur les bâtiments
-assurés, pour les deux dernières contributions d'assurance dues par les propriétaires de
-bâtiments et échues lors de la déclaration de faillite ou de la réquisition de vente et pour la
-contribution de l'année courante;
-4. en faveur de l'Etat, en rang immédiatement postérieur aux créances de l'Etat et de la commune
-pour l'impôt foncier et à celles de l'Assurance immobilière du canton de Berne [Teneur du 10. 11.
-1993] sur les ouvrages et bâtiments de l'usine et les fonds qui en dépendent, pour les deux
-dernières redevances annuelles dues par le détenteur d'une concession hydraulique et échue
-lors de la déclaration de faillite ou de la réquisition de vente, ainsi que pour la redevance de
-l'année courante;
-5. en faveur de l'Etat, en rang postérieur à tous les autres droits de gage, sauf celui de la commune
-pour les contributions spécifiées dans le chiffre 6 ci-dessous, sur les immeubles compris dans
-une succession ou dans une donation, pour les droits de succession ou de donation, à condition
-de réclamer le paiement de ces droits dans les deux ans à dater de la réception de la déclaration
-de succession ou de donation;
-6. en faveur de la commune, en rang postérieur à tous les autres droits de gage, sur les immeubles
-intéressés, pour les contributions que les propriétaires fonciers doivent réglementairement payer
-pour l'établissement et l'entretien de rues, de routes, de trottoirs, de canaux d'égouts, de
-conduites d'eau et d'éclairage et autres ouvrages analogues. Il est loisible aux communes de
-faire inscrire pareille hypothèque dans le registre foncier;
-7. en faveur de la commune, en rang postérieur à tous les autres droits de gage, sur les immeubles
-des propriétaires fonciers ayant bénéficié de l'aide matérielle, pour assurer le remboursement de
-cette dernière en vertu de la loi sur l'aide sociale. [Introduit le 11. 6. 2001]
-Art. 110
-IV. Cédules hypothécaires et lettres de rente
-1. Contreseing
-En cas de contrat de gage immobilier, la participation du créancier à l'authentification du droit de gage
-n'est pas nécessaire. [Teneur du 21. 6. 1995]
-Art. 111
-2. Réquisition d'inscription des titres au porteur ou du propriétaire
-L'inscription des titres de gage au porteur ou au nom du propriétaire sera requise par un notaire, si elle ne
-l'est personnellement par le propriétaire.
-Art. 112
-... [Abrogé le 14. 3. 1995]
-
-Art. 113 [Teneur du 21. 6. 1995]
-4. Estimation officielle
-1 Les commissions d'estimation officielle des lettres de rente sont compétentes pour procéder à
-
-l'estimation officielle
 a
 
-du montant de la purge hypothécaire, conformément à l'article 107 Li,
+l'impôt sur la fortune frappant les immeubles et les forces hydrauliques, pour l'année où a lieu
+l'ouverture de la faillite ou la réquisition de vente, ainsi que pour les deux années fiscales qui
+précèdent;
 
 b
 
-en vue de la constitution d'une cédule hypothécaire, selon l'article 843 CCS et
+l'impôt sur le gain immobilier frappant l'immeuble aliéné;
 
 c
 
-en vue de la constitution d'une lettre de rente grevant un immeuble non agricole selon l'article
-848, 2e alinéa CCS.
+le paiement de l'impôt dû sur l'immeuble acquis pour cause de mort ou par donation;
 
-2 Les commissions d'estimation des lettres de rente se composent de représentants du canton et des
+d
 
-communes. Le Conseil-exécutif désigne les représentants du canton. Les communes désignent leurs
-représentants.
-3 Le Conseil-exécutif règle par voie d'ordonnance l'organisation de ces commissions ainsi que la
+l'impôt sur la mutation prélevé sur l'immeuble concerné par la mutation;
 
-procédure et fixe des émoluments couvrant les frais.
+e
+
+sur les installations et bâtiments de l'usine et les fonds qui en dépendent, les deux dernières
+redevances annuelles dues par le détenteur d'une concession hydraulique et échues lors de la
+déclaration de faillite ou de la réquisition de vente, ainsi que la redevance de l'année courante;
+
+f
+
+le remboursement des subventions accordées pour les améliorations structurelles conformément
+à la loi cantonale du 16 juin 1997 sur l'agriculture (LCAB) [RSB 910.1];
+
+g
+
+le remboursement de subventions ou de prêts conformément à la loi du 7 février 1978 sur
+l'amélioration de l'offre de logements [RSB 854.1].
+
+Art. 109a [Introduit le 16. 6. 2011]
+2. En faveur des communes
+Il existe une hypothèque légale en faveur des communes, indépendamment de toute inscription au
+registre foncier, pour garantir
+a
+
+l'impôt sur la fortune frappant les immeubles et les forces hydrauliques, pour l'année où a lieu
+l'ouverture de la faillite ou la réquisition de vente, ainsi que pour les deux années fiscales qui
+précèdent;
+
+b
+
+l'impôt sur le gain immobilier frappant l'immeuble aliéné;
+
+c
+
+la taxe immobilière perçue sur le bien-fonds concerné;
+
+d
+
+sur l'immeuble concerné, les contributions des propriétaires fonciers aux coûts des installations
+d'équipement conformément à l'article 115 de la loi du 9 juin 1985 sur les constructions (LC)
+[RSB 721.1] et au décret édicté par le Grand Conseil sur la base de l'article 143, alinéa 1, lettre c
+LC;
+
+e
+
+sur l'immeuble concerné, le remboursement des coûts de l'exécution par substitution
+conformément à l'article 47, alinéa 2 LC;
+
+f
+
+le remboursement des subventions accordées pour les améliorations structurelles conformément
+à la loi cantonale sur l'agriculture.
+
+Art. 109b [Introduit le 16. 6. 2011]
+3. En faveur d'autres organismes chargés de tâches publiques
+Il existe une hypothèque légale, indépendamment de toute inscription au registre foncier, en faveur
+a
+
+de l'Assurance immobilière Berne, sur le bâtiment assuré, afin de garantir les créances de primes
+dues pour ce bâtiment, pour l'année au cours de laquelle la déclaration de faillite du ou de la
+propriétaire ou la réquisition de vente est intervenue ainsi que pour les deux années
+précédentes;
+
+b
+
+de l'organisme responsable du service social, sur les immeubles des propriétaires fonciers ayant
+bénéficié de l'aide matérielle octroyée en vertu de l'article 34, alinéa 1 LASoc, pour assurer le
+remboursement dû à la réalisation de la valeur d'un immeuble ou au moment où une telle
+réalisation devient possible au sens de l'article 40, alinéa 2 LASoc;
+
+c
+
+de l'organisme responsable d'un projet collectif, sur l'immeuble concerné, pour garantir les parts
+aux frais lors d'améliorations foncières et forestières conformément à la loi du 16 juin 1997 sur la
+procédure des améliorations foncières et forestières (LPAF) [RSB 913.1];
+
+d
+
+du syndicat de remaniement, pour garantir ses créances à l'égard des propriétaires fonciers
+participants, conformément au décret édicté par le Grand Conseil sur la base de l'article 143,
+alinéa 1, lettre d LC.
+
+Art. 109c [Introduit le 16. 6. 2011]
+4. En faveur d'une personne privée
+
+Il existe une hypothèque légale, indépendamment de toute inscription au registre foncier, sur l'immeuble
+concerné, pour garantir la créance de compensation des charges conformément à l'article 30, alinéa 3 LC.
+Art. 109d [Introduit le 16. 6. 2011]
+5. Effet
+1 A l'exception du droit de gage immobilier prévu par l'article 109b, lettre a, les hypothèques légales
+
+s'éteignent si elles n'ont pas été inscrites au registre foncier dans un délai de six mois. Le délai commence
+à courir
+a
+
+dès l'entrée en force de la taxation ou de la décision pour un droit de gage immobilier au sens
+des articles 109, 109a et 109b, lettres b et c,
+
+b
+
+dès l'entrée en force du jugement sur la créance de compensation des charges pour un droit de
+gage immobilier au sens de l'article 109c.
+
+2 L'hypothèque légale au sens de l'article 109b, lettre a s'éteint si elle n'est pas inscrite au registre foncier
+
+dans un délai de douze mois à compter de l'entrée en force de la décision levant l'opposition.
+3 Lorsqu'un sursis au paiement ou un échelonnement de celui-ci est accordé, le délai d'inscription est
+
+reporté d'autant.
+4 Des droits de gage immobiliers d'un montant supérieur à 1000 francs ne peuvent être opposés à des
+
+tiers qui se fient de bonne foi au registre foncier s'ils ne sont pas inscrits au registre foncier dans les quatre
+mois à compter de l'exigibilité de la créance ou au plus tard dans les deux ans à compter de la naissance
+de la créance.
+Art. 109e [Introduit le 16. 6. 2011]
+6. Rang
+1 Les hypothèques légales au sens des articles 109 et 109a sont privilégiées par rapport à celles prévues
+
+par les articles 109b et 109c et à tous les autres droits de gage. Elles sont, entre elles, de même rang.
+2 Les hypothèques légales au sens de l'article 109b sont privilégiées par rapport à celles prévues par
+
+l'article 109c et aux droits de gage privés. Elles sont, entre elles, de même rang.
+Art. 110
+IV. Constitution de droits de gages immobiliers
+1. Contreseing [Teneur du 16. 6. 2011]
+En cas de contrat de gage immobilier, la participation du créancier à l'authentification du droit de gage
+n'est pas nécessaire. [Teneur du 21. 6. 1995]
+Art. 111
+... [Abrogé le 16. 6. 2011]
+Art. 112
+... [Abrogé le 14. 3. 1995]
+Art. 113 [Teneur du 16. 6. 2011]
+4. Estimation officielle
+1 Les commissions d'estimation officielle des lettres de rente sont compétentes pour procéder à
+
+l'estimation officielle du montant de la purge hypothécaire, conformément à l'article 107.
+2 Le Conseil-exécutif règle par voie d'ordonnance l'organisation de ces commissions ainsi que la
+
+procédure et fixe des émoluments couvrant les frais. Il nomme les membres des commissions.
+3 ... [Abrogé le 16. 6. 2011]
+
 Art. 114
 J. Gages mobiliers
 I. Engagement du bétail
 Le préposé à l'office des poursuites et faillites de chaque région administrative [Teneur du 28. 3. 2006]
 tiendra registre des engagements de bétail.
+
 Art. 115 [Teneur du 4. 5. 1969]
 II. Profession de prêteur sur gages
 Le métier de prêteur sur gages est régi par la loi sur l'industrie.
@@ -1321,6 +1393,10 @@ Ia. Traitement électronique des données [Teneur du 14. 3. 1995]
 La Direction de la justice, des affaires communales et des affaires ecclésiastiques peut, conformément
 aux prescriptions fédérales, ordonner le recours au traitement électronique des données pour la tenue du
 registre foncier.
+Art. 121b [Introduit le 16. 6. 2011]
+Ib. Opérations électroniques
+Le Conseil-exécutif peut introduire par voie d'ordonnance les opérations électroniques avec les bureaux
+du registre foncier. Il édicte les dispositions d'exécution nécessaires.
 Art. 122 [Teneur du 28. 3. 2006]
 Organisation des bureaux du registre foncier [Teneur du 28. 3. 2006]
 1 Il y a un bureau du registre foncier dans chacune des cinq régions administratives.
@@ -1333,7 +1409,6 @@ compétence à la Direction de la justice, des affaires communales et des affair
 4 La Direction de la justice, des affaires communales et des affaires ecclésiastiques nomme un
 
 conservateur ou une conservatrice responsable de la direction des affaires dans chaque bureau du
-
 registre foncier.
 5 Toute personne titulaire du brevet de notaire bernois ou d’un brevet d’avocat peut être nommée
 
@@ -1368,12 +1443,79 @@ Art. 128
 3. Réquisition des inscriptions par les notaires
 Dans les trente jours de la réception des actes dressés par eux, les notaires en requerront d'office
 l'inscription au registre foncier.
-Art. 129
-... [Abrogé le 14. 12. 2004]
-Art. 130
-... [Abrogé le 14. 3. 1995]
-Art. 131
-... [Abrogé le 15. 1. 1996]
+Art. 129 [Teneur du 16. 6. 2011]
+V. Procédure d'épuration publique
+1. Décision ordonnant une épuration [Teneur du 16. 6. 2011]
+1 L'épuration d'un grand nombre de servitudes, d'annotations ou de mentions qui sont devenues
+
+caduques en tout ou en grande partie ou dont la situation est devenue incertaine (art. 976c CCS), est
+ordonnée par la Direction de la justice, des affaires communales et des affaires ecclésiastiques à la
+demande du bureau du registre foncier auquel ressortit la majorité des immeubles concernés.
+2 L'épuration est ordonnée par voie de décision. Celle-ci fixe le champ d'application géographique et
+
+matériel de l'épuration.
+3 La décision est publiée dans les feuilles officielles cantonales et communiquée par écrit aux
+
+propriétaires des immeubles situés dans le périmètre concerné par l'épuration.
+4 La décision de la Direction de la justice, des affaires communales et des affaires ecclésiastiques peut,
+
+dans les 30 jours, faire l'objet d'un recours auprès du Conseil-exécutif.
+Art. 130 [Teneur du 16. 6. 2011]
+2. Mise en œuvre de l'épuration [Teneur du 16. 6. 2011]
+1 L'épuration est mise en oeuvre par le bureau du registre foncier compétent. Elle doit être mentionnée
+
+sur les feuillets de tous les immeubles situés dans le périmètre concerné par l'épuration.
+2 Le bureau du registre foncier vérifie dans le périmètre concerné par l'épuration les servitudes,
+
+annotations et mentions quant à leur importance actuelle en fait et en droit. Il établit pour chaque
+immeuble un répertoire des servitudes, annotations et mentions qui subsistent et de celles qui doivent être
+radiées.
+3 Il peut, en particulier dans le cas de servitudes, établir à titre supplémentaire un plan sur la situation
+
+géographique des charges et des droits restants, qui devient un élément de ces charges ou de ces droits.
+Art. 131 [Teneur du 16. 6. 2011]
+3. Notification et procédure d'opposition [Teneur du 16. 6. 2011]
+1 Le bureau du registre foncier notifie par voie de décision les répertoires contenant les servitudes,
+
+annotations et mentions qui subsistent et celles qui doivent être radiées
+a
+
+aux ayants droit de servitudes, d'annotations et de mentions à radier;
+
+b
+
+aux propriétaires de biens grevés de servitudes, d'annotations et de mentions à radier, lorsque la
+radiation pourrait les atteindre dans leurs intérêts dignes de protection;
+
+c
+
+à l'ensemble des personnes concernées par la servitude lorsque, dans le cadre de l'épuration, un
+plan au sens de l'article 130, alinéa 3 a été établi ou modifié.
+
+2 La décision peut, dans les 30 jours, faire l'objet d'une opposition écrite et motivée auprès du bureau du
+
+registre foncier. Celui-ci peut mener des pourparlers de conciliation.
+3 Le bureau du registre foncier inscrit d'office au registre foncier les modifications entrées en force. Il radie
+
+la mention de l'épuration lors de l'inscription ou de la clôture de la procédure d'épuration menée pour
+l'immeuble en question, si les inscriptions au registre foncier ne subissent aucune modification.
+Art. 131a [Introduit le 16. 6. 2011]
+4. Voies de droit
+1 La décision sur opposition rendue par le bureau du registre foncier peut, dans les 30 jours, faire l'objet
+
+d'un recours auprès de la Direction de la justice, des affaires communales et des affaires ecclésiastiques.
+2 Les décisions sur recours rendues par la Direction de la justice, des affaires communales et des affaires
+
+ecclésiastiques peuvent, dans les 30 jours, être attaquées auprès de la Cour suprême.
+Art. 131b [Introduit le 16. 6. 2011]
+5. Procédure
+1 Le canton assume les frais de la décision de la Direction de la justice, des affaires communales et des
+
+affaires ecclésiastiques ordonnant une épuration ainsi que les frais de la procédure d'épuration devant le
+bureau du registre foncier.
+2 Au surplus, les procédures devant le bureau du registre foncier et les autorités de recours sont régies
+
+par les dispositions de la loi sur la procédure et la juridiction administratives.
 Chapitre VI: Des obligations
 Art. 132 [Teneur du 16. 2. 1977]
 A. Enchères
@@ -1405,6 +1547,7 @@ spiritueuses aux miseurs ou en leur en servant d'une façon abusive.
 Art. 135
 B. Défense de morceler
 ... [Abrogé le 5. 12. 1986]
+
 Art. 136 [Teneur du 14. 3. 1995]
 C. Consignation de loyers ou de fermages [Teneur du 14. 3. 1995]
 La consignation de loyers ou de fermages au sens des articles 259g et 288, 1er alinéa CO s'effectue
@@ -1419,22 +1562,24 @@ Art. 138a
 Art. 139 [Teneur du 28. 3. 2006]
 G. Registre du commerce
 I. Organisation, surveillance et protection juridique [Teneur du 10. 4. 2008]
-1 Il y a un office du registre du commerce pour l’ensemble du canton. [Teneur du 21. 9. 2007]
+1 Il y a un office du registre du commerce pour l'ensemble du canton. [Teneur du 21. 9. 2007]
 2 Le préposé ou la préposée au registre du commerce doit avoir suivi une formation juridique complète ou
 
-avoir obtenu un titre universitaire ou un diplôme d’une haute école spécialisée dans le domaine de
-l’économie d’entreprise. [Teneur du 11. 6. 2009]
-3 Le Conseil-exécutif règle l’organisation de l'office du registre du commerce [Teneur du 21. 9. 2007] . Il
+avoir obtenu un titre universitaire ou un diplôme d'une haute école spécialisée dans le domaine de
+l'économie d'entreprise. [Teneur du 11. 6. 2009]
+3 Le Conseil-exécutif règle l'organisation de l'office du registre du commerce [Teneur du 21. 9. 2007] . Il
 
 peut déléguer cette compétence à la Direction de la justice, des affaires communales et des affaires
 ecclésiastiques. Cette dernière peut nommer le ou la responsable de la direction des affaires.
-4 La Direction de la justice, des affaires communales et des affaires ecclésiastiques est l’autorité
+4 La Direction de la justice, des affaires communales et des affaires ecclésiastiques est l'autorité
 
-cantonale de surveillance de l’Office du registre du commerce. Elle surveille sa conduite dans les
+cantonale de surveillance de l'Office du registre du commerce. Elle surveille sa conduite dans les
 domaines administratif, organisationnel et technique, et passe avec lui des conventions de prestations.
 [Teneur du 11. 6. 2009]
-5 ... [Abrogé le 11. 6. 2009]
-6 Le Conseil-exécutif règle la surveillance et le pilotage par voie d’ordonnance. [Introduit le 11. 6. 2009]
+5 Les décisions de l'Office du registre du commerce peuvent faire l'objet d'un recours auprès de la Cour
+
+suprême dans un délai de 30 jours. [Teneur du 16. 6. 2011]
+6 Le Conseil-exécutif règle la surveillance et le pilotage par voie d'ordonnance. [Introduit le 11. 6. 2009]
 
 Art. 140
 ... [Abrogé le 11. 6. 2009]
@@ -1452,6 +1597,7 @@ Les dispositions de la loi du 6 mai 1837 [RSB 212.225.1] demeurent réservées p
 fondations de famille qui existent encore dans l'ancienne partie du canton.
 Chapitre II: Des droits réels
 Art. 158
+
 ... [Abrogé le 11. 6. 2009]
 Art. 159
 ... [Abrogé le 14. 3. 1995]
@@ -1487,7 +1633,6 @@ foncier fédéral.
 3 Lorsqu'il fera l'annotation, le conservateur ou la conservatrice du registre foncier [Teneur du 28. 3. 2006]
 
 rendra d'office et par une missive spéciale les intéressés attentifs aux prescriptions qui précèdent.
-
 Art. 163
 4. Hypothèques réservées
 Dans les cas d'hypothèque réservée, les intéressés peuvent aussi demander, moyennant convention
@@ -1510,6 +1655,7 @@ Dès l'introduction du registre foncier fédéral seront assimilés
 les obligations hypothécaires de l'ancienne partie du canton;
 les obligations hypothécaires de la nouvelle partie du canton qui résultent d'un prêt;
 les obligations hypothécaires de la Caisse hypothécaire;
+
 2. aux hypothèques du nouveau droit:
 les titres de l'ancienne partie du canton qui contiennent réserve d'hypothèque, tels que les actes
 de vente et de cession d'immeubles ainsi que les actes de gardance de dam;
@@ -1546,7 +1692,6 @@ l'inscription au journal aura les effets conférés par le nouveau droit.
 3 Les propriétaires d'immeubles qui, au moment de l'introduction du registre foncier fédéral, n'auront pas
 
 fait inscrire leur droit de propriété dans le registre foncier cantonal conformément à la loi, seront tenus de
-
 le faire dans un délai qui sera fixé par le Conseil-exécutif.
 4 Ce délai expiré, le conseil municipal requerra d'office l'inscription, aux frais du propriétaire.
 
@@ -1556,24 +1701,20 @@ Les droits réels qui ne peuvent plus être constitués à teneur du Code civil 
 transformés, sur la demande des intéressés, en droits réels admissibles (par exemple en copropriété ou
 en servitudes foncières) et inscrits comme tels, ou bien ils doivent être mentionnés d'une manière
 convenable.
-Art. 170 [Teneur du 28. 3. 2006]
-IV. Direction des travaux de révision et d'introduction [Teneur du 14. 3.1995]
-1 La Direction de la justice, des affaires communales et des affaires ecclésiastiques nomme un
-
-conservateur ou une conservatrice du registre foncier spéciale chargée de diriger les travaux de révision
-des registres fonciers cantonaux et d’introduire le registre foncier fédéral pour l’ensemble du canton.
-2 Les conditions de nomination sont régies par l’article 122, alinéa 5.
-
+Art. 170
+... [Abrogé le 16. 6. 2011]
 Art. 171
-V. Ordonnance du Conseil-exécutif
-1 Le Conseil-exécutif édictera par voie d'ordonnance les prescriptions nécessaires pour parachever la
+V. Dispositions complémentaires [Teneur du 16. 6. 2011]
+1 Les articles 129 à 131b s'appliquent également à l'épuration des registres fonciers cantonaux et à
 
-révision des registres fonciers et pour introduire le registre foncier fédéral.
+l'introduction du registre foncier fédéral. Le Conseil-exécutif édicte d'autres dispositions par voie
+d'ordonnance. [Teneur du 16. 6. 2011]
 2 L'ordonnance déterminera notamment à quelles conditions les droits réels non produits pourront encore
 
 être inscrits dans le registre foncier cantonal après les délais prévus par la loi et comment il faut procéder
 à l'inscription des droits de gage immobilier qui grèvent une partie de l'immeuble seulement ou portent sur
 plusieurs bien-fonds n'appartenant pas au même propriétaire, ou bien dont le rang est incertain.
+
 Chapitre III: Dispositions diverses
 Art. 172
 A. Le Code civil suisse applicable comme droit complémentaire
@@ -1599,7 +1740,6 @@ ne soient réservées par le Code civil suisse.
 2 Il en sera de même des dispositions de droit civil en vigueur dans le Jura bernois et Laufonnais [Teneur
 
 du 21. 6. 1978], en particulier du Code civil français et du Code de procédure civile français.
-
 3 Seront notamment abrogés les actes législatifs mentionnés dans le second appendice de la présente loi.
 
 Art. 178
@@ -1626,6 +1766,7 @@ et II (Dispositions de droit civil abrogées) n'ont pas été repris; ils se tro
 Appendice
 28.5.1911 L
 BL II/391; en vigueur dès le 1. 1. 1912
+
 Modifications
 3.9.1939 L
 BL V/421 L concernant les préfets (art. 24); RSB 152.321; en vigueur dès le 1. 1. 1940
@@ -1653,7 +1794,6 @@ d'attributions administratives du Conseil-exécutif (art. 18); en vigueur dès l
 BL 1970/234; en vigueur dès le 1. 1. 1971
 5.3.1972 L
 BL 1972/87; en vigueur dès le 1. 4. 1972
-
 6.9.1972 L
 BL 1972/301; en vigueur dès le 1. 1. 1973
 6.2.1973 L
@@ -1678,6 +1818,7 @@ personnelle (art. 54); en vigueur dès le 1. 1. 1991 [ACE No 3969 du 12. 9. 1990
 BL 1993/445; en vigueur dès le 1. 1. 1994
 10.11.1993 O
 BL 1993/714; en vigueur dès le 1. 1. 1994
+
 24.3.1994 L
 ROB 94–89 (II.); L sur les finances de l'Etat de Berne; en vigueur dès le 1. 1. 1995
 14.3.1995 L
@@ -1705,7 +1846,6 @@ ROB 04–70 (II.); Code de procédure civile du canton de Berne (CPC); en vigueu
 ROB 05–46; en vigueur dès le 1. 8. 2005
 8.9.2005 L
 ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur le partenariat enregistré entre
-
 personnes du même sexe; en vigueur dès le 1. 1. 2007
 22.11.2005 L
 ROB 06–40 (art. 63); L sur le notariat (LN); en vigueur dès le 1. 7. 2006
@@ -1730,3 +1870,6 @@ de la loi sur la procédure pénale applicable aux mineurs (LiCPM); en vigueur d
 1885 du 28 octobre 2009; ROB 10–5] et le 1. 1. 2011 [ [ACE no 591 du 21. 4. 2010; ROB 10–44]]
 24.3.2010 L
 ROB 10–75 (II.); L sur les communes (LCo); en vigueur dès le 1. 11. 2010
+16.6.2011 L
+
+ROB 11–116; en vigueur dès le 1. 1. 2012
