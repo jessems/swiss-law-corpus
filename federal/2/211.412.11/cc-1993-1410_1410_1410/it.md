@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410"
 title: "Legge federale del 4 ottobre 1991 sul diritto fondiario rurale (LDFR)"
 short: "LDFR"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1410_1410_1410-20110101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1410_1410_1410-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul diritto fondiario rurale
 211.412.11
 
 (LDFR)
-del 4 ottobre 1991 (Stato 1° gennaio 2011)
+del 4 ottobre 1991 (Stato 1° gennaio 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 22ter, 31octies e 64 della Costituzione federale1 (Cost.);2
@@ -1872,10 +1872,12 @@ che garantisce o rimunera il mutuo, ovvero con l’autorità che l’ha controll
 il rimborso deve corrispondere alla durata di ammortamento degli oggetti finanziati.
 3 Se il mutuo rimborsato era garantito da una cartella ipotecaria o da una rendita fon-
 
-diaria e se queste non sono utilizzate per garantire un nuovo mutuo conformemente
-agli articoli 76 e 77, il creditore deve curarsi che la somma garantita sia modificata o
-radiata nel registro fondiario e sul titolo di pegno, nella misura in cui superi il limite
-d’aggravio. Le persone o istituzioni che garantiscono o rimunerano il mutuo e l’autorità che l’ha controllato hanno il diritto di domandare all’ufficio del registro fondiario di procedere alla radiazione.
+diaria (art. 33a tit. fin. CC57) e se queste non sono utilizzate per garantire un nuovo
+mutuo conformemente agli articoli 76 e 77, il creditore deve curarsi che la somma
+garantita sia modificata o radiata nel registro fondiario e sul titolo di pegno, nella
+misura in cui superi il limite d’aggravio. Le persone o istituzioni che garantiscono o
+rimunerano il mutuo e l’autorità che l’ha controllato hanno il diritto di domandare
+all’ufficio del registro fondiario di procedere alla modificazione o alla radiazione.58
 4 Il titolo di pegno può essere restituito al debitore soltanto se le condizioni di cui al
 capoverso 3 sono adempiute.
 
@@ -1887,6 +1889,10 @@ istituzioni cantonali
 1 Una società cooperativa o fondazione di diritto privato è riconosciuta se i suoi sta-
 
 tuti:
+
+57
+58
+
 a.
 
 prevedono d’accordare senza interessi, garantire o rimunerare mutui a fini
@@ -1900,17 +1906,20 @@ la rimunerazione dei singoli mutui;
 c.
 
 incaricano dell’amministrazione un organo composto di periti;
-
-d.
-
-escludono che agli organi siano versate prestazioni legate al reddito, quali
-percentuali d’interessenza (tantièmes);
+RS 210
+Nuovo testo giusta il n. II 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e
+diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
 
 27
 
 211.412.11
 
 Disposizioni di complemento e d’applicazione del CC
+
+d.
+
+escludono che agli organi siano versate prestazioni legate al reddito, quali
+percentuali d’interessenza (tantièmes);
 
 e.
 
@@ -1966,8 +1975,6 @@ sull’obbligo d’autorizzazione ed eventualmente sull’istanza.
 4 L’ufficiale del registro fondiario assegna un termine di 30 giorni per proporre
 
 l’istanza di decisione sull’obbligo d’autorizzazione o di rilascio dell’autorizzazione
-medesima. Respinge la notificazione se il termine è trascorso infruttuosamente o se
-l’autorizzazione è stata rifiutata.
 
 28
 
@@ -1975,7 +1982,9 @@ Diritto fondiario rurale
 
 211.412.11
 
-Art. 8257
+medesima. Respinge la notificazione se il termine è trascorso infruttuosamente o se
+l’autorizzazione è stata rifiutata.
+Art. 8259
 Art. 83
 
 Procedura d’autorizzazione
@@ -2012,10 +2021,23 @@ Art. 85
 Modificazione di un piano d’utilizzazione
 
 Se, in una procedura d’esame di un piano d’utilizzazione ai sensi dell’articolo 21
-capoverso 2 della legge federale del 22 giugno 197958 sulla pianificazione del territorio, è coinvolta anche un’azienda agricola o un fondo agricolo, un processo pendente
+capoverso 2 della legge federale del 22 giugno 197960 sulla pianificazione del territorio, è coinvolta anche un’azienda agricola o un fondo agricolo, un processo pendente
 o una procedura in corso possono, a richiesta di un partecipante, essere sospesi fino
 alla nuova determinazione della zona d’utilizzazione, ma al massimo per cinque
 anni.
+
+59
+60
+
+Abrogato dal n. 3 dell’all. alla L del 24 mar. 2000 sul foro (RU 2000 2355;
+FF 1999 2427).
+RS 700
+
+29
+
+211.412.11
+
+Disposizioni di complemento e d’applicazione del CC
 
 Sezione 2: Disposizioni speciali
 Art. 86
@@ -2026,21 +2048,10 @@ Menzione nel registro fondiario
 
 a.
 
-57
-58
-
 i fondi agricoli ubicati in zona edificabile e sottoposti alla presente legge
 (art. 2);
-Abrogato dal n. 3 dell’all. alla L del 24 mar. 2000 sul foro (RU 2000 2355;
-FF 1999 2427).
-RS 700
 
-29
-
-211.412.11
 b.
-
-Disposizioni di complemento e d’applicazione del CC
 
 i fondi non agricoli ubicati fuori zona edificabile e non sottoposti alla presente legge (art. 2).
 
@@ -2054,7 +2065,7 @@ Stima del valore di reddito
 1 Il valore di reddito è stimato da un’autorità, d’ufficio o a richiesta di un avente
 
 diritto. Per edifici o impianti progettati, l’autorità può procedere a una stima provvisoria.
-1bis L’avente diritto legittimato a domandare la stima del valore di reddito può chiedere che le pertinenze siano stimate al loro valore d’uso.59
+1bis L’avente diritto legittimato a domandare la stima del valore di reddito può chiedere che le pertinenze siano stimate al loro valore d’uso.61
 2 Il valore di reddito può anche essere stimato da un perito; una tale stima è vinco-
 
 lante soltanto se approvata dall’autorità.
@@ -2081,19 +2092,10 @@ edificio, cambiamento di destinazione o per altra causa analoga.
 
 rio il nuovo valore di reddito; deve indicare anche quali importi sono attribuiti al
 valore delle parti non agricole. Indica inoltre il valore d’uso delle pertinenze, qualora
-questo sia stato stimato.60
+questo sia stato stimato.62
 
-Capitolo 2: Protezione giuridica
-Art. 88
-
-…61
-
-1 Le decisioni prese in virtù della presente legge (art. 80 cpv. 1 e 87) possono essere
-
-impugnate entro 30 giorni davanti all’autorità cantonale di ricorso (art. 90 lett. f).
-59
-60
 61
+62
 
 30
 
@@ -2101,26 +2103,31 @@ Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2
 FF 2002 4208).
 Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4123; FF 2002 4208).
-Abrogata dal n. I 5 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle
-disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo
-federale (RU 2006 5599; FF 2006 7109).
 
 Diritto fondiario rurale
 
 211.412.11
 
+Capitolo 2: Protezione giuridica
+Art. 88
+
+…63
+
+1 Le decisioni prese in virtù della presente legge (art. 80 cpv. 1 e 87) possono essere
+
+impugnate entro 30 giorni davanti all’autorità cantonale di ricorso (art. 90 lett. f).
 2 Le decisioni cantonali d’ultima istanza vanno comunicate al Dipartimento federale
 
 di giustizia e polizia.
 3 Per il rimanente, la tutela giurisdizionale è retta dalle disposizioni generali sull’am-
 
-ministrazione della giustizia federale.62
-Art. 8963
+ministrazione della giustizia federale.64
+Art. 8965
 
 Ricorso al Tribunale federale
 
 Le decisioni su ricorso pronunciate dalle autorità cantonali di ultima istanza soggiacciono al ricorso in materia di diritto pubblico conformemente agli articoli 82–89
-della legge federale del 17 giugno 200564 sul Tribunale federale.
+della legge federale del 17 giugno 200566 sul Tribunale federale.
 
 Titolo 6: Disposizioni finali
 Capitolo 1: Esecuzione
@@ -2157,21 +2164,18 @@ decidere sui ricorsi (autorità di ricorso).
 
 2 Gli atti normativi cantonali fondati sulla presente legge devono essere portati a
 
-conoscenza del Dipartimento federale di giustizia e polizia.65
-Art. 91
-
-Competenza della Confederazione
-
-1 Il Consiglio federale emana le disposizioni d’esecuzione degli articoli 10 capoverso
-
-2 e 86 capoverso 2.
-
-62
-
+conoscenza del Dipartimento federale di giustizia e polizia.67
 63
-64
-65
 
+64
+
+65
+66
+67
+
+Abrogata dal n. I 5 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle
+disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo
+federale (RU 2006 5599; FF 2006 7109).
 Introdotto dal n. I 5 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle
 disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo
 federale (RU 2006 5599; FF 2006 7109).
@@ -2184,10 +2188,16 @@ FF 2002 4208).
 31
 
 211.412.11
+Art. 91
 
 Disposizioni di complemento e d’applicazione del CC
 
-2 …66
+Competenza della Confederazione
+
+1 Il Consiglio federale emana le disposizioni d’esecuzione degli articoli 10 capoverso
+
+2 e 86 capoverso 2.
+2 …68
 3 Il Dipartimento federale di giustizia e polizia decide del riconoscimento delle
 società cooperative e fondazioni di diritto privato come pure delle istituzioni cantonali ai sensi dell’articolo 79.
 
@@ -2196,7 +2206,7 @@ Art. 92
 
 Modificazioni
 
-...67
+...69
 Art. 93
 
 Diritto previgente: abrogazione
@@ -2204,12 +2214,12 @@ Diritto previgente: abrogazione
 Sono abrogate:
 a.
 
-la legge federale del 12 giugno 195168 sulla conservazione della proprietà
+la legge federale del 12 giugno 195170 sulla conservazione della proprietà
 fondiaria agricola;
 
 b.
 
-la legge federale del 12 dicembre 194069 sullo sdebitamento di poderi agricoli.
+la legge federale del 12 dicembre 194071 sullo sdebitamento di poderi agricoli.
 
 Capitolo 3: Diritto transitorio
 Art. 94
@@ -2230,14 +2240,10 @@ vigore della presente legge, resta valido anche nel nuovo diritto. Salvo convenz
 contraria, scadenza e computo sono tuttavia retti dal diritto in vigore al momento
 dell’alienazione. L’inclusione di un fondo agricolo in una zona edificabile (art. 29
 cpv. 1 lett. c) si ha per alienazione soltanto se la decisione d’azzonamento è posteriore all’entrata in vigore della presente legge.
-4 Il diritto di prelazione su aziende e fondi agricoli è retto dal nuovo diritto, se il caso
-
-di prelazione è sopraggiunto dopo l’entrata in vigore della presente legge.
-
-66
-67
 68
 69
+70
+71
 
 32
 
@@ -2249,9 +2255,12 @@ Le modifiche possono essere consultate alla RU 1993 1410.
 
 Diritto fondiario rurale
 
-Art. 95
-
 211.412.11
+
+4 Il diritto di prelazione su aziende e fondi agricoli è retto dal nuovo diritto, se il caso
+
+di prelazione è sopraggiunto dopo l’entrata in vigore della presente legge.
+Art. 95
 
 Altre disposizioni
 
@@ -2263,13 +2272,13 @@ frazionamento, sulla procedura d’autorizzazione e sul limite dell’aggravio s
 vigore della presente legge, sono liquidate secondo il nuovo diritto se, in quel
 momento, l’iscrizione del negozio giuridico non era ancora stata chiesta all’ufficio
 del registro fondiario.
-Art. 95a70
+Art. 95a72
 
 Disposizioni transitorie relative alla modifica del 20 giugno 2003
 
 Le disposizioni transitorie degli articoli 94 e 95 si applicano parimenti alla modifica
 della presente legge del 20 giugno 2003.
-Art. 95b71
+Art. 95b73
 
 Disposizione transitoria della modifica del 5 ottobre 2007
 
@@ -2281,11 +2290,11 @@ Art. 96
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 199472.
+Data dell’entrata in vigore: 1° gennaio 199474.
 
-70
-71
 72
+73
+74
 
 Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4123;
 FF 2002 4208).
