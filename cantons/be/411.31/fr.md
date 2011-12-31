@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.31"
 title: "Grossratsbeschluss betreffend die Umschreibung der römisch-katholischen Kirchgemeinden des Kantons Bern"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/118362/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/118368/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21492"
 format: "pdf"
 ---
@@ -187,8 +187,8 @@ l'est jusqu'à la limite de la commune de Kehrsatz;
 
 c
 
-les communes de Belp, Belpberg, Gelterfingen, Kaufdorf, Kehrsatz, Kirchenthurnen,
-Niedermuhlern, Rümligen, Toffen et Wald, du district de Seftigen. [Teneur du 26. 11. 2003]
+les communes de Belp, Gelterfingen, Kaufdorf, Kehrsatz, Kirchenthurnen, Niedermuhlern,
+Rümligen, Toffen et Wald (BE), du district de Seftigen. [Teneur du 14. 12. 2011]
 
 3.12 Paroisse de langue française de Berne et environs
 Elle englobe les territoires des paroisses qui composent la paroisse générale de Berne et environs. Elle
@@ -395,3 +395,6 @@ Twann en une commune municipale du nom de Twann-Tüscherz; en vigueur dès le 1.
 25.11.2010 AGC
 ROB 10–112 (ch. 4); AGC concernant la fusion des communes municipales de Busswil et de Lyss en une
 commune municipale du nom de Lyss; en vigueur dès le 1. 1. 2011
+14.12.2011 L
+ROB 12–7 (II.); L sur l'organisation du Conseil-exécutif et de l'administration (L d'organisation, LOCA); en
+vigueur dès le 1. 1. 2012
