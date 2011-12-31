@@ -3,13 +3,14 @@ jurisdiction: "NW"
 number: "214.11"
 title: "Vollziehungsverordnung zum Gesetz über das Grundbuch"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/67237/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/67241/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13103"
 format: "pdf"
 ---
 
-214.11 Vollziehungsverordnung zum Gesetz über das Grundbuch
+214.11 Vollziehungsverordnung zum Gesetz über das Grundbuch (Kantonale
+Grundbuchverordnung, kGBV) 9
 vom 11. Juli 1964 1
 Der Landrat,
 gestützt auf Art. 27 des Gesetzes vom 26. April 1964 über das Grundbuch 2 ,
@@ -21,9 +22,10 @@ BEREINIGUNG DER DINGLICHEN RECHTE
 A.
 
 Allgemeine Bestimmungen
-Organ 6
 
 § 1
+
+Organ 6
 
 Mit der Durchführung des Verfahrens für die Bereinigung der dinglichen Rechte sowie mit der Anlegung des
 eidgenössischen Grundbuches wird der vom Regierungsrat gewählte Bereinigungsbeamte betraut.
@@ -90,8 +92,8 @@ die Bezeichnung des berechtigten Grundstückes oder der berechtigten Person (bei
 Vorprüfung
 
 Der Bereinigungsbeamte hat die bisherigen Eintragungen im kantonalen Grundbuch und die eingegangenen
-Anmeldungen nach folgenden Gesichtspunkten zu prüfen:
 
+Anmeldungen nach folgenden Gesichtspunkten zu prüfen:
 1.
 
 Feststellung überflüssiger und offenkundig bedeutungslos gewordener Eintragungen;
@@ -118,8 +120,8 @@ Löschungen
 
 1 Im Bereinigungsverfahren sollen alle Eintragungen im kantonalen Grundbuch, die überflüssig geworden sind oder
 jede rechtliche Bedeutung verloren haben, gelöscht werden.
-2 Der Bereinigungsbeamte hat für die Beibringung der Löschungsbewilligung besorgt zu sein; erforderlichenfalls ist
-eine Verfügung nach Art. 964 und 976 ZGB 3 zu veranlassen.
+2 Die Bereinigungsbeamtin oder der Bereinigungsbeamte hat für die Beibringung der Löschungsbewilligung gemäss
+Art. 964 ZGB 3 besorgt zu sein; erforderlichenfalls ist ein Verfahren nach Art. 976 – 976b ZGB 3 zu veranlassen. 9
 
 § 8
 
@@ -186,7 +188,6 @@ Gerichtliche Geltendmachung
 1. Fristansetzung zur Klage
 
 1 Kann im Bereinigungsverfahren zwischen den Beteiligten über Bestand, Inhalt, Umfang und Rang eines Rechtes
-
 oder über den Gesamtwert einer Grundlast keine gütliche Einigung erzielt werden, hat der Bereinigungsbeamte die
 rechtliche Erledigung herbeizuführen.
 2 Hiefür hat der Bereinigungsbeamte durch eingeschriebenen Brief der klägerischen Partei eine Frist von 30 Tagen zur
@@ -267,8 +268,8 @@ Allgemeine Vorschriften
 
 abzuschliessen; die Anmeldung beim Grundbuchamt erfolgt durch den Bereinigungsbeamten.
 2 Die Grundeigentümer haben für die Durchführung der Pfandbereinigung dem Bereinigungsbeamten ein Verzeichnis
-der Pfandgläubiger oder Titelbesitzer zu übergeben.
 
+der Pfandgläubiger oder Titelbesitzer zu übergeben.
 § 21
 
 Neuausfertigung von Schuldbriefen
@@ -284,27 +285,24 @@ Pfandforderungen
 1 Die kleineren Pfandforderungen sind gemäss Art. 23 des Gesetzes über das Grundbuch 2 zusammenzulegen und
 
 die Pfandsummen auf- oder abzurunden.
-2 Der Bereinigungsbeamte kann für Pfandtitel oder Teilforderungen unter Fr. 1000.- die Abzahlung verfügen.
+2 Der Bereinigungsbeamte kann für Pfandtitel oder Teilforderungen unter Fr. 1000.– die Abzahlung verfügen.
 3 Die Nidwaldner Kantonalbank hat solche Pfandforderungen, wenn sie ihren Vorschriften genügen, zum Nennwert
 nebst pfandgesicherten Zinsausständen zu übernehmen.
 
 § 23
 
-Zwangsmassnahmen
-
-1 Wird ein eingeforderter Pfandtitel nicht eingesandt und kann er auf dem ordentlichen Wege nicht erhältlich gemacht
-
-werden, wird er in Anwendung von Art. 870 ZGB 3 für kraftlos erklärt.
-2 ... 7
+… 9
 
 § 24
 
-Totrufungen
+Kraftloserklärung 9
 
-1 Für vermisste oder verlorene Pfandtitel hat der Bereinigungsbeamte das Totrufungsverfahren nach Art. 870 oder 871
-
-ZGB 3 zu veranlassen.
-2 Zwecks Kostenersparnis soll das Aufrufungsverfahren für mehrere Liegenschaften gemeinsam durchgeführt werden.
+1 Wird ein eingeforderter Pfandtitel nicht eingesandt und kann er auf dem ordentlichen Wege nicht erhältlich gemacht
+werden, wird er in Anwendung von Art. 865 ZGB 3 für kraftlos erklärt.
+2 Für vermisste oder verlorene Pfandtitel hat die Bereinigungsbeamtin oder der Bereinigungsbeamte das
+Kraftloserklärungsverfahren nach Art. 865 ZGB 3 zu veranlassen.
+3 Zwecks Kostenersparnis soll das Kraftloserklärungsverfahren für mehrere Liegenschaften gemeinsam durchgeführt
+werden.
 
 II.
 
@@ -314,9 +312,9 @@ ANLEGUNG DES EIDGENÖSSISCHEN GRUNDBUCHES
 
 Grundbuchblatt 7
 
-1 Das eidgenössische Grundbuch wird nach Massgabe der Art. 942-977 ZGB 3 , Art. 43 SchlT zum ZGB, Art. 107-
+1 Das eidgenössische Grundbuch wird nach Massgabe der Art. 942–977 ZGB 3 , Art. 43 SchlT zum ZGB, Art. 107–
 
-107c und Art. 111-111p eidgenössische Grundbuchverordnung 4 auf losen Blättern angelegt oder mit EDV geführt; die
+107c und Art. 111–111p eidgenössische Grundbuchverordnung 4 auf losen Blättern angelegt oder mit EDV geführt; die
 Gestaltung des Grundbuchblattes wird durch die zuständige Direktion bestimmt und bedarf der Genehmigung des
 Bundesrates.
 2 Miteigentumsanteile an Grundstücken, die im Miteigentum von Ehegatten oder Partnerinnen beziehungsweise
@@ -348,9 +346,10 @@ Direktion bedürfen.
 Nummerierung
 
 1 Die Nummer des Grundbuchblattes hat mit der Nummer des Grundstückes im Vermessungswerk übereinzustimmen.
-2 Mit einer eigenen Numerierung werden folgende Grundbuchblätter bezeichnet, soweit sie nicht eine eigene
 
+2 Mit einer eigenen Numerierung werden folgende Grundbuchblätter bezeichnet, soweit sie nicht eine eigene
 Vermessungsnummer erhalten:
+
 1.
 
 Stockwerkeigentumseinheiten;
@@ -383,6 +382,7 @@ Grundbuches anzuführen.
 Hilfsregister 7
 
 1 Nach Fertigstellung der Hauptbücher einer Gemeinde sind die in Art. 108 und folgende der eidgenössischen
+
 Grundbuchverordnung 4 geforderten Hilfsregister anzulegen. Es dürfen weitere Hilfsregister und Listen geführt werden,
 insbesondere solche über Dienstbarkeiten, Vormerkungen und Anmerkungen.
 2 Das Eigentümerverzeichnis beim Papiergrundbuch wird EDV-unterstützt geführt.
@@ -425,6 +425,7 @@ Inkraftsetzung
 1 Nach Erledigung allfälliger Einsprachen lässt die Justizdirektion Hauptbücher und Hilfsregister überprüfen; nach
 Richtigbefund beantragt sie dem Regierungsrat, das Grundbuch der betreffenden Gemeinde in Kraft zu erklären.
 2 Der Regierungsrat veröffentlicht die Inkraftsetzung im Amtsblatt mit dem Hinweis auf die Verwirkungsfolgen nach Art.
+
 25 des Gesetzes über das Grundbuch 2 und gibt dem Eidgenössischen Grundbuchamt, dem Gemeinderat und dem
 Kantonalen Grundbuchamt hievon Kenntnis.
 3 Die Veröffentlichung ist im Amtsblatt drei Monate vor Ablauf der zweijährigen Frist zu wiederholen.
@@ -498,3 +499,8 @@ Februar 1998
 8
 
 Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft seit 1. Mai 2008
+
+9
+
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1769; A 2012, 558, in Kraft seit 1. Januar 2012;
+vom Bund genehmigt am 25. Mai 2012
