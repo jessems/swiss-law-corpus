@@ -3,220 +3,142 @@ jurisdiction: "OW"
 number: "630.11"
 title: "Finanzausgleichsverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/65784/de"
+version: "2012-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/630.11/versions/650/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12750"
-format: "pdf"
+format: "lexwork"
 ---
 
 630.11
-Finanzausgleichsverordnung
-vom 15. Oktober 19931
 
-Der Kantonsrat des Kantons Obwalden
-erlässt,
-gestützt auf Artikel 6 des Finanzausgleichsgesetzes vom 26. September
-19932,
+Finanzausgleichsverordnung
+
+vom 15.10.1993 (Stand 01.01.2012)
+
+Der Kantonsrat des Kantons Obwalden erlässt,
+
+gestützt auf Artikel 6 des Finanzausgleichsgesetzes vom 26. September 1993[^1],
+
 als Verordnung:
-Art. 1
 
-Steuerkraft
+###### Art. 1 Steuerkraft
 
-1
+<sup>1</sup> Die Steuerkraft einer Einwohnergemeinde bemisst sich nach den gesamthaft abgerechneten Staatssteuern, eingeschlossen die Nebensteuern, wie Grundstückgewinn-, Handänderungs-, Erbschafts- und Schenkungssteuern sowie Steuerbussen, geteilt durch die Einwohnerzahl.
 
-Die Steuerkraft einer Einwohnergemeinde bemisst sich nach den
-gesamthaft
-abgerechneten
-Staatssteuern,
-eingeschlossen
-die
-Nebensteuern, wie Grundstückgewinn-, Handänderungs-, Erbschafts- und
-Schenkungssteuern sowie Steuerbussen, geteilt durch die Einwohnerzahl.
-2
+<sup>2</sup> Massgebend ist der mittlere Steuerertrag der zwei der Verteilung vorangehenden Rechnungsjahre.
 
-Massgebend ist der mittlere Steuerertrag der zwei der Verteilung
-vorangehenden Rechnungsjahre.
-Art. 2
+###### Art. 2 Steuerbelastung
 
-Steuerbelastung
+<sup>1</sup> Die Steuerbelastung einer Einwohnergemeinde bemisst sich nach dem Gesamtsteuerfuss der Staats- und Gemeindesteuern, eingeschlossen Kultussteuern.
 
-1
-Die Steuerbelastung einer Einwohnergemeinde bemisst sich nach dem
-Gesamtsteuerfuss der Staats- und Gemeindesteuern, eingeschlossen
-Kultussteuern.
-2
+<sup>2</sup> Massgebend für die Berechnung der Steuerbelastung ist das Mittel aus dem Steuerfuss, der im Verteilungsjahr und in dem ihm vorangegangenen Jahr angewendet wird. Dabei ist ein Steuerrabatt auf den Steuerfuss anzurechnen.
 
-Massgebend für die Berechnung der Steuerbelastung ist das Mittel aus
-dem Steuerfuss, der im Verteilungsjahr und in dem ihm vorangegangenen
-Jahr angewendet wird. Dabei ist ein Steuerrabatt auf den Steuerfuss
-anzurechnen.
-Art. 3
+###### Art. 3 Massgebende Einwohnerzahl
 
-Massgebende Einwohnerzahl
+<sup>1</sup> Als massgebende Einwohnerzahl gilt der Stand der Einwohnerkontrolle am 31. Dezember des Vorjahres.
 
-Als massgebende Einwohnerzahl gilt der Stand der Einwohnerkontrolle am
-31. Dezember des Vorjahres.
-Art. 3a3
+###### Art. 3a \* Normaufwand und Normsteuerertrag
 
-Normaufwand und Normsteuerertrag
+<sup>1</sup> Der Normaufwand der Einwohnergemeinde für die Volksschule errechnet sich auf Grund der Anzahl Schüler und Schülerinnen multipliziert mit einer je nach Schulstufe festgelegten Pauschale. Als Mindestgrösse wird von einer Anzahl von 350 Schülern und Schülerinnen einer Gemeinde ausgegangen. Der Regierungsrat legt je eine gewichtete Pauschale für den Kindergarten, die Primar- und die Orientierungsschule fest.
 
-1
+<sup>2</sup> Der Normsteuerertrag der Gemeinde berechnet sich auf Grund des Steuerertrags gemäss Art. 1 Abs. 2 dieser Verordnung und aus der Steuereinheit, welche die Gemeinden zur Deckung des gesamten Normaufwands für die Volksschule gemäss Absatz 1 erheben müssen.
 
-Der Normaufwand der Einwohnergemeinde für die Volksschule errechnet
-sich auf Grund der Anzahl Schüler und Schülerinnen multipliziert mit einer je
-nach Schulstufe festgelegten Pauschale. Als Mindestgrösse wird von einer
-Anzahl von 350 Schülern und Schülerinnen einer Gemeinde ausgegangen.
-Der Regierungsrat legt je eine gewichtete Pauschale für den Kindergarten,
-die Primar- und die Orientierungsschule fest.
-2
+###### Art. 4 \* Beiträge der finanzstarken Gemeinden
 
-Der Normsteuerertrag der Gemeinde berechnet sich auf Grund des
-Steuerertrags gemäss Art. 1 Abs. 2 dieser Verordnung und aus der
-Steuereinheit, welche die Gemeinden zur Deckung des gesamten
-Normaufwands für die Volksschule gemäss Absatz 1 erheben müssen.
-Art. 44
+<sup>1</sup> Die finanzstarken Einwohnergemeinden bezahlen für den Finanzausgleich einen Prozentsatz des Betrages, um den ihre Steuerkraft über dem Mittel aller Einwohnergemeinden liegt, multipliziert mit ihrer Einwohnerzahl. Der Prozentsatz ist abhängig von der Höhe der Steuerkraft über dem Mittel und beträgt:
 
-Beiträge der finanzstarken Gemeinden
+- a. 5 Prozent bei einer Steuerkraft von mehr als 120 Prozent;
+- b. 10 Prozent bei einer Steuerkraft von mehr als 130 Prozent;
+- c. 15 Prozent bei einer Steuerkraft von mehr als 140 Prozent;
+- d. 20 Prozent bei einer Steuerkraft von mehr als 150 Prozent.
 
-Die finanzstarken Einwohnergemeinden bezahlen für den Finanzausgleich
-einen Prozentsatz des Betrages, um den ihre Steuerkraft über dem Mittel
-aller Einwohnergemeinden liegt, multipliziert mit ihrer Einwohnerzahl. Der
-Prozentsatz ist abhängig von der Höhe der Steuerkraft über dem Mittel und
-beträgt:
+###### Art. 5 Verteilung
 
-Finanzausgleichsverordnung
+<sup>1</sup> Der Ressourcenausgleich wird wie folgt verteilt: \*
 
-630.11
+- a. \* als Steuerkraftausgleich ein Vorausanteil an jene Einwohnergemeinden, die 85 Prozent des Steuerkraft-Mittels aller Einwohnergemeinden aus den zwei Vorjahren nicht erreichen; dabei darf dieser Vorausanteil an eine einzelne Einwohnergemeinde höchstens ein Drittel des gesamten zur Verfügung stehenden Finanzausgleichsbeitrags ausmachen;
+- b. der verbleibende Restbetrag:
+  -  ½ nach der unterdurchschnittlichen Steuerkraft, wobei der Vorausanteil zum Steuerkraftausgleich voll angerechnet wird,
+  -  ½ nach der überdurchschnittlichen Steuerbelastung.
 
-5 Prozent bei einer Steuerkraft von mehr als 120 Prozent,
-10 Prozent bei einer Steuerkraft von mehr als 130 Prozent,
-15 Prozent bei einer Steuerkraft von mehr als 140 Prozent,
-20 Prozent bei einer Steuerkraft von mehr als 150 Prozent.
-Art. 5
+<sup>2</sup> Massgebend für die Verteilung des Lastenausgleichs ist die Differenz zwischen Normaufwand- und Normsteuerertrag je Gemeinde. Der festgesetzte Betrag wird im Verhältnis dieser Differenz auf die beitragsberechtigten Gemeinden verteilt. \*
 
-Verteilung
+###### Art. 6 \* …
 
-1
+###### Art. 7 Beitragskürzungen
 
-Der Ressourcenausgleich wird wie folgt verteilt:5
-a. als Steuerkraftausgleich ein Vorausanteil an jene Einwohnergemeinden,
-die 85 Prozent des Steuerkraft-Mittels aller Einwohnergemeinden aus
-den zwei Vorjahren nicht erreichen; dabei darf dieser Vorausanteil an
-eine einzelne Einwohnergemeinde höchstens ein Drittel des gesamten
-zur Verfügung stehenden Finanzausgleichsbeitrags ausmachen;6
-b. der verbleibende Restbetrag:
-½ nach der unterdurchschnittlichen Steuerkraft, wobei der Vorausanteil
-zum Steuerkraftausgleich voll angerechnet wird,
-½ nach der überdurchschnittlichen Steuerbelastung.
-2
+<sup>1</sup> Der Regierungsrat kann Finanzausgleichsbeiträge kürzen, wenn gegen die einheitliche Rechnungsführung bzw. die Abschreibungsvorschriften verstossen wird. \*
 
-Massgebend für die Verteilung des Lastenausgleichs ist die Differenz
-zwischen Normaufwand- und Normsteuerertrag je Gemeinde. Der
-festgesetzte Betrag wird im Verhältnis dieser Differenz auf die
-beitragsberechtigten Gemeinden verteilt.7
-Art. 68
+<sup>2</sup> Der Regierungsrat hat die Finanzausgleichsbeiträge zu kürzen an Einwohnergemeinden, die:
 
-Rechnungswesen
+- a. durch Steuern Ausgaben decken, die mit anderen Mitteln bestritten werden können;
+- b. Aufgaben allein übernehmen, die bei Zusammenarbeit mehrerer Gemeinden offensichtlich wirtschaftlicher erfüllt werden können;
+- c. Ausgaben, Beteiligungen und Beiträge beschliessen, die ausserhalb ihres Aufgabenbereichs liegen.
 
-1
+<sup>3</sup> Ein durch Kürzung oder Rückforderung frei werdender Anteil ist nach den Finanzausgleichskriterien des betreffenden Verteiljahres auf die übrigen Einwohnergemeinden zu verteilen.
 
-Die Einwohnergemeinden führen ihre Rechnungen auf Grund des
-Handbuchs über das Rechnungswesen der Obwaldner Gemeinden.
-2
+###### Art. 8 Zuständigkeiten
 
-Die Einwohnergemeinden haben ferner die vom Regierungsrat mit dem
-Musterreglement über den Finanzhaushalt der Gemeinden als verbindlich
-erklärten Bestimmungen und Abschreibungssätze für die ordentlichen
-Abschreibungen auf Investitionen, Anschaffungen und Beitragsleistungen
-anzuwenden. Zusätzliche Abschreibungen und Rückstellungen sind
-gesondert auszuweisen.
-Art. 7
+<sup>1</sup> Der Regierungsrat legt alljährlich die den Einwohnergemeinden zustehenden Finanzausgleichsbeiträge fest. Er verfügt allfällige Kürzungen nach Art. 7 dieser Verordnung.
 
-Beitragskürzungen
+<sup>2</sup> … \*
 
-1
+###### Art. 9 Aufhebung bisherigen Rechts
 
-Der Regierungsrat kann Finanzausgleichsbeiträge kürzen, wenn gegen die
-einheitliche Rechnungsführung bzw. die Abschreibungsvorschriften
-verstossen wird.9
-2
+<sup>1</sup> Die Verordnung über die Finanzausgleichsbeiträge an die Einwohnergemeinden (Finanzausgleichsverordnung) vom 13. November 1987[^2] wird aufgehoben.
 
-Der Regierungsrat hat die Finanzausgleichsbeiträge zu kürzen an
-Einwohnergemeinden, die:
-a. durch Steuern Ausgaben decken, die mit anderen Mitteln bestritten
-werden können;
-b. Aufgaben allein übernehmen, die bei Zusammenarbeit mehrerer
-Gemeinden offensichtlich wirtschaftlicher erfüllt werden können;
-c. Ausgaben, Beteiligungen und Beiträge beschliessen, die ausserhalb
-ihres Aufgabenbereichs liegen.
-3
+###### Art. 10 Inkrafttreten und Vollzug
 
-Ein durch Kürzung oder Rückforderung frei werdender Anteil ist nach den
-Finanzausgleichskriterien des betreffenden Verteiljahres auf die übrigen
-Einwohnergemeinden zu verteilen.
-Art. 8
+<sup>1</sup> Diese Verordnung tritt ab 1. Januar 1994 in Kraft.
 
-Zuständigkeiten
+<sup>2</sup> Der Regierungsrat wird mit dem Vollzug beauftragt.
 
-1
+**Informationen zum Erlass**
 
-Der Regierungsrat legt alljährlich die den Einwohnergemeinden
-zustehenden Finanzausgleichsbeiträge fest. Er verfügt allfällige Kürzungen
-nach Art. 7 dieser Verordnung.
-2
+Ursprüngliche Fundstelle: OGS 1993, 130
 
-Die kantonale Finanzkontrolle überwacht die einheitliche Rechnungsführung der Einwohnergemeinden.10
+geändert durch
 
-Finanzausgleichsverordnung
+- das Gesetz über die Aufgabenteilung zwischen Kanton und Gemeinden (Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002 (OGS 2001, 83),
+- das Bildungsgesetz vom 16. März 2006, in Kraft seit 1. August 2006 (OGS 2006, 95 und 47),
+- Nachtrag vom 10. September 2009, in Kraft rückwirkend seit 1. Januar 2009, Art. 4 seit 1. Januar 2010 (OGS 2009, 42),
+- Art. 106 des Finanzhaushaltsgesetzes vom 11. März 2010, in Kraft seit 1. Januar 2012 (OGS 2010, 13 und 20)
 
-Art. 9
+OGS 1993, 130
 
-630.11
+# Änderungstabelle - Nach Beschluss
 
-Aufhebung bisherigen Rechts
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 15.10.1993 | 01.01.1994 | Erlass | Erstfassung | OGS 1993, 130 |
+| 20.09.2001 | 01.01.2002 | Art. 4 | totalrevidiert | OGS 2001, 83 |
+| 16.03.2006 | 01.08.2006 | Art. 3a | eingefügt | OGS 2006, 95 |
+| 16.03.2006 | 01.08.2006 | Art. 5 Abs. 1 | geändert | OGS 2006, 95 |
+| 16.03.2006 | 01.08.2006 | Art. 5 Abs. 2 | geändert | OGS 2006, 95 |
+| 16.03.2006 | 01.08.2006 | Art. 6 | totalrevidiert | OGS 2006, 95 |
+| 16.03.2006 | 01.08.2006 | Art. 7 Abs. 1 | geändert | OGS 2006, 95 |
+| 16.03.2006 | 01.08.2006 | Art. 8 Abs. 2 | geändert | OGS 2006, 95 |
+| 10.09.2009 | 01.01.2009 | Art. 5 Abs. 1, a. | geändert | OGS 2009, 42 |
+| 01.01.2010 | 01.01.2009 | Art. 4 | totalrevidiert | OGS 2009, 42 |
+| 11.03.2010 | 01.01.2012 | Art. 6 | aufgehoben | OGS 2010, 13 |
+| 11.03.2010 | 01.01.2012 | Art. 8 Abs. 2 | aufgehoben | OGS 2010, 13 |
 
-Die Verordnung über die Finanzausgleichsbeiträge an die Einwohnergemeinden (Finanzausgleichsverordnung) vom 13. November 198711 wird
-aufgehoben.
-Art. 10
+# Änderungstabelle - Nach Artikel
 
-Inkrafttreten und Vollzug
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 15.10.1993 | 01.01.1994 | Erstfassung | OGS 1993, 130 |
+| Art. 3a | 16.03.2006 | 01.08.2006 | eingefügt | OGS 2006, 95 |
+| Art. 4 | 20.09.2001 | 01.01.2002 | totalrevidiert | OGS 2001, 83 |
+| Art. 4 | 01.01.2010 | 01.01.2009 | totalrevidiert | OGS 2009, 42 |
+| Art. 5 Abs. 1 | 16.03.2006 | 01.08.2006 | geändert | OGS 2006, 95 |
+| Art. 5 Abs. 1, a. | 10.09.2009 | 01.01.2009 | geändert | OGS 2009, 42 |
+| Art. 5 Abs. 2 | 16.03.2006 | 01.08.2006 | geändert | OGS 2006, 95 |
+| Art. 6 | 16.03.2006 | 01.08.2006 | totalrevidiert | OGS 2006, 95 |
+| Art. 6 | 11.03.2010 | 01.01.2012 | aufgehoben | OGS 2010, 13 |
+| Art. 7 Abs. 1 | 16.03.2006 | 01.08.2006 | geändert | OGS 2006, 95 |
+| Art. 8 Abs. 2 | 16.03.2006 | 01.08.2006 | geändert | OGS 2006, 95 |
+| Art. 8 Abs. 2 | 11.03.2010 | 01.01.2012 | aufgehoben | OGS 2010, 13 |
 
-1
-
-Diese Verordnung tritt ab 1. Januar 1994 in Kraft.
-
-2
-
-Der Regierungsrat wird mit dem Vollzug beauftragt.
-
-1
-
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-
-LB XXII, 342; geändert durch das Gesetz über die Aufgabenteilung zwischen Kanton
-und Gemeinden (Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002
-(ABl 2001, Anhang: Abstimmungsvorlage vom 2. Dezember 2001, S. 48), das
-Bildungsgesetz vom 16. März 2006, in Kraft seit 1. August 2006 (ABl 2006, Anhang
-[Abstimmungsvorlage vom 21. Mai 2006, S. 37] und 806), und Nachtrag vom
-10. September 2009, in Kraft rückwirkend seit 1. Januar 2009, Art. 4 seit 1. Januar
-2010 (ABl 2009, 1548)
-GDB 630.1
-Eingefügt durch Art. 131 Bst. a des Bildungsgesetzes vom 16. März 2006
-Fassung gemäss Nachtrag vom 10. September 2009
-Einleitungssatz geändert durch Art. 131 Bst. b des Bildungsgesetzes vom 16. März
-2006
-Geändert durch Nachtrag vom 10. September 2009
-Geändert durch Art. 131 Bst. c des Bildungsgesetzes vom 16. März 2006
-Fassung gemäss Art. 131 Bst. d des Bildungsgesetzes vom 16. März 2006
-Geändert durch Art. 131 Bst. e des Bildungsgesetzes vom 16. März 2006
-Geändert durch Art. 131 Bst. f des Bildungsgesetzes vom 16. März 2006
-LB XX, 92
+[^1]: GDB 630.1
+[^2]: OGS 1989, 38
