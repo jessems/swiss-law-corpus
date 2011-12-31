@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "132.21"
 title: "Staatsbeitragsverordnung"
 lang: "de"
-version: "2010-08-01"
-source: "https://zh.odat.ch/cc/132.21-070.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/132.21-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21726"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -28,25 +28,7 @@ Bei befristeter Beitragsberechtigung Privater ist mit dem Gesuch um Verlängerun
 
 Auf Staatsbeiträge, welche kleiner sind als ein durch Verordnung festgelegter Mindestbeitrag, besteht kein Anspruch.
 
-###### § 4
-
-<sup>1</sup> Der Finanzkraftindex berechnet sich zu drei Teilen aus dem Steuerfusswert und zu einem Teil aus der durchschnittlichen berichtigten Steuerkraft der letztbekannten drei Jahre.
-
-<sup>2</sup> Der Finanzkraftindex wird auf eine ganze Zahl auf- oder abgerundet.
-
-<sup>3</sup> Der Steuerfusswert beträgt 239, vermindert um das Mittel der effektiven Steuerfüsse der letztbekannten drei Jahre. Der Steuerfusswert wird auf eine Dezimalstelle auf- oder abgerundet.[^3]
-
-<sup>4</sup> Zur Berechnung der durchschnittlichen berichtigten relativen Steuerkraft der letztbekannten drei Jahre werden die Jahreswerte und der Durchschnittswert auf ganze Zahlen gerundet. Der Wert in Prozenten des Kantonsmittels wird auf eine Dezimalstelle auf- oder abgerundet.
-
-###### § 5
-
-Rundungen werden so vorgenommen, dass Reste unter der Hälfte der letzten Dezimalstelle abgerundet, die übrigen aufgerundet werden.
-
-###### § 6
-
-<sup>1</sup> Das Statistische Amt erhebt die für die Berechnung des Finanzkraftindexes erforderlichen Daten und teilt den Gemeinden spätestens bis zum 31. Juli den Finanzkraftindex mit.
-
-<sup>2</sup> Die Bestimmung der Einwohnerzahl richtet sich nach der Verordnung zum Finanzausgleichsgesetz.
+§§ 4–6.[^3]
 
 ###### § 7
 
@@ -86,6 +68,7 @@ Diese Verordnung tritt auf den 1. Januar 1991 in Kraft.
 
 [^1]: Fassung gemäss RRB vom 30. Juni 2010 (OS 65, 464; ABl 2010, 1481). In Kraft seit 1. August 2010.
 [^2]: OS 51, 350.
-[^3]: Fassung gemäss RRB vom 21. Juli 2004 (OS 59, 195). In Kraft seit 1. Januar 2005.
+[^3]: Aufgehoben durch RRB vom 5. Oktober 2011 (OS 66, 894; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
 [^4]: Aufgehoben durch RRB vom 30. Juni 2010 (OS 65, 464; ABl 2010, 1481). In Kraft seit 1. August 2010.
 [^5]: Eingefügt durch RRB vom 16. November 2005 (OS 60, 357; ABl 2005, 1460). In Kraft seit 1. Januar 2006.
+[^6]: Fassung gemäss RRB vom 21. Juli 2004 (OS 59, 195). In Kraft seit 1. Januar 2005.
