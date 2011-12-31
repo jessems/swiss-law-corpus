@@ -1,151 +1,359 @@
 ---
 jurisdiction: "FR"
 number: "122.8.41"
-title: "Beschluss betreffend die Entschädigungen der Mitglieder der Kommissionen der Staatsverwaltung"
+title: "Verordnung über die Entschädigung der Mitglieder der Kommissionen des Staates"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/25784/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/25787/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5683"
 format: "pdf"
 ---
 
 122.8.41
-Beschluss
-vom 28. November 1983
+Verordnung
+vom 16. November 2010
 
-betreffend die Entschädigungen der Mitglieder der
-Kommissionen der Staatsverwaltung
-
+über die Entschädigung der Mitglieder der Kommissionen
+des Staates
 Der Staatsrat des Kantons Freiburg
-in Erwägung:
-Der Beschluss vom 28. Dezember 1981 betreffend die Entschädigungen der
-Mitglieder der Kommissionen der Staatsverwaltung hat gewisse
-Anwendungsschwierigkeiten bereitet.
-Es müssen einige Begriffe präzisiert und Ergänzungen angebracht werden.
-Diese Gelegenheit gibt Anlass, bei der Festsetzung der Entschädigung die
-Entwicklung des Lebenskostenindexes seit Oktober 1981 zu
-berücksichtigen.
-Auf Antrag der Finanzdirektion,
+gestützt auf die Artikel 53 und 64 des Gesetzes vom 16. Oktober 2001 über
+die Organisation des Staatsrates und der Verwaltung (SVOG);
+gestützt auf das Reglement vom 31. Oktober 2005 über die Organisation
+und die Arbeitsweise der Kommissionen des Staates (KomR);
+auf Antrag der Sicherheits- und Justizdirektion und der Finanzdirektion,
 
 beschliesst:
 Art. 1
-Anwendungsgebiet
-1 Der vorliegende Beschluss ist auf die Mitglieder nachstehend aufgeführter
-Kommissionen anwendbar:
-a) Kommissionen der Staatsverwaltung, die in einem Gesetz, einem
-Reglement oder einem allgemeinverbindlichen Beschluss vorgesehen
-sind,
-b) Ad-hoc-Kommissionen, die vom Staatsrat eingesetzt werden;
-c) Organe staatlicher Anstalten und anderer Institutionen des Staates mit
-Ausnahme
-der
-Freiburger
-Kantonalbank,
-der
-Freiburger
-Elektrizitätswerke, der Kantonalen Gebäudeversicherung und der
-Kantonalen Nutztierversicherungsanstalt.
-2 Arbeits- oder Studiengruppen, die von einer Direktion eingesetzt werden,
-werden nur auf Beschluss des Staatsrates entschädigt.
-
-1
-
-Kommissionen der Staatsverwaltung, Entschädigung der Mitglieder – B
-
-122.8.41
-
+Geltungsbereich
+1 Diese Verordnung regelt die Entschädigung der Mitglieder der
+Kommissionen des Staates und der Mitglieder der vom Staatsrat
+eingesetzten Arbeitsgruppen.
+2 Unter Kommission sind die Kommissionen zu verstehen, die durch einen
+rechtsetzenden Erlass (ständige Kommissionen) oder durch einen Beschluss
+des Staatsrates (nichtständige Kommissionen) eingesetzt werden, so wie sie
+im Reglement über die Organisation und die Arbeitsweise der
+Kommissionen des Staates definiert sind.
+3 Unter Arbeitsgruppe sind die Studiengruppen und die anderen geeigneten
+Gremien und Strukturen, die vom Staatsrat für eine bestimmte Aufgabe
+eingesetzt werden, zu verstehen.
+4 Die Verwaltungskommissionen und die Aufsichtskommissionen der
+Anstalten des Staates mit eigener Rechtspersönlichkeit sind dieser
+Verordnung unterstellt, sofern die Spezialgesetzgebung nichts anderes
+vorsieht.
 Art. 2
 
 Sitzungsentschädigung
-a) Im Allgemeinen
-1 Die Mitglieder einer Kommission erhalten eine Entschädigung von 140
-Franken für ganztägige und von 90 Franken für halbtägige Sitzungen, der
-Präsident und der Sekretär eine Entschädigung von 180 Franken für
-ganztägige und 110 Franken für halbtägige Sitzungen.
-2 Dauert die Sitzung jedoch weniger als fünf Stunden pro Tag oder zwei
-Stunden pro Halbtag, so wird die Entschädigung um 25 Franken je fehlende
-Stunde herabgesetzt; Stundenbruchteile von mehr als 30 Minuten Dauer
-werden als ganze Stunden gerechnet.
-Art. 3
+a) Grundsätze
+1 Die Mitglieder der Kommissionen werden für Arbeiten entschädigt, die
+sie in den Sitzungen leisten.
+1
 
-b) Behörden und Staatspersonal sowie subventionierte
-Institutionen
-1 Behörden und Personal des Staates und seiner Anstalten erhalten die
-Hälfte der Entschädigung eines Mitglieds, des Präsidenten oder des
-Sekretärs.
-2 Dasselbe gilt für Institutionen, die vom Staat subventioniert werden und
-derselben Besoldungsordung wie der Staat unterstehen.
-Art. 4
-
-Bestellungsbeschlüsse
-
-Die Beschlüsse betreffend Ernennung der Kommissionen bestimmen das
-Recht auf Entschädigung. Sie sind der Finanzdirektion zur Vorbeurteilung
-unterstellt.
-Art. 5
-
-Besondere Arbeiten
-
-Für besondere und ausserhalb der Sitzungen geleistete Arbeiten, die
-gehörig angeordnet wurden, wird eine Entschädigung von 30 bis 60
-Franken je Stunde ausgerichtet. Sie bemisst sich an der Schwierigkeit und
-an der Art der Arbeit und wird auf Grund einer detaillierten Abrechnung
-geleistet. Die Entschädigung wird durch die für die Kommission zuständige
-Direktion im Einverständnis mit der Finanzdirektion festgesetzt.
-Art. 6
-Andere Entschädigungsformen
-Wenn der Umfang der Tätigkeit oder andere besondere Umstände es
-erfordern, kann der Staatsrat im Ernennungsbeschluss eine
-Entschädigungsform festlegen, welche namentlich für den Präsidenten und
-den Sekretär der Kommission von der in den Artikeln 2, 3 und 5
-bestimmten Form abweicht.
-
-2
-
-Kommissionen der Staatsverwaltung, Entschädigung der Mitglieder – B
-
-Art. 7
+Kommissionen des Staates, Entschädigung – V
 
 122.8.41
 
-Mahlzeiten und Übernachtungsentschädigung
+Die Mitglieder der vom Staatsrat für einen bestimmten Auftrag
+eingesetzten Arbeitsgruppen können eine Entschädigung erhalten, wenn die
+Wichtigkeit und die Spezifität der Aufgabe es rechtfertigen. Über die
+Entschädigung entscheidet der Staatsrat, nach Anhörung des Amtes für
+Personal und Organisation.
+3 Behörden und Personal des Staates und seiner Anstalten erhalten die
+Hälfte der Entschädigung eines Mitglieds, der Präsidentin oder des
+Präsidenten oder der Sekretärin oder des Sekretärs. Dasselbe gilt für
+Institutionen, die vom Staat subventioniert werden und derselben
+Besoldungsordnung wie der Staat unterstehen.
+4 Der Staatsrat passt die Entschädigungen dem Landesindex der
+Konsumentenpreise an. Die Berechnung dieser Anpassung erfolgt am Ende
+der Amtsperiode, im November (Basisindex: Dezember 2005 = 100
+Punkte); sie wird in der folgenden Periode wirksam.
+2
 
-Die Artikel 128–131 des Reglements vom 17. Dezember 2002 über das
-Staatspersonal gelten für die Verpflegungs- und Unterkunftsentschädigung
-der Kommissionsmitglieder sinngemäss.
+Art. 3
+
+b) Grundentschädigungen
+
+1 Die Mitglieder der Kommissionen und der Arbeitsgruppen, die Anspruch
+
+auf eine Entschädigung haben, erhalten folgende Grundentschädigungen:
+
+Fr.
+
+a) Präsidentin oder Präsident, Sekretärin oder Sekretär
+–
+
+je Tag
+
+240.–
+
+–
+
+je Halbtag
+
+150.–
+
+b) Mitglieder
+–
+
+je Tag
+
+190.–
+
+–
+
+je Halbtag
+
+120.–
+
+2 Mit der Entschädigung sind auch die Vorbereitungsarbeiten für Sitzungen
+
+abgegolten.
+3
+Dauert eine Sitzung mehr als 4 Stunden, so wird eine
+Ganztagesentschädigung ausgerichtet, dauert die Sitzung 4 Stunden oder
+weniger als 4 Stunden eine Entschädigung für einen halben Tag.
+Art. 4
+
+c) Andere Entschädigungsformen
+
+1 Wenn Art und Schwierigkeitsstufe der Tätigkeit oder andere besondere
+
+Umstände es rechtfertigen, legt der Staatsrat im Ernennungsbeschluss oder
+in einem separaten Beschluss eine andere Entschädigungsform fest. Für die
+Arbeitsgruppen ist der Staatsrat zuständig, der nach Anhörung des Amtes
+für Personal und Organisation entscheidet.
+
+2
+
+Kommissionen des Staates, Entschädigung – V
+
+122.8.41
+
+Unter den besonderen Umständen sind namentlich der Erwerbsausfall
+sowie die verlangten Erfahrungen und spezifischen Qualifikationen zu
+verstehen.
+3 Der Tarif der pauschalen Stundenentschädigungen ist im Anhang 1 zu
+dieser Verordnung aufgeführt.
+2
+
+Art. 5
+
+Entschädigung für besondere Arbeiten ausserhalb von
+Sitzungen
+1 Für besondere Arbeiten ausserhalb von Sitzungen, die von der
+Kommission oder von der Arbeitsgruppe oder ihrer Präsidentin oder ihrem
+Präsidenten ordnungsgemäss angeordnet wurden, wird eine pauschale
+Stundenentschädigung ausgerichtet, die auch die Auslagen deckt.
+2 Der Tarif dieser Entschädigungen ist im Anhang 1 zu dieser Verordnung
+aufgeführt.
+3 Die Entschädigung wird durch die betroffene Direktion im Einvernehmen
+mit dem Amt für Personal und Organisation festgesetzt.
+Art. 6
+
+Spezialentschädigungen
+
+Für die Verpflegungs- und Fahrkostenentschädigungen sowie die
+Entschädigungen im Schadensfall sind die Bestimmungen des
+Personalreglements des Staates sinngemäss anwendbar.
+Art. 7
+Auszahlung
+Die Auszahlung der Entschädigungen wird von den Direktionen oder den
+Dienststellen, denen die Kommissionen und Arbeitsgruppen angehören,
+angeordnet.
 Art. 8
 
-Reiseentschädigung
+Kontrolle
 
-Für die Kilometerentschädigung, die nach dem direktesten Reiseweg
-berechnet wird, und für die Rückvergütung des Billetts für den öffentlichen
-Verkehr an die Kommissionsmitglieder gelten die Artikel 119–127 des
-Reglements vom 17. Dezember 2002 über das Staatspersonal sinngemäss.
-Die Reise wird vom Arbeitsort zum Sitzungsort berechnet, ausser sie
-erfolge vom Wohnort aus .
+Die Finanzdirektion kontrolliert die Anwendung dieser Verordnung.
 Art. 9
-Auszahlung der Entschädigung
-Die Auszahlung der Entschädigung wird von den Direktionen oder Ämtern,
-in deren Zuständigkeit die Kommissionen fallen, angewiesen.
+
+Aufhebung bisherigen Rechts
+
+1 Es werden aufgehoben:
+
+a) der Beschluss vom 28. November 1983 betreffend die Entschädigung
+der Mitglieder der Kommissionen der Staatsverwaltung (SGF
+122.8.41);
+b) der
+Beschluss
+vom
+28.
+Dezember
+1984
+über
+die
+Stundenentschädigungen der Mitglieder gewisser Kommissionen des
+Staates für die ausserhalb von Sitzungen geleisteten Arbeiten sowie der
+mit einem Auftrag betrauten Person (SGF 122.8.42).
+
+3
+
+Kommissionen des Staates, Entschädigung – V
+
+122.8.41
+
+2 Im Übrigen werden alle nicht veröffentlichen Beschlüsse des Staatsrats
+
+über die Entschädigungen der Mitglieder von Kommissionen aufgehoben.
+
 Art. 10
-Aufsicht
-Die Finanzdirektion wird mit der Aufsicht über die Ausführung dieses
-Beschlusses beauftragt.
+Änderungen bisherigen Rechts
+Die folgenden Erlasse werden gemäss dem Anhang 2, der Bestandteil
+dieser Verordnung ist, geändert:
+1. Verordnung vom 25. November 2003 über die Kommission für die
+Integration der Migrantinnen und Migranten und gegen Rassismus
+(SGF 114.22.12);
+2. Beschluss vom 7. Februar 1994 über die Arbeitsweise des Vorstands
+der Pensionskasse des Staatspersonals (SGF 122.73.13);
+3. Reglement vom 28. Dezember 1984 betreffend die Kommission für
+Grundstückerwerb (SGF 122.93.12);
+4. Tarif der Gebühren und Honorare der Kommission für
+Grundstückerwerb vom 16. September 1996 (SGF 122.93.16);
+5. Ausführungsreglement vom 9. Dezember 1986 zum Gesetz über das
+Grundbuch (SGF 214.5.11);
+6. Reglement vom 22. März 2005 über die amtliche Vermessung (AVR)
+(SGF 214.6.11);
+7. Verordnung vom 24. Mai 2005 über die Gebühren und die
+Entschädigungen für die Schlussprüfungen im Vorbereitungskurs an der
+Pädagogischen Hochschule (SGF 412.2.15);
+8. Verordnung vom 4. Mai 2009 über den kantonalen Rat für Prävention
+und Sicherheit (SGF 551.12);
+9. Reglement vom 17. Dezember 1996 über die Schätzungskommission
+für die Steuer zum Ausgleich der Verminderung des Kulturlandes und
+die Handänderungssteuer (SGF 635.6.12);
+10. Beschluss vom 2. Juli 1968 betreffend die Organisation und die
+Befugnisse der kantonalen Kommission für Natur- und Heimatschutz
+(SGF 721.0.12);
+11. Reglement vom 14. Juni 2004 über Gesundheitsförderung und
+Prävention (SGF 821.0.11);
+12. Beschluss vom 28. November 2000 über den Gesundheitsrat und die
+Kommission für Gesundheitsplanung (SGF 821.0.13);
+13. Verordnung vom 9. März 2010 über die Ethikkommission für
+Forschung (SGF 821.20.22);
+
+4
+
+Kommissionen des Staates, Entschädigung – V
+
+122.8.41
+
+14. Ausführungsbeschluss vom 18. Dezember 1990 zur Verordnung des
+Bundesrates über die Verhütung von Unfällen und Berufskrankheiten
+(BVUV) (SGF 842.3.11);
+15. Ausführungsreglement vom 5. Februar 1990 zum Gesetz über die
+Schaffung einer Einigungsstelle für kollektive Arbeitsstreitigkeiten
+(SGF 862.21).
 Art. 11
-Aufhebung
-Es sind aufgehoben:
-a) der Beschluss vom 28. Dezember 1981 betreffend die Entschädigung
-der Mitglieder der Kommissionen der Staatsverwaltung;
-b) Artikel 4 des Ausführungsreglements vom 30. Dezember 1975 zum
-Gesetz vom 22. Mai 1975 über die Pensionskasse des Staatspersonals.
-Art. 12
 
 Inkrafttreten
 
-1 Dieser Beschluss tritt am 1. Januar 1984 in Kraft.
-2
+Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
-Er ist im Amtsblatt zu veröffentlichen, in die Amtliche
-Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
+5
 
-3
+122.8.41
+
+Kommissionen des Staates, Entschädigung – V
+
+ANHANG 1
+Tarif der pauschalen Stundenentschädigungen
+(Art. 4 Abs. 3 und Art. 5 Abs. 2 der Verordnung)
+Die Entschädigung je Arbeitsstunde
+Stundenansätze festgesetzt:
+
+wird
+
+im Rahmen
+
+folgender
+
+Stundenansätze
+in Franken
+Minimum
+
+Maximum
+
+92.–
+92.–
+
+154.–
+154.–
+
+92.–
+69.–
+69.–
+
+154.–
+100.–
+100.–
+
+31.–
+
+54.–
+
+54.–
+54.–
+54.–
+46.–
+38.–
+
+84.–
+84.–
+84.–
+69.–
+61.–
+
+38.–
+23.–
+
+61.–
+38.–
+
+Personen des privaten Sektors,
+die ausserhalb der kantonalen Verwaltung
+stehen
+Rechtsanwalt mit eigenem Büro
+Architekt und Ingenieur mit eigenem
+Büro
+Arzt
+Ingenieur und Architekt
+Wirtschaftswissenschafter und
+Rechtsanwalt
+Sekretariat
+Personal des Staates oder seiner Anstalten
+Universitätsprofessor
+Magistratsperson eines Gerichts
+Arzt
+Dienstchef, Jurist/Rechtsanwalt
+Jurist, Wirtschaftswissenschafter,
+Ingenieur und Architekt ETH
+Ingenieur und Architekt HTL
+Sekretariat
+Diese Entschädigungen umfassen die
+Verpflegungskosten, Verwaltungskosten).
+
+Auslagen
+
+(Reisekosten,
+
+6
+
+Kommissionen des Staates, Entschädigung – V
+
+122.8.41
+
+Für Personen, die einen anderen Beruf als die oben vorgesehenen Berufe
+ausüben, wird der Stundenansatz vom Staatsrat im Einvernehmen mit dem
+Amt für Personal und Organisation festgesetzt.
+
+7
+
+Kommissionen des Staates, Entschädigung – V
+
+122.8.41
+
+ANHANG 2
+Änderungen reglementarischer Erlasse
+Die in Artikel 10 aufgeführten Erlasse werden wie folgt geändert:
+...
+
+8
