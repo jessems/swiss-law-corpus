@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.11"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/123523/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/123532/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22227"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ leitet und koordiniert das Verfahren.
 § 3. 1 Vor Ablauf der Legislatur erstellt der Regierungsrat einen c. Legislaturbericht
 Legislaturbericht.
 
-1. 1. 12 - 75
+1. 4. 12 - 76
 
 1
 
@@ -138,7 +138,7 @@ laufenden Jahres erforderlichen Korrekturmassnahmen.
 4 Die Staatskanzlei stellt die Berichtsentwürfe der Finanzdirektion
 zur Besonderen Stellungnahme zu.
 
-1. 1. 12 - 75
+1. 4. 12 - 76
 
 3
 
@@ -234,7 +234,7 @@ c. Beziehungspflege mit Regierungen des In- und Auslands,
 d. Mitwirkung bei aussenpolitischen Entscheiden des Bundes im
 Rahmen des Bundesrechts.
 
-1. 1. 12 - 75
+1. 4. 12 - 76
 
 5
 
@@ -324,7 +324,7 @@ des Regierungsrates die Öffentlichkeit.
 Regierungsrates teil.
 3 Sie oder er leitet die Kommunikationsabteilung des Regierungsrates und ist der Staatsschreiberin oder dem Staatsschreiber unterstellt.
 
-1. 1. 12 - 75
+1. 4. 12 - 76
 
 7
 
@@ -384,14 +384,18 @@ B. Geschäfte
 Geschäftsarten:
 a. Überblick
 a. Mitteilungen,
-b. Kenntnisnahmen,
-c. Termine,
-d. Informationen zum Kantonsrat,
-e. Rekurse,
-f. Summarische Geschäfte,
-g. Besondere Geschäfte,
-h. Schwerpunktthemen,
-i. Sitzungsplanung.
+b.11 Orientierung Aussenbeziehungen,
+c. Kenntnisnahmen,
+d. Termine,
+e. Informationen zum Kantonsrat,
+f.
+Rekurse,
+g. Summarische Geschäfte,
+h. Besondere Geschäfte,
+i.
+Schwerpunktthemen,
+j.
+Sitzungsplanung.
 § 31. 1 Summarische Geschäfte sind diejenigen, die nicht unter b. Summarische
 Geschäfte
 eine andere Geschäftsart fallen.
@@ -409,9 +413,8 @@ c. Stellungnahmen sowie Berichte und Anträge zu parlamentarischen
 Vorstössen, zu Initiativen und zu Ergebnissen von Kommissionsberatungen, ausgenommen Beantwortungen von Anfragen,
 d. Erlass, Änderung und Aufhebung von Verordnungen,
 e. Vernehmlassungen an die Bundesversammlung sowie den Bundesrat und seine Departemente,
-f. Geschäfte im Bereich der Aussenbeziehungen gemäss § 20,
 
-1. 1. 12 - 75
+1. 4. 12 - 76
 
 9
 
@@ -419,6 +422,7 @@ f. Geschäfte im Bereich der Aussenbeziehungen gemäss § 20,
 
 VOG RR
 
+f. Geschäfte im Bereich der Aussenbeziehungen gemäss § 20,
 g. Vorlagen betreffend die Organisation der kantonalen Verwaltung,
 h. Geschäfte, die von den Direktionen als Besondere Geschäfte zur
 Traktandierung angemeldet werden,
@@ -498,7 +502,7 @@ Verwaltungseinheit delegiert, gilt deren Eingabe als solche der Direktion.
 2 Die Eingaben werden den Akten beigelegt.
 3 Die Konferenz der Generalsekretärinnen und -sekretäre regelt
 die Einzelheiten.
-1. 1. 12 - 75
+1. 4. 12 - 76
 
 11
 
@@ -593,7 +597,7 @@ oder des Staatsschreibers und werden unterzeichnet, soweit sie verwaltungsextern
 4 Für die Unterzeichnung von Verträgen kann der Regierungsrat
 besondere Vollmachten erteilen.
 
-1. 1. 12 - 75
+1. 4. 12 - 76
 
 13
 
@@ -693,7 +697,7 @@ Einheiten aus.
 4 Sie gewährleisten die Aufgabenerfüllung der in ihrem Zuständigkeitsbereich liegenden Anstalten und die zweckmässige Verwendung
 der Mittel von Fonds.
 
-1. 1. 12 - 75
+1. 4. 12 - 76
 
 15
 
@@ -779,7 +783,7 @@ b. in den Aufgabenbereichen gemäss Anhang 3 dieser Verordnung.
 2 Die Direktionsvorsteherin oder der Direktionsvorsteher kann Verwaltungseinheiten und Mitarbeitende ermächtigen, in bestimmten
 Aufgabenbereichen namens der Direktion zu entscheiden.
 
-1. 1. 12 - 75
+1. 4. 12 - 76
 
 17
 
@@ -865,7 +869,7 @@ Regierungsrates und der Staatskanzlei.
 2 Die Mitglieder bezeichnen ihre Stellvertretung.
 3 Vertretungen der obersten kantonalen Gerichte und der Finanzkontrolle werden zu den Sitzungen des Forums eingeladen.
 
-1. 1. 12 - 75
+1. 4. 12 - 76
 
 19
 
@@ -951,9 +955,15 @@ seit 1. August 2011.
 Kraft seit 1. August 2011.
 14 Fassung gemäss RRB vom 15. Juni 2011 (OS 66, 428; ABl 2011, 1810). In Kraft
 seit 1. August 2011.
+15 Eingefügt durch RRB vom 15. Juni 2011 (OS 66, 428; ABl 2011, 1810). In Kraft
+seit 1. Januar 2012.
+16 Fassung gemäss RRB vom 15. Juni 2011 (OS 66, 428; ABl 2011, 1810). In Kraft
+seit 1. Januar 2012.
+17 Fassung gemäss RRB vom 28. September 2011 (OS 66, 864; ABl 2011, 2945).
+In Kraft seit 1. Januar 2012.
 2
 
-1. 1. 12 - 75
+1. 4. 12 - 76
 
 21
 
@@ -963,7 +973,7 @@ VOG RR
 
 Anhang 1: Zuständigkeitsbereiche der Direktionen
 (§ 58)
-A. Direktion der Justiz und des Innern12, 14
+A. Direktion der Justiz und des Innern12, 14, 15, 17
 1.
 2.
 3.
@@ -984,8 +994,8 @@ A. Direktion der Justiz und des Innern12, 14
 18.
 19.
 20.
-21.
 
+21.
 22.
 23.
 24.
@@ -1009,7 +1019,6 @@ Gleichstellung von Frau und Mann
 Integrationsfragen
 Kirchenwesen und Religionsfragen
 Datenschutz
-Aufsicht über die Vermittlung von Wohn- und Geschäftsräumen
 Intervention gegen häusliche Gewalt
 Staatsrechtliche Massnahmen im Bereich der nationalen und internationalen Aussenbeziehungen
 Verfassungsrecht, Gerichtsorganisation, Zivil- und Strafrecht, Zivil-, Strafund Verwaltungsverfahrensrecht, Schuldbetreibungsrecht und Konkursrecht,
@@ -1017,12 +1026,13 @@ je unter Vorbehalt der Zuständigkeit anderer Direktionen
 Politische Rechte
 Enteignungsrecht
 Rechtsetzungstechnik
+Übertretungsstrafrecht und Aufsicht über die Statthalterämter
 
 VOG RR
 
 172.11
 
-B. Sicherheitsdirektion12, 14
+B. Sicherheitsdirektion12, 14, 16
 1.
 2.
 3.
@@ -1037,12 +1047,10 @@ B. Sicherheitsdirektion12, 14
 12.
 13.
 14.
-15.
 
 Polizei (Kriminal-, Sicherheits-, Verkehrs-, Regional-, Flughafenpolizei)
 Sozialwesen
 Ausländerrecht und Asylwesen
-Übertretungsstrafrecht und Aufsicht über die Statthalterämter
 Strassen- und Schiffsverkehr einschliesslich Bezug von Verkehrsabgaben
 Gewerbebewilligungen und Lotteriewesen
 Waffen- und Sprengstoffwesen
@@ -1082,7 +1090,7 @@ Personalvorsorge
 Zentrale Beschaffung von Drucksachen und Material
 Querschnittdienstleistungen in den Bereichen Personalwesen und Personalentwicklung, Rechnungswesen, Informatik
 
-1. 1. 12 - 75
+1. 4. 12 - 76
 
 23
 
@@ -1203,7 +1211,7 @@ und Unterhalt)
 6. Formelle und materielle Enteignungsrechte (einschliesslich Prozessvertretung bei Fluglärmentschädigungsforderungen) und Landerwerbsgeschäfte
 7. Öffentliches Baurecht
 
-1. 1. 12 - 75
+1. 4. 12 - 76
 
 25
 
@@ -1258,7 +1266,8 @@ c. Fachstelle Kultur
 d. Kantonale Opferhilfestelle
 1.3 Administrativ angegliederte Einheiten12
 a. Bezirksratskanzleien
-2. Sicherheitsdirektion
+b.15 Statthalterämter
+2. Sicherheitsdirektion16
 2.1 Verwaltungseinheiten mit Amtsstruktur
 a. Kantonspolizei
 b. Strassenverkehrsamt
@@ -1266,7 +1275,7 @@ c. Migrationsamt
 d. Amt für Militär und Zivilschutz
 e. Sozialamt
 
-1. 1. 12 - 75
+1. 4. 12 - 76
 
 27
 
@@ -1277,8 +1286,6 @@ b. Fachstelle Sport
 c.9 Eichämter
 d. Gewerbebewilligungen und Beglaubigungen
 e.11 Rekursabteilung
-2.3 Administrativ angegliederte Einheiten
-a. Statthalterämter
 3. Finanzdirektion
 3.1 Verwaltungseinheiten mit Amtsstruktur
 a. Finanzverwaltung
@@ -1336,7 +1343,7 @@ f. Amt für Landschaft und Natur
 7.2 Weitere Verwaltungseinheiten
 a. Bauverfahren und Koordination Umweltschutz
 
-1. 1. 12 - 75
+1. 4. 12 - 76
 
 29
 
@@ -1447,7 +1454,7 @@ Gesamter Aufgabenbereich.
 
 6.4 Amt für Jugend und Berufsberatung
 
-1. 1. 12 - 75
+1. 4. 12 - 76
 
 Anordnungen im Vollzug des Fachhochschulgesetzes.
 Gesamter Aufgabenbereich der Mittelschulen
