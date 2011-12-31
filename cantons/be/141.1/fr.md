@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.1"
 title: "Gesetz über die politischen Rechte"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/129182/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/129188/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22992"
 format: "pdf"
 ---
@@ -1661,7 +1661,7 @@ municipales suivantes:
 
 3. Arni (BE),
 4. Belp,
-5. Belpberg,
+5. ... [Abrogé le 14. 12. 2011]
 6. Biglen,
 7. Bleiken bei Oberdiessbach,
 8. Bowil,
@@ -1683,8 +1683,8 @@ municipales suivantes:
 24. Konolfingen,
 25. Landiswil,
 26. Linden,
-
 27. Lohnstorf,
+
 28. Mirchel,
 29. Mühledorf (BE),
 30. Mühlethurnen,
@@ -1726,9 +1726,9 @@ BL 1989/365; en vigueur dès le 1. 1. 1990
 BL 1991/2; en vigueur dès le 1. 7. 1991 [ACE No 1463 du 17. 4. 1991]
 26.9.1993 L
 BL 1993/621; en vigueur dès le 1. 1. 1994 [ACE No 4292 du 15. 12. 1993]
-
 18.1.1994 L
 ROB 94–67; en vigueur dès le 1. 1. 1995
+
 24.3.1994 L
 ROB 94–90; en vigueur dès le 1. 11. 1994 [ACE No 2818 du 7. 9. 1994]
 8.5.1995 L
@@ -1776,11 +1776,11 @@ en une commune municipale du nom de Jegenstorf; en vigueur dès le 1. 1. 2010
 31.3.2009 L
 ROB 09–111; en vigueur dès le 1. 1. 2010
 Dispositions transitoires
-
 1. Si la loi du 11 juin 2009 sur l'organisation des autorités judiciaires et du Ministère public (LOJM)
 n'entre en vigueur qu'après le 1er janvier 2012, les élections de renouvellement général des
 autorités d'arrondissement au sens de l'article 43, lettres b et c LDP ont lieu au cours du premier
 semestre de 2011.
+
 2. La période de fonction de ces autorités d'arrondissement débute le 1er janvier 2012 et prend fin à
 la date d'entrée en vigueur de la LOJM.
 La Chancellerie fédérale a approuvé cette modification de loi le 1er décembre 2009. (ROB 10–14)
@@ -1792,3 +1792,6 @@ ROB 10–75 (II.); L sur les communes (LCo); en vigueur dès le 1. 11. 2010
 19.10.2010 AGC
 ROB 10–111 (ch. 2); AGC concernant la fusion des communes municipales de Wahlern et d'Albligen en
 une commune municipale du nom de Schwarzenburg; en vigueur dès le 1. 1. 2011
+14.12.2011 L
+ROB 12–7 (II.); L sur l'organisation du Conseil-exécutif et de l'administration (L d'organisation, LOCA); en
+vigueur dès le 1. 1. 2012
