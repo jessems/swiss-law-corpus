@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.131.1"
 title: "Direktionsverordnung über die Delegation von Befugnissen der Justiz-, Gemeinde- und Kirchendirektion"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/127167/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/127172/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22724"
 format: "pdf"
 ---
@@ -23,10 +23,11 @@ gestützt auf Artikel 19 Absatz 2 des Personalgesetzes vom 16. September 2004 (P
 621.1]),
 beschliesst:
 1. Gegenstand
-Art. 1 [Fassung vom 6. 10. 2009]
+Art. 1
 Diese Verordnung regelt die Delegation von Befugnissen im Personalbereich und von
-Ausgabenbefugnissen innerhalb der zentralen Verwaltung und der dezentralen Gerichtsverwaltung der
-Justiz-, Gemeinde- und Kirchendirektion.
+Ausgabenbefugnissen innerhalb der zentralen Verwaltung der Justiz-, Gemeinde- und Kirchendirektion.
+[Fassung vom 12. 10. 2011]
+
 2. Befugnisse im Personalbereich
 Art. 2
 Begründung, Beendigung der Arbeitsverhältnisse in der Zentralverwaltung
@@ -52,38 +53,29 @@ Abteilungsvorsteherinnen und Abteilungsvorsteher,
 
 d
 
-Justizinspektorinnen und Justizinspektoren,
+Justizinspektorinnen und Justizinspektoren.
 
 e
 
-die kantonale Jugendsekretärin oder der kantonale Jugendsekretär,
+... [Aufgehoben am 28. 11. 2011]
 
 f
 
-die kantonale Kindesschutzbeauftragte oder der kantonale Kindesschutzbeauftragte.
+... [Aufgehoben am 28. 11. 2011]
 
 3 Die Festlegung des Anfangsgehaltes gemäss Artikel 38 Absatz 1 PV erfolgt im Einvernehmen mit dem
 
 Amt für Betriebswirtschaft und Aufsicht. Bei Meinungsverschiedenheiten entscheidet die Direktorin oder
 der Direktor endgültig.
 Art. 3
-Begründung, Beendigung von Arbeitsverhältnissen der dezentralen Gerichtsverwaltung [Fassung vom 6.
-10. 2009]
-1 ... [Aufgehoben am 6. 10. 2009]
-2 Für die Begründung und die Beendigung von Arbeitsverhältnissen der Mitarbeiterinnen und Mitarbeiter
-
-der erstinstanzlichen Gerichte, der Untersuchungsrichterämter sowie der Jugendgerichte ist die
-Präsidentin oder der Präsident des Obergerichts zuständig.
-3 ... [Aufgehoben am 6. 10. 2009]
-
+... [Aufgehoben am 12. 10. 2011]
 Art. 4
-
 Personalrechtliche Bewilligungen
 1 Die Befugnis zur Erteilung der folgenden personalrechtlichen Bewilligungen folgt der Zuständigkeit für
 
-die Begründung und die Beendigung von Arbeitsverhältnissen gemäss den Artikeln 2 und 3 Absatz 2,
-jedoch bei den in Artikel 2 Absatz 2 genannten Personen ohne vorgängige Zustimmung der Direktorin oder
-des Direktors: [Einleitungssatz Fassung vom 6. 10. 2009]
+die Begründung und die Beendigung von Arbeitsverhältnissen gemäss Artikel 2 [Fassung vom 12. 10.
+2011], jedoch bei den in Artikel 2 Absatz 2 genannten Personen ohne vorgängige Zustimmung der
+Direktorin oder des Direktors: [Einleitungssatz Fassung vom 6. 10. 2009]
 a
 
 Festlegung des Ortes der tatsächlichen Erbringung der Arbeitsleistung (Art. 8 Abs. 2 PV),
@@ -113,17 +105,13 @@ Weiterbildungsveranstaltungen (Art. 175 Abs. 2 Bst. a PV). [Fassung vom 6. 10. 2
 
 2 Zuständig für die Bewilligung von Urlaub von mehr als zehn Arbeitstagen pro Anlass (Art. 175 Abs. 2
 
-Bst. b PV) für die Zentralverwaltung sowie die dezentrale Gerichtsverwaltung ist die Vorsteherin bzw. der
-Vorsteher des Amtes für Betriebswirtschaft und Aufsicht im Einvernehmen mit dem Personalamt. [Fassung
-vom 6. 10. 2009]
-3 Für die Anordnung von Überzeit (Art. 132 PV) in der Zentralverwaltung sind die
-
-Abteilungsvorsteherinnen und -vorsteher zuständig.
+Bst. b PV) für die Zentralverwaltung [Fassung vom 12. 10. 2011] ist die Vorsteherin bzw. der Vorsteher des
+Amtes für Betriebswirtschaft und Aufsicht im Einvernehmen mit dem Personalamt. [Fassung vom 6. 10.
+2009]
+3 ... [Aufgehoben am 12. 10. 2011]
 4 ... [Aufgehoben am 6. 10. 2009]
-5 Für die Anordnung von Überzeit (Art. 132 PV) in der dezentralen Gerichtsverwaltung sind die
+5 ... [Aufgehoben am 12. 10. 2011]
 
-Geschäftsleitungen der erstinstanzlichen Gerichte, der Untersuchungsrichterämter sowie der
-Jugendgerichte zuständig.
 Art. 5
 Mitwirkung der Finanzdirektion und des Personalamtes
 Wo die Mitwirkung der Finanzdirektion oder des Personalamtes erforderlich ist, stellt das Amt für
@@ -167,12 +155,8 @@ ist befugt, auf das Inkasso von Bussen und Verfahrenskosten im Höchstbetrag von
 Einzelfall zu verzichten.
 4 Im Übrigen gelten die Bestimmungen von Artikel 140 Absatz 1 FLV.
 
-Art. 7 [Fassung vom 6. 10. 2009]
-Ausgabenbefugnis der dezentralen Gerichtsverwaltung
-
-Die Ausgabenbefugnisse der Geschäftsleitungen der erstinstanzlichen Gerichte, der
-Untersuchungsrichterämter und der Jugendgerichte richten sich nach den Bestimmungen von Artikel 140
-Absatz 1 FLV.
+Art. 7
+... [Aufgehoben am 12. 10. 2011]
 Art. 8
 Ausgabenbefugnisse in der kantonalen Beobachtungsstation Bolligen
 1 Die Direktorin bzw. der Direktor der kantonalen Beobachtungsstation Bolligen hat folgende
@@ -208,3 +192,7 @@ BAG 06–43, in Kraft am 1. 7. 2006
 Änderungen
 6.10.2009 V
 BAG 09–114, in Kraft am 1. 1. 2010
+12.10.2011 V
+BAG 11–112, in Kraft am 1. 1. 2012
+28.11.2011 V
+BAG 12–4, in Kraft am 1. 1. 2012
