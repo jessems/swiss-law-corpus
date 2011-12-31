@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/44"
 title: "Ordinanza del 7 dicembre 1998 concernente i contributi di superficie e di trasformazione nella campicoltura (Ordinanza sui contributi nella campicoltura, OCCamp)"
 short: "OCCamp"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/44/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-44-20110101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/44/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-44-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e di trasformazione nella campicoltura
 910.17
 
 (Ordinanza sui contributi nella campicoltura, OCCamp)
-del 7 dicembre 1998 (Stato 1° gennaio 2011)
+del 7 dicembre 1998 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 170 capoverso 3 e 177 capoverso 1 della legge del 29 aprile 19981
@@ -270,7 +270,9 @@ Controlli
 
 competente e indipendente. Il Cantone verifica per campionatura l’attività di controllo
 delle organizzazioni. I controlli sono in parte eseguiti senza preavviso.
-2 La frequenza dei controlli è retta dall’ordinanza del 14 novembre 200724 sul coordinamento dei controlli.
+2 La frequenza e il coordinamento dei controlli e la registrazione dei dati di controllo
+
+sono retti dall’ordinanza del 26 ottobre 201124 sul coordinamento dei controlli.25
 3 Il servizio di controllo verifica i dati forniti dai gestori, controlla il tipo di gestione
 
 e valuta prima del raccolto lo stato delle colture.
@@ -289,6 +291,7 @@ essere effettuato prima del nuovo controllo.
 22
 23
 24
+25
 
 4
 
@@ -298,6 +301,8 @@ Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 20
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6175).
 RS 910.15
+Nuovo testo giusta il n. 5 dell’all. 2 dall’O del 26 ott. 2011 sul coordinamento dei
+controlli, in vigore dal 1° gen. 2012 (RU 2011 5297)
 
 Contributi nella campicoltura
 
@@ -348,8 +353,8 @@ della raccolta dei dati.
 porto totale autorizzato.
 
 Capitolo 2: Contributi di trasformazione
-Art. 925
-Art. 1026
+Art. 926
+Art. 1027
 
 Trasformazione mediante impianti pilota e impianti di dimostrazione
 
@@ -360,8 +365,8 @@ vabili, a condizione che possano essere destinate a scopi alimentari e a scopi i
 
 a.
 
-25
 26
+27
 
 servono al collaudo tecnico di sistemi e permettono la raccolta di nuovi dati
 scientifici o tecnici; oppure
@@ -382,14 +387,14 @@ servono a sondare il mercato e soprattutto permettono la valutazione economica d
 2bis Il riconoscimento di impianti pilota o di impianti di dimostrazione è rilasciato
 per una durata massima di tre anni. In casi motivati il riconoscimento può essere
 prolungato al massimo per due anni, contro riduzione di almeno un terzo
-dell’aliquota di contributo.27
+dell’aliquota di contributo.28
 2ter Per ogni impianto pilota o impianto di dimostrazione riconosciuto è versato un
 
-contributo di trasformazione annuo di massimo 400000 franchi.28
+contributo di trasformazione annuo di massimo 400000 franchi.29
 3 Le materie prime rinnovabili che servono all’alimentazione umana o degli animali
 
 non danno diritto ai contributi. Questi ultimi non sono tuttavia limitati se i sottoprodotti derivanti dalla trasformazione sono utilizzati come alimenti per animali.
-4 …29
+4 …30
 5 L’Ufficio federale assegna i contributi per la biomassa prodotta sulla superficie
 
 agricola utile. Il contributo massimo è di:
@@ -400,7 +405,7 @@ a.
 b.
 
 17 centesimi per kWh di energia prodotta da biomassa, qualora si tratti di un
-vettore energetico diverso da etanolo, olio grezzo o biodiesel.30
+vettore energetico diverso da etanolo, olio grezzo o biodiesel.31
 
 Art. 11
 
@@ -409,18 +414,18 @@ Superfici ubicate all’estero
 Sono versati contributi di trasformazione anche per il raccolto di superfici coltivate
 per tradizione familiare nella zona economica estera, nell’enclave di Büsingen e nel
 Principato del Liechtenstein.
-Art. 11a31
+Art. 11a32
 Art. 12
 
 Registrazioni
 
 Le aziende registrano in modo completo:
 
-27
 28
 29
 30
 31
+32
 
 6
 
@@ -446,16 +451,16 @@ Contributi nella campicoltura
 
 910.17
 
-Art. 12a32
-Art. 1333
+Art. 12a33
+Art. 1334
 
 Domande
 
 1 Le domande per il riconoscimento di un impianto pilota o di un impianto di dimo-
 
 strazione devono essere presentate all’Ufficio federale al più tardi il 1° febbraio
-dell’anno in cui vengono fatti valere i contributi.34
-2 …35
+dell’anno in cui vengono fatti valere i contributi.35
+2 …36
 3 Le domande di contributi di cui all’articolo 10 capoverso 5 devono essere presen-
 
 tate all’Ufficio federale al più tardi quattro mesi dopo la trasformazione delle materie prime rinnovabili.
@@ -468,7 +473,7 @@ domande trasmesse per fax o Internet sono ammesse a condizione che
 l’originale pervenga all’Ufficio federale il giorno feriale seguente la scadenza del
 termine di inoltro. Fanno fede l’ora stampata sul fax o l’ora di entrata dell’invio via
 Internet. È determinante il timbro postale o, in caso di consegna personale, la data di
-ricezione.36
+ricezione.37
 
 Capitolo 3: Sanzioni amministrative e notifica delle decisioni
 Art. 14
@@ -477,11 +482,11 @@ Riduzione e diniego dei contributi
 
 1 I Cantoni riducono o negano i contributi se il richiedente:
 
-32
 33
 34
 35
 36
+37
 
 a.
 
@@ -523,9 +528,9 @@ Agricoltura
 
 2 In caso di violazione intenzionale e ripetuta delle prescrizioni i Cantoni possono
 rifiutare di versare contributi per due fino a cinque anni al massimo.
-3 La riduzione dei contributi è fissata nell’allegato.37
+3 La riduzione dei contributi è fissata nell’allegato.38
 
-Art. 1538
+Art. 1539
 
 Notifica delle decisioni
 
@@ -535,27 +540,27 @@ su domanda.
 2 I Cantoni notificano all’Ufficio federale le decisioni su ricorso.
 
 Capitolo 4: Disposizioni finali
-Art. 1639
+Art. 1640
 
 Esecuzione
 
 1 L’Ufficio federale esegue la presente ordinanza, sempre che tale competenza non
 
-sia affidata ai Cantoni.40
+sia affidata ai Cantoni.41
 2 Esso vigila sull’esecuzione da parte dei Cantoni e dell’organizzazione incaricata.
 
-Art. 1741
+Art. 1742
 Art. 18
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-37
 38
 39
 40
 41
+42
 
 8
 
@@ -566,14 +571,13 @@ Nuovo testo giusta il n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 200
 (RU 2001 2507).
 Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° lug. 2009
 (RU 2008 3809).
-Abrogato dal n. II 2 dell'O del 6 mag. 2009, con effetto dal 1° gen. 2009
-(RU 2009 2575).
+Abrogato dal n. II 2 dell'O del 6 mag. 2009, con effetto dal 1° gen. 2009 (RU 2009 2575).
 
 910.17
 
 Contributi nella campicoltura
 
-Allegato42
+Allegato43
 (art. 14)
 
 Riduzione dei contributi
@@ -629,7 +633,7 @@ Chi, intenzionalmente o per negligenza, fornisce indicazioni errate (p. es. rela
 alle colture o alle varietà), è escluso per l’anno di contribuzione in corso e per quello
 successivo dai contributi per il provvedimento in questione.
 
-42
+43
 
 Introdotto dal n. II dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6175).
 
