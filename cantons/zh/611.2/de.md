@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611.2"
 title: "Finanzcontrollingverordnung"
 lang: "de"
-version: "2011-03-01"
-source: "https://www.lexfind.ch/tolv/132208/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/132213/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23547"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ a. der Einhaltung des Haushaltsgleichgewichts,
 b. des sparsamen und wirtschaftlichen Mitteleinsatzes,
 c. des Erhalts der kantonalen Vermögenswerte,
 
-1. 4. 11 - 72
+1. 4. 12 - 76
 
 1
 
@@ -64,8 +64,7 @@ Risiken (§ 7 lit. f
 CRG)
 
 § 5. 1 Der Kanton trägt seine Risiken grundsätzlich selbst. Versicherungen werden nur in Ausnahmefällen abgeschlossen.
-2 Für die Regelung des internen Schadensausgleichs und den
-Abschluss von Versicherungen ist die Finanzdirektion zuständig.
+2 Für die Regelung des internen Schadensausgleichs und den Abschluss von Versicherungen ist die Finanzdirektion zuständig.
 
 C. Konsolidierter Entwicklungs- und Finanzplan (KEF)
 Projekte (§ 10
@@ -158,7 +157,7 @@ Nachtragskredit dem Kantonsrat beantragt werden.
 Nachtragskrediten, die in seine Zuständigkeit fallen, spätestens im
 Zeitpunkt des Nachtragskreditsantrages.
 
-1. 4. 11 - 72
+1. 4. 12 - 76
 
 3
 
@@ -180,7 +179,8 @@ Kreditüberschreitungen,
 Bewilligung
 (§ 22 CRG)
 
-§ 14. 1 Der Antrag für die Bewilligung einer Kreditüberschreitung stellt dar:
+§ 14. 1 Der Antrag für die Bewilligung einer Kreditüberschreitung
+stellt dar:
 a. die Ursachen der Kreditüberschreitung,
 b. die geprüften und die vorgenommenen Kompensationen,
 c. Veränderungen bei den Leistungen.
@@ -249,7 +249,7 @@ dar:
 a. die Ursachen der Verzögerung der Vorhaben,
 b. die Höhe der beantragten Kreditübertragungen,
 
-1. 4. 11 - 72
+1. 4. 12 - 76
 
 5
 
@@ -334,7 +334,7 @@ mit den Richtlinien für die Erarbeitung des KEF Umlageschlüssel fest. und
 2 Die Verrechnung der übrigen intern erbrachten Leistungen regeln
 Leistungserbringer und -bezüger miteinander.
 
-1. 4. 11 - 72
+1. 4. 12 - 76
 
 7
 
@@ -358,6 +358,8 @@ mit den Richtlinien für die Erarbeitung des KEF fest. Der Zinssatz
 beruht auf den Kosten des langfristigen Fremdkapitals für Neuaufnahmen und den durchschnittlichen Fremdkapitalkosten des Kantons.
 4 Die Finanzdirektion kann Fonds, die sich in Auflösung befinden,
 von der Verzinsung ausnehmen.
+5 Die selbstständigen Anstalten des Gesundheitswesens sind von der
+internen Verzinsung ausgenommen. Der Kontokorrent und die Verpflichtungen gegenüber dem Kanton werden gemäss § 28 verzinst.7
 
 Andere Zinsen
 
@@ -383,7 +385,6 @@ der Einheit
 
 § 30. 1 Betrifft ein Vorhaben sowohl die Erfolgsrechnung als auch
 die Investitionsrechnung, ist eine einzige Ausgabenbewilligung einzuholen.
-
 8
 
 Finanzcontrollingverordnung (FCV)
@@ -423,10 +424,9 @@ b. der Regierungsrat in den übrigen Fällen.
 § 32. 1 Ausgaben für Leasing ohne Kaufabsicht (operatives Lea- Ausgaben
 sing) werden als wiederkehrend, jene für Leasing mit Kaufabsicht für Leasing
 (Finanzierungsleasing) als einmalig behandelt.
-2 Im Antrag ist die Wirtschaftlichkeit der Ausgaben für Leasing
-auszuweisen.
+2 Im Antrag ist die Wirtschaftlichkeit der Ausgaben für Leasing auszuweisen.
 
-1. 4. 11 - 72
+1. 4. 12 - 76
 
 9
 
@@ -521,7 +521,7 @@ c. gebundene wiederkehrende Ausgaben über jährlich Fr. 200 000,
 sofern sie zulasten eines der im Anhang 1 aufgeführten Konten des
 kantonalen Kontenplans zu verbuchen sind,
 
-1. 4. 11 - 72
+1. 4. 12 - 76
 
 11
 
@@ -614,7 +614,7 @@ Zuwendungen
 Erbschaften, wenn der Kanton gesetzlicher Erbe ist.
 Dritter
 
-1. 4. 11 - 72
+1. 4. 12 - 76
 
 13
 
@@ -656,8 +656,8 @@ Finanzcontrollingverordnung (FCV)
 611.2
 
 6. Abschnitt: Übergangs- und Schlussbestimmungen
-§ 51. Für die Berechnung des mittelfristigen Ausgleichs der ÜbergangsErfolgsrechnung werden für die Jahre vor 2009 die vom Kantonsrat bestimmung
-genehmigten Rechnungsergebnisse verwendet.
+§ 51. Für die Berechnung des mittelfristigen Ausgleichs der Er- Übergangsfolgsrechnung werden für die Jahre vor 2009 die vom Kantonsrat geneh- bestimmung
+migten Rechnungsergebnisse verwendet.
 § 52. Diese Verordnung tritt am 1. April 2008 in Kraft.
 
 Inkrafttreten
@@ -672,9 +672,13 @@ LS 101.
 Kraft seit 1. Januar 2011.
 6 Fassung gemäss RRB vom 15. Dezember 2010 (OS 66, 138; ABl 2010, 3063).
 In Kraft seit 1. März 2011.
+7 Eingefügt durch RRB vom 5. Oktober 2011 (OS 66, 908; ABl 2011, 3036). In
+Kraft seit 1. Januar 2012.
+8 Eingefügt durch RRB vom 11. Januar 2012 (OS 67, 106; ABl 2012, 39). In
+Kraft seit 1. Januar 2012.
 2
 
-1. 4. 11 - 72
+1. 4. 12 - 76
 
 15
 
@@ -805,7 +809,7 @@ LS 413.21 Mittelschulgesetz
 Staatsbeiträge an ausserkantonale Mittelschulen 34
 aufgrund von Vereinbarungen gemäss § 34
 
-1. 4. 11 - 72
+1. 4. 12 - 76
 
 17
 
@@ -844,6 +848,10 @@ der Professorinnen und Professoren
 der Universität Zürich
 – Ruhegehälter der Professorinnen und
 Professoren
+LS 440.28
+
+Opernhausgesetz
+
 SR 613.216 Verordnung über den
 Finanz- und Lastenausgleich (FiLaV)
 – Beiträge an den Ressourcenausgleich
@@ -865,6 +873,7 @@ Finanz- und Lastenausgleich (FiLaV)
 4 Abs. 3
 
 Verordnung
+4 Abs. 3
 Art. 25 und 50
 
 611.2
@@ -913,7 +922,7 @@ SR 837.0
 LS 851.1
 LS 852.2
 
-1. 4. 11 - 72
+1. 4. 12 - 76
 
 Bundesgesetz über die Familienzulagen
 in der Landwirtschaft
