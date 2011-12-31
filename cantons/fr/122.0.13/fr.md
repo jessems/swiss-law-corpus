@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/29476/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/29485/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -78,8 +78,7 @@ g) le Service de l’application des sanctions pénales et des prisons
 bis
 g ) le Service de probation (SProb) ;
 h) …
-i) le Service de la surveillance des fondations et de la prévoyance
-professionnelle (SSFP) ;
+i) …
 j) …
 2 Lui sont rattachées administrativement les unités suivantes :
 a) l’Office de la circulation et de la navigation (OCN) ;
@@ -95,6 +94,7 @@ Direction des institutions, de l’agriculture et des forêts (DIAF)
 
 unités administratives subordonnées suivantes :
 a) le Secrétariat général (SG-DIAF) ;
+b) le Service de l’état civil et des naturalisations (SECiN) ;
 
 2
 
@@ -102,7 +102,6 @@ Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
 
-b) le Service de l’état civil et des naturalisations (SECiN) ;
 c) le Service des communes (SCom) ;
 d) le Service de l’agriculture (SAgri) ;
 e) le Laboratoire cantonal (LC) ;
@@ -116,38 +115,33 @@ d) l’Etablissement d’assurance des animaux de rente (Sanima) ;
 e) …
 Art. 4
 Direction de l’économie et de l’emploi (DEE)
-La Direction de l’économie et de l’emploi comprend les unités
+1 La Direction de l’économie et de l’emploi comprend les unités
 administratives subordonnées suivantes :
 a) le Secrétariat général (SG-DEE) ;
 b) la Promotion économique du canton de Fribourg (PromFR) ;
 c) le Service public de l’emploi (SPE) ;
 d) le Service du registre du commerce (SRC) ;
 e) le Service de la formation professionnelle (SFP) ;
-f) le Service des transports et de l’énergie (STE) ;
+f) le Service de l’énergie (SdE) ;
 g) le Service de la statistique (SStat) ;
 h) le Service du logement (SLog).
 2 Lui sont rattachées administrativement les unités suivantes :
 a) la Caisse publique de chômage (CPCh) ;
 b) la Haute Ecole fribourgeoise de technique et de gestion (HEF-TG).
-1
-
 Art. 5
 Direction de la santé et des affaires sociales (DSAS)
-La Direction de la santé et des affaires sociales comprend les unités
+1 La Direction de la santé et des affaires sociales comprend les unités
 administratives subordonnées suivantes :
 a) le Secrétariat général (SG-DSAS) ;
 b) le Service de la santé publique (SSP) ;
 c) le Service du médecin cantonal (SMC) ;
-
-1
-
+d) le Service dentaire scolaire (SDS) ;
 3
 
 Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
 
-d) le Service dentaire scolaire (SDS) ;
 e) …
 f) …
 g) le Service de planning familial et d’information sexuelle (SPFIS) ;
@@ -163,7 +157,7 @@ c) l’Etablissement cantonal des assurances sociales (ECAS) ;
 d) le Bureau de l'égalité hommes-femmes et de la famille (BEF).
 Art. 6
 Direction des finances (DFIN)
-La Direction des finances comprend les unités administratives
+1 La Direction des finances comprend les unités administratives
 subordonnées suivantes :
 a) le Secrétariat général (SG-DFIN) ;
 b) l’Administration des finances (AFin) ;
@@ -177,25 +171,24 @@ RFBr, RFVe).
 2 Lui sont rattachées administrativement les unités suivantes :
 a) l’Inspection des finances (IF) ;
 b) la Caisse de prévoyance du personnel de l’Etat (CPPEF).
-1
-
-4
-
-Unités administratives des Directions et de la Chancellerie – O
-
-122.0.13
-
 Art. 7
 
 Direction de l’aménagement, de l’environnement
 et des constructions (DAEC)
 La Direction de l’aménagement, de l’environnement et des constructions
 comprend les unités administratives subordonnées suivantes :
+4
+
+Unités administratives des Directions et de la Chancellerie – O
+
+122.0.13
+
 a) le Secrétariat général (SG-DAEC) ;
 b) le Service des constructions et de l’aménagement (SeCA) ;
 c) le Service de l’environnement (SEn) ;
+cbis)le Service de la mobilité (SMo) ;
 d) le Service des ponts et chaussées (SPC) ;
-e) le Service des autoroutes (SAR) ;
+e) …
 f) le Service des bâtiments (SBat).
 Art. 8
 
@@ -209,7 +202,9 @@ b) le Service d’achat du matériel et des imprimés (SAMI).
 2 Lui est en outre rattachée administrativement l’Autorité cantonale de la
 transparence et de la protection des données (ATPrD).
 Art. 9
+
 Services centraux
+
 Sont des services centraux au sens de l’article 51 LOCEA les unités
 administratives suivantes :
 a) le Service de législation ;
@@ -219,11 +214,15 @@ d) le Service de l’informatique et des télécommunications ;
 e) le Service des bâtiments ;
 f) le Service d’achat du matériel et des imprimés.
 Art. 10
+
 Organigrammes
+
 La présente ordonnance est complétée par les organigrammes des
 Directions et de la Chancellerie d’Etat figurant en annexe.
 Art. 11
+
 Exécution et entrée en vigueur
+
 La Direction des finances est chargée de l’exécution de la présente
 ordonnance, qui entre en vigueur le 1er janvier 2003.
 
@@ -233,8 +232,46 @@ Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
 
-Annexe
-[Les organigrammes des Directions et de la Chancellerie d’Etat ne sont
-reproduits que dans le RSF.]
-
 6
+
+Unités administratives des Directions et de la Chancellerie – O
+
+122.0.13
+
+7
+
+Unités administratives des Directions et de la Chancellerie – O
+
+122.0.13
+
+8
+
+Unités administratives des Directions et de la Chancellerie – O
+
+122.0.13
+
+9
+
+Unités administratives des Directions et de la Chancellerie – O
+
+122.0.13
+
+10
+
+Unités administratives des Directions et de la Chancellerie – O
+
+122.0.13
+
+11
+
+Unités administratives des Directions et de la Chancellerie – O
+
+122.0.13
+
+12
+
+Unités administratives des Directions et de la Chancellerie – O
+
+122.0.13
+
+13

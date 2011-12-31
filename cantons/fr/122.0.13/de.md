@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/29476/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/29485/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -69,8 +69,7 @@ g) das Amt für Straf- und Massnahmenvollzug und Gefängnisse
 (ASMVG);
 gbis)das Amt für Bewährungshilfe (BHA);
 h) …
-i) das Amt für die Aufsicht über die Stiftungen und die berufliche
-Vorsorge (ASVA);
+i) …
 j) …
 2 Folgende Einheiten sind ihr administrativ zugewiesen:
 a) das Amt für Strassenverkehr und Schifffahrt (ASS);
@@ -87,14 +86,13 @@ folgende Verwaltungseinheiten unterstellt:
 a) das Generalsekretariat (GS-ILFD);
 b) das Amt für Zivilstandswesen und Einbürgerungen (ZEA);
 c) das Amt für Gemeinden (GemA);
-
+d) das Amt für Landwirtschaft (LwA);
 2
 
 122.0.13
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
-d) das Amt für Landwirtschaft (LwA);
 e) das Kantonale Laboratorium (KL);
 f) das Veterinäramt (VetA);
 g) das Amt für Wald, Wild und Fischerei (WaldA).
@@ -106,23 +104,22 @@ d) die Nutztierversicherungsanstalt (Sanima);
 e) …
 Art. 4
 Volkswirtschaftsdirektion (VWD)
-Der Volkswirtschaftsdirektion sind folgende Verwaltungseinheiten
+1 Der Volkswirtschaftsdirektion sind folgende Verwaltungseinheiten
 unterstellt:
 a) das Generalsekretariat (GS-VWD);
 b) die Wirtschaftsförderung Kanton Freiburg (WIF);
 c) das Amt für den Arbeitsmarkt (AMA);
 d) das Handelsregisteramt (HRA);
 e) das Amt für Berufsbildung (BBA);
-f) das Amt für Verkehr und Energie (VEA);
+f) das Amt für Energie (AfE);
 g) das Amt für Statistik (StatA);
 h) das Wohnungsamt (WA).
 2 Folgende Einheiten sind ihr administrativ zugewiesen:
 a) die Öffentliche Arbeitslosenkasse (ÖALK);
 b) die Fachhochschule Freiburg für Technik und Wirtschaft (FHF-TW).
-1
-
 Art. 5
 Direktion für Gesundheit und Soziales (GSD)
+1
 Der Direktion für Gesundheit und Soziales
 Verwaltungseinheiten unterstellt:
 a) das Generalsekretariat (GS-GSD);
@@ -130,8 +127,7 @@ b) das Amt für Gesundheit (GesA);
 c) das Kantonsarztamt (KAA);
 d) der Schulzahnpflegedienst (SZPD);
 e) …
-
-1
+f) …
 
 sind
 
@@ -143,7 +139,6 @@ folgende
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
-f) …
 g) der Dienst für Familienplanung und Sexualinformation (FSD);
 h) …
 i) das Sozialvorsorgeamt (SVA);
@@ -188,11 +183,10 @@ Art. 7
 
 Raumplanungs-, Umwelt- und Baudirektion (RUBD)
 
-Der Raumplanungs-, Umwelt und
+Der Raumplanungs-, Umwelt und Baudirektion
 Verwaltungseinheiten unterstellt:
 a) das Generalsekretariat (GS-RUBD);
-
-Baudirektion
+b) das Bau- und Raumplanungsamt (BRPA);
 
 sind
 
@@ -202,23 +196,19 @@ folgende
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
-b)
-c)
-d)
-e)
-f)
-
 122.0.13
 
-das Bau- und Raumplanungsamt (BRPA);
-das Amt für Umwelt (AfU);
-das Tiefbauamt (TBA);
-das Autobahnamt (ABA);
-das Hochbauamt (HBA).
-
+c) das Amt für Umwelt (AfU);
+cbis)das Amt für Mobilität (MobA);
+d) das Tiefbauamt (TBA);
+e) …
+f) das Hochbauamt (HBA).
 Art. 8
+
 Staatskanzlei (SK)
+
 1 Der Staatskanzlei sind folgende Verwaltungseinheiten unterstellt:
+
 a) das Amt für Gesetzgebung;
 b) das Amt für Drucksachen und Material (DMA).
 2 Ihr ist ausserdem die kantonale Behörde für Öffentlichkeit und
@@ -242,10 +232,6 @@ Vollzug und Inkrafttreten
 Die Finanzdirektion wird mit dem Vollzug dieser Verordnung beauftragt,
 die am 1. Januar 2003 in Kraft tritt.
 
-Anhang
-[Die Organigramme der Direktionen und der Staatskanzlei können in der
-SGF eingesehen werden.]
-
 5
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
@@ -253,3 +239,45 @@ Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 122.0.13
 
 6
+
+Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
+
+122.0.13
+
+7
+
+Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
+
+122.0.13
+
+8
+
+Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
+
+122.0.13
+
+9
+
+Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
+
+122.0.13
+
+10
+
+Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
+
+122.0.13
+
+11
+
+Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
+
+122.0.13
+
+12
+
+Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
+
+122.0.13
+
+13
