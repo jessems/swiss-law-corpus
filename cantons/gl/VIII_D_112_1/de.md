@@ -3,238 +3,159 @@ jurisdiction: "GL"
 number: "VIII D/112/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung"
 lang: "de"
-version: "2009-05-03"
-source: "https://www.lexfind.ch/tolv/33978/de"
+version: "2012-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/112/1/versions/638/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6893"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Glarus
-2002
-
 VIII D/112/1
 
-Einführungsgesetz zum Bundesgesetz über
-die Alters- und Hinterlassenenversicherung1)
-(Erlassen von der Landsgemeinde am 2. Mai 1948)
-(Genehmigt vom Bundesrat am 24. Mai 1948)
+Einführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung
 
-I. Die kantonale Ausgleichskasse
-Art. 1
-Rechtsform
+Vom 01.05.2011 (Stand 01.01.2012)
 
-Unter der Bezeichnung «Kantonale Ausgleichskasse Glarus»
-wird eine selbständige öffentliche Anstalt mit eigener Rechtspersönlichkeit errichtet.
-Art. 2
+# 1. Ausgleichskasse Glarus
 
-Hauptsitz und
-Zweigstellen
+###### Art. 1 Rechtsform der Ausgleichskasse Glarus
 
-Die Ausgleichskasse besteht aus einem Hauptsitz in Glarus und
-Zweigstellen in den Gemeinden.
-Art. 3
+<sup>1</sup> Als Organ der eidgenössischen Alters- und Hinterlassenenversicherung besteht unter dem Namen «Ausgleichskasse Glarus» eine selbstständige öffentlich-rechtliche Anstalt mit Sitz in Glarus. Sie ist dem zuständigen Departement administrativ zugewiesen.
 
-Obliegenheiten 1 Der Ausgleichskasse werden die ihr nach den bundesrätlichen
+<sup>2</sup> Die Ausgleichskasse Glarus wird zusammen mit der IV-Stelle Glarus und der Familienausgleichskasse Glarus als «Sozialversicherungen Glarus» bezeichnet.
 
-Vorschriften über die Alters- und Hinterlassenenversicherung
-zukommenden Aufgaben übertragen.
-2 In Übereinstimmung mit Artikel 63 Absätze 3 und 4 des
-Bundesgesetzes können ihr neben der Durchführung
-a. des Wehrmannsschutzes;
-b. der landwirtschaftlichen Beihilfeordnung
-weitere Aufgaben übertragen werden.
-Art. 4
-Kassenorgane
+###### Art. 2 Aufgaben
 
-Die Organe der Ausgleichskasse sind:
-a. der Kassenleiter;
-b. die Zweigstellenleiter;
-c. die interne Revisionsstelle.
-Art. 5
+<sup>1</sup> Die Ausgleichskasse Glarus nimmt sämtliche Aufgaben wahr, die ihr gemäss den Bundesvorschriften übertragen werden.
 
-Aufsicht
+<sup>2</sup> Der Regierungsrat kann der Ausgleichskasse Glarus mit Genehmigung des Bundes weitere sachverwandte Aufgaben übertragen.
 
-Die Aufsicht über die kantonale Ausgleichskasse wird vom
-Regierungsrat und einem von ihm zu bezeichnenden Departement ausgeübt.
+<sup>3</sup> Der Ausgleichskasse Glarus obliegt die administrative Geschäftsführung der IV-Stelle Glarus.
 
-1) Bei Anwendung dieses Erlasses ist zu prüfen, inwieweit Widersprüche
+###### Art. 3 Organe der Ausgleichskasse Glarus
 
-zum Bundesrecht bestehen.
+<sup>1</sup> Die Organe der Ausgleichskasse Glarus sind:
 
-7. 5. 2006 – 30/31
+- a. die Aufsichtskommission,
+- b. die Direktion,
+- c. die Revisionsstelle.
 
-1
+###### Art. 4 Aufsicht
 
-VIII D/112/1
+<sup>1</sup> Die Ausgleichskasse Glarus steht unter der direkten und unmittelbaren Aufsicht des Bundes und seinen Weisungen, soweit sie nicht übertragene kantonale Aufgaben wahrnimmt.
 
-Alters- und Hinterlassenenversicherung – EG zum BG
+<sup>2</sup> Die kantonale Aufsicht obliegt der Aufsichtskommission, die Oberaufsicht dem Regierungsrat.
 
-Art. 6 *
-Kassenleiter
-und übriges
-Personal
+###### Art. 5 Aufsichtskommission
 
-1
-Der Kassenleiter ist mit der Geschäftsführung der Ausgleichskasse betraut und vertritt diese im Umfang seiner Befugnisse
-nach aussen. Seine Aufgaben und Befugnisse werden in der
-Vollziehungsverordnung1) geregelt. Ihm wird das notwendige
-Personal beigegeben.
-2 Der Kassenleiter und das übrige Personal werden durch den
-Regierungsrat gewählt.2)
-3 Die Dienstverhältnisse und Besoldungen richten sich nach
-dem Personalgesetz3) und nach der Verordnung über die Besoldungen der Angestellten des Kantons4).
+<sup>1</sup> Die Mitglieder der Aufsichtskommission werden jeweils für ein Jahr durch den Regierungsrat gewählt.
 
-Art. 7
-Zweigstellen
+<sup>2</sup> Der Aufsichtskommission gehören eine Präsidentin oder ein Präsident sowie vier bis sechs weitere ebenfalls vom Regierungsrat gewählte Mitglieder an. Der Regierungsrat ist in der Aufsichtskommission mit einem Mitglied vertreten. Die Mehrheit der Aufsichtskommission verfügt insbesondere über ausgewiesene Kenntnisse in Unternehmensführung oder in den Bereichen Versicherung, Sozialversicherung, Finanzen und Recht. Sie kann aus ihrer Mitte Ausschüsse bilden.
 
-1 In jeder Gemeinde des Kantons ist eine Zweigstelle zu errichten.
-2 Die Zweigstellenleiter werden vom Regierungsrat auf Vorschlag des Gemeinderates gewählt.
-3 Aufgaben und Befugnisse werden in der Vollziehungsverordnung umschrieben.
+<sup>3</sup> Die Mitglieder der Aufsichtskommission vertreten die Beitragspflichtigen der Ausgleichskasse Glarus und die Versicherten angemessen. Mitarbeitende der Ausgleichskasse Glarus sowie der AHV-Zweigstellen können der Aufsichtskommission nicht angehören.
 
-Art. 8
-Revision und
-Kontrolle
+<sup>4</sup> Die Direktion nimmt an den Sitzungen der Aufsichtskommission und ihrer Ausschüsse mit beratender Stimme teil und kann Anträge stellen.
 
-Die Revision der Ausgleichskasse und der Zweigstellen sowie
-die Kontrolle der Arbeitgeber werden nach Massgabe der bundesrechtlichen Vorschriften durch die Vollziehungsverordnung
-geregelt.
-Art. 9
+###### Art. 6 Aufgaben der Aufsichtskommission
 
-Erlass der
-Beiträge
+<sup>1</sup> Die Aufsichtskommission beaufsichtigt die Ausgleichskasse Glarus. Ihr obliegen insbesondere
 
-Übertragung
-der Beitragspflicht auf
-Kanton und
-Gemeinde
+- a. die Organisation der Ausgleichskasse Glarus;
+- b. der Erlass des Geschäfts- und des Anlagereglements;
+- c. die Wahl der Direktion und der Mitglieder der Geschäftsleitung;
+- d. die Festlegung des Stellenetats;
+- e. die Festlegung der Reservepolitik;
+- f. die Festsetzung der Verwaltungskostenbeiträge;
+- g. die Wahl der Revisionsstelle für die Ausgleichskasse Glarus und die Arbeitgeberkontrolle;
+- h. die Genehmigung des jährlichen Budgets der Ausgleichskasse;
+- i. die Genehmigung von Jahresrechnung und Jahresbericht;
+- k. die Genehmigung von Verträgen von strategischer Bedeutung.
 
-1 Beitragserlassgesuche von Versicherten sind von den Zweigstellen dem Gemeinderat zur Vernehmlassung vorzulegen. Über
-das Erlassbegehren entscheidet die kantonale Ausgleichskasse.
-2 Anstelle des zugunsten des Versicherten erlassenen Beitrages
-tritt der monatliche Mindestbeitrag5) von 1 Franken. Er wird zu
-zwei Dritteln vom Kanton und zu einem Drittel von den Wohnsitzgemeinden getragen.
+###### Art. 7 Direktion
 
-1) GS VIII D/112/2
-2)
+<sup>1</sup> Die Direktion ist das oberste geschäftsführende Organ der Ausgleichskasse Glarus.
 
-Wahlzuständigkeit ab 1. Juli 2002 gemäss Personalgesetz und Personalverordnung
-3) GS II A/6/1
-4) GS II C/2/1
-5) Betreffend Höhe des Mindestbeitrages s. AHVG.
+<sup>2</sup> Sie hat den Vorsitz der Geschäftsleitung inne. Dieser gehören die Abteilungsleitenden der Ausgleichskasse Glarus und der IV-Stelle Glarus sowie die Stellvertretung der Direktion an.
 
-2
+<sup>3</sup> Die Direktion vertritt die Ausgleichskasse Glarus nach aussen und verkehrt direkt mit den Bundesbehörden.
 
-Alters- und Hinterlassenenversicherung – EG zum BG
+###### Art. 8 Personal
 
-VIII D/112/1
+<sup>1</sup> Die Direktion stellt das für die Erfüllung der Aufgaben der Ausgleichskasse Glarus notwendige Personal an.
 
-Art. 10
-Deckung der
-Verwaltungskosten
-a. Ausgleichskasse
+<sup>2</sup> Das Personal der Ausgleichskasse Glarus wird öffentlich-rechtlich nach den Bestimmungen des kantonalen Personalgesetzes angestellt.
 
-b. Gemeindezweigstellen
+###### Art. 9 AHV-Zweigstellen
 
-1
+<sup>1</sup> In jeder Gemeinde des Kantons ist in der Regel eine AHV-Zweigstelle zu führen.
 
-Zur Deckung der Verwaltungskosten erhebt die Ausgleichskasse von den ihr angeschlossenen Arbeitgebern, Selbstständigerwerbenden und Nichterwerbstätigen besondere Beiträge nach
-Massgabe der Bundesvorschriften. Soweit die Verwaltungskostenbeiträge nach Abzug der den Gemeinden zustehenden
-Entschädigungen für die Deckung der Verwaltungskosten der
-Ausgleichskasse nicht ausreichen, hat der Kanton für den Ausfall aufzukommen.
-2
-Die Ausgleichskasse vergütet den Gemeinden Verwaltungskostenbeiträge. Art und Höhe der Vergütung werden durch den
-Regierungsrat festgelegt.
+<sup>2</sup> Die AHV-Zweigstellenleiterin oder der AHV-Zweigstellenleiter wird von der Aufsichtskommission auf Vorschlag des Gemeinderates gewählt.
 
-II. Rechtsschutz
-Art. 11*
-Kantonales
-Versicherungsgericht
+<sup>3</sup> Die Ausgleichskasse Glarus vergütet den Gemeinden eine angemessene Entschädigung. Art und Höhe der Entschädigung werden von der Aufsichtskommission festgelegt.
 
-Kantonales Versicherungsgericht im Sinne von Artikel 57 des
-Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts ist das Verwaltungsgericht.
-Art. 11a
+<sup>4</sup> Die Aufsichtskommission setzt die Aufgaben und Befugnisse der AHV-Zweigstellen fest.
 
-Anwendbares
-Recht
+<sup>5</sup> Die Direktion der Ausgleichskasse Glarus erteilt den AHV-Zweigstellen die erforderlichen Weisungen.
 
-Das Verfahren richtet sich unter Vorbehalt der bundesrechtlichen Vorschriften nach dem Gesetz über die Verwaltungsrechtspflege1).
-Art. 11b
+###### Art. 10 Finanzhaushalt, Revision und Kontrolle
 
-Rechtsmittel
+<sup>1</sup> Die Führung des Finanzhaushalts, die Revision der Ausgleichskasse Glarus und der AHV-Zweigstellen sowie die Kontrolle der Arbeitgebenden richten sich nach den Massgaben der Bundesvorschriften.
 
-1 Gegen
+<sup>2</sup> Die Ausgleichskasse Glarus ist nach Massgabe von Artikel 2 Absatz 3 des Gesetzes über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden von dessen Geltungsbereich ausgenommen.
 
-Strafverfahren
+###### Art. 11 Erlass der Beiträge
 
-1
+<sup>1</sup> Als zuständige Behörde, die gemäss den Bundesvorschriften vor Erlass des Mindestbeitrages zu Lasten des Kantons anzuhören ist, wird die Ausgleichskasse Glarus bezeichnet.
 
-Verfügungen der Ausgleichskassen kann der Betroffene binnen 30 Tagen bei der verfügenden Stelle Einsprache
-erheben.
-2 Gegen die Einspracheentscheide kann der Betroffene binnen
-30 Tagen beim Verwaltungsgericht als kantonalem Versicherungsgericht Beschwerde erheben.
-Art. 12
-Widerhandlungen gegen das Bundesgesetz und die Ausführungserlasse werden durch die ordentlichen Strafverfolgungs-,
-Strafgerichts- und Strafvollzugsbehörden geahndet.
-2
-Alle Urteile, Strafentscheide und Einstellungsbeschlüsse sind
-in vollständiger schriftlicher Ausfertigung der Bundesanwaltschaft zuhanden des Bundesrates kostenlos einzusenden.
-1) GS III G/1
+<sup>2</sup> Die anstelle der Versicherten zu entrichtenden Beiträge werden vom Kanton getragen.
 
-1. 7. 2009 – 34
+###### Art. 12 Verwaltungskosten
 
-3
+<sup>1</sup> Zur Deckung der Verwaltungskosten erhebt die Ausgleichskasse Glarus nach Massgabe der Bundesvorschriften besondere Beiträge.
 
-VIII D/112/1
+<sup>2</sup> Art und Höhe dieser besonderen Beiträge werden von der Aufsichtskommission festgesetzt.
 
-Alters- und Hinterlassenenversicherung – EG zum BG
+<sup>3</sup> Die Kosten für übertragene kantonale Aufgaben sind der Ausgleichskasse Glarus vom Kanton zu vergüten.
 
-Art. 13
-Rückgriffsrecht
+###### Art. 13 Haftung
 
-Wird der Kanton vom Bund für die Deckung von Schäden
-belangt, so steht ihm das Rückgriffsrecht gegenüber den Fehlbaren zu.
+<sup>1</sup> Der Kanton haftet weder für Verbindlichkeiten noch für allfällige Verwaltungskostendefizite der Ausgleichskasse Glarus. Vorbehalten bleibt die Haftung für Schäden gemäss Artikel 70 des Bundesgesetzes über die Alters- und Hinterbliebenenversicherung in Verbindung mit Artikel 78 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts aufgrund bundesrechtlicher Tätigkeiten der Ausgleichskasse Glarus.
 
-III. Finanzierung
-Art. 14 **
-......
+<sup>2</sup> Im Übrigen gilt das kantonale Recht für die Haftung des Kantons und für allfällige Rückgriffsrechte auf die verantwortlichen Organe oder das Personal der Ausgleichskasse Glarus und der Zweigstellen.
 
-IV. Schlussbestimmungen
-Art. 15
-Vollziehungsverordnung
+# 2. Rechtsschutz und Strafverfahren
 
-Der Landrat erlässt eine Vollziehungsverordnung.
+###### Art. 14 Rechtsschutz
 
-Inkraftsetzung
+<sup>1</sup> Soweit die Bundesvorschriften keine abweichenden Bestimmungen enthalten, ist das Gesetz über die Verwaltungsrechtspflege anwendbar.
 
-1 Dieses
+###### Art. 15 Strafverfahren
 
-Art. 16
+<sup>1</sup> Widerhandlungen gegen das Bundesgesetz und dessen Ausführungserlasse werden durch die ordentlichen Strafverfolgungs-, Strafgerichts- und Strafvollzugsbehörden geahndet.
 
-Vollzug
+# 3. Schlussbestimmungen
 
-Gesetz tritt unter dem Vorbehalt der Genehmigung
-durch den Bundesrat rückwirkend auf den 1. Januar 1948 in
-Kraft.
-2
-Der Regierungsrat wird mit dem Vollzug beauftragt.
-Änderungen des Einführungsgesetzes:
-LG 3. Mai 1987
-(SBE 3. Bd. Heft 3 S. 225)
-(Art. 11) in Kraft ab 1. Oktober 1987
-LG 5. Mai 2002
-(SBE 8. Bd. Heft 4 S. 257)
-Art. 6 Abs. 2 und 3 in Kraft ab 1. Juli 2002 (Personalgesetz, GS II A/6/1, Art. 61 Bst. q)
-LG 5. Mai 2002
-(SBE 9. Bd. Heft 4 S. 225)
-(Art. 14 Abs. 2) in Kraft ab 1. Januar 2005 (rückwirkend)
-Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz (GS II A/3/2): Art. 5 in Kraft ab LG 7. Mai 2006
-LG 6. Mai 2007
-(SBE 10. Bd. Heft 5 S. 324)
-Art. 14 (+) in Kraft ab 1. Januar 2008; s. auch Übergangsbestimmungen (NFA)
-LG 3. Mai 2009
-(SBE 11. Bd. Heft 3 S. 181)
-Art. 11, 11a (n), 11b (n) in Kraft ab sofort
+###### Art. 16 Vollzug
 
-** Aufgehoben LG 6. Mai 2007 per 1. Januar 2008
+<sup>1</sup> Der Regierungsrat ist mit dem Vollzug dieses Gesetzes beauftragt.
 
-4
+###### Art. 17 Inkrafttreten; Aufhebung bisherigen Rechts
+
+<sup>1</sup> Dieses Gesetz tritt unter dem Vorbehalt der Genehmigung des Bundes auf den 1. Januar 2012 in Kraft.[^1]
+
+<sup>2</sup> Mit Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Vorschriften des kantonalen Rechts, insbesondere das Einführungsgesetz vom 2. Mai 1948 zum Bundesgesetz über die Alters- und Hinterlassenenversicherung sowie die Vollziehungsverordnung vom 16. Juni 1948 zum Einführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung, aufgehoben.
+
+SBE XII/2 108
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 01.05.2011 | 01.01.2012 | Erlass | Erstfassung | SBE XII/2 108 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.05.2011 | 01.01.2012 | Erstfassung | SBE XII/2 108 |
+
+[^1]: EDI 25.08.2011
