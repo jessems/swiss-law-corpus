@@ -3,14 +3,13 @@ jurisdiction: "NW"
 number: "842.21"
 title: "Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/63477/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/63481/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12098"
 format: "pdf"
 ---
 
-842.21 Ausführungsbestimmungen zur Vereinbarung über die Fischerei im
-Vierwaldstättersee
+842.21 Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee
 vom 04. Juni 2008 1
 Die Fischereikommission,
 gestützt auf § 2 der Interkantonalen Vereinbarung über die Fischerei im Vierwaldstättersee vom 29. September 1978 2 ,
@@ -98,6 +97,10 @@ Allgemeine Bestimmungen
 
 Netzgerätschaften
 
+§ 7
+
+Netzgerätschaften
+
 1 Die Fanggeräte der Berufsfischer müssen markiert und mit den Anfangsbuchstaben des Patentinhabers versehen
 sein.
 2 Das Aufnehmen fremder Fanggeräte und der Markierungszeichen ist Nichtberechtigten untersagt.
@@ -179,8 +182,8 @@ Seitenschnüren mit je einem einfachen Angelhaken mit oder ohne Widerhaken.
 c)
 
 Die Juckerfischerei mit nur einer Angelrute und nur einem einfachen oder mehrendigen Angelhaken ohne
-Widerhaken.
 
+Widerhaken.
 d)
 
 Die Schleppfischerei mit von Hand geführten Ködern, mit Ruten, Seehunden und Tiefseeschleicke mit einfachen
@@ -274,7 +277,7 @@ f.
 
 g.
 
-Hecht
+Hecht (gilt nicht im Alpnachersee 3 )
 
 15. März
 
@@ -366,7 +369,7 @@ g.
 
 h.
 
-Hecht
+Hecht (gilt nicht im Alpnachersee 3 )
 
 50 cm
 
@@ -451,9 +454,11 @@ Beginn der Laichfischerei
 
 Der Beginn der Laichfischfänge wird durch die Geschäftsstelle festgelegt.
 b.
-§ 26
 
 Fischeinsatz
+
+§ 26
+
 Grundsätze
 
 1 Die Fischeinsätze haben sich nach fischökologischen und fischereiwirtschaftlichen Grundsätzen zu richten. Der
@@ -469,7 +474,6 @@ Besatzfische Verfügungsrecht
 Kantone. Sie sind grundsätzlich in den Vierwaldstättersee einzusetzen.
 2 Fortpflanzungsprodukte und daraus gezüchtete Besatzfische der Seeforelle aus den Zuflüssen und dem Abfluss des
 Vierwaldstättersees, sind Eigentum der Kantone und grundsätzlich wieder in das Herkunftsgewässer einzusetzen.
-
 3 Im Einvernehmen mit der Geschäftsstelle sind Ausnahmen möglich.
 
 c.
@@ -520,3 +524,7 @@ A 2009, 91
 2
 
 NG 842.2
+
+3
+
+Fassung gemäss Fischereikommission Vierwaldstättersee vom 6. Juni 2011; A 2012, 16, in Kraft seit 1. Januar 2012
