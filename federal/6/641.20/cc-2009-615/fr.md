@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/615"
 title: "Loi fédérale du 12 juin 2009 régissant la taxe sur la valeur ajoutée (Loi sur la TVA, LTVA)"
 short: "LTVA"
 lang: "fr"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20110601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-615-20110601-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-615-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ régissant la taxe sur la valeur ajoutée
 641.20
 
 (Loi sur la TVA, LTVA)
-du 12 juin 2009 (Etat le 1er juin 2011)
+du 12 juin 2009 (Etat le 1er janvier 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 130 de la Constitution (Cst.)1,
@@ -2684,14 +2684,13 @@ al. 2.
 de l’annoncer si les circonstances le justifient.
 4 L’assujetti peut requérir un contrôle sur présentation d’une demande motivée. Ce
 
-contrôle est effectué dans les deux ans qui suivent le dépôt de sa demande. 40
+contrôle est effectué dans les deux ans qui suivent le dépôt de sa demande.
+
 39
-40
 
 40
 
 RS 173.110
-Pas encore en vigueur.
 
 641.20
 
@@ -2702,10 +2701,10 @@ qui précise le montant de la créance fiscale pour la période contrôlée.
 6 Les constatations concernant des tiers qui sont faites lors d’un contrôle effectué en
 
 vertu des al. 1 à 4 auprès d’une banque ou d’une caisse d’épargne au sens de la loi
-fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne41, auprès de la
+fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne40, auprès de la
 Banque nationale suisse, auprès d’une centrale d’émission de lettres de gage ou
 auprès d’une bourse, d’un commerçant de titres ou d’un réviseur reconnu au sens de
-la loi du 24 mars 1995 sur les bourses42 ne doivent être utilisées que dans le cadre de
+la loi du 24 mars 1995 sur les bourses41 ne doivent être utilisées que dans le cadre de
 l’application de la présente loi. Le secret bancaire et le secret professionnel prévus
 par la loi du 24 mars 1995 sur les bourses doivent être respectés.
 Art. 79
@@ -2737,7 +2736,7 @@ Art. 81
 
 Principes
 
-1 La loi fédérale du 20 décembre 1968 sur la procédure administrative43 est applica-
+1 La loi fédérale du 20 décembre 1968 sur la procédure administrative42 est applica-
 
 ble, à l’exclusion de l’art. 2, al. 1.
 2 Les autorités établissent d’office les faits pertinents.
@@ -2746,9 +2745,9 @@ ble, à l’exclusion de l’art. 2, al. 1.
 preuve ne doit pas dépendre exclusivement de la présentation de moyens de preuves
 précis.
 
+40
 41
 42
-43
 
 RS 952.0
 RS 954.1
@@ -2846,7 +2845,7 @@ Révision, interprétation et rectification
 
 La révision, l’interprétation et la rectification des notifications d’estimation, des
 décisions et des décisions sur réclamation rendues par l’AFC sont régies par les
-art. 66 à 69 de la loi du 20 décembre 1968 sur la procédure administrative44.
+art. 66 à 69 de la loi du 20 décembre 1968 sur la procédure administrative43.
 
 Chapitre 6
 
@@ -2877,7 +2876,7 @@ d’appréciation en vertu de l’al. 2, la décision sur réclamation peut fair
 recours auprès du Tribunal administratif fédéral. Ce recours n’a pas d’effet suspensif, sauf si le tribunal l’ordonne à la suite d’une requête justifiée. Le Tribunal administratif fédéral statue en dernier ressort.
 6 L’art. 85a de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la
 
-faillite (LP)45 n’est pas applicable.
+faillite (LP)44 n’est pas applicable.
 7 Le recouvrement d’un montant d’impôt selon l’al. 2 n’affecte pas la fixation de la
 
 créance fiscale définitive, régie par les art. 72, 78 et 82.
@@ -2886,8 +2885,8 @@ créance fiscale définitive, régie par les art. 72, 78 et 82.
 paiement de l’impôt.
 9 Dès réception du paiement ou des sûretés, l’AFC retire la poursuite engagée.
 
+43
 44
-45
 
 RS 172.021
 RS 281.1
@@ -2957,12 +2956,12 @@ l’opposition relève de l’AFC.
 4 Les décisions et les décisions sur réclamation de l’AFC entrées en force qui portent
 
 sur l’impôt, les intérêts, les frais ou les amendes sont assimilées à des jugements
-exécutoires conformément à l’art. 80 LP46.
+exécutoires conformément à l’art. 80 LP45.
 5 La créance fiscale existe indépendamment du fait qu’elle soit produite ou non dans
 
 un inventaire officiel ou dans un appel aux créanciers.
 
-46
+45
 
 44
 
@@ -3017,7 +3016,7 @@ débiteurs.
 compter de la fin de l’année pendant laquelle il est entré en force.
 6 Lorsqu’une créance fiscale fait l’objet d’un acte de défaut de biens, la prescription
 
-du droit d’exiger le paiement de l’impôt est régie par la LP47.
+du droit d’exiger le paiement de l’impôt est régie par la LP46.
 Art. 92
 
 Remise de l’impôt
@@ -3027,7 +3026,7 @@ Remise de l’impôt
 d’un impôt fixé et entré en force:
 a.
 
-47
+46
 
 l’assujetti a omis, pour un motif excusable, de facturer et d’encaisser
 l’impôt, le transfert ultérieur de l’impôt n’est pas possible ou ne peut raisonnablement être exigé de lui et il apparaît que le paiement de l’impôt entraînerait pour lui des conséquences très lourdes;
@@ -3116,7 +3115,7 @@ Loi sur la TVA
 3 La demande de sûretés doit indiquer le motif juridique de la garantie, le montant
 
 demandé et l’institution auprès de laquelle la garantie doit être déposée; elle est
-considérée comme une ordonnance de séquestre au sens de l’art. 274 LP48. Aucune
+considérée comme une ordonnance de séquestre au sens de l’art. 274 LP47. Aucune
 réclamation ne peut être déposée contre la demande de sûreté.
 4 La demande de sûreté peut faire l’objet d’un recours devant le Tribunal administra-
 
@@ -3168,7 +3167,7 @@ Une personne morale ou un établissement stable d’une entreprise étrangère n
 l’office du registre du commerce compétent que les impôts dus sont acquittés ou
 garantis.
 
-48
+47
 
 RS 281.1
 
@@ -3239,12 +3238,12 @@ Art. 97
 
 Fixation de la peine et soustraction d’impôt qualifiée
 
-1 L’amende est fixée conformément à l’art. 106, al. 3, du code pénal (CP)49; l’art. 34
+1 L’amende est fixée conformément à l’art. 106, al. 3, du code pénal (CP)48; l’art. 34
 
 CP peut être pris en considération par analogie. Si l’avantage obtenu est supérieur au
 montant maximal de la peine encourue, l’amende peut atteindre le double de
 l’avantage fiscal en cas d’infraction intentionnelle.
-49
+48
 
 48
 
@@ -3326,8 +3325,8 @@ Art. 100
 Infractions commises dans une entreprise
 
 Si l’amende prévisible ne dépasse pas 100 000 francs et qu’il apparaît que l’enquête
-portant sur des personnes punissables en vertu de l’art. 6 DPA50 implique des mesures d’instruction hors de proportion avec la peine encourue, l’autorité peut renoncer
-50
+portant sur des personnes punissables en vertu de l’art. 6 DPA49 implique des mesures d’instruction hors de proportion avec la peine encourue, l’autorité peut renoncer
+49
 
 RS 313.0
 
@@ -3343,7 +3342,7 @@ Art. 101
 
 Concours d’infractions
 
-1 Les art. 7, 9, 11, 12, al. 4, et 13 DPA51 ne sont pas applicables.
+1 Les art. 7, 9, 11, 12, al. 4, et 13 DPA50 ne sont pas applicables.
 2 Une condamnation en vertu de l’art. 98, let. a, de la présente loi n’exclut pas une
 condamnation en vertu des art. 96 et 97.
 3 La condamnation en vertu de l’art. 14 DPA exclut l’application, à raison du même
@@ -3380,7 +3379,7 @@ loi qu’elle a commise ou à laquelle elle a participé, elle ne fait pas l’o
 poursuite pénale.
 3 La dénonciation spontanée d’une personne morale doit être le fait de l’un de ses
 
-organes ou de ses représentants. La responsabilité solidaire (art. 12, al. 3, DPA52) de
+organes ou de ses représentants. La responsabilité solidaire (art. 12, al. 3, DPA51) de
 cet organe ou de ce représentant est levée et il ne fait pas l’objet d’une poursuite
 pénale.
 4 La correction du décompte selon l’art. 72, al. 2, est réputée dénonciation sponta-
@@ -3390,13 +3389,13 @@ Art. 103
 
 Poursuite pénale
 
-1 La DPA53 est applicable à la poursuite pénale, à l’exception des art. 63, al. 1 et 2,
+1 La DPA52 est applicable à la poursuite pénale, à l’exception des art. 63, al. 1 et 2,
 
 69, al. 2, 73, al. 1, dernière phrase et 77, al. 4.
 
+50
 51
 52
-53
 
 50
 
@@ -3418,7 +3417,7 @@ la fois à l’AFC et à l’AFD, l’AFC peut décider de joindre les procédur
 l’une des deux autorités en accord avec l’AFD.
 4 L’autorité peut renoncer à la poursuite pénale si la culpabilité de l’auteur et les
 
-conséquences de son acte sont peu importantes (art. 52 CP54). Dans ce cas, elle
+conséquences de son acte sont peu importantes (art. 52 CP53). Dans ce cas, elle
 prononce une ordonnance de non-ouverture ou de classement.
 5 Si l’autorité compétente est chargée de poursuivre et de juger d’autres infractions
 sanctionnées par la DPA, l’al. 1 s’applique à toutes les infractions.
@@ -3467,15 +3466,15 @@ pour toute soustraction de l’impôt sur les importations: par sept ans;
 
 e.
 
-pour les infractions visées à l’art. 99 ainsi qu’aux art. 14 à 17 DPA55: sept
+pour les infractions visées à l’art. 99 ainsi qu’aux art. 14 à 17 DPA54: sept
 ans après la fin de la période fiscale concernée.
 
 2 La prescription ne court plus si une décision pénale ou un jugement de première
 
 instance a été rendu avant l’échéance du délai de prescription.
 
+53
 54
-55
 
 RS 311.0
 RS 313.0
@@ -3508,7 +3507,7 @@ Recouvrement et prescription des frais et des amendes
 1 Les amendes prononcées dans la procédure pénale fiscale et les frais résultant de
 
 cette procédure sont recouvrés selon la procédure définie aux art. 86 à 90. L’art. 36
-CP56 est applicable.
+CP55 est applicable.
 2 L’art. 91 s’applique à la prescription du recouvrement.
 
 Titre 7
@@ -3526,7 +3525,7 @@ Conseil fédéral
 a.
 
 règle le dégrèvement de la TVA pour les bénéficiaires au sens de l’art. 2 de
-la loi du 22 juin 2007 sur l’Etat hôte57 qui ne sont pas assujettis;
+la loi du 22 juin 2007 sur l’Etat hôte56 qui ne sont pas assujettis;
 
 b.
 
@@ -3548,8 +3547,8 @@ Département fédéral des finances
 
 Le DFF:
 
+55
 56
-57
 
 52
 
@@ -3597,13 +3596,13 @@ Art. 110
 
 Abrogation du droit en vigueur
 
-La loi fédérale du 2 septembre 1999 régissant la taxe sur la valeur ajoutée (LTVA)58
+La loi fédérale du 2 septembre 1999 régissant la taxe sur la valeur ajoutée (LTVA)57
 est abrogée.
 Art. 111
 
 Modification du droit en vigueur
 
-…59
+…58
 
 Chapitre 3
 
@@ -3623,9 +3622,9 @@ naissance avant leur abrogation. La prescription est toujours régie par les art
 la présente loi ainsi qu’aux importations de biens pour lesquelles la dette au titre de
 l’impôt sur les importations est née avant l’entrée en vigueur de la présente loi.
 
-58
+57
 
-59
+58
 
 [RO 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 annexe ch. II 5, 2005 4545
 annexe ch. 2, 2006 2197 annexe ch. 52 2673 3243 5379 annexe ch. II 5, 2007 1411
@@ -3698,10 +3697,10 @@ Chapitre 4
 Référendum et entrée en vigueur
 
 Art. 116
-1 La présente loi est sujette au référendum60.
+1 La présente loi est sujette au référendum59.
 2 En l’absence de référendum, elle entre en vigueur le 1er janvier 2010. Le Conseil
 
-fédéral fixe la date de l’entrée en vigueur des art. 34, al. 3, et 78, al. 4.
+fédéral fixe la date de l’entrée en vigueur des art. 34, al. 3, et 78, al. 4.60
 3 En cas de référendum et d’acceptation de la loi par le peuple, le Conseil fédéral
 
 fixe la date de l’entrée en vigueur.
@@ -3713,11 +3712,13 @@ loi leur assigne et celles qu’ils destinent à la prévoyance professionnelle 
 à la formation professionnelle de base et continue sont exclues du champ de la taxe
 fédérale sur la valeur ajoutée.
 
+59
 60
 61
 
 Le délai référendaire s’appliquant à la présente loi a expiré le 1er oct. 2009 sans avoir été
 utilisé (FF 2009 3929).
+Art. 78, al. 4, entre en vigueur le 1er janv. 2012 (RO 2011 4737).
 RO 2011 1167 ch. II 3; FF 2008 7029
 
 55
