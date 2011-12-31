@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Ordonnance du 24 novembre 2004 sur les allocations pour perte de gain (OAPG)"
 short: "OAPG"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20110101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les allocations pour perte de gain
 834.11
 
 (RAPG)
-du 24 novembre 2004 (Etat le 1er janvier 2011)
+du 24 novembre 2004 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -616,10 +616,10 @@ dans les pays membres de l’Association européenne de libre échange.
 
 RS 0.142.112.681
 Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 relatif à l’application du
-Règlement (CEE) 1408/71 (JO no L 74 du 27 mars 1972) (également codifié par
-le Règlement (CE) no 118/97 du Conseil, du 2 déc. 1996 (JO no L 28 du 30 janv. 1997);
+Règlement (CEE) 1408/71 (JO L 74 du 27 mars 1972) (également codifié par
+le Règlement (CE) no 118/97 du Conseil, du 2 déc. 1996 (JO L 28 du 30 janv. 1997);
 modifié en dernier lieu par le Règlement (CE) no 307/1999 du Conseil, du 8 fév. 1999
-(JO no L 38 du 12 fév. 1999).
+(JO L 38 du 12 fév. 1999).
 RS 0.831.109.268.1/.11 Une version consolidée provisoire des Règlements (CEE)
 nos 1408/71 et 574/72, y compris les modifications introduites par le Règlement (CE)
 no 307/1999 du Conseil, peut être obtenue à l’Office fédéral des assurances sociales,
@@ -683,14 +683,13 @@ a.
 
 10
 
-si elle a perçu des indemnités de l’assurance-chômage jusqu’à l’accouchement, ou
+si elle a perçu des indemnités de l’assurance-chômage jusqu’à l’accouchement; ou
 
 RS 0.142.112.681
 Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 relatif à l’application du
-Règlement (CEE) 1408/71 (JO no L 74 du 27 mars 1972 également codifié par
-le Règlement (CE) no 118/97 du Conseil, du 2 déc. 1996 (JO no L 28 du 30 janv. 1997;
-modifié en dernier lieu par le Règlement (CE) no 307/1999 du Conseil, du 8 fév. 1999
-(JO no L 38 du 12 fév. 1999).
+Règlement (CEE) 1408/71 (JO L 74 du 27 mars 1972 également codifié par
+le Règlement (CE) no 118/97 du Conseil, du 2 déc. 1996 (JO L 28 du 30 janv. 1997; modifié en dernier lieu par le Règlement (CE) no 307/1999 du Conseil, du 8 fév. 1999
+(JO L 38 du 12 fév. 1999).
 RS 0.831.109.268.1/.11 Une version consolidée provisoire des Règlements (CEE)
 nos 1408/71 et 574/72, y compris les modifications introduites par le Règlement (CE)
 no 307/1999 du Conseil, peut être obtenue à l’Office fédéral des assurances sociales,
@@ -911,9 +910,9 @@ en pour-cent du revenu
 0,455
 0,474
 
-2 Les personnes sans activité lucrative acquittent une cotisation de 23 à 500 francs
+2 Les personnes sans activité lucrative acquittent une cotisation de 23 à 1150 francs
 
-par an. Les art. 28 à 30 RAVS s’appliquent par analogie.
+par an. Les art. 28 à 30 RAVS s’appliquent par analogie.17
 Art. 37
 
 Décompte des cotisations pour les personnes salariées
@@ -926,16 +925,13 @@ l’employeur doit l’inclure dans le décompte destiné à la caisse de compen
 compétente, comme s’il s’agissait d’un élément du salaire déterminant au sens de
 l’AVS.
 
-2 La caisse de compensation lui bonifie, en même temps que l’allocation, les cotisa-
-
-tions patronales afférentes à celle-ci dues à l’AVS, à l’assurance-invalidité, au
-régime des allocations pour perte de gain (APG) et à l’assurance-chômage ou porte
-ces cotisations à son crédit.
-
 16
+17
 
 Nouvelle teneur selon le ch. I de l’O du 24 sept. 2010, en vigueur du 1er janv. 2011 au
 31 déc. 2015 (RO 2010 4589).
+Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 19 oct. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 4759).
 
 13
 
@@ -943,7 +939,12 @@ Nouvelle teneur selon le ch. I de l’O du 24 sept. 2010, en vigueur du 1er janv
 
 Allocations pour perte de gain
 
-3 Elle bonifie en outre à l’employeur, en même temps que l’allocation, la contribution patronale afférente à celle-ci, due selon l’art. 18, al. 1, LFA17, pour les salariés
+2 La caisse de compensation lui bonifie, en même temps que l’allocation, les cotisa-
+
+tions patronales afférentes à celle-ci dues à l’AVS, à l’assurance-invalidité, au
+régime des allocations pour perte de gain (APG) et à l’assurance-chômage ou porte
+ces cotisations à son crédit.
+3 Elle bonifie en outre à l’employeur, en même temps que l’allocation, la contribution patronale afférente à celle-ci, due selon l’art. 18, al. 1, LFA18, pour les salariés
 agricoles ou porte cette contribution au crédit de celui-ci. Elle inscrit le montant
 correspondant au débit du compte des contributions perçues au titre de la LFA.
 4 Elle déduit des allocations directement versées par elle à une personne salariée ou à
@@ -954,7 +955,7 @@ compte individuel de la personne assurée le montant de l’allocation soumis à
 5 L’allocation pour frais de garde est exempte des déductions dues par les personnes
 
 salariées.
-6 L’art. 34d RAVS18 sur le salaire de minime importance n’est pas applicable.19
+6 L’art. 34d RAVS19 sur le salaire de minime importance n’est pas applicable.20
 
 Art. 38
 
@@ -969,7 +970,7 @@ l’assurance-invalidité et au régime des APG au même taux que pour une perso
 salariée. Elle inscrit au compte individuel de la personne assurée le montant de
 l’allocation soumis à cotisation comme revenu de l’activité lucrative.
 2 Aucune cotisation n’est déduite de l’allocation pour frais de garde.
-3 L’art. 19 RAVS20 relatif aux revenus de minime importance provenant d’une acti-
+3 L’art. 19 RAVS21 relatif aux revenus de minime importance provenant d’une acti-
 
 vité exercée à titre accessoire n’est pas applicable.
 Art. 39
@@ -984,13 +985,12 @@ Art. 40
 Créances en restitution irrécouvrables
 (art. 20 LAPG)
 
-L’art. 79bis RAVS21 s’applique aux créances en restitution irrécouvrables.
-
-17
+L’art. 79bis RAVS22 s’applique aux créances en restitution irrécouvrables.
 18
 19
 20
 21
+22
 
 14
 
@@ -1022,7 +1022,7 @@ Art. 42
 
 Dispositions applicables
 
-Le chap. IV et les art. 34 à 43, 200 à 203, 205 à 211, 212bis et 213 RAVS22
+Le chap. IV et les art. 34 à 43, 200 à 203, 205 à 211, 212bis et 213 RAVS23
 s’appliquent par analogie, sous réserve des dispositions contraires de la LAPG et du
 présent règlement.
 
@@ -1047,21 +1047,21 @@ Abrogation du droit en vigueur
 
 Sont abrogés:
 
-22
 23
-
 24
+
+25
 
 a.
 
 le règlement du 24 décembre 1959 sur les allocations pour perte de gain
-(RAPG)23;
+(RAPG)24;
 
 b.
 
 l’ordonnance du 31 juillet 1972 concernant les allocations pour perte de gain
 en faveur des personnes participant aux cours de chefs de «Jeunesse et
-Sport»24.
+Sport»25.
 
 RS 831.101
 [RO 1959 2209, 1964 329, 1969 323 , 1973 2056 2153, 1976 63, 1981 1020
@@ -1078,7 +1078,7 @@ Allocations pour perte de gain
 
 Modification du droit en vigueur
 
-…25
+…26
 Art. 46
 
 Dispositions transitoires
@@ -1093,8 +1093,8 @@ Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er juillet 2005.
 
-25
+26
 
 16
 
-Les modifications peuvent être consultées au RO 2005 1251.
+Les mod. peuvent être consultées au RO 2005 1251.

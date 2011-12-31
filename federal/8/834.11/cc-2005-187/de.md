@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Erwerbsersatzverordnung vom 24. November 2004 (EOV)"
 short: "EOV"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20110101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Erwerbsersatzgesetz
 834.11
 
 (EOV)
-vom 24. November 2004 (Stand am 1. Januar 2011)
+vom 24. November 2004 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001
@@ -896,9 +896,9 @@ des Erwerbseinkommens
 0,455
 0,474
 
-2 Nichterwerbstätige entrichten einen Beitrag von 23–500 Franken im Jahr. Die
+2 Nichterwerbstätige entrichten einen Beitrag von 23–1150 Franken im Jahr. Die
 
-Artikel 28–30 AHVV gelten sinngemäss.
+Artikel 28–30 AHVV gelten sinngemäss.18
 Art. 37
 
 Beitragsabrechnung für Arbeitnehmerinnen und Arbeitnehmer
@@ -915,7 +915,7 @@ den Erwerbsersatz und die Arbeitslosenversicherung oder schreibt ihm diese Beitr
 3 Sie vergütet dem Arbeitgeber zusammen mit der Entschädigung den darauf entfal-
 
 lenden Arbeitgeberbeitrag für landwirtschaftliche Arbeitnehmer nach Artikel 18
-Absatz 1 FLG18 oder schreibt ihm diesen Beitrag gut. Sie belastet den entsprechenden Betrag dem Konto der Beitragseinnahmen gemäss FLG.
+Absatz 1 FLG19 oder schreibt ihm diesen Beitrag gut. Sie belastet den entsprechenden Betrag dem Konto der Beitragseinnahmen gemäss FLG.
 4 Von den Entschädigungen, welche die Ausgleichskasse Arbeitnehmerinnen und
 
 Arbeitnehmern direkt oder einem nicht beitragspflichtigen Arbeitgeber auszahlt,
@@ -925,12 +925,15 @@ Entschädigung im individuellen Konto der versicherten Person als Erwerbseinkomm
 5 Von der Zulage für Betreuungskosten werden keine Arbeitnehmerbeiträge abge-
 
 zogen.
-6 Artikel 34d AHVV19 über den geringfügigen Lohn ist nicht anwendbar.20
+6 Artikel 34d AHVV20 über den geringfügigen Lohn ist nicht anwendbar.21
 
 18
 19
 20
+21
 
+Fassung gemäss Anhang Ziff. 3 der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4759).
 SR 836.1
 SR 831.101
 Fassung gemäss Ziff. I der V vom 30. Sept. 2009, in Kraft seit 1. Jan. 2010
@@ -952,7 +955,7 @@ und Nichterwerbstätige
 Invalidenversicherung und den Erwerbsersatz zum gleichen Ansatz wie für Arbeitnehmerinnen und Arbeitnehmer ab. Sie trägt die beitragspflichtige Entschädigung
 im individuellen Konto der versicherten Person als Erwerbseinkommen ein.
 2 Von der Zulage für Betreuungskosten werden keine Beiträge abgezogen.
-3 Artikel 19 AHVV21 über die geringfügigen Entgelte aus Nebenerwerb ist nicht anwendbar.
+3 Artikel 19 AHVV22 über die geringfügigen Entgelte aus Nebenerwerb ist nicht anwendbar.
 
 Art. 39
 
@@ -965,7 +968,7 @@ Art. 40
 Uneinbringliche Rückerstattungen
 (Art. 20 EOG)
 
-Für uneinbringliche Rückerstattungen ist Artikel 79bis AHVV22 anwendbar.
+Für uneinbringliche Rückerstattungen ist Artikel 79bis AHVV23 anwendbar.
 Art. 41
 
 Deckung der Verwaltungskosten
@@ -983,11 +986,11 @@ Anwendbare Bestimmungen
 
 Soweit im EOG und in dieser Verordnung nichts Abweichendes bestimmt wird,
 gelten die Vorschriften des Vierten Abschnittes sowie die Artikel 34–43, 200–203,
-205–211, 212bis und 213 AHVV23 sinngemäss.
+205–211, 212bis und 213 AHVV24 sinngemäss.
 
-21
 22
 23
+24
 
 14
 
@@ -1017,18 +1020,18 @@ Aufhebung bisherigen Rechts
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Verordnung vom 24. Dezember 195924 zur Erwerbsersatzordnung (EOV)
+Verordnung vom 24. Dezember 195925 zur Erwerbsersatzordnung (EOV)
 
 2.
 
-Verordnung vom 31. Juli 197225 über die Erwerbsausfallentschädigung an
+Verordnung vom 31. Juli 197226 über die Erwerbsausfallentschädigung an
 Teilnehmer der Leiterkurse von «Jugend und Sport»
 
 Art. 45
 
 Änderung bisherigen Rechts
 
-…26
+…27
 Art. 46
 
 Übergangsbestimmung
@@ -1042,10 +1045,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2005 in Kraft.
 
-24
-
 25
+
 26
+27
 
 [AS 1959 2143, 1964 337, 1969 315, 1973 2153, 1976 63, 1981 1020 Art. 5,
 1983 919 Art. 5, 1987 1397, 1992 1842, 1994 2177, 1996 2685 Anhang 3 Ziff. 9,
