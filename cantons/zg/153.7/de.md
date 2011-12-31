@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.7"
 title: "Verordnung über die Zeichnungs- und Anweisungsberechtigung"
 lang: "de"
-version: "2008-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.7/versions/39/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.7/versions/501/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21123"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Zeichnungs- und Anweisungsberechtigung
 
-Vom 20. November 2007 (Stand 1. Januar 2008)
+Vom 20. November 2007 (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -57,7 +57,7 @@ beschliesst:
 - b) bis Fr. 20 000.–
   -  für Ausgaben der Abteilung: die Abteilungsleitung (einzeln),
   -  für Ausgaben der Staatskanzlei oder des Amtes: die Leitung der Staatskanzlei oder die Amtsleitung (einzeln),
-- c) bis Fr. 100 000.–
+- c) \* bis Fr. 150 000.–
   -  für Ausgaben der Abteilung: die Amtsleitung mit der Abteilungsleitung (kollektiv),
   -  für Ausgaben der Staatskanzlei oder des Amtes: die Leitung der Staatskanzlei oder die Amtsleitung jeweils mit der Stellvertretung (kollektiv),
 - d) in beliebiger Höhe
@@ -70,11 +70,7 @@ beschliesst:
 
 <sup>4</sup> Die Abweichungen sind in öffentlich zugänglichen und von der Direktionsvorsteherin oder vom Direktionsvorsteher visierten Verzeichnissen über die Zeichnungsberechtigungen laufend nachzuführen.
 
-###### § 6 Pilotprojekt Pragma
-
-<sup>1</sup> Die Pilotämter des Projektes Pragma können im Rahmen von § 9 Verordnung über die Erprobung der Verwaltungsführung mit Leistungsauftrag und Globalbudget «Pragma»[^4] die Zeichnungsberechtigungen bis Fr. 150 000.– unabhängig von § 5 Abs. 1 und 2 vorstehend festlegen. Verträge ab Fr. 20 000.– sind immer kollektiv zu unterzeichnen.
-
-<sup>2</sup> Die Abweichungen von den Zeichnungsberechtigungen gemäss § 5 Abs. 1 und 2 sind in öffentlich zugänglichen Verzeichnissen über die Zeichnungsberechtigungen laufend nachzuführen.
+###### § 6 \* …
 
 ###### § 7 Ausgabensumme
 
@@ -113,14 +109,17 @@ GS 29, 427
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 20.11.2007 | 01.01.2008 | Erlass | Erstfassung | GS 29, 427 |
+| 01.03.2011 | 01.01.2012 | § 5 Abs. 1, c) | geändert | GS 31, 143 |
+| 01.03.2011 | 01.01.2012 | § 6 | aufgehoben | GS 31, 143 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.11.2007 | 01.01.2008 | Erstfassung | GS 29, 427 |
+| § 5 Abs. 1, c) | 01.03.2011 | 01.01.2012 | geändert | GS 31, 143 |
+| § 6 | 01.03.2011 | 01.01.2012 | aufgehoben | GS 31, 143 |
 
 [^1]: BGS 111.1
 [^2]: BGS 153.1
 [^3]: BGS 611.1
-[^4]: BGS 153.63
