@@ -4,8 +4,8 @@ sr: "312.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/729"
 title: "Ordonnance du 10 novembre 2004 réglant la communication des décisions pénales prises par les autorités cantonales"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20110101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,10 @@ prises par les autorités cantonales1
 
 312.3
 
-du 10 novembre 2004 (Etat le 1er janvier 2011)
+du 10 novembre 2004 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
-vu l’art. 445 du code de procédure pénale (CPP)2, 3
+vu l’art. 445 du code de procédure pénale (CPP)2,3
 arrête:
 Art. 1
 
@@ -69,12 +69,12 @@ la loi fédérale du 20 décembre 1957 sur les chemins de fer;
 
 RO 2004 4865
 1
-Tit. court abrogé par le ch. II 1 de l'O du 3 déc. 2010, avec effet au 1er janv. 2011
+Tit. court abrogé par le ch. II 1 de l’O du 3 déc. 2010, avec effet au 1er janv. 2011
 (RO 2010 5999).
 2
 RS 312.0
 3
-Nouvelle teneur selon le ch. II 1 de l'O du 3 déc. 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. II 1 de l’O du 3 déc. 2010, en vigueur depuis le
 1er janv. 2011 (RO 2010 5999).
 4
 RS 311.0
@@ -257,7 +257,7 @@ Introduit par le ch. II 4 de l’annexe à l’O du 22 août 2007 sur la surveil
 la révision (RO 2007 3989).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-Introduit par le ch. 1 de l'annexe à l'O du 19 mai 2010 sur la mise sur le marché de
+Introduit par le ch. 1 de l’annexe à l’O du 19 mai 2010 sur la mise sur le marché de
 produits fabriqués selon des prescriptions étrangères, en vigueur depuis le
 1er juillet 2010 (RO 2010 2631).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
@@ -325,15 +325,16 @@ protection civile, art. 70, al. 2 (RS 520.1);
 12. Loi fédérale du 23 septembre 1953 sur la navigation maritime sous pavillon
 suisse, art. 15, al. 3 (RS 747.30);
 13. Loi du 3 octobre 1951 sur les stupéfiants, art. 28, al. 2 (RS 812.121);
-14. Loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants,
-art. 90, al. 2, LAVS (RS 831.10);
-15. Loi fédérale du 19 juin 1959 sur l’assurance-invalidité, art. 70 en relation
-avec l’art. 90, al. 2, LAVS (RS 831.20);
-
+14. à 18 …
+19. Loi du 29 avril 1998 sur l’agriculture, art. 166, al. 4 (RS 910.1);
+20. Loi du 20 juin 1986 sur la chasse, art. 22, al. 1 (RS 922.0);
+21. Loi fédérale du 8 juin 1923 sur les loteries et les paris professionnels, art. 52,
+al. 1 (RS 935.51);
 16
 
 Mise à jour selon le ch. II 4 de l’annexe à l’O du 22 août 2007 sur la surveillance de la
-révision (RO 2007 3989).
+révision (RO 2007 3989) et le ch. 4 de l’annexe à l’O du 19 oct. 2011, en vigueur depuis
+le 1er janv. 2012 (RO 2011 4759).
 
 5
 
@@ -341,30 +342,18 @@ révision (RO 2007 3989).
 
 Procédure pénale fédérale
 
-16. Loi fédérale du 19 mars 1965 sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité, art. 16, al. 3, en relation avec
-l’art. 90, al. 2, LAVS [RO 1965 541]17;
-17. Loi du 25 septembre 1952 sur les allocations pour perte de gain, art. 25 en
-relation avec l’art. 90, al. 2, LAVS (RS 834.1);
-18. Loi fédérale du 20 juin 1952 sur les allocations familiales dans l’agriculture,
-art. 23 en relation avec l’art. 90, al. 2, LAVS (RS 836.1);
-19. Loi du 29 avril 1998 sur l’agriculture, art. 166, al. 4 (RS 910.1);
-20. Loi du 20 juin 1986 sur la chasse, art. 22, al. 1 (RS 922.0);
-21. Loi fédérale du 8 juin 1923 sur les loteries et les paris professionnels, art. 52,
-al. 1 (RS 935.51);
 21bis. loi fédérale du 16 décembre 2005 sur la surveillance de la révision, art. 24
 (RS 221.302);
 22. Loi fédérale du 26 septembre 1958 sur la garantie contre les risques à
-l’exportation, art. 16, al. 5 [RO 1959 409]18;
-23. Loi du 10 octobre 1997 sur le blanchiment d’argent, art. 29, al. 219 (RS
+l’exportation, art. 16, al. 5 [RO 1959 409]17;
+23. Loi du 10 octobre 1997 sur le blanchiment d’argent, art. 29, al. 218 (RS
 955.0).
 
 17
 18
-19
 
 6
 
-Actuellement «l’art 31 al. 3 de la LF du 6 oct. 2006 (RS 831.30)».
 Actuellement «l’art 36 al. 4 de la LF du 16 déc. 2005 sur l’Assurance suisse contre les
 risques à l’exportation (RS 946.11)».
 Actuellement «l’art 29a al. 1 et 2».
