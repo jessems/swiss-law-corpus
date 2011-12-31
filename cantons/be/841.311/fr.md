@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "841.311"
 title: "Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/103552/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/103560/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19943"
 format: "pdf"
 ---
@@ -29,7 +29,7 @@ Définition du foyer
 
 d’exploiter en vertu de l’ordonnance du 18 septembre 1996 sur les foyers et les ménages privés prenant
 en charge des personnes tributaires de soins (ordonnance sur les foyers, OFoy) [RSB 862.51] ou de
-l’ordonnance du 4 juillet 1979 réglant le placement d’enfants [RSB 213223].
+l’ordonnance du 4 juillet 1979 réglant le placement d’enfants [RSB 213.223].
 2 Si l’octroi de l’autorisation d’exploiter a été délégué à une autorité communale, l’autorisation d’exploiter
 
 ainsi octroyée par l’autorité communale est assimilée à une autorisation d’exploiter cantonale.
@@ -40,80 +40,105 @@ Les frais de séjour imputables maximaux pour les foyers et les hôpitaux sont �
 catégories:
 a
 
-les foyers et les hôpitaux qui figurent sur la liste des hôpitaux et des établissements médicosociaux (art. 39 de la loi fédérale du 18 mars 1994 sur l'assurance-maladie [LAMal] [RS 832.10]
-et art. 8 de la loi du 6 juin 2000 portant introduction des lois fédérales sur l'assurance- maladie,
-sur l'assurance-accidents et sur l'assurance militaire [LiLAMAM] [RSB 842.11]) et qui, entre le 1er
-janvier 1991 et le 31 décembre 2010
-1. n'ont reçu aucune subvention d'investissement du canton au sens de la législation sur
-l'aide sociale ou
-2. ont reçu des subventions d'investissement du canton au sens de la législation sur l'aide
-sociale et les ont remboursées jusqu'au 31 janvier 2011 ou
-3. ont reçu des subventions d'investissement du canton au sens de la législation sur l'aide
-sociale et ont conclu avec la Direction de la santé publique et de la prévoyance sociale
-une convention au sujet de leur remboursement (art. 33a);
+les foyers et les hôpitaux qui figurent sur une liste cantonale des hôpitaux et des établissements
+médico-sociaux au sens de l'article 39 de la loi fédérale du 18 mars 1994 sur l'assurance-maladie
+(LAMal) [RS 832.10] et qui, entre le 1er janvier 1991 et le 31 décembre 2010, [Teneur du 26. 10.
+2011]
 
+1. n'ont reçu aucune subvention d'investissement du canton de Berne [Teneur du 26. 10.
+2011] au sens de la législation sur l'aide sociale ou
+2. ont reçu des subventions d'investissement du canton de Berne [Teneur du 26. 10. 2011]
+au sens de la législation sur l'aide sociale et les ont remboursées jusqu'au 31 janvier
+2011 ou
+3. ont reçu des subventions d'investissement du canton de Berne [Teneur du 26. 10. 2011]
+au sens de la législation sur l'aide sociale et ont conclu avec la Direction de la santé
+publique et de la prévoyance sociale une convention au sujet de leur remboursement
+(art. 33a);
 b
 
 1. les foyers et les hôpitaux qui figurent sur la liste des hôpitaux et des établissements
-médico-sociaux, qui ont reçu entre le 1er janvier 1991 et le 31 décembre 2010 des
-subventions d'investissement du canton au sens de la législation sur l'aide sociale, ne
-les ont pas remboursées jusqu'au 31 janvier 2011 et n'ont conclu avec la Direction de la
-santé publique et de la prévoyance sociale aucune convention au sujet de leur
-remboursement ainsi que
+médico-sociaux du canton de Berne, qui ont reçu entre le 1er janvier 1991 et le 31
+décembre 2010 des subventions d'investissement du canton de Berne au sens de la
+législation sur l'aide sociale, ne les ont pas remboursées jusqu'au 31 janvier 2011 et
+n'ont conclu avec la Direction de la santé publique et de la prévoyance sociale aucune
+convention au sujet de leur remboursement ainsi que [Teneur du 26. 10. 2011]
 2. tous les autres foyers du canton de Berne;
 
 c
 
-les foyers et les hôpitaux situés à l'extérieur du canton de Berne.
+les foyers situés à l'extérieur du canton de Berne qui sont soumis à la Convention intercantonale
+du 20 septembre 2002 relative aux institutions sociales (CIIS) [RSB 862.71]. [Teneur du 26. 10.
+2011]
 
-Art. 3 [Teneur du 11. 8. 2010]
-
-2. Foyers et hôpitaux au sens de l'article 2, lettre a [Teneur du 11. 8. 2010]
+Art. 3 [Teneur du 26. 10. 2011]
+2. Foyers et hôpitaux figurant sur la liste des hôpitaux et établissements médico-sociaux du canton de
+Berne [Teneur du 26. 10. 2011]
 1 Pour les personnes séjournant en permanence ou pour une longue durée dans un foyer ou dans un
 
-hôpital au sens de l'article 2, lettre a, les montants journaliers maximaux reconnus au titre de dépenses
-sont les suivants:
+hôpital figurant sur la liste des hôpitaux et établissements médico-sociaux du canton de Berne (art. 2, lit.
+a), les montants journaliers maximaux reconnus au titre de dépenses sont les suivants:
 CHF
 a
 
 Degré de soins 0
 
-161.10
+160.95
 
 b
 
 Degré de soins 1
 
-161.70
+162.05
 
 c
 
 Degré de soins 2
 
-172.60
+173.70
 
 d
 
 Degré de soins 3 à 12
 
-182.70
+182.55
 
-2 Les soins requis sont attribués selon un système d'évaluation reconnu dans le canton de Berne.
-3 Les systèmes d'évaluation reconnus sont le BESA (Bewohnerinnen- Einstufungs- und
+2 Les soins requis sont attribués au moyen du système d'évaluation BESA (Bewohnerinnen-Einstufungs-
 
-Abrechnungssystem [Système de classification en degrés de soins et de décompte des prestations
-concernant les résidants]) et le RAI/RUG (Resident Assessment Instrument/Resource Utilization Group).
-La version 2.0 de ces deux systèmes est autorisée.
+und Abrechnungssystem [Système de classification en degrés de soins et de décompte des prestations
+concernant les résidants]) ou RAI/RUG (Resident Assessment Instrument/ Resource Utilization Group).
+3 Pour les personnes séjournant en permanence ou pour une longue durée dans un foyer ou dans un
+
+hôpital figurant sur la liste des hôpitaux et établissements médico-sociaux du canton de Berne, le degré de
+soins dans le cadre du système BESA est attribué au moyen du catalogue des prestations de 2005 et
+l'évaluation des ressources est effectuée avec le module 2.0 au moins. Le degré de soins dans le cadre du
+système RAI/RUG est attribué au moyen de la version Berne 2003. La version du logiciel doit être au
+moins la version 2.0.
 4 Le résultat de l'examen des soins requis permet, au moyen du tableau de l'annexe 1, de fixer le degré
 
 de soins selon le système central. Celui-ci est déterminant pour le calcul des prestations complémentaires.
-5 Les informations nécessaires au calcul des prestations complémentaires doivent être transcrites sur
+5 Les informations nécessaires au calcul des prestations complémentaires pour les personnes séjournant
 
-l'attestation de tarif reconnue par la Caisse de compensation du canton de Berne (CCB). Elles doivent être
-confirmées sur l'attestation de tarif par un membre du corps médical ainsi que par la direction du foyer ou
-de l'hôpital.
+en permanence ou pour une longue durée dans un foyer ou dans un hôpital figurant sur la liste des
+hôpitaux et établissements médico-sociaux du canton de Berne doivent être transcrites sur une attestation
+de tarif reconnue par la Caisse de compensation du canton de Berne (CCB). Elles doivent être confirmées
+sur l'attestation de tarif par un membre du corps médical ainsi que par la direction du foyer ou de l'hôpital.
+Art. 3a [Introduit le 26. 10. 2011]
+3. Foyers et hôpitaux figurant sur la liste des hôpitaux et établissements médico-sociaux d'un autre canton
+1 Les frais de séjour imputables maximaux pour les personnes séjournant en permanence ou pour une
+
+longue durée dans un foyer ou dans un hôpital figurant sur la liste des hôpitaux et établissements médicosociaux d'un autre canton (art. 2, lit. a) sont régis par l'article 3, alinéa 1.
+2 Pour les personnes séjournant en permanence ou pour une longue durée dans un foyer ou dans un
+
+hôpital figurant sur la liste des hôpitaux et établissements médico-sociaux d'un autre canton, les soins
+requis et le degré de soins sont attribués en vertu de l'article 3, alinéas 2 et 4.
+3 Les informations nécessaires au calcul des prestations complémentaires pour les personnes séjournant
+
+en permanence ou pour une longue durée dans un foyer ou dans un hôpital figurant sur la liste des
+hôpitaux et établissements médico-sociaux d'un autre canton doivent être transcrites sur une attestation
+de tarif reconnue par ce dernier. Elles doivent être confirmées sur l'attestation de tarif par les personnes
+que le canton en question aura désignées.
 Art. 4 [Teneur du 11. 8. 2010]
-3. Foyers et hôpitaux au sens de l'article 2, lettre b [Teneur du 11. 8. 2010]
+4. Foyers et hôpitaux au sens de l'article 2, lettre b [Teneur du 26. 10. 2011]
 1 Les personnes séjournant en permanence ou pour une longue durée dans un foyer ou un hôpital au
 
 sens de l'article 2, lettre b se voient accorder un montant maximal journalier de 135 francs.
@@ -122,7 +147,8 @@ sens de l'article 2, lettre b se voient accorder un montant maximal journalier d
 l'attestation de tarif reconnue par la Caisse de compensation du canton de Berne (CCB). Elles doivent être
 confirmées par la direction du foyer ou de l'hôpital.
 Art. 5 [Teneur du 11. 8. 2010]
-4. Foyers et hôpitaux au sens de l'article 2, lettre c [Teneur du 11. 8. 2010]
+
+5. Foyers au sens de l'article 2, lettre c [Teneur du 26. 10. 2011]
 Les personnes séjournant en permanence ou pour une longue durée dans un foyer ou un hôpital au sens
 de l'article 2, lettre c se voient accorder un montant maximal journalier de 135 francs.
 Art. 6
@@ -143,7 +169,6 @@ militaire n’est pas assimilé à une prise en charge par d’autres assurances
 Art. 8
 Montant des frais de maladie et d’invalidité à rembourser
 1. Principe
-
 Les frais de maladie et d’invalidité sont remboursés par année civile au maximum à concurrence des
 montants prévus par l’article 14, alinéas 3 à 5 LPC et l’article 19b de l’ordonnance du Conseil fédéral du
 15 janvier 1971 sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité (OPC
@@ -181,6 +206,7 @@ si les mesures indiquées du point de vue médical ne pouvaient être appliquée
 Art. 12
 Période déterminante pour le remboursement
 Les frais de maladie et d’invalidité sont remboursés pour l’année civile au cours de laquelle la facturation
+
 a été établie.
 Art. 13
 Examen du caractère économique et de l’opportunité des prestations
@@ -204,7 +230,6 @@ dépasser 3000 francs, un devis conforme aux positions du tarif AA/AM/AI doit ê
 Art. 15
 Aide, soins et tâches d’assistance à domicile
 1. Soins à domicile
-
 1 Sont considérées comme des soins toutes les prestations au sens de l’article 7, alinéa 2 de
 
 l’ordonnance du DFI du 29 septembre 1995 sur les prestations dans l’assurance obligatoire des soins en
@@ -251,6 +276,7 @@ Art. 17
 1 Les frais, dûment établis, inhérents à l’aide nécessaire ainsi qu’aux tâches d’assistance apportées dans
 
 la tenue du ménage sont remboursés.
+
 2 L’article 16, alinéa 2, régit le remboursement de frais découlant de prestations dispensées par des
 
 services publics ou reconnus d’utilité publique et l’article 16, alinéa 3 régit le remboursement de frais
@@ -282,7 +308,6 @@ engager aient été déterminés préalablement par un ou une spécialiste que l
 2 Si la personne engagée ne répond pas au profil déterminé, il n’est pas remboursé de frais.
 
 Art. 19
-
 Aide, soins et tâches d’assistance à des invalides séjournant dans des structures de jour
 1 Les frais d’aide, de soins et de tâches d’assistance afférents à des invalides séjournant dans un foyer de
 
@@ -329,6 +354,7 @@ Art. 21
 Régime alimentaire
 Les frais supplémentaires, dûment établis, occasionnés par un régime alimentaire médicalement
 nécessaire et prescrit par un médecin, sont considérés comme frais de maladie pour autant que la
+
 personne assurée ne vive pas dans un foyer ou dans un hôpital. Un montant annuel forfaitaire de 2100
 francs est remboursé.
 Art. 22
@@ -425,7 +451,6 @@ francs par année au plus.
 LAMal n’est pas remboursée.
 3. Organisation et procédure
 Art. 30
-
 Compétence et requête
 1 La Caisse de compensation du canton de Berne (CCB) est compétente pour fixer et verser les
 
@@ -466,6 +491,7 @@ Le remboursement de réductions de primes versées sur la base de l’ordonnance
 2000 sur l’assurance-maladie (OCAMal) [RSB 842.111.1] peut être compensé par des prestations
 complémentaires échues.
 3.a Remboursement des subventions d'investissement [Introduit le 11. 8. 2010]
+
 Art. 33a [Introduit le 11. 8. 2010]
 Remboursement volontaire
 1 Les foyers et les hôpitaux qui figurent sur la liste des hôpitaux et des établissements médico-sociaux
@@ -502,7 +528,6 @@ le remboursement doit être effectué jusqu'à la fin 2020 au plus tard.
 
 par l'Office fédéral du logement. Pour les années suivantes, le montant de l'intérêt moratoire est fixé selon
 le taux hypothécaire de référence du mois de mars de l'année précédente, augmenté d'un supplément. En
-
 2012, le supplément s'élève à 0,25 pour cent puis s'accroît pour chacune des années suivantes de 0,25
 pour cent. A partir de 2017, le supplément n'augmente plus.
 Art. 33b [Introduit le 11. 8. 2010]
@@ -553,6 +578,7 @@ tous les repas et le nettoyage de l'appartement sont compris dans la taxe.
 Art. 35
 Modification d’actes législatifs
 Les actes législatifs suivants sont modifiés:
+
 1. Ordonnance du 10 septembre 1980 sur l’aide au recouvrement et les avances de contributions
 d’entretien pour enfants: [RSB 213.221]
 2. Ordonnance du 18 décembre 2002 concernant le système d’information sur les données
@@ -681,6 +707,10 @@ a
 
 Cannes longues d'aveugles
 
+Retouches orthopédiques
+coûteuses aux chaussures de
+confection.
+
 b
 
 Chiens-guides pour aveugles
@@ -705,23 +735,6 @@ avec son entourage
 a
 
 Machines à écrire automatiques
-
-Retouches orthopédiques
-coûteuses aux chaussures de
-confection.
-
-S'il est établi que la personne
-assurée saura s'occuper d'un
-chien-guide et que, grâce à celuici, elle sera capable de se
-déplacer seule hors de son
-domicile.
-
-Lorsque la personne assurée est
-incapable de parler et d'écrire
-par suite de paralysie et ne peut
-établir des contacts avec son
-entourage qu'à l'aide de cet
-appareil.
 
 b
 
@@ -799,6 +812,20 @@ Potences
 
 Légende:
 *: Les frais d'achat sont remboursés.
+
+S'il est établi que la personne
+assurée saura s'occuper d'un
+chien-guide et que, grâce à celuici, elle sera capable de se
+déplacer seule hors de son
+domicile.
+
+Lorsque la personne assurée est
+incapable de parler et d'écrire
+par suite de paralysie et ne peut
+établir des contacts avec son
+entourage qu'à l'aide de cet
+appareil.
+
 Appendice
 16.9.2009 Oi
 ROB 09–108; en vigueur dès le 1. 1. 2010
@@ -809,3 +836,5 @@ ROB 09–141; en vigueur dès le 1. 1. 2010
 ROB 10–63; en vigueur dès le 1. 1. 2011
 8.12.2010 Oi
 ROB 11–3; en vigueur dès le 1. 1. 2011
+26.10.2011 Oi
+ROB 11–127; en vigueur dès le 1. 1. 2012
