@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.171.1"
 title: "Schulgeldverordnung"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/117075/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/117080/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21312"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 16 des Kindergartengesetzes vom 23. November 1983 [BSG 432.11], Artikel 58 des
 Volksschulgesetzes vom 19. März 1992 (VSG [BSG 432.210]) und Artikel 3 Absatz 3 und Artikel 8 des
 Gesetzes vom 29. Januar 2008 betreffend den Beitritt zur Interkantonalen Vereinbarung für Schulen mit
-spezifischstrukturierten Angeboten für Hochbegabte [BSG 439.38],
+spezifisch-strukturierten Angeboten für Hochbegabte [BSG 439.38],
 auf Antrag der Erziehungsdirektion,
 beschliesst:
 1. Allgemeine Bestimmungen
@@ -168,7 +168,15 @@ den französischsprachigen Kantonsteil,
 
 b
 
-das Amt für Kindergarten, Volksschule und Beratung in den übrigen Fällen.
+die Abteilung Mittelschulen des Mittelschul- und Berufsbildungsamts für bernische Schülerinnen
+und Schüler, welche einen dem gymnasialen Unterricht im 9. Schuljahr entsprechenden
+öffentlichen Ausbildungsgang oder einen öffentlichen oder privaten Ausbildungsgang für
+Hochbegabte besuchen wollen, [Fassung vom 21. 9. 2011]
+
+c
+
+das Amt für Kindergarten, Volksschule und Beratung in den übrigen Fällen. [Eingefügt am 21. 9.
+2011]
 
 Art. 13
 Höhe der Schulgeldbeiträge
@@ -212,7 +220,6 @@ oder ausländischen Schüler 30 Prozent des eingenommenen Betrags als Betriebsko
 Der Restbetrag wird als besondere Einnahme im Rahmen des Lastenausgleichs Lehrergehälter verbucht
 und der Schulortsgemeinde wird für diese Schülerin oder diesen Schüler kein Besoldungskostenanteil
 belastet.
-
 5. Übergangs- und Schlussbestimmungen
 Art. 16
 Schulbesuche ab dem 1. August 2008
@@ -240,3 +247,6 @@ Der Staatsschreiber: Nuspliger
 Anhang
 25.6.2008 V
 BAG 08–78, in Kraft am 1. 8. 2008
+Änderungen
+21.9.2011 V
+Mittelschulverordnung, BAG 11–108 (II.), in Kraft am 1. 1. 2012
