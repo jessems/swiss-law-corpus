@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.3"
 title: "Verzeichnis der solothurnischen Gemeinden"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/76505/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/76506/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15308"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 131.3
 Verzeichnis der solothurnischen
 Gemeinden
-Vom 28. Oktober 1997 (Stand 1. Januar 2011)
+Vom 28. Oktober 1997 (Stand 1. Januar 2012)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 47, 49, 51, 54 und 55 der Kantonsverfassung vom
@@ -102,7 +102,7 @@ Bezirk Wasseramt
 1.*
 Heinrichswil-Winistorf (ohne Bürgergemeinde Winistorf)
 2.*
-Steinhof
+…
 3.*
 Hersiwil
 Bezirk Gäu
@@ -894,7 +894,8 @@ Matzendorf, Mümliswil-Ramiswil, Welschenrohr)
 3.
 Schönenwerd-Niedergösgen
 (Schönenwerd,
-EppenbergWöschnau, Gretzenbach, Däniken, Walterswil-Rothacker, Niedergösgen, Obergösgen, Lostorf, Stüsslingen, Rohr, Obererlinsbach, Niedererlinsbach)
+Eppenberg-Wöschnau, Gretzenbach, Däniken, Walterswil-Rothacker,
+Niedergösgen, Obergösgen, Lostorf, Stüsslingen, Rohr, Obererlinsbach, Niedererlinsbach)
 4.*
 …
 5.*
@@ -994,13 +995,13 @@ Kleinlützel (Kleinlützel)
 
 § 7
 1
-Dieser Beschluss tritt rückwirkend auf den 1. Januar 1997 in Kraft und unterliegt dem fakultativen Referendum.
+Dieser Beschluss tritt rückwirkend auf den 1. Januar 1997 in Kraft und un terliegt dem fakultativen Referendum.
 Die Referendumsfrist ist am 19. Februar 1998 unbenutzt abgelaufen.
 
 13
 
 131.3
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 11.11.1998
 11.11.1998
@@ -1611,6 +1612,10 @@ Inkrafttreten
 01.01.2010
 01.01.2011
 
+02.11.2011
+
+01.01.2012
+
 16
 
 Element
@@ -1663,6 +1668,8 @@ Element
 § 3 Abs. 1, i), 6.
 § 2 Abs. 1, b),
 10.
+§ 1 Abs. 1, g),
+2.
 
 Änderung
 aufgehoben
@@ -1753,8 +1760,12 @@ aufgehoben
 
 -
 
+aufgehoben
+
+GS 2011, 46
+
 131.3
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 § 1 Abs. 1, a),
 3.
@@ -1790,6 +1801,8 @@ Element
 § 1 Abs. 1, g),
 2.
 § 1 Abs. 1, g),
+2.
+§ 1 Abs. 1, g),
 3.
 § 1 Abs. 1, h)
 § 1 Abs. 1, h),
@@ -1804,8 +1817,6 @@ Element
 10.
 § 2 Abs. 1, c), 3.
 § 2 Abs. 1, c), 7.
-§ 2 Abs. 1, c),
-11.
 
 Beschluss
 08.05.2001
@@ -1932,6 +1943,14 @@ eingefügt
 
 -
 
+02.11.2011
+
+01.01.2012
+
+aufgehoben
+
+GS 2011, 46
+
 11.03.2008
 
 01.01.2008
@@ -1983,13 +2002,10 @@ aufgehoben
 
 24.06.2009
 24.06.2009
-24.01.2006
 
 01.01.2010
 01.01.2010
-01.01.2006
 
-aufgehoben
 aufgehoben
 aufgehoben
 
@@ -1999,6 +2015,8 @@ aufgehoben
 
 131.3
 Element
+§ 2 Abs. 1, c),
+11.
 § 2 Abs. 1, c),
 15.
 § 2 Abs. 1, c),
@@ -2049,21 +2067,27 @@ Element
 15.
 § 3 Abs. 1, c),
 17.
-§ 3 Abs. 1, d),
-10.
 
 18
 
 Beschluss
-24.06.2009
+24.01.2006
 
 Inkrafttreten
-01.01.2010
+01.01.2006
 
 Änderung
 aufgehoben
 
 GS Fundstelle
+-
+
+24.06.2009
+
+01.01.2010
+
+aufgehoben
+
 -
 
 15.05.2007
@@ -2252,16 +2276,10 @@ aufgehoben
 
 -
 
-05.11.2003
-
-01.07.2003
-
-aufgehoben
-
--
-
 131.3
 Element
+§ 3 Abs. 1, d),
+10.
 § 3 Abs. 1, d),
 11.
 § 3 Abs. 1, d),
@@ -2313,15 +2331,23 @@ Element
 7.
 
 Beschluss
-11.03.2008
+05.11.2003
 
 Inkrafttreten
-01.01.2008
+01.07.2003
 
 Änderung
 aufgehoben
 
 GS Fundstelle
+-
+
+11.03.2008
+
+01.01.2008
+
+aufgehoben
+
 -
 
 15.05.2007
