@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/123"
 title: "Bundespersonalgesetz vom 24. März 2000 (BPG)"
 short: "BPG"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-123-20110101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-123-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundespersonalgesetz
 172.220.1
 
 (BPG)
-vom 24. März 2000 (Stand am 1. Januar 2011)
+vom 24. März 2000 (Stand am 1. Januar 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 173 Absatz 2 der Bundesverfassung1,
@@ -508,8 +508,7 @@ den.
 
 a.
 
-in den ersten zwei Monaten auf Ende der auf die Kündigung folgenden
-Woche;
+in den ersten zwei Monaten auf Ende der auf die Kündigung folgenden Woche;
 
 b.
 
@@ -570,19 +569,17 @@ mangelnde Bereitschaft zur Verrichtung zumutbarer anderer Arbeit;
 
 e.
 
-schwer wiegende wirtschaftliche oder betriebliche Gründe, sofern der
-Arbeitgeber der betroffenen Person keine zumutbare andere Arbeit anbieten
+schwer wiegende wirtschaftliche oder betriebliche Gründe, sofern der Arbeitgeber der betroffenen Person keine zumutbare andere Arbeit anbieten
 kann;
 
 f.
 
 der Wegfall einer gesetzlichen oder vertraglichen Anstellungsbedingung.
 
-7 Als
+7 Als Grund für die fristlose Kündigung durch die Vertragsparteien gilt jeder Um-
 
-Grund für die fristlose Kündigung durch die Vertragsparteien gilt jeder
-Umstand, bei dessen Vorhandensein der kündigenden Partei nach Treu und Glauben
-die Fortsetzung des Arbeitsverhältnisses nicht mehr zugemutet werden darf.
+stand, bei dessen Vorhandensein der kündigenden Partei nach Treu und Glauben die
+Fortsetzung des Arbeitsverhältnisses nicht mehr zugemutet werden darf.
 Art. 13
 
 Formvorschriften
@@ -938,9 +935,11 @@ Versicherungsverhältnisse werden durch vorsorgliche Massnahmen nicht berührt.
 
 fene Person wieder in ihre Rechte eingesetzt. Zurückbehaltene Beträge auf dem
 Lohn und auf weiteren Leistungen werden ausbezahlt.
+
+3a. Abschnitt: Datenbearbeitung31
 Art. 27
 
-Datenbearbeitung
+Grundsätze32
 
 1 Der Arbeitgeber bearbeitet die für die Personal- und Lohnbewirtschaftung notwen-
 
@@ -948,7 +947,7 @@ digen Personendaten.
 2 Die
 
 Ausführungsbestimmungen regeln im Rahmen des Bundesgesetzes vom
-19. Juni 199231 über den Datenschutz:
+19. Juni 199233 über den Datenschutz:
 a.
 
 die Voraussetzungen und die Zuständigkeit für die Bearbeitung besonders
@@ -969,6 +968,314 @@ die Datensicherheit; sie können den Datenzugriff im Abrufverfahren vorsehen.
 3 Die zuständigen Stellen dürfen Personendaten an Dritte nur weitergeben, wenn
 
 dafür eine rechtliche Grundlage besteht oder die betroffene Person der Datenweitergabe schriftlich zugestimmt hat.
+31
+32
+33
+
+Eingefügt durch Ziff. I 1 des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5583; BBl 2010 7059).
+Fassung gemäss Ziff. I 1 des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5583; BBl 2010 7059).
+SR 235.1
+
+13
+
+172.220.1
+Art. 27a34
+
+Bundespersonal
+
+Personalinformationssystem
+
+1 Das Eidgenössische Finanzdepartement (EFD) betreibt für die Bundesverwaltung
+
+ein Personalinformationssystem. Dieses dient der Erfüllung der Aufgaben nach
+diesem Gesetz, insbesondere:
+a.
+
+der zentralen Verwaltung der Personendaten über die Angestellten der Bundesverwaltung und der Bewirtschaftung dieser Daten durch die Verwaltungseinheiten;
+
+b.
+
+der Bearbeitung der Lohndaten und der Durchführung von Evaluationen,
+Budgetsimulationen und Personalkostenplanungen;
+
+c.
+
+der Integration der Datenverwaltung in das System für das Finanz- und
+Rechnungswesen;
+
+d.
+
+der Verwaltung von für die Kaderförderung und Managemententwicklung
+relevanten Daten.
+
+2 Die Daten nach Absatz 1 Buchstabe d werden im Einvernehmen mit der angestell-
+
+ten Person verwaltet.
+3 Im Personalinformationssystem können folgende besonders schützenswerte Perso-
+
+nendaten der Angestellten bearbeitet werden:
+a.
+
+Staatsangehörigkeit;
+
+b.
+
+medizinisch bedingte Pensionierung;
+
+c.
+
+Elternurlaub;
+
+d.
+
+Reduktion der Erwerbsfähigkeit;
+
+e.
+
+Beurteilungsstufe, gestützt auf die Leistungsbeurteilung;
+
+f.
+
+Verhaltens- und Fachkompetenzen;
+
+g.
+
+Daten zur Personalentwicklung, insbesondere zur Kaderförderung, Managemententwicklung und Potenzialerfassung;
+
+h.
+
+Lohnpfändung.
+
+4 Jede Verwaltungseinheit erfasst die Daten über ihre Angestellten. Sie ist verant-
+
+wortlich für den Schutz dieser Daten.
+5 Die Personaldienste, die Fachdienstleistungszentren Personal, die Finanzdienste
+
+und die für den technischen Support verantwortlichen Dienststellen erhalten Zugriff
+auf das Personalinformationssystem, soweit es für die Erfüllung ihrer Aufgaben
+notwendig ist.
+6 Der Bundesrat erlässt Ausführungsbestimmungen über:
+
+a.
+
+34
+
+14
+
+die Organisation und den Betrieb des Personalinformationssystems;
+
+Eingefügt durch Ziff. I 1 des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5583; BBl 2010 7059).
+
+Gesetz
+
+172.220.1
+
+b.
+
+die Bearbeitung der Daten, insbesondere die Beschaffung, Aufbewahrung,
+Bekanntgabe, Archivierung und Vernichtung;
+
+c.
+
+die Berechtigungen zur Datenbearbeitung;
+
+d.
+
+die Datenkataloge;
+
+e.
+
+die Datensicherheit und den Datenschutz;
+
+f.
+
+die Bekanntgabe von nicht besonders schützenswerten Daten aus dem Personalinformationssystem an Organisationen und Personen ausserhalb der
+Bundesverwaltung im Abrufverfahren.
+
+Art. 27b35
+
+Bewerbungsdossier
+
+1 Stellenbewerberinnen und -bewerber können ihr Bewerbungsdossier in Papierform
+
+oder in elektronischer Form einreichen.
+2 Der Arbeitgeber kann in Papierform eingereichte Bewerbungsdossiers einlesen.
+3 Das ausdrückliche Einverständnis der Bewerberinnen und Bewerber ist erforder-
+
+lich für:
+a.
+
+die Durchführung von Persönlichkeitstests;
+
+b.
+
+das Einholen von Referenzen;
+
+c.
+
+das Einholen von grafologischen Gutachten.
+
+4 Nur die Personaldienste, die Fachdienstleistungszentren Personal und die für die
+
+Auswahl verantwortlichen Personen haben Zugriff auf die Bewerbungsdossiers. Sie
+können die Bewerbungsdossiers in einem Informationssystem bearbeiten, wenn
+diese vor dem Zugriff unberechtigter Dritter geschützt sind.
+5 Der Arbeitgeber oder die zuständige Verwaltungseinheit ist verantwortlich für den
+
+Schutz der Daten und die Sicherheit des Informationssystems; vorbehalten ist die
+Verantwortung der Departemente, deren Fachdienstleistungszentren Personal
+Zugriff auf Bewerbungsdossiers haben.
+6 Am Ende des Bewerbungsverfahrens werden die Daten der Bewerberinnen und
+
+Bewerber, die angestellt werden, in das Personalinformationssystem nach Artikel
+27a übertragen.
+7 Den
+
+abgewiesenen Bewerberinnen und Bewerbern werden die in Papierform
+eingereichten Bewerbungsdossiers zurückgesendet. Die übrigen Daten werden, mit
+Ausnahme des Bewerbungsschreibens, innert drei Monaten vernichtet. Besondere
+Vereinbarungen mit den Stellenbewerberinnen und Stellenbewerbern bleiben vorbehalten. Die Aufbewahrungsfrist eines Dossiers kann verlängert werden, wenn dieses
+für die Behandlung von Beschwerden nach Artikel 13 Absatz 2 des Gleichstellungsgesetzes vom 24. März 199536 benötigt wird.
+
+35
+36
+
+Eingefügt durch Ziff. I 1 des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5583; BBl 2010 7059).
+SR 151.1
+
+15
+
+172.220.1
+Art. 27c37
+
+Bundespersonal
+
+Personaldossier
+
+1 Das Personaldossier kann folgende besonders schützenswerte Personendaten ent-
+
+halten:
+a.
+
+die Daten nach Artikel 27b;
+
+b.
+
+Arztzeugnisse;
+
+c.
+
+Schlussfolgerungen aus ärztlichen Feststellungen des ärztlichen Dienstes;
+
+d.
+
+Dauer der Absenzen infolge Krankheit und Unfall;
+
+e.
+
+Leistungsbeurteilungen und Zielvereinbarungen sowie die auf einer Beurteilung beruhenden Entscheide;
+
+f.
+
+Verhaltens- und Fachkompetenzen;
+
+g.
+
+Ergebnisse von Persönlichkeitstests und Potenzialbeurteilungen;
+
+h.
+
+öffentliche Ämter und Nebenbeschäftigungen;
+
+i.
+
+Verfahrensakten und Entscheide betreffend Disziplinaruntersuchungen;
+
+j.
+
+Beschlüsse betreffend Lohnpfändungen;
+
+k.
+
+IV-Anmeldungen und Unfallmeldungen;
+
+l.
+
+Entscheide der IV-Stelle, der SUVA und der Militärversicherung;
+
+m. Daten nach Artikel 3 des Bundesgesetzes vom 24. März 200038 über die Bearbeitung von Personendaten im Eidgenössischen Departement für auswärtige Angelegenheiten;
+n.
+
+Religionszugehörigkeit der versetzungspflichtigen Angestellten des Eidgenössischen Departements für auswärtige Angelegenheiten;
+
+o.
+
+Verfügungen der Fachstelle für Personensicherheitsprüfung;
+
+p.
+
+Auszüge aus Gerichtsurteilen zwecks Festlegung der Anspruchsberechtigung für Familienzulagen;
+
+q.
+
+Arbeitszeugnisse.
+
+2 Der Arbeitgeber kann in Papierform eingereichte Bewerbungsdossiers einlesen.
+3 Nur die Personaldienste, die Fachdienstleistungszentren Personal und die verant-
+
+wortlichen Vorgesetzten haben Zugriff auf die Personaldossiers, soweit es für die
+Erfüllung ihrer Aufgaben notwendig ist. Sie können die Personaldossiers in einem
+Informationssystem bearbeiten, wenn diese vor einem Zugriff unberechtigter Dritter
+geschützt sind.
+4 Der Arbeitgeber oder die zuständige Verwaltungseinheit ist verantwortlich für den
+
+Schutz der Daten und die Sicherheit des Informationssystems; vorbehalten ist die
+Verantwortung der Departemente, deren Fachdienstleistungszentren Personal
+Zugriff auf die Personaldossiers haben.
+37
+38
+
+16
+
+Eingefügt durch Ziff. I 1 des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5583; BBl 2010 7059).
+SR 235.2
+
+172.220.1
+
+Gesetz
+
+5 Leistungsbeurteilungen sowie gestützt darauf gefällte Entscheide dürfen während
+
+höchstens zehn Jahren aufbewahrt werden. Nach Ablauf dieser Frist werden diese
+Dokumente vernichtet.
+6 Ausnahmsweise dürfen diese Dokumente länger aufbewahrt werden, soweit Strei-
+
+tigkeiten aus dem Arbeitsverhältnis es rechtfertigen. In diesen Fällen werden sie
+spätestens nach Abschluss des Verfahrens vernichtet.
+7 Die Ausführungsbestimmungen regeln:
+
+a.
+
+die Organisation und den Betrieb des Informationssystems;
+
+b.
+
+die Datenkataloge;
+
+c.
+
+die technischen und organisatorischen Schutzmassnahmen zur Verhinderung
+der Bearbeitung von Personendaten durch unberechtigte Dritte;
+
+d.
+
+die Aufbewahrung und Vernichtung der Daten mit Ausnahme der Leistungsbeurteilungen.
+
 Art. 28
 
 Gesundheitsdaten
@@ -976,17 +1283,6 @@ Gesundheitsdaten
 1 Der zuständige ärztliche Dienst behandelt die Personendaten über die Gesundheit
 
 vertraulich; er bewahrt die diesbezüglichen Akten auf.
-
-31
-
-SR 235.1
-
-13
-
-172.220.1
-
-Bundespersonal
-
 2 Er darf den interessierten Stellen über die Schlussfolgerungen aus ärztlichen Fest-
 
 stellungen nur so weit Auskunft erteilen, als das für die Beurteilung der Anstellungs-, Versicherungs- oder Arbeitstauglichkeit von Bewerberinnen und Bewerbern
@@ -1006,8 +1302,7 @@ der Geheimhaltung hat; oder
 
 b.
 
-diese den Arbeitgeber in der Durchführung seiner Aufgaben wesentlich
-beeinträchtigen würde; oder
+diese den Arbeitgeber in der Durchführung seiner Aufgaben wesentlich beeinträchtigen würde; oder
 
 c.
 
@@ -1024,9 +1319,13 @@ Ausführungsbestimmungen regeln die Leistungen der Arbeitgeber an die
 Angestellten bei Arbeitsverhinderung wegen Krankheit, Unfall, Invalidität, Militär-,
 Zivilschutz- und Zivildienst sowie bei Mutterschaft.
 
-2 Sie regeln die Leistungen an die Hinterbliebenen beim Tod der angestellten Per-
+17
 
-son.
+172.220.1
+
+Bundespersonal
+
+2 Sie regeln die Leistungen an die Hinterbliebenen beim Tod der angestellten Person.
 3 Sie regeln ferner die Anrechnung der Leistungen obligatorischer in- und auslän-
 
 discher Sozialversicherungen an den Lohn und weitere Leistungen.
@@ -1042,19 +1341,7 @@ haften, tritt der Arbeitgeber im Zeitpunkt des Ereignisses bis zur Höhe seiner 
 Partnerin oder den eingetragenen Partner der angestellten Person, ihre Verwandten
 in auf- und absteigender Linie oder mit ihr in häuslicher Gemeinschaft lebende
 Personen nur zu, wenn sie die Arbeitsverhinderung absichtlich oder grobfahrlässig
-herbeigeführt haben.32
-
-32
-
-14
-
-Fassung gemäss Anhang Ziff. 6 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
-seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-
-172.220.1
-
-Gesetz
-
+herbeigeführt haben.39
 Art. 31
 
 Sozialmassnahmen und Sozialleistungen
@@ -1062,7 +1349,7 @@ Sozialmassnahmen und Sozialleistungen
 1 Der Bundesrat regelt die Leistungen, die den Angestellten für den Unterhalt ihrer
 
 Kinder in Ergänzung zu den Familienzulagen nach den Familienzulagenordnungen
-der Kantone ausgerichtet werden.33
+der Kantone ausgerichtet werden.40
 2 Die Ausführungsbestimmungen können Massnahmen vorsehen, welche die Kin-
 
 derbetreuung erleichtern. Sie können zu Gunsten von Angestellten, die abhängige
@@ -1084,12 +1371,23 @@ Art. 32
 Weitere Massnahmen und Leistungen
 
 Die Ausführungsbestimmungen können zusätzlich vorsehen:
-
-33
-
 a.
 
+39
+40
+
+18
+
 Massnahmen und Leistungen zur Gewinnung, zur Erhaltung und zur Auszeichnung von Personal;
+
+Fassung gemäss Anhang Ziff. 6 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+Fassung gemäss Anhang Ziff. 1 des Familienzulagengesetzes vom 24. März 2006,
+in Kraft seit 1. Jan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784, 2004 6887 6941).
+
+172.220.1
+
+Gesetz
 
 b.
 
@@ -1116,16 +1414,7 @@ g.
 
 Vergünstigungen auf Leistungen und Erzeugnissen des Bundes.
 
-Fassung gemäss Anhang Ziff. 1 des Familienzulagengesetzes vom 24. März 2006,
-in Kraft seit 1. Jan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784, 2004 6887 6941).
-
-15
-
-172.220.1
-
-Bundespersonal
-
-4b. Abschnitt:34 Berufliche Vorsorge
+4b. Abschnitt:41 Berufliche Vorsorge
 Art. 32a
 
 Versichertes Personal
@@ -1133,7 +1422,7 @@ Versichertes Personal
 1 Angestellte der Verwaltungseinheiten nach Artikel 2 Absatz 1 Buchstaben a, b und
 
 e–h sind bei PUBLICA gegen die wirtschaftlichen Folgen von Alter, Invalidität und
-Tod versichert.35
+Tod versichert.42
 2 Verwaltungseinheiten der dezentralen Bundesverwaltung mit eigener Rechtsper-
 
 sönlichkeit und eigener Rechnung, die gestützt auf ein Spezialgesetz ein von diesem
@@ -1146,38 +1435,21 @@ Art. 32b
 
 Arbeitgeber
 
-1 Der Bundesrat gilt als Arbeitgeber im Sinne des PUBLICA-Gesetzes vom 20. De-
+1 Der
 
-zember 200636 für die Angestellten nach Artikel 32a; Absatz 2 ist vorbehalten.
+Bundesrat gilt als Arbeitgeber im Sinne des PUBLICA-Gesetzes vom
+20. Dezember 200643 für die Angestellten nach Artikel 32a; Absatz 2 ist vorbehalten.
 2 Die Verwaltungseinheiten der dezentralen Bundesverwaltung mit eigener Rechts-
 
 persönlichkeit und eigener Rechnung sind Arbeitgeber für ihre Angestellten.
 3 Der Bundesrat bestimmt die Arbeitgebervertreter und Arbeitgebervertreterinnen
 
 des Vorsorgewerks Bund (Art. 32d Abs. 2) in der Kassenkommission.
-Art. 32c
 
-Anschluss an PUBLICA
+41
 
-1 Der
-
-Anschluss der Arbeitgeber an PUBLICA nach Artikel 4 Absatz 1 des
-PUBLICA-Gesetzes vom 20. Dezember 200637 erfolgt über einen öffentlichrechtlichen Anschlussvertrag. Für den Bundesrat erfolgt die Vertragsunterzeichnung
-durch das Eidgenössische Finanzdepartement (EFD).
-2 Die Vorsorgereglemente bilden Bestandteil des Anschlussvertrages.
-3 Der Abschluss und die Änderung des Anschlussvertrages bedarf der Mitwirkung
-
-und der Zustimmung des paritätischen Organs. Anschlussverträge von anderen
-Arbeitgebern als dem Bundesrat bedürfen zu ihrer Rechtsverbindlichkeit zudem der
-Genehmigung durch den Bundesrat.
-
-34
-
-35
-36
-37
-
-16
+42
+43
 
 Eingefügt durch Anhang des PUBLICA-Gesetzes vom 20. Dez. 2006, in Kraft seit
 1. Mai 2008 für Art. 32e Abs. 3 und 1. Juli 2008 für die übrigen Bestimmungen
@@ -1185,12 +1457,27 @@ Eingefügt durch Anhang des PUBLICA-Gesetzes vom 20. Dez. 2006, in Kraft seit
 Fassung gemäss Anhang Ziff. II 4 des Strafbehördenorganisationsgesetzes vom
 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 SR 172.222.1
-SR 172.222.1
+
+19
 
 172.220.1
+Art. 32c
 
-Gesetz
+Bundespersonal
 
+Anschluss an PUBLICA
+
+1 Der
+
+Anschluss der Arbeitgeber an PUBLICA nach Artikel 4 Absatz 1 des
+PUBLICA-Gesetzes vom 20. Dezember 200644 erfolgt über einen öffentlichrechtlichen Anschlussvertrag. Für den Bundesrat erfolgt die Vertragsunterzeichnung
+durch das Eidgenössische Finanzdepartement (EFD).
+2 Die Vorsorgereglemente bilden Bestandteil des Anschlussvertrages.
+3 Der Abschluss und die Änderung des Anschlussvertrages bedarf der Mitwirkung
+
+und der Zustimmung des paritätischen Organs. Anschlussverträge von anderen
+Arbeitgebern als dem Bundesrat bedürfen zu ihrer Rechtsverbindlichkeit zudem der
+Genehmigung durch den Bundesrat.
 Art. 32d
 
 Vorsorgewerke
@@ -1223,6 +1510,17 @@ dem Anteil des einzelnen Arbeitgebers am gesamten Deckungskapital des Vorsorgewe
 
 werke in einer Verordnung. Er kann den nicht zum Vorsorgewerk Bund gehörenden
 Arbeitgebern diese Befugnis übertragen.
+
+44
+
+20
+
+SR 172.222.1
+
+172.220.1
+
+Gesetz
+
 Art. 32f
 
 Auflösung von Anschlussverträgen, Austritt
@@ -1246,12 +1544,7 @@ vorhandene Vermögen gedeckten finanziellen Nachteil aus.
 4 Der Bund kann die Finanzierung dieser Pflichten übernehmen, wenn der Bundesrat
 
 zuvor Arbeitgeber war und ein Gesetz nicht etwas anderes vorsieht.
-17
-
-172.220.1
 Art. 32g
-
-Bundespersonal
 
 Finanzierung der Vorsorge
 
@@ -1268,7 +1561,7 @@ Vorsorgewerke fest.
 gestaffelt.
 4 Die Vorsorgereglemente können im Rahmen von Artikel 66 Absatz 1 des Bundes-
 
-gesetzes vom 25. Juni 198238 über die Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) und Artikel 331 Absatz 3 OR39 Abweichungen von der paritätischen
+gesetzes vom 25. Juni 198245 über die Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) und Artikel 331 Absatz 3 OR46 Abweichungen von der paritätischen
 Finanzierung vorsehen, namentlich bei der Finanzierung der Risikoleistungen und
 der Altersleistungen für besondere Personalkategorien.
 5 Als versicherbarer Lohn gelten der AHV-pflichtige Lohn und die Zuschläge nach
@@ -1276,12 +1569,22 @@ der Altersleistungen für besondere Personalkategorien.
 Artikel 15. Nicht zum versicherbaren Lohn gehören der Ersatz von Auslagen und
 Abgeltungen für Leistungen wie Mehrarbeit und Überzeit, Pikett-, Nacht- oder
 Schichtarbeit.
-6 Die
 
-Festlegung des koordinierten Lohnes erfolgt unter Berücksichtigung des
-Beschäftigungsgrades der angestellten Person. Der Koordinationsbetrag kann als
-Prozentsatz des AHV-pflichtigen Lohnes festgelegt werden.
+45
+46
 
+SR 831.40
+SR 220
+
+21
+
+172.220.1
+
+Bundespersonal
+
+6 Die Festlegung des koordinierten Lohnes erfolgt unter Berücksichtigung des Be-
+
+schäftigungsgrades der angestellten Person. Der Koordinationsbetrag kann als Prozentsatz des AHV-pflichtigen Lohnes festgelegt werden.
 7 Der versicherte Verdienst entspricht dem versicherbaren Jahreslohn, vermindert
 
 um den Koordinationsbetrag.
@@ -1299,25 +1602,10 @@ Altersvorsorge
 1 Die Beitragspflicht für die Altersvorsorge im Beitragsprimat beginnt am 1. Januar
 
 nach dem vollendeten 21. Altersjahr und dauert bis zum Ende der Beitragspflicht
-gemäss AHVG40.
+gemäss AHVG47.
 2 Die Vorsorgereglemente können bestimmen, dass die Beiträge an die Altersvor-
 
 sorge bis zum 70. Altersjahr rentenbildend sind.
-
-38
-39
-40
-
-18
-
-SR 831.40
-SR 220
-SR 831.10
-
-172.220.1
-
-Gesetz
-
 3 Beendet die versicherte Person zwischen dem vollendeten 60. und 70. Altersjahr
 
 das Arbeitsverhältnis oder reduziert sie den Beschäftigungsgrad, so kann sie die
@@ -1335,22 +1623,35 @@ Vorsorge für Invalidität und Tod
 dem vollendeten 17. Altersjahr.
 2 Invalidenleistungen werden ausgerichtet, wenn die versicherte Person nach Arti-
 
-kel 23 BVG41 anspruchsberechtigt wird und die Lohnzahlungen des Arbeitgebers
+kel 23 BVG48 anspruchsberechtigt wird und die Lohnzahlungen des Arbeitgebers
 durch Beendigung des Anstellungsverhältnisses beziehungsweise die sie ersetzenden
 Versicherungsleistungen aufhören. Sofern der Arbeitgeber die volle Finanzierung
 übernimmt, richtet PUBLICA Invalidenrenten aus, wenn gemäss medizinischer
 Untersuchung lediglich eine Berufsinvalidität vorliegt und die Wiedereingliederung
 erfolglos bleibt.
+
+47
+48
+
+22
+
+SR 831.10
+SR 831.40
+
+172.220.1
+
+Gesetz
+
 3 Die Leistungen bei Invalidität und Tod basieren auf dem projizierten Altersgut-
 
-haben, das bis zum Ende der Beitragspflicht gemäss AHVG42 erworben werden
+haben, das bis zum Ende der Beitragspflicht gemäss AHVG49 erworben werden
 kann. Die Projektion dieses Guthabens erfolgt mit einem Realzins von 1,5 Prozent.
 Die Anschlussverträge können höhere Zinssätze vorsehen.
 Art. 32k
 
 Überbrückungsrente und Zusatzleistungen des Arbeitgebers
 
-1 Bei Pensionierungen vor dem Ende der Beitragspflicht gemäss AHVG43 sehen die
+1 Bei Pensionierungen vor dem Ende der Beitragspflicht gemäss AHVG50 sehen die
 
 Vorsorgereglemente eine Überbrückungsrente zur Altersrente vor.
 2 Die Überbrückungsrente wird durch den Arbeitgeber und die versicherte Person im
@@ -1361,21 +1662,7 @@ Gunsten der versicherten Person bei besonderen Personalkategorien oder aus sozia
 
 lichen Rücktrittsalter im Dienst bleiben können, eine befristete, vom Arbeitgeber
 finanzierte und ausbezahlte Zusatzleistung zu den Leistungen von PUBLICA vorsehen.
-
-41
-42
-43
-
-SR 831.40
-SR 831.10
-SR 831.10
-
-19
-
-172.220.1
 Art. 32l
-
-Bundespersonal
 
 Anpassung der Renten an die Teuerung aus Vermögenserträgen
 von PUBLICA
@@ -1391,7 +1678,7 @@ geber. Er hat keine Auswirkungen auf die ehemaligen Bundesangestellten, die im
 Zeitpunkt der Anpassung ihre Rente von einer anderen Vorsorgeeinrichtung als
 PUBLICA oder von einem anderen zu PUBLICA gehörenden Vorsorgewerk beziehen. Ebenfalls keine Auswirkungen hat der Entscheid auf die Rentnerinnen und
 Rentner, die einem geschlossenen Rentnerbestand angehören (Art. 23 Abs. 2 zweiter
-Satz PUBLICA-Gesetz vom 20. Dez. 200644), solange diese Rentnerinnen und Rentner nicht nach Artikel 24 Absatz 4 des PUBLICA-Gesetzes vom 20. Dezember 2006
+Satz PUBLICA-Gesetz vom 20. Dez. 200651), solange diese Rentnerinnen und Rentner nicht nach Artikel 24 Absatz 4 des PUBLICA-Gesetzes vom 20. Dezember 2006
 in das Vorsorgewerk Bund überführt worden sind.
 Art. 32m
 
@@ -1402,6 +1689,21 @@ durch die Arbeitgeber
 
 gende Anpassung der Renten an die Teuerung, so können die Arbeitgeber auf
 den Renten ihrer ehemaligen Angestellten eine angemessene ausserordentliche
+
+49
+50
+51
+
+SR 831.10
+SR 831.10
+SR 172.222.1
+
+23
+
+172.220.1
+
+Bundespersonal
+
 Teuerungsanpassung beschliessen. Für die zum Vorsorgewerk Bund gehörenden
 Arbeitgeber entscheidet der Bundesrat.
 2 Der Beschluss der Arbeitgeber nach Absatz 1 hat keine Auswirkungen:
@@ -1411,39 +1713,21 @@ a.
 auf die ehemaligen Bundesangestellten, die im Zeitpunkt der ausserordentlichen Anpassung ihre Rente von einer anderen Vorsorgeeinrichtung als
 PUBLICA oder von einem anderen zu PUBLICA gehörenden Vorsorgewerk
 beziehen oder die innerhalb eines gemeinschaftlichen Vorsorgewerks nach
-Artikel 32d Absätze 1 und 2 einem anderen PUBLICA angeschlossenen
-Arbeitgeber zugeordnet sind; und
+Artikel 32d Absätze 1 und 2 einem anderen PUBLICA angeschlossenen Arbeitgeber zugeordnet sind; und
 
 b.
 
 auf die Rentnerinnen und Rentner, die einem geschlossenen Rentnerbestand
 angehören (Art. 23 Abs. 2 zweiter Satz PUBLICA-Gesetz vom 20. Dez.
-200645).
+200652).
 
 3 Die Arbeitgeber vergüten PUBLICA das zur Finanzierung der ausserordentlichen
 
 Teuerungsanpassung erforderliche Deckungskapital.
 4 Keinen Anspruch auf die ausserordentliche Teuerungsanpassung haben Renten-
 
-beziehende, die ihre Mitgliedschaft freiwillig weitergeführt (Art. 6 Abs. 3 PKBStatuten vom 24. Aug. 199446 und Art. 10 der V vom 25. April 200147 über die
+beziehende, die ihre Mitgliedschaft freiwillig weitergeführt (Art. 6 Abs. 3 PKBStatuten vom 24. Aug. 199453 und Art. 10 der V vom 25. April 200154 über die
 Versicherung im Kernplan der Pensionskasse des Bundes, PKBV 1) oder die den
-44
-45
-46
-47
-
-20
-
-SR 172.222.1
-SR 172.222.1
-[AS 1995 533 3705, 1999 2451. AS 2004 301 Art. 1]
-[AS 2001 2327, 2002 2667, 2003 1290, 2004 5011, 2006 4705 Ziff. II 13 5631,
-2007 2871 Anhang Ziff. II 3. AS 2008 2181 Ziff. I 2]
-
-172.220.1
-
-Gesetz
-
 wegfallenden versicherten Verdienst nach einer Herabsetzung des Lohnes wegen
 Reduktion des Beschäftigungsgrades oder wegen veränderter dienstlicher Beanspruchung freiwillig beibehalten haben (Art. 25 Abs. 2 und 3 PKB-Statuten und Art. 71
 Abs. 2–4 PKBV 1).
@@ -1454,6 +1738,12 @@ Art. 33
 
 umfassend über alle wichtigen Personalangelegenheiten.
 2 Sie konsultieren das Personal und seine Organisationen insbesondere:
+
+52
+53
+54
+
+24
 
 a.
 
@@ -1473,9 +1763,18 @@ d.
 vor der Übertragung von Teilen der Verwaltung oder eines Betriebes oder
 Betriebsteils auf einen Dritten;
 
+SR 172.222.1
+[AS 1995 533 3705, 1999 2451. AS 2004 301 Art. 1]
+[AS 2001 2327, 2002 2667, 2003 1290, 2004 5011, 2006 4705 Ziff. II 13 5631,
+2007 2871 Anhang Ziff. II 3. AS 2008 2181 Ziff. I 2]
+
+Gesetz
+
+172.220.1
+
 e.
 
-im Zusammenhang mit Fragen der Arbeitssicherheit und der Gesundheitsvorsorge nach Artikel 6 Absatz 3 des Arbeitsgesetzes vom 13. März 196448.
+im Zusammenhang mit Fragen der Arbeitssicherheit und der Gesundheitsvorsorge nach Artikel 6 Absatz 3 des Arbeitsgesetzes vom 13. März 196455.
 
 3 Sie führen mit den Organisationen des Personals Verhandlungen.
 4 Die Ausführungsbestimmungen regeln die Mitwirkung des Personals und seiner
@@ -1501,23 +1800,12 @@ Interne Beschwerde
 1 Verfügungen des Arbeitgebers unterliegen der Beschwerde an die in den Ausfüh-
 
 rungsbestimmungen bezeichnete interne Beschwerdeinstanz.
-
-48
-
-SR 822.11
-
-21
-
-172.220.1
-
-Bundespersonal
-
 2 Ausgenommen sind erstinstanzliche Verfügungen des Bundesrates und der Depar-
 
 temente sowie Verfügungen der Verwaltungsdelegation und des Generalsekretärs
 oder der Generalsekretärin der Bundesversammlung. Der Bundesrat kann durch
 Verordnung weitere erstinstanzliche Verfügungen ausnehmen.
-Art. 3649
+Art. 3656
 
 Richterliche Beschwerdeinstanzen
 
@@ -1532,8 +1820,24 @@ Bundesverwaltungsgericht angefochten werden.
 betreffen, beurteilt eine Rekurskommission bestehend aus den Präsidenten oder
 Präsidentinnen der Verwaltungsgerichte der Kantone Waadt, Luzern und Tessin. Im
 Verhinderungsfall kommen die Regeln zur Anwendung, die für das Verwaltungsgericht gelten, an dem das betroffene Mitglied arbeitet. Das Verfahren richtet sich
-nach dem Verwaltungsgerichtsgesetz vom 17. Juni 200550. Die Kommission wird
+nach dem Verwaltungsgerichtsgesetz vom 17. Juni 200557. Die Kommission wird
 vom Mitglied präsidiert, dessen Arbeitssprache die Sprache des Verfahrens ist.
+
+55
+56
+57
+
+SR 822.11
+Fassung gemäss Anhang Ziff. 12 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+SR 173.32
+
+25
+
+172.220.1
+
+Bundespersonal
+
 3 Beschwerden
 
 gegen Verfügungen, die ein Arbeitsverhältnis beim Bundesstrafgericht betreffen, beurteilt das Bundesverwaltungsgericht.
@@ -1541,13 +1845,12 @@ gegen Verfügungen, die ein Arbeitsverhältnis beim Bundesstrafgericht betreffen
 4 Beschwerden gegen Verfügungen, die ein Arbeitsverhältnis beim Bundesverwal-
 
 tungsgericht betreffen, beurteilt das Bundesstrafgericht.
-Art. 36a51
+Art. 36a58
 
 Streitigkeiten über leistungsabhängige Lohnanteile
 
 In Streitigkeiten über leistungsabhängige Lohnanteile ist die Beschwerde an eine
-richterliche Instanz (Art. 36) nur zulässig, soweit sie die Gleichstellung der
-Geschlechter betrifft.
+richterliche Instanz (Art. 36) nur zulässig, soweit sie die Gleichstellung der Geschlechter betrifft.
 
 7. Abschnitt: Ausführungsbestimmungen
 Art. 37
@@ -1562,23 +1865,6 @@ die Arbeitgeber in der zur Aufgabenerfüllung notwendigen Autonomie nicht einsch
 Parlamentsdienste und des Bundesgerichts, soweit die Bundesversammlung oder das
 Bundesgericht für ihr Personal nicht ergänzende oder abweichende Bestimmungen
 erlassen.
-
-49
-50
-51
-
-22
-
-Fassung gemäss Anhang Ziff. 12 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-SR 173.32
-Eingefügt durch Anhang Ziff. 12 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-
-172.220.1
-
-Gesetz
-
 3 Der Bundesrat kann die Zuständigkeit zum Erlass von Ausführungsbestimmungen
 
 an die Arbeitgeber, oder, wo sich dies sachlich aufdrängt, an geeignete Fachstellen
@@ -1599,12 +1885,24 @@ Personalverbänden Gesamtarbeitsverträge (GAV) ab.
 
 Vertragsparteien über den Umfang des Teuerungsausgleichs und über die gesamtarbeitsvertragliche Regelung des Sozialplans. Die Vertragsparteien können im GAV
 dem Schiedsgericht Entscheidbefugnisse in weiteren Fällen von Uneinigkeit übertragen.
+
+58
+
+26
+
+Eingefügt durch Anhang Ziff. 12 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+
+172.220.1
+
+Gesetz
+
 4 Die Vertragsparteien können im GAV insbesondere vorsehen:
 
 a.
 
 Organe, welche an Stelle der ordentlichen staatlichen Organe über Streitigkeiten zwischen den Parteien des GAV entscheiden; soweit der GAV kein
-vertragliches Streiterledigungsorgan vorsieht, entscheidet das Bundesverwaltungsgericht über Streitigkeiten zwischen den Parteien des GAV endgültig;52
+vertragliches Streiterledigungsorgan vorsieht, entscheidet das Bundesverwaltungsgericht über Streitigkeiten zwischen den Parteien des GAV endgültig;59
 
 b.
 
@@ -1620,31 +1918,18 @@ Art. 39
 
 Aufhebung bisherigen Rechts
 
-1 Das Beamtengesetz vom 30. Juni 192753 wird aufgehoben.
+1 Das Beamtengesetz vom 30. Juni 192760 wird aufgehoben.
 2 Artikel 48 Absätze 1–5ter des Beamtengesetzes vom 30. Juni 1927 bleibt weiterhin
 
 in Kraft.
 3 Der Bundesrat kann vorsehen, dass weitere Bestimmungen des Beamtengesetzes
 
 vom 30. Juni 1927 für beschränkte Zeit weiterhin in Kraft bleiben.
-52
-53
-
-Fassung des zweiten Teilsatzes gemäss Anhang Ziff. 12 des Verwaltungsgerichtsgesetzes
-vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[BS 1 489; AS 1958 1413 Art. 27 Bst. c, 1997 2465 Anhang Ziff. 4, 2000 411 Ziff. II
-1853, 2001 2197 Art. 2 3292 Art. 2. AS 2008 3437 Ziff. I 1]
-
-23
-
-172.220.1
 Art. 40
-
-Bundespersonal
 
 Änderung bisherigen Rechts
 
-…54
+…61
 Art. 41
 
 Übergangsbestimmungen
@@ -1655,20 +1940,43 @@ rungsbestimmungen nach Artikel 37 oder des GAV nach Artikel 38 richtet sich das
 Arbeitsverhältnis:
 a.
 
-bei den Departementen, der Bundeskanzlei, den eidgenössischen Schiedsund Rekurskommissionen, beim Bundesgericht sowie bei den Parlamentsdiensten nach der Angestelltenordnung vom 10. November 195955;
+59
+60
+61
+62
+
+bei den Departementen, der Bundeskanzlei, den eidgenössischen Schiedsund Rekurskommissionen, beim Bundesgericht sowie bei den Parlamentsdiensten nach der Angestelltenordnung vom 10. November 195962;
+
+Fassung des zweiten Teilsatzes gemäss Anhang Ziff. 12 des Verwaltungsgerichtsgesetzes
+vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[BS 1 489; AS 1958 1413 Art. 27 Bst. c, 1997 2465 Anhang Ziff. 4, 2000 411 Ziff. II
+1853, 2001 2197 Art. 2 3292 Art. 2. AS 2008 3437 Ziff. I 1]
+Die Änderungen können unter AS 2001 894 konsultiert werden.
+[AS 1959 1181, 1962 289 1237, 1968 130 1674, 1971 101, 1972 192, 1973 157,
+1976 2713, 1977 1421, 1979 1290, 1982 49 945 1111, 1984 406 743, 1986 197 2097,
+1987 974, 1988 31, 1989 30 1223 1498, 1990 105, 1991 1087 1090 1148 1397 1642,
+1992 6, 1993 820 Anhang Ziff. 2 1565 Art. 13 Abs. 3 2819 2936, 1994 6 279 366,
+1995 9 3867 Anhang Ziff. 10 5099, 1997 237 305 804, 1998 732, 2000 457 Anhang 2958.
+AS 2001 2197 Anhang Ziff. I 4]
+
+27
+
+172.220.1
+
+Bundespersonal
 
 b.
 
 bei den Schweizerischen Bundesbahnen nach der Angestelltenordnung der
-SBB vom 2. Juli 199356;
+SBB vom 2. Juli 199363;
 
 c.
 
-bei der Schweizerischen Post nach der Angestelltenordnung Post57.
+bei der Schweizerischen Post nach der Angestelltenordnung Post64.
 
 2 Der Bundesrat kann weitere Ausführungserlasse, die sich auf das Beamtengesetz
 
-vom 30. Juni 192758 stützten, zeitlich begrenzt für anwendbar erklären.
+vom 30. Juni 192765 stützten, zeitlich begrenzt für anwendbar erklären.
 3 Wurde zu einer Streitigkeit über Ansprüche aus dem Arbeitsverhältnis vor dem
 
 Inkrafttreten dieses Gesetzes eine Verfügung erlassen, so richtet sich das Beschwerdeverfahren nach dem alten Recht.
@@ -1677,46 +1985,14 @@ Inkrafttreten dieses Gesetzes eine Verfügung erlassen, so richtet sich das Besc
 gesetz vom 30. Juni 1927 bestehen, gelten automatisch nach dem neuen Recht, es sei
 denn, sie seien durch ordentliche Kündigung oder Nichtwiederwahl gemäss altem
 Recht aufgelöst worden.
-Art. 41a59
+Art. 41a66
 
 Übergangsbestimmungen zur Änderung vom 20. Dezember 2006
 
 1 Die Vorbereitung des Wechsels zum Beitragsprimat richtet sich nach Artikel 26
 
-des PUBLICA-Gesetzes vom 20. Dezember 200660. Das paritätische Organ beantragt dem EFD rechtzeitig zu Handen des Bundesrates die notwendigen Massnahmen, damit der Anschlussvertrag einschliesslich der Vorsorgereglemente auf den
+des PUBLICA-Gesetzes vom 20. Dezember 200667. Das paritätische Organ beantragt dem EFD rechtzeitig zu Handen des Bundesrates die notwendigen Massnahmen, damit der Anschlussvertrag einschliesslich der Vorsorgereglemente auf den
 Zeitpunkt des Inkrafttretens dieses Gesetzes wirksam werden kann.
-54
-55
-
-56
-57
-58
-59
-
-60
-
-24
-
-Die Änderungen können unter AS 2001 894 konsultiert werden.
-[AS 1959 1181, 1962 289 1237, 1968 130 1674, 1971 101, 1972 192, 1973 157,
-1976 2713, 1977 1421, 1979 1290, 1982 49 945 1111, 1984 406 743, 1986 197 2097,
-1987 974, 1988 31, 1989 30 1223 1498, 1990 105, 1991 1087 1090 1148 1397 1642,
-1992 6, 1993 820 Anhang Ziff. 2 1565 Art. 13 Abs. 3 2819 2936, 1994 6 279 366,
-1995 9 3867 Anhang Ziff. 10 5099, 1997 237 305 804, 1998 732, 2000 457 Anhang 2958.
-AS 2001 2197 Anhang Ziff. I 4]
-[AS 1993 2915. AS 2003 4209]
-[AS 1996 2127. AS 2007 4477 Ziff. III 6-22]
-[BS 1 489; AS 1958 1413 Art. 27 Bst. c, 1997 2465 Anhang Ziff. 4, 2000 411 Ziff. II
-1853, 2001 2197 Art. 2 3292 Art. 2. AS 2008 3437 Ziff. I 1]
-Eingefügt durch Anhang des PUBLICA-Gesetzes vom 20. Dez. 2006, in Kraft seit
-1. Mai 2008 für Abs. 1 und 1. Juli 2008 für die übrigen Bestimmungen (AS 2007 2239
-2008 577; BBl 2005 5829).
-SR 172.222.1
-
-172.220.1
-
-Gesetz
-
 2 Solange für Frauen ein tieferes AHV-Alter als für die Männer gilt, sehen die Vor-
 
 sorgereglemente vor:
@@ -1736,6 +2012,29 @@ des Gesetzes das 45., aber noch nicht das 55. Altersjahr vollendet haben, vor, d
 die Arbeitgeber während 5–10 Jahren diese Versicherten je nach Alter zwischen 1
 und höchstens 2 Prozent von ihren Beiträgen entlasten. Dabei dürfen die Beitragsbandbreiten nach Artikel 32g Absatz 1 und die Gesamtsumme der reglementarischen
 Altersgutschriften nicht überschritten werden.
+
+63
+64
+65
+66
+
+67
+
+28
+
+[AS 1993 2915. AS 2003 4209]
+[AS 1996 2127. AS 2007 4477 Ziff. III 6-22]
+[BS 1 489; AS 1958 1413 Art. 27 Bst. c, 1997 2465 Anhang Ziff. 4, 2000 411 Ziff. II
+1853, 2001 2197 Art. 2 3292 Art. 2. AS 2008 3437 Ziff. I 1]
+Eingefügt durch Anhang des PUBLICA-Gesetzes vom 20. Dez. 2006, in Kraft seit
+1. Mai 2008 für Abs. 1 und 1. Juli 2008 für die übrigen Bestimmungen
+(AS 2007 2239 2008 577; BBl 2005 5829).
+SR 172.222.1
+
+172.220.1
+
+Gesetz
+
 Art. 42
 
 Inkrafttreten
@@ -1745,22 +2044,22 @@ Inkrafttreten
 
 Personalkategorien gestaffelt in Kraft setzen.
 Datum des Inkrafttretens:
-für die SBB: 1. Januar 200161
+für die SBB: 1. Januar 200168
 für die Bundesverwaltung, die dezentralisierten Verwaltungseinheiten, das Bundesgericht und
-die Parlamentsdienste62 sowie die Post63: 1. Januar 2002
+die Parlamentsdienste69 sowie die Post70: 1. Januar 2002
 
-61
-62
-63
+68
+69
+70
 
 Art. 1 Abs. 1 der V vom 20. Dez. 2000 (AS 2001 917).
 Art. 1 Abs. 1 der V vom 3. Juli 2001 (AS 2001 2197).
 Art. 1 Abs. 1 der V vom 21. Nov. 2001 (AS 2001 3292).
 
-25
+29
 
 172.220.1
 
-26
+30
 
 Bundespersonal
