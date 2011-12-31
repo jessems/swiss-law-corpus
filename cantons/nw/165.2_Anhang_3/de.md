@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NW"
 number: "165.2_Anhang_3"
-title: "Gesetz über die kantonale Pensionskasse (Pensionskassengesetz, PKG) Anhang 3 Einlagen für maximale Altersleistungen bei vorzeitigem Altersrücktritt"
+title: "Gesetz über die kantonale Pensionskasse (Anhang 3: Einlagen für maximale Altersleistungen bei vorzeitigem Altersrücktritt)"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/68837/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/68838/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13444"
 format: "pdf"
 ---
@@ -14,7 +14,8 @@ Altersrücktritt
 Alter bei
 Einlage
 
-Maximal mögliches Sparkapital in % des versicherten Jahreslohnes
+Maximal mögliches Sparguthaben
+in % des versicherten Jahreslohnes
 1 Jahr
 
 2 Jahre
@@ -33,7 +34,7 @@ Maximal mögliches Sparkapital in % des versicherten Jahreslohnes
 
 3%
 
-4%
+5%
 
 6%
 
@@ -43,121 +44,109 @@ Maximal mögliches Sparkapital in % des versicherten Jahreslohnes
 
 4%
 
-6%
+7%
 
 9%
 
-11%
+12%
 
 27
 
 3%
 
-6%
+7%
 
-9%
+10%
 
-13%
+14%
 
-17%
+18%
 
 28
 
 4%
 
-8%
+9%
 
-13%
+14%
 
-18%
+19%
 
-23%
+25%
 
 29
 
 5%
 
-10%
-
-16%
-
-22%
-
-29%
-
-30
-
-6%
-
-12%
-
-19%
-
-27%
-
-35%
-
-31
-
-7%
-
-15%
-
-23%
-
-32%
-
-41%
-
-32
-
-8%
+11%
 
 17%
 
-26%
+24%
 
-37%
+31%
 
-48%
+30
 
-33
+7%
 
-9%
+14%
 
-19%
+21%
 
-30%
+29%
 
-42%
+38%
 
-54%
+31
 
-34
+8%
 
-10%
+16%
 
-22%
+25%
 
 34%
 
-47%
+45%
 
-61%
+32
 
-35
+9%
 
-12%
+18%
 
-24%
+29%
 
-37%
+40%
 
 52%
 
-67%
+33
 
-36
+10%
+
+21%
+
+33%
+
+45%
+
+59%
+
+34
+
+11%
+
+23%
+
+36%
+
+51%
+
+66%
+
+35
 
 13%
 
@@ -165,11 +154,11 @@ Maximal mögliches Sparkapital in % des versicherten Jahreslohnes
 
 41%
 
-57%
+56%
 
-74%
+73%
 
-37
+36
 
 14%
 
@@ -181,11 +170,11 @@ Maximal mögliches Sparkapital in % des versicherten Jahreslohnes
 
 81%
 
-38
+37
 
 15%
 
-32%
+31%
 
 49%
 
@@ -193,7 +182,7 @@ Maximal mögliches Sparkapital in % des versicherten Jahreslohnes
 
 88%
 
-39
+38
 
 16%
 
@@ -205,225 +194,213 @@ Maximal mögliches Sparkapital in % des versicherten Jahreslohnes
 
 96%
 
-40
+39
 
 18%
 
 37%
 
-57%
-
-79%
-
-103%
-
-41
-
-19%
-
-39%
-
-61%
-
-85%
-
-111%
-
-42
-
-20%
-
-42%
-
-66%
-
-91%
-
-118%
-
-43
-
-22%
-
-45%
-
-70%
-
-97%
-
-126%
-
-44
-
-23%
-
-48%
-
-75%
-
-103%
-
-134%
-
-45
-
-25%
-
-51%
-
-79%
-
-110%
-
-142%
-
-46
-
-26%
-
-54%
-
-84%
-
-116%
-
-151%
-
-47
-
-27%
-
-57%
-
-88%
-
-122%
-
-159%
-
-48
-
-29%
-
-60%
-
-93%
-
-129%
-
-168%
-
-49
-
-30%
-
-63%
-
-98%
-
-136%
-
-177%
-
-50
-
-32%
-
-66%
-
-103%
-
-143%
-
-186%
-
-51
-
-34%
-
-70%
-
-108%
-
-150%
-
-195%
-
-52
-
-35%
-
-73%
-
-113%
-
-157%
-
-204%
-
-53
-
-37%
-
-76%
-
-119%
-
-164%
-
-214%
-
-54
-
-38%
+58%
 
 80%
 
-124%
+104%
 
-172%
+40
 
-223%
+19%
 
-55
+40%
+
+62%
+
+86%
+
+112%
+
+41
+
+21%
+
+43%
+
+67%
+
+92%
+
+120%
+
+42
+
+22%
+
+46%
+
+71%
+
+99%
+
+128%
+
+43
+
+24%
+
+49%
+
+76%
+
+105%
+
+137%
+
+44
+
+25%
+
+52%
+
+81%
+
+112%
+
+146%
+
+45
+
+27%
+
+55%
+
+86%
+
+119%
+
+155%
+
+46
+
+28%
+
+58%
+
+91%
+
+126%
+
+164%
+
+47
+
+30%
+
+62%
+
+96%
+
+133%
+
+173%
+
+48
+
+31%
+
+65%
+
+101%
+
+140%
+
+182%
+
+49
+
+33%
+
+68%
+
+106%
+
+147%
+
+192%
+
+50
+
+35%
+
+72%
+
+112%
+
+155%
+
+202%
+
+51
+
+36%
+
+75%
+
+117%
+
+163%
+
+212%
+
+52
+
+38%
+
+79%
+
+123%
+
+170%
+
+222%
+
+53
 
 40%
 
 83%
 
-130%
+129%
 
-180%
+178%
 
-233%
+232%
 
-56
+54
 
 42%
 
-87%
+86%
 
 135%
 
 187%
 
-244%
+243%
 
-57
+55
 
 44%
 
-91%
+90%
 
 141%
 
 195%
 
-254%
+253%
 
-58
+56
 
-46%
+45%
 
 94%
 
@@ -433,7 +410,7 @@ Maximal mögliches Sparkapital in % des versicherten Jahreslohnes
 
 264%
 
-59
+57
 
 47%
 
@@ -443,9 +420,9 @@ Maximal mögliches Sparkapital in % des versicherten Jahreslohnes
 
 212%
 
-275%
+276%
 
-60
+58
 
 49%
 
@@ -453,32 +430,68 @@ Maximal mögliches Sparkapital in % des versicherten Jahreslohnes
 
 159%
 
-220%
+221%
 
-61
+287%
+
+59
 
 51%
 
 106%
 
-165%
+166%
 
-62
+230%
+
+299%
+
+60
 
 53%
 
-110%
+111%
+
+172%
+
+239%
+
+311%
+
+61
+
+55%
+
+115%
+
+179%
+
+248%
+
+62
+
+58%
+
+119%
+
+186%
 
 63
 
-55%
+60%
+
+124%
+
+64
+
+62%
 
 Beispiel für freiwillige Einlagen
 Peter Muster, 51 Jahre, versicherter Jahreslohn
 
 Fr.
 
-40’000
+40'000
 
 Gewünschter Altersrücktritt 3 Jahre vor der
 ordentlichen Pensionierung
@@ -488,8 +501,8 @@ Einlagen für maximale
 Altersleistungen ab vorzeitigem
 Altersrücktritt
 
-108 %
-108%
+117 %
+117%
 
 x
 
@@ -497,6 +510,6 @@ Fr. 40'000
 
 Fr.
 
-Die freiwillige Einlage je Kalenderjahr hat in einer einmaligen Zahlung zu erfolgen.
+46'800
 
-43’200
+Die freiwillige Einlage je Kalenderjahr hat in einer einmaligen Zahlung zu erfolgen.
