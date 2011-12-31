@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "833.141"
 title: "Verordnung zum Gesetz über die Einführung des Bundesgesetzes über die Krankenversicherung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/9411/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/9413/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2620"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ zum Gesetz über die Einführung des
 Bundesgesetzes über die
 Krankenversicherung
 (V zum KVG)
-vom 5. Januar 2010 (Stand 1. Januar 2010)
+vom 5. Januar 2010 (Stand 1. Januar 2012)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf das Einführungsgesetz vom 14. September 2009 zum Bundesgesetz über die Krankenversicherung1),
@@ -24,64 +24,59 @@ verordnet:
 
 I. Obligatorische Krankenversicherung
 Art. 1
-1
-
-b)
-
-benachrichtigt die Wohnsitzgemeinde der versicherten Person über
-den Leistungsaufschub;
-stellt bei der Wohnsitzgemeinde Antrag auf Ersatzleistungen. Er legt
-dem Gesuch den Verlustschein und die Forderungsbelege bei.
-
-Art. 2
-
-b) Ersatzleistungen
-
-Die Wohnsitzgemeinde der versicherten Person:
-
-a)
-
-1)
-
-Leistungsaufschub
-a) Meldung
-
-Der Versicherer:
-
-a)
-
-1
 
 (1.)
 
-prüft den Antrag des Versicherers und richtet die Ersatzleistungen
-nach Art. 10 Abs. 2 EG zum KVG aus;
+Revisionsstelle *
+
+1
+
+Die externe Revisionsstelle des Krankenversicherers ist Revisionsstelle
+nach Art. 64a Abs. 3 des Bundesgesetzes über die Krankenversicherung2). *
+a) * …
+b) * …
+Art. 2
+
+Zuständigkeiten der Ausgleichskasse bei Prämienausständen *
+
+1
+
+Die Ausgleichskasse ist die zuständige kantonale Behörde nach der Bundesgesetzgebung über die Krankenversicherung. *
+a) * …
+b) * …
+
+1)
 
 EG zum KVG (bGS 833.14)
-
+KVG (SR 832.10)
+* vgl. Änderungstabelle am Schluss des Erlasses
 1127
+2)
 
 1
 
 833.141
-b)
 
 Ausserrhodische Gesetzessammlung
 
-leitet den Verlustschein und die Forderungsbelege zur Vergütung der
-Ersatzleistungen für Prämien an die Ausgleichskasse weiter.
+2
 
+Sie entrichtet zulasten des Kantons die Vergütung für die nach der Bundesgesetzgebung über die Krankenversicherung ausstehenden Forderungen aus der obligatorischen Krankenversicherung aus den Mitteln der Prämienverbilligung. *
+3
+
+Sie erhält vom Versicherer die Rückzahlungen aus der Bewirtschaftung der
+Verlustscheine zugunsten der Mittel der Prämienverbilligung. *
 Art. 3
 
-c) Vergütung
+Meldepflicht des Versicherers *
 
 1
 
-Die Ausgleichskasse vergütet der Wohnsitzgemeinde quartalsweise die
-Kosten nach Art. 10 Abs. 3 EG zum KVG.
+Der Versicherer meldet der Ausgleichskasse die Schuldnerinnen und
+Schuldner, die betrieben werden, sobald die Voraussetzungen für das Fortsetzungsbegehren erfüllt sind und bevor der Versicherer das Fortsetzungsbegehren stellt. *
 2
 
-Die Vergütung wird aus den Mitteln der Prämienverbilligung ausgerichtet.
+…*
 
 Art. 4
 
@@ -90,7 +85,7 @@ Ausstand des Leistungserbringers
 1
 
 Der Leistungserbringer meldet seinen Ausstand nach Art. 44 Abs. 2 des
-Bundesgesetzes über die Krankenversicherung1) dem Departement Gesundheit.
+Bundesgesetzes über die Krankenversicherung 1) dem Departement Gesundheit.
 
 II. Individuelle Prämienverbilligung
 Art. 5
@@ -100,26 +95,9 @@ b)
 c)
 d)
 
-der Betrag an die Säule 3a von Personen, die keiner Vorsorgeeinrichtung nach Art. 80 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge2) angehören, der
-25 000 Franken übersteigt;
-der Einkaufsbeitrag an eine Einrichtung der beruflichen Vorsorge, der
-25 000 Franken übersteigt;
-der Liegenschaftsaufwand, der grösser ist als 20 Prozent des Eigenmietwerts bzw. der Mieteinnahmen;
-10 Prozent des steuerbaren Vermögens.
-
-Art. 6
-
 2)
 
 2
-
-Anspruchsberechtigung
-
-Der Anspruch auf Prämienverbilligung beginnt:
-
-a)
-b)
-1)
 
 Massgebendes Einkommen
 
@@ -127,19 +105,36 @@ Zum steuerbaren Einkommen werden hinzugezählt:
 
 a)
 
-1
+1)
 
 (2.)
 
-mit dem der Geburt folgenden Monat;
-bei Zuzug aus dem Ausland mit dem Monat der Antragstellung.
+der Betrag an die Säule 3a von Personen, die keiner Vorsorgeeinrichtung nach Art. 80 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge2) angehören, der
+25 000 Franken übersteigt;
+der Einkaufsbeitrag an eine Einrichtung der beruflichen Vorsorge, der
+25 000 Franken übersteigt;
+der Liegenschaftsaufwand, der grösser ist als 20 Prozent des Eigenmietwerts bzw. der Mieteinnahmen;
+10 Prozent des steuerbaren Vermögens.
 
 KVG (SR 832.10)
 BVG (SR 831.40)
 
 Ausserrhodische Gesetzessammlung
 
+Art. 6
+1
+
 833.141
+
+Anspruchsberechtigung
+
+Der Anspruch auf Prämienverbilligung beginnt:
+
+a)
+b)
+
+mit dem der Geburt folgenden Monat;
+bei Zuzug aus dem Ausland mit dem Monat der Antragstellung.
 
 2
 
@@ -188,24 +183,24 @@ Die zuständige AHV-Gemeindezweigstelle:
 
 a)
 b)
-c)
 
 prüft den eingereichten Antrag auf Vollständigkeit;
 kontrolliert die Richtigkeit der Personalien;
+3
+
+833.141
+c)
+
+Ausserrhodische Gesetzessammlung
+
 veranlasst die notwendigen Ergänzungen und Abklärungen.
 
 2
 
 Sie leitet die Anträge mit den nötigen Hinweisen an die Ausgleichskasse
 weiter.
-
-3
-
-833.141
 Art. 12
 1
-
-Ausserrhodische Gesetzessammlung
 
 Ergänzende Abklärungen
 
@@ -219,6 +214,10 @@ Ausgleichskasse innert der von ihr gesetzten Frist die erforderlichen Angaben.
 
 Die Ausgleichskasse kann eine Nachfrist ansetzen.
 
+Art. 12a * Zuständigkeit der Ausgleichskasse
+1
+
+Die Ausgleichskasse gibt den Versicherern die nach der Bundesgesetzgebung über die Krankenversicherung erforderlichen Daten für die Durchführung der Prämienverbilligung bekannt.
 Art. 13
 
 Modalitäten der Auszahlung
@@ -248,3 +247,352 @@ Art. 15
 Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 
 (3.)
+
+Ausserrhodische Gesetzessammlung
+
+833.141
+
+IV. Übergangsbestimmung zur Änderung vom 17. Januar 2012 *
+(4.)
+
+Art. 16 *
+1
+
+Für Verlustscheine nach Art. 1 der vorläufigen Verordnung zum Bundesgesetz über die Krankenversicherung1) gilt das bis zum 31. Dezember 2011
+geltende Verfahren.
+
+1)
+
+bGS 833.142
+
+5
+
+833.141
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+17.01.2012
+
+Inkrafttreten
+01.01.2012
+
+Element
+Art. 1
+
+Änderung
+Titel geändert
+
+17.01.2012
+
+01.01.2012
+
+Art. 1 Abs. 1
+
+geändert
+
+17.01.2012
+
+01.01.2012
+
+Art. 1 Abs. 1, a) aufgehoben
+
+17.01.2012
+
+01.01.2012
+
+Art. 1 Abs. 1, b) aufgehoben
+
+17.01.2012
+
+01.01.2012
+
+Art. 2
+
+Titel geändert
+
+17.01.2012
+
+01.01.2012
+
+Art. 2 Abs. 1
+
+geändert
+
+17.01.2012
+
+01.01.2012
+
+Art. 2 Abs. 1, a) aufgehoben
+
+17.01.2012
+
+01.01.2012
+
+Art. 2 Abs. 1, b) aufgehoben
+
+17.01.2012
+
+01.01.2012
+
+Art. 2 Abs. 2
+
+eingefügt
+
+17.01.2012
+
+01.01.2012
+
+Art. 2 Abs. 3
+
+eingefügt
+
+17.01.2012
+
+01.01.2012
+
+Art. 3
+
+Titel geändert
+
+17.01.2012
+
+01.01.2012
+
+Art. 3 Abs. 1
+
+geändert
+
+17.01.2012
+
+01.01.2012
+
+Art. 3 Abs. 2
+
+aufgehoben
+
+17.01.2012
+
+01.01.2012
+
+Art. 12a
+
+eingefügt
+
+17.01.2012
+
+01.01.2012
+
+Titel 4.
+
+eingefügt
+
+17.01.2012
+
+01.01.2012
+
+Art. 16
+
+eingefügt
+
+6
+
+Lf. Nr. / Abl.
+1203 / 2012, S.
+77
+1203 / 2012, S.
+77
+1203 / 2012, S.
+77
+1203 / 2012, S.
+77
+1203 / 2012, S.
+77
+1203 / 2012, S.
+77
+1203 / 2012, S.
+77
+1203 / 2012, S.
+77
+1203 / 2012, S.
+77
+1203 / 2012, S.
+77
+1203 / 2012, S.
+77
+1203 / 2012, S.
+77
+1203 / 2012, S.
+77
+1203 / 2012, S.
+77
+1203 / 2012, S.
+77
+1203 / 2012, S.
+77
+
+Ausserrhodische Gesetzessammlung
+
+833.141
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 1
+
+Beschluss
+17.01.2012
+
+Inkrafttreten
+01.01.2012
+
+Änderung
+Titel geändert
+
+Art. 1 Abs. 1
+
+17.01.2012
+
+01.01.2012
+
+geändert
+
+Art. 1 Abs. 1, a) 17.01.2012
+
+01.01.2012
+
+aufgehoben
+
+Art. 1 Abs. 1, b) 17.01.2012
+
+01.01.2012
+
+aufgehoben
+
+Art. 2
+
+17.01.2012
+
+01.01.2012
+
+Titel geändert
+
+Art. 2 Abs. 1
+
+17.01.2012
+
+01.01.2012
+
+geändert
+
+Art. 2 Abs. 1, a) 17.01.2012
+
+01.01.2012
+
+aufgehoben
+
+Art. 2 Abs. 1, b) 17.01.2012
+
+01.01.2012
+
+aufgehoben
+
+Art. 2 Abs. 2
+
+17.01.2012
+
+01.01.2012
+
+eingefügt
+
+Art. 2 Abs. 3
+
+17.01.2012
+
+01.01.2012
+
+eingefügt
+
+Art. 3
+
+17.01.2012
+
+01.01.2012
+
+Titel geändert
+
+Art. 3 Abs. 1
+
+17.01.2012
+
+01.01.2012
+
+geändert
+
+Art. 3 Abs. 2
+
+17.01.2012
+
+01.01.2012
+
+aufgehoben
+
+Art. 12a
+
+17.01.2012
+
+01.01.2012
+
+eingefügt
+
+Titel 4.
+
+17.01.2012
+
+01.01.2012
+
+eingefügt
+
+Art. 16
+
+17.01.2012
+
+01.01.2012
+
+eingefügt
+
+Lf. Nr. / Abl.
+1203 / 2012, S.
+77
+1203 / 2012, S.
+77
+1203 / 2012, S.
+77
+1203 / 2012, S.
+77
+1203 / 2012, S.
+77
+1203 / 2012, S.
+77
+1203 / 2012, S.
+77
+1203 / 2012, S.
+77
+1203 / 2012, S.
+77
+1203 / 2012, S.
+77
+1203 / 2012, S.
+77
+1203 / 2012, S.
+77
+1203 / 2012, S.
+77
+1203 / 2012, S.
+77
+1203 / 2012, S.
+77
+1203 / 2012, S.
+77
+
+7
