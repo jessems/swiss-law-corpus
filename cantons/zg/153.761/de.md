@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.761"
 title: "Verfügung über die Delegation von Entscheidbefugnissen der Gesundheitsdirektion im Bereich der obligatorischen Krankenpflegeversicherung an das Medizinalamt"
 lang: "de"
-version: "2003-07-28"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.761/versions/757/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.761/versions/952/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20396"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfügung über die Delegation von Entscheidbefugnissen der Gesundheitsdirektion im Bereich der obligatorischen Krankenpflegeversicherung an das Medizinalamt
 
-Vom 28. Juli 2003 (Stand 28. Juli 2003)
+Vom 28. Juli 2003 (Stand 1. Januar 2012)
 
 Die Gesundheitsdirektion des Kantons Zug,
 
@@ -23,7 +23,7 @@ verfügt:
 
 ###### Ziff. 1
 
-<sup>1</sup> Die bisher der Gesundheitsdirektion (§ 3 Abs.1 Ziff. 6 OG) gemäss Bundesgesetzgebung über die Krankenversicherung (KVG)[^2], in Verbindung mit dem Einführungsgesetz zum Bundesgesetz über die Krankenversicherung (EG KVG)[^3] zustehenden Entscheidungsbefugnisse betreffend Erteilung der Kostengutsprachen für ausserkantonale Behandlungen nach Art. 41 Abs. 3 KVG (inklusive Kostengutsprachen für Verlegungstransporte, die vom Kanton zu übernehmen sind) werden an das Medizinalamt (§ 7 Ziff. 2 der kantonalen Verordnung über die Ämterzuteilung vom 9. Dezember 1998[^4]) delegiert.
+<sup>1</sup> Die bisher der Gesundheitsdirektion (§ 3 Abs. 1 Ziff. 6 OG) gemäss Bundesgesetzgebung über die Krankenversicherung (KVG)[^2], in Verbindungmit dem Einführungsgesetz zum Bundesgesetz über die Krankenversicherung (EG KVG)[^3] zustehenden Befugnisse betreffend Entscheid über die Vergütung bei Behandlungen bzw. Erteilung der Kostengutsprachen für Behandlungen nach Art. 41 Abs. 1<sup>bis</sup>, 1<sup>ter</sup> und 3 KVG (inklusive Kostengutsprachen für Verlegungstransporte, die vom Kanton zu übernehmen sind) werden an das Medizinalamt (§ 7 Ziff. 2 der kantonalen Verordnung über die Ämterzuteilung vom 9. Dezember 1998[^4] delegiert. Diese Entscheidbefugnisse erstrecken sich auf die Vergütung der stationären Behandlungen in allen Institutionen nach Art. 39 Abs. 1 KVG sowie in Geburtshäusern gemäss Art. 35 Abs. 2 Bst. i KVG ausserhalb des Kantons Zug sowie der Psychiatrischen Kliniken Zugersee und Meissenberg. \*
 
 ###### Ziff. 2
 
@@ -40,12 +40,14 @@ GS 27, 805
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 28.07.2003 | 28.07.2003 | Erlass | Erstfassung | GS 27, 805 |
+| 04.05.2012 | 01.01.2012 | Ziff. 1 Abs. 1 | geändert | GS 31, 489 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 28.07.2003 | 28.07.2003 | Erstfassung | GS 27, 805 |
+| Ziff. 1 Abs. 1 | 04.05.2012 | 01.01.2012 | geändert | GS 31, 489 |
 
 [^1]: BGS 153.1
 [^2]: SR 832.10
