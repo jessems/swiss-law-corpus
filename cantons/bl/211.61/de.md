@@ -3,57 +3,57 @@ jurisdiction: "BL"
 number: "211.61"
 title: "Verordnung über das EDV-Grundbuch"
 lang: "de"
-version: "2007-10-01"
-source: "https://www.lexfind.ch/tolv/10799/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/10800/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2879"
 format: "pdf"
 ---
 
-211.61
-
-1
+Erlasstitel
 
 Verordnung
 über das EDV-Grundbuch
 
+1
+
+SGS-Nr.
+
 211.61
 
-2
+GS-Nr.
 
-Als weitere Hilfsregister dürfen Listen erstellt werden über alle im Grundbuch
-eingetragenen Rechte, die Personen zustehen.
-§ 61
+33.0257
 
-Vom 7. April 1998
+Verordnung
+über das EDV-Grundbuch
 
-1
+Erlass-Datum
+
+7. April 1998
+
+In Kraft seit
+
+1. Oktober 1998
+
+Inkrafttreten der
+letzten Änderung
+
+1. Januar 2012
+
+211.61
+
+Vom 7. April 1998 1
 
 GS 33.0257
-
+> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
 Verfassung des Kantons Basel-Landschaft vom vom 17. Mai 1984 beschliesst:
-
-Online-Zugriff auf Daten des Grundbuchs für Behörden,
-Gemeinden und Träger öffentlicher Aufgaben2
-1
-Einen Online-Zugriff auf alle Daten des Grundbuchs haben:
-a. die Bezirksschreibereien,
-b. die Finanzkontrolle,
-c. das Inspektorat der Bezirksschreibereien,
-d. die Steuerverwaltung,
-e.3 die Bezirksgerichte,
-f.4 der Ombudsman.
-2
-
-§1
-
-2
-
-§2
+§ 12
+§ 23
 Datenschutz- und Datensicherheitskonzept
-Die Justiz-, Polizei- und Militärdirektion erlässt für das EDV-Grundbuch ein
-Datenschutz- und Datensicherheitskonzept.
-§ 33
+Die Sicherheitsdirektion erlässt für das EDV-Grundbuch ein Datenschutz- und
+Datensicherheitskonzept.
+§ 34
 Miteigentumsanteile an Grundstücken
 Miteigentumsanteile von Ehegatten und eingetragenen Partnerinnen oder eingetragenen Partnern sowie Miteigentumsanteile bei Autoabstellplätzen und dergleichen müssen nicht als eigene Grundstücke im Grundbuch aufgenommen werden.
 §4
@@ -62,24 +62,59 @@ In das EDV-Eigentümerregister werden ausser den durch die Grundbuchverordnung v
 a. Allianzname,
 b. Zivilstand,
 c. Güterstand,
-d. Wohnadresse,
+d. W ohnadresse,
 e. Heimatort oder Staatsangehörigkeit.
 §5
+Weitere Hilfsregister
+Als weitere Hilfsregister dürfen Listen erstellt werden über alle im Grundbuch
+eingetragenen Rechte, die Personen zustehen.
 1
 2
 3
-
-Weitere Hilfsregister
+4
 
 Vom Bund genehmigt am 3. September 1998.
 Aufgehoben am 12. Dezember 2006 (GS 36.98), mit Wirkung ab 1. Juli 2007.
+Fassung vom 8. November 2011 (mit GS 37.681), in Kraft seit 1. Januar 2012.
 Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
 
-80 - 1.1.2008
+88 - 1.1.2012
 
+2
+
+211.61
+
+3
+
+211.61
+
+§ 61
+
+Online-Zugriff auf Daten des Grundbuchs für Behörden,
+Gemeinden und Träger öffentlicher Aufgaben2
+1
+Einen Online-Zugriff auf alle Daten des Grundbuchs haben:
+a. die Bezirksschreibereien,
+b. die Finanzkontrolle,
+c. ...3
+d. die Steuerverwaltung,
+e.4 die Bezirksgerichte,
+f.5 der Ombudsman.
+
+22 das Sicherheitsinspektorat,
+23 das Staatsarchiv,
+24 das Statistische Amt,
+25 die Staatsanwaltschaft,1
+26 das Tiefbauamt,
+27 das Zwangsmassnahmengericht,2
+28 das Vermessungs- und Meliorationsamt,
+29 ...3
+304 Baurekurskommission.
+
+2
 Einen Online-Zugriff auf alle Daten des Grundbuchs ihres Gemeindebanns
 haben die Notarinnen und Notare der Gemeinden.
-3 5
+3 6
 Einen Online-Zugriff auf Grundstücksbeschreibung, Namen und Identifikation
 der Eigentümerschaft, Eigentumsform und Erwerbsdatum, Dienstbarkeiten,
 Grundlasten und Anmerkungen haben:
@@ -110,34 +145,25 @@ das Forstamt beider Basel,
 16 das Landwirtschaftliche Zentrum Ebenrain,
 17 das Lufthygieneamt beider Basel,
 18 die mandatierten Nachführungsgeometerinnen und Nachführungsgeometer,
+19 die Polizei Basel-Landschaft
+20 der Rechtsdienst des Regierungsrates,
+21 die Rheinhäfen,
+
+4 5
+
 1
 2
 3
 4
 5
+6
 
 Fassung vom 14. Oktober 2003 (GS 35.2), in Kraft seit 1. Februar 2004. Vom Bund genehmigt am 22. Dezember 2003.
 Fassung vom 27. September 2005 (GS 35.667), in Kraft seit 1. Oktober 2005.
+Aufgehoben am 8. November 2011 (mit GS 37.681), mit Wirkung ab 1. Januar 2012.
 Ergänzung vom 27. September 2005 (GS 35.667), in Kraft seit 1. Oktober 2005.
 Ergänzung vom 12. Dezember 2006 (GS 36.98), in Kraft seit 1. Juli 2007.
 Fassung vom 27. September 2005 (GS 35.667), in Kraft seit 1. Oktober 2005.
-
-211.61
-
-3
-19 die Polizei Basel-Landschaft
-20 der Rechtsdienst des Regierungsrates,
-21 die Rheinhäfen,
-22 das Sicherheitsinspektorat,
-23 das Staatsarchiv,
-24 das Statistische Amt,
-25 die Statthalterämter,
-26 das Tiefbauamt,
-27 das Verfahrensgericht in Strafsachen,
-28 das Vermessungs- und Meliorationsamt,
-29 ...1
-30 2 Baurekurskommission.
-4 3
 
 Einen Online-Zugriff auf Grundstücksbeschreibung, Namen und Identifikation
 der Eigentümerschaft, Eigentumsform und Erwerbsdatum, Dienstbarkeiten,
@@ -146,9 +172,9 @@ a. das Amt für Liegenschaftsverkehr,
 b. das Steuer- und Enteignungsgericht.
 5-8
 
-...4
+...6
 
-§ 6a 5
+§ 6a 7
 
 Online-Zugriff auf Daten des Grundbuchs für weitere
 Benutzerkreise
@@ -158,13 +184,20 @@ Aufgaben im Hypothekargeschäft benötigen, können erhalten:
 a. die Banken,
 b. die Pensionskassen,
 c. die Versicherungen.
-1 bis 6
+1 bis 8
+
 Einen Online-Zugriff auf Grundstücksbeschreibung, Namen und Identifikation der Eigentümerschaft, Eigentumsform und Erwerbsdatum, Dienstbarkeiten,
 Grundlasten und öffentliche Anmerkungen erhalten:
 a. die Betreiberinnen und Betreiber von Elektrizitätsverteilnetzen,
 b. die Konzessionärinnen und Konzessionäre für die Grundversorgung mit
 Fernmeldediensten,
 2
+
+...9
+Im öffentlichen Datennetz hat jede Person einen Online-Zugriff auf die Daten
+des Grundbuchs, über die ohne Glaubhaftmachen eines Interesses Auskunft
+
+3
 
 1
 2
@@ -173,8 +206,11 @@ Fernmeldediensten,
 5
 6
 7
+8
+9
 
-...7
+Fassung vom 8. November 2011 (mit GS 37.681), in Kraft seit 1. Januar 2012.
+Fassung vom 8. November 2011 (mit GS 37.681), in Kraft seit 1. Januar 2012.
 Aufgehoben am 12. Dezember 2006 (GS 36.98), mit Wirkung ab 1. Juli 2007.
 Ergänzung vom 12. Dezember 2006 (GS 36.98), in Kraft seit 1. Juli 2007.
 Fassung vom 27. September 2005 (GS 35.667), in Kraft seit 1. Oktober 2005.
@@ -183,18 +219,14 @@ Ergänzung vom 27. September 2005 (GS 35.667), in Kraft seit 1. Oktober 2005.
 Ergänzung vom 12. Dezember 2006 (GS 36.98), in Kraft seit 1. Juli 2007.
 Aufgehoben am 12. Dezember 2006 (GS 36.98), mit Wirkung ab 1. Juli 2007.
 
-80 - 1.1.2008
+88 - 1.1.2012
+
+4
 
 211.61
 
-4
-3
-
-Im öffentlichen Datennetz hat jede Person einen Online-Zugriff auf die Daten
-des Grundbuchs, über die ohne Glaubhaftmachen eines Interesses Auskunft
 verlangt werden kann. Die Suche erfolgt grundstücksbezogen. Serienanfragen
 sind unzulässig.1
-
 § 6b2
 Bewilligung und Modalitäten des Online-Datenbezugs
 1
@@ -227,28 +259,10 @@ beiziehen. Bei Missbrauch kann der Online-Zugriff entzogen werden.4
 Die im Abrufverfahren bezogenen Daten des Grundbuchs stellen nur ein Informationsmittel dar. Für die Richtigkeit dieser Daten wird jede Gewährleistung
 ausgeschlossen. Rechtswirkung haben nur die von den Grundbuchämtern
 ausgestellten beglaubigten Grundbuchauszüge.
-§7
-Rechtwirksamkeit von Grundbucheintragungen
-Der Grundbuchverwalter kann die Berechtigung zur Erklärung der Rechtswirksamkeit von Grundbucheintragungen an geeignete Personen übertragen.
-§8
-Handänderungsanzeigen
-Handänderungsanzeigen dürfen elektronisch erstellt und übermittelt werden.
-§ 95
-1
-2
-3
-4
-5
 
-Ergänzung vom 12. Dezember 2006 (GS 36.98), in Kraft seit 1. Juli 2007.
-Ergänzung vom 27. September 2005 (GS 35.667), in Kraft seit 1. Oktober 2005.
-Fassung vom 23. Oktober 2007 (GS 36.328), rückwirkendin Kraft seit 1. Oktober 2007.
-Fassung vom 23. Oktober 2007 (GS 36.328), rückwirkendin Kraft seit 1. Oktober 2007.
-Aufgehoben am 12. Dezember 2006 (GS 36.98), mit Wirkung ab 1. Juli 2007.
+5
 
 211.61
-
-5
 
 § 9a 1
 Einsicht in raumbezogene Daten des GIS
@@ -257,17 +271,14 @@ Einsicht in die raumbezogenen Daten der Informationsdienste des Geografischen
 Informationssystems.
 § 102
 Zuständigkeiten
+1
 Der Bereich Zivilrecht ist zuständig für die Meldung von wesentlichen Änderungen des Systems zur Führung des EDV-Grundbuchs an das Eidgenössische Amt
 für Grundbuch- und Bodenrecht.
 2
 Das Inspektorat der Bezirksschreibereien ist zuständig für den Erlass von
-ergänzenden Weisungen betreffend Führung des EDV-Grundbuchs.
-
-1
-
+ergänzenden W eisungen betreffend Führung des EDV-Grundbuchs.
 § 10a 3
 Gebühren
-1
 Der Online-Zugriff für die Benutzerkreise gemäss § 6a Absätze 1 und 1 bis ist
 kostenpflichtig.
 2
@@ -277,16 +288,26 @@ Routinekontrolle der Zugriffe ohne Beizug Dritter),
 b. die effektiven Auslagen für den Beizug externer Fachleute gemäss § 6b
 Absatz 5, sofern auf Grund der Resultate der Routinekontrolle konkrete
 Hinweise auf einen missbräuchlichen Datenbezug vorliegen.
+1
+
 3
 
 Angebrochene Jahresperioden werden anteilmässig in Rechnung gestellt.
 
 § 11
 Inkrafttreten
+1
 Die Verordnung bedarf der Genehmigung des Bundes 4 .
 2
-Der Regierungsrat beschliesst das Inkrafttreten5 .
-1
+Der Regierungsrat beschliesst das Inkrafttreten 5 .
+
+§7
+Rechtwirksamkeit von Grundbucheintragungen
+Der Grundbuchverwalter kann die Berechtigung zur Erklärung der Rechtswirksamkeit von Grundbucheintragungen an geeignete Personen übertragen.
+§8
+Handänderungsanzeigen
+Handänderungsanzeigen dürfen elektronisch erstellt und übermittelt werden.
+§ 95
 
 1
 2
@@ -295,9 +316,21 @@ Der Regierungsrat beschliesst das Inkrafttreten5 .
 5
 
 Ergänzung vom 12. Dezember 2006 (GS 36.98), in Kraft seit 1. Juli 2007.
-Fassung vom 23. Oktober 2007 (GS 36.328), rückwirkendin Kraft seit 1. Oktober 2007.
+Ergänzung vom 27. September 2005 (GS 35.667), in Kraft seit 1. Oktober 2005.
+Fassung vom 23. Oktober 2007 (GS 36.328), rückwirkend in Kraft seit 1. Oktober 2007.
+Fassung vom 23. Oktober 2007 (GS 36.328), rückwirkend in Kraft seit 1. Oktober 2007.
+Aufgehoben am 12. Dezember 2006 (GS 36.98), mit Wirkung ab 1. Juli 2007.
+
+1
+2
+3
+4
+5
+
+Ergänzung vom 12. Dezember 2006 (GS 36.98), in Kraft seit 1. Juli 2007.
+Fassung vom 23. Oktober 2007 (GS 36.328), rückwirkend in Kraft seit 1. Oktober 2007.
 Ergänzung vom 12. Dezember 2006 (GS 36.98), in Kraft seit 1. Juli 2007.
 Vom Bund genehmigt am 3. September 1998.
 Vom Regierungsrat am 22. September 1998 auf den 1. Oktober 1998 in Kraft gesetzt.
 
-80 - 1.1.2008
+88 - 1.1.2012
