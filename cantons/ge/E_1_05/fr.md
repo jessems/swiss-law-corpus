@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 05"
 title: "Loi d'application du code civil suisse et autres lois fédérales en matière civile"
 lang: "fr"
-version: "2011-08-04"
-source: "https://www.lexfind.ch/tolv/175901/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/175902/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31463"
 format: "pdf"
 ---
@@ -82,21 +82,30 @@ Section 3 Autres lois fédérales
 Art. 7 Accès aux données personnelles
 Le Tribunal de première instance, siégeant à huis clos, statue sur les actions en exécution du droit d’accès aux données personnelles (art. 15, al. 4, de la loi fédérale sur la protection
 des données, du 19 juin 1992).
+Art. 7A (2) Partenariat enregistré
+1 Le Tribunal tutélaire est l’autorité compétente pour accorder à un partenaire enregistré le droit d’entretenir des relations personnelles avec l’enfant d’un autre partenaire (art. 27, al. 2,
+de la loi fédérale sur le partenariat enregistré entre personnes du même sexe, du 18 juin 2004).
+2 Le Ministère public est l’autorité compétente pour intenter l’action en annulation du partenariat enregistré (art. 9, al. 2, de la loi fédérale sur le partenariat enregistré entre personnes
+du même sexe, du 18 juin 2004).
+3 L’expression « partenariat enregistré » ou « partenaire enregistré » s’entend dans l’ensemble de la législation cantonale comme se rapportant à la loi fédérale, sauf si le texte légal en
+dispose autrement.
+4 Dans tous les domaines où le droit fédéral impose le traitement identique des partenaires enregistrés et des conjoints, les dispositions de la législation cantonale relatives aux
+personnes mariées s’appliquent par analogie aux partenaires enregistrés.
 
 Chapitre II Procédures
 Section 1 Procédures soumises au code de procédure civile
 Art. 8 Récusations
-1 Le Tribunal tutélaire statue sur les demandes de récusation dirigées contre l’un de ses juges ou l’un de ses fonctionnaires. L'autorité de surveillance de la Cour de justice est
-compétente pour connaître des recours.
-2 Les demandes de récusation visant un juge ou un fonctionnaire du Tribunal civil sont tranchées par une délégation de 5 juges, dont le président ou le vice-président et 4 juges
-titulaires. La chambre civile de la Cour de justice est compétente pour connaître des recours.
+1 Le Tribunal tutélaire statue sur les demandes de récusation dirigées contre l’un de ses juges ou l’un de ses fonctionnaires. La chambre de surveillance de la Cour de justice est
+
+compétente pour connaître des recours.(2)
+2 Les demandes de récusation visant un juge ou un fonctionnaire du Tribunal civil sont tranchées par une délégation de 5 juges, dont le président ou un vice-président et 4 juges
+titulaires. La chambre civile de la Cour de justice est compétente pour connaître des recours.(2)
 3 Les demandes de récusation visant un juge ou un fonctionnaire de la Cour de justice sont tranchées par une délégation de 5 juges, dont le président ou un vice-président et 4 juges
 titulaires.
 Art. 9 Publicité
 Les juridictions délibèrent à huis clos.
 Art. 10 Mandataires professionnellement qualifiés
 Les mandataires professionnellement qualifiés peuvent assister ou représenter les parties devant la commission de conciliation en matière de baux et loyers, le Tribunal des baux et
-
 loyers et le Tribunal des prud’hommes, ainsi que devant la chambre des baux et loyers et la chambre des prud’hommes de la Cour de justice.
 Art. 11
 Art. 12 Langue de la procédure
@@ -116,7 +125,8 @@ a) entre 200 F et 5 000 F pour la juridiction gracieuse;
 b) entre 100 F et 200 F pour l'émolument de conciliation;
 c) entre 200 F et 10 000 F pour l'émolument de décision dans les causes soumises à la juridiction des prud'hommes, lorsque la valeur litigieuse excède 75 000 F devant le
 Tribunal des prud’hommes et 50 000 F devant la chambre des prud’hommes de la Cour de justice;
-d) entre 200 F et 100 000 F pour l'émolument de décision dans les autres causes.
+d) entre 200 F et 100 000 F pour l’émolument de décision dans les autres causes lorsque la valeur litigieuse n’excède pas 10 000 000 F, respectivement entre 100 000 F et
+200 000 F lorsque la valeur litigieuse excède ce montant.(2)
 4 Si des motifs particuliers le justifient, ces émoluments peuvent être majorés, mais au plus jusqu'au double de leurs montants.
 5 Une fois calculés, ces émoluments peuvent être supprimés ou réduits pour tenir compte des efforts des parties de régler leur différend à l'amiable ou si d'autres motifs particuliers le
 justifient.
@@ -133,6 +143,11 @@ d'une décision.
 Art. 17 Gratuité
 1 Il n’est pas prélevé de frais dans les causes soumises à la juridiction des baux et loyers.
 2 Il n’est pas alloué de dépens ni d’indemnité pour la représentation en justice dans les causes soumises à la juridiction des prud’hommes.
+3 Il n’est pas prélevé de frais judiciaires, ni alloué de dépens à la charge de l’assuré, dans les causes :
+a) portant sur les assurances complémentaires à l’assurance-accidents obligatoire prévue par la loi fédérale sur l’assurance-accidents, du 20 mai 1981, y compris celles servies
+par les entreprises d’assurance soumises à la loi fédérale sur la surveillance des entreprises d’assurances, du 17 décembre 2004;
+b) portant sur les assurances complémentaires à l’assurance-maladie obligatoire prévue par la loi fédérale sur l’assurance-maladie, du 18 mars 1994, y compris celles servies
+par les entreprises d’assurance soumises à la loi fédérale sur la surveillance des entreprises d’assurances, du 17 décembre 2004. (2)
 Art. 18 Cas spéciaux
 1 Lorsqu'il y a une disproportion manifeste entre la valeur litigieuse et l'intérêt des parties au procès ou entre le taux applicable selon la présente loi et le travail effectif de l'avocat, la
 juridiction peut fixer un défraiementinférieur ou supérieur aux taux minimums et maximums prévus.
@@ -160,6 +175,8 @@ Les huissiers judiciaires peuvent être requis pour procéder à la notification
 Art. 25 Exécution des jugements
 1 L’autorité compétente pour exécuter les jugements peut recourir aux services d’un huissier judiciaire ou d’un notaire.
 2 Elle peut également ordonner le recours à la force publique.
+3 Lorsque l’évacuation porte sur un logement, l’exécution du jugement par la force publique est précédée de l’intervention d’un huissier judiciaire. (2)
+
 Art. 26 Procédure en cas d’évacuation d’un logement
 1 Lorsqu’il connaît d’une requête en évacuation d’un locataire, le Tribunal des baux et loyers ordonne, dans les limites de l’article 254 du code de procédure civile, du 19 décembre
 2008, la comparution personnelle des parties. Il entreprend toute démarche utile de conciliation, notamment pour favoriser la conclusion d’accords de rattrapage de l’arriéré et de mise à
@@ -171,19 +188,31 @@ relogement du locataire ou du fermier.
 5 Dans ce dernier cas, la loi sur la responsabilité de l’Etat et des communes, du 24 février 1989, est applicable. Est réservé le recours de l’Etat contre le locataire ou le fermier à raison
 des sommes qu’il a payées.
 
+Section 1A (2) Egalité entre femmes et hommes
+Art. 26A(2) Voie de droit
+Les litiges en matière d’égalité au sens de la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, sont régis par la loi sur le Tribunal des prud’hommes, du 11 février
+2010.
+Art. 26B(2) Conciliation hors procédure
+1 Indépendamment de toute procédure, toute personne qui subit ou risque de subir une discrimination au sens des articles 3 et 4 de la loi fédérale sur l’égalité entre femmes et
+hommes, du 24 mars 1995, peut saisir l’autorité de conciliation instaurée par l’article 11, alinéa 3, LTPH.
+2 Les parties comparaissent en personne. Elles peuvent se faire assister par un avocat, un mandataire professionnellement qualifié ou une personne de confiance.
+3 L’autorité de conciliation s’efforce d’amener les parties à un accord. Elle peut proposer toute solution propre à prévenir ou à régler un litige.
+4 Lorsque la tentative de conciliation aboutit, l’autorité de conciliation consigne l’accord dans un procès-verbal, lequel est soumis à sa signature et à celle des parties. Chaque partie en
+reçoit une copie. La transaction a les effets d’une décision entrée en force.
+5 La procédure est gratuite.
+
 Section 2 Relations personnelles et autorité parentale conjointe (art. 273, 274a et 298a du code civil)
 Art. 27 Requête
 Le Tribunal tutélaire est saisi de l’action concernant l’enfant mineur par une requête contenant l’exposé des faits et les conclusions, accompagnée des pièces justificatives et, le cas
 échéant, de la convention conclue entre les parents au sujet de la répartition des frais d’entretien de l’enfant.
 Art. 28 Etablissement des faits
 1 Le Tribunal tutélaire établit d’office les faits.
-
 2 Il peut procéder à toutes mesures probatoires utiles.
 3 Il entend les père et mère et le mineur intéressé, à moins que son âge ou d’autres motifs importants ne s’opposent à son audition.
 4 Le Tribunal tutélaire peut également charger le service de protection des mineurs d'établir un rapport d'évaluation comprenant les solutions envisagées par les parents à l'égard de
 l'enfant, ainsi que l'opinion de ce dernier à ce sujet.
 Art. 29 Recours
-1 Les décisions du Tribunal tutélaire peuvent faire l’objet d’un recours à l’autorité de surveillance dans les 10 jours dès la notification aux parties.
+1 Les décisions du Tribunal tutélaire peuvent faire l’objet d’un recours à la chambre de surveillance de la Cour de justice dans les 10 jours dès la notification aux parties. (2)
 2 Le recours suspend l’exécution de la décision, à moins que le Tribunal tutélaire n’en ait ordonné l’exécution provisoire.
 
 Section 3 Mesures de protection de l’enfant (art. 134, al. 3 et 4, 307 à 313 et 324 du code civil)
@@ -203,7 +232,7 @@ Art. 34 Frais et indemnités
 2 Les autorités ayant qualité pour agir ne supportent pas de dépens. Toutefois, si les circonstances le justifient, une indemnité en faveur des parents ne dépassant pas 1 000 F peut
 être mise à la charge de l’Etat.
 Art. 35 Recours
-1 Les décisions du Tribunal tutélaire peuvent faire l’objet d’un recours à l’autorité de surveillance dans les 10 jours dès la notification aux parties.
+1 Les décisions du Tribunal tutélaire peuvent faire l’objet d’un recours à la chambre de surveillance de la Cour de justice dans les 10 jours dès la notification aux parties. (2)
 2 Le recours suspend l’exécution de la décision, à moins que le Tribunal tutélaire n’en ait ordonné l’exécution provisoire.
 Art. 36 Mesures provisoires
 1 En cas d’urgence, le Tribunal tutélaire peut, sans instruction préalable, ordonner provisoirement les mesures prévues aux articles 307, 308 et 310 du code civil.
@@ -227,13 +256,14 @@ Ministère public.
 Art. 40 Procédure
 1 Dans les cas des articles 371 (détention) et 372 (interdiction volontaire) du code civil, le Tribunal tutélaire, après avoir entendu la personne à interdire, prononce l’interdiction sans
 autres probatoires, s’il a constaté l’existence des faits qui la motivent.
+
 2 Dans les autres cas, le greffier cite les parties, informe le cité qu’il peut se faire assister d’un avocat et lui remet copie de la requête. Si le cité ne constitue pas avocat, l’article 45
 s’applique par analogie.
 3 Le Tribunal tutélaire établit d’office les faits. Il procède à toutes les mesures probatoires nécessaires à fonder sa conviction, conformément à l’article 374 du code civil.
 4 Le Tribunal tutélaire peut faire appel à la force publique pour contraindre l'intéressé à comparaître devant lui ou à se soumettre à l'expertise.
 Art. 41 Appel
 1 Le délai d’appel est de 30 jours.
-2 Le greffier de l'autorité de surveillance en informe le Tribunal tutélaire qui transmet d’office le dossier complet avec le jugement attaqué.
+2 Le greffier de la chambre de surveillance de la Cour de justice en informe le Tribunal tutélaire qui transmet d’office le dossier complet avec le jugement attaqué. (2)
 3 La procédure est la même que devant le Tribunal tutélaire.
 Art. 42 Mainlevée de l’interdiction
 1 Les dispositions de la présente section sont applicables à la demande de mainlevée de l’interdiction.
@@ -255,7 +285,6 @@ Art. 45 Avocat d'office
 Art. 46 Appui socio-médical
 Si les circonstances le permettent, le Tribunal tutélaire peut inviter l'intéressé à accepter les conseils d'un service social ou à se soumettre à un examen médical. Il s'efforce d'amener
 l'intéressé à suivre le traitement préconisé ou à prendre toutes les autres mesures préventives appropriées.
-
 Art. 47 Placement
 1 Un placement dans un établissement approprié ne peut être ordonné que lorsqu'il n'est pas possible de fournir l'assistance personnelle nécessaire d'une autre manière.
 2 Le Tribunal tutélaire doit au préalable entendre ou réentendre l'intéressé.
@@ -305,6 +334,7 @@ Art. 58 Autorités compétentes
 les pièces annexées.
 3 L'exécution peut être confiée à la police.
 Art. 59 Qualité pour agir
+
 1 L'apposition des scellés peut être requise :
 a) par tous ceux qui prétendent à un droit dans une succession ou des biens matrimoniaux ou de partenaires enregistrés, et par les exécuteurs testamentaires;
 b) par tous les créanciers du défunt porteurs d'un jugement exécutoire, d'un commandement de payer non frappé d'opposition ou d'un acte de défaut de biens.
@@ -337,7 +367,6 @@ Art. 63 Recherche et découverte d'un testament, d'un pli ou d'un paquet cachet�
 1 Sur la réquisition de toute partie intéressée, l'autorité recherche, avant l'apposition des scellés, le testament dont l'existence est annoncée.
 2 S'il est trouvé un testament, un pli ou paquet cachetés, elle en constate la forme extérieure, le sceau ou la suscription, s'il y en a, et en paraphe l'enveloppe, avec les parties
 présentes.
-
 3 L'ouverture d'un pli ou d'un paquet cachetés se fait en présence du ou des destinataires éventuellement mentionnés.
 Art. 64 En cas d'inventaire civil
 1 Lorsqu'un inventaire ordonné en application des articles 490 ou 553 du code civil est clos, les scellés ne peuvent être apposés à moins que l'inventaire ne soit attaqué.
@@ -391,6 +420,7 @@ Section 9 Ventes ordonnées par le juge
 Sous-section 1 Vente mobilière
 Art. 74 Exécution
 La vente mobilière autorisée ou ordonnée par le juge a lieu par le ministère d'un notaire ou d'un huissier judiciaire commis à cet effet.
+
 Art. 75 Vente aux enchères
 1 La vente est faite aux enchères, au plus offrant. Elle est précédée de publications indiquant le lieu, le jour et l'heure de la vente. L'ordonnance indique le nombre et la nature des
 publications qui doivent être faites, ainsi que le lieu et la date de la vente.
@@ -420,7 +450,6 @@ Art. 81 Sommation aux parties
 Dans les 5 jours dès la date du cahier des charges, il est fait sommation aux parties de venir en prendre connaissance dans les 10 jours, en l'étude du notaire. Par le même acte, les
 lieux, jour et heure de l'adjudication leur sont signifiés, avec avertissement qu'il sera procédé à la vente, tant en leur absence qu'en leur présence.
 Art. 82 Contestation
-
 Toute contestation qui s'élève au sujet du cahier des charges est portée devant le juge qui a autorisé ou ordonné la vente, dans les 30 jours dès la date du cahier des charges. Elle est
 jugée par voie de procédure sommaire et à huis clos.
 Art. 83 Publication dans la Feuille d'avis officielle
@@ -482,27 +511,15 @@ b) les mesures concernant les choses trouvées (art. 720 à 722 du code civil).
 recevoir les déclarations relatives aux chiens errants (art. 720a du code civil).
 4 Le Conseil d'Etat fixe par règlement les modalités selon lesquelles s'effectue, entre les mains de la police, le dépôt des choses trouvées. Il peut notamment ordonner ce dépôt pour
 les choses dont la valeur excède manifestement 10 F, ainsi que régler la procédure à suivre à l'expiration du délai de 5 ans prévu à l'article 722 du code civil.
-Art. 96 Surveillance des fondations et des institutions de prévoyance
-1 L'autorité de surveillance des fondations et des institutions de prévoyance dépend du département des finances.
-2 Le Conseil d'Etat fixe par règlement les modalités de cette surveillance.
-3 Le Conseil d'Etat est compétent pour modifier l'organisation ou le but des fondations de droit privé (art. 85, 86 et 86a du code civil), ainsi que pour prononcer leur dissolution (art. 88
-du code civil). Il peut déléguer sa compétence au conseiller d'Etat chargé du département des finances.
-Art. 97 Emoluments
-1 L'autorité de surveillance perçoit des émoluments, de 30 F à 5 000 F au maximum par opération, fixés par le Conseil d'Etat selon l'importance du travail accompli et de la fortune des
-fondations ou institutions de prévoyance, pour les opérations usuelles ou extraordinaires de contrôle, pour celles relatives au registre de la prévoyance professionnelle et pour toutes les
-autres opérations relatives aux fondations ou institutions de prévoyance, telles que modifications de statuts, transferts de capitaux, fusions, liquidations.
-2 Le montant des frais extraordinaires, tels que frais d'expertise, d'enquête, de publications ou de procédure, est perçu en sus.
-3 En règle générale, les émoluments et les frais sont supportés par la fondation ou l'institution de prévoyance. Ils peuvent toutefois être mis à la charge des membres d'un organe, de
-l'un d'entre eux ou d'une autre personne déterminée, lorsque ces derniers ont rendu nécessaire l'intervention de l'autorité de surveillance par leur faute ou leur négligence ou qu'ils ont
-déposé une plainte ou formé un recours manifestement téméraires ou abusifs.
-4 Le recouvrement des bordereaux d'émoluments et de frais a lieu conformément aux dispositions de l'article 36 de la loi relative à la perception et aux garanties des impôts des
-personnes physiques et des personnes morales, du 26 juin 2008.
+Art. 96(3) Surveillance des fondations et des institutions de prévoyance
+L'autorité compétente en matière de surveillance des fondations et des institutions de prévoyance est désignée par la loi sur la surveillance des fondations de droit civil et des
+institutions de prévoyance, du 14 octobre 2011.
+Art. 97(3)
 Art. 98 Office de la jeunesse
 Le service compétent pour prendre les mesures de protection des mineurs est désigné par la loi sur l'office de la jeunesse, du 28 juin 1958.
 Art. 99 Service cantonal d'avance et de recouvrement des pensions alimentaires
 Le service cantonal d'avance et de recouvrement des pensions alimentaires est l'office prévu aux articles 131 et 290 du code civil.
 Art. 100 Département de l'instruction publique, de la culture et du sport
-
 1 Le département de l'instruction publique, de la culture et du sport est compétent pour délivrer l'autorisation et exercer la surveillance des lieux de placement d'enfants (art. 316, al. 1,
 du code civil).
 2 Le département de l'instruction publique,de la culture et du sport est l'autorité cantonale unique en matière de placement d'enfants en vue de leur adoption (art. 316, al. 1bis, du code
@@ -563,6 +580,7 @@ Chapitre II Administration de la tutelle
 Art. 110 Inventaire
 1 L’inventaire prévu par l’article 398, alinéa 1, du code civil est dressé conformément aux articles 70 à 73 de la présente loi.
 2 L’inventaire public prévu par l’article 398, alinéa 3, du code civil est dressé conformément aux dispositions régissant l’inventaire public du droit des successions (art. 580 et suivants du
+
 code civil).
 Art. 111 Dépôt
 1 L'autorité tutélaire fait déposer en lieu sûr et sous son contrôle les titres, objets de prix, documents importants et autres choses semblables, s'il n'en résulte pas d'inconvénients pour
@@ -582,7 +600,6 @@ Art. 115 Avis au pupille
 de discernement.
 2 Elle peut citer à une séance de reddition des comptes le tuteur et le pupille.
 Art. 116 Contrôle des comptes
-
 1 L'autorité tutélaire examine le compte, ainsi que la légalité et l'opportunité des diverses opérations; elle vérifie l'existence de tous les biens appartenant au pupille; elle ordonne, s'il y a
 lieu, au tuteur de compléter ou de rectifier le compte qui serait incomplet ou confus, et lui fixe un délai à cet effet.
 2 Si elle approuve la gestion, l'autorité tutélaire en fait mention à la suite du compte et fixe, le cas échéant, la rémunération due au tuteur; elle communique sa décision au tuteur et au
@@ -590,8 +607,8 @@ pupille s'il est âgé de 16 ans au moins et capable de discernement.
 Art. 117 Refus
 Si l'autorité tutélaire refuse son approbation, elle en avise directement le tuteur par écrit en indiquant les motifs de son refus; elle procède conformément aux articles 423, alinéa 2, et
 445 du code civil.
-Art. 118 Recours
-Les intéressés peuvent adresser contre la décision de l'autorité tutélaire un recours à l'autorité de surveillance, en conformité de l'article 420 du code civil.
+Art. 118 (2) Recours
+Les intéressés peuvent adresser contre la décision de l'autorité tutélaire un recours à la chambre de surveillance de la Cour de justice, en conformité de l'article 420 du code civil.
 Art. 119 Conservation des documents
 Les inventaires, rapports et comptes de tutelle sont conservés par l'autorité tutélaire.
 
@@ -662,7 +679,6 @@ b) les échalas des vignes;
 c) les engrais destinés à l'amélioration du fonds, ainsi que les fourrages, pailles et litières appartenant au propriétaire ou qui doivent être restitués par le fermier à la fin du bail;
 d) les installations, machines et autres objets mobiliers servant d'une manière permanente à l'exploitation des fabriques, usines, hôtels et autres établissements industriels ou
 commerciaux.
-
 3 Cette énumération n'est pas limitative et tout autre usage local peut être prouvé.
 
 Section 3 Constructions
@@ -745,7 +761,6 @@ Art. 148
 fixées d'accord entre les parties, sinon par le juge.
 
 Section 5 Droit de passage
-
 Art. 149 Utilisation du fonds voisin
 1 Le propriétaire d'une clôture ou d'une construction élevée à front de la ligne séparative peut, dans la mesure où cela est nécessaire pour l'édifier, la réparer ou la reconstruire,
 emprunter le fonds voisin pour ces constructions et réparations, moyennant avis préalable et indemnité pour le dommage causé. Il peut être tenu de fournir des sûretés avant le
@@ -808,6 +823,7 @@ hypothèques inscrites; cette notification doit contenir un extrait de l'acte d'
 de l'immeuble, le prix et les charges qui en font partie, ou l'évaluation de l'immeuble; elle doit contenir, en outre, la mise en demeure de prendre connaissance, dans le délai d'un mois,
 de l'ordre dressé par le notaire et l'offre par l'acquéreur de payer aux créanciers, en conformité dudit ordre, le prix de vente ou le montant de l'évaluation.
 3 Si un créancier exige, dans le mois à compter de l'offre de purge, la vente du gage aux enchères publiques contre l'avance des frais, cette vente est ordonnée, sur requête signifiée
+
 préalablement à l'acquéreur, par le Tribunal de première instance siégeant à huis clos. Les enchères ont lieu dans le deuxième mois à compter du jour où elles ont été requises, le tout
 suivant les formes prescrites par les articles 80 à 91 de la présente loi. Le montant des frais dont le créancier doit faire l'avance est arrêté provisoirement par le tribunal et déposé au
 greffe.
@@ -834,7 +850,6 @@ d) les créances résultant, au profit de l'Etat, des communes et des particulie
 12° de la loi sur l'aide sociale individuelle, du 22 mars 2007 (art. 12, al. 2 à 6),
 13° de la loi sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994 (art. 25),
 14° de la loi sur la gestion des déchets, du 20 mai 1999,
-
 15° de la loi d'application de la législation fédérale sur les sites contaminés, du 31 janvier 2003,
 16° de la loi sur l'intégration des personnes handicapées du 16 mai 2003 (art. 24);
 e) les émoluments et débours du registre foncier et du service de la mensuration officielle;
@@ -896,6 +911,7 @@ Les règles applicables à la tenue du registre foncier fédéral sont valables,
 Art. 171 Publicité du registre foncier
 1 Conformément à l'article 970 du code civil, chacun a le droit d'apprendre qui est inscrit comme propriétaire d'un immeuble au registre foncier.
 2 En outre, celui qui justifie de son intérêt a le droit de consulter le registre foncier ou de s'en faire délivrer des extraits. Le conservateur détermine quels sont les renseignements qui
+
 peuvent être communiqués en fonction de l'intérêt invoqué.
 Art. 171A(1) Publication des transactions immobilières
 1 Les acquisitions de propriété immobilière sont publiées dans un délai approprié.
@@ -918,7 +934,6 @@ foncier.
 
 Sous-section 2 Introduction du feuillet fédéral
 Art. 173 Epuration des droits
-
 1 L'opération d'introduction du feuillet fédéral est précédée d'une épuration des droits inscrits dans le registre foncier cantonal.
 2 Chaque droit est examiné et réinscrit d'office :
 a) s'il est compatible avec le droit civil;
@@ -946,7 +961,7 @@ de la procédure d'introduction du registre foncier fédéral.
 2 Si l'accord des propriétaires fait défaut, les anciens droits genevois de copropriété sont mentionnés au registre foncier conformément à l'article 45 du titre final du code civil.
 Art. 177 Réclamation
 1 Après l'enquête, le conservateur instruit chaque réclamation, au besoin contradictoirement avec les tiers, et statue en notifiant sa décision à chaque intéressé.
-2 Cette décision est susceptible de recours auprès de l'autorité de surveillance dans un délai de 30 jours.
+2 Cette décision est susceptible de recours auprès de la chambre de surveillance de la Cour de justice dans un délai de 30 jours. (2)
 Art. 178 Mise en vigueur
 1 A l'expiration du délai de recours, le conservateur adresse un rapport au Conseil d'Etat qui procède, par voie d'arrêté, à la clôture des anciens documents et à la mise en vigueur des
 nouveaux.
@@ -979,6 +994,7 @@ Art. 182 Délégation de compétences en matière d'extraits
 les limites des immeubles.
 2 Les informations fournies par les communes sont dépourvues de la foi publique attachée au registre foncier; cette indication doit figurer explicitement sur les documents.
 3 Le conservateur est l'autorité de surveillance des administrations municipales pour l'exercice de cette activité.
+
 Art. 183 Rediffusion des données informatisées
 1 La rediffusion à des tiers de documents de quelque nature que ce soit, comportant des informations obtenues par accès direct à la base de données du registre foncier, doit faire
 l'objet d'une autorisation délivrée par le conservateur.
@@ -1002,7 +1018,6 @@ d) le tableau des estimations ancien état, nouvel état et des soultes;
 e) le tableau de répartition des frais;
 f) le dossier technique cadastral.
 Art. 186 Rectification judiciaire
-
 1 Le Tribunal de première instance est la juridiction compétente pour statuer sur les actions en libération judiciaire en matière de servitudes (art. 736 du code civil), en réinscription de
 droits radiés (art. 975 et 976 du code civil) et en rectification d'inscriptions inexactes (art. 977 du code civil).
 Procédure
@@ -1067,6 +1082,7 @@ a) d'office avant un premier relevé;
 b) si nécessaire avant un renouvellement;
 c) obligatoirement lors d'une mutation aux limites;
 d) ensuite d'une mutation de projet, au sens de l'article 209 de la présente loi.
+
 2 L'action civile est réservée.
 Art. 196 Respect des limites cantonales et communales
 Les limites des biens-fonds doivent coïncider avec celles du canton et celles des communes.
@@ -1151,6 +1167,7 @@ mutation établi par un ingénieur géomètre officiel.
 2 Sauf dans les cas prévus par les instructions fédérales, la matérialisation des points limites doit avoir eu lieu au plus tard au moment de l'enregistrement de la mutation au service de
 la mensuration.
 3 La forme, le contenu et la durée de validité du tableau de mutation jusqu'à son dépôt au registre foncier sont arrêtés dans le règlement d'exécution de la loi et dans les directives
+
 techniques du service de la mensuration.
 4 Lorsque la matérialisation ne peut avoir lieu avant l'enregistrement de la mutation au service de la mensuration, l'ingénieur géomètre officiel signale le fait et procède d'office à cette
 matérialisation dès que possible.
@@ -1173,7 +1190,6 @@ Art. 212 Obligation de mise à jour
 l'état des lieux de sa parcelle.
 2 En cas de refus ou si le propriétaire n'obtempère pas après une sommation du géomètre cantonal, ce dernier fait procéder d'office à la mise à jour. Les frais sont garantis par une
 hypothèque légale au sens de l'article 160 de la présente loi.
-
 Art. 213 Rectifications
 Quiconque constate une erreur dans les documents de la mensuration officielle en informe d'office le service de la mensuration.
 Art. 214 Limites
@@ -1261,7 +1277,6 @@ en rien la responsabilité des contrevenants pour les dommages causés à des ti
 
 Section 2 Amendes
 Art. 226 Amendes
-
 1 Est passible d'une amende administrative de 200 F à 100 000 F tout contrevenant :
 a) à la présente loi;
 b) aux arrêtés édictés en vertu de la présente loi, aux autorisations délivrées et aux décisions prises en application de celle-ci.
@@ -1312,7 +1327,8 @@ Sont abrogées :
 a) la loi d’application du code civil et du code des obligations, du 7 mai 1981;
 b) la loi de procédure civile, du 10 avril 1987;
 c) la loi d’application de la loi fédérale sur les fonds de placement, du 28 juin 1968;
-d) la loi d’application de la loi fédérale sur l’égalité entre femmes et hommes, du 28 mai 1998.
+d) la loi d’application de la loi fédérale sur l’égalité entre femmes et hommes, du 28 mai 1998;
+e) la loi d’application de la loi fédérale sur le partenariat enregistré, du 24 janvier 2008. (2)
 Art. 237 Entrée en vigueur
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
@@ -1333,8 +1349,17 @@ Entrée en vigueur
 01.01.2011
 
 27.05.2011
+27.05.2011
 
 04.08.2011
+27.09.2011
 
-Modification :
+14.10.2011
+
+01.01.2012
+
+Modifications :
 1. n. : 171A
+2. n. : 7A, 17/3, 25/3, section 1A du chap. II du titre I, 26A, 26B, 236/e;
+n.t. : 8/1, 8/2, 15/3d, 29/1, 35/1, 41/2, 118, 177/2
+3. n.t. : 96; a. : 97
