@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.12"
 title: "Verordnung über das Anstellungsverhältnis der Lehrpersonen"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/69803/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/69804/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13704"
 format: "pdf"
 ---
@@ -66,7 +66,6 @@ Anforderungen gemäss Art. 27 Abs. 2 des Bildungsgesetzes nicht erfüllt
 sind, jedoch der Nachweis einer gleichwertigen Ausbildung oder einer
 langjährigen, erfolgreichen Lehrerfahrung mit entsprechender Weiterbildung
 erbracht wird.
-
 1
 
 2
@@ -79,8 +78,9 @@ ABl 2008, 749; geändert durch die AB über Anpassungen im Lohnsystem des
 Staatspersonals und der Lehrpersonen vom 9. September 2008, in Kraft seit 1. Januar
 2009 (ABl 2008, 1503), die AB über Anpassungen im Lohnsystem des Staatspersonals
 und der Lehrpersonen vom 21. September 2010, in Kraft seit 1. Januar 2011 (ABl
-2010, 1841), und den Nachtrag vom 28. Oktober 2010, in Kraft seit 1. August 2011
-(ABl 2010, 2122)
+2010, 1841), den Nachtrag vom 28. Oktober 2010, in Kraft seit 1. August 2011 (ABl
+2010, 2122), und Nachtrag vom 22. November 2011, in Kraft seit 1. Januar 2012 (ABl
+2011, 2022)
 GDB 410.1
 GDB 130.1
 GDB 410.1
@@ -1067,244 +1067,177 @@ Lehrpersonenverordnung
 Anhang 2 16
 Entlöhnung nach Funktionsstufen
 1. Funktionsstufen Lehrpersonen 17
-LohnLohnErfahrungsminimum minimum
-lohnanteil
-2010
-2011
-
-Lohnmaximum
-2010
-
-Lohnmaximum
-2011
-
-1 859
-
-5 474
-
-5 519
-
-3 840
-
-1 950
-
-5 745
-
-5 790
-
-4 000
-
-4 030
-
-2 047
-
-6 032
-
-6 077
-
-21
-
-4 190
-
-4 220
-
-2 143
-
-6 318
-
-6 363
-
-L5
-
-22
-
-4 400
-
-4 440
-
-2 255
-
-6 635
-
-6 695
-
-L6
-
-23
-
-4 610
-
-4 650
-
-2 362
-
-6 951
-
-7 012
-
-L7
-
-24
-
-4 840
-
-4 880
-
-2 479
-
-7 298
-
-7 359
-
-L8
-
-25
-
-5 080
-
-5 120
-
-2 600
-
-7 660
-
-7 720
-
-L9
-
-26
-
-5 340
-
-5 380
-
-2 733
-
-8 052
-
-8 113
-
-L 10
-
-27
-
-5 600
-
-5 650
-
-2 870
-
-8 444
-
-8 520
-
-L 11
-
-28
-
-5 880
-
-5 930
-
-3 012
-
-8 866
-
-8 942
-
-L 12
-
-29
-
-6 180
-
-6 230
-
-3 164
-
-9 319
-
-9 394
-
-L 13
-
-30
-
-6 490
-
-6 540
-
-3 322
-
-9 786
-
-9 862
-
-L 14
-
-31
-
-6 810
-
-6 860
-
-3 484
-
-10 269
-
-10 344
-
-L 15
-
-32
-
-7 150
-
-7 210
-
-3 662
-
-10 781
-
-10 872
-
-L 16
-
-33
-
-7 510
-
-7 570
-
-3 845
-
-11 324
-
-11 415
-
 Funktionsstufe
 
 Funktionswert
+
+Lohnminimum
+2012
+
+Erfahrungslohnanteil
+
+Lohnmaximum
+2012
 
 L1
 
 18
 
-3 630
+3'670
 
-3 660
+1'864
+
+5'534
 
 L2
 
 19
 
-3 810
+3'850
+
+1'955
+
+5'805
 
 L3
 
 20
 
+4'040
+
+2'052
+
+6'092
+
 L4
+
+21
+
+4'240
+
+2'153
+
+6'393
+
+L5
+
+22
+
+4'450
+
+2'260
+
+6'710
+
+L6
+
+23
+
+4'670
+
+2'372
+
+7'042
+
+L7
+
+24
+
+4'900
+
+2'489
+
+7'389
+
+L8
+
+25
+
+5'140
+
+2'611
+
+7'751
+
+L9
+
+26
+
+5'400
+
+2'743
+
+8'143
+
+L 10
+
+27
+
+5'670
+
+2'880
+
+8'550
+
+L 11
+
+28
+
+5'950
+
+3'022
+
+8‘972
+
+L 12
+
+29
+
+6'250
+
+3'174
+
+9'424
+
+L 13
+
+30
+
+6'570
+
+3'337
+
+9‘907
+
+L 14
+
+31
+
+6'890
+
+3'499
+
+10'389
+
+L 15
+
+32
+
+7'240
+
+3'677
+
+10'917
+
+L 16
+
+33
+
+7'590
+
+3'855
+
+11'445
 
 2. Parameter für die Berechnung der Lohnleitlinien
 Die Bandbreiten b, c und d umfassen je 6 Prozent bezogen auf die
@@ -1479,6 +1412,17 @@ L 12
 
 0.80 %
 
+16
+17
+
+Fassung von Anhang 2 gemäss AB über die Anpassungen im Lohnsystem des
+Staatspersonals und der Lehrpersonen vom 9. September 2008
+Fassung von Anhang 2 Ziff. 1 gemäss Nachtrag vom 22. November 2011
+
+Lehrpersonenverordnung
+
+410.12
+
 L 13
 
 25
@@ -1490,18 +1434,6 @@ L 13
 1.68 %
 
 0.80 %
-
-16
-17
-
-Fassung von Anhang 2 gemäss AB über die Anpassungen im Lohnsystem des
-Staatspersonals und der Lehrpersonen vom 9. September 2008
-Fassung von Anhang 2 Ziff. 1 gemäss AB über Anpassungen im Lohnsystem des
-Staatspersonals und der Lehrpersonen vom 21. September 2010
-
-Lehrpersonenverordnung
-
-410.12
 
 L 14
 
@@ -1630,17 +1562,17 @@ Berechnungsfaktor:
 
 auf 50 Prozent eingestellt
 
+Lehrpersonenverordnung
+
+410.12
+
 Lohnentwicklung:
 
 Person 1: 2,32 Prozent
 Person 2: 1,20 Prozent
 
-Lehrpersonenverordnung
-
 Berechnung je Person
 1 und 2:
-
-410.12
 
 (1,2 Prozent x 100) / 100 = 1,20 Prozent
 
