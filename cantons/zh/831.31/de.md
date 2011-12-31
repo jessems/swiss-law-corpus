@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "831.31"
 title: "Zusatzleistungsverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/125688/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/125695/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22508"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ lichen Bedürfnissen der anspruchsberechtigten Person bemessen und persönliche
 beträgt mindestens einen Drittel des Höchstbetrages nach § 11 Abs. 2 Auslagen
 ZLG4.
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 1
 
@@ -50,21 +50,25 @@ Zusatzleistungsverordnung (ZLV)
 B. Krankheits- und Behinderungskosten
 Allgemeines
 a. Verhältnis
-zu anderen
+zu Leistungen
+anderer
 Versicherungen
 
-§ 3. 1 Anspruch auf Vergütung der Kosten besteht nur, soweit
-nicht andere Versicherungen für die Kosten aufkommen. Der Bezug
-einer Hilflosenentschädigung der AHV, der IV, der Unfall- oder der
-Militärversicherung wird nicht berücksichtigt.
+§ 3.17 1 Anspruch auf Vergütung der Kosten besteht nur, soweit
+nicht Leistungen anderer Versicherungen die Kosten decken. Der
+Bezug folgender Leistungen wird nicht berücksichtigt:
+a. Hilflosenentschädigung der AHV, der IV, der Unfall- oder Militärversicherung,
+b. Assistenzbeitrag der IV.
 2 Erhöht sich der Betrag der Kostenvergütung nach Art. 14 Abs. 4
 des Ergänzungsleistungsgesetzes vom 6. Oktober 2006 (ELG)10 oder
-nach Art. 19 b ELV11, so wird die Hilflosenentschädigung der IV und der
-Unfallversicherung von den ausgewiesenen Pflege- und Betreuungskosten nach §§ 11–13 abgezogen. Der Höchstbetrag nach Art. 14
-Abs. 3 lit. a ELG10 darf jedoch nicht unterschritten werden.
+nach Art. 19 b ELV11, werden die Hilflosenentschädigung der IV und der
+Unfallversicherung sowie der Assistenzbeitrag der IV von den ausgewiesenen Pflege- und Betreuungskosten nach §§ 11–13 abgezogen.
+Der Höchstbetrag nach Art. 14 Abs. 3 lit. a ELG10 darf jedoch nicht
+unterschritten werden.
 3 Hat die Krankenversicherung für ihre Vergütung von Pflege- und
 Betreuungskosten zu Hause die Hilflosenentschädigung der IV oder
-der Unfallversicherung angerechnet, so wird die Hilflosenentschädigung im Umfang der Anrechnung nicht von den ausgewiesenen Kosten abgezogen.
+der Unfallversicherung oder den Assistenzbeitrag der IV angerechnet,
+werden diese im Umfang der Anrechnung nicht von den ausgewiesenen Kosten abgezogen.
 4 Bei Anwendung von Art. 14 Abs. 5 ELG10 gelten Abs. 2 und 3
 sinngemäss.
 
@@ -93,18 +97,17 @@ für einzelne Familienangehörige dahinfällt,
 b. die berechtigte Person aus dem Kanton wegzieht oder in den Kanton zuzieht und der andere Kanton auf das Datum der Behandlung
 oder des Kaufs abstellt.
 
-d. Vergütung
-nach dem Tod
-
-§ 6. Ist eine Person gestorben, die in die Berechnung der jährlichen Ergänzungsleistungen einbezogen war, werden die von ihr verursachten Krankheits- und Behinderungskosten sowie die Kosten für
-Hilfsmittel vergütet, wenn dies innert zwölf Monaten nach ihrem Tod
-verlangt wird.
 2
 
 Zusatzleistungsverordnung (ZLV)
 
 831.31
 
+§ 6. Ist eine Person gestorben, die in die Berechnung der jähr- d. Vergütung
+lichen Ergänzungsleistungen einbezogen war, werden die von ihr ver- nach dem Tod
+ursachten Krankheits- und Behinderungskosten sowie die Kosten für
+Hilfsmittel vergütet, wenn dies innert zwölf Monaten nach ihrem Tod
+verlangt wird.
 § 7. 1 Die Beteiligung der Versicherten nach Art. 64 des Bundes- Kosten
 gesetzes über die Krankenversicherung vom 18. März 1994 (KVG)12 an aus KVG
 Kosten für Leistungen, welche die obligatorische Krankenpflegeversicherung übernimmt, wird vergütet.
@@ -135,14 +138,7 @@ a. ärztlich verordnete Erholungskuren in einem Heim oder Spital,
 b. ärztlich verordnete Badekuren, wenn die versicherte Person während des Kuraufenthalts unter ärztlicher Kontrolle stand.
 2 Von den Kosten wird ein angemessener Betrag für den Lebensunterhalt abgezogen.
 3 Die Kostenbegrenzung gemäss § 11 Abs. 1 ZLG4 gilt sinngemäss.
-§ 11. 1 Bedarf eine zu Hause lebende Person wegen Alter, Invali- Zu Hause
-dität, Unfall oder Krankheit der Hilfe, Pflege oder Betreuung, werden lebende
-die Kosten vergütet. Dies gilt auch, wenn die Leistungen in einem Personen
-a. Im
-Tagesheim, Tagesspital oder Ambulatorium erbracht werden.
-Allgemeinen
-
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 3
 
@@ -150,6 +146,15 @@ Allgemeinen
 
 Zusatzleistungsverordnung (ZLV)
 
+Zu Hause
+lebende
+Personen
+a. Im
+Allgemeinen
+
+§ 11. 1 Bedarf eine zu Hause lebende Person wegen Alter, Invalidität, Unfall oder Krankheit der Hilfe, Pflege oder Betreuung, werden
+die Kosten vergütet. Dies gilt auch, wenn die Leistungen in einem
+Tagesheim, Tagesspital oder Ambulatorium erbracht werden.
 2 Werden die Leistungen durch private Träger erbracht, werden die
 Kosten insoweit vergütet, als sie den Kosten für die Leistungserbringung durch öffentliche oder gemeinnützige Träger entsprechen.
 3 Sind die Tarife der Leistungserbringenden nach den Einkommensoder Vermögensverhältnissen abgestuft, wird nur der tiefste Tarif angerechnet.
@@ -167,6 +172,7 @@ a. nicht in der Berechnung der Ergänzungsleistungen der bedürftigen
 Person eingeschlossen sind und
 b. durch die Pflege und Betreuung eine länger dauernde, wesentliche
 Erwerbseinbusse erleiden.
+3 Ein Anspruch auf einen Assistenzbeitrag der IV geht den Ansprüchen gemäss Abs. 1 und 2 vor.16
 
 c. Bei direkt
 angestelltem
@@ -182,22 +188,18 @@ beigezogen oder werden seine Vorgaben nicht eingehalten, werden
 keine Kosten vergütet.
 3 Bei Personen ohne Zulassung nach Art. 39 oder Art. 45–49 KVV13
 werden höchstens Fr. 30 brutto pro Stunde, bei Personen mit Zulassung höchstens Fr. 45 brutto pro Stunde vergütet.
-
-Behinderte in
-Tagesstrukturen
-
-§ 14. 1 Kosten für Hilfe, Pflege und Betreuung von Behinderten
-in Tagesheimen, Beschäftigungsstätten und ähnlichen Tagesstrukturen
-werden vergütet, wenn
-a. sich die behinderte Person mindestens zwei Stunden pro Tag dort
-aufhält,
-
+4 Ein Anspruch auf einen Assistenzbeitrag der IV geht den Ansprüchen gemäss Abs. 1–3 vor.16
 4
 
 Zusatzleistungsverordnung (ZLV)
 
 831.31
 
+§ 14. 1 Kosten für Hilfe, Pflege und Betreuung von Behinderten Behinderte in
+in Tagesheimen, Beschäftigungsstätten und ähnlichen Tagesstrukturen Tagesstrukturen
+werden vergütet, wenn
+a. sich die behinderte Person mindestens zwei Stunden pro Tag dort
+aufhält,
 b. die Tagesstruktur von einem öffentlichen oder gemeinnützigen
 Träger betrieben wird und
 c. die Entlöhnung für eine Beschäftigung der behinderten Person in
@@ -225,22 +227,24 @@ der Verordnung über die Abgabe von Hilfsmitteln durch die Altersversicherung vo
 b. die Kosten für weitere, vom Kantonalen Sozialamt bezeichnete
 Hilfsmittel, Pflegehilfs- und Behandlungsgeräte,
 c. die Kosten für Ersatzteile und Behelfe, die im Rahmen eines chirurgischen Eingriffes eingesetzt werden.
-4 Für die Vergütung der Reparatur-, Anpassungs- und Erneuerungskosten sowie der Kosten für das Gebrauchstraining gelten sinngemäss die Vorschriften der Invalidenversicherung.
-5 Wird ein Hilfsmittel im Ausland angeschafft, ist der in der
-Schweiz hiefür vorgesehene Preis massgebend, sofern er offensichtlich
-niedriger ist.
-§ 17. 1 Ist zweifelhaft, ob ein Hilfsmittel notwendig oder dessen b. Abklärung
-Ausführung einfach und zweckmässig ist, hat die oder der Versicherte
-eine entsprechende Bescheinigung einer Ärztin oder eines Arztes, einer
-Spezialstelle für Invalidenhilfe oder einer Beschäftigungstherapiestelle beizubringen.
-1. 1. 11 - 71
+4 Für die Vergütung der Reparatur-, Anpassungs- und Erneuerungskosten sowie der Kosten für das Gebrauchstraining gelten sinngemäss
+die Vorschriften der Invalidenversicherung.
+5 Wird ein Hilfsmittel im Ausland angeschafft, ist der in der Schweiz
+hiefür vorgesehene Preis massgebend, sofern er offensichtlich niedriger
+ist.
+1. 1. 12 - 75
 
 5
 
 831.31
+b. Abklärung
 
 Zusatzleistungsverordnung (ZLV)
 
+§ 17. 1 Ist zweifelhaft, ob ein Hilfsmittel notwendig oder dessen
+Ausführung einfach und zweckmässig ist, hat die oder der Versicherte
+eine entsprechende Bescheinigung einer Ärztin oder eines Arztes, einer
+Spezialstelle für Invalidenhilfe oder einer Beschäftigungstherapiestelle beizubringen.
 2 Bei Hörapparaten ist die Bescheinigung von einer Fachperson
 auszustellen, die von der Invalidenversicherung für die Begutachtung
 von Hörmitteln anerkannt ist.
@@ -274,15 +278,16 @@ zur Anrechenbarkeit von Kosten erlassen.
 3 Bei Zuschüssen an in anerkannten Heimen oder Spitälern lebende
 Personen gemäss Art. 10 Abs. 2 ELG10 sind die Karenzfrist von § 13
 ZLG4 betreffend die Wohnsitzdauer im Kanton Zürich und das Erfordernis des tatsächlichen Aufenthalts im Kanton Zürich nicht anwendbar.15
-4 Bei Zuschüssen an invalide Personen nach Art. 7 des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von
-invaliden Personen vom 6. Oktober 2006 (IFEG)9 sind die Karenzfristen von Art. 5 ELG10 und § 13 ZLG4 betreffend die Wohnsitzdauer in
-der Schweiz oder im Kanton Zürich und das Erfordernis des tatsächlichen Aufenthalts im Kanton Zürich nicht anwendbar.
 
 6
 
 Zusatzleistungsverordnung (ZLV)
 
 831.31
+
+4 Bei Zuschüssen an invalide Personen nach Art. 7 des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von
+invaliden Personen vom 6. Oktober 2006 (IFEG)9 sind die Karenzfristen von Art. 5 ELG10 und § 13 ZLG4 betreffend die Wohnsitzdauer in
+der Schweiz oder im Kanton Zürich und das Erfordernis des tatsächlichen Aufenthalts im Kanton Zürich nicht anwendbar.
 
 § 21. Auf Einkommens- und Vermögensverzichte sind Art. 11 Verzicht auf
 Einkommen
@@ -315,16 +320,30 @@ LS 412.100.
 7 LS 855.2.
 8 SR 831.135.1.
 9 SR 831.26.
-10 SR 831.30.
-11 SR 831.301.
+2
+
+1. 1. 12 - 75
+
+7
+
+831.31
+
+10
+
+Zusatzleistungsverordnung (ZLV)
+
+SR 831.30.
+SR 831.301.
 12 SR 832.10.
 13 SR 832.102.
 14 Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 385; ABl 2010, 1242). In Kraft
 seit 1. Juli 2010.
 15 Eingefügt durch RRB vom 18. August 2010 (OS 65, 698; ABl 2010, 1783). In
 Kraft seit 1. Januar 2011.
-2
+16 Eingefügt durch RRB vom 28. September 2011 (OS 66, 865; ABl 2011, 2833).
+In Kraft seit 1. Januar 2012.
+17 Fassung gemäss RRB vom 28. September 2011 (OS 66, 865; ABl 2011, 2833).
+In Kraft seit 1. Januar 2012.
+11
 
-1. 1. 11 - 71
-
-7
+8
