@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.15"
 title: "Verordnung über die Ausübung der Jagd in den Jahren 2009, 2010 und 2011"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/19647/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/19648/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4543"
 format: "pdf"
 ---
@@ -131,7 +131,6 @@ Ausstellungsdaten
 
 1. September des laufenden Jahres ausgestellt.
 2 Nach dieser Frist können diese Patente nicht mehr geändert werden. Ihre
-
 Rückzahlung unter den Bedingungen nach Artikel 22 Abs. 4 JaG bleibt
 vorbehalten.
 3 Die Patente D, E, E Kormoran, F, G und H werden bis zum 31. Dezember
@@ -164,10 +163,8 @@ Umgebung), 1004 (Moléson, Vudalla, Entre-Deux-Dents und
 Umgebung), 1501 (Teysachaux, Vanil-des-Artses und Umgebung).
 Art. 5
 Herbstjagd im Gebirge
-Das Patent A berechtigt den Inhaber, in den Gebirgsgegenden nach
+1 Das Patent A berechtigt den Inhaber, in den Gebirgsgegenden nach
 Artikel 4 folgendes Wild abzuschiessen:
-
-1
 
 3
 
@@ -270,11 +267,8 @@ des Reglements über die Ausübung der Jagd ausfüllen. Die erlegten
 Gämsen müssen auf der Heimkehr einem Wildhüter-Fischereiaufseher
 vorgewiesen werden.
 Art. 7
-
 Herbstjagd im Flachland
-
 1 Das Patent B berechtigt den Inhaber, folgendes Wild abzuschiessen:
-
 5
 
 Ausübung der Jagd in den Jahren 2009, 2010 und 2011 – V
@@ -410,7 +404,6 @@ bewilligten Jagdperiode aufgestellte Hochsitze können vom Amt
 beschlagnahmt werden.
 5 Werden vor Ende der in Absatz 2 festgesetzten Perioden 25 Hirsche
 abgeschossen, so wird diese Jagd abgebrochen. Werden bis Ende dieser
-
 8
 
 Ausübung der Jagd in den Jahren 2009, 2010 und 2011 – V
@@ -500,16 +493,16 @@ Steinmarder und Baummarder abzuschiessen.
 mit Ausnahme der Freitage.
 3 Die Treibjagd ist verboten.
 4 Für diese Jagd darf das Wild nur mit Schrot abgeschossen werden.
+
 Art. 12
 Jagd auf Wildschweine im Gebirge
-Das Patent D berechtigt den Inhaber, in den Wildsektoren Nr. 0507
+1 Das Patent D berechtigt den Inhaber, in den Wildsektoren Nr. 0507
 (Schwyberg und Umgebung), 0508 (Ättenberg und Umgebung), 0511 (Les
 Recardets, Bürglenberg, Spielmannda und Umgebung) und 1004 (Moléson,
 Vudalla, Entre-Deux-Dents und Umgebung) Wildschweine abzuschiessen.
 2 Diese Jagd ist gestattet:
 – vom 21. September bis 31. Dezember 2009,
 – vom 20. September bis 30. Dezember 2010,
-1
 
 10
 
@@ -554,10 +547,6 @@ führen).
 – vom 2. November 2011 bis 14. Februar 2012
 (Dachse: bis 14. Januar 2012),
 mit Ausnahme der Freitage.
-3 Die Jagd auf Wildschweine ist gestattet:
-– vom 2. November bis 31. Dezember 2009,
-– vom 2. November bis 30. Dezember 2010, 1)
-– vom 2. November bis 31. Dezember 2011,
 
 11
 
@@ -565,6 +554,15 @@ Ausübung der Jagd in den Jahren 2009, 2010 und 2011 – V
 
 922.15
 
+3 Die Jagd auf Wildschweine ist gestattet:
+
+–
+–
+–
+
+vom 2. November bis 31. Dezember 2009,
+vom 2. November bis 30. Dezember 2010, 1)
+vom 2. November bis 31. Dezember 2011, 2)
 mit Ausnahme der Freitage. Ist die Anzahl der während dieser Perioden
 abgeschossenen Wildschweine ungenügend, so kann die Direktion der
 Institutionen und der Land- und Forstwirtschaft diese Jagd bis Ende
@@ -580,9 +578,14 @@ Wildschweine ist der Kugelschuss mit der Waffe mit gezogenem Lauf
 gestattet.
 1) Verlängert
 
+2010_148).
+
 bis 31.1.2011 durch die Verordnung vom 17.12.2010 (ASF
 
-2010_148).
+2) Verlängert
+
+bis 31.1.2012, mit Ausnahme der Wildschutzgebiete und
+Teilschutzgebiete, durch die Verordnung vom 30.11.2011 (ASF 2011_133).
 
 Art. 14
 
@@ -599,7 +602,15 @@ ausser an Dienstagen und Freitagen im Monat Oktober und an Freitagen
 in den Monaten November, Dezember und Januar.
 3 Diese Jagd steht nur Jägern offen, die Inhaber des Patentes D für die
 laufende Jagdsaison sind.
+
+12
+
+Ausübung der Jagd in den Jahren 2009, 2010 und 2011 – V
+
+922.15
+
 4 Nur das Schiessen am Anstand ist erlaubt. Es darf nur vom Waldrand aus
+
 in der Nähe des Weges Portalban–Gletterens sowie in diesem Wald
 geschossen werden.
 5 Jegliches Schiessen im Abstand von weniger als 100 m von Häusern ist
@@ -607,13 +618,7 @@ verboten, es sei denn, es wurde eine Zustimmung nach Artikel 6 Abs. 2 Bst.
 a JaAusR erteilt; Chalets, Mobile Homes und Wohnwagen gelten als
 Häuser.
 6 Hochsitze des Typs «Leiter-Sitz» dürfen 3 Tage vor der Öffnung dieser
-Jagd bis 3 Tage nach Ende dieser Jagd aufgestellt werden; der Wildhüter12
-
-Ausübung der Jagd in den Jahren 2009, 2010 und 2011 – V
-
-922.15
-
-Fischereiaufseher muss vorgängig informiert werden. Ausserhalb der
+Jagd bis 3 Tage nach Ende dieser Jagd aufgestellt werden; der WildhüterFischereiaufseher muss vorgängig informiert werden. Ausserhalb der
 bewilligten Jagdperiode aufgestellte Hochsitze können vom Amt
 beschlagnahmt werden.
 7 Der Einsatz von Hunden ist verboten, mit Ausnahme der Schweisshunde
@@ -643,7 +648,15 @@ Ausnahme der Gebiete, die sich in Wildschutzgebieten befinden;
 2 Diese Jagd ist gestattet:
 – vom 1. Dezember 2009 bis 30. Januar 2010,
 – vom 1. Dezember 2010 bis 31. Januar 2011,
-– vom 1. Dezember 2011 bis 31. Januar 2012,
+13
+
+Ausübung der Jagd in den Jahren 2009, 2010 und 2011 – V
+
+922.15
+
+–
+
+vom 1. Dezember 2011 bis 31. Januar 2012,
 mit Ausnahme der Freitage.
 3 Die Jagd mit dem Patent E ist nur bis zu einer Entfernung von höchstens
 100 m vom Ufer gestattet. Ausserhalb dieser Grenze müssen die Waffen
@@ -652,26 +665,18 @@ die Grenze zu einem Wildschutzgebiet, so ist die Jagd nur vom Ufer aus
 gestattet, das dem Wildschutzgebiet gegenüberliegt.
 4 Der Abschuss der Kormorane ist an den Ufern des Neuenburger-, des
 Murten-, des Schiffenen- und des Greyerzersees nicht gestattet.
-13
-
-Ausübung der Jagd in den Jahren 2009, 2010 und 2011 – V
-
-922.15
-
-5
-
-Das Patent E Kormoran berechtigt den Inhaber, ausschliesslich die
+5 Das Patent E Kormoran berechtigt den Inhaber, ausschliesslich die
 Kormorane gemäss den Bestimmungen dieses Artikels abzuschiessen.
 Art. 16
-
 Jagd auf dem Neuenburgersee
-
 Das Patent F berechtigt den Inhaber, vom 1. Oktober bis 31. Januar auf
 dem Neuenburgersee Wasserwild vom Schiff aus in den Grenzen, die vom
 Konkordat vom 19. Februar 1998 über die Jagd auf dem Neuenburgersee
 festgesetzt wurden, abzuschiessen.
 Art. 17
+
 Jagd auf dem Murtensee
+
 Das Patent G berechtigt den Inhaber, vom 1. Oktober bis 31. Januar auf
 dem Murtensee Wasserwild vom Schiff aus in den Grenzen, die vom
 Konkordat vom 19. Februar 1998 über die Jagd auf dem Murtensee
@@ -690,15 +695,6 @@ auf dem Greyerzer-, dem Montsalvens- und dem Schiffenensee das
 Wasserwild nach Artikel 7 vom Schiff aus abzuschiessen.
 2 Der Abschuss der Kormorane ist auf dem Greyerzer- und dem
 Schiffenensee nicht gestattet.
-2. HUNDE
-Art. 19
-1 Unter den Bedingungen nach Artikel 28 JaAusR sind die Hundeproben
-
-erlaubt:
-– vom 2. bis 19. September 2009,
-– vom 1. bis 18. September 2010,
-– vom 1. bis 17. September 2011,
-ausser an Dienstagen und Freitagen.
 
 14
 
@@ -706,28 +702,25 @@ Ausübung der Jagd in den Jahren 2009, 2010 und 2011 – V
 
 922.15
 
-2
-
-Nach Rücksprache mit dem zuständigen Wildhüter-Fischereiaufseher
+2. HUNDE
+Art. 19
+1 Unter den Bedingungen nach Artikel 28 JaAusR sind die Hundeproben
+erlaubt:
+– vom 2. bis 19. September 2009,
+– vom 1. bis 18. September 2010,
+– vom 1. bis 17. September 2011,
+ausser an Dienstagen und Freitagen.
+2 Nach Rücksprache mit dem zuständigen Wildhüter-Fischereiaufseher
 können Hundeproben mit jungen Hunden (weniger als 3 Jahre alt) oder
 Hunden in Ausbildung bereits ab dem 15. August, mit Ausnahme der
 Dienstage und Freitage, durchgeführt werden.
 3. KONTROLLE DES ERLEGTEN WILDES
 Art. 20
-
 Kontrollformulare und Kontrollmarken
-
 1 Mit dem Patent A wird entsprechend den bezahlten Taxen abgegeben:
-
-–
-
-eine Kontrollmarke (Armband) für die Gämse.
-
+– eine Kontrollmarke (Armband) für die Gämse.
 2 Mit dem Patent B werden entsprechend den bezahlten Taxen abgegeben:
-
-–
-
-eine oder zwei Kontrollmarken (Armband) für das Reh von 13 kg oder
+– eine oder zwei Kontrollmarken (Armband) für das Reh von 13 kg oder
 mehr;
 – eine Kontrollmarke (Armband) für das Reh von weniger als 13 kg.
 3 Mit dem Patent für die Hirschjagd wird abgegeben:
@@ -747,6 +740,12 @@ beträgt diese Entschädigung 100 Franken; die Trophäe wird
 beschlagnahmt;
 – 250 Franken für eine Gämse im Alter von 2½ Jahren und älter des
 anderen Geschlechts als desjenigen, das nach Artikel 6 zugeteilt wurde,
+15
+
+Ausübung der Jagd in den Jahren 2009, 2010 und 2011 – V
+
+922.15
+
 oder für eine Gämse im Alter von 3½ Jahren und älter anstatt eines
 Jährlings; für eine Gämse im Alter von 2½ Jahren anstatt eines
 Jährlings beträgt diese Entschädigung 100 Franken; die Trophäe wird
@@ -757,17 +756,9 @@ beschlagnahmt;
 – 150 Franken für ein Reh von 13 kg oder mehr anstatt eines Rehs von
 weniger als 13 kg oder für einen Rehbock anstatt einer Rehgeiss oder
 umgekehrt; die Trophäe des Rehbocks wird beschlagnahmt.
-15
-
-Ausübung der Jagd in den Jahren 2009, 2010 und 2011 – V
-
-922.15
-
 2 Wird eine Bache, die gestreifte Frischlinge führt oder ein Wildschwein
-
 mit einem Sender oder Ortungsgerät erlegt, wird das Tier beschlagnahmt.
 3 Wird ein Gänsesäger oder eine nach dem kantonalen Recht geschützte
-
 Ente erlegt (namentlich Knäckente, Schnatterente, Pfeifente, Spiessente,
 Löffelente, Schellente), so muss das Tier einem WildhüterFischereiaufseher abgegeben werden; das Tier wird beschlagnahmt. Der
 Jäger muss eine Entschädigung von 30 Franken bezahlen.
@@ -779,11 +770,15 @@ Art. 22
 Widerhandlungen gegen die Bestimmungen dieser Verordnung gelten als
 Übertretungen im Sinne von Artikel 54 Abs. 1 Bst. b und Abs. 3 JaG.
 Art. 23
+
 Aufhebung bisherigen Rechts
+
 Die Verordnung vom 7. Juni 2006 über die Ausübung der Jagd in den
 Jahren 2006, 2007 und 2008 (SGF 922.15) wird aufgehoben.
 Art. 24
+
 Inkrafttreten
+
 Diese Verordnung tritt am 1. Juli 2009 in Kraft.
 
 16
