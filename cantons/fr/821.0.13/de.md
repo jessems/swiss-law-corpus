@@ -1,200 +1,86 @@
 ---
 jurisdiction: "FR"
 number: "821.0.13"
-title: "Beschluss über den Gesundheitsrat und die Kommission für Gesundheitsplanung"
+title: "Verordnung über den Gesundheitsrat"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/22868/de"
+version: "2012-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.13/versions/5465/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5206"
-format: "pdf"
+format: "lexwork"
 ---
 
 821.0.13
-Beschluss
-vom 28. November 2000
 
-über den Gesundheitsrat und die Kommission für
-Gesundheitsplanung
+Verordnung über den Gesundheitsrat
+
+vom 06.12.2011 (Fassung in Kraft getreten am 01.01.2012)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf die Artikel 14 und 15 des Gesundheitsgesetzes vom
-16. November 1999;
-auf Antrag der Gesundheits- und Sozialfürsorgedirektion,
+
+gestützt auf Artikel 14 des Gesundheitsgesetzes vom 16. November 1999;
+
+auf Antrag der Direktion für Gesundheit und Soziales,
 
 beschliesst:
-Art. 1
-Gegenstand
-Dieser Beschluss regelt die Zusammensetzung, die Kompetenzen und die
-Organisation des Gesundheitsrats und der Kommission für
-Gesundheitsplanung.
-Art. 2
 
-Kompetenzen
-a) Gesundheitsrat
-1 Der Gesundheitsrat nimmt namentlich Stellung zu:
-a) wichtigen Optionen in der Gesundheitspolitik, einschliesslich auf dem
-Gebiet der psychischen Gesundheit;
-b) ethischen Aspekten des Gesundheitswesens sowie zu allen weiteren
-Fragen von allgemeinem Interesse, die ihm unterbreitet werden, soweit
-sie nicht technischer oder spezifischer Aspekte wegen in den
-Zuständigkeitsbereich
-eines
-anderen
-im
-Gesundheitsgesetz
-vorgesehenen Beratungsorgans fallen;
-c) Entwürfen für Erlasse auf dem Gebiet der Gesundheit.
-2 Er kann dem Staatsrat und der Direktion für Gesundheit und Soziales (die
-Direktion) Empfehlungen und Vorschläge unterbreiten.
-Art. 3
+###### Art. 1 Gegenstand
 
-b) Kommission für Gesundheitsplanung
+<sup>1</sup> Diese Verordnung regelt die Kompetenzen, die Zusammensetzung und die Organisation des Gesundheitsrats.
 
-1
+###### Art. 2 Kompetenzen
 
-Die Kommission für Gesundheitsplanung erarbeitet zuhanden des
-Staatsrats die spitalmedizinische Planung sowie die übrigen Teilbereiche
-der Planung, die sich auf die ambulante Pflege, die Organisationen der
-1
+<sup>1</sup> Der Gesundheitsrat nimmt namentlich Stellung zu:
 
-Gesundheitsrat und Kommission für Gesundheitsplanung – B
+- a) wichtigen Optionen in der Gesundheitspolitik, einschliesslich des Gebiets der psychischen Gesundheit;
+- b) ethischen Aspekten des Gesundheitswesens und zu allen weiteren Fragen von allgemeinem Interesse, die ihm unterbreitet werden, soweit sie nicht wegen technischer oder spezifischer Aspekte in den Zuständigkeitsbereich eines anderen im Gesundheitsgesetz vorgesehenen Beratungsorgans fallen;
+- c) Entwürfen für Erlasse auf dem Gebiet der Gesundheit.
 
-821.0.13
+<sup>2</sup> Er kann dem Staatsrat und der Direktion für Gesundheit und Soziales Empfehlungen und Vorschläge unterbreiten.
 
-Krankenpflege und Hilfe zu Hause, die Pflegeheime und übrigen
-Betagtenheime und die Organisation der Pflege der psychischen Gesundheit
-beziehen. Sie sorgt für ihre Koordination mit dem kantonalen Plan für
-Gesundheitsförderung und Prävention.
-2 Sie ist insbesondere befugt:
-a) sich über den Pflegebedarf der Bevölkerung und die spezifischen Mittel
-zu dessen Befriedigung zu äussern;
-b) die Aufträge der Institutionen des Gesundheitswesens (die
-Institutionen) nach Institutionskategorie zu bestimmen;
-c) die Normen festzusetzen, nach denen der Bedarf der Institutionen an
-Betten sowie an hoch technisierter und spitzenmedizinischer
-Ausrüstung entsprechend der Institutionskategorie bestimmt wird;
-d) Stellung zu Anträgen zu nehmen, die den Bau, den Umbau und die
-Ausrüstung der kantonalen oder subventionierten Institutionen
-betreffen.
-3 Sie evaluiert in regelmässigen Zeitabständen die Gesundheitsplanung und
-kann dem Staatsrat über die Direktion Vorschläge und Anregungen
-unterbreiten.
-Art. 4
+###### Art. 3 Zusammensetzung
 
-Zusammensetzung
-a) Gesundheitsrat
-1 Der Gesundheitsrat besteht aus dreizehn Mitgliedern, die vom Staatsrat
-ernannt werden.
-2 Fünf Mitglieder werden unter Personen ausgewählt, die wegen ihrer
-Kenntnisse und ihrer Erfahrung auf den Gebieten Ethik, Recht, Wirtschaft,
-Soziales oder im Gesundheitswesen anerkannt sind.
-3 Die übrigen acht Mitglieder werden nach den folgenden Kriterien
-gewählt:
-a) zwei Personen als Vertretung der Patientenvereinigungen;
-b) eine Person als Vertretung der freiburgischen Krankenversicherer;
-c) eine Person als Vertretung der Institutionen;
-d) drei
-Personen
-als
-Vertretung
-der
-Berufsverbände
-der
-Gesundheitsfachleute;
-e) eine Person als Vertretung der Organisationen für die Pflege der
-psychischen Gesundheit.
-4 Wenn nötig kann der Gesundheitsrat externe Sachverständige beiziehen.
+<sup>1</sup> Der Gesundheitsrat besteht aus elf bis dreizehn Mitgliedern, die vom Staatsrat ernannt werden.
 
-2
+<sup>2</sup> Drei bis fünf Mitglieder werden unter Personen ausgewählt, die wegen ihrer Kenntnisse und ihrer Erfahrung auf den Gebieten Ethik, Recht, Wirtschaft, Soziales oder im Gesundheitswesen anerkannt sind.
 
-Gesundheitsrat und Kommission für Gesundheitsplanung – B
+<sup>3</sup> Die übrigen acht Mitglieder werden nach den folgenden Kriterien gewählt:
 
-821.0.13
+- a) zwei Personen vertreten die Patientenvereinigungen;
+- b) eine Person vertritt die freiburgischen Krankenversicherer;
+- c) eine Person vertritt die Institutionen des Gesundheitswesens;
+- d) drei Personen vertreten die Berufsverbände der Gesundheitsfachleute;
+- e) eine Person vertritt die Organisationen für die Pflege der psychischen Gesundheit.
 
-5
+<sup>4</sup> Wenn nötig kann der Gesundheitsrat externe Sachverständige beiziehen.
 
-Die Präsidentin oder der Präsident wird vom Staatsrat unter den
-Mitgliedern des Gesundheitsrats bezeichnet.
-6 Das Sekretariat des Gesundheitsrats wird vom Amt für Gesundheit
-sichergestellt.
-Art. 5
+<sup>5</sup> Die Präsidentin oder der Präsident wird vom Staatsrat unter den Mitgliedern des Gesundheitsrats bezeichnet.
 
-b) Kommission für Gesundheitsplanung
+<sup>6</sup> Das Sekretariat des Gesundheitsrats wird vom Amt für Gesundheit geführt.
 
-1
+###### Art. 4 Organisation und Entschädigungen
 
-Die Kommission für Gesundheitsplanung besteht aus dreizehn
-Mitgliedern.
-2 Mitglieder von Amtes wegen sind:
-a) die Vorsteherin oder der Vorsteher der Direktion (Vorsitz);
-b) die Leiterin oder der Leiter des Amtes für Gesundheit;
-c) die Kantonsärztin oder der Kantonsarzt.
-3 Fünf Personen werden vom Staatsrat ernannt:
-a) eine Person als Vertretung der freiburgischen Krankenversicherer;
-b) zwei Personen als Vertretung der Institutionen;
-c) eine Person als Vertretung der Gemeinden;
-d) ein Oberamtmann.
-4 Fünf Personen werden vom Grossen Rat ernannt.
-5 Der private Sektor und so weit wie möglich die Regionen werden gerecht
-vertreten.
-Art. 6
+<sup>1</sup> Die Organisation des Gesundheitsrats richtet sich nach den Bestimmungen des Reglements vom 31. Oktober 2005 über die Organisation und die Arbeitsweise der Kommissionen des Staates.
 
-Organisation
-a) Sitzungen
-1 Die Präsidentin oder der Präsident beruft die Mitglieder ein, wenn die
-Geschäfte es erfordern, mindestens jedoch zweimal jährlich.
-2 Ausserdem treten die Mitglieder auf schriftliches Verlangen von drei
-Mitgliedern zusammen.
-Art. 7
+<sup>2</sup> Die Mitglieder des Gesundheitsrats werden nach den Bestimmungen der Verordnung vom 16. November 2010 über die Entschädigung der Mitglieder der Kommissionen des Staates entschädigt.
 
-b) Betrieb
+###### Art. 5 Aufhebung bisherigen Rechts
 
-1
+<sup>1</sup> Der Beschluss vom 28. November 2000 über den Gesundheitsrat und die Kommission für Gesundheitsplanung (SGF 821.0.13) wird aufgehoben.
 
-Wird keine Übereinstimmung erzielt, so werden die Entscheide des
-Gesundheitsrats und der Kommission für Gesundheitsplanung nach der
-Mehrheit der anwesenden Mitglieder gefällt. Die Entscheide müssen eine
-Zusammenfassung der Stellungnahmen der Minderheiten enthalten.
-2 Bei Stimmengleichheit entscheidet die Präsidentin oder der Präsident.
-3 Ausnahmsweise können die Mitglieder ausserhalb der ordentlichen
-Sitzungen auf dem Zirkulationsweg befragt werden.
+###### Art. 6 Inkrafttreten
 
-3
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
-821.0.13
+2011_136
 
-Gesundheitsrat und Kommission für Gesundheitsplanung – B
+# Änderungstabelle – Nach Beschlussdatum
 
-Art. 8
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 06.12.2011 | Erlass | Grunderlass | 01.01.2012 | 2011_136 |
 
-c) Entschädigungen
+# Änderungstabelle – Nach Artikel
 
-Die Mitglieder des Gesundheitsrats und der Kommission für
-Gesundheitsplanung
-werden
-nach
-den
-Bestimmungen
-des
-Staatsratsbeschlusses vom 28. November 1983 betreffend die
-Entschädigungen der Mitglieder der Kommissionen der Staatsverwaltung
-entschädigt.
-Art. 9
-
-Inkrafttreten und Veröffentlichung
-
-1 Dieser Beschluss tritt am 1. Januar 2001 in Kraft.
-2
-
-Er wird im Amtsblatt veröffentlicht
-Gesetzessammlung aufgenommen.
-
-und
-
-in
-
-die
-
-Amtliche
-
-4
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 06.12.2011 | 01.01.2012 | 2011_136 |
