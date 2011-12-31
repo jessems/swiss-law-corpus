@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "312.111"
 title: "Vollzugsverordnung zum Gesetz über die Landwirtschaft"
 lang: "de"
-version: "2010-05-01"
-source: "https://www.lexfind.ch/tolv/81761/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/81762/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16589"
 format: "pdf"
 ---
@@ -66,7 +66,7 @@ c) Budget und Finanzplan.
 1
 2
 
-SRSZ 1.2.2011
+SRSZ 1.2.2012
 
 1
 
@@ -81,13 +81,13 @@ und Ökologie beurteilt.
 
 Beiträge
 
+1
 Anrechenbar sind nur jene Kosten, die einen unmittelbaren Zusammenhang
 mit dem Projekt aufweisen. Nicht anrechenbar sind insbesondere eigene Verwaltungskosten.
 2
 Beiträge von mindestens Fr. 5 000.-- werden im Rahmen des jährlichen Voranschlags als einmalige oder zeitlich begrenzte Starthilfe ausgerichtet.
 3
 Sie können auch pauschal entrichtet werden.
-1
 
 III. Selbsthilfe
 §7
@@ -104,34 +104,8 @@ Das Beitragsgesuch ist jährlich einzureichen. Die Rechnung des Vorjahres
 sowie das Budget des Gesuchsjahres sind beizulegen.
 
 §85
-
-Viehversicherungen
-
-Der Kanton unterstützt Viehversicherungen von bäuerlichen Organisationen,
-deren Mitglieder Bewirtschafterinnen oder Bewirtschafter mit Wohnsitz im Kanton Schwyz sind, mit jährlichen Beiträgen.
-2
-Die Beiträge betragen:
-a) je Rindvieh: Fr. 3.50;
-b) je Schaf, Ziege und Zuchtschwein: Fr. 1.--.
-3
-Die Viehversicherungen unterbreiten dem Amt für Landwirtschaft alljährlich bis
-31. August die zur Berechnung der Beiträge erforderlichen Unterlagen.
-1
-
 §96
 
-Hagelversicherung
-
-Die Schweizerische Hagelversicherungsgesellschaft in Zürich erhält zu Gunsten
-der versicherten landwirtschaftlichen Grundeigentümer im Kanton Schwyz einen
-jährlichen Beitrag von 10 % der Nettoprämien, abzüglich der Rückvergütungen.
-2
-Sie unterbreitet dem Amt für Landwirtschaft alljährlich die erforderlichen Unterlagen zur Berechnung des Kantonsbeitrages.
-1
-
-2
-
-312.111
 IV. Besonders ökologische Produktionsformen
 § 10 7
 
@@ -145,12 +119,17 @@ Beitragsvoraussetzungen
 Beiträge für die erstmalige Umstellung auf biologische Produktionsform erhalten Bewirtschafterinnen und Bewirtschafter, welche die Voraussetzungen nach
 Art. 11 der Verordnung über die Direktzahlungen an die Landwirtschaft (DZV)
 vom 7. Dezember 19988 erfüllen.
+
+1
+
 2
+
+312.111
 Beiträge für die Neu- oder Ersatzanpflanzung von Hochstamm-Feldobstbäumen
 erhalten Bewirtschafterinnen und Bewirtschafter, welche die Voraussetzungen
 von Art. 54 Abs. 1 bis 3 DZV und Art. 42 Bst. b DZV erfüllen, mindestens fünf
 Bäume anpflanzen und diesen Bestand mindestens fünf Jahre pflegen.
-1
+2
 
 § 12
 
@@ -188,11 +167,6 @@ haben.
 3
 Die Beitragsvoraussetzungen nach Art. 35 DZV müssen erfüllt sein.
 
-SRSZ 1.2.2011
-
-3
-
-312.111
 § 16
 
 Beiträge
@@ -208,6 +182,11 @@ VI. Tierzucht
 Regierungsrat
 
 Der Regierungsrat schliesst mit den kantonalen Zuchtorganisationen Leistungsvereinbarungen über die Durchführung von Ausstellungen und Wettbewerben ab.
+SRSZ 1.2.2012
+
+3
+
+312.111
 § 18 11
 
 Amt für Landwirtschaft
@@ -248,9 +227,6 @@ Regierungsrat
 Der Regierungsrat umschreibt die Anforderungen an die biologische Qualität
 (Art. 3 der Verordnung über die regionale Förderung der Qualität und der Vernetzung von ökologischen Ausgleichsflächen in der Landwirtschaft [ÖQV] vom
 4. April 200113) und genehmigt regionale Vernetzungsprojekte (Art. 4 ÖQV).
-4
-
-312.111
 § 22 14
 
 Amt für Landwirtschaft
@@ -261,11 +237,14 @@ Verordnung über die ökologischen Ausgleichsflächen.
 1
 2
 
+4
+
 Beiträge
 
 Die Beitragsvoraussetzungen richten sich nach der ÖQV.
 Die Beitragsgewährung erfolgt im Rahmen des jährlichen Voranschlags.
 
+312.111
 IX. Förderung der Wasserqualität
 § 24
 
@@ -273,6 +252,7 @@ Regierungsrat
 
 Der Regierungsrat entscheidet im Rahmen des jährlichen Voranschlags über die
 Gewährung von Beiträgen zur Förderung der Wasserqualität (§ 13 LG).
+
 X. Marktentlastung
 § 25
 
@@ -281,6 +261,7 @@ Regierungsrat
 Der Regierungsrat entscheidet im Rahmen des jährlichen Voranschlags über die
 Gewährung von ergänzenden Beiträgen an Marktentlastungsmassnahmen (§ 14
 LG).
+
 XI. Strukturverbesserungen und soziale Begleitmassnahmen
 § 26 15
 
@@ -293,7 +274,8 @@ b) gewährt Zusatzbeiträge nach § 18 Abs. 4 LG;
 c) gewährt Beiträge an die Wiederherstellung von Unwetterschäden (§ 18 Abs.
 5 LG).
 2
-Vorbehalten bleibt eine Kompetenzübertragung an das Volkswirtschaftsdepartement oder Amt für Landwirtschaft im Rahmen der wirkungsorientierten Verwaltungsführung.
+Vorbehalten bleibt eine Kompetenzübertragung an das Volkswirtschaftsdepartement oder Amt für Landwirtschaft im Rahmen der wirkungsorientierten
+Verwaltungsführung.
 1
 
 § 27
@@ -306,21 +288,22 @@ Fr. 80 000.-- zu;
 b) gewährt landwirtschaftliche Investitionskredite (§ 20 LG);
 c) leistet Betriebshilfe (§ 15 LG);
 d) ordnet die Rückerstattung von Beiträgen, Investitionskrediten und Betriebshilfen (§ 34 LG) an.
-SRSZ 1.2.2011
-
-5
-
-312.111
 § 28 16
 
 Amt für Landwirtschaft
 
 Das Amt für Landwirtschaft vollzieht die §§ 15 bis 20 LG sowie die Bestimmungen dieser Verordnung und des Bundesrechtes über Strukturverbesserungen und
 soziale Begleitmassnahmen, soweit diese Erlasse nichts anderes vorsehen.
+SRSZ 1.2.2012
+
+5
+
+312.111
 § 29
 
 Beitragsvoraussetzungen für einzelbetriebliche Massnahmen
 
+1
 Die Beitragsvoraussetzungen richten sich nach Art. 3 ff. der Verordnung über
 die Strukturverbesserungen in der Landwirtschaft (SVV) vom 7. Dezember
 1998.17
@@ -331,7 +314,6 @@ b) Betriebswirtschaftliche Buchhaltungsergebnisse der letzten drei Jahre.
 3
 Mit Beiträgen oder Investitionskrediten unterstützte Bauten sind zum Neuwert
 gegen Feuer- und Elementarschäden zu versichern.
-1
 
 § 30
 
@@ -365,17 +347,17 @@ h) Wasser- und Elektrizitätsversorgungen, Milchleitungen: 35 %;
 i) periodische Wiederinstandstellung von Erschliessungsanlagen, Anlagen zur
 Erhaltung und Verbesserung des Wasserhaushaltes und Wasserversorgungen:
 35 %.
+3
+Für Ökonomie- und Alpgebäude werden gemäss Verordnung des BLW über Investitionshilfen und soziale Begleitmassnahmen in der Landwirtschaft (IBLV)
+vom 26. November 200320 pauschale Beiträge auf Grund des anrechenbaren
+Raumprogrammes pro Element, Gebäudeteil oder Einheit gewährt. Der maximale
+Beitragssatz beträgt 25 %.
 1
 2
 
 6
 
 312.111
-Für Ökonomie- und Alpgebäude werden gemäss Verordnung des BLW über Investitionshilfen und soziale Begleitmassnahmen in der Landwirtschaft (IBLV)
-vom 26. November 200320 pauschale Beiträge auf Grund des anrechenbaren
-Raumprogrammes pro Element, Gebäudeteil oder Einheit gewährt. Der maximale
-Beitragssatz beträgt 25 %.
-4
 Für gemeinschaftliche Bauten und Einrichtungen zur Aufbereitung, Lagerung
 und Vermarktung regionaler Erzeugnisse beträgt der maximale Beitragssatz
 25 %.
@@ -383,7 +365,7 @@ und Vermarktung regionaler Erzeugnisse beträgt der maximale Beitragssatz
 Für Projekte zur regionalen Entwicklung und zur Förderung von einheimischen
 und regionalen Produkten, an denen die Landwirtschaft vorwiegend beteiligt ist
 (Art. 93 Abs. 1 Bst. c des Bundesgesetzes vom 29. April 1998 über die Landwirtschaft21 LwG) beträgt der maximale Beitragssatz 32 %.
-3
+4
 
 § 32
 
@@ -426,12 +408,12 @@ a) schätzt den Ertragswert (Art. 87 BGBB);
 b) setzt die Belastungsgrenze fest (Art. 73 BGBB);
 c) bestimmt den Durchschnittpreis pro m2 landwirtschaftlicher Nutzfläche
 sowie den Zeitwert der Gebäude (Art. 66 BGBB).
-SRSZ 1.2.2011
+§ 36 24
+SRSZ 1.2.2012
 
 7
 
 312.111
-§ 36 24
 § 37 25
 
 Zivilstandsamt
@@ -450,6 +432,7 @@ Amtsblatt unter Androhung des Rechtsverlusts auf die Kaufs- und Vorkaufsrechte n
 Gemeinden
 
 Die Gemeinden können Grundbuchanmerkungen nach Art. 86 BGBB verlangen.
+
 XIII. Landwirtschaftliches Pachtrecht
 § 40 26
 
@@ -470,6 +453,7 @@ d) bewilligt den Pachtzins für landwirtschaftliche Gewerbe (Art. 42 und 44
 LPG);
 e) entscheidet über Einsprachen gegen den Pachtzins für landwirtschaftliche
 Grundstücke (Art. 43 und 44 LPG).
+
 XIV. Schlussbestimmungen
 § 42
 
@@ -491,7 +475,7 @@ Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlu
 
 1
 GS 20-593 mit Änderungen vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159), vom 17.
-Juni 2008 (GS 22-22j) und vom 20. April 2010 (GS 22-100).
+Juni 2008 (GS 22-22j), vom 20. April 2010 (GS 22-100) und vom 6. Dezember 2011 (GS 2320).
 2
 SRSZ 312.100.
 3
@@ -499,9 +483,9 @@ Abs. 1 in der Fassung vom 17. Juni 2008.
 4
 Abs. 2 aufgehoben am 17. Juni 2008.
 5
-Abs. 3 in der Fassung vom 17. Juni 2008.
+Aufgehoben am 6. Dezember 2011.
 6
-Abs. 2 in der Fassung vom 17. Juni 2008.
+Aufgehoben am 6. Dezember 2011.
 7
 Fassung vom 17. Juni 2008.
 8
@@ -550,9 +534,10 @@ Fassung vom 17. Juni 2008.
 SRSZ 312.220.
 30
 Abl 2004 1842. Änderungen vom 11. Dezember 2007 sind am 1. Januar 2008 (Abl 2007
-2402), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339) und vom 20. April 2010 am 1.
-Mai 2010 (Abl 2010 064) in Kraft getreten.
+2402), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339), vom 20. April 2010 am 1. Mai
+2010 (Abl 2010 064) und vom 6. Dezember 2011 am 1. Januar 2012 (Abl 2011 2611) in Kraft
+getreten.
 
-SRSZ 1.2.2011
+SRSZ 1.2.2012
 
 9
