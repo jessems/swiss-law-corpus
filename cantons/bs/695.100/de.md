@@ -3,577 +3,342 @@ jurisdiction: "BS"
 number: "695.100"
 title: "Gebäudeversicherungsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/12789/de"
+version: "2012-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/695.100/versions/4758/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3166"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gebäudeversicherungsgesetz
-
 695.100
 
 Gebäudeversicherungsgesetz
-Vom 22. März 1973 (Stand 1. Januar 2011)
+
+Vom 22. März 1973 (Stand 1. Januar 2012)
+
 Der Grosse Rat des Kantons Basel-Stadt,
+
 auf Antrag des Regierungsrates,
+
 erlässt folgendes Gesetz:
 
-I. Gebäudeversicherung des Kantons Basel-Stadt
-§ 1.
-
-Rechtsstellung
-
-Die «Gebäudeversicherung des Kantons Basel-Stadt», im folgenden
-Gebäudeversicherung genannt, ist eine selbständige juristische Person
-des öffentlichen Rechts mit Sitz in Basel.
-2
-Für die Verbindlichkeiten der Gebäudeversicherung haftet allein deren Vermögen. Ihre Mittel dürfen nicht zweckentfremdet werden.
-1
-
-§ 2.
-
-Organisation
-
-Die Organe der Gebäudeversicherung sind:
-a)
-die Verwaltungskommission,
-b)
-die Direktion,
-c)
-die Kontrollstelle.
-2
-Der Regierungsrat übt die Aufsicht über die Gebäudeversicherung
-aus. Er setzt die Befugnisse der Organe fest und wählt auf seine
-Amtsdauer die Verwaltungskommission und die Kontrollstelle.
-3
-Der Regierungsrat berichtet dem Grossen Rat jährlich über die Geschäftsführung und die Rechnung der Gebäudeversicherung.
-1
+# I. Gebäudeversicherung des Kantons Basel-Stadt
 
-II. Versicherungspflicht
-§ 3.
-
-Versicherungspflicht
+###### § 1 Rechtsstellung
 
-Sämtliche Gebäude im Kanton Basel-Stadt sind bei der Gebäudeversicherung gegen die in den §§ 17 und 18 genannten Gefahren und
-Schäden zu versichern. Sie dürfen hiefür nicht anderweitig versichert
-werden.
-2
-Die Gebäudeversicherung kann ausnahmsweise Objekte, bei denen
-eine besonders grosse Schadengefahr besteht, ganz oder für einzelne
-Gefahren von der Versicherung ausschliessen.
-1
+<sup>1</sup> Die «Gebäudeversicherung des Kantons Basel-Stadt», im folgenden Gebäudeversicherung genannt, ist eine selbständige juristische Person des öffentlichen Rechts mit Sitz in Basel.
 
-1
+<sup>2</sup> Für die Verbindlichkeiten der Gebäudeversicherung haftet allein deren Vermögen. Ihre Mittel dürfen nicht zweckentfremdet werden.
 
-695.100
-§ 4.
+###### § 2 Organisation
 
-Gebäudeversicherung
+<sup>1</sup> Die Organe der Gebäudeversicherung sind:
 
-Beginn und Erlöschen der Versicherung
+- a) die Verwaltungskommission,
+- b) die Direktion,
+- c) die Kontrollstelle.
 
-Neubauten sowie Um- und Ausbauten sind vom Beginn der Bauarbeiten an zu versichern. 1)
-2
-Der Eigentümer ist verpflichtet, Neubauten sowie wertvermehrende
-Investitionen am Gebäude zur Versicherung zu melden. 2)
-3
-Die Versicherung erlischt mit dem Abbruch des Gebäudes oder
-nach einem Totalschaden.
-1
+<sup>2</sup> Der Regierungsrat übt die Aufsicht über die Gebäudeversicherung aus. Er setzt die Befugnisse der Organe fest und wählt auf seine Amtsdauer die Verwaltungskommission und die Kontrollstelle.
 
-III. Versicherungswerte
-§ 5.
+<sup>3</sup> Der Regierungsrat berichtet dem Grossen Rat jährlich über die Geschäftsführung und die Rechnung der Gebäudeversicherung.
 
-Grundsatz
+# II. Versicherungspflicht
 
-Die Gebäude sind zum Neuwert versichert.
-2
-Gebäude, deren Entwertung 50% übersteigt, sind zum Zeitwert versichert. Der Eigentümer kann bei der Gebäudeversicherung eine
-Neuwert-Zusatzversicherung abschliessen. Wird die Zusatzversicherung missbräuchlich beantragt, lehnt die Gebäudeversicherung sie ab.
-1
+###### § 3 Versicherungspflicht
 
-§ 6.
+<sup>1</sup> Sämtliche Gebäude im Kanton Basel-Stadt sind bei der Gebäudeversicherung gegen die in den §§ 17 und 18 genannten Gefahren und Schäden zu versichern. Sie dürfen hiefür nicht anderweitig versichert werden.
 
-Ausnahme
+<sup>2</sup> Die Gebäudeversicherung kann ausnahmsweise Objekte, bei denen eine besonders grosse Schadengefahr besteht, ganz oder für einzelne Gefahren von der Versicherung ausschliessen.
 
-Die Gebäudeversicherung kann ein Gebäude zum Zeitwert oder einem anderen Wert versichern, sofern wichtige Gründe dies rechtfertigen.
-1
+###### § 4 Beginn und Erlöschen der Versicherung
 
-§ 7.
+<sup>1</sup> Neubauten sowie Um- und Ausbauten sind vom Beginn der Bauarbeiten an zu versichern. \*
 
-Ermittlung der Versicherungswerte
+<sup>2</sup> Der Eigentümer ist verpflichtet, Neubauten sowie wertvermehrende Investitionen am Gebäude zur Versicherung zu melden. \*
 
-Bei der Ermittlung der Versicherungswerte ist auf die orts- und handelsüblichen Baukosten abzustellen
-2
-Der Eigentümer hat den Versicherungswert des Gebäudes soweit
-zumutbar auf seine Richtigkeit zu prüfen.
-3
-Der Regierungsrat erlässt Bestimmungen über:
-a)
-die Ermittlung der Versicherungswerte,
-b)
-die mit den Gebäuden zu versichernden Einrichtungen.
-1
+<sup>3</sup> Die Versicherung erlischt mit dem Abbruch des Gebäudes oder nach einem Totalschaden.
 
-§ 8.
+# III. Versicherungswerte
 
-Änderungen der Baukosten
+###### § 5 Grundsatz
 
-Die Gebäudeversicherung passt die Versicherungswerte jährlich den
-veränderten Baukosten an. 3)
-1
+<sup>1</sup> Die Gebäude sind zum Neuwert versichert.
 
-§ 4 Abs. 1 geändert durch GRB vom 19. 10. 2005 (wirksam seit 4. 12. 2005;
-Ratschlag Nr. 05.1326.01).
-§ 4 Abs. 2 in der Fassung des GRB vom 19. 10. 2005 (wirksam seit 4. 12.
-2005; Ratschlag Nr. 05.1326.01).
-3)
-§ 8: Für das Jahr 2012 beträgt der Baukostenindex 140,1 Punkte (KtBl 2011
-II 2000).
-1)
+<sup>2</sup> Gebäude, deren Entwertung 50% übersteigt, sind zum Zeitwert versichert. Der Eigentümer kann bei der Gebäudeversicherung eine Neuwert-Zusatzversicherung abschliessen. Wird die Zusatzversicherung missbräuchlich beantragt, lehnt die Gebäudeversicherung sie ab.
 
-2)
+###### § 6 Ausnahme
 
-2
+<sup>1</sup> Die Gebäudeversicherung kann ein Gebäude zum Zeitwert oder einem anderen Wert versichern, sofern wichtige Gründe dies rechtfertigen.
 
-Gebäudeversicherungsgesetz
+###### § 7 Ermittlung der Versicherungswerte
 
-695.100
+<sup>1</sup> Bei der Ermittlung der Versicherungswerte ist auf die orts- und handelsüblichen Baukosten abzustellen
 
-IV. Finanzierung
-§ 9.
+<sup>2</sup> Der Eigentümer hat den Versicherungswert des Gebäudes soweit zumutbar auf seine Richtigkeit zu prüfen.
 
-Versicherungsprämien
+<sup>3</sup> Der Regierungsrat erlässt Bestimmungen über:
 
-Die Gebäude werden in Risikoklassen eingeteilt, die vom Regierungsrat umschrieben werden. Er bestimmt die Prämiensätze.
-2
-Die Prämien sind so anzusetzen, dass die Schäden vergütet, ein Reservefonds (§ 16) unterhalten und angemessene Beiträge für die Schadenverhütung und -bekämpfung (§ 33) ausgerichtet werden können.
-3
-Die Prämien werden von den Versicherungswerten erhoben.
-1
+- a) die Ermittlung der Versicherungswerte,
+- b) die mit den Gebäuden zu versichernden Einrichtungen.
 
-§ 10.
+###### § 8 Änderungen der Baukosten
 
-Teilprämie
+<sup>1</sup> Die Gebäudeversicherung passt die Versicherungswerte jährlich den veränderten Baukosten an.[^1]
 
-Besteht die Versicherung während eines Teiles des Jahres, sind die
-Prämien nur für diese Zeit zu entrichten. Angebrochene Monate werden voll berechnet.
-2
-Im Schadenfall erfolgt für das laufende Jahr keine Prämienrückerstattung.
-1
+# IV. Finanzierung
 
-§ 11.
+###### § 9 \* Prämien
 
-Ausschluss
+<sup>1</sup> Die Gebäude werden in Risikoklassen eingeteilt, die vom Regierungsrat umschrieben werden. Er bestimmt die Prämiensätze.
 
-Bei teilweisem Ausschluss eines Gebäudes von der Versicherung gemäss § 3 Abs. 2 ist die Prämie uneingeschränkt, bei vollständigem
-Ausschluss noch während zwei Jahren in vollem Umfang weiter zu
-leisten.
-1
+<sup>2</sup> Die Prämien setzen sich zusammen aus der Versicherungsprämie und dem Beitrag für die Schadenverhütung und -bekämpfung (Feuerschutzfonds, § 33).
 
-§ 12.
+<sup>3</sup> Die Versicherungsprämien sind so anzusetzen, dass die Schäden vergütet und ein Reservefonds (§ 16) unterhalten werden kann.
 
-Gefahrenänderung
+<sup>4</sup> Die Prämien werden von den Versicherungswerten erhoben.
 
-Der Eigentümer hat der Gebäudeversicherung jede wesentliche Gefahrerhöhung innert Monatsfrist zu melden.
-2
-Hat der Eigentümer die wesentliche Gefahrerhöhung nicht angezeigt, fordert die Gebäudeversicherung die ihr entgangenen Prämien
-für das laufende und höchstens für die vergangenen fünf Jahre nach.
-3
-Bei wesentlicher Gefahrverminderung sind die Prämien von dem
-Zeitpunkt an zu berichtigen, an dem der Eigentümer der Gebäudeversicherung die Änderung schriftlich mitgeteilt hat.
-1
-
-§ 13.
+###### § 10 Teilprämie
 
-Leistung und Sicherung der Prämien
+<sup>1</sup> Besteht die Versicherung während eines Teiles des Jahres, sind die Prämien nur für diese Zeit zu entrichten. Angebrochene Monate werden voll berechnet.
 
-Die Prämien sind vom Eigentümer des Grundstückes geschuldet, der
-im Zeitpunkt der Zustellung der Prämienrechnung im Grundbuch
-eingetragen ist.
-2
-Ausserdem sind sie durch eine öffentlich-rechtliche Grundlast gesichert (EG zum ZGB § 188).
-3
-Der Erwerber eines Gebäudes haftet für ausstehende Prämien.
-1
+<sup>2</sup> Im Schadenfall erfolgt für das laufende Jahr keine Prämienrückerstattung.
 
-§ 14.
+###### § 11 Ausschluss
 
-Rechtsöffnung
+<sup>1</sup> Bei teilweisem Ausschluss eines Gebäudes von der Versicherung gemäss § 3 Abs. 2 ist die Prämie uneingeschränkt, bei vollständigem Ausschluss noch während zwei Jahren in vollem Umfang weiter zu leisten.
 
-Die Festsetzung der Prämien ist einem vollstreckbaren gerichtlichen
-Urteil im Sinne von Art. 80 des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 1889 gleichgestellt.
-1
+###### § 12 Gefahrenänderung
 
-3
+<sup>1</sup> Der Eigentümer hat der Gebäudeversicherung jede wesentliche Gefahrerhöhung innert Monatsfrist zu melden.
 
-695.100
+<sup>2</sup> Hat der Eigentümer die wesentliche Gefahrerhöhung nicht angezeigt, fordert die Gebäudeversicherung die ihr entgangenen Prämien für das laufende und höchstens für die vergangenen fünf Jahre nach.
 
-Gebäudeversicherung
+<sup>3</sup> Bei wesentlicher Gefahrverminderung sind die Prämien von dem Zeitpunkt an zu berichtigen, an dem der Eigentümer der Gebäudeversicherung die Änderung schriftlich mitgeteilt hat.
 
-V. Rückversicherung und Reservefonds
-§ 15.
+###### § 13 Leistung und Sicherung der Prämien
 
-Rückversicherung
+<sup>1</sup> Die Prämien sind vom Eigentümer des Grundstückes geschuldet, der im Zeitpunkt der Zustellung der Prämienrechnung im Grundbuch eingetragen ist.
 
-Die Gebäudeversicherung kann Rückversicherungsverträge abschliessen, sich an Versicherungsgemeinschaften oder Rückversicherungsinstitutionen beteiligen.
-1
+<sup>2</sup> Ausserdem sind sie durch eine öffentlich-rechtliche Grundlast gesichert (EG zum ZGB § 188).
 
-§ 16.
-
-Reservefonds
-
-Die Gebäudeversicherung hat einen angemessenen Reservefonds zu
-äufnen und zu unterhalten.
-1
+<sup>3</sup> Der Erwerber eines Gebäudes haftet für ausstehende Prämien.
 
-VI. Versicherte Gefahren
-§ 17.
+###### § 14 Rechtsöffnung
 
-Feuerversicherung
-
-Die Gebäude sind versichert gegen Schäden zufolge
-a)
-Feuer, Rauch oder Hitze,
-b)
-Blitzschlag,
-c)
-Explosion,
-d)
-Absturz von Luftfahrzeugen oder Teilen davon.
-2
-Nicht gedeckt sind
-a)
-Schäden durch Abnützung zufolge bestimmungsgemässer
-Feuer-, Rauch- oder Hitzeeinwirkung;
-b)
-Schäden, die durch Schleuderbrüche oder andere kräftemechanische Betriebseinwirkungen verursacht worden sind.
-1
+<sup>1</sup> Die Festsetzung der Prämien ist einem vollstreckbaren gerichtlichen Urteil im Sinne von Art. 80 des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 1889 gleichgestellt.
 
-§ 18. 4)
+# V. Rückversicherung und Reservefonds
 
-Elementarschadenversicherung
+###### § 15 Rückversicherung
 
-Die Gebäude sind versichert gegen Schäden zufolge
-a)
-Sturmwind,
-b)
-Hagelschlag,
-c)
-Hochwasser und Überschwemmung, Sturmflut,
-d)
-Schneedruck und -rutsch,
-e)
-Erdrutsch, Erdschlipf, Rüfe
-2
-Keine Elementarschäden und nicht zu vergüten sind Schäden:
-a)
-die nicht auf eine äussere Einwirkung von aussergewöhnlicher
-Heftigkeit zurückzuführen sind;
-b)
-die durch fortgesetztes Einwirken, z.B. durch Feuchtigkeit,
-Bodensenkungen usw. entstanden sind;
-c)
-die voraussehbar waren und durch rechtzeitige zumutbare
-Massnahmen hätten verhindert werden können, wie beispielsweise Schäden zufolge fehlerhafter Arbeit oder Konstruktion,
-ungeeigneten Materials, mangelhaften Gebäudeunterhalts;
-d)
-welche durch Frosteinwirkung entstanden sind
-1
+<sup>1</sup> Die Gebäudeversicherung kann Rückversicherungsverträge abschliessen, sich an Versicherungsgemeinschaften oder Rückversicherungsinstitutionen beteiligen.
 
-4)
+###### § 16 Reservefonds
 
-4
+<sup>1</sup> Die Gebäudeversicherung hat einen angemessenen Reservefonds zu äufnen und zu unterhalten.
 
-§ 18 in der Fassung des GRB vom 19. 10. 2005 (wirksam seit 4. 12. 2005; Ratschlag Nr. 05.1326.01).
+# VI. Versicherte Gefahren
 
-Gebäudeversicherungsgesetz
-
-§ 19. 5)
+###### § 17 Feuerversicherung
 
-695.100
+<sup>1</sup> Die Gebäude sind versichert gegen Schäden zufolge
 
-Ausschlüsse
+- a) Feuer, Rauch oder Hitze,
+- b) Blitzschlag,
+- c) Explosion,
+- d) Absturz von Luftfahrzeugen oder Teilen davon.
 
-Nicht versichert sind Schäden an Gebäuden, die mittelbar oder unmittelbar durch Veränderung der Atomkernstruktur, Meteoritenaufprall, direkte oder indirekte Folgen eines Erdbebens, künstliche Wasserstauungen, Überschallknall, Massnahmen oder Übungen des Militärs oder von Zivilschutzorganisationen, Unruhen aller Art oder kriegerische Ereignisse entstanden sind.
-1
+<sup>2</sup> Nicht gedeckt sind
 
-VII. Versicherungsleistungen
-§ 20.
+- a) Schäden durch Abnützung zufolge bestimmungsgemässer Feuer-, Rauch- oder Hitzeeinwirkung;
+- b) Schäden, die durch Schleuderbrüche oder andere kräftemechanische Betriebseinwirkungen verursacht worden sind.
 
-Bemessung der Leistungen
+###### § 18 \* Elementarschadenversicherung
 
-Bei Totalschaden von Gebäuden, die zum Neuwert versichert sind,
-vergütet die Gebäudeversicherung die Kosten der Wiederherstellung.
-Dabei sind Änderungen der Baukosten während längstens zwei Jahren seit dem Tage des Schadens zu berücksichtigen. In begründeten
-Fällen kann diese Frist um höchstens zwei Jahre verlängert werden.
-2
-Wertvermehrende Investitionen am Gebäude, die der Eigentümer
-nicht zur Versicherung gemeldet hat, sind bei der Schadenberechnung
-nicht zu berücksichtigen (Unterversicherung). 6)
-3
-Für Gebäude, die zum Zeitwert versichert sind, beschränkt sich die
-Leistung bei Totalschaden und Wiederherstellung auf diesen Wert.
-4
-Wurde eine andere Versicherungssumme vereinbart (§ 6), so darf
-die Entschädigung bei Totalschaden diese nicht übersteigen.
-5
-Bei Teilschäden gelten Abs. 1–4 sinngemäss.
-6
-Die Nebenleistungen gemäss § 23 sind in jedem Fall zusätzlich zu
-vergüten.
-1
+<sup>1</sup> Die Gebäude sind versichert gegen Schäden zufolge
 
-§ 21.
+- a) Sturmwind,
+- b) Hagelschlag,
+- c) Hochwasser und Überschwemmung, Sturmflut,
+- d) Schneedruck und -rutsch,
+- e) Erdrutsch, Erdschlipf, Rüfe
 
-Unvollendete Gebäude
+<sup>2</sup> Keine Elementarschäden und nicht zu vergüten sind Schäden:
 
-Bei Schäden an unvollendeten Gebäuden ist nur der Wert der zur
-Zeit des Schadenereignisses eingebauten Gebäudeteile zu vergüten,
-soweit sie bei der Ermittlung der Versicherungswerte zu berücksichtigen sind.
-1
+- a) die nicht auf eine äussere Einwirkung von aussergewöhnlicher Heftigkeit zurückzuführen sind;
+- b) die durch fortgesetztes Einwirken, z.B. durch Feuchtigkeit, Bodensenkungen usw. entstanden sind;
+- c) die voraussehbar waren und durch rechtzeitige zumutbare Massnahmen hätten verhindert werden können, wie beispielsweise Schäden zufolge fehlerhafter Arbeit oder Konstruktion, ungeeigneten Materials, mangelhaften Gebäudeunterhalts;
+- d) welche durch Frosteinwirkung entstanden sind
 
-§ 22.
+###### § 19 \* Ausschlüsse
 
-Abbruchobjekte
+<sup>1</sup> Nicht versichert sind Schäden an Gebäuden, die mittelbar oder unmittelbar durch Veränderung der Atomkernstruktur, Meteoritenaufprall, direkte oder indirekte Folgen eines Erdbebens, künstliche Wasserstauungen, Überschallknall, Massnahmen oder Übungen des Militärs oder von Zivilschutzorganisationen, Unruhen aller Art oder kriegerische Ereignisse entstanden sind.
 
-Bei Gebäuden, die zum Abbruch bestimmt oder wegen Zerfalls
-nicht mehr benützbar sind, wird nur der Abbruchwert vergütet, selbst
-wenn das Gebäude wieder hergestellt wird.
-2
-Bei Teilschäden vergütet die Gebäudeversicherung die Kosten einer
-behelfsmässigen Reparatur, höchstens jedoch den Abbruchwert.
-1
+# VII. Versicherungsleistungen
 
-5)
+###### § 20 Bemessung der Leistungen
 
-6)
+<sup>1</sup> Bei Totalschaden von Gebäuden, die zum Neuwert versichert sind, vergütet die Gebäudeversicherung die Kosten der Wiederherstellung. Dabei sind Änderungen der Baukosten während längstens zwei Jahren seit dem Tage des Schadens zu berücksichtigen. In begründeten Fällen kann diese Frist um höchstens zwei Jahre verlängert werden.
 
-§ 19 in der Fassung des GRB vom 19. 10. 2005 (wirksam seit 4. 12. 2005; Ratschlag Nr. 05.1326.01).
-§ 20 Abs. 2 geändert durch GRB vom 19. 10. 2005 (wirksam seit 4. 12. 2005;
-Ratschlag Nr. 05.1326.01).
+<sup>2</sup> Wertvermehrende Investitionen am Gebäude, die der Eigentümer nicht zur Versicherung gemeldet hat, sind bei der Schadenberechnung nicht zu berücksichtigen (Unterversicherung). \*
 
-5
+<sup>3</sup> Für Gebäude, die zum Zeitwert versichert sind, beschränkt sich die Leistung bei Totalschaden und Wiederherstellung auf diesen Wert.
 
-695.100
-§ 23.
+<sup>4</sup> Wurde eine andere Versicherungssumme vereinbart (§ 6), so darf die Entschädigung bei Totalschaden diese nicht übersteigen.
 
-Gebäudeversicherung
+<sup>5</sup> Bei Teilschäden gelten Abs. 1–4 sinngemäss.
 
-Nebenleistungen
+<sup>6</sup> Die Nebenleistungen gemäss § 23 sind in jedem Fall zusätzlich zu vergüten.
 
-Die Gebäudeversicherung vergütet die Kosten für folgende Massnahmen und Schäden, soweit sie unmittelbar durch ein versichertes
-Ereignis entstanden sind:
-a)
-Räumung zerstörter Gebäudeteile;
-b)
-Rettungsarbeiten und andere Vorkehren, die zum Schutze
-noch vorhandener Gebäudeteile erforderlich sind; dienen diese Vorkehren nicht nur dem Schutze der Überreste des Gebäudes, vergütet die Gebäudeversicherung nur die in diesem
-Interesse entstandenen Kosten;
-c)
-Schäden an anderen versicherten Gebäuden sowie an Bäumen, Kulturen und Einfriedigungen, die bei der Schadenbekämpfung entstanden sind.
-2
-Nicht gedeckt sind Aufräumungs-, Ablagerungs- und Entsorgungskosten infolge Kontamination versicherter Gebäudeteile sowie die
-Entsorgung von Luft, Wasser und Erdreich (inkl. Flora und Fauna). 7)
-1
+###### § 21 Unvollendete Gebäude
 
-§ 24.
+<sup>1</sup> Bei Schäden an unvollendeten Gebäuden ist nur der Wert der zur Zeit des Schadenereignisses eingebauten Gebäudeteile zu vergüten, soweit sie bei der Ermittlung der Versicherungswerte zu berücksichtigen sind.
 
-Nichtwiederherstellung
+###### § 22 Abbruchobjekte
 
-Wird ein Gebäude nicht innert vier Jahren seit dem Schadenereignis
-wieder hergestellt, wird der Verkehrswert des Gebäudes vergütet.
-Dieser darf die Entschädigung, die bei Wiederherstellung geschuldet
-wäre, nicht übersteigen.
-2
-In begründeten Fällen kann die Gebäudeversicherung die Frist für
-den Wiederaufbau angemessen, höchstens um weitere vier Jahre verlängern.
-1
+<sup>1</sup> Bei Gebäuden, die zum Abbruch bestimmt oder wegen Zerfalls nicht mehr benützbar sind, wird nur der Abbruchwert vergütet, selbst wenn das Gebäude wieder hergestellt wird.
 
-§ 25.
+<sup>2</sup> Bei Teilschäden vergütet die Gebäudeversicherung die Kosten einer behelfsmässigen Reparatur, höchstens jedoch den Abbruchwert.
 
-Verwirkung oder Kürzung der Entschädigung
+###### § 23 Nebenleistungen
 
-Wurde das Schadenereignis durch den Eigentümer vorsätzlich herbeigeführt, entfällt vorbehältlich § 32 jeglicher Entschädigungsanspruch.
-2
-Wurde der Schaden durch den Eigentümer grobfahrlässig herbeigeführt, kann die Gebäudeversicherung die Entschädigung dem Verschulden des Eigentümers entsprechend kürzen.
-1
+<sup>1</sup> Die Gebäudeversicherung vergütet die Kosten für folgende Massnahmen und Schäden, soweit sie unmittelbar durch ein versichertes Ereignis entstanden sind:
 
-§ 26.
+- a) Räumung zerstörter Gebäudeteile;
+- b) Rettungsarbeiten und andere Vorkehren, die zum Schutze noch vorhandener Gebäudeteile erforderlich sind; dienen diese Vorkehren nicht nur dem Schutze der Überreste des Gebäudes, vergütet die Gebäudeversicherung nur die in diesem Interesse entstandenen Kosten;
+- c) Schäden an anderen versicherten Gebäuden sowie an Bäumen, Kulturen und Einfriedigungen, die bei der Schadenbekämpfung entstanden sind.
 
-Rückgriff
+<sup>2</sup> Nicht gedeckt sind Aufräumungs-, Ablagerungs- und Entsorgungskosten infolge Kontamination versicherter Gebäudeteile sowie die Entsorgung von Luft, Wasser und Erdreich (inkl. Flora und Fauna). \*
 
-Ist ein Dritter für den Schaden haftbar, geht der Ersatzanspruch des
-Eigentümers auf die Gebäudeversicherung über, soweit sie Entschädigung geleistet hat. Die Gebäudeversicherung ist nach den Bestimmungen des Obligationenrechts zum Rückgriff berechtigt.
-2
-Der Eigentümer ist für jede Handlung oder Unterlassung, durch die
-er dieses Recht der Gebäudeversicherung schmälert, ersatzpflichtig.
-1
+###### § 24 Nichtwiederherstellung
 
-7)
+<sup>1</sup> Wird ein Gebäude nicht innert vier Jahren seit dem Schadenereignis wieder hergestellt, wird der Verkehrswert des Gebäudes vergütet. Dieser darf die Entschädigung, die bei Wiederherstellung geschuldet wäre, nicht übersteigen.
 
-6
+<sup>2</sup> In begründeten Fällen kann die Gebäudeversicherung die Frist für den Wiederaufbau angemessen, höchstens um weitere vier Jahre verlängern.
 
-§ 23 Abs. 2 beigefügt durch GRB vom 19. 10. 2005 (wirksam seit 4. 12. 2005;
-Ratschlag Nr. 05.1326.01).
+###### § 25 Verwirkung oder Kürzung der Entschädigung
 
-Gebäudeversicherungsgesetz
+<sup>1</sup> Wurde das Schadenereignis durch den Eigentümer vorsätzlich herbeigeführt, entfällt vorbehältlich § 32 jeglicher Entschädigungsanspruch.
 
-695.100
+<sup>2</sup> Wurde der Schaden durch den Eigentümer grobfahrlässig herbeigeführt, kann die Gebäudeversicherung die Entschädigung dem Verschulden des Eigentümers entsprechend kürzen.
 
-VIII. Verfahren im Schadenfall
-§ 27.
+###### § 26 Rückgriff
 
-Schadenmeldung und Verwirkung
+<sup>1</sup> Ist ein Dritter für den Schaden haftbar, geht der Ersatzanspruch des Eigentümers auf die Gebäudeversicherung über, soweit sie Entschädigung geleistet hat. Die Gebäudeversicherung ist nach den Bestimmungen des Obligationenrechts zum Rückgriff berechtigt.
 
-Der Eintritt eines Schadens ist der Gebäudeversicherung sofort zu
-melden.
-2
-Entschädigungsansprüche, die nicht innert eines Jahres nach dem
-Schadenereignis geltend gemacht werden, sind verwirkt.
-1
+<sup>2</sup> Der Eigentümer ist für jede Handlung oder Unterlassung, durch die er dieses Recht der Gebäudeversicherung schmälert, ersatzpflichtig.
 
-§ 28.
+# VIII. Verfahren im Schadenfall
 
-Rettungspflicht
+###### § 27 Schadenmeldung und Verwirkung
 
-Im Schadenfall ist der Eigentümer verpflichtet, alle Sofortmassnahmen zu treffen, um den Schaden möglichst klein zu halten.
-2
-Unterlässt er dies, ist die Gebäudeversicherung berechtigt, die Entschädigung um den Betrag zu kürzen, um den sich der Schaden hätte
-verkleinern lassen.
-1
+<sup>1</sup> Der Eintritt eines Schadens ist der Gebäudeversicherung sofort zu melden.
 
-§ 29.
+<sup>2</sup> Entschädigungsansprüche, die nicht innert eines Jahres nach dem Schadenereignis geltend gemacht werden, sind verwirkt.
 
-Einsichtnahme in Untersuchungsakten
+###### § 28 Rettungspflicht
 
-Wurde zur Ermittlung der Schadenursache und allfälliger Verantwortlichkeiten eine amtliche Untersuchung durchgeführt, hat die Gebäudeversicherung jederzeit das Recht, die Untersuchungsakten einzusehen.
-1
+<sup>1</sup> Im Schadenfall ist der Eigentümer verpflichtet, alle Sofortmassnahmen zu treffen, um den Schaden möglichst klein zu halten.
 
-§ 30.
+<sup>2</sup> Unterlässt er dies, ist die Gebäudeversicherung berechtigt, die Entschädigung um den Betrag zu kürzen, um den sich der Schaden hätte verkleinern lassen.
 
-Schadenermittlung
+###### § 29 Einsichtnahme in Untersuchungsakten
 
-Die Gebäudeversicherung ermittelt die Höhe des Schadens.
-2
-§ 7 Abs. 1 gilt sinngemäss.
-1
+<sup>1</sup> Wurde zur Ermittlung der Schadenursache und allfälliger Verantwortlichkeiten eine amtliche Untersuchung durchgeführt, hat die Gebäudeversicherung jederzeit das Recht, die Untersuchungsakten einzusehen.
 
-§ 31.
+###### § 30 Schadenermittlung
 
-Ablehnungsgründe
+<sup>1</sup> Die Gebäudeversicherung ermittelt die Höhe des Schadens.
 
-Die Gebäudeversicherung kann ein Entschädigungsbegehren ganz
-oder teilweise abweisen, wenn:
-a)
-ohne Zustimmung der Gebäudeversicherung an der Schadenstätte Veränderungen vorgenommen wurden, die nicht der
-Rettungspflicht dienten (§ 28) oder nicht auf behördliche Anordnung erfolgten;
-b)
-Ursache oder Höhe des Schadens nicht mehr feststellbar sind;
-c)
-der Schaden erst nach seiner Behebung gemeldet wird.
-1
+<sup>2</sup> § 7 Abs. 1 gilt sinngemäss.
 
-IX. Recht der Grundpfandgläubiger
-§ 32.
+###### § 31 Ablehnungsgründe
 
-Recht der Grundpfandgläubiger
+<sup>1</sup> Die Gebäudeversicherung kann ein Entschädigungsbegehren ganz oder teilweise abweisen, wenn:
 
-Gegenüber Grundpfandgläubigern, die nachweisen, dass ihre Forderungen aus dem Vermögen des Eigentümers nicht gedeckt sind, haftet
-die Gebäudeversicherung im Schadenfall bis zur Höhe der Entschädigung, sofern der Eigentümer gemäss § 25 des Entschädigungsanspruches verlustig geht.
-1
+- a) ohne Zustimmung der Gebäudeversicherung an der Schadenstätte Veränderungen vorgenommen wurden, die nicht der Rettungspflicht dienten (§ 28) oder nicht auf behördliche Anordnung erfolgten;
+- b) Ursache oder Höhe des Schadens nicht mehr feststellbar sind;
+- c) der Schaden erst nach seiner Behebung gemeldet wird.
 
-7
+# IX. Recht der Grundpfandgläubiger
 
-695.100
+###### § 32 Recht der Grundpfandgläubiger
 
-Gebäudeversicherung
+<sup>1</sup> Gegenüber Grundpfandgläubigern, die nachweisen, dass ihre Forderungen aus dem Vermögen des Eigentümers nicht gedeckt sind, haftet die Gebäudeversicherung im Schadenfall bis zur Höhe der Entschädigung, sofern der Eigentümer gemäss § 25 des Entschädigungsanspruches verlustig geht.
 
-Die Leistungen der Gebäudeversicherung gemäss Abs. 1 an die
-Grundpfandgläubiger sind ihr vom Eigentümer zurückzuerstatten.
-3
-Wird ein Gebäude von der Versicherung ausgeschlossen, bleiben die
-Rechte der Grundpfandgläubiger noch während zwei Jahren gewahrt.
-4
-Die Rechte der Grundpfandgläubiger nach Art. 822 des Schweizerischen Zivilgesetzbuches bleiben vorbehalten.
-2
+<sup>2</sup> Die Leistungen der Gebäudeversicherung gemäss Abs. 1 an die Grundpfandgläubiger sind ihr vom Eigentümer zurückzuerstatten.
 
-X. Schadenverhütung und Schadenbekämpfung
-§ 33.
+<sup>3</sup> Wird ein Gebäude von der Versicherung ausgeschlossen, bleiben die Rechte der Grundpfandgläubiger noch während zwei Jahren gewahrt.
 
-Grundsatz
+<sup>4</sup> Die Rechte der Grundpfandgläubiger nach Art. 822 des Schweizerischen Zivilgesetzbuches bleiben vorbehalten.
 
-Die Gebäudeversicherung äufnet einen Feuerschutzfonds; dessen
-Mittel dienen der Schadenverhütung und -bekämpfung durch Beiträge und auf andere Weise.
-1
+# X. Schadenverhütung und Schadenbekämpfung
 
-XI. Rechtsmittel
-§ 34.
+###### § 33 Grundsatz
 
-Rekurse 8)
+<sup>1</sup> Die Gebäudeversicherung äufnet einen Feuerschutzfonds; dessen Mittel dienen der Schadenverhütung und -bekämpfung durch Beiträge und auf andere Weise.
 
-Verfügungen der Gebäudeversicherung sind dem Gebäudeeigentümer schriftlich zu eröffnen. 9)
-2
-Sie unterliegen nach den allgemeinen Bestimmungen dem Rekurs an
-die Verwaltungskommission und an das Verwaltungsgericht. 10)
-3
-Die Zuständigkeit der Zivilgerichte für Streitigkeiten aus § 26 dieses
-Gesetzes bleibt vorbehalten.
-1
+# XI. Rechtsmittel
 
-XII. Schluss- und Übergangsbestimmungen
-§ 35.
+###### § 34 Rekurse \*
 
-Verhältnis zum bisherigen Recht
+<sup>1</sup> Verfügungen der Gebäudeversicherung sind dem Gebäudeeigentümer schriftlich zu eröffnen. \*
 
-Die aufgrund des bisherigen Gesetzes rechtskräftig festgesetzten,
-den veränderten Baukosten angepassten Versicherungswerte gelten
-bis zur nächsten Schatzung weiter.
-1
+<sup>2</sup> Sie unterliegen nach den allgemeinen Bestimmungen dem Rekurs an die Verwaltungskommission und an das Verwaltungsgericht. \*
 
-§ 34 Titel in der Fassung von § 53 Ziff. 58 des Organisationsgesetzes vom 22.
-4. 1976.
-§ 34 Abs. 1 in der Fassung von § 53 Ziff. 58 des Organisationsgesetzes vom
-22. 4. 1976.
-10)
-§ 34 Abs. 2 in der Fassung von § 53 Ziff. 58 des Organisationsgesetzes vom
-22. 4. 1976.
-8)
+<sup>3</sup> Die Zuständigkeit der Zivilgerichte für Streitigkeiten aus § 26 dieses Gesetzes bleibt vorbehalten.
 
-9)
+# XII. Schluss- und Übergangsbestimmungen
 
-8
+###### § 35 Verhältnis zum bisherigen Recht
 
-Gebäudeversicherungsgesetz
+<sup>1</sup> Die aufgrund des bisherigen Gesetzes rechtskräftig festgesetzten, den veränderten Baukosten angepassten Versicherungswerte gelten bis zur nächsten Schatzung weiter.
 
-§ 36.
+###### § 36 Änderung des Gesetzes betreffend Organisation und Geschäftsordnung des Regierungsrates des Kantons Basel-Stadt[^2]
 
-Änderung des Gesetzes betreffend Organisation und Geschäftsordnung des Regierungsrates des Kantons BaselStadt 11)
+###### § 37 Aufhebung des bisherigen Rechts
 
-§ 37.
+<sup>1</sup> Durch dieses Gesetz werden das Brandversicherungsgesetz vom 2. Juli 1908 und das Gesetz vom 11. November 1920 betreffend Änderung des Brandversicherungsgesetzes vom 2. Juli 1908 aufgehoben.
 
-Aufhebung des bisherigen Rechts
+###### § 38 Inkrafttreten
 
-695.100
+<sup>1</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^3]
 
-Durch dieses Gesetz werden das Brandversicherungsgesetz vom 2.
-Juli 1908 und das Gesetz vom 11. November 1920 betreffend Änderung des Brandversicherungsgesetzes vom 2. Juli 1908 aufgehoben.
-1
+Das Gesetz ist zu publizieren und unterliegt dem Referendum. Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
 
-§ 38.
-1
+KB 24.03.1973
 
-Inkrafttreten
+# Änderungstabelle - Nach Beschluss
 
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens. 12)
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 22.03.1973 | 01.01.1974 | Erlass | Erstfassung | KB 24.03.1973 |
+| 22.04.1976 | *keine Angabe* | § 34 | Titel geändert | - |
+| 22.04.1976 | *keine Angabe* | § 34 Abs. 1 | geändert | - |
+| 22.04.1976 | *keine Angabe* | § 34 Abs. 2 | geändert | - |
+| 19.10.2005 | 04.12.2005 | § 4 Abs. 1 | geändert | - |
+| 19.10.2005 | 04.12.2005 | § 4 Abs. 2 | geändert | - |
+| 19.10.2005 | 04.12.2005 | § 18 | totalrevidiert | - |
+| 19.10.2005 | 04.12.2005 | § 19 | totalrevidiert | - |
+| 19.10.2005 | 04.12.2005 | § 20 Abs. 2 | geändert | - |
+| 19.10.2005 | 04.12.2005 | § 23 Abs. 2 | eingefügt | - |
+| 14.12.2011 | 01.01.2012 | § 9 | totalrevidiert | - |
 
-Das Gesetz ist zu publizieren und unterliegt dem Referendum. Der
-Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
+# Änderungstabelle - Nach Artikel
 
-§ 36 (Änderung des aufgehobenen Geschäftsordnungsgesetzes des Regierungsrates) wird hier nicht abgedruckt.
-12)
-Mit RRB vom 14. 8. 1973 auf den 1. 1. 1974 in Wirksamkeit erklärt.
-11)
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 22.03.1973 | 01.01.1974 | Erstfassung | KB 24.03.1973 |
+| § 4 Abs. 1 | 19.10.2005 | 04.12.2005 | geändert | - |
+| § 4 Abs. 2 | 19.10.2005 | 04.12.2005 | geändert | - |
+| § 9 | 14.12.2011 | 01.01.2012 | totalrevidiert | - |
+| § 18 | 19.10.2005 | 04.12.2005 | totalrevidiert | - |
+| § 19 | 19.10.2005 | 04.12.2005 | totalrevidiert | - |
+| § 20 Abs. 2 | 19.10.2005 | 04.12.2005 | geändert | - |
+| § 23 Abs. 2 | 19.10.2005 | 04.12.2005 | eingefügt | - |
+| § 34 | 22.04.1976 | *keine Angabe* | Titel geändert | - |
+| § 34 Abs. 1 | 22.04.1976 | *keine Angabe* | geändert | - |
+| § 34 Abs. 2 | 22.04.1976 | *keine Angabe* | geändert | - |
 
-9
+[^1]: § 8: Für das Jahr 2020 beträgt der Baukostenindex 138,3 Punkte (KB 20. 11. 2019).
+[^2]: § 36 (Änderung des aufgehobenen Geschäftsordnungsgesetzes des Regierungsrates) wird hier nicht abgedruckt.
+[^3]: Mit RRB vom 14. 8. 1973 auf den 1. 1. 1974 in Wirksamkeit erklärt.
