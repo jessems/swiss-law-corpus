@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "741.01"
 title: "LOI sur la circulation routière"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/108853/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/108888/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20467"
 format: "pdf"
 ---
 
-Adopté le 25.11.1974, entrée en vigueur le 01.01.1976 - Etat au 01.01.2011 (en vigueur)
+Adopté le 25.11.1974, entrée en vigueur le 01.01.1976 - Etat au 01.01.2012 (en vigueur)
 
 LOI
 sur la circulation routière
@@ -21,38 +21,55 @@ du 25 novembre 1974
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
+vu la loi fédérale sur la circulation routière (LCR) du 19 décembre 1958
+vu l'ordonnance fédérale sur les règles de la circulation routière (OCR) du 13 novembre 1962
+vu l'ordonnance fédérale réglant l'admission des personnes et des véhicules à la circulation routière (OAC)
+du 27 octobre 1976
+vu l'ordonnance fédérale sur l'assurance des véhicules (OAV) du 20 novembre 1959
+vu la loi fédérale sur les amendes d'ordre (LAO) du 24 juin 1970
+vu l'ordonnance fédérale sur les amendes d'ordre (OAO) du 4 mars 1996
+vu l'ordonnance fédérale sur la signalisation routière (OSR) du 5 septembre 1979
+vu l'ordonnance fédérale sur la durée du travail et du repos des conducteurs professionnels de véhicules automobiles
+(OTR 1) du 19 juin 1995
+vu l'ordonnance fédérale sur la durée du travail et du repos des conducteurs professionnels de véhicules légers affectés au
+transport de personnes et de voitures de tourisme lourdes (OTR 2) du 6 mai 1981
 vu le projet de loi présenté par le Conseil d'Etat
 décrète
 
 Art. 1
 Champ d'application
 1
-La présente loi régit l'application dans le canton de Vaud des lois fédérales sur la circulation routière (LCR) Aet sur les
-amendes d'ordre infligées aux usagers de la route (LAO) B, ainsi que de leurs dispositions d'exécution C.
+La présente loi régit l'application dans le canton de Vaud des lois fédérales sur la circulation routière (LCR) et sur les
+amendes d'ordre infligées aux usagers de la route (LAO), ainsi que de leurs dispositions d'exécution.
 
 Chapitre I
 
 Autorités administratives
 
 Art. 2
-Conseil d'Etat 5
+Conseil d'Etat 5, 13
 1
-Le Conseil d'Etat:
-1. donne au Conseil fédéral les préavis que cette autorité requiert, le cas échéant après avoir consulté les
-communes ou certaines d'entre elles, si l'objet les intéresse;
-2. arrête le tarif des émoluments administratifs dus en matière de circulation routière A;
-3. peut instituer le contrôle des cycles et celui des cyclistes dont les aptitudes suscitent des doutes;
-4. peut interdire le trafic des véhicules lourds les jours fériés légaux au sens de la loi d'application de la législation
+Le Conseil d'Etat :
+1.
+2.
+3.
+4.
+5.
+6.
+
+donne au Conseil fédéral les préavis que cette autorité requiert, le cas échéant après avoir consulté les
+communes ou certaines d'entre elles, si l'objet les intéresse ;
+arrête le tarif des émoluments administratifs dus en matière de circulation routière A;
+peut instituer le contrôle des cycles et celui des cyclistes dont les aptitudes suscitent des doutes ;
+peut interdire le trafic des véhicules lourds les jours fériés légaux au sens de la loi d'application de la législation
 fédérale sur le travail B;
-5. peut édicter des prescriptions complémentaires sur la circulation routière au sens de l'article 106 LCR C;
-6. désigne les communes dont le corps de police est autorisé à exercer la police de la circulation et définit les
-compétences de ces corps en matière de constatation et de dénonciation des infractions aux règles fédérales ou
-cantonales de circulation routière D; il tient compte de l'importance et de l'organisation de ces corps de police,
-ainsi que de la formation et des aptitudes de leurs agents.
+peut édicter des prescriptions complémentaires sur la circulation routière au sens de l'article 106 LCR C;
+désigne les polices communales au bénéfice de compétences supplémentaires selon l'article 12, alinéas 4 et 5.
+
 Art. 3
 Département en charge de la circulation routière 10
 1
-Le département en charge de la circulation routière (ci-après :le département) Aest l’autorité cantonale chargée de
+Le département en charge de la circulation routière (ci-après :le département)Aest l’autorité cantonale chargée de
 l’exécution des prescriptions fédérales en matière de circulation routière, sauf disposition contraire de la présente loi ou de
 ses dispositions d’exécution.
 Art. 4
@@ -68,6 +85,10 @@ l'absence d'une telle délégation, la municipalité est préalablement consult�
 
 La législation relative à la publicité sur les routes, autoroutes et semi-autoroutes et à leurs abords est réservée B.
 
+741.01
+
+L. circulation routière
+
 Art. 5
 Département en charge de la protection des travailleurs 10
 1
@@ -81,7 +102,7 @@ Art. 6
 Commission consultative de circulation 10
 1
 La Commission consultative de circulation est nommée par le Conseil d'Etat ; elle est composée de représentants du
-département et du département en charge des routes Aelle comprend des personnes étrangères à l'administration cantonale.
+département et du département en charge des routesAelle comprend des personnes étrangères à l'administration cantonale.
 2
 
 Elle donne son préavis :
@@ -91,10 +112,7 @@ Elle donne son préavis :
 sur les projets du département en charge des routes fixant la vitesse maximale autorisée des véhicules ;
 sur les objets que lui soumet le Conseil d'Etat ou un département.
 
-741.01
 Art. 7 1, 4, 5
-
-L. circulation routière
 
 …
 
@@ -108,10 +126,10 @@ service des taxis.
 Les communes sont également l'autorité compétente au sens de l'article 20, alinéas 1 et 2, de l'ordonnance sur les règles de
 la circulation routière (OCR) A.
 Art. 9 5
+Art. 10
 
 …
-
-Art. 10 5
+5
 
 …
 
@@ -120,20 +138,70 @@ Chapitre II
 Constatation et dénonciation des infractions
 
 Art. 11
-Agents de la police cantonale
+Police cantonale 13
 1
-Les agents de la police cantonale sont compétents pour constater sur tout le territoire cantonal et dénoncer à l'autorité de
-répression prévue au chapitre suivant et à l'autorité administrative toutes les infractions aux dispositions de droit fédéral ou
-cantonal en matière de circulation routière.
-Art. 12
-Agents des polices municipales
-1
-Les compétences des agents des polices municipales autorisées à exercer la police de la circulation pour constater et
-dénoncer à l'autorité compétente les infractions aux règles fédérales ou cantonales de circulation routière sont fixées dans
-l'arrêté édicté par le Conseil d'Etat en vertu de l'article 2, chiffre 7 A.
+La police cantonale est compétente pour constater sur tout le territoire cantonal et dénoncer à l'autorité de répression
+prévue au chapitre suivant et à l'autorité administrative toutes les infractions aux dispositions de droit fédéral ou cantonal
+en matière de circulation routière.
 2
 
-Elles ne peuvent s'étendre aux infractions commises sur les autoroutes ou les semi-autoroutes.
+La police cantonale est seule compétente pour constater et dénoncer les infractions commises sur les autoroutes et les
+semi-autoroutes.
+Art. 12
+Police communale 13
+1
+La police communale est compétente pour constater et dénoncer toutes les contraventions aux règles fédérales et
+cantonales en matière de circulation routière, à l'exception du dépassement de la vitesse imposée par un signal ou fixée par
+la loi, qu'il y ait ou non accident, ainsi que les délits de lésions corporelles en rapport avec les infractions routières.
+2
+
+La police communale est également compétente pour constater et dénoncer :
+–
+–
+
+les infractions réprimées par les articles 95, 96, 97, chiffre 1, alinéas 1 et 3 LCR Aet par l'article 145 OAC B ;
+les infractions réprimées par l'article 92, alinéa 1 LCR, pour autant que les opérations d'enquête ne dépassent
+pas le territoire de l'accréditation.
+
+3
+
+En cas d'accident ayant entraîné un décès, la police communale fait appel à la police cantonale. Dans ce cas, elle n'établit
+au besoin qu'un rapport sur ses premières constatations.
+4
+
+Dans la mesure où la police communale remplit les conditions fixées par le droit fédéral et par le règlement cantonal, elle
+est compétente pour constater et dénoncer les infractions réprimées par l'article 91 LCR ainsi que les infractions aux
+limitations de la vitesse imposées par un signal ou fixées par la loi.
+5
+
+Dans la mesure où la police communale comprend une ou plusieurs sections spécialisées dans la police de la circulation,
+assurant un service en permanence et disposant de l'ensemble des installations et du matériel adéquats, elle est compétente
+pour dénoncer et constater tous les délits et contraventions aux règles fédérales et cantonales en matière de circulation
+routière.
+6
+
+La police communale n'est en principe compétente pour procéder à des constats ou dénonciations, à des contrôles ou à
+l'enlèvement de véhicules (art. 26 LVCR) qu'à l'intérieur des localités, ainsi que sur les routes et chemins communaux du
+territoire de la commune ou des communes. Le règlement peut prévoir des exceptions.
+
+Circulation routière en général
+
+741.01
+
+Art. 12a
+Communes sans police communale 13
+1
+Dans les communes dépourvues de police communale, la municipalité peut habiliter aux conditions prévues par le
+règlement un ou plusieurs de ses membres ou employés à constater et dénoncer, à l'intérieur des localités du territoire
+communal et sur les routes et chemins communaux du territoire communal, selon les règles ordinaires de la procédure en
+matière de sentences municipales, les contraventions aux règles de stationnement des véhicules commises à l'intérieur des
+localités définies par le règlement.
+Art. 12b
+Assistants de sécurité publique 13
+1
+Les assistants de sécurité publique sont compétents pour constater et dénoncer les contraventions aux règles de
+stationnement des véhicules commises à l'intérieur des localités, ainsi que pour appliquer la procédure d'amendes d'ordre
+pour ces contraventions.
 
 Chapitre III
 
@@ -149,34 +217,45 @@ leur compétence.
 
 …
 
+Art. 14
+1
+
 Autorité municipale 7
 a) Compétence générale
-1
+
 L'autorité municipale est compétente pour réprimer les contraventions commises à l'intérieur des localités:
 1. à l'obligation ou à l'interdiction que comporte un signal de prescription ou une marque, excepté le signal de
 limitation de vitesse et la ligne de sécurité;
 2. aux articles 18 à 20 et 41, alinéa 1 bis, OCR A.
-Art. 14
 
-b) Extension de la compétence municipale 7
 Art. 15
+
+b) Extension de la compétence municipale 7, 13
+
 1
-Dans la mesure où la police municipale est habilitée à constater et dénoncer l'infraction, l'autorité municipale est
-compétente pour réprimer par voie d'amende d'ordre perçue par les agents qu'elle désigne ou par voie de sentence
-municipale les contraventions mentionnées dans l'annexe I de l'ordonnance sur les amendes d'ordre infligées aux usagers de
-la route (OAO) A.
+
+Dans la mesure où la police communale est habilitée à constater et dénoncer l'infraction, l'autorité municipale de la
+commune où l'infraction a été commise est compétente pour réprimer par voie d'amende d'ordre perçue par les policiers
+communaux ou par voie de sentence municipale les contraventions mentionnées dans l'annexe I de l'ordonnance sur les
+amendes d'ordre A.
 2
 
 Lorsque l'une des infractions mentionnées à l'alinéa précédent est constatée par un agent de la police cantonale, elle sera
 réprimée par l'autorité préfectorale.
-c) Exclusion de la compétence municipale
 Art. 16
+
+c) Exclusion de la compétence municipale
+
 1
+
 La répression des contraventions relevées à la charge de personnes impliquées dans un accident ou qui ont été commises
 sur une autoroute ou une semi-autoroute n'est pas de la compétence municipale.
-d) Montant maximum de l'amende 2, 8, 12
 Art. 17
+
+d) Montant maximum de l'amende 2, 8, 12
+
 1
+
 En dérogation à la loi sur les contraventions, l'autorité municipale peut prononcer contre chaque contrevenant, même en
 l'absence de récidive, une amende de 1'000 francs au maximum.
 2
@@ -188,9 +267,9 @@ Préfet 8, 12
 1
 Sous réserve des attributions de l'autorité municipale, le préfet est compétent pour réprimer les contraventions.
 
-Circulation routière en général
-
 741.01
+
+L. circulation routière
 
 2
 
@@ -200,12 +279,16 @@ Art. 19 8, 9, 12 …
 
 Chapitre IV
 Art. 20 12
+Art. 20a
 
 Règles diverses
 
 …
 
-Art. 20a 2, 7, 12 …
+2, 7, 12
+
+…
+
 Art. 21
 Retrait de permis, interdiction et avertissement 10, 11
 1
@@ -244,32 +327,38 @@ Art. 23 10
 
 …
 
-Amende d'ordre 7
-a) Application de la procédure
-1
-La procédure d'amende d'ordre prévue par la LAO Aet l'OAO Best applicable :
 Art. 24
 
+Amende d'ordre 7, 13
+a) Application de la procédure
+
+1
+
+La procédure d'amende d'ordre prévue par la LAO Aet l'OAO Best applicable:
 1.
 2.
 
-par les agents en uniforme de la police cantonale, sur tout le territoire cantonal ;
-par les agents en uniforme des polices municipales autorisés à exercer la police de la circulation
-(articles 2 chiffre 7, 12 et 15).
-2
-En ce qui concerne les contraventions aux règles de stationnement des véhicules commises à l'intérieur des localités, la
-procédure d'amende d'ordre peut être appliquée par des employés des polices municipales dépourvus d'uniforme, désignés
-par les autorités communales au bénéfice de l'extension mentionnée à l'article 15; ces employés doivent être munis d'un
-signe distinctif attestant de leur qualité (casquette, brassard, etc.) et être porteurs de leur carte de légitimation.
-b) Répartition des amendes d'ordre; dénonciation 7
-Art. 25
-1
-Le produit des amendes d'ordre perçues sur place ou payées dans le délai de réflexion prévu par la LAO Areste acquis à la
-corporation publique dont dépend l'agent qui a constaté l'infraction.
+par les policiers de la police cantonale sur tout le territoire cantonal ;
+par les policiers de la police communale dans les limites de leurs compétences territoriales définies par
+l'article 12.
+
 2
 
-A défaut de paiement sur place ou dans le délai de réflexion, l'infraction est dénoncée à l'autorité compétente au sens des
-articles 14 à 18 ci-dessus. L'amende est alors acquise à la corporation publique dont relève cette autorité.
+La procédure d'amendes d'ordre peut en outre être appliquée par des assistants de sécurité publique pour les
+contraventions aux règles de stationnement des véhicules commises à l'intérieur des localités dans les communes qui en
+disposent.
+Art. 25
+
+b) Répartition des amendes d'ordre ; dénonciation 7, 13
+
+1
+
+…
+
+2
+
+A défaut de paiement dans le délai de réflexion, l'infraction est dénoncée à l'autorité compétente au sens des
+articles 14 à 18 ci-dessus.
 Art. 26
 Enlèvement des véhicules stationnés illicitement
 1
@@ -294,11 +383,11 @@ Dans les limites arrêtées par le Conseil d'Etat, les autorités de répression
 département une copie de leurs décisions et jugements rendus en application de la loi sur la circulation routière, de la
 présente loi ou de leurs dispositions d'exécution.
 
-741.01
-
-L. circulation routière
+Circulation routière en général
 
 Chapitre V
+
+741.01
 
 Dispositions finales
 
@@ -313,6 +402,10 @@ présente loi notamment :
 la composition et la procédure de la Commission consultative de circulation ;
 les communications des autorités de répression au département.
 
+Art. 28a
+Disposition transitoire de la modification du 13 septembre 2011 13
+1
+La compétence des autorités est régie par le droit en vigueur au moment où l'infraction a été commise.
 Art. 29
 1
 
@@ -320,12 +413,12 @@ Le Conseil d'Etat est chargé de la publication et de l'exécution de la présen
 
 Entrée en vigueur : 01.01.1976
 
+en vigueur
+Etat au 01.01.2012
+
 Tableau des modifications ( LVCR )
 
 741.01
-
-en vigueur
-Etat au 01.01.2011
 
 Loi sur la circulation routière (LVCR)
 du 25.11.1974
@@ -347,6 +440,15 @@ modif. en
 
 (RA/FAO 1983 59)
 
+ev le 01.01.1976
+
+(RA/FAO inconnu)
+
+ev le 26.04.1983
+
+(RA/FAO 1983 59)
+
+bloc le 23.02.1983
 EMPL :
 14.02.1983 pm 1410
 
@@ -364,19 +466,9 @@ En vigueur le
 Etat
 Modification
 
-ev le 01.01.1976
-
-(RA/FAO inconnu)
-
-ev le 26.04.1983
-
-(RA/FAO 1983 59)
-
-bloc le 23.02.1983
-
 Alinéa(s)
 
-(RA/FAO 1983 335)
+historique
 
 741.01-02
 
@@ -393,15 +485,19 @@ EMPL :
 
 Art.
 17
-20a
 
 En vigueur le
 
 Etat
 Modification
+
+historique
+
 Introduction
 
 historique
+
+(RA/FAO 1983 335)
 
 ev le 03.02.1984
 
@@ -412,12 +508,19 @@ bloc le 28.11.1983
 Alinéa(s)
 1
 
-(RA/FAO 1986 187)
+20a
 
 741.01-03
 
 modif. en
 
+(RA/FAO 1986 187)
+
+ev le 29.07.1986
+
+(RA/FAO 1986 187)
+
+bloc le 26.05.1986
 EMPL :
 21.05.1986 pm 937
 
@@ -435,23 +538,21 @@ En vigueur le
 Etat
 Introduction
 
-historique
-historique
-
-ev le 29.07.1986
-
-(RA/FAO 1986 187)
-
-bloc le 26.05.1986
-
 Alinéa(s)
-
-(RA/FAO 1989 380)
 
 741.01-04
 
 modif. en
 
+(RA/FAO 1989 380)
+
+historique
+
+ev le 01.01.1990
+
+(RA/FAO 1989 380)
+
+bloc le 26.09.1989
 EMPL :
 13.09.1989 am 1652
 
@@ -469,23 +570,22 @@ En vigueur le
 Etat
 Modification
 
-historique
-
-ev le 01.01.1990
-
-(RA/FAO 1989 380)
-
-bloc le 26.09.1989
-
 Alinéa(s)
 1
-
-(RA/FAO 1989 675)
 
 741.01-05
 
 modif. en
 
+(RA/FAO 1989 675)
+
+historique
+
+ev le 01.07.1991
+
+(RA/FAO 1991 162)
+
+bloc le 18.12.1989
 EMPL :
 21.11.1989 am 514, 638
 
@@ -498,34 +598,45 @@ EMPL :
 
 Art.
 2
-7
-9
-10
 
 En vigueur le
 
 Etat
 Abrogation
-Abrogation
-Abrogation
+
+historique
+
+7
+
 Abrogation
 
 historique
 
-ev le 01.07.1991
+9
 
-(RA/FAO 1991 162)
+Abrogation
 
-bloc le 18.12.1989
+historique
+
+10
+
+Abrogation
+
+historique
+
+741.01-06
 
 Alinéa(s)
 1 ch.2
 
+modif. en
+bloc le 27.02.1991
+
 (RA/FAO 1991 98)
 
-741.01-06
+ev le 01.07.1991
 
-modif. en
+(RA/FAO 1991 98)
 
 EMPL :
 20.02.1991 am 1898
@@ -537,27 +648,14 @@ EMPL :
 27.02.1991 pm 2311
 
 Art.
+28
 
 En vigueur le
 
 Etat
-
-bloc le 27.02.1991
-
-Alinéa(s)
-
-historique
-historique
-historique
-historique
-
-ev le 01.07.1991
-
-(RA/FAO 1991 98)
-
 Modification
 
-28
+Alinéa(s)
 
 741.01-07
 
@@ -583,40 +681,57 @@ EMPL :
 
 Art.
 4
-14
-15
-20a
-24
-25
+
+Alinéa(s)
+2
 
 En vigueur le
 
 Etat
 Modification
-Modification
-Introduction
-Modification
-Modification
+
+historique
+
+14
+
+1 ch.2
+
 Modification
 
-Alinéa(s)
+historique
+
+15
+
 2
-1 ch.2
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+20a
+24
+
 2
-2
+
+25
 
 741.01-08
 
 modif. en
 
 (RA/FAO 1999 106)
-
-historique
-historique
-historique
-historique
-historique
-historique
 
 ev le 01.10.1999
 
@@ -634,17 +749,26 @@ EMPL :
 
 Art.
 17
-18
-19
 
 En vigueur le
 
 Etat
 Modification
-Modification
+
+historique
+
 Modification
 
+historique
+
+Modification
+
+historique
+
 Alinéa(s)
+
+18
+19
 
 1,3
 
@@ -653,10 +777,6 @@ Alinéa(s)
 modif. en
 
 (RA/FAO 25.07.2006)
-
-historique
-historique
-historique
 
 ev le 01.01.2007
 
@@ -687,7 +807,7 @@ Modification
 
 historique
 
-ev le 01.01.2009
+ev le 31.12.2008
 
 (RA/FAO 12.09.2008)
 
@@ -695,56 +815,105 @@ bloc le 06.05.2008
 Actes liés
 Art.
 3
-4
-5
-6
-21
-21
-22
-23
-27
-28
 
 Alinéa(s)
 
 En vigueur le
-
-t,1
-t,1
-1,t
-2-7
-
-1
-1
-
-741.01-11
-
-modif. en
+01.01.2009
 
 Etat
 Modification
+
+historique
+
+4
+
+t,1
+
+01.01.2009
+
 Modification
+
+historique
+
+5
+
+t,1
+
+01.01.2009
+
 Modification
+
+historique
+
+01.01.2009
+
 Modification
+
+historique
+
+6
+21
+
+1,t
+
+01.01.2009
+
 Modification
+
+historique
+
+21
+
+2-7
+
+01.01.2009
+
 Introduction
+
+historique
+
+22
+
+01.01.2009
+
 Abrogation
+
+historique
+
+23
+
+01.01.2009
+
 Abrogation
+
+historique
+
+27
+
+1
+
+01.01.2009
+
 Modification
+
+historique
+
+28
+
+1
+
+01.01.2009
+
 Modification
+
+historique
+
+modif. en
 
 (RA/FAO 11.11.2008)
 
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
+741.01-11
 
 ev le 01.01.2009
 
@@ -752,27 +921,33 @@ ev le 01.01.2009
 
 bloc le 28.10.2008
 Actes liés
+Les modiﬁcations 10 et 11 entrent en vigueur au 1er janvier 2009. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur
+différentes sont mentionnées.
 Art.
-21
 21
 
 Alinéa(s)
 2
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+21
+
 3-7
 
 741.01-12
 
-En vigueur le
+Abrogation
 
 modif. en
 
-Etat
-Modification
-Abrogation
-
 (RA/FAO 16.06.2009)
 
-historique
 historique
 
 ev le 01.01.2011
@@ -782,44 +957,172 @@ ev le 01.01.2011
 bloc le 19.05.2009
 Actes liés
 Art.
+13
 
 Alinéa(s)
+1
+
+13
+
+2
+
+En vigueur le
+
+17
+
+Etat
+Modification
+
+historique
+
+Abrogation
+
+historique
+
+Modification
+
+historique
+
+18
+
+1
+
+Modification
+
+historique
+
+18
+
+2
+
+Abrogation
+
+historique
+
+19
+
+Abrogation
+
+historique
+
+20
+
+Abrogation
+
+historique
+
+20a
+
+Abrogation
+
+historique
+
+741.01-13
+
+modif. en
+
+(RA/FAO 27.09.2011)
+
+ev le 01.01.2012
+
+(RA/FAO 27/30.12.2011)
+
+bloc le 13.09.2011
+Actes liés
+Art.
+2
+
+Alinéa(s)
+1 ch.6
+
+11
 
 En vigueur le
 
 Etat
+Modification
 
-13
-13
-17
-18
-18
-19
-20
-20a
+historique
+
+t,1
+
+Modification
+
+historique
+
+11
+
+2
+
+Introduction
+
+historique
+
+12
+
+t,1,2
+
+Modification
+
+historique
+
+12
+
+3-6
+
+Introduction
+
+historique
+
+12a
+
+Introduction
+
+historique
+
+12b
+
+Introduction
+
+historique
+
+15
 
 1
-2
+
+Modification
+
+historique
+
+24
+
+1,2
+
+Modification
+
+historique
+
+25
+
 1
+
+Abrogation
+
+historique
+
+25
+
 2
 
 Modification
-Abrogation
-Modification
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
 
 historique
+
+Introduction
+
 historique
-historique
-historique
-historique
-historique
-historique
-historique
+
+28a
 
 741.01
 
@@ -831,49 +1134,43 @@ lien vers acte en vigueur
 
 Loi sur la circulation routière (LVCR)
 du 25.11.1974
-Art. 1 lien vers article
-Comm. A : Loi fédérale du 19.12.1958 sur la circulation routière (RS 741.01)
-Comm. B : Loi fédérale du 24.06.1970 sur les amendes d'ordre (RS 741.03)
-Comm. C : Ordonnance du 13.11.1962 sur les règles de la circulation routière (RS 741.11) et ordonnance du
-04.03.1996 sur les amendes d'ordre (RS 741.031)
 
 Art. 2 lien vers article
 Comm. A : Règlement du 07.07.2004 sur les émoluments perçus par le Service des automobiles et de la
-navigation ( RSV 741.15.1)
-Comm. B : Actuellement loi du 05.07.2005 sur l'emploi ( RSV 822.11)
+navigation (RSV 741.15.1)
+Comm. B : Actuellement loi du 05.07.2005 sur l'emploi (RSV 822.11)
 Comm. C : Loi fédérale du 19.12.1958 sur la circulation routière (RS 741.01)
-Comm. D : Règlement du 04.02.2009 désignant et colloquant les communes autorisées à exercer la police de
-la circulation ( RSV 741.21.1)
 
 Art. 3 lien vers article
-Comm. A : Actuellement Département des infrastructures
+Comm. A : Actuellement Département de la sécurité et de l'environnement
 
 Art. 4 lien vers article
-Comm. A : Actuellement Département des infrastructures
+Comm. A : Actuellement Département des infrastructures et des ressources humaines
 Comm. B : Voir art. 6 loi fédérale du 19.12.1958 sur la circulation routière (RS 741.01), art. 53 loi fédérale du
 08.03.1960 sur les routes nationales (RS 725.11) ainsi que loi du 06.12.1988 sur les procédés de
-réclame ( RSV 943.11) et règlement du 31.01.1990 d'application de la loi du 06.12.1988 sur les
-procédés de réclame ( RSV 943.11.1)
+réclame (RSV 943.11) et règlement du 31.01.1990 d'application de la loi du 06.12.1988 sur les
+procédés de réclame (RSV 943.11.1)
 
 Art. 5 lien vers article
-Comm. A : Actuellement Département de l'économie
+Comm. A : Actuellement Département de l'économie et du sport
 Comm. B : Ordonnance du 19.06.1995 sur la durée du travail et du repos des conducteurs professionnels de
 véhicules automobiles (RS 822.221) et ordonnance du 06.05.1981 sur la durée du travail et du
 repos des conducteurs professionnels de véhicules légers aﬀectés au transport de personnes et de
 voitures de tourisme lourdes (RS 822.222)
 
 Art. 6 lien vers article
-Comm. A : Actuellement Département des infrastructures
+Comm. A : Actuellement Département des infrastructures et des ressources humaines
 
 Art. 8 lien vers article
 Comm. A : Ordonnance du 13.11.1962 sur les règles de la circulation routière (RS 741.11)
 
 Art. 12 lien vers article
-
-Comm. A : Règlement du 04.02.2009 désignant et colloquant les communes autorisées à exercer la police de
-la circulation ( RSV 741.21.1)
+Comm. A : Loi fédérale du 19.12.1958 sur la circulation routière (RS 741.01)
+Comm. B : Ordonnance du 27.10.1976 réglant l'admission des personnes et des véhicules à la circulation
+routière (RS 741.51)
 
 Art. 14 lien vers article
+
 Comm. A : Ordonnance du 13.11.1962 sur les règles de la circulation routière (RS 741.11)
 
 Art. 15 lien vers article
@@ -889,9 +1186,6 @@ Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 Art. 24 lien vers article
 Comm. A : Loi fédérale du 24.06.1970 sur les amendes d'ordre (RS 741.03)
 Comm. B : Ordonnance du 04.03.1996 sur les amendes d'ordre (RS 741.031)
-
-Art. 25 lien vers article
-Comm. A : Loi fédérale du 24.06.1970 sur les amendes d'ordre (RS 741.03)
 
 Art. 28 lien vers article
 Comm. A : Voir règlement du 02.11.1977 d'application de la loi vaudoise sur la circulation routière ( RSV
