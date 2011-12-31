@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/692"
 title: "Ordonnance du 26 novembre 2003 sur la poste (OPO)"
 short: "OPO"
 lang: "fr"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/692/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-692-20090701-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/692/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-692-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la poste
 783.01
 
 (OPO)
-du 26 novembre 2003 (Etat le 1er juillet 2009)
+du 26 novembre 2003 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 3, al. 3, 4, al. 2, 5, al. 1, 6, al. 1 et 5, 7, al. 2, 9, al. 2, et 21
@@ -183,11 +183,11 @@ Transfert ou fermeture d’un office de poste
 1 Avant de transférer ou de fermer un office de poste, la Poste consulte les autorités
 
 des communes concernées. Elle s’efforce de parvenir à un accord avec celles-ci.
-2 Si aucun accord n’est trouvé, le département convoque une commission indépen-
+2 Si aucun accord n’est trouvé, le Conseil fédéral convoque une commission indé-
 
-dante à laquelle il remet le dossier de la décision comprenant les avis émis par les
-autorités visées à l’al. 1; la commission évalue l’accès au service universel dans la
-région concernée et émet une recommandation.
+pendante à laquelle il remet le dossier de la décision comprenant les avis émis par
+les autorités visées à l’al. 1. La commission évalue l’accès au service universel dans
+la région concernée et émet une recommandation.6
 3 La Poste statue définitivement; elle tient compte notamment du résultat de la con-
 
 sultation prévue à l’al. 1 et de la recommandation de la commission visée à l’al. 2.
@@ -211,9 +211,10 @@ ouvrables, mais au moins cinq jours par semaine, au domicile privé ou au domici
 commercial mentionné dans l’adresse; les journaux en abonnement sont distribués
 tous les jours ouvrables. La distribution à domicile est proposée, en principe, dans
 toutes les zones habitées à l’année.
-2 Une boîte aux lettres ou une installation appropriée doit être aménagée au lieu du
+6
 
-domicile pour la distribution des envois postaux; le département fixe les conditions.
+Nouvelle teneur selon le ch. I 7.1 de l’O du 9 nov. 2011 (Réexamen des commissions
+extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
 
 3
 
@@ -221,6 +222,9 @@ domicile pour la distribution des envois postaux; le département fixe les condi
 
 Poste
 
+2 Une boîte aux lettres ou une installation appropriée doit être aménagée au lieu du
+
+domicile pour la distribution des envois postaux; le département fixe les conditions.
 3 Si le domicile du destinataire est d’un accès excessivement difficile, la Poste peut
 
 demander au destinataire de venir chercher les envois au lieu de dépôt le plus proche
@@ -249,7 +253,7 @@ proposées en sus du service universel et les prestations préalables et accesso
 connexes telles que les cartes de paiement et le service des chèques.
 2 La Poste peut également offrir sur le marché monétaire des placements pour les-
 
-quels la loi du 24 mars 1995 sur les bourses6 n’exige pas d’autorisation. Les conditions relatives aux offres de placement sur le marché monétaire sont fixées dans la
+quels la loi du 24 mars 1995 sur les bourses7 n’exige pas d’autorisation. Les conditions relatives aux offres de placement sur le marché monétaire sont fixées dans la
 convention de trésorerie conclue entre la Poste et l’Administration fédérale des
 finances.
 3 Elle est autorisée à gérer pour sa clientèle des comptes assortis ou non de restric-
@@ -272,8 +276,7 @@ Produits et prestations électroniques
 Font également partie des services libres la télétransmission de messages associés à
 la fourniture de services postaux et de services de paiement ainsi que les prestations
 préalables et accessoires connexes telles que la remise de logiciels.
-
-6
+7
 
 4
 
@@ -311,7 +314,7 @@ Dénonciations à l’autorité de surveillance
 1 Toute personne est autorisée à présenter des réclamations à l’autorité de régulation
 
 au sujet du service universel. Sont exceptées les réclamations au sujet des prix du
-service universel. 7
+service universel. 8
 2 L’autorité de régulation examine les faits incriminés et répond à l’auteur de la
 
 réclamation. La Poste et les entreprises concessionnaires fournissent tous les renseignements nécessaires et autorisent l’autorité de régulation à consulter leurs dossiers
@@ -333,7 +336,7 @@ et revenus de chaque prestation et produit.
 
 calcul des coûts du service universel.
 
-7
+8
 
 Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le
 1er juillet 2009 (RO 2009 1665).
@@ -344,7 +347,7 @@ Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le
 
 Poste
 
-Art. 188
+Art. 189
 
 Interdiction des subventions croisées
 
@@ -354,7 +357,7 @@ du service universel ne sont pas utilisées pour réduire le prix des services l
 2 Elle est également tenue, dans le cas d’espèce, de fournir la preuve d’office ou
 
 suite à une plainte.
-Art. 18a9
+Art. 18a10
 
 Compétences
 
@@ -362,7 +365,7 @@ Compétences
 2 L’autorité de régulation instruit la procédure et exécute les décisions du départe-
 
 ment.
-Art. 1910
+Art. 1911
 
 Contrôle indépendant
 
@@ -407,9 +410,9 @@ moins.
 
 des envois selon l’al. 1 pour en retirer un gain.
 
-8
 9
 10
+11
 
 6
 
@@ -685,7 +688,7 @@ Système de contrôle externe
 
 L’autorité de régulation peut prévoir un système de contrôle externe pour vérifier
 l’exactitude des données fournies par les concessionnaires.
-Art. 3611
+Art. 3612
 
 Voies de droit
 
@@ -701,20 +704,19 @@ Art. 37
 2 Le département règle l’émission de timbres-poste spéciaux avec ou sans supplé-
 
 ment.
-11
+12
 
 10
 
-Nouvelle teneur selon le ch. II 78 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
-du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
-1er janv. 2007 (RO 2006 4705).
+Nouvelle teneur selon le ch. II 78 de l’O du 8 nov. 2006 (Révision totale de la procédure
+fédérale), en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
 
 783.01
 
 Ordonnance
 
-Section 912 …
-Art. 38
+Section 9 …
+Art. 3813
 
 Section 10
 Traitement et fourniture à des tiers d’adresses postales
@@ -753,13 +755,13 @@ b.
 garantit le contrôle indépendant du respect des principes de la comptabilité
 analytique et de l’interdiction des subventions croisées;
 
-c.13 traite les dénonciations à l’autorité de surveillance visées à l'art. 16.
+c.14 traite les dénonciations à l’autorité de surveillance visées à l'art. 16.
 2 Elle accomplit en outre pour le compte du département les tâches qui, en matière
 
 de poste, relèvent de la souveraineté de l’Etat; en particulier, elle:
 
-12
 13
+14
 
 a.
 
@@ -885,16 +887,12 @@ Art. 45
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 29 octobre 1997 sur la poste14 est abrogée.
+L’ordonnance du 29 octobre 1997 sur la poste15 est abrogée.
 Art. 46
 
 Modification du droit en vigueur
 
-L’ordonnance du 6 décembre 1999 sur l’organisation du Département fédéral de
-l’environnement, des transports, de l’énergie et de la communication15 est modifiée
-comme suit:
-Art. 13a
-…
+…16
 Art. 47
 
 Premier octroi d’une concession
@@ -908,12 +906,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-14
 15
+16
 
 [RO 1997 2461, 2000 1662]
-RS 172.217.1. La modification mentionnée ci-dessous est insérée dans ladite
-ordonnance.
+La mod. peut être consultée au RO 2003 4753.
 
 13
 
