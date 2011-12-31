@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.416.3"
 title: "Verordnung über die Berufseinführung der Lehrpersonen der Volksschule"
 lang: "de"
-version: "2002-10-01"
-source: "https://www.lexfind.ch/tolv/122967/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/122970/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22144"
 format: "pdf"
 ---
@@ -20,63 +20,65 @@ der Volksschule
 Der Regierungsrat beschliesst:
 
 I. Allgemeine Bestimmungen
-§ 1. Lehrpersonen, welche die Lehrtätigkeit an der öffentlichen Berufseinführung
+§ 1. 1 Lehrpersonen, welche die Lehrtätigkeit an der öffentlichen Berufseinführung
 Volksschule aufnehmen, absolvieren eine Berufseinführung.
-Für Lehrpersonen ohne Berufserfahrung beginnt die Berufseinführung mit der Aufnahme der Lehrtätigkeit und dauert zwei Jahre. Sie
-umfasst neben der Berufstätigkeit die fachliche Begleitung der Unterrichtstätigkeit sowie die obligatorische und fakultative Weiterbildung.
-Lehrpersonen mit Berufserfahrung können während des ersten
+2 Für Lehrpersonen ohne Berufserfahrung beginnt die Berufseinführung mit der Aufnahme der Lehrtätigkeit und dauert zwei Jahre.
+Sie umfasst neben der Berufstätigkeit die fachliche Begleitung der
+Unterrichtstätigkeit sowie die obligatorische und fakultative Weiterbildung.
+3 Lehrpersonen mit Berufserfahrung können während des ersten
 Jahres die fakultativen Angebote der Berufseinführung benützen.
 § 2. Die Pädagogische Hochschule ist verantwortlich für die Orga- Trägerschaft
 nisation und die Durchführung der Berufseinführung. Die Gemeindeschulpflegen arbeiten mit der Pädagogischen Hochschule zusammen.
 § 3. Die Berufseinführung ist für die Lehrpersonen unentgeltlich. Kosten
 
 II. Fachbegleitung
-§ 4. Die Fachbegleiterinnen und Fachbegleiter unterstützen die FachbegleiterinLehrpersonen in ihren Aufgaben, insbesondere im organisatorischen nen und Fachbegleiter
+§ 4. 1 Die Fachbegleiterinnen und Fachbegleiter unterstützen die FachbegleiterinLehrpersonen in ihren Aufgaben, insbesondere im organisatorischen nen und Fachbegleiter
 und methodisch-didaktischen Bereich.
-Die Pädagogische Hochschule ist für die Aus- und Weiterbildung
+2 Die Pädagogische Hochschule ist für die Aus- und Weiterbildung
 der Fachbegleiterinnen und Fachbegleiter zuständig. Diese findet in
 der unterrichtsfreien Zeit statt.
-§ 5. Einzelne oder mehrere Gemeindeschulpflegen gemeinsam Bezeichnung
+§ 5. 1 Einzelne oder mehrere Gemeindeschulpflegen gemeinsam Bezeichnung
 bezeichnen in Absprache mit der Pädagogischen Hochschule die Fach- und Zuteilung
 begleiterinnen und Fachbegleiter.
-Die Zuteilung der Fachbegleiterinnen und Fachbegleiter erfolgt im
-Einvernehmen mit den Lehrpersonen.
+2 Die Zuteilung der Fachbegleiterinnen und Fachbegleiter erfolgt
+im Einvernehmen mit den Lehrpersonen.
 
-1. 4. 03 - 40
+1. 1. 12 - 75
 
 1
 
 414.416.3 V über die Berufseinführung der Lehrpersonen der Volksschule
 Finanzierung
 
-§ 6. Die Fachbegleiterinnen und Fachbegleiter werden für ihren
+§ 6. 1 Die Fachbegleiterinnen und Fachbegleiter werden für ihren
 Aufwand gemäss Lohnklasse 22 Erfahrungsstufe 1 entschädigt. Die
 Pädagogische Hochschule legt den zulässigen Aufwand fest.
-Staat und Gemeinden tragen die Entschädigungen für die Fachbegleiterinnen und Fachbegleiter gemäss § 3 der Beitragsklassenverordnung2.
+2 An die Entschädigungen für die Fachbegleiterinnen und Fachbegleiter leistet der Kanton einen Anteil gemäss § 61 Abs. 1 des Volksschulgesetzes vom 7. Februar 20052.3
 
 III. Obligatorische Weiterbildung
 Allgemeines
 Weiterbildungsangebot
 
-§ 7. Die Pädagogische Hochschule legt Art und Umfang der obligatorischen Weiterbildung fest. Die Weiterbildung findet während der
-Unterrichtszeit statt und dauert längstens 25 Unterrichtstage.
-Die obligatorische Weiterbildung wird in der Regel im zweiten Berufsjahr nach Aufnahme der Lehrtätigkeit besucht. Die Weiterbildung
-ist spätestens nach drei Berufsjahren abzuschliessen.
+§ 7. 1 Die Pädagogische Hochschule legt Art und Umfang der
+obligatorischen Weiterbildung fest. Die Weiterbildung findet während
+der Unterrichtszeit statt und dauert längstens 25 Unterrichtstage.
+2 Die obligatorische Weiterbildung wird in der Regel im zweiten
+Berufsjahr nach Aufnahme der Lehrtätigkeit besucht. Die Weiterbildung ist spätestens nach drei Berufsjahren abzuschliessen.
 
 Besondere
 Weiterbildungsveranstaltungen
 
-§ 8. Die Bildungsdirektion kann für Lehrpersonen mit ausserkantonalen und ausländischen Studienabschlüssen sowie für Lehrpersonen mit einer stufenfremden Lehrbefähigung besondere Weiterbildungsveranstaltungen obligatorisch erklären.
-Die Weiterbildung findet in der Regel während der Unterrichtszeit
-statt und dauert längstens fünf Unterrichtstage.
+§ 8. 1 Die Bildungsdirektion kann für Lehrpersonen mit ausserkantonalen und ausländischen Studienabschlüssen sowie für Lehrpersonen mit einer stufenfremden Lehrbefähigung besondere Weiterbildungsveranstaltungen obligatorisch erklären.
+2 Die Weiterbildung findet in der Regel während der Unterrichtszeit statt und dauert längstens fünf Unterrichtstage.
 
 Stellvertretung
 und
 Finanzierung
 
-§ 9. Fällt der Unterricht zufolge der Weiterbildung aus, wird er so
-weit als möglich von Studierenden der Pädagogischen Hochschule übernommen, sonst von Vikarinnen und Vikaren.
-Die Entschädigungen für Studierende gehen zu Lasten der Pädagogischen Hochschule, jene für Vikarinnen und Vikare zu Lasten von
+§ 9. 1 Fällt der Unterricht zufolge der Weiterbildung aus, wird er
+so weit als möglich von Studierenden der Pädagogischen Hochschule
+übernommen, sonst von Vikarinnen und Vikaren.
+2 Die Entschädigungen für Studierende gehen zulasten der Pädagogischen Hochschule, jene für Vikarinnen und Vikare zulasten von
 Staat und Gemeinden.
 
 Erfüllung der
@@ -104,11 +106,13 @@ V. Schlussbestimmungen
 Schuljahres 2002/2003 in Kraft.
 
 1
-2
 
 OS 58, 16.
-412.322.
+LS 412.100.
+3 Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 900; ABl 2011, 2886). In
+Kraft seit 1. Januar 2012.
+2
 
-1. 4. 03 - 40
+1. 1. 12 - 75
 
 3
