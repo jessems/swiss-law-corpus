@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078"
 title: "Ordinanza del 4 marzo 1996 concernente le multe disciplinari (OMD)"
 short: "OMD"
 lang: "it"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078/20100401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1078_1078_1078-20100401-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1078_1078_1078-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente le multe disciplinari
 741.031
 
 (OMD)
-del 4 marzo 1996 (Stato 1° aprile 2010)
+del 4 marzo 1996 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3, 3a e 12 della legge del 24 giugno 19701
@@ -185,19 +185,20 @@ forfait
 40
 40
 
-Aggiornato giusta il n. II 1 dell’O del 22 ott. 1997 (RU 1997 2404), il n. III dell’O del
-1° apr. 1998 (RU 1998 1440), l’art. 1 n. 2 dell’O del 22 giu. 1998 (RU 1998 1796), il
-n. I dell’O del 15 nov. 2000 (RU 2000 2880), il n. II dell’O dell’11 apr. 2001 (RU 2001
-1372), i n. I delle O del 15 mag. 2002 (RU 2002 1928), del 3 lug. 2002 (RU 2002 3210),
-l'art 29 cpv. 2 dell'O del 29 nov. 2002 (RU 2002 4212), il n. I delle O del 30 giu. 2004
-(RU 2004 3517), del 17 ago. 2005 (RU 2005 4481), del 29 mar. 2006, (RU 2006 1669)
-e del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5699).
+Aggiornato dal n. II 1 dell’O del 22 ott. 1997 (RU 1997 2404), dal n. III dell’O del
+1° apr. 1998 (RU 1998 1440), dall’art. 1 n. 2 dell’O del 22 giu. 1998 (RU 1998 1796),
+dal n. I dell’O del 15 nov. 2000 (RU 2000 2880), dal n. II dell’O dell’11 apr. 2001
+(RU 2001 1372), dai n. I delle O del 15 mag. 2002 (RU 2002 1928), del 3 lug. 2002
+(RU 2002 3210), dall'art 29 cpv. 2 dell'O del 29 nov. 2002 (RU 2002 4212), dal n. I delle
+O del 30 giu. 2004 (RU 2004 3517), del 17 ago. 2005 (RU 2005 4481), del 29 mar. 2006,
+(RU 2006 1669) del 14 ott. 2009 (RU 2009 5699) e del 12 ott. 2011, in vigore dal 1° gen.
+2012 (RU 2011 4931).
 LF del 19 dic. 1958 sulla circolazione stradale (RS 741.01)
 O del 13 nov. 1962 sulle norme della circolazione stradale (RS 741.11).
-O del 5 sett. 1979 sulla segnaletica stradale (RS 741.21).
-O del 19 giugno 1995 sulla durata del lavoro e di riposo dei conducenti professionali
+O del 5 set. 1979 sulla segnaletica stradale (RS 741.21).
+O del 19 giu. 1995 sulla durata del lavoro e di riposo dei conducenti professionali
 di veicoli a motore (RS 822.221).
-O del 6 maggio 1981 sulla durata del lavoro e del riposo dei conducenti professionali
+O del 6 mag. 1981 sulla durata del lavoro e del riposo dei conducenti professionali
 di veicoli leggeri per il trasporto di persone e di automobili pesanti (RS 822.222).
 
 3
@@ -284,8 +285,6 @@ per trasporti SDR (art. 21 lett. c SDR)
 
 140
 
-105.
-
 Omissione di togliere o coprire i pannelli di colore arancione
 in caso di trasporto di merci non pericolose (art. 21 lett. d SDR)
 
@@ -299,6 +298,8 @@ permesso (art. 15 cpv. 4 e 26 cpv. 1 OAC)
 
 20
 
+2.
+
 Omissione di notificare o notificazione tardiva di un cambiamento
 di domicilio al nuovo domicilio svizzero (art. 26 cpv. 2 OAC14)
 
@@ -307,23 +308,19 @@ di domicilio al nuovo domicilio svizzero (art. 26 cpv. 2 OAC14)
 1.
 2.
 3.
-
-2.
+105.
 
 13
-
-14
 
 4
 
 20
 140
 
-[RU 1985 620 , 1989 2482, 1994 3006 art. 36 n. 3, 1995 4425 allegato 1 n. II 11 4866,
-1997 422 n. II, 1998 1796 art. 1 n. 18 e art. 6, 1999 751 n. II, 2002 419 1183.
+[RU 1985 620 , 1989 2482, 1994 3006 art. 36 n. 3, 1995 4425 all. 1 n. II 11 4866, 1997
+422 n. II, 1998 1796 art. 1 n. 18 e art. 6, 1999 751 n. II, 2002 419 1183.
 RU 2002 4212 art. 29 cpv. 1]. Vedi ora l’O del 29 nov. 2002 concernente il trasporto di
 merci pericolose su strada (RS 741.621).
-O del 27 ott. 1976 sull’admissione alla circolazione di persone e veicoli (RS 741.51).
 
 Multe disciplinari. OMD
 
@@ -373,7 +370,8 @@ c. più di 4 ore, ma non più di 10 ore
 3.
 203. 1.
 2.
-3.
+
+14
 
 Parcheggiare una seconda volta (art. 48 OSStr)
 sullo stesso tratto di strada nella zona blu, senza avere prima
@@ -400,8 +398,6 @@ Indicare un’ora d’arrivo errata sul disco di parcheggio
 (art. 48 cpv. 4 OSStr)
 Mutare l’ora d’arrivo indicata, senza lasciare libero il parcheggio
 (art. 48 cpv. 4 OSStr)
-Omissione di mettere in marcia il parchimetro (art. 48 cpv. 6
-OSStr)
 
 20
 20
@@ -424,7 +420,9 @@ OSStr)
 40
 40
 40
-40
+
+O del 27 ott. 1976 sull’admissione alla circolazione di persone e veicoli (RS 741.51).
+
 5
 
 741.031
@@ -433,10 +431,13 @@ Circolazione stradale
 
 Fr.
 
+3.
 4.
 5.
 204.
 
+Omissione di mettere in marcia il parchimetro (art. 48 cpv. 6
+OSStr)
 Pagare la tassa una seconda volta ove sia vietato (art. 48 cpv. 8
 OSStr)
 Pagare la tassa ove la durata del parcheggio sia scaduta
@@ -444,6 +445,7 @@ Pagare la tassa ove la durata del parcheggio sia scaduta
 Fermata in luoghi senza visibilità, segnatamente in prossimità di
 curve o di dossi (art. 18 cpv. 2 lett. a ONC)
 
+40
 40
 40
 80
@@ -480,7 +482,6 @@ Fermata su un tratto riservato alla preselezione
 212. 1.
 2.
 213. 1.
-2.
 
 6
 
@@ -514,34 +515,27 @@ passaggio largo almeno 3 m (art. 18 cpv. 2 lett. c ONC)
 Parcheggio a un’intersezione (art. 18 cpv. 2 lett. d e
 art. 19 cpv. 2 lett. a ONC) fino a 60 minuti
 Fermata a un’intersezione (art. 18 cpv. 2 lett. d ONC)
-
-80
-
-80
-
-80
-120
-80
-
 Parcheggio prima di un’intersezione a meno di 5 m dalla
 carreggiata trasversale (art. 18 cpv. 2 lett. d e art. 19 cpv. 2 lett. a
 ONC) fino a 60 minuti
 Fermata prima di un’intersezione a meno di 5 m dalla carreggiata
 trasversale (art. 18 cpv. 2 lett. d ONC)
-
-120
-
 Parcheggio dopo un’intersezione a meno di 5 m dalla carreggiata
 trasversale (art. 18 cpv. 2 lett. d e art. 19 cpv. 2 lett. a ONC) fino a
 60 minuti
-Fermata dopo un’intersezione a meno di 5 m dalla carreggiata
-trasversale (art. 18 cpv. 2 lett. d ONC)
+
+80
+
+80
+
+80
+120
+80
 
 120
-
 80
 
-80
+120
 
 Multe disciplinari. OMD
 
@@ -549,9 +543,15 @@ Multe disciplinari. OMD
 
 Fr.
 
+2.
 214. 1.
 2.
 215. 1.
+
+Fermata dopo un’intersezione a meno di 5 m dalla carreggiata
+trasversale (art. 18 cpv. 2 lett. d ONC)
+
+80
 
 Parcheggio su un passaggio pedonale (art. 18 cpv. 2 lett. e
 ed art. 19 cpv. 2 lett. a ONC) fino a 60 minuti
@@ -649,7 +649,6 @@ merci, a lato di veicoli parcheggiati lungo il margine della strada
 80
 
 80
-
 7
 
 741.031
@@ -2221,6 +2220,34 @@ sulla pista ciclabile
 623.
 
 20
+
+Inosservanza dell’obbligo di dare la precedenza sui passaggi
+pedonali (art. 33 LCStr, art. 6 cpv. 1–2 ONC)
+
+40
+
+Ciclisti, ciclomotoristi; prescrizioni concernenti la costruzione
+e l’equipaggiamento e disposizioni amministrative
+
+700. 1.
+2.
+
+...
+Uso di un ciclomotore senza targa o senza contrassegno valido
+benché sia stata stipulata l’assicurazione (art. 90 e 94 cpv. 6 OAC;
+art. 175 cpv. 5 OETV)
+Uso di un ciclomotore senza la necessaria licenza di circolazione
+(art. 90 OAC)
+Uso di un ciclomotore non assicurato (art. 90 OAC)
+
+4.
+701. 1.
+2.
+3.
+4.
+
+22
+
 30
 
 Parcheggiare un velocipede o un ciclomotore dove è vietata la
@@ -2231,54 +2258,33 @@ la segnaletica (art. 19 cpv. 2 lett. a ONC e art. 30 OSStr)
 la demarcazione (art. 18 cpv. 3, 19 cpv. 2 lett. a e d e 41 cpv. 3
 ONC; art. 34 cpv. 1, 78, 79 cpv. 1, 1bis, 1ter, 3, 4 e 6 OSStr)
 
+7.
+
+3.
+
 20
 
-Inosservanza dell’obbligo di dare la precedenza sui passaggi
-pedonali (art. 33 LCStr, art. 6 cpv. 1–2 ONC)
-
-40
+...
+Lasciar usare ad altri un ciclomotore senza targa o senza
+contrassegno valido benché sia stata stipulata l’assicurazione
+(art. 90 OAC; art. 175 cpv. 5 OETV)
+Lasciar usare ad altri un ciclomotore senza la necessaria licenza di
+circolazione (art. 90 OAC)
+Lasciar usare ad altri un ciclomotore senza contrassegno valido
+(art. 90 OAC)
 
 20
 20
 
 .
 
-7.
-
-Ciclisti, ciclomotoristi; prescrizioni concernenti la costruzione
-e l’equipaggiamento e disposizioni amministrative
-
-700. 1.
-
-Uso di velocipede non provvisto del contrassegno ufficiale
-(art. 18 cpv. 1 LCStr)
-Uso di un ciclomotore senza targa o senza contrassegno benché
-sia stata stipulata l’assicurazione (art. 90 cpv. 2 e 94 cpv. 6 OAC;
-art. 175 cpv. 5 OETV e Istruzioni DFGP del 14 marzo 1977)
-Uso di un ciclomotore senza la necessaria licenza di circolazione
-(art. 90 cpv. 2 OAC)
-Uso di un ciclomotore senza targa valida o contrassegno valido
-(art. 90 cpv. 2 e 94 cpv. 6 OAC; art. 175 cpv. 5 OETV e
-Istruzioni DFGP del 14 marzo 1977)
-
-120
-
-Lasciar usare ad altri – segnatamente a un fanciullo – un velocipede sprovvisto di contrassegno valido (art. 18 cpv. 1 e 99 n. 4
-LCStr)
-
-40
-
-2.
-3.
-4.
-
-701. 1.
-
-22
-
-40
 60
 80
+120
+
+60
+80
+120
 
 Multe disciplinari. OMD
 
@@ -2286,26 +2292,17 @@ Multe disciplinari. OMD
 
 Fr.
 
-2.
-
-3.
-4.
-
-Lasciar usare ad altri un ciclomotore senza targa o senza contrassegno benché sia stata stipulata l’assicurazione (art. 90 cpv. 2 e 94
-cpv. 6 OAC; art. 175 cpv. 5 OETV e Istruzioni DFGP del
-14 marzo 1977)
-Lasciar usare ad altri un ciclomotore senza la necessaria licenza di
-circolazione (art. 90 cpv. 2 OAC)
-Lasciar usare ad altri un ciclomotore senza targa valida o senza
-contrassegno valido (art. 90 cpv. 2 e 94 cpv. 6 OAC; art. 175
-cpv. 5 OETV e Istruzioni DFGP del 14 marzo 1977)
-
 702.
 
 Circolare con una targa non ben leggibile (art. 57 cpv. 2 ONC e
 art. 175 cpv. 5 OETV)
 
 703.
+1.
+2.
+3.
+4.
+704.
 
 Circolare senza
 campanello (art. 175 cpv. 1 e 218 cpv. 2 OETV)
@@ -2314,21 +2311,10 @@ catarifrangente fissato stabilmente (art. 180 cpv. 1 lett. b e
 217 cpv. 1 OETV)
 specchio retrovisore necessario per ciclomotori (art. 181 cpv. 1
 OETV)
-
-1.
-2.
-3.
-4.
-704.
-
 Pneumatico difettoso (art. 175 cpv. 1 e 214 cpv. 1 OETV) multa
 per ruota
 
 8.
-
-60
-80
-120
 
 20
 20
@@ -2391,13 +2377,31 @@ di un sottopassaggio che disti meno di 50 m
 10
 
 1.
+2.
 
 Inosservanza del segnale
 «Accesso vietato ai pedoni» (2.15; art. 19 cpv. 3 OSStr)
+«Strada pedonale» (2.61; art. 33 cpv. 2 OSStr)
+
+20
+10
+
+902.
+
+903.
+1.
+2.
+
+Inosservanza di
+un segnale luminoso (art. 27 cpv. 1 LCStr, art. 47 cpv. 6 e 50a
+cpv. 1 ONC e art. 68 OSStr)
+Inosservanza di un «Segnale con luce lampeggiante alternativamente» (3.20) o di un «Segnale semplice a luci intermittenti»
+(3.21; art. 28 LCStr, art. 68 cpv. 1bis e 93 cpv. 2 e 3 OSStr e
+art. 50a cpv. 1 ONC)
 
 20
 
-902.
+20
 
 23
 
@@ -2407,33 +2411,15 @@ Circolazione stradale
 
 Fr.
 
-2.
-903.
-1.
-2.
-
 904.
 1.
 2.
 
-«Strada pedonale» (2.61; art. 33 cpv. 2 OSStr)
-Inosservanza di
-un segnale luminoso (art. 27 cpv. 1 LCStr, art. 47 cpv. 6 e 50a
-cpv. 1 ONC e art. 68 OSStr)
-Inosservanza di un «Segnale con luce lampeggiante alternativamente» (3.20) o di un «Segnale semplice a luci intermittenti»
-(3.21; art. 28 LCStr, art. 68 cpv. 1bis e 93 cpv. 2 e 3 OSStr e
-art. 50a cpv. 1 ONC)
 Accesso a
 un’autostrada (art. 43 cpv. 3 LCStr, art. 36 cpv. 3 e 50a
 cpv. 1 ONC)
 una semiautostrada (art. 43 cpv. 3 LCStr, art. 36 cpv. 3 e 50a
 cpv. 1 ONC)
-
-10
-
-20
-
-20
 
 20
 20
