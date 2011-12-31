@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.0"
 title: "Baugesetz"
 lang: "fr"
-version: "2010-11-01"
-source: "https://www.lexfind.ch/tolv/108018/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/108040/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20386"
 format: "pdf"
 ---
@@ -685,8 +685,13 @@ selon l'art. 30 s.).
 3 Les articles 81 à 83 sont déterminants en cas de dérogation aux prescriptions d'affectation applicables
 
 hors de la zone à bâtir.
+Art. 26a [Introduit le 15. 5. 2011]
+1.2. Dérogations en matière d'utilisation de l'énergie
+Des dérogations aux dispositions communales portant sur la conception architecturale peuvent être
+accordées, si elles sont nécessaires pour l'efficacité en matière d'utilisation de l'énergie ou pour l'utilisation
+active ou passive de l'énergie solaire, et qu'il ne soit pas porté atteinte à un intérêt public.
 Art. 27
-1.2 Compétence
+1.3. Compétence [Teneur du 15. 5. 2011]
 1 L'autorité d'octroi du permis de construire statue sur les demandes de dérogation. [Teneur du 22. 3. 1994]
 2 Lorsqu'une petite commune (art. 33, 2e al.) est autorité d'octroi du permis de construire, elle sollicite le
 
@@ -749,7 +754,6 @@ construire.
 
 l'interdiction de changer l'affectation, de distraire une parcelle, de diviser un immeuble ainsi que l'obligation
 de fournir une sûreté doivent être mentionnés au registre foncier avant le commencement des travaux.
-
 5. Compensation des charges
 Art. 30
 1. Définition
@@ -761,9 +765,10 @@ détriment d'un voisin, il doit indemniser ce voisin lorsque le préjudice subi 
 
 relative à la demande de permis est rendue en dernière instance, ou le titulaire du droit de superficie s'il
 s'agit d'un bâtiment construit en vertu d'un tel droit.
-3 La créance de compensation des charges fait l'objet d'une hypothèque légale de rang postérieur aux
+3 Il existe, en faveur de l'ayant-droit, une hypothèque légale au sens de l'article 109c de la loi du 28 mai
 
-droits de gage inscrits; elle peut être mentionnée au registre foncier.
+1911 sur l'introduction du Code civil suisse (LiCCS) [RSB 211.1] pour garantir la créance de compensation
+des charges. [Teneur du 16. 6. 2011]
 Art. 31
 2. Procédure
 1 Si le maître de l'ouvrage requiert un avantage particulier au sens de l'article 30, ce fait doit être signalé
@@ -818,6 +823,7 @@ permis de construire général.
 septembre 1979 sur la signalisation routière (OSR) [RS 741.21].
 Art. 32a [Introduit le 28. 1. 2009]
 1.2 Permis de construire ordinaire
+
 Le permis de construire ordinaire est octroyé dans le cadre d’une procédure comprenant la publication de
 la demande de permis.
 Art. 32b [Introduit le 28. 1. 2009]
@@ -825,7 +831,6 @@ Art. 32b [Introduit le 28. 1. 2009]
 1 Le petit permis de construire est octroyé dans le cadre d’une procédure simplifiée ne comprenant pas de
 
 publication de la demande de permis.
-
 2 Le décret concernant la procédure d’octroi du permis de construire désigne les projets de construction
 
 qui sont examinés dans le cadre de la procédure simplifiée en raison de leurs incidences limitées.
@@ -881,6 +886,7 @@ experts privés.
 de la présente loi.
 Art. 34 [Teneur du 22. 3. 1994]
 4. Introduction de la procédure
+
 1 La demande de permis de construire, établie au moyen du formulaire cantonal, doit être déposée auprès
 
 de l'administration communale.
@@ -889,7 +895,6 @@ de l'administration communale.
 permis de construire.
 Art. 35
 5. Publication; opposition
-
 5.1 Généralités [Teneur du 22. 3. 1994]
 1 Les demandes de permis de construire et de dérogation doivent être publiées conformément aux
 
@@ -968,7 +973,6 @@ Art. 35d [Introduit le 28. 1. 2009]
 Les ordonnances de procédure peuvent être publiées dans la feuille officielle d’avis ou dans la feuille
 officielle cantonale si cette publication est annoncée préalablement et que la notification par poste implique
 des frais excessifs en raison du nombre élevé d’oppositions.
-
 Art. 35e [Introduit le 28. 1. 2009]
 7. Début anticipé des travaux
 L’autorité d’octroi du permis de construire peut autoriser le début des travaux dès l’expiration du délai
@@ -1033,6 +1037,7 @@ les objets de la demande qu'il reste à examiner en cas de permis de construire 
 
 Art. 38a [Introduit le 28. 1. 2009]
 8.4 Accords entre requérants et organisations privées
+
 1 Un accord conclu entre un requérant et une organisation privée concernant des engagements relevant
 
 du droit public a uniquement valeur de proposition commune à l’endroit de l’autorité. Celle-ci le prend en
@@ -1042,7 +1047,6 @@ au sens de l’article 66 de la loi du 23 mai 1989 sur la procédure et la jurid
 2 Les accords entre requérants et organisations privées qui portent sur des prestations financières ou
 
 d’une autre nature sont illicites lorsqu’ils sont destinés à
-
 a
 
 imposer des obligations de droit public, notamment des conditions posées par les pouvoirs
@@ -1118,6 +1122,7 @@ dans leur opposition.
 2 L’organisation privée peut habiliter de cas en cas une structure indépendante sur le plan juridique à
 
 former recours.
+
 3 L’autorité de recours n’entre pas en matière sur un recours si l’organisation privée a émis des
 
 prétentions à des prestations illicites au sens de l’article 38a, alinéa 2.
@@ -1190,12 +1195,12 @@ statue sans autre procédure. Les alinéas 1 et 3 de l’article 38 s’applique
 4 La décision de l’autorité d’octroi du permis peut, dans les trente jours à compter de sa notification, faire
 
 l’objet d’un recours déposé par le requérant auprès de la Direction cantonale compétente. [Anciens alinéas
+
 3 et 4]
 5 Les dispositions divergentes de la législation spéciale sont réservées. [Anciens alinéas 3 et 4]
 
 7. Police des constructions
 Art. 45
-
 1. Compétence, tâches
 1 L'autorité communale compétente exerce la police des constructions sous la surveillance du préfet.
 
@@ -1273,13 +1278,13 @@ Art. 47
 
 les délais impartis ou l'ont été en violation des prescriptions, l'autorité de la police des constructions les fait
 exécuter par des tiers aux frais de l'obligé.
-2 Pour les créances et les intérêts moratoires, il existe une hypothèque légale de rang postérieur aux
 
-droits de gage déjà inscrits. La collectivité peut faire mentionner l'hypothèque dans le registre foncier.
+2 Il existe, en faveur de la commune, une hypothèque légale au sens de l'article 109a, lettre e LiCCS pour
+
+garantir les créances et les intérêts moratoires. [Teneur du 16. 6. 2011]
 Art. 48
 4. Décisions de l'autorité cantonale de surveillance
 Si une autorité communale manque à ses obligations en matière de police des constructions et que des
-
 intérêts publics s'en trouvent menacés, il incombe au préfet d'ordonner à sa place les mesures
 nécessaires. [Teneur du 25. 11. 2004]
 Art. 49
@@ -1331,6 +1336,7 @@ II. Dispositions concernant l'aménagement du territoire
 1. Généralités
 1.1 Tâches et organisation de l'aménagement du territoire
 Art. 53
+
 1. Portée, buts
 1 L'aménagement doit permettre d'organiser le territoire en fonction du développement souhaité du
 
@@ -1339,7 +1345,6 @@ sur l'organisation du territoire.
 2 Les communes, les régions d'aménagement ou les conférences régionales [Teneur du 17. 6. 2007] et le
 
 canton élaborent les plans nécessaires à l'accomplissement des tâches ayant des incidences sur
-
 l'organisation du territoire et les font concorder, ainsi qu'avec ceux des cantons voisins.
 3 Ils tiennent compte des exigences majeures de l'aménagement du territoire dans toutes leurs autres
 
@@ -1640,13 +1645,13 @@ Art. 62a [Introduit le 22. 3. 1994]
 1 Dans la zone réservée, rien ne doit être entrepris qui puisse porter atteinte au but de l'aménagement. La
 
 décision portant création de ladite zone a force obligatoire dès sa publication. L'octroi d'un permis de
+
 construire est soumis à l'approbation de l'autorité ayant décidé la création de la zone réservée.
 2 La commune ou la conférence régionale qui publie des plans ou des prescriptions nouveaux ou modifiés
 
 rend sans tarder sa décision y relative et demande l'approbation du service compétent de la Direction de la
 justice, des affaires communales et des affaires ecclésiastiques. A la demande du requérant, le préfet
 impartit à la commune ou à la conférence régionale un délai approprié pour ce faire. [Teneur du 24. 3. 2010]
-
 3 Les procédures d'octroi du permis de construire sont suspendues pendant la durée de la zone réservée
 
 et de la procédure d'édiction des plans, sauf approbation donnée en vertu du 1er alinéa. Les projets de
@@ -1722,6 +1727,7 @@ Art. 64a [Teneur du 8. 9. 1999]
 1 Sur la base des inventaires définis à l'article 10d, les communes peuvent désigner, dans leurs plans et
 
 prescriptions, les monuments historiques, les objets archéologiques et les autres objets relevant de la
+
 protection particulière des paysages.
 2 Dans la mesure où les monuments historiques et les objets relevant de la protection particulière des
 
@@ -1729,7 +1735,6 @@ paysages (à l'exception des objets archéologiques) sont déterminés dans les 
 communaux, il n'est pas possible d'en désigner d'autres dans le cadre de la procédure d'octroi du permis
 de construire. La modification du nombre des objets bénéficiant d'une protection particulière est régie par
 les prescriptions relatives au remaniement des plans.
-
 Art. 65
 2. Autonomie communale
 1 Les communes ont toute liberté pour adopter leurs plans d'aménagement dans les limites de la
@@ -1802,6 +1807,7 @@ déclarés zone à bâtir avant le 31 décembre 1987 au plus tard; à défaut, i
 
 2.2 Etudes de base et plans directeurs
 Art. 68
+
 Définition et portée
 1 Toutes les données essentielles pour décrire la situation réelle et l'organisation future du territoire
 
@@ -1810,7 +1816,6 @@ communal doivent être réunies dans une étude de base élaborée en vue de l'a
 2 Les plans directeurs font concorder les zones d'affectation, l'équipement et les voies de communication.
 
 Ils peuvent porter notamment sur
-
 a
 
 la protection du paysage, des sites, des monuments naturels et culturels;
@@ -2001,12 +2006,12 @@ zones industrielles et artisanales, zones hôtelières et zones mixtes.
 
 besoins publics et zones destinées aux installations de sport et de loisirs font partie de la zone à bâtir dans
 la mesure où elles sont destinées à la construction.
+
 Art. 73
 4.2 Cas particuliers
 1 Dans l'intérêt d'une offre suffisante de logements pour les indigènes, les communes peuvent désigner
 
 des zones d'habitation dans lesquelles il sera prescrit qu'une partie au moins des appartements seront des
-
 appartements destinés à servir d'habitation durable et non de logement de vacances, ou dans lesquelles
 une réglementation analogue sera prescrite.
 2 Les parties de la zone à bâtir dans lesquelles les constructions doivent être particulièrement bien
@@ -2081,11 +2086,11 @@ garantissant notamment l'évacuation irréprochable des déchets.
 
 vacances. Les installations d'équipement collectives doivent être mises en place au début des travaux de
 construction dans la zone. La construction de la zone doit se faire par étapes.
+
 5 La construction, l'exploitation et l'entretien des installations d'équipement ne doivent pas constituer une
 
 charge pour la commune, le canton [Teneur du 25. 11. 2004] , l'agriculture et la sylviculture.
 Art. 77
-
 6. Zones affectées à des besoins publics (espaces d'utilité publique)
 1 Les communes désignent comme zone affectée à des besoins publics les terrains ou parties de terrains
 
@@ -2158,12 +2163,12 @@ conformes à celle-ci et admis par le droit fédéral et le droit cantonal.
 
 besoins d'une exploitation rationnelle du sol, dans le respect de l'aspect du site et du paysage et en
 veillant à assurer des possibilités de liaison entre les biotopes.
+
 Art. 80a [Introduit le 4. 4. 2001]
 9.2 Conformité à l'affectation de la zone selon l'article 16a, alinéa 3 LAT
 1 Un plan directeur ou un plan d'aménagement du paysage est présenté au niveau régional pour servir de
 
 base à l'appréciation de l'adéquation des périmètres concernés pour les constructions et installations
-
 dépassant le cadre de ce qui peut être admis au titre du développement interne.
 2 Un plan d'affectation communal (plan des zones à protéger, plan de zones ou plan de quartier) est
 
@@ -2239,12 +2244,12 @@ Hors de la zone à bâtir, la rénovation, la transformation partielle, l'agrand
 reconstruction de constructions et d'installations qui peuvent être utilisées conformément à leur destination
 mais qui ne sont plus conformes à l'affectation de la zone sont régis par l'article 24c LAT [RS 700].
 Art. 83 [Teneur du 4. 4. 2001]
+
 11. Utilisation sans rapport avec l'agriculture [Teneur du 4. 4. 2001]
 1 L'utilisation de bâtiments d'habitation agricoles conservés dans leur substance à des fins d'habitation
 
 sans rapport avec l'agriculture est autorisée aux conditions énoncées à l'article 24d, alinéa 1 LAT [ RS
 700]. [Teneur du 25. 11. 2004]
-
 2 Le changement complet d'affectation de constructions et d'installations est autorisé conformément à
 
 l'article 24d, alinéa 2 LAT. Il requiert l'approbation du service compétent de la Direction de l'instruction
@@ -2304,12 +2309,12 @@ Art. 87
 
 la pollution atmosphérique, du bruit, des vibrations, etc. Dans ces zones, l'article 24, 3e alinéa, est
 applicable.
+
 2 Les communes peuvent édicter des prescriptions restrictives portant sur un espace de transition afin de
 
 protéger contre les nuisances produites dans des zones d'affectation différente, les zones d'habitation et
 les bâtiments dont les usagers sont sensibles aux nuisances, ainsi que les biotopes des animaux et des
 plantes et les zones destinées à la détente.
-
 3 Les dispositions plus détaillées de la législation sur la protection de l'environnement sont réservées.
 
 2.4 Plans de quartier
@@ -2392,6 +2397,7 @@ quartier).
 
 architecturale de bâtiments, d'ensembles de bâtiments et d'installations ainsi que l'aménagement des
 abords.
+
 3 Lorsqu'un plan de quartier diverge de la réglementation fondamentale en ce qui concerne la nature et le
 
 degré de l'affectation, il doit en être fait mention dans le projet. Ces modifications doivent être insérées par
@@ -2452,11 +2458,11 @@ extérieurs.
 de quartier.
 Art. 93 [Teneur du 22. 3. 1994]
 2. Principe de la construction conforme au plan de quartier [Teneur du 22. 3. 1994]
+
 1 La construction dans une zone à planification obligatoire nécessite au préalable un plan de quartier
 
 entré en force (art. 88). Cependant, lorsque les éléments de la réglementation fondamentale et, le cas
 échéant, les directives sont respectés, l'autorité communale peut
-
 a
 
 autoriser un projet individuel avant d'édicter le plan de quartier;
@@ -2526,10 +2532,10 @@ Art. 95a [Introduit le 22. 3. 1994]
 
 ne soit pas dépassée, le conseil communal approuve le crédit nécessaire pour les frais de la procédure
 d'édiction du plan de quartier.
+
 2 Si le plan de quartier a valeur de permis de construire, la commune prélève l'émolument prévu à ce titre.
 
 Art. 96
-
 6. Réalisation [Teneur du 22. 3. 1994]
 Lorsque des biens-fonds ne peuvent être bâtis qu'avec le concours d'autres propriétaires fonciers de la
 zone à aménager (équipement technique, installations collectives, adaptations, etc.), ces propriétaires ont
@@ -2584,7 +2590,7 @@ les études de base nécessaires à l'accomplissement des tâches liées à l'am
 b
 
 les plans qui leur sont délégués par les lois et ordonnances tels que programmes de
-développement régional, conceptions globales en matière d'énergie, etc.;
+développement régional, plans directeurs de l'énergie [Teneur du 15. 5. 2011] , etc.;
 
 c
 
@@ -2597,12 +2603,12 @@ de l'environnement, du paysage, du milieu bâti, des transports ainsi que de l'a
 l'élimination. Les plans directeurs régionaux ont force obligatoire (art. 57, al. 1) pour les communes affiliées
 et pour celles dont le territoire a été rattaché à une région d'aménagement (art. 97, al. 3). Sur demande de
 la région d'aménagement ou de la conférence régionale [Teneur du 17. 6. 2007] , l'autorité chargée de
+
 l'approbation peut rendre les plans obligatoires pour les autorités cantonales qui ont donné leur accord.
 [Teneur du 25. 11. 2004]
 4 Les communes membres peuvent, conformément aux statuts ou à un règlement, déléguer
 
-l’accomplissement d’autres tâches à la région d’aménagement ou aux conférences régionales. [Teneur du
-
+l'accomplissement d'autres tâches à la région d'aménagement ou aux conférences régionales. [Teneur du
 28. 1. 2009]
 5 Lorsque l'économie d'une commune se trouve particulièrement grevée par une mesure adoptée dans
 
@@ -2660,6 +2666,7 @@ nécessaires à l'accomplissement des tâches ayant une incidence sur l'organisa
 
 l'élaboration des plans et conseille les organes chargés de la planification. Elle accomplit les autres tâches
 cantonales liées à l'aménagement du territoire
+
 a
 
 en élaborant le plan directeur conformément à la loi fédérale sur l'aménagement du territoire [RS
@@ -2819,7 +2826,6 @@ Art. 107
 
 dans les plans de quartier de la commune ou qui, à défaut, font de par leur nature partie des réseaux
 principaux.
-
 2 L'équipement général comprend notamment les éléments suivants:
 
 a
@@ -2905,7 +2911,6 @@ des taxes de raccordement.
 Art. 109
 5. Construction par les propriétaires fonciers
 5.1 Principes [Teneur du 22. 3. 1994]
-
 1 Le conseil communal peut confier par voie contractuelle aux propriétaires fonciers intéressés
 
 l’élaboration des plans et la construction des installations d’équipement. Les règles suivantes s’appliquent
@@ -2978,13 +2983,13 @@ de contributions qui doivent être déduites des taxes uniques.
 pour l'équipement. Le règlement doit contenir des dispositions permettant d'assurer que les charges
 imposées ne seront pas disproportionnées et que les intérêts des organes particuliers responsables de
 l'équipement seront sauvegardés.
+
 Art. 112
 7. Participation financière des propriétaires fonciers à la construction des routes
 7.1 Principes [Teneur du 22. 3. 1994]
 1 Les propriétaires fonciers participent aux frais occasionnés par la construction des routes qui leur
 
 apportent un avantage particulier; les parts suivantes peuvent être mises à leur charge:
-
 a
 
 jusqu'à 100 pour cent des frais engagés pour les routes de desserte de l'équipement de détail,
@@ -3051,13 +3056,11 @@ Art. 115
 de la construction d'une route, elle n'a pas notifié aux propriétaires fonciers intéressés son plan des
 contributions ou sa décision sur la participation financière. Lorsque les frais de construction d'une route ne
 sont pas connus en temps utile, la commune peut se réserver le droit de rectifier les montants fixés dans
+
 sa décision.
-2 Pour les contributions fixées par une décision exécutoire, la commune bénéficie d'une hypothèque
+2 Il existe, en faveur de la commune, une hypothèque légale au sens de l'article 109a, lettre d LiCCS pour
 
-légale de rang postérieur aux droits de gage déjà inscrits; son droit porte sur les biens-fonds concernés
-pendant un délai de 10 ans à compter de l'échéance des montants dus; elle peut le faire inscrire au
-registre foncier.
-
+garantir les contributions. [Teneur du 16. 6. 2011]
 2. Equipement et mise en valeur des zones destinées à la détente
 Art. 116
 1. Principes
@@ -3194,12 +3197,12 @@ matière d’expropriation compétente à raison du lieu. Les décisions sur rec
 peuvent être attaquées devant le Tribunal administratif. [Teneur du 28. 3. 2006]
 Art. 123
 1.5 Remaniement d'office
+
 1 Le conseil communal peut ordonner d'office un remaniement parcellaire si la décision d'introduction
 
 n'aboutit ni à un remaniement de gré à gré, ni à la constitution d'un syndicat de remaniement. Le service
 compétent de la Direction des travaux publics, des transports et de l'énergie [Teneur du 29. 10. 1997] peut
 prononcer la même ordonnance sur proposition du service compétent de la Direction de la justice, des
-
 affaires communales et des affaires ecclésiastiques [Teneur du 29. 10. 1997] ou d'entente avec lui. [Teneur
 du 23. 6. 1993]
 2 Le conseil communal ou le service compétent de la Direction des travaux publics, des transports et de
@@ -3268,7 +3271,6 @@ Art. 127
 2 La législation fédérale en matière d'expropriation est réservée.
 
 Art. 128
-
 2. Expropriation formelle
 2.1 Droit d'expropriation
 1 L'approbation d'un plan de zones ou d'un plan de quartier fonde un droit d'expropriation sur les objets
@@ -3346,12 +3348,12 @@ intérêts seraient manifestement lésés par la prolongation de la durée de va
 collectivité compétente soit qu'elle acquière la surface définie pour la réalisation du plan ou en obtienne
 l'acquisition par l'expropriant, soit qu'elle la libère par l'abrogation ou la modification du plan.
 Art. 132
+
 3.3 Demande de restitution
 1 Si une restriction de la propriété est levée ultérieurement ou que l'effet ayant entraîné l'obligation
 
 d'indemniser cesse d'exister, le propriétaire foncier est tenu à une restitution proportionnelle.
 2 La collectivité fait inscrire au registre foncier l'obligation de restituer.
-
 3 Les litiges portant sur l'étendue de l'obligation de restituer sont vidés par le juge compétent en matière
 
 d'expropriation.
@@ -3425,6 +3427,7 @@ Art. 136
 
 mandatée, sont des restrictions à la propriété d'importance secondaire et à ce titre, elles doivent être
 autorisées:
+
 a
 
 les mesures préliminaires à l'élaboration des plans, telles que passages, levées de plans,
@@ -3504,6 +3507,7 @@ faisant concorder les objectifs et les besoins de celles-ci indépendamment des 
 territoire communal. [Introduite le 28. 1. 2009]
 
 2 Il n'existe aucun droit aux subventions du canton.
+
 3 La loi sur les subventions cantonales est applicable, sauf prescription contraire de la présente loi.
 4 Les modalités de détail sont réglées par voie d'ordonnance.
 
@@ -3589,7 +3593,6 @@ e
 
 Art. 144
 2. Ordonnances
-
 1 Sous réserve de décrets arrêtés par le Grand Conseil, le Conseil-exécutif édicte les prescriptions
 
 nécessaires à l'application de la présente loi.
@@ -3754,9 +3757,9 @@ Art. 150
 
 sur les constructions, la commune publie, dans les trois ans qui suivent l'entrée en vigueur de la présente
 disposition, un plan de quartier ou les éléments de la réglementation fondamentale selon l'article 92, 1er
-
 alinéa. Il en va de même des zones de maisons de vacances selon l'article 25 de la loi du 7 juin 1970 sur
 les constructions. [Teneur du 18. 6. 1997]
+
 2 Passé ce délai, les propriétaires fonciers peuvent exiger
 
 a
@@ -3822,10 +3825,10 @@ présente disposition.
 2 La commune édicte un programme d'équipement (art. 108, 3e al.) dans un délai de trois ans.
 
 Berne, 12 septembre 1984
-
 Au nom du Grand Conseil,
 le président: Mast
 le chancelier: e. r. Wissmann
+
 Appendice
 9.6.1985 L
 BL 1985/195; en vigueur dès le 1. 1. 1986
@@ -3872,10 +3875,10 @@ ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur d
 
 28.11.2006 L
 ROB 07–87; en vigueur dès le 1. 1. 2008
-
 17.6.2007 L
 ROB 07–103 (II.); L sur les communes (LCo); en vigueur dès le 1. 1. 2008
 10.4.2008 L
+
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
 4.6.2008 L
 ROB 08–131 (art. 96); L sur les routes (LR); en vigueur dès le 1. 1. 2009
@@ -3894,3 +3897,7 @@ construction non soumis à l'octroi d'un permis de construire, ne sont plus appl
 en vigueur de la présente modification.
 24.3.2010 L
 ROB 10–75 (II.); L sur les communes (LCo); en vigueur dès le 1. 11. 2010
+15.5.2011 L
+ROB 11–91 (art. 73); L cantonale sur l'énergie (LCEn); en vigueur dès le 1. 1. 2012
+16.6.2011 L
+ROB 11–116 (II.); L sur l'introduction du Code civil suisse (LiCCS); en vigueur dès le 1. 1. 2012
