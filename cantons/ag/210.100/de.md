@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz"
 lang: "de"
-version: "2011-05-24"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.100/versions/1119/show_as_json"
+version: "2012-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.100/versions/1425/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/316"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz 
 
 (EG ZGB)
 
-Vom 27.03.1911 (Stand 24.05.2011)
+Vom 27.03.1911 (Stand 01.01.2012)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -826,39 +826,21 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 ###### § 124 \* …
 
-###### § 125
+###### § 125 \* …
 
-<sup>1</sup> Die für Gülten erforderliche amtliche Schätzung der Pfänder (848) erfolgt gemeindeweise durch Schätzungsbehörden von je drei Mitgliedern, von denen zwei Mitglieder der Regierungsrat und eines der Gemeinderat der Gemeinde, wo die Pfänder liegen, wählt.
+###### § 126 \* …
 
-<sup>2</sup> In Bezug auf den Bauwert der Gebäude haben sich die Schätzungsbehörden an die Schätzungen der kantonalen Gebäudeversicherungsanstalt zu halten.
+###### § 127 \* …
 
-###### § 126
-
-<sup>1</sup> Auch in die Schuldbriefe wird eine amtliche Schätzung der Pfänder (843) aufgenommen. Bei ihr soll aber nicht bloss der Ertrags-, Boden- und Bauwert, sondern auch der Verkehrswert des Pfandes berücksichtigt werden.
-
-<sup>2</sup> Bis auf weiteres dient als solche die Steuerschätzung.
-
-<sup>3</sup> Der Grosse Rat kann aber auf den ihm gut scheinenden Zeitpunkt eine besondere Schätzung für die Schuldbriefe durch die gleichen Schätzungsbehörden wie für die Gülten anordnen.
-
-###### § 127
-
-<sup>1</sup> Über die Aufstellung und das Verfahren der Schätzungsbehörden und die Durchführung und Kontrollierung der Schätzungen erlässt der Regierungsrat eine Verordnung.
-
-###### § 128
-
-<sup>1</sup> Die Schuldbriefe und Gülten werden neben dem Grundbuchverwalter noch vom Bezirksamt unterzeichnet (857).
-
-<sup>2</sup> Es hat vorher dem Schuldner und Pfandeigentümer Anzeige zu machen.
+###### § 128 \* …
 
 ###### § 129 \* …
 
 ###### § 130
 
-<sup>1</sup> Zahlungen des Pfandschuldners durch Hinterlegung (861 Abs. 2) sind an die Aargauische Kantonalbank zu machen.
+<sup>1</sup> Zahlungen des Pfandschuldners durch Hinterlegung (851 Abs. 2) sind an die Aargauische Kantonalbank zu machen. \*
 
-###### § 131
-
-<sup>1</sup> Die Auslosung und Tilgung von Gült-Anleihenstiteln (882 Abs. 2) werden vom Bezirksamt überwacht.
+###### § 131 \* …
 
 ### 4.2.4. Fahrnispfand
 
@@ -906,19 +888,11 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 ###### § 139 \* …
 
-###### § 140
-
-<sup>1</sup> Die Gebühren, die für die Eintragungen in das Grundbuch und die damit verbundenen Vermessungsarbeiten erhoben werden dürfen (954), werden vom Grossen Rat festgesetzt und fallen in die Staatskasse.
+###### § 140 \* …
 
 ###### § 141 \* …
 
-###### § 141a \*
-
-<sup>1</sup> Der Grosse Rat regelt Organisation und Verfahren der amtlichen Vermessung sowie die Kostenverteilung zwischen Kanton, Gemeinden und Grundeigentümern.
-
-<sup>2</sup> Der Regierungsrat regelt die Abgabe und Nutzung der Daten der amtlichen Vermessung und setzt die Verkaufspreise nach Massgabe der Fläche, der Datendichte und der Bestellmenge fest.
-
-<sup>3</sup> Der Regierungsrat ist im Rahmen der bewilligten Globalkredite und beschlossenen Ziele endgültig zuständig für den Abschluss von Programmvereinbarungen gemäss Art. 2 Abs. 2 der Verordnung der Bundesversammlung über die Finanzierung der amtlichen Vermessung (FVAV)[^16]. \*
+###### § 141a \* …
 
 ###### § 142
 
@@ -930,13 +904,11 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 <sup>1</sup> Der Regierungsrat trifft Anordnungen, damit in den Gemeinden die zur Führung der Einwohner- und Objektregister und der Liegenschaftsbeurkundung erforderlichen Kontrollen nach den Angaben der Grundbuchämter durchgeführt werden.
 
-###### § 144
-
-<sup>1</sup> Die Grundbuchverwalter haben dem Staate Sicherheit (955) zu leisten im Betrage von Fr. 10'000.– bis Fr. 20'000.–. Das Nähere darüber bestimmt die Aufsichtsbehörde.
+###### § 144 \* …
 
 ###### § 145
 
-<sup>1</sup> Die Aufsicht über die Grundbuchämter führt der Regierungsrat (956 und 957). Er erlässt darüber eine Verordnung.
+<sup>1</sup> Die Aufsicht über die Grundbuchämter führt der Regierungsrat (956–956b). Er erlässt darüber eine Verordnung. \*
 
 #### 4.3.2.2. Grundbuchrecht
 
@@ -950,6 +922,10 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 ###### § 148 \* …
 
+###### § 148a \*
+
+<sup>1</sup> Der Regierungsrat kann das öffentliche Bereinigungsverfahren (976c) einführen und regelt das Verfahren durch Verordnung. Er kann dabei gemäss Art. 976c Abs. 3 ZGB weitere Erleichterungen und Abweichungen vom Bundesrecht vorsehen.
+
 # 5. Anwendungs- und Einführungsbestimmungen
 
 ## 5.1. Die Anwendung bisherigen und neuen Rechtes
@@ -958,7 +934,7 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 ###### § 149 \*
 
-<sup>1</sup> Zuständige Behörde zur Entgegennahme von Erklärungen gemäss Art. 8b des Schlusstitels zum Zivilgesetzbuch ist das Departement des Innern[^17].
+<sup>1</sup> Zuständige Behörde zur Entgegennahme von Erklärungen gemäss Art. 8b des Schlusstitels zum Zivilgesetzbuch ist das Departement des Innern[^16].
 
 ###### § 150 \* …
 
@@ -1005,6 +981,8 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 ###### § 157
 
 <sup>1</sup> Die Grundbuchverwalter sind dem Staat verantwortlich für die Führung der Interimregister, die Durchführung der Bereinigung und die Anlegung des Grundbuches. Ihre Haftung ist dieselbe wie nachher für die Führung des Grundbuches (955 Abs. 2).
+
+<sup>2</sup> Das Rückgriffsrecht für Schadenfälle, die vor Inkrafttreten des Haftungsgesetzes (HG)[^17] vom 24. März 2009 eingetreten sind, richtet sich nach den §§ 12 ff. HG. \*
 
 ###### § 158
 
@@ -1340,11 +1318,23 @@ Bd. 1 S. 603
 | 23.03.2010 | 01.01.2011 | § 151 | aufgehoben | 2010/5-07 |
 | 23.03.2010 | 01.01.2011 | § 167 Abs. 1, lit. 4. | geändert | 2010/5-07 |
 | 23.03.2010 | 01.01.2011 | § 168 Abs. 1, lit. 1. | geändert | 2010/5-07 |
+| 24.05.2011 | 01.01.2012 | § 125 | aufgehoben | 2011/6-07 |
+| 24.05.2011 | 01.01.2012 | § 126 | aufgehoben | 2011/6-07 |
+| 24.05.2011 | 01.01.2012 | § 127 | aufgehoben | 2011/6-07 |
+| 24.05.2011 | 01.01.2012 | § 128 | aufgehoben | 2011/6-07 |
+| 24.05.2011 | 01.01.2012 | § 130 Abs. 1 | geändert | 2011/6-07 |
+| 24.05.2011 | 01.01.2012 | § 131 | aufgehoben | 2011/6-07 |
 | 24.05.2011 | 24.05.2011 | § 138 Abs. 1 | geändert | 2011/3-35 |
 | 24.05.2011 | 24.05.2011 | § 138 Abs. 1, lit. a) | eingefügt | 2011/3-35 |
 | 24.05.2011 | 24.05.2011 | § 138 Abs. 1, lit. b) | eingefügt | 2011/3-35 |
 | 24.05.2011 | 24.05.2011 | § 138 Abs. 1, lit. c) | eingefügt | 2011/3-35 |
 | 24.05.2011 | 24.05.2011 | § 138 Abs. 2 | eingefügt | 2011/3-35 |
+| 24.05.2011 | 01.01.2012 | § 140 | aufgehoben | 2011/6-08 |
+| 24.05.2011 | 01.01.2012 | § 141a | aufgehoben | 2011/6-08 |
+| 24.05.2011 | 01.01.2012 | § 144 | aufgehoben | 2011/6-07 |
+| 24.05.2011 | 01.01.2012 | § 145 Abs. 1 | geändert | 2011/6-07 |
+| 24.05.2011 | 01.01.2012 | § 148a | eingefügt | 2011/6-07 |
+| 24.05.2011 | 01.01.2012 | § 157 Abs. 2 | eingefügt | 2011/6-07 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1531,7 +1521,13 @@ Bd. 1 S. 603
 | § 122 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 124 | 18.12.1984 | 01.01.1988 | totalrevidiert | Bd. 12 S. 390 |
 | § 124 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
+| § 125 | 24.05.2011 | 01.01.2012 | aufgehoben | 2011/6-07 |
+| § 126 | 24.05.2011 | 01.01.2012 | aufgehoben | 2011/6-07 |
+| § 127 | 24.05.2011 | 01.01.2012 | aufgehoben | 2011/6-07 |
+| § 128 | 24.05.2011 | 01.01.2012 | aufgehoben | 2011/6-07 |
 | § 129 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
+| § 130 Abs. 1 | 24.05.2011 | 01.01.2012 | geändert | 2011/6-07 |
+| § 131 | 24.05.2011 | 01.01.2012 | aufgehoben | 2011/6-07 |
 | § 134 | 04.12.2007 | 01.01.2009 | totalrevidiert | 2008 S. 377 |
 | § 135 | 18.12.1984 | 01.01.1988 | totalrevidiert | Bd. 12 S. 390 |
 | § 135 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
@@ -1543,14 +1539,19 @@ Bd. 1 S. 603
 | § 138 Abs. 1, lit. c) | 24.05.2011 | 24.05.2011 | eingefügt | 2011/3-35 |
 | § 138 Abs. 2 | 24.05.2011 | 24.05.2011 | eingefügt | 2011/3-35 |
 | § 139 | 09.03.1999 | 01.08.1999 | aufgehoben | 1999 S. 116 |
+| § 140 | 24.05.2011 | 01.01.2012 | aufgehoben | 2011/6-08 |
 | § 141 | 02.02.1971 | 01.05.1972 | aufgehoben | Bd. 8 S. 196 |
 | § 141a | 09.03.1999 | 01.08.1999 | totalrevidiert | 1999 S. 116 |
+| § 141a | 24.05.2011 | 01.01.2012 | aufgehoben | 2011/6-08 |
 | § 141a Abs. 3 | 26.06.2007 | 01.01.2008 | eingefügt | 2007 S. 331 |
 | § 143 | 18.11.2008 | 01.05.2009 | totalrevidiert | 2009 S. 58 |
+| § 144 | 24.05.2011 | 01.01.2012 | aufgehoben | 2011/6-07 |
+| § 145 Abs. 1 | 24.05.2011 | 01.01.2012 | geändert | 2011/6-07 |
 | § 147 | 25.02.2003 | 01.09.2003 | totalrevidiert | 2003 S. 165 |
 | § 147 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 148 | 25.02.2003 | 01.09.2003 | totalrevidiert | 2003 S. 165 |
 | § 148 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
+| § 148a | 24.05.2011 | 01.01.2012 | eingefügt | 2011/6-07 |
 | § 149 | 23.06.1987 | 01.01.1988 | totalrevidiert | Bd. 12 S. 499 |
 | § 150 | 23.06.1987 | 01.01.1988 | totalrevidiert | Bd. 12 S. 499 |
 | § 150 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
@@ -1560,6 +1561,7 @@ Bd. 1 S. 603
 | § 151a | 23.06.1987 | 01.01.1988 | eingefügt | Bd. 12 S. 499 |
 | § 151b | 23.06.1987 | 01.01.1988 | eingefügt | Bd. 12 S. 499 |
 | § 152 | 02.02.1971 | 01.05.1972 | aufgehoben | Bd. 8 S. 196 |
+| § 157 Abs. 2 | 24.05.2011 | 01.01.2012 | eingefügt | 2011/6-07 |
 | Titel 5.1.3. | 10.03.2009 | 01.01.2010 | eingefügt | 2009 S. 258 |
 | § 160a | 10.03.2009 | 01.01.2010 | eingefügt | 2009 S. 258 |
 | § 161a | 25.02.2003 | 01.09.2003 | eingefügt | 2003 S. 165 |
@@ -1584,7 +1586,7 @@ Bd. 1 S. 603
 [^13]: AGS Bd. 3 S. 29; aufgehoben (AGS 2010 S. 18)
 [^14]: Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
 [^15]: Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
-[^16]: BBI 2005 S. 6029
-[^17]: Heute: Departement Volkswirtschaft und Inneres
+[^16]: Heute: Departement Volkswirtschaft und Inneres
+[^17]: SAR 150.200
 [^18]: AGS Bd. 12 S. 293, 503; Bd. 14 S. 371; 1997 S. 95, 357; 1999 S. 355; 2002 S. 378 (SAR 221.100)
 [^19]: AGS Bd. 1 S. 662; Bd. 6 S. 276, 353; Bd. 10 S. 107; Bd. 12 S. 393; 2002 S. 387 (SAR 210.200)
