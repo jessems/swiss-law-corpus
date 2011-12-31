@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "800"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2011-02-01"
-source: "https://www.lexfind.ch/tolv/59128/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/59130/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11186"
 format: "pdf"
 ---
 
 Nr. 800
 Gesundheitsgesetz
-vom 13. September 2005* (Stand 1. Februar 2011)
+vom 13. September 2005* (Stand 1. Januar 2012)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 19. Oktober 2004 1,
@@ -45,6 +45,7 @@ II. Organisation und Zuständigkeiten
 §2
 
 Kantonsrat 2
+
 Der Kantonsrat nimmt im Rahmen seiner Kompetenzen Einfluss auf die kantonale Gesundheitspolitik.
 
 §3
@@ -54,17 +55,22 @@ Regierungsrat
 Der Regierungsrat ist die oberste Gesundheitsbehörde des Kantons.
 
 2
+
 Er wählt die kantonalen Organe gemäss den §§ 5–12 dieses Gesetzes. Er kann die Aufgaben der in den §§ 6–12 dieses Gesetzes genannten kantonalen Organe ganz oder teilweise Dritten übertragen.
+
+3
+Er erstellt mindestens alle acht Jahre einen Planungsbericht über die ambulante und die
+stationäre Gesundheitsversorgung im Kanton und legt diesen dem Kantonsrat zur Stellungnahme im Sinn von § 79 des Kantonsratsgesetzes vom 28. Juni 1976 3 vor. 4
 
 §4
 
 Gesundheits- und Sozialdepartement
-Das Gesundheits- und Sozialdepartement setzt die kantonale Gesundheitspolitik um. Es
-übt die Aufsicht über das öffentliche Gesundheitswesen aus. Zu diesem Zweck stehen
-ihm die in den §§ 5–12 dieses Gesetzes genannten kantonalen Organe zur Verfügung.
 
 1
 
+Das Gesundheits- und Sozialdepartement setzt die kantonale Gesundheitspolitik um. Es
+übt die Aufsicht über das öffentliche Gesundheitswesen aus. Zu diesem Zweck stehen
+ihm die in den §§ 5–12 dieses Gesetzes genannten kantonalen Organe zur Verfügung.
 2
 
 Es vollzieht die internationalen und die interkantonalen Vereinbarungen sowie die eidgenössischen und die kantonalen Gesetze und Verordnungen auf dem Gebiet des öffentlichen Gesundheitswesens. Vorbehalten bleibt die Zuständigkeit anderer Instanzen.
@@ -77,41 +83,53 @@ Der Regierungsrat kann für die fachliche Beratung oder für bestimmte Sachaufga
 Kommissionen bestellen.
 
 §6
+
 Kantonsarzt oder -ärztin
+
 Der Kantonsarzt oder die Kantonsärztin erfüllt die Aufgaben, die ihm oder ihr durch die
 eidgenössische und die kantonale Gesetzgebung übertragen sind. Er oder sie berät das
 Gesundheits- und Sozialdepartement.
-
 2
 Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
+3
+SRL Nr. 30
+4
+Eingefügt durch Änderung des Spitalgesetzes vom 12. September 2011, in Kraft seit dem 1. Januar
+2012 (G 2011 290).
 
 Nr. 800
 
+§ 75
+
 3
-
-§ 73
-
 Kantonstierarzt oder -tierärztin
+
 Der Kantonstierarzt oder die Kantonstierärztin erfüllt die Aufgaben, die ihm oder ihr
 durch die eidgenössische und die kantonale Gesetzgebung übertragen sind. Er oder sie
 berät das Gesundheits- und Sozialdepartement.
 
-§ 84
+§ 86
 
 Kantonschemiker oder -chemikerin
+
 Der Kantonschemiker oder die Kantonschemikerin erfüllt die Aufgaben, die ihm oder
 ihr durch die eidgenössische und die kantonale Gesetzgebung übertragen sind. Er oder
 sie berät das Gesundheits- und Sozialdepartement.
 
 §9
+
 Kantonsapotheker oder -apothekerin
+
 Der Kantonsapotheker oder die Kantonsapothekerin erfüllt die Aufgaben, die ihm oder
 ihr durch die eidgenössische und die kantonale Gesetzgebung übertragen sind. Er oder
 sie berät das Gesundheits- und Sozialdepartement.
+
 § 10
+
 Kantonszahnarzt oder -zahnärztin
 Der Kantonszahnarzt oder die Kantonszahnärztin erfüllt die Aufgaben, die ihm oder ihr
 durch die kantonale Gesetzgebung übertragen sind. Er oder sie berät das Gesundheitsund Sozialdepartement.
+
 § 11
 
 Amtsärztinnen und -ärzte
@@ -120,24 +138,24 @@ vertreten sich gegenseitig.
 1
 
 2
-
 Sie erfüllen die Aufgaben, die ihnen durch die kantonale Gesetzgebung übertragen
 sind.
 
 § 12
 
 Amtstierärztinnen und -tierärzte
-Für jedes Amt ist die erforderliche Anzahl Amtstierärztinnen und -tierärzte zu wählen.
-Sie vertreten sich gegenseitig.
 
 1
 
+Für jedes Amt ist die erforderliche Anzahl Amtstierärztinnen und -tierärzte zu wählen.
+Sie vertreten sich gegenseitig.
 2
+
 Sie erfüllen die Aufgaben, die ihnen durch die kantonale Gesetzgebung übertragen
 sind.
 
-3
-4
+5
+6
 
 Fassung gemäss Änderung vom 8. November 2010, in Kraft seit dem 1. Februar 2011 (G 2011 25).
 Fassung gemäss Änderung vom 8. November 2010, in Kraft seit dem 1. Februar 2011 (G 2011 25).
@@ -165,17 +183,19 @@ Vorbehalten bleibt die Zuständigkeit anderer Behörden.
 § 14
 
 Gemeindearzt oder -ärztin
-Die Gemeinden können für ihre Aufgaben im Gesundheitswesen einen Gemeindearzt
-oder eine Gemeindeärztin wählen.
 
 1
 
+Die Gemeinden können für ihre Aufgaben im Gesundheitswesen einen Gemeindearzt
+oder eine Gemeindeärztin wählen.
 2
 Der Regierungsrat kann dem Gemeindearzt oder der Gemeindeärztin amtsärztliche
 Funktionen übertragen.
 
 § 15
+
 Lebensmittelkontrolle
+
 Der Regierungsrat kann den Gemeinden durch Verordnung einzelne Aufgaben und Befugnisse der Lebensmittelkontrolle, insbesondere die Wahl und die Entschädigung der
 Lebensmittelkontrolleurinnen und -kontrolleure sowie der Fleischkontrolleurinnen und kontrolleure, übertragen.
 
@@ -190,7 +210,7 @@ a. Allgemeines
 § 16
 
 Bewilligungspflicht und Aufsicht
-Eine Berufsausübungsbewilligung (Bewilligung) der zuständigen Behörde 5 benötigt,
+Eine Berufsausübungsbewilligung (Bewilligung) der zuständigen Behörde 7 benötigt,
 wer unter eigener fachlicher Verantwortung und gewerbsmässig
 a. Krankheiten, Verletzungen oder sonstige Störungen der psychischen und physischen
 Gesundheit von Menschen und Tieren nach den Erkenntnissen der anerkannten Wissenschaften oder im Rahmen der wissenschaftlichen Forschung feststellt und behandelt,
@@ -205,9 +225,9 @@ d. Arzneimittel anwendet, abgibt und herstellt; davon ausgenommen ist die Anwend
 
 Unter die Bewilligungspflicht fallen die universitären Medizinalberufe gemäss § 30
 und die andern Berufe im Gesundheitswesen gemäss § 36.
-
 3
-Die zuständige Behörde 6 kann die Ausübung nicht bewilligungspflichtiger Tätigkeiten
+
+Die zuständige Behörde 8 kann die Ausübung nicht bewilligungspflichtiger Tätigkeiten
 verbieten, wenn diese Leib und Leben gefährden. Der Regierungsrat regelt die Rechte
 und Pflichten bei der Berufsausübung nicht bewilligungspflichtiger Tätigkeiten, insbesondere den Tätigkeitsbereich, durch Verordnung. Für ungefährliche Eingriffe kann er
 die Bewilligungspflicht nach Absatz 1c aufheben.
@@ -215,16 +235,18 @@ die Bewilligungspflicht nach Absatz 1c aufheben.
 § 17
 
 Ausnahmen
+
+1
+
 Angehörige universitärer Medizinalberufe und anderer Berufe im Gesundheitswesen,
 die zur Berufsausübung in anderen Kantonen zugelassen sind, benötigen keine Bewilligung:
 a. wenn sie von der behandelnden Fachperson im Kanton Luzern in Einzelfällen zugezogen werden,
-1
+7
 
-5
 Gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333), wurde in den
 §§ 16, 17, 20, 21, 31, 33, 34 und 57 die Bezeichnung «Gesundheits- und Sozialdepartement» durch
 «zuständige Behörde» ersetzt.
-6
+8
 Gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333), wurde in den
 §§ 16, 17, 20, 21, 31, 33, 34 und 57 die Bezeichnung «Gesundheits- und Sozialdepartement» durch
 «zuständige Behörde» ersetzt.
@@ -241,6 +263,7 @@ Die zuständige Behörde kann diese Berechtigung entziehen, wenn die Voraussetzu
 § 18
 
 Bewilligungsvoraussetzungen
+
 Die Bewilligung wird an Gesuchstellerinnen und Gesuchsteller erteilt, welche
 a. die von der Gesetzgebung verlangten fachlichen Anforderungen erfüllen,
 b. handlungsfähig und beruflich vertrauenswürdig sind,
@@ -250,6 +273,9 @@ d. eine Berufshaftpflichtversicherung entsprechend der Art und des Umfangs der R
 § 19
 
 Bewilligungsentzug
+
+1
+
 Die Bewilligung wird entzogen, wenn
 a. die Voraussetzungen für deren Erteilung weggefallen sind,
 b. nachträglich Tatsachen bekannt werden, aufgrund deren die Bewilligung hätte verweigert werden müssen,
@@ -258,8 +284,6 @@ d. der Inhaber oder die Inhaberin wiederholt oder schwerwiegend Patientinnen und
 hat,
 e. der Inhaber oder die Inhaberin wiederholt oder schwerwiegend gegen dieses Gesetz
 oder darauf gestützte Erlasse verstossen hat.
-1
-
 2
 
 Der Entzug kann für die ganze oder für einen Teil der Berufstätigkeit und auf bestimmte oder unbestimmte Zeit verfügt werden.
@@ -271,13 +295,14 @@ Vorbehalten bleibt das Disziplinarrecht des Bundes.
 § 20
 
 Erlöschen der Bewilligung
+
+1
+
 Die Bewilligung erlischt mit
 a. dem Tod des Inhabers oder der Inhaberin,
 b. dem Entzug,
 c. der schriftlichen Verzichtserklärung des Inhabers oder der Inhaberin gegenüber der
 zuständigen Behörde.
-1
-
 2
 
 Im Fall von Absatz 1c stellt die zuständige Behörde das Erlöschen der Bewilligung
@@ -285,20 +310,23 @@ durch Verfügung fest.
 
 Nr. 800
 
-7
-
 § 21
+
+7
 Publikation
+
 Die zuständige Behörde veröffentlicht in geeigneter Weise die erteilten Bewilligungen,
 deren Entzug oder anderweitiges Erlöschen sowie die verfügten Berufsverbote, sobald
 entsprechende Entscheide rechtskräftig sind.
+
 § 22
 
 Befreiung vom Berufsgeheimnis
-Über die Befreiung vom Berufsgeheimnis im Sinn von Artikel 321 Ziffer 2 des
-Schweizerischen Strafgesetzbuches 7 entscheidet die zuständige Behörde. 8
+
 1
 
+Über die Befreiung vom Berufsgeheimnis im Sinn von Artikel 321 Ziffer 2 des
+Schweizerischen Strafgesetzbuches 9 entscheidet die zuständige Behörde. 10
 2
 
 Personen, die zur Geheimhaltung verpflichtet sind, sind zur Durchsetzung von streitigen Forderungen aus dem Behandlungsverhältnis gegenüber der beauftragten Inkassostelle und den zuständigen Behörden vom Berufsgeheimnis befreit.
@@ -334,34 +362,37 @@ Vorbehalten bleiben weitere, durch den Bund auferlegte Berufspflichten.
 § 25
 
 Patientenrechte und -pflichten
-Bei der Berufsausübung sind die Rechte der Patientinnen und Patienten, wie die Aufklärungspflicht, das Selbstbestimmungsrecht und das Einsichtsrecht in die eigene Krankengeschichte, zu beachten.
+
 1
 
+Bei der Berufsausübung sind die Rechte der Patientinnen und Patienten, wie die Aufklärungspflicht, das Selbstbestimmungsrecht und das Einsichtsrecht in die eigene Krankengeschichte, zu beachten.
 2
 Unheilbar kranke und sterbende Menschen haben Anspruch auf eine angepasste
 Betreuung sowie auf Linderung ihrer Leiden und Schmerzen nach den Grundsätzen der
 Palliativmedizin und -pflege.
-7
-8
+
+9
 
 SR 311.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
+
+10
 
 8
 
 Nr. 800
 
 3
-
 Die Patientinnen und Patienten tragen im Rahmen ihrer Möglichkeiten zum guten Verlauf ihrer Behandlung bei. Insbesondere erteilen sie dem Inhaber oder der Inhaberin der
 Bewilligung möglichst vollständig Auskunft über ihren Gesundheitszustand und befolgen die Anordnungen, in die sie eingewilligt haben.
 
 § 26
 
 Aufzeichnungspflicht
-Bewilligungsinhaberinnen und -inhaber haben über ihre Berufsausübung Aufzeichnungen zu machen.
+
 1
 
+Bewilligungsinhaberinnen und -inhaber haben über ihre Berufsausübung Aufzeichnungen zu machen.
 2
 
 Die Aufzeichnungen sind während zehn Jahren aufzubewahren.
@@ -398,6 +429,7 @@ c. Aus- und Weiterbildung
 
 Der Kanton kann Aus- und Weiterbildungsstätten für Berufe im Gesundheitswesen
 selber führen oder Dritte damit beauftragen.
+
 2
 
 Er kann Aus- und Weiterbildungsstätten für Berufe im Gesundheitswesen sowie Praktikumsplätze durch Beiträge unterstützen.
@@ -412,13 +444,14 @@ a. Allgemeines
 § 30
 
 Begriff und Aufsicht
-Universitäre Medizinalberufe im Sinn von § 16 Absatz 2 sind Ärztinnen und Ärzte,
-Zahnärztinnen und Zahnärzte, Chiropraktorinnen und Chiropraktoren, Apothekerinnen
-und Apotheker sowie Tierärztinnen und Tierärzte.
 
 1
 
+Universitäre Medizinalberufe im Sinn von § 16 Absatz 2 sind Ärztinnen und Ärzte,
+Zahnärztinnen und Zahnärzte, Chiropraktorinnen und Chiropraktoren, Apothekerinnen
+und Apotheker sowie Tierärztinnen und Tierärzte.
 2
+
 Bezeichnet der Bund weitere Berufe im Gesundheitswesen als universitäre Medizinalberufe, führt der Regierungsrat sie in einer Verordnung auf und regelt nötigenfalls die
 besonderen Rechte und Pflichten bei der Berufsausübung, insbesondere den Tätigkeitsbereich oder die Verpflichtung, ihre Leistungen der Öffentlichkeit zur Verfügung zu
 stellen.
@@ -426,17 +459,16 @@ stellen.
 § 31
 
 Privatapotheke
-Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Tierärztinnen und Tierärzte können mit Bewilligung der zuständigen Behörde eine Privatapotheke führen.
+
 1
 
+Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Tierärztinnen und Tierärzte können mit Bewilligung der zuständigen Behörde eine Privatapotheke führen.
 2
-
 Die zuständige Behörde erteilt die Bewilligung, wenn die fachgerechte Lagerung,
 Überwachung und Abgabe der Arzneimittel gewährleistet ist.
 3
 
 Nicht unter die Bewilligungspflicht fallen die unmittelbare Anwendung von Arzneimitteln an Patientinnen und Patienten sowie die Abgabe in Notfällen und bei Hausbesuchen.
-
 4
 
 Den Inhaberinnen und Inhabern einer Privatapotheke ist die Abgabe von Arzneimitteln
@@ -450,8 +482,10 @@ Detailhandelsgeschäft beziehen können. Sie sind darüber in geeigneter Weise z
 § 32
 
 Beistandspflicht und Notfalldienst
-Personen, die einen universitären Medizinalberuf fachlich selbständig und gewerbsmässig ausüben, sind verpflichtet, in Notfällen Beistand zu leisten.
+
 1
+
+Personen, die einen universitären Medizinalberuf fachlich selbständig und gewerbsmässig ausüben, sind verpflichtet, in Notfällen Beistand zu leisten.
 
 2
 
@@ -468,16 +502,20 @@ Nr. 800
 Die Berufsverbände sind ermächtigt, bei Ärztinnen und Ärzten, Zahnärztinnen und
 Zahnärzten, Tierärztinnen und Tierärzten sowie Apothekerinnen und Apothekern, welche keinen Notfalldienst leisten, eine zweckgebundene Ersatzabgabe zu erheben.
 4
-
 Die Kosten der Notfallbehandlung sind in erster Linie von der Patientin oder vom Patienten und in zweiter Linie vom unterstützungspflichtigen Gemeinwesen zu tragen. Vorbehalten bleiben die Unterhalts- und Unterstützungspflichten der Angehörigen und der
 Verwandten. Der Regierungsrat regelt das Nähere durch Verordnung.
 
 § 33
+
 Zweigpraxis
+
 Personen, die einen universitären Medizinalberuf fachlich selbständig und gewerbsmässig ausüben, können mit Bewilligung der zuständigen Behörde eine Zweigpraxis führen.
 Sie haben die Zweigpraxis persönlich zu führen.
+
 § 34
+
 Assistentinnen und Assistenten
+
 Die zuständige Behörde kann Personen, die einen universitären Medizinalberuf fachlich
 selbständig und gewerbsmässig ausüben, die Beschäftigung von Assistentinnen und Assistenten bewilligen.
 
@@ -501,18 +539,18 @@ IV. Betriebe im Gesundheitswesen
 § 37
 
 Betriebsbewilligung
+
+1
+
 Eine Betriebsbewilligung benötigen
 a. Spitäler,
 b. Betriebe wie Spitäler, welche Blut und Blutprodukte nur lagern,
 c. öffentliche Apotheken und Spitalapotheken,
 d. andere Organisationen und Einrichtungen, die nach dem Bundesgesetz über die
-Krankenversicherung vom 18. März 19949 eine kantonale Zulassung benötigen, wie
-zum Beispiel Organisationen der Krankenpflege und der Hilfe zu Hause (Spitex),
+Krankenversicherung vom 18. März 1994 11 eine kantonale Zulassung benötigen,
+wie zum Beispiel Organisationen der Krankenpflege und der Hilfe zu Hause (Spitex),
 e. Drogerien.
-1
-
 2
-
 Vorbehalten bleiben die Bestimmungen dieses Gesetzes über die Privatapotheke und
 Betriebsbewilligungen aufgrund anderer Erlasse.
 
@@ -536,30 +574,30 @@ Der Regierungsrat regelt das Nähere durch Verordnung.
 § 39
 
 Bewilligungsinstanz und Aufsicht
-Organisationen der Krankenpflege und der Hilfe zu Hause sind von der Gemeinde zu
-bewilligen, in der sie ihren Sitz haben. Die übrigen Betriebe werden von der zuständigen
-kantonalen Behörde bewilligt. 10
+
 1
 
+Organisationen der Krankenpflege und der Hilfe zu Hause sind von der Gemeinde zu
+bewilligen, in der sie ihren Sitz haben. Die übrigen Betriebe werden von der zuständigen
+kantonalen Behörde bewilligt. 12
 2
 
 Die bewilligungspflichtigen Betriebe unterstehen der Aufsicht der Bewilligungsinstanz.
 
-§ 40
-
-Rechtsverweis
-Im Übrigen gelten für die Bewilligungserteilung, den Bewilligungsentzug und die Publikation die allgemeinen Bestimmungen für die Berufe im Gesundheitswesen sinngemäss.
-
-9
+11
+12
 
 SR 832.10
 Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
 
-10
-
 12
 
+§ 40
+
 Nr. 800
+Rechtsverweis
+
+Im Übrigen gelten für die Bewilligungserteilung, den Bewilligungsentzug und die Publikation die allgemeinen Bestimmungen für die Berufe im Gesundheitswesen sinngemäss.
 
 2. Spitäler
 a. Kantonale Spitäler
@@ -572,11 +610,11 @@ b. Obduktion und Organentnahme
 § 42
 
 Obduktion
-Eine Obduktion kann ausgeführt werden, wenn die verstorbene Person selbst zugestimmt hat oder die nächsten Angehörigen an ihrer Stelle zustimmen. Der Regierungsrat
-regelt das Nähere durch Verordnung.
 
 1
 
+Eine Obduktion kann ausgeführt werden, wenn die verstorbene Person selbst zugestimmt hat oder die nächsten Angehörigen an ihrer Stelle zustimmen. Der Regierungsrat
+regelt das Nähere durch Verordnung.
 2
 
 Vorbehalten bleiben besondere Anordnungen des Gesundheits- und Sozialdepartementes oder der Strafuntersuchungsbehörden.
@@ -584,10 +622,11 @@ Vorbehalten bleiben besondere Anordnungen des Gesundheits- und Sozialdepartement
 § 43
 
 Organentnahme
-Um Kranke zu behandeln, dürfen Toten Gewebeteile oder Organe zur Verpflanzung
-entnommen werden, wenn die verstorbene Person selbst zugestimmt hat oder die nächsten Angehörigen an ihrer Stelle zustimmen.
+
 1
 
+Um Kranke zu behandeln, dürfen Toten Gewebeteile oder Organe zur Verpflanzung
+entnommen werden, wenn die verstorbene Person selbst zugestimmt hat oder die nächsten Angehörigen an ihrer Stelle zustimmen.
 2
 
 An der Entnahme oder Verpflanzung dürfen sich nur Ärztinnen und Ärzte beteiligen,
@@ -596,95 +635,90 @@ die bei der Feststellung des Todes nicht mitgewirkt haben.
 
 Der Regierungsrat regelt das Nähere durch Verordnung.
 
+Nr. 800
+
+13
+
 3. Organisationen der Krankenpflege und der Hilfe zu Hause
 § 44
 1
 
-Die Gemeinden sorgen für eine angemessene Krankenpflege und Hilfe zu Hause (Spitex) sowie für einen angemessenen Mahlzeitendienst. 11
+Die Gemeinden sorgen für eine angemessene Krankenpflege und Hilfe zu Hause (Spitex) sowie für einen angemessenen Mahlzeitendienst. 13
+
 2
 
 Sie können diese Aufgaben privaten oder öffentlich-rechtlichen Institutionen übertragen.
-
-11
-Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde
-Absatz 1 neu gefasst sowie Absatz 3 eingefügt.
-
-Nr. 800
-
-13
 
 3
 Die Gemeinden regeln die Finanzierung und tragen die Kosten, soweit sie insbesondere
 nicht durch Vergütungen der betreuten Personen und der Versicherer gedeckt sind. Für
 die Finanzierung der Pflegeleistungen im Sinn von Artikel 25a des Bundesgesetzes über
-die Krankenversicherung12 gilt das Pflegefinanzierungsgesetz vom 13. September
-201013. 14
+die Krankenversicherung 14 gilt das Pflegefinanzierungsgesetz vom 13. September
+2010 15. 16
 
 V. Prävention und Gesundheitsförderung
 § 45
 
 Zweck
-Die Gesundheitsförderung bezweckt die Verbesserung des Gesundheitszustandes des
-Einzelnen und der Gesamtbevölkerung sowie von bestimmten Personengruppen.
+
 1
 
+Die Gesundheitsförderung bezweckt die Verbesserung des Gesundheitszustandes des
+Einzelnen und der Gesamtbevölkerung sowie von bestimmten Personengruppen.
 2
-
 Die Prävention bezweckt die Verhütung von bestimmten Krankheiten und Unfällen
 und soll deren Häufigkeit und Schwere vermindern. Sie umfasst Massnahmen zur Früherkennung von Krankheiten und zur Abschwächung von Krankheits- und Unfallfolgen.
 
 § 46
 
 Grundsätze
-Der Kanton und die Gemeinden betreiben Prävention und Gesundheitsförderung insbesondere in den Bereichen Bewegung, Ernährung und Sucht.
 
 1
 
+Der Kanton und die Gemeinden betreiben Prävention und Gesundheitsförderung insbesondere in den Bereichen Bewegung, Ernährung und Sucht.
 2
 
 Der Kanton kann im Rahmen der Voranschlagskredite an Institutionen, die sich auf
-dem Gebiet der Prävention und der Gesundheitsförderung betätigen, Beiträge ausrichten. 15
-3
+dem Gebiet der Prävention und der Gesundheitsförderung betätigen, Beiträge ausrichten. 17
 
-Die gemeinsame Förderung von Institutionen gemäss Absatz 2 durch Kanton und Gemeinden erfolgt im Rahmen des Zweckverbandes gemäss § 24a des Sozialhilfegesetzes
-vom 24. Oktober 1989 16. 17
-4
+13
 
-Das Gesundheits- und Sozialdepartement kann freiwillige medizinische Vorsorgeuntersuchungen durchführen und für die Betroffenen freiwillige vorbeugende Massnahmen
-ergreifen. 18
-
-12
-
-SR 832.10
-SRL Nr. 867 (G 2010 276)
+Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde
+Absatz 1 neu gefasst sowie Absatz 3 eingefügt.
 14
+SR 832.10
+15
+SRL Nr. 867 (G 2010 276)
+16
 Fassung gemäss Pflegefinanzierungsgesetz vom 13. September 2010, in Kraft seit dem 1. Januar
 2011 (G 2010 276).
-15
-Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde
-Absatz 2 neu gefasst sowie ein neuer Absatz 3 eingefügt. Der bisherige Absatz 3 wurde zu Absatz 4.
-16
-SRL Nr. 892
 17
 Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde
 Absatz 2 neu gefasst sowie ein neuer Absatz 3 eingefügt. Der bisherige Absatz 3 wurde zu Absatz 4.
-18
-Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde
-Absatz 2 neu gefasst sowie ein neuer Absatz 3 eingefügt. Der bisherige Absatz 3 wurde zu Absatz 4.
-13
 
 14
 
 Nr. 800
 
+3
+Die gemeinsame Förderung von Institutionen gemäss Absatz 2 durch Kanton und Gemeinden erfolgt im Rahmen des Zweckverbandes gemäss § 24a des Sozialhilfegesetzes
+vom 24. Oktober 1989 18. 19
+4
+Das Gesundheits- und Sozialdepartement kann freiwillige medizinische Vorsorgeuntersuchungen durchführen und für die Betroffenen freiwillige vorbeugende Massnahmen
+ergreifen. 20
+
 § 47
+
 Rauchverbot
+
 Das Rauchen ist verboten in Innenräumen von Schulen, Verwaltungsgebäuden und Spitälern. Die Betreiber können Ausnahmebewilligungen für speziell bestimmte Zonen
 oder Räume erteilen.
+
 § 48
 1
 
 Verkauf von Tabakwaren
+
 Der Verkauf von Tabakwaren an unter 16-Jährige ist verboten.
 
 2
@@ -703,14 +737,16 @@ Sie können diese Aufgabe privaten Institutionen oder Gemeindeverbänden übertr
 § 50
 
 Schwangerschaftsberatung
-Der Kanton sorgt für eine umfassende Schwangerschaftsberatung. Er kann diese Aufgabe privaten Institutionen übertragen.
+
 1
 
+Der Kanton sorgt für eine umfassende Schwangerschaftsberatung. Er kann diese Aufgabe privaten Institutionen übertragen.
 2
 
 Personen, die in der Schwangerschaftsberatung gemäss Absatz 1 tätig sind, unterstehen
 in Bezug auf Tatsachen, die sie bei der Erfüllung ihrer Aufgabe wahrnehmen, dem
 Amtsgeheimnis nach Artikel 320 des Schweizerischen Strafgesetzbuches.
+
 3
 
 Vorbehalten bleiben die Bestimmungen des Schweizerischen Strafgesetzbuches über
@@ -719,22 +755,32 @@ das Berufsgeheimnis.
 § 51
 
 Schulärztlicher Dienst
-Die Gemeinden sorgen für die regelmässige schulärztliche Untersuchung aller Kinder
-in der Kindergartenstufe und im primar- und sekundarschulpflichtigen Alter.
 
 1
 
-2
+Die Gemeinden sorgen für die regelmässige schulärztliche Untersuchung aller Kinder
+in der Kindergartenstufe und im primar- und sekundarschulpflichtigen Alter.
+18
 
+SRL Nr. 892
+Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde
+Absatz 2 neu gefasst sowie ein neuer Absatz 3 eingefügt. Der bisherige Absatz 3 wurde zu Absatz 4.
+20
+Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde
+Absatz 2 neu gefasst sowie ein neuer Absatz 3 eingefügt. Der bisherige Absatz 3 wurde zu Absatz 4.
+19
+
+Nr. 800
+
+15
+
+2
 Der Untersuch ist obligatorisch. Die gesetzliche Vertreterin oder der gesetzliche Vertreter des Kindes kann den Untersuch durch die Schulärztin oder den Schularzt oder auf
 eigene Kosten durch eine andere Ärztin oder einen anderen Arzt durchführen lassen.
-
 3
-
 Die von der Schulärztin oder vom Schularzt vorgeschlagenen Massnahmen sind für die
 Betroffenen freiwillig. Nötigenfalls kann der Regierungsrat sie für obligatorisch erklären.
 4
-
 Die Gemeinden tragen die Kosten der Untersuchung der Kinder durch die Schulärztin
 oder den Schularzt.
 5
@@ -743,16 +789,13 @@ In den Kantonsschulen, den Privatschulen sowie den kantonalen Sonderschulen oder
 Sonderschulheimen sorgt der Kanton für die notwendige schulärztliche Betreuung der
 vorschulpflichtigen und der schulpflichtigen Kinder.
 
-Nr. 800
-
-15
-
 § 52
 
 Schulzahnpflege
-Die Gemeinden sorgen für die regelmässige zahnmedizinische Prophylaxe und Untersuchung sowie für die Möglichkeit der Behandlung aller Kinder in der Kindergartenstufe sowie im primar- und sekundarschulpflichtigen Alter.
 
 1
+
+Die Gemeinden sorgen für die regelmässige zahnmedizinische Prophylaxe und Untersuchung sowie für die Möglichkeit der Behandlung aller Kinder in der Kindergartenstufe sowie im primar- und sekundarschulpflichtigen Alter.
 
 2
 
@@ -772,37 +815,30 @@ Sonderschulheimen sorgt der Kanton für die notwendige Schulzahnpflege der vorsc
 § 53
 
 Öffentliche Bäder
+
 Der Regierungsrat erlässt zur Verhütung von Gesundheitsgefährdungen die erforderlichen Vorschriften über Bau, Unterhalt und Benützung öffentlicher Bäder.
-
-VI. Kantonales Krebsregister und E-HealthModellversuche19
-1. Krebsregister 20
-§ 53a21
-
-Zweck
-Zur Erhöhung der Kenntnisse über Krebserkrankungen in der Bevölkerung führt der
-Kanton ein kantonales Krebsregister. Darin werden alle erforderlichen Daten über
-Krebserkrankungen, das heisst maligne und semi-maligne Tumoren, im Kanton Luzern
-systematisch erfasst, insbesondere alle Neuerkrankungen, die Stadien und Verläufe der
-
-19
-20
-21
-
-Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
-Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
-Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
 
 16
 
 Nr. 800
 
+VI. Kantonales Krebsregister und E-HealthModellversuche 21
+1. Krebsregister 22
+§ 53a 23
+
+Zweck
+
+Zur Erhöhung der Kenntnisse über Krebserkrankungen in der Bevölkerung führt der
+Kanton ein kantonales Krebsregister. Darin werden alle erforderlichen Daten über
+Krebserkrankungen, das heisst maligne und semi-maligne Tumoren, im Kanton Luzern
+systematisch erfasst, insbesondere alle Neuerkrankungen, die Stadien und Verläufe der
 Erkrankungen sowie Informationen über durchgeführte Therapien und die Lebensqualität.
 
-§ 53b22
+§ 53b 24
 
 Betreiber
 Der Regierungsrat bezeichnet den Betreiber des kantonalen Krebsregisters. Er kann
-diese Aufgabe einer kantonalen Dienststelle oder dem Luzerner Kantonsspital übertragen. Die Bestimmungen des Informatikgesetzes vom 7. März 2005 23 sind zu beachten.
+diese Aufgabe einer kantonalen Dienststelle oder dem Luzerner Kantonsspital übertragen. Die Bestimmungen des Informatikgesetzes vom 7. März 2005 25 sind zu beachten.
 1
 
 2
@@ -814,16 +850,37 @@ des Schweizerischen Strafgesetzbuches verfügen.
 
 Er kann das Krebsregister mit Genehmigung des Regierungsrates auch für andere Kantone führen.
 
-§ 53c 24
+§ 53c 26
 
 Datenschutz
+
 Soweit dieses Gesetz keine besonderen Bestimmungen über den Datenschutz enthält, hat
 der Betreiber des kantonalen Krebsregisters bei der Bearbeitung von Personendaten die
 allgemeinen Datenschutzbestimmungen des Kantons sowie jene der generellen Bewilligung gemäss Artikel 321bis des Schweizerischen Strafgesetzbuches einzuhalten.
 
-§ 53d25
+21
 
+Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
+Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
+Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
+24
+Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
+25
+SRL Nr. 26
+26
+Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
+22
+23
+
+Nr. 800
+
+§ 53d 27
+
+17
 Inhalt des kantonalen Krebsregisters
+
+1
+
 Im kantonalen Krebsregister werden von Personen mit Wohnsitz im Einzugsgebiet des
 Registers, bei welchen eine Krebsdiagnose gestellt wurde, folgende Merkmale geführt:
 a. Name und Vorname,
@@ -839,25 +896,10 @@ j. Anlass der Konsultation, die zur Diagnose führte,
 k. Stadium der Ausdehnung der Krankheit bei Diagnose,
 l. Erst-Therapien,
 m. Vitalstatus.
-1
-
-22
-
-Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
-SRL Nr. 26
-Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
-25
-Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
-23
-24
-
-Nr. 800
-
-17
-
 2
+
 Zur Sicherung der Qualität der im kantonalen Krebsregister gesammelten Personendaten kann der Betreiber diese mit folgenden nicht anonymisierten Daten der kantonalen
-Einwohnerplattform gemäss § 9 des Registergesetzes vom 25. Mai 2009 26 abgleichen:
+Einwohnerplattform gemäss § 9 des Registergesetzes vom 25. Mai 2009 28 abgleichen:
 a. Name und Vorname,
 b. Geburtsdatum,
 c. Adresse,
@@ -867,21 +909,33 @@ f. Geschlecht,
 g. AHV-Versichertennummer,
 h. Vitalstatus.
 
-§ 53e 27
+§ 53e 29
 
 Datenübermittlung an das kantonale Krebsregister
 Ärztinnen und Ärzte, Spitalärztinnen und Spitalärzte sowie deren Hilfspersonen, Institute der Pathologie und medizinische Laboratorien, die nach der Bewilligung gemäss Artikel 321bis des Schweizerischen Strafgesetzbuches berechtigt sind, dem kantonalen
 Krebsregister nicht anonymisierte Daten weiterzugeben, haben die betroffenen Patientinnen und Patienten vor der Weitergabe der Daten über ihr Recht, die Weitergabe an
 das kantonale Krebsregister zu untersagen, aufzuklären. Untersagen diese die Weitergabe nicht, dürfen jene die Daten nach § 53d Absatz 1 dem kantonalen Krebsregister weitergeben.
 
-§ 53f28
+27
+28
+29
 
+Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
+SRL Nr. 25
+Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
+
+18
+
+§ 53f 30
+
+Nr. 800
 Datenweitergabe und Publikationen
+
+1
+
 Der Betreiber des kantonalen Krebsregisters kann nicht anonymisierte Daten von Personen, die nicht im Einzugsgebiet des kantonalen Krebsregisters Wohnsitz haben, aber
 dort behandelt wurden, an das zuständige Krebsregister weiterleiten, sofern dieses ebenfalls über eine Bewilligung der Sachverständigenkommission nach Artikel 321bis des
 Schweizerischen Strafgesetzbuches zur Entgegennahme von nicht anonymisierten Personendaten verfügt.
-1
-
 2
 
 Er hat sicherzustellen, dass in den auf den gesammelten Personendaten basierenden
@@ -890,46 +944,48 @@ Publikationen keine Identifizierung der betroffenen Personen möglich ist.
 
 Die Weitergabe von anonymisierten Personendaten an öffentliche Statistikstellen und
 Forschungsstellen richtet sich nach § 23 Absatz 4 des Statistikgesetzes vom 13. Februar
-200629.
+2006 31.
 
-26
-
-SRL Nr. 25
-Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
-Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
-29
-SRL Nr. 28a
-27
-28
-
-18
-
-Nr. 800
-
-§ 53g30
+§ 53g 32
 
 Datensicherheit
-Der Betreiber des kantonalen Krebsregisters trifft angemessene technische und organisatorische Massnahmen gegen den unbefugten Zugriff. Er erstellt ein Zugriffsreglement,
-das insbesondere regelt, welche Personen zu welchem Zweck und unter welchen Bedingungen Zugriff auf die nicht anonymisierten Personendaten haben. Personen, die nicht
-für das kantonale Krebsregister arbeiten, ist kein Zugriff zu gewähren.
 
 1
 
+Der Betreiber des kantonalen Krebsregisters trifft angemessene technische und organisatorische Massnahmen gegen den unbefugten Zugriff. Er erstellt ein Zugriffsreglement,
+das insbesondere regelt, welche Personen zu welchem Zweck und unter welchen Bedingungen Zugriff auf die nicht anonymisierten Personendaten haben. Personen, die nicht
+für das kantonale Krebsregister arbeiten, ist kein Zugriff zu gewähren.
 2
 
 Mitarbeiterinnen und Mitarbeiter, die Zugriff auf die nicht anonymisierten Daten haben, unterstehen der Schweigepflicht und haben eine entsprechende Erklärung zu unterzeichnen.
 
-2. E-Health-Modellversuche31
-§ 53h32
+2. E-Health-Modellversuche 33
+§ 53h 34
 1
-
 Der Kanton kann zur Erprobung von elektronischen Gesundheitsdiensten (E-HealthDiensten) Modellversuche durchführen. Diese können eine erweiterte Nutzung der Versichertenkarte in der obligatorischen Krankenpflegeversicherung über den Zweck von
 Artikel 42a Absatz 2 und die Nutzungsmöglichkeiten nach Artikel 42a Absatz 4 des
-Bundesgesetzes über die Krankenversicherung33 hinaus beinhalten.
+Bundesgesetzes über die Krankenversicherung 35 hinaus beinhalten.
+
+30
+
+Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
+SRL Nr. 28a
+Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
+33
+Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
+34
+Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
+35
+SR 832.10
+31
+32
+
+Nr. 800
+
+19
+
 2
-
 Für Modellversuche darf die AHV-Versichertennummer systematisch verwendet werden.
-
 3
 
 Der Regierungsrat regelt das Nähere der einzelnen Modellversuche jeweils durch Verordnung. Insbesondere:
@@ -943,23 +999,7 @@ e. regelt er die Zugriffsrechte auf Personendaten,
 f. stellt er die Evaluation des Modellversuchs sicher.
 4
 
-Die Bestimmungen des Datenschutzgesetzes vom 2. Juli 1990 34 sind einzuhalten.
-
-30
-
-Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
-Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
-Eingefügt durch Änderung vom 15. März 2010, in Kraft seit dem 1. Juni 2010 (G 2010 72).
-33
-SR 832.10
-34
-SRL Nr. 38
-31
-32
-
-Nr. 800
-
-19
+Die Bestimmungen des Datenschutzgesetzes vom 2. Juli 1990 36 sind einzuhalten.
 
 VII. Massnahmen gegen übertragbare Krankheiten
 § 54
@@ -968,6 +1008,7 @@ VII. Massnahmen gegen übertragbare Krankheiten
 Der Regierungsrat kann Massnahmen gegen übertragbare Krankheiten, wie öffentliche
 Impfungen, ergreifen.
 2
+
 Die Massnahmen sind für die Betroffenen freiwillig. Nötigenfalls kann der Regierungsrat sie für obligatorisch erklären.
 3
 
@@ -978,42 +1019,38 @@ VIII. Heilmittel
 § 55
 
 Begriff
+
 Als Heilmittel gelten die Arzneimittel, einschliesslich Blut und Blutprodukte, sowie die
 Medizinprodukte.
+
+36
+
+SRL Nr. 38
+
+20
 
 § 56
 1
 
+Nr. 800
 Verkehr mit Heilmitteln
+
 Der Verkehr mit Heilmitteln untersteht der staatlichen Kontrolle.
 
 2
 Für die Herstellung, das Inverkehrbringen und das Zulassungsverfahren, die Ein- und
 Ausfuhr und den Handel im Ausland, den Vertrieb, die Verschreibung und Abgabe, die
 Werbung und die Preisvergleiche, die klinischen Versuche mit Heilmitteln an Menschen
-sowie die Marktüberwachung und die Durchführung von Inspektionen gelten die Bestimmungen des Bundesgesetzes über Arzneimittel und Medizinprodukte (Heilmittelgesetz) vom 15. Dezember 200035 sowie der Pharmakopöe.
+sowie die Marktüberwachung und die Durchführung von Inspektionen gelten die Bestimmungen des Bundesgesetzes über Arzneimittel und Medizinprodukte (Heilmittelgesetz) vom 15. Dezember 2000 37 sowie der Pharmakopöe.
 3
-
 Im Zusammenhang mit der Ein- und Ausfuhr von Betäubungsmitteln durch kranke
-Reisende darf der Kantonsarzt oder die Kantonsärztin besonders schützenswerte Personendaten bearbeiten, soweit dies aufgrund internationaler Abkommen notwendig ist. 36
-
-35
-
-SR 812.21. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-Eingefügt durch Änderung des Datenschutzgesetzes vom 18. Juni 2007 (G 2007 309), in Kraft seit
-dem 1. Januar 2008.
-36
-
-20
-
-Nr. 800
+Reisende darf der Kantonsarzt oder die Kantonsärztin besonders schützenswerte Personendaten bearbeiten, soweit dies aufgrund internationaler Abkommen notwendig ist. 38
 
 2. Versand- und Detailhandel
 § 57
 
 Versandhandel
 Die zuständige Behörde erteilt die Bewilligung für den Versandhandel mit Arzneimitteln.
-
 1
 
 2
@@ -1024,13 +1061,14 @@ Bundes.
 § 58
 
 Detailhandel
-Der Regierungsrat bestimmt durch Verordnung, welche entsprechend ausgebildeten
-Fachpersonen neben Ärztinnen und Ärzten, Tierärztinnen und Tierärzten sowie Zahnärztinnen und Zahnärzten verschreibungspflichtige Arzneimittel anwenden dürfen. Ferner legt er in der Verordnung den Umfang der Abgabeberechtigung fest.
+
 1
 
+Der Regierungsrat bestimmt durch Verordnung, welche entsprechend ausgebildeten
+Fachpersonen neben Ärztinnen und Ärzten, Tierärztinnen und Tierärzten sowie Zahnärztinnen und Zahnärzten verschreibungspflichtige Arzneimittel anwenden dürfen. Ferner legt er in der Verordnung den Umfang der Abgabeberechtigung fest.
 2
 
-Die zuständige Behörde erteilt die Bewilligung 37
+Die zuständige Behörde erteilt die Bewilligung 39
 a. an eidgenössisch diplomierte Drogistinnen und Drogisten zur Abgabe aller nicht
 verschreibungspflichtigen Arzneimittel gemäss Artikel 25 Absatz 4 des Heilmittelgesetzes,
 b. an Personen, die Arzneimittel nach Formula magistralis, nach Formula officinalis
@@ -1039,6 +1077,18 @@ oder nach eigener Formel gemäss Artikel 9 Absatz 2a, b und c des Heilmittelgese
 
 Voraussetzungen und Umfang der Bewilligungen gemäss Absatz 2 richten sich nach
 der Heilmittelgesetzgebung des Bundes.
+37
+
+SR 812.21. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+Eingefügt durch Änderung des Datenschutzgesetzes vom 18. Juni 2007 (G 2007 309), in Kraft seit
+dem 1. Januar 2008.
+39
+Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
+38
+
+Nr. 800
+
+21
 
 IX. Bestattungswesen
 § 59
@@ -1050,14 +1100,6 @@ Das Bestattungswesen ist Aufgabe der Gemeinden.
 
 Der Regierungsrat regelt das Nähere durch Verordnung, namentlich die Leichenschau,
 die Bestattungsarten sowie die Aufsicht über die Friedhöfe und deren Anlage.
-
-37
-
-Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
-
-Nr. 800
-
-21
 
 X. Schlussbestimmungen
 § 60
@@ -1073,11 +1115,9 @@ d. unzulässigen und zur unrechtmässigen Abgabe bestimmten Anpreisungsmitteln.
 1
 
 2
-
 Das Gesundheits- und Sozialdepartement entscheidet über die Verwendung der beschlagnahmten Gegenstände. Es verfügt die Rückgabe, wenn keine Gefahr mehr besteht.
 Ist mit einer dauernden Gefahr zu rechnen, verfügt es die Verwertung oder die Vernichtung. Die Eigentümerin oder der Eigentümer erhält den Verwertungserlös nach Abzug
 der Kosten.
-
 3
 
 Vorbehalten bleiben das Kontrollrecht und die Einziehungsbefugnisse aufgrund der
@@ -1086,106 +1126,110 @@ Heilmittelgesetzgebung des Bundes und der Strafbehörden.
 § 61
 
 Strafbestimmungen
+
 Wer vorsätzlich oder fahrlässig die §§ 16, 27 Absatz 1, 31 Absätze 1 und 4, 32 Absätze
 1 und 2, 37, 42, 43, 47, 48 oder 58 Absatz 2 dieses Gesetzes oder die entsprechenden
 Vollzugsbestimmungen übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit
 nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft.
 
-§ 62
-
-Aufhebung von Erlassen
-Folgende Erlasse werden aufgehoben:
-a. Gesetz über das Gesundheitswesen (Gesundheitsgesetz) vom 29. Juni 198138 mit
-Ausnahme der §§ 62–66 sowie § 74,
-b. Gesetz über die Schulzahnpflege vom 15. Mai 194639.
-1
-
-2
-
-Bis zum Erlass neuer Verordnungen bleiben die bisherigen in Kraft, soweit sie mit diesem Gesetz und mit der Bundesgesetzgebung nicht im Widerspruch stehen.
-
-38
-39
-
-G 1982 165 (SRL Nr. 800)
-G XIII 233 (SRL Nr. 546)
-
 22
 
+§ 62
+
 Nr. 800
+Aufhebung von Erlassen
+
+1
+
+Folgende Erlasse werden aufgehoben:
+a. Gesetz über das Gesundheitswesen (Gesundheitsgesetz) vom 29. Juni 1981 40 mit
+Ausnahme der §§ 62–66 sowie § 74,
+b. Gesetz über die Schulzahnpflege vom 15. Mai 1946 41.
+2
+Bis zum Erlass neuer Verordnungen bleiben die bisherigen in Kraft, soweit sie mit diesem Gesetz und mit der Bundesgesetzgebung nicht im Widerspruch stehen.
 
 § 63
+
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
-a. Gesetz über die Strafprozessordnung vom 3. Juni 195740
+a. Gesetz über die Strafprozessordnung vom 3. Juni 1957 42
 § 323
 wird aufgehoben.
-b. Erziehungsgesetz vom 28. Oktober 195341
+
+b. Erziehungsgesetz vom 28. Oktober 1953 43
 § 142
 wird aufgehoben.
-c. Gesetz über die Volksschulbildung vom 22. März 199942
+c. Gesetz über die Volksschulbildung vom 22. März 1999 44
 § 9 Absatz 2
 2
-Für die schulärztlichen und die schulzahnärztlichen Dienste gelten die Bestimmungen des Gesundheitsgesetzes vom 13. September 2005 43. Der Regierungsrat regelt
+Für die schulärztlichen und die schulzahnärztlichen Dienste gelten die Bestimmungen des Gesundheitsgesetzes vom 13. September 2005 45. Der Regierungsrat regelt
 die anderen schulischen Dienste in einer Verordnung, insbesondere die Möglichkeit
 ihrer Inanspruchnahme durch Kinder im Vorschulalter und die Möglichkeit der
 Durchführung von Untersuchungen, Behandlungen und vorbeugenden Massnahmen.
-d. Gesetz über die Gymnasialbildung vom 12. Februar 200144
+d. Gesetz über die Gymnasialbildung vom 12. Februar 2001 46
 § 7 Absätze 1b und 2
 1
 Die folgenden schulischen Dienste stehen den Lernenden bei Bedarf zur Verfügung:
 b. schulärztliche und schulzahnärztliche Dienste (mit Prophylaxe),
 2
-Für die schulärztlichen und die schulzahnärztlichen Dienste gelten die Bestimmungen des Gesundheitsgesetzes vom 13. September 2005 45. Der Regierungsrat regelt
+Für die schulärztlichen und die schulzahnärztlichen Dienste gelten die Bestimmungen des Gesundheitsgesetzes vom 13. September 2005 47. Der Regierungsrat regelt
 soweit nötig die anderen schulischen Dienste in einer Verordnung, insbesondere die
 Möglichkeit der Durchführung von Untersuchungen, Behandlungen und vorbeugenden Massnahmen.
+40
+
+G 1982 165 (SRL Nr. 800)
+G XIII 233 (SRL Nr. 546)
+42
+SRL Nr. 305
+43
+SRL Nr. 400
+44
+SRL Nr. 400a
+45
+G 2005 445
+46
+SRL Nr. 501
+47
+G 2005 445
+41
+
+Nr. 800
 
 § 64
 
+23
 Übergangsbestimmungen
-Ist ein Beruf im Gesundheitswesen nach diesem Gesetz nicht mehr bewilligungspflichtig, erlischt die erteilte Bewilligung mit dem Inkrafttreten dieses Gesetzes.
+
 1
 
+Ist ein Beruf im Gesundheitswesen nach diesem Gesetz nicht mehr bewilligungspflichtig, erlischt die erteilte Bewilligung mit dem Inkrafttreten dieses Gesetzes.
 2
 
 Ist er nach wie vor bewilligungspflichtig, bleibt die vor dem Inkrafttreten dieses Gesetzes erteilte Bewilligung gültig.
 
-40
-
-SRL Nr. 305
-SRL Nr. 400
-SRL Nr. 400a
-43
-G 2005 445
-44
-SRL Nr. 501
-45
-G 2005 445
-41
-42
-
-Nr. 800
-
-23
-
 § 65
-1
-2
 
 Inkrafttreten
-Der Regierungsrat bestimmt das Inkrafttreten. 46
-Das Gesetz unterliegt dem fakultativen Referendum. 47
+
+1
+
+Der Regierungsrat bestimmt das Inkrafttreten. 48
+
+2
+
+Das Gesetz unterliegt dem fakultativen Referendum. 49
 
 Luzern, 13. September 2005
 Im Namen des Grossen Rates
 Die Präsidentin: Bernadette Schaller-Kurmann
 Der Staatsschreiber: Viktor Baumeler
 
-46
+48
+
 Der Regierungsrat setzte das Gesundheitsgesetz mit Beschluss vom 13. Dezember 2005 auf den
 1. Januar 2006 in Kraft. Davon ausgenommen sind die §§ 13, 48 Absatz 2, 51, 52, 62 Absatz 1b sowie
 63 Unterabsätze b bis d. Diese treten am 1. Januar 2008 in Kraft. Ebenfalls am 1. Januar 2008 tritt die
 Aufhebung von § 13 des Gesetzes über das Gesundheitswesen (Gesundheitsgesetz) vom 29. Juni 1981
 in Kraft (K 2005 3109).
-47
+49
 Die Referendumsfrist lief am 16. November 2005 unbenützt ab (K 2005 2833).
