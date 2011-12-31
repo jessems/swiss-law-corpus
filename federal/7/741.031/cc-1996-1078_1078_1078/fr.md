@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078"
 title: "Ordonnance du 4 mars 1996 sur les amendes d'ordre (OAO)"
 short: "OAO"
 lang: "fr"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078/20100401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1078_1078_1078-20100401-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1078_1078_1078-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les amendes d’ordre
 741.031
 
 (OAO)
-du 4 mars 1996 (Etat le 1er avril 2010)
+du 4 mars 1996 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 3, 3a et 12 de la loi du 24 juin 1970 sur les amendes d’ordre (LAO)1,
@@ -185,8 +185,9 @@ le ch. I de l’O du 15 nov. 2000 (RO 2000 2880), le ch. II de l’O du 11 avril
 (RO 2001 1372), le ch. I des O du 15 mai 2002 (RO 2002 1928), l’art. 29 al. 2 ch. 1 de
 l’O du 29 nov. 2002 relative au transport des marchandises dangereuses par route
 (RO 2002 4212), le ch. I des O du 3 juillet 2002 (RO 2002 3210), du 30 juin 2004,
-(RO 2004 3517), du 17 août 2005 (RO 2005 4481), du 29 mars 2006 (RO 2006 1669) et
-du 14 oct. 2009, en vigueur depuis le 1er avril 2010 (RO 2009 5699).
+(RO 2004 3517), du 17 août 2005 (RO 2005 4481), du 29 mars 2006 (RO 2006 1669), du
+14 oct. 2009 (RO 2009 5699) et du 12 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4931).
 LF du 19 déc. 1958 sur la circulation routière (RS 741.01).
 O du 13 nov. 1962 sur les règles de la circulation routière (RS 741.11).
 O du 5 sept. 1979 sur la signalisation routière (RS 741.21).
@@ -2293,62 +2294,47 @@ Cyclistes, cyclomotoristes; prescriptions sur la construction et
 l’équipement et dispositions administratives
 
 700. 1.
-
-Utiliser un cycle dépourvu d’un signe distinctif valable
-(art. 18, al. 1, LCR)
-Utiliser un cyclomoteur dépourvu de la plaque de contrôle ou
-d’un signe distinctif, lorsqu’une assurance a été conclue (art. 90,
-al. 2, et 94, al. 6, OAC; art. 175, al. 5, OETV et instructions du
-DFJP du 14 mars 1977)
-Utiliser un cyclomoteur dépourvu du permis de circulation requis
-(art. 90, al. 2, OAC)
-Utiliser un cyclomoteur dépourvu d’une plaque de contrôle
-valable ou d’un signe distinctif valable (art. 90, al. 2, et 94, al. 6,
-OAC; art. 175, al. 5, OETV et instructions du DFJP du
-14 mars 1977)
-
 2.
+
+...
+Utiliser un cyclomoteur dépourvu de la plaque de contrôle ou
+d’une vignette valable, lorsqu’une assurance a été conclue (art.
+90, al. 2, et 94, al. 6, OAC; art. 175, al. 5, OETV)
+Utiliser un cyclomoteur dépourvu du permis de circulation requis
+(art. 90 OAC)
+Utiliser un cyclomoteur qui n’est pas assuré (art. 90 OAC)
 
 3.
 4.
-
 701. 1.
 2.
-
 3.
 4.
-
 702.
 703.
 1.
 2.
 3.
+4.
+704.
 
 20
 20
 20
-40
-
 40
 
 60
 80
-
 120
 
-Permettre à un tiers – notamment à un enfant – de faire usage
-d’un cycle dépourvu d’un signe distinctif valable (art. 18, al. 1,
-et 99, ch. 4, LCR)
+...
 Permettre à un tiers de faire usage d’un cyclomoteur dépourvu de
-la plaque de contrôle ou d’un signe distinctif, lorsqu’une
-assurance a été conclue (art. 90, al. 2, et 94, al. 6, OAC; art. 175,
-al. 5, OETV et instructions du DFJP du 14 mars 1977)
+la plaque de contrôle ou d’une vignette valable, lorsqu’une
+assurance a été conclue (art. 90 OAC; art. 175, al. 5, OETV)
 Permettre à un tiers de faire usage d’un cyclomoteur dépourvu du
-permis de circulation requis (art. 90, al. 2, OAC)
-Permettre à un tiers de faire usage d’un cyclomoteur dépourvu
-d’une plaque de contrôle valable ou d’un signe distinctif valable
-(art. 90, al. 2, et 94, al. 6, OAC; art. 175, al. 5, OETV et
-instructions du DFJP du 14 mars 1977)
+permis de circulation requis (art. 90 OAC)
+Permettre à un tiers de faire usage d’un cyclomoteur qui n’est pas
+assuré (art. 90 OAC)
 
 120
 
@@ -2362,36 +2348,11 @@ sonnette (art. 175, al. 1 et art. 218, al. 2, OETV)
 dispositif antivol (art. 175, al. 1 et art. 218, al. 3, OETV)
 catadioptre fixé à demeure (art. 180, al. 1, let. b et art. 217, al. 1,
 OETV)
-
-40
-
-60
-80
-
-20
-20
-40
-23
-
-741.031
-
-Circulation routière
-
-Fr.
-
-4.
-704.
-
 le miroir rétroviseur prescrit pour les cyclomoteurs
 (art. 181, al. 1, OETV)
-
-20
-
 Pneu dont l’état est défectueux (art. 175, al. 1 et art. 214, al. 1,
 OETV)
 amende par roue
-
-20
 
 8.
 
@@ -2401,6 +2362,28 @@ Passagers
 
 Passager ne portant pas la ceinture de sécurité (art. 3a, al. 1,
 OCR)
+
+60
+80
+
+20
+20
+40
+20
+
+20
+60
+
+23
+
+741.031
+
+Circulation routière
+
+Fr.
+
+800 2.
+
 Passager d’un motocycle, d’un quadricycle léger, d’un quadricycle ou d’un tricycle à moteur ne portant pas le casque (art. 3b
 OCR)
 
@@ -2438,8 +2421,6 @@ un passage souterrain se trouvant à une distance de moins de
 10
 10
 
-2.
-
 901.
 1.
 2.
@@ -2458,6 +2439,10 @@ un passage souterrain se trouvant à une distance de moins de
 906.
 1.
 2.
+907. 1.
+2.
+3.
+
 24
 
 Ne pas observer le signal
@@ -2473,8 +2458,6 @@ une autoroute (art. 43, al. 3, LCR, art. 36, al. 3, et 50a, al. 1,
 OCR)
 une semi-autoroute (art. 43, al. 3, LCR, art. 36, al. 3, et 50a, al. 1,
 OCR)
-
-60
 
 10
 20
@@ -2498,33 +2481,32 @@ lorsqu’il dispose d’un chemin pour piétons (art. 40, al. 2, OCR)
 10
 10
 
+Circuler sans feu (art. 50a, al. 4, OCR)
+Utiliser les aires de circulation destinées aux piétons de manière
+à gêner les autres usagers (art. 50, al. 2, OCR)
+Utiliser la chaussée des routes secondaires à faible circulation de
+manière à gêner les autres usagers (art. 50, al. 2, OCR)
+
+20
+20
+20
+
 Amendes d’ordre
 
 741.031
 
 Fr.
 
-907. 1.
-2.
-3.
-4.
+907 4.
 5.
 6.
 
-Circuler sans feu (art. 50a, al. 4, OCR)
-Utiliser les aires de circulation destinées aux piétons de manière
-à gêner les autres usagers (art. 50, al. 2, OCR)
-Utiliser la chaussée des routes secondaires à faible circulation de
-manière à gêner les autres usagers (art. 50, al. 2, OCR)
 Ne pas observer le signal «Circulation interdite aux engins
 assimilés à des véhicules» (2.15.3; art. 19, al. 5, OSR)
 Utiliser des engins assimilés à des véhicules sur des aires
 de circulation qui leur sont interdites (art. 50, al. 1 et 2, OCR)
 Ne pas respecter la priorité des piétons (art. 50a, al. 2, OCR)
 
-20
-20
-20
 20
 20
 30

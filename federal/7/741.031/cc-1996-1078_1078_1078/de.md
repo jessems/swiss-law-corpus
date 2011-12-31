@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078"
 title: "Ordnungsbussenverordnung (OBV) vom 4. März 1996"
 short: "OBV"
 lang: "de"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078/20100401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1078_1078_1078-20100401-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1078_1078_1078-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordnungsbussenverordnung
 741.031
 
 (OBV)
-vom 4. März 1996 (Stand am 1. April 2010)
+vom 4. März 1996 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3, 3a und 12 des Ordnungsbussengesetzes
@@ -182,7 +182,8 @@ Ziff. I der V vom 15. Nov. 2000 (AS 2000 2880), Ziff. II der V vom 11. April 200
 der V vom 29. Nov. 2002 über die Beförderung gefährlicher Güter auf der Strasse
 (AS 2002 4212), Ziff. I der V vom 3. Juli 2002 (AS 2002 3210), vom 30. Juni 2004
 (AS 2004 3517), vom 17. Aug. 2005 (AS 2005 4481) vom 29. März 2006
-(AS 2006 1669) und vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5699).
+(AS 2006 1669), vom 14. Okt. 2009 (AS 2009 5699) und vom 12. Okt. 2011, in Kraft seit
+1. Jan. 2012 (AS 2011 4931).
 Strassenverkehrsgesetz vom 19. Dezember 1958 (SR 741.01).
 Verkehrsregelnverordnung vom 13. November 1962 (SR 741.11).
 V vom 5. September 1979 über die Strassensignalisation (SR 741.21).
@@ -2218,75 +2219,40 @@ von Motorfahrrädern; Bau- und Ausrüstungsvorschriften
 und administrative Bestimmungen
 
 700. 1.
-
-Benützen eines Fahrrades ohne gültige Fahrradvignette
-(Art. 18 Abs. 1 SVG)
-Benützen eines Motorfahrrades ohne Kontrollschild oder ohne
-Kontrollmarke bei bestehender Versicherung (Art. 90 Abs. 2 und
-94 Abs. 6 VZV; Art. 175 Abs. 5 VTS und Weisungen EJPD vom
-14. März 1977)
-Benützen eines Motorfahrrades ohne den erforderlichen Fahrzeugausweis (Art. 90 Abs. 2 VZV)
-Benützen eines Motorfahrrades ohne gültiges Kontrollschild oder
-ohne gültige Kontrollmarke (Art. 90 Abs. 2 und 94 Abs. 6 VZV;
-Art. 175 Abs. 5 VTS und Weisungen EJPD vom 14. März 1977)
-
 2.
+
+…
+Benützen eines Motorfahrrades ohne Kontrollschild oder ohne
+gültige Vignette bei bestehender Versicherung (Art. 90 und 94
+Abs. 6 VZV; Art. 175 Abs. 5 VTS)
+Benützen eines Motorfahrrades ohne den erforderlichen Fahrzeugausweis (Art. 90 VZV)
+Benützen eines Motorfahrrades ohne bestehende Versicherung
+(Art. 90 VZV)
 
 3.
 4.
-
 701. 1.
 2.
-
 3.
-
-22
-
-Überlassen eines Fahrrades – namentlich einem Kind – ohne
-gültige Fahrradvignette zum Fahren (Art. 18 Abs. 1 und 99 Ziff. 4
-SVG)
-Überlassen eines Motorfahrrades ohne Kontrollschild oder ohne
-Kontrollmarke bei bestehender Versicherung zum Gebrauch
-(Art. 90 Abs. 2 und 94 Abs. 6 VZV; Art. 175 Abs. 5 VTS und
-Weisungen EJPD vom 14. März 1977)
-Überlassen eines Motorfahrrades ohne den erforderlichen Fahrzeugausweis zum Gebrauch (Art. 90 Abs. 2 VZV)
+4.
+702.
 
 20
 20
 20
-40
-
 40
 
 60
 80
 120
 
-40
-
-60
-80
-
-Ordnungsbussenverordnung
-
-741.031
-
-Fr.
-
-4.
-
-702.
-703.
-1.
-2.
-3.
-4.
-704.
-
-Überlassen eines Motorfahrrades ohne gültiges Kontrollschild
-oder ohne gültige Kontrollmarke zum Gebrauch (Art. 90 Abs. 2
-und 94 Abs. 6 VZV; Art. 175 Abs. 5 VTS und Weisungen EJPD
-vom 14. März 1977)
+…
+Überlassen eines Motorfahrrades ohne Kontrollschild
+oder ohne gültige Vignette bei bestehender Versicherung
+zum Gebrauch (Art. 90 VZV; Art. 175 Abs. 5 VTS)
+Überlassen eines Motorfahrrades ohne den erforderlichen Fahrzeugausweis zum Gebrauch (Art. 90 VZV)
+Überlassen eines Motorfahrrades ohne bestehende Versicherung
+zum Gebrauch (Art. 90 VZV)
 
 120
 
@@ -2295,9 +2261,30 @@ und Art. 175 Abs. 5 VTS)
 
 20
 
-Fahren ohne
 Glocke (Art. 175 Abs. 1 und 218 Abs. 2 VTS)
 Diebstahlsicherung (Art. 175 Abs. 1 und 218 Abs. 3 VTS)
+
+20
+20
+
+60
+80
+
+703.
+1.
+2.
+22
+
+Ordnungsbussenverordnung
+
+741.031
+
+Fr.
+
+3.
+4.
+704.
+
 fest angebrachte Rückstrahler
 (Art. 180 Abs. 1 Bst. b und 217 Abs. 1 VTS)
 den erforderlichen Rückspiegel bei Motorfahrrädern
@@ -2308,8 +2295,6 @@ pro Rad
 
 8.
 
-20
-20
 40
 20
 
@@ -2354,6 +2339,7 @@ Nichtbenützen des Trottoirs (Art. 49 Abs. 1 SVG)
 
 10
 
+901.
 1.
 2.
 3.
@@ -2377,42 +2363,17 @@ Nichtbeachten des Signals
 20
 10
 
-901.
-
 902.
 
 903.
-
-Nichtbeachten
-
-23
-
-741.031
-
-Strassenverkehr
-
-Fr.
-
 1.
 2.
 
 904.
 1.
 2.
-905.
 
-906.
-1.
-2.
-907. 1.
-2.
-3.
-4.
-5.
-6.
-
-24
-
+Nichtbeachten
 eines Lichtsignals (Art. 27 Abs. 1 SVG, Art. 47 Abs. 6 und
 50a Abs. 1 VRV und Art. 68 SSV)
 Nichtbeachten eines «Wechselblinklichtsignals» (3.20) oder
@@ -2429,6 +2390,27 @@ VRV)
 
 20
 20
+23
+
+741.031
+
+Strassenverkehr
+
+Fr.
+
+905.
+
+906.
+1.
+2.
+907. 1.
+2.
+3.
+4.
+5.
+6.
+
+24
 
 Umgehen, Übersteigen oder Unterqueren von Schranken oder
 Halbschranken (Art. 24 Abs. 3 und 50a Abs. 1 VRV)
