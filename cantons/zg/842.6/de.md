@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "842.6"
 title: "Gesetz betreffend individuelle Prämienverbilligung in der Krankenpflegeversicherung"
 lang: "de"
-version: "2009-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/842.6/versions/365/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/842.6/versions/366/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20130"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>betreffend individuelle Prämienverbilligung in der Krankenpflegeversicherung
 
-Vom 15. Dezember 1994 (Stand 1. Januar 2009)
+Vom 15. Dezember 1994 (Stand 1. Januar 2012)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -130,6 +130,8 @@ beschliesst:
 
 <sup>3</sup> Alle Personen, die mit dem Vollzug dieses Gesetzes betraut sind, haben über ihre Wahrnehmungen Verschwiegenheit zu bewahren.
 
+<sup>4</sup> Die Ausgleichskasse darf den Organen, die für die Übernahme von Forderungen aus der obligatorischen Krankenpflegeversicherung nach Art. 64a KVG zuständig sind, die nötigen Auskünfte erteilen. \*
+
 ###### § 10 Bescheinigung
 
 <sup>1</sup> Personen, welche aufgrund der massgebenden Steuerwerte mutmasslich Anspruch auf Prämienverbilligung haben, stellt die Ausgleichskasse zu Beginn eines Jahres eine Bescheinigung zu.
@@ -141,6 +143,8 @@ beschliesst:
 ###### § 11 Gesuchstellung und Fristen
 
 <sup>1</sup> Personen, welche Anspruch auf Prämienverbilligung erheben, reichen die Bescheinigung zusammen mit dem Versicherungsnachweis bis 30. April bei jener Gemeinde ein, wo sie am 1. Januar des Jahres Wohnsitz hatten. \*
+
+<sup>1<sup>bis</sup></sup> Für Personen, die auf der Liste nach Art. 64a Abs. 7 KVG verzeichnet sind, kann die zuständige Gemeinde[^9] das Gesuch stellvertretend einreichen. \*
 
 <sup>2</sup> Die Frist zur Gesuchstellung kann im Einzelfall durch die zuständige Gemeindestelle aus wichtigen Gründen bis 30. Juni des Jahres, für welches der Anspruch geltend gemacht wird, mit dem schriftlichen Hinweis verlängert werden, dass Ansprüche verwirken, wenn sie nach Ablauf dieser Frist geltend gemacht werden.
 
@@ -190,7 +194,7 @@ beschliesst:
 
 ###### § 19 Strafbestimmung
 
-<sup>1</sup> Zuwiderhandlungen gegen dieses Gesetz sind gemäss § 8 des Polizeistrafgesetzes vom 26. Februar 1981[^9] strafbar.
+<sup>1</sup> Zuwiderhandlungen gegen dieses Gesetz sind gemäss § 8 des Polizeistrafgesetzes vom 26. Februar 1981[^10] strafbar.
 
 # 4. Rechtspflege
 
@@ -204,9 +208,9 @@ beschliesst:
 
 ###### § 21 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit diesem Gesetz werden die §§ 18 und 19 des Einführungsgesetzes zum Bundesgesetz über die Kranken- und Unfallversicherung vom 19. November 1970[^10] aufgehoben.
+<sup>1</sup> Mit diesem Gesetz werden die §§ 18 und 19 des Einführungsgesetzes zum Bundesgesetz über die Kranken- und Unfallversicherung vom 19. November 1970[^11] aufgehoben.
 
-###### § 22 Änderung bisherigen Rechts[^11]
+###### § 22 Änderung bisherigen Rechts[^12]
 
 ###### § 23 Inkrafttreten und Vollzug
 
@@ -239,6 +243,8 @@ GS 25, 31
 | 30.08.2007 | 01.01.2008 | § 3 Abs. 3 | eingefügt | GS 29, 380 |
 | 29.05.2008 | 01.01.2009 | § 6 Abs. 1 | geändert | GS 29, 996 |
 | 29.05.2008 | 01.01.2009 | § 7<sup>bis</sup> Abs. 1 | geändert | GS 29, 996 |
+| 27.10.2011 | 01.01.2012 | § 9 Abs. 4 | eingefügt | GS 31, 389 |
+| 27.10.2011 | 01.01.2012 | § 11 Abs. 1<sup>bis</sup> | eingefügt | GS 31, 389 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -263,8 +269,10 @@ GS 25, 31
 | § 7<sup>bis</sup> | 30.11.2006 | 01.01.2007 | eingefügt | GS 29, 55 |
 | § 7<sup>bis</sup> Abs. 1 | 29.05.2008 | 01.01.2009 | geändert | GS 29, 996 |
 | § 7<sup>ter</sup> | 30.11.2006 | 01.01.2007 | eingefügt | GS 29, 55 |
+| § 9 Abs. 4 | 27.10.2011 | 01.01.2012 | eingefügt | GS 31, 389 |
 | § 10 Abs. 3 | 27.05.2004 | 01.01.2005 | geändert | GS 28, 191 |
 | § 11 Abs. 1 | 27.05.2004 | 01.01.2005 | geändert | GS 28, 191 |
+| § 11 Abs. 1<sup>bis</sup> | 27.10.2011 | 01.01.2012 | eingefügt | GS 31, 389 |
 
 [^1]: SR 832.112
 [^2]: SR 832.112.4
@@ -274,6 +282,7 @@ GS 25, 31
 [^6]: BGS 861.4
 [^7]: BGS 826.25
 [^8]: BGS 632.1
-[^9]: BGS 311.1
-[^10]: GS 20, 125
-[^11]: GS 15, 469; die Änderung ist mit dem StG vom 25. Mai 2000 obsolet.
+[^9]: § 5 Abs. 2 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung (BGS 842.1)
+[^10]: BGS 311.1
+[^11]: GS 20, 125
+[^12]: GS 15, 469; die Änderung ist mit dem StG vom 25. Mai 2000 obsolet.
