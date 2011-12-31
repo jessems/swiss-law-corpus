@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "706.111"
 title: "Verordnung über die Leistungen des Kantons an Massnahmen und Entschädigungen im Interesse der Raumplanung"
 lang: "fr"
-version: "2010-11-01"
-source: "https://www.lexfind.ch/tolv/108609/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/108618/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20453"
 format: "pdf"
 ---
@@ -17,7 +17,8 @@ sur l'aide financière du canton aux mesures prises et aux indemnités
 versées dans le cadre de l'aménagement du territoire (Ordonnance
 sur le financement de l'aménagement; OFA)
 Le Conseil-exécutif du canton de Berne,
-vu les articles 138, 139, 140 et 144 de la loi du 9 juin 1985 sur les constructions (LC), [RSB 721.0]
+vu les articles 138, 139, 140 et 144 de la loi du 9 juin 1985 sur les constructions (LC) [RSB 721.0] et
+l'article 57 de la loi du 15 mai 2011 sur l'énergie (LCEn) [RSB 741.1], [Teneur du 26. 10. 2011]
 sur proposition de la Direction de la justice, des affaires communales
 et des affaires ecclésiastiques,
 arrête:
@@ -153,6 +154,16 @@ e
 de l'importance des nouvelles connaissances que le canton pourra acquérir dans le domaine de
 l'organisation du territoire.
 
+IIIa. Subventions pour les plans directeurs de l'énergie au sens de l'article 57, alinéas 1 et 2, lettre a
+LCEn [Introduit le 26. 10. 2011]
+Art. 8a [Introduit le 26. 10. 2011]
+1 Les plans directeurs de l'énergie dont l'édiction est prescrite (art. 57, al. 1 LCEn) bénéficient d'une
+
+subvention cantonale de 50 pour cent des coûts imputables.
+2 Les plans directeurs de l'énergie édictés de manière volontaire (art. 58, al. 2, lit. a LCEn) peuvent
+
+bénéficier d'une subvention se montant au maximum à 50 pour cent des coûts. Le montant des
+subventions dépend de l'intérêt que son édiction a pour le canton.
 IV. Procédure et surveillance
 Art. 9
 Demande
@@ -195,6 +206,7 @@ Suivi des travaux
 L'Office des affaires communales et de l'organisation du territoire doit être informé de manière appropriée
 de l'avancement des travaux subventionnés. A sa demande, il sera représenté au sein de la direction du
 projet.
+
 Art. 13
 Remboursement
 L'Office des affaires communales et de l'organisation du territoire exige le remboursement partiel ou total
@@ -276,9 +288,11 @@ Art. 17
 La présente ordonnance entre en vigueur le 1er septembre 1998, à l'exception de l'article 9, 3e alinéa dont
 l'entrée en vigueur est fixée au 1er janvier 1999.
 Berne, 10 juin 1998
+
 Au nom du Conseil-exécutif,
 le président: Annoni
 le chancelier: Nuspliger
+
 Appendice
 10.6.1998 O
 ROB 98–42; en vigueur dès le 1. 9. 1998 et 1. 1. 1999
@@ -286,7 +300,6 @@ Modifications
 29.8.2001 O
 ROB 01–63; en vigueur dès le 1. 10. 2001
 22.10.2003 O
-
 ROB 03–95; en vigueur dès le 1. 1. 2004 et le 1. 1. 2006
 Entrée en vigueur
 a
@@ -305,3 +318,5 @@ ROB 07–119 (art. 12); O sur les conférences régionales (OCR); en vigueur dè
 ROB 09–71 (II.); O sur les constructions (OC); en vigueur dès le 1. 9. 2009
 25.8.2010 O
 ROB 10–68 (II.); O sur les communes (OCo); en vigueur dès le 1. 11. 2010
+26.10.2011 O
+ROB 11–126 (art. 65); O cantonale sur l'énergie (OCEn); en vigueur dès le 1. 1. 2012

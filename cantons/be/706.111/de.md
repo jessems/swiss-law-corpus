@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "706.111"
 title: "Verordnung über die Leistungen des Kantons an Massnahmen und Entschädigungen im Interesse der Raumplanung"
 lang: "de"
-version: "2010-11-01"
-source: "https://www.lexfind.ch/tolv/108609/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/108618/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20453"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ Verordnung
 Entschädigungen im Interesse der Raumplanung
 (Planungsfinanzierungsverordnung; PFV)
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 138, 139, 140 und 144 des Baugesetzes vom 9. Juni 1985 (BauG [BSG 721.0]),
-auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
+gestützt auf Artikel 138, 139, 140 und 144 des Baugesetzes vom 9. Juni 1985 (BauG) [BSG 721.0] sowie
+Artikel 57 des Energiegesetzes vom 15. Mai 2011 (KEnG) [BSG 741.1], [Ingress Fassung 26. 10. 2011]
 beschliesst:
 I. Allgemeines
 Art. 1
@@ -146,6 +146,17 @@ e
 der Bedeutung der Erkenntnisse, die für den Kanton im Bereich der Raumplanung gewonnen
 werden können.
 
+IIIa. Beiträge an Richtpläne Energie nach Artikel 57 Absatz 1 und Artikel 57 Absatz 2 Buchstabe a
+KEnG [Eingefügt am 26. 10. 2011]
+Art. 8a [Eingefügt am 26. 10. 2011]
+1 An vorgeschriebene Richtpläne Energie (Art. 57 Abs. 1 KEnG) leistet der Kanton einen Staatsbeitrag
+
+von 50 Prozent der anrechenbaren Kosten.
+2 An freiwillige Richtpläne Energie (Art. 57 Abs. 2 Bst. a KEnG) kann ein Beitrag von bis zu 50 Prozent der
+
+Kosten gewährt werden. Die Beitragshöhe bemisst sich nach dem kantonalen Interesse am Erlass des
+betreffenden Richtplans.
+
 IV. Verfahren und Aufsicht
 Art. 9
 Gesuch
@@ -190,6 +201,7 @@ Art. 13
 Rückforderung
 Das Amt für Gemeinden und Raumordnung verfügt die ganze oder teilweise Rückforderung des Beitrags,
 namentlich wenn
+
 a
 
 die gemäss Arbeitsprogramm oder der gewährten Verlängerung vorgesehenen Fristen
@@ -271,6 +283,7 @@ Der Staatsschreiber: Nuspliger
 Anhang
 10.6.1998 V
 BAG 98–42, in Kraft am 1. 9. 1998 bzw. 1. 1. 1999
+
 Änderungen
 29.8.2001 V
 BAG 01–63, in Kraft am 1. 10. 2001
@@ -281,5 +294,6 @@ BAG 03–95, in Kraft am 1. 1. 2004 bzw. 1. 1. 2006 (Art. 15)
 24.6.2009 V
 Bauverordnung, BAG 09–71 (II.), in Kraft am 1. 9. 2009
 25.8.2010 V
-
 Gemeindeverordnung, BAG 10–68 (II.), in Kraft am 1. 11. 2010
+26.10.2011 V
+Kantonale Energieverordnung, BAG 11–126 (Art. 65), in Kraft am 1. 1. 2012
