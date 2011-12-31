@@ -3,20 +3,20 @@ jurisdiction: "SO"
 number: "416.111"
 title: "Gesetz über die Berufsbildung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/79963/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/79965/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16142"
 format: "pdf"
 ---
 
 416.111
 Gesetz über die Berufsbildung (GBB)
-Vom 3. September 2008 (Stand 1. Januar 2011)
+Vom 3. September 2008 (Stand 1. Januar 2012)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 66 des Bundesgesetzes über die Berufsbildung vom
 13. Dezember 20021) sowie die Artikel 71 Absatz 1, 85, 106, 107 und 108
-der Verfassung des Kantons Solothurn vom 8. Juni 19862)
+der Verfassung des Kantons Solothurn vom 8. Juni 1986 2)
 nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom
 6. Mai 2008 (RRB Nr. 2008/805)
 beschliesst:
@@ -239,6 +239,8 @@ Der Kanton kann höhere Fachschulen führen.
 Der Kantonsrat entscheidet über deren Errichtung.
 3
 Der Regierungsrat bestimmt die Standorte und regelt Angebot, Organisation und Betrieb. Er kann die höheren Fachschulen in Berufsbildungszentren eingliedern.
+4
+Der Kantonsrat kann die Führung höherer Fachschulen Dritten übertragen.*
 § 26
 Vorbereitung auf Berufsprüfungen und höhere Fachprüfungen
 1
@@ -393,7 +395,8 @@ Regierungsrat
 Der Regierungsrat
 a)
 erlässt die zum Vollzug dieses Gesetzes und der Bundesgesetzgebung über die Berufsbildung erforderlichen Bestimmungen;
-
+b)
+kann mit anderen Kantonen Abkommen im Bereich der Berufsbildung schliessen.
 1)
 
 BGS 126.3.
@@ -401,10 +404,6 @@ BGS 126.3.
 7
 
 416.111
-b)
-
-kann mit anderen Kantonen Abkommen im Bereich der Berufsbildung schliessen.
-
 § 44
 Departement
 1
@@ -457,6 +456,7 @@ den Kommissionen angemessen vertreten sein.
 3
 Der Regierungsrat kann für den Vollzug weitere Organe einsetzen und
 deren Obliegenheiten regeln.
+
 8
 
 416.111
@@ -524,8 +524,8 @@ Abzug des anteiligen Bundesbeitrages verbleibenden Kosten für kantonseigene Bau
 § 52
 Beiträge an Bildungsangebote und Massnahmen Dritter
 1
-Für Bildungsangebote und Massnahmen, die Dritte im Auftrag des Kantons durchführen, leistet der Kanton unter Berücksichtigung der Vorgaben
-des Bundes Beiträge.
+Für Bildungsangebote und Massnahmen, die Dritte im Auftrag des
+Kantons durchführen, leistet der Kanton unter Berücksichtigung der Vorgaben des Bundes Beiträge.
 2
 Die Beiträge werden in der Regel in Form von Pauschalen ausgerichtet.
 3
@@ -635,11 +635,11 @@ Grundsatz
 1
 Verwaltungsverfahren und Rechtsschutz richten sich nach dem Gesetz
 über den Rechtsschutz in Verwaltungssachen vom 15. November 1970 1) und
-dem Gesetz über die Gerichtsorganisation vom 13. März 19772), soweit das
+dem Gesetz über die Gerichtsorganisation vom 13. März 1977 2), soweit das
 vorliegende Gesetz nichts anderes bestimmt.
 2
 Der Rechtsschutz bei Anständen aus dem Anstellungsvertrag richtet sich
-nach § 53 des Gesetzes über das Staatspersonal vom 27. September 19923)
+nach § 53 des Gesetzes über das Staatspersonal vom 27. September 1992 3)
 beziehungsweise nach § 48 des Gesetzes über die Gerichtsorganisation
 vom 13. März 19774).
 § 63
@@ -710,39 +710,49 @@ Publiziert im Amtsblatt vom 9. Januar 2009.
 13
 
 416.111
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 03.11.2010
+23.08.2011
 
 14
 
 Inkrafttreten
 01.01.2011
+01.01.2012
 
 Element
 § 44 Abs. 1, e)
+§ 25 Abs. 4
 
 Änderung
+eingefügt
 eingefügt
 
 GS Fundstelle
 GS 105
+GS 2011, 24
 
 416.111
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
+§ 25 Abs. 4
 § 44 Abs. 1, e)
 
 Beschluss
+23.08.2011
 03.11.2010
 
 Inkrafttreten
+01.01.2012
 01.01.2011
 
 Änderung
 eingefügt
+eingefügt
 
 GS Fundstelle
+GS 2011, 24
 GS 105
 
 15
