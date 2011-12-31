@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "831.101"
 title: "Ordonnance d'exécution de la loi du 26 octobre 1978 portant introduction de la loi fédérale sur l'assurance-vieillesse et survivants"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/45107/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/45108/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8406"
 format: "pdf"
 ---
@@ -242,10 +242,16 @@ personnes tenues à décompte
 
 des
 
-Art. 13 Une contribution aux frais d'administration de 2,5 %4) des
+Art. 13 1 Une contribution aux frais d'administration de 2,5 %4) des
 cotisations à verser à la caisse de compensation est perçue des
 employeurs, des personnes exerçant une activité lucrative et des
 personnes sans activité lucrative.
+2
+
+Les employeurs paient une contribution aux frais d'administration de
+2,3 % s'ils utilisent la plate-forme informatique sécurisée de la caisse de
+compensation pour déposer leur déclaration de salaires selon le standard
+agréé ou pour encoder leur déclaration de salaires.14)
 Art. 14 1 Les employeurs qui versent chaque année, au titre des salaires
 soumis à cotisation, une somme de 600 000 francs et plus paient, avec
 l'autorisation de la Caisse cantonale de compensation, une contribution
@@ -253,15 +259,19 @@ aux frais d'administration de 1,5 %4) du montant total des cotisations qu'ils
 doivent décompter avec la caisse de compensation.
 1bis
 
-Les employeurs visés à l'alinéa 1, qui remettent à la caisse de
-compensation des listes de salaires complètes sur des supports
-magnétiques qu'elle a préalablement agréés, paient une contribution aux
-frais d'administration de 1,0 %.5)
+Les employeurs visés à l'alinéa 1 paient une contribution aux frais
+d'administration de 1,3 % s'ils utilisent la plate-forme informatique
+sécurisée de la caisse de compensation pour déposer leur déclaration de
+salaires selon le standard agréé ou pour encoder leur déclaration de
+salaires.5)15)
 1ter
 
-Les employeurs visés à l'alinéa 1bis, qui versent chaque année au titre
-des salaires soumis à cotisation une somme de cent millions de francs et
-plus, paient une contribution aux frais d'administration de 0,8 %.6)
+Les employeurs visés à l'alinéa 1, qui versent chaque année, au titre
+des salaires soumis à cotisation, une somme de cinq millions de francs et
+plus, paient une contribution aux frais d'administration de 1 % s'ils
+utilisent la plate-forme informatique sécurisée de la caisse de
+compensation pour déposer leur déclaration de salaires selon le standard
+agréé.6)15)
 2
 
 L'autorisation d'appliquer le taux des frais prévu à l'alinéa 1 n'est
@@ -271,6 +281,11 @@ individuels de salaire (carte de salaire, feuille personnelle) pour tous ses
 employés où toutes les prestations entrant dans le salaire déterminant
 sont déclarées. En outre, la condition supplémentaire de l'alinéa 3 doit
 être remplie.
+
+6
+
+831.101
+
 3
 
 L'employeur est tenu de présenter sur la formule officielle, à la fin de
@@ -283,10 +298,6 @@ approximativement aux montants mensuels dus par l'exploitation.
 Art. 15 1 Il n'est pas prélevé de contributions aux frais d'administration
 chez les personnes sans revenu dont la cotisation est versée par l'autorité
 d'assistance.
-
-6
-
-831.101
 2
 
 Il en est de même des cotisations mises à la charge des communes, en
@@ -313,6 +324,10 @@ allocation variable.
 
 La quote-part de base est constituée par une allocation égale pour
 toutes les agences.
+
+7
+
+831.101
 3
 
 L'allocation variable est répartie en parts attribuées aux communes
@@ -327,11 +342,6 @@ fixe pour l'agence en cause une allocation supplémentaire.
 Ces allocations supplémentaires sont déduites en premier lieu des
 sommes totales disponibles pour les allocations aux frais d'administration
 selon l'article 19 de la présente ordonnance.
-
-7
-
-831.101
-
 Art. 21 Le Gouvernement se réserve la faculté de réduire, sur
 proposition du Département de la Santé et des Affaires sociales7), les
 allocations aux frais d'administration prévues aux articles 18 à 20 de la
@@ -359,6 +369,11 @@ revision appropriée.
 
 Les prescriptions fédérales en vigueur s'appliquent à la manière
 d'opérer la revision.
+
+8
+
+831.101
+
 Art. 23 1 La Caisse cantonale de compensation est chargée du contrôle
 de l'organisation et de l'administration des agences communales AVS,
 pour autant qu'il ne s'agisse pas d'agences soumises à la revision prévue
@@ -372,11 +387,6 @@ contrôle par un de ses employés qualifiés pour ce travail.
 Le contrôle a lieu sur place au moins tous les deux ans. Le résultat en
 est consigné dans un rapport adressé au Département de la Santé et des
 Affaires sociales7) et au conseil communal à l'intention du préposé.
-
-8
-
-831.101
-
 4
 
 Le contrôle de la Caisse cantonale de compensation concerne en
@@ -394,7 +404,8 @@ l'assurance-vieillesse et survivants.
 L'exécution de ce contrôle a lieu selon les prescriptions fédérales en
 vigueur.
 Art. 25 Le Département de la Santé et des Affaires sociales7) fixe,
-d'entente avec le Département des Finances7), les honoraires de l'office
+)
+d'entente avec le Département des Finances7 , les honoraires de l'office
 de revision pour les travaux de revision et les contrôles des employeurs
 selon les articles 22 et 24 de la présente ordonnance. Ces honoraires
 sont supportés par la Caisse cantonale de compensation et payés par
@@ -402,16 +413,16 @@ elle.
 Art. 26 Les contrôles effectués en vertu des articles 22 et 23 de la
 présente ordonnance ne libèrent pas les autorités communales de leur
 obligation de surveillance à l'égard de l'agence communale AVS.
-SECTION 5 : Dispositions transitoire et finale12)
-Art. 26a13) En cas de fusion de communes, la quote-part de base au
-sens de l'article 19, alinéa 2, est allouée durant les quatre années qui
-suivent l'entrée en vigueur de la présente modification pour chacune des
-anciennes communes rattachées à la nouvelle entité.
 
 9
 
 831.101
 
+SECTION 5 : Dispositions transitoire et finale12)
+Art. 26a13) En cas de fusion de communes, la quote-part de base au
+sens de l'article 19, alinéa 2, est allouée durant les quatre années qui
+suivent l'entrée en vigueur de la présente modification pour chacune des
+anciennes communes rattachées à la nouvelle entité.
 Art. 27 Le Gouvernement fixe la date de l'entrée en vigueur9) de la
 présente ordonnance.
 Delémont, le 6 décembre 1978
@@ -421,21 +432,39 @@ DE LA REPUBLIQUE ET CANTON DU JURA
 Le président : François Lachat
 Le secrétaire général : Joseph Boinay
 
+Dispositions finales de la modification du 16 août 2011
+1
+
+La présente modification entre en vigueur le 1er janvier 2012.
+
+2
+
+Elle est applicable aux contributions aux frais d'administration perçues
+dès l'exercice 2011.
+
 1)
+2)
+3)
+4)
+
+5)
 
 RSJU 101
 RSJU 831.10
-3)
 RS 836.1
-4)
 Nouvelle teneur selon le ch. I de l'ordonnance du 4 décembre 1990 , en vigueur
 depuis le 1er janvier 1991. La modification est applicable aux contributions aux frais
 d'administration perçues dès l'exercice 1991
-5)
 Introduit par le ch. I de l'ordonnance du 4 décembre 1990, en vigueur depuis le 1er
 janvier 1991. La modification est applicable aux contributions aux frais
 d'administration perçues dès l'exercice 1991
+
+10
+
+831.101
+
 6)
+
 Introduit par le ch. I de l'ordonnance du 17 janvier 1996. En vigueur depuis le 1er
 janvier 1996, cette modification déploie ses effets pour les années 1996, 1997, 1998
 et 1999; elle est applicable aux contributions aux frais d'administration perçues dès
@@ -459,6 +488,15 @@ vigueur depuis le 1er janvier 2009
 13)
 Introduit par le ch. l de l'ordonnance du 18 novembre 2008, en vigueur depuis le 1er
 janvier 2009
-2)
+14)
+Introduit par le ch. l de l'ordonnance du 16 août 2011, en vigueur depuis le 1er janvier
+2012
+15)
+Nouvelle teneur selon le ch. l de l'ordonnance du 16 août 2012, en vigueur depuis le
+1er janvier 2012
 
-10
+11
+
+831.101
+
+12
