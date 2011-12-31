@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/236_236_236"
 title: "Verordnung vom 8. Dezember 1997 über die Lebensmittelkontrolle in der Armee (VLKA)"
 short: "VLKA"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/236_236_236/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-236_236_236-20080101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/236_236_236/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-236_236_236-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 817.45
 
 (VLKA)
-vom 8. Dezember 1997 (Stand am 1. Januar 2008)
+vom 8. Dezember 1997 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 35 und 37 des Lebensmittelgesetzes vom 9. Oktober 19921
@@ -26,8 +26,9 @@ Art. 1
 
 Amtliche Lebensmittelkontrolle
 
-Für die amtliche Lebensmittelkontrolle in ortsfesten Anlagen, insbesondere in
-Kasernen, Truppenunterkünften und an anderen von der Armee genutzten Standorten mit dauerhaft eingerichteten Küchen, sowie in Lagerräumen der Militärverwaltung sind die kantonalen Vollzugsbehörden zuständig.
+Für die amtliche Lebensmittelkontrolle in ortsfesten Anlagen, insbesondere in Kasernen, Truppenunterkünften und an anderen von der Armee genutzten Standorten
+mit dauerhaft eingerichteten Küchen, sowie in Lagerräumen der Militärverwaltung
+sind die kantonalen Vollzugsbehörden zuständig.
 Art. 2
 
 Kontrolle bei Schlachtungen
@@ -37,28 +38,28 @@ Kontrolle bei Schlachtungen
 Metzgerzug eingesetzt, kann die zuständige kantonale Behörde die Verantwortung
 für die Schlachttier- und Fleischuntersuchung für die Dauer des Truppeneinsatzes
 oder Teilen davon dem Veterinäroffizier übertragen.
-2 ...2
-3 Der Veterinäroffizier muss in jedem Fall die Anforderungen Verordnung vom
+2 …2
+3 Der Veterinäroffizier muss in jedem Fall die Anforderungen der Verordnung vom
 
-24. Januar 20073 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärdienst erfüllen oder sich über die erforderlichen Fachkenntnisse
+16. November 20113 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen erfüllen oder sich über die erforderlichen Fachkenntnisse
 ausweisen können.4
-4 ...5
+4 …5
 
 AS 1998 236
 1
 SR 817.0
 2
 Aufgehoben durch Anhang Ziff. II 2 der V vom 23. Nov. 2005 über das Schlachten und
-die Fleischkontrolle, mit Wirkung seit 1. Jan. 2006 (SR 817.190).
+die Fleischkontrolle, mit Wirkung seit 1. Jan. 2006 (AS 2005 5493).
 3
 SR 916.402
 4
-Fassung gemäss Anhang 2 Ziff. 4 der V vom 24. Jan. 2007 über die Aus-, Weiter- und
-Fortbildung der Personen im öffentlichen Veterinärdienst, in Kraft seit 1. April 2007
-(SR 916.402).
+Fassung gemäss Anhang 2 Ziff. II 5 der V vom 16. Nov. 2011 über die Aus-, Weiter- und
+Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012
+(AS 2011 5803).
 5
 Aufgehoben durch Anhang Ziff. II 2 der V vom 23. Nov. 2005 über das Schlachten und
-die Fleischkontrolle, mit Wirkung seit 1. Jan. 2006 (SR 817.190).
+die Fleischkontrolle, mit Wirkung seit 1. Jan. 2006 (AS 2005 5493).
 
 1
 

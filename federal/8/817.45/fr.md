@@ -5,16 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/236_236_236"
 title: "Ordonnance du 8 décembre 1997 concernant le contrôle des denrées alimentaires à l'armée (OCDA)"
 short: "OCDA"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/236_236_236/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-236_236_236-20080101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/236_236_236/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-236_236_236-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-817.45
 Ordonnance
-concernant le contrôle des denrées alimentaires à l’armée
+concernant le contrôle des denrées
+alimentaires à l’armée
+
+817.45
+
 (OCDA)
-du 8 décembre 1997 (Etat le 1er janvier 2008)
+du 8 décembre 1997 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 35 et 37 de la loi du 9 octobre 1992 sur les denrées alimentaires (LDAl)1,
@@ -37,9 +40,8 @@ l’art. 16, al. 1, LDAl, l’autorité cantonale compétente peut déléguer à
 vétérinaire la responsabilité du contrôle des animaux avant et après l’abattage pour
 une partie ou toute la durée de l’engagement de la troupe.
 2 ...2
-3 L’officier vétérinaire doit remplir les exigences de l’ordonnance du 24 janvier
-
-2007 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le Service vétérinaire public3 ou pouvoir démontrer qu’il possède les connaissances techniques nécessaires.4
+3 L’officier vétérinaire doit remplir les exigences de l’ordonnance du 16 novembre
+2011 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le secteur vétérinaire public3 ou pouvoir démontrer qu’il possède les connaissances techniques nécessaires.4
 4 ...5
 
 Art. 3
@@ -53,23 +55,21 @@ RO 1998 236
 RS 817.0
 2
 Abrogé par le ch. II 2 de l’annexe à l’O du 23 nov. 2005 concernant l’abattage d’animaux
-et le contrôle des viandes, avec effet au 1er janv. 2006 (RS 817.190).
+et le contrôle des viandes, avec effet au 1er janv. 2006 (RO 2005 5493).
 3
 RS 916.402
 4
-Nouvelle teneur selon le ch. 4 de l’annexe 2 à l’O du 24 janv. 2007 concernant la
-formation de base, la formation qualifiante et la formation continue des personnes
-travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007
-(RS 916.402).
+Nouvelle teneur selon le ch. II 5 de l’O du 16 nov. 2011 (Formation des personnes travaillant dans le secteur vétérinaire public), en vigueur depuis le 1er janv. 2012
+(RO 2011 5803).
 5
 Abrogé par le ch. II 2 de l’annexe à l’O du 23 nov. 2005 concernant l’abattage d’animaux
-et le contrôle des viandes, avec effet au 1er janv. 2006 (RS 817.190).
+et le contrôle des viandes, avec effet au 1er janv. 2006 (RO 2005 5493).
 
 1
 
 817.45
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et objets usuels
 
 2 Le Département fédéral de la défense, de la protection de la population et des
 
@@ -176,4 +176,4 @@ fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 4
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et objets usuels

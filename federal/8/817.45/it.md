@@ -4,8 +4,8 @@ sr: "817.45"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/236_236_236"
 title: "Ordinanza dell'8 dicembre 1997 sul controllo delle derrate alimentari nell'esercito (OCDAE)"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/236_236_236/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-236_236_236-20080101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/236_236_236/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-236_236_236-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul controllo delle derrate alimentari nell’esercito
 817.45
 
 (OCDAE)
-dell’8 dicembre 1997 (Stato 1° gennaio 2008)
+dell’8 dicembre 1997 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 35 e 37 della legge sulle derrate alimentari del 9 ottobre 19921
@@ -41,9 +41,7 @@ dell’impiego di truppa o di parti di quest’ultimo, all’ufficiale veterinar
 2 ...2
 3 L’ufficiale veterinario deve in ogni caso soddisfare le esigenze dell’ordinanza del
 
-24 gennaio 20073 concernente la formazione, il perfezionamento e l’aggiornamento
-delle persone impiegate nel Servizio veterinario pubblico oppure poter dimostrare di
-possedere le conoscenze tecniche richieste.4
+16 novembre 20113 concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario pubblico oppure poter dimostrare di possedere le conoscenze tecniche richieste.4
 4 ...5
 
 RU 1998 236
@@ -51,16 +49,16 @@ RU 1998 236
 RS 817.0
 2
 Abrogato dal n. II 2 dell’all. all’O del 23 nov. 2005 concernente la macellazione e il
-controllo delle carni, con effetto dal 1° gen. 2006 (RS 817.190).
+controllo delle carni, con effetto dal 1° gen. 2006 (RU 2005 5493).
 3
 RS 916.402
 4
-Nuovo testo giusta il n. 4 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
-il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
-pubblico, in vigore dal 1° apr. 2007 (RS 916.402).
+Nuovo testo giusta il n. II 5 dell’all. 2 all’O del 16 nov. 2011 concernente la formazione,
+il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario
+pubblico, in vigore dal 1° gen. 2012 (RU 2011 5803)
 5
 Abrogato dal n. II 2 dell’all. all’O del 23 nov. 2005 concernente la macellazione e il
-controllo delle carni, con effetto dal 1° gen. 2006 (RS 817.190).
+controllo delle carni, con effetto dal 1° gen. 2006 (RU 2005 5493).
 
 1
 
