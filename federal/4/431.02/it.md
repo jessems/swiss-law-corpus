@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/619"
 title: "Legge federale del 23 giugno 2006 sull'armonizzazione dei registri degli abitanti e di altri registri ufficiali di persone (Legge sull'armonizzazione dei registri, LArRa)"
 short: "LArRa"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/619/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-619-20080101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/619/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-619-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e di altri registri ufficiali di persone
 431.02
 
 (Legge sull’armonizzazione dei registri, LArRa)
-del 23 giugno 2006 (Stato 1° gennaio 2008)
+del 23 giugno 2006 (Stato 1° gennaio 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 38 capoverso 1, 39 capoverso 1, 40 capoverso 2, 65 capoverso 2,
@@ -101,7 +101,11 @@ all’estero (VERA);
 
 e.
 
-il registro centrale degli assicurati, il registro centrale delle rendite e il registro delle prestazioni in natura dell’Ufficio centrale di compensazione.
+il registro centrale degli assicurati, il registro centrale delle rendite e il registro delle prestazioni in natura dell’Ufficio centrale di compensazione;
+
+f.3
+
+il registro delle prestazioni complementari dell’Ufficio centrale di compensazione.
 
 2 La presente legge si applica inoltre:
 
@@ -118,6 +122,8 @@ Art. 3
 Definizioni
 
 Nella presente legge, le seguenti espressioni significano:
+
+3
 
 2
 
@@ -166,15 +172,18 @@ h.
 
 nomenclatura: sistema di classificazione e rappresentazione delle specificità;
 
-i.
-
-lista di codici: raccolta di codici che serve a tradurre in valori numerici elaborabili nei sistemi informatici le specificità espresse sotto forma di testo.
+Introdotta dal n. 1 dell’all. alla LF del 17 giu. 2011 (Miglioramento dell'esecuzione),
+in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 
 Armonizzazione dei registri degli abitanti e di altri registri ufficiali di persone
 
-Art. 4
+i.
 
 431.02
+
+lista di codici: raccolta di codici che serve a tradurre in valori numerici elaborabili nei sistemi informatici le specificità espresse sotto forma di testo.
+
+Art. 4
 
 Compito dell’Ufficio federale
 
@@ -182,7 +191,7 @@ Compito dell’Ufficio federale
 
 coli 6 lettere b-t, 7 e 13 capoverso 2, nonché le specificità, le nomenclature e le liste
 di codici corrispondenti. L’iscrizione a registro di dati dello stato civile avviene
-conformemente agli articoli 39–49 del Codice civile3.
+conformemente agli articoli 39–49 del Codice civile4.
 2 Nell’elaborare
 
 le definizioni, l’Ufficio federale tiene conto dei requisiti e dei
@@ -210,13 +219,13 @@ Contenuto minimo
 Per ogni persona residente o dimorante, i registri degli abitanti contengono almeno i
 dati sui seguenti identificatori e caratteristiche:
 
-3
 4
+5
 
 a.
 
 numero di assicurazione secondo l’articolo 50c della legge federale del
-20 dicembre 19464 sull’assicurazione per la vecchiaia e per i superstiti
+20 dicembre 19465 sull’assicurazione per la vecchiaia e per i superstiti
 (LAVS);
 
 b.
@@ -240,6 +249,14 @@ cognome ufficiale e gli altri cognomi attestati nei registri dello stato civile;
 f.
 
 tutti i nomi nell’ordine corretto;
+RS 210
+RS 831.10
+
+3
+
+431.02
+
+Statistica
 
 g.
 
@@ -252,14 +269,6 @@ data di nascita e luogo di nascita;
 i.
 
 per gli Svizzeri, luogo di origine;
-RS 210
-RS 831.10
-
-3
-
-431.02
-
-Statistica
 
 j.
 
@@ -338,18 +347,19 @@ abitazioni sono gestiti nel REA come numero cantonale o comunale dell’abitazio
 
 Cantoni possono emanare altre norme per assicurare la determinazione e
 l’aggiornamento dell’identificatore dell’abitazione.
-Art. 9
 
-Servizio ufficiale competente
-
-I Cantoni designano un servizio ufficiale competente per il coordinamento, la realizzazione e il controllo della qualità dell’armonizzazione.
 4
 
 Armonizzazione dei registri degli abitanti e di altri registri ufficiali di persone
 
-Art. 10
+Art. 9
 
 431.02
+
+Servizio ufficiale competente
+
+I Cantoni designano un servizio ufficiale competente per il coordinamento, la realizzazione e il controllo della qualità dell’armonizzazione.
+Art. 10
 
 Scambio di dati in caso di trasloco
 
@@ -358,7 +368,7 @@ Scambio di dati in caso di trasloco
 abitanti, i dati di cui all’articolo 6 siano scambiati tra i registri degli abitanti.
 2 Lo scambio ha luogo per via elettronica e in forma criptata. Il criptaggio avviene
 
-conformemente alla legge del 19 dicembre 20035 sulla firma elettronica. Il Consiglio
+conformemente alla legge del 19 dicembre 20036 sulla firma elettronica. Il Consiglio
 federale stabilisce le modalità dello scambio dei dati e le interfacce.
 3 La Confederazione mette a disposizione dei servizi ufficiali e delle autorità compe-
 
@@ -404,15 +414,9 @@ gli alloggiatori, sulle persone che abitano nella loro economia domestica.
 adempiuto, la Posta comunica gratuitamente ai servizi ufficiali competenti per la
 tenuta dei registri degli abitanti i recapiti degli abitanti.
 
-Sezione 3: Registri federali e cantonali
-Art. 13
-1 Gli organi che tengono i registri di cui all’articolo 2 capoverso 1 lettere a–d gestiscono il numero di assicurato conformemente all’articolo 50c LAVS6.
-
-5
 6
 
 RS 943.03
-RS 831.10
 
 5
 
@@ -420,6 +424,9 @@ RS 831.10
 
 Statistica
 
+Sezione 3: Registri federali e cantonali
+Art. 13
+1 Gli organi che tengono i registri di cui all’articolo 2 capoverso 1 lettere a–d gestiscono il numero di assicurato conformemente all’articolo 50c LAVS7.
 2 La gestione di altre caratteristiche è retta dalle disposizioni federali determinanti,
 nonché dai requisiti del catalogo di cui all’articolo 4 capoverso 4, a condizione che
 la caratteristica figuri nel catalogo.
@@ -443,7 +450,7 @@ espressamente l’utilizzazione per scopi statistici. Il Consiglio federale stab
 dati necessari.
 3 I dati sono trasmessi mediante supporto elettronico o in forma elettronica. Nel
 
-secondo caso, i dati devono essere criptati conformemente alla legge del 19 dicembre 20037 sulla firma elettronica.
+secondo caso, i dati devono essere criptati conformemente alla legge del 19 dicembre 20038 sulla firma elettronica.
 4 L’Ufficio federale disciplina, in collaborazione con i Cantoni, le condizioni tecni-
 
 che generali della consegna dei dati, nonché la realizzazione delle interfacce.
@@ -459,7 +466,19 @@ Approntamento dei dati per scopi statistici da parte di organi federali
 disposizione dell’Ufficio federale.
 2 Il Consiglio federale stabilisce i dati necessari.
 
+7
+8
+
+6
+
+RS 831.10
+RS 943.03
+
+Armonizzazione dei registri degli abitanti e di altri registri ufficiali di persone
+
 Art. 16
+
+431.02
 
 Utilizzazione dei dati da parte dell’Ufficio federale
 per scopi di statistica, ricerca e pianificazione
@@ -471,17 +490,6 @@ che.
 3 L’Ufficio federale può utilizzare i dati di cui all’articolo 6 lettere a–h, j, k e m
 
 quale elenco di indirizzi per l’esecuzione di rilevazioni statistiche.
-
-7
-
-6
-
-RS 943.03
-
-Armonizzazione dei registri degli abitanti e di altri registri ufficiali di persone
-
-431.02
-
 4 Per adempiere i suoi compiti statistici, l’Ufficio federale può collegare e conserva-
 
 re durevolmente i dati, senza denominazioni personali, con quelli del REA e del
@@ -525,6 +533,13 @@ Termini per l’armonizzazione
 1 Il Consiglio federale stabilisce i termini per l’armonizzazione tenendo conto delle
 
 esigenze legate al censimento della popolazione del 2010.
+
+7
+
+431.02
+
+Statistica
+
 2 Esso può protrarre oltre il censimento del 2010 i termini per l’introduzione delle
 
 caratteristiche di cui all’articolo 6 lettere a e d nei registri degli abitanti e incaricare
@@ -534,13 +549,7 @@ Art. 20
 Disposizioni d’esecuzione
 
 Il Consiglio federale emana le disposizioni d’esecuzione.
-
-7
-
-431.02
 Art. 21
-
-Statistica
 
 Disposizioni d’esecuzione cantonali
 
@@ -563,62 +572,34 @@ Referendum ed entrata in vigore
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
 Data dell’entrata in vigore:
-art. 1 a 5, 6, lett. b a u, 7 a 12, 13 cpv. 2 e 3, art. 14 a 23 e all. n. 4: 1° novembre 20068
-art. 6 lett. a, 13 cpv. 1 e all. n. 1 a 3: 1° gennaio 20089
+art. 1 a 5, 6, lett. b a u, 7 a 12, 13 cpv. 2 e 3, art. 14 a 23 e all. n. 4: 1° novembre 20069
+art. 6 lett. a, 13 cpv. 1 e all. n. 1 a 3: 1° gennaio 200810
 
-8
 9
+10
 
 8
 
-DCF del 18 ott. 2006 (RU 2006 4172).
+DCF del 18 ott. 2006
 O del 21 nov. 2007 (RU 2007 6717).
-
-431.02
 
 Armonizzazione dei registri degli abitanti e di altri registri ufficiali di persone
 
+431.02
 Allegato
 (art. 22)
 
 Modifica del diritto vigente
 Le leggi federali qui appresso sono modificate come segue:
+...11
 
-1. Legge federale del 20 giugno 200310 sul sistema d’informazione
-per il settore degli stranieri e dell’asilo
-Art. 3 cpv. 5
-...
-
-2. Codice civile11
-Art. 48 cpv. 2
-...
-
-3. Legge federale del 24 marzo 200012 sul trattamento di dati personali
-in seno al Dipartimento federale degli affari esteri
-Art. 4 cpv. 2bis
-...
-Art. 5 cpv. 6
-...
-
-4. Legge del 9 ottobre 199213 sulla statistica federale
-Art. 14a
-...
-
-10
 11
-12
-13
 
-RS 142.51. La modifica qui appresso é inserita nella LF menzionata.
-RS 210. La modifica qui appresso é inserita nel Codice menzionato.
-RS 235.2. Le modifiche qui appresso sono inserite nella LF menzionata.
-RS 431.01. Le modifiche qui appresso sono inserite nella L menzionata.
+La mod. può essere consultata alla RU 2006 4165.
 
 9
 
 431.02
-Art. 15 cpv. 4
-...
 
 10
 

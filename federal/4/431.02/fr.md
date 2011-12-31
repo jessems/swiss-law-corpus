@@ -5,19 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/619"
 title: "Loi fédérale du 23 juin 2006 sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes (Loi sur l'harmonisation de registres, LHR)"
 short: "LHR"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/619/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-619-20080101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/619/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-619-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Loi fédérale
 sur l’harmonisation des registres des habitants
-et d’autres registres officiels de personnes∗
+et d’autres registres officiels de personnes
 
 431.02
 
 (Loi sur l’harmonisation de registres, LHR)
-du 23 juin 2006 (Etat le 1er janvier 2008)
+du 23 juin 2006 (Etat le 1er janvier 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 38, al. 1, 39, al. 1, 40, al. 2, 65, al. 2, 121, al. 1 et 122, al. 1,
@@ -74,7 +74,7 @@ le registre informatisé de l’état civil (Infostar), tenu par les cantons et 
 
 b.3 le système d’information central sur la migration (SYMIC) de l’Office fédéral des migrations;
 RO 2006 4165
-∗
+
 Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 1
 RS 101
@@ -102,7 +102,11 @@ réseau des Suisses de l’étranger (VERA) du Département fédéral des affair
 
 e.
 
-le registre central des assurés, le registre central des rentes et le registre central des prestations en nature de la Centrale de compensation.
+le registre central des assurés, le registre central des rentes et le registre central des prestations en nature de la Centrale de compensation;
+
+f.4
+
+le registre des prestations complémentaires de la Centrale de compensation.
 
 2 Elle s’applique également aux registres suivants:
 
@@ -120,6 +124,8 @@ Art. 3
 Définitions
 
 Au sens de la présente loi, on entend par:
+
+4
 
 2
 
@@ -164,6 +170,13 @@ g.
 
 modalité: valeur concrète que peut prendre un caractère;
 
+Introduite par le ch. 1 de l’annexe à la LF du 17 juin 2011 (Amélioration de la mise en
+oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
+
+Harmonisation de registres
+
+431.02
+
 h.
 
 nomenclature: système de classification et de présentation de modalités;
@@ -173,18 +186,14 @@ i.
 liste de codes: ensemble de codes qui permet d’attribuer aux modalités des
 valeurs chiffrées pouvant être traitées de manière informatisée.
 
-Harmonisation de registres
-
 Art. 4
-
-431.02
 
 Tâche de l’office
 
 1 L’office définit les identificateurs et les caractères mentionnés aux art. 6, let. b à t,
 
 7 et 13, al. 2, ainsi que les modalités, les nomenclatures et les listes de codes correspondantes. Les données relatives à l’état civil des personnes sont inscrites dans les
-registres conformément aux art. 39 à 49 du code civil4.
+registres conformément aux art. 39 à 49 du code civil5.
 2 En élaborant les normes, l’office tient compte des exigences et des besoins des
 
 cantons, des communes et des services fédéraux qui tiennent ou utilisent les registres
@@ -212,13 +221,13 @@ Contenu minimal
 Les registres des habitants contiennent au minimum, pour chaque personne établie
 ou en séjour, les données relatives aux identificateurs et aux caractères suivants:
 
-4
 5
+6
 
 a.
 
 numéro d’assuré au sens de l’art. 50c de la loi fédérale du 20 décembre 1946
-sur l’assurance-vieillesse et survivants (LAVS)5;
+sur l’assurance-vieillesse et survivants (LAVS)6;
 
 b.
 
@@ -241,6 +250,15 @@ f.
 
 totalité des prénoms cités dans l’ordre exact;
 
+RS 210
+RS 831.10
+
+3
+
+431.02
+
+Statistique
+
 g.
 
 adresse et adresse postale, y compris le numéro postal d’acheminement et le
@@ -253,15 +271,6 @@ date de naissance et lieu de naissance;
 i.
 
 lieux d’origine, si la personne est de nationalité suisse;
-
-RS 210
-RS 831.10
-
-3
-
-431.02
-
-Statistique
 
 j.
 
@@ -333,20 +342,20 @@ RegBL comme numéros de logement attribués par le canton ou la commune.
 4 Les cantons peuvent édicter d’autres dispositions pour garantir que l’identificateur
 
 du logement soit déterminé et mis à jour.
-Art. 9
-
-Service compétent
-
-Les cantons désignent un service chargé de coordonner et d’appliquer les mesures
-d’harmonisation et de procéder aux contrôles de qualité s’y rapportant.
 
 4
 
 Harmonisation de registres
 
-Art. 10
+Art. 9
 
 431.02
+
+Service compétent
+
+Les cantons désignent un service chargé de coordonner et d’appliquer les mesures
+d’harmonisation et de procéder aux contrôles de qualité s’y rapportant.
+Art. 10
 
 Echange de données en cas de déménagement
 
@@ -356,7 +365,7 @@ l’arrivée d’habitants, les données énumérées à l’art. 6 soient écha
 services du contrôle des habitants.
 2 L’échange se fait sous forme cryptée par voie électronique. Le cryptage est effec-
 
-tué conformément à la loi du 19 décembre 2003 sur la signature électronique6. Le
+tué conformément à la loi du 19 décembre 2003 sur la signature électronique7. Le
 Conseil fédéral détermine les modalités de l’échange des données et les interfaces.
 3 Pour l’échange des données, la Confédération met une plateforme informatique et
 
@@ -403,7 +412,7 @@ les logeurs, pour les personnes habitant dans leur ménage.
 font la demande les adresses postales des personnes qui ne s’acquittent pas de leur
 obligation au sens de l’art. 11.
 
-6
+7
 
 RS 943.03
 
@@ -420,7 +429,7 @@ Registres fédéraux et cantonaux
 Art. 13
 1 Les services qui tiennent les registres visés à l’art. 2, al 1, let. a à d, gèrent le numé-
 
-ro d’assuré au sens de l’art. 50c de la LAVS7.
+ro d’assuré au sens de l’art. 50c de la LAVS8.
 2 Les autres caractères sont gérés selon les dispositions fédérales déterminantes et les
 
 exigences du catalogue visé à l’art. 4, al. 4, pour autant que ces caractères figurent
@@ -446,7 +455,7 @@ données nécessaires.
 3 Les données sont fournies sur support électronique ou par voie électronique. Dans
 
 ce dernier cas, les données sont cryptées conformément à la loi du 19 décembre
-2003 sur la signature électronique8.
+2003 sur la signature électronique9.
 4 L’office règle, en collaboration avec les cantons, les conditions techniques de la
 
 fourniture des données ainsi que la mise en place des interfaces.
@@ -463,8 +472,8 @@ fédéraux
 disposition de l’office.
 2 Le Conseil fédéral détermine les données nécessaires.
 
-7
 8
+9
 
 6
 
@@ -576,15 +585,15 @@ Référendum et entrée en vigueur
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
 Date de l’entrée en vigueur:
-art. 1 à 5, 6, let. b à u, 7 à 12, 13, al. 2 et 3, art. 14 à 23 et annexe ch. 4: 1er novembre 20069
-art. 6, let. a, 13, al. 1 et annexe ch. 1 à 3: 1er janvier 200810
+art. 1 à 5, 6, let. b à u, 7 à 12, 13, al. 2 et 3, art. 14 à 23 et annexe ch. 4: 1er novembre 200610
+art. 6, let. a, 13, al. 1 et annexe ch. 1 à 3: 1er janvier 200811
 
-9
 10
+11
 
 8
 
-ACF du 18 oct. 2006 (RO 2006 4172)
+ACF du 18 oct. 2006
 O du 21 nov. 2007 (RO 2007 6717)
 
 Harmonisation de registres
@@ -595,45 +604,16 @@ Annexe
 
 Modification du droit en vigueur
 Les lois fédérales mentionnées ci-après sont modifiées comme suit:
+...12
 
-1. Loi fédérale du 20 juin 2003 sur le système d’information commun
-aux domaines des étrangers et de l’asile11
-Art. 3, al. 5
-5 ...
-
-2. Code civil12
-Art. 48, al. 2
-2 ...
-
-3. Loi fédérale du 24 mars 2000 sur le traitement des données
-personnelles au Département fédéral des affaires étrangères13
-Art. 4, al. 2bis
-...
-Art. 5, al. 6
-...
-
-11
 12
-13
 
-RS 142.51. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 210. La modification mentionnée ci-dessous est insérée dans ledit code.
-RS 235.2. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+Les mod. peuvent être consultées au RO 2006 4165.
 
 9
 
 431.02
 
-Statistique
-
-4. Loi du 9 octobre 1992 sur la statistique fédérale14
-Art. 14a
-...
-Art. 15, al. 4
-...
-
-14
-
 10
 
-RS 431.01. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+Statistique
