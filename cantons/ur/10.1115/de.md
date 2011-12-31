@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.1115"
 title: "VERORDNUNG zum Schulgesetz"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/88805/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/88807/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17957"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 10.1115
 VERORDNUNG
 zum Schulgesetz (Schulverordnung)
-(vom 22. April 1998 1 ; Stand am 1. August 2010)
+(vom 22. April 1998 1 ; Stand am 1. Januar 2012)
 
 Der Landrat des Kantons Uri,
 gestützt auf Artikel 72 des Schulgesetzes vom 2. März 1997 2 und Artikel 90
@@ -467,10 +467,130 @@ Gewinne aus dem Lehrmittelverlag sind ausschliesslich im Interesse der offiziell
 diese Aufgabe.
 6. Kapitel:
 
-SCHULDIENSTE, AUSBILDUNGSERLEICHTERUNG,
-SCHULANLAGEN UND MUSIKUNTERRICHT
+SCHULMEDIZINISCHER DIENST 13
 
-Artikel 29 13
+Artikel 29
+
+Grundsatz
+
+1 Die Erhaltung und Förderung der Gesundheit der Schülerinnen und Schü-
+
+ler ist in erster Linie eine Aufgabe der Eltern.
+Schulmedizinische Dienst umfasst die Bereiche Schularzt und
+Schulzahnarzt.
+3 Der Schulmedizinische Dienst untersteht der Aufsicht durch die Kantonsärztin oder den Kantonsarzt und durch die Kantonszahnärztin oder den Kantonszahnarzt.
+2 Der
+
+Artikel 29a
+
+Ziel und Aufgaben
+
+1 Ziel des Schulmedizinischen Dienstes ist, die physische und psychische
+
+Gesundheit der Schülerinnen und Schüler zu erhalten und zu fördern. Störungen und Krankheiten sollen möglichst frühzeitig erkannt und die Ausbreitung von Krankheiten verhindert werden.
+2 Zu diesem Zweck hat der Schulmedizinische Dienst im Rahmen dieser
+Verordnung:
+a) den Gesundheitszustand der Schülerinnen und Schüler periodisch zu
+überprüfen, indem er obligatorische Untersuchungen durchführt;
+b) den Impfstatus der Schülerinnen und Schüler zu überprüfen und Impfungen durchzuführen;
+c) die Eltern, Schülerinnen und Schüler, Behörden und die Schulleitungen
+in Fragen der Gesundheit zu beraten;
+d) Massnahmen zur Bekämpfung übertragbarer oder anderer epidemiologisch wichtiger Krankheiten im Auftrag der Kantonsärztin oder des Kantonsarztes zu ergreifen;
+___________
+11
+
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+13
+Fassung gemäss LRB vom 26. Januar 2011, in Kraft gesetzt auf den 1. Januar 2012
+(AB vom 4. Februar 2011).
+12
+
+9
+
+10.1115
+e) weitere Aufgaben zu erfüllen, die der Erziehungsrat ihm überträgt.
+Artikel 29b
+
+Umfang
+
+1 Der Schulmedizinische Dienst umfasst die ganze Volksschulzeit.
+2 Schulärztliche Untersuchungen werden während der Volksschulzeit maxi-
+
+mal dreimal durchgeführt.
+3 Die schulzahnärztlichen Untersuchungen werden jährlich durchgeführt.
+
+Artikel 29c
+
+Impfungen
+
+Impfungen durch den Schulmedizinischen Dienst sind freiwillig und dürfen
+nur mit ausdrücklicher Zustimmung der Eltern vorgenommen werden.
+Artikel 29d
+
+Schulausschluss und Schliessung der Schule
+
+1 Schülerinnen und Schüler mit ansteckenden Krankheiten können vorüber-
+
+gehend vom Schulbesuch ausgeschlossen werden.
+Massenerkrankungen kann der Schulrat nach Rücksprache mit der
+Kantonsärztin oder dem Kantonsarzt ganze Klassen oder Schulen schliessen. Der Schulrat kann diese Aufgabe ganz oder teilweise der Schulleitung
+delegieren.
+
+2 Bei
+
+Artikel 29e
+
+Dokumentation der Untersuchung
+
+1 Die untersuchende Ärztin oder der untersuchende Arzt hält jeden Unter-
+
+such im Rahmen des Schulmedizinischen Dienstes im offiziellen Formular
+für den Bereich Schularzt bzw. Schulzahnarzt fest.
+2 Das offizielle Formular nennt die Art und den Zeitpunkt der Untersuchung,
+das Ergebnis und allfällige Behandlungsempfehlungen für die betreffende
+Schülerin oder den betreffenden Schüler.
+3 Haus-, Kinder- oder weitere Spezialärztinnen und -ärzte können Befunde
+in das offizielle Formular eintragen. Die entsprechenden Punkte werden im
+Rahmen der Reihenuntersuchung nicht mehr geprüft.
+4 Das offizielle Formular des Bereichs Schularzt gibt zudem Auskunft über
+den Impfstatus der betroffenen Person.
+5 Die offiziellen Formulare sind vertraulich zu behandeln. Sie dürfen nur
+nach den Regeln des Gesetzes über den Schutz von Personendaten 14 bekannt gegeben werden. Sie werden bei den Eltern aufbewahrt.
+Artikel 29f
+
+Schulmedizinische Kommission
+
+Der Erziehungsrat wählt eine Schulmedizinische Kommission.
+___________
+14
+
+RB 2.2511
+
+10
+
+10.1115
+Artikel 29g
+
+Ausführungsbestimmungen
+
+1 Der Erziehungsrat erlässt die erforderlichen Ausführungsbestimmungen.
+2 Er regelt insbesondere:
+
+a) die Organisation des Schulmedizinischen Dienstes;
+b) die Aufgaben der Schulmedizinischen Kommission;
+c) den Zeitpunkt, Umfang und Inhalt und die Art und Weise der Durchführung der obligatorischen Untersuchungen;
+d) die Entschädigung der Schulärztinnen und -ärzte, Schulzahnärztinnen
+und -ärzte und weiterer Personen.
+Artikel 29h
+
+Kosten
+
+1 Die Gemeinden tragen die Kosten des Schulmedizinischen Dienstes.
+2 Die obligatorischen Untersuchungen sind für die Eltern unentgeltlich, so-
+
+weit sie im Rahmen der vom Erziehungsrat geregelten und vom Schulrat
+bestimmten Art und Weise durchgeführt werden.
 7. Kapitel:
 
 ELTERN, SCHÜLERINNEN UND SCHÜLER
@@ -495,21 +615,11 @@ f) über Schulversuche und Reformen rechtzeitig informiert zu werden;
 g) über Schulausfälle frühzeitig informiert zu werden;
 h) während der obligatorischen Schulzeit in der Regel zumindest zu einer
 Elternzusammenkunft pro Schuljahr eingeladen zu werden;
+i) direkt oder über ihre Vereinigungen zu Rechtserlassen und Entwicklungen im Schulbereich, die für sie von besonderem Interesse sind, angehört zu werden.
 
-___________
 11
 
-Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
-Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
-13
-Aufgehoben durch LRB vom 24. September 2007, in Kraft gesetzt auf den
-1. Januar 2008 (AB vom 5. Oktober 2007).
-12
-
-9
-
 10.1115
-i) direkt oder über ihre Vereinigungen zu Rechtserlassen und Entwicklungen im Schulbereich, die für sie von besonderem Interesse sind, angehört zu werden.
 Artikel 31
 
 Pflichten der Eltern (Art. 47 f. SchG)
@@ -551,11 +661,12 @@ b) aktiv mitzuarbeiten und den Weisungen der Lehrpersonen sowie den
 schulhausinternen Vorschriften nachzukommen;
 c) den Mitschülerinnen und Mitschülern sowie den Lehrpersonen und weiteren im Schulbetrieb tätigen Personen mit Achtung und Wertschätzung
 zu begegnen;
-10
+d) mit fremdem Eigentum sorgfältig umzugehen.
+
+12
 
 10.1115
-d) mit fremdem Eigentum sorgfältig umzugehen.
-Artikel 34 14
+Artikel 34 15
 Artikel 35
 
 Disziplinarmassnahmen (Art. 51 SchG)
@@ -587,17 +698,17 @@ Artikel 36
 Lehrdiplome und Studienabschlüsse (Art. 53 SchG)
 
 Der Erziehungsrat bestimmt, welche Lehrdiplome und Studienabschlüsse
-für den Unterricht an den Kindergärten, den Volksschulen und den Sonderschulen im Kanton anerkannt werden. Er berücksichtigt dabei die Bestimmungen des Schulkonkordates 15 .
+für den Unterricht an den Kindergärten, den Volksschulen und den Sonderschulen im Kanton anerkannt werden. Er berücksichtigt dabei die Bestimmungen des Schulkonkordates 16 .
 
 ___________
-14
+15
 
 Aufgehoben durch LRB vom 24. September 2007, in Kraft gesetzt auf den
 1. Januar 2008 (AB vom 5. Oktober 2007).
-15
+16
 RB 10.1131
 
-11
+13
 
 10.1115
 Artikel 37
@@ -606,11 +717,11 @@ Lehrbewilligung (Art. 53 SchG)
 
 1 Lehrpersonen bedürfen einer kantonalen Lehrbewilligung. Die zuständige
 
-Direktion 16 erteilt sie gestützt auf anerkannte Lehrdiplome und Studienabschlüsse.
-2 Die zuständige Direktion 17 kann Lehrpersonen, die kein anerkanntes Lehrdiplom und keinen anerkannten Studienabschluss haben, in begründeten
+Direktion 17 erteilt sie gestützt auf anerkannte Lehrdiplome und Studienabschlüsse.
+2 Die zuständige Direktion 18 kann Lehrpersonen, die kein anerkanntes Lehrdiplom und keinen anerkannten Studienabschluss haben, in begründeten
 Fällen trotzdem eine befristete Lehrbewilligung ausstellen, sofern die Ausbildung und die persönlichen Eigenschaften der Lehrperson Gewähr bieten
 für eine verantwortbare Schulführung.
-Artikel 38 18
+Artikel 38 19
 
 Wahl und Anstellungsverhältnis (Art. 55 SchG)
 
@@ -618,7 +729,7 @@ Wahl und Anstellungsverhältnis (Art. 55 SchG)
 2 Der Schulrat wählt die Lehrperson.
 3 Das Anstellungsverhältnis der Lehrpersonen richtet sich sinngemäss nach
 
-den Vorschriften der Personalverordnung 19 und deren Ausführungsbestimmungen, soweit die besondere Gesetzgebung oder der Regierungsrat nicht
+den Vorschriften der Personalverordnung 20 und deren Ausführungsbestimmungen, soweit die besondere Gesetzgebung oder der Regierungsrat nicht
 ausdrücklich etwas anderes bestimmt.
 4 Der Regierungsrat regelt die Besoldung für:
 a) Personen, die Schulleitungsaufgaben übernehmen;
@@ -626,37 +737,37 @@ b) Fachlehrpersonen mit besonderer Ausbildung wie Lehrpersonen für Musik, Sport
 c) Lehrpersonen der Sonderschulen und Therapiedienste;
 d) zeitlich befristet angestellte Lehrpersonen an den Volksschulen.
 5 Für die Berechnung der Dienstaltersgeschenke im Sinne von Artikel 49
-der Personalverordnung 20 , sind die als Lehrperson im Kanton Uri geleisteten Dienstjahre zu berücksichtigen.
+der Personalverordnung 21 , sind die als Lehrperson im Kanton Uri geleisteten Dienstjahre zu berücksichtigen.
 6 Der Erziehungsrat kann weitere Vorschriften zur Wahl und Anstellung von
 Lehrpersonen erlassen.
-Artikel 38a 21 Pflichtlektionen
+Artikel 38a 22 Pflichtlektionen
 1 Eine Lektion entspricht einer Zeiteinheit von 45 Minuten pro Woche über
 
 ein ganzes Schuljahr.
 
 ___________
-16
+17
 
 Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
 Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
-18
+19
 Fassung gemäss LRB vom 24. September 2007, in Kraft gesetzt auf den 1. Januar 2008
 (AB vom 5. Oktober 2007).
-19
-RB 2.4211
 20
 RB 2.4211
 21
+RB 2.4211
+22
 Eingefügt durch LRB vom 24. September 2007, in Kraft gesetzt auf den 1. Januar 2008
 (AB vom 5. Oktober 2007).
-17
+18
 
-12
+14
 
 10.1115
 2 Für ein Vollpensum sind pro Schulwoche folgende Lektionen zu leisten:
 
-a) Unterricht im Kindergarten: 26 Lektionen; 22
+a) Unterricht im Kindergarten: 26 Lektionen; 23
 b) Unterricht auf der Primar- und Oberstufe: 29 Lektionen.
 3 Auf der Oberstufe wird für die Funktion als Klassenlehrperson pro Abteilung eine Lektion angerechnet.
 4 Ab dem 55. Altersjahr wird das Pflichtpensum für Lehrpersonen mit einem
@@ -694,12 +805,12 @@ Pflichten der Lehrperson (Art. 52 ff. SchG)
 a) die Schülerinnen und Schüler gemäss den Zielsetzungen des Schulgesetzes auszubilden, zu fördern und zu erziehen;
 b) den Schülerinnen und Schülern sowie allen weiteren im Schulbetrieb tätigen Personen Achtung und Wertschätzung entgegenzubringen;
 ___________
-22
+23
 
 Fassung gemäss LRB vom 3. September 2008, in Kraft gesetzt auf den 1. August 2009
 (AB vom 19. September 2008).
 
-13
+15
 
 10.1115
 c) insbesondere die körperliche, seelische und geistige Integrität der ihr anvertrauten Schülerinnen und Schüler zu respektieren;
@@ -754,16 +865,16 @@ zur Genehmigung vorzulegen.
 und eine Konferenz mit der Lehrerschaft abzuhalten.
 2 Das
 
-14
+16
 
 10.1115
 Artikel 44
 
 Pädagogische Schulleitung (Art. 59 Abs. 1 Bst. c SchG)
 
-1 Der Schulrat wählt eine Schulleitung. 23
-2 Mehrere Gemeinden können gemeinsam eine Schulleitung einsetzen. 24
-25
+1 Der Schulrat wählt eine Schulleitung. 24
+2 Mehrere Gemeinden können gemeinsam eine Schulleitung einsetzen. 25
+26
 
 Übergangsbestimmung
 In Gemeinden mit weniger als neun Schulabteilungen hat der Schulrat die Schulleitung
@@ -787,9 +898,9 @@ Der Regierungsrat erfüllt die Aufgaben, die ihm das Schulgesetz und darauf
 gestützte Erlasse übertragen.
 Artikel 46
 
-Zuständige Direktion 26 (Art. 62 SchG)
+Zuständige Direktion 27 (Art. 62 SchG)
 
-1 Die zuständige Direktion 27 leitet und koordiniert das gesamte Schul- und
+1 Die zuständige Direktion 28 leitet und koordiniert das gesamte Schul- und
 
 Bildungswesen des Kantons.
 2 Sie lädt die Schulpräsidentinnen und Schulpräsidenten jährlich zu einer
@@ -803,22 +914,22 @@ a) Organisation (Art. 63 SchG)
 
 gen den Vorsitz im Erziehungsrat.
 ___________
-23
-
-Fassung gemäss LRB vom 14. Juni 2006, in Kraft gesetzt auf den 1. August 2007
-(AB vom 7. Juli 2006).
 24
+
 Fassung gemäss LRB vom 14. Juni 2006, in Kraft gesetzt auf den 1. August 2007
 (AB vom 7. Juli 2006).
 25
-Eingefügt durch LRB vom 14. Juni 2006, in Kraft gesetzt auf den 1. August 2007
+Fassung gemäss LRB vom 14. Juni 2006, in Kraft gesetzt auf den 1. August 2007
 (AB vom 7. Juli 2006).
 26
-Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+Eingefügt durch LRB vom 14. Juni 2006, in Kraft gesetzt auf den 1. August 2007
+(AB vom 7. Juli 2006).
 27
 Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+28
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
 
-15
+17
 
 10.1115
 2 In dringenden Fällen trifft das Präsidium vorsorgliche Massnahmen. Diese
@@ -847,11 +958,11 @@ zu treffen, die dem Bildungsziel des Schulgesetzes förderlich sind.
 3 Der Erziehungsrat ist befugt, den Schulbehörden und den Lehrpersonen
 allgemeine Weisungen zu erteilen, um einen geordneten Schulbetrieb zu
 gewährleisten.
-Artikel 49 28
+Artikel 49 29
 
 Kantonale Schulaufsicht (Art. 65 SchG)
 
-1 Die zuständige Direktion 29
+1 Die zuständige Direktion 30
 
 beaufsichtigt die Einhaltung der gesetzlichen
 Vorgaben durch die Schulen.
@@ -863,18 +974,18 @@ zu sorgen, dass der Schulrat, die Schulleitung, die kantonale Schulaufsicht
 und die Eltern in geeigneter Form über das Ergebnis der externen Evaluation informiert werden.
 
 ___________
-28
+29
 
 Fassung gemäss LRB vom 11. Februar 2009, in Kraft gesetzt auf den 1. August 2010
 (AB vom 20. Februar 2009).
 Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
 
-29
+30
 
-16
+18
 
 10.1115
-Artikel 49a 30 Externe Evaluation
+Artikel 49a 31 Externe Evaluation
 1 Die externe Evaluation vermittelt der einzelnen Schule eine systematische,
 
 fachlich fundierte, umfassende Aussensicht ihrer jeweiligen Stärken und
@@ -902,9 +1013,9 @@ b) Streitigkeiten über behördliche Zuständigkeiten und Aufgaben zwischen
 1. Gemeinderat und Schulrat;
 2. zwei oder mehreren Gemeinden;
 3. Gemeinde und Erziehungsrat;
-4. zuständige Direktion 31 und Erziehungsrat.
+4. zuständige Direktion 32 und Erziehungsrat.
 2 Der Entscheid des Regierungsrates ist endgültig. Die Bestimmungen der
-Verordnung über die Verwaltungsrechtspflege 32 gelten sinngemäss.
+Verordnung über die Verwaltungsrechtspflege 33 gelten sinngemäss.
 11. Kapitel:
 
 SCHLUSSBESTIMMUNGEN
@@ -919,20 +1030,20 @@ Artikel 53
 
 Aufhebung bisherigen Rechts
 
-Die Schulordnung des Kantons Uri vom 21. April 1971 33 wird aufgehoben.
+Die Schulordnung des Kantons Uri vom 21. April 1971 34 wird aufgehoben.
 ___________
-30
+31
 
 Eingefügt durch LRB vom 11. Februar 2009, in Kraft gesetzt auf den 1. August 2010
 (AB vom 20. Februar 2009).
-31
-Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
 32
-RB 2.2345
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
 33
+RB 2.2345
+34
 RB 10.1111
 
-17
+19
 
 10.1115
 Artikel 54
@@ -940,13 +1051,13 @@ Artikel 54
 
 Änderung bisherigen Rechts
 
-34
+35
 
 Artikel 55
 
 Inkrafttreten
 
-Diese Verordnung untersteht dem fakultativen Referendum. Der Regierungsrat bestimmt, wann sie in Kraft tritt 35 . Er kann sie schrittweise in Kraft
+Diese Verordnung untersteht dem fakultativen Referendum. Der Regierungsrat bestimmt, wann sie in Kraft tritt 36 . Er kann sie schrittweise in Kraft
 setzen.
 
 Im Namen des Landrates
@@ -954,10 +1065,10 @@ Die Präsidentin: Maria Baumann
 Der Kanzleidirektor: Dr. Peter Huber
 
 ___________
-34
 35
+36
 
 Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
 Vom Regierungsrat in Kraft gesetzt auf den 1. August 1998 (AB vom 28. August 1998).
 
-18
+20
