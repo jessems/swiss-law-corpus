@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GE"
 number: "J 7 04.01"
-title: "Règlement d'exécution de la loi relative à l'office cantonal des assurances sociales"
+title: "Règlement d'exécution de la loi relative à l'office cantonal des assurances sociales --> J 4 18.01"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/171085/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/171086/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31005"
 format: "pdf"
 ---
@@ -63,7 +63,8 @@ chèques.
 Art. 10 Taux de contribution aux frais d'administration
 1 Les taux des contributions aux frais d'administration de la caisse, fixés par le conseil d'administration conformément à l'article 6, lettre f, de la loi, sont les suivants :
 a) 2,70‰ de la somme des salaires sur lesquels un employeur est tenu de verser des cotisations;
-b) 2,80% des cotisations dues par une personne de condition indépendante ou par une personne sans activité lucrative. (1)
+b) 2,80% des cotisations dues par une personne de condition indépendante, par un salarié dont l’employeur n’est pas tenu de payer des cotisations ou par une personne sans
+activité lucrative.(5)
 2 La caisse est autorisée à réduire le taux des contributions dues par les employeurs :
 a) à 2,30‰ si la somme des salaires est supérieure à 2 800 000 F par année, sans que la contribution puisse être inférieure à 7 560 F;
 b) à 1,74‰ si la somme des salaires est supérieure à 14 200 000 F par année, sans que la contribution puisse être inférieure à 32 660 F;
@@ -88,8 +89,8 @@ Art. 14 Direction
 1 La direction de l'office est constituée du directeur qui peut être assisté par des adjoints.
 2 Dans le cadre de l'exercice de ses attributions, le directeur peut se faire remplacer par l'un de ses adjoints.
 Art. 15 Signature
-1 L'office est valablement engagé par la signature de son directeur qui peut déléguer sa compétence dans la mesure nécessaire au bon fonctionnement de l'office.
 
+1 L'office est valablement engagé par la signature de son directeur qui peut déléguer sa compétence dans la mesure nécessaire au bon fonctionnement de l'office.
 2 Les principes généraux en matière de signature sont énoncés dans les descriptions de poste qui sont portées à la connaissance du conseil d'administration de l'OCAS.
 
 Chapitre IV Voies de droit et assistance juridique gratuite
@@ -148,14 +149,17 @@ Entrée en vigueur
 30.05.2007
 19.11.2008
 01.01.2011
+21.12.2011
 
 01.01.2007
 07.06.2007
 01.01.2009
 01.01.2011
+01.01.2012
 
 Modifications :
 1. n.t.: 10/1-2
 2. n.t. : 16, 17/2, 18
 3. n. : 10A
 4. n.t. : rectification selon 7C/1, B 2 05 (19/3)
+5. n.t. : 10/1b
