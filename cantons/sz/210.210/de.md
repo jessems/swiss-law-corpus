@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "210.210"
 title: "Verordnung über die Beurkundung und Beglaubigung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/82721/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/82723/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16767"
 format: "pdf-layout"
 ---
@@ -67,9 +67,11 @@ Die Urkundsperson ist bei der urkundlichen Bezeugung an die Wahrheitspflicht geb
 
 <sup>2</sup> Von der Urkundsperson erstellte Urkunden sowie Wiedergaben aller Art dürfen nur den dazu Berechtigten herausgegeben werden.
 
-###### § 7 6. Form der Urkunde
+###### § 7[^3] 6. Form der Urkunde
 
-Die Urkunde soll zusammenhängend, in gut lesbarer und dauerhafter Schrift abgefasst werden. Die erforderlichen Unterschriften müssen auf jeden Fall eigenhändig hingesetzt werden.
+<sup>1</sup> Die Urkunde soll zusammenhängend, in gut lesbarer und dauerhafter Schrift abgefasst werden. Die erforderlichen Unterschriften müssen auf jeden Fall eigenhändig hingesetzt werden.
+
+<sup>2</sup> Die Urkundsperson ist befugt, elektronische Ausfertigungen der von ihr errichteten öffentlichen Urkunde zu erstellen. Der Regierungsrat regelt die Einzelheiten.
 
 ###### § 8 7. Nichtigkeit
 
@@ -118,7 +120,7 @@ Die Urkunde soll zusammenhängend, in gut lesbarer und dauerhafter Schrift abgef
 
 <sup>4</sup> Können von mehreren Parteien ausnahmsweise nicht alle gleichzeitig vor der Urkundsperson erscheinen, muss dieser Vorgang mit jeder Partei wiederholt werden. Dabei ist anzugeben, an welchem Tag die einzelnen Personen unterzeichnet haben. Bei der Beurkundung von Verpfründungs-, Ehe- und Erbverträgen ist dieses Vorgehen nicht zulässig.
 
-###### § 12[^3] b) Schreibunfähige, gebrechliche oder fremdsprachige Personen
+###### § 12[^4] b) Schreibunfähige, gebrechliche oder fremdsprachige Personen
 
 <sup>1</sup> Erklärt eine Partei, nicht unterschreiben zu können, so hat ein Zeuge am Beurkundungsvorgang teilzunehmen und an deren Stelle unterschriftlich zu bestätigen, dass die Urkunde den Willen dieser Person enthält.
 
@@ -193,19 +195,21 @@ Die Urkunde über die Beurkundung bestehender Tatsachen hat zu enthalten:
 
 <sup>2</sup> Zur Beglaubigung einer Übersetzung hat die Beglaubigungsperson einen Sachverständigen beizuziehen, wenn sie die Fremdsprache nicht zureichend kennt.
 
-###### § 21 5. Form
+###### § 21[^5] 5. Form
 
 <sup>1</sup> Die Beglaubigung wird durch einen entsprechenden Vermerk vorgenommen, der von der Beglaubigungsperson unter Angabe von Ort und Datum zu unterzeichnen und mit dem Siegel oder Stempel zu versehen ist.
 
 <sup>2</sup> Bei der Beglaubigung von Unterschriften sind zudem Name, Vorname und Geburtsdatum sowie weitere zur Identifikation der Person nötige Angaben anzubringen.
 
-<sup>3</sup> Beim Beizug von Sachverständigen sind die Absätze 4 und 5 von § 12 sinngemäss anzuwenden.
+<sup>3</sup> Die Urkundsperson ist befugt, die Übereinstimmung der von ihr erstellten elektronischen Kopien mit den Originaldokumenten auf Papier sowie die Echtheit von Unterschriften elektronisch zu beglaubigen. Der Regierungsrat regelt die Einzelheiten.
+
+<sup>4</sup> Beim Beizug von Sachverständigen sind die Absätze 4 und 5 von § 12 sinngemäss anzuwenden.
 
 # IV. Schlussbestimmungen
 
 ###### § 22 1. Aufhebung geltenden Rechts
 
-Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Beurkundung und Beglaubigung vom 28. Juni 1979[^4] aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Beurkundung und Beglaubigung vom 28. Juni 1979[^6] aufgehoben.
 
 ###### § 23 2. Fakultatives Referendum, Inkrafttreten
 
@@ -213,15 +217,17 @@ Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Beurkundun
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat holt die Genehmigung des Bundes[^5] ein und bestimmt den Zeitpunkt des Inkrafttretens.[^6]
+<sup>3</sup> Der Regierungsrat holt die Genehmigung des Bundes[^7] ein und bestimmt den Zeitpunkt des Inkrafttretens.[^8]
 
 ## Übergangsbestimmung zur Änderung vom 24. Mai 2000
 
 Eine vor dem Inkrafttreten dieses Beschlusses von einer Urkundsperson errichtete Urkunde oder vorgenommene Beglaubigung ist gültig, wenn sie die Voraussetzungen des bisherigen oder des neuen Rechts erfüllt.
 
-[^1]: GS 19-597 mit Änderung vom 18. November 2009 (Justizverordnung, GS 22-82r).
+[^1]: GS 19-597 mit Änderungen vom 18. November 2009 (Justizverordnung, GS 22-82r) und vom 23. November 2011 (Umsetzung Teilrevision ZGB, GS 23-18b).
 [^2]: Abs. 1 Bst. c in der Fassung vom 18. November 2009.
-[^3]: Abs. 5 in der Fassung vom 18. November 2009.
-[^4]: GS 17-133.
-[^5]: Vom Eidg. Justiz- und Polizeidepartement am 11. September 2000 genehmigt.
-[^6]: In Kraft getreten am 1. Januar 2001 (Abl 2000 1684); Änderung vom 18. November 2009 am 1. Januar 2010 (Abl 2010 1508).
+[^3]: Abs. 2 neu eingefügt am 23. November 2011.
+[^4]: Abs. 5 in der Fassung vom 18. November 2009.
+[^5]: Abs. 3 neu eingefügt am 23. November 2011; bisheriger Abs. 3 wird zu Abs. 4.
+[^6]: GS 17-133.
+[^7]: Vom Eidg. Justiz- und Polizeidepartement am 11. September 2000 genehmigt.
+[^8]: In Kraft getreten am 1. Januar 2001 (Abl 2000 1684); Änderungen vom 18. November 2009 am 1. Januar 2010 (Abl 2010 1508) und vom 23. November 2011 am 1. Januar 2012 (Abl 2012 238).
