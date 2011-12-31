@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "723.113"
 title: "Regulativ über die Güterregulierungen und Vermessungen"
 lang: "de"
-version: "2007-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/723.113/versions/837/show_as_json"
+version: "2012-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/723.113/versions/1214/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1085"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Regulativ über die Güterregulierungen und Vermessungen
 
-Vom 09.01.1934 (Stand 01.01.2007)
+Vom 09.01.1934 (Stand 01.01.2012)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -104,11 +104,11 @@ beschliesst:
 
 ###### § 13
 
-<sup>1</sup> Neues Miteigentum darf nur begründet werden, wenn dies mit den Zwecken der Regulierung vereinbar ist und sich die künftigen Miteigentümer unterschriftlich damit einverstanden erklären. In solchen Fällen sind die Bruchteile gemäss Art. 33 der eidgenössischen Grundbuchverordnung festzustellen.
+<sup>1</sup> Neues Miteigentum darf nur begründet werden, wenn dies mit den Zwecken der Regulierung vereinbar ist und sich die künftigen Miteigentümer unterschriftlich damit einverstanden erklären. In solchen Fällen sind die Bruchteile gemäss Art. 96 der eidgenössischen Grundbuchverordnung vom 23. September 2011[^9] festzustellen. \*
 
 ###### § 14 \*
 
-<sup>1</sup> Das Eigentum von Ehegatten bzw. eingetragenen Partnern ist mit Rücksicht auf die Bestimmungen in Art. 168, 198 des Schweizerischen Zivilgesetzbuches bzw. Art. 18 des Bundesgesetzes über die eingetragene Partnerschaft gleichgeschlechtlicher Paare (Partnerschaftsgesetz, PartG) vom 17. Juni 1004[^9] möglichst entsprechend den Wertansprüchen gemäss den bisherigen Eigentumsverhältnissen zuzuteilen. Ebenso ist Kindes- und Mündelvermögen im neuen Besitzstand gesondert zuzuweisen.
+<sup>1</sup> Das Eigentum von Ehegatten bzw. eingetragenen Partnern ist mit Rücksicht auf die Bestimmungen in Art. 168, 198 des Schweizerischen Zivilgesetzbuches bzw. Art. 18 des Bundesgesetzes über die eingetragene Partnerschaft gleichgeschlechtlicher Paare (Partnerschaftsgesetz, PartG) vom 17. Juni 1004[^10] möglichst entsprechend den Wertansprüchen gemäss den bisherigen Eigentumsverhältnissen zuzuteilen. Ebenso ist Kindes- und Mündelvermögen im neuen Besitzstand gesondert zuzuweisen.
 
 <sup>2</sup> Die gesonderte Zuteilung der einzelnen Grundstücke entsprechend den Eigentumsrechten schliesst eine wirtschaftliche Zusammenlegung (ein Nebeneinanderlegen) der Grundstücke von Ehegatten, eingetragenen Partnern usw. nicht aus.
 
@@ -126,7 +126,7 @@ beschliesst:
 
 ###### § 17
 
-<sup>1</sup> Bei der Behandlung von Weganlagen sind die Eigentums- und Benutzungsrechte einwandfrei abzuklären und festzulegen. Werden solche Weganlagen nicht von der Einwohnergemeinde als Polizei- oder Flurwege übernommen, so ist nach Möglichkeit auf die Begründung einer Flurgenossenschaft im Sinne des § 111 Abs. 2 der Vollziehungsverordnung zum Flurgesetz hinzuwirken und das Eigentum an den Weganlagen dieser zuzuschreiben.[^10]
+<sup>1</sup> Bei der Behandlung von Weganlagen sind die Eigentums- und Benutzungsrechte einwandfrei abzuklären und festzulegen. Werden solche Weganlagen nicht von der Einwohnergemeinde als Polizei- oder Flurwege übernommen, so ist nach Möglichkeit auf die Begründung einer Flurgenossenschaft im Sinne des § 111 Abs. 2 der Vollziehungsverordnung zum Flurgesetz hinzuwirken und das Eigentum an den Weganlagen dieser zuzuschreiben.[^11]
 
 ###### § 18
 
@@ -185,6 +185,7 @@ Bd. 2 S. 502
 | 23.11.2005 | 01.01.2006 | § 11 Abs. 4 | geändert | 2005 S. 764 |
 | 23.11.2005 | 01.01.2006 | § 19 Abs. 2 | geändert | 2005 S. 764 |
 | 13.09.2006 | 01.01.2007 | § 14 | totalrevidiert | 2006 S. 180 |
+| 26.10.2011 | 01.01.2012 | § 13 Abs. 1 | geändert | 2011/6-16 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -193,6 +194,7 @@ Bd. 2 S. 502
 | Erlass | 09.01.1934 | 09.01.1934 | Erstfassung | Bd. 2 S. 502 |
 | § 3 Abs. 1 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 764 |
 | § 11 Abs. 4 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 764 |
+| § 13 Abs. 1 | 26.10.2011 | 01.01.2012 | geändert | 2011/6-16 |
 | § 14 | 13.09.2006 | 01.01.2007 | totalrevidiert | 2006 S. 180 |
 | § 19 Abs. 2 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 764 |
 
@@ -204,5 +206,6 @@ Bd. 2 S. 502
 [^6]: Aufgehoben für die Dauer ihrer Wirksamkeit und für ihrenGültigkeitsbereich gemäss § 129 Abs. 2 des Dekrets überBodenverbesserungen vom 21. Juni 1957 (SAR 913.710)
 [^7]: Aufgehoben für die Dauer ihrer Wirksamkeit und für ihrenGültigkeitsbereich gemäss § 129 Abs. 2 des Dekrets überBodenverbesserungen vom 21. Juni 1957 (SAR 913.710)
 [^8]: Heute: Verordnung über die Bewertung der Grundstücke (VBG) vom 4. November 1985, in Kraft seit 1. Januar 1986 (SAR 651.212).
-[^9]: SR 211.231
-[^10]: Aufgehoben für die Dauer ihrer Wirksamkeit und für ihrenGültigkeitsbereich gemäss § 129 Abs. 2 des Dekrets überBodenverbesserungen vom 21. Juni 1957 (SAR 913.710)
+[^9]: SR 211.432.1
+[^10]: SR 211.231
+[^11]: Aufgehoben für die Dauer ihrer Wirksamkeit und für ihrenGültigkeitsbereich gemäss § 129 Abs. 2 des Dekrets überBodenverbesserungen vom 21. Juni 1957 (SAR 913.710)
