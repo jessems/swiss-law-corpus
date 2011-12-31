@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)"
 short: "LFPr"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20110101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la formation professionnelle
 412.10
 
 (LFPr)
-du 13 décembre 2002 (Etat le 1er janvier 2011)
+du 13 décembre 2002 (Etat le 1er janvier 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 63 de la Constitution1,
@@ -1031,7 +1031,6 @@ Institut fédéral des hautes études en formation professionnelle
 (institut)11
 
 1 La Confédération encourage la pédagogie professionnelle.
-2 A cet effet, elle entretient un institut de niveau haute école chargé:
 
 11
 
@@ -1043,6 +1042,8 @@ Nouvelle teneur selon le ch. 1 de l'annexe à la LF du 18 juin 2010, en vigueur 
 412.10
 
 Formation professionnelle
+
+2 A cet effet, elle entretient un institut de niveau haute école chargé:
 
 a.
 
@@ -1165,7 +1166,6 @@ dés, aux coûts de la formation professionnelle résultant de l’application d
 ceux-ci sont utilisés pour financer les tâches conformément à l’art. 53. Les cantons
 transmettent ces montants aux tiers concernés, au prorata des tâches dont ils les ont
 chargés.
-3 Elle verse le reste de sa participation:
 
 14
 
@@ -1176,6 +1176,8 @@ RS 837.0
 412.10
 
 Formation professionnelle
+
+3 Elle verse le reste de sa participation:
 
 a.
 
@@ -1385,15 +1387,16 @@ créer et alimenter leurs propres fonds pour encourager la formation professionn
 
 Elles doivent notamment soutenir les entreprises de leur branche pour développer la
 formation continue spécifique à leur domaine.
-3 Sur demande de l’organisation compétente, le Conseil fédéral peut déclarer la par-
 
-ticipation à un fonds en faveur de la formation professionnelle obligatoire pour toutes les entreprises de la branche et contraindre ces dernières à verser des contribu20
+20
 
 412.10
 
 Loi fédérale
 
-tions de formation. La loi fédérale du 28 septembre 1956 permettant d’étendre le
+3 Sur demande de l’organisation compétente, le Conseil fédéral peut déclarer la par-
+
+ticipation à un fonds en faveur de la formation professionnelle obligatoire pour toutes les entreprises de la branche et contraindre ces dernières à verser des contributions de formation. La loi fédérale du 28 septembre 1956 permettant d’étendre le
 champ d’application de la convention collective de travail17 est applicable par analogie.
 4 Le Conseil fédéral peut prendre la mesure prévue à l’al. 3 à condition:
 
@@ -1440,23 +1443,12 @@ Art. 61
 
 a.
 
+17
+
 une autorité cantonale désignée par le canton, pour les décisions prises par
 les autorités cantonales ou par les prestataires de la formation professionnelle ayant un mandat du canton;
 
-b.18 l’office, pour les autres décisions prises par des organisations extérieures à
-l’administration fédérale.
-c. et d. ...19
-17
-18
-
-19
-
 RS 221.215.311
-Nouvelle teneur selon le ch. 35 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069;
-FF 2001 4000).
-Abrogées par le ch. 35 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 21
 
@@ -1464,6 +1456,9 @@ fédéral, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 Formation professionnelle
 
+b.18 l’office, pour les autres décisions prises par des organisations extérieures à
+l’administration fédérale.
+c. et d. ...19
 2 Au surplus la procédure est régie par les dispositions générales du droit de la pro-
 
 cédure administrative fédérale.
@@ -1524,17 +1519,31 @@ Confédération
 1 Le Conseil fédéral arrête les dispositions d’exécution, à moins que la présente loi
 
 n’en dispose autrement.
+
+18
+
+19
+20
+
+22
+
+Nouvelle teneur selon le ch. 35 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069;
+FF 2001 4000).
+Abrogées par le ch. 35 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+RS 241
+
+412.10
+
+Loi fédérale
+
 2 Il peut déléguer au département ou à l’office la compétence d’édicter des prescrip-
 
 tions.
 3 Il consulte les cantons et les organisations du monde du travail intéressées avant
 
 d’édicter:
-
-20
-
-22
-
 a.
 
 les dispositions d’exécution;
@@ -1542,12 +1551,6 @@ les dispositions d’exécution;
 b.
 
 les ordonnances sur la formation.
-
-RS 241
-
-412.10
-
-Loi fédérale
 
 4 La Confédération exerce la haute surveillance sur l’exécution de la présente loi par
 
@@ -1588,26 +1591,7 @@ Les cantons peuvent proposer trois membres.
 3 La commission est dirigée par le directeur de l’office.
 4 L’office assure le secrétariat de la commission.
 
-Art. 70
-
-Tâches de la Commission fédérale de la formation professionnelle
-
-1 La Commission fédérale de la formation professionnelle est chargée des tâches
-
-suivantes:
-
 21
-
-a.
-
-elle conseille les autorités fédérales sur les questions générales relevant de la
-politique en matière de formation professionnelle et sur les questions de
-développement, de coordination et d’harmonisation de celles-ci avec la politique générale en matière de formation;
-
-b.
-
-elle évalue les projets de développement de la formation professionnelle
-visés à l’art. 54, les demandes de subventions pour des prestations particulières d’intérêt public visées à l’art. 55 et les demandes de soutien dans le
 
 Phrase introduite par le ch II de la LF du 17 déc. 2004, en vigueur depuis le 5 oct. 2005
 (RO 2005 4635; FF 2004 117).
@@ -1618,9 +1602,27 @@ Phrase introduite par le ch II de la LF du 17 déc. 2004, en vigueur depuis le 5
 
 Formation professionnelle
 
+Art. 70
+
+Tâches de la Commission fédérale de la formation professionnelle
+
+1 La Commission fédérale de la formation professionnelle est chargée des tâches
+
+suivantes:
+a.
+
+elle conseille les autorités fédérales sur les questions générales relevant de la
+politique en matière de formation professionnelle et sur les questions de
+développement, de coordination et d’harmonisation de celles-ci avec la politique générale en matière de formation;
+
+b.
+
+elle évalue les projets de développement de la formation professionnelle
+visés à l’art. 54, les demandes de subventions pour des prestations particulières d’intérêt public visées à l’art. 55 et les demandes de soutien dans le
 domaine de la formation professionnelle visées à l’art. 56 ainsi que les projets de recherche, les études, les projets pilote et les prestations de service
 dans le domaine de la formation professionnelle et de la formation continue
 à des fins professionnelles visées à l’art. 48, al. 2, let. b.
+
 2 Elle peut émettre des propositions de sa propre initiative et fournir des recomman-
 
 dations à l’intention des autorités octroyant des subventions au sujet des projets à
@@ -1629,9 +1631,7 @@ Art. 71
 
 Commission fédérale de la maturité professionnelle
 
-Le département institue une Commission fédérale de la maturité professionnelle. Cet
-organe consultatif est notamment chargé de la reconnaissance des procédures de
-qualification.
+Le Conseil fédéral institue une Commission fédérale de la maturité professionnelle.22 Cet organe consultatif est notamment chargé de la reconnaissance des procédures de qualification.
 
 Chapitre 10 Dispositions finales
 Art. 72
@@ -1654,6 +1654,17 @@ se fera progressivement dans un délai de quatre ans.
 4 La participation de la Confédération aux coûts de la formation professionnelle sera
 
 adaptée progressivement en vue d’atteindre, dans un délai de quatre ans, la part définie à l’art. 59, al. 2.
+22
+
+24
+
+Nouvelle teneur selon le ch. I 6.2 de l’O du 9 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5227).
+
+412.10
+
+Loi fédérale
+
 Art. 74
 
 Référendum et entrée en vigueur
@@ -1661,17 +1672,18 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200422
+Date de l’entrée en vigueur: 1er janvier 200423
 
-22
-
-24
+23
 
 ACF du 19 nov. 2003
 
-Loi fédérale
+25
 
 412.10
+
+Formation professionnelle
+
 Annexe
 (art. 72)
 
@@ -1680,31 +1692,25 @@ I
 Sont abrogées:
 1.
 
-la loi fédérale du 19 avril 1978 sur la formation professionnelle23
+la loi fédérale du 19 avril 1978 sur la formation professionnelle24
 
 2.
 
-la loi fédérale du 19 juin 1992 sur les aides financières aux écoles supérieures de travail social24
+la loi fédérale du 19 juin 1992 sur les aides financières aux écoles supérieures de travail social25
 
 II
 Les actes mentionnés ci-après sont modifiés comme suit:
-... 25
-
-23
+...26
 
 24
+
 25
+26
+
+26
 
 [RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 al. 3, 1991 857 appendice ch. 4,
 1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2, annexe ch. 1,
 1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2]
 [RO 1992 1973]
-Les modifications peuvent être consultées au RO 2003 4557.
-
-25
-
-412.10
-
-26
-
-Formation professionnelle
+Les mod. peuvent être consultées au RO 2003 4557.

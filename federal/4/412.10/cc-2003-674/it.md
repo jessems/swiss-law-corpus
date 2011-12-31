@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Legge federale del 13 dicembre 2002 sulla formazione professionale (Legge sulla formazione professionale, LFPr)"
 short: "LFPr"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20110101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla formazione professionale
 412.10
 
 (Legge sulla formazione professionale, LFPr)
-del 13 dicembre 2002 (Stato 1° gennaio 2011)
+del 13 dicembre 2002 (Stato 1° gennaio 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 63 della Costituzione federale1;
@@ -1370,22 +1370,19 @@ Art. 61
 
 a.
 
-l’autorità cantonale designata dal Cantone, per le decisioni di autorità cantonali e di operatori con mandato cantonale;
-
-b.19 l’Ufficio federale, per altre decisioni di organizzazioni estranee all’amministrazione federale;
 18
-19
 
 20
 
+l’autorità cantonale designata dal Cantone, per le decisioni di autorità cantonali e di operatori con mandato cantonale;
+
 RS 221.215.311
-Nuovo testo giusta il n. 35 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 
 Formazione professionale
 
 412.10
 
+b.19 l’Ufficio federale, per altre decisioni di organizzazioni estranee all’amministrazione federale;
 c. e d. ...20
 2 Per il rimanente, la procedura è retta dalle disposizioni generali sulla procedura
 
@@ -1441,16 +1438,13 @@ Confederazione
 1 Il Consiglio federale emana le disposizioni di esecuzione, sempreché la legge non
 
 disciplini altrimenti tale competenza.
-2 Può delegare al Dipartimento o all’Ufficio federale la competenza di emanare
 
-prescrizioni.
-3 I Cantoni e le organizzazioni interessate sono sentiti prima di emanare:
-
-a.
+19
 20
 21
 
-le disposizioni d’esecuzione;
+Nuovo testo giusta il n. 35 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 Abrogate dal n. 35 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
 con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 RS 241
@@ -1458,9 +1452,19 @@ RS 241
 21
 
 412.10
-b.
 
 Istruzione speciale
+
+2 Può delegare al Dipartimento o all’Ufficio federale la competenza di emanare
+
+prescrizioni.
+3 I Cantoni e le organizzazioni interessate sono sentiti prima di emanare:
+
+a.
+
+le disposizioni d’esecuzione;
+
+b.
 
 le ordinanze in materia di formazione.
 
@@ -1510,32 +1514,31 @@ Compiti della Commissione federale della formazione professionale
 
 1 La Commissione federale della formazione professionale svolge i seguenti compiti:
 
-22
-
-22
-
 a.
 
+22
+
+22
+
 fornisce consulenza alle autorità federali su questioni generali in materia di
-formazione professionale, su questioni relative allo sviluppo e al coordinamento nonché alla loro armonizzazione con la politica generale in materia di
-formazione;
-
-b.
-
-valuta i progetti di sviluppo della formazione professionale secondo
-l’articolo 54, le richieste di sussidi per prestazioni particolari di interesse
-pubblico secondo l’articolo 55 e le richieste di sostegno nel settore della
-
-Per. introdotto dal n. II della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
+formazione professionale, su questioni relative allo sviluppo e al coordinaPer. introdotto dal n. II della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
 (RU 2005 4635; FF 2004 113).
 
 Formazione professionale
 
 412.10
 
+mento nonché alla loro armonizzazione con la politica generale in materia di
+formazione;
+b.
+
+valuta i progetti di sviluppo della formazione professionale secondo
+l’articolo 54, le richieste di sussidi per prestazioni particolari di interesse
+pubblico secondo l’articolo 55 e le richieste di sostegno nel settore della
 formazione professionale secondo l’articolo 56 nonché la ricerca, gli studi, i
 progetti pilota e la prestazione di servizi nel settore della formazione professionale e della formazione professionale continua secondo l’articolo 48
 capoverso 2 lettera b.
+
 2 La Commissione può, di propria iniziativa, presentare proposte e sottopone alle
 
 autorità che concedono i sussidi raccomandazioni relative ai progetti da valutare.
@@ -1543,8 +1546,9 @@ Art. 71
 
 Commissione federale di maturità professionale
 
-Il Dipartimento istituisce una Commissione federale di maturità professionale. La
-Commissione è organo consultivo per le questioni inerenti alla maturità professionale, in particolare per quelle relative al riconoscimento delle procedure di qualificazione.
+Il Consiglio federale istituisce una Commissione federale di maturità professionale.23 La Commissione è organo consultivo per le questioni inerenti alla maturità
+professionale, in particolare per quelle relative al riconoscimento delle procedure di
+qualificazione.
 
 Capitolo 10: Disposizioni finali
 Art. 72
@@ -1568,25 +1572,34 @@ modo progressivo entro quattro anni.
 4 La partecipazione alle spese della Confederazione è adeguata progressivamente
 
 alla quota stabilita nell’articolo 59 capoverso 2 entro quattro anni.
+
+23
+
+Nuovo testo giusta il n. I 6.2 dell’O del 9 nov. 2011 (Verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+
+23
+
+412.10
 Art. 74
+
+Istruzione speciale
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200423
+Data dell’entrata in vigore: 1° gennaio 200424
 
-23
+24
+
+24
 
 DCF del 19 nov. 2003
 
-23
+Formazione professionale
 
 412.10
-
-Istruzione speciale
-
 Allegato
 (art. 72)
 
@@ -1595,25 +1608,31 @@ I
 Le seguenti leggi sono abrogate:
 1.
 
-legge federale del 19 aprile 197824 sulla formazione professionale;
+legge federale del 19 aprile 197825 sulla formazione professionale;
 
 2.
 
-legge federale del 19 giugno 199225 sugli aiuti finanziari alle scuole superiori di lavoro sociale.
+legge federale del 19 giugno 199226 sugli aiuti finanziari alle scuole superiori di lavoro sociale.
 
 II
 Gli atti legislativi seguenti sono modificati come segue:
-...26
-
-24
+...27
 
 25
-26
 
-24
+26
+27
 
 [RU 1979 1687, 1985 660 I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4, 1992 288 all. n.
 17 2521 art. 55 n. 1, 1996 2588 art. 25 cpv. 2 all. n. 1, 1998 1822 art. 2, 1999 2374 I 2,
 2003 187 n. II 2]
 [RU 1992 1973]
-Le modifiche possono essere consultate alla RU 2003 4557.
+Le mod. possono essere consultate alla RU 2003 4557.
+
+25
+
+412.10
+
+26
+
+Istruzione speciale
