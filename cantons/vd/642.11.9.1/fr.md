@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "642.11.9.1"
 title: "RÈGLEMENT sur la détermination de la valeur locative"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/96596/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/96597/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19035"
 format: "pdf"
 ---
 
-Adopté le 11.12.2000, entrée en vigueur le 01.01.2001 - Etat au 01.01.2011 (en vigueur)
+Adopté le 11.12.2000, entrée en vigueur le 01.01.2001 - Etat au 01.01.2012 (en vigueur)
 
 RÈGLEMENT
 sur la détermination de la valeur locative
@@ -73,9 +73,9 @@ tableaux annexés au présent règlement.
 
 L'absence manifeste de confort du logement ou un environnement exceptionnellement défavorable sont des éléments qui,
 s'ils sont réalisés, ont chacun pour effet une réduction de 10 % de la valeur locative.
-Art. 4 1, 2, 3, 4, 5, 6, 7, 8, 9
+Art. 4
+{1}{2}{3}{4}{5}{6}{7}{8}{9} 10
 1
-
 Le taux d'adaptation de la valeur locative fondée sur les données du recensement fédéral de 1990 est fixé à 23% (indice
 123) pour la période fiscale 2001-2002, respectivement à 27% (indice 127) pour la période fiscale 2003.
 2
@@ -88,21 +88,23 @@ Le taux d'adaptation de la valeur locative fondée sur les données du recenseme
 –
 –
 
-5% (indice 105) pour la période fiscale 2004 ;
-6% (indice 106) pour la période fiscale 2005 ;
-7% (indice 107) pour la période fiscale 2006 ;
-9% (indice 109) pour la période fiscale 2007 ;
-11% (indice 111) pour la période fiscale 2008 ;
-14% (indice 114) pour la période fiscale 2009 ;
+5 % (indice 105) pour la période fiscale 2004 ;
+6 % (indice 106) pour la période fiscale 2005 ;
+7 % (indice 107) pour la période fiscale 2006 ;
+9 % (indice 109) pour la période fiscale 2007 ;
+11 % (indice 111) pour la période fiscale 2008 ;
+14 % (indice 114) pour la période fiscale 2009 ;
 
 642.11.9.1
+–
 –
 –
 
 R. détermination de la valeur locative
 
-15% (indice 115) pour la période fiscale 2010 ;
-16% (indice 116) pour la période fiscale 2011.
+15 % (indice 115) pour la période fiscale 2010 ;
+16 % (indice 116) pour la période fiscale 2011 ;
+17% (indice 117) pour la période fiscale 2012.
 
 3
 
@@ -2306,7 +2308,7 @@ Tableau des modifications ( RVLoc )
 642.11.9.1
 
 en vigueur
-Etat au 01.01.2011
+Etat au 01.01.2012
 
 Règlement sur la détermination de la valeur locative (RVLoc)
 
@@ -2544,6 +2546,31 @@ ev le 01.01.2011
 (RA/FAO 28.01.2011)
 
 bloc le 19.01.2011
+Actes liés
+Art.
+4
+
+Alinéa(s)
+2
+
+642.11.9.1-10
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 27/30.12.2011)
+
+historique
+
+ev le 01.01.2012
+
+(RA/FAO 27/30.12.2011)
+
+bloc le 19.12.2011
 Actes liés
 Art.
 4
