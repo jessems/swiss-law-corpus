@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.000"
 title: "Gesetz über das Gesundheitswesen des Kantons Graubünden"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/45915/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/45916/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8571"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ Art.
 28. Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen; mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
 3) Aufgehoben gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom
 28. Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen; mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
-1.01.2011
+1.01.2012
 
 1
 
@@ -107,7 +107,7 @@ April 2006 in Kraft gesetzt.
 
 2
 
-1.01.2011
+1.01.2012
 
 Gesundheitsgesetz des Kantons Graubünden
 
@@ -136,6 +136,7 @@ Art.
 8 4)
 
 Art. 9
+1
 Die Bezirksärzte und ihre Stellvertreter werden von der Regierung im 5. Bezirksärzte 5)
 Nebenamt auf vier Jahre gewählt. Sie sind die gesundheitspolizeilichen
 Aufsichts- und Vollzugsorgane des Departementes und erfüllen die gerichtsärztlichen und anderen amtsärztlichen Aufgaben.
@@ -143,7 +144,6 @@ Aufsichts- und Vollzugsorgane des Departementes und erfüllen die gerichtsärztl
 Jeder im Kanton praktizierende Arzt kann zur Übernahme amtlicher Aufgaben verpflichtet werden, wenn besondere Fachkenntnisse erforderlich
 sind oder der Bezirksarzt beziehungsweise sein Stellvertreter im Ausstand
 ist oder nicht zur Verfügung steht.
-1
 
 1) Fassung gemäss Art. 1 des Gesetzes über die Anpassung von Erlassen an die In-
 
@@ -161,7 +161,7 @@ April 2006 in Kraft gesetzt.
 5) Fassung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom 28.
 Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen;
 mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
-1.01.2011
+1.01.2012
 
 3
 
@@ -225,7 +225,7 @@ mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
 
 4
 
-1.01.2011
+1.01.2012
 
 Gesundheitsgesetz des Kantons Graubünden
 c)
@@ -258,14 +258,14 @@ a) die Gesundheitsförderung und Prävention ihrer Bevölkerung;
 b) die Information der Bevölkerung über die ihre Gesundheit fördernden
 Lebensgewohnheiten und Lebensbedingungen.
 Art. 15
-1 5)
-Die Werbung für Alkoholprodukte mit mehr als 20 Volumenprozenten Alkohol und
+5)Die Werbung für Alkoholprodukte mit mehr als 20 Volumenprozenten Alkohol und
 Tabak
 sowie für Tabak und Tabakerzeugnisse ist verboten:
 a) auf, über oder entlang von öffentlichen Strassen und Plätzen;
 b) auf privatem, von öffentlichen Strassen und Plätzen her einsehbarem
 Grund;
 c) bei oder in öffentlichen Gebäuden, die im Besitze von öffentlichrechtlichen Körperschaften oder selbständigen Anstalten sind.
+1
 
 1) Einfügung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom
 
@@ -281,7 +281,7 @@ mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
 5) Fassung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom 28.
 Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen;
 mit RB vom 14. März 2006 auf den 1. Juli 2006 in Kraft gesetzt.
-1.01.2011
+1.01.2012
 
 5
 
@@ -344,7 +344,7 @@ den 1. März 2008 in Kraft gesetzt.
 
 6
 
-1.01.2011
+1.01.2012
 
 Gesundheitsgesetz des Kantons Graubünden
 
@@ -379,13 +379,14 @@ Art.
 19bis 3)
 
 Art. 20
+1
 Die Patienten haben ein Recht auf ärztliche und pflegerische Betreuung. Patientenrechte
 Das Recht auf Schutz ihrer Persönlichkeit ist gewährleistet.
 2
 Sie haben Anspruch darauf, vom behandelnden Arzt in geeigneter und
 angemessener Form über den Krankheitszustand, die therapeutische Bedeutung der vorgesehenen Massnahmen und die Heilungsaussichten informiert zu werden.
-1
-
+3 4)
+Sie haben Anrecht auf eine angemessene Spitalseelsorge.
 1) Aufgehoben gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom
 
 28. Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen; mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
@@ -393,15 +394,20 @@ angemessener Form über den Krankheitszustand, die therapeutische Bedeutung der 
 Volksreferendum ist zustande gekommen; das Bündner Stimmvolk hat das Gesetz am 25. November 2007 angenommen; mit RB vom 29. Januar 2008 auf
 den 1. März 2008 in Kraft gesetzt.
 3) Aufgehoben gemäss Art. 47 des Krankenpflegegesetzes; BR 506.000
-1.01.2011
+4) Einfügung gemäss Art. 47, Ziffer 2 des Krankenpflegegesetzes; BR 506.000;
+am 1. Januar 2012 in Kraft getreten.
+1.01.2012
 
 7
 
 500.000
 
-Obduktion
-
 Gesundheitsgesetz des Kantons Graubünden
+1)Unheilbar kranke und sterbende Menschen haben Anrecht auf
+angemessene Pflege und Begleitung.
+4
+
+Obduktion
 
 Art. 21
 1
@@ -411,7 +417,7 @@ Patient oder an seiner Stelle die nächsten Angehörigen Einspruch erhoben
 haben.
 2
 Vorbehalten bleiben besondere Anordnungen des Departementes und des
-Kantonsarztes bei Verdacht auf eine übertragbare Krankheit sowie die Obduktion nach den Vorschriften der Strafprozessordnung 1) und ihrer Nebenerlasse.
+Kantonsarztes bei Verdacht auf eine übertragbare Krankheit sowie die Obduktion nach den Vorschriften der Strafprozessordnung 2) und ihrer Nebenerlasse.
 Art.
 
 Unabhängige
@@ -422,53 +428,57 @@ von psychisch
 Kranken
 a) Freiwilliger
 Eintritt
-b) Einweisung
-oder Zurückbehaltung gegen
-den Willen des
-Betroffenen
 
-22 2)
+22 3)
 
-Art. 22a 3)
+Art. 22a 4)
+1
 Der Bezirksgerichtspräsident beurteilt die Zulässigkeit der Entnahme regenerierbarer Gewebe und Zellen bei urteilsunfähigen oder unmündigen
 Personen.
-2 4)
-Für das Verfahren gelten die Bestimmungen der Zivilprozessordnung 5) über das summarische Verfahren.
-1
-
+2 5)
+Für das Verfahren gelten die Bestimmungen der Zivilprozessordnung 6) über das summarische Verfahren.
 Art. 23
 Der freiwillige Eintritt in eine Psychiatrische Klinik bedarf eines ärztlichen Zeugnisses und der schriftlichen Zustimmung des Patienten.
-Art. 24
-1
-Gegen ihren Willen dürfen psychisch Kranke nur nach den Bestimmungen über die fürsorgerische Freiheitsentziehung eingewiesen oder zurückbehalten werden.
-2
-Vorbehalten bleiben die Vorschriften des Strafgesetzbuches 6) und die
-Strafprozessordnung sowie deren Nebenerlasse.
 
-1) SR 312.0
-2) Aufgehoben gemäss GRB vom 19. April 2007, 1737; GRP 2006/2007, 1038;
+1) Einfügung gemäss Art. 47, Zif. 2 des Krankenpflegegesetzes; BR 506.000; am
+
+1. Januar 2012 in Kraft getreten.
+2) SR 312.0
+3) Aufgehoben gemäss GRB vom 19. April 2007, 1737; GRP 2006/2007, 1038;
 
 das Volksreferendum ist zustande gekommen; das Bündner Stimmvolk hat das
 Gesetz am 25. November 2007 angenommen; mit RB vom 29. Januar 2008 auf
 den 1. März 2008 in Kraft gesetzt.
-3) Einfügung gemäss GRB vom 19. April 2007, 1737; GRP 2006/2007, 1038; das
+4) Einfügung gemäss GRB vom 19. April 2007, 1737; GRP 2006/2007, 1038; das
 Volksreferendum ist zustande gekommen; das Bündner Stimmvolk hat das Gesetz am 25. November 2007 angenommen; mit RB vom 29. Januar 2008 auf
 den 1. März 2008 in Kraft gesetzt.
-4) Fassung gemäss Anhang Ziffer 4 EGzZPO, KA 2010 2491; am 1. Januar 2011
+5) Fassung gemäss Anhang Ziffer 4 EGzZPO, KA 2010 2491; am 1. Januar 2011
 in Kraft getreten
-5) SR 272
-6) SR 311.0
+6) SR 272
 
 8
 
-1.01.2011
+1.01.2012
 
 Gesundheitsgesetz des Kantons Graubünden
 
 500.000
 
+Art. 24
+Gegen ihren Willen dürfen psychisch Kranke nur nach den Bestimmun- b) Einweisung
+Zurückgen über die fürsorgerische Freiheitsentziehung eingewiesen oder zurück- oder
+behaltung gegen
+behalten werden.
+den Willen des
+Betroffenen
+2
+Vorbehalten bleiben die Vorschriften des Strafgesetzbuches 1) und die
+Strafprozessordnung sowie deren Nebenerlasse.
+1
+
 Art. 25
-2)Der Betrieb der öffentlichen und der privaten Spitäler und Kliniken beBewilligungspflicht 1)
+1 3)
+Der Betrieb der öffentlichen und der privaten Spitäler und Kliniken be- Bewilligungspflicht 2)
 darf einer Bewilligung.
 2
 Die Bewilligung wird erteilt, wenn sich die Leitung und die Mitarbeiter
@@ -476,75 +486,71 @@ Die Bewilligung wird erteilt, wenn sich die Leitung und die Mitarbeiter
 3
 Sind diese Voraussetzungen nicht mehr gegeben, wird die Bewilligung
 nach erfolgter Verwarnung entzogen.
-1
-
 Art. 26
 Private Spitäler und Kliniken sind verpflichtet, in dringenden Fällen je- Beistandspflicht
-dermann medizinische Hilfe zu leisten.
 private Spitäler
+dermann medizinische Hilfe zu leisten.
 
-und Kliniken 3)
+und Kliniken 4)
 
 Art. 27
-1 4)
+1 5)
 Der Kanton kann im Bedarfsfalle Laboratorien errichten und betrei- Öffentliche Laboratorien
 ben.
 2
 Er kann sich an solchen Einrichtungen beteiligen oder die Einrichtung
 und den Betrieb durch Beiträge unterstützen.
-Art. 28
-1 5)
-Die Einrichtung und der Betrieb privater Laboratorien sowie medizini- Private
-Einrichtungen
-scher Institute bedürfen einer Bewilligung.
-2
-Die Bewilligung wird erteilt, wenn sich die Leitung und die Mitarbeiter
-über die notwendigen fachlichen Fähigkeiten ausweisen, die notwendigen
-Einrichtungen vorhanden sind und eine einwandfreie Betriebsführung
-gewährleistet ist.
-1) Fassung gemäss GRB vom 19. April 2007, 1737; GRP 2006/2007, 1038; das
 
-Volksreferendum ist zustande gekommen; das Bündner Stimmvolk hat das Gesetz am 25. November 2007 angenommen; mit RB vom 29. Januar 2008 auf
-den 1. März 2008 in Kraft gesetzt.
+1) SR 311.0
 2) Fassung gemäss GRB vom 19. April 2007, 1737; GRP 2006/2007, 1038; das
+
 Volksreferendum ist zustande gekommen; das Bündner Stimmvolk hat das Gesetz am 25. November 2007 angenommen; mit RB vom 29. Januar 2008 auf
 den 1. März 2008 in Kraft gesetzt.
 3) Fassung gemäss GRB vom 19. April 2007, 1737; GRP 2006/2007, 1038; das
 Volksreferendum ist zustande gekommen; das Bündner Stimmvolk hat das Gesetz am 25. November 2007 angenommen; mit RB vom 29. Januar 2008 auf
 den 1. März 2008 in Kraft gesetzt.
-4) Fassung gemäss Art. 25 Ziff. 1 des Gesetzes über Ausbildungsstätten im
+4) Fassung gemäss GRB vom 19. April 2007, 1737; GRP 2006/2007, 1038; das
+Volksreferendum ist zustande gekommen; das Bündner Stimmvolk hat das Gesetz am 25. November 2007 angenommen; mit RB vom 29. Januar 2008 auf
+den 1. März 2008 in Kraft gesetzt.
+5) Fassung gemäss Art. 25 Ziff. 1 des Gesetzes über Ausbildungsstätten im
 Gesundheits- und Sozialwesen; BR 432.000
-5) Fassung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom 28.
-Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen;
-mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
-1.01.2011
+1.01.2012
 
 9
 
 500.000
 
+Private
+Einrichtungen
+
 Gesundheitsgesetz des Kantons Graubünden
+
+Art. 28
+1 1)
+Die Einrichtung und der Betrieb privater Laboratorien sowie medizinischer Institute bedürfen einer Bewilligung.
+2
+Die Bewilligung wird erteilt, wenn sich die Leitung und die Mitarbeiter
+über die notwendigen fachlichen Fähigkeiten ausweisen, die notwendigen
+Einrichtungen vorhanden sind und eine einwandfreie Betriebsführung
+gewährleistet ist.
+3
 Sind diese Voraussetzungen nicht mehr gegeben, wird die Bewilligung
 nach erfolgter Verwarnung entzogen.
-
-3
 
 V.
 
 Angebote zur stationären Pflege und Betreuung von
 Langzeitpatienten und von betagten Personen sowie zur
-häuslichen Pflege und Betreuung 1)
+häuslichen Pflege und Betreuung 2)
 
-Art. 28a 2)
+Art. 28a 3)
 Bewilligungspflicht Angebote zur Pflege und Betreuung von betagten und pflegebedürftigen Personen bedürfen einer Bewilligung. Die Regierung kann Ausnahmen festlegen.
 
 Bewilligungsvoraussetzungen,
 -entzug
 
-Bewilligungserneuerung
-
 Art.
-28b 3)
+28b 4)
 1
 Die Bewilligung wird erteilt, wenn
 a) die Anforderungen an eine ausreichende und fachlich qualifizierte
@@ -560,27 +566,31 @@ Die Bewilligung ist zu befristen.
 Die Bewilligung wird entzogen, wenn die Voraussetzungen nicht mehr
 erfüllt sind oder bei stationären Angeboten die vom Kanton festgelegten
 Maximaltarife überschritten werden.
-4
-Die Bewilligungsinstanz kann jederzeit die Erfüllung der Bewilligungsvoraussetzungen überprüfen.
-Art.
-28c 4)
-Die Erneuerung der Bewilligung kann von Bedingungen abhängig gemacht werden.
-
-1) Einfügung gemäss Art. 47 des Krankenpflegegesetzes; BR 506.000
-2) Fassung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom 28.
+1) Fassung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom 28.
 
 Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen;
 mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
-3) Einfügung gemäss Art. 47 des Krankenpflegegesetzes; BR 506.000
+2) Einfügung gemäss Art. 47 des Krankenpflegegesetzes; BR 506.000
+3) Fassung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom 28.
+Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen;
+mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
 4) Einfügung gemäss Art. 47 des Krankenpflegegesetzes; BR 506.000
 
 10
 
-1.01.2011
+1.01.2012
 
 Gesundheitsgesetz des Kantons Graubünden
 
-Art. 28d 1)
+500.000
+
+Die Bewilligungsinstanz kann jederzeit die Erfüllung der Bewilligungsvoraussetzungen überprüfen.
+4
+
+Art.
+28c 1)
+Die Erneuerung der Bewilligung kann von Bedingungen abhängig gemacht werden.
+Art. 28d 2)
 Die für die Pflege und Betreuung verantwortlichen Personen haben
 für jede pflegebedürftige Person Aufzeichnungen zu machen, welche
 das Wesentliche über die Pflege und Betreuung enthalten. Die
@@ -588,17 +598,17 @@ Aufzeichnungen sind während mindestens 10 Jahren aufzubewahren.
 
 VI.
 
-Berufe im Gesundheitswesen 2)
+Berufe im Gesundheitswesen 3)
 
 1.
 
-ALLGEMEINES 3)
+ALLGEMEINES 4)
 
-500.000
+Bewilligungserneuerung
 
 Aufzeichnungen
 
-Art. 29 4)
+Art. 29 5)
 1
 Die schulmedizinische Behandlung von Krankheiten, Verletzungen, Be- Bewilligungshinderungen oder sonstiger gesundheitlicher Störungen auf eigene Rech- pflicht
 nung oder in eigener fachlicher Verantwortung auf Rechnung einer anderen Person bedarf einer Bewilligung zur Berufsausübung.
@@ -612,6 +622,24 @@ d) Chiropraktorin;
 e) Augenoptikerin;
 f) Dentalhygienikerin;
 g) Drogistin;
+1) Einfügung gemäss Art. 47 des Krankenpflegegesetzes; BR 506.000
+2) Einfügung gemäss Art. 47 des Krankenpflegegesetzes; BR 506.000
+3) Fassung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom 28.
+
+Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen;
+mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
+4) Einfügung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom
+28. Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen; mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
+5) Fassung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom 28.
+Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen;
+mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
+1.01.2012
+
+11
+
+500.000
+
+Gesundheitsgesetz des Kantons Graubünden
 h) Hebamme;
 i) Ergotherapeutin;
 k) Ernährungsberaterin;
@@ -621,34 +649,15 @@ n) Pflegefachfrau;
 o) Physiotherapeutin;
 p) Podologin;
 q) Psychotherapeutin.
-1) Einfügung gemäss Art. 47 des Krankenpflegegesetzes; BR 506.000
-2) Fassung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom 28.
-
-Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen;
-mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
-3) Einfügung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom
-28. Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen; mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
-4) Fassung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom 28.
-Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen;
-mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
-1.01.2011
-
-11
-
-500.000
-
-Gesundheitsgesetz des Kantons Graubünden
+3
 Die Regierung kann zum Schutze der öffentlichen Gesundheit weitere
 schulmedizinische oder andere Tätigkeiten des Gesundheitswesens mit
 klar umschriebenem Tätigkeitsgebiet und eigenem Berufsbild der Bewilligungspflicht unterstellen.
-3
 
 Alternativmedizinische
 Tätigkeiten
 
 Stellvertretung
-
-Bewilligungsvoraussetzungen
 
 Art. 29a 1)
 1
@@ -669,33 +678,29 @@ Die fachverantwortliche Vertretung einer Person mit einer Berufsausübungsbewill
 2
 Die Bewilligung wird erteilt, wenn die Vertretung die Bewilligungsvoraussetzungen gemäss Artikel 30 Absatz 1 erfüllt. Die Bewilligung kann
 befristet werden.
-Art. 30 3)
-1
-Die Bewilligung zur Berufsausübung wird erteilt, wenn die gesuchstellende Person:
-a) ein entsprechendes eidgenössisches, ein eidgenössisch oder gesamtschweizerisch anerkanntes Diplom oder einen entsprechenden Fähigkeitsausweis besitzt,
-b) zivilrechtlich handlungsfähig ist,
-c) eine ausreichende Berufshaftpflichtversicherung abgeschlossen hat,
-sofern die Tätigkeit dies erfordert,
+
 1) Einfügung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom
 
 28. Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen; mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
 2) Einfügung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom
 28. Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen; mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
-3) Fassung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom 28.
-Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen;
-mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
 
 12
 
-1.01.2011
+1.01.2012
 
 Gesundheitsgesetz des Kantons Graubünden
 
 500.000
 
-d)
-
-keine die Berufsausübung betreffende strafbare Handlung begangen
+Art. 30 1)
+Die Bewilligung zur Berufsausübung wird erteilt, wenn die gesuchstel- Bewilligungsvoraussetzungen
+lende Person:
+a) ein entsprechendes eidgenössisches, ein eidgenössisch oder gesamtschweizerisch anerkanntes Diplom oder einen entsprechenden Fähigkeitsausweis besitzt,
+b) zivilrechtlich handlungsfähig ist,
+c) eine ausreichende Berufshaftpflichtversicherung abgeschlossen hat,
+sofern die Tätigkeit dies erfordert,
+d) keine die Berufsausübung betreffende strafbare Handlung begangen
 hat und
 e) mit keinen körperlichen oder geistigen Gebrechen behaftet ist,
 welche die Berufsausübung schwerwiegend beeinträchtigen.
@@ -704,7 +709,9 @@ Um die Versorgung der Bevölkerung sicher zu stellen, können ausnahmsweise auch
 oder Fähigkeitsausweis zur Berufsausübung zugelassen werden. Weitere
 Zulassungen richten sich nach der Bundesgesetzgebung. Die Zulassungen
 können befristet sowie mit Auflagen und Bedingungen verbunden werden.
-Art. 30a 1)
+1
+
+Art. 30a 2)
 1
 Erlöschen der
 Die Bewilligung zur Berufsausübung erlischt:
@@ -722,9 +729,21 @@ Art. 31
 Die Bewilligung zur Berufsausübung kann verweigert oder entzogen Verweigerung,
 Entzug
 werden, wenn:
-2)
-a)
-die Verletzung eines für die Berufsausübung relevanten Straftatbestandes gerichtlich festgestellt wurde;
+
+1) Fassung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom 28.
+
+Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen;
+mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
+2) Einfügung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom
+28. Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen; mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
+1.01.2012
+
+13
+
+500.000
+
+Gesundheitsgesetz des Kantons Graubünden
+1)die Verletzung eines für die Berufsausübung relevanten Straftatbestandes gerichtlich festgestellt wurde;
 b) schwerwiegende Widerhandlungen gegen dieses Gesetz und die sich
 darauf stützenden Erlasse vorliegen;
 c) die Berufsausübungsbewilligung in einem anderen Kanton entzogen
@@ -733,29 +752,17 @@ d) geistige Mängel oder körperliche Behinderungen vorliegen, die mit
 der Ausübung des Berufes unvereinbar sind.
 2
 Der Entzug kann für die ganze oder einen Teil der Berufstätigkeit auf bestimmte oder unbestimmte Zeit erfolgen.
-
-1) Einfügung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom
-
-28. Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen; mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
-2) Fassung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom 28.
-Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen;
-mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
-1.01.2011
-
-13
-
-500.000
-
-Gesundheitsgesetz des Kantons Graubünden
-3 1)
+3 2)
 Besteht ein begründeter Verdacht, dass ein Grund für den Entzug der
 Berufsausübungsbewilligung gemäss Absatz 1 vorliegt, kann zum Schutze
 von Leib und Leben die Bewilligung vorsorglich entzogen werden.
 
+a)
+
 Einschränkungen
 der bewilligungsfreien Tätigkeiten
 
-Art. 32 2)
+Art. 32 3)
 1
 Personen, die eine Tätigkeit ausüben, die nicht der Bewilligungspflicht
 unterliegt, ist es untersagt:
@@ -774,30 +781,34 @@ g) Heilmittel der Abgabekategorien A bis D abzugeben;
 h) Heilmittel der Abgabekategorien A bis C zu empfehlen;
 i) Rezepte auszustellen;
 k) amtliche Gutachten, Zeugnisse und Bescheinigungen auszustellen.
-2
+
+1) Fassung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom 28.
+
+Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen;
+mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
+2) Einfügung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom
+28. Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen; mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
+3) Fassung sowie Einfügung von Absatz 3 gemäss GRB vom 19. Oktober 2005,
+GRP 2005/2006, 551; B vom 28. Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen; mit RB vom 14. März 2006 auf den 1. April
+2006 in Kraft gesetzt.
+
+14
+
+1.01.2012
+
+Gesundheitsgesetz des Kantons Graubünden
+
+500.000
+
 Sie sind verpflichtet, einen Arzt beizuziehen, wenn der Zustand der zu
 behandelnden Person ärztliche Abklärung oder Behandlung erfordert.
 3
 Das Amt kann bei einem Verstoss gegen Absatz 1 oder 2 oder bei
 schwerwiegenden fachlichen Verfehlungen zum Schutze der öffentlichen
 Gesundheit gegenüber Personen, die eine nach diesem Gesetz bewilligungsfreie Tätigkeit ausüben, ein Berufsausübungsverbot aussprechen.
-
-1) Einfügung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom
-
-28. Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen; mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
-2) Fassung sowie Einfügung von Absatz 3 gemäss GRB vom 19. Oktober 2005,
-GRP 2005/2006, 551; B vom 28. Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen; mit RB vom 14. März 2006 auf den 1. April
-2006 in Kraft gesetzt.
-
-14
-
-1.01.2011
-
-Gesundheitsgesetz des Kantons Graubünden
+2
 
 2.
-
-500.000
 
 RECHTE UND PFLICHTEN 1)
 
@@ -825,10 +836,7 @@ Art. 33a 3)
 Personen mit einer Berufsausübungsbewilligung dürfen nur solche Ver- Übertragung von
 an
 richtungen an ihnen fachlich unterstellte Personen übertragen, zu deren Verrichtungen
-fachlich unterAusführung sie selber berechtigt sind und die nicht ihre persönliche Aus- stellte Personen
-übung erfordern.
-2
-Sie sind dafür verantwortlich, dass die ihnen fachlich unterstellten Personen die übertragenen Verrichtungen beherrschen.
+fachlich unterstellte Personen
 
 1) Einfügung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom
 
@@ -838,18 +846,21 @@ GRP 2005/2006, 551; B vom 28. Juni 2005, 789; das Referendum ist am 25. Januar 2
 2006 in Kraft gesetzt.
 3) Einfügung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom
 28. Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen; mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
-1.01.2011
+1.01.2012
 
 15
 
 500.000
 
+Gesundheitsgesetz des Kantons Graubünden
+Ausführung sie selber berechtigt sind und die nicht ihre persönliche Ausübung erfordern.
+2
+Sie sind dafür verantwortlich, dass die ihnen fachlich unterstellten Personen die übertragenen Verrichtungen beherrschen.
+
 Berufshilfe,
 Notfalldienst
 
 Berufsgeheimnis
-
-Gesundheitsgesetz des Kantons Graubünden
 
 Art. 34 1)
 1
@@ -858,48 +869,52 @@ in dringenden Fällen Berufshilfe zu leisten.
 2
 Sie sind verpflichtet, sich an einem regionalen Notfalldienst zu beteiligen und für eine entsprechende Vertretung während längerer Abwesenheit
 besorgt zu sein.
-Art. 35 2)
+3 2)
+Die öffentlichen Spitäler können in den regionalen ärztlichen
+Notfall¬dienst eingebunden werden.
+Art. 35 3)
 1
 Die zur Berufsausübung zugelassenen Personen und deren Hilfspersonen
 unterstehen dem Berufsgeheimnis. Sie dürfen kein Geheimnis offenbaren,
 das ihnen infolge ihres Berufes anvertraut worden ist oder das sie in dessen Ausübung wahrgenommen haben.
-2 3)
+2 4)
 Sie sind von Gesetzes wegen vom Berufsgeheimnis befreit:
 a) soweit es um die Durchsetzung von Forderungen aus dem Behandlungsverhältnis geht oder
 b) wenn sie den zuständigen Behörden Wahrnehmungen melden, die auf
 ein Verbrechen oder Vergehen gegen Leib und Leben, die öffentliche
 Gesundheit oder die sexuelle Integrität schliessen oder eine Kindesschutzmassnahme oder eine vormundschaftliche Massnahme im
 Sinne von Art. 369 oder 370 ZGB angezeigt erscheinen lassen.
-3 4)
+3 5)
 Ärztinnen und Ärzte sind zudem von Gesetzes wegen vom Berufsgeheimnis befreit, wenn sie den Strafbehörden ein ärztliches Zeugnis oder
-einen Bericht zur Abklärung der Frage abgeben, ob ein Straftatbestand
-vorliegt.
-4 5)
-Das Amt ist für die Befreiung vom Berufsgeheimnis zuständig, soweit
-nicht der Patient selbst die Befreiung vom Berufsgeheimnis erteilt hat.
 
 1) Fassung von Absatz 3 gemäss GRB vom 19. Oktober 2005, GRP 2005/2006,
 
 551; B vom 28. Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen; mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
-2) Fassung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom 28.
+2) Fassung gemäss Art. 47 Ziffer 2 des Krankenpflegegesetzes; am 1. Januar 2012
+in Kraft getreten
+3) Fassung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom 28.
 Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen;
 mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
-3) Fassung gemäss Anhang Ziffer 8 EGzStPO, KA 2010 2405; am 1. Januar 2011
+4) Fassung gemäss Anhang Ziffer 8 EGzStPO, KA 2010 2405; am 1. Januar 2011
 in Kraft getreten
-4) Einfügung gemäss Anhang Ziffer 8 EGzStPO, KA 2010 2405; am 1. Januar
+5) Einfügung gemäss Anhang Ziffer 8 EGzStPO, KA 2010 2405; am 1. Januar
 2011 in Kraft getreten
-5) Neue Absatznummerierung als Folge der Einfügung von Absatz 3
 
 16
 
-1.01.2011
+1.01.2012
 
 Gesundheitsgesetz des Kantons Graubünden
 
 500.000
 
-Art. 36 1)
-2)Mit Bewilligung des Amtes können Ärzte eine Privatapotheke führen.
+einen Bericht zur Abklärung der Frage abgeben, ob ein Straftatbestand
+vorliegt.
+4 1)
+Das Amt ist für die Befreiung vom Berufsgeheimnis zuständig, soweit
+nicht der Patient selbst die Befreiung vom Berufsgeheimnis erteilt hat.
+Art. 36 2)
+3)Mit Bewilligung des Amtes können Ärzte eine Privatapotheke führen.
 Privatapotheken
 2
 Die Bewilligung an Ärzte wird erteilt, wenn die Praxis in einer Ortschaft
@@ -911,7 +926,7 @@ a) Arzneimittel während der Konsultation anzuwenden;
 b) nach der Konsultation pro Diagnose die kleinste Originalpackung eines Arzneimittels abzugeben.
 1
 
-Art. 37 3)
+Art. 37 4)
 1
 Personen, die einen bewilligungspflichtigen Beruf ausüben, dürfen Wer- Werbung
 bung machen, sofern sie die zur Berufsausübung erforderliche Bewilligung besitzen. Die Werbung hat auf den Bewilligungsinhaber zu lauten.
@@ -919,100 +934,99 @@ bung machen, sofern sie die zur Berufsausübung erforderliche Bewilligung besitz
 Die Werbung hat sich auf das berufsspezifische Tätigkeitsgebiet zu beschränken, muss objektiv und darf nicht aufdringlich sein. Es dürfen dabei
 nur die in den einschlägigen Gesetzen enthaltenen Berufsbezeichungen
 und Titel verwendet werden.
-Art. 38 4)
-1
-Der Bewilligungsinhaber sowie die ihm fachlich unterstellten Personen Aufzeichnungen
-haben über ihre Berufstätigkeit Aufzeichnungen zu machen, die Angaben
-zur behandelten Person sowie die wesentlichen Daten betreffend den Zeitraum und die Art der Behandlung enthalten.
-2
-Die Aufzeichnungen sind während mindestens 10 Jahren aufzubewahren.
 
-1) Fassung gemäss GRB vom 19. April 2007, 1737; GRP 2006/2007, 1038; das
+1) Neue Absatznummerierung als Folge der Einfügung von Absatz 3
+2) Fassung gemäss GRB vom 19. April 2007, 1737; GRP 2006/2007, 1038; das
 
 Volksreferendum ist zustande gekommen; das Bündner Stimmvolk hat das Gesetz am 25. November 2007 angenommen; mit RB vom 29. Januar 2008 auf
 den 1. März 2008 in Kraft gesetzt.
-2) Fassung gemäss Art. 35 EG zum Heilmittelgesetz, BR 500.500; am 1. Januar
+3) Fassung gemäss Art. 35 EG zum Heilmittelgesetz, BR 500.500; am 1. Januar
 2011 in Kraft getreten
-3) Fassung sowie Einfügung von Absatz 2 gemäss GRB vom 19. Oktober 2005,
+4) Fassung sowie Einfügung von Absatz 2 gemäss GRB vom 19. Oktober 2005,
 GRP 2005/2006, 551; B vom 28. Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen; mit RB vom 14. März 2006 auf den 1. April
 2006 in Kraft gesetzt.
-4) Fassung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom 28.
-Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen;
-mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
-1.01.2011
+
+1.01.2012
 
 17
 
 500.000
 
-Gesundheitsgesetz des Kantons Graubünden
+Aufzeichnungen
 
 Behandlung
 unterstützungsbedürftiger
 Patienten
 
-Art. 39 1)
+Notfalldienst
+
+Gesundheitsgesetz des Kantons Graubünden
+
+Art. 38 1)
+1
+Der Bewilligungsinhaber sowie die ihm fachlich unterstellten Personen
+haben über ihre Berufstätigkeit Aufzeichnungen zu machen, die Angaben
+zur behandelten Person sowie die wesentlichen Daten betreffend den Zeitraum und die Art der Behandlung enthalten.
+2
+Die Aufzeichnungen sind während mindestens 10 Jahren aufzubewahren.
+Art. 39 2)
 Ärzte und Zahnärzte sind verpflichtet, unterstützungsbedürftige Patienten
 zu behandeln. Ausser bei einem Notfall haben sie vor Beginn der Behandlung bei der für die Unterstützung zuständigen Gemeinde eine Kostengutsprache einzuholen. Ohne Kostengutsprache ist die für die Unterstützung
 zuständige Gemeinde nicht zur Übernahme der Kosten verpflichtet.
+Art.
 
-Notfalldienst
+40 3)
 
 Art.
 
-40 2)
+41 4)
 
 Art.
 
-41 3)
-
-Art.
-
-42 – 43 4)
+42 – 43 5)
 
 Art. 44
 1
 In Ortschaften ohne selbstdispensierende Ärzte sind die öffentlichen
 Apotheken verpflichtet, zur Sicherstellung der pharmazeutischen Versorgung der Bevölkerung einen kontinuierlichen Notfalldienst rund um die
 Uhr aufrechtzuerhalten.
-2 5)
+2 6)
 Nahe beieinander liegende Apotheken können den Notfalldienst mit
 Genehmigung des Amtes gemeinsam gewährleisten.
-
-VII. 6)
-
 1) Fassung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom 28.
 
 Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen;
 mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
-2) Aufhebung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom
+2) Fassung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom 28.
+Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen;
+mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
+3) Aufhebung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom
 28. Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen; mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
-3) Aufgehoben gemäss Art. 35 EG zum Heilmittelgesetz, BR 500.500; am 1.
+4) Aufgehoben gemäss Art. 35 EG zum Heilmittelgesetz, BR 500.500; am 1.
 Januar 2011 in Kraft getreten
-4) Aufgehoben gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom
+5) Aufgehoben gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom
 28. Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen; mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
-5) Einfügung gemäss GRB vom 19. April 2007, 1737; GRP 2006/2007, 1038; das
+6) Einfügung gemäss GRB vom 19. April 2007, 1737; GRP 2006/2007, 1038; das
 Volksreferendum ist zustande gekommen; das Bündner Stimmvolk hat das Gesetz am 25. November 2007 angenommen; mit RB vom 29. Januar 2008 auf
 den 1. März 2008 in Kraft gesetzt.
-6) Aufgehoben gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom
-28. Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen; mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
 
 18
 
-1.01.2011
+1.01.2012
 
 Gesundheitsgesetz des Kantons Graubünden
 
-Art.
-
 500.000
 
-45 – 48 1)
-
-VII. 2) Rechtspflege und Gebühren 3)
+VII. 1)
 Art.
 
-49 4)
+45 – 48 2)
+
+VII. 3) Rechtspflege und Gebühren 4)
+Art.
+
+49 5)
 
 Vorsätzliche oder fahrlässige Widerhandlungen gegen dieses Gesetz oder Strafdie sich darauf stützenden Verordnungen und Verfügungen werden, soweit bestimmungen)
 nicht besondere Strafbestimmungen anwendbar sind, mit Busse bis 20 000
@@ -1020,29 +1034,32 @@ Franken geahndet.
 2
 Personen, die gewerbsmässig oder wiederholt handeln, werden mit
 Busse bis 100 000 Franken bestraft.
-3 5)
+3 6)
 Verstösse gegen Artikel 15a werden von der Gemeinde mit Busse bis
 zu 1 000 Franken, im Wiederholungsfall bis zu 5 000 Franken geahndet.
 Sie können im Ordnungsbussenverfahren nach kantonalem Recht geahndet werden.
-4 6)
+4 7)
 In leichten Fällen kann eine Verwarnung ausgesprochen werden.
 1
 
-1) Aufgehoben gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom
+1)
 
+Aufgehoben gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom
 28. Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen; mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
-2) Neue Nummerierung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006,
+2) Aufgehoben gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom
+28. Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen; mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
+3) Neue Nummerierung gemäss GRB vom 19. Oktober 2005, GRP 2005/2006,
 551; B vom 28. Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen; mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
-3) Fassung gemäss Art. 47 des Krankenpflegegesetzes; BR 506.000
-4) Fassung sowie Einfügung von Absatz 3 gemäss GRB vom 19. Oktober 2005,
+4) Fassung gemäss Art. 47 des Krankenpflegegesetzes; BR 506.000
+5) Fassung sowie Einfügung von Absatz 3 gemäss GRB vom 19. Oktober 2005,
 GRP 2005/2006, 551; B vom 28. Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen; mit RB vom 14. März 2006 auf den 1. April
 2006 in Kraft gesetzt.
-5) Fassung gemäss Anhang Ziffer 8 EGzStPO, KA 2010 2405; am 1. Januar 2011
+6) Fassung gemäss Anhang Ziffer 8 EGzStPO, KA 2010 2405; am 1. Januar 2011
 in Kraft getreten
-6) Neue Absatznumerierung als Folge der Einfügung von Abs. 3 gemäss GRB vom
+7) Neue Absatznumerierung als Folge der Einfügung von Abs. 3 gemäss GRB vom
 19. April 2007, 1737.
 
-1.01.2011
+1.01.2012
 
 19
 
@@ -1100,7 +1117,7 @@ den 1. März 2008 in Kraft gesetzt.
 
 20
 
-1.01.2011
+1.01.2012
 
 Gesundheitsgesetz des Kantons Graubünden
 
@@ -1152,7 +1169,7 @@ mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
 Abschnitt wurde auf den 1. Juli 1986 in Kraft gesetzt.
 7) Aufgehoben gemäss GRB vom 19. Oktober 2005, GRP 2005/2006, 551; B vom
 28. Juni 2005, 789; das Referendum ist am 25. Januar 2006 unbenutzt abgelaufen; mit RB vom 14. März 2006 auf den 1. April 2006 in Kraft gesetzt.
-1.01.2011
+1.01.2012
 
 21
 
@@ -1189,4 +1206,4 @@ Art.
 
 22
 
-1.01.2011
+1.01.2012
