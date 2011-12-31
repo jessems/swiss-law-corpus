@@ -1,764 +1,1555 @@
 ---
 jurisdiction: "VS"
 number: "520.100"
-title: "Vollzugsverordnung zum Ausführungsgesetz des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz"
+title: "Ausführungsverordnung zum Gesetz über den Zivilschutz"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/97325/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/97329/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19131"
 format: "pdf"
 ---
 
 520.100
--1-
 
-Ordonnance d'exécution
-de la loi d'application de la loi fédérale sur la protection de la population et sur la protection civile
-du 7 décembre 2005
+Ordonnance
+d'exécution de la loi sur la protection civile
+(OPCi)
+du 26.01.2011 (état 01.01.2012)
 
 Le Conseil d'Etat du canton du Valais
-vu les articles 57 alinéa 1 de la Constitution cantonale et 89 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs;
-vu les articles 2, 5, 10 et 21 de la loi d'application de la loi fédérale sur la protection de la population et la protection civile du 11 février 2005;
-sur la proposition du Département des finances, des institutions et de la sécurité,
+vu l’article 57 alinéa 1 de la Constitution cantonale;
+vu l’article 89 de la loi sur l'organisation des Conseils et les rapports entre
+les pouvoirs du 28 mars 1996;
+vu l'article 54 de la loi cantonale sur la protection civile du 10 septembre
+2010 (LPCi);
+vu l'ordonnance fédérale sur la protection civile du 5 décembre 2003;
+vu l'ordonnance fédérale sur les interventions de la protection civile en faveur de la collectivité du 6 juin 2008;
+vu l'ordonnance fédérale concernant les fonctions, les grades et la solde
+dans la protection civile du 9 décembre 2003;
+vu les instructions émises par la Confédération dans le domaine de la protection civile;
+vu la loi sur les communes du 5 février 2004;
+sur la proposition du Département de la sécurité, des affaires sociales et de
+l'intégration,
 arrête:
 
-Chapitre 1: Information
+1 Dispositions générales et autorités compétentes
 Art. 1
-Informations générales
+
+But
+
+La présente ordonnance a pour but de préciser et compléter les dispositions de la loi cantonale sur la protection civile du 10 septembre 2010 (ciaprès: la loi).
 1
-L'office cantonal de la protection civile (office cantonal), les communes et
-les commandants de la protection civile informent régulièrement la population
-sur le but et les tâches de la protection civile.
-2
-Le département dont relève la protection civile (département), les communes
-et les exploitants d'ouvrages d'accumulation renseignent régulièrement la population sur le comportement à adopter en cas d'alarme générale et d'alarmeeau.
-3
-Le département et les communes recherchent la collaboration des sections
-valaisannes de l'Union suisse pour la protection civile, des partenaires de la
-protection de la population et d'autres institutions.
-Art. 2
-Information des autorités
-Le département informe périodiquement le Conseil d'Etat et le Grand Conseil
-sur l'état de préparation de la protection civile.
-Art. 3
-Information en cas d'intervention
+
+* Tableaux des modifications à la fin du document
+
 1
-En cas d'intervention de la protection civile, l'information publique relève,
-sous réserve d'une délégation de compétence, de l'office cantonal dans les cas
-mineurs.
 
 520.100
--22
+Art. 2
 
-Dans les cas d'importance majeure, elle relève du Conseil d'Etat, respectivement du préfet ou du conseil municipal.
+Exécution des tâches (art. 5, 6 LPCi)
 
-Chapitre 2 : Alarme
+Le département en charge de la sécurité exerce ses tâches de conduite,
+de coordination et de surveillance de la protection civile par l'intermédiaire
+du service dont dépend la protection civile (ci-après: le service).
+1
+
+Le service exerce notamment ses tâches par l'intermédiaire de l'office
+cantonal de la protection civile (ci-après: l'office).
+2
+
+La compétence de conclure des mandats de prestations avec les communes sièges des OPC appartient au département. Le service participe,
+conformément aux indications du département et aux directives du Conseil
+d'Etat, à la préparation des mandats de prestations et des plans de réalisation.
+3
+
+La compétence de conclure les avenants aux mandats de prestations
+conclus avec les communes sièges des OPC peut être déléguée au service.
+4
+
+Le département en charge de la santé, par l'intermédiaire du service de la
+santé publique, d'entente avec le service, est compétent pour prendre les
+mesures incombant à l'Etat en matière de constructions du service sanitaire.
+5
+
+Art. 3
+
+Information
+
+Dans les cas courants et par délégation de compétence, l'information publique en cas d'intervention de la protection civile relève du service.
+1
+
+L'information en situation particulière et extraordinaire est réglée par la législation sur l'organisation en cas de catastrophes et de situations extraordinaires.
+2
+
+2 Organisations de protection civile
 Art. 4
 
-Préparation, ordre d'alarme et diffusion des consignes de
-comportement
+Zones d'intervention (art. 8 LPCi)
+
+En vue de garantir des engagements de proximité et une coordination des
+moyens à l'échelon local, chaque organisation de protection civile (ci-après:
+OPC) est divisée en zones d'intervention.
 1
-La préparation de l'alarme, l'ordre d'alarme et la diffusion des consignes de
-comportement sont réglés par la loi sur l'organisation en cas de catastrophes et
-de situations extraordinaires.
+
 2
-Jusqu'à l'entrée en vigueur des dispositions y relatives de la loi sur l'organisation en cas de catastrophes et de situations extraordinaires, la préparation de
-l'alarme, l'ordre d'alarme et la diffusion des consignes de comportement sont
-réglés dans une directive du Conseil d'Etat.
+
+520.100
+Les critères suivants sont notamment pris en considération dans la délimitation des zones d'intervention:
+2
+
+a)
+b)
+c)
+d)
+e)
+
+un organe de conduite communal ou intercommunal constitué ou en
+cours de constitution;
+le résultat de l'analyse des risques et des dangers dans la région
+considérée;
+l'existence d'un centre de secours incendie de type B;
+l'existence de postes de commandement régionaux;
+la population résidente permanente, le nombre de lits touristiques et
+les axes de circulation.
+
 Art. 5
-Déclenchement
-La commune désigne les responsables afin que le déclenchement de l'alarme
-puisse être assuré en tout temps.
+1
+
+Structure et effectifs réglementaires (art. 8 LPCi)
+
+Les deux types d'OPC ci-après sont constitués:
+
+a)
+b)
+
+l'OPC de type A, dotée de maximum 600 personnes astreintes à servir dans la protection civile;
+l'OPC de type B, dotée de maximum 450 personnes astreintes à ser vir dans la protection civile.
+
+Les OPC de Viège, de Sion et de Martigny constituent des organisations
+de type A.
+2
+
+Les OPC de Brigue-Glis, de Sierre et de Monthey constituent des organisations de type B.
+3
+
+Chaque OPC comprend au moins un groupe d'intervention rapide (ciaprès: GIR), prêt à appuyer les autres partenaires de la protection de la population en l'espace d'une à quatre heures.
+4
+
+Le service précise, par voie de directives, les effectifs réglementaires nécessaires à chaque organisation ainsi que leur structure organisationnelle.
+5
+
 Art. 6
-Mise en place des moyens d'alarme
+
+Mission (art. 3 LPCi)
+
+Chaque OPC est chargée de planifier, gérer et diriger l'engagement des
+formations de protection civile en cas de situation ordinaire, particulière et
+extraordinaire, conformément aux principes arrêtés dans le mandat de
+prestations.
 1
-Les communes installent les moyens d'alarme stationnaires pour déclencher
-l'alarme générale conformément aux prescriptions techniques des organes
-fédéraux et de l'office cantonal.
+
+Chaque OPC est tenue d'appuyer les autres organisations partenaires
+mentionnées à l'article 3 de la loi fédérale sur la protection de la population
+et sur la protection civile.
 2
-Elles acquièrent des sirènes mobiles pour les secteurs ne pouvant être atteints
-par les moyens stationnaires.
+
 3
-Elles planifient les mesures nécessaires à l'information des personnes ne
-pouvant être atteintes par les moyens usuels d'alarme.
+
+520.100
+3 Commission de l'OPC
 Art. 7
-Essais d'alarme
+
+Composition de la commission de l'OPC (art. 10 LPCi)
+
+Le Conseil d'Etat nomme au début de chaque période administrative communale une commission par OPC.
 1
-Les essais d'alarme sont effectués conformément aux prescriptions des offices fédéraux compétents et de l'office cantonal.
+
 2
-Le département en avise la population par la voie du Bulletin officiel et des
-médias.
+
+Le chef de service ou le chef de l'office siègent au sein des commissions.
+
+Peuvent être invités à assister aux séances de la commission de l'OPC,
+avec voix consultative, le commandant de la protection civile ou son suppléant, des représentants des administrations cantonale et communales ou
+des experts.
 3
-Les organisations de protection civile collaborent aux essais annuels d'alarme
-selon les directives de l'office cantonal.
+
+La commission de l'OPC désigne en son sein un président et un secrétaire.
+4
+
+5
+
+Le soutien juridique et administratif est assuré par le service.
+
 Art. 8
-Surveillance
-L'office cantonal veille à ce que les communes s'acquittent de leurs obligations en matière d'alarme.
+
+Attributions (art. 10 LPCi)
+
+Chaque commission donne son préavis au service, lorsqu'elle en est requise, en particulier sur:
+1
+
+a)
+b)
+c)
+d)
+
+la nomination du personnel professionnel de l'OPC;
+le budget de l'OPC;
+les options importantes en matière de politique de sécurité au sein de
+l'OPC;
+toute autre question technique ou d'intérêt général.
+
+Chaque commission peut formuler à la direction de l'OPC des demandes
+d'interventions de la protection civile en faveur de la collectivité.
+2
+
+Chaque commission est régulièrement tenue informée par le commandant
+des activités de l'OPC.
+3
+
+Chaque commission peut demander à être entendue sur les points énoncés à l'alinéa 1 ou formuler toute proposition qui lui paraît pertinente.
+4
+
 Art. 9
-Tâches du commandant de la protection civile
+
+Fonctionnement (art. 10 LPCi)
+
+Les décisions, préavis et propositions des commissions sont adoptés à la
+majorité des membres présents.
 1
-Le commandant de la protection civile planifie les mesures de protection en
-faveur de la population en collaboration avec l'office cantonal, l'organe civil
-de conduite communal ou intercommunal, les exploitants d'ouvrages d'accumulation et les organisations partenaires.
+
+Si les circonstances l'exigent, les commissions peuvent être consultées
+par voie de correspondance postale ou électronique.
+2
+
+4
 
 520.100
--32
-
-Ces mesures concernent en particulier:
-a) la protection de la population sur place;
-b) les instructions d'évacuation;
-c) les zones de rassemblement et les itinéraires pour s'y rendre;
-d) les modalités d'information à la population.
+Chaque commission se réunit au moins une fois l'an. Celle-ci tient lieu de
+rapport.
 3
-Il veille notamment au bon fonctionnement des installations d'alarme générale et à la couverture de l'alarme générale et de l'alarme-eau dans les zones
-d'habitation et sur les lieux de travail. En cas de carence, il présente des propositions d'amélioration aux autorités compétentes.
+
+Les frais afférents au fonctionnement des commissions sont couverts par
+le budget ordinaire des OPC concernées.
 4
-Lors du déclenchement de l'alarme, le commandant de la protection civile
-assume notamment les tâches suivantes:
-a) collaboration à la transmission de l'alarme mobile et téléphonique pour les
-secteurs ne pouvant pas être atteints par le dispositif de sirènes stationnaires;
-b) évacuation de la population dans les zones menacées;
-c) organisation et gestion des centres d'accueil;
-d) soutien aux organisations partenaires.
+
+Pour le surplus, le département édicte les directives nécessaires à l'organisation et au fonctionnement des commissions.
+5
+
+4 Personnel de la protection civile
 Art. 10
-Frais
-1
-Les frais relatifs à l'acquisition des moyens d'alarme incombent à la Confédération.
-2
-Le canton assume les coûts liés à l'exploitation et à l'entretien de la centrale
-d'alarme (alarme générale).
-3
-Les communes assument les coûts liés à l'exploitation et l'entretien des sy stèmes de transmission d'alarme à la population (alarme générale) sur leur territoire.
 
-Chapitre 3: Entraide et détachements régionaux d'intervention
-Section 1: Entraide en cas d'engagement
+Annonce aux centres de recrutement (art. 11 LPCi)
+
+L'office annonce annuellement aux commandants des centres de recrutement le nombre de personnes astreintes nécessaires par fonction de base
+ainsi que la période et le lieu de l'instruction de base.
+1
+
 Art. 11
-Principe
+
+Incorporation des personnes astreintes (art. 11 LPCi)
+
+A l'issue de l'instruction de base, l'office procède à l'incorporation de la
+personne astreinte.
 1
-L'entraide est organisée conformément aux principes de solidarité et de subsidiarité fixés par la loi sur l'organisation en cas de catastrophes et de situations extraordinaires.
+
 2
-Les communes non touchées sont tenues d'apporter leur soutien aux communes sinistrées.
+
+L'OPC procède à l'incorporation dans les différentes sections.
+
 3
-Le département tranche définitivement toute contestation entre communes
-sur le principe de l'entraide.
+
+Pour le surplus, l'article 11 alinéa 3 de la loi demeure réservé.
+
 Art. 12
-Autorités compétentes
-1
-L'entraide avec les communes limitrophes est sollicitée par la commune sinistrée.
-2
-L'entraide au niveau régional, cantonal et intercantonal est de la compétence
-du département.
 
-520.100
--4Art. 13
-Mise à disposition
-Sur requête du département, les communes sont tenues de mettre à disposition
-de la commune sinistrée, les membres de l'OPC, le matériel, les constructions
-protégées et les abris publics.
-Art. 14
-Dispositions communes a) conduite
-Les formations de protection civile engagées pour apporter l'entraide sont
-dirigées par leur commandant de la protection civile respectif ou une personne
-astreinte désignée par celui-ci.
-Art. 15
-b) service
-L'office cantonal peut exiger le remplacement des cours et cours de répétition
-communaux par des interventions de secours exécutées au profit d'une mesure
-d'entraide.
+Personnel de réserve, conditions et compétence (art. 11 LPCi)
 
-Section 2: Formations cantonales et régionales
-Art. 16
-Structure
+En principe, les personnes astreintes sont incorporées dans le personnel
+de réserve lorsque l'effectif réglementaire est atteint.
 1
-Chaque détachement régional d'intervention comprend les services suivants:
-a) aide à la conduite;
-b) assistance;
-c) appui;
-d) logistique.
+
+La personne astreinte qui n'a pas suivi d'instruction de base lorsqu'elle a
+atteint l'âge de 26 ans révolus est incorporée dans le personnel de réserve.
 2
-Le détachement cantonal de spécialistes comprend les services suivants:
-a) protection ABC (atomique, biologique, chimique);
-b) aide psychologique;
-c) appréciation et appui lors des dangers naturels.
+
+La personne qui n'obtient pas les qualifications requises à la fin de son
+instruction de base ou dont le comportement aura perturbé le bon déroulement des services de protection civile peut aussi être incorporée dans le
+personnel de réserve.
 3
-Les éléments sanitaires comprennent:
-a) un service médicalisé;
-b) un service soins.
-Art. 17
-Service sanitaire
-Le service sanitaire est tenu d'assurer:
-a) le soutien des partenaires d'intervention et du service de la santé publique
-lors de situations extraordinaires;
-b) la prise en charge de personnes malades, âgées ou handicapées lors d'actions d'évacuation.
-Art. 18
-Etat de préparation
-1
-Les éléments des détachements régionaux d'intervention, du détachement
-cantonal de spécialistes et des détachements sanitaires régionaux doivent pouvoir être engagés en l'espace d'une à six heures dans les zones sinistrées.
-2
-La section sanitaire de première intervention doit cependant être opérationnelle sans délai.
-3
-Les modalités relatives à la préparation des détachements sont réglées par
-des directives du département.
 
-520.100
--5-
-
-Section 3: Organisations communales et intercommunales
-de protection ci vile (OPC)
-Art. 19
-Structure
-1
-Les OPC comprennent les services suivants:
-a) aide à la conduite;
-b) protection et assistance;
-c) protection des biens culturels (PBC);
-d) appui;
-e) logistique.
-2
-L'office cantonal peut organiser certains services au niveau régional.
-Art. 20
-Etat de préparation a) principe
-1
-Les OPC doivent pouvoir être engagées avec les formations de première
-intervention en l'espace d'une à quatre heures dans les zones sinistrées. Les
-autres moyens, réservistes non compris, doivent pouvoir être engagés dans les
-24 heures.
-2
-Les modalités relatives à la préparation des OPC sont réglées par des directives du département.
-Art. 21
-b) mesures préventives
-En vue de prévenir des situations extraordinaires déterminées, le Conseil
-d'Etat peut ordonner aux OPC de mettre à disposition des communes ou autorités concernées:
-a) leurs astreints;
-b) leur matériel;
-c) les constructions protégées et abris publics.
-Art. 22
-Affectation des personnes astreintes
-L'office cantonal affecte les nouveaux astreints aux différentes organisations
-de protection civile. Cette opération est en principe effectuée lors de la participation de l'astreint à l'instruction de base.
-Art. 23
-Grades
-Le département fixe par voie de décision les grades:
-a) des commandants de la protection civile et de leurs suppléants;
-b) des chefs des détachements cantonaux et régionaux et de leurs suppléants;
-c) des cadres et des spécialistes des éléments sanitaires;
-d) des cadres et des spécialistes des groupes de spécialistes.
-Art. 24
-Commandant de la protection civile
-Le commandant de la protection civile, lequel doit disposer de la formation
-requise, est nommé par le conseil municipal, l'office cantonal entendu.
-
-520.100
--6-
-
-Chapitre 4: Matériel
-Art. 25
-Acquisition
-1
-L'office cantonal fixe l'attribution aux OPC du matériel de protection civile
-fourni par la Confédération.
-2
-Il acquiert l'équipement personnel et le matériel des détachements cantonaux
-et des formations cantonales.
-3
-Chaque OPC acquiert l'équipement personnel complémentaire, ainsi que le
-matériel nécessaire à l'exécution de ses tâches. Le Conseil d'Etat peut imposer
-certaines acquisitions.
+Le personnel de réserve non instruit ne peut pas être convoqué à des interventions et à des cours de répétition.
 4
-Le matériel acquis au moyen des contributions de remplacement appartient
-aux OPC.
-Art. 26
 
-Entretien a) notion
+Le personnel de réserve instruit peut être convoqué à des interventions
+en situation particulière et extraordinaire.
+5
 
-1
-
-L'entretien s'entend des mesures propres à conserver le matériel et à rétablir
-son parfait état de fonctionnement.
-2
-Il comprend les travaux de maintenance, les réparations et les contrôles.
-Art. 27
-b) responsables du matériel
-1
-L'office cantonal et les OPC désignent un ou plusieurs responsables pour
-assurer l'emmagasinage et l'entretien de leur matériel.
-2
-L'office communal ou intercommunal de protection civile tient un inventaire
-détaillé du matériel de protection de l'OPC. Il en assure également l'administration.
-Art. 28
-c) réparations
-1
-L'OPC peut confier les réparations au centre cantonal de réparation (centre)
-ou à une entreprise privée. Le centre facture les réparations au tarif usuel.
-2
-Le centre assure, dans la mesure du possible, l'approvisionnement des communes en pièces de rechange.
-Art. 29
-Contrôles officiels
-L'office cantonal contrôle régulièrement l'emmagasinage, l'administration et
-l'entretien du matériel des OPC. Il prescrit les mesures propres à éliminer les
-lacunes.
-Art. 30
-Utilisation à d'autres fins
-1
-Le commandant de la protection civile est compétent pour remettre à titre de
-prêt le matériel excédentaire à des partenaires ou des tiers. Il en transmet une
-liste à l'office cantonal.
-2
-Le matériel de première intervention ne peut être mis à la disposition de tiers.
-3
-Le département détermine le matériel de première intervention indispensable
-aux OPC.
+5
 
 520.100
--7Art. 31
-Gestion du matériel excédentaire
-1
-Dans le cadre de l'entraide régionale, le département constitue un pool avec
-le matériel excédentaire.
-2
-La gestion du matériel excédentaire incombe à l'office cantonal.
+L'office est compétent pour incorporer des personnes astreintes dans le
+personnel de réserve.
+6
 
-Chapitre 5: Appréciation médicale permettant de constater
-l'aptitude à effectuer un service de protection civile
-en rapport avec une prestation de service
+Art. 13
+
+Volontariat - Procédure (art. 12 LPCi)
+
+La personne qui désire s'engager à titre volontaire dans la protection civile
+fait parvenir une demande écrite au commandant de la protection civile de
+son lieu de domicile, au moyen du formulaire prévu à cet effet.
+1
+
+Le commandant transmet la requête à l'office, accompagnée de son préavis.
+2
+
+L'office décide de l'admission du volontaire, sous réserve de la décision
+d'aptitude rendue en vertu de l'ordonnance fédérale sur le recrutement.
+3
+
+Le volontaire, dont la demande d'admission est acceptée et s'il est soumis
+au recrutement, reçoit les informations nécessaires en matière de recrutement par l'office en charge des affaires militaires.
+4
+
+Art. 14
+1
+
+Volontariat - Durée (art. 12 LPCi)
+
+La durée minimale du volontariat est de trois ans.
+
+A l'issue de ce délai, le volontariat est renouvelé tacitement d'année en
+année jusqu'à ce que la personne atteint l'âge de 50 ans révolus et pour
+autant qu'aucune demande écrite de libération n'ait été formulée.
+2
+
+La demande de libération doit parvenir à l'office au plus tard trois mois
+avant la fin de l'engagement convenu.
+3
+
+Art. 15
+
+Libération anticipée (art. 13 LPCi)
+
+L'office décide de la libération anticipée et de la réintégration dans la protection civile, conformément aux directives fédérales en la matière.
+1
+
+La demande de libération anticipée est adressée par le requérant à l'office
+au moyen du formulaire prévu à cet effet, accompagné du livret de service
+de la personne astreinte.
+2
+
+Pour la libération anticipée des sapeurs-pompiers, le préavis de l'office
+cantonal du feu est requis.
+3
+
+Lorsque le motif de libération anticipée a pris fin, le requérant est tenu de
+l'annoncer à l'office dans les trois mois à compter de la fin du motif de libération.
+4
+
+6
+
+520.100
+Art. 16
+
+Exemption - Exclusion (art. 14 LPCi)
+
+L'exemption de la protection civile est prononcée d'office par l'office
+lorsque les conditions prévues par le droit fédéral sont remplies.
+1
+
+L'office procède, à la fin de chaque année civile, à la libération des personnes astreintes qui ont accompli leurs obligations de servir et en avise
+les intéressés.
+2
+
+Le service décide de l'exclusion ou de la réintégration dans la protection
+civile, le commandant compétent entendu.
+3
+
+Art. 17
+
+Ajournement de service et congés - Compétence (art. 15 LPCi)
+
+L'autorité chargés de convoquer décide des ajournements de service et
+des congés requis avant le début du service.
+1
+
+Durant le service, la compétence pour accorder les congés et les licenciements administratifs appartient au directeur de cours, respectivement au
+commandant de la formation engagée.
+2
+
+L'ajournement de service et le congé ne peuvent être octroyés que pour
+des motifs impérieux. Les dispositions de l'ordonnance fédérale concernant
+les obligations militaires sont applicables par analogie.
+3
+
+En cas d'ajournement d'un service d'instruction, l'office fixe le cours de
+rattrapage à accomplir en principe la même année.
+4
+
+En cas d'ajournement d'un cours de répétition, le commandant fixe le
+cours de rattrapage à accomplir en principe la même année.
+5
+
+Art. 18
+
+Ajournement de service et congés pour des raisons de santé
+(art. 15 LPCi)
+
+L'appréciation médicale de l'aptitude à faire service des personnes astreintes est de la compétence:
+1
+
+a)
+b)
+
+du médecin-conseil de l'autorité chargée de convoquer, si la requête
+est présentée avant l'entrée en service;
+du médecin de service, si la requête est présentée pendant le service.
+
+La personne malade ou accidentée qui peut se déplacer doit se présenter
+à l'entrée en service.
+2
+
+L'ordonnance fédérale concernant l'appréciation médicale des personnes
+astreintes à servir dans la protection civile est applicable pour le surplus.
+3
+
+7
+
+520.100
+Art. 19
+
+Grades et conditions de nomination des commandants de la
+protection civile et personnel professionnel (art. 45 LPCi)
+
+La nomination des commandants des OPC est subordonnée aux conditions suivantes:
+1
+
+a)
+b)
+c)
+
+être chef de section dans la protection civile depuis au moins trois
+ans;
+avoir suivi ou s'engager à suivre la formation fédérale requise au
+cours de l'année suivant la nomination;
+avoir suivi ou s'engager à suivre la formation fédérale destinée au
+personnel enseignant à temps partiel de la protection civile au cours
+de l'année suivant la nomination.
+
+Le département fixe par voie de décision les grades attribués aux commandants des OPC.
+2
+
+L’échelon de conduite des OPC est constitué d’un maximum de 400 pour
+cent d’emplois professionnels plein temps.
+3
+
+Le service procède à l'incorporation des personnes astreintes aux diverses fonctions et leur attribue un grade, le commandant entendu. Ceux-ci
+sont attribués conformément à l'ordonnance fédérale sur les fonctions, les
+grades et la solde dans la protection civile.
+4
+
+Les cadres ne peuvent être promus qu'après avoir accompli l'instruction
+nécessaire à l'exercice de leur nouvelle fonction.
+5
+
+Après que l'intéressé ait accompli au moins deux cours de répétition, le
+service est compétent pour promouvoir les officiers, sous-officiers et soldats de la protection civile au grade supérieur prévu, le commandant entendu.
+6
+
+5 Convocation et tenue des contrôles
+Art. 20
+
+Convocation en vue d'intervention en situation ordinaire (art.
+16, 18 LPCi)
+
+En situation ordinaire, la convocation en la forme écrite doit parvenir aux
+personnes astreintes au moins six semaines avant le début de l'intervention.
+1
+
+8
+
+520.100
+La planification annuelle des services d'entretien adressée au personnel
+affecté à la maintenance des constructions protégées et du matériel vaut
+convocation. La solde due pour des périodes répétées de service d'au
+moins deux heures consécutives est versée lors du dernier service effectué
+dans l'année civile, huit heures ou un reste d'au moins deux heures
+donnent droit à une solde journalière.
+2
+
+La convocation des personnes astreintes en vue d'interventions en faveur
+de la collectivité à l'échelon cantonal, national ou international ordonnée par
+le canton est adressée par l'office.
+3
+
+La convocation des personnes astreintes en vue d'intervention en faveur
+de la collectivité à l'échelon régional est adressée par l'OPC concernée.
+4
+
+La convocation des groupes d'intervention rapide (GIR) peut être ordonnée sans délai par l'office ou par le commandant de l'OPC et est transmise
+selon les modalités prévues à l'article 22 alinéa 2 de la présente ordonnance.
+5
+
+Art. 21
+
+Interventions en faveur de la collectivité, limitation du nombre
+de jours de service (art. 18 LPCi)
+
+Le nombre de jours de service consacrés aux interventions en faveur de
+la collectivité au niveau cantonal est limité à 14 jours par personne astreinte
+et par année civile.
+1
+
+Art. 22
+
+Convocation en vue d'intervention en situation particulière et
+extraordinaire (art. 17 LPCi)
+
+En situation particulière et extraordinaire, l'office ou le commandant de
+l'OPC concernée peut convoquer les personnes astreintes sans délai.
+1
+
+Sur requête de l'organe compétent chargé de la conduite ou du commandant de la protection civile, la centrale d'alarme des sapeurs-pompiers
+transmet l'ordre d'intervention à la protection civile du lieu concerné par
+l'événement.
+2
+
+L'ordre d'intervention est transmis par alarme téléphonique ou à l'aide de
+tout autre moyen électronique et vaut convocation.
+3
+
+La personne astreinte est tenue d'entrer en service, conformément à
+l'ordre reçu.
+4
+
+9
+
+520.100
+Art. 23
+
+Tenue des contrôles (art. 20 LPCi)
+
+Le fichier de contrôle des personnes astreintes comprend les nom, prénom, adresse, lieu d'origine et de domicile, date de naissance, langue maternelle, numéro AVS, profession, fonction, grade, affectation, jours et services accomplis, motifs de libération anticipée, d'exemption ou d'exclusion.
+1
+
+Les données visées à l'alinéa 1 sont détruites un an au plus tard après la
+libération de l'obligation de servir ou à la fin de la période de volontariat.
+2
+
+Le service dispose des données du système de gestion de personnel de
+l'armée, conformément aux dispositions fédérales y relatives.
+3
+
+Le service dispose d'un accès à la plate-forme informatique cantonale du
+registre des habitants en ce qui a trait aux données nécessaires au
+contrôle du domicile des personnes astreintes à servir dans la protection civile.
+4
+
+La loi sur l'harmonisation des registres des habitants et d'autres registres
+de personnes est applicable pour le surplus.
+5
+
+Art. 24
+
+Taxe d'exemption de l'obligation de servir
+
+L'office communique par voie électronique à l'unité administrative cantonale chargée de la perception de la taxe d'exemption de l'obligation de servir, au plus tard le 31 janvier de chaque année civile, la liste des personnes
+astreintes ayant fait du service dans la protection civile au cours de l'année
+précédente.
+1
+
+6 Instruction
+Art. 25
+
+Instruction (art. 21 LPCi)
+
+Sous réserve de la compétence expressément réservée à la Confédération par le droit fédéral, l'office assure l'instruction des personnes astreintes
+à servir dans la protection civile.
+1
+
+Il dispose à cet effet du personnel instructeur professionnel nécessaire,
+du personnel professionnel des OPC et d'un centre cantonal d'instruction.
+2
+
+Il édicte les instructions nécessaires sur la formation des personnes astreintes, en particulier sur la formation des cadres et des spécialistes des
+OPC.
+3
+
+10
+
+520.100
+L'instruction des cadres et des spécialistes est organisée en collaboration
+avec la Confédération et les autres cantons.
+4
+
+5
+
+Le service règle la collaboration intercantonale en matière d'instruction.
+
+Art. 26
+1
+
+Durée de l'instruction (art. 21 LPCi)
+
+Le service d'instruction dure:
+
+a)
+b)
+c)
+
+deux semaines pour l'instruction de base;
+une semaine pour chaque nouvelle fonction de cadre;
+cinq jours au maximum pour le perfectionnement, selon la fonction
+exercée.
+
+Art. 27
+
+Planification générale annuelle (art. 22 LPCi)
+
+Le service élabore chaque année une planification générale des services
+d'instruction et des cours de répétition qui ont lieu dans le canton.
+1
+
+2
+
+Ce plan indique, notamment, le genre, le lieu et la date de ces services.
+
+La planification des dates des cours de répétition est établie par l'office,
+d'entente avec les commandants des OPC et doit en principe assurer un
+engagement de la protection civile tout au long de l'année.
+3
+
+Le service arrête annuellement les objectifs des cours de répétition et en
+supervise la préparation et l'exécution.
+4
+
+Art. 28
+
+Durée des cours de répétition - Inspection des OPC (art. 21
+LPCi)
+
+La durée des cours préparatoires est fixée à trois jours au maximum par
+année.
+1
+
+La durée des cours de répétition des membres de l'échelon du personnel,
+des cadres et des spécialistes est fixée par le droit fédéral.
+2
+
+Les OPC sont inspectées au minimum chaque deux ans par un instructeur professionnel de l'office.
+3
+
+L'office peut ordonner que les cours de répétition se déroulent au centre
+cantonal d'instruction.
+4
+
+11
+
+520.100
+Art. 29
+
+Programme annuel et préavis de service (art. 22 LPCi)
+
+L'office publie annuellement le programme des cours de répétition et les
+objectifs à atteindre, défini par le service en conformité avec le mandat de
+prestations conclu entre le canton et les communes sièges.
+1
+
+Un préavis de service est adressé à chaque astreint concerné à la fin de
+chaque année civile par l'autorité chargée de convoquer.
+2
+
+7 Régime d'autorisation
+Art. 30
+
+Cours de répétition - Procédure
+
+Au moins huit semaines avant le début du cours de répétition, le commandant de la protection civile adresse à l'office une demande écrite, au moyen
+du formulaire prévu à cet effet, accompagné des documents suivants:
+1
+
+a)
+b)
+c)
+2
+
+un programme détaillé du service;
+le budget du cours;
+les éventuelles demandes de matériel.
+
+Après le service, il communique à l'office:
+
+a)
+b)
+
+un rapport de cours;
+les propositions pour les services d'avancement.
+
+Art. 31
+
+Interventions en faveur de la collectivité - Requête des communes
+
+Les communes qui requièrent l'intervention de la protection civile à leur
+profit adressent une requête écrite au service en principe jusqu'au 30 septembre de l'année précédant les travaux envisagés.
+1
+
 Art. 32
-Médecins-conseils
-1
-Pour tous les services de protection civile, l'autorité de convocation désigne
-un médecin-conseil compétent pour l'appréciation médicale des personnes qui:
-a) ne peuvent pas entrer en service pour des raisons de santé;
-b) demandent à passer la visite sanitaire d'entrée;
-c) ont besoin d'un traitement médical durant le service;
-d) demandent à passer la visite sanitaire de sortie.
-2
-L'ordonnance du 5 décembre 2003 concernant l'appréciation médicale des
-personnes astreintes à servir dans la protection civile (OAMP) est applicable
-pour le surplus.
-Art. 33
-Honoraires
-Les honoraires des médecins-conseils sont calculés conformément au "tarif
-médical AA, AM, AI" appliqué sur le plan suisse dans le domaine extrahospitalier par les assureurs accidents.
-Art. 34
-Frais
-1
-Sur présentation des pièces justificatives utiles, le canton couvre les frais de
-déplacement en transport public liés aux convocations auprès des médecinsconseils.
-2
-Les personnes astreintes à servir dans la protection civile supportent ellesmêmes les frais liés aux dossiers médicaux qu'elles produisent.
 
-Chapitre 6: Tenue des contrôles des personnes astreintes
+Interventions en faveur de la collectivité - Requêtes émanant
+d'organismes publics ou privées
+
+Les demandes d'engagement de la protection civile formulées par des organisations, des associations ou des exposants doivent être déposées par
+écrit auprès du service, jusqu'au 30 septembre de l'année précédant l'engagement envisagé.
+1
+
+Les requérants doivent exposer leurs besoins ainsi que la nature et la durée de l'engagement.
+2
+
+12
+
+520.100
+3
+
+Ils joignent à leur requête les documents nécessaires, notamment:
+
+a)
+b)
+c)
+
+une copie des statuts de l'association;
+un programme détaillé de la manifestation;
+le budget de la manifestation ou des travaux requis.
+
+Art. 33
+
+Autorité compétente et décision
+
+Les demandes parvenant au service dans les délais prescrits sont transmises au commandant de l'OPC concernée pour détermination.
+1
+
+La direction de l'OPC concernée retourne les dossiers à l'office, accompagnés de leur préavis.
+2
+
+L'office se détermine sur les demandes et annonce à l'office fédéral compétent toutes les interventions approuvées, avant qu'elles ne débutent.
+3
+
+Lorsque l'engagement concerne plusieurs OPC, l'office désigne l'OPC
+chargée de la coordination et de la conduite.
+4
+
+Sont notamment fixés dans la décision la durée de l'intervention, le
+nombre maximal de jours de service consacrés à l'événement et l'enveloppe financière.
+5
+
+Demeure réservée la procédure prévue par le droit fédéral pour les interventions sur le plan national.
+6
+
+Art. 34
+
+Interventions en faveur de la collectivité sur le plan national
+
+Toute demande d'interventions de la protection civile en faveur de la collectivité sur le plan national est déposée auprès de l'office, au moyen du
+formulaire officiel prévu à cet effet, au plus tard deux ans et trois mois
+avant le début de l'intervention, conformément à l'ordonnance fédérale sur
+les interventions de la protection civile en faveur de la collectivité.
+1
+
+Celui-ci la complète par une prise de position concernant les possibilités
+d'intervention et la disponibilité des ressources en personnel et en matériel
+puis la transmet à l'office fédéral chargé de statuer.
+2
+
+13
+
+520.100
+8 Matériel et systèmes télématiques
 Art. 35
-Autorité compétente
-La tenue du contrôle de base des personnes astreintes à servir dans la protection civile incombe à l'office cantonal.
+
+Maintenance et contrôle périodique du matériel et dispositions
+de procédure (art. 24 LPCi)
+
+L'office inspecte au moins chaque cinq à sept ans, l'emmagasinage, l'administration et l'entretien du matériel des OPC, conformément aux directives y relatives de la Confédération.
+1
+
+L'entretien du matériel comprend toute mesure propre à conserver le matériel et à rétablir son parfait état de fonctionnement après une intervention
+ou un service d'instruction.
+2
+
+Si des carences sont constatées, l'office somme l'OPC et lui impartit les
+délais suivants en vue de combler les lacunes constatées:
+3
+
+a)
+b)
+c)
+
+si une carence est susceptible de mettre en danger des personnes:
+l'utilisation du matériel concerné en est interdite immédiatement;
+si une carence est susceptible d'aggraver une carence existante:
+deux semaines;
+dans tous les autres cas: trois mois.
+
+Si, au-delà du délai imparti, l'OPC refuse d'exécuter les mesures prescrites, l'office rend une décision et fait procéder à leur exécution aux frais
+du défaillant.
+4
+
 Art. 36
 
-Tâches de l'office communal ou intercommunal de la protection
-civile
-L'office communal ou intercommunal de la protection civile:
-a) tient, conformément aux directives cantonales, un fichier pour tous les
-jours de service accomplis par les membres de la protection civile au niveau communal ou intercommunal donnant droit à la solde ou à une allocation pour perte de gain;
+Réparations (art. 24 LPCi)
 
-520.100
--8b) annonce trimestriellement à l'office cantonal les mutations intervenues au
-sein des astreints à servir dans la protection civile;
-c) fait suivre à la nouvelle commune, en cas de changement de domicile, le
-fichier de contrôle de l'astreint concerné;
-d) transmet à l'office cantonal le dossier sanitaire des astreints qui requièrent
-une nouvelle appréciation médicale à servir dans la protection civile;
-e) communique annuellement à l'office cantonal le nombre de jours de service
-accomplis par les astreints dans le cadre de l'OPC;
-f) annonce à l'office cantonal les bénéficiaires de la réduction de la taxe
-d'exemption de l'obligation de servir.
+L'OPC peut confier les réparations au centre de réparation cantonal ou à
+une entreprise privée.
+1
 
-Chapitre 7: Réalisation des constructions protégées
+Le centre de réparation cantonal facture les prestations au tarif usuel arrêté périodiquement par le Conseil d'Etat.
+2
+
+Le centre de réparation cantonal assure, dans la mesure du possible, l'approvisionnement des OPC en pièces de rechange.
+3
+
 Art. 37
-Nouvelles constructions protégées
+
+Gestion du matériel excédentaire (art. 22 LPCi)
+
+Dans le cadre de l'entraide régionale, le service constitue un stock avec le
+matériel excédentaire.
 1
-Les constructions protégées nécessaires à l'organisation de la protection civile (postes de commandement, postes d'attente) et au service cantonal de la
-santé publique (centres sanitaires protégés, unités d'hôpital protégées) sont
-soumises à une procédure administrative spécifique arrêtée par l'office fédéral.
+
 2
-Avant de réaliser ces ouvrages, la commune ou l'association de communes
-doit soumettre une requête spécifique à l'office cantonal qui se prononce sur
-l'opportunité, la localisation de la construction et ses caractéristiques.
-3
-Les dispositions applicables au plan sanitaire cantonal, ainsi que la législation ordinaire du droit des constructions sont réservées.
-4
-L'office cantonal contrôle périodiquement l'état de préparation des constructions protégées des OPC.
-5
-En cas de carence, l'office cantonal prescrit les mesures correctrices nécessaires et fixe un délai pour leur exécution. Si à l'échéance de ce délai le manquement subsiste, totalement ou partiellement, l'office cantonal engage la procédure d'exécution forcée selon les dispositions de la législation fédérale et de
-la loi sur la procédure et la juridiction adminis tratives.
+
+14
+
+L'entreposage et l'entretien du matériel excédentaire incombent à l'office.
+
+520.100
+9 Ouvrages de protection
+9.1 Abris - En général
 Art. 38
-Constructions protégées existantes
-D'entente avec la Confédération, l'office cantonal détermine les constructions
-nécessaires à la couverture des besoins inhérents à la protection de la population.
+
+Obligation de la commune (art. 26 LPCi)
+
+Chaque commune est tenue de réaliser les abris nécessaires à la protection de sa population résidente.
+1
+
+2
+
+Le service, d'entente avec la commune, fixe le calendrier des réalisations.
+
+Dans tous les cas, les communes, dont le taux de couverture est inférieur
+à 50 pour cent, sont tenues de réaliser les abris manquants dans les délais
+fixés par le service.
+3
+
 Art. 39
-Utilisation à d'autres fins
+
+Obligation des propriétaires (art. 26 LPCi)
+
+Les propriétaires sont tenus d'entretenir leurs ouvrages de protection et
+leur équipement, conformément aux prescriptions fédérales et cantonales y
+relatives.
 1
-Pour autant que la capacité d'intervention de l'organisation de protection
-civile soit assurée en tout temps, l'office cantonal est compétent pour autoriser
-l'utilisation des constructions protégées à d'autres fins.
-2
-L’office cantonal entendu, le département de la santé publique est compétent
-pour autoriser l’exploitation des centres sanitaires protégés et des unités d'hôpital protégées à d’autres fins et pour réduire le degré de préparation de ces
-constructions.
-3
-L'utilisation à des fins étrangères à la protection civile ne doit pas entraver ni
-empêcher les contrôles périodiques des constructions (CPC).
 
-520.100
--94
-
-L’approbation de l’office cantonal est indispensable pour toute modification
-envisagée à l’intérieur d’une construction. De surcroît, les prescriptions de la
-police des constructions et du feu ainsi que les réglementations concernant la
-sécurité au travail et la protection de l’environnement doivent être respectées.
 Art. 40
-Frais
-Le Conseil d'Etat règle la couverture des frais d'entretien et d'exploitation des
-unités d'hôpital protégées.
 
-Chapitre 8: Libération anticipée, exclusion, réintégration
+Dispense (art. 26 LPCi)
+
+Une dispense au sens de l'article 26 alinéa 3 de la loi peut être accordée
+conformément aux dispositions y relatives de l'ordonnance fédérale sur la
+protection civile et des instructions émises par la Confédération.
+1
+
 Art. 41
-Libération anticipée
+
+Gestion des places protégées - Inventaire
+
+En étroite collaboration avec les communes, l'OPC, sous la surveillance
+de l'office, apprécie la couverture des besoins en places protégées de
+pleine valeur par rapport à leur population résidente et détermine les éventuels déficits.
 1
-Les personnes astreintes indispensables à une organisation partenaire peuvent être libérées à titre anticipé de l'obligation de servir dans la protection
-civile.
+
+En collaboration avec les communes et les commissions des OPC, l'office
+définit les zones d'appréciation pour l'attribution des places protégées.
 2
-La demande de libération anticipée doit être adressée par écrit à l'office cantonal. Elle doit être motivée et accompagnée des pièces justificatives utiles.
+
 3
-L'office cantonal statue sur la libération anticipée.
+
+Au 31 mars de chaque année civile:
+
+a)
+
+b)
+
+chaque commune communique à l'OPC et à l'office le nombre d'habitants résidant de manière permanente sur le territoire communal et
+les places protégées nouvelles et actuelles;
+l'OPC met à jour la gestion des places protégées et la communique à
+l'office.
+15
+
+520.100
+Il est admis qu'une commune ou une zone d'appréciation dispose d'une
+couverture suffisante lorsqu'elle est à même d'offrir à chaque résident permanent une place protégée de pleine valeur dans un abri situé à proximité
+de son lieu d'habitation.
+4
+
 Art. 42
-Exclusion et réintégration
-L'office cantonal décide de l'exclusion et de la réintégration.
 
-Chapitre 9: Instruction
+Affectation des contributions de remplacement encaissées par
+les communes (art. 32, 33, 57 LPCi)
+
+Les contributions de remplacement encaissées par les communes avant
+l’entrée en vigueur de la loi sur la protection civile du 10 septembre 2010,
+servent en premier lieu à financer la réalisation, l'équipement, l'exploitation,
+l'entretien, la transformation, le maintien de la valeur et la rénovation des
+abris publics et des ouvrages de protection, les frais relatifs au maintien de
+la valeur des abris privés, ainsi que l’ensemble des mesures prévues par la
+législation fédérale sur les abris.
+1
+
+Les communes qui ont réalisé, modernisé et équipé l'essentiel de leurs
+abris peuvent, avec l'autorisation du service, affecter une partie des contri butions de remplacement qu'elles ont encaissé à d'autres mesures de protection civile, notamment:
+2
+
+a)
+b)
+
+c)
+
+aux frais d'exploitation et d'entretien des réseaux d'alarme et de leurs
+installations de transmission;
+aux frais d'équipements télématiques nécessaires au suivi de la situation des collaborateurs d'états-majors, dans les constructions protégées aménagées en poste de commandement des organes communaux ou intercommunaux de conduite;
+de modernisation des équipements des postes de commandement et
+des abris publics retenus dans la planification des constructions actives en cas de conflit armé (acquisition de moyens de réception ra dio, informatiques et audiovisuels, amélioration du confort intérieur de
+la construction).
+
+Le service est compétent pour décider de l'utilisation des contributions de
+remplacement des communes.
+3
+
+Par voie de directives, le service précise, notamment, la procédure administrative et le catalogue exhaustif des mesures de protection civiles pour
+lesquelles les contributions de remplacement des communes peuvent être
+utilisées.
+4
+
+16
+
+520.100
 Art. 43
-Instruction de base
+
+Affectation des contributions de remplacement encaissées par
+l'Etat (art. 33, 57 LPCi)
+
+Le département est compétent pour décider de l'utilisation des contributions de remplacement encaissées par l'Etat, notamment:
 1
-Le canton assure l'instruction de base ainsi que celle des cadres et dispense
-les cours de perfectionnement prévus par la législation fédérale.
+
+a)
+
+b)
+c)
+d)
+
+e)
+f)
+g)
+h)
+
+i)
+j)
+k)
+l)
+m)
+n)
+o)
+
+pour la couverture des frais supplémentaires reconnus pour la réalisation, l'équipement, l'exploitation, l'entretien, la transformation, le
+maintien de la valeur et la rénovation des abris publics;
+à la couverture des frais reconnus pour le maintien de la valeur des
+abris privés;
+pour la couverture des frais d'équipement des abris obligatoires de
+pleine valeur existants dans des bâtiments publics;
+à la couverture des coûts d'exploitation et d'entretien des constructions protégées, pour autant qu'ils dépassent le montant annuel forfaitaire alloué par la Confédération;
+à la couverture des frais afférents aux contrôles périodiques des
+constructions (CPC) et des abris (CPA);
+à la couverture des frais relatifs à la classification qualitative des
+abris;
+à la couverture des frais relatifs à la désaffectation d'abris;
+dès la mise en oeuvre de la réforme de la péréquation financière et
+de la péréquation des tâches entre le canton et les communes, au financement de tout ou partie des frais retenus au budget des OPC;
+à l'acquisition et à l'entretien de logiciels et d'équipements informatiques de la protection civile;
+à l'exploitation et à l'entretien du réseau d'alarme cantonal;
+à l'acquisition de l'équipement personnel complémentaire des personnes astreintes;
+à l'acquisition de matériel d'intervention;
+à l'acquisition de moyens de transport pour le personnel et le matériel;
+au paiement des salaires du personnel professionnel de la protection
+civile;
+à l'instruction des personnes astreintes.
+
+Par voie d'arrêté, le Conseil d'Etat peut prévoir d'autres cas d'affectation,
+dans les limites du droit fédéral.
 2
-Le service dure:
-a) deux semaines pour l'instruction de base (art. 33 LPPCi);
-b) une semaine pour chaque nouvelle fonction de cadre (art. 34 LPPCi);
-c) cinq jours au maximum pour le perfectionnement, selon la fonction exercée (art. 35 LPPCi).
-3
-L'office cantonal règle la collaboration intercantonale en matière d'instruction.
+
+17
+
+520.100
+9.2 Abris - Dispositions de procédure
 Art. 44
-Cours de répétition
-1
-Le canton et les communes organisent chaque année des cours de répétition
-pour leurs astreints respectifs dans les limites suivantes:
-a) deux jours au moins et une semaine au plus pour les membres à l'échelon
-du personnel et des spécialistes;
-b cinq jours au moins et deux semaines au plus pour les cadres.
-2
-Les OPC sont inspectées chaque deux ans par un instructeur professionnel de
-l'office cantonal.
 
-520.100
-- 10 Art. 45
-Cours de rattrapage
-La personne qui a obtenu l'ajournement d'un cours de répétition doit être
-convoquée à un cours de rattrapage dans le délai d'une année à compter de la
-décision de dispense. Ce cours peut avoir lieu hors de la commune de domicile.
-Art. 46
-Prescriptions cantonales
-1
-L'office cantonal peut prescrire aux OPC d'organiser certains cours de répétition.
-2
-Il peut prescrire que les cours de répétition se déroulent au centre d'instruction cantonal.
-3
-Il édicte des instructions sur la formation des personnes astreintes, en
-particulier sur la formation des cadres des OPC et des chefs d'offices
-communaux ou intercommunaux.
-Art. 47
-Exercices communs
-1
-Le canton et les OPC organisent des exercices locaux et régionaux en principe avec le concours des organisations partenaires au sens de la législation
-fédérale (art. 3 LPPCi) et avec celui des troupes de l'armée.
-2
-L'OPC informe l'office cantonal sur les exercices organisés avec les organisations partenaires et les troupes de l'armée.
-Art. 48
-Mesures préparatoires
-1
-Au moins huit semaines avant le début du cours de répétition, les commandants de la protection civile soumettent à l'office cantonal pour approbation
-les documents suivants:
-a) les convocations;
-b) un programme de travail détaillé.
-2
-Chaque cours de répétition impliquant l'engagement des formations est précédé d'un cours de cadres réparti sur une à trois journées.
-Art. 49
-Personnel de réserve
-1
-L'office cantonal peut incorporer des personnes astreintes dans le personnel
-de réserve. Il en informe l'office communal ou intercommunal.
-2
-L'office communal ou intercommunal de la protection civile annonce à l'office cantonal les astreints à incorporer dans le personnel de réserve.
-3
-Les personnes incorporées dans le personnel de réserve ne doivent pas nécessairement suivre la formation de base ni prendre part aux cours de répétition et ne peuvent se prévaloir du droit de servir dans la protection civile.
-Art. 50
-Planification
-1
-L'office cantonal élabore chaque année une planification générale des cours
-et cours de répétition qui ont lieu dans le canton. Ce plan indique, notamment,
-le genre, le lieu et la date de ces services. Il arrête les objectifs des cours de
-répétition et en supervise la préparation et l'exécution.
+Autorisation de construire (art. 27 LPCi)
 
-520.100
-- 11 2
-
-L'organisation des services d'instruction est subordonnée à l'autorisation du
-département.
-3
-Les communes doivent annoncer, conformément aux instructions de l'office
-cantonal:
-a) les personnes appelées à participer à des cours fédéraux;
-b) les personnes à instruire dans les cours de cadres et de spécialistes;
-c) les cours de répétition.
-Art. 51
-Convocation
-1
-L'office cantonal convoque tous les astreints aux cours d'instruction de base
-et ses propres effectifs aux cours de répétition.
-2
-Chaque OPC convoque ses astreints à ses cours de répétition.
-Art. 52
-Personnel d'instruction
-1
-Le personnel d'instruction comprend les instructeurs à plein temps et les instructeurs à temps partiel.
-2
-Le Conseil d'Etat arrête périodiquement, en fonction de l'évolution du besoin, le nombre d'instructeurs, en distinguant selon qu'ils sont engagés à plein
-temps ou à temps partiel.
-3
-Le département définit, de cas en cas, la formation à suivre par les instructeurs. Il détermine leurs droits et obligations dans un cahier des charges.
-4
-Les instructeurs sont nommés par le Conseil d'Etat.
-
-Chapitre 10: Abris
-Section 1: Obligation de construire
-Art. 53
-Obligation de la commune
-Chaque commune est tenue de réaliser les abris nécessaires à la protection de
-sa population résidante.
-Art. 54
-Obligation des propriétaires
-1
-L'obligation de réaliser un abri est fixée de manière exhaustive par la législation fédérale et la LALPPCi.
-2
-Une dispense au sens de l'article 17 alinéa 2 LALPPCi peut être accordée:
-a) lorsque la construction de l'abri occasionne des frais supplémentaires supérieurs à la limitation des coûts prescrite par la législation fédérale;
-b) s'il existe un nombre suffisant de places protégées dans la région (zone
-d'appréciation) considérée;
-c) pour tout bâtiment isolé dans lequel les personnes ne séjournent que temporairement;
-d) lorsque le bâtiment est situé dans une zone spécialement menacée, notamment dans des régions à forte densité de constructions ou très exposées aux
-incendies ou aux dangers naturels;
-e) lorsque le bâtiment génère moins de cinq places protégées obligatoires;
-f) pour les bâtiments réalisés selon les standards Minergie (norme SIA).
-
-520.100
-- 12 Art. 55
-Inventaire
-1
-En étroite collaboration avec l'office cantonal, les communes apprécient la
-couverture des besoins en places protégées de pleine valeur par rapport à leur
-population résidante et déterminent les éventuels déficits.
-2
-Il est admis qu'une commune ou une région dispose d'une couverture suffisante
-lorsqu'elle est à même d'offrir à chaque résidant permanent une place protégée de
-pleine valeur dans un abri situé à proximité de son lieu d'habitation.
-Art. 56
-Affectation des contributions de remplacement
-1
-Sous la haute surveillance du canton, les contributions de remplacement
-peuvent être affectées:
-a) à la couverture des frais supplémentaires reconnus pour la réalisation,
-l'équipement, l'exploitation, l'entretien, le maintien de la valeur et la rénovation des abris publics;
-b) à la couverture des frais d’équipement des abris obligatoires de pleine valeur existants dans des bâtiments publics;
-c) à la couverture des coûts d'exploitation et d'entretien des constructions
-protégées pour autant qu'ils dépassent le montant annuel forfaitaire alloué
-par la Confédération;
-d) à la couverture des frais afférents aux contrôles périodiques des constructions (CPC) et des abris (CPA);
-e) à la couverture des frais relatifs à la classification qualitative des abris.
-2
-Avec l'accord de l'office cantonal, les communes qui ont réalisé, modernisé
-et équipé tous leurs abris ainsi que celles qui ont provisionné un montant suffisant de contributions de remplacement pour assurer le financement des abris
-encore à bâtir ou à rénover sont autorisées à affecter une partie des contributions de remplacement au paiement des frais:
-a) relatifs à la gestion informatique de la protection civile;
-b) d'exploitation et d'entretien des réseaux d'alarme et de leurs installations de
-transmission;
-c) d'instructions des membres astreints;
-d) d'acquisition de l'équipement personnel complémentaire des astreints;
-e) d'équipement du matériel de corps;
-f) d'équipement du matériel informatique;
-g) d'acquisition de moyens de transport pour le personnel et le matériel.
-3
-Par voie d'arrêté, le Conseil d'Etat peut prévoir d'autres cas d'affectation.
-
-Section 2: Procédure
-Art. 57
-Autorisation spéciale de protection civile
-1
-Avant de statuer, l'autorité compétente pour délivrer l'autorisation de construire doit soumettre au département pour décision en matière de protection
-civile, tout projet de construction de maisons et foyers destinés à l'habitation,
+Avant de statuer, l'autorité compétente pour délivrer l'autorisation de
+construire soumet à l'office, pour décision en matière de protection civile,
+tout projet de construction de maisons et de foyers destinés à l'habitation,
 d'hôpitaux, de homes et d'établissements médico-sociaux.
+1
+
+Le service soumet à l'office fédéral compétent les projets qui requièrent
+son approbation.
 2
-Le département soumet à l'office fédéral de la protection de la population les
-projets qui requièrent son approbation. Pour le surplus, il procède selon les
-dispositions de la LALPPCi et de la présente ordonnance.
+
+Pour le surplus, l'office procède selon les dispositions de la loi et de la
+présente ordonnance.
+3
+
+Art. 45
+1
+
+Les documents ci-après sont à produire:
+
+a)
+b)
+
+ceux prescrits par la législation cantonale sur le droit des constructions pour l'ouvrage considéré;
+ceux prescrits par une directive de l'office pour la construction de
+l'abri (carte de l'abri, notes de calculs, plan d'aménagement intérieur,
+ventilation, canalisations, plans et coupes d'architectes, plans d'ingénieurs).
+
+Art. 46
+1
+
+Documents à présenter (art. 27 LPCi)
+
+Décision (art. 27 LPCi)
+
+L'office statue sur l'obligation de réaliser un abri.
+
+Cas échéant, l'office approuve les plans et documents y relatifs et exige
+des sûretés lorsque:
+2
+
+a)
+b)
+
+l'ouvrage est construit par étapes successives;
+l'exécution de l'abri n'est pas simultanée à la première réalisation.
+
+L'office statue sur une demande de dispense et fixe, cas échéant, la
+contribution de remplacement.
+3
+
+Il peut renoncer à l'encaissement de contributions de remplacement dans
+les cas prévus par le droit fédéral.
+4
+
+18
 
 520.100
-- 13 Art. 58
-Documents à présenter
-Les documents à présenter sont:
-a) ceux prescrits par la législation cantonale sur le droit des constructions
-pour l'ouvrage considéré;
-b) ceux prescrits par une directive de l'office cantonal pour la construction de
-l'abri (carte de l'abri, plans de l'abri, notes de calculs, plan d'aménagement
-intérieur, ventilation, canalisations, etc.).
-Art. 59
-Décision
-1
-Le département statue sur l'obligation de réaliser un abri. Cas échéant, il
-approuve les plans et documents y relatifs et exige des sûretés lorsque l'ouvrage est construit par étapes successives et que l'exécution de l'abri n'est pas
-simultanée à la première réalisation.
-2
-Il statue sur une demande de dispense et fixe, cas échéant, la contribution de
-remplacement. Il peut renoncer à son encaissement dans les cas prévus par la
-législation fédérale.
-Art. 60
-Modification du projet
-Les plans approuvés et l'abri réalisé ne peuvent être modifiés qu'avec l'autorisation du département qui statue selon la procédure applicable pour l'approbation.
+Art. 47
 
-Section3: Réception, contrôle et entretien des abris
-Art. 61
-Réception et contrôle a) par l'office cantonal
-A la fin des travaux, l'office cantonal procède à la réception et au contrôle des
-abris publics.
-Art. 62
+Modification du projet (art. 27 LPCi)
+
+Des plans approuvés et l'abri réalisé ne peuvent être modifiés qu'avec
+l'autorisation de l'office qui statue selon la procédure applicable pour l'approbation.
 1
 
-b) par le responsable communal
+Art. 48
 
-Pour les abris privés, le conseil municipal ou l'organisation intercommunale
-de protection civile désigne un ou plusieurs responsables des constructions et
-en informe l'office cantonal.
+Désaffectation
+
+Les demandes de désaffectation d'abris sont adressées à l'office par le
+conseil municipal.
+1
+
+L'Office statue sur les demandes de désaffectation d'abris privés et publics, conformément aux prescriptions édictées par la Confédération et le
+service.
 2
-Le responsable des constructions doit:
-a) suivre les cours de formation organisés spécialement par l'office cantonal;
-b) veiller à ce qu'aucun abri ne soit réalisé sans autorisation spéciale en matière de protection civile;
-c) contrôler, en cours d'exécution, la réalisation de l’abri conformément aux
-plans arrêtés et le réceptionner à la fin des travaux sur la base d'un procèsverbal de réception adressé au chef de l'OPC et à l'office cantonal;
-d) contrôler périodiquement, mais au moins chaque cinq ans, l'entretien et
-l'équipement des abris, en collaboration avec l'organisation communale ou
-intercommunale de protection civile;
-e) signaler les carences au conseil municipal ou à l’organisation intercommunale de protection civile;
-f) se conformer aux instructions spéciales du département.
+
+Il prend toute mesure utile en cas de désaffectation effectuée sans autorisation préalable.
+3
+
+Art. 49
+1
+
+Désaffectation - Conditions
+
+Les abris peuvent être désaffectés si:
+
+a)
+b)
+c)
+d)
+
+ils entravent démesurément ou empêchent une transformation dans
+des bâtiments existants;
+ils se situent dans des zones très menacées;
+ils ne répondent plus aux exigences minimales de protection et ne
+sont pas modernisables;
+ils se situent dans des zones suffisamment couvertes en abris de
+pleine valeur.
+
+Si des abris publics répondant aux exigences minimales sont désaffectés,
+les contributions fédérales et cantonales perçues pour leur réalisation
+doivent être restituées à la Confédération, respectivement à l'Etat.
+2
+
+Si un abri est désaffecté, son propriétaire est tenu de verser à l'Etat une
+indemnité financière équivalant aux frais supplémentaires moyens nécessaires à la construction d'un abri de même valeur.
+3
+
+9.3 Abris, réception, contrôle et entretien
+Art. 50
+
+Réception et contrôle des abris publics
+
+A la fin des travaux de construction ou de modernisation au sens du droit
+fédéral, l'office procède à la réception et au contrôle des abris publics.
+1
+
+19
 
 520.100
-- 14 Art. 63
-Carence
+L'office contrôle périodiquement, conformément aux prescriptions de la
+Confédération, l'entretien et l'équipement des abris publics, en collaboration
+avec l'OPC et les communes.
+2
+
+Art. 51
+
+Réception et contrôle des abris privés (art. 34 LPCi)
+
+Le conseil municipal et l'OPC désignent leurs responsables des constructions et en informent l'office.
 1
+
+2
+
+Le responsable communal des constructions doit:
+
+a)
+b)
+c)
+d)
+
+e)
+f)
+3
+
+Le responsable des constructions de l'OPC doit:
+
+a)
+b)
+
+c)
+4
+
+suivre les cours de formation dispensés par l'office;
+contrôler périodiquement, conformément aux prescriptions de la
+Confédération, l'entretien et l'équipement des abris, en collaboration
+avec les communes;
+signaler toute carence au conseil municipal concerné et à l'office.
+
+L'office:
+
+a)
+b)
+
+20
+
+suivre les cours de formation dispensés par l'office;
+veiller à ce qu'aucun abri ne soit réalisé, transformé ou désaffecté
+sans autorisation spéciale en matière de protection civile;
+contrôler, en cours d'exécution, la réalisation de l'abri, conformément
+aux plans arrêtés;
+réceptionner l'abri à la fin des travaux, sur la base d'un procès-verbal
+de réception adressé à l'office, au service des constructions de la
+commune, au propriétaire et à l'OPC;
+signaler les carences au conseil municipal et à l'office;
+collaborer à l'organisation et participer à l'exécution des contrôles périodiques effectués par le responsable des constructions de l'OPC.
+
+approuve les rapports de réception et les adresse à la commune
+concernée et à l'OPC, accompagnés de la carte abri;
+signale, cas échéant, les carences constatées au conseil municipal et
+à l'OPC.
+
+520.100
+Art. 52
+
+Carence (art. 36 LPCi)
+
 En cas de manquement dans la réalisation, l'équipement et l'entretien des
-abris, l'office cantonal, respectivement le conseil municipal, prescrit au propriétaire ou au responsable de procéder aux mesures correctrices nécessaires
-dans un délai de trois mois, à l'expiration duquel le responsable des constructions entreprend un nouveau contrôle.
-2
-Si à l'échéance du délai le manquement subsiste, totalement ou partiellement,
-le propriétaire ou responsable est dénoncé à l'office cantonal qui engage la
-procédure d'exécution forcée selon les dispositions de la législation fédérale et
-de la loi sur la procédure et la juridiction administratives.
-Art. 64
-Utilisation des abris publics par des tiers
+abris, l'OPC, respectivement le conseil municipal ou l'office, prescrit au propriétaire ou au responsable de procéder aux mesures correctrices nécessaires dans un délai de trois mois, à l'expiration duquel le responsable des
+constructions entreprend un nouveau contrôle.
 1
+
+Si, à l'échéance du délai, le manquement subsiste, totalement ou partiellement, le propriétaire est dénoncé à l'office qui ordonne les mesures suivantes:
+2
+
+a)
+b)
+
+l'exécution aux frais du défaillant;
+le versement rétroactif d'une contribution de remplacement pour
+chaque place non réalisée ou non conforme.
+
+En cas de carence des communes, le Conseil d'Etat prend les mesures
+nécessaires ou charge un tiers de l'exécution de cette tâche, à la place et
+aux frais de la commune concernée.
+3
+
+Art. 53
+
+Utilisation des abris publics par des tiers et modifications
+
 Les conditions pour l'utilisation des abris publics par des tiers sont réglées
-dans une directive du département. L’office cantonal peut effectuer des
-contrôles.
-2
-L’approbation de l’office cantonal est indispensable pour toute modification
-envisagée à l’intérieur d’un abri. Les prescriptions de la police des constructions et du feu ainsi que les réglementations concernant la sécurité au travail et
-la protection de l’environnement doivent être respectées. En outre, l'utilisation
-par la pop ulation des abris publics en cas de catastrophes ou de situations
-extraordinaires doit pouvoir être assurée.
+dans une directive du service.
+1
 
-Chapitre 11: Interventions au profit de la collectivité
+2
+
+L'office peut effectuer des contrôles.
+
+L'approbation de l'office est requise pour toute modification envisagée à
+l'intérieur d'un abri public.
+3
+
+Les prescriptions de la police des constructions et du feu ainsi que les règlementations concernant la sécurité au travail et la protection de l'environnement doivent être respectées.
+4
+
+L'utilisation par la population des abris publics en cas de situation particulière ou extraordinaire doit pouvoir être assurée en tout temps.
+5
+
+9.4 Constructions protégées
+Art. 54
+
+Nouvelles constructions protégées (art. 35 LPCi)
+
+Les constructions protégées nécessaires à l'organisation de la protection
+civile (postes de commandement, postes d'attente) et au service de la santé publique (centres sanitaires protégés et unités d'hôpital protégées) sont
+soumises à une procédure administrative spécifique arrêtée par l'office fédéral compétent.
+1
+
+21
+
+520.100
+Avant de réaliser ces ouvrages, la commune ou le département dont dépend la santé doit soumettre une requête spécifique à l'office qui se prononce sur l'opportunité, la localisation de la construction et ses caractéristiques.
+2
+
+Les dispositions applicables au plan sanitaire cantonal ainsi que la législation ordinaire du droit des constructions sont réservées.
+3
+
+Art. 55
+
+Constructions du service sanitaire (art. 35 LPCi)
+
+Le Conseil d'Etat arrête le plan cantonal des constructions du service sanitaire (centres sanitaires protégés et unités d'hôpital protégées), comprenant notamment l'implantation, la réalisation, l'équipement et la gestion de
+ces constructions.
+1
+
+Le département en charge de la santé, par son service de la santé publique, assure la réalisation, l'équipement, l'entretien et la modernisation
+des constructions du service sanitaire.
+2
+
+Il peut, par voie de convention, déléguer tout ou partie de ces tâches à
+une autre instance.
+3
+
+Les dispositions fédérales sur le service sanitaire coordonné sont applicables pour le surplus.
+4
+
+Art. 56
+
+Contrôle et carence
+
+L'office contrôle périodiquement avec l'appui des préposés aux constructions des OPC, l'état de préparation des constructions protégées du canton.
+1
+
+D'entente avec le service de la santé publique et le Réseau Santé Valais,
+l'office contrôle périodiquement l'état de préparation des unités d'hôpital
+protégées; il peut déléguer cette tâche aux OPC.
+2
+
+En cas de carence, l'office prescrit les mesures correctrices nécessaires
+et fixe un délai pour leur exécution.
+3
+
+Si, à l'échéance du délai, le manquement subsiste, totalement ou partiellement, l'office engage la procédure d'exécution forcée selon les dispositions de droit fédéral et de la loi sur la procédure et la juridiction administratives.
+4
+
+22
+
+520.100
+Art. 57
+
+Utilisation à d'autres fins et modifications
+
+Le service entendu, le département dont dépend la santé publique est
+compétent pour autoriser l'exploitation des centres sanitaires protégés et
+des unités d'hôpital protégées à d'autres fins et pour réduire le degré de
+préparation de ces constructions.
+1
+
+L'utilisation à des fins étrangères à la protection de la population ne doit
+pas entraver ni empêcher les contrôles périodiques des constructions
+(CPC).
+2
+
+L'approbation de l'office est indispensable pour toute modification envisagée à l'intérieur d'une construction.
+3
+
+Les prescriptions de la police des constructions et du feu ainsi que les règlementations concernant la sécurité au travail et la protection de l'environnement doivent être respectées.
+4
+
+Art. 58
+
+Contributions forfaitaires
+
+Conformément aux prescriptions fédérales y relatives, le service perçoit
+les contributions forfaitaires versées par la Confédération pour les frais
+d'entretien des constructions protégées.
+1
+
+2
+
+Il répartit les montants perçus entre les bénéficiaires.
+
+Art. 59
+
+Frais
+
+Le Conseil d'Etat règle la couverture des frais d'entretien et d'exploitation
+des unités d'hôpital protégées par voie de directives.
+1
+
+10 Dispositions financières
+Art. 60
+
+Budgets et comptes des OPC (art. 40, 45 LPCi)
+
+Le budget des OPC est remis par les communes sièges au service au
+plus tard à la fin février de chaque année.
+1
+
+La commune siège veille à ce que le coût salarial du personnel profes sionnel ne dépasse pas le montant maximum fixé dans le mandat de prestations.
+2
+
+Les comptes de l'OPC font partie du budget de la commune siège qui est
+responsable de la tenue de la comptabilité.
+3
+
+23
+
+520.100
+Art. 61
+
+Frais afférents aux engagements de la protection civile
+
+Les frais afférents aux engagements de la protection civile réalisés en faveur des communes sont en principe à la charge de l'OPC concernée.
+1
+
+Les frais afférents aux engagements de la protection civile réalisés en faveur des organisations, des associations ou des exposants sont à la
+charge du requérant.
+2
+
+Ces frais sont encaissés par l'Etat au profit de la protection civile et com prennent notamment:
+3
+
+a)
+b)
+c)
+d)
+
+un émolument administratif;
+la solde des personnes astreintes à servir dans la protection civile;
+les frais de subsistance, de transport et de logement;
+les frais d'utilisation et de remise en état de l'équipement personnel,
+du matériel et des véhicules.
+
+11 Personnel professionnel des OPC
+Art. 62
+
+Classification des fonctions (art. 45 LPCi)
+
+La classification de chaque fonction est arrêtée par le Conseil d'Etat, les
+communes siège entendues, dans le cadre des mandats de prestations.
+1
+
+Elle est calquée sur l'échelle des traitements du personnel de l'Etat du Valais.
+2
+
+12 Dispositions juridiques
+Art. 63
+
+Avertissements et condamnations pénales (art. 50 LPCi)
+
+L'office est compétent pour prononcer les avertissements dans les cas de
+peu de gravité.
+1
+
+Chaque commandant est tenu d'annoncer à l'office dans un délai de 14
+jours à compter de la fin du service, au moyen du formulaire prévu à cet ef fet, les infractions portées à sa connaissance.
+2
+
+24
+
+520.100
+Le prononcé d'un avertissement donne lieu à la perception d'un émolument administratif de 150 à 400 francs, calculé conformément aux principes fixés aux articles 422 et suivants du Code de procédure pénale et à
+la loi fixant le tarif des frais et dépens devant les autorités judiciaires ou administratives du 11 février 2009.
+3
+
+L'autorité pénale compétente transmet à l'office les condamnations pénales prononcées.
+4
+
+Art. 64
+
+Amendes disciplinaires (art. 51 LPCi)
+
+L'amende disciplinaire prononcée pendant le service est transmise à l'office qui se charge de son encaissement.
+1
+
+La décision comprend au moins les éléments suivants et est rédigée au
+moyen du formulaire prévu à cet effet:
+2
+
+a)
+b)
+
+c)
+d)
+e)
+f)
+g)
+h)
+i)
+j)
+
+autorité qui inflige la sanction;
+l'identité de la personne punie (nom, prénom, grade, date de naissance, lieu d'origine, domicile, état civil, adresse, incorporation et
+fonction);
+état de fait (moment et lieu de l'infraction, faits);
+qualification juridique de l'infraction;
+prise de position par le fautif;
+examen des motifs déterminants pour fixer la sanction;
+sanction;
+voies de droit;
+date de notification;
+signature du commandant compétent.
+
+13 Dispositions transitoires et finales
 Art. 65
-Conditions d'engagement
-Pour autant que les conditions prévues par l'ordonnance fédérale sur les interventions de la protection civile au profit de la collectivité sont remplies, les
-membres de la protection civile peuvent être convoqués pour accomplir des
-tâches au profit de la collectivité.
+
+Dispositions d'exécution
+
+Les directives et instructions émises par le service sont accessibles au
+public et font l’objet d’une publication sur le site internet de l’Etat du Valais.
+1
+
+25
+
+520.100
 Art. 66
-Autorités compétentes et autorisation
+
+Dispositions transitoires - Financement (art. 57 LPCi)
+
+La part des frais incombant aux communes au sens de l'article 57 de la loi
+se monte à dix francs par habitant et est facturée au plus tard à la fin du
+mois de février.
 1
-Pour les interventions au profit de la collectivité sur les plans communal ou
-intercommunal, le requérant doit déposer au plus tard trois mois avant la date
-prévue pour l'intervention une requête écrite à l'office communal ou intercommunal de la protection civile qui la transmet sans tarder à l'office cantonal.
+
+Le règlement de la part communale s’effectue dans les 30 jours suivant la
+date de la facture.
 2
-Pour les interventions au profit de la collectivité sur le plan cantonal, le requérant doit déposer au plus tard trois mois avant la date prévue pour l'intervention une requête écrite à l'office cantonal.
-3
-La requête doit inclure le consentement écrit des OPC engagées et un descriptif détaillé des tâches confiées à la protection civile.
-4
-L'office cantonal statue sur les demandes.
+
 Art. 67
-Direction des opérations
-L'intervention des membres de la protection civile au profit de la collectivité
-intervient sous la responsabilité du commandant de la protection civile ou d'un
-membre de l'OPC désigné par ce dernier.
 
-520.100
-- 15 -
+Dispositions transitoires - Création des OPC et rachat du matériel acquis par les communes (art. 57 LPCi)
 
-Chapitre 12: Dispositions diverses
-Art. 68
-Taxe d'exemption de l'obligation de servir
+Les OPC sont créées au plus tard une année après la mise en vigueur de
+la loi et de la présente ordonnance.
 1
-L'office communal ou intercommunal de la protection civile annonce à l'office cantonal au plus tard le 10 janvier de chaque année le nombre de jours de
-service, accomplis lors des cours de répétition (art. 36 LPPCi), des services
-dans l'administration (art. 37 LPPCi) et des interventions (art. 27 al. 2 LPPCi),
-par les astreints ayant droit à une réduction de la taxe d'exemption de l'obligation de servir.
+
+Le matériel reçu ou acquis au moyen des contributions de remplacement
+avant l'entrée en vigueur de la loi est remis sans frais à l'Etat.
 2
-L'office cantonal communique au plus tard le 31 janvier de chaque année à
-l'office cantonal de la taxe d'exemption de l'obligation de servir la liste des
-personnes ayant droit à la réduction de la taxe d'exemption de l'obligation de
-servir.
-Art. 69
-Volontariat
-1
-Les personnes qui désirent s'engager à titre volontaire dans la protection civile transmettent une demande écrite à l'office cantonal.
-2
-Pour les demandes concernant une affectation à une OPC, l'office cantonal
-consulte au préalable l'office communal ou intercommunal pour définir les
-besoins.
+
+Lors de l'entrée en vigueur de la présente ordonnance, les communes
+sont tenues d'annoncer à l'office les projets de constructions non réalisés
+au 31 décembre 2011.
 3
-Pour les personnes n'ayant pas pris part au recrutement au sens de l'article 1
-alinéa 2 de l'ordonnance sur la protection civile, l'office cantonal organise la
-procédure d'incorporation en collaboration avec l'autorité cantonale compétente.
-4
-Le département statue sur l'admission des volontaires.
-Art. 70
-Procédure
-La procédure est régie par la loi sur la procédure et la juridiction administratives.
 
-Chapitre 13: Dispositions transitoires et finales
-Art. 71
-Droit transitoire
-1
-La présente ordonnance est applicable aux procédures pendantes lors de son
-entrée en vigueur.
-2
-Tant qu'elles ne sont pas rééditées, les directives du département prises en
-application de l'ancienne législation restent en vigueur pour autant qu'elles ne
-sont pas contraires aux dispositions de la LALPPCi et de la présente ordonnance.
-Art. 72
+Art. 68
+
 Abrogation
-Sont abrogées toutes les dispositions légales contraires, notamment l'ordonnance d'exécution du 5 juin 1996 de la loi d'application du 27 septembre 1989
-de la législation fédérale sur la protection civile et les abris.
+
+Sont abrogées toutes les dispositions contraires à la présente ordonnance, notamment l'ordonnance d'exécution de la loi d'application de la loi
+fédérale sur la protection de la population et sur la protection civile du 7 décembre 2005.
+1
+
+Art. 69
+
+Entrée en vigueur
+
+La présente ordonnance est publiée au Bulletin officiel pour entrer en vigueur à la même date que la loi sur la protection civile du 10 septembre
+2010.
+1
+
+26
 
 520.100
-- 16 Art. 73
-Entrée en vigueur
-La présente ordonnance sera publiée au Bulletin officiel pour entrer en vigueur à la même date que la loi d'application de la loi fédérale sur la protection de la population et la protection civile du 11 février 2005.
-Ainsi adopté en Conseil d'Etat à Sion, le 7 décembre 2005.
-Le président du Conseil d'Etat: Claude Roch
-Le chancelier d'Etat: Henri v. Roten
+
+Tableau des modifications par date de décision
+Décision
+26.01.2011
+
+Entrée en
+vigueur
+01.01.2012
+
+Elément
+
+Modification
+
+Source publication
+
+Acte législatif
+
+première
+version
+
+BO/Abl. 12/2011
+
+27
+
+520.100
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Acte législatif
+
+26.01.2011
+
+28
+
+Entrée en
+vigueur
+01.01.2012
+
+Modification
+
+Source publication
+
+première
+version
+
+BO/Abl. 12/2011
