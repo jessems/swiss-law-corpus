@@ -4,8 +4,8 @@ sr: "916.140"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/833"
 title: "Ordonnance du 14 novembre 2007 sur la viticulture et l'importation de vin (Ordonnance sur le vin)"
 lang: "fr"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20100801-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la viticulture et l’importation de vin
 916.140
 
 (Ordonnance sur le vin)
-du 14 novembre 2007 (Etat le 1er août 2010)
+du 14 novembre 2007 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 60, al. 4, 63, al 2, 4 et 5, 64, al. 1, 2 et 4, 170, al. 3, et 177 de la loi du
@@ -548,9 +548,9 @@ un système d’analyse et d’examen organoleptique du vin prêt à la vente.
 5
 6
 
-Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er août 2010
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er août 2010
 (RO 2010 733).
-Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er août 2010
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er août 2010
 (RO 2010 733).
 
 7
@@ -657,11 +657,11 @@ Région Suisse italienne
 
 9
 
-Introduit par le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er août 2010
+Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er août 2010
 (RO 2010 733).
-Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er août 2010
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er août 2010
 (RO 2010 733).
-Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er août 2010
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er août 2010
 (RO 2010 733).
 
 Ordonnance sur le vin
@@ -734,7 +734,7 @@ limitrophe du territoire suisse aux conditions fixées à l’art. 21, al. 3bis.
 
 10
 
-Introduit par le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er août 2010
+Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er août 2010
 (RO 2010 733).
 
 9
@@ -896,9 +896,9 @@ selon l’art. 27.
 11
 12
 
-Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er août 2010
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er août 2010
 (RO 2010 733).
-Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er août 2010
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er août 2010
 (RO 2010 733).
 
 11
@@ -1135,9 +1135,9 @@ au contrôle de l’organe de contrôle fédéral.
 
 14
 
-Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5843).
-Introduit par le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+Introduit par le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5843).
 
 Ordonnance sur le vin
@@ -1200,7 +1200,7 @@ contrôle tout renseignement utile à leur activité.
 16
 17
 
-Abrogé par le ch. I de l'O du 12 nov. 2008, avec effet au 1er janv. 2009 (RO 2008 5843).
+Abrogé par le ch. I de l’O du 12 nov. 2008, avec effet au 1er janv. 2009 (RO 2008 5843).
 RS 910.18
 
 15
@@ -1243,10 +1243,10 @@ b.
 
 importations provenant de vignes en propre, effectuées en vertu de l’art. 46;
 
-c.
+c.19
 
 importations de vins doux, de spécialités et de mistelles du numéro du tarif
-douanier 2204.2150, à l’exception du Porto importé dans le cadre du contingent préférentiel no 115.
+douanier 2204.2150.
 
 Art. 44
 
@@ -1267,6 +1267,7 @@ qui remplissent les obligations décrites à l’art. 34.
 2 Les parts du «contingent particulier» ne sont attribuées qu’aux personnes:
 
 18
+19
 
 16
 
@@ -1280,8 +1281,10 @@ b.
 qui les destinent uniquement à leurs clients particuliers (hôteliers et restaurateurs inclus), qui achètent les vins pour leur propre usage ou le débit dans
 leur restaurant ou hôtel, toute autre forme de commerce étant exclue.
 
-Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5843).
+Nouvelle teneur selon le ch. 8 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations
+agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
 
 Ordonnance sur le vin
 
@@ -1299,7 +1302,7 @@ des déclarations d’importation.
 3 Les parts du «contingent particulier» sont attribuées chaque année pour un volume
 
 de 10 000 hl en vertu du protocole franco-suisse du 11 juin 1965 concernant la
-gestion du contingent de vins français destinés à la clientèle particulière suisse19. Les
+gestion du contingent de vins français destinés à la clientèle particulière suisse20. Les
 importations ne sont pas imputées au contingent tarifaire.
 Art. 46
 
@@ -1350,7 +1353,7 @@ l’ancien droit fédéral.
 
 d’origine contrôlée le 1er juin 2009 au plus tard.
 
-19
+20
 
 RS 0.946.293.492.1
 
@@ -1363,15 +1366,15 @@ Agriculture
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 28 mai 1997 sur le contrôle du commerce des vins20 et l’ordonnance du 7 décembre 1998 sur le vin21 sont abrogées.
+L’ordonnance du 28 mai 1997 sur le contrôle du commerce des vins21 et l’ordonnance du 7 décembre 1998 sur le vin22 sont abrogées.
 Art. 50
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-20
 21
+22
 
 18
 
@@ -1383,7 +1386,7 @@ ch. II 102]
 
 Ordonnance sur le vin
 
-Annexe 122
+Annexe 123
 (art. 19, al. 1)
 
 Termes vinicoles spécifiques
@@ -1452,9 +1455,9 @@ Valais, élevé dans le Val d’Anniviers selon la tradition
 locale, élaboré avec des vins d’un ou plusieurs cépages, de
 plusieurs millésimes, présentant une tendance oxydative.
 
-22
+23
 
-Nouvelle teneur selon le ch. II de l'O du 4 nov. 2009, en vigueur depuis le 1er août 2010
+Nouvelle teneur selon le ch. II de l’O du 4 nov. 2009, en vigueur depuis le 1er août 2010
 (RO 2010 733).
 
 19
@@ -1542,7 +1545,7 @@ concentration est interdit.
 
 Ordonnance sur le vin
 
-Annexe 223
+Annexe 224
 (art. 21, al.5)
 
 Table de conversion des degrés Brix et des degrés Oechslé
@@ -1812,9 +1815,9 @@ Température de référence: 20 °C
 128.1
 129.1
 
-23
+24
 
-Nouvelle teneur selon le ch. II de l'O du 4 nov. 2009, en vigueur depuis le 1er août 2010
+Nouvelle teneur selon le ch. II de l’O du 4 nov. 2009, en vigueur depuis le 1er août 2010
 (RO 2010 733).
 
 21
@@ -1823,7 +1826,7 @@ Nouvelle teneur selon le ch. II de l'O du 4 nov. 2009, en vigueur depuis le 1er 
 
 Agriculture
 
-Annexe 324
+Annexe 325
 (art. 23, al. 1, let. b)
 
 Dénominations traditionnelles
@@ -1839,11 +1842,11 @@ Nostrano (TI et Mesolcina)
 Salvagnin (VD)
 Païen ou Heida (VS)
 
-24
+25
 
 22
 
-Nouvelle teneur selon le ch. II de l'O du 4 nov. 2009, en vigueur depuis le 1er août 2010
+Nouvelle teneur selon le ch. II de l’O du 4 nov. 2009, en vigueur depuis le 1er août 2010
 (RO 2010 733).
 
 916.140
