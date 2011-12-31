@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.111"
 title: "Verordnung über die Delegation von Kompetenzen des Regierungsrates"
 lang: "de"
-version: "2011-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.111/versions/1142/show_as_json"
+version: "2012-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.111/versions/1230/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1110"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Delegation von Kompetenzen des Regierungsrates
 
-Vom 08.11.1982 (Stand 01.09.2011)
+Vom 08.11.1982 (Stand 01.01.2012)
 
 Der Regierungsrat des Kantons Aargau
 
@@ -27,11 +27,11 @@ beschliesst:
   -  Genehmigung der Gemeindeordnungen,
   -  Genehmigung der Satzungen und der Auflösung von Gemeindeverbänden mit Zustimmung des Fachdepartements,
   -  Genehmigung der vertraglichen Vereinbarungen und deren Auflösung betreffend Abwasser- und Abfallbeseitigungsanlagen mit Zustimmung des Departements Bau, Verkehr und Umwelt,
-  -  Genehmigung der Vermessungswerke der Gemeinden,
+  -  …
   -  Genehmigung und Inkraftsetzung der Grundbücher,
   -  Herabsetzung und Erlass von Grundbuchabgaben,
   -  Namensänderung,
-  -  Festlegung des Wahltages für Ersatzwahlen für Behörden und Beamtinnen beziehungsweise Beamte der Bezirke,
+  -  Festlegung des Wahltages für Ersatzwahlen für Behörden der Bezirke, in Absprache mit der Staatskanzlei,
   -  Genehmigung von Reglementen und Vorschriften der Gemeinden betreffend Energieversorgung,
   -  Aufsicht über die Grundbuchämter,
   -  Inpflichtnahme und Entlassung von Bezirksamtmännern und deren Stellvertreterinnen oder Stellvertretern,
@@ -41,9 +41,9 @@ beschliesst:
   -  Behandeln von Aufsichtsbeschwerden betreffend die Amtsführung der Staatsanwaltschaften und der Jugendanwaltschaft,
   -  Disziplinierung der vom Regierungsrat angestellten Staatsanwältinnen und Staatsanwälte beziehungsweise der Jugendanwältinnen und Jugendanwälte,
   -  Wahl von Vertreterinnen und Vertretern der Arbeitgeber- und Arbeitnehmerverbände in den Arbeitsgerichten,
-  -  Wahl von Kreisgeometerinnen und Kreisgeometern,
+  -  …
   -  Patentierung und Inpflichtnahme von Notarinnen und Notaren,
-  -  Regulierung von Gemeindegrenzen,
+  -  …
   -  Vertretung des Kantons in der Konkordatsbehörde der interkantonalen Polizeischule Hitzkirch (IPH), bezüglich der Abnahme der Jahresrechnung der IPH im Einvernehmen mit dem Departement Finanzen und Ressourcen;
 - b) \* an das Amt für Wirtschaft und Arbeit (AWA):
   -  …
@@ -107,7 +107,7 @@ beschliesst:
 - a) Departement Volkswirtschaft und Inneres:
   -  Beurteilung von Verwaltungsbeschwerden und Gemeindebeschwerden gemäss § 109 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^12],
   -  Beschwerden gegen die von den Gemeinden festgelegten Gebühren gemäss § 17 des Dekrets über Gebühren für Amtshandlungen der Gemeinden (Gemeindegebührendekret, GGebD) vom 28. Oktober 1975[^13],
-  -  Beschwerden gegen die Kostenverfügung des Vermessungsamts und des Nachführungsgeometers gemäss § 33 Abs. 2 des Dekrets über die Grundbuchvermessung vom 5. März 1915[^14],
+  -  …
   -  Beschwerden gegen Verfügungen der Grundbuchämter,
   -  Verfügungen betreffend Entlassung und Rückversetzung im Straf- und Massnahmenvollzug,
   -  Verfügungen betreffend Kosten des Straf- und Massnahmenvollzugs,
@@ -115,6 +115,7 @@ beschliesst:
   -  Beschwerden aus dem Bereich der Energieversorgung,
   -  Beschwerden gegen Verfügungen und Entscheide betreffend Immissionen, soweit weder das Departement Gesundheit und Soziales noch das Departement Bau, Verkehr und Umwelt zuständig sind,
   -  Beschwerden gegen Verfügungen des Gemeinderats betreffend die Verlängerung der Öffnungszeiten eines Gastgewerbebetriebs für einen bestimmten Anlass;
+  -  Stimmrechtsbeschwerden sowie Wahl- und Abstimmungsbeschwerden gemäss § 71 Abs. 2 des Gesetzes über die politischen Rechte (GPR) vom 10. März 1992[^14].
 - b) Departement Bildung, Kultur und Sport:
   -  Beschwerden gegen Aufnahme-, Disziplinar- und Promotionsentscheide der Schulleitungen der Mittelschulen;
 - c) \* Departement Gesundheit und Soziales:
@@ -199,6 +200,13 @@ Bd. 10 S. 734
 | 25.05.2011 | 01.09.2011 | § 2 Abs. 1, lit. d), 2. | geändert | 2011/4-02 |
 | 25.05.2011 | 01.09.2011 | § 2a Abs. 1 | geändert | 2011/4-02 |
 | 25.05.2011 | 01.09.2011 | § 2a Abs. 2 | geändert | 2011/4-02 |
+| 28.09.2011 | 01.01.2012 | § 1 Abs. 1, lit. a), 8. | geändert | 2011/6-14 |
+| 28.09.2011 | 01.01.2012 | § 2 Abs. 1 | geändert | 2011/6-14 |
+| 28.09.2011 | 01.01.2012 | § 2 Abs. 1, lit. a), 11. | eingefügt | 2011/6-14 |
+| 16.11.2011 | 01.01.2012 | § 1 Abs. 1, lit. a), 4. | aufgehoben | 2011/6-27 |
+| 16.11.2011 | 01.01.2012 | § 1 Abs. 1, lit. a), 18. | aufgehoben | 2011/6-27 |
+| 16.11.2011 | 01.01.2012 | § 1 Abs. 1, lit. a), 20. | aufgehoben | 2011/6-27 |
+| 16.11.2011 | 01.01.2012 | § 2 Abs. 1, lit. a), 3. | aufgehoben | 2011/6-27 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -208,7 +216,9 @@ Bd. 10 S. 734
 | § 1 Abs. 1 | 27.09.2000 | 01.11.2000 | geändert | 2000 S. 273 |
 | § 1 Abs. 1 | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
 | § 1 Abs. 1, lit. a) | 04.03.2009 | 01.05.2009 | geändert | 2009 S. 75 |
+| § 1 Abs. 1, lit. a), 4. | 16.11.2011 | 01.01.2012 | aufgehoben | 2011/6-27 |
 | § 1 Abs. 1, lit. a), 8. | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 1 Abs. 1, lit. a), 8. | 28.09.2011 | 01.01.2012 | geändert | 2011/6-14 |
 | § 1 Abs. 1, lit. a), 12. | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 1 Abs. 1, lit. a), 13. | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 1 Abs. 1, lit. a), 14. | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
@@ -216,8 +226,10 @@ Bd. 10 S. 734
 | § 1 Abs. 1, lit. a), 16. | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 1 Abs. 1, lit. a), 17. | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 1 Abs. 1, lit. a), 18. | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 1 Abs. 1, lit. a), 18. | 16.11.2011 | 01.01.2012 | aufgehoben | 2011/6-27 |
 | § 1 Abs. 1, lit. a), 19. | 23.06.2010 | 01.01.2011 | eingefügt | 2010/5-12 |
 | § 1 Abs. 1, lit. a), 20. | 23.06.2010 | 01.01.2011 | eingefügt | 2010/5-12 |
+| § 1 Abs. 1, lit. a), 20. | 16.11.2011 | 01.01.2012 | aufgehoben | 2011/6-27 |
 | § 1 Abs. 1, lit. a), 21. | 23.06.2010 | 01.01.2011 | eingefügt | 2010/5-12 |
 | § 1 Abs. 1, lit. b) | 26.02.2003 | 01.04.2003 | geändert | 2003 S. 69 |
 | § 1 Abs. 1, lit. b), 1. | 26.09.2007 | 01.01.2008 | aufgehoben | 2007 S. 381 |
@@ -238,6 +250,9 @@ Bd. 10 S. 734
 | § 1 Abs. 3 | 29.04.1998 | 01.05.1998 | eingefügt | 1998 S. 161 |
 | § 2 Abs. 1 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 448 |
 | § 2 Abs. 1 | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
+| § 2 Abs. 1 | 28.09.2011 | 01.01.2012 | geändert | 2011/6-14 |
+| § 2 Abs. 1, lit. a), 3. | 16.11.2011 | 01.01.2012 | aufgehoben | 2011/6-27 |
+| § 2 Abs. 1, lit. a), 11. | 28.09.2011 | 01.01.2012 | eingefügt | 2011/6-14 |
 | § 2 Abs. 1, lit. b), 1. | 11.05.2011 | 01.07.2011 | geändert | 2011/3-29 |
 | § 2 Abs. 1, lit. c) | 11.11.2009 | 01.01.2010 | geändert | 2009 S. 412 |
 | § 2 Abs. 1, lit. d) | 23.09.2009 | 01.01.2010 | geändert | 2009 S. 334 |
@@ -261,7 +276,7 @@ Bd. 10 S. 734
 [^11]: SAR 271.200
 [^12]: SAR 171.100
 [^13]: SAR 661.710
-[^14]: SAR 723.110
+[^14]: SAR 131.100
 [^15]: SAR 991.100
 [^16]: Sammlung der Amtsblattbeilagen 1968/71 Nr. 69
 [^17]: Sammlung der Amtsblattbeilagen 1972/75 Nr. 53
