@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.77"
 title: "Verfügung über die Zeichnungsberechtigung und die Delegation von Zuständigkeiten in der Finanzdirektion"
 lang: "de"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/110772/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/110775/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20665"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ format: "pdf"
 Verfügung
 über die Zeichnungsberechtigung und die Delegation
 von Zuständigkeiten in der Finanzdirektion
-vom 3. März 20101)
+vom 1. Dezember 20111)
 Die Finanzdirektion des Kantons Zug,
-gestützt auf § 5 und § 6 Abs. 2 des Gesetzes über die Organisation der Staatsverwaltung vom 29. Oktober 1998 (Organisationsgesetz, OG)2), § 1 Abs. 4
-des Gesetzes über das Arbeitsverhältnis des Staatspersonals (Personalgesetz,
-PG) vom 1. September 19943), § 40 des Gesetzes über den Finanzhaushalt des
+gestützt auf § 5 und § 6 Abs. 2 des Gesetzes über die Organisation der Staatsverwaltung vom 29. Oktober 1998 (Organisationsgesetz, OG)2), § 1 Abs. 4 des
+Gesetzes über das Arbeitsverhältnis des Staatspersonals (Personalgesetz, PG)
+vom 1. September 19943), § 40 des Gesetzes über den Finanzhaushalt des
 Kantons und der Gemeinden vom 31. August 2006 (Finanzhaushaltgesetz,
 FHG)4) und auf § 2 der Delegationsverordnung vom 23. November 1999
 (DelV)5),
@@ -29,10 +29,9 @@ Geltungsbereich
 Diese Verfügung regelt die Berechtigung zur Unterzeichnung von Verfügungen, von Verträgen und von anderen verbindlichen Willenserklärungen
 für den Kanton.
 2
-Sie bezweckt ausserdem, Entscheidbefugnisse in individuellen Personalgeschäften an die Amtsleiterinnen und Amtsleiter der Finanzdirektion zu
-delegieren. Eine Subdelegation der Entscheidkompetenzen ist ausgeschlossen.
+Sie bezweckt ausserdem, Entscheidbefugnisse in individuellen Personalgeschäften an die Amtsleiterinnen und Amtsleiter der Finanzdirektion zu delegieren. Eine Subdelegation der Entscheidkompetenzen ist ausgeschlossen.
 
-GS 30, 453
+GS 31, 315
 BGS 153.1
 3)
 BGS 154.21
@@ -44,13 +43,12 @@ BGS 153.3
 2)
 
 1
-2. A. – 1. 4. 2010 – 10
+2. A. – 1. 1. 2012 – 15
 
 153.77
 3
 Die Berechtigung zur Unterzeichnung von Verträgen mit unmittelbarer
-finanzieller Verpflichtung richtet sich nach der Verordnung über die Zeichnungs- und Anweisungsberechtigung1) sowie nach dem öffentlich zugänglichen und von der Direktionsvorsteherin oder dem Direktionsvorsteher
-visierten Verzeichnis über spezielle Unterschriftenregelungen für den Abschluss von Verträgen mit finanziellen Verpflichtungen für den Kanton.
+finanzieller Verpflichtung richtet sich nach der Verordnung über die Zeichnungs- und Anweisungsberechtigung1) sowie nach dem öffentlich zugänglichen und von der Direktionsvorsteherin oder dem Direktionsvorsteher visierten Verzeichnis über spezielle Unterschriftenregelungen für den Abschluss von Verträgen mit finanziellen Verpflichtungen für den Kanton.
 
 §2
 Grundsatz
@@ -66,9 +64,9 @@ a) für den ganzen Aufgabenbereich der Finanzdirektion:
 – die Direktionsvorsteherin oder der Direktionsvorsteher;
 – die stellvertretende Direktionsvorsteherin oder der stellvertretende Direktionsvorsteher;
 – die Generalsekretärin oder der Generalsekretär bis zu einem Betrag von
-50’000 Franken;
+150’000 Franken;
 b) für den Aufgabenbereich eines Amtes:
-– die Amtsleiterinnen oder Amtsleiter bis zu einem Betrag von 50’000
+– die Amtsleiterinnen oder Amtsleiter bis zu einem Betrag von 150’000
 Franken.
 §4
 Amtsinterne Zeichnungsberechtigungen
@@ -91,10 +89,10 @@ BGS 153.7
 BGS 153.3
 
 153.77
-Personalgesetz und die Vollziehungsverordnung zum Gesetz über das
-Arbeitsverhältnis des Staatspersonals (Personalverordnung, PV)1). Ausgenommen sind folgende Personalgeschäfte
-a) Anstellung der stellvertretenden Amtsleiterinnen und Amtsleiter, der
-Abteilungsleiterinnen und Abteilungsleiter sowie der Bereichsleiterinnen
+Personalgesetz, die Vollziehungsverordnung zum Gesetz über das Arbeitsverhältnis des Staatspersonals (Personalverordnung, PV)1) sowie die Verordnung
+über die Arbeitszeit (Arbeitszeitverordnung)2). Ausgenommen sind folgende
+Personalgeschäfte
+a) Anstellung der stellvertretenden Amtsleiterinnen und Amtsleiter, der Abteilungsleiterinnen und Abteilungsleiter sowie der Bereichsleiterinnen
 und Bereichsleiter;
 b) Beförderungen;
 c) Auflösung des Arbeitsverhältnisses mit Kostenfolgen;
@@ -110,20 +108,21 @@ Kenntnisnahme zuzustellen. Das Aufsichtsrecht der Finanzdirektion gemäss
 §7
 Vorbehalt weiterer Vorschriften
 In allen Fällen bleiben die Zeichnungsvorschriften des Finanzhaushaltgesetzes, der Verordnung über die Zeichnungs- und Anweisungsberechtigung
-sowie der Weisung der Finanzdirektion zum Anweisungsverfahren im Zahlungsverkehr vom 5. Januar 2007 vorbehalten.
+sowie der Weisung der Finanzdirektion zum Anweisungsverfahren im Zahlungsverkehr vom 7. September 2011 vorbehalten.
 §8
 Aufhebung bisherigen Rechts
 Die Verfügung über die Zeichnungsberechtigung und die Delegation von
-Zuständigkeiten in der Finanzdirektion vom 26. Februar 20073) wird aufgehoben.
+Zuständigkeiten in der Finanzdirektion vom 3. März 20103) wird aufgehoben.
 §9
 In-Kraft-Treten
-Diese Verfügung tritt am 1. April 2010 in Kraft.
+Diese Verfügung tritt am 1. Januar 2012 in Kraft.
 
+BGS 154.211
+BGS 154.214
+3)
+GS 30, 453
 1)
 2)
 
-BGS 154.211
-GS 29, 109
-
 3
-2. A. – 1. 4. 2010 – 10
+2. A. – 1. 1. 2012 – 15
