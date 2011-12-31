@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "175.11"
 title: "LOI sur les communes"
 lang: "fr"
-version: "2011-03-01"
-source: "https://www.lexfind.ch/tolv/118135/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/118142/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21448"
 format: "pdf"
 ---
 
-Adopté le 28.02.1956, entrée en vigueur le 01.07.1956 - Etat au 01.01.2011 (en vigueur)
+Adopté le 28.02.1956, entrée en vigueur le 01.07.1956 - Etat au 01.01.2012 (en vigueur)
 
 LOI
 sur les communes
@@ -787,14 +787,7 @@ reconnaissable par les tiers intéressés.
 
 Est réservée la représentation, selon le droit civil, de la commune agissant comme personne de droit privé (art. 32 et ss
 CO) A.
-Art. 68a
-Corps de police 11
-1
-Les municipalités peuvent constituer un corps de police formé d'un ou plusieurs agents.
-2
-
-Ceux-ci doivent être de nationalité suisse au plus tard au moment de leur assermentation, jouir de l'exercice des droits
-civils, bénéficier d'une bonne réputation et ne pas avoir été condamnés pour des actes contraires à la probité ou à l'honneur.
+Art. 68a 11, 30 …
 Art. 69
 Rapports et dénonciations
 1
@@ -2466,7 +2459,7 @@ Tableau des modifications ( LC )
 175.11
 
 en vigueur
-Etat au 01.01.2011
+Etat au 01.01.2012
 
 Loi sur les communes (LC)
 du 28.02.1956
@@ -4062,6 +4055,30 @@ En vigueur le
 
 Etat
 Modification
+
+historique
+
+175.11-30
+
+modif. en
+
+(RA/FAO 27.09.2011)
+
+ev le 01.01.2012
+
+(RA/FAO 27/30.12.2011)
+
+bloc le 13.09.2011
+Actes liés
+Art.
+68a
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Abrogation
 
 historique
 
