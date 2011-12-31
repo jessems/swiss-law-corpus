@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.111"
 title: "Mittelschul- und Berufsschullehrerverordnung"
 lang: "de"
-version: "2011-03-01"
-source: "https://zh.odat.ch/cc/413.111-072.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/413.111-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23159"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -160,7 +160,7 @@ Die Vollendung der für die Dienstaltersgeschenke der semesterweise ernannten Le
 
 <sup>2</sup> Für die Seminarien und das Technikum Winterthur Ingenieurschule bleibt die Mittelschullehrerverordnung vom 7. Dezember 1988[^10] und das Mittelschullehrerreglement vom 13. September 1989[^11] in Kraft. Der Regierungsrat erlässt die Überführungsbestimmungen für die Lehrkräfte an den Seminarien und am Technikum Winterthur Ingenieurschule.
 
-<sup>3</sup> Für die Landwirtschaftlichen Schulen bleibt die Berufsschullehrerverordnung vom 1. Oktober 1986[^12] in Kraft.
+<sup>3</sup> Für die Landwirtschaftlichen Schulen bleibt die Berufsschullehrerverordnung vom 1. Oktober 1986 in Kraft.
 
 <sup>4</sup> Der Regierungsrat bestimmt den Zeitpunkt der Aufhebung der folgenden Erlasse:
 
@@ -226,33 +226,33 @@ Folgende Lohnklassen der Personalverordnung (PVO)[^4] ergeben die Basis für den
 
 |  | Lohnstufen | Klasse<br>17 | Klasse<br>18 | Klasse<br>19 | Klasse<br>20 | Klasse<br>21 | Klasse<br>22 |
 |---|---|---|---|---|---|---|---|
-| 2. Maximum | 27 | 127 220 | 135 725 | 145 010 | 155 105 | 166 062 | 177 911 |
-|  | 26 | 125 964 | 134 386 | 143 578 | 153 575 | 164 422 | 176 157 |
-|  | 25 | 124 707 | 133 046 | 142 147 | 152 046 | 162 782 | 174 403 |
-|  | 24 | 123 453 | 131 708 | 140 716 | 150 515 | 161 143 | 172 646 |
-| 1. Maximum | 23 | 122 198 | 130 370 | 139 284 | 148 985 | 159 504 | 170 889 |
-|  | 22 | 120 943 | 129 031 | 137 854 | 147 454 | 157 867 | 169 134 |
-|  | 21 | 119 687 | 127 691 | 136 424 | 145 922 | 156 229 | 167 378 |
-|  | 20 | 118 432 | 126 351 | 134 993 | 144 391 | 154 589 | 165 621 |
-|  | 19 | 117 177 | 125 010 | 133 560 | 142 859 | 152 949 | 163 865 |
-|  | 18 | 115 922 | 123 672 | 132 129 | 141 330 | 151 312 | 162 111 |
-|  | 17 | 114 666 | 122 334 | 130 698 | 139 799 | 149 673 | 160 356 |
-|  | 16 | 113 410 | 120 994 | 129 267 | 138 269 | 148 034 | 158 600 |
-|  | 15 | 112 154 | 119 654 | 127 835 | 136 738 | 146 395 | 156 844 |
-|  | 14 | 111 294 | 118 314 | 126 405 | 135 208 | 144 757 | 155 089 |
-|  | 13 | 110 432 | 116 974 | 124 975 | 133 678 | 143 118 | 153 334 |
-|  | 12 | 109 179 | 115 636 | 123 544 | 132 147 | 141 479 | 151 577 |
-|  | 11 | 107 924 | 114 297 | 122 112 | 130 617 | 139 839 | 149 821 |
-|  | 10 | 104 994 | 111 962 | 118 772 | 127 045 | 136 017 | 145 724 |
-|  | 9 | 102 064 | 108 836 | 115 433 | 123 472 | 132 191 | 141 626 |
-|  | 8 | 99 133 | 105 711 | 112 095 | 119 899 | 128 369 | 137 530 |
-|  | 7 | 96 206 | 102 584 | 109 547 | 116 329 | 124 546 | 133 436 |
-|  | 6 | 94 066 | 99 459 | 106 208 | 112 758 | 120 721 | 129 339 |
-|  | 5 | 91 139 | 96 336 | 102 868 | 109 977 | 116 898 | 125 240 |
-|  | 4 | 88 207 | 93 999 | 99 530 | 106 404 | 113 076 | 121 143 |
-| Minimum | 3 | 85 279 | 90 873 | 96 191 | 102 836 | 110 040 | 117 048 |
-| Anlaufstufen | 2 | 82 348 | 87 746 | 93 641 | 99 262 | 106 218 | 112 952 |
-|  | 1 | 79 418 | 84 624 | 90 302 | 95 690 | 102 393 | 109 645 |
+| 2. Maximum | 27 | 127 856 | 136 404 | 145 735 | 155 881 | 166 892 | 178 801 |
+|  | 26 | 126 594 | 135 058 | 144 296 | 154 343 | 165 244 | 177 038 |
+|  | 25 | 125 331 | 133 711 | 142 858 | 152 806 | 163 596 | 175 275 |
+|  | 24 | 124 070 | 132 367 | 141 420 | 151 268 | 161 949 | 173 509 |
+| 1. Maximum | 23 | 122 809 | 131 022 | 139 980 | 149 730 | 160 302 | 171 743 |
+|  | 22 | 121 548 | 129 676 | 138 543 | 148 191 | 158 656 | 169 980 |
+|  | 21 | 120 285 | 128 329 | 137 106 | 146 652 | 157 010 | 168 215 |
+|  | 20 | 119 024 | 126 983 | 135 668 | 145 113 | 155 362 | 166 449 |
+|  | 19 | 117 763 | 125 635 | 134 228 | 143 573 | 153 714 | 164 684 |
+|  | 18 | 116 502 | 124 290 | 132 790 | 142 037 | 152 069 | 162 922 |
+|  | 17 | 115 239 | 122 946 | 131 351 | 140 498 | 150 421 | 161 158 |
+|  | 16 | 113 977 | 121 599 | 129 913 | 138 960 | 148 774 | 159 393 |
+|  | 15 | 112 715 | 120 252 | 128 474 | 137 422 | 147 127 | 157 628 |
+|  | 14 | 111 850 | 118 906 | 127 037 | 135 884 | 145 481 | 155 864 |
+|  | 13 | 110 984 | 117 559 | 125 600 | 134 346 | 143 834 | 154 101 |
+|  | 12 | 109 725 | 116 214 | 124 162 | 132 808 | 142 186 | 152 335 |
+|  | 11 | 108 464 | 114 868 | 122 723 | 131 270 | 140 538 | 150 570 |
+|  | 10 | 105 519 | 112 522 | 119 366 | 127 680 | 136 697 | 146 453 |
+|  | 9 | 102 574 | 109 380 | 116 010 | 124 089 | 132 852 | 142 334 |
+|  | 8 | 99 629 | 106 240 | 112 655 | 120 499 | 129 011 | 138 218 |
+|  | 7 | 96 687 | 103 097 | 110 095 | 116 911 | 125 169 | 134 103 |
+|  | 6 | 94 536 | 99 956 | 106 739 | 113 322 | 121 325 | 129 986 |
+|  | 5 | 91 595 | 96 818 | 103 382 | 110 527 | 117 482 | 125 866 |
+|  | 4 | 88 648 | 94 469 | 100 028 | 106 936 | 113 641 | 121 749 |
+| Minimum | 3 | 85 705 | 91 327 | 96 672 | 103 350 | 110 590 | 117 633 |
+| Anlaufstufen | 2 | 82 760 | 88 185 | 94 109 | 99 758 | 106 749 | 113 517 |
+|  | 1 | 79 815 | 85 047 | 90 754 | 96 168 | 102 905 | 110 193 |
 
 [^1]: Fassung gemäss RRB vom 7. Dezember 2010 (OS 66, 268; ABl 2010, 2975). In Kraft seit 1. März 2011.
 [^2]: OS 55, 318.
@@ -268,4 +268,5 @@ Folgende Lohnklassen der Personalverordnung (PVO)[^4] ergeben die Basis für den
 [^12]: 16. August 2009 (OS 64, 406).
 [^13]: Aufgehoben durch RRB vom 7. Dezember 2010 (OS 66, 268; ABl 2010, 2975). In Kraft seit 1. März 2011.
 [^14]: Eingefügt durch RRB vom 7. Dezember 2010 (OS 66, 268; ABl 2010, 2975). In Kraft seit 1. März 2011.
-[^15]: Fassung gemäss RRB vom 17. November 2010 (OS 65, 1006; ABl 2010, 2610). In Kraft seit 1. Januar 2011.
+[^15]: Fassung gemäss RRB vom 2. November 2011 (OS 67, 15; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
+[^16]: Fassung gemäss RRB vom 17. November 2010 (OS 65, 1006; ABl 2010, 2610). In Kraft seit 1. Januar 2011.
