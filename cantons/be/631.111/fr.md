@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.111"
 title: "Verordnung über den Finanz- und Lastenausgleich"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/110573/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/110577/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20650"
 format: "pdf"
 ---
@@ -60,41 +60,7 @@ Taxes immobilières
 La taxe immobilière harmonisée est calculée chaque année par l'Administration des finances à partir des
 valeurs officielles des communes.
 Art. 4
-Autres contributions publiques
-1 Sont considérées comme autres contributions publiques:
-
-a
-
-les redevances sur l'alimentation en eau, le traitement des eaux usées et l'élimination des
-déchets,
-
-b
-
-la taxe sur les chiens,
-
-c
-
-la taxe d'exemption du service de défense,
-
-d
-
-la taxe des digues,
-
-e
-
-la taxe des corvées,
-
-f
-
-la taxe pour la promotion du tourisme.
-
-2 Si une commune habilite des tiers à percevoir des contributions publiques au sens de l'alinéa 1, le
-
-produit de ces contributions lui est imputé. Si la perception de contributions publiques par des tiers s'étend
-à plusieurs communes, leur produit est réparti proportionnellement entre lesdites communes.
-3 Les autres contributions publiques au sens de l'alinéa 1 sont déterminées chaque année par
-
-l'Administration des finances en fonction des comptes des communes.
+... [Abrogé le 26. 10. 2011]
 Art. 5
 Population résidante
 La population résidante déterminante pour l'exécution selon le principe du domicile civil est relevée
@@ -103,6 +69,7 @@ les états mensuels de la population au dernier jour de chaque mois et en divisa
 par douze.
 Art. 6
 Nombre d'élèves et nombre de classes
+
 L'Office des services centralisés de la Direction de l'instruction publique [Teneur du 27. 11. 2002] relève
 auprès des écoles le nombre d'élèves et le nombre de classes déterminants pour l'exécution. Il édicte des
 directives concernant ce recensement.
@@ -113,33 +80,36 @@ participation des communes aux coûts des transports publics (OPCTP) [RSB 762.41
 2. Péréquation financière
 Art. 8
 Exécution
-1 Le taux déterminant pour l'exécution de la réduction des disparités s'élève à 25 pour cent.
+1 Le taux déterminant pour l'exécution de la réduction des disparités s'élève à 37 [Teneur du 26. 10. 2011]
+
+pour cent.
 2 L'indice de rendement fiscal harmonisé (IRH) déterminant pour l'exécution de la dotation minimale est
 
-80.
-3 L'Administration des finances arrête les prestations compensatoires et les prestations complémentaires
+86 [Teneur du 26. 10. 2011] .
+3 Le facteur d'harmonisation déterminant pour l'exécution de la péréquation financière est 1,65. [Teneur
 
-chaque année à la fin du mois de septembre au plus tard.
+du 26. 10. 2011]
+4 Le taux de la taxe immobilière harmonisé déterminant pour l'exécution de la péréquation financière
+
+s'élève à 1,25 pour mille. [Introduit le 26. 10. 2011]
+5 L'Administration des finances arrête les prestations compensatoires et les prestations complémentaires
+
+chaque année à la fin du mois de septembre au plus tard. [Ancien alinéa 3]
 3. Mesures pour les communes supportant des charges particulièrement lourdes
 3.1 Communes remplissant des fonctions de centre urbain
-Art. 9
+Art. 9 [Teneur du 26. 10. 2011]
 Fixation
-1 Le Conseil-exécutif fixe chaque année, à la fin du mois de septembre au plus tard:
-
+Le Conseil-exécutif fixe chaque année, au plus tard à la fin du mois de septembre
 a
 
 la part des charges de centre urbain enregistrées des communes remplissant des fonctions de
-centre urbain qui est déterminante pour l'exécution de la péréquation financière et
+centre urbain, qui est déterminante pour l'exécution de la péréquation financière, après déduction
+de l'indemnité forfaitaire, et
 
 b
 
 la prestation complémentaire versée aux communes de Berne, Bienne et Thoune à titre
-d'indemnisation des charges de centre urbain.
-
-2 L'Administration des finances arrête chaque année, à la fin du mois de septembre au plus tard, les
-
-prestations compensatoires des communes d'agglomération.
-3 La définition des communes d'agglomération correspond à celle de l'Office fédéral de la statistique.
+d'indemnisation partielle des charges de centre urbain.
 
 Art. 10
 Rapport
@@ -147,20 +117,20 @@ Rapport
 
 l'année d'exécution au plus tard, un rapport sur les prestations, l'impact, les dépenses et les revenus de
 l'exercice précédent.
-
 2 Ce rapport est établi en vertu des consignes uniformes du Conseil-exécutif concernant les domaines des
 
-transports privés, de la sécurité publique, des infrastructures d'accueil, des sports et de la sécurité sociale.
-3.2 Communes dont la quotité générale d'impôt est élevée
-Art. 11
-Conditions
-Seules les communes dont l'indice de quotité générale d'impôt dépasse 110 points sont admises pour le
-calcul d'une prestation complémentaire au sens de l'article 18 LPFC [RSB 631.1].
+transports privés, de la sécurité publique, des infrastructures d'accueil, des sports, de la sécurité sociale et
+de la culture. [Teneur du 26. 10. 2011]
+3.2 Communes supportant des charges géo-topographiques excessives [Teneur du 26. 10. 2011]
+Art. 11 [Teneur du 26. 10. 2011]
+Critères déterminants pour l'octroi de prestations complémentaires [Teneur du 26. 10. 2011]
+Les critères déterminants pour l'octroi à une commune d'une prestation complémentaire sont une
+superficie par habitant supérieure à la moyenne et la longueur des routes par habitant.
 Art. 12
 Prestation complémentaire liée à la superficie
 1 Une prestation complémentaire est versée aux communes dont la superficie par habitant représente
 
-plus de 80 pour cent de la médiane des communes visées à l'article 11.
+plus de 80 pour cent de la médiane de toutes les communes [Teneur du 26. 10. 2011] .
 2 La valeur déterminante est la superficie totale selon la Statistique suisse de la superficie de l'Office
 
 fédéral de la statistique.
@@ -170,40 +140,118 @@ Art. 13
 Prestation complémentaire liée à la longueur des routes
 1 Une prestation complémentaire est versée aux communes dont la longueur des routes par habitant
 
-représente plus de 80 pour cent de la médiane des communes visées à l'article 11.
+représente plus de 80 pour cent de la médiane de toutes les communes [Teneur du 26. 10. 2011] .
 2 La valeur déterminante est la longueur des routes des classes 1 à 3, selon la classification de l'Office
 
 fédéral de la topographie, à l'exception des routes nationales et cantonales.
 3 La prestation complémentaire est calculée selon la formule B présentée en annexe.
 
-Art. 14
-Prestation complémentaire maximale
-La somme des prestations complémentaires prévues aux articles 12 et 13 ne doit pas excéder la valeur
-qui serait nécessaire pour réduire la quotité générale d'impôt à 110 points de l'indice.
-Art. 15
+Art. 14 [Teneur du 26. 10. 2011]
+Pondération et montant maximal des prestations complémentaires [Teneur du 26. 10. 2011]
+1 Les prestations complémentaires prévues aux articles 12 et 13 sont pondérées chacune par moitié.
+2 La somme des prestations complémentaires prévues aux articles 12 et 13 s'élève au maximum à 1200
+
+francs par habitant.
+3 Le Conseil-exécutif arrête chaque année, à la fin du mois de septembre au plus tard, les prestations
+
+complémentaires calculées par l'Administration des finances.
+3.3 Communes supportant des charges sociodémographiques [Introduit le 26. 10. 2011]
+Art. 15 [Teneur du 26. 10. 2011]
 Fixation des prestations complémentaires
-Le Conseil-exécutif arrête chaque année, à la fin du mois de septembre au plus tard, les prestations
+1 Les facteurs déterminants pour l'octroi d'une prestation complémentaire sont les suivants:
+
+a
+
+proportion de personnes au chômage dans la population résidante,
+
+b
+
+proportion de personnes étrangères dans la population résidante,
+
+c
+
+proportion de bénéficiaires de prestations complémentaires dans la population résidante.
+
+2 Les facteurs visés à l'alinéa 1 sont représentés dans un indice des charges sociales qui est actualisé
+
+périodiquement.
+3 Les facteurs sont calculés à partir des données déterminantes suivantes:
+
+a
+
+pour le nombre de personnes au chômage, la statistique du chômage du Secrétariat d'Etat à
+l'économie;
+
+b
+
+pour le nombre de personnes étrangères, les données de la population résidante permanente de
+l'Office fédéral de la statistique;
+
+c
+
+pour le nombre de bénéficiaires de prestations complémentaires, les données de la Caisse de
+compensation du canton de Berne.
+
+4 La population résidante déterminante pour le calcul est établie conformément à l'article 5.
+5 La prestation complémentaire est calculée selon la formule C présentée en annexe.
+6 Le Conseil-exécutif arrête chaque année, à la fin du mois de septembre au plus tard, les prestations
+
 complémentaires calculées par l'Administration des finances.
 4. Compensation des charges
+4.1 Généralités [Introduit le 26. 10. 2011]
 Art. 16
 Détermination des parts des communes
 1 L'Office des transports publics, l'Office des services centralisés de la Direction de l'instruction publique
 
-[Teneur du 27. 11. 2002] , l'Office des affaires sociales et l'Office des assurances sociales et de la
-surveillance des fondations fournissent à l'Administration des finances les bases de calcul nécessaires à la
-détermination des parts des communes.
-2 L'Administration des finances calcule les parts des communes.
+[Teneur du 27. 11. 2002] , l'Office des affaires sociales et l'Office des assurances sociales [Teneur du 26. 10.
+2011] fournissent à l'Administration des finances les bases de calcul nécessaires à la détermination des
+
+parts des communes.
+2 Les parts des communes sont calculées [Teneur du 26. 10. 2011]
+
+a
+
+par l'Office des services centralisés de la Direction de l'instruction publique pour la compensation
+des charges des traitements du corps enseignant,
+
+b
+
+par l'Office des affaires sociales pour la compensation des charges de l'aide sociale,
+
+c
+
+par l'Office des transports publics pour la compensation des charges des transports publics,
+
+d
+
+par l'Administration des finances pour les compensations de charges liées à la nouvelle
+répartition des tâches, aux prestations complémentaires et aux allocations familiales en faveur
+des personnes sans activité lucrative.
+
 3 Les acomptes versés doivent être pris en considération dans le décompte. Les soldes résultant du
 
 décompte peuvent être imputés sur les acomptes de l'exercice en cours.
-Art. 17
+Art. 17 [Teneur du 26. 10. 2011]
 Autorité de décision
-L'Office des transports publics, l'Office des services centralisés de la Direction de l'instruction publique
-[Teneur du 27. 11. 2002] , l'Office des affaires sociales et l'Office des assurances sociales et de la
+1 L'Office des transports publics arrête les parts des communes pour la compensation des charges des
 
-surveillance des fondations arrêtent les parts des communes au plus tard à la fin du mois de mai de
-l'année suivante.
+transports publics au plus tard à la fin du mois d'août de l'année suivante. La différence entre les acomptes
+versés et le montant effectivement dû selon le décompte final est compensée avec le deuxième acompte
+de l'année suivante.
+2 L'Office des services centralisés de la Direction de l'instruction publique arrête les parts des communes
 
+pour la compensation des charges des traitements du corps enseignant au plus tard à la fin du mois
+d'octobre de l'année durant laquelle prend fin l'année scolaire considérée. [En vigueur dès le 1. 8. 2012]
+3 L'Office des assurances sociales [Teneur du 26. 10. 2011] arrête les parts des communes pour la
+
+compensation des charges des prestations complémentaires et des allocations familiales en faveur des
+personnes sans activité lucrative au plus tard à la fin du mois de mai de l'année suivante.
+4 L'Office des affaires sociales arrête les parts des communes pour la compensation des charges de l'aide
+
+sociale au plus tard à la fin du mois de mai de l'année suivante.
+5 L'Administration des finances arrête les parts des communes pour la compensation des charges liées à
+
+la nouvelle répartition des tâches au plus tard à la fin du mois de mai.
 Art. 18
 Budgétisation et paiement des acomptes
 1 Des acomptes mensuels sont versés pendant l'année en cours sur la part des communes dans la
@@ -223,78 +271,86 @@ l'Office des transports publics.
 
 prévisionnelle de l'année suivante.
 5. Refus d'octroyer des prestations complémentaires
-Art. 19
-Objet
-Le refus prévu à l'article 35 LPFC [RSB 631.1] a pour objet:
+Art. 19 [Teneur du 26. 10. 2011]
+Refus d'octroyer la dotation minimale [Teneur du 26. 10. 2011]
+1 L'octroi de la totalité ou d'une partie de la dotation minimale peut être refusé à des communes qui se
+
+trouvent dans une très bonne situation financière. Les indicateurs suivants permettent de juger si une
+commune présente une très bonne situation financière:
 a
 
-la dotation minimale,
+quotité de la charge des intérêts,
 
 b
 
-l'indemnisation forfaitaire des charges de centre urbain ou
+charge nette des intérêts,
 
 c
 
-la prestation complémentaire versée aux communes dont la quotité générale d'impôt est élevée.
+dette brute par rapport aux revenus, et
 
-Art. 20
-Procédure
-1 Tout refus d'octroyer des prestations complémentaires est précédé d'une phase de recensement et
+d
 
-d'une phase de vérification.
-2 La phase de recensement relève de l'Administration des finances et la phase de vérification relève de
+fortune nette ou découvert du bilan par habitant.
 
-l'Office des affaires communales et de l'organisation du territoire.
-Art. 21
-Phase de recensement
-1 Une comparaison est établie entre les dépenses et les recettes de communes de structures analogues
+2 Les indicateurs sont standardisés, puis agrégés en une moyenne des indicateurs.
+3 La dotation minimale est réduite de manière linéaire dès lors que la moyenne des indicateurs se situe
 
-dans des champs d'activité revêtant une importance pour les finances communales.
-2 La classification des communes repose sur des critères tels que la typologie des communes de l'Office
+entre –1,60 et –3,00.
+4 Le calcul des indicateurs, de la moyenne des indicateurs et du facteur de réduction est réalisé selon la
 
-fédéral de la statistique, la superficie et la population résidante.
-Art. 22
-Phase de vérification
-1 Les communes qui dégagent, dans certains domaines, des dépenses nettes sensiblement supérieures à
+formule F présentée en annexe.
+Art. 20 [Teneur du 26. 10. 2011]
+Refus d'octroyer la prestation complémentaire géo-topographique [Teneur du 26. 10. 2011]
+1 La prestation complémentaire géo-topographique est réduite de manière linéaire dès lors que l'IRH se
 
-la moyenne des communes de structure analogue doivent justifier cette différence, décrire les prestations
-fournies et indiquer les effets obtenus.
-2 Dans les cas visés à l'alinéa 1, l'Office des affaires communales et de l'organisation du territoire
+situe entre 140 et 160. Elle est refusée dans sa totalité lorsque l'IRH dépasse 160.
+2 Le facteur de réduction est calculé selon la formule G présentée en annexe.
 
-examine avec les communes concernées comment elles peuvent accomplir leurs tâches de manière plus
-économe et rentable. Il remet chaque année un rapport à la Direction de la justice, des affaires
-communales et des affaires ecclésiastiques à l'intention du Conseil-exécutif.
-3 Sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques, le
-
-Conseil-exécutif arrête d'éventuelles mesures au sens de l'alinéa 2 et fixe le délai dans lequel elles doivent
-être mises en œuvre.
-Art. 23
-Sanctions
-
-Si les mesures prévues à l'article 22, alinéa 3, ne sont pas appliquées par la commune concernée, le
-Conseil-exécutif refuse, sur proposition de la Direction de la justice, des affaires communales et des
-affaires ecclésiastiques ainsi que de la Direction des finances, d'allouer les prestations complémentaires
-conformément à l'article 19 et fixe la durée de cette sanction.
+Art. 21 à 23
+... [Abrogés le 26. 10. 2011]
 6. Dispositions diverses
-Art. 24
+Art. 24 [Teneur du 26. 10. 2011]
 Compensation en cas de fusion de communes
-1 Le Conseil-exécutif fixe, sur proposition de la Direction de la justice, des affaires communales et des
+1 Les communes qui, du fait d'une fusion, subissent des pertes financières sur la dotation minimale ou sur
 
-affaires ecclésiastiques, et de la Direction des finances:
+les mesures en faveur des communes supportant des charges particulièrement lourdes, peuvent bénéficier
+d'une compensation de la différence pendant une période transitoire.
+2 Le Conseil-exécutif fixe, sur proposition de la Direction de la justice, des affaires communales et des
+
+affaires ecclésiastiques, et de la Direction des finances
 a
 
-la compensation des pertes financières sur la dotation minimale et sur la prestation
-complémentaire pour les communes dont la quotité générale d'impôt est élevée,
+la compensation des pertes financières résultant d'une fusion sur la dotation minimale et sur la
+prestation complémentaire géo-topographique;
 
 b
 
 les prestations complémentaires versées aux communes désireuses de fusionner pour la
 réalisation de leur projet.
 
-2 Une prestation complémentaire peut être versée aux communes désireuses de fusionner pour les coûts
+3 Les pertes financières résultant d'une fusion de communes au sens de l'alinéa 2, lettre a sont
 
-d'étude, de préparation et de mise en œuvre du projet.
+compensées comme suit:
+a
+
+à 100 pour cent de la première à la cinquième année,
+
+b
+
+à 75 pour cent les sixième et septième années,
+
+c
+
+à 50 pour cent les huitième et neuvième années,
+
+d
+
+à 25 pour cent la dixième année.
+
+4 Une prestation complémentaire peut être versée aux communes désireuses de fusionner pour les coûts
+
+d'étude, de préparation et de mise en œuvre du projet. [Ancien alinéa 2]
 Art. 25
 Exigibilité et intérêts moratoires
 1 Le paiement des obligations qui incombent aux communes et au canton en vertu de la présente
@@ -306,10 +362,11 @@ paiement.
 est appliqué aux intérêts moratoires et aux bonifications d'intérêt sur des impôts.
 Art. 26
 Statistique financière des communes
-1 Les communes remettent à l'Administration des finances sur des supports électroniques les données de
+1 Les communes remettent à l'Administration des finances les données de leurs comptes annuels (compte
 
-leurs comptes annuels (compte de fonctionnement, compte des investissements et bilan) au plus tard à la
-fin du mois de juin de l'année suivante.
+de fonctionnement, compte des investissements et bilan) sous forme de fichier électronique, avec une
+copie imprimée de l'original des comptes communaux, au plus tard à la fin du mois de juin de l'année
+suivante. [Teneur du 26. 10. 2011]
 2 Si des modifications par rapport aux données fournies interviennent lors de l'approbation des comptes
 
 annuels, les communes doivent les communiquer à l'Administration des finances.
@@ -352,6 +409,9 @@ d
 de la prestation complémentaire versée aux communes de Berne, Bienne et Thoune à titre
 d'indemnisation des charges de centre urbain, conformément à l'article 9, alinéa 1, lettre b.
 
+3 Le calcul concernant la réglementation des cas spéciaux ne tient pas compte de la suppression des
+
+subventions d'investissement des communes en faveur des routes cantonales. [Introduit le 26. 10. 2011]
 Art. 29
 Impôts annuels résultant du passage à la taxation fiscale annuelle
 Les impôts annuels visés à l'article 273 de la loi du 21 mai 2000 sur les impôts (LI) [RSB 661.11], qui
@@ -369,6 +429,7 @@ Les actes législatifs suivants sont modifiés:
 3. Ordonnance du 23 août 1995 sur la participation des communes aux coûts des transports publics
 (OPCTP): [RSB 762.415]
 4. Ordonnance cantonale du 24 mars 1999 sur la protection des eaux (OPE): [RSB 821.1]
+
 Art. 32
 Abrogation d'un acte législatif
 L'ordonnance du 20 mai 1992 sur la péréquation financière (OPFin; RSB 631.111) est abrogée.
@@ -385,69 +446,36 @@ A Prestation complémentaire liée à la superficie (art. 12)
 Coefficient
 
 CF
+
 = Coefficient de la commune
-SpH = Superficie par habitant
+
+SpH
+
+= Superficie par habitant
+
 SMpH = Superficie médiane par habitant de toutes les communes prises en compte dans le calcul
 PR
+
 = Population résidante
+
 Indice de mesure
 
 IM
-= Indice de mesure
-MTMD = Montant total des moyens disponibles
-SCF = Somme de tous les coefficients
-Prestation complémentaire
-
-PC = Prestation complémentaire en francs
-CF = Coefficient de la commune
-IM = Indice de mesure
-B Prestation complémentaire liée à la longueur des routes (art. 13)
-Coefficient
-
-CF
-= Coefficient de la commune
-LpH = Longueur de routes par habitant
-LMpH = Longueur de routes médiane par habitant de toutes les communes prises en compte dans le
-calcul
-PR
-= Population résidante
-Indice de mesure
-
-IM
-= Indice de mesure
-MTMD = Montant total des moyens disponibles
-SCF = Somme de tous les coefficients
-Prestation complémentaire
-PC = Prestation complémentaire en francs
-CF = Coefficient de la commune
-IM = Indice de mesure
-IM =
-
-MTMD
-
-SCF
-
-IM
 
 = Indice de mesure
 
-MTMD = Montant total des moyens disponibles
+MTMD = Montant total des moyens disponibles pour la prestation complémentaire liée à la superficie
 SCF
 
 = Somme de tous les coefficients
 
 Prestation complémentaire
-PC = CF x IM
+
 PC = Prestation complémentaire en francs
 CF = Coefficient de la commune
 IM = Indice de mesure
 B Prestation complémentaire liée à la longueur des routes (art. 13)
 Coefficient
-CF = [LpH – (
-
-LMpH x 80
-
-100
 
 CF
 
@@ -457,39 +485,299 @@ LpH
 
 = Longueur de routes par habitant
 
-)] x PR
-
-LMpH = Longueur de routes médiane par habitant de toutes les communes prises en compte dans le
-calcul
+LMpH = Longueur de routes médiane par habitant de toutes les communes
 PR
 
 = Population résidante
 
 Indice de mesure
-IM =
-
-MTMD
-
-SCF
 
 IM
 
 = Indice de mesure
 
-MTMD = Montant total des moyens disponibles
+MTMD = Montant total des moyens disponibles pour la prestation complémentaire liée à la longueur
+des routes
 SCF
 
 = Somme de tous les coefficients
 
 Prestation complémentaire
-PC = CF x IM
+
 PC = Prestation complémentaire en francs
 CF = Coefficient de la commune
 IM = Indice de mesure
+C Prestation complémentaire liée aux charges socio-démographiques (art. 15)
+Equation de régression permettant de déterminer les coûts ouvrant droit à une indemnisation:
+
+D Part des coûts selon le nombre d'élèves (art. 17a)
+Part de base
+
+E Indice géo-démographique (art. 17b)
+Equation de régression permettant de calculer les coûts ouvrant droit à une indemnisation
+
+F Moyenne des indicateurs et facteur de réduction (art. 19)
+Indicateurs
+
+Revenus financiers
+Rubrique
+
++/–
+
+compte
+
+Revenus du compte de
+fonctionnement
+
++
+
+4
+
+Subventions à redistribuer
+
+–
+
+47
+
+Prélèvements sur les
+financements spéciaux
+
+–
+
+48
+
+Imputations internes
+
+–
+
+49
+
+Revenus financiers
+
+=
+
+Dettes brutes
+Rubrique
+
++/–
+
+compte
+
+Dettes à court terme
+
++
+
+201
+
+Dettes à moyen et long termes
+
++
+
+202
+
+Comptes spéciaux
+
++
+
+203
+
+Dettes brutes
+
+=
+
+Intérêts, montant net
+Rubrique
+
++/–
+
+compte
+
+Intérêts passifs
+
++
+
+32
+
+Revenus des disponibilités et
+créances
+
+–
+
+421
+
+Revenus des placements du
+patrimoine financier
+
+–
+
+422
+
+Revenus des immeubles du
+patrimoine financier
+
+–
+
+423
+
+Intérêts, montant net
+
+=
+
+Intérêts nets
+Rubrique
+
++/–
+
+compte
+
+Intérêts passifs
+
++
+
+32
+
+Revenus des biens
+
+–
+
+42
+
+Gains comptables patrimoine
+financier
+
++
+
+424
+
+Excédent de recettes du compte +
+des investissements
+
+428
+
+Charges des immeubles du
+patrimoine financier
+
++
+
+942
+
+Intérêts imputés
+
+–
+
+942.391
+
+Charges des domaines
+
++
+
+943
+
+Intérêts imputés
+
+–
+
+943.391
+
+Intérêts nets
+
+=
+
+Recettes fiscales directes
+Rubrique
+
++/–
+
+compte
+
+Impôts sur le revenu et la fortune +
+
+400
+
+Impôts sur le bénéfice et le
+capital
+
++
+
+401
+
+Taxe immobilière
+
++
+
+402
+
+Impôts sur les gains en capital
+
++
+
+403
+
+Recettes fiscales directes
+
+=
+
+Fortune nette/Découvert du bilan
+Rubrique
+
++/–
+
+compte
+
+Fortune nette
+
++
+
+23
+
+Découvert du bilan
+
+–
+
+13
+
+Fortune nette/Découvert du
+bilan
+
+=
+
+Standardisation des indicateurs
+
+Moyenne des indicateurs
+
+Facteur de réduction
+
+G Facteur de réduction de la prestation complémentaire géo-topographique (art. 20)
+
 Appendice
 22.8.2001 O
 ROB 01–60; en vigueur dès le 1. 10. 2001 (art. 5, 27 et 30) et le 1. 1. 2002 (les autres articles)
-Modification
+Modifications
 27.11.2002 O
 ROB 03–5 (art. 18); O sur l'organisation et les tâches de la Direction de l'instruction publique (O
 d'organisation INS, OO INS); en vigueur dès le 1. 1. 2003
+26.10.2011 O
+ROB 11–123; en vigueur dès le 1. 1. 2012
+Disposition transitoire
+L'Office des services centralisés de la Direction de l'instruction publique établit un décompte
+supplémentaire au 31 juillet 2012 pour la compensation des charges des traitements du corps enseignant,
+en vue du passage au décompte sur l'année scolaire.
+26.10.2011 O
+ROB 11–129; O sur l'adaptation d'ordonnances à la réforme structurelle de la prévoyance professionnelle;
+en vigueur dès le 1. 1. 2012
+21.12.2011 O
+ROB 12–12; en vigueur dès le 1. 1. 2012
+La modification du 26 octobre 2011 [ROB 11–123] de l'ordonnance du 22 août 2001 sur la péréquation
+financière et la compensation des charges (OPFC) est modifiée comme suit:
+Entrée en vigueur
+La présente modification entre en vigueur comme suit:
+a
+
+le 1er août 2012:
+section I: article 6, article 17, alinéa 2, articles 17a à 17d et annexe I, lettres D et E,
+section II: chiffres 1 et 2.
+
+b
+
+le 1er janvier 2012:
+les autres modifications.
