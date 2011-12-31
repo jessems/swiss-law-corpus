@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.221"
 title: "Verordnung über besondere Entschädigungen"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/154.221/versions/64/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/154.221/versions/858/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21069"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über besondere Entschädigungen
 
 (Entschädigungsverordnung)
 
-Vom 10. August 2010 (Stand 1. Januar 2011)
+Vom 10. August 2010 (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -171,7 +171,7 @@ beschliesst:
 
 - a) Fr. 5700.– für Mitarbeitende der Zuger Polizei und des Rettungsdienstes in Funktionen der Stufe A, Fr. 4800.– in Funktionen der Stufe B und Fr. 1500.– in Funktionen der Stufe C. Mitarbeitende, welche in Funktionen der Stufen A und B neu in den Polizei- oder Rettungsdienst eintreten, erhalten im ersten Jahr eine reduzierte Belastungszulage von Fr. 1800.– und im zweiten Jahr von Fr. 3600.–. Ab dem dritten Berufsjahr erhalten sie die der Funktion entsprechende ganze Belastungszulage. Den Mitarbeitenden, die über eine Ausnahmebewilligung von der Wohnsitzpflicht verfügen, wird die Belastungszulage um Fr. 600.– gekürzt.
 - b) Fr. 3600.– für Mitarbeitende der Abteilung Strassenunterhalt des kantonalen Tiefbauamtes und für das Aufsichts-Personal der Strafanstalt Zug.
-- c) Fr. 2500.– für Försterinnen oder Förster, Forstwartinnen oder Forstwarte und Waldarbeiterinnen oder Waldarbeiter des Kantonsforstamtes sowie für Aufseherinnen oder Aufseher des Amtes für Fischerei und Jagd.
+- c) \* Fr. 2500.– für Försterinnen oder Förster, Forstwartinnen oder Forstwarte und Waldarbeiterinnen oder Waldarbeiter des Kantonsforstamtes sowie für Aufseherinnen oder Aufseher des Amtes für Wald und Wild.
 
 <sup>3</sup> Beim Vorliegen besonderer Verhältnisse können lediglich Teilbeträge festgelegt werden. Für Teilzeitmitarbeitende reduziert sich die Belastungszulage entsprechend ihrem Beschäftigungsgrad.
 
@@ -214,6 +214,7 @@ GS 30, 561
 |---|---|---|---|---|
 | 10.08.2010 | 31.12.2010 | Erlass | Erstfassung | GS 30, 561 |
 | 30.11.2010 | 01.01.2011 | § 13 Abs. 2 | geändert | GS 30, 753 |
+| 08.03.2011 | 01.01.2012 | § 17 Abs. 2, c) | geändert | GS 31, 71 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -221,6 +222,7 @@ GS 30, 561
 |---|---|---|---|---|
 | Erlass | 10.08.2010 | 31.12.2010 | Erstfassung | GS 30, 561 |
 | § 13 Abs. 2 | 30.11.2010 | 01.01.2011 | geändert | GS 30, 753 |
+| § 17 Abs. 2, c) | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 
 [^1]: BGS 154.21
 [^2]: BGS 154.211
