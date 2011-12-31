@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 10.01"
 title: "Règlement d’exécution de la loi sur les allocations familiales"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/178171/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/178172/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31679"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 19 novembre 2008
 (Entrée en vigueur : 1 er janvier 2009)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur les allocations familiales, du 1 er mars 1996 (ci-après : la loi),
 arrête :
 
@@ -34,14 +34,24 @@ b) les augmentations prévues par l'article 8, alinéa 4, de la loi, pour le tro
 par l'article 22, alinéa 1, de la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité, du 25 juin 1982, et qui sont domiciliées dans le canton.
 
 Chapitre II Allocations
-Art. 2 Prestation d'allocation pour famille nombreuse –
+Art. 2 (5) Prestation d'allocation pour famille nombreuse –
 Art. 8, al. 5, de la loi
-1 Le nombre d'enfants pris en considération pour l'octroi des suppléments prévus par l'article 8, alinéa 4, de la loi, est celui des enfants donnant droit aux allocations pour un même
-ayant droit.
-2 Lorsque deux ayants droit mariés vivent dans un même ménage avec au moins 3 enfants donnant droit aux allocations, ils peuvent, sur requête conjointe et écrite, bénéficier des
-suppléments prévus par l'article 8, alinéa 4, de la loi.(1)
-3 Dans ce cas, les suppléments sont versés à l'ayant droit désigné conjointement par les époux ou, à défaut, à la personne détentrice de l'autorité parentale sur l'ensemble des enfants
-mentionnés à l'alinéa 2. Il appartient au requérant de prouver que les enfants font ménage commun avec lui de manière prépondérante. (1)
+1 Le nombre d'enfants pris en considération pour l'octroi des suppléments prévus par l'article 8, alinéa 4, de la loi est celui des enfants donnant droit aux allocations pour un même
+ayant droit en application de l'article 3B, alinéa 1, de la loi.
+2 Sur requête, les suppléments sont également octroyés à l'ayant droit dès le troisième enfant pour lequel il peut faire valoir un droit aux allocations familiales au sens de l'article 4,
+alinéa 1, de la loi fédérale sur les allocations familiales, du 24 mars 2006 (ci-après : la loi fédérale), à la condition que ces enfants vivent la plupart du temps dans son foyer. Il
+appartient au requérant de prouver que les enfants vivent la plupart du temps dans son foyer.
+3 Lorsque 2 ayants droit remplissent les conditions de l'alinéa 2, les suppléments sont versés sur requête conjointe. A défaut de requête conjointe, le parent qui touche les allocations
+pour le ou les enfants communs peut formuler la requête. A défaut d'enfant commun, la requête est formulée par le parent de l'enfant le plus jeune du ménage.
+4 Dans les situations visées par l'alinéa 2, le droit au versement des suppléments prévus par l'article 8, alinéa 4, de la loi existe indépendamment du droit au versement des allocations
+familiales destinées aux enfants précédant le troisième.
+5 Un même enfant est pris en considération dans un seul groupe familial pour donner droit à ces suppléments.
+Art. 2A (5) Cas de concours – Art. 8, al. 5, de la loi
+Si l'ayant droit est en concours avec son conjoint lequel peut prétendre, pour le même enfant, au supplément en application d'une autre législation cantonale, le supplément est
+uniquement versé lorsque :
+a) l'ayant droit est domicilié, avec le ou les enfants pris en considération pour l'octroi des suppléments, dans le canton de Genève, et que
+b) aucun supplément n'est versé pour le même enfant sur la base de cette autre législation cantonale, sous réserve d'un éventuel complément différentiel versé en application de
+l'article 7, alinéa 2, de la loi fédérale.
 Art. 3 Droit aux allocations en cas d'empêchement de travailler –
 Art. 10, al. 3, de la loi
 1 La personne qui, en raison d'une maladie, d'un accident ou d'une grossesse, a dû interrompre son activité lucrative, peut toucher les allocations versées par la caisse d'allocations
@@ -53,6 +63,9 @@ période pendant laquelle elle touche des allocations de maternité en vertu de 
 3 Les prestations de la caisse d'allocations familiales pour personnes sans activité (CAFNA), prévues par les alinéas 1 et 2 ci-dessus, ne sont dues que si aucune autre personne ne
 peut prétendre pour le même enfant aux allocations en tant que personne exerçant une active lucrative.
 4 La caisse compétente pour le versement des allocations avant l'interruption de l'activité lucrative informe son bénéficiaire de son droit.
+Art. 3A (5) Indexation – Art. 8, al. 6, de la loi
+Le Conseil d'Etat indexe les montants mentionnés à l'article 8, alinéa 3, de la loi toutes les années au mois de novembre pour le 1 er janvier de l'année qui suit, en fonction de l'indice
+genevois des prix à la consommation du mois de septembre de l'année en cours.
 Art. 4 Restitution des prestations perçues sans droit –
 Art. 12, al. 2, de la loi
 Les articles 3 à 5 de l'ordonnance sur la partie générale du droit des assurances sociales, du 11 septembre 2002, s'appliquent en cas de demande de restitution de prestations perçues
@@ -94,7 +107,6 @@ Les comptes des caisses d’allocations familiales publiques sont approuvés par
 Chapitre V Tâches des caisses d'allocations familiales
 Art. 11 Tâches des caisses – Art. 21 et 31 de la loi
 Les caisses autorisées à pratiquer les allocations familiales dans le canton de Genève :
-
 a) tiennent une comptabilité conforme aux directives émises par le fonds cantonal de compensation des allocations familiales, lesquelles s'inspirent des prescriptions applicables
 dans le domaine de l'AVS;
 b) veillent à ce que toutes les contributions dues en vertu de la loi leur soient versées et opèrent à cet effet les contrôles nécessaires des employeurs selon les prescriptions
@@ -113,7 +125,7 @@ employeurs dont le siège se situe également en dehors du canton.
 Chapitre VI Couverture financière
 Art. 12 Taux de contribution et taux de frais de gestion –
 Art. 27 de la loi
-1 Le taux de contribution s'élève à 1,4% des salaires et/ou revenus soumis à cotisation AVS. L'article 13, alinéa 3, du présent règlement est réservé.
+1 Le taux de contribution s'élève à 1,7% des salaires et/ou revenus soumis à cotisation AVS. L'article 13, alinéa 3, du présent règlement est réservé. (4)
 2 Le taux de frais de gestion s'élève à 0,12% des salaires et/ou revenus soumis à cotisation AVS , à l’exception de celui de la caisse d’allocations familiales pour personnes sans activité
 (CAFNA) dont le taux de frais de gestion s'élève à 5,60% des prestations versées.
 3 Le taux de frais de gestion pour le traitement des dossiers des personnes de condition indépendante qui s'acquittent de la contribution minimale annuelle fixée par l'article 13, alinéa
@@ -134,8 +146,7 @@ a) encaisse les excédents provenant des contributions versées aux caisses d’
 b) fait des avances aux caisses déficitaires, sous réserve de règlement de compte final;
 c) émet à l'intention des caisses des directives financières qui s'inspirent des prescriptions applicables dans le domaine de l'AVS;
 d) couvre en priorité les prestations prévues par l’article 31, alinéa 2, de la loi;
-e) constitue une réserve de couverture des risques de fluctuation en faveur des caisses équivalent au minimum à 20% de la dépense annuelle moyenne pour les allocations
-familiales.
+e) veille à ce que ses avoirs ne soient, en règle générale, pas inférieurs au tiers de ses dépenses annuelles. (5)
 2 Le Conseil d’Etat édicte un règlement relatif à l’activité du conseil d’administration, à l’organisation de son secrétariat et à l’exécution de ses décisions.
 3 L'actif du fonds cantonal de compensation des allocations familiales doit être placé de manière à représenter toute sécurité et à produire un intérêt convenable. Les dispositions
 applicables aux placements sont celles en vigueur pour le fonds de compensation de l'assurance-vieillesse et survivants ou pour les caisses de prévoyance.
@@ -168,6 +179,7 @@ c) l'intéressé est dans le besoin.
 justice(3).
 
 Chapitre VIII Dispositions finales et transitoires
+
 Art. 20 Clause abrogatoire
 Sont abrogés :
 a) le règlement concernant l'allocation d'encouragement à la formation, du 18 décembre 1996;
@@ -198,12 +210,18 @@ Entrée en vigueur
 09.03.2009
 03.11.2010
 01.01.2011
+27.07.2011
+16.11.2011
 
 01.01.2009
 11.11.2010
 01.01.2011
+01.01.2012
+01.01.2012
 
 Modifications :
 1. n. : 2/2, 2/3, 11A
 2. n.t. : 5/2, 6/3, 7/1, 10
 3. n.t. : rectification selon 7C/1, B 2 05 (19/3)
+4. n.t. : 12/1
+5. n. : 2A, 3A; n.t. : 2, 14/1e
