@@ -3,197 +3,100 @@ jurisdiction: "OW"
 number: "853.31"
 title: "Verordnung zum Bundesgesetz über die Invalidenversicherung"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/68218/de"
+version: "2012-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/853.31/versions/610/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13305"
-format: "pdf"
+format: "lexwork"
 ---
 
 853.31
-Verordnung
-zum Bundesgesetz über die Invalidenversicherung
-vom 19. November 19931
 
-Der Kantonsrat des Kantons Obwalden
-erlässt,
-gestützt auf Artikel 54 des Bundesgesetzes über die Invalidenversicherung
-(IVG), Fassung vom 22. März 19912, sowie auf Artikel 72 Ziffer 2 der
-Kantonsverfassung vom 19. Mai 19683,
-als Verordnung:
-Art. 1
+Verordnung<br>zum Bundesgesetz über die Invalidenversicherung
 
-Kantonale IV-Stelle
-a. Errichtung
+vom 03.11.2011 (Stand 01.01.2012)
 
-Unter der Bezeichnung «Invalidenversicherungs-Stelle Obwalden» wird bei
-der kantonalen Ausgleichskasse eine besondere kantonale IV-Stelle
-errichtet.
-Art. 2
+Der Kantonsrat des Kantons Obwalden,
 
-b. Aufgaben
+in Ausführung von Artikel 54 des Bundesgesetzes über die Invalidenversicherung (IVG) vom 19. Juni 1959[^1],
 
-1
+gestützt auf Artikel 72 Ziffer 2 der Kantonsverfassung vom 19. Mai 1968[^2],
 
-Die IV-Stelle vollzieht alle Aufgaben, die ihr die Bundesgesetzgebung über
-die Invalidenversicherung4 überträgt.
+beschliesst:
 
-2
+###### Art. 1 Kantonale IV-Stelle a. Errichtung
 
-Der Regierungsrat kann:
-a. durch Verwaltungsvereinbarung einzelne Aufgaben an die IV-Stelle eines
-andern Kantons übertragen oder
-b. der kantonalen IV-Stelle weitere sachverwandte Aufgaben zuweisen.
+<sup>1</sup> Unter der Bezeichnung „Invalidenversicherungs-Stelle Obwalden" wird eine kantonale IV-Stelle als selbstständige öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit und Sitz in Sarnen errichtet.
 
-3
+###### Art. 2 b. Aufgaben
 
-Die Kosten für übertragene kantonale Aufgaben gehen zu Lasten des
-Kantons.
-Art. 35
+<sup>1</sup> Die IV-Stelle vollzieht alle Aufgaben, die ihr die Bundesgesetzgebung über die Invalidenversicherung[^3]) überträgt.
 
-Regierungsrat
+<sup>2</sup> Der Regierungsrat kann:
 
-Der Regierungsrat ist zuständig für:
-a. die Anstellung der Leitung der IV-Stelle;
-b. die Bestellung des Schiedsgerichts nach Art. 26 Abs. 4 IVG und die
-Festsetzung des Verfahrens.
-Art. 3a6
+- a. durch Verwaltungsvereinbarung einzelne Aufgaben an die IV Stelle eines andern Kantons übertragen oder
+- b. der kantonalen IV-Stelle weitere sachverwandte Aufgaben zuweisen.
 
-Zuständiges Departement
+<sup>3</sup> Die Kosten für übertragene kantonale Aufgaben gehen zu Lasten des Kantons.
 
-Das zuständige Departement übt in personeller und organisatorischer
-Hinsicht die Aufsicht aus, soweit sie nicht den Bundesorganen übertragen
-ist.
-Art. 4
+<sup>4</sup> Die Bestimmungen des Einführungsgesetzes zum Bundesgesetz über die Alters- und Hinterlassenenversicherung[^4] gelten sinngemäss, soweit diese Verordnung nicht besondere Vorschriften enthält.
 
-Leitung
+###### Art. 3 Regierungsrat
 
-1
+<sup>1</sup> Der Regierungsrat stellt die Leiterin oder den Leiter der IV-Stelle mit einem öffentlich-rechtlichen Vertrag an.
 
-Die Leitung der IV-Stelle obliegt der Leitung der kantonalen Ausgleichskasse.7
+###### Art. 4 Zuständiges Departement
 
-2
+<sup>1</sup> Das zuständige Departement übt in personeller und organisatorischer Hinsicht die Aufsicht aus, soweit sie nicht den Bundesorganen übertragen ist.
 
-Als geschäftsführendes Organ ist die Leitung verantwortlich für die
-Organisation und Führung der IV-Stelle, soweit diese Aufgaben nicht
-ausdrücklich einem andern Organ übertragen sind. Ihr obliegt insbesondere:
-a. die Anstellung des Personals;
+###### Art. 5 Leitung
 
-V zum Bundesgesetz über die Invalidenversicherung
+<sup>1</sup> Die Leitung der IV-Stelle und der kantonalen Ausgleichskasse wird in Personalunion wahrgenommen.
 
-853.31
+<sup>2</sup> Sie ist als geschäftsführendes Organ verantwortlich für die Organisation und die Führung der IV-Stelle, soweit diese Aufgaben nicht einem andern Organ übertragen sind. Ihr obliegt insbesondere:
 
-b. der Verkehr mit den Bundes-, Durchführungs- und Spezialstellen sowie
-mit den Versicherten;
-c. die wirkungsvolle Zusammenarbeit mit der kantonalen Ausgleichskasse.8
-3
+- a. die Anstellung des Personals;
+- b. der Verkehr mit den Bundes-, Durchführungs- und Spezialstellen sowie mit den Versicherten.
 
-Die Leitung und das Personal sind beim Vollzug der Bundesgesetzgebung
-über die Invalidenversicherung9 unabhängig von der kantonalen Verwaltung.
+<sup>3</sup> Die Leitung und das Personal sind beim Vollzug der Bundesgesetzgebung über die Invalidenversicherung[^5] unabhängig von der kantonalen Verwaltung.
 
-Art. 5
+###### Art. 6 Rechtsmittel
 
-Personalrecht und Haftung
+<sup>1</sup> Gegen Verfügungen der IV-Stelle kann beim Verwaltungsgericht Beschwerde erhoben werden.
 
-1
+<sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen der Verordnung über das Verwaltungsgerichtsverfahren[^6]. Vorbehalten bleiben die Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts[^7] sowie Art. 69 IVG.
 
-Für die Leitung und das Personal der IV-Stelle gelten die Bestimmungen,
-die für die Leitung und das Personal der Ausgleichskasse gelten.10
+<sup>3</sup> Zur Beurteilung von Streitigkeiten im Sinne von Art. 27bis IVG ist das Schiedsgericht gemäss Art. 67a des Gesetzes über die Gerichtsorganisation[^8] zuständig.
 
-2
+###### Art. 7 Aufhebung bisherigen Rechts
 
-Die Haftung für Schäden, welche in Erfüllung kantonaler Aufgaben vom
-Personal der IV-Stelle verursacht werden, richtet sich nach dem
-Haftungsgesetz11.
+<sup>1</sup> Die Verordnung zum Bundesgesetz über die Invalidenversicherung vom 19. November 1993[^9] wird aufgehoben.
 
-Art. 6
+###### Art. 8 Inkrafttreten
 
-Rechtsmittel
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten nach der Genehmigung[^10] durch den Bund[^11].
 
-1
+OGS 2011, 61
 
-Gegen Verfügungen der IV-Stelle
-Beschwerde erhoben werden.12
+# Änderungstabelle - Nach Beschluss
 
-kann
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 03.11.2011 | 01.01.2012 | Erlass | Erstfassung | OGS 2011, 61 |
 
-beim
+# Änderungstabelle - Nach Artikel
 
-Verwaltungsgericht
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 03.11.2011 | 01.01.2012 | Erstfassung | OGS 2011, 61 |
 
-2
-
-Das Verfahren richtet sich nach den Bestimmungen der Verordnung über
-das Verwaltungsgerichtsverfahren13.14
-3
-
-Zur Beurteilung von Streitigkeiten im Sinne von Art. 26 IVG ist ein vom
-Regierungsrat von Fall zu Fall bestimmtes Schiedsgericht zuständig.
-Art. 7
-
-Aufhebung bisherigen Rechts
-
-Die dieser Verordnung widersprechenden Bestimmungen werden
-aufgehoben, insbesondere:
-a. der Regierungsratsbeschluss über Massnahmen zur Einführung des
-Bundesgesetzes über die Invalidenversicherung vom 26. November
-195915;
-b. der Regierungsratsbeschluss über die Organisation und das Verfahren
-der kantonalen Invalidenversicherungskommission vom 31. Oktober
-196016.
-Art. 8
-
-Inkrafttreten
-
-Diese Verordnung tritt nach der Genehmigung durch den Bund17 auf den
-1. Januar 1995 in Kraft.
-
-1
-
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-
-LB XXII, 358; geändert durch Nachtrag vom 19. Dezember 1996, in Kraft seit
-15. Februar 1997 (LB XXIV, 228), und das Einführungsgesetz zum Bundesgesetz über
-die Alters- und Hinterlassenenversicherung vom 25. Januar 2002, in Kraft rückwirkend
-seit 1. Januar 2002 (ABl 2002, 102 und 762)
-SR 831.20
-LB XIII, 1
-Art. 57 IVG (SR 831.2) und Art. 41 IVV (SR 831.201)
-Fassung gemäss Art. 14 Abs. 2 Bst. a des EG zum BG über die Alters- und
-Hinterlassenenversicherung vom 25. Januar 2002
-Eingefügt durch Art. 14 Abs. 2 Bst. b des EG zum BG über die Alters- und
-Hinterlassenenversicherung vom 25. Januar 2002
-Geändert durch Art. 14 Abs. 2 Bst. c des EG zum BG über die Alters- und
-Hinterlassenenversicherung vom 25. Januar 2002
-Abs. 2 geändert durch Art. 14 Abs. 2 Bst. c des EG zum BG über die Alters- und
-Hinterlassenenversicherung vom 25. Januar 2002
-SR 831.2
-Geändert durch Art. 14 Abs. 2 Bst. d des EG zum BG über die Alters- und
-Hinterlassenenversicherung vom 25. Januar 2002
-LB XX, 353
-Geändert durch Nachtrag vom 19. Dezember 1996
-LB XIII, 268
-
-V zum Bundesgesetz über die Invalidenversicherung
-
-14
-15
-16
-17
-
-853.31
-
-Geändert durch Nachtrag vom 19. Dezember 1996
-LB X, 121
-LB X, 245
-Vom Eidgenössischen Departement des Innern genehmigt am 27. Dezember 1993
+[^1]: SR 831.20
+[^2]: GDB 101.0
+[^3]: Art. 57 IVG und Art. 41 Verordnung vom 17. Januar 1961 über die Invalidenversicherung IVV, SR 831.201
+[^4]: GDB 853.1
+[^5]: SR 831.2
+[^6]: GDB 134.14
+[^7]: SR 830.1
+[^8]: GDB 134.1
+[^9]: OGS 1993, 138, OGS 1997, 54, OGS 2002, 2 und 25
+[^10]: Von Eidgenössischen Departement des Innern EDI am 29. November 2011 genehmigt
+[^11]: Vom Regierungsrat auf den 1. Januar 2012 in Kraft gesetzt (OGS 2011, 75)
