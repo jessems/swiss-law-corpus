@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/44"
 title: "Organisationsverordnung vom 6. Dezember 1999 für das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (OV-UVEK)"
 short: "OV-UVEK"
 lang: "de"
-version: "2011-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20111101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20111101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Verkehr, Energie und Kommunikation
 172.217.1
 
 (OV-UVEK)
-vom 6. Dezember 1999 (Stand am 1. November 2011)
+vom 6. Dezember 1999 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 43 Absatz 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19971 (RVOG)
@@ -736,20 +736,20 @@ Art. 1636
 
 Elektrizitätskommission
 
-Die Elektrizitätskommission (Art. 21 Stromversorgungsgesetz vom 23. März 200737)
-ist dem BFE administrativ zugewiesen.
+Die Elektrizitätskommission (Art. 21 des Stromversorgungsgesetzes vom 23. März
+200737) ist dem Generalsekretariat administrativ zugewiesen.
 Art. 1738
 
 Kommunikationskommission
 
-Die Kommunikationskommission (Art. 56 Fernmeldegesetz vom 30. April 199739)
-ist dem BAKOM administrativ zugewiesen.
+Die Kommunikationskommission (Art. 56 des Fernmeldegesetzes vom 30. April
+199739) ist dem Generalsekretariat administrativ zugewiesen.
 Art. 17a40
 
 Schiedskommission im Eisenbahnverkehr
 
-Die Schiedskommission im Eisenbahnverkehr (Art. 40a Eisenbahngesetz vom
-20. Dez. 195741) ist dem BAV administrativ zugewiesen.
+Die Schiedskommission im Eisenbahnverkehr (Art. 40a des Eisenbahngesetzes vom
+20. Dez. 195741) ist dem Generalsekretariat administrativ zugewiesen.
 
 4. Kapitel: Schlussbestimmungen
 Art. 18
@@ -770,14 +770,14 @@ Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 40
 41
 
-Fassung gemäss Anhang 3 Ziff. 6 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3175).
+Fassung gemäss Ziff. I der V vom 9. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6107).
 SR 734.7
-Fassung gemäss Anhang 3 Ziff. 6 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3175).
+Fassung gemäss Ziff. I der V vom 9. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6107).
 SR 784.10
-Eingefügt durch Anhang 3 Ziff. 6 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3175).
+Eingefügt durch Anhang 3 Ziff. 6 der V vom 30. Juni 2010 (AS 2010 3175). Fassung
+gemäss Ziff. I der V vom 9. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6107).
 SR 742.101
 
 11

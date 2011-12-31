@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/44"
 title: "Ordinanza del 6 dicembre 1999 sull'organizzazione del Dipartimento federale dell'ambiente, dei trasporti, dell'energia e delle comunicazioni (Org-DATEC)"
 short: "Org-DATEC"
 lang: "it"
-version: "2011-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20111101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20111101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ e delle comunicazioni
 172.217.1
 
 (Org-DATEC)
-del 6 dicembre 1999 (Stato 1° novembre 2011)
+del 6 dicembre 1999 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 43 capoverso 2 della legge federale del 21 marzo 19971
@@ -750,18 +750,20 @@ Art. 1637
 Commissione dell’energia elettrica
 
 La Commissione dell’energia elettrica (art. 21 della L del 23 mar. 200738
-sull’approvvigionamento elettrico) è aggregata amministrativamente all’UFE.
+sull’approvvigionamento elettrico) è aggregata amministrativamente alla Segreteria
+generale.
 Art. 1739
 
 Commissione delle comunicazioni
 
-La Commissione delle comunicazioni (art. 56 della L del 30 apr. 199740 sulle telecomunicazioni) è aggregata amministrativamente all’UFCOM.
+La Commissione delle comunicazioni (art. 56 della LF del 30 apr. 199740 sulle
+telecomunicazioni) è aggregata amministrativamente alla Segreteria generale.
 Art. 17a41
 
 Commissione di arbitrato in materia ferroviaria
 
 La Commissione di arbitrato in materia ferroviaria (art. 40a della LF del 20 dic.
-195742 sulle ferrovie) è aggregata amministrativamente all’UFT.
+195742 sulle ferrovie) è aggregata amministrativamente alla Segreteria generale.
 
 Capitolo 4: Disposizioni finali
 Art. 18
@@ -782,14 +784,14 @@ La presente ordinanza entra in vigore il 1° gennaio 2000.
 41
 42
 
-Nuovo testo giusta il n. 6 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
-(RU 2010 3175).
+Nuovo testo giusta il n. I dell’O del 9 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6107).
 RS 734.7
-Nuovo testo giusta il n. 6 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
-(RU 2010 3175).
+Nuovo testo giusta il n. I dell’O del 9 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6107).
 RS 784.10
-Introdotto dal n. 6 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
-(RU 2010 3175).
+Introdotto dal n. 6 dell’all. 3 dell’O del 30 giu. 2010 (RU 2010 3175). Nuovo testo giusta
+il n. I dell’O del 9 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6107).
 RS 742.101
 
 11
