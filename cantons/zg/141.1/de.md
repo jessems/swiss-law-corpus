@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "141.1"
 title: "Kantonsratsbeschluss über die Geschäftsordnung des Kantonsrats"
 lang: "de"
-version: "2011-09-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/141.1/versions/459/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/141.1/versions/951/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20641"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonsratsbeschluss über die Geschäftsordnung des Kantonsrates
 
-Vom 1. Dezember 1932 (Stand 1. September 2011)
+Vom 1. Dezember 1932 (Stand 1. Januar 2012)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -181,6 +181,7 @@ beschliesst:
 - b) die Begutachtung von Petitionen, sofern diese vom Kantonsrat nicht der Regierung zur Berichterstattung und Antragstellung oder zur direkten Erledigung überwiesen werden;
 - c) \* die Oberaufsicht über den Strafvollzug;
 - d) \* die Vorbereitung der Wahl der Ombudsperson und deren Stellvertretung durch den Kantonsrat.
+- e) \* die Vorbereitung der Wahl der Mitglieder, der Präsidentin oder des Präsidenten und deren Stellvertretungen für die Schätzungskommission durch den Kantonsrat.
 
 <sup>3</sup> Für die Behandlung von Geschäften aus dem Bereich der Justizgesetzgebung wird die Justizprüfungskommission um acht auf 15 Mitglieder erweitert. Die Wahl dieser zusätzlichen Mitglieder erfolgt für die ganze Amtsdauer. \*
 
@@ -199,15 +200,7 @@ beschliesst:
 
 <sup>1</sup> Die Redaktionskommission besorgt die sprachliche Bereinigung der vom Kantonsrat durchberatenen Gesetze und Beschlüsse. Sie hat alle Änderungen dem Kantonsrat vorzulegen.
 
-###### § 20<sup>bis</sup> \* Begleitkommission Pragma
-
-<sup>1</sup> Der Regierungsrat erstattet dem Kantonsrat jährlich Bericht über die Entwicklung des Pilotprojektes Pragma.
-
-<sup>2</sup> Der Kantonsrat setzt für die Dauer des Pilotprojektes Pragma (Verwaltungsführung mit Leistungsauftrag und Globalbudget) eine Begleitkommission ein.
-
-<sup>3</sup> Die Kommission ist regelmässig und in geeigneter Weise über den Stand des Projektes zu informieren.
-
-<sup>4</sup> Sie nimmt Einsicht in die erarbeiteten Leistungsaufträge der Pilotämter und -abteilungen und gibt dem Regierungsrat Empfehlungen dazu ab.
+###### § 20<sup>bis</sup> \* …
 
 ###### § 21 \* Nichtständige Kommissionen, besondere Untersuchungskommissionen
 
@@ -430,7 +423,7 @@ beschliesst:
 
 ###### § 49 \* Immunität
 
-<sup>1</sup> Für die Immunität gilt die entsprechende Bestimmung der Kantonsverfassung (§ 19<sup>bis</sup> Abs. 4 KV).
+<sup>1</sup> Für die Immunität gilt die entsprechende Bestimmung der Kantonsverfassung (§ 19<sup>bis</sup> Abs. 2 KV). \*
 
 ###### § 50 Anträge
 
@@ -679,6 +672,7 @@ GS 13, 49
 | 28.01.2004 | 01.05.2004 | § 45<sup>bis</sup> | eingefügt | GS 28, 15 |
 | 27.05.2004 | 01.01.2005 | § 18 Abs. 1, 8. | eingefügt | GS 28, 161 |
 | 27.05.2004 | 01.01.2005 | § 20<sup>bis</sup> | eingefügt | GS 28, 161 |
+| 10.08.2004 | 01.01.2012 | § 20<sup>bis</sup> | aufgehoben | GS 28, 165 |
 | 24.02.2005 | 05.03.2005 | § 19 Abs. 3 | geändert | GS 28, 311 |
 | 24.02.2005 | 05.03.2005 | § 22 Abs. 2 | geändert | GS 28, 311 |
 | 24.02.2005 | 05.03.2005 | § 22 Abs. 2<sup>bis</sup> | eingefügt | GS 28, 311 |
@@ -707,6 +701,8 @@ GS 13, 49
 | 06.05.2010 | 01.09.2011 | § 18 Abs. 6 | eingefügt | GS 30, 735 |
 | 27.05.2010 | 04.08.2010 | § 19 Abs. 1 | geändert | GS 30, 551 |
 | 27.05.2010 | 04.08.2010 | § 19 Abs. 2, d) | eingefügt | GS 30, 551 |
+| 30.06.2011 | 01.01.2012 | § 19 Abs. 2, e) | eingefügt | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 49 Abs. 1 | geändert | GS 31, 221 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -766,10 +762,12 @@ GS 13, 49
 | § 19 Abs. 1 | 27.05.2010 | 04.08.2010 | geändert | GS 30, 551 |
 | § 19 Abs. 2, c) | 25.01.2007 | 01.01.2008 | eingefügt | GS 29, 166 |
 | § 19 Abs. 2, d) | 27.05.2010 | 04.08.2010 | eingefügt | GS 30, 551 |
+| § 19 Abs. 2, e) | 30.06.2011 | 01.01.2012 | eingefügt | GS 31, 221 |
 | § 19 Abs. 3 | 24.02.2005 | 05.03.2005 | geändert | GS 28, 311 |
 | § 19<sup>bis</sup> | 28.01.2004 | 01.05.2004 | eingefügt | GS 28, 15 |
 | § 20 | 31.10.1991 | 01.01.1992 | totalrevidiert | GS 23, 841 |
 | § 20<sup>bis</sup> | 27.05.2004 | 01.01.2005 | eingefügt | GS 28, 161 |
+| § 20<sup>bis</sup> | 10.08.2004 | 01.01.2012 | aufgehoben | GS 28, 165 |
 | § 21 | 31.10.1991 | 01.01.1992 | totalrevidiert | GS 23, 841 |
 | § 22 | 31.10.1991 | 01.01.1992 | totalrevidiert | GS 23, 841 |
 | § 22 Abs. 2 | 24.02.2005 | 05.03.2005 | geändert | GS 28, 311 |
@@ -801,6 +799,7 @@ GS 13, 49
 | § 42 | 29.05.1980 | 01.07.1980 | totalrevidiert | GS 21, 423 |
 | § 45<sup>bis</sup> | 28.01.2004 | 01.05.2004 | eingefügt | GS 28, 15 |
 | § 49 | 31.10.1991 | 01.01.1992 | totalrevidiert | GS 23, 841 |
+| § 49 Abs. 1 | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
 | § 53 | 31.10.1991 | 01.01.1992 | totalrevidiert | GS 23, 841 |
 | § 55 | 29.05.1980 | 01.07.1980 | totalrevidiert | GS 21, 423 |
 | § 55 Abs. 1 | 29.03.1990 | 29.03.1990 | geändert | GS 23, 499 |
