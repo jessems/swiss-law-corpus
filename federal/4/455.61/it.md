@@ -4,8 +4,8 @@ sr: "455.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/563"
 title: "Ordinanza del 1° settembre 2010 concernente il sistema di informazione nell’ambito della sperimentazione animale (Ordinanza animex-ch)"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/563/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-563-20110101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/563/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-563-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ per la gestione degli esperimenti sugli animali
 455.61
 
 (OGEA)
-del 1° settembre 2010 (Stato 1° gennaio 2011)
+del 1° settembre 2010 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 32 capoverso 1 della legge del 16 dicembre 20051 sulla protezione
@@ -810,38 +810,15 @@ Il sistema contiene le seguenti liste di riferimento:
 – lista degli uffici cantonali di veterinaria, inclusi gli indirizzi e altri recapiti.
 11
 
-12
+455.61
 
-8
+Protezione della natura e del paesaggio
 
-RS 431.903
+5. Diritti di accesso dei diversi utenti ai dati del sistema d’informazione elettronico
+Le persone che hanno diritti di modifica durante una determinata fase di elaborazione possono accedere al sistema contemporaneamente o una
+dopo l’altra. Le relative norme tecniche sono indicate nello stesso sistema d’informazione elettronico.
 
-IST, CD,
-CT
-
-W
-
-R
-
-W
-
-W
-
-W
-
-R
-
-R
-
-R
-
-R
-
-R
-
-R
-
-R
+Amministratore
 
 R
 
@@ -849,31 +826,90 @@ R
 
 W
 
-W
-
-W
-
-Appartenenza all’istituto, al laboratorio o al centro di
-detenzione di animali da laboratorio
-
 R
 
-R
-
-5.2.2
-
 W
 
 W
+
+5.2
+
+Dati relativi a persone (art. 10 cpv. 1 lett. a)
+
+5.2.1
 
 Cognome, nome, lingua, data di nascita, numero dell’ufficio, IST, CD,
 tel., fax, cellulare, e-mail
 CT
 
+W
+
+R
+
+W
+
+R
+
+R
+
+R
+
+W
+
+R
+
+W
+
+W
+
+5.2.2
+
+Appartenenza all’istituto, al laboratorio o al centro di
+detenzione di animali da laboratorio
+
+W
+
+R
+
+W
+
+R
+
+R
+
+R
+
+W
+
+R
+
+W
+
+W
+
+Collaboratore del
+Cantone
+
+R
+
+Incaricato della protezione degli animali
+
+W
+
+Persona che esegue gli
+esperimenti su animali
+
+R
+
+Responsabile
+d’esperimento
+
+W
+
+Capounità
+
 IST, CD,
 CT
-
-5.2.1
 
 Direttore del centro di
 detenzione di animali
@@ -882,227 +918,237 @@ Collaboratore del
 centro di detenzione di
 animali da laboratorio
 
-Dati relativi a persone (art. 10 cpv. 1 lett. a)
+Collaboratore UFV
 
-Capounità
+Provenienza
+dei dati
 
-5.2
+Membro della commissione per gli esperimenti sugli animali
 
-Responsabile
-d’esperimento
+Oggetto
+
+5.1
+
+Dati relativi all’istituto, al laboratorio o al centro di detenzione di animali da laboratorio (art. 10 cpv. 1 lett. a)
+
+5.1.1
 
 Nome, indirizzo, lingua, telefono, fax, e-mail, n. RIS
 secondo l’articolo 3 capoverso 2 lettera c dell’ordinanza
 del 30 giugno 19938 sul Registro delle imprese e degli
 stabilimenti
 
+8
+
+12
+
+RS 431.903
+
+IST, CD,
+CT
+
+455.61
+
 Persona che esegue gli
 esperimenti su animali
 
-5.1.1
-
 Incaricato della protezione degli animali
-
-Dati relativi all’istituto, al laboratorio o al centro di detenzione di animali da laboratorio (art. 10 cpv. 1 lett. a)
-
-Provenienza
-dei dati
 
 Collaboratore del
 Cantone
 
-5.1
-
-Oggetto
-
 Membro della commissione per gli esperimenti sugli animali
-
-R
-
-R
-
-R
-
-W
-
-W
-
-W
 
 Collaboratore UFV
 
-455.61
-
-Le persone che hanno diritti di modifica durante una determinata fase di elaborazione possono accedere al sistema contemporaneamente o una
-dopo l’altra. Le relative norme tecniche sono indicate nello stesso sistema d’informazione elettronico.
-
-5. Diritti di accesso dei diversi utenti ai dati del sistema d’informazione elettronico
-
-Protezione della natura e del paesaggio
-
-W
-
-W
-
-W
-
 Amministratore
+
+W
+
+R
+
+R
+
+W
+
+W
+
+R
+
+W
+
+W
+
+W
+
+W
+
+W
+
+W9
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+–
+
+W10
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+R
+
+R
+
+R
+
+R
+
+W11
+
+R
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+W
+
+–
+
+–
+
+5.2.3
+
+Ruolo(i) nel sistema d’informazione elettronico
+
+5.3
+
+Dati relativi alle autorizzazioni di esperimenti sugli animali (art. 10 cpv. 1 lett. b e cpv. 2)
+
+5.3.1
+
+Allestimento della domanda (modulo A; allegati inclusi) da
+parte dell’istituto o del laboratorio
+
+IST
+
+–
+
+–
+
+5.3.2
+
+Presentazione della domanda all’autorità cantonale
+
+IST
+
+–
+
+5.3.3
 
 Domanda presentata all’autorità cantonale (modulo A;
 allegati inclusi)
 
+CT
+
+5.3.4
+
 Inserimento di annotazioni del CO-CT
+
+CT
+
+5.3.5
 
 Domande dell’autorità cantonale o della Commissione per gli CT, COM
 esperimenti su animali (commissione) relative al modulo A
 
-5.3.3
-
-5.3.4
-
-5.3.5
-
-13
-
+9
 10
 11
 
-9
+13
 
-Presentazione della domanda all’autorità cantonale
-
-5.3.2
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-R
-
-W
-
-W
+IST, CD,
+CT
 
 Responsabile
 d’esperimento
 
-–
+Provenienza
+dei dati
 
-–
-
-R
-
-–
-
-W
-
-R
-
-Persona che esegue gli
-esperimenti su animali
-
-–
-
-–
-
-R
-
-–
-
-W
-
-R
-
-Incaricato della protezione degli animali
-
-–
-
-–
-
-R
-
-W10
-
-W9
-
-W
-
+Direttore del centro di
+detenzione di animali
+da laboratorio
 Collaboratore del
-Cantone
+centro di detenzione di
+animali da laboratorio
+
+Oggetto
+
+Capounità
+
+Sistema d’informazione elettronico per la gestione degli esperimenti sugli animali
 
 W
-
-W
-
-W11
-
-–
-
-–
-
-W
-
-Membro della commissione per gli esperimenti sugli animali
-
-W
-
-–
 
 R
-
-–
-
-–
-
-R
-
-–
-
-–
-
-–
-
-–
-
-–
-
-W
-
-Collaboratore UFV
-
-455.61
-
-–
-
-–
-
-–
-
-–
-
-–
-
-W
 
 A seconda dell’istituto o del laboratorio è obbligatorio o facoltativo che l’incaricato della protezione degli animali controlli le domande di eseguire esperimenti
 sugli animali.
@@ -1110,260 +1156,176 @@ A seconda dell’istituto o del laboratorio, l’incaricato della protezione deg
 Il Cantone ha i diritti di modifica soltanto in cinque campi a contenuto tecnico, in modo da poter apportare le necessarie correzioni: tipo di domanda, codice di
 provenienza degli animali, dati statistici (scopo dell’esperimento, correlazione con malattie, rapporto con le disposizioni legali).
 
-CT
-
-CT
-
-IST
-
-IST
-
-Allestimento della domanda (modulo A; allegati inclusi) da
-parte dell’istituto o del laboratorio
-
-5.3.1
-
-W
-
-Dati relativi alle autorizzazioni di esperimenti sugli animali (art. 10 cpv. 1 lett. b e cpv. 2)
-
-R
-
-5.3
-
-W
-
-IST, CD,
-CT
-
-Ruolo(i) nel sistema d’informazione elettronico
-
-5.2.3
-
-Direttore del centro di
-detenzione di animali
-da laboratorio
-Collaboratore del
-centro di detenzione di
-animali da laboratorio
-
-Provenienza
-dei dati
-
-Capounità
-
-Oggetto
-
-Sistema d’informazione elettronico per la gestione degli esperimenti sugli animali
-
-Amministratore
-
-IST
-
-Risposte dell’istituto o del laboratorio alle domande sul
-modulo A
-
-Esame della domanda di autorizzazione da parte della
-commissione (allegati inclusi)
-
-Inserimento di annotazioni del CO-COM
-
-Proposta di decisione della commissione sottoposta
-all’autorità cantonale (allegati inclusi)
-
-5.3.6
-
-5.3.7
-
-5.3.8
-
-5.3.9
-
-14
-
-R
-
-UFV
-
-5.3.13 Stato dell’autorizzazione
-
-R
-–
-
-CT
-
-5.3.11 Notifica della decisione sull’esperimento su animali
-(modulo B; allegati inclusi)
-
-–
-
-–
-
-–
-
-–
-
-–
-
-R
-
-–
-
-R
-
-–
-
-–
-
-–
-
-–
-
-–
-
-Direttore del centro di
-detenzione di animali
-da laboratorio
-Collaboratore del
-centro di detenzione di
-animali da laboratorio
-
-5.3.12 Inserimento di annotazioni del CO-UFV
-
-CT
-
-5.3.10 Redazione della decisione sull’esperimento su animali da
-parte dell’autorità cantonale (modulo B; allegati inclusi)
-
-COM
-
-COM
-
-CT
-
-Provenienza
-dei dati
-
-Oggetto
+455.61
 
 Protezione della natura e del paesaggio
-
-Capounità
-
-R
-
-–
-
-R
-
-–
-
-–
-
-–
-
-–
-
-W
-
-Responsabile
-d’esperimento
-
-R
-
-–
-
-R
-
-–
-
-–
-
-–
-
-–
-
-W
 
 Persona che esegue gli
 esperimenti su animali
 
-R
-
-–
-
-R
-
-–
-
-–
-
-–
-
-–
-
-W
-
 Incaricato della protezione degli animali
-
-R
-
-–
-
-R
-
-–
-
-–
-
-–
-
-–
-
-W
 
 Collaboratore del
 Cantone
 
-R
-
-–
-
-W
-
-W
-
-R
-
-–
-
-W
-
-R
-
 Membro della commissione per gli esperimenti sugli animali
-
-R
-
-–
-
-R
-
-–
-
-W
-
-W
-
-R
-
-R
 
 Collaboratore UFV
 
+Amministratore
+
+5.3.6
+
+Risposte dell’istituto o del laboratorio alle domande sul
+modulo A
+
+IST
+
+–
+
+–
+
 W
 
 W
+
+W
+
+W
+
+R
+
+R
+
+–
+
+–
+
+5.3.7
+
+Esame della domanda di autorizzazione da parte della
+commissione (allegati inclusi)
+
+CT
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+R
+
+–
+
+–
+
+5.3.8
+
+Inserimento di annotazioni del CO-COM
+
+COM
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+–
+
+5.3.9
+
+Proposta di decisione della commissione sottoposta
+all’autorità cantonale (allegati inclusi)
+
+COM
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+R
+
+W
+
+–
+
+–
+
+5.3.10 Redazione della decisione sull’esperimento su animali da
+parte dell’autorità cantonale (modulo B; allegati inclusi)
+
+CT
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+–
+
+–
+
+5.3.11 Notifica della decisione sull’esperimento su animali
+(modulo B; allegati inclusi)
+
+CT
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+W
+
+R
 
 R
 
@@ -1377,8 +1339,6 @@ R
 
 –
 
-455.61
-
 –
 
 –
@@ -1387,73 +1347,67 @@ R
 
 –
 
-–
+W
 
 –
 
-–
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+W
 
 –
 
-Amministratore
+5.3.12 Inserimento di annotazioni del CO-UFV
+5.3.13 Stato dell’autorizzazione
 
-15
-
-Inserimento di annotazioni del CO-UFV
+14
 
 UFV
 
-–
+Direttore del centro di
+detenzione di animali
+da laboratorio
+Collaboratore del
+centro di detenzione di
+animali da laboratorio
 
-R
+Responsabile
+d’esperimento
 
-–
+Provenienza
+dei dati
 
-R
+Capounità
 
-–
+Oggetto
 
-–
+455.61
 
-–
+Amministratore
 
-–
+5.4.1
 
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-R
-
-–
-
-–
-
-–
-
-R
+Allestimento della domanda da parte del CD (allegati inclusi) CD
 
 W
 
 W
 
-R
-
 –
-
-–
-
-R
 
 –
 
@@ -1465,7 +1419,65 @@ R
 
 –
 
-5.4.7
+–
+
+–
+
+5.4.2
+
+Presentazione della domanda all’autorità cantonale
+
+CD
+
+W
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+5.4.3
+
+Domanda presentata all’autorità cantonale (allegati inclusi)
+
+CD
+
+R
+
+R
+
+–
+
+–
+
+–
+
+R
+
+R
+
+R
+
+–
+
+–
+
+5.4.4
+
+Inserimento di annotazioni del CO-CT
 
 CT
 
@@ -1473,15 +1485,6 @@ CT
 
 –
 
-R
-
-–
-
-–
-
-Notifica da parte del CT della decisione sulla domanda del
-CD (allegati inclusi)
-
 –
 
 –
@@ -1490,24 +1493,7 @@ CD (allegati inclusi)
 
 –
 
-R
-
-5.4.6
-
-CT
-
-–
-
-–
-
-–
-
-–
-
-Redazione da parte dell’autorità cantonale della decisione
-concernente la domanda del CD (allegati inclusi)
-
-–
+W
 
 –
 
@@ -1517,31 +1503,112 @@ concernente la domanda del CD (allegati inclusi)
 
 5.4.5
 
+Redazione da parte dell’autorità cantonale della decisione
+concernente la domanda del CD (allegati inclusi)
+
+CT
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+–
+
+–
+
+5.4.6
+
+Notifica da parte del CT della decisione sulla domanda del
+CD (allegati inclusi)
+
 CT
 
 R
 
-–
+R
 
 –
 
-Inserimento di annotazioni del CO-CT
+–
+
+–
 
 R
 
-W
+R
+
+R
+
+R
+
+–
+
+5.4.7
+
+Inserimento di annotazioni del CO-UFV
+
+UFV
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
 
 W
 
-5.4.4
+–
 
-CD
+15
 
-CD
+Collaboratore del
+Cantone
 
-W
+Dati relativi alle autorizzazioni di centri di detenzione di animali da laboratorio (CD) e alle autorizzazioni semplificate
+per la produzione di animali geneticamente modificati mediante metodi riconosciuti (art. 10 cpv. 1 lett. b e cpv. 2)
 
-Domanda presentata all’autorità cantonale (allegati inclusi)
+Responsabile
+d’esperimento
+
+5.4
+
+Capounità
+
+Collaboratore UFV
+
+Membro della commissione per gli esperimenti sugli animali
+
+Incaricato della protezione degli animali
+
+Provenienza
+dei dati
+
+Persona che esegue gli
+esperimenti su animali
+
+Oggetto
 
 Direttore del centro di
 detenzione di animali
@@ -1550,45 +1617,83 @@ Collaboratore del
 centro di detenzione di
 animali da laboratorio
 
-5.4.3
-
-Capounità
-
-Presentazione della domanda all’autorità cantonale
-
-Responsabile
-d’esperimento
-
-5.4.2
-
-Persona che esegue gli
-esperimenti su animali
-
-Allestimento della domanda da parte del CD (allegati inclusi) CD
-
-Incaricato della protezione degli animali
-
-5.4.1
-
-Collaboratore del
-Cantone
-
-Dati relativi alle autorizzazioni di centri di detenzione di animali da laboratorio (CD) e alle autorizzazioni semplificate
-per la produzione di animali geneticamente modificati mediante metodi riconosciuti (art. 10 cpv. 1 lett. b e cpv. 2)
-
-Provenienza
-dei dati
-Membro della commissione per gli esperimenti sugli animali
-
-5.4
-
-Oggetto
-
 Sistema d’informazione elettronico per la gestione degli esperimenti sugli animali
 
-Collaboratore UFV
+455.61
+
+Amministratore
+
+5.5.1
+
+Allestimento della notifica delle linee e dei ceppi animali con CD, IST
+mutazioni patologiche da parte dell’istituto o del laboratorio
+(allegati inclusi)
 
 W
+
+W
+
+W
+
+W
+
+W
+
+–
+
+–
+
+–
+
+–
+
+–
+
+5.5.2
+
+Presentazione della notifica all’autorità cantonale
+
+CD
+
+W
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+5.5.3
+
+Notifica presentata all’autorità cantonale (allegati inclusi)
+
+CD
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
 
 R
 
@@ -1596,48 +1701,19 @@ R
 
 –
 
-–
+5.5.4
 
-–
-
-–
-
-455.61
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-Amministratore
-
-16
-
-La commissione è incaricata dall’autorità cantonale di
-esaminare la notifica (allegati inclusi)
+Inserimento di annotazioni del CO-CT
 
 CT
 
 –
 
-W
+–
 
 –
 
-W
-
 –
-
-W
 
 –
 
@@ -1649,39 +1725,56 @@ W
 
 –
 
+–
+
+5.5.5
+
+Domande dell’autorità cantonale o della commissione sulla
+notifica
+
+CT, COM
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
 W
 
 –
 
 –
 
-–
+5.5.6
+
+Risposte dell’istituto, del laboratorio o
+del centro di detenzione di animali da laboratorio alle
+domande
+
+CD, IST
+
+W
+
+W
+
+W
+
+W
+
+W
 
 R
 
-–
-
-–
-
-W
-
 R
-
-W
-
-W
-
-R
-
-–
-
-R
-
-R
-
-W
-
-–
 
 R
 
@@ -1691,82 +1784,58 @@ R
 
 5.5.7
 
-CD, IST
-
-–
-
-–
-
-R
-
-–
-
-–
-
-Risposte dell’istituto, del laboratorio o
-del centro di detenzione di animali da laboratorio alle
-domande
-
-–
-
-–
-
-R
-
-–
-
-–
-
-5.5.6
-
-CT, COM
-
-–
-
-R
-
-–
-
-W
-
-Domande dell’autorità cantonale o della commissione sulla
-notifica
-
-–
-
-R
-
-–
-
-W
-
-5.5.5
+La commissione è incaricata dall’autorità cantonale di
+esaminare la notifica (allegati inclusi)
 
 CT
 
-R
+–
+
+–
+
+–
+
+–
+
+–
 
 –
 
 W
 
-Inserimento di annotazioni del CO-CT
-
 R
 
-W
+–
 
-W
+–
 
-5.5.4
+16
 
-CD
+Collaboratore del
+Cantone
 
-CD
+Dati relativi alla decisione sull’ammissibilità di linee e ceppi con mutazioni patologiche (art. 10 cpv. 1 lett. b e cpv. 2)
 
-W
+Responsabile
+d’esperimento
 
-Notifica presentata all’autorità cantonale (allegati inclusi)
+5.5
+
+Capounità
+
+Collaboratore UFV
+
+Membro della commissione per gli esperimenti sugli animali
+
+Incaricato della protezione degli animali
+
+Provenienza
+dei dati
+
+Persona che esegue gli
+esperimenti su animali
+
+Oggetto
 
 Direttore del centro di
 detenzione di animali
@@ -1775,111 +1844,68 @@ Collaboratore del
 centro di detenzione di
 animali da laboratorio
 
-5.5.3
+Protezione della natura e del paesaggio
 
-Capounità
+455.61
 
-Presentazione della notifica all’autorità cantonale
-
-Responsabile
-d’esperimento
-
-5.5.2
+Sistema d’informazione elettronico per la gestione degli esperimenti sugli animali
 
 Persona che esegue gli
 esperimenti su animali
 
-Allestimento della notifica delle linee e dei ceppi animali con CD, IST
-mutazioni patologiche da parte dell’istituto o del laboratorio
-(allegati inclusi)
-
 Incaricato della protezione degli animali
-
-5.5.1
 
 Collaboratore del
 Cantone
 
-Dati relativi alla decisione sull’ammissibilità di linee e ceppi con mutazioni patologiche (art. 10 cpv. 1 lett. b e cpv. 2)
-
-Provenienza
-dei dati
 Membro della commissione per gli esperimenti sugli animali
-
-5.5
-
-Oggetto
-
-Protezione della natura e del paesaggio
 
 Collaboratore UFV
 
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-455.61
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
 Amministratore
+
+5.5.8
+
+Inserimento di annotazioni del CO-COM
 
 COM
 
-Inserimento di annotazioni del CO-COM
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+–
+
+5.5.9
 
 Proposta di decisione della commissione sottoposta
 all’autorità cantonale (allegati inclusi)
 
-5.5.8
-
-5.5.9
-
-R
-
-R
-
-–
-
-R
-
-–
-
-R
-
-R
-
-–
-
-R
+COM
 
 –
 
 –
 
-R
+–
+
+–
+
+–
 
 –
 
@@ -1887,70 +1913,151 @@ R
 
 W
 
-R
+–
 
 –
 
-R
+5.5.10 Redazione da parte dell’autorità cantonale della decisione
+sull’ammissibilità delle linee e ceppi animali con mutazioni
+patologiche (allegati inclusi)
 
-17
+CT
 
-CT, COM
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+–
+
+–
+
+5.5.11 Notifica della decisione (allegati inclusi)
 
 CT
 
 R
 
-–
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
 
 R
 
 –
 
-R
+5.5.12 Inserimento di annotazioni del CO-UFV
+
+UFV
 
 –
 
-R
+–
 
 –
 
-R
+–
 
 –
 
-R
+–
+
+–
 
 –
 
 W
 
+–
+
+5.5.13 Stato dell’autorizzazione
+
+UFV
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
 W
 
 –
 
-R
+Direttore del centro di
+detenzione di animali
+da laboratorio
+Collaboratore del
+centro di detenzione di
+animali da laboratorio
+
+Responsabile
+d’esperimento
+
+Provenienza
+dei dati
+
+Capounità
+
+Oggetto
+
+5.6
+
+Dati relativi alla sorveglianza degli esperimenti sugli animali e dei centri di detenzione degli animali da laboratorio
+(art. 10 cpv. 1 lett. b e cpv. 2)
+
+5.6.1
+
+Pianificazione dell’ispezione (data, ispettori, aziende, ecc.)
+
+CT
+
+–
+
+–
+
+–
+
+–
+
+–
 
 –
 
 W
 
-W
-
-W
-
 R
-
-Rapporto d’ispezione con le lacune riscontrate
-(allegati inclusi)
-
-R
-
-–
-
-R
-
-–
 
 –
 
@@ -1958,350 +2065,245 @@ R
 
 5.6.2
 
+Rapporto d’ispezione con le lacune riscontrate
+(allegati inclusi)
+
+CT, COM
+
 R
 
-–
+R
 
 R
 
-–
+R
+
+R
+
+R
+
+W
+
+W
 
 –
 
 –
+
+17
+
+455.61
+
+Protezione della natura e del paesaggio
 
 Persona che esegue gli
 esperimenti su animali
 
-Pianificazione dell’ispezione (data, ispettori, aziende, ecc.)
-
-UFV
-
-5.5.13 Stato dell’autorizzazione
-
-–
-
-R
-
-–
-
-–
-
-Responsabile
-d’esperimento
-
-–
-
 Incaricato della protezione degli animali
-
-5.6.1
-
-UFV
-
-5.5.12 Inserimento di annotazioni del CO-UFV
-
-R
-
-–
-
-–
-
-Capounità
-
-–
 
 Collaboratore del
 Cantone
 
-Dati relativi alla sorveglianza degli esperimenti sugli animali e dei centri di detenzione degli animali da laboratorio
-(art. 10 cpv. 1 lett. b e cpv. 2)
-
-CT
-
-5.5.11 Notifica della decisione (allegati inclusi)
-
-–
-
-–
-
-–
-
-Direttore del centro di
-detenzione di animali
-da laboratorio
-Collaboratore del
-centro di detenzione di
-animali da laboratorio
-
-–
-
 Membro della commissione per gli esperimenti sugli animali
 
-5.6
-
-CT
-
-5.5.10 Redazione da parte dell’autorità cantonale della decisione
-sull’ammissibilità delle linee e ceppi animali con mutazioni
-patologiche (allegati inclusi)
-
-COM
-
-Provenienza
-dei dati
-
-Oggetto
-
-Sistema d’informazione elettronico per la gestione degli esperimenti sugli animali
-
 Collaboratore UFV
-
-–
-
-–
-
-W
-
-W
-
-R
-
-–
-
-–
-
-–
-
-455.61
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
 
 Amministratore
 
-Dati sulla formazione, il perfezionamento e l’aggiornamento
-(allegati inclusi)
+5.6.3
 
-Verifica/approvazione dei certificati di formazione,
-perfezionamento e aggiornamento
-
-Dati provenienti dai rapporti sugli esperimenti sugli animali (art. 10 cpv. 1 lett. b e cpv. 2)
-
-Bozza di rapporto dell’istituto o del laboratorio
-(modulo C; allegati inclusi)
-
-Presentazione del rapporto all’autorità cantonale
-
-5.6.6
-
-5.6.7
-
-5.7
-
-5.7.1
-
-5.7.2
-
-18
-
-13
-
-12
-
-Decisione
-
-5.6.5
-
-–
-
-–
-
-R
-
-W
-
-R
-
-–
-
-–
-
-–
-
-R
-
-W
-
-R
-
-–
-
-W
-
-W
-
-R
-
-W
-
-R
-
-–
-
-–
-
-W
-
-R
-
-W
-
-R
-
-–
-
-–
-
-Persona che esegue gli
-esperimenti su animali
-
-–
-
-W
-
-R
-
-W
-
-R
-
-–
-
-–
-
-Incaricato della protezione degli animali
-
-W
-
-W
-
-R
-
-W12
-
-R
-
-–
-
-–
-
-Collaboratore del
-Cantone
-
-–
-
-–
-
-W
-
-W
-
-W
-
-–
-
-W
-
-Membro della commissione per gli esperimenti sugli animali
-
-–
-
-–
-
-R
-
-W13
-
-R
-
-W
-
-–
-
-–
-
-–
-
-R
-
-R
-
-R
-
-–
-
-–
-
-Collaboratore UFV
-
-455.61
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-R
-
-A seconda dell’istituto, del laboratorio e del Cantone, l’incaricato della protezione degli animali può essere incaricato di gestire la formazione, il perfezionamento e l’aggiornamento.
-A seconda del Cantone la commissione per gli esperimenti sugli animali gestisce la formazione, il perfezionamento e l’aggiornamento.
-
-IST
-
-IST
-
-CT
-
-IST, CD,
-CT
-
-CT
+Inserimento di annotazioni del CO-CT
 
 CT
 
 –
 
-Inserimento di annotazioni del CO-COM
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+–
 
 –
 
 5.6.4
 
-–
+Inserimento di annotazioni del CO-COM
 
 CT
 
-Inserimento di annotazioni del CO-CT
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+–
+
+5.6.5
+
+Decisione
+
+CT
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+W
+
+R
+
+R
+
+–
+
+5.6.6
+
+Dati sulla formazione, il perfezionamento e l’aggiornamento
+(allegati inclusi)
+
+IST, CD,
+CT
+
+W
+
+W
+
+W
+
+W
+
+W
+
+W12
+
+W
+
+W13
+
+R
+
+R
+
+5.6.7
+
+Verifica/approvazione dei certificati di formazione,
+perfezionamento e aggiornamento
+
+CT
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+W
+
+R
+
+R
+
+–
+
+5.7
+
+Dati provenienti dai rapporti sugli esperimenti sugli animali (art. 10 cpv. 1 lett. b e cpv. 2)
+
+5.7.1
+
+Bozza di rapporto dell’istituto o del laboratorio
+(modulo C; allegati inclusi)
+
+IST
+
+–
+
+–
+
+W
+
+W
+
+W
+
+W
+
+–
+
+–
+
+–
+
+–
+
+5.7.2
+
+Presentazione del rapporto all’autorità cantonale
+
+IST
+
+–
+
+–
+
+W
+
+–
+
+–
+
+W
+
+–
+
+–
+
+–
+
+–
+
+12
+13
+
+18
 
 Direttore del centro di
 detenzione di animali
@@ -2310,120 +2312,43 @@ Collaboratore del
 centro di detenzione di
 animali da laboratorio
 
-5.6.3
-
-Capounità
-
-Provenienza
-dei dati
 Responsabile
 d’esperimento
 
+Provenienza
+dei dati
+
+Capounità
+
 Oggetto
 
-Protezione della natura e del paesaggio
+A seconda dell’istituto, del laboratorio e del Cantone, l’incaricato della protezione degli animali può essere incaricato di gestire la formazione, il perfezionamento e l’aggiornamento.
+A seconda del Cantone la commissione per gli esperimenti sugli animali gestisce la formazione, il perfezionamento e l’aggiornamento.
+
+455.61
+
+Sistema d’informazione elettronico per la gestione degli esperimenti sugli animali
+
+Persona che esegue gli
+esperimenti su animali
+
+Incaricato della protezione degli animali
+
+Collaboratore del
+Cantone
+
+Membro della commissione per gli esperimenti sugli animali
+
+Collaboratore UFV
 
 Amministratore
 
-Inserimento di annotazioni del CO-UFV
+5.7.3
 
-Correzioni statistiche da parte del CO-UFV
+Rapporto presentato all’autorità cantonale (modulo C;
+allegati inclusi)
 
-Dati provenienti dai rapporti sui centri di detenzione di animali da laboratorio (art. 10 cpv. 1 lett. b e cpv. 2)
-
-Bozza di rapporto del centro di detenzione di animali
-da laboratorio (allegati inclusi)
-
-Presentazione del rapporto all’autorità cantonale
-
-5.7.8
-
-5.7.9
-
-5.8
-
-5.8.1
-
-5.8.2
-
-19
-
-Approvazione ed eventuale correzione del rapporto da parte
-dell’autorità cantonale
-
-CD
-
-CD
-
-UFV
-
-UFV
-
-CT
-
-W
-
-W
-
-R
-
-–
-
-R
-
-–
-
-W
-
-R
-
-–
-
-R
-
-–
-
-–
-
-–
-
-R
-
-–
-
-R
-
-W
-
-–
-
-–
-
-–
-
-R
-
-–
-
-R
-
-W
-
-–
-
-–
-
-–
-
-R
-
-–
-
-R
-
-W
-
-–
+IST
 
 –
 
@@ -2433,45 +2358,39 @@ R
 
 R
 
-–
+R
 
 R
 
-W
-
-–
-
-–
+R
 
 R
 
-5.7.7
-
 –
 
 –
 
-–
+5.7.4
 
-R
-
-Correzione del rapporto da parte dell’istituto o del laboratorio IST
-
-–
-
-–
-
-R
-
-5.7.6
+Inserimento di annotazioni del CO-CT
 
 CT
 
 –
 
-R
+–
 
-Domande dell’autorità cantonale
+–
+
+–
+
+–
+
+–
+
+W
+
+–
 
 –
 
@@ -2479,11 +2398,191 @@ Domande dell’autorità cantonale
 
 5.7.5
 
+Domande dell’autorità cantonale
+
 CT
 
 –
 
-Inserimento di annotazioni del CO-CT
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+–
+
+–
+
+5.7.6
+
+Correzione del rapporto da parte dell’istituto o del laboratorio IST
+
+–
+
+–
+
+W
+
+W
+
+W
+
+W
+
+R
+
+R
+
+–
+
+–
+
+5.7.7
+
+Approvazione ed eventuale correzione del rapporto da parte
+dell’autorità cantonale
+
+CT
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+W
+
+R
+
+R
+
+–
+
+5.7.8
+
+Inserimento di annotazioni del CO-UFV
+
+UFV
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+5.7.9
+
+Correzioni statistiche da parte del CO-UFV
+
+UFV
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+W
+
+–
+
+5.8
+
+Dati provenienti dai rapporti sui centri di detenzione di animali da laboratorio (art. 10 cpv. 1 lett. b e cpv. 2)
+
+5.8.1
+
+Bozza di rapporto del centro di detenzione di animali
+da laboratorio (allegati inclusi)
+
+CD
+
+W
+
+W
+
+–
+
+–
+
+–
+
+R
+
+–
+
+–
+
+–
+
+–
+
+5.8.2
+
+Presentazione del rapporto all’autorità cantonale
+
+CD
+
+W
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+19
 
 Direttore del centro di
 detenzione di animali
@@ -2492,82 +2591,41 @@ Collaboratore del
 centro di detenzione di
 animali da laboratorio
 
-5.7.4
-
-Capounità
-
-IST
-
 Responsabile
 d’esperimento
-
-Rapporto presentato all’autorità cantonale (modulo C;
-allegati inclusi)
-
-Persona che esegue gli
-esperimenti su animali
-
-5.7.3
-
-Incaricato della protezione degli animali
 
 Provenienza
 dei dati
 
-–
+Capounità
 
-–
+Oggetto
 
-R
+455.61
 
-–
+Protezione della natura e del paesaggio
 
-W
+Persona che esegue gli
+esperimenti su animali
 
-R
-
-W
-
-W
-
-R
+Incaricato della protezione degli animali
 
 Collaboratore del
 Cantone
 
-Oggetto
-
-Sistema d’informazione elettronico per la gestione degli esperimenti sugli animali
-
 Membro della commissione per gli esperimenti sugli animali
-
-–
-
-–
-
-R
-
-–
-
-R
-
-R
-
-–
-
-–
-
-R
 
 Collaboratore UFV
 
-–
+Amministratore
 
-–
+5.8.3
 
-W
+Rapporto presentato all’autorità cantonale (allegati inclusi)
 
-W
+CD
+
+R
 
 R
 
@@ -2577,97 +2635,33 @@ R
 
 –
 
-–
+R
 
-455.61
+R
 
-–
-
-–
+R
 
 –
 
 –
 
-–
+5.8.4
 
-–
-
-–
-
-–
-
-–
-
-Amministratore
-
-Inserimento di annotazioni del CO-UFV
-
-Correzioni statistiche da parte del CO-UFV
-
-Scheda tecnica per linee geneticamente modificate e ceppi con mutazioni patologiche (art. 10 cpv. 1 lett. b)
-
-Redazione della scheda tecnica
-
-Presentazione della copia della scheda tecnica unitamente
-alla domanda, al rapporto o alla notifica
-
-5.8.8
-
-5.8.9
-
-5.9
-
-5.9.1
-
-5.9.2
-
-20
-
-Approvazione ed eventuale correzione del rapporto da parte
-dell’autorità cantonale
-
-5.8.7
-
-CD
-
-CD, IST
-
-UFV
-
-UFV
+Inserimento di annotazioni del CO-CT
 
 CT
 
-CD
-
-W
-
-W
-
-R
+–
 
 –
 
-R
-
-W
-
-R
-
-W
-
-R
+–
 
 –
 
-R
-
-W
-
 –
 
-W
+–
 
 W
 
@@ -2677,62 +2671,25 @@ W
 
 –
 
+5.8.5
+
+Domande dell’autorità cantonale
+
+CT
+
+–
+
 –
 
 –
 
-R
+–
+
+–
+
+–
 
 W
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-R
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-R
-
-R
-
-R
-
-–
-
-R
-
-R
-
-–
-
-–
-
-R
-
-Correzione del rapporto da parte del centro di detenzione di
-animali da laboratorio
 
 –
 
@@ -2742,199 +2699,209 @@ animali da laboratorio
 
 5.8.6
 
-CT
-
-–
-
-–
-
-Domande dell’autorità cantonale
-
-–
-
-–
-
-5.8.5
-
-CT
-
-R
-
-Inserimento di annotazioni del CO-CT
-
-R
-
-5.8.4
-
-Direttore del centro di
-detenzione di animali
-da laboratorio
-Collaboratore del
-centro di detenzione di
+Correzione del rapporto da parte del centro di detenzione di
 animali da laboratorio
 
 CD
 
-Capounità
+W
 
-Rapporto presentato all’autorità cantonale (allegati inclusi)
+W
+
+–
+
+–
+
+–
+
+R
+
+R
+
+R
+
+–
+
+–
+
+5.8.7
+
+Approvazione ed eventuale correzione del rapporto da parte
+dell’autorità cantonale
+
+CT
+
+R
+
+R
+
+–
+
+–
+
+–
+
+R
+
+W
+
+R
+
+R
+
+–
+
+5.8.8
+
+Inserimento di annotazioni del CO-UFV
+
+UFV
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+5.8.9
+
+Correzioni statistiche da parte del CO-UFV
+
+UFV
+
+R
+
+R
+
+–
+
+–
+
+–
+
+R
+
+R
+
+R
+
+W
+
+–
+
+5.9
+
+Scheda tecnica per linee geneticamente modificate e ceppi con mutazioni patologiche (art. 10 cpv. 1 lett. b)
+
+5.9.1
+
+Redazione della scheda tecnica
+
+CD, IST
+
+W
+
+W
+
+W
+
+W
+
+–
+
+R
+
+–
+
+–
+
+–
+
+–
+
+5.9.2
+
+Presentazione della copia della scheda tecnica unitamente
+alla domanda, al rapporto o alla notifica
+
+CD
+
+W
+
+R
+
+W
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+–
+
+20
+
+Direttore del centro di
+detenzione di animali
+da laboratorio
+Collaboratore del
+centro di detenzione di
+animali da laboratorio
 
 Responsabile
 d’esperimento
 
-5.8.3
+Provenienza
+dei dati
+
+Capounità
+
+Oggetto
+
+455.61
+
+Sistema d’informazione elettronico per la gestione degli esperimenti sugli animali
 
 Persona che esegue gli
 esperimenti su animali
 
-Provenienza
-dei dati
 Incaricato della protezione degli animali
-
-Oggetto
-
-Protezione della natura e del paesaggio
 
 Collaboratore del
 Cantone
 
-R
-
-–
-
-R
-
-–
-
-W
-
-R
-
-W
-
-W
-
-R
-
 Membro della commissione per gli esperimenti sugli animali
-
-R
-
-–
-
-R
-
-–
-
-R
-
-R
-
-–
-
-–
-
-R
 
 Collaboratore UFV
 
-R
-
-–
-
-W
-
-W
-
-R
-
-–
-
-–
-
-–
-
-–
-
-455.61
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
 Amministratore
 
-CT
-CT, UFV
-CT, UFV
-UFV
-SISTEMA
-SISTEMA
-SISTEMA
-SISTEMA
-
-5.10.2 Dati relativi alle spese e alla fatturazione
-
-5.10.3 Dati sulle impostazioni del sistema
-
-5.10.4 Gestione degli indirizzi (centro di detenzione di animali da
-laboratorio, fornitori, ecc.)
-
-5.10.5 Gestione delle specie, delle linee e dei ceppi animali
-
-5.10.6 Messaggi di errore (Event Log)
-
-5.10.7 Dati storicizzati
-
-5.10.8 Impostazione dei parametri
-
-5.10.9 Aggiornamento della guida del sistema e dei messaggi di
-errore
-
-21
+5.10.1 Compendi statistici, interrogazioni preparate
 
 UFV,
 SISTEMA
 
-Varie (art. 10 cpv. 1 lett. c e d)
-
-Provenienza
-dei dati
-
-5.10.1 Compendi statistici, interrogazioni preparate
-
-5.10
-
-Oggetto
-
-Sistema d’informazione elettronico per la gestione degli esperimenti sugli animali
-
-–
-
-–
-
-R
-
-–
-
-R
-
-R
-
 –
 
 –
@@ -2942,114 +2909,6 @@ R
 –
 
 –
-
-R
-
-–
-
-R
-
-R
-
-–
-
-–
-
-–
-
-Direttore del centro di
-detenzione di animali
-da laboratorio
-Collaboratore del
-centro di detenzione di
-animali da laboratorio
-
-–
-
-Capounità
-
-–
-
-–
-
-R
-
-–
-
-R
-
-R
-
-–
-
-–
-
-–
-
-Responsabile
-d’esperimento
-
-–
-
-–
-
-R
-
-–
-
-R
-
-R
-
-–
-
-–
-
-–
-
-Persona che esegue gli
-esperimenti su animali
-
-–
-
-–
-
-R
-
-–
-
-R
-
-R
-
-–
-
-–
-
-–
-
-Incaricato della protezione degli animali
-
-–
-
-–
-
-R
-
-–
-
-R
-
-R
-
-–
-
-–
-
-–
-
-Collaboratore del
-Cantone
 
 –
 
@@ -3063,97 +2922,120 @@ R
 
 W
 
+5.10.2 Dati relativi alle spese e alla fatturazione
+
+CT
+
 –
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+W
+
+–
+
+–
+
+5.10.3 Dati sulle impostazioni del sistema
+
+CT, UFV
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+W
+
+5.10.4 Gestione degli indirizzi (centro di detenzione di animali da
+laboratorio, fornitori, ecc.)
+
+CT, UFV
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
 
 W
 
 R
 
-Membro della commissione per gli esperimenti sugli animali
+W
 
 –
 
-–
+5.10.5 Gestione delle specie, delle linee e dei ceppi animali
+
+UFV
 
 R
 
-–
+R
+
+R
 
 R
 
 R
 
-–
-
-W
-
-–
-
-Collaboratore UFV
-
-–
-
-–
+R
 
 R
 
-–
-
-W
-
-W
-
-W
-
-–
-
 R
 
-455.61
-
-W
-
 W
 
 –
 
-R
-
-–
-
-–
-
-W
-
-–
-
-W
-
-Amministratore
+5.10.6 Messaggi di errore (Event Log)
 
 SISTEMA
 
-Tutti
+–
 
-IST, CT,
-UFV
+–
 
-5.10.10 Aggiornamento delle versioni linguistiche
+–
 
-5.10.11 Interrogazione della banca dati
+–
 
-5.10.12 Liste di riferimento
+–
 
-22
+–
 
-Provenienza
-dei dati
-
-Oggetto
-
-Protezione della natura e del paesaggio
-
-R
+–
 
 –
 
@@ -3161,9 +3043,82 @@ R
 
 R
 
+5.10.7 Dati storicizzati
+
+SISTEMA
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+–
+
+5.10.8 Impostazione dei parametri
+
+SISTEMA
+
 –
 
 –
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+5.10.9 Aggiornamento della guida del sistema e dei messaggi di
+errore
+
+SISTEMA
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+5.10
+
+21
 
 Direttore del centro di
 detenzione di animali
@@ -3172,74 +3127,85 @@ Collaboratore del
 centro di detenzione di
 animali da laboratorio
 
-W
-
-–
-
-–
-
-Capounità
-
-W
-
-–
-
-–
-
 Responsabile
 d’esperimento
 
-W
+Provenienza
+dei dati
 
-–
+Capounità
 
-–
+Oggetto
 
+Varie (art. 10 cpv. 1 lett. c e d)
+
+Oggetto
+Provenienza
+dei dati
+
+Capounità
+Responsabile
+d’esperimento
 Persona che esegue gli
 esperimenti su animali
-
-W
-
-–
-
-–
-
 Incaricato della protezione degli animali
-
-W
-
-–
-
-–
-
 Collaboratore del
 Cantone
-
-R
-
-–
-
-–
-
 Membro della commissione per gli esperimenti sugli animali
+Collaboratore UFV
+Amministratore
 
+5.10.10 Aggiornamento delle versioni linguistiche
+SISTEMA
+–
+–
+–
+–
+–
+–
+–
+–
+–
 W
 
+5.10.11 Interrogazione della banca dati
+Tutti
 –
-
 –
-
-Collaboratore UFV
-
 –
-
+–
+–
+–
+–
+–
+–
 R
 
+5.10.12 Liste di riferimento
+IST, CT,
+UFV
+R
+R
 W
+W
+W
+W
+W
+R
+W
+–
+
+22
+Direttore del centro di
+detenzione di animali
+da laboratorio
+Collaboratore del
+centro di detenzione di
+animali da laboratorio
+
+Protezione della natura e del paesaggio
 
 455.61
-
-Amministratore
 
 Sistema d’informazione elettronico per la gestione degli esperimenti sugli animali
 
@@ -3249,7 +3215,7 @@ Allegato 2
 
 Modifica del diritto vigente
 Le seguenti ordinanze sono modificate come segue:
-…14
+...14
 
 14
 

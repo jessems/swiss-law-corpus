@@ -4,8 +4,8 @@ sr: "455.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/563"
 title: "Ordonnance du 1<sup>er</sup> septembre 2010 sur le système informatique relatif aux expériences sur animaux (Ordonnance animex-ch)"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/563/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-563-20110101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/563/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-563-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des expériences sur animaux
 455.61
 
 (O-SIGEXPA)
-du 1er septembre 2010 (Etat le 1er janvier 2011)
+du 1er septembre 2010 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 32, al. 1, de la loi du 16 décembre 2005 sur la protection des animaux
@@ -810,157 +810,272 @@ coordonnées.
 
 11
 
-Appartenance à l’institut, au laboratoire ou à l’animalerie.
+455.61
 
-5.2.2
+Protection de la nature et du paysage
 
-12
+5. Droits d’accès aux données du système informatique pour les différents utilisateurs
+Si durant une étape du traitement des données plusieurs personnes ont un droit de modification, ces personnes peuvent accéder aux données soit
+simultanément soit l’une après l’autre. Ces droits d’accès sont définis techniquement dans le système informatique.
 
-RS 431.903
+Directeur de
+l’expérience
+
+Expérimentateur
+
+Personne chargée
+de la protection
+des animaux
+
+Collaborateurs
+cantonaux
+
+Membre de la
+commission Exp.an.
+
+Collaborateurs de
+l’OVF
+
+Administrateur
+
+INST, A,
+VC
+
+W
+
+R
+
+W
+
+R
+
+R
+
+R
+
+W
+
+R
+
+W
+
+W
 
 Nom, prénom, langue, date de naissance, numéro du bureau,
 téléphone, fax, portable, courriel.
 
-5.2.1
-
-9
-
-Informations sur les personnes (art. 10, al. 1, let. a)
-
-5.2
-
-INST, A,
-VC
-
 INST, A,
 VC
 
 W
 
+R
+
+W
+
+R
+
+R
+
+R
+
+W
+
+R
+
 W
 
 W
+
+Appartenance à l’institut, au laboratoire ou à l’animalerie.
+
+INST, A,
+VC
+
+W
+
+R
+
+W
+
+R
+
+R
+
+R
+
+W
+
+R
+
+W
+
+W
+
+Responsable de
+l’animalerie
+
+Directeur du domaine d’expérimentation
+animale
+
+Provenance
+des données
+
+Collaborateur de
+l’animalerie
+
+Objet
+
+5.1
+
+Informations sur l’institut, le laboratoire ou l’animalerie (art. 10, al. 1, let. a)
+
+5.1.1
 
 Nom, adresse, langue, téléphone, fax, courriel, n° REE,
 conformément à l’art. 3, al. 2, let. c, de l’ordonnance du
 30 juin 1993 sur le Registre des entreprises et des établissements9.
 
-5.1.1
+5.2
+
+Informations sur les personnes (art. 10, al. 1, let. a)
+
+5.2.1
+5.2.2
+
+9
+
+12
+
+RS 431.903
+
+455.61
+
+Système informatique de gestion des expériences sur animaux
+
+Directeur du domaine d’expérimentation
+animale
+
+Directeur de
+l’expérience
+
+Expérimentateur
+
+Personne chargée
+de la protection
+des animaux
+
+Collaborateurs
+cantonaux
+
+Membre de la
+commission Exp.an.
+
+Collaborateurs de
+l’OVF
+
+Administrateur
+
+W
+
+R
+
+W
+
+R
+
+R
+
+W
+
+W
+
+R
+
+W
+
+W
+
+5.2.3
+
+Rôle(s) dans le système informatique.
+
+5.3
+
+Données relatives aux autorisations de pratiquer des expériences sur animaux (art. 10, al. 1, let. b et 2)
+
+5.3.1
+
+Etablissement de la demande d’autorisation (formulaire A et
+annexes) par l’institut ou le laboratoire.
+
+INST
+
+–
+
+–
+
+W
+
+W
+
+5.3.2
+
+Transmission de la demande d’autorisation à l’autorité
+cantonale.
+
+INST
+
+–
+
+–
+
+W
+
+5.3.3
+
+La demande d’autorisation (formulaire A et annexes) est
+parvenue à l’autorité cantonale.
+
+VC
+
+–
+
+–
+
+5.3.4
+
+Notes de travail du CC.
+
+VC
+
+–
+
+–
+
+10
+11
+12
+
+13
+
 INST, A,
 VC
 
-Informations sur l’institut, le laboratoire ou l’animalerie (art. 10, al. 1, let. a)
+Collaborateur de
+l’animalerie
 
 Provenance
 des données
 Responsable de
 l’animalerie
 
-5.1
-
 Objet
-Collaborateur de
-l’animalerie
-
-R
-
-R
-
-R
-
-Directeur du domaine d’expérimentation
-animale
 
 W
 
-W
+W10
 
-W
-
-Directeur de
-l’expérience
-
-R
-
-R
-
-R
-
-Expérimentateur
-
-R
-
-R
-
-R
-
-Personne chargée
-de la protection
-des animaux
-
-R
-
-R
-
-R
-
-Collaborateurs
-cantonaux
-
-W
-
-W
-
-W
-
-Membre de la
-commission Exp.an.
-
-R
-
-R
-
-R
-
-W
-
-W
-
-W
-
-Collaborateurs de
-l’OVF
-
-455.61
-
-Si durant une étape du traitement des données plusieurs personnes ont un droit de modification, ces personnes peuvent accéder aux données soit
-simultanément soit l’une après l’autre. Ces droits d’accès sont définis techniquement dans le système informatique.
-
-5. Droits d’accès aux données du système informatique pour les différents utilisateurs
-
-Protection de la nature et du paysage
-
-W
-
-W
-
-W
-
-Administrateur
-
-Notes de travail du CC.
-
-5.3.4
-
-13
-
-11
-12
-
-10
-
-La demande d’autorisation (formulaire A et annexes) est
-parvenue à l’autorité cantonale.
 –
 
 –
@@ -972,57 +1087,27 @@ parvenue à l’autorité cantonale.
 –
 
 –
-
-R
-
-W
-
-–
-
-R
-
-–
-
-W
-
-–
-
-R
-
-–
-
-W
-
-–
-
-R
 
 W11
 
-Collaborateurs
-cantonaux
+–
 
-W
+–
+
+–
+
+–
+
+R
+
+R
+
+R
+
+R
 
 W12
 
-–
-
-–
-
-W
-
-Membre de la
-commission Exp.an.
-
-–
-
-R
-
-–
-
-–
-
 R
 
 –
@@ -1033,22 +1118,17 @@ R
 
 –
 
-W
-
-Collaborateurs de
-l’OVF
-
-455.61
-
-–
-
-–
-
 –
 
 –
 
 W
+
+–
+
+–
+
+–
 
 Dans certains instituts ou laboratoires, la personne chargée des aspects de la protection des animaux (PPA) vérifie obligatoirement ou facultativement les
 demandes d’autorisation de pratiquer des expériences sur des animaux.
@@ -1056,150 +1136,229 @@ Dans certains instituts ou laboratoires, la PPA transmet la demande d’autorisa
 Le canton n’a des droits d’écriture et peut apporter des corrections, si nécessaire, que dans cinq champs: type de demande, code de provenance des animaux,
 données statistiques (but de l’expérience, relation avec des maladies, relation avec des dispositions légales).
 
-VC
+455.61
 
-VC
-
-–
-
-W
-
-W
-
-W10
-
-5.3.3
-
-INST
-
-–
-
-R
-
-Transmission de la demande d’autorisation à l’autorité
-cantonale.
-
-–
-
-R
-
-5.3.2
-
-INST
-
-W
-
-Etablissement de la demande d’autorisation (formulaire A et
-annexes) par l’institut ou le laboratoire.
-
-R
-
-5.3.1
-
-W
-
-Données relatives aux autorisations de pratiquer des expériences sur animaux (art. 10, al. 1, let. b et 2)
-
-Responsable de
-l’animalerie
-
-5.3
+Protection de la nature et du paysage
 
 Collaborateur de
 l’animalerie
 
-INST, A,
-VC
-
 Directeur du domaine d’expérimentation
 animale
-
-Rôle(s) dans le système informatique.
 
 Directeur de
 l’expérience
 
-5.2.3
-
 Expérimentateur
 
-Provenance
-des données
 Personne chargée
 de la protection
 des animaux
 
-Objet
+Collaborateurs
+cantonaux
 
-Système informatique de gestion des expériences sur animaux
+Membre de la
+commission Exp.an.
+
+Collaborateurs de
+l’OVF
 
 Administrateur
 
-VC, COM
+Provenance
+des données
+Responsable de
+l’animalerie
+
+Objet
+
+5.3.5
 
 L’autorité cantonale et/ou la commission cantonale de
 l’expérimentation animale (ci-après commission) posent des
 questions relatives au formulaire A.
 
+VC, COM
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+W
+
+–
+
+–
+
+5.3.6
+
 Réponse aux questions relatives au formulaire A par
 l’institut ou le laboratoire.
+
+INST
+
+–
+
+–
+
+W
+
+W
+
+W
+
+W
+
+R
+
+R
+
+–
+
+–
+
+5.3.7
 
 Demande d’examen de la demande d’autorisation
 (y compris les annexes) par la commission.
 
+VC
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+R
+
+–
+
+–
+
+5.3.8
+
 Notes de travail du MCOM.
+
+COM
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+–
+
+5.3.9
 
 La commission soumet un préavis de décision (y compris les COM
 annexes) à l’autorité cantonale.
 
-5.3.5
+–
 
-5.3.6
+–
 
-5.3.7
+–
 
-5.3.8
+–
 
-5.3.9
+–
 
-VC
-OVF
+–
 
-5.3.11 Le VC notifie la décision relative à l’expérience
-(formulaire B et annexes).
+R
 
-5.3.12 Notes de travail du C-OVF.
+W
 
-14
+–
 
-VC
+–
 
 5.3.10 L’autorité cantonale établit une décision relative à
 l’expérience (formulaire B et annexes).
 
-COM
+VC
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+–
+
+–
+
+5.3.11 Le VC notifie la décision relative à l’expérience
+(formulaire B et annexes).
 
 VC
 
-INST
+R
 
-Provenance
-des données
+R
 
-Objet
+R
 
-Protection de la nature et du paysage
+R
 
-Responsable de
-l’animalerie
+R
 
-–
+R
+
+W
+
+R
 
 R
 
 –
 
-–
+5.3.12 Notes de travail du C-OVF.
+
+OVF
 
 –
 
@@ -1208,32 +1367,6 @@ R
 –
 
 –
-
-Collaborateur de
-l’animalerie
-
-–
-
-R
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-Directeur du domaine d’expérimentation
-animale
-
-–
-
-R
 
 –
 
@@ -1247,395 +1380,238 @@ W
 
 –
 
-Directeur de
-l’expérience
+14
 
-–
-
-R
-
-–
-
-–
-
-–
-
-–
-
-W
-
-–
+455.61
 
 Expérimentateur
-
-–
-
-R
-
-–
-
-–
-
-–
-
-–
-
-W
-
-–
 
 Personne chargée
 de la protection
 des animaux
 
-–
-
-R
-
-–
-
-–
-
-–
-
-–
-
-W
-
-–
-
 Collaborateurs
 cantonaux
-
-–
-
-W
-
-W
-
-R
-
-–
-
-W
-
-R
-
-W
 
 Membre de la
 commission Exp.an.
 
-–
-
-R
-
-–
-
-W
-
-W
-
-R
-
-R
-
-W
-
 Collaborateurs de
 l’OVF
 
-W
-
-R
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-455.61
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
 Administrateur
 
-Responsable de
-l’animalerie
+OVF
+
+Directeur de
+l’expérience
+
+5.3.13 Attribution d’un statut à l’autorisation.
+
+Directeur du domaine d’expérimentation
+animale
+
+Provenance
+des données
 
 Collaborateur de
 l’animalerie
 
-Directeur du domaine d’expérimentation
-animale
-Directeur de
-l’expérience
+Objet
 
-15
+Responsable de
+l’animalerie
 
-OVF
-
-–
-
-–
+Système informatique de gestion des expériences sur animaux
 
 R
 
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
+R
 
 R
 
-–
-
-–
+R
 
 R
 
-–
-
 R
 
-–
+R
 
 R
 
 W
 
-W
-
-R
-
 –
 
-–
+5.4
 
-–
+Données relatives aux autorisations d’exploiter une animalerie et autorisations simplifiées de produire des animaux génétiquement modifiés avec des méthodes reconnues (art. 10, al. 1, let. b et 2)
 
-R
+5.4.1
 
-–
-
-–
-
-R
-
-–
-
-–
-
-W
-
-R
-
-–
-
-–
-
-–
-
-–
-
-–
-
-Notes de travail du C-OVF.
-
-R
-
-–
-
-–
-
-–
-
-–
-
-–
-
-5.4.7
-
-VC
-
-–
-
-–
-
-–
-
-–
-
-–
-
-L’autorité cantonale notifie la décision (y compris les
-annexes) à l’animalerie.
-
-–
-
-–
-
-R
-
-–
-
-W
-
-5.4.6
-
-VC
-
-–
-
-R
-
-W
-
-W
-
-L’autorité cantonale établit un projet de décision (y compris
-les annexes) à l’attention de l’animalerie.
-
-VC
+L’animalerie établit la demande d’autorisation
+(y compris les annexes).
 
 A
 
-A
-
-5.4.5
+W
 
 W
 
-Notes de travail du CC.
+–
+
+–
+
+–
 
 R
 
-5.4.4
+–
 
-R
+–
+
+–
+
+–
+
+5.4.2
+
+L’animalerie transmet la demande à l’autorité cantonale.
+
+A
+
+W
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+5.4.3
 
 La demande (y compris les annexes) est parvenue à l’autorité A
 cantonale.
 
 R
 
-5.4.3
+R
+
+–
+
+–
+
+–
 
 R
 
-455.61
-
-L’animalerie transmet la demande à l’autorité cantonale.
+R
 
 R
 
-Expérimentateur
+–
 
-5.4.2
+–
+
+5.4.4
+
+Notes de travail du CC.
+
+VC
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+–
+
+–
+
+5.4.5
+
+L’autorité cantonale établit un projet de décision (y compris
+les annexes) à l’attention de l’animalerie.
+
+VC
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+–
+
+–
+
+5.4.6
+
+L’autorité cantonale notifie la décision (y compris les
+annexes) à l’animalerie.
+
+VC
 
 R
 
-Personne chargée
-de la protection
-des animaux
+R
 
-L’animalerie établit la demande d’autorisation
-(y compris les annexes).
+–
+
+–
+
+–
 
 R
 
-Collaborateurs
-cantonaux
-
-5.4.1
+R
 
 R
 
-Membre de la
-commission Exp.an.
+R
 
-Données relatives aux autorisations d’exploiter une animalerie et autorisations simplifiées de produire des animaux génétiquement modifiés avec des méthodes reconnues (art. 10, al. 1, let. b et 2)
+–
+
+5.4.7
+
+Notes de travail du C-OVF.
 
 OVF
 
-5.3.13 Attribution d’un statut à l’autorisation.
-
-Collaborateurs de
-l’OVF
-
-5.4
-
-Provenance
-des données
-
-Objet
-
-Système informatique de gestion des expériences sur animaux
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-Administrateur
-
-16
-
-COM
-
 –
 
 –
@@ -1656,7 +1632,69 @@ W
 
 –
 
+15
+
+455.61
+
+Protection de la nature et du paysage
+
+W
+
 –
+
+–
+
+–
+
+–
+
+–
+
+5.5.2
+
+Il transmet la notification à l’autorité cantonale.
+
+A
+
+W
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+5.5.3
+
+La notification est parvenue à l’autorité cantonale.
+
+A
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
 
 R
 
@@ -1664,35 +1702,87 @@ R
 
 –
 
+5.5.4
+
+Notes de travail du CC.
+
+VC
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+–
+
+–
+
+5.5.5
+
+L’autorité cantonale et/ou la commission posent des
+questions relatives à la notification.
+
+VC, COM
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+W
+
+–
+
+–
+
+5.5.6
+
+L’institut, le laboratoire ou l’animalerie répond aux questions. A, INST
+
+W
+
+W
+
+W
+
+W
+
 W
 
 R
 
-W
-
-W
-
-R
-
-–
-
-W
-
 R
 
 R
 
-W
-
-–
-
-R
-
 –
 
 –
 
-–
+5.5.7
+
+L’autorité cantonale demande à la commission d’examiner la VC
+notification (y compris les annexes).
 
 –
 
@@ -1703,20 +1793,10 @@ R
 –
 
 –
-
-–
-
-–
-
-Notes de travail du MCOM.
 
 –
 
 W
-
-–
-
-–
 
 R
 
@@ -1726,6 +1806,20 @@ R
 
 5.5.8
 
+Notes de travail du MCOM.
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
 –
 
 W
@@ -1734,105 +1828,28 @@ W
 
 –
 
-R
+16
 
-–
+COM
 
-–
-
-L’autorité cantonale demande à la commission d’examiner la VC
-notification (y compris les annexes).
+Administrateur
 
 W
 
-–
-
-–
-
-R
-
-–
+Collaborateurs de
+l’OVF
 
 W
 
-5.5.7
+Membre de la
+commission Exp.an.
 
 W
 
-–
-
-–
-
-R
-
-–
+Collaborateurs
+cantonaux
 
 W
-
-L’institut, le laboratoire ou l’animalerie répond aux questions. A, INST
-
-–
-
-–
-
-R
-
-–
-
-W
-
-5.5.6
-
-VC, COM
-
-–
-
-R
-
-W
-
-W
-
-L’autorité cantonale et/ou la commission posent des
-questions relatives à la notification.
-
-VC
-
-A
-
-A
-
-W
-
-5.5.5
-
-455.61
-
-Notes de travail du CC.
-
-Responsable de
-l’animalerie
-
-5.5.4
-
-Collaborateur de
-l’animalerie
-
-La notification est parvenue à l’autorité cantonale.
-
-Directeur du domaine d’expérimentation
-animale
-
-5.5.3
-
-Directeur de
-l’expérience
-
-Il transmet la notification à l’autorité cantonale.
-
-Expérimentateur
-
-5.5.2
 
 Personne chargée
 de la protection
@@ -1842,69 +1859,76 @@ L’institut ou le laboratoire établit une notification des lignées A, INST
 et des souches présentant un phénotype invalidant (y compris
 les annexes).
 
-Collaborateurs
-cantonaux
+Expérimentateur
 
 5.5.1
 
-Membre de la
-commission Exp.an.
+Directeur de
+l’expérience
 
 Données relatives à la décision d’admissibilité des lignées ou souches présentant un phénotype invalidant (art. 10, al. 1, let. b et 2)
 
-Provenance
-des données
-
-Collaborateurs de
-l’OVF
+Directeur du domaine d’expérimentation
+animale
 
 5.5
 
+Collaborateur de
+l’animalerie
+
+Provenance
+des données
+Responsable de
+l’animalerie
+
 Objet
 
-Protection de la nature et du paysage
+455.61
 
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-Administrateur
-
-R
-
-–
-
-5.5.11 L’autorité cantonale notifie la décision relative aux lignées et VC
-aux souches présentant un phénotype invalidant (y compris
-les annexes).
-OVF
-OVF
-
-5.5.12 Notes de travail du C-OVF.
-
-5.5.13 Attribution d’un statut à l’autorisation.
+Système informatique de gestion des expériences sur animaux
 
 Collaborateur de
 l’animalerie
 
 Directeur du domaine d’expérimentation
 animale
+
 Directeur de
 l’expérience
 
-R
+Expérimentateur
+
+Personne chargée
+de la protection
+des animaux
+
+Collaborateurs
+cantonaux
+
+Membre de la
+commission Exp.an.
+
+Collaborateurs de
+l’OVF
+
+Administrateur
+
+Provenance
+des données
+Responsable de
+l’animalerie
+
+Objet
+
+–
+
+–
+
+–
+
+–
+
+–
 
 –
 
@@ -1912,48 +1936,137 @@ R
 
 W
 
+–
+
+–
+
+5.5.10 L’autorité cantonale établit un projet de décision (y compris VC
+les annexes) relative aux lignées et aux souches présentant un
+phénotype invalidant.
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+–
+
+–
+
+5.5.11 L’autorité cantonale notifie la décision relative aux lignées et VC
+aux souches présentant un phénotype invalidant (y compris
+les annexes).
+
 R
 
-17
+R
 
-VC, COM
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+–
+
+5.5.12 Notes de travail du C-OVF.
+
+OVF
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+5.5.13 Attribution d’un statut à l’autorisation.
+
+OVF
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+W
+
+–
+
+5.5.9
+
+La commission soumet une proposition de décision
+(y compris les annexes) à l’autorité cantonale.
+
+COM
+
+5.6
+
+Données concernant la surveillance des expériences sur des animaux et des animaleries (art. 10, al. 1, let. b et 2)
+
+5.6.1
+
+Planification de l’inspection (date, inspecteurs,
+établissements, etc.).
 
 VC
 
-R
+–
 
 –
 
-R
+–
 
 –
 
-R
-
 –
-
-R
-
-–
-
-R
-
-–
-
-R
 
 –
 
 W
-
-W
-
-Rapport d’inspection avec mention des manquements
-constatés (y compris les annexes).
-
-R
-
-–
 
 R
 
@@ -1963,654 +2076,564 @@ R
 
 5.6.2
 
-R
+Rapport d’inspection avec mention des manquements
+constatés (y compris les annexes).
 
-–
-
-R
-
-–
-
-–
-
-Planification de l’inspection (date, inspecteurs,
-établissements, etc.).
-
-R
-
-–
-
-R
-
-–
-
-–
-
-Expérimentateur
-
-5.6.1
-
-R
-
-–
-
-R
-
-–
-
-–
-
-Personne chargée
-de la protection
-des animaux
-
-Données concernant la surveillance des expériences sur des animaux et des animaleries (art. 10, al. 1, let. b et 2)
-
-R
-
-–
-
-R
-
-–
-
-–
-
-Collaborateurs
-cantonaux
-
-5.6
-
-R
-
-–
-
-–
-
-Responsable de
-l’animalerie
-
-5.5.10 L’autorité cantonale établit un projet de décision (y compris VC
-les annexes) relative aux lignées et aux souches présentant un
-phénotype invalidant.
-
-COM
-
-5.5.9
-
-La commission soumet une proposition de décision
-(y compris les annexes) à l’autorité cantonale.
-
-Provenance
-des données
-
-Objet
-
-Système informatique de gestion des expériences sur animaux
-
-Membre de la
-commission Exp.an.
-
-W
+VC, COM
 
 R
 
 R
 
-–
+R
 
 R
 
-–
+R
 
-W
-
-Collaborateurs de
-l’OVF
-
-–
-
-–
+R
 
 W
 
 W
 
-R
-
 –
 
 –
+
+17
 
 455.61
 
-–
+Protection de la nature et du paysage
 
-–
+Collaborateur de
+l’animalerie
 
-–
-
-–
-
-–
-
-–
-
-–
-
-Administrateur
-
-Informations sur les formations de base, les formations
-qualifiantes et les formations continues suivies (y compris
-les annexes).
-
-Examen et acceptation des pièces justificatives des
-formations suivies.
-
-Données tirées des rapports sur les expériences sur animaux (art. 10, al. 1, let. b et 2)
-
-L’institut ou le laboratoire établit un projet de rapport
-(formulaire C et annexes).
-
-5.6.6
-
-5.6.7
-
-5.7
-
-5.7.1
-
-INST
-
-VC
-
-INST, A,
-VC
-
-VC
-
-–
-
-R
-
-W
-
-R
-
-–
-
-–
-
-R
-
-W
-
-R
-
-–
-
-W
-
-R
-
-W
-
-R
-
-–
-
-–
+Directeur du domaine d’expérimentation
+animale
 
 Directeur de
 l’expérience
 
-W
-
-R
-
-W
-
-R
-
-–
-
-–
-
 Expérimentateur
-
-W
-
-R
-
-W
-
-R
-
-–
-
-–
 
 Personne chargée
 de la protection
 des animaux
 
-W
-
-R
-
-W13
-
-R
-
-–
-
-–
-
 Collaborateurs
 cantonaux
-
-–
-
-W
-
-W
-
-W
-
-–
-
-W
 
 Membre de la
 commission Exp.an.
 
+Collaborateurs de
+l’OVF
+
+Administrateur
+
+Provenance
+des données
+Responsable de
+l’animalerie
+
+Objet
+
+5.6.3
+
+Notes de travail du CC.
+
+VC
+
 –
 
-R
+–
 
-W14
+–
 
-R
+–
+
+–
+
+–
 
 W
 
 –
 
 –
-
-R
-
-R
-
-R
-
-–
-
-–
-
-Collaborateurs de
-l’OVF
-
-455.61
-
-–
-
-–
-
-R
-
-–
-
-–
-
-–
-
-18
-
-Dans certains instituts, laboratoires et cantons, la personne chargée de la protection des animaux peut effectuer la gestion des formations de base, des formations
-qualifiantes et continues.
-14 Dans certains cantons, la commission de l’expérimentation animale effectue la gestion des formations de base, des formations qualifiantes et continues.
-
-13
-
-Décision
-
-5.6.5
-
-VC
-
-Notes de travail du MCOM.
 
 –
 
 5.6.4
 
+Notes de travail du MCOM.
+
+VC
+
 –
 
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+–
+
+5.6.5
+
+Décision
+
 VC
 
-Notes de travail du CC.
+R
 
-Responsable de
-l’animalerie
+R
 
-5.6.3
+R
 
-Collaborateur de
-l’animalerie
+R
 
-Provenance
-des données
-Directeur du domaine d’expérimentation
-animale
+R
 
-Objet
+R
 
-Protection de la nature et du paysage
+W
 
-Administrateur
+R
 
-Le rapport est parvenu à l’autorité cantonale
-(formulaire C, y compris les annexes).
+R
 
-Notes de travail du CC.
+–
 
-Questions posées par l’autorité cantonale.
+5.6.6
 
-L’institut ou le laboratoire apporte des corrections au rapport. INST
+Informations sur les formations de base, les formations
+qualifiantes et les formations continues suivies (y compris
+les annexes).
 
-L’autorité cantonale valide le rapport et le corrige éventuellement.
+INST, A,
+VC
 
-Notes de travail du C-OVF.
+W
 
-Le C-OVF apporte des corrections à la statistique.
+W
 
-Données tirées des rapports sur les animaleries (art. 10, al. 1, let. b et 2)
+W
 
-L’animalerie établit un projet de rapport (y compris les
-annexes).
+W
 
-5.7.3
+W
 
-5.7.4
+W13
 
-5.7.5
+W
 
-5.7.6
+W14
 
-5.7.7
+R
 
-5.7.8
+R
 
-5.7.9
+5.6.7
 
-5.8
+Examen et acceptation des pièces justificatives des
+formations suivies.
 
-5.8.1
+VC
 
-19
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+W
+
+R
+
+R
+
+–
+
+5.7
+
+Données tirées des rapports sur les expériences sur animaux (art. 10, al. 1, let. b et 2)
+
+5.7.1
+
+L’institut ou le laboratoire établit un projet de rapport
+(formulaire C et annexes).
+
+W
+
+W
+
+W
+
+W
+
+–
+
+–
+
+–
+
+–
+
+13
 
 INST
 
-L’institut ou le laboratoire transmet le rapport à l’autorité
-cantonale (formulaire C, y compris les annexes).
+–
 
-5.7.2
+–
 
-A
+Dans certains instituts, laboratoires et cantons, la personne chargée de la protection des animaux peut effectuer la gestion des formations de base, des formations
+qualifiantes et continues.
+14 Dans certains cantons, la commission de l’expérimentation animale effectue la gestion des formations de base, des formations qualifiantes et continues.
 
-OVF
+18
 
-OVF
-
-VC
-
-VC
-
-VC
-
-INST
-
-Provenance
-des données
-
-Objet
+455.61
 
 Système informatique de gestion des expériences sur animaux
 
-Responsable de
-l’animalerie
-
-W
-
-R
-
-–
-
-R
-
-–
-
-–
-
-–
-
-–
-
-–
-
 Collaborateur de
 l’animalerie
 
-W
-
-R
-
-–
-
-R
-
-–
-
-–
-
-–
-
-–
-
-–
-
 Directeur du domaine d’expérimentation
 animale
-
-–
-
-R
-
-–
-
-R
-
-W
-
-–
-
-–
-
-R
-
-W
 
 Directeur de
 l’expérience
 
-–
-
-R
-
-–
-
-R
-
-W
-
-–
-
-–
-
-R
-
-–
-
 Expérimentateur
-
-–
-
-R
-
-–
-
-R
-
-W
-
-–
-
-–
-
-R
-
-–
 
 Personne chargée
 de la protection
 des animaux
 
-R
-
-R
-
-–
-
-R
-
-W
-
-–
-
-–
-
-R
-
-W
-
 Collaborateurs
 cantonaux
-
-–
-
-R
-
-–
-
-W
-
-R
-
-W
-
-W
-
-R
-
-–
 
 Membre de la
 commission Exp.an.
 
+Collaborateurs de
+l’OVF
+
+Administrateur
+
+Provenance
+des données
+Responsable de
+l’animalerie
+
+Objet
+
+5.7.2
+
+L’institut ou le laboratoire transmet le rapport à l’autorité
+cantonale (formulaire C, y compris les annexes).
+
+INST
+
+–
+
+–
+
+W
+
+–
+
+–
+
+W
+
+–
+
+–
+
+–
+
+–
+
+5.7.3
+
+Le rapport est parvenu à l’autorité cantonale
+(formulaire C, y compris les annexes).
+
+INST
+
+–
+
+–
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+–
+
+–
+
+5.7.4
+
+Notes de travail du CC.
+
+VC
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+–
+
+–
+
+5.7.5
+
+Questions posées par l’autorité cantonale.
+
+VC
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+–
+
+–
+
+5.7.6
+
+L’institut ou le laboratoire apporte des corrections au rapport. INST
+
+–
+
+–
+
+W
+
+W
+
+W
+
+W
+
+R
+
+R
+
+–
+
+–
+
+5.7.7
+
+L’autorité cantonale valide le rapport et le corrige éventuellement.
+
+VC
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+W
+
+R
+
+R
+
+–
+
+5.7.8
+
+Notes de travail du C-OVF.
+
+OVF
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+5.7.9
+
+Le C-OVF apporte des corrections à la statistique.
+
+OVF
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+W
+
+–
+
+5.8
+
+Données tirées des rapports sur les animaleries (art. 10, al. 1, let. b et 2)
+
+5.8.1
+
+L’animalerie établit un projet de rapport (y compris les
+annexes).
+
+W
+
+W
+
+–
+
+–
+
 –
 
 R
 
 –
 
-R
-
-R
-
 –
 
 –
 
-R
-
 –
+
+19
+
+A
+
+455.61
+
+Protection de la nature et du paysage
+
+Collaborateur de
+l’animalerie
+
+Directeur du domaine d’expérimentation
+animale
+
+Directeur de
+l’expérience
+
+Expérimentateur
+
+Personne chargée
+de la protection
+des animaux
+
+Collaborateurs
+cantonaux
+
+Membre de la
+commission Exp.an.
 
 Collaborateurs de
 l’OVF
 
-–
-
-W
-
-W
-
-R
-
-–
-
-–
-
-–
-
-–
-
-–
-
-455.61
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
 Administrateur
 
-L’animalerie ou l’institut établit une fiche technique.
+Provenance
+des données
+Responsable de
+l’animalerie
 
-5.9.1
+Objet
 
-20
+5.8.2
 
-Fiche technique relative aux lignées génétiquement modifiées et aux souches présentant un phénotype invalidant (art. 10, al. 1, let. b)
-A, INST
+L’animalerie transmet le rapport à l’autorité cantonale
+(y compris les annexes).
 
-W
-
-R
-
-W
-
-R
-
-W
-
-–
-
-–
+A
 
 W
 
@@ -2626,105 +2649,20 @@ W
 
 –
 
-R
-
-R
+–
 
 –
 
-R
-
 –
 
-R
+5.8.3
 
-–
+Le rapport est parvenu à l’autorité cantonale
+(y compris annexes).
 
-W
+A
 
 R
-
-–
-
-R
-
-–
-
-R
-
-R
-
-–
-
-W
-
-W
-
-R
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-5.9
-
-OVF
-
-–
-
-–
-
-R
-
-–
-
-–
-
-R
-
-–
-
-Le C-OVF apporte des corrections à la statistique.
-
-–
-
-–
-
-–
-
-W
-
-W
-
-R
-
-–
-
-5.8.9
-
-OVF
 
 R
 
@@ -2736,9 +2674,7 @@ R
 
 R
 
-–
-
-Notes de travail du C-OVF.
+R
 
 R
 
@@ -2746,16 +2682,24 @@ R
 
 –
 
-–
+5.8.4
 
-–
-
-–
-
-5.8.8
+Notes de travail du CC.
 
 VC
 
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
 W
 
 –
@@ -2764,16 +2708,53 @@ W
 
 –
 
+5.8.5
+
+Questions posées par l’autorité cantonale.
+
+VC
+
 –
 
-L’autorité cantonale valide et éventuellement corrige le
-rapport.
+–
+
+–
+
+–
+
+–
+
+–
 
 W
 
 –
 
 –
+
+–
+
+5.8.6
+
+L’animalerie apporte des corrections.
+
+A
+
+W
+
+W
+
+–
+
+–
+
+–
+
+R
+
+R
+
+R
 
 –
 
@@ -2781,145 +2762,189 @@ W
 
 5.8.7
 
-A
+L’autorité cantonale valide et éventuellement corrige le
+rapport.
+
+VC
+
+R
+
+R
+
+–
 
 –
 
 –
 
 R
-
-–
-
-L’animalerie apporte des corrections.
-
-–
-
-–
-
-R
-
-–
-
-5.8.6
-
-VC
-
-VC
-
-A
 
 W
 
-Questions posées par l’autorité cantonale.
+R
+
+R
+
+–
+
+5.8.8
+
+Notes de travail du C-OVF.
+
+OVF
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+–
+
+5.8.9
+
+Le C-OVF apporte des corrections à la statistique.
+
+OVF
+
+R
+
+R
+
+–
+
+–
+
+–
+
+R
+
+R
+
+R
+
+W
+
+–
+
+5.9
+
+Fiche technique relative aux lignées génétiquement modifiées et aux souches présentant un phénotype invalidant (art. 10, al. 1, let. b)
+
+5.9.1
+
+L’animalerie ou l’institut établit une fiche technique.
+
+20
+
+A, INST
+
+W
+
+W
+
+W
+
+W
+
+–
+
+R
+
+–
+
+–
+
+–
+
+–
 
 455.61
 
-5.8.5
-
-Responsable de
-l’animalerie
-
-Notes de travail du CC.
+Système informatique de gestion des expériences sur animaux
 
 Collaborateur de
 l’animalerie
 
-5.8.4
-
 Directeur du domaine d’expérimentation
 animale
-
-Le rapport est parvenu à l’autorité cantonale
-(y compris annexes).
 
 Directeur de
 l’expérience
 
-5.8.3
-
 Expérimentateur
-
-A
 
 Personne chargée
 de la protection
 des animaux
 
-L’animalerie transmet le rapport à l’autorité cantonale
-(y compris les annexes).
-
 Collaborateurs
 cantonaux
-
-5.8.2
 
 Membre de la
 commission Exp.an.
 
-Provenance
-des données
-
 Collaborateurs de
 l’OVF
 
-Objet
-
-Protection de la nature et du paysage
-
 Administrateur
 
-VC, OVF
-VC, OVF
-OVF
-SYSTEME
-SYSTEME
-SYSTEME
+Provenance
+des données
+Responsable de
+l’animalerie
 
-5.10.3 Informations sur les réglages du système.
-
-5.10.4 Gestion des adresses (animaleries, fournisseurs, etc.).
-
-5.10.5 Gestion des espèces, des lignées et des souches animales.
-
-5.10.6 Messages d’erreurs (Event Log).
-
-5.10.7 Données de l’historique.
-
-5.10.8 Réglages des paramètres.
-
-21
-
-VC
-
-5.10.2 Données sur les heures de travail consacrées à un dossier et
-sur les heures à facturer.
-
-Divers (art. 10, al. 1, let. c et d)
-
-5.10
-OVF,
-SYSTEME
+Objet
 
 A
 
-L’animalerie ou l’institut transmet une copie de la fiche
-technique avec la demande, le rapport ou la notification.
+W
 
-5.9.2
+R
+
+W
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+–
 
 5.10.1 Compilations de données statistiques, interrogations
 préparées.
 
-Provenance
-des données
+OVF,
+SYSTEME
 
-Objet
+–
 
-Système informatique de gestion des expériences sur animaux
+–
 
-Responsable de
-l’animalerie
+–
+
+–
+
+–
 
 –
 
@@ -2929,7 +2954,18 @@ R
 
 R
 
-R
+W
+
+5.10.2 Données sur les heures de travail consacrées à un dossier et
+sur les heures à facturer.
+
+VC
+
+–
+
+–
+
+–
 
 –
 
@@ -2938,322 +2974,283 @@ R
 –
 
 W
+
+W
+
+–
+
+–
+
+5.10.3 Informations sur les réglages du système.
+
+VC, OVF
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+W
+
+5.10.4 Gestion des adresses (animaleries, fournisseurs, etc.).
+
+VC, OVF
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+W
+
+R
+
+W
+
+–
+
+5.10.5 Gestion des espèces, des lignées et des souches animales.
+
+OVF
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+W
+
+–
+
+5.10.6 Messages d’erreurs (Event Log).
+
+SYSTEME
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+R
+
+5.10.7 Données de l’historique.
+
+SYSTEME
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+R
+
+–
+
+5.10.8 Réglages des paramètres.
+
+SYSTEME
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+5.9.2
+
+L’animalerie ou l’institut transmet une copie de la fiche
+technique avec la demande, le rapport ou la notification.
+
+5.10
+
+Divers (art. 10, al. 1, let. c et d)
+
+21
+
+455.61
+
+Objet
+
+Provenance
+des données
+Responsable de
+l’animalerie
 
 Collaborateur de
 l’animalerie
 
-–
-
-R
-
-–
-
-R
-
-R
-
-–
-
-–
-
-–
-
-R
-
 Directeur du domaine d’expérimentation
 animale
-
-–
-
-R
-
-–
-
-R
-
-R
-
-–
-
-–
-
-–
-
-W
 
 Directeur de
 l’expérience
 
-–
-
-R
-
-–
-
-R
-
-R
-
-–
-
-–
-
-–
-
-R
-
 Expérimentateur
-
-–
-
-R
-
-–
-
-R
-
-R
-
-–
-
-–
-
-–
-
-R
 
 Personne chargée
 de la protection
 des animaux
 
-–
-
-R
-
-–
-
-R
-
-R
-
-–
-
-–
-
-–
-
-R
-
 Collaborateurs
 cantonaux
-
-–
-
-R
-
-–
-
-R
-
-W
-
-–
-
-W
-
-R
-
-R
 
 Membre de la
 commission Exp.an.
 
-–
-
-R
-
-–
-
-R
-
-R
-
-–
-
-W
-
-–
-
-R
-
 Collaborateurs de
 l’OVF
 
-–
-
-R
-
-–
-
-W
-
-W
-
-W
-
-–
-
-R
-
-R
-
-455.61
-
-W
-
-–
-
-R
-
-–
-
-–
-
-W
-
-–
-
-W
-
-–
-
 Administrateur
-
-SYSTEME
-SYSTEME
-TOUS
-INST, VC,
-OVF
-
-5.10.9 Mise à jour des textes explicatifs et des messages d’erreurs.
-
-5.10.10 Mise à jour des versions linguistiques.
-
-5.10.11 Interrogation de la banque de données.
-
-5.10.12 Listes de références.
-
-22
-
-Provenance
-des données
-
-Objet
 
 Protection de la nature et du paysage
 
-Responsable de
-l’animalerie
+5.10.9 Mise à jour des textes explicatifs et des messages d’erreurs.
+
+SYSTEME
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+5.10.10 Mise à jour des versions linguistiques.
+
+SYSTEME
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+W
+
+5.10.11 Interrogation de la banque de données.
+
+TOUS
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
 
 R
 
-–
+5.10.12 Listes de références.
 
-–
-
-–
-
-Collaborateur de
-l’animalerie
+INST, VC,
+OVF
 
 R
-
-–
-
-–
-
-–
-
-Directeur du domaine d’expérimentation
-animale
-
-W
-
-–
-
-–
-
-–
-
-Directeur de
-l’expérience
-
-W
-
-–
-
-–
-
-–
-
-Expérimentateur
-
-W
-
-–
-
-–
-
-–
-
-Personne chargée
-de la protection
-des animaux
-
-W
-
-–
-
-–
-
-–
-
-Collaborateurs
-cantonaux
-
-W
-
-–
-
-–
-
-–
-
-Membre de la
-commission Exp.an.
-
-R
-
-–
-
-–
-
-–
-
-Collaborateurs de
-l’OVF
-
-W
-
-–
-
-–
-
-–
-
-455.61
-
-–
 
 R
 
@@ -3261,7 +3258,19 @@ W
 
 W
 
-Administrateur
+W
+
+W
+
+W
+
+R
+
+W
+
+–
+
+22
 
 Système informatique de gestion des expériences sur animaux
 
