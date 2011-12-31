@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "784.311"
 title: "Verordnung über den Einsatz sowie das Stationieren und Anlegen von Schiffen"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/82707/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/82712/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16764"
 format: "pdf-layout"
 ---
@@ -15,7 +15,7 @@ format: "pdf-layout"
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf § 2 Buchstaben a und c der kantonalen Vollzugsverordnung zum Bundesgesetz über die Binnenschiffahrt,[^2]
+gestützt auf § 2 Abs. 2 Bst. a und c des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt vom 25. Oktober 1979,[^2]
 
 beschliesst:
 
@@ -25,13 +25,13 @@ beschliesst:
 
 <sup>2</sup> Vorbehalten bleiben die ergänzenden und abweichenden Bestimmungen der interkantonalen Vereinbarungen.
 
-###### § 2 2. Anlagen für die Schiffahrt – a) Stationierungsplätze
+###### § 2[^3] 2. Anlagen für die Schiffahrt – a) Stationierungsplätze
 
 Als Stationierungsplätze, die dem dauernden Einstellen von Schiffen dienen, können bewilligt werden:
 
 - a) Bootshäfen, Bootssteganlagen und am See gelegene Bootshäuser;
 - b) Bojenfelder und Bojen;
-- c) Trockenplätze auf Ufergrundstücken.
+- c) Trockenplätze auf Ufer- sowie ufernahen Grundstücken.
 
 ###### § 3 b) Anlegeplätze
 
@@ -47,13 +47,13 @@ Als Wasserungsstellen, die dem Einbringen von Schiffen in ein Gewässer dienen, 
 
 <sup>2</sup> Für die auf den schiffbaren Gewässern eingesetzten immatrikulationsbedürftigen Schiffe ist ein bewilligter Stationierungsplatz im Sinne dieser Verordnung nachzuweisen.
 
-###### § 6 4. Ausnahme
+###### § 6[^4] 4. Ausnahme
 
-<sup>1</sup> Für die Immatrikulation eines Schiffes ist kein bewilligter Stationierungsplatz erforderlich, wenn das Schiff kürzer als 4,5 m ist und weniger als 100 kg Leergewicht aufweist, sofern der Nachweis erbracht ist, dass es nach jedem Gebrauch aus dem Wasser genommen und an einem geeigneten Ort (Garage, Unterstand, privatem Platz usw.) abgestellt wird. Die Anforderungen des § 8 gelten sinngemäss auch für diese Abstellplätze.
+<sup>1</sup> Für die Immatrikulation eines Schiffes ist kein bewilligter Stationierungsplatz erforderlich, sofern der Nachweis erbracht ist, dass es nach jedem Gebrauch aus dem Wasser genommen und an einem geeigneten Ort (Garage, Unterstand, privater Platz usw.) abgestellt wird. Die Anforderungen des § 8 gelten sinngemäss auch für diese Abstellplätze.
 
 <sup>2</sup> Das Schiffsinspektorat überprüft den Nachweis des Abstellplatzes anlässlich des Immatrikulationsverfahrens.
 
-###### § 7[^3] 5. Bewilligungsverfahren
+###### § 7[^5] 5. Bewilligungsverfahren
 
 Das Errichten oder Ändern von Anlagen für die Schifffahrt erfordert eine Stellungnahme des kantonalen Schiffsinspektorats. Im Übrigen richtet sich das Baubewilligungsverfahren nach den Bestimmungen der Planungs- und Baugesetzgebung.
 
@@ -81,7 +81,7 @@ Die bewilligten Anlagen für die Schiffahrt werden mit einem numerierten Schild 
 
 Die Befestigungsanlagen müssen bei jedem Pegelstand über die Wasserlinie hinausragen. Ausnahmen kann das kantonale Schiffsinspektorat bewilligen.
 
-###### § 13[^4] 11. Beseitigung der Anlagen
+###### § 13[^6] 11. Beseitigung der Anlagen
 
 Das Baudepartement beseitigt unbenützte, unbewilligte oder gegen die Auflagen verstossende Anlagen für die Schiffahrt nach vergeblicher Mahnung auf Kosten der Inhaber.
 
@@ -91,7 +91,7 @@ Das Baudepartement beseitigt unbenützte, unbewilligte oder gegen die Auflagen v
 
 <sup>2</sup> Es lässt nach Bedarf die Anlagen für die Schiffahrt kontrollieren.
 
-###### § 15[^5] 13. Oberaufsicht
+###### § 15[^7] 13. Oberaufsicht
 
 Dem Baudepartement steht die Oberaufsicht über alle Anlagen der Schiffahrt zu.
 
@@ -101,20 +101,22 @@ Die Anlagen für die Schiffahrt sind gebührenpflichtig. Das Schiffsinspektorat 
 
 ###### § 17 15. Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Verordnung wird der Regierungsratsbeschluss über das Stationieren von Schiffen vom 4. Juni 1973[^6] aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung wird der Regierungsratsbeschluss über das Stationieren von Schiffen vom 4. Juni 1973[^8] aufgehoben.
 
 ###### § 18 16. Inkraftsetzung
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt auf den 1. Januar 1980 in Kraft.[^7]
+<sup>2</sup> Sie tritt auf den 1. Januar 1980 in Kraft.[^9]
 
 <sup>3</sup> Bisher vom Regierungsrat oder vom Polizeidepartement erteilte Bewilligungen behalten ihre Geltung im Rahmen dieser Verordnung.
 
-[^1]: GS 17-199 mit Änderung vom 17. Juni 2008 (GS 22-22ai) und vom 18. Juni 2008 (GS 22-19k).
+[^1]: GS 17-199 mit Änderung vom 17. Juni 2008 (GS 22-22ai), vom 18. Juni 2008 (GS 22-19k) und vom 13. Dezember 2011 (GS 23-22).
 [^2]: SRSZ 784.210.
-[^3]: Fassung vom 18. Juni 2008; Abs. 2 aufgehoben.
-[^4]: Fassung vom 17. Juni 2008.
-[^5]: Fassung vom 17. Juni 2008.
-[^6]: GS 16-283.
-[^7]: Änderungen vom 17. und 18. Juni 2008 sind am 1. Juli 2008 (Abl 2008 1323, 1339) in Kraft getreten.
+[^3]: Abs. 1 Bst. c in der Fassung vom 13. Dezember 2011.
+[^4]: Abs. 1 in der Fassung vom 13. Dezember 2011.
+[^5]: Fassung vom 18. Juni 2008; Abs. 2 aufgehoben.
+[^6]: Fassung vom 17. Juni 2008.
+[^7]: Fassung vom 17. Juni 2008.
+[^8]: GS 16-283.
+[^9]: Änderungen vom 17. und 18. Juni 2008 sind am 1. Juli 2008 (Abl 2008 1323, 1339) und vom 13. Dezember 2011 am 1. Januar 2012 (Abl 2011 2677) in Kraft getreten.
