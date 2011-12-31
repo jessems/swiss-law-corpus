@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.1"
 title: "Gesetz über den Finanz- und Lastenausgleich"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/110806/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/110824/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20662"
 format: "pdf"
 ---
@@ -30,7 +30,8 @@ Dieses Gesetz orientiert sich bei der Regelung des Finanz- und Lastenausgleichs 
 Grundsätzen:
 a
 
-effiziente Aufgabenteilung zwischen Kanton und Gemeinden,
+effiziente und bürgernahe Aufgabenteilung zwischen Kanton und Gemeinden, [Fassung vom 1. 2.
+2011]
 
 b
 
@@ -56,11 +57,10 @@ Art. 3
 Geltungsbereich
 Dieses Gesetz regelt für den Kanton, die Einwohnergemeinden und die gemischten Gemeinden den
 Finanzausgleich, die Massnahmen für besonders belastete Gemeinden sowie den Lastenausgleich.
-Art. 4
+Art. 4 [Fassung vom 1. 2. 2011]
 Erfolgskontrolle
-Der Regierungsrat überprüft spätestens nach Ablauf von vier Vollzugsjahren die Erfahrungen und
-Auswirkungen dieses Gesetzes. Er legt dem Grossen Rat anschliessend einen Bericht oder eine Vorlage
-zur Änderung dieses Gesetzes vor.
+Der Regierungsrat überprüft mindestens alle vier Jahre die Auswirkungen dieses Gesetzes und legt dem
+Grossen Rat anschliessend einen Bericht oder eine Vorlage zur Änderung dieses Gesetzes vor.
 II. Finanzausgleich
 1. Grundlagen
 Art. 5
@@ -70,8 +70,8 @@ Zielsetzung und Instrumente
 3 Instrumente zum jährlichen Vollzug des Finanzausgleichs sind der Disparitätenabbau und die
 
 Mindestausstattung.
-
 Art. 6
+
 Berechnungsgrundlagen
 Grundlagen für die Berechnung des Finanzausgleichs sind die Wohnbevölkerung der Gemeinde, die
 Gemeindesteueranlage und ihr harmonisierter Steuerertrag.
@@ -84,19 +84,22 @@ Harmonisierter Steuerertrag
 1 Der harmonisierte Steuerertrag ist die Summe des harmonisierten ordentlichen Steuerertrages und der
 
 harmonisierten Liegenschaftssteuer der Gemeinde.
-2 Der harmonisierte ordentliche Steuerertrag wird ermittelt, indem der Gesamtertrag der ordentlichen
+2 Der harmonisierte ordentliche Steuerertrag wird ermittelt, indem der Gesamtsteuerertrag der
 
-Gemeindesteuern durch die Steueranlage der Gemeinde geteilt und mit dem Harmonisierungsfaktor von
-2,4 multipliziert wird. Vorbehalten bleibt Artikel 14.
-3 Die harmonisierte Liegenschaftssteuer wird ermittelt, indem die Summe der amtlichen Werte der
+ordentlichen Gemeindesteuern durch die Steueranlage der Gemeinde geteilt und mit dem
+Harmonisierungsfaktor multipliziert wird. Vorbehalten bleibt Artikel 14. [Fassung vom 1. 2. 2011]
+3 Der Harmonisierungsfaktor basiert auf dem gewogenen Mittel der Steueranlagen aller Gemeinden und
 
-Gemeinde mit einem einheitlichen Steuersatz multipliziert wird. Dieser beträgt bei Liegenschaften, die dem
-einfachen Steuersatz unterliegen, ein Promille, bei Liegenschaften mit dem doppelten Steuersatz zwei
-Promille.
-4 Der harmonisierte Steuerertragsindex (HEI) wird berechnet, indem das Hundertfache des
+wird durch den Regierungsrat festgelegt. [Fassung vom 1. 2. 2011]
+4 Die harmonisierte Liegenschaftssteuer wird ermittelt, indem die Summe der amtlichen Werte der
+
+Liegenschaften in der Gemeinde, welche der Liegenschaftssteuer unterliegen, mit einem harmonisierten
+Steuersatz multipliziert wird. Dieser basiert auf dem gewogenen Mittel der Steuersätze aller Gemeinden
+und wird durch den Regierungsrat festgelegt. [Fassung vom 1. 2. 2011]
+5 Der harmonisierte Steuerertragsindex (HEI) wird berechnet, indem das Hundertfache des
 
 harmonisierten Steuerertrages pro Kopf der Gemeinde durch das Mittel des harmonisierten Steuerertrages
-pro Kopf aller Gemeinden geteilt wird.
+pro Kopf aller Gemeinden geteilt wird. [Entspricht dem bisherigen Absatz 4]
 Art. 9
 Berechnungsperiode
 Massgebend für die Ermittlung der Berechnungsgrundlagen des Finanzausgleichs ist der Durchschnitt der
@@ -109,9 +112,10 @@ durch die Gemeinden finanziert.
 2 Gemeinden mit einem HEI grösser als 100 erbringen eine Ausgleichsleistung, Gemeinden mit einem
 
 HEI kleiner als 100 erhalten einen Zuschuss.
-3 Der Disparitätenabbau reduziert die Differenz des HEI einer Gemeinde zum HEI von 100 um 20 bis 30
+3 Der Disparitätenabbau reduziert die Differenz des HEI einer Gemeinde zum HEI von 100 um 37 bis 42
 
-Prozent. Der Regierungsrat legt den für den Vollzug massgebenden Prozentsatz fest.
+Prozent [Fassung vom 1. 2. 2011] . Der Regierungsrat legt den für den Vollzug massgebenden Prozentsatz
+fest.
 4 Der Disparitätenabbau wird nach der im Anhang wiedergegebenen Formel A berechnet.
 
 3. Mindestausstattung
@@ -125,17 +129,7 @@ Kanton finanziert.
 HEI unter einer bestimmten Mindesthöhe aufweisen. Der Regierungsrat legt die für den Vollzug
 massgebende Mindesthöhe des HEI in der Bandbreite von 75 bis 90 fest. Die Mindestausstattung gleicht
 die Differenz des HEI einer Gemeinde zur festgelegten Mindesthöhe aus.
-3 Gemeinden mit einer Steueranlage unter dem gewogenen Mittel aller Gemeinden haben keinen
-
-Anspruch auf eine Mindestausstattung.
-4 Das gewogene Mittel der Steueranlage aller Gemeinden wird ermittelt, indem die Summe des
-
-ordentlichen Steuerertrages und der Liegenschaftssteuer sämtlicher Gemeinden durch die Summe der
-
-absoluten Steuerkraft sämtlicher Gemeinden geteilt wird.
-5 Die absolute Steuerkraft wird ermittelt, indem der Gesamtertrag der ordentlichen Gemeindesteuern und
-
-der Liegenschaftssteuer durch die Steueranlage der Gemeinde geteilt wird.
+3 bis 5 ... [Aufgehoben am 1. 2. 2011]
 6 Die Mindestausstattung wird nach der im Anhang wiedergegebenen Formel B berechnet.
 
 III. Massnahmen für besonders belastete Gemeinden
@@ -144,7 +138,7 @@ Art. 12
 1 Besonders belasteten Gemeinden wird der hohe, strukturell bedingte finanzielle Aufwand mit
 
 zusätzlichen Massnahmen abgegolten.
-2 Hierzu werden die folgenden Instrumente eingesetzt:
+2 Zu diesem Zweck werden die folgenden Instrumente eingesetzt: [Fassung vom 1. 2. 2011]
 
 a
 
@@ -158,7 +152,12 @@ Zuschuss (Art. 15),
 
 c
 
-Zuschüsse an Gemeinden mit einer hohen Gesamtsteueranlage (Art. 18).
+Zuschüsse an Gemeinden mit übermässigen geografisch-topografischen Lasten (Art. 18),
+[Fassung vom 1. 2. 2011]
+
+d
+
+Zuschüsse an Gemeinden mit soziodemografischen Lasten (Art. 21a). [Eingefügt am 1. 2. 2011]
 
 2. Gemeinden mit Zentrumsfunktionen
 Art. 13
@@ -172,17 +171,17 @@ berücksichtigt er den Zentrumsnutzen, die Standortvorteile und die Eigenfinanzi
 3 Der Regierungsrat legt kantonal letztinstanzlich [Fassung vom 10. 4. 2008] fest, welcher Anteil der
 
 erfassten Zentrumslasten für den Vollzug dieses Gesetzes massgebend ist.
-Art. 14
+Art. 14 [Fassung vom 1. 2. 2011]
 Berücksichtigung der Zentrumslasten bei der Berechnung des Finanzausgleichs
-Bei der Berechnung des harmonisierten ordentlichen Steuerertrages gemäss Artikel 8 Absatz 2 werden
-die massgebenden Zentrumslasten der Gemeinden mit Zentrumsfunktionen vom Gesamtertrag der
-ordentlichen Gemeindesteuern abgezogen.
+Bei der Berechnung des harmonisierten ordentlichen Steuerertrags gemäss Artikel 8 Absatz 2 werden die
+nach Abzug der pauschalen Abgeltung (Art. 15) verbleibenden Zentrumslasten der Gemeinden mit
+Zentrumsfunktionen vom Gesamtertrag der ordentlichen Gemeindesteuern abgezogen.
 Art. 15
 Pauschale Abgeltung
-1 Die Gemeinden Bern, Biel und Thun erhalten zur teilweisen Abgeltung ihrer überdurchschnittlich hohen
+1 Die Gemeinden Bern, Biel und Thun erhalten einen jährlichen Zuschuss zur teilweisen Abgeltung ihrer
 
-Zentrumslasten in den Aufgabenbereichen privater Verkehr, öffentliche Sicherheit, Gästeinfrastruktur,
-Sport und soziale Sicherheit einen jährlichen Zuschuss.
+überdurchschnittlich hohen Zentrumslasten in den Aufgabenbereichen privater Verkehr, öffentliche
+Sicherheit, Gästeinfrastruktur, Sport, soziale Sicherheit und Kultur. [Fassung vom 1. 2. 2011]
 2 Die Gemeinden Bern, Biel und Thun planen in den Aufgabenbereichen gemäss Absatz 1 Wirkungen,
 
 Leistungen, Aufwendungen und Erträge und vergleichen die Ergebnisse mit den Planwerten. Sie erstatten
@@ -190,33 +189,22 @@ dem Regierungsrat darüber jährlich Bericht.
 3 Der Regierungsrat setzt den Zuschuss kantonal letztinstanzlich [Fassung vom 10. 4. 2008] fest. Er kann
 
 dabei die Zentrumslasten der einzelnen Gemeinden mit Zentrumsfunktionen unterschiedlich gewichten.
-Art. 16
+Art. 16 [Fassung vom 1. 2. 2011]
 Finanzierung der pauschalen Abgeltung
-1 Die pauschale Abgeltung an die Gemeinden Bern, Biel und Thun wird finanziert durch
-
-a
-
-den Kanton zu drei Vierteln;
-
-b
-
-die Gemeinden der jeweiligen Agglomerationen zu einem Viertel.
-
-2 Zur Finanzierung nicht beigezogen werden die Gemeinden mit Zentrumsfunktionen gemäss Artikel 13
-
-Absatz 1.
+Die pauschale Abgeltung an die Gemeinden Bern, Biel und Thun wird durch den Kanton finanziert.
 Art. 17
-Berechnungsgrundlage
-1 Grundlage für die Berechnung der Ausgleichsleistungen gemäss Artikel 16 ist der durchschnittliche
+... [Aufgehoben am 1. 2. 2011]
+3. Gemeinden mit übermässigen geografisch-topografischen Lasten [Titel Fassung vom 1. 2. 2011]
+Art. 18 [Fassung vom 1. 2. 2011]
 
-harmonisierte Steuerertrag der drei dem Vollzugsjahr vorangegangenen Jahre.
-2 Die Ausgleichsleistungen werden nach den im Anhang wiedergegebenen Formeln C bis E berechnet.
-
-3. Gemeinden mit hoher Gesamtsteueranlage
-Art. 18
 Anspruchsvoraussetzung
-Gemeinden, deren Index der Gesamtsteueranlage auf Grund strukturell bedingter Aufwendungen eine
-bestimmte Mindesthöhe übersteigt, erhalten jährlich einen Zuschuss.
+1 Gemeinden, die aufgrund ihrer geografisch-topografischen Situation übermässig belastet sind, erhalten
+
+jährlich einen Zuschuss.
+2 Der Regierungsrat bestimmt die massgebenden Kriterien für die Berechnung des Zuschusses durch
+
+Verordnung. Massgebende Kriterien können namentlich disperse Siedlungsstrukturen und eine geringe
+Bevölkerungsdichte sein.
 Art. 19
 Finanzierungsgrundsätze
 1 Der Zuschuss wird durch den Kanton finanziert. Auf einen Zuschuss in bestimmter Höhe besteht kein
@@ -225,46 +213,45 @@ Rechtsanspruch.
 2 Der Zuschuss wird ohne Zweckbindung ausgerichtet.
 
 Art. 20
-Gesamtsteueranlage
-1 Die Gesamtsteueranlage der Gemeinde wird ermittelt, indem der Gesamtertrag der ordentlichen
-
-Gemeindesteuern, der Liegenschaftssteuer und der übrigen öffentlichen Abgaben durch die absolute
-Steuerkraft geteilt wird.
-2 Der Index der Gesamtsteueranlage wird errechnet, indem das Hundertfache der Gesamtsteueranlage
-
-der Gemeinde durch das Mittel der Gesamtsteueranlage aller Gemeinden geteilt wird.
-3 Das Mittel der Gesamtsteueranlage aller Gemeinden wird ermittelt, indem die Summe des Ertrages der
-
-ordentlichen Gemeindesteuern, der Liegenschaftssteuer und der übrigen öffentlichen Abgaben sämtlicher
-Gemeinden durch die Summe der absoluten Steuerkraft sämtlicher Gemeinden geteilt wird.
-4 Massgebend für die Ermittlung der Berechnungsgrundlagen ist der Durchschnitt der drei dem
-
-Vollzugsjahr vorangegangenen Jahre.
-Art. 21
+... [Aufgehoben am 1. 2. 2011]
+Art. 21 [Fassung vom 1. 2. 2011]
 Delegation
-Der Regierungsrat bestimmt
-a
+Der Regierungsrat bestimmt die jährlich für die Gewährung der Zuschüsse zur Verfügung stehenden
+Mittel im Umfang von 30 bis 50 Millionen Franken im Rahmen des Voranschlags.
+4. Gemeinden mit soziodemografischen Lasten [Eingefügt am 1. 2. 2011]
+Art. 21a [Eingefügt am 1. 2. 2011]
+Anspruchsvoraussetzung
+1 Gemeinden, die aufgrund ihrer soziodemografischen Situation belastet sind, erhalten jährlich einen
 
-die massgebende Mindesthöhe der Gesamtsteueranlage innerhalb einer Bandbreite von 105 bis
-115 Indexpunkten,
+Zuschuss.
+2 Der Regierungsrat bestimmt die massgebenden Kriterien für die Berechnung des Zuschusses durch
 
-b
+Verordnung. Massgebende Kriterien können namentlich hohe Anteile an Ausländerinnen und Ausländern
+sowie an Bezügerinnen und Bezügern von Ergänzungsleistungen sein.
+Art. 21b [Eingefügt am 1. 2. 2011]
+Finanzierungsgrundsätze
+1 Der Zuschuss wird durch den Kanton finanziert.
+2 Der Regierungsrat bestimmt die jährlich für die Gewährung der Zuschüsse zur Verfügung stehenden
 
-die jährlich für die Gewährung der Zuschüsse zur Verfügung stehenden Mittel im Rahmen des
-Voranschlages.
+Mittel im Rahmen des Voranschlags. Die Summe der Zuschüsse entspricht in der Regel den Lasten,
+welche die Gemeinden als Selbstbehalt bei der Finanzierung der Sozialhilfe zu tragen haben.
+3 Auf einen Zuschuss in bestimmter Höhe besteht kein Rechtsanspruch.
+4 Der Zuschuss wird ohne Zweckbindung ausgerichtet.
 
 IV. Lastenausgleich
-Art. 22
+Art. 22 [Fassung vom 1. 2. 2011]
 Anwendungsbereich
-Die Aufgabenbereiche Lehrergehälter, Sozialhilfe [Fassung vom 25. 6. 2003] , Sozialversicherungen AHV,
-IV und EL sowie öffentlicher Verkehr werden durch den Kanton und die Gemeinden gemeinsam in der
-Form eines Lastenausgleichs finanziert. Dieser wird jährlich vollzogen.
+Die Aufgabenbereiche Lehrergehälter, Sozialhilfe, Ergänzungsleistungen, öffentlicher Verkehr,
+Familienzulagen für Nichterwerbstätige und die Lastenverschiebungen aufgrund einer neuen
+Aufgabenteilung werden durch Kanton und Gemeinden in Form eines Lastenausgleichs finanziert. Dieser
+wird jährlich vollzogen.
 Art. 23
 Grundlagen
 1 Grundlage für die Berechnung des Lastenausgleichs ist das dem Vollzugsjahr vorangegangene Jahr.
 2 Massgebend ist die mittlere Wohnbevölkerung nach dem zivilrechtlichen Wohnsitzprinzip gemäss dem
 
 Einwohnerregister der Gemeinden.
+
 3 Die zuständige Stelle der Finanzdirektion berechnet sämtliche Gemeindeanteile des Lastenausgleichs
 
 oder erlässt gegenüber den zuständigen Stellen der anderen Direktionen die dafür notwendigen
@@ -331,8 +318,33 @@ Gemeinden zu einem Drittel.
 zu einem Drittel die Wohnbevölkerung.
 3 Die Gemeindeanteile werden nach der im Anhang wiedergegebenen Formel L berechnet.
 
-V. Entharmonisierungsverbot
+Art. 29a [Eingefügt am 1. 2. 2011]
 
+Familienzulagen für Nichterwerbstätige
+1 Die für den Lastenausgleich massgebenden Aufwendungen für die Zulagenordnung für
+
+Nichterwerbstätige gemäss Gesetz vom 11. Juni 2008 über die Familienzulagen (KFamZG) [BSG 832.71]
+werden zu 50 Prozent vom Kanton und zu 50 Prozent durch die Gesamtheit der Gemeinden finanziert.
+2 Massgebend für die Bestimmung der Gemeindeanteile ist die Wohnbevölkerung.
+3 Die Gemeindeanteile werden nach der im Anhang wiedergegebenen Formel M berechnet.
+
+Art. 29b [Eingefügt am 1. 2. 2011]
+Lastenverschiebungen aufgrund einer neuen Aufgabenteilung
+1 Lastenverschiebungen aufgrund einer neuen Aufgabenteilung zwischen Kanton und Gemeinden werden
+
+in Form eines Lastenausgleichs gegenseitig verrechnet. Ein Saldo zu Gunsten des Kantons wird durch
+Gemeindeanteile ausgeglichen. Ein Saldo zu Gunsten der Gemeinden wird durch Zuschüsse des Kantons
+ausgeglichen.
+2 Massgebend für die Bestimmung der Gemeindeanteile bzw. der Zuschüsse gemäss Absatz 1 ist die
+
+Wohnbevölkerung.
+3 Die Gemeindeanteile bzw. Zuschüsse werden nach der im Anhang wiedergegebenen Formel N
+
+berechnet.
+4 Der Regierungsrat kann die massgebende Summe der Gemeinden gemäss Absatz 1 periodisch an die
+
+teuerungsbedingte Kostenentwicklung anpassen.
+V. Entharmonisierungsverbot
 Art. 30
 In folgenden Fällen darf das Kriterium der Steuerkraft in Erlassen, Reglementen, Vereinbarungen sowie
 im Vollzug nicht berücksichtigt werden:
@@ -363,28 +375,32 @@ die massgebende Mindesthöhe des HEI bei der Mindestausstattung (Art. 11 Abs. 2)
 
 c
 
-die Festlegung der Zentrumslasten (Art. 13) und der pauschalen Abgeltung (Art. 15),
+... [Aufgehoben am 1. 2. 2011]
 
 d
 
-die massgebende Mindesthöhe der Gesamtsteueranlage beim Zuschuss für strukturell
-benachteiligte Gemeinden (Art. 21 Bst. a),
+... [Aufgehoben am 1. 2. 2011]
 
 e
 
-Erlass und bedeutende Änderungen von Verordnungen zu diesem Gesetz.
+die Anpassung der massgebenden Summe für Lastenverschiebungen aufgrund einer neuen
+Aufgabenteilung (Art. 29b Abs. 4), [Fassung vom 1. 2. 2011]
+
+f
+
+Erlass und bedeutende Änderungen von Verordnungen zu diesem Gesetz. [Entspricht dem
+bisherigen Buchstaben e]
 
 3 Bei der Festlegung der Zentrumslasten (Art. 13) und der pauschalen Abgeltung (Art. 15) hört der
 
-Regierungsrat auch die Gemeinden mit Zentrumsfunktionen sowie die zur Mitfinanzierung der
-Zentrumslasten beigezogenen Gemeinden an. Der Regierungsrat unterstützt die partnerschaftliche
-Zusammenarbeit von Bern, Biel und Thun mit den jeweiligen mitfinanzierenden Gemeinden.
+Regierungsrat auch die Gemeinden mit Zentrumsfunktionen an. [Fassung vom 1. 2. 2011]
 Art. 32
 Auskunfts- und Mitwirkungspflicht
 1 Die Gemeinden sind verpflichtet, den zuständigen kantonalen Stellen sämtliche für den Vollzug dieses
 
 Gesetzes notwendigen Auskünfte zu erteilen, alle erforderlichen Daten und Unterlagen zur Verfügung zu
 stellen und bei der Überprüfung der Berechnungsgrundlagen mitzuwirken.
+
 2 Die zuständigen kantonalen Stellen können zur Überprüfung der Daten Kontrollen in den Gemeinden
 
 durchführen und gegebenenfalls Ausgleichsleistungen, Zuschüsse oder Gemeindeanteile beim
@@ -405,37 +421,51 @@ notwendigen Daten und Unterlagen zur Verfügung zu stellen.
 Art. 34
 Ausgleich bei Zusammenlegung von Gemeinden
 Der Regierungsrat gleicht Gemeinden, welche durch eine Zusammenlegung bei der Mindestausstattung
-oder beim Zuschuss für Gemeinden mit hoher Gesamtsteueranlage finanzielle Einbussen erleiden, die
-Differenz während einer Übergangszeit von höchstens fünf Jahren ganz oder teilweise aus. Sein
-Beschluss ist kantonal letztinstanzlich. [Fassung vom 10. 4. 2008]
+oder bei den Massnahmen für besonders belastete Gemeinden finanzielle Einbussen erleiden, die
+Differenz während einer Übergangszeit von höchstens zehn Jahren ganz oder teilweise aus. Er kann
+durch Verordnung bestimmen, dass die Beiträge mit zunehmender Dauer der Übergangsfrist reduziert
+werden. [Fassung vom 1. 2. 2011]
 2 Zusammenlegungswilligen Gemeinden kann der Regierungsrat für die Vorbereitung und Umsetzung
 
 projektbezogene Zuschüsse von bis zu 50 000 Franken ausrichten. Sein Beschluss ist kantonal
-
 letztinstanzlich. [Fassung vom 10. 4. 2008]
 3 Sind am Zusammenschluss mehr als zwei Gemeinden beteiligt, so erhöht sich der Zuschuss um
 
 maximal 10 000 Franken pro zusätzliche Gemeinde, höchstens aber auf 100 000 Franken. [Eingefügt am
 25. 11. 2004]
 
-Art. 35
+Art. 35 [Fassung vom 1. 2. 2011]
 Verweigerung von Zuschüssen
-Der Regierungsrat verweigert die Zuschüsse im Rahmen dieses Gesetzes ganz oder teilweise, wenn eine
-Gemeinde ihre Aufgaben nicht wirtschaftlich und sparsam erfüllt. Der Entscheid des Regierungsrates ist
-kantonal letztinstanzlich [Fassung vom 10. 4. 2008] .
+1 Der Regierungsrat kann Gemeinden, die sich in einer sehr guten finanziellen Situation befinden, die
+
+geografisch-topografischen Zuschüsse und die Mindestausstattung ganz oder teilweise verweigern.
+2 Er legt die Kriterien für die Kürzung der Mindestausstattung durch Verordnung fest. Massgebende
+
+Kriterien sind dabei namentlich der Zinsbelastungsanteil, die Nettozinsbelastung, der
+Bruttoverschuldungsanteil und das Eigenkapital bzw. der Bilanzfehlbetrag pro Kopf.
+3 Gemeinden mit einem HEI von mindestens 120 werden die geografisch-topografischen Zuschüsse
+
+gekürzt. Der Regierungsrat legt den Umfang der Kürzung durch Verordnung fest.
 Art. 36
-Rückerstattung von Zuschüssen
+Korrektur von Zuschüssen, Ausgleichsleistungen und Gemeindeanteilen [Fassung vom 1. 2. 2011]
 1 Zuschüsse, die in Verletzung von Rechtsvorschriften oder auf Grund eines unrichtig oder unvollständig
 
 ermittelten Sachverhaltes zu Unrecht ausbezahlt worden sind, müssen verzinst zurückerstattet werden.
 2 Die Rückerstattungen von Zuschüssen gemäss Artikel 10 und Artikel 15 werden dem Fonds für
 
 Sonderfälle gutgeschrieben.
+3 Werden Ausgleichsleistungen oder Gemeindeanteile durch Verschulden einer Gemeinde in Verletzung
+
+von Rechtsvorschriften oder aufgrund eines unrichtig oder unvollständig ermittelten Sachverhalts in
+falscher Höhe festgelegt, sind die Differenzen ganz oder teilweise durch die fehlbare Gemeinde
+auszugleichen. Der Regierungsrat verfügt kantonal letztinstanzlich, welchen Anteil eine fehlbare Gemeinde
+zu tragen hat. [Eingefügt am 1. 2. 2011]
 Art. 37
 Rechtspflege
 1 Die zuständigen kantonalen Stellen verfügen Ausgleichsleistungen, Zuschüsse oder Gemeindeanteile
 
 beim Lastenausgleich, soweit dieses Gesetz nicht den Regierungsrat als zuständig erklärt.
+
 2 ... [Aufgehoben am 10. 4. 2008]
 3 Im Übrigen gilt das Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21])
 
@@ -470,7 +500,6 @@ Gemeinden an den Kanton als Ausgleich für neu vom Kanton übernommene Aufgaben 
 Rahmen der Aufgabenteilung zwischen Kanton und Gemeinden.
 Art. 41
 Grundsätze
-
 1 Die Steuerbelastungsverschiebung von den Gemeinden an den Kanton darf für die Steuerpflichtigen
 
 nicht zu einer Erhöhung der Steuerbelastung führen.
@@ -497,6 +526,7 @@ untersteht diese Erhöhung der fakultativen Volksabstimmung.
 4 Der Gemeindeanteil am Lastenausgleich Lehrergehälter Kindergarten und Volksschule gemäss Artikel
 
 24 Absatz 1 beträgt beim Inkrafttreten dieses Gesetzes 30 Prozent. Der Regierungsrat kann diesen Anteil
+
 innerhalb von drei Jahren im Rahmen der Bandbreite gemäss Artikel 24 Absatz 1 erhöhen oder senken
 und damit allfällige Differenzen in der Steuerbelastungsverschiebung korrigieren, welche sich zwischen
 Voranschlag und Rechnung des Jahres der Inkraftsetzung ergeben haben.
@@ -570,6 +600,7 @@ Inkraftsetzung dieses Gesetzes vorangegangenen Jahre.
 2 Die Belastung beziehungsweise Entlastung wird errechnet, indem dem Referenzzustand die sich auf
 
 Grund dieses Gesetzes ergebenden Änderungen der finanziellen und rechtlichen Tatbestände der drei der
+
 Inkraftsetzung dieses Gesetzes vorangegangenen Jahre gegenübergestellt werden.
 3 Der Ertrag eines Steueranlagezehntels wird ermittelt, indem der mit der Steueranlage multiplizierte
 
@@ -623,7 +654,8 @@ Sonderfälle gemäss den Bestimmungen der Finanzhaushaltgesetzgebung überführt
 
 a
 
-Finanzierung der Sonderfallregelungen gemäss Artikel 45 Absatz 3,
+Finanzierung der Differenzzahlungen für die Begrenzung der maximalen Belastung aufgrund der
+Wirkungen dieses Gesetzes, [Fassung vom 1. 2. 2011]
 
 b
 
@@ -638,7 +670,12 @@ Gemeindezusammenschlüssen (Gemeindefusionsgesetz, GFG [BSG 170.12]), [Fassung v
 
 d
 
-zusätzliche Massnahmen zur Förderung der Grundsätze und Zielsetzungen dieses Gesetzes.
+zusätzliche Massnahmen zur Förderung der Grundsätze und Zielsetzungen dieses Gesetzes,
+
+e
+
+vollständige oder teilweise Finanzierung von Korrekturen gemäss Artikel 36. [Eingefügt am 1. 2.
+2011]
 
 3 Der Regierungsrat entscheidet über die Verwendung der Fondsmittel und bewilligt die Ausgaben. Erste
 
@@ -655,6 +692,7 @@ abgerechnet.
 Art. 51
 Alte Berechnungsgrundlagen
 Die zuständige Stelle der Finanzdirektion ermittelt die Berechnungsgrundlagen nach den Bestimmungen
+
 von Artikel 2, 3, 4 und 17 des Gesetzes vom 9. Dezember 1991 über den Finanzausgleich noch bis drei
 Jahre nach Inkrafttreten dieses Gesetzes.
 Art. 52
@@ -675,15 +713,18 @@ das Verfahren zur Ermittlung der Wohnbevölkerung und des Steuerertrages,
 
 d
 
-den für den Vollzug massgebenden Prozentsatz des Disparitätenabbaus,
+den Harmonisierungsfaktor gemäss Artikel 8 Absatz 3 und den massgebenden Satz der
+Liegenschaftssteuern gemäss Artikel 8 Absatz 4, [Fassung vom 1. 2. 2011]
 
 e
 
-die für den Vollzug der Mindestausstattung massgebende Mindesthöhe des HEI,
+den für den Vollzug massgebenden Prozentsatz des Disparitätenabbaus, [Fassung vom 1. 2.
+2011]
 
 f
 
-die Definition der Agglomerationsgemeinden,
+die für den Vollzug der Mindestausstattung massgebende Mindesthöhe des HEI, [Fassung vom 1.
+2. 2011]
 
 g
 
@@ -691,28 +732,31 @@ die Berichterstattung gemäss Artikel 15 Absatz 2,
 
 h
 
-die für den Vollzug massgebende Mindesthöhe der Gesamtsteueranlage, die
-Anspruchsvoraussetzungen und das Verfahren zur Berechnung von Zuschüssen an Gemeinden
-mit einer hohen Gesamtsteueranlage,
+die Anspruchsvoraussetzungen und das Verfahren zur Berechnung der geografischtopografischen sowie der soziodemografischen Zuschüsse, [Fassung vom 1. 2. 2011]
 
 i
 
-die massgebenden übrigen öffentlichen Abgaben zur Berechnung der Gesamtsteueranlage,
+die Anspruchsvoraussetzungen und das Verfahren zur Berechnung der Anteile gemäss Artikel 24
+Absatz 3, [Fassung vom 1. 2. 2011]
 
 k
 
-die Grundlagen, Kriterien und das Verfahren zur Verweigerung von Zuschüssen.
+die Grundlagen, die Kriterien und das Verfahren zur Kürzung oder Verweigerung von
+Zuschüssen, [Fassung vom 1. 2. 2011]
+
+l
+
+die Abstufung der Beiträge gemäss Artikel 34. [Eingefügt am 1. 2. 2011]
 
 Art. 53
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
 1. Gesetz vom 14. März 1995 über die Organisation der Gerichtsbehörden in Zivil- und Strafsachen
-(GOG) [Aufgehoben, jetzt G vom 11. 6. 2009 über die Organisation der Gerichtsbehörden und der
+(GOG) [Aufgehoben durch G vom 11. 6. 2009 über die Organisation der Gerichtsbehörden und der
 Staatsanwaltschaft; BSG 161.1]:
 2. Kulturförderungsgesetz vom 11. Februar 1975 (KFG) [BSG 423.11]:
 3. Naturschutzgesetz vom 15. September 1992 [BSG 426.11]:
 4. Gesetz vom 20. Januar 1993 über die Anstellung der Lehrkräfte (LAG) [BSG 430.250]:
-
 5. Gesetz vom 23. Mai 1989 über Beiträge an Schiessanlagen und an das ausserdienstliche
 Schiesswesen [BSG 525.2]:
 6. Steuergesetz (StG) [BSG 661.11]:
@@ -727,6 +771,7 @@ Strassengesetz vom 4. 6. 2008, BSG 732.11]:
 Hinterlassenenversicherung (EG AHVG) [BSG 841.11]:
 13. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Invalidenversicherung (EG
 IVG) [BSG 841.21]:
+
 14. Gesetz vom 16. November 1989 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
 Invalidenversicherung (ELGK) [Aufgehoben durch EinführungsG vom 27. 11. 2008 zum
 Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung; BSG
@@ -754,7 +799,6 @@ Inkraftsetzung auf den 1. Oktober 2001:
 Die Artikel 40 bis 44, 52 und 53 Ziff. 6
 Auf den 1. Januar 2002:
 Alle übrigen Artikel
-Anhang I
 A Disparitätenabbau (Art. 10)
 
 DA
@@ -794,42 +838,9 @@ WB
 
 = Wohnbevölkerung
 
-C Pauschale Abgeltung der Zentrumslasten Gemeinde Bern (Art. 16)
-Ausgleichsleistung der Gemeinden in der Agglomeration Bern
-
-ABe
-
-= Ausgleichsleistung der Gemeinden der Agglomeration Bern in Franken
-
-PAZLBe = Pauschale Abgeltung der Zentrumslasten Bern
-hStEBe = Summe des harmonisierten Steuerertrages der Agglomeration Bern
-hStEG
-
-= Harmonisierter Steuerertrag der Gemeinde
-
-D Pauschale Abgeltung der Zentrumslasten Gemeinde Biel (Art. 16)
-Ausgleichsleistung der Gemeinden in der Agglomeration Biel
-
-ABi
-
-= Ausgleichsleistung der Gemeinden der Agglomeration Biel in Franken
-
-PAZLBi = Pauschale Abgeltung der Zentrumslasten Biel
-hStEBi = Summe des harmonisierten Steuerertrages der Agglomeration Biel
-hStEG = Harmonisierter Steuerertrag der Gemeinde
-E Pauschale Abgeltung der Zentrumslasten Gemeinde Thun (Art. 16)
-Ausgleichsleistung der Gemeinden in der Agglomeration Thun
-
-ATh
-
-= Ausgleichsleistung der Gemeinden der Agglomeration Thun in Franken
-
-PAZLTh = Pauschale Abgeltung der Zentrumslasten Thun
-hStETh Summe des harmonisierten Steuerertrages der Gemeinden der Agglomeration Thun
-hStEG
-
-= Harmonisierter Steuerertrag der Gemeinde
-
+C Pauschale Abgeltung der Zentrumslasten Gemeinde Bern (Art. 16) ... [Aufgehoben am 1. 2. 2011]
+D Pauschale Abgeltung der Zentrumslasten Gemeinde Biel (Art. 16) ... [Aufgehoben am 1. 2. 2011]
+E Pauschale Abgeltung der Zentrumslasten Gemeinde Thun (Art. 16) ... [Aufgehoben am 1. 2. 2011]
 F Lastenausgleich Lehrerbesoldungen (Art. 24)
 
 GA
@@ -843,14 +854,13 @@ SZG
 = Schülerzahl der Gemeinde
 
 WBGn = Wohnbevölkerung aller Gemeinden
-
 WBG = Wohnbevölkerung der Gemeinde
 KZGn = Klassenzahl aller Gemeinden
 KZG
 
 = Klassenzahl der Gemeinde
 
-G Lastenausgleich Sozialhilfe [ Fassung vom 25. 6. 2003] (Art. 25)
+G Lastenausgleich Sozialhilfe (Art. 25) [Fassung vom 25. 6. 2003]
 
 GA
 
@@ -859,24 +869,8 @@ GA
 GSGn = Gesamtsumme aller Gemeinden gemäss Artikel 25
 WBGn = Wohnbevölkerung aller Gemeinden
 WBG = Wohnbevölkerung der Gemeinde
-H Lastenausgleich Sozialversicherung AHV (Art. 26)
-
-GA
-
-= Gemeindeanteil in Franken
-
-GSGn = Gesamtsumme aller Gemeinden gemäss Artikel 26
-WBGn = Wohnbevölkerung aller Gemeinden
-WBG = Wohnbevölkerung der Gemeinde
-I Lastenausgleich Sozialversicherung IV (Art. 27)
-
-GA
-
-= Gemeindeanteil in Franken
-
-GSGn = Gesamtsumme aller Gemeinden gemäss Artikel 27
-WBGn = Wohnbevölkerung aller Gemeinden
-WBG = Wohnbevölkerung der Gemeinde
+H Lastenausgleich Sozialversicherung AHV (Art. 26)... [Aufgehoben am 28. 11. 2006]
+I Lastenausgleich Sozialversicherung IV (Art. 27) ... [Aufgehoben am 28. 11. 2006]
 K Lastenausgleich Sozialversicherung EL (Art. 28)
 
 GA
@@ -900,11 +894,51 @@ VAG
 
 WBGn = Wohnbevölkerung aller Gemeinden
 WBG = Wohnbevölkerung der Gemeinde
-Anhang II
+M Lastenausgleich Familienzulagen (Art. 29a) [Eingefügt am 1. 2. 2011]
 
+GA
+
+= Gemeindeanteil in Franken
+
+GSGn = Gesamtsaldo zu Gunsten des Kantons gemäss Artikel 29a
+WBGn = Wohnbevölkerung aller Gemeinden
+WBG = Wohnbevölkerung der Gemeinde
+
+N Lastenausgleich neue Aufgabenteilung (Art. 29b) [Eingefügt am 1. 2. 2011]
+Saldo zu Gunsten des Kantons
+
+GA
+
+= Gemeindeanteil in Franken
+
+GSzGKn = Gesamtsaldo zu Gunsten des Kantons gemäss Artikel 29a
+WBGn
+
+= Wohnbevölkerung aller Gemeinden
+
+WBG
+
+= Wohnbevölkerung der Gemeinde
+
+Saldo zu Gunsten der Gemeinden
+
+ZK
+
+= Zuschuss Kanton in Franken
+
+GSzGGn = Gesamtsaldo zu Gunsten der Gemeinden gemäss Artikel 29a
+WBGn
+
+= Wohnbevölkerung aller Gemeinden
+
+WBG
+
+= Wohnbevölkerung der Gemeinde
+
+Anhang II
 27.11.2000 G
-BAG 01–48, in Kraft am 1. 10. 2001 (Art. 40 bis 44, Art. 52 und 53 Ziff. 6), alle übrigen Artikel treten am 1.
-1. 2002 in Kraft
+BAG 01–48, in Kraft am 1. 10. 2001 (Art. 40 bis 44, Art. 52 und 53 Ziff. 6), alle übrigen Artikel treten am 1. 1.
+2002 in Kraft
 Änderungen
 25.6.2003 G
 über den Straf- und Massnahmenvollzug, BAG 04–25 (Art. 92), in Kraft am 1. 7. 2004
@@ -913,19 +947,99 @@ zur Förderung von Gemeindezusammenschlüssen, BAG 05–28 (Art. 11), in Kraft a
 28.11.2006 EG
 zum BG über die Alters- und Hinterlassenenversicherung, BAG 07–84 (II.), in Kraft am 1. 1. 2008
 Übergangsbestimmung
-Im Jahr des Inkrafttretens dieser Änderung hat die Gesamtheit der Einwohnergemeinden ihren Anteil an
-den vom Kanton Bern an den Bund zu entrichtenden Beitrag an die Alters- und
-Hinterlassenenversicherung für das verflossene Kalenderjahr noch nach bisherigem Recht zu leisten.
+Im Jahr des Inkrafttretens dieser Änderung hat die Gesamtheit der Einwohnergemeinden ihren Anteil an den
+vom Kanton Bern an den Bund zu entrichtenden Beitrag an die Alters- und Hinterlassenenversicherung für das
+verflossene Kalenderjahr noch nach bisherigem Recht zu leisten.
 28.11.2006 EG
 zum BG über die Invalidenversicherung, BAG 07–85 (II.), in Kraft am 1. 1. 2008
 Übergangsbestimmung
-Im Jahr des Inkrafttretens dieser Änderung hat die Gesamtheit der Einwohnergemeinden ihren Anteil an
-den vom Kanton Bern an den Bund zu entrichtenden Beitrag an die Invalidenversicherung für das
-verflossene Kalenderjahr noch nach bisherigem Recht zu leisten.
+Im Jahr des Inkrafttretens dieser Änderung hat die Gesamtheit der Einwohnergemeinden ihren Anteil an den
+vom Kanton Bern an den Bund zu entrichtenden Beitrag an die Invalidenversicherung für das verflossene
+Kalenderjahr noch nach bisherigem Recht zu leisten.
 29.1.2008 G
 Volksschulgesetz, BAG 08–75 (II.), in Kraft am 1. 8. 2008
 10.4.2008 G
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
 27.11.2008 EG
-zum Bundesgesetz über Ergänzungsleistungen der Alters-, Hinterlassenen- und Invalidenversicherung,
-BAG 09–62 (Art. 16), in Kraft am 1. 1. 2010
+
+zum Bundesgesetz über Ergänzungsleistungen der Alters-, Hinterlassenen- und Invalidenversicherung, BAG
+09–62 (Art. 16), in Kraft am 1. 1. 2010
+1.2.2011 G
+BAG 11–105, in Kraft am 1. 1. 2012
+Übergangsbestimmungen
+1. Die nachfolgenden Übergangsbestimmungen bezwecken den Ausgleich der Lastenverschiebungen
+zwischen dem Kanton und den Gemeinden, die sich wegen neuen Aufgaben- und Lastenverteilungen
+seit dem 1. Januar 2002 bis zum Inkrafttreten dieser Änderung ergeben haben.
+2. Der Ausgleich erfolgt gemäss Artikel 29b FILAG. Massgebend sind die Lastenverschiebungen
+gemäss Voranschlag des Jahres des Inkrafttretens dieser Änderung. Der Regierungsrat legt nach
+Anhörung der Interessenverbände der Gemeinden den massgebenden Betrag kantonal
+letztinstanzlich bis Mitte des dem Inkrafttreten dieser Änderung vorangehenden Jahres fest.
+3. Der Regierungsrat kann kantonal letztinstanzlich nach Anhörung der Interessenverbände der
+Gemeinden innerhalb von drei Jahren seit dem Inkrafttreten dieser Änderung den massgebenden
+Betrag erhöhen oder senken und damit allfällige Differenzen korrigieren, welche sich zwischen
+Voranschlag und Rechnung des Jahres des Inkrafttretens dieser Änderung ergeben haben.
+4. Die Lastenverschiebungen zwischen Kanton und Gemeinden aufgrund einer neuen Aufgabenteilung
+im Bereich der Kultur werden ab dem Zeitpunkt ihres Eintretens dem Lastenausgleich gemäss Artikel
+29b FILAG angerechnet.
+5. Die Lastenverschiebung zwischen Kanton und Gemeinden aufgrund einer neuen Aufgabenteilung im
+Erwachsenen- und Kindesschutzrecht wird ab dem Zeitpunkt ihres Eintretens dem Lastenausgleich
+gemäss Artikel 29b FILAG angerechnet.
+6. Die maximale Mehrbelastung einer Gemeinde aufgrund der Wirkung dieser Änderung gegenüber
+dem Referenzzustand gemäss Ziffer 8 beträgt 2,0 Steueranlagezehntel. Gemeinden, deren
+Mehrbelastung diese Begrenzung übersteigt, erhalten während fünf Jahren die Differenz gemäss
+Ziffer 9 erstattet. Die Differenzzahlungen werden aus dem Fonds für Sonderfälle finanziert.
+7. Die maximale Entlastung einer Gemeinde aufgrund der Wirkung dieser Änderung gegenüber dem
+Referenzzustand gemäss Ziffer 8 beträgt 3,0 Steueranlagezehntel. Die Zahlungen für die Begrenzung
+der maximalen Entlastung während fünf Jahren werden gemäss Ziffer 9 dem Fonds für Sonderfälle
+gutgeschrieben.
+8. Der Referenzzustand entspricht dem Durchschnitt der finanziellen Gegebenheiten der drei der
+Inkraftsetzung der vorliegenden Änderung vorangegangenen Jahre. Die Belastung beziehungsweise
+Entlastung wird errechnet, indem dem Referenzzustand die sich aufgrund der vorliegenden
+Gesetzesrevision ergebenden Änderungen der finanziellen und rechtlichen Tatbestände der drei der
+Inkraftsetzung der vorliegenden Gesetzesänderung vorangegangenen Jahre gegenübergestellt
+werden.
+9. Die Gutschriften und Zahlungen der Sonderfallregelung betragen nach dem Inkrafttreten dieser
+Änderung
+a
+
+im ersten bis dritten Jahr 100 Prozent,
+
+b
+
+im vierten Jahr 75 Prozent und
+
+c
+
+im fünften Jahr 50 Prozent.
+
+10. Für Gemeinden, welchen vor dem Inkrafttreten dieser Änderung ein Beitrag gemäss Artikel 34 FILAG
+zugesprochen wurde, wird die Übergangsfrist von fünf auf zehn Jahre verlängert.
+11. Der Regierungsrat regelt durch Verordnung die Übergangsfristen für diejenigen Änderungen des
+Sozialhilfegesetzes, die keine Auswirkung auf die Globalbilanz haben.
+12. Ein Bonus oder Malus gemäss Artikel 80d ff. SHG wird erstmals im Jahre 2014 aufgrund der Daten
+aus den Jahren 2012 und 2013 ermittelt und gemäss Artikel 82 Absatz 3 SHG in die
+Lastenausgleichsabrechnung des Jahres 2015 einbezogen.
+13. Sofern im Jahr des Inkrafttretens dieser Änderung die Veränderung der Steueranlage einer
+Gemeinde gegenüber dem Vorjahr den Wirkungen dieser Änderung entspricht, ist der Gemeinderat
+für die Festlegung der Steueranlage und des Voranschlags zuständig.
+
+14. Die Kantonsbeiträge an Agglomerationsprojekte gemäss Artikel 62 SG stellen keine
+Lastenverschiebung dar und werden deshalb nicht in die Globalbilanz aufgenommen.
+Inkraftsetzung der Änderung vom 1. Februar 2011 des Gesetzes vom 27. November 2000 über den
+Finanz- und Lastenausgleich (FILAG) (RRB Nr. 2206 vom 21.12.2011) BAG 12–11
+1. Der Beschluss Nr. 1790 des Regierungsrates vom 26. Oktober 2011 wird aufgehoben.
+2. Die vom Grossen Rat am 1. Februar 2011 beschlossene Änderung des Gesetzes vom 27. November
+2000 über den Finanz- und Lastenausgleich (FILAG; BSG 631.1) tritt wie folgt in Kraft:
+a
+
+am 1. August 2012:
+Abschnitt I: Artikel 24 bis 24f und Anhang, Buchstabe F, Abschnitt II: Ziffer 1, Artikel 7, 7a
+und 74; Ziffer 2 und Ziffer 3,
+
+b
+
+am 1. Januar 2012:
+die übrigen Änderungen.
+
+3. Dieser Beschluss ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar
+1993 (PuG) [BSG 103.1] amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
