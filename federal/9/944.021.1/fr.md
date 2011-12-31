@@ -4,15 +4,15 @@ sr: "944.021.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/380"
 title: "Ordonnance du DEFR du 7 juin 2010 sur la déclaration concernant le bois et les produits en bois"
 lang: "fr"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/380/20101001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-380-20101001-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/380/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-380-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 944.021.1
 Ordonnance du DFE
 sur la déclaration concernant le bois et les produits en bois
-du 7 juin 2010 (Etat le 1er octobre 2010)
+du 7 juin 2010 (Etat le 1er janvier 2012)
 
 Le Département fédéral de l’économie (DFE),
 vu les art. 1, al. 2, et 2, al. 2, de l’ordonnance du 4 juin 2010 sur la déclaration
@@ -51,8 +51,7 @@ RS 944.021
 La liste peut être consultée sur: www.consommation.admin.ch
 3
 Le texte de cette norme peut être obtenu auprès du Centre suisse d’information sur les
-règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (tél.: 052 224 54 54,
-internet: www.snv.ch).
+règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
 
 1
 
@@ -60,7 +59,7 @@ internet: www.snv.ch).
 
 Protection des consommateurs
 
-Annexe
+Annexe4
 (art. 1)
 
 Bois et produits en bois auxquels s’applique l’obligation
@@ -71,7 +70,8 @@ des douanes
 Désignation de la marchandise
 
 4401 sauf
-4401.3000
+4401.3100 et
+4401.3900
 
 Bois de chauffage en rondins, bûches, ramilles, fagots ou sous
 formes similaires; bois en plaquettes ou en particules
@@ -139,4 +139,9 @@ Sièges ayant des composants principaux en bois massif
 
 Autres meubles ayant des composants principaux en bois massif
 
+4
+
 2
+
+Mise à jour selon le ch. I de l’O du DFE du 2 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6267).

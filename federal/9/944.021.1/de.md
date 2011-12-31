@@ -4,15 +4,15 @@ sr: "944.021.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/380"
 title: "Verordnung des WBF vom 7. Juni 2010 über die Deklaration von Holz und Holzprodukten"
 lang: "de"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/380/20101001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-380-20101001-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/380/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-380-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 944.021.1
 Verordnung des EVD
 über die Deklaration von Holz und Holzprodukten
-vom 7. Juni 2010 (Stand am 1. Oktober 2010)
+vom 7. Juni 2010 (Stand am 1. Januar 2012)
 
 Das Eidgenössische Volkswirtschaftsdepartement (EVD),
 gestützt auf die Artikel 1 Absatz 2 und 2 Absatz 2 der Verordnung vom
@@ -49,8 +49,7 @@ SR 944.021
 Das Verzeichnis kann eingesehen werden unter: www.konsum.admin.ch.
 3
 Der Text dieser Norm kann bezogen werden beim Schweizerischen Informationszentrum
-für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; Tel.052 224 54 54;
-www.snv.ch
+für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur, www.snv.ch
 
 1
 
@@ -58,7 +57,7 @@ www.snv.ch
 
 Konsumentenschutz
 
-Anhang
+Anhang4
 (Art. 1)
 
 Hölzer und Holzprodukte, für welche die Deklarationspflicht gilt
@@ -67,7 +66,9 @@ Zolltarifnummer
 Warenbezeichnung
 
 4401 ohne
-4401.3000
+4401.3100
+und
+4401.3900
 
 Brennholz in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder in ähnlichen Formen; Holz in Form von Plättchen
 oder Schnitzeln
@@ -123,6 +124,19 @@ Schindeln
 
 Pfosten und Balken aus Massivholz
 
+4
+
+2
+
+Bereinigt gemäss Ziff. I der V des EVD vom 2. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6267).
+
+Deklaration von Holz und Holzprodukten. V des EVD
+
+Zolltarifnummer
+
+Warenbezeichnung
+
 9401.6900
 
 Sitzmöbel mit Hauptbestandteilen aus Massivholz
@@ -134,4 +148,12 @@ Sitzmöbel mit Hauptbestandteilen aus Massivholz
 
 andere Möbel mit Hauptbestandteilen aus Massivholz
 
-2
+944.021.1
+
+3
+
+944.021.1
+
+4
+
+Konsumentenschutz
