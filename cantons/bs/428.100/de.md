@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "428.100"
 title: "Vertrag zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt und Solothurn über die Fachhochschule Nordwestschweiz (FHNW)"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/428.100/versions/3029/show_as_json"
+version: "2012-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/428.100/versions/3533/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3387"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vertrag zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt und Solothurn über die Fachhochschule Nordwestschweiz (FHNW)[^1][^2][^3]
 
-Vom 9. November 2004 (Stand 1. Januar 2006)
+Vom 9. November 2004 (Stand 1. Januar 2012)
 
 Die Kantone Aargau, Basel-Landschaft, Basel-Stadt und Solothurn
 
@@ -37,7 +37,7 @@ vereinbaren:
 
 <sup>3</sup> Die Zuordnung der Fachbereiche und Schwerpunkte auf die Vertragskantone erfolgt im Leistungsauftrag.
 
-###### § 3 Kooerdination und Zusammenarbeit
+###### § 3 Koordination und Zusammenarbeit
 
 <sup>1</sup> Die FHNW arbeitet mit anderen in- und ausländischen Bildungs- und Forschungseinrichtungen zusammen, insbesondere mit der Universität Basel und dem Paul Scherrer-Institut (PSI).
 
@@ -352,13 +352,17 @@ Für die Berechnung der in den Vertragskantonen ausgebildeten Studierenden werde
 
 <sup>2</sup> Die Vertragskantone werden je durch mindestens ein Mitglied in der Beschwerdekommission vertreten.
 
+<sup>2<sup>bis</sup></sup> Die Beschwerdekommission organisiert sich selbst. \*
+
 <sup>3</sup> Für das Verfahren gilt das Recht des Kantons Aargau.
 
-<sup>4</sup> Die Beschwerdekommission befindet über Beschwerden gegen Verfügungen der FHNW und entscheidet in personalrechtlichen Streitigkeiten.
+<sup>4</sup> Die Beschwerdekommission befindet über Beschwerden gegen Verfügungen der FHNW und entscheidet in personalrechtlichen Streitigkeiten. Sie entscheidet gültig mit mindestens drei Mitgliedern. \*
 
 <sup>5</sup> Mit der Beschwerde können alle Mängel des Verfahrens und der angefochtenen Verfügungen geltend gemacht werden. Bei Beschwerden gegen Prüfungsentscheide ist die Rüge der Unangemessenheit der Bewertung jedoch ausgeschlossen.
 
-<sup>6</sup> Beschwerdeentscheide über das Ergebnis von Prüfungen sind endgültig. Die übrigen Beschwerdeentscheide können mit verwaltungsgerichtlicher Beschwerde an das Verwaltungsgericht des Kantons Aargau weitergezogen werden.
+<sup>5<sup>bis</sup></sup> Entscheide der Beschwerdekommission in personalrechtlichen Streitigkeiten sind kostenlos. Es werden keine Parteikosten ersetzt. \*
+
+<sup>6</sup> Entscheide der Beschwerdekommission können an das Verwaltungsgericht des Kantons Aargau weiter gezogen werden. \*
 
 <sup>7</sup> Entscheide der Beschwerdekommission in personalrechtlichen Streitigkeiten können an das Personalrekursgericht des Kantons Aargau weitergezogen werden.
 
@@ -499,6 +503,10 @@ KB 12.03.2005
 | 19.01.2005 | 19.01.2005 | § 15 Abs. 3 | aufgehoben | - |
 | 19.01.2005 | 19.01.2005 | § 16 Abs. 5 | eingefügt | - |
 | 19.01.2005 | 19.01.2005 | § 16 Abs. 6 | eingefügt | - |
+| 09.11.2011 | 01.01.2012 | § 33 Abs. 2<sup>bis</sup> | eingefügt | - |
+| 09.11.2011 | 01.01.2012 | § 33 Abs. 4 | geändert | - |
+| 09.11.2011 | 01.01.2012 | § 33 Abs. 5<sup>bis</sup> | eingefügt | - |
+| 09.11.2011 | 01.01.2012 | § 33 Abs. 6 | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -508,10 +516,14 @@ KB 12.03.2005
 | § 15 Abs. 3 | 19.01.2005 | 19.01.2005 | aufgehoben | - |
 | § 16 Abs. 5 | 19.01.2005 | 19.01.2005 | eingefügt | - |
 | § 16 Abs. 6 | 19.01.2005 | 19.01.2005 | eingefügt | - |
+| § 33 Abs. 2<sup>bis</sup> | 09.11.2011 | 01.01.2012 | eingefügt | - |
+| § 33 Abs. 4 | 09.11.2011 | 01.01.2012 | geändert | - |
+| § 33 Abs. 5<sup>bis</sup> | 09.11.2011 | 01.01.2012 | eingefügt | - |
+| § 33 Abs. 6 | 09.11.2011 | 01.01.2012 | geändert | - |
 
 [^1]: Vom Grossen Rat des Kantons Basel-Stadt genehmigt am 9. 3. 2005 (wirksam seit 24. 4. 2005; Geschäftsnr. 04.0142).
 [^2]: Dieser Vertrag trägt ein Doppeldatum und zwar 27. 10. / 9. 11. 2004. Systembedingt kann nur ein Datum angezeigt werden.
 [^3]: Die Erlasse der Fachhochschule werden im Internet unter http://www.fhnw.ch publiziert.
-[^4]: § 1 Abs. 1: Diese Vereinbarung ist aufgehoben.
+[^4]: SG 419.900.
 [^5]: § 33: Betreffend der Organisation der Beschwerdekommission siehe das Reglement über die Organisation der Beschwerdekommission der Fachhochschule Nordwestschweiz (FHNW) vom 25. 9. 2007, publiziert im Internet unter http://www.fhnw.ch.
 [^6]: Wirksam seit 1. 1. 2006.
