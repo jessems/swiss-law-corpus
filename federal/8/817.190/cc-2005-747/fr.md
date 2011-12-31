@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/747"
 title: "Ordonnance du 23 novembre 2005 concernant l'abattage d'animaux et le contrôle des viandes (OAbCV)"
 short: "OAbCV"
 lang: "fr"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/747/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-747-20110701-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/747/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-747-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et le contrôle des viandes
 817.190
 
 (OAbCV)
-du 23 novembre 2005 (Etat le 1er juillet 2011)
+du 23 novembre 2005 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 37 et 46 de la loi du 9 octobre 1992 sur les denrées alimentaires1,
@@ -290,10 +290,9 @@ Abrogé par le ch. II 1 de l’O du 16 mai 2007, avec effet au 1er juillet 2007
 (RO 2007 2711).
 RS 817.02
 RS 916.401
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 concernant la
-formation de base, la formation qualifiante et la formation continue des personnes
-travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007
-(RO 2007 561).
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 (Formation des
+personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
+1er avril 2007 (RO 2007 561).
 
 Abattage d’animaux et contrôle des viandes
 
@@ -438,28 +437,25 @@ gibier, oiseaux coureurs
 
 d’élevage à onglons et les oiseaux coureurs doivent être abattus dans des abattoirs
 autorisés.
+2 Sont admis en dehors des abattoirs autorisés:
+
+a.
 
 18
 
 6
 
-Nouvelle expression selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 concernant la
-formation de base, la formation qualifiante et la formation continue des personnes
-travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007
-(RO 2007 561). Il a été tenu compte de cette modification dans tout le présent texte
+les abattages de bétail de boucherie accidenté, lorsque le transport de
+l’animal vivant est contre-indiqué;
+Nouvelle expression selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 (Formation des
+personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
+1er avril 2007 (RO 2007 561). Il a été tenu compte de cette mod. dans tout le texte
 
 Abattage d’animaux et contrôle des viandes
 
-817.190
-
-2 Sont admis en dehors des abattoirs autorisés:
-
-a.
-
-les abattages de bétail de boucherie accidenté, lorsque le transport de
-l’animal vivant est contre-indiqué;
-
 b.
+
+817.190
 
 les abattages occasionnels de volaille domestique, de lapins domestiques et
 d’oiseaux coureurs.
@@ -506,6 +502,9 @@ portés sans retard dans un abattoir, dans des conditions d’hygiène irréproc
 4 Si l’on prévoit que plus de deux heures vont s’écouler entre la mise à mort et
 
 l’arrivée à l’abattoir, la carcasse doit être réfrigérée pour le transport. Si les conditions climatiques le permettent, la réfrigération n’est pas nécessaire.
+5 Le détenteur d’animaux établit un document d’accompagnement. Si l’estomac et
+
+les intestins ont été dégagés, le vétérinaire établit en outre un certificat sanitaire.
 
 19
 
@@ -517,10 +516,6 @@ Nouvelle teneur selon le ch. I de l’O du 29 oct. 2008, en vigueur depuis le 1e
 817.190
 
 Denrées alimentaires et objets usuels
-
-5 Le détenteur d’animaux établit un document d’accompagnement. Si l’estomac et
-
-les intestins ont été dégagés, le vétérinaire établit en outre un certificat sanitaire.
 
 Section 4
 
@@ -708,12 +703,13 @@ attestations de participation au cours.
 10
 
 ISO 17604 (édition 2003): Microbiologie des aliments – Prélèvement d’échantillons sur
-des carcasses en vue de leur analyse microbiologique. Le texte de cette norme peut être
-obtenu auprès du Centre suisse d’information pour les règles techniques (switec),
-Bürglistrasse 29, 8400 Winterthur (www.snv.ch).
+des carcasses en vue de leur analyse microbiologique. Commande: Centre suisse
+d’information pour les règles techniques (switec), Bürglistrasse 29, 8400 Winterthur
+(www.snv.ch).
 ISO 18593 (édition 2004): Microbiologie des aliments – Méthodes horizontales pour les
 techniques de prélèvement sur des surfaces, au moyen de boîtes de contact et
-d’écouvillons. Le texte de cette norme peut être obtenu auprès de switec.
+d’écouvillons. Commande: Centre suisse d’information pour les règles techniques
+(switec), Bürglistrasse 29, 8400 Winterthur (www.snv.ch).
 Règlement (CE) No 2073/2005 de la Commission du 15 nov. 2005 concernant les critères
 microbiologiques applicables aux denrées alimentaires (JO L 338, 22.12.2005, p. 1).
 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
@@ -855,8 +851,8 @@ ou l’accident, le médicament et le délai d’attente ou la substance active 
 l’ordonnance du 27 juin 1995 sur les épizooties33, la déclaration sanitaire effectuée
 par le détenteur doit figurer sur ce document; pour les équidés, elle doit figurer sur le
 passeport équin. Pour les équidés qui sont abattus avant le 31 décembre de leur
-année de naissance, ces indications doivent figurer dans la confirmation d’enregistrement visée à l’art. 12b, al. 2, de l’ordonnance du 23 novembre 2005 concernant la
-banque de données sur le trafic des animaux34.35
+année de naissance, ces indications doivent figurer dans la confirmation d’enregistrement visée à l’art. 22, al. 2, de l’ordonnance du 26 octobre 2011 relative à la
+banque de données sur le trafic des animaux (BDTA)34.35
 Art. 25
 
 Contrôle à l’arrivée
@@ -878,9 +874,9 @@ contrôle:
 Abrogées par le ch. I de l’O du 15 nov. 2006, avec effet au 1er janv. 2007
 (RO 2006 4807).
 RS 916.401
-RS 916.404
-Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 2313).
+RS 916.404.1
+Nouvelle teneur selon le ch. II 2 de l’annexe 2 à l’O du 26 oct. 2011 sur la BDTA, en
+vigueur depuis le 1er janv. 2012 (RO 2011 5453).
 
 Abattage d’animaux et contrôle des viandes
 
@@ -951,10 +947,10 @@ la volaille domestique;
 c.
 
 les lapins domestiques;
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 concernant la
-formation de base, la formation qualifiante et la formation continue des personnes
-travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007
-(RO 2007 561).
+
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 (Formation des
+personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
+1er avril 2007 (RO 2007 561).
 
 13
 
@@ -1024,10 +1020,9 @@ Nouvelle teneur selon le ch. I de l’O du 29 oct. 2008, en vigueur depuis le 1e
 (RO 2008 5169).
 Nouvelle teneur selon le ch. I de l’O du 29 oct. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5169).
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 concernant la
-formation de base, la formation qualifiante et la formation continue des personnes
-travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007
-(RO 2007 561).
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 (Formation des
+personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
+1er avril 2007 (RO 2007 561).
 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4807).
 
@@ -1188,10 +1183,10 @@ qui proviennent d’un animal:
 1. abattu dans un abattoir au sens de l’art. 8,
 2. soumis à un contrôle avant l’abattage si ce contrôle est prescrit,
 3. soumis à un contrôle des viandes complet, et
+
 Introduit par le ch. I de l’O du 15 nov. 2006 (RO 2006 4807). Nouvelle teneur selon le
-ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 concernant la formation de base, la formation
-qualifiante et la formation continue des personnes travaillant dans le Service vétérinaire
-public, en vigueur depuis le 1er avril 2007 (RO 2007 561).
+ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 (Formation des personnes travaillant dans le
+Service vétérinaire public), en vigueur depuis le 1er avril 2007 (RO 2007 561).
 Introduit par le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4807).
 Introduit par le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
@@ -1329,10 +1324,9 @@ sur les épizooties48 est applicable.
 
 18
 
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 concernant la
-formation de base, la formation qualifiante et la formation continue des personnes
-travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007
-(RO 2007 561).
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 (Formation des
+personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
+1er avril 2007 (RO 2007 561).
 RS 916.401
 
 Abattage d’animaux et contrôle des viandes
@@ -1456,43 +1450,42 @@ affecté au contrôle des animaux avant l’abattage et au contrôle des viandes
 
 alimentaires et les objets usuels52 concernant l’accréditation des inspectorats ne sont
 pas applicables aux organes d’exécution visés à l’al. 1.
-
-50
-
-51
-
-52
-
-20
-
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 concernant la
-formation de base, la formation qualifiante et la formation continue des personnes
-travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007
-(RO 2007 561).
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 concernant la
-formation de base, la formation qualifiante et la formation continue des personnes
-travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007
-(RO 2007 561).
-RS 817.02
-
-Abattage d’animaux et contrôle des viandes
-
 Art. 45
-
-817.190
 
 Récusation de l’activité officielle
 
 Les organes de contrôle doivent être indépendants des établissements où ils effectuent leurs contrôles. Ils sont tenus de se récuser lorsqu’ils se trouvent dans l’une des
 situations prévues à l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure
 administrative53.
+50
+
+51
+
+52
+53
+
+20
+
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 (Formation des
+personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
+1er avril 2007 (RO 2007 561).
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 (Formation des
+personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
+1er avril 2007 (RO 2007 561).
+RS 817.02
+RS 172.021
+
+Abattage d’animaux et contrôle des viandes
+
 Art. 46
+
+817.190
 
 Contrôles effectués par le personnel de l’établissement
 
-1 Dans les abattoirs de volaille et de lapins, l’autorité cantonale compétente peut
-
-autoriser que le personnel de l’établissement assume en partie les tâches des auxiliaires officiels (art. 57), à condition:54
+Dans les abattoirs de volaille et de lapins, l’autorité cantonale compétente peut
+autoriser que le personnel de l’établissement assume en partie les tâches des assistants officiels affectés au contrôle des animaux avant l’abattage et au contrôle des
+viandes (art. 57), à condition:54
 a.
 
 que l’établissement ait appliqué avec succès les bonnes pratiques d’hygiène
@@ -1525,34 +1518,7 @@ l’établissement d’effectuer des prélèvements et des tests officiels sur d
 
 veillance de leurs activités. Ils peuvent momentanément leur retirer la permission si
 les tests et les prélèvements ne sont pas effectués de manière réglementaire.
-
-53
-54
-
-55
-
-56
-
-RS 172.021
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 concernant la
-formation de base, la formation qualifiante et la formation continue des personnes
-travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007
-(RO 2007 561).
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 concernant la
-formation de base, la formation qualifiante et la formation continue des personnes
-travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007
-(RO 2007 561).
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 concernant la
-formation de base, la formation qualifiante et la formation continue des personnes
-travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007
-(RO 2007 561).
-
-21
-
-817.190
 Art. 48
-
-Denrées alimentaires et objets usuels
 
 Rémunération des organes de contrôle
 
@@ -1564,6 +1530,28 @@ Laboratoires
 1 Le canton désigne les laboratoires qui peuvent effectuer des analyses dans le cadre
 
 du contrôle des animaux avant l’abattage et du contrôle des viandes.
+
+54
+
+55
+
+56
+
+Nouvelle teneur selon le ch.II 4 de l’annexe 2 à l’O du 16 nov. 2011 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant
+dans le secteur vétérinaire public, en vigueur depuis le 1er janv. 2012 (RO 2011 5803).
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 (Formation des
+personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
+1er avril 2007 (RO 2007 561).
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 (Formation des
+personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
+1er avril 2007 (RO 2007 561).
+
+21
+
+817.190
+
+Denrées alimentaires et objets usuels
+
 2 Les laboratoires officiels et les laboratoires privés chargés d’effectuer des analyses
 
 officielles doivent être gérés, évalués et accrédités selon la norme européenne EN
@@ -1617,12 +1605,14 @@ Projets pilotes
 Dans les limites fixées par les objectifs de la présente ordonnance, l’office peut
 permettre la mise en œuvre de projets pilotes visant à tester de nouvelles méthodes
 pour les contrôles d’hygiène des animaux, de la viande et des installations.
+
 57
 58
 
 22
 
-Ce texte peut être commandé auprès de switec.
+Commande: Centre suisse d’information pour les règles techniques (switec), Bürglistrasse
+29, 8400 Winterthur (www.snv.ch).
 RS 946.512
 
 Abattage d’animaux et contrôle des viandes
@@ -1708,10 +1698,9 @@ c.
 des antécédents de l’abattoir en termes de respect de la législation sur les
 denrées alimentaires.
 
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 concernant la
-formation de base, la formation qualifiante et la formation continue des personnes
-travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007
-(RO 2007 561).
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 (Formation des
+personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
+1er avril 2007 (RO 2007 561).
 RS 817.0
 Abrogée par le ch. I de l’O du 29 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 5169).
 
@@ -1748,15 +1737,15 @@ d.
 
 des heures de présence prescrites durant les abattages.
 
-3 Le canton peut instituer de surcroît des auxiliaires officiels affectés au contrôle des
+3 Le canton peut instituer de surcroît des assistants officiels affectés au contrôle des
 
-animaux avant l’abattage et au contrôle des viandes. Ceux-ci travaillent selon les
-instructions des vétérinaires officiels.66
+animaux66 avant l’abattage et au contrôle des viandes. Ceux-ci travaillent selon les
+instructions des vétérinaires officiels.67
 Art. 56
 
-Vétérinaires officiels67
+Vétérinaires officiels68
 
-1 Les vétérinaires officiels:68
+1 Les vétérinaires officiels:69
 
 a.
 
@@ -1773,35 +1762,35 @@ a.
 
 68
 
+69
+
 24
 
 dirigent et effectuent le contrôle des animaux avant l’abattage et le contrôle
 des viandes;
+
 Anciennement section 5
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 concernant la
-formation de base, la formation qualifiante et la formation continue des personnes
-travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007
-(RO 2007 561).
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 concernant la
-formation de base, la formation qualifiante et la formation continue des personnes
-travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007
-(RO 2007 561).
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 concernant la
-formation de base, la formation qualifiante et la formation continue des personnes
-travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007
-(RO 2007 561).
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 concernant la
-formation de base, la formation qualifiante et la formation continue des personnes
-travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007
-(RO 2007 561).
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 concernant la
-formation de base, la formation qualifiante et la formation continue des personnes
-travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007
-(RO 2007 561).
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 concernant la
-formation de base, la formation qualifiante et la formation continue des personnes
-travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007
-(RO 2007 561).
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 (Formation des
+personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
+1er avril 2007 (RO 2007 561).
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 (Formation des
+personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
+1er avril 2007 (RO 2007 561).
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 (Formation des
+personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
+1er avril 2007 (RO 2007 561).
+Nouvelle expression selon le ch.II 4 de l’annexe 2 à l’O du 16 nov. 2011 concernant la
+formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le secteur vétérinaire public, en vigueur depuis le 1er janv. 2012
+(RO 2011 5803). Il a été tenu compte de cette modification dans tout le présent texte.
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 (Formation des
+personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
+1er avril 2007 (RO 2007 561).
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 (Formation des
+personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
+1er avril 2007 (RO 2007 561).
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 (Formation des
+personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
+1er avril 2007 (RO 2007 561).
 
 Abattage d’animaux et contrôle des viandes
 
@@ -1853,16 +1842,16 @@ l’abattage et du contrôle des viandes.
 taires.
 Art. 57
 
-Auxiliaires officiels affectés au contrôle des animaux avant
-l’abattage et au contrôle des viandes69
+Assistants officiels affectés au contrôle des animaux avant l’abattage
+et au contrôle des viandes70
 
-1 Les auxiliaires officiels affectés au contrôle des animaux avant l’abattage et au
+1 Les assistants officiels affectés au contrôle des animaux avant l’abattage et au
 
-contrôle des viandes sont habilités:70
-
-69
+contrôle des viandes sont habilités:71
 
 70
+
+71
 
 a.
 
@@ -1873,14 +1862,17 @@ b.
 
 à soumettre à un premier examen les animaux avant l’abattage;
 
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 concernant la
-formation de base, la formation qualifiante et la formation continue des personnes
-travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007
-(RO 2007 561).
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 concernant la
-formation de base, la formation qualifiante et la formation continue des personnes
-travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007
-(RO 2007 561).
+c.
+
+à effectuer les contrôles prescrits sur les porcs, la volaille domestique, les
+lapins domestiques, le gibier d’élevage à onglons et les oiseaux coureurs,
+
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 (Formation des
+personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
+1er avril 2007 (RO 2007 561).
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 (Formation des
+personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
+1er avril 2007 (RO 2007 561).
 
 25
 
@@ -1888,21 +1880,16 @@ travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril
 
 Denrées alimentaires et objets usuels
 
-c.
-
-à effectuer les contrôles prescrits sur les porcs, la volaille domestique, les
-lapins domestiques, le gibier d’élevage à onglons et les oiseaux coureurs,
 lorsque le contrôle avant l’abattage a déjà été effectué dans le troupeau de
 provenance;
-
 d.
 
 à effectuer le contrôle des viandes, si le contrôle des animaux avant l’abattage n’a pas donné lieu à des contestations importantes.
 
-2 Lors du contrôle des viandes, les auxiliaires officiels affectés au contrôle des
+2 Lors du contrôle des viandes, les assistants officiels affectés au contrôle des ani-
 
-animaux avant l’abattage et au contrôle des viandes ne peuvent prendre une décision
-finale qu’en l’absence de contestations ou seulement en cas des constats suivants:71
+maux avant l’abattage et au contrôle des viandes ne peuvent prendre une décision
+finale qu’en l’absence de contestations ou seulement en cas des constats suivants:72
 a.
 
 tumeurs, kystes et abcès localisés;
@@ -1952,7 +1939,7 @@ Contrôle de l’hygiène de l’abattage
 risques:
 a.
 
-71
+72
 
 26
 
@@ -1963,21 +1950,17 @@ que les procédures de bonne pratique d’hygiène sont continuellement appliqu�
 l’abattage,
 4. l’hygiène du personnel et la formation du personnel en matière d’hygiène et de procédures de travail,
 5. la lutte contre les animaux indésirables,
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 concernant la
-formation de base, la formation qualifiante et la formation continue des personnes
-travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007
-(RO 2007 561).
+6. le contrôle de la qualité de l’eau,
+7. le contrôle de la température;
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 (Formation des
+personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
+1er avril 2007 (RO 2007 561).
 
 Abattage d’animaux et contrôle des viandes
 
-6.
-7.
 b.
 
 817.190
-
-le contrôle de la qualité de l’eau,
-le contrôle de la température;
 
 que les procédures HACCP sont appliquées de manière permanente et correcte et que l’on puisse garantir, dans la mesure du possible, que les viandes:
 1. ne présentent pas de contaminations fécales ou autres,
@@ -2009,7 +1992,7 @@ c.
 
 d’assumer des tâches relevant de l’exécution de la législation sur la protection des animaux et sur les épizooties.
 
-2 Dans des cas particuliers, le vétérinaire cantonal peut charger le vétérinaire officiel:72
+2 Dans des cas particuliers, le vétérinaire cantonal peut charger le vétérinaire officiel:73
 
 a.
 
@@ -2035,17 +2018,20 @@ Rapport sur les contrôles effectués
 
 des animaux avant l’abattage, ceux du contrôle des viandes et des autres contrôles
 effectués. Il en fait une statistique et établit chaque année un rapport général des
-activités à l’attention du vétérinaire cantonal.73
-72
+activités à l’attention du vétérinaire cantonal.74
+2 Les résultats du contrôle des animaux avant l’abattage et du contrôle des viandes
 
+doivent être transmis sous forme électronique à la banque de données sur le trafic
 73
 
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 concernant la
-formation de base, la formation qualifiante et la formation continue des personnes
-travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007
-(RO 2007 561).
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 concernant la
-formation de base, la formation qualifiante et la formation continue des personnes
+74
+
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 (Formation des
+personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
+1er avril 2007 (RO 2007 561).
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 (Formation des
+personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
+1er avril 2007 (RO 2007 561).
 
 27
 
@@ -2053,15 +2039,12 @@ formation de base, la formation qualifiante et la formation continue des personn
 
 Denrées alimentaires et objets usuels
 
-2 Les résultats du contrôle des animaux avant l’abattage et du contrôle des viandes
-
-doivent être transmis sous forme électronique à la banque de données sur le trafic
-des animaux (O du 23 nov. 2005 concernant la banque de données sur le trafic des
-animaux74), en indiquant le numéro de l’établissement. L’office émet une directive
-technique sur les données à transmettre et sur la nature et la fréquence de leur transmission.75
+des animaux (O du 26 oct. 2011 sur la BDTA75) en indiquant le numéro de
+l’établissement (numéro BDTA). L’office émet une directive technique sur les
+données à transmettre et sur la nature et la fréquence de leur transmission.76
 3 Les pièces mentionnées à l’al. 1 doivent être conservées durant trois années civiles.
 
-Section 576
+Section 577
 
 Notifications
 
@@ -2069,7 +2052,7 @@ Art. 61
 
 Notifications à l’autorité cantonale
 
-1 Le vétérinaire officiel avertit le vétérinaire cantonal lorsqu’il:77
+1 Le vétérinaire officiel avertit le vétérinaire cantonal lorsqu’il:78
 
 a.
 
@@ -2097,43 +2080,23 @@ Notifications à l’office
 1 Le vétérinaire cantonal remet à l’office au plus tard le 15 février de chaque année
 
 un résumé des rapports généraux établis par les organes de contrôle sur leur activité
-de l’année précédente.78
-
-74
-75
-
-76
-77
-
-78
-
-28
-
-travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007
-(RO 2007 561).
-RS 916.404
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 concernant la
-formation de base, la formation qualifiante et la formation continue des personnes
-travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007
-(RO 2007 561).
-Anciennement section 6.
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 concernant la
-formation de base, la formation qualifiante et la formation continue des personnes
-travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007
-(RO 2007 561).
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 concernant la
-formation de base, la formation qualifiante et la formation continue des personnes
-travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007
-(RO 2007 561).
-
-Abattage d’animaux et contrôle des viandes
-
-817.190
-
+de l’année précédente.79
 2 L’utilisation de substances interdites et le dépassement des valeurs limites consta-
 
 tés lors du contrôle des viandes doivent être notifiés à l’office par le vétérinaire
-cantonal:79
+cantonal:80
+
+75
+76
+77
+78
+
+79
+
+80
+
+28
+
 a.
 
 s’il existe un danger aigu pour la santé;
@@ -2143,7 +2106,25 @@ b.
 si la viande a été remise à un nombre indéterminé de consommateurs ou si la
 santé de la population de plusieurs cantons est mise en danger.
 
-3 Le vétérinaire dirigeant met à la disposition de l’office, sur demande:80
+RS 916.404.1
+Nouvelle teneur selon le ch. II 2 de l’annexe 2 à l’O du 26 oct. 2011 sur la BDTA, en
+vigueur depuis le 1er janv. 2012 (RO 2011 5453).
+Anciennement section 6.
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 (Formation des
+personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
+1er avril 2007 (RO 2007 561).
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 (Formation des
+personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
+1er avril 2007 (RO 2007 561).
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 (Formation des
+personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
+1er avril 2007 (RO 2007 561).
+
+817.190
+
+Abattage d’animaux et contrôle des viandes
+
+3 Le vétérinaire dirigeant met à la disposition de l’office, sur demande:81
 
 a.
 
@@ -2158,7 +2139,7 @@ c.
 les résultats des enquêtes opérées dans les troupeaux de provenance des
 animaux;
 
-d.81 les autorisations visées à l’art. 8;
+d.82 les autorisations visées à l’art. 8;
 e.
 
 les déclarations sanitaires.
@@ -2166,7 +2147,7 @@ les déclarations sanitaires.
 4 Le vétérinaire dirigeant transmet ces données à l’office vétérinaire cantonal pour
 
 saisie dans le système d’information central au sens de l’art. 65a de l’ordonnance du
-27 juin 1995 sur les épizooties82.83
+27 juin 1995 sur les épizooties83.84
 
 Chapitre 8
 
@@ -2182,36 +2163,7 @@ et le contrôle des viandes
 le contrôle des viandes. Les émoluments sont calculés en fonction du travail nécessaire au contrôle.
 2 Par animal de boucherie, les émoluments pour le contrôle à l’abattoir se montent
 
-à:84
-
-79
-
-80
-81
-82
-83
-84
-
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 concernant la
-formation de base, la formation qualifiante et la formation continue des personnes
-travaillant dans le Service vétérinaire public, en vigueur depuis le 1er avril 2007
-(RO 2007 561).
-Nouvelle teneur selon le ch. II 1 de l’O du 16 mai 2007, en vigueur depuis le 1er juillet
-2007 (RO 2007 2711).
-Nouvelle teneur selon le ch. II 1 de l’O du 16 mai 2007, en vigueur depuis le 1er juillet
-2007 (RO 2007 2711).
-RS 916.401
-Introduit par le ch. 4 de l’annexe à l’O du 15 nov. 2006, en vigueur depuis le
-1er janv. 2009 (RO 2006 5217, 2008 5587 al. 1 let. b).
-Nouvelle teneur selon le ch. I de l’O du 29 oct. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5169).
-
-29
-
-817.190
-
-Denrées alimentaires et objets usuels
-
+à:85
 Francs
 au minimum
 
@@ -2245,9 +2197,37 @@ chèvre
 
 8.—
 
-a.85 animaux de l’espèce bovine âgés
+a.86 animaux de l’espèce bovine âgés
 de plus de 6 semaines
-b.86
+b.87
+
+81
+82
+83
+84
+85
+86
+87
+
+Nouvelle teneur selon le ch. II 1 de l’O du 16 mai 2007, en vigueur depuis le 1er juillet
+2007 (RO 2007 2711).
+Nouvelle teneur selon le ch. II 1 de l’O du 16 mai 2007, en vigueur depuis le 1er juillet
+2007 (RO 2007 2711).
+RS 916.401
+Introduit par le ch. 4 de l’annexe à l’O du 15 nov. 2006, en vigueur depuis le
+1er janv. 2009 (RO 2006 5217, 2008 5587 al. 1 let. b).
+Nouvelle teneur selon le ch. I de l’O du 29 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5169).
+Nouvelle teneur selon le ch. I de l’O du 29 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5169).
+Nouvelle teneur selon le ch. I de l’O du 29 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5169).
+
+29
+
+817.190
+
+Denrées alimentaires et objets usuels
 
 e.
 
@@ -2281,7 +2261,7 @@ volaille domestique, lapin domestique
 
 0.20
 
-i.87
+i.88
 
 gibier d’élevage
 
@@ -2311,7 +2291,7 @@ visite d’abattoir.
 3bis Ils peuvent fixer, pour le contrôle avant l’abattage dans le troupeau de provenan-
 
 ce, un émolument de base de 30 francs au plus et un émolument par animal de
-boucherie qui ne dépasse pas l’émolument minimal fixé à l’al. 2.88
+boucherie qui ne dépasse pas l’émolument minimal fixé à l’al. 2.89
 4 Aucun émolument ne peut être perçu pour les activités du vétérinaire officiel
 
 visées aux art. 58 et 59 ni pour les analyses de laboratoire. L’art. 45, al. 2, de la loi
@@ -2329,24 +2309,6 @@ l’art. 45, al. 2, let. b à e, de la loi du 9 octobre 1992 sur les denrées al
 fixés en fonction du temps consacré. Les débours sont facturés à part.
 2 Les cantons fixent le tarif horaire.
 
-85
-86
-87
-88
-
-30
-
-Nouvelle teneur selon le ch. I de l’O du 29 oct. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5169).
-Nouvelle teneur selon le ch. I de l’O du 29 oct. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5169).
-Nouvelle teneur selon le ch. I de l’O du 29 oct. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5169).
-Introduit par le ch. I de l’O du 29 oct. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5169).
-
-Abattage d’animaux et contrôle des viandes
-
 Chapitre 9
 
 Dispositions finales
@@ -2355,15 +2317,28 @@ Art. 65
 
 Abrogation et modification du droit en vigueur
 
-817.190
-
 L’abrogation et la modification du droit en vigueur sont réglées en annexe.
+
+88
+89
+
+30
+
+Nouvelle teneur selon le ch. I de l’O du 29 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5169).
+Introduit par le ch. I de l’O du 29 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5169).
+
+Abattage d’animaux et contrôle des viandes
+
 Art. 66
+
+817.190
 
 Disposition transitoire
 
 Les autorisations d’exploiter délivrées selon l’ordonnance du 1er mars 1995 sur
-l’hygiène des viandes89 doivent être vérifiées et adaptées conformément aux dispositions de la présente ordonnance avant le 30 juin 2006.
+l’hygiène des viandes90 doivent être vérifiées et adaptées conformément aux dispositions de la présente ordonnance avant le 30 juin 2006.
 Art. 67
 
 Entrée en vigueur
@@ -2373,10 +2348,10 @@ Entrée en vigueur
 2006.
 2 Les art. 21, 22, 23, 27, al. 1, let. c à f, et al. 2, 29, al. 2 et 3, 31, al. 2, let. a et b, 49
 
-et 56, al. 2, seront mis en vigueur ultérieurement.90
+et 56, al. 2, seront mis en vigueur ultérieurement.91
 
-89
 90
+91
 
 [RO 1995 1666, 1998 1575 annexe ch. 1, 1999 1523 annexe ch. 1, 2003 4955 art. 5,
 2004 3079 art. 43 al. 2 ch. 1 4057 annexe 3 ch. 2]
@@ -2388,26 +2363,26 @@ Ils entrent en vigueur le 1er janv. 2007 selon l’O du 15 nov. 2006 (RO 2006 48
 
 Denrées alimentaires et objets usuels
 
-Annexe91
+Annexe92
 (art. 65)
 
 Abrogation et modification du droit en vigueur
 I
-L’ordonnance du 1er mars 1995 sur l’hygiène des viandes92 est abrogée.
+L’ordonnance du 1er mars 1995 sur l’hygiène des viandes93 est abrogée.
 II
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…93
-
-91
+…94
 
 92
+
 93
+94
 
 32
 
-Mise à jour selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 concernant la formation de
-base, la formation qualifiante et la formation continue des personnes travaillant dans le
-Service vétérinaire public, avec effet au 1er avril 2007 (RO 2007 561).
+Mise à jour selon le ch. 2 de l’annexe 2 à l’O du 24 janv. 2007 (Formation des personnes
+travaillant dans le Service vétérinaire public), en vigueur depuis le 1er avril 2007
+(RO 2007 561).
 [RO 1995 1666, 1998 1575 annexe ch. 1, 1999 1523 annexe ch. 1, 2003 4955 art. 5,
 2004 3079 art. 43 al. 2 ch. 1 4057 annexe 3 ch. 2]
-Les modifications peuvent être consultées au RO 2005 5493.
+Les mod. peuvent être consultées au RO 2005 5493.
