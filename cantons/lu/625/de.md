@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "625"
 title: "Mietwertverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/51712/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/51714/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9789"
 format: "pdf"
 ---
 
 Nr. 625
 Mietwertverordnung
-vom 31. Oktober 2000* (Stand 1. Januar 2010)
+vom 31. Oktober 2000* (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 28 Absätze 1b sowie 2–4 des Steuergesetzes vom 22. November 1999 1,
@@ -22,14 +22,17 @@ I. Berechnung des Mietwertes
 §1
 
 Ordentliche Bemessung
-Der steuerbare Mietwert von selbstgenutzten nichtlandwirtschaftlichen Liegenschaften
-bemisst sich nach den gemäss Anhang 1 dieser Verordnung festgelegten Prozenten des
-Mietwertes, der dem letzten rechtskräftigen und von Grund auf neu ermittelten Katasterwert gemäss Schatzungsgesetz vom 27. Juni 19612 zugrunde liegt.
+
 1
 
+Der steuerbare Mietwert von selbstgenutzten nichtlandwirtschaftlichen Liegenschaften
+bemisst sich nach den gemäss Anhang 1 dieser Verordnung festgelegten Prozenten des
+Mietwertes, der dem letzten rechtskräftigen und von Grund auf neu ermittelten
+Katasterwert gemäss Schatzungsgesetz vom 27. Juni 1961 2 zugrunde liegt.
 2
 
-Der steuerbare Mietwert von selbstgenutzten Betriebswohnungen selbstbewirtschafteter landwirtschaftlicher Gewerbe bemisst sich nach den gemäss Anhang 2 dieser Verordnung festgelegten Bestimmungen. 3
+Der steuerbare Mietwert von selbstgenutzten Betriebswohnungen selbstbewirtschafteter landwirtschaftlicher Gewerbe bemisst sich nach den gemäss Anhang 2 dieser
+Verordnung festgelegten Bestimmungen. 3
 3
 
 Der steuerbare Mietwert von selbstgenutzten nichtlandwirtschaftlichen Liegenschaften
@@ -38,7 +41,8 @@ im Baurecht bemisst sich nach Absatz 1 unter Abzug der geleisteten Baurechtszins
 §2
 
 Ausserordentliche Bemessung
-Die Veranlagungsbehörde hat den steuerbaren Mietwert durch Vergleich mit Mietzinsen oder Mietwerten für ähnliche Objekte in gleicher Lage oder durch Schätzung zu ermitteln, wenn
+Die Veranlagungsbehörde hat den steuerbaren Mietwert durch Vergleich mit Mietzinsen oder Mietwerten für ähnliche Objekte in gleicher Lage oder durch Schätzung zu
+ermitteln, wenn
 1
 
 * G 2000 335
@@ -53,30 +57,30 @@ Fassung gemäss Änderung vom 14. Dezember 2004, in Kraft seit dem 1. Januar 200
 
 Nr. 625
 
-a. Steuerpflichtige glaubhaft machen, dass der nach § 1 berechnete Mietwert 70 Prozent der mittleren Marktmiete in der Steuerperiode übersteigt,
+a. Steuerpflichtige glaubhaft machen, dass der nach § 1 berechnete Mietwert
+70 Prozent der mittleren Marktmiete in der Steuerperiode übersteigt,
 b. der nach § 1 berechnete Mietwert offensichtlich von 70 Prozent der mittleren
 Marktmiete in der Steuerperiode abweicht,
 c. Steuerpflichtige eine Wohnung im eigenen Mehrfamilienhaus nutzen.
 2
 
 Wird der steuerbare Mietwert durch Schätzung ermittelt, sind die Lage und das Alter
-des Gebäudes, die Anzahl, Grösse und Ausstattung der Räume sowie der zu dem Gebäude gehörende Umschwung angemessen zu berücksichtigen.
+des Gebäudes, die Anzahl, Grösse und Ausstattung der Räume sowie der zu dem
+Gebäude gehörende Umschwung angemessen zu berücksichtigen.
 
 §3
 
 Herabsetzung des Mietwertes
-Der steuerbare Mietwert einer Liegenschaft nach § 1 Absätze 1 und 3, die eine steuerpflichtige Person an ihrem Wohnsitz dauernd selbst bewohnt, wird auf Antrag herabgesetzt, soweit er 25 Prozent der Bruttoeinkünfte (Einkünfte vor Abzügen gemäss Steuerveranlagung) ohne den Mietwert übersteigt und bei Alleinstehenden unter 15 000
-Franken (21400 Franken Marktmiete) sowie bei Personen, denen der Tarif gemäss § 57
-Absatz 2 des Steuergesetzes zusteht, unter 21 000 Franken (30 000 Franken Marktmiete)
-liegt. Der steuerbare Mietwert beträgt mindestens 60 Prozent der mittleren Marktmiete.
-
+Der steuerbare Mietwert einer Liegenschaft nach § 1 Absätze 1 und 3, die eine steuerpflichtige Person an ihrem Wohnsitz dauernd selbst bewohnt, wird auf Antrag herabgesetzt, soweit er 25 Prozent der Bruttoeinkünfte (Einkünfte vor Abzügen gemäss
+Steuerveranlagung) ohne den Mietwert übersteigt und bei Alleinstehenden unter 18000
+Franken (25 600 Franken Marktmiete) sowie bei Personen, denen der Tarif gemäss § 57
+Absatz 2 des Steuergesetzes zusteht, unter 25 200 Franken (36 000 Franken Marktmiete)
+liegt. Der steuerbare Mietwert beträgt mindestens 60 Prozent der mittleren Marktmiete. 4
 1
 
 2
-
-Die Herabsetzung des Mietwertes entfällt, sofern das steuerbare Vermögen bei Alleinstehenden 50 000 Franken und bei Personen, denen der Tarif gemäss § 57 Absatz 2 des
-Steuergesetzes zusteht, 100 000 Franken übersteigt.
-
+Die Herabsetzung des Mietwertes entfällt, sofern das steuerbare Vermögen bei Alleinstehenden 55 000 Franken und bei Personen, denen der Tarif gemäss § 57 Absatz 2 des
+Steuergesetzes zusteht, 110 000 Franken übersteigt. 5
 3
 
 Die Herabsetzung des Mietwertes wird jedoch auch gewährt, wenn das steuerbare
@@ -93,16 +97,23 @@ II. Schlussbestimmungen
 
 Aufhebung eines Erlasses
 Die Verordnung über den steuerbaren Mietwert von selbstgenutzten Liegenschaften ab
-Steuerperiode 1995/96 (Eigenmietwertverordnung) vom 25. November 19944 wird aufgehoben.
+Steuerperiode 1995/96 (Eigenmietwertverordnung) vom 25. November 1994 6 wird aufgehoben.
 
 4
 
+Fassung gemäss Änderung vom 6. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 382).
+Fassung gemäss Änderung vom 6. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 382).
+6
 G 1994 445 (SRL Nr. 625)
+5
 
 Nr. 625
 
 §5
+
+3
 Inkrafttreten
+
 Die Verordnung tritt am 1. Januar 2001 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 31. Oktober 2000
@@ -110,17 +121,13 @@ Im Namen des Regierungsrates
 Der Schultheiss: Max Pfister
 Der Staatsschreiber: Viktor Baumeler
 
-3
-
 4
 
 Nr. 625
-Anhang 1 5
+Anhang 1 7
 
 Zuordnung der Gemeinden zu den Gemeindegruppen 1 bis 9
 Gruppe
-
-5
 
 Gruppe
 
@@ -336,23 +343,25 @@ Zell
 5
 6
 
-Fassung gemäss Änderung vom 24. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 404).
+7
+
+Fassung gemäss Änderung vom 6. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 382).
 
 Nr. 625
 
 5
 
 Mietwertansätze Einfamilienhäuser und Eigentumswohnungen
-ab 2010 (§ 1 Absatz 1)
+ab 2012 (§ 1 Absatz 1)
 Gemeinden Gruppe 1:
 Luzern, Sursee
 Gebäude erstellt:
 
-1984 oder früher
+1986 oder früher
 
-zwischen 1985 und 1999
+zwischen 1987 und 2001
 
-2000 oder später
+2002 oder später
 
 von Grund auf
 neu geschätzt:
@@ -383,49 +392,62 @@ Wertes
 2006
 2007
 2008
-ab 2009
+2009
+2010
+ab 2011
 
-160,5
-135,2
-125,1
-122,7
-121,6
-118,3
-114,7
-113,5
-112,4
-110,0
-109,3
-106,9
-104,5
-101,6
-100,0
-
-149,8
-126,3
-116,8
-114,8
-113,8
-111,2
-108,1
-108,2
-110,0
-109,7
-110,5
-106,7
-105,1
-102,4
-100,0
-
-118,5
-115,5
-113,5
-115,7
+164,0
+138,2
+127,8
+125,4
+124,2
+120,9
+117,1
 116,0
+114,8
+112,3
+111,7
+109,2
+106,8
+103,8
+102,2
+101,4
+100,0
+
+153,0
+128,9
+119,3
+117,3
+116,2
+113,5
 110,4
-108,4
-106,6
-104,7
+110,5
+112,3
+112,0
+112,9
+109,0
+107,3
+104,5
+102,1
+101,4
+100,0
+
+–
+–
+–
+–
+–
+–
+–
+117,3
+119,7
+119,9
+114,1
+112,0
+110,2
+108,2
+103,4
+102,2
 100,0
 
 Von den Mietwerten sind 70 Prozent steuerbar.
@@ -433,11 +455,11 @@ Gemeinden Gruppe 2:
 Buchrain, Dierikon, Ebikon, Emmen, Horw, Kriens, Root, Rothenburg
 Gebäude erstellt:
 
-1984 oder früher
+1986 oder früher
 
-zwischen 1985 und 1999
+zwischen 1987 und 2001
 
-2000 oder später
+2002 oder später
 
 von Grund auf
 neu geschätzt:
@@ -460,63 +482,101 @@ Wertes
 1995/1996
 1997/1998
 1999/2000
+
+164,8
+138,9
+128,7
+126,1
+125,1
+121,5
+
+153,3
+129,2
+119,8
+117,7
+116,7
+113,9
+
+–
+–
+–
+–
+–
+–
+
+6
+
+Nr. 625
+
+Gebäude erstellt:
+
+1986 oder früher
+
+zwischen 1987 und 2001
+
+2002 oder später
+
+von Grund auf
+neu geschätzt:
+
+aktueller Mietwert in %
+des amtlich geschätzten
+Wertes
+
+aktueller Mietwert in %
+des amtlich geschätzten
+Wertes
+
+aktueller Mietwert in %
+des amtlich geschätzten
+Wertes
+
 2001
 2002
 2003
-
-161,2
-135,8
-125,9
-123,4
-122,3
-118,9
-115,1
-114,0
-112,7
-
-150,1
-126,5
-117,3
-115,3
-114,2
-111,5
-108,3
-108,4
-110,2
-
-119,3
-116,3
-114,1
-116,4
-
-6
 2004
 2005
 2006
 2007
 2008
-ab 2009
+2009
+2010
+ab 2011
 
-Nr. 625
-110,2
-109,6
-107,2
-104,7
-101,6
-100,0
-
-109,9
-110,7
+117,7
+116,5
+115,2
+112,7
+112,0
+109,5
 107,0
-105,2
-102,4
+103,9
+102,2
+101,4
 100,0
 
-116,7
-110,9
-108,8
-106,9
-104,9
+110,6
+110,8
+112,6
+112,3
+113,1
+109,3
+107,4
+104,6
+102,2
+101,4
+100,0
+
+–
+118,2
+120,5
+120,8
+114,8
+112,6
+110,6
+108,6
+103,5
+102,3
 100,0
 
 Von den Mietwerten sind 70 Prozent steuerbar.
@@ -524,11 +584,11 @@ Gemeinden Gruppe 3:
 Adligenswil, Gisikon, Honau, Udligenswil
 Gebäude erstellt:
 
-1984 oder früher
+1986 oder früher
 
-zwischen 1985 und 1999
+zwischen 1987 und 2001
 
-2000 oder später
+2002 oder später
 
 von Grund auf
 neu geschätzt:
@@ -559,52 +619,65 @@ Wertes
 2006
 2007
 2008
-ab 2009
+2009
+2010
+ab 2011
 
-160,4
-138,3
-127,6
-125,0
-124,0
-120,5
-116,8
-115,6
-114,2
-111,4
+164,3
+141,7
+130,7
+128,1
+127,0
+123,5
+119,7
+118,4
+117,0
+114,1
+113,4
 110,6
-107,9
-105,2
-101,8
+107,8
+104,3
+102,5
+101,6
 100,0
 
-Von den Mietwerten sind 70 Prozent steuerbar.
-
-146,3
-126,1
+149,1
+128,5
+118,6
 116,4
-114,2
-113,1
-110,3
-107,0
-107,2
-109,0
-108,7
-109,6
-106,2
-104,6
+115,3
+112,4
+109,1
+109,2
+111,2
+110,8
+111,7
+108,3
+106,7
+104,2
+101,9
+101,3
+100,0
+
+–
+–
+–
+–
+–
+–
+–
+117,3
+119,7
+119,9
+114,1
+112,0
+110,2
+108,2
+103,4
 102,2
 100,0
 
-118,6
-115,5
-113,5
-115,7
-116,0
-110,4
-108,4
-106,6
-104,7
-100,0
+Von den Mietwerten sind 70 Prozent steuerbar.
 
 Nr. 625
 
@@ -616,11 +689,11 @@ Greppen, Inwil, Knutwil, Mauensee, Meierskappel, Oberkirch, Pfeffikon, Schenkon,
 Sempach
 Gebäude erstellt:
 
-1984 oder früher
+1986 oder früher
 
-zwischen 1985 und 1999
+zwischen 1987 und 2001
 
-2000 oder später
+2002 oder später
 
 von Grund auf
 neu geschätzt:
@@ -651,49 +724,62 @@ Wertes
 2006
 2007
 2008
-ab 2009
+2009
+2010
+ab 2011
 
-159,3
-137,4
-126,7
-124,1
-123,1
-119,7
-116,1
-114,8
-113,5
-110,9
-110,2
-107,6
-104,9
-101,7
-100,0
-
-148,8
-128,2
-118,3
-116,1
-115,1
-112,2
-108,9
-109,0
-110,6
-110,4
-111,2
-107,2
-105,4
-102,5
-100,0
-
-120,6
-118,3
-116,5
-118,4
+163,0
+140,6
+129,6
+127,1
+126,0
+122,5
 118,8
-112,2
-109,8
+117,5
+116,2
+113,5
+112,8
+110,1
+107,4
+104,1
+102,4
+101,5
+100,0
+
+152,1
+131,1
+121,0
+118,7
+117,7
+114,7
+111,3
+111,4
+113,1
+112,9
+113,7
+109,6
 107,7
-105,5
+104,8
+102,2
+101,5
+100,0
+
+–
+–
+–
+–
+–
+–
+–
+121,1
+123,1
+123,4
+116,6
+114,1
+111,9
+109,6
+103,9
+102,5
 100,0
 
 Von den Mietwerten sind 70 Prozent steuerbar.
@@ -703,11 +789,11 @@ Pfaffnau, Reiden, Rickenbach, Schötz, Schüpfheim, Triengen, Wikon, Willisau,
 Wolhusen
 Gebäude erstellt:
 
-1984 oder früher
+1986 oder früher
 
-zwischen 1985 und 1999
+zwischen 1987 und 2001
 
-2000 oder später
+2002 oder später
 
 von Grund auf
 neu geschätzt:
@@ -731,77 +817,115 @@ Wertes
 1997/1998
 1999/2000
 2001
-2002
-2003
 
-160,7
-138,6
-127,8
-125,0
-123,7
-119,9
-115,6
-114,3
-113,1
+164,4
+141,8
+130,8
+127,9
+126,5
+122,6
+118,2
 
-148,5
-128,0
-118,0
-116,0
-115,1
-112,1
-108,9
-109,0
-110,6
+151,8
+130,9
+120,7
+118,6
+117,7
+114,6
+111,3
 
-122,7
-119,6
-117,8
-119,7
+–
+–
+–
+–
+–
+–
+–
 
 8
+
+Nr. 625
+
+Gebäude erstellt:
+
+1986 oder früher
+
+zwischen 1987 und 2001
+
+2002 oder später
+
+von Grund auf
+neu geschätzt:
+
+aktueller Mietwert in %
+des amtlich geschätzten
+Wertes
+
+aktueller Mietwert in %
+des amtlich geschätzten
+Wertes
+
+aktueller Mietwert in %
+des amtlich geschätzten
+Wertes
+
+2002
+2003
 2004
 2005
 2006
 2007
 2008
-ab 2009
+2009
+2010
+ab 2011
 
-Nr. 625
-110,6
-109,8
-107,4
-104,8
-101,7
-100,0
-
-110,4
-111,2
+116,9
+115,7
+113,1
+112,3
+109,9
 107,2
-105,4
-102,5
+104,0
+102,3
+101,5
 100,0
 
-119,9
+111,4
+113,1
 112,9
-110,4
-108,1
-105,8
+113,7
+109,6
+107,7
+104,8
+102,2
+101,5
+100,0
+
+122,7
+124,6
+124,9
+117,5
+115,0
+112,6
+110,2
+104,2
+102,7
 100,0
 
 Von den Mietwerten sind 70 Prozent steuerbar.
 Gemeinden Gruppe 6:
 Aesch, Altbüron, Altwis, Beromünster, Buttisholz, Doppleschwand, Entlebuch,
-Escholzmatt, Ettiswil, Flühli, Grossdietwil, Grosswangen, Hasle, Hildisrieden, Hohenrain,
-Malters, Menznau, Neudorf, Nottwil, Ohmstal, Rain, Roggliswil, Römerswil, Ruswil,
-Schlierbach, Schwarzenberg, Wauwil, Werthenstein, Zell
+Escholzmatt, Ettiswil, Flühli, Grossdietwil, Grosswangen, Hasle, Hildisrieden,
+Hohenrain, Malters, Menznau, Neudorf, Nottwil, Ohmstal, Rain, Roggliswil,
+Römerswil, Ruswil, Schlierbach, Schwarzenberg, Wauwil, Werthenstein, Zell
 Gebäude erstellt:
 
-1984 oder früher
+1986 oder früher
 
-zwischen 1985 und 1999
+zwischen 1987 und 2001
 
-2000 oder später
+2002 oder später
 
 von Grund auf
 neu geschätzt:
@@ -832,52 +956,65 @@ Wertes
 2006
 2007
 2008
-ab 2009
+2009
+2010
+ab 2011
 
-161,2
-139,1
+165,0
+142,3
+131,3
 128,3
-125,3
-124,0
-120,2
-115,9
-114,6
-113,4
-110,8
+126,9
+123,0
+118,6
+117,3
+116,0
+113,3
+112,6
 110,0
-107,5
-104,9
-101,7
+107,3
+104,1
+102,3
+101,5
 100,0
 
-Von den Mietwerten sind 70 Prozent steuerbar.
+152,2
+131,3
+121,1
+119,0
+117,9
+114,9
+111,7
+111,8
+113,5
+113,2
+113,9
+109,8
+107,9
+104,9
+102,3
+101,5
+100,0
 
-148,8
-128,4
-118,4
-116,3
-115,3
+–
+–
+–
+–
+–
+–
+–
+122,1
+124,1
+124,4
+117,3
+114,7
 112,3
-109,2
-109,3
-111,0
-110,7
-111,4
-107,4
-105,5
+110,0
+104,1
 102,6
 100,0
 
-122,3
-119,2
-117,3
-119,3
-119,5
-112,7
-110,2
-108,0
-105,7
-100,0
+Von den Mietwerten sind 70 Prozent steuerbar.
 
 Nr. 625
 
@@ -887,11 +1024,11 @@ Gemeinden Gruppe 7:
 Ebersecken, Hergiswil, Luthern, Marbach, Romoos, Schongau, Ufhusen
 Gebäude erstellt:
 
-1984 oder früher
+1986 oder früher
 
-zwischen 1985 und 1999
+zwischen 1987 und 2001
 
-2000 oder später
+2002 oder später
 
 von Grund auf
 neu geschätzt:
@@ -922,49 +1059,62 @@ Wertes
 2006
 2007
 2008
-ab 2009
+2009
+2010
+ab 2011
 
-160,4
-138,2
-127,5
-124,4
-122,9
-118,6
-114,0
-112,9
+163,8
+141,1
+130,1
+126,9
+125,4
+121,1
+116,4
+115,2
+114,1
 111,8
-109,5
-108,9
-106,6
-104,3
-101,5
+111,2
+108,8
+106,5
+103,6
+102,1
+101,3
 100,0
 
-150,7
-129,9
-119,7
-117,5
-116,5
-113,5
-110,1
-110,2
-111,8
-111,5
-112,2
-107,9
-105,9
-102,8
-100,0
-
-123,6
-120,3
-118,6
+154,4
+133,0
+122,6
 120,4
-120,6
-113,4
-110,8
+119,4
+116,2
+112,8
+112,9
+114,5
+114,2
+114,9
+110,5
 108,4
-106,0
+105,2
+102,4
+101,6
+100,0
+
+–
+–
+–
+–
+–
+–
+–
+123,7
+125,6
+125,8
+118,2
+115,5
+113,0
+110,5
+104,3
+102,8
 100,0
 
 Von den Mietwerten sind 70 Prozent steuerbar.
@@ -972,11 +1122,11 @@ Gemeinden Gruppe 8:
 Vitznau, Weggis
 Gebäude erstellt:
 
-1984 oder früher
+1986 oder früher
 
-zwischen 1985 und 1999
+zwischen 1987 und 2001
 
-2000 oder später
+2002 oder später
 
 von Grund auf
 neu geschätzt:
@@ -1002,62 +1152,98 @@ Wertes
 2001
 2002
 2003
+2004
 
-159,0
-137,2
-126,1
-123,8
-122,6
-119,3
-115,7
-114,5
-113,2
+162,7
+140,4
+129,0
+126,7
+125,4
+122,1
+118,4
+117,1
+115,8
+113,3
 
-152,1
-131,2
-120,6
-118,2
-117,2
-114,1
-110,6
-110,7
-112,3
-
-124,5
-121,1
-119,5
+155,9
+134,5
+123,6
 121,2
+120,1
+117,0
+113,4
+113,5
+115,1
+114,7
+
+–
+–
+–
+–
+–
+–
+–
+124,8
+126,6
+126,7
 
 10
 
 Nr. 625
 
-2004
+Gebäude erstellt:
+
+1986 oder früher
+
+zwischen 1987 und 2001
+
+2002 oder später
+
+von Grund auf
+neu geschätzt:
+
+aktueller Mietwert in %
+des amtlich geschätzten
+Wertes
+
+aktueller Mietwert in %
+des amtlich geschätzten
+Wertes
+
+aktueller Mietwert in %
+des amtlich geschätzten
+Wertes
+
 2005
 2006
 2007
 2008
-ab 2009
+2009
+2010
+ab 2011
 
-110,7
-110,0
-107,5
-104,8
-101,7
+112,5
+109,9
+107,3
+104,0
+102,3
+101,5
 100,0
 
-111,9
-112,6
-108,2
-106,0
-102,8
-100,0
-
-121,3
-113,9
-111,2
+115,5
+110,9
 108,7
-106,2
+105,4
+102,5
+101,6
+100,0
+
+119,0
+116,1
+113,5
+110,9
+104,4
+102,9
 100,0
 
 Von den Mietwerten sind 70 Prozent steuerbar.
@@ -1065,11 +1251,11 @@ Gemeinden Gruppe 9:
 Meggen
 Gebäude erstellt:
 
-1984 oder früher
+1986 oder früher
 
-zwischen 1985 und 1999
+zwischen 1987 und 2001
 
-2000 oder später
+2002 oder später
 
 von Grund auf
 neu geschätzt:
@@ -1100,57 +1286,70 @@ Wertes
 2006
 2007
 2008
-ab 2009
+2009
+2010
+ab 2011
 
-158,4
-136,6
-126,0
-123,5
-122,5
-119,1
-115,4
-114,3
+162,0
+139,7
+128,9
+126,3
+125,2
+121,8
+118,1
+116,9
+115,6
 113,0
+112,3
+109,7
+107,1
+103,9
+102,3
+101,5
+100,0
+
+154,1
+132,8
+122,5
+120,2
+119,2
+116,1
+112,8
+112,9
+114,5
+114,2
+114,9
 110,5
-109,8
-107,3
-104,8
+108,4
+105,2
+102,4
 101,6
+100,0
+
+–
+–
+–
+–
+–
+–
+–
+119,9
+122,0
+122,2
+115,8
+113,4
+111,3
+109,2
+103,7
+102,4
 100,0
 
 Von den Mietwerten sind 70 Prozent steuerbar.
 
-150,4
-129,7
-119,6
-117,4
-116,3
-113,4
-110,1
-110,2
-111,8
-111,5
-112,2
-107,9
-105,9
-102,8
-100,0
-
-120,6
-117,4
-115,6
-117,6
-117,8
-111,6
-109,3
-107,3
-105,2
-100,0
-
 Nr. 625
 
 11
-Anhang 2 6
+Anhang 2 8
 
 Mietwertansätze selbstgenutzter landwirtschaftlicher Betriebswohnungen ab 2010 (§ 1 Absatz 2)
 Mietwertansatz (100%) pro Punkt und Raumeinheit (gemäss Schatzungsprotokoll)
@@ -1244,7 +1443,10 @@ Aesch, Alberswil, Altbüron, Altishofen, Altwis, Ballwil, Beromünster (ohne Gem
 Gunzwil), Buchrain, Büron, Buttisholz, Dagmersellen, Dierikon, Egolzwil, Emmen,
 Ermensee, Ettiswil, Fischbach, Flühli, Gettnau, Geuensee, Grossdietwil, Grosswangen,
 Hergiswil, Hitzkirch (ohne Gemeindeteile Hämikon, Mosen und Retschwil), Hohenrain,
-6
+Honau, Inwil, Knutwil, Luzern (Gemeindeteil Littau), Marbach, Mauensee, Meierskappel,
+Menznau, Nebikon, Neudorf, Pfaffnau, Pfeffikon, Reiden, Rickenbach, Roggliswil,
+
+8
 
 Fassung gemäss Änderung vom 24. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 404).
 
@@ -1252,8 +1454,6 @@ Fassung gemäss Änderung vom 24. November 2009, in Kraft seit dem 1. Januar 201
 
 Nr. 625
 
-Honau, Inwil, Knutwil, Luzern (Gemeindeteil Littau), Marbach, Mauensee, Meierskappel,
-Menznau, Nebikon, Neudorf, Pfaffnau, Pfeffikon, Reiden, Rickenbach, Roggliswil,
 Römerswil, Ruswil, Schenkon, Schötz, Schüpfheim, Sursee, Triengen, Wauwil,
 Werthenstein, Wikon, Willisau, Wolhusen, Zell
 Gemeinden Gruppe 3
