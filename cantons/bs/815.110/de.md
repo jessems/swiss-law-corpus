@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "815.110"
 title: "Verordnung zum Gesetz betreffend die Tagesbetreuung von Kindern"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/13422/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/13423/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3254"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Tagesbetreuungsverordnung
 
 Verordnung zum Gesetz betreffend die Tagesbetreuung von
 Kindern (Tagesbetreuungsverordnung, TBV)
-Vom 25. November 2008 (Stand 1. August 2011)
+Vom 25. November 2008 (Stand 1. Januar 2012)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz betreffend die Tagesbetreuung von Kindern
 (Tagesbetreuungsgesetz) vom 17. September 2003 1), das Gesetz über
@@ -87,9 +87,10 @@ f) 9) …
 Schulen, Kindergärten, Lehr- und Betreuungspersonen des Angebotes der familienergänzenden Tagesbetreuung arbeiten zusammen und
 informieren sich gegenseitig.
 3
-Die Gemeinden Bettingen und Riehen können weitere Betreuungsangebote und Betreuungsverhältnisse unterstützen und für diese Betreuungsangebote und Betreuungsverhältnisse eigene Regelungen für
-den Beitrag der Eltern bzw. Erziehungsberechtigten, für die Mindestbelegung, den Mindestbeitrag sowie die Reduktion der Beiträge für
-die Betreuung von zwei oder mehr Kindern erlassen.
+Die Gemeinden Bettingen und Riehen können weitere Betreuungsangebote und Betreuungsverhältnisse unterstützen und für diese
+Betreuungsangebote und Betreuungsverhältnisse eigene Regelungen
+für den Beitrag der Eltern bzw. Erziehungsberechtigten, für die Mindestbelegung, den Mindestbeitrag sowie die Reduktion der Beiträge
+für die Betreuung von zwei oder mehr Kindern erlassen.
 § 4.
 
 Qualität
@@ -183,8 +184,10 @@ hat.
 
 Amts- und Rechtshilfe
 
-Kantonale Behörden und Amtsstellen leisten der Bewilligungsbehörde Amts- und Rechtshilfe. Die für Bewilligung und Aufsicht verantwortlichen Behörden sind berechtigt, zum Wohl des Kindes insbesondere bei den Gesundheitsdiensten, der Alkohol- und Suchtberatung, bei der Psychiatrischen Universitäts-Poliklinik, bei den Universitären psychiatrischen Kliniken, beim Universitäts-Kinderspital beider Basel, bei der Vormundschaftsbehörde, bei der Abteilung Kindes- und Jugendschutz sowie beim Sozialdienst der Polizei Auskünfte
-über gesuchstellende Personen bzw. über Tageseltern und Betreuungspersonen in Einrichtungen einzuholen.
+Kantonale Behörden und Amtsstellen leisten der Bewilligungsbehörde Amts- und Rechtshilfe. Die für Bewilligung und Aufsicht verantwortlichen Behörden sind berechtigt, zum Wohl des Kindes insbesondere bei den Gesundheitsdiensten, der Abteilung Sucht, bei der
+Psychiatrischen Universitätspoliklinik, bei den Universitären Psychiatrischen Kliniken, beim Universitäts-Kinderspital beider Basel, bei
+der Vormundschaftsbehörde, bei der Abteilung Kindes- und Jugendschutz sowie beim Sozialdienst der Polizei Auskünfte über gesuchstellende Personen bzw. über Tageseltern und Betreuungspersonen in
+Einrichtungen einzuholen. 11)
 1
 
 § 9.
@@ -196,6 +199,10 @@ Mitarbeitende in den Einrichtungen der familienergänzenden Tagesbetreuung sind 
 2
 Mitarbeitenden des zuständigen Departements ist auf Verlangen Zutritt zu den Räumlichkeiten zu gewähren.
 1
+
+11)
+
+§ 8 geändert durch RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
 
 3
 
@@ -211,8 +218,9 @@ III. Planung und Datenbearbeitung
 Alle Personen und Einrichtungen, die über eine Bewilligung zur familienergänzenden Tagesbetreuung verfügen, stellen auf Anfrage die
 für die Planung notwendigen Daten zur Verfügung.
 2
-Diese Informationen unterliegen dem Gesetz über den Schutz von
-Personendaten (Datenschutzgesetz) vom 18. März 1992.
+Diese Informationen unterliegen dem Gesetz über die Information
+und den Datenschutz (Informations- und Datenschutzgesetz) vom 9.
+Juni 2010. 12)
 1
 
 § 11.
@@ -243,7 +251,11 @@ Die Vermittlung geeigneter Angebote durch die Vermittlungsstelle
 ist kostenlos.
 1
 
+12)
+
 4
+
+§ 10 Abs. 2 in der Fassung von § 33 Ziff. 7 der Informations- und Daten schutzverordnung (IDV) vom 9. 8. 2011 (wirksam seit 1. 1. 2012).
 
 Tagesbetreuungsverordnung
 
@@ -270,8 +282,8 @@ V. Anspruchsvoraussetzungen für Beiträge des Kantons und der
 Gemeinden
 § 14.
 
-Voraussetzungen auf Seiten der Kinder und Eltern bzw. der
-Erziehungsberechtigten
+Voraussetzungen auf Seiten der Kinder und Eltern bzw.
+der Erziehungsberechtigten
 
 Beiträge werden auf Antrag für Kinder im Alter zwischen 8 Wochen
 und 14 Jahren mit Wohnsitz im Kanton Basel-Stadt ausgerichtet.
@@ -280,7 +292,7 @@ und 14 Jahren mit Wohnsitz im Kanton Basel-Stadt ausgerichtet.
 § 15.
 Für Angebote gemäss § 3 Abs. 1 dieser Verordnung muss für einen
 Anspruch auf Beiträge auf Seiten der Eltern bzw. der Erziehungsberechtigten zusätzlich zu § 14 dieser Verordnung eine der folgenden
-Voraussetzungen erfüllt sein: 11)
+Voraussetzungen erfüllt sein: 13)
 a)
 die Eltern bzw. Erziehungsberechtigten sind erwerbstätig,
 b)
@@ -295,12 +307,12 @@ die Eltern bzw. Erziehungsberechtigten nehmen Aufgaben im
 Der Beitrag des Kantons oder der Gemeinden muss in einem angemessenen Verhältnis zu den unter Abs. 1 genannten Voraussetzungen
 stehen.
 3
-… 12)
+… 14)
 1
 
-11)
+13)
 
-12)
+14)
 
 § 15 Abs. 1 geändert durch § 30 der Tagesstrukturenverordnung vom 19. 4.
 2011 (wirksam seit 1. 8. 2011).
@@ -319,15 +331,17 @@ ein Anspruch auf Beiträge für
 a)
 gefährdete Kinder, die aufgrund einer Massnahme oder Empfehlung der Abteilung Kindes- und Jugendschutz oder der
 Vormundschaftsbehörde platziert werden oder
-b)
-für behinderte oder von Behinderung bedrohte Kinder mit einer Empfehlung des Heilpädagogischen Dienstes oder
+b) 15) für behinderte oder von Behinderung bedrohte Kinder mit einer Empfehlung des Zentrums für Frühförderung oder
 c)
 für fremdsprachige Kinder zur Verbesserung der sprachlichen
 Integration – im Schulalter aufgrund einer Empfehlung der
 Schulleitung oder des Schulpsychologischen Dienstes.
 1
 
-§ 17. 13) Voraussetzungen für die Gewährung von Beiträgen an Kinder über 14 Jahre
+§ 17. 16)
+
+Voraussetzungen für die Gewährung von Beiträgen an
+Kinder über 14 Jahre
 
 VI. Subventionierte Einrichtungen und Institutionen
 § 18.
@@ -351,10 +365,12 @@ nicht in direkter Linie verwandt sind und/oder nicht im gleichen
 Haushalt leben.
 1
 
-13)
+15)
+16)
 
 6
 
+§ 16 lit. b geändert durch RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
 § 17 aufgehoben durch § 30 der Tagesstrukturenverordnung vom 19. 4. 2011
 (wirksam seit 1. 8. 2011).
 
@@ -409,27 +425,30 @@ Am frühen Morgen vor Kindergarten oder Schule
 Die Wochenbelegung wird errechnet, indem die Belegung an den
 einzelnen Tagen aufaddiert und durch 5 dividiert wird.
 3
-Für Teilzeitbetreuung wird ein Zuschlag von 6% an die Belegung
+Für Teilzeitbetreuung wird ein Zuschlag von 4% an die Belegung
 angerechnet. Das Maximum der Belegung beträgt einschliesslich Faktor und Teilzeitbetreuungszuschlag 70%. Bei einer Belegung von über
-70% wird kein Teilzeitbetreuungszuschlag gewährt.
+70% wird kein Teilzeitbetreuungszuschlag gewährt. 17)
 1
 
+17)
+
+§ 24 Abs. 3 geändert durch RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
+
+7
+
+815.110
 § 25.
 
-Änderung der Belegung und zusätzliche Betreuung in subventionierten Tagesheimen
+Kinderbetreuung
+
+Änderung der Belegung und zusätzliche Betreuung in
+subventionierten Tagesheimen
 
 Wünschen Eltern bzw. Erziehungsberechtigte während einzelnen
 Wochen im Jahr zusätzliche Betreuungszeiten, müssen sie dies bei der
 Vereinbarung des Betreuungsverhältnisses bzw. vor der jährlichen
 Neuberechnung melden.
-1
-
-7
-
-815.110
-
-Kinderbetreuung
-
+2
 Aus der ordentlichen Belegung und der zusätzlichen Betreuung wird
 die Jahresbelegung berechnet.
 3
@@ -440,7 +459,7 @@ Neuberechnung der Belegung und eine Anpassung des Beitrags der
 Eltern bzw. Erziehungsberechtigten. Reduktionen der Belegungen
 sind nur unter Einhaltung der Kündigungsfrist gemäss § 34 dieser
 Verordnung möglich.
-2
+1
 
 § 26.
 
@@ -455,8 +474,8 @@ Zusätzliche kurzfristige Belegungen werden nicht an die Normauslastung angerech
 
 § 27.
 
-Regelungen für Ferien, krankheits- und unfallbedingte sowie
-andere Abwesenheiten in subventionierten Tagesheimen
+Regelungen für Ferien, krankheits- und unfallbedingte
+sowie andere Abwesenheiten in subventionierten Tagesheimen
 
 Tagesheime können Betriebsferien durchführen. Diese betragen in
 der Regel vier Wochen pro Jahr. Die Betriebsferien werden mindestens sechs Monate im Voraus angekündigt.
@@ -474,12 +493,11 @@ für dieses Kind entfallen.
 
 § 28.
 
-Betreuung in einer Tagesfamilie einer subventionierten Trägerschaft
+Betreuung in einer Tagesfamilie einer subventionierten
+Trägerschaft
 
 Die Finanzierung der Betreuung in Tagesfamilien erfolgt ausschliesslich mittels Leistungsvereinbarung über eine Trägerschaft. Die
 Trägerschaft muss die in § 20 dieser Verordnung festgelegten Voraussetzungen erfüllen.
-2
-Die Trägerschaft ist zuständig für die Suche, Eignungsabklärung, Begleitung und angemessene Aus- und Weiterbildung der Tagesfamilien. Die Trägerschaft vermittelt Tagesfamilien in enger Zusammenarbeit mit den Vermittlungsstellen des Kantons und der Gemeinde gemäss § 12 dieser Verordnung.
 1
 
 8
@@ -487,6 +505,9 @@ Die Trägerschaft ist zuständig für die Suche, Eignungsabklärung, Begleitung 
 Tagesbetreuungsverordnung
 
 815.110
+
+Die Trägerschaft ist zuständig für die Suche, Eignungsabklärung, Begleitung und angemessene Aus- und Weiterbildung der Tagesfamilien. Die Trägerschaft vermittelt Tagesfamilien in enger Zusammenarbeit mit den Vermittlungsstellen des Kantons und der Gemeinde gemäss § 12 dieser Verordnung.
+2
 
 § 29.
 Für die Betreuung in Tagesfamilien werden die Regelungen für Ferien, krankheits- und unfallbedingte sowie andere Abwesenheiten analog § 27 dieser Verordnung in den Verträgen zwischen Trägerschaft
@@ -500,7 +521,8 @@ Die Belegung bei der Betreuung in Tagesfamilien wird in Wochenstunden berechnet.
 
 § 31.
 
-Zuschläge für die Betreuung in subventionierten Tagesheimen sowie in Tagesfamilien einer subventionierten Trägerschaft
+Zuschläge für die Betreuung in subventionierten Tagesheimen sowie in Tagesfamilien einer subventionierten
+Trägerschaft
 
 Für die Betreuung von Kindern unter 18 Monaten wird die massgebende Belegung gemäss § 24 dieser Verordnung mit dem Faktor 1,5
 multipliziert.
@@ -511,23 +533,34 @@ der zuständigen Stelle des zuständigen Departements auf Antrag der
 Abteilung Kindes- und Jugendschutz festgelegt.
 3
 Für behinderte oder von Behinderung bedrohte und aufgrund einer
-Empfehlung des Heilpädagogischen Dienstes platzierte Kinder ab 18
+Empfehlung des Zentrums für Frühförderung platzierte Kinder ab 18
 Monaten kann die massgebende Belegung gemäss § 24 dieser Verordnung mit einem individuellen Faktor von maximal 1,5 multipliziert
 werden. Der Faktor wird von der zuständigen Stelle des zuständigen
-Departements auf Antrag des Heilpädagogischen Dienstes festgelegt.
+Departements auf Antrag des Zentrum für Frühförderung festgelegt. 18)
 1
 
 § 32.
 
-Mindestbelegung in subventionierten Tagesheimen sowie in
-Tagesfamilien einer subventionierten Trägerschaft
+Mindestbelegung in subventionierten Tagesheimen sowie
+in Tagesfamilien einer subventionierten Trägerschaft
 
 Die durchschnittliche Mindestbelegung pro Woche beträgt für subventionierte Plätze in Tagesheimen
 a)
 bis zum Kindergarteneintritt mindestens 40% und
 b)
 ab Kindergarteneintritt mindestens 30%.
-2
+1
+
+18)
+
+§ 31 Abs. 3 geändert druch RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
+
+9
+
+815.110
+
+Kinderbetreuung
+
 Die Mindestbelegung für die Beiträge des Kantons oder der Gemeinden an die Betreuung in Tagesfamilien einer subventionierten
 Trägerschaft beträgt
 a)
@@ -537,15 +570,12 @@ b)
 ab Kindergarteneintritt mindestens sechs Stunden pro Woche.
 3
 Für Kinder mit Behinderungen legt die zuständige Stelle des zuständigen Departements die Mindestbelegung individuell fest.
-1
+2
 
-9
+§ 33. 19)
 
-815.110
+Betreuung in Tagesschulen
 
-Kinderbetreuung
-
-§ 33. 14) Betreuung in Tagesschulen
 § 34.
 
 Auflösung des Betreuungsverhältnisses
@@ -553,7 +583,7 @@ Auflösung des Betreuungsverhältnisses
 In subventionierten Tagesheimen sowie in Tagesfamilien einer subventionierten Trägerschaft ist eine Auflösung des Betreuungsverhältnisses jederzeit mit einer zweimonatigen Kündigungsfrist auf das
 Ende eines Monates möglich.
 2
-… 15)
+… 20)
 3
 Vorbehalten bleibt die ausserordentliche Auflösung des Betreuungsverhältnisses aus wichtigen Gründen.
 1
@@ -570,9 +600,10 @@ Stelle des zuständigen Departements oder der Gemeinden ausgerichtet werden.
 Ergänzende Beiträge werden nur ausgerichtet, wenn die Platzierung
 durch die Vermittlungsstelle des Kantons bzw. der Gemeinde erfolgt.
 3
-Ausnahmsweise werden Anträge bei bereits platzierten Kindern geprüft, wenn das Kind seit mindestens einem Jahr in der Institution betreut wird oder wenn das Kind seit mindestens sechs Monaten in der
-Institution betreut wird und sich das Einkommen der Eltern bzw. der
-Erziehungsberechtigten um mindestens 20% verringert hat.
+Ausnahmsweise werden Anträge bei bereits platzierten Kindern geprüft, wenn das Kind seit mindestens einem Jahr in der Institution
+betreut wird oder wenn das Kind seit mindestens sechs Monaten in
+der Institution betreut wird und sich das Einkommen der Eltern bzw.
+der Erziehungsberechtigten um mindestens 20% verringert hat.
 4
 Der Faktor für die Betreuung von Kindern unter 18 Monaten gemäss § 31 Abs. 1 dieser Verordnung wird gewährt. Auf Antrag hin
 werden die Zuschläge gemäss § 31 Abs. 2 und 3 dieser Verordnung
@@ -586,16 +617,8 @@ Verordnung und dem maximalen Beitrag von CHF 1'725 bei einer
 Vollzeitbetreuung.
 1
 
-VII. Investitionsbeiträge des Kantons für subventionierte und
-mitfinanzierte Tagesheime
-§ 36.
-Das zuständige Departement kann im Rahmen des bewilligten Budgets Investitionsbeiträge für die Schaffung neuer Plätze, für die Anpassung bestehender Plätze an bauliche Vorschriften oder für den Bezug neuer Räumlichkeiten gewähren.
-2
-Es besteht kein Rechtsanspruch auf Investitionsbeiträge.
-1
-
-14)
-15)
+19)
+20)
 
 § 33 aufgehoben durch RRB vom 19. 1. 2010 (wirksam seit 9. 8. 2010).
 § 34 Abs. 2 aufgehoben durch § 30 der Tagesstrukturenverordnung vom 19.
@@ -607,17 +630,24 @@ Tagesbetreuungsverordnung
 
 815.110
 
+VII. Investitionsbeiträge des Kantons für subventionierte und
+mitfinanzierte Tagesheime
+§ 36.
+Das zuständige Departement kann im Rahmen des bewilligten Budgets Investitionsbeiträge für die Schaffung neuer Plätze, für die Anpassung bestehender Plätze an bauliche Vorschriften oder für den Bezug neuer Räumlichkeiten gewähren.
+2
+Es besteht kein Rechtsanspruch auf Investitionsbeiträge.
+3
 Das zuständige Departement ist für den Vollzug verantwortlich. Es
 erlässt entsprechende Richtlinien.
 4
 Investitionsbeiträge können zurückgefordert werden, wenn die
 Räumlichkeiten nicht mehr als Tagesheim verwendet werden. Die
 Richtlinien bestimmen den Umfang der Rückforderung.
-3
+1
 
 VIII. Berechnung der Beiträge der Eltern bzw.
 Erziehungsberechtigten an die Tagesbetreuung in Tagesheimen
-und Tagesfamilien 16)
+und Tagesfamilien 21)
 § 37.
 
 Grundsatz
@@ -631,8 +661,7 @@ von bedarfsabhängigen Sozialleistungen (SoHaV) vom 25. November
 
 § 38.
 
-Massgebliches Einkommen gemäss § 6 Abs. 2 lit. e SoHaG
-für einen Drei- und Mehrpersonenhaushalt
+Massgebliches Einkommen gemäss § 6 Abs. 2 lit. e SoHaG für einen Drei- und Mehrpersonenhaushalt
 
 Das massgebliche Einkommen gemäss § 6 Abs. 2 lit. e SoHaG für
 einen Drei- und Mehrpersonenhaushalt reduziert sich im Rahmen
@@ -643,38 +672,37 @@ eine vierte Person um CHF 8'000, für eine fünfte Person um CHF
 
 § 39.
 
-Höhe der Beiträge der Eltern bzw. Erziehungsberechtigten an
-die Tagesbetreuung
+Höhe der Beiträge der Eltern bzw. Erziehungsberechtigten an die Tagesbetreuung
 
 Bei einem gemäss § 38 dieser Verordnung berechneten Einkommen
 bis CHF 60'000 beträgt der Beitrag der Eltern bzw. Erziehungsberechtigten an die Tagesbetreuung 10 Prozent dieses Einkommens.
 2
 Bei einem gemäss § 38 dieser Verordnung berechneten Einkommen
 von mehr als CHF 60'000 erhöht sich der Beitrag der Eltern bzw. Erziehungsberechtigten an die Tagesbetreuung je CHF 1'000 zusätzliches Einkommen um 0,1 Prozent.
-3
+1
+
+21)
+
+Titel VIII. in der Fassung des RRB vom 19. 1. 2010 (wirksam seit 9. 8. 2010).
+
+11
+
+815.110
+
+Kinderbetreuung
+
 Bei Teilzeitbetreuung in Tagesheimen reduziert sich der Ansatz prozentual entsprechend dem Betreuungsverhältnis.
 4
 Für die Betreuung in Tagesfamilien wird ein Stundenansatz berechnet, indem der errechnete Jahresbeitrag für eine Betreuung von 100
-Prozent durch 1920 dividiert wird. 17)
+Prozent durch 1920 dividiert wird. 22)
 5
 Werden die Unterlagen, die zur Berechnung des Beitrags der Eltern
 bzw. der Erziehungsberechtigten an die Tagesbetreuung nötig sind,
 nicht oder verspätet vorgelegt, so kann die zuständige Stelle eine
 Schätzung des Beitrages vornehmen.
-1
+3
 
-16)
-17)
-
-Titel VIII. in der Fassung des RRB vom 19. 1. 2010 (wirksam seit 9. 8. 2010).
-§ 39 Abs. 4 geändert durch RRB vom 19. 1. 2010 (wirksam seit 9. 8. 2010).
-
-11
-
-815.110
 § 40.
-
-Kinderbetreuung
 
 Minimalbeitrag
 
@@ -699,7 +727,7 @@ Bei Teilzeitbetreuung in Tagesheimen reduziert sich der Ansatz prozentual entspr
 Der Maximalbeitrag für die Betreuung in Tagesfamilien beträgt
 CHF 11 pro Betreuungsstunde.
 4
-... 18)
+... 23)
 1
 
 § 42.
@@ -722,31 +750,33 @@ Auf den Minimalbeitrag gemäss § 40 dieser Verordnung wird keine
 Reduktion der Beiträge für die Betreuung von zwei oder mehr Kindern gewährt.
 1
 
-§ 43. 19) Härtefallregelung
-Ist der errechnete ordentliche Beitrag der Eltern bzw. der Erziehungsberechtigten an die Tagesbetreuung nicht tragbar, weil die effektiv verfügbaren Mittel gegenüber dem Durchschnitt wesentlich geringer sind, können betroffene Eltern bzw. Erziehungsberechtigte
-einen Antrag an die zuständige Stelle des zuständigen Departements
-richten. Diese prüft die finanziellen Verhältnisse im Einzelnen und
-setzt anschliessend einen allenfalls abweichenden Beitrag der Eltern
-bzw. Erziehungsberechtigten an die Tagesbetreuung fest.
-1
+22)
+23)
 
-18)
-19)
-
+§ 39 Abs. 4 geändert durch RRB vom 19. 1. 2010 (wirksam seit 9. 8. 2010).
 § 41 Abs. 4 aufgehoben durch RRB vom 19. 1. 2010 (wirksam seit 9. 8. 2010).
-§ 43 in der Fassung des RRB vom 19. 1. 2010 (wirksam seit 9. 8. 2010).
 
 12
 
 Tagesbetreuungsverordnung
 
+§ 43. 24)
+
 815.110
 
+Härtefallregelung
+
+Ist der errechnete ordentliche Beitrag der Eltern bzw. der Erziehungsberechtigten an die Tagesbetreuung nicht tragbar, weil die effektiv verfügbaren Mittel gegenüber dem Durchschnitt wesentlich geringer sind, können betroffene Eltern bzw. Erziehungsberechtigte
+einen Antrag an die zuständige Stelle des zuständigen Departements
+richten. Diese prüft die finanziellen Verhältnisse im Einzelnen und
+setzt anschliessend einen allenfalls abweichenden Beitrag der Eltern
+bzw. Erziehungsberechtigten an die Tagesbetreuung fest.
+2
 Setzt die zuständige Stelle des zuständigen Departements einen abweichenden Beitrag der Eltern bzw. Erziehungsberechtigten an die
 Tagesbetreuung fest, gilt dieser Beitrag ab dem ersten Tag des Folgemonats nach Eingang des Gesuchs für maximal 12 Monate.
 3
 Das zuständige Departement erlässt entsprechende Richtlinien.
-2
+1
 
 § 44.
 
@@ -758,7 +788,10 @@ Pauschalbetrag.
 Das zuständige Departement legt die Pauschalbeträge fest.
 1
 
-§ 45. 20) Zuständige Stelle für die Beitragsberechnung
+§ 45. 25)
+
+Zuständige Stelle für die Beitragsberechnung
+
 Die Beitragsberechnung erfolgt durch die zuständige Stelle des zuständigen Departements. Die Höhe des Beitrages wird den Eltern
 bzw. den Erziehungsberechtigten mittels Verfügung mitgeteilt.
 2
@@ -771,36 +804,29 @@ Rechnung eingezogen.
 
 IX. Tagesschulen und schulergänzende Angebote (Verpflegung,
 Betreuung und Förderung an Mittagstischen, am Nachmittag und
-in Tagesferien) 21)
-§ 46. 22)
+in Tagesferien) 26)
+§ 46. 27)
 1
 
 …
 
-§ 47. 23)
+§ 47. 28)
 1
 
 …
 
-§ 48. 24)
-§ 49. 25) Trägerschaften
-
+§ 43 in der Fassung des RRB vom 19. 1. 2010 (wirksam seit 9. 8. 2010).
 § 45 in der Fassung des RRB vom 19. 1. 2010 (wirksam seit 9. 8. 2010).
 Titel IX. in der Fassung des RRB vom 19. 1. 2010 (wirksam seit 9. 8. 2010).
-22)
+27)
 § 46 aufgehoben durch § 30 der Tagesstrukturenverordnung vom 19. 4. 2011
 (wirksam seit 1. 8. 2011).
-23)
+28)
 § 47 aufgehoben durch § 30 der Tagesstrukturenverordnung vom 19. 4. 2011
 (wirksam seit 1. 8. 2011).
 24)
-§ 48 aufgehoben durch § 30 der Tagesstrukturenverordnung vom 19. 4. 2011
-(wirksam seit 1. 8. 2011).
 25)
-§ 49 aufgehoben durch § 30 der Tagesstrukturenverordnung vom 19. 4. 2011
-(wirksam seit 1. 8. 2011).
-20)
-21)
+26)
 
 13
 
@@ -808,9 +834,22 @@ Titel IX. in der Fassung des RRB vom 19. 1. 2010 (wirksam seit 9. 8. 2010).
 
 Kinderbetreuung
 
-§ 50. 26) Beiträge des Kantons und der Gemeinden
-§ 51. 27) Elternbeiträge in Form von Pauschalen
-§ 51a. 28) Härtefallregelung
+§ 48. 29)
+§ 49. 30)
+
+Trägerschaften
+
+§ 50. 31)
+
+Beiträge des Kantons und der Gemeinden
+
+§ 51. 32)
+
+Elternbeiträge in Form von Pauschalen
+
+§ 51a. 33)
+
+Härtefallregelung
 
 X. Beiträge an die Betreuung in der Familie
 § 52.
@@ -833,7 +872,30 @@ CHF 100 bis CHF 2'000 in Rechnung gestellt werden.
 3
 Für spezielle Beratungen, für die Vermittlung von geeigneten Räumlichkeiten und für die Beratung und Mitwirkung bei Fort- und Weiterbildungsanlässen können Gebühren zwischen CHF 100 und CHF
 250 pro Stunde in Rechnung gestellt werden.
-4
+1
+
+§ 48 aufgehoben durch § 30 der Tagesstrukturenverordnung vom 19. 4. 2011
+(wirksam seit 1. 8. 2011).
+30)
+§ 49 aufgehoben durch § 30 der Tagesstrukturenverordnung vom 19. 4. 2011
+(wirksam seit 1. 8. 2011).
+31)
+§ 50 aufgehoben durch § 30 der Tagesstrukturenverordnung vom 19. 4. 2011
+(wirksam seit 1. 8. 2011).
+32)
+§ 51 aufgehoben durch § 30 der Tagesstrukturenverordnung vom 19. 4. 2011
+(wirksam seit 1. 8. 2011).
+33)
+§ 51a aufgehoben durch § 30 der Tagesstrukturenverordnung vom 19. 4. 2011
+(wirksam seit 1. 8. 2011).
+29)
+
+14
+
+Tagesbetreuungsverordnung
+
+815.110
+
 Gebühren wegen Meldepflichtverletzungen richten sich nach § 39
 SoHaV.
 5
@@ -843,28 +905,10 @@ Vermittlungsauftrag weniger als einen Monat vor dem gewünschten
 Eintrittsdatum zurück, können die Vermittlungsstellen die Kosten für
 den Aufwand im Umfang von CHF 100 bis CHF 250 in Rechnung
 stellen.
-1
-
-§ 50 aufgehoben durch § 30 der Tagesstrukturenverordnung vom 19. 4. 2011
-(wirksam seit 1. 8. 2011).
-§ 51 aufgehoben durch § 30 der Tagesstrukturenverordnung vom 19. 4. 2011
-(wirksam seit 1. 8. 2011).
-28)
-§ 51a aufgehoben durch § 30 der Tagesstrukturenverordnung vom 19. 4. 2011
-(wirksam seit 1. 8. 2011).
-26)
-
-27)
-
-14
-
-Tagesbetreuungsverordnung
-
-815.110
-
+6
 Die Voraussetzungen zur Erhebung von Verzugszinsen, Mahngebühren und Umtriebsgebühren für Inkassomassnahmen sowie deren
 Höhe richten sich nach den Bestimmungen der Verordnung zum Gesetz über die Verwaltungsgebühren vom 20. Juni 1972.
-6
+4
 
 XII. Vollzug
 § 54.
@@ -883,8 +927,7 @@ PAVO sowie den Vorschriften des kantonalen Übertretungsstrafgesetzes geahndet.
 
 § 56.
 
-Rechtsmittelverfahren bei Verfügungen betreffend Beiträge
-von Eltern bzw. Erziehungsberechtigten sowie betreffend Gebühren wegen Meldepflichtverletzung
+Rechtsmittelverfahren bei Verfügungen betreffend Beiträge von Eltern bzw. Erziehungsberechtigten sowie betreffend Gebühren wegen Meldepflichtverletzung
 
 Betroffene Personen von Verfügungen betreffend Beiträge von Eltern bzw. Erziehungsberechtigten gemäss dieser Verordnung sowie
 betreffend Gebühren wegen Meldepflichtverletzung gemäss § 39 SoHaV mit Wohnsitz in der Stadt Basel können nach den Bestimmungen des Gesetzes betreffend die Organisation des Regierungsrates
@@ -898,7 +941,12 @@ Gemeinderat erheben. Gegen Entscheide des Gemeinderats kann gemäss dem in Abs. 
 Regierungsrat erhoben werden.
 1
 
+15
+
+815.110
 § 57.
+
+Kinderbetreuung
 
 Rechtsmittelverfahren bei Verfügungen betreffend Bewilligungen
 
@@ -906,12 +954,7 @@ Betroffene Personen oder Institutionen können gegen Verfügungen
 betreffend Bewilligungen gemäss Kapitel II dieser Verordnung Rekurs gemäss den Bestimmungen des Organisationsgesetzes an das zuständige Departement erheben.
 1
 
-15
-
-815.110
 § 58.
-
-Kinderbetreuung
 
 Verfügungsbegründung und Rechtsmittelbelehrung
 
@@ -922,7 +965,8 @@ eine Rechtsmittelbelehrung verzichten, wenn die Verfügung den Begehren der Gesu
 XIV. Übergangs- und Schlussbestimmungen
 § 59.
 
-Anpassung der Elternbeiträge an die Gesetzgebung der Harmonisierung
+Anpassung der Elternbeiträge an die Gesetzgebung der
+Harmonisierung
 
 Eine Neuberechnung sämtlicher im Zeitpunkt des Wirksamwerdens
 dieser Verordnung laufender Beiträge von Eltern bzw. Erziehungsberechtigten erfolgt innerhalb der von § 28 Abs. 2 SoHaG festgelegten
