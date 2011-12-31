@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Zolltarifgesetz vom 9. Oktober 1986 (ZTG)"
 short: "ZTG"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20110101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Zolltarifgesetz
 632.10
 
 (ZTG)
-vom 9. Oktober 1986 (Stand am 1. Januar 2011)
+vom 9. Oktober 1986 (Stand am 1. Januar 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 28 und 29 der Bundesverfassung1,
@@ -247,7 +247,7 @@ die Festlegung, Änderung und Verteilung von Zollkontingenten nach Artikel 4 Abs
 Eingefügt durch Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997
 (AS 1997 2236; BBl 1997 II 1).
 Die Liste LIX-Schweiz-Liechtenstein wurde nicht in der Amtlichen Sammlung
-veröffentlicht. Ein Separatdruck (Stand 1. Jan. 1996) kann bei der Eidgenössischen
+veröffentlicht. Ein Separatdruck kann bei der Eidgenössischen
 Zollverwaltung (Oberzolldirektion, Hauptabteilung Zolltarif, 3003 Bern,
 Telefax: 031/322 78 72) bezogen oder eingesehen werden (nur in französischer Sprache
 erhältlich).
@@ -400,21 +400,21 @@ Generaltarif29
 
 29
 
-Der Generaltarif und seine Änd. werden nach Art. 5 Abs. 1 des Publikationsgesetzes vom
-18. Juni 2004 (SR 170.512) in der Amtlichen Sammlung nicht veröffentlicht
+Der Generaltarif und seine Änd. werden nach Art. 15 der Publikationsverordnung vom
+17. Nov. 2004 (SR 170.512.1) nicht in der Systematischen Sammlung veröffentlicht
 (siehe AS 1987 1876 2311, 1988 1067, 1989 139 Art. 1 1124 Art. 1 2389 Art. 1,
 1991 1599 Art. 1, 1992 1232 Art. 1, 1993 955 Anhang 2004 Art. 1, 1994 1430 Art. 1 1634
 Ziff. I 9 2785 Art. 1, 1995 1829 Art. 1 4932 Art. 1 und 2 5366 Art. 1, 1996 3045 Anhang
 Ziff. 1 3310 Art. 1 3371 Anhang 2 Ziff. 3, 1997 2236 2632 Art. 1 2633 Art. 1 2831 Art. 1,
 1998 1592 Art. 1, 1999 314 Art. 1 1514 Art. 1 1709 Art. 1 1727 Art. 1, 2001 2091 Art. 1
-2409 Art. 1 Abs. 2, 2002 3643, 2003 529 Art. 1, 2005 503 Art. 1 und 2 5447 Art. 1, 2006
-867 2995 Art. 1–3, 2007 2271 Art. 1 2885 Art. 1 2887 Art. 1, 2010 5057 Ziff. I Abs. 1).
-Der Text dieser Änd. kann bei der Oberzolldirektion, 3003 Bern, eingesehen werden.
-Ausserdem werden diese Änd. in den Generaltarif aufgenommen, der im Internet unter
-www.ezv.admin.ch publiziert wird.
+2409 Art. 1 Abs. 2, 2002 3643, 2003 529 Art. 1, 2005 503 Art. 1 und 2 5447 Art. 1,
+2006 867 2995 Art. 1–3, 2007 2271 Art. 1 2885 Art. 1 2887 Art. 1, 2010 5057 Ziff. I
+Abs. 1, 2011 3331 Art. 1 und 2 5249 Ziff. I Abs. 1 5923 Art. 1 ).
+Diese Änd. werden in den Generaltarif aufgenommen, der im Internet publiziert wird:
+www.ezv.admin.ch
 Die Änd. werden ebenfalls in den gestützt auf Art. 15 Abs. 2 des vorliegenden Gesetzes
-herausgegebenen Zolltarif übernommen, der im Internet unter www.tares.ch konsultiert
-werden kann.
+herausgegebenen Zolltarif übernommen, der im Internet konsultiert werden kann:
+www.tares.ch
 
 7
 

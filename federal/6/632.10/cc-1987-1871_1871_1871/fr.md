@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Loi du 9 octobre 1986 sur le tarif des douanes (LTaD)"
 short: "LTaD"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20110101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi sur le tarif des douanes
 632.10
 
 (LTaD)
-du 9 octobre 1986 (Etat le 1er janvier 2011)
+du 9 octobre 1986 (Etat le 1er janvier 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 28 et 29 de la constitution1,
@@ -134,7 +134,7 @@ depuis le 1er janv. 1999 (RO 1998 3033; FF 1996 IV 1).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er fév. 1992
 (RO 1992 217; FF 1991 I 1092).
 
-Tarif des douanes – LF
+Tarif des douanes. LF
 
 Section 3
 
@@ -189,11 +189,11 @@ Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis
 le 1er juillet 1995 (RO 1995 1826; FF 1994 IV 995).
 Anciennement art. 10.
 Anciennement section 6.
-Nouvelle teneur selon le ch. I de la LF du 30 avril 1997, en vigueur depuis
-le 1er octobre 1997 (RO 1997 2236; FF 1997 II 1).
+Nouvelle teneur selon le ch. I de la LF du 30 avril 1997, en vigueur depuis le 1er oct. 1997
+(RO 1997 2236; FF 1997 II 1).
 Anciennement art. 11.
-Titre introduit par le ch. I de la LF du 30 avril 1997, en vigueur depuis
-le 1er octobre 1997 (RO 1997 2236; FF 1997 II 1).
+Introduit par le ch. I de la LF du 30 avril 1997, en vigueur depuis le 1er oct. 1997
+(RO 1997 2236; FF 1997 II 1).
 RS 0.632.11
 
 3
@@ -256,12 +256,11 @@ c.
 fixation, modification et répartition des contingents tarifaires de produits
 agricoles prévus à l’art. 4, al. 3, let. c.20
 
-Introduit par le ch. I de la LF du 30 avril 1997, en vigueur depuis le 1er octobre 1997
+Introduit par le ch. I de la LF du 30 avril 1997, en vigueur depuis le 1er oct. 1997
 (RO 1997 2236; FF 1997 II 1).
-La liste LIX-Suisse-Liechtenstein n’a pas été publiée dans le Recueil officiel.
-On peut la consulter (état au 1er janvier 1996) ou s’en procurer un tiré à part
-auprès de l’Administration fédérale des douanes (Direction générale des douanes,
-Division principale Tarif douanier, 3003 Berne, fax 031/322 78 72).
+La liste LIX-Suisse-Liechtenstein n’a pas été publiée au RO. Commande: Administration
+fédérale des douanes, Direction générale des douanes, Division principale Tarif douanier,
+3003 Berne.
 Introduite par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er juillet 1995
 (RO 1995 1826; FF 1994 IV 995).
 Nouvelle teneur selon le ch. 3 de l’annexe à la loi du 29 avril 1998 sur l’agriculture,
@@ -270,7 +269,7 @@ RS 910.1
 Nouvelle teneur selon le ch. 3 de l’annexe à la loi du 29 avril 1998 sur l’agriculture,
 en vigueur depuis le 1er janv. 1999 (RO 1998 3033; FF 1996 IV 1).
 
-Tarif des douanes – LF
+Tarif des douanes. LF
 
 Art. 11
 
@@ -335,7 +334,7 @@ modifiées.
 28
 
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
-cette modification dans tout le présent texte.
+cette mod. dans tout le texte.
 Anciennement section 4.
 Anciennement art. 8.
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis
@@ -409,7 +408,7 @@ Art. 1 de l’O du 4 nov. 1987 (RO 1987 2309).
 Ch. IV de la LF du 24 mars 2000 sur l’abrogation de la loi sur le blé, en vigueur depuis
 le 1er juillet 2001 (RO 2001 1539; FF 1999 8599).
 
-Tarif des douanes – LF
+Tarif des douanes. LF
 
 632.10
 
@@ -419,20 +418,16 @@ Tarif des douanes suisses33
 
 33
 
-Conformément à l’art. 5 al. 1 de la loi du 18 juin 2004 sur les publications officielles
-(RS 170.512), le tarif général et ses modifications ne sont pas publiés au RO
-(voir RO 1987 1876 2311, 1988 1067, 1989 139 art. 1 1124 art. 1 2389 art. 1,
-1991 1599 art. 1, 1992 1232 art. 1, 1993 955 annexe 2004 art. 1, 1994 1430 art. 1 1634
-ch. I 9 2785 art. 1, 1995 1829 art. 1 4932 art. 1 et 2 5366 art. 1, 1996 3045 annexe ch. 1
-3310 art. 1 3371 annexe 2 ch. 3, 1997 2236 2632 art. 1 2633 art. 1 2831 art. 1, 1998 1592
-art. 1, 1999 314 art. 1 1514 art. 1 1709 art. 1 1727 art. 1, 2001 2091 art. 1 2409 art. 1 al. 2,
-2002 3643, 2003 529 art. 1, 2005 503 art. 1 et 2 5447 art. 1, 2006 867 2995 art. 1 à 3,
-2007 2271 art. 1 2885 art. 1 2887 art. 1, 2010 5057 ch. I al. 1).
-Le texte de ces modifications peut être consulté auprès de la Direction générale
-des douanes, 3003 Berne. En outre, ces modifications sont reprises dans le tarif général
-qui est disponible sous le lien Internet http://www.ezv.admin.ch.
-Les modifications seront également insérées dans le tarif des douanes, édité en vertu de
-l’art. 15 al. 2 du présent texte qui peut être consulté à l’adresse Internet: www.tares.ch.
+Conformément à l’art. 15 de l’O du 17 nov. 2004 sur les publications officielles
+(RS 170.512.1), le tarif général n'est pas publié au RS (voir RO 1987 1876 2311,
+1988 1067, 1989 139 art. 1 1124 art. 1 2389 art. 1, 1991 1599 art. 1, 1992 1232 art. 1,
+1993 955 annexe 2004 art. 1, 1994 1430 art. 1 1634 ch. I 9 2785 art. 1, 1995 1829 art. 1
+4932 art. 1 et 2 5366 art. 1, 1996 3045 annexe ch. 1 3310 art. 1 3371 annexe 2 ch. 3,
+1997 2236 2632 art. 1 2633 art. 1 2831 art. 1, 1998 1592 art. 1, 1999 314 art. 1 1514 art. 1
+1709 art. 1 1727 art. 1, 2001 2091 art. 1 2409 art. 1 al. 2, 2002 3643, 2003 529 art. 1,
+2005 503 art. 1 et 2 5447 art. 1, 2006 867 2995 art. 1 à 3, 2007 2271 art. 1 2885 art. 1
+2887 art. 1, 2010 5057 ch. I al. 1, 2011 3331 art. 1 et 2, 5249 ch. I al. 1 et 5923 art. 1). Les
+mod. sont insérées dans le tarif général (www.ezv.admin.ch) et le tarif des douanes, publié en vertu de l’art. 15, al. 2 LTaD (www.tares.ch).
 
 7
 
