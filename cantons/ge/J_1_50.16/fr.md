@@ -1,59 +1,59 @@
 ---
 jurisdiction: "GE"
 number: "J 1 50.16"
-title: "Contrat-type de travail pour les travailleuses et travailleurs du secteur de l'esthétique"
+title: "Contrat-type de travail des esthéticiennes"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/179103/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/179106/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31767"
 format: "pdf"
 ---
 
-Contrat-type de travail pour les
-travailleuses et travailleurs du
-secteur de l'esthétique
-(CTT-TSE)
+Contrat-type de travail des esthéticiennes
+(CTT-Esthé)
 
 J 1 50.16
 
 Tableau historique
+du 13 décembre 2011 (a)
+(Entrée en vigueur : 1 er janvier 2012)
 
-du 28 août 2007(a)
-(Entrée en vigueur : 1 er octobre 2007)
-Etat au 1 er janvier 2011
+Etat au 1 er janvier 2012
 
 LA CHAMBRE DES RELATIONS COLLECTIVES DE TRAVAIL,
-vu les articles 359 et suivants du Code des obligations (CO) et notamment les articles 360a à 360f;
-vu larticle 1, alinéa 1, lettre c, de la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999, et les articles 20 et 20A de son
-règlement d​application;
-vu les articles 33 et 34 de la loi sur l​inspection et les relations du travail, du 12 mars 2004;
-vu les décisions du Conseil de surveillance du marché de lemploi agissant en tant que commission tripartite cantonale au sens de larticle 360b,
-alinéa 1 CO, des 24 novembre 2006 et 8 juin 2007;
-attendu que ces décisions constatent dans le secteur de l'esthétique une sous-enchère abusive et répétée au sens de larticle 360b, alinéa 3 CO, et
-proposent en conséquence à la Chambre des relations collectives de travail dédicter pour ce secteur, en application de larticle 360a CO, un contrat-type
-de travail fixant des salaires minimaux impératifs;
-vu la délibération de la Chambre décidant de donner suite à cette proposition;
-attendu que la Chambre considère que les résultats des travaux menés au sein du Conseil de surveillance du marché de lemploi tiennent lieu de
-consultation au sens de l​article 20, alinéa 3, du règlement d​application de la loi concernant la Chambre des relations collectives de travail,
+vu les articles 359 à 360f du Code des obligations (CO), 1, alinéa 1, lettre c, de la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999,
 édicte le présent contrat-type :
-Art. 1
-Champ d'application
-Sont considérés comme travailleuses et travailleurs du secteur de l'esthétique, au sens du présent contrat-type, les esthéticiennes et/ou les prothésistes
-ongulaires exerçant dans des instituts de beauté.
-Art. 2(1)
-Salaires
-Les salaires minima impératifs pour les travailleuses et travailleurs du
-secteur de l​esthétique sont les suivants :
-a) 3 430 F par mois pour un horaire hebdomadaire de 40 heures;
-b)
 
-Art. 3
+Chapitre I Dispositions générales
+Art. 1 Champ d'application
+1 Sont considérés comme travailleuses et travailleurs du secteur de l'esthétique, au sens du présent contrat-type, les esthéticiennes et/ou les prothésistes ongulaires exerçant dans
+des instituts de beauté.
+2 Le mot « esthéticiennes » s’applique aux travailleurs des deux sexes.
 
-19,85 F par heure pour un horaire hebdomadaire inférieur à
-40 heures.
-Entrée en vigueur
+Chapitre II Obligations de l'employeur
+Art. 2 Salaires (art. 322 et 360a CO)
+1 Le salaire minimum est de 3 466 F par mois.
+2 Le salaire minimum prévu à l'alinéa 1 a un caractère impératif au sens de l'article 360a CO pour une durée de travail hebdomadaire de 40 heures.
+3 En cas de travail à temps partiel, le salaire minimum est calculé prorata temporis.
+4 Le caractère impératif du salaire minimum est prorogé jusqu’au 31 décembre 2015.
 
-Le présent contrat-type entre en vigueur le 1 er octobre 2007. Il est valable pour une durée de quatre ans, soit jusqu​au 30 septembre 2011.
+Chapitre III Autorités
+Art. 3 Surveillance
+1 L'office cantonal de l'inspection et des relations du travail est l'organe de surveillance.
+2 Il est chargé notamment de contrôler les conditions de travail des jeunes gens et des personnes en formation ainsi que la sécurité des installations.
+Art. 4 Juridiction
+Le Tribunal des prud'hommes est compétent pour statuer sur les différends individuels se rapportant au présent contrat-type.
+
+Chapitre IV Dispositions finales
+Art. 5 Clause abrogatoire
+Le contrat-type de travail pour les travailleuses et travailleurs du secteur de l'esthétique, du 28 août 2007, est abrogé.
+Art. 6 Entrée en vigueur
+Le présent contrat-type de travail entre en vigueur le 1 er janvier 2012.
+Le président de la Chambre : Gabriel AUBERT
+NOTE
+Le présent CTT peut être téléchargé sur le site Internet du service de la législation du canton de Genève, à l'adresse suivante : http://www.ge.ch/legislation/rsg/f/rsg_j1_50p16.html
+Des informations complémentaires sont disponibles sur le site Internet de l'office cantonal de l'inspection et des relations du travail (OCIRT) à l'adresse suivante : http://www.ge.ch/ocirt/
+(suivre le lien « Contrats-types de travail »).
 
 RSG
 
@@ -61,20 +61,13 @@ Intitulé
 
 J 1 50.16
 
-CT de travail pour les travailleuses et travailleurs du secteur de l’esthétique
+CTT des esthéticiennes
+
+a. contrat-type édicté par la Chambre des relations collectives de travail
+Modification : néant
 
 Date d'adoption
+13.12.2011
 
 Entrée en vigueur
-
-28.08.2007
-
-01.10.2007
-
-08.12.2009
-
-01.01.2010
-
-a. contrat-type édicté par la Chambre des relations collectives de travail a.
-Modification :
-1. n.t. : 2
+01.01.2012
