@@ -3,17 +3,17 @@ jurisdiction: "NW"
 number: "826.3"
 title: "Gesetz über das Halten von Hunden"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/63745/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/63751/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12171"
 format: "pdf"
 ---
 
-826.3 Gesetz über das Halten von Hunden (Hundegesetz)
+826.3 Gesetz über das Halten von Hunden (Hundegesetz, HuG) 12
 vom 4. Februar 2004 1
 Der Landrat von Nidwalden,
-gestützt auf Art. 32 und 60 der Kantonsverfassung, in Ausführung von Art. 30 und 59 des eidgenössischen
-Tierseuchengesetzes vom 1. Juli 1966 (TSG) 2 ,
+gestützt auf Art. 32 und 60 der Kantonsverfassung, in Ausführung von Art. 30 und 59 des Tierseuchengesetzes vom 1.
+Juli 1966 (TSG) 2 sowie Art. 78 und 79 der Tierschutzverordnung vom 23. April 2008 (TSchV) 11 , 12
 beschliesst:
 I.
 
@@ -81,13 +81,9 @@ wenn ihr Hund einen Menschen oder ein Tier bedroht oder angreift.
 
 Art. 5
 
-Meldung von Angriffen und Bedrohungen
+Meldung von Angriffen und Aggressionsverhalten 12
 
-1 Der Kanton bezeichnet eine Stelle, bei der Bissverletzungen von Hunden und Bedrohungen aller Art durch Hunde
-gemeldet werden können.
-2 Betroffene sowie informierte Personen, insbesondere Ärztinnen und Ärzte, Tierärztinnen und Tierärzte, die Polizei
-und Versicherer sind angehalten, derartige Vorkommnisse zu melden.
-
+Die Meldepflicht für Vorfälle mit Hunden richtet sich nach der Tierschutzverordnung 11 .
 Art. 6
 
 Massnahmen
@@ -109,6 +105,7 @@ ein schwerwiegender Verdacht einer Bedrohung besteht;
 4.
 
 Verhaltensauffälligkeiten festgestellt werden.
+
 2 Es kann insbesondere:
 
 1.
@@ -165,8 +162,8 @@ Streunende Hunde
 1 Das zuständige Amt sorgt auf Kosten der Halterin oder des Halters für die Unterbringung und Pflege streunender
 Hunde.
 2 Schwerkranke oder seuchenverdächtige Hunde können vor Ablauf der Frist von zwei Monaten gemäss Art. 722 des
-Schweizerischen Zivilgesetzbuches 7 ohne Entschädigung eingeschläfert werden.
 
+Schweizerischen Zivilgesetzbuches 7 ohne Entschädigung eingeschläfert werden.
 B.
 
 Zucht
@@ -338,7 +335,7 @@ Inkrafttreten
 Endnoten
 1
 
-A 2004, 255, 695, 1600, 1717, 2035; Datum des Inkrafttretens: 1. Januar 2005
+A 2004, 255, 695, 1600, 1717, 2035; in Kraft seit 1. Januar 2005
 
 2
 
@@ -375,3 +372,11 @@ NG 826.11
 10
 
 Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+
+11
+
+SR 455.1
+
+12
+
+Fassung gemäss Landratsbeschluss vom 19. Oktober 2011, A 2011, 1377, A 2012, 100; in Kraft seit 1. Januar 2012
