@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "221.2"
 title: "Einführungsgesetz zur Schweizerischen Zivilprozessordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/81160/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/81162/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16432"
 format: "pdf"
 ---
@@ -12,12 +12,12 @@ format: "pdf"
 221.2
 Einführungsgesetz zur Schweizerischen
 Zivilprozessordnung (EG ZPO)
-Vom 10. März 2010 (Stand 1. Januar 2011)
+Vom 10. März 2010 (Stand 1. Januar 2012)
 
 Der Kantonsrat von Solothurn
 gestützt auf die Schweizerische Zivilprozessordnung (Zivilprozessordnung,
 ZPO) vom 19. Dezember 20081) und Artikel 87 und 89 der Verfassung des
-Kantons Solothurn (KV) vom 8. Juni 19862)
+Kantons Solothurn (KV) vom 8. Juni 1986 2)
 nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom
 22. Dezember 2009 (RRB Nr. 2009/2466)
 beschliesst:
@@ -94,7 +94,7 @@ Sie stellen die Bescheinigung über die Rechtskraft eines Urteils aus.
 1
 In folgenden Fällen gilt das summarische Verfahren gemäss ZPO:
 a)
-Schweizerisches Zivilgesetzbuch (ZGB)3):
+Schweizerisches Zivilgesetzbuch (ZGB) 3):
 1.
 Losbildung bei der Erbteilung (Art. 611 Abs. 2);
 2.
@@ -105,9 +105,8 @@ Anordnung der Inventaraufnahme bei der Nutzniessung
 (Art. 763);
 4.
 Hinterlegung von geschuldeten Beträgen durch den Grundpfandschuldner (Art. 861 Abs. 2);
-5.
-Auslosung und Überwachung der Tilgung von Serientiteln
-(Art. 882);
+5.*
+…
 6.
 Berichtigung von Grundbucheintragungen (Art. 977).
 b)
@@ -121,7 +120,9 @@ Anordnung der Untersuchung des Tieres bei Gewährsmängeln
 Feststellung des Tatbestandes und Anordnung betreffend den
 Verkauf bei Bemängelung übersandter Sachen (Art. 204
 Abs. 2 und 3);
-
+4.
+Ermächtigung eines Ehegatten oder eines Partners bzw. einer
+Partnerin zur Wohnungskündigung (Art. 266m Abs. 2 und 3);
 1)
 2)
 3)
@@ -135,14 +136,11 @@ SR 210.
 SR 220.
 
 221.2
-4.
 5.
 6.
 7.
 8.
 
-Ermächtigung eines Ehegatten oder eines Partners bzw. einer
-Partnerin zur Wohnungskündigung (Art. 266m Abs. 2 und 3);
 Anordnung betreffend Feststellung des Tatbestandes und den
 Verkauf von Kommissionsgütern (Art. 427 Abs. 1 und 3);
 Anordnung betreffend die Versteigerung von Kommissionsgütern (Art. 435);
@@ -322,7 +320,7 @@ von Polizei, Sozialämtern, Ärzten und Ärztinnen (fürsorgerische Unterbringun
 6. Rechtshilfe
 1
 Rechtshilfehandlungen auf Ersuchen ausländischer Gerichte richten nach
-Artikel 11 des Bundesgesetzes über das Internationale Privatrecht (IPRG)1).
+Artikel 11 des Bundesgesetzes über das Internationale Privatrecht (IPRG) 1).
 2
 Die Besorgung der Rechtshilfegesuche kann der Gerichtspräsident oder
 die Gerichtspräsidentin unter seiner bzw. ihrer Verantwortung dem Gerichtsschreiber, der Gerichtsschreiberin oder einem Mitarbeiter oder einer
@@ -377,7 +375,7 @@ b)
 Gesetz über die Arbeitsgerichte vom 20. Mai 19732);
 c)
 Beschluss vom 5. Dezember 1976 betreffend Beitritt zum Konkordat
-über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen3);
+über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen 3);
 d)
 Beschluss vom 6. Juni 1971 betreffend Beitritt zum Konkordat über
 die Schiedsgerichtsbarkeit4);
@@ -386,7 +384,7 @@ Gesetz betreffend den Beitritt des Kantons Solothurn zum Konkordat über die Bef
 für die Prozesskosten vom 10. Dezember 19015);
 f)
 Beschluss vom 20. Mai 1979 betreffend Beitritt zum Konkordat über
-die Vollstreckung von Zivilurteilen6);
+die Vollstreckung von Zivilurteilen 6);
 g)
 Beschluss vom 24. September 1972 betreffend Beitritt zum Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung
 öffentlich-rechtlicher Ansprüche7);
@@ -396,9 +394,9 @@ Privatrecht vom 26. April 19898).
 2
 Folgende Erlasse werden aus der Gesetzessammlung entfernt:
 a)
-Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen vom 26. April und 8./9. November 19749);
+Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen vom 26. April und 8./9. November 1974 9);
 b)
-Konkordat über die Schiedsgerichtsbarkeit vom 27. März 196910);
+Konkordat über die Schiedsgerichtsbarkeit vom 27. März 1969 10);
 c)
 Konkordat über die Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten vom 10. Dezember 190111);
 d)
@@ -445,3 +443,43 @@ GS 88, 99 (BGS 232.31).
 GS 85, 939 (BGS 232.51).
 
 7
+
+221.2
+* Änderungstabelle - Nach Beschluss
+Beschluss
+27.08.2011
+
+8
+
+Inkrafttreten
+01.01.2012
+
+Element
+§ 6 Abs. 1, a),
+5.
+
+Änderung
+aufgehoben
+
+GS Fundstelle
+GS 2011, 19
+
+221.2
+* Änderungstabelle - Nach Artikel
+Element
+§ 6 Abs. 1, a),
+5.
+
+Beschluss
+27.08.2011
+
+Inkrafttreten
+01.01.2012
+
+Änderung
+aufgehoben
+
+GS Fundstelle
+GS 2011, 19
+
+9
