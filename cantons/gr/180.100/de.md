@@ -1,84 +1,147 @@
 ---
 jurisdiction: "GR"
 number: "180.100"
-title: "Verordnung über die Herausgabe eines neuen Bündner Rechtsbuches und die Weiterführung der Amtlichen Gesetzessammlung"
+title: "Gesetz über die Gesetzessammlungen und das Amtsblatt"
 lang: "de"
-version: "1977-06-01"
-source: "https://www.lexfind.ch/tolv/49499/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/263066/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9344"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-180.100
+Gesetz über die Gesetzessammlungen und das Amtsblatt (Publikationsgesetz, PuG)
 
-Verordnung über die Herausgabe eines neuen Bündner Rechtsbuches und die Weiterführung der Amtlichen Gesetzessammlung
-Vom Grossen Rat erlassen am 28. Mai 1975 1)
-Art. 1 2)
-1
-Die Regierung gibt als Bündner Rechtsbuch eine neue bereinigte Neues
-Sammlung der geltenden Erlasse des Kantons in der Loseblatt-Form her- Rechtsbuch
-aus. Sie ersetzt das Rechtsbuch aus dem Jahre 1957.
-2 3)
-Das Bündner Rechtsbuch wird in deutscher, romanischer und italienischer Sprache geführt.
-3
-.... 4)
-Art. 2
-1
-Die Regierung kann das neue Rechtsbuch oder Teile davon mit der Negative
-Wirkung ausstatten, dass alle darin nicht aufgenommenen rechtsetzenden Rechtskraft
-Erlasse des Grossen Rates als aufgehoben gelten.
-2
-Den Stichtag setzt die Regierung fest. 5)
-Art. 3 6)
-Die nach dem Stichtag des Rechtsbuches beschlossenen rechtsetzenden Amtliche
-Erlasse werden in einer neuen Reihe der Amtlichen Gesetzessammlung in Sammlung
-deutscher Sprache veröffentlicht.
+Vom 19. Oktober 2011 (Stand 1. Januar 2012)
 
-1) B vom 17. März 1975, 15; GRP 1975/76, 44
-2) Fassung gemäss GRB vom 29. Mai 1977; B vom 14. März 1977, 10; GRP
+Der Grosse Rat des Kantons Graubünden[^1],
 
-1977/78, 149; in Kraft getreten am 1. Juni 1977
-3) Fassung gemäss GRB vom 29. November 2000; B vom 29. August 2000, 475;
+gestützt auf Art. 31 der Kantonsverfassung[^2],
 
-GRP 2000/01, 507
-4) Aufgehoben gemäss GRB vom 29. November 2000; B vom 29. August 2000,
+nach Einsicht in die Botschaft der Regierung vom 28. Juni 2011[^3],
 
-475; GRP 2000/01, 507
-5) Siehe Art. 4 Abs. 2 hiernach
-6) Fassung gemäss GRB vom 29. Mai 1977; B vom 14. März 1977, 10; GRP
+beschliesst:
 
-1977/78, 149; in Kraft getreten am 1. Juni 1977
+# 1. Amtliche Publikationsorgane
 
-1
+###### Art. 1 Amtliche Publikationsorgane
 
-180.100
+<sup>1</sup> Die amtlichen Publikationsorgane des Kantons sind:
 
-Ausführungsbestimmungen
-und Inkrafttreten
+- a) die Amtliche Gesetzessammlung (AGS);
+- b) die Systematische Gesetzessammlung (Bündner Rechtsbuch, BR);
+- c) das Amtsblatt.
 
-Herausgabe des Rechtsbuches und der AGS
+# 2. Gesetzessammlungen
 
-Art. 4
-1
-Die Regierung erlässt die erforderlichen Ausführungsbestimmungen. 1)
-2
-Sie setzt das Datum des Inkrafttretens dieser Verordnung fest. 2) Auf
-diesen Zeitpunkt wird die Verordnung des Grossen Rates vom 23. November 1957 über die Herausgabe eines Bündner Rechtsbuches und die
-Weiterführung der Amtlichen Gesetzessammlung 3) aufgehoben.
+## 2.1. AMTLICHE GESETZESSAMMLUNG
 
-1) Mit Beschluss Nr. 2537 vom 1. Dezember 1975 hat die Regierung folgende Art.
+###### Art. 2 Inhalt
 
-3 und 4 der Ausführungsbestimmungen vom 10. April 1959 (AGS 1959, 44) zur
-bisherigen Verordnung über die Herausgabe des Rechtsbuches und der Gesetzessammlung als für die neue Herausgabe anwendbar erklärt: Art. 3. In die mit
-dem 1. Juli 1957 beginnende neue Reihe der Amtlichen Gesetzessammlung
-(AGS) werden aufgenommen: 1. Änderungen der Kantonsverfassung, 2. kantonale Gesetze, 3. kantonale Verordnungen und andere kantonale Erlasse allgemeinverbindlicher Natur oder von allgemeinem Interesse, 4. Konkordate und
-andere allgemein-verbindliche Vereinbarungen, 5. Erlasse über Rechte und
-Pflichten von Behördemitgliedern und Beamten im allgemeinen. Art. 4. In die
-Amtliche Gesetzessammlung werden nicht aufgenommen: 1. Erwahrungsbeschlüsse, 2. Beschlüsse über den Staatsvoranschlag und die Festsetzung des
-Steuerfusses sowie Ausgabenbeschlüsse, soweit sie nicht öffentliche Beiträge
-auf unbestimmte Zeit vorsehen, 3. Kreisschreiben, Dienstanleitungen, Lehrpläne, 4. Erlasse der landeskirchlichen Organe, 5. Erlasse, die im höheren Interesse des Landes geheimzuhalten sind.
-2) Mit RB Nr. 2537 vom 1. Dezember 1975 mit Stichtag vom 1. Januar 1976 in
-Kraft gesetzt
-3) aRB 218
+<sup>1</sup> Die AGS ist eine chronologisch geführte Sammlung des kantonalen Rechts, die im Amtsblatt erscheint.
 
-2
+<sup>2</sup> Darin werden veröffentlicht:
+
+- a) die Kantonsverfassung;
+- b) die kantonalen Gesetze;
+- c) die grossrätlichen Verordnungen;
+- d) die regierungsrätlichen Verordnungen sowie übrige rechtsetzende Erlasse kantonaler Behörden und selbstständiger öffentlich-rechtlicher Anstalten;
+- e) rechtsetzende allgemeinverbindliche interkantonale Vereinbarungen;
+- f) rechtsetzende Erlasse interkantonaler Organe.
+
+###### Art. 3 Publikation durch Verweis
+
+<sup>1</sup> In begründeten Fällen kann die Publikation nur mit Titel sowie Fundstelle oder Bezugsquelle erfolgen.
+
+## 2.2. SYSTEMATISCHE GESETZESSAMMLUNG
+
+###### Art. 4 Inhalt
+
+<sup>1</sup> Das BR ist eine bereinigte und nach Sachgebieten geordnete Sammlung des in der AGS veröffentlichten Rechts.
+
+<sup>2</sup> Es wird laufend nachgeführt.
+
+## 2.3. GEMEINSAME BESTIMMUNGEN
+
+###### Art. 5 Ordentliche Publikation
+
+<sup>1</sup> Die ordentliche Publikation der Erlasse und interkantonalen Vereinbarungen erfolgt in der AGS.
+
+###### Art. 6 Ausserordentliche Publikation
+
+<sup>1</sup> Bei besonderer Dringlichkeit, zur Sicherstellung der Wirkung oder im Fall ausserordentlicher Umstände kann eine Publikation im ausserordentlichen Verfahren erfolgen:
+
+- a) über das Internet;
+- b) durch Presse, Radio und Fernsehen;
+- c) durch andere zweckmässige Mittel.
+
+<sup>2</sup> Die ordentliche Publikation ist so bald als möglich nachzuholen.
+
+###### Art. 7 Publikation in den Amtssprachen
+
+<sup>1</sup> Die Publikation erfolgt in den drei Amtssprachen Deutsch, Rätoromanisch und Italienisch. Die drei Fassungen sind in gleicher Weise verbindlich.
+
+###### Art. 8 Rechtswirkungen der Publikation
+
+<sup>1</sup> Erlasse und Vereinbarungen verpflichten die einzelnen Personen nur, wenn sie nach diesem Gesetz veröffentlicht worden sind.
+
+###### Art. 9 Massgebliche Fassung
+
+<sup>1</sup> Die in der Ausgabe der AGS veröffentlichte Fassung der Erlasse ist massgebend. Erscheint dort ein Text nur mit Titel sowie Fundstelle oder Bezugsquelle, so ist die Fassung massgebend, auf die verwiesen wird.
+
+<sup>2</sup> Welche Fassung von interkantonalen Vereinbarungen und rechtsetzenden Erlassen interkantonaler Organe massgebend ist, richtet sich nach deren Bestimmungen.
+
+###### Art. 10 Erscheinungsformen
+
+<sup>1</sup> Die AGS erscheint in gedruckter und elektronischer Form. Die Regierung kann den Verzicht auf die gedruckte Form beschliessen[^4].
+
+<sup>2</sup> Das BR erscheint in elektronischer Form.
+
+###### Art. 11 Formelle Berichtigungen
+
+<sup>1</sup> Die Standeskanzlei berichtigt in der AGS sinnverändernde Fehler und Formulierungen, die nicht dem Beschluss des erlassenden Organs entsprechen.
+
+###### Art. 12 Formlose Berichtigungen und Anpassungen
+
+<sup>1</sup> Die Standeskanzlei berichtigt im BR nicht sinnverändernde Fehler formlos.
+
+<sup>2</sup> Sie passt Angaben wie Bezeichnungen von Verwaltungseinheiten, Verweise, Fundstellen sowie Abkürzungen im BR formlos an.
+
+# 3. Amtsblatt
+
+###### Art. 13 Herausgabe und Inhalt
+
+<sup>1</sup> Der Kanton gibt das Amtsblatt des Kantons Graubünden heraus.
+
+<sup>2</sup> Dieses enthält die AGS sowie amtliche Veröffentlichungen insbesondere des Kantons und der Gemeinden sowie private Anzeigen.
+
+<sup>3</sup> Die Regierung bestimmt die Erscheinungsform[^5].
+
+<sup>4</sup> Die Regierung kann Redaktion, Herstellung und Vertrieb auslagern.
+
+# 4. Schlussbestimmung
+
+###### Art. 14 Referendum und Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum[^6].
+
+<sup>2</sup> Es wird von der Regierung in Kraft gesetzt[^7].
+
+Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 19.10.2011 | 01.01.2012 | Erlass | Erstfassung | - |
+
+Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 19.10.2011 | 01.01.2012 | Erstfassung | - |
+
+[^1]: GRP 2011/2012, 266
+[^2]: BR 110.100
+[^3]: Seite 575
+[^4]: Mit RB vom 1. Juli 2014 seit 1. Januar 2016 ausschliesslich in elektronischer Form.
+[^5]: Mit RB vom 1. Juli 2014 seit 1. Januar 2016 ausschliesslich in elektronischer Form.
+[^6]: Die Referendumsfrist ist am 25. Januar 2012 unbenutzt abgelaufen.
+[^7]: Mit RB vom 31. Januar 2012 rückwirkend auf den 1. Januar 2012 in Kraft gesetzt.
