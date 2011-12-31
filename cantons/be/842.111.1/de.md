@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "842.111.1"
 title: "Kantonale Krankenversicherungsverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/103207/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/103219/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19920"
 format: "pdf"
 ---
@@ -22,30 +22,30 @@ Art. 1
 Diese Verordnung regelt die Durchführung der Versicherungspflicht (Art. 6 des Bundesgesetzes vom 18.
 März 1994 über die Krankenversicherung [SR 832.10] [KVG]) und die Verbilligung von Prämien in der
 obligatorischen Krankenpflegeversicherung (Art. 65 KVG) sowie den Zahlungsverzug der Versicherten
-(Art. 9 der Verordnung des Bundesrats vom 27. Juni 1995 über die Krankenversicherung [SR 832.102]
-[KVV]).
+(Art. 64a KVG [Fassung vom 14. 9. 2011] ).
 II. Versicherungspflicht
 Art. 2 [Fassung vom 29. 10. 2003]
 Versicherungsobligatorium
 1 Jede Person mit Wohnsitz, Aufenthalt oder Arbeitgeber im Kanton hat nachzuweisen, dass sie versichert
 
 ist.
-2 Das Amt für Sozialversicherung und Stiftungsaufsicht (ASVS) nimmt auf Gesuch hin Personen, welche
+2 Das Amt für Sozialversicherungen (ASV) [Fassung vom 26. 10. 2011] nimmt auf Gesuch hin Personen
 
-die Voraussetzungen von Artikel 2 Absatz 2 bis 8 KVV [SR 832.102] erfüllen, durch Verfügung von der
-Versicherungspflicht aus.
-3 Sie unterstellt Personen, welche die Voraussetzungen von Artikel 3 oder Artikel 6 KVV erfüllen, auf
+durch Verfügung von der Versicherungspflicht aus, wenn sie die bundesrechtlichen Voraussetzungen dafür
+erfüllen. [Fassung vom 14. 9. 2011]
+3 Es unterstellt Personen, welche die Voraussetzungen von Artikel 3 oder Artikel 6 KVV erfüllen, auf
 
 Gesuch hin durch Verfügung der Versicherungspflicht.
 Art. 3
 Zuweisung an einen Versicherer
-1 Bei der Zuweisung an einen Versicherer nimmt das ASVS auf die persönlichen Verhältnisse der zu
+1 Bei der Zuweisung an einen Versicherer nimmt das ASV [Fassung vom 26. 10. 2011] auf die persönlichen
 
-versichernden Person Rücksicht und achtet auf eine angemessene Verteilung der zu versichernden
-Personen auf die im Kantonsgebiet tätigen Krankenversicherer.
-2 Spätestens 30 Tage nach Erlass der Verfügung hat der Versicherer der zuständigen Stelle der JGK den
+Verhältnisse der zu versichernden Person Rücksicht und achtet auf eine angemessene Verteilung der zu
+versichernden Personen auf die im Kantonsgebiet tätigen Krankenversicherer.
+2 Spätestens 30 Tage nach Erlass der Verfügung hat der Versicherer dem ASV [Fassung vom 26. 10.
 
-Anschluss zu bestätigen.
+2011] den Anschluss zu bestätigen.
+
 III. Prämienverbilligung
 Art. 4
 Persönliche Verhältnisse
@@ -57,10 +57,21 @@ Altersjahr. [Fassung vom 30. 8. 2006]
 
 Art. 5
 Familiäre Verhältnisse
-1 Junge Erwachsene zählen zur Familie, wenn sie ledig sind und entweder kein eigenes Einkommen
+1 Junge Erwachsene zählen zur Familie ihrer Eltern, wenn sie ledig sind, nicht mit eigenen Kindern eine
 
-erzielen oder ein Einkommen nach Artikel 6 unter 12 000 Franken im Jahr erzielen oder ein Einkommen
-von mehr als 12 000 Franken im Jahr noch nicht dauerhaft erzielen. [Fassung vom 30. 8. 2006]
+Familie bilden und [Absatz 1 Fassung vom 14. 9. 2011]
+a
+
+kein eigenes Einkommen erzielen,
+
+b
+
+ein Einkommen nach Artikel 6 Absatz 4 unter 14 000 Franken im Jahr erzielen oder
+
+c
+
+ein Einkommen nach Artikel 6 Absatz 4 von mehr als 14 000 Franken im Jahr noch nicht
+dauerhaft erzielen.
 
 2 Zur Familie zählen auch Personen, die nicht im Kanton wohnen. [Fassung vom 30. 8. 2006]
 3 Bei alleinstehenden Eltern bilden Kinder und ledige junge Erwachsene zusammen mit der Mutter eine
@@ -72,12 +83,20 @@ Vater gewohnt. [Fassung vom 30. 8. 2006]
 Invalidenrente haben.
 Art. 6
 Finanzielle Verhältnisse
-a Definition des Einkommens und des Vermögens
+a Berechnung [Fassung vom 14. 9. 2011]
 1 Zur Beurteilung der finanziellen Verhältnisse sind das Reineinkommen nach Artikel 30 bis 39 des
 
-Steuergesetzes vom 21. Mai 2000 (StG [BSG 661.11]) und fünf Prozent des Reinvermögens nach Artikel
-48 bis 63 StG heranzuziehen. [Fassung vom 30. 8. 2006]
-2 Das Reineinkommen wird wie folgt korrigiert: [Absatz 2 Fassung vom 30. 8. 2006]
+Steuergesetzes vom 21. Mai 2000 (StG [ BSG 661.11] ) und das Reinvermögen nach Artikel 48 bis 63 StG
+heranzuziehen. [Fassung vom 14. 9. 2011]
+2 Das Nutzniessungsvermögen wird dem Reinvermögen der berechtigten Person zugerechnet. Zählen
+
+Liegenschaften zum Nutzniessungsvermögen, werden sie zum Repartitionswert eingesetzt, der sich
+aufgrund der Regeln über die Bewertung der Grundstücke bei interkantonalen Steuerausscheidungen
+ergibt. [Fassung vom 14. 9. 2011]
+3 Bei teilweiser Steuerpflicht im Kanton (Art. 8 StG) ist das gesamte Einkommen und Vermögen zu
+
+berücksichtigen. [Entspricht dem bisherigen Absatz 4]
+4 Das Reineinkommen wird wie folgt korrigiert: [Entspricht dem bisherigen Absatz 2]
 
 a
 
@@ -127,60 +146,85 @@ k
 Die Krankheits- und Unfallkosten im Sinne von Artikel 38a Buchstabe b StG [Fassung vom 24. 6.
 2009] werden berücksichtigt.
 
-3 Das Nutzniessungsvermögen wird der berechtigten Person zugerechnet. Liegenschaften werden zum
+5 ... [Aufgehoben am 14. 9. 2011]
 
-Verkehrswert eingesetzt, der sich auf Grund der Regeln über die Bewertung der Grundstücke bei
-interkantonalen Steuerausscheidungen ergibt. [Fassung vom 30. 8. 2006]
-4 Bei teilweiser Steuerpflicht im Kanton (Art. 8 StG) ist das gesamte Einkommen und Vermögen zu
-
-berücksichtigen.
-5 Personen mit einem Bruttovermögen von mehr als 750 000 Franken haben keinen Anspruch auf
-
-Prämienverbilligung. [Fassung vom 30. 8. 2006]
-Art. 7
+Art. 7 [Fassung vom 14. 9. 2011]
 b Ermittlung des Einkommens und des Vermögens
-1 Das Reineinkommen und das Reinvermögen bestimmen sich auf Grund der rechtskräftigen
+1 Für den Zeitraum vom 1. Januar bis zum 30. Juni des Jahres bestimmen sich das Reineinkommen und
 
-Veranlagung der letzten Steuerperiode. Solange keine solche vorliegt, wird auf die provisorische
-Veranlagung der letzten Steuerperiode oder auf die rechtskräftige Veranlagung der vorletzten
-Steuerperiode abgestellt. [Fassung vom 30. 8. 2006]
-2 Für Personen, die an der Quelle besteuert sind, werden die Einkommen und Vermögen des Vorjahres
+das Reinvermögen aufgrund der definitiven Veranlagung der vorletzten Steuerperiode. Solange keine
+solche vorliegt, wird vorläufig auf die definitive Veranlagung der vorvorletzten Steuerperiode abgestellt.
+Entsteht aufgrund der definitiven Veranlagung der vorletzten Steuerperiode eine Differenz zwischen dem
+vorläufigen und dem definitiven Prämienverbilligungsanspruch, erfolgt eine rückwirkende Korrektur.
+2 Für den Zeitraum vom 1. Juli bis zum 31. Dezember des Jahres bestimmen sich das Reineinkommen
 
-sinngemäss als Berechnungsgrundlage herangezogen [Fassung vom 29. 10. 2003]
-Art. 8 [Fassung vom 17. 10. 2007]
+und das Reinvermögen aufgrund der definitiven Veranlagung der letzten Steuerperiode. Solange keine
+
+solche vorliegt, wird vorläufig auf die definitive Veranlagung der vorletzten Steuerperiode abgestellt.
+Entsteht aufgrund der definitiven Veranlagung der letzten Steuerperiode eine Differenz zwischen dem
+vorläufigen und dem definitiven Prämienverbilligungsanspruch, erfolgt eine rückwirkende Korrektur.
+3 Bei Personen, die während des Vorjahres aus einem anderen Kanton in den Kanton Bern zugezogen
+
+sind, bestimmen sich das Reineinkommen und das Reinvermögen für den Zeitraum vom 1. Januar bis
+zum 30. Juni des Jahres aufgrund der definitiven Veranlagung der letzten Steuerperiode.
+4 Bei Personen, die an der Quelle besteuert sind, werden die Einkommen und Vermögen des Vorjahres
+
+als Berechnungsgrundlage herangezogen.
+Art. 8 [Fassung vom 14. 9. 2011]
 c Sonderfälle
-Geben die Steuerdaten die wirtschaftlichen Verhältnisse nur ungenügend wieder, kann das ASVS für
+1 Geben die Steuerdaten die wirtschaftlichen Verhältnisse aufgrund besonderer Umstände nur
 
-deren Ermittlung die Vermögensentwicklung und die tatsächlich aufgewendeten Mittel für die
-Lebensführung berücksichtigen.
+ungenügend wieder, kann das ASV [Fassung vom 26. 10. 2011] für die Ermittlung der finanziellen
+Verhältnisse ganz oder teilweise von den Steuerdaten abweichen. Besondere Umstände liegen
+insbesondere vor bei
+a
+
+Erwerbsaufnahme nach beendeter Ausbildung,
+
+b
+
+Zuzug aus dem Ausland,
+
+c
+
+Austritt aus der Sozialhilfe.
+
+2 Wird bei der Ermittlung der finanziellen Verhältnisse ganz oder teilweise von den Steuerdaten
+
+abgewichen oder liegen keine Steuerdaten vor, so hat das ASV [Fassung vom 26. 10. 2011] sich auf andere
+zuverlässige Grundlagen zu stützen.
 Art. 8a [Eingefügt am 29. 10. 2003]
 d Im Ausland wohnhafte Personen
 Bei Personen, die im Ausland wohnen und in der Schweiz versichert sind, sind die
 Lebensunterhaltskosten des Wohnlandes zu berücksichtigen.
-Art. 9 [Fassung vom 30. 8. 2006]
-Sozialabzüge
-1 Vor der Ermittlung des massgebenden Einkommens ist der Mehraufwand auf Grund der persönlichen
+Art. 9 [Fassung vom 14. 9. 2011]
+Wirtschaftliche Verhältnisse
+1 Vom Reinvermögen sind für jedes Mitglied der Familie 17 000 Franken abzuziehen.
+2 Die wirtschaftlichen Verhältnisse ergeben sich aus dem massgebenden Einkommen. Dieses wird
 
-und der familiären Verhältnisse zu berücksichtigen und vom Reineinkommen abzuziehen für
+ermittelt, indem das korrigierte Reineinkommen (Art. 6 Abs. 4) und fünf Prozent des nach Absatz 1
+reduzierten Reinvermögens zusammengerechnet werden und das Ergebnis um folgende persönliche oder
+familiäre Abzüge reduziert wird:
 CHF
 a
 
-verheiratete Personen
+verheiratete Personen (pro
+Ehepaar)
 
 13 000.–
 
 b
 
-den alleinstehenden Elternteil,
+alleinstehender Elternteil, der
+gemeinsam mit Personen nach
+Artikel 5 eine Familie bildet
+
 6 500.–
-der gemeinsam mit Personen
-nach Artikel 5 eine Familie bildet,
 
 c
 
-alleinstehende Personen, die
-nach Artikel 5 nicht zur Familie
-zählen,
+alleinstehende Person, die nach
+Artikel 5 nicht zur Familie zählt
 
 2 200.–
 
@@ -188,249 +232,424 @@ d
 
 Kinder und junge Erwachsene,
 die nach Artikel 5 zur Familie
-zählen,
+zählen (pro Person)
 
 10 000.–
 
-2 Vom Reinvermögen sind für jedes Mitglied der Familie 17 000 Franken abzuziehen.
-
-Art. 10
+Art. 10 [Fassung vom 14. 9. 2011]
 Höhe der Prämienverbilligung:
 1. Grundsätze [Fassung vom 24. 6. 2009]
 1 Die Prämie kann höchstens bis zu ihrem vollen Umfang verbilligt werden.
-2 Die Höhe der Verbilligung richtet sich nach derjenigen Gemeinde:
+2 Für den Zeitraum vom 1. Januar bis zum 30. Juni des Jahres richtet sich die Höhe der
+
+Prämienverbilligung nach derjenigen Gemeinde,
 
 a
 
-in welcher die anspruchsberechtigte Person am 1. September vor dem Kalenderjahr gewohnt
-hat, für welches die Prämienverbilligung ausgerichtet wird oder
+in der die anspruchsberechtigte Person am 1. Januar des Vorjahres ihren Wohnsitz hatte oder
 
 b
 
-in welche die anspruchsberechtigte Person nach dem 1. September neu in den Kanton
+in die die anspruchsberechtigte Person während des Vorjahres neu in den Kanton Bern
 zugezogen ist.
 
 c
 
 ... [Aufgehoben am 17. 10. 2007]
 
-3 Die Gemeinden werden den Prämienregionen zugeteilt, die vom Bundesamt für Gesundheit gestützt auf
+3 Für den Zeitraum vom 1. Juli bis zum 31. Dezember des Jahres richtet sich die Höhe der
 
-Artikel 61 Absatz 2 KVG festgelegt werden. [Fassung vom 24. 6. 2009]
-4 bis 6 ... [Aufgehoben am 24. 6. 2009]
+Prämienverbilligung nach derjenigen Gemeinde, in welcher die anspruchsberechtigte Person am 1. Januar
+dieses Jahres ihren Wohnsitz hatte.
+4 Bei Personen, die während des laufenden Jahres aus dem Ausland neu in den Kanton Bern zuziehen,
 
-Art. 10a [Eingefügt am 24. 6. 2009]
+richtet sich die Höhe der Prämienverbilligung nach der Zuzugsgemeinde.
+5 Die Gemeinden werden den Prämienregionen zugeteilt, die vom Bundesamt für Gesundheit gestützt auf
+
+Artikel 61 Absatz 2 KVG festgelegt werden.
+Art. 10a [Fassung vom 14. 9. 2011]
 2. Erwachsene
-Erwachsenen werden monatlich folgende Prämienverbilligungen gewährt:
-Massgebendes jährliches
-Einkommen (Art. 6)
+1 Erwachsene erhalten monatlich folgende Prämienverbilligungen:
 
-Prämienregion 1: in CHF
+Massgebendes
+jährliches Einkommen
+(Art. 9 Abs. 2)
 
-Prämienregion 2: in CHF
+Prämienregion 1:
+in CHF
 
-Prämienregion 3: in CHF
+Prämienregion 2:
+in CHF
 
-a unter 8000 Franken
+Prämienregion 3:
+in CHF
 
-200
+a unter 9000 Franken
 
-175
+200.–
 
-160
+175.–
 
-b zwischen 8001 und 16 155
+160.–
+
+bzwischen 9001 und 17 155.–
 000 Franken
 
-135
+135.–
 
-120
+120.–
 
-c zwischen 16 001 und
-24 000 Franken
+c zwischen 17 001 und
+25 000 Franken
 
-100
+115.–
 
-90
+100.–
 
-115
+90.–
 
-d zwischen 24 001 und
-34 000 Franken
+d zwischen 25 001 und
+35 000 Franken
 
-75
+75.–
 
-65
+65.–
 
-60
+60.–
 
-Art. 10b [Eingefügt am 24. 6. 2009]
-3. Junge Erwachsene, die nicht zur Familie zählen
-Jungen Erwachsenen, die nach Artikel 5 nicht zur Familie ihrer Eltern zählen, werden monatlich folgende
-Prämienverbilligungen gewährt:
-Massgebendes jährliches
-Einkommen (Art. 6)
+2 Erwachsene mit nach Artikel 5 zur Familie zählenden jungen Erwachsenen oder Kindern erhalten
 
-Prämienregion 1: in CHF
+monatlich folgende Prämienverbilligungen:
+Massgebendes
+jährliches Einkommen
+(Art. 9 Abs. 2)
 
-Prämienregion 2: in CHF
+Prämienregion 1:
+in CHF
 
-Prämienregion 3: in CHF
-
-a unter 8000 Franken
-
-155
-
-130
-
-120
-
-b zwischen 8001 und 16 130
+zwischen 35 001 und 42 25.–
 000 Franken
 
-110
+Prämienregion 2:
+in CHF
 
-100
+Prämienregion 3:
+in CHF
 
-c zwischen 16 001 und
-24 000 Franken
+20.–
 
-100
+20.–
 
-80
+Art. 10b [Fassung vom 14. 9. 2011]
+3. Junge Erwachsene, die nicht zur Familie ihrer Eltern zählen
+1 Junge Erwachsene, die nach Artikel 5 nicht zur Familie ihrer Eltern zählen und die sich nicht in
 
-75
+Ausbildung befinden, erhalten monatlich folgende Prämienverbilligungen:
+Massgebendes
+jährliches Einkommen
+(Art. 9 Abs. 2)
 
-d zwischen 24 001 und
-34 000 Franken
+Prämienregion 1:
+in CHF
 
-70
+Prämienregion 2:
+in CHF
 
-55
+Prämienregion 3:
+in CHF
 
-50
+a unter 9000 Franken
 
-Art. 10c [Eingefügt am 24. 6. 2009]
-4. Junge Erwachsene, die zur Familie zählen
-1 Zählen junge Erwachsene nach Artikel 5 zur Familie ihrer Eltern, erhalten sie 50 Prozent der Prämie
+155.–
 
-verbilligt, wenn
+130.–
+
+120.–
+
+bzwischen 9001 und17
+000 Franken
+
+130.–
+
+110.–
+
+100.–
+
+c zwischen 17 001 und
+25 000 Franken
+
+100.–
+
+80.–
+
+75.–
+
+d zwischen 25 001 und
+35 000 Franken
+
+70.–
+
+55.–
+
+50.–
+
+2 Junge Erwachsene, die nach Artikel 5 nicht zur Familie ihrer Eltern zählen, erhalten monatlich die
+
+nachfolgend aufgeführten Prämienverbilligungen gewährt, wenn
+
 a
 
-das massgebende Familieneinkommen 34 000 Franken nicht übersteigt oder
+sie eigene, nach Artikel 5 zur Familie zählende Kinder haben und
 
 b
 
-sie sich in Ausbildung befinden und ihr massgebendes Einkommen 34 000 Franken nicht
-übersteigt.
+ihr massgebendes Familieneinkommen zwischen 35 001 und 42 000 Franken liegt:
+Prämienregion 1:
+in CHF
 
-2 Massgebende Prämie ist die durchschnittliche Vorjahresprämie für junge Erwachsene der 20
+Prämienregion 2:
+in CHF
 
-günstigsten Krankenversicherer der Region, in der die Familie ihren Wohnsitz hat.
+Prämienregion 3:
+in CHF
+
+25.–
+
+20.–
+
+15.–
+
+3 Sie erhalten 50 Prozent der Prämie verbilligt, wenn
+
+a
+
+sie sich in Ausbildung befinden,
+
+b
+
+sie keine eigenen, nach Artikel 5 zur Familie zählende Kinder haben und
+
+c
+
+ihr massgebendes Einkommen 35 000 Franken nicht übersteigt.
+
+4 Sie erhalten 50 Prozent der Prämie verbilligt, wenn
+
+a
+
+sie sich in Ausbildung befinden,
+
+b
+
+sie eigene, nach Artikel 5 zur Familie zählende Kinder haben und
+
+c
+
+ihr massgebendes Familieneinkommen 35 000 Franken nicht übersteigt.
+
+5 Massgebende Prämie für die Verbilligung nach Absatz 3 und 4 ist die durchschnittliche Vorjahresprämie
+
+für junge Erwachsene der 20 günstigsten Krankenversicherer der Region, in welcher die oder der junge
+Erwachsene den Wohnsitz nach Artikel 10 hat.
+Art. 10c [Fassung vom 14. 9. 2011]
+4. Junge Erwachsene, die zur Familie ihrer Eltern zählen
+1 Zählen junge Erwachsene nach Artikel 5 zur Familie ihrer Eltern, erhalten sie 50 Prozent der Prämie
+
+verbilligt, wenn das massgebende Familieneinkommen 35 000 Franken nicht übersteigt.
+2 Sie erhalten 30 Prozent der Prämie verbilligt, wenn das massgebende Familieneinkommen zwischen 35
+
+001 und 42 000 Franken liegt.
+3 Massgebende Prämie für die Verbilligung ist die durchschnittliche Vorjahresprämie für junge
+
+Erwachsene der 20 günstigsten Krankenversicherer der Region, in welcher die oder der junge
+Erwachsene den Wohnsitz nach Artikel 10 hat.
 Art. 10d [Eingefügt am 24. 6. 2009]
 5. Kinder
 1 Kinder erhalten 50 Prozent der Prämie verbilligt, wenn das massgebende jährliche Familieneinkommen
 
-34 000 Franken nicht übersteigt.
-2 Massgebende Prämie ist die durchschnittliche Vorjahresprämie für Kinder der 20 günstigsten
+35 000 [Fassung vom 14. 9. 2011] nicht übersteigt.
+2 Sie erhalten 30 Prozent der Prämie verbilligt, wenn das massgebende Familieneinkommen zwischen 35
 
-Krankenversicherer der Region, in der die Familie ihren Wohnsitz hat.
-Art. 10e [Eingefügt am 24. 6. 2009]
-6. Personen mit Wohnsitz im Ausland
-1 Erwachsenen und jungen nach Artikel 5 nicht zur Familie ihrer Eltern zählenden Erwachsenen, die ihren
+001 und 42 000 Franken liegt. [Fassung vom 14. 9. 2011]
+3 Massgebende Prämie für die Verbilligung ist die durchschnittliche Vorjahresprämie für Kinder der 20
 
-Wohnsitz im Ausland haben und in der Schweiz versicherungspflichtig sind, werden monatlich folgende
-Prämienverbilligungen gewährt:
-Massgebendes jährliches Einkommen (Art. 6)
+günstigsten Krankenversicherer der Region, in welcher das Kind den Wohnsitz nach Artikel 10 hat.
+[Eingefügt am 14. 9. 2011]
 
-Höhe der Prämienverbilligung (Anteil an der
-Durchschnittsprämie des jeweiligen Wohnsitzstaates)
+Art. 10e [Fassung vom 14. 9. 2011]
+6. Erwachsene mit Wohnsitz im Ausland
+1 Erwachsene, die ihren Wohnsitz im Ausland haben und in der Schweiz versicherungspflichtig sind,
 
-a unter 8000 Franken
+erhalten monatlich folgende Prämienverbilligungen:
+Massgebendes jährliches Einkommen (Art. 9 Abs. Höhe der Prämienverbilligung (Anteil an der
+2)
+Durchschnittsprämie des jeweiligen
+Wohnsitzstaates)
+a unter 9000 Franken
 
 50 Prozent
 
-b zwischen 8001 und 16 000 Franken
+bzwischen 9001 und 17 000 Franken
 
 40 Prozent
 
-c zwischen 16 001 und 24 000 Franken
+c zwischen 17 001 und 25 000 Franken
 
 27,5 Prozent
 
-d zwischen 24 001 und 34 000 Franken
+d zwischen 25 001 und 35 000 Franken
 
 15 Prozent
 
-2 Junge nach Artikel 5 zur Familie ihrer Eltern zählende Erwachsene und Kinder, die ihren Wohnsitz im
+2 Sie erhalten fünf Prozent der Durchschnittsprämie des jeweiligen Wohnsitzstaates verbilligt, wenn
 
-Ausland haben und in der Schweiz obligatorisch krankenversichert sind, erhalten 50 Prozent der
+a
+
+sie Kinder haben, die nach Artikel 5 zur Familie zählen und
+
+b
+
+das massgebende Familieneinkommen zwischen 35 001 und 42 000 Franken liegt.
+
+Art. 10f [Eingefügt am 14. 9. 2011]
+7. Kinder und junge Erwachsene mit Wohnsitz im Ausland, die zur Familie ihrer Eltern zählen
+1 Kinder und junge Erwachsene, die nach Artikel 5 zur Familie ihrer Eltern zählen, erhalten 50 Prozent der
+
 Durchschnittsprämie des jeweiligen Wohnsitzstaates verbilligt, wenn
 a
 
-das massgebende Familieneinkommen 34 000 Franken nicht übersteigt oder
+sie ihren Wohnsitz im Ausland haben,
 
 b
 
-sich die junge erwachsene Person in Ausbildung befindet und ihr massgebendes Einkommen 34
-000 Franken nicht übersteigt.
+sie in der Schweiz versicherungspflichtig sind und
 
-Art. 11 [Fassung vom 17. 10. 2007]
-b Sozialhilfe
-1 Personen, die Leistungen der Sozialhilfe beziehen oder im Rahmen der Jugendrechtspflege unterstützt
+c
 
-werden oder Zuschüsse nach dem Dekret vom 16. Februar 1971 über Zuschüsse für minderbemittelte
-Personen (Zuschussdekret, ZuD [BSG 866.1]) erhalten, wird die höchste Stufe der ordentlichen
-Prämienverbilligung der jeweiligen Region und Alterskategorie entsprechend ihrer aktuellen
-Wohnsitzgemeinde ausgerichtet.
-2 Personen, die im Rahmen der Jugendrechtspflege unterstützt werden oder Zuschüsse nach dem
+das massgebende Familieneinkommen 35 000 Franken nicht übersteigt.
 
-Zuschussdekret erhalten, wird zusätzlich ein Prämienverbilligungsbetrag ausgerichtet, der zusammen mit
-der ordentlichen Prämienverbilligung einer vollumfänglichen Verbilligung der Prämie für die obligatorische
-Krankenpflegeversicherung entspricht.
-3 Personen, die Leistungen der Sozialhilfe beziehen, werden zusätzlich zur ordentlichen
+2 Sie erhalten 30 Prozent der Durchschnittsprämie des jeweiligen Wohnsitzstaates verbilligt, wenn
 
-Prämienverbilligung folgende Prämienverbilligungsbeträge gewährt: [Fassung vom 24. 6. 2009]
 a
 
-Bis zum Ende des Kalenderjahres, auf das hin die obligatorische Krankenpflegeversicherung
-frühestmöglich gewechselt werden kann, ein Betrag, der zusammen mit der ordentlichen
-Prämienverbilligung einer vollumfänglichen Verbilligung der jeweiligen obligatorischen
-Krankenkassenprämie entspricht. [Fassung vom 24. 6. 2009]
+sie ihren Wohnsitz im Ausland haben,
 
 b
 
-Nach Ablauf dieses Termins ein Betrag, der zusammen mit der ordentlichen Prämienverbilligung
-einer vollumfänglichen Verbilligung der Prämien für die obligatorische Krankenpflegeversicherung
-innerhalb der 20 günstigsten Krankenkassen bei tiefster Franchise nach Alterskategorie und
-Prämienregion entspricht.
+sie in der Schweiz versicherungspflichtig sind und
+
+c
+
+das massgebende Familieneinkommen zwischen 35 001 und 42 000 Franken liegt.
+
+Art. 10g [Eingefügt am 14. 9. 2011]
+8. Junge Erwachsene mit Wohnsitz im Ausland, die nicht zur Familie ihrer Eltern zählen
+1 Junge Erwachsene, die nach Artikel 5 nicht zur Familie ihrer Eltern zählen, die ihren Wohnsitz im
+
+Ausland haben, in der Schweiz versicherungspflichtig sind und sich nicht in Ausbildung befinden, erhalten
+monatlich folgende Prämienverbilligungen:
+Massgebendes jährliches Einkommen (Art. 9 Abs. Höhe der Prämienverbilligung (Anteil an der
+2)
+Durchschnittsprämie des jeweiligen
+Wohnsitzstaates)
+a unter 9000 Franken
+
+50 Prozent
+
+bzwischen 9001 und 17 000 Franken
+
+40 Prozent
+
+czwischen 17 001 und 25 000 Franken
+
+27,5 Prozent
+
+d zwischen 25 001 und 35 000 Franken
+
+15 Prozent
+
+2 Junge Erwachsene, die nach Artikel 5 nicht zur Familie ihrer Eltern zählen, ihren Wohnsitz im Ausland
+
+haben und in der Schweiz versicherungspflichtig sind, erhalten monatlich fünf Prozent der
+Durchschnittsprämie des jeweiligen Wohnsitzstaates verbilligt, wenn
+a
+
+sie eigene, nach Artikel 5 zur Familie zählende Kinder haben und
+
+b
+
+ihr massgebendes Familieneinkommen zwischen 35 001 und 42 000 Franken liegt.
+
+3 Sie erhalten 50 Prozent der Durchschnittsprämie des jeweiligen Wohnsitzstaates verbilligt, wenn
+
+a
+
+sie sich in Ausbildung befinden,
+
+b
+
+sie keine eigenen, nach Artikel 5 zur Familie zählende Kinder haben und
+
+c
+
+ihr massgebendes Einkommen 35 000 Franken nicht übersteigt.
+
+4 Sie erhalten 50 Prozent der Durchschnittsprämie des jeweiligen Wohnsitzstaates verbilligt, wenn
+
+a
+
+sie sich in Ausbildung befinden,
+
+b
+
+sie eigene, nach Artikel 5 zur Familie zählende Kinder haben und
+
+c
+
+ihr massgebendes Familieneinkommen 35 000 Franken nicht übersteigt.
+
+Art. 11
+Personen, die Sozialhilfeleistungen, Zuschüsse nach Dekret oder Unterstützungen im Rahmen der
+Jugendstrafrechtspflege beziehen [Fassung vom 14. 9. 2011]
+
+1 Personen, die im Kanton Bern Sozialhilfeleistungen, Zuschüsse nach dem Dekret vom 16. Februar 1971
+
+über Zuschüsse für minderbemittelte Personen (Zuschussdekret, ZuD [BSG 866.1]) oder Unterstützungen
+im Rahmen der Jugendstrafrechtspflege beziehen, erhalten die höchste Stufe der ordentlichen
+Prämienverbilligung ihrer Alterskategorie (Art. 4) und der Region entsprechend ihrer aktuellen
+Wohnsitzgemeinde. [Fassung vom 14. 9. 2011]
+2 Junge Erwachsene, die im Kanton Bern Sozialhilfeleistungen, Zuschüsse nach Dekret oder
+
+Unterstützungen im Rahmen der Jugendstrafrechtspflege beziehen, erhalten 50 Prozent der Prämie
+verbilligt. Massgebende Prämie ist die durchschnittliche Vorjahresprämie für junge Erwachsene der 20
+günstigsten Krankenversicherer der Region entsprechend ihrer aktuellen Wohnsitzgemeinde. [Fassung
+vom 14. 9. 2011]
+3 ... [Aufgehoben am 14. 9. 2011]
 
 Art. 12 [Fassung vom 17. 10. 2007]
-c Ergänzungsleistungen
+Personen, die Ergänzungsleistungen beziehen [Fassung vom 14. 9. 2011]
 1 Empfängerinnen und Empfängern von Ergänzungsleistungen zur AHV und zur IV erhalten die höchste
 
 Stufe der ordentlichen Prämienverbilligung der jeweiligen Region und Alterskategorie entsprechend ihrer
 aktuellen Wohnsitzgemeinde.
-2 Ihnen wird zusätzlich ein Prämienverbilligungsbetrag ausgerichtet, der zusammen mit der ordentlichen
+2 Junge Erwachsene, die Ergänzungsleistungen beziehen, erhalten 50 Prozent der Prämie verbilligt.
 
-Prämienverbilligung einer vollumfänglichen Verbilligung der obligatorischen Krankenversicherung im
-Rahmen der vom Eidgenössischen Departement des Innern festgelegten durchschnittlichen Prämie
-entspricht.
-3 Der Anspruch auf eine Verbilligung gemäss Absatz 1 entsteht mit dem Beginn des Anspruchs auf
+Massgebende Prämie ist die durchschnittliche Vorjahresprämie für junge Erwachsene der 20 günstigsten
+Krankenversicherer der Region entsprechend ihrer aktuellen Wohnsitzgemeinde. [Fassung vom 14. 9. 2011]
+3 Erhält eine anspruchsberechtigte Person rückwirkend Ergänzungsleistungen, werden die für diesen
 
-Ergänzungsleistungen. Erhält eine anspruchsberechtigte Person rückwirkend Ergänzungsleistungen,
-werden die für diesen Zeitraum bereits ausgerichteten Prämienverbilligungen mit den
-Ergänzungsleistungen verrechnet.
+Zeitraum bereits ausgerichteten Prämienverbilligungen mit den Ergänzungsleistungen verrechnet.
+[Fassung vom 14. 9. 2011]
 4 Die Verbilligung wird in die Ergänzungsleistung eingerechnet und mit dieser ausgerichtet. [Entspricht
 
 dem bisherigen Absatz 3]
 
 Art. 13
 Feststellen des Anspruchs
-1 Der Anspruch auf Prämienverbilligung wird alljährlich und in der Regel von Amtes wegen festgestellt.
-2 Folgende Personen müssen die Verbilligung der Prämien beantragen: [Absatz 2 Fassung vom 30. 8.
+1 Der Anspruch auf Prämienverbilligung wird in der Regel von Amtes wegen festgestellt. [Fassung vom 14.
 
-2006]
+9. 2011]
+2 Folgende Personen müssen die Verbilligung der Prämien beantragen:
 
 a
 
@@ -439,8 +658,9 @@ besteuert wurden;
 
 b
 
-ledige junge Erwachsene, die im Jahr ein Einkommen nach Artikel 6 von weniger als 12 000
-Franken erzielen;
+junge Erwachsene, die im Jahr ein Einkommen nach Artikel 6 Absatz 4 von weniger als 14 000
+Franken erzielen und nach Artikel 5 weder zur Familie ihrer Eltern zählen noch eine eigene
+Familie bilden, [Fassung vom 14. 9. 2011]
 
 c
 
@@ -467,165 +687,233 @@ und in der Schweiz versicherungspflichtig sind; [Eingefügt am 17. 10. 2007]
 g
 
 Personen, deren zivilrechtlicher Wohnsitz am 1. Januar im Kanton Bern lag, deren
-steuerrechtlicher Wohnsitz aber in einem anderen Kanton liegt. [Eingefügt am 17. 10. 2007]
+steuerrechtlicher Wohnsitz aber in einem anderen Kanton liegt; [Eingefügt am 17. 10. 2007]
 
 h
 
-Personen, die ihren Wohnsitz am 1. Januar in den Kanton Bern verlegt haben. [Eingefügt am 24.
+Personen, die ihren Wohnsitz am 1. Januar in den Kanton Bern verlegt haben; [Eingefügt am 24.
 6. 2009]
 
+i
+
+Erwachsene, die im Jahr ein Einkommen nach Artikel 6 Absatz 4 von weniger als 14 000
+Franken erzielen und nach Artikel 5 nicht eine Familie bilden; [Eingefügt am 14. 9. 2011]
+
+k
+
+Personen, die zum Zeitpunkt ihres Wegzugs aus dem Kanton Bern Leistungen der Sozialhilfe
+oder Ergänzungsleistungen bezogen haben; [Eingefügt am 14. 9. 2011]
+
+l
+
+Personen mit einem Bruttovermögen von mehr als 750 000 Franken. [Eingefügt am 14. 9. 2011]
+
 3 ... [Aufgehoben am 30. 8. 2006]
-4 Für die versicherten Personen kann die Verbilligung beantragt werden [Fassung vom 30. 8. 2006]
+4 Für die versicherte Person kann die Prämienverbilligung beantragt werden von [Absatz 4 Fassung vom
+
+14. 9. 2011]
 
 a
 
-von der Ehegattin, vom Ehegatten, von der eingetragenen Partnerin oder vom eingetragenen
-Partner oder von einer verwandten Person, [Fassung vom 30. 8. 2006]
+der Ehegattin oder dem Ehegatten oder
 
 b
 
-von Dritten oder von einer Behörde, welche die versicherte Person betreuen oder finanziell
-unterstützen, oder
+der eingetragenen Partnerin oder dem eingetragenen Partner.
 
 c
 
-von der Arbeitgeberin oder vom Arbeitgeber.
+... [Aufgehoben am 14. 9. 2011]
 
 Art. 14
 Eröffnen des Anspruchs
-1 Der Beginn der Verbilligung und deren Höhe wie Änderungen derselben und das Ende der Verbilligung
+1 Der Beginn, die Höhe und das Ende der Prämienverbilligung sind der anspruchsberechtigten Person
 
-der Prämien sind der anspruchsberechtigten Person schriftlich mitzuteilen.
+schriftlich mitzuteilen. [Fassung vom 14. 9. 2011]
 2 Die anspruchsberechtigte Person kann jederzeit eine Verfügung verlangen.
 
 Art. 15
-Beginn und Ende des Anspruchs
-1 Der Anspruch auf Prämienverbilligung in der obligatorischen Krankenpflegeversicherung beginnt am 1.
-
-Januar. [Fassung vom 29. 10. 2003]
-2 Der Anspruch endet, wenn die Voraussetzungen zur Erlangung der Prämienverbilligung dahinfallen.
-
-Art. 16 [Fassung vom 29. 10. 2003]
+... [Aufgehoben am 14. 9. 2011]
+Art. 16 [Fassung vom 14. 9. 2011]
 Neubeurteilung des Anspruchs
-1 Der Anspruch auf Prämienverbilligung ist während des Jahres neu zu beurteilen, wenn sich
+1 Eine Neubeurteilung des Anspruchs auf Prämienverbilligung kann beantragt werden, wenn
 
 a
 
-die familiären Verhältnisse der versicherten Person geändert haben oder
+sich die familiären Verhältnisse der versicherten Person geändert haben insbesondere wegen
+Heirat, Trennung, Scheidung, Tod der Ehepartnerin, des Ehepartners, der eingetragenen
+Partnerin oder des eingetragenen Partners oder
 
 b
 
 die aktuellen Einkommensverhältnisse dauerhaft und mindestens um 30 Prozent von den
 bisherigen abweichen. [Fassung vom 30. 8. 2006]
 
-2 Die Neubeurteilung wirkt ab Eintritt des Ereignisses. Bei veränderten wirtschaftlichen Verhältnissen kann
+2 Der Anspruch auf Prämienverbilligung ändert sich oder beginnt
 
-eine rückwirkende Neubeurteilung von höchstens 6 Monaten seit der Antragsstellung vorgenommen
-werden.
-Art. 17
+a
+
+bei geänderten familiären Verhältnissen (Abs. 1 Bst. a) ab Eintritt des Ereignisses, frühestens
+aber ab 1. Januar des Jahres, in dem Antrag gestellt worden ist,
+
+b
+
+bei geänderten Einkommensverhältnissen (Abs. 1 Bst. b) ab dem Zeitpunkt der
+Einkommensveränderung, frühestens aber ab 1. Januar des Jahres, in dem Antrag gestellt
+worden ist.
+
+Art. 17 [Fassung vom 14. 9. 2011]
 Einstellen der Prämienverbilligung
 Die Verbilligung der Prämien in der obligatorischen Krankenpflegeversicherung ist einstweilen
 einzustellen oder herabzusetzen, wenn
 a
 
-sich auf Grund der provisorischen Steuerveranlagung ergibt, dass der Anspruch auf Verbilligung
-dahinfallen oder sich reduzieren wird; [Fassung vom 30. 8. 2006]
+sich aufgrund der provisorischen Veranlagung der Steuerperiode, die für den definitiven oder
+vorläufigen Prämienverbilligungsanspruch massgebend ist (Art. 7), ergibt, dass der Anspruch auf
+Verbilligung voraussichtlich dahinfallen oder sich reduzieren wird,
 
 b
 
-für die vorletzte Steuerperiode nicht einmal eine provisorische Steuerveranlagung vorliegt.
+am 1. November weder die provisorische noch die definitive Veranlagung der letzten
+Steuerperiode vorliegt,
+
+c
+
+die versicherungspflichtige Person trotz Aufforderung des ASV [Fassung vom 26. 10. 2011] nicht
+nachweist, dass sie eine obligatorische Krankenpflegeversicherung abgeschlossen hat.
 
 Art. 18
-
 Ausrichten der Prämienverbilligung
 1 Die Prämienverbilligung wird grundsätzlich dem Versicherer ausgerichtet.
 2 Ist die Ausrichtung der Prämienverbilligung über den Versicherer nicht möglich, kann die Verbilligung
 
-direkt an die versicherte Person auf ein von ihr zu bezeichnendes Bank- oder Postcheckkonto überwiesen
-werden. Die Verbilligung wird dann vierteljährlich und rückwirkend ausgerichtet. [Fassung vom 30. 8. 2006]
-3 Bei Familien ist die Verbilligung auf ein gemeinsames Bank- oder Postcheckkonto zu überweisen.
+direkt an die versicherte Person auf ein von ihr zu bezeichnendes Bank- oder Postkonto [Fassung vom 14.
+9. 2011] überwiesen werden. Die Verbilligung wird dann vierteljährlich und rückwirkend ausgerichtet.
+[Fassung vom 30. 8. 2006]
+3 Wird die Prämienverbilligung einer Familie direkt ausgerichtet, so wird sie ihr auf ein dem ASV [Fassung
 
-Ehegatten können für sich eine getrennte Auszahlung verlangen.
+vom 26. 10. 2011] gemeldetes gemeinsames Bank- oder Postkonto überwiesen. Erwachsene und junge
+Erwachsene können für sich eine getrennte Auszahlung verlangen. [Fassung vom 14. 9. 2011]
 4 Bei Bezügerinnen und Bezügern von Leistungen der Sozialhilfe können die Prämienverbilligungsbeträge
 
 der zuständigen Stelle der Gemeinde überwiesen werden. Diese richtet sie direkt dem Krankenversicherer
 aus. [Fassung vom 17. 10. 2007]
-5 Dem ASVS abgetretene Verlustscheine gemäss Artikel 28 EG KUMV werden mit
+5 ... [Aufgehoben am 14. 9. 2011]
 
-Prämienverbilligungsguthaben verrechnet. [Eingefügt am 30. 8. 2006]
+Art. 18a [Eingefügt am 14. 9. 2011]
+Rückerstattung der Prämienverbilligung
+1 Massgebend für die Beurteilung, ob die Rückerstattung von ungerechtfertigt bezogenen
+
+Prämienverbilligungen für die betroffene Person wirtschaftlich eine Härte nach Artikel 27 Absatz 3 EG
+KUMV bedeutet, sind die wirtschaftlichen Verhältnisse zum Zeitpunkt des Erlasses der
+Rückforderungsverfügung.
+2 Eine wirtschaftliche Härte liegt vor, wenn die betroffene Person zum Zeitpunkt des Erlasses der
+
+Rückforderungsverfügung Prämienverbilligungen erhält oder Leistungen der Sozialhilfe oder
+Ergänzungsleistungen zur AHV oder IV bezieht.
+3 Eine wirtschaftliche Härte kann insbesondere vorliegen, wenn zum Zeitpunkt des Erlasses der
+
+Rückforderungsverfügung die betroffene Person
+a
+
+einen Anspruch auf Prämienverbilligungen hätte, wenn sie einen Antrag auf Prämienverbilligung
+gestellt hätte oder
+
+b
+
+einen Anspruch auf Prämienverbilligungen hätte, sie aber darauf verzichtet hat.
+
+4 Hat die betroffene Person zum Zeitpunkt des Erlasses der Rückforderungsverfügung keinen Anspruch
+
+auf Prämienverbilligung, ist auf den Teil der Rückforderung zu verzichten, der dazu führen würde, dass sie
+in die Kategorie der Anspruchsberechtigten fallen würde.
 IV. Zusammenarbeit mit Dritten
-Art. 19 [Fassung vom 24. 6. 2009]
+Art. 19 [Fassung vom 14. 9. 2011]
 Gemeinden
 1. Zur-Verfügung- Stellung von Daten
-1 Die zuständigen Stellen der Gemeinden stellen dem ASVS kostenlos alle zur Durchführung der
+1 Die zuständigen Stellen der Gemeinden stellen dem ASV [Fassung vom 26. 10. 2011] kostenlos alle zur
 
-Versicherungspflicht und der Prämienverbilligung notwendigen Daten über ihre Einwohnerinnen und
-Einwohner sowie über die Personen, die Leistungen der Sozialhilfe beziehen, zur Verfügung.
-2 Jede wesentliche Änderung in den für die Prämienverbilligung massgebenden Verhältnissen und Daten
+Durchführung der Versicherungspflicht und der Prämienverbilligung notwendigen Daten über ihre
+Einwohnerinnen und Einwohner sowie über die Personen, die Leistungen der Sozialhilfe beziehen, zur
+Verfügung.
+2 Sie haben dem ASV [Fassung vom 26. 10. 2011] innerhalb einer Woche, seitdem sie davon Kenntnis
 
-ist von den zuständigen Stellen der Gemeinden innerhalb einer Woche, seitdem sie davon Kenntnis
-erhalten haben, dem ASVS zu melden. [Entspricht dem bisherigen Absatz 4]
-Art. 19a [Eingefügt am 24. 6. 2009]
+erhalten haben, jede wesentliche Änderung in den für die Prämienverbilligung massgebenden
+Verhältnissen und Daten von Personen, die Leistungen der Sozialhilfe beziehen, zu melden.
+3 Der Datenaustausch zwischen den zuständigen Stellen der Gemeinden und dem ASV [Fassung vom 26.
+
+10. 2011] hat für alle Meldungen nach Absatz 2 nach einem einheitlichen Standard und unter Nutzung der
+vom ASV [Fassung vom 26. 10. 2011] dafür zur Verfügung gestellten elektronischen Plattform zu erfolgen.
+
+Art. 19a [Fassung vom 14. 9. 2011]
 2. Abrechnung
-1 Die Gemeinden haben dem ASVS jährlich eine Abrechnung über die gewährten Prämienverbilligungen
+1 Das ASV [Fassung vom 26. 10. 2011] erstellt jährlich eine Abrechnung über die von den zuständigen
 
-und die Bestätigung einzureichen, dass die Abrechnung ordnungsgemäss erfolgt ist und die
-Prämienverbilligungen rechtmässig gewährt worden sind.
-2 Für die Abrechnung und die Bestätigung nach Absatz 1 sind die vom ASVS vorgeschriebenen
+Stellen der Gemeinden erstatteten Meldungen (Art. 19 Abs. 2).
+2 Die zuständigen Stellen der Gemeinden haben die Abrechnung auf ihre Vollständigkeit und Richtigkeit
 
-Formulare zu verwenden.
-Art. 19b [Eingefügt am 24. 6. 2009]
+zu überprüfen und allfällige Korrekturen innerhalb der vom ASV [Fassung vom 26. 10. 2011] gesetzten Frist
+zu melden. Gleichzeitig haben sie dem ASV [Fassung vom 26. 10. 2011] zu bestätigen, dass die
+Gewährung der Prämienverbilligung an die betreffenden Personen rechtmässig erfolgt ist.
+Art. 19b [Fassung vom 14. 9. 2011]
+
 3. Weisungen
-Das ASVS kann den zuständigen Stellen der Gemeinden bezüglich der Durchführung der
-Versicherungspflicht und der Verbilligung von Prämien in der obligatorischen Krankenpflegeversicherung
-Weisungen erteilen. Diese können insbesondere Bestimmungen über die Abrechnung und die Bestätigung
-(Art. 19a) enthalten.
+Das ASV [Fassung vom 26. 10. 2011] kann den zuständigen Stellen der Gemeinden bezüglich der
+Durchführung der Versicherungspflicht und der Verbilligung von Prämien in der obligatorischen
+Krankenpflegeversicherung Weisungen erteilen. Diese können insbesondere Bestimmungen über das
+Meldeverfahren nach Artikel 19 und über die Aufgaben nach Artikel 19a Absatz 2 enthalten.
 Art. 20
 Kantonale Steuerverwaltung
-1 Die kantonale Steuerverwaltung stellt dem ASVS für den Vollzug der Versicherungspflicht die folgenden
+1 Die kantonale Steuerverwaltung stellt dem ASV [Fassung vom 26. 10. 2011] für den Vollzug der
 
-Daten aller im Kanton steuerpflichtigen natürlichen Personen in einem Abrufverfahren zur Verfügung:
+Versicherungspflicht die folgenden Daten aller im Kanton steuerpflichtigen natürlichen Personen in einem
+Abrufverfahren zur Verfügung:
 Name, Vorname, Adresse, Geburtsdatum, kantonale Identifikationsnummer, AHV-Nummer, Zivilstand,
 Datum des Zuzugs in bzw. des Wegzugs aus dem Kanton, Haushaltsstruktur sowie Angaben über Kinder,
 die ausserhalb des Kantons wohnen.
-2 Die kantonale Steuerverwaltung stellt dem ASVS für den Vollzug der Prämienverbilligung zusätzlich
+2 Die kantonale Steuerverwaltung stellt dem ASV [Fassung vom 26. 10. 2011] für den Vollzug der
 
-Informationen über die Einkommens- und Vermögensverhältnisse aller im Kanton steuerpflichtigen
-natürlichen Personen in einem Abrufverfahren zur Verfügung, soweit dies für den Vollzug nötig ist.
+Prämienverbilligung zusätzlich Informationen über die Einkommens- und Vermögensverhältnisse aller im
+Kanton steuerpflichtigen natürlichen Personen in einem Abrufverfahren zur Verfügung, soweit dies für den
+Vollzug nötig ist.
 Art. 21
 Ausgleichskasse des Kantons Bern (AKB)
-1 Die Ausgleichskasse des Kantons Bern (AKB) stellt dem ASVS für den Vollzug der Verbilligung von
+1 Die Ausgleichskasse des Kantons Bern (AKB) stellt dem ASV [Fassung vom 26. 10. 2011] für den Vollzug
 
-Prämien in der obligatorischen Krankenpflegeversicherung kostenlos die folgenden Daten der
-Bezügerinnen und Bezüger von Leistungen der AHV oder der IV zur Verfügung: Name, Vorname,
+der Verbilligung von Prämien in der obligatorischen Krankenpflegeversicherung kostenlos die folgenden
+Daten der Bezügerinnen und Bezüger von Leistungen der AHV oder der IV zur Verfügung: Name,
+Vorname, Adresse, Zivilstand, AHV-Nummer, Angaben darüber, ab wann eine Person Leistungen der
+AHV bezieht, Beginn und das Ende der Anspruchsberechtigung auf Ergänzungsleistungen zur AHV und
+zur IV.
+2 Die AKB kann ihre Zweigstellen ermächtigen, diese Daten dem ASV [Fassung vom 26. 10. 2011] zur
 
-Adresse, Zivilstand, AHV-Nummer, Angaben darüber, ab wann eine Person Leistungen der AHV bezieht,
-Beginn und das Ende der Anspruchsberechtigung auf Ergänzungsleistungen zur AHV und zur IV.
-2 Die AKB kann ihre Zweigstellen ermächtigen, diese Daten dem ASVS zur Verfügung zu stellen.
-
+Verfügung zu stellen.
 Art. 22
 Krankenversicherer
-1 Das ASVS kann zur Durchführung der Versicherungspflicht und der Verbilligung von Prämien in der
+1 Das ASV [Fassung vom 26. 10. 2011] kann zur Durchführung der Versicherungspflicht und der
 
-obligatorischen Krankenpflegeversicherung mit den Krankenversicherern Zusammenarbeitsverträge
-abschliessen.
-2 Die Krankenversicherer stellen dem ASVS für den Vollzug der Versicherungspflicht kostenlos die
+Verbilligung von Prämien in der obligatorischen Krankenpflegeversicherung mit den Krankenversicherern
+Zusammenarbeitsverträge abschliessen.
+2 Die Krankenversicherer stellen dem ASV [Fassung vom 26. 10. 2011] für den Vollzug der
 
-folgenden Daten aller ihrer im Kanton versicherten Mitglieder zur Verfügung:
+Versicherungspflicht kostenlos die folgenden Daten aller ihrer im Kanton versicherten Mitglieder zur
+Verfügung:
 Name, Vorname, Adresse, Versichertennummer, Datum des Versicherungsbeginns und des Austritts.
-3 Die Krankenversicherer stellen dem ASVS für den Vollzug der Prämienverbilligung kostenlos zusätzlich
+3 Die Krankenversicherer stellen dem ASV [Fassung vom 26. 10. 2011] für den Vollzug der
 
-die folgenden Daten aller ihrer im Kanton versicherten Mitglieder zur Verfügung:
+Prämienverbilligung kostenlos zusätzlich die folgenden Daten aller ihrer im Kanton versicherten Mitglieder
+zur Verfügung:
 Höhe der Prämie in der obligatorischen Krankenpflegeversicherung und Angaben darüber, ob die
 versicherte Person offene Prämienrechnungen hat.
-4 Die Krankenversicherer können nach Artikel 28 EG KUMV beim ASVS Ersatz für uneinbringliche
+4 Die Krankenversicherer haben die Abrechnungen über die Prämienverbilligungen, die sie im Vorjahr an
 
-Prämien und Kostenbeteiligungen verlangen, wenn die Versicherten zur Zeit der Entstehung der Schuld im
-Kanton Bern wohnhaft waren. [Eingefügt am 30. 8. 2006]
+die Versicherten ausgerichtet haben, bis zum 31. März beim ASV [Fassung vom 26. 10. 2011] einzureichen.
+[Fassung vom 14. 9. 2011]
+
 V. Persönlichkeitsschutz
 Art. 23
 Schutz der Persönlichkeit
-1 Zum Schutz der Persönlichkeitsrechte der Betroffenen unterhält das ASVS ein
+1 Zum Schutz der Persönlichkeitsrechte der Betroffenen unterhält das ASV [Fassung vom 26. 10. 2011] ein
 
 Datenschutzmanagementsystem. [Fassung vom 30. 8. 2006]
 2 Eine unabhängige Kontrollstelle prüft periodisch die Umsetzung dieses Systems und erstattet der JGK
@@ -666,7 +954,6 @@ kann auf die rechtskräftige oder die provisorische Steuerveranlagung 1999/2000 
 einjährigen Gegenwartsbemessung ergeben, insbesondere ausserordentliche Aufwände und Erträge,
 werden nicht berücksichtigt. [Entspricht dem bisherigen Absatz 3]
 Art. 26
-
 Änderung eines Erlasses
 Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung [BSG 154.21]
 (Gebührenverordnung; GebV) wird wie folgt geändert:
@@ -691,7 +978,22 @@ BAG 02–79, in Kraft am 1. 1. 2003
 BAG 03–105, in Kraft am 1. 1. 2004
 30.8.2006 V
 BAG 06–92, in Kraft am 1. 1. 2007
+
 17.10.2007 V
 BAG 07–106, in Kraft am 1. 1. 2008
 24.6.2009 V
 BAG 09–72, in Kraft am 1. 1. 2010
+14.9.2011 V
+BAG 11–106, in Kraft am 1. 1. 2012
+Übergangsbestimmungen
+1. Für den Zeitraum vom 1. Januar 2012 bis zum 30. Juni 2012 richtet sich die Höhe der
+Prämienverbilligung nach derjenigen Gemeinde, in der die anspruchsberechtigte Person am 1.
+September 2011 ihren Wohnsitz hatte.
+2. Von den Versicherern dem ASV [Fassung vom 26. 10. 2011] abgetretene Verlustscheine für
+uneinbringliche, bis am 31. Dezember 2011 fällig gewesene Prämien und Kostenbeteiligungen
+werden mit Prämienverbilligungsguthaben verrechnet.
+3. Die Krankenversicherer können beim ASV [Fassung vom 26. 10. 2011] Ersatz für bis am 31.
+Dezember 2011 fällige, uneinbringliche Prämien und Kostenbeteiligungen verlangen, wenn die
+Versicherten zur Zeit der Entstehung der Schuld im Kanton Bern wohnhaft waren.
+26.10.2011 V
+BAG 11–129, in Kraft am 1. 1. 2012
