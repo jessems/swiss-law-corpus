@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "211.1"
 title: "Loi d'introduction du Code civil suisse"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/48054/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/48061/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9049"
 format: "pdf"
 ---
@@ -66,13 +66,11 @@ la vente aux enchères publiques.
 II. Conseil
 communal
 
-Art. 937) 1 Le conseil communal ou l'autorité désignée par la commune sont
+Art. 937)57) 1 Le conseil communal ou l'autorité désignée par la commune sont
 compétents dans les cas ci-après prévus par le Code civil suisse, le Code des
 obligations ou la loi fédérale sur le partenariat enregistré entre personnes du
 même sexe :
 Code civil suisse :
-Art. 84. Pour exercer la surveillance sur les fondations relevant de la commune
-par leur destination.
 Art. 106. Pour intenter l'action en annulation du mariage.
 Art. 259, al. 2, chiffre 3, et 260a. Pour intenter l'action en contestation de la
 reconnaissance de paternité.
@@ -143,7 +141,7 @@ Art. 1153)
 
 VIl. Gouvernement
 
-Art. 1237) Le Gouvernement ou le département désigné par lui est l'autorité
+Art. 1237)57) Le Gouvernement ou le département désigné par lui est l'autorité
 compétente dans les cas ci-après prévus par le Code civil suisse ou le Code
 des obligations :
 Code civil suisse :
@@ -151,14 +149,19 @@ Art. 30. Pour autoriser les changements de nom (département auquel est
 rattachée la Section de l'état civil et des habitants9)).
 Art. 78. Pour demander la dissolution d'une association dont le but est illicite ou
 contraire aux mœurs.
-Art. 84. Pour exercer la surveillance sur les fondations qui, par leur destination,
-relèvent du Canton, du district ou de plusieurs communes (Département de la
+Art. 84. Pour exercer la surveillance sur les fondations qui relèvent par leur but
+du Canton, d’un district ou d’une ou plusieurs communes (Département de la
 Justice).
 3
 
 211.1
-Art. 85 et 86. Pour modifier l'organisation ou la destination des fondations
-(Département de la Justice).
+Art. 85, 86, 86a, 86b et 88. Pour modifier l'organisation, le but ou les charges et
+conditions des fondations sous surveillance cantonale ou prononcer leur
+dissolution (Département de la Justice).
+Pour les institutions de prévoyance professionnelle ainsi que les institutions qui
+servent à la prévoyance professionnelle, le Parlement confie les compétences
+au sens des articles 84, 85, 86, 86a, 86b et 88 à un établissement de droit public
+doté de la personnalité juridique (art. 61, al. 3, LPP)
 Art. 268. Pour prononcer l'adoption.
 Art. 269c. Pour exercer la surveillance sur le placement d'enfants en vue de leur
 adoption future.
@@ -200,6 +203,10 @@ publics.
 
 Le notaire donne l'authenticité aux actes et reçoit les testaments
 
+4
+
+211.1
+
 2
 
 Sa compétence, ses devoirs ainsi que la forme des actes notariés sont
@@ -208,11 +215,6 @@ déterminés par les dispositions des lois et décrets en la matière.
 
 Les formes spéciales prescrites par le Code civil suisse et leurs effets quant
 à la validité de certains actes demeurent réservés.
-
-4
-
-211.1
-
 B. Publication
 I. En général
 
@@ -272,6 +274,10 @@ Art. 20 Les officiers de l'état civil informeront d'office l'autorité tutélai
 compétente de toute naissance d'enfant n'ayant de rapport de filiation qu'avec
 la mère.
 
+5
+
+211.1
+
 B. Expulsion
 immédiate du
 logement
@@ -284,10 +290,6 @@ police judiciaire, au sens de l'article 9 de la loi d'introduction du Code de
 procédure pénale suisse46), peut prononcer l'expulsion immédiate du
 logement commun en cas de crise (art. 28b, al. 4, CC) pour une durée de 10
 jours au plus.55)
-
-5
-
-211.1
 2
 
 La décision est notifiée par écrit à la personne expulsée et à la personne qui
@@ -331,6 +333,10 @@ III. Renvoi
 Art. 20c45) Au surplus, la procédure est régie par le Code de procédure
 administrative47).
 
+6
+
+211.1
+
 C. Corporations
 d'allmends et
 autres
@@ -343,11 +349,6 @@ autres corporations du même genre soumises au droit cantonal acquièrent la
 personnalité civile par la sanction du département compétent en vertu du
 décret d'organisation donnée à leurs statuts et à leurs règlements et sans
 avoir besoin de se faire inscrire au registre du commerce.
-
-6
-
-211.1
-
 2
 
 Les corporations de ce genre qui existent déjà sont reconnues comme
@@ -398,6 +399,11 @@ nécessaires.
 
 Les parties sont d'une part l'autorité tutélaire, d'autre part le ou les
 détenteurs de l'autorité parentale.
+
+7
+
+211.1
+
 4
 
 Après l'introduction de la demande, le Département de la Justice prend, sur
@@ -410,10 +416,6 @@ Il ne peut être mis ni émoluments ni débours à la charge des parties.
 
 Pour le surplus, la procédure est réglée par les dispositions du Code de
 procédure administrative.
-
-7
-
-211.1
 
 II. Son
 rétablissement
@@ -474,6 +476,10 @@ bourgeoises
 
 Art. 2936)
 
+8
+
+211.1
+
 3. Compétence
 
 Art. 30 Outre les attributions que lui confère le Code civil suisse l'autorité
@@ -485,13 +491,11 @@ parentale (art. 298, al. 2, CC);
 (art. 324 et 325 CC);
 3. pour recevoir avis des cas où il y a lieu à tutelle (art. 368, 369 et 371 CC);
 4. pour publier le retrait provisoire de la capacité civile (art. 386, al. 2, CC);
-8
-
-211.1
 5. pour relever de ses fonctions le curateur chargé d'une gestion de biens
 (art. 439, al. 2, CC);
 6. pour demander la déclaration d'absence dans le cas de l'article 550 du
 Code civil suisse.
+
 4. Autorités de
 surveillance
 
@@ -535,10 +539,14 @@ provisoires pour la durée du procès.
 
 Il ne peut être mis ni émoluments ni débours à la charge des parties.
 
+9
+
+211.1
 7
 
 Pour le surplus, la procédure est réglée par les dispositions du Code de
 procédure civile56).
+
 2. Interdiction
 volontaire
 
@@ -549,10 +557,6 @@ avoir entendu l'autorité tutélaire.
 
 La procédure est sommaire et il ne peut être mis ni émoluments ni débours à
 la charge de la personne à interdire.
-
-9
-
-211.1
 
 3. Publication
 
@@ -602,6 +606,10 @@ sera dressé selon les formes prescrites pour l'inventaire public du droit
 successoral; l'administrateur de la masse est alors remplacé par le tuteur ou
 le curateur.
 
+10
+
+211.1
+
 V. Garde des
 titres et autres
 choses
@@ -609,28 +617,22 @@ semblables
 Placement des
 deniers
 
-Art. 40 1 L'autorité tutélaire prendra en sa garde les titres, objets de prix,
-documents importants et autres choses semblables du pupille et les déposera
-en lieu sûr.
-
 VI. Rapport sur
 la personne du
 pupille
 
-Art. 41 1 Le tuteur est tenu de faire rapport au moins tous les deux ans à
-l'autorité tutélaire sur la personne du pupille et sur le lieu de sa résidence, en
-particulier, s'il est mineur, sur son développement corporel et intellectuel et
-sur sa formation professionnelle.
-
+Art. 40 1 L'autorité tutélaire prendra en sa garde les titres, objets de prix,
+documents importants et autres choses semblables du pupille et les déposera
+en lieu sûr.
 2
 
 L'argent comptant sera placé à la Banque cantonale ou dans toute autre
 maison de banque désignée par l'autorité tutélaire sous sa propre
 responsabilité (art. 426 CC).
-
-10
-
-211.1
+Art. 41 1 Le tuteur est tenu de faire rapport au moins tous les deux ans à
+l'autorité tutélaire sur la personne du pupille et sur le lieu de sa résidence, en
+particulier, s'il est mineur, sur son développement corporel et intellectuel et
+sur sa formation professionnelle.
 2
 
 VII. Comptes de
@@ -675,10 +677,16 @@ soumettra le compte et s'en fera donner attestation sur celui-ci même.
 
 Elle impartira ensuite au tuteur et au pupille un délai pour examiner le
 compte.
+
+11
+
+211.1
+
 3
 
 Les héritiers du pupille ont le droit de prendre connaissance des comptes
 présentés par le tuteur.
+
 4. Examen et
 approbation
 a) Par l'autorité
@@ -696,11 +704,6 @@ Elle aura équitablement égard aux observations du pupille.
 Le résultat de l'examen sera inscrit dans le compte qui sera ensuite
 présenté, avec les pièces à l'appui, au Département de la Justice pour
 apurement.
-
-11
-
-211.1
-
 b) Par le
 Département de
 la Justice
@@ -743,6 +746,11 @@ Justice dans les trois mois de l'apurement.
 
 Le secrétaire de l'autorité tutélaire tient un registre où sont transcrits tous les
 comptes de tutelle.
+
+12
+
+211.1
+
 VIII.
 Responsabilité
 
@@ -766,10 +774,6 @@ posées dans les articles 349 à 358 du Code civil suisse.
 2
 
 L'organisation en sera réglée par une ordonnance du Gouvernement.
-
-12
-
-211.1
 
 CHAPITRE IV : Des successions
 Art. 5216)
@@ -808,6 +812,11 @@ b) en cas d'absence prolongée d'un héritier qui n'a pas laissé de fondé de
 pouvoirs;
 c) à la demande d'un héritier;
 d) quand le père ou la mère sont morts et qu'il y a des enfants mineurs.
+
+13
+
+211.1
+
 2
 
 Elle peut renoncer à l'établissement d'un inventaire lorsqu'il est notoire que
@@ -832,10 +841,6 @@ conformément aux articles 16 et 17.
 
 Lorsqu'un inventaire est ordonné, les sommations sont faites par le notaire
 chargé de le dresser.
-
-13
-
-211.1
 
 lV. Testaments
 1. Annonce au
@@ -877,6 +882,10 @@ Art. 56a38) Les notaires sont seuls compétents pour délivrer, conformément à
 l'article 559 du Code civil suisse, un certificat d'héritier légal, institué ou
 contractuel, ou un certificat d'exécuteur testamentaire.
 
+14
+
+211.1
+
 C. Partage
 I. Limite de
 morcellement
@@ -893,12 +902,8 @@ les partages
 Art. 58 Dans les partages de successions, le prix d'attribution des immeubles
 (art. 617 et suivants CC) est fixé par les commissions désignées à l'article 91,
 alinéa 1, chiffre 1, de la présente loi.
-
-14
-
-211.1
-
 CHAPITRE V : Des droits réels
+
 A. Accessoires
 
 Art. 59 Les biens meubles, tels que machines, mobilier d'hôtel et autres
@@ -946,6 +951,11 @@ n'y a pas domaine privé établi par titre.
 
 Les fonds riverains régulièrement inondés par les hautes eaux font partie
 intégrante du lit de la rivière ou du lac.
+
+15
+
+211.1
+
 2. Usage et
 exploitation
 
@@ -957,10 +967,6 @@ surveillance de l'Etat.
 Si cet usage et cette exploitation portent atteinte à l'intérêt public, en
 particulier au service des digues, le Département de l'Environnement et de
 l'Equipement peut les interdire.
-
-15
-
-211.1
 
 3
 
@@ -1015,6 +1021,11 @@ est tenu d'observer une distance à la limite de 6 m.
 Si, en vertu de la législation antérieure, un bâtiment voisin avec mur
 extérieur a été construit à la limite, une construction contiguë de mêmes
 dimensions est autorisée.
+
+16
+
+211.1
+
 2. Bâtiments
 contigus et
 annexes
@@ -1024,10 +1035,6 @@ sont pas affectées au séjour permanent d'hommes ou d'animaux, une
 distance de 2 m par rapport à la limite suffit, pour autant que, dans ces
 bâtiments, la hauteur moyenne de la façade ne dépasse pas 4 m et leur
 superficie ne dépasse pas 60 m2.
-
-16
-
-211.1
 
 3. Parties
 saillantes du
@@ -1078,16 +1085,17 @@ voisins concernés à l'existence du mur coupe-feu.
 
 Il peut être fait mention, au registre foncier, des droits de propriété et
 d'utilisation que le voisin a acquis sur le mur coupe-feu.
+
+17
+
+211.1
+
 c) Exhaussement
 
 Art. 70 Chaque copropriétaire a le droit d'exhausser le mur coupe-feu ou de
 l'approfondir. Il supporte seul les frais qui résultent de ces travaux. Si le voisin
 bâtit en contiguïté au nouveau pan de mur, il paiera l'indemnité prévue à
 l'article 69, alinéa 2, ci-dessus.
-
-17
-
-211.1
 
 7. Murs de
 soutènement et
@@ -1144,15 +1152,15 @@ suivantes calculées jusqu'au milieu de l'endroit où se trouve la plantation :
 5 m pour les arbres à haute tige qui ne sont pas des arbres fruitiers, ainsi
 que pour les noyers;
 3 m pour les arbres fruitiers à haute tige;
+
+18
+
+211.1
 1 m pour les arbres fruitiers nains, les arbres ornementaux et les espaliers,
 pour autant qu'ils soient constamment taillés en vue de ne pas dépasser une
 hauteur de 3 m;
 50 cm pour les buissons ornementaux d'une hauteur de 2 m au plus, ainsi
 que pour les buissons à baies et les vignes.
-
-18
-
-211.1
 2
 
 Ces distances seront observées aussi pour les arbres et buissons sauvages.
@@ -1206,6 +1214,11 @@ A côté d'un terrain non boisé, la lisière de la forêt doit se trouver à ci
 mètres en arrière de la ligne de démarcation s'il s'agit d'un peuplement neuf et
 à trois mètres au moins s'il s'agit d'un repeuplement; dans cette largeur peut
 être comprise celle du chemin ou fossé qui longe intérieurement la limite.
+
+19
+
+211.1
+
 III. Ouvrages
 servant à la
 vidange des
@@ -1215,10 +1228,6 @@ Art. 79 Les propriétaires dont les bois et forêts ne sont pas reliés
 suffisamment à une voie publique, peuvent exiger, contre pleine et entière
 indemnité, que leur soit concédé le droit d'établir les ouvrages nécessaires
 pour la vidange, tels que dévaloirs, glissoirs, etc.
-
-19
-
-211.1
 
 IV. Droits de
 passage, de
@@ -1275,16 +1284,16 @@ phénomènes naturels tels que tourmentes de neige, éboulements,
 inondations, etc. Les ouvrages existants qui servent à pareille fin ne peuvent
 pas être supprimés sans l'assentiment du conseil communal.
 
+20
+
+211.1
+
 III. Clôtures de
 sécurité
 
 Art. 83 Les communes ont le droit d'édicter, afin de prévenir les accidents,
 des dispositions portant obligation d'entourer d'une clôture les canaux, fossés,
 etc., non couverts.
-
-20
-
-211.1
 
 IV. Signaux et
 repères
@@ -1350,13 +1359,11 @@ c) en faveur de l'Etat pour les redevances relatives aux concessions
 hydrauliques et les droits de succession et de donation;
 d) en faveur des syndicats d'améliorations foncières pour les redevances
 dues par les propriétaires fonciers;
-e) en faveur de l'Etat pour les crédits d'investissement forestiers octroyés à
-des particuliers pour des travaux liés à un bien-fonds.21)
-
 21
 
 211.1
-
+e) en faveur de l'Etat pour les crédits d'investissement forestiers octroyés à
+des particuliers pour des travaux liés à un bien-fonds.21)
 2
 
 L'hypothèque légale pour les créances mentionnées à l'alinéa 1 prend rang
@@ -1821,8 +1828,8 @@ portant introduction à la modification du Code civil suisse (nouveau droit du d
 vigueur depuis le 1er janvier 2001
 9)
 Nouvelle appellation selon le décret d'organisation du Gouvernement et de l'administration
-cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991 (RSJU 172.111). Il a
-été tenu compte de cette modification dans toute la présente loi.
+cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991. Il a été tenu compte
+de cette modification dans toute la présente loi. (RSJU 172.111)
 10)
 RSJU 175.1
 11)
@@ -1850,17 +1857,17 @@ RSJU 214.431
 Abrogé par le ch. I de la loi du 22 septembre 1999, en vigueur depuis le 1er janvier 2000.
 Nouvelle teneur selon l'art. 18 de l'ordonnance introductive à la loi fédérale sur le droit
 foncier rural du 12 décembre 2000, en vigueur depuis le 1er janvier 2001, et selon l'article
-21 de la loi introductive à la loi fédérale sur le droit foncier rural du 21 février 2001 (RSJU
-215.124.1), en vigueur depuis le 1er août 2001.
+21 de la loi introductive à la loi fédérale sur le droit foncier rural du 21 février 2001, en
+vigueur depuis le 1er août 2001 (RSJU 215.124.1).
 19)
 Introduit par l'art. 18 de l'ordonnance introductive à la loi fédérale du 4 octobre 1991 sur le
-droit foncier rural, du 21 décembre 1993 (RSJU 215.124.1), en vigueur du 1er janvier au 31
-décembre 1994, prorogée jusqu'au 31 décembre 1998 par arrêtés du Gouvernement des
-20 décembre 1994, 12 décembre 1995, 3 décembre 1996 et 10 décembre 1997. Introduit
-par l'art. 18 de l'ordonnance introductive à la loi fédérale sur le droit foncier rural, du 12
-décembre 2000, en vigueur depuis le 1er janvier 2001, et par l'art. 21 de la loi introductive à
-la loi fédérale sur le droit foncier rural, du 21 février 2001 (RSJU 215.124.1), en vigueur
-depuis le 1er août 2001.
+droit foncier rural, du 21 décembre 1993, en vigueur du 1er janvier au 31 décembre 1994,
+prorogée jusqu'au 31 décembre 1998 par arrêtés du Gouvernement des 20 décembre
+1994, 12 décembre 1995, 3 décembre 1996 et 10 décembre 1997. Introduit par l'art. 18 de
+l'ordonnance introductive à la loi fédérale sur le droit foncier rural, du 12 décembre 2000,
+en vigueur depuis le 1er janvier 2001, et par l'art. 21 de la loi introductive à la loi fédérale
+sur le droit foncier rural, du 21 février 2001, en vigueur depuis le 1er août 2001 (RSJU
+215.124.1).
 20)
 Nouvelle teneur selon le ch. I de la loi du 22 décembre 1983, en vigueur depuis le 1er avril
 1984
@@ -1881,7 +1888,7 @@ Art. 102 à 104 de l'ordonnance fédérale sur le registre foncier (RS 211.432.1
 27)
 RSJU 173.11
 28)
-Loi du 9 novembre 1978 sur le notariat (RSJU 189.11) (art. 38, al. 2)
+Loi du 9 novembre 1978 sur le notariat (art. 38, al. 2) (RSJU 189.11)
 
 29
 
@@ -1904,11 +1911,11 @@ Nouvelle teneur selon le ch. VII de la loi du 13 septembre 2000 modifiant les ac
 législatifs liés à la réforme de la justice, en vigueur depuis le 1er janvier 2001. Nouvelle
 teneur selon le ch. l de la loi du 20 mars 2002, en vigueur depuis le 1er juillet 2002.
 35)
-Nouvelle teneur selon l'art. 77 de la loi du 15 décembre 2000 sur l'action sociale (RSJU
-850.1), en vigueur depuis le 1er janvier 2002
+Nouvelle teneur selon l'art. 77 de la loi du 15 décembre 2000 sur l'action sociale, en
+vigueur depuis le 1er janvier 2002 (RSJU 850.1)
 36)
-Abrogé par l'art. 77 de la loi du 15 décembre 2000 sur l'action sociale (RSJU 850.1), en
-vigueur depuis le 1er janvier 2002
+Abrogé par l'art. 77 de la loi du 15 décembre 2000 sur l'action sociale, en vigueur depuis le
+1er janvier 2002 (RSJU 850.1)
 37)
 Nouvelle teneur selon le ch. I de l'ordonnance du 14 décembre 1999, en vigueur du
 1er janvier 2000 au 31 décembre 2000 et selon le ch. I de la loi du 6 décembre 2000
@@ -1924,15 +1931,15 @@ Nouvelle teneur selon le ch. l de la loi du 22 septembre 2004, en vigueur depuis
 RS 211.231
 41)
 Nouvelle teneur selon le ch. XVl de l'annexe à la loi du 22 novembre 2006 portant
-application de la loi fédérale sur le partenariat enregistré entre personnes du même sexe
-(RSJU 211.2), en vigueur depuis le 1er janvier 2007
+application de la loi fédérale sur le partenariat enregistré entre personnes du même sexe,
+en vigueur depuis le 1er janvier 2007 (RSJU 211.2)
 42)
 Abrogé par le ch. XVl de l'annexe à la loi du 22 novembre 2006 portant application de la loi
-fédérale sur le partenariat enregistré entre personnes du même sexe (RSJU 211.2), en
-vigueur depuis le 1er janvier 2007
+fédérale sur le partenariat enregistré entre personnes du même sexe, en vigueur depuis le
+1er janvier 2007 (RSJU 211.2)
 43)
 Nouvelle teneur selon l'art. 24 de la loi du 22 novembre 2006 sur la politique de la
-jeunesse (RSJU 853.21), en vigueur depuis le 1er février 2007
+jeunesse, en vigueur depuis le 1er février 2007 (RSJU 853.21)
 44)
 RSJU 853.21
 45)
@@ -1951,20 +1958,23 @@ Nouvelle teneur selon le ch. XVI de la loi du 1er septembre 2010 modifiant les a
 législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 2010
 51)
 Nouvelle teneur selon l'art. 17, chiffre 1, de la loi d'introduction du Code de procédure civile
-suisse du 16 juin 2010 (RSJU 271.1), en vigueur depuis le 1er janvier 2011
+suisse du 16 juin 2010, en vigueur depuis le 1er janvier 2011 (RSJU 271.1)
 52)
 Introduit par l'art. 17, chiffre 1, de la loi d'introduction du Code de procédure civile suisse
-du 16 juin 2010 (RSJU 271.1), en vigueur depuis le 1er janvier 2011
+du 16 juin 2010, en vigueur depuis le 1er janvier 2011 (RSJU 271.1)
 53)
 Abrogé(s) par l'art. 17, chiffre 1, de la loi d'introduction du Code de procédure civile suisse
-du 16 juin 2010 (RSJU 271.1), en vigueur depuis le 1er janvier 2011
+du 16 juin 2010, en vigueur depuis le 1er janvier 2011 (RSJU 271.1)
 54)
 RSJU 271.1
 55)
 Nouvelle teneur selon l'art. 58, alinéa 1, de la loi d'introduction du Code de procédure
-pénale suisse du 16 juin 2010 (RSJU 321.1), en vigueur depuis le 1er janvier 2011
+pénale suisse du 16 juin 2010, en vigueur depuis le 1er janvier 2011 (RSJU 321.1)
 56)
 RS 272
+57)
+Nouvelle teneur selon le ch. I de la loi du 22 juin 2011, en vigueur depuis le 1er janvier
+2012
 
 30
 
