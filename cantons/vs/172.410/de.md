@@ -3,1414 +3,3870 @@ jurisdiction: "VS"
 number: "172.410"
 title: "Verordnung über die Besoldung der Angestellten des Staates Wallis"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/182003/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/182008/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32190"
 format: "pdf"
 ---
 
 172.410
--1-
 
 Verordnung
-über die Besoldung der Angestellten des Staates
-Wallis
-vom 10. Juli 1997
+über die Besoldung der Angestellten des
+Staates Wallis *
+vom 10.07.1997 (Stand 01.01.2012)
+
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 der Kantonsverfassung;
-eingesehen das Gesetz vom 12. November 1982 betreffend die Besoldung der
-Beamten und Angestellten des Staates Wallis;
+eingesehen das Gesetz betreffend die Besoldung der Beamten und Angestellten des Staates Wallis vom 12. November 1982;
 auf Antrag des Finanz- und Volkswirtschaftsdepartements,
 verordnet:
 
-1. Kapitel:
+1 Allgemeine Bestimmungen
 Art. 1
-
-16
-
-Allgemeine Bestimmungen
 
 Anwendungsbereich
 
+Die vorliegende Verordnung regelt den Bereich der Besoldung der Angestellten der kantonalen Verwaltung, der staatlichen Anstalten und der Gerichte (Verwaltungspersonal). *
 1
 
-Die vorliegende Verordnung regelt den Bereich der Besoldung der
-Angestellten der kantona-len Verwaltung, der staatlichen Anstalten und der
-Gerichte (Verwaltungspersonal).
-2
 Die besonderen Bestimmungen über die Lehrlinge und die Reisespesen
 bleiben vorbehalten.
-Art. 2
-Gleichstellung von Mann und Frau
-Jede Bezeichnung der Person, des Statuts oder der Funktion in der
-vorliegenden Verordnung gilt in gleicher Weise für Mann oder Frau.
-Art. 3
-Wiederbesetzung einer Stelle
-Bei Kündigung, Versetzung oder Pensionierung eines Amtsinhabers muss das
-betroffene Departement die Notwendigkeit der Wiederbesetzung der Stelle
-gehörig begründen.
-Art. 4 16
-
-Vertretung bei Abwesenheit, befristete Vertretung und
-Entschädigung für die Stellvertretung
-1
-Im Falle vorübergehender Abwesenheit eines Angestellten wegen Krankheit,
-Unfall, Militärdienst, Ferien, bezahltem Urlaub oder aus ähnlichen Gründen
-hat der für die Vertretung bezeichnete Angestellte die Arbeit des Abwesenden
-ohne Anspruch auf besonderes Entgelt zu erledigen.
 2
-Für Vertretungen von mehr als sechs Monaten kann ab dem 7. Monat eine
-Entschädigung gewährt werden.
-3
-Im Allgemeinen entspricht der Betrag der Entschädigung der Differenz
-zwischen dem Minimum der für die Grundfunktion vorgesehenen Entlöhnung
-und dem Minimum des Lohnes der Funktion, in welcher die Vertretung
-stattfindet.
+
+Art. 2
+
+Gleichstellung von Mann und Frau
+
+Jede Bezeichnung der Person, des Statuts oder der Funktion in der vorliegenden Verordnung gilt in gleicher Weise für Mann oder Frau.
+1
+
+Art. 3
+
+Wiederbesetzung einer Stelle
+
+Bei Kündigung, Versetzung oder Pensionierung eines Amtsinhabers muss
+das betroffene Departement die Notwendigkeit der Wiederbesetzung der
+Stelle gehörig begründen.
+1
+
+* Änderungstabellen am Schluss des Erlasses
+
+1
 
 172.410
--2Die Gewährung einer Entschädigung wird von der Anstellungsbehörde
-entschieden, aufgrund vorgängiger Vormeinung der Dienststelle für
-Personalmanagement (DPM).
+Art. 4
+
+Vertretung bei Abwesenheit, befristete Vertretung und Entschädigung für die Stellvertretung *
+
+Im Falle vorübergehender Abwesenheit eines Angestellten wegen Krankheit, Unfall, Militärdienst, Ferien, bezahltem Urlaub oder aus ähnlichen
+Gründen hat der für die Vertretung bezeichnete Angestellte die Arbeit des
+Abwesenden ohne Anspruch auf besonderes Entgelt zu erledigen.
+1
+
+Für Vertretungen von mehr als sechs Monaten kann ab dem 7. Monat
+eine Entschädigung gewährt werden. *
+2
+
+Im Allgemeinen entspricht der Betrag der Entschädigung der Differenz
+zwischen dem Minimum der für die Grundfunktion vorgesehenen Entlöhnung und dem Minimum des Lohnes der Funktion, in welcher die Vertretung stattfindet. *
+3
+
+Die Gewährung einer Entschädigung wird von der Anstellungsbehörde
+entschieden, aufgrund vorgängiger Vormeinung der Dienststelle für Personalmanagement (nachstehend: DPM). *
 4
 
-Art. 5 11 Lohnbegehren
-Sämtliche Lohnbegehren werden einmal jährlich im Rahmen des
-Voranschlages geprüft. Diese Begehren sind bis zum 31. Januar einzureichen.
+Art. 5
+
+Lohnbegehren
+
+Sämtliche Lohnbegehren werden einmal jährlich im Rahmen des Voranschlages geprüft. Diese Begehren sind bis zum 31. Januar einzureichen.
 Sie werden durch die Klassifikationskommission zuhanden des Staatsrates
-behandelt.
-Art. 5bis 11,16
+behandelt. *
+1
+
+Art. 5a *
 
 Funktionskette
 
-1
-
 In Übereinstimmung mit den Grundsätzen betreffend die Funktionsketten,
 wird für sämtliche Angestellte, welche neu angestellt werden, befördert oder
-neu eingestuft werden, eine Warteklasse direkt unter der normalen
-Funktionsklasse angewendet.
-2
+neu eingestuft werden, eine Warteklasse direkt unter der normalen Funktionsklasse angewendet.
+1
+
 Die Anwendungsbestimmungen sind in den Entscheiden betreffend die
 Funktionsketten, die Neueinstufung, der Beförderung oder der Anstellung
 geregelt.
-Art. 6 16 Meldung persönlicher Veränderungen
-Der Angestellte ist verpflichtet, jede Veränderung seiner persönlichen
-Verhältnisse (Adressänderung, Zivilstand usw.) unverzüglich der
-entsprechenden Instanz zu melden.
+2
 
-2. Kapitel:
-Art. 7 16
+Art. 6
 
-Verfahren zur Beurteilung von Leistung und
-Verhalten
+Meldung persönlicher Veränderungen
+
+Der Angestellte ist verpflichtet, jede Veränderung seiner persönlichen Verhältnisse (Adressänderung, Zivilstand usw.) unverzüglich der entsprechenden Instanz zu melden. *
+1
+
+2
+
+172.410
+2 Verfahren zur Beurteilung von Leistung und Verhalten
+Art. 7
 
 Begriff und Zielsetzung
 
+Die Beurteilung von Leistung und Verhalten ist ein Instrument der Personalführung. *
 1
 
-Die Beurteilung von Leistung und Verhalten ist ein Instrument der
-Personalführung.
 2
+
 Sie zielt vorwiegend darauf ab:
-- den Umfang der realisierten Aufgaben zu bestimmen,
-- das Potential, die Bedürfnisse im Bereich der Bildung und Weiterbildung,
-sowie die Möglichkeiten der Laufbahnplanung und der beruflichen
-Mobilität zu ermitteln,
-- die Verantwortung auf allen Stufen zu fördern,
-- und die Effizienz des Personals durch eine Erhöhung der Kompetenzen und
-eine Förderung der Motivation zu steigern im Rahmen einer
+
+a)
+den Umfang der realisierten Aufgaben zu bestimmen;
+b) * das Potential, die Bedürfnisse im Bereich der Bildung und Weiterbildung, sowie die Möglichkeiten der Laufbahnplanung und der beruflichen Mobilität zu ermitteln;
+c) * die Verantwortung auf allen Stufen zu fördern;
+d) * und die Effizienz des Personals durch eine Erhöhung der Kompetenzen und eine Förderung der Motivation zu steigern im Rahmen einer
 vorausschauenden Kompetenzplanung.
-3
 Die Beurteilung erlaubt andererseits die Anwendung eines individuellen
 Lohnsystems aufgrund der Leistung.
-Art. 8 11,16
-1
+3
+
+Art. 8
 
 Grundsatz und Verfahren
 
 Der verantwortliche Vorsteher (Dienstchef oder Departementsvorsteher)
 nimmt einmal jährlich eine persönliche Beurteilung der Leistung und des
-Verhaltens des Angestellten vor, je nach Organisationsstruktur in
+Verhaltens des Angestellten vor, je nach Organisationsstruktur in Zusammenarbeit mit dem direkten Vorgesetzten des Angestellten. Der Dienstchef
+kann diese Kompetenz an den direkten Vorgesetzten des Angestellten delegieren, sofern dieser die entsprechende Schulung absolviert hat. *
+1
 
-172.410
--3Zusammenarbeit mit dem direkten Vorgesetzten des Angestellten. Der
-Dienstchef kann diese Kompetenz an den direkten Vorgesetzten des
-Angestellten delegieren, sofern dieser die entsprechende Schulung absolviert
-hat.
-2
 Der Beurteilende muss im Verlaufe der Periode eine Zwischenbeurteilung
 vornehmen, wenn Versäumnisse vorliegen. Die Zwischenbeurteilung ist
-zwingend, wenn ein Angestellter diese verlangt.
-3
-Die Beurteilung wird dem Angestellten in einem Gespräch mitgeteilt, in dem
-der Angestellte seine Bemerkungen anbringen kann. Anlässlich dieses
-Gesprächs müssen grundsätzlich ebenfalls besprochen werden:
-- die Realisierung der gesetzten Ziele und die Abweichungen,
-- die allenfalls notwendigen Massnahmen,
-- die Festlegung der künftigen Arbeitsziele,
-- die Beurteilung der Leistungen und des Verhaltens sowie der
-Abweichungen,
-- die Zufriedenheit des Angestellten.
-4
-Bei Versetzungen und Beförderungen ist der Dienstchef zum Zeitpunkt der
-Beurteilung für dieselbe zuständig.
-5
-Der Angestellte, der gleichzeitig in mehreren Dienststellen arbeitet, wird in
-jeder Dienststelle beurteilt. Die Beurteilungen werden entsprechend dem
-jeweiligen Beschäftigungsgrad berücksichtigt.
-6
-Das Beurteilungsblatt wird vom Beurteilenden und vom Angestellten
-unterzeichnet. Letzterer bestätigt mit seiner Unterschrift, von der Beurteilung
-Kenntnis erhalten zu haben und dass das Beurteilungsgespräch stattgefunden
-hat. Bevor diese Formalität erfüllt ist, wird über die finanziellen
-Auswirkungen der Beurteilung nicht entschieden.
-7
-Die Beurteilungsblätter und die vom Dienstchef ausgefüllte und
-unterzeichnete Schlusszusammenfassung müssen der DPM spätestens bis zum
-30. November übermittelt werden.
-Art. 9 11,16
-Überprüfungsgesuch
-Innert zehn Tagen nach dem Beurteilungsgespräch kann der Angestellte auf
-dem Dienstweg ein schriftliches Überprüfungsgesuch an den
-Departementsvorsteher richten. Unter Vorbehalt der Einhaltung des
-Globalbudgets entscheidet dieser nach Anhören des Angestellten
-letztinstanzlich. Er kann die Überprüfung des Falles an eine von ihm
-bezeichnete Arbeitsgruppe delegieren.
-Art. 10
-Kriterien und Unterkriterien
-1
-Die Beurteilung der Leistungen und des Verhaltens wird aufgrund
-nachfolgender Grundkriterien vorgenommen:
-- Realisierung der Zielsetzungen,
-- qualitative Arbeitsausführung,
-- quantitative Arbeitsausführung,
-- Unabhängigkeit, Selbständigkeit, Anpassungsfähigkeit,
-- soziales Verhalten,
+zwingend, wenn ein Angestellter diese verlangt. *
 2
-Für Kaderleute, die mit der Personalführung betraut sind, wird zusätzlich das
-Merkmal «Führungsverhalten» angewendet.
+
+Die Beurteilung wird dem Angestellten in einem Gespräch mitgeteilt, in
+dem der Angestellte seine Bemerkungen anbringen kann. Anlässlich dieses
+Gesprächs müssen grundsätzlich ebenfalls besprochen werden: *
+3
+
+a) *
+b) *
+c) *
+d) *
+
+die Realisierung der gesetzten Ziele und die Abweichungen;
+die allenfalls notwendigen Massnahmen;
+die Festlegung der künftigen Arbeitsziele;
+die Beurteilung der Leistungen und des Verhaltens sowie der Abweichungen;
+e) * die Zufriedenheit des Angestellten.
+3
 
 172.410
-3
+Bei Versetzungen und Beförderungen ist der Dienstchef zum Zeitpunkt
+der Beurteilung für dieselbe zuständig. *
+4
 
--4Die verschiedenen Kriterien können in Unterkriterien aufgeteilt werden.
+Der Angestellte, der gleichzeitig in mehreren Dienststellen arbeitet, wird in
+jeder Dienststelle beurteilt. Die Beurteilungen werden entsprechend dem jeweiligen Beschäftigungsgrad berücksichtigt. *
+5
 
-Art. 11 11,16
+Das Beurteilungsblatt wird vom Beurteilenden und vom Angestellten unterzeichnet. Letzterer bestätigt mit seiner Unterschrift, von der Beurteilung
+Kenntnis erhalten zu haben und dass das Beurteilungsgespräch stattgefunden hat. Bevor diese Formalität erfüllt ist, wird über die finanziellen Auswirkungen der Beurteilung nicht entschieden. *
+6
 
-Zielsetzungen
+Die Beurteilungsblätter und die vom Dienstchef ausgefüllte und unterzeichnete Schlusszusammenfassung müssen der DPM spätestens bis zum
+30. November übermittelt werden. *
+7
 
+Art. 9
+
+Überprüfungsgesuch
+
+Innert zehn Tagen nach dem Beurteilungsgespräch kann der Angestellte
+auf dem Dienstweg ein schriftliches Überprüfungsgesuch an den Departementsvorsteher richten. Unter Vorbehalt der Einhaltung des Globalbudgets
+entscheidet dieser nach Anhören des Angestellten letztinstanzlich. Er kann
+die Überprüfung des Falles an eine von ihm bezeichnete Arbeitsgruppe delegieren. *
 1
 
-Die für die Beurteilung massgebenden beruflichen und persönlichen
-Zielsetzungen
-werden
-für
-jede
-Amtsperiode
-anlässlich
-des
-Beurteilungsgesprächs über die Vorperiode vereinbart.
+Art. 10
+
+Kriterien und Unterkriterien
+
+Die Beurteilung der Leistungen und des Verhaltens wird aufgrund nachfolgender Grundkriterien vorgenommen:
+1
+
+a)
+b)
+c)
+d)
+e)
+
+Realisierung der Zielsetzungen;
+qualitative Arbeitsausführung;
+quantitative Arbeitsausführung;
+Unabhängigkeit, Selbständigkeit, Anpassungsfähigkeit;
+soziales Verhalten.
+
+Für Kaderleute, die mit der Personalführung betraut sind, wird zusätzlich
+das Merkmal "Führungsverhalten" angewendet.
 2
-Die Zahl der Zielsetzungen variiert grundsätzlich in jeder Periode zwischen 1
-und 3.
+
 3
+
+4
+
+Die verschiedenen Kriterien können in Unterkriterien aufgeteilt werden.
+
+172.410
+Art. 11
+
+Zielsetzungen *
+
+Die für die Beurteilung massgebenden beruflichen und persönlichen Zielsetzungen werden für jede Amtsperiode anlässlich des Beurteilungsgesprächs über die Vorperiode vereinbart.
+1
+
+Die Zahl der Zielsetzungen variiert grundsätzlich in jeder Periode zwischen 1 und 3. *
+2
+
 Der Dienstchef und der Departementsvorsteher stellen sicher, dass die
 beruflichen Zielsetzungen mit den Zielen der operativen Leistungsaufträge
-übereinstimmen.
-Art. 12 11 Beurteilungsstufen
+übereinstimmen. *
+3
+
+Art. 12
+
+Beurteilungsstufen
+
+Die Beurteilungsstufen reichen für jedes Kriterium von A+ bis C und werden wie folgt umschrieben: *
 1
 
-Die Beurteilungsstufen reichen für jedes Kriterium von A+ bis C und werden
-wie folgt umschrieben:
-- A+: Anforderungen der Stelle deutlich übertroffen,
-- A: Anforderungen der Stelle erfüllt oder teilweise übertroffen,
-- B: Anforderungen der Stelle teilweise erfüllt,
-- C: Anforderungen der Stelle nicht erfüllt.
+a) *
+b) *
+c) *
+d) *
+e) *
 2
-Aufgehoben
-Art. 13 11 Einzel- und Gesamtbeurteilung
-1
+
+A+: Anforderungen der Stelle deutlich übertroffen;
+A: Anforderungen der Stelle erfüllt oder teilweise übertroffen;
+B: Anforderungen der Stelle teilweise erfüllt;
+C: Anforderungen der Stelle nicht erfüllt.
+…
+
+…*
+
+Art. 13 *
+
+Einzel- und Gesamtbeurteilung
 
 Für jedes Kriterium und jedes Unterkriterium wird eine Einzelbeurteilung in
 ganzen Stufen (A+, A, B, oder C) vorgenommen.
-2
-Die Gesamtbeurteilung entspricht dem Durchschnitt der Einzelbeurteilungen
-und wird in ganzen Stufen vorgenommen (A+, A, B, oder C).
-3
-Aufgehoben
-Art. 14 11
-Aufgehoben
-
-3. Kapitel:
-Art. 15
 1
 
-11,16
-
-Individuelle Erhöhung aufgrund der Leistung
-Anfängliche Erhöhung
-
-Die anfängliche Erhöhung eines neuangestellten Mitarbeiters wird wie folgt
-festgelegt:
-- gleiche oder ähnliche frühere Tätigkeit: zwei Prozent pro Jahr,
-- teilweise vergleichbare frühere Tätigkeit: ein Prozent pro Jahr,
-- frühere Tätigkeit ohne Zusammenhang, insbesondere Jahre, die der
-Kindererziehung oder Pflege abhängiger Personen gewidmet waren: 0,5
-Prozent pro Jahr.
+Die Gesamtbeurteilung entspricht dem Durchschnitt der Einzelbeurteilungen und wird in ganzen Stufen vorgenommen (A+, A, B, oder C).
 2
-Teile eines Jahres werden pro Monat und pro rata angerechnet.
+
 3
-Das Schlusstotal wird auf 0.5 Prozent aufgerundet.
+
+…
+
+Art. 14 *
+
+…
+
+5
 
 172.410
--5Art. 15bis
+3 Individuelle Erhöhung aufgrund der Leistung
+Art. 15
 
-11,16
+Anfängliche Erhöhung
 
-Globalbudget pro Departement
-
+Die anfängliche Erhöhung eines neuangestellten Mitarbeiters wird wie
+folgt festgelegt: *
 1
 
-Der Departementsvorsteher verteilt, im Rahmen des vom Staatsrat für das
-Departement festgesetzten Globalbudgets, die Globalbudgets für die
-individuelle Erhöhung aufgrund der Leistung und die Leistungsprämie auf die
-einzelnen Dienststellen.
+a)
+gleiche oder ähnliche frühere Tätigkeit: zwei Prozent pro Jahr;
+b)
+teilweise vergleichbare frühere Tätigkeit: ein Prozent pro Jahr;
+c) * frühere Tätigkeit ohne Zusammenhang, insbesondere Jahre, die der
+Kindererziehung oder Pflege abhängiger Personen gewidmet waren:
+0.5 Prozent pro Jahr.
 2
-Er teilt seinen Entscheid den betroffenen Dienststellen, der Kantonalen
-Finanzverwaltung und der DPM eine Woche nach der Genehmigung des
-Globalbudgets durch den Staatsrat mit.
-Art. 16 11 Entwicklung
+
+Teile eines Jahres werden pro Monat und prorata angerechnet. *
+
+3
+
+Das Schlusstotal wird auf 0.5 Prozent aufgerundet. *
+
+Art. 15a * Globalbudget pro Departement
+Der Departementsvorsteher verteilt, im Rahmen des vom Staatsrat für
+das Departement festgesetzten Globalbudgets, die Globalbudgets für die
+individuelle Erhöhung aufgrund der Leistung und die Leistungsprämie auf
+die einzelnen Dienststellen. *
 1
+
+Er teilt seinen Entscheid den betroffenen Dienststellen, der Kantonalen Finanzverwaltung und der DPM eine Woche nach der Genehmigung des Globalbudgets durch den Staatsrat mit. *
+2
+
+Art. 16
+
+Entwicklung
 
 Alljährlich am 1. Januar erhält der Angestellte, gemäss Entscheid des
 Dienstchefs und im Rahmen des Globalbudgets, das vom Staatsrat für das
 entsprechende Departement festgelegt wurde, eine individuelle Erhöhung
 aufgrund seiner Leistung, die anhand der Gesamtbeurteilung des Vorjahres
-gemäss nachfolgender Tabelle berechnet wird:
-Gesamtbeurteilung
-Individuelle Erhöhung (auf den Zehntel gerundet)
-A+
-2.5 - 3.0 Prozent
-A
-1.5 - 2.5 Prozent
-B
-0 - 1.5 Prozent
-C
-0 Prozent
-2
-Die Gewährung der individuellen Lohnerhöhung für den Dienstchef liegt in
-der Kompetenz des Departementsvorstehers.
-3
-Die individuelle Erhöhung aufgrund der Leistung beginnt am 1. Januar des
-dem Dienstantritt folgenden Jahres, sofern dieser spätestens am 30. Juni
-erfolgte.
-4
-Die individuelle Erhöhung aufgrund der Leistung kann bis zur
-Maximalbesoldung von 140 Prozent erfolgen.
-5
-Je nach Finanzlage des Staates kann der Staatsrat auf die Skala in Absatz 1
-einen Koeffizienten von 0,6 bis 1,4 anwenden. Ohne gegenteiligen Beschluss
-gilt der Koeffizient 1.
-6
-Die Gewährung der individuellen Erhöhung kann innerhalb von zehn Tagen
-nach ihrer Bekanntgabe (unterschriebenes Beurteilungsformular) schriftlich
-beim Departementsvorsteher angefochten werden.
-
-4. Kapitel:
-Art. 17
+gemäss nachfolgender Tabelle berechnet wird: *
 1
 
-11
+Gesamtbeurteilung
 
-Leistungsprämie
+Individuelle Erhöhung (auf den
+Zehntel gerundet)
+
+A+ *
+
+2.5 - 3.0 Prozent
+
+A*
+
+1.5 - 2.5 Prozent
+
+B*
+
+0 - 1.5 Prozent
+
+C*
+
+0 Prozent
+
+6
+
+172.410
+Die Gewährung der individuellen Lohnerhöhung für den Dienstchef liegt in
+der Kompetenz des Departementsvorstehers. *
+2
+
+Die individuelle Erhöhung aufgrund der Leistung beginnt am 1. Januar des
+dem Dienstantritt folgenden Jahres, sofern dieser spätestens am 30. Juni
+erfolgte. *
+3
+
+Die individuelle Erhöhung aufgrund der Leistung kann bis zur Maximalbesoldung von 140 Prozent erfolgen.
+4
+
+Je nach Finanzlage des Staates kann der Staatsrat auf die Skala in Absatz 1 einen Koeffizienten von 0.6 bis 1.4 anwenden. Ohne gegenteiligen
+Beschluss gilt der Koeffizient 1.
+5
+
+Die Gewährung der individuellen Erhöhung kann innerhalb von zehn Tagen nach ihrer Bekanntgabe (unterschriebenes Beurteilungsformular)
+schriftlich beim Departementsvorsteher angefochten werden. *
+6
+
+4 Leistungsprämie
+Art. 17
 
 Grundsatz
 
-Die Leistungsprämie ist Bestandteil der Besoldung und wird je hälftig in den
-Monaten Januar und Juni ausbezahlt.
+Die Leistungsprämie ist Bestandteil der Besoldung und wird je hälftig in
+den Monaten Januar und Juni ausbezahlt. *
+1
+
 2
-Sie wird alljährlich auf Grund der Beurteilung des Vorjahres festgesetzt.
+
+Sie wird alljährlich auf Grund der Beurteilung des Vorjahres festgesetzt. *
+
 3
-Es gibt keine wohlerworbene Leistungsprämie.
 
-172.410
--6Art. 18
+Es gibt keine wohlerworbene Leistungsprämie. *
 
-16
+Art. 18
 
 Voraussetzungen
 
+Anspruch auf eine Leistungsprämie hat der Angestellte, der am 1. Januar
+eines Jahres nachfolgende Voraussetzungen kumulativ erfüllt: *
 1
 
-Anspruch auf eine Leistungsprämie hat der Angestellte, der am 1. Januar
-eines Jahres nachfolgende Voraussetzungen kumulativ erfüllt:
-- Amtsinhaber seit mindestens einem Jahr,
-- Erreichung der Maximalbesoldung von 140 Prozent vor dem 1. Januar,
-- Genügende Qualifikation.
-2
+a)
+b)
+c)
+
+Amtsinhaber seit mindestens einem Jahr;
+Erreichung der Maximalbesoldung von 140 Prozent vor dem 1. Januar;
+Genügende Qualifikation.
+
 Ausnahmsweise hat der Angestellte, dem die letzte individuelle Erhöhung
 aufgrund der Leistung wegen dem Grenzwert von 140 Prozent nicht mehr
 vollumfänglich gewährt werden kann, Anspruch auf eine Leistungsprämie in
-jenem Jahr, in dem das Maximum erreicht wird, und sofern alle
-Voraussetzungen erfüllt sind. Die Der Prozentsatz der Leistungsprämie
-entspricht jenem der nicht gewährten individuellen Erhöhung.
-Art. 19 11 Berechnungsgrundlagen
-1
+jenem Jahr, in dem das Maximum erreicht wird, und sofern alle Vorausset zungen erfüllt sind. Die Der Prozentsatz der Leistungsprämie entspricht jenem der nicht gewährten individuellen Erhöhung. *
+2
+
+7
+
+172.410
+Art. 19 *
+
+Berechnungsgrundlagen
 
 Die Leistungsprämie wird auf der Grundlage der Grundbesoldung und der
 individuellen Erhöhung aufgrund der Leistung, gemäss Entscheid des
 Dienstchefs und im Rahmen des Globalbudgets, das vom Staatsrat für das
 entsprechende Departement festgelegt wurde, nach folgender Abstufung
 berechnet:
-Gesamtbeurteilung
-Individuelle Erhöhung (auf den Zehntel gerundet)
-A+
-5.0 - 7.0 Prozent
-A
-2.5 - 5.0 Prozent
-B
-0 / 2.0 - 2.5 Prozent
-C
-0 Prozent
-2
-Die Gewährung der Leistungsprämie für den Dienstchef liegt in der
-Kompetenz des Departementsvorstehers.
-3
-Bei Beförderungen wird die Leistungsprämie bis Ende des laufenden
-Kalenderjahres auf maximal vier Prozent begrenzt; dasselbe gilt für das
-nachfolgende Kalenderjahr, wenn die Beförderung nach dem 30. Juni erfolgte.
-Während dieser Zeit bleibt die frühere Besoldung in jedem Fall garantiert.
-4
-Je nach Finanzlage des Staates kann der Staatsrat auf die Skala in Absatz 1
-einen Koeffizienten von 0,6 bis 1,4 anwenden. Ohne gegenteiligen Beschluss
-gilt der Koeffizient 1.
-5
-Im Falle einer Beanstandung gilt dasselbe Verfahren wie bei der Gewährung
-der individuellen Erhöhung.
-Art. 20 11 Zuständigkeit
-Der Staatsrat genehmigt die Beurteilungen.
-Art. 21 16
-Aufgehoben
+1
 
-172.410
--711,16
+Gesamtbeurteilung
+
+Individuelle Erhöhung (auf den
+Zehntel gerundet)
+
+A+
+
+5.0 - 7.0 Prozent
+
+A
+
+2.5 - 5.0 Prozent
+
+B
+
+0/2.0 - 2.5 Prozent
+
+C
+
+0 Prozent
+
+Die Gewährung der Leistungsprämie für den Dienstchef liegt in der Kompetenz des Departementsvorstehers.
+2
+
+Bei Beförderungen wird die Leistungsprämie bis Ende des laufenden Kalenderjahres auf maximal vier Prozent begrenzt; dasselbe gilt für das nachfolgende Kalenderjahr, wenn die Beförderung nach dem 30. Juni erfolgte.
+Während dieser Zeit bleibt die frühere Besoldung in jedem Fall garantiert.
+3
+
+Je nach Finanzlage des Staates kann der Staatsrat auf die Skala in Absatz 1 einen Koeffizienten von 0.6 bis 1.4 anwenden. Ohne gegenteiligen
+Beschluss gilt der Koeffizient 1.
+4
+
+Im Falle einer Beanstandung gilt dasselbe Verfahren wie bei der Gewährung der individuellen Erhöhung.
+5
+
+Art. 20
+1
+
+Zuständigkeit
+
+Der Staatsrat genehmigt die Beurteilungen. *
+
+Art. 21 *
+
+…
 
 Art. 22
+
 Entzug
-Im Falle von Vergehen wird die für ein Jahr gewährte Leistungsprämie nach
-Anhörung des Angestellten durch Entscheid des Staatsrates herabgesetzt oder
-entzogen.
 
-5. Kapitel:
-1. Abschnitt:
-
-Andere Bestandteile der Besoldung
-Ausserordentliche Anerkennung
-
-16
-
-Art. 23
-Grundsatz
-Als Zeichen einer ausserordentlichen Anerkennung kann einem Angestellten
-eine Prämie bis maximal 1000 Franken oder zusätzlicher Urlaub bis maximal
-drei Tage gewährt werden.
-Art. 24 16 Bedingungen und Modalitäten
+Im Falle von Vergehen wird die für ein Jahr gewährte Leistungsprämie
+nach Anhörung des Angestellten durch Entscheid des Staatsrates herabgesetzt oder entzogen. *
 1
 
-Die ausserordentliche Anerkennung wird für aussergewöhnliche Leistungen
-oder aussergewöhnliches Verhalten gewährt.
+8
+
+172.410
+5 Andere Bestandteile der Besoldung
+5.1 Ausserordentliche Anerkennung *
+Art. 23 *
+
+Grundsatz
+
+Als Zeichen einer ausserordentlichen Anerkennung kann einem Angestellten eine Prämie bis maximal 1'000 Franken oder zusätzlicher Urlaub bis
+maximal drei Tage gewährt werden. *
+1
+
+Art. 24 *
+
+Bedingungen und Modalitäten
+
+Die ausserordentliche Anerkennung wird für aussergewöhnliche Leistungen oder aussergewöhnliches Verhalten gewährt.
+1
+
+Ein Angestellter oder maximal fünf Prozent der Angestellten einer Dienststelle können in einem Jahr in den Genuss einer ausserordentlichen Anerkennung kommen. *
 2
-Ein Angestellter oder maximal fünf Prozent der Angestellten einer
-Dienststelle können in einem Jahr in den Genuss einer ausserordentlichen
-Anerkennung kommen.
+
+Diese Anerkennung wird vom Dienstchef, im Rahmen seines Globalbudgets für die individuelle Erhöhung aufgrund der Leistung und für die Leistungsprämie, gewährt. Der Departementsvorsteher, die Kantonale Finanzverwaltung und die DPM sind vorgängig zu informieren. *
 3
-Diese Anerkennung wird vom Dienstchef, im Rahmen seines Globalbudgets
-für die individuelle Erhöhung aufgrund der Leistung und für die
-Leistungsprämie, gewährt. Der Departementsvorsteher, die Kantonale
-Finanzverwaltung und die DPM sind vorgängig zu informieren.
-4
+
 Die Gewährung einer ausserordentlichen Anerkennung für den Dienstchef
 liegt in der Kompetenz des Departementsvorstehers.
+4
+
+Der Dienstchef und/oder der Departementsvorsteher können, falls notwendig, eine aussergewöhnliche Anerkennung zwischen mehreren Angestellten aufteilen und zwar im Minimum 200 Franken oder einen Tag zusätzlichen Urlaub pro Angestellten. *
 5
-Der Dienstchef und/oder der Departementsvorsteher können, falls
-notwendig, eine aussergewöhnliche Anerkennung zwischen mehreren
-Angestellten aufteilen und zwar im Minimum 200 Franken oder einen Tag
-zusätzlichen Urlaub pro Angestellten.
+
+Es besteht kein Anrecht auf eine ausserordentliche Anerkennung und deren Gewährung bzw. Nicht-Gewährung kann nicht angefochten werden. *
 6
-Es besteht kein Anrecht auf eine ausserordentliche Anerkennung und deren
-Gewährung bzw. Nicht-Gewährung kann nicht angefochten werden.
 
-2. Abschnitt:
-Art. 25 8,13,16
-1
+5.2 Mutterschaft, Herabsetzung des Beschäftigungsgrades und
+Kapitalabfindung
+Art. 25
 
-Mutterschaft, Herabsetzung des
-Beschäftigungsgrades und Kapitalabfindung
 Besoldung bei Mutterschaft
 
 Wird die Arbeit innerhalb von sechs Monaten nach der Niederkunft nicht
 wieder aufgenommen wird, besteht ein Besoldungsanspruch während acht
 Wochen.
-2
-Endet das Arbeitsverhältnis vor sechs Monaten nach der Niederkunft, wird
-der Besoldungsanspruch pro rata temporis gekürzt.
-3
-Aufgehoben
-4
-Falls, aus medizinischen Gründen, welche durch ein ärztliches Zeugnis
-belegt werden, die Abwesenheit länger als 16 Wochen dauert, gelten die
-
-172.410
--8Regelungen bezüglich der Besoldung bei Krankheit ab dem ersten Tag der
-Abwesenheit.
-5
-Die Besoldung bei Mutterschaft wird nicht ausgerichtet, wenn das
-Dienstverhältnis im Zeitpunkt der Niederkunft nicht mehr besteht oder
-suspendiert ist.
-6
-Falls eine Angestellte für eine befristete Dauer angestellt ist und die Geburt
-vor dem Ende des Arbeitsverhältnisses stattfindet, wird die Besoldung bei
-Mutterschaft bis Ende des Arbeitsverhältnisses ausgerichtet.
-7
-Die Angestellte, die einen Besoldungsanspruch bei Mutterschaft von 16
-Wochen hat, kann eine Vorleistung der Besoldung bei Mutterschaft bis zu
-höchstens zwei Wochen verlangen.
-Art. 25bis 8,16 Mutterschaftsentschädigung
 1
 
-Die im Bundesrecht (Art. 16b ff. des Erwerbsersatzgesetzes) vorgesehene
-Mutterschaftsentschädigung fällt an den Staat, solange dieser die Besoldung
-ausrichtet.
+9
+
+172.410
+Endet das Arbeitsverhältnis vor sechs Monaten nach der Niederkunft, wird
+der Besoldungsanspruch prorata temporis gekürzt.
 2
-Wird die Besoldung nicht mehr ausbezahlt, so ist ein eventueller Saldo der
-Mutterschaftsentschädigung direkt durch den Angestellten einzufordern.
-Art. 25ter 16
 
-Familienzulagen und Sozialzulage
+3
 
+…*
+
+Falls, aus medizinischen Gründen, welche durch ein ärztliches Zeugnis
+belegt werden, die Abwesenheit länger als 16 Wochen dauert, gelten die
+Regelungen bezüglich der Besoldung bei Krankheit ab dem ersten Tag der
+Abwesenheit.
+4
+
+Die Besoldung bei Mutterschaft wird nicht ausgerichtet, wenn das Dienstverhältnis im Zeitpunkt der Niederkunft nicht mehr besteht oder suspendiert
+ist. *
+5
+
+Falls eine Angestellte für eine befristete Dauer angestellt ist und die Geburt vor dem Ende des Arbeitsverhältnisses stattfindet, wird die Besoldung
+bei Mutterschaft bis Ende des Arbeitsverhältnisses ausgerichtet. *
+6
+
+Die Angestellte, die einen Besoldungsanspruch bei Mutterschaft von 16
+Wochen hat, kann eine Vorleistung der Besoldung bei Mutterschaft bis zu
+höchstens zwei Wochen verlangen. *
+7
+
+Art. 25a * Mutterschaftsentschädigung
+Die im Bundesrecht (Art. 16b ff. des Erwerbsersatzgesetzes) vorgesehene Mutterschaftsentschädigung fällt an den Staat, solange dieser die Besoldung ausrichtet.
+1
+
+Wird die Besoldung nicht mehr ausbezahlt, so ist ein eventueller Saldo
+der Mutterschaftsentschädigung direkt durch den Angestellten einzufordern. *
+2
+
+Art. 25b * Familienzulagen und Sozialzulage
 1
 
 Die Verwaltung der Familienzulagen ist durch die CIVAF sichergestellt.
-Die Verwaltung der Sozialzulage vorgesehen gemäss Artikel 21 des Gesetzes
-betreffend die Besoldung der Angestellten des Staates Wallis vom 12.
-November 1982 ist durch die Kantonale Finanzverwaltung sichergestellt.
+
+Die Verwaltung der Sozialzulage vorgesehen gemäss Artikel 21 des Gesetzes betreffend die Besoldung der Angestellten des Staates Wallis vom
+12. November 1982 ist durch die Kantonale Finanzverwaltung sichergestellt.
 2
 
-Art. 25quater 16
-
-Einrichtung der Arbeitsbedingungen in der
-Schwangerschaft
+Art. 25c * Einrichtung der Arbeitsbedingungen in der Schwangerschaft
 Spezielle Arbeitsbedingungen können für schwangere Frauen vorgesehen
 werden, um ihre Gesundheit und diejenige des Kindes zu schützen.
-Art. 25quinquies 16
-
-Bedingungen während der Stillzeit
-
 1
 
+10
+
+172.410
+Art. 25d * Bedingungen während der Stillzeit
 Der gesamte Zeitaufwand für das Stillen gilt als bezahlte Arbeitszeit, wenn
 die Angestellte ihr Kind während dem ersten Lebensjahr an ihrem Arbeitsort
 stillt. Die gleichen Regeln gelten, wenn die Angestellte eine Milchpumpe
 verwendet.
-2
+1
+
 Wenn sich die Angestellte für das Stillen von ihrem Kind während dem 1.
 Lebensjahr vom Arbeitsort entfernt, hat sie das Recht auf einen bezahlten
 Urlaub, welcher 50 Prozent der Abwesenheit zum Stillen entspricht, aber
-maximal eine Stunde pro Stillperiode. Die Arbeitszeiten der Angestellten sind
-so festzulegen, dass die Abwesenheiten während der Arbeitszeit so gering wie
-möglich gehalten werden können.
-Art. 25sexies 8,16
+maximal eine Stunde pro Stillperiode. Die Arbeitszeiten der Angestellten
+sind so festzulegen, dass die Abwesenheiten während der Arbeitszeit so
+gering wie möglich gehalten werden können.
+2
+
+Art. 25e * Urlaub zur Adoption
+Der in Artikel 14 Absatz 4 des Gesetzes über die Besoldung der Angestellten des Staates Wallis vorgesehene Urlaub zur Adoption gilt gleichermassen für männliches und weibliches Personal.
 1
 
-Urlaub zur Adoption
-
-Der in Artikel 14 Absatz 4 des Gesetzes über die Besoldung der Angestellten
-des Staates Wallis vorgesehene Urlaub zur Adoption gilt gleichermassen für
-
-172.410
--9männliches und weibliches Personal.
 2
+
 Seine Dauer beträgt drei Viertel des Mutterschaftsurlaubes.
+
+Der Adoptionsurlaub wird wirksam sobald sich das Kind am Wohnsitz in
+der Schweiz befindet.
 3
-Der Adoptionsurlaub wird wirksam sobald sich das Kind am Wohnsitz in der
-Schweiz befindet.
-4
+
 Der Urlaub kann bis höchstens zwei Wochen vorbezogen werden, um
 Vorkehrungen im Hinblick auf die Adoption zu treffen.
+4
+
+Abgesehen von den zwei Wochen, welche vorbezogen werden können,
+um Adoptionsvorkehrungen zu treffen, kann der Adoptionsurlaub nicht aufgeteilt werden.
 5
-Abgesehen von den zwei Wochen, welche vorbezogen werden können, um
-Adoptionsvorkehrungen zu treffen, kann der Adoptionsurlaub nicht aufgeteilt
-werden.
-6
+
 Falls beide Adoptiveltern Anspruch auf einen Adoptionsurlaub im Sinne der
-Walliser Gesetzgebung haben, so wird die Höchstdauer beider Urlaube
-gesamthaft auf 16 Wochen festgelegt. Ein Minimum von vier Wochen sollte
+Walliser Gesetzgebung haben, so wird die Höchstdauer beider Urlaube gesamthaft auf 16 Wochen festgelegt. Ein Minimum von vier Wochen sollte
 von jedem Elternteil genommen werden.
-Art. 25septies 16
+6
+
+Art. 25f *
+
 Vaterschaftsurlaub
-Ein Vaterschaftsurlaub von zehn Arbeitstagen wird gewährt gegen
-Vorweisung
-der
-Kopie
-der
-Geburtsurkunde
-oder
-der
-Vaterschaftsanerkennung, wobei der Sonderurlaub spätestens in den zwei auf
-das Datum der Niederkunft folgenden Monaten oder der Rückkehr des Kindes
-bei verlängertem Spitalaufenthalt desselben an den Familienwohnsitz zu
-beziehen ist.
-Art. 26 16 Herabsetzung des Beschäftigungsgrades vor der Pensionierung
+
+Ein Vaterschaftsurlaub von zehn Arbeitstagen wird gewährt gegen Vorweisung der Kopie der Geburtsurkunde oder der Vaterschaftsanerkennung,
+wobei der Sonderurlaub spätestens in den zwei auf das Datum der Niederkunft folgenden Monaten oder der Rückkehr des Kindes bei verlängertem
+Spitalaufenthalt desselben an den Familienwohnsitz zu beziehen ist.
 1
 
-Der Angestellte, der in den letzten fünf Jahren einen Beschäftigungsgrad von
-50 oder mehr Prozent hatte, kann auf sein Gesuch hin ermächtigt werden,
-seine Tätigkeit in den letzten fünf Jahren vor Erreichung der ordentlichen
-Alterslimite um höchstens 20 Prozent (8,4 Stunden pro Woche) im Vergleich
-zum durchschnittlichen Beschäftigungsgrad der letzten fünf Jahre
-herabzusetzen.
+11
+
+172.410
+Art. 26
+
+Herabsetzung des Beschäftigungsgrades vor der Pensionierung
+
+Der Angestellte, der in den letzten fünf Jahren einen Beschäftigungsgrad
+von 50 oder mehr Prozent hatte, kann auf sein Gesuch hin ermächtigt werden, seine Tätigkeit in den letzten fünf Jahren vor Erreichung der ordentlichen Alterslimite um höchstens 20 Prozent (8.4 Stunden pro Woche) im
+Vergleich zum durchschnittlichen Beschäftigungsgrad der letzten fünf Jahre
+herabzusetzen. *
+1
+
 2
-Aufgehoben
-3
+
+…*
+
 Diese Herabsetzung des Beschäftigungsgrades hat eine entsprechende
 Verminderung der Besoldung zur Folge.
+3
+
+Der Staat übernimmt für den Teil des herabgesetzten Beschäftigungsgrades die Bezahlung sämtlicher Beiträge an die berufliche Vorsorge (Arbeitgeber- und Arbeitnehmerbeiträge), um das versicherte Gehalt auf dem früheren Stand beizubehalten.
 4
-Der Staat übernimmt für den Teil des herabgesetzten Beschäftigungsgrades
-die Bezahlung sämtlicher Beiträge an die berufliche Vorsorge (Arbeitgeberund Arbeitnehmerbeiträge), um das versicherte Gehalt auf dem früheren Stand
-beizubehalten.
-Art. 27 1,4,7,16
-1
+
+Art. 27
 
 Kapitalabfindung
 
 Um teilweise die reglementarischen Leistungskürzungen der PKWAL zu
 kompensieren, kann dem Angestellten welcher sich vorzeitig pensionieren
-lässt bei seinem Austritt eine Kapitalabfindung entrichtet werden.
-2
-Diese beträgt zwischen 20'000 und 35'000 Franken bei einer
-Vorpensionierung von mindestens einem Jahr vor der statutarischen
-Pensionierung. Dieser Betrag wird vom Staatsrat alljährlich festgelegt,
-insbesondere aufgrund der Arbeitsmarktsituation und der Ausrichtung der
-Personalpolitik. Bruchstücke eines Jahres werden pro rata temporis
+lässt bei seinem Austritt eine Kapitalabfindung entrichtet werden. *
+1
 
-172.410
-- 10 berücksichtigt.
+Diese beträgt zwischen 20'000 und 35'000 Franken bei einer Vorpensionierung von mindestens einem Jahr vor der statutarischen Pensionierung.
+Dieser Betrag wird vom Staatsrat alljährlich festgelegt, insbesondere aufgrund der Arbeitsmarktsituation und der Ausrichtung der Personalpolitik.
+Bruchstücke eines Jahres werden prorata temporis berücksichtigt. *
+2
+
+Betrug der Beschäftigungsgrad in den letzten fünf Jahren nicht dauernd
+100 Prozent, so wird die Kapitalabfindung im Verhältnis zum durchschnittlichen Beschäftigungsgrad während dieser Periode herabgesetzt. Die Herabsetzung des Beschäftigungsgrades nach Artikel 26 wird dabei nicht berücksichtigt.
 3
-Betrug der Beschäftigungsgrad in den letzten fünf Jahren nicht dauernd 100
-Prozent, so wird die Kapitalabfindung im Verhältnis zum durchschnittlichen
-Beschäftigungsgrad während dieser Periode herabgesetzt. Die Herabsetzung
-des Beschäftigungsgrades nach Artikel 26 wird dabei nicht berücksichtigt.
-4
+
 Die Höhe der Kapitalabfindung darf das versicherte Jahresgehalt nicht
 übersteigen.
-
-3. Abschnitt:
-Art. 28
-
-12,16
-
-Verschiedene Entschädigungen
-Überzeit
-
-1
-
-Wenn die Umstände ausnahmsweise eine Überzeit verlangen, muss diese in
-Form von Tagen, Halbtagen oder einzelnen Stunden kompensiert werden.
-2
-Falls die Überzeit nicht durch Freizeit kompensiert werden kann, wird diese,
-je Stunde zu 125 Prozent der auf die Stunde umgerechneten Besoldung
-vergütet. Es werden jedoch höchstens 100 Stunden an Überzeit entschädigt.
-Die Entschädigung erfolgt bei der Beendigung des Dienstverhältnisses oder
-auf Entscheid des Staatsrates ausnahmsweise im Verlaufe der Tätigkeit.
-3
-Jährlich am 31. Dezember werden die Überstunden, welche 100 Stunden
-übersteigen, gestrichen.
 4
-Angestellte, die in den Besoldungsklassen 1 – 6 eingereiht sind, dürfen
-Überzeit nur durch Freizeit kompensieren.
-5
-Beim Tod eines Angestellten ist der Saldo der Überzeit vollumfänglich
-geschuldet und mit einem Zuschlag von 25 Prozent ausbezahlt.
-6
-Vergütungen für ausserordentliche Dienstleistungen werden von Fall zu Fall
-vom Staatsrat festgesetzt.
-7
-Die Überstunden finden bei der Funktion des Dienstchefs keine Anwendung.
-Art. 29 3,6,15
-1
 
-Zulagen für Nachtdienst, Dienst an Sonn- und Feiertagen
-
-Die Sonderzulagen für das Personal der Luftseibahnen, der Sektion der
-Beschäftigungsinspektion, des Asylbereichs und anderer vom Staatsrat
-bezeichneten Organisationseinheiten, dessen Funktion einen obligatorischen
-Nachtdienst oder Dienst an Sonn- und Feiertagen verlangt, sind wie folgt
-geregelt:
-- Nachtdienst sieben Franken pro Stunde und Ausrichtung einer Zeitzulage
-von 25 Prozent
-- Dienst an Sonn- und Feiertagen sechs Franken pro Stunde
-2
-Sonderzulagen für das Personal der Strafanstalten und für das Personal der
-BGZ, deren Funktion die Verpflichtung zu Nacht-, Sonn- und Feiertagsdienst
-beinhaltet, werden wie folgt geregelt:
-- Nachtdienst, zwölf Franken pro Stunde
-- Sonn und Feiertagsdienst, sechs Franken pro Stunde.
-3
-Sonderzulagen
-für
-Pflegepersonal
-und
-das
-Personal
-des
-medizinisch-erzieherischen Zentrums La Castalie, dessen Funktion die
-Verpflichtung zu Nacht-, Sonn- und Feiertagsdienst beinhaltet, werden wie
-folgt geregelt:
+12
 
 172.410
-- 11 - Nachtdienst, sieben Franken pro Stunde
-- Sonn und Feiertagsdienst, sechs Franken pro Stunde.
+5.3 Verschiedene Entschädigungen
+Art. 28
+
+Überzeit
+
+Wenn die Umstände ausnahmsweise eine Überzeit verlangen, muss diese
+in Form von Tagen, Halbtagen oder einzelnen Stunden kompensiert werden. *
+1
+
+Falls die Überzeit nicht durch Freizeit kompensiert werden kann, wird diese, je Stunde zu 125 Prozent der auf die Stunde umgerechneten Besoldung vergütet. Es werden jedoch höchstens 100 Stunden an Überzeit entschädigt. Die Entschädigung erfolgt bei der Beendigung des Dienstverhältnisses oder auf Entscheid des Staatsrates ausnahmsweise im Verlaufe der
+Tätigkeit. *
+2
+
+Jährlich am 31. Dezember werden die Überstunden, welche 100 Stunden
+übersteigen, gestrichen. *
+3
+
+Angestellte, die in den Besoldungsklassen 1 bis 6 eingereiht sind, dürfen
+Überzeit nur durch Freizeit kompensieren. *
 4
-Nachtdienst ist jener Dienst, der zwischen 20 Uhr und 6 Uhr, am Samstag,
-Sonntag und Feiertagen ab 18 Uhr, geleistet wird. Sonn- und Feiertagsdienst
-ist jener Dienst, der zwischen einem Samstag oder Vorabend eines Feiertages
-um 18 Uhr und Montag oder den auf einen Feiertag folgenden Tag um 6 Uhr
-geleistet wird.
-Das Kumulieren der Zulagen für Nachtdienst und Sonntagsdienst ist zulässig.
-Diese Zulagen werden nicht indexiert.
+
+Beim Tod eines Angestellten ist der Saldo der Überzeit vollumfänglich geschuldet und mit einem Zuschlag von 25 Prozent ausbezahlt. *
 5
+
+Vergütungen für ausserordentliche Dienstleistungen werden von Fall zu
+Fall vom Staatsrat festgesetzt. *
+6
+
+Die Überstunden finden bei der Funktion des Dienstchefs keine Anwendung. *
+7
+
+Art. 29
+
+Zulagen für Nachtdienst, Dienst an Sonn- und Feiertagen *
+
+Die Sonderzulagen für das Personal der Luftseibahnen, der Sektion der
+Beschäftigungsinspektion, des Asylbereichs und anderer vom Staatsrat bezeichneten Organisationseinheiten, dessen Funktion einen obligatorischen
+Nachtdienst oder Dienst an Sonn- und Feiertagen verlangt, sind wie folgt
+geregelt: *
+1
+
+a) * Nachtdienst sieben Franken pro Stunde und Ausrichtung einer Zeitzulage von 25 Prozent;
+b) * Dienst an Sonn- und Feiertagen sechs Franken pro Stunde.
+c) * …
+
+13
+
+172.410
+Sonderzulagen für das Personal der Strafanstalten und für das Personal
+der BGZ, deren Funktion die Verpflichtung zu Nacht-, Sonn- und Feiertagsdienst beinhaltet, werden wie folgt geregelt: *
+2
+
+a) * Nachtdienst, zwölf Franken pro Stunde;
+b) * Sonn und Feiertagsdienst, sechs Franken pro Stunde.
+Sonderzulagen für Pflegepersonal und das Personal des medizinischerzieherischen Zentrums La Castalie, dessen Funktion die Verpflichtung zu
+Nacht-, Sonn- und Feiertagsdienst beinhaltet, werden wie folgt geregelt: *
+3
+
+a) * Nachtdienst, sieben Franken pro Stunde;
+b) * Sonn und Feiertagsdienst, sechs Franken pro Stunde.
+Nachtdienst ist jener Dienst, der zwischen 20 Uhr und 6 Uhr, am Samstag, Sonntag und Feiertagen ab 18 Uhr, geleistet wird. Sonn- und Feiertagsdienst ist jener Dienst, der zwischen einem Samstag oder Vorabend eines Feiertages um 18 Uhr und Montag oder den auf einen Feiertag folgenden Tag um 6 Uhr geleistet wird. Das Kumulieren der Zulagen für Nachtdienst und Sonntagsdienst ist zulässig. Diese Zulagen werden nicht indexiert. *
+4
+
 Die Zulagen für das Personal der Kantonspolizei und für das Werk- und
 Unterhaltspersonal der Dienststelle für Strassen- und Flussbau werden in
-speziellen Reglementen des Staatsrates festgelegt.
-Art. 29bis 3
+speziellen Reglementen des Staatsrates festgelegt. *
+5
 
-Pikettdienst - Definition
-
+Art. 29a * Pikettdienst - Definition
+Der Pikettdienst verpflichtet das Personal, sich ausserhalb der ordentlichen Arbeitszeit für den Arbeitgeber bereitzuhalten, um nötigenfalls unverzüglich verfügbar zu sein.
 1
 
-Der Pikettdienst verpflichtet das Personal, sich ausserhalb der ordentlichen
-Arbeitszeit für den Arbeitgeber bereitzuhalten, um nötigenfalls unverzüglich
-verfügbar zu sein.
 2
+
 Pikettdienst umfasst den Bereitschaftsdienst oder den Präsenzdienst.
+
+Bei Bereitschaftsdienst muss sich das Personal am Wohnort oder in dessen Umgebung aufhalten und erreichbar sein.
 3
-Bei Bereitschaftsdienst muss sich das Personal am Wohnort oder in dessen
-Umgebung aufhalten und erreichbar sein.
+
+Bei Präsenzzeit hat sich das Personal an einem bestimmten Arbeitsplatz
+oder Ruheort aufzuhalten.
 4
-Bei Präsenzzeit hat sich das Personal an einem bestimmten Arbeitsplatz oder
-Ruheort aufzuhalten.
-5
+
 Pikettdienst ist nur in den in Artikel 29 erwähnten oder in anderen vom
 Staatsrat bezeichneten Organisationseinheiten erlaubt.
-Art. 29ter 3,14,15
+5
 
-Pikettdienst - Entschädigung und Zeitausgleich
+14
 
-1
-
+172.410
+Art. 29b * Pikettdienst - Entschädigung und Zeitausgleich
 Die pauschale Vergütung für Bereitschaftsdienst beträgt 30 Franken pro
 ordentlichen Arbeitstag (während der Woche) und 48 Franken für einen
-ganzen Tag (24 Stunden) am Wochenende, an Feiertagen oder arbeitsfreien
-Tagen. Die Vergütung für einzelne Stunden beträgt zwei Franken pro Stunde.
-Die Vergütung für Präsenzdienst beträgt sechs Franken pro Stunde.
-2
+ganzen Tag (24 Stunden) am Wochenende, an Feiertagen oder arbeitsfreien Tagen. Die Vergütung für einzelne Stunden beträgt zwei Franken pro
+Stunde. Die Vergütung für Präsenzdienst beträgt sechs Franken pro Stunde. *
+1
+
 Die Einsatzzeit, einschliesslich der Reisezeit, wird zu 125 Prozent durch
 Freizeit ausgeglichen, soweit die Bedürfnisse der Dienststelle es erlauben.
 Andernfalls wird diese Zeit zu 125 Prozent der Besoldung vergütet.
-3
+2
+
 Die verschiedenen Entschädigungen für den Pikettdienst werden im Falle
-eines Einsatzes während des Pikettdienstes ebenfalls ausgerichtet.
+eines Einsatzes während des Pikettdienstes ebenfalls ausgerichtet. *
+3
+
+Die Zahlungsmodalitäten werden durch das für die Kantonsfinanzen zuständige Departement festgelegt. *
 4
-Die Zahlungsmodalitäten werden durch das für die Kantonsfinanzen
-zuständige Departement festgelegt.
-5
+
 Die Vergütungen für das Personal der Kantonspolizei und das Werk- und
 Unterhaltspersonal der Dienststelle für Strassen und Flussbau werden in
-speziellen Reglementen des Staatsrates festgelegt.
+speziellen Reglementen des Staatsrates festgelegt. *
+5
+
 Art. 30
+
 Rechnungstellung für Mahlzeiten
-1
+
 Die Rechnungstellung für die vom Erziehungs- und Pflegepersonal der
-kantonalen Krankenanstalten und den vom Staat subventionierten
-Institutionen ausserhalb der Arbeitsstunden eingenommenen Mahlzeiten
+kantonalen Krankenanstalten und den vom Staat subventionierten Institutionen ausserhalb der Arbeitsstunden eingenommenen Mahlzeiten erfolgt
+gemäss folgenden Ansätzen:
+1
+
+Mahlzeit
+
+Pro Tag
+
+Frühstück
+
+Fr. 4.50
+
+Mittagessen
+
+Fr. 9
+
+Nachtessen
+
+Fr. 7
+
+Diese Tarife finden weder auf jene Angestellte Anwendung, bei denen im
+Anstellungsvertrag ausdrücklich vereinbart wurde, dass die Verpflegung
+und Übernachtung unentgeltlich durch die Anstalt erfolgt, noch auf jene, die
+in den Genuss der vom Staatsrat gewährten Sonderbedingungen gelangen,
+Anwendung.
+2
+
+Die Mahlzeiten, die aus erzieherischen Gründen (Pflicht zum gemeinsamen Essen mit den Behinderten oder Kranken) während der Arbeitszeit eingenommen werden, sind durchwegs unentgeltlich.
+3
+
+15
 
 172.410
-- 12 erfolgt gemäss folgenden Ansätzen:
-Pro Tag
-Frühstück
-4.50 Franken
-Mittagessen
-9.00 Franken
-Nachtessen
-7.00 Franken
-2
-Diese Tarife finden weder auf jene Angestellte Anwendung, bei denen im
-Anstellungsvertrag ausdrücklich vereinbart wurde, dass die Verpflegung und
-Übernachtung unentgeltlich durch die Anstalt erfolgt, noch auf jene, die in
-den Genuss der vom Staatsrat gewährten Sonderbedingungen gelangen,
-Anwendung.
-3
-Die Mahlzeiten, die aus erzieherischen Gründen (Pflicht zum gemeinsamen
-Essen mit den Behinderten oder Kranken) während der Arbeitszeit
-eingenommen werden, sind durchwegs unentgeltlich.
+Die Unentgeltlichkeit für die Gesamtheit der Mahlzeiten wird ebenfalls
+dem Erziehungs- und Pflegepersonal während der Dauer von Lagern
+gewährt.
 4
-Die Unentgeltlichkeit für die Gesamtheit der Mahlzeiten wird ebenfalls dem
-Erziehungs- und Pflegepersonal während der Dauer von Lagern gewährt.
-5
+
 Dieses Vorgehen ist anwendbar auf alle kantonalen Krankenanstalten und
 gilt als Empfehlung für die privaten, vom Staat subventionierten Institutionen.
-Art. 31 16 Entschädigungen für ausserhalb der üblichen Arbeitszeit
-ausgeführte Tätigkeiten
-1
-Es gilt folgender Stundenplan:
-- Angestellte: von 7.30 bis 17.45 Uhr
-Sämtliche offiziellen freien Tage gelten als ausserhalb der üblichen
-Arbeitszeit.
-2
-Jede Entschädigung des Angestellten, der beauftragt ist, während der
-üblichen Arbeitszeiten Arbeiten zu leisten, die nicht in sein Pflichtenheft
-fallen, ist aufgehoben. Die Entschädigung, die an den Angestellten zu
-entrichten ist, der nicht im Pflichtenheft aufgeführte Arbeiten ausserhalb der
-üblichen Arbeitszeit ausführt, wird durch einen Staatsratsentscheid festgelegt.
-3
-Aufgehoben
-4
-Der Angestellte, der ausserhalb der üblichen Arbeitszeit Vorträge im
-Zusammenhang mit seiner Funktion gibt, erhält hierfür keine Entschädigung.
-Hingegen kann er die dem Vortrag gewidmete Zeit, soweit dies mit dem guten
-Lauf der Dienststelle vereinbar ist, durch Freizeit kompensieren.
 5
-Der Betroffene gelangt in den Genuss der Bestimmungen über die üblichen
-Spesenentschädigungen.
-Art. 32 16 Zum Experten oder Dozenten ernannte Angestellte – a) Definition
+
+Art. 31
+
+Entschädigungen für ausserhalb der üblichen Arbeitszeit ausgeführte Tätigkeiten
+
+Es gilt folgender Stundenplan: Angestellte: von 7.30 Uhr bis 17.45 Uhr.
+Sämtliche offiziellen freien Tage gelten als ausserhalb der üblichen Arbeitszeit. *
 1
 
-Als Dozent gilt jener Angestellte, welcher die Aufgabe hat, seine Kenntnisse
-pünktlich in einem Kurs der folgenden Anstalten weiterzugeben:
-Berufsfachschule, Handelsschule, Fach-/Hochschule.
+Jede Entschädigung des Angestellten, der beauftragt ist, während der üblichen Arbeitszeiten Arbeiten zu leisten, die nicht in sein Pflichtenheft fallen,
+ist aufgehoben. Die Entschädigung, die an den Angestellten zu entrichten
+ist, der nicht im Pflichtenheft aufgeführte Arbeiten ausserhalb der üblichen
+Arbeitszeit ausführt, wird durch einen Staatsratsentscheid festgelegt. *
 2
-Als Experte gilt jener Angestellte, welcher die Kompetenzen eines
-Kandidaten überprüft und dazu Prüfungen und /oder Verteidigungen von
-Diplomarbeiten vorbereitet und durchführt. Er wird in diese Funktion durch
-den entsprechenden Departementsvorsteher benannt.
+
+3
+
+…*
+
+Der Angestellte, der ausserhalb der üblichen Arbeitszeit Vorträge im Zusammenhang mit seiner Funktion gibt, erhält hierfür keine Entschädigung.
+Hingegen kann er die dem Vortrag gewidmete Zeit, soweit dies mit dem guten Lauf der Dienststelle vereinbar ist, durch Freizeit kompensieren. *
+4
+
+Der Betroffene gelangt in den Genuss der Bestimmungen über die üblichen Spesenentschädigungen.
+5
+
+Art. 32 *
+
+Zum Experten oder Dozenten ernannte Angestellte
+a) Definition
+
+Als Dozent gilt jener Angestellte, welcher die Aufgabe hat, seine Kenntnisse pünktlich in einem Kurs der folgenden Anstalten weiterzugeben: Berufsfachschule, Handelsschule, Fach-/Hochschule.
+1
+
+Als Experte gilt jener Angestellte, welcher die Kompetenzen eines Kandidaten überprüft und dazu Prüfungen und/oder Verteidigungen von Diplomarbeiten vorbereitet und durchführt. Er wird in diese Funktion durch den
+entsprechenden Departementsvorsteher benannt.
+2
+
+Der Chefexperte ist verantwortlich für alle Experten seiner Branche. Er
+wird in diese Funktion durch den entsprechenden Departementsvorsteher
+benannt.
+3
+
+16
 
 172.410
-- 13 Der Chefexperte ist verantwortlich für alle Experten seiner Branche. Er wird
-in diese Funktion durch den entsprechenden Departementsvorsteher benannt.
-3
-
-Art. 32bis 16
-
-b) Experte, Chefexperte oder Dozent für die berufliche
-Weiterbildung
-1
+Art. 32a * b) Experte, Chefexperte oder Dozent für die berufliche Weiterbildung
 Der durch einen Entscheid des Vorstehers des Erziehungsdepartements
 ernannte Experte, Chefexperte oder Dozent kann die Aufgaben im Rahmen
 der beruflichen Grundausbildung während der Arbeitszeit erfüllen, sofern
-diese mit den Interessen seiner Dienststelle zu vereinbaren sind. Es werden
-ihm keine Entschädigungen vergütet.
-2
-Der durch einen Entscheid des Vorstehers des Erziehungsdepartements
-ernannte Experte, Chefexperte oder Dozent der die Aufgaben im Rahmen der
-beruflichen Grundausbildung ausserhalb seiner regulären Arbeitszeit erfüllt,
-erhält eine Entschädigung, welche in einem Staatsratsentscheid festgesetzt ist.
-Es werden ihm keine Stunden als Arbeitszeit angerechnet.
-3
-Der Angestellte kann während seiner regulären Arbeitszeit Kurse vorbereiten
-und Prüfungen korrigieren, sofern dies mit den Interessen seiner Dienststelle
-zu vereinbaren ist. In diesem Fall wird die tatsächlich aufgewendete Zeit als
-Arbeitszeit angerechnet. Andernfalls wird der Dozent gemäss den Tarifen des
-Staatsratsentscheides entschädigt.
-Art. 32ter 16
-
-c) Experte, Chefexperte oder Dozent für Höhere Ausbildungen
-
+diese mit den Interessen seiner Dienststelle zu vereinbaren sind. Es werden ihm keine Entschädigungen vergütet.
 1
 
-Der ernannte Experte, Chefexperte oder Dozent im Rahmen der höheren
-Weiterbildung (Brevets, Diplome, etc.) erfüllt diese Aufgaben in seiner
-Freizeit, wenn sie nicht explizit im Pflichtenheft erwähnt sind. Es werden ihm
-keine Stunden als Arbeitszeit angerechnet.
+Der durch einen Entscheid des Vorstehers des Erziehungsdepartements
+ernannte Experte, Chefexperte oder Dozent der die Aufgaben im Rahmen
+der beruflichen Grundausbildung ausserhalb seiner regulären Arbeitszeit erfüllt, erhält eine Entschädigung, welche in einem Staatsratsentscheid festgesetzt ist. Es werden ihm keine Stunden als Arbeitszeit angerechnet.
 2
+
+Der Angestellte kann während seiner regulären Arbeitszeit Kurse vorbereiten und Prüfungen korrigieren, sofern dies mit den Interessen seiner
+Dienststelle zu vereinbaren ist. In diesem Fall wird die tatsächlich aufgewendete Zeit als Arbeitszeit angerechnet. Andernfalls wird der Dozent gemäss den Tarifen des Staatsratsentscheides entschädigt.
+3
+
+Art. 32c * c) Experte, Chefexperte oder Dozent für Höhere Ausbildungen
+Der ernannte Experte, Chefexperte oder Dozent im Rahmen der höheren
+Weiterbildung (Brevets, Diplome, usw.) erfüllt diese Aufgaben in seiner Freizeit, wenn sie nicht explizit im Pflichtenheft erwähnt sind. Es werden ihm
+keine Stunden als Arbeitszeit angerechnet.
+1
+
 Der Angestellte wird gemäss dem Reglement der betroffenen Anstalt oder
 eines Staatsratsentscheides (tertiäre Stufe) entschädigt.
+2
 
-6. Kapitel:
-Art. 33
-
-16
-
-Arbeitszeit - Kontrolle
+6 Arbeitszeit - Kontrolle
+Art. 33 *
+1
 
 Arbeitsdauer
 
-1
-
 Die wöchentliche Arbeitsdauer beträgt 42 Stunden.
-2
-Vorbehalten bleiben die Bestimmungen des Reglements über die Arbeitszeit
-bezüglich der Arbeitszeitmodelle sowie die Sonderbestimmungen bezüglich
-gewisser Personalkategorien.
-Art. 33bis 16
 
-Verwaltung der Arbeitszeit, der Absenzen, der gleitenden
-Arbeitszeit
-1
-Die Verwaltung der Arbeitszeit und der Absenzen der Angestellten wird
-durch die Dienstchefs und den direkten Vorgesetzten in Zusammenarbeit mit
-der DPM gewährleistet.
+Vorbehalten bleiben die Bestimmungen des Reglements über die Arbeitszeit bezüglich der Arbeitszeitmodelle sowie die Sonderbestimmungen bezüglich gewisser Personalkategorien.
 2
-Der Staatsrat beschliesst auf dem Reglementsweg die notwendigen
-Bestimmungen.
+
+17
 
 172.410
-- 14 Art. 33ter
-
-16
-
-Variable Stunden
-
+Art. 33a * Verwaltung der Arbeitszeit, der Absenzen, der gleitenden
+Arbeitszeit
+Die Verwaltung der Arbeitszeit und der Absenzen der Angestellten wird
+durch die Dienstchefs und den direkten Vorgesetzten in Zusammenarbeit
+mit der DPM gewährleistet.
 1
 
-Beim Hinschied eines Angestellten wird der Saldo der variablen Stunden zu
-100 Prozent bezahlt.
+Der Staatsrat beschliesst auf dem Reglementsweg die notwendigen Bestimmungen.
 2
+
+Art. 33b * Variable Stunden
+Beim Hinschied eines Angestellten wird der Saldo der variablen Stunden
+zu 100 Prozent bezahlt.
+1
+
 Bei der Beendigung des Arbeitsverhältnisses muss der Angestellte seinen
-Saldo der variablen Stunden kompensieren. Die nicht kompensierten Stunden
-werden gestrichen, ohne Vergütung und ohne Kompensation in irgendeiner
-Art und Weise.
-Art. 34 16 Aussendienst
-Der Angestellte, der sich in den Aussendienst zu begeben hat, muss hierfür
-vorgängig oder allenfalls im Nachhinein die Erlaubnis des Dienstchefs
-einholen
-Art. 35 16 Lehraufträge
+Saldo der variablen Stunden kompensieren. Die nicht kompensierten Stunden werden gestrichen, ohne Vergütung und ohne Kompensation in irgendeiner Art und Weise.
+2
+
+Art. 34
+
+Aussendienst
+
+Der Angestellte, der sich in den Aussendienst zu begeben hat, muss hierfür vorgängig oder allenfalls im Nachhinein die Erlaubnis des Dienstchefs
+einholen *
 1
 
-Der Angestellte, der für einen Lehrauftrag oder Seminarien an einer
-Universität oder einer höheren Lehranstalt in der Schweiz angegangen wird,
-muss beim Staatsrat ein schriftliches Gesuch einreichen.
+Art. 35
+
+Lehraufträge *
+
+Der Angestellte, der für einen Lehrauftrag oder Seminarien an einer Universität oder einer höheren Lehranstalt in der Schweiz angegangen wird,
+muss beim Staatsrat ein schriftliches Gesuch einreichen. *
+1
+
 2
+
 Die Bewilligung ist an folgenden Bedingungen angeknüpft:
-a) der Kurs- oder Seminarstoff muss der Funktion des Inhabers vorteilhaft
-sein oder gegebenenfalls einem Interesse des Staates dienen;
-b) die Zeit der Abwesenheit des Stelleninhabers darf den guten Lauf der
+
+a)
+
+der Kurs- oder Seminarstoff muss der Funktion des Inhabers vorteilhaft sein oder gegebenenfalls einem Interesse des Staates dienen;
+b) * die Zeit der Abwesenheit des Stelleninhabers darf den guten Lauf der
 Arbeit nicht stören; sie ist durch Ferien oder gegebenenfalls durch
 Überzeit zu kompensieren;
-c) wenn die bezogene Entschädigung 3000 Franken pro Jahr nicht übersteigt,
-verbleibt diese dem Stelleninhaber;
-d) jede Bewilligung ist für ein Jahr gültig und wird stillschweigend von Jahr
-zu Jahr weitergeführt.
+c)
+wenn die bezogene Entschädigung 3'000 Franken pro Jahr nicht
+übersteigt, verbleibt diese dem Stelleninhaber;
+d) * jede Bewilligung ist für ein Jahr gültig und wird stillschweigend von
+Jahr zu Jahr weitergeführt.
 
-7. Kapitel:
+18
 
-Ferien, Sonderurlaube, Diensttreue und
-Verschiedenes
-
-Art. 36 8,12,16
+172.410
+7 Ferien, Sonderurlaube, Diensttreue und Verschiedenes *
+Art. 36
 
 Anspruch und Verwaltung der Ferien
 
+Der Vollzeit-Angestellte hat Anspruch auf jährliche Ferien gemäss der folgenden Tabelle: *
 1
 
-Der Vollzeit-Angestellte hat Anspruch auf jährliche Ferien gemäss der
-folgenden Tabelle:
 Alter (Geburtsjahr)
-Anzahl Ferientage
-Bis zum 44. Altersjahr
-25 Tage
-Vom 45. bis zum 49. Altersjahr
-27 Tage
-Ab dem 50. Altersjahr
-30 Tage
-Ab dem 55. oder 57 Altersjahr (5 Jahre
-32 Tage
-vor der statutarischen Pensionierung)
-2
-Für den Teilzeit-Angestellten werden die Anzahl Ferientage im Verhältnis zu
-seinem Beschäftigungsgrad festgelegt.
-3
-Werden die Ferien aufgeteilt, so muss der Angestellte mindestens zehn Tage
-Ferien ohne Unterbruch beziehen. Ausnahmen von dieser Regel müssen
-Gegenstand eines Gesuches an den zuständigen Dienstchef bilden.
 
-172.410
-- 15 Die Ferien müssen während dem Kalenderjahr bezogen werden (01. Januar
-bis 31. Dezember). Werden die Ferien infolge ausserordentlicher Umstände
-nicht bezogen, können diese bis spätestens am 30. April des folgenden Jahres
-übertragen werden. Der Feriensaldo, welcher am 30. April des folgenden
-Jahres noch nicht bezogen wurde, wird ohne Entschädigung oder Umbuchung
-aufgehoben.
-5
-Die Ferienplanung wird so festgelegt, dass das reibungslose Funktionieren
-der Dienststelle gewährleistet werden kann. Die Vorgesetzten überwachen die
-Erstellung der Ferienpläne und sind verantwortlich für die Verwaltung der
-verbleibenden Ferientage. Im Rahmen des Möglichen wird den Wünschen der
-Angestellten Rechnung getragen. Während den Schulferien haben diejenigen
-Angestellten, mit schulpflichtigen Kindern oder Jugendlichen in Ausbildung
-bis zu ihrer Volljährigkeit, Vorrang.
+Anzahl Ferientage
+
+bis zum 44. Altersjahr *
+
+25 Tage
+
+vom 45. bis zum 49. Altersjahr *
+
+27 Tage
+
+ab dem 50. Altersjahr *
+
+30 Tage
+
+ab dem 55. oder 57. Altersjahr (5
+32 Tage
+Jahre vor der statutarischen Pensionierung) *
+Für den Teilzeit-Angestellten werden die Anzahl Ferientage im Verhältnis
+zu seinem Beschäftigungsgrad festgelegt. *
+2
+
+Werden die Ferien aufgeteilt, so muss der Angestellte mindestens zehn
+Tage Ferien ohne Unterbruch beziehen. Ausnahmen von dieser Regel müssen Gegenstand eines Gesuches an den zuständigen Dienstchef bilden. *
+3
+
+Die Ferien müssen während dem Kalenderjahr bezogen werden (01. Januar bis 31. Dezember). Werden die Ferien infolge ausserordentlicher Umstände nicht bezogen, können diese bis spätestens am 30. April des folgenden Jahres übertragen werden. Der Feriensaldo, welcher am 30. April des
+folgenden Jahres noch nicht bezogen wurde, wird ohne Entschädigung
+oder Umbuchung aufgehoben. *
 4
 
-Art. 36bis 16
+Die Ferienplanung wird so festgelegt, dass das reibungslose Funktionieren der Dienststelle gewährleistet werden kann. Die Vorgesetzten überwachen die Erstellung der Ferienpläne und sind verantwortlich für die Verwaltung der verbleibenden Ferientage. Im Rahmen des Möglichen wird den
+Wünschen der Angestellten Rechnung getragen. Während den Schulferien
+haben diejenigen Angestellten, mit schulpflichtigen Kindern oder Jugendlichen in Ausbildung bis zu ihrer Volljährigkeit, Vorrang. *
+5
 
-Kompensation und Reduktion der Ferien
+6
 
+…*
+
+7
+
+…*
+
+8
+
+…*
+
+19
+
+172.410
+Art. 36a * Kompensation und Reduktion der Ferien
+Falls die Ferien vor der Beendigung des Dienstverhältnisses ausnahmsweise nicht kompensiert werden können, werden diese je Stunde zu 100
+Prozent der auf die Stunde umgerechneten Besoldung vergütet.
 1
 
-Falls die Ferien vor der Beendigung des Dienstverhältnisses ausnahmsweise
-nicht kompensiert werden können, werden diese je Stunde zu 100 Prozent der
-auf die Stunde umgerechneten Besoldung vergütet.
-2
 Beim Hinschied eines Angestellten wird der Feriensaldo nicht entschädigt,
 sondern durch den Besoldungsnachgenuss gemäss dem Gesetz über die
 Besoldung kompensiert.
-3
+2
+
 Bei Militärdienst erfolgt keine Herabsetzung, sofern der Dienst nicht einen
-Monat übersteigt; in den anderen Fällen erfolgt die Herabsetzung im
-Verhältnis zur Abwesenheit.
-4
+Monat übersteigt; in den anderen Fällen erfolgt die Herabsetzung im Verhältnis zur Abwesenheit.
+3
+
 Bei Krankheit und Unfall erfolgt eine verhältnismässige Herabsetzung des
-Ferienanspruches vom 60. Tage an, Samstage, Sonntage und Feiertage
-inbegriffen.
+Ferienanspruches vom 60. Tage an, Samstage, Sonntage und Feiertage inbegriffen.
+4
+
+Bei einem unbezahlten Urlaub erfolgt eine verhältnismässige Herabsetzung des Ferienanspruches vom 1. Tag Abwesenheit an, Samstage, Sonntage und Feiertage inbegriffen.
 5
-Bei einem unbezahlten Urlaub erfolgt eine verhältnismässige Herabsetzung
-des Ferienanspruches vom 1. Tag Abwesenheit an, Samstage, Sonntage und
-Feiertage inbegriffen.
-Art. 36ter 16
+
+Art. 36b * Bezug, Unterbruch und Verschiebung der Ferien
+Im Falle einer Krankheit oder eines Unfalls während den Ferien muss der
+Angestellte ein ärztliches Zeugnis ab dem 1. Tag Krankheit oder Unfall vorweisen. Die Ferien werden dann als unterbrochen betrachtet.
 1
 
-Bezug, Unterbruch und Verschiebung der Ferien
-
-Im Falle einer Krankheit oder eines Unfalls während den Ferien muss der
-Angestellte ein ärztliches Zeugnis ab dem 1. Tag Krankheit oder Unfall
-vorweisen. Die Ferien werden dann als unterbrochen betrachtet.
+Falls die Ferien im Einverständnis mit dem Arbeitgeber während einer teilweisen Arbeitsunfähigkeit bezogen werden, so werden die Ferientage vollständig dem Saldo des Ferienanspruchs des Angestellten belastet.
 2
-Falls die Ferien im Einverständnis mit dem Arbeitgeber während einer
-teilweisen Arbeitsunfähigkeit bezogen werden, so werden die Ferientage
-vollständig dem Saldo des Ferienanspruchs des Angestellten belastet.
-3
+
 Bei aussergewöhnlichen oder nicht vorhersehbaren Umständen kann der
-Dienstchef den Bezug oder die Verschiebung der Ferien anordnen, oder vom
-Angestellten die Rückkehr aus den Ferien fordern, sofern diese Massnahmen
-für die Ausführung der Aufgaben der Dienststelle oder für die Wahrung der
-gesetzlichen Bestimmungen absolut notwendig sind. In diesem Fall
-übernimmt der Staat alle eventuellen Unkosten, die daraus entstehen.
+Dienstchef den Bezug oder die Verschiebung der Ferien anordnen, oder
+vom Angestellten die Rückkehr aus den Ferien fordern, sofern diese Massnahmen für die Ausführung der Aufgaben der Dienststelle oder für die Wahrung der gesetzlichen Bestimmungen absolut notwendig sind. In diesem
+Fall übernimmt der Staat alle eventuellen Unkosten, die daraus entstehen.
+3
 
-172.410
-- 16 Art. 37
-
-12,16
+Art. 37
 
 Sonderurlaube
 
+Den Angestellten werden Sonderurlaube, die im Zusammenhang mit dem
+Ereignis zu beziehen sind, gemäss folgender Tabelle gewährt: *
 1
 
-Den Angestellten werden Sonderurlaube, die im Zusammenhang mit dem
-Ereignis zu beziehen sind, gemäss folgender Tabelle gewährt:
 a)
+
+20
+
 im Todesfall:
-fünf Arbeitstage:
-Ehegatte, Konkubinatspartner, eigene
-Kinder
-drei Arbeitstage:
-Vater, Mutter
-zwei Arbeitstage:
-Bruder, Schwester, Schwiegervater,
-Schwiegermutter
+1.
+fünf Arbeitstage: Ehegatte, Konkubinatspartner, eigene Kinder,
+
+172.410
+2.
+3.
 b)
-im Todesfall, sofern die Beerdigung auf einen Arbeitstag fällt:
-ein Tag:
-Grosskinder, Grosseltern,
-Urgrosseltern, Schwager oder
-Schwägerin, Onkel, Tante, Neffe,
-Nichte
-ein halber Tag:
-Vetter oder Base im 1. Grad, Pate,
-Patin, Patenkind
+
 c)
-bei Verehelichung:
-sechs Arbeitstage:
-bei der eigenen Heirat
-ein Tag:
-bei Familienangehörigen in
-aufsteigender und absteigender Linie
-(Kinder und Grosskinder, Bruder oder
-Schwester, Schwager oder
-Schwägerin), unter der Bedingung,
-dass die Feier an einem Arbeitstag
-stattfindet
+
 d)
-Umzug der Hauptwohnung: ein Tag
-2
-Bei Krankheit oder Unfall eines nahen Verwandten ist der Dienstchef
-ermächtigt, einen Sonderurlaub von höchstens fünf Arbeitstagen für eine und
+
+drei Arbeitstage: Vater, Mutter,
+zwei Arbeitstage: Bruder, Schwester, Schwiegervater, Schwiegermutter;
+im Todesfall, sofern die Beerdigung auf einen Arbeitstag fällt:
+1.
+ein Tag: Grosskinder, Grosseltern, Urgrosseltern, Schwager
+oder Schwägerin, Onkel, Tante, Neffe, Nichte,
+2.
+ein halber Tag: Vetter oder Base im 1. Grad, Pate, Patin, Patenkind;
+bei Verehelichung:
+1.
+sechs Arbeitstage: bei der eigenen Heirat (zu beziehen spätestens ein Jahr nach der zivilen Hochzeit),
+2.
+ein Tag: bei Familienangehörigen in aufsteigender und absteigender Linie (Kinder und Grosskinder, Bruder oder Schwester,
+Schwager oder Schwägerin), unter der Bedingung, dass die Feier an einem Arbeitstag stattfindet;
+Umzug der Hauptwohnung: ein Tag.
+
+Bei Krankheit oder Unfall eines nahen Verwandten ist der Dienstchef ermächtigt, einen Sonderurlaub von höchstens fünf Arbeitstagen für eine und
 dieselbe Krankheit oder einen und denselben Unfall zu gewähren. Diese
 Anzahl Tage wird festgelegt aufgrund der Bedürfnisse und der Schwere der
 Krankheit oder des Unfalls. Allerdings kann einem Angestellten maximal
-zehn Tage pro Jahr bewilligt werden.
-3
+zehn Tage pro Jahr bewilligt werden. *
+2
+
 Alle übrigen Urlaube werden von den reglementarischen Ferien in Abzug
 gebracht.
-4
-Sonderurlaube werden pro rata zum Beschäftigungsgrad des Angestellten
-gewährt. Für Teilzeitangestellte werden Sonderurlaube gewährt, sofern das
-Ereignis auf einen geplanten Arbeitstag fällt.
-5
-Konkubinatspartner erhalten dieselben vorerwähnten Sonderurlaube wie
-verheiratete Personen und eingetragene Partnerschaften gleichgeschlechtlicher
-Paare. Als "Konkubinatspartner" gelten Paare, welche im gleichen Haushalt
-leben.
-Art. 37bis 12,16
+3
 
-Beerdigung eines Arbeitskollegen oder eines nahen
-Familienangehörigen eines Arbeitskollegen
-1
-Bei der Beerdigung eines Arbeitskollegen oder eines nahen
-Familienangehörigen eines Arbeitskollegen ist der Dienstchef verantwortlich,
-die Angestellten zu bezeichnen, die an der Beerdigung teilnehmen. In diesem
+Sonderurlaube werden prorata zum Beschäftigungsgrad des Angestellten
+gewährt. Für Teilzeitangestellte werden Sonderurlaube gewährt, sofern das
+Ereignis auf einen geplanten Arbeitstag fällt. *
+4
+
+Konkubinatspartner erhalten dieselben vorerwähnten Sonderurlaube wie
+verheiratete Personen und eingetragene Partnerschaften gleichgeschlechtlicher Paare. Als Konkubinatspartner gelten Paare, welche im gleichen
+Haushalt leben. *
+5
+
+21
 
 172.410
-- 17 Fall können die tatsächliche Dauer der Beerdigung und die Reisezeit
-unabhängig vom Zeit-punkt der Abdankungsfeier verbucht werden, höchstens
-jedoch bis zur norma-len täglichen Arbeitszeit (8 Std. 24).
-2
+Art. 37a * Beerdigung eines Arbeitskollegen oder eines nahen Familienangehörigen eines Arbeitskollegen
+Bei der Beerdigung eines Arbeitskollegen oder eines nahen Familienangehörigen eines Arbeitskollegen ist der Dienstchef verantwortlich, die Angestellten zu bezeichnen, die an der Beerdigung teilnehmen. In diesem Fall
+können die tatsächliche Dauer der Beerdigung und die Reisezeit unabhängig vom Zeit-punkt der Abdankungsfeier verbucht werden, höchstens jedoch bis zur norma-len täglichen Arbeitszeit (8 Std. 24). *
+1
+
 Nimmt ein Angestellter aus eigenem Antrieb an der Beerdigung eines
 Arbeitskollegen teil, so wird die entsprechende Zeit vom Saldo der Gleitzeit
-abgebucht.
-Art. 38 2,16
+abgebucht. *
+2
+
+Art. 38
 
 Öffentliches Amt
 
-1
-
 Der Angestellte, der ein öffentliches Amt bekleidet, hat Anspruch auf
-Sonderurlaub von höchstens zehn Tagen pro Jahr (pro rata temporis), sofern er
-diese Aufgabe nicht ausserhalb der ordentlichen Arbeitszeit erfüllen kann.
-2
-Als öffentliches Amt gilt jenes, das Gegenstand einer Wahl und nicht einer
-Ernennung bildet.
-3
-Der Urlaub unterliegt der Bewilligung des Dienstchefs bzw. des
-Departementsvorstehers.
-4
-Ist der Anspruch von zehn Tagen erschöpft, so werden allfällige zusätzliche
-Absenzen als Ferien oder unbezahlter Urlaub betrachtet.
-5
-Wenn ersichtlich ist, dass das öffentliche Amt ein beachtliches
-Arbeitsvolumen erfordert, wird eine angemessene Herabsetzung des
-Beschäftigungsgrades mit einer entsprechenden Kürzung der Besoldung
-vorgenommen.
-6
-Der Staatsrat regelt die Einzelheiten zur Anwendung der vorstehenden
-Bestimmungen in Richtlinien.
-Art. 38bis 2,12,16
-
-Personalverbände
-
+Sonderurlaub von höchstens zehn Tagen pro Jahr (prorata temporis), sofern er diese Aufgabe nicht ausserhalb der ordentlichen Arbeitszeit erfüllen
+kann. *
 1
 
-Von dem Moment an, wo ein Angestellter als Vertreter des Staatspersonals
-an einer vom Staat Wallis geschaffenen Kommission, Arbeitsgruppe oder an
-einem Vorstand teilnimmt, werden die geleisteten Arbeitsstunden als
-Arbeitszeit angerechnet.
+Als öffentliches Amt gilt jenes, das Gegenstand einer Wahl und nicht einer
+Ernennung bildet. *
 2
-Der Staatsrat gewährt den Präsidenten von Personalverbänden und ihren
-Stellvertretern bezahlte Urlaube bis zu maximal fünf Tagen pro Jahr, und den
-anderen Vorstandsmitglieder der Personalverbände, welche dem Verband
-angeschlossen sind, bis zu maximal drei Tagen.
+
+Der Urlaub unterliegt der Bewilligung des Dienstchefs beziehungsweise
+des Departementsvorstehers. *
 3
+
+Ist der Anspruch von zehn Tagen erschöpft, so werden allfällige zusätzliche Absenzen als Ferien oder unbezahlter Urlaub betrachtet. *
+4
+
+Wenn ersichtlich ist, dass das öffentliche Amt ein beachtliches Arbeitsvolumen erfordert, wird eine angemessene Herabsetzung des Beschäftigungsgrades mit einer entsprechenden Kürzung der Besoldung vorgenommen. *
+5
+
+Der Staatsrat regelt die Einzelheiten zur Anwendung der vorstehenden
+Bestimmungen in Richtlinien. *
+6
+
+Art. 38a * Personalverbände
+Von dem Moment an, wo ein Angestellter als Vertreter des Staatspersonals an einer vom Staat Wallis geschaffenen Kommission, Arbeitsgruppe
+oder an einem Vorstand teilnimmt, werden die geleisteten Arbeitsstunden
+als Arbeitszeit angerechnet. *
+1
+
+22
+
+172.410
+Der Staatsrat gewährt den Präsidenten von Personalverbänden und ihren
+Stellvertretern bezahlte Urlaube bis zu maximal fünf Tagen pro Jahr, und
+den anderen Vorstandsmitglieder der Personalverbände, welche dem Verband angeschlossen sind, bis zu maximal drei Tagen.
+2
+
 Die Arbeitsstunden, welche von den Delegierten geleistet werden, die an
 gewerkschaftlichen Versammlungen teilnehmen, werden als Arbeitszeit
 angerechnet.
-4
+3
+
 Die Dienststellen sind verantwortlich für die Abrechnung und die Kontrolle
-der den Angestellten gewährten Tage (pro rata temporis).
-Art. 39 12,16
-1
+der den Angestellten gewährten Tage (prorata temporis).
+4
+
+Art. 39
 
 Jugend und Sport
 
 Der Dienstchef ist zuständig für die Gewährung von Sonderurlauben von
-maximal zwölf Tagen pro Jahr (pro rata temporis):
-a) für die Teilnahme als Kursleiter, Lehrperson oder Teilnehmer an Aus- und
-Weiterbildungsmodulen für J+S-Experten und J+S-Leiter;
-b) für die Aufsichtsaufgaben der Experten für die J+S-Angebote;
-c) für die Funktion als Kursleiter, Coach oder Leiter der J+S-Angebote.
-
-172.410
-2
-
-- 18 Die Erwerbsersatzentschädigung fällt dem Arbeitsgeber zu.
-
-Art. 40 16 Engagement bei der Feuerwehr
+maximal zwölf Tagen pro Jahr (prorata temporis): *
 1
 
-Der Dienstchef ist zuständig für die Gewährung folgender Sonderurlaube
-(pro rata temporis):
-a) Beteiligung an einem Ausbildungskurs auf kantonaler oder nationaler
-Ebene;
-b) Durchführung einer Inspektion des Materials und der Einrichtungen für
-den Feuerschutz, die vom Staat angeordnet wurde;
-c) Beteiligung an einem kommunalen Feuerwehrkurs, der durch die
-Wohnsitzgemeinde des Betroffenen organisiert wird.
+a) * für die Teilnahme als Kursleiter, Lehrperson oder Teilnehmer an Ausund Weiterbildungsmodulen für J+S-Experten und J+S-Leiter;
+b) * für die Aufsichtsaufgaben der Experten für die J+S-Angebote;
+c) * für die Funktion als Kursleiter, Coach oder Leiter der J+S-Angebote.
 2
+
+Die Erwerbsersatzentschädigung fällt dem Arbeitsgeber zu. *
+
+3
+
+…*
+
+Art. 40 *
+
+Engagement bei der Feuerwehr
+
+Der Dienstchef ist zuständig für die Gewährung folgender Sonderurlaube
+(prorata temporis):
+1
+
+a)
+b)
+c)
+
+Beteiligung an einem Ausbildungskurs auf kantonaler oder nationaler
+Ebene;
+Durchführung einer Inspektion des Materials und der Einrichtungen
+für den Feuerschutz, die vom Staat angeordnet wurde;
+Beteiligung an einem kommunalen Feuerwehrkurs, der durch die
+Wohnsitzgemeinde des Betroffenen organisiert wird.
+
 Der Angestellte, der im Rahmen der unter Absatz 1 zitierten Aktivitäten
 entlöhnt wird, kann keinen Sonderurlaub beziehen.
+2
+
+Für andere Aktivitäten und die Beteiligung an einer örtlichen Feuerwehrkommission muss ein Urlaub auf Kosten der Ferien beantragt werden, wobei den Anforderungen der Dienststelle Rechnung getragen werden muss.
 3
-Für andere Aktivitäten und die Beteiligung an einer örtlichen
-Feuerwehrkommission muss ein Urlaub auf Kosten der Ferien beantragt
-werden, wobei den Anforderungen der Dienststelle Rechnung getragen
-werden muss.
-Art. 41 9,16
+
+23
+
+172.410
+Art. 41
 1
 
 Unbezahlte Urlaube
 
-Der Staatsrat unterstützt die Gewährung von unbezahlten Urlauben.
+Der Staatsrat unterstützt die Gewährung von unbezahlten Urlauben. *
+
 Um die Vereinbarkeit von Berufs- und Privatleben zu fördern, werden die
-Angestellten berechtigt, nach einem Mutterschafts-, Adoptions- oder
-Vaterschaftsurlaub einen unbezahlten Urlaub (pro rata temporis) zu beziehen.
-Für diese Arten von unbezahltem Urlaub übernimmt der Arbeitgeber die
-Bezahlung sämtlicher Beiträge an die berufliche Vorsorge (Arbeitgeber- und
-Arbeitnehmerbeiträge) für die Dauer des unbezahlten Urlaubs, aber im
-Maximum während drei Monaten. Bei einem Antrag für einen unbezahlten
-Urlaub nach einem Schwangerschaftsurlaub oder einer Adoption wird die
-Angestellte darauf aufmerksam gemacht, dass ihr Recht auf den
-Lohnanspruch während dem oben erwähnten Urlaub vermindert wird, sofern
-sie ihre Tätigkeit nicht innerhalb von sechs Monaten nach der Geburt oder
-Adoption wieder aufnimmt. Die Dauer dieser unbezahlten Urlaube wird im
-Einverständnis mit dem Dienstchef festgelegt.
-3
+Angestellten berechtigt, nach einem Mutterschafts-, Adoptions- oder Vaterschaftsurlaub einen unbezahlten Urlaub (prorata temporis) zu beziehen.
+Für diese Arten von unbezahltem Urlaub übernimmt der Arbeitgeber die Bezahlung sämtlicher Beiträge an die berufliche Vorsorge (Arbeitgeber- und
+Arbeitnehmerbeiträge) für die Dauer des unbezahlten Urlaubs, aber im Maximum während drei Monaten. Bei einem Antrag für einen unbezahlten Urlaub nach einem Schwangerschaftsurlaub oder einer Adoption wird die
+Angestellte darauf aufmerksam gemacht, dass ihr Recht auf den Lohnanspruch während dem oben erwähnten Urlaub vermindert wird, sofern sie
+ihre Tätigkeit nicht innerhalb von sechs Monaten nach der Geburt oder Adoption wieder aufnimmt. Die Dauer dieser unbezahlten Urlaube wird im Einverständnis mit dem Dienstchef festgelegt. *
+2
+
 Der Dienstchef kann einem Angestellten auf begründetes Gesuch hin und
 nach Einholung der Vormeinung der DPM unbezahlten Urlaub von maximal
-sechs Monaten gewähren (pro rata temporis), sofern dadurch die Tätigkeit der
-Dienststelle nicht merklich beeinträchtigt wird. Länger dauernde unbezahlte
-Urlaube fallen in die Entscheidkompetenz des Departementsvorstehers.
+sechs Monaten gewähren (prorata temporis), sofern dadurch die Tätigkeit
+der Dienststelle nicht merklich beeinträchtigt wird. Länger dauernde unbezahlte Urlaube fallen in die Entscheidkompetenz des Departementsvorstehers. *
+3
+
+Für den Antragssteller ist Artikel 2 und folgende des Gesetzes vom betreffend die Besoldung der Angestellten des Staates Wallis während des unbezahlten Urlaubs nicht anwendbar. Nicht anwendbar sind ausserdem während diesem Zeitraum die Bestimmungen des Gesetzes über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger vom 10.
+Mai 1978. *
 4
-Für den Antragssteller ist Artikel 2 ff. des Gesetzes vom betreffend die
-Besoldung der Angestellten des Staates Wallis während des unbezahlten
-Urlaubs nicht anwendbar. Nicht anwendbar sind ausserdem während diesem
-Zeitraum die Bestimmungen des Gesetzes über die Verantwortlichkeit der
-öffentlichen Gemeinwesen und ihrer Amtsträger vom 10. Mai 1978.
+
+Während seines unbezahlten Urlaubs muss der Angestellte alle notwendigen Schritte zur Deckung der Sozialversicherungen unternehmen (Unfallversicherung, ev. Berufsvorsorgeversicherung, usw.). *
 5
-Während seines unbezahlten Urlaubs muss der Angestellte alle notwendigen
-Schritte
-zur
-Deckung
-der
-Sozialversicherungen
-unternehmen
-(Unfallversicherung, ev. Berufsvorsorgeversicherung, usw.).
+
+Art. 41a * Elternurlaub
+Die Angestellten, Eltern von Kindern zwischen 0 und 12 Jahren haben
+einen Anspruch auf einen unbezahlten Elternurlaub von maximal zehn Tagen pro Jahr (prorata temporis).
+1
+
+Während dieser Zeitspanne übernimmt der Arbeitgeber die Bezahlung
+sämtlicher Beiträge an die berufliche Vorsorge (Arbeitgeber- und Arbeitnehmerbeiträge) für die Dauer des unbezahlten Urlaubs.
 2
+
+24
 
 172.410
-- 19 Art. 41bis
+Art. 42 *
 
-16
-
-Elternurlaub
-
-1
-
-Die Angestellten, Eltern von Kindern zwischen 0 und 12 Jahren haben einen
-Anspruch auf einen unbezahlten Elternurlaub von maximal zehn Tagen pro
-Jahr (pro rata temporis).
-2
-Während dieser Zeitspanne übernimmt der Arbeitgeber die Bezahlung
-sämtlicher Beiträge an die berufliche Vorsorge (Arbeitgeber- und
-Arbeitnehmerbeiträge) für die Dauer des unbezahlten Urlaubs.
-Art. 42 10,16
 Anerkennung der Diensttreue und Pensionierung
+
 Die Anerkennung der Diensttreue der aktiven Mitarbeiter und derjenigen
-Mitarbeiter, welche in den Ruhestand treten, wird in einer Sonderverordnung
-behandelt.
-Art. 42bis 16 Zulagen für Dienstchefs
-Die Zulagen für Nachtdienst, Dienst an Sonn- und Feiertagen und Pikettdienst
-der Dienstchefs/Direktor einer Anstalt/Polizeikommandant müssen vom
-Staatsrat validiert werden.
-Art. 42ter 16
-
-Besoldung bei Krankheit
-
+Mitarbeiter, welche in den Ruhestand treten, wird in einer Sonderverordnung behandelt. *
 1
 
-Für Angestellte, welche für eine unbefristete Dauer angestellt sind sowie für
-Angestellte, welche für eine befristete Dauer, jedoch länger als ein Jahr
-angestellt sind, ist die Besoldung bei Krankheit gemäss Artikel 12 des
-Gesetzes betreffend die Besoldung der Angestellten des Staates Wallis wie
-folgt geregelt:
-Anstellungsjahr
-Dauer der Besoldung bei Krankheit
-Während dem 1. Jahr
-6 Monate
-Während dem 2. Jahr
-8 Monate
-Während dem 3. Jahr
-12 Monate
-Ab dem 4. Jahr
-13½ Monate
 2
-Für Angestellte, welche für eine befristete Dauer von einem Jahr oder
-weniger angestellt sind, entspricht die Besoldung bei Krankheit der Hälfte der
-gesamten Anstellungsdauer gemäss Anstellungsentscheid.
-Art. 42quater 16
 
-Verhältnis zu IV-Renten
+…*
 
+3
+
+…*
+
+Art. 42a * Zulagen für Dienstchefs
+Die Zulagen für Nachtdienst, Dienst an Sonn- und Feiertagen und Pikettdienst der Dienstchefs/Direktor einer Anstalt/Polizeikommandant müssen
+vom Staatsrat validiert werden.
 1
 
+Art. 42b * Besoldung bei Krankheit
+Für Angestellte, welche für eine unbefristete Dauer angestellt sind sowie
+für Angestellte, welche für eine befristete Dauer, jedoch länger als ein Jahr
+angestellt sind, ist die Besoldung bei Krankheit gemäss Artikel 12 des Gesetzes betreffend die Besoldung der Angestellten des Staates Wallis wie
+folgt geregelt:
+1
+
+Anstellungsjahr
+
+Dauer der Besoldung bei Krankheit
+
+während dem 1. Jahr
+
+6 Monate
+
+während dem 2. Jahr
+
+8 Monate
+
+während dem 3. Jahr
+
+12 Monate
+
+ab dem 4. Jahr
+
+13 1/2 Monate
+
+Für Angestellte, welche für eine befristete Dauer von einem Jahr oder weniger angestellt sind, entspricht die Besoldung bei Krankheit der Hälfte der
+gesamten Anstellungsdauer gemäss Anstellungsentscheid.
+2
+
+Art. 42c * Verhältnis zu IV-Renten
 Bezieht der Angestellte eine Rente der Bundesinvalidenversicherung (IV),
 wird die Besoldung folglich gekürzt oder aufgehoben.
-2
-Bei Ausrichtung von IV-Renten mit rückwirkendem Charakter kann der
-Staat Wallis die Auszahlung dieser Renten verlangen, wenn er in der
-fraglichen Periode eine Besoldung geleistet hat.
-
-8. Kapitel:
-Art. 43
 1
 
-11
+Bei Ausrichtung von IV-Renten mit rückwirkendem Charakter kann der
+Staat Wallis die Auszahlung dieser Renten verlangen, wenn er in der fraglichen Periode eine Besoldung geleistet hat.
+2
 
-Übergangs- und Schlussbestimmungen
+25
+
+172.410
+8 Übergangs- und Schlussbestimmungen
+Art. 43
 
 Übergangsbestimmungen
 
 Das zum Zeitpunkt des Inkrafttretens der vorliegenden Verordnung im
 Dienst stehende Personal behält sämtliche erworbenen Erfahrungsanteile.
+1
 
-172.410
-- 20 Die Besoldungsentwicklung nach Inkrafttreten der vorliegenden Verordnung
-unterliegt grundsätzlich den neuen Bestimmungen.
-3
-Die Empfänger einer Leistungsprämie vor Inkrafttreten der vorliegenden
-Verordnung bleiben den alten Bestimmungen über die Erfahrungsanteile und
-die Leistungsprämie unterstellt, bis sie die maximale Besoldung erreichen. Für
-das Beurteilungsverfahren und die Berechnungsgrundlagen gelten die neuen
-Bestimmungen. Der Staatsrat hat hingegen die Möglichkeit, auf diese
-Elemente einen Koeffizienten zwischen 0,6 und 1,4 anzuwenden.
-4
-Aufgehoben
-5
-Für die Gerichtsschreiber bleiben die alten Bestimmungen der Artikel 4 bis
-der Verordnung vom 22. Dezember 1982 über die Besoldung der Beamten
-und Angestellten des Staates Wallis, betreffend die Anlaufstufen, sinngemäss
-anwendbar.
-6
-Unter Vorbehalt der vorstehenden Übergangsbestimmungen werden alle
-dieser
-Verordnung
-zuwiderlaufenden
-Bestimmungen
-aufgehoben,
-insbesondere
-- Verordnung vom 22. Dezember 1982 über die Besoldung der Beamten und
-Angestellten des Staates Wallis
-- und das Ausführungsreglement vom 26. Juni 1991 betreffend die
-Leistungsprämie.
+Die Besoldungsentwicklung nach Inkrafttreten der vorliegenden Verordnung unterliegt grundsätzlich den neuen Bestimmungen.
 2
+
+Die Empfänger einer Leistungsprämie vor Inkrafttreten der vorliegenden
+Verordnung bleiben den alten Bestimmungen über die Erfahrungsanteile
+und die Leistungsprämie unterstellt, bis sie die maximale Besoldung erreichen. Für das Beurteilungsverfahren und die Berechnungsgrundlagen gelten die neuen Bestimmungen. Der Staatsrat hat hingegen die Möglichkeit,
+auf diese Elemente einen Koeffizienten zwischen 0.6 und 1.4 anzuwenden.
+3
+
+4
+
+…*
+
+Für die Gerichtsschreiber bleiben die alten Bestimmungen der Artikel 4 bis
+der Verordnung über die Besoldung der Beamten und Angestellten des
+Staates Wallis vom 22. Dezember 1982, betreffend die Anlaufstufen, sinngemäss anwendbar.
+5
+
+Unter Vorbehalt der vorstehenden Übergangsbestimmungen werden alle
+dieser Verordnung zuwiderlaufenden Bestimmungen aufgehoben, insbesondere:
+6
+
+a)
+b)
+
+Verordnung über die Besoldung der Beamten und Angestellten des
+Staates Wallis vom 22. Dezember 1982; und
+das Ausführungsreglement betreffend die Leistungsprämie vom 26.
+Juni 1991.
 
 Art. 44
+
 Besondere Bestimmungen
+
 Der Staatsrat kann für bestimmte Dienststellen besondere Bestimmungen
 bezüglich des Mitarbeiterbeurteilungsverfahrens festlegen.
-Art. 45
-Inkrafttreten
 1
+
+Art. 45
+1
+
+Inkrafttreten
+
 Die vorliegende Verordnung wird im Amtsblatt publiziert.
-2
+
 Sie tritt am 1. Januar 1998 in Kraft, mit Ausnahme der Artikel 14 bis 23
 betreffend das Korrektiv, die individuelle Erhöhung aufgrund der Leistung,
-die Leistungsprämie und die Anlaufstufen, die auf den 1. Januar 1999 in Kraft
-treten.
-So beschlossen im Staatsrat zu Sitten, den 10. Juli 1997.
-Der Präsident des Staatsrates: Wilhelm Schnyder
-Der Staatskanzler: Henri v. Roten
-Titel und Änderungen
-1
-
-Änderung vom 9.07.1999
-Änderung vom 27.09.2000
-3
-Änderung vom 17.01.2001
-4
-Änderung vom 27.06.2001
-5
-Änderung vom 21.01.2004
-6
-Änderung vom 15.10.2003 / 24.11.2004
-7
-Änderung vom 22.12.2004
-8
-Änderung vom 29.06.2005
+die Leistungsprämie und die Anlaufstufen, die auf den 1. Januar 1999 in
+Kraft treten.
 2
 
-Veröffentlichung
-GS/VS 1997, 166
-GS/VS 1999, 145
-GS/VS 2000, 176
-GS/VS 2001, 115
-GS/VS 2001, 167
-GS/VS 2004, 187
-GS/VS 2004, 285
-GS/VS 2005, 137
-
-Inkrafftreten
-1.1.1998
-1.1.2000
-13.10.2000
-1.1.2001
-24.8.2001
-1.1.2004
-1.1.2005
-1.1.2005
+26
 
 172.410
-- 21 9
 
-Änderung vom 29.06.2005
-10
-Änderung vom 24.08.2005
-11
-Änderung vom 6.09.2006
-12
+Änderungstabelle - Nach Beschluss
+Beschluss
+10.07.1997
 
-1.7.2005
+Inkrafttreten
+01.01.1998
 
-GS/VS 2005, 177
-GS/VS 2005, 187
-Abl. Nr. 49/2006
+Element
+Erlass
 
-1.8.2005
-1.1.2005
-1.1.2007;
-1.1.2008
-1.1.2007;
-1.1.2008
-1.5.2008
-1.7.2008
-1.1.2011
-1.7.2011;
-1.1.2012 (Art.
-36 Abs. 1)
+Änderung
+Erstfassung
 
-Änderung vom 24.01.2007
+09.07.1999
 
-Abl. Nr. 6/2007
+01.01.2000
 
-Änderung vom 29.01.2008
-Änderung vom 23.04.2008
-15
-Änderung vom 22.12.2010
-16
-Änderung vom 22.06.2011
+Art. 27 Abs. 2
 
-Abl. Nr. 17/2008
-Abl. Nr. 26/2008
-Abl. Nr. 52/2010
-Abl. Nr. 26/2011
+geändert
 
-13
-14
+27.09.2000
+27.09.2000
+27.09.2000
+27.09.2000
+27.09.2000
+27.09.2000
+27.09.2000
+17.01.2001
+17.01.2001
+17.01.2001
+17.01.2001
+17.01.2001
+17.01.2001
+17.01.2001
+27.06.2001
+15.10.2003
+15.10.2003
+21.01.2004
+21.01.2004
+22.12.2004
+29.06.2005
+29.06.2005
+29.06.2005
+29.06.2005
+29.06.2005
+29.06.2005
+29.06.2005
+24.08.2005
+24.08.2005
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
 
-Powered by TCPDF (www.tcpdf.org)
+13.10.2000
+13.10.2000
+13.10.2000
+13.10.2000
+13.10.2000
+13.10.2000
+13.10.2000
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+24.08.2001
+01.01.2005
+01.01.2005
+01.01.2004
+01.01.2004
+01.01.2005
+01.07.2005
+01.07.2005
+01.07.2005
+01.07.2005
+01.07.2005
+01.07.2005
+01.08.2005
+01.01.2005
+01.01.2005
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
 
-GS/VS 2005, 156
+Art. 38 Abs. 1
+Art. 38 Abs. 2
+Art. 38 Abs. 3
+Art. 38 Abs. 4
+Art. 38 Abs. 5
+Art. 38 Abs. 6
+Art. 38a
+Art. 29
+Art. 29 Abs. 1
+Art. 29 Abs. 1, b)
+Art. 29 Abs. 1, c)
+Art. 29 Abs. 2
+Art. 29a
+Art. 29b
+Art. 27 Abs. 2
+Art. 29 Abs. 1, a)
+Art. 29 Abs. 1, b)
+Art. 23
+Art. 24
+Art. 27 Abs. 2
+Art. 25 Abs. 3
+Art. 25 Abs. 5
+Art. 25 Abs. 6
+Art. 25a
+Art. 25b
+Art. 36 Abs. 6
+Art. 41 Abs. 1
+Titel 7
+Art. 42
+Art. 5 Abs. 1
+Art. 5a
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 8 Abs. 3
+Art. 8 Abs. 3, d)
+Art. 8 Abs. 3, e)
+Art. 8 Abs. 7
+Art. 9 Abs. 1
+Art. 11
+Art. 11 Abs. 3
+Art. 12 Abs. 1
+Art. 12 Abs. 1, a)
+Art. 12 Abs. 1, b)
+Art. 12 Abs. 1, c)
+Art. 12 Abs. 1, d)
+Art. 12 Abs. 1, e)
+Art. 12 Abs. 2
+
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+Titel geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+
+Quelle Publikation
+RO/AGS 1997 f 166 | d
+166
+RO/AGS 1999 f 145 | d
+145
+BO/Abl. 41/2000
+BO/Abl. 41/2000
+BO/Abl. 41/2000
+BO/Abl. 41/2000
+BO/Abl. 41/2000
+BO/Abl. 41/2000
+BO/Abl. 41/2000
+BO/Abl. 5/2001
+BO/Abl. 5/2001
+BO/Abl. 5/2001
+BO/Abl. 5/2001
+BO/Abl. 5/2001
+BO/Abl. 5/2001
+BO/Abl. 5/2001
+BO/Abl. 34/2001
+BO/Abl. 49/2004
+BO/Abl. 49/2004
+BO/Abl. 5/2004
+BO/Abl. 5/2004
+BO/Abl. 3/2005
+BO/Abl. 28/2005
+BO/Abl. 28/2005
+BO/Abl. 28/2005
+BO/Abl. 28/2005
+BO/Abl. 28/2005
+BO/Abl. 28/2005
+BO/Abl. 30/2005
+BO/Abl. 44/2005
+BO/Abl. 44/2005
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+
+27
+
+172.410
+Beschluss
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+
+Inkrafttreten
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2008
+01.01.2008
+
+06.09.2006
+
+01.01.2008
+
+06.09.2006
+
+01.01.2008
+
+06.09.2006
+
+01.01.2008
+
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+24.01.2007
+24.01.2007
+24.01.2007
+24.01.2007
+24.01.2007
+24.01.2007
+24.01.2007
+24.01.2007
+24.01.2007
+24.01.2007
+24.01.2007
+24.01.2007
+24.01.2007
+24.01.2007
+24.01.2007
+24.01.2007
+24.01.2007
+24.01.2007
+29.01.2008
+29.01.2008
+23.04.2008
+23.04.2008
+23.04.2008
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2007
+01.01.2007
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2008
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.05.2008
+01.05.2008
+01.07.2008
+01.07.2008
+01.07.2008
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+
+28
+
+Element
+Art. 13
+Art. 14
+Art. 15 Abs. 2
+Art. 15 Abs. 3
+Art. 15a
+Art. 16 Abs. 1
+Art. 16 Abs. 1,
+Tabelle, "A+"
+Art. 16 Abs. 1,
+Tabelle, "A"
+Art. 16 Abs. 1,
+Tabelle, "B"
+Art. 16 Abs. 1,
+Tabelle, "C"
+Art. 16 Abs. 2
+Art. 16 Abs. 3
+Art. 16 Abs. 6
+Art. 17 Abs. 1
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Art. 19
+Art. 20 Abs. 1
+Art. 22 Abs. 1
+Titel 5.1
+Art. 23
+Art. 24
+Art. 43 Abs. 4
+Art. 28 Abs. 1
+Art. 28 Abs. 2
+Art. 28 Abs. 3
+Art. 28 Abs. 4
+Art. 28 Abs. 5
+Art. 36 Abs. 4
+Art. 36 Abs. 5
+Art. 36 Abs. 6
+Art. 36 Abs. 7
+Art. 36 Abs. 8
+Art. 37 Abs. 1
+Art. 37 Abs. 2
+Art. 37 Abs. 4
+Art. 37a
+Art. 38a Abs. 1
+Art. 39 Abs. 1
+Art. 39 Abs. 2
+Art. 39 Abs. 3
+Art. 25 Abs. 6
+Art. 25 Abs. 7
+Art. 29b Abs. 1
+Art. 29b Abs. 3
+Art. 29b Abs. 4
+Art. 29 Abs. 1
+Art. 29 Abs. 1, a)
+Art. 29 Abs. 2
+Art. 29 Abs. 2, a)
+Art. 29 Abs. 2, b)
+Art. 29 Abs. 3
+
+Änderung
+totalrevidiert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+umbenannt
+
+Quelle Publikation
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+
+umbenannt
+
+BO/Abl. 49/2006
+
+umbenannt
+
+BO/Abl. 49/2006
+
+umbenannt
+
+BO/Abl. 49/2006
+
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+totalrevidiert
+geändert
+geändert
+geändert
+wieder in Kraft
+wieder in Kraft
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 6/2007
+BO/Abl. 6/2007
+BO/Abl. 6/2007
+BO/Abl. 6/2007
+BO/Abl. 6/2007
+BO/Abl. 6/2007
+BO/Abl. 6/2007
+BO/Abl. 6/2007
+BO/Abl. 6/2007
+BO/Abl. 6/2007
+BO/Abl. 6/2007
+BO/Abl. 6/2007
+BO/Abl. 6/2007
+BO/Abl. 6/2007
+BO/Abl. 6/2007
+BO/Abl. 6/2007
+BO/Abl. 6/2007
+BO/Abl. 6/2007
+BO/Abl. 17/2008
+BO/Abl. 17/2008
+BO/Abl. 26/2008
+BO/Abl. 26/2008
+BO/Abl. 26/2008
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+
+172.410
+Beschluss
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+
+Inkrafttreten
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+
+Element
+Art. 29 Abs. 3, a)
+Art. 29 Abs. 3, b)
+Art. 29 Abs. 4
+Art. 29 Abs. 5
+Art. 29b Abs. 5
+Erlasstitel
+Art. 1 Abs. 1
+Art. 4
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 4 Abs. 4
+Art. 5a
+Art. 6 Abs. 1
+Art. 7 Abs. 1
+Art. 7 Abs. 2, b)
+Art. 7 Abs. 2, c)
+Art. 7 Abs. 2, d)
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 8 Abs. 3
+Art. 8 Abs. 3, a)
+Art. 8 Abs. 3, b)
+Art. 8 Abs. 3, c)
+Art. 8 Abs. 3, d)
+Art. 8 Abs. 3, e)
+Art. 8 Abs. 4
+Art. 8 Abs. 5
+Art. 8 Abs. 6
+Art. 8 Abs. 7
+Art. 9 Abs. 1
+Art. 11 Abs. 2
+Art. 15 Abs. 1
+Art. 15 Abs. 1, c)
+Art. 15 Abs. 3
+Art. 15a Abs. 1
+Art. 15a Abs. 2
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 21
+Art. 22 Abs. 1
+Art. 23 Abs. 1
+Art. 24 Abs. 2
+Art. 24 Abs. 3
+Art. 24 Abs. 5
+Art. 24 Abs. 6
+Art. 25 Abs. 3
+Art. 25 Abs. 6
+Art. 25 Abs. 7
+Art. 25a Abs. 2
+Art. 25b
+Art. 25c
+Art. 25d
+Art. 25e
+Art. 25f
+Art. 26 Abs. 1
+Art. 26 Abs. 2
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+eingefügt
+eingefügt
+eingefügt
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+totalrevidiert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+
+Quelle Publikation
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+
+29
+
+172.410
+Beschluss
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+
+Inkrafttreten
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2012
+01.01.2012
+
+22.06.2011
+
+01.01.2012
+
+22.06.2011
+
+01.01.2012
+
+22.06.2011
+
+01.01.2012
+
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+
+30
+
+Element
+Art. 27 Abs. 1
+Art. 27 Abs. 2
+Art. 28 Abs. 3
+Art. 28 Abs. 4
+Art. 28 Abs. 5
+Art. 28 Abs. 6
+Art. 28 Abs. 7
+Art. 31 Abs. 1
+Art. 31 Abs. 2
+Art. 31 Abs. 3
+Art. 31 Abs. 4
+Art. 32
+Art. 32a
+Art. 32c
+Art. 33
+Art. 33a
+Art. 33b
+Art. 34 Abs. 1
+Art. 35
+Art. 35 Abs. 1
+Art. 35 Abs. 2, b)
+Art. 35 Abs. 2, d)
+Titel 7
+Art. 36 Abs. 1
+Art. 36 Abs. 1,
+Tabelle, "bis zum
+44. Altersjahr"
+Art. 36 Abs. 1,
+Tabelle, "vom 45.
+bis zum 49.
+Altersjahr"
+Art. 36 Abs. 1,
+Tabelle, "ab dem
+50. Altersjahr"
+Art. 36 Abs. 1,
+Tabelle, "ab dem
+55. oder 57.
+Altersjahr (5 Jahre
+vor der
+statutarischen
+Pensionierung)"
+Art. 36 Abs. 2
+Art. 36 Abs. 3
+Art. 36 Abs. 5
+Art. 36 Abs. 6
+Art. 36 Abs. 7
+Art. 36 Abs. 8
+Art. 36a
+Art. 36b
+Art. 37 Abs. 1
+Art. 37 Abs. 2
+Art. 37 Abs. 4
+Art. 37 Abs. 5
+Art. 37a Abs. 1
+Art. 37a Abs. 2
+Art. 38 Abs. 1
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+totalrevidiert
+eingefügt
+eingefügt
+totalrevidiert
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+Quelle Publikation
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+
+eingefügt
+
+BO/Abl. 26/2011
+
+eingefügt
+
+BO/Abl. 26/2011
+
+eingefügt
+
+BO/Abl. 26/2011
+
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+
+172.410
+Beschluss
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+
+Inkrafttreten
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+
+Element
+Art. 38 Abs. 5
+Art. 38a
+Art. 39 Abs. 1
+Art. 39 Abs. 1, a)
+Art. 39 Abs. 1, b)
+Art. 39 Abs. 1, c)
+Art. 39 Abs. 2
+Art. 39 Abs. 3
+Art. 40
+Art. 41 Abs. 1
+Art. 41 Abs. 2
+Art. 41 Abs. 3
+Art. 41 Abs. 4
+Art. 41 Abs. 5
+Art. 41a
+Art. 42 Abs. 1
+Art. 42 Abs. 2
+Art. 42 Abs. 3
+Art. 42a
+Art. 42b
+Art. 42c
+
+Änderung
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+totalrevidiert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+
+Quelle Publikation
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+
+31
+
+172.410
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+
+Beschluss
+10.07.1997
+
+Inkrafttreten
+01.01.1998
+
+Änderung
+Erstfassung
+
+Erlasstitel
+Art. 1 Abs. 1
+Art. 4
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 4 Abs. 4
+Art. 5 Abs. 1
+Art. 5a
+Art. 5a
+Art. 6 Abs. 1
+Art. 7 Abs. 1
+Art. 7 Abs. 2, b)
+Art. 7 Abs. 2, c)
+Art. 7 Abs. 2, d)
+Art. 8 Abs. 1
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 8 Abs. 2
+Art. 8 Abs. 3
+Art. 8 Abs. 3
+Art. 8 Abs. 3, a)
+Art. 8 Abs. 3, b)
+Art. 8 Abs. 3, c)
+Art. 8 Abs. 3, d)
+Art. 8 Abs. 3, d)
+Art. 8 Abs. 3, e)
+Art. 8 Abs. 3, e)
+Art. 8 Abs. 4
+Art. 8 Abs. 5
+Art. 8 Abs. 6
+Art. 8 Abs. 7
+Art. 8 Abs. 7
+Art. 9 Abs. 1
+Art. 9 Abs. 1
+Art. 11
+Art. 11 Abs. 2
+Art. 11 Abs. 3
+Art. 12 Abs. 1
+Art. 12 Abs. 1, a)
+Art. 12 Abs. 1, b)
+Art. 12 Abs. 1, c)
+Art. 12 Abs. 1, d)
+Art. 12 Abs. 1, e)
+Art. 12 Abs. 2
+Art. 13
+Art. 14
+Art. 15 Abs. 1
+Art. 15 Abs. 1, c)
+Art. 15 Abs. 2
+
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+06.09.2006
+06.09.2006
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+06.09.2006
+22.06.2011
+06.09.2006
+22.06.2011
+06.09.2006
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+06.09.2006
+22.06.2011
+06.09.2006
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+06.09.2006
+22.06.2011
+06.09.2006
+22.06.2011
+06.09.2006
+22.06.2011
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+22.06.2011
+22.06.2011
+06.09.2006
+
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2007
+01.01.2007
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2007
+01.07.2011
+01.01.2007
+01.07.2011
+01.01.2007
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2007
+01.07.2011
+01.01.2007
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2007
+01.07.2011
+01.01.2007
+01.07.2011
+01.01.2007
+01.07.2011
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.07.2011
+01.07.2011
+01.01.2007
+
+geändert
+geändert
+Titel geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+totalrevidiert
+aufgehoben
+geändert
+geändert
+eingefügt
+
+32
+
+Quelle Publikation
+RO/AGS 1997 f 166 | d
+166
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 49/2006
+BO/Abl. 26/2011
+BO/Abl. 49/2006
+BO/Abl. 26/2011
+BO/Abl. 49/2006
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 49/2006
+BO/Abl. 26/2011
+BO/Abl. 49/2006
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 49/2006
+BO/Abl. 26/2011
+BO/Abl. 49/2006
+BO/Abl. 26/2011
+BO/Abl. 49/2006
+BO/Abl. 26/2011
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 49/2006
+
+172.410
+Element
+Art. 15 Abs. 3
+Art. 15 Abs. 3
+Art. 15a
+Art. 15a Abs. 1
+Art. 15a Abs. 2
+Art. 16 Abs. 1
+Art. 16 Abs. 1,
+Tabelle, "A+"
+Art. 16 Abs. 1,
+Tabelle, "A"
+Art. 16 Abs. 1,
+Tabelle, "B"
+Art. 16 Abs. 1,
+Tabelle, "C"
+Art. 16 Abs. 2
+Art. 16 Abs. 3
+Art. 16 Abs. 6
+Art. 17 Abs. 1
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 19
+Art. 20 Abs. 1
+Art. 21
+Art. 22 Abs. 1
+Art. 22 Abs. 1
+Titel 5.1
+Art. 23
+Art. 23
+Art. 23 Abs. 1
+Art. 24
+Art. 24
+Art. 24 Abs. 2
+Art. 24 Abs. 3
+Art. 24 Abs. 5
+Art. 24 Abs. 6
+Art. 25 Abs. 3
+Art. 25 Abs. 3
+Art. 25 Abs. 5
+Art. 25 Abs. 6
+Art. 25 Abs. 6
+Art. 25 Abs. 6
+Art. 25 Abs. 7
+Art. 25 Abs. 7
+Art. 25a
+Art. 25a Abs. 2
+Art. 25b
+Art. 25b
+Art. 25c
+Art. 25d
+Art. 25e
+Art. 25f
+Art. 26 Abs. 1
+Art. 26 Abs. 2
+Art. 27 Abs. 1
+
+Beschluss
+06.09.2006
+22.06.2011
+06.09.2006
+22.06.2011
+22.06.2011
+06.09.2006
+06.09.2006
+
+Inkrafttreten
+01.01.2007
+01.07.2011
+01.01.2007
+01.07.2011
+01.07.2011
+01.01.2008
+01.01.2008
+
+Änderung
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+umbenannt
+
+Quelle Publikation
+BO/Abl. 49/2006
+BO/Abl. 26/2011
+BO/Abl. 49/2006
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+
+06.09.2006
+
+01.01.2008
+
+umbenannt
+
+BO/Abl. 49/2006
+
+06.09.2006
+
+01.01.2008
+
+umbenannt
+
+BO/Abl. 49/2006
+
+06.09.2006
+
+01.01.2008
+
+umbenannt
+
+BO/Abl. 49/2006
+
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+06.09.2006
+22.06.2011
+22.06.2011
+06.09.2006
+06.09.2006
+22.06.2011
+06.09.2006
+22.06.2011
+06.09.2006
+21.01.2004
+06.09.2006
+22.06.2011
+21.01.2004
+06.09.2006
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+29.06.2005
+22.06.2011
+29.06.2005
+29.06.2005
+29.01.2008
+22.06.2011
+29.01.2008
+22.06.2011
+29.06.2005
+22.06.2011
+29.06.2005
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.07.2011
+01.07.2011
+01.01.2008
+01.01.2007
+01.07.2011
+01.01.2007
+01.07.2011
+01.01.2008
+01.01.2004
+01.01.2008
+01.07.2011
+01.01.2004
+01.01.2008
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2005
+01.07.2011
+01.07.2005
+01.07.2005
+01.05.2008
+01.07.2011
+01.05.2008
+01.07.2011
+01.07.2005
+01.07.2011
+01.07.2005
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+totalrevidiert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+wieder in Kraft
+geändert
+aufgehoben
+wieder in Kraft
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+totalrevidiert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 49/2006
+BO/Abl. 49/2006
+BO/Abl. 26/2011
+BO/Abl. 49/2006
+BO/Abl. 26/2011
+BO/Abl. 49/2006
+BO/Abl. 5/2004
+BO/Abl. 49/2006
+BO/Abl. 26/2011
+BO/Abl. 5/2004
+BO/Abl. 49/2006
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 28/2005
+BO/Abl. 26/2011
+BO/Abl. 28/2005
+BO/Abl. 28/2005
+BO/Abl. 17/2008
+BO/Abl. 26/2011
+BO/Abl. 17/2008
+BO/Abl. 26/2011
+BO/Abl. 28/2005
+BO/Abl. 26/2011
+BO/Abl. 28/2005
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+
+33
+
+172.410
+Element
+Art. 27 Abs. 2
+
+Beschluss
+09.07.1999
+
+Inkrafttreten
+01.01.2000
+
+Änderung
+geändert
+
+Art. 27 Abs. 2
+Art. 27 Abs. 2
+Art. 27 Abs. 2
+Art. 28 Abs. 1
+Art. 28 Abs. 2
+Art. 28 Abs. 3
+Art. 28 Abs. 3
+Art. 28 Abs. 4
+Art. 28 Abs. 4
+Art. 28 Abs. 5
+Art. 28 Abs. 5
+Art. 28 Abs. 6
+Art. 28 Abs. 7
+Art. 29
+Art. 29 Abs. 1
+Art. 29 Abs. 1
+Art. 29 Abs. 1, a)
+Art. 29 Abs. 1, a)
+Art. 29 Abs. 1, b)
+Art. 29 Abs. 1, b)
+Art. 29 Abs. 1, c)
+Art. 29 Abs. 2
+Art. 29 Abs. 2
+Art. 29 Abs. 2, a)
+Art. 29 Abs. 2, b)
+Art. 29 Abs. 3
+Art. 29 Abs. 3, a)
+Art. 29 Abs. 3, b)
+Art. 29 Abs. 4
+Art. 29 Abs. 5
+Art. 29a
+Art. 29b
+Art. 29b Abs. 1
+Art. 29b Abs. 3
+Art. 29b Abs. 4
+Art. 29b Abs. 5
+Art. 31 Abs. 1
+Art. 31 Abs. 2
+Art. 31 Abs. 3
+Art. 31 Abs. 4
+Art. 32
+Art. 32a
+Art. 32c
+Art. 33
+Art. 33a
+Art. 33b
+Art. 34 Abs. 1
+Art. 35
+Art. 35 Abs. 1
+Art. 35 Abs. 2, b)
+Art. 35 Abs. 2, d)
+Titel 7
+Titel 7
+Art. 36 Abs. 1
+
+27.06.2001
+22.12.2004
+22.06.2011
+24.01.2007
+24.01.2007
+24.01.2007
+22.06.2011
+24.01.2007
+22.06.2011
+24.01.2007
+22.06.2011
+22.06.2011
+22.06.2011
+17.01.2001
+17.01.2001
+22.12.2010
+15.10.2003
+22.12.2010
+17.01.2001
+15.10.2003
+17.01.2001
+17.01.2001
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+22.12.2010
+17.01.2001
+17.01.2001
+23.04.2008
+23.04.2008
+23.04.2008
+22.12.2010
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+24.08.2005
+22.06.2011
+22.06.2011
+
+24.08.2001
+01.01.2005
+01.07.2011
+01.01.2007
+01.01.2007
+01.01.2007
+01.07.2011
+01.01.2007
+01.07.2011
+01.01.2007
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2001
+01.01.2001
+01.01.2011
+01.01.2005
+01.01.2011
+01.01.2001
+01.01.2005
+01.01.2001
+01.01.2001
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2001
+01.01.2001
+01.07.2008
+01.07.2008
+01.07.2008
+01.01.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2005
+01.07.2011
+01.01.2012
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+totalrevidiert
+eingefügt
+eingefügt
+totalrevidiert
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+34
+
+Quelle Publikation
+RO/AGS 1999 f 145 | d
+145
+BO/Abl. 34/2001
+BO/Abl. 3/2005
+BO/Abl. 26/2011
+BO/Abl. 6/2007
+BO/Abl. 6/2007
+BO/Abl. 6/2007
+BO/Abl. 26/2011
+BO/Abl. 6/2007
+BO/Abl. 26/2011
+BO/Abl. 6/2007
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 5/2001
+BO/Abl. 5/2001
+BO/Abl. 52/2010
+BO/Abl. 49/2004
+BO/Abl. 52/2010
+BO/Abl. 5/2001
+BO/Abl. 49/2004
+BO/Abl. 5/2001
+BO/Abl. 5/2001
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 5/2001
+BO/Abl. 5/2001
+BO/Abl. 26/2008
+BO/Abl. 26/2008
+BO/Abl. 26/2008
+BO/Abl. 52/2010
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 44/2005
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+
+172.410
+Element
+Art. 36 Abs. 1,
+Tabelle, "bis zum
+44. Altersjahr"
+Art. 36 Abs. 1,
+Tabelle, "vom 45.
+bis zum 49.
+Altersjahr"
+Art. 36 Abs. 1,
+Tabelle, "ab dem
+50. Altersjahr"
+Art. 36 Abs. 1,
+Tabelle, "ab dem
+55. oder 57.
+Altersjahr (5 Jahre
+vor der
+statutarischen
+Pensionierung)"
+Art. 36 Abs. 2
+Art. 36 Abs. 3
+Art. 36 Abs. 4
+Art. 36 Abs. 5
+Art. 36 Abs. 5
+Art. 36 Abs. 6
+Art. 36 Abs. 6
+Art. 36 Abs. 6
+Art. 36 Abs. 7
+Art. 36 Abs. 7
+Art. 36 Abs. 8
+Art. 36 Abs. 8
+Art. 36a
+Art. 36b
+Art. 37 Abs. 1
+Art. 37 Abs. 1
+Art. 37 Abs. 2
+Art. 37 Abs. 2
+Art. 37 Abs. 4
+Art. 37 Abs. 4
+Art. 37 Abs. 5
+Art. 37a
+Art. 37a Abs. 1
+Art. 37a Abs. 2
+Art. 38 Abs. 1
+Art. 38 Abs. 1
+Art. 38 Abs. 2
+Art. 38 Abs. 3
+Art. 38 Abs. 4
+Art. 38 Abs. 5
+Art. 38 Abs. 5
+Art. 38 Abs. 6
+Art. 38a
+Art. 38a
+Art. 38a Abs. 1
+Art. 39 Abs. 1
+Art. 39 Abs. 1
+Art. 39 Abs. 1, a)
+Art. 39 Abs. 1, b)
+
+Beschluss
+22.06.2011
+
+Inkrafttreten
+01.01.2012
+
+Änderung
+eingefügt
+
+Quelle Publikation
+BO/Abl. 26/2011
+
+22.06.2011
+
+01.01.2012
+
+eingefügt
+
+BO/Abl. 26/2011
+
+22.06.2011
+
+01.01.2012
+
+eingefügt
+
+BO/Abl. 26/2011
+
+22.06.2011
+
+01.01.2012
+
+eingefügt
+
+BO/Abl. 26/2011
+
+22.06.2011
+22.06.2011
+24.01.2007
+24.01.2007
+22.06.2011
+29.06.2005
+24.01.2007
+22.06.2011
+24.01.2007
+22.06.2011
+24.01.2007
+22.06.2011
+22.06.2011
+22.06.2011
+24.01.2007
+22.06.2011
+24.01.2007
+22.06.2011
+24.01.2007
+22.06.2011
+22.06.2011
+24.01.2007
+22.06.2011
+22.06.2011
+27.09.2000
+22.06.2011
+27.09.2000
+27.09.2000
+27.09.2000
+27.09.2000
+22.06.2011
+27.09.2000
+27.09.2000
+22.06.2011
+24.01.2007
+24.01.2007
+22.06.2011
+22.06.2011
+22.06.2011
+
+01.07.2011
+01.07.2011
+01.01.2008
+01.01.2007
+01.07.2011
+01.07.2005
+01.01.2007
+01.07.2011
+01.01.2007
+01.07.2011
+01.01.2007
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2007
+01.07.2011
+01.01.2007
+01.07.2011
+01.01.2007
+01.07.2011
+01.07.2011
+01.01.2007
+01.07.2011
+01.07.2011
+13.10.2000
+01.07.2011
+13.10.2000
+13.10.2000
+13.10.2000
+13.10.2000
+01.07.2011
+13.10.2000
+13.10.2000
+01.07.2011
+01.01.2007
+01.01.2007
+01.07.2011
+01.07.2011
+01.07.2011
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 6/2007
+BO/Abl. 6/2007
+BO/Abl. 26/2011
+BO/Abl. 28/2005
+BO/Abl. 6/2007
+BO/Abl. 26/2011
+BO/Abl. 6/2007
+BO/Abl. 26/2011
+BO/Abl. 6/2007
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 6/2007
+BO/Abl. 26/2011
+BO/Abl. 6/2007
+BO/Abl. 26/2011
+BO/Abl. 6/2007
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 6/2007
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 41/2000
+BO/Abl. 26/2011
+BO/Abl. 41/2000
+BO/Abl. 41/2000
+BO/Abl. 41/2000
+BO/Abl. 41/2000
+BO/Abl. 26/2011
+BO/Abl. 41/2000
+BO/Abl. 41/2000
+BO/Abl. 26/2011
+BO/Abl. 6/2007
+BO/Abl. 6/2007
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+
+35
+
+172.410
+Element
+Art. 39 Abs. 1, c)
+Art. 39 Abs. 2
+Art. 39 Abs. 2
+Art. 39 Abs. 3
+Art. 39 Abs. 3
+Art. 40
+Art. 41 Abs. 1
+Art. 41 Abs. 1
+Art. 41 Abs. 2
+Art. 41 Abs. 3
+Art. 41 Abs. 4
+Art. 41 Abs. 5
+Art. 41a
+Art. 42
+Art. 42 Abs. 1
+Art. 42 Abs. 2
+Art. 42 Abs. 3
+Art. 42a
+Art. 42b
+Art. 42c
+Art. 43 Abs. 4
+
+36
+
+Beschluss
+22.06.2011
+24.01.2007
+22.06.2011
+24.01.2007
+22.06.2011
+22.06.2011
+29.06.2005
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+24.08.2005
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+06.09.2006
+
+Inkrafttreten
+01.07.2011
+01.01.2007
+01.07.2011
+01.01.2007
+01.07.2011
+01.07.2011
+01.08.2005
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2005
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2008
+
+Änderung
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+totalrevidiert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+totalrevidiert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+
+Quelle Publikation
+BO/Abl. 26/2011
+BO/Abl. 6/2007
+BO/Abl. 26/2011
+BO/Abl. 6/2007
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 30/2005
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 44/2005
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 49/2006
