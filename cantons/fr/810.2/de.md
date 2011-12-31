@@ -3,446 +3,367 @@ jurisdiction: "FR"
 number: "810.2"
 title: "Gesetz über die Abfallbewirtschaftung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/23763/de"
+version: "2012-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.2/versions/5442/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5375"
-format: "pdf"
+format: "lexwork"
 ---
 
 810.2
-Gesetz
-vom 13. November 1996
 
-über die Abfallbewirtschaftung (ABG)
+Gesetz über die Abfallbewirtschaftung
+
+(ABG)
+
+vom 13.11.1996 (Fassung in Kraft getreten am 01.01.2012)
 
 Der Grosse Rat des Kantons Freiburg
-gestützt auf das Bundesgesetz vom 7. Oktober 1983 über den
-Umweltschutz (USG);
-gestützt auf das Bundesgesetz vom 24. Januar 1991 über den Schutz der
-Gewässer (GSchG);
-gestützt auf die technische Verordnung über Abfälle (TVA) vom 10.
-Dezember 1990;
-gestützt auf die Verordnung vom 12. November 1986 über den Verkehr
-mit Sonderabfällen (VVS);
+
+gestützt auf das Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz (USG);
+
+gestützt auf das Bundesgesetz vom 24. Januar 1991 über den Schutz der Gewässer (GSchG);
+
+gestützt auf die technische Verordnung über Abfälle (TVA) vom 10. Dezember 1990;
+
+gestützt auf die Verordnung vom 12. November 1986 über den Verkehr mit Sonderabfällen (VVS);
+
 gestützt auf die Luftreinhalte-Verordnung (LRV) vom 16. Dezember 1985;
+
 nach Einsicht in die Botschaft des Staatsrates vom 16. August 1995;
+
 auf Antrag dieser Behörde,
 
 beschliesst:
-1. KAPITEL
-Allgemeine Bestimmungen
-Art. 1
-Inhalt
-1
-Dieses
-Gesetz
-legt
-die
-Ausführungsbestimmungen
-zur
-Bundesgesetzgebung über die Abfallbewirtschaftung und die
-entsprechenden kantonalen Vorschriften fest.
-2 Die besonderen Bestimmungen über die Entsorgung von Tierkörpern und
-von Abfällen, die unter die Strahlenschutzgesetzgebung fallen, bleiben
-vorbehalten.
 
-1
+# 1 Allgemeine Bestimmungen
 
-Abfallbewirtschaftung – G
+###### Art. 1 Inhalt
 
-810.2
+<sup>1</sup> Dieses Gesetz legt die Ausführungsbestimmungen zur Bundesgesetzgebung über die Abfallbewirtschaftung und die entsprechenden kantonalen Vorschriften fest.
 
-Art. 2
-Begriffe
-1 Der Begriff des Abfalls und seiner verschiedenen Kategorien wird durch
-das Bundesrecht bestimmt. Das Ausführungsreglement kann bestimmte
-Kategorien näher bezeichnen.
-2 Die Abfallbewirtschaftung umfasst die Entsorgung und die Beschränkung
-der Erzeugung von Abfällen.
-3 Die Abfallentsorgung umfasst die Verwertung und die endgültige
-Lagerung sowie die vorausgehenden Phasen, wie das Sammeln, das
-Sortieren, die Beförderung, die Zwischenlagerung und die Behandlung.
-4 Die Behandlung der Abfälle umfasst jede physikalische, biologische oder
-chemische Veränderung dieser Abfälle.
-Art. 3
+<sup>2</sup> Die besonderen Bestimmungen über die Entsorgung von Tierkörpern und von Abfällen, die unter die Strahlenschutzgesetzgebung fallen, bleiben vorbehalten.
 
-Grundsätze
-a) Im allgemeinen
-1 Die Erzeugung von Abfällen ist soweit als möglich zu vermeiden.
-2 Die Abfälle, deren Erzeugung nicht vermieden werden kann, müssen
-soweit als möglich verwertet werden.
-3 Die brennbaren nicht verwerteten Abfälle müssen in entsprechenden
-Anlagen verbrannt werden. Die weiteren nicht verwerteten Abfälle müssen
-gegebenenfalls nach einer angemessenen Behandlung auf einer Deponie
-abgelagert werden.
-Art. 4
-b) Interkantonale Zusammenarbeit
-Die Abfallbewirtschaftung muss vorrangig auf interkantonaler Ebene
-entwickelt werden.
-Art. 5
+###### Art. 2 Begriffe
 
-Kantonale Abfallplanung
+<sup>1</sup> Der Begriff des Abfalls und seiner verschiedenen Kategorien wird durch das Bundesrecht bestimmt. Das Ausführungsreglement kann bestimmte Kategorien näher bezeichnen.
 
-1 Die kantonale Abfallplanung ist für die Behörden verbindlich.
-2 Das
+<sup>2</sup> Die Abfallbewirtschaftung umfasst die Entsorgung und die Beschränkung der Erzeugung von Abfällen.
 
-Ausführungsreglement legt das Verfahren zur Genehmigung und
-Änderung des Plans fest.
-Art. 6
-Berufliche Normen
-Das Ausführungsreglement kann die Anwendung beruflicher Normen zur
-Abfallbewirtschaftung vorschreiben.
+<sup>3</sup> Die Abfallentsorgung umfasst die Verwertung und die endgültige Lagerung sowie die vorausgehenden Phasen, wie das Sammeln, das Sortieren, die Beförderung, die Zwischenlagerung und die Behandlung.
 
-2
+<sup>4</sup> Die Behandlung der Abfälle umfasst jede physikalische, biologische oder chemische Veränderung dieser Abfälle.
 
-Abfallbewirtschaftung – G
+###### Art. 3 Grundsätze – Im allgemeinen
 
-810.2
+<sup>1</sup> Die Erzeugung von Abfällen ist soweit als möglich zu vermeiden.
 
-2. KAPITEL
-Behörden
-Art. 7
-Staatsrat
-1 Der Staatsrat schliesst die interkantonalen Vereinbarungen über die
-Abfallbewirtschaftung ab, soweit dies aus technischen oder
-wirtschaftlichen Gründen wünschbar ist.
-2 Er erlässt die Ausführungsbestimmungen zu diesem Gesetz und
-genehmigt die kantonale Abfallplanung.
-3 Er ernennt die Koordinationskommission für die Abfallbewirtschaftung
-und legt deren Organisation fest.
-4 Er ergreift geeignete Massnahmen, um die Erzeugung von Abfällen zu
-vermindern.
-Art. 8
-Direktion
-1 Die für den Umweltschutz zuständige Direktion 1) (die Direktion) ist das
-Ausführungsorgan dieses Gesetzes.
-2 Sie erfüllt alle Aufgaben im Rahmen der Abfallbewirtschaftung, die
-dieses Gesetz oder dessen Ausführungsbestimmungen nicht ausdrücklich
-einer anderen Behörde übertragen.
-3 Sie organisiert die Information und die Ausbildung sowie Tätigkeiten
-nach der kantonalen Abfallplanung.
-4 Sie verfügt zu diesem Zwecke über das Amt für Umwelt.
-1) Heute: Raumplanungs-, Umwelt- und Baudirektion.
+<sup>2</sup> Die Abfälle, deren Erzeugung nicht vermieden werden kann, müssen soweit als möglich verwertet werden.
 
-Art. 9
-Koordinationskommission für die Abfallbewirtschaftung
-1 Es wird eine Koordinationskommission (die Kommission) für die
-Bewirtschaftung der Abfälle eingesetzt.
-2 Der Staat, die Gemeinden, die Betreiber von Anlagen zur
-Abfallentsorgung und die an der Abfallbewirtschaftung interessierten
-Kreise müssen darin vertreten sein.
-Art. 10
+<sup>3</sup> Die brennbaren nicht verwerteten Abfälle müssen in entsprechenden Anlagen verbrannt werden. Die weiteren nicht verwerteten Abfälle müssen gegebenenfalls nach einer angemessenen Behandlung auf einer Deponie abgelagert werden.
 
-Gemeinden
+###### Art. 4 Grundsätze – Interkantonale Zusammenarbeit
 
-1 Damit die Gemeinden die Aufgaben, die ihnen aufgrund dieses Gesetzes
+<sup>1</sup> Die Abfallbewirtschaftung muss vorrangig auf interkantonaler Ebene entwickelt werden.
 
-zukommen, erfüllen können, arbeiten sie ein Reglement über die
-Abfallbewirtschaftung aus. Darin wird mindestens vorgesehen:
+###### Art. 5 Kantonale Abfallplanung
 
-3
+<sup>1</sup> Die kantonale Abfallplanung ist für die Behörden verbindlich.
 
-Abfallbewirtschaftung – G
+<sup>2</sup> Das Ausführungsreglement legt das Verfahren zur Genehmigung und Änderung des Plans fest.
 
-810.2
+###### Art. 6 Berufliche Normen
 
-a) das getrennte Sammeln von verwertbaren Abfällen und alle weiteren
-Massnahmen zur Verminderung der Abfälle;
-b) eine Gebühr, die mindestens 70 % der Kosten für die Entsorgung der
-Abfälle deckt;
-c) die Strafbestimmungen;
-d) das Bewilligungsverfahren für die Verbrennung von natürlichen
-Abfällen aus Wald, Feld und Garten im Freien.
-2 Die Gemeinden informieren die Bevölkerung regelmässig über den Inhalt
-ihres Reglements.
-3 Nötigenfalls arbeiten die Gemeinden bei der Erfüllung der Aufgaben
-zusammen, die sich aus diesem Gesetz ergeben.
-Art. 11
-Delegation
-Die öffentlichen Gemeinwesen können die Erfüllung der Aufgaben, die
-ihnen dieses Gesetz auferlegt, an Dritte übertragen.
-3. KAPITEL
-Abfallentsorgung
-1. Allgemeine Bestimmungen
-Art. 12
-Grundsätze
-1 Die Abfallentsorgung muss umweltverträglich erfolgen.
-2 Die Abfälle müssen in den dafür vorgesehenen Anlagen entsorgt werden.
-Art. 13
+<sup>1</sup> Das Ausführungsreglement kann die Anwendung beruflicher Normen zur Abfallbewirtschaftung vorschreiben.
 
-Entsorgungspflicht
-a) Pflichtige
-1 Die Gemeinden entsorgen die folgenden Abfälle:
-a) die Siedlungsabfälle;
-b) die Abfälle aus dem Strassenunterhalt der Gemeinden;
-c) die Abfälle aus den öffentlichen Abwasserreinigungsanlagen.
-2
-Sie entsorgen ferner die Abfälle von unbekannten oder
-zahlungsunfähigen Inhabern.
-3 Der Staat entsorgt die Abfälle aus dem kantonalen Strassenunterhalt.
-4 Die Entsorgung der übrigen Abfälle obliegt den Inhabern.
+# 2 Behörden
 
-4
+###### Art. 7 Staatsrat
 
-Abfallbewirtschaftung – G
+<sup>1</sup> Der Staatsrat schliesst die interkantonalen Vereinbarungen über die Abfallbewirtschaftung ab, soweit dies aus technischen oder wirtschaftlichen Gründen wünschbar ist.
 
-810.2
+<sup>2</sup> Er erlässt die Ausführungsbestimmungen zu diesem Gesetz und genehmigt die kantonale Abfallplanung.
 
-Art. 14
-b) Sammelstellen
-Die Gemeinden und der Staat bezeichnen die Sammelstellen der Abfälle,
-deren Entsorgung ihnen obliegt.
-Art. 15
-Bestimmungen über die besonderen Abfälle
-Das Ausführungsreglement kann Bestimmungen zur Entsorgung von
-besonderen Abfällen vorsehen, zum Beispiel für:
-a) sperrige Metallabfälle;
-b) Fahrzeuge;
-c) Schiffe;
-d) Reifen;
-e) Kühlschränke;
-f) Abfälle von elektronischen Apparaten;
-g) Spitalabfälle;
-h) Treibgut, das sich bei Rückhaltewerken ansammelt;
-i) kompostierbare Abfälle.
-Art. 16
-Bewilligungen für Sonderabfälle
-1 Unternehmen, die Transporte von Sonderabfälle durchführen, benötigen
-eine Transportbewilligung.
-2 Unternehmen, die Saugwagen betreiben, brauchen für diese Tätigkeit eine
-Bewilligung.
-2. Entsorgungsanlagen
-Art. 17
-Bewilligungen
-1
-Die
-durch
-das
-Ausführungsreglement
-bezeichneten
-Abfallentsorgungsanlagen benötigen eine Betriebsbewilligung.
-2 Die durch das Bundesrecht vorgesehenen Bewilligungen sind
-vorbehalten.
-Art. 18
-Enteignung
-Der Bau von Abfallentsorgungsanlagen gemäss der Abfallplanung wird im
-Sinne des Gesetzes über die Enteignung als von öffentlichem Interesse
-anerkannt.
+<sup>3</sup> …
 
-5
+<sup>4</sup> Er ergreift geeignete Massnahmen, um die Erzeugung von Abfällen zu vermindern.
 
-Abfallbewirtschaftung – G
+###### Art. 8 Direktion
 
-810.2
+<sup>1</sup> Die für den Umweltschutz zuständige Direktion[^1] (die Direktion) ist das Ausführungsorgan dieses Gesetzes.
 
-Art. 19
-Sanierung
-Die Direktion ordnet die Sanierung von Deponien und anderen durch
-Abfälle belasteten Standorten an, wenn diese Ursache von schädlichen
-oder lästigen Einwirkungen sind oder sein könnten.
-3. Einzugsgebiete
-Art. 20
-Begrenzung
-1 Das Einzugsgebiet von nicht verwerteten, brennbaren Abfällen umfasst
-das gesamte Kantonsgebiet; abweichende interkantonale Vereinbarungen
-nach Artikel 7 Abs. 1 bleiben vorbehalten.
-2 Die übrigen Abfälle müssen einer Abfallentsorgungsanlage zugeführt
-werden, die eine Betriebsbewilligung nach Artikel 17 hat.
-Art. 21
+<sup>2</sup> Sie erfüllt alle Aufgaben im Rahmen der Abfallbewirtschaftung, die dieses Gesetz oder dessen Ausführungsbestimmungen nicht ausdrücklich einer anderen Behörde übertragen.
 
-Kostenausgleich für die Beförderung nicht verwerteter
-Siedlungsabfälle
-1 Zur Verminderung entfernungsbedingter Ungleichheiten zwischen den
-einzelnen Gebieten werden die Beförderungskosten nicht verwerteter
-Siedlungsabfälle Gegenstand eines Ausgleichs sein.
-2 Das Ausführungsreglement regelt die Festsetzung, die Erhebung und die
-Neuverteilung des Beitrages näher. Es kann dem Betreiber der
-Entsorgungsanlage vorschreiben, einen Ausgleichsbeitrag für die Kosten
-zur Beförderung der Abfälle zu verlangen.
-4. KAPITEL
-Finanzierung
-Art. 22
-Verursacherprinzip
-Unter Vorbehalt des Bundesrechts hat der Inhaber für die Kosten der
-Abfallentsorgung aufzukommen.
-Art. 23
+<sup>3</sup> Sie organisiert die Information und die Ausbildung sowie Tätigkeiten nach der kantonalen Abfallplanung.
 
-Gemeindegebühren
-a) Siedlungsabfälle
-1 Die Gemeinde erhebt eine Gebühr, die mindestens 70 % der Kosten zur
-Entsorgung der Siedlungsabfälle deckt.
-2 Mindestens die Hälfte dieser Gebühr muss von der Menge der Abfälle
-abhängen; diese wird nach Volumen oder Gewicht berechnet.
+<sup>4</sup> Sie verfügt zu diesem Zwecke über das Amt für Umwelt.
 
-6
+###### Art. 9 …
 
-Abfallbewirtschaftung – G
+###### Art. 10 Gemeinden
 
-810.2
+<sup>1</sup> Damit die Gemeinden die Aufgaben, die ihnen aufgrund dieses Gesetzes zukommen, erfüllen können, arbeiten sie ein Reglement über die Abfallbewirtschaftung aus. Darin wird mindestens vorgesehen:
 
-Art. 24
-b) Besondere Abfälle
-Zur Deckung der Kosten für die Entsorgung von besonderen Abfällen kann
-das Gemeindereglement eine Gebühr vorsehen, die bei der Lieferung
-dieser Abfälle an eine Gemeindeanlage erhoben wird.
-Art. 25
+- a) das getrennte Sammeln von verwertbaren Abfällen und alle weiteren Massnahmen zur Verminderung der Abfälle;
+- b) eine Gebühr, die mindestens 70 % der Kosten für die Entsorgung der Abfälle deckt;
+- c) die Strafbestimmungen;
+- d) das Bewilligungsverfahren für die Verbrennung von natürlichen Abfällen aus Wald, Feld und Garten im Freien.
 
-Vorgezogene kantonale Gebühr zur Entsorgung von
-besonderen Abfällen
-1 Zur Deckung der Kosten für die Entsorgung von besonderen Abfällen
-kann der Staat eine vorgezogene Gebühr erheben.
-2 Der Betrag dieser Gebühr dient einzig dazu, die tatsächlichen
-Entsorgungskosten zu decken.
-Art. 26
-Verwaltungsgebühren
-1 Die Kantons- und Gemeindebehörden erheben Verwaltungsgebühren für
-die Bewilligungen, die Kontrollmassnahmen und die übrigen Leistungen
-nach diesem Gesetz und dessen Ausführungsbestimmungen.
-2 Der Tarif der kantonalen Verwaltungsgebühren wird vom Staatsrat
-festgelegt.
-Art. 27
-Sanierungskosten
-1 Die Kosten für die Sanierung von Deponien und anderen durch Abfälle
-belasteten Standorten müssen von den Verursachern getragen werden.
-2 Können die Verursacher nicht ermittelt werden oder sind sie
-zahlungsunfähig, so werden die Kosten, gegebenenfalls nach Abzug der
-Bundesbeiträge, vom Staat übernommen.
-Art. 28
-Abfallbewirtschaftungsfonds
-1
-Der Staat kann zu gegebener Zeit einen kantonalen
-Abfallbewirtschaftungsfonds errichten; dieser soll dazu dienen, die
-Sanierung von durch Abfälle belasteten Standorten zu finanzieren, sobald
-der entsprechende Kataster erstellt ist.
-2 Die Finanzierung und die Verwaltung des Fonds wird in der
-Spezialgesetzgebung geregelt.
-Art. 29
-Rückerstattung der Beiträge
-1 Wird die Anlage, für die der Beitrag gewährt wurde, zu einem anderen
-Zweck genutzt, so wird der Beitrag ganz oder teilweise zurückgefordert.
-2 Das gleiche gilt, wenn die Auflagen oder Bedingungen, zu denen der
-Beitrag gewährt wurde, nicht eingehalten werden oder wenn der
-7
+<sup>2</sup> Die Gemeinden informieren die Bevölkerung regelmässig über den Inhalt ihres Reglements.
 
-Abfallbewirtschaftung – G
+<sup>3</sup> Nötigenfalls arbeiten die Gemeinden bei der Erfüllung der Aufgaben zusammen, die sich aus diesem Gesetz ergeben.
 
-810.2
+###### Art. 11 Delegation
 
-Begünstigte die Verpflichtungen, die ihm aufgrund dieses Gesetzes
-obliegen, nicht erfüllt.
-Art. 30
-Darlehen und Bürgschaften
-1 Der Staatsrat kann für Massnahmen, die aufgrund dieses Gesetzes
-getroffen werden, Darlehen gewähren, Beteiligungen eingehen oder
-Bürgschaften leisten.
-2 Der Artikel 44 des Gesetzes vom 25. November 1994 über den
-Finanzhaushalt des Staates bleibt vorbehalten.
-5. KAPITEL
-Vollzug
-Art. 31
+<sup>1</sup> Die öffentlichen Gemeinwesen können die Erfüllung der Aufgaben, die ihnen dieses Gesetz auferlegt, an Dritte übertragen.
 
-Mit der Aufsicht beauftragte Personen
-a) Anlagen zur Abfallbewirtschaftung
-Die von der Direktion bezeichneten Personen haben freien Zugang zu allen
-Grundstücken, Bauten und Anlagen, die der Abfallbewirtschaftung dienen.
-Sie müssen sich über ihre Identität und ihre Ermächtigung ausweisen.
-Art. 32
-b) Unerlaubte Abfallentsorgung
-Die Direktion und die Gemeinden bezeichnen die Personen, die
-beauftragt sind, geeignete Massnahmen zur Identifizierung des Inhalts und
-des Inhabers der auf unerlaubte Weise entsorgten Abfälle zu treffen.
-2
-Diese Personen dürfen Informationen in dieser Sache nur
-bekanntmachen, wenn und soweit ein Verfahren es notwendig macht.
-1
+# 3 Abfallentsorgung
 
-Art. 33
-Rechtsmittel
-Die in Anwendung dieses Gesetzes getroffenen Entscheide sind nach dem
-Gesetz über die Verwaltungsrechtspflege mit Beschwerde anfechtbar.
-Art. 34
+## 3.1 Allgemeine Bestimmungen
 
-Ordnungsstrafen
-a) Fälle
-1 Der Betreiber und der Eigentümer einer Entsorgungsanlage, die nach
-Bundes- oder Kantonsrecht bewilligungspflichtig ist, werden straffällig,
-wenn sie gegen die Bestimmungen der Bewilligung verstossen.
-2 Der Betreiber einer Abfallentsorgungsanlage, dem ein Einzugsgebiet
-zugeteilt wurde, wird straffällig, wenn er:
-a) die Abfälle aus dem ihm zugeteilten Einzugsgebiet zurückweist;
-8
+###### Art. 12 Grundsätze
 
-Abfallbewirtschaftung – G
+<sup>1</sup> Die Abfallentsorgung muss umweltverträglich erfolgen.
 
-810.2
+<sup>2</sup> Die Abfälle müssen in den dafür vorgesehenen Anlagen entsorgt werden.
 
-b) den im Zusammenhang mit dem Ausgleichsbeitrag für die
-Beförderungskosten geltenden Bedingungen (Art. 21 Abs. 2)
-zuwiderhandelt.
-Art. 35
-b) Strafen und Zuständigkeit
-1 Folgende Ordnungsstrafen können verhängt werden:
-a) Busse bis zu 10 000 Franken;
-b) die Aufhebung oder der Widerruf der Betriebs- oder
-Transportbewilligung.
-2 Die Direktion ist die zuständige Behörde für die Verhängung von
-Ordnungsstrafen.
-Art. 36
+###### Art. 13 Entsorgungspflicht – Pflichtige
 
-Strafbestimmungen
+<sup>1</sup> Die Gemeinden entsorgen die folgenden Abfälle:
 
-1 Mit Busse wird bestraft, wer absichtlich oder fahrlässig:
+- a) die Siedlungsabfälle;
+- b) die Abfälle aus dem Strassenunterhalt der Gemeinden;
+- c) die Abfälle aus den öffentlichen Abwasserreinigungsanlagen.
 
-a) Abfälle ausserhalb der dafür vorgesehenen Anlagen entsorgt (Art. 12
-Abs. 2 und 20 Abs. 2);
-b) die aus einem Einzugsgebiet stammenden Abfälle nicht zur
-entsprechenden Anlage oder zu den entsprechenden Anlagen führt.
-2 Der Betreiber einer Anlage, der in Anwendung von Artikel 34 mit einer
-Ordnungsstrafe bestraft wurde, wird ebenfalls mit Busse bestraft.
-3…
-4 Zuwiderhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
-5 Die Strafbestimmungen des Bundes bleiben vorbehalten.
-6. KAPITEL
-Übergangs- und Schlussbestimmungen
-Art. 37
+<sup>2</sup> Sie entsorgen ferner die Abfälle von unbekannten oder zahlungsunfähigen Inhabern.
+
+<sup>3</sup> Der Staat entsorgt die Abfälle aus dem kantonalen Strassenunterhalt.
+
+<sup>4</sup> Die Entsorgung der übrigen Abfälle obliegt den Inhabern.
+
+###### Art. 14 Entsorgungspflicht – Sammelstellen
+
+<sup>1</sup> Die Gemeinden und der Staat bezeichnen die Sammelstellen der Abfälle, deren Entsorgung ihnen obliegt.
+
+###### Art. 15 Bestimmungen über die besonderen Abfälle
+
+<sup>1</sup> Das Ausführungsreglement kann Bestimmungen zur Entsorgung von besonderen Abfällen vorsehen, zum Beispiel für:
+
+- a) sperrige Metallabfälle;
+- b) Fahrzeuge;
+- c) Schiffe;
+- d) Reifen;
+- e) Kühlschränke;
+- f) Abfälle von elektronischen Apparaten;
+- g) Spitalabfälle;
+- h) Treibgut, das sich bei Rückhaltewerken ansammelt;
+- i) kompostierbare Abfälle.
+
+###### Art. 16 Bewilligungen für Sonderabfälle
+
+<sup>1</sup> Unternehmen, die Transporte von Sonderabfälle durchführen, benötigen eine Transportbewilligung.
+
+<sup>2</sup> Unternehmen, die Saugwagen betreiben, brauchen für diese Tätigkeit eine Bewilligung.
+
+## 3.2 Entsorgungsanlagen
+
+###### Art. 17 Bewilligungen
+
+<sup>1</sup> Die durch das Ausführungsreglement bezeichneten Abfallentsorgungsanlagen benötigen eine Betriebsbewilligung.
+
+<sup>2</sup> Die durch das Bundesrecht vorgesehenen Bewilligungen sind vorbehalten.
+
+###### Art. 18 Enteignung
+
+<sup>1</sup> Der Bau von Abfallentsorgungsanlagen gemäss der Abfallplanung wird im Sinne des Gesetzes über die Enteignung als von öffentlichem Interesse anerkannt.
+
+###### Art. 19 Sanierung
+
+<sup>1</sup> Die Sanierung der belasteten Standorte wird durch die Spezialgesetzgebung geregelt.
+
+## 3.3 Einzugsgebiete
+
+###### Art. 20 Begrenzung
+
+<sup>1</sup> Das Einzugsgebiet von nicht verwerteten, brennbaren Abfällen umfasst das gesamte Kantonsgebiet; abweichende interkantonale Vereinbarungen nach Artikel 7 Abs. 1 bleiben vorbehalten.
+
+<sup>2</sup> Die übrigen Abfälle müssen einer Abfallentsorgungsanlage zugeführt werden, die eine Betriebsbewilligung nach Artikel 17 hat.
+
+###### Art. 21 Kostenausgleich für die Beförderung nicht verwerteter Siedlungsabfälle
+
+<sup>1</sup> Zur Verminderung entfernungsbedingter Ungleichheiten zwischen den einzelnen Gebieten werden die Beförderungskosten nicht verwerteter Siedlungsabfälle Gegenstand eines Ausgleichs sein.
+
+<sup>2</sup> Das Ausführungsreglement regelt die Festsetzung, die Erhebung und die Neuverteilung des Beitrages näher. Es kann dem Betreiber der Entsorgungsanlage vorschreiben, einen Ausgleichsbeitrag für die Kosten zur Beförderung der Abfälle zu verlangen.
+
+# 4 Finanzierung
+
+###### Art. 22 Verursacherprinzip
+
+<sup>1</sup> Unter Vorbehalt des Bundesrechts hat der Inhaber für die Kosten der Abfallentsorgung aufzukommen.
+
+###### Art. 23 Gemeindegebühren – Siedlungsabfälle
+
+<sup>1</sup> Die Gemeinde erhebt eine Gebühr, die mindestens 70 % der Kosten zur Entsorgung der Siedlungsabfälle deckt.
+
+<sup>2</sup> Mindestens die Hälfte dieser Gebühr muss von der Menge der Abfälle abhängen; diese wird nach Volumen oder Gewicht berechnet.
+
+###### Art. 24 Gemeindegebühren – Besondere Abfälle
+
+<sup>1</sup> Zur Deckung der Kosten für die Entsorgung von besonderen Abfällen kann das Gemeindereglement eine Gebühr vorsehen, die bei der Lieferung dieser Abfälle an eine Gemeindeanlage erhoben wird.
+
+###### Art. 25 Vorgezogene kantonale Gebühr zur Entsorgung von besonderen Abfällen
+
+<sup>1</sup> Zur Deckung der Kosten für die Entsorgung von besonderen Abfällen kann der Staat eine vorgezogene Gebühr erheben.
+
+<sup>2</sup> Der Betrag dieser Gebühr dient einzig dazu, die tatsächlichen Entsorgungskosten zu decken.
+
+###### Art. 26 Verwaltungsgebühren
+
+<sup>1</sup> Die Kantons- und Gemeindebehörden erheben Verwaltungsgebühren für die Bewilligungen, die Kontrollmassnahmen und die übrigen Leistungen nach diesem Gesetz und dessen Ausführungsbestimmungen.
+
+<sup>2</sup> Der Tarif der kantonalen Verwaltungsgebühren wird vom Staatsrat festgelegt.
+
+###### Art. 27 …
+
+###### Art. 28 …
+
+###### Art. 29 Rückerstattung der Beiträge
+
+<sup>1</sup> Wird die Anlage, für die der Beitrag gewährt wurde, zu einem anderen Zweck genutzt, so wird der Beitrag ganz oder teilweise zurückgefordert.
+
+<sup>2</sup> Das gleiche gilt, wenn die Auflagen oder Bedingungen, zu denen der Beitrag gewährt wurde, nicht eingehalten werden oder wenn der Begünstigte die Verpflichtungen, die ihm aufgrund dieses Gesetzes obliegen, nicht erfüllt.
+
+###### Art. 30 Darlehen und Bürgschaften
+
+<sup>1</sup> Der Staatsrat kann für Massnahmen, die aufgrund dieses Gesetzes getroffen werden, Darlehen gewähren, Beteiligungen eingehen oder Bürgschaften leisten.
+
+<sup>2</sup> Der Artikel 44 des Gesetzes vom 25. November 1994 über den Finanzhaushalt des Staates bleibt vorbehalten.
+
+# 5 Vollzug
+
+###### Art. 31 Mit der Aufsicht beauftragte Personen – Anlagen zur Abfallbewirtschaftung
+
+<sup>1</sup> Die von der Direktion bezeichneten Personen haben freien Zugang zu allen Grundstücken, Bauten und Anlagen, die der Abfallbewirtschaftung dienen. Sie müssen sich über ihre Identität und ihre Ermächtigung ausweisen.
+
+###### Art. 32 Mit der Aufsicht beauftragte Personen – Unerlaubte Abfallentsorgung
+
+<sup>1</sup> Die Direktion und die Gemeinden bezeichnen die Personen, die beauftragt sind, geeignete Massnahmen zur Identifizierung des Inhalts und des Inhabers der auf unerlaubte Weise entsorgten Abfälle zu treffen.
+
+<sup>2</sup> Diese Personen dürfen Informationen in dieser Sache nur bekanntmachen, wenn und soweit ein Verfahren es notwendig macht.
+
+###### Art. 33 Rechtsmittel
+
+<sup>1</sup> Die in Anwendung dieses Gesetzes getroffenen Entscheide sind nach dem Gesetz über die Verwaltungsrechtspflege mit Beschwerde anfechtbar.
+
+###### Art. 34 Ordnungsstrafen – Fälle
+
+<sup>1</sup> Der Betreiber und der Eigentümer einer Entsorgungsanlage, die nach Bundes- oder Kantonsrecht bewilligungspflichtig ist, werden straffällig, wenn sie gegen die Bestimmungen der Bewilligung verstossen.
+
+<sup>2</sup> Der Betreiber einer Abfallentsorgungsanlage, dem ein Einzugsgebiet zugeteilt wurde, wird straffällig, wenn er:
+
+- a) die Abfälle aus dem ihm zugeteilten Einzugsgebiet zurückweist;
+- b) den im Zusammenhang mit dem Ausgleichsbeitrag für die Beförderungskosten geltenden Bedingungen (Art. 21 Abs. 2) zuwiderhandelt.
+
+###### Art. 35 Ordnungsstrafen – Strafen und Zuständigkeit
+
+<sup>1</sup> Folgende Ordnungsstrafen können verhängt werden:
+
+- a) Busse bis zu 10'000 Franken;
+- b) die Aufhebung oder der Widerruf der Betriebs- oder Transportbewilligung.
+
+<sup>2</sup> Die Direktion ist die zuständige Behörde für die Verhängung von Ordnungsstrafen.
+
+###### Art. 36 Strafbestimmungen
+
+<sup>1</sup> Mit Busse wird bestraft, wer absichtlich oder fahrlässig:
+
+- a) Abfälle ausserhalb der dafür vorgesehenen Anlagen entsorgt (Art. 12 Abs. 2 und 20 Abs. 2);
+- b) die aus einem Einzugsgebiet stammenden Abfälle nicht zur entsprechenden Anlage oder zu den entsprechenden Anlagen führt.
+
+<sup>2</sup> Der Betreiber einer Anlage, der in Anwendung von Artikel 34 mit einer Ordnungsstrafe bestraft wurde, wird ebenfalls mit Busse bestraft.
+
+<sup>3</sup> …
+
+<sup>4</sup> Zuwiderhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
+
+<sup>5</sup> Die Strafbestimmungen des Bundes bleiben vorbehalten.
+
+# 6 Übergangs- und Schlussbestimmungen
+
+###### Art. 37 …
+
+###### Art. 38 Änderungen – Gewässerschutz
+
+<sup>1</sup> Das Ausführungsgesetz vom 22. Mai 1974 zum Bundesgesetz vom 8. Oktober 1971 über den Schutz der Gewässer gegen Verunreinigung (SGF 812.1) wird wie folgt geändert:
+
 ...
 
-Übergangsrecht
+###### Art. 39 Änderungen – Raumplanung
 
-Art. 38
+<sup>1</sup> Das Raumplanungs- und Baugesetz vom 9. Mai 1983 (SGF 710.1) wird wie folgt geändert:
 
-Änderungen
-a) Gewässerschutz
-Das Ausführungsgesetz vom 22. Mai 1974 zum Bundesgesetz vom
-8. Oktober 1971 über den Schutz der Gewässer gegen Verunreinigung
-(SGF 812.1) wird wie folgt geändert:
 ...
 
-9
+###### Art. 40 Änderungen – Forstgesetzbuch
 
-Abfallbewirtschaftung – G
+<sup>1</sup> Das Forstgesetzbuch des Kantons Freiburg vom 5. Mai 1954 (SGF 921.1) wird wie folgt geändert:
 
-810.2
-
-Art. 39
-b) Raumplanung
-Das Raumplanungs- und Baugesetz vom 9. Mai 1983 (SGF 710.1) wird
-wie folgt geändert:
 ...
-Art. 40
-c) Forstgesetzbuch
-Das Forstgesetzbuch des Kantons Freiburg vom 5. Mai 1954 (SGF 921.1)
-wird wie folgt geändert:
-...
-Art. 41
-Inkrafttreten
-1 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt.
-2 Er bestimmt den Zeitpunkt des Inkrafttretens. 1)
-1) Datum des Inkrafttretens: 1. Oktober 1997 (StRB 25.3.1997).
 
-Genehmigung
-Die Artikel 1–9, 10 Abs. 1 Bst. a und d und Abs. 2 und 3, 11–18, 20 und
-41 dieses Gesetzes sind am 10.3.1997 vom Eidgenössischen Departement
-des Innern genehmigt worden.
+###### Art. 41 Inkrafttreten
 
-10
+<sup>1</sup> Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt.
+
+<sup>2</sup> Er bestimmt den Zeitpunkt des Inkrafttretens.[^2]
+
+**Genehmigung**
+
+Die Artikel 1–9, 10 Abs. 1 Bst. a und d und Abs. 2 und 3, 11–18, 20 und 41 dieses Gesetzes sind am 10.03.1997 vom Eidgenössischen Departement des Innern genehmigt worden.
+
+Die Änderung vom 07.09.2011 ist am 29.11.2011 vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation genehmigt worden.
+
+BL/AGS 1996 f 580 / d 585
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 13.11.1996 | Erlass | Grunderlass | 01.10.1997 | BL/AGS 1996 f 580 / d 585 |
+| 10.01.1997 | Art. 16 | geändert | 01.10.1997 | FO/ABl 1997/3 (d) |
+| 28.02.1997 | Art. 28 | geändert | 01.10.1997 | ABl 1997/10 (d) |
+| 28.02.1997 | Art. 3 | geändert | 01.10.1997 | FO/ABl 1997/10 (d) |
+| 28.02.1997 | Art. 13 | geändert | 01.10.1997 | FO/ABl 1997/10 (d) |
+| 28.02.1997 | Art. 19 | geändert | 01.10.1997 | FO/ABl 1997/10 (d) |
+| 28.02.1997 | Art. 27 | geändert | 01.10.1997 | FO/ABl 1997/10 (d) |
+| 14.11.2002 | Art. 8 | geändert | 01.01.2003 | 2002_120 |
+| 06.10.2006 | Art. 35 | geändert | 01.01.2007 | 2006_120 |
+| 06.10.2006 | Art. 36 | geändert | 01.01.2007 | 2006_120 |
+| 31.05.2010 | Art. 36 | geändert | 01.01.2011 | 2010_066 |
+| 07.09.2011 | Art. 7 | geändert | 01.01.2012 | 2011_084 |
+| 07.09.2011 | Art. 9 | aufgehoben | 01.01.2012 | 2011_084 |
+| 07.09.2011 | Art. 19 | geändert | 01.01.2012 | 2011_084 |
+| 07.09.2011 | Art. 27 | aufgehoben | 01.01.2012 | 2011_084 |
+| 07.09.2011 | Art. 28 | aufgehoben | 01.01.2012 | 2011_084 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 13.11.1996 | 01.10.1997 | BL/AGS 1996 f 580 / d 585 |
+| Art. 3 | geändert | 28.02.1997 | 01.10.1997 | FO/ABl 1997/10 (d) |
+| Art. 7 | geändert | 07.09.2011 | 01.01.2012 | 2011_084 |
+| Art. 8 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 9 | aufgehoben | 07.09.2011 | 01.01.2012 | 2011_084 |
+| Art. 13 | geändert | 28.02.1997 | 01.10.1997 | FO/ABl 1997/10 (d) |
+| Art. 16 | geändert | 10.01.1997 | 01.10.1997 | FO/ABl 1997/3 (d) |
+| Art. 19 | geändert | 28.02.1997 | 01.10.1997 | FO/ABl 1997/10 (d) |
+| Art. 19 | geändert | 07.09.2011 | 01.01.2012 | 2011_084 |
+| Art. 27 | geändert | 28.02.1997 | 01.10.1997 | FO/ABl 1997/10 (d) |
+| Art. 27 | aufgehoben | 07.09.2011 | 01.01.2012 | 2011_084 |
+| Art. 28 | geändert | 28.02.1997 | 01.10.1997 | ABl 1997/10 (d) |
+| Art. 28 | aufgehoben | 07.09.2011 | 01.01.2012 | 2011_084 |
+| Art. 35 | geändert | 06.10.2006 | 01.01.2007 | 2006_120 |
+| Art. 36 | geändert | 06.10.2006 | 01.01.2007 | 2006_120 |
+| Art. 36 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
+
+[^1]: Heute: Raumplanungs-, Umwelt- und Baudirektion.
+[^2]: Datum des Inkrafttretens: 1. Oktober 1997 (StRB 25.03.1997).
