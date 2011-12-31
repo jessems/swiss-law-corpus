@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904"
 title: "Ordinanza del 17 giugno 1996 sul sistema svizzero di accreditamento e la designazione di laboratori di prova e di organismi di valutazione della conformità, di registrazione e d'omologazione (Ordinanza sull'accreditamento e sulla designazione, OAccD)"
 short: "OAccD"
 lang: "it"
-version: "2007-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904/20071201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1904_1904_1904-20071201-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1904_1904_1904-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ di registrazione e d’omologazione
 946.512
 
 (Ordinanza sull’accreditamento e sulla designazione, OAccD)
-del 17 giugno 1996 (Stato 1° dicembre 2007)
+del 17 giugno 1996 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8, 10, 15 e 16 della legge federale del 6 ottobre 19951 sugli ostacoli
@@ -52,10 +52,6 @@ b.
 la designazione di laboratori di prova e di organismi di valutazione della
 conformità, di registrazione e d’omologazione.
 
-2 Per laboratori di prova s’intendono in particolare i laboratori di prova in senso
-
-stretto nonché i laboratori di taratura. Per organismi di valutazione della conformità
-s’intendono in particolare gli organismi di certificazione e di ispezione.
 RU 1996 1904
 1
 RS 946.51
@@ -73,9 +69,14 @@ Nuovo testo giusta il n. I dell’O del 29 mag. 2002 (RU 2002 2140).
 1
 
 946.512
-Art. 2
 
 Commercio con l’estero
+
+2 Per laboratori di prova s’intendono in particolare i laboratori di prova in senso
+
+stretto nonché i laboratori di taratura. Per organismi di valutazione della conformità
+s’intendono in particolare gli organismi di certificazione e di ispezione.
+Art. 2
 
 Scopo dell’accreditamento
 
@@ -145,18 +146,13 @@ tano segnatamente dalle norme di cui all’allegato 1.
 
 Sezione 3: Commissione d’accreditamento
 Art. 6
-1 Il
+1 Il Consiglio federale istituisce una commissione consultiva d’accreditamento. Essa
 
-Dipartimento federale dell’economia (DFE) istituisce una commissione
-d’accreditamento. Questa si compone di undici membri al massimo e deve rappresentare i diversi ambienti interessati.11
-
+deve rappresentare i diversi ambienti interessati.11
 2 La Commissione d’accreditamento fornisce la sua consulenza alle autorità incari-
 
 cate dell’accreditamento su tutte le questioni attinenti a questa materia.
-3 Il
-
-DFE disciplina nei dettagli l’organizzazione e i compiti della commissione
-d’accreditamento.12
+3 ...12
 
 Sezione 4: Condizioni dell’accreditamento
 Art. 7
@@ -177,11 +173,12 @@ Le domande d’accreditamento devono essere inoltrate al SAS unitamente ai docum
 12
 
 Nuovo testo giusta il n. I dell’O del 10 mar. 2006 (RU 2006 1089).
-La designazione dell’unità amministrativa è stata adattata in applicazione dell'art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica è
-stato tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I dell’O del 10 mar. 2006 (RU 2006 1089).
-Nuovo testo giusta il n. I dell’O del 10 mar. 2006 (RU 2006 1089).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell'art.
+16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta
+mod. è tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I 6.9 dell’O del 9 nov. 2011 (verifica delle commissioni
+extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+Abrogato dal n. I 6.9 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), con effetto dal 1° gen. 2012 (RU 2011 5227).
 
 3
 
@@ -490,8 +487,7 @@ Nuovo testo giusta il n. I dell’O del 5 nov. 2003, in vigore dal 1° gen. 2004
 Nuovo testo giusta il n. I dell’O del 29 mag. 2002 (RU 2002 2140).
 Introdotto dal n. I dell’O del 29 mag. 2002 (RU 2002 2140).
 Nuova denominazione giusta l’art. 21 n. 22 dell’O del 17 nov. 1999, in vigore dal
-1° lug. 1999 (RU 2000 187). Di detta modificazione è stato tenuto conto in tutto il
-presente testo.
+1° lug. 1999 (RU 2000 187). Di detta mod. è tenuto conto in tutto il presente testo.
 
 Ordinanza sull’accreditamento e sulla designazione
 
@@ -744,9 +740,6 @@ accreditamenti concessi in virtù dell’ordinanza del 30 ottobre 199139 sul
 Sistema svizzero d’accreditamento restano validi conformemente alle disposizioni di
 tale ordinanza. Sono fatti salvi gli articoli 18 a 21 della presente ordinanza.
 
-2 I nuovi accreditamenti e le proroghe degli accreditamenti esistenti sono retti dalla
-
-presente ordinanza. Le domande presentate prima dell’entrata in vigore della presente ordinanza devono essere completate in caso di necessità. Il SAS fornisce ogni
 34
 35
 36
@@ -767,6 +760,9 @@ Ordinanza sull’accreditamento e sulla designazione
 
 946.512
 
+2 I nuovi accreditamenti e le proroghe degli accreditamenti esistenti sono retti dalla
+
+presente ordinanza. Le domande presentate prima dell’entrata in vigore della presente ordinanza devono essere completate in caso di necessità. Il SAS fornisce ogni
 informazione utile e accorda un termine adeguato per completare la domanda e per
 adempiere le condizioni di accreditamento.
 Art. 43
@@ -796,7 +792,7 @@ che accreditano gli organismi di valutazione della conformità: ISO/CEI 17011
 
 Nuovo testo giusta il n. II dell’O del 10 mar. 2006 (RU 2006 1089).
 Le norme menzionate possono essere richieste all’Associazione svizzera di normazione
-(SNV), Bürglistrasse 29, 8400 Winterthur.
+(SNV; www.snv.ch), Bürglistrasse 29, 8400 Winterthur.
 
 Ordinanza sull’accreditamento e sulla designazione
 
@@ -855,7 +851,7 @@ ISO/IEC 17024.
 
 Nuovo testo giusta il n. II dell’O del 10 mar. 2006 (RU 2006 1089).
 Le norme menzionate possono essere richieste all’Associazione svizzera di normazione
-(SNV), Bürglistrasse 29, 8400 Winterthur.
+(SNV; www.snv.ch), Bürglistrasse 29, 8400 Winterthur.
 
 15
 
