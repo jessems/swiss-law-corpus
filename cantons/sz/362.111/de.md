@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "362.111"
 title: "Verordnung über die Beiträge an die Verwaltungskosten der Ausgleichskasse Schwyz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/86044/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/86045/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17504"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ gestützt auf § 5 Abs. 2 Bst. f und g des Einführungsgesetzes vom 24. März
 und über die Invalidenversicherung,2
 
 beschliesst:
-§1
+§13
 
 Geltungsbereich
 
@@ -28,8 +28,9 @@ Diese Verordnung gilt für die Mitglieder der Ausgleichskasse Schwyz und regelt
 deren Beiträge an die Verwaltungskosten.
 2
 Beitragspflichtige Mitglieder der Ausgleichskasse Schwyz sind Arbeitgeber,
-Selbstständigerwerbende und Nichterwerbstätige im Sinn von Art. 64 Abs. 2 des
-Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946 (AHVG).3
+Selbstständigerwerbende, Nichterwerbstätige und versicherte Arbeitnehmer
+nicht beitragspflichtiger Arbeitgeber im Sinn von Art. 64 Abs. 2 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946
+(AHVG).
 1
 
 §2
@@ -70,28 +71,34 @@ Höchstansatz der Verwaltungskostenbeiträge in der AHV4
 2
 Die Lohnsummen gemäss Abs. 1 werden der Lohn- und Preisentwicklung im
 Sinn von Art. 33ter AHVG5 angepasst, sofern sich dieser Wert jeweils um 10 Prozent ab Inkrafttreten verändert.
-SRSZ 1.2.2011
+SRSZ 1.2.2012
 
 1
 
 362.111
-§4
+§46
 
-Beiträge der Selbstständigerwerbenden
+Beiträge der Selbstständigerwerbenden und der versicherten
+Arbeitnehmer nicht beitragspflichtiger Arbeitgeber
 
 Selbstständigerwerbende entrichten einen Verwaltungskostenbeitrag von 4 Prozent der Beitragssumme.
+2
+Versicherte Arbeitnehmer nicht beitragspflichtiger Arbeitgeber entrichten einen
+Verwaltungskostenbeitrag von 4 Prozent der Beitragssumme.
+1
+
 §5
 
 Beiträge der Nichterwerbstätigen
 
 Nichterwerbstätige entrichten einen Verwaltungskostenbeitrag, der dem Höchstansatz gemäss der Verordnung des Eidgenössischen Departements des Innern
-über den Höchstansatz der Verwaltungskostenbeiträge in der AHV6 entspricht.
+über den Höchstansatz der Verwaltungskostenbeiträge in der AHV7 entspricht.
 §6
 
 Ermässigung der Verwaltungskostenbeiträge
 
 Für Selbstständigerwerbende und Arbeitgeber mit einer Beitragssumme von über
-100'000 Franken, die gemäss den Weisungen der Ausgleichskasse einwandfrei
+100 000 Franken, die gemäss den Weisungen der Ausgleichskasse einwandfrei
 und elektronisch abrechnen, kann die Ausgleichskasse den Verwaltungskostenbeitrag ermässigen.
 §7
 
@@ -103,25 +110,28 @@ Kalenderjahr einen Verwaltungskostenbeitrag, der dem Höchstansatz der Verwaltun
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 2011 in Kraft.7
+Diese Verordnung tritt am 1. Januar 2011 in Kraft.8
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 1
 2
 
 1
 
-GS 22-124.
+GS 22-124 mit Änderung vom 6. Dezember 2011 (GS 23-21).
 SRSZ 362.100.
 3
-SR 831.10.
+Abs. 2 in der Fassung vom 6. Dezember 2011.
 4
 SR 831.143.41.
 5
 SR 831.10.
 6
-SR 831.143.41.
+Fassung vom 6. Dezember 2011.
 7
-Abl 2010 2600.
+SR 831.143.41.
+8
+Abl 2010 2600. Änderung vom 6. Dezember 2011 ist am 1. Januar 2012 (Abl 2011 2610) in
+Kraft getreten.
 2
 
 2
