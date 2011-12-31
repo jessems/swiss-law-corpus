@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.155"
 title: "Verordnung über die Handelsmittelschule"
 lang: "de"
-version: "2011-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.155/versions/1105/show_as_json"
+version: "2012-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.155/versions/1323/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1490"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Handelsmittelschule
 
 (V HMS)
 
-Vom 19.05.2010 (Stand 01.08.2011)
+Vom 19.05.2010 (Stand 01.01.2012)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -232,9 +232,9 @@ Deutsch, Französisch beziehungsweise Italienisch, Englisch, Geschichte und Staa
 
 ###### § 30 Übergangsbestimmung
 
-<sup>1</sup> Für Schülerinnen und Schüler, die ihre Ausbildung vor dem Schuljahr 2010/11 begonnen haben, gelten die Bestimmungen des bisherigen Rechts; sie müssen jedoch in den Diplomfächern einen Notendurchschnitt von mindestens 5 erreichen, um in die 3. Klasse des Gymnasiums übertreten zu können. \*
+<sup>1</sup> Für Schülerinnen und Schüler, die ihre Ausbildung vor dem Schuljahr 2010/11 begonnen haben, gelten die Bestimmungen des bisherigen Rechts. \*
 
-<sup>2</sup> Schülerinnen und Schüler, die ihre Ausbildung im Schuljahr 2010/11 begonnen haben, können Ende des Schuljahrs 2012/13 in die 3. Klasse des Gymnasiums übertreten, wenn sie in den Fächern der schulischen Prüfung gemäss § 15 einen Notendurchschnitt von mindestens 5 erreichen. Repetentinnen und Repetenten können Ende des Schuljahrs 2013/14 nicht mehr in die 3. Klasse des Gymnasiums übertreten. \*
+<sup>2</sup> Schülerinnen und Schüler, die ihre Ausbildung im Schuljahr 2010/11 begonnen haben, können Ende des Schuljahrs 2012/13 in die 3. Klasse des Gymnasiums übertreten, wenn sie in den Fächern der schulischen Prüfung gemäss § 15 einen Notendurchschnitt von mindestens 4,5 erreichen. Repetentinnen und Repetenten können Ende des Schuljahrs 2013/14 nicht mehr in die 3. Klasse des Gymnasiums übertreten. \*
 
 <sup>3</sup> Die vom Erziehungsrat auf die Amtsdauer von vier Jahren ernannte Prüfungskommission Handelsmittelschule (Prüfungskommission HMS) gemäss bisherigem Recht ist bis Ende Schuljahr 2012/13 für jene Schülerinnen und Schüler zuständig, die ihre Ausbildung vor dem Schuljahr 2010/11 begonnen haben. Für diejenigen Schülerinnen und Schüler, welche die Diplomprüfungen oder die berufspraktischen Prüfungen bis Ende Schuljahr 2012/13 nicht bestanden haben, ist die Prüfungsleitung der jeweiligen Schule und der Notenkonvent gemäss neuem Recht zuständig. \*
 
@@ -265,6 +265,8 @@ Dr. Grünenfelder
 | 11.05.2011 | 01.08.2011 | § 30 Abs. 1 | geändert | 2011/3-32 |
 | 11.05.2011 | 01.08.2011 | § 30 Abs. 2 | geändert | 2011/3-32 |
 | 11.05.2011 | 01.08.2011 | § 30 Abs. 3 | eingefügt | 2011/3-32 |
+| 02.11.2011 | 01.01.2012 | § 30 Abs. 1 | geändert | 2011/6-18 |
+| 02.11.2011 | 01.01.2012 | § 30 Abs. 2 | geändert | 2011/6-18 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -273,7 +275,9 @@ Dr. Grünenfelder
 | Erlass | 19.05.2010 | 01.08.2010 | Erstfassung | 2010 S. 156 |
 | § 11 | 11.05.2011 | 01.08.2011 | aufgehoben | 2011/3-32 |
 | § 30 Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-32 |
+| § 30 Abs. 1 | 02.11.2011 | 01.01.2012 | geändert | 2011/6-18 |
 | § 30 Abs. 2 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-32 |
+| § 30 Abs. 2 | 02.11.2011 | 01.01.2012 | geändert | 2011/6-18 |
 | § 30 Abs. 3 | 11.05.2011 | 01.08.2011 | eingefügt | 2011/3-32 |
 
 [^1]: SAR 422.200
