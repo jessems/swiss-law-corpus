@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "931.100"
 title: "Waldgesetz des Kantons Aargau"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/931.100/versions/981/show_as_json"
+version: "2012-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/931.100/versions/1422/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/72"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Waldgesetz des Kantons Aargau
 
 (AWaG)
 
-Vom 01.07.1997 (Stand 01.01.2011)
+Vom 01.07.1997 (Stand 01.01.2012)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -252,7 +252,7 @@ beschliesst:
 
 ###### § 26 Leistungen der Gemeinden
 
-<sup>1</sup> Die Einwohnergemeinden können selbstständige Leistungen zu Gunsten des Waldes erbringen. Sie können insbesondere Massnahmen im Sinne der §§ 5 und 28 Abs. 1 allein oder in Ergänzung zu entsprechenden Beiträgen des Kantons oder des Bundes finanziell unterstützen.
+<sup>1</sup> Die Einwohnergemeinden können selbstständige Leistungen zu Gunsten des Waldes erbringen. Sie können insbesondere Massnahmen im Sinne der §§ 5 und 28 Abs. 1 allein oder in Ergänzung zu entsprechenden Beiträgen des Kantons oder des Bundes finanziell unterstützen. \*
 
 <sup>2</sup> Durch Dekret des Grossen Rates können die Einwohnergemeinden zu Beiträgen an Leistungen gemäss § 25 verpflichtet werden. Diese dürfen insgesamt 50 % der gesamten Aufwendungen abzüglich Bundesbeiträge nicht überschreiten.
 
@@ -366,14 +366,14 @@ beschliesst:
 
 ###### § 39 Anmerkung im Grundbuch
 
-<sup>1</sup> Auf Begehren der zuständigen Behörde sind im Grundbuch anzumerken:
+<sup>1</sup> Durch die zuständige Behörde sind im Grundbuch anmerken zu lassen: \*
 
 - a) verfügte oder vertraglich vereinbarte Naturschutzmassnahmen;
 - b) die Pflicht zur Leistung von Rodungsersatz.
 
 <sup>2</sup> Die Kosten der Anmerkung trägt in den Fällen von Absatz 1 lit. a das interessierte Gemeinwesen und in den Fällen von Absatz 1 lit. b die Empfängerin oder der Empfänger der Rodungsbewilligung.
 
-<sup>3</sup> Der Regierungsrat kann auf dem Verordnungsweg unter Vorbehalt der Genehmigung durch den Bundesrat gemäss Art. 962 ZGB[^8] weitere Anmerkungen im Grundbuch vorsehen.
+<sup>3</sup> Der Regierungsrat kann auf dem Verordnungsweg gemäss Art. 962 ZGB[^8] weitere Anmerkungen im Grundbuch vorsehen. \*
 
 ###### § 40 Inkrafttreten
 
@@ -431,18 +431,24 @@ i.V. Meier
 | 18.03.2008 | 01.01.2009 | § 36 Abs. 1 | geändert | 2008 S. 420 |
 | 18.03.2008 | 01.01.2009 | § 38 Abs. 2 | geändert | 2008 S. 420 |
 | 16.03.2010 | 01.01.2011 | § 38 Abs. 2 | geändert | 2010/5-03 |
+| 24.05.2011 | 01.01.2012 | § 26 Abs. 1 | geändert | 2011/6-07 |
+| 24.05.2011 | 01.01.2012 | § 39 Abs. 1 | geändert | 2011/6-07 |
+| 24.05.2011 | 01.01.2012 | § 39 Abs. 3 | geändert | 2011/6-07 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 01.07.1997 | 01.03.1999 | Erstfassung | 1999 S. 1 |
+| § 26 Abs. 1 | 24.05.2011 | 01.01.2012 | geändert | 2011/6-07 |
 | § 26a | 26.06.2007 | 01.01.2008 | eingefügt | 2007 S. 337 |
 | § 30 Abs. 2 | 11.01.2005 | 01.08.2005 | aufgehoben | 2005 S. 226 |
 | § 30 Abs. 3 | 11.01.2005 | 01.08.2005 | aufgehoben | 2005 S. 226 |
 | § 36 Abs. 1 | 18.03.2008 | 01.01.2009 | geändert | 2008 S. 420 |
 | § 38 Abs. 2 | 18.03.2008 | 01.01.2009 | geändert | 2008 S. 420 |
 | § 38 Abs. 2 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
+| § 39 Abs. 1 | 24.05.2011 | 01.01.2012 | geändert | 2011/6-07 |
+| § 39 Abs. 3 | 24.05.2011 | 01.01.2012 | geändert | 2011/6-07 |
 
 [^1]: SR 921.0
 [^2]: SR 921.01
