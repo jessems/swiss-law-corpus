@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/417"
 title: "Ordonnance du 16 juin 2006 relative aux émoluments liés au trafic des animaux (OEmol-TA)"
 short: "OEmol-TA"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/417/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-417-20110101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/417/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-417-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 relative aux émoluments liés au trafic des animaux
 (OEmol-TA)
-du 16 juin 2006 (Etat le 1er janvier 2011)
+du 16 juin 2006 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 15b de la loi du 1er juillet 1966 sur les épizooties1,
@@ -24,11 +24,8 @@ Art. 12
 Objet
 
 La présente ordonnance régit les émoluments perçus:
-a.
-
-auprès des détenteurs d’animaux visés aux ch. 1 à 5, let. c, 6 et 7 de
+a.3 auprès des détenteurs d’animaux visés aux ch. 1 à 5, 6 et 7 et 10 de
 l’annexe;
-
 b.
 
 auprès des services administratifs en vertu du ch. 9 de l’annexe, pour les
@@ -43,21 +40,17 @@ d.
 auprès des organisations d’élevage, de producteurs, de production sous label
 ou des services sanitaires visés au ch. 8 de l’annexe;
 
-e.
+e.4 auprès des propriétaires d’animaux visés aux ch. 5a, 5b, et 6 de l’annexe;
+f.5
 
-auprès des propriétaires d’animaux visés aux ch. 5a, 5b, 6 et 7 de l’annexe;
-
-f.
-
-auprès des mandataires mentionnés à l’art. 9a de l’ordonnance du
-23 novembre 2005 concernant la banque de données sur le trafic des
-animaux (ordonnance sur la BDTA)3.
+auprès des mandataires chargés des notifications à la banque de données sur
+le trafic des animaux (BDTA), mentionnés au ch. 8 de l’annexe.
 
 Art. 2
 
 Applicabilité de l’ordonnance générale sur les émoluments
 
-L’ordonnance générale du 8 septembre 2004 sur les émoluments4 s’applique, sauf
+L’ordonnance générale du 8 septembre 2004 sur les émoluments6 s’applique, sauf
 disposition particulière de la présente ordonnance.
 
 RO 2006 2705
@@ -67,52 +60,33 @@ RS 916.40
 Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 2545).
 3
-RS 916.404
+Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5475).
 4
+Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5475).
+5
+Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5475).
+6
 RS 172.041.1
 
 1
 
 916.404.2
-Art. 35
+Art. 37
 
 Agriculture
 
-Perception des émoluments
+Calcul et perception des émoluments
 
-1 Les émoluments suivants sont perçus conformément au tarif en annexe:
+1 Les taux des émoluments sont fixés dans l’annexe.
+2 L’exploitant de la banque de données visé dans l’ordonnance du 26 octobre 2011
+sur la BDTA8 facture les émoluments sur mandat de l’Office fédéral de l’agriculture.
+3 Les émoluments pour la consultation et l’acquisition de données de la banque de
 
-a.
-
-les émoluments pour les marques auriculaires;
-
-b.
-
-les émoluments en fonction des notifications d’abattages en ce qui concerne
-les bovins, les porcins et les équidés;
-
-c.
-
-les émoluments pour l’enregistrement de la naissance et de la première
-importation d’un équidé;
-
-d.
-
-les émoluments pour l’acquisition de données de la banque de données sur le
-trafic des animaux;
-
-e.
-
-les émoluments pour les notifications manquantes, tardives ou incomplètes;
-
-f.
-
-les émoluments pour les rappels en cas de non-paiement.
-
-2 Les frais d’envoi des marques auriculaires sont facturés séparément.
-3 L’exploitant de la banque de données désigné dans l’ordonnance sur la BDTA6
-
-facture les émoluments sur mandat de l’Office fédéral de l’agriculture.
+données sur le trafic des animaux ne sont pas perçus si le montant total est inférieur
+à 20 francs par année civile.
 Art. 4
 
 Décision en matière d’émolument
@@ -123,29 +97,29 @@ Art. 5
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 28 mars 2001 concernant les émoluments liés au trafic des animaux7 est abrogée.
+L’ordonnance du 28 mars 2001 concernant les émoluments liés au trafic des animaux9 est abrogée.
 Art. 6
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2006.
 
-5
-6
 7
+8
+9
 
 2
 
-Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 2545).
-RS 916.404
+Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5475).
+RS 916.404.1
 [RO 2001 1349, 2002 4323, 2003 4953, 2005 5573 art. 19]
 
 916.404.2
 
 Emoluments liés au trafic des animaux
 
-Annexe8
+Annexe10
 (art. 3)
 
 Emoluments liés au trafic des animaux
@@ -229,12 +203,12 @@ d’un équidé
 
 40.—
 
-8
+10
 
 Mise à jour selon le ch. II des O du 14 nov. 2007 (RO 2007 6437), du 25 juin 2008,
-(RO 2008 3579), du 14 janv. 2009 (RO 2009 581), le ch. 2 de l'annexe à l'O du 19 août
-2009 (RO 2009 4255) et le ch. II de l’O du 12 mai 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 2545).
+(RO 2008 3579), du 14 janv. 2009 (RO 2009 581), le ch. 2 de l’annexe à l’O du
+19 août 2009 (RO 2009 4255), les ch. II des O du 12 mai 2010 (RO 2010 2545) et du
+26 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5475).
 
 3
 
@@ -244,7 +218,7 @@ Agriculture
 
 fr.
 
-6. Emolument de traitement selon l’art. 3, al. 1, pour:
+6. Emolument de traitement pour:
 a.
 
 d’indications manquantes ou insuffisantes quant
@@ -294,80 +268,92 @@ un rappel en cas de non-paiement
 
 20.—
 
-7. Forfait pour la facturation, frais de port en sus selon
-le tarif postal
+7. Forfait pour l’envoi de marques auriculaires
+frais de port en sus selon le tarif postal
 
 1.50
 
-8. Emoluments pour les consultations non gratuites visées à l’art.
-6, al. 2, de l’ordonnance sur la BDTA9 et pour l’acquisition et
-l’utilisation des données selon l’art. 8 de l’ordonnance sur la
-BDTA:
-
-9
-
-4
-
-a.
-
-pour les données de base selon l’annexe, ch. 1, let. a,
-et ch. 3, let. a, de l’ordonnance sur la BDTA, ainsi que le
-nom et l’adresse du détenteur des animaux qui gardait
-l’animal au moment de la naissance, par animal et par
-destinataire des données; les demandes répétées du même
-destinataire des données concernant le même animal sont
-gratuites
+8. Emoluments pour la consultation et l’acquisition de données selon le temps
+selon les art. 14 et 17, al. 2, de l’ordonnance du 26 octobre 2011 consacré, à un
+tarif horaire de
+sur la BDTA11:
+75.–; les premiers
+a. pour les données selon l’annexe 1, ch. 1, let. a,
+500.– sont
+et ch. 3, let. a, de l’ordonnance sur la BDTA, ainsi
+gratuits
+que le nom et l’adresse du détenteur d’animaux qui
 
 b.
 
-pour les données relatives aux mouvements d’animaux
-visés à l’annexe, ch. 1, let. a à g et ch. 3, let. a à m,
-de l’ordonnance sur la BDTA, par animal et par destinataire; les demandes répétées du même destinataire concer–.50
-nant le même animal sont gratuites
+11
 
-RS 916.404
+4
+
+gardait l’animal au moment de la naissance, par animal
+et par destinataire. Les demandes répétées du même
+destinataire concernant le même animal sont gratuites
 
 –.20
+
+pour les données visés à l’annexe 1, ch. 1, let. a à g, et
+ch. 3, let. a à m, de l’ordonnance sur la BDTA ainsi que
+le nom et l’adresse du détenteur d’animaux qui gardait
+l’animal au moment de la naissance, par animal et par
+destinataire. Les demandes répétées du même
+destinataire concernant le même animal sont gratuites
+
+–.50
+
+RS 916.404.1
 
 916.404.2
 
 Emoluments liés au trafic des animaux
 
-fr.
-
 c.
+
+pour les données visées à l’annexe 1, ch. 1, let. a à g, de
+l’ordonnance sur la BDTA ainsi que le nom et l’adresse
+du détenteur d’animaux qui gardait l’animal au moment
+de la naissance, par animal mâle si la demande émane
+d’une organisation d’élevage. Les demandes
+répétées de la même organisation d’élevage,
+concernant le même animal sont gratuites
+
+–.20
 
 d.
 
-pour les données du troupeau d’une unité d’élevage
-pendant une année civile selon les art. 2, let. e, et 3, al. 1,
-let. b à d, de l’ordonnance du 23 novembre 2005 sur la
-BDTA ainsi que le numéro d’identification, le sexe, la
-race et la couleur des animaux d’une exploitation ou qui y
-étaient depuis le début de l’année civile; l’émolument
-s’entend par année civile, par unité d’élevage et par destinataire des données;
-les demandes répétitives du même destinataire des
-données concernant la même unité d’élevage ne sont
-soumises à l’émolument que si elles sont faites durant
-une nouvelle année civile.
+pour le n° BDTA de l’unité d’élevage , les données selon
+l’art. 4, al. 1, let. b à d, de l’ordonnance sur la BDTA,
+ainsi que le numéro d’identification, le sexe, la race et
+la robe des animaux qui séjournent dans une unité
+d’élevage ou qui y ont séjourné depuis le début
+de l’année civile: un émolument unique est perçu par
+année civile, par unité d’élevage et par destinataire
 
 2.–
 
-pour les données relatives aux mouvements d’animaux
-visées à l’annexe, ch. 2, let. a à d, de l’ordonnance
-sur la BDTA, par groupe d’animal et par destinataire
+pour les données visées à l’annexe 1, ch. 2, let. a à d, de
+l’ordonnance sur la BDTA, par groupe d’animaux et
+par destinataire
 
 –.10
 
+e.
+
 9. Pour les extraits non disponibles sur Internet ou
 leur évaluation à l’attention des services officiels autorisés
+10. Emoluments pour l’envoi par écrit du registre des animaux,
+en vertu de l’art. 21, al. 1, de l’ordonnance du 26 octobre 2011
+sur la BDTA12
 
-selon le temps
-consacré, à un
-tarif horaire de
-75.–; les premiers
-500.– sont
-gratuits
+12
+
+10.–
+
+RS 916.404.1
 
 5
 
