@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.12"
 title: "Reglement über die Organisation und den Betrieb der Bildungszentren"
 lang: "de"
-version: "2009-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/413.12/versions/141/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/413.12/versions/939/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20380"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über die Organisation und den Betrieb der Bildungszentren
 
 (Reglement Bildungszentren)
 
-Vom 19. Dezember 2007 (Stand 1. August 2009)
+Vom 19. Dezember 2007 (Stand 1. Januar 2012)
 
 Die Volkswirtschaftsdirektion des Kantons Zug,
 
@@ -29,7 +29,7 @@ erlässt folgendes Reglement
 
 <sup>1</sup> Bei der Volkswirtschaftsdirektion bestehen folgende Ämter als Bildungseinrichtungen im Sinn des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002[^3]:
 
-- a) die Berufsfachschule für Gesundheits- und Krankenpflege (GKP);
+- a) \* …
 - b) das Gewerblich-industrielle Bildungszentrum Zug (GIBZ);
 - c) das Kaufmännische Bildungszentrum Zug (KBZ);
 - d) das Landwirtschaftliche Bildungs- und Beratungszentrum (LBBZ);
@@ -37,7 +37,7 @@ erlässt folgendes Reglement
 
 ###### § 2 Gliederung
 
-<sup>1</sup> Die GKP umfasst die Diplomausbildung Gesundheits- und Krankenpflege sowie einen Weiterbildungsbereich.
+<sup>1</sup> … \*
 
 <sup>2</sup> Das GIBZ umfasst eine Berufsfachschule, eine Berufsmaturitätsschule, eine Höhere Fachschule, einen Nachholbildungsbereich, einen Weiterbildungsbereich sowie das Kombinierte Brückenangebot.
 
@@ -79,15 +79,7 @@ erlässt folgendes Reglement
 - c) beurteilt Grundsatzfragen und Entwicklungsprojekte der Berufsfachschulen, kann von sich aus Anträge stellen und gibt zuhanden der Volkswirtschaftsdirektion Empfehlungen ab;
 - d) kann die Bearbeitung von Schwerpunktthemen beschliessen und dazu bzw. für spezielle Projekte befristete Subkommissionen bilden oder die Volkswirtschaftsdirektion mit entsprechenden Abklärungen beauftragen.
 
-###### § 3b \* GKP-Kommission
-
-<sup>1</sup> Die GKP-Kommission wird von der Volkswirtschaftsdirektion auf Amtsdauer gewählt.
-
-<sup>2</sup> Sie zählt sieben Mitglieder. Eine Vertreterin oder ein Vertreter des Amts für Berufsbildung gehört ihr von Amtes wegen an.
-
-<sup>3</sup> Die Rektorin oder der Rektor der GKP und eine Vertreterin oder ein Vertreter der Lehrerschaft gehören der GKP-Kommission mit beratender Stimme an.
-
-<sup>4</sup> Zu Kommissionssitzungen können Fachpersonen eingeladen werden.
+###### § 3b \* …
 
 ###### § 4 \* Rektorenkonferenz
 
@@ -206,17 +198,23 @@ GS 29, 615
 | 06.07.2009 | 01.08.2009 | § 3a | eingefügt | GS 30, 209 |
 | 06.07.2009 | 01.08.2009 | § 3b | eingefügt | GS 30, 209 |
 | 06.07.2009 | 01.08.2009 | § 4 | totalrevidiert | GS 30, 209 |
+| 22.12.2011 | 01.01.2012 | § 1 Abs. 1, a) | aufgehoben | GS 31, 375 |
+| 22.12.2011 | 01.01.2012 | § 2 Abs. 1 | aufgehoben | GS 31, 375 |
+| 22.12.2011 | 01.01.2012 | § 3b | aufgehoben | GS 31, 375 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.12.2007 | 01.01.2008 | Erstfassung | GS 29, 615 |
+| § 1 Abs. 1, a) | 22.12.2011 | 01.01.2012 | aufgehoben | GS 31, 375 |
 | § 1 Abs. 1, e) | 06.07.2009 | 01.08.2009 | eingefügt | GS 30, 209 |
+| § 2 Abs. 1 | 22.12.2011 | 01.01.2012 | aufgehoben | GS 31, 375 |
 | § 2 Abs. 5 | 06.07.2009 | 01.08.2009 | eingefügt | GS 30, 209 |
 | § 3 | 06.07.2009 | 01.08.2009 | totalrevidiert | GS 30, 209 |
 | § 3a | 06.07.2009 | 01.08.2009 | eingefügt | GS 30, 209 |
 | § 3b | 06.07.2009 | 01.08.2009 | eingefügt | GS 30, 209 |
+| § 3b | 22.12.2011 | 01.01.2012 | aufgehoben | GS 31, 375 |
 | § 4 | 06.07.2009 | 01.08.2009 | totalrevidiert | GS 30, 209 |
 
 [^1]: BGS 413.11
