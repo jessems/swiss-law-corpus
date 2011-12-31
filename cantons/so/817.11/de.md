@@ -3,442 +3,359 @@ jurisdiction: "SO"
 number: "817.11"
 title: "Spitalgesetz"
 lang: "de"
-version: "2009-03-01"
-source: "https://www.lexfind.ch/tolv/77116/de"
+version: "2012-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/817.11/versions/3881/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15460"
-format: "pdf"
+format: "lexwork"
 ---
 
 817.11
-Spitalgesetz (SpiG)
-KRB Nr. RG 112/2003 vom 12. Mai 2004 (Stand 1. März 2009)
+
+Spitalgesetz
+
+(SpiG)
+
+Vom 12.05.2004 (Stand 01.01.2012)
 
 Der Kantonsrat von Solothurn
-gestützt auf Artikel 40 Absatz 2, 76 Absatz 2, 100 und 101 der Kantonsver1
-fassung vom 8. Juni 1986 )
-nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom
-1. Juli 2003 (RRB Nr. 2003/1275)
+
+gestützt auf Artikel 40 Absatz 2, 76 Absatz 2, 100 und 101 der Kantonsverfassung vom 8. Juni 1986[^1]
+
+nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 1. Juli 2003 (RRB Nr. 2003/1275)
+
 beschliesst:
 
-1. Abschnitt
+# 1. Allgemeines
 
-Allgemeines
-§ 1.
-Zweck
-1
-Dieses Gesetz regelt die qualitativ gute, bedarfsgerechte und wirtschaftlich tragbare medizinische Versorgung der Kantonseinwohner und -einwohnerinnen in den Spitälern innerhalb und ausserhalb des Kantons.
-2
-Der Kanton verfolgt diesen Zweck, indem er allein oder mit anderen
-Trägern ein kantonales Spital mit mehreren Standorten führt und mit dem
-Spital eine Leistungsvereinbarung unter der Berücksichtigung von Absatz 1
-abschliesst. Er kann gestützt auf die Spitalplanung auch mit anderen Spitälern innerhalb und ausserhalb des Kantons Leistungsvereinbarungen
-abschliessen.
-§ 2.
-Geltungsbereich und Begriffe
-Dieses Gesetz bezieht sich auf das nach § 16 errichtete kantonale Spital
-und soweit es dies ausdrücklich bestimmt, auf weitere Spitäler, mit welchen der Kanton eine Leistungsvereinbarung abgeschlossen hat.
+###### § 1 Zweck
 
-________________
-1
+<sup>1</sup> Dieses Gesetz regelt die qualitativ gute, bedarfsgerechte und wirtschaftlich tragbare medizinische Versorgung der Kantonseinwohner und -einwohnerinnen in den Spitälern innerhalb und ausserhalb des Kantons.
 
-)
+<sup>2</sup> Der Kanton verfolgt diesen Zweck, indem er\*
 
-BGS 811.11.
+- a)\* gestützt auf die Spitalplanung Spitälern innerhalb und ausserhalb des Kantons Leistungsaufträge erteilt;
+- b)\* allein oder mit anderen Trägern ein kantonales Spital mit mehreren Standorten führt.
 
-1
+###### § 2 Geltungsbereich und Begriffe
 
-817.11
-2. Abschnitt
+<sup>1</sup> Dieses Gesetz bezieht sich auf alle Spitäler, die auf der Spitalliste des Kantons Solothurn (Spitalliste) aufgeführt sind.\*
 
-Grundsätze der Spitalversorgung
-A. Sicherstellung der Spitalversorgung
-§ 3.
-Spitalplanung
-1
-Der Regierungsrat erstellt als Grundlage für die Spitalversorgung nach
-den Grundsätzen von § 1 eine Spitalplanung. Er berücksichtigt dabei auch
-die Leistungsangebote in anderen Kantonen.
-2
-Der Regierungsrat erlässt gestützt auf die Spitalplanung die Spitalliste
-der im Sinne des Bundesgesetzes über die Krankenversicherung zugelassenen inner- und ausserkantonalen Spitäler. Private Trägerschaften sind
-angemessen in die Planung einzubeziehen.
-§ 4.
-Leistungsvereinbarungen
-1
-Der Regierungsrat schliesst mit dem kantonalen Spital gestützt auf das
-vom Kantonsrat beschlossene mehrjährige Globalbudget nach § 8 eine
-Leistungsvereinbarung ab. Er kann gestützt auf das mehrjährige Globalbudget für andere in die Spitalliste aufgenommene Spitäler ebenfalls
-Leistungsvereinbarungen abschliessen.
-2
-Der Abschluss einer Leistungsvereinbarung begründet für sich allein
-keinen Anspruch des Spitals auf Beitragsleistungen des Kantons. Solche
-Ansprüche bestehen nur, soweit sie in der Vereinbarung ausdrücklich
-vorgesehen sind oder soweit sie sich aus der Gesetzgebung des Bundes
-über die Krankenversicherung ergeben.
-§ 5.
-Aufnahmepflicht
-1
-Die Spitäler sind im Rahmen der Leistungsvereinbarung verpflichtet, alle
-Kantonseinwohner und -einwohnerinnen aufzunehmen, die nach anerkannten ärztlichen Grundsätzen einer Spitalbehandlung bedürfen.
-2
-Für Patienten und Patientinnen mit Wohnsitz in einem anderen Kanton
-besteht eine Aufnahmepflicht gestützt auf entsprechende Abkommen.
-3
-Als Notfall muss jede Person aufgenommen werden.
-bis 1
+# 2. Grundsätze der Spitalversorgung
 
-§ 5 . ) Ausserkantonale Hospitalisation
-1
-Das Departement entscheidet über Gutsprache- und Beitragsgesuche
-zugunsten versicherter Personen, die aus medizinischen Gründen in einem
-ausserkantonalen Spital hospitalisiert werden müssen.
-2
-Ohne medizinische Gründe leistet der Kanton Kostenbeiträge nur soweit
-in Spitalabkommen volle oder eingeschränkte Freizügigkeit vereinbart ist.
+## 2.1. Sicherstellung der Spitalversorgung
 
-________________
-1
+###### § 3 Spitalplanung
 
-)
+<sup>1</sup> Der Regierungsrat erstellt als Grundlage für die Spitalversorgung nach den Grundsätzen von § 1 eine Spitalplanung. Er berücksichtigt dabei auch die Leistungsangebote in anderen Kantonen.
 
-2
+<sup>2</sup> Der Regierungsrat erlässt gestützt auf die Spitalplanung die Spitalliste der im Sinne des Bundesgesetzes über die Krankenversicherung zugelassenen inner- und ausserkantonalen Spitäler. Private Trägerschaften sind angemessen in die Planung einzubeziehen.
 
-bis
+###### § 3<sup>bis</sup>\* Aufnahme von Spitälern auf die Spitalliste
 
-§ 5 eingefügt am 31. Januar 2007 Sozialgesetz.
+<sup>1</sup> Grundlage für die Aufnahme von Spitälern auf die Spitalliste ist der quantitative Bedarf gemäss Versorgungsplanung.
 
-817.11
-B. Führungsgrundsätze für das kantonale Spital
-§ 6.
-Selbständigkeit des kantonalen Spitals
-Das kantonale Spital erfüllt die ihm übertragenen Aufgaben im Rahmen
-der Leistungsvereinbarung selbständig.
-2
-Der Kanton überträgt dem Spital die dazu nötigen Kompetenzen und
-Ressourcen. Er finanziert das Spital leistungsorientiert.
-3
-Das Spital übernimmt die Ergebnisverantwortung für die ihm übertragenen Aufgaben. Es führt seinen Betrieb unter Berücksichtigung der Grundsätze der Wirtschaftlichkeit, der Koordination der Leistungsangebote, der
-Transparenz und der Vergleichbarkeit mit anderen Leistungserbringern
-und der Qualitätssicherung.
-1
+<sup>2</sup> Der Regierungsrat legt die qualitativen Voraussetzungen für die Aufnahme eines Spitals auf die Spitalliste fest. Dabei berücksichtigt er insbesondere:
 
-§ 7.
-Rechtsform
-Der Kanton betreibt das kantonale Spital in der Form einer Aktiengesellschaft nach Artikel 620 Absatz 3 des Obligationenrechts mit einem gemeinnützigen Zweck im Sinne der Steuergesetzgebung des Bundes (gemeinnützige Aktiengesellschaft).
+- a) die Wirtschaftlichkeit und Qualität der Leistungserbringung, wobei unter anderem die Effizienz der Leistungserbringung, der Nachweis der notwendigen Qualität, Mindestfallzahlen sowie die Nutzung von Synergien zu beachten sind;
+- b) den Zugang der Patienten und Patientinnen zur Behandlung innert nützlicher Frist;
+- c) die Bereitschaft und Fähigkeit zur Erfüllung des Leistungsauftrags;
+- d) eine angemessene Beteiligung am Notfalldienst;
+- e) die Bereitschaft zur Aufnahme von Patienten und Patientinnen gemäss § 5;
+- f) eine angemessene Beteiligung an der Aus- und Weiterbildung der Berufe im Gesundheitswesen;
+- g) die Einhaltung bestimmter Vorgaben zur Rechnungslegung und Rechnungskontrolle;
+- h) die Bereitschaft von Spitälern, in denen keine verbindlichen Gesamtarbeitsverträge bestehen, sich in Bezug auf die Arbeitsbedingungen mindestens nach den Vorgaben des kantonalen Gesamtarbeitsvertrages (GAV) vom 25. Oktober 2004 zu richten.
 
-3. Abschnitt
+<sup>3</sup> Der Regierungsrat erteilt jeder auf der Spitalliste aufgeführten Einrichtung einen Leistungsauftrag. Der Leistungsauftrag kann befristet und mit Auflagen verbunden werden, insbesondere bezüglich Verwendung des Investitionsanteils.
 
-Beiträge an die Spitäler
-A. Globalbudget des Kantonsrates
-§ 8.
-Mehrjähriges Globalbudget
-Der Kantonsrat beschliesst für die finanzielle Beteiligung des Kantons an
-der Versorgung der Kantonseinwohner und -einwohnerinnen in den Spitälern innerhalb und ausserhalb des Kantons einen mehrjährigen Leistungsauftrag samt Verpflichtungskredit im Sinne von § 13 des Gesetzes
-1
-über die wirkungsorientierte Verwaltungsführung ). Die Berichterstattung
-an den Kantonsrat richtet sich nach der Gesetzgebung über die wirkungsorientierte Verwaltungsführung.
-B. Leistungsvereinbarung mit dem kantonalen Spital
-§ 9.
-Grundsatz
-In der Leistungsvereinbarung festgelegte Beiträge des Kantons erfolgen
-leistungsbezogen auf der Basis einer Kosten- und Leistungsrechnung und
-unter Berücksichtigung der übrigen Einnahmen des Spitals, insbesondere
-der Vergütungen durch die Sozialversicherungen. Gemeinwirtschaftliche
-Leistungen können leistungsbezogen oder pauschal abgegolten werden.
-________________
-1
+<sup>4</sup> Der Leistungsauftrag kann ganz oder teilweise entzogen werden,
 
-)
+- a) wenn die Leistungen nicht gemäss Leistungsauftrag erbracht werden;
+- b) wenn die Voraussetzungen für die Aufnahme auf die Spitalliste nicht mehr erfüllt sind;
+- c) wenn Auflagen des Leistungsauftrags nicht eingehalten werden.
 
-BGS 115.1.
+###### § 3<sup>ter</sup>\* Leistungsvereinbarungen
 
-3
+<sup>1</sup> Das Departement kann mit den auf der Spitalliste aufgeführten Spitälern Leistungsvereinbarungen abschliessen.
 
-817.11
-§ 10. Inhalt der Leistungsvereinbarung
-Die Leistungsvereinbarung regelt insbesondere:
-a) die allgemeinen Rahmenbedingungen der Leistungserbringung
-b) die Investitionsplanung und das Investitionsprogramm des Spitals
-c) die vom Spital zu erbringenden Leistungen einschliesslich der gemeinwirtschaftlichen Leistungen
-d) die Annahmen über die Menge der Leistungen
-e) die Qualität und die Verfügbarkeit der Leistungen
-f) die Beiträge des Kantons
-g) die Honorare der Mitglieder des Verwaltungsrates
-h) das Controlling
-i) die Zahlungsmodalitäten und die Vertragsdauer
-§ 11. Auskunftspflicht
-Das Spital ist verpflichtet, dem Departement die für den Abschluss und die
-Überprüfung der Leistungsvereinbarung nötigen Daten und Auskünfte zur
-Verfügung zu stellen.
-§ 12. Verhältnis zum kantonalen Recht
-Der Regierungsrat berücksichtigt beim Abschluss der Leistungsvereinbarung die Grundsätze des Gesetzes über die wirkungsorientierte Verwal1
-tungsführung ).
-§ 13. Referendum gegen Investitionsentscheide
-Der Regierungsrat entscheidet abschliessend über Verpflichtungskredite
-für Investitionen zugunsten des Spitals bis zu einem Betrag von 5 Millionen Franken.
-2
-Der Kantonsrat entscheidet abschliessend über Verpflichtungskredite für
-neue Ausgaben zugunsten des Spitals von 5 bis 10 Mio. Franken.
-1
+<sup>2</sup> In den Leistungsvereinbarungen werden die Bedingungen und Auflagen des Leistungsauftrags gemäss § 3<sup>bis</sup> Absatz 2 und 3 konkretisiert.
 
-C. Leistungsvereinbarungen mit anderen Spitälern
-§ 14.
-1
-Schliesst der Regierungsrat mit anderen Spitälern Leistungsvereinbarungen ab, sind die §§ 8 bis 11 anwendbar.
-2
-Ein Anspruch auf Beitragsleistungen des Kantons an diese Spitäler besteht nur, soweit er in der Leistungsvereinbarung ausdrücklich vorgesehen
-ist oder er sich aus der Gesetzgebung des Bundes zur Krankenversicherung
-ergibt.
+<sup>3</sup> Die Spitäler sind verpflichtet, dem Departement die für den Abschluss und die Überprüfung der Leistungsvereinbarungen nötigen Daten zu übermitteln und Auskünfte zu erteilen.
 
-________________
-1
+###### § 3<sup>quater</sup>\* Rettungsdienste und Alarmzentrale
 
-)
+<sup>1</sup> Der Kanton stellt die sanitätsdienstliche Rettung sicher.
 
-4
+<sup>2</sup> Der Regierungsrat oder das von ihm beauftragte kantonale Spital können mit Rettungsorganisationen Leistungsvereinbarungen abschliessen. § 3<sup>ter</sup> ist sinngemäss anwendbar.
 
-BGS 115.1.
+<sup>3</sup> Der Kanton führt eine Alarmzentrale. Der Regierungsrat kann einen Dritten mit der Führung der Alarmzentrale beauftragen.
 
-817.11
-bis
+<sup>4</sup> Die Koordination des Rettungsdienstes erfolgt über die Einsatzleitstelle der Alarmzentrale.
 
-C
+###### § 4\* …
 
-1
+###### § 5 Aufnahmepflicht
 
-Rettungsdienste und Alarmzentrale )
-bis 2
+<sup>1</sup> Im Rahmen ihrer Leistungsaufträge und ihrer Kapazitäten sind die Spitäler verpflichtet, für alle versicherten Personen mit Wohnsitz im Kanton Solothurn eine Aufnahmebereitschaft zu gewährleisten (Aufnahmepflicht). \*
 
-§ 14 . )
-Der Kanton stellt die sanitätsdienstliche Rettung sicher.
-2
-Der Regierungsrat oder das von ihm beauftragte kantonale Spital können
-mit Rettungsorganisationen Leistungsvereinbarungen abschliessen. Die §§
-9 bis 12 sind sinngemäss anwendbar.
-3
-Der Kanton führt eine Alarmzentrale. Der Regierungsrat kann einen
-Dritten mit der Führung der Alarmzentrale beauftragen.
-4
-Die Koordination der Rettungsdienste erfolgt über die Einsatzleitstelle
-der Alarmzentrale.
-1
+<sup>2</sup> …\*
 
-D. Finanzierung der Beiträge
-§ 15. Finanzierung aus den allgemeinen Staatsmitteln
-Der Kanton beschafft die zur Finanzierung seiner Beiträge an die Spitäler
-notwendigen Mittel aus allgemeinen Staatsmitteln, insbesondere aus den
-Erträgen der Staatssteuer.
-4. Abschnitt
+<sup>3</sup> Als Notfall muss jede Person aufgenommen werden.
 
-Organisation des kantonalen Spitals
-§ 16. Gründung des kantonalen Spitals
-1
-Das Kantonsspital Olten, das Bürgerspital Solothurn, das Spital Grenchen,
-das Spital Dornach, die solothurnische Höhenklinik Allerheiligenberg sowie die psychiatrischen Dienste des Kantons Solothurn werden unter der
-Firma «Solothurner Spitäler» in eine gemeinnützige Aktiengesellschaft
-eingebracht.
-2
-Die Mobilien, welche im Eigentum der bisherigen Institutionen oder im
-Eigentum des Kantons standen und von diesen Institutionen benützt wurden, gehen als Sacheinlage in die Aktiengesellschaft ein. Der Kanton behält oder übernimmt das Eigentum an den Immobilien der Spitäler. Er
-vermietet diese an die Aktiengesellschaft.
-3
-Der Kanton ist bei der Gründung der Aktiengesellschaft alleiniger Aktionär.
-4
-Die Durchführung der Umwandlung obliegt dem Regierungsrat. Er beschliesst die Gründungsstatuten der Aktiengesellschaft. Diese müssen vor
-Errichtung der Gesellschaft vom Kantonsrat genehmigt werden.
-5
-Der Regierungsrat wählt die Mitglieder und den Präsidenten oder die
-Präsidentin des ersten Verwaltungsrates sowie die erste aktienrechtliche
-Revisionsstelle nach der Gründung.
-________________
-1
+###### § 5<sup>bis</sup>\* Beiträge an Hospitalisationen in einem nicht auf der Spitalliste aufgeführten Spital\*
 
-)
-)
+<sup>1</sup> Das Departement entscheidet über Gutsprache- und Beitragsgesuche gemäss Artikel 41 Absatz 3 KVG[^2] zugunsten versicherter Personen, die aus medizinischen Gründen in einem nicht auf der Spitalliste aufgeführten Spital hospitalisiert werden müssen.\*
 
-2
+<sup>2</sup> …\*
 
-bis
+###### § 5<sup>ter</sup>\* Finanzierung aus allgemeinen Steuermitteln
 
-Titel C eingefügt am 28. Oktober 2008.
-bis
-§ 14 eingefügt am 28. Oktober 2008.
+<sup>1</sup> Der Kanton beschafft die zur Finanzierung seiner Beiträge an die Spitäler notwendigen Mittel aus allgemeinen Steuermitteln, inbesondere aus den Erträgen der Staatssteuer.
 
-5
+###### § 5<sup>quater</sup>\* Kantonsanteil und Referenztarife
 
-817.11
-§ 17. Aktien des Kantons
-1
-Der Kanton muss mindestens 67 Prozent des Aktienkapitals und der Aktienstimmen der Aktiengesellschaft halten.
-2
-Der Regierungsrat übt alle dem Kanton zustehenden Aktionärsrechte
-aus. Er gibt dem Kantonsrat Kenntnis über die aktienrechtliche Jahresrechnung und den Jahresbericht. Er informiert den Kantonsrat über die
-Veräusserung von Aktien.
-§ 18. Spitalbetriebe
-1
-Die Aktiengesellschaft unterhält bei ihrer Gründung an allen bisherigen
-Standorten der in § 16 Absatz 1 erwähnten Spitäler einen Spitalbetrieb.
-Der Kantonsrat beschliesst über die Errichtung und die Aufhebung von
-Spitalbetrieben mit Ausnahme der Betriebsstätten der psychiatrischen
-Dienste.
-2
-Jeder Spitalbetrieb muss mindestens eine medizinische Disziplin der stationären oder ambulanten Behandlung akuter Krankheiten oder der
-Durchführung von Massnahmen der medizinischen Rehabilitation anbieten.
-1
+<sup>1</sup> Der Regierungsrat setzt den für alle Kantonseinwohner und Kantonseinwohnerinnen geltenden Kantonsanteil gemäss Artikel 49a KVG[^3] fest.
 
-§ 19. ) Rechtsbeziehungen zu Dritten
-1
-Die Leistungsvereinbarung zwischen der Aktiengesellschaft und dem
-Kanton ist ein Vertrag nach öffentlichem Recht. Die Haftung der Aktiengesellschaft und ihres Personals richtet sich nach dem Verantwortlichkeitsgesetz.
-2
-Für die Vergütung von Leistungen, die durch die Sozialversicherung nicht
-gedeckt sind, gilt öffentliches Recht. Auf diese Leistungen finden die Tarifbestimmungen der Solothurner Spitäler AG Anwendung.
-3
-Die Rechtsbeziehungen zum Personal richten sich nach dem Gesetz über
-das Staatspersonal. Die Verbände des im Spital tätigen Personals können
-mit der Aktiengesellschaft einen Gesamtarbeitsvertrag auf der Grundlage
-des Gesetzes über das Staatspersonal oder des Obligationenrechts abschliessen.
-5. Abschnitt
+<sup>2</sup> Der Regierungsrat bestimmt die Listenspitäler, deren Tarife für die anteilsmässige Abgeltung durch den Kanton massgebend sind, wenn versicherte Personen nicht aus medizinischen Gründen in einem auf der Spitalliste des Standortkantons aufgeführten Spital hospitalisiert werden (Referenztarife).
 
-Übergangs- und Schlussbestimmungen
-§ 20. Personalrecht
-1
-Die Aktiengesellschaft übernimmt die Anstellungsverhältnisse, die im
-Zeitpunkt ihrer Errichtung bei den in § 16 Absatz 1 erwähnten Spitälern
-bestehen.
-2
-Bis spätestens drei Jahre nach Inkrafttreten des Gesetzes regelt der Regierungsrat auf Antrag der Aktiengesellschaft die berufliche Vorsorge des
-gesamten Personals. Er hört vorher die Vertreter der Personalverbände
-und die bisherigen Versicherungsträger an.
-________________
-1
+## 2.2. Besondere Bestimmungen für das kantonale Spital\*
 
-)
+###### § 6 Selbständigkeit des kantonalen Spitals
 
-6
+<sup>1</sup> Das kantonale Spital erfüllt die ihm übertragenen Aufgaben selbständig.\*
 
-§ 19 Fassung vom 28. Oktober 2008.
+<sup>2</sup> Der Kanton überträgt dem Spital die dazu nötigen Kompetenzen und Ressourcen. Er finanziert das Spital leistungsorientiert.
 
-817.11
-§ 21. Verzögerung bei der Umwandlung der Rechtsform
-Können bestehende öffentliche Spitäler bei Inkrafttreten des Gesetzes
-vorläufig nicht in die Aktiengesellschaft nach § 16 überführt werden, weil
-die zuständigen Organe die entsprechenden Beschlüsse noch nicht gefasst
-haben oder diese Beschlüsse noch nicht rechtskräftig sind, beschliesst der
-Kantonsrat, in welcher Höhe diese Spitäler bis zu einer Überführung in die
-Aktiengesellschaft Beiträge des Kantons erhalten. Der Beschluss des Kantonsrates unterliegt nicht dem Referendum.
-§ 22. Unmöglichkeit einer Umwandlung der Rechtsform
-Können bestehende öffentliche Spitäler definitiv nicht in die Aktiengesellschaft überführt werden, weil die zuständigen Organe die Überführung abgelehnt haben oder weil ein Beschluss zur Überführung von den
-zuständigen Behörden oder Gerichten aufgehoben worden ist, entfällt mit
-dem Eintritt der Rechtskraft eines entsprechenden Entscheides der Anspruch auf die Beiträge nach § 21.
-2
-Fallen die Immobilien öffentlicher Spitäler, welche nicht in die Aktiengesellschaft überführt werden können, nicht in das Eigentum des Kantons,
-schulden die Eigentümer dem Kanton den Restwert der vom Kanton finanzierten Investitionen im Zeitpunkt des Wegfalles des Anspruchs auf
-Beiträge nach diesem Gesetz. In der Höhe dieser Schuld besteht ein gesetzliches Grundpfandrecht nach Artikel 836 des Zivilgesetzbuches. Der
-Regierungsrat legt die Einzelheiten der Bewertung fest.
-1
+<sup>3</sup> Das kantonale Spital übernimmt die Ergebnisverantwortung für die ihm übertragenen Aufgaben. Es führt seinen Betrieb unter Berücksichtigung der Grundsätze der Wirtschaftlichkeit, der Koordination der Leistungsangebote, der Transparenz und der Vergleichbarkeit mit anderen Leistungserbringern und der Qualitätssicherung.\*
 
-§ 23. Aufhebung bisherigen Rechts
-1
-1
-Die Spitalvorlage IV vom 26. Mai 1963 ) und die Spitalvorlage VI vom
-2
-23. Juni 1974 ) sind aufgehoben.
-2
-Die unter dem bisherigen Recht zulasten des Fonds der Spezialfinanzierung Spitalbauten bewilligten Verpflichtungskredite und die entsprechenden Beschlüsse behalten ihre Gültigkeit. Der Aufwand wird ab Inkrafttreten des Gesetzes der allgemeinen Staatsrechnung belastet.
-3
-Der bei Inkrafttreten des Gesetzes vorhandene Fondsbestand der Spezialfinanzierung Spitalbauten wird ergebniswirksam der allgemeinen Staatsrechnung gutgeschrieben, ein negativer Fondsbestand wird der Staatsrechnung belastet.
-§ 24. Änderungen bisherigen Rechts
-Folgende Gesetze werden geändert:
-3
+###### § 7 Rechtsform
 
-a) Gesundheitsgesetz vom 27. Januar 1999 )
-§§ 44 bis 47 sind aufgehoben.
-bis
+<sup>1</sup> Der Kanton betreibt das kantonale Spital in der Form einer Aktiengesellschaft nach Artikel 620 Absatz 3 des Obligationenrechts mit einem gemeinnützigen Zweck im Sinne der Steuergesetzgebung des Bundes (gemeinnützige Aktiengesellschaft).
 
-Als § 51 wird eingefügt:
-bis
-§ 51 . d) Ethikkommission
-Der Regierungsrat wählt für das kantonale Spital eine Ethikkommission. Er
-kann diese als für den ganzen Kanton zuständige Ethikkommission im
-Sinne der Bundesgesetzgebung über die Heilmittel bezeichnen.
-________________
-1
+<sup>2</sup> Der Regierungsrat regelt die Entschädigung der Mitglieder des Verwaltungsrates.\*
 
-)
-)
-)
+###### § 7<sup>bis</sup>\* Mehrjähriges Globalbudget
 
-2
-3
+<sup>1</sup> Der Kantonsrat beschliesst für die Finanzierung der gemeinwirtschaftlichen Leistungen sowie der weiteren besonderen Leistungen des kantonalen Spitals einen mehrjährigen Leistungsauftrag samt Verpflichtungskredit im Sinne von § 13 des Gesetzes über die wirkungsorientierte Verwaltungsführung (WoVG) vom 3. September 2003[^4]. Die weiteren Bestimmungen der Gesetzgebung über die wirkungsorientierte Verwaltungsführung sind anwendbar.
 
-GS 82, 406 (BGS 817.12).
-GS 86, 398 (BGS 817.11).
-GS 94, 739 (BGS 811.11).
+###### § 7<sup>ter</sup>\* Finanzkompetenzen bei Investitionen
 
-7
+<sup>1</sup> Der Regierungsrat entscheidet abschliessend über Verpflichtungskredite für Investitionen zugunsten des kantonalen Spitals bis zu einem Betrag von 5 Millionen Franken.
 
-817.11
-1
+<sup>2</sup> Der Kantonsrat entscheidet abschliessend über Verpflichtungskredite für neue Ausgaben zugunsten des kantonalen Spitals von 5 bis 10 Millionen Franken.
 
-b) Gesetz über das Staatspersonal vom 27. September 1992 )
-§ 2 Absatz 1 lautet neu:
-1
-Das Gesetz gilt für das voll- und für das teilzeitlich beschäftigte Personal
-der kantonalen Verwaltung, der Gerichte, der kantonalen Schulen, der
-kantonalen Anstalten und des kantonalen Polizeikorps sowie unter Vorbehalt eines abweichenden Gesamtarbeitsvertrages für das Personal des
-kantonalen Spitals (im folgenden Staatsbedienstete oder Staatspersonal
-genannt).
-§ 2 Absatz 3 lautet neu:
-1
-Das kantonale Spital kann mit den Chefärzten oder den Chefärztinnen
-sowie den leitenden Ärzten oder den leitenden Ärztinnen zusätzlich vertragliche Regelungen treffen.
-2
+# 3. …\*
 
-c) Gesetz über die Staats- und Gemeindesteuern vom 1. Dezember 1985 )
-§ 5 Absatz 3 lautet neu:
-3
-Der Kantonsrat bestimmt alljährlich bei Feststellung des Voranschlages
-den Steuerfuss für das folgende Jahr; er kann Zuschläge bis zu 20% der
-ganzen Steuer beschliessen. Weitere Zuschläge unterliegen der Volksabstimmung. Vorausbezüge sind unstatthaft.
-3
+## 3.1. …\*
 
-d) Verantwortlichkeitsgesetz vom 26. Juni 1966 )
-§ 1 Absatz 3 lautet neu:
-3
-Die Bestimmungen für den Staat gelten auch für die in Absatz 1 genannten Gemeinwesen, Körperschaften und Anstalten sowie für das kantonale
-Spital.
-§ 25. Inkrafttreten
-1
-4
-Dieses Gesetz tritt am 1. Januar 2006 in Kraft. )
-2
-Der Regierungsrat wählt die Organe der Aktiengesellschaft bereits vor
-Inkrafttreten des Gesetzes und er hört diese bei seinen Entscheiden über
-die Errichtung der Aktiengesellschaft an.
-3
-Die benötigten Mittel sind zulasten des Spitalbaufonds ins Budget 2005
-aufzunehmen.
+###### § 8\* …
+
+## 3.2. …\*
+
+###### § 9\* …
+
+###### § 10\* …
+
+###### § 11\* …
+
+###### § 12\* …
+
+###### § 13\* …
+
+## 3.3. …\*
+
+###### § 14\* …
+
+## 3.3<sup>bis</sup>. …\*
+
+###### § 14<sup>bis</sup>\* …
+
+## 3.4. …\*
+
+###### § 15\* …
+
+# 4. Organisation des kantonalen Spitals
+
+###### § 16 Gründung des kantonalen Spitals
+
+<sup>1</sup> Das Kantonsspital Olten, das Bürgerspital Solothurn, das Spital Grenchen, das Spital Dornach, die solothurnische Höhenklinik Allerheiligenberg sowie die psychiatrischen Dienste des Kantons Solothurn werden unter der Firma «Solothurner Spitäler» in eine gemeinnützige Aktiengesellschaft eingebracht.
+
+<sup>2</sup> Die Mobilien, welche im Eigentum der bisherigen Institutionen oder im Eigentum des Kantons standen und von diesen Institutionen benützt wurden, gehen als Sacheinlage in die Aktiengesellschaft ein. Der Kanton behält oder übernimmt das Eigentum an den Immobilien der Spitäler. Er vermietet diese an die Aktiengesellschaft.
+
+<sup>2<sup>bis</sup></sup> Der Kantonsrat entscheidet abweichend von Absatz 2 abschliessend über die Übertragung des Eigentums an den Immobilien an die Aktiengesellschaft.\*
+
+<sup>2<sup>ter</sup></sup> Nach der Eigentumsübertragung ist die Verwendung des Investitionsanteils in Abweichung von § 7<sup>ter</sup> Sache der Aktiengesellschaft. Die Aktiengesellschaft hat die entsprechenden Rückstellungen zu bilden. Der Regierungsrat bestimmt die Modalitäten.\*
+
+<sup>3</sup> Der Kanton ist bei der Gründung der Aktiengesellschaft alleiniger Aktionär.
+
+<sup>4</sup> Die Durchführung der Umwandlung obliegt dem Regierungsrat. Er beschliesst die Gründungsstatuten der Aktiengesellschaft. Diese müssen vor Errichtung der Gesellschaft vom Kantonsrat genehmigt werden.
+
+<sup>5</sup> Der Regierungsrat wählt die Mitglieder und den Präsidenten oder die Präsidentin des ersten Verwaltungsrates sowie die erste aktienrechtliche Revisionsstelle nach der Gründung.
+
+###### § 17 Aktien des Kantons
+
+<sup>1</sup> Der Kanton muss mindestens 67 Prozent des Aktienkapitals und der Aktienstimmen der Aktiengesellschaft halten.
+
+<sup>2</sup> Der Regierungsrat übt alle dem Kanton zustehenden Aktionärsrechte aus. Er gibt dem Kantonsrat Kenntnis über die aktienrechtliche Jahresrechnung und den Jahresbericht. Er informiert den Kantonsrat über die Veräusserung von Aktien.
+
+###### § 18 Spitalbetriebe
+
+<sup>1</sup> Die Aktiengesellschaft unterhält bei ihrer Gründung an allen bisherigen Standorten der in § 16 Absatz 1 erwähnten Spitäler einen Spitalbetrieb. Der Kantonsrat beschliesst über die Errichtung und die Aufhebung von Spitalbetrieben mit Ausnahme der Betriebsstätten der psychiatrischen Dienste.
+
+<sup>2</sup> Jeder Spitalbetrieb muss mindestens eine medizinische Disziplin der stationären oder ambulanten Behandlung akuter Krankheiten oder der Durchführung von Massnahmen der medizinischen Rehabilitation anbieten.
+
+###### § 19\* Rechtsbeziehungen zu Dritten
+
+<sup>1</sup> Die Leistungsvereinbarung zwischen der Aktiengesellschaft und dem Kanton ist ein Vertrag nach öffentlichem Recht. Die Haftung der Aktiengesellschaft und ihres Personals richtet sich nach dem Verantwortlichkeitsgesetz.
+
+<sup>2</sup> Für die Vergütung von Leistungen, die durch die Sozialversicherung nicht gedeckt sind, gilt öffentliches Recht. Auf diese Leistungen finden die Tarifbestimmungen der Solothurner Spitäler AG Anwendung.
+
+<sup>3</sup> Die Rechtsbeziehungen zum Personal richten sich nach dem Gesetz über das Staatspersonal. Die Verbände des im Spital tätigen Personals können mit der Aktiengesellschaft einen Gesamtarbeitsvertrag auf der Grundlage des Gesetzes über das Staatspersonal oder des Obligationenrechts abschliessen.
+
+# 5. Übergangs- und Schlussbestimmungen
+
+###### § 20 Personalrecht
+
+<sup>1</sup> Die Aktiengesellschaft übernimmt die Anstellungsverhältnisse, die im Zeitpunkt ihrer Errichtung bei den in § 16 Absatz 1 erwähnten Spitälern bestehen.
+
+<sup>2</sup> Bis spätestens drei Jahre nach Inkrafttreten des Gesetzes regelt der Regierungsrat auf Antrag der Aktiengesellschaft die berufliche Vorsorge des gesamten Personals. Er hört vorher die Vertreter der Personalverbände und die bisherigen Versicherungsträger an.
+
+###### § 21 Verzögerung bei der Umwandlung der Rechtsform
+
+<sup>1</sup> Können bestehende öffentliche Spitäler bei Inkrafttreten des Gesetzes vorläufig nicht in die Aktiengesellschaft nach § 16 überführt werden, weil die zuständigen Organe die entsprechenden Beschlüsse noch nicht gefasst haben oder diese Beschlüsse noch nicht rechtskräftig sind, beschliesst der Kantonsrat, in welcher Höhe diese Spitäler bis zu einer Überführung in die Aktiengesellschaft Beiträge des Kantons erhalten. Der Beschluss des Kantonsrates unterliegt nicht dem Referendum.
+
+###### § 22 Unmöglichkeit einer Umwandlung der Rechtsform
+
+<sup>1</sup> Können bestehende öffentliche Spitäler definitiv nicht in die Aktiengesellschaft überführt werden, weil die zuständigen Organe die Überführung abgelehnt haben oder weil ein Beschluss zur Überführung von den zuständigen Behörden oder Gerichten aufgehoben worden ist, entfällt mit dem Eintritt der Rechtskraft eines entsprechenden Entscheides der Anspruch auf die Beiträge nach § 21.
+
+<sup>2</sup> Fallen die Immobilien öffentlicher Spitäler, welche nicht in die Aktiengesellschaft überführt werden können, nicht in das Eigentum des Kantons, schulden die Eigentümer dem Kanton den Restwert der vom Kanton finanzierten Investitionen im Zeitpunkt des Wegfalles des Anspruchs auf Beiträge nach diesem Gesetz. In der Höhe dieser Schuld besteht ein gesetzliches Grundpfandrecht nach Artikel 836 des Zivilgesetzbuches. Der Regierungsrat legt die Einzelheiten der Bewertung fest.
+
+###### § 23 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Spitalvorlage IV vom 26. Mai 1963[^5] und die Spitalvorlage VI vom 23. Juni 1974[^6] sind aufgehoben.
+
+<sup>2</sup> Die unter dem bisherigen Recht zulasten des Fonds der Spezialfinanzierung Spitalbauten bewilligten Verpflichtungskredite und die entsprechenden Beschlüsse behalten ihre Gültigkeit. Der Aufwand wird ab Inkrafttreten des Gesetzes der allgemeinen Staatsrechnung belastet.
+
+<sup>3</sup> Der bei Inkrafttreten des Gesetzes vorhandene Fondsbestand der Spezialfinanzierung Spitalbauten wird ergebniswirksam der allgemeinen Staatsrechnung gutgeschrieben, ein negativer Fondsbestand wird der Staatsrechnung belastet.
+
+###### § 24 Änderungen bisherigen Rechts
+
+<sup>1</sup> Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
+
+###### § 25 Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz tritt am 1. Januar 2006 in Kraft.
+
+<sup>2</sup> Der Regierungsrat wählt die Organe der Aktiengesellschaft bereits vor Inkrafttreten des Gesetzes und er hört diese bei seinen Entscheiden über die Errichtung der Aktiengesellschaft an.
+
+<sup>3</sup> Die benötigten Mittel sind zulasten des Spitalbaufonds ins Budget 2005 aufzunehmen.
+
 Dieser Beschluss unterliegt dem fakultativen Referendum.
+
 Die Referendumsfrist ist am 27. August 2004 unbenutzt abgelaufen.
+
 Publiziert im Amtsblatt vom 3. September 2004.
 
-________________
-1
+GS 99, 127
 
-)
-)
-)
-4
-)
-2
-3
+# \* Änderungstabelle - Nach Beschluss
 
-8
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 12.05.2004 | 01.01.2006 | Erlass | Erstfassung | GS 99, 127 |
+| 31.01.2007 | 01.01.2008 | § 5<sup>bis</sup> | eingefügt | - |
+| 28.10.2008 | 01.03.2009 | Titel 3.3<sup>bis</sup>. | eingefügt | - |
+| 28.10.2008 | 01.03.2009 | § 14<sup>bis</sup> | eingefügt | - |
+| 28.10.2008 | 01.03.2009 | § 19 | totalrevidiert | - |
+| 24.08.2011 | 01.01.2012 | § 1 Abs. 2 | geändert | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | § 1 Abs. 2, a) | eingefügt | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | § 1 Abs. 2, b) | eingefügt | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | § 2 Abs. 1 | geändert | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | § 3<sup>bis</sup> | eingefügt | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | § 3<sup>ter</sup> | eingefügt | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | § 3<sup>quater</sup> | eingefügt | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | § 4 | aufgehoben | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | § 5 Abs. 1 | geändert | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | § 5 Abs. 2 | aufgehoben | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | § 5<sup>bis</sup> | Sachüberschrift geändert | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | § 5<sup>bis</sup> Abs. 1 | geändert | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | § 5<sup>bis</sup> Abs. 2 | aufgehoben | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | § 5<sup>ter</sup> | eingefügt | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | § 5<sup>quater</sup> | eingefügt | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | Titel 2.2. | geändert | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | § 6 Abs. 1 | geändert | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | § 6 Abs. 3 | geändert | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | § 7 Abs. 2 | eingefügt | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | § 7<sup>bis</sup> | eingefügt | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | § 7<sup>ter</sup> | eingefügt | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | Titel 3. | aufgehoben | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | Titel 3.1. | aufgehoben | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | § 8 | aufgehoben | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | Titel 3.2. | aufgehoben | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | § 9 | aufgehoben | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | § 10 | aufgehoben | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | § 11 | aufgehoben | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | § 12 | aufgehoben | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | § 13 | aufgehoben | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | Titel 3.3. | aufgehoben | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | § 14 | aufgehoben | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | Titel 3.3<sup>bis</sup>. | aufgehoben | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | § 14<sup>bis</sup> | aufgehoben | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | Titel 3.4. | aufgehoben | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | § 15 | aufgehoben | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | § 16 Abs. 2<sup>bis</sup> | eingefügt | GS 2011, 43 |
+| 24.08.2011 | 01.01.2012 | § 16 Abs. 2<sup>ter</sup> | eingefügt | GS 2011, 43 |
 
-GS 92, 594 (BGS 126.1).
-GS 90, 185 (BGS 614.11).
-GS 83, 299 (BGS 124.21).
-Inkrafttreten der Änderungen vom:
-- 31. Januar 2007 am 1. Januar 2008;
-- 28. Oktober 2008 am 1. März 2009.
+# \* Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 12.05.2004 | 01.01.2006 | Erstfassung | GS 99, 127 |
+| § 1 Abs. 2 | 24.08.2011 | 01.01.2012 | geändert | GS 2011, 21 |
+| § 1 Abs. 2, a) | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 21 |
+| § 1 Abs. 2, b) | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 21 |
+| § 2 Abs. 1 | 24.08.2011 | 01.01.2012 | geändert | GS 2011, 21 |
+| § 3<sup>bis</sup> | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 21 |
+| § 3<sup>ter</sup> | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 21 |
+| § 3<sup>quater</sup> | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 21 |
+| § 4 | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 21 |
+| § 5 Abs. 1 | 24.08.2011 | 01.01.2012 | geändert | GS 2011, 21 |
+| § 5 Abs. 2 | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 21 |
+| § 5<sup>bis</sup> | 31.01.2007 | 01.01.2008 | eingefügt | - |
+| § 5<sup>bis</sup> | 24.08.2011 | 01.01.2012 | Sachüberschrift geändert | GS 2011, 21 |
+| § 5<sup>bis</sup> Abs. 1 | 24.08.2011 | 01.01.2012 | geändert | GS 2011, 21 |
+| § 5<sup>bis</sup> Abs. 2 | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 21 |
+| § 5<sup>ter</sup> | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 21 |
+| § 5<sup>quater</sup> | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 21 |
+| Titel 2.2. | 24.08.2011 | 01.01.2012 | geändert | GS 2011, 21 |
+| § 6 Abs. 1 | 24.08.2011 | 01.01.2012 | geändert | GS 2011, 21 |
+| § 6 Abs. 3 | 24.08.2011 | 01.01.2012 | geändert | GS 2011, 21 |
+| § 7 Abs. 2 | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 21 |
+| § 7<sup>bis</sup> | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 21 |
+| § 7<sup>ter</sup> | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 21 |
+| Titel 3. | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 21 |
+| Titel 3.1. | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 21 |
+| § 8 | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 21 |
+| Titel 3.2. | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 21 |
+| § 9 | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 21 |
+| § 10 | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 21 |
+| § 11 | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 21 |
+| § 12 | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 21 |
+| § 13 | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 21 |
+| Titel 3.3. | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 21 |
+| § 14 | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 21 |
+| Titel 3.3<sup>bis</sup>. | 28.10.2008 | 01.03.2009 | eingefügt | - |
+| Titel 3.3<sup>bis</sup>. | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 21 |
+| § 14<sup>bis</sup> | 28.10.2008 | 01.03.2009 | eingefügt | - |
+| § 14<sup>bis</sup> | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 21 |
+| Titel 3.4. | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 21 |
+| § 15 | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 21 |
+| § 16 Abs. 2<sup>bis</sup> | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 43 |
+| § 16 Abs. 2<sup>ter</sup> | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 43 |
+| § 19 | 28.10.2008 | 01.03.2009 | totalrevidiert | - |
+
+[^1]: BGS 111.11.
+[^2]: SR 832.10.
+[^3]: SR 832.10.
+[^4]: BGS 115.1.
+[^5]: GS 82, 406 (BGS 817.12).
+[^6]: GS 86, 398 (BGS 817.11).
