@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "173.1"
 title: "Bezirksverwaltungsgesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/127981/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/127987/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22831"
 format: "pdf"
 ---
@@ -13,32 +13,33 @@ Bezirksverwaltungsgesetz (BezVG)
 
 173.1
 
-Bezirksverwaltungsgesetz (BezVG)12
+Bezirksverwaltungsgesetz (BezVG)10
 (vom 10. März 1985)1
 A. Bezirkseinteilung
-§ 1. 1 Der Kanton wird in die Bezirke Zürich, Affoltern, Horgen, BezirksMeilen, Hinwil, Uster, Pfäffikon, Winterthur, Andelfingen, Bülach, einteilung12
+§ 1. 1 Der Kanton wird in die Bezirke Zürich, Affoltern, Horgen, BezirksMeilen, Hinwil, Uster, Pfäffikon, Winterthur, Andelfingen, Bülach, einteilung11
 Dielsdorf und Dietikon eingeteilt.3
-2 Die Bezirkshauptorte und die politischen Gemeinden, welche
-den Bezirken angehören, sind im Anhang dieses Gesetzes aufgeführt.
+2 Die Bezirkshauptorte und die politischen Gemeinden, welche den
+Bezirken angehören, sind im Anhang dieses Gesetzes aufgeführt.
 3 Die staatliche Verwaltung ist in Bezirke gegliedert, soweit sie
 dezentralisiert ist und die Gesetzgebung nichts anderes bestimmt.
 
 B. Allgemeine Bestimmungen
-§ 2.10 Bezirksbehörden sind insbesondere die Bezirksräte, die BezirksStatthalterämter, die Bezirksschulpflegen und die Bezirksjugendkom- verwaltungsbehörden12
-missionen.
-§ 3. Die Bezirksbehörden sind beim Entscheid über eine Straf- Unabhängigsache oder ein Rechtsmittel an keine Weisungen gebunden, ausgenom- keit12
-men bei der Rückweisung durch eine höhere Instanz.
-§ 4. 1 Die Bezirksbehörden konstituieren sich selbst. Für die Kon- Geschäftsstituierung und die Geschäftsordnung gelten §§ 57, 58, 62 Abs. 1, 65– ordnung12
-68 des Gemeindegesetzes2 sinngemäss.
+§ 2.13 Bezirksbehörden sind insbesondere die Bezirksräte und die BezirksverwaltungsStatthalterämter.
+behörden
+
+§ 3. Die Bezirksbehörden sind beim Entscheid über eine Straf- Unabhängigkeit
+sache oder ein Rechtsmittel an keine Weisungen gebunden, ausgenommen bei der Rückweisung durch eine höhere Instanz.
+§ 4. 1 Die Bezirksbehörden konstituieren sich selbst. Für die Kon- Geschäftsstituierung und die Geschäftsordnung gelten §§ 57, 58, 62 Abs. 1, 65–68 ordnung
+des Gemeindegesetzes2 sinngemäss.
 2 Die Bezirksbehörden können Kontroll- und Aufsichtsbefugnisse
-einzelnen Angestellten übertragen.8
-§§ 5–6.9
-§ 7. Der Staat stellt den Bezirksbehörden die Amtsräume zur Amtsräume12
+einzelnen Angestellten übertragen.7
+§§ 5 und 6.8
+§ 7. Der Staat stellt den Bezirksbehörden die Amtsräume zur Amtsräume
 Verfügung.
-§ 8. Die Bezirksbehörden erstatten den vorgesetzten Behörden Berichterstattung12
+§ 8. Die Bezirksbehörden erstatten den vorgesetzten Behörden Berichterstattung
 jährlich Bericht über ihre Tätigkeit.
 
-1. 7. 10 - 69
+1. 1. 14 - 83
 
 1
 
@@ -47,19 +48,19 @@ jährlich Bericht über ihre Tätigkeit.
 Bezirksverwaltungsgesetz (BezVG)
 
 C. Einzelne Behörden
-Bezirksrat12
+Bezirksrat
 a. Bestellung
 
-§ 9. 1 Die Stimmberechtigten eines Bezirks wählen12
+§ 9. 1 Die Stimmberechtigten eines Bezirks wählen10
 a. die Statthalterin oder den Statthalter als Präsidentin bzw. Präsidenten des Bezirksrates,
-b. vier weitere Mitglieder in den Bezirken Zürich und Winterthur
-und zwei weitere Mitglieder in übrigen Bezirken,
+b. vier weitere Mitglieder in den Bezirken Zürich und Winterthur und
+zwei weitere Mitglieder in übrigen Bezirken,
 c. zwei Ersatzmitglieder.
-2 Der Bezirksrat stellt den Ratsschreiber und die allfälligen Stellvertreter an.8
+2 Der Bezirksrat stellt den Ratsschreiber und die allfälligen Stellvertreter an.7
 3 Der Ratsschreiber leitet unter der Aufsicht des Präsidenten die
 Kanzlei.
 
-b. Aufgaben12
+b. Aufgaben
 
 § 10. 1 Dem Bezirksrat obliegen vor allem die Aufsicht über die
 Gemeinden und der Entscheid über Rechtsmittel in Gemeindesachen;
@@ -67,23 +68,23 @@ besondere Bestimmungen sind vorbehalten.
 2 Der Bezirksrat besorgt die Bezirksaufgaben, für die keine andere
 Behörde zuständig ist.
 
-Statthalteramt12
+Statthalteramt
 a. Bestellung
 
-§ 11. Die Statthalterin oder der Statthalter12 leitet das Statthalteramt und übt dessen Entscheidungsbefugnisse aus. Sie oder er bestimmt
+§ 11. Die Statthalterin oder der Statthalter10 leitet das Statthalteramt und übt dessen Entscheidungsbefugnisse aus. Sie oder er bestimmt
 mit Genehmigung des Regierungsrates einen oder mehrere Stellvertreter. Sie oder er teilt ihnen die Aufgaben zu.
 
-b. Aufgaben12
+b. Aufgaben
 
 § 12. 1 Dem Statthalteramt obliegen vor allem die Aufsicht über
 die Ortspolizei, das Strassenwesen der Gemeinden und das Feuerwehrwesen, der Entscheid über Rechtsmittel aus diesen Gebieten und
-die Handhabung des Übertretungsstrafrechts; besondere Bestimmungen sind vorbehalten.13
-2 Das Statthalteramt kann sich der Hilfe der Polizei und der
-Gemeindebehörden bedienen.
-3 Die Statthalterin oder der Statthalter vollzieht besondere Aufträge des Regierungsrates.11
+die Handhabung des Übertretungsstrafrechts; besondere Bestimmungen sind vorbehalten.12
+2 Das Statthalteramt kann sich der Hilfe der Polizei und der Gemeindebehörden bedienen.
+3 Die Statthalterin oder der Statthalter vollzieht besondere Aufträge
+des Regierungsrates.9
 
 D. Schlussbestimmungen
-Aufhebung bisherigen Rechts12
+Aufhebung bisherigen Rechts
 
 § 13. Die nachstehenden Gesetze werden aufgehoben:
 a. das Gesetz betreffend die Einteilung des Kantons in Bezirke,
@@ -97,38 +98,41 @@ Bezirksverwaltungsgesetz (BezVG)
 
 173.1
 
-§ 14. Die nachstehenden Gesetze werden wie folgt geändert: . . .5 Änderung
+§ 14. Die nachstehenden Gesetze werden wie folgt geändert: . . .4 Änderung
 bisherigen
-Rechts12
+Rechts
 
 § 15. 1 Dieses Gesetz untersteht der Volksabstimmung.
-2 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens6.
+2 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens5.
 
 1
 
 OS 49, 363.
 LS 131.1.
 3 LS 173.4.
-4 LS 177.1.
-5 Text siehe OS 49, 363.
-6 In Kraft seit 1. Juli 1985 (OS 49, 369).
-7 Fassung gemäss G Bildung Bezirk Dietikon vom 10. März 1985 (OS 49, 406).
+4 Text siehe OS 49, 363.
+5 In Kraft seit 1. Juli 1985 (OS 49, 369).
+6 Fassung gemäss G Bildung Bezirk Dietikon vom 10. März 1985 (OS 49, 406).
 In Kraft seit 1. Juli 1989 (OS 50, 455).
-8 Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli
+7 Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli
 1999 (OS 55, 62).
-9 Aufgehoben durch G vom 27. September 1998 (OS 54, 752). In Kraft seit
+8 Aufgehoben durch G vom 27. September 1998 (OS 54, 752). In Kraft seit
 1. Juli 1999 (OS 55, 62).
-10 Fassung gemäss Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573).
-In Kraft seit 1. Januar 2010 (OS 63, 152).
-11 Eingefügt durch G über die politischen Rechte vom 14. September 2009 (OS
+9 Eingefügt durch G über die politischen Rechte vom 14. September 2009 (OS
 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
-12 Fassung gemäss G über die politischen Rechte vom 14. September 2009 (OS
+10 Fassung gemäss G über die politischen Rechte vom 14. September 2009 (OS
 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
-13 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+11 Streichung der Marginalnummerierung gemäss G über die politischen Rechte
+vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar
 2010.
+12 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+2010.
+13 Fassung gemäss Kinder- und Jugendhilfegesetz vom 14. März 2011 (OS 66,
+991; ABl 2010, 17). In Kraft seit 1. Januar 2012.
+14 Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
 2
 
-1. 7. 10 - 69
+1. 1. 14 - 83
 
 3
 
@@ -139,7 +143,7 @@ Bezirksverwaltungsgesetz (BezVG)
 Anhang
 
 Die Bezirke, ihre Hauptorte und die zugehörigen
-politischen Gemeinden7
+politischen Gemeinden6
 Bezirk Zürich: Stadt Zürich.
 Bezirk Affoltern: Hauptort Affoltern a. A. Zugehörige Gemeinden:
 Aeugst a. A., Affoltern a. A., Bonstetten, Hausen a. A., Hedingen,
@@ -154,19 +158,20 @@ Bezirk Hinwil: Hauptort Hinwil. Zugehörige Gemeinden: Bäretswil,
 Bubikon, Dürnten, Fischenthal, Gossau, Grüningen, Hinwil, Rüti,
 Seegräben, Wald und Wetzikon.
 Bezirk Uster: Hauptort Uster. Zugehörige Gemeinden: Dübendorf,
-Egg, Fällanden, Greifensee, Maur, Mönchaltorf, Schwerzenbach,
-Uster, Volketswil und Wangen-Brüttisellen.
-Bezirk Pfäffikon: Hauptort Pfäffikon. Zugehörige Gemeinden:
-Bauma, Fehraltorf, Hittnau, Illnau-Effretikon, Kyburg, Lindau, Pfäffikon, Russikon, Sternenberg, Weisslingen, Wila und Wildberg.
-Bezirk Winterthur: Hauptort Winterthur. Zugehörige Gemeinden:
-Altikon, Bertschikon, Brütten, Dägerlen, Dättlikon, Dinhard, Elgg,
-Ellikon a. d. Th., Elsau, Hagenbuch, Hettlingen, Hofstetten, Neftenbach, Pfungen, Rickenbach, Schlatt, Seuzach, Turbenthal, Wiesendangen, Winterthur und Zell.
+Egg, Fällanden, Greifensee, Maur, Mönchaltorf, Schwerzenbach, Uster, Volketswil und Wangen-Brüttisellen.
+Bezirk Pfäffikon: Hauptort Pfäffikon. Zugehörige Gemeinden: Bauma,
+Fehraltorf, Hittnau, Illnau-Effretikon, Kyburg, Lindau, Pfäffikon, Russikon, Sternenberg, Weisslingen, Wila und Wildberg.
+Bezirk Winterthur:14 Hauptort Winterthur. Zugehörige Gemeinden:
+Altikon, Brütten, Dägerlen, Dättlikon, Dinhard, Elgg, Ellikon a. d. Th.,
+Elsau, Hagenbuch, Hettlingen, Hofstetten, Neftenbach, Pfungen,
+Rickenbach, Schlatt, Seuzach, Turbenthal, Wiesendangen, Winterthur
+und Zell.
 Bezirk Andelfingen: Hauptort Andelfingen. Zugehörige Gemeinden:
 Adlikon, Andelfingen, Benken, Berg a. I., Buch a. I., Dachsen, Dorf,
 Feuerthalen, Flaach, Flurlingen, Henggart, Humlikon, Kleinandelfingen,
 Laufen-Uhwiesen, Marthalen, Oberstammheim, Ossingen, Rheinau,
-Thalheim a. d. Th., Trüllikon, Truttikon, Unterstammheim, Volken
-und Waltalingen.
+Thalheim a. d. Th., Trüllikon, Truttikon, Unterstammheim, Volken und
+Waltalingen.
 
 4
 
@@ -184,6 +189,6 @@ Bezirk Dietikon: Hauptort Dietikon. Zugehörige Gemeinden: Aesch,
 Birmensdorf, Dietikon, Geroldswil, Oberengstringen, Oetwil a. d. L.,
 Schlieren, Uitikon, Unterengstringen, Urdorf und Weiningen.
 
-1. 7. 10 - 69
+1. 1. 14 - 83
 
 5
