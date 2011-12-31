@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/735"
 title: "Ordinanza del 26 novembre 2003 concernente il mercato delle uova (Ordinanza sulle uova, OU)"
 short: "OU"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/735/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-735-20080101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/735/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-735-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente il mercato delle uova
 916.371
 
 (Ordinanza sulle uova, OU)
-del 26 novembre 2003 (Stato 1° gennaio 2008)
+del 26 novembre 2003 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 177 capoverso 1 della legge federale del 29 aprile 19981
@@ -28,7 +28,8 @@ ordina:
 Sezione 1: Campo d’applicazione
 Art. 13
 La presente ordinanza si applica alle uova di volatili in guscio, ai prodotti di uova
-essiccati e ad altri prodotti di uova delle voci di tariffa riportate nell’allegato4.
+essiccati e ad altri prodotti di uova delle voci di tariffa riportate nell’allegato 1
+numero 5 dell’ordinanza del 26 ottobre 20114 sulle importazioni agricole.
 
 Sezione 2: Importazione
 Art. 2
@@ -36,11 +37,11 @@ Art. 2
 Importazione di uova destinate al consumo e
 di uova di trasformazione
 
-1 Per quanto riguarda le uova di galline «Gallus domesticus», le quote del contingen-
+1 Per quanto riguarda le uova di galline Gallus domesticus, le quote del contingente
 
-te doganale parziale per le uova destinate al consumo e per le uova di trasformazione
+doganale parziale per le uova destinate al consumo e per le uova di trasformazione
 sono assegnate secondo l’ordine di accettazione della dichiarazione doganale d’importazione.5
-2 Le uova destinate al consumo che non provengono da galline «Gallus domesticus»
+2 Le uova destinate al consumo che non provengono da galline Gallus domesticus
 
 possono essere importate senza computo sul quantitativo del contingente doganale
 parziale da assegnare.
@@ -51,13 +52,13 @@ RS 910.1
 2
 RS 817.0
 3
-Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4923).
+Nuovo testo giusta il n. 9 dell’all. 7 all’O del 26 ott. 2011 sulle importazioni agricole, in
+vigore dal 1° gen. 2012 (RU 2011 5325).
 4
-RS 632.10, All.
+RS 916.01
 5
 Nuovo testo giusta il n. 58 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
+1° mag. 2007 (RU 2007 1469).
 
 1
 
@@ -93,7 +94,7 @@ uova; la trasformazione deve essere documentata. Alle importazioni si applicano 
 analogia le disposizioni dell’articolo 14 della legge del 18 marzo 20059 sulle dogane
 e degli articoli 50 e seguenti dell’ordinanza del 1° novembre 200610 sulle dogane.
 
-Sezione 3: Stampigliatura delle uova di galline «Gallus domesticus»
+Sezione 3: Stampigliatura delle uova di galline Gallus domesticus
 Art. 6
 1 Le uova indigene devono essere stampigliate singolarmente prima della messa in
 commercio, quelle estere prima della loro importazione. Fanno eccezione le uova da
@@ -113,11 +114,11 @@ Come abbreviazione è ammesso esclusivamente il codice ISO-2 ai sensi dell’ele
 2
 
 Nuovo testo giusta il n. 58 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
+1° mag. 2007 (RU 2007 1469).
 Nuovo testo giusta il n. 58 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
+1° mag. 2007 (RU 2007 1469).
 Nuovo testo giusta il n. 58 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
+1° mag. 2007 (RU 2007 1469).
 RS 631.0
 RS 631.01
 Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3061).
@@ -176,7 +177,7 @@ alla metà dei costi di costruzione.
 La tariffa d’uso può essere consultata e ordinata presso la Direzione generale delle
 dogane, Monbijoustrasse 40, 3003 Berna.
 Nuovo testo giusta il n. 58 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
+1° mag. 2007 (RU 2007 1469).
 RS 910.13
 Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3061).
 RS 913.1
@@ -223,30 +224,15 @@ Abrogato dal n. IV 73 dell'O del 22 ago. 2007 concernente l'aggiornamento formal
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 [RU 1999 126, 2001 2513, 2002 2841]
 
-916.371
-
 Mercato delle uova
 
-Allegato
-(art. 1)
-Voce di tariffa
+916.371
+Allegato19
 
-Designazione della merce
+19
 
-0407.0010, 0090
-
-Uova di volatili, in guscio, fresche, conservate o cotte
-
-0408.1110, 1190, Tuorli, freschi, essiccati, cotti in acqua o al vapore, modellati,
-1910, 1990
-congelati o altrimenti conservati, anche con aggiunta di zuccheri
-o di altri dolcificanti
-0408.9110, 9190, Uova di volatili, sgusciate, fresche, essiccate, cotte in acqua o al
-9910, 9990
-vapore, modellate, congelate o altrimenti conservate, anche con
-aggiunta di zuccheri o di altri dolcificanti
-3502.1110, 1190, Ovoalbumina, per scopi non scientifici
-1910, 1990
+Abrogato dal n. 9 dell’all. 7 all’O del 26 ott. 2011 sulle importazioni agricole, con effetto
+dal 1° gen. 2012 (RU 2011 5325).
 
 5
 

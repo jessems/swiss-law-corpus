@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/735"
 title: "Ordonnance du 26 novembre 2003 sur le marché des ufs (Ordonnance sur les ufs, OO)"
 short: "OO"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/735/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-735-20080101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/735/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-735-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le marché des œufs
 916.371
 
 (Ordonnance sur les œufs, OO)
-du 26 novembre 2003 (Etat le 1er janvier 2008)
+du 26 novembre 2003 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
@@ -28,9 +28,10 @@ Section 1
 Champ d’application
 
 Art. 13
-La présente ordonnance s’applique aux œufs d’oiseaux en coquille ainsi qu’aux
-produits à base d’œufs séchés et autres que séchés figurant sous les numéros du tarif
-douanier4 indiqués en annexe.
+La présente ordonnance s’applique aux œufs d’oiseaux en coquille et aux produits à
+base d’œufs séchés et autres que séchés figurant sous les numéros tarifaires indiqués
+dans l’annexe 1, ch. 5, de l’ordonnance du 26 octobre 2011 sur les importations
+agricoles4.
 
 Section 2
 
@@ -61,10 +62,10 @@ RS 910.1
 2
 RS 817.0
 3
-Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le
-1er janv. 2005 (RO 2004 4923).
+Nouvelle teneur selon le ch. 9 de l’annexe 7 à l’O du 26 oct. 2011 sur les produits
+agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
 4
-RS 632.10 annexe
+RS 916.01
 
 1
 
@@ -123,11 +124,11 @@ le tarif d’usage11, tel qu’il figure dans la version du 1er janvier 2004, es
 2
 
 Nouvelle teneur selon le ch. 58 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 Nouvelle teneur selon le ch. 58 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 Nouvelle teneur selon le ch. 58 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 RS 631.0
 RS 631.01
 Nouvelle teneur selon le ch. I de l’O du 23 juin 2004 (RO 2004 3061).
@@ -193,7 +194,7 @@ maximum à la moitié des coûts de construction.
 15
 
 Nouvelle teneur selon le ch. 58 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 RS 910.13
 Nouvelle teneur selon le ch. I de l’O du 23 juin 2004 (RO 2004 3061).
 RS 913.1
@@ -244,31 +245,15 @@ Abrogés par le ch. IV 73 de l’O du 22 août 2007 relative à la mise à jour 
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 [RO 1999 126, 2001 2513, 2002 2841]
 
-916.371
-
 Marché des œufs
 
-Annexe
-(art. 1)
-Numéro du tarif
-douanier
+916.371
+Annexe18
 
-Désignation de la marchandise
+18
 
-0407.0010, 0090
-
-œufs d’oiseaux en coquille, frais, conservés ou cuits
-
-0408.1110, 1190, jaunes d’œufs, frais, séchés, cuits à l’eau ou à la vapeur,
-1910, 1990
-moulés, congelés ou autrement conservés, additionnés de sucre
-ou d’autres édulcorants
-0408.9110, 9190, œufs d’oiseaux sans coquille, frais, séchés, cuits à l’eau ou à la
-9910, 9990
-vapeur, moulés, congelés ou autrement conservés, additionnés de
-sucre ou d’autres édulcorants
-3502.1110, 1190, ovalbumine, à des fins non techniques
-1910, 1990
+Abrogée par le ch. 9 de l’annexe 7 à l’O du 26 oct. 2011 sur les produits agricoles, avec
+effet au 1er janv. 2012 (RO 2011 5325).
 
 5
 
