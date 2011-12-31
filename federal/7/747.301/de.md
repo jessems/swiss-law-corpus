@@ -4,8 +4,8 @@ sr: "747.301"
 eli: "https://fedlex.data.admin.ch/eli/cc/1956/1369_1458_1473"
 title: "Seeschifffahrtsverordnung vom 20. November 1956"
 lang: "de"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1369_1458_1473/20070901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1956-1369_1458_1473-20070901-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1369_1458_1473/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1956-1369_1458_1473-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ Seeschifffahrtsverordnung1
 
 747.301
 
-vom 20. November 1956 (Stand am 1. September 2007)
+vom 20. November 1956 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5, 11, 12, 20, 21, 23, 24, 26, 30, 33, 47, 50, 62, 63, 84, 122
@@ -38,6 +38,10 @@ Art. 2
 Geschäftsführung des Schweizerischen Seeschiffsregisteramtes wird dem
 Grundbuchverwalter des Kantons Basel-Stadt übertragen.
 
+2 Das Schweizerische Seeschiffsregisteramt steht unter der Aufsicht des Eidgenössi-
+
+schen Justiz- und Polizeidepartements, das im Einvernehmen mit dem Eidgenössi-
+
 AS 1956 1369
 1
 Fassung gemäss Ziff. I der V vom 29. Juni 1977, in Kraft seit 1. Aug. 1977
@@ -50,8 +54,7 @@ SR 747.11
 Fassung gemäss Ziff. I der V vom 5. Mai 1993 (AS 1993 1710).
 5
 Bezeichnung gemäss Art. 1 des nicht veröffentlichten BRB vom 23. April 1980 über
-die Anpassung von bundesrechtlichen Erlassen an die neuen Bezeichnungen
-der Departemente und Ämter. Diese Änderung ist im ganzen Erlass berücksichtigt.
+die Anpassung von bundesrechtlichen Erlassen an die neuen Bezeichnungen der Departemente und Ämter. Diese Änderung ist im ganzen Erlass berücksichtigt.
 
 1
 
@@ -59,9 +62,7 @@ der Departemente und Ämter. Diese Änderung ist im ganzen Erlass berücksichtig
 
 Seeschifffahrt
 
-2 Das Schweizerische Seeschiffsregisteramt steht unter der Aufsicht des Eidgenössi-
-
-schen Justiz- und Polizeidepartements, das im Einvernehmen mit dem Eidgenössischen Finanzdepartement6 die Entschädigung des Grundbuchverwalters des Kantons
+schen Finanzdepartement6 die Entschädigung des Grundbuchverwalters des Kantons
 Basel-Stadt bestimmt.
 
 3. Schweizerische Konsulate
@@ -94,8 +95,7 @@ Voraussetzungen nach dem Seeschifffahrtsgesetz und dieser Verordnung erfüllt si
 2
 
 Bezeichnung gemäss Art. 1 des nicht veröffentlichten BRB vom 23. April 1980 über die
-Anpassung von bundesrechtlichen Erlassen an die neuen Bezeichnungen
-der Departemente und Ämter. Diese Änderung ist im ganzen Erlass berücksichtigt.
+Anpassung von bundesrechtlichen Erlassen an die neuen Bezeichnungen der Departemente und Ämter. Diese Änderung ist im ganzen Erlass berücksichtigt.
 Fassung gemäss Ziff. I der V vom 29. Juni 1977, in Kraft seit 1. Aug. 1977
 (AS 1977 1338).
 Fassung gemäss Ziff. I der V vom 5. Mai 1993 (AS 1993 1710).
@@ -278,7 +278,7 @@ F
 Eingefügt durch Ziff. I der V vom 5. Mai 1993 (AS 1993 1710).
 Eingefügt durch Ziff. I der V vom 5. Mai 1993 (AS 1993 1710).
 Fassung gemäss Anhang Ziff. II 6 der Revisionsaufsichtsverordnung vom 22. Aug. 2007
-(SR 221.302.3).
+(AS 2007 3989).
 
 5
 
@@ -378,8 +378,7 @@ d.
 
 den Nachweis, dass auf dem Seeschiff keine vertraglichen Pfandrechte lasten
 oder, falls solche vorhanden sind, dass der Pfandgläubiger der Eintragung
-des Pfandrechts in schweizerischer Währung in das Register der schweizerischen Seeschiffe und der Unterstellung des Anspruches unter schweizerisches Recht zustimmt, und, falls der Pfandgläubiger Ausländer ist, dass
-dessen Pfandrecht nach Artikel 5d Absatz 4 zulässig ist.
+des Pfandrechts in schweizerischer Währung in das Register der schweizerischen Seeschiffe und der Unterstellung des Anspruches unter schweizerisches Recht zustimmt, und, falls der Pfandgläubiger Ausländer ist, dass dessen Pfandrecht nach Artikel 5d Absatz 4 zulässig ist.
 
 3 Jede Änderung der angegebenen Tatsachen ist vom Schiffseigentümer unverzüg-
 
@@ -523,7 +522,7 @@ gesamten Ladegeschirrs anzuordnen.
 41
 
 Bezeichnung gemäss Anhang Ziff. 1 des Fernmeldegesetzes vom 21. Juni 1991, in Kraft
-seit 1. Mai 1992 [AS 1992 581]. Diese Änderung ist im ganzen Erlass berücksichtigt.
+seit 1. Mai 1992 (AS 1992 581). Diese Änderung ist im ganzen Erlass berücksichtigt.
 Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
 (AS 1989 220).
 Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
@@ -547,8 +546,7 @@ IV. Bestand der Schiffsbesatzung42
 Art. 12
 1 Der Bestand der Schiffsbesatzung eines schweizerischen Seeschiffes nach Zahl und
 
-Befähigung muss, unter Berücksichtigung der in der Seeschifffahrt geltenden
-Gebräuche, genügend sein, damit die Sicherheit des Schiffes und der Schifffahrt und
+Befähigung muss, unter Berücksichtigung der in der Seeschifffahrt geltenden Gebräuche, genügend sein, damit die Sicherheit des Schiffes und der Schifffahrt und
 der Schutz des menschlichen Lebens auf See gewährleistet sind, und damit der
 Schiffsdienst ordnungsgemäss durchgeführt, die Bestimmungen über die Arbeitszeit
 eingehalten und eine übermässige Beanspruchung der Schiffsbesatzung durch Überzeitarbeit nach Möglichkeit vermieden werden können.
@@ -567,10 +565,9 @@ gebaut und fertig gestellt worden sind, finden die Bestimmungen der Artikel 6–
 des Internationalen Übereinkommens vom 18. Juni 194945 über die Quartierräume
 der Besatzung an Bord von Schiffen Anwendung.
 2 ...46
-3 Dieselben
+3 Dieselben Bestimmungen des Internationalen Übereinkommens finden auch An-
 
-Bestimmungen des Internationalen Übereinkommens finden auch
-Anwendung auf schweizerische Seeschiffe, welche weniger als 500 Bruttoregistertonnen aufweisen, soweit dies durchführbar und tragbar ist.
+wendung auf schweizerische Seeschiffe, welche weniger als 500 Bruttoregistertonnen aufweisen, soweit dies durchführbar und tragbar ist.
 
 42
 43
@@ -615,24 +612,24 @@ ist.
 3 Die Löschung der Anmerkung erfolgt auf schriftliches Begehren des Eigentümers
 
 und des Mieters. Ist der Mietvertrag dahingefallen, so kann der Mieter vom Eigentümer und dieser vom Mieter verlangen, dass er die Löschung der Anmerkung bewillige. Der Mieter hat dieses Recht auch dann, wenn der Eigentümer auf die Anmerkung verzichtet hat.
-4 Für die Vormerkung der Schiffsmiete gemäss Artikel 92 Absatz 449 und eines
-Chartervertrages gemäss Artikel 94 Absatz 3 des Seeschifffahrtsgesetzes finden die
-Bestimmungen der Artikel 70, 71 und 72 der Verordnung vom 22. Februar 191050
-betreffend das Grundbuch entsprechende Anwendung.51
+4 Für die Vormerkung der Schiffsmiete gemäss Artikel 92 Absatz 4 und eines Char-
+
+tervertrages gemäss Artikel 94 Absatz 3 des Seeschifffahrtsgesetzes finden die
+Bestimmungen der Artikel 81 und 82 der Grundbuchverordnung vom 23. September
+201149 entsprechende Anwendung.50
 
 47
 48
 49
 50
-51
 
 Anhang II der vorliegenden V.
 Fassung des Tit. gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967
 (AS 1966 1475).
-Heute: Abs. 5.
 SR 211.432.1
-Eingefügt durch Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967
-(AS 1966 1475).
+Eingefügt durch Ziff. I des BRB vom 4. Nov. 1966 (AS 1966 1475). Fassung gemäss
+Anhang Ziff. 4 der Grundbuchverordnung vom 23. Sept. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4659).
 
 11
 
@@ -646,10 +643,10 @@ Art. 16
 1 Der Kapitän hat Seeleute unter 18 Jahren in der Musterrolle unter besonderem
 
 Hinweis auf ihr Geburtsdatum einzutragen.
-2 Personen unter 15 Jahren dürfen nicht an Bord schweizerischer Seeschiffe beschäf-
+2 Personen unter 15 Jahren dürfen nicht an Bord schweizerischer Seeschiffe be-
 
-tigt werden.52
-3 ...53
+schäftigt werden.51
+3 ...52
 
 II. Ärztliche Untersuchung
 1. Ärztliches Tauglichkeitszeugnis
@@ -658,19 +655,19 @@ Art. 17
 
 einem ärztlichen Zeugnis nachweist, dass er für den vorgesehenen Dienst tauglich
 und von keiner Krankheit befallen ist, die andere Personen an Bord gefährden könnte. Das Zeugnis ist von einem im Lande, in welchem die Untersuchung stattfindet,
-anerkannten und vom Reeder bezeichneten Arzt auszustellen.54
+anerkannten und vom Reeder bezeichneten Arzt auszustellen.53
 2 Für die Art der ärztlichen Untersuchung sind die Bestimmungen des vom Schwei-
 
 zerischen Seeschifffahrtsamt herausgegebenen Formulars eines ärztlichen Tauglichkeitszeugnisses massgebend. Das Seeschifffahrtsamt kann ausnahmsweise Abweichungen von einzelnen, im ärztlichen Tauglichkeitszeugnis vorgesehenen Mindestanforderungen gewähren, wenn sie für die Ausübung einer Funktion an Bord nicht
-unerlässlich sind.55
+unerlässlich sind.54
 3 Die erste ärztliche Untersuchung hat vor der ersten Anmusterung an Bord eines
 
 schweizerischen Seeschiffes stattzufinden.
 
+51
 52
 53
 54
-55
 
 12
 
@@ -690,8 +687,8 @@ Verordnung
 Art. 18
 1 Jeder Seemann muss mindestens alle zwei Jahre ärztlich untersucht werden. Für
 
-Jugendliche unter 18 Jahren hat jedes Jahr eine Untersuchung stattzufinden.56
-2 ...57
+Jugendliche unter 18 Jahren hat jedes Jahr eine Untersuchung stattzufinden.55
+2 ...56
 3 Ausserdem hat eine erneute, den Umständen entsprechende ärztliche Untersuchung
 
 stattzufinden, wenn ein Seemann eine schwere Krankheit oder einen schweren Unfall
@@ -716,11 +713,11 @@ Art. 20
 
 und Maschinendienstes, für Rettungsbootsleute sowie Schiffsleute, die Brückenwache gehen, und die PTT-Betriebe stellen für die Funker an Bord eines Seeschiffes
 schweizerische Fähigkeitsausweise aus, wenn die erforderlichen Bedingungen erfüllt
-sind.58
+sind.57
 
+55
 56
 57
-58
 
 Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
 (AS 1989 220).
@@ -737,26 +734,23 @@ Seeschifffahrt
 2 Schweizerische Fähigkeitsausweise können auch ausländischen Staatsangehörigen,
 
 die an Bord schweizerischer Seeschiffe beschäftigt sind, ausgestellt werden, sofern
-sie solche für die Ausübung ihrer Tätigkeit an Bord nachweislich benötigen.59
+sie solche für die Ausübung ihrer Tätigkeit an Bord nachweislich benötigen.58
 3 Wer einen schweizerischen Fähigkeitsausweis erwerben will, hat sich darüber aus-
 
 zuweisen, dass er das vorgeschriebene Mindestalter erreicht, die erforderliche Prüfung bestanden und an Bord eines Seeschiffes während der vorgesehenen Fahrzeit
 Dienst geleistet hat. Die vorgeschriebenen Bedingungen gelten nur für die grosse
 Fahrt. Für beschränkte Fahrgebiete setzt das Schweizerische Seeschifffahrtsamt im
-Einzelfalle unter Berücksichtigung der in den Ausbildungsländern geltenden
-Bestimmungen die erforderlichen leichteren Bedingungen fest.
+Einzelfalle unter Berücksichtigung der in den Ausbildungsländern geltenden Bestimmungen die erforderlichen leichteren Bedingungen fest.
 4 In begründeten Fällen kann das Schweizerische Seeschifffahrtsamt einen zeitlich
 
-befristeten, provisorischen Fähigkeitsausweis ausstellen. Es beachtet dabei die
-Regeln der anwendbaren internationalen Übereinkommen.60
+befristeten, provisorischen Fähigkeitsausweis ausstellen. Es beachtet dabei die Regeln der anwendbaren internationalen Übereinkommen.59
 
 2. Mindestalter und Prüfung
 Art. 21
 1 Das Mindestalter beträgt für den Kapitän und den ersten Offizier des Maschinen-
 
 dienstes 23 Jahre, für den ersten Offizier des Deckdienstes und den zweiten Offizier
-des Maschinendienstes 21 Jahre und für alle weiteren Offiziere des Deck- und
-Maschinendienstes sowie für den Funker 20 Jahre.61
+des Maschinendienstes 21 Jahre und für alle weiteren Offiziere des Deck- und Maschinendienstes sowie für den Funker 20 Jahre.60
 2 Die Prüfung für den entsprechenden Dienstgrad ist an einer vom Schweizerischen
 
 Seeschifffahrtsamt anerkannten Seefahrtsschule zu bestehen, wobei die Prüfungsbedingungen dieser Schulen massgebend sind. Für Funker und Hilfsfunker wird die
@@ -765,10 +759,10 @@ Prüfung jedoch von den PTT-Betrieben durchgeführt.
 
 abzulegen, müssen sich aber ausweisen über:
 
+58
 59
 60
 61
-62
 
 14
 
@@ -782,7 +776,7 @@ eine Empfehlung des Reeders hinsichtlich ihrer Befähigung;
 
 c.
 
-die Teilnahme an einem zugelassenen praktischen Brandbekämpfungskurs.62
+die Teilnahme an einem zugelassenen praktischen Brandbekämpfungskurs.61
 
 Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
 (AS 1989 220).
@@ -823,7 +817,7 @@ Deckdienst, wovon ein Jahr als Vollmatrose, oder eineinhalb Jahre Deckdienst als
 
 für den Fähigkeitsausweis als dritter Offizier des Deckdienstes: Zweieinhalb
 Jahre Deckdienst, wovon ein Jahr als Vollmatrose, oder ein Jahr Deckdienst
-als Offiziersaspirant.63
+als Offiziersaspirant.62
 
 2 Für
 
@@ -835,19 +829,15 @@ IV. Arbeitszeit an Bord
 1. Normalarbeitszeit
 a. Wachegehende Seeleute des Deck-, Maschinen- und Funkdienstes
 Art. 23
-1 Die
+1 Die Normalarbeitszeit für wachegehende Offiziere und Seeleute des Deck-, Ma-
 
-Normalarbeitszeit für wachegehende Offiziere und Seeleute des Deck-,
-Maschinen- und Funkdienstes beträgt auf See und an Tagen der Ein- und Ausfahrt
-täglich acht Stunden, und zwar auch an Sonn- und gesetzlichen Feiertagen. Als
-gesetzliche Feiertage auf See und in den Häfen gelten der Neujahrstag, der Karfreitag, der Ostermontag, der Auffahrtstag, der Pfingstmontag, der Weihnachtstag und
-der Stephanstag.64
-
+schinen- und Funkdienstes beträgt auf See und an Tagen der Ein- und Ausfahrt täglich acht Stunden, und zwar auch an Sonn- und gesetzlichen Feiertagen. Als gesetzliche Feiertage auf See und in den Häfen gelten der Neujahrstag, der Karfreitag, der
+Ostermontag, der Auffahrtstag, der Pfingstmontag, der Weihnachtstag und der Stephanstag.63
 2 Auf See an einem Sonn- oder gesetzlichen Feiertag verbrachte Arbeitstage sind
 
 durch ebenso viele freie Tage in einem Hafen nach Weisung des Kapitäns auszugleichen. Ist dies aus Zeitmangel oder aus andern zwingenden Gründen nicht möglich,
+62
 63
-64
 
 Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967
 (AS 1966 1475).
@@ -869,11 +859,11 @@ täglich und am Samstag fünf Stunden.
 4 Pikettdienst an Sonn- und gesetzlichen Feiertagen und Nachtpikettdienst im Hafen
 
 und auf der Reede sind durch entsprechende Freizeit auszugleichen oder durch
-Zahlung einer im Heuervertrag aufgeführten Entschädigung abzugelten.65
+Zahlung einer im Heuervertrag aufgeführten Entschädigung abzugelten.64
 5 Im Hafen und auf der Reede ist Wachtdienst an Sonn- und gesetzlichen Feiertagen
 
 als Überzeit zu entschädigen; als Überzeit gilt auch Nachtwachdienst, wenn dabei
-die tägliche Arbeitsdauer nach Massgabe von Absatz 3 überschritten wird.66
+die tägliche Arbeitsdauer nach Massgabe von Absatz 3 überschritten wird.65
 
 b. Nicht wachegehende Seeleute des Deck- und Maschinendienstes
 Art. 24
@@ -890,7 +880,7 @@ acht Stunden täglich und am Samstag fünf Stunden.
 4 Für den Pikettdienst oder den Wachtdienst im Hafen und auf der Reede an Sonn-
 
 und gesetzlichen Feiertagen sowie während der Nacht gelten die Bestimmungen von
-Artikel 23 Absätze 4 und 5.67
+Artikel 23 Absätze 4 und 5.66
 
 c. Seeleute des allgemeinen Dienstes
 Art. 25
@@ -899,9 +889,9 @@ Art. 25
 Sonn- und Feiertagen täglich neun Stunden, gleichgültig ob sich das Schiff auf See,
 im Hafen, oder auf der Reede befindet. An Sonn- und gesetzlichen Feiertagen soll
 
+64
 65
 66
-67
 
 16
 
@@ -920,7 +910,7 @@ jedoch in der Regel nur die für die Bedienung und Verpflegung der Schiffsbesatz
 und allfälliger Passagiere erforderliche Arbeit verrichtet werden.
 2 Für die an Sonntagen geleistete Arbeit hat der Seemann des allgemeinen Dienstes
 Anspruch auf mindestens zwei freie Tage in jedem Monat. Ausserdem ist dem Seemann für die an jedem gesetzlichen Feiertag geleistete Arbeit ein freier Tag zu
-gewähren.68
+gewähren.67
 3 Die freien Tage sind in einem Hafen nach Weisung des Kapitäns zu gewähren. Ist
 
 dies aus Zeitmangel oder andern zwingenden Gründen nicht möglich, so ist für jeden
@@ -939,21 +929,21 @@ und auf grosser Fahrt wird täglich in drei Wachen eingeteilt.
 werden kann, der Dienst in zwei Wachen eingeteilt werden. Auf allen Seeschiffen in
 der grossen Küstenfahrt sowie auf Seeschiffen bis zu 4000 BRT unabhängig vom
 Fahrtgebiet kann der Kapitän in den Wachdienst einbezogen werden. Als grosse
-Küstenfahrt gilt die Fahrt zwischen allen Häfen Europas und den Häfen des Mittelländischen und des Schwarzen Meeres sowie die Fahrten ähnlicher Art in überseeischen Gewässern.69
+Küstenfahrt gilt die Fahrt zwischen allen Häfen Europas und den Häfen des Mittelländischen und des Schwarzen Meeres sowie die Fahrten ähnlicher Art in überseeischen Gewässern.68
 3 Die nicht in Wachen eingeteilten Seeleute sowie die Seeleute des allgemeinen
 
 Dienstes leisten auf See ihre Arbeitsstunden innerhalb einer Zeitspanne von 13
 aufeinander folgenden Stunden.
 4 Die Funker leisten auf See täglich acht Stunden Wachdienst nach den Bestimmun-
 
-gen des dem Internationalen Fernmeldevertrag vom 6. November 198270 beigefügten
+gen des dem Internationalen Fernmeldevertrag vom 6. November 198269 beigefügten
 Radioreglements. Ist das Schiff mit zusätzlichen automatischen Funkanlagen ausgerüstet, so kann das Schweizerische Seeschifffahrtsamt nach Anhören der beteiligten
 Kreise den Funker vom Wachdienst befreien. Nach Beendigung der allfälligen
 Instandstellungsarbeiten an den elektronischen Anlagen dürfen die Funker vom
 
+67
 68
 69
-70
 
 Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967
 (AS 1966 1475).
@@ -968,7 +958,7 @@ SR 0.784.16. Das Radioreglement ist in der AS nicht veröffentlicht (siehe SR
 
 Seeschifffahrt
 
-Kapitän zu Schreibarbeiten oder andern administrativen Arbeiten herangezogen werden.71
+Kapitän zu Schreibarbeiten oder andern administrativen Arbeiten herangezogen werden.70
 
 b. im Hafen und auf der Reede
 Art. 27
@@ -1000,7 +990,7 @@ wenn dies im Interesse des Schiffes, der Ladung und der sich an Bord befindenden
 Personen unumgänglich ist. Die Offiziere und Seeleute sind verpflichtet, die vom
 Kapitän angeordnete Überzeitarbeit zu leisten.
 
-71
+70
 
 18
 
@@ -1062,17 +1052,17 @@ Schlafräume, Kleider und eigenen Effekten.
 
 3 Der Heuervertrag kann für die gesamte Besatzung eine feste und einmalige Ent-
 
-schädigung für Überzeit vorsehen.72 Zusätzliche Arbeit im Sinne von Artikel 75
-Absatz 1 des Seeschifffahrtsgesetzes fällt nicht unter diese Regelung.73
+schädigung für Überzeit vorsehen.71 Zusätzliche Arbeit im Sinne von Artikel 75
+Absatz 1 des Seeschifffahrtsgesetzes fällt nicht unter diese Regelung.72
 4 Die Heuer, die im Sinne von Artikel 75 Absatz 1 des Seeschifffahrtsgesetzes zur
 
 Verteilung kommt oder die zur Berechnung der Vergütungen für Hilfeleistung und
 Bergung im Sinne von Artikel 75 Absatz 2 herangezogen wird, ist die Grundheuer
-unter Ausschluss jeglicher anderer Entschädigung.74
+unter Ausschluss jeglicher anderer Entschädigung.73
 
+71
 72
 73
-74
 
 Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
 (AS 1989 220).
@@ -1142,15 +1132,14 @@ Art. 35
 2 Der Kapitän oder ein anderer, von ihm bestimmter Seemann führt eine Kontrolle
 
 über sämtliche, im Laufe eines Monats oder einer Reise den Mitgliedern der Schiffsbesatzung verabreichten Nahrungsmittel nach Art und Menge. Diese Kontrolle ist
-vom Kapitän und vom Seemann, der sie geführt hat, zu unterzeichnen.75
+vom Kapitän und vom Seemann, der sie geführt hat, zu unterzeichnen.74
 3 Die
 
 geführten Kontrollen sind auf Verlangen dem Schweizerischen Seeschifffahrtsamt zur Einsicht auszuhändigen.
 
-4 Der
+4 Der Kapitän ist verpflichtet, mindestens einmal jede Woche den Zustand der Kü-
 
-Kapitän ist verpflichtet, mindestens einmal jede Woche den Zustand der
-Küche, der Lager- und Kühlräume und der Einrichtungen und Gerätschaften für die
+che, der Lager- und Kühlräume und der Einrichtungen und Gerätschaften für die
 Verpflegung der Schiffsbesatzung zu prüfen und die Zubereitung der Speisen zu
 überwachen. Missständen ist unverzüglich abzuhelfen. Wenn der Kapitän dazu nicht
 in der Lage ist, hat er unverzüglich den Reeder zu benachrichtigen, der sofort die
@@ -1173,7 +1162,7 @@ Art. 37
 gung, wegen Nichteinhaltung der Vorschriften über das Mindestalter, die ärztliche
 Untersuchung, die Arbeitseinteilung, die Arbeitszeit und Überzeitarbeit, sind schriftlich beim Kapitän einzureichen. Der Kapitän hat im Schiffstagebuch eine bei ihm
 
-75
+74
 
 Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967
 (AS 1966 1475).
@@ -1191,8 +1180,8 @@ lichen Abhilfemassnahmen getroffen haben, so kann er den Schweizerischen Seeschi
 
 VII. Ferienanspruch der Seeleute
 1. Umfang des Ferienanspruchs
-Art. 3876
-Der Mindestanspruch auf bezahlte Ferien bestimmt sich nach Artikel 329a des Obligationenrechts77.
+Art. 3875
+Der Mindestanspruch auf bezahlte Ferien bestimmt sich nach Artikel 329a des Obligationenrechts76.
 
 2. Durchführung des Ferienanspruches
 Art. 39
@@ -1215,8 +1204,8 @@ Dienste des Reeders bleibt und einwilligt, durch Zahlung abgegolten werden.
 
 Reeder. Den Wünschen und Interessen des Seemannes ist in billiger Weise Rechnung zu tragen.
 
+75
 76
-77
 
 22
 
@@ -1233,24 +1222,27 @@ Art. 40
 1 Während der Dauer der Ferien, einschliesslich der in die Ferien fallenden Sonn-
 
 und gesetzlichen Feiertage, hat der Seemann Anspruch auf Fortbezug der vereinbarten
-Heuer, unter Wegfall der Entschädigungen für Überzeitarbeit oder anderer zusätzlicher Vergütungen, sowie auf eine angemessene Verpflegungsentschädigung.
-Besteht im Zeitpunkt der Auflösung des Heuerverhältnisses ein Ferienanspruch, so
-ist für die nichtgewährten Ferientage dieselbe Heuer- und Verpflegungsentschädigung zu entrichten.
+Heuer, unter Wegfall der Entschädigungen für Überzeitarbeit oder anderer zusätzlicher Vergütungen, sowie auf eine angemessene Verpflegungsentschädigung. Besteht im Zeitpunkt der Auflösung des Heuerverhältnisses ein Ferienanspruch, so ist
+für die nichtgewährten Ferientage dieselbe Heuer- und Verpflegungsentschädigung
+zu entrichten.
 2 Die tägliche Verpflegungsentschädigung beträgt, sofern im Heuervertrag nichts
 
 anderes vereinbart worden ist, ebensoviel wie das für die Beiträge an die schweizerische Alters- und Hinterlassenenversicherung massgebliche Naturaleinkommen für
 einen Verpflegungstag in nichtlandwirtschaftlichen Berufen. Die Verpflegungsentschädigung ist vor Antritt der Ferien auszuzahlen.
 3 Ein bei Eintritt eines Schiffbruchs bestehender Ferienanspruch darf auf die in Artikel 86 des Seeschifffahrtsgesetzes vorgesehene Periode, während welcher eine
-Arbeitslosenentschädigung auszurichten ist, nicht angerechnet werden. Die Entschädigung für Arbeitslosigkeit infolge Schiffbruches gemäss Artikel 86 des Seeschifffahrtsgesetzes entspricht der Grundheuer zuzüglich der Verpflegungsentschädigung.78
+Arbeitslosenentschädigung auszurichten ist, nicht angerechnet werden. Die Entschädigung für Arbeitslosigkeit infolge Schiffbruches gemäss Artikel 86 des Seeschifffahrtsgesetzes entspricht der Grundheuer zuzüglich der Verpflegungsentschädigung.77
 
 VIII. Kranken- und Unfallversicherung
 1. Versicherungsträger
 Art. 41
 1 Die Versicherung gegen Krankheit und Berufsunfälle hat bei einer vom Eidgenös-
 
-sischen Justiz- und Polizeidepartement zum Geschäftsbetrieb in der Schweiz ermächtigten Versicherungsgesellschaft zu erfolgen. Verfügt der Reeder eines schweizerischen Seeschiffes für sein Personal über eine gemäss Krankenversicherungsgesetz vom 18. März 199479 vom Bund anerkannte eigene Krankenkasse, ist diese
-für die vorgeschriebene Krankenversicherung zugelassen.80
+sischen Justiz- und Polizeidepartement zum Geschäftsbetrieb in der Schweiz ermächtigten Versicherungsgesellschaft zu erfolgen. Verfügt der Reeder eines schweizerischen Seeschiffes für sein Personal über eine gemäss Krankenversicherungsgesetz vom 18. März 199478 vom Bund anerkannte eigene Krankenkasse, ist diese
+für die vorgeschriebene Krankenversicherung zugelassen.79
+2 Jeder Reeder eines schweizerischen Seeschiffes hat dem Schweizerischen Seeschifffahrtsamt ein Doppel des Versicherungsvertrages einzusenden. Dieses Amt hat
+vorgängig der Genehmigung die Eidgenössische Finanzmarktaufsicht80 oder gegebe-
 
+77
 78
 79
 80
@@ -1260,6 +1252,8 @@ Eingefügt durch Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967
 SR 832.10
 Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
 (AS 1989 220).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
 23
 
@@ -1267,8 +1261,7 @@ Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
 
 Seeschifffahrt
 
-2 Jeder Reeder eines schweizerischen Seeschiffes hat dem Schweizerischen Seeschifffahrtsamt ein Doppel des Versicherungsvertrages einzusenden. Dieses Amt hat
-vorgängig der Genehmigung das Bundesamt für Privatversicherungen81 oder gegebenenfalls das Bundesamt für Gesundheit82 anzuhören. Die Versicherungsgesellschaften sind verpflichtet, dem Schweizerischen Seeschifffahrtsamt von einer Auflösung oder Beendigung des Vertrages durch eingeschriebenen Brief Kenntnis zu
+nenfalls das Bundesamt für Gesundheit81 anzuhören. Die Versicherungsgesellschaften sind verpflichtet, dem Schweizerischen Seeschifffahrtsamt von einer Auflösung oder Beendigung des Vertrages durch eingeschriebenen Brief Kenntnis zu
 geben.
 
 2. Mindestleistungen; Mustervertrag
@@ -1276,7 +1269,7 @@ Art. 42
 1 Die Mindestleistungen und die weiteren Bestimmungen, die der Versicherungsver-
 
 trag zu enthalten hat, um der Versicherungspflicht des Reeders gemäss Artikel 84
-Absatz 3 des Seeschifffahrtsgesetzes zu genügen, werden nach Einladung der beteiligten Kreise zur Meinungsäusserung vom Bundesrat in einem Mustervertrag festgesetzt; dieser Mustervertrag wird der Verordnung im Anhang als Bestandteil beigefügt.83
+Absatz 3 des Seeschifffahrtsgesetzes zu genügen, werden nach Einladung der beteiligten Kreise zur Meinungsäusserung vom Bundesrat in einem Mustervertrag festgesetzt; dieser Mustervertrag wird der Verordnung im Anhang als Bestandteil beigefügt.82
 2 Die Vergütungen aus der Versicherung werden an eine allfällige Leistungspflicht
 
 des Versicherungsnehmers angerechnet.
@@ -1287,31 +1280,33 @@ Als Berufsunfälle gelten alle Unfälle, die sich bei Ausübung einer dienstlich
 Obliegenheit ereignen. Unfälle an Bord des Schiffes, beim Bootsverkehr von Schiff
 zu Schiff sowie vom Schiff zum Land und zurück gelten in allen Fällen als Berufsunfälle.
 
-4. ...84
+4. ...83
+Fünfter Abschnitt84: Haftungsbeträge
+I. Beschränkung der Haftung des Frachtführers
+Art. 4485
+1 Die Haftung des Seefrachtführers wird nach Artikel 105 Absatz 3 des Seeschiff-
 
+fahrtsgesetzes beschränkt:
 81
 82
 83
 84
+85
 
 24
 
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Anhang III der vorliegenden V.
 Aufgehoben durch Ziff. I der V vom 22. Dez. 1988 (AS 1989 220).
+Eingefügt durch Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
+(AS 1989 220).
+Ursprünglich vor dem fünften Abschnitt.
 
 Verordnung
 
 747.301
 
-Fünfter Abschnitt85: Haftungsbeträge
-I. Beschränkung der Haftung des Frachtführers
-Art. 4486
-1 Die Haftung des Seefrachtführers wird nach Artikel 105 Absatz 3 des Seeschiff-
-
-fahrtsgesetzes beschränkt:
 a.
 
 für jedes Stück oder jede Beförderungseinheit auf 666.67 Rechnungseinheiten;
@@ -1329,30 +1324,36 @@ auf den von den Parteien vereinbarten Tag.
 Absatz 1 Buchstabe b auf eine Rechnungseinheit beschränkt.
 
 II. ...
-Art. 44a87
+Art. 44a86
 
-Sechster Abschnitt88: Verfahrensrechtliche Bestimmungen
+Sechster Abschnitt87: Verfahrensrechtliche Bestimmungen
 Erster Unterabschnitt:
-Haftungsbeschränkung durch Einrichtung eines Haftungsfonds89
+Haftungsbeschränkung durch Einrichtung eines Haftungsfonds88
 I. Eröffnung des Verfahrens
 1. Antrag und richterlicher Beschluss
-Art. 4590
+Art. 4589
 1 Der Reeder eines See- oder Binnenschiffes, der nach Artikel 49 Absatz 1 oder 126
 
 Absatz 2 des Seeschifffahrtsgesetzes seine Haftung durch Errichtung eines oder
 mehrerer Haftungsfonds beschränken will, stellt dem Richter Antrag auf Eröffnung
 des Verfahrens und bezeichnet die Höhe der zu errichtenden Haftungsfonds sowie
+die Gläubiger, denen gegenüber er sich auf die Haftungsbeschränkung berufen will;
+er gibt den Grund und die Höhe der Forderungen an.
+2 Der Richter beschliesst, sofern die Voraussetzungen für eine beschränkte Haftung
 
-85
+glaubhaft gemacht worden sind, unverzüglich die Eröffnung des Verfahrens, setzt
+die Fristen für die Errichtung der Haftungsfonds fest, bezeichnet die Gläubiger, auf
+die sich die Verfahren nach dem Antrag erstrecken, und ernennt einen Sachwalter.
+Der Richter kann den Sachwalter jederzeit abberufen und ersetzen.
+3 Sind mehrere Haftungsfonds zu errichten, so finden die nachstehenden Bestim-
+
+mungen für jeden einzelnen Haftungsfonds Anwendung.
+
 86
 87
 88
 89
-90
 
-Eingefügt durch Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
-(AS 1989 220).
-Ursprünglich vor dem fünften Abschnitt.
 Aufgehoben durch Ziff. I der V vom 3. Sept. 1997 (AS 1997 2186).
 Ursprünglich fünfter Abschnitt.
 Fassung des Tit. gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967
@@ -1366,17 +1367,6 @@ Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
 
 Seeschifffahrt
 
-die Gläubiger, denen gegenüber er sich auf die Haftungsbeschränkung berufen will;
-er gibt den Grund und die Höhe der Forderungen an.
-2 Der Richter beschliesst, sofern die Voraussetzungen für eine beschränkte Haftung
-
-glaubhaft gemacht worden sind, unverzüglich die Eröffnung des Verfahrens, setzt
-die Fristen für die Errichtung der Haftungsfonds fest, bezeichnet die Gläubiger, auf
-die sich die Verfahren nach dem Antrag erstrecken, und ernennt einen Sachwalter.
-Der Richter kann den Sachwalter jederzeit abberufen und ersetzen.
-3 Sind mehrere Haftungsfonds zu errichten, so finden die nachstehenden Bestim-
-
-mungen für jeden einzelnen Haftungsfonds Anwendung.
 4 Der Reeder trägt die Kosten des Verfahrens, einschliesslich der Kosten des Sach-
 
 walters.
@@ -1392,22 +1382,27 @@ Einstellung des Verfahrens gehemmt.
 3 Nach Errichtung der Haftungsfonds und nach Leistung des Kostenvorschusses sind
 
 Arreste und Pfändungen für Forderungen, auf die sich das Verfahren erstreckt, von
-Amtes wegen aufzuheben, soweit noch keine Verwertung stattgefunden hat.91
+Amtes wegen aufzuheben, soweit noch keine Verwertung stattgefunden hat.90
 
 3. Sachwalter
 Art. 47
 1 Der Sachwalter erlässt die erforderlichen Mitteilungen und Aufforderungen, erstellt
 
 für jeden Haftungsfonds den Kollokationsplan und die Verteilungsliste und verteilt
-die Haftungsbeträge unter die Gläubiger.92
+die Haftungsbeträge unter die Gläubiger.91
 2 Gegen Verfügungen des Sachwalters kann innert zehn Tagen seit Kenntnisnahme
 
 bei der Aufsichtsbehörde gemäss den Artikeln 17 ff. des Schuldbetreibungs- und
-Konkursgesetzes93 Beschwerde geführt werden.
+Konkursgesetzes92 Beschwerde geführt werden.
+3 Die Mitteilungen und Aufforderungen des Sachwalters an die Gläubiger erfolgen
 
+mittels eingeschriebenem Brief. Ist der Wohnort eines Gläubigers unbekannt oder
+eine Zustellung durch die Post nicht möglich, so erfolgt eine öffentliche Bekanntmachung im Schweizerischen Handelsamtsblatt sowie gegebenenfalls in ausländischen Publikationsorganen. Wohnt ein Gläubiger im Ausland an unbekannter Adresse, so hat der Sachwalter der diplomatischen oder konsularischen Vertretung des
+betreffenden Landes von der öffentlichen Bekanntmachung Kenntnis zu geben.
+
+90
 91
 92
-93
 
 26
 
@@ -1421,12 +1416,6 @@ Verordnung
 
 747.301
 
-3 Die Mitteilungen und Aufforderungen des Sachwalters an die Gläubiger erfolgen
-
-mittels eingeschriebenem Brief. Ist der Wohnort eines Gläubigers unbekannt oder
-eine Zustellung durch die Post nicht möglich, so erfolgt eine öffentliche Bekanntmachung im Schweizerischen Handelsamtsblatt sowie gegebenenfalls in ausländischen Publikationsorganen. Wohnt ein Gläubiger im Ausland an unbekannter Adresse, so hat der Sachwalter der diplomatischen oder konsularischen Vertretung des
-betreffenden Landes von der öffentlichen Bekanntmachung Kenntnis zu geben.
-
 4. Mitteilung an die Gläubiger
 Art. 48
 1 Der Sachwalter teilt allen Gläubigern, auf die sich das Verfahren erstreckt, den
@@ -1437,15 +1426,10 @@ Beschluss über die Eröffnung des Verfahrens unter Angabe des Datums mit.
 halten:
 a.
 
-Name und Wohnsitz des Reeders sowie Name, Staatsangehörigkeit und
-Registerort des Schiffes;
+Name und Wohnsitz des Reeders sowie Name, Staatsangehörigkeit und Registerort des Schiffes;
 
-b.94 Höhe und Art der Berechnung der Haftungsfonds sowie Datum und Art der
+b.93 Höhe und Art der Berechnung der Haftungsfonds sowie Datum und Art der
 Leistung;
-
-94
-95
-
 c.
 
 Unfallereignis oder Reise, auf welche sich die Forderungen der Gläubiger
@@ -1455,7 +1439,7 @@ d.
 
 Betrag der Forderung des einzelnen Gläubigers gemäss Antrag des Reeders;
 
-e.95
+e.94
 
 Hinweis, dass jeder Gläubiger binnen 60 Tagen seit Postaufgabe der Mitteilung oder seit der öffentlichen Bekanntmachung im Schweizerischen Handelsamtsblatt gegen den Reeder Klage auf Errichtung höherer Haftungsfonds
 einreichen kann, widrigenfalls die vom Reeder errichteten Haftungsfonds als
@@ -1475,9 +1459,21 @@ h.
 
 Name und Adresse des Sachwalters.
 
+3 Auf Antrag des Reeders hat der Sachwalter in öffentlicher Bekanntmachung auch
+
+weitere, dem Reeder nicht bekannte oder von ihm nicht genannte Gläubiger aufzufordern, ihre Forderungen, für die sie aus einem Haftungsfonds befriedigt werden
+sollen, innert der Frist nach Absatz 2 Buchstabe e unter Einlegung der Beweismittel
+anzumelden.95
+
+93
+94
+95
+
 Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
 (AS 1989 220).
 Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
+(AS 1989 220).
+Eingefügt durch Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
 (AS 1989 220).
 
 27
@@ -1486,43 +1482,41 @@ Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
 
 Seeschifffahrt
 
-3 Auf Antrag des Reeders hat der Sachwalter in öffentlicher Bekanntmachung auch
-
-weitere, dem Reeder nicht bekannte oder von ihm nicht genannte Gläubiger aufzufordern, ihre Forderungen, für die sie aus einem Haftungsfonds befriedigt werden
-sollen, innert der Frist nach Absatz 2 Buchstabe e unter Einlegung der Beweismittel
-anzumelden.96
-
-II. Feststellung der Haftungsfonds97
+II. Feststellung der Haftungsfonds96
 1. Gerichtliche Beurteilung auf Antrag des Gläubigers
-Art. 4998
+Art. 4997
 1 Der Gläubiger, auf dessen Forderung sich das Verfahren erstreckt, kann binnen
 
 60 Tagen seit Postaufgabe der Mitteilung des Sachwalters über die Eröffnung des
 Verfahrens oder seit der öffentlichen Bekanntmachung im Schweizerischen Handelsamtsblatt, wenn keine persönliche Mitteilung erfolgt ist, beim Richter auf Feststellung höherer als der vom Reeder errichteten Haftungsfonds klagen, widrigenfalls
-diese als anerkannt gelten.99
+diese als anerkannt gelten.98
 2 Obsiegt der klagende Gläubiger, so fällt ihm der Mehrbetrag des Haftungsfonds bis
 
-zur Höhe seiner Forderung mit Einschluss seiner Prozesskosten zu.100 Ein übersteigender Betrag fällt an die übrigen Gläubiger. Haben mehrere Gläubiger gemeinsam
+zur Höhe seiner Forderung mit Einschluss seiner Prozesskosten zu.99 Ein übersteigender Betrag fällt an die übrigen Gläubiger. Haben mehrere Gläubiger gemeinsam
 geklagt, so erfolgt, vorbehältlich gegenteiliger Abrede, die Verteilung des Prozessergebnisses im Verhältnis der angemeldeten Forderungen.
 3 Setzt der Richter einen höheren Haftungsfonds fest, so bestimmt er gleichzeitig die
 
-Art und Frist der Leistung.101
+Art und Frist der Leistung.100
 
-2. Art der Errichtung und Berechnung der Haftungsfonds102
+2. Art der Errichtung und Berechnung der Haftungsfonds101
 Art. 50
 1 Wer einen Haftungsfonds errichten will, hat diesen bei der kantonalen Depositen-
 
 anstalt nach Anordnung des Richters zinsbringend zu hinterlegen. Anstelle der Hinterlegung kann der Richter eine unwiderrufliche Garantie einer schweizerischen
+Bank oder einer Versicherungsgesellschaft zugunsten des Gerichts vorsehen. In diesem Fall erhöht sich der sicherzustellende Haftungsbetrag um den Zins, der bei einer
+Hinterlegung erzielbar wäre. Der Richter kann bei hinreichenden Gründen die Frist
+für die Errichtung eines Haftungsfonds erstrecken.102
+
 96
 
-Eingefügt durch Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
-(AS 1989 220).
-97
 Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
 (AS 1989 220).
-98
+97
 Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967
 (AS 1966 1475).
+98
+Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
+(AS 1989 220).
 99
 Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
 (AS 1989 220).
@@ -1539,21 +1533,18 @@ Verordnung
 
 747.301
 
-Bank oder einer Versicherungsgesellschaft zugunsten des Gerichts vorsehen. In diesem Fall erhöht sich der sicherzustellende Haftungsbetrag um den Zins, der bei einer
-Hinterlegung erzielbar wäre. Der Richter kann bei hinreichenden Gründen die Frist
-für die Errichtung eines Haftungsfonds erstrecken.103
 2 Ist ein Haftungsfonds in Goldfranken, in besonderen Rechnungseinheiten oder in
 
 ausländischer Währung bestimmt, so findet eine Umrechnung in Schweizerfranken
-zu dem am Tage der Errichtung des Haftungsfonds geltenden Kurs statt.104
+zu dem am Tage der Errichtung des Haftungsfonds geltenden Kurs statt.103
 3 Ist nach Massgabe des anwendbaren ausländischen Rechtes die Haftung des Ree-
 
 ders nach dem Wert des Schiffes beschränkt, oder haftet nur das Schiff selber, so ist
 für das Verfahren in der Schweiz der Wert des Schiffes festzustellen und dieser
 Betrag zu leisten.
 
-3. Recht an den Haftungsfonds105
-Art. 51106
+3. Recht an den Haftungsfonds104
+Art. 51105
 1 Ein vom Reeder errichteter Haftungsfonds kann für andere Forderungen, die nicht
 
 aus diesem Fonds zu befriedigen sind, weder gepfändet noch verarrestiert werden.
@@ -1571,6 +1562,9 @@ erklären, ob er eine höhere Forderung geltend macht oder die vom Reeder angeme
 2 Erfolgt innert dieser Frist keine schriftliche Erklärung des Gläubigers, so wird die
 
 Forderung in der vom Reeder angegebenen Höhe dem Verfahren unterworfen.
+3 Die von den Gläubigern nach Artikel 48 Absatz 3 angemeldeten Forderungen sind
+
+dem gleichen Verfahren unterworfen wie die vom Reeder einbezogenen Forderungen, sofern der Reeder nicht innert 30 Tagen seit Mitteilung des Sachwalters Widerspruch erhebt.106
 
 103
 
@@ -1580,7 +1574,7 @@ Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
 (AS 1989 220).
 105 Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
 (AS 1989 220).
-106 Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
+106 Eingefügt durch Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
 (AS 1989 220).
 
 29
@@ -1589,19 +1583,16 @@ Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
 
 Seeschifffahrt
 
-3 Die von den Gläubigern nach Artikel 48 Absatz 3 angemeldeten Forderungen sind
-
-dem gleichen Verfahren unterworfen wie die vom Reeder einbezogenen Forderungen, sofern der Reeder nicht innert 30 Tagen seit Mitteilung des Sachwalters Widerspruch erhebt.107
 4 Ein Gläubiger, dessen Forderung dem Verfahren unterworfen wird, hat dadurch
 
-nicht auf die Geltendmachung der unbeschränkten Haftung wegen eigenen Verschuldens des Reeders verzichtet.108
+nicht auf die Geltendmachung der unbeschränkten Haftung wegen eigenen Verschuldens des Reeders verzichtet.107
 
 2. Fälligkeit und Berechnung der Forderungen
 Art. 53
 1 Die aus den einzelnen Haftungsfonds zu befriedigenden Forderungen werden mit
 
 dem Tage der Errichtung der Haftungsfonds fällig. Der Zinsenlauf hört mit diesem
-Tage auf.109
+Tage auf.108
 2 Forderungen in ausländischer Währung werden in Schweizerfranken zu dem am
 
 Tage der Eröffnung des Verfahrens geltenden Kurse umgerechnet.
@@ -1610,28 +1601,11 @@ Tage der Eröffnung des Verfahrens geltenden Kurse umgerechnet.
 Art. 54
 1 Im Kollokationsplan für jeden Haftungsfonds sind die Forderungen, die aus dem
 
-Fonds zu befriedigen sind, entsprechend dem Verfahren nach Artikel 52 aufzunehmen. Die Kollokation erfolgt nach den Bestimmungen der nach Artikel 49 des Seeschifffahrtsgesetzes anwendbaren internationalen Übereinkommen.110
+Fonds zu befriedigen sind, entsprechend dem Verfahren nach Artikel 52 aufzunehmen. Die Kollokation erfolgt nach den Bestimmungen der nach Artikel 49 des Seeschifffahrtsgesetzes anwendbaren internationalen Übereinkommen.109
 2 Der Kollokationsplan wird beim Gericht während 60 Tagen zur Einsicht aufgelegt.
 
 Der Sachwalter macht die Auflegung im Schweizerischen Handelsamtsblatt öffentlich bekannt und stellt jedem Gläubiger unter Hinweis auf das Datum der Auflegung
 eine Abschrift des Kollokationsplanes zu.
-
-107
-
-Eingefügt durch Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
-(AS 1989 220).
-108 Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967
-(AS 1966 1475). Ursprünglich: Abs. 3.
-109 Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
-(AS 1989 220).
-110 Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
-(AS 1989 220).
-
-30
-
-Verordnung
-
-747.301
 
 4. Anfechtung des Kollokationsplanes
 Art. 55
@@ -1641,12 +1615,28 @@ Gläubigers bestreiten, so hat er binnen 60 Tagen seit der Auflegung des Kolloka
 2 Obsiegt der Kläger, so dient der Betrag, um welchen der Anteil des Beklagten an
 
 einem Haftungsfonds herabgesetzt wird, zur Befriedigung des Klägers bis zur vollen
-Deckung seiner Forderung mit Einschluss seiner Prozesskosten.111 Ein allfälliger
+
+107
+
+Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967
+(AS 1966 1475). Ursprünglich: Abs. 3.
+108 Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
+(AS 1989 220).
+109 Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
+(AS 1989 220).
+
+30
+
+Verordnung
+
+747.301
+
+Deckung seiner Forderung mit Einschluss seiner Prozesskosten.110 Ein allfälliger
 Überschuss fällt all die übrigen Gläubiger. Haben mehrere Gläubiger gemeinsam
-geklagt, so findet Artikel 49 Absatz 2 Satz 2 entsprechende Anwendung.112
+geklagt, so findet Artikel 49 Absatz 2 Satz 2 entsprechende Anwendung.111
 3 Klagt der Gläubiger auf Feststellung, dass die angefochtene Forderung der Haf-
 
-tungsbeschränkung nicht unterliege oder nicht auf dieselben Haftungsfonds anzuweisen sei, so kann der Reeder im Prozess intervenieren.113
+tungsbeschränkung nicht unterliege oder nicht auf dieselben Haftungsfonds anzuweisen sei, so kann der Reeder im Prozess intervenieren.112
 4 Das Urteil wirkt sich für und gegen den Reeder und für und gegen alle beteiligten
 
 Gläubiger aus.
@@ -1666,12 +1656,22 @@ durch, so ist der Anspruch des Gläubigers verwirkt.
 Haftungsbeschränkung nur insofern, als der Anspruch auf ein anderes Schadenereignis zurückgeführt werden kann, für welches ein besonderes Verfahren möglich
 ist.
 
-111
+6. Verrechnung mit Forderungen des Reeders
+Art. 57113
+1 Für die Verrechnung gegenseitiger Forderungen, die aus dem gleichen Ereignis
+
+entstanden sind, und für die vor Eröffnung des Verfahrens erfolgte Tilgung von Forderungen durch Verrechnung finden die Bestimmungen der nach Artikel 49 des Seeschifffahrtsgesetzes anwendbaren internationalen Übereinkommen Anwendung.
+2 Mit einer Forderung des Reeders, die nicht aus dem gleichen Ereignis entstanden
+
+ist, kann ein Gläubiger nach Eröffnung des Verfahrens eine diesem unterworfene
+Forderung nur in Höhe des auf sie entfallenen Anteils an den Haftungsfonds ver110
 
 Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
 (AS 1989 220).
-112 Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967
+111 Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967
 (AS 1966 1475).
+112 Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
+(AS 1989 220).
 113 Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
 (AS 1989 220).
 
@@ -1681,27 +1681,19 @@ Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
 
 Seeschifffahrt
 
-6. Verrechnung mit Forderungen des Reeders
-Art. 57114
-1 Für die Verrechnung gegenseitiger Forderungen, die aus dem gleichen Ereignis
-
-entstanden sind, und für die vor Eröffnung des Verfahrens erfolgte Tilgung von Forderungen durch Verrechnung finden die Bestimmungen der nach Artikel 49 des Seeschifffahrtsgesetzes anwendbaren internationalen Übereinkommen Anwendung.
-2 Mit einer Forderung des Reeders, die nicht aus dem gleichen Ereignis entstanden
-
-ist, kann ein Gläubiger nach Eröffnung des Verfahrens eine diesem unterworfene
-Forderung nur in Höhe des auf sie entfallenen Anteils an den Haftungsfonds verrechnen. Soweit verrechnet wird, fällt das Betreffnis an einem Haftungsfonds dem
+rechnen. Soweit verrechnet wird, fällt das Betreffnis an einem Haftungsfonds dem
 Reeder zu.
 3 Bestreitet ein durch Verrechnung betroffener Gläubiger die Rechte des Reeders, so
 
 hat der Sachwalter den streitigen Anteil an den Haftungsfonds zuhanden des Berechtigten gerichtlich zu hinterlegen.
 
-IV. Verteilung der Haftungsfonds115
+IV. Verteilung der Haftungsfonds114
 1. Verteilungsliste
 Art. 58
 1 Sobald über einen Haftungsfonds und die Forderungen der Gläubiger rechtskräftig
 
 entschieden ist, stellt der Sachwalter für jeden Haftungsfonds die Verteilungsliste
-auf.116
+auf.115
 2 Die Verteilungsliste ist während 30 Tagen beim Gericht zur Einsicht aufzulegen.
 
 Der Sachwalter gibt jedem Gläubiger die Auflegung bekannt und stellt ihm einen
@@ -1715,14 +1707,25 @@ Art. 59
 1 Nach Rechtskraft der Verteilungsliste zahlt der Sachwalter die Anteile an die Gläu-
 
 biger aus.
+2 Der
+
+Sachwalter kann bereits vorher gleichmässige Abschlagszahlungen an die
+Gläubiger vornehmen.
+
+3. Untergang der Forderungen
+Art. 60116
+1 Mit der Auszahlung des dem Gläubiger zufallenden Anteils an den Haftungsfonds
+
+ist dessen Forderung untergegangen. Vorbehalten bleibt die Geltendmachung der
+
 114
 
 Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
 (AS 1989 220).
 115 Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
 (AS 1989 220).
-116 Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
-(AS 1989 220).
+116 Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967
+(AS 1966 1475).
 
 32
 
@@ -1730,33 +1733,31 @@ Verordnung
 
 747.301
 
-2 Der
-
-Sachwalter kann bereits vorher gleichmässige Abschlagszahlungen an die
-Gläubiger vornehmen.
-
-3. Untergang der Forderungen
-Art. 60117
-1 Mit der Auszahlung des dem Gläubiger zufallenden Anteils an den Haftungsfonds
-
-ist dessen Forderung untergegangen. Vorbehalten bleibt die Geltendmachung der
-unbeschränkten Haftung nach den Bestimmungen der nach Artikel 49 des Seeschifffahrtsgesetzes anzuwendenden internationalen Übereinkommen.118
+unbeschränkten Haftung nach den Bestimmungen der nach Artikel 49 des Seeschifffahrtsgesetzes anzuwendenden internationalen Übereinkommen.117
 2 Der Reeder kann sich auf die gesetzliche Haftungsbeschränkung gegenüber einer
 
 Forderung eines Gläubigers auch ausserhalb dieses Verfahrens berufen, wobei er
 jedoch der besonderen, an die Errichtung der Haftungsfonds geknüpften Vorteile
-nicht teilhaftig wird.119
+nicht teilhaftig wird.118
 
 V. Abschluss oder Einstellung des Verfahrens
-Art. 61120
+Art. 61119
 1 Nach der Verteilung der Haftungsfonds legt der Sachwalter dem Richter einen
 
-Schlussbericht vor.121 Findet der Richter, dass das Verfahren vollständig durchgeführt sei, so erklärt er dieses für geschlossen.
+Schlussbericht vor.120 Findet der Richter, dass das Verfahren vollständig durchgeführt sei, so erklärt er dieses für geschlossen.
 2 Leistet der Reeder die beantragten oder gerichtlich festgesetzten Haftungsfonds und
 
-den Kostenvorschuss nicht fristgemäss, so stellt der Richter das Verfahren ein.122
+den Kostenvorschuss nicht fristgemäss, so stellt der Richter das Verfahren ein.121
 Der Sachwalter teilt die Einstellung den bereits vom Verfahren in Kenntnis gesetzten
 Gläubigern mit. Ein teilweise errichteter Haftungsfonds fällt nach Abzug der entstandenen Kosten an den Reeder zurück.
+
+VI. Gleichzeitige Verfahren im Ausland
+Art. 62122
+Wird der Reeder für Forderungen, auf die sich ein in der Schweiz eröffnetes Verfahren erstreckt, zugleich im Ausland belangt, so hat der Richter auf Antrag des Reeders
+die zur Durchsetzung der Haftungsbeschränkung geeigneten und einer gleichmässigen Befriedigung der Gläubiger dienenden Massnahmen und Vorkehren zu
+treffen. Der Richter kann insbesondere einen Haftungsfonds herabsetzen oder den
+Anteil eines Gläubigers an einem Haftungsfonds insoweit dem Reeder zuweisen, als
+die Forderung des Gläubigers im Ausland befriedigt wird.123
 
 117
 118
@@ -1764,9 +1765,8 @@ Gläubigern mit. Ein teilweise errichteter Haftungsfonds fällt nach Abzug der e
 120
 121
 122
+123
 
-Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967
-(AS 1966 1475).
 Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
 (AS 1989 220).
 Fassung des letzten Satzteiles gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft
@@ -1777,6 +1777,10 @@ Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
 (AS 1989 220).
 Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
 (AS 1989 220).
+Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967
+(AS 1966 1475).
+Fassung des letzten Satzes gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft
+seit 1. Febr. 1989 (AS 1989 220).
 
 33
 
@@ -1784,26 +1788,17 @@ Fassung gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft seit 1. Febr. 1989
 
 Seeschifffahrt
 
-VI. Gleichzeitige Verfahren im Ausland
-Art. 62123
-Wird der Reeder für Forderungen, auf die sich ein in der Schweiz eröffnetes Verfahren erstreckt, zugleich im Ausland belangt, so hat der Richter auf Antrag des Reeders
-die zur Durchsetzung der Haftungsbeschränkung geeigneten und einer gleichmässigen Befriedigung der Gläubiger dienenden Massnahmen und Vorkehren zu
-treffen. Der Richter kann insbesondere einen Haftungsfonds herabsetzen oder den
-Anteil eines Gläubigers an einem Haftungsfonds insoweit dem Reeder zuweisen, als
-die Forderung des Gläubigers im Ausland befriedigt wird.124
-
 Zweiter Unterabschnitt: Die gerichtliche Bestätigung einer Dispache
-I.125 Anwendbares Recht
+I.124 Anwendbares Recht
 Art. 63
 Für die Havarie-Grosse gelten die Bestimmungen der York-Antwerpener Regeln in
 der Fassung von Anhang IV zu dieser Verordnung.
 
-II. Aufstellung der Dispache126
-Art. 63a127
+II. Aufstellung der Dispache125
+Art. 63a126
 1 Im Falle einer Havarie-Grosse eines See- oder Binnenschiffes wird die Dispache
 
-von einem Sachverständigen (Dispacheur) aufgemacht, der entweder von der
-zuständigen Behörde des Ortes, wo die Dispache aufzumachen ist, ernannt, oder vom
+von einem Sachverständigen (Dispacheur) aufgemacht, der entweder von der zuständigen Behörde des Ortes, wo die Dispache aufzumachen ist, ernannt, oder vom
 Reeder oder Kapitän bezeichnet, oder durch Vereinbarung der an der Havarie-Grosse
 Beteiligten bestimmt wird.
 2 Wurde der Dispacheur vom Reeder oder Kapitän bezeichnet, und handelt es sich
@@ -1817,7 +1812,15 @@ aufzumachen ist, keine anderen Rechtsmittel zur Verfügung stehen.
 
 so ist die Person des Dispacheurs genehmigt. Erachtet der Richter die Einsprache als
 begründet, so bestellt er einen neuen Dispacheur.
-123
+4 Wird die Bezeichnung des Dispacheurs oder die Aufstellung der Dispache in der
+
+Schweiz ungebührlich verzögert, so kann jeder Beteiligte dem Richter die Bezeichnung eines Dispacheurs oder die Abberufung des säumigen Dispacheurs beantragen.
+
+III. Bestätigung der Dispache127
+1. Antrag der Beteiligten
+Art. 64
+1 Jeder an der Havarie-Grosse Beteiligte ist berechtigt die gerichtliche Bestätigung
+einer Dispache gegenüber andern Beteiligten zu beantragen. Im Antrag sind diejenigen Beteiligten zu bezeichnen, denen gegenüber die gerichtliche Bestätigung verlangt wird.
 124
 125
 126
@@ -1825,27 +1828,15 @@ begründet, so bestellt er einen neuen Dispacheur.
 
 34
 
-Fassung gemäss Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967
-(AS 1966 1475).
-Fassung des letzten Satzes gemäss Ziff. I der V vom 22. Dez. 1988, in Kraft
-seit 1. Febr. 1989 (AS 1989 220).
 Eingefügt durch Ziff. I der V vom 5. Mai 1993 (AS 1993 1710).
 Fassung gemäss Ziff. I der V vom 5. Mai 1993 (AS 1993 1710).
 Ursprünglich Art. 63.
+Fassung gemäss Ziff. I der V vom 5. Mai 1993 (AS 1993 1710).
 
 Verordnung
 
 747.301
 
-4 Wird die Bezeichnung des Dispacheurs oder die Aufstellung der Dispache in der
-
-Schweiz ungebührlich verzögert, so kann jeder Beteiligte dem Richter die Bezeichnung eines Dispacheurs oder die Abberufung des säumigen Dispacheurs beantragen.
-
-III. Bestätigung der Dispache128
-1. Antrag der Beteiligten
-Art. 64
-1 Jeder an der Havarie-Grosse Beteiligte ist berechtigt die gerichtliche Bestätigung
-einer Dispache gegenüber andern Beteiligten zu beantragen. Im Antrag sind diejenigen Beteiligten zu bezeichnen, denen gegenüber die gerichtliche Bestätigung verlangt wird.
 2 Wenn die Voraussetzungen der Havarie-Grosse nicht offensichtlich fehlen, setzt
 
 der Richter für den Antragsteller und die von diesen bezeichneten Beteiligten eine
@@ -1856,7 +1847,7 @@ weder an der Verhandlung erscheint, noch vorher beim Richter schriftlich Einspra
 4 Die Zuständigkeit der schweizerischen Behörden für die gerichtliche Bestätigung
 
 einer Dispache ist gegeben, wenn die zu bestätigende Dispache in der Schweiz aufgemacht worden ist, oder wenn der antragstellende oder belangte Beteiligte an der
-Havarie-Grosse in der Schweiz seinen Wohnsitz hat.129
+Havarie-Grosse in der Schweiz seinen Wohnsitz hat.128
 
 2. Gütliche Erledigung einer Einsprache
 Art. 65
@@ -1872,19 +1863,6 @@ Richter zu bestätigen. Erledigt sich eine Einsprache nicht, so ist die Dispache
 
 fen, so wird angenommen, dass dieser die Einsprache nicht anerkennt.
 
-128
-129
-
-Fassung gemäss Ziff. I der V vom 5. Mai 1993 (AS 1993 1710).
-Eingefügt durch Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967
-(AS 1966 1475).
-
-35
-
-747.301
-
-Seeschifffahrt
-
 3. Gerichtliche Erledigung einer Einsprache
 Art. 66
 1 Wird eine Einsprache in der Verhandlung weder anerkannt noch vergleichsweise
@@ -1897,6 +1875,17 @@ anerkannt und bestätigt.
 
 gabe der Ergebnisse zu berichtigen und vom Richter ohne weitere Verhandlung zu
 bestätigen.
+
+128
+
+Eingefügt durch Ziff. I des BRB vom 4. Nov. 1966, in Kraft seit 1. Jan. 1967
+(AS 1966 1475).
+
+35
+
+747.301
+
+Seeschifffahrt
 
 4. Klagen des Einsprechers
 Art. 67
@@ -1920,12 +1909,6 @@ bestätigte Dispache einen Anspruch auf definitive Rechtsöffnung.
 rie-Grosse vorliegt und keine Beitragspflicht gegeben ist, so wirkt sich das Urteil für
 die übrigen Beteiligten, welche die Dispache anerkannt haben, nicht aus.
 
-36
-
-Verordnung
-
-747.301
-
 6. Kosten
 Art. 69
 1 Der Antragsteller trägt die Kosten des Bestätigungsverfahrens, wenn keine Ein-
@@ -1942,13 +1925,20 @@ Art. 70
 1 Soweit im Seeschifffahrtsgesetz und in dieser Verordnung keine besonderen Vor-
 
 schriften über das Verfahren enthalten sind, gelten sinngemäss die Bestimmungen
-des Schuldbetreibungs- und Konkursgesetzes130 und die dazugehörenden Verordnungen und Weisungen.
+
+36
+
+Verordnung
+
+747.301
+
+des Schuldbetreibungs- und Konkursgesetzes129 und die dazugehörenden Verordnungen und Weisungen.
 2 Der für das Verfahren auf Haftungsbeschränkung durch Errichtung von Haftungs-
 
 fonds verwendete Ausdruck Reeder gilt sinngemäss auch für alle weiteren Personen,
 die sich nach den Artikeln 49 und 126 Absatz 2 des Seeschifffahrtsgesetzes und den
 darin bezeichneten internationalen Übereinkommen auf die Haftungsbeschränkung
-berufen.131
+berufen.130
 
 II. Richterliche Behörden
 Art. 71
@@ -1959,21 +1949,7 @@ zuständig sind. Er stellt die erforderlichen Prozessbestimmungen für die Verfa
 und den Gebührentarif auf.
 2 Eine Verletzung der Bestimmungen der Artikel 46 und 51 in einem Betreibungs-
 
-verfahren ist durch Beschwerde gemäss den Artikeln 17 ff. des Schuldbetreibungsund Konkursgesetzes132 zu rügen.
-
-130
-131
-
-SR 281.1
-Fassung gemäss Ziff. I der V vom 3. Sept. 1997, in Kraft seit 1. Nov. 1997
-(AS 1997 2186).
-132 SR 281.1
-
-37
-
-747.301
-
-Seeschifffahrt
+verfahren ist durch Beschwerde gemäss den Artikeln 17 ff. des Schuldbetreibungsund Konkursgesetzes131 zu rügen.
 
 III. Schiedsgerichtliche Erledigung
 Art. 72
@@ -1987,13 +1963,27 @@ und die Gegenpartei um Ernennung ihres Schiedsrichters aufgefordert oder gegeben
 Zeitpunkt an läuft eine weitere Frist von 30 Tagen, binnen welcher die Klage beim
 Schiedsgericht einzureichen ist, widrigenfalls die Klagfrist als versäumt gilt.
 
-Siebter Abschnitt133: Schlussbestimmungen
+129
+130
+
+SR 281.1
+Fassung gemäss Ziff. I der V vom 3. Sept. 1997, in Kraft seit 1. Nov. 1997
+(AS 1997 2186).
+131 SR 281.1
+
+37
+
+747.301
+
+Seeschifffahrt
+
+Siebter Abschnitt132: Schlussbestimmungen
 Inkrafttreten
 Art. 73
 Diese Verordnung tritt zugleich mit dem Seeschifffahrtsgesetz am 1. Januar 1957 in
 Kraft.
 
-133
+132
 
 38
 
@@ -2004,11 +1994,11 @@ Ursprünglich: sechster Abschnitt.
 Verordnung
 
 Anhang I
-(Art. 9 Abs. 1 der Seeschifffahrtsverordnung)
+(Art. 9 Abs. 1)
 
-Regeln zur Verhütung von Zusammenstössen auf See134
+Regeln zur Verhütung von Zusammenstössen auf See133
 
-134
+133
 
 SR 0.747.363.321
 
@@ -2019,8 +2009,8 @@ SR 0.747.363.321
 Seeschifffahrt
 
 Anhang II
-(Art. 13 der Seeschifffahrtsverordnung)
-Übersetzung135
+(Art. 13)
+Übersetzung134
 
 Quartierräume der Besatzung
 (Auszug aus dem an der 32. Tagung der Internationalen Arbeitskonferenz genehmigten Übereink. No. 92 über die Quartierräume der Besatzung an Bord von Schiffen).
@@ -2029,8 +2019,7 @@ Art. 6
 Verhältnisse zu den anderen Schiffsteilen haben angemessene Sicherheit, Schutz
 gegen Witterung und die See sowie Isolierung gegen Hitze, Kälte, übermässige
 Geräusche und Gerüche oder Ausdünstungen aus anderen Schiffsteilen zu gewährleisten.
-2. Direkte Öffnungen aus den Frachträumen, Maschinen- und Kesselräumen,
-Küchen, Lampen- und Farbenkammern, Maschinen-, Deck- und anderen Sturzgüterräumen, Trockenräumen, gemeinsamen Waschräumen oder aus den Abtritten in die
+2. Direkte Öffnungen aus den Frachträumen, Maschinen- und Kesselräumen, Küchen, Lampen- und Farbenkammern, Maschinen-, Deck- und anderen Sturzgüterräumen, Trockenräumen, gemeinsamen Waschräumen oder aus den Abtritten in die
 Schlafräume sind zu verbieten. Die Schottenteile zwischen solchen Räumen und den
 Schlafräumen und die Aussenschotten der Schlafräume haben angemessen aus Stahl
 oder einem anderen genehmigten Stoffe hergestellt und wasser- und gasdicht zu sein.
@@ -2048,12 +2037,11 @@ Quartierräumen führenden Gänge verlaufen; sind sie durch solche Gänge gelegt
 haben sie angemessen isoliert und verkleidet zu sein.
 7. Innenfüllungen oder -wegerungen sind aus Stoffen herzustellen, deren Oberfläche
 leicht rein gehalten werden kann. Zu untersagen sind Verschalungen mit Vorsprüngen und Vertiefungen oder andere Arten von Konstruktionen, in denen sich Ungeziefer einnisten könnte.
-135
+134
 
 40
 
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 
 Verordnung
 
@@ -2107,9 +2095,8 @@ Art. 9
 werden können, sind für Schlaf- und Messräume ausreichende natürliche Beleuchtung und angemessene künstliche Beleuchtung vorzusehen.
 2. Alle Besatzungsräume sind angemessen zu beleuchten. Als Mindestnorm für die
 natürliche Beleuchtung von Aufenthaltsräumen ist festzusetzen, dass eine Person mit
-normaler Sehschärfe in der Lage sein muss, an einem klaren Tag eine normal
-gedruckte Zeitung an jeder frei zugänglichen Stelle zu lesen. Soweit angemessene
-natürliche Beleuchtung nicht vorgesehen werden kann, ist für künstliche Beleuchtung zu sorgen, die der genannten Mindestnorm entspricht.
+normaler Sehschärfe in der Lage sein muss, an einem klaren Tag eine normal gedruckte Zeitung an jeder frei zugänglichen Stelle zu lesen. Soweit angemessene natürliche Beleuchtung nicht vorgesehen werden kann, ist für künstliche Beleuchtung
+zu sorgen, die der genannten Mindestnorm entspricht.
 3. Auf allen Schiffen sind die Quartierräume der Besatzung mit elektrischem Lichte
 zu versehen. Wenn nicht zwei unabhängige elektrische Kraftquellen vorhanden sind,
 ist für Notfälle eine zusätzliche Beleuchtung mit angemessen gebauten Lampen oder
@@ -2201,9 +2188,7 @@ zuständige Behörde nach Anhörung der Berufsverbände der Reeder und/oder der
 
 Seeschifffahrt
 
-Reeder sowie der bona fide anerkannten Berufsverbände der Schiffsleute für
-bestimmte Passagierschiffe die Erlaubnis erteilen, höchstens zehn Mitglieder der
-Besatzung im gleichen Schlafraum unterzubringen.
+Reeder sowie der bona fide anerkannten Berufsverbände der Schiffsleute für bestimmte Passagierschiffe die Erlaubnis erteilen, höchstens zehn Mitglieder der Besatzung im gleichen Schlafraum unterzubringen.
 11. In jedem Schlafraum ist die Höchstzahl der Personen, die darin untergebracht
 werden darf, an leicht sichtbarer Stelle unauslöschbar und leserlich anzugeben.
 12. Für die Mitglieder der Besatzung sind Einzelkojen vorzusehen.
@@ -2303,8 +2288,7 @@ für das Tischgerät und geeignete Waschvorrichtungen vorzusehen.
 Art. 12
 1. Auf allen Schiffen sind ein oder mehrere Plätze auf einem Oberdecke vorzusehen,
 zu denen die dienstfreien Besatzungsmitglieder Zutritt haben. Dieser Platz oder diese
-Plätze sind entsprechend der Grösse des Schiffes und der Besatzungsstärke zu
-bemessen.
+Plätze sind entsprechend der Grösse des Schiffes und der Besatzungsstärke zu bemessen.
 2. Für die Offiziere und die nachgeordnete Besatzung sind geeignet gelegene und
 angemessen ausgestattete Erholungsräume vorzusehen. Sind die Räume nicht von
 den Messräumen gesondert, so haben diese so angelegt und ausgestattet zu sein, dass
@@ -2387,8 +2371,7 @@ Die Räume haben ausreichend beleuchtet, geheizt und gelüftet zu sein.
 
 d.
 
-Die Abtritte sind in bequemer Nähe von Schlaf- und Waschräumen, aber
-getrennt von ihnen anzubringen; sie dürfen keinen direkten Zugang von den
+Die Abtritte sind in bequemer Nähe von Schlaf- und Waschräumen, aber getrennt von ihnen anzubringen; sie dürfen keinen direkten Zugang von den
 Schlafräumen oder einem Gange besitzen, der ausschliesslich eine Verbindung zwischen Schlafraum und Abtritt bildet. Doch gilt diese Bestimmung
 nicht für einen zwischen zwei Schlafräumen mit einer Gesamtbelegschaft
 von höchstens vier Personen untergebrachten Abtritt.
@@ -2416,8 +2399,7 @@ Art. 14
 1. Auf jedem Schiffe mit einer Besatzung von 15 oder mehr Personen und einer Reisedauer von mehr als drei Tagen ist ein gesonderter Krankenraum vorzusehen. Für
 Küstenfahrzeuge kann die zuständige Behörde Abweichungen von dieser Bestimmung gewähren.
 2. Der Krankenraum hat angemessen gelegen zu sein, so dass er leicht zugänglich ist
-und die Kranken bequem untergebracht und bei jeder Witterung angemessen
-gepflegt werden können.
+und die Kranken bequem untergebracht und bei jeder Witterung angemessen gepflegt werden können.
 3. Zugang, Betten, Beleuchtung, Lüftung, Heizung und Wasserversorgung sind so
 anzuordnen, dass die Bequemlichkeit der Kranken gewährleistet und ihre Behandlung erleichtert wird.
 4. Die zuständige Behörde setzt die Bettenzahl im Krankenraume fest.
@@ -2474,10 +2456,10 @@ sind schriftlich niederzulegen.
 Seeschifffahrt
 
 Anhang III
-(Art. 42 der Seeschifffahrtsverordnung)
+(Art. 42)
 
 Mustervertrag für die Versicherung von Schiffsbesatzungen
-in der Seeschifffahrt136
+in der Seeschifffahrt135
 Vom Bundesrat genehmigt am 23. November 1965
 
 A. Geltungsbereich
@@ -2516,13 +2498,11 @@ vom Schiff zum Land oder zurück;
 –
 
 Unfälle anlässlich der jeweilen zwecks Arbeitsaufnahme bzw. nach Arbeitsniederlegung ausgeführten direkten Reise vom Wohnort des Versicherten
-zum Einschiffungshafen und vom Hafen zum Wohnort des Versicherten,
-unter Ausschluss der Unfälle innerhalb des vom Versicherten bewohnten
-Hauses und auf dessen Umgelände.
+zum Einschiffungshafen und vom Hafen zum Wohnort des Versicherten, unter Ausschluss der Unfälle innerhalb des vom Versicherten bewohnten Hauses und auf dessen Umgelände.
 
 2 Massgebend für den Unfallbegriff sind die einschlägigen Bestimmungen über die
 
-obligatorische Unfallversicherung und die Praxis der Schweizerischen Unfallver136
+obligatorische Unfallversicherung und die Praxis der Schweizerischen Unfallver135
 
 50
 
@@ -2550,9 +2530,7 @@ Krankheiten, Krankheitszustände und deren Folgen, die bei Beginn der Versicheru
 –
 
 Krankheiten, die während der ersten 20 Tage nach Beginn der Deckung oder
-die nach Aufhören der Deckung ausbrechen, es sei denn, der Versicherte
-habe sich die Krankheit nachgewiesenermassen während der Dauer der
-Deckung zugezogen;
+die nach Aufhören der Deckung ausbrechen, es sei denn, der Versicherte habe sich die Krankheit nachgewiesenermassen während der Dauer der Deckung zugezogen;
 
 –
 
@@ -2610,46 +2588,45 @@ I. Unfallversicherung
 Art. 6
 1 Die Höhe der Versicherungsleistungen richtet sich ausschliesslich nach den mass-
 
-gebenden Bestimmungen des Bundesgesetzes vom 13. Juni 1911137 über die Kranken- und Unfallversicherung (KUVG) unter Vorbehalt von Absatz 2 hienach. In
+gebenden Bestimmungen des Bundesgesetzes vom 13. Juni 1911136 über die Kranken- und Unfallversicherung (KUVG) unter Vorbehalt von Absatz 2 hienach. In
 Fällen, die in diesem Gesetze nicht eindeutig geregelt sind, ist die Praxis der SUVA
 massgebend.
 2 In Abänderung
 
-137
+136
 
+137
 138
 139
 140
-141
 
 52
 
 a.
 
-von Artikel 74 KUVG138 beträgt das Krankengeld (Taggeld) 100 Prozent des
+von Artikel 74 KUVG137 beträgt das Krankengeld (Taggeld) 100 Prozent des
 anrechenbaren Lohnbetrages laut Buchstabe d;
 
 b.
 
-von Artikel 77 KUVG139 beträgt die Invalidenrente bei gänzlicher Erwerbsunfähigkeit 100 Prozent des gemäss Buchstabe d anrechenbaren Lohnbetrages. Bei nur teilweiser Erwerbsunfähigkeit wird die Rente entsprechend
+von Artikel 77 KUVG138 beträgt die Invalidenrente bei gänzlicher Erwerbsunfähigkeit 100 Prozent des gemäss Buchstabe d anrechenbaren Lohnbetrages. Bei nur teilweiser Erwerbsunfähigkeit wird die Rente entsprechend
 gekürzt;
 
 c.
 
-der Artikel 84–87 KUVG140 betragen die Witwen- bzw. Witwerrente 40 Prozent, die Halbwaisenrente 20 Prozent, die Vollwaisenrente 35 Prozent und
+der Artikel 84–87 KUVG139 betragen die Witwen- bzw. Witwerrente 40 Prozent, die Halbwaisenrente 20 Prozent, die Vollwaisenrente 35 Prozent und
 die Aszendenten- und Geschwisterrenten zusammen 25 Prozent des anrechenbaren Lohnbetrages laut Buchstabe d. Alle Hinterlassenenrenten zusammen dürfen 90 Prozent dieses Lohnbetrages nicht übersteigen;
 
 d.
 
-der Artikel 74 Absatz 2 und 78 KUVG141 gilt als anrechenbarer Lohnbetrag
+der Artikel 74 Absatz 2 und 78 KUVG140 gilt als anrechenbarer Lohnbetrag
 ausschliesslich die Grundheuer, zuzüglich der der Alters- und Hinterlassenenversicherung (AHV) zu deklarierenden Beträge für Verpflegung und
 Unterkunft, höchstens aber der für die obligatorische Unfallversicherung geltende Maximalbetrag des Jahresverdienstes.
 
-[BS 8 281; AS 1959 858, 1964 965, 1968 64, 1971 1465 II Art. 6 Ziff. 2,
-1977 2249 Ziff. I 611, 1978 1836 Anhang Ziff. 4, 1982 196 1676 Anhang Ziff. 1 2184
-Art. 114, 1990 1091, 1991 362 Ziff. II 412, 1992 288 Anhang Ziff. 37 2350, 1995 511.
-AS 1995 1328 Anhang Ziff. 1]. Siehe heute das BG vom 18. März 1994 über die
-Krankenversicherung
+[BS 8 281; AS 1959 858, 1964 965, 1968 64, 1971 1465 II Art. 6 Ziff. 2, 1977 2249 Ziff. I
+611, 1978 1836 Anhang Ziff. 4, 1982 196 1676 Anhang Ziff. 1 2184 Art. 114, 1990 1091,
+1991 362 Ziff. II 412, 1992 288 Anhang Ziff. 37 2350, 1995 511. AS 1995 1328 Anhang
+Ziff. 1]. Siehe heute das BG vom 18. März 1994 über die Krankenversicherung
 (SR 832.10). Für die Unfallversicherung siehe das Unfallversicherungsgesetz (UVG)
 (SR 832.20).
 Heute: der Art. 16 und 17 UVG (SR 832.20).
@@ -2662,7 +2639,7 @@ Heute: der Art. 15 und 17 UVG (SR 832.20).
 Verordnung
 
 II. Krankenversicherung
-Art. 7142
+Art. 7141
 Die Versicherungsleistungen betragen:
 Im Todesfall:
 
@@ -2709,7 +2686,7 @@ müssen. Das gleiche gilt für die Kosten für Gliederersatz (Prothesenkosten).
 sprechende Unterkunft und Verpflegung im Spital, wobei als Gegenwert während
 des Spitalaufenthaltes ein Abzug in der Höhe von 80 Prozent der der AHV zu deklarierenden Beträge für Verpflegung und Unterkunft erfolgt.
 
-142
+141
 
 Fassung gemäss Ziff. I der V vom 10. Dez. 1973 (AS 1974 73).
 
@@ -2774,23 +2751,25 @@ unverzüglich an die Gesellschaft weiterzuleiten.
 
 D. Schlussbestimmungen
 Art. 13
-Falls die Gesellschaft auf Grund von Artikel 42 des Versicherungsvertragsgesetzes143 vom Vertrag zurücktritt, erlischt ihre Haftung 14 Tage nach geschehener
-Rücktrittserklärung. Befindet sich das Schiff auf See, so behält jedoch die Versicherung auf alle Fälle ihre Gültigkeit bis zur Beendigung der angetretenen Reise bzw.
-bis zum Einlaufen in den Bestimmungshafen oder in einen Nothafen, wobei der
-Nothafen als Bestimmungshafen gilt.
+Falls die Gesellschaft auf Grund von Artikel 42 des Versicherungsvertragsgesetzes
+vom 2. April 1908142 vom Vertrag zurücktritt, erlischt ihre Haftung 14 Tage nach
+geschehener Rücktrittserklärung. Befindet sich das Schiff auf See, so behält jedoch
+die Versicherung auf alle Fälle ihre Gültigkeit bis zur Beendigung der angetretenen
+Reise bzw. bis zum Einlaufen in den Bestimmungshafen oder in einen Nothafen,
+wobei der Nothafen als Bestimmungshafen gilt.
 Art. 14
 Mitteilungen der Gesellschaft an die Versicherten oder Anspruchsberechtigten erfolgen rechtsgültig an die ihr bekannte letzte Adresse.
 Art. 15
 Für allfällige Streitigkeiten aus dem vorliegenden Vertrag sind ausschliesslich
 schweizerische Gerichte zuständig. Dabei gilt grundsätzlich der Gerichtsstand der
 Gesellschaft an deren schweizerischem Hauptsitz; ferner anerkennt die Gesellschaft
-den Gerichtsstand des schweizerischen Wohnortes des Versicherten oder
-Anspruchsberechtigten sowie des schweizerischen Domizils des Versicherungsnehmers.
+den Gerichtsstand des schweizerischen Wohnortes des Versicherten oder Anspruchsberechtigten sowie des schweizerischen Domizils des Versicherungsnehmers.
 Art. 16
-Im Übrigen gelten die Bestimmungen des Versicherungsvertragsgesetzes144.
+Im Übrigen gelten die Bestimmungen des Versicherungsvertragsgesetzes vom
+2. April 1908143.
 
+142
 143
-144
 
 SR 221.229.1
 SR 221.229.1
@@ -2801,8 +2780,8 @@ SR 221.229.1
 
 Seeschifffahrt
 
-Anhang IV145
-(Art. 63 der Seeschifffahrtsverordnung)
+Anhang IV144
+(Art. 63)
 
 Die York-Antwerpener Regeln von 1974
 betreffend die Havarie-grosse
@@ -2830,7 +2809,7 @@ Regel D
 Die Rechte auf Havarie-grosse-Beitrag sollen selbst dann nicht beeinträchtigt werden, wenn das Ereignis, das zu der Aufopferung oder Aufwendung Veranlassung
 gab, möglicherweise dem Verschulden einer der an dem Unternehmen beteiligten
 Parteien zuzuschreiben ist.
-145
+144
 
 56
 
@@ -2875,10 +2854,8 @@ Regel III
 Feuerlöschen an Bord des Schiffes
 
 Schaden, der Schiff und Ladung oder einem von beiden zugefügt wurde, durch Wasser oder auf andere Weise, einschliesslich des Schadens durch Aufstrandsetzen oder
-Versenken eines brennenden Schiffes, um ein Feuer an Bord eines Schiffes zu
-löschen, soll als Havarie-grosse vergütet werden, mit der Ausnahme jedoch, dass
-keine Vergütung erfolgen soll für Schaden durch Rauch oder Hitze, wie auch immer
-verursacht.
+Versenken eines brennenden Schiffes, um ein Feuer an Bord eines Schiffes zu löschen, soll als Havarie-grosse vergütet werden, mit der Ausnahme jedoch, dass keine
+Vergütung erfolgen soll für Schaden durch Rauch oder Hitze, wie auch immer verursacht.
 57
 
 747.301
@@ -2898,7 +2875,7 @@ Freiwillige Strandung
 Wenn ein Schiff absichtlich auf Strand gesetzt wird zur gemeinsamen Sicherheit,
 gleichgültig, ob es auf Strand getrieben wäre oder nicht, soll der daraus folgende
 Verlust oder Schaden in Havarie-grosse vergütet werden.
-Regel VI146
+Regel VI145
 a)
 
 Bergungsvergütung
@@ -2907,8 +2884,7 @@ Aufwendungen, die den Beteiligten an dem Unternehmen wegen Bergungsmassnahmen en
 in anderer Weise, sollen in Havarie-grosse vergütet werden, soweit die Bergungsmassnahmen für den Zweck unternommen wurden, dass Eigentum an
 einem gemeinsamen Seeunternehmen vor Gefahr zu bewahren.
 In Havarie-grosse zu vergütende Aufwendungen sollen Bergungsvergütungen enthalten, die die Sachkunde und die Anstrengungen der Berger
-bei Verhütung oder Begrenzung von Umweltschäden gemäss Artikel 13,
-Absatz 1, Buchstabe b des Internationalen Übereinkommens von 1989 über
+bei Verhütung oder Begrenzung von Umweltschäden gemäss Artikel 13, Absatz 1, Buchstabe b des Internationalen Übereinkommens von 1989 über
 Bergung berücksichtigen.
 
 b)
@@ -2928,7 +2904,7 @@ gemeinsame Sicherheit auf das Risiko solchen Schadens hin flottzubringen. Wenn
 aber ein Schiff flott ist, soll kein durch Arbeiten der Antriebsmaschinen und Kessel
 verursachter Verlust oder Schaden, unter welchen Umständen auch immer, als Havarie-grosse vergütet werden.
 
-146
+145
 
 58
 
@@ -2959,13 +2935,10 @@ Regel X
 a)
 
 Kosten im Nothafen usw.
-Wenn ein Schiff infolge eines zufälligen Ereignisses, Aufopferung oder
-anderer aussergewöhnlicher Umstände, für die gemeinsame Sicherheit einen
+Wenn ein Schiff infolge eines zufälligen Ereignisses, Aufopferung oder anderer aussergewöhnlicher Umstände, für die gemeinsame Sicherheit einen
 Nothafen oder Notplatz angelaufen hat oder an seinen Ladehafen oder Ladeplatz zurückgekehrt ist, dann sind die Kosten des Anlaufens dieses Hafens
 oder Platzes in Havarie-grosse zu vergüten; und wenn das Schiff von dort
-mit seiner ursprünglichen Ladung oder einem Teil derselben wieder abgefahren ist, dann sind die entsprechenden Kosten des Auslaufens aus diesem
-Hafen oder von diesem Platz als Folge des Anlaufens oder der Rückkehr
-ebenfalls in Havarie-grosse zu vergüten.
+mit seiner ursprünglichen Ladung oder einem Teil derselben wieder abgefahren ist, dann sind die entsprechenden Kosten des Auslaufens aus diesem Hafen oder von diesem Platz als Folge des Anlaufens oder der Rückkehr ebenfalls in Havarie-grosse zu vergüten.
 Liegt ein Schiff in einem Nothafen oder an einem Notplatz und wird es notwendigerweise nach einem anderen Hafen oder Platz überführt, weil in dem
 ersten Hafen oder an dem ersten Platz Reparaturen nicht ausgeführt werden
 können, dann sind die Bestimmungen dieser Regel auf den zweiten Hafen
@@ -3050,10 +3023,8 @@ Nach dieser und anderen Regeln soll die Heuer alle Zahlungen an den Kapitän, di
 
 d)
 
-Werden an Kapitän, Offiziere oder Mannschaft Überstunden gezahlt für
-Instandhaltung oder Reparaturen des Schiffes, deren Kosten nicht in Havarie-grosse vergütungsberechtigt sind, dann sollen diese in Havarie-grosse nur
-bis zum Betrage der ersparten Kosten ersetzt werden, welche an Stelle der
-Überstunden entstanden und in Havarie-grosse vergütet worden wären.
+Werden an Kapitän, Offiziere oder Mannschaft Überstunden gezahlt für Instandhaltung oder Reparaturen des Schiffes, deren Kosten nicht in Havariegrosse vergütungsberechtigt sind, dann sollen diese in Havarie-grosse nur bis
+zum Betrage der ersparten Kosten ersetzt werden, welche an Stelle der Überstunden entstanden und in Havarie-grosse vergütet worden wären.
 
 Regel XII
 
@@ -3162,15 +3133,12 @@ Wenn repariert wird oder Teile ersetzt werden: die tatsächlichen, angemessenen 
 
 b)
 
-Wenn nicht repariert wird oder Teile ersetzt werden: die durch solchen Schaden oder Verlust entstandene angemessene Entwertung, die jedoch die
-geschätzten Reparaturkosten nicht übersteigen darf.
+Wenn nicht repariert wird oder Teile ersetzt werden: die durch solchen Schaden oder Verlust entstandene angemessene Entwertung, die jedoch die geschätzten Reparaturkosten nicht übersteigen darf.
 Wenn aber ein tatsächlicher Totalverlust des Schiffes vorliegt und wenn die
 Kosten für die Reparatur des Schadens den Wert des reparierten Schiffes
-übersteigen würden, soll der in Havarie-grosse zu vergütende Betrag der
-Unterschied sein zwischen dem geschätzten Gesundwert des Schiffes nach
-Abzug der geschätzten Reparaturkosten, die nicht Havarie-grosse sind, und
-dem Wert des Schiffes im beschädigten Zustand, der sich möglicherweise
-aus dem Netto-Verkaufserlös ergeben kann.
+übersteigen würden, soll der in Havarie-grosse zu vergütende Betrag der Unterschied sein zwischen dem geschätzten Gesundwert des Schiffes nach Abzug der geschätzten Reparaturkosten, die nicht Havarie-grosse sind, und dem
+Wert des Schiffes im beschädigten Zustand, der sich möglicherweise aus
+dem Netto-Verkaufserlös ergeben kann.
 63
 
 747.301
