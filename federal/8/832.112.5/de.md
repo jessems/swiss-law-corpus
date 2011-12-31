@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/164"
 title: "Verordnung vom 3. Juli 2001 über die Prämienverbilligung in der Krankenversicherung für Rentner und Rentnerinnen, die in einem Mitgliedstaat der Europäischen Union, in Island, in Norwegen oder im Vereinigten Königreich wohnen (VPVKEU)"
 short: "VPVKEU"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/164/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-164-20080101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/164/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-164-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Verordnung
 für Rentner und Rentnerinnen, die in einem Mitgliedstaat
 der Europäischen Gemeinschaft, in Island oder Norwegen wohnen1
 (VPVKEG)
-vom 3. Juli 2001 (Stand am 1. Januar 2008)
+vom 3. Juli 2001 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 66a Absatz 3 des Bundesgesetzes vom 18. März 19942 über die
@@ -81,8 +81,7 @@ zu zählen. Bei Familien werden sämtliche Reinvermögen derjenigen Familienange
 
 sind die Verhältnisse am 1. Januar des Jahres, für welches Prämienverbilligungen
 beansprucht werden. Wird der Antrag im Verlaufe eines Jahres gestellt, sind das
-Reinvermögen, die familiären Verhältnisse und das Wohnland bei Beginn des
-Anspruchs auf Prämienverbilligungen massgebend.
+Reinvermögen, die familiären Verhältnisse und das Wohnland bei Beginn des Anspruchs auf Prämienverbilligungen massgebend.
 5 Massgebend für das anrechenbare Einkommen nach Artikel 4 sind die Einkünfte,
 
 die voraussichtlich im Jahr erzielt werden, für das Prämienverbilligungen beansprucht werden.
@@ -108,9 +107,8 @@ richtet, ist die dieser Kapitalabfindung entsprechende Rente beim Renteneinkomme
 anzurechnen. Diese Rente wird in Prozenten der Kapitalabfindung berechnet, wobei
 der Bruttokapitalbetrag massgebend ist. Das Bundesamt für Gesundheit (BAG)
 bestimmt die Prozentsätze in Abhängigkeit vom Alter der Versicherten beim Kapitalbezug. Dabei berücksichtigt das BAG den gemäss Artikel 14 des Bundesgesetzes
-vom 25. Juni 19828 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge und Artikel 17 der Verordnung vom 18. April 19849 über die berufliche
-Alters-, Hinterlassenen- und Invalidenvorsorge gültigen Umwandlungssatz. Die
-Erträge, welche die Kapitalabfindung einbringt, werden nicht den Vermögenserträgen nach Absatz 1 Buchstabe c angerechnet. Die Kapitalabfindung wird nur soweit
+vom 25. Juni 19828 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge und Artikel 17 der Verordnung vom 18. April 19849 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge gültigen Umwandlungssatz. Die Erträge, welche die Kapitalabfindung einbringt, werden nicht den Vermögenserträgen
+nach Absatz 1 Buchstabe c angerechnet. Die Kapitalabfindung wird nur soweit
 angerechnet, wie sie noch in Vermögensform vorhanden ist.10
 5
 6
@@ -180,14 +178,7 @@ erstellten Formular zu beantragen.
 2 Das Formular für die Antragstellung ist bei der gemeinsamen Einrichtung oder bei
 
 den zuständigen Auslandsvertretungen zu beziehen.
-Art. 9
 
-Beginn und Erneuerung des Anspruchs
-
-1 Prämienverbilligungsanträge können nur für das laufende Jahr und höchstens für
-
-drei Monate rückwirkend gestellt werden. Massgebend für den Zeitpunkt der
-Antragstellung ist der erste Tag des Monats der Postaufgabe des Formulars.14
 11
 12
 13
@@ -199,9 +190,15 @@ Fassung gemäss Ziff. I der V vom 22. Mai 2002 (AS 2002 1641).
 3
 
 832.112.5
+Art. 9
 
 Krankenversicherung
 
+Beginn und Erneuerung des Anspruchs
+
+1 Prämienverbilligungsanträge können nur für das laufende Jahr und höchstens für
+
+drei Monate rückwirkend gestellt werden. Massgebend für den Zeitpunkt der Antragstellung ist der erste Tag des Monats der Postaufgabe des Formulars.14
 2 Die gemeinsame Einrichtung informiert jährlich frühzeitig die Bezüger und Bezü-
 
 gerinnen von Prämienverbilligungen, dass die Anträge bis zum 31. März erneuert
@@ -212,12 +209,10 @@ Art. 10
 
 Mitwirkungs- und Auskunftspflichten
 
-1 Rentner
+1 Rentner und Rentnerinnen, die Anspruch auf Prämienverbilligungen geltend ma-
 
-und Rentnerinnen, die Anspruch auf Prämienverbilligungen geltend
-machen, haben der gemeinsamen Einrichtung die nötigen Auskünfte wahrheitsgetreu
-zu erteilen und ihr die erforderlichen Belege einzureichen.
-
+chen, haben der gemeinsamen Einrichtung die nötigen Auskünfte wahrheitsgetreu zu
+erteilen und ihr die erforderlichen Belege einzureichen.
 2 Sie informieren die gemeinsame Einrichtung unverzüglich über jede Änderung der
 familiären Verhältnisse, jeden Wechsel des Wohnlandes und jede dauerhafte Veränderung der finanziellen Verhältnisse.
 3 Sie ermächtigen, soweit erforderlich, die zuständigen Behörden und Institutionen
@@ -248,16 +243,7 @@ Erlöschen des Anspruchs auf Prämienverbilligungen
 Der Anspruch auf Prämienverbilligungen endet am letzten Tag des Monats, in dem
 die Voraussetzungen für den Anspruch auf Prämienverbilligungen nicht mehr erfüllt
 sind.
-Art. 14
 
-Auszahlung der Prämienverbilligungen
-
-1 Die gemeinsame Einrichtung zahlt den jährlichen Betrag der Prämienverbilligun-
-
-gen für jeden Rentner und jede Rentnerin an den Versicherer aus.
-2 Der Versicherer reduziert die vom Rentner oder von der Rentnerin zu zahlenden
-
-Prämien aufgrund des erhaltenen Betrags.
 14
 
 4
@@ -268,14 +254,23 @@ Fassung gemäss Ziff. I der V vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006
 Prämienverbilligung für Rentner und Rentnerinnen, die in einem Mitgliedstaat
 der Europäischen Gemeinschaft, in Island oder Norwegen wohnen
 
+Art. 14
+
 832.112.5
 
+Auszahlung der Prämienverbilligungen
+
+1 Die gemeinsame Einrichtung zahlt den jährlichen Betrag der Prämienverbilligun-
+
+gen für jeden Rentner und jede Rentnerin an den Versicherer aus.
+2 Auf die Auszahlung der Prämienverbilligungen sind die Artikel 106b–106e der
+
+Verordnung vom 27. Juni 199515 über die Krankenversicherung sinngemäss anwendbar.16
 3 Beträge unter 50 Franken pro Familie und pro Kalenderjahr werden nicht ausge-
 
 richtet.
-4 Ende Jahr rechnet die gemeinsame Einrichtung mit dem Versicherer über die Prä-
+4 …17
 
-mienverbilligungen ab.
 Art. 15
 
 Rückerstattung
@@ -287,7 +282,7 @@ Auszahlung der Bundesbeiträge
 
 1 Auf Antrag der gemeinsamen Einrichtung werden die für die Prämienverbilligung
 
-benötigten Bundesbeiträge im Rahmen der bewilligten Kredite durch das BAG15
+benötigten Bundesbeiträge im Rahmen der bewilligten Kredite durch das BAG18
 ausbezahlt.
 2 Im laufenden Jahr nicht benötigte Bundesbeiträge sind mit den Bundesbeiträgen
 
@@ -296,49 +291,56 @@ Art. 17
 
 Abrechnung und Kontrolle der Verwendung der Bundesbeiträge
 
-Artikel 5 Absätze 1 und 2 sowie Artikel 6 der Verordnung vom 7. November 200716
-über den Beitrag des Bundes zur Prämienverbilligung in der Krankenversicherung
-(VPVK) sind in Bezug auf die Abrechnung und Kontrolle der Verwendung der
-Bundesbeiträge sinngemäss anwendbar.17
+1 Artikel 5 Absätze 1 und 2 sowie Artikel 6 der Verordnung vom 7. November
+
+200719 über den Beitrag des Bundes zur Prämienverbilligung in der Krankenversicherung (VPVK) sind in Bezug auf die Abrechnung und Kontrolle der Verwendung
+der Bundesbeiträge sinngemäss anwendbar.20
 2 Die Angaben auf dem Formular, welches für die Abrechnung benötigt wird, sind
 
-nach den Mitgliedstaaten der Europäischen Gemeinschaft, nach Island und Norwegen und nach den Versicherern zu differenzieren.18
-Art. 18
-
-Vollzug
-
-Das Departement kann zum Vollzug dieser Verordnung nähere Bestimmungen
-erlassen.
+nach den Mitgliedstaaten der Europäischen Gemeinschaft, nach Island und Norwegen und nach den Versicherern zu differenzieren.21
 
 15
 16
 17
-
 18
+19
+20
 
+21
+
+SR 832.102
+Fassung gemäss Ziff. II 2 der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 3527).
+Aufgehoben durch Ziff. II 2 der V vom 22. Juni 2011, mit Wirkung seit 1. Jan. 2012
+(AS 2011 3527).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 SR 832.112.4
 Fassung gemäss Art. 9 Abs. 2 der V vom 7. Nov. 2007 über den Bundesbeitrag zur
 Prämienverbilligung in der Krankenversicherung, in Kraft seit 1. Jan. 2008
-(SR 832.112.4).
+(AS 2007 6071).
 Fassung gemäss Ziff. I der V vom 22. Mai 2002 (AS 2002 1641).
 
 5
 
 832.112.5
+Art. 18
 
 Krankenversicherung
 
-Art. 1919
+Vollzug
+
+Das Departement kann zum Vollzug dieser Verordnung nähere Bestimmungen
+erlassen.
+Art. 1922
 Art. 20
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juni 2002 in Kraft.
 
-Schlussbestimmungen zur Änderung vom 9. November 200520
-Für die ersten drei Kalenderjahre ab dem Inkrafttreten des Protokolls vom 26. Oktober 200421 zum Abkommen zwischen der Schweizerischen Eidgenossenschaft
+Schlussbestimmungen zur Änderung vom 9. November 200523
+Für die ersten drei Kalenderjahre ab dem Inkrafttreten des Protokolls vom 26. Oktober 200424 zum Abkommen zwischen der Schweizerischen Eidgenossenschaft
 einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit im Hinblick auf die Aufnahme der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik Polen, der
 Republik Slowenien und der Slowakischen Republik als Vertragsparteien infolge
 ihres Beitritts zur Europäischen Union sind für die Berechnung der Prämienverbilligungen der Rentner und Rentnerinnen sowie ihrer versicherten Familienangehörigen, die in einem neuen Mitgliedstaat der Europäischen Gemeinschaft
@@ -346,9 +348,9 @@ wohnen, anstelle der Durchschnittsprämien nach Artikel 7 die Prämien massgeben
 die 15 Prozent höher sind als die tiefsten Prämien für die obligatorische Krankenpflegeversicherung, welche im jeweiligen neuen Mitgliedstaat der Europäischen
 Gemeinschaft gelten.
 
-19
-20
-21
+22
+23
+24
 
 6
 
