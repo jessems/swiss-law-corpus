@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "213.410"
 title: "Verordnung über die Bereinigung der dinglichen Rechte, die Anlage und Führung des eidgenössischen Grundbuches"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/85638/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/85640/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17411"
 format: "pdf-layout"
 ---
@@ -13,9 +13,9 @@ format: "pdf-layout"
 
 (Vom 26. Februar 1958)[^2]
 
-Der Kantonsrat des Kantons Schwyz,
+Der Kantonsrat des Kantons Schwyz,[^3]
 
-in Ausführung des Gesetzes vom 20. April 1955 über die Einführung des eidgenössischen Grundbuches,[^3] in Anwendung der bundesrätlichen Verordnung vom 22. Februar 1910 über das Grundbuch,
+in Ausführung des Gesetzes vom 20. April 1955 über die Einführung des eidgenössischen Grundbuches, in Anwendung der bundesrätlichen Grundbuchverordnung vom 23. September 2011,[^4]
 
 beschliesst:
 
@@ -134,9 +134,9 @@ Der Grundbuchverwalter unterzieht die bisherigen Buchungen einer Vorprüfung. Da
 
 <sup>2</sup> Kommt eine Vereinbarung zwischen den Beteiligten nicht zustande, so ist das nicht eintragungsfähige Recht im Grundbuch anzumerken.
 
-###### § 15 3. Löschung überflüssiger und bedeutungsloser Buchungen
+###### § 15[^6] 3. Löschung überflüssiger und bedeutungsloser Buchungen
 
-Buchungen, welche nach geltendem Recht überflüssig sind oder infolge materiellen Unterganges des Rechts bedeutungslos geworden sind, werden gelöscht; wenn nötig wird dafür die Löschungsbewilligung der Beteiligten oder eine richterliche Löschungsverfügung (Art. 964 und 976 ZGB) eingeholt.
+Buchungen, welche nach geltendem Recht überflüssig sind oder infolge materiellen Unterganges des Rechts bedeutungslos geworden sind, werden gelöscht; wenn nötig wird dafür die Löschungsbewilligung der Beteiligten oder eine richterliche Löschungsverfügung (Art. 964, 976-976b ZGB) eingeholt.
 
 ###### § 16 4. Einvernahmen – a) Anordnung
 
@@ -168,9 +168,9 @@ Buchungen, welche nach geltendem Recht überflüssig sind oder infolge materiell
 
 Grundbuchliche Verfügungen, welche im Zusammenhang mit der Bereinigung getroffen werden, sind den Beteiligten gemäss Art. 969 ZGB anzuzeigen.
 
-###### § 20 7. Rechtsmittel – a) Beschwerde
+###### § 20[^7] 7. Rechtsmittel – a) Beschwerde
 
-<sup>1</sup> Alle Verfügungen des Grundbuchverwalters können von den Beteiligten innert zehn Tagen seit der schriftlichen Mitteilung der Verfügung durch Beschwerde beim Kantonsgericht angefochten werden, soweit diese Verordnung nicht die gerichtliche Klage vorschreibt.
+<sup>1</sup> Alle Verfügungen des Grundbuchverwalters können von den Beteiligten innert 30 Tagen seit der schriftlichen Mitteilung der Verfügung durch Beschwerde beim Kantonsgericht angefochten werden, soweit diese Verordnung nicht die gerichtliche Klage vorschreibt.
 
 <sup>2</sup> Diese Vorschrift findet auch Anwendung, wenn Streit darüber besteht, ob ein dingliches Recht als Dienstbarkeit oder als Grundlast oder als selbständiges, dauerndes Recht zu behandeln ist.
 
@@ -191,7 +191,7 @@ Grundbuchliche Verfügungen, welche im Zusammenhang mit der Bereinigung getroffe
 - a) dem Grundeigentümer, der den Bestand eines im kantonalen Grundbuch eingetragenen Rechtes bestreitet oder den Bestand eines bisher nicht eingetragenen oder von der bisherigen Eintragung abweichenden Rechtes behauptet;
 - b) in allen andern Fällen dem Berechtigten. Ist der Berechtigte nicht bekannt, so wird er durch Veröffentlichung im Amtsblatt unter Androhung des Rechtsverlustes zur Klage aufgefordert.
 
-###### § 23[^6] d) Zuständigkeit
+###### § 23[^8] d) Zuständigkeit
 
 <sup>1</sup> Die Klage ist bei dem nach der Schweizerischen Zivilprozessordnung zuständigen Gericht anhängig zu machen.
 
@@ -293,7 +293,7 @@ Im Anschluss an die Bereinigung des Eigentums, der Dienstbarkeiten, Grundlasten,
 
 ###### § 40 bb) Rechtsmittel
 
-<sup>1</sup> Die Löschung ist den aus dem Grundpfand Berechtigten schriftlich mitzuteilen. Diese können innert zehn Tagen mittels Beschwerde an den Regierungsrat die Eigenschaft des Grundstückes als landwirtschaftliches oder nicht landwirtschaftliches oder die Schatzungssumme anfechten.
+<sup>1</sup> Die Löschung ist den aus dem Grundpfand Berechtigten schriftlich mitzuteilen. Diese können innert 30 Tagen mittels Beschwerde an den Regierungsrat die Eigenschaft des Grundstückes als landwirtschaftliches oder nicht landwirtschaftliches oder die Schatzungssumme anfechten.
 
 <sup>2</sup> Der Regierungsrat kann von Amtes wegen eine Expertise anordnen.
 
@@ -305,11 +305,11 @@ Bei überlangenden Grundpfandrechten, die sich auf dem primär haftenden Grundst
 
 Gehören die primär und subsidiär haftenden Grundstücke dem gleichen Eigentümer, so ist die Pfandforderung als Gesamtpfandrecht gemäss Art. 798 Abs. 1 ZGB im Grundbuch einzutragen. Gleichzeitig sind die Überlangungen zu löschen.
 
-###### § 43 cc) Abzahlung der Grundpfandschuld
+###### § 43[^9] cc) Abzahlung der Grundpfandschuld
 
 <sup>1</sup> Gehören die Grundstücke verschiedenen Eigentümern, so fordert der Grundbuchverwalter den Eigentümer des primär haftenden Grundstückes auf, die Pfandschuld innert drei Monaten nebst den ausstehenden pfandversicherten Zinsen abzuzahlen.
 
-<sup>2</sup> Die Kantonalbank Schwyz ist verpflichtet, solche Grundpfandforderungen zum Nennwert nebst den pfandversicherten Zinsguthaben zu übernehmen.
+<sup>2</sup> Die Schwyzer Kantonalbank ist verpflichtet, solche Grundpfandforderungen zum Nennwert nebst den pfandversicherten Zinsguthaben zu übernehmen.
 
 <sup>3</sup> Die Überlangungen sind in jedem Falle zu löschen.
 
@@ -321,13 +321,11 @@ Pfandhaftumfang
 
 <sup>2</sup> Der Schuldner ist befugt, bei Weigerung des Gläubigers das Pfandrecht mit einer Kündigungsfrist von drei Monaten abzulösen.
 
-###### § 45[^7] 4. Umwandlung altrechtlicher Pfandrechte
+###### § 45[^10] 4. Umwandlung altrechtlicher Pfandrechte
 
 Der Grundbuchverwalter hat bei den Beteiligten dahin zu wirken, dass altrechtliche Pfandtitel in Titel des neuen Rechtes umgewandelt werden.
 
 <sup>2</sup> Zugleich trachtet er darnach, die Titelzahl nach Möglichkeit zu vermindern.
-
-<sup>3</sup> Altrechtliche Grundpfandrechte, welche nach § 92 des Einführungsgesetzes zum Zivilgesetzbuch den Gülten des neuen Rechts gleichgestellt sind, werden mit Zustimmung der Beteiligten in Inhaberschuldbriefe umgewandelt.
 
 ###### § 46 5. Neuausstellung von Pfandtiteln
 
@@ -337,19 +335,19 @@ Pfandtitel, welche schadhaft oder unleserlich sind oder infolge der Anmerkung de
 
 An Stelle der Kreditscheine des früheren Rechtes ist auf Verlangen des Gläubigers eine Grundpfandverschreibungsurkunde auszustellen, welche in einem Auszug aus dem bereinigten Grundbuch besteht.
 
-###### § 48 7. Kraftloserklärung
+###### § 48[^11] 7. Kraftloserklärung
 
-Der Antrag auf Kraftloserklärung von Pfandtiteln im Sinne der Art. 870 und 871 ZGB kann vom Grundbuchverwalter gestellt werden.
+Der Antrag auf Kraftloserklärung von Pfandtiteln im Sinne des Art. 865 ZGB kann vom Grundbuchverwalter gestellt werden.
 
 # II. Anlage und Führung des Grundbuches
 
 ## 1. Bestandteile des Grundbuches
 
-###### § 49[^8] 1. Anlage des Hauptbuches – a) Grundsatz
+###### § 49[^12] 1. Anlage des Hauptbuches – a) Grundsatz
 
 <sup>1</sup> Die bestehenden Hauptbücher werden in Buchform geführt.
 
-<sup>2</sup> Die Hauptbücher des eidgenössischen Grundbuches werden in Kartothekform geführt. Das Kantonsgericht bestimmt das Muster der losen Blätter und ordnet die in Art. 107b der bundesrätlichen Verordnung betreffend das Grundbuch vom 22. Februar 1910 vorgesehenen Sicherungsmassnahmen an.
+<sup>2</sup> Die Hauptbücher des eidgenössischen Grundbuches werden in Kartothekform geführt.
 
 ###### § 50 b) Liegenschaftsbeschreibung
 
@@ -357,11 +355,11 @@ Der Antrag auf Kraftloserklärung von Pfandtiteln im Sinne der Art. 870 und 871 
 
 <sup>2</sup> Bei Verwendung von Kollektivblättern sind besondere Liegenschaftsbeschreibungen herzustellen.
 
-###### § 51 c) Grundbuch- und Planparzelle
+###### § 51[^13] c) Grundbuch- und Planparzelle
 
 <sup>1</sup> Grundbuch- und Planparzellen haben ihrem Umfang nach und in der Numerierung übereinzustimmen.
 
-<sup>2</sup> Umfasst eine in das kantonale Grundbuch aufgenommene Liegenschaft mehrere Planparzellen oder setzt sich die Planparzelle aus mehreren Grundbuchparzellen zusammen, so ist das Verfahren über Teilung oder Vereinigung von Liegenschaften gemäss Art. 85-95 der eidgenössischen Grundbuchverordnung durchzuführen.
+<sup>2</sup> Umfasst eine in das kantonale Grundbuch aufgenommene Liegenschaft mehrere Planparzellen oder setzt sich die Planparzelle aus mehreren Grundbuchparzellen zusammen, so ist das Verfahren über Teilung oder Vereinigung von Liegenschaften gemäss Art. 153-158 der eidgenössischen Grundbuchverordnung durchzuführen.
 
 <sup>3</sup> Wenn eine Vereinigung mehrerer Liegenschaften zu einer der Planparzelle entsprechenden Grundbuchparzelle nicht durchgeführt werden kann, so ist der Grundbuchplan zu ändern.
 
@@ -373,16 +371,7 @@ Mit eigener Numerierung und in separaten Bänden werden für den ganzen Grundbuc
 
 In der Rubrik «alte Nummern» des Hauptbuchblattes wird die bisherige Nummer des kantonalen Grundbuches oder Bereinigungsblattes eingetragen.
 
-###### § 54[^9] f) Schatzungen
-
-Die Schatzungskolonnen des Hauptbuchblattes werden wie folgt verwendet:
-
-- a) die erste Kolonne für die Angabe des Schatzungswertes bei landwirtschaftlichen Liegenschaften, welche dem Bundesgesetz über die Entschuldung landwirtschaftlicher Heimwesen unterstellt sind;
-- b) die zweite Kolonne für Gültschatzungen gemäss Art. 848 ZGB und § 74 des Einführungsgesetzes zum ZGB.
-
-###### § 55 g) Mitteilung neuer Schatzungen
-
-Die Schätzungsbehörde teilt alle neuen Schatzungen gemäss § 54 lit. a dem Grundbuchverwalter mit.
+###### §§ 54 - 55[^14]
 
 ###### § 56 2. Urkundenprotokoll
 
@@ -418,7 +407,7 @@ Grundstücke von Bund, Kanton, Bezirken und Gemeinden werden in das Grundbuch au
 
 Das Grundbuchrecht des Zivilgesetzbuches findet auf Grundstücke von Korporationen, welche dem kantonalen Recht unterstehen, Anwendung.
 
-###### § 61[^10]
+###### § 61[^15]
 
 ## 3. Anmerkungen
 
@@ -446,9 +435,9 @@ Anmerkungsfähig sind öffentlichrechtliche Sondernutzungsrechte und dgl. an öf
 
 <sup>3</sup> Innert 4 Wochen von der Publikation an kann jedermann, der ein Interesse glaubhaft macht, Einsprache erheben. Mit der Einsprache kann nur geltend gemacht werden, dass Übertragungen aus dem kantonalen Grundbuch oder den Bereinigungsblättern in das eidgenössische Grundbuch unrichtig oder lückenhaft vorgenommen wurden. Die Anmeldung neuer Rechte oder Lasten ist ausgeschlossen.
 
-###### § 66[^11] 2. Verfügung des Kantonsgerichtes
+###### § 66[^16] 2. Verfügung des Kantonsgerichtes
 
-<sup>1</sup> Nach Abschluss des Einspracheverfahrens überprüft der Grundbuchinspektor Hauptbuch und Hilfsregister und beantragt dem Kantonsgericht die Inkraftsetzung des Grundbuches. Er unterzeichnet neben dem Grundbuchverwalter die im Zusammenhang mit der Einführung des eidgenössischen Grundbuches ausgefertigten Schuldbriefe und Gülten.
+<sup>1</sup> Nach Abschluss des Einspracheverfahrens überprüft der Grundbuchinspektor Hauptbuch und Hilfsregister und beantragt dem Kantonsgericht die Inkraftsetzung des Grundbuches.
 
 <sup>2</sup> Das Kantonsgericht veröffentlicht seinen Beschluss im Amtsblatt. Es gibt dem Regierungsrat und dem Eidgenössischen Justiz- und Polizeidepartement davon Kenntnis.
 
@@ -462,11 +451,7 @@ Anmerkungsfähig sind öffentlichrechtliche Sondernutzungsrechte und dgl. an öf
 
 # IV. Übergangs- und Schlussbestimmungen
 
-###### § 68[^12]
-
-###### § 69[^13]
-
-###### § 70[^14]
+###### §§ 68 - 70[^17]
 
 ###### § 71 3. Gebührentarif
 
@@ -474,20 +459,23 @@ Der Regierungsrat setzt die Gebühren fest, welche der Grundbuchverwalter für d
 
 ###### § 72 4. Vollzug
 
-Der Regierungsrat ist mit dem Vollzug beauftragt.[^15]
+Der Regierungsrat ist mit dem Vollzug beauftragt.[^18]
 
-[^1]: GS 14-82 mit Änderungen vom 13. April 1967 (GS 15-386), vom 4. Dezember 1970 (GS 15-822), vom 13. Januar 1972 (GS 16-112), vom 14. September 1978 (EG zum ZGB, GS 17-96) und vom 18. November 2009 (Justizverordnung, GS 22-82s).
+[^1]: GS 14-82 mit Änderungen vom 13. April 1967 (GS 15-386), vom 4. Dezember 1970 (GS 15-822), vom 13. Januar 1972 (GS 16-112), vom 14. September 1978 (EG zum ZGB, GS 17-96), vom 18. November 2009 (Justizverordnung, GS 22-82s) und vom 23. November 2011 (Umsetzung Teilrevision ZGB, GS 23-18c).
 [^2]: Vom Bundesrat genehmigt am 11. Juli 1958.
-[^3]: GS 13-626.
+[^3]: Ingress in der Fassung vom 23. November 2011.
 [^4]: Fassung vom 4. Dezember 1970.
 [^5]: Abs. 2 in der Fassung vom 14. September 1978.
-[^6]: Abs. 1 in der Fassung vom und Abs. 2 aufgehoben am 18. November 2009.
-[^7]: Abs. 3 in der Fassung vom 14. September 1978.
-[^8]: Fassung vom 13. Januar 1972.
-[^9]: Buchstabe b in der Fassung vom 14. September 1978.
-[^10]: Aufgehoben am 14. September 1978.
-[^11]: Abs. 1 in der Fassung vom 13. April 1967.
-[^12]: Aufgehoben am 14. September 1978.
-[^13]: Aufgehoben am 14. September 1978.
-[^14]: Aufgehoben am 14. September 1978.
-[^15]: Änderung vom 18. November 2009 ist am 1. Januar 2011 (Abl 2010 1508) in Kraft getreten.
+[^6]: Fassung vom 23. November 2011.
+[^7]: Abs. 1 in der Fassung vom 23. November 2011.
+[^8]: Abs. 1 in der Fassung vom und Abs. 2 aufgehoben am 18. November 2009.
+[^9]: Abs. 2 in der Fassung vom 23. November 2011.
+[^10]: Abs. 3 aufgehoben am 23. November 2011.
+[^11]: Fassung vom 23. November 2011.
+[^12]: Abs. 1 in der Fassung vom 13. Januar 1972. Abs. in der Fassung vom 23. November 2011.
+[^13]: Abs. 2 in der Fassung vom 23. November 2011.
+[^14]: Aufgehoben am 23. November 2011.
+[^15]: Aufgehoben am 14. September 1978.
+[^16]: Abs. 1 in der Fassung vom 23. November 2011.
+[^17]: Aufgehoben am 14. September 1978.
+[^18]: Änderungen vom 18. November 2009 sind am 1. Januar 2011 (Abl 2010 1508) und vom 23. November 2011 (Abl 2012 238) in Kraft getreten.
