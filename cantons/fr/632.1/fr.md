@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "632.1"
 title: "Gesetz über die Gemeindesteuern"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/18508/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/18510/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4329"
 format: "pdf"
 ---
@@ -33,12 +33,8 @@ conformité des lois sur l’instruction.
 applicables par analogie, sous réserve des prononcés d’amendes et des
 dispositions particulières de la présente loi.
 Art. 2
-
 Exonération
-
-1
-
-L’exonération de l’impôt cantonal entraîne l’exonération de l’impôt
+1 L’exonération de l’impôt cantonal entraîne l’exonération de l’impôt
 communal, sous réserve des dispositions suivantes.
 2 L’Etat, les communes et leurs établissements ainsi que les corporations
 ecclésiastiques et les autres collectivités territoriales du canton sont
@@ -71,11 +67,8 @@ scolaires.
 CHAPITRE II
 Impôts communaux ordinaires
 Art. 3
-
 Impôts ordinaires
-
 1 Les impôts communaux ordinaires sont :
-
 1. pour les personnes physiques :
 a) l’impôt sur le revenu ;
 b) l’impôt sur la fortune.
@@ -113,7 +106,6 @@ b) de l’impôt sur le bénéfice et sur le capital
 
 limites de l’article 4 al. 1.
 2 Les coefficients de l’impôt sur le bénéfice et sur le capital ne peuvent être
-
 différents.
 Art. 6 à 8
 ...
@@ -249,11 +241,8 @@ Taxe d’exemption du service de sapeurs-pompiers
 1 Les communes peuvent prélever une taxe annuelle d’exemption du service
 
 de sapeurs-pompiers, conformément à la loi sur la police du feu.
-Cette taxe peut être perçue aussi longtemps que dure l’obligation du
+2 Cette taxe peut être perçue aussi longtemps que dure l’obligation du
 service personnel.
-
-2
-
 Art. 22
 
 Impôt sur les véhicules
@@ -313,10 +302,8 @@ CHAPITRE V
 Impôts scolaires
 Art. 34
 Assiette et taux
-Les communes et les cercles scolaires publics peuvent prélever des
+1 Les communes et les cercles scolaires publics peuvent prélever des
 impôts, dans la forme prévue aux articles 27, 28 et 29 pour subvenir :
-
-1
 
 6
 
@@ -359,11 +346,8 @@ Si une commune ou un cercle scolaire refusent de recourir à l’imposition
 qu’exige leur situation financière, le Conseil d’Etat peut les y contraindre
 et, au besoin, décider quels impôts devront être perçus et à quels taux.
 Art. 41
-
 Taxation et perception
-
 1 Les communes et les cercles scolaires peuvent procéder à la taxation pour
-
 leurs impôts spéciaux. Les communes fixent la valeur fiscale des
 immeubles, exonérés selon la loi sur les impôts cantonaux, mais qui sont
 imposables en vertu de la présente loi.
@@ -443,13 +427,12 @@ Art. 47
 
 Hypothèque légale
 
-1
+1 Les immeubles imposables sont grevés d’une hypothèque légale (art. 324
 
-Les immeubles imposables sont grevés d’une hypothèque légale
-correspondant à celle des impôts cantonaux de même nature.
+LACC) correspondant à celle des impôts cantonaux de même nature.
 2 Le paiement de la contribution immobilière est garanti pour les deux
-dernières années et pour l’année courante par une hypothèque légale au
-sens de l’article 324 LACC.
+dernières années et pour l’année courante par une hypothèque légale (art.
+324 LACC).
 Art. 47a
 
 Dispositions transitoires
@@ -486,12 +469,15 @@ Impôts communaux – L
 
 Art. 49
 1 Le Conseil d’Etat est chargé de la publication et de l’exécution de la
-
 présente loi ; il fixera la date de son entrée en vigueur. 1)
 2 L’entrée en vigueur peut être munie d’effet rétroactif.
 1) Date d’entrée en vigueur : 1er janvier 1964, à l’exception des articles 1 à 11 et
 34 à 37 qui sont entrés en vigueur le 1er janvier 1963 (ACE 26.7.1963); pour
 
 l’article 4 al. 3, date reportée au 1.1.1964 (ACE 18.10.1963).
+
+Approbation
+La modification du 8.9.2011 a été approuvée par le Département fédéral de
+justice et police le 21.12.2011.
 
 10
