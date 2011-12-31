@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/391"
 title: "Ordinanza del 21 maggio 2008 sulla geologia nazionale (OGN)"
 short: "OGN"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/391/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-391-20080701-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/391/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-391-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla geologia nazionale
 510.624
 
 (OGN)
-del 21 maggio 2008 (Stato 1° luglio 2008)
+del 21 maggio 2008 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5, 6, 9 capoverso 2, 12 capoverso 2, 15 capoverso 3, 19 capoverso 1,
@@ -358,22 +358,24 @@ servizi specializzati della Confederazione competenti in materia di geologia
 nazionale decidono in merito all’accesso e all’utilizzazione.
 
 Sezione 5: Organizzazione
-Art. 14
+Art. 149
 
 Commissione federale di geologia
 
-1 La Commissione federale di geologia (CFG) è una commissione consultiva giusta
+1 Il Consiglio federale istituisce la Commissione federale di geologia (CFG) su
 
-l’articolo 5 capoverso 2 dell’ordinanza del 3 giugno 19969 sulle commissioni, istituita dal Consiglio federale su proposta congiunta del Dipartimento federale della
-difesa, della protezione della popolazione e dello sport (DDPS) e del Dipartimento
-federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC). Il
-Consiglio federale ne designa il presidente.
-
+proposta congiunta del Dipartimento federale della difesa, della protezione della
+popolazione e dello sport e del Dipartimento federale dell’ambiente, dei trasporti,
+dell’energia e delle comunicazioni. Si tratta di una commissione consultiva secondo
+l’articolo 8a capoverso 2 dell’ordinanza del 25 novembre 199810 sull’organizzazione
+del Governo e dell’Amministrazione.
 8
 9
+10
 
 RS 510.620
-RS 172.31
+Nuovo testo giusta il n. I 4.4 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+RS 172.010.1
 
 5
 
@@ -381,32 +383,18 @@ RS 172.31
 
 Organizzazione e amministrazione
 
-2 La CFG ha i compiti seguenti:
+2 La CFG fornisce consulenza al Consiglio federale e all’Amministrazione federale
 
-a.
+nelle questioni geologiche.
+3 Il Consiglio federale stabilisce i suoi compiti in dettaglio nella decisione istitutiva.
 
-allestisce pareri su questioni geologiche di principio all’attenzione del Consiglio federale e dei dipartimenti dell’Amministrazione federale;
-
-b.
-
-prepara le basi geologiche per le decisioni importanti;
-
-c.
-
-valuta in maniera neutrale le perizie geologiche.
-
-3 Il DDPS disciplina l’organizzazione e il disbrigo degli affari.
-4 L’Ufficio federale di topografia provvede al segretariato.
-5 Mediante decisione congiunta, il DDPS e il DATEC possono istituire delle sotto-
-
-commissioni.
 Art. 15
 
 Organo di coordinamento
 
 1 Per il coordinamento nell’ambito della geologia nazionale è istituito un organo di
 
-coordinamento giusta l’articolo 55 della legge del 21 marzo 199710 sull’organizzazione del Governo e dell’Amministrazione (LOGA).
+coordinamento giusta l’articolo 55 della legge del 21 marzo 199711 sull’organizzazione del Governo e dell’Amministrazione (LOGA).
 2 Tale organo ha i compiti seguenti:
 
 a.
@@ -448,25 +436,27 @@ materia di geologia nazionale.
 2 L’Ufficio federale dell’ambiente è il servizio specializzato competente per i compi-
 
 ti idrogeologici della geologia nazionale.
-
-10
-
-6
-
-RS 172.010
-
-Geologia nazionale
-
 Art. 17
-
-510.624
 
 Partecipazione del servizio specializzato
 
 Se un progetto di un servizio della Confederazione riguarda il substrato geologico, in
 occasione dell’accentramento delle procedure decisionali giusta l’articolo 62a
-LOGA11 tale servizio chiede il parere del competente servizio specializzato in materia di geologia nazionale.
+LOGA12 tale servizio chiede il parere del competente servizio specializzato in materia di geologia nazionale.
+
+11
+12
+
+6
+
+RS 172.010
+RS 172.010
+
+Geologia nazionale
+
 Art. 18
+
+510.624
 
 Partecipazione dei Cantoni
 
@@ -492,7 +482,7 @@ Disposizione transitoria
 Fino all’entrata in vigore di un nuovo disciplinamento in materia di emolumenti per
 le geoinformazioni, ma al più tardi fino al 31 dicembre 2009, gli emolumenti per le
 prestazioni della geologia nazionale sono calcolati conformemente alle disposizioni
-dell’ordinanza del 3 luglio 200112 sugli emolumenti dell’Ufficio federale delle acque
+dell’ordinanza del 3 luglio 200113 sugli emolumenti dell’Ufficio federale delle acque
 e della geologia, nonché ai listini dei prezzi emanati su tale base dall’Ufficio federale di topografia e vigenti al momento dell’entrata in vigore della presente ordinanza.
 Art. 21
 
@@ -500,11 +490,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2008.
 
-11
-12
+13
 
-RS 172.010
-RS 721.803
+[RU 2001 2133, 2003 3677, 2006 4705 n. II 58 4889 all. 2 n. 1. RU 2009 6189 n. II 5]
 
 7
 
