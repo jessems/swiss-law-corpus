@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "221.2"
 title: "Einführungsgesetz zur Schweizerischen Zivilprozessordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/221.2/versions/3367/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/221.2/versions/3903/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16432"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Zivilprozessordnung
 
 (EG ZPO)
 
-Vom 10.03.2010 (Stand 01.01.2011)
+Vom 10.03.2010 (Stand 01.01.2012)
 
 Der Kantonsrat von Solothurn
 
@@ -78,7 +78,7 @@ beschliesst:
   -  Anordnung der Art der Versteigerung von Erbschaftssachen (Art. 612 Abs. 3);
   -  Anordnung der Inventaraufnahme bei der Nutzniessung (Art. 763);
   -  Hinterlegung von geschuldeten Beträgen durch den Grundpfandschuldner (Art. 861 Abs. 2);
-  -  Auslosung und Überwachung der Tilgung von Serientiteln (Art. 882);
+  -  …
   -  Berichtigung von Grundbucheintragungen (Art. 977).
 - b) Obligationenrecht (OR)[^8]:
   -  Sicherheitsleistung bei der Schuldübernahme (Art. 175 Abs. 3);
@@ -252,12 +252,14 @@ GS 105, 61
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 10.03.2010 | 01.01.2011 | Erlass | Erstfassung | GS 105, 61 |
+| 27.08.2011 | 01.01.2012 | § 6 Abs. 1, a), 5. | aufgehoben | GS 2011, 19 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 10.03.2010 | 01.01.2011 | Erstfassung | GS 105, 61 |
+| § 6 Abs. 1, a), 5. | 27.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 19 |
 
 [^1]: SR 272.
 [^2]: BGS 111.1.
