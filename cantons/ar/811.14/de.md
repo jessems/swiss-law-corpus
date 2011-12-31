@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "811.14"
 title: "Verordnung über die Heimaufsicht"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/9153/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/9154/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2533"
 format: "pdf"
 ---
@@ -14,12 +14,19 @@ format: "pdf"
 Verordnung
 über die Heimaufsicht
 (Heimverordnung)
-vom 11. Dezember 2007 (Stand 1. Januar 2008)
+vom 11. Dezember 2007 (Stand 1. Januar 2012)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 39 Abs. 4 der Verfassung des Kantons Appenzell A.Rh.
-vom 30. April 19951) sowie auf Art. 4 Abs. 1 lit. g, Art. 7 lit. b, Art. 8 Abs. 2 lit.
-e und Art. 48 des Gesundheitsgesetzes vom 25. November 20072),
+vom
+30. April
+19951)
+sowie
+auf
+Art. 4 Abs. 1 lit. g,
+Art. 7 lit. b,
+Art. 8 Abs. 2 lit. e und Art. 48 des Gesundheitsgesetzes vom 25. November
+20072),
 verordnet:
 
 I. Allgemeine Bestimmungen
@@ -42,25 +49,26 @@ c)
 d)
 3
 
+Heime für erwachsene Behinderte;
+Alters- und Pflegeheime;
+Heime zur Betreuung sozial gefährdeter Erwachsener;
+sozialtherapeutische Wohngemeinschaften für Erwachsene.
+
 Vom Geltungsbereich ausgenommen sind:
 
 a)
 b)
 
-1)
-2)
-
-Heime für erwachsene Behinderte;
-Alters- und Pflegeheime;
-Heime zur Betreuung sozial gefährdeter Erwachsener;
-sozialtherapeutische Wohngemeinschaften für Erwachsene.
 Spitäler;
 Sonderschulheime;
 
+1)
+
 KV (bGS 111.1)
 bGS 811.1
-
+* vgl. Änderungstabelle am Schluss des Erlasses
 1063
+2)
 
 1
 
@@ -77,6 +85,8 @@ Pflege und zur Adoption1) unterstehen.
 Art. 2
 1
 
+Ausserrhodische Gesetzessammlung
+
 Organe
 a) Amt für Soziale Einrichtungen
 
@@ -88,31 +98,9 @@ b)
 übt die gesundheitspolizeiliche Aufsicht über die Heime aus,
 erteilt Bewilligungen zum Betrieb von Heimen und kann diese auch widerrufen.
 
-Art. 3
-1
+Art. 3 *
 
-Ausserrhodische Gesetzessammlung
-
-b) Kantonale Heimkommission
-
-Der Regierungsrat wählt eine Heimkommission.
-
-2
-
-Er achtet auf eine angemessene Vertretung der Gemeinden und der Heime.
-3
-
-Die Kommission
-
-a)
-b)
-c)
-d)
-
-berät das Departement Gesundheit in allen Belangen des Heimwesens,
-kann gegenüber dem Departement Gesundheit Massnahmen beantragen,
-unterstützt das Departement in seinen Aufgaben,
-berät und unterstützt eine bedarfsgerechte Planung im Heimbereich.
+…
 
 Art. 4
 
@@ -127,24 +115,12 @@ Das Departement Gesundheit führt eine Fachstelle für Heimaufsicht und
 Die Fachstelle
 
 a)
-
-1)
-
-2
-
-bietet den Heimen und den Institutionen fachliche Beratung an,
-
-PAVO (SR 211.222.338)
-
-Ausserrhodische Gesetzessammlung
-
 b)
 c)
 d)
 e)
 
-811.14
-
+bietet den Heimen und den Institutionen fachliche Beratung an,
 stellt den Kontakt zu den Heimleitungen und lokalen Kommissionen einerseits und den Gesundheitsbehörden andererseits sicher,
 vermittelt bei Beschwerden,
 besucht die Heime periodisch und beaufsichtigt sie,
@@ -159,6 +135,17 @@ werden.
 4
 
 Den Angehörigen der Fachstelle ist Zutritt zu den zum Heimbetrieb gehörenden Räumen zu gewähren.
+
+1)
+
+2
+
+PAVO (SR 211.222.338)
+
+Ausserrhodische Gesetzessammlung
+
+811.14
+
 5
 
 Der Fachstelle ist Einsicht in die notwendigen Unterlagen zu gewähren. Sie
@@ -195,13 +182,6 @@ Anzahl, Grösse und Art der Räume und Einrichtungen müssen den Bedürfnissen d
 2
 
 Leitbild, Konzept und Dokumentation müssen den aktuellen Qualitätsstandards des jeweiligen Heimzwecks entsprechen.
-
-3
-
-811.14
-
-Ausserrhodische Gesetzessammlung
-
 3
 
 Das Departement Gesundheit kann im Einzelfall besondere Auflagen machen.
@@ -220,10 +200,16 @@ Bewohnerinnen und Bewohner haben das Recht,
 
 a)
 b)
-c)
 
 Einsicht in die sie betreffenden Unterlagen zu nehmen,
 sich mit Beschwerden direkt an die Fachstelle oder an das Amt für Soziale Einrichtungen zu wenden,
+3
+
+811.14
+c)
+
+Ausserrhodische Gesetzessammlung
+
 seelsorgerische und soziale Betreuung unter Beachtung der Privatsphäre in Anspruch zu nehmen.
 
 3
@@ -260,21 +246,7 @@ Ferien- und Entlastungsplätze3)
 Der Kanton trägt 20 % der ausgewiesenen Kosten für Bereitstellung und
 Betrieb von Ferien- und Entlastungsplätzen für Pflegebedürftige, die nicht in
 der Lage sind, das Leben ohne tägliche Mithilfe von Dritten selber zu bestreiten.
-1)
-2)
-3)
-
-4
-
-Art. 10 Gesundheitsgesetz
-Art. 29 Gesundheitsgesetz
-Vgl. Art. 3 Abs.1 Gesundheitsgesetz
-
-Ausserrhodische Gesetzessammlung
-
 2
-
-811.14
 
 Beiträge werden nur ausgerichtet, wenn
 
@@ -292,8 +264,21 @@ die Beträge alljährlich mit den notwendigen Unterlagen beim Departement Gesund
 
 Das Departement Gesundheit legt im Rahmen der Planung die beitragsberechtigten Ferien- und Entlastungsplätze fest.
 
+1)
+2)
+3)
+
+4
+
+Art. 10 Gesundheitsgesetz
+Art. 29 Gesundheitsgesetz
+Vgl. Art. 3 Abs.1 Gesundheitsgesetz
+
+Ausserrhodische Gesetzessammlung
+
 III. Inkrafftreten
 
+811.14
 (3.)
 
 Art. 10
@@ -302,3 +287,49 @@ Art. 10
 Die Verordnung tritt am 1. Januar 2008 in Kraft.
 
 5
+
+811.14
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+13.12.2011
+
+6
+
+Inkrafttreten
+01.01.2012
+
+Element
+Art. 3
+
+Änderung
+aufgehoben
+
+Lf. Nr. / Abl.
+1200 / 2011, S.
+1452
+
+Ausserrhodische Gesetzessammlung
+
+811.14
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 3
+
+Beschluss
+13.12.2011
+
+Inkrafttreten
+01.01.2012
+
+Änderung
+aufgehoben
+
+Lf. Nr. / Abl.
+1200 / 2011, S.
+1452
+
+7
