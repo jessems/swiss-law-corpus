@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "132.2"
 title: "Staatsbeitragsgesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/132.2-069.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/132.2-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22798"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -54,35 +54,21 @@ Der Regierungsrat beschliesst über die Beitragsberechtigung Privater für die D
 
 <sup>1</sup> Gesuche werden nach dem im Zeitpunkt der Zusicherung geltenden Recht behandelt.
 
-<sup>2</sup> Staatsbeiträge werden grundsätzlich nach der finanziellen Leistungsfähigkeit und dem Ausmass des öffentlichen Interesses gewährt. Der Regierungsrat regelt die Bemessungsweise, insbesondere beitragsberechtigte Ausgaben, Mindestbeiträge und Pauschalierung.
+<sup>2</sup> Staatsbeiträge werden nach dem Ausmass des öffentlichen Interesses gewährt. Der Regierungsrat regelt die Bemessungsweise, insbesondere beitragsberechtigte Ausgaben und Pauschalierung.[^4]
 
 <sup>3</sup> An Investitionen wird in der Regel ein fester Betrag ausgerichtet.
 
-###### § 5a[^4] Wirkungsorientierte Verwaltungsführung
+###### § 5a[^5] Wirkungsorientierte Verwaltungsführung
 
-<sup>1</sup> Staatsbeiträge können im Rahmen von Versuchsprojekten gemäss § 164 des Gemeindegesetzes[^5] oder im Rahmen kantonaler Projekte der Wirkungsorientierten Verwaltungsführung in Abweichung von bestehenden gesetzlichen Grundlagen zeitlich befristet pauschaliert werden. Der Regierungsrat regelt die Pauschalierung solcher Staatsbeiträge in einer Verordnung.
+<sup>1</sup> Staatsbeiträge können im Rahmen von Versuchsprojekten gemäss § 164 des Gemeindegesetzes[^6] oder im Rahmen kantonaler Projekte der Wirkungsorientierten Verwaltungsführung in Abweichung von bestehenden gesetzlichen Grundlagen zeitlich befristet pauschaliert werden. Der Regierungsrat regelt die Pauschalierung solcher Staatsbeiträge in einer Verordnung.
 
 <sup>2</sup> Die Pauschalierung darf die Belastung des Staates und der Gemeinden nicht wesentlich verändern.
 
-###### § 6 Finanzkraftindex
-
-<sup>1</sup> Die finanzielle Leistungsfähigkeit der Gemeinden wird im Finanzkraftindex ausgedrückt. Dieser berechnet sich zu drei Teilen aus einem Steuerfusswert und zu einem Teil aus der relativen Steuerkraft.
-
-<sup>2</sup> Der Steuerfusswert beträgt 240, vermindert um das Mittel der effektiven Steuerfüsse der letztbekannten drei Jahre.[^6]
-
-<sup>3</sup> Der Regierungsrat kann die Zahl 240 zur Stabilisierung des Beitragsvolumens um höchstens 10% verändern. Eine weitergehende Veränderung beschliesst der Kantonsrat auf Antrag des Regierungsrates.
-
-<sup>4</sup> Der für die Steuerkraft der Gemeinden massgebende Wert ergibt sich aus der relativen berichtigten Steuerkraft der letztbekannten drei Jahre, ausgedrückt in Prozenten des Kantonsmittels.
-
-<sup>5</sup> Der Finanzkraftindex der Gemeindeverbindungen ergibt sich aus dem mit der Einwohnerzahl gewogenen Mittel der Finanzkraftindizes der beteiligten Gemeinden.
-
-###### § 7 Beitragsstufen
-
-Staatsbeiträge an Gemeinden und Gemeindeverbindungen, die nach der finanziellen Leistungsfähigkeit ausgerichtet werden, umfassen drei Beitragsstufen. Bewirken die Staatsbeiträge einen erheblichen Finanzausgleich, können zusätzliche Beitragsstufen festgelegt werden.
+§§ 6 und 7.[^7]
 
 ###### § 8 Anrechenbare Aufwendungen
 
-<sup>1</sup> Aufwendungen werden nur angerechnet, soweit sie für die wirksame, wirtschaftliche und sparsame Aufgabenerfüllung erforderlich sind und den Aufwand des Staates für gleichartige Leistungen nicht übersteigen.[^7]
+<sup>1</sup> Aufwendungen werden nur angerechnet, soweit sie für die wirksame, wirtschaftliche und sparsame Aufgabenerfüllung erforderlich sind und den Aufwand des Staates für gleichartige Leistungen nicht übersteigen.[^8]
 
 <sup>2</sup> Abgaben, Bau- und Kapitalzinsen sind nur anrechenbar, soweit die Gesetzgebung dies bestimmt.
 
@@ -129,7 +115,7 @@ Die Leistung von Staatsbeiträgen setzt voraus, dass der Gesuchsteller
 
 <sup>4</sup> Die Schlusszahlung wird verfügt, wenn die Schlussabrechnung durch die Subventionsbehörde genehmigt ist.
 
-###### § 11a[^8] Finanzaufsicht
+###### § 11a[^9] Finanzaufsicht
 
 Staatsbeitragsempfänger haben der Finanzkontrolle die für die Prüfung der Beitragsleistungen notwendigen Unterlagen auf Verlangen zur Verfügung zu stellen und die erforderlichen Auskünfte zu erteilen.
 
@@ -160,7 +146,7 @@ Der Regierungsrat kann, wenn die Beitragsvoraussetzungen nicht mehr erfüllt sin
 
 <sup>2</sup> Die Verjährung beginnt mit der Fälligkeit des Anspruchs oder der Entstehung des Rückforderungsanspruchs.
 
-###### § 16[^9]
+###### § 16[^10]
 
 ###### § 17 Strafbestimmung
 
@@ -175,9 +161,9 @@ Der Regierungsrat kann, wenn die Beitragsvoraussetzungen nicht mehr erfüllt sin
 
 <sup>4</sup> Anstiftung und Gehilfenschaft sind strafbar.
 
-# IVa. Staatsbeitragscontrolling[^10]
+# IVa. Staatsbeitragscontrolling[^11]
 
-###### § 17a[^10]
+###### § 17a[^11]
 
 <sup>1</sup> Das Staatsbeitragscontrolling dient der Zielfestlegung, Planung und Steuerung der Staatsbeiträge.
 
@@ -187,7 +173,7 @@ Der Regierungsrat kann, wenn die Beitragsvoraussetzungen nicht mehr erfüllt sin
 
 ###### § 18 Änderung bisherigen Rechts
 
-Die nachstehenden Gesetze werden wie folgt geändert: . . .[^11]
+Die nachstehenden Gesetze werden wie folgt geändert: . . .[^12]
 
 # VI. Schlussbestimmungen
 
@@ -195,22 +181,26 @@ Die nachstehenden Gesetze werden wie folgt geändert: . . .[^11]
 
 <sup>1</sup> Für die Sicherung des Zweckes der Staatsbeiträge, die vor dem Inkrafttreten dieses Gesetzes zugesichert worden sind, sind die Bestimmungen dieses Gesetzes anwendbar.
 
-<sup>2</sup> Der Regierungsrat beschliesst innert zwei Jahren, vom Inkrafttreten dieses Gesetzes an gerechnet, über die Beitragsberechtigung Privater gemäss § 4.
+<sup>2</sup> Der Regierungsrat beschliesst innert zwei Jahren, vom Inkrafttreten dieses Gesetzes an gerechnet, über die Beitragsberechtigung Privater gemäss
+
+###### § 4
 
 ###### § 20 Inkrafttreten
 
-Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^12].
+Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^13].
 
 [^1]: OS 51, 77.
 [^2]: Fassung gemäss Gesetz über die Schaffung rechtlicher Grundlagen für Kostenbeiträge vom 7. März 2005 (OS 60, 277). In Kraft seit 1. Januar 2006.
 [^3]: Eingefügt durch Gesetz über die Schaffung rechtlicher Grundlagen für Kostenbeiträge vom 7. März 2005 (OS 60, 277). In Kraft seit 1. Januar 2006.
-[^4]: Eingefügt durch Verwaltungsreformrahmengesetz vom 1. Dezember 1996 (OS 54, 29). In Kraft seit 1. Januar 1997 (OS 54, 32).
-[^5]: LS 131.1.
-[^6]: Vgl. § 4 Abs. 3 der Staatsbeitragsverordnung vom 19. Dezember 1990 (LS 132.21).
-[^7]: Fassung gemäss EG BBG vom 14. Januar 2008 (OS 64, 195; ABl 2006, 1153). In Kraft seit 17. August 2009 (OS 64, 389).
-[^8]: Eingefügt durch Finanzkontrollgesetz vom 30. Oktober 2000 (OS 56, 465). In Kraft seit 1. Juli 2001 (OS 56, 500).
-[^9]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^10]: Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
-[^11]: Text siehe OS 51, 81.
-[^12]: In Kraft seit 1. Januar 1991 (OS 51, 350).
-[^13]: LS 175.2.
+[^4]: Fassung gemäss Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl 2009, 172). In Kraft seit 1. Januar 2012.
+[^5]: Eingefügt durch Verwaltungsreformrahmengesetz vom 1. Dezember 1996 (OS 54, 29). In Kraft seit 1. Januar 1997 (OS 54, 32).
+[^6]: LS 131.1.
+[^7]: Aufgehoben durch Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl 2009, 172). In Kraft seit 1. Januar 2012.
+[^8]: Fassung gemäss EG BBG vom 14. Januar 2008 (OS 64, 195; ABl 2006, 1153). In Kraft seit 17. August 2009 (OS 64, 389).
+[^9]: Eingefügt durch Finanzkontrollgesetz vom 30. Oktober 2000 (OS 56, 465). In Kraft seit 1. Juli 2001 (OS 56, 500).
+[^10]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^11]: Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
+[^12]: Text siehe OS 51, 81.
+[^13]: In Kraft seit 1. Januar 1991 (OS 51, 350).
+[^14]: LS 175.2.
+[^15]: Vgl. § 4 Abs. 3 der Staatsbeitragsverordnung vom 19. Dezember 1990 (LS 132.21).
