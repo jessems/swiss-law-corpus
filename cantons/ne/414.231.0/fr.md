@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.231.0"
 title: "Loi sur le Centre neuchâtelois d'intégration professionnelle"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/63996/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/226077/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12235"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ avril
 Loi
 sur le Centre neuchâtelois d'intégration professionnelle
 (LCNIP)
+
+Etat au
+1er janvier 2012
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr) du 13 décembre
@@ -66,20 +69,12 @@ c) mettre en place des programmes d'occupation et/ou de formation au travail.
 
 Le CNIP crée et administre des ateliers de production industrielle en appui à
 ses plans de formation et d'aide à l'insertion.
-
-o
-
-FO 2009 N 14
-1)
-RS 412.10
-2)
-RS 831.20
-3)
-RS 837.0
-4)
-RSN 414.10
-5)
-RSN 601.8
+FO 2009 No 14
+1) RS 412.10
+2) RS 831.20
+3) RS 837.0
+4) RSN 414.10
+5) RSN 601.8
 
 1
 
@@ -92,10 +87,18 @@ d'apprentissage au sens de la loi fédérale, d'une mesure ordonnée par une
 institution ou d'un mandat de formation passé avec un partenaire industriel ou
 institutionnel.
 
-Patrimoine
+Patrimoine et
+capital de dotation
 
-Art. 4 Le patrimoine du CNIP est constitué des biens dont il est propriétaire et
-qu'il gère de manière autonome.
+Art. 46) 1Le patrimoine du CNIP est constitué des biens dont il est propriétaire
+et qu'il gère de manière autonome.
+2
+
+Le CNIP est doté d'un capital de dotation de 1.404.288,58 francs mis à
+disposition à titre gracieux par l'Etat.
+3
+
+L'augmentation du capital de dotation est du ressort du Grand Conseil.
 
 Exonération fiscale Art. 5
 
@@ -108,16 +111,15 @@ l'Etat
 
 Art. 6 1Le CNIP est placé sous la surveillance du Conseil d'Etat qui l'exerce
 par l'intermédiaire d'un département qu’il désigne (ci-après: le département).
-2
-
 Dans le cadre des missions dévolues au CNIP, le Conseil d’Etat fixe des
 objectifs au travers d’un mandat de prestations.
-
-3
+2
 
 Le Conseil d’Etat établit à l’attention du Grand Conseil un rapport quadriennal,
 la 1re fois d’ici au 31 mars 2013, pour l’informer des options stratégiques ainsi
 que de la réalisation des objectifs du CNIP.
+3
+
 Organes
 
 Art. 7 Les organes du CNIP sont:
@@ -127,22 +129,21 @@ b) la direction.
 Section 1: Le Conseil
 Composition
 
-Art. 8 1Le conseil est nommé par le Conseil d’Etat. Il se compose de 7
+Art. 87) 1Le conseil est nommé par le Conseil d’Etat. Il se compose de 7
 membres désignés par le Conseil d’Etat en veillant à une juste représentation
 des milieux économiques et institutionnels, ainsi que d’un député par groupe
 parlementaire, désigné par celui-ci.
 2
 
-Il est présidé par le chef du département.
-
-3
-
 Le directeur du CNIP et un représentant du personnel participent aux séances
 du Conseil, avec voix consultative.
+3
+
+Le Conseil d'Etat fixe les modalités de son fonctionnement.
 
 4
 
-Le Conseil d'Etat fixe les modalités de son fonctionnement.
+Abrogé.
 
 Compétences
 
@@ -160,14 +161,20 @@ autorité supérieure ou à la direction.
 
 Le Conseil a notamment pour missions:
 
+6)
+7)
+
+2
+
+Teneur selon L du 24 janvier 2012 (FO 2012 N° 6) avec effet rétroactif au 1er janvier 2012
+Teneur selon L du 24 janvier 2012 (FO 2012 N° 6) avec effet rétroactif au 1er janvier 2012
+
+414.231.010
 a) de définir la stratégie et la politique du CNIP dans le cadre fixé par le
 Conseil d'Etat;
 b) d'approuver le budget et les comptes du CNIP;
 c) d'approuver les règlements internes du CNIP.
 
-2
-
-414.231.0
 Section 2: La direction
 Directeur
 
@@ -200,7 +207,6 @@ Il ne fait pas partie du personnel de l'Etat.
 
 Le Conseil d'Etat peut déléguer à la direction les compétences qui lui sont
 conférées par la loi sur le statut de la fonction publique.
-
 Commission du
 personnel
 
@@ -210,7 +216,6 @@ commission) dont les membres sont élus par l'ensemble du personnel.
 
 La commission est chargée de représenter le personnel auprès de la
 direction. Elle collabore à l'information et à la consultation du personnel.
-
 3
 
 Le règlement de la commission est établi par celle-ci et ratifié par le Conseil.
@@ -238,22 +243,20 @@ l'envoie doit verser une contribution financière.
 
 Les modalités de la contribution financière sont réglées dans le cadre d'un
 contrat ou d'un mandat de prestations.
-
 2. Aide à
 l'insertion
 
+3
+
+414.231.0
 Art. 15 Afin de permettre au CNIP d'assurer les missions définies à l’article 2,
 alinéa 1, l'Etat lui octroie une subvention, fixée dans le cadre d'un mandat de
 prestations.
-
 3. Production
 
 Art. 16 Les produits réalisés au sens de l'article 13, lettre d, sont facturés au
 prix du marché.
 
-3
-
-414.231.0
 4. Autres
 prestations
 
@@ -266,7 +269,7 @@ Recours
 
 Art. 18 Les décisions prises en application de la présente loi peuvent faire
 l’objet d’un recours conformément à la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19796).
+administratives (LPJA), du 27 juin 19798).
 
 Référendum
 
@@ -284,7 +287,7 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 6 mai 2009.
 L'entrée en vigueur est fixée avec effet au 1er janvier 2010.
 
-6)
+8)
 
 4
 
