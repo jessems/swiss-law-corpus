@@ -3,18 +3,18 @@ jurisdiction: "OW"
 number: "412.11"
 title: "Volksschulverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/68552/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/68554/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13373"
 format: "pdf"
 ---
 
 412.11
 Volksschulverordnung
-vom 16. März 20061
+vom 16. März 2006 1
 
 Der Kantonsrat des Kantons Obwalden,
-gestützt auf Artikel 75 und 120 des Bildungsgesetzes vom 16. März 20062,
+gestützt auf Artikel 75 und 120 des Bildungsgesetzes vom 16. März 2006 2,
 beschliesst:
 
 I. Stufenübergreifende Bestimmungen
@@ -103,9 +103,10 @@ Bundesrechtspflege
 (Übergangsrechtliche Anpassung von
 Erlassen)
 vom
-25. November 2008, in Kraft seit 1. Januar 2009 (ABl 2008, 1987), und das Gesetz
-über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (ABl 2010,
-1030/1068 Ziff. III. 17. und 1327)
+25. November 2008, in Kraft seit 1. Januar 2009 (ABl 2008, 1987), das Gesetz über die
+Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (ABl 2010, 1030/1068
+Ziff. III. 17. und 1327), und Nachtrag vom 30. Mai 2012, in Kraft rückwirkend seit
+1. Januar 2012 (ABl 2012, 996)
 GDB 410.1
 
 Volksschulverordnung
@@ -224,7 +225,7 @@ Erziehungsberechtigten über die geeigneten Förderangebote.
 
 Sind die Beteiligten mit diesem Entscheid nicht einverstanden, so
 entscheidet der Schulrat nach Anhörung des Schulpsychologischen
-Dienstes.3
+Dienstes. 3
 
 II. Bestimmungen für einzelne Stufen
 Art. 12
@@ -338,8 +339,9 @@ Schulergänzende Tagesstrukturen
 1
 
 Für die Führung von schulergänzenden Tagesstrukturen gemäss Art. 12
-Abs. 2 des Bildungsgesetzes4 werden an die Einwohnergemeinde oder an
-private Institutionen während höchstens drei Jahren Beiträge geleistet.
+Abs. 2 des Bildungsgesetzes 4 werden an die Einwohnergemeinden oder an
+private Institutionen bis 31. Juli 2014 Beiträge geleistet. 5
+
 2
 
 Die Höhe der Beiträge richtet sich nach der Anzahl der
@@ -355,7 +357,6 @@ Pro Betreuungseinheit wird Fr. 1.40 entrichtet.
 Voraussetzung für die Beiträge ist ein Betriebskonzept, das die vom
 zuständigen Departement aufgestellten Minimalanforderungen und
 Qualitätskriterien erfüllt.
-
 5
 
 Das zuständige Departement regelt die Einzelheiten.
@@ -382,8 +383,8 @@ c. Art. 14 bis 16 Einführung bis zu Beginn des Schuljahres 2009/10.
 
 2
 
-Im Jahr 2011 ist die Fortsetzung der Regelung von Art. 17 dieser
-Verordnung zu überprüfen.
+... 6
+
 Art. 19
 
 Aufhebung bisherigen Rechts
@@ -393,21 +394,24 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a. die Art. 8, 10, 11, 12, 15, 15a, 16, 19, 20, 21, 23, 33, 49, 52 bis 56, 61 bis
 63 der Verordnung über den Kindergarten und die Volksschule
-(Schulverordnung) vom 30. Juni 19785,
+(Schulverordnung) vom 30. Juni 1978 7,
 b. die Richtlinien des Erziehungsdepartements betreffend die Festsetzung
 von Blockzeiten im Kindergarten und in der Primarschule vom 19. Januar
-19946,
-
+1994 8,
 4
 5
+6
+7
 
 GDB 410.1
+Geändert durch Nachtrag vom 30. Mai 2012
+Aufgehoben durch Nachtrag vom 30. Mai 2012
 LB XVI, 153
 
 Volksschulverordnung
 
 c. Ziff. 5 des Erziehungsratsbeschlusses vom 30. November
-betreffend die Dauer der Unterrichtsstunden für die Volksschule7.
+betreffend die Dauer der Unterrichtsstunden für die Volksschule 9.
 2
 
 412.11
@@ -415,18 +419,18 @@ betreffend die Dauer der Unterrichtsstunden für die Volksschule7.
 1988
 
 Art. 58a der Verordnung über den Kindergarten und die Volksschule
-(Schulverordnung) vom 30. Juni 19788 wird auf den 1. August 2006
+(Schulverordnung) vom 30. Juni 1978 10 wird auf den 1. August 2006
 aufgehoben.
 Art. 20
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.9
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt. 11
 
-6
-7
 8
 9
+10
+11
 
 Unveröffentlicht
 Unveröffentlicht
