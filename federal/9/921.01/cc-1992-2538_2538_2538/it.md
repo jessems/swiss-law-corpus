@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538"
 title: "Ordinanza del 30 novembre 1992 sulle foreste (Ofo)"
 short: "OFo"
 lang: "it"
-version: "2011-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538/20110301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2538_2538_2538-20110301-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2538_2538_2538-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle foreste
 921.01
 
 (OFo)
-del 30 novembre 1992 (Stato 1° marzo 2011)
+del 30 novembre 1992 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti l’articolo 49 della legge federale del 4 ottobre 19911 sulle foreste (LFo)
@@ -812,7 +812,7 @@ Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° gen. 200
 RU 1993 706
 [RU 2001 1191, 2002 945, 2003 548 1858 4925, 2004 1435 2201 4477 n. IV 69, 2005
 1103 1443 2603 art. 8 n. 2, 2006 2531, 2007 1469 all. 4 n. 55 2369 4477 4723 5823 n. II
-20, 2008 4377 all. 5 n. 13 5865, 2009 2593 5435, 2010 1057. RU 2010 6167 art. 60 n. 1]
+20, 2008 4377 all. 5 n. 13 5865, 2009 2593 5435, 2010 1057. RU 2010 6167 art. 60 n. 1].
 Vedi ora l’O del 27 ott. 2010 (RS 916.20).
 Nuovo testo giusta l’art. 51 n. 3 dell’O del 28 feb. 2001 sulla protezione dei vegetali,
 in vigore dal 1° lug. 2001 (RU 2001 1191).
@@ -890,17 +890,14 @@ Art. 35
 Coordinazione e documentazione
 (art. 29 cpv. 1)
 
-1 Il Dipartimento istituisce una commissione incaricata di studiare le questioni con-
-
-cernenti la formazione professionale forestale e di consigliare l’Ufficio federale in
-tale ambito. Il Dipartimento emana il regolamento della commissione.
+1 ...32
 2 L’Ufficio federale gestisce un servizio centrale di coordinazione e documentazione
 
 per la formazione forestale.
 
 Sezione 2:
 Eleggibilità a funzioni superiori nel servizio forestale pubblico
-Art. 3632
+Art. 3633
 
 Condizioni
 (art. 29 cpv. 3, 51 cpv. 2)
@@ -918,10 +915,10 @@ Art. 37
 
 Pratica forestale
 
-1 Il Dipartimento istituisce una commissione che provvede all’organizzazione della
+1 Il Consiglio federale istituisce una commissione che provvede all’organizzazione
 
-pratica forestale e che valuta le capacità professionali dei candidati.
-2 Esso emana un regolamento concernente:
+della pratica forestale e che valuta le capacità professionali dei candidati.34
+2 Il Dipartimento emana un regolamento concernente:35
 
 a.
 
@@ -930,7 +927,7 @@ suoi scopi ed i requisiti per l’ottenimento del certificato di pratica;
 
 b.
 
-la composizione e i compiti della commissione;
+...36
 
 c.
 
@@ -941,8 +938,18 @@ la formazione e i compiti del corpo insegnante.
 dono affinché i praticanti siano indennizzati adeguatamente.
 
 32
+33
+34
+35
+36
 
+Abrogato dal n. I 7.4 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), con effetto dal 1° gen. 2012 (RU 2011 5227).
 Nuovo testo giusta il n. I dell’O del 13 set. 2006 (RU 2006 3865).
+Nuovo testo giusta il n. I 7.4 dell’O del 9 nov. 2011 (verifica delle commissioni
+extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+Nuovo testo giusta il n. I 7.4 dell’O del 9 nov. 2011 (verifica delle commissioni
+extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+Abrogata dal n. I 7.4 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), con effetto dal 1° gen. 2012 (RU 2011 5227).
 
 13
 
@@ -950,7 +957,7 @@ Nuovo testo giusta il n. I dell’O del 13 set. 2006 (RU 2006 3865).
 
 Foreste
 
-Sezione 3:33 Rilevamenti
+Sezione 3:37 Rilevamenti
 Art. 37a
 (art. 33 e 34)
 1 L’Ufficio federale è competente per i rilevamenti dei dati sulle foreste.
@@ -968,7 +975,7 @@ degli ecosistemi forestali.
 
 3 Informa le autorità e il pubblico in merito ai rilevamenti.
 
-Capitolo 6:34
+Capitolo 6:38
 Aiuti finanziari (senza crediti d’investimento) e indennità
 Sezione 1: Disposizione generale
 (art. 35)
@@ -976,8 +983,8 @@ Sezione 1: Disposizione generale
 Art. 38
 Gli aiuti finanziari e le indennità della Confederazione sono accordati soltanto se:
 
-33
-34
+37
+38
 
 14
 
@@ -1005,8 +1012,8 @@ f.
 
 la manutenzione successiva è garantita.
 
-Introdotta dal n. 13 dell’all. 2 all’O del 21 mag. 2008 sulla geoinformazione, in
-vigore dal 1° lug. 2008 (RU 2008 2809).
+Introdotta dal n. 13 dell’all. 2 all’O del 21 mag. 2008 sulla geoinformazione, in vigore
+dal 1° lug. 2008 (RU 2008 2809).
 Nuovo testo giusta il n. I 21 dell’O del 7 nov. 2007 sulla nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
 in vigore dal 1° gen. 2008 (RU 2007 5823).
@@ -1016,7 +1023,7 @@ in vigore dal 1° gen. 2008 (RU 2007 5823).
 O sulle foreste
 
 Sezione 2: Provvedimenti
-Art. 3935
+Art. 3939
 
 Protezione da catastrofi naturali
 (art. 36)
@@ -1092,12 +1099,12 @@ Bosco di protezione
 tire la funzione del bosco di protezione è stabilito in base:
 a.
 
-35
+39
 
 al potenziale di pericolo e di danno;
 
 Nuovo testo giusta il n. I 3 dell’O del 2 feb. 2011 (adeguamento allo sviluppo degli
-accordi programmatici nel settore ambientale, in vigore dal 1° mar. 2011 (RU 2011 649).
+accordi programmatici nel settore ambientale), in vigore dal 1° mar. 2011 (RU 2011 649).
 
 15
 
@@ -1213,7 +1220,7 @@ Economia forestale
 1 L’ammontare degli aiuti finanziari globali destinati a provvedimenti volti a miglio-
 
 rare la redditività della gestione forestale è stabilita:
-a.36 per le basi di pianificazione sovraziendali: in base all’estensione della superficie forestale cantonale e della superficie forestale interessata dalla pianificazione;
+a.40 per le basi di pianificazione sovraziendali: in base all’estensione della superficie forestale cantonale e della superficie forestale interessata dalla pianificazione;
 b.
 
 per il miglioramento delle condizioni di gestione delle aziende dell’economia
@@ -1236,7 +1243,7 @@ Cantone interessato.
 
 aziende dell’economia forestale sono accordati soltanto se:
 
-36
+40
 
 a.
 
@@ -1253,7 +1260,7 @@ c.
 è tenuta una contabilità commerciale.
 
 Nuovo testo giusta il n. I 3 dell’O del 2 feb. 2011 (adeguamento allo sviluppo degli
-accordi programmatici nel settore ambientale, in vigore dal 1° mar. 2011 (RU 2011 649).
+accordi programmatici nel settore ambientale), in vigore dal 1° mar. 2011 (RU 2011 649).
 
 17
 
@@ -1414,7 +1421,7 @@ Foreste
 
 4 Se le lacune non sono colmate o la sottrazione allo scopo non cessa o non è annul-
 
-lata, la restituzione è retta dagli articoli 28 e 29 della legge del 5 ottobre 199037 sui
+lata, la restituzione è retta dagli articoli 28 e 29 della legge del 5 ottobre 199041 sui
 sussidi (LSu).
 
 Sezione 4:
@@ -1453,7 +1460,7 @@ gnati non esegue i provvedimenti previsti o lo fa solo in modo parziale, le inde
 o gli aiuti finanziari non sono pagati o sono ridotti.
 2 Se sono stati pagati aiuti finanziari o indennità e il beneficiario, nonostante
 un’intimazione, non esegue la misura prevista o lo fa solo in modo insufficiente, la
-restituzione è retta dall’articolo 28 LSu38.
+restituzione è retta dall’articolo 28 LSu42.
 3 Se impianti o installazioni per i quali sono stati accordati indennità o aiuti finanziari sono sottratti al loro scopo, l’Ufficio federale può esigere che il Cantone ordini la
 cessazione della sottrazione allo scopo o il suo annullamento, stabilendo un termine
 adeguato.
@@ -1465,8 +1472,8 @@ Art. 54
 Rendicontazione e controllo
 
 Per la rendicontazione e il controllo si applica per analogia l’articolo 49.
-37
-38
+41
+42
 
 20
 
@@ -1502,11 +1509,11 @@ la situazione finanziaria del richiedente lo esige.
 zioni ricevute da terzi.
 4 I crediti d’investimento non devono essere cumulati con crediti secondo la legge
 
-federale del 23 marzo 196239 sui crediti agricoli d’investimento e gli aiuti per la
-conduzione aziendale agricola o secondo la legge federale del 28 giugno 197440
+federale del 23 marzo 196243 sui crediti agricoli d’investimento e gli aiuti per la
+conduzione aziendale agricola o secondo la legge federale del 28 giugno 197444
 sull’aiuto agli investimenti nelle regioni montane.
 5 I Cantoni non ricevono alcun credito per i propri investimenti.
-6 ...41
+6 ...45
 
 Art. 61
 
@@ -1520,13 +1527,13 @@ d’investimento. Tali mutui sono senza interessi e limitati alla durata di 20 a
 Cantone notifica annualmente all’Ufficio federale le proprie occorrenze per
 l’anno successivo.
 
-3 I mezzi a disposizione sono ripartiti in base al fabbisogno.42
+3 I mezzi a disposizione sono ripartiti in base al fabbisogno.46
 
-39
-40
-41
+43
+44
+45
 
-42
+46
 
 [RU 1962 1323, 1967 806, 1972 2532, 1977 2249 n. I 961, 1991 362 n. II 52 857
 all. n. 27, 1992 288 all. n. 47 2104. RU 1998 3033 all. lett. f]
@@ -1580,7 +1587,7 @@ a.
 come crediti di costruzione sino a concorrenza dell’80 per cento dei costi di
 costruzione;
 
-b.43 per il finanziamento dei costi residui di provvedimenti secondo gli articoli 39, 40 e 43.
+b.47 per il finanziamento dei costi residui di provvedimenti secondo gli articoli 39, 40 e 43.
 c.
 
 per l’acquisto di veicoli, macchine e attrezzi forestali, sino a concorrenza
@@ -1609,7 +1616,7 @@ considerazione delle possibilità economiche del beneficiario del credito.
 
 a.
 
-43
+47
 
 22
 
@@ -1632,7 +1639,7 @@ nell’anno civile successivo a quello del versamento, per gli altri investiment
 4 Il debitore può, in ogni tempo e senza previa disdetta, rimborsare il mutuo parzial-
 
 mente o interamente.
-5 ...44
+5 ...48
 6 Il rimborso di crediti o rate d’ammortamento esigibili sono addebitati di un inte-
 
 resse moratorio del 5 per cento.
@@ -1652,7 +1659,7 @@ l’esecuzione della LFo.
 concernenti punti disciplinati dalla presente ordinanza, le autorità federali eseguono
 in tal ambito anche la presente ordinanza. La collaborazione dell’Ufficio federale e
 dei Cantoni è retta dall’articolo 49 capoverso 2 LFo; sono salve le disposizioni legali
-sull’obbligo di tutela del segreto.45
+sull’obbligo di tutela del segreto.49
 Art. 66
 
 Esecuzione da parte dei Cantoni
@@ -1663,21 +1670,21 @@ Esecuzione da parte dei Cantoni
 nanza entro cinque anni dall’entrata in vigore della legge.
 2 Essi comunicano all’Ufficio federale le disposizioni e le decisioni in merito ai dis-
 
-sodamenti.46
-Art. 66a47
+sodamenti.50
+Art. 66a51
 
 Geoinformazione
 
 L’Ufficio federale stabilisce i modelli di geodati e i modelli di rappresentazione
 minimi per i geodati di base ai sensi della presente ordinanza per i quali è designato
 quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza
-del 21 maggio 200848 sulla geoinformazione.
-44
-
-45
-46
-47
+del 21 maggio 200852 sulla geoinformazione.
 48
+
+49
+50
+51
+52
 
 Abrogato dal n. I 21 dell’O del 7 nov. 2007 sulla nuova impostazione della perequazione
 finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, con effetto dal
@@ -1707,37 +1714,37 @@ Abrogazioni
 Sono abrogati:
 a.
 
-l’ordinanza del 1° ottobre 196549 concernente l’alta vigilanza della Confederazione sulla polizia delle foreste;
+l’ordinanza del 1° ottobre 196553 concernente l’alta vigilanza della Confederazione sulla polizia delle foreste;
 
 b.
 
-l’ordinanza del 23 maggio 197350 concernente l’eleggibilità dei funzionari
+l’ordinanza del 23 maggio 197354 concernente l’eleggibilità dei funzionari
 forestali superiori;
 
 c.
 
-l’ordinanza del 28 novembre 198851 sui provvedimenti straordinari per la
+l’ordinanza del 28 novembre 198855 sui provvedimenti straordinari per la
 conservazione della foresta;
 
 d.
 
-gli articoli 2–5 dell’ordinanza del 16 ottobre 195652 sulla protezione delle
+gli articoli 2–5 dell’ordinanza del 16 ottobre 195656 sulla protezione delle
 foreste;
 
 e.
 
-il decreto del Consiglio federale del 16 ottobre 195653 concernente la provenienza e l’utilizzazione delle sementi forestali e delle piante forestali;
+il decreto del Consiglio federale del 16 ottobre 195657 concernente la provenienza e l’utilizzazione delle sementi forestali e delle piante forestali;
 
 f.
 
-l’ordinanza del 22 giugno 197054 sui crediti forestali d’investimento nelle
+l’ordinanza del 22 giugno 197058 sui crediti forestali d’investimento nelle
 regioni di montagna.
 
 Art. 68
 
 Modificazioni
 
-...55
+...59
 
 Sezione 3: Entrata in vigore
 Art. 69
@@ -1746,13 +1753,13 @@ Art. 69
 60 a 64 e 67 lettera f.
 2 Gli articoli 60 a 64 e 67 lettera f entrano in vigore il 1° gennaio 1994.
 
-49
-50
-51
-52
 53
 54
 55
+56
+57
+58
+59
 
 24
 
@@ -1763,17 +1770,17 @@ Art. 69
 1989 1124 art. 2 n. 2, 1992 1749 n. II 4. RU 1993 104 art. 42 lett. a]
 [RU 1956 1325, 1959 1682, 1975 402 n. I 15, 1987 2538]
 [RU 1970 764, 1978 1819]
-Le modifiche possono essere consultate alla RU 1992 2538.
+Le mod. possono essere consultate alla RU 1992 2538.
 
 O sulle foreste
 
 921.01
 
-Disposizione finale della modifica del 2 febbraio 200056
+Disposizione finale della modifica del 2 febbraio 200060
 Le domande di dissodamento per le opere di competenza cantonale, pendenti il
 1° gennaio 2000, sono giudicate in base al diritto previgente.
 
-56
+60
 
 RU 2000 703
 
@@ -1783,9 +1790,9 @@ RU 2000 703
 
 Foreste
 
-Allegato57
+Allegato61
 
-57
+61
 
 26
 
