@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.17"
 title: "Verordnung über die religionspädagogischen Angebote"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/123419/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/123422/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22209"
 format: "pdf"
 ---
@@ -23,9 +23,8 @@ gestützt auf Art. 87, 89 und 92 a Abs. 3 der Kirchenordnung vom 2. Juli
 beschliesst:
 
 I. Teil: Grundlagen
-§ 1. Diese Verordnung regelt die religionspädagogischen Angebote Gegenstand
-der Kirchgemeinden gemäss den Bestimmungen der Kirchenordnung
-und dem Religionspädagogischen Gesamtkonzept rpg.
+§ 1. Diese Verordnung regelt die religionspädagogischen Ange- Gegenstand
+bote der Kirchgemeinden gemäss den Bestimmungen der Kirchenordnung und dem Religionspädagogischen Gesamtkonzept rpg.
 § 2. In dieser Verordnung bedeuten:
 Begriffe
 1. Angebote:
@@ -37,12 +36,11 @@ die für die Religionspädagogik zuständige Abteilung der Gesamtkirchlichen Die
 § 3. Die Kirchgemeinden führen durch ihr religionspädagogisches Ziele
 Handeln Kinder, Jugendliche, junge Erwachsene und deren Familien
 in den evangelischen Glauben und in die reformierte Kirche ein. Sie
-eröffnen ihnen Raum zur Mitgestaltung und ermutigen sie zum
-Bekenntnis des Glaubens durch ein verantwortliches Leben.
+eröffnen ihnen Raum zur Mitgestaltung und ermutigen sie zum Bekenntnis des Glaubens durch ein verantwortliches Leben.
 § 4. Trägerinnen des religionspädagogischen Handelns sind die Trägerschaft
 Kirchgemeinden.
 
-1. 7. 08 - 61
+1. 1. 12 - 75
 
 1
 
@@ -54,19 +52,18 @@ Mitarbeitende
 a. Beschäftigungsform
 
 § 5. 1 Personen, die im Rahmen der Angebote tätig sind, werden
-auf Grund der Beschlüsse der Kirchgemeinde und der Empfehlungen
+aufgrund der Beschlüsse der Kirchgemeinde und der Empfehlungen
 des Kirchenrates von der Kirchenpflege angestellt oder beauftragt.
-Vorbehalten bleibt die Abordnung von Pfarrerinnen und Pfarrern
-durch den Kirchenrat.
+Vorbehalten bleibt die Abordnung von Pfarrerinnen und Pfarrern durch
+den Kirchenrat.
 2 Mit Freiwilligen werden Einsatzvereinbarungen abgeschlossen.
 
 b. Entschädigung
 
 § 6. 1 Die Entschädigung der Angestellten und Beauftragten erfolgt
-auf Grund der Beschlüsse der Kirchgemeinde und gemäss den Empfehlungen des Kirchenrates.
+aufgrund der Beschlüsse der Kirchgemeinde und gemäss den Empfehlungen des Kirchenrates.
 2 Sie erfolgt in der Regel auf der Grundlage von Jahreslektionen.
-3 Die Entschädigung für eine Lektion beinhaltet alle Vorbereitungsund Begleitaufgaben im Zusammenhang mit dem katechetischen
-Grundauftrag.
+3 Die Entschädigung für eine Lektion beinhaltet alle Vorbereitungs- und Begleitaufgaben im Zusammenhang mit dem katechetischen Grundauftrag.
 
 c. Versicherung
 
@@ -113,8 +110,8 @@ sichtigung der örtlichen und regionalen Verhältnisse.
 hinaus, insbesondere mit benachbarten Kirchgemeinden, Jugendverbänden und anderen gesellschaftlichen Trägern ähnlicher Zielsetzung.
 § 12. Leiterinnen und Leiter eines Angebotes beziehen nach Freiwillige
 Möglichkeit Freiwillige ein.
-§ 13. 1 Die Kirchgemeinden erlassen im Rahmen der Kirchen- Gemeindeordnung, des Gesamtkonzeptes und dieser Verordnung ein Gemeinde- konzept rpg
-konzept rpg.
+§ 13. 1 Die Kirchgemeinden erlassen im Rahmen der Kirchen- Gemeindeordnung, des Gesamtkonzeptes und dieser Verordnung ein Gemein- konzept rpg
+dekonzept rpg.
 2 Das Gemeindekonzept rpg hält insbesondere fest
 a. bei den verbindlichen Angeboten die Form sowie die zeitliche und
 räumliche Gestaltung, den Zeitplan der Einführung und die Handhabung der Verbindlichkeit am Ort,
@@ -132,10 +129,10 @@ obligatorischen Schuljahr zum Abschluss.
 Angebote bilden die durch die Kirchenordnung, das Gesamtkonzept a. Inhalt
 und diese Verordnung vorgegebenen Themen sowie die Arbeitshilfen und Form
 der Abteilung.
-2 Die Kirchgemeinden gestalten die verbindlichen Angebote als
-ein Ganzes. Sie achten auf eine Vielfalt der Formen und Methoden.
+2 Die Kirchgemeinden gestalten die verbindlichen Angebote als ein
+Ganzes. Sie achten auf eine Vielfalt der Formen und Methoden.
 
-1. 7. 08 - 61
+1. 1. 12 - 75
 
 3
 
@@ -179,9 +176,9 @@ Arbeitshilfen
 B. Angebote von der zweiten bis siebten Klasse
 Leitung
 
-§ 22. Die verbindlichen Angebote in der zweiten bis siebten
-Klasse werden von Personen mit katechetischer Lehrbefähigung oder
-mit einer von der Landeskirche als gleichwertig anerkannten Qualifikation geleitet.
+§ 22. Die verbindlichen Angebote in der zweiten bis siebten Klasse
+werden von Personen mit katechetischer Lehrbefähigung oder mit einer
+von der Landeskirche als gleichwertig anerkannten Qualifikation geleitet.
 
 Themen
 
@@ -190,7 +187,8 @@ siebten Klasse sind:
 a. zweite Klasse: Kirche als Gemeinschaft und Kirche als Haus –
 Advent, Weihnachten und Kindheit Jesu – Wandergeschichten des
 Alten Testaments – Schöpfung,
-b. dritte Klasse: Taufe und Abendmahl – Gebet – Pfingsten – Goldene Regel,
+b. dritte Klasse: Taufe und Abendmahl – Gebet – Pfingsten – Goldene
+Regel,
 
 4
 
@@ -220,19 +218,18 @@ Verordnung erfüllt.
 nach Pfingsten statt.
 
 3. Abschnitt: Freiwillige Angebote
-§ 28. 1 Die Kirchgemeinden entscheiden im Rahmen der Kirchen- Grundsatz
-ordnung, des Gesamtkonzeptes, dieser Verordnung und des Gemeinde- und Umfang
-konzeptes rpg, welche freiwilligen Angebote sie anbieten.
+§ 28. 1 Die Kirchgemeinden entscheiden im Rahmen der Kir- Grundsatz
+chenordnung, des Gesamtkonzeptes, dieser Verordnung und des Ge- und Umfang
+meindekonzeptes rpg, welche freiwilligen Angebote sie anbieten.
 2 Sie legen Schwerpunkte, Inhalte und Umfang der freiwilligen
 Angebote fest.
 § 29. Die freiwilligen Angebote umfassen
 Ausrichtung und
 Schwerpunkte
 a. in der Vorschulzeit:
-Gottesdienste mit Klein und Gross, Projekte zur Entlastung der
-Familien, Elternbildung, einen an der Taufe orientierten Gemeindeaufbau sowie als Schwerpunkte Familienkirche oder Musik,
+Gottesdienste mit Klein und Gross, Projekte zur Entlastung der Familien, Elternbildung, einen an der Taufe orientierten Gemeindeaufbau sowie als Schwerpunkte Familienkirche oder Musik,
 
-1. 7. 08 - 61
+1. 1. 12 - 75
 
 5
 
@@ -245,8 +242,7 @@ offene Kinder- und Jugendarbeit, Förderung der Beziehungsfähigkeit von Heranwa
 gestalten, sowie als Schwerpunkt gemeinsame Wochenenden und
 Lager,
 c. nach der Konfirmation:
-Gelegenheiten für junge Erwachsene, sich am spirituellen und solidarischen Leben der Gemeinde zu beteiligen und in diesem
-Rahmen eigene Projekte zu realisieren, sowie als Schwerpunkt die
+Gelegenheiten für junge Erwachsene, sich am spirituellen und solidarischen Leben der Gemeinde zu beteiligen und in diesem Rahmen eigene Projekte zu realisieren, sowie als Schwerpunkt die
 Übernahme von Leitungsverantwortung durch junge Erwachsene
 für Jüngere.
 Begleitung
@@ -279,13 +275,11 @@ Verordnung über die religionspädagogischen Angebote
 
 d. Förderung der Aus- und Weiterbildung von Angestellten, Beauftragten und Freiwilligen,
 e. Genehmigung des Jahresprogrammes der Angebote,
-f. Aufsicht über die Angebote der Kirchgemeinde, über deren periodische Evaluation und über die etappenweise Umsetzung des
-Gesamtkonzeptes im Rahmen des Gemeindekonzeptes rpg,
+f. Aufsicht über die Angebote der Kirchgemeinde, über deren periodische Evaluation und über die etappenweise Umsetzung des Gesamtkonzeptes im Rahmen des Gemeindekonzeptes rpg,
 g. Einsetzung der rpg-Kommission gemäss § 34 dieser Verordnung,
 Ernennung ihrer Mitglieder und Bestimmung ihrer Aufgaben.
 § 33. Die Kirchenpflege bezeichnet aus ihrer Mitte ein für die RessortReligionspädagogik zuständiges Mitglied. Dieses koordiniert die Auf- verantwortung
-gaben der Kirchenpflege im Bereich Religionspädagogik und ist
-Ansprechperson für die in diesem Bereich tätigen Personen.
+gaben der Kirchenpflege im Bereich Religionspädagogik und ist Ansprechperson für die in diesem Bereich tätigen Personen.
 
 2. Abschnitt: rpg-Kommission
 § 34. 1 In der rpg-Kommission nehmen mindestens das zuständige ZusammenMitglied der Kirchenpflege, eine Pfarrerin oder ein Pfarrer sowie eine setzung und
@@ -297,15 +291,13 @@ konzeptes und des Gemeindekonzeptes rpg Aufgaben, welche die
 Kirchenpflege ihr überträgt.
 2 Sie ist namentlich zuständig für
 a. die Gewährleistung einer einheitlichen Handhabung der Verbindlichkeit von Angeboten durch die Leiterinnen und Leiter,
-b. die Bearbeitung von Fragestellungen, welche die Erfüllung der
-Verbindlichkeit, die Zulassung zu einem verbindlichen Angebot
-sowie Massnahmen gemäss §§ 45–47 dieser Verordnung betreffen,
-c. die Planung, Konzipierung und Koordination des Aufbaus der
-Angebote in der Kirchgemeinde,
+b. die Bearbeitung von Fragestellungen, welche die Erfüllung der Verbindlichkeit, die Zulassung zu einem verbindlichen Angebot sowie
+Massnahmen gemäss §§ 45–47 dieser Verordnung betreffen,
+c. die Planung, Konzipierung und Koordination des Aufbaus der Angebote in der Kirchgemeinde,
 d. die Organisation der Erfassung von Kindern und Jugendlichen
 zwecks Einladung zu den verbindlichen Angeboten.
 
-1. 7. 08 - 61
+1. 1. 12 - 75
 
 7
 
@@ -314,7 +306,8 @@ zwecks Einladung zu den verbindlichen Angeboten.
 Verordnung über die religionspädagogischen Angebote
 
 3. Abschnitt: Leiterinnen und Leiter
-Leitungspersonen und Aufgaben
+Leitungspersonen und
+Aufgaben
 
 § 36. 1 Leiterinnen und Leiter der verbindlichen und freiwilligen
 Angebote sind Katechetinnen und Katecheten, Pfarrerinnen und Pfarrer, Sozial-Diakoninnen und Sozial-Diakone sowie Beauftragte oder
@@ -367,16 +360,13 @@ führen mit den Ausbildungsverantwortlichen ein Gespräch darüber,
 welche Module zu besuchen sind.
 § 40. 1 Der Besuch der Grundkurse wird mit einem Ausweis bestä- Abschluss
 tigt.
-2 Die Aufbaukurse für die Unter- und Mittelstufe schliessen mit
-der provisorischen Stufen-Lehrbefähigung ab. Die definitive StufenLehrbefähigung erhalten Personen, die das Praxisjahr erfolgreich
-absolviert und die Stufenprüfung bestanden haben. Sie erhalten den
-Ausweis «Unterstufen-Katechetin», «Unterstufen-Katechet» oder «Mittelstufen-Katechetin», «Mittelstufen-Katechet».
+2 Die Aufbaukurse für die Unter- und Mittelstufe schliessen mit der
+provisorischen Stufen-Lehrbefähigung ab. Die definitive Stufen-Lehrbefähigung erhalten Personen, die das Praxisjahr erfolgreich absolviert
+und die Stufenprüfung bestanden haben. Sie erhalten den Ausweis
+«Unterstufen-Katechetin», «Unterstufen-Katechet» oder «Mittelstufen-Katechetin», «Mittelstufen-Katechet».
 3 Katechetinnen und Katecheten, welche die Stufenprüfung für die
 Unterstufe und für die Mittelstufe bestanden haben, erhalten den Ausweis «Primarstufen-Katechetin» oder «Primarstufen-Katechet».
-§ 41. 1 Katechetinnen und Katecheten sind gehalten, alle zwei Weiterbildung
-Jahre eine fachspezifische Weiterbildung von zwei bis vier Tagen
-Dauer zu besuchen.
-2 Die anstellende Kirchgemeinde beteiligt sich an den Kosten.
+§ 41.4
 § 42. 1 Die Ausbildungskommission für Katechetinnen und Kate- Ausbildungscheten setzt sich zusammen aus einem Mitglied des Kirchenrates, der kommission
 Leiterin oder dem Leiter der Abteilung sowie je einer Person aus den
 Reihen der für die Ausbildung Verantwortlichen und der Praxiscoaches.
@@ -387,7 +377,7 @@ b. die Aufsicht über die Bestätigung der Kursbesuche, die Abnahme
 der Stufenprüfungen und das Coaching während des Praxisjahres,
 c. die Erteilung der provisorischen und der definitiven Lehrbefähigung.
 
-1. 7. 08 - 61
+1. 1. 12 - 75
 
 9
 
@@ -459,10 +449,12 @@ nung über den landeskirchlichen Unterricht (Landeskirchliche Unterrichtsverordn
 1
 
 OS 63, 169.
-LS 181.12.
+Heute: Kirchenordnung vom 17. März 2009 (LS 181.10).
 3 LS 181.43.
+4 Aufgehoben durch Vollzugsverordnung zur Personalverordnung vom 6. Juli
+2011 (OS 66, 680; ABl 2011, 2129). In Kraft seit 1. Januar 2012.
 2
 
-1. 7. 08 - 61
+1. 1. 12 - 75
 
 11
