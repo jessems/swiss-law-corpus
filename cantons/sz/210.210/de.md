@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "210.210"
 title: "Verordnung über die Beurkundung und Beglaubigung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/82721/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/82723/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16767"
 format: "pdf"
 ---
@@ -65,7 +65,7 @@ Handlungsfähigkeit, die Identität oder die Vollmacht, kann von der Beurkundung
 einstweilen abgesehen werden.
 1
 
-SRSZ 1.2.2011
+SRSZ 1.2.2012
 
 1
 
@@ -102,11 +102,17 @@ Von der Urkundsperson erstellte Urkunden sowie Wiedergaben aller Art dürfen
 nur den dazu Berechtigten herausgegeben werden.
 1
 
-§7
+§73
 
 6. Form der Urkunde
 
-Die Urkunde soll zusammenhängend, in gut lesbarer und dauerhafter Schrift abgefasst werden. Die erforderlichen Unterschriften müssen auf jeden Fall eigenhändig hingesetzt werden.
+Die Urkunde soll zusammenhängend, in gut lesbarer und dauerhafter Schrift
+abgefasst werden. Die erforderlichen Unterschriften müssen auf jeden Fall
+eigenhändig hingesetzt werden.
+2
+Die Urkundsperson ist befugt, elektronische Ausfertigungen der von ihr errichteten öffentlichen Urkunde zu erstellen. Der Regierungsrat regelt die Einzelheiten.
+1
+
 §8
 
 7. Nichtigkeit
@@ -117,22 +123,22 @@ a) wenn die Urkundsperson nicht zuständig ist;
 b) wenn die Urkundsperson Ausschlussgründe gemäss § 14 des Einführungsgesetzes zum Zivilgesetzbuch verletzt;
 c) wenn die Urkundsperson bei der Beurkundung einer individuellen Erklärung
 oder bei einer Protokollierung nicht persönlich anwesend war oder wenn deren Anwesenheit in der Urkunde nicht notariell bezeugt ist;
+
+2
+
+210.210
 d) wenn die Identität der Urkundsperson aufgrund der Angaben in der Urkunde
 nicht eindeutig bestimmbar ist;
 e) wenn die Urkunde in einer oder mehreren Sprachen abgefasst ist, von denen
 die Urkundsperson eine nicht versteht und diese nicht übersetzt ist;
 f) wenn das Datum oder die Unterschrift der Urkundsperson fehlt.
-
 2
-
-210.210
 Vorbehalten bleiben die Vorschriften des Bundes über die öffentliche Beurkundung.
-2
-
 §9
 
 8. Aufbewahrungspflicht
 
+1
 Die Urkundsperson führt ein Register, aus dem die von ihr vorgenommenen
 Beurkundungen, die daran Beteiligten und das Datum ersichtlich sind.
 2
@@ -140,7 +146,6 @@ Sie bewahrt eine Ausfertigung der von ihr erstellten Urkunden an einem sicheren 
 3
 Sie trifft Vorkehren, dass Register und Ausfertigungen einem beurkundungsfähigen Nachfolger zur Verfügung stehen. Fehlt ein solcher, sind Register und
 Ausfertigungen innert 6 Monaten dem Kantonsgericht zur Aufbewahrung einzureichen.
-1
 
 2. Beurkundung individueller Erklärungen
 § 10
@@ -167,29 +172,31 @@ entweder selbst schreiben oder deren Abfassung der Urkundsperson übertragen.
 2. Beurkundungsvorgang
 a) Im Allgemeinen
 
+1
 Die Urkundsperson hat den Parteien die Urkunde vorzulesen oder zu lesen zu
 geben. Erklären die Parteien, dass die Urkunde vollständig ist und ihrem gegenseitig übereinstimmenden Willen entspricht, lässt die Urkundsperson die Parteien diese unterzeichnen.
 2
 Anschliessend bestätigt die Urkundsperson mit ihrer Unterschrift, dass die
 Urkunde den ihr von den Parteien erklärten Willen enthält.
+
+SRSZ 1.2.2012
+
 3
+
+210.210
 Stempel oder Siegel können auch unmittelbar nach dem Beurkundungsvorgang
 angebracht werden.
 4
 Können von mehreren Parteien ausnahmsweise nicht alle gleichzeitig vor der
 Urkundsperson erscheinen, muss dieser Vorgang mit jeder Partei wiederholt
 werden. Dabei ist anzugeben, an welchem Tag die einzelnen Personen unterzeichnet haben. Bei der Beurkundung von Verpfründungs-, Ehe- und Erbverträgen ist dieses Vorgehen nicht zulässig.
-1
-
-SRSZ 1.2.2011
-
 3
 
-210.210
-§ 12 3
+§ 12 4
 
 b) Schreibunfähige, gebrechliche oder fremdsprachige Personen
 
+1
 Erklärt eine Partei, nicht unterschreiben zu können, so hat ein Zeuge am Beurkundungsvorgang teilzunehmen und an deren Stelle unterschriftlich zu bestätigen, dass die Urkunde den Willen dieser Person enthält.
 2
 Ist eine Partei wegen eines Gebrechens nicht fähig, dem Beurkundungsvorgang
@@ -206,29 +213,33 @@ festzuhalten.
 Für den Beizug von Zeugen und Sachverständigen sind die entsprechenden
 Vorschriften der Schweizerischen Zivilprozessordnung, und bezüglich deren
 Ausstand § 14 des Einführungsgesetzes zum Zivilgesetzbuch sinngemäss anzuwenden. Vorbehalten bleiben die Vorschriften des Bundesrechts.
-1
 
 § 13
 
 c) Bei einseitigen Verträgen
 
-1
 Bei der Beurkundung von einseitig verpflichtenden Verträgen, insbesondere bei
 der Bestellung eines Grundpfandes oder der Errichtung einer Bürgschaft, muss
 nur die sich verpflichtende Person vor der Urkundsperson erscheinen.
 2
 Zur Beurkundung eines Grundpfandvertrages genügt für den Pfandgläubiger
 die schriftliche Erklärung.
+1
 
 3. Protokollierung veranstaltungsgebundener Erklärungen
 § 14
 
 1. Inhalt und Erstellung der Urkunde
 
+1
 Die Urkunde über die Protokollierung veranstaltungsgebundener Erklärungen
 hat neben dem Ingress, in welchem namentlich Name, Vorname sowie Amt bzw.
 Wohnsitz der Urkundsperson aufzuführen sind, zu enthalten:
 a) Ort und Datum der Veranstaltung;
+
+4
+
+210.210
 b) die vom Veranstaltungsleiter gegenüber der Urkundsperson gemachten Erläuterungen zum Verfahren;
 c) die Namen der vom Veranstaltungsleiter ernannten Stimmenzähler und weiteren Personen, welche in der Folge Erklärungen zum Veranstaltungsverlauf
 zu Protokoll geben;
@@ -236,11 +247,6 @@ d) die Namen aller weiteren Personen, deren Nennung von Bundesrechts wegen
 vorgeschrieben ist;
 e) die für die Beurkundung rechtserheblichen Vorgänge;
 f) die Nennung jener Dokumente, deren Vorhandensein anlässlich der Veranstaltung für die gültige Beschlussfassung erforderlich ist;
-1
-
-4
-
-210.210
 g) die Beurkundungserklärung sowie Unterschrift und Siegel oder Stempel der
 Urkundsperson, bei nachträglicher Beurkundung zusätzlich Ort und Datum
 der Urkundenerstellung;
@@ -264,6 +270,7 @@ Personalien der Partei, welche die Beurkundung verlangt;
 b) die genaue Beschreibung der festgestellten Tatsachen;
 c) die Beurkundungserklärung, das Datum sowie Unterschrift und Siegel oder
 Stempel der Urkundsperson.
+
 III. Amtliche Beglaubigung
 § 17
 
@@ -275,6 +282,11 @@ angemessener Frist zu entsprechen.
 Die freiberuflich tätigen Beglaubigungspersonen können ein Beglaubigungsmandat ablehnen.
 1
 
+SRSZ 1.2.2012
+
+5
+
+210.210
 § 18
 
 2. Anwendbarkeit der allgemeinen Bestimmungen
@@ -289,19 +301,13 @@ Die Ermittlungspflicht bezieht sich nur auf die Unterschrifts- und Übersetzungs
 
 3. Beglaubigung einer Unterschrift oder eines Handzeichens
 
-1
 Eine Unterschrift oder ein Handzeichen darf nur beglaubigt werden, wenn in
 Gegenwart der Beglaubigungsperson die Unterschrift oder das Handzeichen
 vollzogen oder von der betreffenden Person als echt anerkannt wird.
-
-SRSZ 1.2.2011
-
-5
-
-210.210
+2
 Stellvertretung für die Anerkennung einer Unterschrift ist zulässig, wenn eine
 hiefür ausgestellte und beglaubigte Vollmacht vorliegt.
-2
+1
 
 § 20
 
@@ -315,25 +321,32 @@ Zur Beglaubigung einer Übersetzung hat die Beglaubigungsperson einen
 Sachverständigen beizuziehen, wenn sie die Fremdsprache nicht zureichend
 kennt.
 
-§ 21
+§ 21 5
 
 5. Form
 
-1
 Die Beglaubigung wird durch einen entsprechenden Vermerk vorgenommen,
 der von der Beglaubigungsperson unter Angabe von Ort und Datum zu unterzeichnen und mit dem Siegel oder Stempel zu versehen ist.
 2
 Bei der Beglaubigung von Unterschriften sind zudem Name, Vorname und
 Geburtsdatum sowie weitere zur Identifikation der Person nötige Angaben anzubringen.
 3
+Die Urkundsperson ist befugt, die Übereinstimmung der von ihr erstellten
+elektronischen Kopien mit den Originaldokumenten auf Papier sowie die Echtheit von Unterschriften elektronisch zu beglaubigen. Der Regierungsrat regelt die
+Einzelheiten.
+4
 Beim Beizug von Sachverständigen sind die Absätze 4 und 5 von § 12 sinngemäss anzuwenden.
+1
 
 IV. Schlussbestimmungen
 § 22
 
 1. Aufhebung geltenden Rechts
 
-Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Beurkundung und Beglaubigung vom 28. Juni 19794 aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Beurkundung und Beglaubigung vom 28. Juni 19796 aufgehoben.
+6
+
+210.210
 § 23
 
 2. Fakultatives Referendum, Inkrafttreten
@@ -343,30 +356,33 @@ Kantonsverfassung unterstellt.
 2
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat holt die Genehmigung des Bundes5 ein und bestimmt den
-Zeitpunkt des Inkrafttretens.6
+Der Regierungsrat holt die Genehmigung des Bundes7 ein und bestimmt den
+Zeitpunkt des Inkrafttretens.8
 1
 
 Übergangsbestimmung zur Änderung vom 24. Mai 2000
 Eine vor dem Inkrafttreten dieses Beschlusses von einer Urkundsperson errichtete Urkunde oder vorgenommene Beglaubigung ist gültig, wenn sie die Voraussetzungen des bisherigen oder des neuen Rechts erfüllt.
-6
 
-210.210
 1
-
-GS 19-597 mit Änderung vom 18. November 2009 (Justizverordnung, GS 22-82r).
+GS 19-597 mit Änderungen vom 18. November 2009 (Justizverordnung, GS 22-82r) und vom
+23. November 2011 (Umsetzung Teilrevision ZGB, GS 23-18b).
+2
 Abs. 1 Bst. c in der Fassung vom 18. November 2009.
 3
-Abs. 5 in der Fassung vom 18. November 2009.
+Abs. 2 neu eingefügt am 23. November 2011.
 4
-GS 17-133.
+Abs. 5 in der Fassung vom 18. November 2009.
 5
-Vom Eidg. Justiz- und Polizeidepartement am 11. September 2000 genehmigt.
+Abs. 3 neu eingefügt am 23. November 2011; bisheriger Abs. 3 wird zu Abs. 4.
 6
-In Kraft getreten am 1. Januar 2001 (Abl 2000 1684); Änderung vom 18. November 2009 am
-1. Januar 2010 (Abl 2010 1508).
-2
+GS 17-133.
+7
+Vom Eidg. Justiz- und Polizeidepartement am 11. September 2000 genehmigt.
+8
+In Kraft getreten am 1. Januar 2001 (Abl 2000 1684); Änderungen vom 18. November 2009
+am 1. Januar 2010 (Abl 2010 1508) und vom 23. November 2011 am 1. Januar 2012 (Abl
+2012 238).
 
-SRSZ 1.2.2011
+SRSZ 1.2.2012
 
 7
