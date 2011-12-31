@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "372a"
 title: "Verordnung über den Zivilschutz"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/61646/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/61647/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11648"
 format: "pdf"
 ---
@@ -12,11 +12,11 @@ format: "pdf"
 Nr. 372a
 Verordnung
 über den Zivilschutz
-vom 8. April 2008* (Stand 1. Mai 2008)
+vom 8. April 2008* (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 2, 3 Absatz 2, 4 Absatz 1, 5 Absatz 2, 7 Absatz 3 und 11
-Absatz 2 des Gesetzes über den Zivilschutz vom 19. Juni 20071,
+Absatz 2 des Gesetzes über den Zivilschutz vom 19. Juni 2007 1,
 auf Antrag des Justiz- und Sicherheitsdepartementes,
 beschliesst:
 
@@ -35,11 +35,11 @@ II. Organisation und Material
 §2
 
 Zivilschutzorganisationen und Dienstgrade
-Die Dienststelle Militär, Zivilschutz und Justizvollzug legt die Organisation der Zivilschutzformationen der Zivilschutzorganisationen fest. Für die restliche Organisation der
-Zivilschutzorganisation ist die Gemeinde zuständig.
 
 1
 
+Die Dienststelle Militär, Zivilschutz und Justizvollzug legt die Organisation der Zivilschutzformationen der Zivilschutzorganisationen fest. Für die restliche Organisation der
+Zivilschutzorganisation ist die Gemeinde zuständig.
 * G 2008 148
 1
 SRL Nr. 372. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -63,6 +63,7 @@ Zivilschutzkommandantin und mindestens einer ZivilschutzkommandantenStellvertret
 
 Kader und Spezialistinnen und Spezialisten dürfen erst nach absolvierter funktionsbezogener Ausbildung befördert werden.
 3
+
 Der Kommandant oder die Kommandantin und deren Stellvertretung sind fachlich der
 Dienststelle Militär, Zivilschutz und Justizvollzug, ansonsten der Gemeinde unterstellt.
 
@@ -77,7 +78,6 @@ Personal gemäss Gliederung und Soll-Bestand zu.
 2
 
 Die Zivilschutzorganisation ist für die Administration der zugewiesenen Schutzdienstpflichtigen verantwortlich. Die Administration ist fachlich der Dienststelle Militär, Zivilschutz und Justizvollzug unterstellt.
-
 3
 
 Die Dienststelle Militär, Zivilschutz und Justizvollzug stellt die entsprechenden Datensätze zur Verfügung.
@@ -85,10 +85,10 @@ Die Dienststelle Militär, Zivilschutz und Justizvollzug stellt die entsprechend
 §5
 
 Ärztliche Beurteilung der Schutzdienstpflichtigen
-Für die Neubeurteilung der Schutzdiensttauglichkeit ist der Dienststelle Militär, Zivilschutz und Justizvollzug ein schriftliches Gesuch mit den erforderlichen Belegen einzureichen.
 
 1
 
+Für die Neubeurteilung der Schutzdiensttauglichkeit ist der Dienststelle Militär, Zivilschutz und Justizvollzug ein schriftliches Gesuch mit den erforderlichen Belegen einzureichen.
 2
 
 Die aufbietende Stelle bezeichnet einen Kursarzt oder eine Kursärztin für die Beurteilung der Dienstfähigkeit vor und während der Dienstleistung. Die Dienststelle Militär,
@@ -102,7 +102,6 @@ Material
 
 Die Dienststelle Militär, Zivilschutz und Justizvollzug regelt in Weisungen den minimalen Materialbestand und die minimalen Standards für das Material, koordiniert dessen
 Beschaffung und regelt die Einsatzbereitschaft.
-
 2
 
 Sie kann zu Gunsten der Partnerorganisationen des Bevölkerungsschutzes Requisitionen nach eidgenössischem Recht vornehmen.
@@ -113,8 +112,11 @@ Nr. 372a
 
 III. Ausbildung, Einsatz und Aufgebot
 §7
+
 Grundausbildung
+
 Die Grundausbildung dauert zwei Wochen.
+
 §8
 
 Ausbildungskonzepte
@@ -142,6 +144,7 @@ Die aufbietende Stelle informiert die Schutzdienstpflichtigen in der Regel bis s
 1
 
 2
+
 Sie stellt den Schutzdienstpflichtigen das Aufgebot für alle Ausbildungsdienste und für
 die Einsätze zu Gunsten der Gemeinschaft mindestens sechs Wochen vor Dienstbeginn
 zu.
@@ -149,10 +152,10 @@ zu.
 § 10
 
 Katastrophen und Notlagen
-Das Aufgebot für Einsätze bei Katastrophen und Notlagen kann mündlich oder schriftlich, telefonisch oder über andere technische Hilfsmittel erfolgen und ist für die Schutzdienstpflichtigen verbindlich.
 
 1
 
+Das Aufgebot für Einsätze bei Katastrophen und Notlagen kann mündlich oder schriftlich, telefonisch oder über andere technische Hilfsmittel erfolgen und ist für die Schutzdienstpflichtigen verbindlich.
 2
 Die Zivilschutzorganisation kann ihre Schutzdienstpflichtigen zu Einsätzen bei Katastrophen und Notlagen aufbieten. Einsätze ausserhalb des eigenen Gebietes sind vorgängig durch die Dienststelle Militär, Zivilschutz und Justizvollzug zu genehmigen.
 3
@@ -165,16 +168,16 @@ Führungsstab oder von der Dienststelle Militär, Zivilschutz und Justizvollzug 
 
 4
 
-Nr. 372a
-
 § 11
 
+Nr. 372a
 Einsätze zu Gunsten der Gemeinschaft
+
+1
+
 Die Schutzdienstpflichtigen können pro Jahr für höchstens zwei Wochen zu Einsätzen
 zu Gunsten der Gemeinschaft aufgeboten werden. Die Dienststelle Militär, Zivilschutz
 und Justizvollzug kann Ausnahmen bewilligen.
-1
-
 2
 
 Die Kosten für die Einsätze zu Gunsten der Gemeinschaft sind vorgängig zu schätzen.
@@ -182,18 +185,17 @@ Die Dienststelle Militär, Zivilschutz und Justizvollzug oder die Zivilschutzorg
 legt die Höhe des Kostenanteils fest, der durch den Verursacher oder die Verursacherin
 des Einsatzes zu übernehmen ist.
 3
-
 Die Dienststelle Militär, Zivilschutz und Justizvollzug kann Zivilschutzorganisationen
 zu Einsätzen zu Gunsten der Gemeinschaft im kantonalen und nationalen Interesse verpflichten.
 
 § 12
 
 Meldung über Ausbildung und Einsätze
-Die Zivilschutzorganisationen melden der Dienststelle Militär, Zivilschutz und Justizvollzug im Jahr vor der Durchführung die geplanten Wiederholungskurse und Einsätze
-zur Bewilligung an.
 
 1
 
+Die Zivilschutzorganisationen melden der Dienststelle Militär, Zivilschutz und Justizvollzug im Jahr vor der Durchführung die geplanten Wiederholungskurse und Einsätze
+zur Bewilligung an.
 2
 
 Kurzfristig angeordnete zusätzliche Wiederholungskurse und Einsätze bedürfen ebenfalls der vorgängigen Bewilligung der Dienststelle Militär, Zivilschutz und Justizvollzug.
@@ -206,11 +208,11 @@ IV. Schutzbauten, Kulturgüter und Alarmierung
 § 13
 
 Schutzanlagen
-Die Dienststelle Militär, Zivilschutz und Justizvollzug bewilligt die Umnutzung der
-Schutzanlagen.
 
 1
 
+Die Dienststelle Militär, Zivilschutz und Justizvollzug bewilligt die Umnutzung der
+Schutzanlagen.
 2
 
 Die Gemeinden sind für die Wartung und den Unterhalt der Schutzanlagen gemäss den
@@ -219,11 +221,11 @@ Vorgaben des Bundes zuständig.
 § 14
 
 Steuerung Schutzraumbau und Zuweisungsplanung
-Die Dienststelle Militär, Zivilschutz und Justizvollzug führt eine Übersicht über die
-verfügbaren Schutzplätze für die Bevölkerung.
 
 1
 
+Die Dienststelle Militär, Zivilschutz und Justizvollzug führt eine Übersicht über die
+verfügbaren Schutzplätze für die Bevölkerung.
 2
 
 Sie stellt eine minimale Planung der Zuweisung der Bevölkerung zu den Schutzräumen
@@ -250,22 +252,33 @@ Die Höhe der Ersatzbeiträge richtet sich nach dem Anhang dieser Verordnung.
 3
 
 Die Gemeinde stellt bei der Dienststelle Militär, Zivilschutz und Justizvollzug mit den
-erforderlichen Unterlagen ein Gesuch über die Verwendung der Ersatzbeiträge.
+erforderlichen Unterlagen ein Gesuch über die Verwendung der bis zum 31. Dezember
+2011 verfügten und von den Gemeinden verwalteten Ersatzbeiträge. 2
+
 4
+
 Die Dienststelle Militär, Zivilschutz und Justizvollzug bewilligt die Verwendung der
-Ersatzbeiträge nach folgender Prioritätenordnung, wobei die Finanzierung für die nächsten Jahre für die jeweils vorgehenden Aufgaben nachgewiesen sein muss:
-a. Erstellung, Ausrüstung, Betrieb, Unterhalt und Werterhaltung der öffentlichen
-Schutzräume,
-b. Betriebs- und Unterhaltskosten der Schutzanlagen, soweit sie den jährlichen Pauschalbeitrag des Bundes übersteigen,
-c. Alarmierungs- und Telematikeinrichtungen,
-d. Zivilschutzmaterial und Fahrzeuge,
-e. Kosten weiterer Zivilschutzmassnahmen, wie Beiträge der Gemeinden an die Zivilschutzorganisation.
+bis zum 31. Dezember 2011 verfügten und von den Gemeinden verwalteten Ersatzbeiträge nach folgender Prioritätenordnung, wobei die Finanzierung für die nächsten Jahre
+für die jeweils vorgehenden Aufgaben nachgewiesen sein muss:
+a. Erstellung, Ausrüstung, Betrieb, Unterhalt und Erneuerung der öffentlichen Schutzräume,
+b. Erneuerung von privaten Schutzräumen, sofern die Eigentümerinnen und Eigentümer ihren Sorgfaltspflichten in Bezug auf die Schutzräume nachgekommen sind,
+c. periodische Schutzraumkontrollen,
+d. Beschaffung und Instandhaltung von Zivilschutzmaterial, Fahrzeugen und Telematikeinrichtungen,
+e. Massnahmen im Zusammenhang mit Schutzanlagen,
+f. übrige Massnahmen des Zivilschutzes. 3
+5
+
+Die Dienststelle Militär, Zivilschutz und Justizvollzug verwaltet die ab dem 1. Januar
+2012 verfügten Ersatzbeiträge und verwendet sie nach der Prioritätenordnung gemäss
+Absatz 4. 4
 
 § 16
 
 Kulturgüterschutz
-Die Gemeinden erstellen das Inventar der beweglichen und unbeweglichen, der privaten und öffentlichen lokalen Kulturobjekte der Kategorie C unter Beratung der kantonalen Denkmalpflege.
+
 1
+
+Die Gemeinden erstellen das Inventar der beweglichen und unbeweglichen, der privaten und öffentlichen lokalen Kulturobjekte der Kategorie C unter Beratung der kantonalen Denkmalpflege.
 
 2
 
@@ -273,19 +286,27 @@ Die Zivilschutzorganisationen sind für die Planung und Durchführung der Evakua
 oder der Sicherung im Katastrophenfall der internationalen (AA), nationalen (A), regionalen (B) und lokalen (C) Kulturgüter verantwortlich. Die Evakuation und die Sicherung
 der AA-, A- und B-Objekte sind im Einvernehmen mit der kantonalen Denkmalpflege
 zu planen.
+2
+3
+4
 
-§ 17
-
-Alarmierung
-Die Gemeinden sind für die Betriebsbereitschaft und den Unterhalt der Alarmierungsmittel nach den Vorgaben des Bundes verantwortlich.
-
-1
+Fassung gemäss Änderung vom 16. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 413).
+Fassung gemäss Änderung vom 16. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 413).
+Eingefügt durch Änderung vom 16. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 413).
 
 6
 
+§ 17
+
 Nr. 372a
+Alarmierung
+
+1
+
+Die Gemeinden sind für die Betriebsbereitschaft und den Unterhalt der Alarmierungsmittel nach den Vorgaben des Bundes verantwortlich.
 
 2
+
 Die Dienststelle Militär, Zivilschutz und Justizvollzug führt das Inventar der Alarmierungsmittel und ist für die Koordination unter den Partnerorganisationen zuständig.
 
 V. Strafbestimmungen
@@ -294,7 +315,7 @@ V. Strafbestimmungen
 
 Widerhandlungen gegen die Strafbestimmungen gemäss den Artikeln 68 und 69 des
 Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz vom 4. Oktober
-20022 sind der Dienststelle Militär, Zivilschutz und Justizvollzug durch die Zivilschutzorganisationen zu melden. Diese leitet die Anzeige den zuständigen Untersuchungsbehörden weiter.
+2002 5 sind der Dienststelle Militär, Zivilschutz und Justizvollzug durch die Zivilschutzorganisationen zu melden. Diese leitet die Anzeige den zuständigen Untersuchungsbehörden weiter.
 2
 Bei leichten Fällen kann die Zivilschutzorganisation auf eine Meldung an die Dienststelle Militär, Zivilschutz und Justizvollzug und auf eine Strafanzeige verzichten und eine Verwarnung aussprechen.
 3
@@ -303,25 +324,28 @@ Die Zivilschutzorganisation ist über getroffene Strafmassnahmen zu orientieren.
 
 VI. Schlussbestimmungen
 § 19
+
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
-a. Verordnung über zivile Schutzmassnahmen vom 15. Dezember 1987 3,
+a. Verordnung über zivile Schutzmassnahmen vom 15. Dezember 1987 6,
 b. Verordnung über die Bestellung und Tätigkeit der Vertrauensärzte im Zivilschutz
-vom 6. Juli 19934.
+vom 6. Juli 1993 7.
+
 § 20
 
 Sanitätsdienstliche Schutzanlagen
-Das Sanitätsdispositiv des Zivilschutzes ist aufgehoben und der sanitätsdienstliche Betrieb durch das Gesundheitswesen sicherzustellen.
+
 1
 
+Das Sanitätsdispositiv des Zivilschutzes ist aufgehoben und der sanitätsdienstliche Betrieb durch das Gesundheitswesen sicherzustellen.
 2
 
 Die bisherigen Dienstbarkeitsverträge der Gemeinden sind durch die Vertragspartner
 aufzulösen.
 
-2
-3
-4
+5
+6
+7
 
 SR 520.1
 G 1987 316 (SRL Nr. 372a; bis 31. Dezember 2007 Nr. 372)
@@ -330,7 +354,10 @@ G 1993 307 (SRL Nr. 374)
 Nr. 372a
 
 § 21
+
+7
 Inkrafttreten
+
 Die Verordnung tritt am 1. Mai 2008 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 8. April 2008
@@ -338,22 +365,19 @@ Im Namen des Regierungsrates
 Der Präsident: Markus Dürr
 Der Staatsschreiber: Viktor Baumeler
 
-7
-
 8
 
 Nr. 372a
-Anhang
+
+Nr. 372a
+
+9
+
+Anhang 1
 
 Schutzraumbaupflicht-Ersatzbeiträge
 gemäss § 15 Absatz 2 Verordnung über den Zivilschutz
 SP = Schutzplatz/-plätze
-Anzahl SP
-
-Fr. total
-
-Fr. pro SP
-
 Anzahl SP
 
 Fr. total
@@ -372,35 +396,23 @@ Fr. pro SP
 4
 5
 
-1 350.00
-2 700.00
-4 050.00
-5 400.00
-6 750.00
+800.–
+1 600.–
+2 400.–
+3 200.–
+4 000.–
 
-1 350.00
-1 350.00
-1 350.00
-1 350.00
-1 350.00
+800.–
+800.–
+800.–
+800.–
+800.–
 
 47 Zimmer
 48, 49 Zimmer
 50 Zimmer
 51, 52 Zimmer
 53 Zimmer
-
-31 18 625.00
-32 18 950.00
-33 19 275.00
-34 19 600.00
-35 19 925.00
-
-600.80
-592.20
-584.10
-576.45
-569.30
 
 9, 10 Zimmer
 11 Zimmer
@@ -414,41 +426,17 @@ Fr. pro SP
 9
 10
 
-8 100.00
-8 200.00
-8 400.00
-8 600.00
-8 800.00
+4 800.–
+5 600.–
+6 240.–
+7 020.–
+7 700.–
 
-1 350.00
-1 171.40
-1 050.00
-955.55
-880.00
-
-54, 55 Zimmer
-56 Zimmer
-57, 58 Zimmer
-59 Zimmer
-60, 61 Zimmer
-
-36
-37
-38
-39
-40
-
-20 250.00
-20 575.00
-20 900.00
-21 225.00
-21 550.00
-
-562.50
-556.10
-550.00
-544.25
-538.75
+800.–
+800.–
+780.–
+780.–
+770.–
 
 17 Zimmer
 18, 19 Zimmer
@@ -462,41 +450,11 @@ Fr. pro SP
 14
 15
 
-9 125.00
-9 450.00
-9 775.00
-11 600.00
-11 925.00
-
-829.55
-787.50
-751.90
-828.55
-795.00
-
-62 Zimmer
-63, 64 Zimmer
-65 Zimmer
-66, 67 Zimmer
-68 Zimmer
-
-41
-42
-43
-44
-45
-
-21 875.00
-22 200.00
-22 525.00
-22 850.00
-23 175.00
-
-533.55
-528.55
-523.85
-519.30
-515.00
+8 360.–
+9 000.–
+9 620.–
+10 220.–
+10 800.–
 
 24, 25 Zimmer
 26 Zimmer
@@ -510,17 +468,108 @@ Fr. pro SP
 19
 20
 
-12 250.00
-12 575.00
-12 900.00
-13 225.00
-13 550.00
+32 Zimmer
+33, 34 Zimmer
+35 Zimmer
+36, 37 Zimmer
+38 Zimmer
+39, 40 Zimmer
+41 Zimmer
+42, 43 Zimmer
+44 Zimmer
+45, 46 Zimmer
 
-765.65
-739.70
-716.65
-696.05
-677.50
+1
+
+Anzahl SP
+
+Fr. total
+
+Fr. pro SP
+
+31
+32
+33
+34
+35
+
+16 740.–
+16 960.–
+17 160.–
+17 340.–
+17 500.–
+
+540.–
+530.–
+520.–
+510.–
+500.–
+
+54, 55 Zimmer
+56 Zimmer
+57, 58 Zimmer
+59 Zimmer
+60, 61 Zimmer
+
+36
+37
+38
+39
+40
+
+17 640.–
+17 760.–
+17 860.–
+17 940.–
+18 000.–
+
+490.–
+480.–
+470.–
+460.–
+450.–
+
+760.–
+750.–
+740.–
+730.–
+720.–
+
+62 Zimmer
+63, 64 Zimmer
+65 Zimmer
+66, 67 Zimmer
+68 Zimmer
+
+41
+42
+43
+44
+45
+
+18 245.–
+18 480.–
+18 705.–
+18 920.–
+19 125.–
+
+445.–
+440.–
+435.–
+430.–
+425.–
+
+11 360.–
+11 900.–
+12 420.–
+12 920.–
+13 400.–
+
+710.–
+700.–
+690.–
+680.–
+670.–
 
 69, 70 Zimmer
 71 Zimmer
@@ -534,23 +583,17 @@ Fr. pro SP
 49
 50
 
-23 500.00
-23 825.00
-24 150.00
-24 475.00
-24 800.00
+19 320.–
+19 505.–
+19 845.–
+19 845.–
+20 000.–
 
-510.85
-506.90
-503.15
-499.50
-496.00
-
-32 Zimmer
-33, 34 Zimmer
-35 Zimmer
-36, 37 Zimmer
-38 Zimmer
+420.–
+415.–
+410.–
+405.–
+400.–
 
 21
 22
@@ -558,17 +601,17 @@ Fr. pro SP
 24
 25
 
-13 875.00
-14 200.00
-14 525.00
-14 850.00
-15 175.00
+13 860.–
+14 190.–
+14 490.–
+14 760.–
+15 000.–
 
-660.70
-645.45
-631.50
-618.75
-607.00
+660.–
+645.–
+630.–
+615.–
+600.–
 
 77 Zimmer
 78, 79 Zimmer
@@ -582,35 +625,35 @@ Fr. pro SP
 54
 55
 
-32 125.00
-32 450.00
-32 775.00
-33 100.00
-33 425.00
+20 400.–
+20 800.–
+21 200.–
+21 600.–
+22 000.–
 
-629.90
-624.05
-618.40
-612.95
-607.75
+400.–
+400.–
+400.–
+400.–
+400.–
 
-39, 40 Zimmer
-41 Zimmer
-42, 43 Zimmer
-44 Zimmer
-45, 46 Zimmer
+26
+27
+28
+29
+30
 
-26 15 500.00
-27 15 825.00
-28 16 150.00
-29 16 475.00
-30 16 800.00
+15 340.–
+15 660.–
+15 960.–
+16 240.–
+16 500.–
 
-596.15
-586.10
-576.80
-568.10
-560.00
+590.–
+580.–
+570.–
+560.–
+550.–
 
 84, 85 Zimmer
 86 Zimmer
@@ -618,21 +661,29 @@ Fr. pro SP
 89 Zimmer
 90, 91 Zimmer
 
-56 33 750.00
-57 34 075.00
-58 34 400.00
-59 34 725.00
-60 35 050.00
+56
+57
+58
+59
+60
 
-602.70
-597.80
-593.10
-588.55
-584.15
+22 400.–
+22 800.–
+23 200.–
+23 600.–
+24 000.–
+
+400.–
+400.–
+400.–
+400.–
+400.–
+
+Fassung gemäss Änderung vom 16. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 413).
+
+10
 
 Nr. 372a
-
-9
 
 Anzahl SP
 
@@ -640,17 +691,35 @@ Fr. total
 
 Fr. pro SP
 
-61 35 375.00
-62 35 700.00
-63 36 025.00
-64 36 350.00
-65 36 675.00
+Anzahl SP
 
-579.90
-575.80
-571.85
-567.95
-564.25
+Fr. total
+
+Fr. pro SP
+
+92 Zimmer
+93, 94 Zimmer
+95 Zimmer
+96, 97 Zimmer
+98 Zimmer
+
+61
+62
+63
+64
+65
+
+24 400.–
+24 800.–
+25 200.–
+25 600.–
+26 000.–
+
+400.–
+400.–
+400.–
+400.–
+400.–
 
 122 Zimmer
 123, 124 Zimmer
@@ -664,19 +733,65 @@ Fr. pro SP
 84
 85
 
-99, 100 Zimmer 66 37 000.00
-101 Zimmer
-67 37 325.00
-102, 103 Zimmer 68 37 650.00
-104 Zimmer
-69 37 975.00
-105, 106 Zimmer 70 38 300.00
+32 400.–
+32 800.–
+33 200.–
+33 600.–
+34 000.–
 
-560.60
-557.10
-553.70
-550.35
-547.15
+400.–
+400.–
+400.–
+400.–
+400.–
+
+99, 100 Zimmer
+101 Zimmer
+102, 103 Zimmer
+104 Zimmer
+105, 106 Zimmer
+
+66
+67
+68
+69
+70
+
+26 400.–
+26 800.–
+27 200.–
+27 600.–
+28 000.–
+
+400.–
+400.–
+400.–
+400.–
+400.–
+
+129, 130 Zimmer
+131 Zimmer
+132, 133 Zimmer
+134 Zimmer
+135, 136 Zimmer
+
+86
+87
+88
+89
+90
+
+34 400.–
+34 800.–
+35 200.–
+35 600.–
+36 000.–
+
+400.–
+400.–
+400.–
+400.–
+400.–
 
 107 Zimmer
 108, 109 Zimmer
@@ -690,77 +805,17 @@ Fr. pro SP
 74
 75
 
-38 625.00
-38 950.00
-39 275.00
-39 600.00
-39 925.00
+28 400.–
+28 800.–
+29 200.–
+29 600.–
+30 000.–
 
-114, 115 Zimmer
-116 Zimmer
-117, 118 Zimmer
-119 Zimmer
-120, 121 Zimmer
-
-76
-77
-78
-79
-80
-
-40 250.00
-40 575.00
-40 900.00
-41 225.00
-41 550.00
-
-92 Zimmer
-93, 94 Zimmer
-95 Zimmer
-96, 97 Zimmer
-98 Zimmer
-
-Anzahl SP
-
-Fr. total
-
-Fr. pro SP
-
-41 875.00
-42 200.00
-42 525.00
-42 850.00
-43 175.00
-
-517.00
-514.65
-512.35
-510.10
-507.95
-
-129, 130 Zimmer
-131 Zimmer
-132, 133 Zimmer
-134 Zimmer
-135, 136 Zimmer
-
-86 43 500.00
-87 43 825.00
-88 44 150.00
-89 44 475.00
-90 44 800.00
-
-505.80
-503.75
-501.70
-499.70
-497.80
-
-544.00
-540.95
-538.00
-535.15
-532.35
+400.–
+400.–
+400.–
+400.–
+400.–
 
 137 Zimmer
 138, 139 Zimmer
@@ -774,37 +829,62 @@ Fr. pro SP
 94
 95
 
-45 125.00
-45 450.00
-45 775.00
-46 100.00
-46 425.00
+36 400.–
+36 800.–
+37 200.–
+37 600.–
+38 000.–
 
-495.90
-494.00
-492.20
-490.45
-488.70
+400.–
+400.–
+400.–
+400.–
+400.–
 
-529.60
-526.95
-524.35
-521.85
-519.40
+114, 115 Zimmer
+116 Zimmer
+117, 118 Zimmer
+119 Zimmer
+120, 121 Zimmer
 
-144, 145 Zimmer 96 46 750.00
+76
+77
+78
+79
+80
+
+30 400.–
+30 800.–
+31 200.–
+31 600.–
+32 000.–
+
+400.–
+400.–
+400.–
+400.–
+400.–
+
+144, 145 Zimmer 96
 146 Zimmer
-97 47 075.00
-147, 148 Zimmer 98 47 400.00
+97
+147, 148 Zimmer 98
 149 Zimmer
-99 47 725.00
-150, 151 Zimmer 100 48 050.00
+99
+150, 151 Zimmer 100
 
-487.00
-485.30
-483.65
-482.05
-480.50
+38 400.–
+38 800.–
+39 200.–
+39 600.–
+40 000.–
 
-Der Ersatzbeitragstarif für über 100 Schutzplätze wird analog dieser Tabelle errechnet
-und kann bei der Dienststelle Militär, Zivilschutz und Justizvollzug angefragt werden.
+400.–
+400.–
+400.–
+400.–
+400.–
+
+Der Ersatzbeitragstarif für über 100 Schutzplätze wird analog dieser Tabelle
+errechnet und kann bei der Dienststelle Militär, Zivilschutz und Justizvollzug
+angefragt werden.
