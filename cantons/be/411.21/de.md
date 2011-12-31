@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.21"
 title: "Grossratsbeschluss betreffend die Umschreibung der evangelisch-reformierten Kirchgemeinden des Kantons Bern"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/118575/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/118590/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21511"
 format: "pdf"
 ---
@@ -526,9 +526,10 @@ Bätterkinden
 
 Bätterkinden
 
-Grafenried-Fraubrunnen [Fassung vom 16. 4. 2003] Fraubrunnen
+Grafenried-Fraubrunnen [Fassung vom 22. 2. 2011] Fraubrunnen
 Grafenried
-Jegenstorf-Urtenen [Fassung vom 24. 2. 2009]
+Zauggenried
+Jegenstorf-Urtenen [Fassung vom 22. 2. 2011]
 
 Jegenstorf
 Iffwil
@@ -537,7 +538,6 @@ Münchringen
 von Scheunen nur der Weiler
 Oberscheunen
 Urtenen-Schönbühl
-Zauggenried
 Zuzwil BE
 
 Limpach
@@ -753,7 +753,6 @@ Neuenegg
 Neuenegg
 
 14. Amtsbezirk Moutier [Fassung vom 16. 10. 2007]
-
 Bévilard
 
 Bévilard
@@ -944,29 +943,26 @@ Saanen
 
 Saanen
 
-21. Amtsbezirk Schwarzenburg
-Albligen [Fassung vom 19. 10. 2010]
-
-Ortsteil Albligen der Einwohnergemeinde
-Schwarzenburg
+21. Amtsbezirk Schwarzenburg [Fassung vom 14.
+12. 2011]
 
 Guggisberg
 
 Guggisberg
-
-Rüschegg [Fassung vom 16. 4. 2003]
 
 Rüschegg
 
-Wahlern [Fassung vom 19. 10. 2010]
+Rüschegg
 
-Schwarzenburg (ohne den Ortsteil Albligen)
+Schwarzenburg
+
+Schwarzenburg
 
 22. Amtsbezirk Seftigen
-Belp, Belpberg und Toffen
+Belp, Belpberg und Toffen [Fassung vom 14. 12.
+2011]
 
 Belp
-Belpberg
 Toffen
 
 Gerzensee
@@ -1159,10 +1155,10 @@ e Paroisse française de Thoune [Fassung vom 16. 4. 2003]
 Diese umfasst alle Konfessionsangehörigen französischer Sprache der Amtsbezirke Thun, Burgdorf,
 Frutigen, Interlaken, Oberhasli, Nieder- und Obersimmental, Saanen, Signau und Trachselwald.
 Kirchgemeinde
-25. Amtsbezirk Trachselwald
 
 Einwohnergemeinde
 
+25. Amtsbezirk Trachselwald
 Affoltern i. E.
 
 Affoltern im Emmental
@@ -1260,9 +1256,9 @@ Im Sinne von Artikel 12 des Gesetzes vom 6. Mai 1945 über die bernischen Landes
 bestehen in Bern, Biel und Thun evangelisch-reformierte Gesamtkirchgemeinden, die in Artikel 1 näher
 umschrieben werden.
 Art. 3
-
 Namen der Kirchgemeinden
 1 Jede Kirchgemeinde hat den Namen zu führen, mit dem sie im vorliegenden Erlass bezeichnet ist.
+
 2 Amtliche Drucksachen mit nicht übereinstimmenden Kirchgemeindenamen sind entsprechend
 
 anzupassen.
@@ -1318,10 +1314,10 @@ BAG 03–116, in Kraft am 1. 1. 2004
 BAG 06–98, in Kraft am 1. 1. 2007
 16.10.2007 GRB
 BAG 07–138, in Kraft am 1. 1. 2008
-
 16.10.2007 GRB
 BAG 07–139, in Kraft am 1. 1. 2008
 29.4.2008 GRB
+
 BAG 08–59, in Kraft am 1. 1. 2009
 5.8.2008 GRB
 BAG 08–104, in Kraft am 1. 1. 2010
@@ -1347,3 +1343,7 @@ BAG 10–110, in Kraft am 1. 1. 2011
 BAG 10–112, in Kraft am 1. 1. 2011
 19.10.2010 GRB
 BAG 10–111, in Kraft am 1. 1. 2011
+22.2.2011 GRB
+BAG 11–32, in Kraft am 1. 1. 2012
+14.12.2011 G
+über die Organisation des Regierungsrates und der Verwaltung, BAG 12–7 (II.), in Kraft am 1. 1. 2012
