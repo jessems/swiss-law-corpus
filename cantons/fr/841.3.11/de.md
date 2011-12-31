@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.3.11"
 title: "Ausführungsverordnung zum Gesetz vom 16. November 1965 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, abgeändert durch das Gesetz vom 11. November 1970"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/23676/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/23678/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5362"
 format: "pdf"
 ---
@@ -125,15 +125,13 @@ Auszahlung
 1 In der Regel wird die Ergänzungsleistung dem Anspruchberechtigten oder
 
 seinem gesetzlichen Vertreter monatlich durch die Post ausbezahlt.
-Wird die AHV- oder IV-Rente eines Leistungsansprechers durch die
+2 Wird die AHV- oder IV-Rente eines Leistungsansprechers durch die
 AHV-Kasse ausgerichtet, so wird die Ergänzungsleistung in der Regel
 gemeinsam mit dieser Rente in einer einzigen Anweisung ausbezahlt.
 3 Die Vorschriften der Bundesgesetzgebung über die Alters- und
 Hinterlassenenversicherung betreffend die Auszahlung und zweckmässige
 Verwendung der Renten sind sinngemäss auf die Ergänzungsleistungen
 anwendbar.
-2
-
 Art. 5
 
 Krankheits- und Behinderungskosten
@@ -166,7 +164,7 @@ c) Andere Heime
 
 160.–
 140.–
-110.–
+111.–
 
 3
 
@@ -177,15 +175,11 @@ Ergänzungsleistungen zur AHV/IV – V
 2 Innerhalb der Höchstgrenzen nach Absatz 1 gelten auch die folgenden
 
 Kriterien:
-a) In anerkannten Pflegeheimen nach Artikel 5 PflHG sind Pensionskosten
-bis zu den folgenden Referenz-Tagestaxen zulässig:
-– 99 Franken für nicht pflegebedürftige Personen und Personen auf
-Pflegebedarfsstufe A;
-– 100 Franken für Personen auf Pflegebedarfsstufe B;
-– 101 Franken für Personen auf Pflegebedarfsstufe C;
-– 102 Franken für Personen auf Pflegebedarfsstufe D.
-Die Betreuungskosten werden bis zu dem Betrag berücksichtigt, der
-nach den Kriterien in Artikel 22 PflHG festgesetzt wird.
+a) In anerkannten Pflegeheimen nach Artikel 5 PflHG sind für alle
+Pflegebedarfsstufen Pensionskosten bis zur Referenztagestaxe von
+102.50 Franken zulässig.
+Die Betreuungskosten werden bis zu dem Betrag berücksichtigt, der nach
+den Kriterien in Artikel 22 PflHG festgesetzt wird.
 b) Für Heime, die dem Gesetz vom 20. Mai 1986 für Hilfe an
 Sonderheime für Behinderte oder Schwererziehbare unterstellt sind,
 wird die von der Direktion für Gesundheit und Soziales festgesetzte
@@ -219,14 +213,7 @@ Weisungen an die Gemeindeorgane
 
 Die AHV-Kasse kann Ausführungsvorschriften administrativer Natur
 erlassen, welche für die Gemeindeorgane verbindlich sind.
-
-4
-
-Ergänzungsleistungen zur AHV/IV – V
-
 Art. 8
-
-841.3.11
 
 Buchhaltung, Revision und Geschäftsbericht
 
@@ -237,8 +224,15 @@ eidgenössischen Vorschriften Buch zu führen.
 2 Der Kontrollstelle der AHV-Kasse obliegt auch die Revision der
 Ergänzungsleistungen, welche einmal im Jahr gemäss den eidgenössischen
 Vorschriften stattfindet.
-3 Die AHV-Kasse unterbreitet dem Staatsrat jedes
-Jahr einen
+4
+
+Ergänzungsleistungen zur AHV/IV – V
+
+841.3.11
+
+3
+
+Die AHV-Kasse unterbreitet dem Staatsrat jedes Jahr einen
 Geschäftsbericht zuhanden des Grossen Rates und des Bundesamtes für
 Sozialversicherung.
 Art. 9
@@ -248,14 +242,12 @@ Finanzierung
 1 Der Anteil jeder Gemeinde wird jährlich im Verhältnis zur sogenannten
 
 zivilrechtlichen Bevölkerungszahl berechnet.
-Die Gemeinden entrichten der Finanzverwaltung spätestens bis Ende
+2 Die Gemeinden entrichten der Finanzverwaltung spätestens bis Ende
 jedes der drei ersten Trimester des Jahres vorschussweise einen Betrag, der
 einem Viertel ihres Anteils für das Vorjahr entspricht.
 3 Der Saldo ist innert drei Monaten nach Vorlegung der Jahresrechnung zu
 entrichten.
 4 Die AHV-Kasse reicht der Finanzverwaltung ihre Vorschussbegehren ein.
-2
-
 Art. 10
 
 Übergangsbestimmungen
@@ -277,17 +269,11 @@ Dieser Beschluss tritt am 1. Januar 1971 in Kraft. Er setzt denjenigen vom
 September 1966, 3. November 1967 und 7. Februar 1969, ausser Kraft. Er
 ist im Amtsblatt zu veröffentlichen, in die Amtliche Gesetzessammlung
 aufzunehmen und im Sonderdruck herauszugeben.
-⎯⎯⎯⎯⎯⎯⎯
-
-5
-
-Ergänzungsleistungen zur AHV/IV – V
-
-841.3.11
+
 
 Genehmigung
 Diese Verordnung ist vom Bundesrat am 16.4.1971 genehmigt worden.
 Die Änderung vom 12.5.1975 ist vom Eidgenössischen Departement des
 Innern am 30.6.1975 genehmigt worden.
 
-6
+5
