@@ -4,300 +4,191 @@ sr: "734.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/923"
 title: "Regolamento interno del 12 settembre 2007 della Commissione dell'energia elettrica"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/923/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-923-20080101-it-pdf-a.pdf"
-format: "pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/923/20120101/it/xml/fedlex-data-admin-ch-eli-cc-2007-923-20120101-it-xml-2.xml"
+format: "akn"
 ---
 
-Regolamento interno
-della Commissione dell’energia elettrica
-
 734.74
 
-del 12 settembre 2007 (Stato 1° gennaio 2008)
+Regolamento interno <br>della Commissione dell’energia elettrica
+
+del 12 settembre 2007 (Stato 1° gennaio 2012)
+
 Approvato dal Consiglio federale il 21 novembre 2007
 
-La Commissione dell’energia elettrica,
-visto l’articolo 21 capoverso 4 della legge del 23 marzo 20071
-sull’approvvigionamento elettrico (LAEI),
+visto l’articolo 21 capoverso 4 della legge del 23 marzo 2007[^1] <br>sull’approvvigionamento elettrico (LAEI),
+
 ordina:
 
-Sezione 1: Disposizioni generali
-Art. 1
+# Sezione 1: Disposizioni generali
 
-Oggetto
+###### Art. 1[^2] Oggetto
 
-Il presente regolamento disciplina l’organizzazione e la gestione della Commissione
-dell’energia elettrica (ElCom) secondo gli articoli 21 e 22 LAEI nonché la collaborazione di quest’ultima con l’Ufficio federale dell’energia (UFE) e con gli altri servizi incaricati dell’esecuzione della legge.
-Art. 2
+Il presente regolamento disciplina l’organizzazione e la gestione della Commissione dell’energia elettrica (ElCom) secondo gli articoli 21 e 22 LAEI nonché la collaborazione di quest’ultima con gli altri servizi incaricati dell’esecuzione della legge.
 
-Commissione
+###### Art. 2 Commissione
 
-1 La ElCom, composta dai membri nominati dal Consiglio federale. Essa ha sede a
+<sup>1</sup> La ElCom, composta dai membri nominati dal Consiglio federale. Essa ha sede a Berna.
 
-Berna.
-2 La ElCom può costituire comitati per l’esame di determinati affari.
+<sup>2</sup> La ElCom può costituire comitati per l’esame di determinati affari.
 
-Sezione 2: Compiti e competenze
-Art. 3
+# Sezione 2: Compiti e competenze
 
-Compiti della Commissione
+###### Art. 3 Compiti della Commissione
 
-1 Le competenze della ElCom sono disciplinate nella LAEI.
-2 Il presidente, prima di prendere una decisione in merito ai tariffari e i corrispettivi
+<sup>1</sup> Le competenze della ElCom sono disciplinate nella LAEI.
 
-per l’utilizzazione della rete e ai tariffari per l’energia elettrica, invita il sorvegliante
-dei prezzi ad esprimere il suo parere, conformemente l’articolo 15 della legge federale del 20 dicembre 19852 sulla sorveglianza dei prezzi. Il presidente trasmette il
-parere del sorvegliante dei prezzi ai membri della Commissione.
+<sup>2</sup> Il presidente, prima di prendere una decisione in merito ai tariffari e i corrispettivi per l’utilizzazione della rete e ai tariffari per l’energia elettrica, invita il sorvegliante dei prezzi ad esprimere il suo parere, conformemente l’articolo 15 della legge federale del 20 dicembre 1985[^3] sulla sorveglianza dei prezzi. Il presidente trasmette il parere del sorvegliante dei prezzi ai membri della Commissione.
 
-RU 2007 7063
-1
-RS 734.7
-2
-RS 942.20
-
-1
-
-734.74
-Art. 4
-
-Energia
-
-Specialisti
+###### Art. 4 Specialisti
 
 La ElCom può far capo a specialisti per ogni procedura.
-Art. 5
 
-Segreteria della Commissione
+###### Art. 5[^4] Segreteria tecnica
 
-1 La segreteria della Commissione si compone:
+<sup>1</sup>
 
-a.
+La segreteria tecnica si compone:
 
-di un capo;
+- a. di un direttore;
+- b. di capisezione;
+- c. di impiegati.
 
-b.
+<sup>2</sup>
 
-di impiegati.
+Sulla base delle istruzioni della ElCom, la segreteria tecnica prepara gli affari della Commissione, le presenta le proposte e si occupa dell’esecuzione delle relative decisioni. In particolare essa:
 
-2 La segreteria è l’organo di contatto tra la ElCom e i terzi. Essa cura gli affari della
+- a. è l’organo di contatto tra la ElCom e terzi;
+- b. cura gli affari della Commissione dal punto di vista tecnico e amministrativo;
+- c. sottopone progetti di decisione alla ElCom con proposta motivata;
+- d. propone l’emanazione di misure cautelari;
+- e. consulta altre autorità per valutare le questioni specifiche di un settore;
+- f. informa la Commissione sullo sviluppo dei mercati dell’elettricità e sottopone proposte di misure nel caso di una compromissione della sicurezza dell’approvvigionamento indigena.
 
-Commissione dal punto di vista tecnico e amministrativo. Coordina i lavori tra la
-ElCom e l’UFE.
-3 La ElCom nomina il personale della segreteria. Il rapporto di servizio si basa sulla
+<sup>3</sup> La segreteria tecnica può discutere di questioni importanti con la ElCom o con la presidenza prima della presentazione della proposta o indipendentemente da quest’ultima.
 
-legislazione federale in materia di personale.
-Art. 6
+<sup>4</sup> La ElCom nomina il personale della segreteria tecnica. Il rapporto di lavoro si basa sulla legislazione federale in materia di personale.
 
-Ufficio federale dell’energia
+###### Art. 6[^5]
 
-1 Sulla base delle istruzioni della ElCom, l’UFE prepara gli affari della Commissio-
+###### Art. 7 Affari internazionali
 
-ne, le presenta le proposte e si occupa dell’esecuzione delle relative decisioni. In
-particolare esso:
-a.
+Il presidente o il vicepresidente rappresenta la ElCom nei confronti di regolatori esteri o in organizzazioni internazionali specializzate. Egli può interpellare ulteriori membri della Commissione.
 
-sottopone progetti di decisione alla ElCom con proposta motivata;
+###### Art. 8 Processi informativi e politica d’informazione
 
-b.
+<sup>1</sup> La ElCom regola i processi informativi interni.
 
-propone l’emanazione di misure cautelari;
+<sup>2</sup> Essa fissa i principi della sua politica d’informazione.
 
-c.
+<sup>3</sup> Il presidente è responsabile dell’informazione del pubblico. Può delegare tale incarico al direttore della segreteria tecnica nel caso di affari e decisioni che non sono di importanza fondamentale.[^6]
 
-consulta la Commissione della concorrenza per questioni concernenti la
-posizione dominante sul mercato;
+<sup>4</sup> Di regola le disposizioni e le decisioni sono pubblicate.
 
-d.
+###### Art. 9 Rapporto
 
-informa la Commissione sullo sviluppo dei mercati dell’elettricità e sottopone proposte di misure nel caso di una compromissione della sicurezza
-dell’approvvigionamento indigena.
+<sup>1</sup> Su proposta del presidente, la ElCom approva il proprio rapporto annuale a destinazione del Consiglio federale. Il rapporto riguarda in particolare le questioni e le decisioni più importanti trattate nel corso dell’anno nonché gli obiettivi della ElCom. Quest’ultima decide sulla forma e sulla portata della pubblicazione.
 
-2 Può discutere di questioni importanti con la ElCom o con la presidenza prima della
-presentazione della proposta o indipendentemente da quest’ultima.
-3 Questi compiti sono svolti all’interno dell’UFE da un’unità autonoma sul piano
-organizzativo.
+<sup>2</sup> ...[^7]
 
-Art. 7
+###### Art. 10[^8] Preventivo
 
-Affari internazionali
+Su proposta della segreteria tecnica, la ElCom allestisce il proprio preventivo e lo presenta alla Segreteria generale del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC).
 
-Il presidente o il vicepresidente rappresenta la ElCom nei confronti di regolatori
-esteri o in organizzazioni internazionali specializzate. Egli può interpellare ulteriori
-membri della Commissione.
-Art. 8
+# Sezione 3: Procedure
 
-Processi informativi e politica d’informazione
+###### Art. 11 Atti legislativi determinanti
 
-1 La ElCom regola i processi informativi interni.
-2 Essa fissa i principi della sua politica d’informazione.
+La procedura della ElCom si basa sulla legge federale del 20 dicembre 1968[^9] sulla procedura amministrativa.
 
-2
+###### Art. 12 Disposizioni cautelari e d’urgenza
 
-Commissione dell’energia elettrica - R
+<sup>1</sup> Il presidente o il vicepresidente può, unitamente a un altro membro della ElCom, emanare disposizioni cautelari e d’urgenza.
 
-734.74
+<sup>2</sup> Gli altri membri della ElCom devono essere immediatamente informati sulle disposizioni d’urgenza emanate.
 
-3 Il
+# Sezione 4: Sedute della Commissione
 
-presidente è responsabile dell’informazione del pubblico. Può delegare tale
-incarico al capo della segreteria della Commissione nel caso di affari e decisioni che
-non sono di importanza fondamentale.
+###### Art. 13 Convocazione
 
-4 Di regola le disposizioni e le decisioni sono pubblicate.
+<sup>1</sup> Il presidente convoca la ElCom a seconda delle esigenze.
 
-Art. 9
+<sup>2</sup> Egli ha l’obbligo di convocare la ElCom se un membro ne fa richiesta motivata.
 
-Rapporto
+<sup>3</sup> Per ogni seduta, la segreteria tecnica trasmette ai membri un ordine del giorno approvato per iscritto dal presidente.[^10]
 
-1 Su proposta del presidente, la ElCom approva il proprio rapporto annuale a desti-
+<sup>4</sup> Con l’invito i membri ricevono la documentazione necessaria per ogni affare all’ordine del giorno. Se la ElCom deve prendere una decisione, il membro responsabile del settore in questione avanza una proposta.
 
-nazione del Consiglio federale. Il rapporto riguarda in particolare le questioni e le
-decisioni più importanti trattate nel corso dell’anno nonché gli obiettivi della
-ElCom. Quest’ultima decide sulla forma e sulla portata della pubblicazione.
-2 Su richiesta della ElCom, l’UFE redige rapporti dettagliati sulle attività o rapporti
+<sup>5</sup> Decide il presidente se far capo a specialisti per i singoli affari.
 
-su determinati avvenimenti importanti.
-Art. 10
+<sup>6</sup> Le deliberazioni non sono pubbliche.
 
-Preventivo
+###### Art. 14[^11]
 
-Su proposta della segreteria della Commissione, la ElCom stabilisce il proprio
-preventivo e lo inoltra all’UFE.
+###### Art. 15 Decisioni
 
-Sezione 3: Procedure
-Art. 11
+<sup>1</sup> La ElCom delibera validamente se sono presenti almeno due terzi dei suoi membri.
 
-Atti legislativi determinanti
+<sup>2</sup> Per la ElCom è esclusa la rappresentanza.
 
-La procedura della ElCom si basa sulla legge federale del 20 dicembre 19683 sulla
-procedura amministrativa.
-Art. 12
+<sup>3</sup> La ElCom prende le sue decisioni a maggioranza semplice dei membri presenti; il presidente partecipa alla votazione. Egli decide in caso di parità.
 
-Disposizioni cautelari e d’urgenza
+<sup>4</sup> Se nessun membro chiede la convocazione di una seduta, la ElCom può prendere decisioni mediante circolazione degli atti. I membri devono essere immediatamente informati sull’esito della circolazione degli atti.
 
-1 Il presidente o il vicepresidente può, unitamente a un altro membro della ElCom,
+<sup>5</sup> In casi urgenti, la ElCom può decidere anche in merito ad affari che non figurano all’ordine del giorno.
 
-emanare disposizioni cautelari e d’urgenza.
-2 Gli
+###### Art. 16 Verbale
 
-altri membri della ElCom devono essere immediatamente informati sulle
-disposizioni d’urgenza emanate.
+<sup>1</sup> La segreteria tecnica stende un verbale delle deliberazioni della ElCom e dei relativi comitati. Dopo l’approvazione, il verbale è firmato dal presidente e dal verbalizzante.[^12]
 
-Sezione 4: Sedute della Commissione
-Art. 13
+<sup>2</sup> Il verbale deve contenere almeno i nomi dei membri presenti, le proposte presentate, le decisioni prese e un riassunto delle motivazioni. Su richiesta, sono verbalizzati anche i pareri contrari alle decisioni di maggioranza.
 
-Convocazione
+###### Art. 17 Ricusazione
 
-1 Il presidente convoca la ElCom a seconda delle esigenze.
-2 Egli ha l’obbligo di convocare la ElCom se un membro ne fa richiesta motivata.
-3 Per ogni seduta, la segreteria della Commissione trasmette ai membri e all’UFE un
+<sup>1</sup> L’obbligo di ricusazione dei membri della Commissione e degli specialisti interpellati è retto dall’articolo 10 della legge federale del 20 dicembre 1968[^13] sulla procedura amministrativa.
 
-ordine del giorno approvato per iscritto dal presidente.
+<sup>2</sup> La qualità di membro di un’associazione specialistica non comporta l’obbligo di ricusazione.
 
-3
+<sup>3</sup> Se la ricusazione è contestata, decide la ElCom, senza il concorso del membro interessato.
 
-RS 172.021
+###### Art. 18 Confidenzialità
 
-3
+<sup>1</sup> Le deliberazioni, i verbali e i documenti di lavoro della ElCom e dei suoi comitati sono confidenziali.
 
-734.74
+<sup>2</sup> I membri della Commissione, il personale della segreteria tecnica nonché gli specialisti interpellati sono obbligati ad osservare il segreto d’ufficio su fatti di natura confidenziale di cui sono venuti a conoscenza durante le attività al servizio della ElCom.[^14]
 
-Energia
+<sup>3</sup> Essi possono utilizzare informazioni confidenziali acquisite durante l’attività lavorativa presso la ElCom soltanto in tale ambito.
 
-4 Con
+<sup>4</sup> La ElCom e la segreteria tecnica possono fornire alla Segreteria generale del DATEC, all’Ufficio federale dell’energia (UFE), al Controllo federale delle finanze, alle autorità cantonali competenti, al sorvegliante dei prezzi, alla Commissione della concorrenza e all’Autorità federale di vigilanza sui mercati finanziari soltanto i dati di cui hanno bisogno per l’adempimento dei propri compiti.[^15]
 
-l’invito i membri ricevono la documentazione necessaria per ogni affare
-all’ordine del giorno. Se la ElCom deve prendere una decisione, il membro responsabile del settore in questione avanza una proposta.
+<sup>5</sup> Le pubblicazioni della ElCom non devono svelare segreti d’affari.
 
-5 Decide il presidente se far capo a specialisti per i singoli affari.
-6 Le deliberazioni non sono pubbliche.
+# Sezione 5: Disposizioni finali[^16]
 
-Art. 14
+###### Art. 18a[^17] Disposizione transitoria
 
-Partecipazione dell’UFE
+I rapporti di lavoro del personale della segreteria della Commissione e della segreteria tecnica, stipulati con l’UFE, all’entrata in vigore della modifica del 13 settembre 2011 sono ripresi senza modifiche dalla Segreteria generale del DATEC. Quest’ultima diventa il nuovo datore di lavoro.
 
-Il direttore dell’UFE o un collaboratore da lui designato partecipa di regola alle sedute della ElCom con voto consultivo. Può fare appello ai collaboratori responsabili.
-Art. 15
+###### Art. 19 Entrata in vigore[^18]
 
-Decisioni
-
-1 La ElCom delibera validamente se sono presenti almeno due terzi dei suoi membri.
-2 Per la ElCom è esclusa la rappresentanza.
-3 La ElCom prende le sue decisioni a maggioranza semplice dei membri presenti; il
-
-presidente partecipa alla votazione. Egli decide in caso di parità.
-4 Se nessun membro chiede la convocazione di una seduta, la ElCom può prendere
-
-decisioni mediante circolazione degli atti. I membri devono essere immediatamente
-informati sull’esito della circolazione degli atti.
-5 In casi urgenti, la ElCom può decidere anche in merito ad affari che non figurano
-
-all’ordine del giorno.
-Art. 16
-
-Verbale
-
-1 La segreteria della Commissione stende un verbale delle deliberazioni della ElCom
-
-e dei relativi comitati. Dopo l’approvazione, il verbale è firmato dal presidente e dal
-verbalizzante.
-2 Il verbale deve contenere almeno i nomi dei membri presenti, le proposte presenta-
-
-te, le decisioni prese e un riassunto delle motivazioni. Su richiesta, sono verbalizzati
-anche i pareri contrari alle decisioni di maggioranza.
-Art. 17
-
-Ricusazione
-
-1 L’obbligo di ricusazione dei membri della Commissione e degli specialisti inter-
-
-pellati è retto dall’articolo 10 della legge federale del 20 dicembre 19684 sulla procedura amministrativa.
-2 La qualità di membro di un’associazione specialistica non comporta l’obbligo di
-
-ricusazione.
-3 Se la ricusazione è contestata, decide la ElCom, senza il concorso del membro
-
-interessato.
-
-4
-
-4
-
-RS 172.021
-
-Commissione dell’energia elettrica - R
-
-Art. 18
-
-734.74
-
-Confidenzialità
-
-1 Le deliberazioni, i verbali e i documenti di lavoro della ElCom e dei suoi comitati
-
-sono confidenziali.
-2 I membri della Commissione, il personale della segreteria della Commissione e
-
-dell’UFE nonché gli specialisti interpellati sono obbligati ad osservare il segreto
-d’ufficio su fatti di natura confidenziale di cui sono venuti a conoscenza durante le
-attività al servizio della ElCom.
-3 Essi possono utilizzare informazioni confidenziali acquisite durante l’attività lavo-
-
-rativa presso la ElCom soltanto in tale ambito.
-4 La ElCom e la segreteria della Commissione possono fornire all’UFE, alle autorità
-
-cantonali competenti, al sorvegliante dei prezzi e alla Commissione della concorrenza soltanto i dati di cui hanno bisogno per l’adempimento dei propri compiti.
-5 Le pubblicazioni della ElCom non devono svelare segreti d’affari.
-
-Sezione 5: Entrata in vigore
-Art. 19
 Il presente regolamento entra in vigore il 1° gennaio 2008.
 
-5
-
-734.74
-
-6
-
-Energia
+[^1]: RS 734.7
+[^2]: Nuovo testo giusta il n. I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e in vigore dal 1° gen. 2012 (RU 2011 6227).
+[^3]: RS 942.20
+[^4]: Nuovo testo giusta il n. I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e in vigore dal 1° gen. 2012 (RU 2011 6227).
+[^5]: Abrogato dal n. I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e con effetto dal 1° gen. 2012 (RU 2011 6227).
+[^6]: Nuovo testo giusta il n. I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e in vigore dal 1° gen. 2012 (RU 2011 6227).
+[^7]: Abrogato dal n. I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e con effetto dal 1° gen. 2012 (RU 2011 6227).
+[^8]: Nuovo testo giusta il n. I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e in vigore dal 1° gen. 2012 (RU 2011 6227).
+[^9]: RS 172.021
+[^10]: Nuovo testo giusta il n. I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e in vigore dal 1° gen. 2012 (RU 2011 6227).
+[^11]: Abrogato dal n. I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e con effetto dal 1° gen. 2012 (RU 2011 6227).
+[^12]: Nuovo testo giusta il n. I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e in vigore dal 1° gen. 2012 (RU 2011 6227).
+[^13]: RS 172.021
+[^14]: Nuovo testo giusta il n. I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e in vigore dal 1° gen. 2012 (RU 2011 6227).
+[^15]: Nuovo testo giusta il n. I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e in vigore dal 1° gen. 2012 (RU 2011 6227).
+[^16]: Nuovo testo giusta il n. I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e in vigore dal 1° gen. 2012 (RU 2011 6227).
+[^17]: Introdotto dal n. I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e in vigore dal 1° gen. 2012 (RU 2011 6227).
+[^18]: Introdotta dal n. I dell’O dell’ElCom del 13 set. 2011, approvata da Consiglio federale il 9 dic. 2011 e in vigore dal 1° gen. 2012 (RU 2011 6227).
