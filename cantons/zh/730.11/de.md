@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "730.11"
 title: "Energieverordnung"
 lang: "de"
-version: "2011-11-01"
-source: "https://www.lexfind.ch/tolv/124961/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/124964/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22416"
 format: "pdf"
 ---
@@ -73,19 +73,8 @@ der Gemeinden sind nicht subventionsberechtigt5.
 2 Subventionsgesuche sind vor Planungsbeginn dem Amt für Abfall,
 Wasser, Energie und Luft (AWEL) einzureichen.10
 3 In der Zusicherung legt die gemäss Finanzhaushaltrecht zuständige
-Behörde die anrechenbaren Kosten und die Bedingungen der Auszahlung fest.10
-4 Die Subventionen an die Gemeinden werden nach dem Finanzkraftindex zur Zeit der Zusicherung wie folgt bemessen:5
-Finanzkraftindex
-
-Subvention %
-
-bis 105
-106−124
-125 und mehr
-
-50
-30
-10
+Behörde die anrechenbaren Kosten und die Bedingungen der Auszahlung fest.10, 11
+4 Die Subventionen bemessen sich nach der Wirksamkeit der Massnahmen und der Kosteneffizienz.11
 
 II. Förderung von Pilotprojekten
 Begriff
@@ -111,36 +100,26 @@ Verfahren
 § 11.8 Subventionsgesuche sind vor der Detailprojektierung dem
 AWEL10 einzureichen.
 
+Anrechenbare
+Kosten
+
+§ 12. Zur Feststellung der anrechenbaren Kosten wird unterschieden zwischen den Kosten für die Pilotanlage und denjenigen für ein
+konventionelles Projekt. Bei der Berechnung ist die voraussichtliche
+Wirtschaftlichkeit des Betriebes der Pilotanlage angemessen zu berücksichtigen.
+
 2
 
 Energieverordnung (EnerV)
 
 730.11
 
-§ 12. Zur Feststellung der anrechenbaren Kosten wird unterschie- Anrechenbare
-den zwischen den Kosten für die Pilotanlage und denjenigen für ein Kosten
-konventionelles Projekt. Bei der Berechnung ist die voraussichtliche
-Wirtschaftlichkeit des Betriebes der Pilotanlage angemessen zu berücksichtigen.
 § 13. Die Subventionen5 werden entweder als Staatsbeitrag an Form der
 Investitionen5 mit bedingter Rückzahlungspflicht oder als Risikogaran- Subventionen4
 tie zugesprochen.
-§ 14. 1 Der Staatsbeitrag an Investitionen5 beträgt 10−30% der Staatsbeitrag
-an
+§ 14.11 1 Der Staatsbeitrag an Investitionen beträgt 10–50% der Staatsbeitrag an
+Subventionen
 anrechenbaren Kosten.
-Investitionen4
-2 Die Subventionen an die Gemeinden werden nach dem Finanzkraftindex zur Zeit der Zusicherung wie folgt bemessen:5
-Finanzkraftindex
-
-Subvention %
-
-bis 109
-30
-110−124
-20
-125 und mehr
-10
-3 In besonderen Fällen kann Privaten eine Zusatzsubvention5 bis
-zu 20% der anrechenbaren Kosten gewährt werden.
+2 Der Staatsbeitrag bemisst sich nach der Wirksamkeit der Massnahmen und der Kosteneffizienz.
 § 15. Die Risikogarantie deckt höchstens 30% der anrechenbaren Risikogarantie
 Kosten.
 § 16. 1 Die Empfänger der Subventionen5 sind zur Zusammen- Pflichten
@@ -157,6 +136,15 @@ men
 a. zur rationellen Energienutzung, insbesondere im Rahmen energetischer Gebäudesanierungen,
 b. zur gebäudeexternen Nutzung von Abwärme,
 c. zur Nutzung erneuerbarer Energien.
+2 Die Subventionen richten sich im Einzelfall für Massnahmen zur
+rationellen Nutzung nach der einsparbaren Energiemenge und für die
+übrigen Vorhaben nach der nutzbaren Energiemenge. Zur Vereinfachung können pauschalierte Subventionsansätze pro Quadratmeter
+beheizte Bruttogeschossfläche oder pro Kilowatt installierter Leistung
+festgelegt werden. Subventionen an Holzheizungen richten sich ferner
+nach der Höhe der Schadstoffemissionen.11
+§ 16 b.7 1 Subventionsgesuche sind vor Baubeginn dem AWEL10 Verfahren
+zur Bearbeitung einzureichen. Subventionen unter Fr. 3000 werden und Vollzug
+nicht ausgerichtet.
 
 1. 1. 12 - 75
 
@@ -166,19 +154,6 @@ c. zur Nutzung erneuerbarer Energien.
 
 Energieverordnung (EnerV)
 
-2 Die Subventionen richten sich im Einzelfall für Massnahmen zur
-rationellen Nutzung nach der einsparbaren Energiemenge und für die
-übrigen Vorhaben nach der nutzbaren Energiemenge. Zur Vereinfachung können pauschalierte Subventionsansätze pro Quadratmeter
-beheizte Bruttogeschossfläche oder pro Kilowatt installierter Leistung
-festgelegt werden. Subventionen an Holzheizungen richten sich ferner
-nach der Höhe der Schadstoffemissionen und bei Gemeindebeteiligung nach dem Finanzkraftindex.
-
-Verfahren
-und Vollzug
-
-§ 16 b.7 1 Subventionsgesuche sind vor Baubeginn dem AWEL10
-zur Bearbeitung einzureichen. Subventionen unter Fr. 3000 werden
-nicht ausgerichtet.
 2 Die Baudirektion regelt die Einzelheiten der Subventionstatbestände und Subventionsansätze. Sie achtet dabei auf ein zweckmässiges Verhältnis zwischen den Kosten der Massnahmen und deren
 energetischer Wirkung.
 
@@ -202,12 +177,6 @@ Energiesparmassnahmen
 
 § 17 b.9 Das AWEL ist für Anordnungen nach § 13 a EnerG3 zuständig, soweit nichts anderes bestimmt ist.
 
-4
-
-Energieverordnung (EnerV)
-
-730.11
-
 VI. Schlussbestimmung10
 § 18. Diese Verordnung tritt nach der Genehmigung durch den
 Kantonsrat auf den vom Regierungsrat zu bestimmenden Zeitpunkt in
@@ -218,7 +187,16 @@ In Kraft seit 1. Juli 1986 (OS 49, 589).
 3 LS 730.1.
 4 SR 730.0.
 5 Fassung gemäss RRB vom 25. Oktober 1989 (OS 51, 28). In Kraft seit 1. Januar 1991 (OS 51, 350).
-6 Eingefügt durch RRB vom 8. Mai 1996 (OS 54, 81). In Kraft seit 1. Oktober
+1
+2
+
+4
+
+Energieverordnung (EnerV)
+
+730.11
+
+Eingefügt durch RRB vom 8. Mai 1996 (OS 54, 81). In Kraft seit 1. Oktober
 1997 (OS 54, 120).
 7 Eingefügt durch RRB vom 21. Mai 2003 (OS 59, 16). In Kraft seit 1. Oktober
 2003.
@@ -228,8 +206,9 @@ In Kraft seit 1. Juli 1986 (OS 49, 589).
 Kraft seit 1. November 2011.
 10 Fassung gemäss RRB vom 24. August 2011 (OS 66, 627; ABl 2011, 2320). In
 Kraft seit 1. November 2011.
-1
-2
+11 Fassung gemäss RRB vom 28. Januar 2009 (OS 66, 790; ABl 2009, 172). In
+Kraft seit 1. Januar 2012.
+6
 
 1. 1. 12 - 75
 
