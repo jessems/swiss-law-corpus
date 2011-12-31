@@ -4,8 +4,8 @@ sr: "632.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/1984/1447_1447_1447"
 title: "Ordinanza del 3 dicembre 1984 concernente l'esecuzione dell'accordo del GATT sul commercio di aeromobili civili"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1447_1447_1447/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1447_1447_1447-20070101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1447_1447_1447/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1447_1447_1447-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ del GATT sul commercio di aeromobili civili
 
 632.231
 
-del 3 dicembre 1984 (Stato 2 agosto 2006)
+del 3 dicembre 1984 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 in esecuzione dell’Accordo del 12 aprile 19791
@@ -98,30 +98,36 @@ Guarnizioni di sughero agglomerato
 4823.
 Guarnizioni di carta o di cartone
 9090
-
+6812.
+Altri lavori di amianto
+9900
+6813.
+Guarnizioni di frizione, non montate, per freni, per innesti o per qualsiasi altro
+2000/ organo di attrito, a base di amianto o di altre sostanze minerali
+8900
+7007.
+Parabrezza di vetro di sicurezza formato da fogli aderenti fra loro
+2100
 4
+
 5
 
 2
 
-Nuovo testo giusta il n. II 6 dell’all. 6 all’O del 28 giu. 2006, in vigore dal 1° gen. 2007
-(RU 2006 2995).
-RS 632.10, Allegato
+Nuovo testo giusta il n. II 6 dell’all. 6 all’O del 28 giu. 2006 (RU 2006 2995). Aggiornato
+dal n. 8 dell’all. 3 all’O del 22 giu. 2011 concernente la modifica della tariffa doganale, in
+vigore dal 1° gen. 2012 (RU 2011 3331).
+RS 632.10 all.
 
 Esecuzione dell'acc. sul commercio di aeromobili civili
 
+632.231
+
 Ex voce di
-tariffa.
+tariffa
 
 Designazione della merce
 
-6812.
-9900
-6813.
-2000/
-8900
-7007.
-2100
 7304.
 3111/
 9020
@@ -161,14 +167,16 @@ Designazione della merce
 9000
 8407.
 1000
+8408.
+9010
+8409.
+1000
+8411.
+1100/
+2200
+8191/
+9900
 
-Altri lavori di amianto
-
-632.231
-
-Guarnizioni di frizione, non montate, per freni, per innesti o per qualsiasi altro
-organo di attrito, a base di amianto o di altre sostanze minerali
-Parabrezza di vetro di sicurezza formato da fogli aderenti fra loro
 Tubi muniti dei loro accessori, senza saldatura, di ferro o acciaio, per il trasporto
 di gas o liquidi
 Tubi muniti dei loro accessori, saldati, di ferro o acciaio, per il trasporto di gas o
@@ -190,6 +198,10 @@ per porte, di metalli comuni
 Tubi flessibili muniti dei loro accessori, di metalli comuni
 Motori a pistone alternativo o rotativo, con accensione a scintilla (motori a
 scoppio)
+Motori a pistone, con accensione per compressione (motori diesel o semi-diesel)
+Parti riconoscibili come destinate, esclusivamente o principalmente, ai motori
+per l’aviazione, delle voci 8407.1000 e 8408.9010
+Turboreattori, turbopropulsori e altre turbine a gas; loro parti
 
 3
 
@@ -198,19 +210,10 @@ scoppio)
 Ordinamento tariffale GATT
 
 Ex voce di
-tariffa.
+tariffa
 
 Designazione della merce
 
-8408.
-9010
-8409.
-1000
-8411.
-1100/
-2200
-8191/
-9900
 8412.
 1000/
 9090
@@ -232,7 +235,7 @@ Designazione della merce
 8110/
 9000
 
-Motori a pistone, con accensione per compressione (motori diesel o semi-diesel)
+Altri motori e macchine motrici; loro parti
 
 8418.
 1000
@@ -253,14 +256,12 @@ Motori a pistone, con accensione per compressione (motori diesel o semi-diesel)
 3930
 8424.
 1000
+8479.
+8941/
+9042
 
 4
 
-Parti riconoscibili come destinate, esclusivamente o principalmente, ai motori
-per l’aviazione, delle voci 8407.1000 e 8408.9010
-Turboreattori, turbopropulsori e altre turbine a gas; loro parti
-
-Altri motori e macchine motrici; loro parti
 Pompe per liquidi, anche aventi un dispositivo misuratore; loro parti
 
 Pompe per aria per vuoto, compressori di aria o di altri gas e ventilatori;
@@ -279,20 +280,6 @@ calde o per la cottura o per il riscaldamento delle vivande
 Centrifughe e apparecchi per filtrare e depurare i liquidi o i gas
 
 Estintori, anche carichi
-
-Esecuzione dell'acc. sul commercio di aeromobili civili
-
-632.231
-
-Ex voce di
-tariffa.
-
-Designazione della merce
-
-8479.
-8941/
-9042
-
 Macchine e apparecchi con una funzione specifica, non nominati né compresi
 altrove in questo capitolo; loro parti secondo l’enumerazione qui appresso
 – dispositivi di avviamento non elettrici
@@ -305,6 +292,22 @@ turbine a gas
 – istallazioni igieniche per veicoli aerei
 – invertitori di spinta meccanici
 – umidificatori e deumidificatori
+
+Esecuzione dell'acc. sul commercio di aeromobili civili
+
+632.231
+
+Ex voce di
+tariffa
+
+Designazione della merce
+
+8483.
+1010/
+1020
+3000/
+9020
+
 Alberi di trasmissione (compresi gli alberi a camme e gli alberi a gomito) e
 manovelle; supporti e cuscinetti a strisciamento; ingranaggi e ruote di frizione;
 aste filettate a circolazione di sfere («viti a sfere»); riduttori, moltiplicatori e
@@ -313,11 +316,6 @@ le carrucole a staffa; innesti e organi di accoppiamento, compresi i giunti di
 circolazione; loro parti
 Guarnizioni metalloplastiche; serie e assortimenti di guarnizioni di composizione diversa, presentati in involucri, buste o imballaggi simili
 
-8483.
-1010/
-1020
-3000/
-9020
 8484.
 1000/
 9000
@@ -350,6 +348,18 @@ Guarnizioni metalloplastiche; serie e assortimenti di guarnizioni di composizion
 8516.
 8010/
 8093
+8518.
+1090/
+2200
+2990
+3090/
+5000
+8519.
+8100
+8521.
+1000
+8522.
+9090
 
 Motori universali, motori a corrente continua e motori a corrente alternata,
 di potenza eccedente 735 W, ma non eccedente 150 kW
@@ -366,6 +376,14 @@ accensione a scintilla o per compressione (per esempio, magneti, dinamo-magneti,
 bobine di accensione, candele di accensione o di riscaldamento, avviatori); generatori (per esempio, dinamo, alternatori) e congiuntori-disgiuntori per detti motori
 Resistenze scaldanti, montate su un semplice supporto di materie isolanti e
 allacciate a un circuito, per prevenire la brina e per sbrinare
+Microfoni e loro supporti, altoparlanti, anche montati nelle loro casse
+acustiche; cuffie d’ascolto e auricolari, anche combinati con un microfono;
+amplificatori elettrici ad audiofrequenza; apparecchi elettrici di amplificazione del suono
+Apparecchi per la registrazione del suono, senza dispositivo incorporato per la
+riproduzione del suono
+Apparecchi a nastri magnetici per la videoregistrazione o la videoproduzione
+Insiemi e sottoinsiemi per merci della voce 8519.8100, composti di due o più
+unità
 
 5
 
@@ -374,33 +392,20 @@ allacciate a un circuito, per prevenire la brina e per sbrinare
 Ordinamento tariffale GATT
 
 Ex voce di
-tariffa.
+tariffa
 
 Designazione della merce
 
-8518.
-1010/
-5000
-
-Microfoni e loro supporti, altoparlanti, anche montati nelle loro casse
-acustiche; cuffie d’ascolto e auricolari, anche combinati con un microfono;
-amplificatori elettrici ad audiofrequenza; apparecchi elettrici di amplificazione del suono
-Magnetofoni e altri apparecchi per la registrazione del suono, senza dispositivo
-incorporato per la riproduzione del suono
-Apparecchi a nastri magnetici per la videoregistrazione o la videoproduzione
-
-8520.
-9000
-8521.
-1000
-8522.
-9090
 8526.
 1000/
 9200
 8529.
 1000
 9090
+
+Apparecchi di radiorilevamento o di radiolocalizzazione (radar), apparecchi
+di radionavigazione e apparecchi di radiotelecomando
+
 8531.
 1000/
 8090
@@ -413,8 +418,8 @@ Apparecchi a nastri magnetici per la videoregistrazione o la videoproduzione
 8544.
 3000
 8801.
-1000/
-9000
+0010/
+0090
 8802.
 1100/
 4000
@@ -428,13 +433,20 @@ Apparecchi a nastri magnetici per la videoregistrazione o la videoproduzione
 9090
 9002.
 9000
+9014.
+1000/
+2000
+9000
+9020.
+0000
+9023.
+0000
+9025.
+1190/
+9000
 
 6
 
-Insiemi e sottoinsiemi per merci della voce 8520.9000, composti di due o più
-unità
-Apparecchi di radiorilevamento o di radiolocalizzazione (radar), apparecchi
-di radionavigazione e apparecchi di radiotelecomando
 Antenne e riflettori di antenne di ogni tipo, riconoscibili come destinate
 esclusivamente o principalmente agli apparecchi delle voci da 8525 a 8527; insiemi
 e sottoinsiemi per apparecchi della voce 8526, composti di 2 o più unità, secondo
@@ -456,32 +468,30 @@ Lenti, prismi, specchi e altri elementi di ottica, di qualsiasi materia, non mon
 diversi da quelli di vetro non lavorato otticamente
 Lenti, prismi, specchi e altri elementi di ottica, di qualsiasi materia, montati,
 diversi da quelli di vetro non lavorato otticamente, per strumenti o apparecchi
+Bussole, comprese quelle di navigazione; strumenti e apparecchi per
+la navigazione aerea; loro parti e accessori
+Apparecchi respiratori e maschere antigas, escluse le maschere di protezione
+prive del meccanismo e dell’elemento filtrante amovibile; escluse le loro parti
+Simulatori per la manutenzione al suolo
+Termometri; barometri; altri apparecchi elettrici o elettronici; loro parti e
+accessori
 
 Esecuzione dell'acc. sul commercio di aeromobili civili
 
+632.231
+
 Ex voce di
-tariffa.
+tariffa
 
 Designazione della merce
 
-9014.
-1000/
-2000
-9000
-9020.
-0000
-9023.
-0000
-9025.
-1190/
-9000
 9029.
 1090
 2090
 9090
 9030.
 1000/
-4000
+3900
 8400/
 8900
 9090
@@ -494,7 +504,7 @@ Designazione della merce
 9104.
 0000
 9109.
-1900/
+1000/
 9000
 9405.
 1000
@@ -503,16 +513,6 @@ Designazione della merce
 9919
 9990
 
-Bussole, comprese quelle di navigazione; strumenti e apparecchi per
-la navigazione aerea; loro parti e accessori
-
-632.231
-
-Apparecchi respiratori e maschere antigas, escluse le maschere di protezione
-prive del meccanismo e dell’elemento filtrante amovibile; escluse le loro parti
-Simulatori per la manutenzione al suolo
-Termometri; barometri; altri apparecchi elettrici o elettronici; loro parti e
-accessori
 Contagiri, tachimetri e altri indicatori di velocità, elettrici o elettronici; loro
 parti e accessori
 Oscilloscopi, analizzatori di spettro e altri strumenti e apparecchi per la
