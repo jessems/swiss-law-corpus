@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.911"
 title: "Verordnung über die deutschsprachige Pädagogische Hochschule"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/113478/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/113497/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20955"
 format: "pdf"
 ---
@@ -851,7 +851,7 @@ Grundausbildungen
 angerechnet.
 Art. 50 [Fassung vom 25. 5. 2011]
 2. Studiengebühr
-1 Die Studiengebühr beträgt 600 Franken pro Semester.
+1 Die Studiengebühr beträgt 750 Franken [Fassung vom 9. 11. 2011] pro Semester.
 2 Bei ausserkantonalen Studierenden, deren Wohnsitzkanton keine Studiengebühren gemäss der
 
 Interkantonalen Fachhochschulvereinbarung ab 2005 vom 12. Juni 2003 (FHV) übernimmt, wird zusätzlich
@@ -871,7 +871,9 @@ wird in den Studienreglementen festgesetzt.
 Art. 52 [Fassung vom 12. 3. 2008]
 Vorbereitungskurs für Grundausbildungen
 1 Die Gebühr für die Anmeldung zum Vorbereitungskurs beträgt 100 Franken.
-2 Die Gebühr für den Vorbereitungskurs für Grundausbildungen beträgt 600 Franken pro Semester.
+2 Die Gebühr für den Vorbereitungskurs für Grundausbildungen beträgt 750 Franken [Fassung vom 9. 11.
+
+2011] pro Semester.
 3 Für Personen mit ausserkantonalem oder ausländischem stipendienrechtlichen Wohnsitz beträgt die
 
 Gebühr für den Vorbereitungskurs für Grundausbildungen 3500 Franken pro Semester. [Eingefügt am 25.
@@ -887,8 +889,8 @@ Die Gebühr für die Eignungsabklärung beträgt 200 Franken.
 Art. 55
 Auskultantinnen und Auskultanten
 Auskultantinnen und Auskultanten sind interessierte Personen, die einzelne Veranstaltungen der
-Grundausbildungen besuchen. Sie entrichten 50 Franken pro Semesterwochenstunde, maximal aber 600
-Franken pro Semester.
+Grundausbildungen besuchen. Sie entrichten 50 Franken pro Semesterwochenstunde, maximal aber 750
+Franken [Fassung vom 9. 11. 2011] pro Semester.
 Art. 56
 Weiterbildung der Lehrkräfte
 Der Schulrat regelt die Gebühren für die Weiterbildung der Lehrkräfte. Das Reglement bedarf der
@@ -992,8 +994,8 @@ Art. 63
 Folgende Erlasse werden geändert:
 1. Verordnung vom 21. Dezember 1994 über die Anstellung der Lehrkräfte (LAV [Aufgehoben durch
 V vom 28. 3. 2007 über die Anstellung der Lehrkräfte, BSG 430.251.0 ]):
-2. Verordnung vom 27. Mai 1998 über die Universität (Universitätsverordnung, UniV [BSG
-436.111.1]):
+2. Verordnung vom 27. Mai 1998 über die Universität (Universitätsverordnung, UniV) [Aufgehoben
+durch V vom 12. 9. 2012 über die Universität, BSG 436.111.1] :
 3. Verordnung vom 5. Mai 2004 über die Berner Fachhochschule (Fachhochschulverordnung, FaV
 [BSG 436.811]):
 
@@ -1068,3 +1070,8 @@ BAG 11–50, in Kraft am 1. 8. 2011
 1. Artikel 38a findet erstmals für das Studienjahr 2011/2012 Anwendung.
 2. Die Gebühren werden erstmals für das Frühjahrssemester 2012 nach den Bestimmungen dieser
 Änderung erhoben.
+9.11.2011 V
+über die Gebühren der Kantonsverwaltung, BAG 11–134 (II.), in Kraft am 1. 1. 2012
+Übergangsbestimmungen
+2. Die Gebühren gemäss Ziffer II. 6. werden erstmals für das Frühjahressemester 2012 nach dem neuen
+Tarif erhoben.
