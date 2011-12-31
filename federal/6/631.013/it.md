@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/253"
 title: "Ordinanza dell’UDSC del 4 aprile 2007 sulle dogane (OD-UDSC)"
 short: "OD-UDSC"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/253/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-253-20110101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/253/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-253-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle dogane
 631.013
 
 (OD-AFD)
-del 4 aprile 2007 (Stato 1° gennaio 2011)
+del 4 aprile 2007 (Stato 1° gennaio 2012)
 
 L’Amministrazione federale delle dogane (AFD),
 visti gli articoli 24 capoverso 4, 25 capoverso 3, 28 capoverso 2, 29 capoverso 1,
@@ -111,14 +111,15 @@ Obbligo
 
 1 La dichiarazione doganale elettronica è obbligatoria per:
 
-a.
-
+a.3 i prodotti agricoli menzionati nell’allegato 1 all’ordinanza del 26 ottobre
+20114 sulle importazioni agricole;
 3
+4
 
 2
 
-i prodotti agricoli menzionati in uno degli allegati all’ordinanza del 7 dicembre 19983 sulle importazioni agricole o in una delle ordinanze concernenti
-l’importazione di prodotti specifici della legislazione sull’agricoltura;
+Nuovo testo giusta il n. 3 dell’all. 7 all’O del 26 ott. 2011 sulle importazioni agricole,
+in vigore dal 1° gen. 2012 (RU 2011 5325).
 RS 916.01
 
 O dell’AFD sulle dogane
@@ -131,13 +132,13 @@ le merci che possono essere importate o esportate solamente in quantità limitat
 
 c.
 
-le bevande distillate secondo l’articolo 2 della legge del 21 giugno 19324
+le bevande distillate secondo l’articolo 2 della legge del 21 giugno 19325
 sull’alcool che sono trasportate in un deposito fiscale;
 
-d.5 i carburanti provenienti da materie prime rinnovabili con esenzione dall’imposta secondo l’articolo 12b della legge federale del 21 giugno 19966
+d.6 i carburanti provenienti da materie prime rinnovabili con esenzione dall’imposta secondo l’articolo 12b della legge federale del 21 giugno 19967
 sull’imposizione degli oli minerali.
 1bis La dichiarazione sommaria ai sensi dell’articolo 10 dell’accordo del 25 giugno
-20097 tra la Confederazione Svizzera e la Comunità europea riguardante l’agevolazione dei controlli e delle formalità nei trasporti di merci e le misure doganali di
+20098 tra la Confederazione Svizzera e la Comunità europea riguardante l’agevolazione dei controlli e delle formalità nei trasporti di merci e le misure doganali di
 sicurezza è effettuata in forma elettronica ed è obbligatoria per merci:
 
 a.
@@ -147,7 +148,7 @@ quali la Svizzera non ha stipulato alcun accordo;
 
 b.
 
-che escono dal territorio doganale a destinazione di Stati con i quali la Svizzera non ha stipulato alcun accordo.8
+che escono dal territorio doganale a destinazione di Stati con i quali la Svizzera non ha stipulato alcun accordo.9
 
 1ter La persona soggetta all’obbligo di dichiarazione è:
 
@@ -158,16 +159,16 @@ per le merci di cui al capoverso 1bis lettera a: la persona incaricata della pre
 b.
 
 per le merci di cui al capoverso 1bis lettera b: la persona soggetta all’obbligo
-di dichiarazione ai sensi dell’articolo 26 LD.9
+di dichiarazione ai sensi dell’articolo 26 LD.10
 
 2 Sono esclusi dall’obbligo della dichiarazione doganale elettronica:
 
-4
 5
 6
 7
 8
 9
+10
 
 a.
 
@@ -216,7 +217,7 @@ Ordinamento generale
 
 g.
 
-il vino naturale proveniente da vigneti propri secondo l’articolo 22 dell’ordinanza del 7 dicembre 199810 sul vino;
+il vino naturale proveniente da vigneti propri secondo l’articolo 22 dell’ordinanza del 7 dicembre 199811 sul vino;
 
 h.
 
@@ -269,9 +270,9 @@ disporre di un recapito nel territorio doganale;
 b.
 
 provvedere affinché l’AFD possa accedere, dal territorio doganale, ai dati e
-documenti conservati conformemente agli articoli 94–98 OD.11
+documenti conservati conformemente agli articoli 94–98 OD.12
 
-2 ...12
+2 ...13
 3 Se la DGD autorizza la persona soggetta all’obbligo di dichiarazione a presentare
 
 una dichiarazione doganale elettronica, tale persona deve dichiarare elettronicamente
@@ -279,9 +280,9 @@ le merci presentate in dogana e dichiarate sommariamente. Altre forme di dichiar
 4 La DGD attribuisce alla persona soggetta all’obbligo di dichiarazione il numero
 individuale della ditta.
 
-10
 11
 12
+13
 
 4
 
@@ -366,13 +367,12 @@ dovuti a grave negligenza da parte dell’AFD; oppure
 631.013
 b.
 
+Art. 14
+
 Ordinamento generale
 
 dei danni indiretti e successivi in relazione con il trattamento elettronico dei
 dati.
-
-Art. 14
-
 Manutenzione e sviluppo ulteriore dei sistemi EED
 (art. 28 cpv. 2 LD)
 
@@ -426,18 +426,20 @@ dichiarazione deve presentare all’ufficio doganale una copia della dichiarazio
 doganale e i documenti di scorta necessari. Le merci sono considerate liberate.
 4 Se il risultato della selezione è «libero senza», la persona soggetta all’obbligo di
 
-dichiarazione deve presentare all’ufficio doganale gli eventuali documenti di transito, le prove d’origine ai sensi dell’ordinanza del 17 aprile 199613 sulle regole
-d’origine nonché le autorizzazioni della DGD per il perfezionamento attivo o passivo. Le merci sono considerate liberate.
-13
+dichiarazione deve presentare all’ufficio doganale gli eventuali documenti di transito, le prove d’origine ai sensi dell’ordinanza del 17 aprile 199614 sulle regole
+
+14
 
 6
 
-RS 946.39
+[RU 1996 1540, 1998 2035, 2004 1451, 2008 1833 all. n. 4. RU 2011 1415 art. 48]. Vedi
+ora l’O del 30 mar. 2011 (RS 946.39).
 
 O dell’AFD sulle dogane
 
 631.013
 
+d’origine nonché le autorizzazioni della DGD per il perfezionamento attivo o passivo. Le merci sono considerate liberate.
 5 Se il risultato della selezione è «libero senza / con DNND», la persona soggetta
 
 all’obbligo di dichiarazione deve presentare all’ufficio doganale, per l’esecuzione
@@ -505,12 +507,12 @@ doganale rettificata o completata al più tardi il decimo giorno lavorativo segu
 Ordinamento generale
 
 rifiuto della dichiarazione inesatta o incompleta. In casi motivati, l’ufficio doganale
-può prorogare questo termine.14
+può prorogare questo termine.15
 3 Se la persona soggetta all’obbligo di dichiarazione non presenta la dichiarazione
 
 doganale rettificata o completata entro il termine, l’ufficio doganale può applicare
 l’aliquota di dazio e le basi di calcolo più elevate applicabili al genere delle merci.
-Art. 20a15
+Art. 20a16
 
 Decisione d’imposizione
 (art. 38 LD; art. 92 OD)
@@ -518,7 +520,7 @@ Decisione d’imposizione
 La decisione d’imposizione elettronica è pubblicata nel sistema EED dell’AFD e da
 quel momento è considerata notificata. Il sistema EED dell’AFD registra immediatamente il ritiro della decisione d’imposizione da parte della persona soggetta
 all’obbligo di dichiarazione.
-Art. 20b16
+Art. 20b17
 
 Restituzione della decisione d’imposizione
 (art. 174 OD)
@@ -557,9 +559,9 @@ persona soggetta all’obbligo di dichiarazione deve compilare il modulo o
 documento ufficiale prescritto per il corrispondente regime doganale e apporvi il
 nome completo nonché la firma.
 
-14
 15
 16
+17
 
 8
 
@@ -605,7 +607,7 @@ b.
 
 la persona soggetta all’obbligo di dichiarazione l’ha depositata in una cassetta delle dichiarazioni autorizzata dalla direzione di circondario.
 
-Sezione 3a:17 Dichiarazione doganale nel traffico nella zona di confine
+Sezione 3a:18 Dichiarazione doganale nel traffico nella zona di confine
 Art. 24a
 
 Predichiarazione nel traffico rurale di confine
@@ -634,7 +636,7 @@ verso 2 LD nel momento in cui giunge, debitamente compilata, all’ufficio dogan
 
 dell’importazione; ciò vale anche per le merci importate al di fuori degli orari
 d’apertura dell’ufficio doganale. L’importazione delle merci dichiarate deve avvenire entro un’ora dall’orario d’importazione indicato nella predichiarazione.
-17
+18
 
 Introdotta dal n. I dell’O dell’AFD dell’11 apr. 2008 (RU 2008 1811).
 
@@ -669,10 +671,10 @@ le merci del traffico turistico;
 b.
 
 i mezzi di trasporto immatricolati per i quali l’allegato C alla Convenzione
-del 26 giugno 199018 relativa all’ammissione temporanea non richiede né
+del 26 giugno 199019 relativa all’ammissione temporanea non richiede né
 una dichiarazione doganale né una garanzia;
 
-c.19 i rimorchi esteri destinati al trasporto di cose che beneficiano dell’ammissione temporanea per trasporti transfrontalieri conformemente all’articolo 34
+c.20 i rimorchi esteri destinati al trasporto di cose che beneficiano dell’ammissione temporanea per trasporti transfrontalieri conformemente all’articolo 34
 capoverso 2bis OD.
 2 L’ufficio doganale può escludere dalla dichiarazione doganale verbale la persona
 
@@ -694,8 +696,8 @@ Accettazione della dichiarazione doganale verbale
 La dichiarazione doganale verbale è considerata accettata nel momento in cui
 l’ufficio doganale la riceve.
 
-18
 19
+20
 
 10
 
@@ -757,10 +759,10 @@ Impiego della dichiarazione doganale verde a vista
 
 1 Il conducente può impiegare la dichiarazione doganale verde a vista solamente se è
 
-alla guida di un mezzo di trasporto immatricolato per il quale l’allegato C alla Convenzione del 26 giugno 199020 relativa all’ammissione temporanea non richiede né
+alla guida di un mezzo di trasporto immatricolato per il quale l’allegato C alla Convenzione del 26 giugno 199021 relativa all’ammissione temporanea non richiede né
 una dichiarazione doganale né una garanzia, e se tutte le merci trasportate:
 
-20
+21
 
 a.
 
@@ -888,7 +890,7 @@ non soggiacciono all’obbligo di certificati o autorizzazioni.
 2 L’introduzione delle merci di cui all’articolo 1 con un mezzo di trasporto è ammes-
 
 sa solamente se si tratta di un mezzo di trasporto immatricolato per il quale
-l’allegato C alla Convenzione del 26 giugno 199021 relativa all’ammissione temporanea non richiede né una dichiarazione doganale né una garanzia.
+l’allegato C alla Convenzione del 26 giugno 199022 relativa all’ammissione temporanea non richiede né una dichiarazione doganale né una garanzia.
 3 Il passaggio del confine doganale vale come dichiarazione doganale. Al passaggio
 
 del confine doganale la dichiarazione è considerata accettata.
@@ -916,7 +918,7 @@ strada doganale con il cartello «Nulla da dichiarare / Merci da dichiarare» è
 
 2 Il passaggio del confine doganale vale come dichiarazione doganale, se le merci:
 
-21
+22
 
 a.
 
@@ -940,7 +942,7 @@ non soggiacciono all’obbligo di certificati o autorizzazioni.
 3 L’introduzione di merci di cui all’articolo 2 con un mezzo di trasporto è ammessa
 
 solamente se si tratta di un mezzo di trasporto immatricolato per il quale l’allegato C
-alla Convenzione del 26 giugno 199022 relativa all’ammissione temporanea non
+alla Convenzione del 26 giugno 199023 relativa all’ammissione temporanea non
 richiede né una dichiarazione doganale né una garanzia.
 4 Al passaggio del confine doganale la dichiarazione è considerata accettata.
 5 Se introduce nel territorio doganale o asporta da esso merci diverse da quelle di cui
@@ -992,7 +994,7 @@ rate presso l’ufficio doganale di controllo dal destinatario autorizzato al pi
 settimo giorno lavorativo seguente la presentazione in dogana.
 2 Per il rimanente si applica l’articolo 4 capoverso 2.
 
-22
+23
 
 14
 
@@ -1006,7 +1008,7 @@ Art. 39
 
 Modalità di pagamento
 (art. 42 cpv. 1 lett. a e d nonché 73 cpv. 3 LD; art. 15 cpv. 1 lett. a dell’O del DFF
-del 4 apr. 200723 sulle dogane)
+del 4 apr. 200724 sulle dogane)
 
 Nell’ambito della procedura accentrata di conteggio dell’AFD (PCD), lo speditore
 autorizzato o il destinatario autorizzato deve pagare l’obbligazione doganale
@@ -1058,7 +1060,7 @@ Genere di sigillo
 
 Il suggellamento avviene:
 
-23
+24
 
 a.
 
@@ -1266,7 +1268,7 @@ a.
 
 i membri del Corpo delle guardie di confine;
 
-b.24 i collaboratori delle Sezioni antifrode doganale delle direzioni di circondario
+b.25 i collaboratori delle Sezioni antifrode doganale delle direzioni di circondario
 e della divisione Cause penali della DGD;
 c.
 
@@ -1281,12 +1283,12 @@ Diritto previgente: abrogazione
 I seguenti atti normativi sono abrogati:
 1.
 
-ordinanza della Direzione generale delle dogane del 19 novembre 198725
+ordinanza della Direzione generale delle dogane del 19 novembre 198726
 concernente le merci di deposito privato;
 
 2.
 
-regolamento della Direzione generale delle dogane del 25 ottobre 196726
+regolamento della Direzione generale delle dogane del 25 ottobre 196727
 concernente il trattamento doganale di materiale di protezione civile importato dalla Confederazione.
 
 Art. 63
@@ -1295,9 +1297,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2007.
 
-24
 25
 26
+27
 
 Nuovo testo giusta il n. I dell'O dell’AFD del 16 dic. 2010, in vigore dal 1° gen. 2011
 (RU 2011 5).
@@ -1315,10 +1317,10 @@ Allegato
 
 Rilascio di autorizzazioni da parte degli uffici doganali
 Gli uffici doganali autorizzano il perfezionamento delle merci menzionate qui
-appresso, a condizione che l’imposizione sia effettuata conformemente alla procedura prescritta dagli articoli 1 e 2 dell’ordinanza del DFF del 4 aprile 200727 concernente il traffico di perfezionamento:
+appresso, a condizione che l’imposizione sia effettuata conformemente alla procedura prescritta dagli articoli 1 e 2 dell’ordinanza del DFF del 4 aprile 200728 concernente il traffico di perfezionamento:
 Merce
 
-27
+28
 
 20
 
