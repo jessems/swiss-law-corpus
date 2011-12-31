@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/713"
 title: "Milchprüfungsverordnung vom 20. Oktober 2010 (MiPV)"
 short: "MiPV"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-713-20110101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-713-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Milchprüfungsverordnung
 916.351.0
 
 (MiPV)
-vom 20. Oktober 2010 (Stand am 1. Januar 2011)
+vom 20. Oktober 2010 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 15 Absatz 3 und 37 Absatz 1 des Lebensmittelgesetzes
@@ -236,32 +236,48 @@ die Vorschriften über die Arzneimittel eingehalten sind.
 3 Liegt ein Verdacht vor, dass ein Tier den Gesundheits- oder Arzneimittelanforde-
 
 rungen nicht entspricht, so muss es tierärztlich untersucht werden.
-4 Die Kantone können zur Inspektion Stellen beiziehen, die nach der europäischen
+4 Die Kantone können zur Kontrolle Stellen beiziehen, die nach der europäischen
 
 Norm ISO/IEC 17020 «Allgemeine Kriterien für den Betrieb verschiedener Typen
-von Stellen, die Inspektionen durchführen»5 und der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 19966 akkreditiert sind.
-5 Die Erfassung der Kontrolldaten sowie die Inspektionsfrequenz richten sich nach
+von Stellen, die Inspektionen durchführen»5 und der Akkreditierungs- und
+Bezeichnungsverordnung vom 17. Juni 19966 akkreditiert sind.7
+5 Die
 
-der Inspektionskoordinationsverordnung vom 14. November 20077.
+Kontrollfrequenz, die Koordination der Kontrollen und die Erfassung der
+Kontrolldaten richten sich nach der Kontrollkoordinationsverordnung vom
+26. Oktober 20118.9
 
 5. Abschnitt: Verwaltungsmassnahmen
 Art. 15
 1 Die zuständige kantonale Vollzugsstelle verfügt die Milchliefersperre gegen eine
 
 Produzentin oder einen Produzenten:
+a.
 
 4
 5
-
 6
 7
+8
+9
 
 4
 
-a.
-
 bei der dritten Beanstandung der Keimzahl in Kuhmilch beim gemittelten
 Monatsergebnis innert vier Untersuchungsmonaten;
+
+SR 946.512
+Der Text dieser Norm kann bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur (www.snv.ch) bezogen werden.
+SR 946.512
+Fassung gemäss Anhang 2 Ziff. 8 der Kontrollkoordinationsverordnung vom
+26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
+SR 910.15
+Fassung gemäss Anhang 2 Ziff. 8 der Kontrollkoordinationsverordnung vom
+26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
+
+Milchprüfungsverordnung
+
+916.351.0
 
 b.
 
@@ -271,17 +287,6 @@ gemittelten Monatsergebnis innert fünf Untersuchungsmonaten;
 c.
 
 bei jedem Nachweis von Hemmstoffen.
-
-SR 946.512
-Der Text dieser Norm kann beim Schweizerischen Informationszentrum für technische
-Regeln (switec), Bürglistrasse 29, 8400 Winterthur (www.snv.ch), bezogen oder beim
-Bundesamt für Veterinärwesen, 3003 Bern kostenlos eingesehen werden.
-SR 946.512
-SR 910.15
-
-Milchprüfungsverordnung
-
-916.351.0
 
 2 Die Untersuchungs- und die Verfahrenskosten im Zusammenhang mit einer Milch-
 
@@ -297,13 +302,13 @@ Art. 17
 
 Aufhebung bisherigen Rechts
 
-Die Milchqualitätsverordnung vom 23. November 20058 wird aufgehoben.
+Die Milchqualitätsverordnung vom 23. November 200510 wird aufgehoben.
 Art. 18
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…9
+…11
 Art. 19
 
 Übergangsbestimmung
@@ -317,8 +322,8 @@ Inkrafttreten
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2011 in Kraft.
 2 Artikel 11 Absätze 1–3 tritt am 1. Januar 2015 in Kraft.
 
-8
-9
+10
+11
 
 [AS 2005 5567, 2006 4863 5217 Anhang Ziff. 5, 2007 6167 Ziff. 2, 2008 565, 2009 559]
 Die Änderungen können unter AS 2010 5019 konsultiert werden.
