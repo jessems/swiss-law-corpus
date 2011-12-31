@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.111"
 title: "Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/72382/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/72385/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14324"
 format: "pdf"
 ---
@@ -358,9 +358,6 @@ Einrichtungen nach Art. 17bis Abs. 2 Bst. b dieser Verordnung bezahlten
 Prämien der obligatorischen Krankenpflegeversicherung und Verzugszinsen
 werden an die Prämienverbilligung vollständig angerechnet.
 2
-Nicht an die Prämienverbilligung angerechnet wird die Vergütung der
-Kostenbeteiligungen und Betreibungskosten durch den Kanton.
-3
 Der Anspruch wird bis 15. Dezember des Jahres der Auszahlung bei der
 Sozialversicherungsanstalt geltend gemacht.
 Vorprüfung
@@ -370,8 +367,8 @@ Die Durchführungsstelle prüft die eingereichten Unterlagen für die
 Geltendmachung der Prämienverbilligung auf Vollständigkeit, kontrolliert die
 Personenangaben und nimmt die notwendigen Ergänzungen und Abklärungen
 vor.
-
 Mitwirkung der Versicherer
+
 Art. 26.
 1
 Die Versicherer wirken beim Vollzug der Prämienverbilligung mit.
@@ -381,8 +378,7 @@ Sozialversicherungsanstalt vertraglich geregelt. Der Vertrag bedarf der
 Genehmigung durch die Regierung.
 Auszahlung der Prämienverbilligung
 Art. 27.52
-1
-Einer anspruchsberechtigten Person, deren Versicherer die Mitwirkung
+1 Einer anspruchsberechtigten Person, deren Versicherer die Mitwirkung
 verweigert, richtet die Sozialversicherungsanstalt die Prämienverbilligung
 direkt aus.
 2
@@ -397,14 +393,12 @@ Betrag der Prämienverbilligung mit.
 Sie weist auf die Einsprachemöglichkeit hin.
 Datenübermittlung
 Art. 29.54
-1
-Die Sozialversicherungsanstalt liefert den Versicherern im Rahmen von
+1 Die Sozialversicherungsanstalt liefert den Versicherern im Rahmen von
 Art. 26 Abs. 2 dieser Verordnung die für die Prämienverbilligung
 notwendigen Daten auf elektronischen Datenträgern.
 Verwendung der Prämienverbilligung
 Art. 30.55
-1
-Die Prämienverbilligung wird für die Verbilligung der Prämien für die
+1 Die Prämienverbilligung wird für die Verbilligung der Prämien für die
 Krankenpflege-Grundversicherung verwendet.
 2 Der Versicherer zieht im Rahmen von Art. 26 Abs. 2 dieser Verordnung die
 Prämienverbilligung von der Bruttoprämie für das laufende Jahr ab.
@@ -418,9 +412,9 @@ Art. 30bis.56
 Verzugszinsen geschuldet.
 Rückerstattung
 Art. 31.57
-1 Eine zu Unrecht ausgerichtete Prämienverbilligung wird zurückerstattet.
-2
-Die Rückerstattung kann mit Prämienverbilligungsansprüchen verrechnet
+1
+Eine zu Unrecht ausgerichtete Prämienverbilligung wird zurückerstattet.
+2 Die Rückerstattung kann mit Prämienverbilligungsansprüchen verrechnet
 werden.
 3 Der Erlass der Rückerstattung einer unrechtmässig ausgerichteten
 Prämienverbilligung richtet sich nach den entsprechenden Bestimmungen des
@@ -438,62 +432,50 @@ Art. 33.
 Die Sozialversicherungsanstalt kontrolliert die Abrechnungen der
 Versicherer, nimmt allfällige Ergänzungen vor und unterbreitet die
 Abrechnungen dem Gesundheitsdepartement.
-2
-Die Versicherer sind verpflichtet, auf Verlangen über die Verwendung der
+2 Die Versicherer sind verpflichtet, auf Verlangen über die Verwendung der
 Prämienverbilligung Auskunft zu geben und der Sozialversicherungsanstalt
 sowie dem Gesundheitsdepartement Einsicht in die Akten und die
 Rechnungen zu gewähren.
+Art. 34.60
 
 Verwaltungskostenbeitrag
-a) Höhe
-Art. 34. 60
-1 Der Staat vergütet der Sozialversicherungsanstalt die für den Vollzug der
-Prämienverbilligung entstandenen Kosten.
 b) Geltendmachung
 Art. 35.61
-1 Die Sozialversicherungsanstalt rechnet den Verwaltungskostenbeitrag bis
-31. Januar des Jahres nach der Auszahlung der Prämienverbilligung mit dem
+1 Die Sozialversicherungsanstalt rechnet den Verwaltungskostenbeitrag nach
+Art. 3 Abs. 3 des Einführungsgesetzes zur Bundesgesetzgebung über die
+Krankenversicherung vom 12. Dezember 199562 bis 31. Januar des Jahres
+nach der Auszahlung der Prämienverbilligung mit dem
 Gesundheitsdepartement ab.
 c) Auszahlung
-Art. 36.62
-1
-Das Gesundheitsdepartement leistet der Sozialversicherungsanstalt
+Art. 36.63
+1 Das Gesundheitsdepartement leistet der Sozialversicherungsanstalt
 quartalsweise Akontozahlungen auf der Basis der Vorjahresrechnung.
 2 Die Restzahlung erfolgt bis 28. Februar des Jahres nach der Auszahlung der
 Prämienverbilligung.
 Information
-Art. 37.63
-1 Die Durchführungsstelle sorgt in Absprache mit dem
+Art. 37.64
+1
+Die Durchführungsstelle sorgt in Absprache mit dem
 Gesundheitsdepartement für eine angemessene Information der Versicherten
 über die Prämienverbilligung.
 Revisionsstelle
 Art. 38.
-1 Die Revisionsstelle der Sozialversicherungsanstalt prüft die Durchführung
+1
+Die Revisionsstelle der Sozialversicherungsanstalt prüft die Durchführung
 der Prämienverbilligung und erstattet dem Gesundheitsdepartement Bericht.
 2
 
-3. Unerhebbare Prämien und Kostenbeteiligungen64
-Verfahren
-Art. 38bis.65
-1 Zuständig für die Ersatzleistungen nach Art. 14bis Abs. 1 des
-Einführungsgesetzes zur Bundesgesetzgebung über die Krankenversicherung
-vom 9. November 199566 ist die politische Gemeinde, in der die Person im
-Zeitpunkt der Einreichung des Verlustscheins ihren zivilrechtlichen Wohnsitz
-hat.
-2 Der Nachweis der Zahlungsunfähigkeit kann mit einem definitiven oder mit
-einem provisorischen Pfändungsverlustschein ohne pfändbaren Überschuss
-erbracht werden.
-3 Der politischen Gemeinde wird das Original des Verlustscheins eingereicht.
+3. Unerhebbare Prämien und Kostenbeteiligungen65
+Art. 38bis.66
 Bewirtschaftung der Verlustscheine der Krankenversicherer durch die
 politische Gemeinde
 Art. 38ter.67
-1
-Die politische Gemeinde setzt die Betreibung von Verlustscheinen der
+1 Die politische Gemeinde setzt die Betreibung von Verlustscheinen der
 Krankenversicherer, für die sie Ersatz geleistet hat, fort.
-2
-Der Kanton erhält die Hälfte des Betreibungserlöses nach Abzug der
-Betreibungskosten.
-3 Die politische Gemeinde verrechnet den Anteil des Kantons mit ihrer
+2 Der Kanton erhält für die durch den Kanton vergüteten Ersatzleistungen die
+Hälfte des Betreibungserlöses nach Abzug der Betreibungskosten.
+3
+Die politische Gemeinde verrechnet den Anteil des Kantons mit ihrer
 Forderung nach Art. 24bis dieser Verordnung.
 
 III. Schlussbestimmungen
@@ -506,11 +488,10 @@ vom 10. Januar 198968 wird wie folgt geändert:
 In Art. 5 lit. a wird «öffentliche» ersetzt durch «behördlich
 angeordnete».
 Art. 5 lit. b.
-1 Impfungen werden nach Taxpunkten des UV/MV/IVArzttarifs69 wie folgt bewertet bzw. entschädigt:
+1
+Impfungen werden nach Taxpunkten des UV/MV/IVArzttarifs69 wie folgt bewertet bzw. entschädigt:
 b)behördlich empfohlene Einzelimpfung gegen Tuberkulose
-
 (BCG) einschliesslich Impfstoff 3 Taxpunkte.
-
 Art. 5 lit. b Ziff. 1 bis 3 werden aufgehoben.
 In Art. 6 Randtitel wird «d) Umgebungsuntersuchungen» ersetzt
 durch «d) Untersuchungen» .
@@ -519,6 +500,7 @@ Umgebungsuntersuchungen» ersetzt durch «Für behördlich
 angeordnete oder empfohlene Untersuchungen».
 In Art. 6 Abs. 2 werden «epidemiologische» ersetzt durch
 «behördlich angeordnete oder empfohlene» .
+
 b) V über den Schularztdienst
 Art. 40.
 Die Verordnung über den Schularztdienst vom 16. März 1982 70 wird wie
@@ -527,8 +509,7 @@ folgt geändert:
 In Art. 15 Abs. 2 wird «wiederkehrenden» ersetzt durch
 «behördlich angeordneten».
 Art. 19 Abs. 2.
-1
-Der Bericht enthält die Zahl der untersuchten Schüler und der
+1 Der Bericht enthält die Zahl der untersuchten Schüler und der
 durchgeführten Impfungen sowie besondere Vorkommnisse.
 In Art. 20 Abs. 1 wird «Impfungen» gestrichen.
 Art. 20 Abs. 2 und 3 werden aufgehoben.
@@ -542,25 +523,24 @@ verwandter Leistungen an Unterstützte vom 21. November 196772.
 Übergangsbestimmungen
 a) Kontrolle und Zuweisung der Versicherten
 Art. 42.
-1 Die Kontrollstelle ermittelt die nicht versicherten Personen.
-2
-Sie weist versicherungspflichtige Personen, die nicht versichert sind, bis 30.
+1
+Die Kontrollstelle ermittelt die nicht versicherten Personen.
+2 Sie weist versicherungspflichtige Personen, die nicht versichert sind, bis 30.
 Juni 1996 einem Versicherer zu.
 b) Prämienverbilligung für quellensteuerpflichtige ausländische Arbeitnehmer
 Art. 43.
-1 Der Anspruch auf eine Prämienverbilligung für quellensteuerpflichtige
+1
+Der Anspruch auf eine Prämienverbilligung für quellensteuerpflichtige
 Personen mit einer fremdenpolizeilichen Bewilligung zum Jahresaufenthalt
 richtet sich im Jahr 1996 nach dem nach kantonalem Steuerrecht ermittelten
 Rein-Einkommen, vermehrt um einen Zehntel des steuerbaren Vermögens,
 soweit dieses Fr. 200 000.- übersteigt.
-2
-Abgestellt wird auf die rechtskräftige Veranlagung, die am 31. Dezember
+2 Abgestellt wird auf die rechtskräftige Veranlagung, die am 31. Dezember
 1994 Gültigkeit hatte. Fehlt eine rechtskräftige definitive Veranlagung, kann
 auf die vorläufige Rechnungstellung abgestellt werden.
 c) Belastungsgrenze
 Art. 44.
-1
-Die Belastungsgrenze beträgt für das Jahr 1996 9 Prozent.
+1 Die Belastungsgrenze beträgt für das Jahr 1996 9 Prozent.
 d) Referenzprämien
 Art. 45.
 1 Die Referenzprämien für die Krankenpflege-Grundversicherung betragen
@@ -571,10 +551,8 @@ Altersjahr;
 c) Fr. 450.- für ein Kind.
 e) Selbstbehalt
 Art. 46.
-1
-Der Selbstbehalt einer anspruchsberechtigten Person beträgt für das Jahr
+1 Der Selbstbehalt einer anspruchsberechtigten Person beträgt für das Jahr
 1996:
-
 a) für Erwachsene wenigstens Fr. 300.-;
 b) für in Ausbildung stehende Personen bis zum vollendeten 25. Altersjahr
 wenigstens Fr. 190.-;
@@ -582,21 +560,34 @@ c) für Kinder wenigstens Fr. 90.-.
 2
 Liegt der Selbstbehalt über dem Betrag der Belastungsgrenze, wird der
 Selbstbehalt angewendet.
-
 f) Verwaltungskostenbeitrag
 Art. 47.
-1
-Grundlage für die Berechnung der Akontozahlungen des
+1 Grundlage für die Berechnung der Akontozahlungen des
 Verwaltungskostenbeitrags für das Jahr 1996 bilden die Beiträge des Bundes
 und des Kantons für die Prämienverbilligung für das Jahr 1996.
+
 g) Fristen
 Art. 48.
-1
-Das Gesundheitsdepartement kann im Jahr 1996 die in Art. 18, 19, 22, 23,
+1 Das Gesundheitsdepartement kann im Jahr 1996 die in Art. 18, 19, 22, 23,
 24, 32 und 42 dieser Verordnung aufgeführten Fristen erstrecken.
 Vollzugsbeginn
 Art. 49.
 1 Diese Verordnung wird ab 1. Januar 1996 angewendet.
+
+Schlussbestimmungen des XIX. Nachtrags vom 3. Juli 201273
+Abschnitt II Ziff. 2 der Übergangsbestimmung des XVIII. Nachtrags vom
+13. Dezember 201174
+Für bis zum 31. Dezember 2011 fällige Prämien und Kostenbeteiligungen der
+obligatorischen Krankenpflegeversicherung nach Abschnitt II des
+V. Nachtrags zum Einführungsgesetz zur Bundesgesetzgebung über die
+Krankenversicherung vom 9. November 199575 (einschliesslich
+Betreibungskosten und Verzugszinsen) ist die politische Gemeinde, in der die
+Person im Zeitpunkt der Einreichung des Verlustscheins ihren
+zivilrechtlichen Wohnsitz hat, zuständig.
+Der Nachweis der Zahlungsunfähigkeit kann mit einem definitiven oder mit
+einem provisorischen Pfändungsverlustschein ohne pfändbaren Überschuss
+erbracht werden.
+Der politischen Gemeinde wird das Original des Verlustscheins eingereicht.
 
 1 nGS 31-8; nGS 34-28; nGS 37-28; nGS 40-43; nGS 42-68. Im Amtsblatt
 veröffentlicht am 27. Dezember 1995, ABl 1995, 3083; in Vollzug ab
@@ -610,7 +601,9 @@ XI. Nachtrag vom 6. Dezember 2004, nGS 40-9; XII. Nachtrag vom
 13. Dezember 2005, nGS 41-9; XIII. Nachtrag vom 12. Dezember 2006, nGS
 42-11; XIV. Nachtrag vom 6. Februar 2007, nGS 42-67; XV. Nachtrag vom
 11. Dezember 2007, nGS 43-10; XVI. Nachtrag vom 8. Dezember 2009, nGS
-45-10; XVII. Nachtrag vom 7. Dezember 2010, nGS 46-6.
+45-10; XVII. Nachtrag vom 7. Dezember 2010, nGS 46-6; XVIII. Nachtrag
+vom 13. Dezember 2011, nGS 47-9; XIX. Nachtrag vom 3. Juli 2012, nGS
+47-91.
 2 sGS 331.11.
 3 Fassung gemäss XV. Nachtrag.
 4 Art. 6 Abs. 1 des BG über die Krankenversicherung vom 18. März 1994,
@@ -636,6 +629,7 @@ SR 832.10; Art. 2 der eidgV über die Krankenversicherung vom 27. Juni
 832.102.
 17 Art. 3 der eidgV über die Krankenversicherung vom 27. Juni 1995, SR
 832.102.
+
 18 Fassung gemäss X. Nachtrag.
 19 Fassung gemäss IX. Nachtrag.
 20 Eingefügt durch XIII. Nachtrag.
@@ -646,7 +640,6 @@ SR 832.10; Art. 2 der eidgV über die Krankenversicherung vom 27. Juni
 25 sGS 811.1.
 26 SR 822.41.
 27 Eingefügt durch XV. Nachtrag.
-
 28 Fassung gemäss XI. Nachtrag.
 29 Eingefügt durch VII. Nachtrag.
 30 Das Eidgenössische Departement des Innern bestimmt jährlich den
@@ -672,7 +665,7 @@ auf die entsprechenden Statistiken von internationalen Organisationen.
 48 sGS 811.1.
 49 Fassung gemäss X. Nachtrag.
 50 Aufgehoben durch VII. Nachtrag.
-51 Fassung gemäss XV. Nachtrag.
+51 Fassung gemäss XVIII. Nachtrag.
 52 Fassung gemäss VII. Nachtrag.
 53 Fassung gemäss VII. Nachtrag.
 54 Fassung gemäss VII. Nachtrag.
@@ -681,14 +674,14 @@ auf die entsprechenden Statistiken von internationalen Organisationen.
 57 Fassung gemäss XV. Nachtrag.
 58 SR 830.1.
 59 Fassung gemäss VII. Nachtrag.
-60 Fassung gemäss IV. Nachtrag.
-61 Fassung gemäss VII. Nachtrag.
-62 Fassung gemäss VII. Nachtrag.
+60 Aufgehoben durch XIX. Nachtrag.
+61 Fassung gemäss XIX. Nachtrag.
+62 sGS 331.111.
 63 Fassung gemäss VII. Nachtrag.
-64 Eingefügt durch Nachtrag; Fassung gemäss II. Nachtrag.
-65 Fassung gemäss XV. Nachtrag.
-66 sGS 331.11.
-67 Eingefügt durch VII. Nachtrag.
+64 Fassung gemäss VII. Nachtrag.
+65 Eingefügt durch Nachtrag; Fassung gemäss II. Nachtrag.
+66 Aufgehoben durch XVIII. Nachtrag.
+67 Fassung gemäss XVIII. Nachtrag.
 68 sGS 311.5.
 69 In der Gesetzessammlung nicht veröffentlicht; zu beziehen bei der
 Schweizerischen Unfallversicherungsanstalt (SUVA), Zentralstelle für
@@ -696,3 +689,6 @@ Medizinaltarife, Postfach, 6002 Luzern.
 70 sGS 211.21.
 71 nGS 27-12 (sGS 331.111).
 72 nGS 13-43 (sGS 381.15).
+73 nGS 47-91.
+74 nGS 47-9.
+75 sGS 331.111.
