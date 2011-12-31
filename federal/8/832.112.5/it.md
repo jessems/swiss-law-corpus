@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/164"
 title: "Ordinanza del 3 luglio 2001 sulla riduzione dei premi nell’assicurazione malattie per beneficiari di rendite residenti in uno Stato membro dell’Unione europea, in Islanda, in Norvegia o nel Regno Unito (ORPMUE)"
 short: "ORPMUE"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/164/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-164-20080101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/164/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-164-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla riduzione dei premi nell’assicurazione malattie
 per beneficiari di rendite residenti in uno Stato membro
 della Comunità europea, in Islanda o in Norvegia1
 (ORPMCE)
-del 3 luglio 2001 (Stato 1° gennaio 2008)
+del 3 luglio 2001 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 66a capoverso 3 della legge federale del 18 marzo 19942
@@ -114,6 +114,7 @@ forma di sostanza.10
 3 Il reddito computabile delle famiglie è calcolato sulla base delle entrate di tutti i
 
 membri inclusi nel campo d’applicazione della presente ordinanza.
+
 5
 6
 7
@@ -127,8 +128,7 @@ Nuovo testo giusta il n. I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 6645).
 Nuovo testo giusta il n. I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 6645).
-Introdotta dal n. I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 6645).
+Introdotta dal n. I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 6645).
 RS 831.40
 RS 831.441.1
 Nuovo testo giusta il n. I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006
@@ -256,14 +256,23 @@ Versamento delle riduzioni dei premi
 1 L’Istituzione comune versa all’assicuratore l’importo annuo delle riduzioni dei
 
 premi per ogni beneficiario.
-2 L’assicuratore riduce il premio a carico del beneficiario in base all’importo versa-
+2 Gli
 
-togli.
+articoli 106b–106e dell’ordinanza del 27 giugno 199515 sull’assicurazione
+malattie si applicano per analogia al versamento delle riduzioni dei premi.16
 3 Non vengono versati importi inferiori a 50 franchi per famiglia e per anno civile.
-4 Alla fine dell’anno l’Istituzione comune e l’assicuratore liquidano i conti delle
-riduzioni dei premi.
+4 ...17
+
+15
+16
+17
 
 4
+
+RS 832.102
+Nuovo testo giusta il n. II 2 dell'O del 22 giu. 2011, in vigore dal 1° gen. 2012
+(RU 2011 3527).
+Abrogato dal n. II 2 dell'O del 22 giu. 2011, con effetto dal 1° gen. 2012 (RU 2011 3527).
 
 Riduzione dei premi per beneficiari di rendite residenti
 in uno Stato membro della CE, in Islanda o in Norvegia
@@ -282,46 +291,46 @@ Versamento dei sussidi federali
 
 1 Su richiesta dell’Istituzione comune i sussidi federali necessari per la riduzione dei
 
-premi vengono versati dall’UFSP15 entro i limiti dei crediti stanziati.
+premi vengono versati dall’UFSP18 entro i limiti dei crediti stanziati.
 2 I sussidi federali non utilizzati durante l’anno in corso vanno detratti da quelli previsti per l’anno successivo.
 
 Art. 17
 
 Conteggio e controllo dell’impiego dei sussidi federali
 
-1 Gli articoli 5 capoversi 1 e 2 e 6 dell’ordinanza del 7 novembre 200716 concernente
+1 Gli articoli 5 capoversi 1 e 2 e 6 dell’ordinanza del 7 novembre 200719 concernente
 
 il sussidio della Confederazione per la riduzione dei premi nell’assicurazione malattie (ORPM) si applicano per analogia al conteggio e al controllo dell’impiego dei
-sussidi federali.17
+sussidi federali.20
 2 L’apposito modulo va compilato distinguendo i dati dei singoli Stati membri della
 
-Comunità europea, dell’Islanda e della Norvegia e dei singoli assicuratori.18
+Comunità europea, dell’Islanda e della Norvegia e dei singoli assicuratori.21
 Art. 18
 
 Esecuzione
 
 Il Dipartimento ha la facoltà di emanare disposizioni più dettagliate in merito
 all’esecuzione della presente ordinanza.
-Art. 1919
+Art. 1922
 Art. 20
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° giugno 2002.
 
-15
-16
-17
-
 18
 19
+20
+
+21
+22
 
 La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 RS 832.112.4
 Nuovo testo giusta l’art. 9 cpv. 2 dell’O del 7 nov. 2007 concernente il sussidio della
 Confederazione per la riduzione dei premi nell’assicurazione malattie, in vigore dal
-1° gen. 2008 (RS 832.112.4).
+1° gen. 2008 (RU 2007 6071).
 Nuovo testo giusta il n. I dell’O del 22 mag. 2002 (RU 2002 1641).
 Abrogato dal n. IV 53 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
@@ -332,8 +341,8 @@ diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
 Assicurazione contro le malattie
 
-Disposizione finale della modifica del 9 novembre 200520
-Durante i primi tre mesi dell’anno civile a contare dall’entrata un vigore del Protocollo del 26 ottobre 200421 all’Accordo tra la Comunità europea e i suoi Stati membri, da una parte, e la Confederazione svizzera, dall’altra, sulla libera circolazione
+Disposizione finale della modifica del 9 novembre 200523
+Durante i primi tre mesi dell’anno civile a contare dall’entrata un vigore del Protocollo del 26 ottobre 200424 all’Accordo tra la Comunità europea e i suoi Stati membri, da una parte, e la Confederazione svizzera, dall’altra, sulla libera circolazione
 delle persone, relativo alla partecipazione, in qualità di Parti contraenti, della
 Repubblica ceca, Repubblica di Estonia, Repubblica di Cipro, Repubblica di Lettonia, Repubblica di Lituania, Repubblica di Ungheria, Repubblica di Malta, Repubblica di Polonia, Repubblica di Slovenia e Repubblica Slovacca, successivamente
 alla loro adesione all’Unione europea, al posto dei premi medi di cui all’articolo 7
@@ -343,8 +352,8 @@ premi che superano del 15 per cento i premi più bassi dell’assicurazione obbl
 delle cure mediche applicabili nel singolo nuovo Stato membro della Comunità
 europea.
 
-20
-21
+23
+24
 
 6
 
