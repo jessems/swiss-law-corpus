@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "17.1"
 title: "Gesetz über den Datenschutz"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/18186/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/18190/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4251"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Loi
 du 25 novembre 1994
 
 sur la protection des données (LPrD)
-
 Le Grand Conseil du canton de Fribourg
 Vu le message du Conseil d’Etat du 13 septembre 1994 ;
 Sur la proposition de cette autorité,
@@ -23,17 +22,23 @@ Décrète :
 CHAPITRE PREMIER
 Dispositions générales
 Art. 1
+
 But
+
 La présente loi vise à protéger les droits fondamentaux des personnes
 lorsque des organes publics traitent des données à leur sujet.
 Art. 2
+
 Champ d’application
+
 1 La présente loi s’applique aux organes publics suivants :
+
 a) les organes de l’Etat, des communes et des autres corporations de droit
 public ainsi que des établissements de droit public ;
 b) les particuliers et les organes d’institutions privées, lorsqu’ils
 accomplissent des tâches de droit public.
 2 Elle ne s’applique toutefois pas :
+
 a) aux délibérations du Grand Conseil, des assemblées communales ou des
 conseils généraux, des assemblées bourgeoisiales ainsi que de leurs
 commissions ;
@@ -65,21 +70,29 @@ c) données sensibles, les données personnelles sur :
 1) les opinions ou activités religieuses, philosophiques, politiques ou
 syndicales,
 2) la santé, la sphère intime ou l’appartenance à une race,
+
+d)
+
+e)
+f)
+g)
+h)
+
 3) des mesures d’aide sociale,
 4) des sanctions pénales ou administratives et les procédures y
 relatives ;
-d) traitement, toute opération relative à des données personnelles – quels
+traitement, toute opération relative à des données personnelles – quels
 que soient les moyens et procédés utilisés – notamment la collecte, la
 conservation, l’exploitation, la modification, la communication,
 l’archivage ou la destruction de données ;
-e) communication, le fait de rendre des données personnelles accessibles,
+communication, le fait de rendre des données personnelles accessibles,
 par exemple en autorisant leur consultation, en les transmettant ou en
 les diffusant ;
-f) fichier, tout ensemble de données personnelles dont la structure permet
+fichier, tout ensemble de données personnelles dont la structure permet
 de rechercher les données par personne concernée ;
-g) responsable du fichier, l’organe public qui décide du but et du contenu
+responsable du fichier, l’organe public qui décide du but et du contenu
 du fichier ;
-h) participant au fichier, l’organe public qui, sans être responsable du
+participant au fichier, l’organe public qui, sans être responsable du
 fichier, est en droit d’introduire des données dans le fichier ou d’y
 procéder à des mutations.
 
@@ -93,7 +106,9 @@ CHAPITRE 2
 Principes régissant le traitement de données personnelles
 1. Conditions générales de licéité du traitement
 Art. 4
+
 Base légale
+
 L’organe public n’est en droit de traiter des données personnelles que si
 une disposition légale le prévoit, ou, à défaut, si les dispositions réglant
 l’accomplissement de sa tâche l’impliquent.
@@ -169,11 +184,8 @@ a) si un intérêt public important ou un intérêt digne de protection de la
 personne concernée ou d’un tiers le commande, ou
 b) si une obligation de garder le secret l’exige.
 Art. 12
-
 c) Réserve
-
 1 La communication des données personnelles qui sont inscrites au contrôle
-
 des habitants est régie par la loi y relative.
 2 La communication de données personnelles au public est en outre régie
 par la législation sur l’information et l’accès aux documents.
@@ -215,6 +227,9 @@ Destruction
 n’en a plus besoin.
 2 Sont réservées les dispositions cantonales et communales sur l’archivage
 des documents administratifs.
+Art. 13a Vidéosurveillance
+Les dispositions spéciales de la législation sur la vidéosurveillance sont
+réservées.
 3. Traitement de données à des fins ne se rapportant pas à des personnes
 Art. 14
 
@@ -231,15 +246,14 @@ traiter à des fins ne se rapportant pas à des personnes les données
 personnelles qu’il détient.
 2 Il est en droit de communiquer ces données à un autre organe public en
 vue d’un traitement à des fins ne se rapportant pas à des personnes si :
-a) ce traitement entre dans les attributions de l’organe qui demande les
-données, et que
-
 5
 
 Protection des données – L
 
 17.1
 
+a) ce traitement entre dans les attributions de l’organe qui demande les
+données, et que
 b) ces fins ne sont pas manifestement incompatibles avec les fins pour
 lesquelles les données ont été initialement recueillies.
 Sont réservées les restrictions à la communication prévues à l’article 11.
@@ -269,8 +283,6 @@ Art. 18
 
 b) Traitement sur mandat
 
-1
-
 L’organe public qui fait traiter des données personnelles par un tiers
 demeure responsable de la protection des données. Il doit notamment
 donner au ou à la mandataire les instructions nécessaires et veiller à ce que
@@ -279,6 +291,8 @@ l’exécution du mandat.
 2 Lorsque le ou la mandataire n’est pas soumis-e à la présente loi, l’organe
 public assure la protection des données par un contrat, à moins que d’autres
 dispositions légales n’offrent une protection suffisante.
+1
+
 Art. 19
 
 Déclaration des fichiers
@@ -286,13 +300,14 @@ a) Principe
 1 Avant d’ouvrir un fichier, son responsable doit le déclarer à l’autorité de
 surveillance.
 2 La déclaration contient les informations suivantes :
-a) le nom et l’adresse du responsable du fichier ;
+
 6
 
 Protection des données – L
 
 17.1
 
+a) le nom et l’adresse du responsable du fichier ;
 b) la dénomination, la base légale et le but du fichier ;
 c) le cercle et le nombre approximatif des personnes concernées ;
 d) la liste des données qui seront enregistrées ;
@@ -304,8 +319,11 @@ celle-ci ne résulte manifestement de la tâche à accomplir.
 3 Le responsable du fichier adresse une copie de la déclaration aux
 collectivités dont des organes participent au fichier.
 Art. 20
+
 b) Exceptions
+
 1 N’ont pas à être déclarés, s’ils ne contiennent pas de données sensibles :
+
 a) les fichiers renfermant uniquement des informations accessibles au
 public ;
 b) les fichiers d’enregistrement de la correspondance ;
@@ -325,25 +343,24 @@ Registre des fichiers
 1 L’autorité de surveillance tient un registre qui contient l’ensemble des
 
 déclarations de fichier.
-2 Les communes qui n’ont pas leur propre autorité de surveillance
+Les communes qui n’ont pas leur propre autorité de surveillance
 conservent, également sous la forme d’un registre, une copie des
 déclarations effectuées au sujet de leurs fichiers et des fichiers auxquels
 elles participent.
+
+2
+
 3 Les registres sont publics et peuvent être consultés gratuitement.
 
 7
 
 Protection des données – L
 
-Art. 22
-
 17.1
 
+Art. 22
 Mesures organisationnelles et techniques
-
-1
-
-L’organe public qui traite des données personnelles doit prendre les
+1 L’organe public qui traite des données personnelles doit prendre les
 mesures d’organisation et les mesures techniques appropriées contre tout
 traitement non autorisé des données.
 2 Le Conseil d’Etat détermine, après avoir pris l’avis de la Commission
@@ -406,19 +423,17 @@ consulter ses données sur place.
 par un ou une médecin désigné-e par la personne concernée. Les
 dispositions de la loi du 16 novembre 1999 sur la santé sont réservées.
 4 La procédure est gratuite. Le Conseil d’Etat peut prévoir des exceptions.
+
 Art. 25
-
 c) Restrictions
-
-1
-
-Le responsable du fichier peut refuser, restreindre ou différer la
+1 Le responsable du fichier peut refuser, restreindre ou différer la
 communication des renseignements si et dans la mesure où :
 a) un intérêt public le commande, notamment si la communication des
 renseignements risque de compromettre une procédure d’enquête en
 cours ;
 b) l’intérêt digne de protection d’un tiers l’exige.
 2 La communication peut également être refusée lorsqu’elle concerne des
+
 documents déposés aux archives cantonales ou communales, à moins que la
 personne concernée ne fasse valoir un intérêt digne de protection.
 3 Le responsable du fichier doit indiquer pour quel motif il refuse, restreint
@@ -431,6 +446,7 @@ a) s’abstienne de procéder à un traitement illicite ;
 b) supprime les effets d’un traitement illicite ;
 c) constate le caractère illicite du traitement.
 2 Elle peut en particulier demander que l’organe public :
+
 a) rectifie les données la concernant, les détruise ou s’abstienne de les
 communiquer à des tiers ;
 b) fasse figurer une mention appropriée en regard des données dont ni
@@ -442,11 +458,11 @@ Protection des données – L
 
 17.1
 
-3
-
 Les documents déposés aux archives cantonales ou communales ne
 peuvent être ni rectifiés ni détruits. La personne concernée peut cependant
 demander l’inscription d’une mention appropriée.
+3
+
 Art. 27
 
 Procédure et voies de droit
@@ -455,17 +471,15 @@ Procédure et voies de droit
 
 prescriptions du code de procédure et de juridiction administrative. Elles
 sont sujettes à recours conformément à ce code.
+
 2 En outre, les dispositions suivantes sont applicables :
+
 a) les organes publics communiquent également les décisions précitées à
 l’autorité de surveillance ;
 b) l’autorité de surveillance a qualité pour recourir contre ces décisions.
 Art. 28
-
 Réparation du dommage et du tort moral
-
-1
-
-La personne qui subit un préjudice en raison d’une violation des
+1 La personne qui subit un préjudice en raison d’une violation des
 dispositions de la présente loi peut faire valoir des prétentions en
 dommages-intérêts et en réparation du tort moral conformément à la loi sur
 la responsabilité civile des collectivités publiques et de leurs agents.
@@ -480,17 +494,15 @@ En général
 1 La surveillance de la protection des données est assurée par l’Autorité
 
 cantonale de la transparence et de la protection des données.
+
 2 Les communes peuvent instituer leur propre autorité de surveillance qui
+
 assume, sur le plan communal, les mêmes tâches que l’autorité cantonale.
 3 L’autorité communale est indépendante dans l’exercice de ses attributions
 et dispose des moyens nécessaires à l’accomplissement de ses tâches. A
 défaut, la surveillance est exercée par l’autorité cantonale.
-Art. 29a
-
-Autorité cantonale
-
+Art. 29a Autorité cantonale
 1 L’Autorité cantonale de la transparence et de la protection des données
-
 comprend une commission, un ou une préposé-e à la transparence et un ou
 une préposé-e à la protection des données.
 
@@ -531,8 +543,7 @@ Art. 30a b) Attributions
 protection des données. Elle a notamment pour tâches :
 a) d’assurer la coordination entre les exigences de la protection des données et
 l’exercice du droit d’accès aux documents officiels ;
-bis
-a )de diriger l’activité du ou de la préposé-e à la protection des données ;
+abis)de diriger l’activité du ou de la préposé-e à la protection des données ;
 b) de donner son avis sur les projets d’actes législatifs touchant à la
 protection des données ainsi que dans les cas prévus par la loi ;
 c) de mettre en œuvre la procédure prévue à l’article 22a en cas de
@@ -547,17 +558,23 @@ Protection des données – L
 
 17.1
 
-2
-
 La Commission adresse chaque année au Grand Conseil, par
 l’intermédiaire du Conseil d’Etat, un rapport sur son activité et celle des
 deux préposé-e-s . Elle peut, dans la mesure où l’intérêt général le justifie,
 informer le public de ses constatations.
+
+2
+
 Art. 31
+
 Préposé-e cantonal-e à la protection des données
+
 1 Le ou la préposé-e cantonal-e à la protection des données est nommé-e par
+
 le Conseil d’Etat, sur le préavis de la Commission.
+
 2 Il ou elle a pour tâches :
+
 a) de contrôler l’application de la législation relative à la protection des
 données, notamment en procédant systématiquement à des vérifications
 auprès des organes concernés ;
@@ -583,6 +600,7 @@ Dispositions communes
 1 L’Autorité cantonale de la transparence et de la protection des données est
 
 indépendante dans l’exercice de ses attributions.
+
 2 Elle est rattachée administrativement à la Direction dont elle relève 1).
 3 Elle dispose d’une enveloppe budgétaire dont le montant est déterminé
 chaque année à l’occasion de l’adoption du budget de l’Etat.
@@ -612,6 +630,7 @@ a) Déclaration des fichiers existants
 Les organes publics qui tiennent un fichier au moment de l’entrée en
 vigueur de la présente loi disposent d’un délai d’une année pour procéder à
 la déclaration prévue à l’article 19.
+
 Art. 34
 b) Communes sans fichiers automatisés
 Tant qu’une commune ne dispose d’aucun fichier automatisé, ses organes
