@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.31"
 title: "Grossratsbeschluss betreffend die Umschreibung der römisch-katholischen Kirchgemeinden des Kantons Bern"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/118362/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/118368/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21492"
 format: "pdf"
 ---
@@ -189,9 +189,8 @@ dort durch diese Strasse gegen Osten bis zur Grenze der Gemeinde Kehrsatz
 
 c
 
-vom Amtsbezirk Seftigen die Einwohnergemeinden Belp, Belpberg, Gelterfingen, Kaufdorf,
-Kehrsatz, Kirchenthurnen, Niedermuhlern, Rümligen, Toffen und Wald BE. [Fassung vom 26. 11.
-2003]
+vom Amtsbezirk Seftigen die Einwohnergemeinden Belp, Gelterfingen, Kaufdorf, Kehrsatz,
+Kirchenthurnen, Niedermuhlern, Rümligen, Toffen und Wald BE. [Fassung vom 14. 12. 2011]
 
 3.12 Paroisse de langue française de Berne et environs
 umfassend die Gebiete der zur Gesamtkirchgemeinde Bern und Umgebung zusammengeschlossenen
@@ -256,6 +255,7 @@ b
 vom Amtsbezirk Frutigen die Gebiete der Einwohnergemeinden Aeschi und Krattigen.
 
 14. Kirchgemeinde Oberhasli-Brienz
+
 umfassend
 a das Gebiet des Amtsbezirks Oberhasli
 b
@@ -334,6 +334,7 @@ anzupassen.
 3 Mit Bewilligung der zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion kann eine
 
 Kirchgemeinde in ihrem Organisations- und Verwaltungsreglement einen abweichenden Namen einführen.
+
 4 Französischsprachige Kirchgemeinden im deutschsprachigen Kantonsteil und deutschsprachige
 
 Kirchgemeinden im französischsprachigen Kantonsteil führen einen Namen in ihrer Sprache. Pfarrämter
@@ -387,3 +388,5 @@ BAG 09–27, in Kraft am 1. 1. 2010
 BAG 09–79, in Kraft am 1. 1. 2010
 25.11.2010 GRB
 BAG 10–112, in Kraft am 1. 1. 2011
+14.12.2011 G
+über die Organisation des Regierungsrates und der Verwaltung, BAG 12–7 (II.), in Kraft am 1. 1. 2012
