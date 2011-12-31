@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.1"
 title: "Personalverordnung"
 lang: "fr"
-version: "2011-06-01"
-source: "https://www.lexfind.ch/tolv/125874/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/125883/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22521"
 format: "pdf"
 ---
@@ -336,31 +336,29 @@ L’Université, la Haute école spécialisée bernoise et la Haute école péda
 devoir d’information.
 Art. 19 à 21
 ... [Abrogés le 15. 10. 2008]
-3.3 Rapports de travail des membres d'autorité à titre principal et des ecclésiastiques
+3.3 Rapports de travail des membres d'autorité à titre principal [Teneur du 19. 10. 2011]
 Art. 22
 Principe
-1 Les rapports de travail des membres d’autorité à titre principal et des ecclésiastiques sont établis par
+1 Les rapports de travail des membres d'autorité à titre principal [Teneur du 19. 10. 2011] sont établis par
 
 une élection ou une nomination pour une période de fonction.
 2 Si l'élection ou la nomination intervient pendant la période de fonction, les rapports de travail prennent
 
 fin avec celle-ci.
-Art. 23
+Art. 23 [Teneur du 19. 10. 2011]
 Organes d'élection ou de nomination
-Les organes d'élection ou de nomination sont le peuple ou le Grand Conseil [Teneur du 18. 8. 2010] .
-S'agissant des ecclésiastiques, les organes d'élection ou de nomination sont définis dans la législation
-spéciale.
+Les organes d'élection ou de nomination sont le peuple ou le Grand Conseil.
 Art. 24
 Fin des rapports de travail
-1 Les rapports de travail s’achèvent en même temps que la période de fonction. Une réélection ou une
+1 Les rapports de travail s'achèvent en même temps que la période de fonction. Une réélection ou une
 
 reconduction de la nomination est réservée.
+2 Les membres d'autorité [Teneur du 19. 10. 2011] qui souhaitent démissionner au cours de leur période
 
-2 Les membres d’autorité et les ecclésiastiques qui souhaitent démissionner au cours de leur période de
+de fonction remettent leur démission à l'autorité de nomination en respectant un préavis de trois mois.
 
-fonction remettent leur démission à l’autorité de nomination en respectant un préavis de trois mois.
-L’autorité de nomination décide de l’acceptation de la démission.
-3 La démission n’est autorisée que pour la fin d’un mois.
+L'autorité de nomination décide de l'acceptation de la démission.
+3 La démission n'est autorisée que pour la fin d'un mois.
 
 3.4 Modification des rapports de travail sans modification des exigences (mutation)
 Art. 25
@@ -422,10 +420,10 @@ pendant le délai ordinaire de résiliation jusqu’à la fin des rapports de tr
 n’excèdent pas au total la durée de la période de libération des fonctions.
 Art. 30
 Revenus perçus au titre d’une autre activité professionnelle
-
 1 L’agent ou l’agente qui a été libérée de ses fonctions peut exercer une nouvelle activité professionnelle
 
 avant la fin de la période de libération de ses fonctions.
+
 2 Les revenus perçus au titre d’une autre activité professionnelle exercée pendant la période de libération
 
 des fonctions sont pris en compte. L’autorité d'engagement [Teneur du 15. 10. 2008] peut
@@ -490,7 +488,6 @@ Classement des fonctions
 
 exigences et des charges de ces fonctions, ainsi que de l’évolution des salaires dans les secteurs public et
 privé.
-
 2 Le classement des fonctions est défini à l’annexe I.
 3 ... [Abrogé le 15. 10. 2008]
 
@@ -639,12 +636,12 @@ de traitement par année complète, sans excéder 15 échelons au total.
 6 Les périodes de formation et de perfectionnement, ainsi que les stages correspondants qui sont
 
 nécessaires à l’exercice de la fonction ne sont pas pris en compte.
-
 7 En cas de changement de poste au sein de l’administration cantonale, le traitement de départ peut être
 
 fixé selon les principes des alinéas 1 à 6. Les changements de postes qui sont nécessaires pour des
 raisons d’organisation ne donnent pas droit à l'octroi d'échelons de traitement supplémentaires.
 Art. 41
+
 Affectation provisoire à un échelon de traitement inférieur
 1 Si toutes les conditions requises pour l’exercice de la fonction ne sont pas remplies, l’agent ou l’agente
 
@@ -714,6 +711,7 @@ d’appréciation B) ou insuffisantes (niveau d’appréciation C).
 
 sont atteints. Toute divergence est motivée brièvement sur la feuille de qualification. [Teneur du 13. 9. 2006]
 Art. 45
+
 Critères de détermination
 1 Les échelons de traitement octroyés sont déterminés à partir de l'évaluation des performances et du
 
@@ -815,6 +813,7 @@ traitements du personnel soumis à l'évaluation des performances et du comporte
 moyen terme aux traitements des fonctions de l'alinéa 1 d'évoluer de manière comparable aux traitements
 du reste du personnel.
 Art. 48
+
 Progression des traitements du personnel engagé pour une durée déterminée [Teneur du 15. 10. 2008]
 1 Si une évaluation des performances et du comportement n’est pas réalisable pour les personnes
 
@@ -899,6 +898,7 @@ b
 
 droit de bénéficier d’indemnités journalières plus élevées en cas de maladie ou d’accident est réservé.
 [Teneur du 13. 9. 2006]
+
 3 L’allocation familiale [Teneur du 15. 10. 2008] et l’allocation d’entretien sont exclues de la réduction du
 
 traitement durant la deuxième année.
@@ -950,7 +950,6 @@ revienne jusqu’à concurrence du montant de ce droit au remboursement. [Teneur
 
 activités de même valeur bénéficie, le cas échéant, de l'intégralité des prestations des assurances
 sociales.
-
 4 Si les prestations de tiers versées au canton ne constituent pas un traitement déterminant au sens de la
 
 législation sur l’AVS, la cotisation AVS/AI/APG/AC/AA calculée en trop sur celles-ci n’est pas remboursée.
@@ -958,6 +957,7 @@ législation sur l’AVS, la cotisation AVS/AI/APG/AC/AA calculée en trop sur c
 
 Art. 57
 Obligation d’aviser; certificat médical
+
 1 Toute absence pour cause de maladie doit être signalée, dès le premier jour, au service désigné par
 
 l’office, avec indication des motifs. Un certificat médical sera adressé à ce dernier au plus tard le sixième
@@ -1017,11 +1017,11 @@ de six mois au maximum, pour autant que le service ordinaire soit assuré. [Anci
 remise du formulaire correspondant, le traitement est réduit de l’allocation de maternité ayant échappé au
 canton. [Anciens alinéas 2 à 5]
 4.7 Versement du traitement pendant le service militaire, le service civil et le service dans la
-
 protection civile
 Art. 61
 Journées de recrutement
 Pendant les journées de recrutement, le traitement est versé intégralement.
+
 Art. 62
 Ecole de recrues
 1 Le personnel qui accomplit son école de recrues touche 50 pour cent du traitement ordinaire.
@@ -1085,7 +1085,6 @@ Service civil
 1 Si la personne astreinte au service civil n’a pas accompli l’école de recrues, le traitement lui est versé
 
 comme suit:
-
 a
 
 pendant les 120 premiers jours de la durée totale du service civil, elle touche 50 pour cent du
@@ -1098,6 +1097,7 @@ pendant la durée restante du service civil, le traitement est versé intégrale
 2 Si la personne astreinte au service civil a accompli l’école de recrues, son traitement lui est versé
 
 intégralement pendant toute la durée du service civil.
+
 Art. 67
 Service volontaire
 1 Les Directions et la Chancellerie d'Etat peuvent, d'entente avec l’Office du personnel, réduire le
@@ -1153,11 +1153,11 @@ Perception de l’indemnité APG
 L’allocation pour perte de gain prévue par la législation échoit au canton dans la mesure où elle est
 compensée par le traitement. La cotisation à l’assurance-accidents versée en trop pendant la période de
 service n’est pas remboursée.
-
 4.8 Traitement du personnel en cours de formation et du personnel âgé de moins de 18 ans
 Art. 74
 Le traitement du personnel en cours de formation et du personnel âgé de moins de 18 ans est fixé par
 voie d’arrêté du Conseil-exécutif.
+
 4.9 Prestations en nature
 Art. 75
 Le Conseil-exécutif fixe par voie d'arrêté le montant des prestations en nature comme la nourriture et le
@@ -1314,7 +1314,6 @@ de trois mois au moins, d’une suppléance en plus des attributions propres par
 allocation. Selon le niveau hiérarchique de la fonction assumée en suppléance, les valeurs indicatives
 mensuelles suivantes sont applicables: [Teneur du 13. 9. 2006]
 CHF
-
 a
 
 Collaborateur/collaboratrice
@@ -1391,7 +1390,6 @@ Conditions
 1 Une prime de performance est versée pour récompenser des prestations qui, de par leur nature, leur
 
 ampleur et leur qualité, dépassent nettement les prestations attendues compte tenu de la description du
-
 poste correspondante.
 2 Les performances qui peuvent donner lieu à une prime comprennent en particulier
 
@@ -1471,6 +1469,7 @@ Attribution de la prime
 1 Lorsque la proposition procure un avantage moyen, le chef ou la cheffe d’office peut accorder une prime
 
 de 1000 francs au plus. Le motif et le montant de la prime octroyée sont communiqués à la Direction
+
 concernée ou à la Chancellerie d’Etat.
 2 Le chef ou la cheffe d’office transmet à sa Direction ou à la Chancellerie d’Etat les propositions donnant
 
@@ -1524,7 +1523,6 @@ Temps de service non déterminant ou partiellement déterminant
 
 étudiante, apprenti ou apprentie, stagiaire, juriste-stagiaire, ecclésiastique-stagiaire, assistant ou
 assistante auxiliaire, recrue de police, apprenti-infirmier ou apprentie-infirmière ou dans une fonction
-
 analogue.
 2 Dans des cas particuliers, l’Office du personnel peut déclarer les activités accomplies au service du
 
@@ -1580,12 +1578,12 @@ Montant des indemnités
 Le Conseil-exécutif fixe périodiquement le montant des indemnités.
 Art. 105
 Rayon d’application
-
 Lorsqu'une mission est accomplie sur le lieu de travail ou dans un rayon de dix kilomètres au maximum
 en dehors de celui-ci, l’indemnité prévue à l’article 103 n’est versée que si l’accomplissement de cette
 mission entraîne des frais de repas. Il en va de même lorsque la destination du déplacement coïncide
 avec le lieu de résidence de l’agent ou de l’agente.
 Art. 106
+
 Repas et logement gratuits
 L’agent ou l’agente qui est hébergée gratuitement ou qui prend gratuitement un repas principal dans un
 établissement cantonal, un établissement subventionné par le canton ou tout autre type d’établissement
@@ -1626,10 +1624,10 @@ travail, seuls les frais de transport supplémentaires sont indemnisés.
 Art. 111
 Billets
 1 Le remboursement couvre le prix du billet du trajet effectué au moyen des transports publics.
-2 Lorsque les frais de déplacement au moyen des transports publics peuvent être réduits par l’utilisation
+2 Lorsque les frais de déplacement au moyen des transports publics peuvent être réduits par l'utilisation
 
-d’une carte multiparcours, le prix du billet individuel n’est pas remboursé. Si l’utilisation d’un abonnement
-mensuel, annuel, demi-tarif ou d’un abonnement général permet de réduire les frais de déplacement par
+d'une carte multiparcours, le prix du billet individuel n'est pas remboursé. Si l'utilisation d'un abonnement
+mensuel, annuel, demi-tarif ou d'un abonnement général permet de réduire les frais de déplacement par
 les transports publics, le prix de ces abonnements peut être remboursé totalement ou partiellement.
 3 Les agents et agentes des classes de traitement 19 à 30 peuvent porter en compte le prix des billets de
 
@@ -1638,6 +1636,7 @@ accompagnent bénéficient du même droit.
 Art. 112
 Pièces justificatives
 Les frais occasionnés par des moyens de transport autres que les transports publics ne sont remboursés
+
 que sur présentation des pièces justificatives et des motifs.
 Art. 113
 Véhicules privés
@@ -1691,7 +1690,6 @@ Service de garde
 concernés à se tenir à disposition en dehors de l’horaire ordinaire de travail pour intervenir si nécessaire
 immédiatement.
 2 Le service de garde est accompli sous forme d’heures de présence ou d’heures de disponibilité.
-
 3 Les agents et agentes des classes de traitement 19 à 30 n’ont pas droit à une indemnité pour service de
 
 garde. Le Conseil-exécutif fixe une indemnité différenciée pour les autres agents et agentes. Les
@@ -1700,6 +1698,7 @@ conformément à l’article 2, alinéa 2 LPers [RSB 153.01] sont réservées.
 4 La durée minimale du service de garde donnant droit à l’indemnité est de huit heures, que l’agent ou
 
 l’agente concernée ait dû ou non intervenir effectivement.
+
 5 Un seul service de garde est indemnisé par période de 24 heures.
 6 Les indemnités pour service de garde sont soumises à cotisation aux assurances AVS/AI/APG/AC.
 7 Les articles 14ss de l’ordonnance fédérale 1 du 10 mai 2000 relative à la loi sur le travail (OLT 1) [RS
@@ -1755,6 +1754,7 @@ indemnités sont versées directement par l’Office du personnel.
 Art. 122
 Remboursement de frais
 Les requêtes d’avance ou de remboursement des frais de justice et d’avocat conformément à l’article 51
+
 LPers doivent être adressées à la Direction compétente ou à la Chancellerie d’Etat. Après avoir requis
 l’avis de l’Office du personnel, celle-ci statue sur la requête et le cas échéant, verse les prestations.
 5.7 Indemnité de départ
@@ -1812,7 +1812,6 @@ excéder douze heures. [Teneur du 13. 9. 2006]
 
 non rémunérée d’au moins 30 minutes. Les agents ou agentes dont la durée du travail quotidien excède
 dix heures peuvent prendre une pause non rémunérée supplémentaire d’au moins 30 minutes.
-
 5 Les horaires de travail liés au travail en équipe ou à un engagement spécial sont réservés.
 
 Art. 126
@@ -1876,12 +1875,12 @@ du canton.
 service ou pour cause de maladie ou d’accident, compenser les heures en plus avant d’entrer en fonction
 dans une autre unité administrative ou avant la cessation de ses rapports de travail [Teneur du 28. 11.
 2007].
-
 3 En cas de solde négatif au moment de l’entrée en fonction dans une autre unité administrative ou de la
 
 cessation des rapports de travail, le dernier traitement est réduit. Le montant versé en trop est remboursé
 sur la base du traitement mensuel brut additionné de la part au 13e mois de traitement et des allocations
 éventuelles. [Teneur du 28. 11. 2007]
+
 Art. 129b [Introduit le 13. 9. 2006]
 Indemnisation exceptionnelle des soldes de vacances et soldes horaires par une prestation financière
 1 Les soldes de vacances et autres soldes horaires peuvent être exceptionnellement indemnisés par une
@@ -1932,12 +1931,12 @@ Conditions
 1 L’autorité d'engagement [Teneur du 15. 10. 2008] décide si une fonction ou une charge de travail peut
 
 faire l’objet d’un partage de poste.
-
 2 Cette décision se fonde sur les critères suivants: type de fonction en termes de processus et de
 
 contenus de travail, besoins en flux d’informations entre les personnes impliquées, possibilité d’assumer
 ensemble les responsabilités et les compétences, aptitude des postulants et postulantes.
 Art. 142
+
 Rapports de travail indépendants
 1 Des rapports de travail indépendants sont établis avec les personnes qui se partagent un poste. Au plan
 
@@ -2006,7 +2005,6 @@ La durée des vacances ne peut en aucun cas être réduite de plus de la moitié
 
 vacances conformément à l'alinéa 1 est uniquement déterminée en fonction d'une durée de l’interruption
 du travail excédant un mois.
-
 3 Le congé payé de maternité n'est pas pris en compte pour la réduction des vacances.
 4 L’agent ou l’agente qui prend un congé non payé n’a pas droit à des vacances pendant la durée de
 
@@ -2070,7 +2068,6 @@ Principe
 
 lundi de Pâques, le jeudi de l’Ascension, le lundi de Pentecôte, le 1er août, Noël et le 26 décembre. Les
 après-midi des 24 et 31 décembre sont chômés.
-
 2 Le Conseil-exécutif peut déclarer chômés certains jours ouvrés. Il peut en imposer la compensation.
 3 La veille de Vendredi saint et du jeudi de l'Ascension, la durée de travail obligatoire est réduite d'une
 
@@ -2078,6 +2075,7 @@ heure. Il en va de même pour la veille du 1er août lorsqu'elle ne tombe pas un
 4 Une demi-journée de congé est accordée aux agents et agentes qui prennent part à la manifestation du
 
 1er mai.
+
 5 Si le Vendredi saint, le lundi de Pâques, le jeudi de l’Ascension ou le lundi de Pentecôte tombent
 
 pendant une période de service militaire, service civil ou service dans la protection civile, congés payés ou
@@ -2220,6 +2218,7 @@ administratives, dans le cadre des systèmes d’enregistrement du temps de trav
 2 Il est ouvert aux agents et agentes qui sont engagés pour une durée indéterminée conformément à la loi
 
 sur le personnel et qui perçoivent un traitement mensuel. Leur CET leur permet de bénéficier de congés
+
 payés sous l’une des formes prévues à l’article 160c.
 Art. 160b [Introduit le 13. 9. 2006]
 Alimentation du CET
@@ -2279,10 +2278,10 @@ destinés à la préparation et à la conduite de l’entretien d’évaluation.
 
 spécifiques de certains domaines ou fonctions, en respectant les consignes fixées aux articles 161, 163 et
 164.
-
 3 Elles informent l’Office du personnel des adaptations auxquelles elles ont procédé.
 
 Art. 163
+
 Evaluation des performances et du comportement
 1 L’évaluation des performances et du comportement se fonde en particulier sur les objectifs convenus et
 
@@ -2349,11 +2348,11 @@ Art. 167 [Teneur du 18. 8. 2010]
 Principe
 Le perfectionnement des agents et agentes est encouragé et soutenu selon l'intérêt du service.
 Art. 168
-
 Limitation ou exclusion du champ d’application
 1 Pour le personnel travaillant à temps partiel, les prestations sont déterminées de manière appropriée en
 
 fonction du degré d’occupation.
+
 2 Les agents et agentes [Teneur du 15. 10. 2008] dont les rapports de travail sont limités à moins d’un an
 
 ne bénéficient en règle générale d’aucune prestation.
@@ -2479,7 +2478,6 @@ le traitement net, y compris les éventuelles allocations pour enfant et allocat
 l’AVS/AI/APG/AC et des primes de l’assurance-accidents. Aucune autre déduction, notamment pour la
 caisse de pension, n’est prise en compte.
 Art. 180
-
 Etendue de l’obligation de rembourser
 Le montant à rembourser en vertu de l’article 179 est le suivant: [Teneur du 15. 10. 2008]
 a
@@ -2543,7 +2541,6 @@ unique. [Teneur du 15. 10. 2008]
 apprenties. [Ancien alinéa 2]
 Art. 186
 Base de calcul
-
 1 Le traitement soumis à l’AVS est déterminant pour calculer le montant de la prime de l’assurance-
 
 accidents non professionnels incombant au personnel, au maximum cependant le salaire maximal LAA.
@@ -2602,6 +2599,7 @@ procès-verbaux d’évaluation établis par l’Intendance des impôts et d’u
 valeur des logements de service, frais accessoires non compris, n’excédera pas en règle générale 25 pour
 cent du traitement mensuel brut de leur occupant ou occupante, sur la base d’un degré d’occupation
 complet. [Teneur du 15. 10. 2008]
+
 2 La valeur du logement de service est déduite du traitement.
 
 Art. 194
@@ -2731,11 +2729,11 @@ Etendue du congé payé [Teneur du 18. 8. 2010]
 
 publique en tenant compte des conditions concrètes du cas d'espèce et des exigences de ladite charge,
 sans toutefois excéder 15 jours de travail par année civile.
-
 2 Il ou elle peut refuser l'octroi du congé si les besoins du service l'exigent et pour autant que la personne
 
 concernée ne soit pas contrainte d'assumer cette charge.
 Art. 202
+
 Réglementation spéciale
 1 Le Conseil-exécutif fixe une réglementation spéciale sous forme de contrat de droit public pour chaque
 
@@ -2808,11 +2806,11 @@ l’exercice d’une activité annexe soumis à autorisation.
 2 Elle peut délivrer des autorisations générales d'exercer certaines activités annexes.
 
 Art. 206
-
 Utilisation de l’infrastructure
 1 L'utilisation d'équipements ou la mise à contribution de personnel du canton pour l'exercice d'une activité
 
 annexe autorisée doit être compensée par une indemnité couvrant les coûts.
+
 2 Les chefs et cheffes d’office établissent périodiquement le décompte des indemnités qui doivent être
 
 versées conformément à l'alinéa 1 et en assurent l’encaissement.
@@ -2957,9 +2955,9 @@ du traitement annuel. [Teneur du 2. 11. 2005]
 Art. 215
 Maternité
 Les agentes ayant donné naissance à un enfant le 13 mai 2005 ou plus tard ont droit à un congé de
-
 maternité de 16 semaines quel que soit leur nombre d’années de service.
 Art. 216
+
 Allocation d'entretien
 Un délai de six mois à compter de l'entrée en vigueur de la présente ordonnance est appliqué pour
 l'exécution du versement de l'allocation d'entretien selon l'article 86, alinéa 2 LPers [RSB 153.01]
@@ -3066,10 +3064,10 @@ CT Intitulé du poste
 29 Recteur/trice de la Haute Ecole Pédagogique (HEP)
 29 Directeur administratif/directrice administrative de l'Université
 29 Vice-directeur de clinique I
-
 29 Chef(fe) de l'Office de l'économie bernoise
 29 Chef(fe) de l'Office de la privation de liberté et des mesures d'encadrement
 29 Chef(fe) de l'Office des immeubles et des constructions
+
 29 Chef(fe) de l'Office du médecin cantonal
 29 Chef(fe) de l'Office du personnel
 29 Chef(fe) de l'Intendance des impôts
@@ -3092,7 +3090,7 @@ CT Intitulé du poste
 28 Chef(fe) de l'Office de l'agriculture et de la nature
 28 Chef(fe) de l'Office de la population et des migrations
 28 Chef(fe) de l'Office des transports publics
-28 Chef(fe) de l'Office des assurances sociales et de la surveillance des fondations
+28 Chef(fe) de l'Office des assurances sociales [Teneur du 26. 10. 2011]
 28 Chef(fe) de l'Office des forêts
 28 Chef(fe) de l'Administration des finances
 28 Chef(fe) de l'Office des mineurs du canton de Berne
@@ -3108,11 +3106,11 @@ CT Intitulé du poste
 28 Juge à titre principal de la Commission des recours en matière fiscale
 28 Procureur(e)
 28 Chef(fe) d'état major de la Direction de la magistrature
-
 28 Préfet(e)
 27 Chef(fe) de division de clinique
 27 Chef(fe) de projet Il
 27 Chef(fe) de section Ia
+
 27 Chef(fe) de section Ia Police
 27 Directeur/trice académique de l'Université
 27 Responsable de département HESB
@@ -3150,12 +3148,12 @@ CT Intitulé du poste
 25 Chef(fe) de projet de construction l
 25 Chef(fe) de section II
 25 Chef(fe) de section II Police
-
 25 Directeur/trice d'établissement III
 25 Enseignant(e) I
 25 Responsable de secteur spécialisé d'un Inforama I
 25 Inspecteur/trice de la pêche
 25 Inspecteur/trice de la chasse
+
 25 Psychologue-chef(fe) Ia
 25 Médecin hospitalier principal(e) ou spécialisé(e)
 25 Inspecteur/trice de la protection de la nature
@@ -3192,13 +3190,13 @@ CT Intitulé du poste
 23 Architecte I/Ingénieur(e) I
 23 Responsable de secteur d'établissement I
 23 Responsable de secteur de la pêche I
-
 23 Responsable de secteur de l'économie forestière
 23 Responsable de secteur de la chasse
 23 Responsable de secteur de la protection de la nature I
 23 Préposé(e) aux poursuites et faillites I
 23 Responsable de secteur spécialisé d'un Inforama III
 23 Greffier/greffière
+
 23 Psychologue-chef(fe) II
 23 Educateur/trice spécialisé(e) en chef I
 23 Directeur/trice des soins infirmiers II
@@ -3235,13 +3233,13 @@ CT Intitulé du poste
 22 Inspecteur/trice des routes
 22 Administrateur/trice d'école I
 22 Collaborateur/trice scientifique II
-
 22 Chef(fe) des finances lV
 22 Responsable du controlling l
 22 Chef(fe) du service du personnel l
 22 Spécialiste des ressources humaines l
 22 Informaticien(ne) II
 22 Enseignant(e) IV
+
 22 Réviseur/réviseuse de Direction/de secteur spécialisé l
 22 Enseignant(e)/Conseiller/ère dans un Inforama l
 21 Chef(fe) de section VI
@@ -3277,7 +3275,6 @@ CT Intitulé du poste
 20 Médecin-assistant(e) II
 20 Chef(fe) de l'administration, Police
 20 Chef(fe) de service Formation et perfectionnement, Police
-
 20 Chef(fe) de service I
 20 Chef(fe) de service I d'établissement
 20 Chef(fe) de service II de la Police de sûreté
@@ -3285,6 +3282,7 @@ CT Intitulé du poste
 20 Chef(fe) de service de la Centrale d'engagement régionale, Police
 20 Chef(fe) de service de la Brigade des accidents, Police
 20 Psychologue diplômé(e) I
+
 20 Expert(e) fiscal(e) spécialisé(e) II
 20 Auxiliaire ecclésiastique I
 20 Collaborateur/trice spécialisé(e) supérieur(e) I
@@ -3320,13 +3318,13 @@ CT Intitulé du poste
 19 Psychologue IV
 19 Réviseur(euse) II
 19 Assistant(e) social(e) I
-
 19 Educateur/trice spécialisé(e) I
 19 Inspecteur/trice des routes suppléant(e) I
 19 Suppléant(e) de l'infirmier/ère chef(fe) de service
 19 Inspecteur/trice technique I
 19 Terminologue-traducteur/trice
 19 Traducteur/trice-terminologue II
+
 19 Administrateur/trice d'école III
 19 Collaborateur/trice scientifique V HESB
 19 Chef(fe) de la comptabilité ll
@@ -3363,13 +3361,13 @@ CT Intitulé du poste
 18 Assistant(e) social(e) II
 18 Educateur/trice spécialisé(e) II
 18 Infirmier/ère chef(fe) d'unité de soins
-
 18 Inspecteur/trice des routes suppléant(e) II
 18 Chef(fe) d'atelier I
 18 Spécialiste des finances et de la comptabilité lll
 18 Spécialiste du personnel l
 18 Informaticien(ne) VI
 18 Expert(e) de la circulation l
+
 18 Médecin-assistant(e) lV
 18 Officier/officière de l'état civil I
 18 Enseignant(e)/Conseiller/ère dans un Inforama V
@@ -3406,13 +3404,13 @@ d'opération, etc.
 17 Thérapeute par le sport
 17 Inspecteur/trice des routes suppléant(e) III
 17 Suppléant(e) de l'infirmier/ère chef(fe) d'unité de soins
-
 17 Technicien(ne) I
 17 Inspecteur/trice technique II
 17 Chef(fe) d'atelier II
 17 Garde-faune I
 17 Comptable l
 17 Spécialiste du personnel ll
+
 17 Informaticien(ne) VII
 17 Expert(e) de la circulation ll
 17 Enseignant(e)/Conseiller/ère dans un Inforama Vl
@@ -3449,12 +3447,12 @@ d'opération, etc.
 16 Informaticien(ne) VIII
 16 Expert(e) de la circulation lll
 16 Officier/officière de l'état civil II
-
 16 Enseignant(e)/Conseiller/ère dans un Inforama Vll
 15 Assistant(e) social(e) dans un établissement pénitentiaire I
 15 Infirmier/ère DN II
 15 Infirmier/ère diplômé(e) ayant 3 années de formation SIG, Psy, HMP
 15 Diététicien(ne)
+
 15 Forestier/ère-bûcheron(ne) en chef
 15 Chef(fe) d'équipe I
 15 Directeur/trice de crèche I
@@ -3492,12 +3490,12 @@ d'opération, etc.
 14 Directeur/trice de crèche II
 14 Chef(fe) de cuisine IV
 14 Laborantin(e) I
-
 14 Gardien(ne) d'animaux en chef
 14 Sous-chef(fe) d'hôtellerie IV
 14 Collaborateur/trice III avec fonctions spéciales, Police
 14 Infirmier/ère-assistant(e) CC CRS I
 14 Assistant(e) en radiologie I
+
 14 Collaborateur/trice spécialisé(e) Ic
 14 Agent(e) de taxation II
 14 Responsable de secrétariat II
@@ -3534,13 +3532,13 @@ d'opération, etc.
 13 Collaborateur/trice de comptabilité lI
 13 Assistant(e) du personnel lll
 13 Officier/officière de l'état civil III
-
 12 Collaborateur/trice qualifié(e) d'hôtellerie II
 12 Ouvrier/ère qualifié(e) I
 12 Chef(fe) de conciergerie III
 12 Assistant(e) auxiliaire
 12 Assistant/assistante auxiliaire HESB
 12 Thérapeute auxiliaire
+
 12 Laborantin(e) III
 12 Ouvrier/ère agricole qualifié(e) I
 12 Télé-opérateur/trice en chef I
@@ -3577,7 +3575,6 @@ d'opération, etc.
 10 Surveillant(e) III
 10 Collaborateur/trice spécialisé(e) IIb
 10 Secrétaire III
-
 10 Collaborateur/trice technique spécialisé(e) V
 10 Gardien(ne) d'animaux I
 10 Assistant(e) dentaire II
@@ -3754,12 +3751,14 @@ Collaborateur/trice du service de nettoyage
 Employé(e) de bureau III
 
 Annexe II
+
 Traitement de départ fixé conformément à l'article 38: [Teneur du 18. 8. 2010]
 L'accord de l'Office du personnel est nécessaire pour fixer la composante individuelle du traitement
 lorsque les échelons octroyés par les Directions, la Chancellerie d'Etat ou les unités administratives par
 elles habilitées s'écartent des plages de valeurs suivantes:
 
 Annexe IV [Introduite le 28. 11. 2007]
+
 Traitement de départ fixé conformément à l'article 38, alinéa 6: [Teneur du 18. 8. 2010]
 L'accord de l'Office du personnel est nécessaire pour fixer la composante individuelle du traitement du
 personnel de nettoyage avec progression du traitement au sens de l'article 49 lorsque les échelons
@@ -3785,10 +3784,10 @@ ROB 06–100; en vigueur dès le 1. 1. 2007
 1. Les soldes de vacances dépassant 25 jours et les soldes d'heures supplémentaires des agents
 et des agentes doivent tous être résorbés dans les trois ans par le biais d'une rémunération ou
 d'une compensation, ou transférés sur le compte épargne-temps.
+
 2. Ces soldes sont représentés individuellement au 31 décembre 2006.
 3. Les personnes concernées ont jusqu'au 31 mars 2007 pour communiquer définitivement à leur
 unité administrative la solution (ch. 1) qu'elles ont choisie pour résorber leur solde.
-
 4. Les chefs et les cheffes d'office déterminent en dernier ressort, en tenant raisonnablement
 compte des besoins personnels du collaborateur ou de la collaboratrice et de l'intérêt du service,
 la façon dont le solde doit être résorbé.
@@ -3829,3 +3828,9 @@ ROB 10–65; en vigueur dès le 1. 1. 2011
 23.3.2011 O
 ROB 11–33 (II.); O sur l'organisation et les tâches de la Chancellerie d'Etat (O d'organisation CHA, OO
 CHA); en vigueur dès le 1. 6. 2011
+19.10.2011 O
+ROB 11–114 (art. 12); O sur les rapports de travail des titulaires de poste d'ecclésiastique ou
+d'ecclésiastique auxiliaire (OREA); en vigueur dès le 1. 1. 2012
+26.10.2011 O
+ROB 11–129; O sur l'adaptation d'ordonnances à la réforme structurelle de la prévoyance professionnelle;
+en vigueur dès le 1. 1. 2012

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.1"
 title: "Personalverordnung"
 lang: "de"
-version: "2011-06-01"
-source: "https://www.lexfind.ch/tolv/125874/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/125883/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22521"
 format: "pdf"
 ---
@@ -331,31 +331,29 @@ jede Partei jederzeit das Arbeitsverhältnis fristlos auflösen.
 die Berner Fachhochschule und die Pädagogische Hochschule sind von der Mitteilungspflicht befreit.
 Art. 19 – 21
 ... [Aufgehoben am 15. 10. 2008]
-3.3 Arbeitsverhältnis der hauptamtlichen Behördenmitglieder und der Geistlichen
+3.3 Arbeitsverhältnis der hauptamtlichen Behördenmitglieder [Fassung vom 19. 10. 2011]
 Art. 22
 Grundsatz
-1 Das Arbeitsverhältnis der hauptamtlichen Behördenmitglieder und der Geistlichen wird durch Wahl auf
+1 Das Arbeitsverhältnis der hauptamtlichen Behördenmitglieder wird durch Wahl auf eine bestimmte
 
-eine bestimmte Amtsdauer begründet.
+Amtsdauer begründet. [Fassung vom 19. 10. 2011]
 2 Erfolgt die Wahl während der Amtsdauer, so gilt sie bis zu deren Ablauf.
 
 Art. 23
 Wahlorgane
-Wahlorgane sind das Volk oder der Grosse Rat [Fassung vom 18. 8. 2010] . Die Wahlorgane der
-Geistlichen werden durch die besondere Gesetzgebung bestimmt.
+Wahlorgane sind das Volk oder der Grosse Rat. [Fassung vom 19. 10. 2011]
 Art. 24
 Beendigung
 1 Das Arbeitsverhältnis endet mit Ablauf der Amtsdauer. Vorbehalten bleibt die Wiederwahl.
-2 Hauptamtliche Behördenmitglieder und Geistliche, die während der Amtsdauer zurücktreten wollen,
+2 Hauptamtliche Behördenmitglieder, die während der Amtsdauer zurücktreten wollen, haben mindestens
 
-haben mindestens drei Monate vor dem gewünschten Austrittstermin bei der Aufsichtsbehörde den
-Rücktritt einzureichen. Sie entscheidet über dessen Annahme.
+drei Monate vor dem gewünschten Austrittstermin bei der Aufsichtsbehörde den Rücktritt einzureichen. Sie
+entscheidet über dessen Annahme. [Fassung vom 19. 10. 2011]
 3 Der Rücktritt ist nur auf Ende eines Monats zulässig.
 
 3.4 Änderung des Arbeitsverhältnisses bei gleich bleibenden Anforderungen (Versetzung)
 Art. 25
 Grundsatz
-
 1 Die Versetzung von Mitarbeiterinnen und Mitarbeitern erfolgt durch Zuweisung von anderer Arbeit mit
 
 grundlegender Änderung der Stellenbeschreibung, des Arbeitsorts oder der organisatorischen Einordnung.
@@ -3036,7 +3034,8 @@ GK Stellenbezeichnung
 28 Vorsteher(in) Amt für Landwirtschaft und Natur
 28 Vorsteher(in) Amt für Migration und Personenstand
 28 Vorsteher(in) Amt für öffentlichen Verkehr
-28 Vorsteher(in) Amt für Sozialversicherung und Stiftungsaufsicht
+28 Vorsteher(in) Amt für Sozialversicherungen [Fassung vom 26. 10. 2011]
+28 Vorsteher(in) Amt für Wald
 28 Vorsteher(in) Finanzverwaltung
 28 Vorsteher(in) Kantonales Jugendamt
 28 Vorsteher(in) Kantonales Laboratorium
@@ -3056,8 +3055,8 @@ GK Stellenbezeichnung
 27 Generalsekretär(in) Ober-/Verwaltungsgericht
 27 Generalsekretär(in) Staatskanzlei
 27 Institutsleiter(in) I PH
-27 Leiter(in) Recht Direktion I
 
+27 Leiter(in) Recht Direktion I
 27 Leiter(in) Ressourcen Direktion II
 27 Projektleiter(in) lI
 27 Ratssekretär(in)
@@ -3099,8 +3098,8 @@ GK Stellenbezeichnung
 25 Oberarzt, -ärztin I
 25 Projektleiter(in) lV
 25 Vorsteher(in) regionales Betreibungs- und Konkursamt I
-25 Vorsteher(in) Schulheim
 
+25 Vorsteher(in) Schulheim
 24 Abteilungsvorsteher(in) III
 24 Abteilungsvorsteher(in) III Information Polizei
 24 Bau-Projektmanager(in) ll
@@ -3142,8 +3141,8 @@ GK Stellenbezeichnung
 23 Leitende(r) Psychologe, Psychologin II
 23 Leitende(r) Sozialpädagoge, -pädagogin I
 23 Leiter(in) Pflegedienst II
-23 Leiter(in) Verkehrsprüfzentrum lI
 
+23 Leiter(in) Verkehrsprüfzentrum lI
 23 Oberförster(in)
 23 Pfarrer(in)
 23 Praxislehrkraft mit erweitertem Auftrag I PH
@@ -3185,8 +3184,8 @@ GK Stellenbezeichnung
 21 Assistenzarzt, -ärztin I
 21 Bereichsleiter III Anstalt
 21 Betreibungs- und Konkursbeamte, -beamtin III
-21 Controller(in) II
 
+21 Controller(in) II
 21 Dienstchef(in) I Fahndung Polizei
 21 Dienstchef(in) I Stationierte / Mobile Polizei
 21 Dienstchef(in) Ia
@@ -3227,8 +3226,8 @@ GK Stellenbezeichnung
 20 HR-Fachspezialist(in) lII
 20 Informatiker(in) lV
 20 Lehrer(in) / Berater(in) Inforama lII
-20 Leiter(in) Rechnungswesen l
 
+20 Leiter(in) Rechnungswesen l
 20 Leitende(r) Sozialpädagoge, -pädagogin II
 20 Leiter(in) geschützte Werkstätten I
 20 Oberschwester, -pfleger
@@ -3270,8 +3269,8 @@ GK Stellenbezeichnung
 19 Übersetzer(in)-Terminologe / -Terminologin II
 19 Verwalter(in) Schule III
 19 Wissenschaftliche(r) Mitarbeiter(in) BFH V
-18 Assistent(in) I BFH
 
+18 Assistent(in) I BFH
 18 Assistent(in) III
 18 Assistenzarzt, -ärztin IV
 18 Betriebsleiter(in) Landwirtschaft I
@@ -3313,14 +3312,14 @@ GK Stellenbezeichnung
 17 Betriebsleiter(in) Landwirtschaft II
 17 Buchhalter(in) l
 17 Dienstchef(in) IV
-17 Dienstchef(in) V Polizei
 
+17 Dienstchef(in) V Polizei
 17 Dienstchef(in) V Stationierte / Mobile Polizei
 17 Dipl. Gesundheitsschwester, -pfleger DN II
 17 Dipl. Krankenschwester, -pfleger mit Zusatzausbildung IKP; IPS, OP etc.
 17 Dipl. Schwester, Pfleger mit Höfa I mit Lehrauftrag
 17 Diplompsychologe, -psychologin IV
-17 Ergotherapeut(in) IErgotherapeut(in) I
+17 Ergotherapeut(in) I
 17 Fischereiaufseher(in) I
 17 Förster(in) II
 17 Gruppenchef(in) Polizei mit besonderen Aufgaben
@@ -3355,8 +3354,8 @@ GK Stellenbezeichnung
 16 Betreuer(in) Gruppenleiter(in)
 16 Bibliotheksleiter(in) I
 16 Buchhalter(in) II
-16 Chefpräparator(in)
 
+16 Chefpräparator(in)
 16 Dienstchef(in) V
 16 Dipl. Krankenschwester, -pfleger DN II, Gruppenleiter(in)
 16 Ergotherapeut(in) II
@@ -3397,8 +3396,8 @@ GK Stellenbezeichnung
 15 Informatiker(in) IX
 15 Krippenleiter(in) I
 15 Küchenchef(in) III
-15 Laborant(in) Ia
 
+15 Laborant(in) Ia
 15 Leitende(r) Zahntechniker(in)
 15 Leiter(in) Schulsekretariat
 15 Meister(in) II
@@ -3440,8 +3439,8 @@ GK Stellenbezeichnung
 14 Sachbearbeiter(in) Taxation II
 14 Sekretariatsleiter(in) II
 14 Spezialhandwerker(in) I
-14 Spezialhandwerker(in) Strassenunterhalt I
 
+14 Spezialhandwerker(in) Strassenunterhalt I
 14 Techniker(in) II
 14 Verkehrsexperte, -expertin V
 14 Werkführer(in) Landwirtschaft II
@@ -3483,8 +3482,8 @@ GK Stellenbezeichnung
 12 Medizinische(r) Praxisassistent(in) I
 12 Mitarbeiter(in) Sicherheitsdienst II
 12 Miterzieher(in) II
-12 Sachbearbeiter(in) Ie
 
+12 Sachbearbeiter(in) Ie
 12 Sachbearbeiter(in) Schulsekretariat
 12 Sachbearbeiter(in) Taxation III
 12 Sekretär(in) I
@@ -4268,6 +4267,7 @@ bis 20
 40
 
 Anhang V
+
 18.5.2005 V
 BAG 05–42, in Kraft am 1. 7. 2005
 Änderungen
@@ -4316,10 +4316,15 @@ ohne Weiteres von der Bewertungskommission weiter bearbeitet.
 Kraft am 1. 1. 2009
 8.4.2009 V
 über die Berufsbildung, die Weiterbildung und die Berufsberatung, BAG 09–46 (II.), in Kraft am 1. 7. 2009
-
 12.5.2010 V
 über die Organisation und die Aufgaben der Staatskanzlei, BAG 10–41 (II.), in Kraft am 1. 8. 2010
+
 18.8.2010 V
 BAG 10–65, in Kraft am 1. 1. 2011
 23.3.2011 V
 über die Organisation und die Aufgaben der Staatskanzlei, BAG 11–33 (II.), in Kraft am 1. 6. 2011
+19.10.2011 V
+über das Arbeitsverhältnis der Inhaberinnen und Inhaber von Pfarr- und Hilfspfarrstellen, BAG 11–114 (Art.
+12), in Kraft am 1. 1. 2012
+26.10.2011 V
+BAG 11–129, in Kraft am 1. 1. 2012
