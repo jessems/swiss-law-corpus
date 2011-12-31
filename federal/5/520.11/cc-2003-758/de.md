@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/758"
 title: "Verordnung vom 5. Dezember 2003 über den Zivilschutz (Zivilschutzverordnung, ZSV)"
 short: "ZSV"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/758/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-758-20100101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/758/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-758-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ Verordnung
 520.11
 
 (Zivilschutzverordnung, ZSV)
-vom 5. Dezember 2003 (Stand am 1. Januar 2010)
+vom 5. Dezember 2003 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 75 Absatz 1 des Bundesgesetzes vom 4. Oktober 20021
-über den Bevölkerungsschutz und den Zivilschutz (Gesetz, BZG),
+gestützt auf Artikel 75 Absatz 1 des Bevölkerungs- und Zivilschutzgesetzes
+vom 4. Oktober 20021 (BZG),2
 verordnet:
 
 1. Kapitel: Schutzdienstpflicht
@@ -35,7 +35,7 @@ Freiwillige Übernahme des Schutzdienstes
 zuständigen Stelle des Kantons ein schriftliches Gesuch ein.
 2 Personen, deren Gesuch für die Übernahme des freiwilligen Schutzdienstes ange-
 
-nommen worden ist, sind nach der Verordnung vom 10. April 20022 über die Rekrutierung stellungspflichtig. Ausgenommen sind Personen, welche bereits an einer
+nommen worden ist, sind nach der Verordnung vom 10. April 20023 über die Rekrutierung stellungspflichtig. Ausgenommen sind Personen, welche bereits an einer
 Rekrutierung teilgenommen haben.
 3 Die freiwillige Übernahme des Schutzdienstes gilt nur im Kanton, der über die
 
@@ -64,6 +64,9 @@ AS 2003 5147
 1
 SR 520.1
 2
+Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+3
 SR 511.11
 
 1
@@ -80,65 +83,86 @@ Stelle des Kantons einzureichen. Dem Gesuch ist das Einverständnis des Schutzdi
 3 Wer von den Partnerorganisationen nicht mehr benötigt wird, wird wieder in den
 
 Zivilschutz eingeteilt.
-Art. 3
+Art. 34
 
 Ausschluss
 (Art. 21 BZG)
 
-1 Von der Schutzdienstleistung wird ausgeschlossen, wer sich weigert, Schutzdienst
+1 Von der Schutzdienstleistung wird ausgeschlossen, wer wegen eines Verbrechens
 
-zu leisten oder übertragene Aufgaben zu übernehmen und deswegen zu unbedingten
-Freiheitsstrafen von insgesamt mindestens 30 Tagen verurteilt worden ist.
-2 Von der Schutzdienstleistung wird ferner ausgeschlossen, wer von einem Straf-
+verurteilt worden ist.
+2 Von der Schutzdienstleistung kann ausgeschlossen werden, wer für den Zivilschutz
 
-gericht wegen Verbrechen oder Vergehen verurteilt worden ist und dadurch für den
-Zivilschutz untragbar wird.
-3 Bei einwandfreier Lebensführung kann die ausgeschlossene Person auf Gesuch hin
-
-frühestens vier Jahre nach der Strafverbüssung wieder zur Schutzdienstleistung
-zugelassen werden, bei bedingtem Strafvollzug frühestens nach der Probezeit. Die
-für den Zivilschutz zuständige Stelle des Kantons kann für die Wiederzulassung
-polizeiliche Führungsberichte über die betroffene Person einholen.
-
-2. Abschnitt: Rechte und Pflichten
-Art. 4
-
-Sold
-(Art. 22 BZG)
-
-1 Anspruch auf Sold besteht für:
-
+untragbar wird, weil er oder sie:
 a.
 
-Schutzdienstleistungen nach einem Aufgebot nach Artikel 27 des Gesetzes;
+wegen eines Vergehens verurteilt worden ist;
 
 b.
 
-Schutzdienstleistungen nach den Artikeln 33–37 des Gesetzes;
+sich weigert, Schutzdienst zu leisten oder übertragene Aufgaben zu übernehmen und deswegen zu Freiheitsstrafen von insgesamt mindestens 30 Tagen,
+zu Geldstrafen von insgesamt mindestens 30 Tagessätzen oder zu gemeinnütziger Arbeit von insgesamt mindestens 120 Stunden verurteilt worden ist.
+
+3 Bei einwandfreier Lebensführung kann die ausgeschlossene Person auf Gesuch hin
+
+frühestens vier Jahre nach dem Vollzug der Strafe wieder zur Schutzdienstleistung
+zugelassen werden, bei teilbedingtem oder bedingtem Vollzug frühestens nach der
+Probezeit. Die für den Zivilschutz zuständige Stelle des Kantons kann für die Wiederzulassung polizeiliche Führungsberichte über die betroffene Person einholen.
+
+2. Abschnitt: Sold5
+(Art. 22 BZG)
+
+Art. 4
+
+…6
+
+1 Anspruch auf Sold besteht für:
+
+a.7 Schutzdienstleistungen nach einem Aufgebot nach den Artikeln 27 und 27a
+BZG;
+
+4
+5
+6
+7
+
+2
+
+Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+Aufgehoben durch Ziff. I der V vom 30. Nov. 2011, mit Wirkung seit 1. Jan. 2012
+(AS 2011 5903).
+Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+
+Zivilschutzverordnung
+
+b.
+
+Schutzdienstleistungen nach den Artikeln 33–37 BZG8;
 
 c.
 
-die Ausbildung nach Artikel 39 Absatz 2 des Gesetzes.
+die Ausbildung nach Artikel 39 Absatz 2 BZG.
+
+520.11
 
 2 Die Soldansätze richten sich nach den Graden; sie bewegen sich im Rahmen der
 
-Soldansätze der Armee. Das Departement legt die Funktionen, die Grade und die
-Soldansätze fest.
+Soldansätze der Armee. Das Departement für Verteidigung, Bevölkerungsschutz
+und Sport (Departement) legt die Funktionen, die Grade und die Soldansätze fest.9
 3 Anspruch auf Sold für einen Diensttag besteht, wenn mindestens acht Stunden
 
 Dienst geleistet werden. Vorzeitig aus dem Dienst Entlassene sind bis und mit dem
 Tag ihrer Entlassung soldberechtigt.
-4 Wiederkehrende Dienstleistungen von jeweils mindestens zwei aufeinander fol-
+4 Schutzdienstleistungen,
 
-genden Stunden werden bei der letzten Dienstleistung im Kalenderjahr vergütet; je
-acht Stunden oder ein Rest von mindestens zwei Stunden geben Anrecht auf einen
-Tagessold.
-
-2
-
-Zivilschutzverordnung
-
-520.11
+die aufgrund ein und derselben Bestimmung des BZG
+erbracht werden und die je mindestens zwei Stunden dauern, werden am Ende des
+Kalenderjahres vergütet; je acht Stunden oder ein Rest von mindestens zwei Stunden
+geben Anrecht auf einen Tagessold.10
 
 5 Beurlaubte gemäss Artikel 10 und über das Wochenende Beurlaubte sind sold-
 
@@ -163,10 +187,47 @@ Art. 6
 Erfüllung von Ausbildungsdiensten
 
 Ein Ausbildungsdienst gilt als geleistet, wenn 90 Prozent der im Ausbildungsprogramm festgelegten Ausbildungszeit absolviert worden sind.
+
+8
+9
+10
+
+Ausdruck gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+
+3
+
+520.11
+Art. 6a11
+
+Bevölkerungs- und Zivilschutz
+
+Verschiebung von Ausbildungsdiensten
+(Art. 38 Abs. 4 BZG)
+
+1 Schutzdienstpflichtige können bei der aufbietenden Stelle spätestens zehn Tage vor
+
+dem Einrücken ein schriftliches Gesuch um Verschiebung des Ausbildungsdienstes
+einreichen. Das Gesuch ist zu begründen. Ein Anspruch auf Verschiebung besteht
+nicht.
+2 Die aufbietende Stelle entscheidet über das Gesuch.
+3 Solange das Gesuch nicht bewilligt ist, besteht die Einrückungspflicht weiter.
+
+Art. 6b12
+
+Aufgebot für Einsätze
+(Art. 27 und 27a BZG)
+
+Für Einsätze dürfen nur Schutzdienstpflichtige aufgeboten werden, die mindestens
+die Grundausbildung nach Artikel 33 BZG absolviert haben.
 Art. 7
 
 Einrückungspflicht
-(Art. 27 und 38 BZG)
+(Art. 27, 27a und 38 BZG)13
 
 Bei einem Aufgebot haben die Schutzdienstpflichtigen gemäss den Anordnungen
 der aufbietenden Stelle einzurücken.
@@ -177,23 +238,8 @@ Erkrankungen und Unfälle vor dem Einrücken
 Wer aus gesundheitlichen Gründen nicht einrücken kann, hat die aufbietende Stelle
 unverzüglich zu orientieren und ihr das Dienstbüchlein und ein ärztliches Zeugnis in
 verschlossenem Umschlag zuzustellen.
-Art. 9
-
-Verschiebung von Dienstleistungen
-(Art. 38 Abs. 4 BZG)
-
-1 Schutzdienstpflichtige können bei der aufbietenden Stelle spätestens zehn Tage vor
-
-dem Einrücken ein schriftliches Gesuch um Verschiebung der Dienstleistung einreichen. Das Gesuch ist zu begründen. Ein Anspruch auf Verschiebung besteht nicht.
-2 Die aufbietende Stelle entscheidet über das Gesuch.
-3 Solange das Gesuch nicht bewilligt ist, besteht die Einrückungspflicht weiter.
-
-3
-
-520.11
+Art. 914
 Art. 10
-
-Bevölkerungs- und Zivilschutz
 
 Urlaub
 
@@ -204,7 +250,27 @@ begründen. Ein Anspruch auf Urlaub besteht nicht.
 2 Die aufbietende Stelle entscheidet über das Gesuch.
 3 Über schriftliche Gesuche, die während des Dienstes eingereicht werden, entscheidet der Leiter des Dienstanlasses.
 
-Art. 113
+11
+12
+13
+14
+
+4
+
+Eingefügt durch Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+Eingefügt durch Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+Aufgehoben durch Ziff. I der V vom 30. Nov. 2011, mit Wirkung seit 1. Jan. 2012
+(AS 2011 5903).
+
+Zivilschutzverordnung
+
+Art. 1115
+
+520.11
 
 Dienstleistungen zugunsten des Arbeitgebers
 
@@ -228,78 +294,122 @@ Fachwissen verlangen.
 2 Beim Dienst in der Zivilschutzverwaltung des Bundes trägt dieser sämtliche Kos-
 
 ten.
-Art. 13
+Art. 1316
 
-Datenbearbeitung im PISA
+Datenbekanntgabe
 
-Das Kommando Rekrutierung stellt den für den Zivilschutz zuständigen Stellen der
-Kantone die Rekrutierungsdaten im Personal-Informations-System der Armee
-(PISA) zur Verfügung.
+Das Bundesamt stellt den für den Zivilschutz zuständigen Stellen der Kantone die
+Rekrutierungsdaten des zentralen Zivilschutz-Informationssystems (ZEZIS) zur
+Verfügung.
 
-3. Kapitel: Material
-Art. 14
+2a. Kapitel:17 Ausbildung
+Art. 13a
 
-Beschaffung, Verteilung und Eigentum
-(Art. 43 BZG)
+Grundausbildung eingebürgerter Personen
+(Art. 33 BZG)
 
-1 Für die Beschaffung und den Ersatz von Material gemäss Artikel 43 des Gesetzes
+Personen, die ab dem Jahr, in dem sie 26 Jahre alt werden, eingebürgert werden,
+absolvieren die Grundausbildung spätestens drei Jahre nach der Rekrutierung.
+Art. 13b
 
-für besondere Katastrophen und Notlagen, welche im Verantwortungsbereich des
-Bundes liegen, sowie für den Fall bewaffneter Konflikte, ist das Bundesamt zuständig. Es erlässt dazu Weisungen.
-3
+Aufhebung von Zivilschutz-Ausbildungszentren
+(Art. 42 BZG)
 
-4
+1 Für die Berechnung der zurückzuerstattenden Bundesbeiträge, die an die Erstel-
+
+lung der Gebäude geleistet wurden, werden Abschreibungen an den Gebäuden
+angemessen berücksichtigt.
+2 Bundesbeiträge, die an die Landerwerbskosten geleistet wurden, sind vollumfäng-
+
+lich zurückzuerstatten.
+15
+16
+17
 
 Fassung gemäss Art. 15 der V vom 6. Juni 2008 über Einsätze des Zivilschutzes
-zugunsten der Gemeinschaft, in Kraft seit 1. Juli 2008 (SR 520.14).
+zugunsten der Gemeinschaft, in Kraft seit 1. Juli 2008 (AS 2008 2887).
+Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+Eingefügt durch Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
 
-Zivilschutzverordnung
+5
 
 520.11
 
-2 Die Kantone regeln die Verteilung des vom Bund beschafften Materials an die
+Bevölkerungs- und Zivilschutz
 
-Gemeinden.
-3 Das vom Bundesamt finanzierte und ausgelieferte Material geht in das Eigentum
+3. Kapitel: Material
+Art. 1418
 
-des Empfängers über.
-4 Das Bundesamt kann mit einzelnen oder allen Kantonen Vereinbarungen treffen
+Material im Zuständigkeitsbereich des Bundes
+(Art. 43 BZG)
 
-über das Erbringen von Dienstleistungen, die im Zuständigkeitsbereich der Kantone
-liegen.
-5 Das Bundesamt beschafft und verwaltet das Material gemäss Artikel 43 des Geset-
+1 Das Bundesamt ist für die Beschaffung, die Finanzierung und den Ersatz des
 
-zes, welches für Ausbildungszwecke den Kantonen ausgeliehen wird.
-Art. 15
+Materials nach Artikel 43 BZG zuständig. Es erlässt die nötigen Weisungen.
+2 Die Kantone regeln die Verteilung des Materials an den Zivilschutz.
+3 Das Material geht in das Eigentum des Empfängers über. Dieser stellt sicher, dass
 
-Requisition
+die Sicherheitsvorschriften eingehalten werden.
+4 Das Bundesamt verwaltet das Material nach Absatz 1, das für Ausbildungszwecke
 
-Die Zivilschutzkommandanten koordinieren die Requisitionsbegehren der Partnerorganisationen.
-Art. 16
+den Kantonen ausgeliehen wird.
+5 Standardisiertes Material umfasst:
 
-Instandhaltung und periodische Kontrolle
+a.
 
-1 Die Kantone sichern nach Vorgaben des Bundesamtes die Instandhaltung des vom
+das ABC-Schutzmaterial;
 
-Bund beschafften Materials.
-2 Sie kontrollieren periodisch nach Vorgaben des Bundesamtes die Einsatzbereit-
+b.
 
-schaft und den Unterhalt des vom Bund beschafften Materials.
+das zusätzlich für den Fall eines bewaffneten Konflikts benötigte Material.
+
+Art. 14a19
+
+Material im Zuständigkeitsbereich der Kantone
+(Art. 43a BZG)
+
+Das Bundesamt kann mit einzelnen oder mit allen Kantonen Vereinbarungen treffen
+über das Erbringen von Dienstleistungen betreffend Einsatzmaterial und persönliche
+Ausrüstung der Schutzdienstpflichtigen.
+Art. 15–1620
 
 4. Kapitel: Schutzbauten
 1. Abschnitt: Schutzräume
 Art. 17
 
 Anzahl der Schutzplätze
-(Art. 45 BZG)
+(Art. 46 BZG)21
 
 1 Die Anzahl der zu erstellenden Schutzplätze bei Neubauten beträgt:
 
-a.
+a.22 für Wohnhäuser ab 38 Zimmern: zwei Schutzplätze pro drei Zimmer;
 
-für Wohnungen und Wohnheime: zwei Schutzplätze pro drei Zimmer;
+18
+19
+20
+21
+22
+
+6
+
+Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+Eingefügt durch Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+Aufgehoben durch Ziff. I der V vom 30. Nov. 2011, mit Wirkung seit 1. Jan. 2012
+(AS 2011 5903).
+Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+
+Zivilschutzverordnung
 
 b.
+
+520.11
 
 für Spitäler, Alters- und Pflegeheime: ein Schutzplatz pro Patientenbett.
 
@@ -320,15 +430,16 @@ b.
 
 die Anzahl der Schutzplätze, für welche Ersatzbeiträge geleistet worden
 sind.
-5
 
-520.11
+5 Übersteigen
 
-Bevölkerungs- und Zivilschutz
+die anerkannten Mehrkosten des vorgeschriebenen Schutzraums
+5 Prozent der Gebäudekosten, so ist die Zahl der Schutzplätze entsprechend herabzusetzen. Fällt damit deren Zahl unter 25, so hat der Eigentümer oder die Eigentümerin einen Ersatzbeitrag nach Artikel 46 Absatz 1 BZG zu entrichten.23
 
-5 Übersteigen die anerkannten Mehrkosten des vorgeschriebenen Schutzraums fünf
+6 Die Kantone können anordnen, dass in Gemeinden oder Beurteilungsgebieten mit
 
-Prozent der Gebäudekosten, so ist die Zahl der Schutzplätze entsprechend herabzusetzen. Fällt damit deren Zahl unter fünf, so hat der Hauseigentümer einen Ersatzbeitrag nach Artikel 47 Absatz 2 des Gesetzes zu entrichten.
+weniger als 1000 Einwohnern und Einwohnerinnen auch bei Wohnhäusern mit
+weniger als 38 Zimmern Schutzräume erstellt werden müssen.24
 Art. 18
 
 Ausnahmen
@@ -336,18 +447,8 @@ Ausnahmen
 1 Die
 
 Kantone können festlegen, dass in besonderen Fällen keine Schutzräume
-erstellt werden. Dies gilt insbesondere für:
-a.
-
-Gebäude in besonders stark gefährdeten Gebieten, namentlich in dicht überbauten oder stark brandgefährdeten Gebieten;
-
-b.
-
-Gebäude mit weniger als fünf Schutzplätzen;
-
-c.
-
-Häuser, die nach dem Minergie-Standard nach Norm SIA gebaut sind.
+erstellt werden. Dies gilt insbesondere für Gebäude in besonders stark gefährdeten
+Gebieten, die beispielsweise dicht überbaut oder stark brandgefährdet sind.25
 
 2 Die Kantone können anordnen, dass in abgelegenen Gebäuden, in denen sich nur
 
@@ -364,59 +465,100 @@ vorgeschriebenen Schutzplätze für einzelne Gebäude zu gemeinsamen Schutzräum
 2 Die gemeinsamen Schutzräume müssen spätestens drei Jahre nach Baubeginn des
 
 ersten betroffenen Bauvorhabens erstellt werden.
-3 Für jedes einzelne Gebäude ist vor dessen Baubeginn eine Sicherheitsleistung im
 
-Umfang des Ersatzbeitrags zu entrichten.
-Art. 20
+23
+24
+25
 
-Zuweisung der Bevölkerung und Steuerung des Schutzraumbaus
-(Art. 47 Abs. 1 BZG)
+Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+Eingefügt durch Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
 
-1 Die Kantone sorgen dafür, dass für jede Einwohnerin und für jeden Einwohner in
-
-unmittelbarer Nähe des Wohnsitzes ein Schutzplatz zur Verfügung steht.
-2 Für die Zuweisung der Bevölkerung und zur Steuerung des Schutzraumbaus legen
-
-sie nach Vorgaben des Bundesamtes Beurteilungsgebiete fest.
-3 Der Schutzplatzbedarf innerhalb eines Beurteilungsgebietes gilt als gedeckt, wenn
-
-darin für die gesamte ständige Wohnbevölkerung Schutzplätze in Schutzräumen
-vorhanden sind, welche den Mindestanforderungen nach Artikel 37 entsprechen. Die
-vorhandenen Schutzplätze nach Artikel 17 Absatz 1 Buchstabe b werden nicht
-angerechnet. Das Bundesamt legt fest, welche weiteren Schutzplätze nicht angerechnet werden.
-
-6
-
-Zivilschutzverordnung
-
-Art. 21
+7
 
 520.11
 
+Bevölkerungs- und Zivilschutz
+
+3 Für jedes einzelne Gebäude ist vor dessen Baubeginn eine Sicherheitsleistung im
+
+Umfang des Ersatzbeitrags zu entrichten.
+Art. 2026
+
+Steuerung des Schutzraumbaus und Zuweisung der Bevölkerung
+(Art. 47 Abs. 1 BZG)
+
+1 Die
+
+Kantone sorgen dafür, dass jedem Einwohner und jeder Einwohnerin ein
+Schutzplatz in der Nähe des Wohnsitzes zur Verfügung steht.
+
+2 Zur Steuerung des Schutzraumbaus und für die Zuweisung der ständigen Wohnbe-
+
+völkerung legen sie nach den Vorgaben des Bundesamtes jeweils ein oder mehrere
+Beurteilungsgebiete fest.
+3 Der Schutzplatzbedarf innerhalb einer Gemeinde oder eines Beurteilungsgebiets
+
+gilt als gedeckt, wenn für die gesamte ständige Wohnbevölkerung Schutzplätze in
+Schutzräumen vorhanden sind, die den Mindestanforderungen nach Artikel 37
+entsprechen. Die Schutzplätze nach Artikel 17 Absatz 1 Buchstabe b werden nicht
+angerechnet.
+Art. 2127
+
 Ersatzbeiträge
-(Art. 47 BZG)
+(Art. 46 BZG)
 
 1 Die Ersatzbeiträge sind vor Baubeginn zu entrichten.
-2 Sie richten sich nach den durchschnittlichen Mehrkosten für Schutzräume, welche
+2 Sie betragen 400 bis maximal 800 Franken pro nicht erstellten Schutzplatz. Die
 
-vom Bund bei den für den Zivilschutz zuständigen Stellen der Kantone periodisch
-ermittelt werden.
-3 Die Kantone veröffentlichen jährlich die Höhe der Ersatzbeiträge.
+Kantone bestimmen die Höhe der Ersatzbeiträge innerhalb dieser Bandbreite. Die
+aktuellen Ersatzbeiträge werden periodisch veröffentlicht.
+3 Wird ein Wohnhaus, ein Heim oder ein Spital veräussert, so geht eine noch nicht
 
+beglichene Ersatzbeitragsschuld auf den Erwerber oder die Erwerberin über.
 Art. 22
 
 Verwendung der Ersatzbeiträge
 (Art. 47 BZG)
 
-1 Die Ersatzbeiträge sind zweckgebunden zu verwenden für:
+1 Die Ersatzbeiträge sind zweckgebunden in nachstehender Reihenfolge zu verwen-
+
+den für:
+
+26
+27
+28
+
+8
 
 a.
 
-die Erstellung, die Ausrüstung, den Betrieb, den Unterhalt und die Werterhaltung von öffentlichen Schutzräumen;
+die Erstellung, die Ausrüstung, den Betrieb, den Unterhalt und die Erneuerung von öffentlichen Schutzräumen;
 
 b.
 
-weitere Massnahmen des Zivilschutzes.
+die Erneuerung von privaten Schutzräumen, sofern die Eigentümer und
+Eigentümerinnen ihren Sorgfaltspflichten in Bezug auf die Schutzräume
+nachgekommen sind;
+
+c.
+
+weitere Massnahmen des Zivilschutzes, insbesondere für periodische
+Schutzraumkontrollen oder die Beschaffung von Zivilschutzmaterial.28
+
+Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+
+Zivilschutzverordnung
+
+520.11
 
 2 Die Kantone führen über die verfügten und verwendeten Ersatzbeiträge eine Kon-
 
@@ -459,13 +601,7 @@ Verfügung rechtskräftig geworden ist.
 3 Ersatzbeitragsforderungen sind in jedem Fall 15 Jahre, nachdem deren Verfügung
 
 rechtskräftig geworden ist, verjährt.
-
-7
-
-520.11
 Art. 25
-
-Bevölkerungs- und Zivilschutz
 
 Projektgenehmigung
 
@@ -473,20 +609,32 @@ Projektgenehmigung
 2 Die Projektgenehmigung für Schutzräume in bundeseigenen Gebäuden sowie für
 
 die Kulturgüterschutzräume obliegt dem Bundesamt.
-Art. 26
+Art. 2629
 
 Ausrüstung der Schutzräume
-(Art. 46 Abs. 1 BZG)
+(Art. 46 BZG)
 
-1 Die Eigentümer und Eigentümerinnen haben unter Vorbehalt von Absatz 3 ihre
-Schutzräume mit dem für einen längeren Schutzraumaufenthalt erforderlichen
-Material auszurüsten.
-2 Die Ausrüstung der seit dem 1. Januar 1987 erstellten Schutzräume muss ab der
+1 Die Eigentümer und Eigentümerinnen von Wohnhäusern haben ihre Schutzräume
 
-Schlusskontrolle vorhanden sein.
-3 Das Departement kann die Ausrüstung der vor dem 1. Januar 1987 erstellten und
+mit dem für einen längeren Schutzraumaufenthalt erforderlichen Material auszurüsten. Schutzräume, die vor dem 1. Januar 1987 erstellt worden sind und den Mindestanforderungen entsprechen, müssen erst auf Anordnung des Departements ausgerüstet werden.
 
-den Mindestanforderungen entsprechenden Schutzräume anordnen.
+29
+
+Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+
+9
+
+520.11
+
+Bevölkerungs- und Zivilschutz
+
+2 Die Eigentümer und Eigentümerinnen von Spitälern, Alters- und Pflegeheimen
+
+haben ihre Schutzräume nach den Vorgaben des Bundesamtes auszurüsten.
+3 Das für einen längeren Schutzraumaufenthalt erforderliche Material ist im Ge-
+
+bäude oder auf dem Areal, in dem sich der Schutzraum befindet, zu lagern.
 Art. 27
 
 Schlusskontrollen bei neuen und erneuerten Schutzräumen und
@@ -518,23 +666,26 @@ Aufhebung
 1 Die Kantone können die Aufhebung von Schutzräumen, die den Mindestanforde-
 
 rungen nicht mehr entsprechen, bewilligen.
-2 Schutzräume, die den Mindestanforderungen entsprechen, können nach Vorgaben
+2 Sie
 
-des Bundesamtes aufgehoben werden, sofern:
-
-8
-
+können die Aufhebung von Schutzräumen, die den Mindestanforderungen
+entsprechen, unter Berücksichtigung der Vorgaben des Bundesamtes bewilligen,
+wenn:
 a.
 
 ein Umbau in bestehenden Gebäuden durch den Schutzraum unverhältnismässig erschwert oder verunmöglicht würde;
 
 b.
 
-der Schutzraum in einem stark gefährdeten Gebiet liegt.
+der Schutzraum in einem stark gefährdeten Gebiet liegt;
 
-Zivilschutzverordnung
+c.
 
-520.11
+ein Schutzplatzüberangebot besteht; oder
+
+d.
+
+die Erneuerung unverhältnismässig hohe Kosten verursachen würde.30
 
 3 Werden
 
@@ -544,6 +695,17 @@ entsprechen, so sind die für deren Bau empfangenen Bundesbeiträge zurückzuers
 4 Das Bundesamt entscheidet über Aufhebungen von Schutzräumen in bundeseige-
 
 nen Gebäuden sowie von Kulturgüterschutzräumen.
+30
+
+10
+
+Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+
+Zivilschutzverordnung
+
+520.11
+
 5 Wird ein Schutzraum ohne Bewilligung aufgehoben, so setzt der Kanton dem
 
 Eigentümer eine angemessene Frist zur Wiederherstellung. Wird die Frist nicht
@@ -551,35 +713,59 @@ genutzt, so ordnet der Kanton auf Kosten des Eigentümers die Wiederherstellung
 des Schutzraumes an.
 
 2. Abschnitt: Schutzanlagen
-Art. 30
+Art. 3031
 
-Art, Grösse, Anzahl und Verwendung von Schutzanlagen
-(Art. 50 BZG)
+Bedarfsplanung sowie Art, Grösse und Verwendung
+der Schutzanlagen
+(Art. 52 BZG)
 
-Das Bundesamt umschreibt in Technischen Weisungen Art, Grösse, Anzahl und
-Verwendung (Belegung durch Partnerorganisationen) der Schutzanlagen.
-Art. 31
+Das Bundesamt legt die Rahmenbedingungen für die kantonale Bedarfsplanung fest
+und erlässt die nötigen Weisungen bezüglich Art, Grösse und Verwendung der
+Schutzanlagen.
+Art. 3132
 
 Geschützte Spitäler und geschützte Sanitätsstellen
 (Art. 53 BZG)
 
-1 Die Kantone haben für mindestens 0,6 Prozent der Bevölkerung Patientenplätze
+1 Die Kantone haben für mindestens 0,6 Prozent der ständigen Wohnbevölkerung
 
-und Behandlungsmöglichkeiten in geschützten Spitälern und in geschützten Sanitätsstellen bereitzustellen.
+Patientenplätze und Behandlungsmöglichkeiten in geschützten Spitälern und in
+geschützten Sanitätsstellen bereitzustellen.
 2 Der Bund kann auf Antrag der Kantone finanzielle Leistungen für geschützte
 
 Spitäler und geschützte Sanitätsstellen bis zu einem Versorgungsgrad von höchstens
-0,8 Prozent der Bevölkerung erbringen.
-3 In begründeten Fällen, namentlich wenn dies auf Grund der verwaltungsmässigen
+0,8 Prozent erbringen.
+3 In begründeten Fällen, namentlich wenn dies aufgrund der verwaltungsmässigen
 
-Gliederung des Kantons oder der topographischen oder logistischen Situation des
-Objekts nötig ist, kann der Bund finanzielle Leistungen auch bei einem Versorgungsgrad von über 0,8 Prozent erbringen.4
+Gliederung des Kantons oder der topografischen oder logistischen Situation des
+Objekts nötig ist, kann der Bund finanzielle Leistungen auch bei einem Versorgungsgrad von über 0,8 Prozent erbringen.
+4 Wird im Rahmen eines Bauprojekts ein geschütztes Spital oder eine geschützte
+
+Sanitätsstelle aufgehoben und fällt dadurch der Deckungsgrad der Patientenplätze
+unter 0,6 Prozent, so ist im Gesuch um Aufhebung der Realersatz aufzuzeigen.
+Dieser hat im Rahmen des Bauprojekts und im Zusammenhang mit der Planung des
+kantonalen koordinierten Sanitätsdienstes zu erfolgen.
 Art. 32
 
 Kombinierte Schutzanlagen für Kantonsregierungen
 
 Für die kombinierten Schutzanlagen für Kantonsregierungen gelten die gleichen
 technischen und finanziellen Bestimmungen wie für die übrigen Schutzanlagen.
+
+31
+32
+
+Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+
+11
+
+520.11
+
+Bevölkerungs- und Zivilschutz
+
 Art. 33
 
 Projektgenehmigung
@@ -588,18 +774,6 @@ Projektgenehmigung
 1 Die Kantone prüfen das Projekt und reichen beim Bundesamt mit dem Gesuch zur
 
 Genehmigung gleichzeitig das Gesuch um Übernahme der Mehrkosten ein.
-
-4
-
-Eingefügt durch Art. 15 der V vom 27. April 2005 über den Koordinierten Sanitätsdienst,
-in Kraft seit 1. Juni 2005 (SR 501.31).
-
-9
-
-520.11
-
-Bevölkerungs- und Zivilschutz
-
 2 Das Bundesamt genehmigt die Projekte für Neubauten, Erneuerungen, Änderun-
 
 gen, Umnutzungen oder Aufhebungen von Schutzanlagen.
@@ -624,7 +798,7 @@ d.
 
 Bedingungen und Auflagen nicht eingehalten worden sind; die Nichteinhaltung muss mit einem rechtskräftigen Entscheid festgestellt werden.
 
-4 und 5 ...5
+4 und 5 ...33
 6 Der Anspruch auf Übernahme der Mehrkosten durch den Bund ist verwirkt, wenn
 
 die Realisierung des Bauvorhabens nicht innerhalb von zwei Jahren seit der Zusicherung der Kostenübernahme begonnen wird.
@@ -650,7 +824,19 @@ Unterhalt der bestehenden Schutzanlagen.
 
 gen für deren Betriebsbereitschaft. Das Bundesamt führt periodisch Kontrollen
 durch.
+
+33
+
+12
+
+Aufgehoben durch Ziff. II 41 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan.
+2007 (AS 2006 4705).
+
+Zivilschutzverordnung
+
 Art. 36
+
+520.11
 
 Pauschalbeitrag
 (Art. 71 Abs. 3 BZG)
@@ -664,18 +850,6 @@ Betriebsbereitschaft der Schutzanlagen für den Fall bewaffneter Konflikte fest.
 
 die periodische Anlagekontrolle Mängel, so kann die Ausrichtung des
 Pauschalbeitrags bis zur Behebung der Mängel ausgesetzt werden.
-
-5
-
-10
-
-Aufgehoben durch Ziff. II 41 der V vom 8. Nov. 2006 über die Anpassung von
-Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
-1. Jan. 2007 (AS 2006 4705).
-
-Zivilschutzverordnung
-
-520.11
 
 3 Das Bundesamt kann den Pauschalbeitrag verweigern, wenn:
 
@@ -693,7 +867,7 @@ c.
 Bedingungen und Auflagen nicht eingehalten werden; die Nichteinhaltung
 muss mit einem rechtskräftigen Entscheid festgestellt werden.
 
-4 und 5 …6
+4 und 5 …34
 
 3. Abschnitt: Gemeinsame Bestimmungen
 Art. 37
@@ -726,28 +900,40 @@ ten in den Technischen Weisungen fest.
 Art. 38
 
 Unterhalt
-(Art. 57 BZG)
+(Art. 48a BZG)35
 
 Die Eigentümer und Eigentümerinnen unterhalten die Schutzbauten nach Vorgaben
 des Bundesamtes.
+
+34
+
+35
+
+Aufgehoben durch Ziff. II 41 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
+1. Jan. 2007 (AS 2006 4705).
+Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+
+13
+
+520.11
 Art. 39
+
+Bevölkerungs- und Zivilschutz
 
 Zivilschutzfremde Nutzung
 
 Schutzbauten dürfen nur so weit zivilschutzfremd genutzt werden, als sie spätestens
 unmittelbar nach einem Entscheid zur Verstärkung des Bevölkerungsschutzes im
 Hinblick auf einen bewaffneten Konflikt betriebsbereit gemacht werden können.
+Art. 39a36
 
-6
+Aufhebung von öffentlichen Schutzräumen oder Schutzanlagen
+(Art. 49 und 55 BZG)
 
-Aufgehoben durch Ziff. II 41 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
-1. Jan. 2007 (AS 2006 4705).
-
-11
-
-520.11
-
-Bevölkerungs- und Zivilschutz
+Werden öffentliche Schutzräume oder Schutzanlagen aufgehoben, so werden bei der
+Berechnung des zurückzuerstattenden Bundesbeitrages Abschreibungen angemessen
+berücksichtigt.
 
 5. Kapitel: Haftung für Schäden
 Art. 40
@@ -757,22 +943,48 @@ Kostenverteilung
 
 1 Bund und Kantone tragen je zur Hälfte die Kosten für Schäden nach Artikel 60
 
-Absatz 2 des Gesetzes.
+Absatz 2 BZG.
 2 Die Kantone regeln die Kostenverteilung zwischen ihnen und den Gemeinden.
 
-6. Kapitel:7 Datenschutz
+6. Kapitel:37 Informationssysteme und Datenschutz38
 1. Abschnitt: Zentrales Zivilschutz-Informationssystem
+(Art. 72 Abs. 1 BZG)39
+
 Art. 40a
 
 Verantwortliches Organ
 
 Das Bundesamt betreibt das zentrale Zivilschutz-Informationssystem (ZEZIS).
-Art. 40b
+Art. 40b40
 
-Daten
+Im ZEZIS erfasste Daten
 
-Die im ZEZIS enthaltenen Daten sind im Anhang aufgeführt.
+In Anhang 1 ist aufgeführt, welche Daten im ZEZIS erfasst werden.
+
+36
+37
+38
+39
+40
+
+14
+
+Eingefügt durch Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+Eingefügt durch Anhang 36 Ziff. 7 der V vom 16. Dez. 2009 über die militärischen
+Informationssysteme, in Kraft seit 1. Jan. 2010 (AS 2009 6667).
+Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+
+Zivilschutzverordnung
+
 Art. 40c
+
+520.11
 
 Datenbeschaffung
 
@@ -790,33 +1002,59 @@ Datenaufbewahrung
 
 Die Personendaten des ZEZIS werden nach der Entlassung aus der Schutzdienstpflicht während zehn Jahren aufbewahrt.
 
-2. Abschnitt: Ausbildungen des Bundes
+2. Abschnitt:41 Veranstaltungsadministratorsystem
+(Art. 72 Abs. 1bis BZG)
+
 Art. 40f
 
-Beurteilung
+Verantwortliches Organ
 
-Die an Ausbildungen des Bundes teilnehmenden Personen können am Ende der
-Ausbildung mittels eines Formulars auf ihre Eignung als Kader oder Spezialisten
-beurteilt werden.
-7
-
-12
-
-Eingefügt durch Anhang 36 Ziff. 7 der V vom 16. Dez. 2009 über die militärischen
-Informationssysteme, in Kraft seit 1. Jan. 2010 (SR 510.911).
-
-Zivilschutzverordnung
-
+Das Bundesamt betreibt das Veranstaltungsadministratorsystem.
 Art. 40g
+
+Im Veranstaltungsadministratorsystem erfasste Daten
+
+In Anhang 2 ist aufgeführt, welche Daten im Veranstaltungsadministratorsystem
+erfasst werden.
+Art. 40h
+
+Datenbeschaffung
+
+Das Bundesamt beschafft die Daten für das Veranstaltungsadministratorsystem bei
+den für den Zivilschutz zuständigen Stellen der Kantone sowie bei den Kursteilnehmenden.
+Art. 40i
+
+Datenaufbewahrung
+
+Die Personendaten des Veranstaltungsadministratorsystems werden nach dem Ende
+eines Kurses während zehn Jahren aufbewahrt.
+
+41
+
+Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+
+15
 
 520.11
 
-Datenbekanntgabe
+Bevölkerungs- und Zivilschutz
 
-Das Bundesamt kann den für die Ausbildung zuständigen Stellen der Kantone die
-Beurteilungen nach Artikel 40f zur Verfügung stellen.
+3. Abschnitt:42 Bekanntgabe von Ausbildungsbeurteilungen
+Art. 40j
 
-7. Kapitel:8 Schlussbestimmungen
+Beurteilung
+
+Die an Ausbildungen des Bundes teilnehmenden Personen werden am Ende einer
+Ausbildung von mindestens fünf Tagen auf ihre Eignung als Kadermitglied, Spezialist oder Spezialistin beurteilt.
+Art. 40k
+
+Bekanntgabe der Beurteilung
+
+Das Bundesamt stellt den für die Ausbildung zuständigen Stellen der Kantone die
+Beurteilung nach Artikel 40j zur Verfügung.
+
+7. Kapitel:43 Schlussbestimmungen
 Art. 41
 
 Vollzug, Erlass von Vorschriften, Kontrollen
@@ -838,67 +1076,64 @@ Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 
-8
-9
-10
-11
-12
-13
-14
-15
+42
+43
+44
+45
+46
+47
+
+16
 
 a.
 
-die Zivilschutzverordnung vom 19. Oktober 19949;
+die Zivilschutzverordnung vom 19. Oktober 199444;
 
 b.
 
-die Verordnung vom 29. November 199610 über die Personalreserve im
+die Verordnung vom 29. November 199645 über die Personalreserve im
 Zivilschutz;
 
 c.
 
-die Verordnung vom 19. Oktober 199411 über die Pauschalierung von Bundesbeiträgen im Zivilschutz;
+die Verordnung vom 19. Oktober 199446 über die Pauschalierung von Bundesbeiträgen im Zivilschutz;
 
 d.
 
-die Schutzbautenverordnung vom 27. November 197812;
+die Schutzbautenverordnung vom 27. November 197847;
 
-e.
-
-die Verordnung vom 19. Oktober 199413 über Schutzumfang und Schutzgrad der Zivilschutzbauten;
-
-f.
-
-die Verordnung vom 19. Oktober 199414 über die Funktionsstufen und Soldansätze im Zivilschutz;
-
-g.
-
-die Verordnung vom 19. Oktober 199415 über das Kontrollwesen im Zivilschutz;
-
-h.
-
-die Verordnung vom 19. Oktober 199416 über die Befreiung von der Schutzdienstleistung;
-
+Eingefügt durch Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
 Ursprünglich Kap. 6.
 [AS 1994 2646, 1997 2779 Ziff. II 33 2833 Art. 67, 1998 2677, 1999 4 Art. 28 Abs. 1,
 2002 723 Anhang 2 Ziff. 6]
 [AS 1997 199, 1999 1380]
 [AS 1994 2739, 1998 2831]
 [AS 1978 1896, 1985 1672, 1992 1198, 1994 2671]
-[AS 1994 2676]
-[AS 1994 2683, 1998 2624, 1999 1235]
-[AS 1994 2688, 1998 2678]
 
-13
+Zivilschutzverordnung
 
 520.11
 
-Bevölkerungs- und Zivilschutz
+e.
 
-die Verordnung vom 19. Oktober 199417 über die Materialliste des Zivilschutzes.
+die Verordnung vom 19. Oktober 199448 über Schutzumfang und Schutzgrad der Zivilschutzbauten;
+
+f.
+
+die Verordnung vom 19. Oktober 199449 über die Funktionsstufen und Soldansätze im Zivilschutz;
+
+g.
+
+die Verordnung vom 19. Oktober 199450 über das Kontrollwesen im Zivilschutz;
+
+h.
+
+die Verordnung vom 19. Oktober 199451 über die Befreiung von der Schutzdienstleistung;
 
 i.
+
+die Verordnung vom 19. Oktober 199452 über die Materialliste des Zivilschutzes.
 
 Art. 43
 
@@ -906,41 +1141,49 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-16
-17
+48
+49
+50
+51
+52
 
-14
-
+[AS 1994 2676]
+[AS 1994 2683, 1998 2624, 1999 1235]
+[AS 1994 2688, 1998 2678]
 [AS 1994 2741, 1995 787, 1998 220]
 [AS 1994 2763, 1998 2832, 2001 1899]
 
-Zivilschutzverordnung
+17
 
 520.11
-Anhang18
+
+Bevölkerungs- und Zivilschutz
+
+Anhang 153
 (Art. 40b)
 
-Das ZEZIS enthält folgende Daten
+Im ZEZIS enthaltene Daten
+Das ZEZIS enthält folgende Daten:
 Personalien
 1.
 
-AHV-Versichertennummer
+AHV-Versichertennummer (neu)
 
 2.
 
-Sozialversicherungsnummer
+AHV-Nummer (alt)
 
 3.
 
-Geburtsdatum
+Name
 
 4.
 
-Name
+Vornamen
 
 5.
 
-Vorname
+Geburtsdatum
 
 6.
 
@@ -948,51 +1191,149 @@ Geschlecht
 
 7.
 
-Beruf
+Staatsangehörigkeit
 
 8.
 
-Wohnadresse
+Beruf
 
 9.
 
-Wohnort
+Wohnadresse
 
-10. Heimatort
-11. Kanton
-12. Muttersprache
-13. Linkshänder/in
+10. Wohnort
+11. Heimatort
+12. Kanton
+13. Muttersprache
+14. Linkshänder/in
 Rekrutierungsdaten
-14. Rekrutierungsdatum
-15. Tauglichkeit
+15. Rekrutierungsdatum
+16. Tauglichkeit
 Einteilung, Grad, Funktion, Ausbildung und Dienstleistungen
-16. Zivilschutzorganisation / Kanton
-17. Truppengattung
-18. Funktion
-19. Kaderempfehlung
-20. Schule
-21. Einrückungsdatum Kurs
-22. Entlassungsdatum Kurs
-23. Einrückungsort
-24. Punktzahl Sport
-25. Sportauszeichnung
+17. Zivilschutzorganisation / Kanton
+18. Truppengattung
+19. Funktion
+20. Kaderempfehlung
+21. Schule
+22. Einrückungsdatum Kurs
+23. Entlassungsdatum Kurs
+53
+
 18
 
-Eingefügt durch Anhang 36 7 der V vom 16. Dez. 2009 über die militärischen Informationssysteme, in Kraft seit 1. Jan. 2010 (RS 510.911).
+Eingefügt durch Anhang 36 Ziff. 7 der V vom 16. Dez. 2009 über die militärischen
+Informationssysteme (AS 2009 6667). Fassung gemäss Ziff. II Abs. 1 der V vom
+30. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5903).
 
-15
+Zivilschutzverordnung
 
 520.11
-Medizinische Daten
-26. Hebereduktion
-27. Marschreduktion
-28. Tragereduktion
-29. Brillenträger
-30. Kontaktlinsenträger
-31. Farbsehen
-32. Nachtsehen
-33. Stereosehen
 
-16
+24. Einrückungsort
+25. Punktzahl Sport
+26. Sportauszeichnung
+Medizinische Daten
+27. Hebereduktion
+28. Marschreduktion
+29. Tragereduktion
+30. Brillenträger/in
+31. Kontaktlinsenträger/in
+32. Farbsehen
+33. Nachtsehen
+34. Stereosehen
+
+19
+
+520.11
+
+Bevölkerungs- und Zivilschutz
+
+Anhang 254
+(Art. 40g)
+
+Im Veranstaltungsadministratorsystem enthaltene Daten
+Das Veranstaltungsadministratorsystem enthält folgende Daten:
+Personalien
+1.
+
+AHV-Versichertennummer (neu)
+
+2.
+
+AHV-Nummer (alt)
+
+3.
+
+Name
+
+4.
+
+Vornamen
+
+5.
+
+Geburtsdatum
+
+6.
+
+Geschlecht
+
+7.
+
+Staatsangehörigkeit
+
+8.
+
+Beruf
+
+9.
+
+Qualifikationen
+
+10. Wohnadresse
+11. Wohnort
+12. Heimatort
+13. Kanton
+14. Fax-, Telefonnummer und E-Mailadresse
+15. Muttersprache
+Zivilschutzrelevante Daten
+16. Grad/Funktion
+17. Zuständiges kantonales Amt
+18. Kurshistorie inkl. Qualifikationen
+19. Geleistete Diensttage
+20. Abgegebenes Material
+Kursrelevante Daten
+21. Korrespondenzadresse
+22. Rechnungsadresse
+23. Unterkunftskategorie
+54
+
+20
+
+Eingefügt durch Ziff. II Abs. 2 der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+
+Zivilschutzverordnung
+
+520.11
+
+24. In Notfällen zu benachrichtigende Personen
+25. Art der Anreise
+26. Status
+27. Arbeitgeber/in
+28. Tätigkeit in der Sicherheitspolitik / im Bevölkerungsschutz
+29. Post- oder Bankverbindung
+30. Status innerhalb Kursablauf
+31. Ärztlich dispensiert
+32. Ärztlich entlassen
+Evaluationen
+33. Veranstaltungsbeurteilung
+34. Kundenzufriedenheit
+
+21
+
+520.11
+
+22
 
 Bevölkerungs- und Zivilschutz
