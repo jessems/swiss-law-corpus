@@ -3,22 +3,20 @@ jurisdiction: "BE"
 number: "152.221.131"
 title: "Verordnung über die Organisation und die Aufgaben der Justiz-, Gemeinde- und Kirchendirektion"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/127253/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/127257/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22728"
 format: "pdf"
 ---
 
-152.221
 18 octobre 1995
 
 Ordonnance
 sur l'organisation et les tâches de la Direction de la justice, des affaires communales
-des affaires ecclésiastiques
 (Ordonnance d'organisation JCE, OO JCE)
+
 Le Conseil-exécutif du canton de Berne,
-vu les articles 21, 25, 29 et 50, lettre b de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi
-d'organisation, LOCA) [RSB 152.01 ] ,
+vu les articles 21, 25, 29 et 50, lettre b de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'or
 sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
 arrête:
 I. Tâches de la Direction de la justice, des affaires communales et des affaires ecclésiastiques
@@ -96,8 +94,7 @@ article 268 prononcé de l'adoption,
 
 b
 
-article 885 autorisation de constituer des droits de gage sur le bétail pour les établissements de crédit et les sociétés
-coopératives.
+article 885 autorisation de constituer des droits de gage sur le bétail pour les établissements de crédit et les sociétés coopéra
 
 Art. 2
 ... [Abrogé le 27. 10. 2010]
@@ -107,7 +104,6 @@ Secrétariat général et offices
 
 1 La Direction de la justice, des affaires communales et des affaires ecclésiastiques comprend le Secrétariat général (SG JCE) e
 
-offices suivants figurant en annexe:
 a
 
 Office de gestion et de surveillance (OGS),
@@ -126,7 +122,7 @@ Office juridique (OJ JCE),
 
 e
 
-Office des assurances sociales et de la surveillance des fondations (OASSF).
+Office des assurances sociales (OAS). [Teneur du 26. 10. 2011]
 
 2 Le Secrétariat général et les offices se subdivisent au besoin en états-majors, en sections, en sous-sections et en services.
 3 Les unités décentralisées suivantes sont constituées: [Teneur du 14. 10. 2009]
@@ -151,25 +147,27 @@ Etablissements
 
 1 Les établissements suivants exercent leur activité dans les domaines relevant de la Direction de la justice, des affaires commun
 
-et des affaires ecclésiastiques:
 a
 
 Caisse de compensation du canton de Berne (CCB),
 
 b
 
-Office AI de Berne (OAIB).
+Office AI de Berne (OAIB),
 
-2 La Direction de la justice, des affaires communales et des affaires ecclésiastiques représente le canton en tant qu'organe
+c
 
-responsable de ces établissements. Elle veille à informer en temps utile le Conseil-exécutif des questions essentielles et présente
-propositions nécessaires.
+Autorité bernoise de surveillance des institutions de prévoyance et des fondations (ABSPF). [Introduite le 26. 10. 2011]
+
+2 La Direction de la justice, des affaires communales et des affaires ecclésiastiques représente le canton en tant qu'organe respo
+
+informer en temps utile le Conseil-exécutif des questions essentielles et présente les propositions nécessaires.
 Art. 5
 Commissions
 
 1 Les commissions permanentes suivantes instituées par la législation spéciale sont attribuées à la Direction de la justice, des af
 
-communales et des affaires ecclésiastiques:
+ecclésiastiques:
 a
 
 Commissions des examens de théologie pour les trois Eglises nationales,
@@ -204,21 +202,18 @@ la commission des allocations familiales. [Teneur du 17. 9. 2008]
 
 2 La Commission cantonale de la jeunesse a le droit de faire des propositions sur toutes les questions se rapportant à la politique
 
-la jeunesse (art. 4, lit. c de la loi du 19 janvier 1994 sur l'aide à la jeunesse et sa coordination par la Commission cantonale de la
-jeunesse [LAJC]) [RSB 213.23].
+janvier 1994 sur l'aide à la jeunesse et sa coordination par la Commission cantonale de la jeunesse [LAJC]) [RSB 213.23].
 
 3 Le Conseil-exécutif et la Direction de la justice, des affaires communales et des affaires ecclésiastiques peuvent instituer d'autr
 
-commissions consultatives ou faire appel à des experts externes. L'institution de commissions permanentes s'effectue par voie
-d'ordonnance.
+des experts externes. L'institution de commissions permanentes s'effectue par voie d'ordonnance.
 III. Conduite
 Art. 6
-
 Directeur ou directrice
-1 Le directeur ou la directrice est à la tête de la Direction et prend toutes les décisions du ressort de celle-ci pour autant que la
 
-compétence de décision n'ait pas été déléguée au Secrétariat général, à un office ou à une autre unité administrative par la législ
-ou le règlement de la Direction.
+1 Le directeur ou la directrice est à la tête de la Direction et prend toutes les décisions du ressort de celle-ci pour autant que la co
+
+au Secrétariat général, à un office ou à une autre unité administrative par la législation ou le règlement de la Direction.
 2 Il ou elle édicte le règlement de la Direction et règle les détails de l'organisation de celle-ci, en particulier
 
 a
@@ -241,22 +236,21 @@ e
 
 le concept de l'activité consultative de la Direction.
 
-3 Le directeur ou la directrice édicte les descriptifs des postes des collaborateurs et collaboratrices qui lui sont directement
+3 Le directeur ou la directrice édicte les descriptifs des postes des collaborateurs et collaboratrices qui lui sont directement subor
 
-subordonnés et approuve les règlements au sens de l'article 7, 2e alinéa.
+l'article 7, 2e alinéa.
 Art. 7
 Secrétaire général ou secrétaire générale, chefs d'office
 1 Le secrétaire général ou la secrétaire générale ainsi que les chefs d'office veillent à l'accomplissement des tâches attribuées à
 
-unité administrative. Ils collaborent dans la mesure requise avec les autres unités administratives de la Direction et de l'administra
-ainsi qu'avec les services externes à celle-ci.
-2 Ils fixent les tâches, les compétences et les responsabilités de leurs collaborateurs et collaboratrices par écrit et définissent
+mesure requise avec les autres unités administratives de la Direction et de l'administration ainsi qu'avec les services externes à c
 
-l'organisation et la marche des affaires de leur unité administrative dans un règlement qui complète dans la mesure requise celui
-Direction.
-3 Les présentes dispositions s'appliquent par analogie aux chefs d'état-major, aux chefs de section et aux chefs des agences
+2 Ils fixent les tâches, les compétences et les responsabilités de leurs collaborateurs et collaboratrices par écrit et définissent l'org
 
-décentralisées.
+unité administrative dans un règlement qui complète dans la mesure requise celui de la Direction.
+
+3 Les présentes dispositions s'appliquent par analogie aux chefs d'état-major, aux chefs de section et aux chefs des agences déc
+
 IV. Tâches du Secrétariat général et des offices
 Art. 8
 Secrétariat général (SG JCE)
@@ -268,18 +262,16 @@ conseille et seconde le directeur ou la directrice dans l'accomplissement de ses
 
 b
 
-coordonne l'activité au sein de la Direction, notamment l'activité législative et la procédure de corapport, et détermine la
-responsabilité pour toutes les affaires qui concernent plusieurs offices;
+coordonne l'activité au sein de la Direction, notamment l'activité législative et la procédure de corapport, et détermine la respo
+concernent plusieurs offices;
 
 c
 
-examine tous les projets et toutes les propositions que les offices soumettent à la Direction, sauf disposition contraire du
-règlement de la Direction;
+examine tous les projets et toutes les propositions que les offices soumettent à la Direction, sauf disposition contraire du règl
 
 d
 
-s'occupe, en collaboration avec les offices compétents, de toutes les questions revêtant une importance fondamentale pour
-la Direction;
+s'occupe, en collaboration avec les offices compétents, de toutes les questions revêtant une importance fondamentale pour l
 
 e
 
@@ -308,8 +300,7 @@ prépare toutes les affaires ecclésiastiques si aucun autre office n'est compé
 
 b
 
-est l'autorité cantonale de décision pour les affaires ecclésiastiques dans la mesure où recours peut être formé devant la
-Direction;
+est l'autorité cantonale de décision pour les affaires ecclésiastiques dans la mesure où recours peut être formé devant la Dire
 
 c
 
@@ -336,10 +327,9 @@ Art. 11
 
 a
 
-assume, par l'intermédiaire de son Service de surveillance, les tâches qui ne sont pas expressément attribuées à une autre
-unité administrative dans l'ordonnance du 9 septembre 2009 sur l'organisation et le pilotage de l'administration
-décentralisée de la Direction de la justice, des affaires communales et des affaires ecclésiastiques (OOPAD) [RSB
-152.322.1]; [Teneur du 14. 10. 2009]
+assume, par l'intermédiaire de son Service de surveillance, les tâches qui ne sont pas expressément attribuées à une autre u
+du 9 septembre 2009 sur l'organisation et le pilotage de l'administration décentralisée de la Direction de la justice, des affaire
+ecclésiastiques (OOPAD) [RSB 152.322.1] ; [Teneur du 14. 10. 2009]
 
 b
 
@@ -367,8 +357,7 @@ assume des tâches de contrôle de gestion pour la Direction;
 
 h
 
-s'occupe, dans son domaine d'activité, de la planification des tâches et des ressources, de leur exécution et des rapports y
-relatifs;
+s'occupe, dans son domaine d'activité, de la planification des tâches et des ressources, de leur exécution et des rapports y re
 
 i
 
@@ -376,16 +365,15 @@ i
 
 2 Si le Service d'informatique accède à des données de l'administration des tribunaux, ses accès doivent être annoncés par écrit
 
-avec une motivation à la Cour suprême. Le Service d'informatique effectue de son côté un contrôle des accès aux données de
-l'administration décentralisée de la justice et des tribunaux. [Teneur du 18. 10. 2000]
+Service d'informatique effectue de son côté un contrôle des accès aux données de l'administration décentralisée de la justice et d
 Art. 12
 Office des affaires communales et de l'organisation du territoire (OACOT)
 L'Office des affaires communales et de l'organisation du territoire
 a
 
-coordonne les affaires communales dans l'administration cantonale et s'occupe des affaires concernant l'organisation des
-communes, les réformes communales, les finances communales, le droit communal et la haute surveillance des
-communes, pour autant que ces affaires ne soient pas attribuées à une autre unité administrative; [Teneur du 25. 8. 2010]
+coordonne les affaires communales dans l'administration cantonale et s'occupe des affaires concernant l'organisation des co
+finances communales, le droit communal et la haute surveillance des communes, pour autant que ces affaires ne soient pas
+administrative; [Teneur du 25. 8. 2010]
 
 b
 
@@ -397,13 +385,13 @@ accomplit les tâches relatives à l'établissement et au séjour des ressortiss
 
 d
 
-s'occupe des affaires relevant du domaine de l'aménagement du territoire et de la consultation en matière de permis de
-construire [Teneur du 25. 5. 2005] , pour autant qu'elles ne soient pas attribuées à une autre unité administrative;
+s'occupe des affaires relevant du domaine de l'aménagement du territoire et de la consultation en matière de permis de cons
+autant qu'elles ne soient pas attribuées à une autre unité administrative;
 
 e
 
-statue sur la conformité à l'affectation de la zone agricole et sur les demandes de dérogation au sens des articles 24 à 24d
-et 37a de la loi fédérale sur l'aménagement du territoire (LAT) [RS 700] ; [Teneur du 25. 5. 2005]
+statue sur la conformité à l'affectation de la zone agricole et sur les demandes de dérogation au sens des articles 24 à 24d e
+l'aménagement du territoire (LAT) [RS 700] ; [Teneur du 25. 5. 2005]
 
 f
 
@@ -415,8 +403,8 @@ assume le secrétariat de la Commission de protection des sites et du paysage; [
 
 h
 
-accomplit les tâches dans le domaine des parcs d'importance nationale et du patrimoine naturel mondial, pour autant
-qu'elles ne soient pas attribuées à une autre unité administrative; [Teneur du 25. 8. 2010]
+accomplit les tâches dans le domaine des parcs d'importance nationale et du patrimoine naturel mondial, pour autant qu'elles
+unité administrative; [Teneur du 25. 8. 2010]
 
 i
 
@@ -424,21 +412,20 @@ prépare la législation dans son domaine; [Anciennes lettres h à k]
 
 k
 
-s'occupe, dans son domaine d'activité, de la planification des tâches et des ressources, de leur exécution et des rapports y
-relatifs; [Anciennes lettres h à k]
+s'occupe, dans son domaine d'activité, de la planification des tâches et des ressources, de leur exécution et des rapports y re
 
 l
 
-prépare les propositions relatives aux procédures prioritaires au sens de l'article 2a de la loi de coordination du 21 mars
-1994 (LCoord) [RSB 724.1] présentées au Conseil-exécutif. [Anciennes lettres h à k]
+prépare les propositions relatives aux procédures prioritaires au sens de l'article 2a de la loi de coordination du 21 mars 1994
+Conseil-exécutif. [Anciennes lettres h à k]
 
 Art. 13
 Office des mineurs du canton de Berne (OM)
 L'Office cantonal des mineurs [Teneur du 9. 4. 2008]
 a
 
-promeut les institutions et coordonne les activités de l'aide à la jeunesse et à la famille, qu'elle soit publique ou privée,
-collabore à cet effet avec d'autres organisations et assure l'aide à la jeunesse conformément à l'article 317 CCS [RS 210]
+promeut les institutions et coordonne les activités de l'aide à la jeunesse et à la famille, qu'elle soit publique ou privée, collabo
+organisations et assure l'aide à la jeunesse conformément à l'article 317 CCS [RS 210];
 
 b
 
@@ -447,13 +434,13 @@ exerce la haute surveillance sur le placement d'enfants;
 c
 
 est l'autorité délivrant les autorisations et assurant la surveillance en rapport avec le placement chez des parents nourriciers
-ou dans des foyers conformément à l'article 316 CCS [RS 210]; [Teneur du 3. 12. 2003]
+l'article 316 CCS [RS 210]; [Teneur du 3. 12. 2003]
 
 d
 
-est l'autorité cantonale unique au sens de l'article 316, alinéa 1bis CCS chargée de délivrer l'autorisation d'accueillir des
-enfants en vue de leur adoption, d'instruire les procédures d'adoption et de conduire la procédure de recherche de ses
-parents biologiques initiée par un enfant adopté au sens de l'article 268c CCS; [Teneur du 9. 4. 2008]
+est l'autorité cantonale unique au sens de l'article 316, alinéa 1bis CCS chargée de délivrer l'autorisation d'accueillir des enfan
+les procédures d'adoption et de conduire la procédure de recherche de ses parents biologiques initiée par un enfant adopté a
+du 9. 4. 2008]
 
 e
 
@@ -477,30 +464,28 @@ transmet les requêtes relatives à la convention sur le recouvrement des alimen
 
 k
 
-assume le secrétariat de la Commission cantonale de la jeunesse, de la Commission cantonale de la protection de l'enfant
-et de l'Association cantonale de la formation des parents; [Teneur du 9. 4. 2008]
+assume le secrétariat de la Commission cantonale de la jeunesse, de la Commission cantonale de la protection de l'enfant e
+formation des parents; [Teneur du 9. 4. 2008]
 
 l
 
 prépare la législation dans son domaine;
 
-m s'occupe, dans son domaine d'activité, de la planification des tâches et des ressources, de leur exécution et des rapports y
-relatifs;
+m s'occupe, dans son domaine d'activité, de la planification des tâches et des ressources, de leur exécution et des rapports y re
 n
 
-autorise l'institution à titre exceptionnel de commissions de tutelle et approuve la création d'arrondissements de tutelle ainsi
-que les règlements y relatifs (art. 27, 1er à 3e al. LiCCS [RSB 211.1]); [Introduite le 29. 10. 1997]
+autorise l'institution à titre exceptionnel de commissions de tutelle et approuve la création d'arrondissements de tutelle ainsi q
+à 3e al. LiCCS [RSB 211.1]); [Introduite le 29. 10. 1997]
 
 o
 
-approuve les règlements communaux au sens de l'article 7, 2e alinéa de la loi du 22 novembre 1989 sur la privation de
-liberté à des fins d'assistance et sur d'autres mesures de l'assistance personnelle [RSB 213.316]. [Introduite le 29. 10. 1997]
+approuve les règlements communaux au sens de l'article 7, 2e alinéa de la loi du 22 novembre 1989 sur la privation de liberté
+mesures de l'assistance personnelle [RSB 213.316]. [Introduite le 29. 10. 1997]
 
 p
 
-est l'autorité centrale au sens de l'article 2, alinéa 1 de la loi fédérale sur l'enlèvement international d'enfants et les
-conventions de La Haye sur la protection des enfants et des adultes (LF-EEA); il est l'autorité cantonale unique au sens de
-l'article 12, alinéa 1 LF-EEA lors de retours d'enfants. [Introduite le 8. 4. 2009]
+est l'autorité centrale au sens de l'article 2, alinéa 1 de la loi fédérale sur l'enlèvement international d'enfants et les conventio
+enfants et des adultes (LF-EEA); il est l'autorité cantonale unique au sens de l'article 12, alinéa 1 LF-EEA lors de retours d'en
 
 Art. 14
 Office juridique (OJ JCE)
@@ -512,9 +497,9 @@ instruit les recours à l'intention du Conseil-exécutif et de la Direction;
 
 b
 
-prépare en collaboration avec les services concernés les décisions de la Direction sur les prétentions contestées qui sont
-dirigées contre le canton et concernent des dommages-intérêts ou une indemnité à titre de réparation morale (art. 104 de la
-loi du 16 septembre 2004 sur le personnel, LPers [RSB 153.01]); [Teneur du 29. 10. 2008]
+prépare en collaboration avec les services concernés les décisions de la Direction sur les prétentions contestées qui sont diri
+des dommages-intérêts ou une indemnité à titre de réparation morale (art. 104 de la loi du 16 septembre 2004 sur le personn
+10. 2008]
 
 c
 
@@ -522,13 +507,11 @@ prépare la législation pour autant que cette activité ne relève pas du domai
 
 d
 
-prépare les arrêtés du Conseil-exécutif statuant sur des divergences d'opinion entre une autre Direction et le Contrôle des
-finances;
+prépare les arrêtés du Conseil-exécutif statuant sur des divergences d'opinion entre une autre Direction et le Contrôle des fin
 
 e
 
-est à la disposition du Conseil-exécutif pour des expertises juridiques, pour autant qu'aucun autre service ne soit
-compétent;
+est à la disposition du Conseil-exécutif pour des expertises juridiques, pour autant qu'aucun autre service ne soit compétent;
 
 f
 
@@ -536,8 +519,7 @@ procède à l'expertise juridique d'affaires relevant du domaine de spécialité
 
 g
 
-s'occupe, dans son domaine d'activité, de la planification des tâches et des ressources, de leur exécution et des rapports y
-relatifs;
+s'occupe, dans son domaine d'activité, de la planification des tâches et des ressources, de leur exécution et des rapports y re
 
 h
 
@@ -549,56 +531,35 @@ Art. 15 [Teneur du 22. 10. 2008]
 2 Il est autonome et accomplit ses tâches de manière indépendante.
 
 Art. 16
-Office des assurances sociales et de la surveillance des fondations (OASSF)
-L'Office des assurances sociales et de la surveillance des fondations
-a
+Office des assurances sociales (OAS) [Teneur du 26. 10. 2011]
+L'Office des assurances sociales [Teneur du 26. 10. 2011]
 
-est l'autorité de surveillance des institutions de prévoyance en vertu de l'article 62 de la loi fédérale du 25 juin 1982 sur la
-prévoyance professionnelle vieillesse, survivants et invalidité (LPP) [RS 831.40] et de l'article 89bis, 6e alinéa CCS [RS 210]
-
-b
-
-est, en vertu de l'article 84 CCS [RS 210 ], l'autorité de surveillance des fondations qui n'exercent pas dans la prévoyance
-professionnelle mais qui, de par leur but, relèvent du canton, pour autant que le Conseil-exécutif n'attribue pas cette
-fonction à un autre service;
-
+a à ... [Abrogées le 26. 10. 2011]
 c
-
-est l'autorité compétente pour modifier le but des fondations au sens de l'article 84 CCS qui ne sont pas actives dans la
-prévoyance professionnelle vieillesse, survivants et invalidité et qui relèvent d'une commune par leur destination; [Teneur
-du 21. 10. 2009]
-
-d
-
-met en œuvre le régime de l'assurance-maladie obligatoire selon l'article 6 de la loi fédérale du 18 mars 1994 sur
-l'assurance-maladie (LAMal) [RS 832.10] et la réduction des primes des caisses-maladie selon l'article 65 LAMal;
-[Anciennes lettres c à h]
-
+d met en œuvre le régime de l'assurance-maladie obligatoire selon l'article 6 de la loi fédérale du 18 mars 1994 sur l'assurance
+réduction des primes des caisses-maladie selon l'article 65 LAMal; [Ancienne lettre c]
 e
 
-est l’autorité de surveillance des caisses de compensation pour allocations familiales au sens de l’article 19, alinéa 1 de la
-loi cantonale du 11 juin 2008 sur les allocations familiales (LCAFam) [RSB 832.71]; [Anciennes lettres c à h]
+... [Abrogée le 26. 10. 2011]
 
 f
 
-prépare les affaires relevant des assurances sociales à l'intention de la Direction; [Anciennes lettres c à h]
+prépare les affaires relevant des assurances sociales à l'intention de la Direction; [Anciennes lettres e à h]
 
 g
 
-prépare la législation dans son domaine; [Anciennes lettres c à h]
+prépare la législation dans son domaine; [Anciennes lettres e à h]
 
 h
 
-s'occupe, dans son domaine d'activité, de la planification des tâches et des ressources, de leur exécution et des rapports y
-relatifs; [Anciennes lettres c à h]
+s'occupe, dans son domaine d'activité, de la planification des tâches et des ressources, de leur exécution et des rapports y re
 
 i
 
 exécute les tâches du canton dans les domaines de l'assurance-vieillesse et survivants (AVS), de l'assurance-invalidité (AI),
-des prestations complémentaires à l'AVS et à l'AI ainsi que des allocations familiales dans l'agriculture pour autant que la
-législation ne confie pas ces tâches à la Caisse de compensation du canton de Berne ou à l'Office AI du canton de Berne,
-et met à disposition les moyens destinés à indemniser la Caisse de compensation du canton de Berne pour les tâches qui
-lui sont déléguées. [Anciennes lettres c à h]
+l'AVS et à l'AI ainsi que des allocations familiales dans l'agriculture pour autant que la législation ne confie pas ces tâches à l
+de Berne ou à l'Office AI du canton de Berne, et met à disposition les moyens destinés à indemniser la Caisse de compensa
+qui lui sont déléguées. [Anciennes lettres e à h]
 
 V. Personnel
 Art. 17
@@ -635,11 +596,10 @@ un directeur ou une directrice de la Station d'observation pour adolescents de B
 2 Le règlement de la Direction énumère les autres postes de cadre.
 
 VI. Dispositions finales
-
 Art. 18
 Abrogation d'un texte législatif
-L'ordonnance du 18 mars 1987 sur la Commission de surveillance de la station d'observation pour adolescents de Bolligen est
-abrogée.
+
+L'ordonnance du 18 mars 1987 sur la Commission de surveillance de la station d'observation pour adolescents de Bolligen est ab
 Art. 19
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 1996.
@@ -647,7 +607,7 @@ Berne, 18 octobre 1995
 Au nom du Conseil-exécutif,
 la présidente: Schaer
 le chancelier: Nuspliger
-Annexe:
+Annexe: [Teneur du 26. 10. 2011]
 organigramme
 
 Appendice
@@ -658,12 +618,12 @@ Modifications
 ROB 97–68; en vigueur dès le 1. 11. 1997
 29.10.1997 O
 ROB 97–96; en vigueur dès le 1. 1. 1998
-
 17.3.1999 O
 ROB 99–30; en vigueur dès le 1. 6. 1999
 1.12.1999 O
 ROB 00–8; en vigueur dès le 1. 4. 2000
 18.10.2000 O
+
 ROB 00–90; en vigueur dès le 1. 1. 2001
 18.9.2002 O
 ROB 02–57;en vigueur dès le 22. 8. 2002
@@ -685,7 +645,6 @@ ROB 08–119 (art. 17); O sur la protection des données (OPD); en vigueur dès 
 29.10.2008 O
 
 ROB 08–122; O sur l'adaptation d'ordonnances à la modification de la loi sur la procédure et la juridiction administratives; en vigu
-dès le 1. 1. 2009
 8.4.2009 O
 ROB 09–47; en vigueur dès le 1. 7. 2009
 24.6.2009 O
@@ -700,4 +659,6 @@ ROB 10–68 (II.); O sur les communes (OCo); en vigueur dès le 1. 11. 2010
 27.10.2010 O
 
 ROB 10–108; O sur l'adaptation d'ordonnances à la réorganisation de l'administration de la justice et des tribunaux; en vigueur dè
-1. 1. 2011
+26.10.2011 O
+
+ROB 11–129; O sur l'adaptation d'ordonnances à la réforme structurelle de la prévoyance professionnelle; en vigueur dès le 1. 1.
