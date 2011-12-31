@@ -3,174 +3,99 @@ jurisdiction: "OW"
 number: "510.912"
 title: "Ausführungsbestimmungen zum Sprengstoffgesetz"
 lang: "de"
-version: "1981-09-11"
-source: "https://www.lexfind.ch/tolv/69976/de"
+version: "2012-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/510.912/versions/716/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13800"
-format: "pdf"
+format: "lexwork"
 ---
 
 510.912
-Ausführungsbestimmungen
-zum Sprengstoffgesetz
-vom 2. Juni 19811
+
+Ausführungsbestimmungen<br>zum Sprengstoffgesetz
+
+vom 13.12.2011 (Stand 01.01.2012)
 
 Der Regierungsrat des Kantons Obwalden,
-in Ausführung des eidgenössischen Sprengstoffgesetzes (SSG) vom
-25. März 19772 und der eidgenössischen Sprengstoffverordnung (SSV) vom
-26. März 19803,
-gestützt auf Artikel 75 Ziffer 1 der Kantonsverfassung vom 19. Mai 19684,
+
+in Ausführung des Bundesgesetzes über explosionsgefährliche Stoffe (Sprengstoffgesetz, SprstG) vom 25. März 1977[^1] und der Verordnung über explosionsgefährliche Stoffe (Sprengstoffverordnung, SprstV) vom 27. November 2000[^2],
+
+gestützt auf Artikel 75 Ziffer 1 der Kantonsverfassung vom 19. Mai 1968[^3],
+
 beschliesst:
 
-I. Zuständigkeit
-Art. 1
+# 1. Zuständigkeit
 
-Polizeidepartement
+###### Art. 1 Kantonspolizei
 
-Das Polizeidepartement ist zuständig für:
-a. die Verkaufsbewilligung für Sprengmittel und pyrotechnische
-Gegenstände, ausgenommen Feuerwerk (Art. 10 SSG, Art. 17 und 18
-SSV);
-b. administrative Massnahmen gegen Verkäufer von Sprengmitteln und
-pyrotechnischen Gegenständen, ausgenommen Feuerwerk (Art. 35
-SSG);
-c. den Entzug von Sprengausweisen (Art. 30 Abs. 3 SSV).
-Art. 2
+<sup>1</sup> Die Kantonspolizei ist zuständig für den Vollzug des Sprengstoffgesetzes und der Sprengstoffverordnung soweit diese Ausführungsbestimmungen keine andere Zuständigkeit vorsehen.
 
-Verwaltungspolizei
+<sup>2</sup> Die Vorschriften der kantonalen Feuerwehrgesetzgebung bleiben vorbehalten[^4].
 
-1
+###### Art. 2 Technische Inspektorate
 
-Die Verwaltungspolizei besorgt unter Aufsicht des Polizeidepartementes
-alle Vollzugsaufgaben, die nicht einer andern Behörde zugewiesen sind. Sie
-ist insbesondere zuständig für:
-a. die Verkaufsbewilligung für Feuerwerk (Art. 7 Bst. b und Art. 10 SSG);
-b. die Verkaufsbewilligung für loses Schiesspulver (Art. 13 Abs. 4 SSV);
-c. die Ausstellung von Erwerbsscheinen für Sprengmittel und
-pyrotechnische Gegenstände (Art. 12 SSG, Art. 20 und 21 SSV);
-d. die Zuverlässigkeitsbescheinigung zur Zulassung zu Sprengkursen und prüfungen (Art. 29 Abs. 2 SSV);
-e. die Ausnahmebewilligung für die Verwendung von Schiesspulver für
-historische Anlässe und Bräuche (Art. 15 Abs. 5 SSG);
-f. die Überwachung des Verkehrs mit Sprengmitteln, pyrotechnischen
-Gegenständen und Schiesspulver (Art. 32 ff. SSV);
-g. administrative Massnahmen (Art. 35 SSG).
-2
+<sup>1</sup> Die technischen Inspektorate sind zuständig für:
 
-Die Verwaltungspolizei kann nach Weisung des Departementsvorstehers
-die Kantonspolizei für bestimmte Aufgaben beiziehen.
-Art. 3
+- a. die Überwachung der Fabrikationsbetriebe und der Hersteller-, Verkaufs- und Verbraucherlager in Bezug auf den baulichen und vorbeugenden Brandschutz;
+- b. die Beurteilung der baulichen Anforderungen an Sprengmittellager im Rahmen des Baubewilligungsverfahrens;
+- c. die Überwachung des Verkehrs mit Sprengmitteln und pyrotechnischen Gegenständen betreffend Arbeitnehmerschutz.
 
-Arbeitsinspektorat
+###### Art. 3 Zusammenarbeit
 
-Dem kantonalen Arbeitsinspektorat obliegt der Vollzug der Massnahmen
-zum Schutze der Arbeitnehmer in Betrieben, die dem Arbeitsgesetz
-unterstehen (Art. 23 und 34 SSG).
+<sup>1</sup> Die Kantonspolizei kann bei Bedarf und zur Erfüllung ihrer Aufgaben Sachverständige und kantonale Amtsstellen beiziehen.
 
-1
-2
-3
-4
+# 2. Verfahren
 
-LB XVIII, 42
-SR 941.411
-SR 941.41
-GDB 101
+###### Art. 4 Verkaufsbewilligung
 
-AB zum Sprengstoffgesetz
+<sup>1</sup> Gesuche um Bewilligungen zum Verkauf von Sprengmitteln und pyrotechnischen Gegenständen sind mit amtlichem Formular mindestens einen Monat vor Verkaufsbeginn der Kantonspolizei einzureichen.
 
-519.912
+<sup>2</sup> Die Kantonspolizei holt vor Erteilung einer Verkaufsbewilligung an Händler mit Sprengmitteln die Stellungnahme der technischen Inspektorate ein.
 
-II. Verfahren
-Art. 4
+###### Art. 5 Erwerbsschein
 
-Verkaufsbewilligung
+<sup>1</sup> Gesuche um Erwerbsscheine für Sprengmittel oder pyrotechnische Gegenstände sind mit amtlichem Formular mindestens einen Monat vor dem Erwerb bei der Kantonspolizei einzureichen.
 
-1
+<sup>2</sup> Die Kantonspolizei holt vor Erteilung eines Erwerbsscheins für Sprengmittel die Stellungnahme der technischen Inspektorate ein, ausgenommen bei Kleinverbrauchern.
 
-Gesuche um Bewilligungen zum Verkauf von Sprengmitteln und
-pyrotechnischen Gegenständen sind bei der Bewilligungsinstanz
-einzureichen. Diese holt vor Erteilung der Bewilligung beim
-Feuerwehrinspektorat die feuerpolizeiliche Genehmigung ein.
+###### Art. 6 Ausnahmebewilligung
 
-2
+<sup>1</sup> Gesuche um Ausnahmebewilligungen für die Verwendung von Schiesspulver für historische Anlässe oder für ähnliche Bräuche sind unter Angabe des Verwendungszwecks mindestens einen Monat vor dem Anlass der Kantonspolizei einzureichen. Diese holt die Stellungnahme der Einwohnergemeinde am Verwendungsort ein.
 
-Vor Erteilung der Verkaufsbewilligung für loses Schiesspulver holt die
-Bewilligungsinstanz
-die
-Zustimmung
-der
-Eidgenössischen
-Kriegsmaterialverwaltung ein.
-Art. 5
+<sup>2</sup> Für regelmässig widerkehrende historische Anlässe und Bräuche kann eine generelle Bewilligung erteilt werden.
 
-Ausnahmebewilligungen
+###### Art. 7 Gebühren
 
-1
+<sup>1</sup> Die Gebühren richten sich nach Art. 34a SprstG und Art. 113 ff. SprstV.
 
-Gesuche um Ausnahmebewilligungen für die Verwendung von
-Schiesspulver für historische Anlässe und Bräuche sind 14 Tage vor dem
-Anlass
-bei
-der
-Verwaltungspolizei
-einzureichen,
-die
-den
-Einwohnergemeindepräsidenten des Verwendungsortes um Stellungnahme
-ersucht.
+<sup>2</sup> Die Gebühren für Ausnahmebewilligungen gemäss Art. 6 dieser Ausführungsbestimmungen und die Gebühren für administrative Massnahmen gemäss Art. 35 SprstG richten sich nach Art. 42 Abs. 2 SprstG und dem Allgemeinen Gebührengesetz vom 21. April 2005[^5]. Die Gebühren bemessen sich nach Aufwand und betragen maximal Fr. 500.–.
 
-2
+# 3. Schlussbestimmungen
 
-Der Gesuchsteller hat Gewähr für eine fachgemässe Verwendung von
-Schiesspulver zu bieten sowie den Nachweis einer genügenden
-Unfallversicherung für alle Beteiligten und einer Haftpflichtversicherung für
-Drittschäden zu erbringen.
-Art. 6
+###### Art. 8 Aufhebung bisherigen Rechts
 
-Gebühren
+<sup>1</sup> Die Ausführungsbestimmungen zum Sprengstoffgesetz vom 2. Juni 1981[^6] werden aufgehoben.
 
-Gebühren für Bewilligungen und besondere Kontrollen werden im Rahmen
-von Art. 35 der Sprengstoffverordnung5, Gebühren für Ausnahmebewilligungen für die Verwendung von Schiesspulver für historische Anlässe
-und Bräuche im Rahmen von Art. 10 der Gebührenordnung für die
-Staatsverwaltung6 erhoben.
+###### Art. 9 Inkrafttreten
 
-III. Schlussbestimmungen
-Art. 7
+<sup>1</sup> Diese Ausführungsbestimmungen treten am 1. Januar 2012 in Kraft.
 
-Rechtsschutz
+OGS 2011, 78
 
-1
+# Änderungstabelle - Nach Beschluss
 
-Gegen Verfügungen der Verwaltungspolizei kann innert 20 Tagen an das
-Polizeidepartement schriftlich und begründet Beschwerde geführt werden.
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 13.12.2011 | 01.01.2012 | Erlass | Erstfassung | OGS 2011, 78 |
 
-2
+# Änderungstabelle - Nach Artikel
 
-Gegen Verfügungen und Entscheide des Polizeidepartementes kann innert
-20 Tagen an den Regierungsrat schriftlich und begründet Beschwerde
-geführt werden.
-Art. 8
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 13.12.2011 | 01.01.2012 | Erstfassung | OGS 2011, 78 |
 
-Aufhebung bisherigen Rechts
-
-Mit dem Inkrafttreten dieser Ausführungsbestimmungen werden die ihnen
-widersprechenden Vorschriften aufgehoben, insbesondere das Verbot
-betreffend den Verkauf und das Abbrennen von Knallfeuerwerk vom 3. Juli
-19617.
-Art. 9
-
-Inkrafttreten
-
-Diese Ausführungsbestimmungen treten nach Genehmigung durch den
-Bundesrat8 mit der Veröffentlichung im Amtsblatt in Kraft9.
-
-5
-6
-7
-8
-9
-
-SR 941.41
-LB XVII, 8
-LB X, 378
-Vom Bundesrat genehmigt am 25. August 1981
-In Kraft seit 11. September 1981
+[^1]: SR 941.41
+[^2]: SR 941.411
+[^3]: GDB 101.0
+[^4]: GDB 546.1, 546.111
+[^5]: GDB 643.1
+[^6]: OGS 1983, 15
