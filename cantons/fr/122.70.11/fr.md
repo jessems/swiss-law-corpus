@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.11"
 title: "Reglement über das Staatspersonal"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/23093/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/23095/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5246"
 format: "pdf"
 ---
@@ -58,17 +58,21 @@ e)
 f)
 g)
 h)
+i)
+j)
 
 122.70.11
 
 l’Université ;
-l’Hôpital cantonal ;
-l’Hôpital psychiatrique cantonal ;
-l’Etablissement cantonal des assurances sociales ;
-l’Institut agricole de l’Etat de Fribourg ;
+l’Office cantonal du matériel scolaire ;
 les Etablissements de Bellechasse ;
 l’Etablissement cantonal d’assurance des bâtiments ;
-l’Etablissement d’assurance des animaux de rente.
+l’Institut agricole de l’Etat de Fribourg ;
+l’Etablissement d’assurance des animaux de rente ;
+l’hôpital fribourgeois ;
+le Réseau fribourgeois de santé mentale ;
+l’Etablissement cantonal des assurances sociales ;
+la Caisse de prévoyance du personnel de l’Etat.
 
 CHAPITRE II
 Régime général des attributions
@@ -92,8 +96,6 @@ ans, exécutant des travaux d’entretien des routes ;
 f) le chef ou la cheffe du Service des forêts et de la faune pour le
 personnel engagé pour une durée inférieure à deux ans, rattaché à
 l’exploitation des forêts ;
-g) l’administrateur ou l’administratrice des vignes pour le personnel
-d’exploitation des domaines viticoles ;
 
 2
 
@@ -101,6 +103,8 @@ Personnel de l'Etat – R
 
 122.70.11
 
+g) l’administrateur ou l’administratrice des vignes pour le personnel
+d’exploitation des domaines viticoles ;
 h) le chef ou la cheffe du Service cantonal des contributions pour le
 personnel engagé pour une durée inférieure à deux ans, effectuant de la
 saisie et du classement ;
@@ -130,11 +134,8 @@ personnel et d’organisation, attribuer les compétences d’un chef ou d’une
 cheffe de service au ou à la responsable d’une entité organisationnelle
 subordonnée à un chef ou une cheffe de service.
 Art. 5
-
 Cadres supérieurs (art. 8 let. d LPers)
-
 1 Sont des cadres supérieurs au sens de la LPers :
-
 a) les personnes désignées à l’article 4 al. 1 et 2 ;
 b) les collaborateurs et collaboratrices désignés par la Direction ou
 l’établissement, sur le préavis du Service du personnel et
@@ -144,14 +145,14 @@ Conseil d’Etat.
 fonde sur l’évaluation de la fonction. En outre, elle se fonde sur la nature et
 le degré de la responsabilité et de la compétence décisionnelle assumées par
 le collaborateur ou la collaboratrice dans le cadre :
-a) de la direction d’une unité administrative directement subordonnée à
-une Direction ;
 3
 
 Personnel de l'Etat – R
 
 122.70.11
 
+a) de la direction d’une unité administrative directement subordonnée à
+une Direction ;
 b) de la direction d’un établissement ;
 c) de la conduite d’une entité spécialisée au sein de l’état-major d’une
 Direction ou d’un établissement ;
@@ -171,11 +172,8 @@ tâches qui lui sont dévolues par convention, le Service du personnel et
 d’organisation exerce les compétences dévolues à l’entité de gestion par le
 présent règlement.
 Art. 7
-
 b) Conférence des entités de gestion (art. 13 LPers)
-
 1 Le Service du personnel et d’organisation réunit dans une Conférence les
-
 responsables des entités de gestion.
 2 La Conférence des entités de gestion a pour objectifs :
 a) de coordonner les activités sur les plans organisationnel, informatique
@@ -189,21 +187,18 @@ présentent un intérêt commun.
 est obligatoire.
 2. Tâches générales
 Art. 8
-
 Dispositions réglementaires (art. 9 et 12 LPers)
-
-1
-
-L’élaboration de dispositions réglementaires relatives au personnel
+1 L’élaboration de dispositions réglementaires relatives au personnel
 incombe au Service du personnel et d’organisation.
-2 Toutefois, lorsque ces dispositions ne concernent que le personnel d’une
-unité administrative ou que des catégories spécifiques de personnel, leur
 4
 
 Personnel de l'Etat – R
 
 122.70.11
 
+2 Toutefois, lorsque ces dispositions ne concernent que le personnel d’une
+
+unité administrative ou que des catégories spécifiques de personnel, leur
 élaboration incombe à la Direction ou à l’établissement concerné sur la
 proposition de l’entité de gestion, en collaboration avec le Service du
 personnel et d’organisation.
@@ -225,7 +220,9 @@ l’établissement concerné. Le Conseil d’Etat approuve ces prescriptions sur
 le préavis du Service du personnel et d’organisation. Le droit du personnel
 à être consulté reste réservé.
 Art. 10
+
 Directives (art. 12 et 13 LPers)
+
 La compétence d’édicter des directives de gestion du personnel appartient
 au Service du personnel et d’organisation. Toutefois, les entités de gestion
 peuvent édicter des directives de gestion concernant le personnel qu’elles
@@ -247,15 +244,16 @@ de gestion dépendant d’un établissement, peut prévoir une délégation
 partielle de la compétence de préavis, telle qu'elle est définie à l’alinéa 1.
 En ce cas, la convention précise dans quelles situations la copie des
 décisions doit être communiquée au Service du personnel et d’organisation.
-4 Lorsque la décision n’est pas conforme au préavis ou aux directives du
-Service du personnel et d’organisation, celui-ci avise le Conseil d’Etat.
 5
 
 Personnel de l'Etat – R
 
-Art. 12
-
 122.70.11
+
+4 Lorsque la décision n’est pas conforme au préavis ou aux directives du
+
+Service du personnel et d’organisation, celui-ci avise le Conseil d’Etat.
+Art. 12
 
 Information au personnel (art. 123 LPers)
 
@@ -286,11 +284,8 @@ fonds d’entraide sociale.
 CHAPITRE III
 Procédure d’engagement
 Art. 14
-
 Conditions générales (art. 25 LPers)
-
 1 L’engagement d’un collaborateur ou d’une collaboratrice ne peut avoir
-
 lieu que si le poste à pourvoir figure au budget ou est garanti, tant sous
 l’angle de la couverture financière que sous l’angle de l’effectif,
 conformément à l’ordonnance sur la gestion des postes de travail.
@@ -343,7 +338,7 @@ d’organisation.
 d’engagement.
 Art. 17
 c) Ouverture
-La mise au concours est ouverte dès qu’est fixée la date à partir de
+1 La mise au concours est ouverte dès qu’est fixée la date à partir de
 laquelle le poste est vacant.
 2 Elle se fait sous la forme d’une annonce mentionnant notamment le poste
 à pourvoir, les exigences du poste et le délai d’inscription. Le Service du
@@ -351,7 +346,6 @@ personnel et d’organisation émet des directives de gestion concernant le
 texte de l’annonce.
 3 Sous réserve de dispositions spéciales relatives aux établissements et à
 certaines catégories de personnel, l’autorité d’engagement adresse
-1
 
 7
 
@@ -385,11 +379,8 @@ mise au concours interne est limitée à une ou plusieurs unités
 administratives spécifiques, elle est portée à la connaissance de tous les
 collaborateurs et toutes les collaboratrices des unités concernées.
 Art. 19
-
 e) Offres
-
 1 Les offres de service sont adressées à l’autorité d’engagement concernée
-
 ou à son entité de gestion. La destinataire des offres de candidatures en
 établit la liste.
 2 Les offres de service transmises par le biais d’Internet/Intranet sont prises
@@ -423,11 +414,8 @@ donnent leur préavis.
 4 L’article 16 est applicable par analogie aux cas de recours à des
 entreprises spécialisées dans la sélection de candidats ou candidates.
 Art. 21
-
 b) Cadres supérieurs et fonctions particulières (art. 26 LPers)
-
 1 L’examen de la candidature à une fonction de cadre supérieur-e comprend
-
 une évaluation complémentaire (test de personnalité par exemple) et un
 contrôle de sécurité. Le Service du personnel et d’organisation édicte des
 directives sur le déroulement de l’évaluation complémentaire et le contrôle
@@ -542,19 +530,14 @@ est engagé-e pour une durée d’un an au moins.
 du personnel de l’Etat (ci-après : la Caisse de prévoyance) et délivré au
 plus tard avec le contrat d’engagement.
 Art. 26
-
 b) Modalités (art. 28 LPers)
-
 1 La personne engagée remplit elle-même le questionnaire et le renvoie au
-
 médecin-conseil de l’Etat.
-Celui-ci détermine, dans un délai d’un mois dès réception du
+2 Celui-ci détermine, dans un délai d’un mois dès réception du
 questionnaire, si un examen médical complémentaire est nécessaire et si la
 personne engagée est apte à exercer l’activité prévue. Il transmet son
 appréciation à l’autorité d’engagement, à la Caisse de prévoyance et à la
 personne engagée.
-
-2
 
 11
 
@@ -574,10 +557,8 @@ c) Etat de santé non satisfaisant (art. 28 LPers)
 
 durablement l’activité prévue, le contrat devient caduc.
 2 L’autorité d’engagement en avise la personne engagée, sans délai et par
-
 écrit.
 3 L’engagement cesse de produire ses effets dès la réception de cet avis ou,
-
 si la personne engagée est déjà entrée en fonction, dès la fin de la semaine
 suivant la réception de l’avis.
 4 Une déclaration fausse relative à l’état de santé constitue un juste motif de
@@ -651,7 +632,6 @@ c) Cas particuliers (art. 36 LPers)
 
 prennent fin de plein droit au terme du contrat.
 2 Lorsque le contrat prévoit la possibilité d’une résiliation avant le terme et
-
 que le contrat est prévu pour une durée inférieure à deux ans, les rapports
 de service peuvent être résiliés librement par l’employeur dans le délai
 d’une semaine pour la fin d’une semaine durant les trois premiers mois,
@@ -687,7 +667,7 @@ Procédure de renvoi pour de justes motifs (art. 44 LPers)
 1 La procédure de renvoi peut être introduite dès qu’il existe des indices
 
 sérieux d’un motif de renvoi.
-Selon la nature du motif supposé et si le lien de confiance avec le
+2 Selon la nature du motif supposé et si le lien de confiance avec le
 collaborateur ou la collaboratrice n’est pas définitivement rompu, l’autorité
 d’engagement envoie un avertissement au collaborateur ou à la
 collaboratrice concerné-e, conformément à l’article 29 al. 2. Dans ce cas, la
@@ -702,8 +682,6 @@ immédiatement après avoir entendu oralement le collaborateur ou la
 collaboratrice.
 5 La décision de renvoi prend effet dès sa réception par le collaborateur ou
 la collaboratrice.
-2
-
 Art. 33
 
 Suppression de poste (art. 47 LPers)
@@ -799,81 +777,116 @@ de plein droit des rapports de service deux mois avant l’écoulement de 365
 jours complets ou partiels d’incapacité. L’article 84 est en outre réservé.
 Art. 37
 
-Retraite
-a) Age minimal et âge limite (art. 50 et 51 LPers)
-1 L’âge minimal de la retraite est fixé à 60 ans.
-2 L’âge limite de la retraite est fixé à 65 ans.
-3 Le Conseil d’Etat peut abaisser jusqu’à 57 ans l’âge limite de la retraite
-de certaines catégories de personnel en tenant compte, notamment, des
-éléments suivants :
-a) l’évolution des conditions de retraite dans des branches d’activité
-similaires régies par une convention collective ;
-
+Retraite volontaire (art. 50 LPers)
+a) Principe
+1 Avec l’accord de l’autorité d’engagement, le collaborateur ou la
+collaboratrice peut prendre une retraite partielle à la condition que l’activité
+résiduelle au service de l’Etat reste d’au moins 40 %. La retraite partielle
+peut être prise en deux étapes, le taux d’activité résiduel précité devant
+toutefois être conservé. Dans l’intérêt de l’employeur, il peut être prévu,
+avec l’accord du collaborateur ou de la collaboratrice, un taux d’activité
+résiduel inférieur à 40 %.
+2 L’Etat participe au remboursement de l’avance AVS consentie par la
+Caisse de prévoyance du personnel de l’Etat en cas de retraite totale ou de
 16
 
 Personnel de l'Etat – R
 
 122.70.11
 
-b) l’évolution des conditions de travail de la catégorie de personnel
-concerné et leur influence sur la santé au travail du personnel en âge de
-retraite.
-4 La catégorie de personnel soumise à l’abaissement de l’âge limite de la
-retraite bénéficie de l’octroi d’un pont pré-AVS égal au maximum de la
-rente AVS. Lorsque l’âge limite est fixé avant 60 ans, l’Etat et la catégorie
-de personnel concerné participent au financement du rachat de la réduction
-actuarielle.
-5 Les dispositions spéciales applicables à certaines catégories de personnel
-sont en outre réservées.
+retraite partielle autorisée par l’employeur, dans la mesure où le
+collaborateur ou la collaboratrice compte au moins treize années d’activité
+à la date prévue pour la prise de la retraite et que son comportement
+corresponde aux exigences du poste.
+3 Les années d’activité accomplies au service de l’Etat avant une
+interruption d’activité de plus de dix ans ne sont pas prises en compte.
+Art. 37a
+
+b) Montant et calcul de la participation
+de l’Etat
+1 Le montant maximal de la participation de l’Etat est égal à 90 % de la
+rente mensuelle maximale AVS, multiplié par soixante mois.
+2 Lorsque la retraite est prise dès l’âge de 60 ans révolus et est entière, la
+participation de l’Etat est égale à 90 % de la rente AVS maximale jusqu’à
+l’âge donnant droit à l’AVS ou jusqu’à l’octroi d’une rente AI.
+3 En cas de prise de la retraite avant l’âge de 60 ans, chaque mois
+d’anticipation donne lieu à une réduction proportionnelle du montant
+maximal prévu selon l’alinéa 1.
+4 En cas de retraite partielle, la participation de l’Etat, telle qu’elle découle
+des alinéas 2 et 3, est proportionnellement adaptée au pourcentage
+correspondant à la prise de la retraite.
+5 La participation de l’Etat est en outre calculée proportionnellement au
+taux d’activité moyen des sept dernières années d’activité du collaborateur
+ou de la collaboratrice au service de l’Etat. Toutefois, il est tenu compte des
+treize dernières années lorsque ce calcul est plus favorable au collaborateur
+ou à la collaboratrice.
+6 Les modalités du paiement à la Caisse de prévoyance du personnel de
+l’Etat de la participation au remboursement de l’avance AVS sont fixées
+par la législation sur la Caisse de prévoyance du personnel de l’Etat.
+Art. 37b
+
+c) Réengagement
+
+1 Dans l’intérêt de l’employeur, notamment en cas de pénurie de personnel,
+
+le collaborateur ou la collaboratrice peut être réengagé-e après la retraite
+entière ou partielle, avec son accord, pour des durées limitées.
+2 Lorsque la reprise de l’activité dépasse un mois à plein temps par année
+civile ou scolaire, le montant du salaire du collaborateur ou de la
+collaboratrice est en principe réduit du montant de la participation de l’Etat
+au remboursement de l’avance AVS, telle qu’elle était prévue avant le
+réengagement.
+
+17
+
+Personnel de l'Etat – R
+
 Art. 38
 
-b) Mise à la retraite (art. 52 à 54 LPers)
+122.70.11
 
-1 La mise à la retraite en cas d’insuffisance (art. 52 LPers) ou en cas de
+Age limite de la retraite (art. 51 LPers)
 
-suppression de poste (art. 53 LPers) peut être prononcée lorsque le
-collaborateur ou la collaboratrice est âgé-e de 57 ans au moins ou a
-accompli au moins trente-trois ans de service.
-2 La mise à la retraite peut être partielle, à raison de 50 %, ou totale.
-3 L’Etat verse au collaborateur ou à la collaboratrice mis-e à la retraite :
-a) un pont pré-AVS égal au maximum de la rente AVS et calculé selon
-l’article 39 al. 5 ;
-b) en cas de mise à la retraite avant l’âge de 60 ans, le rachat d’une partie
-de la réduction actuarielle découlant de la loi sur la Caisse de
-prévoyance du personnel de l’Etat.
-4 Les prestations de l’Etat peuvent être réduites ou supprimées quand la
-mise à la retraite est consécutive à un défaut de comportement.
-5 En cas de mise à la retraite consécutive à une suppression de poste, les
-prestations de l’Etat remplacent l’indemnité prévue à l’article 34.
-6 Dans tous les cas, les prestations de l’Etat sont proratisées en cas de
-retraite partielle.
+1 L’âge limite de la retraite est fixé à 65 ans, l’alinéa 2 étant réservé.
+2 Le collaborateur ou la collaboratrice peut demander à poursuivre son
+activité au-delà de l’âge limite de 65 ans jusqu’à l’âge de 67 ans, avec
+l’accord de l’autorité d’engagement. La demande doit être adressée à
+l’autorité d’engagement au moins six mois avant la date des 65 ans révolus.
+L’autorité d’engagement est libre de refuser cet accord, si elle estime que la
+poursuite de l’activité du collaborateur ou de la collaboratrice n’est pas
+favorable au bon fonctionnement ou au développement des activités du
+service.
+3 Les dispositions spéciales applicables à certaines catégories de personnel,
+en cas de fixation d’un âge limite inférieur ou supérieur à 65 ans, sont en
+outre réservées.
+
 Art. 39
-c) Encouragement à la retraite (art. 55 LPers)
-1 La mesure d’encouragement à la retraite peut être introduite pour tout le
-personnel ou pour des catégories spécifiques.
-2 La mesure consiste dans l’octroi, jusqu’à l’âge donnant droit à l’AVS,
-d’un pont pré-AVS égal au maximum de la rente AVS.
-3 Tous les trois ans, avant le 1er juillet, le Conseil d’Etat décide de
-l’application de la mesure d’encouragement à la prise volontaire de la
-retraite. Il tient compte pour rendre cette décision, d’une part, de
-l’évolution des conditions du travail et de leur influence sur la santé au
-17
+Mise à la retraite (art. 52 à 54 LPers)
+1 La mise à la retraite peut être partielle, à raison au plus de 60 %, ou totale.
+2 L’Etat offre les prestations suivantes au collaborateur ou à la
+collaboratrice mis-e à la retraite, sous réserve de l’alinéa 4 :
+a) une participation au remboursement de l’avance AVS, telle qu’elle est
+prévue à l’article 37a, lorsque la mise à la retraite a lieu avant l’âge
+donnant droit à une rente de vieillesse de l’AVS ;
+b) en cas de mise à la retraite avant l’âge de 60 ans, le rachat de la
+réduction actuarielle découlant de la loi sur la Caisse de prévoyance du
+personnel de l’Etat.
+3 Les prestations de l’Etat peuvent être réduites ou supprimées lorsque la
+mise à la retraite est consécutive à un défaut de comportement.
+4 En cas de mise à la retraite consécutive à une suppression de poste, les
+prestations de l’Etat sont égales à celles qui sont octroyées en vertu de
+l’alinéa 2. Toutefois, la prise en charge du remboursement de l’avance AVS
+correspond à 100 % de la rente maximale AVS, pour une activité à plein
+temps. Ces prestations remplacent l’indemnité prévue à l’article 34.
+5 Les prestations de l’Etat sont proportionnellement adaptées au
+pourcentage correspondant à la mise à la retraite partielle.
+
+18
 
 Personnel de l'Etat – R
 
 122.70.11
 
-travail du personnel en âge de retraite et, d’autre part, du maintien de
-l’autofinancement de la mesure et de la situation du marché du travail.
-4 Le pont pré-AVS est octroyé aux conditions suivantes :
-a) le collaborateur ou la collaboratrice compte au moins quinze ans
-d’activité ;
-b) un défaut de comportement ne justifie pas une mise à la retraite en
-application de l’article 38.
-5 Le pont pré-AVS est calculé selon le taux d’activité des sept dernières
-années du collaborateur ou de la collaboratrice. Toutefois, il est tenu
-compte des quinze dernières années au plus lorsque ce calcul est plus
-favorable au collaborateur ou à la collaboratrice.
 CHAPITRE V
 Durée du travail et absences
 1. Durée du travail (art. 58 LPers)
@@ -884,30 +897,17 @@ modèles de temps de travail, ainsi que les dispositions spéciales relatives à
 certaines catégories de personnel.
 2. Horaire ordinaire
 Art. 41
-
 Semaine de cinq jours (art. 58 LPers)
-
 1 La durée hebdomadaire de travail est répartie sur cinq jours.
 2 Sont réservées les dispositions spéciales relatives à certaines catégories de
-
 personnel.
 Art. 42
-
 Congé hebdomadaire (art. 58 LPers)
-
 1 Les jours de congé hebdomadaire sont le samedi et le dimanche.
 2 Toutefois, lorsque la fonction du collaborateur ou de la collaboratrice
-
 l’exige et que son cahier des charges le prévoit, le congé hebdomadaire
 peut être fixé sur d’autres jours de la semaine, en principe consécutifs ; ce
 congé doit néanmoins comprendre le dimanche au moins une fois par mois.
-
-18
-
-Personnel de l'Etat – R
-
-122.70.11
-
 Art. 43
 
 Jours chômés (art. 58 LPers)
@@ -921,7 +921,14 @@ les après-midi du 1er mai et du 24 décembre.
 2 Lorsque Noël et le Nouvel-An tombent un mardi ou un samedi, le jour
 précédant ces deux fêtes est chômé.
 3 La veille des jours fériés, le travail se termine à 16 heures.
+
+19
+
+Personnel de l'Etat – R
+
 Art. 44
+
+122.70.11
 
 b) Travail durant les jours chômés (art. 58 LPers)
 
@@ -948,23 +955,15 @@ période prolongée et de manière à faciliter le contrôle (horaire fixe).
 4 Les modalités de l’horaire mobile et de l’horaire fixe font l’objet d’un
 règlement particulier.
 Art. 46
+
 b) Horaire imposé (art. 58 LPers)
+
 Pour les fonctions qui l’exigent, l’horaire de travail peut être imposé en
 entier au collaborateur ou à la collaboratrice, à condition que le cahier des
 charges le prévoie.
-
-19
-
-Personnel de l'Etat – R
-
 Art. 47
-
-122.70.11
-
 Travail de nuit (art. 58 LPers)
-
 1 Le collaborateur ou la collaboratrice dont la fonction l’exige et dont le
-
 cahier des charges le prévoit peut être tenu-e d’accomplir une partie de son
 horaire ordinaire de travail la nuit.
 2 Est considéré comme travail de nuit le travail accompli entre 20 heures et
@@ -974,6 +973,13 @@ avec les dispositions de la législation fédérale. Elle entre progressivement
 en vigueur, jusqu’au 1er janvier 2012 au plus tard.
 4 Les prescriptions spéciales applicables à certaines catégories de personnel
 sont réservées.
+
+20
+
+Personnel de l'Etat – R
+
+122.70.11
+
 Art. 47a
 
 Compensation du travail de nuit
@@ -999,17 +1005,14 @@ ou un jour chômé (art. 59 LPers)
 des indemnités dont le montant figure en annexe III du présent règlement.
 2 Les indemnités sont cumulées pour les heures accomplies la nuit
 précédant un dimanche ou un jour chômé.
-
-20
-
-Personnel de l'Etat – R
-
-122.70.11
-
 3. Heures supplémentaires
 Art. 49
+
 Définition (art. 59 LPers)
-1 Sont des heures supplémentaires de travail les heures de travail
+
+1
+
+Sont des heures supplémentaires de travail les heures de travail
 accomplies sur ordre du supérieur ou de la supérieure ou en accord expresse
 avec celui-ci ou celle-ci en sus de l’horaire ordinaire de travail.
 2 Pour les collaborateurs et collaboratrices qui bénéficient d’un horaire
@@ -1023,6 +1026,13 @@ Limites (art. 59 LPers)
 1 Le collaborateur ou la collaboratrice ne peut être tenu-e d’accomplir plus
 
 de cent vingt heures supplémentaires par année civile.
+
+21
+
+Personnel de l'Etat – R
+
+122.70.11
+
 2 Le travail supplémentaire ne peut être étendu à la nuit, au dimanche ou à
 
 un jour chômé qu’avec le consentement du collaborateur ou de la
@@ -1053,26 +1063,22 @@ heures. Conformément à l’article 91 al. 2 LPers, le paiement des heures
 supplémentaires entraîne la remise à zéro du décompte de l’ensemble des
 heures supplémentaires.
 2 L’article 51 al. 3 n’est pas applicable.
-
-21
-
-Personnel de l'Etat – R
-
 Art. 53
-
-122.70.11
-
 c) Personnel travaillant à temps partiel
-
-1
-
-Jusqu’à concurrence de 100 % d’une activité complète, les heures
+1 Jusqu’à concurrence de 100 % d’une activité complète, les heures
 supplémentaires non compensées dans les six mois et accomplies par le
 personnel travaillant à temps partiel donnent droit à une rémunération au
 tarif horaire majoré du treizième salaire et du droit aux vacances. Elles sont
 assurées auprès de la Caisse de prévoyance.
 2 Au-delà de 100 % d’une activité complète, les heures supplémentaires
 sont traitées conformément aux articles 50 à 52.
+
+22
+
+Personnel de l'Etat – R
+
+122.70.11
+
 4. Services spéciaux (art. 59 LPers)
 Art. 54
 
@@ -1085,11 +1091,8 @@ son horaire ordinaire, un service de piquet.
 A cet effet, le collaborateur ou la collaboratrice doit être atteignable et
 pouvoir rejoindre son lieu de travail sans délai.
 Art. 55
-
 b) Service de garde
-
 1 Lorsque sa fonction l’exige et que son cahier des charges le prévoit, le
-
 collaborateur ou la collaboratrice peut être tenu-e d’accomplir, en sus de
 son horaire ordinaire, un service de garde.
 2 Durant celui-ci, il ou elle est disponible à son lieu de travail pour
@@ -1102,7 +1105,6 @@ Limites
 
 de huit jours ou nuits consécutifs de service de piquet.
 2 Le collaborateur ou la collaboratrice ne peut être tenu-e d’accomplir plus
-
 de deux jours ou deux nuits consécutifs de service de garde. Il ou elle ne
 peut être tenu-e en outre d’accomplir plus d’un week-end par mois de ce
 service.
@@ -1110,14 +1112,7 @@ service.
 travail, il peut être dérogé aux limites prévues aux alinéas 1 et 2.
 4 Les prescriptions spéciales applicables à certaines catégories de personnel
 sont réservées.
-
-22
-
-Personnel de l'Etat – R
-
 Art. 57
-
-122.70.11
 
 Indemnité de piquet
 
@@ -1128,12 +1123,15 @@ service de piquet donne droit à une indemnité de piquet dont le montant
 figure en annexe III du présent règlement.
 2 L’article 138 est réservé.
 Art. 58
-
 Compensation du service de garde et indemnité
-
 1 L’accomplissement d’un service de garde donne droit à une compensation
-
 sous forme d’heures de congé et, sous réserve de la prise en compte de
+23
+
+Personnel de l'Etat – R
+
+122.70.11
+
 l’inconvénient lié au service de garde dans l’évaluation de la fonction par
 Evalfri, à des indemnités de garde.
 2 Le service de garde est compté intégralement dans le temps de travail. Les
@@ -1145,12 +1143,8 @@ accomplies la nuit précédant un dimanche ou un jour chômé.
 4 Les prescriptions spéciales applicables à certaines catégories de personnel
 sont réservées.
 Art. 59
-
 Intervention
-
-1
-
-Lorsque le collaborateur ou la collaboratrice est appelé-e à intervenir
+1 Lorsque le collaborateur ou la collaboratrice est appelé-e à intervenir
 durant un service de piquet ou un service de garde, la durée d’intervention,
 y compris le déplacement, compte comme heure supplémentaire de travail.
 2 La compensation et la rémunération de ces heures d’intervention se font
@@ -1167,14 +1161,7 @@ b) de vingt-huit jours (cinq semaines et trois jours) à partir du début de
 l’année civile dans laquelle il ou elle a 50 ans révolus ;
 c) de trente jours (six semaines) à partir du début de l’année civile dans
 laquelle il ou elle a 58 ans révolus.
-23
-
-Personnel de l'Etat – R
-
-122.70.11
-
 2…
-
 Art. 61
 
 b) Année incomplète
@@ -1184,7 +1171,14 @@ b) Année incomplète
 ou le quitte en cours d’année, la durée des vacances est proportionnée à la
 durée d’activité.
 2 Elle se calcule selon le barème figurant en annexe I du présent règlement.
+
+24
+
+Personnel de l'Etat – R
+
 Art. 62
+
+122.70.11
 
 c) Modalités
 
@@ -1198,11 +1192,8 @@ collaborateur ou la collaboratrice en avise immédiatement le chef ou la
 cheffe de service. Sont réservées les dispositions spéciales applicables au
 personnel enseignant.
 Art. 63
-
 Réduction
-
 1 La durée des vacances est réduite si, au cours de l’année, le collaborateur
-
 ou la collaboratrice a été empêché-e de travailler durant plus de deux mois
 au total. Dans ce cas, les deux premiers mois d’absence ne sont pas pris en
 considération pour le calcul de la réduction.
@@ -1220,19 +1211,9 @@ des absences, conformément au barème figurant en annexe I du présent
 règlement. Toutefois, en cas d’absence continue durant douze mois, le
 collaborateur ou la collaboratrice n’a pas droit à des vacances.
 Art. 64
-
 Date
-
 1 La date des vacances est fixée par le chef ou la cheffe de service, compte
-
 tenu des nécessités du service et des désirs du collaborateur ou de la
-
-24
-
-Personnel de l'Etat – R
-
-122.70.11
-
 collaboratrice, en particulier de ceux qui sont motivés par sa situation
 familiale. Un plan des dates de vacances est établi au début de l’année.
 2 Les vacances peuvent être fractionnées mais doivent comprendre au
@@ -1241,6 +1222,12 @@ moins deux semaines consécutives. En outre, elles peuvent partiellement
 de travail du personnel de l’Etat.
 3 Le collaborateur ou la collaboratrice peut, avec l’autorisation du chef ou
 de la cheffe de service, reporter à l’année suivante la moitié au plus de ses
+25
+
+Personnel de l'Etat – R
+
+122.70.11
+
 vacances annuelles. Dans tous les cas, le report ne peut excéder quatre
 semaines.
 4 Exceptionnellement, l’autorité d’engagement peut autoriser une année un
@@ -1261,7 +1248,6 @@ Remplacement en argent
 
 remplacées par des prestations en argent ou d’autres avantages.
 2 Lorsque ces rapports cessent en cours d’année, les vacances qui n’ont pas
-
 été prises sont compensées par un supplément de traitement correspondant
 à la durée de ces vacances ; celles qui ont été prises au-delà de la durée
 réglementaire donnent lieu à une réduction correspondante de traitement.
@@ -1277,12 +1263,6 @@ Congés payés de courte durée (art. 118 LPers)
 a) Cas ordinaires
 1 Un congé payé est accordé par le chef ou la cheffe de service dans les cas
 suivants :
-25
-
-Personnel de l'Etat – R
-
-122.70.11
-
 a) mariage ou enregistrement du partenariat d’un
 collaborateur ou d’une collaboratrice
 3 jours
@@ -1291,6 +1271,13 @@ du frère, de la sœur, du père ou de la mère du
 collaborateur ou de la collaboratrice
 1 jour
 c) …
+
+26
+
+Personnel de l'Etat – R
+
+122.70.11
+
 d) décès du conjoint, du ou de la partenaire enregistré-e,
 d’un enfant ou d’une personne faisant ménage commun
 avec le collaborateur ou la collaboratrice
@@ -1337,13 +1324,7 @@ ou la cheffe de service.
 3 Hormis le cas du mariage ou de l’enregistrement du partenariat du
 collaborateur ou de la collaboratrice, le congé ne peut être pris que lors de
 l’événement qui le justifie et les jours qui le suivent.
-26
-
-Personnel de l'Etat – R
-
 Art. 68
-
-122.70.11
 
 b) Autres cas (art. 118 LPers)
 
@@ -1352,6 +1333,12 @@ b) Autres cas (art. 118 LPers)
 motifs que ceux qui sont prévus à l’article 67 appartient :
 a) aux chefs ou cheffes de service, pour des congés allant jusqu’à un jour
 par an, lorsqu’il s’agit d’obligations du collaborateur ou de la
+27
+
+Personnel de l'Etat – R
+
+122.70.11
+
 collaboratrice ne pouvant d’aucune façon être exécutées en dehors des
 heures de travail ;
 b) aux entités de gestion, sur le préavis du service concerné, jusqu’à cinq
@@ -1363,11 +1350,8 @@ concernant l’octroi de congés pour des motifs déterminés (par ex. : cours
 « Jeunesse et Sport »). La compétence d’accorder des congés dans le cadre
 de telles directives appartient aux chefs et cheffes de service.
 Art. 69
-
 Congés payés de longue durée (art. 118 LPers)
-
 1 La compétence d’octroyer des congés payés d’une durée supérieure à
-
 quinze jours appartient aux Directions et établissements, sur le préavis du
 Service du personnel et d’organisation.
 2 L’octroi du congé est subordonné à une convention passée entre le
@@ -1391,16 +1375,16 @@ b) aux entités de gestion, sur le préavis du service concerné, pour les
 congés de onze à vingt jours ;
 c) aux Directions et établissements, sur le préavis de l’entité de gestion,
 pour les congés de plus de vingt jours.
-27
+2 Sauf cas exceptionnel soumis à la décision du Conseil d’Etat, la durée
+d’un congé non payé ne peut excéder deux ans.
+
+28
 
 Personnel de l'Etat – R
 
-122.70.11
-
-2 Sauf cas exceptionnel soumis à la décision du Conseil d’Etat, la durée
-
-d’un congé non payé ne peut excéder deux ans.
 Art. 71
+
+122.70.11
 
 Avis préalable
 
@@ -1410,7 +1394,7 @@ hiérarchique.
 7. Charge publique (art. 119 LPers)
 Art. 72
 Compétence d’octroi et durée du congé
-La compétence d’autoriser un collaborateur ou une collaboratrice à
+1 La compétence d’autoriser un collaborateur ou une collaboratrice à
 accepter une charge publique et de lui accorder un congé payé pour
 l’exercice de celle-ci appartient aux Directions et aux établissements, sur le
 préavis de l’entité de gestion.
@@ -1419,8 +1403,6 @@ considérées comme charges publiques et édicte des directives sur la durée
 des congés payés. Dans tous les cas, elle ne peut dépasser quinze jours par
 année civile pour l’ensemble des charges assumées par un collaborateur ou
 une collaboratrice.
-1
-
 Art. 73
 
 Absence supplémentaire
@@ -1443,20 +1425,17 @@ charge.
 8. Années de service (art. 47 al. 4 LPers)
 Art. 75
 1 Comptent comme années de service toutes les années durant lesquelles le
-
 collaborateur ou la collaboratrice a travaillé pendant six mois au moins et a
 perçu pour cette activité un traitement mensualisé.
-
-28
+2 Toutefois, en cas d’interruption d’activité de plus de deux ans, les années
+d’activité précédant cette interruption ne comptent pas comme années de
+service. Les dispositions transitoires sont réservées.
+29
 
 Personnel de l'Etat – R
 
 122.70.11
 
-2 Toutefois, en cas d’interruption d’activité de plus de deux ans, les années
-
-d’activité précédant cette interruption ne comptent pas comme années de
-service. Les dispositions transitoires sont réservées.
 CHAPITRE VI
 Protection sociale
 1. Maladie ou accident (art. 108 et 109 LPers)
@@ -1498,7 +1477,8 @@ Prime d’assurance-accidents obligatoire (LAA)
 La part de la prime d’assurance LAA due pour les accidents non
 professionnels est à la charge du personnel. Elle est prélevée directement
 sur le traitement.
-29
+
+30
 
 Personnel de l'Etat – R
 
@@ -1550,7 +1530,7 @@ a) Personnel engagé pour une durée indéterminée
 1 Sous réserve de l’alinéa 2, le congé de maternité peut être pris en partie
 avant et en totalité ou en partie après l’accouchement. La part du congé de
 maternité prise après l’accouchement n’est pas fractionnable.
-30
+31
 
 Personnel de l'Etat – R
 
@@ -1601,7 +1581,7 @@ au lieu de travail ou à proximité de celui-ci peut comptabiliser comme
 temps de travail tout le temps consacré à l’allaitement pendant le temps
 bloqué.
 
-31
+32
 
 Personnel de l'Etat – R
 
@@ -1629,12 +1609,10 @@ d’employeur due à la Caisse de prévoyance continue d’être payée par
 l’Etat.
 2a. Congé de paternité (art. 114a LPers)
 Art. 86a Congé de paternité
-Sur présentation de l’acte de naissance ou d’une pièce officielle, le
+1 Sur présentation de l’acte de naissance ou d’une pièce officielle, le
 collaborateur a droit à un congé payé de paternité de cinq jours ouvrables.
 2 Le congé peut être pris en une fois ou fractionné. Il doit être pris au plus
 tard dans l’année qui suit la naissance. L’article 71 est applicable.
-1
-
 3. Service militaire, service civil ou de protection civile (art. 111 LPers)
 Art. 87
 Durée du droit au traitement
@@ -1646,7 +1624,7 @@ deux mois au plus. Si le collaborateur ou la collaboratrice quitte l’Etat
 l’année suivante, il ou elle est alors tenu-e de rembourser pro rata temporis
 la part de traitement versée en trop.
 
-32
+33
 
 Personnel de l'Etat – R
 
@@ -1671,12 +1649,10 @@ fonction de la classification des fonctions concernées.
 être subdivisés en demi-paliers.
 Art. 90
 Publication (art. 79 LPers)
-Le Conseil d’Etat fixe l’échelle générale et l’échelle spéciale des
+1 Le Conseil d’Etat fixe l’échelle générale et l’échelle spéciale des
 traitements par voie d’ordonnance.
 2 Il fixe les barèmes particuliers dans les réglementations spécifiques aux
 catégories de personnel concernées.
-1
-
 Art. 91
 
 Adaptation au renchérissement (art. 81 LPers )
@@ -1685,10 +1661,8 @@ Adaptation au renchérissement (art. 81 LPers )
 
 des échelles et des barèmes particuliers au renchérissement.
 2 Pour calculer le renchérissement, le Conseil d’Etat se fonde sur l’indice
-
 suisse des prix à la consommation du mois de novembre.
 3 La première fois avec effet au 1er janvier 2007, le Conseil d’Etat procède
-
 obligatoirement à une adaptation des échelles et des barèmes particuliers,
 conformément à l’article 81 al. 3 LPers. L’adaptation porte au plus sur la
 différence entre l’indice suisse des prix à la consommation de novembre
@@ -1700,7 +1674,7 @@ a) En général
 1 Le Conseil d’Etat rend chaque année une décision relative à l’adaptation
 des échelles et des barèmes particuliers à l’évolution des salaires réels.
 
-33
+34
 
 Personnel de l'Etat – R
 
@@ -1748,7 +1722,7 @@ Traitement de base
 Le traitement de base est égal au traitement de référence adapté au
 renchérissement.
 
-34
+35
 
 Personnel de l'Etat – R
 
@@ -1795,7 +1769,7 @@ treizième salaire compris.
 2 Le Conseil d’Etat décide de l’octroi et du montant de la prestation, sur la
 proposition de l’autorité d’engagement munie du préavis du Service du
 personnel et d’organisation.
-35
+36
 
 Personnel de l'Etat – R
 
@@ -1806,12 +1780,8 @@ Personnel de l'Etat – R
 d’un rapport périodique adressé au Conseil d’Etat par l’autorité
 d’engagement. Le Service du personnel et d’organisation donne son
 préavis.
-Art. 100
-
-Octroi à une catégorie de personnel (art. 84 LPers)
-
+Art. 100 Octroi à une catégorie de personnel (art. 84 LPers)
 1 La prestation liée au marché du travail peut être octroyée à un ensemble
-
 de collaborateurs et collaboratrices exerçant la même fonction lorsque les
 règles ordinaires applicables en matière de rémunération et la classification
 des fonctions ne permettent pas d’engager ou de conserver les
@@ -1837,7 +1807,7 @@ conformément à l’article 98, la prestation liée au marché du travail n’e
 pas prise en compte pour le paiement des heures supplémentaires.
 5. Paiement à l’heure effective
 Art. 102
-Sous réserve de dispositions spéciales applicables à une catégorie de
+1 Sous réserve de dispositions spéciales applicables à une catégorie de
 personnel, le tarif horaire correspond au traitement de base mensuel, divisé
 par 182.
 2 Le tarif horaire est majoré d’un montant correspondant au treizième
@@ -1845,9 +1815,8 @@ salaire, égal à 8,33 % du tarif horaire, d’un montant correspondant au droit
 aux vacances, et d’un montant correspondant aux jours chômés égal pour le
 personnel administratif à 4 % du tarif horaire et pour le personnel
 enseignant à 2 %.
-1
 
-36
+37
 
 Personnel de l'Etat – R
 
@@ -1898,7 +1867,7 @@ c) les absences au cours de l’année précédente, à l’exclusion de celles 
 sont dues aux vacances, à la maladie ou à l’accident professionnels ou
 encore au congé de maternité, ont dépassé six mois ;
 
-37
+38
 
 Personnel de l'Etat – R
 
@@ -1915,12 +1884,8 @@ d’engagement.
 l’augmentation annuelle des collaborateurs et des collaboratrices dont le
 traitement est classé dans l’échelle spéciale sont réservées.
 7. Promotion et changement de poste
-Art. 107
-
-Promotion sans changement de fonction
-
+Art. 107 Promotion sans changement de fonction
 1 Constitue une promotion sans changement de fonction le passage d’une
-
 classe de traitement à une autre sans changement de la fonction de
 référence, conformément au tableau de classification des fonctions arrêté
 par le Conseil d’Etat.
@@ -1948,7 +1913,7 @@ Service du personnel et d’organisation, dans le cadre budgétaire prévu et
 aux conditions alternatives suivantes :
 a) en cas de repourvue d’un poste vacant ;
 
-38
+39
 
 Personnel de l'Etat – R
 
@@ -1964,12 +1929,8 @@ avant la décision de promotion.
 moins égal à l’ancien traitement majoré de la valeur d’un palier de la
 nouvelle classe.
 5 Sont réservés les cas soumis aux articles 34 et 35 LPers.
-Art. 109
-
-Changement de poste
-
+Art. 109 Changement de poste
 1 Constitue un changement de poste le transfert à un nouveau poste à la
-
 suite de :
 a) l’occupation d’un autre poste correspondant à la même fonction de
 référence ;
@@ -1979,30 +1940,20 @@ supérieure à celle qui était précédemment exercée.
 L’ancien traitement n’est pas garanti.
 3 Sont réservés les cas soumis aux articles 34 et 35 LPers.
 8. Allocation d’employeur pour enfant (art. 96 LPers)
-Art. 110
-
-Montant
-
+Art. 110 Montant
 1 Le montant de l’allocation est de :
-
 a) 150 francs pour chacun des deux premiers enfants ;
 b) 75 francs pour le troisième enfant et chacun des suivants.
 2 L’allocation est versée en proportion du taux d’activité du collaborateur
 ou de la collaboratrice. L’article 112 est réservé.
-Art. 111
-
-Naissance et extinction
-
+Art. 111 Naissance et extinction
 1 L’allocation n’est due que pour autant qu’un traitement mensualisé soit
-
 dû.
-L’allocation est versée dès et y compris le mois au cours duquel les
+2 L’allocation est versée dès et y compris le mois au cours duquel les
 conditions de l’article 96 LPers se réalisent et jusqu’à la fin du mois au
 cours duquel ces conditions cessent d’exister.
 
-2
-
-39
+40
 
 Personnel de l'Etat – R
 
@@ -2014,9 +1965,8 @@ Le droit à l’allocation doit être invoqué par le collaborateur ou la
 collaboratrice. Il n’est pas octroyé avec un effet rétroactif de plus de deux
 ans lorsque le collaborateur ou la collaboratrice a négligé de faire valoir son
 droit en temps utile.
-
 Art. 112 Répartition de l’allocation
-Lorsque deux personnes peuvent prétendre à l’octroi d’une allocation
+1 Lorsque deux personnes peuvent prétendre à l’octroi d’une allocation
 pour le même enfant, l’allocation est versée à celle des deux qui travaille à
 temps complet. Lorsqu’elles travaillent toutes deux à temps complet,
 chacune reçoit la moitié de l’allocation.
@@ -2030,8 +1980,6 @@ fixée en proportion du taux d’activité au service de l’Etat. L’allocatio
 versée par l’institution subventionnée est fixée en complément de celle de
 l’Etat, jusqu’à concurrence d’une allocation complète, en proportion du
 taux d’activité au service de l’institution subventionnée.
-1
-
 9. Gratification d’ancienneté (art. 98 LPers)
 Art. 113
 
@@ -2058,7 +2006,7 @@ responsable du versement des salaires, la gratification d’ancienneté est
 payée le mois de l’échéance du droit. A défaut d’indications, la
 gratification d’ancienneté est versée intégralement en argent.
 
-40
+41
 
 Personnel de l'Etat – R
 
@@ -2104,7 +2052,7 @@ valeur d’un palier.
 3 L’octroi de l’indemnité est décidé par l’autorité d’engagement, sur le
 préavis du Service du personnel et d’organisation.
 
-41
+42
 
 Personnel de l'Etat – R
 
@@ -2135,12 +2083,11 @@ Art. 120
 Frais indemnisés
 
 1 Les frais de déplacement doivent être limités au nécessaire.
-2
-
-Ne sont indemnisés que les frais effectivement supportés par le
+2 Ne sont indemnisés que les frais effectivement supportés par le
 collaborateur ou la collaboratrice.
 3 L’octroi de l’indemnité peut toujours être subordonné à la production de
 pièces justificatives.
+
 Art. 121
 
 Décompte et versement
@@ -2151,7 +2098,7 @@ chef ou à la cheffe de service. Celui-ci ou celle-ci le vérifie et en atteste 
 justification en le signant avant de le transmettre à l’entité de gestion
 concernée.
 
-42
+43
 
 Personnel de l'Etat – R
 
@@ -2182,22 +2129,17 @@ public.
 chef ou à la cheffe de service pour l’autorisation accordée de cas en cas.
 Elle appartient à la Direction ou à l’établissement pour l’autorisation
 accordée d’une manière générale.
-Art. 124
-
-b) Autorisation générale
-
+Art. 124 b) Autorisation générale
 1 L’autorisation générale est octroyée au collaborateur ou à la collaboratrice
-
 dont la fonction exige des déplacements fréquents.
 2 Le collaborateur ou la collaboratrice doit être au bénéfice d’une assurance
-
 responsabilité civile à garantie illimitée et d’une assurance casco partielle
 couvrant vol, incendie et bris de glace.
 3 Le collaborateur ou la collaboratrice doit au surplus s’engager à conduire
 son véhicule lui-même lors de tout déplacement de service.
 4 L’autorisation générale est valable tant que l’exige la fonction.
 
-43
+44
 
 Personnel de l'Etat – R
 
@@ -2248,7 +2190,7 @@ La Direction ou l’établissement concerné règle, en accord avec le Service
 du personnel et d’organisation, l’octroi d’une indemnité supplémentaire au
 collaborateur ou à la collaboratrice qui utilise régulièrement son véhicule
 pour des transports de matériel ou sur des chemins difficiles.
-44
+45
 
 Personnel de l'Etat – R
 
@@ -2284,24 +2226,21 @@ le collaborateur ou la collaboratrice, dans des limites raisonnables, pour les
 nuitées passées lors d’un déplacement de service.
 3a. Indemnités de repas et de collation au lieu de travail
 Art. 129a Indemnité durant le travail de jour
-Lorsque le collaborateur ou la collaboratrice ne peut rentrer à son
+1 Lorsque le collaborateur ou la collaboratrice ne peut rentrer à son
 domicile pour y prendre son repas en raison d’un lieu de travail mobile (p.
 ex. chantier), il ou elle a droit à une indemnité de repas dont le montant est
 fixé dans l’annexe III du présent règlement.
 2 La pause minimale de trois quarts d’heure, destinée à la consommation du
 repas, ne compte pas comme temps de travail.
-1
 
-45
+46
 
 Personnel de l'Etat – R
 
 122.70.11
 
 Art. 129b Indemnités durant le travail de nuit
-1
-
-Le personnel tenu de travailler entre 20 et 6 heures a droit à des
+1 Le personnel tenu de travailler entre 20 et 6 heures a droit à des
 indemnités pour une collation ou un repas, dont les montants sont fixés
 dans l’annexe III du présent règlement.
 2 L’indemnité de collation est octroyée à la condition que le collaborateur
@@ -2317,6 +2256,7 @@ indemnités de collation et de repas soit sont remplacées par ces prestations,
 soit correspondent au plus au prix d’acquisition de celles-ci.
 6 Le temps passé à consommer la collation ou le repas compte comme
 temps de travail.
+
 4. Indemnité en cas de dommage (art. 101 LPers)
 Art. 130
 
@@ -2340,8 +2280,7 @@ collaboratrice
 1 Lorsqu’un collaborateur ou une collaboratrice a subi, dans l’exercice de
 ses fonctions, des dégâts à ses vêtements ou à d’autres effets personnels,
 l’Etat peut prendre à sa charge tout ou partie du dommage.
-
-46
+47
 
 Personnel de l'Etat – R
 
@@ -2351,13 +2290,11 @@ Personnel de l'Etat – R
 
 grave du collaborateur ou de la collaboratrice.
 3 La Direction ou l’établissement concerné décide de l’application de la
-
 présente disposition, en accord avec le Service du personnel et
 d’organisation.
 5. Adaptation des indemnités
 Art. 132
 1 Les montants des indemnités prévues aux articles 48, 51, 57, 58 et 136 à
-
 138 du présent règlement sont adaptés tous les deux ans à l’évolution de
 l’indice des prix à la consommation, pour autant que cet indice ait subi une
 modification d’au moins 10 %. Toutefois, après consultation du personnel
@@ -2381,7 +2318,7 @@ prix du marché et compte tenu d’éventuels avantages ou inconvénients de
 service.
 2 Il est adapté tous les deux ans à l’évolution du prix du marché.
 
-47
+48
 
 Personnel de l'Etat – R
 
@@ -2412,8 +2349,12 @@ ponctuelles prévues à l’article 48 pour le travail accompli, dans le cadre d
 l’horaire ordinaire, la nuit, le dimanche ou un jour chômé ne sont versées à
 ces agents et agentes de détention que pour le montant dépassant
 l’indemnité forfaitaire mensuelle.
-Art. 137 Gardes-faune
+Art. 137
+
+Gardes-faune
+
 1 En lieu et place des indemnités prévues par les articles 48, 57 et 58, les
+
 gardes-faune touchent une indemnité forfaitaire mensuelle dont le montant
 est fixé dans l’annexe III du présent règlement.
 2…
@@ -2430,7 +2371,7 @@ Art. 139 Personnel agricole
 La Direction ou l’établissement auquel est rattachée une catégorie de
 personnel agricole peut fixer la durée du travail de cette catégorie jusqu’à
 
-48
+49
 
 Personnel de l'Etat – R
 
@@ -2458,12 +2399,8 @@ heure et demie de congé pour une heure de travail.
 5 Les heures supplémentaires visées à l’alinéa 3 qui n’ont pas pu être
 compensées sont rémunérées au taux horaire du traitement mensuel,
 augmenté de 50 %.
-Art. 141
-
-b) Indemnité kilométrique
-
+Art. 141 b) Indemnité kilométrique
 1 Le cantonnier ou la cantonnière des routes cantonales engagé-e avant le
-
 31 décembre 1972 a droit à une indemnité kilométrique pour les trajets
 effectués entre son domicile et son lieu de travail. Le montant de
 l’indemnité kilométrique est celui qui est fixé dans l’annexe II du présent
@@ -2478,7 +2415,7 @@ rapports de travail peut être appelée à rendre un avis sur un recours dirigé
 contre une décision de première instance portant sur les rapports de service
 de droit public et comprenant une discrimination au sens de la loi fédérale
 
-49
+50
 
 Personnel de l'Etat – R
 
@@ -2524,7 +2461,7 @@ la fin d’un mois.
 3 Reste réservée l’ouverture éventuelle d’une procédure de résiliation selon
 l’article 60 LStP avant l’entrée en vigueur de la LPers ; dans ce cas, la
 
-50
+51
 
 Personnel de l'Etat – R
 
@@ -2568,17 +2505,13 @@ la fin d’un mois.
 vigueur de la LPers, selon les articles 49 et suivants RPAT ; dans ce cas, la
 procédure se poursuit selon les règles du RPAT même après l’entrée en
 vigueur de la LPers.
-Art. 146
-
-b) au service de l’Etat depuis moins d’un an
-
+Art. 146 b) au service de l’Etat depuis moins d’un an
 1 Le collaborateur ou la collaboratrice au service de l’Etat depuis moins
-
 d’un an est considéré-e au 1er janvier 2003 comme étant en période
 probatoire au sens de l’article 31 LPers. Toutefois, le délai de résiliation est
 fixé d’emblée à un mois dès le 1er janvier 2003.
 
-51
+52
 
 Personnel de l'Etat – R
 
@@ -2617,7 +2550,6 @@ er
 2003
 Art. 149
 1 Le décompte des années de service accomplies par le personnel soumis à
-
 la LStP avant le 1er janvier 2003 se fait conformément à la LStP, sous
 réserve de l’alinéa 3.
 2 Le décompte des années de service du personnel non soumis à la LStP est
@@ -2629,7 +2561,7 @@ d’activité déployées, sous un autre statut, sans interruption de plus de de
 mois depuis le 1er janvier 1994 sont ajoutées aux années déjà reconnues.
 Elles ne peuvent toutefois pas fonder un droit à la prime de fidélité.
 
-52
+53
 
 Personnel de l'Etat – R
 
@@ -2649,7 +2581,7 @@ pas un droit au strict maintien de son horaire d’enseignement au-delà de
 l’année scolaire en cours. L’article 33 al. 1 let. d et e est applicable.
 4. Passage du régime LPP au régime de pensions
 Art. 151
-Le collaborateur ou la collaboratrice au régime LPP est transféré au
+1 Le collaborateur ou la collaboratrice au régime LPP est transféré au
 régime de pensions avec effet au 1er janvier 2003 lorsque son engagement
 n’est pas limité à une date antérieure au 1er janvier 2004 ou qu’il ou elle n’a
 pas donné sa démission avant le 1er janvier 2003.
@@ -2660,22 +2592,16 @@ en vertu de l’article 42 de la loi sur la Caisse de prévoyance du personnel
 de l’Etat a le choix de rester au régime LPP. La Caisse de prévoyance
 communique au collaborateur ou à la collaboratrice le montant du rachat
 obligatoire et impartit à celui-ci ou à celle-ci un délai pour se déterminer.
-1
-
 5. Passage au nouveau système salarial
-Art. 152
-
-Fixation du traitement dans la nouvelle échelle générale
-
+Art. 152 Fixation du traitement dans la nouvelle échelle générale
 1 Au 1er janvier 2004, le passage de l’ancienne échelle des traitements à la
-
 nouvelle échelle générale se fait sur la base des principes suivants :
 a) lorsque l’ancien traitement était fixé en classe de fonction, le nouveau
 traitement est fixé dans la nouvelle échelle, à la classe correspondante
 (numérotation identique de la classe), au niveau du palier supérieur le
 plus proche de l’ancien traitement ;
 
-53
+54
 
 Personnel de l'Etat – R
 
@@ -2695,8 +2621,9 @@ Art. 153
 
 Fixation du traitement dans la nouvelle échelle spéciale
 
-1 Au 1er janvier 2004, le passage de l’ancienne échelle hors classe des
+1 Au 1er
 
+janvier 2004, le passage de l’ancienne échelle hors classe des
 traitements à la nouvelle échelle spéciale se fait sur la base des principes
 suivants :
 a) lorsque l’ancien traitement était fixé dans la classe normalement
@@ -2725,7 +2652,7 @@ au 1er juillet ou au 1er septembre 2004, elle bénéficie au 1er janvier 2004 de
 l’octroi d’un palier supplémentaire.
 3 Le passage dans les nouvelles échelles de traitements s’effectue ensuite
 conformément aux articles 152 et 153.
-54
+55
 
 Personnel de l'Etat – R
 
@@ -2739,19 +2666,15 @@ Prime de fidélité (art. 137 LPers)
 
 niveau acquis par le collaborateur ou la collaboratrice.
 2 Ce montant est versé chaque année au mois de décembre, en fonction du
-
 taux moyen d’activité sur l’année.
-Tant que le traitement est augmenté chaque année conformément à
+3 Tant que le traitement est augmenté chaque année conformément à
 l’article 93 du présent règlement, le montant de la prime de fidélité est
 diminué de la moitié de l’augmentation. La diminution est calculée au
 prorata du taux d’activité du collaborateur ou de la collaboratrice.
-
-3
-
 CHAPITRE XI
 Dispositions finales
 Art. 156 Abrogations
-Le règlement du 10 juillet 1985 du personnel de l’Etat (RPE ; RSF
+1 Le règlement du 10 juillet 1985 du personnel de l’Etat (RPE ; RSF
 122.70.11) est abrogé, sous réserve des articles 135 à 145 qui restent
 applicables jusqu’à l’entrée en vigueur de l’ordonnance relative à la
 formation continue et à l’introduction d’un système d’encouragement des
@@ -2764,13 +2687,11 @@ personnel de l’Etat non soumis à la loi sur le statut du personnel de
 l’Etat (RSF 122.70.41) ;
 c) l’arrêté du 17 novembre 1981 fixant le statut du personnel de nettoyage
 engagé sous contrat de droit privé (RSF 122.70.53).
-1
-
 Art. 157 Entrée en vigueur
 Le présent règlement entre en vigueur le 1er janvier 2003, à l’exception des
 articles 36 et 76 à 157 qui entrent en vigueur le 1er janvier 2004.
 
-55
+56
 
 122.70.11
 
@@ -2908,7 +2829,7 @@ forfaitaire prévue à l’article 126 al. 2
 56
 32
 
-56
+57
 
 122.70.11
 
@@ -2964,7 +2885,7 @@ autre collaboratrice
 état au 1.1.2000
 état au 1.1.2000
 
-57
+58
 
 Personnel de l'Etat – R
 
@@ -3017,7 +2938,7 @@ relative à la formation continue et à l’introduction d’un système
 d’encouragement des inventions et suggestions du personnel
 (art. 156 al. 1 du RPers)
 
-58
+59
 
 Personnel de l'Etat – R
 
@@ -3067,7 +2988,7 @@ prendre en charge ses frais, en tout ou en partie.
 séminaire pour l’accomplissement des tâches actuelles ou futures du
 collaborateur au service de l’Etat.
 
-59
+60
 
 Personnel de l'Etat – R
 
@@ -3116,16 +3037,12 @@ inventions du collaborateur.
 2 Au surplus, lorsqu’une invention au sens de l’article 332 al. 1 du code des
 obligations présente une valeur économique notable pour l’Etat, le Conseil
 d’Etat alloue une récompense équitable à l’auteur.
-Art. 144
-
-Suggestions
-
+Art. 144 Suggestions
 1 Lorsqu’un collaborateur formule une suggestion propre à améliorer les
-
 méthodes ou les moyens de travail de manière durablement avantageuse
 pour un service, une rétribution équitable peut lui être octroyée.
 
-60
+61
 
 Personnel de l'Etat – R
 
@@ -3143,4 +3060,4 @@ Les décisions fondées sur les articles 143 et 144 sont prises sur préavis de
 la Commission consultative permanente pour les questions de personnel et
 sur proposition de la Direction intéressée.
 
-61
+62
