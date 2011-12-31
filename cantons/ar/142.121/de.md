@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.121"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2011-09-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/142.121/versions/563/show_as_json"
+version: "2012-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/142.121/versions/676/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2437"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Regierungs- und Verwaltungsorganisationsgesetz
 
 (Organisationsverordnung, OrV)
 
-vom 31.05.2005 (Stand 01.09.2011)
+vom 31.05.2005 (Stand 01.01.2012)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -420,7 +420,7 @@ verordnet:
 - a) Gesundheitsplanung
 - b) Planung und Sicherstellung der ambulanten und stationären Gesundheitsversorgung
 - c) Planung der Alters- und Pflegeheimplätze
-- d) Führung des Spitalverbundes Appenzell Ausserrhoden und Planung der Rahmenbedingungen
+- d) \* Aufsicht über den Spitalverbund Appenzell Ausserrhoden
 - e) Bewilligung der ausserkantonalen Hospitalisation
 - f) Bewilligungen für und Aufsicht über die Institutionen des Gesundheitswesens
 - g) Bewilligungen für und Aufsicht über die Gesundheitsfachpersonen
@@ -690,37 +690,38 @@ Lf. Nr. / Abl. 904
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 31.05.2005 | 01.06.2005 | Erlass | Erstfassung | 904 |
-| 24.04.2007 | 01.05.2007 | Art. 44 Abs. 4, a) | geändert | 983 |
-| 01.05.2007 | 01.05.2007 | Art. 44 Abs. 1, a) | geändert | 984 |
-| 01.05.2007 | 01.05.2007 | Art. 44 Abs. 2, a) | geändert | 984 |
-| 11.12.2007 | 01.01.2008 | Art. 8 Abs. 2, c) | geändert | 1065 |
-| 11.12.2007 | 01.01.2008 | Art. 14a | eingefügt | 1065 |
-| 11.12.2007 | 01.01.2008 | Art. 16 Abs. 1 | geändert | 1065 |
-| 11.12.2007 | 01.01.2008 | Art. 19 Abs. 1, a) | geändert | 1065 |
-| 11.12.2007 | 01.01.2008 | Art. 19 Abs. 1, b) | geändert | 1065 |
-| 11.12.2007 | 01.01.2008 | Art. 27a | eingefügt | 1065 |
-| 11.12.2007 | 01.01.2008 | Art. 39 Abs. 2 | eingefügt | 1065 |
-| 11.12.2007 | 01.01.2008 | Art. 41 | Titel geändert | 1065 |
-| 11.12.2007 | 01.01.2008 | Art. 41a | eingefügt | 1065 |
-| 11.12.2007 | 01.01.2008 | Art. 42 Abs. 1, a) | geändert | 1065 |
-| 11.12.2007 | 01.01.2008 | Art. 42 Abs. 2 | geändert | 1065 |
-| 11.12.2007 | 01.01.2008 | Art. 42 Abs. 3 | geändert | 1065 |
-| 11.12.2007 | 01.01.2008 | Art. 42 Abs. 4 | geändert | 1065 |
-| 11.12.2007 | 01.01.2008 | Art. 42 Abs. 5 | geändert | 1065 |
-| 11.12.2007 | 01.01.2008 | Art. 42 Abs. 7 | geändert | 1065 |
-| 11.12.2007 | 01.01.2008 | Art. 42 Abs. 8 | geändert | 1065 |
-| 11.12.2007 | 01.01.2008 | Art. 43 Abs. 1 | geändert | 1065 |
-| 11.12.2007 | 01.01.2008 | Art. 44 Abs. 1, a) | geändert | 1065 |
-| 11.12.2007 | 01.01.2008 | Art. 44 Abs. 6, a) | geändert | 1065 |
-| 11.12.2007 | 01.01.2008 | Art. 44 Abs. 7 | geändert | 1065 |
-| 11.12.2007 | 01.01.2008 | Art. 44 Abs. 8 | geändert | 1065 |
-| 11.12.2007 | 01.01.2008 | Titel 4a. | eingefügt | 1065 |
-| 11.12.2007 | 01.01.2008 | Art. 45a | eingefügt | 1065 |
-| 11.12.2007 | 01.01.2008 | Art. 45b | eingefügt | 1065 |
-| 11.12.2007 | 01.01.2008 | Art. 45c | eingefügt | 1065 |
-| 11.12.2007 | 01.01.2008 | Art. 45d | eingefügt | 1065 |
+| 15.02.2001 | 01.03.2011 | Art. 44 Abs. 5, a), 2. | geändert | 1185 / 2011, S. 168 |
+| 24.04.2007 | 01.05.2007 | Art. 44 Abs. 4, a) | geändert | 983 / 2007, S. 378 |
+| 01.05.2007 | 01.05.2007 | Art. 44 Abs. 1, a) | geändert | 984 / 2007, S. 392 |
+| 01.05.2007 | 01.05.2007 | Art. 44 Abs. 2, a) | geändert | 984 / 2007, S. 392 |
+| 11.12.2007 | 01.01.2008 | Art. 8 Abs. 2, c) | geändert | 1065 / 2007, S. 1419 |
+| 11.12.2007 | 01.01.2008 | Art. 14a | eingefügt | 1065 / 2007, S. 1419 |
+| 11.12.2007 | 01.01.2008 | Art. 16 Abs. 1 | geändert | 1065 / 2007, S. 1419 |
+| 11.12.2007 | 01.01.2008 | Art. 19 Abs. 1, a) | geändert | 1065 / 2007, S. 1419 |
+| 11.12.2007 | 01.01.2008 | Art. 19 Abs. 1, b) | geändert | 1065 / 2007, S. 1419 |
+| 11.12.2007 | 01.01.2008 | Art. 27a | eingefügt | 1065 / 2007, S. 1419 |
+| 11.12.2007 | 01.01.2008 | Art. 39 Abs. 2 | eingefügt | 1065 / 2007, S. 1419 |
+| 11.12.2007 | 01.01.2008 | Art. 41 | Titel geändert | 1065 / 2007, S. 1419 |
+| 11.12.2007 | 01.01.2008 | Art. 41a | eingefügt | 1065 / 2007, S. 1419 |
+| 11.12.2007 | 01.01.2008 | Art. 42 Abs. 1, a) | geändert | 1065 / 2007, S. 1419 |
+| 11.12.2007 | 01.01.2008 | Art. 42 Abs. 2 | geändert | 1065 / 2007, S. 1419 |
+| 11.12.2007 | 01.01.2008 | Art. 42 Abs. 3 | geändert | 1065 / 2007, S. 1419 |
+| 11.12.2007 | 01.01.2008 | Art. 42 Abs. 4 | geändert | 1065 / 2007, S. 1419 |
+| 11.12.2007 | 01.01.2008 | Art. 42 Abs. 5 | geändert | 1065 / 2007, S. 1419 |
+| 11.12.2007 | 01.01.2008 | Art. 42 Abs. 7 | geändert | 1065 / 2007, S. 1419 |
+| 11.12.2007 | 01.01.2008 | Art. 42 Abs. 8 | geändert | 1065 / 2007, S. 1419 |
+| 11.12.2007 | 01.01.2008 | Art. 43 Abs. 1 | geändert | 1065 / 2007, S. 1419 |
+| 11.12.2007 | 01.01.2008 | Art. 44 Abs. 1, a) | geändert | 1065 / 2007, S. 1419 |
+| 11.12.2007 | 01.01.2008 | Art. 44 Abs. 6, a) | geändert | 1065 / 2007, S. 1419 |
+| 11.12.2007 | 01.01.2008 | Art. 44 Abs. 7 | geändert | 1065 / 2007, S. 1419 |
+| 11.12.2007 | 01.01.2008 | Art. 44 Abs. 8 | geändert | 1065 / 2007, S. 1419 |
+| 11.12.2007 | 01.01.2008 | Titel 4a. | eingefügt | 1065 / 2007, S. 1419 |
+| 11.12.2007 | 01.01.2008 | Art. 45a | eingefügt | 1065 / 2007, S. 1419 |
+| 11.12.2007 | 01.01.2008 | Art. 45b | eingefügt | 1065 / 2007, S. 1419 |
+| 11.12.2007 | 01.01.2008 | Art. 45c | eingefügt | 1065 / 2007, S. 1419 |
+| 11.12.2007 | 01.01.2008 | Art. 45d | eingefügt | 1065 / 2007, S. 1419 |
 | 26.05.2010 | 01.01.2011 | Art. 44 Abs. 2, a), 6. | eingefügt | 1158 / 2010, 628 |
-| 31.08.2010 | 01.01.2011 | Art. 44 Abs. 8 | geändert | 2009, S. 1060 |
+| 31.08.2010 | 01.01.2011 | Art. 44 Abs. 8 | geändert | 1171 / 2010, S. 1060 |
 | 07.12.2010 | 01.01.2011 | Art. 15 Abs. 1 | geändert | 1181 / 2010, S. 1507 |
 | 07.12.2010 | 01.01.2011 | Art. 15 Abs. 3 | geändert | 1181 / 2010, S. 1507 |
 | 07.12.2010 | 01.01.2011 | Art. 42 Abs. 1, a), 13. | eingefügt | 1181 / 2010, S. 1507 |
@@ -736,62 +737,63 @@ Lf. Nr. / Abl. 904
 | 07.12.2010 | 01.01.2011 | Art. 44 Abs. 6 | geändert | 1181 / 2010, S. 1507 |
 | 07.12.2010 | 01.01.2011 | Art. 44 Abs. 7 | geändert | 1181 / 2010, S. 1507 |
 | 07.12.2010 | 01.01.2011 | Art. 44 Abs. 8, a) | geändert | 1181 / 2010, S. 1507 |
-| 15.02.2011 | 01.03.2011 | Art. 44 Abs. 5, a), 2. | geändert | 1185 / 2011, S. 168 |
 | 03.05.2011 | 01.09.2011 | Art. 42 Abs. 3, d) | geändert | 1194 / 2011, S. 989 |
+| 13.12.2011 | 01.01.2012 | Art. 42 Abs. 4, d) | geändert | 1200 / 2011, S. 1452 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 31.05.2005 | 01.06.2005 | Erstfassung | 904 |
-| Art. 8 Abs. 2, c) | 11.12.2007 | 01.01.2008 | geändert | 1065 |
-| Art. 14a | 11.12.2007 | 01.01.2008 | eingefügt | 1065 |
+| Art. 8 Abs. 2, c) | 11.12.2007 | 01.01.2008 | geändert | 1065 / 2007, S. 1419 |
+| Art. 14a | 11.12.2007 | 01.01.2008 | eingefügt | 1065 / 2007, S. 1419 |
 | Art. 15 Abs. 1 | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
 | Art. 15 Abs. 3 | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
-| Art. 16 Abs. 1 | 11.12.2007 | 01.01.2008 | geändert | 1065 |
-| Art. 19 Abs. 1, a) | 11.12.2007 | 01.01.2008 | geändert | 1065 |
-| Art. 19 Abs. 1, b) | 11.12.2007 | 01.01.2008 | geändert | 1065 |
-| Art. 27a | 11.12.2007 | 01.01.2008 | eingefügt | 1065 |
-| Art. 39 Abs. 2 | 11.12.2007 | 01.01.2008 | eingefügt | 1065 |
-| Art. 41 | 11.12.2007 | 01.01.2008 | Titel geändert | 1065 |
-| Art. 41a | 11.12.2007 | 01.01.2008 | eingefügt | 1065 |
-| Art. 42 Abs. 1, a) | 11.12.2007 | 01.01.2008 | geändert | 1065 |
+| Art. 16 Abs. 1 | 11.12.2007 | 01.01.2008 | geändert | 1065 / 2007, S. 1419 |
+| Art. 19 Abs. 1, a) | 11.12.2007 | 01.01.2008 | geändert | 1065 / 2007, S. 1419 |
+| Art. 19 Abs. 1, b) | 11.12.2007 | 01.01.2008 | geändert | 1065 / 2007, S. 1419 |
+| Art. 27a | 11.12.2007 | 01.01.2008 | eingefügt | 1065 / 2007, S. 1419 |
+| Art. 39 Abs. 2 | 11.12.2007 | 01.01.2008 | eingefügt | 1065 / 2007, S. 1419 |
+| Art. 41 | 11.12.2007 | 01.01.2008 | Titel geändert | 1065 / 2007, S. 1419 |
+| Art. 41a | 11.12.2007 | 01.01.2008 | eingefügt | 1065 / 2007, S. 1419 |
+| Art. 42 Abs. 1, a) | 11.12.2007 | 01.01.2008 | geändert | 1065 / 2007, S. 1419 |
 | Art. 42 Abs. 1, a), 13. | 07.12.2010 | 01.01.2011 | eingefügt | 1181 / 2010, S. 1507 |
 | Art. 42 Abs. 1, b) | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
-| Art. 42 Abs. 2 | 11.12.2007 | 01.01.2008 | geändert | 1065 |
+| Art. 42 Abs. 2 | 11.12.2007 | 01.01.2008 | geändert | 1065 / 2007, S. 1419 |
 | Art. 42 Abs. 2 | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
-| Art. 42 Abs. 3 | 11.12.2007 | 01.01.2008 | geändert | 1065 |
+| Art. 42 Abs. 3 | 11.12.2007 | 01.01.2008 | geändert | 1065 / 2007, S. 1419 |
 | Art. 42 Abs. 3, d) | 03.05.2011 | 01.09.2011 | geändert | 1194 / 2011, S. 989 |
-| Art. 42 Abs. 4 | 11.12.2007 | 01.01.2008 | geändert | 1065 |
-| Art. 42 Abs. 5 | 11.12.2007 | 01.01.2008 | geändert | 1065 |
+| Art. 42 Abs. 4 | 11.12.2007 | 01.01.2008 | geändert | 1065 / 2007, S. 1419 |
+| Art. 42 Abs. 4, d) | 13.12.2011 | 01.01.2012 | geändert | 1200 / 2011, S. 1452 |
+| Art. 42 Abs. 5 | 11.12.2007 | 01.01.2008 | geändert | 1065 / 2007, S. 1419 |
 | Art. 42 Abs. 5 | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
-| Art. 42 Abs. 7 | 11.12.2007 | 01.01.2008 | geändert | 1065 |
+| Art. 42 Abs. 7 | 11.12.2007 | 01.01.2008 | geändert | 1065 / 2007, S. 1419 |
 | Art. 42 Abs. 7 | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
-| Art. 42 Abs. 8 | 11.12.2007 | 01.01.2008 | geändert | 1065 |
+| Art. 42 Abs. 8 | 11.12.2007 | 01.01.2008 | geändert | 1065 / 2007, S. 1419 |
 | Art. 42 Abs. 8 | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
-| Art. 43 Abs. 1 | 11.12.2007 | 01.01.2008 | geändert | 1065 |
-| Art. 44 Abs. 1, a) | 01.05.2007 | 01.05.2007 | geändert | 984 |
-| Art. 44 Abs. 1, a) | 11.12.2007 | 01.01.2008 | geändert | 1065 |
+| Art. 43 Abs. 1 | 11.12.2007 | 01.01.2008 | geändert | 1065 / 2007, S. 1419 |
+| Art. 44 Abs. 1, a) | 01.05.2007 | 01.05.2007 | geändert | 984 / 2007, S. 392 |
+| Art. 44 Abs. 1, a) | 11.12.2007 | 01.01.2008 | geändert | 1065 / 2007, S. 1419 |
 | Art. 44 Abs. 1, a) | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
-| Art. 44 Abs. 2, a) | 01.05.2007 | 01.05.2007 | geändert | 984 |
+| Art. 44 Abs. 2, a) | 01.05.2007 | 01.05.2007 | geändert | 984 / 2007, S. 392 |
 | Art. 44 Abs. 2, a), 6. | 26.05.2010 | 01.01.2011 | eingefügt | 1158 / 2010, 628 |
 | Art. 44 Abs. 3, a) | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
-| Art. 44 Abs. 4, a) | 24.04.2007 | 01.05.2007 | geändert | 983 |
+| Art. 44 Abs. 4, a) | 24.04.2007 | 01.05.2007 | geändert | 983 / 2007, S. 378 |
 | Art. 44 Abs. 4, a) | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
 | Art. 44 Abs. 5, a) | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
-| Art. 44 Abs. 5, a), 2. | 15.02.2011 | 01.03.2011 | geändert | 1185 / 2011, S. 168 |
+| Art. 44 Abs. 5, a), 2. | 15.02.2001 | 01.03.2011 | geändert | 1185 / 2011, S. 168 |
 | Art. 44 Abs. 6 | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
-| Art. 44 Abs. 6, a) | 11.12.2007 | 01.01.2008 | geändert | 1065 |
-| Art. 44 Abs. 7 | 11.12.2007 | 01.01.2008 | geändert | 1065 |
+| Art. 44 Abs. 6, a) | 11.12.2007 | 01.01.2008 | geändert | 1065 / 2007, S. 1419 |
+| Art. 44 Abs. 7 | 11.12.2007 | 01.01.2008 | geändert | 1065 / 2007, S. 1419 |
 | Art. 44 Abs. 7 | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
-| Art. 44 Abs. 8 | 11.12.2007 | 01.01.2008 | geändert | 1065 |
-| Art. 44 Abs. 8 | 31.08.2010 | 01.01.2011 | geändert | 2009, S. 1060 |
+| Art. 44 Abs. 8 | 11.12.2007 | 01.01.2008 | geändert | 1065 / 2007, S. 1419 |
+| Art. 44 Abs. 8 | 31.08.2010 | 01.01.2011 | geändert | 1171 / 2010, S. 1060 |
 | Art. 44 Abs. 8, a) | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
-| Titel 4a. | 11.12.2007 | 01.01.2008 | eingefügt | 1065 |
-| Art. 45a | 11.12.2007 | 01.01.2008 | eingefügt | 1065 |
-| Art. 45b | 11.12.2007 | 01.01.2008 | eingefügt | 1065 |
-| Art. 45c | 11.12.2007 | 01.01.2008 | eingefügt | 1065 |
-| Art. 45d | 11.12.2007 | 01.01.2008 | eingefügt | 1065 |
+| Titel 4a. | 11.12.2007 | 01.01.2008 | eingefügt | 1065 / 2007, S. 1419 |
+| Art. 45a | 11.12.2007 | 01.01.2008 | eingefügt | 1065 / 2007, S. 1419 |
+| Art. 45b | 11.12.2007 | 01.01.2008 | eingefügt | 1065 / 2007, S. 1419 |
+| Art. 45c | 11.12.2007 | 01.01.2008 | eingefügt | 1065 / 2007, S. 1419 |
+| Art. 45d | 11.12.2007 | 01.01.2008 | eingefügt | 1065 / 2007, S. 1419 |
 
 [^1]: OrG (bGS 142.12)
 [^2]: bGS 141.2
