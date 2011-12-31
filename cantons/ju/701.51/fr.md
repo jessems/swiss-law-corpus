@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "701.51"
 title: "Décret concernant le permis de construire"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/50331/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/50337/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9513"
 format: "pdf"
 ---
@@ -28,9 +28,8 @@ Article premier 1 Un permis de construire est nécessaire pour toute
 construction, démolition, installation et mesure projetée sur ou audessous de la surface du sol et dans les eaux (appelées ci-après :
 "projets") et tombant sous le coup de la législation sur les constructions
 et l’aménagement du territoire.
-2
+2 La délivrance du permis de construire implique que les autorisations
 
-La délivrance du permis de construire implique que les autorisations
 spéciales (art. 44) aient été préalablement accordées.
 2. Début des
 travaux
@@ -39,9 +38,8 @@ Art. 2 1 L’exécution de projets exigeant un permis ne peut être
 entreprise qu’au moment où ils ont fait l’objet d’un permis de construire
 entré en force (art. 40) ou que l’autorisation a été donnée en vue du
 début anticipé des travaux (art. 41).
-2
+2 En cas de démolition en vue de reconstruction, la démolition ne peut
 
-En cas de démolition en vue de reconstruction, la démolition ne peut
 être entreprise avant que le permis relatif au nouveau bâtiment ne soit
 entré en force. Demeure réservé le cas où le bâtiment présenterait un
 danger pour le public.
@@ -66,26 +64,22 @@ Art. 4 1 Sous réserve de l’article 6, un permis de construire est
 nécessaire pour la construction et l’agrandissement :
 a) de bâtiments et parties de bâtiments;
 b) d’autres installations, telles que :
-citernes, installations de stockage et de distribution d’essence, de
+ citernes, installations de stockage et de distribution d’essence, de
 lubrifiant et de gaz;
-tours, cheminées, antennes, stations transformatrices;
-clôtures fixes à la limite, palissades, murs;
-rampes, parties saillantes de bâtiments, piscines, constructions
+ tours, cheminées, antennes, stations transformatrices;
+ clôtures fixes à la limite, palissades, murs;
+ rampes, parties saillantes de bâtiments, piscines, constructions
 souterraines, serres, capteurs solaires;
-fosses à purin, fosses à fumier, installations d’épuration, fosses de
+ fosses à purin, fosses à fumier, installations d’épuration, fosses de
 décantation, puits perdus;
-équipement privé (route, accès, place de stationnement, conduites,
+ équipement privé (route, accès, place de stationnement, conduites,
 etc.);
-places d’amarrage de bateaux, bouées d’amarrage;
+ places d’amarrage de bateaux, bouées d’amarrage;
 c) de terrains de camping, de lieux de décharge et de lieux d’extraction
 de matériaux, à moins que toutes les conditions aient été définies
 précisément par le plan spécial;
 d) d’installations de chantier sous réserve de l’article 6, alinéa 1, lettre g.
-2
-
-Un permis de construire est également nécessaire pour :
-
-a)
+2 Un permis de construire est également nécessaire pour :
 
 l’établissement de résidences mobiles, caravanes habitables,
 tentes, etc., à l’extérieur d’un terrain de camping autorisé, pour
@@ -95,16 +89,16 @@ mois par année civile;
 b) les modifications apportées à un terrain par le fait de le combler ou
 de le creuser; cette exigence ne s'applique qu'aux modifications de
 plus de 1,20 m de la hauteur du terrain ou à celles de moins de
-1,20 m lorsque la surface concernée est supérieure à 500 m2.
+1,20 m lorsque la surface concernée est supérieure à 500 m 2.
+a)
+
 2. Modification,
 démolition
 
 Art. 5 1 Est soumise à l’obligation du permis toute modification
 importante apportée aux constructions et installations mentionnées à
 l’article 4, alinéa 1.
-2
-
-Sont en particulier réputés modification importante :
+2 Sont en particulier réputés modification importante :
 
 a) la transformation de l’aspect extérieur : modification de façades et de
 toitures, de couleurs, de matériaux, etc.;
@@ -118,11 +112,11 @@ d) la rénovation et la transformation intérieure de constructions et
 installations, lorsque pareilles modifications touchent à des éléments
 jouant un rôle important au point de vue de la construction; c’est le
 cas notamment dans les modifications :
-apportées à des constructions dépassant l’alignement ou touchant
+ apportées à des constructions dépassant l’alignement ou touchant
 les prescriptions concernant les distances;
-entraînant une charge supplémentaire importante pour les
+ entraînant une charge supplémentaire importante pour les
 installations d’équipement;
-portant atteinte à l’environnement;
+ portant atteinte à l’environnement;
 e) l’installation et la modification de foyers et de cheminées,
 l’introduction de réservoirs pour huile de chauffage, etc.;
 f) la démolition de bâtiments ou de parties de bâtiments.
@@ -140,23 +134,21 @@ c) les travaux ordinaires d’entretien des bâtiments et installations;
 d) les modifications de peu d’importance apportées à la construction à
 l’intérieur des bâtiments;
 e) les constructions et installations suivantes conformes à l’usage local :
-petites installations annexes, telles que terrasses de jardin non
+ petites installations annexes, telles que terrasses de jardin non
 couvertes, cheminées de jardin, bacs à sable, bassins pour enfants,
 clapiers ou enclos pour petits animaux, etc.;
-installations et aménagements des espaces extérieurs ou de jardins
+ installations et aménagements des espaces extérieurs ou de jardins
 tels que sentiers, escaliers, fontaines, pièces d’eau, sculptures, etc.;
 f) les terrains de camping autorisés en vertu d’un plan spécial;
 g) les installations de chantiers qui servent à la réalisation d’un projet
 autorisé et situées à proximité immédiate de celui-ci.
-2
+2 L’autorité communale peut autoriser les gens du voyage à stationner
 
-L’autorité communale peut autoriser les gens du voyage à stationner
 sans permis de construire pour une durée n’excédant pas six mois.
-
-3
-
 L’absence d’exigence d’un permis de construire ne libère pas de
 I’obligation de requérir les autorisations spéciales au sens de l’article 44.
+3
+
 SECTION 3 : Genres d’autorisation, compétence
 1. Procédure
 ordinaire (grand
@@ -171,9 +163,8 @@ simplifiée du petit permis prévue à l’article 9.
 3
 
 701.51
-2
+2 La Section des permis de construire est l’autorité ordinaire compétente
 
-La Section des permis de construire est l’autorité ordinaire compétente
 pour l’octroi du permis de construire. L’article 8 est réservé.
 b) Compétence
 des communes
@@ -181,14 +172,11 @@ des communes
 Art. 8 1 Dans les communes comptant plus de 5 000 habitants selon le
 dernier recensement fédéral de la population, l’autorité communale est
 l’autorité compétente pour accorder le permis de construire.
-2
+2 Le Département de l’Environnement et de I’Equipement (dénommé ci-
 
-Le Département de l’Environnement et de I’Equipement (dénommé ciaprès : "Département") peut étendre cette compétence à d’autres
+après : "Département") peut étendre cette compétence à d’autres
 communes disposant d’une administration bien organisée.
-
-3
-
-La compétence des communes n’est pas donnée quant aux projets :
+3 La compétence des communes n’est pas donnée quant aux projets :
 
 a) qui sont destinés à servir à l’usage de la commune en cause ou dont
 elle est maître de l’ouvrage;
@@ -207,10 +195,7 @@ b) modification importante de bâtiments et installations (art. 5);
 c) constructions qui ne sont pas établies à demeure (constructions
 mobilières);
 d) modifications du terrain.
-2
-
-Le petit permis est accordé par l’autorité communale.
-
+2 Le petit permis est accordé par l’autorité communale.
 3
 
 Cependant, la procédure du petit permis est exclue dans les cas
@@ -241,14 +226,12 @@ a) Forme
 Art. 10 1 La demande de permis de construire doit être présentée à
 I’autorité communale, avec les demandes d’autorisations spéciales
 nécessaires et la demande éventuelle de dérogations.
-2
+2 Le requérant utilisera la formule officielle de demande, qui doit porter la
 
-Le requérant utilisera la formule officielle de demande, qui doit porter la
 signature du maître de l’ouvrage, de l’auteur du projet et, en outre, du
 propriétaire foncier ou du titulaire du droit de superficie.
-3
+3 Le plan de situation (art. 12 et 13), les plans du projet (art. 14) et les
 
-Le plan de situation (art. 12 et 13), les plans du projet (art. 14) et les
 autres documents éventuellement exigés (art. 15 et 44) seront joints à la
 demande. Les plans seront datés; ils porteront la signature du requérant
 et de l’auteur du projet.
@@ -292,15 +275,13 @@ a) Forme
 
 Art. 12 1 Le plan de situation sera établi sur une copie récente du plan
 cadastral, signé par le géomètre d’arrondissement.
-2
+2 L’auteur du projet fera figurer sur le plan de situation les indications
 
-L’auteur du projet fera figurer sur le plan de situation les indications
 exigées à l’article 13. Les modifications apportées par l’auteur du projet
 se distingueront nettement, par l’utilisation d’une couleur appropriée, des
 inscriptions certifiées conformes par le géomètre d’arrondissement.
-3
+3 L’organe communal compétent confirme sur le plan, par l’apposition de
 
-L’organe communal compétent confirme sur le plan, par l’apposition de
 son sceau, l’exactitude et le caractère complet des indications relatives
 aux prescriptions sur les constructions.
 b) Contenu
@@ -354,13 +335,11 @@ bâtiments voisins;
 d) un plan d’aménagement des abords lorsqu’il existe des prescriptions
 particulières sur l’aménagement des abords (art. 11 LCAT) ou lorsque
 le projet implique la création d’espaces de détente (art. 13 LCAT).
-2
+2 Sur les plans des coupes et des façades, on indiquera en pointillé le
 
-Sur les plans des coupes et des façades, on indiquera en pointillé le
 terrain existant et, par une ligne continue, le terrain aménagé.
-3
+3 Les plans doivent permettre de constater la structure prévue du terrain
 
-Les plans doivent permettre de constater la structure prévue du terrain
 (raccordement des bâtiments, talus, murs de soutènement), ainsi que les
 clôtures fixes.
 4
@@ -378,9 +357,7 @@ ou si la situation est particulièrement complexe, les autorités peuvent
 exiger d’autres pièces concernant la construction, le déroulement des
 travaux et les mesures de sécurité (montages photographiques,
 maquettes, calculs et diagrammes d’ombre).
-2
-
-Les autorités ont la faculté :
+2 Les autorités ont la faculté :
 
 a) d’admettre des plans à l’échelle 1:200 pour des projets importants;
 b) de renoncer à la production de plans ou autres pièces s’il s’agit de
@@ -400,23 +377,21 @@ du chevron) et la hauteur au faîte, ainsi que l’inclinaison des lignes du
 toit; pour les toits plats, ils indiqueront la hauteur du garde-corps. La cote
 du sol fini du rez-de-chaussée sera marquée au moyen d’une latte
 transversale.
-2
+2 Les profils seront maintenus jusqu’à l’entrée en force de la décision
 
-Les profils seront maintenus jusqu’à l’entrée en force de la décision
 prise concernant le projet.
-
-3
-
 L’autorité communale compétente peut, si des raisons importantes
 I’exigent, prévoir des mesures spéciales ou accorder des facilités quant
 au profil. Une information suffisante des voisins et du public doit
 cependant être assurée.
-4
+3
 
 Si une construction projetée n’est pas piquetée au moment de la
 publication conformément aux prescriptions (art. 19 et 20), ou si les
 profils diffèrent considérablement par rapport au projet, la publication est
 répétée une fois le vice corrigé et le délai d’opposition prolongé d’autant.
+4
+
 SECTION 5 : Examen d’entrée
 1. Examen
 formel
@@ -432,9 +407,8 @@ public, un projet ne peut être accepté ou ne peut l’être qu’avec des
 dérogations que le requérant n’a pas demandées, l’autorité compétente
 pour l'octroi du permis de construire informe ce dernier sans délai des
 lacunes constatées et l'invite à y remédier.
-2
+2 Le requérant doit, dans les trois mois, présenter à l’autorité un projet
 
-Le requérant doit, dans les trois mois, présenter à l’autorité un projet
 modifié ou l'informer qu'il maintient sa demande telle que présentée; à
 défaut, cette dernière est considérée comme ayant été retirée.
 
@@ -450,33 +424,33 @@ a) ordinaire
 Art. 19 1 Toutes les demandes de permis de construire (art. 7, 8 et 9,
 al. 3) à examiner en procédure ordinaire doivent être publiées et
 déposées publiquement pendant 30 jours.
-2
+1bis Dans les zones d'activités d'intérêt cantonal, ce délai est réduit à 14
 
-La publication a lieu dans le Journal officiel sur requête de l’autorité
+jours pour les constructions et installations conformes, à moins que la
+législation fédérale n'impose un autre délai.10)
+2 La publication a lieu dans le Journal officiel sur requête de l’autorité
+
 communale ainsi que par affichage public.
-3
-
 S’il s’agit de constructions soumises à une législation particulière
 (industrie, auberge, etc.), on procédera à la publication simultanée de la
 demande de permis de bâtir et de la requête spéciale.
+3
+
 b) simplifiée
 (petit permis)
 
 Art. 20 1 Les demandes tendant à l’octroi du petit permis sont soumises
 à la procédure ordinaire de publication de l’article 19 lorsqu’elles
 requièrent l’octroi de dérogations.
-2
-
-Dans les autres cas, l’autorité communale :
+2 Dans les autres cas, l’autorité communale :
 
 a) procède à l’affichage public pendant 10 jours;
 b) exige du requérant la production d’une déclaration écrite d’accord des
 voisins directement touchés par le projet ou
 c) fixe à ces voisins, par lettre recommandée, un délai d’opposition de
 10 jours.
-3
+3 Le Service des ponts et chaussées sera informé des projets donnant
 
-Le Service des ponts et chaussées sera informé des projets donnant
 accès à une route cantonale. L’Office des eaux et de la protection de la
 nature est informé des constructions projetées au bord d’eaux publiques
 pour lesquelles il n’existe pas de prescriptions relatives aux distances
@@ -490,13 +464,12 @@ b) la désignation exacte de la parcelle et la description générale du
 projet;
 c) l’affectation de la zone ou la désignation du plan spécial;
 d) l’indication des dérogations demandées;
-e) l’indication du lieu et de la période du dépôt du dossier, de la
-possibilité de faire opposition, de l’échéance du délai et de l’instance
-à laquelle cette opposition doit être adressée;
-
 9
 
 701.51
+e) l’indication du lieu et de la période du dépôt du dossier, de la
+possibilité de faire opposition, de l’échéance du délai et de l’instance
+à laquelle cette opposition doit être adressée;
 f) la communication portant péremption des prétentions à compensation
 des charges qui ne seraient pas annoncées à l’autorité communale
 dans le délai d’opposition (art. 33 LCAT).
@@ -507,9 +480,8 @@ a) Motifs
 Art. 22 1 La procédure d’opposition permet à tout intéressé légitimé
 d’invoquer que le projet est contraire aux prescriptions de droit public ou
 qu’il lèse ses intérêts dignes de protection.
-2
+2 Les communes, les associations de communes et le Département ont
 
-Les communes, les associations de communes et le Département ont
 en outre la faculté d’invoquer dans leur opposition l’absence de
 prescriptions suffisantes au sens de l’article 21 de la loi sur les
 constructions et I’aménagement du territoire.
@@ -536,10 +508,14 @@ dépôt à l’autorité communale compétente.
 
 Les oppositions collectives doivent indiquer le nom de la personne
 autorisée à représenter valablement les opposants.
-3
+3 Si l’opposition émane de l’autorité communale, elle doit être adressée,
 
-Si l’opposition émane de l’autorité communale, elle doit être adressée,
 dans le délai de dépôt, à la Section des permis de construire.
+
+10
+
+701.51
+
 2. Réserve de
 droit
 
@@ -547,18 +523,12 @@ Art. 25 1 La déclaration de réserve de droit a pour but de renseigner le
 requérant et les autorités sur des droits privés qui sont touchés par le
 projet, ainsi que sur des prétentions à dommages-intérêts qui pourraient
 en découler.
-
-10
-
-701.51
-
-2
-
 Toute personne ayant l’exercice des droits civils a qualité pour
 présenter une réserve de droit.
-3
+2
 
-Demeurent réservées les dispositions concernant la compensation des
+3 Demeurent réservées les dispositions concernant la compensation des
+
 charges (art. 32 et 33 LCAT).
 3. Pourparlers de
 conciliation
@@ -571,21 +541,18 @@ s'il apparaît manifestement qu'aucun arrangement ne pourra être trouvé.
 
 Lorsque l'organisation des pourparlers de conciliation incombe à la
 Section des permis de construire, l'autorité communale y est invitée.
-3
+3 Si, en raison d'un grand nombre d'oppositions du même genre, il n'est
 
-Si, en raison d'un grand nombre d'oppositions du même genre, il n'est
 pas possible de tenir des pourparlers de conciliation dans des conditions
 satisfaisantes, le Département détermine la procédure à suivre pour
 l'audition des opposants.
-4
+4 Les pourparlers de conciliation sont consignés dans un procès-verbal
 
-Les pourparlers de conciliation sont consignés dans un procès-verbal
 qui résume les positions des parties, mentionne le résultat des
 pourparlers et, en conclusion, indique si les oppositions sont retirées ou
 maintenues. Le procès-verbal est signé par tous les intéressés.
-5
+5 Les dispositions du Code de procédure administrative 2) concernant la
 
-Les dispositions du Code de procédure administrative2) concernant la
 récusation s’appliquent à la personne qui dirige les pourparlers de
 conciliation et au teneur du procès-verbal.
 SECTION 8 : Décision
@@ -602,14 +569,14 @@ les éléments qui s’opposent à l’octroi du permis de construire.
 
 701.51
 
-2
-
 L’autorité compétente pour l’octroi du permis de construire examine
 d’office si la demande de permis de construire répond aux prescriptions
 de droit public. Elle peut à cet effet, et si les circonstances l’exigent, par
 décision incidente, faire appel à des experts, procéder à des examens du
 sol et des matériaux, de même qu’ordonner des calculs statiques, des
 essais de charge, etc.
+2
+
 b) Consultation
 
 Art. 28 1 L’autorité compétente pour l’octroi du permis de construire
@@ -620,9 +587,8 @@ b) à la mise en danger de la sécurité de personnes et de choses;
 c) aux prescriptions concernant les barrières architecturales;
 d) à l’atteinte à l’environnement;
 e) à l’équipement du terrain.
-2
+2 L’autorité compétente pour l’octroi du permis de construire n’est pas
 
-L’autorité compétente pour l’octroi du permis de construire n’est pas
 liée par les préavis des organes spécialisés; elle est en revanche liée par
 la prise de position d’un département qui indique explicitement le
 caractère obligatoire de sa réponse.
@@ -630,12 +596,10 @@ c) Coordination
 
 Art. 29 1 L’autorité compétente pour l’octroi du permis de construire
 s’assure que les autorisations spéciales et les préavis sont coordonnés.
-2
+2 S’il apparaît que des autorisations ou des préavis divergent dans un
 
-S’il apparaît que des autorisations ou des préavis divergent dans un
 domaine connexe, l’autorité compétente pour l’octroi du permis de
 construire provoque un réexamen des autorisations et préavis en cause.
-
 d) Opposition
 selon l’art. 21
 LCAT
@@ -645,9 +609,8 @@ loi sur les constructions et l’aménagement du territoire dépose
 publiquement les nouvelles prescriptions dans les trois mois dès l’échec
 des pourparlers de conciliation. Elle veille à ce que leur adoption et leur
 approbation interviennent sans retard.
-2
+2 L’autorité qui délivre le permis peut prolonger ce délai de trois mois au
 
-L’autorité qui délivre le permis peut prolonger ce délai de trois mois au
 plus, pour les motifs suivants :
 a) la nécessité de se procurer, en vue de l’aménagement, des éléments
 qui occasionnent un grand travail ou qui sont difficiles à obtenir;
@@ -657,10 +620,10 @@ intéressés.
 12
 
 701.51
-3
-
 Le Service de l’aménagement du territoire n’accordera le délai
 supplémentaire d’une année que dans les cas suivants :
+3
+
 a) lorsqu’il est nécessaire de réviser totalement ou partiellement le plan
 d’aménagement d’une localité;
 b) lorsque six mois ne suffisent pas pour établir les exigences en
@@ -674,7 +637,7 @@ projet, les autorités compétentes pour examiner, préaviser, accorder ou
 ratifier la dérogation en vertu des articles 25 à 27 de la loi sur les
 constructions et l’aménagement du territoire doivent se prononcer
 conformément aux articles 32 et 33 ci-après.
-2
+2 L’article 27 est applicable par analogie.
 
 2. Décision
 a) Conditions,
@@ -686,13 +649,9 @@ rien ne s’y oppose au titre de l’aménagement du territoire, au sens des
 articles 20 et 21 de la loi sur les constructions et l’aménagement du
 territoire. Si ces conditions ne sont pas remplies, la demande doit être
 rejetée.
-2
+2 Le permis de construire peut être assorti de conditions et de charges.
 
 b) Contenu
-
-L’article 27 est applicable par analogie.
-
-Le permis de construire peut être assorti de conditions et de charges.
 
 Art. 33 1 La décision comporte notamment les indications suivantes :
 a) l’admission ou le rejet des oppositions avec indication des motifs;
@@ -710,31 +669,27 @@ h) l’obligation de payer les frais.
 
 701.51
 
-2
-
-La décision mentionne également les voies de droit; elle comporte :
+2 La décision mentionne également les voies de droit; elle comporte :
 
 a) une indication concernant les conditions, le délai, la forme de
 I’opposition ou du recours (art. 35 et 36), ainsi que l’autorité à laquelle
 I’opposition ou le recours doit être adressé;
 b) l’avis qu’il ne peut être fait usage du permis de construire qu’au
 moment où :
-le délai d’opposition ou de recours aura expiré sans avoir été utilisé,
+ le délai d’opposition ou de recours aura expiré sans avoir été utilisé,
 ou que
-toutes les personnes légitimées à faire opposition ou à recourir
+ toutes les personnes légitimées à faire opposition ou à recourir
 (art. 36, al. 2) auront renoncé à le faire, ou que
-l’autorité compétente aura autorisé le début anticipé des travaux
+ l’autorité compétente aura autorisé le début anticipé des travaux
 (art. 41).
 c) Notification
 
 Art. 34 1 …7)
-2
+2 Une décision unique portant sur la demande de permis de construire et
 
-Une décision unique portant sur la demande de permis de construire et
 incluant les autorisations spéciales et les dérogations éventuelles est
 rendue par l’autorité compétente qui statue, le cas échéant, sur les
 oppositions.
-
 3
 
 Cette décision est notifiée par écrit au requérant, aux opposants
@@ -763,9 +718,8 @@ administratif.
 
 701.51
 
-2
+2 Ont qualité pour recourir devant le juge administratif le requérant, les
 
-Ont qualité pour recourir devant le juge administratif le requérant, les
 opposants et l’autorité communale compétente dont l’avis n’a pas été
 suivi par l’autorité qui a statué.
 3. Procédure
@@ -775,20 +729,19 @@ recherche qui, parmi les opposants, entend participer à la procédure de
 recours comme partie. II fixe à cet effet un délai convenable par lettre
 recommandée. L’inobservation de ce délai est réputée renonciation à
 participer à la procédure.
-2
-
 Le juge administratif entend l’autorité dont l’autorisation spéciale est
 attaquée. La commune sera également entendue lorsque la décision en
 cause touche à l’autonomie communale.
+2
+
 4. Recours à la
 Cour
 administrative
 
 Art. 38 1 Le jugement du juge administratif peut être porté devant la
 Cour administrative dans les 30 jours qui suivent sa notification.
-2
+2 La qualité pour recourir appartient aux parties à la procédure devant le
 
-La qualité pour recourir appartient aux parties à la procédure devant le
 juge administratif et à l’autorité communale dont l’avis n’a pas été suivi à
 l’exception de l’autorité cantonale qui a rendu la décision attaquée. Le
 Département et la commune ont également la qualité pour recourir dans
@@ -804,9 +757,8 @@ SECTION 10 : Portée et durée de validité du permis de construire
 
 Art. 40 1 Le permis de construire donne droit, dès qu’il est entré en
 force, à l’exécution du projet.
-2
+2 Le permis de construire vaut pour le requérant, le propriétaire de la
 
-Le permis de construire vaut pour le requérant, le propriétaire de la
 parcelle à bâtir ou leurs ayants cause.
 2. Début anticipé
 des travaux
@@ -820,9 +772,7 @@ l’expiration du délai d’opposition.
 
 701.51
 
-2
-
-Le début anticipé des travaux est toutefois exclu :
+2 Le début anticipé des travaux est toutefois exclu :
 
 a) lorsque le projet exige des autorisations spéciales selon l’article 44 et
 que ces autorisations ne sont pas encore données;
@@ -836,13 +786,13 @@ des travaux
 
 Art. 42 1 Le permis de construire perd sa validité si l’exécution du projet
 n’a pas été entreprise dans le délai de deux ans dès son entrée en force.
-2
-
 L’autorité compétente pour délivrer le permis peut, pour de justes
 motifs, prolonger le délai d’une année au plus après avoir entendu les
 intéressés. Une prolongation est cependant exclue si, depuis l’octroi du
 permis, une modification importante est survenue dans la situation de fait
 ou de droit.
+2
+
 b) pour
 I’achèvement
 des travaux
@@ -850,9 +800,8 @@ des travaux
 Art. 43 1 Une fois commencés, les travaux seront, autant que possible,
 poursuivis sans interruption jusqu’à leur achèvement. L’autorité
 communale fixe au besoin un délai à cet effet.
-2
+2 L’inobservation du délai peut avoir pour conséquence des mesures de
 
-L’inobservation du délai peut avoir pour conséquence des mesures de
 police des constructions (art. 49) et des sanctions pénales (art. 52).
 SECTION 11 : Prescriptions spéciales
 1. Autorisations
@@ -886,14 +835,12 @@ peut être déposée, avec l’accord de l’autorité communale, avant la
 demande proprement dite. La demande générale ne porte que sur
 I’intégration de l’ouvrage dans le terrain environnant (situation, aspect
 extérieur) et sur l’équipement du terrain.
-2
+2 A la demande générale sont joints, en double exemplaire, le plan de
 
-A la demande générale sont joints, en double exemplaire, le plan de
 situation selon les articles 12 et 13, ainsi que les plans d’avant-projet à
 l’échelle 1:100 ou 1:200 en application par analogie de l’article 14. Pour
 le surplus, la procédure se déroule d’après les dispositions applicables
 aux demandes ordinaires.
-
 3
 
 Le permis général de construire lie les autorités qui ont à traiter la
@@ -903,7 +850,6 @@ général. La nouvelle demande n’est publiée que si elle touche davantage
 aux intérêts publics que la demande générale. S’il ne se fait pas de
 publication, communication est faite aux voisins du dépôt public du projet
 d’exécution selon l’article 21.
-
 3. Modification
 du projet
 pendant la
@@ -918,9 +864,8 @@ procédure peut se poursuivre sans nouvelle publication, pour autant que
 la modification ne touche pas à des intérêts publics. Les opposants et les
 voisins éventuellement touchés par la modification seront entendus au
 sujet de cette dernière.
-2
+2 L’autorité compétente pour l’octroi du permis peut, après avoir entendu
 
-L’autorité compétente pour l’octroi du permis peut, après avoir entendu
 les intéressés et sans nouvelle procédure d’octroi, autoriser qu’il soit
 apporté à un projet admis les modifications qui se révèlent nécessaires
 au cours de l’exécution des travaux, à condition toutefois que ni des
@@ -940,14 +885,13 @@ voisins.
 17
 
 701.51
-2
-
 Si la demande de dérogation n’est présentée qu’au cours de la
 procédure de recours devant le juge administratif, le jugement rendu sur
 recours statue à son sujet. L’alinéa 1 est applicable par analogie.
-3
+2
 
-La Cour administrative n’entre pas en matière sur des demandes de
+3 La Cour administrative n’entre pas en matière sur des demandes de
+
 dérogation présentées après coup. Demeure réservée la liquidation de la
 procédure de recours par transaction.
 5. Compensation
@@ -968,23 +912,20 @@ Art. 49 1 L’autorité communale de police des constructions veille à ce
 que les prescriptions légales et les dispositions du permis de construire
 soient observées lors de l’exécution du projet. Son contrôle porte en
 particulier sur les points suivants :
-observation des conditions et charges du permis de bâtir;
-sécurité du point fixe choisi en vue du projet (art. 14, al. 1, lettre b).
-2
+ observation des conditions et charges du permis de bâtir;
+ sécurité du point fixe choisi en vue du projet (art. 14, al. 1, lettre b).
+2 L’autorité communale de police des constructions veille à ce que les
 
-L’autorité communale de police des constructions veille à ce que les
 lieux soient remis en l’état conforme à la loi en cas d’exécution illicite des
 travaux ou en cas d’inobservation, après coup, de prescriptions de
 construction, de conditions et de charges (art. 36 et 38 LCAT).
-3
+3 Elle veille à l’élimination des perturbations de l’ordre public dues à des
 
-Elle veille à l’élimination des perturbations de l’ordre public dues à des
 constructions et installations inachevées, entretenues de manière
 négligente ou contraire de toute autre façon à la réglementation (art. 14,
 35 et 38 LCAT).
-4
+4 Les communes peuvent prendre des dispositions intercommunales afin
 
-Les communes peuvent prendre des dispositions intercommunales afin
 d’assurer les tâches de surveillance de police des constructions.
 2. Attributions du
 Gouvernement,
@@ -1000,9 +941,7 @@ constructions.
 
 701.51
 
-2
-
-Le Département a les attributions suivantes :
+2 Le Département a les attributions suivantes :
 
 a) il décide, en cas de doute, si un projet de construction nécessite un
 permis de construire;
@@ -1010,9 +949,7 @@ b) il fixe, en cas de contestation, la procédure d’octroi du permis à
 appliquer;
 c) il tranche les litiges portant sur les exigences spéciales ou sur les
 facilités selon les articles 15 et 16, alinéa 3.
-3
-
-…4)
+3 …4)
 
 3. Attributions de
 la Section des
@@ -1062,24 +999,19 @@ port et de téléphone, frais d’annonce. L'alinéa 2 est réservé.
 19
 
 701.51
-2
+2 En procédure d’opposition (art. 22 ss), le requérant supporte les frais
 
-En procédure d’opposition (art. 22 ss), le requérant supporte les frais
 relatifs à la séance de conciliation. En cas d'échec de la conciliation, les
 frais subséquents sont mis à la charge de l’opposant qui succombe s'il
 les a occasionnés sans nécessité.
+3 En procédure d’opposition (art. 22 ss), il n'est pas alloué de dépens aux
 
-3
-
-En procédure d’opposition (art. 22 ss), il n'est pas alloué de dépens aux
 parties.
-4
+4 Il n'est pas perçu de frais en cas d'annonce de prétention à titre de
 
-Il n'est pas perçu de frais en cas d'annonce de prétention à titre de
 compensation des charges (art. 48).
-5
+5 Les dispositions du Code de procédure administrative s’appliquent aux
 
-Les dispositions du Code de procédure administrative s’appliquent aux
 frais et aux dépens de la procédure de recours.
 3. Avance de
 frais
@@ -1089,20 +1021,16 @@ requérant
 Art. 55 1 L’autorité communale et les autorités cantonales compétentes
 en matière d’octroi du permis peuvent exiger du requérant une avance
 convenable de frais.
-2
+2 Si le requérant ne donne pas de suite à cette invitation, la procédure
 
-Si le requérant ne donne pas de suite à cette invitation, la procédure
 est, après une suspension de trois mois, rayée du rôle.
-
 b) par l'opposant
 
-3
+3 En cas d'échec de la conciliation, l'autorité peut également exiger une
 
-En cas d'échec de la conciliation, l'autorité peut également exiger une
 avance de frais de l'opposant en lui impartissant un délai convenable
 pour s'exécuter. L'opposant est averti qu'à défaut d'exécuter l'avance de
 frais, l'autorité ne donnera pas suite à son opposition.9)
-
 SECTION 14 : Dispositions finales
 1. Abrogation du
 droit en vigueur
@@ -1125,29 +1053,22 @@ Le vice-chancelier : Jean-Claude Montavon
 701.51
 
 1)
-2)
-3)
-4)
-5)
-6)
-
-7)
-8)
-
-9)
 
 RSJU 701.1
 RSJU 175.1
-RS 700
-Abrogé par le ch. l du décret du 16 mai 2001, en vigueur depuis le 1er janvier 2002
-Introduite par le ch. l du décret du 16 mai 2001, en vigueur depuis le 1er janvier 2002
-Nouvelle teneur selon le ch. l du décret du 20 avril 2005, en vigueur depuis le
+3) RS 700
+4) Abrogé par le ch. l du décret du 16 mai 2001, en vigueur depuis le 1 er janvier 2002
+5) Introduite par le ch. l du décret du 16 mai 2001, en vigueur depuis le 1 er janvier 2002
+6) Nouvelle teneur selon le ch. l du décret du 20 avril 2005, en vigueur depuis le
 1er janvier 2006
-Abrogé par le ch. l du décret du 20 avril 2005, en vigueur depuis le 1er janvier 2006
-Nouvelle teneur selon le ch. l du décret du 25 novembre 2009, en vigueur depuis le
+7) Abrogé par le ch. l du décret du 20 avril 2005, en vigueur depuis le 1er janvier 2006
+8) Nouvelle teneur selon le ch. l du décret du 25 novembre 2009, en vigueur depuis le
 1er janvier 2010
-Introduit par le ch. l du décret du 25 novembre 2009, en vigueur depuis le 1er janvier
+9) Introduit par le ch. l du décret du 25 novembre 2009, en vigueur depuis le 1 er janvier
 2010
+10) Introduit par le ch. l du décret du 28 septembre 2011, en vigueur depuis le 1 er janvier
+2012
+2)
 
 21
 
