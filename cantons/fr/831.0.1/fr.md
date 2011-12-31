@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "831.0.1"
 title: "Sozialhilfegesetz"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/180643/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/180652/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32081"
 format: "pdf"
 ---
@@ -28,24 +28,17 @@ Décrète :
 CHAPITRE PREMIER
 Dispositions générales
 Art. 1
-
 Objet
-
 1 La présente loi régit l’aide sociale accordée par les communes et l’Etat
-
 aux personnes domiciliées, séjournant ou de passage dans le canton.
 2 Les dispositions des législations fédérale et cantonale sur l’aide aux
 victimes d’infractions sont réservées.
 Art. 2
-
 But
-
 La présente loi a pour but de favoriser l’autonomie et l’intégration sociale
 de la personne dans le besoin.
 Art. 3
-
 Définition
-
 Une personne est dans le besoin lorsqu’elle éprouve des difficultés sociales
 ou lorsqu’elle ne peut subvenir à son entretien, d’une manière suffisante ou
 à temps, par ses propres moyens.
@@ -94,7 +87,9 @@ b) Durée
 1 Le contrat d’insertion sociale est limité dans le temps. Sa durée est de six
 
 à douze mois.
+
 2 Un bilan est établi périodiquement avec la personne dans le besoin, dans
+
 le but d’évaluer l’adéquation de la mesure.
 Art. 4c
 
@@ -454,8 +449,11 @@ al. 4. Il en fixe la composition, l’organisation et le fonctionnement.
 CHAPITRE III
 Procédure
 Art. 23
+
 Requête
+
 1 Toute personne qui sollicite une aide sociale s’adresse au service social
+
 auquel sa commune de domicile ou de séjour est rattachée.
 2 Les établissements hospitaliers informent sans délai le Service de l’action
 sociale de l’admission de personnes de passage dans le canton qui sont dans
@@ -568,13 +566,14 @@ matérielle, est tenu de rembourser le montant perçu à tort.
 2 Toutefois, une remise peut être accordée si le requérant était de bonne foi
 et si le remboursement du montant perçu à tort le mettait dans une situation
 difficile.
+
 Art. 31
 c) Garantie et prescription
-1 Les biens immobiliers d’une personne ayant bénéficié d’une aide
-matérielle sont grevés d’une hypothèque légale qui doit être inscrite au
-registre foncier et qui garantit le remboursement de l’aide matérielle
-accordée et des éventuels frais y relatifs. L’inscription de cette hypothèque
-est requise par le service social compétent.
+Les biens immobiliers d’une personne ayant bénéficié d’une aide
+matérielle sont grevés d’une hypothèque légale (art. 324 LACC) qui doit
+être inscrite au registre foncier et qui garantit le remboursement de l’aide
+matérielle accordée et des éventuels frais y relatifs. L’inscription de cette
+hypothèque est requise par le service social compétent.
 2
 Le droit d’exiger le remboursement de l’aide matérielle se prescrit par dix
 ans à compter du dernier versement de l’aide accordée. En cas d’inscription
@@ -583,6 +582,7 @@ d’une hypothèque, la prescription ne court pas.
 Lorsque le bénéficiaire a induit en erreur le service social, le droit
 d’exiger le remboursement se prescrit par cinq ans dès que l’erreur a été
 constatée et, dans tous les cas, par dix ans à compter du dernier versement
+1
 
 11
 
@@ -597,15 +597,17 @@ Financement
 Art. 32
 
 Répartition des charges entre Etat et communes
-a) Aide matérielle
-L’aide matérielle accordée en vertu de l’article 7 est prise en charge à
-raison de 50 % par l’Etat et 50 % par les communes, sous réserve de la
-législation fédérale et des conventions internationales.
-Art. 32a b) Mesures d’insertion sociale et services sociaux spécialisés
+a) Aide matérielle et mesures d’insertion sociale
+Sont prises en charge à raison de 40 % par l’Etat et 60 % par les
+communes, sous réserve de la législation fédérale et des conventions
+internationales, les dépenses suivantes :
+a) l’aide matérielle accordée en vertu de l’article 7 ;
+b) les frais des mesures d’insertion sociale relevant de l’article 4a al. 3.
+Art. 32a b) Formation, évaluation et services sociaux spécialisés
 Sont prises en charge à raison de 50 % par l’Etat et 50 % par les
 communes, sous réserve de la législation fédérale et des conventions
 internationales, les dépenses suivantes :
-a) les frais des mesures d’insertion sociale relevant de l’article 4a al. 3 ;
+a) …
 b) les frais de formation relevant de l’article 21 al. 5 ;
 c) les frais d’évaluation relevant de l’article 22a al. 3 ;
 d) les frais des services sociaux spécialisés relevant de l’article 14 al. 1, à
@@ -629,7 +631,6 @@ service social.
 2 S’il existe plusieurs services sociaux dans un district, le Service de
 l’action sociale effectue annuellement la répartition entre toutes les
 communes du district.
-
 12
 
 Aide sociale – L
@@ -686,7 +687,6 @@ prestations d’assurance ou de tiers.
 2 La commission sociale, le service social régional ainsi que le Service sont
 compétents pour dénoncer un abus d’aide sociale aux autorités de poursuite
 pénale.
-
 13
 
 831.0.1
@@ -696,6 +696,7 @@ Aide sociale – L
 3 La poursuite et le jugement des infractions ont lieu conformément à la loi
 
 sur la justice.
+
 CHAPITRE VI
 Dispositions finales et transitoires
 Art. 38
@@ -719,11 +720,8 @@ Droit transitoire
 
 ...
 Art. 43
-
 Exécution et entrée en vigueur
-
 1 Le Conseil d’Etat est chargé de l’exécution de la présente loi, dont il fixe
-
 la date d’entrée en vigueur. 1)
 2 Dans les deux ans qui suivent la promulgation de la présente loi, les
 communes ont l’obligation de prendre toutes les mesures nécessaires à son
@@ -733,4 +731,14 @@ constitue les commissions sociales, aux frais des communes.
 
 entré en vigueur le 7 avril 1992 (ACE 7.4.1992).
 
+Approbation
+La modification du 8.9.2011 a été approuvée par le Département fédéral de
+justice et police le 21.12.2011.
+
 14
+
+Aide sociale – L
+
+831.0.1
+
+15
