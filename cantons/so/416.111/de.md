@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "416.111"
 title: "Gesetz über die Berufsbildung"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/416.111/versions/3313/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/416.111/versions/3878/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16142"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Berufsbildung
 
 (GBB)
 
-Vom 03.09.2008 (Stand 01.01.2011)
+Vom 03.09.2008 (Stand 01.01.2012)
 
 Der Kantonsrat von Solothurn
 
@@ -197,6 +197,8 @@ beschliesst:
 <sup>2</sup> Der Kantonsrat entscheidet über deren Errichtung.
 
 <sup>3</sup> Der Regierungsrat bestimmt die Standorte und regelt Angebot, Organisation und Betrieb. Er kann die höheren Fachschulen in Berufsbildungszentren eingliedern.
+
+<sup>4</sup> Der Kantonsrat kann die Führung höherer Fachschulen Dritten übertragen.\*
 
 ###### § 26 Vorbereitung auf Berufsprüfungen und höhere Fachprüfungen
 
@@ -533,12 +535,14 @@ GS 103, 97
 |---|---|---|---|---|
 | 03.09.2008 | 01.01.2009 | Erlass | Erstfassung | GS 103, 97 |
 | 03.11.2010 | 01.01.2011 | § 44 Abs. 1, e) | eingefügt | GS 105 |
+| 23.08.2011 | 01.01.2012 | § 25 Abs. 4 | eingefügt | GS 2011, 24 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.09.2008 | 01.01.2009 | Erstfassung | GS 103, 97 |
+| § 25 Abs. 4 | 23.08.2011 | 01.01.2012 | eingefügt | GS 2011, 24 |
 | § 44 Abs. 1, e) | 03.11.2010 | 01.01.2011 | eingefügt | GS 105 |
 
 [^1]: SR 412.10.
