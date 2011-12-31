@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Verordnung vom 31. August 1983 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsverordnung, AVIV)"
 short: "AVIV"
 lang: "de"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20110401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20110401-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und die Insolvenzentschädigung
 837.02
 
 (Arbeitslosenversicherungsverordnung, AVIV)
-vom 31. August 1983 (Stand am 1. April 2011)
+vom 31. August 1983 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001
@@ -462,7 +462,7 @@ Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
 (AS 2003 1828).
 Eingefügt durch Ziff. I der V vom 28. Mai 2003 (AS 2003 1828). Fassung gemäss Ziff. I
 der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
-SR 831.10
+SR 831.40
 Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
 (AS 2003 1828).
 Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
@@ -2167,7 +2167,7 @@ Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
 172 Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
 (AS 2003 1828).
 173 Eingefügt durch Ziff. I der V vom 19. Sept. 2003 (AS 2003 3491). Fassung gemäss Ziff. I
-der V vom 5. März 2010, in Kraft vom 1. April 2010 bis 31. Dez. 2011 (AS 2010 887).
+der V vom 19. Okt. 2011, in Kraft vom 1. Jan. 2012 bis 31. Dez. 2013 (AS 2011 4771).
 
 32
 
@@ -2361,7 +2361,7 @@ Art. 57b179
 Höchstdauer der Kurzarbeitsentschädigung
 (Art. 35 Abs. 2 AVIG)
 
-Die Höchstdauer der Kurzarbeitsentschädigung wird um zwölf Abrechnungsperioden verlängert.
+Die Höchstdauer der Kurzarbeitsentschädigung wird um sechs Abrechnungsperioden verlängert.
 
 177
 
@@ -2369,7 +2369,7 @@ Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011
 (AS 2011 1179).
 178 Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295).
 179 Eingefügt durch Ziff. I der V vom 11. Febr. 2009 (AS 2009 1027). Fassung gemäss Ziff. I
-der V vom 5. März 2010, in Kraft vom 1. April 2010 bis 31. Dez. 2011 (AS 2010 887).
+der V vom 19. Okt. 2011, in Kraft vom 1. Jan. 2012 bis 31. Dez. 2013 (AS 2011 4771).
 
 35
 
