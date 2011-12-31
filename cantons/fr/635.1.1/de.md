@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.1.1"
 title: "Gesetz über die Handänderungs- und Grundpfandrechtssteuern"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/25903/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/25907/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5697"
 format: "pdf"
 ---
@@ -38,8 +38,12 @@ Grundstücksübertragungen, die Grundstücke im Kanton betreffen
 b) Steuern auf Grundpfandrechten, die zu Lasten von im Kanton
 gelegenen Grundstücken errichtet werden.
 Art. 2
+
 2. Gemeinden
-1 Die Gemeinden können für die auf ihrem Gemeindegebiet gelegenen
+
+1 Die
+
+Gemeinden können für die auf ihrem Gemeindegebiet gelegenen
 Grundstücke eine Zusatzabgabe auf den Handänderungssteuern erheben.
 2 Betrifft ein Geschäft zwei oder mehrere Gemeinden des Kantons, so
 werden die Zusatzabgaben nach Massgabe der Bemessungsgrundlagen zur
@@ -305,7 +309,6 @@ a) Recht zum Erwerb eines Grundstücks und Vorkaufsrecht
 Für die Abtretung oder den Verzicht auf ein Recht zum Erwerb eines
 Grundstücks oder auf ein Vorkaufsrecht gilt als Bemessungsgrundlage die
 Leistung für den Erwerb des Rechts.
-
 6
 
 Handänderungs- und Grundpfandrechtssteuern – G
@@ -439,9 +442,7 @@ b) die für die Handänderungssteuer zuständige Direktion 1) (die Direktion);
 c) die Grundbuchämter;
 d) der mit dem Inkasso beauftragte Dienst 1).
 1) Heute: kantonaler Finanzdienst.
-2
-
-Die Kantonale Steuerverwaltung teilt auf Ersuchen die für die
+2 Die Kantonale Steuerverwaltung teilt auf Ersuchen die für die
 Anwendung dieses Gesetzes erforderlichen Elemente mit. Diese Daten
 können durch ein elektronisches Abrufverfahren zugänglich gemacht
 werden.
@@ -610,11 +611,8 @@ Art. 35
 Die Einsprache schiebt die Fälligkeit der Forderung auf, hemmt aber den
 Lauf des Verzugszinses nicht.
 Art. 36
-
 5. Instruktion und Entscheid
-
 1 Die Einsprachebehörde verfügt über dieselben Befugnisse wie beim Erlass
-
 des angefochtenen Entscheids.
 2 Sie überprüft den Entscheid als Ganzes, ohne dabei durch die Anträge des
 Einsprechers gebunden zu sein, auch zu dessen Nachteil und ohne
@@ -710,14 +708,8 @@ Art. 44
 
 III. Sicherung
 
-1 Die Bezahlung der Steuern, der Zusatzabgabe und der Verzugszinsen ist
-
-durch ein gesetzliches Grundpfandrecht ohne Eintragung im Grundbuch
-sichergestellt, das allen eingetragenen Grundpfandrechten im Rang vorgeht.
-2 Ein gesetzliches Grundpfand im Betrag von über 1000 Franken kann
-gutgläubigen Dritten gegenüber nur dann entgegengehalten werden, wenn
-es innert sechs Monaten, nachdem die Veranlagung rechtskräftig wurde, ins
-Grundbuch eingetragen wurde.
+Die Bezahlung der Steuern, der Zusatzabgabe und der Verzugszinsen wird
+durch ein gesetzliches Grundpfandrecht sichergestellt (Art. 324 EGZGB).
 Art. 45
 
 IV. Stundung und Ratenzahlung
@@ -736,17 +728,19 @@ V. Erlass
 
 Ausnahmsweise können einem Schuldner, der sich in einer Notlage
 befindet oder für den die Bezahlung aus einem anderen Grund eine zu
+grosse Härte bedeuten würde, Steuern, Zusatzabgaben und Verzugszinsen
+auf Gesuch hin ganz oder teilweise erlassen werden.
+2 Das Erlassgesuch muss schriftlich begründet und unter Beilage der
+notwendigen Beweismittel eingereicht werden.
 14
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
 635.1.1
 
-grosse Härte bedeuten würde, Steuern, Zusatzabgaben und Verzugszinsen
-auf Gesuch hin ganz oder teilweise erlassen werden.
-2 Das Erlassgesuch muss schriftlich begründet und unter Beilage der
-notwendigen Beweismittel eingereicht werden.
-3 Die Direktion entscheidet endgültig, nachdem sie gegebenenfalls die
+3
+
+Die Direktion entscheidet endgültig, nachdem sie gegebenenfalls die
 Stellungnahme der Gemeinde eingeholt hat, der die Zusatzabgaben
 geschuldet werden.
 4 Ein Erlassgesuch schiebt die Einsprachefrist nicht auf.
@@ -782,14 +776,7 @@ Rahmen des steuerpflichtigen Geschäfts vorsätzlich Steuern hinterzogen
 wurden.
 3 Mit der Rückerstattung wird ein Zins vergütet, der vom Zeitpunkt der
 Zahlung an zu einem von der Direktion festgesetzten Satz berechnet wird.
-
-15
-
-Handänderungs- und Grundpfandrechtssteuern – G
-
 Art. 49
-
-635.1.1
 
 2. Form, Behörde
 
@@ -800,6 +787,12 @@ Art. 50
 VIII. Vollstreckbarkeit
 
 …
+15
+
+Handänderungs- und Grundpfandrechtssteuern – G
+
+635.1.1
+
 8. KAPITEL
 Strafbestimmungen
 Art. 51
@@ -838,18 +831,19 @@ oder das Eintreten einer Bedingung, die die Steuererhebung begründet,
 nicht innert der gesetzlichen Frist meldet, dafür sorgt, dass eine
 rechtskräftige Veranlagung unvollständig ist, oder eine unrechtmässige
 Rückerstattung oder einen ungerechtfertigten Erlass erwirkt, wird mit einer
-16
-
-Handänderungs- und Grundpfandrechtssteuern – G
-
-635.1.1
-
 Busse in der Höhe des ein- bis vierfachen Betrags der hinterzogenen
 Steuern bestraft.
 2 Bei Selbstanzeige wird die Busse in der Regel bis zur Hälfte des
 hinterzogenen Steuerbetrags ermässigt.
 3 Die Steuern und Zusatzabgaben werden zusätzlich zur Busse geschuldet.
+
+16
+
+Handänderungs- und Grundpfandrechtssteuern – G
+
 Art. 54
+
+635.1.1
 
 b) Versuch
 
@@ -857,8 +851,11 @@ Der Schuldner, der vorsätzlich eine Hinterziehung zu begehen versucht,
 wird mit einer Busse bis zu zwei Dritteln des Betrags bestraft, der bei
 vollendeter Hinterziehung festzusetzen wäre.
 Art. 55
+
 c) Anstiftung und Gehilfenschaft
+
 1 Wer einen anderen vorsätzlich zu einer Hinterziehung anstiftet oder dazu
+
 vorsätzlich Hilfe leistet, wird, sofern es sich um vollendete Hinterziehung
 handelt, ohne Rücksicht auf die Strafbarkeit des Schuldners mit einer Busse
 bis zu 10 000 Franken bestraft. In schweren Fällen oder bei Rückfall
@@ -870,11 +867,8 @@ Ausübung ihrer Tätigkeit zu einer von einem Dritten begangenen
 Hinterziehung angestiftet, dazu Hilfe geleistet oder daran mitgewirkt
 haben.
 Art. 56
-
 4. Übertretung zugunsten einer juristischen Person
-
 1 Wurde eine Übertretung zugunsten einer juristischen Person begangen, so
-
 wird diese mit Busse bestraft.
 2 Der Artikel 55 bleibt im übrigen den Organen oder Vertretern der
 juristischen Person gegenüber vorbehalten.
@@ -892,13 +886,6 @@ Verschuldens und der Tatumstände sowie der persönlichen Verhältnisse des
 Zuwiderhandelnden fest.
 3 Sie teilt dem Zuwiderhandelnden ihren Entscheid mit eingeschriebenem
 Brief mit, der eine Rechtsmittelbelehrung enthält.
-
-17
-
-Handänderungs- und Grundpfandrechtssteuern – G
-
-635.1.1
-
 Art. 58
 
 II. Vergehen
@@ -907,7 +894,15 @@ II. Vergehen
 gefälschte, verfälschte oder inhaltlich unwahre Urkunden verwendet, wird
 mit einer Freiheitsstrafe von höchstens drei Jahren oder mit einer
 Geldstrafe bestraft.
-2 Die Bestrafung wegen Hinterziehung von Steuern und Zusatzabgaben
+17
+
+Handänderungs- und Grundpfandrechtssteuern – G
+
+635.1.1
+
+2 Die
+
+Bestrafung wegen Hinterziehung von Steuern und Zusatzabgaben
 bleibt vorbehalten.
 Art. 59
 
@@ -931,9 +926,7 @@ Steuerpflicht begründende Bedingung eingetreten ist.
 2 Dieses Recht ist zehn Jahre nach diesem Zeitpunkt verwirkt. Vorbehalten
 bleibt eine längere Frist für die Strafverfolgung.
 Art. 61
-
 2. Nachsteuer
-
 Das Recht auf Einforderung der Nachsteuer für Steuern und Zusatzabgaben
 ist zehn Jahre, nachdem die Veranlagung rechtskräftig geworden ist,
 verwirkt. Vorbehalten bleibt eine längere Frist für die Strafverfolgung.
@@ -950,20 +943,18 @@ Art. 63
 4. Rückforderung
 
 Der Rückforderungsanspruch ist 10 Jahre nach der Bezahlung verwirkt.
+Art. 64
+5. Stillstand und Unterbrechung der Verjährung
+Der Artikel 151 Abs. 2 und 3 des Gesetzes vom 6. Juni 2000 über die
+direkten Kantonssteuern gilt sinngemäss für den Stillstand und die
+Unterbrechung der Verjährung.
 
 18
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
-Art. 64
-
 635.1.1
 
-5. Stillstand und Unterbrechung der Verjährung
-
-Der Artikel 151 Abs. 2 und 3 des Gesetzes vom 6. Juni 2000 über die
-direkten Kantonssteuern gilt sinngemäss für den Stillstand und die
-Unterbrechung der Verjährung.
 Art. 65
 
 II. Widerhandlungen
@@ -986,10 +977,10 @@ geworden ist, verwirkt.
 10. KAPITEL
 Übergangs- und Schlussbestimmungen
 Art. 67
+...
 
 I. Übergangsrecht
 
-...
 Art. 68
 
 II. Änderungen
@@ -1002,23 +993,20 @@ Stiftungsurkunden weiterhin gelten.
 2 Dieses Gesetz wird ausserdem wie folgt geändert:
 ...
 Art. 69
-
 2. Tarif der Einregistrierungsgebühren
-
 Der Tarif der Einregistrierungsgebühren vom 4. Mai 1934 (SGF 635.2.1a)
 wird wie folgt geändert:
-
+...
+Art. 70
+3. Zivilprozessordnung
+Die Zivilprozessordnung vom 28. April 1953 (SGF 270.1) wird wie folgt
+geändert:
 19
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
 635.1.1
 
-...
-Art. 70
-3. Zivilprozessordnung
-Die Zivilprozessordnung vom 28. April 1953 (SGF 270.1) wird wie folgt
-geändert:
 ...
 Art. 71
 4. Gesetz über die Gemeinde- und Pfarreisteuern
@@ -1061,13 +1049,6 @@ Art. 76
 Das Gesetz vom 2. Februar 1988 über die Katastervermessung (SGF
 214.6.1) wird wie folgt geändert:
 ...
-
-20
-
-Handänderungs- und Grundpfandrechtssteuern – G
-
-635.1.1
-
 Art. 77
 
 10. Gesetz über die Steuer zum Ausgleich der Verminderung
@@ -1075,12 +1056,23 @@ des Kulturlandes
 Das Gesetz vom 28. September 1993 über die Steuer zum Ausgleich der
 Verminderung des Kulturlandes (SGF 635.6.1) wird wie folgt geändert:
 ...
+
+20
+
+Handänderungs- und Grundpfandrechtssteuern – G
+
 Art. 78
+
+635.1.1
 
 III. Inkrafttreten
 
 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er
 bestimmt das Datum des Inkrafttretens. 1)
 1) Datum des Inkrafttretens: 1. Januar 1997 (StRB 10.9.1996).
+
+Genehmigung
+Die Änderung vom 8.9.2011 ist vom Eidgenössischen Justiz- und
+Polizeidepartement am 21.12.2011 genehmigt worden.
 
 21
