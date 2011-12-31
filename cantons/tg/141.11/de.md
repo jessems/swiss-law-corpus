@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "141.11"
 title: "Verordnung des Regierungsrates zum Gesetz über das Kantons- und Gemeindebürgerrecht"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/88150/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/88151/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17856"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ Gesuchseinreichung
 1) 141.1
 2) SR 141.0
 
-1/2006
+1/2012
 
 1
 
@@ -56,36 +56,31 @@ Gesuchseinreichung
 
 Kantons- und Gemeindebürgerrecht - RRV
 
-2
-Dem Gesuch sind folgende Ausweise über Abstammung und Zivilstand
-beizulegen:
-1. von Schweizer Bürgern:
-a. ein Personenstandsausweis, wenn der Bewerber ledig ist;
-b. ein Familienschein, wenn der Bewerber verheiratet ist oder verheiratet gewesen ist;
+1)2 Dem Gesuch sind folgende Unterlagen beizulegen:
+
+1.
+
+von Schweizer Bürgern:
+a. Auszug aus dem schweizerischen Personenstandsregister (Infostar), nicht älter als sechs Monate;
+b. Wohnsitzbescheinigungen für die gesetzlich vorgeschriebenen
+Fristen;
+c. Lebenslauf;
+d. Erklärung über Beibehaltung oder Verzicht bisheriger Kantonsund Gemeindebürgerrechte.
 2. von Ausländern:
-a. eine Geburtsurkunde mit Abstammungshinweis;
-b. eine Heiratsurkunde und ein Auszug aus dem Haushaltungsregister für Niedergelassene, wenn der Bewerber verheiratet ist;
-c. Geburtsurkunden von Kindern;
-d. Todesurkunden verstorbener Ehegatten;
-e. Gerichtsurteile über Scheidung, Trennung oder Ungültigerklärung der Ehe mit Rechtskraftdatum.
-3
-Im weitern sind mit dem Gesuch einzureichen:
-1. ein Leumundszeugnis, ausgestellt von den Behörden des Wohnortes;
-2. ein Auszug aus dem Steuerregister über Einkommen und Vermögen;
-3. eine Bestätigung über die Dauer des Wohnsitzes im Kanton, ausgestellt von den Behörden der Wohnorte;
-4. ein Lebenslauf;
-5. allfällige Bestätigung und Erklärung über Verzicht oder Beibehaltung
-bisheriger Kantons- und Gemeindebürgerrechte.
+a. Auszug aus dem schweizerischen Personenstandsregister (Infostar), nicht älter als sechs Monate;
+b. Wohnsitzbescheinigungen für die gesetzlich vorgeschriebenen
+Fristen;
+c. Auszug aus dem Betreibungsregister;
+d. Lebenslauf;
+e. Arbeitsbestätigung;
+f. Auszug aus dem Steuerregister über Einkommen und Vermögen.
+1)3 Bei Bedarf können weitere Unterlagen zur Feststellung des für die Einbürgerung massgebenden Sachverhalts eingefordert werden.
 
 Prüfung des
 Gesuches
 
 Antrag auf
 Ablehnung
-
-Ablehnung
-
-2
 
 § 5
 1
@@ -100,14 +95,20 @@ beantragen, teilt sie dies dem Bewerber unter Angabe der Gründe mit.
 2
 Das Gesuch ist in diesem Falle dem zur Einbürgerung zuständigen Gemeindeorgan nur zu unterbreiten, wenn der Bewerber dies ausdrücklich
 verlangt.
-§ 7
-Lehnt das zuständige Organ das Gesuch ab, so ist dies dem Bewerber
-schriftlich mitzuteilen.
 
-1/2006
+1) Fassung gemäss RRV vom 22. November 2011, in Kraft gesetzt auf den 1. Ja-
+
+nuar 2012.
+
+2
+
+1/2012
 
 Kantons- und Gemeindebürgerrecht - RRV
 
+§ 7
+Lehnt das zuständige Organ das Gesuch ab, so ist dies dem Bewerber
+schriftlich mitzuteilen.
 § 8
 1
 Hat die Gemeinde einen Bewerber eingebürgert, welcher das Kantonsbürgerrecht bereits besitzt, wird das neue Gemeindebürgerrecht mit dem
@@ -124,6 +125,8 @@ Hat die Gemeinde einen Bewerber ins Gemeindebürgerrecht aufgenommen, welcher no
 Schriftstücke um die Erteilung des Kantonsbürgerrechts nachzusuchen.
 
 141.11
+
+Ablehnung
 
 Einbürgerung
 eines Kantonsbürgers
@@ -146,22 +149,26 @@ Antrag auf Aufnahme weiterleiten, wird dies dem Bewerber mit Begründung mitgete
 Antrag auf
 Ablehnung
 
-§ 12
-Die Aufnahme in das Kantonsbürgerrecht oder deren Verweigerung wird
-dem Bewerber durch die Staatskanzlei schriftlich mitgeteilt.
-
-1/2006
-
-Mitteilung des
-Beschlusses
+1/2012
 
 3
 
 141.11
 
+Mitteilung des
+Beschlusses
+
 Kantons- und Gemeindebürgerrecht - RRV
 
-III. Gebühren 1)
+§ 12 1)
+Die Aufnahme in das Kantonsbürgerrecht wird dem Bewerber durch das
+Amt für Handelsregister und Zivilstandswesen mitgeteilt.
+2
+Die Verweigerung des Kantonsbürgerrechts wird dem Bewerber durch
+das Büro des Grossen Rates mitgeteilt.
+1
+
+III. Gebühren 2)
 Grundsatz
 
 Gebührenhöhe
@@ -169,57 +176,66 @@ Gebührenhöhe
 Bezug der
 Gebühren
 
-§ 13 1)
+§ 13 2)
 1
 Der Kanton erhebt für die Erteilung des Kantonsbürgerrechts Gebühren
 nach Massgabe von Artikel 38 Absatz 1 des Bundesgesetzes über Erwerb
-und Verlust des Schweizer Bürgerrechts 2).
+und Verlust des Schweizer Bürgerrechts 3).
 2
 Barauslagen werden separat in Rechnung gestellt.
-§ 14 1)
-1
-Die Gebühren betragen für:
+§ 14 2)
+1)1 Die Gebühren betragen für:
 1. Schweizer Bürger pro Person
-Fr. 250.–;
-2. Ausländer bis zum vollendeten 18. Altersjahr pro Person Fr. 300.–;
-3. Ausländer nach dem vollendeten 18. Altersjahr pro Person Fr. 600.–;
-2
-Wird das Gesuch vor Erteilung der eidgenössischen Einbürgerungsbewilligung zurückgezogen oder abgeschrieben, beträgt die Gebühr Fr. 250.–
-pro Person. In besonderen Fällen kann die Gebühr angemessen erhöht
-werden.
+Fr. 300.–
+2. Ausländer bis zum vollendeten 18. Altersjahr pro Person
+Fr. 400.–
+3. Ausländer nach dem vollendeten 18. Altersjahr pro Person
+Fr. 800.–
+1)2 Wird das Gesuch vor Erteilung der eidgenössischen Einbürgerungsbewilligung zurückgezogen oder abgeschrieben, beträgt die Gebühr
+Fr. 300.– pro Person. In besonderen Fällen kann die Gebühr angemessen
+erhöht werden.
 3
 Für unmündige Kinder, die mit einem Elternteil eingebürgert werden,
 und für die Verleihung des Ehrenbürgerrechts werden keine Gebühren erhoben.
-§ 15 1)
+§ 15 2)
 1
 Die Gebühren werden bei Einreichung des Gesuches in Rechnung gestellt.
 2
 Werden die Gebühren trotz Hinweis auf die Säumnisfolgen nicht geleistet, wird das Gesuch abgeschrieben.
+
+1) Fassung gemäss RRV vom 22. November 2011, in Kraft gesetzt auf den 1. Ja-
+
+nuar 2012.
+
+2) Fassung gemäss RRV vom 13. Dezember 2005, in Kraft gesetzt auf den 1. Ja-
+
+nuar 2006.
+
+3) SR 141.0
+
+4
+
+1/2012
+
+Kantons- und Gemeindebürgerrecht - RRV
+
+141.11
+
 §§ 16 - 17 1)
 
 C. Schlussbestimmungen
-§ 18 3)
+§ 18 2)
+§ 19
+Das Gesetz vom 14. August 1991 über das Kantons- und Gemeindebürgerrecht sowie diese Verordnung treten auf den 1. Januar 1993 in Kraft.
+
+Inkrafttreten
 
 1) Fassung gemäss RRV vom 13. Dezember 2005, in Kraft gesetzt auf den 1. Ja-
 
 nuar 2006.
 
-2) SR 141.0
-3) Aufhebung bisherigen Rechtes, ABl. 1992, Seite 2102.
+2) Aufhebung bisherigen Rechtes, ABl. 1992, Seite 2102.
 
-4
-
-1/2006
-
-Kantons- und Gemeindebürgerrecht - RRV
-
-§ 19
-Das Gesetz vom 14. August 1991 über das Kantons- und Gemeindebürgerrecht sowie diese Verordnung treten auf den 1. Januar 1993 in Kraft.
-
-1/2006
-
-141.11
-
-Inkrafttreten
+1/2012
 
 5
