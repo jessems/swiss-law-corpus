@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/415"
 title: "Verordnung vom 16. Juni 2006 über Gebühren des Bundesamtes für Landwirtschaft (GebV-BLW)"
 short: "GebV-BLW"
 lang: "de"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20110701-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 910.11
 
 (GebV-BLW)
-vom 16. Juni 2006 (Stand am 1. Juli 2011)
+vom 16. Juni 2006 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 46a des Regierungs- und Verwaltungsorganisationsgesetzes
@@ -51,9 +51,8 @@ Ausnahmen vom Geltungsbereich
 
 1 Für die Zuteilung und Verwaltung von Einfuhren landwirtschaftlicher Erzeugnisse
 
-mit Generaleinfuhrbewilligung (GEB) gelten die Gebührensätze nach Anhang 7 der
-Agrareinfuhrverordnung vom 7. Dezember 19987.
-
+mit Generaleinfuhrbewilligung (GEB) gelten die Gebührensätze nach Anhang 6 der
+Agrareinfuhrverordnung vom 26. Oktober 20117.8
 AS 2006 2689
 1
 SR 172.010
@@ -71,6 +70,9 @@ Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
 SR 172.041.1
 7
 SR 916.01
+8
+Fassung gemäss Anhang 7 Ziff. 6 der Agrareinfuhrverordnung vom 26. Okt. 2011, in
+Kraft seit 1. Jan. 2012 (AS 2011 5325).
 
 1
 
@@ -78,16 +80,16 @@ SR 916.01
 
 Landwirtschaft
 
-2 …8
-3 …9
+2 …9
+3 …10
 
-Art. 3a10
+Art. 3a11
 
 Verzicht auf Gebührenerhebung
 
 Für den Bezug von statistischen Dienstleistungen des BLW durch das Bundesamt
 für Statistik werden keine Gebühren erhoben.
-Art. 411
+Art. 412
 
 Gebührenbemessung
 
@@ -106,7 +108,7 @@ Gebührenzuschlag
 Für Dienstleistungen und Verfügungen, die auf Ersuchen dringlich oder ausserhalb
 der normalen Arbeitszeit verrichtet werden, kann das Bundesamt Zuschläge bis zu
 50 Prozent erheben.
-Art. 5a12
+Art. 5a13
 
 Bezug von Milchdaten und Auswertungen
 
@@ -115,19 +117,19 @@ Art. 6
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 18. Oktober 200013 über Gebühren des Bundesamtes für
+Die Verordnung vom 18. Oktober 200014 über Gebühren des Bundesamtes für
 Landwirtschaft wird aufgehoben.
 Art. 7
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2006 in Kraft.
-8
 9
 10
 11
 12
 13
+14
 
 2
 
@@ -148,7 +150,7 @@ Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
 
 Gebühren des Bundesamtes für Landwirtschaft
 
-Anhang 114
+Anhang 115
 (Art. 4 Abs. 1)
 
 Gebühren für Dienstleistungen und Verfügungen
@@ -157,7 +159,7 @@ Franken
 
 1
 
-Bio-Verordnung vom 22. September 199715:
+Bio-Verordnung vom 22. September 199716:
 
 1.1
 
@@ -187,14 +189,14 @@ Prüfung zur Verlängerung von erteilten Bewilligungen
 
 Ausstellen eines Nachweises gemäss Artikel 16b Absatz 2
 Buchstabe b der Verordnung des EVD vom
-22. September 199716 über die biologische Landwirtschaft
+22. September 199717 über die biologische Landwirtschaft
 
 50
 
 2
 
 Landwirtschaftliche Zonen-Verordnung vom
-7. Dezember 199817:
+7. Dezember 199818:
 
 2.1
 
@@ -217,7 +219,7 @@ der Zonengrenzen (Art. 6); mehrere Gesuchsteller
 2.3
 3
 
-Verordnung des BLW vom 7. Dezember 199818
+Verordnung des BLW vom 7. Dezember 199819
 über die Kontrolle von Traubenmosten, Traubensäften
 und Weinen für die Ausfuhr:
 
@@ -235,12 +237,12 @@ vergorenen Traubenmost (Art. 2 Abs. 1 Bst. b)
 
 250
 
-14
-
 15
+
 16
 17
 18
+19
 
 Bereinigt gemäss Art. 61 Ziff. 2 der Pflanzenschutzverordnung vom 27. Okt. 2010
 (AS 2010 6167) und Art. 85 Ziff. 2 der Pflanzenschutzmittelverordnung vom 12. Mai
@@ -269,7 +271,7 @@ b. Asche allein, Gravimetrie
 
 4
 
-Saatgutverordnung vom 7. Dezember 199819:
+Saatgutverordnung vom 7. Dezember 199820:
 
 4.1
 
@@ -297,7 +299,7 @@ b. Klee- und Gräserarten
 5
 
 Saat- und Pflanzgut-Verordnung des EVD vom
-7. Dezember 199820:
+7. Dezember 199821:
 
 5.1
 
@@ -336,7 +338,7 @@ Nachkontrollanbau pro Probe
 
 6
 
-Pflanzenschutzmittelverordnung vom 12. Mai 201021:
+Pflanzenschutzmittelverordnung vom 12. Mai 201022:
 
 6.1
 
@@ -352,9 +354,9 @@ eingereicht werden müssen
 
 6.2
 
-19
 20
 21
+22
 
 4
 
@@ -406,7 +408,7 @@ Erteilung einer Verkaufserlaubnis (Art. 43)
 
 7
 
-Dünger-Verordnung vom 10. Januar 200122:
+Dünger-Verordnung vom 10. Januar 200123:
 
 7.1
 
@@ -443,7 +445,7 @@ Cr, Cu, Hg, Mo, Ni, Pb, Zn
 
 8
 
-Futtermittel-Verordnung vom 26. Mai 199923:
+Futtermittel-Verordnung vom 26. Mai 199924:
 
 8.1
 
@@ -474,19 +476,14 @@ Inhaberin oder des Inhabers der Erstbewilligung (Art. 9)
 
 700
 
-8.5
-
-Behandlung eines Gesuchs für eine Zweitbewilligung
-ohne Einwilligung der Inhaberin oder des Inhabers
-der Erstbewilligung (Art. 9)
-
-1400
-
-22
 23
+24
 
 SR 916.171
-SR 916.307
+[AS 1999 1780 2748 Anhang 5 Ziff. 6, 2001 3294 Ziff. II 14, 2002 4065, 2003 4927,
+2005 973 2695 Ziff. II 19 5555, 2007 4477 Ziff. IV 70, 2008 3655 4377 Anhang 5 Ziff.
+14, 2009 2599, 2011 2405]. Siehe heute: die Futtermittel-Verordnung vom 26. Okt. 2011
+(SR 916.307).
 
 5
 
@@ -496,6 +493,12 @@ Landwirtschaft
 
 Franken
 
+8.5
+
+Behandlung eines Gesuchs für eine Zweitbewilligung
+ohne Einwilligung der Inhaberin oder des Inhabers
+der Erstbewilligung (Art. 9)
+
 8.6
 
 Futtermittelkontrolle (Art. 25), sofern das Produkt in Ordnung
@@ -504,15 +507,11 @@ berechnet
 
 9
 
-Pflanzenschutzverordnung vom 27. Oktober 201024:
-
-70
+Pflanzenschutzverordnung vom 27. Oktober 201025:
 
 9.1
 
 Ausstellen eines Pflanzenpasses
-
-50
 
 9.2
 
@@ -526,17 +525,22 @@ Behandlung einer Einfuhrbewilligung
 
 50
 
-24
+25
 
 6
 
 SR 916.20
 
+1400
+
+70
+50
+
 910.11
 
 Gebühren des Bundesamtes für Landwirtschaft
 
-Anhang 225
+Anhang 226
 (Art. 4 Abs. 1 und Art. 5a)
 
 Gebühren für den Bezug von Milchdaten und Auswertungen
@@ -552,8 +556,8 @@ inkl. MWST
 
 2
 
-25
 26
+27
 
 Einzelbetriebliche Milchdaten
 Einzelbetriebliche Daten über die Milchproduktion
@@ -586,7 +590,7 @@ Keine Gebühren werden erhoben
 a. von Meldepflichtigen, die selber gemeldete Milchdaten
 beziehen
 b. beim Bezug von Milchdaten nach den Anhängen 1 und 2
-der Verordnung vom 30. Oktober 200226 über die Branchen- und Produzentenorganisationen
+der Verordnung vom 30. Oktober 200227 über die Branchen- und Produzentenorganisationen
 Standardauswertungen
 Jahresabonnement für den Zugang zur Auswertungsplattform
 des BLW, um Standardauswertungen der folgenden Bereiche
