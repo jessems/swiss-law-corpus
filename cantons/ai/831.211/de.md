@@ -3,39 +3,67 @@ jurisdiction: "AI"
 number: "831.211"
 title: "Standeskommissionsbeschluss zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2008-04-27"
-source: "https://www.lexfind.ch/tolv/5605/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/5606/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1484"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 1
 
 831.211
 
 Standeskommissionsbeschluss
 zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (GEL)
-vom 13. Mai 2008
+vom 13. Mai 20081
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf Art. 5 Abs. 3 und Art. 7 Abs. 1 des Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (GEL),
 beschliesst:
 
 l. Leistungen
-Art. 1
-1Bei Aufenthalt in einem Pflegeheim oder Spital werden an die nach Abzug der Leis-
+Art. 12
+1Bei Aufenthalt in Institutionen der Gesundheitsversorgung werden an die nach Ab-
 
-tungen der Krankenversicherer verbleibenden Heimtaxen höchstens folgende Prozentsätze des allgemeinen Lebensbedarfs für Alleinstehende vergütet:
-a) bei einem Betreuungsaufwand der Stufe 0 des Bewohner * -Einstufungs- und
+zug der Leistungen der Krankenversicherer verbleibenden Heimtaxen höchstens
+folgende Prozentsätze des allgemeinen Lebensbedarfs für Alleinstehende vergütet:
+bei einem Betreuungsaufwand der Stufe 0 des Bewohner*-Einstufungs- und
 Abrechnungs-Systems (BESA) bis zu 200 Prozent;
 b) bei einem Betreuungsaufwand gemäss BESA-Stufe 1 bis zu 240 Prozent;
-c) bei einem Betreuungsaufwand gemäss BESA-Stufe 2 bis zu 280 Prozent;
-d) bei einem Betreuungsaufwand gemäss BESA-Stufe 3 bis zu 320 Prozent;
-e) bei einem Betreuungsaufwand gemäss BESA-Stufe 4 bis zu 360 Prozent.
-2Bei Heimen und Spitälern, die das BESA-System nicht anwenden, bestimmt die
+c) bei einem Betreuungsaufwand gemäss BESA-Stufe 2 bis zu 250 Prozent;
+d) bei einem Betreuungsaufwand gemäss BESA-Stufe 3 bis zu 260 Prozent;
+e) bei einem Betreuungsaufwand gemäss BESA-Stufe 4 bis zu 280 Prozent;
+f) bei einem Betreuungsaufwand gemäss BESA-Stufe 5 bis zu 290 Prozent;
+g) bei einem Betreuungsaufwand gemäss BESA-Stufe 6 bis zu 300 Prozent;
+h) bei einem Betreuungsaufwand gemäss BESA-Stufe 7 bis zu 310 Prozent;
+i) bei einem Betreuungsaufwand gemäss BESA-Stufe 8 bis zu 320 Prozent
+j) bei einem Betreuungsaufwand gemäss BESA-Stufe 9 bis zu 330 Prozent;
+k) bei einem Betreuungsaufwand gemäss BESA-Stufe 10 bis zu 340 Prozent;
+l) bei einem Betreuungsaufwand gemäss BESA-Stufe 11 bis zu 350 Prozent;
+m) bei einem Betreuungsaufwand gemäss BESA-Stufe 12 bis zu 360 Prozent.
+a)
 
-AHV-Ausgleichskasse die Einstufung in sinngemässer Anwendung der BESARichtlinien.
+2Bei einem Betreuungsaufwand gemäss BESA-Stufe 0 bis und mit 6 wird von einem
+
+Aufenthalt in einem Altersheim, ab BESA-Stufe 7 von einem Aufenthalt in einem
+Pflegeheim ausgegangen. Bei Institutionen, die das BESA-System nicht anwenden,
+bestimmt die AHV-Ausgleichskasse die Einstufung in sinngemässer Anwendung
+der BESA-Richtlinien.
+
+1 Mit Revision vom 15. November 2011.
+2 Abgeändert durch StKB vom 15. November 2011 (Inkrafttreten: 1. Januar 2012).
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+
+Begrenzung der
+Heim- und Spitaltaxen
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
+
+831.211
+
+2
+
 3Bei Aufenthalt in einem Invalidenwohnheim werden höchstens folgende Prozent-
 
 sätze des allgemeinen Lebensbedarfs für Alleinstehende vergütet:
@@ -44,19 +72,8 @@ b) bei leichter Hilflosigkeit bis zu 300 Prozent;
 c) bei mittlerer Hilflosigkeit bis zu 380 Prozent;
 d) bei schwerer Hilflosigkeit bis zu 480 Prozent.
 4An Personen, die sich in einem Invalidenwohnheim aufhalten und die wegen der
-
-Begrenzung der Heimtaxen Leistungen der Sozialhilfe beanspruchen müssten, können im Einzelfall und auf begründetes Gesuch hin zusätzliche Ergänzungsleistungen vergütet werden.
-
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-
-Begrenzung der
-Heim- und Spitaltaxen
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
-
-831.211
-
-2
+Begrenzung der Heimtaxen Leistungen der Sozialhilfe beanspruchen müssten,
+können im Einzelfall und auf begründetes Gesuch hin zusätzliche Ergänzungsleistungen vergütet werden.
 
 II. Krankheits- und Behinderungskosten
 
@@ -68,11 +85,9 @@ Zeitlich massgebende Kosten
 Krankheits-, Behinderungs- und Hilfsmittelkosten werden nur für
 das Kalenderjahr vergütet, in dem die Behandlung vorgenommen oder der Kauf
 getätigt wurde. Diese Regelung gilt sinngemäss auch für die Kosten eines vorübergehenden Heimaufenthaltes.
-
 2Die
 
 AHV-Ausgleichskasse ist ermächtigt, allgemein auf das Datum der Rechnungsstellung abzustellen.
-
 3Fällt die jährliche Ergänzungsleistung für den Berechtigten oder für einzelne Fami-
 
 lienangehörige dahin, so hat die Ermittlung der zu vergütenden Kosten nach Abs. 1
@@ -87,31 +102,33 @@ auf Vergütung der Krankheits- und Behinderungskosten besteht nur,
 soweit nicht andere Versicherungen für die Kosten aufkommen. Der Bezug einer
 Hilflosenentschädigung der AHV, der IV, der Unfall- oder der Militärversicherung gilt
 nicht als Kostenvergütung einer anderen Versicherung.
+2Erhöht sich der Betrag der Kostenvergütung nach Art. 14 Abs. 4 des Bundesge-
 
-2Erhöht sich der Betrag der Kostenvergütung nach Art. 14 Abs. 4 des Bundesgeset-
+setzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 6. Oktober 2006 (ELG) oder Art. 19b der zugehörigen Verordnung
+(ELV), so wird die Hilflosenentschädigung der IV und der Unfallversicherung von
+den ausgewiesenen Pflege- und Betreuungskosten nach den Art. 12 - 14 dieses
+Beschlusses abgezogen. Der Ansatz nach Art. 14 Abs. 3 ELG darf jedoch nicht
+unterschritten werden.
+3Hat die Krankenversicherung für ihre Vergütung von Pflege- und Betreuungskos-
 
-zes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 6. Oktober 2006 (ELG) oder Art. 19b der zugehörigen Verordnung (ELV),
-so wird die Hilflosenentschädigung der IV und der Unfallversicherung von den ausgewiesenen Pflege- und Betreuungskosten nach den Art. 12 - 14 dieses Beschlusses abgezogen. Der Ansatz nach Art. 14 Abs. 3 ELG darf jedoch nicht unterschritten
-werden.
-3Hat die Krankenversicherung für ihre Vergütung von Pflege- und Betreuungskosten
+ten zu Hause die Hilflosenentschädigung der IV oder der Unfallversicherung angerechnet, so wird die Hilflosenentschädigung im Umfang der Anrechnung nicht von
+den ausgewiesenen Kosten abgezogen.
 
-zu Hause die Hilflosenentschädigung der IV oder der Unfallversicherung angerechnet, so wird die Hilflosenentschädigung im Umfang der Anrechnung nicht von den
-ausgewiesenen Kosten abgezogen.
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
+3
+
+831.211
+
 4Bei Anwendung von Art. 14 Abs. 5 ELG gelten die Abs. 2 und 3 dieses Artikels
 
 sinngemäss.
 Art. 4
-Vergütung nach
-dem Tod des
-Versicherten
-
 Ist eine versicherte Person gestorben, welche in die Berechnung der jährlichen Ergänzungsleistungen einbezogen war, so werden die von ihr verursachten Krankheits- und Behinderungskosten sowie Kosten für Hilfsmittel vergütet, wenn ihre
 Rechtsnachfolger dies innert zwölf Monaten nach ihrem Tod verlangen.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
-3
-
-831.211
+Vergütung nach
+dem Tod des
+Versicherten
 
 Art. 5
 1In der Schweiz entstandene Krankheits-, Behinderungs- und Hilfsmittelkosten wer-
@@ -127,7 +144,6 @@ Im Ausland entstandene Krankheits- und Hilfsmittelkosten
 
 Ausland entstandene Kosten für Badekuren und Rekonvaleszenzaufenthalte
 werden nicht vergütet.
-
 4Wird ein nicht leihweise abzugebendes Hilfsmittel im Ausland angeschafft, so ist
 
 der in der Schweiz hiefür vorgesehene Preis massgebend, sofern er offensichtlich
@@ -140,8 +156,8 @@ Krankenpflegeversicherung nach Art. 24 KVG übernimmt, wird vergütet.
 Kostenbeteiligung
 
 Art. 7
-Wird eine Versicherung mit höherer Franchise nach Art. 93 der Verordnung über die
-Krankenversicherung vom 27. Juni 1995 (KVV) gewählt, so wird eine Kostenbeteilung von höchstens Fr. 1'000.— pro Jahr vergütet.
+Wird eine Versicherung mit höherer Franchise nach Art. 93 der Verordnung über
+die Krankenversicherung vom 27. Juni 1995 (KVV) gewählt, so wird eine Kostenbeteilung von höchstens Fr. 1'000.— pro Jahr vergütet.
 
 Versicherung mit
 wählbaren Franchisen
@@ -150,35 +166,35 @@ Art. 8
 1Kosten für einfache, wirtschaftliche und zweckmässige Zahnbehandlungen werden
 
 vergütet. Abs. 3 und 4 dieses Artikels bleiben vorbehalten.
-
-Zahnbehandlungskosten
-
 2Für
 
 die Vergütung ist der Unfall-, Militär- und Invalidenversicherungs-Tarif
 (UV/MV/IV-Tarif) über die Honorierung zahnärztlicher Leistungen und der
 UV/MV/IV-Tarif für zahntechnische Arbeiten massgebend.
-
 3Liegen die Kosten einer Zahnbehandlung (inkl. Labor) voraussichtlich höher als
 
-Fr. 3'000.—, so ist der AHV-Ausgleichskasse vor der Behandlung ein Kostenvoranschlag einzureichen. Sind die Voraussetzungen nach Abs. 1 dieses Artikels nicht
-erfüllt, kann eine Kostenübernahme verweigert werden.
-4Die Kostenvoranschläge und Rechnungen sind entsprechend der Tarifpositionen
+Fr. 3'000.—, so ist der AHV-Ausgleichskasse vor der Behandlung ein Kostenvoran-
 
-nach UV/MV/IV-Tarif einzureichen.
-Art. 9
-Ausgewiesene Mehrkosten für ärztlich verordnete lebensnotwendige Diät von Personen, die weder in einem Heim noch Spital leben, gelten als Krankheitskosten. Es
-ist ein jährlicher Pauschalbetrag von Fr. 2'100.— zu vergüten.
+Zahnbehandlungskosten
 
-Diätkosten
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 
 831.211
 
 4
 
+schlag einzureichen. Sind die Voraussetzungen nach Abs. 1 dieses Artikels nicht
+erfüllt, kann eine Kostenübernahme verweigert werden.
+4Die Kostenvoranschläge und Rechnungen sind entsprechend der Tarifpositionen
+
+nach UV/MV/IV-Tarif einzureichen.
+Art. 9
+Diätkosten
+
+Ausgewiesene Mehrkosten für ärztlich verordnete lebensnotwendige Diät von Personen, die weder in einem Heim noch Spital leben, gelten als Krankheitskosten. Es
+ist ein jährlicher Pauschalbetrag von Fr. 2'100.— zu vergüten.
 Art. 10
+
 Kosten bei vorübergehendem
 Aufenthalt in
 einem Spital
@@ -201,9 +217,9 @@ Art. 12
 Kosten für Hilfe,
 Pflege und Betreuung zu Hause
 
-1Kosten für Hilfe, Pflege und Betreuung zu Hause, die infolge Alter, Invalidität, Unfall
+1Kosten für Hilfe, Pflege und Betreuung zu Hause, die infolge Alter, Invalidität, Un-
 
-oder Krankheit notwendig ist und von öffentlichen oder gemeinnützigen Trägern
+fall oder Krankheit notwendig ist und von öffentlichen oder gemeinnützigen Trägern
 erbracht wird, werden vergütet.
 2Bei einem nach den Einkommens- oder Vermögensverhältnissen abgestuften Tarif
 
@@ -218,25 +234,29 @@ fentlicher oder gemeinnütziger Träger entsprechen.
 
 bis höchstens Fr. 4'800.— pro Kalenderjahr vergütet, wenn die Hilfe von einer Person erbracht wird, welche:
 a) nicht im gleichen Haushalt lebt oder
-b) nicht über eine anerkannte Spitex-Organisation eingesetzt wird.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
+5
+
+b)
+
+831.211
+
+nicht über eine anerkannte Spitex-Organisation eingesetzt wird.
+
 6Bei einer Vergütung nach Abs. 5 dieses Artikels werden Kosten bis Fr. 25.— pro
 
 Stunde berücksichtigt.
 Art. 13
-Kosten für direkt
-angestelltes
-Pflegepersonal
-
 1Kosten für direkt angestelltes Pflegepersonal werden zu Hause wohnenden Bezü-
 
 gern mit einer Hilflosenentschädigung für schwere oder mittelschwere Hilflosigkeit
 nur für den Teil der Pflege und Betreuung vergütet, der nicht durch eine anerkannte
 Spitex-Organisation im Sinne von Art. 51 KVV erbracht werden kann.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
-5
-
-831.211
+Kosten für direkt
+angestelltes
+Pflegepersonal
 
 2Eine vom zuständigen Departement bezeichnete Stelle legt die Pflege und Betreu-
 
@@ -272,9 +292,9 @@ Pflege und Betreuung von Behinderten in Tagesstrukturen
 2Angerechnet werden Kosten bis höchstens Fr. 45.— pro Tag, an dem sich die be-
 
 hinderte Person in der Tagesstruktur aufgehalten hat.
-3Bei Heimaufenthalt mit EL-Berechnung nach Art. 10 Abs. 2 ELG werden keine Kos-
+3Bei Heimaufenthalt mit EL-Berechnung nach Art. 10 Abs. 2 ELG werden keine
 
-ten vergütet.
+Kosten vergütet.
 Art. 16
 1Ausgewiesene Transportkosten werden vergütet, soweit sie in der Schweiz durch
 
@@ -282,20 +302,21 @@ einen Notfalltransport oder durch eine notwendige Verlegung entstanden sind.
 2Vergütet werden auch ausgewiesene Kosten für Transporte zum nächstgelegenen
 
 medizinischen Behandlungsort. Vergütet werden die Kosten, die den Preisen der
+
+Transportkosten
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
+
+831.211
+
+6
+
 öffentlichen Transportmittel für Fahrten auf dem direkten Weg entsprechen. Ist die
 versicherte Person wegen ihrer Behinderung auf die Benützung eines andern
 Transportmittels angewiesen, so werden diese Kosten vergütet.
 3Tagesstrukturen nach Art. 15 dieses Beschlusses sind den medizinischen Behand-
 
 lungsorten im Sinne von Abs. 2 dieses Artikels gleichgestellt.
-
-Transportkosten
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
-
-831.211
-
-6
 
 III. Hilfsmittel und Hilfsgeräte
 
@@ -312,7 +333,8 @@ c) Nachtstühle.
 2Bezüger von Ergänzungsleistungen haben im Rahmen von Art. 14 Abs. 1 lit. f ELG
 
 Anspruch auf die leihweise Abgabe folgender Hilfsmittel oder Hilfsgeräte:
-a) Elektrobetten, sofern ärztlich bescheinigt ist, dass eine Elektrobett für die Hauspflege eine Notwendigkeit darstellt;
+a) Elektrobetten, sofern ärztlich bescheinigt ist, dass eine Elektrobett für die
+Hauspflege eine Notwendigkeit darstellt;
 b) Krankenheber, sofern ärztlich bescheinigt ist, dass ein Krankenheber für die
 Hauspflege notwendig ist;
 c) Aufzugständer (Bettgalgen).
@@ -328,11 +350,16 @@ werden nur für die Hauspflege abgegeben.
 5Die Anschaffungs- oder Mietkosten werden vergütet, sofern die Ausführung des
 
 Hilfsmittels einfach und zweckmässig ist.
-6Für die Vergütung der Reparatur-, Anpassungs-, Erneuerungs- und Gebrauchstrai-
+6Für die Vergütung der Reparatur-, Anpassungs-, Erneuerungs- und Gebrauchstra-
 
-ningskosten gelten sinngemäss die Vorschriften der Invalidenversicherung.
+iningskosten gelten sinngemäss die Vorschriften der Invalidenversicherung.
 Art. 18
 Abklärung
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
+7
+
+831.211
 
 1Wo es zweifelhaft erscheint, ob ein Hilfsmittel oder Hilfsgerät notwendig oder des-
 
@@ -340,11 +367,6 @@ sen Ausführung einfach und zweckmässig ist, hat der Versicherte die Bescheinig
 2Die Kosten für die Abklärungen gelten als Kosten im Sinne von Art. 14 Abs. 1 lit. f
 
 ELG.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
-7
-
-831.211
 
 IV. Organisation
 
