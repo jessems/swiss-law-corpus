@@ -4,8 +4,8 @@ sr: "0.632.312.811"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/571"
 title: "Freihandelsabkommen vom 15. Dezember 2005 zwischen den EFTA-Staaten und der Republik Korea (mit Anhängen und Verständigungsprotokoll)"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/571/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-571-20110101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/571/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-571-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 19. Juni 20062
 Schweizerische Ratifikationsurkunde hinterlegt am 30. Juni 2006
 In Kraft getreten für die Schweiz am 1. September 2006
 
-(Stand am 1. Januar 2011)
+(Stand am 1. Januar 2012)
 
 Präambel
 Die Republik Island, das Fürstentum Liechtenstein, das Königreich Norwegen
@@ -1146,7 +1146,6 @@ Der Gemischte Ausschuss
 1. Die Vertragsparteien setzen hiermit einen Gemischten Ausschuss EFTA-Korea
 ein. Dieser setzt sich aus Vertretern der Vertragsparteien zusammen, die von Ministern oder hohen Beamten angeführt werden, die zu diesem Zweck delegiert werden.
 2. Der Gemischte Ausschuss:
-(a) beaufsichtigt und überprüft die Durchführung dieses Abkommens unter anderem durch eine Gesamtschau der Anwendung der Vorschriften dieses Ab-
 
 24
 
@@ -1154,7 +1153,7 @@ Freihandelsabkommen zwischen den EFTA-Staaten und der Republik Korea
 
 0.632.312.811
 
-kommens und unter gebührender Beachtung spezifischer Überprüfungsklauseln dieses Abkommens;
+(a) beaufsichtigt und überprüft die Durchführung dieses Abkommens unter anderem durch eine Gesamtschau der Anwendung der Vorschriften dieses Abkommens und unter gebührender Beachtung spezifischer Überprüfungsklauseln dieses Abkommens;
 (b) prüft die Möglichkeit der Beseitigung weiterer Handelsschranken und anderer den Handel einschränkender Massnahmen zwischen Korea und den
 EFTA-Staaten;
 (c) verfolgt die weitere Entwicklung dieses Abkommens;
@@ -1188,7 +1187,6 @@ Beschluss für jene Vertragsparteien in Kraft tritt, die ihre innerstaatlichen V
 erfüllt haben, vorausgesetzt, dass Korea zu diesen Vertragsparteien gehört. Eine
 Vertragspartei kann unter Vorbehalt ihrer verfassungsrechtlichen Vorschriften einen
 Beschluss des Gemischten Ausschusses bis zu seinem Inkrafttreten vorläufig anwenden.
-
 25
 
 0.632.312.811
@@ -1804,8 +1802,8 @@ Korea
 
 Diese Dokumente und ihre Änderungen (mit Ausnahme des Verständigungsprotokolls)
 werden weder in der AS noch der SR veröffentlicht (siehe AS 2010 5373 5437 6361 6363
-6365). Sie sind nur in englischer Originalsprache verfügbar und können eingesehen werden auf der Internetseite der EFTA unter folgender Adresse:
-http://www.efta.int/free-trade/free-trade-agreements/korea/
+6365, 2012 475). Sie sind nur in englischer Originalsprache verfügbar und können eingesehen werden auf der Internetseite der EFTA unter folgender Adresse:
+www.efta.int/free-trade/free-trade-agreements/korea/
 
 39
 

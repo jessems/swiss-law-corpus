@@ -4,8 +4,8 @@ sr: "0.632.312.811"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/571"
 title: "Accordo di libero scambio del 15 dicembre 2005 tra gli Stati dell'AELS e la Repubblica di Corea (con allegati e Prot. d'intesa)"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/571/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-571-20110101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/571/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-571-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 19 giugno 20062
 Ratificato dalla Svizzera con strumenti depositati il 30 giugno 2006
 Entrato in vigore per la Svizzera il 1° settembre 2006
 
-(Stato 1° gennaio 2011)
+(Stato 1° gennaio 2012)
 
 Preambolo
 La Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia
@@ -1782,11 +1782,10 @@ to the Free Trade Agreement between the EFTA States and the Republic of
 Korea
 
 Questi doc. e le loro mod. (con l’eccezione del Prot. d’intesa) non sono pubblicati né nella
-RU né nella RS (vedi RU 2010 5373 5437 6361 6363 6365). Possono essere consultati, in
-lingua originale inglese, presso l’Ufficio federale delle costruzioni e della logistica,
-Vendita di pubblicazioni, 3003 Berna. Sono inoltre disponibili in Internet sul sito del
-Segretariato dell’AELS:
-http://www.efta.int/free-trade/free-trade-agreements/korea/
+RU né nella RS (vedi RU 2010 5373 5437 6361 6363 6365, 2012 475). Possono essere
+consultati, in lingua originale inglese, presso l’Ufficio federale delle costruzioni e della
+logistica, Vendita di pubblicazioni, 3003 Berna. Sono inoltre disponibili in Internet sul
+sito del Segretariato dell’AELS: www.efta.int/free-trade/free-trade-agreements/korea.aspx
 
 37
 
