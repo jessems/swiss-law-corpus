@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.1"
 title: "Kantonales Landwirtschaftsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/101312/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/101317/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19751"
 format: "pdf"
 ---
@@ -531,10 +531,11 @@ Rückerstattungspflicht
 2 Sieht das Bundesrecht eine weitergehende Rückerstattungspflicht vor, werden die entsprechenden
 
 Vorschriften sinngemäss auch für Beiträge des Kantons angewendet.
-3 Für rückerstattungspflichtige Strukturverbesserungsbeiträge besteht ein gesetzliches Pfandrecht
+3 Zur Sicherung von rückerstattungspflichtigen Strukturverbesserungsbeiträgen besteht zu Gunsten des
 
-zugunsten des Kantons und der Gemeinde ohne Eintragung im Grundbuch und im Nachgang zu den
-bestehenden Grundpfandrechten.
+Kantons und der Gemeinde ein gesetzliches Grundpfandrecht im Sinne der Artikel 109 Buchstabe f und
+109a Buchstabe f des Gesetzes vom 28. Mai 1911 betreffend die Einführung des Schweizerischen
+Zivilgesetzbuches (EG ZGB) [BSG 211.1]. [Fassung vom 16. 6. 2011]
 4 Falls der die Rückerstattung auslösende Tatbestand im Zuge einer Strukturanpassung eintritt, kann auf
 
 eine Rückerstattung ganz oder teilweise verzichtet werden.
@@ -552,8 +553,8 @@ der für die Ausrichtung der Direktzahlungen erforderlichen Erhebungsdaten mitzu
 
 notwendigen Angaben und Daten kostenlos beizubringen.
 Art. 45
-Beizug Dritter
 
+Beizug Dritter
 1 Der Regierungsrat kann geeigneten Dritten durch Verordnung Vollzugsaufgaben im Bereich des
 
 Landwirtschaftsrechts übertragen.
@@ -618,8 +619,8 @@ und Kosten.
 11. Ausführungs-, Übergangs- und Schlussbestimmungen
 Art. 51
 Ausführungsbestimmungen und ergänzendes Recht
-1 Der Regierungsrat erlässt die zum Vollzug erforderlichen Ausführungsvorschriften.
 
+1 Der Regierungsrat erlässt die zum Vollzug erforderlichen Ausführungsvorschriften.
 2 Er kann durch Verordnung ergänzende Vorschriften erlassen betreffend [Fassung vom 14. 6. 2005]
 
 a
@@ -685,9 +686,9 @@ Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 1. Einführungsgesetz vom 25. September 1960 zum Landwirtschaftsgesetz,
 2. Gesetz vom 27. August 1981 über Bewirtschaftungsbeiträge,
+
 3. Einführungsgesetz vom 8. Dezember 1963 zum Bundesgesetz über Investitionskredite und
 Betriebshilfe in der Landwirtschaft,
-
 4. Gesetz vom 20. Januar 1994 über die Tierseuchenkasse,
 5. Viehversicherungsgesetz vom 5. Februar 1974,
 6. Dekret über den Naturschadenfonds,
@@ -724,3 +725,6 @@ BAG 01–43, in Kraft am 1. 8. 2001
 11.6.2009 EG
 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung, BAG 09–148 (Art.
 97),[BAG 10–5], in Kraft am 1. 1. 2011
+16.6.2011 G
+betreffend die Einführung des Schweizerischen Zivilgesetzbuches, BAG 11–116 (II.), in Kraft am 1. 1.
+2012
