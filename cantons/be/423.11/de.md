@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.11"
 title: "Kulturförderungsgesetz"
 lang: "de"
-version: "2009-05-01"
-source: "https://www.lexfind.ch/tolv/117746/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/117750/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21405"
 format: "pdf"
 ---
@@ -72,43 +72,9 @@ f
 die Unterstützung besonderer Bedürfnisse der Fahrenden. [Eingefügt am 23. 4. 1991]
 
 II. Besondere Aufgaben der Kulturförderung [Titel Fassung vom 27. 6. 1995]
-Art. 5 [Fassung vom 27. 6. 1995]
+Art. 5 bis Art. 5c
 
-1. Musikschulen, Konservatorien und musikalische Spezialschulen
-a Grundsatz, Anerkennung [Fassung vom 27. 6. 1995]
-1 Anerkannte allgemeine Musikschulen, Konservatorien und musikalische Spezialschulen bilden Teile des
-
-regionalen und kantonalen Bildungsangebotes. Kanton und Gemeinden beteiligen sich an ihrer
-Finanzierung.
-2 Der Kanton ist zuständig für die Anerkennung. Der Grosse Rat legt die Voraussetzungen dafür durch
-
-Dekret fest.
-Art. 5a [Eingefügt am 27. 6. 1995]
-b Allgemeine Musikschulen
-1 Die Mitfinanzierung der anerkannten allgemeinen Musikschulen ist grundsätzlich Sache der Gemeinden.
-
-Der Kanton richtet Beiträge von 20 Prozent der anrechenbaren Kosten aus. [Fassung vom 27. 11. 2000]
-2 Die Gemeinden regeln im Rahmen der Anerkennungsvoraussetzungen die Grundsätze für den Betrieb
-
-der Musikschulen.
-Art. 5b [Eingefügt am 27. 6. 1995]
-c Konservatorien und musikalische Spezialschulen
-1 Die Mitfinanzierung der anerkannten Konservatorien und musikalischen Spezialschulen ist grundsätzlich
-
-Sache des Kantons. Die Sitzgemeinden leisten Beiträge an die durch Eigeneinnahmen nicht gedeckten
-Kosten. Diese Beiträge dürfen bei Konservatorien 20 Prozent und bei musikalischen Spezialschulen 25
-Prozent nicht übersteigen.
-2 Der Regierungsrat regelt im Rahmen der Anerkennungsvoraussetzungen die Grundsätze für den
-
-Betrieb der Konservatorien und musikalischen Spezialschulen.
-Art. 5c [Eingefügt am 27. 6. 1995]
-d Ausführungsbestimmungen
-1 Der Grosse Rat regelt die weiteren Einzelheiten durch Dekret. Er kann die Regelung von Teilbereichen
-
-dem Regierungsrat übertragen.
-2 Die sich aus dem Dekret ergebenden Beiträge der Gemeinden gelten als gebundene Ausgaben. Die
-
-Beiträge des Kantons werden abschliessend durch den Regierungsrat bewilligt.
+... [Aufgehoben am 8. 6. 2011]
 Art. 6 [Fassung vom 27. 6. 1995]
 2. Bestimmungen über Förderungsmassnahmen [Fassung vom 27. 6. 1995]
 Der Regierungsrat erlässt durch Verordnung allgemeine Bestimmungen über Förderungsmassnahmen im
@@ -134,7 +100,6 @@ Art. 8
 Der Kanton [Fassung vom 27. 6. 1995] sorgt für eine sinnvolle, der Vielfalt kulturellen Schaffens Rechnung
 tragende Koordination kultureller Bestrebungen sowie die Information und Dokumentation über kulturelle
 Fragen innerhalb und ausserhalb des Kantons. Er leitet Anregungen, die für den ganzen Kanton
-
 Wichtigkeit besitzen, an Gemeinden, andere kulturelle Institutionen und die Öffentlichkeit weiter.
 Art. 9
 5. Künstlerische Ausschmückung kantonaler Gebäude [Fassung vom 27. 6. 1995]
@@ -163,6 +128,7 @@ Institution oder eines Einzelprojektes notwendig sind. Zugesicherte Beiträge k�
 Staatsbeitragsgesetzgebung gekürzt werden. [Fassung vom 27. 6. 1995]
 Art. 12 [Fassung vom 27. 6. 1995]
 2. Voraussetzungen
+
 1 Der Kanton macht seine Mitwirkung in der Regel von angemessenen Beiträgen der Gemeinden, anderer
 
 Förderinstanzen und privater Gönner, von angemessenen Eigenleistungen der Beitragsempfänger sowie
@@ -191,7 +157,6 @@ a Grundsatz
 
 jeweiligen Standortgemeinde, der beitragspflichtigen umliegenden Gemeinden, des Kantons und in
 Einzelfällen anderer öffentlichrechtlicher Körperschaften (Finanzierungsträger).
-
 2 Kulturinstitute und Finanzierungsträger bilden gemeinsam regionale Kulturkonferenzen.
 
 Art. 13c [Eingefügt am 27. 6. 1995]
@@ -357,26 +322,12 @@ Art. 15
 Der Regierungsrat kann von Fall zu Fall und auf Antrag der Erziehungsdirektion Arbeitsgruppen einsetzen
 oder Fachleute beiziehen. Auf Grund von Artikel 2 Absatz 2 eingesetzte Fachgremien stehen der
 Verwaltung als beratende Organe zur Verfügung.
-
 VI. Schlussbestimmungen
-Art. 16
+Art. 16 [Fassung vom 8. 6. 2011]
 1. Vollziehungsvorschriften
 a des Grossen Rates
-Der Grosse Rat erlässt durch Dekret: [Fassung vom 27. 6. 1995]
-a
-
-Bestimmungen über öffentliche Einrichtungen zur Förderung des kulturellen Lebens (Art. 2 Abs.
-2);
-
-b
-
-Bestimmungen über Musikschulen, Konservatorien und musikalische Spezialschulen und die
-entsprechenden Kantons- und Gemeindebeiträge (Art. 5 bis 5 c), [Fassung vom 27. 6. 1995]
-
-c
-
-... [Aufgehoben am 27. 6. 1995]
-
+Der Grosse Rat erlässt durch Dekret Bestimmungen über öffentliche Einrichtungen zur Förderung des
+kulturellen Lebens (Art. 2 Abs. 2).
 Art. 17 [Fassung vom 27. 6. 1995]
 b des Regierungsrates
 Soweit nicht Dekrete des Grossen Rates vorbehalten sind, erlässt der Regierungsrat die zum Vollzug
@@ -413,3 +364,5 @@ BAG 96–31, in Kraft am 1. 6. 1996
 Gemeindegesetz, BAG 07–103 (II.), in Kraft am 1. 1. 2008
 8.9.2008 G
 BAG 09–22, in Kraft am 1. 5. 2009
+8.6.2011 G
+Musikschulgesetz, BAG 11–115 (Art. 21), in Kraft am 1. 1. 2012
