@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "741.411"
 title: "Ausführungsbestimmungen über die berufliche Vorsorge"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/64249/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/64251/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12300"
 format: "pdf"
 ---
@@ -140,7 +140,7 @@ Aufhebung der Vorsorgeeinrichtung, Vermögensübertragung und Liquidation
 
 1 Beschlüsse betreffend die globale Vermögensübertragung auf einen anderen Rechtsträger oder betreffend die
 Vermögensaufteilung sowie Beschlüsse über die Liquidation und die Fusion von Vorsorgeeinrichtungen bedürfen vor
-ihrem Vollzug der Genehmigung der Aufsichts-behörde und soweit erforderlich der Eintragung des
+ihrem Vollzug der Genehmigung der Aufsichtsbehörde und soweit erforderlich der Eintragung des
 Übertragungsvertrages im Handelsregister.
 2 Die Aufsichtsbehörde stellt die Aufhebung einer Stiftung fest, wenn ihr Zweck unerreichbar geworden ist (Art. 88 Abs.
 1 ZGB).
@@ -279,16 +279,24 @@ erhoben.
 2 Sind Abklärungen notwendig, die das übliche Mass übersteigen, darf die Gebühr auf maximal den doppelten Betrag
 erhöht werden.
 
+§ 17a
+
+Weiterbelastung der von der Oberaufsicht erhobenen Aufsichtsabgabe 5
+
+1 Die Aufsichtsbehörde belastet die Kosten, die ihr nach den bundesrechtlichen Bestimmungen über die Oberaufsicht
+als jährliche Aufsichtsabgabe in Rechnung gestellt werden (Art. 64c BVG), den Vorsorgeeinrichtungen weiter.
+2 Für die Weiterbelastung sind die für die Bemessung der jährlichen Aufsichtsabgabe massgebenden
+bundesrechtlichen Bestimmungen sinngemäss anwendbar.
+
 VI.
-
-SCHLUSSBESTIMMUNGEN
-
 § 18
 
+SCHLUSSBESTIMMUNGEN
 Inkrafttreten
 
 Diese Ausführungsbestimmungen über die berufliche Vorsorge treten am 1. Januar 2006 in Kraft. Sie sind in den
 Publikationsorganen der Konkordatskantone zu veröffentlichen.
+
 Endnoten
 1
 
@@ -305,3 +313,8 @@ NG 741.41
 4
 
 SR 210
+
+5
+
+Fassung gemäss Beschluss des Konkordatsrats der Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA) vom 28.
+November 2011, A 2011, 1819, in Kraft seit 1. Januar 2012
