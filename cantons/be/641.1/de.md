@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "641.1"
 title: "Staatsbeitragsgesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/110487/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/110499/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20642"
 format: "pdf"
 ---
@@ -566,21 +566,6 @@ Förderung des kulturellen Lebens)
 Art. 9 (Zuerkennung von Auszeichnungen für allg.
 kulturelle Leistungen)
 
-423.413
-
-Dekret vom 24. 11. 83 über Musikschulen und
-Konservatorien
-Art. 11 (Beiträge an die Kosten der allg.
-Musikschulen)
-Art. 13 (Staatsbeiträge als Pauschalbeiträge)
-Art. 21 (Beiträge an die Kosten der
-Konservatorien)
-Art. 25 (Unterstützung von musikalischen
-Spezialschulen)
-Art. 26 (Unterstützung des Kurswesens der
-kantonalen Blasmusik- und
-Gesangsorganisationen)
-
 426.41
 
 Gesetz vom 16. 3. 02 über die Erhaltung der
@@ -600,11 +585,11 @@ Art. 6 (Ausserordentliche Beiträge für Gemeinden
 mit geringer Steuerkraft)
 Art. 7 (Beiträge an Neu- und Umbauten für höhere
 Mittelschulen)
+
 Art. 8 (Beiträge für übrige Mittelschulen, die der
 ERZ unterstellt sind)
 Art. 9 (Beiträge an Anlagen für
 Weiterbildungsklassen)
-
 430.121
 
 Dekret vom 14. 9. 88 über den Staatlichen
@@ -672,6 +657,7 @@ Erstellungskosten von Kindergärten)
 Gesetz vom 2. 12. 51 über die Primarschule
 Art. 5 (Finanzielle Leistungen bei der Erfüllung die
 Schule betreffende Aufgaben)
+
 Art. 12 (Beiträge an die Bau- und
 Erstellungskosten von Schulbauten sowie an die
 Lehrerwohnungen)
@@ -687,7 +673,6 @@ Schulversuche)
 Art. 49 (Beiträge an die Fortbildung der Lehrer)
 Art. 74 (Finanzierung des Unterrichts für
 hospitalisierte Kinder)
-
 432.271
 
 Dekret vom 21. 9. 71 über die besonderen
@@ -701,6 +686,12 @@ Dekret vom 18. 9. 68 über die
 Weiterbildungsklassen
 Art. 9 (Beiträge für Anlagen und Betrieb von
 Weiterbildungsklassen
+
+432.31 [Eingefügt am 8. 6. 2011]
+
+Musikschulgesetz vom 8. Juni 2011 (MSG)
+Art. 10 (Kantonsbeiträge)
+Art. 13 (Weitere Beiträge)
 
 432.41
 
@@ -723,13 +714,13 @@ Art. 6 (Beiträge an Mittelschulen, sowie
 ausserordentliche Beiträge an Errichtung und
 Betrieb neuer Mittelschulen in finanzschwachen
 Gemeinden)
-
 Art. 14b (Beiträge an die Betriebskosten von
 Gymnasien)
 Art. 22 (Beitrag an die Kosten von Lehrmitteln und
 Schulmaterialien)
 Art. 46 (Beitrag an die Bau- und Erstellungskosten
 von Mittelschulanlagen)
+
 Art. 59 (Beteiligung an den Kosten für die
 Fortbildung der Lehrer)
 Art. 70a (Beiträge an zusätzlich anfallende Kosten
@@ -797,10 +788,10 @@ Art. 37–40 (Investitions- und Betriebsbeiträge)
 
 Gesetz vom 7. 2. 54 über die Universität
 Art. 2 ff.
+
 Art. 2 (Unterstützungsbeiträge)
 Art. 13 (Beiträge an soziale und kulturelle
 Einrichtungen)
-
 437.11
 
 Gesetz vom 11. 2. 85 über die Förderung von
@@ -885,15 +876,18 @@ Art. 138–140 (Beiträge an die Kosten der Ortsund Regionalplanung, Erschliessu
 
 741.1
 
-Energiegesetz vom 14. 5. 81
-Art. 24–26 (Beiträge an Förderungsmassnahmen)
+Energiegesetz vom 14. 5. 81 [Aufgehoben durch
+Kantonales Energiegesetz vom 15. 5. 2011, BSG
+741.1]
 
+Art. 24–26 (Beiträge an Förderungsmassnahmen)
 741.61
 
 Dekret vom 4. 2. 87 über Staatsleistungen an die
-Energieversorgung
-Art. 1 ff. (Beiträge an die Energieversorgung)
+Energieversorgung [Aufgehoben durch Kantonales
+Energiegesetz vom 15. 5. 2011, BSG 741.1]
 
+Art. 1 ff. (Beiträge an die Energieversorgung)
 751.11
 
 Gesetz vom 14. 2. 89 über Gewässerunterhalt
@@ -1016,12 +1010,12 @@ Arbeitsbeschaffungsreserven bilden)
 
 Gesetz vom 7. 11. 89 über die steuerbegünstigten
 Arbeitsbeschaffungsreserven
+
 Art. 1 (Beiträge in Form von
 Steuervergünstigungen an Unternehmen, die
 Reserven nach dem BG über die Bildung
 steuerbegünstigter Arbeitsbeschaffungsreserven
 vom 20. 12. 85 bilden)
-
 836.31
 
 Gesetz vom 30. 8. 89 über die Arbeitsvermittlung,
@@ -1089,9 +1083,9 @@ Massnahmen)
 854.13
 
 Dekret vom 10. 11. 80 (Dekret II)
+
 Art. 1/4 (Beiträge an die Kosten zur Verbesserung
 der Wohnverhältnisse)
-
 854.14
 
 Dekret vom 11. 11. 80 (Dekret III)
@@ -1175,6 +1169,7 @@ die Wehrdienste)
 
 Gesetz vom 12. 12. 71 über die Förderung der
 Wirtschaft
+
 Art. 1 ff. (Vergünstigungen im Zusammenhang mit
 Grundstückgeschäften, Beiträge und Darlehen für
 Strukturverbesserungen und Innovationen, zur
@@ -1182,7 +1177,6 @@ Erleichterung von Geschäftsübernahmen,
 Firmengründungen und
 Unternehmensansiedlungen usw., Garantien für
 Bürgschaftsverluste)
-
 901.21
 
 Dekret vom 15. 9. 71 über die Organisation der
@@ -1242,10 +1236,10 @@ Bergbauernbetriebe)
 Art. 9 (Beiträge an Belagserneuerungen)
 Art. 10 (Beiträge an landwirtschaftliche
 Hochbauten)
-
 Art. 10a (Beiträge an einzelbetriebliche
 Massnahmen)
 Art. 11 (Beiträge an Wasserversorgungen)
+
 Art. 12 (Beiträge an Wiederaufbaukosten)
 914.1
 
@@ -1316,16 +1310,16 @@ kantonalen Familienzulagen)
 Dekret vom 11. 2. 86 betreffend Abstufung der
 Einkommensgrenze für Kinderzulagen in der
 Landwirtschaft
-
 Art. 1 ff. (Beiträge an die Finanzierung der
 kantonalen Familienzulagen)
+
 917.142
 
 Dekret vom 4. 11. 87 betreffend Neufestsetzung
 der Familienzulagen in der Landwirtschaft
+
 Art. 1 (Beiträge an die Finanzierung der
 kantonalen Familienzulagen)
-
 921.11
 
 Gesetz vom 1. 7. 73 über das Forstwesen
@@ -1439,3 +1433,5 @@ Strassengesetz, BAG 08–131 (Art. 96), in Kraft am 1. 1. 2009
 27.11.2008 EG
 zum Bundesgesetz über Ergänzungsleistungen der Alters-, Hinterlassenen- und Invalidenversicherung,
 BAG 09–62 (Art. 16), in Kraft am 1. 1. 2010
+8.6.2011 G
+Musikschulgesetz, BAG 11–115 (Art. 21), in Kraft am 1. 1. 2012
