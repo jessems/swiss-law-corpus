@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/352"
 title: "Loi du 17 juin 2005 sur le Tribunal administratif fédéral (LTAF)"
 short: "LTAF"
 lang: "fr"
-version: "2011-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/352/20111205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-352-20111205-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/352/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-352-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le Tribunal administratif fédéral
 173.32
 
 (LTAF)
-du 17 juin 2005 (Etat le 5 décembre 2011)
+du 17 juin 2005 (Etat le 1er janvier 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 191a de la Constitution1,
@@ -280,7 +280,8 @@ d’édicter les règlements relatifs à l’organisation et à l’administrati
 
 b.
 
-de procéder aux nominations que le règlement n’attribue pas à un autre organe du tribunal;
+de procéder aux nominations que le règlement n’attribue pas à un autre
+organe du tribunal;
 
 c.
 
@@ -373,7 +374,8 @@ peuvent être reconduits une fois dans leur fonction.
 est chargée:
 a.
 
-d’adopter le projet de budget et les comptes à l’intention de l’Assemblée fédérale;
+d’adopter le projet de budget et les comptes à l’intention de l’Assemblée
+fédérale;
 
 b.
 
@@ -528,7 +530,8 @@ Infrastructure
 
 1 Le Département fédéral des finances met à la disposition du Tribunal administratif
 
-fédéral les bâtiments utilisés par celui-ci, les gère et les entretient. Il prend en compte de manière appropriée les besoins du tribunal.
+fédéral les bâtiments utilisés par celui-ci, les gère et les entretient. Il prend en
+compte de manière appropriée les besoins du tribunal.
 2 Le Tribunal administratif fédéral couvre de manière autonome ses besoins en biens
 
 et prestations dans le domaine de la logistique.
@@ -608,7 +611,8 @@ Exceptions
 
 a.
 
-les décisions concernant la sûreté intérieure ou extérieure du pays, la neutralité, la protection diplomatique et les autres affaires relevant des relations extérieures, à moins que le droit international ne confère un droit à ce que la
+les décisions concernant la sûreté intérieure ou extérieure du pays, la neutralité, la protection diplomatique et les autres affaires relevant des relations
+extérieures, à moins que le droit international ne confère un droit à ce que la
 cause soit jugée par un tribunal;
 
 b.
@@ -684,11 +688,13 @@ rapports de travail du personnel de la Confédération, y compris le refus
 d’autoriser la poursuite pénale;
 
 b.13 du Conseil fédéral concernant:
-1. la révocation d’un membre du conseil de banque ou de la direction générale ou d’un suppléant sur la base de la loi du 3 octobre 2003 sur la
+1. la révocation d’un membre du conseil de banque ou de la direction
+générale ou d’un suppléant sur la base de la loi du 3 octobre 2003 sur la
 Banque nationale14,
 2. la révocation d’un membre du conseil d’administration de l’Autorité
 fédérale de surveillance des marchés financiers ou l’approbation de la
-résiliation des rapports de travail du directeur par le conseil d’administration selon la loi du 22 juin 2007 sur la surveillance des marchés financiers15,
+résiliation des rapports de travail du directeur par le conseil d’administration selon la loi du 22 juin 2007 sur la surveillance des marchés
+financiers15,
 3.16 le blocage de valeurs patrimoniales fondé sur la loi du 1er octobre 2010
 sur la restitution des avoirs illicites17;
 c.
@@ -696,15 +702,16 @@ c.
 du Tribunal pénal fédéral en matière de rapports de travail de ses juges et de
 son personnel;
 
-cter.18 de l’Autorité de surveillance du Ministère public de la Confédération
+cbis.18 du Tribunal fédéral des brevets en matière de rapports de travail de ses
+juges et de son personnel;
+cter.19 de l’Autorité de surveillance du Ministère public de la Confédération
 concernant les mesures prises envers les membres de ce dernier élus par
 l’Assemblée fédérale (Chambres réunies), en cas de violation des devoirs de
 fonction;
-cquater.19 du procureur général de la Confédération, en matière de rapports de travail des procureurs qu’il a nommés et du personnel du Ministère public de la
+cquater.20 du procureur général de la Confédération, en matière de rapports de travail des procureurs qu’il a nommés et du personnel du Ministère public de la
 Confédération;
-cquinquies.20 de l’Autorité de surveillance du Ministère public de la Confédération,
+cquinquies.21 de l’Autorité de surveillance du Ministère public de la Confédération,
 en matière de rapports de travail de son secrétariat;
-d.
 
 13
 14
@@ -714,8 +721,31 @@ d.
 18
 19
 20
+21
 
 10
+
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er fév. 2008 (RO 2008 5207; FF 2006 2741).
+RS 951.11
+RS 956.1
+Introduit par le ch. 1 de l’annexe à la LF du 1er oct. 2010 sur la restitution des avoirs
+illicites, en vigueur depuis le 1er fév. 2011 (RO 2011 275; FF 2010 2995).
+RS 196.1
+Introduite par le ch. 3 de l’annexe à la LF du 20 mars 2009 sur Tribunal fédéral des
+brevets, en vigueur depuis le 1er janv. 2012 (RO 2010 513, 2011 2241; FF 2008 373).
+Introduite par le ch. II 6 de l’annexe à la LF du 19 mars 2010 sur l’organisation des
+autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
+Introduite par le ch. II 6 de l’annexe à la LF du 19 mars 2010 sur l’organisation des
+autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
+Introduite par le ch. II 6 de l’annexe à la LF du 19 mars 2010 sur l’organisation des
+autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
+
+Tribunal administratif fédéral
+
+d.
+
+173.32
 
 de la Chancellerie fédérale, des départements et des unités de l’administration fédérale qui leur sont subordonnées ou administrativement rattachées;
 
@@ -726,23 +756,6 @@ des établissements et des entreprises de la Confédération;
 f.
 
 des commissions fédérales;
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er fév. 2008 (RO 2008 5207; FF 2006 2741).
-RS 951.11
-RS 956.1
-Introduit par le ch. 1 de l’annexe à la LF du 1er oct. 2010 sur la restitution des avoirs
-illicites, en vigueur depuis le 1er fév. 2011 (RO 2011 275; FF 2010 2995).
-RS 196.1
-Introduite par le ch. II 6 de l’annexe à la LF du 19 mars 2010 sur l’organisation des
-autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
-Introduite par le ch. II 6 de l’annexe à la LF du 19 mars 2010 sur l’organisation des
-autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
-Introduite par le ch. II 6 de l’annexe à la LF du 19 mars 2010 sur l’organisation des
-autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
-
-Tribunal administratif fédéral
-
-173.32
 
 g.
 
@@ -760,11 +773,11 @@ i.
 d’autorités cantonales, dans la mesure où d’autres lois fédérales prévoient un
 recours au Tribunal administratif fédéral.
 
-Art. 3421
+Art. 3422
 
 Section 2
 
-Plainte22
+Plainte23
 
 Art. 35
 
@@ -781,27 +794,26 @@ b.
 
 des contestations relatives aux recommandations du préposé à la protection
 des données en matière de droit privé (art. 29, al. 4, de la LF du 19 juin 1992
-sur la protection des données23);
+sur la protection des données24);
 
 c.
 
 des contestations opposant la Banque nationale et la Confédération au sujet
 des conventions sur les services bancaires et de la convention sur la répartition du bénéfice;
 
-d.24 des demandes de confiscation de valeurs patrimoniales conformément à la
-loi du 1er octobre 2010 sur la restitution des avoirs illicites25.
+d. 25 des demandes de confiscation de valeurs patrimoniales conformément à la
+loi du 1er octobre 2010 sur la restitution des avoirs illicites26.
 Art. 36
 
 Exception
 
 L’action est irrecevable si une autorité précédente au sens de l’art. 33 est chargée par
 une autre loi de connaître de la contestation.
-
-21
 22
 23
 24
 25
+26
 
 Abrogé par le ch. II de la LF du 21 déc. 2007 (Financement hospitalier), avec effet au
 1er janv. 2009 (RO 2008 2049; FF 2004 5207).
@@ -818,7 +830,7 @@ RS 196.1
 
 Autorités judiciaires fédérales
 
-Section 326
+Section 327
 Divergences d’opinion en matière d’entraide judiciaire ou
 d’assistance administrative au niveau national
 Art. 36a
@@ -838,13 +850,13 @@ Art. 37
 
 Principe
 
-La procédure devant le Tribunal administratif fédéral est régie par la PA27, pour
+La procédure devant le Tribunal administratif fédéral est régie par la PA28, pour
 autant que la présente loi n’en dispose pas autrement.
 Art. 38
 
 Récusation
 
-Les dispositions de la loi du 17 juin 2005 sur le Tribunal fédéral28 relatives à la
+Les dispositions de la loi du 17 juin 2005 sur le Tribunal fédéral29 relatives à la
 récusation s’appliquent par analogie à la procédure devant le Tribunal administratif
 fédéral.
 Art. 39
@@ -869,12 +881,12 @@ Débats
 1 Si l’affaire porte sur des prétentions à caractère civil ou sur une accusation en
 
 matière pénale au sens de l’art. 6, par. 1, de la Convention du 4 novembre 1950 de
-sauvegarde des droits de l’homme et des libertés fondamentales29, le juge instructeur
+sauvegarde des droits de l’homme et des libertés fondamentales30, le juge instructeur
 
-26
 27
 28
 29
+30
 
 12
 
@@ -889,7 +901,7 @@ Tribunal administratif fédéral
 173.32
 
 ordonne des débats publics, pour autant qu’une partie le demande ou qu’un intérêt
-public important le justifie.30
+public important le justifie.31
 2 Le président de la cour ou le juge unique peut ordonner des débats publics dans
 
 d’autres affaires.
@@ -935,14 +947,14 @@ Art. 44
 1 Lorsque le Tribunal administratif fédéral statue en tant que première instance, la
 
 procédure est régie par les art. 3 à 73 et 79 à 85 de la loi fédérale du 4 décembre
-1947 sur la procédure civile31.
+1947 sur la procédure civile32.
 2 Le Tribunal administratif fédéral établit les faits d’office.
-3 Les émoluments judiciaires et les dépens sont régis par les art. 63 à 65 PA32.33
+3 Les émoluments judiciaires et les dépens sont régis par les art. 63 à 65 PA33.34
 
-30
 31
 32
 33
+34
 
 Dans les textes allemand et italien, cet alinéa est subdivisé en let. a et b.
 RS 273
@@ -966,7 +978,7 @@ Art. 45
 
 Principe
 
-Les art. 121 à 128 de la loi du 17 juin 2005 sur le Tribunal fédéral34 s’appliquent par
+Les art. 121 à 128 de la loi du 17 juin 2005 sur le Tribunal fédéral35 s’appliquent par
 analogie à la révision des arrêts du Tribunal administratif fédéral.
 Art. 46
 
@@ -978,7 +990,7 @@ Art. 47
 
 Demande de révision
 
-L’art. 67, al. 3, PA35 régit le contenu et la forme de la demande de révision ainsi que
+L’art. 67, al. 3, PA36 régit le contenu et la forme de la demande de révision ainsi que
 les conditions auxquelles celle-ci peut être améliorée ou complétée.
 
 Section 2
@@ -986,7 +998,7 @@ Section 2
 Interprétation et rectification
 
 Art. 48
-1 L’art. 129 de la loi du 17 juin 2005 sur le Tribunal fédéral36 s’applique par analo-
+1 L’art. 129 de la loi du 17 juin 2005 sur le Tribunal fédéral37 s’applique par analo-
 
 gie à l’interprétation et à la rectification des arrêts du Tribunal administratif fédéral.
 2 Lorsque le Tribunal administratif fédéral interprète ou rectifie son arrêt, un nou-
@@ -1005,42 +1017,42 @@ Modification du droit en vigueur
 2 L’Assemblée fédérale peut adapter par voie d’ordonnance les dispositions de lois
 
 fédérales qui, bien que contraires à la présente loi, n’ont pas été formellement modifiées par celle-ci.
-
-34
+Art. 50
+…39
 35
 36
+37
+38
 
 14
 
 RS 173.110
 RS 172.021
 RS 173.110
+RS 631.0
+
+Coordination avec la loi du 18 mars 2005 sur les douanes38
+(nouvelle loi sur les douanes)
 
 Tribunal administratif fédéral
 
-Art. 50
+Art. 51
 
 173.32
 
-Coordination avec la loi du 18 mars 2005 sur les douanes37
-(nouvelle loi sur les douanes)
-
-…38
-Art. 51
-
 Coordination avec l’arrêté fédéral du 17 décembre 2004 portant
 approbation et mise en œuvre des accords bilatéraux d’association
-à l’Espace Schengen et à l’Espace Dublin39, art. 3, ch. 7
-(art. 182, al. 2, de la LF du 14 déc. 1990 sur l’impôt fédéral direct40,
+à l’Espace Schengen et à l’Espace Dublin40, art. 3, ch. 7
+(art. 182, al. 2, de la LF du 14 déc. 1990 sur l’impôt fédéral direct41,
 LIFD)
 
-…41
+…42
 Art. 52
 
 Coordination avec la loi du 17 décembre 2004 sur la surveillance
-des assurances42 (nouvelle LSA)
+des assurances43 (nouvelle LSA)
 
-…43
+…44
 Art. 53
 
 Dispositions transitoires
@@ -1061,18 +1073,16 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200744
+Date de l’entrée en vigueur: 1er janvier 200745
 
-37
-38
 39
 40
 41
 42
 43
 44
+45
 
-RS 631.0
 La mod. peut être consultée au RO 2006 2197.
 RS 362
 RS 642.11
@@ -1092,9 +1102,9 @@ Annexe
 
 Modification du droit en vigueur
 Les textes législatifs suivants sont modifiés comme suit:
-…45
+…46
 
-45
+46
 
 16
 
