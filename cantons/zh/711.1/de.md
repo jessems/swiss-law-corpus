@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "711.1"
 title: "Einführungsgesetz zum Gewässerschutzgesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/121194/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/121198/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21919"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ d. Sie überwacht die Erfüllung der den Gemeinden und den Privaten
 gemäss den Gewässerschutzbestimmungen des Bundes und des
 Kantons auferlegten Verpflichtungen.
 
-1. 7. 10 - 69
+1. 1. 12 - 75
 
 1
 
@@ -58,17 +58,15 @@ Aufsichtspflichten oder Aufgaben auf dem Gebiet des Gewässerschutzes vernachlä
 öffentliche Interessen dies gebieten. Die Kosten sind von der Gemeinde zu tragen, die auf den Pflichtigen Rückgriff nehmen kann.
 f. Sie trifft bei Missständen und drohender Gefahr die nötigen Massnahmen, wenn den für die Gefährdung Verantwortlichen die rechtlichen und technischen Mittel fehlen. Die Kosten werden den Verursachern überbunden.
 g. Sie berät die Gemeinden in Angelegenheiten des Gewässerschutzes.
-h. Sie erfüllt die Aufgaben der Fachstelle für Gewässerschutz im
-Sinne der Bundesgesetzgebung.
+h. Sie erfüllt die Aufgaben der Fachstelle für Gewässerschutz im Sinne
+der Bundesgesetzgebung.
 i. Sie unterhält ein Gewässerschutzlaboratorium, das die systematischen, chemischen und biologischen Untersuchungen der Gewässer und der sie beeinflussenden Einwirkungen sowie gezielte Untersuchungen bei besonderen Verhältnissen und Vorkommnissen
 durchführt.
 §§ 4 und 5.22
 § 6.14
 c. Gemeinden21
 
-§ 7. 1 Den Gemeinden obliegt die unmittelbare Aufsicht und
-Kontrolle über die Einhaltung der Gewässerschutzbestimmungen des
-Bundes und des Kantons sowie der gestützt darauf erlassenen Verfügungen.
+§ 7. 1 Den Gemeinden obliegt die unmittelbare Aufsicht und Kontrolle über die Einhaltung der Gewässerschutzbestimmungen des Bundes und des Kantons sowie der gestützt darauf erlassenen Verfügungen.
 2 Sie sind insbesondere zuständig für
 a. den Erlass der zur Verwirklichung des Sanierungsplanes nötigen
 Verfügungen gegenüber den Inhabern bestehender Einleitungen
@@ -105,19 +103,17 @@ vornahme die erforderlichen unmittelbaren Zwangsmassnahmen, wie
 Ausserbetriebsetzung der betreffenden Anlagen, Entfernung defekter
 Einrichtungen, Boden- oder andere Untersuchungen, Wohn- oder
 Bewerbungsverbot usw., zu verfügen. Solche Zwangsmassnahmen sind
-auf die Dauer der Verunreinigung oder der Gefährdung zu beschränken. Allfällige Kosten sind von den für die Verunreinigung oder
-Gefährdung Verantwortlichen zu tragen.
+auf die Dauer der Verunreinigung oder der Gefährdung zu beschränken. Allfällige Kosten sind von den für die Verunreinigung oder Gefährdung Verantwortlichen zu tragen.
 § 12. Soweit dem Bau und Betrieb öffentlicher Anlagen im Sinne Enteignung
 dieses Gesetzes private Rechte entgegenstehen, kann der Regierungsrat das Enteignungsrecht gewähren. Massgebend ist die kantonale
 Gesetzgebung über die Abtretung von Privatrechten6.
-§ 13. 1 Die Direktion21 kann die Bewilligung für Vorkehren, welche Sicherheitsdie Gewässer gefährden, von einer angemessenen Sicherheitsleistung leistung
-für die Erfüllung von Bedingungen und Auflagen sowie für die Kosten
-von Schadenfällen abhängig machen. Im Übrigen kann der Pflichtige
-auch zu angemessener Sicherheitsleistung verhalten werden, wenn für
-die Durchführung von Ersatzvornahmen mit verhältnismässig hohen
-Kosten zu rechnen ist.
+§ 13. 1 Die Direktion21 kann die Bewilligung für Vorkehren, wel- Sicherheitsche die Gewässer gefährden, von einer angemessenen Sicherheitsleis- leistung
+tung für die Erfüllung von Bedingungen und Auflagen sowie für die
+Kosten von Schadenfällen abhängig machen. Im Übrigen kann der
+Pflichtige auch zu angemessener Sicherheitsleistung verhalten werden,
+wenn für die Durchführung von Ersatzvornahmen mit verhältnismässig hohen Kosten zu rechnen ist.
 
-1. 7. 10 - 69
+1. 1. 12 - 75
 
 3
 
@@ -141,7 +137,8 @@ Baupflicht
 und Unterhalt
 
 § 15. 1 Die Gemeinden haben zur Ableitung und Reinigung der
-Abwässer ein öffentliches Kanalnetz mit den nötigen zentralen Reinigungsanlagen entsprechend den Forderungen eines zeitgemässen Gewässerschutzes und nach Massgabe der örtlichen Bedürfnisse zu
+Abwässer ein öffentliches Kanalnetz mit den nötigen zentralen Reinigungsanlagen entsprechend den Forderungen eines zeitgemässen
+Gewässerschutzes und nach Massgabe der örtlichen Bedürfnisse zu
 erstellen, zu verbessern, zu unterhalten und zu betreiben. Die Direktion21 kann säumige Gemeinden zur Erfüllung dieser Pflichten anhalten.
 2 Sache der Gemeinde ist die Erstellung von Abwasseranlagen zur
 Sanierung von Ortsteilen, Weilern, Bauten und Anlagen ausserhalb
@@ -158,9 +155,8 @@ einzelnen Grundstücke sind Sache der Grundeigentümer und richten
 sich nach den Vorschriften der Gemeinde. Erstellung, Betrieb und
 Unterhalt von Anlagen zur Vorreinigung industrieller und gewerblicher Abwässer sind Sache der Betriebsinhaber.
 5 Massnahmen am öffentlichen Kanalisationsnetz, die qualitative
-oder quantitative Veränderungen bestehender oder neuer Abwassereinleitungen in ein Oberflächengewässer zur Folge haben, sowie
-Massnahmen an Abwasserreinigungsanlagen, die Reinigungs- und
-Schlammbehandlungsprozesse oder die anfallenden Rückstände beeinflussen, bedürfen einer Bewilligung der Direktion21.16
+oder quantitative Veränderungen bestehender oder neuer Abwassereinleitungen in ein Oberflächengewässer zur Folge haben, sowie Massnahmen an Abwasserreinigungsanlagen, die Reinigungs- und Schlammbehandlungsprozesse oder die anfallenden Rückstände beeinflussen,
+bedürfen einer Bewilligung der Direktion21.16
 4
 
 Einführungsgesetz zum Gewässerschutzgesetz (EG GSchG)
@@ -168,16 +164,15 @@ Einführungsgesetz zum Gewässerschutzgesetz (EG GSchG)
 711.1
 
 § 16. 1 Eigentümer von Anlagen, die der Ableitung oder Reini- Mitbenützung
-gung von Abwässern dienen, können verpflichtet werden, Dritten
-gegen angemessene Entschädigung die Mitbenützung ihrer Anlagen
-zu gestatten.
+gung von Abwässern dienen, können verpflichtet werden, Dritten gegen
+angemessene Entschädigung die Mitbenützung ihrer Anlagen zu gestatten.
 2 Einigen sich die Beteiligten über die Höhe der Entschädigung
 nicht, so wird darüber auf Begehren des Mitbenützers im Schätzungsverfahren nach der kantonalen Gesetzgebung über die Abtretung von
 Privatrechten6 befunden. Der Mitbenützer kann in diesem Verfahren
 die sofortige Abtretung der erforderlichen Rechte verlangen. Er hat in
-diesem Fall auf Verlangen des Abtretungspflichtigen eine von der
-Schätzungskommission festzusetzende Sicherheit zu leisten. Bei besonders schlechter wirtschaftlicher Lage des Mitbenützers leistet die
-Gemeinde dem Abtretungspflichtigen diese Sicherheit, wobei die Entschädigungspflicht beim Mitbenützer verbleibt.
+diesem Fall auf Verlangen des Abtretungspflichtigen eine von der Schätzungskommission festzusetzende Sicherheit zu leisten. Bei besonders
+schlechter wirtschaftlicher Lage des Mitbenützers leistet die Gemeinde
+dem Abtretungspflichtigen diese Sicherheit, wobei die Entschädigungspflicht beim Mitbenützer verbleibt.
 § 17. 1 Die Gemeinde erteilt die Bewilligung zum Anschluss von AnschlussAbwasserleitungen an öffentliche Kanalisationen mit zentralen Reini- bewilligung
 gungsanlagen.
 2 Der Regierungsrat bezeichnet Art und Beschaffenheit der Abwässer, welche in öffentliche Kanalisationen eingeleitet werden dürfen. Abwässer mit schädlichen Wirkungen für die Abwasseranlagen
@@ -189,13 +184,13 @@ nungen, die der Genehmigung durch die Direktion21 bedürfen.
 zonen gelegene Bauten und Anlagen, die an die Kanalisation ange- zu Bauschlossen werden oder von denen keine Abwässer anfallen, muss die bewilligungen
 Direktion21 angehört werden.
 § 20. 1 Jede andere Art der Abwasserbeseitigung als der Anschluss Andere Arten
-an das öffentliche Kanalnetz und an zentrale Reinigungsanlagen be- der Abwasserbeseitigung
-darf der Bewilligung der Direktion21.
+an das öffentliche Kanalnetz und an zentrale Reinigungsanlagen bedarf der Abwasserbeseitigung
+der Bewilligung der Direktion21.
 2 Bei Bauten und Anlagen, die aus zwingenden Gründen nicht an
 das öffentliche Kanalnetz und an zentrale Reinigungsanlagen angeschlossen werden können oder für deren Abwässer die zentrale Reinigung nicht geeignet ist, ordnet die Direktion21 die besondere Art der
 Behandlung an.
 3 Die Direktion21 oder der Gemeinderat kann anordnen, dass private Einzel- oder Gruppenreinigungsanlagen auf Kosten der Eigentümer durch Organe der kantonalen oder Gemeindefachstellen betrieben und kontrolliert werden.
-1. 7. 10 - 69
+1. 1. 12 - 75
 
 5
 
@@ -212,7 +207,8 @@ im Sinne der Bundesgesetzgebung über den Gewässerschutz9.
 wesentlichen Sanierungsmassnahmen fest.
 3 Die Sanierungspläne dienen den kantonalen und kommunalen
 Gewässerschutzorganen als Richtlinie für die Anordnung öffentlicher
-und privater Massnahmen zur Verbesserung der Abwasserverhältnisse. Sie sind für die Grund- und Anlageeigentümer nicht bindend.
+und privater Massnahmen zur Verbesserung der Abwasserverhältnisse.
+Sie sind für die Grund- und Anlageeigentümer nicht bindend.
 4 Die Direktion21 kann Termine, die in Sanierungsplänen festgelegt
 sind, verbindlich erklären, allenfalls vorverlegen sowie schärfere Massnahmen anordnen, wenn Missstände dies erfordern. Sie kann kleinere
 Änderungen oder Berichtigungen an Sanierungsplänen nach Anhören
@@ -278,7 +274,7 @@ der Standortgemeinde die Grundwasserschutzzonen für Anlagen einer
 anderen Gemeinde festsetzen. In diesem Falle steht der Standortgemeinde für die Zonenausscheidung das Rückgriffsrecht auf die interessierte Gemeinde oder den betreffenden Anlageeigentümer zu.
 2 Die Pläne der Grundwasserschutzzonen und die Schutzvorschriften sind der Direktion nach deren Festsetzung zur Genehmigung einzureichen.
 
-1. 7. 10 - 69
+1. 1. 12 - 75
 
 7
 
@@ -312,8 +308,8 @@ Grundwasserschutzareale
 § 37. 1 Die Direktion21 setzt nach Anhören der interessierten
 Gemeinden Areale fest, die für die künftige Nutzung und die künftige
 künstliche Anreicherung von Grundwasser von Bedeutung sind, und
-ordnet nach Massgabe der örtlichen Bedürfnisse die im Einzelnen erforderlichen Schutzmassnahmen an. Gemeinden und öffentliche Wasserversorgungen sind berechtigt, entsprechende Anträge zu stellen. Rechtskräftig verfügte Anordnungen können im Grundbuch angemerkt
-werden.
+ordnet nach Massgabe der örtlichen Bedürfnisse die im Einzelnen erforderlichen Schutzmassnahmen an. Gemeinden und öffentliche Wasserversorgungen sind berechtigt, entsprechende Anträge zu stellen.
+Rechtskräftig verfügte Anordnungen können im Grundbuch angemerkt werden.
 2 In diesen Arealen dürfen keine Bauten und Anlagen erstellt,
 Materialentnahmen vorgenommen oder Arbeiten ausgeführt werden,
 die das Grundwasser verunreinigen oder künftige Nutzungs- oder
@@ -322,8 +318,8 @@ Anreicherungsanlagen beeinträchtigen könnten.
 Kantonale
 Bewilligung
 
-§ 38.21 1 Die Errichtung, Änderung und Erweiterung von Anlagen mit wassergefährdenden Flüssigkeiten bedarf einer kantonalen
-Bewilligung.
+§ 38.21 1 Die Errichtung, Änderung und Erweiterung von Anlagen
+mit wassergefährdenden Flüssigkeiten bedarf einer kantonalen Bewilligung.
 2 Der Regierungsrat kann für untergeordnete Fälle Ausnahmen
 von der Bewilligungspflicht vorsehen und Meldepflichten einführen.
 
@@ -348,22 +344,22 @@ arealen erwachsenden Kosten sind von den an der Ausscheidung Interessierten zu t
 2 Bei vorsorglichen Ausscheidungen kann die Direktion21 die Kosten auf die späteren Eigentümer von Grundwasserfassungen und Anreicherungsanlagen abwälzen.
 § 41. 1 Die Gewinnung von Kies, Sand und anderem Material Materialbedarf einer kantonalen Bewilligung. Dafür wird eine einmalige oder entnahme
 wiederkehrende Gebühr erhoben.
-2 Über nutzbarem Grundwasser ist eine schützende Materialschicht zu belassen, die nach den örtlichen Gegebenheiten zu bemessen ist. Im Bewilligungsverfahren sind Massnahmen zur angemessenen
-Wiederherstellung der Landschaft, in der Regel durch Auffüllung,
-anzuordnen.
+2 Über nutzbarem Grundwasser ist eine schützende Materialschicht
+zu belassen, die nach den örtlichen Gegebenheiten zu bemessen ist. Im
+Bewilligungsverfahren sind Massnahmen zur angemessenen Wiederherstellung der Landschaft, in der Regel durch Auffüllung, anzuordnen.
 
 VI. Beiträge und Gebühren
 § 42.13 1 Die Grundeigentümer, deren Liegenschaften durch den MehrwertsBau öffentlicher Abwasserleitungen eine Wertvermehrung erfahren, beiträge
 a. Leistungshaben der Gemeinde Beiträge an die Kosten zu leisten.
 pflicht
-2 Der einzelne Beitrag darf höchstens auf die Hälfte des Mehrwertes der Liegenschaft, bei Befreiung von besonderen Lasten höchstens auf deren halben Wert angesetzt werden.
-§ 43. 1 Die Beiträge werden in dem für den Bezug von Mehr- b. Verfahren
-wertsbeiträgen nach der kantonalen Gesetzgebung über die Abtretung
-von Privatrechten6 vorgeschriebenen Verfahren erhoben.
-2 Hat der Grundeigentümer für die Ausführung der Anlagen
-Rechte abzutreten, so wird die ihm zu leistende Entschädigung mit
-dem Mehrwertsbeitrag verrechnet.
-1. 7. 10 - 69
+2 Der einzelne Beitrag darf höchstens auf die Hälfte des Mehrwertes der Liegenschaft, bei Befreiung von besonderen Lasten höchstens
+auf deren halben Wert angesetzt werden.
+§ 43. 1 Die Beiträge werden in dem für den Bezug von Mehrwerts- b. Verfahren
+beiträgen nach der kantonalen Gesetzgebung über die Abtretung von
+Privatrechten6 vorgeschriebenen Verfahren erhoben.
+2 Hat der Grundeigentümer für die Ausführung der Anlagen Rechte
+abzutreten, so wird die ihm zu leistende Entschädigung mit dem Mehrwertsbeitrag verrechnet.
+1. 1. 12 - 75
 
 9
 
@@ -392,12 +388,16 @@ dahin, wird die Stundung widerrufen.
 
 Gebühren
 
-§ 45.15 1 Für die Benützung der öffentlichen Abwasser- und
-Abfallbeseitigungsanlagen erheben die Gemeinden kostendeckende
-Gebühren.
+§ 45.15 1 Für die Benützung der öffentlichen Abwasser- und Abfallbeseitigungsanlagen erheben die Gemeinden kostendeckende Gebühren.
 2 Die Gebühren decken die nach Abzug allfälliger Bundes- und
 Staatsbeiträge verbleibenden Kosten für Bau, Betrieb, Unterhalt, Verzinsung und Abschreibung der Anlagen sowie die übrigen Kosten der
 Abwasserbeseitigung.
+
+Kostenbeteiligungen von
+Gemeinwesen
+
+§ 45 a.23 Das kostenpflichtige Gemeinwesen kann von einem anderen Gemeinwesen, das aus einer Gewässerschutzmassnahme einen
+besonderen Nutzen zieht, angemessene Beiträge an seine Kosten verlangen. Der Beitrag bemisst sich vor allem nach den eingesparten Kosten eigener Schutzmassnahmen.
 
 VII. Staatsbeiträge
 Förderung
@@ -409,18 +409,14 @@ b. Anlagen zur Siedlungsentwässerung und Abwasserreinigung bis zu
 75% der anrechenbaren Kosten subventionieren.
 2 Es können insbesondere auch zinsgünstige Darlehen, Risikogarantien oder Bürgschaften gewährt werden.
 §§ 47–50.18
-
-Öffentlicherklärung
-
-§ 51. 1 Der Regierungsrat kann private Unternehmungen zur
-Erstellung und zum Betrieb von Anlagen im Sinne von § 46 als öffentliche Unternehmungen erklären, insbesondere wenn sie einem grösseren Personenkreis dienen sollen.
-
 10
 
 Einführungsgesetz zum Gewässerschutzgesetz (EG GSchG)
 
 711.1
 
+§ 51. 1 Der Regierungsrat kann private Unternehmungen zur ÖffentlichErstellung und zum Betrieb von Anlagen im Sinne von § 46 als öffent- erklärung
+liche Unternehmungen erklären, insbesondere wenn sie einem grösseren Personenkreis dienen sollen.
 2 Dem Bauherrn stehen die den öffentlichen Unternehmungen
 durch die kantonale Gesetzgebung über die Abtretung von Privatrechten6 eingeräumten Rechte zu.17
 
@@ -430,8 +426,8 @@ vom 6. Juni 19262 und dem Verwaltungsrechtspflegegesetz vom 24. Mai
 19593.
 2 Ergeht die Verfügung im Rahmen eines Baubewilligungsverfahrens, richtet sich der Rechtsschutz nach dem Planungs- und Baugesetz
 vom 7. September 19754.
-§ 53. 1 Wer vorsätzlich gegen dieses Gesetz oder ausführende StrafErlasse und gestützt darauf ergangene Verfügungen verstösst, wird unter bestimmung
-Vorbehalt der Anwendung des Strafgesetzbuches7 und der Gewässerschutzgebung9 des Bundes mit Busse bis Fr. 50 000 bestraft. Handelt
+§ 53. 1 Wer vorsätzlich gegen dieses Gesetz oder ausführende StrafErlasse und gestützt darauf ergangene Verfügungen verstösst, wird un- bestimmung
+ter Vorbehalt der Anwendung des Strafgesetzbuches7 und der Gewässerschutzgebung9 des Bundes mit Busse bis Fr. 50 000 bestraft. Handelt
 der Täter aus Gewinnsucht, so ist die Höhe der Busse unbeschränkt.
 Handelt der Täter fahrlässig, wird er mit Busse bis Fr. 20 000 bestraft.19
 2 Versuch, Anstiftung und Gehilfenschaft sind strafbar.
@@ -448,22 +444,24 @@ mungen früherer Gesetze werden aufgehoben, insbesondere: . . .11
 Rechts
 
 § 55. Das Gesetz über die Gewässer und den Gewässerschutz Änderung
-(Wassergesetz) vom 15. Dezember 1901/2. Juli 1967 wird wie folgt ge- bisherigen
+(Wassergesetz) vom 15. Dezember 1901 / 2. Juli 1967 wird wie folgt ge- bisherigen
 Rechts
 ändert: . . .11
 
 a. Wassergesetz
 
-§ 56. § 194 lit. f des Einführungsgesetzes zum Schweizerischen b. EG zum ZGB
-Zivilgesetzbuch vom 2. April 1911 wird wie folgt geändert: . . .11
-
-1. 7. 10 - 69
+1. 1. 12 - 75
 
 11
 
 711.1
 
 Einführungsgesetz zum Gewässerschutzgesetz (EG GSchG)
+
+b. EG zum ZGB
+
+§ 56. § 194 lit. f des Einführungsgesetzes zum Schweizerischen
+Zivilgesetzbuch vom 2. April 1911 wird wie folgt geändert: . . .11
 
 Vollzug
 
@@ -490,7 +488,7 @@ LS 131.1.
 6 LS 781.
 7 SR 311.0.
 8 SR 814.20.
-9 SR 814.20 ff.
+9 SR 814.20ff.
 10 In Kraft seit 1. Juli 1975.
 11 Text siehe OS 45, 458.
 12 Vom Bundesrat am 5. Juni 1975 genehmigt.
@@ -525,6 +523,8 @@ Kraft seit 1. Juni 2009.
 2010.
 22 Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
-1. 7. 10 - 69
+23 Eingefügt durch Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl
+2009, 172). In Kraft seit 1. Januar 2012.
+1. 1. 12 - 75
 
 13
