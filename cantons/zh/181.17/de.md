@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.17"
 title: "Verordnung über die religionspädagogischen Angebote"
 lang: "de"
-version: "2008-05-01"
-source: "https://zh.odat.ch/cc/181.17-061.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/181.17-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22209"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,7 +16,7 @@ Verordnung über die religionspädagogischen Angebote (rpg-Verordnung)
 
 Der Kirchenrat,
 
-gestützt auf Art. 87, 89 und 92 a Abs. 3 der Kirchenordnung vom 2. Juli 1967[^2],
+gestützt auf Art. 87, 89 und 92a Abs. 3 der Kirchenordnung vom 2. Juli 1967[^2],
 
 beschliesst:
 
@@ -44,13 +44,13 @@ Trägerinnen des religionspädagogischen Handelns sind die Kirchgemeinden.
 
 ###### § 5 Mitarbeitende – a. Beschäfti-gungsform
 
-<sup>1</sup> Personen, die im Rahmen der Angebote tätig sind, werden auf Grund der Beschlüsse der Kirchgemeinde und der Empfehlungen des Kirchenrates von der Kirchenpflege angestellt oder beauftragt. Vorbehalten bleibt die Abordnung von Pfarrerinnen und Pfarrern durch den Kirchenrat.
+<sup>1</sup> Personen, die im Rahmen der Angebote tätig sind, werden aufgrund der Beschlüsse der Kirchgemeinde und der Empfehlungen des Kirchenrates von der Kirchenpflege angestellt oder beauftragt. Vorbehalten bleibt die Abordnung von Pfarrerinnen und Pfarrern durch den Kirchenrat.
 
 <sup>2</sup> Mit Freiwilligen werden Einsatzvereinbarungen abgeschlossen.
 
 ###### § 6 b. Entschädigung
 
-<sup>1</sup> Die Entschädigung der Angestellten und Beauftragten erfolgt auf Grund der Beschlüsse der Kirchgemeinde und gemäss den Empfehlungen des Kirchenrates.
+<sup>1</sup> Die Entschädigung der Angestellten und Beauftragten erfolgt aufgrund der Beschlüsse der Kirchgemeinde und gemäss den Empfehlungen des Kirchenrates.
 
 <sup>2</sup> Sie erfolgt in der Regel auf der Grundlage von Jahreslektionen.
 
@@ -298,11 +298,7 @@ Die Ausbildung zur Katechetin oder zum Katecheten umfasst zwei Grundkurse, je ei
 
 <sup>3</sup> Katechetinnen und Katecheten, welche die Stufenprüfung für die Unterstufe und für die Mittelstufe bestanden haben, erhalten den Ausweis «Primarstufen-Katechetin» oder «Primarstufen-Katechet».
 
-###### § 41 Weiterbildung
-
-<sup>1</sup> Katechetinnen und Katecheten sind gehalten, alle zwei Jahre eine fachspezifische Weiterbildung von zwei bis vier Tagen Dauer zu besuchen.
-
-<sup>2</sup> Die anstellende Kirchgemeinde beteiligt sich an den Kosten.
+###### § 41[^3]
 
 ###### § 42 Ausbildungskommission
 
@@ -320,7 +316,7 @@ Die Ausbildung zur Katechetin oder zum Katecheten umfasst zwei Grundkurse, je ei
 
 <sup>1</sup> Das zuständige Mitglied der Kirchenpflege besucht innerhalb von zwei Jahren alle Personen, die ein Angebot leiten.
 
-<sup>2</sup> Die Bezirkskirchenpflege visitiert die Angebote der Kirchgemeinde nach Massgabe der Visitationsverordnung[^3].
+<sup>2</sup> Die Bezirkskirchenpflege visitiert die Angebote der Kirchgemeinde nach Massgabe der Visitationsverordnung[^4].
 
 ###### § 44 Massnahmen
 
@@ -365,5 +361,6 @@ Die Kirchgemeinden führen die verbindlichen Angebote schrittweise ein
 <sup>2</sup> Diese Verordnung tritt am 1. Mai 2008 in Kraft.
 
 [^1]: OS 63, 169.
-[^2]: LS 181.12.
-[^3]: LS 181.43.
+[^2]: Heute: Kirchenordnung vom 17. März 2009 (LS 181.10).
+[^3]: Aufgehoben durch Vollzugsverordnung zur Personalverordnung vom 6. Juli 2011 (OS 66, 680; ABl 2011, 2129). In Kraft seit 1. Januar 2012.
+[^4]: LS 181.43.
