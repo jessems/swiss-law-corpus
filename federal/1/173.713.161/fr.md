@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/825"
 title: "Règlement du 31 août 2010 sur l'organisation du Tribunal pénal fédéral (Règlement sur l'organisation du TPF, ROTPF)"
 short: "ROTPF"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/825/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-825-20110101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/825/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-825-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’organisation du Tribunal pénal fédéral
 173.713.161
 
 (Règlement sur l’organisation du TPF, ROTPF)
-du 31 août 2010 (Etat le 1er janvier 2011)
+du 31 août 2010 (Etat le 1er janvier 2012)
 
 Le Tribunal pénal fédéral,
 vu les art. 51 et 53, al. 2, let. a, de la loi du 19 mars 2010
@@ -393,15 +393,15 @@ autre greffier.
 
 Section 2
 
-Cours des affaires pénales
+Cour des affaires pénales5
 
 Art. 18
 
-Tâches des Cours des affaires pénales
+Tâches de la Cour des affaires pénales6
 
-1 Les Cours des affaires pénales accomplissent les tâches qui leur incombent en
+1 La Cour des affaires pénales accomplit les tâches qui lui incombent en vertu de
 
-vertu de l’art. 35 LOAP ou d’autres lois fédérales.
+l’art. 35 LOAP ou d’autres lois fédérales.7
 2 La Cour des affaires pénales statue à un juge unique ou à trois juges conformément
 
 à l’art. 36 LOAP.
@@ -411,33 +411,40 @@ voie de circulation lorsqu’elle est prise à l’unanimité et que ni un juge,
 de la composition n’a requis de délibération.
 
 4
+5
+6
+7
 
 6
 
 RS 312.0
+Nouvelle teneur selon le ch. I de l’O du 23 août 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4495).
+Nouvelle teneur selon le ch. I de l’O du 23 août 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4495).
+Nouvelle teneur selon le ch. I de l’O du 23 août 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4495).
 
 Règlement sur l’organisation du TPF
 
 Section 3
 
-Cours des plaintes
+Cour des plaintes8
 
 Art. 19
 
-Tâches des Cours des plaintes
+Tâches de la Cour des plaintes9
 
 173.713.161
 
-1 La Ire Cour des plaintes accomplit les tâches qui lui incombent en vertu des art. 37,
+1 La Cour des plaintes accomplit les tâches qui lui incombent en vertu des art. 37 et
 
-al. 1 et 2, let. b et d à g, et 65, al. 3, LOAP.
-IIe Cour des plaintes accomplit les tâches qui lui incombent en vertu de
-l’art. 37, al. 2, let. a et c, LOAP.
-2 La
-
+65, al. 3, LOAP ou d’autres lois fédérales.10
+2 ...11
 3 La Cour des plaintes statue à trois juges sauf si la direction de la procédure est
-compétente (art. 395 CPP5 et 38 LOAP). Elle peut statuer par voie de circulation s’il
-y a unanimité et que ni un juge, ni le greffier de la composition n’a requis de délibération.
+compétente (art. 395 CPP12 et 38 LOAP). Elle peut statuer par voie de circulation
+s’il y a unanimité et que ni un juge, ni le greffier de la composition n’a requis de
+délibération.
 
 Titre 2
 
@@ -465,28 +472,32 @@ Art. 22
 
 Publicité de l’administration de la justice
 
-1 L’ordonnance du 24 mai 2006 sur la transparence6 est applicable par analogie
+1 L’ordonnance du 24 mai 2006 sur la transparence13 est applicable par analogie
 
 conformément à l’art. 64 LOAP.
 2 Le secrétaire général peut autoriser l’accès à des documents relatifs à l’administra-
 
-tion de la justice, conformément à la loi du 17 décembre 2004 sur la transparence7.
+tion de la justice, conformément à la loi du 17 décembre 2004 sur la transparence14.
 Les requêtes doivent en principe être formées par écrit. L’accès autorisé fait l’objet
 d’une note qui doit être signée par le requérant.
-3 S’il entend limiter, différer ou refuser l’accès, le secrétaire général notifie au
-
-requérant une décision sujette à recours au sens de l’art. 5 de la loi fédérale du
-20 décembre 1968 sur la procédure administrative8. Il n’y a pas de procédure de
-
-5
-6
-7
 8
+9
+10
+11
+12
+13
+14
 
+Nouvelle teneur selon le ch. I de l’O du 23 août 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4495).
+Nouvelle teneur selon le ch. I de l’O du 23 août 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4495).
+Nouvelle teneur selon le ch. I de l’O du 23 août 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4495).
+Abrogé par le ch. I de l’O du 23 août 2011, avec effet au 1er janv. 2012 (RO 2011 4495).
 RS 312.0
 RS 152.31
 RS 152.3
-RS 172.021
 
 7
 
@@ -494,29 +505,35 @@ RS 172.021
 
 Autorités judiciaires fédérales
 
+3 S’il entend limiter, différer ou refuser l’accès, le secrétaire général notifie au
+
+requérant une décision sujette à recours au sens de l’art. 5 de la loi fédérale du
+20 décembre 1968 sur la procédure administrative15. Il n’y a pas de procédure de
 conciliation. La possibilité de recourir s’apprécie selon les art. 82 à 89 de la loi du
-17 juin 2005 sur le Tribunal fédéral9.
+17 juin 2005 sur le Tribunal fédéral16.
 4 Les dispositions du règlement du 31 mars 2006 sur les émoluments administratifs
 
-du Tribunal fédéral10 sont applicables. Pour les situations non prévues par ce règlement, les émoluments sont calculés selon le tarif annexé à l’ordonnance du 24 mai
+du Tribunal fédéral17 sont applicables. Pour les situations non prévues par ce règlement, les émoluments sont calculés selon le tarif annexé à l’ordonnance du 24 mai
 2006 sur la transparence.
 Art. 23
 
 Abrogation du droit en vigueur
 
-Le règlement du 20 juin 2006 du Tribunal pénal fédéral11 est abrogé.
+Le règlement du 20 juin 2006 du Tribunal pénal fédéral18 est abrogé.
 Art. 24
 
 Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er janvier 2011.
 
-9
-10
-11
+15
+16
+17
+18
 
 8
 
+RS 172.021
 RS 173.110
 RS 173.110.210.2
 [RO 2006 4459, 2008 2115]
