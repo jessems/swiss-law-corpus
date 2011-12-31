@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.6.1"
 title: "Gesetz über die Steuer zum Ausgleich der Verminderung des Kulturlandes"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/28155/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/28159/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6003"
 format: "pdf"
 ---
@@ -45,7 +45,9 @@ Actes donnant lieu à imposition
 1 L’impôt est prélevé en cas d’aliénation de terrain productif entraînant une
 
 diminution de l’aire agricole.
+
 2 Lorsque le terrain a été soustrait à l’aire agricole dans les deux ans avant
+
 son aliénation, l’impôt est prélevé lors de celle-ci dans la mesure où il n’a
 pas été prélevé antérieurement.
 
@@ -62,21 +64,25 @@ Aliénation
 1 Est considéré comme aliénation tout acte qui confère à un acquéreur la
 
 propriété ou une part de copropriété d’un terrain.
+
 2 Tout acte juridique qui a pour effet de modifier ou liquider une propriété
+
 commune est assimilé à un acte d’aliénation.
 3 La constitution en faveur d’un tiers d’un droit de superficie, d’un droit
 d’exploitation de la substance d’un terrain, notamment les mines, les
 carrières, les gravières et les tourbières, est assimilée à un acte d’aliénation.
 Il en est de même de la cession de tels droits constitués en faveur du
 propriétaire.
+
 Art. 5
 Débiteurs
-1
 L’aliénateur est le débiteur de l’impôt.
 2 S’il y a plusieurs débiteurs, ils sont solidairement responsables du
 paiement de l’impôt.
 3 Les héritiers répondent solidairement, jusqu’à concurrence de leur part
 héréditaire, du paiement de l’impôt dû par le défunt.
+1
+
 Art. 6
 
 Exemption
@@ -121,25 +127,14 @@ L’impôt est prélevé au taux de 4 %.
 CHAPITRE DEUXIÈME
 Autorités d’application
 Art. 10
-
 Autorités
-
 1 Les autorités d’application sont :
-
-a)
-b)
-c)
-d)
-
-le Conseil d’Etat ;
-la Direction en charge de l’agriculture 1) (ci-après : la Direction) ;
-les conservateurs du registre foncier ;
-le service chargé de l’encaissement 1).
+a) le Conseil d’Etat ;
+b) la Direction en charge de l’agriculture 1) (ci-après : la Direction) ;
+c) les conservateurs du registre foncier ;
+d) le service chargé de l’encaissement 1).
 1) Actuellement : Service financier cantonal.
-
-2
-
-Le Service cantonal des contributions communique sur demande les
+2 Le Service cantonal des contributions communique sur demande les
 éléments nécessaires à l’application de la présente loi. Ces données peuvent
 être rendues accessibles au moyen d’une procédure d’appel électronique.
 1) Actuellement : Direction des institutions, de l’agriculture et des forêts.
@@ -183,13 +178,13 @@ d) Service chargé de l’encaissement
 
 l’intérêt moratoire et l’amende.
 2 Il est compétent pour accorder un sursis ou autoriser un versement par
-
 acomptes et requérir l’inscription de l’hypothèque légale.
 CHAPITRE TROISIÈME
 Taxation
+
 Art. 15
 Eléments
-La taxation se fait sur la base des pièces justificatives jointes à la
+1 La taxation se fait sur la base des pièces justificatives jointes à la
 réquisition d’inscription au registre foncier.
 2 Elle se fait également à partir des indications complémentaires que
 doivent fournir, sur demande, le débiteur de l’impôt ou son représentant à
@@ -199,8 +194,6 @@ la loi du 6 juin 2000 sur les impôts cantonaux directs sont au surplus
 applicables.
 3 Au besoin, l’autorité de taxation soumet le cas à une commission
 d’estimation.
-1
-
 Art. 16
 
 Forme
@@ -222,7 +215,6 @@ Peuvent faire l’objet d’une réclamation de la part du débiteur, dans un d�
 de trente jours, auprès de l’autorité qui a rendu la décision :
 a) les prononcés d’amende rendus par la Direction;
 b) les décisions des conservateurs du registre foncier;
-
 4
 
 Impôt destiné à compenser la diminution de l’aire agricole – L
@@ -319,11 +311,9 @@ sans sommation préalable.
 4 Les frais de perception sont mis à la charge du débiteur.
 Art. 29
 Garantie
-1 Le paiement de l’impôt est garanti par une hypothèque légale sans
-inscription au registre foncier, primant tous les gages immobiliers inscrits.
-2 Si l’hypothèque légale est d’un montant supérieur à 1000 francs, elle n’est
-opposable au tiers de bonne foi que si elle a été inscrite au registre foncier
-dans les six mois à compter de l’entrée en force de la taxation.
+Le paiement de l’impôt est garanti par une hypothèque légale (art. 324
+LACC).
+
 6
 
 Impôt destiné à compenser la diminution de l’aire agricole – L
@@ -342,21 +332,29 @@ sursis ou la possibilité d’effectuer un versement par acomptes.
 2 L’intérêt moratoire reste dû.
 Art. 31
 Remise
-1 L’impôt dû et l’intérêt moratoire peuvent, sur demande, être remis
+L’impôt dû et l’intérêt moratoire peuvent, sur demande, être remis
 totalement ou partiellement au débiteur qui est tombé dans le dénuement ou
 qui, pour toute autre raison, se trouve dans une situation telle que le
 paiement aurait pour lui des conséquences trop dures.
 2 La demande de remise doit être écrite, motivée et accompagnée des
 preuves nécessaires.
 3 La demande de remise ne suspend pas le délai de réclamation.
+1
+
 Art. 32
+
 Prescription et péremption de la créance d’impôt
+
 1 La créance d’impôt se prescrit par cinq ans à compter du jour où elle est
+
 devenue exigible. L’article 7 al. 2 est applicable par analogie.
 2 Elle se périme par dix ans à compter de ce jour.
 Art. 33
+
 Demande en restitution de l’indu
+
 1 Dans les cas prévus à l’article 213 al. 1 de la loi du 6 juin 2000 sur les
+
 impôts cantonaux directs, le débiteur peut demander la restitution de
 l’impôt, de l’intérêt moratoire ou de l’amende qu’il a payés.
 2 La demande doit être formulée par écrit, motivée et adressée à l’autorité
@@ -365,7 +363,7 @@ de taxation.
 compter du jour du paiement.
 Art. 34
 Rappel
-1 Lorsque, en raison de faits ou de moyens de preuve que l’autorité
+Lorsque, en raison de faits ou de moyens de preuve que l’autorité
 compétente ne pouvait pas connaître, une taxation définitive est restée
 incomplète, même en l’absence de faute du débiteur, l’autorité de taxation
 procède au rappel de l’impôt.
@@ -373,6 +371,8 @@ procède au rappel de l’impôt.
 où la taxation est devenue définitive, sous réserve d’un délai plus long du
 droit de sanctionner.
 3 L’application des dispositions pénales demeure réservée.
+1
+
 7
 
 Impôt destiné à compenser la diminution de l’aire agricole – L
@@ -426,7 +426,6 @@ le débiteur, d’une amende de 10 000 francs au plus. Dans les cas graves ou
 de récidive, l’amende est de 20 000 francs au plus.
 2 En outre, le paiement solidaire de l’impôt soustrait pourra être exigé de
 l’instigateur ou du complice.
-
 8
 
 Impôt destiné à compenser la diminution de l’aire agricole – L
@@ -464,12 +463,16 @@ des circonstances de l’acte et des conditions personnelles.
 3 Elle notifie sa décision au contrevenant sous pli recommandé.
 2. Délits
 Art. 43
+
 Fraude
+
 1 Celui qui, dans le but de commettre une soustraction d’impôt, fait usage
+
 de titres faux, falsifiés ou inexacts quant à leur contenu est punissable
 d’une peine privative de liberté de trois ans au plus ou d’une peine
 pécuniaire.
 2 La répression de la soustraction de l’impôt demeure réservée.
+
 Art. 44
 
 Application du droit pénal et de la procédure pénale
@@ -481,11 +484,8 @@ réserve des règles spéciales figurant aux articles 45 et 46.
 loi sur la justice.
 3. Prescription et péremption
 Art. 45
-
 Droit de sanctionner
-
 1 Le droit de sanctionner les infractions prévues à l’article 36 se périme par
-
 cinq ans à compter de la commission de l’infraction.
 9
 
@@ -548,5 +548,9 @@ d’entrée en vigueur. 1)
 Impôt destiné à compenser la diminution de l’aire agricole – L
 
 635.6.1
+
+Approbation
+La modification du 8.9.2011 a été approuvée par le Département fédéral de
+justice et police le 21.12.2011.
 
 11
