@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.12"
 title: "Dienstordnung des Generalsekretariats der Sicherheitsdirektion"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/12501/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/12503/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3113"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. Juli 2010
+1. Januar 2012
 
 145.12
 
@@ -94,7 +94,7 @@ Fassung vom 23. Oktober 2007 (GS 36.333), rückwirkend in Kraft seit 1. Oktober 
 Fassung vom 9. Dezember 2002 (GS 34.741), in Kraft seit 1. Januar 2003.
 Fassung vom 18. Dezember 2007 (GS 36.496), in Kraft seit 1. Januar 2008.
 
-85 - 1.9.2010
+89 - 1.9.2012
 
 2
 
@@ -108,75 +108,54 @@ a.1 Finanzen, Controlling und Qualitätssicherung, bestehend aus den Ressorts:
 b. Rechtsetzung
 c. Datenschutz
 d. ...2
-e.3 Inspektorat und Dienste, bestehend aus den Ressorts:
-1. Inspektorat der Bezirksschreibereien
-2. Fundbüro und Verwertungsdienst
+e.3 Dienste mit dem Ressort Fundbüro und Verwertungsdienst
 f. Bewilligungen, Freiheitsentzug und Soziales, bestehend aus den Ressorts
 1. Ausweisschriften für Schweizerbürgerinnen und -bürger
 2.4 Gastgewerbe, Alkoholverkauf, Spielautomaten, Geschicklichkeitsspiele
 und Unterhaltungsspiele (Tombola, Lottospiele, andere Unterhaltungsspiele, Totalisatorwetten)
 3. Reisendengewerbe
-4. Bewilligungswesen: Taxiwesen, öffentliche Sammlungen, gewerbsmässige Partnerschaftsvermittlungen vom und ins Ausland; Aufsicht
-über das Filmwesen
+4.5 Bewilligungswesen: Taxiwesen, öffentliche Sammlungen, gewerbsmässige Partnerschaftsvermittlungen vom und ins Ausland, Konsumkreditvermittlungen und -vergaben; Aufsicht über das Filmwesen
 5. Straf- und Massnahmenvollzug
 6. Bewährungshilfe
 7. kantonale Koordinationsstelle Strafregister
 8. Gefängniswesen
 9. Opferhilfe und Vollzug des Frauenhausgesetzes
 10. Vollzug zivil- und verwaltungsrechtlicher Entscheide
-11. Kindesschutz5
+11. Kindesschutz6
 g. Zentrale Dienste, bestehend aus den Ressorts
 1. Sekretariat
 2. Personal und Organisation
 3. Informatik
 4. Lotteriefonds
-6
-h. Kommunikation
-i.7 Parlamentarische Vorstösse, häusliche Gewalt und andere Aufgaben
-j.8 Fachstelle für Familienfragen.
+h.7 Kommunikation
+i.8 Parlamentarische Vorstösse, häusliche Gewalt und andere Aufgaben
+j.9 Fachstelle für Familienfragen.
+k. Fachstelle für Integrationsfragen.10
 
-k.
-
-1
 2
-3
-4
-5
-6
-7
-8
 
-Fassung vom 18. Dezember 2007 (GS 36.496), in Kraft seit 1. Januar 2008.
-Aufgehoben am 23. Oktober 2007 (GS 36.333), rückwirkend ab 1. Oktober 2007.
-Fassung vom 23. Oktober 2007 (GS 36.333), rückwirkend in Kraft seit 1. Oktober 2007.
-Fassung vom 15. Juni 2010 (GS 37.166), in Kraft seit 1. Juli 2010.
-Ergänzung vom 27. Mai 2008 (GS 36.665), in Kraft seit 1. Juli 2008.
-Ergänzung vom 23. Oktober 2007 (GS 36.333), rückwirkend in Kraft seit 1. Oktober 2007.
-Ergänzung vom 23. Oktober 2007 (GS 36.333), rückwirkend in Kraft seit 1. Oktober 2007.
-Ergänzung vom 23. Oktober 2007 (GS 36.333), rückwirkend in Kraft seit 1. Oktober 2007.
+1 Fassung vom 18. Dezember 2007 (GS 36.496), in Kraft seit 1. Januar 2008.
+2 Aufgehoben am 23. Oktober 2007 (GS 36.333), rückwirkend ab 1. Oktober 2007.
+3 Fassung vom 8. November 2011 (GS 37.685), in Kraft seit 1. Januar 2012.
+4 Fassung vom 15. Juni 2010 (GS 37.166), in Kraft seit 1. Juli 2010.
+5 Fassung vom 17. Januar 2012 (GS 37.814), rückwirkend in Kraft seit 1. Januar 2012.
+6 Ergänzung vom 27. Mai 2008 (GS 36.665), in Kraft seit 1. Juli 2008.
+7 Ergänzung vom 23. Oktober 2007 (GS 36.333), rückwirkend in Kraft seit 1. Oktober 2007.
+8 Ergänzung vom 23. Oktober 2007 (GS 36.333), rückwirkend in Kraft seit 1. Oktober 2007.
+9 Ergänzung vom 23. Oktober 2007 (GS 36.333), rückwirkend in Kraft seit 1. Oktober 2007.
+10 Ergänzung vom 27. Mai 2008 (GS 36.665), in Kraft seit 1. Juli 2008.
 
 145.12
-Fachstelle für Integrationsfragen.9
 
-2
 Die Direktionsvorsteherin oder der Direktionsvorsteher kann die Ressorts
 anders ordnen und zuweisen.
-
 §4
 Selbständige Aufgabenerledigung
 Dem Generalsekretariat werden folgende Aufgaben der Sicherheitsdirektion zur
-selbständigen Erledigung übertragen:2
-a. ...3
-b. Inspektorat und Dienste:4
-1. Bewilligung betreffend Verlängerung der Deliberationsfrist gemäss Artikel
-587 ZGB
-2. Verfügung über den Beschwerdeverzicht bei Bewilligungen betreffend das
-bäuerliche Bodenrecht
-3. Verfügung über den Beschwerdeverzicht bei Bewilligungen betreffend
-Grundstückserwerb durch Personen im Ausland
-4. W eisungen über die Amtsführung der Bezirksschreibereien (Notariate,
-Grundbuchämter, Erbschaftsämter, Betreibungs- und Konkursämter)
-sowie der privaten Notariate
+selbständigen Erledigung übertragen:1
+a. ...2
+b. Dienste:3
+1. - 4. ...4
 5. - 7. ...5
 8.6 Verfügungen des Fundbüros und des Verwertungsdienstes
 c. Bewilligungen, Freiheitsentzug und Soziales:7
@@ -189,11 +168,21 @@ und -bürger
 6. Verfügungen betreffend den Vollzug zivil- und verwaltungsrechtlicher
 Entscheide10
 § 511
+§6
+Schlussbestimmungen
+1
+Die Dienstordnung des Direktionssekretariates der Justiz-, Polizei- und Militärdirektion und des Rechtsdienstes des Regierungsrates vom 7. Januar 1986 12
+wird aufgehoben.
+2
+Die Dienstordnung der Justiz-, Polizei- und Militärdirektion vom 23. Oktober
+1984 13 wird wie folgt geändert: ...14
+3
+Diese Dienstordnung tritt am 1. Januar 2001 in Kraft.
 
-1 Ergänzung vom 27. Mai 2008 (GS 36.665), in Kraft seit 1. Juli 2008.
-2 Fassung vom 27. Mai 2008 (GS 36.665), in Kraft seit 1. Juli 2008.
-3 Aufgehoben am 23. Oktober 2007 (GS 36.333), rückwirkend ab 1. Oktober 2007.
-4 Fassung vom 27. Mai 2008 (GS 36.665), in Kraft seit 1. Juli 2008.
+1 Fassung vom 27. Mai 2008 (GS 36.665), in Kraft seit 1. Juli 2008.
+2 Aufgehoben am 23. Oktober 2007 (GS 36.333), rückwirkend ab 1. Oktober 2007.
+3 Fassung vom 8. November 2011 (GS 37.685), in Kraft seit 1. Januar 2012.
+4 Aufgehoben am 8. November 2011 (GS 37.685), mit Wirkung ab 1. Januar 2012.
 5 Aufgehoben am 23. Oktober 2007 (GS 36.333), rückwirkend ab 1. Oktober 2007.
 6 Ergänzung vom 17. Juli 2007 (GS 36.242), in Kraft seit 1. August 2007.
 7 Fassung vom 27. Mai 2008 (GS 36.665), in Kraft seit 1. Juli 2008.
@@ -201,28 +190,8 @@ Entscheide10
 9 Fassung vom 15. Juli 2003 (GS 34.1116), in Kraft seit 1. September 2003.
 10 Ergänzung vom 9. Dezember 2002 (GS 34.741), in Kraft seit 1. Januar 2003.
 11 Aufgehoben am 9. Dezember 2002 (GS 34.741), mit Wirkung ab 1. Januar 2003.
+12 GS 29.186, SGS 145.12
+13 GS 28.710, SGS 145.11
+14 GS 33.1457
 
-85 - 1.9.2010
-
-4
-
-145.12
-
-§6
-Schlussbestimmungen
-Die Dienstordnung des Direktionssekretariates der Justiz-, Polizei- und Militärdirektion und des Rechtsdienstes des Regierungsrates vom 7. Januar 1986 1
-wird aufgehoben.
-2
-Die Dienstordnung der Justiz-, Polizei- und Militärdirektion vom 23. Oktober
-1984 2 wird wie folgt geändert: ...3
-3
-Diese Dienstordnung tritt am 1. Januar 2001 in Kraft.
-1
-
-1
-2
-3
-
-GS 29.186, SGS 145.12
-GS 28.710, SGS 145.11
-GS 33.1457
+89 - 1.9.2012
