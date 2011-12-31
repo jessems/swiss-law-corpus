@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "811.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/9161/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/9163/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2536"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 811.1
 
 Gesundheitsgesetz
-vom 25. November 2007 (Stand 1. Januar 2011)
+vom 25. November 2007 (Stand 1. Januar 2012)
 
 Die Stimmberechtigten von Appenzell Ausserrhoden,
 gestützt auf Art. 48 und Art. 74 Abs. 2 der Verfassung des Kantons Appenzell A.Rh. vom 30. April 19951),
@@ -31,6 +31,9 @@ Dieses Gesetz bezweckt den Schutz, die Förderung und die Wiederherstellung der 
 2
 
 Es regelt die gesundheitsrelevanten Tätigkeiten der natürlichen und juristischen Personen des privaten und des öffentlichen Rechts.
+2bis
+
+Es legt die Grundsätze für die Planung und die Gewährleistung der Versorgung der Bevölkerung durch Spitäler und ähnliche Institutionen des Gesundheitswesens fest. 2) *
 3
 
 Soweit nicht besondere Vorschriften bestehen, gilt es für den gesamten
@@ -46,8 +49,10 @@ Jede Person trägt im Umfang ihrer Fähigkeiten und Möglichkeiten Verantwortung
 1)
 
 KV (bGS 111.1)
-
+Art. 39 BG über die Krankenversicherung (KVG; SR 832.10)
+* vgl. Änderungstabelle am Schluss des Erlasses
 1037
+2)
 
 1
 
@@ -76,54 +81,56 @@ Sie finanzieren die spitalexterne Kranken- und Gesundheitspflege leistungsbezoge
 Art. 4
 1
 
+Aufgaben des Kantons
+
 Der Kanton:
 
 a)
 
+Stellt die ambulante und stationäre Gesundheitsversorgung einschliesslich der Rettungsdienste sicher, soweit nicht die Gemeinden
+zuständig sind;
+abis) * finanziert insbesondere die stationäre medizinische Versorgung sowie
+die Akut- und Übergangspflege;
 b)
+sorgt für die Gesundheitsförderung und Prävention;
 c)
-
+fördert die Zusammenarbeit zwischen öffentlichen und privaten Einrichtungen im Kanton und in der Region und koordiniert die Tätigkeiten
+auf dem Gebiet des Gesundheitswesens;
 d)
+regelt die Rechte der Patientinnen und Patienten;
 e)
+beaufsichtigt die Gesundheitsfachpersonen;
 f)
+legt die Rechte und Pflichten der Gesundheitsfachpersonen fest;
 g)
-h)
-i)
-
-j)
-k)
+beaufsichtigt die Institutionen des Gesundheitswesens;
+h) * …
+hbis) * plant und regelt nach den Vorgaben des Bundes die Leistungen der
+Spitäler und ähnlicher Institutionen stationärer medizinischer und pflegerischer Versorgung.
 
 1)
 2)
 
 2
 
-Aufgaben des Kantons
-
-Stellt die ambulante und stationäre Gesundheitsversorgung einschliesslich der Rettungsdienste sicher, soweit nicht die Gemeinden zuständig sind;
-sorgt für die Gesundheitsförderung und Prävention;
-fördert die Zusammenarbeit zwischen öffentlichen und privaten Einrichtungen im Kanton und in der Region und koordiniert die Tätigkeiten
-auf dem Gebiet des Gesundheitswesens;
-regelt die Rechte der Patientinnen und Patienten;
-beaufsichtigt die Gesundheitsfachpersonen;
-legt die Rechte und Pflichten der Gesundheitsfachpersonen fest;
-beaufsichtigt die Institutionen des Gesundheitswesens;
-legt die Aufgaben des Spitalverbunds fest;
-leistet im Bereich der spitalexternen Kranken- und Gesundheitspflege
-maximal einen Drittel an die anerkannten ungedeckten Kosten, fördert
-die Aus-, Fort- und Weiterbildung und unterstützt kantonale Dachorganisationen. Das Nähere regelt die Verordnung;
-überwacht das Heilmittelwesen;
-nimmt die gesundheitspolizeilichen Aufgaben wahr;
-
 Vgl. Art. 48 KV
 Art. 48 Abs. 4 KV
 
 Ausserrhodische Gesetzessammlung
 
+i)
+
+j)
+k)
 l)
 
 811.1
 
+leistet im Bereich der spitalexternen Kranken- und Gesundheitspflege
+maximal einen Drittel an die anerkannten ungedeckten Kosten, fördert
+die Aus-, Fort- und Weiterbildung und unterstützt kantonale Dachorganisationen. Das Nähere regelt die Verordnung;
+überwacht das Heilmittelwesen;
+nimmt die gesundheitspolizeilichen Aufgaben wahr;
 koordiniert und beaufsichtigt den schulärztlichen und schulzahnärztlichen Dienst.
 
 2
@@ -166,6 +173,12 @@ Sie können die Aufgaben selber lösen, sich zusammenschliessen, gemeinsame Orga
 Die Gemeinden regeln die Finanzierung der Alters- und Pflegeheime, der
 spitalexternen Kranken- und Gesundheitspflege und des Bestattungswesens.
 
+3
+
+811.1
+
+Ausserrhodische Gesetzessammlung
+
 III. Gesundheitsbehörden
 Art. 6
 1
@@ -177,15 +190,19 @@ Kantonsrat
 Der Kantonsrat:
 
 a)
-b)
-c)
+b) *
+c) *
+d) *
+e) *
 
 genehmigt den Gesundheitsbericht;
-bestimmt den Globalkredit des Spitalverbundes;
-nimmt Kenntnis vom Geschäftsplan des Spitalverbundes.
-3
-
-811.1
+…
+…
+nimmt Kenntnis von der Spitalplanung und der Pflegeheimplanung;
+bewilligt im Voranschlag oder durch besondere Beschlüsse, unter Vorbehalt der Finanzkompetenzen der Stimmberechtigten, Kredite für die
+Leistungen, den Betrieb oder die Investitionen der Spitäler und ähnlicher Institutionen des Gesundheitswesens, die Spital- und Pflegeleistungen erbringen;
+f) * nimmt im Rechenschaftsbericht Kenntnis von den Berichten der Spitäler und ähnlicher Institutionen des Gesundheitswesens, soweit sie vereinbarte Leistungen erbringen;
+g) * hat die Oberaufsicht über die Gesundheitsversorgung, die Gesundheitsförderung und die Prävention.
 Art. 7
 1
 
@@ -195,31 +212,38 @@ Der Regierungsrat:
 
 a)
 b)
-c)
-
-d)
-
-e)
-f)
-g)
-h)
 
 Übt die Aufsicht über das Gesundheitswesen aus;
 erlässt im Rahmen seiner verfassungsmässigen Zuständigkeiten Verordnungen und schliesst Vereinbarungen ab;1)
-befindet über die Gesundheitsplanung und den Gesundheitsbericht sowie die Spital- und Pflegebettenplanung gemäss Bundesgesetz über
-die Krankenversicherung2);
-erteilt Leistungsaufträge an Spitäler und Kliniken sowie andere Institutionen des Gesundheitswesens, soweit dazu nicht das Departement
-Gesundheit zuständig ist, und regelt deren Finanzierung;
-wählt den Gesundheitsrat, die Ethikkommission und die Heimkommission;
-wählt die Direktorin oder den Direktor und die übrigen Mitglieder der
-Geschäftsleitung des Spitalverbundes;
+c) * befindet über die Gesundheitsplanung und den Gesundheitsbericht;
+cbis) * bestimmt über die Spital- und die Pflegeheimplanung sowie über die
+Spitalliste und die Pflegeheimliste;
+d) * erteilt Leistungsaufträge an Spitäler und ähnliche Institutionen des Gesundheitswesens und regelt deren Finanzierung;
+e) * wählt den Gesundheitsrat sowie die Ethikkommission;
+f) * …
+g)
 bezeichnet Amtsärztinnen oder Amtsärzte;
+
+1)
+
+4
+
+Vgl. Art. 87 Abs. 3 und 2 KV
+
+Ausserrhodische Gesetzessammlung
+
+h)
+
+i) *
+
 kann im Rahmen der Aufgaben des Kantons Organisations- und Qualitätsvorschriften erlassen oder entsprechende Verbandsrichtlinien verbindlich erklären.
+legt nach Massgabe des Bundesgesetzes über die Krankenversicherung1) den für die Kantonseinwohnerinnen und -einwohner geltenden
+kantonalen Anteil zur Abgeltung der stationären Leistungen fest.
 
 Art. 8
 1
 
-Ausserrhodische Gesetzessammlung
+811.1
 
 Departement Gesundheit
 
@@ -230,40 +254,54 @@ Das Departement Gesundheit vollzieht das Gesetz.
 Auf dem Gebiet des Gesundheitswesens erfüllt es alle Aufgaben, die nicht
 ausdrücklich einem anderen Organ zugewiesen sind, insbesondere:
 a)
+
+den Vollzug der internationalen Vereinbarungen, des Bundesrechts,
+der interkantonalen Vereinbarungen;
 b)
+die Erstellung der Gesundheitsplanung zuhanden von Regierungsrat
+und Kantonsrat;
 c)
-d)
+die Koordination sämtlicher Tätigkeiten auf dem Gebiet des Gesundheitswesens;
+d) * die Aufsicht über die Spitäler und ähnliche Institutionen;
 e)
+die Aufsicht und Beratung im Bereich der Alters- und Pflegeheime und
+der spitalexternen Kranken- und Gesundheitspflege;
+ebis) * die Aufsicht über die Gesundheitsfachpersonen und die übrigen Institutionen des Gesundheitswesens;
+f)
+die Bezeichnung der Praxen und Spitäler, die zu Schwangerschaftsabbrüchen im Sinn des Schweizerischen Strafgesetzbuches2) berechtigt
+sind.
+3
+
+Im Bereich der stationären Versorgung durch Spitäler und ähnliche Institutionen des Gesundheitswesens obliegt dem Departement zudem: *
+a) * die Spital- und Pflegeheimplanung sowie die Spital- und Pflegeheimliste nach dem Bundesgesetz über die Krankenversicherung zuhanden
+des Regierungsrates zu erstellen;
+b) * Leistungsaufträge an Spitäler und ähnliche Institutionen des Gesundheitswesens zu erteilen, soweit der Regierungsrat das Departement
+damit beauftragt;
 
 1)
 2)
 
-4
+KVG (SR 832.10)
+Art. 119 StGB (SR 311.0)
 
-Den Vollzug der internationalen Vereinbarungen, des Bundesrechts,
-der interkantonalen Vereinbarungen;
-die Erstellung der Gesundheitsplanung zuhanden von Regierungsrat
-und Kantonsrat;
-die Koordination sämtlicher Tätigkeiten auf dem Gebiet des Gesundheitswesens;
-die Aufsicht über den Spitalverbund;
-die Aufsicht und Beratung im Bereich der Alters- und Pflegeheime und
-der spitalexternen Kranken- und Gesundheitspflege;
-
-Vgl. Art. 87 Abs. 3 und 2 KV
-Art. 39 KVG (SR 832.10)
-
-Ausserrhodische Gesetzessammlung
-
-f)
+5
 
 811.1
 
-die Bezeichnung der Praxen und Spitäler, die zu Schwangerschaftsabbrüchen im Sinn des Schweizerischen Strafgesetzbuches3) berechtigt
-sind.
+Ausserrhodische Gesetzessammlung
 
-3
+c) *
 
-Mittels Leistungsvereinbarungen kann das Departement Gesundheit Vollzugsaufgaben an öffentliche oder private Leistungserbringerinnen und -erbringer übertragen. Näheres dazu regelt die Verordnung.
+regelmässig zu überprüfen, wie die Spitäler und ähnlichen Institutionen
+des Gesundheitswesens die vereinbarten Leistungen erbringen, und
+darüber dem Regierungsrat Bericht zu erstatten;
+d) * die Sicherheit und Wirksamkeit der stationären medizinischen Versorgung und Pflege zu überprüfen;
+e) * die Einhaltung der Regeln über das Controlling bei den Leistungserbringern zu überwachen;
+f) * die Festlegung des für ausserkantonale Behandlungen nach Art. 41
+Abs. 1bis des Bundesgesetzes über die Krankenversicherung1) geltenden Referenztarifs.
+4
+
+Mittels Leistungsvereinbarungen kann das Departement Gesundheit Vollzugsaufgaben an öffentliche oder private Leistungserbringer übertragen. Näheres dazu regelt die Verordnung. *
 Art. 9
 
 Gesundheitsrat
@@ -294,6 +332,15 @@ Die Ethikkommission behandelt die Geschäfte, die ihr durch dieses Gesetz
 und die gestützt darauf erlassenen Verordnungen zugewiesen werden. Die
 Ethikkommission kann ethische Fragen des Gesundheitsbereichs auch aus
 eigener Initiative aufgreifen und gegenüber dem Regierungsrat Stellung nehmen. Der Zusammenschluss mit anderen Ethikkommissionen ist möglich.
+
+1)
+
+6
+
+KVG (SR 832.10)
+
+Ausserrhodische Gesetzessammlung
+
 2
 
 Insbesondere
@@ -302,22 +349,14 @@ a)
 
 b)
 c)
+3
 
-3)
+811.1
 
 berät sie Patientinnen und Patienten, deren Angehörige sowie Gesundheitsfachpersonen, namentlich im Zusammenhang mit lebensverlängernden Massnahmen und Zwangsmassnahmen,
 nimmt sie Stellung, wenn Zweifel über die Tragweite einer Patientenverfügung bestehen,
 wird sie tätig, wo das Bundesrecht eine kantonale Ethikkommission
 vorsieht.
-
-Art. 119 StGB (SR 311.0)
-
-5
-
-811.1
-3
-
-Ausserrhodische Gesetzessammlung
 
 Sie besteht aus höchstens sieben Mitgliedern.
 
@@ -328,17 +367,9 @@ Die Bevölkerung, Gesundheitsfachpersonen sowie Vertretungen der Institutionen d
 
 Die Ethikkommission kann weitere Fachleute beiziehen.
 
-Art. 11
+Art. 11 *
 
-Heimkommission
-
-1
-
-Die Heimkommission berät das Departement Gesundheit in Belangen des
-Heimwesens.
-2
-
-Sie besteht aus höchstens sieben Mitgliedern. Den Vorsitz führt die Departementsvorsteherin oder der Departementsvorsteher.
+…
 
 IV. Gesundheitsplanung und Gesundheitsbericht
 Art. 12
@@ -365,7 +396,17 @@ von Krankheiten und Unfällen;
 koordiniert die Tätigkeiten der verschiedenen Bereiche des Gesundheitswesens;
 evaluiert Qualität und Wirksamkeit der erbrachten Leistungen hinsichtlich der Gesundheitsbedürfnisse und der Ziele der Gesundheitspolitik.
 
+3
+
+Der Regierungsrat koordiniert die Spital- und Pflegeheimplanung nach Art.
+52b mit der Gesundheitsplanung und dem Gesundheitsbericht. *
+
+7
+
+811.1
 Art. 13
+
+Ausserrhodische Gesetzessammlung
 
 Statistik und Mitwirkung
 
@@ -377,14 +418,9 @@ die zur Erstellung und Evaluation der Gesundheitsplanung erforderlich sind.
 
 Die Gesundheitsfachpersonen und die Institutionen des Gesundheitswesens sind verpflichtet, bei der Erhebung der Daten und der weiteren Angaben gemäss Abs. 1 mitzuwirken.
 
-6
-
-Ausserrhodische Gesetzessammlung
-
 V. Gesundheitsförderung und Prävention
 Art. 14
 
-811.1
 (5.)
 
 Ziele und allgemeine Massnahmen
@@ -407,8 +443,6 @@ Sie bemühen sich um die Gestaltung gesundheitsfördernder Lebensbedingungen.
 Art. 15
 1
 
-Besondere Massnahmen
-
 Der Kanton:
 
 a)
@@ -417,12 +451,20 @@ b)
 c)
 d)
 
+8
+
+Besondere Massnahmen
+
 Fördert die sexuelle Selbstbestimmung und Selbstverantwortung namentlich von Jugendlichen und jungen Erwachsenen und unterstützt
 Massnahmen der Familienplanung;
 unterstützt Projekte und Massnahmen zur Förderung der psychischen
 Gesundheit und zur Vorbeugung gegen psychische Erkrankungen;
 unterstützt alters- und geschlechtsspezifische Massnahmen der Gesundheitsförderung und Prävention;
 trifft Massnahmen zur Prävention respektive Verhütung von übertragbaren Krankheiten im Allgemeinen.
+
+Ausserrhodische Gesetzessammlung
+
+811.1
 
 2
 
@@ -435,12 +477,6 @@ Bekämpfung des Suchtmittelmissbrauchs
 
 Der Kanton unterstützt Projekte öffentlicher und privater Organisationen
 zur Vorbeugung gegen Alkohol- und Tabakmissbrauch sowie anderer Formen der Suchtmittelabhängigkeit. Er betreibt eine oder mehrere Beratungsstellen.
-7
-
-811.1
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Auf öffentlichem Grund und in dessen Sichtbereich, in öffentlichen Gebäuden und auf Sportstätten ist Werbung für alkoholische Getränke, für Tabakerzeugnisse und für Raucherwaren mit Tabakersatzstoffen sowie für andere gesundheitsschädliche Substanzen verboten. Ausnahmen regelt der
@@ -476,6 +512,13 @@ Gesundheitsunterricht
 
 Die Trägerinnen und Träger der öffentlichen und privaten Schulen bis und
 mit Sekundarstufe II sorgen dafür, dass die Lernenden zu einer zweckmässigen Pflege der Gesundheit angeleitet werden.
+
+9
+
+811.1
+
+Ausserrhodische Gesetzessammlung
+
 Art. 19
 
 Schulärztlicher und schulzahnärztlicher Dienst
@@ -492,14 +535,9 @@ Der schulärztliche und der schulzahnärztliche Dienst beraten Eltern, Behörden
 Einzelheiten sowie die Kostentragung regelt der Regierungsrat auf dem
 Verordnungsweg.
 
-8
-
-Ausserrhodische Gesetzessammlung
-
 VI. Rechte der Patientinnen und Patienten
 Art. 20
 
-811.1
 (6.)
 
 Geltungsbereich
@@ -531,9 +569,16 @@ Unheilbar Kranke und Sterbende haben Anspruch auf angemessene Pflege und auf Lin
 
 Sterbenden soll eine würdevolle Sterbebegleitung zukommen und ein würdevolles Abschiednehmen ermöglicht werden. Spitäler und Heime sorgen
 dafür, dass Sterbende von ihren Angehörigen begleitet werden können.
+
+10
+
+Ausserrhodische Gesetzessammlung
+
 Art. 23
 
-Information
+811.1
+
+Information und Datenschutz *
 
 1
 
@@ -541,13 +586,6 @@ Patientinnen und Patienten haben Anspruch darauf, in einer geeigneten,
 verständlichen und der Situation angepassten Weise über ihren Gesundheitszustand informiert zu werden. Die Information umfasst den Befund, die
 Art, den Zweck, die Modalitäten, die Risiken der in Frage kommenden diagnostischen oder therapeutischen Massnahmen und der Unterlassung einer
 derartigen Massnahme sowie die Übernahme der Kosten durch die Versicherung.
-
-9
-
-811.1
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Sie haben das Recht, das sie betreffende Dossier einzusehen und Erklärungen dazu zu verlangen. Vorbehalten bleiben Daten, die Dritte betreffen
@@ -561,6 +599,10 @@ Das Einsichtsrecht steht auch Personen zu, die die Patientinnen und Patienten ge
 
 Musste in einer Notfallsituation eine genügende Information unterbleiben,
 wird sie so bald als möglich nachgeholt.
+5
+
+Im Übrigen gilt für die Bearbeitung von Daten von Patientinnen und Patienten durch öffentliche Institutionen des Gesundheitswesens das Datenschutzgesetz1). Für die Datenbearbeitung durch private Institutionen des Gesundheitswesens und private Gesundheitsfachpersonen gilt das Bundesgesetz
+über den Datenschutz2). *
 Art. 24
 
 Einwilligung
@@ -575,6 +617,19 @@ mündig oder nicht – zugestimmt hat.
 
 Ist mit der Massnahme kein Eingriff in den Körper verbunden, genügt eine
 stillschweigende Zustimmung; Eingriffe sind nur zulässig, wenn die betroffene Person ausdrücklich zugestimmt hat.
+
+1)
+2)
+
+bGS 146.1
+DGS (SR 235.1)
+
+11
+
+811.1
+
+Ausserrhodische Gesetzessammlung
+
 3
 
 Vor grösseren oder mit erheblichen Risiken verbundenen Eingriffen holt die
@@ -584,24 +639,61 @@ vermerken ist.
 
 Verweigert die berechtigte Person ihre Zustimmung zu einer vorgeschlagenen Massnahme, hat sie dies auf Verlangen schriftlich zu bestätigen.
 Art. 25
-1
 
 b) Urteilsunfähige Personen
 
-Bei einer urteilsunfähigen Person dürfen medizinische und pflegerische
-Massnahmen nur mit Zustimmung der Person getroffen werden, die sie gesetzlich vertritt.
+1
 
-10
+Bei einer urteilsunfähigen Person dürfen medizinische und pflegerische
+Massnahmen nur mit Zustimmung des gesetzlichen Vertreters getroffen werden, sofern nicht in einer Patientenverfügung eine vertretungsberechtigte
+Person bezeichnet ist. *
+2
+
+Die folgenden Personen sind der Reihe nach berechtigt, für eine urteilsunfähige erwachsene Person, die keine Vertretung gemäss Abs. 1 hat, die Zustimmung zu erteilen: *
+a) * wer als Ehegatte, eingetragene Partnerin oder eingetragener Partner
+einen gemeinsamen Haushalt mit der urteilsunfähigen Person führt
+oder ihr regelmässig und persönlich Beistand leistet;
+b) * die Person, die mit der urteilsunfähigen Person einen gemeinsamen
+Haushalt führt und ihr regelmässig und persönlich Beistand leistet;
+c) * die Nachkommen, wenn sie der urteilsunfähigen Person regelmässig
+und persönlich Beistand leisten;
+d) * die Eltern, wenn sie der urteilsunfähigen Person regelmässig und persönlich Beistand leisten;
+e) * die Geschwister, wenn sie der urteilsunfähigen Person regelmässig
+und persönlich Beistand leisten.
+3
+
+Sind mehrere Personen vertretungsberechtigt, so dürfen die gutgläubige
+Ärztin oder der gutgläubige Arzt voraussetzen, dass jede im Einverständnis
+mit den anderen handelt. *
+4
+
+Fehlen in einer Patientenverfügung Weisungen, so entscheidet die vertretungsberechtigte Person nach dem mutmasslichen Willen und den Interessen der urteilsunfähigen Person. *
+5
+
+In dringenden Fällen ergreift die Ärztin oder der Arzt medizinische Massnahmen nach dem mutmasslichen Willen und den Interessen der urteilsunfähigen Person. *
+
+12
 
 Ausserrhodische Gesetzessammlung
 
 811.1
 
-2
+6
 
-Ist eine urteilsunfähige Person ohne gesetzliche Vertretung oder kann diese nicht erreicht werden, entscheidet die zuständige Gesundheitsfachperson
-nach pflichtgemässem Ermessen. Sie holt, wenn möglich, die Meinung der
-Angehörigen ein und berücksichtigt den mutmasslichen Willen und die objektiven Interessen der Patientin oder des Patienten. In Zweifelsfällen konsultiert die Gesundheitsfachperson die Ethikkommission.
+Der Arzt oder die Ärztin erstattet der Vormundschaftsbehörde Meldung,
+wenn: *
+a)
+b)
+c)
+d)
+
+keine vertretungsberechtigte Person vorhanden ist oder das Vertretungsrecht ausüben will;
+unklar ist, wer vertretungsberechtigt ist;
+die vertretungsberechtigten Personen unterschiedliche Auffassungen
+haben;
+die Interessen der urteilsunfähigen Person gefährdet oder nicht mehr
+gewahrt sind.
+
 Art. 26
 
 Ausdehnung von Eingriffen
@@ -617,36 +709,39 @@ a) Grundsätze
 
 1
 
-Jede urteilsfähige Person kann im Voraus bestimmen, welche medizinischen oder pflegerischen Massnahmen sie zu erhalten wünscht oder ablehnt, falls sie nicht mehr in der Lage sein sollte, ihren Willen auszudrücken.
-Dazu gehört auch der Verzicht auf lebensverlängernde Massnahmen und
-der Wunsch nach Sterbehilfe.
+Jede urteilsfähige Person kann im Voraus in einer Patientenverfügung bestimmen, welchen medizinischen Massnahmen sie im Fall ihrer Urteilsunfähigkeit zustimmt oder nicht zustimmt. *
 2
 
-Sie kann auch im Voraus bestimmen, welche handlungsfähige Person unter diesen Umständen an ihrer Stelle zu entscheiden hat. Dieser Person sind
-alle diesbezüglichen Informationen zu erteilen.
+Sie kann auch eine natürliche Person bezeichnen, die im Fall ihrer Urteilsunfähigkeit mit der behandelnden Ärztin oder dem behandelnden Arzt die
+Massnahmen besprechen und in ihrem Namen entscheiden soll. Sie kann
+dieser Person Weisungen erteilen. *
 3
 
-Patientenverfügungen können von der Verfasserin oder vom Verfasser jederzeit geändert oder aufgehoben werden.
+Die Patientenverfügung ist schriftlich zu errichten, zu datieren und zu unterzeichnen. *
+4
+
+Die Patientenverfügung kann jederzeit geändert oder aufgehoben werden. *
+
+13
+
+811.1
 Art. 28
+
+Ausserrhodische Gesetzessammlung
 
 b) Wirkungen
 
 1
 
-Patientenverfügungen sind für die Gesundheitsfachpersonen und Institutionen verbindlich, wenn sich die Patientin oder der Patient in einer darin vorgesehenen Situation befindet.
+Die Ärztin oder der Arzt handelt gemäss der Patientenverfügung. Diese
+bleibt unberücksichtigt, wenn sie gegen gesetzliche Vorschriften verstösst
+oder wenn begründete Zweifel bestehen, dass die Patientenverfügung auf
+freiem Willen beruht oder noch dem mutmasslichen Willen der Patientin oder
+des Patienten entspricht. Die Ärztin oder der Arzt kann im Zweifel die Ethikkommission anhören. *
 2
 
-Bestehen konkrete Anhaltspunkte dafür, dass die Patientenverfügung dem
-gegenwärtigen Willen der Patientin oder des Patienten nicht mehr entspricht,
-ist die Gesundheitsfachperson an die Verfügung nicht gebunden. Im Zweifel
-konsultiert sie die Ethikkommission.
-
-11
-
-811.1
+Im Patientendossier ist festzuhalten, aus welchen Gründen der Patientenverfügung nicht entsprochen wird. *
 Art. 29
-
-Ausserrhodische Gesetzessammlung
 
 Zwangsmassnahmen
 a) Grundsatz und zulässige Massnahmen
@@ -682,36 +777,43 @@ und sofern
 a)
 b)
 
+14
+
 andere, die persönliche Freiheit weniger beeinträchtigende Massnahmen versagt haben oder nicht existieren und
 das Verhalten der Person ihre eigene Sicherheit oder Gesundheit oder
 diejenige anderer Personen erheblich gefährdet oder die Pflege erheblich stört.
 
+Ausserrhodische Gesetzessammlung
+
 Art. 30
+
+811.1
 
 b) Patientenschutz
 
 1
 
-Zwangsmassnahmen sind zu befristen, schriftlich zu dokumentieren und
-unverzüglich aufzuheben, wenn ihr Grund weggefallen ist.
+Unter Vorbehalt von Notfällen ist die betroffene Person im Voraus über die
+Gründe von Zwangsmassnahmen zu informieren. Die Zwangsmassnahmen
+sind zu befristen, schriftlich zu dokumentieren und unverzüglich aufzuheben,
+wenn ihr Grund weggefallen ist. *
+1bis
+
+Die betroffene Person, nächste Angehörige, gegebenenfalls die gesetzliche Vertreterin oder der gesetzliche Vertreter und andere nahestehende
+Personen sowie die Ethikkommission können eine schriftliche Begründung
+der Zwangsmassnahme und eine Rechtsmittelbelehrung verlangen. *
 2
 
-Während der Dauer einer Zwangsmassnahme ist die Patientin oder der
-Patient sorgfältig zu überwachen.
+Während der Dauer einer Zwangsmassnahme ist die betroffene Person
+sorgfältig zu überwachen. *
 3
 
-Die Anordnung von Zwangsmassnahmen ist der Ethikkommission bekanntzugeben.
+Die Anordnung von Zwangsmassnahmen nach Art. 29 Abs. 2 ist der Ethikkommission bekannt zu geben. *
 4
 
-Die betroffene Person, ihr nahestehende Personen, das Betreuungs- und
-Pflegepersonal sowie Medizinalpersonen können die Ethikkommission ersuchen, eine Zwangsmassnahme zu überprüfen.
-
-12
-
-Ausserrhodische Gesetzessammlung
-
-811.1
-
+Die betroffene Person, nächste Angehörige, gegebenenfalls die gesetzliche Vertreterin oder der gesetzliche Vertreter und andere nahestehende
+Personen, das Betreuungs- und Pflegepersonal sowie Medizinalpersonen
+können die Ethikkommission ersuchen, eine Zwangsmassnahme zu überprüfen. *
 5
 
 Erhebt die Ethikkommission Einspruch, ist die Zwangsmassnahme abzusetzen.
@@ -733,41 +835,39 @@ Im Interesse der öffentlichen Gesundheit kann das Departement Gesundheit auch g
 4
 
 Die Bestimmungen der Schweizerischen Strafprozessordnung1) bleiben
-vorbehalten. *
+vorbehalten.
+
+1)
+
+Strafprozessordnung (StPO; SR 312.0)
+
+15
+
+811.1
 Art. 32
+
+Ausserrhodische Gesetzessammlung
 
 Entnahme von Organen, Geweben oder Zellen
 
 1
 
-Die Entnahme von Organen, Geweben und Zellen zu Transplantationszwecken richtet sich nach dem eidgenössischen Transplantationsgesetz2).
+Die Entnahme von Organen, Geweben und Zellen zu Transplantationszwecken richtet sich nach dem eidgenössischen Transplantationsgesetz1).
 2
 
 Bei urteilsunfähigen oder unmündigen Personen ist vor der Entnahme die
-Zustimmung der Ethikkommission einzuholen3).
+Zustimmung der Ethikkommission einzuholen2).
 Art. 33
 
 Forschung
 
 1
 
-Forschungsvorhaben an Menschen bedürfen einer vorgängigen Bewilligung der Ethikkommission. Im Übrigen gelten die Richtlinien der Schweizerischen Akademie der medizinischen Wissenschaften und des eidgenössischen Heilmittelgesetzes.4)
+Forschungsvorhaben an Menschen bedürfen einer vorgängigen Bewilligung der Ethikkommission. *
+2
 
-1)
-
-Strafprozessordnung (StPO; SR 312.0)
-SR 810.21
-3)
-Art. 13 Abs. 2 lit. i Transplantationsgesetz (SR 810.21)
-4)
-Art. 53 ff. HMG (SR 812.21)
-2)
-
-13
-
-811.1
-
-Ausserrhodische Gesetzessammlung
+Die Ethikkommission stellt bei ihrer Entscheidung insbesondere auf das
+geltende Völker- und Bundesrecht zur Forschung am Menschen sowie ergänzend auf die anerkannten Standesregeln der jeweiligen Forschungsdisziplin ab. *
 
 VII. Gesundheitsfachpersonen
 Art. 34
@@ -790,7 +890,20 @@ Der Regierungsrat legt auf dem Verordnungsweg fest, welche Berufe unter
 dieses Gesetz fallen und unter welchen Bedingungen sie ausgeübt werden
 dürfen. Er umschreibt insbesondere die für die Berufsausübung erforderlichen Fähigkeitsausweise und Ausbildungsgänge. Er kann Regelungen
 schweizerischer oder kantonaler Behörden und Fachorganisationen allgemeinverbindlich erklären.
+
+1)
+2)
+
+16
+
+SR 810.21
+Art. 13 Abs. 2 lit. i Transplantationsgesetz (SR 810.21)
+
+Ausserrhodische Gesetzessammlung
+
 Art. 35
+
+811.1
 
 Berufsausübungsbewilligungen
 a) Grundsätze
@@ -807,7 +920,6 @@ c)
 d)
 e)
 f)
-2
 
 Krankheiten, Verletzungen und andere krankhafte Störungen der körperlichen und psychischen Gesundheit feststellen und behandeln sowie Untersuchungen an Patientinnen und Patienten vornehmen;
 Krankheiten und Verletzungen von Tieren behandeln;
@@ -816,15 +928,11 @@ Geburtshilfe ausüben;
 Verrichtungen zur Veränderung der Empfängnis- und Zeugungsfähigkeit vornehmen;
 im Bereich der kantonalen Zuständigkeit Arzneimittel herstellen, weiterverarbeiten, abgeben oder anwenden.
 
+2
+
 Wer unselbständig, d.h. unter der Verantwortung und direkten Aufsicht einer zur Berufsausübung berechtigten Gesundheitsfachperson tätig ist, bedarf keiner Bewilligung, darf den Beruf aber nur ausüben, wenn alle übrigen
 Erfordernisse des Gesetzes erfüllt sind. Die verantwortliche Person hat eine
 Meldepflicht an das Departement Gesundheit.
-14
-
-Ausserrhodische Gesetzessammlung
-
-811.1
-
 3
 
 Eine Gesundheitsfachperson darf nur solche Tätigkeiten ausüben, für die
@@ -853,7 +961,12 @@ eine ausreichende Berufshaftpflichtversicherung abgeschlossen hat.
 
 Personen, denen in einem anderen Kanton aus gesundheitspolizeilichen
 Gründen die Bewilligung verweigert oder entzogen wurde, darf keine Berufsausübungsbewilligung erteilt werden.
+17
+
+811.1
 Art. 37
+
+Ausserrhodische Gesetzessammlung
 
 c) Bedingungen und Auflagen; Erlöschen
 
@@ -871,27 +984,18 @@ ein, hat sie dies dem Departement Gesundheit zu melden.
 Art. 38
 1
 
-d) Entzug
-
 Die Bewilligung ist ganz oder teilweise zu entziehen:
 
 a)
 b)
 c)
-
-Wenn die Voraussetzungen nicht mehr vorhanden sind oder nachträglich Verweigerungsgründe bekannt werden;
-wegen schwerwiegender oder trotz Verwarnung wiederholter Verletzung der Berufspflichten;
-wegen missbräuchlicher Ausnutzung der beruflichen Stellung;
-
-15
-
-811.1
 d)
 
 e)
 
-Ausserrhodische Gesetzessammlung
-
+Wenn die Voraussetzungen nicht mehr vorhanden sind oder nachträglich Verweigerungsgründe bekannt werden;
+wegen schwerwiegender oder trotz Verwarnung wiederholter Verletzung der Berufspflichten;
+wegen missbräuchlicher Ausnutzung der beruflichen Stellung;
 wegen wiederholter missbräuchlicher Rechnungsstellung gegenüber
 Patientinnen und Patienten oder deren Kostenträgerinnen und Kostenträgern;
 bei Verhängung einer Verwaltungsstrafe wegen schwerwiegender oder
@@ -899,18 +1003,26 @@ wiederholter Verletzung der Berufspflichten oder wegen des Berufes
 unwürdigen Verhaltens sowie wegen vorsätzlich begangener strafbarer Handlungen oder schwerwiegender oder trotz Verwarnung wiederholter Verstösse gegen die Gesundheitsgesetzgebung sowie bei Gesundheitsfachpersonen, welche Tiere behandeln, auch gegen die Tierschutz- und Tierseuchengesetzgebung.
 
 Art. 39
+1
+
+d) Entzug
 
 Stellvertretung und Assistenztätigkeit
-
-1
 
 Das Departement Gesundheit regelt die Voraussetzungen, unter denen
 Stellvertretungen, Assistenztätigkeit und die Weiterführung einer Praxis im
 Fall der Verhinderung oder des Todes einer Gesundheitsfachperson zulässig sind.
 
+18
+
+Ausserrhodische Gesetzessammlung
+
 VIII. Rechte und Pflichten der Gesundheitsfachpersonen
 Art. 40
 1
+
+811.1
+(8.)
 
 Sorgfaltspflicht
 
@@ -930,21 +1042,13 @@ mit anderen Gesundheitsfachpersonen zusammenzuarbeiten, wenn es
 die Interessen einer Patientin oder eines Patienten erfordern.
 
 Art. 41
-1
-
-(8.)
 
 Schweigepflicht
 
+1
+
 Gesundheitsfachpersonen und ihren Mitarbeitenden ist es untersagt, Informationen weiterzugeben, von denen sie in Ausübung ihres Berufes Kenntnis
 erlangt haben.
-
-16
-
-Ausserrhodische Gesetzessammlung
-
-811.1
-
 2
 
 Die Gesundheitsfachperson kann durch die Patientin oder den Patienten
@@ -965,7 +1069,17 @@ Zahnärztinnen und Zahnärzte ist Sache der Berufsverbände. Die Gesundheitsfach
 2
 
 Der Regierungsrat kann Organisationsvorgaben machen. Ist die Gesundheitsversorgung der Bevölkerung oder der Tierbestände durch die Organisation nicht gewährleistet, trifft er die erforderlichen Massnahmen.
+
+1)
+
+StGB (SR 311.0)
+
+19
+
+811.1
 Art. 43
+
+Ausserrhodische Gesetzessammlung
 
 Beistandspflicht
 
@@ -991,16 +1105,6 @@ oder ihr Urheber identifizierbar bleiben.
 
 Die Dossiers sind, sofern das Bundesrecht keine anderen Vorschriften enthält, so lange aufzubewahren, als es die Interessen der betroffenen Person
 und ihrer Angehörigen erfordern, mindestens aber zehn Jahre.
-1)
-
-StGB (SR311.0)
-
-17
-
-811.1
-
-Ausserrhodische Gesetzessammlung
-
 4
 
 Wer seine Tätigkeit als Gesundheitsfachperson vorübergehend oder endgültig einstellt, teilt dies den Patientinnen und Patienten mit. Auf Verlangen
@@ -1021,7 +1125,14 @@ auf grobe Missachtung der Tierschutzgesetzgebung dem Veterinärdienst bekannt zu
 Die Gesundheitsfachpersonen sind auch ohne Entbindung von der Schweigepflicht berechtigt, den zuständigen Behörden Beobachtungen zu melden,
 die auf ein Verbrechen oder Vergehen gegen Leib und Leben, die öffentliche
 Gesundheit oder die sexuelle Integrität schliessen lassen.
+
+20
+
+Ausserrhodische Gesetzessammlung
+
 Art. 46
+
+811.1
 
 Werbung
 
@@ -1045,14 +1156,9 @@ Die Überprüfung von Honoraren ist grundsätzlich Sache der Berufsverbände.
 Gewährleisten diese keine wirksame und neutrale Überprüfung, setzt der
 Regierungsrat auf dem Verordnungsweg eine aus mindestens drei Mitgliedern bestehende Honorarprüfungskommission ein und regelt das Verfahren.
 
-18
-
-Ausserrhodische Gesetzessammlung
-
 IX. Die Institutionen des Gesundheitswesens
 Art. 48
 
-811.1
 (9.)
 
 Begriffliches
@@ -1080,7 +1186,12 @@ medizinische Laboratorien;
 Einrichtungen zur Bekämpfung der Suchtmittelabhängigkeit;
 Einrichtungen für Gesundheitsförderung, Prävention und Rehabilitation.
 
+21
+
+811.1
 Art. 49
+
+Ausserrhodische Gesetzessammlung
 
 Bewilligung
 
@@ -1107,17 +1218,6 @@ wurde, ist dem Departement Gesundheit unverzüglich zu melden.
 
 Bezüglich Werbung unterliegen die Institutionen des Gesundheitswesens
 den nämlichen Bestimmungen wie die Berufe des Gesundheitswesens.1)
-
-1)
-
-Vgl. Art. 46 Abs. 2
-
-19
-
-811.1
-
-Ausserrhodische Gesetzessammlung
-
 5
 
 Mit der Bewilligung kann die Auflage verbunden werden, dass sich die Institution im Rahmen ihrer Möglichkeiten an beruflichen Aus-, Fort- und Weiterbildungen beteiligt.
@@ -1128,8 +1228,6 @@ Der Regierungsrat kann in der Verordnung Einzelheiten regeln.
 Art. 50
 1
 
-Einschränkung und Entzug der Bewilligung
-
 Die Bewilligung ist einzuschränken oder zu entziehen:
 
 a)
@@ -1139,6 +1237,12 @@ c)
 d)
 e)
 
+1)
+
+22
+
+Einschränkung und Entzug der Bewilligung
+
 wenn nicht mehr alle Voraussetzungen für die Erteilung erfüllt sind;
 bei schwerwiegenden oder trotz Verwarnung wiederholten Verstössen
 der verantwortlichen Personen gegen die Berufspflichten;
@@ -1147,76 +1251,330 @@ Patientinnen und Patienten oder deren Kostenträgerinnen und Kostenträgern;
 bei schwerwiegenden Mängeln in der Organisation oder der angebotenen Leistungen;
 bei Missachtung von Auflagen oder Bedingungen, die im Zusammenhang mit der Bewilligung verfügt wurden.
 
+Vgl. Art. 46 Abs. 2
+
+Ausserrhodische Gesetzessammlung
+
 Art. 51
 
-Aufnahmepflicht
+811.1
+
+Aufnahmepflichten *
 
 1
 
 Die Institutionen des Gesundheitswesens sind verpflichtet, Personen aufzunehmen, die notfallmässig einer Behandlung bedürfen.
-
-X. Öffentliche Spitäler
-Art. 52
-
-(10.)
-
-Spitalverbund
-
-1
-
-Der Kanton führt unter der Bezeichnung «Spitalverbund Appenzell Ausserrhoden» (Spitalverbund) in Herisau und Heiden je ein somatisches Spital und
-in Herisau ein psychiatrisches Zentrum.
 2
 
-Der Spitalverbund:
-
+Spitäler und ähnliche Einrichtungen stationärer medizinischer und pflegerischer Versorgung sind im Rahmen des Leistungsauftrags und ihrer Kapazitäten verpflichtet: *
 a)
 b)
 
-20
+Patientinnen und Patienten mit Wohnsitz im Kanton ambulant oder stationär zu versorgen oder aufzunehmen;
+Patientinnen und Patienten von ausserhalb des Kantons ambulant
+oder stationär zu versorgen oder aufzunehmen, soweit eine interkantonale oder internationale Vereinbarung dies vorsieht.
 
-gewährleistet die stationäre Gesundheitsversorgung und die gemeinwirtschaftlichen Leistungen gemäss Leistungsauftrag;
-stellt mit den Spitälern Herisau und Heiden die Untersuchung und Behandlung von akut Kranken und Verletzten sicher;
+X. Versorgung durch Spitäler und Pflegeheime *
+Art. 52 *
+
+(10.)
+
+…
+
+Art. 52a * Grundsätze
+a) Spitalleistungen
+1
+
+Ein Spital, eine Klinik, ein Geburtshaus oder ein Pflegeheim erbringt folgende Leistungen:
+a)
+b)
+c)
+
+stationäre und ambulante Leistungen, die durch die obligatorische
+Krankenversicherung und andere Sozialversicherungen gedeckt sind;
+stationäre und ambulante Zusatzleistungen;
+weitere Leistungen, die durch Gesetz, interkantonaler oder internationaler Vereinbarung oder Leistungsauftrag übertragen werden, wie insbesondere gemeinwirtschaftliche Leistungen sowie Leistungen in der
+Aus- und Weiterbildung von in Spitälern, Kliniken, Geburtshäusern und
+Pflegeheimen tätigen Berufsleuten.
+
+Art. 52b * b) Spitalplanung und Pflegeheimplanung
+1
+
+Der Kanton erstellt nach dem Bundesgesetz über die Krankenversicherung
+eine mittel- und langfristige, jährlich fortgeschriebene Planung der stationären medizinischen und pflegerischen Versorgung der Einwohnerinnen und
+Einwohner. Er koordiniert nach dem Bundesgesetz über die Krankenversicherung die Planung mit den anderen Kantonen.
+23
+
+811.1
 
 Ausserrhodische Gesetzessammlung
+
+2
+
+Die Planung umfasst insbesondere die Bereiche Untersuchung, Behandlung und Pflege von Kranken einschliesslich medizinische Prävention und
+Rehabilitation.
+3
+
+Als Planungsgrundlage dienen insbesondere der aktuelle Stand der Versorgung, der absehbare Bedarf, die voraussichtlichen Angebote und die Entwicklungsziele.
+4
+
+Für die Planung werden die Leistungsanbieter evaluiert, wobei namentlich
+die Standards und die Qualität der medizinischen Versorgung, die Wirtschaftlichkeit und Zweckmässigkeit des Angebots, der Zugänglichkeit der
+Leistungen für die Bevölkerung sowie die langfristige Sicherung der Leistungen berücksichtigt werden.
+5
+
+In Bereichen, wo Bedarf oder Kapazitäten innerhalb des Kantons gering
+oder nicht vorhanden sind, kann auf spezifische kantonale Planungsaussagen verzichtet und auf ausserkantonale Angebote und die Koordination mit
+diesen verwiesen werden.
+Art. 52c * c) Spitalliste und Pflegeheimliste
+1
+
+Der Regierungsrat legt auf der Grundlage der Spitalplanung nach dem
+Bundesgesetz über die Krankenversicherung periodisch die Spitalliste fest.
+Diese umfasst die Spitäler, Kliniken und Geburtshäuser, die einen Leistungsauftrag für die stationäre medizinische Versorgung erhalten.
+2
+
+Er legt entsprechend die Liste der Pflegeheime fest, die einen Leistungsauftrag für die Pflege und medizinische Betreuung sowie der Rehabilitation
+von Langzeitpatientinnen und -patienten erhalten.
+3
+
+Er fordert periodisch die Spitäler und ähnlichen Einrichtungen stationärer
+Gesundheitsversorgung im Kanton öffentlich auf, ihre Leistungsangebote
+und entsprechenden Kostenberechnungen dem Departement Gesundheit innert Frist einzureichen.
+4
+
+Der Regierungsrat kann bei Bedarf für bestimmte Leistungen ausserkantonale Spitäler und ähnliche Institutionen des Gesundheitswesens zum Angebot einladen.
+5
+
+24
+
+Die Spital- und die Pflegeheimliste wird veröffentlicht.
+
+Ausserrhodische Gesetzessammlung
+
+811.1
+
+Art. 52d * d) Voraussetzungen für die Aufnahme in die Spital- und die
+Pflegeheimliste
+1
+
+In die Spitalliste aufgenommen werden Leistungserbringer im Kanton, die
+
+a)
+b)
+c)
+
+d)
+e)
+
+f)
+
+nach der Evaluation der beanspruchten Leistungen einen entsprechenden Leistungsauftrag bekommen (Art. 52e);
+die Aufnahmepflichten nach Art. 51 erfüllen;
+für bestimmte medizinische Behandlungen und Pflegeleistungen eine
+Mindestfallzahl vorweisen oder Qualitätskriterien der Behandlungen erfüllen, soweit solche Mindestfallzahlen oder Qualitätskriterien einheitlich vereinbart werden oder allgemein anerkannt sind;
+ihre Leistungsaufträge wirtschaftlich und wirksam erfüllen sowie über
+eine medizinisch und technisch zeitgemässe Infrastruktur verfügen;
+für die vereinbarten Leistungen über eine ausreichende Zahl von entsprechend qualifizierten Mitarbeiterinnen und Mitarbeitern verfügen
+und deren Arbeitsbedingungen allgemeingültigen Gesamtarbeitsverträgen oder beim Fehlen solcher Verträge den orts- und berufsüblichen
+Bedingungen entsprechen;
+eine im Verhältnis zur Betriebsgrösse und zum kantonalen Bedarf angemessene Zahl an Ausbildungsplätzen oder Weiterbildungsmöglichkeiten auf verschiedenen Bildungsstufen in für Spitäler und Pflegeheimen wichtigen Berufen nach Massgabe des Berufsbildungsrechts anbieten.
+
+2
+
+Der Regierungsrat kann die Aufnahme in die Spitalliste mit besonderen
+Auflagen verbinden, namentlich indem er:
+a)
+
+b)
 
 c)
 d)
 
 e)
 
-f)
+von einem Leistungserbringer ein bestimmtes, integrales Leistungsspektrum zur Sicherstellung der Grundversorgung einer Region fordert;
+von einem Leistungserbringer zur Sicherstellung der akutstationären
+Versorgung ausnahmsweise auch eine besondere Leistung verlangt,
+die nicht angeboten wurde;
+die Sicherstellung des ärztlichen Dienstes im Haus während 24 Stunden fordert;
+einen Leistungserbringer verpflichtet, mit einem oder mehreren anderen Leistungserbringern im Kanton oder ausserhalb des Kantons Leistungen in Kooperation zu erbringen;
+einen Leistungserbringer verpflichtet, einen Seelsorgedienst anzubieten;
+
+25
 
 811.1
+f)
+g)
 
-kann in den Spitälern Herisau und Heiden eine Abteilung für Geburtshilfe führen;
-stellt im Psychiatrischen Zentrum Appenzell Ausserrhoden die Behandlung, Pflege, Betreuung und Rehabilitation von psychisch Kranken, psychisch und geistig Behinderten sowie psychiatrischen Alterspatientinnen und -patienten sicher;
-kann zur Ergänzung des Angebotes der frei praktizierenden Ärztinnen
-und Ärzte und zur Erfüllung des Leistungs- und Ausbildungsauftrages
-ambulante Dienste führen;
-kann nach Massgabe des Leistungsauftrages über die Grundversorgung hinausgehende Leistungen anbieten.
+Ausserrhodische Gesetzessammlung
+
+einen Leistungserbringer verpflichtet, einen Sozialdienst für die Beratung der Patientinnen und Patienten anzubieten;
+einen Leistungserbringer verpflichten, die Rechte der Patientinnen und
+Patienten sowie den Datenschutz sicherzustellen.
 
 3
 
-Der Spitalverbund ist zur Aufnahme von Patientinnen und Patienten, die einer unaufschiebbaren Behandlung, Betreuung oder Pflege bedürfen, verpflichtet. Über die Unaufschiebbarkeit entscheidet die ärztliche Leitung.
+Der Regierungsrat bestimmt die Voraussetzungen und allfälligen Auflagen
+für die Aufnahme in die Pflegeheimliste im Einzelnen.
 4
 
-Der Regierungsrat:
+Er kann bei Bedarf ausserkantonale Leistungserbringer in die Spital- oder
+die Pflegeheimliste aufnehmen.
+Art. 52e * e) Leistungsauftrag
+1
+
+Der Leistungsauftrag umfasst insbesondere folgende Regelungen: Er
 
 a)
 b)
+
 c)
 d)
 
-legt den Leistungsauftrag und die Finanzierung fest;
-genehmigt die Tarife;
-regelt die Grundsätze der betrieblichen Organisation;
-regelt die privatärztliche Tätigkeit und die Benützung der Spitaleinrichtungen.
+e)
+f)
+g)
 
+umschreibt den Zweck und die Ziele des Auftrages sowie dessen
+rechtliche Grundlagen;
+bestimmt die einzelnen Leistungen der Vertragsparteien und deren
+Verantwortlichkeiten, einschliesslich der Modalitäten des Entgelts der
+medizinischen und pflegerischen Leistungen sowie besondere Bedingungen und Auflagen für diese Leistungen;
+legt die Zusammenarbeit zwischen den Vertragsparteien sowie von
+diesen mit Dritten fest;
+bestimmt die massgeblichen Indikatoren für das Reporting und Controlling sowie die Anforderungen an die Qualitätssicherung seitens der
+Leistungserbringer; dabei wirkt der Kanton auf einheitliche Kriterien
+hin;
+regelt die Vertragsdauer, die möglichen Vertragsänderungen und die
+Vertragsauflösung;
+bestimmt die Folgen einer Schlecht- oder Nichterfüllung;
+bestimmt den Gerichtsstand, das anwendbare Recht und die Wege der
+Streitschlichtung und -entscheidung.
+
+2
+
+Der Regierungsrat kann mit ausserkantonalen Leistungserbringern Vereinbarungen abschliessen und ihnen darin Leistungsaufträge erteilen.
+Art. 52f *
+1
+
+f) Verpflichtung
+
+Der Regierungsrat kann, soweit dies zur Sicherstellung der Gesundheitsversorgung nötig ist, Institutionen des Gesundheitswesens im Kanton verpflichten, bestimmte Leistungen zu erbringen.
+
+26
+
+Ausserrhodische Gesetzessammlung
+
+811.1
+
+Art. 52g * g) Einschränkung oder Entzug eines Leistungsauftrages
+1
+
+Der Regierungsrat kann in begründeten Fällen nach vorausgehender Mahnung an den Leistungserbringer einen laufenden Leistungsauftrag
+einschränken oder mit sofortiger Wirkung aufheben.
+Art. 52h * Weitere Anforderungen
+a) Offenlegungspflicht
+1
+
+Die verantwortlichen kantonalen Organe und, soweit nötig, die Versicherer
+haben Einsicht in die Daten, insbesondere medizinische Leistungsdaten,
+Qualitätsdaten, Daten des Rechnungswesens und der Kostenrechnung, die
+für die Erteilung eines Leistungsauftrags und die Kontrolle der Auftragserfüllung relevant sind.
+2
+
+Die Leistungserbringer der Spitalliste und der Pflegeheimliste des Kantons
+sind verpflichtet, zeitgerecht und vollständig die Daten der medizinischen
+Statistik und der Krankenhausstatistik bzw. der Statistik der sozialmedizinischen Institutionen dem Bundesamt für Statistik und dem Departement Gesundheit zu liefern.
+3
+
+Der Kanton und die Versicherer wahren die Geschäftsgeheimnisse der
+Leistungserbringer sowie den Persönlichkeitsschutz der Patientinnen und
+Patienten.
+Art. 52i *
+
+b) Berichterstattung und Evaluation
+
+1
+
+Die Leistungserbringer der Spitalliste und der Pflegeheimliste erstellen bezüglich der vereinbarten Leistungen jedes Jahr einen Bericht über die Geschäftstätigkeit zuhanden des Regierungsrates.
+2
+
+Die Spitäler und anderen Einrichtungen mit Leistungsauftrag liefern periodisch Daten an das Departement Gesundheit zur Evaluation des Leistungsauftrages.
+3
+
+Rechtsstreitigkeiten mit Patientinnen und Patienten sowie Haftungsklagen
+von diesen oder Dritten sind dem Departement Gesundheit mitzuteilen.
+4
+
+Die Informationen der Leistungserbringer werden soweit möglich anonymisiert übermittelt. Besonders schützenswerte Personendaten dürfen nur soweit nötig bearbeitet und nicht Dritten bekannt gegeben werden.
 5
 
-Der Kanton fördert im Rahmen seiner Möglichkeiten die berufliche Aus-,
-Weiter- und Fortbildung.
+Das Departement Gesundheit evaluiert periodisch die erbrachten Leistungen und erstattet dem Regierungsrat darüber Bericht.
+
+27
+
+811.1
+Art. 52j *
+
+Ausserrhodische Gesetzessammlung
+
+Finanzielles
+a) Finanzierung
+
+1
+
+Für die Finanzierung von Leistungen der Spitäler und Pflegeheime, welche
+auf der kantonalen Spital- und Pflegeheimliste stehen, gelten die Bestimmungen des Bundesgesetzes über die Krankenversicherung1) sowie weiterer
+Sozialversicherungsgesetze des Bundes.
+2
+
+Vorbehalten bleiben besondere Vereinbarungen zwischen dem Kanton und
+den Leistungserbringern, soweit sie das Bundesrecht vorsieht oder zulässt.
+3
+
+Der Kanton kann gemeinwirtschaftliche Leistungen finanzieren. Der Regierungsrat bestimmt in den Leistungsaufträgen die Aufgaben der Leistungserbringer und deren Entschädigung. Die Entschädigung für gemeinwirtschaftliche Leistungen in Form von universitärer Lehre und Forschung wird in interkantonalen Vereinbarungen geregelt.
+4
+
+Der Kanton kann zur Sicherstellung einer ausreichenden Versorgung der
+Wohnbevölkerung den Leistungserbringern Beiträge an Investitionen und
+ausserordentliche Betriebsbeiträge gewähren.
+Art. 52k * b) Ausweis der Investitions- und Kapitalkosten
+1
+
+Die Leistungserbringer der kantonalen Spitalliste weisen für die stationären
+Leistungen die vereinnahmten Beiträge zur Abgeltung der Investitions- und
+Kapitalkosten und deren Abschreibungen in der Ertragsrechnung und der Bilanz separat aus und legen darüber Rechenschaft ab.
+Art. 52l *
+
+c) Beiträge an ungedeckte Kosten
+
+1
+
+Decken die Tarife die Kosten einer wirtschaftlichen Leistungserbringung
+nicht und können die ungedeckten Kosten nicht durch Gewinne aus Zusatzleistungen gedeckt werden, kann der Kanton Listenspitälern Beiträge an die
+ungedeckten Kosten gewähren für:
+a)
+b)
+c)
+
+1)
+
+28
+
+versorgungspolitisch sinnvolle ambulante Pflichtleistungen der obligatorischen Krankenversicherung in der Pädiatrie und der Psychiatrie;
+versorgungspolitisch sinnvolle ambulante oder stationäre Pflichtleistungen der Unfall-, Invaliden- und Militärversicherung;
+Leistungen innovativer Versorgungsmodelle der Pädiatrie und Psychiatrie;
+
+KVG (SR 832.10)
+
+Ausserrhodische Gesetzessammlung
+
+d)
+
+811.1
+
+Nichtpflichtleistungen im Rahmen neuer Untersuchungs- und Behandlungsmethoden.
 
 XI. Heilmittel
 Art. 53
@@ -1236,20 +1594,10 @@ Bewilligungen
 1
 
 Der Regierungsrat regelt die Voraussetzungen und das Verfahren für die
-Erteilung der Betriebsbewilligungen (Art. 30 und Art. 34 Abs. 4 HMG).
-1)
-
-HMG (SR 812.21)
-
-21
-
-811.1
-
-Ausserrhodische Gesetzessammlung
-
+Erteilung der Betriebsbewilligungen (Art. 30 und Art. 34 Abs. 4 HMG2)).
 2
 
-Das Departement Gesundheit erteilt die im Heilmittelgesetz vorgesehenen
+Das Departement Gesundheit erteilt die im Heilmittelgesetz3) vorgesehenen
 kantonalen Bewilligungen, insbesondere für:
 a)
 b)
@@ -1263,29 +1611,43 @@ f)
 g)
 
 Die Herstellung von Arzneimitteln im Sinn von Art. 5 Abs. 2 lit. a HMG;
-die Anwendung von verschreibungspflichtigen Arzneimitteln durch entsprechend ausgebildete Fachpersonen (Art. 24 Abs. 3 i.V.m. Art. 25
-Abs. 1 lit. c HMG);
-die Abgabe aller nicht verschreibungspflichtigen Arzneimittel durch eidgenössisch diplomierte Drogistinnen und Drogisten (Art. 25 Abs. 4
-HMG);
+die Anwendung von verschreibungspflichtigen Arzneimitteln durch entsprechend ausgebildete Fachpersonen (Art. 24 Abs. 3 i.V.m.
+Art. 25 Abs. 1 lit. c HMG);
+die Abgabe aller nicht verschreibungspflichtigen Arzneimittel durch eidgenössisch diplomierte Drogistinnen und Drogisten
+(Art. 25 Abs. 4 HMG);
 die Abgabe bestimmter Arzneimittelgruppen wie ganzheitsmedizinischer Arzneimittel durch Personen, die über eine kantonal anerkannte
 Ausbildung verfügen (Art. 25 Abs. 5 HMG);
 den Versandhandel (Art. 27 Abs. 4 HMG);
 den Detailhandel (Art. 30 HMG);
-Betriebe, welche Blut oder Blutprodukte nur lagern (Art. 34 Abs. 4
-HMG).
+Betriebe, welche Blut oder Blutprodukte nur lagern
+(Art. 34 Abs. 4 HMG).
 
 3
 
 Das Departement Gesundheit ist für die Durchführung der periodischen
 Betriebskontrollen zuständig.
+
+1)
+2)
+3)
+
+HMG (SR 812.21)
+SR 812.21)
+HMG (SR 812.21)
+
+29
+
+811.1
 Art. 55
+
+Ausserrhodische Gesetzessammlung
 
 Marktüberwachung und Inspektion
 
 1
 
 Die Überwachung des Marktes und die Durchführung von Inspektionen im
-Sinn von Art. 58 und Art. 60 HMG sind Sache des Departements Gesundheit.
+Sinn von Art. 58 und Art. 60 HMG1) sind Sache des Departements Gesundheit.
 2
 
 Dieses erstattet die Meldungen gemäss Art. 58 Abs. 5 HMG und trifft die in
@@ -1297,24 +1659,15 @@ Gebühren
 1
 
 Für Bewilligungen, Kontrollen, Verfügungen und Dienstleistungen werden
-Gebühren nach Massgabe des Gesetzes über die Gebühren in Verwaltungssachen1) erhoben.
+Gebühren nach Massgabe des Gesetzes über die Gebühren in Verwaltungssachen2) erhoben.
 Art. 57
-1
 
 Verwaltungsmassnahmen
 
-Das Departement Gesundheit trifft die zum Vollzug erforderlichen Verwaltungsmassnahmen nach Art. 66 Abs. 3 HMG.
-1)
+1
 
-22
-
-bGS 233.2)
-
-Ausserrhodische Gesetzessammlung
-
+Das Departement Gesundheit trifft die zum Vollzug erforderlichen Verwaltungsmassnahmen nach Art. 66 Abs. 3 HMG3).
 Art. 58
-
-811.1
 
 Selbstdispensation
 
@@ -1337,15 +1690,34 @@ Der Regierungsrat erlässt die erforderlichen Vorschriften zum Vollzug der
 gesundheitspolizeilichen Bestimmungen des Bundes, insbesondere in folgenden Bereichen:
 a)
 b)
+1)
+
+Übertragbare Krankheiten;4)
+Betäubungsmittel;5)
+
+SR 812.21
+bGS 233.2)
+3)
+SR 812.21
+4)
+Vgl. Epidemiengesetz (EpG; SR 818.101)
+5)
+Vgl. Betäubungsmittelgesetz (BetmG; SR 812.121)
+2)
+
+30
+
+Ausserrhodische Gesetzessammlung
+
 c)
 d)
 e)
 
-Übertragbare Krankheiten;1)
-Betäubungsmittel;2)
-Lebensmittel und Gebrauchsgegenstände;3)
-Tierseuchen;4)
-Heilmittel5).
+811.1
+
+Lebensmittel und Gebrauchsgegenstände;1)
+Tierseuchen;2)
+Heilmittel3).
 
 Art. 60
 
@@ -1353,47 +1725,22 @@ Katastrophen und andere besondere Vorkommnisse
 
 1
 
-Bei Katastrophen und anderen besonderen Vorkommnissen trifft der Regierungsrat alle Massnahmen, die zur Sicherstellung der medizinischen Versorgung der Bevölkerung erforderlich sind.6)
+Bei Katastrophen und anderen besonderen Vorkommnissen trifft der Regierungsrat alle Massnahmen, die zur Sicherstellung der medizinischen Versorgung der Bevölkerung erforderlich sind.4)
 2
 
-Das Bevölkerungsschutzgesetz7) und das Zivilschutzgesetz8) finden sinngemäss Anwendung.
+Das Bevölkerungsschutzgesetz5) und das Zivilschutzgesetz6) finden sinngemäss Anwendung.
 3
 
 Der Regierungsrat kann insbesondere:
 
 a)
-
-Die Angehörigen aller Berufe und alle Institutionen des Gesundheitswesens zum Einsatz verpflichten;
-
-1)
-
-Vgl. Epidemiengesetz (EpG; SR 818.101)
-Vgl. Betäubungsmittelgesetz (BetmG; SR 812.121)
-3)
-Vgl. Lebensmittelgesetz (LMG; SR 817.0)
-4)
-Vgl. Tierseuchengesetz (TSG; SR 916.40)
-5)
-Vgl. Heilmittelgesetz (HMG; SR 812.21)
-6)
-Art. 90 KV
-7)
-bGS 511.1
-8)
-bGS 511.2
-2)
-
-23
-
-811.1
 b)
 c)
 
-Ausserrhodische Gesetzessammlung
-
+Die Angehörigen aller Berufe und alle Institutionen des Gesundheitswesens zum Einsatz verpflichten;
 die freie Wahl der Gesundheitsfachpersonen und der Institutionen des
 Gesundheitswesens aufheben;
-Impfungen obligatorisch erklären.1)
+Impfungen obligatorisch erklären.7)
 
 XIII. Rettungswesen
 
@@ -1404,6 +1751,28 @@ Art. 61
 
 Zur Sicherstellung des Rettungswesens und des Transportes von Kranken
 und Verwundeten erteilt der Regierungsrat den Spitälern oder anderen geeigneten Institutionen oder Organisationen des Gesundheitswesens Leistungsaufträge.
+
+1)
+
+Vgl. Lebensmittelgesetz (LMG; SR 817.0)
+Vgl. Tierseuchengesetz (TSG; SR 916.40)
+3)
+Vgl. Heilmittelgesetz (HMG; SR 812.21)
+4)
+Art. 90 KV
+5)
+bGS 511.1
+6)
+bGS 511.2
+7)
+Art. 23 Epidemiengesetz (EpG; SR 818.101)
+2)
+
+31
+
+811.1
+
+Ausserrhodische Gesetzessammlung
 
 XIV. Bestattungswesen
 Art. 62
@@ -1435,19 +1804,8 @@ hiezu die Bewilligung erteilt.
 
 Hatte die oder der Verstorbene keinen festen Wohnsitz oder kommt niemand für die Kosten des Rücktransportes in die Wohnsitzgemeinde auf, findet die Bestattung in jener Gemeinde statt, in welcher der Tod eingetreten
 oder der Leichnam gefunden worden ist.
-
-1)
-
-24
-
-Art. 23 Epidemiengesetz (EpG; SR 818.101)
-
-Ausserrhodische Gesetzessammlung
-
 Art. 64
 1
-
-811.1
 
 Kosten
 
@@ -1460,17 +1818,23 @@ darum ersucht haben, oder den Erbberechtigten Rechnung gestellt werden.
 
 XV. Verwaltungsmassnahmen
 Art. 65
+1
 
 (15.)
 
 Ausübung der Aufsicht
 
-1
-
 Das Departement Gesundheit kann jederzeit Inspektionen und Kontrollen
 durchführen oder durchführen lassen. Ihren Organen ist der unbeschränkte
 Zutritt zu Praxis- und Geschäftsräumen zu gewähren. Das Amtsgeheimnis
 und die Bestimmungen des Datenschutzes sind dabei zu beachten.
+
+32
+
+Ausserrhodische Gesetzessammlung
+
+811.1
+
 2
 
 Das Departement Gesundheit kann im Bereich des Gesundheitswesens
@@ -1484,6 +1848,44 @@ Strafbestimmung
 Wer vorsätzlich oder fahrlässig dieses Gesetz oder die gestützt darauf erlassenen Verordnungen und Verfügungen übertritt oder bei deren Übertretung mitwirkt, wird, soweit nicht besondere Strafbestimmungen anwendbar
 sind, mit Busse bis 20 000 Franken bestraft.
 
+XVa. Rechtspflege *
+
+(15a.)
+
+Art. 66a * Rechtsschutz von Patientinnen und Patienten
+1
+
+Patientinnen und Patienten, ihnen nahestehende Personen oder nächste
+Angehörige sowie gegebenenfalls die gesetzliche Vertretung können wegen
+der Verletzung der Patientenrechte eine beschwerdefähige Verfügung verlangen. Sie haben sich dazu an die Leitung der Institutionen des Gesundheitswesens zu wenden. Ist die Verletzung durch eine Gesundheitsfachperson ausserhalb einer Institution des Gesundheitswesens zu verantworten, ist
+das Departement Gesundheit anzurufen.
+2
+
+Die Leitung der Institution oder die Aufsichtsbehörde versucht eine gütliche
+Einigung. Kann innert 30 Tagen keine gütliche Einigung erreicht werden, erlässt sie eine schriftliche, begründete Verfügung mit einer Rechtsmittelbelehrung.
+Art. 66b * Rechtsschutz der Gesundheitsfachpersonen, der Institutionen
+des Gesundheitswesens oder Dritter
+1
+
+Entscheide der Gesundheitsbehörden gegenüber Gesundheitsfachpersonen, Institutionen des Gesundheitswesens oder betroffenen Dritten unterliegen dem Rekurs an das Departement, oder, wenn dieses entscheidet, an
+den Regierungsrat.
+
+33
+
+811.1
+
+Ausserrhodische Gesetzessammlung
+
+2
+
+Streitigkeiten aus Leistungsaufträgen sind mittels verwaltungsgerichtlicher
+Klage nach Art. 57 des Gesetzes über die Verwaltungsrechtspflege 1) vor
+Obergericht zu bringen.
+3
+
+Bewilligungen der Ethikkommission nach Art. 33 unterliegen dem Rekurs
+an das Departement Gesundheit.
+
 XVI. Schluss- und Übergangsbestimmungen
 Art. 67
 
@@ -1495,13 +1897,6 @@ Besitzstand
 
 Wer nach bisherigem Recht befugt war, im Kanton Appenzell Ausserrhoden einen Beruf oder eine Institution des Gesundheitswesens zu betreiben,
 ist berechtigt, diese Tätigkeit weiter auszuüben. Dies gilt auch für Zusatzund Sonderbewilligungen, soweit sie dem neuen Recht nicht widersprechen.
-
-25
-
-811.1
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Wer von dieser Befugnis Gebrauch machen will, hat dies innert einer Frist
@@ -1535,54 +1930,43 @@ Art. 69
 Mit Inkrafttreten dieses Gesetzes werden aufgehoben:
 
 a)
+1)
+2)
+
+34
+
+Aufhebung bisherigen Rechts
+
+Gesetz vom 24. April 1965 über das Gesundheitswesen2);
+
+VRPG (bGS 143.1)
+bGS 811.1 (lf. Nr. 222)
+
+Ausserrhodische Gesetzessammlung
+
 b)
 c)
 d)
 e)
 f)
 g)
-
-1)
-
-Aufhebung bisherigen Rechts
-
-Gesetz vom 24. April 1965 über das Gesundheitswesen1);
-Verordnung vom 8. Dezember 1986 zum Gesundheitsgesetz2);
-Prüfungsreglement für kantonal approbierte Zahnärzte vom 8. Juni
-19933);
-Verordnung vom 9. September 1996 über die Heimaufsicht (Heimverordnung)4);
-Gesetz vom 12. März 2000 über die öffentliche Krankenpflege5);
-Verordnung vom 6. Dezember 1993 über die Rechtsstellung der Patienten und Patientinnen der kantonalen Spitäler6);
-Verordnung vom 14. Juni 2004 über die Unterstützung der spitalexternen Kranken- und Gesundheitspflege (Spitex-Verordnung)7);
-
-bGS 811.1 (lf. Nr. 222)
-bGS 811.11 (lf. Nr. 237)
-3)
-bGS 811.11.2 (lf. Nr. 449)
-4)
-bGS 811.113 (lf. Nr. 606)
-5)
-bGS 812.11 (lf. Nr. 727)
-6)
-bGS 812.112 (lf. Nr. 470)
-7)
-bGS 812.113 (lf. Nr. 471)
-2)
-
-26
-
-Ausserrhodische Gesetzessammlung
-
 h)
 i)
 j)
 
 811.1
 
-Verordnung vom 6. Dezember 1965 über den Verkehr mit Heilmitteln1);
+Verordnung vom 8. Dezember 1986 zum Gesundheitsgesetz1);
+Prüfungsreglement für kantonal approbierte Zahnärzte vom 8. Juni
+19932);
+Verordnung vom 9. September 1996 über die Heimaufsicht (Heimverordnung)3);
+Gesetz vom 12. März 2000 über die öffentliche Krankenpflege4);
+Verordnung vom 6. Dezember 1993 über die Rechtsstellung der Patienten und Patientinnen der kantonalen Spitäler5);
+Verordnung vom 14. Juni 2004 über die Unterstützung der spitalexternen Kranken- und Gesundheitspflege (Spitex-Verordnung)6);
+Verordnung vom 6. Dezember 1965 über den Verkehr mit Heilmitteln7);
 Art. 7 des Einführungsgesetzes vom 30. April 1989 zum Bundesgesetz
-über die Betäubungsmittel2);
-Art. 5 der Verordnung vom 19. Juni 1995 über das Bestattungswesen3).
+über die Betäubungsmittel8);
+Art. 5 der Verordnung vom 19. Juni 1995 über das Bestattungswesen9).
 
 Art. 70
 
@@ -1590,25 +1974,37 @@ Referendum und Inkrafttreten
 
 1
 
-Dieses Gesetz untersteht dem obligatorischen Referendum4).
+Dieses Gesetz untersteht dem obligatorischen Referendum10).
 
 2
 
-Der Regierungsrat bestimmt das Inkrafttreten5).
+Der Regierungsrat bestimmt das Inkrafttreten11).
 
 1)
 
-bGS 813.12 aGS III/434
-bGS 813.21
+bGS 811.11 (lf. Nr. 237)
+bGS 811.11.2 (lf. Nr. 449)
 3)
-bGS 816.31
+bGS 811.113 (lf. Nr. 606)
 4)
-Von den Stimmberechtigten am 25. November 2007 angenommen.
+bGS 812.11 (lf. Nr. 727)
 5)
+bGS 812.112 (lf. Nr. 470)
+6)
+bGS 812.113 (lf. Nr. 471)
+7)
+bGS 813.12 aGS III/434
+8)
+bGS 813.21
+9)
+bGS 816.31
+10)
+Von den Stimmberechtigten am 25. November 2007 angenommen.
+11)
 1. Januar 2008.
 2)
 
-27
+35
 
 811.1
 
@@ -1616,42 +2012,1523 @@ Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-13.09.2010
-
-28
+19.09.2011
 
 Inkrafttreten
-01.01.2011
+01.01.2012
 
 Element
-Art. 31 Abs. 4
+Art. 1 Abs. 2bis
+
+19.09.2011
+
+01.01.2012
+
+19.09.2011
+
+01.01.2012
+
+Art. 4 Abs. 1,
+eingefügt
+abis)
+Art. 4 Abs. 1, h) aufgehoben
+
+19.09.2011
+
+01.01.2012
+
+19.09.2011
+
+01.01.2012
+
+Art. 4 Abs. 1,
+eingefügt
+hbis)
+Art. 6 Abs. 1, b) aufgehoben
+
+19.09.2011
+
+01.01.2012
+
+Art. 6 Abs. 1, c) aufgehoben
+
+19.09.2011
+
+01.01.2012
+
+Art. 6 Abs. 1, d) eingefügt
+
+19.09.2011
+
+01.01.2012
+
+Art. 6 Abs. 1, e) eingefügt
+
+19.09.2011
+
+01.01.2012
+
+Art. 6 Abs. 1, f) eingefügt
+
+19.09.2011
+
+01.01.2012
+
+Art. 6 Abs. 1, g) eingefügt
+
+19.09.2011
+
+01.01.2012
+
+Art. 7 Abs. 1, c) geändert
+
+19.09.2011
+
+01.01.2012
+
+19.09.2011
+
+01.01.2012
+
+Art. 7 Abs. 1,
+eingefügt
+cbis)
+Art. 7 Abs. 1, d) geändert
+
+19.09.2011
+
+01.01.2012
+
+Art. 7 Abs. 1, e) geändert
+
+19.09.2011
+
+01.01.2012
+
+Art. 7 Abs. 1, f) aufgehoben
+
+19.09.2011
+
+01.01.2012
+
+Art. 7 Abs. 1, i)
+
+19.09.2011
+
+01.01.2012
+
+Art. 8 Abs. 2, d) geändert
+
+19.09.2011
+
+01.01.2012
+
+19.09.2011
+
+01.01.2012
+
+Art. 8 Abs. 2,
+ebis)
+Art. 8 Abs. 3
+
+19.09.2011
+
+01.01.2012
+
+Art. 8 Abs. 3, a) eingefügt
+
+19.09.2011
+
+01.01.2012
+
+Art. 8 Abs. 3, b) eingefügt
+
+36
 
 Änderung
+eingefügt
+
+eingefügt
+
+eingefügt
 geändert
 
-Fundstelle
-1173 / Abl.
-2010, S. 1124
+Lf. Nr. / Abl.
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1199 / 2011, S.
+1104
+1198 / 2011, S.
+1091
+1199 / 2011, S.
+1104
+1199 / 2011, S.
+1104
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1199 / 2011, S.
+1104
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
 
 Ausserrhodische Gesetzessammlung
 
+Beschluss
+19.09.2011
+
+Inkrafttreten
+01.01.2012
+
+Element
+Änderung
+Art. 8 Abs. 3, c) eingefügt
+
+19.09.2011
+
+01.01.2012
+
+Art. 8 Abs. 3, d) eingefügt
+
+19.09.2011
+
+01.01.2012
+
+Art. 8 Abs. 3, e) eingefügt
+
+19.09.2011
+
+01.01.2012
+
+Art. 8 Abs. 3, f) eingefügt
+
+19.09.2011
+
+01.01.2012
+
+Art. 8 Abs. 4
+
+eingefügt
+
+19.09.2011
+
+01.01.2012
+
+Art. 11
+
+aufgehoben
+
+19.09.2011
+
+01.01.2012
+
+Art. 12 Abs. 3
+
+eingefügt
+
+19.09.2011
+
+01.01.2012
+
+Art. 23
+
+Titel geändert
+
+19.09.2011
+
+01.01.2012
+
+Art. 23 Abs. 5
+
+eingefügt
+
+19.09.2011
+
+01.01.2012
+
+Art. 25 Abs. 1
+
+geändert
+
+19.09.2011
+
+01.01.2012
+
+Art. 25 Abs. 2
+
+geändert
+
+19.09.2011
+
+01.01.2012
+
+eingefügt
+
+19.09.2011
+
+01.01.2012
+
+19.09.2011
+
+01.01.2012
+
+19.09.2011
+
+01.01.2012
+
+19.09.2011
+
+01.01.2012
+
+19.09.2011
+
+01.01.2012
+
+Art. 25 Abs. 2,
+a)
+Art. 25 Abs. 2,
+b)
+Art. 25 Abs. 2,
+c)
+Art. 25 Abs. 2,
+d)
+Art. 25 Abs. 2,
+e)
+Art. 25 Abs. 3
+
+19.09.2011
+
+01.01.2012
+
+Art. 25 Abs. 4
+
+eingefügt
+
+19.09.2011
+
+01.01.2012
+
+Art. 25 Abs. 5
+
+eingefügt
+
+19.09.2011
+
+01.01.2012
+
+Art. 25 Abs. 6
+
+eingefügt
+
+19.09.2011
+
+01.01.2012
+
+Art. 27 Abs. 1
+
+geändert
+
+19.09.2011
+
+01.01.2012
+
+Art. 27 Abs. 2
+
+geändert
+
+19.09.2011
+
+01.01.2012
+
+Art. 27 Abs. 3
+
+geändert
+
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
 811.1
+Lf. Nr. / Abl.
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+
+37
+
+811.1
+
+Ausserrhodische Gesetzessammlung
+
+Beschluss
+19.09.2011
+
+Inkrafttreten
+01.01.2012
+
+Element
+Art. 27 Abs. 4
+
+Änderung
+eingefügt
+
+19.09.2011
+
+01.01.2012
+
+Art. 28 Abs. 1
+
+geändert
+
+19.09.2011
+
+01.01.2012
+
+Art. 28 Abs. 2
+
+geändert
+
+19.09.2011
+
+01.01.2012
+
+Art. 30 Abs. 1
+
+geändert
+
+19.09.2011
+
+01.01.2012
+
+Art. 30 Abs. 1bis eingefügt
+
+19.09.2011
+
+01.01.2012
+
+Art. 30 Abs. 2
+
+geändert
+
+19.09.2011
+
+01.01.2012
+
+Art. 30 Abs. 3
+
+geändert
+
+19.09.2011
+
+01.01.2012
+
+Art. 30 Abs. 4
+
+geändert
+
+19.09.2011
+
+01.01.2012
+
+Art. 33 Abs. 1
+
+geändert
+
+19.09.2011
+
+01.01.2012
+
+Art. 33 Abs. 2
+
+eingefügt
+
+19.09.2011
+
+01.01.2012
+
+Art. 51
+
+Titel geändert
+
+19.09.2011
+
+01.01.2012
+
+Art. 51 Abs. 2
+
+eingefügt
+
+19.09.2011
+
+01.01.2012
+
+Titel 10.
+
+geändert
+
+19.09.2011
+
+01.01.2012
+
+Art. 52
+
+aufgehoben
+
+19.09.2011
+
+01.01.2012
+
+Art. 52 Abs. 3
+
+aufgehoben
+
+19.09.2011
+
+01.01.2012
+
+Art. 52 Abs. 4
+
+aufgehoben
+
+19.09.2011
+
+01.01.2012
+
+Art. 52 Abs. 5
+
+aufgehoben
+
+19.09.2011
+
+01.01.2012
+
+Art. 52a
+
+eingefügt
+
+19.09.2011
+
+01.01.2012
+
+Art. 52b
+
+eingefügt
+
+19.09.2011
+
+01.01.2012
+
+Art. 52c
+
+eingefügt
+
+19.09.2011
+
+01.01.2012
+
+Art. 52d
+
+eingefügt
+
+19.09.2011
+
+01.01.2012
+
+Art. 52e
+
+eingefügt
+
+19.09.2011
+
+01.01.2012
+
+Art. 52f
+
+eingefügt
+
+38
+
+Lf. Nr. / Abl.
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1199 / 2011, S.
+1104
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+
+Ausserrhodische Gesetzessammlung
+
+Beschluss
+19.09.2011
+
+Inkrafttreten
+01.01.2012
+
+Element
+Art. 52g
+
+Änderung
+eingefügt
+
+19.09.2011
+
+01.01.2012
+
+Art. 52h
+
+eingefügt
+
+19.09.2011
+
+01.01.2012
+
+Art. 52i
+
+eingefügt
+
+19.09.2011
+
+01.01.2012
+
+Art. 52j
+
+eingefügt
+
+19.09.2011
+
+01.01.2012
+
+Art. 52k
+
+eingefügt
+
+19.09.2011
+
+01.01.2012
+
+Art. 52l
+
+eingefügt
+
+19.09.2011
+
+01.01.2012
+
+Titel 15a.
+
+eingefügt
+
+19.09.2011
+
+01.01.2012
+
+Art. 66a
+
+eingefügt
+
+19.09.2011
+
+01.01.2012
+
+Art. 66b
+
+eingefügt
+
+811.1
+Lf. Nr. / Abl.
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+
+39
+
+811.1
+
+Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Artikel
 Element
-Art. 31 Abs. 4
-
-Beschluss
-13.09.2010
+Art. 1 Abs. 2bis
 
 Inkrafttreten
-01.01.2011
+01.01.2012
 
 Änderung
+eingefügt
+
+Art. 4 Abs. 1,
+19.09.2011
+abis)
+Art. 4 Abs. 1, h) 19.09.2011
+
+01.01.2012
+
+eingefügt
+
+01.01.2012
+
+aufgehoben
+
+Art. 4 Abs. 1,
+19.09.2011
+hbis)
+Art. 6 Abs. 1, b) 19.09.2011
+
+01.01.2012
+
+eingefügt
+
+01.01.2012
+
+aufgehoben
+
+Art. 6 Abs. 1, c) 19.09.2011
+
+01.01.2012
+
+aufgehoben
+
+Art. 6 Abs. 1, d) 19.09.2011
+
+01.01.2012
+
+eingefügt
+
+Art. 6 Abs. 1, e) 19.09.2011
+
+01.01.2012
+
+eingefügt
+
+Art. 6 Abs. 1, f) 19.09.2011
+
+01.01.2012
+
+eingefügt
+
+Art. 6 Abs. 1, g) 19.09.2011
+
+01.01.2012
+
+eingefügt
+
+Art. 7 Abs. 1, c) 19.09.2011
+
+01.01.2012
+
 geändert
 
-Fundstelle
-1173 / Abl.
-2010, S. 1124
+Art. 7 Abs. 1,
+19.09.2011
+cbis)
+Art. 7 Abs. 1, d) 19.09.2011
 
-29
+01.01.2012
+
+eingefügt
+
+01.01.2012
+
+geändert
+
+Art. 7 Abs. 1, e) 19.09.2011
+
+01.01.2012
+
+geändert
+
+Art. 7 Abs. 1, f) 19.09.2011
+
+01.01.2012
+
+aufgehoben
+
+Art. 7 Abs. 1, i)
+
+19.09.2011
+
+01.01.2012
+
+eingefügt
+
+Art. 8 Abs. 2, d) 19.09.2011
+
+01.01.2012
+
+geändert
+
+Art. 8 Abs. 2,
+ebis)
+Art. 8 Abs. 3
+
+19.09.2011
+
+01.01.2012
+
+eingefügt
+
+19.09.2011
+
+01.01.2012
+
+geändert
+
+Art. 8 Abs. 3, a) 19.09.2011
+
+01.01.2012
+
+eingefügt
+
+Art. 8 Abs. 3, b) 19.09.2011
+
+01.01.2012
+
+eingefügt
+
+40
+
+Beschluss
+19.09.2011
+
+Lf. Nr. / Abl.
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1199 / 2011, S.
+1104
+1198 / 2011, S.
+1091
+1199 / 2011, S.
+1104
+1199 / 2011, S.
+1104
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1199 / 2011, S.
+1104
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+
+Ausserrhodische Gesetzessammlung
+
+Element
+Beschluss
+Art. 8 Abs. 3, c) 19.09.2011
+
+Inkrafttreten
+01.01.2012
+
+Änderung
+eingefügt
+
+Art. 8 Abs. 3, d) 19.09.2011
+
+01.01.2012
+
+eingefügt
+
+Art. 8 Abs. 3, e) 19.09.2011
+
+01.01.2012
+
+eingefügt
+
+Art. 8 Abs. 3, f) 19.09.2011
+
+01.01.2012
+
+eingefügt
+
+Art. 8 Abs. 4
+
+19.09.2011
+
+01.01.2012
+
+eingefügt
+
+Art. 11
+
+19.09.2011
+
+01.01.2012
+
+aufgehoben
+
+Art. 12 Abs. 3
+
+19.09.2011
+
+01.01.2012
+
+eingefügt
+
+Art. 23
+
+19.09.2011
+
+01.01.2012
+
+Titel geändert
+
+Art. 23 Abs. 5
+
+19.09.2011
+
+01.01.2012
+
+eingefügt
+
+Art. 25 Abs. 1
+
+19.09.2011
+
+01.01.2012
+
+geändert
+
+Art. 25 Abs. 2
+
+19.09.2011
+
+01.01.2012
+
+geändert
+
+Art. 25 Abs. 2,
+a)
+Art. 25 Abs. 2,
+b)
+Art. 25 Abs. 2,
+c)
+Art. 25 Abs. 2,
+d)
+Art. 25 Abs. 2,
+e)
+Art. 25 Abs. 3
+
+19.09.2011
+
+01.01.2012
+
+eingefügt
+
+19.09.2011
+
+01.01.2012
+
+eingefügt
+
+19.09.2011
+
+01.01.2012
+
+eingefügt
+
+19.09.2011
+
+01.01.2012
+
+eingefügt
+
+19.09.2011
+
+01.01.2012
+
+eingefügt
+
+19.09.2011
+
+01.01.2012
+
+eingefügt
+
+Art. 25 Abs. 4
+
+19.09.2011
+
+01.01.2012
+
+eingefügt
+
+Art. 25 Abs. 5
+
+19.09.2011
+
+01.01.2012
+
+eingefügt
+
+Art. 25 Abs. 6
+
+19.09.2011
+
+01.01.2012
+
+eingefügt
+
+Art. 27 Abs. 1
+
+19.09.2011
+
+01.01.2012
+
+geändert
+
+Art. 27 Abs. 2
+
+19.09.2011
+
+01.01.2012
+
+geändert
+
+Art. 27 Abs. 3
+
+19.09.2011
+
+01.01.2012
+
+geändert
+
+811.1
+Lf. Nr. / Abl.
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+
+41
+
+811.1
+
+Ausserrhodische Gesetzessammlung
+
+Element
+Art. 27 Abs. 4
+
+Beschluss
+19.09.2011
+
+Inkrafttreten
+01.01.2012
+
+Änderung
+eingefügt
+
+Art. 28 Abs. 1
+
+19.09.2011
+
+01.01.2012
+
+geändert
+
+Art. 28 Abs. 2
+
+19.09.2011
+
+01.01.2012
+
+geändert
+
+Art. 30 Abs. 1
+
+19.09.2011
+
+01.01.2012
+
+geändert
+
+Art. 30 Abs. 1bis 19.09.2011
+
+01.01.2012
+
+eingefügt
+
+Art. 30 Abs. 2
+
+19.09.2011
+
+01.01.2012
+
+geändert
+
+Art. 30 Abs. 3
+
+19.09.2011
+
+01.01.2012
+
+geändert
+
+Art. 30 Abs. 4
+
+19.09.2011
+
+01.01.2012
+
+geändert
+
+Art. 33 Abs. 1
+
+19.09.2011
+
+01.01.2012
+
+geändert
+
+Art. 33 Abs. 2
+
+19.09.2011
+
+01.01.2012
+
+eingefügt
+
+Art. 51
+
+19.09.2011
+
+01.01.2012
+
+Titel geändert
+
+Art. 51 Abs. 2
+
+19.09.2011
+
+01.01.2012
+
+eingefügt
+
+Titel 10.
+
+19.09.2011
+
+01.01.2012
+
+geändert
+
+Art. 52
+
+19.09.2011
+
+01.01.2012
+
+aufgehoben
+
+Art. 52 Abs. 3
+
+19.09.2011
+
+01.01.2012
+
+aufgehoben
+
+Art. 52 Abs. 4
+
+19.09.2011
+
+01.01.2012
+
+aufgehoben
+
+Art. 52 Abs. 5
+
+19.09.2011
+
+01.01.2012
+
+aufgehoben
+
+Art. 52a
+
+19.09.2011
+
+01.01.2012
+
+eingefügt
+
+Art. 52b
+
+19.09.2011
+
+01.01.2012
+
+eingefügt
+
+Art. 52c
+
+19.09.2011
+
+01.01.2012
+
+eingefügt
+
+Art. 52d
+
+19.09.2011
+
+01.01.2012
+
+eingefügt
+
+Art. 52e
+
+19.09.2011
+
+01.01.2012
+
+eingefügt
+
+Art. 52f
+
+19.09.2011
+
+01.01.2012
+
+eingefügt
+
+42
+
+Lf. Nr. / Abl.
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1199 / 2011, S.
+1104
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+
+Ausserrhodische Gesetzessammlung
+
+Element
+Art. 52g
+
+Beschluss
+19.09.2011
+
+Inkrafttreten
+01.01.2012
+
+Änderung
+eingefügt
+
+Art. 52h
+
+19.09.2011
+
+01.01.2012
+
+eingefügt
+
+Art. 52i
+
+19.09.2011
+
+01.01.2012
+
+eingefügt
+
+Art. 52j
+
+19.09.2011
+
+01.01.2012
+
+eingefügt
+
+Art. 52k
+
+19.09.2011
+
+01.01.2012
+
+eingefügt
+
+Art. 52l
+
+19.09.2011
+
+01.01.2012
+
+eingefügt
+
+Titel 15a.
+
+19.09.2011
+
+01.01.2012
+
+eingefügt
+
+Art. 66a
+
+19.09.2011
+
+01.01.2012
+
+eingefügt
+
+Art. 66b
+
+19.09.2011
+
+01.01.2012
+
+eingefügt
+
+811.1
+Lf. Nr. / Abl.
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+1198 / 2011, S.
+1091
+
+43
