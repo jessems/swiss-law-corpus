@@ -4,8 +4,8 @@ sr: "632.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/1984/1447_1447_1447"
 title: "Ordonnance du 3 décembre 1984 concernant la mise en vigueur de l'accord du GATT relatif au commerce des aéronefs civils"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1447_1447_1447/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1447_1447_1447-20070101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1447_1447_1447/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1447_1447_1447-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ du GATT relatif au commerce des aéronefs civils
 
 632.231
 
-du 3 décembre 1984 (Etat le 2 août 2006)
+du 3 décembre 1984 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 en exécution de l’accord du 12 avril 1979 relatif au commerce des aéronefs civils1,
@@ -52,7 +52,6 @@ tarif5
 
 Désignation de la marchandise
 
-Aéronefs et leurs parties, destinés à l’aviation civile
 3917.
 2100/
 3100
@@ -92,14 +91,18 @@ Aéronefs et leurs parties, destinés à l’aviation civile
 7007.
 2100
 
+Tubes et tuyaux munis d’accessoires (par ex. manchons, coudes, raccords),
+rigides ou flexibles, en matières plastiques; leurs accessoires, en matières
+plastiques
+
+Aéronefs et leurs parties, destinés à l’aviation civile
+
 4
+
 5
 
 2
 
-Tubes et tuyaux munis d’accessoires (par ex. manchons, coudes, raccords),
-rigides ou flexibles, en matières plastiques; leurs accessoires, en matières
-plastiques
 Autres ouvrages en matières plastiques
 Profilés en caoutchouc non alvéolaire vulcanisé, coupés à dimension
 Tubes et tuyaux munis d’accessoires, en caoutchouc vulcanisé non durci,
@@ -118,14 +121,15 @@ Garnitures de friction, non montées, pour freins, embrayages ou dispositifs
 similaires, à base d’amiante ou autres substances minérales
 Pare-brise en verre de sécurité formé de feuilles contre-collées
 
-Nouvelle teneur selon le ch. II 6 de l’annexe 4 à l’O du 28 juin 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 2995).
+Nouvelle teneur selon le ch. II 6 de l’annexe 4 à l’O du 28 juin 2006 (RO 2006 2995).
+Mise à jour selon le ch. 8 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif des
+douanes, en vigueur depuis le 1er janv. 2012 (RO 2011 3331).
 RS 632.10 annexe
 
 Mise en vigueur de l'ac. relatif au commerce des aéronefs civils
 
 Ex no du
-tarif
+tarif5
 
 Désignation de la marchandise
 
@@ -217,7 +221,7 @@ Turboréacteurs, turbopropulseurs et autres turbines à gaz; leurs parties
 Régime tarifaire GATT
 
 Ex no du
-tarif
+tarif5
 
 Désignation de la marchandise
 
@@ -306,7 +310,7 @@ Mise en vigueur de l'ac. relatif au commerce des aéronefs civils
 632.231
 
 Ex no du
-tarif
+tarif5
 
 Désignation de la marchandise
 
@@ -358,14 +362,15 @@ différente présentés en pochettes, enveloppes ou emballages analogues
 8010/
 8093
 8518.
-1010/
+1090/
+2200
+2990
+3090/
 5000
-8520.
-9000
+8519.
+8100
 8521.
 1000
-8522.
-9090
 
 Moteurs universels, moteurs à courant continu et moteurs à courant
 alternatif, d’une puissance supérieure à 735 W mais n’excédant pas 150 kW
@@ -388,12 +393,9 @@ Microphones et leurs supports; haut-parleurs, même montés dans leurs
 enceintes; casques d’écoute et écouteurs, même combinés avec un microphone;
 amplificateurs électriques d’audio-fréquence; appareils électriques
 d’amplification du son
-Magnétophones et autres appareils d’enregistrement du son, n’incorporant pas
-de dispositif de reproduction du son
+Appareils d’enregistrement du son, n’incorporant pas de dispositif de reproduction du son
 Appareils d’enregistrement ou de reproduction vidéophoniques
 à bandes magnétiques
-Assemblages et sous-assemblages pour articles du no 8520.9000, consistant en
-deux ou plus de deux pièces assemblées
 
 5
 
@@ -402,10 +404,12 @@ deux ou plus de deux pièces assemblées
 Régime tarifaire GATT
 
 Ex no du
-tarif
+tarif5
 
 Désignation de la marchandise
 
+8522.
+9090
 8526.
 1000/
 9200
@@ -413,6 +417,8 @@ Désignation de la marchandise
 1000
 9090
 
+Assemblages et sous-assemblages pour articles du no 8519.8100, consistant en
+deux ou plus de deux pièces assemblées
 Appareils de radiodétection et de radiosondage (radar), appareils de radionavigation et appareils de radiotélécommande
 
 8531.
@@ -427,8 +433,8 @@ Appareils de radiodétection et de radiosondage (radar), appareils de radionavig
 8544.
 3000
 8801.
-1000/
-9000
+0010/
+0090
 8802.
 1100/
 4000
@@ -450,9 +456,6 @@ Appareils de radiodétection et de radiosondage (radar), appareils de radionavig
 0000
 9023.
 0000
-9025.
-1190/
-9000
 
 6
 
@@ -485,25 +488,26 @@ Appareils respiratoires et masques à gaz, à l’exclusion des masques de prote
 dépourvus de mécanisme et d’élément filtrant amovible; à l’exclusion de leurs
 parties
 Simulateurs pour l’entretien au sol
-Thermomètres; baromètres; autres instruments électriques ou électroniques;
-leurs parties et accessoires
 
 Mise en vigueur de l'ac. relatif au commerce des aéronefs civils
 
 632.231
 
 Ex no du
-tarif
+tarif5
 
 Désignation de la marchandise
 
+9025.
+1190/
+9000
 9029.
 1090
 2090
 9090
 9030.
 1000/
-4000
+3900
 8400/
 8900
 9090
@@ -516,7 +520,7 @@ Désignation de la marchandise
 9104.
 0000
 9109.
-1900/
+1000/
 9000
 9405.
 1000
@@ -525,6 +529,8 @@ Désignation de la marchandise
 9919
 9990
 
+Thermomètres; baromètres; autres instruments électriques ou électroniques;
+leurs parties et accessoires
 Compteurs de tours électriques ou électroniques, tachymètres et autres
 indicateurs de vitesse; leurs parties et accessoires
 Oscilloscopes, analyseurs de spectre et autres instruments et appareils pour
