@@ -3,104 +3,152 @@ jurisdiction: "VS"
 number: "520.110"
 title: "Beschluss betreffend den Betrag der Ersatz- und Einkaufsbeiträge für Schutzräume"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/98845/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/98848/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19350"
 format: "pdf"
 ---
 
 520.110
--1-
 
 Beschluss
-betreffend den Betrag der Ersatz- und Einkaufsbeiträge für Schutzräume
-vom 10. Januar 2007
-______________________________________________________________
+betreffend den Betrag der Ersatz- und
+Einkaufsbeiträge für Schutzräume
+vom 10.08.2016 (Stand 01.01.2012)
+
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 der Kantonsverfassung;
-eingesehen die Artikel 47 und 48 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz vom 4. Oktober 2002;
-eingesehen Artikel 21 des Verordnung über den Zivilschutz vom 5. Dezember
-2003;
-eingesehen die Artikel 14 und 18 des Ausführungsgesetzes zum Bundesgesetz
-über den Bevölkerungsschutz und den Zivilschutz vom 11. Februar 2005;
-auf Antrag des Departements für Finanzen, Institutionen und Sicherheit,
+eingesehen die Artikel 46, 47 und 48 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz vom 4. Oktober 2002;
+eingesehen Artikel 21 der Verordnung über den Zivilschutz vom 5. Dezem ber 2003;
+eingesehen die Artikel 26, 31 und 32 des kantonales Gesetz über den Zivilschutz vom 10. September 2010;
+auf Antrag des Departements für Sicherheit, Sozialwesen und Integration,
 beschliesst:
 Art. 1
+
 Zweck
-Der vorliegende Beschluss legt den Betrag des Ersatzbeitrages fest, der bei
-nicht Verwirklichung der Schutzplätze geschuldet ist sowie denjenigen bezüglich dem Einkaufsbeitrag oder der verlangten Sicherheit bei Verwirklichung
-eines gemeinsamen Schutzraumes.
+
+Der vorliegende Beschluss legt die Höhe des Ersatzbeitrages fest, der bei
+nicht Verwirklichung der Schutzplätze geschuldet ist, sowie denjenigen bezüglich dem Einkaufsbeitrag oder der verlangten Sicherheit bei Verwirklichung eines gemeinsamen Schutzraumes.
+1
+
 Art. 2
+1
+
 Ersatzbeiträge
-Der Betrag der Ersatzbeitrag, der dem minimalen Wert des Bundesrechtes
-entspricht, wird wie folgt festgelegt :
-a) 1 350 Franken je Platz für den Erlass der ersten 6 obligatorischen Schutzplätze;
-b) 1 160 Franken für den Erlass des 7. obligatorischen Schutzplatzes;
-c) 1 020 Franken für den Erlass des 8. obligatorischen Schutzplatzes;
-d) 910 Franken je Platz für den Erlass der obligatorischen Schutzplätze
-9 bis 11;
-e) 835 Franken je Platz für den Erlass der obligatorischen Schutzplätze
-12 bis 14;
-f) 740 Franken je Platz für den Erlass der obligatorischen Schutzplätze
-15 bis 17;
-g) 680 Franken je Platz für den Erlass der obligatorischen Schutzplätze
-18 bis 20;
-h) 650 Franken je Platz für den Erlass der obligatorischen Schutzplätze
-21 bis 23;
+
+Die Höhe des Ersatzbeitrages wird wie folgt festgelegt:
+
+a)
+b)
+c)
+d)
+
+800 Franken je Platz bis zum 12. obligatorischen Schutzplatz;
+bis zum 15. Platz ist dieser Beitrag auf 740 Franken pro Platz redu ziert;
+bis zum 17. Platz ist dieser Beitrag auf 720 Franken pro Platz redu ziert;
+bis zum 20. Platz ist dieser Beitrag auf 680 Franken pro Platz redu ziert;
+
+* Änderungstabellen am Schluss des Erlasses
+
+1
 
 520.110
--2i) 625
-j) 605
-k) 585
-l) 570
-m 555
-n) 545
-o) 535
-p) 525
-q) 515
-r) 505
-s) 500
-t) 495
+e)
+f)
+g)
+h)
+i)
+j)
+k)
+l)
+m)
+n)
+o)
+p)
+q)
 
-Franken je Platz für den Erlass der obligatorischen Schutzplätze
-24 bis 26;
-Franken je Platz für den Erlass der obligatorischen Schutzplätze
-27 bis 29;
-Franken je Platz für den Erlass der obligatorischen Schutzplätze
-30 bis 32;
-Franken je Platz für den Erlass der obligatorischen Schutzplätze
-33 bis 35;
-Franken je Platz für den Erlass der obligatorischen Schutzplätze
-36 bis 38;
-Franken je Platz für den Erlass der obligatorischen Schutzplätze
-39 bis 41;
-Franken je Platz für den Erlass der obligatorischen Schutzplätze
-42 bis 44;
-Franken je Platz für den Erlass der obligatorischen Schutzplätze
-45 bis 47;
-Franken je Platz für den Erlass der obligatorischen Schutzplätze
-48 bis 50;
-Franken je Platz für den Erlass der obligatorischen Schutzplätze
-51 bis 53;
-Franken je Platz für den Erlass der obligatorischen Schutzplätze
-54 bis 74;
-Franken für den Erlass vom 75. obligatorischen Schutzplatz an.
+bis zum 23. Platz ist dieser Beitrag auf 650 Franken pro Platz redu ziert;
+bis zum 26. Platz ist dieser Beitrag auf 625 Franken pro Platz redu ziert;
+bis zum 29. Platz ist dieser Beitrag auf 605 Franken pro Platz redu ziert;
+bis zum 32. Platz ist dieser Beitrag auf 585 Franken pro Platz redu ziert;
+bis zum 35. Platz ist dieser Beitrag auf 570 Franken pro Platz redu ziert;
+bis zum 38. Platz ist dieser Beitrag auf 555 Franken pro Platz redu ziert;
+bis zum 41. Platz ist dieser Beitrag auf 545 Franken pro Platz redu ziert;
+bis zum 44. Platz ist dieser Beitrag auf 535 Franken pro Platz redu ziert;
+bis zum 47. Platz ist dieser Beitrag auf 525 Franken pro Platz redu ziert;
+bis zum 50. Platz ist dieser Beitrag auf 515 Franken pro Platz redu ziert;
+bis zum 53. Platz ist dieser Beitrag auf 505 Franken pro Platz redu ziert;
+bis zum 74. Platz ist dieser Beitrag auf 500 Franken pro Platz redu ziert;
+ab dem 75. Platz ist dieser Beitrag auf 495 Franken pro Platz reduziert.
 
 Art. 3
+
 Einkaufsbeitrag
-Die in Artikel 2 festgelegte Tabelle wird analog für die Einkaufsbeiträge angewendet, die für die Verwirklichung der gemeinsamen Schutzräume bestimmt sind.
-Art. 4
-Sicherheiten
-Der zu hinterlegende Betrag der Sicherheitsleistungen bei der Verwirklichung
-gemeinsamer Schutzräume entspricht den Ersatzbeiträgen.
-Art. 5
-Übergangs- und Schlussbestimmungen
+
+Der in Artikel 2 festgelegte Betrag wird analog für die Einkaufsbeiträge
+angewendet, die für die Erstellung gemeinsamer Schutzräume bestimmt
+sind.
 1
-Der vorliegende Beschluss findet auf alle Fälle Anwendung, deren Veröffentlichung im Amtsblatt nach Inkrafttreten dieses Beschlusses erfolgt.
-2
-Der vorliegende Beschluss tritt am 1. Januar 2007 in Kraft.
-So beschlossen im Staatsrat zu Sitten, den 10. Januar 2007.
-Der Präsident des Staatsrates: Thomas Burgener
-Der Staatskanzler: Henri v. Roten
+
+Art. 4
+
+Sicherheiten
+
+Der zu hinterlegende Betrag der Sicherheitsleistungen bei der Verwirklichung gemeinsamer Schutzräume entspricht den Ersatzbeiträgen.
+1
 
 2
+
+520.110
+Art. 5
+
+Übergangs- und Schlussbestimmungen
+
+Der vorliegende Beschluss hebt den gleich lautenden Beschluss vom 21.
+Dezember 2011 auf.
+1
+
+Der vorliegende Beschluss tritt nach seiner Publikation im Amtsblatt rückwirkend am 1. Januar 2012 in Kraft.
+2
+
+3
+
+520.110
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+10.08.2016
+
+4
+
+Inkrafttreten
+01.01.2012
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+Quelle Publikation
+BO/Abl. 34/2016
+
+520.110
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+
+Beschluss
+10.08.2016
+
+Inkrafttreten
+01.01.2012
+
+Änderung
+Erstfassung
+
+Quelle Publikation
+BO/Abl. 34/2016
+
+5
