@@ -5,948 +5,456 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/387"
 title: "Ordonnance du 21 mai 2008 concernant les ingénieurs géomètres (Ordonnance sur les géomètres, OGéom)"
 short: "OGéom"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/387/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-387-20080701-fr-pdf-a.pdf"
-format: "pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/387/20120101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-387-20120101-fr-xml-2.xml"
+format: "akn"
 ---
 
-Ordonnance
-concernant les ingénieurs géomètres
-
 211.432.261
+
+Ordonnance<br>concernant les ingénieurs géomètres
 
 (Ordonnance sur les géomètres, OGéom)
-du 21 mai 2008 (Etat le 1er juillet 2008)
+
+du 21 mai 2008 (Etat le 1<sup>er</sup> janvier 2012)
 
 Le Conseil fédéral suisse,
-vu les art. 29, al. 3, let. b et c, et 41, al. 3, de la loi du 5 octobre 2007
-sur la géoinformation (LGéo)1,
+
+vu les art. 29, al. 3, let. b et c, et 41, al. 3, de la loi du 5 octobre 2007 sur la géoinformation (LGéo)[^1],
+
 arrête:
 
-Section 1
+# Section 1 Objet
 
-Objet
+###### Art. 1
 
-Art. 1
 La présente ordonnance régit:
-a.
 
-les conditions d’admission à l’examen d’Etat;
+- a. les conditions d’admission à l’examen d’Etat;
+- b. le déroulement de l’examen d’Etat et la remise du brevet;
+- c. le registre des ingénieurs géomètres brevetés;
+- d. les obligations professionnelles des ingénieurs géomètres brevetés;
+- e. les tâches et l’organisation de la commission des géomètres.
 
-b.
+# Section 2 Conditions d’admission à l’examen d’Etat
 
-le déroulement de l’examen d’Etat et la remise du brevet;
+###### Art. 2 Principe
 
-c.
+Est admis à passer l’examen d’Etat en vue d’obtenir le brevet d’ingénieur géomètre tout candidat:
 
-le registre des ingénieurs géomètres brevetés;
+- a. titulaire d’un diplôme reconnu d’une haute école;
+- b. justifiant d’une formation théorique suffisante, et
+- c. disposant d’une expérience professionnelle d’au moins deux ans, en rapport avec le niveau exigé dans les thèmes de l’examen.
 
-d.
-
-les obligations professionnelles des ingénieurs géomètres brevetés;
-
-e.
-
-les tâches et l’organisation de la commission des géomètres.
-
-Section 2
-
-Conditions d’admission à l’examen d’Etat
-
-Art. 2
-
-Principe
-
-Est admis à passer l’examen d’Etat en vue d’obtenir le brevet d’ingénieur géomètre
-tout candidat:
-a.
-
-titulaire d’un diplôme reconnu d’une haute école;
-
-b.
-
-justifiant d’une formation théorique suffisante, et
-
-c.
-
-disposant d’une expérience professionnelle d’au moins deux ans, en rapport
-avec le niveau exigé dans les thèmes de l’examen.
-
-RO 2008 2779
-1
-RS 510.62
-
-1
-
-211.432.261
-Art. 3
-
-Dispositions complémentaires et d’exécution du CC
-
-Diplôme d’une haute école
+###### Art. 3 Diplôme d’une haute école
 
 Sont reconnus comme diplômes d’une haute école:
-a.
 
-les masters délivrés par une école polytechnique fédérale (EPF);
+- a. les masters délivrés par une école polytechnique fédérale (EPF);
+- b. les masters accrédités délivrés par une haute école suisse;
+- c. les diplômes de niveau équivalent délivrés par une haute école étrangère.
 
-b.
+###### Art. 4 Formation théorique
 
-les masters accrédités délivrés par une haute école suisse;
+<sup>1</sup>
 
-c.
+Le candidat doit justifier d’une formation théorique de niveau académique dans les disciplines suivantes:
 
-les diplômes de niveau équivalent délivrés par une haute école étrangère.
+- a.
+  bases scientifiques:
+  - 1. mathématiques,
+  - 2. physique;
+- b.
+  géomatique:
+  - 1. bases géodésiques,
+  - 2. techniques de mesure et méthodes de traitement géodésiques,
+  - 3. théorie des erreurs et calculs de compensation;
+- c.
+  technologie de l’information:
+  - 1. informatique,
+  - 2. systèmes d’information géographique;
+- d.
+  mensurations suisses:
+  - 1. mensuration nationale,
+  - 2. mensuration officielle;
+- e.
+  gestion du territoire:
+  - 1. aménagement et développement du territoire,
+  - 2. remaniement parcellaire et régime foncier,
+  - 3. évaluation immobilière et foncière;
+- f.
+  droit suisse:
+  - 1. droit général,
+  - 2. droit administratif,
+  - 3. droits réels et droit foncier,
+  - 4. droit de la mensuration et de la géoinformation,
+  - 5. droit de la construction, de l’aménagement du territoire et de l’environ-nement;
+- g.
+  gestion d’entreprise:
+  - 1. économie d’entreprise,
+  - 2. gestion de projet.
+- [tab] <sup>2</sup> Il doit justifier d’une formation théorique du niveau de la maturité gymnasiale suisse dans les disciplines suivantes:
+- a. première langue nationale;
+- b. deuxième langue nationale;
+- c. géographie de la Suisse;
+- d. histoire de la Suisse et instruction civique.
 
-Art. 4
+<sup>3</sup> La commission des géomètres fixe les conditions de reconnaissance de la formation théorique dans les différentes disciplines en collaboration avec les hautes écoles. Elle s’appuie à cet effet notamment sur les programmes d’enseignement des EPF.
 
-Formation théorique
+###### Art. 5 Procédure de reconnaissance
 
-1 Le candidat doit justifier d’une formation théorique de niveau académique dans les
+<sup>1</sup> La demande de reconnaissance du diplôme d’une haute école et de la formation théorique doit être déposée par écrit auprès de la commission des géomètres, au plus tard lors de l’inscription à l’examen d’Etat.
 
-disciplines suivantes:
+<sup>2</sup>
 
-2
+Les pièces suivantes doivent être jointes à la demande:
 
-a.
+- a. le diplôme délivré par une haute école visé à l’art. 3;
+- b. les certificats intermédiaires, y compris les certificats attestant la réussite des examens dans les disciplines visées à l’art. 4, al. 1;
+- c. le certificat de maturité suisse ou un justificatif équivalent de la formation visée à l’art. 4, al. 2.
 
-bases scientifiques:
-1. mathématiques,
-2. physique;
+<sup>3</sup> Un certificat de maturité professionnelle suisse ou un diplôme délivré par une haute école suisse sont des justificatifs reconnus de la formation théorique visée à l’art. 4, al. 2.
 
-b.
+<sup>4</sup>
 
-géomatique:
-1. bases géodésiques,
-2. techniques de mesure et méthodes de traitement géodésiques,
-3. théorie des erreurs et calculs de compensation;
+La commission des géomètres:
 
-c.
+- a. se prononce sur la reconnaissance du diplôme d’une haute école;
+- b. décide si les conditions de reconnaissance de la formation théorique sont remplies dans les différentes disciplines.
 
-technologie de l’information:
-1. informatique,
-2. systèmes d’information géographique;
+<sup>5</sup> Elle communique sa décision par écrit au candidat.
 
-d.
+<sup>6</sup> Elle peut retourner une demande incomplète afin de la faire compléter.
 
-mensurations suisses:
-1. mensuration nationale,
-2. mensuration officielle;
+###### Art. 6 Examen de la formation théorique
 
-e.
+<sup>1</sup> Un candidat peut passer un examen lorsque sa formation théorique n’est pas reconnue dans une discipline.
 
-gestion du territoire:
-1. aménagement et développement du territoire,
-2. remaniement parcellaire et régime foncier,
-3. évaluation immobilière et foncière;
+<sup>2</sup> La commission des géomètres est compétente pour le déroulement des examens.
 
-f.
+<sup>3</sup> Elle mandate les EPF ou, le cas échéant, d’autres hautes écoles suisses ou des experts pour faire passer les examens.
 
-droit suisse:
-1. droit général,
-2. droit administratif,
-3. droits réels et droit foncier,
-4. droit de la mensuration et de la géoinformation,
-5. droit de la construction, de l’aménagement du territoire et de l’environnement;
+###### Art. 7 Résultat de l’examen
 
-g.
+<sup>1</sup> Les experts ayant fait passer l’examen évaluent les résultats obtenus par le candidat dans les différentes disciplines à l’intention de la commission des géomètres.
 
-gestion d’entreprise:
-1. économie d’entreprise,
-2. gestion de projet.
+<sup>2</sup> La commission des géomètres statue sur la réussite de l’examen et établit si la formation théorique requise est reconnue.
 
-Ordonnance sur les géomètres
+<sup>3</sup> Elle communique sa décision par écrit au candidat.
 
-211.432.261
-
-2 Il doit justifier d’une formation théorique du niveau de la maturité gymnasiale
-
-suisse dans les disciplines suivantes:
-a.
-
-première langue nationale;
-
-b.
-
-deuxième langue nationale;
-
-c.
-
-géographie de la Suisse;
-
-d.
-
-histoire de la Suisse et instruction civique.
-
-3 La commission des géomètres fixe les conditions de reconnaissance de la forma-
-
-tion théorique dans les différentes disciplines en collaboration avec les hautes écoles. Elle s’appuie à cet effet notamment sur les programmes d’enseignement des
-EPF.
-Art. 5
-
-Procédure de reconnaissance
-
-1 La demande de reconnaissance du diplôme d’une haute école et de la formation
-
-théorique doit être déposée par écrit auprès de la commission des géomètres, au plus
-tard lors de l’inscription à l’examen d’Etat.
-2 Les pièces suivantes doivent être jointes à la demande:
-
-a.
-
-le diplôme délivré par une haute école visé à l’art. 3;
-
-b.
-
-les certificats intermédiaires, y compris les certificats attestant la réussite des
-examens dans les disciplines visées à l’art. 4, al. 1;
-
-c.
-
-le certificat de maturité suisse ou un justificatif équivalent de la formation
-visée à l’art. 4, al. 2.
-
-3 Un certificat de maturité professionnelle suisse ou un diplôme délivré par une
-
-haute école suisse sont des justificatifs reconnus de la formation théorique visée à
-l’art. 4, al. 2.
-4 La commission des géomètres:
-
-a.
-
-se prononce sur la reconnaissance du diplôme d’une haute école;
-
-b.
-
-décide si les conditions de reconnaissance de la formation théorique sont
-remplies dans les différentes disciplines.
-
-5 Elle communique sa décision par écrit au candidat.
-6 Elle peut retourner une demande incomplète afin de la faire compléter.
-
-Art. 6
-
-Examen de la formation théorique
-
-1 Un candidat peut passer un examen lorsque sa formation théorique n’est pas recon-
-
-nue dans une discipline.
-2 La commission des géomètres est compétente pour le déroulement des examens.
-3 Elle mandate les EPF ou, le cas échéant, d’autres hautes écoles suisses ou des
-
-experts pour faire passer les examens.
-
-3
-
-211.432.261
-Art. 7
-
-Dispositions complémentaires et d’exécution du CC
-
-Résultat de l’examen
-
-1 Les experts ayant fait passer l’examen évaluent les résultats obtenus par le candidat
-
-dans les différentes disciplines à l’intention de la commission des géomètres.
-2 La commission des géomètres statue sur la réussite de l’examen et établit si la
-
-formation théorique requise est reconnue.
-3 Elle communique sa décision par écrit au candidat.
-
-Art. 8
-
-Répétition
+###### Art. 8 Répétition
 
 L’examen peut être répété une fois dans chacune des disciplines présentées.
 
-Section 3
+# Section 3 Examen d’Etat
 
-Examen d’Etat
+###### Art. 9 Contenu de l’examen
 
-Art. 9
+<sup>1</sup>
 
-Contenu de l’examen
+L’examen d’Etat est un examen pratique portant sur les thèmes suivants:
 
-1 L’examen d’Etat est un examen pratique portant sur les thèmes suivants:
+- a. *mensuration officielle:* notamment l’organisation et les procédures propres à la mensuration officielle; le droit du registre foncier, de la mensuration et de la géoinformation;
+- b. *géomatique:* notamment les bases géodésiques; les techniques de mesure et les méthodes de traitement; la saisie, la mise à jour et la gestion des géodonnées; la modélisation de données; l’analyse des données; la visualisation;
+- c. *gestion du territoire:* notamment l’aménagement et le développement du territoire: le remaniement parcellaire et le régime foncier; l’évaluation immobilière et foncière; les droits réels et le droit foncier; le droit de la construction, de l’aménagement du territoire et de l’environnement;
+- d. *gestion d’entreprise:* notamment l’économie d’entreprise; la gestion de projet; les marchés publics; la formation; les associations professionnelles y compris leurs règles déontologiques; le droit du travail, public et privé, le droit contractuel et le droit des sociétés.
 
-a.
+<sup>2</sup> La commission des géomètres définit la matière pour chacun des thèmes.
 
-mensuration officielle: notamment l’organisation et les procédures propres à
-la mensuration officielle; le droit du registre foncier, de la mensuration et de
-la géoinformation;
+###### Art. 10 Déroulement
 
-b.
+<sup>1</sup> La commission des géomètres fait passer l’examen.
 
-géomatique: notamment les bases géodésiques; les techniques de mesure et
-les méthodes de traitement; la saisie, la mise à jour et la gestion des géodonnées; la modélisation de données; l’analyse des données; la visualisation;
+<sup>2</sup> Elle peut faire appel à des experts.
 
-c.
+<sup>3</sup> L’examen d’Etat a lieu une fois par an. Les dates de l’examen et le délai d’inscription sont publiés dans la Feuille fédérale et dans les organes de presse spécialisés.
 
-gestion du territoire: notamment l’aménagement et le développement du territoire: le remaniement parcellaire et le régime foncier; l’évaluation immobilière et foncière; les droits réels et le droit foncier; le droit de la construction,
-de l’aménagement du territoire et de l’environnement;
+###### Art. 11 Procédure d’admission
 
-d.
+<sup>1</sup> Le candidat s’inscrit par écrit à l’examen d’Etat auprès de la commission des géomètres.
 
-gestion d’entreprise: notamment l’économie d’entreprise; la gestion de
-projet; les marchés publics; la formation; les associations professionnelles y
-compris leurs règles déontologiques; le droit du travail, public et privé, le
-droit contractuel et le droit des sociétés.
+<sup>2</sup>
 
-2 La commission des géomètres définit la matière pour chacun des thèmes.
+Il joint les pièces suivantes à son inscription:
 
-Art. 10
+- a. un curriculum vitæ;
+- b. la justification de l’expérience professionnelle (art. 2, let. c);
+- c. la décision de reconnaissance (art. 5, al. 4) ou la demande de reconnaissance (art. 5, al. 1 à 3).
 
-Déroulement
+<sup>3</sup> La commission des géomètres statue sur l’admission à l’examen d’Etat. Elle en fixe le programme et convoque les candidats satisfaisant aux conditions requises.
 
-1 La commission des géomètres fait passer l’examen.
-2 Elle peut faire appel à des experts.
-3 L’examen d’Etat a lieu une fois par an. Les dates de l’examen et le délai d’inscription sont publiés dans la Feuille fédérale et dans les organes de presse spécialisés.
+<sup>4</sup> Elle communique sa décision et la convocation par écrit au candidat.
 
-Art. 11
+###### Art. 12 Empêchement
 
-Procédure d’admission
+<sup>1</sup> Si un candidat est victime d’un empêchement (maladie, accident ou tout autre motif sérieux) et ne peut se présenter à l’examen d’Etat ou à certaines de ses épreuves, il est tenu d’en informer sans délai la commission des géomètres et de lui faire parvenir un certificat médical ou un justificatif.
 
-1 Le candidat s’inscrit par écrit à l’examen d’Etat auprès de la commission des
+<sup>2</sup> Le président de la commission des géomètres décide si le motif invoqué est recevable et si le candidat est tenu de poursuivre l’examen d’Etat. Cette décision intermédiaire est définitive.
 
-géomètres.
-4
+<sup>3</sup> La commission des géomètres décide dans quelle mesure les résultats des épreuves déjà passées sont prises en compte.
 
-Ordonnance sur les géomètres
+<sup>4</sup> En cas d’absence ou de désistement sans motif valable, le candidat est réputé avoir échoué à l’examen d’Etat.
 
-211.432.261
+###### Art. 13 Résultat
 
-2 Il joint les pièces suivantes à son inscription:
+<sup>1</sup> Les membres de la commission des géomètres, ainsi que les experts auxquels elle a fait appel, se prononcent sur la réussite ou l’échec des candidats pour chacun des thèmes concernés.
 
-a.
+<sup>2</sup> Le candidat est reçu lorsqu’il a réussi l’examen dans chacun des quatre thèmes.
 
-un curriculum vitæ;
+<sup>3</sup> La commission des géomètres statue sur la réussite ou l’échec à l’examen d’Etat. Elle motive sa décision en cas d’échec.
 
-b.
+<sup>4</sup> Elle communique sa décision par écrit au candidat.
 
-la justification de l’expérience professionnelle (art. 2, let. c);
+###### Art. 14 Brevet
 
-c.
+<sup>1</sup> Tout candidat ayant réussi l’examen d’Etat se voit délivrer le brevet d’ingénieur géomètre.
 
-la décision de reconnaissance (art. 5, al. 4) ou la demande de reconnaissance
-(art. 5, al. 1 à 3).
+<sup>2</sup> Le document est délivré par la commission des géomètres et signé conjointement par le chef du Département fédéral de la défense, de la protection de la population et des sports (DDPS) et le président de la commission des géomètres.
 
-3 La commission des géomètres statue sur l’admission à l’examen d’Etat. Elle en
+<sup>3</sup> Les titulaires du brevet sont autorisés à utiliser le titre d’«ingénieur géomètre breveté» et son abréviation «ing. géom. brev.» dans le cadre de leur activité professionnelle.
 
-fixe le programme et convoque les candidats satisfaisant aux conditions requises.
-4 Elle communique sa décision et la convocation par écrit au candidat.
+###### Art. 15 Répétition
 
-Art. 12
+<sup>1</sup> L’examen d’Etat peut être répété une fois.
 
-Empêchement
+<sup>2</sup> Seuls sont répétés les thèmes de l’examen auxquels le candidat a échoué.
 
-1 Si un candidat est victime d’un empêchement (maladie, accident ou tout autre
+###### Art. 16 Déloyauté
 
-motif sérieux) et ne peut se présenter à l’examen d’Etat ou à certaines de ses épreuves, il est tenu d’en informer sans délai la commission des géomètres et de lui faire
-parvenir un certificat médical ou un justificatif.
-2 Le président de la commission des géomètres décide si le motif invoqué est rece-
+<sup>1</sup>
 
-vable et si le candidat est tenu de poursuivre l’examen d’Etat. Cette décision intermédiaire est définitive.
-3 La commission des géomètres décide dans quelle mesure les résultats des épreuves
-déjà passées sont prises en compte.
-4 En cas d’absence ou de désistement sans motif valable, le candidat est réputé avoir
+La commission des géomètres peut décider qu’un candidat a échoué à l’examen d’Etat si:
 
-échoué à l’examen d’Etat.
-Art. 13
+- a. l’admission a été obtenue par le biais d’informations fausses ou incomplètes;
+- b. le candidat a utilisé des moyens illicites durant l’examen.
 
-Résultat
+<sup>2</sup> Si la commission des géomètres n’a connaissance de la déloyauté qu’après la délivrance du brevet, elle peut le retirer.
 
-1 Les membres de la commission des géomètres, ainsi que les experts auxquels elle a
+# Section 4 Registre des géomètres
 
-fait appel, se prononcent sur la réussite ou l’échec des candidats pour chacun des
-thèmes concernés.
-2 Le candidat est reçu lorsqu’il a réussi l’examen dans chacun des quatre thèmes.
-3 La commission des géomètres statue sur la réussite ou l’échec à l’examen d’Etat.
+###### Art. 17 Conditions
 
-Elle motive sa décision en cas d’échec.
-4 Elle communique sa décision par écrit au candidat.
+Peut être inscrite au registre des ingénieurs géomètres (registre des géomètres) toute personne:
 
-Art. 14
+- a. titulaire du brevet d’ingénieur géomètre;
+- b. capable de discernement et ayant l’exercice des droits civils;
+- c. dont le casier judiciaire ne comporte pas ou ne comporte plus de condamnation pénale pour des actes incompatibles avec l’exercice de la profession;
+- d. en mesure d’exercer la profession de géomètre sous sa propre responsabilité.
 
-Brevet
+###### Art. 18 Inscription
 
-1 Tout candidat ayant réussi l’examen d’Etat se voit délivrer le brevet d’ingénieur
+<sup>1</sup> La personne intéressée doit adresser une demande d’inscription à la commission des géomètres.
 
-géomètre.
-2 Le document est délivré par la commission des géomètres et signé conjointement
+<sup>2</sup>
 
-par le chef du Département fédéral de la défense, de la protection de la population et
-des sports (DDPS) et le président de la commission des géomètres.
-3 Les titulaires du brevet sont autorisés à utiliser le titre d’«ingénieur géomètre
+Elle joint les documents suivants à sa demande:
 
-breveté» et son abréviation «ing. géom. brev.» dans le cadre de leur activité professionnelle.
-5
+- a. le formulaire d’inscription dûment rempli;
+- b. une copie du brevet;
+- c. un extrait actuel du casier judiciaire;
+- d. un certificat de bonnes mœurs établi par la commune de résidence, attestant également de sa capacité d’exercer ses droits civils;
+- e. une déclaration signée par laquelle elle atteste qu’elle remplit la condition énoncée à l’art. 17, let. d.
 
-211.432.261
-Art. 15
+<sup>3</sup> La commission des géomètres se prononce sur l’inscription et communique sa décision à la personne intéressée. En cas de refus, elle motive sa décision.
 
-Dispositions complémentaires et d’exécution du CC
+###### Art. 19 Radiation
 
-Répétition
+<sup>1</sup>
 
-1 L’examen d’Etat peut être répété une fois.
-2 Seuls sont répétés les thèmes de l’examen auxquels le candidat a échoué.
+La commission des géomètres décide de radier une personne du registre des géomètres lorsque:
 
-Art. 16
+- a. les conditions requises pour son inscription ne sont plus remplies;
+- b. elle s’est vu interdire de pratiquer pour motifs disciplinaires, avec réintégration au terme de la durée d’interdiction;
+- c. la personne ne s’est pas acquittée de l’émolument d’enregistrement à l’expiration d’un délai raisonnable de mise en demeure;
+- d. la personne demande sa radiation.
 
-Déloyauté
+<sup>2</sup> Les décisions de radiation entrées en force sont communiquées aux autorités cantonales chargées de la surveillance de la mensuration officielle.
 
-1 La commission des géomètres peut décider qu’un candidat a échoué à l’examen
+###### Art. 20 Contenu
 
-d’Etat si:
-a.
+<sup>1</sup>
 
-l’admission a été obtenue par le biais d’informations fausses ou incomplètes;
+Le registre des géomètres contient les données suivantes:
 
-b.
+- a. nom, prénom, date de naissance et lieu d’origine ou nationalité;
+- b. date à laquelle l’examen d’Etat a été réussi;
+- c. adresse privée, adresse professionnelle, ainsi que nom et siège de l’employeur en cas d’activité salariée;
+- d. mesures disciplinaires non radiées.
 
-le candidat a utilisé des moyens illicites durant l’examen.
+<sup>2</sup> Les personnes inscrites au registre des géomètres sont tenues de communiquer toute modification de leurs données à la commission des géomètres dans un délai de 30 jours.
 
-2 Si la commission des géomètres n’a connaissance de la déloyauté qu’après la
+###### Art. 21 Accès
 
-délivrance du brevet, elle peut le retirer.
+<sup>1</sup>
 
-Section 4
+Les données suivantes du registre des géomètres sont rendues accessibles en ligne au public:
 
-Registre des géomètres
+- a. nom et prénom;
+- b. adresse professionnelle.
 
-Art. 17
+<sup>2</sup>
 
-Conditions
+Les autres données ne sont pas publiques. Leur consultation est ouverte:
 
-Peut être inscrite au registre des ingénieurs géomètres (registre des géomètres) toute
-personne:
-a.
+- a. à la Direction fédérale des mensurations cadastrales;
+- b. à l’autorité cantonale chargée de la surveillance de la mensuration officielle;
+- c. aux autorités de poursuite pénale;
+- d. à la personne inscrite, pour les données qui la concernent.
 
-titulaire du brevet d’ingénieur géomètre;
+# Section 5 Obligations professionnelles, surveillance de la profession
 
-b.
+###### Art. 22 Obligations professionnelles
 
-capable de discernement et ayant l’exercice des droits civils;
+<sup>1</sup>
 
-c.
+Les ingénieurs géomètres inscrits au registre des géomètres sont soumis aux obligations professionnelles suivantes:
 
-dont le casier judiciaire ne comporte pas ou ne comporte plus de condamnation pénale pour des actes incompatibles avec l’exercice de la profession;
+- a. exercer leur fonction dans les règles de l’art, avec soin et diligence, au bénéfice de la société;
+- b. exercer leur activité professionnelle en toute indépendance, en leur nom personnel et sous leur propre responsabilité, que ce soit à titre individuel, pour le compte d’une personne morale ou au sein de l’administration publique;
+- c. adopter un comportement neutre et objectif en cas de conflit entre les intérêts de leurs clients du domaine de la mensuration officielle et ceux des personnes avec lesquelles ils sont en relation sur le plan professionnel ou privé;
+- d. ne peuvent faire de la publicité que si celle-ci se limite à des faits objectifs et qu’elle satisfasse à l’intérêt général; la publicité pour les activités du secteur privé doit être séparée de celle pour les tâches officielles;
+- e. contracter une assurance responsabilité civile professionnelle offrant une couverture adaptée à l’étendue des risques liés à leur activité;
+- f. informer leurs clients des modalités de facturation et les renseigner en toute transparence sur les travaux accomplis;
+- g. approfondir, étendre et améliorer leurs connaissances, leurs aptitudes et leurs capacités professionnelles en suivant une formation continue;
+- h. garder le silence sur toutes les informations qui leur ont été confiées ou qu’ils ont pu recueillir en exerçant leur profession;
+- i. faire état de leur inscription au registre des géomètres lorsqu’ils sont engagés dans des affaires qui concernent l’exercice de fonctions relevant de la mensuration officielle;
+- j. dire la vérité et divulguer leurs documents commerciaux aux autorités de surveillance cantonales et fédérales.
 
-d.
+<sup>2</sup> L’al. 1, let. c à e, ne s’applique pas aux personnes qui exécutent des travaux de la mensuration officielle en qualité d’employé du secteur public.
 
-en mesure d’exercer la profession de géomètre sous sa propre responsabilité.
+<sup>3</sup> L’al. 1, let. f et j, ne s’applique pas aux personnes visées à l’al. 2, qui exercent des fonctions de surveillance de la mensuration officielle.
 
-Art. 18
+###### Art. 23 Droit d’inspection
 
-Inscription
+La commission des géomètres peut procéder à des inspections à tout moment. Dans certains cas, elle peut déléguer cette tâche à l’autorité cantonale chargée de la surveillance de la mensuration officielle.
 
-1 La personne intéressée doit adresser une demande d’inscription à la commission
+###### Art. 24 Obligation et droit d’informer
 
-des géomètres.
-2 Elle joint les documents suivants à sa demande:
+<sup>1</sup> La Direction fédérale des mensurations cadastrales et l’autorité cantonale chargée de la surveillance de la mensuration officielle, de même que les autorités cantonales de poursuite pénale, informent sans délai la commission des géomètres de tout événement laissant soupçonner une violation des obligations professionnelles.
 
-a.
+<sup>2</sup> Les autorités de poursuite pénale informent la commission des géomètres de toute condamnation entrée en force, prononcée pour des actes incompatibles avec l’exercice de la profession de géomètre.
 
-le formulaire d’inscription dûment rempli;
+<sup>3</sup> Toute personne peut informer la commission des géomètres d’événements laissant soupçonner une violation des obligations professionnelles.
 
-b.
+###### Art. 25 Procédure disciplinaire
 
-une copie du brevet;
+<sup>1</sup> En cas de soupçon de violation d’une obligation professionnelle, la commission des géomètres ouvre une procédure disciplinaire. Elle en informe la personne concernée.
 
-c.
+<sup>2</sup> La commission des géomètres donne l’occasion à la personne concernée de répondre aux reproches qui lui sont adressés. Cette dernière reçoit alors copie des informations visées à l’art. 24.
 
-un extrait actuel du casier judiciaire;
+<sup>3</sup> La commission des géomètres invite l’autorité cantonale chargée de la surveillance de la mensuration officielle à prendre position par rapport aux reproches ou aux événements en question.
 
-d.
+<sup>4</sup>
 
-un certificat de bonnes mœurs établi par la commune de résidence, attestant
-également de sa capacité d’exercer ses droits civils;
+Elle peut prendre les mesures suivantes pour les besoins de la preuve:
 
-e.
+- a. interroger des personnes ayant fourni des informations, si celles-ci y consentent;
+- b. interroger la personne concernée;
+- c. procéder à une inspection;
+- d. ordonner la remise de pièces de l’autorité cantonale chargée de la surveillance de la mensuration officielle.
 
-une déclaration signée par laquelle elle atteste qu’elle remplit la condition
-énoncée à l’art. 17, let. d.
+<sup>5</sup> Elle tranche après délibération orale à huis clos. Sa décision tient compte de la gravité des événements, des mesures disciplinaires encore inscrites au registre des géomètres et de l’adéquation de la mesure prévue.
 
-3 La commission des géomètres se prononce sur l’inscription et communique sa
+<sup>6</sup> Elle communique sa décision par écrit à la personne concernée et en informe l’autorité cantonale en charge du cadastre.
 
-décision à la personne intéressée. En cas de refus, elle motive sa décision.
+###### Art. 26 Mesures disciplinaires
 
-6
+<sup>1</sup>
 
-Ordonnance sur les géomètres
+En cas de violation des obligations professionnelles ou de refus d’accorder le droit d’inspection, la commission des géomètres peut prononcer les mesures disciplinaires suivantes:
 
-Art. 19
+- a. mesure dans le cadre de la formation continue;
+- b. avertissement;
+- c. blâme;
+- d. interdiction temporaire de pratiquer pour une durée maximale de deux ans;
+- e. interdiction de pratiquer.
 
-211.432.261
+<sup>2</sup> Elle peut prononcer une amende de 20 000 francs au maximum en plus d’un avertissement, d’un blâme ou d’une interdiction de pratiquer.
 
-Radiation
+###### Art. 27 Prescription
 
-1 La commission des géomètres décide de radier une personne du registre des géo-
+<sup>1</sup> La poursuite disciplinaire se prescrit par un an à compter du jour où la commission des géomètres a eu connaissance des faits incriminés.
 
-mètres lorsque:
-a.
+<sup>2</sup> Le délai est interrompu par tout acte d’instruction mené par la commission des géomètres.
 
-les conditions requises pour son inscription ne sont plus remplies;
+<sup>3</sup> La poursuite disciplinaire se prescrit en tout cas par dix ans à compter du jour où les faits incriminés se sont produits.
 
-b.
+###### Art. 28 Radiation de la mesure disciplinaire
 
-elle s’est vu interdire de pratiquer pour motifs disciplinaires, avec réintégration au terme de la durée d’interdiction;
+<sup>1</sup> L’avertissement, le blâme et l’amende sont radiés du registre des géomètres cinq ans après leur prononcé.
 
-c.
+<sup>2</sup> L’interdiction temporaire de pratiquer est radiée du registre des géomètres dix ans après la fin de ses effets.
 
-la personne ne s’est pas acquittée de l’émolument d’enregistrement à l’expiration d’un délai raisonnable de mise en demeure;
+# Section 6 Commission des géomètres
 
-d.
+###### Art. 29 …[^2]
 
-la personne demande sa radiation.
+<sup>1</sup> Une commission fédérale des ingénieurs géomètres (commission des géomètres) est instituée pour accomplir les tâches visées à l’art. 41, al. 2, LGéo et dans la présente ordonnance.
 
-2 Les décisions de radiation entrées en force sont communiquées aux autorités can-
+<sup>2</sup> Le quorum est atteint lorsque 5 membres au moins sont présents. [^3]
 
-tonales chargées de la surveillance de la mensuration officielle.
-Art. 20
+###### Art. 30 à 34[^4]
 
-Contenu
+# Section 7 Emoluments
 
-1 Le registre des géomètres contient les données suivantes:
+###### Art. 35 Emoluments d’examen
 
-a.
+<sup>1</sup>
 
-nom, prénom, date de naissance et lieu d’origine ou nationalité;
+Les émoluments d’examen suivants sont perçus:
 
-b.
+- a. pour l’examen de la formation théorique, 180 francs par discipline avec un plafond de 1800 francs;
+- b. pour l’examen d’Etat, 450 francs par thème.
 
-date à laquelle l’examen d’Etat a été réussi;
+<sup>2</sup> En cas de désistement intervenant au plus tard 60 jours avant la date du début de l’examen, les émoluments versés sont remboursés.
 
-c.
+###### Art. 36 Emolument relatif à l’inscription au registre
 
-adresse privée, adresse professionnelle, ainsi que nom et siège de l’employeur en cas d’activité salariée;
+L’émolument d’enregistrement s’élève à 100 francs par année civile. Il est dû pour toute année entamée.
 
-d.
+###### Art. 37 Emolument relatif à la procédure disciplinaire
 
-mesures disciplinaires non radiées.
+<sup>1</sup> Si des mesures disciplinaires sont prononcées, des frais de procédure compris entre 500 et 2000 francs, proportionnels au volume de travail, peuvent être mis à la charge de la personne concernée.
 
-2 Les personnes inscrites au registre des géomètres sont tenues de communiquer
+<sup>2</sup> L’émolument est fixé par décision de la commission des géomètres.
 
-toute modification de leurs données à la commission des géomètres dans un délai
-de 30 jours.
-Art. 21
+###### Art. 38 Exigibilité
 
-Accès
+Les émoluments doivent être payés dans un délai de 30 jours à compter de la date de facturation.
 
-1 Les données suivantes du registre des géomètres sont rendues accessibles en ligne
+###### Art. 39 Applicabilité de l’ordonnance générale sur les émoluments
 
-au public:
-a.
+Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^5] s’appliquent, pour autant que la présente ordonnance ne contienne aucune disposition particulière.
 
-nom et prénom;
+# Section 8 Dispositions finales
 
-b.
-
-adresse professionnelle.
-
-2 Les autres données ne sont pas publiques. Leur consultation est ouverte:
-
-a.
-
-à la Direction fédérale des mensurations cadastrales;
-
-b.
-
-à l’autorité cantonale chargée de la surveillance de la mensuration officielle;
-
-c.
-
-aux autorités de poursuite pénale;
-
-d.
-
-à la personne inscrite, pour les données qui la concernent.
-
-7
-
-211.432.261
-
-Dispositions complémentaires et d’exécution du CC
-
-Section 5
-
-Obligations professionnelles, surveillance de la profession
-
-Art. 22
-
-Obligations professionnelles
-
-1 Les ingénieurs géomètres inscrits au registre des géomètres sont soumis aux obli-
-
-gations professionnelles suivantes:
-a.
-
-exercer leur fonction dans les règles de l’art, avec soin et diligence, au bénéfice de la société;
-
-b.
-
-exercer leur activité professionnelle en toute indépendance, en leur nom personnel et sous leur propre responsabilité, que ce soit à titre individuel, pour
-le compte d’une personne morale ou au sein de l’administration publique;
-
-c.
-
-adopter un comportement neutre et objectif en cas de conflit entre les intérêts de leurs clients du domaine de la mensuration officielle et ceux des personnes avec lesquelles ils sont en relation sur le plan professionnel ou privé;
-
-d.
-
-ne peuvent faire de la publicité que si celle-ci se limite à des faits objectifs et
-qu’elle satisfasse à l’intérêt général; la publicité pour les activités du secteur
-privé doit être séparée de celle pour les tâches officielles;
-
-e.
-
-contracter une assurance responsabilité civile professionnelle offrant une
-couverture adaptée à l’étendue des risques liés à leur activité;
-
-f.
-
-informer leurs clients des modalités de facturation et les renseigner en toute
-transparence sur les travaux accomplis;
-
-g.
-
-approfondir, étendre et améliorer leurs connaissances, leurs aptitudes et leurs
-capacités professionnelles en suivant une formation continue;
-
-h.
-
-garder le silence sur toutes les informations qui leur ont été confiées ou
-qu’ils ont pu recueillir en exerçant leur profession;
-
-i.
-
-faire état de leur inscription au registre des géomètres lorsqu’ils sont engagés
-dans des affaires qui concernent l’exercice de fonctions relevant de la mensuration officielle;
-
-j.
-
-dire la vérité et divulguer leurs documents commerciaux aux autorités de
-surveillance cantonales et fédérales.
-
-2 L’al. 1, let. c à e, ne s’applique pas aux personnes qui exécutent des travaux de la
-
-mensuration officielle en qualité d’employé du secteur public.
-3 L’al. 1, let. f et j, ne s’applique pas aux personnes visées à l’al. 2, qui exercent des
-
-fonctions de surveillance de la mensuration officielle.
-Art. 23
-
-Droit d’inspection
-
-La commission des géomètres peut procéder à des inspections à tout moment. Dans
-certains cas, elle peut déléguer cette tâche à l’autorité cantonale chargée de la surveillance de la mensuration officielle.
-
-8
-
-Ordonnance sur les géomètres
-
-Art. 24
-
-211.432.261
-
-Obligation et droit d’informer
-
-1 La Direction fédérale des mensurations cadastrales et l’autorité cantonale chargée
-
-de la surveillance de la mensuration officielle, de même que les autorités cantonales
-de poursuite pénale, informent sans délai la commission des géomètres de tout
-événement laissant soupçonner une violation des obligations professionnelles.
-2 Les autorités de poursuite pénale informent la commission des géomètres de toute
-
-condamnation entrée en force, prononcée pour des actes incompatibles avec l’exercice de la profession de géomètre.
-3 Toute personne peut informer la commission des géomètres d’événements laissant
-
-soupçonner une violation des obligations professionnelles.
-Art. 25
-
-Procédure disciplinaire
-
-1 En cas de soupçon de violation d’une obligation professionnelle, la commission
-
-des géomètres ouvre une procédure disciplinaire. Elle en informe la personne concernée.
-2 La commission des géomètres donne l’occasion à la personne concernée de répon-
-
-dre aux reproches qui lui sont adressés. Cette dernière reçoit alors copie des informations visées à l’art. 24.
-3 La commission des géomètres invite l’autorité cantonale chargée de la surveillance
-
-de la mensuration officielle à prendre position par rapport aux reproches ou aux
-événements en question.
-4 Elle peut prendre les mesures suivantes pour les besoins de la preuve:
-
-a.
-
-interroger des personnes ayant fourni des informations, si celles-ci y consentent;
-
-b.
-
-interroger la personne concernée;
-
-c.
-
-procéder à une inspection;
-
-d.
-
-ordonner la remise de pièces de l’autorité cantonale chargée de la surveillance de la mensuration officielle.
-
-5 Elle tranche après délibération orale à huis clos. Sa décision tient compte de la
-
-gravité des événements, des mesures disciplinaires encore inscrites au registre des
-géomètres et de l’adéquation de la mesure prévue.
-6 Elle communique sa décision par écrit à la personne concernée et en informe
-
-l’autorité cantonale en charge du cadastre.
-Art. 26
-
-Mesures disciplinaires
-
-1 En cas de violation des obligations professionnelles ou de refus d’accorder le droit
-
-d’inspection, la commission des géomètres peut prononcer les mesures disciplinaires
-suivantes:
-a.
-
-mesure dans le cadre de la formation continue;
-
-b.
-
-avertissement;
-9
-
-211.432.261
-
-Dispositions complémentaires et d’exécution du CC
-
-c.
-
-blâme;
-
-d.
-
-interdiction temporaire de pratiquer pour une durée maximale de deux ans;
-
-e.
-
-interdiction de pratiquer.
-
-2 Elle peut prononcer une amende de 20 000 francs au maximum en plus d’un aver-
-
-tissement, d’un blâme ou d’une interdiction de pratiquer.
-Art. 27
-
-Prescription
-
-1 La poursuite disciplinaire se prescrit par un an à compter du jour où la commission
-
-des géomètres a eu connaissance des faits incriminés.
-2 Le délai est interrompu par tout acte d’instruction mené par la commission des
-
-géomètres.
-3 La poursuite disciplinaire se prescrit en tout cas par dix ans à compter du jour où
-
-les faits incriminés se sont produits.
-Art. 28
-
-Radiation de la mesure disciplinaire
-
-1 L’avertissement, le blâme et l’amende sont radiés du registre des géomètres cinq
-
-ans après leur prononcé.
-2 L’interdiction temporaire de pratiquer est radiée du registre des géomètres dix ans
-
-après la fin de ses effets.
-
-Section 6
-
-Commission des géomètres
-
-Art. 29
-
-Tâche
-
-Une commission fédérale des ingénieurs géomètres (commission des géomètres) est
-instituée pour accomplir les tâches visées à l’art. 41, al. 2, LGéo et dans la présente
-ordonnance.
-Art. 30
-
-Composition
-
-1 La commission des géomètres comprend neuf membres. Leur choix, doit assurer
-
-une représentation appropriée des cantons, des communes, de la profession et des
-hautes écoles.
-2 Le quorum est atteint lorsque cinq membres au moins sont présents.
-3 La Direction fédérale des mensurations cadastrales est représentée au sein de la
-
-commission, avec voix consultative.
-Art. 31
-
-Nomination
-
-1 Le DDPS nomme les membres et le président de la commission des géomètres.
-2 Pour être nommée, la personne doit être inscrite au registre des géomètres. Cette
-condition ne s’applique pas aux représentants des hautes écoles.
-
-10
-
-Ordonnance sur les géomètres
-
-Art. 32
-
-211.432.261
-
-Organisation
-
-1 La commission des géomètres règle son organisation en adoptant un règlement
-
-interne.
-2 Elle peut instituer des sous-commissions et leur déléguer des compétences déci-
-
-sionnelles dans des domaines donnés. La radiation du registre des géomètres en est
-exclue.
-3 La Direction fédérale des mensurations cadastrales assure le secrétariat et le
-contrôle de gestion de la commission.
-
-Art. 33
-
-Indemnisation
-
-L’indemnisation des membres de la commission des géomètres est régie par l’ordonnance du 3 juin 1996 sur les commissions2.
-Art. 34
-
-Surveillance
-
-1 La commission des géomètres est placée sous la surveillance du DDPS.
-2 Elle présente chaque année un rapport d’activité au DDPS.
-
-Section 7
-
-Emoluments
-
-Art. 35
-
-Emoluments d’examen
-
-1 Les émoluments d’examen suivants sont perçus:
-
-a.
-
-pour l’examen de la formation théorique, 180 francs par discipline avec un
-plafond de 1800 francs;
-
-b.
-
-pour l’examen d’Etat, 450 francs par thème.
-
-2 En cas de désistement intervenant au plus tard 60 jours avant la date du début de
-
-l’examen, les émoluments versés sont remboursés.
-Art. 36
-
-Emolument relatif à l’inscription au registre
-
-L’émolument d’enregistrement s’élève à 100 francs par année civile. Il est dû pour
-toute année entamée.
-Art. 37
-
-Emolument relatif à la procédure disciplinaire
-
-1 Si des mesures disciplinaires sont prononcées, des frais de procédure compris entre
-
-500 et 2000 francs, proportionnels au volume de travail, peuvent être mis à la charge
-de la personne concernée.
-2 L’émolument est fixé par décision de la commission des géomètres.
-
-2
-
-RS 172.31
-
-11
-
-211.432.261
-Art. 38
-
-Dispositions complémentaires et d’exécution du CC
-
-Exigibilité
-
-Les émoluments doivent être payés dans un délai de 30 jours à compter de la date de
-facturation.
-Art. 39
-
-Applicabilité de l’ordonnance générale sur les émoluments
-
-Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments3
-s’appliquent, pour autant que la présente ordonnance ne contienne aucune disposition particulière.
-
-Section 8
-
-Dispositions finales
-
-Art. 40
-
-Abrogation du droit en vigueur
+###### Art. 40 Abrogation du droit en vigueur
 
 Les ordonnances suivantes sont abrogées:
-a.
 
-ordonnance du 16 novembre 1994 concernant le brevet fédéral d’ingénieur
-géomètre4;
+- a. ordonnance du 16 novembre 1994 concernant le brevet fédéral d’ingénieur géomètre[^6];
+- b. ordonnance du 6 octobre 1980 concernant les émoluments perçus pour l’examen de technicien géomètre[^7].
 
-b.
+###### Art. 41 Dispositions transitoires
 
-ordonnance du 6 octobre 1980 concernant les émoluments perçus pour l’examen de technicien géomètre5.
+<sup>1</sup> La formation théorique acquise en vertu de l’ancien droit est reconnue comme formation théorique au sens de l’art. 4 pendant cinq ans à compter de la date de l’entrée en vigueur de la présente ordonnance.
 
-Art. 41
+<sup>2</sup> Les décisions d’admission rendues en vertu de l’ancien droit ont valeur de reconnaissance de la formation théorique pendant cinq ans à compter de la date de l’entrée en vigueur de la présente ordonnance.
 
-Dispositions transitoires
+<sup>3</sup> Tout titulaire d’un brevet d’ingénieur géomètre valable au moment de l’entrée en vigueur de la présente ordonnance est inscrit au registre des géomètres à sa demande, pour autant qu’il remplisse les conditions énoncées à l’art. 17. Les documents visés à l’art. 18, al. 2, doivent être joints à la demande.
 
-1 La formation théorique acquise en vertu de l’ancien droit est reconnue comme
+<sup>4</sup> Toute personne qui exécute des travaux de la mensuration officielle en qualité d’indépendant à la date de l’entrée en vigueur de la présente ordonnance doit déposer sa demande d’inscription au registre des géomètres dans un délai d’un an. Elle est autorisée à exécuter les travaux jusqu’à ce qu’une décision concernant son inscription soit prise.
 
-formation théorique au sens de l’art. 4 pendant cinq ans à compter de la date de
-l’entrée en vigueur de la présente ordonnance.
-2 Les décisions d’admission rendues en vertu de l’ancien droit ont valeur de recon-
+<sup>5</sup> Aucun émolument d’enregistrement n’est perçu pour l’année 2008.
 
-naissance de la formation théorique pendant cinq ans à compter de la date de l’entrée
-en vigueur de la présente ordonnance.
-3 Tout titulaire d’un brevet d’ingénieur géomètre valable au moment de l’entrée en
-vigueur de la présente ordonnance est inscrit au registre des géomètres à sa
-demande, pour autant qu’il remplisse les conditions énoncées à l’art. 17. Les documents visés à l’art. 18, al. 2, doivent être joints à la demande.
-4 Toute personne qui exécute des travaux de la mensuration officielle en qualité
+###### Art. 42 Entrée en vigueur
 
-d’indépendant à la date de l’entrée en vigueur de la présente ordonnance doit déposer sa demande d’inscription au registre des géomètres dans un délai d’un an. Elle
-est autorisée à exécuter les travaux jusqu’à ce qu’une décision concernant son inscription soit prise.
-5 Aucun émolument d’enregistrement n’est perçu pour l’année 2008.
+La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2008.
 
-3
-4
-5
-
-12
-
-RS 172.041.1
-[RO 1995 881, 1997 1678, 2005 1095, 2006 4705 ch. II 20]
-[RO 1980 1517]
-
-Ordonnance sur les géomètres
-
-Art. 42
-
-211.432.261
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er juillet 2008.
-
-13
-
-211.432.261
-
-14
-
-Dispositions complémentaires et d’exécution du CC
+[^1]: RS 510.62
+[^2]: Abrogé par le ch. I 4.1 de l’O du 9 nov. 2011 (Réexamen des commissions extraparlementaires), avec effet au 1er janv. 2012 (RO 2011 5227).
+[^3]: Introduit par le ch. I 4.1 de l’O du 9 nov. 2011 (Réexamen des commissions extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
+[^4]: Abrogés par le ch. I 4.1 de l’O du 9 nov. 2011 (Réexamen des commissions extraparlementaires), avec effet au 1er janv. 2012 (RO 2011 5227).
+[^5]: RS 172.041.1
+[^6]: [RO 1995 881, 1997 1678, 2005 1095, 2006 4705 ch. II 20]
+[^7]: [RO 1980 1517]
