@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904"
 title: "Verordnung vom 17. Juni 1996 über das schweizerische Akkreditierungssystem und die Bezeichnung von Prüf-, Konformitätsbewertungs-, Anmelde- und Zulassungsstellen (Akkreditierungs- und Bezeichnungsverordnung, AkkBV)"
 short: "AkkBV"
 lang: "de"
-version: "2007-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904/20071201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1904_1904_1904-20071201-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1904_1904_1904-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 und die Bezeichnung von Prüf-, Konformitätsbewertungs-,
 Anmelde- und Zulassungsstellen
 (Akkreditierungs- und Bezeichnungsverordnung, AkkBV)
-vom 17. Juni 1996 (Stand am 1. Dezember 2007)
+vom 17. Juni 1996 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8, 10, 15 und 16 des Bundesgesetzes vom 6. Oktober 19951
@@ -141,15 +141,13 @@ insbesondere in den Normen nach Anhang 1 zum Ausdruck kommen.
 
 3. Abschnitt: Akkreditierungskommission
 Art. 6
-1 Das Eidgenössische Volkswirtschaftsdepartement (EVD) bestellt eine Akkreditie-
+1 Der Bundesrat bestellt eine beratende Akkreditierungskommission. Diese soll die
 
-rungskommission. Diese besteht aus höchstens elf Mitgliedern und soll die verschiedenen interessierten Kreise repräsentieren.10
+verschiedenen interessierten Kreise repräsentieren.10
 2 Die Akkreditierungskommission berät die mit der Akkreditierung befassten Behör-
 
 den in allen Fragen der Akkreditierung.
-3 Das EVD regelt Organisation und Aufgaben der Akkreditierungskommission im
-
-Einzelnen.11
+3 …11
 
 4. Abschnitt: Voraussetzungen der Akkreditierung
 Art. 7
@@ -172,8 +170,8 @@ der SAS einzureichen.
 11
 
 Fassung gemäss Ziff. I der V vom 10. März 2006 (AS 2006 1089).
-Fassung gemäss Ziff. I der V vom 10. März 2006 (AS 2006 1089).
-Fassung gemäss Ziff. I der V vom 10. März 2006 (AS 2006 1089).
+Fassung gemäss Ziff. I 6.9 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+Aufgehoben durch Ziff. I 6.9 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), mit Wirkung seit 1. Jan. 2012 (AS 2011 5227).
 
 3
 
@@ -197,11 +195,9 @@ Begutachter
 2 Sie kann zur Begutachtung aussenstehende Experten beiziehen. Diese handeln im
 
 Namen der SAS.
-3 In
+3 In begründeten Fällen kann der Gesuchsteller innerhalb von zehn Tagen seit Be-
 
-begründeten Fällen kann der Gesuchsteller innerhalb von zehn Tagen seit
-Bekanntgabe die Ernennung anderer Begutachter verlangen. Im Konfliktfall entscheidet der Leiter der SAS.13
-
+kanntgabe die Ernennung anderer Begutachter verlangen. Im Konfliktfall entscheidet der Leiter der SAS.13
 Art. 11
 
 Beizug weiterer Stellen
@@ -270,7 +266,7 @@ Art. 14
 1 Auf der Grundlage des Antrags und der Stellungnahme der Akkreditierungskom-
 
 mission verfügt der Leiter der SAS die Erteilung oder die Verweigerung der Akkreditierung.16
-2 ...17
+2 …17
 
 3 Die Akkreditierung kann mit Auflagen verbunden oder unter Bedingungen erteilt
 
@@ -433,8 +429,7 @@ Aussenhandel
 
 2 Soweit im internationalen Abkommen nichts anderes bestimmt ist, gelten:
 
-a.21 für Stellen, die nach anderen Erlassen unmittelbar ermächtigt sind, hoheitliche Prüfungen oder Konformitätsbewertungen durchzuführen oder Anmeldungen oder Zulassungen vorzunehmen, die Artikel 29, 31 Absatz 2, 33
-Absätze 1 und 3, 34–36 und 38;
+a.21 für Stellen, die nach anderen Erlassen unmittelbar ermächtigt sind, hoheitliche Prüfungen oder Konformitätsbewertungen durchzuführen oder Anmeldungen oder Zulassungen vorzunehmen, die Artikel 29, 31 Absatz 2, 33 Absätze 1 und 3, 34–36 und 38;
 b.
 
 für alle anderen Stellen die Artikel 25–38.
@@ -807,7 +802,7 @@ Konformitätsbewertungsstellen44
 
 a.
 
-Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien: ISO/IEC 17 025;
+Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien: ISO/IEC 17025;
 
 b.
 
@@ -837,22 +832,20 @@ betreiben: EN 45011 oder ISO/IEC Guide 65;
 
 g.
 
-allgemeine Anforderungen an Stellen, die Qualitätsmanagementsysteme
-begutachten und zertifizieren: EN 45012 beziehungsweise ISO/IEC Guide
-62;
+allgemeine Anforderungen an Stellen, die Qualitätsmanagementsysteme begutachten und zertifizieren: EN 45012 beziehungsweise ISO/IEC Guide 62;
 
 h.
 
-allgemeine Anforderungen an Stellen, die Umweltmanagementsysteme
-begutachten und zertifizieren: ISO/IEC Guide 66;
+allgemeine Anforderungen an Stellen, die Umweltmanagementsysteme begutachten und zertifizieren: ISO/IEC Guide 66;
 
 i.
 
-allgemeine Kriterien für Stellen, die Personal zertifizieren: ISO/IEC 17 024.
+allgemeine Kriterien für Stellen, die Personal zertifizieren: ISO/IEC 17024.
 
 Fassung gemäss Ziff. II der V vom 10. März 2006 (AS 2006 1089).
 Die in diesem Anhang aufgeführten Normen können bezogen werden bei der
-Schweizerischen Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur.
+Schweizerischen Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur;
+www.snv.ch
 
 15
 
