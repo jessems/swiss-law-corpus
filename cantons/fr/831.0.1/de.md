@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "831.0.1"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/180643/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/180652/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32081"
 format: "pdf"
 ---
@@ -26,21 +26,22 @@ beschliesst:
 1. KAPITEL
 Allgemeine Bestimmungen
 Art. 1
-
 Gegenstand
-
 1 Dieses Gesetz regelt die von den Gemeinden und vom Staat gewährte
-
 Sozialhilfe für Personen, die im Kanton Wohnsitz haben, sich hier
 aufhalten oder vorübergehend hier sind.
 2 Die Bestimmungen der Gesetzgebung des Bundes über die Hilfe an Opfer
 von Straftaten bleiben vorbehalten.
 Art. 2
+
 Zweck
+
 Dieses Gesetz bezweckt, die Eigenständigkeit und die soziale Integration
 bedürftiger Personen zu fördern.
 Art. 3
+
 Begriff
+
 Bedürftig ist, wer sich in sozialen Schwierigkeiten befindet oder für seinen
 Lebensunterhalt nicht hinreichend oder nicht rechtzeitig aus eigenen
 Mitteln aufkommen kann.
@@ -373,14 +374,9 @@ Koordination der Sozialdienste bei.
 6 Es sorgt dafür, dass die Gemeinden, die Sozialdienste und die
 Sozialkommission ihre Aufgaben auf dem Gebiet der Sozialhilfe
 wahrnehmen.
-Art. 21a
-
-b) Revision
-
+Art. 21a b) Revision
 1 Das Amt besorgt periodisch die Revision der Sozialhilfedossiers.
-2
-
-Mit der Revision wird überprüft, ob die für die Sozialhilfe geltenden
+2 Mit der Revision wird überprüft, ob die für die Sozialhilfe geltenden
 Gesetze und Richtsätze richtig angewandt und die vom Staat, von den
 Gemeinden oder vom Bund erteilten Sozialhilfemittel bestimmungsgemäss
 verwendet werden.
@@ -508,15 +504,16 @@ Gesuch
 1 Wer Sozialhilfe beziehen möchte, muss sich an den Sozialdienst wenden,
 
 zu dem seine Wohnsitz- oder Aufenthaltsgemeinde gehört.
+
 9
 
 Sozialhilfe – G
 
 831.0.1
 
-2 Die
+2 Die Krankenhäuser
 
-Krankenhäuser informieren das Kantonale Sozialamt unverzüglich
+informieren das Kantonale Sozialamt unverzüglich
 über den Eintritt von Bedürftigen, die vorübergehend im Kanton sind.
 Art. 24
 
@@ -608,12 +605,14 @@ Altersjahr bezogen wurde, kann nicht verlangt werden.
 leistungspflichtiger Versicherungen oder Dritter gewährt, tritt bis in Höhe
 der erteilten materiellen Hilfe in die Ansprüche des Hilfeempfängers ein.
 Art. 30
+
 b) Bei unrechtmässigem Bezug
-1 Wer infolge unwahrer oder unvollständiger Angaben materielle Hilfe
+infolge unwahrer oder unvollständiger Angaben materielle Hilfe
 erhalten hat, hat den zu Unrecht bezogenen Betrag zurückzuerstatten.
 2 Ein Erlass kann hingegen gewährt werden, wenn der Gesuchsteller
 gutgläubig gehandelt hat und wenn die Rückerstattung des zu Unrecht
 bezogenen Betrages für ihn eine grosse Härte bedeuten würde.
+1 Wer
 
 11
 
@@ -627,11 +626,11 @@ c) Garantie und Verjährung
 
 1 Das Immobilienvermögen von Personen, die eine materielle Hilfe erhalten
 
-haben, wird mit einem gesetzlichen Grundpfand belegt, das ins Grundbuch
-eingetragen werden muss und die Rückerstattung der erteilten materiellen
-Hilfe sowie der allenfalls damit verbundenen Kosten garantiert. Die
-Eintragung dieses Grundpfands wird vom zuständigen Sozialdienst
-verlangt.
+haben, wird mit einem gesetzlichen Grundpfand belegt (Art. 324 EGZGB),
+das ins Grundbuch eingetragen werden muss und die Rückerstattung der
+erteilten materiellen Hilfe sowie der allenfalls damit verbundenen Kosten
+garantiert. Die Eintragung dieses Grundpfands wird vom zuständigen
+Sozialdienst verlangt
 2 Der Anspruch auf Rückerstattung der materiellen Hilfe erlischt zehn Jahre
 nach der letzten Auszahlung der gewährten Hilfe. Bei Eintragung eines
 Grundpfands tritt keine Verjährung ein.
@@ -645,34 +644,37 @@ Finanzierung
 Art. 32
 
 Lastenaufteilung zwischen Staat und Gemeinden
-a) Materielle Hilfe
-Die Kosten für die materielle Hilfe nach Artikel 7 werden je zur Hälfte vom
-Staat und von den Gemeinden getragen; das Bundesrecht und internationale
-Vereinbarungen bleiben vorbehalten.
+a) Materielle Hilfe und Massnahmen zur sozialen Eingliederung
+Die folgenden Ausgaben werden zu 40 % vom Staat und zu 60 % von den
+Gemeinden übernommen, es sei denn, dass die Bundesgesetzgebung oder
+internationale Vereinbarungen etwas anderes vorsehen:
+a) die Kosten der materiellen Hilfe nach Artikel 7;
+b) die Kosten der Eingliederungsmassnahmen nach Artikel 4a Abs. 3.
 Art. 32a
 
-b) Massnahmen zur sozialen Eingliederung und spezialisierte
-Sozialdienste
+b) Ausbildung, Evaluation und spezialisierte Sozialdienste
+
 Die folgenden Ausgaben werden je zur Hälfte vom Staat und den
 Gemeinden übernommen, es sei denn, dass die Bundesgesetzgebung oder
 internationale Vereinbarungen etwas anderes vorsehen:
-a) die Kosten der Eingliederungsmassnahmen nach Artikel 4a Abs. 3;
+a) …
 b) die Ausbildungskosten nach Artikel 21 Abs. 5;
 c) die Evaluationskosten nach Artikel 22a Abs. 3;
 d) die Kosten der spezialisierten Sozialdienste nach Artikel 14 Abs. 1, mit
 Ausnahme derjenigen, die unter die Asyl-Gesetzgebung fallen.
+
+12
+
+Sozialhilfe – G
+
 Art. 33
+
+831.0.1
 
 Kanton
 
 Die Kosten für die materielle Hilfe nach Artikel 8 und für die materielle
 Hilfe, die den Freiburger Bürgern mit Wohnsitz in einem anderen Kanton
-12
-
-Sozialhilfe – G
-
-831.0.1
-
 oder im Ausland gewährt wurde, werden vom Kanton übernommen, sofern
 das Bundesrecht und internationale Vereinbarungen nicht etwas anderes
 vorsehen.
@@ -686,10 +688,16 @@ wird unter allen Gemeinden des Bezirks aufgeteilt, in dem sich der
 Sozialdienst befindet.
 2 Bestehen mehrere Sozialdienste in einem Bezirk, so teilt das Kantonale
 Sozialamt jährlich die Kosten unter allen Gemeinden des Bezirks auf.
-Art. 34a b) Betriebskosten der Sozialdienste
+Art. 34a
+
+b) Betriebskosten der Sozialdienste
+
 Die Betriebskosten der Sozialdienste werden unter allen Gemeinden
 aufgeteilt, die den jeweiligen Sozialdienst eingerichtet haben.
-Art. 34b c) Verteilschlüssel
+Art. 34b
+
+c) Verteilschlüssel
+
 Die Kosten aus diesem Gesetz werden unter den Gemeinden im Verhältnis
 ihrer zivilrechtlichen Bevölkerungszahl aufgeteilt.
 5. KAPITEL
@@ -712,18 +720,22 @@ Art. 37
 Einsprache- und Beschwerdeberechtigung
 
 Einsprache- und beschwerdeberechtigt sind:
-a) die um Sozialhilfe nachsuchende Person;
-b) die als Sozialhilfe-Wohnsitz geltende Gemeinde und das Kantonale
-Sozialamt gegen die Entscheide der Sozialkommissionen;
 13
 
 831.0.1
 
 Sozialhilfe – G
 
+a) die um Sozialhilfe nachsuchende Person;
+b) die als Sozialhilfe-Wohnsitz geltende Gemeinde und das Kantonale
+Sozialamt gegen die Entscheide der Sozialkommissionen;
 c) die Sozialkommissionen gegen die Entscheide nach Artikel 9a.
-Art. 37a Strafbestimmungen
+Art. 37a
+
+Strafbestimmungen
+
 1 Wer materielle Hilfe zu Unrecht, insbesondere aufgrund falscher oder
+
 unvollständiger Angaben, bezieht oder diese zu Zwecken einsetzt, die nicht
 diesem Gesetz entsprechen, kann mit Busse bestraft werden. Ebenfalls mit
 Busse wird bestraft, wer Vorschüsse der Sozialhilfe, die als Vorschuss auf
@@ -738,9 +750,7 @@ dem Justizgesetz.
 6. KAPITEL
 Schluss- und Übergangsbestimmungen
 Art. 38
-
 Aufhebung bisherigen Rechts
-
 Es werden aufgehoben:
 a) das Gesetz vom 17. Juli 1951 über die Armenfürsorge;
 b) der Beschluss vom 12. Dezember 1942 betreffend die Beherbergung
@@ -758,13 +768,13 @@ Art. 40–42a
 
 ...
 Art. 43
+
 Vollzug und Inkrafttreten
+
+1
+
 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er
 bestimmt den Zeitpunkt des Inkrafttretens. 1)
-2 Innerhalb von zwei Jahren nach der Promulgierung dieses Gesetzes
-müssen die Gemeinden alle für die Durchführung dieses Gesetzes
-erforderlichen Massnahmen treffen. Kommen die Gemeinden dieser
-1
 
 14
 
@@ -772,10 +782,19 @@ Sozialhilfe – G
 
 831.0.1
 
+2
+
+Innerhalb von zwei Jahren nach der Promulgierung dieses Gesetzes
+müssen die Gemeinden alle für die Durchführung dieses Gesetzes
+erforderlichen Massnahmen treffen. Kommen die Gemeinden dieser
 Verpflichtung nicht nach, so bildet der Staatsrat die Sozialdienste und die
 Sozialkommissionen auf Kosten der Gemeinden.
 1) Datum des Inkrafttretens: 1. Juli 1994, mit Ausnahme des Artikels 43 Abs. 2,
 
 der schon am 7. April 1992 in Kraft getreten ist (StRB 7.4.1992).
+
+Genehmigung
+Die Änderung vom 8.9.2011 ist vom Eidgenössischen Justiz- und
+Polizeidepartement am 21.12.2011 genehmigt worden.
 
 15
