@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "331.16"
 title: "Verordnung zur Quellensteuer"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/9897/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/9898/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2744"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. Januar 2011
+1. Januar 2012
 
 331.16
 
@@ -85,7 +85,7 @@ Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
 Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
 Fassung vom 21. Oktober 2008 (GS 36.790), in Kraft seit 1. Januar 2009.
 
-86 - 1.1.2011
+88 - 1.1.2012
 
 2
 
@@ -211,13 +211,9 @@ Fassung vom 5. November 1996 (GS 32.615), in Kraft seit 1. Januar 1997.
 Fassung vom 28. November 2000 (GS 33.1416), in Kraft seit 1. Januar 2001.
 Fassung vom 21. Oktober 2008 (GS 36.790), in Kraft seit 1. Januar 2009.
 
-86 - 1.1.2011
+88 - 1.1.2012
 
 4
-
-331.16
-
-5
 
 331.16
 
@@ -228,6 +224,19 @@ sind, erfolgt eine anteilsmässige Rückerstattung der abgezogenen Steuer.1
 Gesuche um Rückerstattung sind spätestens bis Ende März des auf die Fälligkeit der Steuer folgenden Kalenderjahres an die kantonale Steuerverwaltung,
 Bereich Quellensteuer, zu richten.
 
+Zweiter Abschnitt: Natürliche und juristische Personen ohne
+steuerrechtlichen W ohnsitz oder Aufenthalt in der Schw eiz
+
+5
+
+331.16
+
+§ 10
+
+Im Ausland wohnhafte Empfängerinnen und Empfänger von
+Renten
+1
+Soweit keine abweichende staatsvertragliche Regelung besteht, unterliegen die
 Renten nach § 68o bzw. § 68o bis des Steuergesetzes und § 9 der Quellensteuer.
 Die Steuer beträgt 10,5% der Bruttoeinkünfte.1
 2
@@ -235,10 +244,6 @@ W ird die Quellensteuer nicht erhoben, weil die Besteuerung dem anderen
 Vertragsstaat zusteht, so hat sich der Schuldner der steuerbaren Leistung den
 ausländischen W ohnsitz der Empfängerin oder des Empfängers schriftlich
 bestätigen zu lassen und diesen periodisch zu überprüfen.
-
-Zweiter Abschnitt: Natürliche und juristische Personen ohne
-steuerrechtlichen W ohnsitz oder Aufenthalt in der Schw eiz
-
 § 11
 
 §8
@@ -267,12 +272,12 @@ von
 3000 Fr.
 18%
 4
+
 Als Tageseinkünfte gelten die Einkünfte gemäss § 68l des Steuergesetzes,
 aufgeteilt auf die Auftritts- und Probetage.2
 5
 Ist bei Gruppen der Anteil des einzelnen Mitgliedes nicht bekannt oder schwer
 zu ermitteln, wird für die Satzbestimmung das durchschnittliche Tageseinkommen pro Kopf berechnet.
-
 §9
 
 Im Ausland wohnhafte Empfängerinnen und Empfänger von
@@ -280,12 +285,6 @@ privatrechtlichen Vorsorgeleistungen
 Im Ausland wohnhafte Empfängerinnen und Empfänger von Leistungen aus
 schweizerischen privatrechtlichen Einrichtungen der beruflichen Vorsorge oder
 aus anerkannten Formen der gebundenen Selbstvorsorge sind hierfür steuerpflichtig.
-§ 10
-
-Im Ausland wohnhafte Empfängerinnen und Empfänger von
-Renten
-1
-Soweit keine abweichende staatsvertragliche Regelung besteht, unterliegen die
 
 1
 2
@@ -314,7 +313,6 @@ a. innerhalb von drei Jahren seit deren Fälligkeit einen entsprechenden Antrag
 stellt und
 b. dem Antrag eine Bestätigung der zuständigen Steuerbehörde des anspruchsberechtigten Vertragsstaates beilegt, wonach diese von der Kapitalleistung
 Kenntnis hat.
-
 § 12
 
 Arbeitnehmerinnen und Arbeiter bei internationalen
@@ -337,7 +335,7 @@ Fassung vom 18. Dezember 2001 (GS 34.358), in Kraft seit 1. Januar 2002.
 Fassung vom 21. Oktober 2008 (GS 36.790), in Kraft seit 1. Januar 2009.
 Fassung vom 21. Oktober 2008 (GS 36.790), in Kraft seit 1. Januar 2009.
 
-86 - 1.1.2011
+88 - 1.1.2012
 
 6
 
@@ -376,11 +374,11 @@ bei Hypothekargläubigerinnen und
 Hypothekargläubigern
 1000 Fr. im Kalenderjahr:
 bei Renten
-§ 14
+§ 141
 Bezugsprovision
 Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung bei der
-Steuererhebung eine Entschädigung von 4% des abgezogenen Steuerbetrages.
-§ 14a 1
+Steuererhebung eine Entschädigung von 3% des abgezogenen Steuerbetrages.
+§ 14a 2
 Meldepflicht der Arbeitgeber
 Arbeitgeber haben die Beschäftigung von Personen, die nach § 68a oder § 68k
 des Steuergesetzes quellensteuerpflichtig sind, der kantonalen Steuerverwaltung
@@ -408,7 +406,9 @@ Nachbezug und Rückerstattung erfolgen durch die kantonale Steuerverwaltung
 direkt beim Steuerpflichtigen.
 
 1
+2
 
+Fassung vom 29. November 2011 (GS 37.719), in Kraft seit 1. Januar 2012.
 Fassung vom 21. Oktober 2008 (GS 36.790), in Kraft seit 1. Januar 2009.
 
 § 172
@@ -435,4 +435,4 @@ Fassung vom 21. Oktober 2008 (GS 36.790), in Kraft seit 1. Januar 2009.
 GS 31.70
 Der Anhang wird in der Gesetzessammlung nicht publiziert. Er kann auf der kantonalen Steuerverwaltung bezogen werden.
 
-86 - 1.1.2011
+88 - 1.1.2012
