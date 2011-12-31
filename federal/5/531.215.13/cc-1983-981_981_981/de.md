@@ -4,8 +4,8 @@ sr: "531.215.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/981_981_981"
 title: "Verordnung vom 6. Juli 1983 über die Pflichtlagerhaltung von Speiseölen und Speisefetten sowie ihrer Rohstoffe und Halbfabrikate"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/981_981_981/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-981_981_981-20070101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/981_981_981/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-981_981_981-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ und Halbfabrikate
 
 531.215.13
 
-vom 6. Juli 1983 (Stand am 2. August 2006)
+vom 6. Juli 1983 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8, 27, 52 und 55 des Landesversorgungsgesetzes1,2
@@ -32,23 +32,23 @@ Tarifnummer3
 
 ex 1104.3011/3039
 
-1201.0023/0024
-1202.1023/1024,
-2023/2024
+1201.9023/9024
+1202.4123/4124, 4223/4224
 1203.0023/0024
 1204.0023/0024
-1205. 1023/1024, 1053/1054,
+1205.1023/1024, 1053/1054,
 9023/9024, 9053/9054
 1206.0023/0024, 0053/0054
-1207. 2023/2024
+1207.1023/1024
+2923/2924
+3023/3024
 4023/4024
 5023/5024
+6023/6024
+7023/7024
 9114/9115
 9923/9924
-9933/9934
-9943/9944
-9953/9954
-9994/9995
+9984/9985
 
 Warenbezeichnungen
 
@@ -68,21 +68,23 @@ hitzebehandelt, auch geschält
 – Rübsen- oder Rapssamen, auch mit geringem Gehalt
 an Erucasäure
 – Sonnenblumenkerne, auch geschält
+– Palmnüsse und Palmkerne
 – Baumwollsamen
+– Rizinussamen
 – Sesamsamen
 – Senfsamen
+– Saflorsamen (Carthamus tinctorius)
+– Melonensamen
 – Mohnsamen
 – Sheanüsse
-– Palmnüsse und Palmkerne
-– Rizinussamen
-– Saflorsamen
 – andere Ölsaaten und ölhaltige Früchte
 
 AS 1983 981
 1
 SR 531
 2
-Fassung gemäss Ziff. I 3 der V vom 7. Dez. 1998 (AS 1999 303).
+Fassung gemäss Ziff. I 3 der V vom 7. Dez. 1998, in Kraft seit 1. Jan. 1999
+(AS 1999 303).
 3
 Siehe SR 632.10 Anhang
 
@@ -92,9 +94,10 @@ Siehe SR 632.10 Anhang
 
 Tarifnummer
 
-ex 1501.0018, 0019
-ex 1501.0028, 0029
-ex 1502.0091, 0099
+ex 1501.1091, 1099
+ex 1501.2091, 2099
+ex 1501.9091, 9099
+ex 1502.1091/1099, 9091/9099
 ex 1503.0091, 0099
 ex 1504.1098, 1099,
 2091, 2099,
@@ -130,7 +133,7 @@ ex 1516.1091, 1099,
 
 2
 
-Wirtschaftliche Verteidigung
+Wirtschaftliche Landesversorgung
 
 Warenbezeichnungen
 
@@ -138,7 +141,8 @@ III
 Tierische Fette und Öle zu Speisezwecken: Schweinefett
 (einschliesslich Schweineschmalz) und Geflügelfett,
 anderes als solches der Nrn. 0209 oder 1503:
-– Schweinefett (einschliesslich Schweineschmalz)
+– Schweineschmalz
+– anderes Schweinefett
 – Geflügelfett
 Fette von Tieren der Rindvieh, Schaf- oder Ziegengattung, roh oder ausgeschmolzen, auch gepresst oder mit
 Lösungsmitteln ausgezogen
@@ -193,23 +197,57 @@ Kapitels, ausgenommen geniessbare Fette und Öle und
 ihre Fraktionen der Nr. 1516, zu Speisezwecken.4
 
 2 Die réservesuisse ist zuständig für die Bewilligungserteilung.5 Sie verfügt im Auftrag des Bundesamtes für wirtschaftliche Landesversorgung (Bundesamt).
-3 Das
-
-Eidgenössische Volkswirtschaftsdepartement (EVD) bezeichnet im Einvernehmen mit dem Eidgenössischen Finanzdepartement (EFD) die Waren, welche im
-Sinne dieser Verordnung als Rohstoffe und Halbfabrikate zur Herstellung von Speiseölen und Speisefetten betrachtet werden.
-
+3 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)6
+bezeichnet im Einvernehmen mit dem Eidgenössischen Finanzdepartement (EFD)
+die Waren, welche im Sinne dieser Verordnung als Rohstoffe und Halbfabrikate zur
+Herstellung von Speiseölen und Speisefetten betrachtet werden.
 4 Warenmengen bis 20 kg brutto oder 20 Liter können ohne Bewilligung eingeführt
 
-werden.6
+werden.7
 5 Im Reisenden- und Grenzverkehr sind Waren für den privaten Bedarf von der
 
-Bewilligung ausgenommen.7
-Art. 28
+Bewilligung ausgenommen.8
+Art. 29
 
 Bewilligungsverfahren
 
 Es werden Generaleinfuhrbewilligungen erteilt.
-Art. 39
+
+4
+
+5
+
+6
+
+7
+8
+9
+
+Fassung gemäss Ziff. I der V vom 17. Mai 1995 (AS 1995 1801). Bereinigt gemäss
+Art. 3 Ziff. 1 der V vom 25. Okt. 1995 (AS 1995 4932), Anhang Ziff. 3 der V vom
+3. Juli 2001 (AS 2001 2091) und Anhang Ziff. 1 der V vom 22. Dez. 2004 über die
+Änderung des Zolltarifs im Anhang zum Zolltarifgesetz und weitere Erlasse im
+Zusammenhang mit Abkommen vom 26. Oktober 2004 zwischen der Schweiz und der EG
+über landwirtschaftliche Verarbeitungserzeugnisse (AS 2005 503), Anhang 4 Ziff. II 1 der
+V vom 28. Juni 2006 (AS 2006 2995) und Anhang 3 Ziff. 3 der V vom 22. Juni 2011 über
+die Änderung des Zolltarifs, in Kraft seit 1. Jan. 2012 (AS 2011 3331).
+Fassung gemäss Anhang Ziff. 5 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung, in Kraft seit 1. Aug. 2003
+(AS 2003 2167).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Fassung gemäss Ziff. I 3 der V vom 7. Dez. 1998, in Kraft seit 1. Jan. 1999
+(AS 1999 303).
+Eingefügt durch Ziff. I 3 der V vom 7. Dez. 1998, in Kraft seit 1. Jan. 1999
+(AS 1999 303).
+Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
+(AS 1995 1801).
+
+3
+
+531.215.13
+Art. 310
+
+Wirtschaftliche Landesversorgung
 
 Bedingungen für die Bewilligungserteilung
 
@@ -222,37 +260,8 @@ Pflichtlager zu beteiligen.
 
 2 Für Kleinimporte sowie für Waren, die nicht auf Pflichtlager gelegt werden müssen
 
-(Art. 5), können Generaleinfuhrbewilligungen erteilt werden, wenn sich der Impor4
-
-5
-6
-7
-8
-9
-
-Fassung gemäss Ziff. I der V vom 17. Mai 1995 (AS 1995 1801). Bereinigt gemäss
-Art. 3 Ziff. 1 der V vom 25. Okt. 1995 (AS 1995 4932), Anhang Ziff. 3 der V vom
-3. Juli 2001 (AS 2001 2091) und Anhang Ziff. 1 der V vom 22. Dez. 2004 über die
-Änderung des Zolltarifs im Anhang zum Zolltarifgesetz und weitere Erlasse im
-Zusammenhang mit Abkommen vom 26. Oktober 2004 zwischen der Schweiz und der EG
-über landwirtschaftliche Verarbeitungserzeugnisse (AS 2005 503) sowie Anhang 4
-Ziff. II 1 der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2995).
-Fassung gemäss Anhang Ziff. 5 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung (SR 531.12).
-Fassung gemäss Ziff. I 3 der V vom 7. Dez. 1998 (AS 1999 303).
-Eingefügt durch Ziff. I 3 der V vom 7. Dez. 1998 (AS 1999 303).
-Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
-(AS 1995 1801).
-Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
-(AS 1995 1801).
-
-3
-
-531.215.13
-
-Wirtschaftliche Verteidigung
-
-teur durch Unterzeichnung einer Verpflichtung bereit erklärt, die gleichen finanziellen Leistungen zu erbringen, wie sie sich aus dem Pflichtlagervertrag ergeben würden.
-Art. 410
+(Art. 5), können Generaleinfuhrbewilligungen erteilt werden, wenn sich der Importeur durch Unterzeichnung einer Verpflichtung bereit erklärt, die gleichen finanziellen Leistungen zu erbringen, wie sie sich aus dem Pflichtlagervertrag ergeben würden.
+Art. 411
 
 Entzug und Verweigerung von Generaleinfuhrbewilligungen
 
@@ -263,7 +272,7 @@ Art. 5
 
 Ausmass und Qualität der Pflichtlager
 
-Das EVD bestimmt nach Anhören der beteiligten Wirtschaftskreise:
+Das WBF bestimmt nach Anhören der beteiligten Wirtschaftskreise:
 a.
 
 die Waren, die gelagert werden müssen;
@@ -279,31 +288,52 @@ Pflichtlagerverträge
 
 Die Einzelheiten der Pflichtlagerhaltung werden durch einheitlich lautende Verträge
 zwischen dem Bundesamt und den Pflichtlagerhaltern geordnet.
-Art. 711
+
+10
+11
+
+4
+
+Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
+(AS 1995 1801).
+Fassung gemäss Anhang Ziff. 5 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung, in Kraft seit 1. Aug. 2003
+(AS 2003 2167).
+
+Pflichtlagerhaltung von Speiseölen und Speisefetten
+sowie ihrer Rohstoffe und Halbfabrikate
+
+531.215.13
+
+Art. 712
 Art. 8
 
 Meldepflicht
 
-Der Pflichtlagerhalter muss periodisch, entsprechend den Weisungen des EVD, seine
+Der Pflichtlagerhalter muss periodisch, entsprechend den Weisungen des WBF, seine
 gesamten Lagerbestände (Pflichtlager und freiwillig angelegte Vorräte) an den in
 Artikel 1 aufgeführten Waren melden.
 Art. 9
 
 Schlussbestimmungen
 
-1 Das EVD und das EFD werden mit dem Vollzug beauftragt.
-2 Der Bundesratsbeschluss vom 16. Juli 196212 über die Vorratshaltung an Speise-
+1 Das WBF und das EFD werden mit dem Vollzug beauftragt.
+2 Der Bundesratsbeschluss vom 16. Juli 196213 über die Vorratshaltung an Speise-
 
 ölen, Speisefetten sowie Rohstoffen und Halbfabrikaten zu deren Herstellung wird
 aufgehoben.
 3 Diese Verordnung tritt am 1. September 1983 in Kraft.
 
-10
-11
 12
+13
 
-4
-
-Fassung gemäss Anhang Ziff. 5 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung (SR 531.12).
-Aufgehoben durch Ziff. I der V vom 17. Mai 1995 (AS 1995 1801).
+Aufgehoben durch Ziff. I der V vom 17. Mai 1995, mit Wirkung seit 1. Juli 1995
+(AS 1995 1801).
 [AS 1962 854, 1967 1985 Ziff. I 1, 2, 1972 129 Ziff. I Bst. a]
+
+5
+
+531.215.13
+
+6
+
+Wirtschaftliche Landesversorgung
