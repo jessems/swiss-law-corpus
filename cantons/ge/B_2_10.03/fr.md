@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 2 10.03"
 title: "Règlement relatif à l’édition de la Feuille d’avis officielle de la République et canton de Genève"
 lang: "fr"
-version: "2011-07-07"
-source: "https://www.lexfind.ch/tolv/177938/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/177940/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31657"
 format: "pdf"
 ---
@@ -81,9 +81,9 @@ Rectifications
 
 4 D’éventuelles rectifications de la Feuille d'avis officielle peuvent être opérées sur la version électronique, sur décision de la chancellerie d’Etat, et moyennant une inscription
 mentionnant la date et la cause de la rectification.
-Art. 12(43) Jours de publication
-La Feuille d’avis officielle paraît 3 fois par semaine, soit le lundi, le mercredi et le vendredi, à l’exception des jours fériés officiels. Chaque feuille porte un numéro d’ordre, dont la série
-commence avec l’année. Les jours de publication, l’adjudicataire s’engage à livrer à la chancellerie d’Etat une version électronique, libre de droit, de la Feuille d’avis officielle du jour.
+Art. 12(46) Jours de publication
+La Feuille d’avis officielle paraît 2 fois par semaine, soit le mardi et le vendredi à l’exception des jours fériés officiels. Chaque feuille porte un numéro d’ordre, dont la série commence
+avec l’année. La version électronique de la Feuille d’avis officielle doit être en ligne les jours de publication à 9 h.
 Art. 13(46) Distribution
 1 Chaque numéro de la Feuille d’avis officielle doit, le jour même de sa publication, être distribué à chaque abonné par la poste au premier courrier du matin.
 2 Chaque numéro de la Feuille d’avis officielle doit également être disponible dans les kiosques à journaux du canton de Genève.
@@ -106,9 +106,10 @@ prévu à l’article 16 sauf si la demande en est faite par la chancellerie d�
 6 Les bons à tirer des textes rédactionnels et de la Une sont remis par la chancellerie d’Etat à l’adjudicataire au plus tard à 14 h le jour qui précède celui de la publication. (46)
 Art. 18(45) Dommages-intérêts
 En cas de non-insertion d’un texte remis dans les délais, l’adjudicataire est tenu de respecter les conditions générales de l’Association des Sociétés suisses de Publicité.
-Art. 19(46) Edition spéciale tous ménages
-Une édition spéciale tous ménages est éditée à l’occasion de certaines élections organisées dans le canton de Genève, selon les instructions de la chancellerie d’Etat. Elle est
-distribuée à tous les ménages du canton de Genève.
+Art. 19 Edition spéciale tous ménages
+1 Une édition spéciale tous ménages est éditée à l’occasion de certaines élections organisées dans le canton de Genève, selon les instructions de la chancellerie d’Etat. Elle est
+distribuée à tous les ménages du canton de Genève.(46)
+2 Les frais d’impression et de distribution ainsi que les recettes de ces éditions spéciales sont partagées à parts égales entre l’adjudicataire et la chancellerie d’Etat. (46)
 Art. 20(46) Compositions conservées
 L’adjudicataire est tenu de conserver, par tous les moyens techniques appropriés, les fichiers de mise en page des éditions de la Feuille d’avis officielle, en vue de leur réimpression
 jusqu’à un délai de 5 ans. Les fichiers sources sont ensuite remis sous format électronique à la chancellerie d’Etat.
@@ -123,12 +124,12 @@ d) comportant des critiques ou paroles blessantes ou à caractère polémique;
 e) concernant des loteries ou entreprises non autorisées par l’Etat;
 f) à caractère confessionnel. (45)
 2 En dérogation à l’alinéa 1, lettre a, l’adjudicataire met à disposition des partis ou groupements qui présentent des candidats et en vue de présenter leurs programmes, selon l’ordre
-des numéros de dépôt de leurs listes, une surface maximum de 290 mm de large sur 145 mm de haut dans les numéros spéciaux de la Feuille d’avis officielle adressés à tous les
-ménages du canton et édités à l’occasion des élections du Grand Conseil, du Conseil d’Etat ou des Chambres fédérales; les frais de ces insertions sont assurés par l’adjudicataire.(31)
+des numéros de dépôt de leurs listes, une surface maximum d’une demi-page dans les numéros spéciaux de la Feuille d’avis officielle adressés à tous les ménages du canton et édités
+à l’occasion des élections du Grand Conseil, du Conseil d’Etat ou des Chambres fédérales. (46)
 3 Pour toutes les mesures d’application des dispositions du présent article et pour les interdictions décidées par le Conseil d’Etat, dont le droit à cet égard est réservé, l’adjudicataire
 doit se conformer strictement aux ordres qui lui sont donnés par la chancellerie d’Etat.(45)
-4 La chancellerie tranche, sur la demande de l’adjudicataire, les cas douteux qui lui sont soumis en autorisant ou en refusant l’insertion par annotation écrite. Elle peut en outre en tout
-temps interdire à l’adjudicataire de procéder à une insertion impropre à la publication ou qui ne lui convient pas.(45)
+4 La chancellerie d'Etat tranche, sur la demande de l’adjudicataire, les cas douteux qui lui sont soumis en autorisant ou en refusant l’insertion par annotation écrite. Elle peut en outre en
+tout temps interdire à l’adjudicataire de procéder à une insertion impropre à la publication ou qui ne lui convient pas.(45)
 Art. 22 Responsabilité de l’adjudicataire
 1 L’adjudicataire peut toujours exiger la signature de l’auteur d’un texte qu’il juge devoir entraîner pour lui une responsabilité légale.
 2 L’adjudicataire doit exiger qu’il lui soit donné la preuve de l’identité de ceux qui en demandent l’insertion et que ces derniers lui remettent la déclaration écrite qu’ils en prennent la
@@ -371,4 +372,7 @@ a. : 26/2
 n.t. : 1, 2/1, 4/2, 10, 17/4, 18, 20, 21/1, 21/3, 22/4, 24, 25, 30/1, 31/1b, 32;
 a. : 6, 7/2 phr. 2-3, 11, 26
 46. n. : 6, 10 (note), 11, 17/5, 17/6, 19/1, 26, 33A;
-n.t. : 1, 3/1, 4/3, 5/1, 7/2, 13, 17/2, 17/3, 17/4, 20, 22/4, 23, 24/2, 25, 27, 28
+n.t. : 1, 3/1, 4/3, 5/1, 7/2, 13, 17/2, 17/3, 17/4, 20, 22/4, 23, 24/2, 25, 27, 28;
+n. : 19/2; n.t. : 12, 21/2
+
+01.01.2012
