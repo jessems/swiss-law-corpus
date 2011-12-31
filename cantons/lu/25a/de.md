@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "25a"
 title: "Verordnung zum Registergesetz"
 lang: "de"
-version: "2011-03-01"
-source: "https://www.lexfind.ch/tolv/62208/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/62211/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11757"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 25a
 Verordnung
 zum Registergesetz (Registerverordnung)
-vom 27. November 2009* (Stand 1. März 2011)
+vom 27. November 2009* (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 9, 10 Absatz 5, 11 Absatz 4, 20 Absatz 3 und 22 des Registergesetzes
@@ -152,6 +152,14 @@ Im Namen des Regierungsrates
 Der Präsident: Max Pfister
 Der Staatsschreiber: Markus Hodel
 
+4
+
+Nr. 25a
+
+Nr. 25a
+
+5
+
 Anhang 11
 Zugriffsberechtigungen kantonale Einwohnerplattform
 (§ 9 Registergesetz; § 4 Registerverordnung)
@@ -171,6 +179,8 @@ M5
 
 M6
 
+M7
+
 Gemeindenummer und -name des Bundesamts für Statistik
 
 X
@@ -185,7 +195,6 @@ X
 
 X
 
-M7
 X
 
 Amtlicher Name (Nachname)
@@ -642,7 +651,11 @@ X
 
 X = Berechtigung
 
-Fassung gemäss Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 56).
+Fassung gemäss Änderung vom 29. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 362).
+
+6
+
+Nr. 25a
 
 A1-2 Ereignisgruppen
 Ereignisgruppen
@@ -718,6 +731,10 @@ Spezial
 
 Konfessionswechsel
 
+Nr. 25a
+
+7
+
 A1-3 Zugriffsberechtigung Stellen
 Merkmalsgruppe
 
@@ -725,18 +742,13 @@ Stellen
 Lustat Statistik Luzern
 Zentrale Statistikstelle und registerführende Stelle
 
-Identifikatoren
-
-Historie Export
-
-Abo
-
 Ereignisgruppen
 
 Raum
 
 (1)
 
+Identifikatoren
 (2)
 
 (3)
@@ -791,6 +803,10 @@ X
 
 AHVN EGID EWID
 
+Historie Export
+
+Abo
+
 Gemeinden
 Einwohnerkontrolle
 
@@ -837,6 +853,26 @@ X
 
 –
 
+M2
+
+X
+
+–
+
+–
+
+B bis F
+
+KT
+
+X
+
+X
+
+X
+
+Bildungs- und Kulturdepartement
+DS Berufs- und Weiterbildung: Fachstelle Stipendien
 Finanzdepartement
 DS Finanzen
 
@@ -890,15 +926,15 @@ X
 
 –
 
-B
+B, E
 
 KT
 
-–
+X
 
 X
 
-–
+X
 
 M7
 
@@ -951,8 +987,6 @@ M6
 B, E
 
 KT
-
-–
 
 –
 
@@ -1037,6 +1071,26 @@ X
 X
 
 X
+
+Luzerner Psychiatrie
+
+M5
+
+X
+
+–
+
+–
+
+A, E
+
+KT
+
+–
+
+–
+
+–
 
 Ausgleichskasse Luzern
 
@@ -1136,11 +1190,13 @@ X
 
 –
 
+–
+
 Strassenverkehrsamt
 
 M5
 
-–
+X
 
 –
 
@@ -1236,26 +1292,6 @@ X
 
 –
 
-Schlichtungsbehörde für Miete und Pacht
-
-M7
-
-X
-
-X
-
-X
-
-B
-
-KT
-
-–
-
-–
-
-–
-
 Staatsanwaltschaft
 
 M2
@@ -1336,7 +1372,7 @@ X
 
 –
 
-Amtsgerichte, Arbeitsgericht, Kriminalgericht
+Bezirksgerichte, Arbeitsgericht, Kriminalgericht
 
 M2
 
@@ -1396,11 +1432,31 @@ X
 
 –
 
-Gesundheits- und Sozialdepartement
+Schlichtungsbehörde für Miete und Pacht
 
-Justiz- und Sicherheitsdepartement
+M7
+
+X
+
+X
+
+X
+
+B
+
+KT
 
 –
+
+–
+
+–
+
+Gesundheits- und Sozialdepartement
+
+–
+
+Justiz- und Sicherheitsdepartement
 
 Gerichte
 
@@ -1417,6 +1473,10 @@ X = Berechtigung
 (7) Historie: Berechtigung, bisherige Verläufe einer Person auf den Merkmalen zu verfolgen, für die Zugriffsberechtigung besteht
 (8) Export: Berechtigung zum elektronischen Export von Daten (das Ausdrucken von Listen ist für alle Stellen möglich)
 (9) Abo: Berechtigung zum automatischen Bezug von Daten und Ereignismeldungen im Abonnement
+
+8
+
+Nr. 25a
 
 Anhang 2 1
 Zugriffsberechtigungen kantonales Gebäude- und Wohnungsregister
@@ -1655,6 +1715,8 @@ X
 
 X
 
+X
+
 –
 
 Anzahl separate Räume
@@ -1663,7 +1725,6 @@ X
 
 X
 
-X
 X
 
 –
@@ -1938,6 +1999,21 @@ X
 
 –
 
+Gemeindenummer und -name des Bundesamts für Statistik
+
+Gebäude
+
+Wohnungen
+
+1
+
+Fassung gemäss Änderung vom 29. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 362).
+
+Nr. 25a
+
+9
+
+Bauprojekte und Baustatistik
 Angaben zu Bauprojekten
 
 X
@@ -1966,21 +2042,9 @@ X
 
 –
 
-Gemeindenummer und -name des Bundesamts für Statistik
-
-Gebäude
-
-Wohnungen
-
-Bauprojekte und Baustatistik
-
 – = keine Berechtigung
 
-1
-
 X = Berechtigung
-
-Fassung gemäss Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 56).
 
 A2-2 Ereignisgruppen
 Ereignisgruppen
@@ -2018,27 +2082,16 @@ Bauprojekte
 
 Änderung während Bauprojektphase
 
+10
+
+Nr. 25a
+
 A2-3 Zugriffsberechtigung Stellen
 Merkmalsgruppe
-
-Stellen
-
-Identifikatoren
-EGID
-
-EWID
 
 Ereignisgruppen
 
 Raum
-
-Historie Export
-
-Abo
-
-(1)
-
-(2)
 
 (3)
 
@@ -2051,8 +2104,6 @@ Abo
 (7)
 
 (8)
-
-M1
 
 X
 
@@ -2068,7 +2119,21 @@ X
 
 X
 
-Baubewilligungsbehörde
+M1
+
+X
+
+X
+
+A, B, C
+
+GD
+
+X
+
+X
+
+X
 
 M1
 
@@ -2086,26 +2151,27 @@ X
 
 X
 
+Identifikatoren
+EGID
+
+EWID
+
+(1)
+
+(2)
+
+M1
+
+Baubewilligungsbehörde
 Einwohnerkontrolle
 
-M1
-
-X
-
-X
-
-A, B, C
-
-GD
-
-X
-
-X
-
-X
-
+Stellen
 Lustat Statistik Luzern
 Zentrale Statistikstelle und registerführende Stelle
+
+Historie Export
+
+Abo
 
 Gemeinden
 
@@ -2202,6 +2268,9 @@ X
 
 –
 
+DS Verkehr und Infrastruktur (vif): Planung Strassen,
+Lärmschutz
+
 M5
 
 X
@@ -2217,6 +2286,8 @@ KT
 X
 
 –
+
+DS vif: Naturgefahren
 
 M5
 
@@ -2265,6 +2336,28 @@ X
 X
 
 X
+
+Ausgleichskasse Luzern
+
+M2
+
+X
+
+X
+
+A, B
+
+KT
+
+X
+
+X
+
+X
+
+IV-Stelle Luzern
+DS Lebensmittelkontrolle und Veterinärwesen:
+Veterinärwesen
 
 M4
 
@@ -2352,24 +2445,6 @@ X
 
 –
 
-Schlichtungsbehörde für Miete und Pacht
-
-M4
-
-X
-
-X
-
-A, B
-
-KT
-
-–
-
-–
-
-–
-
 Gebäudeversicherung Luzern
 
 M2
@@ -2388,20 +2463,6 @@ X
 
 X
 
-DS Verkehr und Infrastruktur (vif): Planung Strassen,
-Lärmschutz
-DS vif: Naturgefahren
-Bildungs- und Kulturdepartement
-DS Hochschulbildung, Kultur und Sport: Denkmalpflege
-Finanzdepartement
-DS Steuern
-Gesundheits- und Sozialdepartement
-IV-Stelle Luzern
-DS Lebensmittelkontrolle und Veterinärwesen:
-Veterinärwesen
-Justiz- und Sicherheitsdepartement
-
-Gerichte
 Verwaltungsgericht
 
 M4
@@ -2456,6 +2517,35 @@ X
 
 –
 
+Schlichtungsbehörde für Miete und Pacht
+
+M4
+
+X
+
+X
+
+A, B
+
+KT
+
+–
+
+–
+
+–
+
+Bildungs- und Kulturdepartement
+DS Hochschulbildung und Kultur:
+Denkmalpflege
+Finanzdepartement
+DS Steuern
+Gesundheits- und Sozialdepartement
+
+Justiz- und Sicherheitsdepartement
+
+Gerichte
+
 – = keine Berechtigung
 
 X = Berechtigung
@@ -2469,7 +2559,11 @@ X = Berechtigung
 (7) Export: Berechtigung zum elektronischen Export von Daten (das Ausdrucken von Listen ist für alle Stellen möglich)
 (8) Abo: Berechtigung zum automatischen Bezug von Daten und Ereignismeldungen im Abonnement
 
+Nr. 25a
+
+11
 Anhang 3 1
+
 Zugriffsberechtigungen kantonales Betriebs- und Unternehmensregister
 (§ 11 Registergesetz, § 4 Registerverordnung)
 A3-1 Merkmalsgruppen
@@ -2908,6 +3002,10 @@ X = Berechtigung
 
 Fassung gemäss Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 56).
 
+12
+
+Nr. 25a
+
 A3-2
 
 Ereignisgruppen
@@ -2942,8 +3040,10 @@ C
 
 Änderung statistischer und technischer Merkmale
 
+Nr. 25a
 A3-3
 
+13
 Zugriffsberechtigung Stellen
 Merkmalsgruppe
 
