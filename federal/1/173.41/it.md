@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/72"
 title: "Legge del 20 marzo 2009 sul Tribunale federale dei brevetti (LTFB)"
 short: "LTFB"
 lang: "it"
-version: "2011-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/72/20111205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-72-20111205-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/72/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-72-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul Tribunale federale dei brevetti
 173.41
 
 (LTFB)
-del 20 marzo 2009 (Stato 5 dicembre 2011)
+del 20 marzo 2009 (Stato 1° gennaio 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 191a capoverso 3 della Costituzione federale1;
@@ -414,6 +414,7 @@ l’esecuzione delle decisioni che ha adottato in competenza esclusiva.
 2 Gli competono anche altre azioni civili in materia brevettuale, in particolare quelle
 
 riguardanti il diritto a un brevetto o la cessione di brevetti. La competenza del Tribunale federale dei brevetti non esclude quella dei giudici cantonali.
+
 5
 6
 
@@ -669,12 +670,14 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore: 1° marzo 201013
-Gli art. 21, 23, 26–32 e 34–41 entrano in vigore ulteriormente.
+Data dell’entrata in vigore: 1° marzo 201013
+Art. 21, 23, 26–32 e 34–41: 1° gennaio 201214
 
 13
+14
 
 DCF del 16 dic. 2009
+O dell’11 mag. 2011 (RU 2011 2241).
 
 11
 
@@ -687,9 +690,9 @@ Allegato
 
 Modifica del diritto vigente
 Le leggi qui appresso sono modificate come segue:
-… 14
+…15
 
-14
+15
 
 12
 

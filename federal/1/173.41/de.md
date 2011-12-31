@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/72"
 title: "Bundesgesetz vom 20. März 2009 über das Bundespatentgericht (Patentgerichtsgesetz, PatGG)"
 short: "PatGG"
 lang: "de"
-version: "2011-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/72/20111205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-72-20111205-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/72/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-72-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 173.41
 
 (Patentgerichtsgesetz, PatGG)
-vom 20. März 2009 (Stand am 5. Dezember 2011)
+vom 20. März 2009 (Stand am 1. Januar 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 191a Absatz 3 der Bundesverfassung1,
@@ -81,9 +81,9 @@ Art. 6
 
 Tagungs- und Dienstort
 
-Das Bundespatentgericht tagt am Sitz des Bundesverwaltungsgerichts. Dieser Tagungsort gilt auch als Dienstort für die hauptamtlichen Richterinnen und Richter, die
-Gerichtsschreiberinnen und Gerichtsschreiber sowie das Personal für administrative
-Hilfsarbeiten.
+Das Bundespatentgericht tagt am Sitz des Bundesverwaltungsgerichts. Dieser
+Tagungsort gilt auch als Dienstort für die hauptamtlichen Richterinnen und Richter,
+die Gerichtsschreiberinnen und Gerichtsschreiber sowie das Personal für administrative Hilfsarbeiten.
 Art. 7
 
 Besonderer Tagungsort
@@ -379,8 +379,7 @@ diesen oder einzelnen dieser Aufgaben betrauen.
 
 3 Wenn die rechtlichen oder tatsächlichen Verhältnisse es erfordern, kann die Ein-
 
-zelrichterin beziehungsweise der Einzelrichter bei Gesuchen um vorsorgliche Massnahmen mit zwei weiteren Richterinnen oder Richtern in Dreierbesetzung entscheiden. Ist das Verständnis eines technischen Sachverhalts für den Entscheid von
-besonderer Bedeutung, muss in Dreierbesetzung entschieden werden.
+zelrichterin beziehungsweise der Einzelrichter bei Gesuchen um vorsorgliche Massnahmen mit zwei weiteren Richterinnen oder Richtern in Dreierbesetzung entscheiden. Ist das Verständnis eines technischen Sachverhalts für den Entscheid von besonderer Bedeutung, muss in Dreierbesetzung entschieden werden.
 Art. 24
 
 Gerichtsschreiberinnen und Gerichtsschreiber
@@ -681,15 +680,17 @@ Referendum und Inkrafttreten
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
 Datum des Inkrafttretens: 1. März 201013
-die Art. 21, 23, 26–32 und 34–41 treten zu einem späteren Zeitpunkt in Kraft.
+Die Art. 21, 23, 26–32 und 34–41 treten am 1. Januar 2012 in Kraft.14
 
 11
 12
 13
+14
 
 SR 272
 AS 2010 6413
 BRB vom 16. Dez. 2009
+AS 2011 2241
 
 11
 
@@ -702,9 +703,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…14
+…15
 
-14
+15
 
 12
 
