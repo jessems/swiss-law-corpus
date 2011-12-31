@@ -3,42 +3,58 @@ jurisdiction: "FR"
 number: "780.31"
 title: "Verordnung über den kantonalen Verkehrsplan"
 lang: "de"
-version: "2006-04-01"
-source: "https://www.lexfind.ch/tolv/18549/de"
+version: "2012-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/780.31/versions/5406/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4334"
-format: "pdf"
+format: "lexwork"
 ---
 
 780.31
-Verordnung
-vom 28. März 2006
 
-über den kantonalen Verkehrsplan
+Verordnung über den kantonalen Verkehrsplan
+
+vom 28.03.2006 (Fassung in Kraft getreten am 01.01.2012)
 
 Der Staatsrat des Kantons Freiburg
+
 gestützt auf das Verkehrsgesetz vom 20. September 1994;
-gestützt auf den Bericht 227 des Staatsrats an den Grossen Rat vom 31.
-Oktober 2005 über die Änderung des kantonalen Richtplans infolge der
-Erstellung des kantonalen Verkehrsplans;
+
+gestützt auf den Bericht 227 des Staatsrats an den Grossen Rat vom 31. Oktober 2005 über die Änderung des kantonalen Richtplans infolge der Erstellung des kantonalen Verkehrsplans;
+
 auf Antrag der Volkswirtschaftsdirektion,
 
 beschliesst:
-Art. 1
-1 Der kantonale Verkehrsplan wird verabschiedet.
-2
 
-Bei dessen Umsetzung wird den finanziellen Möglichkeiten der
-Gemeinwesen Rechnung getragen.
-Art. 2
+###### Art. 1
 
-1 Die Volkswirtschaftsdirektion wird mit dem Vollzug dieser Verordnung
+<sup>1</sup> Der kantonale Verkehrsplan wird verabschiedet.
 
-beauftragt.
-2 Das Amt für Verkehr und Energie (VEA) ist für die Verwaltung und die
+<sup>2</sup> Bei dessen Umsetzung wird den finanziellen Möglichkeiten der Gemeinwesen Rechnung getragen.
 
-Nachführung des kantonalen Verkehrsplans zuständig. Der Verkehrsplan
-wird beim VEA aufbewahrt, wo er eingesehen werden kann.
-Art. 3
-Diese Verordnung tritt am 1. April 2006 in Kraft.
+###### Art. 2
 
-1
+<sup>1</sup> Die Raumplanungs-, Umwelt- und Baudirektion wird mit dem Vollzug dieser Verordnung beauftragt.
+
+<sup>2</sup> Das Amt für Mobilität ist für die Verwaltung und die Nachführung des kantonalen Verkehrsplans zuständig. Der Verkehrsplan wird beim VEA aufbewahrt, wo er eingesehen werden kann.
+
+###### Art. 3
+
+<sup>1</sup> Diese Verordnung tritt am 1. April 2006 in Kraft.
+
+2006_026
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 28.03.2006 | Erlass | Grunderlass | 01.04.2006 | 2006_026 |
+| 06.12.2011 | Art. 2 | geändert | 01.01.2012 | 2011_135 |
+| 11.05.2012 | Art. 2 | geändert | 01.04.2006 | 2006_026a |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 28.03.2006 | 01.04.2006 | 2006_026 |
+| Art. 2 | geändert | 06.12.2011 | 01.01.2012 | 2011_135 |
+| Art. 2 | geändert | 11.05.2012 | 01.04.2006 | 2006_026a |
