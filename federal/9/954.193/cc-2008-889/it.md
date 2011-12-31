@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/889"
 title: "Ordinanza del 25 ottobre 2008 dell'Autorità federale di vigilanza sui mercati finanziari sulle borse e il commercio di valori mobiliari (Ordinanza FINMA sulle borse, OBVM-FINMA)"
 short: "OBVM-FINMA"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/889/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-889-20090101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/889/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-889-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 dell’Autorità federale di vigilanza sui mercati finanziari
 sulle borse e il commercio di valori mobiliari
 (Ordinanza FINMA sulle borse, OBVM-FINMA)
-del 25 ottobre 2008 (Stato 1° gennaio 2009)
+del 25 ottobre 2008 (Stato 1° gennaio 2012)
 
 L’Autorità federale di vigilanza sui mercati finanziari (FINMA),
 visti gli articoli 15 capoverso 3, 20 capoverso 5 e 32 capoversi 2 e 6 della legge
@@ -314,8 +314,21 @@ d.
 
 tutte le altre circostanze che permettono di conseguire il diritto di voto connesso ai titoli di partecipazione, ad eccezione del rilascio di procure esclusivamente per la rappresentanza a un’assemblea generale.
 
-4 Le partecipazioni che nel corso di un solo giorno di borsa (intraday) e provvisoriamente raggiungono, superano o scendono al di sotto di un limite non devono
-essere dichiarate.
+4 Non vi è alcun obbligo di dichiarazione se:
+
+a.
+
+un limite di cui è stato dichiarato il raggiungimento è in seguito superato
+senza che il limite successivo sia raggiunto o superato;
+
+b.
+
+un limite di cui è stato dichiarato il raggiungimento o il superamento è nuovamente raggiunto, a seguito di una flessione, senza che il limite successivo
+sia raggiunto o superato;
+
+c.
+
+nel corso di un solo giorno di borsa (intraday), temporaneamente si raggiunge, si supera o si scende al di sotto di un limite.2
 
 Art. 10
 
@@ -351,22 +364,26 @@ cipazione globale sono esclusi dall’obbligo di dichiarazione.
 5 Devono per contro essere dichiarate le modifiche nella composizione della cerchia
 
 di persone e nella natura dell’intesa o del gruppo.
+2
+
+Nuovo testo giusta il n. I dell’O della FINMA del 23 nov. 2011, in vigore dal 1° gen.
+2012 (RU 2011 6285).
+
+5
+
+954.193
 Art. 11
+
+Borse e commercio di valori immobiliari
 
 Sorgere dell’obbligo di dichiarazione
 (art. 20 cpv. 1 e 5 LBVM)
 
 1 L’obbligo di dichiarazione sorge non appena sia costituito il diritto all’acquisto o
+
 all’alienazione di titoli di partecipazione (negozio obbligatorio). L’intenzione di
 acquisto o alienazione non origina l’obbligo di dichiarazione, a condizione che non
 comporti obblighi giuridici.
-
-5
-
-954.193
-
-Borse e commercio di valori immobiliari
-
 2 Se si raggiunge, si supera o si scende al disotto di un limite in seguito all’aumento,
 
 alla riduzione o alla ristrutturazione del capitale societario, l’obbligo di dichiarazione nasce con la relativa pubblicazione sul Foglio svizzero di commercio.
@@ -416,15 +433,16 @@ Prestito di valori mobiliari e operazioni analoghe
 
 mobiliari accompagnata da un obbligo di riacquisto (operazioni di riporto) o le
 cessioni in garanzia con trapasso della proprietà devono essere dichiarate.
-2È
-
-soggetta all’obbligo di dichiarazione unicamente la parte contraente che,
-nell’ambito di tali operazioni, detiene temporaneamente i valori mobiliari, in particolare:
-
 6
 
 Ordinanza FINMA sulle borse
 
+954.193
+
+2È
+
+soggetta all’obbligo di dichiarazione unicamente la parte contraente che,
+nell’ambito di tali operazioni, detiene temporaneamente i valori mobiliari, in particolare:
 a.
 
 il mutuatario nelle operazioni di prestito;
@@ -436,8 +454,6 @@ l’acquirente nel caso di operazioni con obbligo di riacquisto; e
 c.
 
 il destinatario della garanzia nel caso di cessioni in garanzia.
-
-954.193
 
 3 Al termine della transazione, se si raggiunge oppure si scende al disotto di un
 
@@ -492,12 +508,10 @@ a.
 
 se si raggiunge, si supera o si scende al di sotto di un limite:
 1. in seguito a un aumento, una riduzione o una ristrutturazione del capitale societario,
-2. in caso di acquisto e alienazione di titoli di partecipazione propri da
-parte di una società,
-
 7
 
 954.193
+2.
 3.
 
 4.
@@ -507,8 +521,10 @@ b.
 
 Borse e commercio di valori immobiliari
 
+in caso di acquisto e alienazione di titoli di partecipazione propri da
+parte di una società,
 in caso di acquisto e alienazione di titoli di partecipazione per portafogli collettivi interni ai sensi dell’articolo 4 della legge del 23 giugno
-20062 sugli investimenti collettivi (LICol); questi titoli devono essere
+20063 sugli investimenti collettivi (LICol); questi titoli devono essere
 annoverati tra i titoli detenuti dalla banca o dal commerciante di valori
 mobiliari per proprio conto,
 soltanto in virtù della quota dei diritti di voto (esercitabili o no) rappresentati dalle azioni, a prescindere dal fatto che la quota totale dei diritti
@@ -526,7 +542,7 @@ Investimenti collettivi di capitale
 
 1 Gli obblighi di dichiarazione relativi alle partecipazioni in investimenti collettivi di
 
-capitale approvati secondo la LICol3 devono essere adempiuti dal titolare dell’autorizzazione (art. 13 cpv. 2 lett. a–d LICol nonché art. 15 in combinato disposto con
+capitale approvati secondo la LICol4 devono essere adempiuti dal titolare dell’autorizzazione (art. 13 cpv. 2 lett. a–d LICol nonché art. 15 in combinato disposto con
 l’art. 120 cpv. 1 LICol).
 2 Per l’adempimento dell’obbligo di dichiarazione sono applicabili i seguenti prin-
 
@@ -553,14 +569,13 @@ d.
 ogni segmento di un investimento collettivo di capitale aperto multi-comparto costituisce un investimento collettivo di capitale a sé stante ai sensi del
 capoverso 1.
 
-3 Gli investimenti collettivi di capitale esteri che non sono autorizzati per la distribu-
+3 Per gli investimenti collettivi di capitale esteri che non sono autorizzati per la
 
-zione possono adempiere il loro obbligo di dichiarazione conformemente ai capoversi 1 e 2 se hanno preventivamente dimostrato al competente organo per la pubblicità di essere indipendenti dal gruppo e tale prova della loro indipendenza è
-confermata dalla competente autorità di vigilanza.
-4 Indicazioni circa l’identità degli investitori non sono necessarie.
-
-2
+distribuzione, la direzione del fondo o la società possono adempiere l’obbligo di
+dichiarazione secondo i capoversi 1 e 2 nella misura in cui non sono dipendenti da
+un gruppo. La direzione del fondo o la società è considerata indipendente se può
 3
+4
 
 8
 
@@ -569,9 +584,44 @@ RS 951.31
 
 Ordinanza FINMA sulle borse
 
-Art. 18
-
 954.193
+
+esercitare liberamente i diritti di voto legati ai titoli di partecipazione da essa amministrati. Ciò presuppone segnatamente:
+a.
+
+l’indipendenza personale: le persone della direzione del fondo o della
+società incaricate di esercitare il diritto di voto operano in modo autonomo
+rispetto alla società madre del gruppo e alle società da essa controllate;
+
+b.
+
+l’indipendenza organizzativa: tramite le sue strutture organizzative, il
+gruppo garantisce che:
+1. la società madre del gruppo e le altre società da essa controllate non
+influiscano, per mezzo di direttive o in altro modo, sull’esercizio dei
+diritti di voto della direzione del fondo o della società, e
+2. tra la direzione del fondo o la società e la società madre del gruppo o
+altre società da essa controllate non vengano scambiate o diffuse informazioni che possono ripercuotersi sull’esercizio del diritto di voto.5
+
+3bis Nei casi di cui al capoverso 3, il gruppo deve presentare al competente organo
+per la pubblicità i seguenti documenti:
+
+a.
+
+un elenco delle denominazioni delle direzioni di fondi o delle società; qualsiasi modifica dell’elenco deve essere segnalata;
+
+b.
+
+una dichiarazione in base alla quale i requisiti di indipendenza di cui al
+capoverso 3 sono soddisfatti e rispettati.6
+
+3ter Nei casi di cui al capoverso 3, il competente organo per la pubblicità può richie-
+
+dere in qualsiasi momento ulteriori documenti a comprova del fatto che i requisiti di
+indipendenza sono soddisfatti e rispettati.7
+4 Indicazioni circa l’identità degli investitori non sono necessarie.
+
+Art. 18
 
 Banche e commercianti di valori mobiliari
 (art. 20 cpv. 5 LBVM)
@@ -580,6 +630,11 @@ Banche e commercianti di valori mobiliari
 
 devono comprendere nel calcolo delle posizioni di acquisto (art. 12 cpv. 1 lett. a) e
 delle posizioni di vendita (art. 12 cpv. 1 lett. b) i titoli di partecipazione e gli strumenti finanziari che:
+
+5
+6
+7
+
 a.
 
 detengono nel loro portafoglio commerciale, se tale quota non raggiunge il
@@ -591,7 +646,19 @@ detengono nell’ambito di prestiti di valori mobiliari, di cessioni in garanzia
 di operazioni di riporto, se tale quota non raggiunge il 5 per cento dei diritti
 di voto;
 
+Nuovo testo giusta il n. I dell’O della FINMA del 23 nov. 2011, in vigore dal 1° gen.
+2012 (RU 2011 6285).
+Introdotto dal n. I dell’O della FINMA del 23 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6285).
+Introdotto dal n. I dell’O della FINMA del 23 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6285).
+
+9
+
+954.193
 c.
+
+Borse e commercio di valori immobiliari
 
 detengono esclusivamente per fini di conteggio o per lo svolgimento di operazioni, e per tre giorni di borsa al massimo.
 
@@ -611,7 +678,7 @@ Procedura di offerta pubblica d’acquisto
 
 O-COPA), l’offerente e chi con esso agisce d’intesa o come gruppo organizzato
 sono sottoposti unicamente agli obblighi di dichiarazione previsti dal capitolo 8
-dell’ordinanza commissionale OPA del 21 agosto 20084 (O-COPA).
+dell’ordinanza commissionale OPA del 21 agosto 20088 (O-COPA).
 2 Dopo la conclusione della procedura di offerta pubblica d’acquisto, le persone
 
 assoggettate all’obbligo di dichiarazione secondo il capoverso 1 devono nuovamente
@@ -629,16 +696,6 @@ pubblicità competente prima della transazione prevista.
 
 nare anche richieste concernenti operazioni già concluse.
 
-4
-
-RS 954.195.1
-
-9
-
-954.193
-
-Borse e commercio di valori immobiliari
-
 Sezione 2: Dichiarazione e pubblicazione
 Art. 21
 
@@ -646,6 +703,10 @@ Contenuto della dichiarazione
 (art. 20 cpv. 5 LBVM)
 
 1 La dichiarazione contiene le seguenti indicazioni:
+
+8
+
+10
 
 a.
 
@@ -656,9 +717,16 @@ circostanza senza indicare la quota dei diritti di voto;
 
 b.
 
-i fatti che originano l’obbligo di dichiarazione, quali l’acquisto, l’alienazione, il prestito di valori mobiliari e le operazioni analoghe ai sensi dell’articolo 14, l’esercizio o il mancato esercizio di strumenti finanziari ai sensi dell’articolo 15, la modifica del capitale sociale, la decisione di un
-tribunale o di un’autorità, la motivazione di un’intesa comune o una modifica nella composizione di un gruppo;
+i fatti che originano l’obbligo di dichiarazione, quali l’acquisto, l’alienazione, il prestito di valori mobiliari e le operazioni analoghe ai sensi del-
 
+RS 954.195.1
+
+Ordinanza FINMA sulle borse
+
+954.193
+
+l’articolo 14, l’esercizio o il mancato esercizio di strumenti finanziari ai sensi dell’articolo 15, la modifica del capitale sociale, la decisione di un tribunale o di un’autorità, la motivazione di un’intesa comune o una modifica
+nella composizione di un gruppo;
 c.
 
 momento (data) dell’acquisto, dell’alienazione o dell’intesa, con il quale si è
@@ -680,9 +748,6 @@ persona di contatto competente.
 2 Oltre alle indicazioni di cui al capoverso 1, nei casi elencati qui di seguito occorre
 
 fornire pure le seguenti indicazioni:
-
-10
-
 a.
 
 nel caso di operazioni effettuate d’intesa o come gruppo organizzato secondo l’articolo 10: le indicazioni di cui all’articolo 10 capoversi 3 e 5;
@@ -705,37 +770,37 @@ una borsa svizzera: il numero di valore dei titoli (ISIN);
 d.
 
 nel caso di strumenti finanziari secondo l’articolo 15 non ammessi al negozio in una borsa svizzera: l’indicazione delle condizioni essenziali quali:
+1. l’identità dell’emittente,
+2. il sottostante,
+3. il rapporto di opzione,
+4. il prezzo di esercizio,
+5. il termine di esercizio,
+6. le modalità di esercizio;
 
-Ordinanza FINMA sulle borse
-
-1.
-2.
-3.
-4.
-5.
-6.
 e.
 
-954.193
-
-l’identità dell’emittente,
-il sottostante,
-il rapporto di opzione,
-il prezzo di esercizio,
-il termine di esercizio,
-le modalità di esercizio;
-
 nel caso di strumenti finanziari secondo l’articolo 15 capoverso 2: il rinvio
-all’applicazione di questa disposizione.
+all’applicazione di questa disposizione;
+
+11
+
+954.193
+f.9
+
+Borse e commercio di valori immobiliari
+
+nel caso di investimenti collettivi di capitale secondo l’articolo 17 capoverso 3: l’indicazione che i requisiti di cui all’articolo 17 capoverso 3bis sono
+soddisfatti.
 
 3 In caso di acquisto o alienazione indiretti (art. 9) la dichiarazione deve contenere le
 
 indicazioni complete sia per l’acquirente o l’alienante diretto sia per l’acquirente o
 l’alienante indiretto. Dalla dichiarazione devono risultare i rapporti tra l’avente
 economicamente diritto e l’acquirente o l’alienante diretto.
-4 Ogni modifica delle indicazioni dichiarate dev’essere annunciata senza indugio al
-competente organo per la pubblicità e alla società.
+4 Ogni modifica delle indicazioni dichiarate deve essere annunciata al competente
 
+organo per la pubblicità e alla società entro quattro giorni di borsa dal sorgere
+dell’obbligo di dichiarazione.10
 Art. 22
 
 Termini
@@ -772,17 +837,23 @@ dichiarazione ai media elettronici. La pubblicazione deve essere trasmessa simul
 4 Qualora una società ometta una pubblicazione o effettui una pubblicazione erronea
 
 o incompleta, gli organi per la pubblicità possono pubblicare immediatamente le
-informazioni prescritte e imputare alla società i costi originati dalla misura sostitu-
+informazioni prescritte e imputare alla società i costi originati dalla misura sostitutiva. Possono rendere pubblici i motivi della misura sostitutiva. La società
+dev’esserne preventivamente informata.
+9
+10
 
-11
+12
+
+Introdotta dal n. I dell’O della FINMA del 23 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6285).
+Nuovo testo giusta il n. I dell’O della FINMA del 23 nov. 2011, in vigore dal 1° gen.
+2012 (RU 2011 6285).
+
+Ordinanza FINMA sulle borse
+
+Art. 24
 
 954.193
-
-Borse e commercio di valori immobiliari
-
-tiva. Possono rendere pubblici i motivi della misura sostitutiva. La società
-dev’esserne preventivamente informata.
-Art. 24
 
 Deroghe e agevolazioni
 (art. 20 cpv. 5 e 21 LBVM)
@@ -843,15 +914,16 @@ Procedura
 (art. 24) devono essere corredate di un esposto dei fatti, di una domanda e di una
 motivazione. L’esposto dei fatti dev’essere documentato con i giustificativi adeguati
 e contenere tutte le indicazioni di cui all’articolo 21.
-12
-
-Ordinanza FINMA sulle borse
-
-954.193
-
 2 L’organo per la pubblicità emana una raccomandazione a destinazione del richie-
 
 dente; la raccomandazione deve essere motivata e comunicata anche alla FINMA.
+
+13
+
+954.193
+
+Borse e commercio di valori immobiliari
+
 3 L’organo per la pubblicità può indirizzare le sue raccomandazioni alla società.
 
 Sono fatti salvi interessi essenziali del richiedente, in particolare i segreti d’affari.
@@ -872,10 +944,14 @@ l’organo per la pubblicità le chiede di emanare una decisione.
 5 Se vuole statuire essa stessa in una causa, la FINMA lo dichiara entro cinque giorni
 
 di borsa.
-6 Il richiedente deve motivare il rifiuto di una raccomandazione per scritto entro
+6 Il richiedente deve motivare il rifiuto di una raccomandazione per scritto alla
 
-cinque giorni di borsa all’organo per la pubblicità. L’organo per la pubblicità può
-prorogare tale termine. Gli atti devono essere trasmessi alla FINMA.
+FINMA entro cinque giorni di borsa. Su richiesta, la FINMA può prorogare tale
+termine.11
+7 Nei casi di cui al capoverso 4, la FINMA apre immediatamente un procedimento e
+
+ne informa l’organo per la pubblicità e le parti. Nel contempo invita l’organo per la
+pubblicità a trasmetterle gli atti.12
 Art. 27
 
 Indagini
@@ -902,18 +978,27 @@ Principio
 
 È soggetto all’obbligo di presentare un’offerta chiunque acquisti direttamente o
 indirettamente titoli di partecipazione superando in tal modo il limite legale o statutario conformemente all’articolo 32 capoverso 1 LBVM (limite).
+11
+12
+
+14
+
+Nuovo testo giusta il n. I dell’O della FINMA del 23 nov. 2011, in vigore dal 1° gen.
+2012 (RU 2011 6285).
+Introdotto dal n. I dell’O della FINMA del 23 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6285).
+
+Ordinanza FINMA sulle borse
+
 Art. 30
+
+954.193
 
 Acquisto indiretto
 (art. 32 cpv. 1 e 6 LBVM)
 
 L’articolo 9 capoverso 3 è applicabile per analogia all’acquisto indiretto di partecipazioni della società mirata soggette all’obbligo di presentare un’offerta.
-13
-
-954.193
 Art. 31
-
-Borse e commercio di valori immobiliari
 
 Operazioni effettuate d’intesa o come gruppo organizzato
 (art. 32 cpv. 1, 3 e 6 LBVM)
@@ -957,7 +1042,13 @@ del 50 per cento dei diritti di voto, quest’obbligo è trasferito all’acquir
 partecipazione compresa tra il 33⅓ e il 50 per cento dei diritti di voto, se
 l’acquirente è esonerato ai sensi dell’articolo 32 capoverso 3 LBVM dall’obbligo di
 presentare un’offerta.
+
+15
+
+954.193
 Art. 35
+
+Borse e commercio di valori immobiliari
 
 Ristabilimento dell’obbligo di presentare un’offerta
 (art. 32 cpv. 6 LBVM)
@@ -966,14 +1057,7 @@ Chi, dopo l’entrata in vigore della LBVM, detenendo almeno il 50 per cento dei
 diritti di voto di una società, riduce la sua partecipazione a meno del 50 per cento,
 deve presentare un’offerta secondo l’articolo 32 LBVM, qualora successivamente
 superi di nuovo il limite del 50 per cento.
-
-14
-
-Ordinanza FINMA sulle borse
-
 Art. 36
-
-954.193
 
 Offerta obbligatoria e condizioni
 (art. 32 cpv. 1, 3 e 6 LBVM)
@@ -1015,6 +1099,8 @@ Deroghe di ordine generale
 
 1 L’obbligo di presentare un’offerta decade se:
 
+16
+
 a.
 
 il limite è superato nell’ambito di un risanamento a seguito di una riduzione
@@ -1030,6 +1116,10 @@ avvenga anche effettivamente entro questo termine. In casi motivati, la
 Commissione delle offerte pubbliche di acquisto può, su richiesta, prorogare
 il termine.
 
+Ordinanza FINMA sulle borse
+
+954.193
+
 2 La richiesta di deroga secondo il capoverso 1 deve essere dichiarata alla Commis-
 
 sione delle offerte pubbliche di acquisto. Quest’ultima apre un procedimento amministrativo entro cinque giorni di borsa se ha motivo di presumere che le condizioni
@@ -1037,13 +1127,7 @@ del capoverso 1 non siano adempiute.
 3 La richiesta di deroga conformemente all’articolo 32 capoverso 3 LBVM non deve
 
 essere dichiarata.
-
-15
-
-954.193
 Art. 39
-
-Borse e commercio di valori immobiliari
 
 Deroghe speciali
 (art. 32 cpv. 2 e 6 LBVM)
@@ -1097,19 +1181,18 @@ borsa degli ultimi 60 giorni di borsa prima della pubblicazione dell’offerta, 
 
 dividendi o le transazioni di capitale, occorse durante questo periodo che influenzano considerevolmente il corso. Un organo di controllo (art. 25 LBVM) conferma in
 un rapporto l’adeguatezza delle rettifiche e indica le basi del calcolo.
+17
+
+954.193
+
+Borse e commercio di valori immobiliari
+
 4 Se i titoli di partecipazione quotati non sono liquidi prima della pubblicazione
 
 dell’offerta, rispettivamente dell’annuncio preliminare, un organo di controllo
 (art. 25 LBVM) procede alla loro valutazione. L’organo di controllo indica nel suo
 rapporto i metodi e le basi del calcolo.
-
-16
-
-Ordinanza FINMA sulle borse
-
 Art. 41
-
-954.193
 
 Prezzo dell’acquisto anteriore
 (art. 32 cpv. 4–6 LBVM)
@@ -1153,20 +1236,21 @@ liari.
 2 È ammesso il pagamento mediante permuta di valori mobiliari, purché sia offerta
 
 l’alternativa del pagamento in contanti.
+
+18
+
+Ordinanza FINMA sulle borse
+
 Art. 44
+
+954.193
 
 Valutazione dei valori mobiliari
 (art. 32 cpv. 4–6 LBVM)
 
 Per la determinazione del valore dei valori mobiliari offerti in permuta si applica per
 analogia l’articolo 40 capoversi 2–4.
-
-17
-
-954.193
 Art. 45
-
-Borse e commercio di valori immobiliari
 
 Deroghe
 (art. 32 cpv. 4–6 LBVM)
@@ -1195,7 +1279,7 @@ Art. 47
 
 Diritto previgente: abrogazione
 
-L’ordinanza della CFB del 25 giugno 19975 sulle borse (OBVM-CFB) è abrogata.
+L’ordinanza della CFB del 25 giugno 199713 sulle borse (OBVM-CFB) è abrogata.
 Art. 48
 
 Disposizioni transitorie
@@ -1204,30 +1288,34 @@ Disposizioni transitorie
 2 Le dichiarazioni relative a fatti che si verificano dopo l’entrata in vigore della
 
 presente ordinanza possono essere effettuate, facendone menzione all’atto della
-dichiarazione e della pubblicazione, entro il 30 giugno 2009 secondo il diritto anteriore (art. 9–23 OBVM-CFB6).
-
-5
-6
-
-18
+dichiarazione e della pubblicazione, entro il 30 giugno 2009 secondo il diritto anteriore (art. 9–23 OBVM-CFB14).
+13
+14
 
 [RU 1997 2045, 2005 5671, 2007 2953 5759]
 [RU 1997 2045, 2007 2953 5759]
 
-Ordinanza FINMA sulle borse
-
-Art. 49
+19
 
 954.193
+Art. 48a15
+
+Borse e commercio di valori immobiliari
+
+Disposizione transitoria della modifica del 23 novembre 2011
+
+Ai fini dell’applicazione dell’articolo 23 capoverso 1, la società deve designare
+come tali, entro il 1° ottobre 2012, le dichiarazioni più recenti di persone soggette
+all’obbligo di dichiarazione pubblicate sulla piattaforma elettronica pubblica.
+Art. 49
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2009.
 
-19
-
-954.193
+15
 
 20
 
-Borse e commercio di valori immobiliari
+Introdotto dal n. I dell’O della FINMA del 23 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6285).

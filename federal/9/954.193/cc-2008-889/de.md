@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/889"
 title: "Verordnung vom 25. Oktober 2008 der Eidgenössischen Finanzmarktaufsicht über die Börsen und den Effektenhandel (Börsenverordnung-FINMA, BEHV-FINMA)"
 short: "BEHV-FINMA"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/889/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-889-20090101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/889/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-889-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der Eidgenössischen Finanzmarktaufsicht
 954.193
 
 (Börsenverordnung-FINMA, BEHV-FINMA)
-vom 25. Oktober 2008 (Stand am 1. Januar 2009)
+vom 25. Oktober 2008 (Stand am 1. Januar 2012)
 
 Die Eidgenössische Finanzmarktaufsicht (FINMA),
 gestützt auf die Artikel 15 Absatz 3, 20 Absatz 5 sowie 32 Absätze 2 und 6 des
@@ -315,10 +315,24 @@ d.
 
 alle anderen Vorgänge, die im Ergebnis das Stimmrecht über die Beteiligungspapiere vermitteln können, ausgenommen die Erteilung von Vollmachten ausschliesslich zur Vertretung an einer Generalversammlung.
 
-4 Ein
+4 Keine Meldepflicht entsteht, wenn:
 
-vorübergehendes Erreichen, Über- oder Unterschreiten eines Grenzwertes
-innerhalb eines Börsentages (Intraday) ist nicht zu melden.
+a.
+
+das Erreichen eines Grenzwerts gemeldet worden ist und dieser überschritten
+wird, ohne dass der nächsthöhere Grenzwert erreicht oder überschritten
+wird;
+
+b.
+
+das Erreichen oder Überschreiten eines Grenzwerts gemeldet worden ist und
+dieser von oben wieder erreicht wird, ohne dass der nächsthöhere Grenzwert
+erreicht oder überschritten worden ist;
+
+c.
+
+ein Grenzwert innerhalb eines Börsentages (Intraday) vorübergehend erreicht, über- oder unterschritten wird.3
+
 Art. 10
 
 Handeln in gemeinsamer Absprache oder als organisierte Gruppe
@@ -329,6 +343,8 @@ Handeln in gemeinsamer Absprache oder als organisierte Gruppe
 tensweise im Hinblick auf den Erwerb oder die Veräusserung von Beteiligungspapieren oder die Ausübung von Stimmrechten mit Dritten durch Vertrag oder
 andere organisierte Vorkehren abstimmt.
 2 Eine Abstimmung der Verhaltensweise liegt namentlich vor bei:
+
+3
 
 a.
 
@@ -343,6 +359,15 @@ c.
 der Zusammenfassung von natürlichen oder juristischen Personen durch die
 Mehrheit von Stimmrechten oder Kapitalanteilen oder durch eine Beherrschung auf andere Weise zu einem Konzern oder einer Unternehmensgruppe.
 
+Fassung gemäss Ziff. I der V der FINMA vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6285).
+
+5
+
+954.193
+
+Börsen und Effektenhandel
+
 3 Wer
 
 in gemeinsamer Absprache oder als organisierte Gruppe handelt, hat die
@@ -355,13 +380,7 @@ gemeldet haben, sind von der Meldepflicht ausgenommen.
 5 Zu melden sind demgegenüber Änderungen in der Zusammensetzung des Perso-
 
 nenkreises und der Art der Absprache oder der Gruppe.
-
-5
-
-954.193
 Art. 11
-
-Börsen und Effektenhandel
 
 Entstehen der Meldepflicht
 (Art. 20 Abs. 1 und 5 BEHG)
@@ -405,20 +424,20 @@ Bst. b),
 2 Die Grenzwerte sind gestützt auf die Gesamtzahl der Stimmrechte gemäss dem
 
 Eintrag im Handelsregister zu berechnen.
-Art. 13
-
-Nutzniessung
-(Art. 20 Abs. 1 und 5 BEHG)
-
-Die Begründung oder die Beendigung einer Nutzniessung ist hinsichtlich der Meldepflicht dem Erwerb oder der Veräusserung von Beteiligungspapieren gleichgestellt.
 
 6
 
 Börsenverordnung-FINMA
 
-Art. 14
+Art. 13
 
 954.193
+
+Nutzniessung
+(Art. 20 Abs. 1 und 5 BEHG)
+
+Die Begründung oder die Beendigung einer Nutzniessung ist hinsichtlich der Meldepflicht dem Erwerb oder der Veräusserung von Beteiligungspapieren gleichgestellt.
+Art. 14
 
 Effektenleihe und vergleichbare Geschäfte
 (Art. 20 Abs. 1 und 5 BEHG)
@@ -477,16 +496,16 @@ erwerben, wenn diese im Hinblick auf ein öffentliches Kaufangebot erworben,
 veräussert oder eingeräumt (geschrieben) werden. Dies wird vermutet, wenn die
 Anrechte oder Anwartschaften aus solchen Finanzinstrumenten zusammen mit den
 übrigen Erwerbspositionen nach Artikel 12 Absatz 1 Buchstabe a den Stimmrechtsanteil von 15 Prozent übersteigen.
-3 Die Ausübung oder Nichtausübung von nach den Absätzen 1 und 2 gemeldeten
-
-Finanzinstrumenten ist erneut zu melden, wenn dadurch Grenzwerte erreicht, überoder unterschritten werden.
-
 7
 
 954.193
-Art. 16
 
 Börsen und Effektenhandel
+
+3 Die Ausübung oder Nichtausübung von nach den Absätzen 1 und 2 gemeldeten
+
+Finanzinstrumenten ist erneut zu melden, wenn dadurch Grenzwerte erreicht, überoder unterschritten werden.
+Art. 16
 
 Weitere zu meldende Tatbestände
 (Art. 20 Abs. 1 und 5 BEHG)
@@ -500,7 +519,7 @@ ein Grenzwert erreicht, über- oder unterschritten wird:
 Gesellschaft,
 3. bei Erwerb und Veräusserung von Beteiligungspapieren für interne
 Sondervermögen nach Artikel 4 des Kollektivanlagengesetzes vom
-23. Juni 20063 (KAG); sie sind den eigenen Beständen der Bank oder
+23. Juni 20064 (KAG); sie sind den eigenen Beständen der Bank oder
 des Effektenhändlers zuzurechnen,
 4. durch den Stimmrechtsanteil der Aktien (ob ausübbar oder nicht) allein,
 unabhängig davon, ob der gesamte Stimmrechtsanteil unter Berücksichtigung der Finanzinstrumente nach Artikel 15 einen Grenzwert erreicht,
@@ -521,13 +540,13 @@ Kollektive Kapitalanlagen
 1 Die
 
 Meldepflichten für Beteiligungen genehmigter kollektiver Kapitalanlagen
-gemäss KAG4 sind durch den Bewilligungsträger5 (Art. 13 Abs. 2 Bst. a–d KAG
+gemäss KAG5 sind durch den Bewilligungsträger6 (Art. 13 Abs. 2 Bst. a–d KAG
 sowie Art. 15 i.V.m. Art. 120 Abs. 1 KAG) zu erfüllen.
 2 Für die Erfüllung der Meldepflicht gilt:
 
-3
 4
 5
+6
 
 8
 
@@ -542,15 +561,6 @@ b.
 Für Fondsleitungen in einem Konzern besteht keine Konsolidierungspflicht
 mit dem Konzern.
 
-c.
-
-Bei einer fremdverwalteten Investmentgesellschaft mit variablem Kapital
-(SICAV) hat die Fondsleitung die Meldepflichten für diese zu erfüllen.
-
-d.
-
-Jedes Teilvermögen einer offenen kollektiven Kapitalanlage mit Teilvermögen gilt als einzelne kollektive Kapitalanlage im Sinne von Absatz 1.
-
 SR 951.31
 SR 951.31
 Weil es sich bei den Bewilligungsträgern überwiegend um Gesellschaften handelt, wird
@@ -560,14 +570,68 @@ Börsenverordnung-FINMA
 
 954.193
 
-3 Nicht zum Vertrieb genehmigte ausländische kollektive Kapitalanlagen können
+c.
 
-ihre Meldepflicht gemäss den Absätzen 1 und 2 erfüllen, sofern sie vorab gegenüber
-der zuständigen Offenlegungsstelle den Nachweis erbringen, dass sie vom Konzern
-unabhängig sind und dieser Unabhängigkeitsnachweis durch die zuständige Aufsichtsbehörde bestätigt wird.
+Bei einer fremdverwalteten Investmentgesellschaft mit variablem Kapital
+(SICAV) hat die Fondsleitung die Meldepflichten für diese zu erfüllen.
+
+d.
+
+Jedes Teilvermögen einer offenen kollektiven Kapitalanlage mit Teilvermögen gilt als einzelne kollektive Kapitalanlage im Sinne von Absatz 1.
+
+3 Für nicht zum Vertrieb genehmigte ausländische kollektive Kapitalanlagen kann
+
+die Fondsleitung oder die Gesellschaft ihre Meldepflicht nach den Absätzen 1 und 2
+erfüllen, sofern sie nicht von einem Konzern abhängig ist. Als unabhängig gilt die
+Fondsleitung oder die Gesellschaft, wenn sie die Stimmrechte der von ihr verwalteten Beteiligungspapiere nach freiem Ermessen ausüben kann. Dies setzt namentlich
+Folgendes voraus:
+a.
+
+Personelle Unabhängigkeit: Die mit der Ausübung des Stimmrechts betrauten Personen der Fondsleitung oder der Gesellschaft handeln unabhängig
+von der Konzernobergesellschaft und von Gesellschaften, die von ihr beherrscht werden.
+
+b.
+
+Organisatorische Unabhängigkeit: Der Konzern gewährleistet durch seine
+Organisationsstrukturen, dass:
+1. die Konzernobergesellschaft und andere Gesellschaften, die von ihr beherrscht werden, nicht in Form von Weisungen oder in anderer Weise
+auf die Stimmrechtsausübung der Fondsleitung oder der Gesellschaft
+einwirken, und
+2. zwischen der Fondsleitung oder der Gesellschaft und der Konzernobergesellschaft oder anderen Gesellschaften, die von ihr beherrscht werden, keine Informationen ausgetauscht oder verbreitet werden, die sich
+auf die Stimmrechtsausübung auswirken können.7
+
+3bis In den Fällen nach Absatz 3 muss der Konzern der zuständigen Offenlegungsstelle folgende Dokumente vorlegen:
+
+a.
+
+eine Liste mit den Namen der Fondsleitungen oder der Gesellschaften; Änderungen der Liste sind nachzuliefern;
+
+b.
+
+eine Erklärung, wonach die Anforderungen an die Unabhängigkeit nach Absatz 3 erfüllt und eingehalten werden.8
+
+3ter In den Fällen nach Absatz 3 kann die zuständige Offenlegungsstelle jederzeit
+
+weitere Belege für die Erfüllung und Einhaltung der Anforderungen an die Unabhängigkeit verlangen.9
 4 Angaben über die Identität der Anleger und Anlegerinnen sind nicht erforderlich.
 
+7
+8
+9
+
+Fassung gemäss Ziff. I der V der FINMA vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6285).
+Eingefügt durch Ziff. I der V der FINMA vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6285).
+Eingefügt durch Ziff. I der V der FINMA vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6285).
+
+9
+
+954.193
 Art. 18
+
+Börsen und Effektenhandel
 
 Banken und Effektenhändler
 (Art. 20 Abs. 5 BEHG)
@@ -604,26 +668,13 @@ Art. 19
 
 1 Während des Übernahmeverfahrens (Art. 31 BEHG; Art. 38 UEV) gelten für den
 
-Anbieter6 sowie die mit ihm in gemeinsamer Absprache oder als organisierte Gruppe handelnden Personen ausschliesslich die Meldepflichten des 8. Kapitels der
-Übernahmeverordnung vom 21. August 20087 (UEV).
+Anbieter10 sowie die mit ihm in gemeinsamer Absprache oder als organisierte Gruppe handelnden Personen ausschliesslich die Meldepflichten des 8. Kapitels der
+Übernahmeverordnung vom 21. August 200811 (UEV).
 2 Meldepflichtige nach Absatz 1 haben nach Abschluss des Übernahmeverfahrens
 
 der zuständigen Offenlegungsstelle ihre Positionen gemäss den Bestimmungen
 dieser Verordnung neu zu melden.
-
-6
-7
-
-Weil es sich bei den Anbietern überwiegend um Gesellschaften handelt, wird hier auf die
-sprachliche Gleichbehandlung verzichtet.
-SR 954.195.1
-
-9
-
-954.193
 Art. 20
-
-Börsen und Effektenhandel
 
 Vorabentscheid
 (Art. 20 Abs. 6 BEHG)
@@ -634,6 +685,19 @@ pflicht sind grundsätzlich rechtzeitig vor dem beabsichtigten Geschäft an die 
 2 Auf Gesuche für bereits abgeschlossene Geschäfte kann die zuständige Offen-
 
 legungsstelle ausnahmsweise eintreten.
+
+10
+11
+
+10
+
+Weil es sich bei den Anbietern überwiegend um Gesellschaften handelt, wird hier auf die
+sprachliche Gleichbehandlung verzichtet.
+SR 954.195.1
+
+Börsenverordnung-FINMA
+
+954.193
 
 2. Abschnitt: Meldung und Veröffentlichung
 Art. 21
@@ -678,9 +742,6 @@ zuständige Kontaktperson.
 2 Die Angaben nach Absatz 1 sind in folgenden Fällen namentlich mit nachstehen-
 
 den Angaben zu ergänzen:
-
-10
-
 a.
 
 beim Handeln in gemeinsamer Absprache oder als organisierte Gruppe nach
@@ -691,14 +752,7 @@ b.
 bei Rechtsgeschäften nach Artikel 14:
 1. Stimmrechtsanteil, Art und Anzahl der übertragenen Beteiligungspapiere oder Finanzinstrumente nach Artikel 15 und der mit diesen verbundenen Stimmrechte,
 2. die Natur des Rechtsgeschäfts,
-
-Börsenverordnung-FINMA
-
-3.
-
-954.193
-
-der für die Rückübertragung vereinbarte Zeitpunkt, oder, falls hierfür
+3. der für die Rückübertragung vereinbarte Zeitpunkt, oder, falls hierfür
 ein Wahlrecht eingeräumt wurde, ob dieses der meldepflichtigen Vertragspartei nach Artikel 14 Absatz 2 oder der Gegenpartei zukommt;
 
 c.
@@ -706,12 +760,18 @@ c.
 bei Finanzinstrumenten nach Artikel 15, die an einer Schweizer Börse zum
 Handel zugelassen sind: die Wertpapierkennnummer (ISIN);
 
+11
+
+954.193
+
+Börsen und Effektenhandel
+
 d.
 
 bei Finanzinstrumenten nach Artikel 15, die nicht an einer Schweizer Börse
 zum Handel zugelassen sind: die Angabe der wesentlichen Bedingungen
 wie:
-1. die Identität des Emittenten8,
+1. die Identität des Emittenten12,
 2. den Basiswert,
 3. das Bezugsverhältnis,
 4. den Ausübungspreis,
@@ -720,15 +780,18 @@ wie:
 
 e.
 
-bei Finanzinstrumenten nach Artikel 15 Absatz 2: der Hinweis auf die Anwendung dieser Bestimmung.
+bei Finanzinstrumenten nach Artikel 15 Absatz 2: der Hinweis auf die Anwendung dieser Bestimmung;
 
+f.13 bei kollektiven Kapitalanlagen nach Artikel 17 Absatz 3: der Hinweis, dass
+die Anforderungen nach Artikel 17 Absatz 3bis erfüllt sind.
 3 Bei einem indirekten Erwerb oder einer indirekten Veräusserung (Art. 9) hat die
 
 Meldung die vollständigen Angaben sowohl für die direkt erwerbende oder veräussernde Person als auch die indirekt erwerbende oder veräussernde Person zu enthalten. Die Beziehungen zwischen der wirtschaftlich berechtigten Person und der direkt
 erwerbenden oder veräussernden Person müssen aus der Meldung hervorgehen.
 4 Jede Änderung der gemeldeten Angaben ist der zuständigen Offenlegungsstelle
 
-und der Gesellschaft unverzüglich zu melden.
+und der Gesellschaft innert vier Börsentagen nach Entstehen der Meldepflicht zu
+melden.14
 Art. 22
 
 Fristen
@@ -745,17 +808,24 @@ Meldung zu veröffentlichen.
 nach Entstehen der Meldepflicht sowohl die Meldung an die zuständige Offenlegungsstelle gemäss Absatz 1 als auch die Veröffentlichung gemäss Absatz 2 und
 Artikel 23 vorzunehmen.
 
-8
+12
+13
+14
+
+12
 
 Weil es sich bei den Emittenten überwiegend um Gesellschaften handelt, wird hier auf die
 sprachliche Gleichbehandlung verzichtet.
+Eingefügt durch Ziff. I der V der FINMA vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6285).
+Fassung gemäss Ziff. I der V der FINMA vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6285).
 
-11
+Börsenverordnung-FINMA
 
-954.193
 Art. 23
 
-Börsen und Effektenhandel
+954.193
 
 Veröffentlichung
 (Art. 20 Abs. 5 und Art. 21 BEHG)
@@ -818,11 +888,11 @@ Börsen in ihrer Organisation eine besondere Stelle vor (Offenlegungsstelle). Di
 bearbeitet auch Gesuche um Vorabentscheid (Art. 20) sowie um Ausnahmen und
 Erleichterungen (Art. 24).
 
-12
-
-Börsenverordnung-FINMA
+13
 
 954.193
+
+Börsen und Effektenhandel
 
 2 Ist die Errichtung einer solchen Stelle unverhältnismässig, so kann diese Aufgabe
 
@@ -872,21 +942,32 @@ die Offenlegungsstelle sie um einen Entscheid ersucht.
 Börsentagen.
 6 Die Ablehnung einer Empfehlung hat der Gesuchsteller oder die Gesuchstellerin
 
-innert fünf Börsentagen mit einer schriftlichen Eingabe an die Offenlegungsstelle zu
-begründen. Die Offenlegungsstelle kann diese Frist verlängern. Die Akten sind an
-die FINMA weiterzuleiten.
+innert fünf Börsentagen mit einer schriftlichen Eingabe an die FINMA zu begründen. Die FINMA kann diese Frist für die Begründung auf Gesuch hin verlängern.15
+7 In den Fällen nach Absatz 4 eröffnet die FINMA unverzüglich ein Verfahren und
+
+zeigt dies der Offenlegungsstelle sowie den Parteien an. Gleichzeitig fordert sie die
+Offenlegungsstelle auf, ihre Akten vorzulegen.16
+
+15
+16
+
+14
+
+Fassung gemäss Ziff. I der V der FINMA vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6285).
+Eingefügt durch Ziff. I der V der FINMA vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6285).
+
+Börsenverordnung-FINMA
+
 Art. 27
+
+954.193
 
 Untersuchungen
 (Art. 4, 20 Abs. 4 und 5 sowie Art. 21 BEHG)
 
 Die FINMA kann die Offenlegungsstellen oder die börsengesetzlichen Prüfgesellschaften anweisen, Untersuchungen durchzuführen.
-
-13
-
-954.193
-
-Börsen und Effektenhandel
 
 4. Kapitel: Pflicht zur Unterbreitung eines Angebotes
 1. Abschnitt: Angebotspflicht
@@ -925,6 +1006,13 @@ Berechnung des Grenzwertes
 1 Der Grenzwert ist gestützt auf die Gesamtzahl der Stimmrechte gemäss dem Ein-
 
 trag im Handelsregister zu berechnen.
+
+15
+
+954.193
+
+Börsen und Effektenhandel
+
 2 Für das Überschreiten des Grenzwertes sind sämtliche im Eigentum der Erwerbs-
 
 person stehenden oder ihr auf andere Weise Stimmrechte vermittelnden Beteiligungspapiere zu berücksichtigen. Dabei ist unbeachtlich, ob die Stimmrechte ausübbar sind oder nicht.
@@ -932,14 +1020,7 @@ person stehenden oder ihr auf andere Weise Stimmrechte vermittelnden Beteiligung
 
 der Berechnung ausgenommen sind Stimmrechte, deren Ausübung ausschliesslich auf einer Vollmacht zur Vertretung an einer Generalversammlung
 beruht.
-
-14
-
-Börsenverordnung-FINMA
-
 Art. 33
-
-954.193
 
 Gegenstand des Pflichtangebotes
 (Art. 32 Abs. 1 und 6 BEHG)
@@ -980,6 +1061,8 @@ geknüpft werden.
 
 2 Wichtige Gründe liegen insbesondere vor, wenn:
 
+16
+
 a.
 
 für den Erwerb eine behördliche Bewilligung erforderlich ist;
@@ -993,7 +1076,11 @@ c.
 der Anbieter will, dass die konkret bezeichnete wirtschaftliche Substanz der
 Zielgesellschaft nicht verändert wird.
 
+Börsenverordnung-FINMA
+
 Art. 37
+
+954.193
 
 Frist
 (Art. 32 Abs. 1 und 6 BEHG)
@@ -1004,12 +1091,6 @@ Grenzwertes unterbreitet werden.
 2 Die Übernahmekommission kann aus wichtigen Gründen eine Fristverlängerung
 
 gewähren.
-
-15
-
-954.193
-
-Börsen und Effektenhandel
 
 2. Abschnitt: Ausnahmen von der Angebotspflicht
 Art. 38
@@ -1060,7 +1141,12 @@ b.
 
 ein Mitglied einer organisierten Gruppe nach Artikel 32 Absatz 2 Buchstabe a des BEHG auch einzeln den Grenzwert überschreitet; oder
 
+17
+
+954.193
 c.
+
+Börsen und Effektenhandel
 
 der vorausgegangene Erwerb indirekt (Art. 30) erfolgte, dieser Erwerb nicht
 zu den Hauptzielen der Transaktion zählt und die Interessen der Aktionäre
@@ -1074,17 +1160,11 @@ werden.
 
 gung von über 33⅓ Prozent erwirbt, über, auch wenn dieser nach Artikel 32 Absatz 3 des BEHG von der Angebotspflicht befreit ist.
 
-16
-
-Börsenverordnung-FINMA
-
-954.193
-
 3. Abschnitt: Ermittlung des Angebotspreises
 Art. 40
 
 Börsenkurs
-(Art. 32 Abs. 4−6 BEHG)
+(Art. 32 Abs. 46 BEHG)
 
 1 Der Preis des Angebotes muss für jede Art von Beteiligungspapieren der Ziel-
 
@@ -1106,7 +1186,7 @@ Bewertungsmethode sowie die Bewertungsgrundlagen aufzuzeigen.
 Art. 41
 
 Preis des vorausgegangenen Erwerbs
-(Art. 32 Abs. 4−6 BEHG)
+(Art. 32 Abs. 46 BEHG)
 
 1 Der Preis des vorausgegangenen Erwerbs entspricht dem höchsten Preis, den die
 
@@ -1120,6 +1200,13 @@ zum Nominalwert höchstbezahlten Beteiligungspapiers zugrunde zu legen.
 
 Beteiligungspapiere der Zielgesellschaft sind zum Wert im Zeitpunkt des Tausches
 anzurechnen.
+
+18
+
+Börsenverordnung-FINMA
+
+954.193
+
 4 Sind beim vorausgegangenen Erwerb neben den Hauptleistungen andere wesent-
 
 liche Leistungen der erwerbenden beziehungsweise der veräussernden Person erfolgt, wie die Gewährung von Sicherheiten oder Sachleistungen, so wird der Preis
@@ -1128,23 +1215,17 @@ für den vorausgegangenen Erwerb um den Wert dieser Leistungen erhöht beziehung
 
 gungspapiere nach Absatz 3 zu prüfen sowie die Angemessenheit der Erhöhung oder
 der Minderung nach Absatz 4 zu bestätigen und ihre Berechnungen aufzuzeigen.
-
-17
-
-954.193
 Art. 42
 
-Börsen und Effektenhandel
-
 Indirekter vorausgegangener Erwerb
-(Art. 32 Abs. 4−6 BEHG)
+(Art. 32 Abs. 46 BEHG)
 
 Erfolgte der vorausgegangene Erwerb indirekt im Sinne von Artikel 30 in Verbindung mit Artikel 9 Absatz 3 Buchstabe c, so hat der Anbieter den auf die Beteiligungspapiere der Zielgesellschaft entfallenden Anteil des bezahlten Preises im
 Angebotsprospekt offenzulegen; die Bewertung dieses Anteils ist durch eine Prüfstelle zu überprüfen.
 Art. 43
 
 Abgeltung des Angebotspreises
-(Art. 32 Abs. 4−6 BEHG)
+(Art. 32 Abs. 46 BEHG)
 
 1 Der Angebotspreis kann durch Barzahlung oder durch Tausch gegen Effekten
 
@@ -1155,14 +1236,14 @@ Barzahlung angeboten wird.
 Art. 44
 
 Bewertung der Effekten
-(Art. 32 Abs. 4−6 BEHG)
+(Art. 32 Abs. 46 BEHG)
 
 Für die Bestimmung des Wertes von zum Tausch angebotenen Effekten gilt Artikel 40
 Absätze 2–4 sinngemäss.
 Art. 45
 
 Ausnahmen
-(Art. 32 Abs. 4−6 BEHG)
+(Art. 32 Abs. 46 BEHG)
 
 Die Übernahmekommission kann aus wichtigen Gründen dem Anbieter in Einzelfällen Ausnahmen von den Regelungen dieses Abschnittes (Art. 40–44) gewähren.
 
@@ -1174,6 +1255,12 @@ Art. 46
 1 Die FINMA, die Übernahmekommission, die Zulassungs-, die Offenlegungs- und
 
 die Überwachungsstellen der Börsen stellen einander von sich aus oder auf Anfrage
+19
+
+954.193
+
+Börsen und Effektenhandel
+
 hin sämtliche Informationen und sachbezogenen Unterlagen zur Verfügung, die
 diese Behörden und Stellen zur Erfüllung ihrer jeweiligen Aufgaben benötigen. Sie
 informieren einander insbesondere, wenn sie Grund zur Annahme haben, es liege
@@ -1184,18 +1271,12 @@ untersuchen ist.
 involvierten Behörden und Stellen wahren dabei das Amts-, Berufs- und
 Geschäftsgeheimnis und verwenden die erhaltenen Informationen und sachbezogenen Unterlagen ausschliesslich zur Erfüllung ihrer jeweiligen gesetzlichen Aufgaben.
 
-18
-
-Börsenverordnung-FINMA
-
-954.193
-
 6. Kapitel: Schlussbestimmungen
 Art. 47
 
 Aufhebung bisherigen Rechts
 
-Die Börsenverordnung-EBK vom 25. Juni 19979 (BEHV-EBK) wird aufgehoben.
+Die Börsenverordnung-EBK vom 25. Juni 199717 (BEHV-EBK) wird aufgehoben.
 Art. 48
 
 Übergangsbestimmungen
@@ -1206,24 +1287,28 @@ Gültigkeit.
 2 Zu meldende Sachverhalte, die nach Inkrafttreten dieser Verordnung eintreten,
 
 können, mit entsprechendem Hinweis bei der Meldung und Veröffentlichung, bis
-zum 30. Juni 2009 nach bisherigem Recht (Art. 9–23 BEHV-EBK10) gemeldet
+zum 30. Juni 2009 nach bisherigem Recht (Art. 9–23 BEHV-EBK18) gemeldet
 werden.
+Art. 48a19
+
+Übergangsbestimmung zur Änderung vom 23. November 2011
+
+Zur Umsetzung von Artikel 23 Absatz 1 hat die Gesellschaft bis spätestens am
+1. Oktober 2012 die jeweils aktuellsten Meldungen der Meldepflichtigen auf der
+elektronischen Veröffentlichungsplattform zu kennzeichnen.
 Art. 49
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
-9
-10
-
-[AS 1997 2045, 2005 5671, 2007 2953 5759]
-[AS 1997 2045, 2007 2953, 5759]
-
+17
+18
 19
-
-954.193
 
 20
 
-Börsen und Effektenhandel
+[AS 1997 2045, 2005 5671, 2007 2953 5759]
+[AS 1997 2045, 2007 2953, 5759]
+Eingefügt durch Ziff. I der V der FINMA vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6285).
