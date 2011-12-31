@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "836.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die Familienzulagen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/88758/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/88760/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17954"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ Nach Ablauf der Verjährungsfrist befinden die Trägerverbände im
 bundesrechtlichen Rahmen über die Verwendung der verbliebenen
 Überschüsse.
 
-1/2009
+1/2012
 
 Pflichten des
 Arbeitgebers
@@ -83,10 +83,6 @@ Vergütung
 
 Aufhebung bisherigen Rechtes
 
-Inkrafttreten
-
-2
-
 § 5
 Die zugelassenen Familienausgleichskassen haben der vom Departement
 bezeichneten Stelle spätestens sechs Monate nach Abschluss des Geschäftsjahres den Revisionsbericht zusammen mit dem Geschäftsbericht,
@@ -97,8 +93,7 @@ Die kantonale Familienausgleichskasse ist für die Erhebung der statistischen Da
 Prüfung und Weiterleitung an das Bundesamt für Sozialversicherungen
 zuständig.
 § 7
-1
-Die Beiträge der Arbeitgeber sowie der Arbeitnehmerinnen und Arbeitnehmer nicht beitragspflichtiger Arbeitgeber an die kantonale Familienausgleichskasse betragen 1,6 % des AHV-pflichtigen Einkommens.
+1)1 Die Beiträge der Arbeitgeber sowie der Arbeitnehmerinnen und Arbeitnehmer nicht beitragspflichtiger Arbeitgeber an die kantonale Familienausgleichskasse betragen 1,8 % des AHV-pflichtigen Einkommens.
 2
 Die Verwaltungskosten sind im Beitragssatz enthalten und separat auszuweisen.
 § 8
@@ -108,9 +103,24 @@ nicht durch deren Beiträge abgedeckt sind.
 § 9
 Die Verordnung des Regierungsrates zum Gesetz über die Kinder- und
 Ausbildungszulagen vom 16. Dezember 1986 wird aufgehoben.
+
+1) Fassung gemäss RRV vom 3. Mai 2011, in Kraft gesetzt auf den 1. Januar 2012.
+
+2
+
+1/2012
+
+Familienzulagen - RRV
+
 § 10
 Diese Verordnung sowie das Gesetz über die Familienzulagen vom
 10. September 2008 treten unter Vorbehalt des unbenützten Ablaufs der
 Referendumsfrist auf den 1. Januar 2009 in Kraft.
 
-1/2009
+1/2012
+
+836.11
+
+Inkrafttreten
+
+3
