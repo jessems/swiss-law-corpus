@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/225"
 title: "Bundesgesetz vom 3. Oktober 2003 über den Finanz- und Lastenausgleich (FiLaG)"
 short: "FiLaG"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/225/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-225-20080101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/225/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-225-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 613.2
 
 (FiLaG)
-vom 3. Oktober 2003 (Stand am 1. Januar 2008)
+vom 3. Oktober 2003 (Stand am 1. Januar 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 47, 48, 50 und 135 der Bundesverfassung1,
@@ -61,8 +61,7 @@ die steuerliche Wettbewerbsfähigkeit der Kantone im nationalen und internationa
 
 d.
 
-den Kantonen eine minimale Ausstattung mit finanziellen Ressourcen
-gewährleisten;
+den Kantonen eine minimale Ausstattung mit finanziellen Ressourcen gewährleisten;
 
 e.
 
@@ -249,6 +248,31 @@ rung an.
 3 Er legt die Kriterien zur Verteilung der Mittel nach Anhörung der Kantone fest.
 4 Die Mittel werden den Kantonen ohne Zweckbindung ausgerichtet.
 
+3a. Abschnitt:4 Nachträgliche Berichtigung von Ausgleichszahlungen
+Art. 9a
+1 Der Bundesrat berichtigt fehlerhafte Ausgleichszahlungen im Bereich des Res-
+
+sourcen- oder Lastenausgleichs nachträglich, wenn der Fehler:
+a.
+
+auf einer unrichtigen Erfassung, Übermittlung oder Verarbeitung der Daten
+beruht; und
+
+b.
+
+für mindestens einen der Kantone mit erheblichen finanziellen Auswirkungen verbunden ist.
+
+2 Er nimmt die Fehlerkorrektur spätestens dann vor, wenn das vom Fehler betroffene
+
+Bemessungsjahr zum letzten Mal zur Berechnung der Ausgleichszahlungen verwendet wird.
+3 Er legt jährlich die Grenzen der finanziellen Erheblichkeit nach Absatz 1 Buch-
+
+stabe b fest. Er orientiert sich dabei am durchschnittlichen Pro-Kopf-Ressourcenpotenzial der Einwohnerinnen und Einwohner der Schweiz.
+4 Sind die Voraussetzungen für die Berichtigung erfüllt, so werden die Ausgleichs-
+
+zahlungen auf den nächstmöglichen Zeitpunkt angepasst. Nötigenfalls kann die
+Anpassung auf mehrere Jahre erstreckt werden.
+
 4. Abschnitt: Interkantonale Zusammenarbeit mit Lastenausgleich
 Art. 10
 
@@ -257,6 +281,18 @@ Pflicht zur Zusammenarbeit
 1 Die Bundesversammlung kann die Kantone in den Aufgabenbereichen gemäss
 
 Artikel 48a Absatz 1 der Bundesverfassung zur Zusammenarbeit mit Lastenausgleich verpflichten.
+
+4
+
+4
+
+Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5633; BBl 2010 8615).
+
+Finanz- und Lastenausgleich
+
+613.2
+
 2 Die Verpflichtung erfolgt in Form der Allgemeinverbindlicherklärung (Art. 14)
 
 oder der Beteiligungspflicht (Art. 15).
@@ -286,19 +322,13 @@ Art. 12
 Grundsätze für den Ausgleich
 
 Für den Ausgleich kantonsübergreifender Leistungen sind insbesondere die effektive
-Beanspruchung dieser Leistungen, der Umfang der Mitsprache- und Mitwirkungsrechte sowie damit verbundene erhebliche Standortvorteile und -nachteile zu
-berücksichtigen.
+Beanspruchung dieser Leistungen, der Umfang der Mitsprache- und Mitwirkungsrechte sowie damit verbundene erhebliche Standortvorteile und -nachteile zu berücksichtigen.
 Art. 13
 
 Interkantonale Rahmenvereinbarung
 
 Die Kantone erarbeiten für die interkantonale Zusammenarbeit mit Lastenausgleich
 eine interkantonale Rahmenvereinbarung. Darin legen sie insbesondere fest:
-
-4
-
-Finanz- und Lastenausgleich
-
 a.
 
 die Grundsätze der interkantonalen Zusammenarbeit;
@@ -306,8 +336,6 @@ die Grundsätze der interkantonalen Zusammenarbeit;
 b.
 
 die Grundsätze des Lastenausgleichs;
-
-613.2
 
 c.
 
@@ -328,11 +356,14 @@ Zusammenhang mit der interkantonalen Zusammenarbeit mit Lastenausgleich zur Anwe
 
 g.
 
-wie weit die Grundsätze der interkantonalen Zusammenarbeit und des
-Lastenausgleichs im innerkantonalen Verhältnis zwischen den Kantonen und
-ihren Gemeinden zu beachten sind.
+wie weit die Grundsätze der interkantonalen Zusammenarbeit und des Lastenausgleichs im innerkantonalen Verhältnis zwischen den Kantonen und ihren Gemeinden zu beachten sind.
 
+5
+
+613.2
 Art. 14
+
+Finanzausgleich
 
 Allgemeinverbindlicherklärung
 
@@ -365,19 +396,12 @@ Rahmenvereinbarung verlangen;
 
 b.
 
-mindestens neun Kantone die Aufhebung der Allgemeinverbindlichkeit
-eines interkantonalen Vertrags verlangen.
+mindestens neun Kantone die Aufhebung der Allgemeinverbindlichkeit eines interkantonalen Vertrags verlangen.
 
 6 Die Kantone können frühestens nach fünf Jahren einen Antrag auf Aufhebung der
 
 Allgemeinverbindlicherklärung stellen.
-
-5
-
-613.2
 Art. 15
-
-Finanzausgleich
 
 Beteiligungspflicht
 
@@ -402,7 +426,14 @@ die an einem interkantonalen Vertrag beteiligt sind, die Aufhebung verlangt.
 6 Die Kantone können frühestens nach fünf Jahren einen Antrag auf Aufhebung der
 
 Beteiligungspflicht stellen.
+
+6
+
+Finanz- und Lastenausgleich
+
 Art. 16
+
+613.2
 
 Rechtsmittel
 
@@ -431,13 +462,6 @@ Vollzug und die Wirksamkeit dieses Gesetzes vor.
 
 der vergangenen Periode und erörtert die möglichen Massnahmen für die kommende
 Periode.
-
-6
-
-Finanz- und Lastenausgleich
-
-613.2
-
 3 Die Wirkungen der interkantonalen Zusammenarbeit mit Lastenausgleich werden
 
 gesondert dargelegt.
@@ -458,6 +482,12 @@ Drittel.
 
 beschluss die anfängliche Höhe des Härteausgleiches fest. Dieser Anfangsbetrag
 bleibt während acht Jahren fest und verringert sich anschliessend um je 5 Prozent
+7
+
+613.2
+
+Finanzausgleich
+
 pro Jahr. Der Anfangsbeitrag jedes Kantons wird auf Grund der Zahl seiner Einwohnerinnen und Einwohner festgelegt.
 4 Die Bundesversammlung beschliesst mit einem dem Referendum unterstehenden
 
@@ -487,12 +517,6 @@ Gesuche um Finanzhilfen und Abgeltungen, die nach Inkrafttreten dieser
 Bestimmung, aber vor Inkrafttreten des neuen Finanzausgleichs im betreffenden Beitragsbereich eingereicht wurden, werden nach dem im Zeitpunkt
 der Zusicherung geltenden Recht beurteilt.
 
-7
-
-613.2
-
-Finanzausgleich
-
 b.
 
 Vor dem Inkrafttreten des neuen Finanzausgleichs vom Bund rechtskräftig
@@ -516,6 +540,12 @@ den Artikeln 5 Absatz 1 und 9 Absatz 1
 keln 5 Absatz 1 und 9 Absatz 1, so verlängert sich die Geltungsdauer des geltenden
 Bundesbeschlusses bis zum Inkrafttreten des nachfolgenden Bundesbeschlusses,
 höchstens jedoch um zwei Jahre.
+8
+
+Finanz- und Lastenausgleich
+
+613.2
+
 2 Der Bundesrat kann die Mittel für die Dauer der Verlängerung gemäss den Arti-
 
 keln 5 Absatz 2 und 9 Absatz 2 anpassen.
@@ -523,29 +553,37 @@ Art. 23
 
 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 19. Juni 19594 über den Finanzausgleich unter den Kantonen
+Das Bundesgesetz vom 19. Juni 19595 über den Finanzausgleich unter den Kantonen
 wird aufgehoben.
 Art. 24
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Es wird nach Annahme des Bundesbeschlusses vom 3. Oktober 20035 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen
+2 Es wird nach Annahme des Bundesbeschlusses vom 3. Oktober 20036 zur Neuges-
+
+taltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen
 durch Volk und Stände im Bundesblatt veröffentlicht.
 3 Der Bundesrat bestimmt das Inkrafttreten. Er berücksichtigt dabei den Stand der
 
 interkantonalen Zusammenarbeit mit Lastenausgleich.
-Datum des Inkrafttretens: 1. Januar 20086
-Art. 20: 1. April 20057
+Datum des Inkrafttretens: 1. Januar 20087
+Art. 20: 1. April 20058
 
-4
 5
 6
 7
-
 8
 
 [AS 1959 961, 1967 1569, 1974 139, 1980 1791, 1985 1945, 1991 857 Anhang Ziff. 12]
 BBl 2002 2560
 V vom 7. Nov. 2007 (AS 2007 6821)
-BRB vom 3. März 2005 (AS 2005 1489 1637)
+BRB vom 3. März 2005 (AS 2005 1637)
+
+9
+
+613.2
+
+10
+
+Finanzausgleich
