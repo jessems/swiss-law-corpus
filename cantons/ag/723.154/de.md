@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "723.154"
 title: "Verordnung über die Entschädigung der Nachführungsgeometer"
 lang: "de"
-version: "2008-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/723.154/versions/739/show_as_json"
+version: "2012-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/723.154/versions/1361/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1375"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über die Entschädigung der Nachführungsgeometer
 
-Vom 20.02.2008 (Stand 01.07.2008)
+Vom 20.02.2008 (Stand 01.01.2012)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf § 26 des Dekrets über die Grundbuchvermessung vom 5. März 1915[^1],
+gestützt auf § 20 Abs. 5 lit. f und § 23 des Gesetzes über die Geoinformation im Kanton Aargau (Kantonales Geoinformationsgesetz, KGeoIG) vom 24. Mai 2011[^1], \*
 
 beschliesst:
 
@@ -110,12 +110,14 @@ Dr. Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 20.02.2008 | 01.07.2008 | Erlass | Erstfassung | 2008 S. 108 |
+| 16.11.2011 | 01.01.2012 | Ingress | geändert | 2011/6-27 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.02.2008 | 01.07.2008 | Erstfassung | 2008 S. 108 |
+| Ingress | 16.11.2011 | 01.01.2012 | geändert | 2011/6-27 |
 
-[^1]: SAR 723.110
+[^1]: SAR 740.100
 [^2]: SR 211.432.2
