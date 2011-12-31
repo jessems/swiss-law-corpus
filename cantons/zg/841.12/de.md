@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "841.12"
 title: "Verfügung über die Verwaltungskostenbeiträge der Ausgleichskasse Zug"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/841.12/versions/353/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/841.12/versions/354/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20918"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfügung über die Verwaltungskostenbeiträge der Ausgleichskasse Zug
 
-Vom 25. August 2010 (Stand 1. Januar 2011)
+Vom 25. August 2010 (Stand 1. Januar 2012)
 
 Die Volkswirtschaftsdirektion des Kantons Zug,
 
@@ -29,9 +29,9 @@ verfügt:
 
 <sup>3</sup> In besonderen Fällen kann die Ausgleichskasse tiefere Verwaltungskostenansätze festlegen.
 
-###### § 2 Beiträge der Arbeitgebenden
+###### § 2 Beiträge der Arbeitgebenden und der Arbeitnehmenden ohne beitragspflichtigen Arbeitgebenden \*
 
-<sup>1</sup> Arbeitgebende schulden einen Verwaltungskostenbeitrag, der nach der beitragspflichtigen Lohnsumme wie folgt abgestuft ist:
+<sup>1</sup> Arbeitgebende und Arbeitnehmende ohne beitragspflichtigen Arbeitgebenden schulden einen Verwaltungskostenbeitrag, der nach der beitragspflichtigen Lohnsumme wie folgt abgestuft ist: \*
 
 | Lohnsummen | %-Anteile der Versicherungsbeiträge |
 |---|---|
@@ -82,12 +82,16 @@ GS 30, 581
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 25.08.2010 | 01.01.2011 | Erlass | Erstfassung | GS 30, 581 |
+| 20.12.2011 | 01.01.2012 | § 2 | Titel geändert | GS 31, 371 |
+| 20.12.2011 | 01.01.2012 | § 2 Abs. 1 | geändert | GS 31, 371 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.08.2010 | 01.01.2011 | Erstfassung | GS 30, 581 |
+| § 2 | 20.12.2011 | 01.01.2012 | Titel geändert | GS 31, 371 |
+| § 2 Abs. 1 | 20.12.2011 | 01.01.2012 | geändert | GS 31, 371 |
 
 [^1]: SR 831.10
 [^2]: BGS 841.1
