@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972"
 title: "Ordonnance du 12 novembre 1997 sur la taxe d'incitation sur les composés organiques volatils (OCOV)"
 short: "OCOV"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20110101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur la taxe d’incitation sur les composés organiques volatils
 (OCOV)
-du 12 novembre 1997 (Etat le 1er janvier 2011)
+du 12 novembre 1997 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 35a et 35c de la loi fédérale du 7 octobre 19831 sur la protection
@@ -89,18 +89,19 @@ brut) à titre de dédommagement pour leur travail.5
 
 de l’environnement, des transports, de l’énergie et de la communication (DETEC)
 édicte des prescriptions concernant l’indemnisation des cantons pour leur contribution à l’exécution de l’ordonnance.
-Art. 5
+Art. 56
 
 Commission d’experts pour la taxe d’incitation sur les COV
 
-1 En accord avec le DFF, le DETEC désigne une commission d’experts composée de
+1 Le Conseil fédéral désigne une commission d’experts composée de représentants
 
-représentants de la Confédération, des cantons et des milieux intéressés. Cette commission comporte douze membres au maximum.6
+de la Confédération, des cantons et des milieux intéressés, et nomme à la présidence
+un représentant de l’office. La commission d’experts comporte douze membres au
+plus.
 2 La commission d’experts conseille la Confédération et les cantons pour toutes les
 
-questions ayant trait à la taxe d’incitation sur les COV, notamment en ce qui concerne les modifications à apporter aux annexes et l’exécution de l’art. 9.
-3 Le DETEC règle l’organisation et les tâches de la commission d’experts.
-
+questions ayant trait à la taxe d’incitation sur les COV, notamment en ce qui
+concerne les modifications à apporter aux annexes et l’exécution de l’art. 9.
 Art. 6
 
 Contrôles
@@ -127,7 +128,8 @@ l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a ét�
 de cette modification dans tout le présent texte.
 Introduit par le ch. I de l’O du 2 avril 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 1765).
-Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 3049).
+Nouvelle teneur selon le ch. I de l'O du 11 mai 2011, en vigueur depuis le 1er janv. 2012,
+(RO 2011 1951).
 
 Taxe d’incitation sur les composés organiques volatils
 
@@ -602,40 +604,42 @@ Section 8
 Répartition du produit de la taxe
 
 Art. 2329
+
+Principe
+
 1 Les assureurs redistribuent le produit de la taxe à la population sur mandat et sous
 
-surveillance de l’office. Le produit de la taxe est redistribué chaque année comme
-produit annuel correspondant aux recettes au 31 décembre, intérêts compris. La
-redistribution a lieu deux ans après (année de redistribution).
-2 On entend par assureurs:
+surveillance de l’office.
+2 La redistribution a lieu deux ans après (année de redistribution) sur la base du
+
+produit annuel de l’année de prélèvement.
+3 Le produit annuel correspond aux recettes au 31 décembre, intérêts compris.
+4 On entend par assureurs:
 
 a.
 
-les assureurs qui pratiquent l’assurance-maladie obligatoire au sens de la loi
-fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)30;
+ceux qui pratiquent l’assurance-maladie obligatoire selon la loi fédérale du
+18 mars 1994 sur l’assurance-maladie (LAMal)30;
 
 b.
 
-l’assurance militaire au sens de la loi fédérale du 19 juin 1992 sur l’assurance militaire (LAM)31.
+l’assurance militaire selon la loi fédérale du 19 juin 1992 sur l’assurance
+militaire (LAM)31.
 
-3 Les assureurs redistribuent le produit annuel en le déduisant de la prime des assu-
+5 Les assureurs redistribuent le produit annuel en montants égaux à toutes les per-
 
-rés exigible durant l’année de redistribution. Ils en informent les assurés en même
-temps qu’ils leur communiquent le montant de la nouvelle prime pour l’année de
-redistribution.
-4 Ils redistribuent le produit annuel de manière égale entre toutes les personnes qui,
-
-le 1er janvier de l’année de redistribution:
+sonnes qui, au cours de l’année de redistribution:
 
 28
 29
+
 30
 31
 
 a.
 
 sont tenues de s’assurer conformément à la LAMal ou à l’art. 2, al. 1 ou 2,
-LAM, et
+LAM; et
 
 b.
 
@@ -643,8 +647,9 @@ sont domiciliées ou résident habituellement en Suisse.
 
 Introduit par le ch. I de l’O du 2 avril 2008, en vigueur depuis le 1er juin 2008
 (RO 2008 1765).
-Nouvelle teneur selon le ch. I de l’O du 2 avril 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 1765).
+Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2012,
+à l'exception de la 1re phrase de l'al. 7, en vigueur depuis le 1er janv. 2011
+(RO 2011 1951).
 RS 832.10
 RS 833.1
 
@@ -654,14 +659,42 @@ RS 833.1
 
 Protection de l’équilibre écologique
 
-5 Ils informent l’Office fédéral de la santé publique du nombre de personnes rem-
+6 Chaque assureur redistribue les montants à ses assurés en les déduisant de manière
 
-plissant les conditions fixées à l’al. 4, au plus tard le 20 mars de l’année de redistribution.32
-6 Le produit de la taxe est versé proportionnellement aux assureurs, au plus tard le
-31 mai de l’année de redistribution. 33
-7 Les assureurs sont indemnisés de leurs dépenses par les intérêts dont ils bénéficient
+égale des primes exigibles durant l’année de redistribution. Il redistribue les montants au prorata de la durée d’affiliation aux personnes qu’il n’a assurées que temporairement pendant l’année de redistribution.
+7 Le produit annuel est versé proportionnellement aux assureurs au plus tard le
 
-du fait du versement anticipé de leur part du produit de la taxe.
+30 juin de l’année de redistribution. L’élément déterminant pour le calcul de la part
+versée à chaque assureur est le nombre de ses assurés qui, au 1er janvier de l’année
+de redistribution, remplissent les conditions fixées à l’al. 5. La différence entre la
+part versée et la somme des montants effectivement redistribués est compensée
+l’année suivante.
+Art. 23a32
+
+Organisation
+
+1 Chaque assureur informe l’Office fédéral de la santé publique jusqu’au 20 mars de
+
+l’année de redistribution:
+a.
+
+du nombre de ses assurés qui, au 1er janvier de l’année de redistribution,
+remplissent les conditions fixées à l’art. 23, al. 5;
+
+b.
+
+de la somme des montants effectivement redistribués l’année précédente.
+
+2 Les assureurs informent leurs assurés du montant qui sera redistribué en même
+
+temps qu’ils leur communiquent le montant de la nouvelle prime pour l’année de
+redistribution.
+Art. 23b33
+
+Indemnisation des assureurs
+
+L’indemnisation des assureurs est régie par l’art. 25b de l’ordonnance du 8 juin 2007
+sur le CO234.
 
 Section 9
 
@@ -679,35 +712,36 @@ Art. 25
 Entrée en vigueur et première perception de la taxe d’incitation
 
 1 La présente ordonnance entre en vigueur le 1er janvier 1998.
-2 La taxe d’incitation est perçue pour la première fois le 1er janvier 2000.34
-
+2 La taxe d’incitation est perçue pour la première fois le 1er janvier 2000.35
 32
 33
 34
+35
 
 10
 
-Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 2175).
-Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 2175).
+Introduit par le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 1951).
+Introduit par le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2011
+(RO 2011 1951).
+RS 641.712
 Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998 (RO 1999 604).
 
 814.018
 
 Taxe d’incitation sur les composés organiques volatils
 
-Annexe 135
+Annexe 136
 (art. 2, let. a)
 
 Liste positive des substances (composés organiques volatils
 [COV], soumis à la taxe)
-No du tarif36
+No du tarif37
 
 COV
 
 2915.2100
-ex372915.3980
+ex382915.3980
 2915.3100
 2915.3980
 ex 2915.3980
@@ -748,7 +782,7 @@ butanone (méthyléthylcétone)
 1-n-butoxypropane-2-ol
 1-tert-butoxypropane-2-ol
 butoxypropanols (mélanges d’isomères)
-4-butyrolactone
+4-butyrolactone (tetrahydro-2-furanone)
 cumène (isopropylbenzène)
 cyclohexane
 cyclohexanone
@@ -762,15 +796,16 @@ ex
 2909.4999
 2909.4999
 2909.4999
-2932.2900
+2932.2000
 2902.7090
 2902.1190
 ex 2914.2200
 ex 2902.9099 + ex 3805.9000
 
-35
 36
+
 37
+38
 
 No-CAS
 
@@ -802,8 +837,9 @@ divers
 108-94-1
 99-87-6
 
-Nouvelle teneur selon le ch. II de l’O du 2 avril 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 1765 3433).
+Nouvelle teneur selon le ch. II de l’O du 2 avril 2008 (RO 2008 1765 3433). Mise à jour
+selon le ch. 16 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif des douanes,
+en vigueur depuis le 1er janv. 2012 (RO 2011 3331).
 RS 632.10 annexe
 «ex» signifie «dont»; en d’autres termes, seules les substances expressément
 mentionnées portant ce numéro de tarif sont soumises à la taxe sur les COV.
@@ -818,7 +854,7 @@ No du tarif
 ex 2909.1999
 ex 2909.1999
 ex 2932.9980
-2710.1191
+2710.1291
 
 ex 2909.1999
 ex 2909.1999
@@ -852,7 +888,7 @@ ex
 2901.1099
 2901.1099
 2905.1980
-2710.1199
+2710.1299
 2902.1999
 2902.1999
 2902.1999
@@ -882,8 +918,8 @@ d’éthylèneglycol)
 1,4-dioxanne (dioxyde de diéthylène)
 123-91-1
 divers
-essence et ses fractions (mélanges
-d’hydrocarbures essentiellement non aromatiques)
+éther de pétrole ainsi que essence et ses
+fractions (mélanges d’hydrocarbures essentiellement non aromatiques)
 64-17-5
 éthanol, seulement s’il s’agit d’alcools
 impropres à la consommation
@@ -979,18 +1015,18 @@ pentane-2-ol (méthylpropylcarbinol)
 6032-29-7
 pentanols (mélanges d’isomères)
 divers
-pétrole (mélanges d’hydrocarbures essentielledivers
-ment non aromatiques)*
+pétrole*
+divers
 propane
 74-98-6
 propane-1-ol (alcool propylique)
 71-23-8
 propane-2-ol (alcool isopropylique)
 67-63-0
-2807-30-9
 2-propoxyéthanol
-styrène
+2807-30-9
 100-42-5
+styrène
 tetrachloroéthylène (perchloroéthylène)
 127-18-4
 toluène
@@ -1003,17 +1039,16 @@ triméthylbenzènes (1,2,3-,1,2,4- et 1,3,5526-73-8
 triméthylbenzène)
 95-63-6
 108-67-8
+white-spirits*
 divers
-white-spirits (mélanges d’hydrocarbures
-essentiellement non-aromatiques)*
-o-xylène
 95-47-6
-108-38-3
+o-xylène
 m-xylène
+108-38-3
 p-xylène
 106-42-3
-xylènes (mélanges d’isomères)
 divers
+xylènes (mélanges d’isomères)
 
 ex 2933.7900
 ex
@@ -1021,23 +1056,28 @@ ex
 ex
 ex
 
+ex
+ex
+ex
+
+ex
+
 2901.1099
 2905.1980
 2905.1980
 2905.1980
 2710.1991
-
 2711.1290 + ex 2711.2990
-ex 2905.1290
-ex 2905.1290
-ex 2909.4480
+2905.1290
+2905.1290
+2909.4480
 2902.5000
 2903.2300
 2707.2090 + 2902.3090
 2903.2200
 2932.1100
-ex 2902.9099
-2710.1192
+2902.9099
+2710.1292
 2902.4190
 2902.4290
 2902.4390
@@ -1055,12 +1095,12 @@ fractions dont le point d’ébullition ne dépasse pas 240 °C
 
 Protection de l’équilibre écologique
 
-Annexe 238
+Annexe 239
 (art. 2, let. b)
 
 Liste positive des produits (mélanges et objets importés
 contenant des COV soumis à la taxe)
-No du tarif39
+No du tarif40
 
 Produit(s)/groupe(s) de produits
 
@@ -1080,14 +1120,21 @@ non destinés à la consommation
 moins de 80 % vol
 Vinaigres comestibles et succédanés de vinaigre comestibles obtenus à
 partir d’acide acétique, non destinés à la consommation
-Huiles de pétrole ou de minéraux bitumineux, autres que les huiles brutes;
-préparations non dénommées ni comprises ailleurs, contenant en poids
+huiles de pétrole ou de minéraux bitumineux (autres que les huiles brutes)
+et préparations non dénommées ni comprises ailleurs, contenant en poids
 70 % ou plus d’huiles de pétrole ou de minéraux bitumineux et dont ces
-huiles constituent l’élément de base:
+huiles constituent l’élément de base, autres que celles contenant du
+biodiesel et autres que les déchets d’huiles:
 – destinées à d’autres usages:
 – – distillats d’huiles minérales dont moins de 20 % vol distillent avant
 300 °C, mélangés
 – – autres distillats et produits
+huiles de pétrole ou de minéraux bitumineux (autres que les huiles brutes)
+et préparations non dénommées ni comprises ailleurs, contenant en poids
+70 % ou plus d’huiles de pétrole ou de minéraux bitumineux et dont ces
+huiles constituent l’élément de base, contenant du biodiesel, autres que les
+déchets d’huiles:
+– destinées à d’autres usages
 Gaz de pétrole et autres hydrocarbures gazeux:
 – liquéfiés:
 – – autres
@@ -1098,10 +1145,8 @@ bitumineux, «cut-backs», par exemple)
 Extraits tannants d’origine végétale; tanins et leurs sels, éthers, esters et
 autres dérivés:
 – extrait de quebracho
-– extrait de mimosa
-– autres
 
-40
+41
 
 1000
 2000
@@ -1113,22 +1158,23 @@ ex 2209. 0000
 
 1994
 1999
+
+2090
 2711
 1990
 2715. 0000
 3201.
 1000
-2000
-9000
-
-38
 39
+
 40
+41
 
 14
 
-Nouvelle teneur selon le ch. II de l’O du 2 avril 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 1765).
+Nouvelle teneur selon le ch. II de l’O du 2 avril 2008 (RO 2008 1765). Mise à jour selon
+le ch. 16 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif des douanes, en vigueur
+depuis le 1er janv. 2012 (RO 2011 3331).
 RS 632.10 annexe
 «ex» signifie «dont»; en d’autres termes, seules les marchandises expressément
 mentionnées portant ce numéro de tarif sont soumises à la taxe sur les COV.
@@ -1139,6 +1185,8 @@ No du tarif
 
 Produit(s)/groupe(s) de produits
 
+2000
+9000
 3202.
 
 3203.
@@ -1175,6 +1223,8 @@ Produit(s)/groupe(s) de produits
 4100
 4200
 
+– extrait de mimosa
+– autres
 Produits tannants organiques synthétiques; produits tannants
 inorganiques; préparations tannantes, même contenant des produits
 tannants naturels; préparations enzymatiques pour le pré-tannage:
@@ -1814,6 +1864,8 @@ Produit(s)/groupe(s) de produits
 
 9010
 9090
+3826.
+0090
 3901.
 
 1000
@@ -1859,10 +1911,11 @@ Produit(s)/groupe(s) de produits
 
 22
 
-1000
-
 – – pour l’alimentation des animaux
 – – autres
+Biodiesel et ses mélanges, ne contenant pas d’huiles de pétrole ni de
+minéraux bitumineux ou en contenant moins de 70 % en poids:
+– autres
 Polymères de l’éthylène, sous formes primaires:
 – polyéthylène d’une densité inférieure à 0,94
 – polyéthylène d’une densité égale ou supérieure à 0,94
@@ -1913,8 +1966,6 @@ hydrolysés
 – – – produits selon listes dans la partie 1b
 – – – autres
 Polymères acryliques sous formes primaires:
-– poly(méthacrylate de méthyle)
-– autres:
 
 Taxe d’incitation sur les composés organiques volatils
 
@@ -1922,48 +1973,13 @@ No du tarif
 
 Produit(s)/groupe(s) de produits
 
-9010
-9090
-3907.
-
-1010
-1090
-2010
-2090
-3010
-3090
-4000
-5000
-6000
-7000
-9100
-9910
-9980
-3908.
-
-814.018
-
 1000
-9000
 
-3909.
-1010
-1090
-2000
-3000
-4010
-4090
-5000
-3910. 0000
-3911.
+– poly(méthacrylate de méthyle)
+– autres:
 
-1010
-1090
 9010
 9090
-3912.
-1100
-1200
 
 – – produits selon listes dans la partie 1b
 – – autres
@@ -2017,8 +2033,45 @@ coumarone-indène et polyterpènes:
 Cellulose et ses dérivés chimiques, non dénommés ni compris ailleurs,
 sous formes primaires:
 – acétates de cellulose:
-– – non plastifiés
-– – plastifiés
+
+3907.
+
+1010
+1090
+2010
+2090
+3010
+3090
+4000
+5000
+6000
+7000
+9100
+9910
+9980
+3908.
+
+1000
+9000
+
+3909.
+1010
+1090
+2000
+3000
+4010
+4090
+5000
+3910. 0000
+3911.
+
+1010
+1090
+9010
+9090
+3912.
+
+814.018
 
 23
 
@@ -2030,22 +2083,13 @@ No du tarif
 
 Produit(s)/groupe(s) de produits
 
-2000
-3110
-3190
-3910
-3990
-9010
-9090
-3913.
-1000
-9010
-9090
-3914.
-0010
-0090
+1100
+1200
 
-24
+– – non plastifiés
+– – plastifiés
+
+2000
 
 – nitrates de cellulose (y compris les collodions)
 – éthers de cellulose:
@@ -2069,3 +2113,19 @@ Echangeurs d’ions à base de polymères des nos 3901 à 3913, sous formes
 primaires:
 – produits selon listes dans la partie 1b
 – autres
+
+3110
+3190
+3910
+3990
+9010
+9090
+3913.
+1000
+9010
+9090
+3914.
+0010
+0090
+
+24
