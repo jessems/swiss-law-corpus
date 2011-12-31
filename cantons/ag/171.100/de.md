@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "171.100"
 title: "Gesetz über die Einwohnergemeinden"
 lang: "de"
-version: "2011-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/171.100/versions/1089/show_as_json"
+version: "2012-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/171.100/versions/1461/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/816"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Einwohnergemeinden
 
 (Gemeindegesetz)
 
-Vom 19.12.1978 (Stand 01.07.2011)
+Vom 19.12.1978 (Stand 01.01.2012)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -83,9 +83,18 @@ beschliesst:
 
 ###### § 8a \* d) Unterstützung
 
-<sup>1</sup> Der Regierungsrat kann auf Antrag der beteiligten Gemeinden einen Pauschalbeitrag an die Projektkosten der Gemeindezusammenschlüsse leisten.
+<sup>1</sup> Der Regierungsrat entrichtet sich zusammenschliessenden Gemeinden nach Massgabe des Gesetzes über den Finanz- und Lastenausgleich (Finanzausgleichsgesetz, FLAG) vom 29. Juni 1983[^2]: \*
 
-<sup>2</sup> Für die auf Grund eines Gemeindezusammenschlusses zwingend vorzunehmende Änderung amtlicher Dokumente erheben Kanton und Gemeinden keine Gebühren.
+- a) \* Projektkostenbeiträge,
+- b) \* Zusammenschlusspauschalen gemäss § 13a Abs. 2 FLAG,
+- c) \* Zusammenschlussbeiträge gemäss § 13a Abs. 2 FLAG,
+- d) \* Ausgleichsbeiträge gemäss § 13a Abs. 4 FLAG.
+
+<sup>2</sup> Der Kanton, seine öffentlich-rechtlichen Anstalten und die Gemeinden nehmen die auf Grund eines Gemeindezusammenschlusses zwingend erforderlichen Änderungen amtlicher Dokumente und des Grundbuchs unentgeltlich vor.﻿ \*
+
+###### § 8b \* e) Zusammensetzung von Behörden und Kommissionen
+
+<sup>1</sup> Die Zusammenschlussvereinbarung kann die Wahl zusätzlicher Mitglieder in die von den Stimmberechtigten gewählten Behörden und Kommissionen vorsehen und dabei für höchstens eine Amtsdauer von der Anzahl Mitglieder gemäss Gesetz oder Gemeindeordnung abweichen.
 
 ###### § 9 3. Neueinteilung von Gemeindegebieten (Umgemeindung)
 
@@ -121,7 +130,7 @@ beschliesst:
 
 <sup>2</sup> Die zur Erfüllung einzelner Aufgaben noch bestehenden Ortsgemeinden sind durch Beschluss des Regierungsrates mit den entsprechenden Einwohner- oder Ortsbürgergemeinden zu vereinigen.
 
-<sup>3</sup> Vorbehalten bleiben die Bestimmungen des Schulgesetzes[^2] über die Schulgemeinden.
+<sup>3</sup> Vorbehalten bleiben die Bestimmungen des Schulgesetzes[^3] über die Schulgemeinden.
 
 ###### § 14 VIII. Waldkorporationen usw.
 
@@ -285,7 +294,7 @@ beschliesst:
 
 ###### § 33 II. Die Gesamtheit der Stimmberechtigten an der Urne 1. Fakultatives Referendum 2. Obligatorisches Referendum
 
-<sup>1</sup> Ist gegenüber einem Beschluss der Gemeindeversammlung das Begehren um Urnenabstimmung zu Stande gekommen, so entscheidet die Gesamtheit der Stimmberechtigten an der Urne nach den Bestimmungen des Gesetzes über Wahlen und Abstimmungen[^3].
+<sup>1</sup> Ist gegenüber einem Beschluss der Gemeindeversammlung das Begehren um Urnenabstimmung zu Stande gekommen, so entscheidet die Gesamtheit der Stimmberechtigten an der Urne nach den Bestimmungen des Gesetzes über Wahlen und Abstimmungen[^4].
 
 <sup>2</sup> Der Urnenabstimmung unterliegen in allen Fällen:
 
@@ -299,9 +308,9 @@ beschliesst:
 
 ###### § 35 2. Wählbarkeit usw.
 
-<sup>1</sup> Für die Wählbarkeit, Amtsdauer und Inpflichtnahme der Mitglieder des Gemeinderates gelten die Bestimmungen der Kantonsverfassung. Die Inpflichtnahme erfolgt durch den Bezirksamtmann. \*
+<sup>1</sup> Für Wählbarkeit, Amtsdauer und Inpflichtnahme der Mitglieder des Gemeinderates gelten die Bestimmungen der Kantonsverfassung. Die Inpflichtnahme erfolgt durch das zuständige Departement. \*
 
-<sup>2</sup> Mit der Wahlannahme verpflichten sich jedes Mitglied des Gemeinderates, der Gemeindeammann und der Vizeammann zur Ausübung des Amtes während der ganzen Amtsdauer. Ein vorzeitiger Rücktritt ist nur aus wichtigen Gründen zulässig und bedarf der Zustimmung des Departementes des Innern[^4].
+<sup>2</sup> Mit der Wahlannahme verpflichten sich jedes Mitglied des Gemeinderates, der Gemeindeammann und der Vizeammann zur Ausübung des Amtes während der ganzen Amtsdauer. Ein vorzeitiger Rücktritt ist nur aus wichtigen Gründen zulässig und bedarf der Zustimmung des Departementes des Innern[^5].
 
 <sup>3</sup> Scheidet ein Mitglied des Gemeinderates, der Gemeindeammann oder der Vizeammann vor Ende der Amtsdauer aus, ist eine Ersatzwahl vorzunehmen. \*
 
@@ -322,7 +331,7 @@ beschliesst:
 - c) die alljährliche Erstattung eines schriftlichen oder mündlichen Rechenschaftsberichtes über die Gemeindeverwaltung;
 - d) die Aufnahme von Darlehen, Anleihen und Krediten, die der Finanzierung bereits beschlossener Aufgaben oder der Rückzahlung schon bestehender Schulden dienen;
 - e) die Vertretung der Gemeinde in allen Rechtsstreitigkeiten, mit Einschluss notwendiger Enteignungsverfahren;
-- f) \* die Sorge für die lokale Sicherheit gemäss Gesetz über die Gewährleistung der öffentlichen Sicherheit (Polizeigesetz, PolG) vom 6. Dezember 2005[^5] sowie der Erlass eines entsprechenden Reglementes;
+- f) \* die Sorge für die lokale Sicherheit gemäss Gesetz über die Gewährleistung der öffentlichen Sicherheit (Polizeigesetz, PolG) vom 6. Dezember 2005[^6] sowie der Erlass eines entsprechenden Reglementes;
 - g) die ihm durch Spezialerlasse übertragenen Aufgaben;
 - h) die Begründung und Aufhebung von Dienstbarkeiten (ausgenommen Baurechte und Kiesausbeutungsrechte), von Grundlasten und Grundpfandrechten zu Gunsten und zu Lasten der Gemeinde mit den entsprechenden grundbuchlichen Eintragungen und Löschungen;
 - i) die Veranlassung von Vormerkungen und Anmerkungen im Grundbuch in den gesetzlich vorgesehenen Fällen;
@@ -369,7 +378,7 @@ beschliesst:
 
 <sup>1</sup> Der Gemeindeammann leitet die Sitzungen und gibt bei Wahlen und Abstimmungen den Stichentscheid.
 
-<sup>2</sup> Für die Verhandlungen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^6].
+<sup>2</sup> Für die Verhandlungen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^7].
 
 ###### § 44 \* …
 
@@ -489,7 +498,7 @@ beschliesst:
 
 ###### § 61 b) Verfahren aa) Obligatorisches Referendum
 
-<sup>1</sup> Unterliegt der Gegenstand der Initiative dem obligatorischen Referendum, so ist innert eines Jahres seit Einreichung der Initiative die Urnenabstimmung anzuordnen. In Ausnahmefällen kann beim Departement des Innern[^7] um eine Fristverlängerung nachgesucht werden.
+<sup>1</sup> Unterliegt der Gegenstand der Initiative dem obligatorischen Referendum, so ist innert eines Jahres seit Einreichung der Initiative die Urnenabstimmung anzuordnen. In Ausnahmefällen kann beim Departement des Innern[^8] um eine Fristverlängerung nachgesucht werden.
 
 <sup>2</sup> Ist das Initiativbegehren in der Form einer allgemeinen Anregung gestellt und stimmt der Einwohnerrat demselben zu, so ist eine entsprechende Vorlage auszuarbeiten und diese zur Abstimmung zu unterbreiten.
 
@@ -562,7 +571,7 @@ beschliesst:
 
 ###### § 71a \* I. Reorganisation der Verwaltung; Versuche
 
-<sup>1</sup> Gemeindeversammlung oder Einwohnerrat können befristete Versuche zur Reorganisation der Verwaltungsführung und ‑organisation (Pilotprojekte) beschliessen. Der Gemeinderat informiert das Departement des Innern[^8] über die Versuche.
+<sup>1</sup> Gemeindeversammlung oder Einwohnerrat können befristete Versuche zur Reorganisation der Verwaltungsführung und ‑organisation (Pilotprojekte) beschliessen. Der Gemeinderat informiert das Departement des Innern[^9] über die Versuche.
 
 <sup>2</sup> Der Regierungsrat kann Ausnahmen von den Bestimmungen dieses Gesetzes zulassen, soweit solche für die Versuche erforderlich sind.
 
@@ -786,7 +795,7 @@ beschliesst:
 
 ###### § 85 II. Finanzdekret
 
-<sup>1</sup> Der Grosse Rat erlässt ein Dekret über den Finanzhaushalt der Gemeinden und der Gemeindeverbände[^9].
+<sup>1</sup> Der Grosse Rat erlässt ein Dekret über den Finanzhaushalt der Gemeinden und der Gemeindeverbände[^10].
 
 ###### § 85a \* …
 
@@ -850,9 +859,9 @@ beschliesst:
 
 ###### § 95 I. Voranschläge
 
-<sup>1</sup> Nach der Bewilligung der Voranschläge durch das zuständige Organ sind diese dem Departement des Innern[^10] zuzustellen. Es prüft die Voranschläge hinsichtlich Form sowie Rechtmässigkeit und genehmigt sie zum Vollzug.
+<sup>1</sup> Nach der Bewilligung der Voranschläge durch das zuständige Organ sind diese dem Departement des Innern[^11] zuzustellen. Es prüft die Voranschläge hinsichtlich Form sowie Rechtmässigkeit und genehmigt sie zum Vollzug.
 
-<sup>2</sup> Sind Beanstandungen anzubringen, weist das Departement des Innern[^11] die Voranschläge an das zuständige Gemeinwesen zur Berichtigung oder Berichterstattung zurück. Die Genehmigung kann mit Auflagen verbunden werden.
+<sup>2</sup> Sind Beanstandungen anzubringen, weist das Departement des Innern[^12] die Voranschläge an das zuständige Gemeinwesen zur Berichtigung oder Berichterstattung zurück. Die Genehmigung kann mit Auflagen verbunden werden.
 
 ###### § 96 II. Rechnungen 1. Prüfung
 
@@ -890,13 +899,13 @@ beschliesst:
 
 <sup>4</sup> Die Bestimmungen von Absatz 1–3 gelten sinngemäss auch für den Voranschlag und den Steuerfuss.
 
-###### § 99 4. Prüfung und Genehmigung durch das Departement des Innern[^12]
+###### § 99 4. Prüfung und Genehmigung durch das Departement des Innern[^13]
 
-<sup>1</sup> Sämtliche Rechnungen derjenigen Körperschaften, die der Staatsaufsicht unterstehen, sind nach Genehmigung durch die zuständigen Organe dem Departement des Innern[^13] zur Verfügung zu halten.
+<sup>1</sup> Sämtliche Rechnungen derjenigen Körperschaften, die der Staatsaufsicht unterstehen, sind nach Genehmigung durch die zuständigen Organe dem Departement des Innern[^14] zur Verfügung zu halten.
 
-<sup>2</sup> Das Departement des Innern[^14] prüft, ob die Rechnungen den Vorschriften, namentlich dem Finanzdekret, entsprechen. Mangelhafte und unordentliche Rechnungen weist es zur Neuerstellung oder Richtigstellung zurück.
+<sup>2</sup> Das Departement des Innern[^15] prüft, ob die Rechnungen den Vorschriften, namentlich dem Finanzdekret, entsprechen. Mangelhafte und unordentliche Rechnungen weist es zur Neuerstellung oder Richtigstellung zurück.
 
-<sup>3</sup> Das Departement des Innern[^15] genehmigt die geprüften und in Ordnung befundenen Rechnungen. Gegebenenfalls erlässt es die notwendigen Verfügungen.
+<sup>3</sup> Das Departement des Innern[^16] genehmigt die geprüften und in Ordnung befundenen Rechnungen. Gegebenenfalls erlässt es die notwendigen Verfügungen.
 
 # 5. Staatliche Aufsicht
 
@@ -904,13 +913,13 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinden, die Gemeindeverbände und andere Körperschaften des öffentlichen Rechts ordnen und verwalten ihre Angelegenheiten selbstständig, wobei sie im Rahmen der Verfassung und der Gesetze unter der Aufsicht des Staates stehen.
 
-<sup>2</sup> Aufsichtsbehörden sind der Regierungsrat, die Departemente und das Bezirksamt.
+<sup>2</sup> Aufsichtsbehörden sind der Regierungsrat und die Departemente. \*
 
 ###### § 101 II. Umfang
 
 <sup>1</sup> Die Aufsichtsbehörden wachen darüber, dass die gesamte Verwaltung der unter Staatsaufsicht stehenden Körperschaften vorschriftsgemäss geführt wird.
 
-<sup>2</sup> Der Regierungsrat erlässt Vorschriften über die Zuständigkeit der Aufsichtsbehörden.
+<sup>2</sup> … \*
 
 ###### § 102 III. Massnahmen 1. Behebung von Mängeln
 
@@ -938,7 +947,7 @@ beschliesst:
 
 <sup>1</sup> Entscheide der Organe von Gemeinden, Gemeindeverbänden, öffentlich-rechtlichen Waldkorporationen, Gerechtigkeitsgenossenschaften und ähnlichen Körperschaften können innert 30 Tagen seit Eröffnung mit Verwaltungsbeschwerde angefochten werden. \*
 
-<sup>2</sup> Es gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^16], insbesondere betreffend Legitimation, Beschwerdeschrift und Beschwerdegründe.
+<sup>2</sup> Es gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^17], insbesondere betreffend Legitimation, Beschwerdeschrift und Beschwerdegründe.
 
 ###### § 106 II. Gemeindebeschwerde, 1. Grundsatz, Beschwerdegründe
 
@@ -957,7 +966,7 @@ beschliesst:
 
 <sup>3</sup> Die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege sind auf die Gemeindebeschwerde insoweit anwendbar, als dies mit deren besonderer Natur vereinbar ist.
 
-<sup>4</sup> Für Beschwerden gegen nach den Bestimmungen des Gesetzes über Wahlen und Abstimmungen[^17] durchzuführende Wahlen und Abstimmungen gelten die besonderen Vorschriften des genannten Gesetzes.
+<sup>4</sup> Für Beschwerden gegen nach den Bestimmungen des Gesetzes über Wahlen und Abstimmungen[^18] durchzuführende Wahlen und Abstimmungen gelten die besonderen Vorschriften des genannten Gesetzes.
 
 ###### § 108 \* …
 
@@ -999,28 +1008,28 @@ beschliesst:
 
 <sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse und Bestimmungen aufgehoben, insbesondere:
 
-- a) das Gesetz über die Organisation der Gemeinden und Gemeinderäte vom 26. November 1841[^18], unter Vorbehalt seiner teilweisen Weitergeltung für die Ortsbürgergemeinden nach Massgabe von Absatz 2;
-- b) das Gesetz über die ausserordentliche Gemeindeorganisation vom 15. Mai 1962[^19];
-- c) das Gesetz über die Verwendung der Gemeindegüter vom 30. November 1866[^20];
-- d) § 25 des Gesetzes über die Einrichtung der Bezirksämter vom 16. März 1854[^21];
-- e) § 10 Abs. 1 lit. b Ziff. 1–4 und Abs. 2, § 18 Abs. 2, § 35 (Fassung gemäss Abänderungsgesetz vom 25. Oktober 1966), § 36 Abs. 1 des Gesetzes über Wahlen und Abstimmungen vom 6. September 1937[^22];
-- f) § 2 des Gesetzes über die Anpassung der Gesetzgebung über Wahlen und Abstimmungen und über die ausserordentliche Gemeindeorganisation an das Frauenstimmrecht vom 23. März 1971[^23];
-- g) § 11 Abs. 3 und 4 des Gesetzes über das öffentliche Gesundheitswesen vom 28. November 1919[^24] sowie § 16 der Vollziehungsverordnung vom 26. Februar 1946 zu genanntem Gesetz[^25];
-- h) § 29 Abs. 2, § 70 Ziff. 1 lit. a und e, Ziff. 2–4 sowie § 71 des Gesetzes über die Armenfürsorge vom 12. März 1936[^26];
-- i) die Vollziehungsverordnung vom 10. September 1964 zum Gesetz über die ausserordentliche Gemeindeorganisation[^27];
-- k) die Vollziehungsverordnung vom 22. Dezember 1966 zu § 35 des Gesetzes über Wahlen und Abstimmungen[^28].
+- a) das Gesetz über die Organisation der Gemeinden und Gemeinderäte vom 26. November 1841[^19], unter Vorbehalt seiner teilweisen Weitergeltung für die Ortsbürgergemeinden nach Massgabe von Absatz 2;
+- b) das Gesetz über die ausserordentliche Gemeindeorganisation vom 15. Mai 1962[^20];
+- c) das Gesetz über die Verwendung der Gemeindegüter vom 30. November 1866[^21];
+- d) § 25 des Gesetzes über die Einrichtung der Bezirksämter vom 16. März 1854[^22];
+- e) § 10 Abs. 1 lit. b Ziff. 1–4 und Abs. 2, § 18 Abs. 2, § 35 (Fassung gemäss Abänderungsgesetz vom 25. Oktober 1966), § 36 Abs. 1 des Gesetzes über Wahlen und Abstimmungen vom 6. September 1937[^23];
+- f) § 2 des Gesetzes über die Anpassung der Gesetzgebung über Wahlen und Abstimmungen und über die ausserordentliche Gemeindeorganisation an das Frauenstimmrecht vom 23. März 1971[^24];
+- g) § 11 Abs. 3 und 4 des Gesetzes über das öffentliche Gesundheitswesen vom 28. November 1919[^25] sowie § 16 der Vollziehungsverordnung vom 26. Februar 1946 zu genanntem Gesetz[^26];
+- h) § 29 Abs. 2, § 70 Ziff. 1 lit. a und e, Ziff. 2–4 sowie § 71 des Gesetzes über die Armenfürsorge vom 12. März 1936[^27];
+- i) die Vollziehungsverordnung vom 10. September 1964 zum Gesetz über die ausserordentliche Gemeindeorganisation[^28];
+- k) die Vollziehungsverordnung vom 22. Dezember 1966 zu § 35 des Gesetzes über Wahlen und Abstimmungen[^29].
 
-<sup>2</sup> Wird ein mit diesem Gesetz der Volksabstimmung unterbreitetes Gesetz über die Ortsbürgergemeinden nicht angenommen, so gelten die §§ 22 und 26–36 des Gesetzes über die Organisation der Gemeinden und Gemeinderäte vom 26. November 1841 für die Ortsbürgergemeinden weiter, sinngemäss auch die Vorschriften des vorliegenden Gesetzes über die Gemeinderäte den Finanzhaushalt und die Aufsicht.[^29]
+<sup>2</sup> Wird ein mit diesem Gesetz der Volksabstimmung unterbreitetes Gesetz über die Ortsbürgergemeinden nicht angenommen, so gelten die §§ 22 und 26–36 des Gesetzes über die Organisation der Gemeinden und Gemeinderäte vom 26. November 1841 für die Ortsbürgergemeinden weiter, sinngemäss auch die Vorschriften des vorliegenden Gesetzes über die Gemeinderäte den Finanzhaushalt und die Aufsicht.[^30]
 
 ###### § 115 IV. Änderung bisherigen Rechts 1. Einführungsgesetz zum Zivilgesetzbuch
 
-<sup>1</sup> Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 27. März 1911[^30] wird wie folgt geändert:
+<sup>1</sup> Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 27. März 1911[^31] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
 ###### § 116 2. Bürgerrechtsgesetz
 
-<sup>1</sup> Das Gesetz über das Bürgerrecht vom 29. Oktober 1940[^31] wird wie folgt geändert:
+<sup>1</sup> Das Gesetz über das Bürgerrecht vom 29. Oktober 1940[^32] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -1030,7 +1039,7 @@ beschliesst:
 
 ###### § 117a \* 4. Finanzausgleichsgesetz
 
-<sup>1</sup> Das Finanzausgleichsgesetz vom 29. Juni 1983[^32] wird wie folgt geändert:
+<sup>1</sup> Das Finanzausgleichsgesetz vom 29. Juni 1983[^33] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -1041,6 +1050,12 @@ beschliesst:
 ###### § 119 \* VI. Übergangsbestimmung der Änderung vom 21. September 2010
 
 <sup>1</sup> Kanton und Gemeinden erheben für bis am 31. Dezember 2012 erfolgte Umwandlungen von Waldkorporationen, Gerechtigkeitsgenossenschaften und ähnlichen Körperschaften in eine Körperschaft oder Stiftung des Bundesprivatrechts keine Abgaben.
+
+###### § 120 \* VII. Übergangsbestimmung der Änderung vom 8. November 2011
+
+<sup>1</sup> § 8a Abs. 2 findet auf Gemeindezusammenschlüsse Anwendung, die am 1. Januar 2012 oder später in Kraft treten.
+
+<sup>2</sup> § 8b findet auf Gemeindezusammenschlüsse Anwendung, die am 1. Januar 2012 oder später in Kraft treten. \*
 
 Aarau, den 19. Dezember 1978
 
@@ -1054,7 +1069,7 @@ i.V. Salm
 
 *Angenommen in der Volksabstimmung vom 2. März 1980.*
 
-*Inkrafttreten: 1. Juli 1981*[^33]
+*Inkrafttreten: 1. Juli 1981*[^34]
 
 Bd. 10 S. 169
 
@@ -1110,6 +1125,9 @@ Bd. 10 S. 169
 | 18.03.2008 | 01.01.2009 | § 38 Abs. 1 | geändert | 2008 S. 415 |
 | 18.03.2008 | 01.01.2009 | § 112 | Titel geändert | 2008 S. 415 |
 | 18.03.2008 | 01.01.2009 | § 112 Abs. 4 | geändert | 2008 S. 415 |
+| 16.03.2010 | 01.01.2012 | § 35 Abs. 1 | geändert | 2010/5-03 |
+| 16.03.2010 | 01.01.2012 | § 100 Abs. 2 | geändert | 2010/5-03 |
+| 16.03.2010 | 01.01.2012 | § 101 Abs. 2 | aufgehoben | 2010/5-03 |
 | 16.03.2010 | 01.01.2011 | § 112 Abs. 3 | geändert | 2010/5-03 |
 | 16.03.2010 | 01.01.2011 | § 112 Abs. 4 | geändert | 2010/5-03 |
 | 21.09.2010 | 01.07.2011 | § 16 Abs. 1, lit. e) | geändert | 2011/3-08 |
@@ -1144,6 +1162,15 @@ Bd. 10 S. 169
 | 21.09.2010 | 01.07.2011 | § 98 Abs. 2 | geändert | 2011/3-07 |
 | 21.09.2010 | 01.07.2011 | § 98 Abs. 3 | geändert | 2011/3-07 |
 | 21.09.2010 | 01.07.2011 | § 119 | eingefügt | 2011/3-05 |
+| 08.11.2011 | 01.01.2012 | § 8a Abs. 1 | geändert | 2012/3-01 |
+| 08.11.2011 | 01.01.2012 | § 8a Abs. 1, lit. a) | eingefügt | 2012/3-01 |
+| 08.11.2011 | 01.01.2012 | § 8a Abs. 1, lit. b) | eingefügt | 2012/3-01 |
+| 08.11.2011 | 01.01.2012 | § 8a Abs. 1, lit. c) | eingefügt | 2012/3-01 |
+| 08.11.2011 | 01.01.2012 | § 8a Abs. 1, lit. d) | eingefügt | 2012/3-01 |
+| 08.11.2011 | 01.01.2012 | § 8a Abs. 2 | geändert | 2012/3-02 |
+| 08.11.2011 | 01.01.2012 | § 8b | eingefügt | 2012/3-03 |
+| 08.11.2011 | 01.01.2012 | § 120 | eingefügt | 2012/3-02 |
+| 08.11.2011 | 01.01.2012 | § 120 Abs. 2 | eingefügt | 2012/3-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1152,6 +1179,13 @@ Bd. 10 S. 169
 | Erlass | 19.12.1978 | 01.07.1981 | Erstfassung | Bd. 10 S. 169 |
 | § 1a | 02.07.2002 | 01.01.2003 | eingefügt | 2002 S. 384 |
 | § 8a | 20.05.2003 | 01.01.2004 | eingefügt | 2003 S. 300 |
+| § 8a Abs. 1 | 08.11.2011 | 01.01.2012 | geändert | 2012/3-01 |
+| § 8a Abs. 1, lit. a) | 08.11.2011 | 01.01.2012 | eingefügt | 2012/3-01 |
+| § 8a Abs. 1, lit. b) | 08.11.2011 | 01.01.2012 | eingefügt | 2012/3-01 |
+| § 8a Abs. 1, lit. c) | 08.11.2011 | 01.01.2012 | eingefügt | 2012/3-01 |
+| § 8a Abs. 1, lit. d) | 08.11.2011 | 01.01.2012 | eingefügt | 2012/3-01 |
+| § 8a Abs. 2 | 08.11.2011 | 01.01.2012 | geändert | 2012/3-02 |
+| § 8b | 08.11.2011 | 01.01.2012 | eingefügt | 2012/3-03 |
 | § 16 Abs. 1, lit. e) | 21.09.2010 | 01.07.2011 | geändert | 2011/3-08 |
 | § 16a | 02.07.2002 | 01.01.2003 | eingefügt | 2002 S. 384 |
 | § 16a Abs. 1 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-08 |
@@ -1160,6 +1194,7 @@ Bd. 10 S. 169
 | § 24 Abs. 2 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-08 |
 | § 25 Abs. 1 | 20.03.2007 | 01.01.2008 | geändert | 2007 S. 318 |
 | § 35 Abs. 1 | 29.11.1983 | 01.07.1984 | geändert | Bd. 11 S. 216 |
+| § 35 Abs. 1 | 16.03.2010 | 01.01.2012 | geändert | 2010/5-03 |
 | § 35 Abs. 3 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-08 |
 | § 36 Abs. 2 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-08 |
 | § 37 Abs. 2, lit. f) | 06.12.2005 | 01.01.2007 | geändert | 2006 S. 97 |
@@ -1217,6 +1252,8 @@ Bd. 10 S. 169
 | § 97 Abs. 2 | 24.10.2006 | 01.07.2008 | eingefügt | 2008 S. 66 |
 | § 98 Abs. 2 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-07 |
 | § 98 Abs. 3 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-07 |
+| § 100 Abs. 2 | 16.03.2010 | 01.01.2012 | geändert | 2010/5-03 |
+| § 101 Abs. 2 | 16.03.2010 | 01.01.2012 | aufgehoben | 2010/5-03 |
 | § 104 Abs. 3 | 02.07.2002 | 01.01.2003 | geändert | 2002 S. 384 |
 | § 105 Abs. 1 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 359 |
 | § 106 Abs. 1 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 359 |
@@ -1231,37 +1268,40 @@ Bd. 10 S. 169
 | § 112 Abs. 4 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
 | § 117a | 20.05.2003 | 01.01.2004 | eingefügt | 2003 S. 300 |
 | § 119 | 21.09.2010 | 01.07.2011 | eingefügt | 2011/3-05 |
+| § 120 | 08.11.2011 | 01.01.2012 | eingefügt | 2012/3-02 |
+| § 120 Abs. 2 | 08.11.2011 | 01.01.2012 | eingefügt | 2012/3-03 |
 
 [^1]: AGS Bd. 1 S. 1; der genannten Bestimmung entsprechen heute die §§ 104 ff. der Verfassung des Kantons Aargau vom 25. Juni 1980, in Kraft seit 1. Januar 1982 (SAR 110.000).
-[^2]: SAR 401.100
-[^3]: Heute: Gesetz über die politischen Rechte vom (GPR) 10. März 1992 (SAR 131.100)
-[^4]: Heute: Departement Volkswirtschaft und Inneres
-[^5]: SAR 531.200
-[^6]: SAR 271.200
-[^7]: Heute: Departement Volkswirtschaft und Inneres
+[^2]: SAR 615.100
+[^3]: SAR 401.100
+[^4]: Heute: Gesetz über die politischen Rechte vom (GPR) 10. März 1992 (SAR 131.100)
+[^5]: Heute: Departement Volkswirtschaft und Inneres
+[^6]: SAR 531.200
+[^7]: SAR 271.200
 [^8]: Heute: Departement Volkswirtschaft und Inneres
-[^9]: SAR 617.110
-[^10]: Heute: Departement Volkswirtschaft und Inneres
+[^9]: Heute: Departement Volkswirtschaft und Inneres
+[^10]: SAR 617.110
 [^11]: Heute: Departement Volkswirtschaft und Inneres
 [^12]: Heute: Departement Volkswirtschaft und Inneres
 [^13]: Heute: Departement Volkswirtschaft und Inneres
 [^14]: Heute: Departement Volkswirtschaft und Inneres
 [^15]: Heute: Departement Volkswirtschaft und Inneres
-[^16]: SAR 271.200
-[^17]: Heute: Gesetz über die politischen Rechte (GPR) vom 10. März 1992 (SAR 131.100)
-[^18]: AGS Bd. 1 S. 57
-[^19]: AGS Bd. 5 S. 359
-[^20]: AGS Bd. 1 S. 232
-[^21]: AGS Bd. 1 S. 126; aufgehoben (AGS Bd. 11 S. 575)
-[^22]: AGS Bd. 2 S. 613; Bd. 6 S. 473; aufgehoben (AGS Bd. 14 S. 189)
-[^23]: AGS Bd. 7 S. 683; aufgehoben (AGS Bd. 14 S. 189)
-[^24]: AGS Bd. 2 S. 206; aufgehoben (AGS Bd. 12 S. 576)
-[^25]: AGS Bd. 3 S. 437; aufgehoben (AGS Bd. 12 S. 576)
-[^26]: AGS Bd. 2 S. 560; aufgehoben (AGS Bd. 11 S. 26)
-[^27]: AGS Bd. 6 S. 139
-[^28]: AGS Bd. 6 S. 475
-[^29]: Dahingefallen; siehe § 17 Abs. 1 des Gesetzes über die Ortsbürgergemeinden vom 19. Dezember 1978 (SAR 171.200).
-[^30]: SAR 210.100
-[^31]: AGS Bd. 3 S. 40; aufgehoben (AGS Bd. 14 S. 508 und 515).
-[^32]: AGS Bd. 11 S. 81; Bd. 14 S. 712; 1999 S. 335; 2000 S. 295 (SAR 615.100)
-[^33]: RRB vom 11. August 1980 (AGS Bd. 10 S. 216).
+[^16]: Heute: Departement Volkswirtschaft und Inneres
+[^17]: SAR 271.200
+[^18]: Heute: Gesetz über die politischen Rechte (GPR) vom 10. März 1992 (SAR 131.100)
+[^19]: AGS Bd. 1 S. 57
+[^20]: AGS Bd. 5 S. 359
+[^21]: AGS Bd. 1 S. 232
+[^22]: AGS Bd. 1 S. 126; aufgehoben (AGS Bd. 11 S. 575)
+[^23]: AGS Bd. 2 S. 613; Bd. 6 S. 473; aufgehoben (AGS Bd. 14 S. 189)
+[^24]: AGS Bd. 7 S. 683; aufgehoben (AGS Bd. 14 S. 189)
+[^25]: AGS Bd. 2 S. 206; aufgehoben (AGS Bd. 12 S. 576)
+[^26]: AGS Bd. 3 S. 437; aufgehoben (AGS Bd. 12 S. 576)
+[^27]: AGS Bd. 2 S. 560; aufgehoben (AGS Bd. 11 S. 26)
+[^28]: AGS Bd. 6 S. 139
+[^29]: AGS Bd. 6 S. 475
+[^30]: Dahingefallen; siehe § 17 Abs. 1 des Gesetzes über die Ortsbürgergemeinden vom 19. Dezember 1978 (SAR 171.200).
+[^31]: SAR 210.100
+[^32]: AGS Bd. 3 S. 40; aufgehoben (AGS Bd. 14 S. 508 und 515).
+[^33]: AGS Bd. 11 S. 81; Bd. 14 S. 712; 1999 S. 335; 2000 S. 295 (SAR 615.100)
+[^34]: RRB vom 11. August 1980 (AGS Bd. 10 S. 216).
