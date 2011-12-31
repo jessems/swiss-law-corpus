@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.11"
 title: "Verordnung zum Sozialhilfegesetz"
 lang: "de"
-version: "2011-08-01"
-source: "https://zh.odat.ch/cc/851.11-074.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/851.11-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21688"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -280,19 +280,9 @@ Die Kostenanteile an die wirtschaftliche Hilfe der Gemeinden werden durch das Ka
 
 <sup>3</sup> Nicht angerechnet werden Kosten, die Asylsuchende betreffen oder welche die Gemeinde wegen Nichtbeachtung von Bestimmungen über den Kostenersatz tragen muss.[^5]
 
-###### § 39[^16] c. Bemessung
+###### § 39[^17]
 
-Die Kostenanteile werden aufgrund des Finanzkraftindexes bemessen, welcher für das dem Rechnungsjahr folgende Jahr gilt:
-
-| Finanzkraftindex | Kostenanteil % |
-|---|---|
-| bis 103 | 50 |
-| 104 − 106 | 20 |
-| 107 und mehr | 5 |
-
-Staatsbeiträge unter Fr. 1000 werden nicht ausgerichtet.
-
-###### § 40 d. Beitragsgesuch
+###### § 40 c. Beitragsgesuch
 
 Beitragsgesuche sind dem Kantonalen Sozialamt[^8] innert sechs Monaten nach Ablauf des Rechnungsjahres einzureichen. Sie müssen die erforderlichen Angaben und Unterlagen enthalten, deren Umfang das Kantonale Sozialamt[^8]
 
@@ -310,7 +300,7 @@ Bestreitet eine Gemeinde, dass die Hilfepflicht oder Kostentragung für wirtscha
 
 ###### § 43 Bisherige Unterstützungen; anwendbares Recht
 
-<sup>1</sup> Die Rückerstattung von Unterstützungen, die aufgrund des Gesetzes über die Armenfürsorge[^17] ausgerichtet worden sind, erfolgt nach neuem Recht, sofern das bisherige Recht für den Betroffenen nicht günstiger ist.
+<sup>1</sup> Die Rückerstattung von Unterstützungen, die aufgrund des Gesetzes über die Armenfürsorge[^18] ausgerichtet worden sind, erfolgt nach neuem Recht, sofern das bisherige Recht für den Betroffenen nicht günstiger ist.
 
 <sup>2</sup> Dasselbe gilt im Rekursverfahren für die Beurteilung von Art und Mass der Unterstützungen, die noch nach bisherigem Recht festgelegt worden sind.
 
@@ -341,6 +331,12 @@ Diese Verordnung tritt am 1. Januar 1982 in Kraft.
 
 Die Gemeinden wenden die neuen Beträge gemäss Kapitel B.2.2 der SKOS-Richtlinien spätestens nach vier Monaten ab Inkraftsetzung der Verordnungsänderung an.
 
+# Übergangsbestimmung zur Änderung vom 5. Oktober 2011
+
+(OS 66, 904)
+
+Die Kostenanteile an die wirtschaftliche Hilfe der Gemeinden für das Jahr 2011 werden gemäss bisherigem Recht nach dem Finanzkraftindex für das Jahr 2011 bemessen.
+
 [^1]: Fassung gemäss RRB vom 16. Juli 2008 (OS 63, 423; ABl 2008, 1339). In Kraft seit 1. September 2008.
 [^2]: OS 48, 255.
 [^3]: LS 131.1.
@@ -357,4 +353,6 @@ Die Gemeinden wenden die neuen Beträge gemäss Kapitel B.2.2 der SKOS-Richtlini
 [^14]: LS 175.2.
 [^15]: SR 851.1.
 [^16]: Fassung gemäss RRB vom 19. Dezember 1990 (OS 51, 384). In Kraft seit 1. Januar 1991.
-[^17]: OS 33, 511; heute aufgehoben.
+[^17]: Aufgehoben durch RRB vom 5. Oktober 2011 (OS 66, 904; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
+[^18]: OS 33, 511; heute aufgehoben.
+[^19]: Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 904; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
