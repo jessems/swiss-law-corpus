@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "152.111"
 title: "Verordnung zum Grossratswahlgesetz"
 lang: "de"
-version: "2008-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.111/versions/314/show_as_json"
+version: "2012-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.111/versions/1207/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1136"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Grossratswahlgesetz
 
-Vom 11.07.1988 (Stand 01.07.2008)
+Vom 11.07.1988 (Stand 01.01.2012)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -25,9 +25,9 @@ beschliesst:
 
 ###### § 1 Leitung und Aufsicht
 
-<sup>1</sup> Die Gesamtleitung und die Beaufsichtigung der Wahl des Grossen Rates obliegen der Staatskanzlei.
+<sup>1</sup> Die Gesamtleitung und die Beaufsichtigung der Wahl des Grossen Rates sowie die Instruktion der Wahlbüros in den Gemeinden obliegen der Staatskanzlei. \*
 
-<sup>2</sup> Die Bezirksämter haben die Wahl in den Bezirken zu leiten und zu beaufsichtigen. Sie sorgen für die Instruktion der Wahlbüros in den Gemeinden.
+<sup>2</sup> … \*
 
 ###### § 1a \* Personenbezeichnungen
 
@@ -35,7 +35,7 @@ beschliesst:
 
 ###### § 2 EDV-Auswertung; Wegleitung \*
 
-<sup>1</sup> Die Gemeinden und Bezirksämter ermitteln die Wahlergebnisse unter Verwendung des durch den Kanton hierfür unentgeltlich zur Verfügung gestellten EDV-Programms. \*
+<sup>1</sup> Die Gemeinden und die Staatskanzlei ermitteln die Wahlergebnisse unter Verwendung des durch den Kanton hierfür unentgeltlich zur Verfügung gestellten EDV-Programms. \*
 
 <sup>2</sup> Die Staatskanzlei erlässt für die Erfassung und Auswertung der Wahl eine Wegleitung zuhanden der Wahlbüros. \*
 
@@ -55,7 +55,7 @@ beschliesst:
 
 ###### § 5 Wahlvorschläge
 
-<sup>1</sup> Die Wahlvorschläge müssen beim zuständigen Bezirksamt spätestens am 83. Tag (zwölftletzter Montag) vor dem Wahltag eintreffen. \*
+<sup>1</sup> Die Wahlvorschläge müssen bei der Staatskanzlei spätestens am 83. Tag (zwölftletzter Montag) vor dem Wahltag eintreffen. \*
 
 <sup>2</sup> Der Wahlvorschlag muss enthalten: Familien- und Vornamen, Geburtsjahr, Beruf und Wohnadresse der Vorgeschlagenen.
 
@@ -73,13 +73,13 @@ beschliesst:
 
 ###### § 7 Kandidaten
 
-<sup>1</sup> Steht der Name eines Vorgeschlagenen auf mehr als einem Wahlvorschlag, hat der Vorgeschlagene bis zum 76. Tag (elftletzter Montag) vor dem Wahltag dem Bezirksamt zu erklären, auf welchem der Vorschläge sein Name stehen soll. Gibt er keine Erklärung ab, wird sein Name auf allen Wahlvorschlägen gestrichen. \*
+<sup>1</sup> Steht der Name eines Vorgeschlagenen auf mehr als einem Wahlvorschlag, hat der Vorgeschlagene bis zum 76. Tag (elftletzter Montag) vor dem Wahltag bis 12.00 Uhr der Staatskanzlei zu erklären, auf welchem der Vorschläge sein Name stehen soll. Gibt er keine Erklärung ab, wird sein Name auf allen Wahlvorschlägen gestrichen. \*
 
 <sup>2</sup> Für Vorgeschlagene, welche bisher nicht Mitglied des Grossen Rates waren, ist ein von der Gemeindebehörde ihres Wohnortes ausgestellter Wahlfähigkeitsausweis beizubringen.
 
-###### § 8 Bereinigung der Wahlvorschläge durch das Bezirksamt
+###### § 8 Bereinigung der Wahlvorschläge durch die Staatskanzlei \*
 
-<sup>1</sup> Das Bezirksamt prüft die Wahlvorschläge und setzt dem Vertreter der Unterzeichner eine Frist an, innert welcher er Mängel des Wahlvorschlages beheben, Bezeichnungen, die zu Verwechslungen Anlass geben, ändern und für amtlich gestrichene Vorgeschlagene Ersatzvorschläge einreichen kann.
+<sup>1</sup> Die Staatskanzlei prüft die Wahlvorschläge und setzt dem Vertreter der Unterzeichner eine Frist an, innert welcher er Mängel des Wahlvorschlages beheben, Bezeichnungen, die zu Verwechslungen Anlass geben, ändern und für amtlich gestrichene Vorgeschlagene Ersatzvorschläge einreichen kann. \*
 
 <sup>2</sup> Die für den Ersatz Vorgeschlagenen müssen schriftlich erklären, dass sie den Wahlvorschlag annehmen. Fehlt diese Erklärung, steht der betreffende Name schon auf einem andern Wahlvorschlag oder ist der Vorgeschlagene nicht wahlfähig, wird der Ersatzvorschlag gestrichen. Wenn der Vertreter des Wahlvorschlages nichts anderes verlangt, werden die Ersatzvorschläge am Ende des Wahlvorschlages angereiht.
 
@@ -95,7 +95,7 @@ beschliesst:
 
 <sup>3</sup> … \*
 
-<sup>4</sup> Das Bezirksamt stellt die Listen umgehend der Staatskanzlei zu, welche dieselben mit den Bezeichnungen und Ordnungsnummern im Amtsblatt veröffentlicht. \*
+<sup>4</sup> Die Staatskanzlei veröffentlicht die Listen umgehend mit den Bezeichnungen und Ordnungsnummern im Amtsblatt. \*
 
 ###### § 10 \* Wahlzettel, alphabetisches Verzeichnis
 
@@ -146,13 +146,13 @@ beschliesst:
 
 ###### § 18 \* Protokoll
 
-<sup>1</sup> Über das Wahlergebnis in der Gemeinde ist ein Wahlprotokoll zu erstellen, welches mit den übrigen Unterlagen und den gesondert verpackten und gesamthaft versiegelten Wahlzetteln sofort dem Bezirksamt abzuliefern ist.
+<sup>1</sup> Über das Wahlergebnis in der Gemeinde ist ein Wahlprotokoll zu erstellen, welches mit den übrigen Unterlagen sofort der Staatskanzlei abzuliefern ist. \*
 
 # 4. Ermittlung der Wahlergebnisse des Bezirks
 
 ###### § 19 \* Zusammenstellung der Ergebnisse
 
-<sup>1</sup> Die Bezirksämter stellen auf Grund der Gemeindeprotokolle fest:
+<sup>1</sup> Die Staatskanzlei stellt auf Grund der Gemeindeprotokolle fest: \*
 
 - a) die Zahl der Stimmberechtigten und der Stimmenden;
 - b) die Zahl der gültigen, ungültigen und leeren Wahlzettel;
@@ -162,13 +162,13 @@ beschliesst:
 - f) \* …
 - g) die Zahl der leeren Stimmen.
 
-<sup>2</sup> Die Bezirksämter erstellen über diese Wahlergebnisse Protokolle und leiten sie sofort nach Abschluss der Ermittlung an die Staatskanzlei weiter. \*
+<sup>2</sup> … \*
 
-<sup>3</sup> Die Wahlzettel und übrigen Unterlagen bleiben bei den Bezirksämtern verwahrt. \*
+<sup>3</sup> … \*
 
 ###### § 20 Nachzählung
 
-<sup>1</sup> Wo Verdacht auf ein unrichtiges Wahlergebnis besteht, ist das Bezirksamt verpflichtet, eine Nachzählung vorzunehmen.
+<sup>1</sup> Wo Verdacht auf ein unrichtiges Wahlergebnis besteht, ist das Departement Volkswirtschaft und Inneres verpflichtet, eine Nachzählung vorzunehmen. \*
 
 ###### § 21 Wahlergebnis Protokoll
 
@@ -184,7 +184,7 @@ beschliesst:
 
 ###### § 22 \* Mitteilung und Veröffentlichung
 
-<sup>1</sup> Die Staatskanzlei teilt den Bezirksämtern die Wahlergebnisse sofort nach deren Ermittlung mit und zeigt die Wahl den gewählten Kandidierenden schriftlich an.
+<sup>1</sup> Die Staatskanzlei zeigt die Wahl den gewählten Kandidierenden sofort nach Ermittlung der Wahlergebnisse schriftlich an. \*
 
 <sup>2</sup> Sie bringt die Wahlannahmeerklärungen der Gewählten bei und veröffentlicht die Wahlergebnisse unter Hinweis auf die Beschwerdemöglichkeit.
 
@@ -250,28 +250,50 @@ Bd. 12 S. 686
 | 07.05.2008 | 01.07.2008 | § 21 Abs. 4 | aufgehoben | 2008 S. 135 |
 | 07.05.2008 | 01.07.2008 | § 21 Abs. 5 | aufgehoben | 2008 S. 135 |
 | 07.05.2008 | 01.07.2008 | § 22 | totalrevidiert | 2008 S. 135 |
+| 28.09.2011 | 01.01.2012 | § 1 Abs. 1 | geändert | 2011/6-14 |
+| 28.09.2011 | 01.01.2012 | § 1 Abs. 2 | aufgehoben | 2011/6-14 |
+| 28.09.2011 | 01.01.2012 | § 2 Abs. 1 | geändert | 2011/6-14 |
+| 28.09.2011 | 01.01.2012 | § 5 Abs. 1 | geändert | 2011/6-14 |
+| 28.09.2011 | 01.01.2012 | § 7 Abs. 1 | geändert | 2011/6-14 |
+| 28.09.2011 | 01.01.2012 | § 8 | Titel geändert | 2011/6-14 |
+| 28.09.2011 | 01.01.2012 | § 8 Abs. 1 | geändert | 2011/6-14 |
+| 28.09.2011 | 01.01.2012 | § 9 Abs. 4 | geändert | 2011/6-14 |
+| 28.09.2011 | 01.01.2012 | § 18 Abs. 1 | geändert | 2011/6-14 |
+| 28.09.2011 | 01.01.2012 | § 19 Abs. 1 | geändert | 2011/6-14 |
+| 28.09.2011 | 01.01.2012 | § 19 Abs. 2 | aufgehoben | 2011/6-14 |
+| 28.09.2011 | 01.01.2012 | § 19 Abs. 3 | aufgehoben | 2011/6-14 |
+| 28.09.2011 | 01.01.2012 | § 20 Abs. 1 | geändert | 2011/6-14 |
+| 28.09.2011 | 01.01.2012 | § 22 Abs. 1 | geändert | 2011/6-14 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.07.1988 | 01.08.1988 | Erstfassung | Bd. 12 S. 686 |
+| § 1 Abs. 1 | 28.09.2011 | 01.01.2012 | geändert | 2011/6-14 |
+| § 1 Abs. 2 | 28.09.2011 | 01.01.2012 | aufgehoben | 2011/6-14 |
 | § 1a | 21.06.2000 | 01.08.2000 | eingefügt | 2000 S. 95 |
 | § 2 | 15.09.2004 | 01.11.2004 | Titel geändert | 2004 S. 135 |
 | § 2 Abs. 1 | 15.09.2004 | 01.11.2004 | geändert | 2004 S. 135 |
+| § 2 Abs. 1 | 28.09.2011 | 01.01.2012 | geändert | 2011/6-14 |
 | § 2 Abs. 2 | 15.09.2004 | 01.11.2004 | eingefügt | 2004 S. 135 |
 | § 3 | 15.09.2004 | 01.11.2004 | aufgehoben | 2004 S. 135 |
 | § 4 | 07.05.2008 | 01.07.2008 | totalrevidiert | 2008 S. 135 |
 | Titel 1<sup>bis</sup>. | 15.09.2004 | 01.11.2004 | eingefügt | 2004 S. 135 |
 | § 4a | 15.09.2004 | 01.11.2004 | eingefügt | 2004 S. 135 |
 | § 5 Abs. 1 | 21.06.2000 | 01.08.2000 | geändert | 2000 S. 95 |
+| § 5 Abs. 1 | 28.09.2011 | 01.01.2012 | geändert | 2011/6-14 |
 | § 5 Abs. 4 | 15.09.2004 | 01.11.2004 | geändert | 2004 S. 135 |
 | § 7 Abs. 1 | 21.06.2000 | 01.08.2000 | geändert | 2000 S. 95 |
+| § 7 Abs. 1 | 28.09.2011 | 01.01.2012 | geändert | 2011/6-14 |
+| § 8 | 28.09.2011 | 01.01.2012 | Titel geändert | 2011/6-14 |
+| § 8 Abs. 1 | 28.09.2011 | 01.01.2012 | geändert | 2011/6-14 |
 | § 8 Abs. 4 | 21.06.2000 | 01.08.2000 | geändert | 2000 S. 95 |
 | § 9 Abs. 1 | 07.05.2008 | 01.07.2008 | aufgehoben | 2008 S. 135 |
 | § 9 Abs. 2 | 07.05.2008 | 01.07.2008 | aufgehoben | 2008 S. 135 |
 | § 9 Abs. 3 | 07.05.2008 | 01.07.2008 | aufgehoben | 2008 S. 135 |
 | § 9 Abs. 4 | 15.09.2004 | 01.11.2004 | eingefügt | 2004 S. 135 |
+| § 9 Abs. 4 | 28.09.2011 | 01.01.2012 | geändert | 2011/6-14 |
 | § 10 | 21.06.2000 | 01.08.2000 | totalrevidiert | 2000 S. 95 |
 | § 13 Abs. 2 | 15.09.2004 | 01.11.2004 | geändert | 2004 S. 135 |
 | § 15 Abs. 1 | 07.05.2008 | 01.07.2008 | aufgehoben | 2008 S. 135 |
@@ -280,15 +302,21 @@ Bd. 12 S. 686
 | § 16 | 21.06.2000 | 01.08.2000 | aufgehoben | 2000 S. 95 |
 | § 17 | 21.06.2000 | 01.08.2000 | aufgehoben | 2000 S. 95 |
 | § 18 | 21.06.2000 | 01.08.2000 | totalrevidiert | 2000 S. 95 |
+| § 18 Abs. 1 | 28.09.2011 | 01.01.2012 | geändert | 2011/6-14 |
 | § 19 | 21.06.2000 | 01.08.2000 | totalrevidiert | 2000 S. 95 |
+| § 19 Abs. 1 | 28.09.2011 | 01.01.2012 | geändert | 2011/6-14 |
 | § 19 Abs. 1, lit. f) | 07.05.2008 | 01.07.2008 | aufgehoben | 2008 S. 135 |
 | § 19 Abs. 2 | 07.05.2008 | 01.07.2008 | eingefügt | 2008 S. 135 |
+| § 19 Abs. 2 | 28.09.2011 | 01.01.2012 | aufgehoben | 2011/6-14 |
 | § 19 Abs. 3 | 07.05.2008 | 01.07.2008 | eingefügt | 2008 S. 135 |
+| § 19 Abs. 3 | 28.09.2011 | 01.01.2012 | aufgehoben | 2011/6-14 |
+| § 20 Abs. 1 | 28.09.2011 | 01.01.2012 | geändert | 2011/6-14 |
 | § 21 Abs. 1 | 07.05.2008 | 01.07.2008 | geändert | 2008 S. 135 |
 | § 21 Abs. 2 | 07.05.2008 | 01.07.2008 | geändert | 2008 S. 135 |
 | § 21 Abs. 4 | 07.05.2008 | 01.07.2008 | aufgehoben | 2008 S. 135 |
 | § 21 Abs. 5 | 07.05.2008 | 01.07.2008 | aufgehoben | 2008 S. 135 |
 | § 22 | 07.05.2008 | 01.07.2008 | totalrevidiert | 2008 S. 135 |
+| § 22 Abs. 1 | 28.09.2011 | 01.01.2012 | geändert | 2011/6-14 |
 
 [^1]: SAR 152.100
 [^2]: AGS Bd. 2 S. 248
