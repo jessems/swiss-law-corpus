@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 60.01"
 title: "Règlement d’application de la loi sur le tourisme"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/177633/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/177635/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31620"
 format: "pdf"
 ---
@@ -36,10 +36,10 @@ Art. 2 (11)
 Titre II Organismes en charge du tourisme
 Chapitre I Fondation pour le tourisme
 Art. 3 Organes de la fondation
-1 La fondation est composée d’un Conseil de fondation, d’un bureau et d’un organe de contrôle.
+1 La fondation est composée d’un conseil de fondation, d’un bureau et d’un organe de contrôle.
 2 Les compétences de ces différents organes sont définies dans les statuts de la fondation.
 Art. 4 Rapport de gestion
-En application de l’article 3, alinéa 4 de la loi, le Conseil de fondation adresse au Conseil d’Etat un rapport de gestion détaillé de l’année écoulée au plus tard le 31 octobre.
+En application de l’article 3, alinéa 4, de la loi, le conseil de fondation adresse au Conseil d’Etat un rapport de gestion détaillé de l’année écoulée au plus tard le 31 octobre.
 Art. 5 Affectation des subventions
 Les subventions de l’Etat, de la Ville et des autres communes intéressées sont affectées à la promotion du tourisme.
 Art. 5A (11)
@@ -50,7 +50,7 @@ Chapitre II Office du tourisme
 Art. 6 (11) Genève Tourisme & Bureau des congrès (13)
 1 Genève Tourisme & Bureau des congrès (13) communique à la Fondation au plus tard le 30 juin ses comptes et son rapport d'activité, et au plus tard le 31 octobre son budget dûment
 motivé pour l'année suivante.
-2 Le Conseil de fondation arrête sur la base de ces documents le montant des fonds nécessaires au fonctionnement de l'association, et lui transfère ce montant conformément aux
+2 Le conseil de fondation arrête sur la base de ces documents le montant des fonds nécessaires au fonctionnement de l'association, et lui transfère ce montant conformément aux
 principes retenus à l'article 33 de la loi.
 
 Titre III Taxe de séjour
@@ -72,28 +72,31 @@ Etablissement non classé
 
 2 Le département détermine la catégorie de l'établissement d'hébergement qui n'est pas classé ou qui conteste sa classification.
 Art. 10(11) Taxe par nuitée
-1 En application de l'article 12, alinéa 2 de la loi, les montants de la taxe de séjour par personne et par nuitée, dont une partie du produit est affectée au financement d'un titre de
-transport conformément à l'article 8 de la loi, sont adaptés comme suit :
+1 En application de l'article 12, alinéa 2, de la loi, les montants de la taxe de séjour par personne et par nuitée, dont une partie du produit est affectée au financement d'un titre de
+transport conformément à l'article 8 de la loi, sont les suivants :
 a) établissement 5 étoiles
 
-4,25 F
+4,75 F
 
 b) établissement 4 étoiles
 
-3,60 F
+4,00 F
 
 c) établissement 3 étoiles et relais
 
-2,95 F
+3,30 F
 
 d) établissement 2 étoiles
 
-2,55 F
+2,80 F
 
-e) établissement 1 étoile et assimilés 2,30 F
+e) établissement 1 étoile et assimilés
+
+2,50 F
+
 f) camping et auberge de jeunesse
 
-1,50 F
+1,65 F(14)
 
 2 Le montant de la taxe de séjour forfaitaire au sens de l'article 13 de la loi est de 60 F par personne.
 
@@ -103,7 +106,6 @@ Art. 11 Assujettissement
 Avantage direct
 
 1 Retirent un avantage direct du tourisme ceux qui sont en relations d’affaires directes avec des visiteurs extérieurs, soit en leur fournissant des services, soit en leur vendant des
-
 marchandises.
 Avantage indirect
 
@@ -322,10 +324,7 @@ l’article 27.
 
 1 000 F
 
-47° Enseignement supérieur et écoles privées pratiquant l’internat, les cours de vacances ou l’enseignement dans le domaine du tourisme
-
-1 000 F
-
+47° Enseignement supérieur et écoles privées pratiquant l’internat, les cours de vacances ou l’enseignement dans le domaine du tourisme 1 000 F
 48° Cabarets et dancings
 
 1 500 F
@@ -400,6 +399,7 @@ Art. 27(11) Coefficients de pondération
 Taille de l’entreprise ou de la succursale
 
 Le montant de la taxe de base est multiplié par les coefficients suivants, en fonction de l'effectif du personnel de l'entreprise ou de la succursale concernée :
+
 a) de 1 à 5 personnes :
 
 0,5
@@ -509,9 +509,9 @@ les délais impartis, par pli recommandé et à ses frais.
 Art. 36 Taxation d’office
 1 Si le débiteur n'a pas donné suite à la sommation dans le délai fixé ou s'il a refusé de fournir des indications ou justificatifs demandés, l'autorité de perception procède à la taxation
 d’office sur la base de tous les indices concluants dont il a connaissance.(11)
+
 2 Dans ce cas, la taxation est définitive pour une année et n’est susceptible d’aucun recours, à moins que le débiteur ne prouve qu’il a été empêché de remettre les formules de
 décompte ou de déclaration, ou de répondre, par force majeure.
-
 3 Si le débiteur ne remet pas les formules, pour une année, la taxation établie sur la base des formules de l’année précédente est majorée, au maximum, de 10% sans recours.
 4 Si le débiteur ne remet pas de formules pendant plusieurs années consécutives, la taxation précédente est majorée, au minimum, chaque année d’un quart, sans recours, jusqu’à ce
 que le débiteur remette une formule de décompte ou de déclaration.
@@ -573,6 +573,8 @@ a. : 2, chap. II du titre IV, chap. III du titre IV, 13, 14, 15, 16, 17, 18, 19,
 18.05.2010
 13. n.t. : rectification selon 7C/1, B 2 05 (6 (note), 6/1)
 31.08.2010
+14. n.t. : 10/1
+27.07.2011
 
 18.06.1994
 
@@ -591,3 +593,4 @@ Modifications :
 
 18.05.2010
 31.08.2010
+01.01.2012
