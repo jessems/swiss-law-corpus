@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "713.1"
 title: "Einführungsgesetz zum eidgenössischen Eisenbahngesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/75640/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/75642/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15069"
 format: "pdf"
 ---
@@ -65,7 +65,7 @@ beigezogen werden.
 Beteiligung der Gemeinden
 a) Grundsatz
 Art. 3.14
-1 Die politischen Gemeinden tragen 35 Prozent:
+1 Die politischen Gemeinden tragen 50 Prozent:
 a) der Abgeltung nach Art. 1 Bst. c und Art. 2 dieses Erlasses;
 b) der Kosten nach Art. 2ter dieses Erlasses.
 b) Gemeindeanteile
@@ -140,7 +140,8 @@ nGS 23-81 (sGS 732.1); II. NG vom 9. Januar 1997, nGS 32-20; III. Nachtrag
 vom 29. Juni 2004, nGS 39-120; Art. 9 des G über die Umsetzung der
 Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund
 
-und Kantonen vom 23. September 2007, nGS 43-40 (sGS 813.6).
+und Kantonen vom 23. September 2007, nGS 43-40 (sGS 813.6); IV.
+Nachtrag vom 31. Januar 2012, nGS 47-57.
 2 ABl 1969, 1282.
 3 aufgehoben, nGS 25-61 (sGS 111.1).
 4 SR 742.101.
@@ -155,8 +156,7 @@ und Kantonen vom 23. September 2007, nGS 43-40 (sGS 813.6).
 11 Fassung gemäss II. NG.
 12 Eingefügt durch II. NG.
 13 Eingefügt durch II. NG.
-14 Geändert durch G über die Umsetzung der Neugestaltung des
-Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen.
+14 Fassung gemäss IV. Nachtrag.
 15 Fassung gemäss II. NG.
 16 Fassung gemäss II. NG.
 17 Fassung gemäss II. NG.
