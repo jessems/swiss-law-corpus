@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.117"
 title: "Übergangsverordnung zur BVG- und Stiftungsaufsicht im Kanton Aargau"
 lang: "de"
-version: "2011-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.117/versions/1135/show_as_json"
+version: "2012-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.117/versions/1233/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1537"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Übergangsverordnung zur BVG- und Stiftungsaufsicht im Kanton Aargau
 
-Vom 29.06.2011 (Stand 01.08.2011)
+Vom 29.06.2011 (Stand 01.01.2012)
 
 Der Regierungsrat des Kantons Aargau,
 
