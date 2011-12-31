@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "731.21"
 title: "Verordnung über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/107458/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/107463/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20344"
 format: "pdf"
 ---
@@ -43,6 +43,7 @@ Art. 2
 Aufteilungsverbot
 Ein Auftrag darf nicht in der Absicht aufgeteilt werden, die Schwellenwerte nach Artikel 3 bis 5 ÖBG [BSG
 731.2] zu unterschreiten.
+
 Art. 3
 Besondere Berechnungsmethoden
 1 Werden wiederkehrende Liefer- oder Dienstleistungsaufträge vergeben oder wird ein Liefer- oder
@@ -205,11 +206,10 @@ Auftraggeberinnen oder Auftraggeber die Sprache des Verfahrens.
 4. Ausschreibung
 Art. 9
 Form und Sprache
-1 Aufträge, die im offenen oder selektiven Verfahren vergeben werden, sind mindestens im Amtsblatt des
+1 Aufträge, die im offenen oder selektiven Verfahren vergeben werden, sind auf der Website des Vereins
 
-Kantons Bern (deutschsprachige Verfahren) oder im Feuille officielle du Jura bernois
-(französischsprachige Verfahren) sowie auf der Website des Vereins für ein Informationssystem über das
-öffentliche Beschaffungswesen in der Schweiz [www.simap.ch] auszuschreiben.
+für ein Informationssystem über das öffentliche Beschaffungswesen in der Schweiz (www. simap.ch)
+auszuschreiben. [Fassung vom 26. 10. 2011]
 2 Ist der Amtsbezirk Biel betroffen, erfolgt die Ausschreibung in beiden Amtssprachen. In allen andern
 
 Fällen wird der Ausschreibung in der einen Amtssprache zusätzlich eine Zusammenfassung in der andern
@@ -344,7 +344,7 @@ bevorzugt werden.
 
 Handelsmarken und -namen, Patente, Muster, Typen sowie auf einen bestimmten Ursprung oder
 Produktionsbetrieb vorgenommen werden, ist den anderen Anbieterinnen oder Anbietern durch den
-Zusatz "oder gleichwertiger Art" die Möglichkeit offen zu lassen, am Verfahren teilzunehmen.
+Zusatz 'oder gleichwertiger Art' die Möglichkeit offen zu lassen, am Verfahren teilzunehmen.
 Art. 13
 Auskünfte
 1 Die Auftraggeberinnen oder Auftraggeber erteilen Auskünfte zu den Ausschreibungsunterlagen, soweit
@@ -429,8 +429,13 @@ Nachweise
 
 Erfüllung der Pflichten gegenüber der öffentlichen Hand, der Sozialversicherung sowie den
 Arbeitnehmerinnen und Arbeitnehmern (Selbstdeklaration und weitere Bestätigungen) beizulegen.
-2 Die Nachweise dürfen nicht älter als ein Jahr sein.
+2 Anbieterinnen oder Anbieter können beim Generalsekretariat der Bau-, Verkehrs- und Energiedirektion
 
+ein Zertifikat über das Erbringen der gebräuchlichsten Nachweise nach Absatz 1 beziehen. Das Zertifikat
+ersetzt die darin erbrachten Nachweise. [Fassung vom 26. 10. 2011]
+3 Die Nachweise dürfen nicht älter als ein Jahr sein. Das Zertifikat verfällt ein Jahr nach Ausstellung des
+
+ältesten der eingereichten Nachweise. [Eingefügt am 26. 10. 2011]
 Art. 21
 Sprache
 Das Angebot oder der Antrag auf Teilnahme am selektiven Verfahren muss in der Sprache des
@@ -441,9 +446,9 @@ Das Ausarbeiten des Angebots oder des Antrags auf Teilnahme am selektiven Verfah
 grundsätzlich nicht vergütet.
 Art. 23
 Öffnung der Angebote
-1 Die Angebote müssen im offenen und selektiven Verfahren bis zum vorgesehenen Datum für die
+1 Die Angebote müssen im offenen und im selektiven Verfahren sowie im Einladungsverfahren bis zu dem
 
-Öffnung verschlossen bleiben.
+für die Öffnung vorgesehenen Datum verschlossen bleiben. [Fassung vom 26. 10. 2011]
 2 Die fristgerecht eingereichten Angebote werden durch mindestens zwei Vertreterinnen oder Vertreter
 
 der Auftraggeberin oder des Auftraggebers geöffnet.
@@ -589,15 +594,14 @@ die eingereichten Angebote keinen wirksamen Wettbewerb garantieren.
 
 7. Zuschlag des Auftrags
 Art. 30
-
 Zuschlagskriterien
 1 Das wirtschaftlich günstigste Angebot erhält den Zuschlag. Als solches gilt dasjenige, das die
 
 Zuschlagskriterien am besten erfüllt.
-2 Die Zuschlagskriterien sind in den Ausschreibungsunterlagen mit ihrer Gewichtung aufzuführen. Wenn
+2 Die Zuschlagskriterien sind in den Ausschreibungsunterlagen mit ihrer Gewichtung und allfälligen
 
-der Preis ein Zuschlagskriterium ist, muss zusätzlich die Regel bekannt gegeben werden, wie der Preis
-bewertet wird.
+Unterkriterien [Fassung vom 26. 10. 2011] aufzuführen. Wenn der Preis ein Zuschlagskriterium ist, muss
+zusätzlich die Regel bekannt gegeben werden, wie der Preis bewertet wird.
 3 Zuschlagskriterien können insbesondere sein: Qualität, Preis, Termine, Ökologie, Wirtschaftlichkeit,
 
 Betriebskosten, Kundendienst, Zweckmässigkeit, technischer Wert, Ästhetik, Kreativität, Infrastruktur. Die
@@ -651,13 +655,13 @@ Entscheid
 1 Ist der Vertrag noch nicht abgeschlossen, so kann die Beschwerdeinstanz die Verfügung aufheben und
 
 in der Sache selbst entscheiden oder sie an die Auftraggeberin oder den Auftraggeber mit oder ohne
+
 verbindliche Anordnungen zurückweisen.
 2 Ist der Vertrag bereits abgeschlossen und erweist sich die Beschwerde als begründet, so stellt die
 
 Beschwerdeinstanz fest, dass die Verfügung rechtswidrig ist.
 10. Überwachung
 Art. 35
-
 Überwachung der Zuschlagsempfängerinnen oder -empfänger
 1 Die Auftraggeberinnen oder Auftraggeber überwachen die Einhaltung der Vergabebestimmungen.
 2 Sie können überdies verlangen, dass Zuschlagsempfängerinnen oder Zuschlagsempfänger die zum
@@ -671,8 +675,9 @@ Art. 36
 Veröffentlichung des Zuschlags
 1 Im Staatsvertragsbereich veröffentlichen die Auftraggeberinnen oder die Auftraggeber den Zuschlag
 
-spätestens 72 Tage nach der Verfügung im kantonalen Amtsblatt und auf der Website des Vereins für ein
-Informationssystem über das öffentliche Beschaffungswesen in der Schweiz.
+spätestens 72 Tage nachdem die Verfügung in Rechtskraft erwachsen ist auf der Website des Vereins für
+ein Informationssystem über das öffentliche Beschaffungswesen der Schweiz (www.simap.ch). [Fassung
+vom 26. 10. 2011]
 2 Die Veröffentlichung enthält folgende Angaben:
 
 a
@@ -740,6 +745,7 @@ g
 die Berichte nach Artikel 7 Absatz 4.
 
 11. Beirat für das öffentliche Beschaffungswesen
+
 Art. 39
 Wahl und Aufgabenbereich
 1 Der Regierungsrat wählt auf eine Amtsdauer von vier Jahren und auf Antrag der Bau-, Verkehrs- und
@@ -751,7 +757,6 @@ Bestimmungen über das öffentliche Beschaffungswesen. Er behandelt keine Einzel
 3 Die Bau-, Verkehrs- und Energiedirektion legt das Pflichtenheft des Beirats fest und legt dieses dem
 
 Regierungsrat zur Genehmigung vor.
-
 Art. 40
 Konstituierung und Beizug von Dritten
 1 Der Beirat konstituiert sich selbst. Vorbehalten bleibt Artikel 42.
@@ -799,13 +804,15 @@ Art. 46
 Aufhebung eines Erlasses
 Die Submissionsverordnung vom 29. April 1998 wird aufgehoben.
 Bern, 16. Oktober 2002
+
 Im Namen des Regierungsrates
 Die Präsidentin: Zölch-Balmer
 Der Staatsschreiber: Nuspliger
 Anhang
 16.10.2002 V
 BAG 02–72, in Kraft am 1. 1. 2003
-
 Änderung
 12.5.2004 V
 BAG 04–39, in Kraft am 1. 8. 2004
+26.10.2011 V
+BAG 11–125, in Kraft am 1. 1. 2012

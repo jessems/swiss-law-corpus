@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "731.21"
 title: "Verordnung über das öffentliche Beschaffungswesen"
 lang: "fr"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/107458/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/107463/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20344"
 format: "pdf"
 ---
@@ -168,8 +168,7 @@ de liquidations.
 
 4 L'adjudicateur ou l'adjudicatrice rédige un rapport sur chaque marché adjugé de gré à gré soumis aux
 
-traités internationaux ou intercantonaux [Article 7, alinéa 1 de l'accord intercantonal du 25 novembre 1994 sur
-les marchés publics (AIMP), dans sa teneur du 15 mars 2001]. Ce rapport mentionne
+traités internationaux [Teneur du 26. 10. 2011] . Ce rapport mentionne
 
 a
 
@@ -201,11 +200,10 @@ Bienne est impliqué dans le projet.
 4. Appel d'offres
 Art. 9
 Forme et langue
-1 Les marchés adjugés dans la procédure ouverte ou dans la procédure sélective doivent faire l'objet d'un
+1 Les marchés adjugés dans la procédure ouverte ou dans la procédure sélective font l'objet d'un appel
 
-appel d'offres public au moins dans l'Amtsblatt des Kantons Bern (procédure en allemand) ou dans la
-Feuille officielle du Jura bernois (procédure en français) ainsi que sur le site Internet de l'Association pour
-un système d'information sur les marchés publics en Suisse [www.simap.ch].
+d'offres sur le site Internet de l'Association pour un système d'information sur les marchés publics en
+Suisse (www.simap.ch). [Teneur du 26. 10. 2011]
 2 Si le district de Bienne est concerné, l'appel d'offres est publié dans les deux langues officielles. Dans
 
 tous les autres cas, l'appel d'offre n'est publié que dans une seule de ces langues, assorti d'un résumé
@@ -363,13 +361,15 @@ transmission de l'offre, pour autant que cela soit compatible avec ses justes be
 3 La prolongation d'un délai vaut pour tous les soumissionnaires; ils doivent en être informés à temps et
 
 simultanément.
+
 Art. 15
 2. Durée
 1 En règle générale, le délai pour présenter une offre ou une demande de participation à une procédure
 
 sélective ne doit pas être inférieur à 20 jours.
-2 Le délai pour un marché soumis aux traités internationaux ou intercantonaux ne peut être inférieur à
+2 Le délai pour un marché soumis aux traités internationaux [Teneur du 26. 10. 2011] ne peut être inférieur
 
+à
 a
 
 40 jours pour la présentation d'une offre,
@@ -419,11 +419,16 @@ Justificatifs
 
 prouvant que le ou la soumissionnaire respecte ses obligations envers les pouvoirs publics, les
 assurances sociales et son personnel (déclaration spontanée et autres pièces justificatives).
-2 Les pièces justificatives ne doivent pas avoir été établies depuis plus d'un an.
+2 Les soumissionnaires peuvent demander au Secrétariat général de la Direction des travaux publics, des
+
+transports et de l'énergie d'établir un certificat attestant qu'ils ou elles ont fourni les pièces justificatives les
+plus courantes au sens de l'alinéa 1. Ce certificat remplace ces dernières. [Teneur du 26. 10. 2011]
+3 Les pièces justificatives ne doivent pas avoir été établies depuis plus d'un an. La validité du certificat
+
+expire une année après la remise de la plus ancienne des pièces justificatives. [Introduit le 26. 10. 2011]
 
 Art. 21
 Langue
-
 L'offre ou la demande de participation à une procédure sélective doit être rédigée dans la langue de la
 procédure d'adjudication.
 Art. 22
@@ -432,9 +437,10 @@ L'élaboration de l'offre ou de la demande de participation à une procédure s�
 droit à aucune indemnité.
 Art. 23
 Ouverture des offres
-1 Les offres reçues dans la procédure ouverte ou dans la procédure sélective doivent rester sous pli fermé
+1 Les offres reçues dans le cadre d'une procédure ouverte, d'une procédure sélective ou d'une procédure
 
-jusqu'à la date prévue pour leur ouverture.
+sur invitation doivent rester sous pli fermé jusqu'à la date prévue pour leur ouverture. [Teneur du 26. 10.
+2011]
 2 Les offres parvenues dans les délais sont ouvertes par deux représentants ou représentantes de
 
 l'adjudicateur ou de l'adjudicatrice au minimum.
@@ -461,8 +467,9 @@ le prix des offres, le cas échéant des variantes ou des offres partielles.
 d'ouverture.
 Art. 24
 Motifs d'exclusion
-1 L'adjudicateur ou l'adjudicatrice peut exclure de la procédure un ou une soumissionnaire qui
+1 L'adjudicateur ou l'adjudicatrice exclut [Teneur du 26. 10. 2011] de la procédure un ou une
 
+soumissionnaire qui
 a
 
 a participé à la préparation des documents ou de la procédure d'adjudication de telle sorte qu'il
@@ -516,14 +523,14 @@ n'offre pas la garantie d'une exécution correcte du contrat.
 
 délai imparti, si elle est incomplète ou si elle ne contient pas la formule de déclaration spontanée
 accompagnée de toutes les pièces justificatives.
-3 En l'absence d'une convention collective au sens de l'alinéa 1, lettre f, les prescriptions usuelles dans la
+
+3 En l'absence d'une convention collective au sens de l'alinéa 1, lettre f , les prescriptions usuelles dans la
 
 région et dans la profession sont applicables.
 4 Une société qui reprend une entreprise en faillite peut être exclue de la procédure si elle est contrôlée
 
 sur le plan économique par les mêmes personnes.
 Art. 25
-
 Examen des offres
 1 Les offres sont examinées sur le plan technique et arithmétique d'après des critères uniformes. Des tiers
 
@@ -583,8 +590,8 @@ Critères d'adjudication
 celle qui remplit le mieux les critères d'adjudication.
 2 Les critères d'adjudication sont consignés dans les documents d'appel d'offres, accompagnés de leur
 
-pondération. Si le prix est considéré comme un critère déterminant, la manière dont il est évalué doit être
-explicitée.
+pondération et d'éventuels sous-critères. [Teneur du 26. 10. 2011] Si le prix est considéré comme un critère
+déterminant, la manière dont il est évalué doit être explicitée.
 3 Les critères suivants peuvent en particulier être pris en considération: la qualité, le prix, les délais,
 
 l'écologie, la rentabilité, les coûts d'exploitation, le service après-vente, la pertinence de la prestation, la
@@ -592,7 +599,6 @@ valeur technique, l'esthétique, la créativité, l'infrastructure. Les critère
 au marché concerné et, si nécessaire, précisés.
 Art. 31
 Subdivision du marché
-
 L'adjudicateur ou l'adjudicatrice ne peut partager le marché et l'attribuer à plusieurs soumissionnaires que
 si cette possibilité a été signalée dans les documents d'appel d'offres ou si les soumissionnaires impliqués
 ont donné leur accord avant l'adjudication.
@@ -652,10 +658,12 @@ sens de l'article 9 LCMP [RSB 731.2] qui leur étaient inconnus au moment de la 
 domaine concerné.
 Art. 36
 Publication de l'adjudication
-1 Lorsqu'il s'agit d'un marché soumis aux traités internationaux ou intercantonaux, l'adjudicateur ou
 
-l'adjudicatrice publie la décision dans la Feuille officielle cantonale et sur le site Internet de l'Association
-pour un système d'information sur les marchés publics en Suisse au plus tard 72 jours après l'adjudication.
+1 Lorsqu'il s'agit d'un marché soumis aux traités internationaux, l'adjudicateur ou l'adjudicatrice publie la
+
+décision d'adjudication sur le site Internet de l'Association pour un système d'information sur les marchés
+publics en Suisse (www.simap.ch) au plus tard 72 jours après la date d'entrée en force de la décision.
+[Teneur du 26. 10. 2011]
 2 La publication contient les indications suivantes:
 
 a
@@ -684,8 +692,8 @@ le prix de l'offre retenue.
 
 Art. 37
 Statistiques
-L'adjudicateur ou l'adjudicatrice attribuant des marchés soumis aux traités internationaux ou
-intercantonaux tient une statistique annuelle des marchés concernés [Article XIX, chiffre 5 de l'accord du
+L'adjudicateur ou l'adjudicatrice attribuant des marchés soumis aux traités internationaux [Teneur du 26.
+10. 2011] tient une statistique annuelle des marchés concernés [Article XIX, chiffre 5 de l'accord du
 GATT/OMC sur les marchés publics] et la communique à la Direction des travaux publics, des transports et
 de l'énergie, qui la transmet à la Confédération.
 Art. 38
@@ -742,13 +750,13 @@ Constitution et collaboration de tiers
 
 commissions paritaires régionales.
 Art. 41
+
 Composition
 1 Le collège consultatif compte cinq à sept membres.
 2 Il se compose de représentants et de représentantes du patronat et du salariat.
 
 Art. 42
 Séances
-
 1 Le Secrétariat général de la Direction des travaux publics, des transports et de l'énergie dirige les
 
 séances et assure le secrétariat.
@@ -756,8 +764,8 @@ séances et assure le secrétariat.
 
 Art. 43
 Indemnités
-Les indemnités sont régies par les dispositions de l'ordonnance du 2 juillet 1980 concernant les indemnités
-journalières et de déplacement des membres des commissions cantonales [RSB 152.256].
+Les indemnités sont régies par les dispositions de l'ordonnance du 2 juillet 1980 concernant les
+indemnités journalières et de déplacement des membres des commissions cantonales [RSB 152.256].
 12. Dispositions transitoires et dispositions finales
 Art. 44
 Procédures pendantes
@@ -792,6 +800,9 @@ le chancelier: Nuspliger
 Appendice
 16.10.2002 O
 ROB 02–72; en vigueur dès le 1. 1. 2003
-Modification
+Modifications
 12.5.2004 O
 ROB 04–39; en vigueur dès le 1. 8. 2004
+
+26.10.2011 O
+ROB 11–125; en vigueur dès le 1. 1. 2012
