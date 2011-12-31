@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.41"
 title: "Gesetz über die Pädagogische Hochschule"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/124457/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/124458/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22350"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ didaktische sowie Beratungs- und Beurteilungskompetenzen. Sie fördert interdisz
 Team und die Entwicklung der Persönlichkeit.
 3 Die Pädagogische Hochschule kann Aufgaben für die pädagogisch-didaktische Ausbildung von Lehrkräften an andern Hochschulen
 übernehmen.
-1. 10. 07 - 58
+1. 1. 12 - 75
 
 1
 
@@ -107,7 +107,7 @@ anerkannter Abschluss einer dreijährigen Fachmittel- oder Handelsmittelschule o
 anerkannten Berufsausbildung mit einer mehrjährigen Berufserfahrung angemessen zu berücksichtigen.
 2 Wird der Bedarf an Lehrkräften nicht gedeckt, kann der Regierungsrat ein besonderes Aufnahmeverfahren und das Mindestalter für
 die Zulassung festlegen.7
-3 Der Kanton kann Kurse anbieten, die auf das Aufnahmeverfahren gemäss Ziffer 3 vorbereiten.
+3 Der Kanton kann Kurse anbieten, die auf das Aufnahmeverfahren gemäss Ziff. 3 vorbereiten.
 4 Die Zulassung zur Pädagogischen Hochschule berechtigt zum
 Besuch der entsprechenden fachwissenschaftlichen Ausbildung an der
 Universität.
@@ -121,17 +121,18 @@ Vergehens sowie Verurteilungen zu Freiheitsstrafen sind der für das
 Bildungswesen zuständigen Direktion zu melden.
 
 B. Allgemeines
-§ 9. 1 Die Ausbildung setzt sich zusammen aus einem Basis- Gliederung
+§ 9. 1 Die Ausbildung setzt sich zusammen aus einem Basisstu- Gliederung
 des Studiums
-studium und einem anschliessenden Diplomstudium.
-2 Das Studium umfasst eine schulpraktische Ausbildung und gewährleistet die Eignungsbeurteilung. Es gliedert sich in Ausbildungsblöcke mit Zwischenabschlüssen.
+dium und einem anschliessenden Diplomstudium.
+2 Das Studium umfasst eine schulpraktische Ausbildung und gewährleistet die Eignungsbeurteilung. Es gliedert sich in Ausbildungsblöcke
+mit Zwischenabschlüssen.
 3 Das Basisstudium dient insbesondere der Eignungsabklärung
 sowie der Stufenorientierung und schliesst mit einer Prüfung ab. Das
 Diplomstudium vermittelt die für die gewählte Ausbildung erforderlichen Kenntnisse und Fähigkeiten.
 4 Die Ausbildung der Lehrkräfte für die Sekundarstufe II richtet
 sich nach § 20.
 
-1. 10. 07 - 58
+1. 1. 12 - 75
 
 3
 
@@ -146,8 +147,7 @@ Volksschule erfolgt an den Schulen der Gemeinden, diejenige für die
 Lehrkräfte der Sekundarstufe II an Mittel- und Berufsschulen.
 2 Für Praktika, die als Lernvikariate absolviert werden, besteht
 kein Lohnanspruch.
-3 Für die Erlangung des Lehrdiploms ist der Nachweis eines ausserschulischen Praktikums von mindestens drei Monaten Dauer zu
-erbringen. Die Verordnung regelt die Einzelheiten.
+3 Für die Erlangung des Lehrdiploms ist der Nachweis eines ausserschulischen Praktikums von mindestens drei Monaten Dauer zu erbringen. Die Verordnung regelt die Einzelheiten.
 
 Lehrdiplom
 
@@ -160,29 +160,35 @@ Anerkennung
 anderer
 Lehrdiplome
 
-§ 12. 1 Lehrkräfte mit ausserkantonalem Lehrdiplom werden
-nach Massgabe der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen4 zum Schuldienst zugelassen.
+§ 12. 1 Lehrkräfte mit ausserkantonalem Lehrdiplom werden nach
+Massgabe der Interkantonalen Vereinbarung über die Anerkennung
+von Ausbildungsabschlüssen4 zum Schuldienst zugelassen.
 2 Die für das Bildungswesen zuständige Direktion kann weitere
 Lehrdiplome anerkennen, sofern die dazu führenden Ausbildungen in
 inhaltlicher und qualitativer Hinsicht den zürcherischen Lehrdiplomen
 entsprechen.8
-
-Entzug des
-Lehrdiploms
-
-§ 13. 1 Die für das Bildungswesen zuständige Direktion kann ein
-im Kanton Zürich verliehenes Lehrdiplom entziehen, wenn eine Lehrkraft ihre Berufspflichten wiederholt oder schwer verletzt oder wenn
-ihre Vertrauenswürdigkeit in anderer Weise, insbesondere wegen Verurteilung zu einer Freiheitsstrafe infolge eines Verbrechens oder Vergehens, schwer beeinträchtigt erscheint.
-2 Bei einer Lehrkraft mit ausserkantonalem Lehrdiplom kann in
-diesen Fällen die Zulassung für den Schuldienst im Kanton Zürich,
-unter Meldung an den Kanton, der das Diplom erteilt hat, verweigert
-oder entzogen werden.
-3 Entzug und Verweigerung der Zulassung können befristet oder
-unbefristet erfolgen.
+§ 13.11
 
 Berufseinführung
 
 § 14. Die Pädagogische Hochschule sorgt für die Berufseinführung. Sie umfasst obligatorische und fakultative Teile.
+
+C. Ausbildungsgänge
+Lehrkräfte für
+die Kindergartenstufe
+
+§ 15.10 Das Diplomstudium umfasst die Bildungsinhalte, welche
+für die Lehrtätigkeit an der Kindergartenstufe erforderlich sind. Der
+Bildungsrat legt die Studienfächer gemäss dem Lehrplan der Volksschule fest.
+
+Lehrkräfte
+für die
+Primarstufe
+
+§ 16.10 1 Das Diplomstudium umfasst die Bildungsinhalte, welche
+für die Lehrtätigkeit an der Primarstufe erforderlich sind. Der Bildungsrat legt die Unterrichtsfächer gemäss dem Lehrplan der Volksschule fest. Er bezeichnet die für eine breite Lehrbefähigung notwendigen obligatorischen und frei wählbaren Fächer.
+2 Im Rahmen der Ausbildung bildet das vertiefte Studium in einem
+ausgewählten Fachbereich einen Schwerpunkt.
 
 4
 
@@ -190,16 +196,6 @@ Gesetz über die Pädagogische Hochschule (PHG)
 
 414.41
 
-C. Ausbildungsgänge
-§ 15.10 Das Diplomstudium umfasst die Bildungsinhalte, welche Lehrkräfte für
-für die Lehrtätigkeit an der Kindergartenstufe erforderlich sind. Der die KinderBildungsrat legt die Studienfächer gemäss dem Lehrplan der Volks- gartenstufe
-schule fest.
-§ 16.10 1 Das Diplomstudium umfasst die Bildungsinhalte, welche Lehrkräfte
-für die Lehrtätigkeit an der Primarstufe erforderlich sind. Der Bil- für die
-dungsrat legt die Unterrichtsfächer gemäss dem Lehrplan der Volks- Primarstufe
-schule fest. Er bezeichnet die für eine breite Lehrbefähigung notwendigen obligatorischen und frei wählbaren Fächer.
-2 Im Rahmen der Ausbildung bildet das vertiefte Studium in einem
-ausgewählten Fachbereich einen Schwerpunkt.
 § 17. 1 Die fachwissenschaftliche Ausbildung findet in der Regel Lehrkräfte
 für die
 an der Universität statt.10
@@ -212,8 +208,7 @@ fünftes Fach als Zusatzfach obligatorisch erklären.
 § 18. 1 Der Bildungsrat kann für Fachlehrkräfte an der Primar- Besondere
 und Sekundarstufe I Bestimmungen über eine Ausbildung ohne vorhe- Ausbildungen
 riges Basisstudium und ohne ausserschulisches Praktikum erlassen.
-2 Der Bildungsrat kann für die gemäss § 7 Abs. 2 zugelassenen
-Lehrkräfte der Volksschule besondere Ausbildungsgänge festlegen.7
+2 Der Bildungsrat kann für die gemäss § 7 Abs. 2 zugelassenen Lehrkräfte der Volksschule besondere Ausbildungsgänge festlegen.7
 § 19. 1 Die Ausbildung der Lehrkräfte für Sonderklassen erfolgt Lehrkräfte für
 Sonderklassen
 an einer Heilpädagogischen Hochschule.
@@ -221,32 +216,30 @@ an einer Heilpädagogischen Hochschule.
 Hochschule abschliessen.
 § 20. 1 Die Pädagogische Hochschule vermittelt in Zusammen- Lehrkräfte
 arbeit mit der Universität und anderen Hochschulen pädagogische und für die
-berufspraktische Kenntnisse zur Ausübung der Lehrtätigkeit an Mit- Sekundarstufe II
-tel- und Berufsschulen.
+berufspraktische Kenntnisse zur Ausübung der Lehrtätigkeit an Mittel- Sekundarstufe II
+und Berufsschulen.
 2 Diese Ausbildung entspricht einem Vollzeitstudium von zwei
 Semestern. Sie gewährleistet die Eignungsbeurteilung.
-
-1. 10. 07 - 58
-
-5
-
-414.41
-
-Gesetz über die Pädagogische Hochschule (PHG)
-
 3 Die berufspraktische Ausbildung findet in Zusammenarbeit mit
 den Mittel- und Berufsschulen statt.
 4 Voraussetzung für die Zulassung zur Diplomprüfung ist in der
 Regel ein anerkanntes, abgeschlossenes Hochschulstudium.
 
 3. Teil: Weiterbildung
-Weiterbildung
-
-§ 21. 1 Die Pädagogische Hochschule bietet allein oder mit andern Hochschulen Nachdiplomstudien und Kurse an zum Erwerb der
+§ 21. 1 Die Pädagogische Hochschule bietet allein oder mit an- Weiterbildung
+dern Hochschulen Nachdiplomstudien und Kurse an zum Erwerb der
 Lehrbefähigung in zusätzlichen Unterrichtsfächern sowie zur Weiterbildung der Lehrkräfte. Das Weiterbildungsangebot berücksichtigt die
 Berufserfahrung.
 2 Der Bildungsrat regelt die obligatorische Weiterbildung. Sie kann
 berufsbegleitend oder berufsunterbrechend ausgestaltet werden.
+
+1. 1. 12 - 75
+
+5
+
+414.41
+
+Gesetz über die Pädagogische Hochschule (PHG)
 
 Vorbereitungskurse
 
@@ -257,7 +250,8 @@ Umschulung führen.
 Finanzielle
 Unterstützung
 
-§ 23. 1 Der Staat kann zur Weiterbildung der Lehrkräfte Subventionen bis zu 80% der anrechenbaren Aufwendungen an staatlich anerkannte Institutionen und Organisationen gewähren.
+§ 23. 1 Der Staat kann zur Weiterbildung der Lehrkräfte Subventionen bis zu 80% der anrechenbaren Aufwendungen an staatlich
+anerkannte Institutionen und Organisationen gewähren.
 2 Die Subvention kann für obligatorische Veranstaltungen bis zur
 vollen Höhe gewährt werden.
 
@@ -269,26 +263,16 @@ eine Übergangsordnung6.
 
 Aufhebung bisherigen Rechts
 
-§ 25. Das Lehrerbildungsgesetz vom 24. September 1978 wird
-aufgehoben.
+§ 25. Das Lehrerbildungsgesetz vom 24. September 1978 wird aufgehoben.
 
 1
 
 OS 56, 99.
-In Kraft seit 1. Juli 2002 (OS 57, 233). § 24 in Kraft seit 12. Juli 2000 (OS 56, 167).
+In Kraft seit 1. Juli 2002 (OS 57, 233). § 24 in Kraft seit 12. Juli 2000 (OS 56,
+167).
 3 ABl 1998, 1107.
-2
-
-6
-
-Gesetz über die Pädagogische Hochschule (PHG)
-
-414.41
-
-4
-
-LS 410.4.
-LS 414.11.
+4 LS 410.4.
+5 LS 414.11.
 6 LS 414.415.
 7 Eingefügt durch G vom 19. November 2001 (OS 57, 146; ABl 2001, 772). In
 Kraft seit 1. Juli 2002 (OS 57, 233).
@@ -298,8 +282,9 @@ Kraft seit 1. Juli 2003 (OS 58, 153).
 412). In Kraft seit 21. August 2006 (OS 61, 219).
 10 Fassung gemäss Fachhochschulgesetz vom 2. April 2007 (OS 62, 189; ABl
 2006, 268). In Kraft seit 1. August 2007 (OS 62, 271).
-5
+11 Aufgehoben durch G über die Administrativmassnahmen bei Lehrpersonen
+an der Volksschule und an den Mittel- und Berufsfachschulen vom 16. Mai
+2011 (OS 66, 586; ABl 2010, 2980). In Kraft seit 1. Januar 2012.
+2
 
-1. 10. 07 - 58
-
-7
+6
