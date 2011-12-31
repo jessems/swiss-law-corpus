@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "461.30"
 title: "Loi sur la protection des biens culturels"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/62522/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/62524/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11819"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la protection des biens culturels (LCPBC)1)
 
 Etat au
 er
-1 janvier 2011
+1 janvier 2012
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 30 janvier 1995,
@@ -49,11 +49,8 @@ l'importance comme témoins de la vie artistique, sociale et religieuse.
 Champ
 d'application
 
-Art. 4 Sont protégés conformément à la présente loi, en raison de leur
-intérêt esthétique, artistique, historique ou scientifique:
-
-1
-
+Art. 4 1Sont protégés conformément à la présente loi, en raison de leur intérêt
+esthétique, artistique, historique ou scientifique:
 a) les sites archéologiques;
 b) les sites construits et leur environnement naturel direct lorsque ce dernier
 donne son intérêt au site;
@@ -66,33 +63,34 @@ communal quelle qu'en soit la nature.
 
 A titre exceptionnel, la protection s'étend à des objets mobiliers appartenant à
 des personnes privées.
+Voies de recours
+
+Art. 52) Les décisions prises en application de la présente loi peuvent faire
+l'objet d'un recours auprès du Tribunal cantonal, conformément à la loi sur la
+procédure et la juridiction administratives (LPJA), du 27 juin 19793).
 
 1)
 
 er
 
 Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-o
-FO 1995 N 27
+FO 1995 N° 27
+2)
+er
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+3)
+RSN 152.130
 
 1
 
 461.30
-Voies de recours
-
-2)
-
-Art. 5 Les décisions prises en application de la présente loi peuvent faire
-l'objet d'un recours auprès du Tribunal cantonal, conformément à la loi sur la
-procédure et la juridiction administratives (LPJA), du 27 juin 19793).
-
 CHAPITRE 2
 Autorités compétentes
 Conseil d'Etat
 
-1
-
 Art. 6
+
+1
 
 Le Conseil d'Etat définit la politique de protection des biens culturels.
 
@@ -108,15 +106,11 @@ pour assurer la protection des biens culturels dans le canton.
 
 Services
 
-Art. 8
-
-4)
-
-L'exécution immédiate de la loi est assurée par:
-
+Art. 84) L'exécution immédiate de la loi est assurée par:
 a) le service de la protection des monuments et des sites;
 b) le service d'archéologie;
-c) le service des archives de l'Etat.
+c) l'office des archives de l'Etat.
+
 Commission:
 A. Commission
 des biens
@@ -129,7 +123,7 @@ administrative, une commission cantonale de biens culturels.
 
 2. Tâches
 
-Art. 10
+Art. 106)
 
 période
 
@@ -139,8 +133,6 @@ Présidée par le conseiller d'Etat, chef du département, elle comprend de neuf
 à quinze membres représentatifs des milieux intéressés, choisis dans les
 différentes régions du canton, voire au-delà s'il s'agit de s'assurer de
 compétences scientifiques particulières.
-6)
-
 1
 
 La commission est un organe consultatif.
@@ -150,18 +142,13 @@ La commission est un organe consultatif.
 Elle se prononce sur les questions générales relatives à la conservation et à
 la protection des monuments et des sites, ou aux fouilles archéologiques, sur
 les projets de lois, de règlements et d'arrêtés de protection.
-7)
-
-1
-
 B. Commission
 des fonds
 culturels
 1. Nomination et
 composition
 
-Art. 10a
-Le Conseil d'Etat nomme, au début de chaque période
+Art. 10a7) 1Le Conseil d'Etat nomme, au début de chaque période
 administrative, une commission cantonale des fonds culturels archivistiques,
 iconographiques et audiovisuels.
 
@@ -171,42 +158,41 @@ Art. 10b8)
 
 2
 
-Présidée par le chef du service des archives de l'Etat, elle comprend de neuf
-à quinze membres représentatifs des milieux intéressés, choisis dans les
+Présidée par le chef de l'office des archives de l'Etat, elle comprend de neuf à
+quinze membres représentatifs des milieux intéressés, choisis dans les
 différentes régions du canton, voire au-delà s'il s'agit de s'assurer de
 compétences scientifiques particulières.
-
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-
-2
-
 1
 
 La commission est un organe consultatif.
 
-er
-
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-RSN 152.130
-Teneur selon L du 5 novembre 2003 (FO 2003 N° 87)
-Teneur selon L du 5 novembre 2003 (FO 2003 N° 87)
-Teneur selon L du 5 novembre 2003 (FO 2003 N° 87)
-Introduit par L du 5 novembre 2003 (FO 2003 N° 87)
-Introduit par L du 5 novembre 2003 (FO 2003 N° 87)
-
-461.30
 2
 
 Elle se prononce sur les questions générales relatives à la conservation et à
 la protection des documents écrits, iconographiques, audiovisuels ou se
 présentant sous d'autres formes, ainsi que sur les projets de lois, de
 règlements, d'arrêtés de protection et de directives.
+
+4)
+5)
+6)
+7)
+
+8)
+
+2
+
+Teneur selon L du 5 novembre 2003 (FO 2003 N° 87)
+Teneur selon L du 5 novembre 2003 (FO 2003 N° 87)
+Teneur selon L du 5 novembre 2003 (FO 2003 N° 87)
+Introduit par L du 5 novembre 2003 (FO 2003 N° 87) et modifié par L du 22 février 2011
+er
+(RSN 442.20; FO 2011 N° 10) avec effet au 1 janvier 2012
+Introduit par L du 5 novembre 2003 (FO 2003 N° 87) et modifié par L du 22 février 2011
+er
+(RSN 442.20; FO 2011 N° 10) avec effet au 1 janvier 2012
+
+461.30
 C. Organisation
 
 Art. 10c9)
@@ -249,8 +235,7 @@ matérielle.
 2
 
 Sont applicables, les dispositions de la loi sur l'expropriation pour cause
-10)
-d'utilité publique (LEXUP), du 26 janvier 1987 .
+d'utilité publique (LEXUP), du 26 janvier 198710).
 
 CHAPITRE 4
 Mesures relatives aux sites construits
@@ -259,14 +244,20 @@ protection
 
 Art. 14 1Les sites construits à protéger sont délimités conformément aux
 dispositions de la loi cantonale sur l'aménagement du territoire (LCAT), du 2
-11)
-octobre 1991 .
+octobre 199111).
 2
 
-Le plan d'affectation, le cas échéant, le plan de site, et des arrêtés
-spécifiques de protection déterminent les règles applicables aux sites
-construits.
+Le plan d'affectation, le cas échéant, le plan de site, et des arrêtés spécifiques
+de protection déterminent les règles applicables aux sites construits.
+Pouvoirs
 
+Art. 15 1Le département peut interdire tout acte ayant pour conséquence de
+porter atteinte à un site construit protégé.
+2
+
+Il peut notamment interdire les constructions mobilières ou immobilières, leur
+transformation ou leur démolition, la correction ou la suppression de cours
+d'eau, d'étangs ou d'autres éléments naturels.
 9)
 
 Introduit par L du 5 novembre 2003 (FO 2003 N° 87)
@@ -278,15 +269,6 @@ RSN 701.0
 3
 
 461.30
-Pouvoirs
-
-Art. 15 1Le département peut interdire tout acte ayant pour conséquence de
-porter atteinte à un site construit protégé.
-2
-
-Il peut notamment interdire les constructions mobilières ou immobilières, leur
-transformation ou leur démolition, la correction ou la suppression de cours
-d'eau, d'étangs ou d'autres éléments naturels.
 3
 
 Les mêmes pouvoirs appartiennent au Conseil communal pour les sites
@@ -302,17 +284,14 @@ Section 1
 Mise à l'inventaire
 Principe
 
-Art. 16 Les immeubles bâtis qui répondent aux critères de l'article 12, lettre
-b, de la présente loi, sont mis à l'inventaire.
+Art. 16 Les immeubles bâtis qui répondent aux critères de l'article 12, lettre b,
+de la présente loi, sont mis à l'inventaire.
 
 Procédure:
 1. Consultation
 
-Art. 17 En vue de la mise à l'inventaire, le service de la protection des
+Art. 17 1En vue de la mise à l'inventaire, le service de la protection des
 monuments et des sites:
-
-1
-
 a) avise, à titre préalable et par écrit, le propriétaire et la commune; il requiert
 leurs observations dans un délai de vingt jours;
 b) demande l'avis de la commission cantonale des biens culturels;
@@ -329,41 +308,39 @@ ses abords immédiats, et de l'intérêt qu'il présente.
 
 3. Effets
 
-Art. 19 Le propriétaire d'un immeuble bâti figurant à l'inventaire doit obtenir
+Art. 19 1Le propriétaire d'un immeuble bâti figurant à l'inventaire doit obtenir
 l'autorisation préalable du département pour tous travaux qu'il envisage
 d'effectuer.
-
-1
-
 2
 
 Le cas échéant, le département dispose d'un délai de trois mois pour ouvrir
 une procédure de mise sous protection.
 3
 
-Cette restriction de la propriété fait l'objet d'une mention au registre foncier
-sur la requête du département.
+Cette restriction de la propriété fait l'objet d'une mention au registre foncier sur
+la requête du département.
 Tenue et
 consultation
-
-4
 
 Art. 20 Le service de la protection des monuments et des sites tient et met à
 jour l'inventaire qui est public.
 
-461.30
 Section 2
 Mise sous protection
 Principe
 
-Art. 21 Les immeubles bâtis qui répondent aux critères de l'article 12, lettre
-b, de la présente loi peuvent être protégés par arrêté du Conseil d'Etat.
+Art. 21 Les immeubles bâtis qui répondent aux critères de l'article 12, lettre b,
+de la présente loi peuvent être protégés par arrêté du Conseil d'Etat.
 
 Procédure:
 1. Consultation
 
 Art. 22 1En vue de la mise sous protection, le service de la protection des
 monuments et des sites:
+
+4
+
+461.30
 a) avise, à titre préalable et par écrit, le propriétaire et la commune; il requiert
 leurs observations dans un délai de vingt jours;
 b) demande l'avis de la commission cantonale des biens culturels;
@@ -426,19 +403,13 @@ prévenir ou de supprimer un danger menaçant la sécurité publique.
 
 La subvention peut être refusée si les mesures ne sont pas conformes aux
 instructions du département.
-
-5
-
-461.30
 7. Mesures
 provisoires
 
-1
-
-Art. 28 Lorsque l'immeuble protégé est mal entretenu et qu'il y a péril en la
-demeure, le département prend les mesures provisoires nécessaires et
-avance les frais en faisant établir, cas échéant, une hypothèque légale pour la
-part de frais qui incombe au propriétaire.
+Art. 28 1Lorsque l'immeuble protégé est mal entretenu et qu'il y a péril en la
+demeure, le département prend les mesures provisoires nécessaires et avance
+les frais en faisant établir, cas échéant, une hypothèque légale pour la part de
+frais qui incombe au propriétaire.
 2
 
 Au besoin, le Conseil d'Etat peut après avertissement, procéder à une
@@ -451,6 +422,9 @@ département peuvent visiter un immeuble protégé ou en voie de l'être.
 
 du
 
+5
+
+461.30
 CHAPITRE 6
 Objets mobiliers
 En général
@@ -463,27 +437,21 @@ Lorsqu'il s'agit exceptionnellement de biens privés, une convention de
 protection, conclue par le département, peut être établie avec le propriétaire.
 3
 
-Au besoin, le service des archives de l'Etat intervient dans le domaine de ses
+Au besoin, l'office des archives de l'Etat intervient dans le domaine de ses
 compétences.
-13)
-
 Documents
 A. Coordination
 
-Art. 30a
-Le service des archives de l'Etat coordonne les activités
-déployées dans le canton en matière de protection des fonds culturels
-archivistiques, iconographiques et audiovisuels.
+Art. 30a13) L'office des archives de l'Etat coordonne les activités déployées
+dans le canton en matière de protection des fonds culturels archivistiques,
+iconographiques et audiovisuels.
 
 B. Documents
 audiovisuels
 
-Art. 30b
-L'Etat reconnaît le département audiovisuel de la bibliothèque de
+Art. 30b14) L'Etat reconnaît le département audiovisuel de la bibliothèque de
 la ville de La Chaux-de-Fonds comme centre de compétence cantonale dans
 le domaine des documents audiovisuels.
-
-14)
 
 CHAPITRE 7
 Fouilles et recherches archéologiques
@@ -510,22 +478,9 @@ Art. 32 Les objets archéologiques mis au jour lors de fouilles et recherches
 effectuées par l'Etat ou par des tiers deviennent la propriété de l'Etat de même
 que l'ensemble de la documentation y relative.
 
-12)
-
-Teneur selon L du 5 novembre 2003 (FO 2003 N° 87)
-Introduit par L du 5 novembre 2003 (FO 2003 N° 87)
-14)
-Introduit par L du 5 novembre 2003 (FO 2003 N° 87)
-13)
-
-6
-
-461.30
 Trouvailles
 
-1
-
-Art. 33 Toute personne qui découvre fortuitement un objet archéologique
+Art. 33 1Toute personne qui découvre fortuitement un objet archéologique
 doit en aviser immédiatement le département.
 2
 
@@ -538,6 +493,21 @@ Indemnisation
 Art. 34 Le propriétaire dont les biens sont endommagés par des fouilles est
 indemnisé pour les dégâts matériels causés.
 
+12)
+
+Teneur selon L du 5 novembre 2003 (FO 2003 N° 87) et L du 22 février 2011 (RSN 442.20;
+er
+FO 2011 N° 10) avec effet au 1 janvier 2012
+13)
+Introduit par L du 5 novembre 2003 (FO 2003 N° 87) et modifié par L du 22 février 2011
+er
+(RSN 442.20; FO 2011 N° 10) avec effet au 1 janvier 2012
+14)
+Introduit par L du 5 novembre 2003 (FO 2003 N° 87)
+
+6
+
+461.30
 Musée
 
 Art. 35 En collaboration avec d'autres corporations de droit public et des
@@ -597,6 +567,20 @@ La personne morale, la société ou le propriétaire de l'entreprise sont
 solidairement responsables de l'amende et des frais, à moins qu'ils ne
 prouvent avoir pris toutes mesures utiles pour assurer une gestion conforme
 aux prescriptions légales et réglementaires en vigueur.
+3
+
+Le jugement pénal fixe l'étendue de cette responsabilité.
+
+Communication
+des décisions
+
+Art. 39 1Toute décision prise par une autorité pénale du canton en application
+de la loi fédérale sur la protection de la nature et du paysage, de la présente loi
+ou de ses dispositions d'exécution est communiquée au département.
+2
+
+Si celui-ci en fait la demande, le dossier doit lui être soumis.
+
 15)
 
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 27 janvier 2010 (FO 2010 N° 5)
@@ -606,22 +590,6 @@ avec effet au 1 janvier 2011
 7
 
 461.30
-3
-
-Le jugement pénal fixe l'étendue de cette responsabilité.
-
-Communication
-des décisions
-
-1
-
-Art. 39 Toute décision prise par une autorité pénale du canton en application
-de la loi fédérale sur la protection de la nature et du paysage, de la présente
-loi ou de ses dispositions d'exécution est communiquée au département.
-2
-
-Si celui-ci en fait la demande, le dossier doit lui être soumis.
-
 CHAPITRE 10
 Dispositions finales
 Dissolution du
@@ -658,167 +626,3 @@ L'entrée en vigueur est fixée avec effet au 1er septembre 1995.
 8
 
 RLN III 471
-
-461.30
-TABLE DES MATIERES
-
-Loi sur la protection des biens culturels
-CHAPITRE PREMIER
-Dispositions générales
-But ....................................................................................................
-Définitions: ........................................................................................
-1. Protection .....................................................................................
-2. Biens culturels ..............................................................................
-Champ d'application ..........................................................................
-Voies de recours ...............................................................................
-
-Article
-1
-2
-2
-3
-4
-5
-
-CHAPITRE 2
-Autorités compétentes
-Conseil d'Etat ....................................................................................
-Département .....................................................................................
-Services ............................................................................................
-Commissions
-A. Commission des biens culturels ...................................................
-1. Nomination et composition ...........................................................
-2. Tâches .........................................................................................
-B. Commission des fonds culturels ...................................................
-1. Nomination et composition ...........................................................
-2. Tâches .........................................................................................
-C. Organisation .................................................................................
-Communes .......................................................................................
-
-6
-7
-8
-9
-9
-10
-10a
-10a
-10b
-10c
-11
-
-CHAPITRE 3
-Mesures de protection et d'encouragement
-Mesures ............................................................................................
-Expropriation .....................................................................................
-
-12
-13
-
-CHAPITRE 4
-Mesures relatives aux sites construits
-Plans de protection ...........................................................................
-Pouvoirs ............................................................................................
-
-14
-15
-
-CHAPITRE 5
-Mesures relatives aux immeubles bâtis
-Section 1
-Mise à l'inventaire
-Principe .............................................................................................
-Procédure: ........................................................................................
-1. Consultation .................................................................................
-2. Décision .......................................................................................
-3. Effets ............................................................................................
-Tenue et consultation ........................................................................
-
-16
-17
-17
-18
-19
-20
-
-Section 2
-Mise sous protection
-
-9
-
-461.30
-Principe .............................................................................................
-Procédure: ........................................................................................
-1. Consultation .................................................................................
-2. Projet ............................................................................................
-3. Décision .......................................................................................
-4. Effets ............................................................................................
-5. Droit de préemption ......................................................................
-6. Mesures coercitives ......................................................................
-7. Mesures provisoires .....................................................................
-8. Droit de visite ................................................................................
-
-21
-22
-22
-23
-24
-25
-26
-27
-28
-29
-
-CHAPITRE 6
-Objets mobiliers ..............................................................................
-En général ........................................................................................
-Documents ........................................................................................
-A. Coordination .................................................................................
-B. Documents audiovisuels ...............................................................
-
-30
-30a
-30a
-30b
-
-CHAPITRE 7
-Fouilles et recherches archéologiques
-Principe .............................................................................................
-Propriété ...........................................................................................
-Trouvailles ........................................................................................
-Indemnisation ...................................................................................
-Musée ...............................................................................................
-
-31
-32
-33
-34
-35
-
-CHAPITRE 8
-Moyens financiers
-Subvention ........................................................................................
-
-36
-
-CHAPITRE 9
-Dispositions pénales
-Contravention ....................................................................................
-Infractions commises dans la gestion d'une entreprise .....................
-Communication des décisions ...........................................................
-
-37
-38
-39
-
-CHAPITRE 10
-Dispositions finales
-Dissolution du fonds ..........................................................................
-Abrogation ........................................................................................
-Promulgation .....................................................................................
-
-10
-
-40
-41
-42
