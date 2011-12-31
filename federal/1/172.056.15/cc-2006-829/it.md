@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/829"
 title: "Ordinanza del 22 novembre 2006 concernente l'organizzazione degli acquisti pubblici della Confederazione (Org-OAPub)"
 short: "Org-OAPub"
 lang: "it"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/829/20100801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-829-20100801-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/829/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-829-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente l’organizzazione degli acquisti pubblici
 della Confederazione
 (Org-OAPub)
-del 22 novembre 2006 (Stato 1° agosto 2010)
+del 22 novembre 2006 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoversi 2 e 3 e 47 capoverso 2 della legge federale del
@@ -230,8 +230,9 @@ piute e l’organo competente in materia di fissazione di norme federali approvi
 4 L’UFCL può delegare l’acquisto di prestazioni informatiche nell’ambito delle sue
 
 competenze ai servizi richiedenti, purché le condizioni di cui all’articolo 7 capoverso 1 siano adempiute e gli acquisti non raggiungano il valore soglia determinante
-per un bando pubblico. In tal caso assume, in collaborazione con l’Organo strategia
-informatica della Confederazione, il compito di un servizio di coordinamento secondo gli articoli 12–15.
+per un bando pubblico. In tal caso assume, in collaborazione con l’Organo direzione
+informatica della Confederazione6, il compito di un servizio di coordinamento
+secondo gli articoli 12–15.
 
 Sezione 3: Compiti e competenze dei servizi richiedenti
 Art. 9
@@ -266,7 +267,20 @@ Organizzazione e competenza
 
 I servizi richiedenti possono acquisire autonomamente prestazioni di servizi non
 figuranti nell’allegato, segnatamente consulenze e studi scientifici.
+
+6
+
+4
+
+Nuova espr. giusta il n. 2 dell'all. all'O del 9 dic. 2011 sull’informatica
+nell’Amministrazione federale, in vigore dal 1° gen. 2012 (RU 2011 6093). Di detta mod.
+é tenuto conto in tutto il presente testo.
+
+Organizzazione degli acquisti pubblici della Confederazione
+
 Art. 12
+
+172.056.15
 
 Coordinamento
 
@@ -277,12 +291,6 @@ l’uniformità verso l’esterno.
 2 I servizi di coordinamento elaborano tariffe quadro. Le stesse hanno una funzione
 
 di orientamento:
-4
-
-Organizzazione degli acquisti pubblici della Confederazione
-
-172.056.15
-
 a.
 
 nella definizione dei prezzi in un acquisto, qualora esso sia aggiudicato
@@ -338,6 +346,12 @@ definizione delle competenze e dei procedimenti nell’ambito dell’acquisto di
 
 prestazioni di servizi.
 
+5
+
+172.056.15
+
+Regolamenti per l'amministrazione
+
 Capitolo 4: Commissione degli acquisti della Confederazione
 Art. 16
 
@@ -353,12 +367,6 @@ adotta linee guida e strategie per gli acquisti pubblici;
 b.
 
 decide i programmi di formazione e di perfezionamento in materia di acquisti pubblici;
-
-5
-
-172.056.15
-
-Regolamenti per l'amministrazione
 
 c.
 
@@ -386,7 +394,7 @@ Art. 17
 Organizzazione
 
 1 La CA si compone di un presidente e di altri nove membri al massimo.
-2 I membri sono scelti in seno ai servizi centrali d’acquisto, all’Organo strategia
+2 I membri sono scelti in seno ai servizi centrali d’acquisto, all’Organo direzione
 
 informatica della Confederazione, all’Ufficio federale dell’ambiente, alla segreteria
 della Commissione della concorrenza, alla Segreteria di Stato dell’economia, alla
@@ -407,6 +415,12 @@ La CA può istituire comitati di esperti e affidare loro compiti riguardanti att
 proprie affinché forniscano una consulenza preliminare in merito o li eseguano
 autonomamente.
 
+6
+
+Organizzazione degli acquisti pubblici della Confederazione
+
+172.056.15
+
 Capitolo 5: Servizi specializzati di sostegno
 Sezione 1:
 Centro di competenza per gli acquisti pubblici della Confederazione
@@ -416,12 +430,6 @@ Art. 19
 
 sostiene i servizi d’acquisto e i servizi richiedenti nell’acquisto dei beni e delle
 prestazioni di servizi. Adempie segnatamente i seguenti compiti:
-6
-
-Organizzazione degli acquisti pubblici della Confederazione
-
-172.056.15
-
 a.
 
 consiglia i servizi d’acquisto e i servizi richiedenti su questioni di diritto
@@ -483,6 +491,11 @@ d.
 
 promuove lo scambio di informazioni e di esperienze sul tema degli acquisti
 ecologici in Svizzera e all’estero;
+7
+
+172.056.15
+
+Regolamenti per l'amministrazione
 
 e.
 
@@ -495,12 +508,7 @@ quelli di altri servizi federali, dei Cantoni, dei Comuni e dei privati.
 
 2 Il servizio specializzato è inserito nell’Ufficio federale dell’ambiente.
 
-7
-
-172.056.15
 Art. 21
-
-Regolamenti per l'amministrazione
 
 Servizio specializzato Tecnologie dell’informazione nell’ambito
 degli acquisti pubblici
@@ -529,9 +537,9 @@ d.
 elabora, in collaborazione con i servizi centrali d’acquisto, la strategia concernente l’impiego di tecnologie dell’informazione nell’ambito degli acquisti
 pubblici e presenta tale strategia alle autorità competenti per decisione.
 
-2 Il servizio specializzato è inserito nell’Organo strategia informatica della Confede-
+2 Il servizio specializzato è inserito nell’Organo direzione informatica della Confe-
 
-razione.
+derazione.
 
 Capitolo 6: Altri obblighi e competenze dei servizi interessati
 Art. 22
@@ -555,7 +563,14 @@ Contratto e condizioni generali
 2 Applicano in linea di principio le condizioni generali di contratto della Confedera-
 
 zione, tranne nel caso in cui la natura dell’affare richieda la negoziazione di condizioni particolari.
+
+8
+
+Organizzazione degli acquisti pubblici della Confederazione
+
 Art. 24
+
+172.056.15
 
 Obbligo di annuncio in caso di ostacoli alla libera concorrenza
 
@@ -568,13 +583,7 @@ Impiego dei fondi
 
 Gli impegni finanziari possono essere assunti soltanto se sono stati stanziati i crediti
 necessari.
-8
-
-Organizzazione degli acquisti pubblici della Confederazione
-
-Art. 266
-
-172.056.15
+Art. 267
 
 Conservazione dei documenti
 
@@ -607,7 +616,18 @@ Vigilanza
 
 I dipartimenti e la Cancelleria federale vigilano sull’esecuzione della legislazione in
 materia di acquisti pubblici e della presente ordinanza nel settore di loro competenza; collaborano a tale scopo con i servizi centrali d’acquisto e i servizi di coordinamento.
+
+7
+
+Nuovo testo giusta il n. III 2 dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6149).
+
+9
+
+172.056.15
 Art. 30
+
+Regolamenti per l'amministrazione
 
 Abrogazione e modifica del diritto vigente
 
@@ -615,47 +635,38 @@ Abrogazione e modifica del diritto vigente
 
 a.
 
-l’ordinanza del DFF del 1° ottobre 19997 concernente il coordinamento delle
+l’ordinanza del DFF del 1° ottobre 19998 concernente il coordinamento delle
 commesse di servizi in applicazione di tariffe quadro;
 
 b.
 
 l’elenco dei servizi degli acquisti dell’Amministrazione federale stilato dal
-DFF il 1° gennaio 19908.
+DFF il 1° gennaio 19909.
 
 2 Le seguenti ordinanze sono modificate come segue:
 
-…9
-
-6
-7
-8
-9
-
-Nuovo testo giusta il n. III 2 dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6149).
-Non pubblicata nella RU.
-Non pubblicato nella RU.
-Le modifiche possono essere consultate alla RU 2006 5613.
-
-9
-
-172.056.15
+…10
 Art. 31
-
-Regolamenti per l'amministrazione
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2007.
 
+8
+9
 10
+
+10
+
+Non pubblicata nella RU.
+Non pubblicato nella RU.
+Le mod. possono essere consultate alla RU 2006 5613.
 
 172.056.15
 
 Organizzazione degli acquisti pubblici della Confederazione
 
-Allegato10
+Allegato11
 (art. 3, 4 cpv. 1 e 5 cpv. 1)
 
 Beni e prestazioni di servizi il cui acquisto è di competenza dei
@@ -734,7 +745,7 @@ Informatica e mezzi di telecomunicazione per i
 sistemi di condotta e d’impiego dell’esercito
 Prestazioni informatiche
 
-10
+11
 
 x
 x

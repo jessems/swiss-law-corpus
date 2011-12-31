@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/829"
 title: "Verordnung vom 22. November 2006 über die Organisation des öffentlichen Beschaffungswesens des Bundes (Org-VöB)"
 short: "Org-VöB"
 lang: "de"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/829/20100801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-829-20100801-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/829/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-829-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Organisation des öffentlichen Beschaffungswesens
 des Bundes
 (Org-VöB)1
-vom 22. November 2006 (Stand am 1. August 2010)
+vom 22. November 2006 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absätze 2 und 3 sowie 47 Absatz 2 des Regierungs- und
@@ -236,8 +236,8 @@ der Delegation einverstanden ist.
 
 keitsbereich liegt, an die Bedarfsstellen delegieren, sofern die Voraussetzungen nach
 Artikel 7 Absatz 1 erfüllt sind und die Beschaffungen den massgebenden Schwellenwert für eine öffentliche Ausschreibung nicht erreichen. In diesem Fall nimmt es
-in Zusammenarbeit mit dem Informatikstrategieorgan des Bundes die Aufgabe einer
-Koordinationsstelle nach den Artikeln 12–15 wahr.
+in Zusammenarbeit mit dem Informatiksteuerungsorgan des Bundes8 die Aufgabe
+einer Koordinationsstelle nach den Artikeln 12–15 wahr.
 
 3. Abschnitt: Aufgaben und Zuständigkeiten der Bedarfsstellen
 Art. 9
@@ -269,7 +269,12 @@ zentrale Beschaffung nach Artikel 3 handelt, umgehend mit der zentralen Beschaff
 Beschaffung nicht einigen, so entscheidet das EFD nach vorgängiger Konsultation
 der Beschaffungskommission des Bundes.
 
+8
+
 4
+
+Ausdruck gemäss Anhang Ziff. 2 der Bundesinformatikverordnung vom 9. Dez. 2011,
+in Kraft seit 1. Jan. 2012 (AS 2011 6093). Diese Anpassung wurde im ganzen Erlass berücksichtigt.
 
 Organisation des öffentlichen Beschaffungswesens des Bundes
 
@@ -404,7 +409,7 @@ Organisation
 Mitgliedern.
 2 Die Mitglieder rekrutieren sich insbesondere aus den zentralen Beschaffungsstel-
 
-len, dem Informatikstrategieorgan des Bundes, dem Bundesamt für Umwelt, dem
+len, dem Informatiksteuerungsorgan des Bundes, dem Bundesamt für Umwelt, dem
 Sekretariat der Wettbewerbskommission, dem Staatssekretariat für Wirtschaft, der
 Direktion für Entwicklung und Zusammenarbeit und der Eidgenössischen Finanzkontrolle.
 3 Sie werden auf Antrag des EFD vom Bundesrat gewählt.
@@ -541,7 +546,7 @@ d.
 Sie erarbeitet in Zusammenarbeit mit den zentralen Beschaffungsstellen die
 Strategie betreffend den Einsatz von Informationstechnologien im öffentlichen Beschaffungswesen und legt diese den zuständigen Gremien zum Beschluss vor.
 
-2 Die Fachstelle ist beim Informatikstrategieorgan des Bundes angesiedelt.
+2 Die Fachstelle ist beim Informatiksteuerungsorgan des Bundes angesiedelt.
 
 6. Kapitel:
 Weitere Zuständigkeiten und Pflichten der beteiligten Stellen
@@ -551,11 +556,11 @@ Entscheid über Schadenersatzbegehren
 
 1 Für den Erlass von Verfügungen über Schadenersatzbegehren nach dem BöB ist
 
-das EFD zuständig. Es konsultiert vorgängig die Dienststelle, die für den vom Schadenersatzbegehren betroffenen Bereich zuständig ist.8
+das EFD zuständig. Es konsultiert vorgängig die Dienststelle, die für den vom Schadenersatzbegehren betroffenen Bereich zuständig ist.9
 2 Die Eidgenössische Zollverwaltung ist in ihrem Geschäftsbereich zuständig für
 
 Verfügungen über Ansprüche unter 10 000 Franken.
-8
+9
 
 8
 
@@ -586,7 +591,7 @@ Art. 25
 Einsatz der Mittel
 
 Finanzielle Verpflichtungen dürfen erst eingegangen werden, wenn die erforderlichen Kredite gesprochen sind.
-Art. 269
+Art. 2610
 
 Aufbewahrung der Unterlagen
 
@@ -611,7 +616,7 @@ Vollzug
 schen Massnahmen für die Überwachung des öffentlichen Beschaffungswesens in
 ihrem Zuständigkeitsbereich bis zum 1. Januar 2008 um.
 
-9
+10
 
 Fassung gemäss Ziff. III 2 der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6149).
@@ -637,25 +642,25 @@ Aufhebung und Änderung bisherigen Rechts
 a.
 
 die Verordnung des Eidgenössischen Finanzdepartements vom 1. Oktober
-199910 über die Koordination von Dienstleistungsaufträgen unter Anwendung von Rahmentarifen;
+199911 über die Koordination von Dienstleistungsaufträgen unter Anwendung von Rahmentarifen;
 
 b.
 
 das Einkaufsstellenverzeichnis der Bundesverwaltung des EFD vom
-1. Januar 199011.
+1. Januar 199012.
 
 2 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…12
+…13
 Art. 31
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
-10
 11
 12
+13
 
 10
 
