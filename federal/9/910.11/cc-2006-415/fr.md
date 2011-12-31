@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/415"
 title: "Ordonnance du 16 juin 2006 relative aux émoluments perçus par l'Office fédéral de l'agriculture (OEmol-OFAG)"
 short: "OEmol-OFAG"
 lang: "fr"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20110701-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ par l’Office fédéral de l’agriculture
 910.11
 
 (OEmol-OFAG)
-du 16 juin 2006 (Etat le 1er juillet 2011)
+du 16 juin 2006 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 46a de la loi du 21 mars 1997 sur l’organisation du gouvernement et
@@ -51,49 +51,46 @@ s’applique, sauf disposition particulière de la présente ordonnance.
 
 d’émoluments par les organes d’exécution auxquels l’OFAG a confié des tâches
 d’exécution.
-Art. 3
-
-Dérogations au champ d’application
-
-1 Les tarifs des émoluments pour l’attribution et la gestion des importations de
-
-produits agricoles avec permis général d’importation (PGI) sont fixés à l’annexe 7
-de l’ordonnance du 7 décembre 1998 sur les importations agricoles7.
 
 RO 2006 2689
 1
 RS 172.010
 2
-Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2315).
 3
 RS 910.1
 4
 RS 431.01
 5
-Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2315).
 6
 RS 172.041.1
-7
-RS 916.01
 
 1
 
 910.11
+Art. 3
 
 Agriculture
 
-2 ...8
-3 ...9
+Dérogations au champ d’application
 
-Art. 3a10
+1 Les tarifs des émoluments pour l’attribution et la gestion des importations de
+
+produits agricoles avec permis général d’importation (PGI) sont fixés à l’annexe 6
+de l’ordonnance du 26 octobre 2011 sur les importations agricoles7.8
+2 ...9
+3 ...10
+
+Art. 3a11
 
 Renonciation aux émoluments
 
 L’Office fédéral de la statistique ne paie pas d’émolument pour l’acquisition de
 prestations de services statistiques de l’OFAG.
-Art. 411
+Art. 412
 
 Calcul des émoluments
 
@@ -111,22 +108,13 @@ Supplément
 
 L’office peut percevoir des suppléments allant jusqu’à 50 % pour les prestations et
 les décisions sollicitées d’urgence ou en dehors des heures normales de travail.
-Art. 5a12
+Art. 5a13
 
 Acquisition de données laitières et d’évaluations
 
 Les émoluments fixés à l’annexe 2 doivent être payés à l’avance.
-Art. 6
 
-Abrogation du droit en vigueur
-
-L’ordonnance du 18 octobre 2000 sur les émoluments perçus par l’Office fédéral de
-l’agriculture13 est abrogée.
-Art. 7
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er août 2006.
+7
 8
 9
 10
@@ -136,24 +124,48 @@ La présente ordonnance entre en vigueur le 1er août 2006.
 
 2
 
-Abrogé par l'art. 61 ch. 2 de l'O du 27 oct. 2010 sur la protection des végétaux, avec effet
+RS 916.01
+Nouvelle teneur selon le ch. 6 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations
+agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
+Abrogé par l’art. 61 ch. 2 de l’O du 27 oct. 2010 sur la protection des végétaux, avec effet
 au 1er janv. 2011 (RO 2010 6167, 2011 1197).
-Abrogé par le ch. I de l'O du 12 mai 2010, avec effet au 1er juillet 2010
+Abrogé par le ch. I de l’O du 12 mai 2010, avec effet au 1er juillet 2010
 (RO 2010 2315).
-Introduit par le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2315).
-Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le
 1er juillet 2010 (RO 2010 2315).
-Introduit par le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2315).
-[RO 2000 2698, 2001 1191 art. 51 ch. 5, 2003 152 ch. II 5319, 2005 3035
-art. 69 ch. 1]
-
-910.11
 
 Emoluments perçus par l'Office fédéral de l'agriculture
 
-Annexe 114
+Art. 6
+
+910.11
+
+Abrogation du droit en vigueur
+
+L’ordonnance du 18 octobre 2000 sur les émoluments perçus par l’Office fédéral de
+l’agriculture14 est abrogée.
+Art. 7
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er août 2006.
+
+14
+
+[RO 2000 2698, 2001 1191 art. 51 ch. 5, 2003 152 ch. II 5319, 2005 3035
+art. 69 ch. 1]
+
+3
+
+910.11
+
+Agriculture
+
+Annexe 115
 (art. 4, al. 1)
 
 Emoluments perçus pour des prestations et décisions
@@ -162,7 +174,7 @@ Francs
 
 1
 
-Ordonnance du 22 septembre 1997 sur l’agriculture biologique15:
+Ordonnance du 22 septembre 1997 sur l’agriculture biologique16:
 
 1.1
 
@@ -191,7 +203,7 @@ Examen d’une demande de prolongation d’autorisation
 
 Etablissement d’un justificatif visé à l’art. 16b, al. 2, let. b, de
 l’ordonnance du DFE du 22 septembre 1997 sur l’agriculture
-biologique16
+biologique17
 
 50
 
@@ -199,7 +211,7 @@ biologique16
 
 2
 
-Ordonnance du 7 décembre 1998 sur les zones agricoles17:
+Ordonnance du 7 décembre 1998 sur les zones agricoles18:
 
 2.1
 
@@ -224,7 +236,7 @@ des limites de zones (art. 6); plusieurs requérants
 
 Ordonnance de l’OFAG du 7 décembre 1998 concernant
 le contrôle des moûts de raisin, jus de raisin et vins destinés
-à l’exportation18:
+à l’exportation19:
 
 3.1
 
@@ -240,25 +252,25 @@ de raisin partiellement fermentés (art. 2, al. 1, let. b)
 
 250
 
-14
-
 15
+
 16
 17
 18
+19
 
-Mise à jour selon selon l'art. 61 ch. 2 de l'O du 27 oct. 2010 sur la protection des
-végétaux, (RO 2010 6167) et l'art. 85 ch. 2 de l'O du 12 mai 2010 sur les produits phytosanitaires, en vigueur le 1er juillet 2011 (RO 2010 2331).
+4
+
+Mise à jour selon selon l’art. 61 ch. 2 de l’O du 27 oct. 2010 sur la protection des
+végétaux, (RO 2010 6167) et l’art. 85 ch. 2 de l’O du 12 mai 2010 sur les produits phytosanitaires, en vigueur le 1er juillet 2011 (RO 2010 2331).
 RS 910.18
 RS 910.181
 RS 912.1
 RS 916.145.211
 
-3
+Emoluments perçus par l'Office fédéral de l'agriculture
 
 910.11
-
-Agriculture
 
 Francs
 
@@ -273,7 +285,7 @@ b. cendre seule, gravimétrie
 
 4
 
-Ordonnance du 7 décembre 1998 sur les semences19:
+Ordonnance du 7 décembre 1998 sur les semences20:
 
 4.1
 
@@ -301,7 +313,7 @@ b. espèces de trèfles et de graminées
 5
 
 Ordonnance du DFE du 7 décembre 1998 sur les semences et
-plants20:
+plants21:
 
 5.1
 
@@ -341,7 +353,7 @@ Contrôle cultural, par échantillon
 
 6
 
-Ordonnance du 12 mai 2010 sur les produits phytosanitaires21
+Ordonnance du 12 mai 2010 sur les produits phytosanitaires22
 
 6.1
 
@@ -357,19 +369,19 @@ doivent être produits
 
 6.2
 
-19
 20
 21
-
-4
+22
 
 RS 916.151
 RS 916.151.1
 RS 916.161
 
-Emoluments perçus par l'Office fédéral de l'agriculture
+5
 
 910.11
+
+Agriculture
 
 Francs
 
@@ -411,7 +423,7 @@ Etablissement d’une permission de vente (art. 43)
 
 7
 
-Ordonnance du 10 janvier 2001 sur les engrais22:
+Ordonnance du 10 janvier 2001 sur les engrais23:
 
 7.1
 
@@ -449,7 +461,7 @@ d’épuration
 8
 
 Ordonnance du 26 mai 1999 sur la production et la mise dans
-le commerce des aliments pour animaux23:
+le commerce des aliments pour animaux24:
 
 8.1
 
@@ -480,37 +492,37 @@ premier titulaire (art. 9)
 
 700
 
-8.5
-
-Traitement d’une demande de deuxième autorisation sans
-l’assentiment du premier titulaire (art. 9)
-
-1400
-
-22
 23
+24
+
+6
 
 RS 916.171
-RS 916.307
+[RO 1999 1780 2748 annexe 5 ch. 6, 2001 3294 ch. II 14, 2002 4065, 2003 4927,
+2005 973 2695 ch. II 19, 5555, 2007 4477 ch. IV 70, 2008 3655 4377 annexe 5 ch. 14,
+2009 2599, 2011 2405. RO 2011 5409 art. 77]. Voir actuellement l’O du
+26 oct. 2011 (RS 916.307).
 
-5
+Emoluments perçus par l'Office fédéral de l'agriculture
 
 910.11
 
-Agriculture
-
 Francs
 
+8.5
 8.6
 
+Traitement d’une demande de deuxième autorisation sans
+l’assentiment du premier titulaire (art. 9)
 Contrôle d’un aliment pour animaux (art. 25) si le produit est
 conforme; sinon, l’émolument est calculé selon l’art. 4, al. 2
 
+1400
 70
 
 9
 
-Ordonnance du 27 octobre 2010 sur la protection des végétaux24:
+Ordonnance du 27 octobre 2010 sur la protection des végétaux25:
 
 9.1
 
@@ -530,17 +542,17 @@ Traitement d’un permis d’importation
 
 50
 
-24
-
-6
+25
 
 RS 916.20
 
+7
+
 910.11
 
-Emoluments perçus par l'Office fédéral de l'agriculture
+Agriculture
 
-Annexe 225
+Annexe 226
 (art. 4, al. 1, et art. 5a)
 
 Emoluments pour l’acquisition de données laitières
@@ -555,8 +567,10 @@ y compris la TVA
 
 1.3
 
-25
 26
+27
+
+8
 
 Données laitières des exploitations individuelles
 Données portant sur la production laitière des exploitations
@@ -590,7 +604,7 @@ Aucun émolument n’est prélevé
 a. de personnes soumises à annonce qui acquièrent les
 données annoncées par elles;
 b. pour l’acquisition de données laitières selon les annexes 1
-et 2 de l’ordonnance du 30 octobre 2002 sur les interprofessions et les organisations de producteurs26.
+et 2 de l’ordonnance du 30 octobre 2002 sur les interprofessions et les organisations de producteurs27.
 
 0.20 par producteur
 de lait
@@ -613,15 +627,13 @@ de lait; au maximum
 5 par utilisateur de
 lait
 
-Introduite par le ch. II al. 1 de l'O du 12 mai 2010 (RO 2010 2315). Mise à jour selon le
-ch. I de l'O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5853).
+Introduite par le ch. II al. 1 de l’O du 12 mai 2010 (RO 2010 2315). Mise à jour selon le
+ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5853).
 RS 919.117.72
 
-7
+Emoluments perçus par l'Office fédéral de l'agriculture
 
 910.11
-
-Agriculture
 
 Francs
 y compris la TVA
@@ -629,8 +641,6 @@ y compris la TVA
 2
 
 3
-
-8
 
 Evaluations standard
 Abonnement annuel pour l’accès à la plateforme d’évaluation
@@ -658,3 +668,11 @@ personnes physiques):
 Selon le temps
 consacré tarif horaire
 de 100
+
+9
+
+910.11
+
+10
+
+Agriculture
