@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.11"
 title: "Reglement über Gesundheitsförderung und Prävention"
 lang: "fr"
-version: "2011-10-01"
-source: "https://www.lexfind.ch/tolv/28041/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/28046/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5992"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Règlement
 du 14 juin 2004
 
 concernant la promotion de la santé et la prévention
-
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 16 novembre 1999 sur la santé, en particulier les articles 20 et
 24 à 38 ;
@@ -26,12 +25,14 @@ Art. 1
 
 Objet
 
-1
-
 Le présent règlement a pour objet la garantie de l’exécution des
 dispositions de la loi sur la santé en matière de promotion de la santé et de
 prévention.
+
+1
+
 2 Il règle en particulier :
+
 a) les compétences, la composition et l’organisation de la Commission de
 promotion de la santé et de prévention ;
 b) le contrôle et l’évaluation des projets de promotion de la santé et de
@@ -52,10 +53,14 @@ Santé, promotion et prévention – R
 
 2. Commission de promotion de la santé et de prévention
 Art. 2
+
 Compétences
+
 1 La Commission de promotion de la santé et de prévention (ci-après : la
+
 Commission) exerce les compétences qui lui sont dévolues par la loi.
 2 Ses attributions sont notamment les suivantes :
+
 a) elle prépare le plan cantonal de promotion de la santé et de prévention
 (ci-après : le plan de promotion de la santé) ;
 b) elle détermine les besoins en matière de promotion de la santé et de
@@ -97,10 +102,10 @@ Santé, promotion et prévention – R
 
 821.0.11
 
-1bis
-
 Peuvent participer aux séances de la Commission de cas en cas et
 ponctuellement, avec voix consultative, des membres invités, soit :
+1bis
+
 a) le ou la médecin cantonal-e ;
 b) le ou la chef-fe du Service de la santé publique ;
 c) la personne responsable du Fonds pour la lutte contre les toxicomanies ;
@@ -125,17 +130,17 @@ Organisation
 L’organisation de la Commission est régie par le règlement du 31 octobre
 2005 sur l’organisation et le fonctionnement des commissions de l’Etat.
 Art. 5
-…
 
 Fonctionnement
 
+…
 Art. 6
 
-Indemnités
+Indemnisation
 
-Les membres de la Commission sont indemnisés conformément aux
-dispositions de l’arrêté du 28 novembre 1983 sur les indemnités dues aux
-membres des commissions de l’Etat.
+Les membres de la Commission sont indemnisés conformément à
+l’ordonnance concernant la rémunération des membres des commissions de
+l’Etat.
 
 3
 
@@ -145,7 +150,9 @@ Santé, promotion et prévention – R
 
 3. Subventionnement et contrôle des projets et des institutions
 Art. 7
+
 Principe
+
 La Direction encourage les mesures de promotion de la santé et de
 prévention dans la limite des crédits budgétaires et afin d’assurer la mise en
 œuvre du plan de promotion de la santé. Elle stimule en particulier la
@@ -179,6 +186,7 @@ f) les éventuels partenaires ;
 g) la procédure d’évaluation ;
 h) le budget et les sources de financement.
 2 Un projet ne peut être subventionné que s’il :
+
 a) relève d’un des principaux domaines de promotion de la santé et de
 prévention au sens de la loi sur la santé ou
 b) correspond aux priorités fixées dans le plan de promotion de la santé.
@@ -234,14 +242,11 @@ b) de la prévention des comportements de dépendance.
 
 Santé, promotion et prévention – R
 
-Art. 11
-
 821.0.11
 
+Art. 11
 Contrôle
-
 1 La Direction assure, par le Service du médecin cantonal et le Service de la
-
 santé publique, le contrôle des projets de promotion de la santé et de
 prévention ainsi que des institutions qui les conçoivent, les réalisent et/ou
 les évaluent.
@@ -254,7 +259,9 @@ gravité.
 4. Promotion de la santé et prévention auprès des enfants et des
 jeunes
 Art. 12
+
 But
+
 La promotion de la santé et la prévention dans les structures d’accueil
 extrafamilial et les écoles enfantines, primaires, du cycle d’orientation,
 d’enseignement supérieur et professionnelles ont pour but de contribuer à
@@ -284,14 +291,11 @@ de la santé.
 
 Santé, promotion et prévention – R
 
-Art. 14
-
 821.0.11
 
+Art. 14
 Programmes
-
 1 Après consultation de la Commission, les Directions concernées fixent le
-
 programme de la promotion de la santé et de la prévention auprès des
 enfants et des jeunes, compte tenu des différents types d’écoles.
 2 L’éducation sexuelle et la prévention des abus sexuels et du SIDA ainsi
@@ -321,8 +325,11 @@ prévention, des animateurs et animatrices de santé).
 autorités scolaires des médecins scolaires. Les autorités scolaires informent
 sans délai la Direction de leur choix.
 Art. 16
+
 Tâches
+
 1 Les médecins scolaires ont en particulier pour tâches :
+
 a) de procéder au dépistage des troubles de la santé physique et psychique
 et de s’assurer, en collaboration avec les parents, que les enfants et les
 jeunes souffrant de troubles soient pris en charge par leurs médecins
@@ -353,18 +360,21 @@ Art. 17
 
 Financement
 
-1
-
 Sous réserve des prestations couvertes par l’assurance-maladie
 obligatoire, le financement des tâches énumérées à l’article 16 du présent
 règlement est à la charge des communes.
 2 La rétribution des médecins scolaires est fixée conventionnellement entre
 la Direction et les médecins scolaires. Le travail administratif est facturé
 selon les directives établies à cet effet par la Direction.
+1
+
 5. Vaccinations
 Art. 18
+
 Généralités
+
 1 En cas d’épidémie, le Conseil d’Etat peut décréter l’obligation de vacciner
+
 ou de revacciner tout ou partie de la population du canton ou d’une région
 donnée. La Direction, par le Service du médecin cantonal, prend alors
 toutes les mesures utiles pour que ces vaccinations et revaccinations soient
@@ -410,17 +420,15 @@ des certificats de vaccination des enfants et des jeunes scolarisés aux
 niveaux primaire et du cycle d’orientation dans le but de définir le taux de
 protection de la population.
 Art. 24
-
 Financement
-
-1
-
 Sous réserve des prestations couvertes par l’assurance-maladie
 obligatoire, les programmes de vaccination organisés dans les écoles sont
 financés par le canton.
 2 La rétribution des médecins scolaires est fixée conventionnellement entre
 la Direction et les médecins scolaires. Le travail administratif est facturé
 selon les directives établies à cet effet par la Direction.
+1
+
 6. Dispositions finales
 Art. 25
 
@@ -449,7 +457,7 @@ Art. 26
 Entrée en vigueur
 
 1 Le présent règlement entre en vigueur le 1er septembre 2004.
-2 Toutefois, les articles 2 à 6 entrent en vigueur avec effet rétroactif au 1er
+2 Toutefois, les articles 2 à 6 entrent en vigueur avec effet rétroactif au 1 er
 
 juin 2004.
 

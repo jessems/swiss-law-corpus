@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.11"
 title: "Reglement über Gesundheitsförderung und Prävention"
 lang: "de"
-version: "2011-10-01"
-source: "https://www.lexfind.ch/tolv/28041/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/28046/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5992"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Reglement
 vom 14. Juni 2004
 
 über Gesundheitsförderung und Prävention
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesundheitsgesetz vom 16. November 1999, insbesondere
 die Artikel 20 und 24–38;
@@ -26,12 +25,13 @@ Art. 1
 
 Gegenstand
 
-1
-
 Dieses Reglement soll den Vollzug der Bestimmungen des
 Gesundheitsgesetzes über die Gesundheitsförderung und Prävention
 gewährleisten.
+1
+
 2 Es regelt insbesondere:
+
 a) die Kompetenzen, die Zusammensetzung und die Organisation der
 Kommission für Gesundheitsförderung und Prävention;
 b) die Kontrolle und die Evaluation der Projekte für Gesundheitsförderung
@@ -53,11 +53,17 @@ Gesundheitsförderung und Prävention – R
 
 2. Kommission für Gesundheitsförderung und Prävention
 Art. 2
+
 Kompetenzen
-1 Die Kommission für Gesundheitsförderung und Prävention (die
+
+Die Kommission für Gesundheitsförderung und Prävention (die
 Kommission) übt die Kompetenzen aus, die ihr aufgrund des Gesetzes
 zustehen.
+
+1
+
 2 Sie hat namentlich die folgenden Befugnisse:
+
 a) Sie erarbeitet den kantonalen Plan für Gesundheitsförderung und
 Prävention (der Gesundheitsförderungsplan).
 b) Sie bestimmt die Bedürfnisse auf dem Gebiet der Gesundheitsförderung
@@ -82,8 +88,11 @@ insbesondere mit den Direktionen.
 dem Amt für Gesundheit und den übrigen betroffenen eidgenössischen,
 kantonalen und kommunalen Diensten und Organismen zusammen.
 Art. 3
+
 Zusammensetzung
+
 1 Die Kommission besteht aus zwölf Mitgliedern, darunter:
+
 a) fünf Personen, die aufgrund ihrer wissenschaftlichen Kompetenz oder
 ihrer Erfahrung auf den Gebieten Gesundheitsförderung und
 Prävention, namentlich der Suchtbekämpfung (mit oder ohne
@@ -121,10 +130,9 @@ Vertreterinnen und Vertreter der betroffenen Kreise zuziehen.
 3 Die Präsidentin oder der Präsident wird vom Staatsrat unter den
 Kommissionsmitgliedern bezeichnet.
 4 Das Sekretariat der Kommission wird vom Kantonsarztamt geführt.
+
 Art. 4
-
 Organisation
-
 Die Organisation der Kommission unterliegt dem Reglement vom 31.
 Oktober 2005 über die Organisation und die Arbeitsweise der
 Kommissionen des Staates.
@@ -138,19 +146,17 @@ Arbeitsweise
 
 Gesundheitsförderung und Prävention – R
 
-Art. 6
-
 821.0.11
 
-Entschädigungen
-
-Die Kommissionsmitglieder werden nach den Bestimmungen des
-Staatsratsbeschlusses vom 28. November 1983 betreffend die
-Entschädigungen der Mitglieder der Kommissionen der Staatsverwaltung
-entschädigt.
+Art. 6
+Entschädigung
+Die Kommissionsmitglieder werden gemäss der Verordnung über die
+Entschädigung der Mitglieder der Kommissionen des Staates entschädigt.
 3. Subventionierung und Kontrolle der Projekte und der Institutionen
 Art. 7
+
 Grundsatz
+
 Die Direktion fördert die Massnahmen der Gesundheitsförderung und
 Prävention in den Grenzen der Voranschlagskredite mit dem Ziel, die
 Umsetzung des Gesundheitsförderungsplans sicherzustellen. Sie regt
@@ -171,12 +177,13 @@ Art. 9
 
 Subventionierung von Projekten
 
-1
-
 Jedes Beitragsgesuch für ein Projekt muss an die Direktion gerichtet
 werden. Die mitgelieferte Dokumentation muss den Weisungen der
 Direktion entsprechen und insbesondere die folgenden Einzelheiten
 angeben:
+
+1
+
 a) Zweck und Ziele;
 b) verantwortliche Personen;
 c) Zielgruppe;
@@ -184,14 +191,16 @@ d) Arbeitsmethoden und eingesetzte Personen;
 e) voraussichtliche Dauer mit Terminplan;
 f) allfällige Partner;
 g) Evaluationsverfahren;
+h) Voranschlag und Finanzierung.
+
 4
 
 Gesundheitsförderung und Prävention – R
 
 821.0.11
 
-h) Voranschlag und Finanzierung.
 2 Ein Projekt kann nur subventioniert werden, wenn es:
+
 a) eines der Hauptgebiete für die Gesundheitsförderung und Prävention im
 Sinne des Gesundheitsgesetzes betrifft oder
 b) den im Gesundheitsförderungsplan festgesetzten Prioritäten entspricht.
@@ -222,11 +231,8 @@ ermöglichen,
 sämtliche Hauptgebiete der Gesundheitsförderung und Prävention
 abzudecken.
 Art. 10
-
 Subventionierung der Leistungen von Institutionen
-
 1 Leistungen von Institutionen für Suchtbekämpfung und anderer von der
-
 Direktion beauftragter Institutionen, die sich spezifisch mit
 Gesundheitsförderung und Prävention befassen, können subventioniert
 werden. Der Leistungsauftrag bestimmt die Aufträge dieser Institutionen,
@@ -240,16 +246,14 @@ c) die Erarbeitung allgemeiner Konzepte und spezifischer Projekte;
 d) die Zusammenarbeit mit weiteren Partnern für die Konzipierung,
 Durchführung und Evaluation spezifischer Projekte;
 e) die Informationsverbreitung.
-
+3 Die im Auftrag festgesetzten Leistungen, die für Kinder und Jugendliche
+bestimmt sind und an deren Ausbildungsstätten umgesetzt werden,
 5
 
 Gesundheitsförderung und Prävention – R
 
 821.0.11
 
-3 Die im Auftrag festgesetzten Leistungen, die für Kinder und Jugendliche
-
-bestimmt sind und an deren Ausbildungsstätten umgesetzt werden,
 bedürfen der Genehmigung durch alle betroffenen Direktionen, wenn sie
 die folgenden Bereiche betreffen:
 a) Sexualerziehung, Verhütung sexueller Ausbeutung, Aidsprävention
@@ -273,7 +277,9 @@ oder verbieten.
 4. Gesundheitsförderung und Prävention bei Kindern und
 Jugendlichen
 Art. 12
+
 Zweck
+
 Die Gesundheitsförderung und die Prävention in den familienergänzenden
 Betreuungseinrichtungen,
 Kindergärten,
@@ -299,17 +305,15 @@ Gesundheitsförderung und Prävention betrautes Pflegepersonal, Personal
 spezialisierter Dienste. Sie alle tragen nach Bedarf zur Organisation und
 Ausarbeitung von Aktionen der Gesundheitsförderung und Prävention bei,
 vor allem in Form von Schulprojekten.
-
+2 Die Verantwortlichen der Einrichtungen für die Betreuung von Kindern
+im Vorschulalter, die Inspektorinnen und Inspektoren der Kindergärten und
+Primarschulen, die Direktionen der Orientierungsschulen sowie die
 6
 
 Gesundheitsförderung und Prävention – R
 
 821.0.11
 
-2 Die Verantwortlichen der Einrichtungen für die Betreuung von Kindern
-
-im Vorschulalter, die Inspektorinnen und Inspektoren der Kindergärten und
-Primarschulen, die Direktionen der Orientierungsschulen sowie die
 Direktionen der Schulen auf Sekundarstufe II und der Berufsschulen
 organisieren regelmässig Aktionen der Gesundheitsförderung und
 Prävention im Rahmen des Gesundheitsförderungsplans.
@@ -333,8 +337,11 @@ Gesundheitsförderungsplan entsprechen und können nach den Artikeln 9
 und 10 dieses Reglements subventioniert werden. Eine Subventionierung
 durch die Gemeinden bleibt vorbehalten.
 Art. 15
+
 Schulärztliche Betreuung
+
 1 Die Schulbehörden der verschiedenen Stufen der obligatorischen Schule
+
 müssen eine Schulärztin oder einen Schularzt beiziehen. Sie können eine
 Schulkrankenschwester oder einen Schulkrankenpfleger beiziehen. Sie
 können auch mit externen Personen zusammenarbeiten, die von den
@@ -348,21 +355,21 @@ Art. 16
 
 Aufgaben
 
-1
-
 Die Schulärztinnen und Schulärzte haben insbesondere die folgenden
 Aufgaben:
 a) Sie befassen sich mit der Erkennung von Störungen der physischen und
 psychischen Gesundheit und vergewissern sich in Zusammenarbeit mit
+den Eltern, dass die an Störungen leidenden Kinder und Jugendlichen
+von ihrer behandelnden Ärztin oder ihrem behandelnden Arzt und/oder
+den zuständigen Diensten betreut werden.
+1
+
 7
 
 Gesundheitsförderung und Prävention – R
 
 821.0.11
 
-den Eltern, dass die an Störungen leidenden Kinder und Jugendlichen
-von ihrer behandelnden Ärztin oder ihrem behandelnden Arzt und/oder
-den zuständigen Diensten betreut werden.
 b) In Fällen, die sie selbst festgestellt haben oder die von
 Schulmediatorinnen und -mediatoren, Lehrpersonen oder Mitgliedern
 der Schulleitungen erkannt worden sind, stehen sie für Hilfe- und
@@ -390,8 +397,6 @@ Art. 17
 
 Finanzierung
 
-1
-
 Unter Vorbehalt der von der obligatorischen Krankenversicherung
 gedeckten Leistungen geht die Finanzierung der Aufgaben nach Artikel 16
 dieses Reglements zu Lasten der Gemeinden.
@@ -399,25 +404,28 @@ dieses Reglements zu Lasten der Gemeinden.
 zwischen der Direktion und den Schulärztinnen und Schulärzten
 festgesetzt. Die administrative Arbeit wird nach den Weisungen der
 Direktion verrechnet.
+1
+
 5. Impfungen
 Art. 18
 Allgemeines
-1 Beim Auftreten von Epidemien kann der Staatsrat die obligatorische
+Beim Auftreten von Epidemien kann der Staatsrat die obligatorische
 Impfung oder Wiederimpfung der Gesamtheit oder von Teilen der
 Bevölkerung des Kantons oder einer bestimmten Region anordnen. Die
 Direktion ergreift über das Kantonsarztamt alle nützlichen Massnahmen,
 damit die Impfungen und Wiederimpfungen unverzüglich vorgenommen
 werden. Sie übernimmt insbesondere die Information der Öffentlichkeit
 und bezeichnet die Impfärztinnen und Impfärzte.
+2 Der Staatsrat ermuntert die Bevölkerung auch, sich nach dem vom Bund
+erstellten Routine-Impfplan impfen zu lassen.
+1
+
 8
 
 Gesundheitsförderung und Prävention – R
 
 821.0.11
 
-2 Der Staatsrat ermuntert die Bevölkerung auch, sich nach dem vom Bund
-
-erstellten Routine-Impfplan impfen zu lassen.
 Art. 19–21
 …
 Art. 22
@@ -430,12 +438,9 @@ Keuchhusten, Kinderlähmung sowie gegen Masern, Mumps und Röteln.
 2 Das Kantonsarztamt organisiert auch auf der Orientierungsstufe die
 freiwilligen und unentgeltlichen Impfungen gegen Diphtherie, Tetanus,
 Masern, Mumps, Röteln sowie gegen Hepatitis B.
+
 Art. 23
-
 b) Organisation
-
-1
-
 Das Kantonsarztamt beauftragt die Schulärztinnen und -ärzte mit der
 Organisation der Impfungen an den Schulen. Die Schulärztinnen und
 Schulärzte schicken dem Kantonsarztamt das Verzeichnis der Schülerinnen
@@ -444,6 +449,8 @@ und Schüler auf einem amtlichen Formular.
 Impfkampagnen mit dem Kantonsarztamt und den Schulärztinnen und
 -ärzten zusammen. Sie beteiligen sich namentlich an den folgenden
 Aufgaben:
+1
+
 a) Information der Schülerinnen und Schüler und der Eltern;
 b) Einholen der schriftlichen Einwilligung der Eltern in die Impfung;
 c) Organisation der Impftermine.
@@ -454,8 +461,6 @@ Art. 24
 
 Finanzierung
 
-1
-
 Unter Vorbehalt der von der obligatorischen Krankenversicherung
 gedeckten Leistungen werden die in den Primar- und Orientierungsschulen
 organisierten Impfprogramme vom Kanton finanziert.
@@ -463,6 +468,7 @@ organisierten Impfprogramme vom Kanton finanziert.
 zwischen der Direktion und den Schulärztinnen und Schulärzten geregelt.
 Die administrative Arbeit wird nach den Weisungen der Direktion
 verrechnet.
+1
 
 9
 
@@ -472,7 +478,9 @@ Gesundheitsförderung und Prävention – R
 
 6. Schlussbestimmungen
 Art. 25
+
 Aufhebung bisherigen Rechts
+
 Beim Inkrafttreten dieses Reglements werden aufgehoben:
 a) der Beschluss vom 3. Januar 1948 betreffend die sanitarische
 Inspektion der Primarschulen (SGF 411.22.71);
@@ -485,9 +493,12 @@ freiwilligen Impfungen (SGF 821.41.21);
 e) der Beschluss vom 31. August 1999 über die Impfung gegen Hepatitis
 B (SGF 821.41.22).
 Art. 26
+
 Inkrafttreten
+
 1 Dieses Reglement tritt am 1. September 2004 in Kraft.
 2 Die Artikel 2–6 jedoch werden rückwirkend auf den 1. Juni 2004 in Kraft
+
 gesetzt.
 
 10
