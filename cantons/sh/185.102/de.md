@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "185.102"
 title: "Reglement der Verwaltungskommission zur Verordnung über die Kantonale Pensionskasse Schaffhausen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/74420/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/74422/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14735"
 format: "pdf"
 ---
@@ -139,7 +139,8 @@ der Verordnung des Regierungsrates des Kantons Schaffhausen
 Grunddaten
 Der Vorsorgeplan basiert auf folgenden Modellannahmen:
 a) Die massgebende Differenz zwischen der Verzinsung und der
-jährlichen generellen Lohnerhöhung des Staatspersonals beträgt 0.75 %.
+jährlichen generellen Lohnerhöhung des Staatspersonals be7)
+trägt 1.00 %.
 1
 
 b) Modelllohnentwicklung:
@@ -254,7 +255,7 @@ Lohnentwicklung
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2012
 
 3
 
@@ -782,7 +783,7 @@ Umwandlungssatz
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2012
 
 5
 
@@ -793,13 +794,14 @@ Reglement zur VO über die Kantonale Pensionskasse
 § 16
 Beitrag
 
-5)
+7)
 
-Die Aktiv-Versicherten und die Arbeitgeber leisten folgende Beiträge in Prozenten der versicherten Besoldung:
+Die Aktiv-Versicherten und die Arbeitgeber leisten folgende Beiträge in Prozent der versicherten Besoldung:
 
 Vorsorgeplan Standard
-Massgebliches RisikoAlter
-beitrag
+
+Massgebliches
+Alter
 18 bis 24
 25 bis 30
 31 bis 35
@@ -807,9 +809,12 @@ beitrag
 41 bis 45
 46 bis 50
 51 bis 55
-56 bis 65
+56 bis 60
+61 bis 65
 
+Risikobeitrag
 0.800
+2.000
 2.000
 2.000
 2.000
@@ -819,124 +824,48 @@ beitrag
 2.000
 
 Aktiv-Versicherte
-SparTotalbeitrag
-beitrag
-0.000
-6.000
-7.000
-7.500
-8.000
-9.000
-10.000
-11.000
 
 Arbeitgeber
+
+Sparbeitrag
+0.000
+5.000
+6.000
+7.000
+7.750
+9.000
+10.000
+10.250
+10.500
+
 Totalbeitrag
 
+Totalbeitrag
 0.800
+7.000
 8.000
 9.000
-9.500
-10.000
+9.750
 11.000
 12.000
-13.000
+12.250
+12.500
 
 1.200
+10.500
 12.000
 13.500
-14.250
-15.000
+14.625
 16.500
 18.000
-19.500
-
-Aktiv-Versicherte
-Massgebliches RisikoSparTotalAlter
-beitrag
-beitrag
-beitrag
-18 bis 24
-0.800
-0.000
-0.800
-25 bis 30
-2.000
-6.000
-8.000
-31 bis 35
-2.000
-7.000
-9.000
-36 bis 40
-2.000
-7.500
-9.500
-41 bis 45
-2.000
-8.000
-10.000
-46 bis 50
-2.000
-14.500
-16.500
-51 bis 55
-2.000
-16.000
-18.000
-56 bis 63
-2.000
-17.500
-19.500
-64 bis 65
-2.000
-11.000
-13.000
-
-Arbeitgeber
-Totalbeitrag
+18.375
+18.750
 
 Vorsorgeplan Plus
 
-§ 17
-Risikobeitrag
-der Arbeitgeber
-
-6
-
-3)
-
-0.25% der Gesamtsumme der versicherten Besoldungen gelten als
-Risikobeitrag der Arbeitgeber und sind in den Arbeitgeberbeiträgen
-von § 16 eingerechnet.
-§ 18
-
-Altersgutschriften
-
-1.200
-12.000
-13.500
-14.250
-15.000
-16.500
-18.000
-19.500
-19.500
-
-5)
-
-Am Ende des Kalenderjahres oder bei Beendigung der Versicherungspflicht werden dem Alterssparkonto gemäss nachfolgender
-Schaffhauser Rechtsbuch 1997
-
-Reglement zur VO über die Kantonale Pensionskasse
-
-185.102
-
-Tabelle die jährlichen Altersgutschriften in Prozenten der versicherten Besoldung gutgeschrieben. Für Bruchteile von Jahren werden
-Zwischenwerte berechnet.
-Vorsorgeplan Standard
-Massgebliches Alter
-
+Massgebliches
+Alter
+18 bis 24
 25 bis 30
 31 bis 35
 36 bis 40
@@ -947,30 +876,121 @@ Massgebliches Alter
 61 bis 63
 64 bis 65
 
-Altersgutschrift
+6
 
+Risikobeitrag
+0.800
+2.000
+2.000
+2.000
+2.000
+2.000
+2.000
+2.000
+2.000
+2.000
+
+Aktiv-Versicherte
+
+Arbeitgeber
+
+Sparbeitrag
+0.000
+5.000
+6.000
+7.000
+7.750
+14.500
+16.000
+16.375
+16.750
+10.500
+
+Totalbeitrag
+
+Totalbeitrag
+0.800
+7.000
+8.000
+9.000
+9.750
+16.500
+18.000
+18.375
+18.750
+12.500
+
+1.200
+10.500
 12.000
-15.000
-19.000
-22.000
-25.000
-28.000
-31.000
-32.000
-32.000
+13.500
+14.625
+16.500
+18.000
+18.375
+18.750
+18.750
+
+Schaffhauser Rechtsbuch 1997
+
+Reglement zur VO über die Kantonale Pensionskasse
+
+§ 17
+
+185.102
+
+3)
+
+0.25% der Gesamtsumme der versicherten Besoldungen gelten als Risikobeitrag
+Risikobeitrag der Arbeitgeber und sind in den Arbeitgeberbeiträgen der Arbeitgeber
+von § 16 eingerechnet.
+§ 18
+
+7)
+
+Am Ende des Kalenderjahres oder bei Beendigung der Versiche- Altersgutrungspflicht werden dem Alterssparkonto gemäss nachfolgender schriften
+Tabelle die jährlichen Altersgutschriften in Prozenten der versicherten Besoldung gutgeschrieben. Für Bruchteile von Jahren werden
+Zwischenwerte berechnet.
+
+Massgebliches
+Alter
+25 bis 30
+31 bis 35
+36 bis 40
+41 bis 45
+46 bis 50
+51 bis 55
+56 bis 60
+61 bis 63
+64 bis 65
 
 Vorsorgeplan Plus
+
+Vorsorgeplan
+Standard
 Altersgutschrift
 
-12.000
-15.000
-19.000
+Altersgutschrift
+
+11.000
+14.250
+18.000
 22.000
-30.500
-34.000
-37.500
-38.500
-32.000
+24.750
+27.750
+29.000
+30.000
+30.000
+
+11.000
+14.250
+18.000
+22.000
+30.250
+33.750
+35.125
+36.250
+30.000
 
 4. Einkauf
 § 19
@@ -978,24 +998,16 @@ Das maximale Eintrittsgeld ist so zu berechnen, dass das Alters- Eintrittsgeld
 guthaben am Ende des Eintrittsjahres den Richtwert gemäss § 14
 erreicht.
 § 20
-1
 Im Januar erhält jedes Mitglied einen Versicherungsausweis, der Freiwilliger
 den Stand des Altersguthabens am Ende des Vorjahres und den Einkauf,
 Wiedereinkäufe
 Richtwert gerechnet auf der aktuellen Besoldung enthält.
 2 Aktiv-Versicherte, die das 65. Altersjahr noch nicht erreicht haben
-und deren Altersguthaben unter dem Richtwert liegt, haben vorbehältlich der Bundesgesetzgebung die Möglichkeit, mit einem freiwilligen Einkauf das Altersguthaben auf den Richtwert zu bringen.
-3 Freiwillige Einkäufe können in einem Betrag oder in Monatsraten
-beglichen werden. Die Höhe der Raten wird mit dem Zinssatz der
-Altersguthaben der Aktiv-Versicherten berechnet.
-4
-Wurden Einkäufe getätigt, dürfen die daraus resultierenden Leistungen innerhalb der nächsten drei Jahre nicht in Kapitalform aus
-der Kasse zurückgezogen werden.
-5 Wurden Vorbezüge für die Wohneigentumsförderung (WEF) getätigt, so dürfen freiwillige Einkäufe bis zum 57. Altersjahr erst vorgenommen werden, wenn die Vorbezüge zurückbezahlt sind. Nach
+und deren Altersguthaben unter dem Richtwert liegt, haben vorbe1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2012
 
 7
 
@@ -1003,6 +1015,13 @@ Schaffhauser Rechtsbuch 1997
 
 Reglement zur VO über die Kantonale Pensionskasse
 
+hältlich der Bundesgesetzgebung die Möglichkeit, mit einem freiwilligen Einkauf das Altersguthaben auf den Richtwert zu bringen.
+3 Freiwillige Einkäufe können in einem Betrag oder in Monatsraten
+beglichen werden. Die Höhe der Raten wird mit dem Zinssatz der
+Altersguthaben der Aktiv-Versicherten berechnet.
+4 Wurden Einkäufe getätigt, dürfen die daraus resultierenden Leistungen innerhalb der nächsten drei Jahre nicht in Kapitalform aus
+der Kasse zurückgezogen werden.
+5 Wurden Vorbezüge für die Wohneigentumsförderung (WEF) getätigt, so dürfen freiwillige Einkäufe bis zum 57. Altersjahr erst vorgenommen werden, wenn die Vorbezüge zurückbezahlt sind. Nach
 vollendetem 57. Altersjahr wird der mögliche Einkaufsbetrag um
 den Vorbezug für Wohneigentum reduziert.
 6 Von den Begrenzungen ausgenommen sind Wiedereinkäufe nach
@@ -1015,17 +1034,16 @@ Wohneigentumsförderung
 § 21
 Vorbezug
 
-Rückzahlung
-
 8
 
-1 Aktiv-Versicherte können bis zum vollendeten 57. Altersjahr ihr Altersguthaben für Wohneigentum zum eigenen Bedarf einsetzen.
+1
+Aktiv-Versicherte können bis zum vollendeten 57. Altersjahr ihr Altersguthaben für Wohneigentum zum eigenen Bedarf einsetzen.
 2 Der Mindestbetrag für den Vorbezug beträgt Fr. 20'000.-. Dieser
 Mindestbetrag gilt nicht für den Erwerb von Anteilscheinen an
 Wohnbaugenossenschaften und von ähnlichen Beteiligungen sowie für Ansprüche gegenüber Freizügigkeitseinrichtungen.
-3 Ein Vorbezug kann alle fünf Jahre geltend gemacht werden.
-4
-Aktiv-Versicherte dürfen bis zum 50. Altersjahr einen Betrag bis
+3
+Ein Vorbezug kann alle fünf Jahre geltend gemacht werden.
+4 Aktiv-Versicherte dürfen bis zum 50. Altersjahr einen Betrag bis
 zur Höhe der Freizügigkeitsleistung beziehen. Aktiv-Versicherte,
 die das 50. Altersjahr überschritten haben, dürfen höchstens den
 grösseren der beiden nachfolgenden Beträge beziehen:
@@ -1036,16 +1054,7 @@ b) die Hälfte der Differenz zwischen der Freizügigkeitsleistung
 im Zeitpunkt des Vorbezuges und der für das Wohneigentum
 in diesem Zeitpunkt bereits eingesetzten Freizügigkeitsleistungen.
 5 Aktiv-Versicherte können diesen Betrag auch für den Erwerb von
-Anteilscheinen einer Wohngenossenschaft oder ähnlicher Beteiligungen verwenden, wenn sie eine dadurch mitfinanzierte Wohnung
-selber benutzen.
-6 Ist die Antragstellerin resp. der Antragssteller verheiratet, so ist
-der Bezug nur zulässig, wenn der Ehegatte resp. die Ehegattin
-schriftlich zustimmt. Bei einer eingetragenen Partnerschaft wird
-diese Bestimmung sinngemäss angewandt.
-
-§ 22
-1
-Der Mindestbetrag für die Rückzahlung beträgt Fr. 20'000.-.
+Anteilscheinen einer Wohngenossenschaft oder ähnlicher Beteili-
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1053,9 +1062,17 @@ Reglement zur VO über die Kantonale Pensionskasse
 
 185.102
 
+gungen verwenden, wenn sie eine dadurch mitfinanzierte Wohnung
+selber benutzen.
+6 Ist die Antragstellerin resp. der Antragssteller verheiratet, so ist
+der Bezug nur zulässig, wenn der Ehegatte resp. die Ehegattin
+schriftlich zustimmt. Bei einer eingetragenen Partnerschaft wird
+diese Bestimmung sinngemäss angewandt.
+§ 22
+1 Der Mindestbetrag für die Rückzahlung beträgt Fr. 20'000.-.
+Rückzahlung
 2 Ist der ausstehende Vorbezug kleiner als der Mindestbetrag, so
 ist die Rückzahlung in einem einzigen Betrag zu leisten.
-
 § 23
 Der Anspruch auf Verpfändung richtet sich sinngemäss nach § 21 Verpfändung
 dieses Reglements.
@@ -1087,17 +1104,28 @@ Alters bezogen werden.
 Der lebenslange Abzug an der monatlichen Altersrente in Prozenten der monatlichen Überbrückungsrente ist der folgenden Tabelle
 zu entnehmen. Für Bruchteile von Jahren werden Zwischenwerte
 berechnet.
+
+Schaffhauser Rechtsbuch 1997
+
+1/2012
+
+9
+
+185.102
+
+Reglement zur VO über die Kantonale Pensionskasse
+
 Bezugsdauer
 5 Jahre
 4 Jahre
 3 Jahre
 
+8.
+
 Abzug
 27.5 %
 23 %
 18.5 %
-
-Schaffhauser Rechtsbuch 1997
 
 Bezugsdauer
 2 Jahre
@@ -1106,16 +1134,6 @@ Bezugsdauer
 Abzug
 13 %
 7%
-
-1/2009
-
-9
-
-185.102
-
-Reglement zur VO über die Kantonale Pensionskasse
-
-8.
 
 Sonderbeiträge
 
@@ -1132,9 +1150,9 @@ Indexfonds
 § 28
 Indexfonds
 
-Der Indexfonds dient zur Finanzierung von zusätzlichen Teuerungszulagen auf den Renten. Er wird entsprechend den Bestimmungen der Pensionskassenverordnung aus Beiträgen und allenfalls aus freien Mitteln der Kasse geäufnet.
-2 Die am 1. Januar 2007 laufenden Indexzulagen gleichen die Basisrenten bis zum Basisjahr 2000 auf den Indexstand des Landesindexes vom September 2001 aus.
-1
+1 Der Indexfonds dient zur Finanzierung von zusätzlichen Teuerungszulagen auf den Renten. Er wird entsprechend den Bestimmungen der Pensionskassenverordnung aus Beiträgen und allenfalls aus freien Mitteln der Kasse geäufnet.
+2
+Die am 1. Januar 2007 laufenden Indexzulagen gleichen die Basisrenten bis zum Basisjahr 2000 auf den Indexstand des Landesindexes vom September 2001 aus.
 
 § 29
 Indexfondsbeitrag
@@ -1153,13 +1171,10 @@ Deckungskapital
 
 10
 
-1
-Die Deckungskapitalien der zusätzlichen Indexzulagen werden
+1 Die Deckungskapitalien der zusätzlichen Indexzulagen werden
 nach denselben Grundsätzen wie die Deckungskapitalien der übrigen Rentenleistungen berechnet.
-2
-Die Deckungskapitalien der zusätzlichen Indexzulagen, die entsprechenden Erhöhungen der Rückstellungen für die Zunahme der
+2 Die Deckungskapitalien der zusätzlichen Indexzulagen, die entsprechenden Erhöhungen der Rückstellungen für die Zunahme der
 Lebenserwartung und die entsprechende Erhöhung der Bewertungsrückstellung technischer Zinssatz werden dem Indexfonds
-entnommen und in das Vorsorgekapital der Renten bzw. in die genannten Rückstellungen überführt.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1167,12 +1182,14 @@ Reglement zur VO über die Kantonale Pensionskasse
 
 185.102
 
+entnommen und in das Vorsorgekapital der Renten bzw. in die genannten Rückstellungen überführt.
+
 10. Gebühren
 § 32
 Der Gesuchsteller oder die Gesuchstellerin hat für einen WEF- WEF-Vorbezug
 Vorbezug eine Bearbeitungsgebühr von Fr. 200.- zu leisten.
 § 33
-Für die Ausrichtung der Übergangsrenten hat der jeweilige Ar- Dienstfür
+1 Für die Ausrichtung der Übergangsrenten hat der jeweilige Ar- Dienstfür
 beitgeber eine Gebühr zu entrichten. Die fällige Gebühr beträgt 2 % leistungen
 angeschlossene
 der für das jeweilige Jahr ausbezahlten Übergangsrentensumme.
@@ -1180,7 +1197,6 @@ Arbeitgeber
 2 Für das Ausrichten von Indexzulagen, welche zu Lasten des Arbeitgebers von der Kasse ausgerichtet werden, hat der jeweilige
 Arbeitgeber eine Gebühr zu entrichten. Die fällige Gebühr beträgt
 2 % der für das jeweilige Jahr ausbezahlten Indexzulagensumme.
-1
 
 § 34
 Für ausserordentliche Aufwendungen, insbesondere Datenbekan- Ausserntgaben, die umfangreiche Nachforschungen erfordern, kann eine ordentliche
@@ -1192,10 +1208,12 @@ leistungen
 Anhang
 
 § 35
-1 Die Höhe des massgeblichen Zinssatzes der Altersguthaben der Anhang
+Die Höhe des massgeblichen Zinssatzes der Altersguthaben der Anhang
 Aktiv-Versicherten sowie die Höhe der zu leistenden Sonder- bzw.
 Indexfondsbeiträge werden im Anhang aufgeführt.
-2 Die Verwaltungskommission hat jährlich über die Höhe des Zinssatzes der Altersguthaben der Aktiv-Versicherten und über die Höhe der zu leistenden Sonder- bzw. Indexfondsbeiträge zu beschliessen.
+2
+Die Verwaltungskommission hat jährlich über die Höhe des Zinssatzes der Altersguthaben der Aktiv-Versicherten und über die Höhe der zu leistenden Sonder- bzw. Indexfondsbeiträge zu beschliessen.
+1
 
 12.
 
@@ -1203,19 +1221,27 @@ Inkrafttreten
 
 § 36
 1
-Inkrafttreten
+
 Dieses Reglement tritt auf den 1. Januar 2007 in Kraft.
-2
-Es ersetzt das Reglement vom 1. Januar 1995.
-3 Es ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011 11
+Inkrafttreten
+
+1/2012
+
+11
 
 185.102
 
 Reglement zur VO über die Kantonale Pensionskasse
+
+Es ersetzt das Reglement vom 1. Januar 1995.
+1)
+Es ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
+
+2
+3
 
 Fussnoten:
 1) Amtsblatt 2006, S. 1895.
@@ -1229,6 +1255,12 @@ Dezember 2008, in Kraft getreten am 1. Januar 2009 (Amtsblatt 2008, S. 1987).
 6) Fassung gemäss B der Verwaltungskommission vom 16.
 März 2010, in Kraft getreten am 1. Januar 2011 (Amtsblatt
 2010, S. 1205).
+7) Fassung gemäss B der Verwaltungskommission vom 30. Mai
+2011, in Kraft getreten am 1. Januar 2012 (Amtsblatt 2011,
+S. 1563).
+8) Fassung gemäss B der Verwaltungskommission vom
+14. Dezember 2011, in Kraft getreten am 1. Januar 2012
+(Amtsblatt 2011, S. 1797).
 
 12
 
@@ -1245,8 +1277,8 @@ die Kantonale Pensionskasse Schaffhausen
 
 Höhe des Zinssatzes der Altersguthaben für die AktivVersicherten
 Das Altersguthaben der Aktiv-Versicherten wird mit einem Satz von
-5)
-jährlich 2.00 % verzinst.
+8)
+jährlich 1.50 % verzinst.
 
 2.
 
@@ -1269,7 +1301,9 @@ Arbeitgeber:
 
 Schaffhauser Rechtsbuch 1997
 
-1/2009 13
+1/2012
+
+13
 
 185.102
 
