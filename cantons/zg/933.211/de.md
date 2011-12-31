@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "933.211"
 title: "Verordnung über die Fischerei"
 lang: "de"
-version: "2009-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/933.211/versions/317/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/933.211/versions/318/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20812"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Fischerei
 
-Vom 12. Dezember 1995 (Stand 1. Januar 2009)
+Vom 12. Dezember 1995 (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -31,7 +31,7 @@ beschliesst:
 
 <sup>1</sup> Die Fangergebnisse sind nach Art, Anzahl und Gewicht in die Fangstatistik einzutragen. Die Eintragung hat bei der Berufsfischerei täglich und bei der Angelfischerei monatlich zu erfolgen.
 
-<sup>2</sup> Für die Berufsfischerei ist die Fangstatistik am Ende jedes Monats innert 14 Tagen, für die Angelfischerei jährlich innert 30 Tagen nach Ablauf des Wirtschaftsjahres dem Amt für Fischerei und Jagd einzureichen.
+<sup>2</sup> Für die Berufsfischerei ist die Fangstatistik am Ende jedes Monats innert 14 Tagen, für die Angelfischerei jährlich innert 30 Tagen nach Ablauf des Wirtschaftsjahres dem Amt für Wald und Wild einzureichen. \*
 
 <sup>3</sup> Wer infolge verspäteter Ablieferung der Fangstatistik gemahnt werden muss, hat eine Mahngebühr von Fr. 15.– zu bezahlen.
 
@@ -106,7 +106,7 @@ beschliesst:
 
 <sup>2</sup> Die Laichfischfangbewilligung verpflichtet zur Ablieferung der befruchteten Eier an die zugewiesene Brutanstalt. Das Verfügungsrecht über den gewonnenen Laich und die erbrüteten Jungtiere steht dem Kanton zu.
 
-<sup>3</sup> Bewilligungsgesuche sind spätestens 20 Tage vor Beginn der jeweiligen Schonzeit dem Amt für Fischerei und Jagd einzureichen. Das Amt legt den Beginn des Fanges, die Art, Anzahl und Verwendung der Fanggeräte sowie die weiteren Bedingungen fest. Es ordnet die Einstellung des Fanges an, wenn keine ausreichende Möglichkeit zur Gewinnung, Befruchtung oder Erbrütung der Fischeier mehr besteht.
+<sup>3</sup> Bewilligungsgesuche sind spätestens 20 Tage vor Beginn der jeweiligen Schonzeit dem Amt für Wald und Wild einzureichen. Das Amt legt den Beginn des Fanges, die Art, Anzahl und Verwendung der Fanggeräte sowie die weiteren Bedingungen fest. Es ordnet die Einstellung des Fanges an, wenn keine ausreichende Möglichkeit zur Gewinnung, Befruchtung oder Erbrütung der Fischeier mehr besteht. \*
 
 <sup>4</sup> Für die Bewilligung der Laichfischfänge (Rötel, Felchen, Hecht) wird eine Gebühr von Fr. 240.– erhoben. \*
 
@@ -116,7 +116,7 @@ beschliesst:
 
 ###### § 9a \* Fisch- und Krebsbesatz
 
-<sup>1</sup> Wer Fisch- oder Krebsbesätze durchführen will, braucht eine Bewilligung des Amtes für Fischerei und Jagd.
+<sup>1</sup> Wer Fisch- oder Krebsbesätze durchführen will, braucht eine Bewilligung des Amtes für Wald und Wild. \*
 
 <sup>2</sup> Die Bewilligung wird erteilt, wenn die Besatzmassnahmen nach fischökologischen und fischereiwirtschaftlichen Grundsätzen erfolgen.
 
@@ -124,7 +124,7 @@ beschliesst:
 
 ###### § 10 \* Zulässige Netzgeräte und Bären
 
-<sup>1</sup> Das Amt für Fischerei und Jagd kann für die Netz- und Bärenfischerei Gerätschaften mit folgenden Dimensionierungen bewilligen:
+<sup>1</sup> Das Amt für Wald und Wild kann für die Netz- und Bärenfischerei Gerätschaften mit folgenden Dimensionierungen bewilligen: \*
 
 | Fanggerät | max. Länge (in m) | max. Höhe (in m) | Mindestmaschenweiten (in mm) | Zulässige Dichte für den Ägerisee |
 |---|---|---|---|---|
@@ -133,11 +133,11 @@ beschliesst:
 | Bären | – | – | ab 12 | fallweise festzulegen |
 | Trappnetze | – | – | ab 20 | fallweise festzulegen |
 
-<sup>2</sup> Das Amt für Fischerei und Jagd legt in der Bewilligung die detaillierten Anforderungen an die Netze, Bären und Garne fest und bestimmt deren Einsatzmöglichkeiten nach fischereibiologischen und fischereiwirtschaftlichen Kriterien. Vor der Bewilligungserteilung hört das Amt die Fischereiverbände, bei Bewilligungen für die Fischerei im Ägerisee die intergemeindliche Fischereikommission Ägerisee an.
+<sup>2</sup> Das Amt für Wald und Wild legt in der Bewilligung die detaillierten Anforderungen an die Netze, Bären und Garne fest und bestimmt deren Einsatzmöglichkeiten nach fischereibiologischen und fischereiwirtschaftlichen Kriterien. Vor der Bewilligungserteilung hört das Amt die Fischereiverbände, bei Bewilligungen für die Fischerei im Ägerisee die intergemeindliche Fischereikommission Ägerisee an. \*
 
-<sup>3</sup> Im Einzelfall kann das Amt für Fischerei und Jagd die Verwendung weiterer Geräte (Garne, Treibnetze usw.) bewilligen. Dabei ist dem Schutz der natürlichen Artenvielfalt und des Bestandes einheimischer Fische und Krebse sowie dem Grundsatz der nachhaltigen Nutzung Rechnung zu tragen.
+<sup>3</sup> Im Einzelfall kann das Amt für Wald und Wild die Verwendung weiterer Geräte (Garne, Treibnetze usw.) bewilligen. Dabei ist dem Schutz der natürlichen Artenvielfalt und des Bestandes einheimischer Fische und Krebse sowie dem Grundsatz der nachhaltigen Nutzung Rechnung zu tragen. \*
 
-<sup>4</sup> Um eine Übernutzung des Fischbestandes oder einen übermässigen Beifang geschonter Tiere zu verhindern, kann das Amt für Fischerei und Jagd Arten und Anzahl der zulässigen Netze und Bären vorübergehend beschränken.
+<sup>4</sup> Um eine Übernutzung des Fischbestandes oder einen übermässigen Beifang geschonter Tiere zu verhindern, kann das Amt für Wald und Wild Arten und Anzahl der zulässigen Netze und Bären vorübergehend beschränken. \*
 
 ###### § 11 Bestimmung der Maschen- und Öffnungsweiten
 
@@ -212,11 +212,11 @@ beschliesst:
 
 <sup>2</sup> Köderfische dürfen nur tagsüber und nur für den Eigenbedarf gefangen werden.
 
-<sup>3</sup> Das Amt für Fischerei und Jagd erteilt die Bewilligung zum gewerbsmässigen Fang von Köderfischen.
+<sup>3</sup> Das Amt für Wald und Wild erteilt die Bewilligung zum gewerbsmässigen Fang von Köderfischen. \*
 
 ###### § 15 Ausnahmebewilligungen
 
-<sup>1</sup> Für die Durchführung von Sonderfängen im Sinne von § 5 Abs. 2 des Gesetzes kann das Amt für Fischerei und Jagd bewilligen,
+<sup>1</sup> Für die Durchführung von Sonderfängen im Sinne von § 5 Abs. 2 des Gesetzes kann das Amt für Wald und Wild bewilligen, \*
 
 - a) besondere Netzgeräte, elektrischen Strom oder künstliche Lichtquellen zu verwenden,
 - b) die Abflussverhältnisse von Gewässern zu verändern,
@@ -249,7 +249,7 @@ beschliesst:
 
 <sup>2</sup> Die Patente sind nicht auf andere Personen übertragbar.
 
-<sup>3</sup> Das Amt für Fischerei und Jagd organisiert die Patentausgabe. \*
+<sup>3</sup> Das Amt für Wald und Wild organisiert die Patentausgabe. \*
 
 ###### § 19 Patent für die Berufsfischerei
 
@@ -340,19 +340,36 @@ GS 25, 211
 | 23.09.2008 | 01.01.2009 | § 20 Abs. 1, e) | geändert | GS 29, 1019 |
 | 23.09.2008 | 01.01.2009 | § 20 Abs. 2 | geändert | GS 29, 1019 |
 | 23.09.2008 | 01.01.2009 | § 21a | eingefügt | GS 29, 1019 |
+| 08.03.2011 | 01.01.2012 | § 2 Abs. 2 | geändert | GS 31, 71 |
+| 08.03.2011 | 01.01.2012 | § 8 Abs. 3 | geändert | GS 31, 71 |
+| 08.03.2011 | 01.01.2012 | § 9a Abs. 1 | geändert | GS 31, 71 |
+| 08.03.2011 | 01.01.2012 | § 10 Abs. 1 | geändert | GS 31, 71 |
+| 08.03.2011 | 01.01.2012 | § 10 Abs. 2 | geändert | GS 31, 71 |
+| 08.03.2011 | 01.01.2012 | § 10 Abs. 3 | geändert | GS 31, 71 |
+| 08.03.2011 | 01.01.2012 | § 10 Abs. 4 | geändert | GS 31, 71 |
+| 08.03.2011 | 01.01.2012 | § 14 Abs. 3 | geändert | GS 31, 71 |
+| 08.03.2011 | 01.01.2012 | § 15 Abs. 1 | geändert | GS 31, 71 |
+| 08.03.2011 | 01.01.2012 | § 18 Abs. 3 | geändert | GS 31, 71 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 12.12.1995 | 01.01.1996 | Erstfassung | GS 25, 211 |
+| § 2 Abs. 2 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 | § 4a | 23.09.2008 | 01.01.2009 | eingefügt | GS 29, 1019 |
 | § 5 Abs. 1, g) | 23.09.2008 | 01.01.2009 | geändert | GS 29, 1019 |
 | § 5 Abs. 2 | 23.09.2008 | 01.01.2009 | aufgehoben | GS 29, 1019 |
 | § 6 Abs. 2 | 23.09.2008 | 01.01.2009 | aufgehoben | GS 29, 1019 |
+| § 8 Abs. 3 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 | § 8 Abs. 4 | 23.09.2008 | 01.01.2009 | geändert | GS 29, 1019 |
 | § 9a | 23.09.2008 | 01.01.2009 | eingefügt | GS 29, 1019 |
+| § 9a Abs. 1 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 | § 10 | 23.09.2008 | 01.01.2009 | totalrevidiert | GS 29, 1019 |
+| § 10 Abs. 1 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
+| § 10 Abs. 2 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
+| § 10 Abs. 3 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
+| § 10 Abs. 4 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 | § 12 Abs. 2 | 23.09.2008 | 01.01.2009 | geändert | GS 29, 1019 |
 | § 12 Abs. 5 | 23.09.2008 | 01.01.2009 | geändert | GS 29, 1019 |
 | § 12a Abs. 1 | 23.09.2008 | 01.01.2009 | geändert | GS 29, 1019 |
@@ -360,12 +377,15 @@ GS 25, 211
 | § 12a Abs. 3 | 23.09.2008 | 01.01.2009 | aufgehoben | GS 29, 1019 |
 | § 13 | 23.09.2008 | 01.01.2009 | totalrevidiert | GS 29, 1019 |
 | § 14 | 23.09.2008 | 01.01.2009 | totalrevidiert | GS 29, 1019 |
+| § 14 Abs. 3 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
+| § 15 Abs. 1 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 | § 16 Abs. 1 | 23.09.2008 | 01.01.2009 | geändert | GS 29, 1019 |
 | § 18 Abs. 1, a) | 23.09.2008 | 01.01.2009 | geändert | GS 29, 1019 |
 | § 18 Abs. 1, b) | 23.09.2008 | 01.01.2009 | geändert | GS 29, 1019 |
 | § 18 Abs. 1, c) | 23.09.2008 | 01.01.2009 | geändert | GS 29, 1019 |
 | § 18 Abs. 1, d) | 23.09.2008 | 01.01.2009 | eingefügt | GS 29, 1019 |
 | § 18 Abs. 3 | 23.09.2008 | 01.01.2009 | geändert | GS 29, 1019 |
+| § 18 Abs. 3 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 | § 20 Abs. 1, a), 1. | 23.09.2008 | 01.01.2009 | geändert | GS 29, 1019 |
 | § 20 Abs. 1, a), 2. | 23.09.2008 | 01.01.2009 | geändert | GS 29, 1019 |
 | § 20 Abs. 1, b), 1. | 23.09.2008 | 01.01.2009 | geändert | GS 29, 1019 |
