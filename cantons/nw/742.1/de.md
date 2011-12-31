@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "742.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2011-12-31"
-source: "https://www.lexfind.ch/tolv/64201/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/64208/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12283"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ Art. 1
 
 Gegenstand
 
-Dieses Gesetz regelt den Vollzug des Bundesgesetzes über die Krankenversicherung (KVG) und die kantonale
+Dieses Gesetz regelt den Vollzug des Bundesgesetzes über die Krankenversicherung (KVG) 2 und die kantonale
 Prämienverbilligung.
 Art. 2
 
@@ -74,7 +74,7 @@ die Festsetzung der Richtprämien (Art. 18);
 
 2. 11
 
-die Festlegung der bedarfsgerechten Spital- und Pflegeheimversorgung (Art. 39 Abs. 1 lit. d KVG);
+die Festlegung der bedarfsgerechten Spital- und Pflegeheimversorgung (Art. 39 Abs. 1 lit. d KVG 2 );
 
 3.
 
@@ -86,7 +86,11 @@ die Festlegung der Tarife und die Sicherstellung der Behandlung der Versicherten
 
 5.
 
-die Genehmigung der Tarifverträge zwischen den Leistungserbringern und den Versicherern (Art. 46 KVG).
+die Genehmigung der Tarifverträge zwischen den Leistungserbringern und den Versicherern (Art. 46 KVG);
+
+6. 15
+
+die Bezeichnung der Revisionsstelle (Art. 64a Abs. 3 KVG).
 
 Art. 6
 
@@ -95,13 +99,13 @@ Direktion
 Die Direktion ist zuständig für:
 1.
 
-die Koordination der Erstellung der Statistiken (Art. 23 KVG);
+die Koordination der Erstellung der Statistiken (Art. 23 KVG 2 );
 
 2.
 
 die Entgegennahme der Meldung eines Leistungserbringers, dass er seine Leistungen nicht gemäss dem KVG
-erbringt (Art. 44 Abs. 2 KVG);
 
+erbringt (Art. 44 Abs. 2 KVG);
 3.
 
 die Regelung der Mitwirkung des Kantons an der Institution zur Förderung der Gesundheit und zur Verhütung von
@@ -130,7 +134,7 @@ Ausgleichskasse Nidwalden
 1.
 
 die Kontrolle der Einhaltung der Versicherungspflicht sowie die Zuweisung von versicherungspflichtigen Personen
-an einen Versicherer (Art. 6 und 6a KVG);
+an einen Versicherer (Art. 6 und 6a KVG 2 );
 
 2.
 
@@ -138,7 +142,11 @@ die Bewilligung von Ausnahmen von der Versicherungspflicht (Art. 3 Abs. 2 KVG);
 
 3.
 
-die Geltendmachung des Rückgriffsrechts auf Dritte (Art. 41 in Verbindung mit Art. 79 KVG);
+die Geltendmachung des Rückgriffrechts auf Dritte (Art. 41 in Verbindung mit Art. 79 KVG);
+
+3a. 15
+
+die Vergütung der Anteile an den Forderungen aus Verlustscheinen an die Versicherer (Art. 64a Abs. 4 KVG);
 
 4.
 
@@ -153,6 +161,10 @@ Krankenversicherung.
 III.
 
 OBLIGATORISCHE KRANKENPFLEGEVERSICHERUNG
+
+A. 15
+
+Versicherungspflicht
 
 Art. 8
 
@@ -170,13 +182,29 @@ zugewiesen.
 2 Vor dem Erlass der Verfügung ist der betroffenen Person eine angemessene Frist für die Erfüllung der
 Versicherungspflicht einzuräumen.
 
+B. 15
+
+Nichtbezahlung von Prämien und Kostenbeteiligungen
+
+Art. 9a
+
+Meldung der Betreibungen 15
+
+1 Die Versicherer melden der Ausgleichskasse umgehend die Personen mit Ausständen, gegen die sie die Betreibung
+eingeleitet haben, nachdem sie vom Betreibungsamt das Doppel des Zahlungsbefehls erhalten haben.
+2 Die Ausgleichskasse informiert die Sozialbehörde der zuständigen politischen Gemeinde über die Meldung.
+1 Die Sozialbehörde nimmt mit den betroffenen Personen Kontakt auf, weist diese dem kantonalen Sozialamt zur
+Gewährung der indirekten wirtschaftlichen Sozialhilfe gemäss Art. 28 ff. des Gesetzes über die Sozialhilfe
+(Sozialhilfegesetz) 4 zu und sorgt dafür, dass die betroffenen Personen die ihr zustehende Prämienverbilligung geltend
+machen.
+
 IV.
 
 PRÄMIENVERBILLIGUNG
 
 A.
 
-ANSPRUCH
+Anspruch
 
 Art. 10
 
@@ -202,8 +230,8 @@ gesamten Reineinkommen und drei Prozent des gesamten Reinvermögens übersteigen
 Art. 13
 
 Besondere Prämienverbilligung
-
 1. Personen mit Hilfe für den Lebensunterhalt oder Ergänzungsleistungen
+
 Die Prämien werden im Rahmen der Richtprämien vollumfänglich vergütet für Personen:
 1.
 
@@ -223,7 +251,7 @@ Art. 14
 2. Kinder
 
 1 Die Prämien werden im Rahmen der Richtprämien für Kinder zur Hälfte vergütet, sofern die Steuerwerte der Eltern
-Fr. 150'000.– nicht übersteigen.
+Fr. 150'000.- nicht übersteigen.
 2 Besteht nach Berücksichtigung der besonderen Prämienverbilligung weiterhin ein Anspruch auf allgemeine
 Prämienverbilligung für die Kinder, wird diese zusätzlich ausgerichtet.
 
@@ -397,7 +425,7 @@ Grundsatz
 Der Kanton übernimmt:
 1.
 
-die Restfinanzierung der Pflegeleistungen bei Krankheit gemäss Art. 25a Abs. 5 KVG;
+die Restfinanzierung der Pflegeleistungen bei Krankheit gemäss Art. 25a Abs. 5 KVG 2 ;
 
 2.
 
@@ -428,7 +456,7 @@ Vergütung
 
 1.
 
-den Krankenversicherer gemäss Art. 11 KVG;
+den Krankenversicherer gemäss Art. 11 KVG 2 ;
 
 2.
 
@@ -461,7 +489,6 @@ Interkantonale Verhältnisse
 
 1 Die Restkosten der Pflegeleistungen ausserkantonaler Leistungserbringer, die für versicherte Personen mit Wohnsitz
 im Kanton Nidwalden erbracht werden, berechnen sich gestützt auf die Pflegetaxe des Kantons Nidwalden.
-
 2 Der Kanton kann gestützt auf interkantonale Vereinbarungen unter Vorbehalt der Genehmigung des Landrates die
 Restkosten der Pflegeleistungen für Personen mit ausserkantonalem Wohnsitz übernehmen. Die Restkosten berechnen
 sich gestützt auf die Pflegetaxe des Kantons Nidwalden.
@@ -485,7 +512,7 @@ Person;
 2.
 
 bei Pflegeleistungen der Pflegefachpersonen sowie der Organisationen der Krankenpflege und Hilfe zu Hause für
-jede Art der Leistung gemäss Art. 7 Abs. 2 lit. a–c KLV eine Taxe. Die gestützt auf die Taxe zu verrechnende
+jede Art der Leistung gemäss Art. 7 Abs. 2 lit. a-c KLV eine Taxe. Die gestützt auf die Taxe zu verrechnende
 Vergütung richtet sich nach dem Zeitaufwand.
 4 Die Leistungserbringer dürfen für Pflegeleistungen keine die Taxe übersteigenden Vergütungen in Rechnung stellen.
 
@@ -508,14 +535,15 @@ Direktion einen Antrag zur Höhe der Pflegetaxe einzureichen.
 Pflegetaxe mittels Verfügung fest.
 3 Die Leistungserbringer sind vor der Festlegung der Pflegetaxe anzuhören. 13
 4 Die Rechtsmittel gegen den Entscheid über die Höhe der Pflegetaxe haben keine aufschiebende Wirkung, sofern
-
 diese durch die Rechtsmittelinstanz oder dessen Präsidium nicht gewährt wird. 13
+
 Art. 28i
 
 Beiträge an Pflegeleistungen
 1. Geltendmachung, Erlöschen des Anspruchs
 
 1 Will die versicherte Person Beiträge an die Kosten der Pflegeleistungen in Anspruch nehmen, hat sie beim Amt einen
+
 Antrag zu stellen.
 2 Die Verwirkung des Anspruchs auf Rückvergütung der Pflegeleistungen richtet sich nach den Bestimmungen des
 
@@ -547,7 +575,6 @@ Führungsinstrumente
 
 Die Leistungserbringer verfügen über geeignete Führungsinstrumente; insbesondere führen sie nach einheitlicher
 Methode zur Ermittlung ihrer Betriebs- und Investitionskosten und zur Erfassung ihrer Leistungen eine Kostenrechnung
-
 und eine Leistungsstatistik. Diese beinhalten alle notwendigen Daten für:
 1.
 
@@ -606,14 +633,15 @@ Beschwerde
 1 Einspracheentscheide können binnen 30 Tagen nach erfolgter Zustellung mit Beschwerde beim Versicherungsgericht
 angefochten werden.
 2 Das Verfahren richtet sich unter Vorbehalt der bundesrechtlichen Vorschriften nach der Verordnung über die
-Sozialversicherungsrechtspflege 7 .
 
+Sozialversicherungsrechtspflege 7 .
 Art. 31
 
 Schiedsgericht
 1. Zusammensetzung
 
-1 Das Schiedsgericht gemäss Art. 89 Abs. 4 KVG setzt sich zusammen aus der oder dem Vorsitzenden des
+1 Das Schiedsgericht gemäss Art. 89 Abs. 4 KVG 2 setzt sich zusammen aus der oder dem Vorsitzenden des
+
 Versicherungsgerichts sowie je einer Vertreterin oder einem Vertreter der Beteiligten.
 2 Die oder der Vorsitzende des Versicherungsgerichts hat den Vorsitz und bezeichnet auf Vorschlag der Beteiligten
 deren Vertreterinnen oder Vertreter.
@@ -627,9 +655,9 @@ Art. 32
 3 Die Entschädigung der Vertreterinnen und der Vertreter der Beteiligten richtet sich nach den Bestimmungen des
 Entschädigungsgesetzes 8 über die Entschädigung der Mitglieder eines Gerichtes.
 
-VII.
-
 FINANZIELLE BESTIMMUNGEN 11
+
+VII.
 
 Art. 33
 
@@ -637,7 +665,6 @@ Finanzierung
 1. Prämienverbilligung
 
 Die Prämienverbilligung wird finanziert durch Beiträge des Bundes und des Kantons.
-
 Art. 34
 
 … 14
@@ -648,6 +675,14 @@ Art. 35
 
 1 Die Verwaltungskosten der Ausgleichskasse für den Vollzug dieses Gesetzes gehen zu Lasten des Kantons.
 2 Die Kosten für die Mitwirkung der Gemeinden tragen die politischen Gemeinden.
+
+Art. 35a
+
+4. Verlustscheine 15
+
+3 Die Kosten für die Forderungen der Versicherer gemäss Art. 64a Abs. 4 KVG 2 übernimmt der Kanton.
+4 Die Einnahmen aus Verlustscheinen, welche der Kanton gemäss Art. 64a Abs. 4 KVG bezahlt hat, gehen zu Gunsten
+des Kantons.
 
 … 14
 
@@ -679,7 +714,8 @@ Krankenversicherung (Krankenversicherungsverordnung) 10 .
 
 Art. 38a
 
-Übergangsbestimmung zur Änderung vom 9. Juni 2010 13
+Übergangsbestimmung zur Änderung
+vom 9. Juni 2010 13
 
 Der Regierungsrat legt die Pflegetaxe für das Jahr 2011 spätestens bis zum 30. September 2010 oder im Monat des
 Inkrafttretens dieses Artikels mittels Verfügung fest.
@@ -733,7 +769,7 @@ A 1996, 903, 1516
 
 11
 
-Fassung gemäss Landratsbeschluss vom 9. Juni 2010; A 2010, 1093, 1575, in Kraft seit 1. Januar 2011
+Fassung gemäss Landratsbeschluss vom 9. Juni 2010; A 2010, 1093, 1575; in Kraft seit 1. Januar 2011
 
 12
 
@@ -741,9 +777,13 @@ SR 832.112.31
 
 13
 
-Fassung gemäss Landratsbeschluss vom 9. Juni 2010; A 2010, 1093, 1575, in Kraft seit 16. August 2010
+Fassung gemäss Landratsbeschluss vom 9. Juni 2010; A 2010, 1093, 1575; in Kraft seit 16. August 2010
 
 14
 
 Fassung gemäss Landratsbeschluss vom 19. Oktober 2011, A 2011, 1357; A 2012, 100; in Kraft seit 31. Dezember
 2011
+
+15
+
+Fassung gemäss Landratsbeschluss vom 27. Juni 2012, A 2012, 1047, 1602; in Kraft seit 1. Januar 2012
