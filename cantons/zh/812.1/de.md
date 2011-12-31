@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "812.1"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2011-03-01"
-source: "https://www.lexfind.ch/tolv/121381/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/121388/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21946"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ verordnung vom 17. Oktober 200110 und im Sinne von Art. 2 Abs. 2 der
 Arzneimittelverordnung vom 17. Oktober 2001 (VAM)11, wenn die
 Gesuchstellerin oder der Gesuchsteller nachweist, dass
 a. die mit der Herstellung betrauten Personen die fachlichen Voraussetzungen erfüllen,
-1. 4. 11 - 72
+1. 7. 12 - 77
 
 1
 
@@ -136,7 +136,7 @@ e. Art und Menge des abzugebenden Heilmittels.
 anderes verordnet ist oder sich aus den Umständen ergibt, längstens
 ein Jahr, Dauerrezepte längstens zwei Jahre gültig.
 
-1. 4. 11 - 72
+1. 7. 12 - 77
 
 3
 
@@ -222,7 +222,7 @@ kategorien A bis D getrennt von anderen Waren auf.
 2 Detailhandelsgeschäfte lagern keine Heilmittel, zu deren Abgabe
 oder Verarbeitung sie nicht befugt sind. Ausgenommen sind Rücknahmen von Heilmitteln zur fachgerechten Entsorgung.
 
-1. 4. 11 - 72
+1. 7. 12 - 77
 
 5
 
@@ -289,8 +289,7 @@ mittelkontrolle. Die Bewilligung wird auf Gesuch hin praxisberechtig- a. Bewilli
 ten Personen, ambulanten ärztlichen Institutionen und Polikliniken für
 und Ärzte
 erteilt.
-2 Bei Verlegung der Praxis in eine andere Gemeinde erlischt die
-Bewilligung.
+2 . . .19*
 § 26. Wer eine zahnärztliche Privatapotheke führen will, benötigt b. Bewilligung
 eine Detailhandelsbewilligung der Kantonalen Heilmittelkontrolle. Die für Zahnärztinund ZahnBewilligung wird auf Gesuch hin praxisberechtigten Zahnärztinnen nen
 ärzte
@@ -312,17 +311,23 @@ ten verwaltet oder auf ärztliches Rezept hin beschafft, ist keine Bewilligung e
 eidgenössisch anerkannten ausländischen Apothekerdiploms ist. Werden Arzneimittel nicht selber hergestellt oder nicht direkt an Patientinnen oder Patienten bzw. Tierhalterinnen oder Tierhalter abgegeben,
 so kann die Apotheke durch eine Inhaberin oder einen Inhaber eines
 eidgenössischen oder eidgenössisch anerkannten ausländischen Arztbzw. Tierarztdiploms geführt werden.
-4 Wird die Apotheke in einem Spital oder Heim durch eine Ärztin
-oder einen Arzt, in einem Tierspital durch eine Tierärztin oder einen
-Tierarzt geführt, ist periodisch eine Person mit eidgenössischem oder
-eidgenössisch anerkanntem ausländischen Apothekerdiplom konsiliarisch beizuziehen. Gleiches gilt im Fall von Abs. 1 Satz 2.
-1. 4. 11 - 72
+* Das Verwaltungsgericht hat eine Beschwerde gegen die Inkraftsetzung von § 25 a
+des Gesundheitsgesetzes gemäss Medikamenten-Initiative abgewiesen und das
+Inkrafttreten neu auf 1. Mai 2012 festgelegt (VB.2011.00722 vom 17. Januar
+2012). Das Bundesgericht hat die dagegen erhobene Beschwerde mit Urteil
+2C_158/2012 vom 20. April 2012 abgewiesen.
+1. 7. 12 - 77
 
 7
 
 812.1
 
 Heilmittelverordnung (HMV)
+
+4 Wird die Apotheke in einem Spital oder Heim durch eine Ärztin
+oder einen Arzt, in einem Tierspital durch eine Tierärztin oder einen
+Tierarzt geführt, ist periodisch eine Person mit eidgenössischem oder
+eidgenössisch anerkanntem ausländischen Apothekerdiplom konsiliarisch beizuziehen. Gleiches gilt im Fall von Abs. 1 Satz 2.
 
 C. Drogerien
 Definition
@@ -355,14 +360,15 @@ a. klinische Versuche mit Heilmitteln an menschlichen Lebewesen
 sowie an deren einzelnen Zellen, Geweben oder Organen,
 b. klinische Versuche der Transplantation menschlicher Organe, Gewebe oder Zellen,
 c. Forschungsprojekte mit embryonalen Stammzellen.
-2 Für die übrigen medizinischen Forschungsuntersuchungen ist das
-Patientinnen- und Patientengesetz vom 5. April 20043 massgebend.
 
 8
 
 Heilmittelverordnung (HMV)
 
 812.1
+
+2 Für die übrigen medizinischen Forschungsuntersuchungen ist das
+Patientinnen- und Patientengesetz vom 5. April 20043 massgebend.
 
 § 36. Die Gesundheitsdirektion kann die Kantonale Ethikkom- b. Beurteilungen
 mission mit der Beurteilung weiterer medizinischer und ethischer Fragen im Bereiche des gesamten Gesundheitswesens beauftragen.
@@ -385,7 +391,7 @@ Heilmitteln oder bezüglich Räumlichkeiten und Einrichtungen verletzt.
 3 Versuch, Anstiftung und Gehilfenschaft sind strafbar.
 4 In besonders leichten Fällen kann auf Bestrafung verzichtet werden.
 
-1. 4. 11 - 72
+1. 7. 12 - 77
 
 9
 
@@ -458,14 +464,6 @@ k. Fr. 100 bis 300 für Bescheinigungen.
 3 Die Festsetzung der Gebühren gemäss Abs. 2 lit. a, b, c, d, e, g, h,
 i und k richtet sich innerhalb der jeweiligen Ansätze nach dem Zeitaufwand sowie der Bedeutung der Sache. Die Festsetzung des Stundenansatzes gemäss Abs. 2 lit. j richtet sich nach der Bedeutung der Sache.
 
-1. 4. 11 - 72
-
-11
-
-812.1
-
-Heilmittelverordnung (HMV)
-
 B. Inkrafttreten
 § 44. Diese Verordnung tritt am 1. Juli 2008 in Kraft.
 
@@ -475,8 +473,20 @@ OS 63, 228; Begründung siehe ABl 2008, 821.
 LS 810.1.
 3 LS 813.13.
 4 SR 220.
-5 SR 811.11.
-6 SR 812.121.
+2
+
+1. 7. 12 - 77
+
+11
+
+812.1
+
+5
+
+Heilmittelverordnung (HMV)
+
+SR 811.11.
+SR 812.121.
 7 SR 812.121.1.
 8 SR 812.21.
 9 SR 812.211.
@@ -491,6 +501,8 @@ LS 810.1.
 In Kraft seit 1. März 2011.
 18 Aufgehoben durch RRB vom 24. November 2010 (OS 66, 120; ABl 2010,
 2910). In Kraft seit 1. März 2011.
-2
+19 Aufgehoben durch RRB vom 5. Oktober 2011 (OS 66, 883; ABl 2011, 2950).
+In Kraft seit 1. Januar 2012.
+6
 
 12
