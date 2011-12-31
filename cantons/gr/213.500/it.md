@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "213.500"
 title: "Zivilstandsverordnung des Kantons Graubünden"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/49009/it"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/49012/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9247"
 format: "pdf"
 ---
@@ -28,41 +28,36 @@ zione e la ripartizione delle spese amministrative. Gli accordi sono soggetti al
 2 3)
 Vengono definiti circondari dello stato civile:
 1. Albula-Davos con sede a Davos e ufficio a Tiefencastel, comprendente i Circoli di Alvaschein, Belfort, Bergün, Davos e Surses;
-2. Bregaglia con sede a Vicosoprano, comprendente il Circolo della
-Bregaglia;
-3. Cadi con sede a Trun, comprendente il Circolo di Disentis;
-4. Inn/En con sede a Ramosch, comprendente i Circoli di Ramosch,
+2. Cadi con sede a Trun, comprendente il Circolo di Disentis;
+3. Inn/En con sede a Ramosch, comprendente i Circoli di Ramosch,
 Suot Tasna, Sur Tasna e Val Müstair;
-5. Hinterrhein con sede a Cazis, comprendente i Circoli di Avers,
+4. Hinterrhein con sede a Cazis, comprendente i Circoli di Avers,
 Domleschg, Rheinwald, Schams e Thusis;
-6. Ilanz con sede a Ilanz, comprendente i Circoli di Ilanz, Ruis e Safien;
-7. Imboden con sede a Domat/Ems, comprendente i Circoli di Rhäzüns
+5. Ilanz con sede a Ilanz, comprendente i Circoli di Ilanz, Ruis e Safien;
+6. Imboden con sede a Domat/Ems, comprendente i Circoli di Rhäzüns
 e Trins;
-8. Landquart con sede a Landquart, comprendente i Circoli di Fünf
+7. Landquart con sede a Landquart, comprendente i Circoli di Fünf
 Dörfer e Maienfeld;
-9. Lumnezia/Lugnez con sede a Camuns, comprendente il Circolo di
+8. Lumnezia/Lugnez con sede a Camuns, comprendente il Circolo di
 Lumnezia/Lugnez;
-10. Moesano con sede a Sta. Maria i.C., comprendente i Circoli di
+9. Moesano con sede a Sta. Maria i.C., comprendente i Circoli di
 Calanca, Mesocco e Roveredo;
+10. Engadina Alta/Bregaglia con sede a St. Moritz, comprendente i Circoli di Bregaglia e dell'Engadina Alta;
 11. Plessur con sede a Coira, comprendente i Circoli di Coira, Churwalden e Schanfigg;
 
 1) CSC 110.100
 2) CSC 210.100
-3) Testo giusta DG del 23 febbraio 2010; entrato in vigore il 1° aprile 2010
+3) Testo giusta DG del 20 dicembre 2011; entrato in vigore il 1° gennaio 2012
 
-1.1.2011
+1.1.2012
 
 1
 
 213.500
 
 Ordinanza sullo stato civile
-12. Prettigovia con sede a Schiers, comprendente i Circoli di Jenaz,
-Klosters, Küblis, Luzein, Schiers e Seewis;
-13. Samedan con sede a Samedan, comprendente i Comuni di Bever, La
-Punt-Chamues-ch, Madulain, Pontresina, Samedan, S-chanf e Zuoz;
-14. St. Moritz con sede a St. Moritz, comprendente i Comuni di Celerina/Schlarigna, Silvaplana, Sils i.E./Segl e St. Moritz;
-15. Valposchiavo con sede a Poschiavo, comprendente i Circoli di Brusio
+12. Prettigovia con sede a Schiers, comprendente i Circoli di Jenaz, Klosters, Küblis, Luzein, Schiers e Seewis;
+13. Valposchiavo con sede a Poschiavo, comprendente i Circoli di Brusio
 e Poschiavo.
 
 Lingua ufficiale
@@ -76,6 +71,9 @@ professionale
 
 3. Corsi di perfezionamento e di
 istruzione
+
+Locali e orari
+d'apertura
 
 2
 
@@ -108,17 +106,18 @@ demandare questo compito anche a un'altra istituzione.
 La partecipazione è obbligatoria per tutti gli ufficiali dello stato civile.
 1
 
-1.1.2011
+Art. 6
+1
+I comuni e circoli politici che formano un circondario dello stato civile
+mettono a disposizione dell'ufficio dello stato civile perlomeno un locale
+dignitoso per lo svolgimento di matrimoni e per la documentazione di
+
+1.1.2012
 
 Ordinanza sullo stato civile
 
 213.500
 
-Art. 6
-1
-I comuni e circoli politici che formano un circondario dello stato civile Locali e orari
-mettono a disposizione dell'ufficio dello stato civile perlomeno un locale d'apertura
-dignitoso per lo svolgimento di matrimoni e per la documentazione di
 unioni domestiche registrate, nonché locali adeguati per le altre attività
 dello stato civile.
 2
@@ -129,7 +128,7 @@ unioni domestiche registrate.
 Essi fissano un sabato al mese nel quale è possibile celebrare matrimoni e documentare unioni domestiche registrate. I locali designati vanno
 considerati a seconda del bisogno. In caso di controversie decide l'autorità
 di vigilanza.
-Art. 6 a 2)
+Art. 6a 2)
 1
 I comuni politici e i circoli che costituiscono un circondario dello stato Esenzione da
 civile possono prevedere che la tassa per matrimoni e per la documenta- tasse
@@ -150,11 +149,22 @@ matizzato di iscrizioni a registro grossolanamente errate ammonta a di
 registro
 60 franchi.
 
+II.
+
+Attività
+
+Art. 10
+Sono competenti per la documentazione di cambiamenti dello stato civile:
+a) l'ufficio dello stato civile competente per il luogo di attinenza per:
+
+Documentazione
+1. Competenza
+
 1) Introduzione giusta DG del 23 febbraio 2010; entrata in vigore il 1° aprile 2010
 2) Introduzione giusta DG del 21 dicembre 2010; entrata in vigore il 1° gennaio
 
 2011
-1.1.2011
+1.1.2012
 
 3
 
@@ -162,15 +172,8 @@ registro
 
 Ordinanza sullo stato civile
 
-II.
-Documentazione
-1. Competenza
+b)
 
-Attività
-
-Art. 10
-Sono competenti per la documentazione di cambiamenti dello stato civile:
-a) l'ufficio dello stato civile competente per il luogo di attinenza per:
 – decisioni estere,
 – documenti esteri,
 – decisioni amministrative della Confederazione;
@@ -178,7 +181,7 @@ a) l'ufficio dello stato civile competente per il luogo di attinenza per:
 – naturalizzazioni (nel nuovo luogo di attinenza);
 – svincoli dall'attinenza (nel precedente luogo di attinenza);
 – interdizioni e loro annullamento;
-b) l'ufficio dello stato civile competente nel luogo della decisione per:
+l'ufficio dello stato civile competente nel luogo della decisione per:
 – sentenze giudiziarie emanate in Svizzera (nella sede del
 tribunale di prima istanza);
 – cambiamenti di nome in caso di domicilio nel Cantone;
@@ -223,26 +226,27 @@ I documenti originali vengono archiviati dall'ufficio dello stato civile
 competente.
 1
 
+Art. 14
+Pubblicazione di La pubblicazione di fatti di stato civile è ammissibile nei limiti dell'artifatti di stato civile
+colo 57 OSC 4).
+
 1) Testo giusta DG del 23 febbraio 2010; entrato in vigore il 1° aprile 2010
 2) RS 211.112.2
 3) Testo giusta DG del 21 dicembre 2010; entrato in vigore il 1° gennaio 2011
+4) RS 211.112.2
 
 4
 
-1.1.2011
+1.1.2012
 
 Ordinanza sullo stato civile
 
 213.500
 
-Art. 14
-La pubblicazione di fatti di stato civile è ammissibile nei limiti dell'arti- Pubblicazione di
-fatti di stato civile
-colo 57 OSC 1).
 Art. 15
 La procedura di ricorso si conforma alle disposizioni della legge sulla giu- Procedura di
 ricorso
-stizia amministrativa 2) relative al ricorso amministrativo.
+stizia amministrativa 1) relative al ricorso amministrativo.
 
 III.
 
@@ -251,7 +255,7 @@ Disposizioni finali
 Art. 16
 L'ordinanza sulla delegazione di competenze del Governo ai dipartimenti Modifica del
 diritto previgente
-del 22 dicembre 1969 3) viene modificata come segue:
+del 22 dicembre 1969 2) viene modificata come segue:
 
 Titolo
 Ordinanza sulla delega di competenze del Governo ai
@@ -267,14 +271,13 @@ La presente ordinanza entra in vigore il 1° aprile 2007.
 abrogazione del
 2
 A questa data viene abrogata l'ordinanza sullo stato civile (OSCC) del diritto previgente
-4)
-1° febbraio 2005 .
+3).
+1° febbraio 2005
 
-1) RS 211.112.2
-2) CSC 370.100
-3) CSC 170.340
-4) AGS 2005, FUC 354
+1) CSC 370.100
+2) CSC 170.340
+3) AGS 2005, FUC 354
 
-1.1.2011
+1.1.2012
 
 5
