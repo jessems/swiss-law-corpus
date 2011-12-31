@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "631.131"
-title: "Verordnung über den Bezug der Steuerforderungen für das Jahr 2011"
+title: "Verordnung über den Bezug der Steuerforderungen für das Jahr 2012"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/27271/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/27272/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5892"
 format: "pdf"
 ---
 
 631.131
 Verordnung
-vom 3. Dezember 2010
+vom 17. November 2011
 
-über den Bezug der Steuerforderungen für das Jahr 2011
+über den Bezug der Steuerforderungen für das Jahr 2012
 
 Die Finanzdirektion
 gestützt auf die Artikel 201 ff. des Gesetzes vom 6. Juni 2000 über die
@@ -33,25 +33,23 @@ Quellensteuer sowie für die Bussen. Zudem erlässt sie die Bedingungen,
 unter denen auf die Berechnung eines Zinses aus Billigkeitsgründen oder
 zur Vermeidung unnötiger Umtriebe verzichtet wird.
 Demzufolge sind diese Zinssätze und Bedingungen für das Kalenderjahr
-2011 festzusetzen.
+2012 festzusetzen.
 
 verordnet:
 Art. 1
+
 Verzugszins
-Der Zinssatz des Verzugszinses beträgt 3,5 %.
+
+Der Zinssatz des Verzugszinses beträgt 3,0 %.
 Art. 2
-
 Vergütungszins auf den Akontozahlungen
-
-1
-
-Der Zinssatz des Vergütungszinses, der für die im Voraus bezahlten
-Akontozahlungen gutgeschrieben wird, beträgt 1,0 %.
+1 Der Zinssatz des Vergütungszinses, der für die im Voraus bezahlten
+Akontozahlungen gutgeschrieben wird, beträgt 0,5 %.
 2 Für die Akontozahlungen werden die Zinssätze ab den Daten der mittleren
 Verfalltage angewandt.
 1
 
-Bezug der Steuerforderungen für das Jahr 2011 – V
+Bezug der Steuerforderungen für das Jahr 2012 – V
 
 631.131
 
@@ -67,12 +65,12 @@ Art. 3
 Vergütungszins für zu viel bezahlte Beträge
 
 Der Zinssatz des Vergütungszinses, der für zu viel bezahlte Beträge
-gutgeschrieben wird, beträgt 3,5 %.
+gutgeschrieben wird, beträgt 3,0 %.
 Art. 4
 
 Ausgleichszins
 
-Der Zinssatz des Ausgleichszinses beträgt 2,0 %.
+Der Zinssatz des Ausgleichszinses beträgt 1,5 %.
 Art. 5
 
 Zeitliche Begrenzung
@@ -87,14 +85,12 @@ für die Entrichtung festgesetzten Datum erfolgt.
 3 Der voraussichtliche Vergütungszins, der der steuerpflichtigen Person bei
 Bezahlung des Gesamtbetrages der Akontozahlungen in einer einzigen
 Überweisung angeboten wird, wird auf den mittleren Verfalltag der
-Fakturierung der Akontozahlungen verbucht, wenn die Überweisung sieben
-Tage vor oder nach der Zahlungsfrist der ersten Akontozahlung erfolgt.
+Fakturierung der Akontozahlungen verbucht, wenn die Überweisung
+höchstens sieben Tage vor oder nach der Zahlungsfrist der ersten
+Akontozahlung erfolgt.
 Art. 6
-
 Betragsmässige Begrenzung
-
 1 Die Zinsen auf den nicht periodischen Steuern werden nicht verbucht,
-
 wenn die Verzugs- und Vergütungszinsen insgesamt nicht mehr als 10
 Franken betragen.
 2 Die Vergütungszinsen auf den Akontozahlungen der Steuern des
@@ -106,10 +102,9 @@ Fakturierung der Akontozahlungen verbucht.
 3 Mit Ausnahme der Vergütungszinsen, die in Anwendung von Absatz 2
 verbucht wurden, werden alle Zinsen auf den Steuern des Steuerjahres
 zusammengezogen. Übersteigt der kumulierte Betrag den Wert von 10
-
 2
 
-Bezug der Steuerforderungen für das Jahr 2011 – V
+Bezug der Steuerforderungen für das Jahr 2012 – V
 
 631.131
 
@@ -123,6 +118,6 @@ Art. 7
 
 Schlussbestimmung
 
-Diese Verordnung gilt für das Kalenderjahr 2011.
+Diese Verordnung gilt für das Kalenderjahr 2012.
 
 3
