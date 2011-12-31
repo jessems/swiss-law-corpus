@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/685"
 title: "Verordnung vom 26. November 2003 über die Organisation der Armee (VOA)"
 short: "VOA"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20110101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 513.11
 
 (VOA)
-vom 26. November 2003 (Stand am 1. Januar 2011)
+vom 26. November 2003 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 60 Absatz 3 und 150 Absatz 1 des Militärgesetzes vom
@@ -57,12 +57,11 @@ den Sollbestand der einzelnen Truppenkörper und Formationen.
 
 3 Die Bereitschaftsreserve der Truppenkörper und Formationen beträgt insgesamt
 
-höchstens 15 Prozent des Sollbestandes der Armee. Das VBS legt die Bereitschaftsreserve der einzelnen Truppenkörper und Formationen fest.
+höchstens 5 Prozent des Sollbestandes der Armee. Das VBS legt die Bereitschaftsreserve der einzelnen Truppenkörper und Formationen fest.5
 4 Funktionen dürfen nur geschaffen und erhalten werden, wenn für sie ein klares
 
 Einsatzkonzept besteht, die notwendigen personellen und materiellen Mittel zur
 Verfügung stehen und die Ausbildung sichergestellt ist.
-
 AS 2003 4731
 1
 SR 510.10
@@ -73,6 +72,9 @@ Fassung gemäss Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
 SR 513.1
 4
 Fassung gemäss Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 6101).
+5
+Fassung gemäss Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2012
 (AS 2010 6101).
 
 1
@@ -92,7 +94,7 @@ a.
 
 Verwaltungsspezialisten: Militärdienstpflichtige, die aufgrund ihrer besonderen Kenntnisse regelmässig als Spezialisten in der Verwaltung des Departementsbereiches Verteidigung des VBS eingesetzt werden;
 
-b.5 Zugewiesene nach Artikel 6 MG;
+b.6 Zugewiesene nach Artikel 6 MG;
 c.
 
 Auslandurlauber: Militärdienstpflichtige, die sich im bewilligten Auslandurlaub befinden;
@@ -104,7 +106,7 @@ Dispensierte: Militärdienstpflichtige, die vom Assistenz- oder vom Aktivdienst 
 e.
 
 Temporäre: Militärdienstpflichtige, deren persönliche Verhältnisse gemäss
-Artikel 66 der Verordnung vom 19. November 20036 über die Militärdienstpflicht nicht geordnet sind und die deshalb vorübergehend nicht in einer
+Artikel 66 der Verordnung vom 19. November 20037 über die Militärdienstpflicht nicht geordnet sind und die deshalb vorübergehend nicht in einer
 Funktion bei der Truppe verwendet werden können;
 
 f.
@@ -130,27 +132,24 @@ Struktur der Armee
 Formationen im Einzelnen, wird im Anhang festgelegt.
 2 Zur Struktur gehören insbesondere:
 
-5
-6
-
-2
-
 a.
 
 die Anzahl der Truppenkörper und Formationen;
 
-b.
-
-die Bezeichnung, die Verbandsnummer, die Unterstellung, und die Signatur
-jedes Strukturelements;
-
+b.8 die Bezeichnung, die Verbandsnummer und die Unterstellung jedes Strukturelements;
 c.
+6
+7
+8
+
+2
 
 die gesamthafte oder teilweise Zuordnung der Strukturelemente zur aktiven
 Armee oder zur Reserve.
-
 Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5047).
 SR 512.21
+Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6195).
 
 513.11
 
@@ -159,11 +158,11 @@ Verordnung
 3 Die Brigaden, Territorialregionen, Lehrverbände und Militärische Sicherheit gelten
 
 als Grosse Verbände; Militärpolizeiregionen als Truppenkörper und Detachemente
-als Truppeneinheiten.7
+als Truppeneinheiten.9
 4 Das VBS regelt die besonderen Unterstellungen von Truppenkörpern und Formati-
 
 onen in den Bereichen Ausbildung und personelle Angelegenheiten.
-Art. 58
+Art. 510
 Art. 6
 
 Gradbezeichnung nach der Entlassung aus der Militärdienstpflicht
@@ -177,12 +176,12 @@ führen.
 a.
 
 Angehörige der Armee die gestützt auf das MG oder das Militärstrafgesetz
-vom 13. Juni 19279 von der Militärdienstleistung oder der Armee ausgeschlossen wurden;
+vom 13. Juni 192711 von der Militärdienstleistung oder der Armee ausgeschlossen wurden;
 
 b.
 
 Militärisches Personal, dessen Arbeitsverhältnis beim VBS gestützt auf Artikel 12 Absätze 6 Buchstaben a–d oder 7 des Bundespersonalgesetzes vom
-24. März 200010 aufgelöst wurde.
+24. März 200012 aufgelöst wurde.
 
 Art. 7
 
@@ -197,11 +196,11 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Verordnung vom 16. November 199411 über die Organisation der Armee;
+die Verordnung vom 16. November 199413 über die Organisation der Armee;
 
 b.
 
-die Verordnung vom 22. Juni 199412 über den Armeestab.
+die Verordnung vom 22. Juni 199414 über den Armeestab.
 
 Art. 9
 
@@ -209,12 +208,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-7
-8
 9
 10
 11
 12
+13
+14
 
 Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6499).
@@ -231,12 +230,12 @@ SR 172.220.1
 
 Organisation der Armee
 
-Anhang13
+Anhang15
 (Art. 4 Abs. 1)
 
-13
+15
 
 4
 
 Dieser Anhang und seine Änd. werden in der AS nicht veröffentlicht (siehe AS 2004
-5047, 2005 5253, 2007 79 5253, 2008 6449, 2009 6499, 2010 6101).
+5047, 2005 5253, 2007 79 5253, 2008 6449, 2009 6499, 2010 6101, 2011 6195).
