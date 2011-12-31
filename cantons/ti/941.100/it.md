@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "941.100"
 title: "Legge sul turismo"
 lang: "it"
-version: "2011-04-01"
-source: "https://www.lexfind.ch/tolv/111124/it"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/111127/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20697"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ associazioni privati e pubblici.
 Stato
 Art. 3
 Il Consiglio di Stato ha i seguenti compiti:
-a) approva e sostiene la politica turistica cantonale, deﬁnita dall'ETT in collaborazione con gli
+a) approva e sostiene la politica turistica cantonale, definita dall'ETT in collaborazione con gli
 ETL e gli operatori turistici, e ne segue regolarmente lo sviluppo;
 b)
 coordina la politica turistica con le altre politiche settoriali e le attività degli altri enti di
@@ -181,7 +181,7 @@ Art. 11[5]
 L'ETT è finanziato:
 a) con il contributo ricorrente dello Stato;
 b) con la tassa di promozione;[6]
-c) ...[7]
+c) ... [7]
 d) con la quota parte della tassa cantonale prelevata secondo gli art. 43 della Legge federale
 sul gioco d'azzardo e sulle case da gioco del 18 dicembre 1998 e art. 12 della Legge di
 applicazione della Legge federale sul commercio ambulante e della Legge federale sul
@@ -195,7 +195,7 @@ ETL
 Art. 12
 Gli ETL sono finanziati:
 a) con la tassa di soggiorno;
-b) ...[9]
+b) ... [9]
 c) con i contributi comunali per il turismo;
 d) con le quote dei soci e gli eventuali contributi volontari;
 e)
@@ -268,8 +268,7 @@ servizio comandato;
 g) i lavoratori stagionali nella località dove pernottano esclusivamente per ragioni di lavoro;
 h) il personale addetto ai lavori pubblici o privati quando pernotta in dormitori di cantiere.
 2L'ETT, sentito il preavviso degli ETL interessati, può inoltre accordare l'esenzione in casi
-particolari,
-quando risulta evidente che il motivo del soggiorno dell'ospite non è
+particolari, quando risulta evidente che il motivo del soggiorno dell'ospite non è
 preminentemente turistico.
 f. importo annuale fisso e obbligatorio
 per appartamenti e case di vacanza
@@ -415,9 +414,9 @@ ad altro uso o è alienato con lucro, il Consiglio di Stato può decretare la re
 parziale del sussidio.
 2L'obbligo di restituzione si estingue dopo un periodo di 30 anni dalla data dell'assegnazione
 del sussidio.
-3A garanzia dell'obbligo di restituzione compete allo Stato un diritto di ipoteca legale ai sensi
-dell'art. 836 del Codice civile svizzero. Esso è di rango prevalente agli altri pegni immobiliari e,
-per la sua validità, non necessita di iscrizione a registro fondiario.
+3A garanzia dell'obbligo di restituzione compete allo Stato un diritto di ipoteca legale, di rango
+prevalente agli altri pegni immobiliari e che richiede per la sua validità l'iscrizione nel registro
+fondiario. [19]
 Art. 35
 Per il resto sono applicabili le disposizioni di cui al Capitolo III della Legge sui
 sussidi cantonali del 22 giugno 1994.
@@ -431,9 +430,8 @@ TITOLO V
 Capitolo primo
 Disposizioni penali, esecutive e rimedi di diritto
 Contravvenzioni
-Art. 37[19]
-Le contravvenzioni alle disposizioni della presente legge sono punibili con una
-multa ﬁno a fr. 10'000.--, giusta la legge del 20 aprile 2010 di procedura per le
+Art. 37[20] Le contravvenzioni alle disposizioni della presente legge sono punibili con una
+m u l t a ﬁno a fr. 10'000.--, giusta la legge del 20 aprile 2010 di procedura per le
 contravvenzioni.
 Esecuzione forzata
 Art. 38
@@ -457,7 +455,7 @@ Entrata in vigore
 1Trascorsi i termini per l'esercizio del diritto di referendum, la presente legge è
 Art. 41
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa la data di entrata in vigore.[20]
+2Il Consiglio di Stato ne fissa la data di entrata in vigore.[21]
 Pubblicata nel BU 1999, 323.
 
 [1] Lett. modificata dalla L 26.1.2010; in vigore dal 23.3.2010 - BU 2010, 118.
@@ -467,18 +465,20 @@ Pubblicata nel BU 1999, 323.
 [5] Art. modificato dalla L 19.9.2000; in vigore dal 1.4.2000 - BU 2000, 335.
 [6] Lett. modificata dalla L 20.10.2010; in vigore dal 1.1.2011 - BU 2010, 520.
 [7] Lett. abrogata dalla L 20.10.2010; in vigore dal 1.1.2011 - BU 2010, 520.
-[8] Lett. modiﬁcata dalla L 18.12.2003; in vigore dal 1.1.2004 - BU 2004, 66; precedente modiﬁca:
+[8] Lett. modiﬁcata dalla L 18.12.2003; in vigore dal 1.1.2004 - BU 2004, 66; precedente modifica:
 BU 2003, 140.
 [9] Lett. abrogata dalla L 20.10.2010; in vigore dal 1.1.2011 - BU 2010, 520.
 [10] Art. modificato dalla L 20.10.2010; in vigore dal 1.1.2011 - BU 2010, 520.
 [11] Cpv. modificato dalla L 20.10.2010; in vigore dal 1.1.2011 - BU 2010, 520.
 [12] Cpv. modificato dalla L 19.9.2000; in vigore dal 1.4.2000 - BU 2000, 335.
-[13] Cpv. modiﬁcato dalla L 1.6.2010; in vigore dal 1.4.2011 - BU 2011, 142; precedente modiﬁca:
+[13] Cpv. modiﬁcato dalla L 1.6.2010; in vigore dal 1.4.2011 - BU 2011, 142; precedente modifica:
 BU 2004, 66.
 [14] Cpv. abrogato dalla L 19.9.2000; in vigore dal 1.4.2000 - BU 2000, 335.
 [15] Cpv. introdotto dalla L 17.12.2008; in vigore dal 1.4.2009 - BU 2009, 172.
 [16] Cpv. introdotto dalla L 17.12.2008; in vigore dal 1.4.2009 - BU 2009, 172.
 [17] Art. modificato dalla L 26.1.2010; in vigore dal 23.3.2010 - BU 2010, 118.
 [18] Cpv. modificato dalla L 26.1.2010; in vigore dal 23.3.2010 - BU 2010, 118.
-[19] Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 260.
-[20] Entrata in vigore: 1° gennaio 2000 - BU 1999, 330.
+[19] Cpv. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 474.
+[20] Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 260.
+
+[21] Entrata in vigore: 1° gennaio 2000 - BU 1999, 330.
