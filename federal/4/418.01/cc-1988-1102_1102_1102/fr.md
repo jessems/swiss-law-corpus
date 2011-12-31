@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1102_1102_1102"
 title: "Ordonnance du 29 juin 1988 concernant l'encouragement de l'instruction de jeunes Suisses et Suissesses de l'étranger (Ordonnance sur l'instruction des Suisses de l'étranger, OISE)"
 short: "OISE"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1102_1102_1102/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1102_1102_1102-20080701-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1102_1102_1102/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1102_1102_1102-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de jeunes Suisses et Suissesses de l’étranger
 418.01
 
 (Ordonnance sur l’instruction des Suisses de l’étranger, OISE)
-du 29 juin 1988 (Etat le 1er juillet 2008)
+du 29 juin 1988 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 14 de la loi du 9 octobre 1987 sur l’instruction des Suisses de l’étranger1
@@ -41,19 +41,6 @@ corps enseignant qui ne remplissent pas cette condition.2
 élèves suisses les enfants qui n’ont pas la nationalité suisse mais dont la mère est ou
 a été citoyenne suisse.
 
-Section 2
-
-Procédure de reconnaissance
-
-Art. 2
-
-Demandes de reconnaissance
-
-1 Les écoles suisses à l’étranger (écoles) qui désirent être reconnues par la Confédé-
-
-ration ou qui sollicitent la reconnaissance de l’enseignement secondaire du deuxième
-degré doivent en faire la demande au département fédéral de l’intérieur (départe-
-
 RO 1988 1102
 1
 RS 418.0
@@ -68,7 +55,18 @@ nouvelles compétences de décision dans l’administration fédérale, en vigue
 
 Ecoles suisses à l’étranger
 
-ment) par l’entremise de la représentation suisse compétente.3 Celle-ci donne un
+Section 2
+
+Procédure de reconnaissance
+
+Art. 2
+
+Demandes de reconnaissance
+
+1 Les écoles suisses à l’étranger (écoles) qui désirent être reconnues par la Confédé-
+
+ration ou qui sollicitent la reconnaissance de l’enseignement secondaire du deuxième
+degré doivent en faire la demande au département fédéral de l’intérieur (département) par l’entremise de la représentation suisse compétente.3 Celle-ci donne un
 préavis sur la demande.
 2 La demande doit contenir toutes les indications permettant de déterminer si l’école
 
@@ -118,13 +116,6 @@ Retrait de la reconnaissance
 1 Le Conseil fédéral décide du retrait de la reconnaissance au sens de l’art. 9 de la
 
 loi, en se fondant sur la proposition du département.
-2 Avant de présenter sa proposition, le département entend l’école concernée et con-
-
-sulte la représentation suisse à l’étranger.
-3 Le retrait de la reconnaissance peut entrer en vigueur immédiatement ou à l’expira-
-
-tion d’un certain délai.
-
 3
 
 4
@@ -138,9 +129,16 @@ Nouvelle teneur selon le ch. I 23 de l’O du 26 juin 1996 sur l’attribution d
 compétences de décision dans l’administration fédérale, en vigueur depuis le 1er août 1996
 (RO 1996 2243).
 
-Encouragement de l’instruction – O
+Encouragement de l’instruction. O
 
 418.01
+
+2 Avant de présenter sa proposition, le département entend l’école concernée et con-
+
+sulte la représentation suisse à l’étranger.
+3 Le retrait de la reconnaissance peut entrer en vigueur immédiatement ou à l’expira-
+
+tion d’un certain délai.
 
 Section 3
 
@@ -185,7 +183,22 @@ un degré de couverture qui satisfasse aux exigences de la loi suisse y relative
 2 Les écoles imposent aux enseignants suisses l’obligation de s’assurer contractuelle-
 
 ment contre la maladie.
+
+5
+6
+7
+
+Nouvelle teneur selon le ch. II 7 de l’O du 21 mai 2008 (Changement de régime de
+prévoyance de PUBLICA), en vigueur depuis le 1er juillet 2008 (RO 2008 2181).
+RS 831.40
+RS 172.222.1
+
+3
+
+418.01
 Art. 9
+
+Ecoles suisses à l’étranger
 
 Assurances sociales du pays de résidence
 
@@ -193,23 +206,6 @@ Les enseignants suisses qui sont affiliés non pas à des assurances sociales su
 mais à celles du pays de résidence doivent bénéficier d’une couverture comparable à
 celle qui est prévue aux art. 6 à 8. Les écoles doivent, en leur qualité d’employeur,
 verser des prestations au moins comparables.
-
-5
-
-6
-7
-
-Nouvelle teneur selon le ch. II 7 de l’O du 21 mai 2008 modifiant le droit fédéral à la suite
-du changement de régime de prévoyance de PUBLICA, en vigueur depuis le
-1er juillet 2008 (RO 2008 2181).
-RS 831.40
-RS 172.222.1
-
-3
-
-418.01
-
-Ecoles suisses à l’étranger
 
 Section 4
 
@@ -253,7 +249,6 @@ fice un budget ainsi que le rapport, les comptes et le bilan de l’année scola
 3 L’office fixe le montant de l’aide financière en se fondant sur le budget qui lui a été
 
 remis, et le verse en deux tranches au cours de l’année scolaire.
-
 8
 
 4
@@ -262,7 +257,7 @@ Nouvelle teneur selon le ch. I 23 de l’O du 26 juin 1996 sur l’attribution d
 compétences de décision dans l’administration fédérale, en vigueur depuis le 1er août 1996
 (RO 1996 2243).
 
-Encouragement de l’instruction – O
+Encouragement de l’instruction. O
 
 Section 5
 
@@ -390,11 +385,13 @@ k.
 
 les organisations économiques suisses, par un délégué.
 
-2 Le département nomme le président ou la présidente.
+2 ...9
 3 L’office assure le secrétariat.
 4 La commission est à la disposition du département pour remplir, en particulier, les
 
 tâches suivantes:
+
+9
 
 6
 
@@ -419,7 +416,10 @@ d.
 donner son avis sur les demandes de financement de l’instruction dispensée
 dans un cadre autre que les écoles suisses à l’étranger.
 
-Encouragement de l’instruction – O
+Abrogé par le ch. I 2.2 de l’O du 9 nov. 2011 (Réexamen des commissions
+extraparlementaires), avec effet au 1er janv. 2012 (RO 2011 5227).
+
+Encouragement de l’instruction. O
 
 Section 7
 
@@ -428,16 +428,16 @@ Section 7
 Dispositions finales
 
 Art. 19
-1 L’ordonnance du 2 septembre 19819 concernant l’aide aux écoles suisses à l’étranger est abrogée.
-2 et 3 …10
+1 L’ordonnance du 2 septembre 198110 concernant l’aide aux écoles suisses à l’étranger est abrogée.
+2 et 3 ...11
 4 La présente ordonnance entre en vigueur le 1er juillet 1988.
 
-9
 10
+11
 
 [RO 1981 1606, 1987 438]
-Abrogés par le ch. IV 10 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+Abrogés par le ch. IV 10 de l’O du 22 août 2007 (Mise à jour formelle du droit fédéral),
+avec effet au 1er janv. 2008 (RO 2007 4477).
 
 7
 
