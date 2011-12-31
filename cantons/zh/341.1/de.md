@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "341.1"
 title: "Kantonale Opferhilfeverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/124722/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/124729/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22385"
 format: "pdf"
 ---
@@ -29,11 +29,10 @@ B. Die Anerkennung von Beratungsstellen
 § 3. 1 Die Justizdirektion stellt Antrag auf Anerkennung von Bera- Voraussetzungen
 tungsstellen, wenn sie
 a. einem Bedürfnis entsprechen,
-b. auf Grund ihrer Organisation, ihrer Öffnungszeiten und ihrer geografischen Lage Gewähr bieten, dass die Opfer rasch und einfach
+b. aufgrund ihrer Organisation, ihrer Öffnungszeiten und ihrer geografischen Lage Gewähr bieten, dass die Opfer rasch und einfach
 geeignete Hilfe erhalten,
-c. über eine angemessene Zahl von Mitarbeiterinnen und Mitarbeitern
-mit fachlicher Ausbildung im sozialen oder therapeutischen Bereich
-oder mit mehrjähriger gleichwertiger Berufserfahrung verfügen;
+c. über eine angemessene Zahl von Mitarbeiterinnen und Mitarbeitern mit fachlicher Ausbildung im sozialen oder therapeutischen
+Bereich oder mit mehrjähriger gleichwertiger Berufserfahrung verfügen,
 d. durch eine regelmässige Supervision die sachgerechte Beratung
 sicherstellen,
 e. Beziehungen zu weiteren Fachpersonen beider Geschlechter aufweisen, um den Opfern geeignete Hilfe zu vermitteln.
@@ -42,7 +41,7 @@ werden.
 § 4. 1 Die Anerkennung wird auf längstens vier Jahre befristet.
 2 Sie kann um jeweils vier Jahre verlängert werden.
 
-1. 1. 10 - 67
+1. 4. 12 - 76
 
 Dauer
 
@@ -57,9 +56,8 @@ Verfahren
 § 5. 1 Das Gesuch um Anerkennung ist bei der Justizdirektion
 schriftlich einzureichen.
 2 Dem Gesuch sind die Bilanz und die Erfolgsrechnung des Vorjahres, der genehmigte aktuelle Voranschlag sowie ein Bericht über die
-bisherige Tätigkeit der Beratungsstelle und ein Institutionskonzept, das
-insbesondere die Erfüllung der Voraussetzungen gemäss § 3 nachweist,
-beizulegen.
+bisherige Tätigkeit der Beratungsstelle und ein Institutionskonzept,
+das insbesondere die Erfüllung der Voraussetzungen gemäss § 3 nachweist, beizulegen.
 3 Bei neuen Beratungsstellen genügen Projektvorlage, Institutionskonzept und Voranschlag.
 
 Verzicht
@@ -71,8 +69,7 @@ Widerruf
 
 § 7. 1 Die Anerkennung kann widerrufen werden, wenn die Voraussetzungen gemäss § 3 nicht mehr erfüllt sind und der Mangel nicht
 innert angemessener Frist behoben wird oder wenn schwere Pflichtverletzungen seitens der Beratungsstelle vorliegen.
-2 Eine schwere Pflichtverletzung liegt namentlich vor, wenn die
-Kostenanteile für betriebsfremde Zwecke verwendet werden oder wenn
+2 Eine schwere Pflichtverletzung liegt namentlich vor, wenn die Kostenanteile für betriebsfremde Zwecke verwendet werden oder wenn
 die Beratungsstelle die Interessen des Staates oder der Opfer gefährdet.
 
 C. Aufgaben der Beratungsstellen
@@ -81,7 +78,9 @@ a. Allgemein
 
 § 8. 1 Die Beratungsstellen nehmen die Aufgaben gemäss Art. 3
 Opferhilfegesetz3 wahr.
-2 Die Beratungsstellen können ihre Hilfe auf bestimmte Opfergruppen, wie Kinder, Jugendliche, Sexual- oder Strassenverkehrsopfer, beschränken, wenn es in den Statuten oder im Reglement vorgesehen ist.
+2 Die Beratungsstellen können ihre Hilfe auf bestimmte Opfergruppen, wie Kinder, Jugendliche, Sexual- oder Strassenverkehrsopfer,
+beschränken, wenn es in den Statuten oder im Reglement vorgesehen
+ist.
 
 b. Finanziell
 
@@ -100,7 +99,7 @@ Kantonale Opferhilfeverordnung
 
 341.1
 
-§ 10 a.4 Die kantonale Opferhilfestelle kann für die Beitragsjahre Leistungs2010 und 2011 von den nachfolgenden Bestimmungen dieser Verord- bezogene
+§ 10 a.4 Die kantonale Opferhilfestelle kann für die Beitragsjahre Leistungs2012 und 2013 von den nachfolgenden Bestimmungen dieser Verord- bezogene
 nung abweichen und pauschalierte, leistungsbezogene Kostenanteile Kostenanteile
 ausrichten.
 § 11. 1 Das Gesuch um Kostenanteile ist bis zum 30. April des Verfahren
@@ -109,12 +108,13 @@ einzureichen. Gesuche um Ausrichtung eines Kostenvorschusses können jederzeit s
 2 Die Gesuche um Ausrichtung von Kostenanteilen oder Vorschüssen sind zu begründen.
 3 Bestehen zwischen Jahresrechnung und Voranschlag wesentliche
 Abweichungen, sind diese besonders zu begründen.
-§ 12. 1 Kostenanteile an Beratungsstellen werden nur insoweit Vorausausgerichtet, als die beitragsberechtigten Aufwendungen vorgängig setzungen
-durch die kantonale Opferhilfestelle auf Grund von Voranschlag und
-Stellenplänen geprüft und genehmigt wurden. Die begründeten Voranschläge sind bis Ende Oktober eines jeden Jahres der kantonalen
-Opferhilfestelle vorzulegen.
-2 Der Kostenanteil wird nach den Aufwendungen der Beratungsstelle im Rahmen der Opferhilfe ausgerichtet, soweit ihre Tätigkeit einer
-wirksamen, wirtschaftlichen und sparsamen Aufgabenerfüllung entspricht und die Ansätze des Staates für gleichartige Ausgaben nicht
+§ 12. 1 Kostenanteile an Beratungsstellen werden nur insoweit aus- Voraussetzungen
+gerichtet, als die beitragsberechtigten Aufwendungen vorgängig durch
+die kantonale Opferhilfestelle aufgrund von Voranschlag und Stellenplänen geprüft und genehmigt wurden. Die begründeten Voranschläge
+sind bis Ende Oktober eines jeden Jahres der kantonalen Opferhilfestelle vorzulegen.
+2 Der Kostenanteil wird nach den Aufwendungen der Beratungsstelle im Rahmen der Opferhilfe ausgerichtet, soweit ihre Tätigkeit
+einer wirksamen, wirtschaftlichen und sparsamen Aufgabenerfüllung
+entspricht und die Ansätze des Staates für gleichartige Ausgaben nicht
 überschreitet.
 3 Nicht im Voranschlag enthaltene Aufwendungen bedürfen vorher
 einer Genehmigung der kantonalen Opferhilfestelle.
@@ -129,7 +129,7 @@ nehmen, dass die Beratungsstelle in angemessenem Umfang aus Zuwendungen Dritter 
 § 14.
 tung.
 
-1. 1. 10 - 67
+1. 4. 12 - 76
 
 1
 
@@ -141,12 +141,11 @@ Die Beratungsstelle führt eine ordnungsgemässe Buchhal- Kontrolle
 
 Kantonale Opferhilfeverordnung
 
-2 Die Beratungsstelle erstattet der kantonalen Opferhilfestelle jährlich Bericht über ihre Tätigkeit und die Verwendung der Kostenanteile. Diese ist befugt, zur Überprüfung der Voraussetzungen und
-zur Berechnung der Beiträge die beitragsberechtigten Einrichtungen
-jederzeit zu kontrollieren.
+2 Die Beratungsstelle erstattet der kantonalen Opferhilfestelle jährlich Bericht über ihre Tätigkeit und die Verwendung der Kostenanteile.
+Diese ist befugt, zur Überprüfung der Voraussetzungen und zur Berechnung der Beiträge die beitragsberechtigten Einrichtungen jederzeit zu
+kontrollieren.
 3 Zu diesem Zweck gewährt die Beratungsstelle der Justizdirektion
-jederzeit Einblick in die Bücher und Belege und erteilt die für die
-Prüfung der zweckkonformen Verwendung der Beiträge erforderlichen
+jederzeit Einblick in die Bücher und Belege und erteilt die für die Prüfung der zweckkonformen Verwendung der Beiträge erforderlichen
 Auskünfte.
 
 Rückerstattung
@@ -154,8 +153,8 @@ des Kostenvorschusses
 
 § 15. 1 Der Kostenvorschuss ist zurückzuerstatten, wenn die Voraussetzungen für dessen Ausrichtung nicht vorhanden waren oder er
 für sachfremde Zwecke verwendet worden ist.
-2 Sind die ungedeckten Aufwendungen geringer als der ausbezahlte Vorschuss, so ist der Restbetrag zurückzuerstatten oder auf den
-Kostenanteil des folgenden Jahres anzurechnen.
+2 Sind die ungedeckten Aufwendungen geringer als der ausbezahlte
+Vorschuss, so ist der Restbetrag zurückzuerstatten oder auf den Kostenanteil des folgenden Jahres anzurechnen.
 
 Kürzung oder
 Verweigerung
@@ -182,9 +181,9 @@ Inkrafttreten
 
 OS 53, 353.
 LS 341.
-3 SR 312.5.
-4 Fassung gemäss RRB vom 2. Dezember 2009 (OS 64, 723; ABl 2009, 2400). In
-Kraft seit 1. Januar 2010.
+3 SR 312.5; heute Art. 9 ff. des Opferhilfegesetzes vom 23. März 2007.
+4 Fassung gemäss RRB vom 13. Dezember 2011 (OS 67, 37; ABl 2011, 3819). In
+Kraft seit 1. Januar 2012.
 2
 
 4
