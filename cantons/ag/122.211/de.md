@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "122.211"
 title: "Verordnung zum Gesetz über die Einwohner- und Objektregister sowie das Meldewesen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/5256/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/5257/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1411"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zum Gesetz über die Einwohner- und Objektregister sowie
 das Meldewesen (Register- und Meldeverordnung, RMV)
-Vom 11. März 2009 (Stand 1. Januar 2011)
+Vom 11. März 2009 (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 13 Abs. 4 und 27 Abs. 1 des Gesetzes über die Organisation des
@@ -29,18 +29,14 @@ beschliesst:
 Fachstelle Datenaustausch
 1
 Die Fachstelle Datenaustausch ist die zuständige Amtsstelle gemäss Art. 9 des
-Bundesgesetzes über die Harmonisierung der Einwohnerregister und anderer
-amtlicher Personenregister (Registerharmonisierungsgesetz, RHG) vom 23. Juni
-2006 3).
+Bundesgesetzes über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz, RHG) vom 23. Juni 2006 3).
 2
 Sie ist der Gemeindeabteilung unterstellt.
 § 2
 Definition der Gebäudearten
-Ein einfaches Gebäude ist ein Gebäude mit maximal drei Wohnungen pro
-Stockwerk.
+Ein einfaches Gebäude ist ein Gebäude mit maximal drei Wohnungen pro Stockwerk.
 2
-Ein komplexes Gebäude ist ein Gebäude mit mehr als drei Wohnungen pro
-Stockwerk.
+Ein komplexes Gebäude ist ein Gebäude mit mehr als drei Wohnungen pro Stockwerk.
 1
 
 1)
@@ -78,23 +74,19 @@ Klöster und andere Unterkünfte religiöser Vereinigungen.
 
 § 4
 2. Spezialregelungen
-Leiterinnen und Leiter von Kollektivhaushalten nachstehender Kategorien melden
-der Einwohnerkontrolle jährlich mit Stichtag 31. Dezember die auf vereinfachte Art
-erhobenen Bewohnerinnen und Bewohner, welche sich seit mindestens drei
-aufeinanderfolgenden Monaten oder während drei Monaten innerhalb eines Jahrs in
-ihrem Kollektivhaushalt aufhalten
+Leiterinnen und Leiter von Kollektivhaushalten nachstehender Kategorien melden dem Bundesamt für Statistik jährlich mit Stichtag 31. Dezember die auf vereinfachte Art erhobenen Bewohnerinnen und Bewohner, welche sich seit mindestens
+drei aufeinanderfolgenden Monaten oder während drei Monaten innerhalb eines
+Jahrs in ihrem Kollektivhaushalt aufhalten 1)
 a)
 Spitäler, Heilstätten und ähnliche Institutionen im Gesundheitsbereich,
 b)
 Einrichtungen der psychiatrischen Langzeitpflege,
 c)
-Institutionen des Straf- und Massnahmenvollzugs für Jugendliche und
-Erwachsene,
+Institutionen des Straf- und Massnahmenvollzugs für Jugendliche und Erwachsene,
 d)
 Gemeinschaftsunterkünfte für Asylsuchende.
 2
-Für Bewohnerinnen und Bewohner gemäss Absatz 1 entfällt die individuelle
-Meldepflicht.
+Für Bewohnerinnen und Bewohner gemäss Absatz 1 entfällt die individuelle Meldepflicht.
 1
 
 3. Aufgaben der Gemeinden
@@ -103,13 +95,14 @@ Meldepflicht.
 Struktur
 1
 Die Struktur des Einwohnerregisters wird durch die im amtlichen Katalog der
-Merkmale des Bundes 1) definierten und durch die im Anhang 1 aufgeführten
-kantonalen Merkmale gemäss § 15 Abs. 3 Satz 2 RMG bestimmt.
+Merkmale des Bundes 2) definierten und durch die im Anhang 1 aufgeführten kantonalen Merkmale gemäss § 15 Abs. 3 Satz 2 RMG bestimmt.
 
 1)
+2)
 
 2
 
+Fassung vom 9. November 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-21)
 Bundesamt für Statistik: Kantonale und kommunale Einwohnerregister, Amtlicher Katalog
 der Merkmale
 
@@ -127,16 +120,14 @@ Die hinterlegten Dokumente sind geordnet und geschützt aufzubewahren.
 4
 Der Heimatausweis ist bei Wegzug der Hauptwohnsitzgemeinde zuzustellen.
 5
-Bei Wegzug gibt die Einwohnerkontrolle das hinterlegte Dokument gegen
-Rückgabe der Meldebestätigung oder Quittung zurück.
+Bei Wegzug gibt die Einwohnerkontrolle das hinterlegte Dokument gegen Rückgabe der Meldebestätigung oder Quittung zurück.
 6
 Hinterlegte Dokumente von Personen, welche die Gemeinde ohne Abmeldung
 verlassen und deren neuer Aufenthaltsort nicht ermittelt werden kann, werden nach
 sechs Monaten vernichtet.
 7
 Bei Änderung des Personenstands, Namens oder Bürgerrechts ist das hinterlegte
-Dokument durch die Einwohnerkontrolle zu vernichten und durch ein neues
-Dokument zu ersetzen.
+Dokument durch die Einwohnerkontrolle zu vernichten und durch ein neues Dokument zu ersetzen.
 8
 Es werden nur verifizierte Daten bestätigt.
 § 7
@@ -153,9 +144,7 @@ Meldungen durch die Gemeinden an weitere Stellen
 Die das Register betreffenden Änderungen sind öffentlichen Organen mitzuteilen,
 soweit diese sie für die Erfüllung ihrer Aufgaben benötigen.
 2
-Entsprechende Meldungen haben insbesondere zu erfolgen an Schulen,
-Sektionschef, Zivilschutz, kommunale Versorgungs- und Entsorgungsbetriebe,
-Landeskirchen sowie anerkannte Kirchgemeinden.
+Entsprechende Meldungen haben insbesondere zu erfolgen an Schulen, Sektionschef, Zivilschutz, kommunale Versorgungs- und Entsorgungsbetriebe, Landeskirchen sowie anerkannte Kirchgemeinden.
 3
 Innert Wochenfrist nach Eingang der Mitteilung sind der zuständigen Mütter- und
 Väterberatungsstelle jede Geburt und den Bezirksgerichtspräsidien der Hinschied
@@ -174,82 +163,85 @@ Einwohnerregister angeschlossen ist.
 § 9
 Struktur
 1
-Die Struktur des Objektregisters wird durch die im Merkmalskatalog zum
-Eidgenössischen Gebäude- und Wohnungsregister 1) und die im BFSMerkmalskatalog der Bauprojekte 2) definierten sowie durch die im Anhang 2
-aufgeführten kantonalen Merkmale gemäss § 15 Abs. 3 Satz 2 RMG bestimmt.
+Die Struktur des Objektregisters wird durch die im Merkmalskatalog zum Eidgenössischen Gebäude- und Wohnungsregister 1) und die im BFS-Merkmalskatalog
+der Bauprojekte 2) definierten sowie durch die im Anhang 2 aufgeführten kantonalen
+Merkmale gemäss § 15 Abs. 3 Satz 2 RMG bestimmt.
 § 10
 Administrative Wohnungsnummerierung
-1
 Zur Identifikation einer Wohnung innerhalb eines Gebäudes ist die administrative
 Wohnungsnummerierung für alle komplexen Gebäude obligatorisch.
 2
 Die administrative Wohnungsnummerierung erfolgt nach der Richtlinie des
-BFS 3). Sofern bereits eine systematische Nummerierung der Vermietenden
-vorhanden ist, wird diese übernommen.
+BFS 3). Sofern bereits eine systematische Nummerierung der Vermietenden vorhanden ist, wird diese übernommen.
 3
 Für einfache Gebäude erfolgt die Identifikation der Wohnung im Gebäude mittels
 des Merkmals «Lage auf dem Stockwerk» im Objektregister. Diese Identifikation
 wird von den Vermietenden anstelle der administrativen Wohnungsnummer auf dem
 Mietvertrag aufgeführt.
+1
 
 3.3. Gemeinsame Bestimmungen zu Einwohner- und Objektregistern
 § 11
 Datenbereitstellung für Statistik
 1
-Stichtage der Datenbereitstellung für die Einwohnerstatistik und für die
-Baustatistik nach Bundesrecht sind der 31. März, 30. Juni, 30. September und 31.
-Dezember.
+Stichtage der Datenbereitstellung für die Einwohnerstatistik und für die Baustatistik nach Bundesrecht sind der 31. März, 30. Juni, 30. September und 31. Dezember.
 2
-Die Daten müssen spätestens am 15. des Folgemonats bereinigt sein und beim
-kantonalen Einwohner- oder Objektregister eintreffen.
+Die Einwohnerdaten müssen spätestens am 15. des Folgemonats bereinigt und im
+kantonalen Einwohner- oder Objektregister nachgeführt sein. 4)
+3
+Die Objektdaten müssen bis spätestens am 15. des Folgemonats erfasst und nach
+30 Tagen bereinigt sein. 5)
 § 12
 Gemeindespezifische Merkmale
+1
 Allfällige gemeindespezifische Merkmale gemäss § 15 Abs. 4 RMG und deren
 Verwendungszweck sind von der Gemeindeversammlung beziehungsweise vom
 Einwohnerrat in einem Reglement festzulegen.
-2
-Die gemeindespezifischen Merkmale werden nicht auf das vom Kanton betriebene
-Einwohner- und Objektregister gespiegelt.
-1
-
 1)
 
 2)
 
 3)
+4)
+5)
 
 4
 
-Bundesamt für Statistik: Eidgenössisches Gebäude- und Wohnungsregister,
-Merkmalskatalog
+Bundesamt für Statistik: Eidgenössisches Gebäude- und Wohnungsregister, Merkmalskatalog
 Bundesamt für Statistik: Anhang zum Merkmalskatalog des eidgenössischen Gebäude- und
 Wohnungsregister, Merkmalskatalog der Bauprojekte
 Bundesamt für Statistik: Richtlinie zur Wohnungsnummerierung
+Fassung vom 9. November 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-21)
+Eingefügt am 9. November 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-21)
 
 122.211
+2
+
+Die gemeindespezifischen Merkmale werden nicht auf das vom Kanton betriebene
+Einwohner- und Objektregister gespiegelt.
+
 § 13
 Änderung der Daten
-1
 Änderungen der Daten dürfen nur vorgenommen werden, wenn diese gestützt auf
 amtliche Dokumente oder anderweitig genügend belegt sind.
 2
-Zertifizierte elektronische Dokumente sind Dokumenten in Papierform
-gleichgestellt.
+Zertifizierte elektronische Dokumente sind Dokumenten in Papierform gleichgestellt.
+1
+
 § 14
 Datenübermittlung
-1
 Der Datenaustausch zwischen den Gemeinden und dem kantonalen Einwohnerbeziehungsweise Objektregister erfolgt über Sedex 1).
 2
-Der Datenaustausch von Gemeinden an weitere Stellen gemäss § 8 erfolgt in
-sicherer Form.
+Der Datenaustausch von Gemeinden an weitere Stellen gemäss § 8 erfolgt in sicherer Form.
 3
 Datenlieferungen von kantonalen Stellen an die Gemeinden erfolgen direkt und
 über Sedex.
+1
+
 § 15
 Datenvalidierung
 Die Fachstelle Datenaustausch kontrolliert die Plausibilität der von den Gemeinden
-gelieferten Daten gemäss den Anforderungen des Bundes und des Kantons und
-ordnet notwendige Korrekturen an.
+gelieferten Daten gemäss den Anforderungen des Bundes und des Kantons und ordnet notwendige Korrekturen an.
 1
 
 § 16
@@ -264,32 +256,36 @@ Monate nach dem Stichtag der Erhebung gelöscht.
 § 17
 Software für die elektronische Registerführung
 1
-Zur Führung der kommunalen Einwohner- und Objektregister darf nur durch den
-Kanton zertifizierte Software in den jeweils zulässigen Versionen eingesetzt werden.
+Für die kommunalen Einwohner- und Objektregister ist nur Software zugelassen,
+welche die korrekte Nachführung der kantonalen Register gewährleistet und für die
+Datenkommunikation über einen Sedex-Anschlussadapter verfügt. 2)
 2
-Die zertifizierte Software muss für die Datenkommunikation über einen SedexAnschlussadapter verfügen.
-3
-Die Fachstelle Datenaustausch führt eine Liste der zertifizierten Software und der
-zugelassenen Versionen.
-§ 18
-Versichertennummer ausserhalb der Einwohnerkontrolle
-1
-Gemeinden und Gemeindeverbände melden der Fachstelle Datenaustausch die
-systematische
-Verwendung
-der
-Versichertennummer
-ausserhalb
-der
-Einwohnerkontrolle.
+… 3)
+
 1)
+
+2)
+3)
 
 Zentrale Informatik- und Kommunikationsplattform des Bundes gemäss Art. 1 Abs. 2 der
 Registerharmonisierungsverordnung (RHV) vom 21. November 2007 (SR 431.021)
+Fassung vom 9. November 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-21)
+Aufgehoben am 9. November 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-21)
 
 5
 
 122.211
+3
+
+Die Fachstelle Datenaustausch führt eine Liste der zugelassenen Software und der
+zulässigen Versionen. 1)
+
+§ 18
+Versichertennummer ausserhalb der Einwohnerkontrolle
+1
+Gemeinden und Gemeindeverbände melden der Fachstelle Datenaustausch die
+systematische Verwendung der Versichertennummer ausserhalb der Einwohnerkontrolle.
+
 4. Aufgaben des Kantons
 4.1. Kantonales Einwohner- und Objektregister
 § 19
@@ -313,8 +309,7 @@ besonders schützenswerten Daten,
 b)
 vereinfachte Erhebung von Kollektivhaushalten,
 c)
-Einzelheiten der Meldungen aus dem Einwohnerregister seitens der
-Gemeinden an Kanton und weitere Stellen,
+Einzelheiten der Meldungen aus dem Einwohnerregister seitens der Gemeinden an Kanton und weitere Stellen,
 d)
 Einzelheiten der Meldungen aus dem Objektregister seitens der Gemeinden an
 Kanton und kantonale Amtsstellen und umgekehrt,
@@ -333,32 +328,41 @@ a)
 Betrieb des kantonalen Einwohner- beziehungsweise Objektregisters sowie
 Führung des anerkannten kantonalen Gebäude- und Wohnungsregisters
 (GWR),
-b)
-Qualitätssicherung,
-c)
-Datenlieferungen an die berechtigten Stellen,
-d)
-Sammlung der Meldungen betreffend Führung der Versichertennummer durch
-öffentliche Organe und deren Weitermeldung an das BFS.
 1
 
-§ 22
-Verwendung der Versichertennummer
-Die kantonalen öffentlichen Organe melden der Fachstelle Datenaustausch die
-systematische Verwendung der Versichertennummer.
-
-1
+1)
 
 6
 
+Fassung vom 9. November 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-21)
+
 122.211
+b)
+c)
+d)
+
+Qualitätssicherung,
+Datenlieferungen an die berechtigten Stellen,
+Sammlung der Meldungen betreffend Führung der Versichertennummer durch
+öffentliche Organe und deren Weitermeldung an das BFS.
+
+§ 22
+Verwendung der Versichertennummer
+1
+Die kantonalen öffentlichen Organe melden der Fachstelle Datenaustausch die
+systematische Verwendung der Versichertennummer.
+§ 22a 1) Verknüpfung mit Drittregistern
+Zur Verknüpfung mit Drittregistern kann im kantonalen Einwohnerregister der
+Personenidentifikator des Drittregisters als technisches Hilfsmittel geführt und der
+entsprechenden AHV-Versichertennummer zugeordnet werden.
+2
+Personenidentifikatoren von Drittregistern dürfen bei Abfragen im kantonalen
+Einwohnerregister nicht sichtbar sein.
+1
+
 § 23
 Zugriffsberechtigungen
-1
-Gesuche für die Erteilung von Zugriffsberechtigungen auf das kantonale
-Einwohner- beziehungsweise Objektregister und für den Bezug von Mutationen sind
-schriftlich der Fachstelle Datenaustausch zu Handen des zuständigen Departements
-einzureichen.
+Gesuche für die Erteilung von Zugriffsberechtigungen auf das kantonale Einwohner- beziehungsweise Objektregister und für den Bezug von Mutationen sind schriftlich der Fachstelle Datenaustausch zu Handen des zuständigen Departements einzureichen.
 2
 Das Gesuch hat zu enthalten:
 a)
@@ -366,22 +370,30 @@ die Bezeichnung der erforderlichen Merkmale und Mutationsereignisse,
 b)
 die Rechtsgrundlage für die Datenbearbeitung,
 c)
-eine Begründung, weshalb die Daten für die Erfüllung der Aufgabe des
-öffentlichen Organs notwendig sind,
+eine Begründung, weshalb die Daten für die Erfüllung der Aufgabe des öffentlichen Organs notwendig sind,
 d)
 die Organisationseinheiten, denen die Zugriffsberechtigung erteilt werden
 soll,
 e)
-das Reglement über das Datensicherheitskonzept gemäss § 4 Abs. 3 der
-Verordnung zum Gesetz über die Information der Öffentlichkeit, den
-Datenschutz und das Archivwesen (VIDAG) vom 26. September 2007 1).
+das Reglement über das Datensicherheitskonzept gemäss § 4 Abs. 3 der Verordnung zum Gesetz über die Information der Öffentlichkeit, den Datenschutz
+und das Archivwesen (VIDAG) vom 26. September 2007 2).
 3
 Berechtigungen werden an Abteilungen und Ämter im Kanton beziehungsweise in
 den Gemeinden übertragen. Die kantonalen Stellen beziehungsweise Gemeinden
-regeln für diese Abteilungen und Ämter die Zugriffsberechtigungen ihrer
-Angestellten.
+regeln für diese Abteilungen und Ämter die Zugriffsberechtigungen ihrer Angestellten.
 4
 Die Fachstelle Datenaustausch führt eine Liste der an das kantonale Einwohnerund/oder Objektregister angeschlossenen öffentlichen Organe.
+1
+
+1)
+2)
+
+Eingefügt am 9. November 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-21)
+SAR 150.711
+
+7
+
+122.211
 § 24
 Archivierung
 1
@@ -405,13 +417,6 @@ Bereinigung des Objektregisters,
 d)
 Aktualisierung der in den Gemeinden eingesetzten Software für Einwohnerund Objektregister.
 
-1)
-
-SAR 150.711
-
-7
-
-122.211
 5. Weitere Bestimmungen
 § 26
 Kostenbeteiligung Objektregister
@@ -459,34 +464,32 @@ f)
 Listenauskünfte aus dem Einwohnerregister
 Fr. 0.05 pro Person,
 mindestens jedoch Fr. 100.–.
+§ 27
+
+8
+
+122.211
 2
+
 Keine Gebühren werden erhoben für die
 a)
 Ausstellung der Meldebestätigung bei der Anmeldung, bei Erreichen der
-Mündigkeit sowie bei Änderung des Personenstands, Namens oder
-Bürgerrechts,
+Mündigkeit sowie bei Änderung des Personenstands, Namens oder Bürgerrechts,
 b)
 Ausstellung von Heimatausweisen für Personen unter 18 Jahren.
-§ 27
-
 § 28
 2. Fachstelle Datenaustausch
-Die Gebühr für Listenauskünfte aus dem kantonalen Einwohnerregister beträgt Fr.
-0.05 pro Person, mindestens jedoch Fr. 100.–.
+Die Gebühr für Listenauskünfte aus dem kantonalen Einwohnerregister beträgt
+Fr. 0.05 pro Person, mindestens jedoch Fr. 100.–.
 
 1
 
 § 29
 Auslagen
-Auslagen, namentlich für Nachforschungen, Datenträger, Kopien, Porti und
-Übersetzungen, werden zusätzlich nach dem tatsächlichen Aufwand in Rechnung
-gestellt.
+Auslagen, namentlich für Nachforschungen, Datenträger, Kopien, Porti und Übersetzungen, werden zusätzlich nach dem tatsächlichen Aufwand in Rechnung gestellt.
 
 1
 
-8
-
-122.211
 6. Schluss- und Übergangsbestimmungen
 § 30
 Erstmalige Harmonisierung
@@ -494,8 +497,7 @@ Erstmalige Harmonisierung
 Die Fachstelle Datenaustausch regelt in Zusammenarbeit mit Statistik Aargau die
 erstmalige Harmonisierung der Register. Dies betrifft insbesondere 1)
 a)
-Zuteilung der neuen Versichertennummer und Aktualisierung der
-Einwohnerregister,
+Zuteilung der neuen Versichertennummer und Aktualisierung der Einwohnerregister,
 b)
 Validierung der Einwohnerdaten mittels Validierungsservice des Bundesamts
 für Statistik und kantonalen Validierungsregeln für die Daten ausserhalb des
@@ -506,6 +508,15 @@ d)
 Haushaltbildung,
 e)
 Aktualisierung der in den Gemeinden eingesetzten Software für Einwohnerund Objektregister.
+
+1)
+
+Fassung vom 8. September 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-16)
+
+9
+
+122.211
+
 § 31
 Publikation und Inkrafttreten
 1
@@ -520,11 +531,7 @@ BEYELER
 Staatsschreiber
 DR. GRÜNENFELDER
 
-1)
-
-Fassung vom 8. September 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-16)
-
-9
+10
 
 122.211
 
