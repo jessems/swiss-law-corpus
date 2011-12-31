@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.1"
 title: "Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/28632/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/28639/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6073"
 format: "pdf"
 ---
@@ -33,8 +33,8 @@ a) auf eine geordnete Besiedlung des Gebiets und eine haushälterische
 Nutzung des Bodens zu achten;
 b) eine harmonische Entwicklung des Kantons, der Regionen und der
 Gemeinden zu ermöglichen;
-c) günstige Rahmenbedingungen zur Förderung der Ansiedlung und zum
-Erhalt von Arbeitsplätzen zu schaffen;
+c) günstige Rahmenbedingungen zur Förderung der Ansiedlung und
+zum Erhalt von Arbeitsplätzen zu schaffen;
 d) abgestimmte Lösungen zwischen Mobilität, Besiedlung und Umwelt zu
 ermöglichen;
 e) für den Schutz der Umwelt zu sorgen;
@@ -213,12 +213,10 @@ a) das kantonale Planungsprogramm;
 b) die Grundlagen, namentlich die Sachpläne.
 3 Er berücksichtigt die Konzepte und Sachpläne des Bundes sowie die
 kantonalen Richtpläne der Nachbarkantone.
+
 Art. 14
-
 Inhalt
-
 1 Der kantonale Richtplan legt für die von ihm behandelten Themen die
-
 Grundsätze fest, nimmt die Aufgabenteilung zwischen den betroffenen
 Amtsstellen vor und bestimmt, wie der Richtplan in der Regional- und
 Ortsplanung umgesetzt wird.
@@ -255,9 +253,7 @@ Annahme und Genehmigung
 
 Grossen Rat zur Information vorgelegt.
 2 Der Staatsrat nimmt den kantonalen Richtplan an.
-3
-
-Der kantonale Richtplan wird dem Bundesrat anschliessend zur
+3 Der kantonale Richtplan wird dem Bundesrat anschliessend zur
 Genehmigung unterbreitet.
 Art. 18
 
@@ -267,7 +263,6 @@ Wirkungen des kantonalen Richtplans
 
 Kantons- und Gemeindebehörden verbindlich.
 2 Mit der Genehmigung durch den Bundesrat ist der kantonale Richtplan
-
 gemäss den Bestimmungen des Bundesgesetzes für die Behörden des
 Bundes und der Nachbarkantone verbindlich.
 Art. 19
@@ -356,11 +351,8 @@ Planungsregion kann auf Antrag einer Gemeinde, der Planungsregion selber
 oder der angrenzenden Regionen überprüft werden.
 4 Der Staatsrat legt den Perimeter der Planungsregionen fest.
 Art. 25
-
 Organisation
-
 1 Die Gemeinden einer Region können sich im Hinblick auf die Ausführung
-
 der Regionalplanung zu einer Gemeinschaft (Regionsgemeinschaft),
 ausgestaltet als juristische Person des öffentlichen Rechts,
 zusammenschliessen. Das Gesetz über die Gemeinden und das Gesetz über
@@ -374,14 +366,13 @@ Vereinbarungen treffen.
 Regionaler Richtplan
 Art. 26
 Definition
-Der regionale Richtplan ist das Instrument der Region, mit dem die
+1 Der regionale Richtplan ist das Instrument der Region, mit dem die
 regionale Planungspolitik festgelegt wird. Er stützt sich auf:
 a) den kantonalen Richtplan;
 b) das regionale Planungsprogramm;
 c) die regionalen Grundlagen.
 2 Er berücksichtigt die Konzepte und Sachpläne des Bundes sowie
 gegebenenfalls die Richtpläne der Nachbarkantone.
-1
 
 8
 
@@ -459,11 +450,8 @@ der Gemeinschaft bestimmen das zur Annahme des Plans zuständige
 Organ.
 2 Der Staatsrat genehmigt den regionalen Richtplan.
 Art. 32
-
 Wirkungen des regionalen Richtplans
-
 1 Mit der Genehmigung durch den Staatsrat ist der regionale Richtplan für
-
 die kantonalen und kommunalen Behörden sowie für die benachbarten
 Regionen verbindlich.
 2 Die Gemeinden sind verpflichtet, ihren Ortsplan den regionalen
@@ -483,25 +471,17 @@ Ortsplanung
 1. ABSCHNITT
 Allgemeine Bestimmungen
 Art. 34
-
 Planungspflicht
-
 1 Die Planung des Gemeindegebiets ist Sache der Gemeinde.
-2
-
-Die Gemeinde erstellt einen Ortsplan, der sich an den kantonalen
+2 Die Gemeinde erstellt einen Ortsplan, der sich an den kantonalen
 Richtplan sowie gegebenenfalls an die regionalen Richtpläne hält.
 3 Der Ortsplan muss mindestens alle 15 Jahre überprüft und nötigenfalls
 geändert werden.
 Art. 35
-
 Koordinationspflicht
-
 1 Die Ortsplanung einer Gemeinde muss mit derjenigen der benachbarten
-
 Gemeinden koordiniert werden.
 2 Mehrere Gemeinden können für ihre Gebiete oder Grenzgebiete einen
-
 gemeindeübergreifenden Richt- oder Zonennutzungsplan erstellen.
 10
 
@@ -548,12 +528,20 @@ Der Ortsplan ist das Instrument, mit dem die Gemeinde die Ausrichtung
 ihrer Entwicklung festlegt und die konkreten Massnahmen bestimmt, mit
 denen diese Entwicklung erreicht werden soll.
 Art. 39
+
 Inhalt
+
 1 Der Ortsplan enthält folgende Elemente:
-a) das Richtplandossier;
-b) den Zonennutzungsplan;
-c) die Vorschriften zum Zonennutzungsplan;
-d) allfällige Detailbebauungspläne.
+
+a)
+b)
+c)
+d)
+
+das Richtplandossier;
+den Zonennutzungsplan;
+die Vorschriften zum Zonennutzungsplan;
+allfällige Detailbebauungspläne.
 11
 
 Raumplanungs- und Baugesetz
@@ -565,7 +553,6 @@ Raumplanungs- und Baugesetz
 Ein mit dem Bundesrecht im Einklang stehender erläuternder Bericht
 begleitet den Zonennutzungsplan und seine Vorschriften.
 B. Richtplandossier
-
 Art. 40
 
 Definition und Inhalt
@@ -576,15 +563,11 @@ zukünftige territoriale Gestaltung fest.
 Das Richtplandossier besteht aus dem Gemeinderichtplan und dem
 Erschliessungsprogramm. Es wird von einem Bericht begleitet, in dem die
 Gemeinde ihre Zielsetzungen begründet.
-
 2
 
 Art. 41
-
 Gemeinderichtplan
-
 1 Der Gemeinderichtplan legt die Ziele mindestens in den Bereichen der
-
 Bodennutzung, der Bodenressourcen, der Mobilität, der Landschaft und der
 Energie fest.
 2 Insbesondere legt dieser Plan das Verkehrsnetz fest, wobei er die
@@ -609,8 +592,11 @@ b) muss mit dem Finanzplan der Gemeinde abgestimmt werden;
 c) berücksichtigt die bauliche Entwicklung auf dem Gemeindegebiet.
 C. Zonennutzungsplan
 Art. 43
+
 Nutzungsarten
+
 1 Der Zonennutzungsplan teilt das gesamte Gemeindegebiet in Zonen auf;
+
 in der Regel bezeichnet er:
 
 12
@@ -664,7 +650,6 @@ b) Verzicht auf eine Auszonung
 des Entscheids zur Auszonung ihres Baugrundstücks in eine unbebaubare
 Zone beim Enteignungsgericht ein allfälliges Entschädigungsgesuch wegen
 materieller Enteignung einreichen.
-
 13
 
 Raumplanungs- und Baugesetz
@@ -681,11 +666,8 @@ Wiedereinzonung in die vorherige Zone verfügen. Im Übrigen ist Artikel
 lange zu einer Planungszone, als die Auszonung nach Absatz 2 nicht
 endgültig ist.
 Art. 48
-
 Verwaltungsrechtliche Verträge
-
 1 Die Gemeinde kann mit der Grundeigentümerschaft im Hinblick auf die
-
 Überbauung von Grundstücken, die sie einzuzonen gedenkt,
 verwaltungsrechtliche Verträge abschliessen.
 2
@@ -748,18 +730,12 @@ eine konzentrische Entwicklung ihres Kerns zu ermöglichen.
 störende Industrie- und Gewerbebetriebe bestimmt.
 3 Der Gemeinderat kann den minimalen Wohnanteil in Prozenten festlegen.
 Art. 52
-
 Mischzonen
-
-1 Die Mischzonen sind für Dienstleistungs-, für mässig störende Industrie-
-
-und Gewerbetätigkeiten sowie für das Wohnen bestimmt.
-Für jede neue Mischzone muss ein Detailbebauungsplan ausgearbeitet
+1 Die Mischzonen sind für Dienstleistungs-, für mässig störende Industrieund Gewerbetätigkeiten sowie für das Wohnen bestimmt.
+2 Für jede neue Mischzone muss ein Detailbebauungsplan ausgearbeitet
 werden.
 3 Der Gemeinderat legt den minimalen Industrie- und Gewerbeanteil in
 Prozenten fest.
-2
-
 Art. 53
 
 Wohnzonen
@@ -873,11 +849,8 @@ d) Lebensräumen für schutzwürdige Tiere und Pflanzen.
 geschützten Objekte beeinträchtigen könnten, sind verboten.
 D. Gemeindereglement
 Art. 60
-
 Reglement zum Zonennutzungsplan
-
 1 Der Gemeinderat erlässt das Reglement zum Zonennutzungsplan, das für
-
 die bezeichneten Zonen die anwendbaren Raumplanungs- und
 Bauvorschriften enthält.
 2 Das Reglement kann ebenfalls in Gebäuden eine Nutzungsaufteilung
@@ -897,7 +870,6 @@ Reglements Gebühren erheben.
 2 Auf derselben Grundlage können sie einen angemessenen Beitrag zur
 Errichtung von Kinderspielplätzen und Parkplätzen erheben, wenn die
 Eigentümerschaft diese nicht selber verwirklichen kann.
-
 17
 
 Raumplanungs- und Baugesetz
@@ -983,11 +955,8 @@ Person übernommen werden.
 3 Die Aufgabenteilung und die Kostenübernahme werden mit dem
 Gemeinwesen vor der öffentlichen Auflage in einer Vereinbarung geregelt.
 Art. 67
-
 Ausarbeitung
-
 1 Die Detailbebauungspläne werden auf Veranlassung der Gemeinde oder
-
 der Grundeigentümerschaft ausgearbeitet, geändert oder aufgehoben; die
 Gemeinde ist jedoch an die Vorschläge der Grundeigentümerschaft nicht
 gebunden.
@@ -1096,7 +1065,6 @@ Wirkungen
 
 Bau-, Abbruch- oder Nutzungsverbot vorsehen.
 2 Die Vorschriften eines Schutzperimeters können vorsehen, dass die in
-
 diesen Perimetern bewilligten Bauten, Reparaturen und Umbauten in ihren
 Dimensionen, Massen, Materialien, Farben und ihrer generellen Form mit
 dem Ortscharakter übereinstimmen müssen.
@@ -1116,7 +1084,6 @@ besonderen Massnahmen im Zusammenhang mit den Naturgefahren richtet
 sich nach den Artikeln 77 und 83–89.
 4 Die besonderen Schutzmassnahmen können im Grundbuch angemerkt
 werden.
-
 21
 
 Raumplanungs- und Baugesetz
@@ -1300,7 +1267,6 @@ Genehmigung
 
 Organe angehört hat, zuhanden der Direktion ein Gesamtgutachten.
 2 Beabsichtigt die Direktion, Elemente der angenommenen Pläne und der
-
 Vorschriften nicht zu genehmigen oder in ihren Genehmigungsentscheid
 Massnahmen aufzunehmen, die im Auflagedossier nicht aufgeführt waren,
 so hört sie vorgängig gemäss den im Ausführungsreglement festgelegten
@@ -1333,7 +1299,7 @@ Beschwerde
 1 Die Einspracheentscheide der Gemeinde können mit Beschwerde an die
 
 Direktion angefochten werden.
-Gleichzeitig mit der Genehmigung oder Verweigerung der Pläne und
+2 Gleichzeitig mit der Genehmigung oder Verweigerung der Pläne und
 Vorschriften entscheidet die Direktion über die gegen die
 Einspracheentscheide der Gemeinde erhobenen Beschwerden, wobei sie
 allfällige Entschädigungsansprüche der Eigentümerschaft, deren
@@ -1341,8 +1307,6 @@ Liegenschaften durch die Pläne oder deren Vorschriften betroffen sind, dem
 Enteignungsgericht vorbehält.
 3 Die Entscheide der Direktion können mit Beschwerde an das
 Kantonsgericht angefochten werden.
-2
-
 Art. 89
 
 Änderung der Pläne und Vorschriften
@@ -1362,11 +1326,8 @@ Vorschriften ist das Verfahren nach den Artikeln 77 und 83–88 anwendbar.
 6. ABSCHNITT
 Planungszonen und Vorwirkung der Pläne
 Art. 90
-
 Planungszonen
-
 1 Der Staatsrat und der Gemeinderat sind befugt, auf dem Gemeindegebiet
-
 Planungszonen im Sinne des Bundesgesetzes festzulegen.
 
 25
@@ -1384,11 +1345,8 @@ Jahre verlängern, wenn der neue Zonennutzungsplan innerhalb der
 Gültigkeitsdauer der Planungszone nicht in Kraft getreten ist.
 4 Artikel 47 Abs. 3 bleibt vorbehalten.
 Art. 91
-
 Zeitweilige Bausperre
-
 1 Von der öffentlichen Auflage der Pläne und Vorschriften an bis zu ihrer
-
 Genehmigung durch die Direktion darf auf Grundstücken, die in den Plan
 einbezogen sind, für beabsichtigte Projekte keine Bewilligung erteilt
 werden.
@@ -1430,7 +1388,7 @@ Erschliessung
 A. Allgemeine Bestimmungen
 Art. 93
 Erschliessungspflicht
-1 Die Gemeinden sind verpflichtet, wenigstens die Groberschliessung
+Die Gemeinden sind verpflichtet, wenigstens die Groberschliessung
 entsprechend den im Zonennutzungsplan festgelegten Bauzonen
 vorzusehen
 und
@@ -1443,6 +1401,8 @@ Erschliessungsprogramm vorgesehenen Fristen sicherzustellen. Sie
 berücksichtigen die im Gemeinderichtplan getroffenen Entscheidungen.
 2 Solange eine vollständige Erschliessung nicht sichergestellt ist, kann
 keine Baubewilligung erteilt werden.
+1
+
 Art. 94
 
 Grob- und Feinerschliessung
@@ -1578,7 +1538,7 @@ den
 Erschliessungsbestandteilen, die aufzuteilenden Auslagen, die Grundsätze
 und Ansätze der Verteilung, die Art der Erhebung und das Verfahren fest.
 Art. 102 Verfahren
-Die Beitragstabelle, die den Perimeter und alle die Höhe der Gebühr
+1 Die Beitragstabelle, die den Perimeter und alle die Höhe der Gebühr
 beeinflussenden Elemente enthält, wird vom Gemeinderat während 30
 Tagen aufgelegt. Der Gemeinderat informiert die betroffene
 Eigentümerschaft schriftlich; diese kann während der Auflagefrist
@@ -1586,7 +1546,6 @@ Einsprache erheben.
 2 Der Gemeinderat entscheidet über die Einsprachen innert 60 Tagen.
 3 Der Entscheid über die Einsprachen kann direkt mit Beschwerde beim
 Kantonsgericht angefochten werden.
-1
 
 29
 
@@ -1618,15 +1577,9 @@ erheben.
 der öffentlichen Auflage der Beitragstabelle Eigentümerin des Grundstücks
 war.
 5 Die Bezahlung des Beitrags und der entsprechenden Zinsen wird durch
-ein unmittelbares gesetzliches Pfandrecht sichergestellt, das den bereits
-eingetragenen Pfandrechten vorgeht.
-Art. 104
-
-Erschliessungsanspruch
-
-1
-
-Erschliesst die Gemeinde die Bauzonen nicht innerhalb der im
+ein gesetzliches Grundpfandrecht sichergestellt (Art. 324 EGZGB).
+Art. 104 Erschliessungsanspruch
+1 Erschliesst die Gemeinde die Bauzonen nicht innerhalb der im
 Erschliessungsprogramm
 vorgesehenen
 Fristen,
@@ -1645,12 +1598,8 @@ Kostenanteil der Gemeinde ist fällig, sobald die Erschliessungsanlagen
 verwirklicht sind.
 6. KAPITEL
 Baulandumlegung und Grenzbereinigung
-Art. 105
-
-Zweck
-
+Art. 105 Zweck
 1 Mit der Baulandumlegung und der Grenzbereinigung soll die bestehende
-
 Parzellenordnung so auf den Ortsplan abgestimmt werden, dass sich die
 Grundstücke in Lage, Form und Grösse für eine recht- und zweckmässige
 bauliche Nutzung eignen.
@@ -1731,8 +1680,8 @@ Grundeigentümerinnen und -eigentümer vollen Realersatz erhalten.
 3 Die Kosten für die Durchführung der Baulandumlegung sowie die
 Barausgleichs- und Entschädigungszahlungen werden auf die
 Grundeigentümerschaft im Verhältnis zum erzielten Vorteil verteilt. Diese
-Kosten werden durch ein unmittelbares gesetzliches Grundpfandrecht, das
-den anderen eingetragenen Lasten im Rang vorgeht, sichergestellt.
+Kosten werden durch ein gesetzliches Grundpfandrecht sichergestellt (Art.
+324 EGZGB).
 Art. 109
 
 c) Neuer Zustand
@@ -1761,12 +1710,8 @@ der öffentlichen Auflage dem Staatsrat zur Genehmigung unterbreitet
 werden.
 3 Mit der Genehmigung erfolgt der Eigentumsübergang, und der neue
 Zustand der Dienstbarkeiten und Grundlasten tritt in Kraft.
-Art. 110
-
-Angeordnete Baulandumlegung
-
+Art. 110 Angeordnete Baulandumlegung
 1 Kann keine Genossenschaft gebildet werden oder führt sie ihre Aufgaben
-
 nicht aus, so ordnet der Gemeinderat die Baulandumlegung an, soweit dies
 durch das Bedürfnis nach einer zweckmässigen baulichen Nutzung des
 Bodens gerechtfertigt ist.
@@ -1800,7 +1745,6 @@ Beschwerde
 
 Beschwerde ans Kantonsgericht angefochten werden.
 2 Der Entscheid des Gemeinderats über die Anordnung einer Umlegung
-
 kann mit Beschwerde gemäss dem Gesetz über die Gemeinden angefochten
 werden.
 3 Die Einspracheentscheide der Schätzungskommission, die Entscheide des
@@ -2040,15 +1984,13 @@ Erdbebensicherheit
 1 Bei neuen Bauten und Anlagen müssen die Tragwerksnormen der SIA
 
 angewendet werden.
-Die Bauherrschaft muss die Erdbebensicherheit evaluieren, wenn eine
+2 Die Bauherrschaft muss die Erdbebensicherheit evaluieren, wenn eine
 Baute oder Anlage wesentlich umgebaut wird:
 a) die für grössere Versammlungen von Menschen bestimmt ist,
 b) der eine wichtige Infrastrukturfunktion zukommt, oder
 c) die ein Umweltrisiko darstellt.
 3 Diese Bauwerke müssen verstärkt werden, wenn der Erdbebenschutz
 verhältnismässig ist und vernünftigerweise zugemutet werden kann.
-2
-
 Art. 128
 
 Sicherheit und Schutz der Gesundheit
@@ -2059,26 +2001,26 @@ Bauten und Anlagen müssen entsprechend ihrem Zweck so erstellt
 werden, dass weder Personen noch Tiere oder Sachen gefährdet werden.
 2 Bauten und Anlagen müssen dauernd den Anforderungen genügen, die an
 die Sicherheit und den Schutz der Gesundheit gestellt werden.
-Art. 129
-
-Zugang für Menschen mit Behinderungen
-
-1 Werden öffentlich zugängliche Bauten oder Anlagen, Wohngebäude mit 8
-
-oder mehr Wohneinheiten oder Gebäude, die bedeutenden Arbeitszwecken
-dienen, errichtet oder erneuert, so muss nachgewiesen werden, dass
-
+Art. 129 Zugang für Menschen mit Behinderungen
+1 Wird ein Gebäude, das zu einer der folgenden Kategorien gehört, errichtet
+oder erneuert, so muss nachgewiesen werden, dass Menschen mit
+Behinderung ohne Schwierigkeiten Zugang zu den Bauwerken und den
+darin erbrachten Leistungen haben:
 37
 
 Raumplanungs- und Baugesetz
 
 710.1
 
-Menschen mit Behinderung ohne Schwierigkeiten Zugang zu den
-Bauwerken und den darin erbrachten Leistungen haben.
-2 Wohnungen in Wohngebäuden mit 8 oder mehr Wohneinheiten müssen
-den Grundsätzen des hindernisfreien und anpassbaren Wohnbaus
-entsprechen.
+a) öffentlich zugängliche Bauten oder Anlagen;
+b) Wohngebäude mit 8 oder mehr Wohneinheiten;
+c) Wohngebäude mit 6 oder mehr Wohneinheiten und mindestens 3
+Wohnstockwerken;
+d) Gebäude, die bedeutenden Arbeitszwecken dienen.
+2 Wohnungen in Wohngebäuden mit 8 oder mehr Wohneinheiten sowie
+Wohnungen in Wohngebäuden mit 6 oder mehr Wohneinheiten und
+mindestens 3 Wohnstockwerken müssen den Grundsätzen des
+hindernisfreien und anpassbaren Wohnbaus entsprechen.
 3 Im Übrigen bleiben die Vorschriften des Bundesgesetzes über die
 Beseitigung von Benachteiligungen von Menschen mit Behinderung
 vorbehalten.
@@ -2113,12 +2055,6 @@ a) Grenzabstand
 1 Bei offener Bauweise beträgt der Mindestabstand eines Gebäudes zur
 Grundstücksgrenze mindestens die Hälfte der Gebäudehöhe, mindestens
 jedoch 4 Meter.
-2 Der Mindestabstand eines Gebäudes zur Grenze eines Grundstücks, das
-sich in der Weinbauzone befindet, wird so festgelegt, dass der Standort des
-Gebäudes keinen schädigenden Einfluss auf die Weinbaufläche zeitigt.
-3 Der Staatsrat kann zulassen, dass Nebengebäude, Kleinbauten sowie
-unterirdische und Unterniveaubauten in kleineren Abständen oder an der
-Grundstücksgrenze erstellt werden.
 
 38
 
@@ -2126,9 +2062,14 @@ Raumplanungs- und Baugesetz
 
 710.1
 
-4
+2 Der Mindestabstand eines Gebäudes zur Grenze eines Grundstücks, das
 
-Der Staatsrat bestimmt, in welchen Fällen der Grenzabstand erhöht
+sich in der Weinbauzone befindet, wird so festgelegt, dass der Standort des
+Gebäudes keinen schädigenden Einfluss auf die Weinbaufläche zeitigt.
+3 Der Staatsrat kann zulassen, dass Nebengebäude, Kleinbauten sowie
+unterirdische und Unterniveaubauten in kleineren Abständen oder an der
+Grundstücksgrenze erstellt werden.
+4 Der Staatsrat bestimmt, in welchen Fällen der Grenzabstand erhöht
 werden muss.
 Art. 133
 
@@ -2141,9 +2082,7 @@ Art. 134
 c) Besondere Regelung der Abstandsvorschriften
 
 1 Die Abstandsvorschriften der Spezialgesetzgebung bleiben vorbehalten.
-2
-
-In einem Zonennutzungs- oder Detailbebauungsplan können die
+2 In einem Zonennutzungs- oder Detailbebauungsplan können die
 Mindestabstände, die von Bauten und Anlagen gegenüber vorhandenen
 oder
 projektierten
@@ -2154,6 +2093,7 @@ Grundstücksgrenzen und Aussichtspunkten eingehalten werden müssen,
 durch Baulinien geregelt werden. Baulinien gehen allen andern Grenz- und
 Abstandsvorschriften vor. Pflichtbaulinien schreiben vor, dass an die
 Baulinie gebaut werden muss.
+
 9. KAPITEL
 Bau-, Abbruch-, Standortbewilligung
 1. ABSCHNITT
@@ -2173,28 +2113,23 @@ Die Bewilligungspflicht erstreckt sich ebenfalls auf die
 Nutzungsänderungen von Räumlichkeiten, auf Aufschüttungen und
 Abgrabungen, den Abbruch von Gebäuden und Anlagen sowie den
 Materialabbau.
-3
-Für Bauten und Anlagen, insbesondere für Strassen und
-Bodenverbesserungen, die aufgrund der Sondergesetzgebung nach einem
-Auflage- und Einspracheverfahren genehmigt wurden, ist keine
-Bewilligung erforderlich. Das Ausführungsreglement bezeichnet die
-Objekte, für die keine Bewilligung erforderlich ist.
-
 39
 
 Raumplanungs- und Baugesetz
 
 710.1
 
-4 Soweit
+3
 
-es sich um Projekte von grosser Tragweite handelt, kann die
+Für Bauten und Anlagen, insbesondere für Strassen und
+Bodenverbesserungen, die aufgrund der Sondergesetzgebung nach einem
+Auflage- und Einspracheverfahren genehmigt wurden, ist keine
+Bewilligung erforderlich. Das Ausführungsreglement bezeichnet die
+Objekte, für die keine Bewilligung erforderlich ist.
+4 Soweit es sich um Projekte von grosser Tragweite handelt, kann die
 Gemeinde von der Bauherrschaft finanzielle Nachweise oder Sicherheiten
 verlangen.
-Art. 136
-
-Sonderbewilligung
-
+Art. 136 Sonderbewilligung
 Für Bauten und Anlagen ausserhalb der Bauzone ist eine
 Sonderbewilligung der Direktion erforderlich, die im Rahmen der
 Baubewilligung erteilt wird.
@@ -2230,7 +2165,14 @@ die Baubewilligung, für diejenigen geringfügiger Bedeutung im
 vereinfachten Verfahren der Gemeinderat.
 2 Das Ausführungsreglement legt fest, welche Bauvorhaben nach welchem
 Verfahren behandelt werden.
+
+40
+
+Raumplanungs- und Baugesetz
+
 Art. 140
+
+710.1
 
 Verfahren
 
@@ -2238,15 +2180,7 @@ Verfahren
 
 wird, muss ab der Veröffentlichung im Amtsblatt während 14 Tagen
 öffentlich aufgelegt werden.
-
-40
-
-Raumplanungs- und Baugesetz
-
-710.1
-
 2 Die dem vereinfachten Verfahren unterstellten Projekte können von der
-
 öffentlichen Auflage befreit werden; in diesem Fall benachrichtigt der
 Gemeinderat die interessierten Nachbarn mit eingeschriebenem Brief und
 setzt ihnen eine Frist von 14 Tagen zur Stellungnahme.
@@ -2266,15 +2200,10 @@ im
 Ausführungsreglement
 das
 Baubewilligungsverfahren fest.
-Art. 141
-
-Beschwerde
-
+Art. 141 Beschwerde
 1 Gegen die Entscheide der Oberamtsperson über Baubewilligungsgesuche
-
 und Einsprachen kann beim Kantonsgericht Beschwerde erhoben werden.
 2 Mit Ausnahme der Fälle nach Absatz 3 kann gegen die Entscheide des
-
 Gemeinderats grundsätzlich bei der Oberamtsperson Beschwerde erhoben
 werden; der Entscheid der Oberamtsperson kann mit Beschwerde ans
 Kantonsgericht angefochten werden; dieses fällt einen Präsidialentscheid.
@@ -2289,7 +2218,14 @@ beteiligt, sowie die nach dem Gesetz zur Beschwerde berechtigten
 Behörden.
 5 Die Beschwerde hat keine aufschiebende Wirkung; diese kann jedoch von
 Amtes wegen oder auf Antrag hin angeordnet werden.
+
+41
+
+Raumplanungs- und Baugesetz
+
 Art. 142
+
+710.1
 
 Sicherheiten
 
@@ -2299,32 +2235,22 @@ Partei im Beschwerdeverfahren gegen einen oberamtlichen Entscheid über
 ein Baubewilligungsgesuch angeordnet, so kann von ihr verlangt werden,
 dass sie Sicherheiten für die Verfahrenskosten und für eine allfällige
 Parteientschädigung leistet.
-
-41
-
-710.1
-
-Raumplanungs- und Baugesetz
-
 1bis Sicherheiten können in bar oder durch Garantie einer in der Schweiz
-
 niedergelassenen Bank oder eines zum Geschäftsbetrieb in der Schweiz
 zugelassenen Versicherungsunternehmens geleistet werden. Das Gericht
 kann die zu leistende Sicherheit nachträglich erhöhen, herabsetzen oder
 aufheben.
 2 Werden die Sicherheiten nicht in der vom Gericht festgelegten Frist
 geleistet, so wird die verfügte aufschiebende Wirkung hinfällig.
-Art. 143
-
-Schaden
-
-1
-
-Die beschwerdeführende Partei muss den durch die aufschiebende
+Art. 143 Schaden
+1 Die beschwerdeführende Partei muss den durch die aufschiebende
 Wirkung entstandenen Schaden ersetzen, wenn sie arglistig oder
 grobfahrlässig gehandelt hat.
 2 Die Schadenersatzklage ist beim Zivilgericht zu erheben.
-Art. 144 Vorzeitiger Baubeginn
+Art. 144
+
+Vorzeitiger Baubeginn
+
 Ausnahmsweise kann die zuständige Baubewilligungsbehörde den
 vorzeitigen Baubeginn unter den im Ausführungsreglement festgelegten
 Voraussetzungen bewilligen.
@@ -2349,6 +2275,13 @@ Widerruf
 
 werden, sofern ein überwiegendes öffentliches Interesse es rechtfertigt.
 2 Das Recht auf Entschädigung bleibt vorbehalten.
+
+42
+
+710.1
+
+Raumplanungs- und Baugesetz
+
 Art. 147
 
 Abweichungen
@@ -2357,20 +2290,13 @@ Abweichungen
 werden
 von
 Baubewilligungsbehörde zugelassen.
+Art. 148
 
 der
 
 jeweils
 
 zuständigen
-
-42
-
-Raumplanungs- und Baugesetz
-
-Art. 148
-
-710.1
 
 b) Grundsätze
 
@@ -2413,7 +2339,14 @@ keiner Sonderbewilligung der Direktion.
 3 Von der Abbruchbewilligung kann erst Gebrauch gemacht werden, wenn
 die Beschwerdefrist abgelaufen ist oder einer allfälligen Beschwerde keine
 aufschiebende Wirkung erteilt wurde.
+
+43
+
+Raumplanungs- und Baugesetz
+
 Art. 151
+
+710.1
 
 Besondere Bedingungen
 
@@ -2422,23 +2355,15 @@ Besondere Bedingungen
 auswirken, so kann die Gemeinde verlangen, dass an dessen Stelle ein
 neues Gebäude erstellt, gleichzeitig ein Bauprojekt eingereicht und
 finanzielle Sicherheiten für dessen Verwirklichung geleistet werden.
-43
-
-Raumplanungs- und Baugesetz
-
-710.1
-
 2 Artikel 172 bleibt vorbehalten.
-
 4. ABSCHNITT
 Standortbewilligung
+
 Art. 152 Allgemeines
-Handelt es sich um ein bedeutendes oder besondere Probleme
+1 Handelt es sich um ein bedeutendes oder besondere Probleme
 aufweisendes Projekt, so kann die gesuchstellende Person vor Einreichung
 des Baubewilligungsgesuchs ein Standortbewilligungsgesuch unterbreiten.
 2 Die Gemeinde kann die Einreichung eines solchen Gesuchs verlangen.
-1
-
 Art. 153
 
 Verfahren und Geltungsdauer der Standortbewilligung
@@ -2454,17 +2379,21 @@ Erteilung der Standortbewilligung entschieden wurde, kann keine
 Einsprache erhoben werden.
 10. KAPITEL
 Materialabbau
-Art. 154
 
-Vorbedingungen
-
+Art. 154 Vorbedingungen
 1 Wer eine neue Zone für den Materialabbau oder die Materialablagerung
-
 errichten oder eine solche Zone ändern will, muss gleichzeitig mit dem
 Gesuch um Abbau oder Ablagerung ein Baubewilligungsgesuch einreichen.
 2 Die Eröffnung oder Erweiterung einer Materialabbaustelle muss durch die
 Bedürfnisse der Region und der Betreiberin oder des Betreibers
 gerechtfertigt sein.
+
+44
+
+Raumplanungs- und Baugesetz
+
+710.1
+
 Art. 155
 
 Abbaubewilligung
@@ -2473,13 +2402,6 @@ a) Grundsätze
 Baubewilligungsverfahren erteilt, ist erforderlich für:
 a) jede Ausbeutung des Bodens zu Abbauzwecken;
 b) die Wiedereröffnung einer aufgegebenen Materialabbaustelle;
-
-44
-
-Raumplanungs- und Baugesetz
-
-710.1
-
 c) die Erweiterung oder Änderung des Perimeters oder der Geländeprofile
 einer bereits bewilligten Materialabbaustelle;
 d) die Deponien und die Aufschüttungen von mehr als 20 000 m3.
@@ -2490,13 +2412,8 @@ Baubewilligung erteilt.
 Baubewilligung bestimmten Abbauetappen festgelegt.
 5 Eine Abbaubewilligung kann nur erteilt werden, wenn die Bedingungen
 der Baubewilligung erfüllt sind.
-Art. 156
-
-b) Anpassung und Widerruf
-
-1
-
-Die Direktion kann die Abbaubewilligung bei erheblich veränderten
+Art. 156 b) Anpassung und Widerruf
+1 Die Direktion kann die Abbaubewilligung bei erheblich veränderten
 Verhältnissen ändern; dies gilt namentlich dann, wenn die
 Abbaubedingungen dem geltenden Recht angepasst werden müssen.
 2 Die Direktion kann die Abbaubewilligung widerrufen, wenn die
@@ -2519,13 +2436,6 @@ a) Arten
 Betreiberin oder vom Betreiber genügende finanzielle Sicherheiten, damit
 die Erfüllung ihrer Verpflichtungen, insbesondere jener im Zusammenhang
 mit der Wiederinstandsetzung des Geländes nach dem Abbau, gewährleistet
-ist. Der festgesetzte Betrag muss ebenfalls die von der
-Umweltschutzgesetzgebung verlangten Garantien decken.
-2 Von der Betreiberin oder vom Betreiber werden ferner genügende
-finanzielle Sicherheiten verlangt, damit die Wiederherstellung der
-landwirtschaftlichen Nutzbarkeit des Bodens und gegebenenfalls
-Ausgleichsmassnahmen im Zusammenhang mit einer Rodung sichergestellt
-werden können.
 
 45
 
@@ -2533,16 +2443,17 @@ Raumplanungs- und Baugesetz
 
 710.1
 
+ist. Der festgesetzte Betrag muss ebenfalls die von der
+Umweltschutzgesetzgebung verlangten Garantien decken.
+2 Von der Betreiberin oder vom Betreiber werden ferner genügende
+finanzielle Sicherheiten verlangt, damit die Wiederherstellung der
+landwirtschaftlichen Nutzbarkeit des Bodens und gegebenenfalls
+Ausgleichsmassnahmen im Zusammenhang mit einer Rodung sichergestellt
+werden können.
 3 Der Staatsrat legt den Tarif für die Garantien nach den Absätzen 1 und 2
-
 fest.
-Art. 159
-
-b) Überprüfung und Freigabe
-
-1
-
-Die finanziellen Sicherheiten werden bei jedem Gesuch um eine
+Art. 159 b) Überprüfung und Freigabe
+1 Die finanziellen Sicherheiten werden bei jedem Gesuch um eine
 Abbaubewilligung überprüft.
 2 Sie werden freigegeben, sobald die Betreiberin oder der Betreiber ihren
 Verpflichtungen nachgekommen ist.
@@ -2557,26 +2468,34 @@ verpflichtet, eine ausreichende Versicherung zur Deckung ihrer
 Haftpflichtrisiken abzuschliessen.
 2 Vor Erteilung der Baubewilligung muss die Betreiberin oder der Betreiber
 der Direktion einen Versicherungsnachweis zustellen.
-Art. 161
-
-Unterhaltskosten für Gemeindestrassen
-
-1
-
-Die Gemeinde kann für Unterhalts- und Instandstellungskosten an
+Art. 161 Unterhaltskosten für Gemeindestrassen
+1 Die Gemeinde kann für Unterhalts- und Instandstellungskosten an
 Gemeindestrassen, die durch den Materialabbau verursacht worden sind,
 einen Beitrag verlangen.
 2 Zur Gewährleistung des Beitrags kann die Gemeinde Sicherheiten
 verlangen.
-Art. 162 Jährlicher Bericht über den Stand des Materialabbaus
+Art. 162
+
+Jährlicher Bericht über den Stand des Materialabbaus
+
 Die Betreiberin oder der Betreiber muss dem Amt jedes Jahr einen Bericht
 über den Stand des Materialabbaus zustellen.
-Art. 163 Öffentlicher Charakter der Aufschüttungen
+Art. 163
+
+Öffentlicher Charakter der Aufschüttungen
+
 Die Betreiberin oder der Betreiber ist unter den in der Abbaubewilligung
 festgelegten Auflagen und nach Massgabe des Abbauprogramms
 verpflichtet, allen Unternehmen zur Ablagerung von unverschmutzten
 Aushub- und Abraummaterialien den Zugang zum Betrieb zu gewähren.
+
+46
+
+Raumplanungs- und Baugesetz
+
 Art. 164
+
+710.1
 
 Wiederinstandsetzung des Geländes
 
@@ -2588,12 +2507,6 @@ innert Jahresfrist räumen.
 2 Die Betreiberin oder der Betreiber kann die Kontrolle über die
 Instandsetzung frühestens ein Jahr nach der Wiederbewirtschaftung des
 Geländes verlangen.
-46
-
-Raumplanungs- und Baugesetz
-
-710.1
-
 11. KAPITEL
 Baupolizei
 Art. 165 Kontrolle der Arbeiten
@@ -2630,7 +2543,15 @@ Führt die Eigentümerschaft ohne Bewilligung oder in Verletzung der
 Pläne, der Bewilligungsbedingungen oder einer Schutzmassnahme Arbeiten
 aus, so ordnet die Oberamtsperson von Amtes wegen oder auf Gesuch hin
 deren vollständige oder teilweise Einstellung an.
+
+47
+
+Raumplanungs- und Baugesetz
+
+710.1
+
 2 Bei den Fällen nach Absatz 1 oder wenn widerrechtliche Bauten oder
+
 Anlagen bereits erstellt worden sind und eine nachträgliche Bewilligung
 nicht von vornherein ausgeschlossen erscheint, gewährt die
 Oberamtsperson der Eigentümerschaft eine angemessene Frist, damit diese
@@ -2640,12 +2561,6 @@ Rechtmässigkeit zuzuführen.
 Arbeiten nicht bewilligt werden, so kann die Oberamtsperson nach
 Anhören der betroffenen Personen und Organe verfügen, dass Änderungen
 und Anpassungen vorgenommen werden, die Bauwerke ganz oder teilweise
-47
-
-Raumplanungs- und Baugesetz
-
-710.1
-
 abgebrochen und das Gelände wieder hergestellt wird. Wenn die Umstände
 es erfordern, kann die Oberamtsperson ein Bezugs- oder Nutzungsverbot
 aussprechen. Die Strafmassnahmen bleiben vorbehalten.
@@ -2688,19 +2603,23 @@ Polizeimassnahmen
 Erfordert es die Sicherheit, die Hygiene oder der Kultur- oder
 Naturgüterschutz, so kann der Gemeinderat, selbst wenn ein Reglement
 fehlt, die Eigentümerschaft auffordern:
-a) ihre bebaute oder unbebaute Liegenschaft zu unterhalten;
-b) die Überreste ihres Gebäudes zu beseitigen;
-c) Deponien jeglicher Art oder eine unbenutzbare Anlage zu entfernen;
-d) baufällige, verwahrloste und ungesunde Bauten oder Anlagen zu
-befestigen, instand zu stellen, zu sanieren oder gegebenenfalls
-abzubrechen;
-
 48
 
 Raumplanungs- und Baugesetz
 
 710.1
 
+a)
+b)
+c)
+d)
+
+ihre bebaute oder unbebaute Liegenschaft zu unterhalten;
+die Überreste ihres Gebäudes zu beseitigen;
+Deponien jeglicher Art oder eine unbenutzbare Anlage zu entfernen;
+baufällige, verwahrloste und ungesunde Bauten oder Anlagen zu
+befestigen, instand zu stellen, zu sanieren oder gegebenenfalls
+abzubrechen;
 e) jede Tätigkeit zu unterlassen oder zu verlegen, die nach Lage und
 Bestimmungszweck der Liegenschaften als übermässig zu betrachten
 ist;
@@ -2727,9 +2646,8 @@ Androhung durchgeführt werden.
 3 Der Betrag der in der Schlussabrechnung zusammengestellten Kosten
 kann mit Beschwerde angefochten werden. Es kann nur Willkür gerügt
 werden.
-4 Die Kosten für die Ersatzvornahme werden durch ein unmittelbares
-gesetzliches Grundpfandrecht, das den bereits eingetragenen Pfandrechten
-im Rang vorgeht, sichergestellt.
+4 Die Kosten für die Ersatzvornahme werden durch ein gesetzliches
+Grundpfandrecht sichergestellt (Art. 324 EGZGB).
 Art. 172
 
 Wiederaufbau aus Gründen der Siedlungsgestaltung
@@ -2740,12 +2658,6 @@ eine Feuersbrunst oder auf andere Weise zerstört, so muss es wieder
 aufgebaut werden, wenn Gründe der Siedlungsgestaltung dies erfordern.
 Die Gemeinde legt in ihren Vorschriften die betreffenden Gemeindegebiete
 und die Bedingungen des Wiederaufbaus fest.
-2 Hat die Eigentümerschaft innert 2 Jahren seit dem Abbruch oder der
-Zerstörung kein Bauprojekt eingereicht, so kann die Gemeinde, nachdem
-sie sie ein letztes Mal aufgefordert hat, und wenn Gründe der
-Siedlungsgestaltung es erfordern, das Enteignungsverfahren einleiten.
-3 Die Gemeinde kann auf gleiche Weise vorgehen, wenn Gründe der
-Siedlungsgestaltung es erfordern und die Eigentümerschaft nicht innert 3
 
 49
 
@@ -2753,13 +2665,20 @@ Raumplanungs- und Baugesetz
 
 710.1
 
+2
+
+Hat die Eigentümerschaft innert 2 Jahren seit dem Abbruch oder der
+Zerstörung kein Bauprojekt eingereicht, so kann die Gemeinde, nachdem
+sie sie ein letztes Mal aufgefordert hat, und wenn Gründe der
+Siedlungsgestaltung es erfordern, das Enteignungsverfahren einleiten.
+3 Die Gemeinde kann auf gleiche Weise vorgehen, wenn Gründe der
+Siedlungsgestaltung es erfordern und die Eigentümerschaft nicht innert 3
 Jahren nach Erteilung der Bewilligung einen den genehmigten Plänen
 entsprechenden Bau beendigt hat.
 12. KAPITEL
 Strafbestimmungen
 Art. 173
 1 Mit einer Busse bis zu 50 000 Franken wird bestraft, wer:
-
 a) ohne Bewilligung oder in Verletzung der Pläne, der
 Bewilligungsbedingungen oder einer Schutzmassnahme ein Bauprojekt
 oder einen Abbruch ausführt oder ausführen lässt;
@@ -2782,18 +2701,21 @@ Ersatzforderung des Staates verhängt werden. Die Bestimmungen des
 schweizerischen Strafgesetzbuches sind sinngemäss anwendbar.
 4 Die Strafe wird von der Oberamtsperson nach dem Justizgesetz
 ausgesprochen.
-5 Wurde die Widerhandlung durch eine juristische Person, eine Kollektivoder eine Kommanditgesellschaft begangen, so können die
-Strafmassnahmen entweder auf die juristische Person beziehungsweise die
-Gesellschaft oder auf die Personen, die in deren Namen gehandelt haben
-oder hätten handeln müssen, angewandt werden.
-6 Die Strafverfolgung verjährt 5 Jahre vom Tag an, an dem die Übertretung
-begangen wurde.
+
 50
 
 Raumplanungs- und Baugesetz
 
 710.1
 
+5 Wurde die Widerhandlung durch eine juristische Person, eine Kollektiv-
+
+oder eine Kommanditgesellschaft begangen, so können die
+Strafmassnahmen entweder auf die juristische Person beziehungsweise die
+Gesellschaft oder auf die Personen, die in deren Namen gehandelt haben
+oder hätten handeln müssen, angewandt werden.
+6 Die Strafverfolgung verjährt 5 Jahre vom Tag an, an dem die Übertretung
+begangen wurde.
 IV. TITEL
 Übergangs- und Schlussbestimmungen
 13. KAPITEL
@@ -2809,7 +2731,6 @@ Anpassung der Ortspläne
 
 ihre Ortspläne anpassen.
 2 Haben die Gemeinden, deren Ortsplan ein ländliches Siedlungsgebiet im
-
 Sinne von Artikel 53 des Raumplanungs- und Baugesetzes vom 9. Mai
 1983 vorsieht, bei Ablauf der Frist weder eine Gesamtrevision noch eine
 Änderung ihres Ortsplans öffentlich aufgelegt, so sind die ländlichen
@@ -2831,6 +2752,13 @@ Inkrafttreten des vorliegenden Gesetzes im Hinblick auf die Erlangung
 einer Abbaubewilligung die erforderlichen Unterlagen beim Amt
 einzureichen. Aufgrund dieser Unterlagen können die zuständigen
 Direktionen die finanziellen Sicherheiten nach Artikel 158 neu bewerten.
+
+51
+
+Raumplanungs- und Baugesetz
+
+710.1
+
 Art. 178
 
 Änderung der Gemeindevorschriften über die
@@ -2840,15 +2768,7 @@ Ortsplänen festgelegten Ausnützungsziffern, die auf der Grundlage der
 Artikel 66 Abs. 2 und 162 des Raumplanungs- und Baugesetzes vom 9. Mai
 1983 bereits genehmigt wurden, durch die Geschossflächenziffern ersetzt
 und die entsprechenden Werte gemäss der Liste in Anhang 1 geändert.
-
-51
-
-Raumplanungs- und Baugesetz
-
-710.1
-
 2 Innert 3 Jahren nach Inkrafttreten dieses Gesetzes müssen die Gemeinden
-
 gemäss den Verfahren nach den Artikeln 10 Abs. 1 Bst. f und 148 des
 Gesetzes über die Gemeinden ihre Reglemente über die Ableitung und
 Reinigung von Abwasser, über die Wasserversorgung und über die
@@ -2866,33 +2786,40 @@ a) Gesetz über den Schutz der Kulturgüter
 Das Gesetz vom 7. November 1991 über den Schutz der Kulturgüter (SGF
 482.1) wird wie folgt geändert:
 …
+Art. 180
 
-Art. 180 b) Strassengesetz
+b) Strassengesetz
+
 Das Strassengesetz vom 15. Dezember 1967 (SGF 741.1) wird wie folgt
 geändert:
 ...
-Art. 181 c) Gesetz über die Enteignung
+Art. 181
+
+c) Gesetz über die Enteignung
+
 Das Gesetz vom 23. Februar 1984 über die Enteignung (SGF 76.1) wird
 wie folgt geändert:
 …
-Art. 182 d) Energiegesetz
+Art. 182
+
+d) Energiegesetz
+
 Das Energiegesetz vom 9. Juni 2000 (SGF 770.1) wird wie folgt geändert:
 …
+52
+
+Raumplanungs- und Baugesetz
+
 Art. 183
+
+710.1
 
 e) Verkehrsgesetz
 
 Das Verkehrsgesetz vom 20. September 1994 (SGF 780.1) wird wie folgt
 geändert:
 …
-
-52
-
-Raumplanungs- und Baugesetz
-
 Art. 184
-
-710.1
 
 f) Gesetz über den Wald und den Schutz vor Naturereignissen
 
@@ -2913,11 +2840,14 @@ Inkrafttreten und Referendum
 2 Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht jedoch
 
 nicht dem Finanzreferendum.
+
 1) Datum des Inkrafttretens: 1. Januar 2010 (StRB 27.1.2009).
 
 Genehmigung
 Die Artikel 69 Abs. 3, 74 Abs. 4 und 131 Abs. 1 sind vom Eidgenössischen
 Justiz- und Polizeidepartement am 20.4.2009 genehmigt worden.
+Die Änderung vom 8.9.2011 ist vom Eidgenössischen Justiz- und
+Polizeidepartement am 21.12.2011 genehmigt worden.
 
 53
 
