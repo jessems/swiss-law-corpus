@@ -4,8 +4,8 @@ sr: "742.122.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/187"
 title: "Ordonnance du DETEC du 5 mars 2007 sur la Commission d'arbitrage dans le domaine des chemins de fer"
 lang: "fr"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/187/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-187-20070401-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/187/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-187-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des chemins de fer
 
 742.122.7
 
-du 5 mars 2007 (Etat le 1er avril 2007)
+du 5 mars 2007 (Etat le 1er janvier 2012)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication (DETEC),
@@ -177,7 +177,7 @@ Secrétariat
 3 Les rapports de travail du personnel sont régis par la loi fédérale du 24 mars 2000
 
 sur le personnel de la Confédération2.
-4 Sur le plan administratif, le secrétariat relève de l’Office fédéral des transports.
+4 ...3
 
 Art. 9
 
@@ -187,12 +187,11 @@ Siège
 2 Le siège est le lieu de service de la présidence et du personnel du secrétariat.
 3 Il s’agit en règle générale du lieu de réunion.
 
-Art. 10
+Art. 104
 
-Comptabilité
+Budget
 
-Les ressources en personnel et en matériel nécessaires à l’exécution des tâches de la
-Commission sont définies dans le budget de l’Office fédéral des transports.
+La Commission établit son budget et le transmet au Secrétariat général du DETEC.
 Art. 11
 
 Secret de fonction
@@ -202,10 +201,28 @@ Secret de fonction
 les faits confidentiels dont ils ont connaissance lors de leur travail pour la Commission.
 2 La Commission fait office d’autorité supérieure habilitée à délivrer du secret de
 
-fonction (art. 320, ch. 2, du code pénal3) lorsqu’il s’il s’agit de l’obligation de
+fonction (art. 320, ch. 2, du code pénal5) lorsqu’il s’il s’agit de l’obligation de
 produire des pièces et de l’obligation de témoigner devant les autres autorités de la
 justice.
+
+2
+3
+4
+5
+
+RS 172.220.1
+Abrogé par le ch. I de l’O du DETEC du 2 déc. 2011, avec effet au 1er janv. 2012
+(RO 2011 6231).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 2 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6231).
+RS 311.0
+
+3
+
+742.122.7
 Art. 12
+
+Chemins de fer
 
 Tâches de la Commission
 
@@ -214,18 +231,6 @@ Tâches de la Commission
 les utilisateurs du réseau à propos de l’octroi de l’accès au réseau ou du calcul du
 prix du sillon. Les litiges peuvent concerner la conclusion d’une convention sur
 l’accès au réseau ou une convention d’accès déjà conclue.
-2
-3
-
-RS 172.220.1
-RS 311.0
-
-3
-
-742.122.7
-
-Chemins de fer
-
 2 Elle entretient des contacts avec des autorités étrangères dont les tâches sont
 analogues. Elle peut participer à l’activité de groupes de travail.
 3 Le DETEC peut charger la Commission et le président de missions spéciales en
@@ -276,36 +281,34 @@ Art. 15
 
 Prescriptions générales de la procédure
 
-1 Les art. 7 à 43 de la loi du 20 décembre 1968 sur la procédure administrative (PA)4
+1 Les art. 7 à 43 de la loi du 20 décembre 1968 sur la procédure administrative (PA)6
 
 sont applicables à la procédure d’action devant la Commission; les dispositions sur
 la procédure de recours qui s’appliquent par analogie à une procédure d’action de
 première instance, notamment les art. 52, 56, 57, 60 et 63 à 71 PA sont aussi
 valables pour la Commission.
+
+6
+
+4
+
+RS 172.021
+
+Commission d'arbitrage dans le domaine des chemins de fer
+
+742.122.7
+
 2 L’intervention
 
 accessoire, le cumul des actions, le consortage et la demande
 reconventionnelle sont admis devant la Commission. Dans ces cas-là, les art. 15, 24,
-26 et 31 de la loi fédérale du 4 décembre 1947 de procédure civile fédérale5 sont
+26 et 31 de la loi fédérale du 4 décembre 1947 de procédure civile fédérale7 sont
 applicables par analogie.
 
 3 Les mémoires doivent être présentés en un exemplaire pour la Commission et en
 
 un exemplaire pour chacune des parties adverses.
-
-4
-5
-
-4
-
-RS 172.021
-RS 273
-
-Commission d'arbitrage dans le domaine des chemins de fer
-
 Art. 16
-
-742.122.7
 
 Ouverture de la procédure
 
@@ -353,7 +356,16 @@ Décisions par voie de circulation et négociations orales
 1 Les décisions collégiales sont, en règle générale, prises par voie de circulation.
 2 S’il l’estime nécessaire, le président peut ordonner une négociation orale.
 
+7
+
+RS 273
+
+5
+
+742.122.7
 Art. 20
+
+Chemins de fer
 
 Notification de la décision et début du délai de recours
 
@@ -369,17 +381,12 @@ du collaborateur juridique du secrétariat qui a participé à la décision.
 2 Le président et le collaborateur juridique du secrétariat signent la décision.
 3 Le délai de recours commence à courir à la date de la notification écrite.
 
-5
-
-742.122.7
 Art. 21
-
-Chemins de fer
 
 Frais de procédure
 
-Les frais de la procédure sont régis par l’art. 63 PA6 et, à l’exception de l’art. 6,
-al. 2, par l’ordonnance du 10 septembre 1969 sur les frais et indemnités en procédure administrative7.
+Les frais de la procédure sont régis par l’art. 63 PA8 et, à l’exception de l’art. 6,
+al. 2, par l’ordonnance du 10 septembre 1969 sur les frais et indemnités en procédure administrative9.
 
 Section 4
 
@@ -388,8 +395,8 @@ Entrée en vigueur
 Art. 22
 La présente ordonnance entre en vigueur le 1er avril 2007.
 
-6
-7
+8
+9
 
 6
 

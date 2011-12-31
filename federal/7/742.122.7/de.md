@@ -4,15 +4,15 @@ sr: "742.122.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/187"
 title: "Verordnung des UVEK vom 5. März 2007 über die Schiedskommission im Eisenbahnverkehr"
 lang: "de"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/187/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-187-20070401-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/187/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-187-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 742.122.7
 Verordnung des UVEK
 über die Schiedskommission im Eisenbahnverkehr
-vom 5. März 2007 (Stand am 1. April 2007)
+vom 5. März 2007 (Stand am 1. Januar 2012)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation (UVEK),
@@ -46,6 +46,12 @@ Amtes unfähig erklärt worden ist. Die schweizerische Staatsangehörigkeit ist 
 erforderlich.
 2 Die Mitglieder müssen rechtskundig oder im Eisenbahnverkehr fachkundig sein.
 
+Art. 4
+
+Unvereinbarkeit
+
+Die Mitglieder dürfen weder eine Tätigkeit ausüben, welche die Erfüllung der
+Amtspflichten, die Unabhängigkeit oder das Ansehen der Kommission beeinträchtigt, noch berufsmässig Dritte vor der Kommission vertreten.
 AS 2007 1155
 1
 SR 742.122
@@ -53,15 +59,9 @@ SR 742.122
 1
 
 742.122.7
-Art. 4
+Art. 5
 
 Eisenbahnen
-
-Unvereinbarkeit
-
-Die Mitglieder dürfen weder eine Tätigkeit ausüben, welche die Erfüllung der
-Amtspflichten, die Unabhängigkeit oder das Ansehen der Kommission beeinträchtigt, noch berufsmässig Dritte vor der Kommission vertreten.
-Art. 5
 
 Unvereinbarkeit in der Person
 
@@ -128,22 +128,21 @@ Selbstständigerwerbende: 700 Franken pro Tag und 350 Franken pro Halbtag.
 2 Die Vergütung für die Beanspruchung ausserhalb von Sitzungen (Aktenstudium,
 
 Vorbereitung von Referaten etc.) erfolgt in Form zusätzlicher Taggelder. Die Präsidentin oder der Präsident legt deren Anzahl im Einzelfall fest.
+3 Der Auslagenersatz wird wie folgt geregelt:
+
+a.
+
 2
+
+Mahlzeiten und Übernachtungskosten: Spesenentschädigung analog der Vergütung für Bundesangestellte;
 
 Schiedskommission im Eisenbahnverkehr
 
 742.122.7
 
-3 Der Auslagenersatz wird wie folgt geregelt:
-
-a.
-
-Mahlzeiten und Übernachtungskosten: Spesenentschädigung analog der
-Vergütung für Bundesangestellte;
-
 b.
 
-Fahrspesen: Vergütung eines Halbpreis-Bahnbilletts 1. Klasse oder kmEntschädigung von CHF 0.50/km; Vergütung der Kosten des Halbtaxabonnementes, sofern die Gesamtkosten für den Bund geringer ausfallen;
+Fahrspesen: Vergütung eines Halbpreis-Bahnbilletts 1. Klasse oder km-Entschädigung von CHF 0.50/km; Vergütung der Kosten des Halbtaxabonnementes, sofern die Gesamtkosten für den Bund geringer ausfallen;
 
 c.
 
@@ -165,7 +164,7 @@ bestimmen das übrige Sekretariatspersonal.
 3 Das Arbeitsverhältnis des Personals richtet sich nach dem Bundespersonalgesetz
 
 vom 24. März 20002.
-4 Das Sekretariat ist administrativ dem Bundesamt für Verkehr zugeordnet.
+4 …3
 
 Art. 9
 
@@ -177,12 +176,11 @@ Sitz
 nal des Sekretariats.
 3 Er ist in der Regel der Sitzungsort.
 
-Art. 10
+Art. 104
 
-Rechnungswesen
+Voranschlag
 
-Die Personal- und Sachmittel, die zur Erfüllung der Aufgaben der Kommission
-notwendig sind, werden im Voranschlag des Bundesamtes für Verkehr eingestellt.
+Die Kommission erstellt einen Voranschlag und reicht diesen dem Generalsekretariat des UVEK ein.
 Art. 11
 
 Amtsgeheimnis
@@ -190,21 +188,27 @@ Amtsgeheimnis
 1 Die Mitglieder der Kommission und das Personal des Sekretariats sind verpflichtet,
 
 das Amtsgeheimnis über vertrauliche Tatsachen zu wahren, die ihnen in der Tätigkeit für die Kommission zur Kenntnis gelangen.
+2 Handelt es sich um die Editions- und Zeugnispflicht gegenüber anderen Behörden
 
+der Rechtspflege, so gilt die Kommission als vorgesetzte Behörde, der die Entbindung vom Amtsgeheimnis zusteht (Art. 320 Ziff. 2 Strafgesetzbuch5).
 2
+3
+4
+5
 
 SR 172.220.1
+Aufgehoben durch Ziff. I der V des UVEK vom 2. Dez. 2011, mit Wirkung seit 1. Jan.
+2012 (AS 2011 6231).
+Fassung gemäss Ziff. I der V des UVEK vom 2. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6231).
+SR 311.0
 
 3
 
 742.122.7
+Art. 12
 
 Eisenbahnen
-
-2 Handelt es sich um die Editions- und Zeugnispflicht gegenüber anderen Behörden
-
-der Rechtspflege, so gilt die Kommission als vorgesetzte Behörde, der die Entbindung vom Amtsgeheimnis zusteht (Art. 320 Ziff. 2 Strafgesetzbuch3).
-Art. 12
 
 Aufgaben der Kommission
 
@@ -261,24 +265,22 @@ Allgemeine Verfahrensvorschriften
 
 1 Für das Klageverfahren vor der Kommission gelten die Artikel 7–43 des Bundes-
 
-gesetzes vom 20. Dezember 19684 über das Verwaltungsverfahren (VwVG). Die
-3
-4
+gesetzes vom 20. Dezember 19686 über das Verwaltungsverfahren (VwVG). Die
+Bestimmungen über das Beschwerdeverfahren, die in einem erstinstanzlichen Klageverfahren sinngemäss anwendbar sind, gelten auch für die Kommission, insbesondere die Artikel 52, 56, 57, 60 und 63–71 VwVG.
+2 Nebenintervention, Klagenhäufung, Streitgenossenschaft und Widerklage sind im
+
+Verfahren vor der Kommission zulässig. In diesen Fällen gelten die Artikel 15, 24,
+6
 
 4
 
-SR 311.0
 SR 172.021
 
 Schiedskommission im Eisenbahnverkehr
 
 742.122.7
 
-Bestimmungen über das Beschwerdeverfahren, die in einem erstinstanzlichen Klageverfahren sinngemäss anwendbar sind, gelten auch für die Kommission, insbesondere die Artikel 52, 56, 57, 60 und 63–71 VwVG.
-2 Nebenintervention, Klagenhäufung, Streitgenossenschaft und Widerklage sind im
-
-Verfahren vor der Kommission zulässig. In diesen Fällen gelten die Artikel 15, 24,
-26 und 31 des Bundesgesetzes vom 4. Dezember 19475 über den Bundeszivilprozess
+26 und 31 des Bundesgesetzes vom 4. Dezember 19477 über den Bundeszivilprozess
 sinngemäss.
 3 Rechtsschriften
 
@@ -329,17 +331,7 @@ und insbesondere einen weiteren Schriftenwechsel oder eine mündliche Verhandlun
 2 Sie oder er stellt den anderen Mitgliedern, die am Entscheid mitwirken, schriftlich
 
 Antrag über die Erledigung der Klage.
-
-5
-
-SR 273
-
-5
-
-742.122.7
 Art. 19
-
-Eisenbahnen
 
 Entscheide auf dem Zirkulationsweg und mündliche Verhandlungen
 
@@ -347,7 +339,16 @@ Entscheide auf dem Zirkulationsweg und mündliche Verhandlungen
 2 Erachtet es die Präsidentin oder der Präsident für notwendig, so kann sie oder er
 
 eine mündliche Verhandlung anordnen.
+7
+
+SR 273
+
+5
+
+742.122.7
 Art. 20
+
+Eisenbahnen
 
 Eröffnung des Entscheids und Beginn der Rechtsmittelfrist
 
@@ -372,16 +373,16 @@ Art. 21
 
 Verfahrenskosten
 
-Der Verfahrenskosten richten sich nach Artikel 63 VwVG6 und, mit Ausnahme von
-Artikel 6 Absatz 2, nach der Verordnung vom 10. September 19697 über Kosten und
+Der Verfahrenskosten richten sich nach Artikel 63 VwVG8 und, mit Ausnahme von
+Artikel 6 Absatz 2, nach der Verordnung vom 10. September 19699 über Kosten und
 Entschädigungen im Verwaltungsverfahren.
 
 4. Abschnitt: Inkrafttreten
 Art. 22
 Diese Verordnung tritt am 1. April 2007 in Kraft.
 
-6
-7
+8
+9
 
 6
 
