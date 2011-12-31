@@ -1,99 +1,59 @@
 ---
 jurisdiction: "FR"
 number: "841.4.12"
-title: "Beschluss betreffend Inkraftsetzung und Einführung des Bundesgesetzes vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)"
+title: "Verordnung über die Aufsicht über die Einrichtungen der beruflichen Vorsorge"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/20926/de"
+version: "2012-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/841.4.12/versions/5578/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4785"
-format: "pdf"
+format: "lexwork"
 ---
 
 841.4.12
-Beschluss
-vom 3. Oktober 1983
 
-betreffend Inkraftsetzung und Einführung des
-Bundesgesetzes vom 25. Juni 1982 über die berufliche
-Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)
+Verordnung über die Aufsicht über die Einrichtungen der beruflichen Vorsorge
+
+vom 20.12.2011 (Fassung in Kraft getreten am 01.01.2012)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Bundesgesetz vom 25. Juni 1982 über die berufliche
-Alters-, Hinterlassenen- und Invalidenvorsorge (BVG);
-gestützt auf die Verordnung vom 29. Juni 1983 über die Beaufsichtigung
-und die Registrierung der Vorsorgeeinrichtungen (BVV 1);
-gestützt auf die Verordnung vom 29. Juni 1983 über die Inkraftsetzung und
-Einführung des Bundesgesetzes über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge;
-gestützt auf das Bundesgesetz vom 17. Dezember 1993 über die
-Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und
-Invalidenvorsorge (FZG) und die zugehörige Verordnung vom 3. Oktober
-1994 (FZV);
+
+gestützt auf die Änderung vom 19. März 2010 von Artikel 61 ff. des Bundesgesetzes vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge;
+
 in Erwägung:
-...
-Auf Antrag der Gesundheits- und Sozialfürsorgedirektion,
+
+Die Strukturreform der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge, die am 19. März 2010 von den eidgenössischen Räten verabschiedet worden ist, hat zum Zweck, die Aufsicht über die Vorsorgeeinrichtungen zu stärken. Nach Bundesrecht muss eine öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit die Aufsicht wahrnehmen. Kantone, die alleine nicht über einen ausreichenden Geschäftsumfang verfügen, um diese Voraussetzungen zu erfüllen, können sich zusammenschliessen, um regionale Aufsichtsbehörden zu schaffen.
+
+Die Schaffung einer Einrichtung, die den Anforderungen des Bundesrechts entspricht, ist im Kanton Freiburg nicht möglich. Die Aufsicht über die Einrichtungen der beruflichen Vorsorge muss daher auf regionaler Ebene organisiert werden. Zu diesem Zweck hat der Kanton Freiburg mit dem Kanton Bern einen Vertrag abgeschlossen, in dem vorgesehen ist, dass die Aufsicht über die Einrichtungen der beruflichen Vorsorge mit Sitz im Kanton Freiburg von der bernischen Aufsichtsbehörde für Vorsorgeeinrichtungen und Stiftungen übernommen wird.
+
+Auf Antrag der Sicherheits- und Justizdirektion,
 
 beschliesst:
-Art. 1
-1 Die Aufsicht über die Vorsorgeeinrichtungen gemäss Artikel 61 Abs. 1
 
-BVG und 89bis ZGB wird dem Amt für die Aufsicht über die Stiftungen
-und die berufliche Vorsorge (die Aufsichtsbehörde) übertragen.
-2 Institutionen öffentlichen Rechts sind hinsichtlich der von ihnen gemäss
-BVG getroffenen Entscheide der Aufsicht unterstellt. Sie melden diese
-Entscheide von Amtes wegen der Aufsichtsbehörde.
+###### Art. 1
 
-1
+<sup>1</sup> Die Aufsicht über die Vorsorgeeinrichtungen und die Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, wird gemäss dem Vertrag vom 1. Dezember 2011 zwischen den Kantonen Bern und Freiburg über die Aufsicht über die Einrichtungen der beruflichen Vorsorge mit Sitz im Kanton Freiburg von der bernischen Aufsichtsbehörde für Vorsorgeeinrichtungen und Stiftungen sichergestellt. Der Vertrag liegt dieser Verordnung bei.
 
-Inkraftsetzung und Einführung des BVG – B
+###### Art. 2
 
-841.4.12
+<sup>1</sup> Es werden aufgehoben:
 
-Art. 2
-1
+- a) der Beschluss vom 3. Oktober 1983 betreffend Inkraftsetzung und Einführung des Bundesgesetzes vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) (SGF 841.4.12);
+- b) der Beschluss vom 22. Dezember 1992 über die Vermögensanlage der sogenannten gewöhnlichen oder klassischen Stiftungen und der Personalfürsorgeeinrichtungen nach Artikel 89<sup>bis</sup> Abs. 1 ZGB (SGF 841.4.17).
 
-Die Aufsichtsbehörde führt die ihr gemäss Bundes- und kantonaler
-Gesetzgebung in Sachen beruflicher Vorsorge anvertrauten Aufgaben aus.
-2 Sie führt das Register der beruflichen Vorsorge.
-Art. 3
-1 Die Organe der Vorsorgeeinrichtungen erstatten der Aufsichtsbehörde zu
+###### Art. 3
 
-dem von dieser festgesetzten Zeitpunkt einen jährlichen Bericht über ihre
-Geschäftstätigkeit samt Unterlagen zur Kontrolle über Führung und
-finanzielle und versicherungsmathematische Lage der Institution.
-2
-Die
-Aufsichtsbehörde
-kann
-buchhalterische
-und
-versicherungsmathematische Expertisen der Vorsorgeeinrichtungen
-anordnen.
-Art. 3a
-1 Das Kantonsgericht beurteilt Streitigkeiten im Sinne von Artikel 73 BVG.
-2 Unter Vorbehalt der Bestimmungen des Bundesrechts bestimmt sich das
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
-Verfahren nach dem Gesetz über die Verwaltungsrechtspflege.
-3 Die Entscheide der Aufsichtsbehörde können mit Beschwerde gemäss den
+2011_151
 
-Bestimmungen des Bundesrechts angefochten werden.
-Art. 4
-1 Zuwiderhandlungen gemäss den Artikeln 75–78 BVG werden nach dem
+# Änderungstabelle – Nach Beschlussdatum
 
-Justizgesetz verfolgt und beurteilt.
-Die Aufsichtsbehörde kann gemäss Artikel 79 BVG Ordnungsbussen
-verfügen. Die Busse ist auf 50 bis 2000 Franken festgesetzt.
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 20.12.2011 | Erlass | Grunderlass | 01.01.2012 | 2011_151 |
 
-2
+# Änderungstabelle – Nach Artikel
 
-Art. 5
-1 Dieser Beschluss tritt am 1. Januar 1984 in Kraft.
-2
-
-Er ist im Amtsblatt zu veröffentlichen, in die Amtliche
-Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
-⎯⎯⎯⎯⎯⎯⎯
-
-Genehmigung
-Dieser Beschluss ist vom Bundesrat am 6.1.1984 genehmigt worden.
-
-2
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 20.12.2011 | 01.01.2012 | 2011_151 |
