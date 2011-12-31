@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1981/480_480_480"
 title: "Ordinanza del 6 maggio 1981 sulla durata del lavoro e del riposo dei conducenti professionali di veicoli leggeri per il trasporto di persone e di automobili pesanti (OLR 2)"
 short: "OLR 2"
 lang: "it"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/480_480_480/20111001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-480_480_480-20111001-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/480_480_480/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-480_480_480-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ il trasporto di persone e di automobili pesanti
 822.222
 
 (OLR2)1
-del 6 maggio 1981 (Stato 1° ottobre 2011)
+del 6 maggio 1981 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 56 e 103 della legge federale del 19 dicembre 19582
@@ -30,25 +30,24 @@ Art. 13
 
 Oggetto
 
-La presente ordinanza disciplina la durata del lavoro, della guida e del riposo dei
+1 La presente ordinanza disciplina la durata del lavoro, della guida e del riposo dei
+
 conducenti professionali di veicoli a motore per il trasporto di persone, che non
 sottostanno all’ordinanza per gli autisti, del 19 giugno 19954 (OLR 1), nonché i
 controlli cui sono assoggettati come pure gli obblighi dei datori di lavoro.
+2 Sono fatte salve le disposizioni della legge del 13 marzo 19645 sul lavoro, in particolare quelle relative alla compensazione del lavoro notturno.6
+
 Art. 2
 
 Definizioni
 
-1 Nella presente ordinanza sono usate le abbreviazioni seguenti:5
+1 Nella presente ordinanza sono usate le abbreviazioni seguenti:7
 
 a.
 
 LCStr per la legge federale del 19 dicembre 1958 sulla circolazione stradale;
 
-b.6 OETV per l’ordinanza del 19 giugno 19957 sulle esigenze tecniche per i veicoli stradali;
-c.
-
-OAV per l’ordinanza del 20 novembre 19598 sull’assicurazione dei veicoli;
-
+b.8 OETV per l’ordinanza del 19 giugno 19959 sulle esigenze tecniche per i veicoli stradali;
 RU 1981 480
 1
 Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998
@@ -61,15 +60,17 @@ Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° mag. 199
 4
 RS 822.221
 5
-Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ott. 1995
-(RU 1995 4028).
+RS 822.11
 6
+Introdotto dal n. I dell’O del 29 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3909).
+7
 Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ott. 1995
 (RU 1995 4028).
-7
-RS 741.41
 8
-RS 741.31
+Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ott. 1995
+(RU 1995 4028).
+9
+RS 741.41
 
 1
 
@@ -77,17 +78,21 @@ RS 741.31
 
 Tutela dei lavoratori
 
-d.9 OCCS per l’ordinanza del 28 marzo 200710 sul controllo della circolazione
+OAV per l’ordinanza del 20 novembre 195910 sull’assicurazione dei veicoli;
+
+c.
+
+d.11 OCCS per l’ordinanza del 28 marzo 200712 sul controllo della circolazione
 stradale;
+DATEC13 per il Dipartimento federale dell’ambiente, dei trasporti,
+dell’energia e delle comunicazioni14;
+
 e.
 
-DATEC11 per il Dipartimento federale dell’ambiente, dei trasporti,
-dell’energia e delle comunicazioni12;
+f.15 USTRA per l’Ufficio federale delle strade.
+2 Nella presente ordinanza sono usate le designazioni seguenti:16
 
-f.13 USTRA per l’Ufficio federale delle strade.
-2 Nella presente ordinanza sono usate le designazioni seguenti:14
-
-a.15 conducente, per colui che, anche se per breve tempo, guida un veicolo giusta
+a.17 conducente, per colui che, anche se per breve tempo, guida un veicolo giusta
 l’articolo 3 capoverso 1;
 b.
 
@@ -109,14 +114,11 @@ d.
 datore di lavoro, per chi in quanto proprietario d’azienda o superiore ha
 facoltà di impartire ordini al conducente;
 
-e.16 durata del lavoro, il tempo durante il quale il lavoratore deve tenersi a disposizione del datore di lavoro; essa comprende anche il solo tempo di presenza
+e.18 durata del lavoro, il tempo durante il quale il lavoratore deve tenersi a disposizione del datore di lavoro; essa comprende anche il solo tempo di presenza
 e le interruzioni inferiori a un quarto d’ora; la durata del lavoro comprende
 inoltre il tempo durante il quale il lavoratore esercita un’attività lucrativa
 presso un altro datore di lavoro;
-f.17 durata della guida, il tempo durante il quale il conducente guida un veicolo
-menzionato nell’articolo 3 capoverso 1;
 
-9
 10
 11
 12
@@ -125,9 +127,11 @@ menzionato nell’articolo 3 capoverso 1;
 15
 16
 17
+18
 
 2
 
+RS 741.31
 Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011
 (RU 2011 3909).
 RS 741.013
@@ -143,18 +147,18 @@ Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ott. 199
 (RU 1995 4028).
 Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998
 (RU 1998 1188).
-Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ott. 1995
-(RU 1995 4028).
 
 Durata del lavoro. Autisti
 
-g.
-
 822.222
+
+f.19 durata della guida, il tempo durante il quale il conducente guida un veicolo
+menzionato nell’articolo 3 capoverso 1;
+g.
 
 attività professionale, per il lavoratore la durata del lavoro, per un conducente indipendente la durata della guida;
 
-h.18 autorità di esecuzione, l’autorità competente secondo il diritto cantonale per
+h.20 autorità di esecuzione, l’autorità competente secondo il diritto cantonale per
 effettuare i controlli sulla strada e nelle aziende (art. 31 cpv. 1). Per i controlli degli organi doganali è applicabile l’articolo 4 OCCS.
 
 Capo 2: Campo d’applicazione
@@ -165,37 +169,33 @@ Principi
 1 La presente ordinanza si applica ai conducenti di autoveicoli leggeri (art. 10 cpv. 2
 
 OETV), automobili pesanti (art. 11 cpv. 2 lett. b OETV), autobus con non più di
-16 posti a sedere, oltre a quello del conducente (art. 11 cpv. 2 lett. d OETV in combinato disposto con l’art. 4 cpv. 2bis OLR 119) e quadricicli leggeri a motore, quadricicli a motore e tricicli a motore (art. 15 OETV), che sono usati per il trasporto
-professionale di persone.20
+16 posti a sedere, oltre a quello del conducente (art. 11 cpv. 2 lett. d OETV in combinato disposto con l’art. 4 cpv. 2bis OLR 121) e quadricicli leggeri a motore, quadricicli a motore e tricicli a motore (art. 15 OETV), che sono usati per il trasporto
+professionale di persone.22
 1bis Sono considerate professionali le corse effettuate regolarmente da un conducente
 o con un veicolo allo scopo di conseguire un profitto economico. Le corse sono
 regolari se effettuate almeno due volte a intervalli di tempo inferiori ai 16 giorni. Il
 profitto economico è dato qualora sia richiesto un prezzo del trasporto che superi le
-spese del veicolo nonché il rimborso delle spese del conducente.21
+spese del veicolo nonché il rimborso delle spese del conducente.23
 1ter Sono equiparati ai trasporti professionali di persone i trasporti di persone con
 
-veicoli noleggiati con autista.22
+veicoli noleggiati con autista.24
 2 Se un conducente circola all’estero con un veicolo immatricolato in Svizzera, per il
 
 quale, oltre a quello del conducente, è ammesso un numero di posti a sedere di
 8 persone al massimo, la presente ordinanza è applicabile nella misura in cui gli accordi internazionali ratificati dalla Svizzera non contengano prescrizioni più severe.
 Per conducenti di veicoli con più di 8 posti a sedere oltre a quello del conducente è
-applicabile l’OLR 1.23
-3 I conducenti che circolano in Svizzera con veicoli immatricolati all’estero (condu-
+applicabile l’OLR 1.25
 
-centi di veicoli stranieri) sono tenuti a osservare gli articoli 7–11 della presente
-ordinanza; sono fatti salvi gli accordi internazionali che la Svizzera ha ratificato.24
-4 La presente ordinanza è applicabile ai datori di lavoro soltanto nella misura in cui
-
-essa imponga loro esplicitamente obblighi.
-18
 19
 20
 21
 22
 23
 24
+25
 
+Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ott. 1995
+(RU 1995 4028).
 Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011
 (RU 2011 3909).
 RS 821.221
@@ -205,15 +205,21 @@ Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998 (RU 1
 Introdotto dal n. I dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998 (RU 1998 1188).
 Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998
 (RU 1998 1188).
-Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
-(RU 2006 1701).
 
 3
 
 822.222
-Art. 4
 
 Tutela dei lavoratori
+
+3 I conducenti che circolano in Svizzera con veicoli immatricolati all’estero (condu-
+
+centi di veicoli stranieri) sono tenuti a osservare gli articoli 7–11 della presente
+ordinanza; sono fatti salvi gli accordi internazionali che la Svizzera ha ratificato.26
+4 La presente ordinanza è applicabile ai datori di lavoro soltanto nella misura in cui
+
+essa imponga loro esplicitamente obblighi.
+Art. 4
 
 Eccezioni
 
@@ -237,14 +243,14 @@ disabili, scolari e operai;
 d.
 
 per i quali il prezzo del trasporto è incluso in altre prestazioni e il tragitto
-non superi i 50 km.25
+non superi i 50 km.27
 
-2 …26
+2 ...28
 3 Se è effettuata una corsa privata con un veicolo giusta l’articolo 3 capoverso 1,
 
-sono applicabili soltanto gli articoli 15, 16 e 23.27
+sono applicabili soltanto gli articoli 15–16a e 23.29
 4 La presente ordinanza non si applica ai conducenti sottoposti alla legislazione
-federale sul lavoro nelle imprese di trasporti pubblici28 che effettuano solo trasporti
+federale sul lavoro nelle imprese di trasporti pubblici30 che effettuano solo trasporti
 retti da detta legislazione. Se essa si applica soltanto a una parte della loro attività
 professionale, l’insieme di quest’attività non deve tuttavia superare i limiti fissati
 dalla presente ordinanza. I mezzi di controllo (art. 14) devono essere utilizzati per
@@ -258,7 +264,31 @@ Durata massima della settimana lavorativa
 1 La durata massima della settimana lavorativa comporta per il lavoratore 48 ore,
 
 nelle imprese di tassì 53 ore.
-2 …29
+2 ...31
+26
+27
+28
+29
+30
+31
+
+4
+
+Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
+(RU 2006 1701).
+Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998
+(RU 1998 1188).
+Abrogato dal n. I dell’O del 25 mar. 1998 (RU 1998 1188).
+Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012
+(RU 2011 4947).
+RS 822.21/.211
+Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998
+(RU 1998 1188).
+
+Durata del lavoro. Autisti
+
+822.222
+
 3 I lavoratori che operano a squadre devono cambiare di squadra almeno una volta
 
 ogni 6 settimane, purché essi non abbiano approvato espressamente un’altra regolamentazione.
@@ -268,28 +298,7 @@ Lavoro straordinario
 
 1 La durata massima della settimana lavorativa (art. 5 cpv. 1 e 2) può essere proro-
 
-gata di quattro ore di lavoro straordinario. Sono autorizzate due altre ore straordina25
-26
-27
-28
-29
-
-4
-
-Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998
-(RU 1998 1188).
-Abrogato dal n. I dell’O del 25 mar. 1998 (RU 1998 1188).
-Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998
-(RU 1998 1188).
-RS 822.21/.211
-Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998
-(RU 1998 1188).
-
-Durata del lavoro. Autisti
-
-822.222
-
-rie per settimana durante i periodi in cui l’azienda conosce un’intensa attività di
+gata di quattro ore di lavoro straordinario. Sono autorizzate due altre ore straordinarie per settimana durante i periodi in cui l’azienda conosce un’intensa attività di
 carattere straordinario (ad es. fluttuazioni stagionali). Tuttavia, il totale delle ore
 straordinarie prestate nel corso di un anno civile non deve superare le 208.
 2 Se un lavoratore effettua in una settimana più di quattro ore straordinarie, il suo
@@ -297,7 +306,7 @@ straordinarie prestate nel corso di un anno civile non deve superare le 208.
 datore di lavoro deve annunciarlo all’autorità d’esecuzione, in un rapporto trimestrale da presentare entro i 14 giorni che seguono la fine del trimestre.
 3 Il lavoro straordinario può essere compensato sia con un supplemento salariale ai
 
-sensi del Codice delle obbligazioni30, sia con tempo libero almeno della stessa durata. Una tale compensazione deve aver luogo entro tre mesi, a meno che il datore di
+sensi del Codice delle obbligazioni32, sia con tempo libero almeno della stessa durata. Una tale compensazione deve aver luogo entro tre mesi, a meno che il datore di
 lavoro e il lavoratore non abbiano convenuto un termine più lungo; questo termine
 non può in alcun caso superare i 12 mesi.
 Art. 7
@@ -306,12 +315,12 @@ Durata massima di guida giornaliera e settimanale
 
 1 La durata di guida entro due periodi consecutivi di riposo quotidiano (art. 9) non
 
-deve superare 9 ore. …31
+deve superare 9 ore. ...33
 2 La durata della guida nel corso di una settimana deve essere al massimo di 45 ore.
 3 Anche nel caso di lavoro straordinario (art. 6), la durata giornaliera e settimanale
 
 massima della guida non deve essere superata.
-Art. 832
+Art. 834
 
 Pause
 
@@ -327,11 +336,23 @@ deve astenersi dalla guida di un veicolo.
 5 ore e mezzo nella misura in cui non inizia, immediatamente dopo, un periodo di
 riposo quotidiano o settimanale. Durante le pause il lavoratore non può esercitare
 un’attività professionale.
-3 Le pause di lavoro vanno osservate come segue:
 
-30
-31
 32
+33
+34
+
+RS 220
+Per. abrogato dal n. I dell’O del 25 mar. 1998 (RU 1998 1188).
+Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998
+(RU 1998 1188).
+
+5
+
+822.222
+
+Tutela dei lavoratori
+
+3 Le pause di lavoro vanno osservate come segue:
 
 a.
 
@@ -343,17 +364,7 @@ b.
 per un periodo di lavoro giornaliero che superi le 7 ore, ma di 9 ore al massimo: una pausa di almeno 30 minuti o due pause di almeno 20 minuti
 ciascuna;
 
-RS 220
-Per. abrogato dal n. I dell’O del 25 mar. 1998 (RU 1998 1188).
-Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998
-(RU 1998 1188).
-
-5
-
-822.222
 c.
-
-Tutela dei lavoratori
 
 per un periodo di lavoro giornaliero che superi le 9 ore: una pausa di almeno
 un’ora o due pause di almeno 30 minuti ciascuna o tre pause di almeno
@@ -369,7 +380,7 @@ Riposo quotidiano
 1 In ogni momento della sua attività professionale, il conducente deve aver benefi-
 
 ciato di un periodo di riposo di 11 ore consecutive nelle precedenti 24 ore. Questo
-riposo può essere portato tre volte per settimana a 9 ore.33
+riposo può essere portato tre volte per settimana a 9 ore.35
 2 Nel corso di 24 ore il conducente può suddividere il riposo quotidiano in tre parti al
 
 massimo, nella misura in cui:
@@ -383,12 +394,12 @@ nessuno dei periodi comporti meno di un ora, e
 
 c.
 
-il riposo comporti in totale almeno 12 ore.34
+il riposo comporti in totale almeno 12 ore.36
 
 3 Durante il riposo quotidiano il conducente non deve esercitare alcuna attività pro-
 
 fessionale.
-Art. 1035
+Art. 1037
 Art. 11
 
 Riposo settimanale
@@ -400,14 +411,11 @@ riposo settimanale. Eccetto nei casi previsti al capoverso 2, il giorno di ripos
 deve poterlo trascorrere a domicilio.
 2 Il datore di lavoro è tenuto ad accordare annualmente, ai lavoratori che devono
 
-prestare servizio di domenica, almeno 20 giorni di riposo coincidenti con una domenica o un giorno festivo.36 Il riposo di 24 ore destinato a compensare il lavoro
-domenicale deve essere accordato durante uno dei 6 giorni feriali che immediatamente precedono o seguono la domenica lavorativa; esso non deve cominciare dopo le 06.00 e terminare prima delle 20.00. Tra due giorni di riposo
-devono esserci al massimo 12 giorni lavorativi.
+prestare servizio di domenica, almeno 20 giorni di riposo coincidenti con una dome-
 
-33
-34
 35
 36
+37
 
 6
 
@@ -416,13 +424,14 @@ Nuovo testo del per. giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1°
 Nuovo testo giusta il n. I dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998
 (RU 1998 1188).
 Abrogato dal n. I dell’O del 19 giu. 1995 (RU 1995 4028).
-Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ott. 1995
-(RU 1995 4028).
 
 Durata del lavoro. Autisti
 
 822.222
 
+nica o un giorno festivo.38 Il riposo di 24 ore destinato a compensare il lavoro
+domenicale deve essere accordato durante uno dei 6 giorni feriali che immediatamente precedono o seguono la domenica lavorativa; esso non deve cominciare dopo le 06.00 e terminare prima delle 20.00. Tra due giorni di riposo
+devono esserci al massimo 12 giorni lavorativi.
 3 Il giorno di riposo è ritenuto coincidere con una domenica o un giorno festivo se,
 
 delle 24 ore consecutive, almeno 18 cadono in una domenica o un giorno festivo.
@@ -437,7 +446,7 @@ Art. 12
 
 Semigiornata libera settimanale
 
-1 Il lavoratore la cui durata del lavoro è ripartita su più di 5 mattine e pomeriggi37
+1 Il lavoratore la cui durata del lavoro è ripartita su più di 5 mattine e pomeriggi39
 
 della settimana ha diritto, oltre al giorno di riposo settimanale, a una semigiornata
 libera per settimana.
@@ -467,35 +476,33 @@ Mezzi di controllo
 Per controllare se la durata del lavoro, della guida e del riposo sia stata osservata
 (art. 5–12), bisogna basarsi soprattutto:
 
-37
 38
+39
 
-a.
+Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ott. 1995
+(RU 1995 4028).
+RU 1981 1728
 
-sulle indicazioni registrate dal odocronografo38 (art. 15 e 16);
+7
 
+822.222
+
+Tutela dei lavoratori
+
+a.40 sulle indicazioni registrate dall’odocronografo (art. 15–16a);
 b.
 
 sulle iscrizioni fatte nel libretto di lavoro (art. 17 e 18), nei rapporti giornalieri ad uso interno delle aziende (art. 19 cpv. 1) o nelle carte di lavoro
 (art. 25 cpv. 4);
 
-RU 1981 1728
-Nuova espr. giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
-(RU 2006 1701). Di detta mod. è tenuto conto in tutto il presente testo.
-
-7
-
-822.222
 c.
-
-Tutela dei lavoratori
 
 sulle iscrizioni figuranti nel registro della durata del lavoro, della guida e del
 riposo (art. 21).
 
 Art. 15
 
-Uso dell’odocronografo
+Uso dell’odocronografo41
 
 1 Fin tanto che il conducente si trova nel veicolo o in prossimità di esso, egli deve
 
@@ -508,7 +515,7 @@ senza che sorgano dubbi.
 essere mantenuto continuamente in funzione; bisogna scegliere la posizione «Pausa»
 (posizione «0» o il simbolo «sedia»). Se la posizione «Pausa» non consente una
 distinzione univoca tra corse di carattere privato e corse professionali, il conducente
-tiene un controllo permanente delle corse private effettuate.39
+tiene un controllo permanente delle corse private effettuate.42
 3 Su domanda delle autorità d’esecuzione, il conducente deve aprire l’odocronografo
 
 e fornire le informazioni necessarie. Egli può aprirlo durante la corsa per controllare
@@ -531,27 +538,30 @@ totalità del loro lavoro quotidiano sullo stesso veicolo equipaggiato di un odo
 può permettere a ogni conducente di utilizzare un disco individuale, a condizione
 che la totalità del lavoro quotidiano compiuto dal conducente vi sia registrata e che
 ciò permetta un controllo più efficace. La validità del permesso è limitata a un anno;
-all’USTRA40 si deve inviare una copia di questo permesso. In casi particolari, esso
-può autorizzare altre eccezioni.
-3 Ogni giorno, al momento di prendere in consegna il veicolo, il conducente deve
 
-iscrivere in maniera ben visibile, sul disco dell’odocronografo che serve alla registrazione giornaliera, il suo nome e quello dell’eventuale secondo conducente, inoltre la data, il numero delle targhe del veicolo e il chilometraggio all’inizio della
-corsa. Al più tardi alla fine del lavoro, egli deve annotare il nuovo chilometraggio e
-
-39
 40
+41
+42
 
 8
 
+Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012
+(RU 2011 4947).
+Nuovo termine giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
+(RU 2006 1701). Di detta mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
 (RU 2006 1701).
-Nuova espr. giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011
-(RU 2011 3909). Di detta mod. é tenuto conto in tutto il presente testo.
 
 Durata del lavoro. Autisti
 
 822.222
 
+all’USTRA43 si deve inviare una copia di questo permesso. In casi particolari, esso
+può autorizzare altre eccezioni.
+3 Ogni giorno, al momento di prendere in consegna il veicolo, il conducente deve
+
+iscrivere in maniera ben visibile, sul disco dell’odocronografo che serve alla registrazione giornaliera, il suo nome e quello dell’eventuale secondo conducente, inoltre la data, il numero delle targhe del veicolo e il chilometraggio all’inizio della
+corsa. Al più tardi alla fine del lavoro, egli deve annotare il nuovo chilometraggio e
 il totale dei chilometri percorsi; se vi è stato un cambiamento d’autista, si dovrà rettificare l’iscrizione dei nomi.
 4 Nel caso d’odocronografo settimanale il conducente, al momento di prendere in
 consegna il veicolo, deve inserire il primo giorno di lavoro una serie settimanale
@@ -569,10 +579,7 @@ indicandone il motivo; l’USTRA riceverà copia di questa decisione.
 
 conducenti devono iscrivere il loro nome, a seconda che abbiano utilizzato la posizione «1» o «2» dell’odocronografo, accanto al nome del conducente 1 o 2; essi possono pure iscrivere il loro nome, seguito dalla concernente indicazione «1» o «2»,
 nel campo non rimasto impresso.
-6bis Se il veicolo è equipaggiato di un odocronografo giusta l’articolo 100 capoverso 1 OETV o di un odocronografo riconosciuto equivalente dall’USTRA (art. 222
-cpv. 9 lett. c OETV), in luogo degli articoli 15 capoversi 1 e 3, e 16 si applicano le
-prescrizioni di servizio degli articoli 14–14d OLR 141. In questo caso valgono inoltre
-le norme per l’uso del libretto di lavoro giusta l’articolo 15 OLR 1.42
+6bis ...44
 7 Le iscrizioni facoltative non devono rendere difficile la lettura del disco.
 8 I dischi e le serie di dischi adoperati devono essere consegnati al datore di lavoro al
 
@@ -580,6 +587,30 @@ più tardi il primo giorno di lavoro della settimana successiva e, nel caso di v
 all’estero, dopo il ritorno in Svizzera. Ogni serie di dischi dovrà essere agganciata
 assieme. I dischi e le serie di dischi devono essere classificati e conservati in ordine
 cronologico, per veicolo (art. 23 cpv. 3).
+
+43
+44
+
+Nuova espr. giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011
+(RU 2011 3909). Di detta mod. é tenuto conto in tutto il presente testo.
+Introdotto dal n. I dell’O del 19 giu. 1995 (RU 1995 4028). Abrogato dal n. I dell’O del
+12 ott. 2011, con effetto dal 1° gen. 2012 (RU 2011 4947).
+
+9
+
+822.222
+Art. 16a45
+
+Tutela dei lavoratori
+
+Odocronografo secondo l’art. 100 cpv. 1 lett. a e b OETV46
+
+Se il veicolo è equipaggiato di un odocronografo digitale secondo l’allegato I B o di
+un odocronografo analogico secondo l’allegato I del regolamento n. 3821/8547
+oppure di un odocronografo riconosciuto equivalente dal Consiglio federale (art. 222
+cpv. 9 lett. c OETV), in luogo degli articoli 14, 15 capoversi 1 e 3, 16, 17, 18, 23 e
+28 capoverso 2 della presente ordinanza, si applicano gli articoli 13–15, 16a, 18 e 21
+capoverso 2 OLR 148.
 Art. 17
 
 Libretto di lavoro
@@ -592,21 +623,7 @@ leggibile e indelebile.
 
 cente iscrive a mano le indicazioni concernenti la durata del lavoro, della guida e del
 riposo necessari per i controlli. L’USTRA decide sul contenuto, sulla presentazione
-
-41
-42
-
-RS 822.221
-Introdotto dal n. I dell’O del 19 giu. 1995 (RU 1995 4028). Nuovo testo giusta il n. I
-dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3909).
-
-9
-
-822.222
-
-Tutela dei lavoratori
-
-e sulle dimensioni del libretto di lavoro. L’USTRA delle costruzioni e della logistica43 lo fa stampare e lo mette a disposizione dei Cantoni al prezzo di costo.
+e sulle dimensioni del libretto di lavoro. L’USTRA delle costruzioni e della logistica49 lo fa stampare e lo mette a disposizione dei Cantoni al prezzo di costo.
 3 Il conducente può utilizzare soltanto un libretto di lavoro alla volta, anche se è al
 
 servizio di più di un datore di lavoro. Il libretto di lavoro è personale e non trasferibile.
@@ -627,6 +644,15 @@ pagina della copertina.
 2 Il lavoratore iscrive ogni giorno i seguenti dati nelle rubriche del foglio setti-
 
 manale:
+
+45
+46
+47
+48
+49
+
+10
+
 a.
 
 iniziando il lavoro: la durata del riposo ininterrotto che ha preceduto l’inizio
@@ -636,7 +662,17 @@ b.
 
 prima dell’inizio della corsa: il numero della targa del veicolo che conduce;
 
+Introdotto dal n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4947).
+RS 741.41
+Nella versione di cui all’all. 2 n. 14 OETV.
+RS 822.221
+Nuova denominazione secondo il DCF non pubblicato del 19 dic. 1997.
+
+Durata del lavoro. Autisti
+
 c.
+
+822.222
 
 alla fine della giornata lavorativa: l’ora in cui egli termina il lavoro.
 
@@ -668,16 +704,6 @@ se il veicolo è già stato guidato lo stesso giorno da due conducenti.
 ogni giorno la data, il numero della targa e il chilometraggio del veicolo nonché la
 durata ininterrotta del riposo che ha preceduto l’inizio del lavoro. Le iscrizioni grafiche devono essere fatte in maniera continua, cioè all’inizio del lavoro, a ogni cambiamento dell’attività (servizio al volante, altri lavori, pause e durata del riposo)
 nonché alla fine del lavoro. Le pause inferiori a 15 minuti non devono essere iscritte.
-43
-
-10
-
-Nuova denominazione secondo il DCF non pubblicato del 19 dic. 1997.
-
-Durata del lavoro. Autisti
-
-822.222
-
 Alla fine del lavoro, il conducente iscrive la durata totale di ogni genere d’attività e
 il nuovo chilometraggio, poi firma il foglio.
 6 Prima di iniziare la corsa il conducente indipendente, che deve compilare il foglio
@@ -708,6 +734,12 @@ Dispensa dall’obbligo di compilare il libretto di lavoro
 libretto di lavoro i conducenti che ogni giorno iscrivono nei rapporti ad uso interno
 dell’azienda la durata del lavoro effettuato nonché le indicazioni previste nell’articolo 18 capoversi 2 e 3. La decisione di dispensa menziona che il foglio quotidiano
 deve essere compilato nei casi previsti dall’articolo 18 capoverso 4. Questa decisione è rilasciata al nome del conducente e limitata a due anni; può essere prorogata se i
+11
+
+822.222
+
+Tutela dei lavoratori
+
 rapporti giornalieri ad uso interno dell’azienda garantiscono un controllo ineccepibile.
 2 Il conducente deve portarsi seco, con il libretto di lavoro, la decisione di dispensa
 
@@ -721,13 +753,6 @@ può essere prorogata se, durante il periodo di dispensa, il conducente ha effet
 più di 20 corse all’infuori dell’orario.
 4 Il conducente deve portar seco, con il libretto di lavoro, la decisione di dispensa
 rilasciata secondo il capoverso 3.
-
-11
-
-822.222
-
-Tutela dei lavoratori
-
 5 L’USTRA può emettere istruzioni concernenti il permesso relativo ai rapporti
 giornalieri ad uso interno dell’azienda e agli orari, conformemente ai capoversi 1 e
 3.
@@ -757,6 +782,9 @@ Registro della durata del lavoro, della guida e del riposo
 dell’odocronografo, i fogli settimanali e quotidiani del libretto di lavoro ed eventualmente i rapporti giornalieri ad uso interno dell’azienda o le carte di lavoro (art. 19
 cpv. 1, art. 25 cpv. 4), il datore di lavoro si accerta in maniera continua che le disposizioni sulla durata del lavoro, della guida e del riposo (art. 5–12) siano osservate. A
 tale scopo, egli iscrive in un registro per ogni conducente, le indicazioni seguenti:
+
+12
+
 a.
 
 la durata quotidiana della guida;
@@ -764,6 +792,10 @@ la durata quotidiana della guida;
 b.
 
 la durata complessiva del lavoro per giorno e per settimana;
+
+Durata del lavoro. Autisti
+
+822.222
 
 c.
 
@@ -791,17 +823,10 @@ guida e del riposo settimanale; il capoverso 2 è applicabile per analogia.
 libretto di lavoro, il doppio della decisione di dispensa può sostituire il registro. Ogni
 eventuale superamento della durata settimanale del lavoro, fissata nella decisione,
 deve tuttavia essere annotato nel registro.
-
-12
-
-Durata del lavoro. Autisti
-
-822.222
-
 5 Al più tardi alla fine del mese, il registro previsto nei capoversi 1 e 3 deve conte-
 
 nere tutte le iscrizioni relative al penultimo mese. Per i conducenti che lavorano
-all’estero, il registro deve essere compilato appena essi sono rientrati in Svizzera.44
+all’estero, il registro deve essere compilato appena essi sono rientrati in Svizzera.50
 6 Il datore di lavoro che fa tenere il registro da terzi è responsabile dell’esattezza
 
 delle iscrizioni.
@@ -832,6 +857,17 @@ Obbligo d’informazione
 1 Il datore di lavoro e i conducenti devono comunicare alle autorità d’esecuzione
 
 tutte le informazioni necessarie all’applicazione della presente ordinanza e ai controlli.
+50
+
+Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011
+(RU 2011 3909).
+
+13
+
+822.222
+
+Tutela dei lavoratori
+
 2 Il datore di lavoro e i conducenti indipendenti devono permettere all’autorità d’ese-
 
 cuzione di accedere all’azienda e di fare le inchieste che s’impongano.
@@ -842,10 +878,7 @@ a.
 
 il registro della durata del lavoro, della guida e del riposo (art. 21);
 
-b.
-
-i dischi e le serie di dischi settimanali dell’odocronografo (art. 16);
-
+b.51 i dischi e le serie di dischi settimanali dell’odocronografo (art. 16 e 16a);
 c.
 
 i fogli settimanali e quotidiani del libretto di lavoro e i libretti di lavoro
@@ -860,21 +893,10 @@ dispensa (art. 19 cpv. 1 e 3).
 4 Le succursali che dispongono di veicoli in maniera autonoma devono conservare
 
 questi documenti nella loro sede.
-44
-
-Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011
-(RU 2011 3909).
-
-13
-
-822.222
-
-Tutela dei lavoratori
-
 5 I documenti devono essere presentati o inviati alle autorità d’esecuzione che ne
 
 facessero richiesta.
-Art. 2445
+Art. 2452
 
 Capo 5: Disposizioni speciali
 Art. 25
@@ -887,12 +909,31 @@ in agglomerazioni urbane, delle prescrizioni deroganti agli articoli 5, 6, 8, 9,
 17, 18 e 21 e possono pure dichiarare che queste prescrizioni si applicano anche ai
 conducenti di tassì indipendenti. I Cantoni possono delegare questa competenza ai
 Comuni.
-2 …46
+2 ...53
 3 I Cantoni sorvegliano l’applicazione delle prescrizioni comunali.
 4 I Cantoni possono prescrivere che i conducenti di tassì debbano riempire, al posto
 
-del libretto di lavoro (art. 17 e 18), carte di lavoro. Le carte di lavoro devono contenere le principali indicazioni previste nel libretto di lavoro.47
-Art. 2648
+del libretto di lavoro (art. 17 e 18), carte di lavoro. Le carte di lavoro devono contenere le principali indicazioni previste nel libretto di lavoro.54
+
+51
+52
+53
+54
+
+14
+
+Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012
+(RU 2011 4947).
+Abrogato dal n. I dell’O del 19 giu. 1995 (RU 1995 4028).
+Abrogato dal n. I dell’O del 29 mar. 2006, con effetto dal 1° nov. 2006 (RU 2006 1701).
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2193).
+
+Durata del lavoro. Autisti
+
+822.222
+
+Art. 2655
 Art. 27
 
 Conducente a titolo accessorio
@@ -912,23 +953,6 @@ casalinghe, pensionati), l’autorità d’esecuzione stabilisce un numero d’o
 base di durata del lavoro, nella misura in cui ciò s’imponga a causa dell’occupazione
 nella loro professione principale o a titolo privato.
 
-45
-46
-47
-48
-
-14
-
-Abrogato dal n. I dell’O del 19 giu. 1995 (RU 1995 4028).
-Abrogato dal n. I dell’O del 29 mar. 2006, con effetto dal 1° nov. 2006 (RU 2006 1701).
-Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2193).
-Abrogato dal n. I dell’O del 19 giu. 1995 (RU 1995 4028).
-
-Durata del lavoro. Autisti
-
-822.222
-
 Capo 6:
 Disposizioni penali, perseguimento penale,
 provvedimenti amministrativi
@@ -938,23 +962,48 @@ Disposizioni penali
 
 1 Chiunque viola le disposizioni sulla durata del lavoro, della guida e del riposo
 
-(art. 5–13) è punito con la multa.49
+(art. 5–13) è punito con la multa.56
 2 È punito con la multa chiunque viola le disposizioni sul controllo (art. 15–23), in
 
-particolare chi:50
-a.51 non fa uso dei mezzi di controllo oppure non li usa correttamente;
-b.52 non mantiene l’odocronografo in funzione, lo adopera scorrettamente o falsifica le registrazioni;
-c.53 fa iscrizioni inveritiere o incomplete su un documento di controllo, in particolare sul disco dell’odocronografo, nel registro della durata del lavoro, della
+particolare chi:57
+a.58 non fa uso dei mezzi di controllo oppure non li usa correttamente;
+b.59 non mantiene l’odocronografo in funzione, lo adopera scorrettamente o falsifica le registrazioni;
+c.60 fa iscrizioni inveritiere o incomplete su un documento di controllo, in particolare sul disco dell’odocronografo, nel registro della durata del lavoro, della
 guida e del riposo, nel libretto di lavoro o nell’elenco di conducenti, oppure
 ne rende difficile la lettura;
+
+55
+56
+57
+58
+59
+60
+
+Abrogato dal n. I dell’O del 19 giu. 1995 (RU 1995 4028).
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2193).
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2193).
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2193).
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2193).
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
+(RU 2007 2193).
+
+15
+
+822.222
 d.
 
-…54
+Tutela dei lavoratori
+
+...61
 
 3 Chiunque
 
 contravviene agli obblighi o alle prescrizioni da osservare giusta le
-disposizioni speciali (art. 25 e 27) è punito con la multa.55
+disposizioni speciali (art. 25 e 27) è punito con la multa.62
 
 4 Il datore di lavoro che induce un conducente a commettere un atto punibile ai sensi
 
@@ -970,35 +1019,7 @@ stata commessa, il Cantone che l’accerta è pure competente.
 2 Il perseguimento penale deve essere portato a conoscenze dell’autorità d’esecu-
 
 zione del Cantone nel quale il veicolo è immatricolato.
-
-49
-50
-51
-52
-53
-54
-55
-
-Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2193).
-Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2193).
-Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2193).
-Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2193).
-Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
-(RU 2007 2193).
-Abrogata dal n. I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 2193).
-Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2193).
-
-15
-
-822.222
 Art. 30
-
-Tutela dei lavoratori
 
 Provvedimenti amministrativi
 
@@ -1013,11 +1034,11 @@ Compiti dei Cantoni
 
 1 I Cantoni applicano la presente ordinanza. Essi designano le autorità competenti
 
-per l’esecuzione.56
+per l’esecuzione.63
 2 Il controllo dei periodi di riposo e di lavoro sulla strada e nelle aziende è retto
 
-dall’ordinanza del 28 marzo 200757 sul controllo della circolazione stradale.58
-3 …59
+dall’ordinanza del 28 marzo 200764 sul controllo della circolazione stradale.65
+3 ...66
 4 L’autorità
 
 d’esecuzione stabilisce un elenco delle imprese aventi la loro sede
@@ -1026,9 +1047,31 @@ sociale o una succursale nel Cantone e che utilizzano veicoli menzionati nell’
 5 L’autorità d’esecuzione ha l’obbligo di esaminare le denunce per inosservanza alla
 presente ordinanza e, se risultano giustificate, di prendere i provvedimenti che si
 impongono. Se, in caso di denuncia, essa non interviene o prende provvedimenti
-insufficienti, l’autorità superiore e se necessario l’USTRA ne possono essere investiti.
+61
+62
+63
+64
+65
+66
 
-Art. 3260
+16
+
+Abrogata dal n. I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 2193).
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2193).
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
+(RU 2007 2193).
+RS 741.013
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
+(RU 2007 2193).
+Abrogato dal n. I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 2193).
+
+Durata del lavoro. Autisti
+
+822.222
+
+insufficienti, l’autorità superiore e se necessario l’USTRA ne possono essere investiti.
+Art. 3267
 
 Compiti della Confederazione
 
@@ -1039,42 +1082,24 @@ singoli casi e, per ragioni impellenti, autorizzare deroghe a singole disposizio
 2 Il DATEC può emanare istruzioni generali per l’applicazione della presente ordi-
 
 nanza.
-
-56
-57
-58
-59
-60
-
-16
-
-Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
-(RU 2007 2193).
-RS 741.013
-Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
-(RU 2007 2193).
-Abrogato dal n. I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 2193).
-Nuovo testo giusta il n. 13 dell’all. dell’O del 6 dic. 1999 sull’organizzazione del
-Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni
-(RU 2000 243).
-
-Durata del lavoro. Autisti
-
 Art. 33
-
-822.222
 
 Abrogazione del diritto precedente
 
-L’ordinanza del 18 gennaio 196661 sulla durata del lavoro e del riposo dei conducenti professionali di veicoli a motore è abrogata.
+L’ordinanza del 18 gennaio 196668 sulla durata del lavoro e del riposo dei conducenti professionali di veicoli a motore è abrogata.
 Art. 34
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° settembre 1981.
 
-61
+67
 
+68
+
+Nuovo testo giusta il n. 13 dell’all. dell’O del 6 dic. 1999 sull’organizzazione del
+Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni
+(RU 2000 243).
 [RU 1966 39, 1969 811 art. 36 n. 2, 1973 949, 1975 375]
 
 17
