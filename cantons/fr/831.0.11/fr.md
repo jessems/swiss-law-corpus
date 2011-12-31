@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "831.0.11"
 title: "Ausführungsreglement zum Sozialhilfegesetz"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/23977/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/23978/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5404"
 format: "pdf"
 ---
@@ -23,8 +23,11 @@ sociales,
 
 Arrête :
 Art. 1
+
 Propres moyens (art. 3 LASoc)
+
 1 Sont considérés comme propres moyens notamment les revenus nets du
+
 travail, les prestations d’assurances sociales, les ressources provenant de
 l’obligation d’entretien et de la dette alimentaire ainsi que la fortune et ses
 revenus.
@@ -116,8 +119,8 @@ Aide matérielle (art. 18 al. 2 let. b LASoc)
 
 1 Les demandes d’aide matérielle sont examinées par le service social.
 2 Le service social se fonde sur les normes de calcul de l’aide matérielle
-édictées par le Conseil d’Etat.
 
+édictées par le Conseil d’Etat.
 Art. 9
 
 Avis d’aide sociale (art. 18 al. 2 let. d LASoc)
@@ -145,10 +148,9 @@ Art. 11
 Rapport d’activités (art. 18 al. 2 let. f LASoc)
 
 1 La Direction détermine le contenu du rapport annuel d’activités.
-2 Le
-
-service social envoie son rapport d’activités jusqu’au 31 mars de
+2 Le service social envoie son rapport d’activités jusqu’au 31 mars de
 chaque année.
+
 Art. 12
 
 Commission paritaire d’arbitrage (art. 18a al. 4 LASoc)
@@ -169,8 +171,9 @@ Aide sociale – R
 
 de la commission paritaire et de la procédure. Les dispositions du code de
 procédure et de juridiction administrative (CPJA) sont réservées.
-4 Les membres sont indemnisés conformément à l’arrêté du 28 novembre
-1983 sur les indemnités dues aux membres des commissions de l’Etat.
+4 Les membres sont indemnisés conformément à l’ordonnance concernant la
+rémunération des membres des commissions de l’Etat.
+
 Art. 13
 b) Procédure
 1 Constitue une procédure de transfert le passage, pour un demandeur ou
@@ -222,19 +225,19 @@ récapitulatifs et des comptes individuels de l’aide matérielle présentés p
 les Services sociaux ainsi que les modalités d’application nécessaires.
 2 Il fixe les données statistiques qui doivent lui être transmises.
 Art. 17
+
 Catalogue des mesures d’insertion sociale (art. 22 al. 1 LASoc)
+
 1 En complément au concept des mesures d’insertion sociale, la Direction
+
 transmet aux services sociaux, aux tiers organisateurs et aux milieux
 intéressés un catalogue de mesures d’insertion sociale.
 2 Les services sociaux, les tiers organisateurs et les milieux intéressés
 soumettent au Service de l’action sociale, en vue de leur validation par ce
 dernier, des propositions de mesures d’insertion sociale.
 Art. 18
-
 Remboursement (art. 29 et 30 LASoc)
-
 1 Le service social soumet, pour décision, à la commission sociale ou au
-
 Service de l’action sociale les cas où le remboursement de l’aide matérielle
 entre en considération.
 2 Lorsqu’une aide matérielle a été accordée à titre d’avance sur des
