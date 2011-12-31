@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "212.152"
 title: "Verordnung über die Aufsicht über Stiftungen und Vorsorgeeinrichtungen"
 lang: "de"
-version: "2009-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/212.152/versions/3426/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/212.152/versions/3963/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16211"
 format: "lexwork"
 ---
@@ -15,31 +15,31 @@ Verordnung über die Aufsicht über Stiftungen und Vorsorgeeinrichtungen
 
 (VASV)
 
-Vom 19.10.1998 (Stand 01.01.2009)
+Vom 19.10.1998 (Stand 01.01.2012)
 
 Der Regierungsrat des Kantons Solothurn
 
-gestützt auf Artikel 84 Absatz 2 des Schweizerischen Zivilgesetzbuches (ZGB)[^1], Artikel 97 Absatz 2 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 1982[^2] und § 50 Absatz 1 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches (EG ZGB) vom 4. April 1954[^3]
+gestützt auf Artikel 84 Absatz 2 des Schweizerischen Zivilgesetzbuches (ZGB)[^1], Artikel 97 Absatz 2 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 1982[^2] und §§ 3, 5 und 14 Absatz 2 des Einführungsgesetzes über die BVG- und Stiftungsaufsicht (EG Stiftungsaufsicht) vom 8. November 2011[^3]\*
 
 beschliesst:
 
 # 1. Geltungsbereich
 
-###### § 1
+###### § 1 Geltungsbereiche der Stiftungsaufsicht\*
 
 <sup>1</sup> Diese Verordnung regelt die Aufsicht über:
 
-- a) Stiftungen im Sinne von Artikel 80 - 89 ZGB, die nach ihrer Bestimmung dem Kanton Solothurn oder einem Teil davon angehören;
-- a<sup>bis</sup>)\* die selbstständigen öffentlichrechtlichen Stiftungen, die nach ihrer Bestimmung dem Kanton Solothurn, einem Teil davon oder einer Gemeinde angehören;
-- b) Personalfürsorgestiftungen im Sinne von Artikel 89<sup>bis</sup> ZGB und Vorsorgeeinrichtungen im Sinne von Artikel 48 BVG, die ihren Sitz im Kanton Solothurn haben und nicht vom Bund beaufsichtigt werden.
+- a)\* klassische Stiftungen im Sinne von Artikel 80 - 89 ZGB, die nach ihrer Bestimmung dem Kanton Solothurn oder einem Teil davon angehören;
+- a<sup>bis</sup>)\* die selbständigen öffentlich-rechtlichen Stiftungen, die nach ihrer Bestimmung dem Kanton Solothurn, einem Teil davon oder einer Gemeinde angehören;
+- b)\* Personalfürsorgestiftungen im Sinne von Artikel 89<sup>bis</sup> ZGB und Vorsorgeeinrichtungen im Sinne von Artikel 48 BVG, die ihren Sitz im Kanton Solothurn haben.
 
 <sup>2</sup> Die Verordnung ist nicht anwendbar auf kirchliche Stiftungen und auf Familienstiftungen (Art. 87 ZGB).
 
 # 2. Aufsichtsbehörde
 
-###### § 2\* Amt für berufliche Vorsorge und Stiftungsaufsicht
+###### § 2\* Aufsichtsbehörde\*
 
-<sup>1</sup> Das Amt für Berufliche Vorsorge und Stiftungsaufsicht führt in Vertretung des Volkswirtschaftsdepartements die Aufsicht über alle Stiftungen und Vorsorgeeinrichtungen im Sinne von § 1 dieser Verordnung.
+<sup>1</sup> Die BVG- und Stiftungsaufsicht erfüllt als öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit die Aufsichtsaufgaben bei den Stiftungen und Vorsorgeeinrichtungen im Sinne von § 1 dieser Verordnung.\*
 
 # 3. Stiftungsaufsicht im allgemeinen
 
@@ -66,7 +66,7 @@ beschliesst:
 
 <sup>2</sup> Sie prüft
 
-- a) die Organisation der Stiftungen und der Vorsorgeeinrichtungen (Artikel 81 Absatz 2, Artikel 83d Artikel 89<sup>bis</sup> Absatz 6 ZGB und Artikel 51 BVG);
+- a)\* die Organisation der Stiftungen und der Vorsorgeeinrichtungen (Artikel 81 Absatz 2, Artikel 83d, Artikel 89<sup>bis</sup> Absatz 6 ZGB, Artikel 51 und Artikel 51a BVG);
 - b) die Vermögensverwendung (Artikel 84 Absatz 2 ZGB);
 - c) die Anlage des Vermögens, soweit diese Kontrolle nicht der Revisionsstelle obliegt.
 
@@ -79,28 +79,29 @@ beschliesst:
 - c) Ersatzvornahmen anordnen,
 - d) Organe ernennen, ersetzen, ermahnen, verwarnen und abberufen,
 - e) Entscheide der Organe aufheben,
-- f) eine Revisionsstelle ernennen,
-- g) eine ordentliche Revision verlangen (Artikel 83b Absatz 4 ZGB),
-- h) in den gesetzlich vorgesehenen Fällen Bussen aussprechen,
-- i) Strafanzeigen erstatten.
+- f)\* eine kommissarische Verwaltung einsetzen,
+- g)\* eine Revisionsstelle ernennen,
+- h)\* eine ordentliche Revision verlangen (Artikel 83b Absatz 4 ZGB),
+- i)\* in den gesetzlich vorgesehenen Fällen Bussen aussprechen,
+- j)\* Strafanzeigen erstatten.
 
-<sup>2</sup> Die Aufsichtsbehörde kann jederzeit von sich aus oder auf Anzeige Dritter vom Stiftungsrat Auskunft und die Herausgabe von sachdienlichen Unterlagen verlangen.
+<sup>2</sup> Die Aufsichtsbehörde kann jederzeit von sich aus oder auf Anzeige Dritter vom Stiftungsrat, der Revisionsstelle und vom Experten für berufliche Vorsorge Auskunft und die Herausgabe von sachdienlichen Unterlagen verlangen.\*
 
 <sup>3</sup> Die Kosten für aufsichtrechtliche Massnahmen gehen zulasten der betroffenen Stiftung.
 
 ###### § 5<sup>bis</sup>\* Verzeichnisse
 
-<sup>1</sup> Die Aufsichtsbehörde führt ein Verzeichnis über alle Stiftungen, die der kantonalen Aufsicht unterstehen.
+<sup>1</sup> Die Aufsichtsbehörde führt ein Verzeichnis über alle beaufsichtigten klassischen und selbständigen öffentlich-rechtlichen Stiftungen nach § 1 Absatz 1 a) und a<sup>bis</sup>). Das Verzeichnis enthält Name, Sitz und Zweck der Stiftungen sowie das Datum der Errichtung der Stiftung und der Aufsichtsübernahme.\*
 
-<sup>2</sup> Das Verzeichnis enthält Name, Sitz und Zweck der Stiftungen sowie das Datum der Errichtung der Stiftung und der Aufsichtsübernahme.
+<sup>2</sup> Die Aufsichtsbehörde führt das kantonale Register für die berufliche Vorsorge (Artikel 48 BVG und Artikel 3 Absatz 2 a. BVV 1) und das Verzeichnis über die nicht registrierten Vorsorgeeinrichtungen sowie der Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen (Artikel 3 Absatz 2 b. BVV 1).\*
 
-<sup>3</sup> Eine Stiftung kann schriftlich beantragen, dass die im Verzeichnis erfassten Daten der betreffenden Stiftung nicht an Dritte herausgegeben werden.
+<sup>3</sup> Die Verzeichnisse nach Absatz 1 und 2 sind öffentlich und werden im Internet publiziert. Eine Stiftung kann schriftlich beantragen, dass die im Verzeichnis nach Absatz 1 erfassten Daten der betreffenden Stiftung nicht an Dritte bekannt gegeben werden.\*
 
 <sup>4</sup> Die Aufsichtsbehörde führt das kantonale Register für die Berufliche Vorsorge (Artikel 48 BVG).
 
 ###### § 6\* Vermögensverwaltung
 
-<sup>1</sup> Die Stiftungen und Vorsorgeeinrichtungen verwalten ihr Vermögen nach den Grundsätzen einer sorgfältigen Kapitalanlage (Sicherheit, genügender Ertrag der Anlage, angemessene Verteilung der Risiken, Deckung des voraussehbaren Bedarfs an flüssigen Mitteln) und nach den entsprechenden gesetzlichen Vorschriften (BVG, Verordnung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 18. April 1984 (BVV2)[^4].
+<sup>1</sup> Die Stiftungen und Vorsorgeeinrichtungen verwalten ihr Vermögen nach den Grundsätzen einer sorgfältigen Kapitalanlage (Sicherheit, genügender Ertrag der Anlage, angemessene Verteilung der Risiken, Deckung des voraussehbaren Bedarfs an flüssigen Mitteln) und nach den entsprechenden gesetzlichen Vorschriften (BVG, Verordnung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 18. April 1984 (BVV 2)[^4].\*
 
 ###### § 7\* Berichterstattung und Rechnungsablage
 
@@ -109,8 +110,10 @@ beschliesst:
 - a) die vom Stiftungsrat genehmigte, rechtsgültig unterzeichnete Jahresrechnung mit Bilanz, Betriebsrechnung und Anhang mit den Vorjahreszahlen,
 - b) ein Verzeichnis der Vermögensanlagen,
 - c) den Bericht der Revisionsstelle,
-- d) in Verzeichnis der personellen Zusammensetzung ihrer Organe mit dem Hinweis über die Zeichnungsberechtigung,
-- e) einen Tätigkeitsbericht.
+- d)\* gegebenenfalls den umfassenden Bericht nach Artikel 728b Absatz 1 OR [^5]
+- e)\* ein Verzeichnis der personellen Zusammensetzung ihrer Organe mit dem Hinweis über die Zeichnungsberechtigung,
+- f)\* einen Tätigkeitsbericht,
+- g)\* bei mehrheitlich durch die Stiftung beherrschten Gesellschaften auch die Jahresrechnung und den Bericht der Revisionsstelle der beherrschten Gesellschaft und gegebenenfalls die Konzernrechnung.
 
 <sup>2</sup> Für die Buchführung gilt Artikel 83a ZGB.
 
@@ -120,7 +123,7 @@ beschliesst:
 
 <sup>2</sup> Ist die Stiftung von der Pflicht, eine Revisionsstelle zu bezeichnen, befreit, so muss sie jährlich die nach § 7 Absatz 1 verlangten Unterlagen einreichen. Ausserdem muss sie bestätigen:
 
-- a) dass die Jahresrechnung vollständig ist und alle relevanten Geschäftsfälle und Sachverhalte gesetzeskonform abbildet sind (Vollständigkeitserklärung),
+- a)\* dass die Jahresrechnung vollständig ist und alle relevanten Geschäftsfälle und Sachverhalte gesetzeskonform abgebildet sind (Vollständigkeitserklärung),
 - b) die Bilanz zu Verkehrswerten erstellt ist,
 - c) das Vermögen dem Zweck entsprechend verwendet worden ist und
 - d) die Voraussetzungen für die Befreiung weiterhin gegeben sind.
@@ -151,7 +154,7 @@ beschliesst:
 
 <sup>1</sup> Die §§ 3 - 8 gelten sinngemäss auch für die öffentlichrechtlichen Stiftungen nach § 1 Buchstabe a<sup>bis</sup> dieser Verordnung.
 
-# 4. Besondere Bestimmungen für Personal-fürsorgestiftungen und für Vorsorge-einrichtungen
+# 4. Besondere Bestimmungen für Personalfürsorgestiftungen und für Vorsorgeeinrichtungen\*
 
 ###### § 9 Geltungsbereich
 
@@ -159,45 +162,40 @@ beschliesst:
 
 <sup>2</sup> Für Vorsorgeeinrichtungen in anderer Rechtsform gilt Abschnitt III (§§ 3 - 8) sinngemäss; zusätzlich gelten die Bestimmungen dieses Abschnittes.
 
-<sup>3</sup> Der Anhang hat den Fachrichtlinien Swiss GAAP FER Nr. 26 zu entsprechen und muss insbesondere auch enthalten:\*
-
-- a) die personelle Zusammensetzung der Organe mit dem Hinweis auf die Zeichnungsberechtigung und die Angabe, wer die Arbeitgeber- und wer die Arbeitnehmerseite vertritt,
-- b) die Zusammensetzung des Vermögens nach Anlagekategorien, sofern sie
-- c) nicht aus der Bilanz ersichtlich ist,
-- d) die Feststellung, dass die Vermögenswerte sowohl während des Jahres als auch am Stichtag weder verpfändet noch sonst wie belastet waren,
-- e) den Ausweis der im Berichtsjahr fällig gewordenen reglementarischen Arbeitgeber- und Arbeitnehmerbeiträge, je in einer Summe.
+<sup>3</sup> …\*
 
 ###### § 10 Berichterstattung und Rechnungsablage
 
-<sup>1</sup> Personalfürsorgestiftungen und Vorsorgeeinrichtungen reichen der Aufsichtsbehörde alljährlich innert 6 Monaten seit Ablauf des Rechnungsjahres ein:
+<sup>1</sup> Personalfürsorgestiftungen und Vorsorgeeinrichtungen in anderer Rechtsform reichen der Aufsichtsbehörde alljährlich innert 6 Monaten seit Ablauf des Rechnungsjahres ein:\*
 
 - a) die Jahresrechnung, bestehend aus Bilanz, Betriebsrechnung und Anhang, mit den Vorjahreszahlen;
-- b) den Bericht der Kontrollstelle;
-- c) gegebenenfalls den Bericht des anerkannten Experten für berufliche Vorsorge;
-- d) einen Bericht über die Geschäftstätigkeit.
+- b)\* den Bericht der Revisionsstelle;
+- c)\* gegebenenfalls den erläuternden Bericht der Revisionsstelle an das oberste Organ der Vorsorgeeinrichtung nach Artikel 52c Absatz 3 BVG;
+- d)\* gegebenenfalls den Bericht des anerkannten Experten für berufliche Vorsorge;
+- e)\* einen Bericht über die Geschäftstätigkeit.
 
-<sup>2</sup> Der Anhang muss insbesondere enthalten:
+<sup>2</sup> Der Anhang hat den Fachrichtlinien Swiss GAAP FER Nr. 26 zu entsprechen und muss insbesondere auch enthalten:\*
 
 - a) die personelle Zusammensetzung der Organe mit Hinweis auf die Zeichnungsberechtigung und mit der Angabe, wer die Arbeitgeber- und wer die Arbeitnehmerseite vertritt;
-- b) die Zusammensetzung des Vermögens nach Anlagekategorien, sofern nicht aus der Bilanz ersichtlich;
+- b)\* die Zusammensetzung des Vermögens nach Anlagekategorien, sofern sie nicht aus der Bilanz ersichtlich ist;
 - c) die Feststellung, dass die Vermögenswerte sowohl während des Jahres als auch am Stichtag weder verpfändet noch sonstwie belastet waren;
 - d) den Ausweis der im Berichtsjahr fällig gewordenen reglementarischen Arbeitgeber- und Arbeitnehmerbeiträge, je in einer Summe.
 
-<sup>3</sup> Die Aufsichtsbehörde kann zusätzliche Unterlagen verlangen.
+<sup>3</sup> …\*
 
 # 5. Rechtspflege
 
 ###### § 11
 
-<sup>1</sup> Gegen Verfügungen der Aufsichtsbehörde kann beim Verwaltungsgericht Beschwerde geführt werden, soweit Bundesrecht nichts anderes vorschreibt (§ 51 EG ZGB).
+<sup>1</sup> Gegen Verfügungen der Aufsichtsbehörde kann beim Verwaltungsgericht Beschwerde geführt werden, soweit Bundesrecht nichts anderes vorschreibt (§ 17 EG Stiftungsaufsicht).\*
 
-<sup>2</sup> Gegen Entscheide des Regierungsrates kann beim Verwaltungsgericht Beschwerde geführt werden (§ 52 Abs. 1 EG ZGB).
+<sup>2</sup> Gegen Entscheide des Regierungsrates kann beim Verwaltungsgericht Beschwerde geführt werden (§ 17 EG Stiftungsaufsicht).\*
 
 # 6. Schlussbestimmung
 
 ###### § 12
 
-<sup>1</sup> Die Verordnung über die Stiftungsaufsicht vom 2. Dezember 1980[^5] mit Anhang ist aufgehoben.
+<sup>1</sup> Die Verordnung über die Stiftungsaufsicht vom 2. Dezember 1980[^6] mit Anhang ist aufgehoben.
 
 <sup>2</sup> Diese Verordnung tritt am 1. Januar 1999 in Kraft. Vorbehalten ist das Einspruchsrecht des Kantonsrates.
 
@@ -225,28 +223,99 @@ GS 94, 589
 | 16.12.2008 | 01.01.2009 | § 7<sup>ter</sup> | eingefügt | - |
 | 16.12.2008 | 01.01.2009 | § 8<sup>bis</sup> | eingefügt | - |
 | 16.12.2008 | 01.01.2009 | § 9 Abs. 3 | eingefügt | - |
+| 06.03.2012 | 01.01.2012 | Ingress | geändert | GS 2012, 14 |
+| 06.03.2012 | 01.01.2012 | § 1 | Sachüberschrift geändert | GS 2012, 14 |
+| 06.03.2012 | 01.01.2012 | § 1 Abs. 1, a) | geändert | GS 2012, 14 |
+| 06.03.2012 | 01.01.2012 | § 1 Abs. 1, a<sup>bis</sup>) | geändert | GS 2012, 14 |
+| 06.03.2012 | 01.01.2012 | § 1 Abs. 1, b) | geändert | GS 2012, 14 |
+| 06.03.2012 | 01.01.2012 | § 2 | Sachüberschrift geändert | GS 2012, 14 |
+| 06.03.2012 | 01.01.2012 | § 2 Abs. 1 | geändert | GS 2012, 14 |
+| 06.03.2012 | 01.01.2012 | § 4<sup>bis</sup> Abs. 2, a) | geändert | GS 2012, 14 |
+| 06.03.2012 | 01.01.2012 | § 5 Abs. 1, f) | geändert | GS 2012, 14 |
+| 06.03.2012 | 01.01.2012 | § 5 Abs. 1, g) | geändert | GS 2012, 14 |
+| 06.03.2012 | 01.01.2012 | § 5 Abs. 1, h) | geändert | GS 2012, 14 |
+| 06.03.2012 | 01.01.2012 | § 5 Abs. 1, i) | geändert | GS 2012, 14 |
+| 06.03.2012 | 01.01.2012 | § 5 Abs. 1, j) | eingefügt | GS 2012, 14 |
+| 06.03.2012 | 01.01.2012 | § 5 Abs. 2 | geändert | GS 2012, 14 |
+| 06.03.2012 | 01.01.2012 | § 5<sup>bis</sup> Abs. 1 | geändert | GS 2012, 14 |
+| 06.03.2012 | 01.01.2012 | § 5<sup>bis</sup> Abs. 2 | geändert | GS 2012, 14 |
+| 06.03.2012 | 01.01.2012 | § 5<sup>bis</sup> Abs. 3 | geändert | GS 2012, 14 |
+| 06.03.2012 | 01.01.2012 | § 6 Abs. 1 | geändert | GS 2012, 14 |
+| 06.03.2012 | 01.01.2012 | § 7 Abs. 1, d) | geändert | GS 2012, 14 |
+| 06.03.2012 | 01.01.2012 | § 7 Abs. 1, e) | geändert | GS 2012, 14 |
+| 06.03.2012 | 01.01.2012 | § 7 Abs. 1, f) | eingefügt | GS 2012, 14 |
+| 06.03.2012 | 01.01.2012 | § 7 Abs. 1, g) | eingefügt | GS 2012, 14 |
+| 06.03.2012 | 01.01.2012 | § 7<sup>bis</sup> Abs. 2, a) | geändert | GS 2012, 14 |
+| 06.03.2012 | 01.01.2012 | Titel 4. | geändert | GS 2012, 14 |
+| 06.03.2012 | 01.01.2012 | § 9 Abs. 3 | aufgehoben | GS 2012, 14 |
+| 06.03.2012 | 01.01.2012 | § 10 Abs. 1 | geändert | GS 2012, 14 |
+| 06.03.2012 | 01.01.2012 | § 10 Abs. 1, b) | geändert | GS 2012, 14 |
+| 06.03.2012 | 01.01.2012 | § 10 Abs. 1, c) | geändert | GS 2012, 14 |
+| 06.03.2012 | 01.01.2012 | § 10 Abs. 1, d) | geändert | GS 2012, 14 |
+| 06.03.2012 | 01.01.2012 | § 10 Abs. 1, e) | eingefügt | GS 2012, 14 |
+| 06.03.2012 | 01.01.2012 | § 10 Abs. 2 | geändert | GS 2012, 14 |
+| 06.03.2012 | 01.01.2012 | § 10 Abs. 2, b) | geändert | GS 2012, 14 |
+| 06.03.2012 | 01.01.2012 | § 10 Abs. 3 | aufgehoben | GS 2012, 14 |
+| 06.03.2012 | 01.01.2012 | § 11 Abs. 1 | geändert | GS 2012, 14 |
+| 06.03.2012 | 01.01.2012 | § 11 Abs. 2 | geändert | GS 2012, 14 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.10.1998 | 01.01.1999 | Erstfassung | GS 94, 589 |
+| Ingress | 06.03.2012 | 01.01.2012 | geändert | GS 2012, 14 |
+| § 1 | 06.03.2012 | 01.01.2012 | Sachüberschrift geändert | GS 2012, 14 |
+| § 1 Abs. 1, a) | 06.03.2012 | 01.01.2012 | geändert | GS 2012, 14 |
 | § 1 Abs. 1, a<sup>bis</sup>) | 16.12.2008 | 01.01.2009 | eingefügt | - |
+| § 1 Abs. 1, a<sup>bis</sup>) | 06.03.2012 | 01.01.2012 | geändert | GS 2012, 14 |
+| § 1 Abs. 1, b) | 06.03.2012 | 01.01.2012 | geändert | GS 2012, 14 |
 | § 2 | 16.12.2008 | 01.01.2010 | totalrevidiert | - |
+| § 2 | 06.03.2012 | 01.01.2012 | Sachüberschrift geändert | GS 2012, 14 |
+| § 2 Abs. 1 | 06.03.2012 | 01.01.2012 | geändert | GS 2012, 14 |
 | § 3 Abs. 1 | 16.12.2008 | 01.01.2009 | geändert | - |
 | § 3 Abs. 3 | 16.12.2008 | 01.01.2009 | eingefügt | - |
 | § 4<sup>bis</sup> | 16.12.2008 | 01.01.2009 | eingefügt | - |
+| § 4<sup>bis</sup> Abs. 2, a) | 06.03.2012 | 01.01.2012 | geändert | GS 2012, 14 |
 | § 5 | 16.12.2008 | 01.01.2009 | totalrevidiert | - |
+| § 5 Abs. 1, f) | 06.03.2012 | 01.01.2012 | geändert | GS 2012, 14 |
+| § 5 Abs. 1, g) | 06.03.2012 | 01.01.2012 | geändert | GS 2012, 14 |
+| § 5 Abs. 1, h) | 06.03.2012 | 01.01.2012 | geändert | GS 2012, 14 |
+| § 5 Abs. 1, i) | 06.03.2012 | 01.01.2012 | geändert | GS 2012, 14 |
+| § 5 Abs. 1, j) | 06.03.2012 | 01.01.2012 | eingefügt | GS 2012, 14 |
+| § 5 Abs. 2 | 06.03.2012 | 01.01.2012 | geändert | GS 2012, 14 |
 | § 5<sup>bis</sup> | 16.12.2008 | 01.01.2009 | eingefügt | - |
+| § 5<sup>bis</sup> Abs. 1 | 06.03.2012 | 01.01.2012 | geändert | GS 2012, 14 |
+| § 5<sup>bis</sup> Abs. 2 | 06.03.2012 | 01.01.2012 | geändert | GS 2012, 14 |
+| § 5<sup>bis</sup> Abs. 3 | 06.03.2012 | 01.01.2012 | geändert | GS 2012, 14 |
 | § 6 | 16.12.2008 | 01.01.2009 | totalrevidiert | - |
+| § 6 Abs. 1 | 06.03.2012 | 01.01.2012 | geändert | GS 2012, 14 |
 | § 7 | 16.12.2008 | 01.01.2009 | totalrevidiert | - |
+| § 7 Abs. 1, d) | 06.03.2012 | 01.01.2012 | geändert | GS 2012, 14 |
+| § 7 Abs. 1, e) | 06.03.2012 | 01.01.2012 | geändert | GS 2012, 14 |
+| § 7 Abs. 1, f) | 06.03.2012 | 01.01.2012 | eingefügt | GS 2012, 14 |
+| § 7 Abs. 1, g) | 06.03.2012 | 01.01.2012 | eingefügt | GS 2012, 14 |
 | § 7<sup>bis</sup> | 16.12.2008 | 01.01.2009 | eingefügt | - |
+| § 7<sup>bis</sup> Abs. 2, a) | 06.03.2012 | 01.01.2012 | geändert | GS 2012, 14 |
 | § 7<sup>ter</sup> | 16.12.2008 | 01.01.2009 | eingefügt | - |
 | § 8<sup>bis</sup> | 16.12.2008 | 01.01.2009 | eingefügt | - |
+| Titel 4. | 06.03.2012 | 01.01.2012 | geändert | GS 2012, 14 |
 | § 9 Abs. 3 | 16.12.2008 | 01.01.2009 | eingefügt | - |
+| § 9 Abs. 3 | 06.03.2012 | 01.01.2012 | aufgehoben | GS 2012, 14 |
+| § 10 Abs. 1 | 06.03.2012 | 01.01.2012 | geändert | GS 2012, 14 |
+| § 10 Abs. 1, b) | 06.03.2012 | 01.01.2012 | geändert | GS 2012, 14 |
+| § 10 Abs. 1, c) | 06.03.2012 | 01.01.2012 | geändert | GS 2012, 14 |
+| § 10 Abs. 1, d) | 06.03.2012 | 01.01.2012 | geändert | GS 2012, 14 |
+| § 10 Abs. 1, e) | 06.03.2012 | 01.01.2012 | eingefügt | GS 2012, 14 |
+| § 10 Abs. 2 | 06.03.2012 | 01.01.2012 | geändert | GS 2012, 14 |
+| § 10 Abs. 2, b) | 06.03.2012 | 01.01.2012 | geändert | GS 2012, 14 |
+| § 10 Abs. 3 | 06.03.2012 | 01.01.2012 | aufgehoben | GS 2012, 14 |
+| § 11 Abs. 1 | 06.03.2012 | 01.01.2012 | geändert | GS 2012, 14 |
+| § 11 Abs. 2 | 06.03.2012 | 01.01.2012 | geändert | GS 2012, 14 |
 
 [^1]: SR 210.
 [^2]: SR 831.40.
 [^3]: BGS 211.1.
 [^4]: SR 831.441.1.
-[^5]: GS 88, 525 (BGS 212.152 und 212.152.1).
+[^5]: SR 220.
+[^6]: GS 88, 525 (BGS 212.152 und 212.152.1).
