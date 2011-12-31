@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "414.122"
 title: "Verordnung über das Staatsexamen für den Dienst in der evangelisch-reformierten Landeskirche des Kantons Bern"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/118102/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/118105/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21457"
 format: "pdf"
 ---
@@ -13,11 +13,11 @@ format: "pdf"
 9 septembre 2009
 
 Ordonnance
-sur l’examen d’Etat permettant l’admission au ministère de l’Eglise
+sur l'examen d'Etat permettant l'admission au ministère de l'Eglise
 nationale réformée évangélique du canton de Berne
 Le Conseil-exécutif du canton de Berne,
 vu les articles 20 à 23 de la loi du 6 mai 1945 sur les Eglises nationales bernoises [RSB 410.11],
-en accord avec le Conseil synodal de l’Eglise nationale réformée évangélique du canton de Berne et sur
+en accord avec le Conseil synodal de l'Eglise nationale réformée évangélique du canton de Berne et sur
 proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
 arrête:
 1. Objet
@@ -27,7 +27,7 @@ La présente ordonnance réglemente l’examen final (examen d’Etat) et les ex
 réussite fait partie des conditions à remplir pour être admis dans le clergé bernois (art. 24, ch. 2 de la loi
 sur les Eglises nationales bernoises [RSB 410.11]) ainsi que l’examen de l’équivalence avec l’examen
 d’Etat des titres professionnels obtenus en dehors du canton.
-2. Commission d’examen
+2. Commission d'examen
 Art. 2
 Composition, nomination
 1 Peuvent être nommés membres de la commission d’examen des membres du corps enseignant de la
@@ -104,7 +104,7 @@ Autres dispositions concernant le stage
 L’Eglise nationale réformée évangélique du canton de Berne réglemente les conditions d’admission au
 stage, son contenu, son accomplissement et les critères de réussite en accord avec la Faculté et avec la
 commission d’examen.
-4. Epreuves de l’examen d’Etat
+4. Epreuves de l'examen d'Etat
 Art. 8
 Déroulement et structure
 1 L’examen d’Etat comprend
@@ -322,7 +322,7 @@ la maladie ou l’accident du candidat ou de la candidate, ou le décès d’une
 4 Lorsque l’absence est due à une maladie ou à un accident, un certificat médical doit en attester pour le
 
 jour de l’examen; le président ou la présidente de la commission d’examen peut recourir à un médecinconseil.
-5. Examen d’Etat
+5. Examen d'Etat
 Art. 21
 1 Le candidat ou la candidate qui a passé les examens et suivi le stage avec succès a réussi l’examen
 
@@ -331,7 +331,7 @@ d’Etat.
 
 nationale réformée évangélique du canton de Berne et, après leur ordination, être admis dans le clergé
 bernois par la Direction de la justice, des affaires communales et des affaires ecclésiastiques.
-6. Formations suivies et diplômes de fin d’études obtenus hors du canton
+6. Formations suivies et diplômes de fin d'études obtenus hors du canton
 Art. 22
 1 Les personnes qui demandent leur admission dans le clergé bernois sur la base d’un diplôme de fin
 
@@ -352,14 +352,14 @@ d’examen, en informe le candidat ou la candidate dans le cadre de la décision
 clergé bernois.
 7. Emoluments
 Art. 23
-1 L’émolument dû pour les épreuves de l’examen d’Etat est de 600 francs.
-2 Quiconque retire son inscription avant le début de l’examen verse un émolument de 100 francs.
-3 Un émolument de 100 à 300 francs est perçu pour l’évaluation de l’équivalence des formations suivies
+1 L'émolument dû pour les épreuves de l'examen d'Etat est de 700 [Teneur du 9. 11. 2011] francs.
+2 Quiconque retire son inscription avant le début de l'examen verse un émolument de 100 francs.
+3 Un émolument de 100 à 300 francs est perçu pour l'évaluation de l'équivalence des formations suivies et
 
-et des titres obtenus en dehors du canton de Berne en vue de l’admission dans le clergé bernois.
+des titres obtenus en dehors du canton de Berne en vue de l'admission dans le clergé bernois.
 4 Un émolument de 20 à 100 francs est perçu pour des copies, des certifications conformes, des
 
-attestations et d’autres documents de ce type qui ne sont pas compris dans l’émolument d’examen.
+attestations et d'autres documents de ce type qui ne sont pas compris dans l'émolument d'examen.
 8. Voies de droit
 Art. 24
 1 Les décisions de la commission d’examen ainsi que les décisions de son président ou de sa présidente
@@ -392,3 +392,7 @@ le chancelier: Nuspliger
 Appendice
 9.9.2009 O
 ROB 09–103; en vigueur dès le 1. 1. 2010
+Modification
+9.11.2011 O
+ROB 11–134 (II.); O fixant les émoluments de l'administration cantonale (O sur les émoluments; OEmo);
+en vigueur dès le 1. 1. 2012
