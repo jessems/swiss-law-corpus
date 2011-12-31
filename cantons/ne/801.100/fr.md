@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "801.100"
 title: "Règlement concernant l'exercice des professions médicales universitaires et des autres professions de la santé"
 lang: "fr"
-version: "2010-04-20"
-source: "https://www.lexfind.ch/tolv/62796/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/62797/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11905"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant l'exercice des professions médicales
 universitaires et des autres professions de la santé1)
 
 Etat au
-20 avril 2011
+er
+1 janvier 2012
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 52 à 73 de la loi de santé, du 6 février 19952);
@@ -42,53 +43,41 @@ LS.
 
 Les autres professions de la santé au sens de l'article 52, alinéa 3 LS sont les
 suivantes :
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-Principe
+a) audioprothésiste;
+b) bandagiste-orthopédiste;
+c) diététicien-ne;
+d) droguiste diplômé-e;
+e) ergothérapeute;
+f) hygiéniste-dentaire;
+g) infirmier ou infirmière;
+h) logopédiste-orthophoniste;
+i) opticien-ne et optométriste;
+j) ostéopathe;
+k) pédicure-podologue;
+l) physiothérapeute;
+m) psychologue-psychothérapeute;
+n) sage-femme;
+o) technicien-dentiste.
 
-audioprothésiste
-bandagiste-orthopédiste
-diététicien-ne
-droguiste diplômé-e
-ergothérapeute
-hygiéniste-dentaire,
-infirmier ou infirmière
-logopédiste-orthophoniste
-opticien-ne et optométriste
-pédicure-podologue
-physiothérapeute
-psychologue-psychothérapeute
-sage-femme
-technicien-dentiste.
-
-Art. 1a4) 1Toute personne qui entend exercer à titre indépendant ou
-dépendant une activité relevant des professions médicales universitaires ou
 1)
 
 Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
-FO 1998 N° 18
+o
+FO 1998 N 18
 2)
 RSN 800.1
 3)
-Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
-4)
-Introduit par A du 9 mars 2009 (FO 2009 N° 10)
+Teneur selon A du 9 mars 2009 (FO 2009 N° 10) et A du 14 décembre 2011 (FO 2011 N°
+er
+50) avec effet au 1 janvier 2012
 
 1
 
 801.100
+Principe
+
+Art. 1a4) 1Toute personne qui entend exercer à titre indépendant ou
+dépendant une activité relevant des professions médicales universitaires ou
 des autres professions de la santé doit être, sauf exception, au bénéfice d'une
 autorisation délivrée par le Département de la santé et des affaires sociales
 (ci-après: le département).
@@ -145,6 +134,20 @@ professionnelle
 
 Art. 37) 1En matière de qualification professionnelle, l'équivalence des titres
 est appréciée en fonction du programme et de la durée de la formation suivie.
+
+4)
+5)
+6)
+7)
+
+2
+
+Introduit par A du 9 mars 2009 (FO 2009 N° 10)
+Introduit par A du 9 mars 2009 (FO 2009 N° 10)
+Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
+Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
+
+801.100
 2
 
 L'équivalence ne peut toutefois être reconnue si le titre invoqué ne confère
@@ -153,17 +156,6 @@ pas à son titulaire le droit de pratiquer dans le canton ou le pays qui l'a dé
 
 Si la formation suivie a été essentiellement théorique, le département peut
 subordonner l'équivalence à l'accomplissement d'un stage pratique.
-5)
-6)
-7)
-
-2
-
-Introduit par A du 9 mars 2009 (FO 2009 N° 10)
-Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
-Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
-
-801.100
 4
 
 Lorsque la surveillance de la formation est confiée à la Conférence suisse des
@@ -227,24 +219,22 @@ Par publicité, on entend les annonces ou réclames dans les médias (presse,
 radio, télévision, cinéma, supports informatiques divers) ainsi que par voie
 d'enseignes, d'affiches, de prospectus, de circulaires, de communiqués,
 d'articles ou d'autres moyens analogues.
-Responsabilité
-civile
-
-Art. 7a11) 1Les professionnels de la santé au sens de l'article 53, alinéa 2,
-lettres a et b LS, doivent être couverts par une assurance responsabilité civile
 8)
 
 Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
 Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
 10)
 Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
-11)
-Introduit par A du 9 mars 2009 (FO 2009 N° 10)
 9)
 
 3
 
 801.100
+Responsabilité
+civile
+
+Art. 7a11) 1Les professionnels de la santé au sens de l'article 53, alinéa 2,
+lettres a et b LS, doivent être couverts par une assurance responsabilité civile
 professionnelle dont le montant minimum de la couverture s'élève en principe à
 3 millions de francs.
 2
@@ -325,6 +315,16 @@ catégories de praticiens, notamment pour des raisons d'âge ou de fonction.
 
 Elles peuvent en outre accorder des dispenses individuelles pour de justes
 motifs.
+
+11)
+12)
+
+4
+
+Introduit par A du 9 mars 2009 (FO 2009 N° 10)
+Abrogé par A du 9 mars 2009 (FO 2009 N° 10)
+
+801.100
 Sort des dossiers
 a) en cas de
 cessation
@@ -333,15 +333,6 @@ d'activité
 Art. 1313) 1Le professionnel de la santé au sens de l'article 53, alinéa 2, lettres
 a et b LS qui cesse son activité remet les dossiers à ses patients ou aux
 personnes que ces derniers désignent à cet effet.
-12)
-13)
-
-4
-
-Abrogé par A du 9 mars 2009 (FO 2009 N° 10)
-Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
-
-801.100
 2
 
 Il est tenu de conserver, sous sa responsabilité, les éléments des dossiers qui
@@ -401,6 +392,22 @@ réservées
 Art. 18 Sont réservées les dispositions spéciales concernant les pharmacies
 et les drogueries, ainsi que celles concernant les dispositifs médicaux.
 
+13)
+
+Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
+Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
+15)
+Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
+16)
+Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
+17)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 9 mars 2009 (FO 2009 N° 10) et A du
+22 février 2010 (FO 2010 N° 8)
+14)
+
+5
+
+801.100
 Promotion et
 soutien aux
 professions de la
@@ -412,25 +419,7 @@ sens de l'article 3, alinéa 1, lettre a de la loi sur les subventions (LSub), d
 février 199919), l'organisation neuchâteloise du monde du travail santé-social
 (OrTra santé-social), en vue de promouvoir et de soutenir les professions de la
 santé.
-14)
 
-Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
-Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
-16)
-Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
-17)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 9 mars 2009 (FO 2009 N° 10) et A du
-22 février 2010 (FO 2010 N° 8)
-18)
-er
-Introduit par A du 20 avril 2011 (FO 2011 N° 17) avec effet rétroactif au 1 janvier 2011
-19)
-RSN 601.8
-15)
-
-5
-
-801.100
 CHAPITRE 2
 Dispositions spéciales
 PREMIERE
@@ -485,6 +474,21 @@ Chiropraticien
 
 Art. 22a21) 1L'autorisation de pratiquer dans le canton en qualité de
 chiropraticien confère à son titulaire le droit d'examiner, diagnostiquer,
+18)
+
+er
+
+Introduit par A du 20 avril 2011 (FO 2011 N° 17) avec effet rétroactif au 1 janvier 2011
+RSN 601.8
+20)
+Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
+21)
+Introduit par A du 9 mars 2009 (FO 2009 N° 10)
+19)
+
+6
+
+801.100
 prescrire des agents thérapeutiques et ordonner des traitements particuliers
 ainsi qu'évaluer et traiter les troubles fonctionnels et les états douloureux dus à
 la déstabilisation, au blocage ou à d'autres lésions des structures
@@ -496,15 +500,6 @@ diagnostic, notamment d'examens radiologiques ainsi que la prescription
 d'agents thérapeutiques, sont autorisés dans la mesure où ils s'appuient sur
 une formation spécifique et sur la pratique de la profession.
 
-20)
-21)
-
-6
-
-Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
-Introduit par A du 9 mars 2009 (FO 2009 N° 10)
-
-801.100
 DEUXIÈME PARTIE: AUTRES PROFESSIONS DE LA SANTÉ
 Section 1: Audioprothésiste
 Activité autorisée
@@ -561,18 +556,14 @@ Art. 27 L'autorisation de pratiquer en qualité de bandagiste-orthopédiste est
 accordée aux personnes titulaires du certificat fédéral de capacité ou d'un
 autre titre jugé équivalent par le département.
 
+7
+
+801.100
 Section 3: Chiropraticien
 Activité autorisée
 
 Art. 2822)
 
-22)
-
-Abrogé par A du 9 mars 2009 (FO 2009 N° 10)
-
-7
-
-801.100
 Titre requis
 
 Art. 2923)
@@ -628,6 +619,15 @@ accordée aux personnes titulaires du diplôme fédéral, obtenu après avoir su
 les examens professionnels supérieurs, ou d'un autre titre jugé équivalent par
 le département.
 
+22)
+23)
+
+8
+
+Abrogé par A du 9 mars 2009 (FO 2009 N° 10)
+Abrogé par A du 9 mars 2009 (FO 2009 N° 10)
+
+801.100
 Section 6: Ergothérapeute
 Activité autorisée
 
@@ -635,13 +635,7 @@ Art. 35 L'autorisation de pratiquer dans le canton en qualité d'ergothérapeute
 confère à son titulaire le droit de participer à l'ensemble des mesures médicothérapeutiques visant à permettre au patient de retrouver ou de conserver une
 autonomie personnelle optimale dans les actes de la vie quotidienne en
 stimulant sa capacité de les accomplir.
-23)
 
-8
-
-Abrogé par A du 9 mars 2009 (FO 2009 N° 10)
-
-801.100
 Titre et formation
 requis
 
@@ -692,6 +686,13 @@ logopédiste-orthophoniste confère à son titulaire le droit de s'occuper de la
 prévention, de l'évaluation, de la correction et du traitement des troubles du
 langage et de la phonation consécutifs à des problèmes organiques ou
 fonctionnels chez l'adulte et chez l'enfant.
+24)
+
+Teneur selon R du 19 décembre 2007 (RSN 410.131.6; FO 2007 N° 97)
+
+9
+
+801.100
 2
 
 La logopédie et l'orthophonie s'exercent sous surveillance médicale lorsqu'il
@@ -700,15 +701,6 @@ règlement transitoire d’exécution de la loi fédérale concernant l’adopti
 modification d’actes dans le cadre de la réforme de la péréquation financière et
 de la répartition des tâches entre la Confédération et les cantons (RPT) en
 matière de formation scolaire spéciale (REFOSCOS), du 19 décembre 200725).
-24)
-25)
-
-Teneur selon R du 19 décembre 2007 (RSN 410.131.6; FO 2007 N° 97)
-RSN 410.131.6
-
-9
-
-801.100
 Titre requis
 
 Art. 42 L'autorisation de pratiquer en qualité de logopédiste-orthophoniste est
@@ -764,6 +756,41 @@ diplômé ou optométriste doit disposer d'un local indépendant et d'un
 Les dispositions spéciales concernant les dispositifs médicaux sont en outre
 applicables.
 
+Section 10bis: Ostéopathe26)
+Activité autorisée
+
+Art. 47a27) L'autorisation de pratiquer dans le canton en qualité d'ostéopathe
+confère à son titulaire le droit de prodiguer une thérapie manuelle en lien avec
+des troubles fonctionnels réversibles du corps humain, notamment par
+
+25)
+
+RSN 410.131.6
+er
+Introduit par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
+27)
+er
+Introduit par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
+26)
+
+10
+
+801.100
+l'anamnèse, l'examen clinique, la pose d'un diagnostic et par un traitement
+ostéopathique.
+Titre requis
+
+Art. 47b28) L'autorisation de pratiquer dans le canton en qualité d'ostéopathe
+est accordée aux personnes titulaires d'un diplôme intercantonal délivré par la
+Conférence suisse des directrices et directeurs cantonaux de la santé.
+
+Disposition
+transitoire
+
+Art. 47c29) Les ostéopathes qui exercent déjà leur profession au 1er janvier
+2012 peuvent continuer à pratiquer sans autorisation jusqu'au 31 décembre
+2012.
+
 Section 11: Pédicure-podologue
 Activité autorisée
 
@@ -780,9 +807,6 @@ hyperkératoses;
 c) à traiter les verrues plantaires;
 d) à confectionner et à appliquer des orthèses, notamment des onychoplasties, orthonyxies, orthoplasties externes, semelles orthopédiques et
 autres appareillages podologiques.
-10
-
-801.100
 3
 
 Il peut accomplir d'autres travaux sur prescription médicale.
@@ -808,12 +832,26 @@ agents physiques, tels que le mouvement, la chaleur, l'eau, l'électricité ou l
 ondes électromagnétiques, destinés à améliorer, récupérer et entretenir la
 qualité et l'intégrité des principales fonctions du corps humain.
 2
+
 Le physiothérapeute travaille en principe sur prescription médicale.
+
 3
 
 Il peut toutefois dispenser, de manière autonome et dans les limites de ses
 compétences, des prestations d'entretien, d'hygiène, de confort et de
 prévention.
+28)
+29)
+
+er
+
+Introduit par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
+er
+Introduit par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
+
+11
+
+801.100
 Titre requis
 
 Art. 51 L'autorisation de pratiquer en qualité de physiothérapeute est
@@ -851,9 +889,6 @@ b) autorisation
 provisoire
 
 Art. 54 1Une autorisation de pratiquer en qualité de psychologuepsychothérapeute en formation peut être accordée à titre provisoire, pour une
-11
-
-801.100
 durée de cinq ans au maximum, aux personnes titulaires de la licence en
 psychologie d'une université suisse ou d'un autre titre jugé équivalent, et qui
 satisfont aux exigences minimales fixées par le département.
@@ -882,6 +917,9 @@ candidats et se prononce sur les équivalences éventuelles.
 Elle fait appel à des spécialistes lorsque les demandes relèvent de méthodes
 psychothérapeutiques dont elle ne connaît pas les critères de formation.
 
+12
+
+801.100
 Section 14: Sage-femme
 Activité autorisée
 
@@ -916,12 +954,9 @@ Registre des
 accouchements à
 domicile
 
-12
-
 Art. 59 Chaque sage-femme tient un registre spécial, sur formule ad hoc, des
 accouchements auxquels elle procède à domicile.
 
-801.100
 Section 15: Technicien-dentiste
 Activité autorisée
 
@@ -951,6 +986,9 @@ après l'entrée en vigueur du présent règlement.
 Leurs titulaires ne peuvent toutefois procéder à un travail dans la bouche du
 patient que sur la prescription d'un médecin-dentiste.
 
+13
+
+801.100
 CHAPITRE 3
 Dispositions finales
 Abrogation du droit Art. 63
@@ -959,16 +997,16 @@ antérieur
 Sont abrogés dès l'entrée en vigueur du présent règlement:
 
 a) l'arrêté concernant la réclame dans les professions médicales, médicales
-auxiliaires et paramédicales, du 9 juin 196126);
+auxiliaires et paramédicales, du 9 juin 196130);
 b) l'arrêté sur le service de garde dans les professions médicales, du 17 mars
-198627);
+198631);
 c) le règlement sur l'exercice de la chiropratique et des professions médicales
-auxiliaires, du 3 septembre 195228);
+auxiliaires, du 3 septembre 195232);
 d) le règlement concernant l'exercice de la profession de sage-femme, du 23
-juin 196129);
-e) le règlement concernant les techniciens dentistes, du 21 octobre 195230);
+juin 196133);
+e) le règlement concernant les techniciens dentistes, du 21 octobre 195234);
 f) les articles 7 à 9 du règlement provisoire d'exécution de la loi de santé, du
-31 janvier 199631).
+31 janvier 199635).
 Entrée en vigueur
 
 Art. 64
@@ -982,21 +1020,21 @@ Le présent règlement entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-26)
+30)
 
 RLN III 40
 RLN XI 379
-28)
+32)
 RLN II 394
-29)
+33)
 RLN III 43
-30)
+34)
 RLN II 426
-31)
+35)
 RSN 800.100
-27)
+31)
 
-13
+14
 
 801.100
 TABLE DES MATIERES
@@ -1004,9 +1042,6 @@ TABLE DES MATIERES
 Règlement concernant l'exercice des professions
 médicales universitaires
 et des autres professions de la santé
-
-14
-
 CHAPITRE PREMIER
 Dispositions générales
 Section 1: Régime de l'autorisation
@@ -1093,7 +1128,12 @@ Equipement technique ...........................................................
 24
 25
 
+15
+
 801.100
+
+16
+
 Section 2: Bandagiste-orthopédiste
 Activité autorisée ..............................................................................
 Titre requis .......................................................................................
@@ -1169,6 +1209,15 @@ Commerce et équipement ........................................................
 46
 47
 
+Section 10bis: Ostéopathe
+Activité autorisée ..............................................................................
+Titre requis .......................................................................................
+Disposition transitoire .......................................................................
+
+47a
+47b
+47c
+
 Section 11: Pédicure-podologue
 Activité autorisée ..............................................................................
 Titre requis .......................................................................................
@@ -1187,21 +1236,18 @@ Titre requis ...................................................................
 Section 13: Psychologue-psychothérapeute
 Activité autorisée ..............................................................................
 Titre et formation requis ...................................................................
+
+52
+53
+
+801.100
 a) en général ...................................................................................
 b) autorisation provisoire .................................................................
 Commission spéciale .......................................................................
 
-52
-53
 53
 54
 55
-
-15
-
-801.100
-
-16
 
 Section 14: Sage-femme
 Activité autorisée ..............................................................................
@@ -1230,3 +1276,5 @@ Entrée en vigueur .............................................................
 
 63
 64
+
+17
