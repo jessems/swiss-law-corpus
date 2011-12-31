@@ -4,22 +4,23 @@ sr: "512.313"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/3"
 title: "Ordinanza del DDPS dell' 11 dicembre 2003 sugli ufficiali federali di tiro e sulle commissioni cantonali di tiro (Ordinanza sugli ufficiali di tiro)"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/3/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-3-20100101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/3/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-3-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 512.313
 Ordinanza del DDPS
-sull’organizzazione e sui compiti delle commissioni di tiro
-(Ordinanza sulle commissioni di tiro)
-dell’11 dicembre 2003 (Stato 1° gennaio 2010)
+sugli ufficiali federali di tiro e sulle commissioni cantonali
+di tiro
+(Ordinanza sugli ufficiali di tiro)1
+dell’11 dicembre 2003 (Stato 1° gennaio 2012)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e dello
 sport,
 d’intesa con il Dipartimento federale delle finanze,
 visti gli articoli 30, 32 capoverso 4, 40 capoverso 1 lettera b e 55 dell’ordinanza
-del 5 dicembre 20031 sul tiro fuori del servizio,
+del 5 dicembre 20032 sul tiro fuori del servizio,
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -28,9 +29,9 @@ Art. 1
 Campo d’applicazione
 
 La presente ordinanza è applicabile:
-a.
+a.3
 
-alla Commissione federale di tiro;
+agli ufficiali federali di tiro (UFT);
 
 b.
 
@@ -42,25 +43,30 @@ Circondari di tiro federali
 
 I circondari di tiro federali sono stabiliti nell’allegato.
 
-Capitolo 2: Commissione federale di tiro e ufficiali federali di tiro
-Sezione 1: Commissione federale di tiro
-Art. 3
-1 La
+Capitolo 2: Ufficiali federali di tiro4
+Art. 35
 
-Commissione federale di tiro è una commissione extraparlamentare giusta
-l’ordinanza sulle commissioni del 3 giugno 19962 e consta degli ufficiali federali di
-tiro (UFT) nominati dal capo del DDPS, ciascuno dei quali dirige un circondario di
-tiro federale. Il presidente della Commissione è designato dall’Aggruppamento
-Difesa.
-2 La Commissione è convocata alla conferenza federale di tiro una volta l’anno,
+Durata del mandato e durata d’esercizio della funzione
 
-prima dell’inizio degli esercizi di tiro. Le deliberazioni sono registrate in un verbale.
-Il verbale è trasmesso agli UFT e alle commissioni cantonali di tiro.
+1 La durata del mandato degli UFT è di quattro anni e la durata d’esercizio della
+
+funzione è limitata a 12 anni. In casi giustificati, il capo dell’esercito può prorogare
+la durata d’esercizio della funzione fino a 16 anni al massimo.
 RU 2004 55
 1
-RS 512.31
+Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6479).
 2
-RS 172.31
+RS 512.31
+3
+Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6479).
+4
+Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6479).
+5
+Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6479).
 
 1
 
@@ -68,11 +74,11 @@ RS 172.31
 
 Istruzione
 
-3 Se necessario, alle sedute della Commissione possono essere convocati specialisti
+2 Gli UFT possono esercitare la loro attività fino alla fine dell’anno in cui compiono
 
-militari o civili e rappresentanti di organi ufficiali e della Federazione sportiva svizzera di tiro (FST); essi hanno voto consultivo.
+70 anni.
 
-Sezione 2: Ufficiali federali di tiro
+... 6
 Art. 4
 
 Introduzione e compiti generali
@@ -124,28 +130,33 @@ Rapporti d’istruzione
 d’istruzione con i presidenti delle commissioni cantonali di tiro a lui subordinati. In
 tale occasione, egli stabilisce segnatamente le priorità annuali per quanto attiene ai
 controlli.
-2 Con l’approvazione dell’Aggruppamento Difesa, l’UFT può organizzare periodi-
-
-camente un rapporto d’istruzione con tutti i presidenti e i membri delle commissioni
-cantonali di tiro a lui subordinati. In questo caso, i rapporti di cui al capoverso 1 e
-all’articolo 16 capoverso 1 non sono tenuti.
+2 L’UFT può organizzare periodicamente un rapporto d’istruzione con tutti i presidenti e i membri delle commissioni cantonali di tiro a lui subordinati. In questo caso
+non sono tenuti i rapporti di cui al capoverso 1 e all’articolo 16 capoverso 1.7
 3 L’UFT istruisce i nuovi presidenti delle commissioni cantonali di tiro prima dei
 
 rapporti d’istruzione e consegna loro gli atti.
-4 Può partecipare ai rapporti d’istruzione dei suoi presidenti in qualità di consulente.
+6
+7
 
 2
 
-Commissioni di tiro
+Abrogato dal n. I dell’O del DDPS del 16 dic. 2011, con effetto dal 1° gen. 2012
+(RU 2011 6479).
+Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6479).
 
-Art. 7
+Ordinanza sugli ufficiali di tiro
 
 512.313
+
+4 Può partecipare ai rapporti d’istruzione dei suoi presidenti in qualità di consulente.
+
+Art. 7
 
 Corsi di tiro
 
 I compiti dell’UFT concernenti i corsi di tiro fuori del servizio sono disciplinati
-nell’ordinanza del DDPS dell’11 dicembre 20033 sui corsi di tiro.
+nell’ordinanza del DDPS dell’11 dicembre 20038 sui corsi di tiro.
 Art. 8
 
 Controllo degli esercizi di tiro e del tiro in campagna
@@ -162,7 +173,7 @@ Art. 9
 
 Controllo degli impianti di tiro
 
-1 L’UFT sorveglia, conformemente all’ordinanza del 27 marzo 19914 sugli impianti
+1 L’UFT sorveglia, conformemente all’ordinanza del 27 marzo 19919 sugli impianti
 
 per il tiro fuori del servizio, gli impianti di tiro dei Comuni e delle società di tiro
 riconosciute del suo circondario. Egli provvede affinché le pertinenti prescrizioni
@@ -182,25 +193,41 @@ vità della commissione nel suo circondario.
 2 Sui corsi di tiro devono essere allestiti rapporti particolari.
 3 L’Aggruppamento Difesa stabilisce i temi dei rapporti e le scadenze.
 
-Art. 11
+Art. 1110
 
-Conferenza tecnica degli UFT
+Conferenze degli UFT
 
-Al termine degli esercizi di tiro, l’Aggruppamento Difesa può convocare una volta
-l’anno gli UFT a una conferenza sulle questioni tecniche inerenti al tiro fuori del
-servizio. Essa è preparata e organizzata dal perito federale degli impianti di tiro.
+1 Una volta all’anno, prima dell’inizio degli esercizi di tiro, gli UFT sono convocati
 
-3
-4
+alla conferenza federale di tiro. Il comandante delle Forze terrestri nomina il presidente. Le deliberazioni sono registrate in un verbale. Il verbale è trasmesso agli UFT
+e alle commissioni cantonali di tiro.
+
+8
+9
+10
 
 RS 512.312
-RS 510.512
+[RU 1991 1292, 1996 396. RU 2004 4881 art. 30]. Vedi ora l’O del 15 nov. 2004
+(RS 510.512).
+Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6479).
 
 3
 
 512.313
 
 Istruzione
+
+2 Se
+
+necessario, alle conferenze degli UFT possono essere convocati specialisti
+militari o civili e rappresentanti di servizi ufficiali e della Federazione sportiva
+svizzera di tiro (FST); essi hanno voto consultivo.
+
+3 Dopo la fine degli esercizi di tiro, l’Aggruppamento Difesa può convocare una
+
+volta all’anno gli UFT a una conferenza su questioni tecniche inerenti al tiro fuori
+del servizio. Essa è preparata e organizzata dal perito federale degli impianti di tiro.
 
 Capitolo 3: Commissioni cantonali di tiro
 Sezione 1: Disposizioni generali
@@ -247,19 +274,18 @@ circondario di tiro cantonale.
 2 Egli risponde direttamente a tutte le domande che gli sono indirizzate e che rien-
 
 trano nel suo ambito di competenza. Nel caso in cui la competenza spetta all’UFT o
+4
+
+Ordinanza sugli ufficiali di tiro
+
+512.313
+
 all’autorità militare cantonale, trasmette le domande a chi di dovere con il suo preavviso.
 3 D’intesa
 
 con l’Aggruppamento Difesa, l’UFT può affidare ai presidenti delle
 commissioni cantonali di tiro compiti speciali.
-
-4
-
-Commissioni di tiro
-
 Art. 16
-
-512.313
 
 Rapporto d’istruzione
 
@@ -293,15 +319,30 @@ Corsi di tiro
 
 Il presidente della commissione cantonale di tiro può essere incaricato dall’UFT di
 preparare e dirigere corsi di tiro.
-Art. 19
+Art. 1911
 
 Controllo dei rapporti di tiro
 
-Il presidente della commissione cantonale di tiro verifica i rapporti di tiro che gli
-sono trasmessi dai membri della sua commissione e, se necessario, richiede i fogli di
-stand per un controllo supplementare. Dopo aver vidimato i rapporti, li trasmette,
-riuniti in un unico fascicolo, all’Aggruppamento Difesa e all’autorità militare cantonale competente.
+1 Il presidente della commissione cantonale di tiro verifica i rapporti di tiro vidimati
+
+dai membri della sua commissione nel sistema Amministrazione della federazione e
+delle società (AFS) e, se necessario, richiede i fogli di stand per un controllo supplementare.
+2 I rapporti di tiro, le ordinazioni di munizioni e gli elenchi dei tiratori «rimasti»
+
+sono vidimati dal presidente della commissione nel sistema AFS all’attenzione
+dell’Aggruppamento Difesa e delle autorità militari cantonali competenti.
+
+11
+
+Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6479).
+
+5
+
+512.313
 Art. 20
+
+Istruzione
 
 Rapporto annuale
 
@@ -313,12 +354,6 @@ Assemblee delle associazioni
 Il presidente della commissione cantonale di tiro può assistere, una volta l’anno, a
 un’assemblea dei delegati dell’associazione distrettuale, regionale o cantonale dei
 tiratori, tenuta nel suo circondario di tiro, per rappresentarvelo.
-
-5
-
-512.313
-
-Istruzione
 
 Sezione 3: Compiti dei membri delle commissioni
 Art. 22
@@ -364,7 +399,14 @@ di tiro, aiuto istruttore o segretario nell’ambito dei corsi di tiro.
 
 cienza per l’esecuzione dei corsi di tiro, è possibile ricorrere a segretari o aiuto
 istruttori provenienti dalle società di tiro.
+
+6
+
+Ordinanza sugli ufficiali di tiro
+
 Art. 25
+
+512.313
 
 Vigilanza sui tiri
 
@@ -384,66 +426,76 @@ un programma obbligatorio delle società di tiro con la pistola.
 
 nelle vicinanze degli impianti di tiro interessati. Al riguardo, sono determinanti
 segnatamente i criteri di controllo stabiliti ogni anno dall’Aggruppamento Difesa.
-6
-
-Commissioni di tiro
-
 Art. 26
-
-512.313
 
 Rapporto di controllo
 
 Per ogni esercizio di tiro controllato, occorre allestire un rapporto di controllo standardizzato. L’Aggruppamento Difesa mette a disposizione l’apposito modulo.
-Art. 27
+Art. 2712
 
 Verifica dei rapporti di tiro
 
 Il membro della commissione cantonale di tiro verifica e corregge i fogli di stand e i
-rapporti di tiro delle società poste sotto il suo controllo. Dopo aver vidimato i rapporti di tiro, li trasmette al presidente della sua commissione. I fogli di stand sono
-conservati dal membro della commissione cantonale di tiro fino alla consegna dei
-rapporti alle autorità militari cantonali.
+rapporti di tiro delle società poste sotto il suo controllo. Egli provvede a vidimare i
+rapporti di tiro nel sistema AFS all’attenzione del presidente della commissione
+cantonale di tiro.
 
 Capitolo 4: Disposizioni comuni
-Art. 28
+Art. 2813
 
 Funzioni esercitate in associazioni
 
-I membri della Commissione federale di tiro e delle commissioni cantonali di tiro
-possono accettare la nomina in seno a un organo di un’associazione per il tiro fuori
-del servizio soltanto previo consenso dell’Aggruppamento Difesa.
-Art. 29
+Gli UFT e i membri delle commissioni cantonali di tiro possono accettare la nomina
+in seno a un organo di un’associazione per il tiro fuori del servizio soltanto previo
+consenso dell’Aggruppamento Difesa.
+Art. 2914
 
 Termini
 
-I termini che devono essere rispettati dai membri delle commissioni di tiro sono stabiliti dall’Aggruppamento Difesa prima di ogni stagione di tiro in un apposito elenco
-ufficiale.
-Art. 30
+I termini che devono essere rispettati dagli UFT e dalle commissioni cantonali di tiro
+sono stabiliti dall’Aggruppamento Difesa prima di ogni stagione di tiro in un apposito scadenzario ufficiale.
 
-Istruzione
+12
+13
+14
 
-L’Aggruppamento Difesa provvede affinché i membri delle commissioni di tiro possano beneficiare di un’istruzione e di un perfezionamento conformi alla loro funzione.
-Art. 31
-
-Pubblicazione di atti ufficiali
-
-I membri delle commissioni di tiro possono pubblicare atti e rapporti concernenti la
-loro attività soltanto con l’autorizzazione dell’Aggruppamento Difesa.
-Art. 32
-
-Indennità per le commissioni di tiro
-
-Le indennità per le commissioni di tiro sono stabilite nell’allegato. Per ottenere dette
-indennità, i membri delle commissioni di tiro allestiscono il rendiconto delle spese.
-Il rendiconto delle spese va trasmesso, per la via di servizio, all’Aggruppamento
-Difesa.
+Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6479).
+Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6479).
+Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6479).
 
 7
 
 512.313
-Art. 33
+Art. 3015
 
 Istruzione
+
+Istruzione
+
+L’Aggruppamento Difesa provvede affinché gli UFT e i membri delle commissioni
+cantonali di tiro possano beneficiare di un’istruzione e di un perfezionamento conformi alla loro funzione.
+Art. 3116
+
+Pubblicazione di atti ufficiali
+
+Gli UFT e i membri delle commissioni cantonali di tiro possono pubblicare atti e
+rapporti concernenti la loro attività soltanto con l’autorizzazione dell’Aggruppamento Difesa.
+Art. 3217
+
+Indennità
+
+1 Le
+
+indennità per gli UFT e le commissioni cantonali di tiro sono stabilite
+nell’allegato 2. Per ottenere dette indennità è necessario allestire un rendiconto delle
+spese nel sistema AFS.
+2 Gli originali dei giustificativi contabili e delle ricevute devono essere indirizzati,
+
+per la via di servizio, all’Aggruppamento Difesa.
+Art. 3318
 
 AVS e tassazione
 
@@ -451,25 +503,50 @@ AVS e tassazione
 
 fonda sulle pertinenti disposizioni legislative. L’Aggruppamento Difesa è tenuto a
 informare l’Amministrazione federale delle contribuzioni e la Cassa federale di
-compensazione per quanto riguarda gli importi versati ai singoli membri delle commissioni di tiro. I membri che, al momento del pagamento delle indennità, hanno
-compiuto 65 anni non devono più versare le quote all’AVS.
-2 Contemporaneamente al versamento delle indennità, agli interessati viene spedita
-un’attestazione per la dichiarazione d’imposta.
-3 I membri di nuova nomina delle commissioni di tiro spediscono all’Aggruppa-
+compensazione riguardo agli importi versati ai singoli interessati.
+2 Contemporaneamente al versamento delle indennità, a tutti gli interessati sono
 
-mento Difesa, entro la fine di marzo, il loro certificato d’assicurazione AVS, per
-l’apertura del conto individuale delle quote presso la Cassa federale di compensazione.
-Art. 34
+spediti estratti con il relativo saldo.
+3 Gli UFT, i presidenti e i membri delle commissioni cantonali di tiro di nuova
+
+nomina devono annunciarsi senza indugio all’Aggruppamento Difesa per l’apertura
+del conto individuale delle quote presso la Cassa federale di compensazione.
+Art. 3419
 
 Stampati e materiale
 
-1 La Confederazione mette gratuitamente a disposizione dei membri delle commis-
+1 La Confederazione mette gratuitamente a disposizione degli UFT e dei membri
 
-sioni di tiro la documentazione e il materiale necessari per l’istruzione.
-2 Le
+delle commissioni cantonali di tiro la documentazione e il materiale necessari per
+l’istruzione.
 
-spese per il materiale d’ufficio e i francobolli sono rimborsate agli UFT
-dall’Aggruppamento Difesa, su presentazione della ricevuta. I membri delle commissioni cantonali di tiro si procurano e conteggiano il materiale d’ufficio e i francobolli per gli invii postali per il tramite delle autorità militari cantonali competenti.
+15
+16
+17
+18
+19
+
+8
+
+Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6479).
+Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6479).
+Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6479).
+Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6479).
+Nuovo testo giusta il n. I dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6479).
+
+Ordinanza sugli ufficiali di tiro
+
+512.313
+
+2 Le spese per gli invii postali sono rimborsate agli UFT dall’Aggruppamento Difesa
+
+su presentazione della ricevuta. Al riguardo, i membri delle commissioni cantonali
+di tiro si rivolgono alle autorità militari cantonali competenti.
 
 Capitolo 5: Disposizioni finali
 Art. 35
@@ -481,22 +558,22 @@ Art. 36
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DMF del 2 dicembre 19745 concernente le attribuzioni e le indennità delle commissioni di tiro è abrogata.
+L’ordinanza del DMF del 2 dicembre 197420 concernente le attribuzioni e le indennità delle commissioni di tiro è abrogata.
 Art. 37
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-5
-
-8
+20
 
 Non pubblicata nella RU.
 
+9
+
 512.313
 
-Commissioni di tiro
+Istruzione
 
 Allegato 1
 (art. 2)
@@ -629,20 +706,20 @@ JU
 
 AG (Est)
 
+10
+
 senza Moesa
 
 Baden, Bremgarten, Muri, Brugg e Zurzach
 
-9
-
 512.313
 
-Istruzione
+Ordinanza sugli ufficiali di tiro
 
-Allegato 26
+Allegato 221
 (art. 32)
 
-Elenco delle indennità per le commissioni di tiro
+Indennità degli UFT e delle commissioni cantonali di tiro
 1
 
 Indennità giornaliere
@@ -650,18 +727,17 @@ Indennità giornaliere
 1.1
 
 Per il controllo degli esercizi di tiro e degli impianti di tiro, la partecipazione
-a corsi di tiro, a sedute e ad altre attività analoghe conformemente alla presente ordinanza sono corrisposte le indennità giornaliere seguenti:
-a. 140 franchi agli UFT;
-b. 120 franchi ai presidenti delle commissioni cantonali di tiro;
-c. 100 franchi ai membri delle commissioni cantonali di tiro.
+a corsi di tiro, a sedute e ad altre attività analoghe secondo la presente ordinanza sono corrisposte le indennità giornaliere seguenti:
+a. 200 franchi agli UFT;
+b. 170 franchi ai presidenti delle commissioni cantonali di tiro;
+c. 140 franchi ai membri delle commissioni cantonali di tiro.
 
 1.2
 
 Se l’attività di servizio dei presidenti e dei membri delle commissioni cantonali di tiro si limita a una mattina (fino alle ore 12.00), a un pomeriggio (fino
 alle ore 18.00) oppure a una sera, l’indennità giornaliera è ridotta della metà.
 Il diritto all’indennità giornaliera completa sussiste se l’attività di servizio si
-estende a differenti parti del giorno e dura (compreso il viaggio) più di sei
-ore.
+estende a differenti parti del giorno e dura (compreso il viaggio) più di 6 ore.
 
 1.3
 
@@ -674,43 +750,42 @@ Per il calcolo della durata dell’attività di servizio è considerato il tempo
 compreso tra la partenza dal luogo di lavoro o dal domicilio e il ritorno allo
 stesso.
 
-2
+1.5
 
-Indennità di pernottamento
+Se debitamente comprovati, per lavori d’ufficio in genere, lo studio di atti,
+l’allestimento di rapporti e perizie, i lavori di preparazione e di chiusura dei
+corsi, nonché la preparazione di riunioni, la verifica di rapporti di tiro, i controlli delle munizioni ecc., comprese le relative spese d’ufficio, le spese telefoniche, le spese per il fax, le spese per le riproduzioni ecc., possono essere
+corrisposte le indennità giornaliere massime seguenti:
+a. 8 indennità giornaliere agli UFT;
+b. 5 indennità giornaliere ai presidenti delle commissioni cantonali di tiro;
+c. 2 indennità giornaliere ai membri delle commissioni cantonali di tiro.
 
-2.1
+1.6
 
-L’indennità di pernottamento per ragioni di servizio è corrisposta per le
-spese di pernottamento effettive secondo le tariffe locali. Di norma, sono
-applicate le tariffe degli alberghi di media categoria a due stelle, o tre al
-massimo. Il limite dell’importo delle spese è di 130 franchi (compresa la
-colazione). In casi eccezionali, è possibile superare tale limite.
+Agli UFT attivi nei circondari di tiro nei quali sono parlate due lingue nazionali l’Aggruppamento Difesa può inoltre concedere annualmente il versamento di un’indennità giornaliera al massimo per l’assistenza da parte di traduttori esterni.
 
-2.2
+1.7
 
-Se nel luogo del pernottamento vi sono stabili della Confederazione con
-possibilità di alloggio, è possibile pernottare gratuitamente negli stessi.
+Le indennità giornaliere di cui al numero 1.5 possono essere ridotte o stralciate dall’Aggruppamento Difesa in caso di disbrigo lacunoso dei lavori
+amministrativi oppure di mancato rispetto dei termini (art. 53 dell’ordinanza
+sul tiro).
 
-2.3
+21
 
-L’indennità è versata soltanto su presentazione di un giustificativo contabile.
+Nuovo testo giusta il n. II dell’O del DDPS del 16 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6479).
 
-6
-
-10
-
-Aggiornato dal n. II dell'O del DDPS del 30 ott. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5557).
-
-Commissioni di tiro
-
-3
+11
 
 512.313
 
+2
+
+Istruzione
+
 Indennità per il controllo dei fogli di stand
 
-3.1
+2.1
 
 Per ogni foglio di stand verificato è corrisposta un’indennità di 30 centesimi.
 Sono considerati fogli di stand quelli:
@@ -719,100 +794,94 @@ b. per le armi corte da fuoco (programma obbligatorio 25/50 m e tiro in
 campagna con la pistola);
 c. per i giovani tiratori.
 
+2.2
+
+Per i fogli di stand insufficientemente verificati non sussiste alcun diritto
+all’indennità.
+
+3
+3.1
+
+Indennità per la sussistenza, i pernottamenti e i trasporti
+L’indennità per le spese supplementari per i pasti che devono essere presi
+fuori del luogo di servizio o di domicilio è coperta mediante il versamento di
+un’indennità forfettaria che ammonta a:
+a. 14 franchi per la colazione, in caso di partenza prima delle ore 06.30;
+b. 27.50 franchi per il pranzo;
+c. 27.50 franchi per la cena.
+Se l’attività di servizio degli ufficiali federali di tiro, dei presidenti e dei
+membri delle commissioni cantonali di tiro si limita a una mattina (fino alle
+ore 12.00), a un pomeriggio (fino alle ore 18.00) oppure a una sera, non sussiste alcun diritto a un pranzo o a una cena. È possibile conteggiare un pranzo o una cena se l’attività di servizio si estende a due differenti parti del
+giorno e dura (compreso il viaggio) più di 6 ore.
+
 3.2
 
-Per i fogli di stand insufficientemente verificati non sussiste alcun diritto alle
-indennità.
+Per i pernottamenti per ragioni di servizio, dietro presentazione della ricevuta sono rimborsate le spese di pernottamento effettive secondo le tariffe
+locali usuali, ma al massimo 150 franchi (compresa la colazione). Le tariffe
+degli alberghi di media categoria valgono come norma indicativa. Per il pernottamento in un alloggio privato sono versati al massimo 50 franchi (compresa la colazione) per notte.
+
+3.3
+
+Di principio, per i viaggi di servizio devono essere utilizzati i mezzi di
+trasporto pubblici. È rimborsato il prezzo del biglietto di 1a classe. A condizione che ne risulti un considerevole risparmio di spesa o di tempo, vi è la
+possibilità di utilizzare un autoveicolo privato per i viaggi di servizio. In tal
+caso, l’indennità si fonda sull’articolo 46 dell’ordinanza del DFF del
+6 dicembre 200122 concernente l’ordinanza sul personale federale e, per la
+tratta più veloce tra il luogo di partenza e il luogo d’impiego, ammonta a:
+a. 70 centesimi al chilometro per un’automobile;
+b. 30 centesimi al chilometro per un motoveicolo o una motoretta.
+
+22
+
+12
+
+RS 172.220.111.31
+
+Ordinanza sugli ufficiali di tiro
+
+512.313
 
 4
 
-Indennità forfetarie
+Indennità per lavori di segretariato e per gli aiuto
+istruttori provenienti dalle società di tiro
 
 4.1
-
-Per i lavori d’ufficio in genere, lo studio di atti, l’allestimento di rapporti e
-perizie, i lavori di preparazione e di chiusura dei corsi, nonché la preparazione di riunioni, la verifica di rapporti di tiro, i controlli della munizione
-ecc. sono corrisposte le indennità forfetarie annue seguenti:
-a. 1600 franchi agli UFT;
-b. 800 franchi ai presidenti delle commissioni cantonali di tiro;
-c. 200 franchi ai membri delle commissioni cantonali di tiro.
-
-4.2
-
-La metà dell’indennità forfetaria serve a rimborsare le spese d’ufficio, le
-spese telefoniche nonché quelle per il fax, le riproduzioni ecc.
-
-4.3
-
-Agli UFT attivi nei circondari di tiro nei quali sono parlate due lingue nazionali l’Aggruppamento Difesa può inoltre concedere annualmente il versamento di 200 franchi al massimo per l’assistenza da parte di traduttori esterni.
-
-4.4
-
-L’indennità forfetaria può essere ridotta o cancellata dall’Aggruppamento
-Difesa in caso di disbrigo lacunoso dei lavori amministrativi oppure di mancato rispetto dei termini (art. 53 dell’ordinanza sul tiro).
-
-5
-
-Indennità di trasporto
-
-5.1
-
-Per i viaggi in ferrovia o in battello, è rimborsato il prezzo del biglietto di
-1a classe. Qualora si debba far uso di altri mezzi di trasporto, sono rimborsate le spese effettive di viaggio.
-
-5.2
-
-A condizione che ne risulti un’economia di tempo e di spesa, è concessa
-l’autorizzazione generale per l’utilizzazione di autoveicoli privati per le necessità di servizio. Il numero di chilometri percorsi va indicato con esattezza
-ed è calcolato sulla base del tragitto più breve tra il luogo di partenza e il
-luogo d’impiego.
-
-11
-
-512.313
-5.3
-
-Istruzione
-
-Per l’uso di veicoli privati in servizio, l’indennità chilometrica è di:
-
-a.
-
-70 centesimi per le autovetture;
-
-b.
-
-30 centesimi per le motociclette e le motorette.
-
-6
-
-Indennità per i segretari e gli aiuto istruttori provenienti
-dalle società di tiro (art. 24 cpv. 2)
-
-6.1
 
 I segretari e gli aiuto istruttori provenienti dalle società di tiro assunti al
 posto dei membri ordinari delle commissioni cantonali di tiro hanno diritto a
 un’indennità giornaliera pari all’ammontare di quella corrisposta a un membro della commissione cantonale di tiro per una prestazione giornaliera
-(compreso il viaggio) di almeno sei ore e a mezza indennità giornaliera per
-una prestazione (compreso il viaggio) che dura meno di sei ore.
+(compreso il viaggio) di almeno 6 ore e a una mezza indennità giornaliera
+per una prestazione (compreso il viaggio) di durata inferiore alle 6 ore.
 
-6.2
+4.2
 
-Le altre indennità sono conteggiate conformemente alle disposizioni applicabili ai membri delle commissioni cantonali di tiro.
+Le altre indennità sono corrisposte conformemente alle disposizioni applicabili ai membri delle commissioni cantonali di tiro.
 
-6.3
+4.3
 
 Per i lavori di segretariato è corrisposta al massimo un’indennità giornaliera,
 anche nel caso di corsi che durano più giorni.
 
-7
-6.4
+5
 
-12
+Funzionari in servizio militare o al servizio
+della Confederazione
 
-Funzionari in servizio militare
+5.1
+
 I funzionari che sono in servizio militare e ricevono il soldo non hanno
-diritto alle indennità previste ai numeri 1 e 5. Essi sono considerati distaccati
-dalla loro unità, dal loro corpo di truppa o dalla loro Grande Unità e ricevono
-le indennità stabilite nelle pertinenti prescrizioni dell’esercito.
+diritto alle indennità previste nei numeri 1 e 3. Essi sono considerati distaccati dalla loro unità, dal loro corpo di truppa o dalla loro Grande Unità e
+ricevono le indennità stabilite nelle prescrizioni dell’esercito.
+
+5.2
+
+I funzionari al servizio della Confederazione che per l’esercizio della funzione beneficiano di un congedo pagato non hanno diritto all’indennità giornaliera.
+
+13
+
+512.313
+
+14
+
+Istruzione
