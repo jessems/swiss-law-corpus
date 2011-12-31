@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/229"
 title: "Ordonnance du 7 avril 2004 sur les émoluments et les indemnités en matière de surveillance de la correspondance par poste et télécommunication (OEI-SCPT)"
 short: "OEI-SCPT"
 lang: "fr"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/229/20040501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-229-20040501-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/229/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-229-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,12 @@ par poste et télécommunication
 
 780.115.1
 
-du 7 avril 2004 (Etat le 20 avril 2004)
+(OEI-SCPT)1
+du 7 avril 2004 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 16, al. 2, de la loi fédérale du 6 octobre 2000 sur la surveillance de
-la correspondance par poste et télécommunication (LSCPT)1,
+la correspondance par poste et télécommunication (LSCPT)2,
 arrête:
 Art. 1
 
@@ -34,6 +35,9 @@ veillance et des renseignements.
 
 une ressource d’adressage à surveiller chez les fournisseurs de services postaux ou
 de télécommunication.
+2bis Le montant simple des émoluments et des indemnités est perçu pour chaque
+ressource d’adressage surveillée, indépendamment de l’endroit où se trouve
+l’équipement terminal.3
 3 Par renseignements, on entend des informations concernant les raccordements de
 
 l’usager et différentes données concernant les raccordements de télécommunication
@@ -42,21 +46,141 @@ concernant les usagers d’Internet lorsqu’il s’agit de services à commutat
 
 RO 2004 2021
 1
+Introduit par le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5967).
+2
 RS 780.1
+3
+Introduit par le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5967).
 
 1
 
 780.115.1
-Art. 2
+Art. 24
 
 Mesures de surveillance
 
 Emoluments et indemnités
 
-Les émoluments et indemnités suivants (TVA incluse) sont perçus:
+Les émoluments et les indemnités suivants (TVA incluse) sont perçus:
 A. Services à commutation de circuits
-Type de surveillance et
-renseignements
+Type de surveillance
+et renseignements
+
+Explications
+
+Circuit
+Switched (CS)
+CS 1–35, toute
+combinaison
+
+Contenu selon art. 16, Numéro d’appel
+2410
+let. a, b et d, de
+(réseaux fixe ou
+l’ordonnance du
+mobile), IMEI ou
+31 octobre 2001 sur
+IMSI
+la surveillance de la
+En cas de numéro
+correspondance par
+principal avec des
+poste et télécommuni- numéros multiples,
+cation (OSCPT)6,
+l’émolument est perçu
+ainsi que données
+pour chaque numéro
+relatives au trafic selon d’appel
+art. 16, let. c, OSCPT
+(surveillance en temps
+réel)
+Numéro d’appel
+700
+Données historiques
+(réseaux fixe/
+relatives au trafic
+mobile), IMEI
+selon art. 16, let. d,
+ou IMSI
+OSCPT (surveillance
+rétroactive)
+Recherche par champ
+Coordonnées
+2200
+d’antennes selon
+géographiques
+art. 16, let. e, OSCPT
+Analyse du réseau
+pendant une recherche
+par champ d’antennes
+Cell ID
+600
+Recherche par champ
+d’antennes selon
+art. 16, let. e, OSCPT
+Analyse cellulaire dans
+le cadre d’une recherche
+par champ d’antennes
+Dernière position
+Numéro d’appel
+550
+enregistrée dans
+(réseau mobile),
+le système selon
+IMEI ou IMSI
+art. 16a OSCPT
+
+CS 4
+
+CS 5
+
+CS 6
+
+N1
+
+4
+5
+6
+
+2
+
+Ressource d’adressage
+connue à surveiller
+
+Total des
+émoluments
+en francs
+
+Indemnité
+versée aux
+fournisseurs de
+services de
+télécommunication (FST)
+en francs
+
+1330
+
+540
+
+2000
+
+600
+
+550
+
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5967).
+CS 3 est obligatoire (conformément à l’art. 16, let. c, OSCPT)
+RS 780.11
+
+780.115.1
+
+Surveillance de la correspondance. Emoluments et indemnités
+
+Type de surveillance
+et renseignements
 
 Explications
 
@@ -65,180 +189,125 @@ connue à surveiller
 
 Total des
 émoluments
-en CHF
-
-Informations utiles
-Numéro d’appel
-2410
-selon art. 16, let. a et (réseaux fixe ou
-b, de l'ordonnance du mobile), IMEI ou
-31 octobre 2001 sur la IMSI
-surveillance de la
-correspondance par
-poste et télécommunication (OSCPT)3 ainsi
-que données relatives
-au trafic selon art. 16,
-let. c, OSCPT
-(surveillance en temps
-réel)
-CS 4
-Données historiques Numéro d’appel
-700
-relatives au trafic
-(réseaux fixe et
-selon art. 16, let. d,
-mobile), IMEI ou
-OSCPT (surveillance IMSI
-rétroactive)
-Renseignements (A) Informations de base Ex: numéro d’appel 4
-A0
-concernant les
-du réseau fixe,
-raccordements de
-MSISDN, adresse
-l’usager selon art. 14, de l’usager, numéro
-al. 1, let. a à c,
-SIM
-LSCPT
-A 1, 2, 3, 4
-Différentes données Exemples
-360
-relatives aux raccor- A1: PUK, IMSI;
-dements de télécom- IMEI; numéro
-munication selon
-Refill-Card
-art. 14, al. 1,
-A2: copie du contrat,
-let. a à c, LSCPT
-données de facturation
-A3: coordonnées
-géographiques,
-cartes de zones de
-couverture
-A4: renvois fixes,
-numéros de service
-
-Circuit
-Switched (CS)
-CS 1–32,
-toute combinaison
-
-2
-3
-
-2
-
-CS 3 est obligatoire (conformément à l’art. 16, let. c, OSCPT - RS 780.11)
-RS 780.11
+en francs
 
 Indemnité
 versée aux
 fournisseurs de
 services de
 télécommunication (FST)
-en CHF
+en francs
 
-1330
+N2
 
-540
+Données relatives au
+trafic (en temps réel)
+avec recherche
+de la position selon
+art. 16a, OSCPT
+Données relatives
+au trafic (rétroactif)
+avec recherche de la
+position selon art. 16a,
+OSCPT
+Informations de base
+concernant les
+raccordements
+des usagers selon
+art. 14, al. 1,
+let. a à c, LSCPT
+Différentes données
+relatives aux raccordements de télécommunication selon
+art. 14, al. 1,
+let. a à c, LSCPT
+
+Numéro d’appel,
+IMEI ou IMSI
+
+580
+
+580
+
+Numéro d’appel
+IMEI ou IMSI
+
+700
+
+700
+
+Ex: numéro d’appel
+du réseau fixe,
+MSISDN, adresse
+de l’usager, numéro
+SIM
 
 4
 
-250
+4
 
-780.115.1
+Exemples
+A1: PUK, IMSI;
+IMEI; numéro
+Refill-Card
+A2: copie du
+contrat, données
+de facturation
+A3: coordonnées
+géographiques,
+cartes de zones
+de couverture
+A4: renvois fixes,
+numéros de service
 
-Surveillance de la correspondance. Emoluments et indemnités
-
-B. Services à commutation de paquets
-Type de surveillance et
-renseignements
-
-Explications
-
-Packet
-Switched (PS)
-PS 1–5
-toute combinaison
-
-Contenu des e-mails Adresse
-2410
-entrants selon art. 24, électronique
-let. a, OSCPT; paramètres de communication des e-mails
-entrants selon art. 24,
-let. b, OSCPT; paramètres de communication des accès
-à la boîte aux lettres
-électronique selon
-art. 24, let. c, OSCPT;
-contenu des e-mails
-sortants selon art. 24,
-let. d, OSCPT; paramètres de communication des e-mails
-sortants selon art. 24,
-let. e, OSCPT
-(surveillance en
-temps réel)
-Données historiques Adresse
-250
-liées à l’attribution
-dynamique IP
-dynamique des adresses IP selon art. 24,
-let. f, OSCPT (surveillance rétroactive)
-Données historiques Numéro d’appel
-700
-liées à l’accès à
-(réseaux fixe et moInternet, selon art. 24, bile), nom d’utililet. g, OSCPT (sur- sateur (login-name)
-veillance rétroactive) ou adresse MAC
-Paramètres de com- Adresse
-700
-munication historiélectronique
-ques liés aux e-mails
-entrants et sortants
-selon art. 24, let. h,
-OSCPT (surveillance
-rétroactive)
-Informations de base Adresse statique IP, 10
-sur les usagers
-adresse électronique
-d’Internet et les adresses électroniques selon
-art. 27, OSCPT
-Différentes données Exemples A2:
 360
-relatives aux raccor- Copie du contrat,
-dements de télécom- données de facturamunication selon
-tion
-art. 14, al. 1, let. a à c,
-LSCPT
 
-PS 6
+250
 
-PS 7
+Total des
+émoluments
+en francs
 
-PS 8
+Indemnité
+versée aux
+FST en francs
 
-Renseignements
-A0
-
-A 1, 2, 3, 4
-
-Ressource d’adressage
-connue à surveiller
-
-Total des émoluments en CHF
-
-Indemnité versée
-aux FST en CHF
+4160
 
 1330
 
-250
+N3
 
-540
+Renseignements
+(A) A 0
 
-540
+A 1, 2, 3, 4
 
-10
+B. Services à commutation de paquets
+Type de surveillance
+et renseignements
 
-250
+Explications
+
+Informations relatives
+à l’accès et aux
+applications Internet
+
+Packet
+Switched (PS)
+PS 1
+
+Surveillance d’un
+Contenu ainsi que
+accès Internet (transdonnées relatives
+mission de toutes les
+au trafic
+données) selon art. 24a,
+let. a, OSCPT, ainsi
+que la mise à disposition
+et transmission simultanée ou périodique des
+renseignements sur
+l’accès Internet selon
+art. 24a, let. b, OSCPT
 
 3
 
@@ -246,41 +315,258 @@ aux FST en CHF
 
 Mesures de surveillance
 
+Type de surveillance
+et renseignements
+
+Explications
+
+Informations relatives
+à l’accès et aux
+applications Internet
+
+Total des
+émoluments
+en francs
+
+Indemnité
+versée aux
+FST en francs
+
+PS 2
+
+Mise à disposition
+et transmission simultanée ou périodique
+de renseignements sur
+l’accès Internet selon
+art. 24a, let. b, OSCPT
+Transmission des
+informations relatives
+à l’application objet
+de la surveillance selon
+art. 24a, let. c, OSCPT,
+ainsi que la mise à
+disposition et transmission simultanée ou
+périodique de paramètres de communication
+lors d’une surveillance
+d’une application selon
+art. 24a, let. d, OSCPT
+Mise à disposition et
+transmission simultanée ou périodique de
+paramètres de communication lors de surveillance d’une application
+selon art. 24a, let. d,
+OSCPT
+Renseignements sur
+les données relatives
+au trafic selon art. 24b,
+let. a, OSCPT
+
+Trafic des données
+
+800
+
+640
+
+Contenu et trafic
+des données
+
+2410
+
+1330
+
+Trafic des données
+d’une application
+
+800
+
+640
+
+700
+
+540
+
+250
+
+250
+
+700
+
+540
+
+10
+
+10
+
+250
+
+250
+
+PS 3
+
+PS 4
+
+PS 5
+
+PS 6
+
+Renseignements
+A 0.1
+
+A 0.2
+
+4
+
+– Renseignements
+selon les ch. 1
+et 6
+– Renseignements
+selon les ch. 2, 3,
+4, et 5 (toute combinaison possible)
+Transmission des
+Identification
+données relatives au
+de l’utilisateur
+trafic lors d’envoi et
+du service postal
+de réception de messa- asynchrone
+ges par le biais d’un
+(ex: adresse
+service postal électroni- électronique)
+que asynchrone selon
+art. 24b, let. b, OSCPT
+Informations de base
+Ex:
+sur les usagers
+adresse statique IP,
+d’Internet et les
+adresse électronique
+adresses électroniques
+selon art. 27, OSCPT
+Informations de base
+Ex:
+sur les usagers
+adresse
+d’Internet selon
+dynamique IP
+art. 14, al. 4 LSCPT
+
+780.115.1
+
+Surveillance de la correspondance. Emoluments et indemnités
+
+Type de surveillance
+et renseignements
+
+Explications
+
+Informations relatives
+à l’accès et aux
+applications Internet
+
+Total des
+émoluments
+en francs
+
+Indemnité
+versée aux
+FST en francs
+
+A 1, 2, 3, 4
+
+Différentes données
+relatives aux raccordements de télécommunication selon
+art. 14, al. 1, let. a à c,
+LSCPT
+
+Ex:
+A2: copie du
+contrat, données
+de facturation
+
+360
+
+250
+
 C. Services postaux
 Type de surveillance
 
 Explications
 
+Total des émoluments
+en francs
+
+Indemnité versée
+aux services postaux
+en francs
+
 Selon art. 12, OSCPT
 
-Surveillance de la corres- 80
-pondance par poste
+Surveillance de la correspondance par poste
 
-Art. 3
-
-Total des émoluments
-en CHF
-
-Indemnité versée aux
-services postaux en CHF
+80
 
 40
 
-Forfaits supplémentaires pour des prestations fournies en dehors
-des heures normales de travail
+Art. 37
 
-Le Service des tâches spéciales (service) perçoit un montant forfaitaire de 250 francs
-par mesure pour les prestations qu’il fournit en dehors des heures normales de travail
-(lundi–vendredi, 8 h à 17 h). Ce montant est partagé pour moitié entre le service et
-les fournisseurs de services postaux et de télécommunication.
-Art. 4
+Forfaits supplémentaires pour des prestations fournies
+en dehors des heures normales de travail
 
-Emoluments et indemnités pour des prestations non prévues par
-la présente ordonnance
+Le service chargé de la surveillance de la correspondance par poste et télécommunication (Service SCPT, ci-après: Service) perçoit un montant forfaitaire supplémentaire de 250 francs par ordre donné en dehors des heures normales de travail (lundivendredi, 8 h à 17 h), indépendamment du nombre de mandats par ordre. Ce montant
+est partagé pour moitié entre le service et les fournisseurs de services postaux et de
+télécommunication et les fournisseurs d’accès à Internet.
+Art. 3a8
 
-Le service fixe dans chaque cas le montant de l’émolument ainsi que de l’indemnité
-versée aux fournisseurs de services postaux et de télécommunication pour des prestations qui ne sont pas prévues par la présente ordonnance. Ce faisant, il tient
-compte du temps et des moyens techniques mis en oeuvre.
+Livraison supplémentaire de supports de données
+
+Pour la livraison de supports de données supplémentaires contenant des données qui
+ont déjà été livrées, le Service perçoit de l’autorité ayant ordonné la surveillance un
+émolument de 125 francs par support de données.
+Art. 49
+
+Emoluments pour des prestations non répertoriées
+
+1 Le Service fixe dans chaque cas le montant de l’émolument perçu pour des presta-
+
+tions non soumises à forfait en fonction du temps consacré et du matériel utilisé.
+2 Le taux horaire est de 160 francs.
+3 Le Service facture en plus les charges liées à la mise à disposition d’appareils et de
+
+matériel.
+7
+8
+9
+
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5967).
+Introduit par le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5967).
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5967).
+
+5
+
+780.115.1
+Art. 4a10
+
+Mesures de surveillance
+
+Indemnités pour des prestations non répertoriées
+
+1 Le Service fixe dans chaque cas le montant des indemnités versées aux fournis-
+
+seurs de services postaux et de télécommunication pour des prestations non soumises à forfait en fonction du temps consacré et du matériel utilisé. Les indemnités sont
+facturées à l’autorité ayant ordonné la surveillance comme partie intégrante de
+l’émolument selon l’art. 4.
+2 Le taux horaire est de 160 francs.
+3 Les
+
+fournisseurs doivent présenter un décompte détaillé de leurs charges.
+L’investissement en temps de travail doit être indiqué au quart d’heure près en
+comprenant le détail de l’activité exacte correspondante. Les charges liées au matériel doivent être détaillées au moyen de factures.
+
+4 Les indemnités couvrent 80 % de l’ensemble des charges liées à l’investissement
+
+en temps et au matériel.
 Art. 5
 
 Décompte
@@ -295,36 +581,50 @@ fournies l’année précédente. A la fin de l’année, ces acomptes sont déd
 3 Les fournisseurs de services postaux sont indemnisés pour chaque prestation four-
 
 nie. Le décompte est établit chaque semestre.
+Art. 5a11
+
+Emoluments pour des mesures non autorisées
+
+Les émoluments et les indemnités sont également perçus dans le cas où une mesure
+de surveillance ordonnée et exécutée n’a pas été autorisée.
+Art. 5b12
+
+Application de l’ordonnance générale sur les émoluments
+
+Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments13 sont applicables pour autant que la présente ordonnance ne prévoie pas de
+réglementation particulière.
+
+10
+11
+12
+13
+
+6
+
+Introduit par le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5967).
+Introduit par le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5967).
+Introduit par le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5967).
+RS 172.041.1
+
+Surveillance de la correspondance. Emoluments et indemnités
+
 Art. 6
+
+780.115.1
 
 Abrogation du droit en vigueur
 
 L’ordonnance du DETEC du 21 juin 2000 sur les émoluments et les indemnités en
-matière de surveillance de la correspondance postale et des télécommunications4 est
+matière de surveillance de la correspondance postale et des télécommunications14 est
 abrogée.
-
-4
-
-4
-
-[RO 2000 1760]
-
-Surveillance de la correspondance. Emoluments et indemnités
-
 Art. 7
-
-780.115.1
 
 Modification du droit en vigueur
 
-L’ordonnance du 31 octobre 2001 sur la surveillance de la correspondance par poste
-et télécommunication (OSCPT)5 est modifiée comme suit:
-Art. 30, al. 1 et 2
-Abrogés
-Art. 36, al. 6
-Abrogé
-Annexe
-Abrogée
+...15
 Art. 8
 
 Dispositions transitoires
@@ -342,14 +642,16 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2004.
 
-5
+14
+15
 
-RS 780.11
+[RO 2000 1760]
+La mod. peut être consultée au RO 2004 2021.
 
-5
+7
 
 780.115.1
 
-6
+8
 
 Mesures de surveillance
