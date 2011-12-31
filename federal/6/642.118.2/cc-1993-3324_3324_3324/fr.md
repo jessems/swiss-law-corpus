@@ -5,24 +5,24 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324"
 title: "Ordonnance du DFF du 19 octobre 1993 sur l'imposition à la source dans le cadre de l'impôt fédéral direct (Ordonnance sur l'imposition à la source, OIS)"
 short: "OIS"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20110101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance
+Ordonnance du DFF
 sur l’imposition à la source dans le cadre
 de l’impôt fédéral direct
 
 642.118.2
 
-(Ordonnance sur l’imposition à la source, OIS)
-du 19 octobre 1993 (Etat le 1er janvier 2011)
+(Ordonnance sur l’imposition à la source, OIS)1
+du 19 octobre 1993 (Etat le 1er janvier 2012)
 
-Le Département fédéral des finances,
+Le Département fédéral des finances (DFF),
 vu les art. 88, al. 4, 90, al. 2, 92, al. 5, 100, al. 3, et 161, al. 1,
-de la loi fédérale du 14 décembre 19901 sur l’impôt fédéral direct (LIFD);
-vu l’art. 1, let. b, de l’ordonnance du 18 décembre 19912
+de la loi fédérale du 14 décembre 19902 sur l’impôt fédéral direct (LIFD);
+vu l’art. 1, let. b, de l’ordonnance du 18 décembre 19913
 sur la délégation d’attributions au Département des finances en matière
 d’impôt fédéral direct,
 arrête:
@@ -62,14 +62,17 @@ virement, de l’inscription au crédit ou de l’imputation de la prestation im
 respondant aux barèmes et aux déductions applicables pour la taxation annuelle
 (art. 212 à 214 LIFD). Pour déterminer le taux, les revenus périodiques réguliers
 sont convertis sur une année.
-4 …3
+4 …4
 
 RO 1993 3324
 1
-RS 642.11
+Nouvelle teneur selon le ch. I de l’O du DFF du 18 août 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 4329).
 2
-RS 642.118
+RS 642.11
 3
+RS 642.118
+4
 Abrogé par le ch. I de l’O du DFF du 23 mars 2001 (RO 2001 1055).
 
 1
@@ -159,7 +162,7 @@ plus atteinte temporairement ou durablement.
 2 La taxation ordinaire ultérieure est réglée selon le système d’imposition en vigueur
 
 dans le canton de domicile. L’art. 218 LIFD n’est pas applicable à la taxation ordinaire ultérieure.
-Art. 54
+Art. 55
 
 Passage de l’imposition à la source à la taxation ordinaire
 
@@ -199,7 +202,7 @@ Artistes, sportifs et conférenciers
 
 déduction faite des frais d’acquisition du revenu directement liés à la manifestation
 (al. 3), divisés par le nombre de jours de représentations et de répétitions.
-4
+5
 
 Nouvelle teneur selon le ch. I de l’O du DFF du 23 mars 2001, en vigueur depuis
 le 1er janv. 2001 (RO 2001 1055).
@@ -291,7 +294,7 @@ de perception (art. 88, al. 4, et 100, al. 3, LIFD) dont le taux et les modalit�
 fixés par les cantons, mais qui ne peut toutefois être inférieure à 2 % ni excéder 4 %
 du montant de l’impôt à la source perçu; son taux peut être échelonné en fonction de
 la nature et du montant des recettes imposables.
-Art. 13a5
+Art. 13a6
 
 Obligation d’annoncer des employeurs
 
@@ -326,7 +329,7 @@ l’inscription au crédit ou de l’imputation de la prestation imposable. Le p
 de l’impôt doit être opéré sans tenir compte d’éventuelles objections (art. 137 LIFD)
 ou de saisies de salaire.
 
-5
+6
 
 Introduit par le ch. I de l’O du DFF du 13 mai 2002 (RO 2002 1621). Nouvelle teneur
 selon le ch. I de l’O du DFF du 4 juin 2008, en vigueur depuis le 1er août 2008
@@ -357,7 +360,7 @@ avec le canton et sur la base de critères de calcul uniformes.
 
 pour verser à la Confédération la part qui lui revient des montants qu’ils ont encaissés dans le courant d’un mois.
 
-Section 3a6 Procédure simplifiée selon l’art. 37a LIFD
+Section 3a7 Procédure simplifiée selon l’art. 37a LIFD
 Art. 17a
 
 Droit applicable
@@ -377,15 +380,15 @@ Paiement de l’impôt à la source par l’employeur
 
 1 Les dispositions du règlement du 31 octobre 1947 sur l’assurance-vieillesse et
 
-survivants7 relatives à la procédure simplifiée s’appliquent par analogie au décompte
+survivants8 relatives à la procédure simplifiée s’appliquent par analogie au décompte
 et au versement de l’impôt à la source à la caisse de compensation AVS compétente.
 2 Si, après sommation de la caisse de compensation AVS, l’employeur ne verse pas
 l’impôt, la caisse informe l’autorité fiscale du canton dans lequel l’employeur a son
 siège ou son domicile. L’autorité fiscale procède alors au recouvrement de l’impôt
 conformément à la législation sur les impôts.
 
-6
 7
+8
 
 6
 
@@ -429,7 +432,7 @@ La présente ordonnance entre en vigueur le 1er janvier 1995.
 
 Impôts
 
-Appendice8
+Appendice9
 (art. 3, al. 3, 4, al. 1, 11, al. 1, et art. 12)
 1.
 
@@ -460,21 +463,21 @@ art. 38, 204 et 214 LIFD:
 25 000 francs suivants
 25 000 francs suivants
 25 000 francs suivants
-740 000 francs suivants
+750 000 francs suivants
 
 0,00 %
 0,20 %
 0,55 %
 0,90 %
-1,30 %
-2,05 %
+1,25 %
+2,00 %
 2,60 %
 
-L’impôt à la source sur les prestations en capital supérieures à 890 000
+L’impôt à la source sur les prestations en capital supérieures à 900 000
 francs s’élève uniformément à 2,30 % du montant brut.
 4.
 
-8
+9
 
 8
 
@@ -505,5 +508,5 @@ par année civile;
 par année civile.
 
 Introduit par le ch. I du l’O du DFF du 2 aoùt 1994 (RO 1994 1788). Mis à jour selon
-le ch. I de l'O du DFF du 28 sept. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010
-4481).
+le ch. I des O du DFF du 28 sept. 2010 (RO 2010 4481) et du 18 août 2011, en vigueur
+depuis le 1er janv. 2012 (RO 2011 4329).
