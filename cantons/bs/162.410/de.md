@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.410"
 title: "Verordnung betreffend Ferien und Urlaub der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2011-07-10"
-source: "https://www.lexfind.ch/tolv/18574/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/18578/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4337"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Ferien- und Urlaubsverordnung
 Verordnung betreffend Ferien und Urlaub der
 Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt
 (Ferien- und Urlaubsverordnung)
-Vom 6. Juli 2004 (Stand 10. Juli 2011)
+Vom 6. Juli 2004 (Stand 1. Januar 2012)
 Der Regierungsrat des Kantons Basel-Stadt
 beschliesst:
 
@@ -125,7 +125,8 @@ Unfall ärztlich bescheinigt wird. Die Krankheit oder der Unfall während der Fe
 Lohnabzug wegen Ferienüberzug
 
 Der Ferienüberzug führt zu einer Lohnkürzung, wenn die Mitarbeiterin bzw. der Mitarbeiter das Arbeitsverhältnis beendigt oder wenn
-die Anstellungsbehörde aus Gründen, die beim Mitarbeiter bzw. Mitarbeiterin liegen, eine ordentliche oder fristlose Auflösung des Arbeitsverhältnisses verfügt. In allen übrigen Fällen zieht ein Ferienüberzug keine Lohnkürzung nach sich.
+die Anstellungsbehörde aus Gründen, die beim Mitarbeiter bzw. Mitarbeiterin liegen, eine ordentliche oder fristlose Auflösung des
+Arbeitsverhältnisses verfügt. In allen übrigen Fällen zieht ein Ferienüberzug keine Lohnkürzung nach sich.
 1
 
 § 10.
@@ -199,8 +200,8 @@ Ebenso begründet freiwillig nicht bezogener Urlaub keinen Anspruch auf Ersatz.
 
 Staatspersonal: Dienstverhältnis
 
-Bezahlter Urlaub während der Erbringung von entschädigungspflichtigen Dienstleistungen gemäss dem Bundesgesetz
-über den Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz).
+Bezahlter Urlaub während der Erbringung von entschädigungspflichtigen Dienstleistungen gemäss dem Bundesgesetz über den Erwerbsersatz für Dienstleistende und
+bei Mutterschaft (Erwerbsersatzgesetz).
 
 Für die Erbringung von entschädigungspflichtigen obligatorischen
 Dienstleistungen gemäss Art. 1a Abs. 1–3 des Erwerbsersatzgesetzes
@@ -218,11 +219,17 @@ Europäischen Union sowie der EFTA wird bezahlter Urlaub gemäss
 Abs. 1 und 2 gewährt. Abs. 3 findet sinngemäss Anwendung.
 1
 
-§ 15a. 3) Bezahlter Urlaub bei Dienstjubiläum
+§ 15a. 3)
+
+Bezahlter Urlaub bei Dienstjubiläum
+
 Mitarbeiterinnen und Mitarbeiter haben ab 20 Dienstjahren mit jedem Dienstaltersgeschenk Anspruch auf einen Tag bezahlten Urlaub.
 1
 
-§ 15b. 4) Bezahlter Urlaub für ausserschulische Jugendarbeit
+§ 15b. 4)
+
+Bezahlter Urlaub für ausserschulische Jugendarbeit
+
 Auszubildende erhalten bis zum vollendeten 30. Altersjahr bezahlten Urlaub von bis zu fünf Arbeitstagen pro Kalenderjahr für unentgeltliche leitende, betreuende oder beratende Tätigkeit im Rahmen
 der ausserschulischen Jugendarbeit in einer kulturellen, sportlichen
 oder sozialen Organisation.
@@ -235,7 +242,8 @@ Die Lohnzahlung erfolgt unter Verrechnung allfälliger Lohnersatzzahlungen Dritt
 
 § 16.
 
-Bezahlter Urlaub für die Ausübung eines öffentlichen Amtes
+Bezahlter Urlaub für die Ausübung eines öffentlichen
+Amtes
 
 Als öffentliches Amt gemäss § 20 Abs. 1 des Personalgesetzes gilt
 die:
@@ -286,10 +294,15 @@ werden.
 Sofern Verbandsfunktionärinnen und -funktionäre von ihrem Personalverband ein entsprechendes Mandat haben, kann ihnen pro Jahr
 bezahlter Urlaub im folgenden Umfang bewilligt werden:
 – als Delegierte von Personalverbänden in Dachorganisationen oder
-zwischenstaatlichen Arbeitsgemeinschaften: die erforderliche Arbeitszeit, maximal 15 Arbeitstage
+zwischenstaatlichen
+Arbeitsgemeinschaften:
+die
+erforderliche
+Arbeitszeit, maximal 15 Arbeitstage
 – als Mitglied der von Personalverbänden gewählten Vorstände sowie
 als Mitglied von Personalverbänden zur Behandlung von Personalund Fachfragen gebildeten Kommissionen: die erforderliche Arbeitszeit, maximal 10 Arbeitstage
-– weitere mandatierte Verbandsfunktionäre: die erforderliche Arbeitszeit, maximal 5 Arbeitstage.
+– weitere mandatierte Verbandsfunktionäre: die erforderliche
+Arbeitszeit, maximal 5 Arbeitstage.
 3
 Die in Abs. 2 in unterschiedlicher Höhe gewährten Arbeitstage können nicht kumuliert werden.
 1
@@ -299,9 +312,11 @@ Die in Abs. 2 in unterschiedlicher Höhe gewährten Arbeitstage können nicht ku
 Bezahlter Urlaub für persönliche Angelegenheiten
 
 Für persönliche Angelegenheiten, die auf die Arbeitszeit fallen, haben Mitarbeiterinnen und Mitarbeiter Anspruch auf bezahlten Urlaub in folgendem Umfang:
-1. 5) Heirat oder Eintragung der Partnerschaft der Mitarbeiterin
+1. 5)
+Heirat oder Eintragung der Partnerschaft der Mitarbeiterin
 bzw. des Mitarbeiters 2 Arbeitstage
-2. 6) Heirat oder Eintragung der Partnerschaft von nahen Angehörigen 1 Arbeitstag
+2. 6)
+Heirat oder Eintragung der Partnerschaft von nahen Angehörigen 1 Arbeitstag
 1
 
 5)
@@ -321,33 +336,26 @@ Staatspersonal: Dienstverhältnis
 
 3. 7)
 
-Geburt
-des
-Kindes
-der
-Partnerin
-5
-Tage
-Der Bezug dieser fünf Arbeitstage hat innert drei Monaten zu
-erfolgen. Der Anspruch besteht auch bei Totgeburt, sofern
-die Schwangerschaft der Partnerin mindestens 23 Wochen gedauert hat.
-4. 8) Bei unvorhergesehenen Betreuungsengpässen von eigenen
+Geburt des Kindes der Partnerin 5 Tage Der Bezug dieser
+fünf Arbeitstage hat innert drei Monaten zu erfolgen. Der
+Anspruch besteht auch bei Totgeburt, sofern die Schwangerschaft der Partnerin mindestens 23 Wochen gedauert hat.
+4. 8)
+Bei unvorhergesehenen Betreuungsengpässen von eigenen
 Kindern bzw. nahen Angehörigen können Mitarbeiterinnen
 und Mitarbeiter, sofern es an der notwendigen Betreuung
 fehlt, bezahlten Urlaub beanspruchen. Pro Jahr wird hierfür
 bezahlter Urlaub im Umfang von maximal sechs Arbeitstagen, davon maximal zwei Tage pro Ereignis, gewährt.
-5. 9) …
+5. 9)
+…
 6.
 Todesfall von nahen Angehörigen bis 5 Arbeitstage
 7.
 Bestattung von anderen Verwandten oder nahe stehenden
-Personen:
-Bestattung in Basel und Umgebung bis ½ Arbeitstag bei grösserer Entfernung bis 1 Arbeitstag
+Personen: Bestattung in Basel und Umgebung bis ½ Arbeitstag bei grösserer Entfernung bis 1 Arbeitstag
 8.
 Wohnungswechsel 1 Arbeitstag
 9.
-Im erforderlichen Umfang bei Vorladungen vor eine Behörde
-oder ein Gericht als Zeugin, Zeuge, Auskunftsperson oder
+Im erforderlichen Umfang bei Vorladungen vor eine Behörde oder ein Gericht als Zeugin, Zeuge, Auskunftsperson oder
 Expertin, Experte
 2
 Als nahe Angehörige im Sinne dieser Verordnung gelten alle im
@@ -361,7 +369,10 @@ geführt wird. 10)
 In begründeten Fällen kann die Anstellungsbehörde ausnahmsweise
 von der Mitarbeiterin bzw. dem Mitarbeiter einen Nachweis für den
 Urlaubsgrund verlangen. 11)
-§ 18a. 12) Adoptionsurlaub
+§ 18a. 12)
+
+Adoptionsurlaub
+
 Bei Aufnahme eines Kindes im Hinblick auf eine spätere Adoption
 haben Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt Anspruch auf bezahlten Urlaub im Umfang von acht Wochen, sofern das
 Adoptivkind bisher nicht im selben Haushalt lebte und nicht älter ist
@@ -443,17 +454,23 @@ Unbezahlter Urlaub kann erst bewilligt werden, wenn vorgängig allfällige Ferie
 7
 
 162.410
+§ 20a. 16)
 
 Staatspersonal: Dienstverhältnis
 
-§ 20a. 16) Vorbezug des 13. Monatslohnes während unbezahltem Urlaub
+Vorbezug des 13. Monatslohnes während unbezahltem
+Urlaub
+
 Unbefristet angestellte Mitarbeiterinnen und Mitarbeiter können
 nach Ablauf der Probezeit zur Finanzierung eines unbezahlten Urlaubs ihren 13. Monatslohn vorbeziehen.
 2
 Bei einem vorzeitigen Austritt findet eine Verrechnung mit der letzten Lohnzahlung statt.
 1
 
-§ 20b. 17) Unbezahlte Elternzeit
+§ 20b. 17)
+
+Unbezahlte Elternzeit
+
 Mitarbeiterinnen und Mitarbeitern wird bei Geburt eines oder mehrerer Kinder auf Gesuch hin für die Dauer von längstens 8 Monaten
 unbezahlte Elternzeit gewährt.
 2
