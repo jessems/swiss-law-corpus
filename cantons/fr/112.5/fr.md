@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "112.5"
 title: "Gesetz über die Zahl und den Umfang der Verwaltungsbezirke"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/28324/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/28330/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6032"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ District de la Singine
 Le district de la Singine est composé des dix-neuf communes suivantes :
 Alterswil, Bösingen, Brünisried, Düdingen, Giffers, Heitenried, Oberschrot,
 Plaffeien, Plasselb, Rechthalten, St. Antoni, St. Silvester, St. Ursen,
-Schmitten, Tafers, Tentlingen, Überstorf, Wünnewil-Flamatt, Zumholz.
+Schmitten, Tafers, Tentlingen, Ueberstorf, Wünnewil-Flamatt, Zumholz.
 Art. 4
 
 District de la Gruyère
@@ -75,21 +75,20 @@ Jeuss, Kerzers, Kleinbösingen, Lurtigen, Meyriez, Misery-Courtion, Morat,
 Muntelier, Ried bei Kerzers, Salvenach, Ulmiz, Villarepos, Wallenried.
 Art. 6
 District de la Glâne
-Le district de la Glâne est composé des vingt communes suivantes :
+Le district de la Glâne est composé des dix-neuf communes suivantes :
 Auboranges, Billens-Hennens, Chapelle, Le Châtelard, Châtonnaye,
 Ecublens, La Folliaz, Grangettes, Massonnens, Mézières, Montet, Romont,
-Rue, Siviriez, Torny, Ursy, Villaz-Saint-Pierre, Villorsonnens, Vuarmarens,
-Vuisternens-devant-Romont.
+Rue, Siviriez, Torny, Ursy, Villaz-Saint-Pierre, Villorsonnens, Vuisternensdevant-Romont.
 Art. 7
 
 District de la Broye
 
-Le district de la Broye est composé des trente et une communes suivantes :
+Le district de la Broye est composé des trente communes suivantes :
 Bussy, Châbles, Châtillon, Cheiry, Cheyres, Cugy, Delley-Portalban,
-Domdidier, Dompierre, Estavayer-le-Lac, Fétigny, Font, Gletterens,
-Léchelles, Lully, Ménières, Montagny, Les Montets, Morens, Murist,
-Nuvilly, Prévondavaux, Rueyres-les-Prés, Russy, Saint-Aubin, Sévaz,
-Surpierre, Vallon, Vernay, Villeneuve, Vuissens.
+Domdidier, Dompierre, Estavayer-le-Lac, Fétigny, Gletterens, Léchelles,
+Lully, Ménières, Montagny, Les Montets, Morens, Murist, Nuvilly,
+Prévondavaux, Rueyres-les-Prés, Russy, Saint-Aubin, Sévaz, Surpierre,
+Vallon, Vernay, Villeneuve, Vuissens.
 Art. 8
 
 District de la Veveyse
@@ -615,6 +614,18 @@ Lully
 
 21.06.2005
 
+Corbières
+
+1.1.2011
+
+12.11.2010
+
+Ursy
+
+1.1.2012
+
+04.11.2011
+
 Aumont, Frasses,
 Granges-de-Vesin,
 Montet
@@ -624,4 +635,31 @@ Bulle, La Tour-deTrême
 Esmonts,
 Vuarmarens
 
+Corbières,
+Villarvolard
+Ursy, Vuarmarens
+
 6
+
+Nombre et circonscription des districts administratifs – L
+
+Ancien nom
+
+Estavayer-le-Lac,
+Font
+
+112.5
+
+Nouveau nom
+
+Depuis le
+
+Décret de fusion
+
+Estavayer-le-Lac
+
+1.1.2012
+
+04.11.2011
+
+7
