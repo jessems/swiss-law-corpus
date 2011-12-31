@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.2.1"
 title: "Gesetz über die Erbschafts- und Schenkungssteuer"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/29024/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/29027/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6128"
 format: "pdf"
 ---
@@ -36,7 +36,6 @@ b) Communes
 
 les successions et les donations.
 2 Les décisions relatives à l’impôt sur les successions et les donations ont
-
 force obligatoire dans la même mesure pour les centimes additionnels.
 Art. 3
 
@@ -272,20 +271,13 @@ b) Biens mobiliers
 
 valeur déterminante est la valeur comptable.
 2 Le mobilier de ménage usuel, les objets personnels d’usage courant ainsi
-
 que les présents d’usage ne sont pas imposables.
 Art. 14
-
 c) Créances et participations
-
 1 La base de calcul des créances et des participations cotées en bourse
-
 correspond à leur valeur boursière au moment où naît le droit de taxer.
-Pour la base de calcul des créances et des participations non cotées,
+2 Pour la base de calcul des créances et des participations non cotées,
 l’article 57 al. 2 et 3 LICD est applicable par analogie.
-
-2
-
 Art. 15
 
 d) Biens immatériels
@@ -418,9 +410,7 @@ concernent plusieurs communes du canton.
 CHAPITRE 3
 Calcul de l’impôt
 Art. 24
-
 Déduction personnelle
-
 1 Il est déduit 5000 francs des libéralités faites à chaque bénéficiaire.
 
 8
@@ -484,7 +474,6 @@ Autres bénéficiaires avec ou sans degré de parenté
 22,00 %
 
 2 Pour les personnes faisant ménage commun et ayant le même domicile
-
 fiscal, la communauté de vie doit avoir duré pendant dix ans au moins sans
 discontinuité et exister au moment où naît le droit de taxer. La preuve de la
 durée du ménage commun incombe aux bénéficiaires.
@@ -506,9 +495,9 @@ b) Centimes additionnels communaux
 1 Le taux des centimes additionnels ne peut excéder 70 % de l’impôt.
 2 Est applicable le taux en vigueur lors de la naissance du droit de taxer.
 3 Chaque commune informe le service compétent en matière d’impôt sur les
-
 successions et les donations du taux de ses centimes additionnels ainsi que
 de chaque modification de ce taux avec la date d’entrée en vigueur.
+
 CHAPITRE 4
 Autorités d’application
 Art. 27
@@ -541,7 +530,6 @@ l’appliquer et peut procéder à des contrôles.
 2 Elle statue :
 a) sur les réclamations dans les cas prévus par la présente loi ;
 b) sur les cas d’exonération prévus à l’article 8 al. 2 let. a à c ;
-
 10
 
 Impôt sur les successions et les donations – L
@@ -563,14 +551,10 @@ centimes additionnels.
 2 Il statue d’office sur les cas d’exonération non dévolus à la Direction et
 statue sur les demandes en restitution de l’indu.
 Art. 31
-
 d) Service chargé de l’encaissement
-
 1 Le service chargé de l’encaissement recouvre et comptabilise l’impôt, les
-
 centimes additionnels, les intérêts moratoires et les amendes.
 2 Il prélève, pour l’Etat, une commission d’encaissement calculée sur le
-
 capital des centimes additionnels dus et dont le taux est fixé par le Conseil
 d’Etat.
 3 Il est compétent pour accorder un sursis ou autoriser un versement par
@@ -578,11 +562,8 @@ acomptes et pour requérir l’inscription de l’hypothèque légale.
 CHAPITRE 5
 Taxation
 Art. 32
-
 Droit de taxer
-
 1 Le droit de taxer naît :
-
 a) à l’ouverture de la succession, lorsque les biens sont dévolus pour cause
 de mort ;
 b) à l’ouverture de la substitution fidéicommissaire, lorsque les biens sont
@@ -640,11 +621,8 @@ l’alinéa précédent lui incombent.
 l’auteur-e de la libéralité, ou le représentant ou organe légal, de leur
 obligation de faire la déclaration dans les délais.
 Art. 36
-
 b) Obligation de renseigner
-
 1 Chaque partie à un acte comportant une libéralité, ou son représentant ou
-
 organe légal, doit communiquer au Service tous les renseignements et
 toutes les pièces nécessaires pour déterminer l’existence et l’étendue de
 l’impôt à payer.
@@ -661,10 +639,9 @@ La même obligation incombe au ou à la notaire pour toutes les
 informations et pièces dont il ou elle a connaissance dans l’exercice de son
 activité professionnelle et qui sont nécessaires pour assurer une taxation
 complète et exacte.
-
 Art. 37
 Collaboration
-autorités administratives et judiciaires de l’Etat et des communes
+1 Les autorités administratives et judiciaires de l’Etat et des communes
 communiquent sur demande et gratuitement tous les renseignements
 nécessaires à l’application de la présente loi aux autorités chargées de son
 exécution. Elles peuvent signaler spontanément à celles-ci les cas qui
@@ -673,14 +650,9 @@ pourraient avoir fait l’objet d’une imposition incomplète.
 communiquent sur demande ou spontanément les éléments nécessaires à
 l’application de la présente loi. Ces données peuvent être rendues
 accessibles au moyen d’une procédure d’appel électronique.
-1 Les
-
 Art. 38
-
 Taxation d’office
-
 1 Le Service peut procéder à une taxation d’office, sur la base des éléments
-
 connus, lorsque, malgré une sommation, il n’est pas donné suite à une
 demande de renseignements ou de pièces ou qu’il n’est pas donné suite à
 une citation à comparaître pour être entendu.
@@ -729,14 +701,12 @@ restitution de l’indu, à une exonération prise en application de l’article
 2 let. a à c ou à l’intérêt moratoire ou rémunératoire.
 Art. 42
 b) Forme et contenu
-La réclamation doit être écrite, brièvement motivée et contenir les
+1 La réclamation doit être écrite, brièvement motivée et contenir les
 conclusions du réclamant ou de la réclamante.
 2 L’autorité de réclamation peut accorder un délai supplémentaire pour
 compléter l’exposé des motifs.
 3 Les réclamations qui ne contiennent ni conclusions ni motifs sont
 irrecevables.
-1
-
 Art. 43
 
 c) Effet suspensif
@@ -750,7 +720,7 @@ d) Instruction et décision
 1 L’autorité dispose des mêmes compétences que lors de la prise de la
 
 décision attaquée.
-Elle vérifie la décision dans son ensemble, sans être liée par les
+2 Elle vérifie la décision dans son ensemble, sans être liée par les
 conclusions du réclamant ou de la réclamante, même au désavantage de
 celui-ci ou de celle-ci et sans égard à un éventuel retrait de réclamation.
 Lorsque l’autorité envisage une modification de la décision au détriment du
@@ -759,7 +729,6 @@ présenter ses observations et produire éventuellement de nouveaux moyens
 de preuve.
 3 Les décisions sur réclamation doivent être motivées et indiquer la voie de
 droit utilisable.
-2
 
 14
 
@@ -812,14 +781,10 @@ analogie.
 CHAPITRE 7
 Perception et garantie
 Art. 50
-
 Délai de paiement – Intérêt moratoire
-
 1 L’impôt et les centimes additionnels doivent être payés au service chargé
-
 de l’encaissement dans un délai de trente jours.
 2 Pour l’impôt et les centimes additionnels non payés dans le délai, il est dû
-
 dès l’échéance un intérêt moratoire aux conditions fixées par la Direction.
 
 15
@@ -861,21 +826,12 @@ Art. 53
 
 Hypothèque légale
 
-1
-
 Lorsque la libéralité entre vifs ou pour cause de mort porte sur un
 immeuble, le paiement de l’impôt, des centimes additionnels et de l’intérêt
-moratoire est garanti par une hypothèque légale sans inscription au registre
-foncier, primant tous les gages immobiliers inscrits.
-2 Si l’hypothèque légale est d’un montant supérieur à 1000 francs, elle n’est
-opposable au tiers de bonne foi que si elle a été inscrite au registre foncier
-dans les six mois à compter de l’entrée en force de la taxation.
+moratoire est garanti par une hypothèque légale (art. 324 LACC).
 Art. 54
-
 Sursis et acomptes
-
 1 Si le paiement, dans le délai prévu, de l’impôt, des centimes additionnels
-
 ou de l’amende prononcée par la Direction devait avoir pour le débiteur ou
 la débitrice des conséquences particulièrement dures, le service chargé de
 l’encaissement peut accorder, sur demande motivée, un sursis ou la
@@ -883,19 +839,20 @@ possibilité d’effectuer un versement par acomptes. L’intérêt moratoire re
 dû.
 2 Les décisions concernant les facilités de paiement ne peuvent être
 contestées au moyen des voies de droit ordinaires.
-16
-
-Impôt sur les successions et les donations – L
-
 Art. 55
-
-635.2.1
 
 Dation en paiement
 
 1 Moyennant accord de l’Etat et du débiteur ou de la débitrice de l’impôt et
 
 des centimes additionnels, ceux-ci peuvent être acquittés totalement ou
+
+16
+
+Impôt sur les successions et les donations – L
+
+635.2.1
+
 partiellement au moyen de biens culturels. En cas d’accord, l’Etat verse les
 centimes additionnels à la commune créancière.
 2 Est réputé bien culturel tout bien meuble tel qu'œuvre d’art, livre, objet de
@@ -922,35 +879,33 @@ preuves nécessaires.
 de la commune créancière des centimes additionnels.
 4 La demande en remise ne suspend pas le délai de réclamation.
 Art. 57
+
 Rappel
+
+1
+
 Lorsque, en raison de faits ou de moyens de preuve que l’autorité
 compétente ne pouvait pas connaître, une taxation définitive est restée
 incomplète, même en l’absence de faute du débiteur ou de la débitrice, le
 Service procède au rappel de l’impôt et des centimes additionnels.
 2 L’application des dispositions pénales est réservée.
-1
-
 Art. 58
-
 Demande en restitution de l’indu
-
 1 La personne débitrice peut, sur demande formulée par écrit, motivée et
-
 adressée au Service, obtenir la restitution de l’impôt, des centimes
 additionnels, de l’intérêt moratoire ou d’une amende qu’elle a payés :
 a) lorsque l’opération soumise à prélèvement est frappée d’annulation
 judiciaire ;
-
+b) lorsque, en cas de libéralité entre vifs, les parties ont annulé l’opération
+soumise à prélèvement et que la personne débitrice apporte la preuve
+que les conditions d’une cause légale de nullité ou d’annulabilité sont
+réunies ;
 17
 
 Impôt sur les successions et les donations – L
 
 635.2.1
 
-b) lorsque, en cas de libéralité entre vifs, les parties ont annulé l’opération
-soumise à prélèvement et que la personne débitrice apporte la preuve
-que les conditions d’une cause légale de nullité ou d’annulabilité sont
-réunies ;
 c) lorsque la décision en vertu de laquelle elle a payé est annulée ou
 modifiée par suite de réclamation, de recours ou de révision ;
 d) lorsque, par erreur, elle a payé ce qu’elle ne devait pas ou plus qu’elle
@@ -990,6 +945,10 @@ passible d’une amende de 1000 francs au plus.
 2 La personne qui, intentionnellement ou par négligence et sans
 participation à soustraction, enfreint son devoir d’informer le ou la
 bénéficiaire ou l’auteur-e de la libéralité de son obligation d’annoncer dans
+le délai légal une opération soumise à l’impôt (art. 35 al. 4) est passible
+d’une amende de 1000 francs au plus.
+3 Dans les cas graves ou de récidive visés aux alinéas 1 et 2, l’amende est
+de 10 000 francs au plus.
 
 18
 
@@ -997,10 +956,6 @@ Impôt sur les successions et les donations – L
 
 635.2.1
 
-le délai légal une opération soumise à l’impôt (art. 35 al. 4) est passible
-d’une amende de 1000 francs au plus.
-3 Dans les cas graves ou de récidive visés aux alinéas 1 et 2, l’amende est
-de 10 000 francs au plus.
 Art. 62
 
 c) Soustraction
@@ -1027,11 +982,16 @@ bb) Tentative
 1 Le débiteur ou la débitrice qui tente de commettre une soustraction est
 
 puni-e d’une amende.
+
 2 L’amende est fixée au montant allant jusqu’aux deux tiers de la peine qui
 
 serait infligée si la soustraction avait été consommée.
 Art. 64
+
 cc) Instigation et complicité
+
+1
+
 La personne qui, intentionnellement, incite autrui à commettre une
 soustraction ou lui prête assistance est passible, si la soustraction a été
 commise et indépendamment de la peine encourue par le débiteur ou la
@@ -1039,14 +999,6 @@ débitrice, d’une amende de 10 000 francs au plus. Dans les cas graves ou de
 récidive, l’amende est de 20 000 francs au plus.
 2 En outre, le paiement solidaire de l’impôt et des centimes additionnels
 soustraits pourra être exigé de la personne instigatrice ou complice.
-1
-
-19
-
-Impôt sur les successions et les donations – L
-
-635.2.1
-
 Art. 65
 
 d) Dissimulation ou distraction de biens successoraux dans une
@@ -1054,6 +1006,13 @@ procédure d’inventaire
 1 Est punie de l’amende :
 a) la personne qui, en sa qualité d’héritier, de représentant des héritiers,
 d’exécuteur testamentaire ou de tiers, dissimule ou distrait des biens
+
+19
+
+Impôt sur les successions et les donations – L
+
+635.2.1
+
 successoraux dont elle est tenue d’annoncer l’existence dans la
 procédure d’inventaire, dans le dessein de les soustraire à l’inventaire ;
 b) la personne qui incite à un tel acte ou y prête son assistance ou le
@@ -1071,7 +1030,6 @@ e) Personnes morales
 
 celle-ci est punie d’une amende.
 2 Lorsqu’une personne morale a incité, prêté assistance ou participé, dans
-
 l’exercice de son activité, à la soustraction commise par un tiers, l’article
 64 lui est applicable par analogie.
 3 La poursuite pénale des organes ou des représentants de la personne
@@ -1084,13 +1042,9 @@ f) Procédure
 
 d’une contravention à la présente loi et l’invite à présenter ses observations.
 2 Elle fixe le montant de l’amende en tenant compte du degré de culpabilité,
-
 des circonstances de l’acte et des conditions personnelles.
-Elle notifie sa décision au contrevenant ou à la contrevenante, avec
+3 Elle notifie sa décision au contrevenant ou à la contrevenante, avec
 indication de la voie de droit utilisable.
-
-3
-
 Art. 68
 
 Délit
@@ -1099,15 +1053,7 @@ a) Usage de faux
 centimes additionnels, fait usage de titres faux, falsifiés ou inexacts quant à
 leur contenu est punie d’une peine privative de liberté de trois ans au plus
 ou d’une peine pécuniaire.
-
-20
-
-Impôt sur les successions et les donations – L
-
-635.2.1
-
 2 La répression de la soustraction de l’impôt et des centimes additionnels
-
 est réservée.
 Art. 69
 
@@ -1116,6 +1062,13 @@ b) Autorité – Règles applicables
 1 L’infraction visée à l’article 68 al. 1 est de la compétence du juge pénal
 
 ordinaire.
+
+20
+
+Impôt sur les successions et les donations – L
+
+635.2.1
+
 2 Les dispositions générales du code pénal suisse et la loi sur la justice sont
 
 applicables, sous réserve des règles spéciales figurant aux articles 75 et 76.
@@ -1130,9 +1083,7 @@ de la succession ou de l’exécution de la libéralité.
 2 Il se périme par dix ans à compter de ce jour, sous réserve d’un délai plus
 long du droit de sanctionner.
 Art. 71
-
 b) Rappel
-
 Le droit de procéder au rappel de l’impôt et des centimes additionnels se
 périme par dix ans à compter du jour où la taxation est devenue définitive,
 sous réserve d’un délai plus long du droit de sanctionner.
@@ -1144,7 +1095,6 @@ c) Créances
 
 cinq ans à compter du jour où elles sont devenues exigibles.
 2 La péremption est acquise par dix ans à compter de ce jour.
-
 Art. 73
 
 d) Restitution de l’indu
@@ -1157,13 +1107,6 @@ e) Suspension et interruption de la prescription
 
 L’article 151 al. 2 et 3 LICD est applicable par analogie à la suspension et à
 l’interruption de la prescription.
-
-21
-
-Impôt sur les successions et les donations – L
-
-635.2.1
-
 Art. 75
 
 Infractions
@@ -1172,7 +1115,14 @@ a) Droit de sanctionner
 périme par cinq ans à compter de la commission de l’infraction.
 2 Il se périme par quinze ans pour les infractions prévues aux articles 62 à
 69.
+
+21
+
+Impôt sur les successions et les donations – L
+
 Art. 76
+
+635.2.1
 
 b) Amendes
 
@@ -1186,7 +1136,7 @@ CHAPITRE 10
 Dispositions finales
 Art. 77
 Droit transitoire
-Le prélèvement de l’impôt et des centimes additionnels pour les
+1 Le prélèvement de l’impôt et des centimes additionnels pour les
 successions ouvertes avant l’entrée en vigueur de la présente loi ainsi que
 pour les libéralités dont l’exécution a eu lieu avant l’entrée en vigueur de la
 présente loi demeure régi par la loi et le tarif sur les droits
@@ -1198,8 +1148,6 @@ son entrée en vigueur.
 3 Les infractions fiscales commises avant l’entrée en vigueur de la présente
 loi sont jugées d’après la législation antérieure, à moins que l’application
 des nouvelles dispositions ne conduise à une sanction moins sévère.
-1
-
 Art. 78
 
 Modifications
@@ -1207,18 +1155,12 @@ a) Loi sur les impôts communaux
 La loi du 10 mai 1963 sur les impôts communaux (RSF 632.1) est modifiée
 comme il suit :
 …
-
-22
-
-Impôt sur les successions et les donations – L
-
-635.2.1
-
 Art. 79
 
 b) Loi sur les droits de mutation et les droits sur les gages
 immobiliers
-La loi du 1er mai 1996 sur les droits de mutation et les droits sur les gages
+er
+La loi du 1 mai 1996 sur les droits de mutation et les droits sur les gages
 immobiliers (RSF 635.1.1) est modifiée comme il suit :
 …
 Art. 80
@@ -1227,6 +1169,12 @@ c) Loi sur l’impôt destiné à compenser la diminution de l’aire
 agricole
 La loi du 28 septembre 1993 sur l’impôt destiné à compenser la diminution
 de l’aire agricole (RSF 635.6.1) est modifiée comme il suit :
+22
+
+Impôt sur les successions et les donations – L
+
+635.2.1
+
 …
 Art. 81
 Abrogations
@@ -1235,12 +1183,15 @@ a) la loi du 4 mai 1934 sur les droits d’enregistrement (RSF 635.2.1) ;
 b) le tarif du 4 mai 1934 des droits d’enregistrement (RSF 635.2.10) ;
 c) la directive du 24 juin 2003 portant sur l’application de l’article 16 let.
 b du tarif des droits d’enregistrement (RSF 635.2.106).
-
 Art. 82
 Entrée en vigueur et referendum
 1 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi. 1)
 2 La présente loi est soumise au referendum législatif. Elle n’est pas
 soumise au referendum financier.
 1) Date d’entrée en vigueur : 1er janvier 2008 (ACE 6.11.2007).
+
+Approbation
+La modification du 8.9.2011 a été approuvée par le Département fédéral de
+justice et police le 21.12.2011.
 
 23
