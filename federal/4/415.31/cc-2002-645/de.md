@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/645"
 title: "Verordnung des VBS vom 7. November 2002 über Jugend+Sport (J+S-V)"
 short: "J+S-V"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/645/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-645-20050101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/645/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-645-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des VBS
 415.31
 
 (J+S-V)
-vom 7. November 2002 (Stand am 30. November 2004)
+vom 7. November 2002 (Stand am 1. Januar 2012)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport,
 gestützt auf die Artikel 11 Absatz 2, 15, 20 Absatz 3, 20a Absatz 3, 20b Absatz 3,
@@ -43,12 +43,11 @@ Art. 2
 
 Leitbild für J+S
 
-1 Das
+1 Das Bundesamt für Sport (BASPO) erstellt ein Leitbild für J+S und überprüft
 
-Bundesamt für Sport (BASPO) erstellt in Zusammenarbeit mit der Eidg.
-Sportkommission (ESK) ein Leitbild für J+S und überprüft dieses periodisch.
-
+dieses periodisch.2
 2 Im Leitbild werden das Sportverständnis in J+S sowie die Ziele der Ausbildung der
+
 Jugendlichen und der Aus- und Weiterbildung der J+S-Leiter und -Leiterinnen, der
 J+S-Coachs, der J+S-Ausbilder und -Ausbilderinnen und der J+S-Experten und
 -Expertinnen festgehalten.
@@ -63,6 +62,9 @@ Die J+S-Sportarten sind in Anhang 1 aufgeführt.
 AS 2002 4040
 1
 SR 415.01
+2
+Fassung gemäss Ziff. I der V des VBS vom 21. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5627).
 
 1
 
@@ -142,7 +144,7 @@ Teilnehmerzahl
 
 1 An einem J+S-Kurs müssen mindestens drei Jugendliche im J+S-Alter teilneh-
 
-men.2
+men.3
 2 In J+S-Kursen der NG 7 auf der Förderungsstufe 3
 
 beträgt die Mindestteilnehmer-
@@ -171,10 +173,9 @@ Art. 13
 
 Kursinhalte
 
-1 Die
+1 Die Jugendausbildung erfolgt über mehrere Ausbildungsstufen, nach jugendge-
 
-Jugendausbildung erfolgt über mehrere Ausbildungsstufen, nach jugendgerechten Grundsätzen und nach sportartspezifischer Ausrichtung.
-
+rechten Grundsätzen und nach sportartspezifischer Ausrichtung.
 2 Das BASPO erstellt Ausbildungsprogramme für die einzelnen Sportarten.
 
 3. Abschnitt: J+S-Lager
@@ -191,7 +192,7 @@ terin geführt werden.
 3 Für einzelne Sportarten gelten die in Anhang 2 aufgeführten spezifischen Bestim-
 
 mungen für den Einsatz von J+S-Leitern und -Leiterinnen.
-2
+3
 
 Fassung gemäss Ziff. I der V des VBS vom 18. Nov. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4667).
@@ -381,7 +382,7 @@ Aus- und Weiterbildung
 
 1 Die Aus- und Weiterbildung von J+S-Coachs erfolgt in Kursen und Modulen, die
 
-auf deren spezifische Aufgabe ausgerichtet sind.3
+auf deren spezifische Aufgabe ausgerichtet sind.4
 2 Zur J+S-Coach-Ausbildung werden Personen zugelassen, die:
 
 a.
@@ -406,7 +407,7 @@ Aufgaben
 1 J+S-Coachs beraten, unterstützen und beaufsichtigen die J+S-Leiter und -Leiter-
 
 innen ihres Organisators bei der Durchführung der J+S-Kurse und J+S-Lager.
-3
+4
 
 6
 
@@ -577,7 +578,7 @@ Art. 41
 Unterkunft
 
 Für J+S-Aktivitäten können Gebäude der Armee nach der Gebührenverordnung
-VBS vom 21. Dezember 19904 zur Verfügung gestellt werden.
+VBS vom 21. Dezember 19905 zur Verfügung gestellt werden.
 
 6. Kapitel: Administration
 Art. 42
@@ -585,7 +586,7 @@ Art. 42
 Datenverwaltung
 
 Die Verwaltung der Daten über die Jugendausbildung und die Kaderbildung erfolgt
-nach der Verordnung vom 30. Oktober 20025 über die nationale Datenbank für Sport
+nach der Verordnung vom 30. Oktober 20026 über die nationale Datenbank für Sport
 (VNDS).
 Art. 43
 
@@ -601,18 +602,20 @@ Anträge dem BASPO weiter.
 
 3 Das BASPO überprüft die Daten.
 
-4
 5
+6
 
-SR 510.46
+[AS 1991 91, 1997 2779 Ziff. II 27, 1998 2653, 2002 127. AS 2006 4647 Art. 8]. Siehe
+heute: die V vom 8. Nov. 2006 (SR 172.045.103).
 SR 415.051.1
 
 9
 
 415.31
-Art. 44
 
 Turnen und Sport
+
+Art. 44
 
 Kaderbildung
 
@@ -634,7 +637,7 @@ Zahlungsanweisung
 1 Die Anweisung der Bundesbeiträge erfolgt nach Eingang der Abrechnung. Diese
 
 muss spätestens einen Monat nach Abschluss des Angebotes bei der bewilligenden
-Instanz eingereicht werden.6
+Instanz eingereicht werden.7
 2 Bei Jahreskursen der Jugendausbildung können nach sechs Monaten bis zu 40 Pro-
 
 zent des provisorisch berechneten Beitrages ausbezahlt werden.
@@ -664,80 +667,39 @@ eine Liste der abgegebenen Gutscheine für Personentransporte.
 
 2 Die Unterlagen sind drei Jahre aufzubewahren.
 
-7. Kapitel: Beratende Kommissionen
-Art. 49
+7. Kapitel:
 
-Konferenz der Vorsteher und Vorsteherinnen der kantonalen
-Amtsstellen für J+S
+…
 
-1 Die Konferenz der Vorsteher und Vorsteherinnen der kantonalen Amtsstellen für
+Art. 49–548
 
-J+S berät das BASPO in Fragen der Weiterentwicklung, Planung und Durchführung
-von Angeboten der Jugendausbildung und der Kaderbildung.
-6
+7
+8
 
 10
 
 Fassung gemäss Ziff. I der V des VBS vom 18. Nov. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4667).
+Aufgehoben durch Ziff. I der V des VBS vom 21. Nov. 2011, mit Wirkung seit 1. Jan.
+2012 (AS 2011 5627).
 
 415.31
 
 Jugend+Sport
-
-2 Zur Vorbereitung von Entscheidungsgrundlagen sowie zur Vorbereitung der Kon-
-
-ferenz der Vorsteher kann eine J+S-Regionalpräsidentenkonferenz einberufen werden.
-Art. 50
-
-Konferenz der Verbandsvertretungen
-
-Die Konferenzen der Verbandsvertretungen beraten das BASPO in Fragen der Weiterentwicklung sowie der Planung und Durchführung der Kaderbildung.
-Art. 51
-
-Konferenz der Fachleitungen
-
-Die Konferenz der Fachleitungen berät das BASPO in sporttheoretischen und sportpraktischen Fragen sowie bei Fragen der Kaderbildung.
-Art. 52
-
-Fachkommission für die J+S-Sportarten oder Sportartengruppen
-
-Die Fachkommission für die einzelnen J+S-Sportarten oder für Sportartengruppen
-berät die J+S-Fachleitung in Fragen der Entwicklung und Führung der betreffenden
-Sportarten.
-Art. 53
-
-J+S-Arbeitsgruppen
-
-1 Die J+S-Arbeitsgruppen beraten das BASPO in inhaltlichen und verfahrensmässi-
-
-gen Fragen in spezifischen Sachgebieten.
-2 Sie werden vom BASPO nach Bedarf gebildet.
-
-Art. 54
-
-Arbeitsweise
-
-1 Das BASPO lädt die betroffenen beratenden Kommissionen bei allen wichtigen
-
-Fragen zur Stellungnahme ein.
-2 Die beratenden Kommissionen werden vom BASPO einberufen. Das BASPO oder
-
-dessen Vertretung führt den Vorsitz.
 
 8. Kapitel: Schlussbestimmungen
 Art. 55
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 10. November 19807 über Jugend und Sport wird aufgehoben.
+Die Verordnung vom 10. November 19809 über Jugend und Sport wird aufgehoben.
 Art. 56
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
-7
+9
 
 [AS 1980 1749, 1984 1021, 1988 52, 1990 1079, 1993 12 3185, 1994 101 1462,
 1995 1402 4842, 1996 3115, 1997 1381, 2000 2974]
@@ -748,7 +710,7 @@ Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
 Turnen und Sport
 
-Anhang 18
+Anhang 110
 (Art. 3)
 
 J+S-Sportarten
@@ -762,7 +724,7 @@ Sportklettern, Sportschiessen, Squash, Strasse (Radsport), Streethockey, Synchro
 Trampolin, Trial (Radsport), Triathlon, Turnen, Unihockey, Volleyball, Voltigieren,
 Wasserball, Wasserspringen, Wildwasser (Kanusport), Windsurfen.
 
-8
+10
 
 12
 
@@ -773,7 +735,7 @@ Fassung gemäss Ziff. II der V des VBS vom 18. Nov. 2004, in Kraft seit 1. Jan. 
 
 Jugend+Sport
 
-Anhang 29
+Anhang 211
 (Art. 9 Abs. 2, 11 Abs. 1, 14 Abs. 3)
 
 Spezifische Bestimmungen für den Einsatz von J+S-Leitern
@@ -781,12 +743,13 @@ und -Leiterinnen im Zusammenhang mit der Gruppengrösse
 Bestimmungen für die Gruppengrössen und den Einsatz
 von J+S-Leiterpersonen:
 In den Sportarten Baseball/Softball, Basketball, Eishockey, Faustball, Fussball,
-Handball, Inline-hockey, Korbball, Landhockey, Rollhockey, Rugby, Streethockey,
+Handball, Inline Hockey, Korbball, Landhockey, Rollhockey, Rugby, Streethockey,
 Synchronized Skating, Tchoukball, Unihockey, Volleyball und Wasserball darf die
 Gruppengrösse von 24 Teilnehmenden nicht überschritten werden. Ab 25 Teilnehmenden muss jeweils für maximal 12 weitere Teilnehmende eine zusätzliche in der
 Sportart anerkannte J+S-Leiterperson eingesetzt werden.
-In den Sportarten Badminton, Bahn (Radsport), BMX (Radsport), Curling, Eiskunstlauf, Eisschnelllauf, Fechten, Freitauchen, Geräteturnen, Gymnastik und Tanz, Judo,
-Jiu-Jitsu, Karate, Kunstradfahren, Kunstturnen, Leichtathletik, Mountainbike, Nationalturnen, Orientierungslauf, Quer (Radsport), Radball, Rettungsschwimmen,
+In den Sportarten Badminton, Bahn (Radsport), BMX (Radsport), Curling, Eiskunstlauf, Eisschnelllauf, Fechten, Freitauchen, Geräteturnen, Gymnastik und Tanz,
+Judo, Jiu-Jitsu, Karate, Kunstradfahren, Kunstturnen, Leichtathletik, Mountainbike,
+Nationalturnen, Orientierungslauf, Quer (Radsport), Radball, Rettungsschwimmen,
 Rhönrad, Rhythmische Gymnastik, Ringen, Rock’n’Roll, Rollkunstlauf, Schwimmen, Schwingen, Speedskating, Squash, Strasse (Radsport), Synchronschwimmen,
 Tanzsport, Tennis, Tischtennis, Trampolin, Trial (Radsport), Triathlon, Turnen, Voltigieren und Wasserspringen darf die Gruppengrösse von 16 Teilnehmenden nicht
 überschritten werden. Ab 17 Teilnehmenden muss jeweils für maximal 12 weitere
@@ -804,7 +767,7 @@ volljährige Personen ohne J+S-Anerkennung eingesetzt werden. Die Pauschalentsch
 In den Sportarten Bergsteigen, Skitouren und Sportklettern sowie in Lagersport/
 Trekking muss die verantwortliche Person als Kursleiter oder Kursleiterin qualifiziert sein.
 
-9
+11
 
 Fassung gemäss Ziff. II der V des VBS vom 18. Nov. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4667).
