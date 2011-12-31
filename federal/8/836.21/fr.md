@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/52"
 title: "Ordonnance du 31 octobre 2007 sur les allocations familiales (OAFam)"
 short: "OAFam"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/52/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-52-20110101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/52/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-52-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les allocations familiales
 836.21
 
 (OAFam)
-du 31 octobre 2007 (Etat le 1er janvier 2011)
+du 31 octobre 2007 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 4, al. 3, 13, al. 4, 21b, al. 1, 21e et 27, al. 1, de la loi du 24 mars 2006
@@ -50,7 +50,7 @@ pour le même enfant.
 
 a.
 
-si un droit aux allocations familiales existe selon la LAFam, et
+si un droit aux allocations familiales existe selon la LAFam; et
 
 b.
 
@@ -62,12 +62,12 @@ RO 2008 145
 1
 RS 836.2
 2
-Nouvelle teneur selon le ch. I de l'O du 8 sept. 2010, en vigueur depuis le 15 oct. 2010
+Nouvelle teneur selon le ch. I de l’O du 8 sept. 2010, en vigueur depuis le 15 oct. 2010
 (RO 2010 4495).
 3
 RS 831.10
 4
-Abrogé par le ch. I de l'O du 24 sept. 2010, avec effet au 1er janv. 2011 (RO 2010 4591).
+Abrogé par le ch. I de l’O du 24 sept. 2010, avec effet au 1er janv. 2011 (RO 2010 4591).
 5
 RS 830.1
 
@@ -105,7 +105,7 @@ b.
 
 si l’autorisation d’accueillir un enfant prévue à l’art. 11a de l’ordonnance du
 19 octobre 1977 réglant la placement d’enfant à des fins d’entretien et en
-vue d’adoption7 a été définitivement délivrée, et
+vue d’adoption7 a été définitivement délivrée; et
 
 c.
 
@@ -161,59 +161,29 @@ a.
 
 si l’enfant vit dans son foyer et si le montant versé par des tiers en faveur de
 l’entretien de l’enfant ne dépasse pas la rente d’orphelin complète maximale
-de l’AVS, ou
+de l’AVS; ou
 
 b.
 
 s’il contribue à l’entretien de l’enfant qui ne vit pas dans son foyer à raison
 d’un montant au moins égal à celui de la rente d’orphelin complète maximale de l’AVS.
 
-Art. 7
+Art. 710
 
-Enfants domiciliés à l’étranger; conditions d’octroi
+Enfants à l’étranger
 (art. 4, al. 3, LAFam)
 
 1 Pour les enfants ayant leur domicile à l’étranger, les allocations familiales ne sont
 
-versées que si une convention internationale le prévoit et à condition:
-a.
+versées que si une convention internationale le prévoit.
+1bis Pour les enfants quittant la Suisse afin de suivre une formation, il est présumé
 
-qu’aucun droit aux allocations familiales n’existe à l’étranger;
+pendant cinq ans au plus qu’ils conservent leur domicile en Suisse. Ce délai commence au plus tôt dès que l’enfant atteint l’âge de 16 ans.
+2 Les salariés assurés obligatoirement à l’AVS conformément à l’art. 1a, al. 1, let. c,
 
-b.
-
-que le droit aux allocations en Suisse se fonde sur l’exercice d’une activité
-lucrative;
-
-c.
-
-que l’allocation familiale soit due pour un enfant avec lequel l’ayant droit a
-un lien de filiation en vertu du code civil10 (art. 4, al. 1, let. a, LAFam), et
-
-d.
-
-que l’enfant n’ait pas atteint l’âge de 16 ans.
-
-2 Pour les salariés assurés obligatoirement à l’AVS conformément à l’art. 1a, al. 1,
-
-let. c ou al. 3, let. a, LAVS11 ou en vertu d’une convention internationale, le droit
-aux allocations familiales pour les enfants domiciliés à l’étranger existe même si
-aucune convention internationale ne le prévoit, pour autant que les conditions prévues à l’al. 1, let. a et c, soient remplies.
-
-9
-10
-11
-
-RS 831.101
-RS 210
-RS 831.10
-
-3
-
-836.21
-
-Allocations familiales
-
+ou al. 3, let. a, LAVS11 ou en vertu d’une convention internationale ont droit aux
+allocations familiales pour les enfants domiciliés à l’étranger même si aucune
+convention internationale ne le prévoit.
 Art. 8
 
 Enfants domiciliés à l’étranger; adaptation des montants
@@ -225,9 +195,24 @@ au pouvoir d’achat
 bles:
 a.
 
+9
+10
+11
+
 lorsque le pouvoir d’achat du pays de domicile de l’enfant s’élève à plus des
 deux tiers du pouvoir d’achat en Suisse, 100 % du montant minimum légal
 est versé;
+
+RS 831.101
+Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4951).
+RS 831.10
+
+3
+
+836.21
+
+Allocations familiales
 
 b.
 
@@ -272,12 +257,22 @@ coordination
 al. 1 et 3, du code des obligations (CO)12, les allocations familiales sont versées, dès
 le début de l’empêchement de travailler, pendant le mois en cours et les trois mois
 suivants, même si le droit légal au salaire a pris fin.
+1bis Si le salarié prend un congé non payé, les allocations familiales sont versées dès
+le début du congé, pendant le mois en cours et les trois mois suivants.13
+1ter Après une interruption conformément à l’al. 1 ou 1bis, le droit aux allocations
+familiales existe dès le premier jour du mois de la reprise du travail.14
 
 12
+13
+14
 
 4
 
 RS 220
+Introduit par le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4951).
+Introduit par le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4951).
 
 836.21
 
@@ -365,7 +360,7 @@ soumises à la haute surveillance de la Confédération ou qui ont des relations
 avec la Confédération.
 2 La caisse de compensation pour allocations familiales de la CFC est un fonds
 
-spécial au sens de l’art. 52 de la loi du 7 octobre 2005 sur les finances13.
+spécial au sens de l’art. 52 de la loi du 7 octobre 2005 sur les finances15.
 3 La Confédération met à la disposition de la caisse de compensation pour alloca-
 
 tions familiales de la CFC le personnel, les locaux et les moyens d’exploitation
@@ -389,8 +384,8 @@ Personnes sans activité lucrative
 Ne sont pas considérées comme personnes sans activité lucrative au sens de la
 LAFam:
 
-13
-14
+15
+16
 
 6
 
@@ -406,7 +401,7 @@ au sens de l’AVS ou touche une rente de vieillesse de l’AVS;
 c.
 
 les personnes dont les cotisations à l’AVS sont considérées comme payées
-au sens de l’art. 3, al. 3, LAVS14;
+au sens de l’art. 3, al. 3, LAVS16;
 
 RS 611.0
 RS 831.10
@@ -415,33 +410,33 @@ RS 831.10
 
 Ordonnance
 
-d.15 les requérants d’asile, les personnes admises à titre provisoire, les personnes
+d.17 les requérants d’asile, les personnes admises à titre provisoire, les personnes
 à protéger qui ne sont pas titulaires d’une autorisation de séjour et les personnes frappées d’une décision de renvoi qui, en vertu de l’art. 82 de la loi
-du 26 juin 1998 sur l’asile16, ont droit à l’aide d’urgence tant que leurs cotisations n’ont pas été fixées conformément à l’art. 14, al. 2bis LAVS.
+du 26 juin 1998 sur l’asile18, ont droit à l’aide d’urgence tant que leurs cotisations n’ont pas été fixées conformément à l’art. 14, al. 2bis LAVS.
 Art. 17
 
 Calcul du revenu des personnes sans activité lucrative
 (art. 19, al. 2, LAFam)
 
 Pour le calcul du revenu des personnes sans activité lucrative, le revenu imposable
-selon la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct17 est déterminant.
+selon la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct19 est déterminant.
 Art. 18
 
 Réserve en faveur du droit cantonal
 
 Les cantons peuvent édicter des dispositions plus avantageuses pour les bénéficiaires.
 
-Section 4a18 Registre des allocations familiales
+Section 4a20 Registre des allocations familiales
 Art. 18a
 
 Contenu du registre des allocations familiales
 
 1 Le registre des allocations familiales contient les données suivantes:
 
-15
-16
 17
 18
+19
+20
 
 a.
 
@@ -477,11 +472,11 @@ h.
 
 la base légale des allocations familiales;
 
-Introduite par le ch. I de l'O du 28 oct. 2009, en vigueur depuis le 8 nov. 2009
+Introduite par le ch. I de l’O du 28 oct. 2009, en vigueur depuis le 8 nov. 2009
 (RO 2009 5367).
 RS 142.31
 RS 642.11
-Introduite par le ch. I de l'O du 8 sept. 2010, en vigueur depuis le 15 oct. 2010
+Introduite par le ch. I de l’O du 8 sept. 2010, en vigueur depuis le 15 oct. 2010
 (RO 2010 4495).
 
 7
@@ -527,7 +522,7 @@ LAFam et 72, al. 1, première phrase, LAVS;
 e.
 
 le Secrétariat d’état à l’économie, dans la mesure où il exécute les tâches
-prévues à l’art. 83, al. 1, de la loi sur l’assurance-chômage du 25 juin 198219.
+prévues à l’art. 83, al. 1, de la loi sur l’assurance-chômage du 25 juin 198221.
 
 Art. 18c
 
@@ -555,7 +550,7 @@ nécessaires à l’accomplissement de l’obligation de communiquer prévue à 
 manière continue. Lorsqu’ils prennent connaissance d’une modification influençant
 le droit aux allocations, ils la communiquent dans le délai de 10 jours ouvrés.
 
-19
+21
 
 8
 
@@ -613,26 +608,26 @@ tions suivantes:
 a.
 
 l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des
-données20;
+données22;
 
 b.
 
 les art. 8 à 10 de l’ordonnance du 26 septembre 2003 sur l’informatique dans
-l’administration fédérale21;
+l’administration fédérale23;
 
 c.
 
 les directives du conseil de l’informatique de la Confédération du
 27 septembre 2004 concernant la sécurité informatique dans l’administration
-fédérale22.
+fédérale24.
 
 2 La Centrale de compensation, les services cités à l’art. 21c LAFam et les
 employeurs prennent les mesures organisationnelles et techniques nécessaires pour
 sécuriser les données.
 
-20
-21
 22
+23
+24
 
 RS 235.11
 RS 172.010.58
@@ -737,7 +732,7 @@ réduite dans un délai de trois ans.
 Confédération les coûts engendrés par sa création, rémunérés d’un intérêt conforme
 à celui du marché, dans un délai de trois ans à partir de l’entrée en vigueur de la
 présente ordonnance. Elle répercute ces coûts sur les employeurs.
-Art. 23a23
+Art. 23a25
 
 Dispositions transitoires de la modification du 8 septembre 2010
 
@@ -756,9 +751,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2009.
 
-23
+25
 
-Introduit par le ch. I de l'O du 8 sept. 2010, en vigueur depuis le 15 oct. 2010
+Introduit par le ch. I de l’O du 8 sept. 2010, en vigueur depuis le 15 oct. 2010
 (RO 2010 4495).
 
 11
@@ -772,10 +767,10 @@ Annexe
 
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-… 24
+…26
 
-24
+26
 
 12
 
-Les modifications peuvent être consultées au RO 2008 145.
+Les mod. peuvent être consultées au RO 2008 145.
