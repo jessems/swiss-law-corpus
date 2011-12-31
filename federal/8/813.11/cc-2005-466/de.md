@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/466"
 title: "Verordnung vom 18. Mai 2005 über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung, ChemV)"
 short: "ChemV"
 lang: "de"
-version: "2010-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/466/20101201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-466-20101201-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/466/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-466-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Zubereitungen
 813.11
 
 (Chemikalienverordnung, ChemV)
-vom 18. Mai 2005 (Stand am 1. Dezember 2010)
+vom 18. Mai 2005 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Chemikaliengesetz vom 15. Dezember 20001 (ChemG),
@@ -56,9 +56,6 @@ d.
 
 die Bearbeitung von Daten über Stoffe und Zubereitungen durch die Vollzugsbehörden.
 
-2 Für Biozidprodukte und für Pflanzenschutzmittel gilt diese Verordnung, soweit in
-
-der Biozidprodukteverordnung vom 18. Mai 20055 beziehungsweise in der Pflanzenschutzmittelverordnung vom 18. Mai 20056 darauf verwiesen wird.
 AS 2005 2721
 1
 SR 813.1
@@ -68,10 +65,6 @@ SR 814.01
 SR 814.20
 4
 SR 946.51
-5
-SR 813.12
-6
-SR 916.161
 
 1
 
@@ -79,6 +72,9 @@ SR 916.161
 
 Chemikalien
 
+2 Für Biozidprodukte und für Pflanzenschutzmittel gilt diese Verordnung, soweit in
+
+der Biozidprodukteverordnung vom 18. Mai 20055 beziehungsweise in der Pflanzenschutzmittelverordnung vom 18. Mai 20056 darauf verwiesen wird.
 3 Für radioaktive Stoffe und Zubereitungen gilt diese Verordnung, soweit es nicht
 
 um Wirkungen geht, die auf der radioaktiven Strahlung dieser Stoffe und Zubereitungen beruhen.
@@ -93,6 +89,20 @@ den Transport von Stoffen und Zubereitungen auf der Strasse, der Schiene,
 dem Wasser, in der Luft und in Rohrleitungsanlagen;
 
 b.8 die Durchfuhr von Stoffen und Zubereitungen unter Zollüberwachung, sofern dabei keine Be- oder Verarbeitung erfolgt;
+
+5
+6
+
+7
+8
+9
+10
+11
+
+12
+
+2
+
 c.
 
 Stoffe und Zubereitungen in Form folgender Fertigerzeugnisse, die für die
@@ -114,6 +124,26 @@ e.
 Stoffe, Zubereitungen und Gegenstände, die nach Artikel 7 Absatz 6 USG
 Abfälle sind.
 
+SR 813.12
+[AS 2005 3035 4097 5211, 2006 4851, 2007 821 Ziff. III 1469 Anhang 4 Ziff. 54 1843
+4541 6291, 2008 2155 4377 Anhang 5 Ziff. 11 5271, 2009 401 Anhang Ziff. 3 2845,
+2010 2101. AS 2010 2331 Art. 84]. Siehe heute: die V vom 12. Mai 2010 (SR 916.161).
+Ausdruck gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 1. April 2007
+(AS 2007 821). Diese Änd. ist im ganzen Text berücksichtigt.
+Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
+(AS 2009 401).
+SR 817.0
+SR 812.21
+[AS 1999 1780 2748 Anhang 5 Ziff. 6, 2001 3294 Ziff. II 14, 2002 4065, 2003 4927,
+2005 973 2695 Ziff. II 19 5555, 2007 4477 Ziff. IV 70, 2008 3655 4377 Anhang 5
+Ziff. 14, 2009 2599, 2011 2405. AS 2011 5409 Art. 77]. Siehe heute: die V vom
+26. Okt. 2011 (SR 916.307).
+SR 514.54
+
+Chemikalienverordnung
+
+813.11
+
 6 Für gefährliche Stoffe und Zubereitungen, die eingeführt, umettikettiert und wieder
 
 ausgeführt werden, gilt ausschliesslich Artikel 49.13
@@ -126,43 +156,17 @@ Begriffe
 Verordnung:
 a.
 
-7
-8
-9
-10
-11
-12
-13
-
-2
-
 Stoff: chemisches Element und seine Verbindungen, in natürlicher Form
 oder hergestellt durch ein Produktionsverfahren, einschliesslich der zur
 Wahrung der Produktstabilität notwendigen Zusatzstoffe und der bei der
-Ausdruck gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 1. April 2007
-(AS 2007 821). Diese Änd. ist im ganzen Text berücksichtigt.
-Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
-(AS 2009 401).
-SR 817.0
-SR 812.21
-SR 916.307
-SR 514.54
-Eingefügt durch Ziff. I der V vom 28. Febr. 2007 (AS 2007 821). Fassung gemäss Ziff. I
-der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010 (AS 2010 5223).
-
-Chemikalienverordnung
-
-813.11
-
 Herstellung unvermeidbaren Verunreinigungen, mit Ausnahme von Lösungsmitteln, die von dem Stoff ohne Beeinträchtigung seiner Stabilität und
 ohne Änderung seiner Zusammensetzung abgetrennt werden können;
+
 b.
 
 …14
 
-c.15
-
-Herstellerin:
+c.15 Herstellerin:
 1. Jede natürliche oder juristische Person mit Wohnsitz, Geschäftssitz oder
 Zweigniederlassung in der Schweiz, die Stoffe, Zubereitungen oder Gegenstände beruflich oder gewerblich herstellt, gewinnt oder einführt,
 2. Als Herstellerin gilt auch, wer Stoffe, Zubereitungen oder Gegenstände
@@ -174,47 +178,38 @@ in der Schweiz bezieht und sie in unveränderter Zusammensetzung gewerblich abgi
 3. Lässt eine Person einen Stoff, eine Zubereitung oder einen Gegenstand
 durch einen Dritten in der Schweiz herstellen, so gilt sie als alleinige
 Herstellerin, sofern sie in der Schweiz Wohnsitz, Geschäftssitz oder eine Zweigniederlassung hat.
-
 2 Darüber hinaus bedeuten in dieser Verordnung:
 
 a.16 Gegenstand: Erzeugnis, bestehend aus einem oder mehreren Stoffen oder
 Zubereitungen, das bei der Herstellung eine spezifische Form, Oberfläche
 oder Gestalt erhält, die in grösserem Masse als die chemische Zusammensetzung seine Endfunktion bestimmt
-b.
 
+13
 14
 15
 16
-17
 
-18
-
-alter Stoff: Stoff, der im Europäischen Verzeichnis der auf dem Markt vorhandenen chemischen Stoffe vom 15. Juni 199017 (EINECS)18 aufgeführt
-ist;
-
+Eingefügt durch Ziff. I der V vom 28. Febr. 2007 (AS 2007 821). Fassung gemäss Ziff. I
+der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010 (AS 2010 5223).
 Aufgehoben durch Ziff. I der V vom 14. Jan. 2009, mit Wirkung seit 1. Febr. 2009
 (AS 2009 401).
 Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 1. April 2007
 (AS 2007 821).
 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
 (AS 2009 401).
-ABl. C 146 A vom 15.6.1990, S. 1, berichtigt in ABl. C 54 vom 1.3.2002, S. 13). Der
-Text des EINECS kann bei der Anmeldestelle für Chemikalien, 3003 Bern kostenlos
-eingesehen oder unter der Internetadresse
-http://ecb.jrc.ec.europa.eu/esis/index.php?PGM=ein abgerufen werden.*
-* Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
-(AS 2009 401).
-European inventory of existing commercial chemical substances/Europäisches
-Verzeichnis der auf dem Markt vorhandenen chemischen Stoffe.*
-* Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
-(AS 2009 401).
 
 3
 
 813.11
-c.
 
 Chemikalien
+
+b.
+
+alter Stoff: Stoff, der im Europäischen Verzeichnis der auf dem Markt vorhandenen chemischen Stoffe vom 15. Juni 199017 (EINECS)18 aufgeführt
+ist;
+
+c.
 
 Polymer: Stoff, der aus Molekülen besteht, die durch Ketten einer oder mehrerer Arten von Monomereinheiten gekennzeichnet sind, und der enthält:
 1. eine einfache Gewichtsmehrheit von Molekülen mit mindestens drei
@@ -232,6 +227,18 @@ Moleküle einzugehen;
 cter.21 Monomereinheit: die gebundene Form eines Monomerstoffes in einem Polymer;
 d.22 Zwischenprodukt: Stoff, der ausschliesslich für die chemische Weiterverarbeitung hergestellt und verbraucht wird und hierbei in einen oder mehrere
 andere Stoffe umgewandelt wird;
+
+17
+
+18
+
+19
+20
+21
+22
+
+4
+
 e.
 
 Folgeprodukt: Stoff, der bei der Lagerung, Verwendung oder Entsorgung
@@ -242,21 +249,16 @@ f.
 
 Einstufung: die Zuordnung zu einer gefährlichen Eigenschaft nach den Artikeln 4–6 sowie die Bezeichnung der besonderen Gefahren mittels R-Sätzen
 nach Anhang 1 Ziffern 2.1 und 2.2;
-
-g.
-
-Alleinvertreterin: natürliche oder juristische Person, die von einer Herstellerin mit Wohnsitz oder Geschäftssitz im Ausland zur Anmeldung eines Stoffes in der Schweiz bevollmächtigt ist und mehrere von ihr benannte Importeurinnen vertritt;
-
-h.23 wissenschaftliche Forschung und Entwicklung: unter kontrollierten Bedingungen durchgeführte wissenschaftliche Versuche, Analysen oder Forschungsarbeiten mit chemischen Stoffen in Mengen unter 1 Tonne pro Jahr
-
-19
-20
-21
-22
-23
-
-4
-
+ABl. C 146 A vom 15.6.1990, S. 1, berichtigt in ABl. C 54 vom 1.3.2002, S. 13). Der
+Text des EINECS kann bei der Anmeldestelle für Chemikalien, 3003 Bern kostenlos
+eingesehen oder unter der Internetadresse
+http://ecb.jrc.ec.europa.eu/esis/index.php?PGM=ein abgerufen werden.*
+* Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
+(AS 2009 401).
+European inventory of existing commercial chemical substances/Europäisches
+Verzeichnis der auf dem Markt vorhandenen chemischen Stoffe.*
+* Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
+(AS 2009 401).
 Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
 (AS 2010 5223).
 Eingefügt durch Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
@@ -265,13 +267,16 @@ Eingefügt durch Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
 (AS 2010 5223).
 Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 1. April 2007
 (AS 2007 821).
-Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
-(AS 2009 401).
 
 Chemikalienverordnung
 
+g.
+
 813.11
 
+Alleinvertreterin: natürliche oder juristische Person, die von einer Herstellerin mit Wohnsitz oder Geschäftssitz im Ausland zur Anmeldung eines Stoffes in der Schweiz bevollmächtigt ist und mehrere von ihr benannte Importeurinnen vertritt;
+
+h.23 wissenschaftliche Forschung und Entwicklung: unter kontrollierten Bedingungen durchgeführte wissenschaftliche Versuche, Analysen oder Forschungsarbeiten mit chemischen Stoffen in Mengen unter 1 Tonne pro Jahr
 i.24 produkt- und verfahrensorientierte Forschung und Entwicklung: mit der
 Produktentwicklung oder der Weiterentwicklung eines Stoffes als solchem,
 in Zubereitungen oder Erzeugnissen zusammenhängende wissenschaftliche
@@ -291,21 +296,16 @@ des ChemG verwendet.
 nach der Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des
 Rates vom 16. Dezember 200826 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG)
 Nr. 1907/2006 (GHS-Verordnung).27
-Art. 328
 
-Gefährliche Eigenschaften
-
-Stoffe und Zubereitungen sind gefährlich, wenn sie eine der Eigenschaften aufweisen, die in den Artikeln 4–6 genannt und in Anhang VI der Richtlinie
-67/548/EWG29 näher bestimmt werden.
-
+23
 24
 25
 26
 
 27
-28
-29
 
+Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
+(AS 2009 401).
 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
 (AS 2009 401).
 Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
@@ -316,19 +316,20 @@ abgerufen werden: www.cheminfo.ch *
 1. Dez. 2010 (AS 2010 5223). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
 (AS 2009 401).
-Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
-(AS 2010 5223).
-Richtlinie 67/548/EWG des Rates vom 27. Juni 1967 zur Angleichung der Rechts- und
-Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe, ABl. L 196 vom 16.8.1967, S. 1, zuletzt geändert durch die Richtlinie
-2004/73/EG, ABl. L 152 vom 30.4.2004, S. 1. Dieser Text kann unter der folgenden
-Internetadresse abgerufen werden: www.cheminfo.ch
 
 5
 
 813.11
-Art. 4
 
 Chemikalien
+
+Art. 328
+
+Gefährliche Eigenschaften
+
+Stoffe und Zubereitungen sind gefährlich, wenn sie eine der Eigenschaften aufweisen, die in den Artikeln 4–6 genannt und in Anhang VI der Richtlinie
+67/548/EWG29 näher bestimmt werden.
+Art. 4
 
 Gefährliche physikalisch-chemische Eigenschaften
 
@@ -372,15 +373,29 @@ Gesundheitsgefährdende Eigenschaften
 
 Stoffe und Zubereitungen weisen gesundheitsgefährdende Eigenschaften auf, wenn
 sie eine der folgenden Eigenschaften aufweisen:
+a.
+
+28
+29
 
 30
 
 6
 
-a.
-
 sehr giftig: wenn sie in sehr geringer Menge durch Einatmen, Verschlucken
 oder Hautresorption zum Tode führen oder akute oder chronische Gesundheitsschäden verursachen können;
+Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
+(AS 2010 5223).
+Richtlinie 67/548/EWG des Rates vom 27. Juni 1967 zur Angleichung der Rechts- und
+Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe, ABl. L 196 vom 16.8.1967, S. 1, zuletzt geändert durch die Richtlinie
+2004/73/EG, ABl. L 152 vom 30.4.2004, S. 1. Der Text kann unter der folgenden
+Internetadresse abgerufen werden: www.cheminfo.ch
+Ausdruck gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 1. April 2007
+(AS 2007 821). Diese Änd. ist im ganzen Text berücksichtigt.
+
+Chemikalienverordnung
+
+813.11
 
 b.
 
@@ -396,13 +411,6 @@ d.
 
 ätzend: wenn sie durch Kontakt mit lebendem Gewebe dessen Zerstörung
 bewirken können;
-
-Ausdruck gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 1. April 2007
-(AS 2007 821). Diese Änd. ist im ganzen Text berücksichtigt.
-
-Chemikalienverordnung
-
-813.11
 
 e.
 
@@ -435,6 +443,13 @@ Umweltgefährliche Eigenschaften
 Stoffe und Zubereitungen weisen umweltgefährliche Eigenschaften auf, wenn sie im
 Fall des Eintritts in die Umwelt eine sofortige oder spätere Gefahr für eine oder
 mehrere Umweltkomponenten zur Folge haben oder haben können.
+
+7
+
+813.11
+
+Chemikalien
+
 Art. 6a31
 
 Persistenz, Bioakkumulation und Toxizität
@@ -443,29 +458,6 @@ Persistenz, Bioakkumulation und Toxizität
 2. Als sehr persistent und sehr bioakkumulierbar (vPvB) gelten Stoffe, die die
 Kriterien nach Kapitel 2 des Anhangs XIII der Verordnung (EG) Nr. 1907/2006
 erfüllen.
-
-31
-32
-33
-
-Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
-(AS 2009 401).
-Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
-(AS 2010 5223).
-Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom
-18. Dez. 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer
-Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur
-Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG)
-Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG
-und 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert
-durch Verordnung (EU) Nr. 453/2010, ABl. L 133 vom 31.5.2010, S. 1. Dieser Text kann
-unter der folgenden Internetadresse abgerufen werden: www.cheminfo.ch.
-
-7
-
-813.11
-
-Chemikalien
 
 2. Titel: Voraussetzungen für das Inverkehrbringen
 1. Kapitel: Selbstkontrolle
@@ -499,6 +491,40 @@ e.
 ein Sicherheitsdatenblatt erstellen.35
 
 1bis und 1ter …36
+
+31
+32
+33
+
+34
+35
+36
+
+8
+
+Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
+(AS 2009 401).
+Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
+(AS 2010 5223).
+Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom
+18. Dez. 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer
+Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur
+Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG)
+Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG
+und 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert
+durch Verordnung (EU) Nr. 453/2010, ABl. L 133 vom 31.5.2010, S. 1. Dieser Text kann
+unter der folgenden Internetadresse abgerufen werden: www.cheminfo.ch
+Eingefügt durch Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
+(AS 2010 5223).
+Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
+(AS 2009 401).
+Eingefügt durch Ziff. I der V vom 14. Jan. 2009 (AS 2009 401). Aufgehoben durch Ziff. I
+der V vom 10. Nov. 2010, mit Wirkung seit 1. Dez. 2010 (AS 2010 5223).
+
+Chemikalienverordnung
+
+813.11
+
 2 Enthalten
 
 Gegenstände gefährliche Stoffe (gefährliche Inhaltsstoffe), als PBT
@@ -520,30 +546,6 @@ Besondere Bestimmungen
 1 Zusätzlich zur Verpflichtung zur Einstufung von Stoffen und Zubereitungen nach
 
 den Artikeln 8 und 10–15 kann die Herstellerin diese nach Artikel 56c einstufen.
-
-34
-35
-36
-37
-38
-
-8
-
-Eingefügt durch Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
-(AS 2010 5223).
-Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
-(AS 2009 401).
-Eingefügt durch Ziff. I der V vom 14. Jan. 2009 (AS 2009 401). Aufgehoben durch Ziff. I
-der V vom 10. Nov. 2010, mit Wirkung seit 1. Dez. 2010 (AS 2010 5223).
-Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
-(AS 2009 401).
-Eingefügt durch Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
-(AS 2010 5223).
-
-Chemikalienverordnung
-
-813.11
-
 2 …39
 3 Sie hat Stoffe und Zubereitungen, die nach Artikel 56c eingestuft sind, nach Artikel 56d zu kennzeichnen und zu verpacken; für die Folgepflichten ist Artikel 56e
 massgebend.
@@ -572,7 +574,26 @@ Offizielle Einstufung
 
 1 Das Eidgenössische Departement des Innern (EDI) kann im Einvernehmen mit
 
-dem Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) und dem Eidgenössischen Volkswirtschaftsdepartement (EVD) für
+dem Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommuni37
+38
+39
+40
+
+Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
+(AS 2009 401).
+Eingefügt durch Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
+(AS 2010 5223).
+Diese Bestimmung tritt zu einem späteren Zeitpunkt in Kraft.
+Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
+(AS 2009 401).
+
+9
+
+813.11
+
+Chemikalien
+
+kation (UVEK) und dem Eidgenössischen Volkswirtschaftsdepartement (EVD) für
 bestimmte Stoffe die Einstufung und die davon abhängende Kennzeichnung festlegen. Es kann europäische Einstufungen für anwendbar erklären.
 2 Das Bundesamt für Gesundheit (BAG) kann im Einvernehmen mit dem Bundes-
 
@@ -585,11 +606,6 @@ Art. 10
 Grundsatz
 
 Die Herstellerin einer Zubereitung muss diese einstufen hinsichtlich ihrer:
-
-39
-40
-41
-
 a.
 
 gefährlichen physikalisch-chemischen Eigenschaften;
@@ -601,19 +617,6 @@ gesundheitsgefährdenden Eigenschaften;
 c.
 
 umweltgefährlichen Eigenschaften.
-
-Diese Bestimmung tritt zu einem späteren Zeitpunkt in Kraft.
-Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
-(AS 2009 401).
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Diese Anpassung
-wurde im ganzen Text vorgenommen.
-
-9
-
-813.11
-
-Chemikalien
 
 Art. 11
 
@@ -637,6 +640,11 @@ Eigenschaften zu keiner anderen Einstufung führen würden.
 4 Eine Einstufung hinsichtlich gefährlicher physikalisch-chemischer Eigenschaften
 
 ist nicht erforderlich, wenn:
+
+41
+
+10
+
 a.
 
 die Zubereitung ausschliesslich aus Stoffen besteht, die nicht als explosionsgefährlich, brandfördernd, hochentzündlich, leichtentzündlich oder entzündlich eingestuft sind; und
@@ -646,7 +654,15 @@ b.
 die Zubereitung selbst aller Wahrscheinlichkeit nach keine der in Buchstabe
 a genannten Eigenschaften aufweist.
 
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Diese Anpassung
+wurde im ganzen Text vorgenommen.
+
+Chemikalienverordnung
+
 Art. 12
+
+813.11
 
 Einstufung hinsichtlich der gesundheitsgefährdenden Eigenschaften
 
@@ -674,24 +690,6 @@ zulassen.
 3 Die Einstufung gestützt auf Ergebnisse von Prüfungen erfolgt nach den Kriterien in
 
 Anhang VI der Richtlinie 67/548/EWG.
-42
-
-43
-
-10
-
-Richtlinie 1999/45/EG des Europäischen Parlaments und des Rates vom 31. Mai 1999 zur
-Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für die Einstufung, Verpackung und Kennzeichnung gefährlicher Zubereitungen, ABl. L 200 vom
-30.7.1999, S. 1; zuletzt geändert durch Verordnung (EG) Nr. 1272/2008, ABl. L 353 vom
-31.12.2008, S. 1. Dieser Text kann unter der folgenden Internetadresse abgerufen werden:
-www.cheminfo.ch
-Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
-(AS 2010 5223).
-
-Chemikalienverordnung
-
-813.11
-
 4 Wurde eine Zubereitung sowohl nach dem Berechnungsverfahren als auch gestützt
 
 auf Ergebnisse von Prüfungen eingestuft, so gilt die Einstufung gestützt auf die
@@ -718,7 +716,25 @@ statistisch gestützte Erfahrungen aus dem In- oder Ausland wie die Auswertung v
 bei der Einstufung einer Zubereitung mittels des Berechnungsverfahrens
 nach Absatz 1 nachgewiesen, dass auf Grund von Wechselwirkungen der darin enthaltenen Stoffe die gesundheitsgefährdenden Eigenschaften über- oder unterbewertet
 würden, so sind diese Wechselwirkungen bei der Einstufung zu berücksichtigen.
+
+42
+
+43
+
+Richtlinie 1999/45/EG des Europäischen Parlaments und des Rates vom 31. Mai 1999 zur
+Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für die Einstufung, Verpackung und Kennzeichnung gefährlicher Zubereitungen, ABl. L 200 vom
+30.7.1999, S. 1; zuletzt geändert durch Verordnung (EG) Nr. 1272/2008, ABl. L 353 vom
+31.12.2008, S. 1. Dieser Text kann unter der folgenden Internetadresse abgerufen werden:
+www.cheminfo.ch
+Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
+(AS 2010 5223).
+
+11
+
+813.11
 Art. 13
+
+Chemikalien
 
 Einstufung hinsichtlich der umweltgefährlichen Eigenschaften
 
@@ -759,23 +775,20 @@ einen Inhaltsstoff ersetzt oder zufügt; oder
 b.
 
 die Zusammensetzung der Zubereitung so ändert, dass von den ursprünglichen Konzentrationen wie folgt abgewichen wird:
-11
-
-813.11
-
-Chemikalien
-
-1.
-2.
-
-bei gesundheitsgefährdenden Bestandteilen: wie in Artikel 6 Ziffer 4
+1. bei gesundheitsgefährdenden Bestandteilen: wie in Artikel 6 Ziffer 4
 erster Gedankenstrich der Richtlinie 1999/45/EG angegeben,
-bei umweltgefährlichen Bestandteilen: wie in Artikel 7 Ziffer 3 erster
+2. bei umweltgefährlichen Bestandteilen: wie in Artikel 7 Ziffer 3 erster
 Gedankenstrich der Richtlinie 1999/45/EG angegeben.
 
 2 Eine Neueinstufung ist nicht erforderlich, wenn wissenschaftlich nachgewiesen
 
 werden kann, dass diese zu keiner Änderung der ursprünglichen Einstufung führt.
+
+12
+
+Chemikalienverordnung
+
+813.11
 
 2. Kapitel:
 Anmeldung neuer Stoffe und Mitteilung nicht anmeldepflichtiger
@@ -805,8 +818,6 @@ Massgebend für die in den Artikeln 17, 18, 18b, 22, 59, 60 und in Anhang 3 erw�
 45
 46
 
-12
-
 a.
 
 wenn der Stoff im Europäischen Wirtschaftsraum (EWR) hergestellt wird:
@@ -821,17 +832,6 @@ Mengen:
 2. die grösste pro Jahr an einen bestimmten europäischen Importeur in den
 EWR ausgeführte Menge;
 
-Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
-(AS 2009 401).
-Eingefügt durch Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
-(AS 2010 5223).
-Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
-(AS 2009 401).
-
-Chemikalienverordnung
-
-813.11
-
 c.
 
 wenn der Stoff ausserhalb der Schweiz und des EWR hergestellt wird und
@@ -844,6 +844,19 @@ wenn der Stoff ausserhalb der Schweiz und des EWR hergestellt wird
 und die Anmelderin den Stoff aus einem EWR-Mitgliedstaat einführt: die
 gesamte in den EWR von einem Importeur pro Jahr eingeführte Menge, von
 der die Anmelderin einen Teil bezieht.
+
+Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
+(AS 2009 401).
+Eingefügt durch Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
+(AS 2010 5223).
+Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
+(AS 2009 401).
+
+13
+
+813.11
+
+Chemikalien
 
 Art. 1747
 
@@ -887,6 +900,11 @@ sind.
 2 Besteht Grund zur Annahme, dass ein bestimmter Stoff, der nach Absatz 1 von der
 
 Anmeldepflicht ausgenommen ist, eine Gefahr für den Menschen oder die Umwelt
+darstellen kann, so verlangt die Anmeldestelle auf Antrag einer Beurteilungsstelle
+von der Herstellerin die Vorlage bestimmter Prüfberichte. Die Anforderungen an
+diese Prüfberichte dürfen nicht über das technische Dossier nach Anhang 3 Ziffer 7
+Buchstabe a, Ziffer 8 Buchstabe a und Ziffer 9 Buchstabe a hinausgehen.
+
 47
 48
 49
@@ -895,32 +913,25 @@ Anmeldepflicht ausgenommen ist, eine Gefahr für den Menschen oder die Umwelt
 51
 52
 
+14
+
 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
 (AS 2009 401).
 Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
 (AS 2010 5223).
-Notification of New Substances in accordance with Directive 67/548/EEC on the
-Classification, Packaging and Labelling of Dangerous substances. No longer Polymer List
-Version 3 (EUR 20853 EN/3) 2007. Die Liste kann bei der Anmeldestelle für
-Chemikalien, 3003 Bern, gegen Verrechnung bezogen, kostenlos eingesehen oder unter
-der Internetadresse www.cheminfo.ch abgerufen werden.
+Notification of New Substances in accordance with Directive 67/548/EEC on the Classification, Packaging and Labelling of Dangerous substances. No longer Polymer List Version 3 (EUR 20853 EN/3) 2007. Die Liste kann bei der Anmeldestelle für Chemikalien,
+3003 Bern, gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.cheminfo.ch abgerufen werden.
 Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
 (AS 2010 5223).
 Eingefügt durch Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
 (AS 2010 5223).
 Vgl. dazu die Fussnote zu Art. 6a Ziff. 1.
 
-13
+Chemikalienverordnung
+
+Art. 1853
 
 813.11
-
-Chemikalien
-
-darstellen kann, so verlangt die Anmeldestelle auf Antrag einer Beurteilungsstelle
-von der Herstellerin die Vorlage bestimmter Prüfberichte. Die Anforderungen an
-diese Prüfberichte dürfen nicht über das technische Dossier nach Anhang 3 Ziffer 7
-Buchstabe a, Ziffer 8 Buchstabe a und Ziffer 9 Buchstabe a hinausgehen.
-Art. 1853
 
 Form und Inhalt der Anmeldung
 
@@ -971,15 +982,6 @@ folgenden Werten liegt:
 
 53
 
-14
-
-Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
-(AS 2009 401).
-
-Chemikalienverordnung
-
-813.11
-
 a.
 
 den Konzentrationsgrenzen nach Anhang II Teil B oder Anhang III Teil B
@@ -988,6 +990,15 @@ der Richtlinie 1999/45/EG;
 b.
 
 den Konzentrationsgrenzen, die bei der offiziellen Einstufung (Art. 9) festgelegt wurden;
+
+Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
+(AS 2009 401).
+
+15
+
+813.11
+
+Chemikalien
 
 c.
 
@@ -1040,25 +1051,25 @@ Vor dem 1. Juni 2008 in der EU angemeldete Stoffe
 
 Artikel 18 Absatz 2 Buchstabe b Ziffer 2–9 aufgeführten Unterlagen durch die in der
 EU eingereichte Anmeldung und allfällige Folgeinformationen, mit der entsprechenden Anmeldenummer und, soweit vorhanden, der Risikobewertung ersetzt werden.
-54
-55
-
-Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
-(AS 2009 401).
-Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
-(AS 2009 401).
-
-15
-
-813.11
-
-Chemikalien
-
 2 Wenn die massgebende Menge eines Stoffes nach Artikel 16a die Mengenschwelle
 
 übersteigt, für die der Stoff in der EU angemeldet wurde, muss die Anmeldung die
 Folgeinformationen nach Artikel 18 Absatz 2, die der höheren Mengenschwelle
 entsprechen, enthalten.
+54
+55
+
+16
+
+Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
+(AS 2009 401).
+Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
+(AS 2009 401).
+
+Chemikalienverordnung
+
+813.11
+
 3 Bei der erstmaligen Anmeldung eines neuen Stoffes kann die Anmeldestelle im
 
 Einvernehmen mit den Beurteilungsstellen eine Zusammenfassung des technischen
@@ -1114,18 +1125,18 @@ Schutzdauer für Daten
 
 dauer 5 Jahre. Ist die Schutzdauer für eingereichte Daten nach Absatz 1 noch nicht
 abgelaufen, so verlängert sich die Schutzdauer für die nachgereichten Daten entsprechend.
-56
 
-16
+56
 
 Aufgehoben durch Ziff. I der V vom 14. Jan. 2009, mit Wirkung seit
 1. Febr. 2009 (AS 2009 401).
 
-Chemikalienverordnung
-
-Art. 22
+17
 
 813.11
+Art. 22
+
+Chemikalien
 
 Voranfragepflicht zur Vermeidung von Versuchen an Wirbeltieren
 
@@ -1190,16 +1201,16 @@ der verwendeten Daten; die Bestimmungen über vertrauliche Angaben nach Artikel 
 
 57
 
+18
+
 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
 (AS 2009 401).
 
-17
-
-813.11
-
-Chemikalien
+Chemikalienverordnung
 
 Art. 24
+
+813.11
 
 Entschädigungsanspruch früherer Anmelderinnen für Daten
 aus Versuchen an Wirbeltieren
@@ -1255,8 +1266,6 @@ auf Papier auf elektronischem Datenträger eingereicht werden.
 58
 59
 
-18
-
 a.
 
 Name und Adresse der Herstellerin;
@@ -1270,9 +1279,11 @@ Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
 (AS 2009 401).
 
-Chemikalienverordnung
+19
 
 813.11
+
+Chemikalien
 
 c.
 
@@ -1340,6 +1351,8 @@ so teilt sie dies der Herstellerin oder Alleinvertreterin unverzüglich mit.
 61
 62
 
+20
+
 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
 (AS 2009 401).
 Aufgehoben durch Ziff. I der V vom 14. Jan. 2009, mit Wirkung seit 1. Febr. 2009
@@ -1347,11 +1360,9 @@ Aufgehoben durch Ziff. I der V vom 14. Jan. 2009, mit Wirkung seit 1. Febr. 2009
 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
 (AS 2009 401).
 
-19
+Chemikalienverordnung
 
 813.11
-
-Chemikalien
 
 2 Stellt eine Beurteilungsstelle fest, dass die Unterlagen unvollständig oder fehler-
 
@@ -1402,8 +1413,6 @@ Ein mitteilungspflichtiger Stoff darf in Verkehr gebracht werden, wenn:
 63
 64
 
-20
-
 a.
 
 die Anmeldestelle die Annahme seiner Mitteilung verfügt hat; oder
@@ -1418,9 +1427,11 @@ Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
 (AS 2009 401).
 
-Chemikalienverordnung
+21
 
 813.11
+
+Chemikalien
 
 3. Kapitel: Anforderungen an Prüfungen
 Art. 33
@@ -1474,6 +1485,8 @@ dass diese:
 
 68
 
+22
+
 a.
 
 zu validen Ergebnissen führen; und
@@ -1491,15 +1504,12 @@ Prüfmethoden gemäss der Verordnung (EG) Nr. 1907/2006 des Europäischen Parlam
 und des Rates zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer
 Stoffe (REACH), ABl. L 142 vom 31.5.2008, S. 1; zuletzt geändert durch Verordnung
 (EG) Nr. 761/2009, ABl. L 220 vom 24.8.2009, S. 1. Dieser Text kann unter der folgenden Internetadresse abgerufen werden: www.cheminfo.ch
-OECD Guidelines for the Testing of Chemicals – August 2007. Die Texte der Testrichtlinien können bei der Anmeldestelle für Chemikalien, 3003 Bern, gegen
-Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse
-www.cheminfo.ch oder http://www.oecd.org/ abgerufen werden.
+OECD Guidelines for the Testing of Chemicals – August 2007. Die Texte der Testrichtlinien können bei der Anmeldestelle für Chemikalien, 3003 Bern, gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.cheminfo.ch oder
+http://www.oecd.org/ abgerufen werden.
 
-21
+Chemikalienverordnung
 
 813.11
-
-Chemikalien
 
 4 Die nicht-klinischen Prüfungen zur Bestimmung von gesundheitsgefährdenden und
 
@@ -1557,8 +1567,6 @@ sind, müssen derart gestaltet sein, dass sie nicht:
 70
 71
 
-22
-
 a.
 
 die Neugierde von Kindern wecken oder fördern;
@@ -1573,11 +1581,12 @@ Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
 Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 1. April 2007
 (AS 2007 821).
 
-Chemikalienverordnung
-
-c.
+23
 
 813.11
+c.
+
+Chemikalien
 
 mit Verpackungen von Lebensmitteln, kosmetischen Mitteln, Heilmitteln
 oder Futtermitteln verwechselt werden können.
@@ -1633,6 +1642,8 @@ Sinne des Sprengstoffgesetzes vom 25. März 197778 mit Ausnahme von pyrotechnisc
 77
 78
 
+24
+
 Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 1. April 2007
 (AS 2007 821).
 Vom Chemical Abstract Service (CAS) festgelegte Nummer, um die Identifizierung der
@@ -1647,11 +1658,9 @@ Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
 (AS 2010 5223).
 SR 941.41
 
-23
+Chemikalienverordnung
 
 813.11
-
-Chemikalien
 
 2. Abschnitt: Kennzeichnung
 Art. 3979
@@ -1718,8 +1727,6 @@ Für Zubereitungen mit besonderen Gefahren gelten neben den erforderlichen Infor
 80
 81
 
-24
-
 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
 (AS 2009 401).
 Von der Europäischen Kommission festgelegte Nummer, die allen registrierten alten und
@@ -1727,9 +1734,11 @@ neuen Stoffen zugeordnet wird.
 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
 (AS 2009 401).
 
-Chemikalienverordnung
+25
 
 813.11
+
+Chemikalien
 
 Art. 41 und 4282
 Art. 43
@@ -1800,6 +1809,8 @@ enthalten:
 83
 84
 
+26
+
 Aufgehoben durch Ziff. I der V vom 14. Jan. 2009, mit Wirkung seit 1. Febr. 2009
 (AS 2009 401).
 Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
@@ -1807,11 +1818,9 @@ Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
 Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
 (AS 2009 401).
 
-25
+Chemikalienverordnung
 
 813.11
-
-Chemikalien
 
 a.
 
@@ -1894,14 +1903,14 @@ gen fest verbundenen Etikette angebracht werden; sie muss in mindestens zwei
 Amtssprachen formuliert und deutlich sichtbar, gut lesbar und dauerhaft sein.85
 85
 
-26
-
 Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 1. April 2007
 (AS 2007 821).
 
-Chemikalienverordnung
+27
 
 813.11
+
+Chemikalien
 
 1bis …86
 2 Die Einzelheiten der Ausführung richten sich nach den Bestimmungen von An-
@@ -1947,6 +1956,8 @@ Zubereitungen oder Gruppen von Stoffen oder Zubereitungen gewähren und zulassen
 89
 90
 
+28
+
 a.
 
 wenn geringe Abmessungen oder eine sonstige ungünstige Beschaffenheit
@@ -1968,11 +1979,9 @@ Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
 Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
 (AS 2010 5223).
 
-27
+Chemikalienverordnung
 
 813.11
-
-Chemikalien
 
 2 Die Anmeldestelle erlässt auf begründeten Antrag hin eine Verfügung oder eine
 
@@ -2042,8 +2051,6 @@ versiegelter Sprühvorrichtung in den Verkehr gebracht werden.
 93
 94
 
-28
-
 Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
 (AS 2010 5223).
 Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
@@ -2052,9 +2059,11 @@ Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 1. April 2007
 (AS 2007 821).
 Heute: nur noch der Art. 39.
 
-Chemikalienverordnung
+29
 
 813.11
+
+Chemikalien
 
 2a. Abschnitt:95 Expositionsszenarien
 Art. 50a
@@ -2100,6 +2109,8 @@ f.98 Zubereitungen mit mindestens einem in Anhang 4 aufgeführten Stoff in einer
 97
 98
 
+30
+
 Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
 (AS 2009 401).
 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
@@ -2109,11 +2120,9 @@ Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
 Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
 (AS 2010 5223).
 
-29
+Chemikalienverordnung
 
 813.11
-
-Chemikalien
 
 g.99 Zubereitungen mit mindestens einem Stoff, für den ein Grenzwert für die
 Exposition am Arbeitsplatz in den Richtlinien 2000/39/EG100, 2006/15/EG101
@@ -2147,8 +2156,6 @@ Absatz 1, Ziffer 8.2 Absatz 3, Ziffer 13 Absatz 2 und Ziffer 15 Absatz 2 enthalt
 106
 107
 
-30
-
 Eingefügt durch Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
 (AS 2010 5223).
 Richtlinie 2000/39/EG der Kommission vom 8. Juni 2000 zur Festlegung einer ersten Liste von Arbeitsplatz-Richtgrenzwerten in Durchführung der Richtlinie 98/24/EG des Rates
@@ -2179,9 +2186,11 @@ Vgl. Fussnote zu Art. 6a Ziff. 1.
 Eingefügt durch Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
 (AS 2010 5223).
 
-Chemikalienverordnung
+31
 
 813.11
+
+Chemikalien
 
 2 Das EDI kann im Einvernehmen mit dem UVEK und dem EVD die für die Erstel-
 
@@ -2238,15 +2247,15 @@ Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
 109 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
 (AS 2009 401).
 
-31
+32
+
+Chemikalienverordnung
 
 813.11
 
-Chemikalien
-
 4a. Kapitel:110
 Einstufung, Kennzeichnung und Verpackung nach
-der GHS-Verordnung
+der Verordnung (EG) Nr. 1272/2008
 Art. 56a
 Aufgehoben
 Art. 56b
@@ -2304,11 +2313,11 @@ der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010 (AS 2010 5223).
 112 Vgl. dazu die Fussnote zu Art. 53 Abs. 1ter.
 113 Vgl. dazu die Fussnote zu Art. 53 Abs. 1ter.
 
-32
-
-Chemikalienverordnung
+33
 
 813.11
+
+Chemikalien
 
 a.
 
@@ -2349,6 +2358,9 @@ Art. 57
 Neubeurteilung von Stoffen, Zubereitungen und Gegenständen
 
 Die Herstellerin muss Stoffe und Zubereitungen sowie Gegenstände mit gefährlichen Inhaltsstoffen neu oder ergänzend beurteilen und sie gegebenenfalls neu einstufen, wenn:
+
+114
+
 a.
 
 sie für andere Zwecke abgegeben werden sollen;
@@ -2365,19 +2377,18 @@ d.
 
 Abweichungen in der Art und Menge von Verunreinigungen auftreten, welche sich auf den Menschen oder die Umwelt nachteilig auswirken können;
 
-114
-
 In der Fassung der United Nations, New York & Geneva, 2009 (3rd revised edition).
 Der Text kann unter den Internetadressen www.cheminfo.ch oder
 http://www.unece.org/trans/danger/publi/ghs/ghs_rev03/03files_e.html abgerufen werden.
 115 Vgl. dazu die Fussnote zu Art. 53 Abs. 1ter.
 
-33
+34
 
-813.11
+Chemikalienverordnung
+
 e.
 
-Chemikalien
+813.11
 
 die Gefährdung des Menschen oder die Umweltverträglichkeit auf Grund der
 bisherigen Erfahrungen bei der praktischen Anwendung, auf Grund neuer
@@ -2410,8 +2421,6 @@ Anmelderin muss die Anmeldestelle unverzüglich schriftlich informieren,
 wenn:
 
 116
-
-34
 
 a.
 
@@ -2451,9 +2460,11 @@ nach Artikel 18 Absatz 2 Buchstabe b hinausgehen.116
 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
 (AS 2009 401).
 
-Chemikalienverordnung
+35
 
 813.11
+
+Chemikalien
 
 2 Die Alleinvertreterin muss sicherstellen, dass sie über aktualisierte Angaben verfügt, insbesondere über die Stoffmengen, die von den von ihr vertretenen Importeurinnen jährlich eingeführt werden.
 3 Importeurinnen, die bei der Anmeldung eines neuen Stoffes durch eine Allein-
@@ -2502,14 +2513,14 @@ des Stoffes verbieten.
 
 117
 
+36
+
 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
 (AS 2009 401).
 
-35
+Chemikalienverordnung
 
 813.11
-
-Chemikalien
 
 3. Kapitel: Meldepflicht
 Art. 61118
@@ -2564,8 +2575,6 @@ b.122 mindestens einen in Anhang 4 aufgeführten Stoff in einer Einzelkonzentrat
 121
 122
 
-36
-
 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
 (AS 2009 401).
 Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
@@ -2577,9 +2586,11 @@ Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
 Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
 (AS 2010 5223).
 
-Chemikalienverordnung
+37
 
 813.11
+
+Chemikalien
 
 2 Wenn die Identität der Herstellerin in der Kennzeichnung nicht erwähnt ist, muss
 
@@ -2636,11 +2647,11 @@ Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
 125 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
 (AS 2009 401).
 
-37
+38
+
+Chemikalienverordnung
 
 813.11
-
-Chemikalien
 
 Kennzeichnung sowie die voraussichtliche jährlich in den Verkehr gebrachte Menge
 nach den Kategorien in Artikel 65 Absatz 4 gemeldet werden.126
@@ -2712,11 +2723,11 @@ Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 1. April 2007
 129 Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 1. April 2007
 (AS 2007 821).
 
-38
-
-Chemikalienverordnung
+39
 
 813.11
+
+Chemikalien
 
 a.
 
@@ -2777,10 +2788,10 @@ d.132 Stoffe und Zubereitungen, die ausschliesslich für Lebensmittel, Heilmitte
 oder Futtermittel verwendet werden;
 e.
 
+130
+
 Dünger, die nach der Dünger-Verordnung vom 10. Januar 2001133 einer Bewilligung des Bundesamtes für Landwirtschaft (BLW) bedürfen oder beim
 BLW angemeldet werden müssen;
-
-130
 
 Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 1. April 2007
 (AS 2007 821).
@@ -2790,11 +2801,11 @@ Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 1. April 2007
 (AS 2007 821).
 133 SR 916.171
 
-39
+40
+
+Chemikalienverordnung
 
 813.11
-
-Chemikalien
 
 f. 134 Sprengmittel und pyrotechnische Gegenstände, die nach der Sprengstoffverordnung vom 27. November 2000135 einer Bewilligung unterliegen;
 g.136 Stoffe, die in der Schweiz bezogen werden;
@@ -2834,8 +2845,6 @@ werden, als dies für den angestrebten Zweck erforderlich ist.
 137
 138
 
-40
-
 a.
 
 Geräte einzusetzen, die eine fachgerechte und gezielte Anwendung ermöglichen;
@@ -2860,9 +2869,11 @@ Eingefügt durch Ziff. I der V vom 28. Febr. 2007, in Kraft seit 1. April 2007
 Eingefügt durch Ziff. I der V vom 28. Febr. 2007, in Kraft seit 1. April 2007
 (AS 2007 821).
 
-Chemikalienverordnung
+41
 
 813.11
+
+Chemikalien
 
 3 Zubereitungen dürfen nur für die von der Herstellerin genannten Verwendungen
 
@@ -2927,14 +2938,14 @@ bezeichnende Chemikalien-Ansprechperson den kantonalen Vollzugsbehörden mitteil
 Mitteilung fest.
 139
 
+42
+
 Eingefügt durch Ziff. I der V vom 28. Febr. 2007, in Kraft seit 1. April 2007
 (AS 2007 821).
 
-41
+Chemikalienverordnung
 
 813.11
-
-Chemikalien
 
 3 Es legt die Anforderungen an die Chemikalien-Ansprechperson fest, insbesondere
 
@@ -2962,9 +2973,6 @@ Art. 76141
 Besonders gefährliche Stoffe und Zubereitungen
 
 Als besonders gefährlich gelten:
-
-140
-
 a.
 
 Stoffe und Zubereitungen, die zu kennzeichnen sind:
@@ -2993,18 +3001,20 @@ d.
 Stoffe und Zubereitungen, die bestimmungsgemäss der Selbstverteidigung
 dienen.
 
+140
+
 Eingefügt durch Ziff. I der V vom 28. Febr. 2007, in Kraft seit 1. April 2007
 (AS 2007 821).
 141 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
 (AS 2009 401).
 
-42
-
-Chemikalienverordnung
-
-Art. 77142
+43
 
 813.11
+
+Chemikalien
+
+Art. 77142
 
 Aufbewahrung
 
@@ -3062,6 +3072,8 @@ a.
 145
 146
 
+44
+
 der Stoff oder die Zubereitung wie folgt gekennzeichnet ist:
 
 Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 1. April 2007
@@ -3075,16 +3087,14 @@ Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 1. April 2007
 Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
 (AS 2010 5223).
 
-43
-
-813.11
-
-Chemikalien
+Chemikalienverordnung
 
 1.
 2.
 3.
 b.
+
+813.11
 
 sehr giftig,
 giftig mit den R-Sätzen R 45, R 46, R 49, R 60 oder R 61, oder
@@ -3138,13 +3148,13 @@ Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
 150 Eingefügt durch Ziff. I der V vom 28. Febr. 2007, in Kraft seit 1. April 2007
 (AS 2007 821).
 
-44
-
-Chemikalienverordnung
-
-Art. 81
+45
 
 813.11
+
+Chemikalien
+
+Art. 81
 
 Sachkenntnis bei der Abgabe
 
@@ -3203,6 +3213,8 @@ Geltungsbereich der folgenden Verordnungen fallen:
 154
 155
 
+46
+
 a.
 
 diese Verordnung;
@@ -3220,11 +3232,7 @@ Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
 (AS 2010 5223).
 SR 814.81
 
-45
-
-813.11
-
-Chemikalien
+Chemikalienverordnung
 
 c.
 
@@ -3233,6 +3241,8 @@ Biozidprodukteverordnung vom 18. Mai 2005156;
 d.
 
 Pflanzenschutzmittelverordnung vom 18. Mai 2005157.
+
+813.11
 
 2 Das Register wird erstellt gestützt auf Daten, die:
 
@@ -3272,8 +3282,6 @@ mehr vertraulich zu behandeln.
 156
 157
 
-46
-
 a.
 
 der Handelsname;
@@ -3306,11 +3314,15 @@ die Empfehlungen über Vorsichtsmassnahmen bei der Verwendung und über
 Sofortmassnahmen bei Unfällen;
 
 SR 813.12
-SR 916.161
+[AS 2005 3035 4097 5211, 2006 4851, 2007 821 Ziff. III 1469 Anhang 4 Ziff. 54 1843
+4541 6291, 2008 2155 4377 Anhang 5 Ziff. 11 5271, 2009 401 Anhang Ziff. 3 2845,
+2010 2101. AS 2010 2331 Art. 84]. Siehe heute: die V vom 12. Mai 2010 (SR 916.161).
 
-Chemikalienverordnung
+47
 
 813.11
+
+Chemikalien
 
 h.
 
@@ -3345,6 +3357,19 @@ Daten über Fremd- und Inhaltsstoffe von Lebensmitteln und über Stoffe in
 Gebrauchsgegenständen, die vom BAG und vom Bundesamt für Veterinärwesen gestützt auf die Lebensmittelverordnung vom 1. März 1995161 erhoben werden;
 
 c.162 Daten der Eidgenössischen Zollverwaltung aus den Zollanmeldungen;
+
+158
+159
+
+160
+
+161
+
+162
+163
+
+48
+
 d.
 
 Daten, die vom SECO, von der Schweizerischen Unfallversicherungsanstalt
@@ -3359,34 +3384,32 @@ f.
 Daten, die von Prüfungsstellen nach Artikel 12 Absatz 3 der ChemRRV163
 erhoben werden;
 
+SR 916.171
+[AS 1999 1780 2748 Anhang 5 Ziff. 6, 2001 3294 Ziff. II 14, 2002 4065, 2003 4927,
+2005 973 2695 Ziff. II 19 5555, 2007 4477 Ziff. IV 70, 2008 3655 4377 Anhang 5 Ziff.
+14, 2009 2599, 2011 2405. AS 2011 5409 Art. 77]. Siehe heute: die V vom 26. Okt. 2011
+(SR 916.307).
+[AS 2005 3035 4097 5211, 2006 4851, 2007 821 Ziff. III 1469 Anhang 4 Ziff. 54 1843
+4541 6291, 2008 2155 4377 Anhang 5 Ziff. 11 5271, 2009 401 Anhang Ziff. 3 2845,
+2010 2101. AS 2010 2331 Art. 84]. Siehe heute: die V vom 12. Mai 2010 (SR 916.161).
+[AS 1995 1491, 1996 1211, 1997 292 1145 1198 Art. 24, 1998 108, 1999 303 Ziff. I 8
+1848, 2002 573, 2003 4915 Ziff. II, 2004 457 3035 3065 Ziff. II 1, 2005 1057 1063
+2695 Ziff. II 15. AS 2005 5451 Anhang 2 Ziff. I 1]. Siehe heute: die Lebensmittel- und
+Gebrauchsgegenständeverordnung vom 23. Nov. 2005 (SR 817.02).
+Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
+(AS 2009 401).
+SR 814.81
+
+Chemikalienverordnung
+
 g.
+
+Art. 87
+
+813.11
 
 Daten, die von den Kantonen erhoben werden beim Vollzug dieser Verordnung oder anderer Erlasse, die den Schutz des Menschen oder der Umwelt
 vor Stoffen, Zubereitungen oder Gegenständen regeln.
-
-158
-159
-160
-161
-
-SR 916.171
-SR 916.307
-SR 916.161
-[AS 1995 1491, 1996 1211, 1997 292 1145 1198 Art. 24, 1998 108,
-1999 303 Ziff. I 8 1848, 2002 573, 2003 4915 Ziff. II, 2004 457 3035 3065 Ziff. II 1,
-2005 1057 1063 2695 Ziff. II 15. AS 2005 5451 Anhang 2 Ziff. I 1]. Siehe heute: die
-Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005 (SR 817.02).
-162 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
-(AS 2009 401).
-163 SR 814.81
-
-47
-
-813.11
-Art. 87
-
-Chemikalien
-
 Austausch von Informationen und Daten
 
 1 Die Anmeldestelle und die Beurteilungsstellen stellen sich, soweit dies zur Erfül-
@@ -3433,6 +3456,20 @@ Umwelt.165
 5 Die Kantone informieren die Anmeldestelle über die Ergebnisse von Erhebungen
 
 und Abklärungen zur Qualität der Innenraumluft und leiten ihr die ihnen verfügbaren Daten zur Innenraumluft weiter.
+
+164
+
+Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
+(AS 2009 401).
+165 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
+(AS 2009 401).
+
+49
+
+813.11
+
+Chemikalien
+
 Art. 88
 
 Weitergabe von Daten an das Ausland und an internationale
@@ -3441,19 +3478,6 @@ Organisationen
 1 Die Anmeldestelle und die Beurteilungsstellen dürfen Daten, die nicht vertraulich
 
 sind, an ausländische Behörden und Institutionen sowie internationale Organisationen weitergeben.
-164
-
-Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
-(AS 2009 401).
-165 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
-(AS 2009 401).
-
-48
-
-Chemikalienverordnung
-
-813.11
-
 2 Sie dürfen vertrauliche Daten weitergeben, wenn:
 
 a.
@@ -3513,6 +3537,9 @@ Art. 90
 Beurteilungsstellen
 
 Beurteilungsstellen sind:
+
+50
+
 a.
 
 das BAG für die Belange des Schutzes des Lebens und der Gesundheit des
@@ -3526,20 +3553,17 @@ c.
 
 das SECO für die Belange des Arbeitnehmerschutzes.
 
+Chemikalienverordnung
+
 Art. 91
+
+813.11
 
 Auskunftsstelle für Vergiftungen
 
 1 Auskunftsstelle für Vergiftungen nach Artikel 30 ChemG ist das Schweizerische
 
 Toxikologische Informationszentrum (STIZ).
-
-49
-
-813.11
-
-Chemikalien
-
 2 Das BAG schliesst mit dem STIZ eine Vereinbarung über die Höhe der Abgeltung
 
 für dessen Leistungen nach Artikel 30 Absatz 2 ChemG ab.166
@@ -3557,16 +3581,7 @@ eidgenössischer und kantonaler Stellen, der Wissenschaft, der Wirtschaft, des K
 
 Vollzugs im Bereich von Stoffen und Zubereitungen und ist befugt, Anregungen zu
 machen. Sie kann externe Sachverständige für die Beratung beiziehen.
-Art. 93
-
-Fachkommission für Umwelttoxikologie
-
-1 Das UVEK kann eine Fachkommission für Umwelttoxikologie bestellen.
-2 Die Fachkommission für Umwelttoxikologie setzt sich zusammen aus Sachver-
-
-ständigen eidgenössischer und kantonaler Stellen, der Wissenschaft, der Wirtschaft,
-des Umweltschutzes und der interessierten Kreise.
-3 Sie berät das BAFU in Fragen der ökologischen Chemie und der Ökotoxikologie.
+Art. 93167
 
 2. Abschnitt: Überprüfung alter Stoffe
 Art. 94
@@ -3585,11 +3600,6 @@ Gegenstand eines internationalen Altstoff-Programms sind.
 2 Soll ein alter Stoff überprüft werden, so verlangt die Anmeldestelle auf Antrag
 
 einer Beurteilungsstelle von allen betroffenen Herstellerinnen folgende Angaben:
-
-166
-
-50
-
 a.
 
 Name und Adresse der Herstellerin sowie Name und Adresse der ausländischen Herstellerin, falls die Herstellerin den Stoff einführt;
@@ -3606,14 +3616,19 @@ d.
 
 Angaben über die von den Herstellerinnen in Verkehr gebrachten Mengen;
 
+166
+
 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
 (AS 2009 401).
+167 Aufgehoben durch Ziff. I 7.2 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), mit Wirkung seit 1. Jan. 2012 (AS 2011 5227).
 
-Chemikalienverordnung
+51
 
 813.11
 
-e.167 soweit vorhanden und von der Anmelderin mit zumutbarem Aufwand zu beschaffen: das Registrierungsdossier, das der Europäischen Chemikalienagentur eingereicht wurde.
+Chemikalien
+
+e.168 soweit vorhanden und von der Anmelderin mit zumutbarem Aufwand zu beschaffen: das Registrierungsdossier, das der Europäischen Chemikalienagentur eingereicht wurde.
 3 Auf
 
 Antrag einer Beurteilungsstelle verlangt die Anmeldestelle von einer der
@@ -3678,22 +3693,22 @@ und hinsichtlich einer Gefahr für die Umwelt auch die nach Artikel 41 ChemG.
 auf Antrag einer Beurteilungsstelle die weitere Abgabe der betreffenden Stoffe,
 Zubereitungen oder Gegenstände.
 
-167
+168
+
+52
 
 Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
 (AS 2009 401).
 
-51
+Chemikalienverordnung
 
 813.11
-
-Chemikalien
 
 7 Für kosmetische Mittel sowie für ausschliesslich dafür bestimmte Ausgangs- und
 
 Zusatzstoffe verfügt die für diese Produkte zuständige Stelle die erforderlichen
 Massnahmen. Die Mitwirkung des BAFU richtet sich nach den Artikeln 62a und
-62b des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997168.
+62b des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997169.
 Art. 96
 
 Überwachung im Zusammenhang mit der Landesverteidigung
@@ -3706,16 +3721,16 @@ Art. 97
 
 1 Die Zollstellen kontrollieren auf Ersuchen der Anmeldestelle, ob Stoffe, Zuberei-
 
-tungen oder Gegenstände den Bestimmungen dieser Verordnung entsprechen.169
+tungen oder Gegenstände den Bestimmungen dieser Verordnung entsprechen.170
 2 Die Beurteilungsstellen können die Anmeldestelle auffordern, ein Ersuchen nach
 
 Absatz 1 zu stellen.
 3 Bei Verdacht auf eine Widerhandlung sind die Zollstellen berechtigt, die Ware an
 
 der Grenze zurückzuhalten und die übrigen Vollzugsbehörden nach dieser Verordnung beizuziehen. Diese nehmen die weiteren Abklärungen vor und treffen die
-erforderlichen Massnahmen.170
+erforderlichen Massnahmen.171
 
-3a. Abschnitt:171 Anpassungen an Anhänge von EG-Erlassen
+3a. Abschnitt:172 Anpassungen an Anhänge von EG-Erlassen
 Art. 97a
 Das BAG passt Anhang 4 im Einvernehmen mit dem BAFU und dem SECO den
 Änderungen des Anhangs XIV der Verordnung (EG) Nr. 1907/2006 an.
@@ -3728,22 +3743,22 @@ senen Aufgaben und Befugnisse ganz oder teilweise geeigneten öffentlich-rechtli
 2 Soweit der Vollzug des Gesundheitsschutzes betroffen ist, ist die Übertragung
 
 eingeschränkt auf:
-168
 169
+170
 
 SR 172.010
 Fassung gemäss Anhang 4 Ziff. 41 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
 1. Mai 2007 (AS 2007 1469).
-170 Fassung gemäss Anhang 4 Ziff. 41 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+171 Fassung gemäss Anhang 4 Ziff. 41 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
 1. Mai 2007 (AS 2007 1469).
-171 Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
+172 Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
 (AS 2009 401).
 
-52
-
-Chemikalienverordnung
+53
 
 813.11
+
+Chemikalien
 
 a.
 
@@ -3764,7 +3779,7 @@ die Risikobewertung nach Artikel 16 ChemG.
 5. Abschnitt: Gebühren
 Art. 99
 Die Gebührenpflicht und die Gebührenbemessung für Verwaltungshandlungen der
-Bundesvollzugsbehörden nach dieser Verordnung richten sich nach der Chemikaliengebührenverordnung vom 18. Mai 2005172.
+Bundesvollzugsbehörden nach dieser Verordnung richten sich nach der Chemikaliengebührenverordnung vom 18. Mai 2005173.
 
 2. Kapitel: Kantone
 1. Abschnitt: Nachträgliche Kontrolle
@@ -3778,7 +3793,9 @@ kantonalen Vollzugsbehörden kontrollieren Stoffe, Zubereitungen und Gegenständ
 
 2 Im Rahmen dieser Kontrollen überprüfen die kantonalen Vollzugsbehörden, ob:
 
-172
+173
+
+54
 
 a.
 
@@ -3806,12 +3823,11 @@ eingehalten werden.
 
 SR 813.153.1
 
-53
+Chemikalienverordnung
 
-813.11
 Art. 101
 
-Chemikalien
+813.11
 
 Zusammenarbeit zwischen den kantonalen und den eidgenössischen
 Vollzugsbehörden
@@ -3828,7 +3844,7 @@ kontrollierende Behörde die Anmeldestelle und die nach Artikel 102 für die Ver
 4 Bei begründetem Verdacht auf eine fehlerhafte Einstufung informiert die kontrol-
 
 lierende Behörde die Anmeldestelle.
-Art. 102173
+Art. 102174
 
 Verfügung der kantonalen Vollzugsbehörden
 
@@ -3846,20 +3862,20 @@ Art. 103
 zweiter Satz ChemG gilt entsprechend.
 2 Die Kantone fördern das umweltgerechte Verhalten.
 
-173
-
-54
+174
 
 Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 1. April 2007
 (AS 2007 821).
 
-Chemikalienverordnung
+55
 
 813.11
 
+Chemikalien
+
 7. Titel: Schlussbestimmungen
 1. Kapitel: Übergangsbestimmungen
-Art. 104–109174
+Art. 104–109175
 Art. 110
 
 Sachkenntnis bei der Abgabe und Chemikalien-Ansprechperson
@@ -3873,8 +3889,8 @@ b.
 
 den Bestimmungen über die Chemikalien-Ansprechperson.
 
-Art. 110a175
-Art. 110b176
+Art. 110a176
+Art. 110b177
 
 Übergangsbestimmungen zur Änderung vom 14. Januar 2009
 
@@ -3890,6 +3906,9 @@ Inkrafttreten nachkommen.
 3 Die Herstellerin muss der Verpflichtung aus Artikel 50a in Bezug auf die Erarbei-
 
 tung von Expositionsszenarien nachkommen bis:
+
+175
+
 a.
 
 1. Dezember 2010 für Stoffe, die:
@@ -3904,26 +3923,25 @@ b.
 1. Juni 2013 für Stoffe, die jährlich in Mengen von 100 Tonnen oder mehr in
 Verkehr gebracht werden;
 
-174
-
 Aufgehoben durch Ziff. I der V vom 14. Jan. 2009, mit Wirkung seit 1. Febr. 2009
 (AS 2009 401).
-175 Eingefügt durch Ziff. I der V vom 28. Febr. 2007 (AS 2007 821). Aufgehoben durch
+176 Eingefügt durch Ziff. I der V vom 28. Febr. 2007 (AS 2007 821). Aufgehoben durch
 Ziff. I der V vom 10. Nov. 2010, mit Wirkung seit 1. Dez. 2010 (AS 2010 5223).
-176 Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
+177 Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
 (AS 2009 401).
 
-55
+56
 
-813.11
+Chemikalienverordnung
+
 c.
 
-Chemikalien
+813.11
 
 1. Juni 2018 für Stoffe, die jährlich in Mengen von 10 Tonnen oder mehr in
 Verkehr gebracht werden.
 
-Art. 110c177
+Art. 110c178
 
 Übergangsbestimmungen zur Änderung vom 10. November 2010
 
@@ -3958,18 +3976,18 @@ werden.
 Art. 111
 Diese Verordnung tritt am 1. August 2005 in Kraft.
 
-177
-
-56
+178
 
 Eingefügt durch Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
 (AS 2010 5223).
 
+57
+
 813.11
 
-Chemikalienverordnung
+Chemikalien
 
-Anhang 1178
+Anhang 1179
 (Art. 39 Abs. 1, 40, 46, 47 Abs. 2, 100 Abs. 2 Bst. c)
 
 Kennzeichnung von Stoffen und Zubereitungen
@@ -4019,17 +4037,17 @@ Gesundheitsschädlich
 
 Ätzend
 
-178
+179
+
+58
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 28. Febr. 2007 (AS 2007 821). Bereinigt
 gemäss Ziff. II Abs. 1 der V vom 14. Jan. 2009 (AS 2009 401) und vom 10. Nov. 2010, in
 Kraft seit 1. Dez. 2010 (AS 2010 5223).
 
-57
+Chemikalienverordnung
 
 813.11
-
-Chemikalien
 
 Xi
 
@@ -4097,10 +4115,11 @@ Bildet hoch empfindliche explosionsgefährliche Metallverbindungen.
 R5
 
 Beim Erwärmen explosionsfähig.
+59
 
-58
+813.11
 
-Chemikalienverordnung
+Chemikalien
 
 R6
 
@@ -4117,8 +4136,6 @@ Feuergefahr bei Berührung mit brennbaren Stoffen.
 R9
 
 Explosionsgefahr bei Mischung mit brennbaren Stoffen.
-
-813.11
 
 R 10
 
@@ -4236,11 +4253,10 @@ Reizt die Haut.
 R 39
 
 Ernste Gefahr irreversiblen Schadens.
-59
 
-813.11
+60
 
-Chemikalien
+Chemikalienverordnung
 
 R 40
 
@@ -4257,6 +4273,8 @@ Sensibilisierung durch Einatmen möglich.
 R 43
 
 Sensibilisierung durch Hautkontakt möglich.
+
+813.11
 
 R 44
 
@@ -4367,12 +4385,11 @@ R 15/29
 
 Reagiert mit Wasser unter Bildung giftiger und hochentzündlicher
 Gase.
-
-60
-
-Chemikalienverordnung
+61
 
 813.11
+
+Chemikalien
 
 R 20/21
 
@@ -4485,11 +4502,12 @@ R 39/28
 
 Sehr giftig: ernste Gefahr irreversiblen Schadens durch
 Verschlucken.
-61
+
+62
+
+Chemikalienverordnung
 
 813.11
-
-Chemikalien
 
 R 39/26/27
 
@@ -4579,11 +4597,11 @@ durch Berührung mit der Haut und durch Verschlucken.
 
 R 48/23/24/25 Giftig: Gefahr ernster Gesundheitsschäden bei längerer Exposition
 durch Einatmen, Berührung mit der Haut und durch Verschlucken.
-62
-
-Chemikalienverordnung
+63
 
 813.11
+
+Chemikalien
 
 R 50/53
 
@@ -4657,15 +4675,16 @@ Wahl der R-Sätze
 
 a.
 
+64
+
 Gesundheitsgefahren:
 1. R-Sätze, die dem durch ein Symbol dargestellten Gefährlichkeitsmerkmal entsprechen,
 2. R-Sätze, die anderen Gefährlichkeitsmerkmalen entsprechen, die nicht
 durch ein Symbol dargestellt sind;
-63
+
+Chemikalienverordnung
 
 813.11
-
-Chemikalien
 
 b.
 
@@ -4715,9 +4734,6 @@ Ausnahmen
 
 Verpackungen von nicht mehr als 125 ml Inhalt in Verkehr gebracht werden und
 die:
-
-64
-
 a.
 
 als reizend, leichtentzündlich, entzündlich oder brandfördernd eingestuft
@@ -4727,9 +4743,11 @@ b.
 
 als gesundheitsschädlich eingestuft und nicht für jedermann erhältlich sind.
 
-Chemikalienverordnung
+65
 
 813.11
+
+Chemikalien
 
 2 Die Angabe der entsprechenden R-Sätze ist nicht erforderlich für Zubereitungen,
 
@@ -4840,11 +4858,12 @@ Bezeichnung(en) vom Hersteller anzugeben).
 S 24
 
 Berührung mit der Haut vermeiden.
-65
+
+66
+
+Chemikalienverordnung
 
 813.11
-
-Chemikalien
 
 S 25
 
@@ -4959,11 +4978,11 @@ S 56
 Dieses Produkt und seinen Behälter der Problemabfallentsorgung
 zuführen.
 
-66
-
-Chemikalienverordnung
+67
 
 813.11
+
+Chemikalien
 
 S 57
 
@@ -5057,11 +5076,11 @@ S 24/25
 
 Berührung mit den Augen und der Haut vermeiden.
 
-67
+68
+
+Chemikalienverordnung
 
 813.11
-
-Chemikalien
 
 S 27/28
 
@@ -5110,7 +5129,7 @@ Zuordnung der S-Sätze
 1 Gefährliche Stoffe und Zubereitungen müssen entsprechend ihrer Einstufung mit
 
 den zutreffenden S-Sätzen gekennzeichnet werden. Die Auswahl der S-Sätze richtet
-sich nach Anhang VI der Richtlinie 67/548/EWG179.
+sich nach Anhang VI der Richtlinie 67/548/EWG180.
 2 Offiziell
 
 eingestufte Stoffe müssen mit den behördlich zugeordneten S-Sätzen
@@ -5130,9 +5149,7 @@ keine Gefahr dar.
 
 Folgendes:
 
-179
-
-68
+180
 
 a.
 
@@ -5144,11 +5161,12 @@ Der S-Satz S 2 ist für alle anderen als unter Buchstabe a genannten gefährlich
 
 Vgl. dazu die Fussnote zu Art. 3.
 
-Chemikalienverordnung
-
-c.
+69
 
 813.11
+c.
+
+Chemikalien
 
 Der S-Satz S 46 ist für alle unter Buchstabe b genannten Stoffe und Zubereitungen obligatorisch, es sei denn, eine Gefahr des Verschluckens – insbesondere bei Kindern – ist nicht zu befürchten.
 
@@ -5203,6 +5221,9 @@ sind.
 2 In jedem Fall sind die gefährlichen Stoffe anzugeben, die zu folgender Einstufung
 
 der Zubereitung geführt haben:
+
+70
+
 a.
 
 krebserzeugend;
@@ -5219,11 +5240,9 @@ d.
 
 sehr giftig, giftig oder gesundheitsschädlich auf Grund von nichtletalen Wirkungen nach einmaliger Exposition;
 
-69
+Chemikalienverordnung
 
 813.11
-
-Chemikalien
 
 e.
 
@@ -5275,7 +5294,7 @@ den Grenzwert Xn, der bei der offiziellen Einstufung festgelegt worden ist;
 b.
 
 sofern eine Festlegung nach Buchstabe a nicht vorhanden ist: den Grenzwert
-Xn nach Anhang II Teil B der Richtlinie 1999/45/EG des Europäischen Parlaments und des Rates vom 31. Mai 1999180 zur Angleichung der Rechtsund Verwaltungsvorschriften der Mitgliedstaaten für die Einstufung, Verpackung und Kennzeichnung gefährlicher Zubereitungen (Richtlinie
+Xn nach Anhang II Teil B der Richtlinie 1999/45/EG des Europäischen Parlaments und des Rates vom 31. Mai 1999181 zur Angleichung der Rechtsund Verwaltungsvorschriften der Mitgliedstaaten für die Einstufung, Verpackung und Kennzeichnung gefährlicher Zubereitungen (Richtlinie
 1999/45/EG).
 
 5 Für Zubereitungen mit dem Gefahrensymbol C müssen nur diejenigen Stoffe mit
@@ -5284,9 +5303,7 @@ dem Gefahrensymbol C berücksichtigt und unter Vorbehalt von Absatz 3 angegeben
 werden, deren Konzentration den folgenden untersten Konzentrationsgrenzwert
 (Grenzwert Xi) erreicht oder überschreitet:
 
-180
-
-70
+181
 
 a.
 
@@ -5300,12 +5317,14 @@ den Grenzwert Xi nach Anhang II Teil B der Richtlinie 1999/45/EG.
 ABl. L 200 vom 30.7.1999, S. 1, zuletzt geändert durch die Richtlinie 2006/8/EG
 (ABl. L 19 vom 24.01.2006, S. 12).
 
-Chemikalienverordnung
+71
+
+813.11
 
 5
 5.1
 
-813.11
+Chemikalien
 
 Bestimmungen für Zubereitungen mit
 besonderen Gefahren
@@ -5352,26 +5371,26 @@ verwendet werden, müssen mit folgendem Hinweis gekennzeichnet sein: «Achtung!
 Enthält Cadmium. Bei der Anwendung entstehen gefährliche Dämpfe. Anweisung
 des Herstellers beachten. Sicherheitsanweisungen einhalten.»
 
-71
+72
 
-813.11
+Chemikalienverordnung
 
 5.6
 
-Chemikalien
+813.11
 
 Zubereitungen in Aerosolform
 
 1 Für Aerosolpackungen, die nicht in den Geltungsbereich des Lebensmittelgesetzes
 
-vom 9. Oktober 1992181 fallen, gelten zusätzlich zu den Bestimmungen dieser Verordnung die Artikel 1, 2 und 8 Absatz 1a sowie die einleitende Bestimmung der
-Ziffer 2, der Ziffern 2.2 und 2.3 des Anhangs der Richtlinie 75/324/EWG182.
+vom 9. Oktober 1992182 fallen, gelten zusätzlich zu den Bestimmungen dieser Verordnung die Artikel 1, 2 und 8 Absatz 1a sowie die einleitende Bestimmung der
+Ziffer 2, der Ziffern 2.2 und 2.3 des Anhangs der Richtlinie 75/324/EWG183.
 2 Bei nicht gefährlichen Aerosolpackungen im Sinne von Artikel 3 dieser Verord-
 
 nung müssen der Name und die Adresse der Herstellerin angegeben werden. Bei
 Einfuhr der Druckgaspackung aus einem EWR-Mitgliedsstaat kann der Name der
 Herstellerin durch den Namen der für das Inverkehrbringen im EWR zuständigen
-Person gemäss Artikel 10 Ziffer 2.2 der Richtlinie 1999/45/EG183 ersetzt werden.
+Person gemäss Artikel 10 Ziffer 2.2 der Richtlinie 1999/45/EG184 ersetzt werden.
 
 5.7
 
@@ -5407,21 +5426,21 @@ Zubereitungen, die nicht als gefährlich eingestuft sind, jedoch mindestens eine
 gefährlichen Stoff enthalten, und die nicht für jedermann erhältlich sind, müssen mit
 folgendem Hinweis gekennzeichnet sein: «Sicherheitsdatenblatt auf Anfrage für
 berufsmässige Benutzer erhältlich.»
-181
 182
 183
-
-72
+184
 
 SR 817.0
 Vgl. dazu die Fussnote zu Art. 37 Abs. 4.
 Vgl. dazu die Fussnote zu Art. 12 Abs. 1.
 
-Chemikalienverordnung
+73
+
+813.11
 
 5.10
 
-813.11
+Chemikalien
 
 Zubereitungen, die einen Stoff enthalten,
 dem der R-Satz R 67 zugeordnet ist
@@ -5472,13 +5491,13 @@ Enthält eine Zubereitung einen Stoff, dem der R-Satz R 33 zugeordnet ist, so mu
 sie mit dem R-Satz R 33 gekennzeichnet sein, sofern dieser Stoff in einer Konzentration von mindestens 1 Prozent enthalten ist; vorbehalten bleiben andere in der
 offiziellen Einstufung (Art. 9) vorgegebene Konzentrationsgrenzen.
 
-73
+74
 
 813.11
 
-5.14
+Chemikalienverordnung
 
-Chemikalien
+5.14
 
 Zubereitungen, die einen Stoff enthalten,
 dem der R-Satz R 64 zugeordnet ist
@@ -5529,15 +5548,15 @@ packung müssen so gestaltet sein, dass sich das Gefahrensymbol und sein Untergr
 erfüllt, wenn sie den einschlägigen Vorschriften von Anhang VI der Richtlinie
 67/548/EWG entsprechen.
 
-74
+75
 
 813.11
-
-Chemikalienverordnung
 
 7
 7.1
 Ziffer
+
+Chemikalien
 
 Freiwillige Kennzeichnung
 Hinweise auf Gefahren für die Umwelt
@@ -5551,8 +5570,6 @@ Grundwassergefährdung
 
 7.2
 Ziffer
-
-Beispiele von Aufschriften
 
 Nicht in aufgehende oder offene Blüten
 spritzen.
@@ -5582,18 +5599,22 @@ Kann mit den Siedlungsabfällen der Kehrichtabfuhr übergeben werden.
 
 Siedlungsabfälle
 
-75
+76
+
+Beispiele von Aufschriften
 
 813.11
 
-Ziffer
+Chemikalienverordnung
 
-Chemikalien
+Ziffer
 
 Piktogramme
 
 7.2.2
 Sonderabfälle
+
+Beispiele von Aufschriften
 
 Als Sonderabfall der Firma …… übergeben.
 Als Sonderabfall der Verkaufsstelle zurückgeben.
@@ -5612,17 +5633,16 @@ leeren, sondern der Verkaufs- oder Abfallsammelstelle zurückgeben.
 Verbot der Beseitigung
 über die Kanalisation
 
-76
-
-Beispiele von Aufschriften
-
 Bemerkung: Aus der Aufschrift muss die
 empfohlene Beseitigung ersichtlich sein.
 
-Chemikalienverordnung
+77
 
 813.11
-Anhang 2184
+
+Chemikalien
+
+Anhang 2185
 (Art. 53)
 
 Anforderungen an das Sicherheitsdatenblatt
@@ -5647,7 +5667,9 @@ Stoff-/Zubereitungs- und Firmenbezeichnung
 
 1 Anzugeben sind:
 
-184
+185
+
+78
 
 a.
 
@@ -5675,11 +5697,9 @@ Fassung gemäss Ziff. II Abs. 2 der V vom 14. Jan. 2009 (AS 2009 401). Bereinigt
 gemäss Ziff. II Abs. 1 der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
 (AS 2010 5223).
 
-77
+Chemikalienverordnung
 
 813.11
-
-Chemikalien
 
 2 Werden dem Sicherheitsdatenblatt die Expositionsszenarien beigefügt, so sind alle
 
@@ -5716,24 +5736,22 @@ erkennen können.
 
 Bestandteile einer gefährlichen Zubereitung müssen mit ihren Konzenrationen oder Konzentrationsbereichen angegeben werden:
 
-185
 186
 187
 188
-
-78
+189
 
 a.
 
 gesundheitsgefährdende und umweltgefährliche Stoffe, sobald ihr Gehalt in
-der Zubereitung die in Artikel 3 Absatz 3 der Richtlinie 1999/45/EG185 festgelegten Grenzwerte erreicht oder übersteigt, falls nicht in der offiziellen
+der Zubereitung die in Artikel 3 Absatz 3 der Richtlinie 1999/45/EG186 festgelegten Grenzwerte erreicht oder übersteigt, falls nicht in der offiziellen
 Einstufung (Art. 9) oder in Anhang II, III oder V der Richtlinie 1999/45/EG
 niedrigere Grenzwerte vorgegeben sind;
 
 b.
 
-Stoffe, für die in der Richtlinie 2000/39/EG186, 2006/15/EG187 oder
-2009/161/EU188 ein Grenzwert für die Exposition am Arbeitsplatz festgelegt
+Stoffe, für die in der Richtlinie 2000/39/EG187, 2006/15/EG188 oder
+2009/161/EU189 ein Grenzwert für die Exposition am Arbeitsplatz festgelegt
 ist.
 
 c.
@@ -5746,9 +5764,11 @@ Vgl. dazu die Fussnote zu Art. 52 Bst. g.
 Vgl. dazu die Fussnote zu Art. 52 Bst. g.
 Vgl. dazu die Fussnote zu Art. 52 Bst. g.
 
-Chemikalienverordnung
+79
 
 813.11
+
+Chemikalien
 
 3 Bei als nicht gefährlich eingestuften Zubereitungen müssen folgende Bestandteile
 
@@ -5768,7 +5788,7 @@ sind;
 
 c.
 
-PBT- oder vPvB-Stoffe, wenn sie in einer Einzelkonzentration von  1,0
+PBT- oder vPvB-Stoffe, wenn sie in einer Einzelkonzentration von  0,1
 Gewichtsprozent enthalten sind.
 
 4 Für Stoffe, die nach den Absätzen 2 und 3 im Sicherheitsdatenblatt aufzuführen
@@ -5784,8 +5804,8 @@ die gefährlichen physikalisch-chemischen Eigenschaften;
 
 c.
 
-gegebenenfalls die CAS189-, EINECS190- oder ELINCS191-Nummer und die
-IUPAC192-Bezeichnung.
+gegebenenfalls die CAS190-, EINECS191- oder ELINCS192-Nummer und die
+IUPAC193-Bezeichnung.
 
 5 Gefährdet die Angabe der chemischen Bezeichnung der Stoffe, die nach den Ab-
 
@@ -5794,27 +5814,27 @@ Rezeptur der Zubereitung, so kann die Herstellerin diese Stoffe mit einem Ersatz
 Festlegung des Ersatznamens richtet sich nach Anhang VI Teil B der Richtlinie
 1999/45/EG.
 
-189
+190
 
 Vom Chemical Abstract Service (CAS) festgelegte Nummer, um die Identifizierung der
 Stoffe zu erleichtern.
-190 European inventory of existing commercial chemical substances / Europäisches Verzeichnis der auf dem Markt vorhandenen chemischen Stoffe. ABl. C 146 A vom
+191 European inventory of existing commercial chemical substances / Europäisches Verzeichnis der auf dem Markt vorhandenen chemischen Stoffe. ABl. C 146 A vom
 15.6.1990, S. 1, berichtigt in ABl. C 54 vom 1.3.2002, S. 13). Der Text des EINECS kann
 bei der Anmeldestelle für Chemikalien, 3003 Bern kostenlos eingesehen oder unter der
 Internetadresse http://ecb.jrc.ec.europa.eu/esis/index.php?PGM=ein abgerufen werden.
-191 European List of Notified Chemical Substances/Europäische Liste der angemeldeten
+192 European List of Notified Chemical Substances/Europäische Liste der angemeldeten
 chemischen Stoffe. Mitteilung der Kommission an das Europäische Parlament – Sechste
 Veröffentlichung von Elincs (gemäss Art. 21 der Richtlinie 67/548/EWG), KOM (2003)
 642 endg.
-192 International Union of Pure and Applied Chemistry.
+193 International Union of Pure and Applied Chemistry.
 
-79
+80
 
-813.11
-
-Chemikalien
+Chemikalienverordnung
 
 4
+
+813.11
 
 Erste-Hilfe-Massnahmen
 
@@ -5866,9 +5886,6 @@ Massnahmen bei unbeabsichtigter Freisetzung
 1 Je nach Stoff oder Zubereitung sind folgende Angaben über Massnahmen bei
 
 unbeabsichtigter Freisetzung zu machen:
-
-80
-
 a.
 
 personenbezogene Vorsichtsmassnahmen wie Entfernen von Zündquellen,
@@ -5887,9 +5904,11 @@ von Gas und Rauch mit Wasser, Verdünnung; ausserdem ist möglicherweise
 auf Mittel, die keinesfalls verwendet werden dürfen, oder auf geeignete
 Neutralisierungsmittel hinzuweisen, z.B. «keinesfalls verwenden», «neutralisieren mit».
 
-Chemikalienverordnung
+81
 
 813.11
+
+Chemikalien
 
 2 Gegebenenfalls ist auf die Expositionsbegrenzung und persönliche Schutzausrüs-
 
@@ -5935,14 +5954,14 @@ Bei Stoffen und Zubereitungen, die für bestimmte Verwendungszwecke in Verkehr
 gebracht werden, sind Empfehlungen für einen sicheren Umgang hinsichtlich dieser
 Verwendungszwecke anzugeben.
 
-81
+82
 
-813.11
+Chemikalienverordnung
 
 8
 8.1
 
-Chemikalien
+813.11
 
 Expositionsbegrenzung und persönliche Schutzausrüstung
 Expositionsgrenzwerte
@@ -5950,7 +5969,7 @@ Expositionsgrenzwerte
 1 Anzugeben sind spezifische zu überwachende Parameter wie Grenzwerte für die
 
 Exposition am Arbeitsplatz und biologische Grenzwerte. Die Grenzwerte der in der
-Grenzwertliste193 der SUVA aufgeführten gesundheitsgefährdenden Stoffe müssen
+Grenzwertliste194 der SUVA aufgeführten gesundheitsgefährdenden Stoffe müssen
 angegeben werden. Es ist über die aktuellen empfohlenen Überwachungs- bzw.
 Beobachtungsverfahren zu informieren. Im Falle von Zubereitungen müssen die
 Werte für diejenigen Bestandteile angegeben werden, die nach Ziffer 3 im Sicherheitsdatenblatt anzugeben sind.
@@ -5978,11 +5997,8 @@ in Ziffer 7.1 empfohlenen Massnahmen ergänzen.
 3 Ist eine persönliche Schutzausrüstung erforderlich, so ist genau anzugeben, welche
 
 Ausrüstung einen angemessenen Schutz gewährleistet. Dabei ist die Verordnung
-vom 19. Mai 2010194 über die Produktesicherheit zu berücksichtigen und auf die
+vom 19. Mai 2010195 über die Produktesicherheit zu berücksichtigen und auf die
 entsprechenden CEN-Normen Bezug zu nehmen:
-
-193
-
 a.
 
 Atemschutz: Bei gefährlichen Gasen, Dämpfen oder Staub ist auf die geeignete Schutzausrüstung wie beispielsweise umluftunabhängige Atemschutzgeräte, geeignete Masken und Filter hinzuweisen.
@@ -5992,16 +6008,18 @@ b.
 Handschutz: Anzugeben ist die Art der bei der Handhabung des Stoffes oder
 der Zubereitung erforderlichen Schutzhandschuhe, einschliesslich Handschuhmaterial und Durchdringungszeit des Handschuhmaterials in Abhängigkeit von Stärke und Dauer der Hautexposition. Falls erforderlich, sind zusätzliche Hand- und Hautschutzmassnahmen anzugeben.
 
+194
+
 Die Broschüre «Grenzwerte am Arbeitsplatz» kann bei der Suva, Postfach, 6002 Luzern
 gegen Verrechnung bezogen oder unter der Internetadresse www.suva.ch abgerufen
 werden.
-194 SR 930.111
+195 SR 930.111
 
-82
-
-Chemikalienverordnung
+83
 
 813.11
+
+Chemikalien
 
 c.
 
@@ -6077,6 +6095,8 @@ Verteilungskoeffizient n-Octanol/Wasser;
 m. Viskosität;
 n.
 
+84
+
 Dampfdichte;
 
 o.
@@ -6087,11 +6107,9 @@ p.
 
 sonstige Angaben: anzugeben sind sicherheitsrelevante Parameter wie Mischbarkeit, Leitfähigkeit, Schmelzpunkt/Schmelzbereich, Gasgruppe, Selbstentzündungstemperatur.
 
-83
+Chemikalienverordnung
 
 813.11
-
-Chemikalien
 
 2 Wird bei den Eigenschaften nach Absatz 1 Buchstaben f–h nicht auf eine gefähr-
 
@@ -6131,9 +6149,6 @@ Gefährliche Zersetzungsprodukte
 
 Anzugeben sind gefährliche Stoffe, die bei der Zersetzung eines Stoffs in kritischen
 Mengen entstehen können. Insbesondere sind anzugeben:
-
-84
-
 a.
 
 die Notwendigkeit von Stabilisatoren und ihr Vorhandensein;
@@ -6155,11 +6170,13 @@ e.
 
 mögliche Zersetzung zu instabilen Produkten.
 
-Chemikalienverordnung
+85
+
+813.11
 
 11
 
-813.11
+Chemikalien
 
 Angaben zur Toxikologie
 
@@ -6221,11 +6238,11 @@ Verwendungsarten des Stoffes oder der Zubereitung. Derartige Angaben sind auch
 für gefährliche Produkte zu machen, die bei der Zersetzung des Stoffes oder der
 Zubereitung entstehen. Folgende Eigenschaften sind zu berücksichtigen:
 
-85
+86
+
+Chemikalienverordnung
 
 813.11
-
-Chemikalien
 
 a.
 
@@ -6273,13 +6290,13 @@ umweltrelevante Angaben enthalten. Insbesondere sollten unter den Ziffern 6, 7, 
 14 und 15 Hinweise zur kontrollierten Freisetzung, zu Massnahmen bei ungewollter
 Freisetzung, zum Transport und zur Entsorgung gegeben werden.
 
-86
-
-Chemikalienverordnung
-
-13
+87
 
 813.11
+
+Chemikalien
+
+13
 
 Hinweise zur Entsorgung
 
@@ -6291,8 +6308,8 @@ sichere Handhabung gegeben werden.
 2 Anzugeben sind die geeigneten Entsorgungsverfahren für den Stoff oder die Zube-
 
 reitung sowie für verunreinigtes Verpackungsmaterial (stoffliche Verwertung,
-Verbrennung, Deponie usw.). Dabei sind die Bestimmungen der Umweltschutzgesetzgebung, namentlich der Technischen Verordnung vom 10. Dezember 1990195
-über Abfälle und der Verordnung vom 22. Juni 2005196 über den Verkehr mit Abfällen, zu beachten.
+Verbrennung, Deponie usw.). Dabei sind die Bestimmungen der Umweltschutzgesetzgebung, namentlich der Technischen Verordnung vom 10. Dezember 1990196
+über Abfälle und der Verordnung vom 22. Juni 2005197 über den Verkehr mit Abfällen, zu beachten.
 
 14
 
@@ -6328,8 +6345,10 @@ Sonstige Angaben
 
 Anzugeben sind alle sonstigen Informationen, die für die Sicherheit, den Gesundheitsschutz und den Umweltschutz von Bedeutung sein können, insbesondere:
 
-195
 196
+197
+
+88
 
 a.
 
@@ -6343,13 +6362,9 @@ Schulungshinweise;
 SR 814.600
 SR 814.610
 
-87
+Chemikalienverordnung
 
 813.11
-
-88
-
-Chemikalien
 
 c.
 
@@ -6364,11 +6379,13 @@ e.
 Quellen der wichtigsten Daten, die zur Erstellung des Sicherheitsdatenblatts
 verwendet wurden.
 
+89
+
 813.11
 
-Chemikalienverordnung
+Chemikalien
 
-Anhang 3197
+Anhang 3198
 (Art. 16a, 17 Abs. 2, 18 Abs. 2 Bst. b, 60 Abs. 1)
 
 Technisches Dossier
@@ -6427,22 +6444,22 @@ Mengen eines Stoffs.
 
 Bezeichnung des Stoffes
 
-Es sind Angaben zum Stoff zu liefern gemäss Ziffer 2 von Anhang VI der Verordnung (EG) Nr. 1907/2006198.
+Es sind Angaben zum Stoff zu liefern gemäss Ziffer 2 von Anhang VI der Verordnung (EG) Nr. 1907/2006199.
 
-197
+198
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 14. Jan. 2009 (AS 2009 401 1135). Bereinigt
 gemäss Ziff. II Abs. 1 der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
 (AS 2010 5223).
-198 Vgl. dazu die Fussnote zu Art. 6a Ziff. 1.
+199 Vgl. dazu die Fussnote zu Art. 6a Ziff. 1.
 
-89
+90
 
-813.11
+Chemikalienverordnung
 
 3
 
-Chemikalien
+813.11
 
 Angaben zu Herstellung und Verwendung
 
@@ -6516,16 +6533,15 @@ Für Stoffe mit einer massgebenden Menge nach Artikel 16a zwischen 1 und
 10 Tonnen sind folgende expositionsbezogene Angaben zu liefern:
 a.
 
-90
-
 Hauptverwendungskategorien:
 1. industrielle Verwendung,
 2. gewerbliche Verwendung,
 3. Verwendung durch Verbraucherinnen und Verbraucher;
-
-Chemikalienverordnung
+91
 
 813.11
+
+Chemikalien
 
 b.
 
@@ -6563,6 +6579,9 @@ Buchstabe a aufgeführten Angaben, zu den Angaben nach Ziffer 7 des Anhangs IX d
 Toxikologische Angaben
 
 Es sind qualifizierte Prüfungszusammenfassungen einzureichen:
+
+92
+
 a.
 
 bei Mengen von 1 Tonne oder mehr pro Jahr: zu den Angaben nach Ziffer 8
@@ -6585,13 +6604,11 @@ bei Mengen von 1000 Tonnen oder mehr pro Jahr: zusätzlich zu den unter
 Buchstaben a–c aufgeführten Angaben, zu den Angaben nach Ziffer 8 des
 Anhangs X der Verordnung (EG) Nr. 1907/2006.
 
-91
-
-813.11
+Chemikalienverordnung
 
 9
 
-Chemikalien
+813.11
 
 Ökotoxikologische Informationen
 
@@ -6625,9 +6642,6 @@ Verzicht auf gewisse Prüfungen
 Es ist möglich, auf gewisse unter Ziffer 7–9 aufgeführte Versuche zu verzichten,
 wenn nach Anwendung der Kriterien gemäss Anhang XI der Verordnung (EG)
 Nr. 1907/2006:
-
-92
-
 a.
 
 die Prüfungen aus wissenschaftlicher Sicht nicht nötig erscheinen;
@@ -6640,27 +6654,23 @@ c.
 
 die Beurteilung der Exposition den Verzicht auf gewisse Versuche ermöglicht.
 
-Chemikalienverordnung
-
-813.11
-
-Anhang 4199
-(Art. 52 Bst. c, 63 Abs. 1 Bst. b, 64 Abs. 1 Bst. d Ziff. 3 und 76 Bst. c )
-
-Verzeichnis der zulassungspflichtigen Stoffe, übernommen
-aus Anhang XIV der Verordnung (EG) Nr. 1907/2006
-Dieses Verzeichnis entspricht Anhang XIV der Verordnung (EG) Nr. 1907/2006200.
-
-199
-
-Eingefügt durch Ziff. II Abs. 3 der V vom 14. Jan. 2009 (AS 2009 401). Fassung gemäss
-Ziff. II Abs. 2 der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010 (AS 2010 5223).
-200 Vgl. dazu die Fussnote zu Art. 6a Ziff. 1.
-
 93
 
 813.11
 
-94
-
 Chemikalien
+
+Anhang 4200
+(Art. 52 Bst. c, 63 Abs. 1 Bst. b, 64 Abs. 1 Bst. d Ziff. 3 und 76 Bst. c )
+
+Verzeichnis der zulassungspflichtigen Stoffe, übernommen
+aus Anhang XIV der Verordnung (EG) Nr. 1907/2006
+Dieses Verzeichnis entspricht Anhang XIV der Verordnung (EG) Nr. 1907/2006201.
+
+200
+
+Eingefügt durch Ziff. II Abs. 3 der V vom 14. Jan. 2009 (AS 2009 401). Fassung gemäss
+Ziff. II Abs. 2 der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010 (AS 2010 5223).
+201 Vgl. dazu die Fussnote zu Art. 6a Ziff. 1.
+
+94
