@@ -1,121 +1,62 @@
 ---
 jurisdiction: "OW"
 number: "832.12"
-title: "Spitalabkommen über die Behandlung von Engelberger Patientinnen und Patienten im Kantonsspital Nidwalden"
+title: "Kantonsratsbeschluss über die Genehmigung des Spitalabkommens mit dem Kanton Nidwalden über die Behandlung von Engelberger Patientinnen und Patienten im Kantonsspital Nidwalden (Spitalabkommen Engelberg)"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/65404/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/222584/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12660"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-832.12
-Spitalabkommen
-über die Behandlung von Engelberger Patientinnen
-und Patienten im Kantonsspital Nidwalden
-(Spitalabkommen Engelberg) 1
-vom 16. Dezember 19962
+Kantonsratsbeschluss über die Genehmigung des Spitalabkommens mit dem Kanton Nidwalden über die Behandlung von Engelberger Patientinnen und Patienten im Kantonsspital Nidwalden (Spitalabkommen Engelberg)
 
-Art. 1
+vom 21. März 19971
 
-Zweck und Geltungsbereich
+Der Kantonsrat des Kantons Obwalden,
 
-1
+gestützt auf Artikel 5 Absatz 2 des Gesundheitsgesetzes vom 20. Oktober 19912,
 
-Dieses Abkommen regelt die Aufnahme, die Kosten und die
-Rechnungsstellung für die stationäre Behandlung von Patientinnen und
-Patienten mit zivilrechtlichem Wohnsitz in Engelberg auf der Allgemeinen
-Abteilung des Kantonsspitals Nidwalden.
-2
+beschliesst:
 
-Dieses Abkommen gilt nur für Patientinnen und Patienten, die lediglich
-gemäss der obligatorischen Krankenpflegeversicherung nach dem Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG)3 versichert
-sind.
-Art. 2
+1. Das Spitalabkommen betreffend die Behandlung von Engelberger Patientinnen und Patienten auf der Allgemeinen Abteilung im Kantonsspital Nidwalden (Spitalabkommen Engelberg) vom 16. Dezember 19963 wird genehmigt.
 
-Aufnahme
+2. Der Regierungsrat wird ermächtigt, die Vereinbarung veränderten Verhältnissen anzupassen oder gegebenenfalls zu kündigen.4
 
-1
-Für die Aufnahme von Patientinnen und Patienten aus Engelberg muss
-beim Finanzdepartement4 des Kantons Obwalden keine Kostengutsprache
-eingeholt werden.
-2
+Vereinbarung über die Behandlung von Engelberger Patientinnen und Patienten im Kantonsspital Nidwalden (Spitalabkommen Engelberg)
 
-Bezüglich der Aufnahmepriorität sind Patientinnen und Patienten mit
-zivilrechtlichem Wohnsitz in Engelberg den Nidwaldner Patientinnen und
-Patienten gleichgestellt.
-Art. 3
+vom 29. November 20115
 
-Leistungsangebot
+Der Regierungsrat des Kantons Obwalden,
 
-Patientinnen und Patienten mit zivilrechtlichem Wohnsitz in Engelberg steht
-grundsätzlich das ganze Leistungsangebot des Kantonsspitals Nidwalden
-zur Verfügung.
-Art. 45
+gestützt auf Ziffer 2 des Kantonsratsbeschlusses über die Genehmigung des Spitalabkommens mit dem Kanton Nidwalden über die Behandlung von Engelberger Patientinnen und Patienten im Kantonsspital Nidwalden (Spitalabkommen Engelberg) vom 21. März 19976,
 
-Leistungsvergütung
+und
 
-1
+das Kantonsspital Nidwalden
 
-Die Leistungen werden pauschal je Pflegetag verrechnet. Der Ein- und
-Austrittstag gilt je als ganzer Pflegetag.
-2
+vereinbaren:
 
-Die Tagespauschale berechnet sich als konstanter Anteil von 56 Prozent
-der jeweils geltenden Tagestaxe für ausserkantonale Patientinnen und
-Patienten.
-3
+###### Art. 1 Leistungsangebot
 
-Diese Tagespauschale gilt für Erwachsene, Kinder und kranke Säuglinge.
+Patientinnen und Patienten mit zivilrechtlichem Wohnsitz in Engelberg, die nach einer schweizerischen Sozialversicherung obligatorisch kranken- oder unfallversichert sind und für welche gemäss Art. 41a KVG7 eine Aufnahmepflicht besteht, steht grundsätzlich das ganze Leistungsangebot des Kantonsspitals Nidwalden zur Verfügung.
 
-Art. 56
+###### Art. 2 Aufnahme
 
-Anpassung der Tagespauschale
+Bezüglich der Aufnahmepriorität sind Patientinnen und Patienten mit zivilrechtlichem Wohnsitz im Kanton Obwalden den Nidwaldner Patientinnen und Patienten gleichgestellt.
 
-Bei ausgewiesenen Abweichungen oder bei Änderungen der ausserkantonalen Tarifgrundlagen kann die Tagespauschale im gegenseitigen
-Einverständnis durch die Vertragsparteien angepasst werden.
-Art. 6
+###### Art. 3 Abrechnungs- und Auszahlungsmodalitäten
 
-Rechnungsstellung
+Das Kantonsspital Nidwalden stellt dem Finanzdepartement8 Obwalden monatlich Rechnung.
 
-Die Rechnungen werden vom Kantonsspital Nidwalden direkt an die
-Garanten gemäss KVG gerichtet und sind innert 30 Tagen nach deren
-Empfang zu bezahlen. Abzüge irgendwelcher Art sind nicht gestattet.
+###### Art. 4 Vereinbarungsdauer
 
-Spitalabkommen Engelberg
+Diese Vereinbarung gilt ab dem 1. Januar 2012 für unbestimmte Zeit. Sie ersetzt die Vereinbarung vom 16. Dezember 19969.
 
-Art. 7
+###### Art. 5 Auflösung/Kündigung
 
-832.12
+Diese Vereinbarung kann von jedem Vertragspartner unter Wahrung einer sechsmonatigen Frist auf den 31. Dezember gekündigt werden.
 
-Inkrafttreten, Vertragsdauer
-
-Dieses Abkommen tritt rückwirkend auf den 1. Januar 1997 in Kraft und gilt
-auf unbestimmte Zeit.
-Art. 8
-
-Auflösung
-
-Dieses Abkommen kann von jedem Vertragspartner unter Wahrung einer
-sechsmonatigen Frist auf den 30. Juni oder 31. Dezember gekündigt
-werden.
-
-1
-2
-
-3
-4
-5
-6
-
-Titel geändert durch Nachtrag vom 3. Februar 2004
-LB XXIV, 275; geändert durch Nachtrag vom 15. Dezember 1997, in Kraft seit
-1. Januar 1998 (LB XXIV, 442), Nachtrag vom 11. Januar 1999, in Kraft seit 1. Januar
-1999 (LB XXV, 180), Nachtrag vom 17. Dezember 2002, in Kraft seit 1. Januar 2003
-(ABl 2002, 1614), und Nachtrag vom 3. Februar 2004, in Kraft rückwirkend seit
-1. Januar 2004 (ABl 2004, 222)
-SR 832.10
-Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des
-Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst
-Fassung gemäss Nachtrag vom 3. Februar 2004
-Fassung gemäss Nachtrag vom 3. Februar 2004
+[^1]: OGS 1997, 69 2 GDB 810.1 3 GDB 832.12; siehe Fn 4 4 Der Regierungsrat hat der geänderten Vereinbarung vom 29. November 2011 zugestimmt (OGS 2011, 84)
+[^2]: OGS 2011, 84 6 GDB 832.121 7 SR 832.10
+[^3]: Die Aufgaben des Finanzdepartements wurden auf den 1. Juli 2022 dem Sicherheits- und Sozialdepartement übertragen (OGS 2022, 20) 9 GDB 832.12
