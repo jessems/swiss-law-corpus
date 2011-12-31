@@ -3,61 +3,68 @@ jurisdiction: "VS"
 number: "413.10"
 title: "Gesetz betreffend die Festsetzung des Beitrages der Gemeinden, die Sitz von Kollegien und kantonalen Bildungsanstalten sind"
 lang: "fr"
-version: "1965-11-12"
-source: "https://www.lexfind.ch/tolv/94098/fr"
+version: "2012-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/413.10/versions/1271/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18684"
-format: "pdf"
+format: "lexwork"
 ---
 
 413.10
--1-
 
-Loi
-fixant la contribution des communes du siège
-des collèges et établissements cantonaux
-du 12 novembre 1965
+Loi<br>fixant la contribution des communes du siège des collèges et établissements cantonaux
+
+du 12.11.1965 (état 01.01.2012)
 
 Le Grand Conseil du canton du Valais
-vu l'article 27 de la Constitution cantonale du 8 mars 1907;
-vu les articles 71 et 94 de la loi du 4 juillet 1962 sur l'instruction publique;
+
+vu l'article 27 de la Constitution cantonale;
+
+vu les articles 71 et 94 de la loi sur l'instruction publique du 4 juillet 1962;
+
 sur proposition du Conseil d'Etat,
+
 ordonne:
 
-Article premier
-Sont considérés comme collèges et établissements cantonaux tous les établissements de l'enseignement secondaire du second degré dans lesquels la gratuité de l'enseignement est assurée.
-Art. 2
-Ces établissements sont:
+###### Art. 1
 
-A. Section classique
-Garçons: Brigue, collège Spiritus Sanctus; Saint-Maurice, collège; Sion, collège.
-Filles: Monthey, pensionnat Saint-Joseph, troisième et quatrième; SaintMaurice, Regina Pacis, cinquième, sixième et septième; Sion, Sainte-Mariedes-Anges, troisième, quatrième, cinquième, sixième et septième.
+<sup>1</sup> Sont considérés comme collèges et établissements cantonaux tous les établissements de l'enseignement secondaire du second degré dans lesquels la gratuité de l'enseignement est assurée.
 
-B. Section commerciale
-Garçons: Brigue, collège Spiritus Sanctus; Martigny, collège Sainte-Marie;
-Saint- Maurice, collège; Sierre, école de commerce; Sion, collège.
-Filles: Brigue, institut Sainte-Ursule; Martigny, institut Sainte-Jeanne-Antide;
-Monthey, pensionnat Saint-Joseph; Saint-Maurice, pensionnat du SacréCœur; Sierre, école des Buissonnets; Sion, école de commerce.
+###### Art. 2 \* …
 
-413.10
--2-
+###### Art. 3 \* Contribution communale à l'investissement
 
-C. Section scientifique
-Garçons: Saint-Maurice, collège; Sion, collège.
-Cette liste peut être complétée par un décret du Grand Conseil en cas d'ouverture de nouvelles écoles répondant aux exigences de l'article premier.
-Art. 3
-La contribution de chaque commune est calculée à raison de 15% des dépenses pour le personnel enseignant et au prorata du nombre d'élèves domiciliés
-sur son territoire.
-Art. 4
-Lorsqu'il s'agit d'un établissement privé auquel l'Etat verse un montant fixé par
-convention, la contribution est calculée sur ce montant à raison de 12%.
-Art. 5
-Chaque contribution annuelle est calculée sur la base des comptes de l'année
-scolaire précédente.
-La première contribution sera exigible en 1966 sur la base des comptes de
-l'année 1964-1965.
-Art. 6
-La présente loi entre en vigueur dès son approbation par le Grand Conseil.
-Ainsi adopté en seconds débats en Grand Conseil, à Sion, le 12 novembre
-1965.
-Le président du Grand Conseil: A. Copt
-Les secrétaires: H. Parchet, W. Perrig
+<sup>1</sup> Les communes où les bâtiments des établissements cantonaux de l’enseignement secondaire du deuxième degré général sont érigés doivent:
+
+- a) fournir gratuitement les terrains nécessaires équipés;
+- b) participer aux coûts d'achat, de construction, d'agrandissement et de rénovation qui touchent la structure et l'enveloppe du bâtiment à raison de dix pour cent;
+- c) le pourcent prévu à la lettre b est en outre applicable en cas de location de locaux nécessaires à l'enseignement.
+
+###### Art. 4 \* …
+
+###### Art. 5 \* …
+
+###### Art. 6
+
+<sup>1</sup> La présente loi entre en vigueur dès son approbation par le Grand Conseil.
+
+RCV RO/AGS 1965 f 188 | d 184
+
+# Tableau des modifications par date de décision
+
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 12.11.1965 | 12.11.1965 | Acte législatif | première version | RO/AGS 1965 f 188 \| d 184 |
+| 15.09.2011 | 01.01.2012 | Art. 2 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 15.09.2011 | 01.01.2012 | Art. 3 | révisé totalement | BO/Abl. 38/2011, 52/2011 |
+| 15.09.2011 | 01.01.2012 | Art. 4 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 15.09.2011 | 01.01.2012 | Art. 5 | abrogé | BO/Abl. 38/2011, 52/2011 |
+
+# Tableau des modifications par disposition
+
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 12.11.1965 | 12.11.1965 | première version | RO/AGS 1965 f 188 \| d 184 |
+| Art. 2 | 15.09.2011 | 01.01.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Art. 3 | 15.09.2011 | 01.01.2012 | révisé totalement | BO/Abl. 38/2011, 52/2011 |
+| Art. 4 | 15.09.2011 | 01.01.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Art. 5 | 15.09.2011 | 01.01.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
