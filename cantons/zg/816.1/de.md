@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "816.1"
 title: "Verordnung über den Vollzug der eidgenössischen Chemikaliengesetzgebung"
 lang: "de"
-version: "2009-10-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/816.1/versions/258/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/816.1/versions/816/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20065"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Vollzug der eidgenössischen Chemikaliengesetzgebung
 
 (V ChemG)
 
-Vom 15. September 2009 (Stand 1. Oktober 2009)
+Vom 15. September 2009 (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -29,7 +29,7 @@ beschliesst:
 
 ###### § 2 Zuständigkeit
 
-<sup>1</sup> Der Vollzug obliegt dem Amt für Umweltschutz, dem Amt für Verbraucherschutz, dem Amt für Wirtschaft und Arbeit, dem Kantonsforstamt, dem Landwirtschaftsamt und dem Landwirtschaftlichen Bildungs- und Beratungszentrum.
+<sup>1</sup> Der Vollzug obliegt dem Amt für Umweltschutz, dem Amt für Verbraucherschutz, dem Amt für Wirtschaft und Arbeit, dem Amt für Wald und Wild, dem Landwirtschaftsamt und dem Landwirtschaftlichen Bildungs- und Beratungszentrum. \*
 
 <sup>2</sup> Die Ämter nehmen in ihrem jeweiligen fachlichen Zuständigkeitsbereich die dem Kanton aus der Chemikaliengesetzgebung erwachsenden Vollzugsaufgaben wahr. Soweit für den Vollzug nicht eine andere Behörde zuständig ist, ist das Amt für Verbraucherschutz zuständig.
 
@@ -67,12 +67,14 @@ GS 30, 257
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 15.09.2009 | 01.10.2009 | Erlass | Erstfassung | GS 30, 257 |
+| 08.03.2011 | 01.01.2012 | § 2 Abs. 1 | geändert | GS 31, 71 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.09.2009 | 01.10.2009 | Erstfassung | GS 30, 257 |
+| § 2 Abs. 1 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 
 [^1]: SR 813.1
 [^2]: BGS 821.1
