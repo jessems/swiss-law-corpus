@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "52.11"
 title: "Reglement über den Zivilschutz"
 lang: "de"
-version: "2011-04-01"
-source: "https://www.lexfind.ch/tolv/22441/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/22444/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5116"
 format: "pdf"
 ---
@@ -251,6 +251,22 @@ Dienstbeginn melden.
 3 Das Amt bestimmt den Vertrauensarzt und die Kursärzte.
 4 Im Übrigen gilt die Verordnung des Bundesrates vom 5. Dezember 2003
 über die ärztliche Beurteilung der Schutzdienstpflichtigen (VABS).
+Art. 14a
+
+c) Einsprache
+
+1
+
+Gegen die Entscheide über eine Dienstverschiebung und über die
+Gewährung von Urlaub kann beim Amt Einsprache erhoben werden.
+2 Die Einsprachefrist beträgt 10 Tage.
+
+5
+
+Zivilschutz – R
+
+52.11
+
 Art. 15
 
 Kontrolle über die Schutzdienstpflichtigen
@@ -261,15 +277,7 @@ geleisteten Tage und Dienste sowie die Gründe für die vorzeitige
 Entlassung und für die Befreiung.
 2 Das Amt verfügt gemäss den Bestimmungen des Bundesrechts über die
 Daten des Personal-Informationssystems der Armee (PISA).
-5
-
-Zivilschutz – R
-
-52.11
-
-3
-
-Die Kantonale Steuerverwaltung teilt dem Amt auf Abruf die für die
+3 Die Kantonale Steuerverwaltung teilt dem Amt auf Abruf die für die
 Nachführung der Adressen der schutzdienstpflichtigen Personen
 notwendigen Daten mit. Das Datenabrufverfahren wird in einer von den
 betroffenen Organen erstellten Benutzungsordnung geregelt.
@@ -278,11 +286,8 @@ Kontrolle über die Schutzdienstpflichtigen mit.
 5. KAPITEL
 Ausbildung
 Art. 16
-
 Allgemeines (Art. 13 Abs. 1 ZSG)
-
 1 Das Amt sorgt für die Ausbildung der eingeteilten Personen. Zu diesem
-
 Zweck verfügt es über das notwendige Ausbildungspersonal sowie über die
 Kommandanten der Zivilschutzformationen und über ein kantonales
 Ausbildungszentrum.
@@ -292,11 +297,21 @@ anderen Kantonen erfolgen.
 Weiterbildungskurse für Kader verantwortlich. Die Kommandanten der
 Zivilschutzformationen sind für die Wiederholungskurse zuständig.
 Art. 17
+
 Kursdauer (Art. 13 Abs. 2 ZSG)
+
 1 Die Dauer der Wiederholungskurse und der vorbereitenden Kaderkurse
+
 wird je nach den Bedürfnissen des Ausbildungsprogramms auf 2 bis 5 Tage
 festgesetzt.
 2 Die Weiterbildungskurse für Kader und Spezialisten dauern 5 Tage.
+
+6
+
+Zivilschutz – R
+
+52.11
+
 Art. 18
 
 Allgemeines Programm und Aufgebot
@@ -309,16 +324,7 @@ a) Übungen der Formationen;
 b) Kontrolle der Schutzräume;
 c) Einsätze zu Gunsten des Gemeinwesens;
 d) Einsätze zu Gunsten von Privatpersonen.
-
-6
-
-Zivilschutz – R
-
-52.11
-
-3
-
-Das Kursplakat gilt als Aufgebot für die Wiederholungskurse; die
+3 Das Kursplakat gilt als Aufgebot für die Wiederholungskurse; die
 Schutzdienstpflichtigen erhalten ausserdem ein persönliches Aufgebot.
 4 Das Amt informiert die Schutzdienstpflichtigen über die Kursperioden.
 5
@@ -352,6 +358,13 @@ Ausbildungsdienste von 26.20 Franken pro Mann und Tag im Voraus.
 Verpflegung, Verbrauchsmaterial und die Benützung von Fahrzeugen.
 3 Nach dem Kurs lässt der verantwortliche Fourier dem Amt eine
 Kostenabrechnung zukommen.
+
+7
+
+Zivilschutz – R
+
+52.11
+
 6. KAPITEL
 Einsatz
 Art. 21
@@ -371,21 +384,11 @@ Bevölkerungsteils, der durch die üblichen Alarmierungsmittel nicht erreicht
 werden kann.
 3 Die Alarmierungsbereitschaft, die Alarmierung der Bevölkerung und die
 Verbreitung von Verhaltensanweisungen werden von den Organen
-
-7
-
-Zivilschutz – R
-
-52.11
-
 ausgeführt, die in der Gesetzgebung über den Bevölkerungsschutz dafür
 vorgesehen sind. Die Zuständigkeit der Bundesorgane bleibt vorbehalten.
 Art. 22
-
 b) Sirenen (Art. 17 AV)
-
 1 Die Gemeinden sind gemäss den Bestimmungen des Bundesrechts und
-
 den Richtlinien des Amtes dazu verpflichtet, Alarmsirenen zu installieren
 und für deren Wartung zu sorgen.
 2 Kommen die Gemeinden ihren Pflichten nicht nach, so kann das Amt die
@@ -405,13 +408,18 @@ Zahl der einzusetzenden Schutzdienstpflichtigen an.
 dem Amt einen Einsatzbericht mit der Teilnehmerliste und der Anzahl der
 geleisteten Diensttage.
 Art. 24
-
 b) Kosten
-
 1 Die Einsatzkosten werden von der Körperschaft übernommen, welche die
-
 Zivilschutzformation aufbietet.
+
+8
+
+Zivilschutz – R
+
+52.11
+
 2 Bei den Kosten handelt es sich um den Sold der schutzdienstpflichtigen
+
 Personen, die Kosten für Verpflegung, Unterkunft, Verbrauchsmaterial und
 die Benützung von Fahrzeugen.
 Art. 25
@@ -424,18 +432,9 @@ Gemeinden, die den Einsatz lokaler Zivilschutzkorps für praktische
 Arbeiten zu ihren Gunsten beantragen, müssen dies grundsätzlich vor dem
 30. September des Vorjahres der zuständigen Behörde mitteilen.
 
-8
-
-Zivilschutz – R
-
 Art. 26
-
-52.11
-
 bb) von Privatpersonen
-
 1 Gesuche von Privatpersonen für praktische Arbeiten müssen grundsätzlich
-
 vor dem 30. September des Vorjahres schriftlich bei der Gemeinde
 eingereicht werden, in der der Einsatz vorgesehen ist.
 2 Die Gesuchsteller müssen ihren Bedarf sowie die Art und die Dauer der
@@ -450,8 +449,12 @@ a) ein Programm der Veranstaltung oder der beantragten Arbeiten,
 gegebenenfalls mit den Statuten der Vereinigung;
 b) das Budget der Veranstaltung oder der Arbeiten.
 Art. 27
+
 b) Zuständige Behörden und Stellungnahme
-1 Die Gemeinden übergeben die Gesuche für praktische Arbeiten den
+
+1
+
+Die Gemeinden übergeben die Gesuche für praktische Arbeiten den
 Regionalkommissionen, gegebenenfalls mit einer Stellungnahme der
 Gemeinden, falls das Gesuch von einer Privatperson stammt. Die
 Regionalkommissionen übermitteln die Gesuche mit ihrer Stellungnahme
@@ -459,7 +462,15 @@ dem Amt.
 2 Das Amt entscheidet über die Gesuche und legt namentlich die Dauer der
 Arbeiten, die maximale Anzahl Einsatztage und die Übernahme der Kosten
 fest.
+
+9
+
+Zivilschutz – R
+
+52.11
+
 3 Betreffen die Arbeiten mehrere lokale Zivilschutzkorps, so bestimmt das
+
 Amt das Zivilschutzkorps, das mit der Koordination und der Führung
 beauftragt wird.
 Art. 28
@@ -475,12 +486,6 @@ zwischen dem Staat und allen Gemeinden aufgeteilt.
 die Kosten für Verpflegung, Unterkunft, Verbrauchsmaterial und die
 Benützung von Fahrzeugen, sofern sie nicht vom Gesuchssteller
 übernommen werden.
-9
-
-Zivilschutz – R
-
-52.11
-
 7. KAPITEL
 Schutzbauten und Material
 1. Schutzräume und Kommandoeinrichtungen
@@ -493,10 +498,8 @@ die namentlich den Ort und die Frist zur Erstellung dieser Einrichtungen
 beinhaltet.
 2 Die Gemeinden sind verpflichtet, bei jeder sich bietenden Gelegenheit
 öffentliche Schutzräume und gegebenenfalls gemeinsame private
-Schutzräume zu bauen. Diese Bauten müssen spätestens bis 2010 erstellt
-werden.
-3 Die privaten oder gemeinsamen privaten Schutzräume decken im Prinzip
-mindestens die Bedürfnisse von 15 Schutzplätzen ab.
+Schutzräume zu bauen.
+3…
 Art. 30
 
 b) Befreiung von der Baupflicht (Art. 18 ZSV)
@@ -508,7 +511,14 @@ Das Amt ist für die Befreiung von der Pflicht, einen privaten oder
 Fällen zu erstellen, zuständig.
 2 Das begründete Gesuch muss vor der öffentlichen Planauflage eingereicht
 werden.
+
+10
+
+Zivilschutz – R
+
 Art. 31
+
+52.11
 
 c) Steuerung des Schutzraumbaus (Art. 47 Abs. 2 BZG)
 
@@ -516,48 +526,24 @@ c) Steuerung des Schutzraumbaus (Art. 47 Abs. 2 BZG)
 
 werden keine weiteren Schutzräume erstellt. In diesem Fall sind die
 Eigentümer weiterhin verpflichtet, einen Ersatzbeitrag zu entrichten.
-2 Schutzplätze müssen hingegen in jedem Fall erstellt werden, wenn bei
-einem neuen Gebäude die festgesetzte Anzahl Schutzplätze gleich oder
-höher als 30 ist.
+2…
 Art. 32
 
 Gemeinsame private Schutzräume (Art. 16 ZSG)
 a) Grundsätze
-1 Die Gemeinde, die die Zusammenlegung privater Schutzräume in
-gemeinsame private Schutzräume anordnet, erwähnt in ihrer Stellungnahme
-in jedem Einzelfall, wer von den Eigentümern den gemeinsamen privaten
-Schutzraum bauen wird oder ob sie ihn selbst baut. Sie holt die
-Stellungnahme des Amtes ein.
 
-10
-
-Zivilschutz – R
-
-52.11
-
-2
-
-Die Zahl der vorgeschriebenen Schutzplätze wird nach Bundesrecht
-bestimmt.
+…
 Art. 33
 
 b) Einkaufsbeiträge
 
-1
-
-Der Staatsrat legt jährlich auf Antrag des Amtes die Höhe der
-Einkaufsbeiträge fest.
-2 Wenn ein Eigentümer einen gemeinsamen privaten Schutzraum erstellt,
-erstattet die Gemeinde die betreffenden Einkaufsbeiträge gemäss einer vom
-Amt vorgenommenen Berechnung zurück.
-3 Beteiligt sich eine Gemeinde an einem projektierten Bau, um allfällige
-fehlende öffentliche Schutzplätze darin zu integrieren, so geht das Amt für
-die Berechnung der Kosten der Schutzplätze gleich vor.
-4 Die Zinsen aus der Anlage der Einkaufsbeiträge dürfen nur für den Bedarf
-des Zivilschutzes verwendet werden.
+…
 Art. 34
+
 Genehmigung und Schlusskontrollen (Art. 15 Abs. 1 ZSG)
+
 1 Von allen öffentlichen Schutzräumen oder Kommandoeinrichtungen muss
+
 dem Amt vor der öffentlichen Planauflage ein Vorprojekt zur Genehmigung
 unterbreitet werden. Das Amt bestimmt, welche Unterlagen zum
 Vorprojekt eingereicht werden müssen.
@@ -579,6 +565,8 @@ Art. 35 Periodische Kontrollen (Art. 15 Abs. 3 ZSG)
 1 Die Gemeinden führen alle fünf Jahre Kontrollen der Betriebsbereitschaft
 und des Unterhaltzustandes der privaten Schutzräume, der gemeinsamen
 privaten Schutzräume, der öffentlichen Schutzräume, der Schutzräume für
+Kulturgüter und des Materials, mit dem diese Bauten ausgerüstet sind,
+durch.
 
 11
 
@@ -586,9 +574,8 @@ Zivilschutz – R
 
 52.11
 
-Kulturgüter und des Materials, mit dem diese Bauten ausgerüstet sind,
-durch.
 2 In Zusammenarbeit mit dem Amt führen sie alle fünf Jahre die Kontrolle
+
 der Kommandoeinrichtungen und des Materials, mit dem die Anlagen
 ausgerüstet sind, durch.
 3 Für die Kontrolle der Schutzräume und für die Kontrolle nach Absatz 2
@@ -597,8 +584,11 @@ Aufgaben im Rahmen der Ausbildungsdienste ausführen.
 4 Über die Kontrolle wird für das Amt, die Gemeinde und den Eigentümer
 ein Bericht erstellt.
 Art. 36
+
 Ersatzvornahme (Art. 20 ZSG)
+
 1 Kommt ein Eigentümer seinen Pflichten nicht nach, räumt das Amt dem
+
 Betroffenen eine angemessene Frist zur Erfüllung ein. Wird diese Frist
 nicht eingehalten, ordnet es folgende Massnahmen an:
 a) die rückwirkende Entrichtung eines Ersatzbeitrages für jeden nicht
@@ -627,16 +617,15 @@ Standort, die Erstellung und die Verwaltung dieser Bauten umfasst.
 2 Das Amt für Gesundheit sorgt für die Erstellung, die Ausrüstung, den
 Unterhalt und die Erneuerung der Bauten des Sanitätsdienstes. Es kann
 diese Aufgabe durch Vertrag einer anderen Instanz übertragen.
+3 Die Aufgaben, die vom Bundesrecht den Trägerschaften der Bauten des
+Sanitätsdienstes übertragen werden, bleiben vorbehalten.
 12
 
 Zivilschutz – R
 
-52.11
-
-3 Die Aufgaben, die vom Bundesrecht den Trägerschaften der Bauten des
-
-Sanitätsdienstes übertragen werden, bleiben vorbehalten.
 Art. 39
+
+52.11
 
 Periodische Kontrollen (Art. 19 ZSG)
 
@@ -681,21 +670,21 @@ Reparaturzentrum oder einem privaten Unternehmen ausgeführt werden
 soll. Wenn sich die Reparatur angesichts der Abnützung des in Frage
 stehenden Gegenstandes als zu kostspielig erweist, kann das Amt
 verlangen, dass er ersetzt wird.
-
-13
-
-Zivilschutz – R
-
 Art. 42
-
-52.11
 
 Inventar
 
 Das Amt und die Zivilschutformationen führen über das Rettungsmaterial
 und das Material der Anlagen ein Inventar. Das Material muss
 zweckmässig gelagert werden.
+
+13
+
+Zivilschutz – R
+
 Art. 43
+
+52.11
 
 Materialwart
 
@@ -707,19 +696,13 @@ Materialwart.
 des Materials und der Anlagen zu. Die Berichte sind vorher von den
 Kommandanten der betreffenden Formationen zu genehmigen.
 Art. 44
-
 Kontrolle des Rettungsmaterials
-
 1 Das Amt kontrolliert das Rettungsmaterial in der Regel alle fünf Jahre.
 2 Die Zivilschutzformationen bleiben für die periodische Kontrolle ihres
-
 Materials selbst verantwortlich.
 Art. 45
-
 Andere Benützung
-
 1 Das Material der Bauten und Anlagen darf nur mit der Zustimmung des
-
 Amtes für zivilschutzfremde Zwecke verwendet werden.
 2 Wird Rettungsmaterial Partnerorganisationen zur Verfügung gestellt (Art.
 21 Abs. 3 ZSG), so muss ein Protokoll über die Materialabgabe erstellt
@@ -737,16 +720,16 @@ e) die Kosten des Kursarztes;
 f) die Kosten der Kleiderreinigung;
 g) die Kosten für öffentliche Transportmittel;
 h) die Kosten für Zubehör und kleineres Gebrauchsmaterial;
+i) die Verwaltungskosten.
+2 Als Betriebskosten der Alarmsysteme im Sinne von Artikel 23 Abs. 2 Bst.
+d ZSG gelten:
+a) die Kosten für Mietleitungen;
 14
 
 Zivilschutz – R
 
 52.11
 
-i) die Verwaltungskosten.
-2 Als Betriebskosten der Alarmsysteme im Sinne von Artikel 23 Abs. 2 Bst.
-d ZSG gelten:
-a) die Kosten für Mietleitungen;
 b) die Kosten für die Wartung des Fernsteuerungssystems;
 c) die Reparaturkosten;
 d) die Kosten für den Austausch von Sirenen, sofern diese nicht vom Bund
@@ -758,13 +741,48 @@ Belastung der Kostenanteile der Gemeinden
 Der Kostenanteil zu Lasten einer Gemeinde wird dem Konto dieser
 Gemeinde bei der Finanzverwaltung belastet.
 Art. 48
-Ersatzbeiträge (Art. 27 ZSG)
-1 Der Staatsrat legt jährlich auf Antrag des Amtes die Höhe der
-Ersatzbeiträge fest.
-2 Die Gemeinden unterscheiden in ihrer Buchhaltung die Ersatzbeiträge von
-den Einkaufsbeiträgen nach Artikel 33.
-3 Die Zinsen aus der Anlage der Ersatzbeiträge dürfen nur für den Bedarf
+
+Ersatzbeiträge
+a) Betrag und Rechnungsstellung
+1 Die Ersatzbeiträge für Schutzplätze in öffentlichen oder gemeinsamen
+privaten Schutzräumen betragen 800 Franken pro Platz.
+2 Die Oberämter stellen den Betrag der Ersatzbeiträge bei der Erteilung der
+Baubewilligung aufgrund der Angaben des Amts in Rechnung.
+Art. 48a
+
+b) Gemeinsame Schutzräume
+
+1 Baut ein Eigentümer einen gemeinsamen privaten Schutzraum, so erstattet
+
+die Gemeinde ihm die den Schutzraum betreffenden Ersatzbeiträge gemäss
+den Berechnungen des Amts zurück, solange der in Artikel 48b erwähnte
+Fonds noch über Mittel verfügt.
+2 Wenn die Gemeinde sich einem Projekt anschliesst, um fehlende
+öffentliche Schutzplätze in der Gemeinde zu erstellen, berechnet das Amt
+die Kosten dieser Schutzplätze auf dieselbe Weise.
+Art. 48b
+
+c) Fonds
+
+1 Der Fonds, über den die Gemeinden verfügen, wird bis zur Erschöpfung
+
+der Mittel für die Verwirklichung von fehlenden Schutzplätzen oder für die
+Finanzierung anderer Zivilschutzaufgaben verwendet.
+2 Die Gemeinden ersuchen das Amt vorgängig um die Bewilligung.
+3 Die Zinsen aus der Anlage von Ersatzbeiträgen können nur für Zwecke
 des Zivilschutzes verwendet werden.
+4 Bis zum Gesamtbetrag der einkassierten Beiträge nach Artikel 48 Abs. 2
+
+beteiligt sich der Staat an der Finanzierung von Schutzplätzen, wenn der
+Fonds der Ersatzbeiträge der Gemeinden, in denen die Plätze verwirklicht
+werden, erschöpft ist.
+
+15
+
+Zivilschutz – R
+
+52.11
+
 Art. 49
 
 Pauschalbeiträge für die geschützten Bauten
@@ -780,13 +798,6 @@ durchgeführt. Es hört die beschuldigte Person an, nimmt alle notwendigen
 Untersuchungshandlungen vor und erstellt ein Einvernahmeprotokoll.
 2 Das Amt kann in leichten Fällen Verwarnungen aussprechen. Für diese
 Massnahme wird eine Gebühr von 80 bis 200 Franken erhoben, je nach
-
-15
-
-Zivilschutz – R
-
-52.11
-
 Zeit- und Arbeitaufwand. Im Übrigen gelten die Bestimmungen des
 Gesetzes über die Verwaltungsrechtspflege.
 3 Die Staatsanwaltschaft informiert das Amt über die ausgesprochenen
@@ -819,29 +830,35 @@ behalten diesen Status beim Inkrafttreten des Gesetzes vom 23. März 2004
 über den Zivilschutz.
 2 Die Befreiung nach Artikel 11 Abs. 3 bleibt vorbehalten.
 
+16
+
+Zivilschutz – R
+
 Art. 53
+
+52.11
+
 c) Vom Dienst befreite Personen
+
 1 Die Behördenmitglieder und das Personal von Partnerorganisationen, die
+
 nach bisherigem Recht vom Dienst befreit worden sind, gelten ab
 Inkrafttreten des Gesetzes vom 23. März 2004 über den Zivilschutz gemäss
 neuem Recht als befreit oder als vorzeitig entlassen.
 2 Die übrigen Kategorien von Personen, die nach bisherigem Recht befreit
 wurden, gelten von Amtes wegen nach neuem Recht als befreit.
 Art. 54
+
 d) Für den Alarm zuständige Organe
+
 1
+
 Bis zum Inkrafttreten der massgeblichen Bestimmungen der
 Spezialgesetzgebung zum Bevölkerungsschutz nach Artikel 21 Abs. 3
 gelten die folgenden Bestimmungen.
 2 Im Falle einer Katastrophe oder anderer Ereignisse, für deren
 Bewältigung der Kanton zuständig ist, werden die Alarmmassnahmen im
 Rahmen der ORKAF von den folgenden Organen angeordnet:
-16
-
-Zivilschutz – R
-
-52.11
-
 a) Alarmierungsbereitschaft: die Kantonspolizei
 b) Anordnung
 der
@@ -854,7 +871,9 @@ Verhaltensanweisungen: die Kantonspolizei
 (NAZ) zu ersuchen, die Gemeinden im Sinne von Artikel 6 Abs. 1 Bst. a
 AV mit der Alarmauslösung zu beauftragen.
 Art. 55
+
 Aufhebung bisherigen Rechts
+
 Es werden aufgehoben:
 a) das Reglement vom 26. September 2000 über den Zivilschutz (RZS;
 SGF 52.11);
@@ -870,7 +889,14 @@ Die Verordnung vom 19. Februar 2002 über die lineare Kürzung der
 Kantonsbeiträge während der Jahre 2002–2004 (SGF 610.41) wird wie
 folgt geändert:
 …
+
+17
+
+Zivilschutz – R
+
 Art. 57
+
+52.11
 
 b) Raumplanung und Bauten
 
@@ -891,12 +917,6 @@ Inkrafttreten
 Dieses Reglement wird rückwirkend auf den 1. Januar 2004 in Kraft
 gesetzt.
 
-17
-
-Zivilschutz – R
-
-52.11
-
 ANHANG I
 Liste der von der Pflicht zur Zusammenarbeit befreiten
 Gemeinden und der Gemeindegruppierungen (Art. 4)
@@ -914,7 +934,6 @@ SAANEBEZIRK
 6
 7
 8
-9
 
 Fribourg
 Villars-sur-Glâne
@@ -926,6 +945,15 @@ Gibloux (Corpataux-Magnedens, Farvagny, Le Glèbe, Hauterive
 (FR), Rossens, Vuisternens-en-Ogoz)
 Haute-Sarine Rive droite (Arconciel, Ependes, Ferpicloz, Le
 Mouret, Senèdes, Treyvaux)
+
+18
+
+Zivilschutz – R
+
+9
+
+52.11
+
 La Brillaz (Autigny, Avry, La Brillaz, Chénens, Corserey,
 Cottens, Matran, Neyruz, Noréaz, Prez-vers-Noréaz)
 
@@ -948,12 +976,6 @@ Sense Oberland (Brünisried, Oberschrot, Plaffeien, Plasselb,
 Zumholz)
 Hesasch (Heitenried, St. Antoni, Schmitten)
 Tast (Alterswil, St. Ursen, Tafers)
-
-18
-
-Zivilschutz – R
-
-52.11
 
 GREYERZBEZIRK
 18
@@ -982,9 +1004,6 @@ SEEBEZIRK
 28
 29
 
-30
-31
-
 Haut-Lac français (Barberêche, Courtepin, Misery-Courtion,
 Villarepos, Wallenried)
 Zso Gurmels und Umgebung (Cordast, Cressier, Gurmels,
@@ -992,6 +1011,15 @@ Jeuss, Kleinbösingen, Lurtigen, Salvenach, Ulmiz)
 Verband der Region Murten (Büchslen, Courgevaux,
 Courlevon, Galmiz, Gempenach, Greng, Meyriez, Muntelier,
 Murten, Clavaleyres/BE, Münchenwiler/BE)
+19
+
+Zivilschutz – R
+
+30
+31
+
+52.11
+
 Frak (Agriswil, Fräschels, Kerzers, Ried bei Kerzers)
 Vully (Bas-Vully, Haut-Vully)
 
@@ -1008,12 +1036,6 @@ Villaz-Saint-Pierre (Châtonnaye, Lussy, Massonnens, Torny,
 Villarimboud, Villaz-Saint-Pierre, Villorsonnens)
 Vuisternens-devant-Romont (Le Châtelard, Grangettes,
 Mézières, Vuisternens-devant-Romont)
-
-19
-
-Zivilschutz – R
-
-52.11
 
 BROYEBEZIRK
 36
@@ -1047,6 +1069,12 @@ A. Zivilschutzregion Nord (Broye- und Seebezirk)
 Sitz: Kerzers
 Weitere Stationierungsorte:
 – Gurmels
+20
+
+52.11
+
+Zivilschutz – R
+
 – Domdidier
 – Estavayer-le-Lac
 B. Zivilschutzregion Zentrum (Saane- und Sensebezirk)
@@ -1057,17 +1085,9 @@ Weitere Stationierungsorte:
 – Giffers
 C. Zivilschutzregion Süd (Glane-, Greyerz- und Vivisbachbezirk)
 Sitz: Bulle
-20
-
-52.11
-
-Zivilschutz – R
-
 Weitere Stationierungsorte:
-
 – Romont
 – Châtel-Saint-Denis
-
 Das Amt legt die territoriale Organisation der Einsatzkompanien im
 Einzelnen fest.
 
