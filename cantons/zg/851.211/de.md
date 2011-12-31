@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "851.211"
 title: "Gesetz über die Förderung von preisgünstigem Wohnraum"
 lang: "de"
-version: "2010-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/851.211/versions/284/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/851.211/versions/836/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19796"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Förderung von preisgünstigem Wohnraum
 
 (Wohnraumförderungsgesetz, WFG)
 
-Vom 30. Januar 2003 (Stand 1. August 2010)
+Vom 30. Januar 2003 (Stand 1. Januar 2012)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -69,7 +69,7 @@ beschliesst:
 
 <sup>3</sup> Das Kauf- und Vorkaufsrecht kann den Gemeinden sowie Organisationen des gemeinnützigen Wohnungsbaus abgetreten werden.
 
-<sup>4</sup> Das Zweckentfremdungsverbot sowie das damit verbundene Kauf- und Vorkaufsrecht sind als öffentlich-rechtliche Eigentumsbeschränkung im Grundbuch anzumerken.[^3]
+<sup>4</sup> … \*
 
 # 2. Förderung preisgünstiger Mietwohnungen
 
@@ -105,7 +105,7 @@ beschliesst:
 
 ###### § 8 Beiträge für bestehende Wohnungen
 
-<sup>1</sup> Bei einem Mangel an günstigen Wohnungen kann der Kanton zur Senkung der Mietkosten nicht rückzahlbare Beiträge ausrichten für Wohnungen, welche nach dem WEG[^4] / WFG nicht mehr beitragsgefördert sind, sofern die Voraussetzungen nach § 7 erfüllt sind. Die Beiträge werden im Rahmen von objektgebundenen Leistungsvereinbarungen mit Bauträgern gewährt. \*
+<sup>1</sup> Bei einem Mangel an günstigen Wohnungen kann der Kanton zur Senkung der Mietkosten nicht rückzahlbare Beiträge ausrichten für Wohnungen, welche nach dem WEG[^3] / WFG nicht mehr beitragsgefördert sind, sofern die Voraussetzungen nach § 7 erfüllt sind. Die Beiträge werden im Rahmen von objektgebundenen Leistungsvereinbarungen mit Bauträgern gewährt. \*
 
 <sup>2</sup> Die Leistungsvereinbarungen enthalten:
 
@@ -262,9 +262,9 @@ beschliesst:
 
 ###### § 24 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Die Kantonsratsbeschlüsse betreffend Wohnbauförderung vom 26. März 1992[^5] und betreffend Wohneigentumsförderung vom 27. August 1992[^6] werden aufgehoben.
+<sup>1</sup> Die Kantonsratsbeschlüsse betreffend Wohnbauförderung vom 26. März 1992[^4] und betreffend Wohneigentumsförderung vom 27. August 1992[^5] werden aufgehoben.
 
-<sup>2</sup> Das Gesetz über den Gebührentarif im Grundbuchwesen (Grundbuchgebührentarif) vom 28. Februar 1980[^7] wird wie folgt geändert: [^8]
+<sup>2</sup> Das Gesetz über den Gebührentarif im Grundbuchwesen (Grundbuchgebührentarif) vom 28. Februar 1980[^6] wird wie folgt geändert: [^7]
 
 ###### § 25 Übergangsbestimmungen
 
@@ -272,13 +272,13 @@ beschliesst:
 
 <sup>2</sup> Für die nach bisherigem Recht zugesicherten Leistungen bleibt das bisherige Recht anwendbar.
 
-<sup>3</sup> Für Bausparmodelle gemäss § 2 des Kantonsratsbeschlusses betreffend Wohneigentumsförderung vom 27. August 1992[^9], welche vor Inkraftsetzung dieses Gesetzes eröffnet worden sind, bleibt das bisherige Recht anwendbar.
+<sup>3</sup> Für Bausparmodelle gemäss § 2 des Kantonsratsbeschlusses betreffend Wohneigentumsförderung vom 27. August 1992[^8], welche vor Inkraftsetzung dieses Gesetzes eröffnet worden sind, bleibt das bisherige Recht anwendbar.
 
-<sup>4</sup> Nach Ausschöpfung des Rahmenkredits nach § 11 des Kantonsratsbeschlusses betreffend Wohnbauförderung vom 26. März 1992[^10] werden die Leistungen für die Restlaufzeiten der Objekte dem Kredit gemäss § 11 des Kantonsratsbeschlusses betreffend Wohneigentumsförderung vom 27. August 1992[^11] belastet.
+<sup>4</sup> Nach Ausschöpfung des Rahmenkredits nach § 11 des Kantonsratsbeschlusses betreffend Wohnbauförderung vom 26. März 1992[^9] werden die Leistungen für die Restlaufzeiten der Objekte dem Kredit gemäss § 11 des Kantonsratsbeschlusses betreffend Wohneigentumsförderung vom 27. August 1992[^10] belastet.
 
 ###### § 26 Referendum und Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt unter Vorbehalt des Referendums gemäss § 34 der Kantonsverfassung[^12] am 1. Januar 2003 in Kraft.
+<sup>1</sup> Dieses Gesetz tritt unter Vorbehalt des Referendums gemäss § 34 der Kantonsverfassung[^11] am 1. Januar 2003 in Kraft.
 
 GS 27, 699
 
@@ -313,6 +313,7 @@ GS 27, 699
 | 06.05.2010 | 01.08.2010 | § 19 Abs. 1, b) | geändert | GS 30, 537 |
 | 06.05.2010 | 01.08.2010 | § 21 | totalrevidiert | GS 30, 537 |
 | 06.05.2010 | 01.08.2010 | § 23 Abs. 1 | geändert | GS 30, 537 |
+| 27.10.2011 | 01.01.2012 | § 5 Abs. 4 | aufgehoben | GS 31, 377 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -327,6 +328,7 @@ GS 27, 699
 | § 3 | 06.05.2010 | 01.08.2010 | totalrevidiert | GS 30, 537 |
 | § 4 Abs. 2 | 06.05.2010 | 01.08.2010 | geändert | GS 30, 537 |
 | § 5 Abs. 2 | 06.05.2010 | 01.08.2010 | geändert | GS 30, 537 |
+| § 5 Abs. 4 | 27.10.2011 | 01.01.2012 | aufgehoben | GS 31, 377 |
 | § 6 Abs. 1, b) | 06.05.2010 | 01.08.2010 | geändert | GS 30, 537 |
 | § 6 Abs. 1, c) | 06.05.2010 | 01.08.2010 | eingefügt | GS 30, 537 |
 | § 6 Abs. 2 | 06.05.2010 | 01.08.2010 | eingefügt | GS 30, 537 |
@@ -348,13 +350,12 @@ GS 27, 699
 
 [^1]: BGS 111.1
 [^2]: SR 831.10
-[^3]: Die Eigentumsbeschränkung wurde gemäss Art. 962 Abs. 2 ZGB vom EJPD am 22. Nov. 2004 genehmigt.
-[^4]: SR 843
-[^5]: GS 24, 43
-[^6]: GS 24, 117
-[^7]: GS 21, 409 (BGS 215.35)
-[^8]: Die Änderung wurde im betreffenden Erlass nachgeführt.
-[^9]: GS 24, 117
-[^10]: GS 24, 43
-[^11]: GS 24, 117
-[^12]: BGS 111.1
+[^3]: SR 843
+[^4]: GS 24, 43
+[^5]: GS 24, 117
+[^6]: GS 21, 409 (BGS 215.35)
+[^7]: Die Änderung wurde im betreffenden Erlass nachgeführt.
+[^8]: GS 24, 117
+[^9]: GS 24, 43
+[^10]: GS 24, 117
+[^11]: BGS 111.1
