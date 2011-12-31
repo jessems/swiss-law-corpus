@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.93.12"
 title: "Reglement betreffend die Kommission für Grundstückerwerb"
 lang: "fr"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/24693/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/24698/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5518"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Règlement
 du 28 décembre 1984
 
 concernant la Commission d’acquisition des immeubles
-
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi d’application du 14 février 1961 de la loi fédérale du 8 mars 1960
 sur les routes nationales (art. 6 et 7) ;
@@ -25,17 +24,24 @@ Arrête :
 CHAPITRE PREMIER
 Organisation
 Art. 1
+
 Statut
+
 1 La Commission d’acquisition des immeubles (ci-après: la Commission)
+
 est l’organe chargé d’estimer les immeubles et les droits nécessaires aux
 réalisations et à d’autres tâches de l’Etat, hormis ceux qui relèvent du
 Service des forêts et de la faune.
 2 Elle est rattachée administrativement à la Direction des institutions, de
 l’agriculture et des forêts (ci-après : la Direction).
 Art. 2
+
 Composition
+
 La Commission est composée de treize membres au maximum,
 comprenant :
+1
+
 a) des représentants des différents régimes d’exploitation de l’agriculture;
 b) des représentants de l’industrie de la construction ;
 c) un juriste au moins ;
@@ -43,38 +49,30 @@ d) des représentants des services suivants de l’administration cantonale :
 1. le Service de l’agriculture,
 2. le Service des forêts et de la faune,
 3. le Service du cadastre et de la géomatique,
-
-1
-
 1
 
 Commission d'acquisition des immeubles – R
 
 122.93.12
 
-4. le Service des autoroutes,
+4. …
 5. le Service des ponts et chaussées.
 2 Les représentants de l’administration sont tenus de participer aux séances
+
 qui traitent de problèmes intéressant leur service.
+
 Art. 3
-
 Nomination
-
 1 Le Conseil d’Etat nomme les membres et le secrétaire de la Commission.
-
 Il désigne le président.
 2 La Commission désigne elle-même son vice-président.
 
 Art. 4
-
 Durée et rémunération
-
 1 La durée des fonctions des membres de la Commission est fixée par la loi
-
 réglant la durée des fonctions publiques accessoires.
-2 Les membres sont rémunérés conformément à l’arrêté sur les indemnités
-
-dues aux membres des commissions de l’Etat.
+2 Les membres sont rémunérés conformément à l’ordonnance concernant la
+rémunération des membres des commissions de l’Etat.
 Art. 5
 
 Bureau
@@ -99,6 +97,7 @@ les routes nationales, la loi sur les routes et le règlement sur les forêts et
 protection contre les catastrophes naturelles ainsi que celles de même
 nature que lui confie l’Etat par ses Directions et services.
 2 Dans le cadre de ses attributions :
+
 a) elle fixe, sous réserve de l’approbation du Conseil d’Etat, les conditions
 d’achat, de vente, de location et, sauf dispositions légales contraires, les
 indemnités relatives aux affaires qu’elle traite ;
@@ -127,12 +126,8 @@ problèmes immobiliers de la Confédération, des communes, des paroisses,
 des autres collectivités ou établissements de droit public.
 2 Pour l’exécution de tels mandats, elle perçoit des frais et des honoraires
 selon un tarif arrêté par le Conseil d’Etat.
-Art. 8bis
-
-Facturation
-
+Art. 8bis Facturation
 1 Les notes de frais et d’honoraires pour les mandats prévus à l’article 8 al.
-
 1 sont établies dès l’accomplissement de la tâche confiée.
 2 Des avances peuvent être exigées par la Commission avant l’exécution
 d’un mandat.
@@ -154,10 +149,10 @@ Limitation de compétence
 
 pas les litiges.
 2 Elle peut toutefois, si elle en est requise au titre de conseil, communiquer
-
 les principes auxquels elle se réfère pour formuler ses appréciations ou ses
 décisions.
 3 ...
+
 Art. 11
 Signature
 Le président ou le vice-président, avec le secrétaire, signent la
@@ -178,7 +173,9 @@ Rapport
 Chaque année, la Commission établit un rapport sur son activité, à
 l’intention du Conseil d’Etat.
 Art. 14
+
 Tâches du bureau
+
 Le bureau :
 a) dirige l’activité de la Commission et du secrétariat ;
 b) prépare le projet de budget à l’intention de la Direction.
@@ -186,8 +183,11 @@ c) établit les rapports et décomptes annuels ;
 d) fixe le mode de représentation de la Commission auprès des autorités et
 des tiers.
 Art. 15
+
 Tâches du secrétaire
+
 1 Le secrétaire assume notamment les tâches suivantes:
+
 a) il enregistre les mandats et prépare les dossiers à l’intention de la
 Commission:
 b) il convoque les membres aux séances de la Commission ainsi que ceux
@@ -217,7 +217,9 @@ Commission d'acquisition des immeubles – R
 CHAPITRE III
 Dispositions finales
 Art. 16
+
 Programme
+
 Les Directions, les services et les autres mandants qui font régulièrement
 appel à la Commission lui annoncent leur programme, si possible au début
 de l’année civile.
@@ -227,9 +229,7 @@ Les divergences pouvant surgir entre la Commission d’acquisition des
 immeubles et les services de l’Etat sont, à défaut de conciliation, tranchées
 par le Conseil d’Etat.
 Art. 18
-
 Abrogation
-
 L’arrêté du 25 novembre 1974 constituant la Commission d’acquisition des
 immeubles, ainsi que ses annexes sont abrogés.
 Art. 19
