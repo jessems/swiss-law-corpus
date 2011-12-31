@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033"
 title: "Legge federale del 29 aprile 1998 sull'agricoltura (Legge sull'agricoltura, LAgr)"
 short: "LAgr"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20110101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’agricoltura
 910.1
 
 (Legge sull’agricoltura, LAgr)
-del 29 aprile 1998 (Stato 1° gennaio 2011)
+del 29 aprile 1998 (Stato 1° gennaio 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 31bis, 31octies, 32 e 64bis della Costituzione federale1 (Cost.);2
@@ -839,8 +839,8 @@ massimo. Può delegare tale competenza al Dipartimento.
 la riduzione avviene nella stessa proporzione dei dazi. In casi giustificati, sono
 ammesse deroghe a tale norma.
 
-Sezione 4:37 …
-Art. 26
+Sezione 4: …
+Art. 2637
 
 Sezione 5: Monitoraggio del mercato38
 Art. 27
@@ -859,7 +859,7 @@ operatori del mercato.39
 12
 
 RS 946.201
-Abrogata dal n. I della LF del 22 giu. 2007, con effetto dal 1° gen. 2010 (RU 2007 6095;
+Abrogato dal n. I della LF del 22 giu. 2007, con effetto dal 1° gen. 2010 (RU 2007 6095;
 FF 2006 5815).
 Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6095; FF 2006 5815).
@@ -1153,8 +1153,8 @@ federale può, su domanda, dichiarare vincolanti le sanzioni previste in caso di
 bri sono stati esclusi dal contingentamento in virtù dell’articolo 36a capoverso 2, dal
 1° maggio 2006. Esse sono applicabili sino al 30 aprile 2015.56
 
-Sezione 3:57 …
-Art. 37
+Sezione 3: …
+Art. 3757
 
 Sezione 4: Sostegno del mercato
 Art. 38
@@ -1187,7 +1187,7 @@ supplemento e le condizioni.
 
 Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6095; FF 2006 5815).
-Abrogata dal n. I della LF del 22 giu. 2007, con effetto dal 1° gen. 2008 (RU 2007 6095;
+Abrogato dal n. I della LF del 22 giu. 2007, con effetto dal 1° gen. 2008 (RU 2007 6095;
 FF 2006 5815).
 Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4217; FF 2002 4208 6458).
@@ -3034,17 +3034,17 @@ Agricoltura
 
 Consiglio della ricerca agronomica
 
-1 Il Dipartimento designa un Consiglio permanente della ricerca agronomica, com-
+1 Il Consiglio federale designa un Consiglio permanente della ricerca agronomica. Il
 
-posto di undici membri al massimo, nel quale le cerchie interessate, segnatamente il
-settore della produzione, i consumatori e la scienza sono equamente rappresentate.157
+Consiglio si compone di 15 membri al massimo. Le cerchie interessate, segnatamente il settore della produzione, i consumatori e la scienza, vi sono equamente
+rappresentate.157
 2 Il Consiglio della ricerca
 
 agronomica fornisce all’Ufficio federale raccomandazioni concernenti la ricerca agronomica, segnatamente in merito alla pianificazione a
 lungo termine.
 
-Capitolo 2:158 …
-Art. 118 a 135
+Capitolo 2: …
+Art. 118 a 135158
 
 Capitolo 2a:159 Consulenza
 Art. 136160
@@ -3073,8 +3073,8 @@ ze, di informazioni e di esperienze tra ricerca e prassi, tra le aziende agricol
 
 44
 
-Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4217; FF 2002 4208 6458).
+Nuovo testo giusta il n. I 6.5 dell’O del 9 nov. 2011 (verifica delle commissioni
+extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
 Abrogati dal n. II 5 dell’all. alla LF del 13 dic. 2002 sulla formazione professionale,
 con effetto dal 1° gen. 2004 (RU 2003 4557; FF 2000 4957).
 Originaria sez. 4 del cap. 2. Nuovo testo giusta il n. II 5 dell’all. alla LF del
