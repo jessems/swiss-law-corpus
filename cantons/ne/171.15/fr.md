@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "171.15"
 title: "Règlement sur les finances et la comptabilité des communes"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/56731/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/56733/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10746"
 format: "pdf"
 ---
@@ -18,14 +18,15 @@ Règlement
 sur les finances et la comptabilité des communes (RFC)
 
 Etat au
-24 mai 2006
+er
+1 janvier 2012
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur les communes, du 21 décembre 19641) (Lcom), et notamment les
+vu la loi sur les communes, du 21 décembre 1964 1) (Lcom), et notamment les
 articles 57 à 60;
 vu le décret concernant l'amortissement des différents postes de l'actif des
-bilans de l'Etat et des communes, du 23 mars 19712), et notamment l'article 3;
-vu la loi sur les finances, du 21 octobre 19803), et notamment l'article 2;
+bilans de l'Etat et des communes, du 23 mars 1971 2), et notamment l'article 3;
+vu la loi sur les finances, du 21 octobre 1980 3), et notamment l'article 2;
 sur la proposition du conseiller d'Etat, chef du département de l'Intérieur,
 arrête:
 
@@ -39,7 +40,7 @@ responsable
 Principes de la
 gestion financière
 
-Article premier4) 1Le présent règlement est applicable aux communes ainsi
+Article premier 4) 1Le présent règlement est applicable aux communes ainsi
 qu'aux syndicats intercommunaux.
 2
 
@@ -79,7 +80,8 @@ RSN 601.10
 3)
 RSN 601
 4)
-Teneur selon A du 4 septembre 1996 (FO 1996 No 66) et A du 24 mai 2006 (FO 2006 N° 39)
+o
+Teneur selon A du 4 septembre 1996 (FO 1996 N 66) et A du 24 mai 2006 (FO 2006 N° 39)
 
 1
 
@@ -239,11 +241,13 @@ Un excédent de charges ne peut être budgétisé que s'il est couvert par la
 fortune nette.
 Refus du budget
 
-Art. 275) 1Un budget de fonctionnement présentant un déficit supérieur à la
+Art. 27 5) 1Un budget de fonctionnement présentant un déficit supérieur à la
 limite fixée à l'article 26 ci-devant, peut être refusé par le département.
 5)
 
-Teneur selon A du 4 septembre 1996 (FO 1996 No 66)
+o
+
+Teneur selon A du 4 septembre 1996 (FO 1996 N 66)
 
 3
 
@@ -254,7 +258,7 @@ Le cas échéant, ce dernier accorde un délai à la commune pour prendre les
 mesures nécessaires sur le plan des charges ou des revenus.
 Fiscalité imposée
 
-Art. 286) 1Passé le délai précité ou en cas de mesures insuffisantes, le
+Art. 28 6) 1Passé le délai précité ou en cas de mesures insuffisantes, le
 Conseil d'Etat intervient sur le plan de la fiscalité.
 2
 
@@ -266,7 +270,7 @@ département.
 2.4.1. Plan comptable
 Principe
 
-Art. 297) 1Les communes appliquent le plan comptable dit Modèle de compte
+Art. 29 7) 1Les communes appliquent le plan comptable dit Modèle de compte
 harmonisé (MCH), avec ses adaptations ultérieures, apportées par le service
 des communes.
 2
@@ -321,8 +325,11 @@ b) prêts et participations permanentes;
 
 4
 
-Teneur selon A du 31 mai 2000 (FO 2000 N° 42) avec effet au 1er janvier 2001
-Teneur selon A du 31 mai 2000 (FO 2000 N° 42) avec effet au 1er janvier 2001
+er
+
+Teneur selon A du 31 mai 2000 (FO 2000 N° 42) avec effet au 1 janvier 2001
+er
+Teneur selon A du 31 mai 2000 (FO 2000 N° 42) avec effet au 1 janvier 2001
 
 171.15
 c) subventions aux investissements;
@@ -335,7 +342,7 @@ Avances aux
 financements
 spéciaux
 
-Art. 358) 1Les avances aux financements spéciaux ne sont autorisées qu'à
+Art. 35 8) 1Les avances aux financements spéciaux ne sont autorisées qu'à
 titre exceptionnel – et seulement pour des tâches dont l'auto financement est
 juridiquement obligatoire – si les revenus affectés ne couvrent provisoirement
 pas les charges.
@@ -348,11 +355,11 @@ causales (téléréseaux, ports, épuration des eaux, récolte et incinération 
 déchets urbains, etc.).
 Découvert
 
-Art. 369) Le découvert est l'excédent des engagements sur les actifs.
+Art. 36 9) Le découvert est l'excédent des engagements sur les actifs.
 
 Passif
 
-Art. 3710) Le passif comprend:
+Art. 37 10) Le passif comprend:
 a) les engagements (fonds de tiers);
 b) les engagements envers les financements spéciaux;
 c) la fortune nette.
@@ -372,7 +379,7 @@ envers les
 financements
 spéciaux
 
-Art. 3911) 1Les excédents de revenus réalisés par une tâche faisant l'objet
+Art. 39 11) 1Les excédents de revenus réalisés par une tâche faisant l'objet
 d'un financement spécial sont portés au crédit de l'engagement envers le
 financement spécial concerné.
 2
@@ -382,7 +389,7 @@ taxes causales (téléréseaux, ports, épuration des eaux, récolte des déchet
 urbains, etc.).
 Fortune nette
 
-Art. 4012) La fortune nette est l'excédent des actifs sur les engagements.
+Art. 40 12) La fortune nette est l'excédent des actifs sur les engagements.
 
 Engagements
 conditionnels
@@ -392,14 +399,20 @@ mentionnées en annexe du bilan.
 
 8)
 
-Teneur selon A du 31 mai 2000 (FO 2000 N° 42) avec effet au 1er janvier 2001
-Teneur selon A du 31 janvier 1994 (FO 1994 No 10)
+er
+
+Teneur selon A du 31 mai 2000 (FO 2000 N° 42) avec effet au 1 janvier 2001
+o
+Teneur selon A du 31 janvier 1994 (FO 1994 N 10)
 10)
-Teneur selon A du 31 janvier 1994 (FO 1994 No 10)
+o
+Teneur selon A du 31 janvier 1994 (FO 1994 N 10)
 11)
-Teneur selon A du 31 mai 2000 (FO 2000 N° 42) avec effet au 1er janvier 2001
+er
+Teneur selon A du 31 mai 2000 (FO 2000 N° 42) avec effet au 1 janvier 2001
 12)
-Teneur selon A du 31 janvier 1994 (FO 1994 No 10)
+o
+Teneur selon A du 31 janvier 1994 (FO 1994 N 10)
 9)
 
 5
@@ -438,12 +451,13 @@ publiques, les subventions accordées et les subventions redistribuées, les
 attributions aux financements spéciaux et les imputations internes.
 3
 
-Les revenus regroupent les impôts, les recettes provenant des droits
-régaliens et des concessions, les revenus des biens, les contributions, les
-parts à des recettes et contributions sans affectation, les dédommagements de
+Les revenus regroupent les impôts, les recettes provenant des droits régaliens
+et des concessions, les revenus des biens, les contributions, les parts à des
+recettes et contributions sans affectation, les dédommagements de
 collectivités publiques, les subventions acquises, les subventions à
 redistribuer, les prélèvements sur les financements spéciaux et les imputations
 internes.
+
 4
 
 Le solde du compte de fonctionnement modifie exclusivement la fortune nette
@@ -583,7 +597,7 @@ Neutralisation du
 gain comptable en
 cas de pseudoprivatisation
 
-Art. 54a13) 1Le gain comptable éventuel, réalisé en cas de pseudoprivatisation d'une tâche communale, doit être neutralisé dans la comptabilité
+Art. 54a 13) 1Le gain comptable éventuel, réalisé en cas de pseudoprivatisation d'une tâche communale, doit être neutralisé dans la comptabilité
 par un engagement envers un financement spécial (réserve affectée) de même
 montant.
 2
@@ -659,13 +673,15 @@ de 1971.
 
 8
 
-Introduit par A du 22 juin 2005 (FO 2005 No 48)
+o
+
+Introduit par A du 22 juin 2005 (FO 2005 N 48)
 
 171.15
 Amortissements
 supplémentaires
 
-Art. 6114) 1Les amortissements supplémentaires du patrimoine administratif
+Art. 61 14) 1Les amortissements supplémentaires du patrimoine administratif
 sont autorisés; ils doivent apparaître clairement dans les comptes (compte par
 nature 332).
 2
@@ -677,6 +693,7 @@ compte de fonctionnement.
 Les amortissements du patrimoine financier (compte par nature 330), de
 même que l'amortissement du découvert (compte par nature 333) ne sont
 jamais considérés comme amortissements supplémentaires.
+
 Suspension
 d'amortissements
 
@@ -686,21 +703,10 @@ interdite.
 Services
 industriels
 
-Art. 63 1Les services industriels sont amortis au taux de 5%, calculé sur le
-total des investissements figurant au bilan.
-2
+Art. 63 15) Les infrastructures des services industriels telles que les réseaux
+d'eau, d'électricité, de gaz ou de chauffage à distance sont amorties
+conformément aux taux figurant en annexe au présent règlement.
 
-L'amortissement, déterminé pour chacun des services, ne peut être inférieur à
-celui de l'année précédente mais est augmenté en conséquence si le chiffre
-initial du bilan est dépassé.
-3
-
-Les investissements relatifs aux recherches et à l'adduction d'eau ainsi que
-les réservoirs sont amortis au taux de 2,5%.
-4
-
-Les investissements relatifs aux transports d'énergie peuvent également être
-amortis au taux de 2,5%.
 Découvert
 
 Art. 64
@@ -717,7 +723,7 @@ Le taux d'amortissement est de 20% au minimum.
 Imputations
 internes
 
-Art. 6515) 1Les imputations internes sont des facturations de prestations
+Art. 65 16) 1Les imputations internes sont des facturations de prestations
 effectuées entre divisions administratives ou des répartitions de charges
 globales dans les fonctions concernées.
 2
@@ -744,15 +750,6 @@ comptes
 
 Art. 66 1Le document établi comprend le compte administratif, le bilan ainsi
 que les éventuels tableaux ou indicateurs requis par le département.
-14)
-15)
-
-Teneur selon A du 31 mai 2000 (FO 2000 N° 42) avec effet au 1er janvier 2001
-Teneur selon A du 31 mai 2000 (FO 2000 N° 42) avec effet au 1er janvier 2001
-
-9
-
-171.15
 2
 
 Le compte de fonctionnement indique les chiffres de l'exercice bouclé et du
@@ -763,6 +760,21 @@ différences importantes par rapport au budget.
 Le compte des investissements indique l'objet, la date et le montant des
 crédits votés, les dépenses et les recettes ainsi qu'une récapitulation, pour les
 investissements s'étendant sur plusieurs exercices, des dépenses nettes
+14)
+
+er
+
+Teneur selon A du 31 mai 2000 (FO 2000 N° 42) avec effet au 1 janvier 2001
+er
+Teneur selon A du 13 juin 2012 (FO 2012 N° 25) avec effet rétroactif au 1 janvier 2012
+16)
+er
+Teneur selon A du 31 mai 2000 (FO 2000 N° 42) avec effet au 1 janvier 2001
+15)
+
+9
+
+171.15
 (après déduction des taxes et contributions des particuliers) et des subventions
 reçues.
 4
@@ -796,7 +808,7 @@ investissements et de la clôture du compte administratif, sont obligatoires.
 
 Classification
 
-Art. 6916)
+Art. 69 17)
 
 1
 
@@ -827,13 +839,6 @@ Art. 71 Le département peut demander aux communes, à des fins
 statistiques, des données extraites de leur comptabilité, notamment des
 indicateurs de situation financière.
 
-16)
-
-10
-
-Teneur selon A du 31 mai 2000 (FO 2000 N° 42) avec effet au 1er janvier 2001
-
-171.15
 CHAPITRE 3
 Compétences financières et types de crédits
 3.1. Compétences financières
@@ -843,10 +848,18 @@ Conseil communal
 Art. 72 Les compétences financières du Conseil communal, pour des
 dépenses uniques ou renouvelables, sont fixées par le règlement général de
 commune.
+17)
 
+10
+
+er
+
+Teneur selon A du 31 mai 2000 (FO 2000 N° 42) avec effet au 1 janvier 2001
+
+171.15
 Placements
 
-Art. 7317) 1Les Conseils communaux ne peuvent effectuer que les placements
+Art. 73 18) 1Les Conseils communaux ne peuvent effectuer que les placements
 définis à l'article 46 Lcom.
 2
 
@@ -862,7 +875,7 @@ Participations et
 garanties
 financières
 
-Art. 7418) Les Conseils communaux peuvent décider, sous réserve de
+Art. 74 19) Les Conseils communaux peuvent décider, sous réserve de
 l'autorisation du Conseil d'Etat, prévue aux articles 50 et 51 Lcom, des
 participations et des garanties financières lorsqu'elles n'excèdent pas leurs
 compétences financières.
@@ -914,19 +927,11 @@ techniques ou de sécurité.
 Montant brut
 
 Art. 79
-17)
-18)
 
 1
 
 Le crédit doit être voté sous la forme d'un montant brut.
 
-Teneur selon A du 14 février 2001 (FO 2001 N° 14)
-Teneur selon A du 4 septembre 1996 (FO 1996 No 66)
-
-11
-
-171.15
 2
 
 Les subventions et participations de tiers éventuelles doivent être indiquées
@@ -936,10 +941,8 @@ Amortissement
 Art. 80 L'arrêté octroyant
 d'amortissements.
 
-Clause d'urgence
-
-Art. 81 1La clause d'urgence doit être votée conformément à l'article 128,
-alinéa 2, lettre b, de la loi sur les droits politiques, du 17 octobre 198419).
+18)
+19)
 
 le
 
@@ -957,6 +960,17 @@ les
 
 taux
 
+Teneur selon A du 14 février 2001 (FO 2001 N° 14)
+o
+Teneur selon A du 4 septembre 1996 (FO 1996 N 66)
+
+11
+
+171.15
+Clause d'urgence
+
+Art. 81 1La clause d'urgence doit être votée conformément à l'article 128,
+alinéa 2, lettre b, de la loi sur les droits politiques, du 17 octobre 1984 20).
 2
 
 Elle ne peut se justifier que par des motifs importants et notamment une
@@ -969,11 +983,10 @@ Art. 82 Le crédit budgétaire est une autorisation annuelle de dépense, d'un
 montant déterminé dans le compte de fonctionnement, qui doit reposer sur une
 loi ou une disposition réglementaire.
 
-Dépassement d'un Art. 83
-crédit budgétaire
+Dépassement d'un Art. 83 Les dépassements relativement
+crédit budgétaire doivent être justifiés dans les comptes.
 
-Les dépassements relativement importants de crédits budgétaires
-doivent être justifiés dans les comptes.
+importants de crédits budgétaires
 
 CHAPITRE 4
 Dispositions finales
@@ -981,10 +994,10 @@ Abrogation
 
 Art. 84 Les dispositions suivantes sont abrogées:
 1. l'arrêté concernant l'amortissement des installations des services industriels
-des communes, du 12 novembre 197120);
+des communes, du 12 novembre 1971 21);
 2. l'arrêté concernant la tenue des comptes des téléréseaux construits et
-exploités par les communes, du 14 mars 198321);
-3. l'arrêté concernant le plan comptable des communes, du 4 avril 199022).
+exploités par les communes, du 14 mars 1983 22);
+3. l'arrêté concernant le plan comptable des communes, du 4 avril 1990 23).
 
 Entrée en vigueur
 
@@ -999,15 +1012,36 @@ Le présent règlement entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-19)
+Disposition temporaire relative à l'article 60, alinéa 2 24)
+Jusqu'au 31 décembre 2015, les immeubles bâtis du patrimoine financier ne
+doivent plus être amortis, sauf lorsqu'il existe des indices probants que leur
+valeur vénale est inférieure à leur valeur résiduelle au bilan.
+
+Disposition transitoire à la modification du 13 juin 2012 (art. 63)25)
+1
+
+La valeur résiduelle au bilan des installations dans les secteurs de l'eau, du
+gaz, de l'électricité et du chauffage à distance qui ont fait l'objet de crédits
+adoptés par les communes depuis le 1er janvier 2007 doit être amortie selon
+les nouveaux taux d'amortissement applicables dès le 1er janvier 2012.
+2
+
+Les taux d’amortissement des crédits adoptés par les communes avant le 1er
+janvier 2007 dans les secteurs de l'eau, du gaz, de l'électricité et du chauffage
+à distance demeurent inchangés.
+20)
 
 RSN 141
 RLN IV 706
-21)
-RLN IX 223
 22)
+RLN IX 223
+23)
 RLN XV 18
-20)
+24)
+FO 2012 N° 25
+25)
+FO 2012 N° 25
+21)
 
 12
 
@@ -1021,16 +1055,16 @@ Article
 CHAPITRE PREMIER
 Généralités
 Champ d'application et département responsable ............................
-Principes de la gestion financière ......................................................
-Légalité ..............................................................................................
-Equilibre budgétaire ..........................................................................
-Emploi économe des moyens ...........................................................
-Emploi judicieux des moyens ............................................................
-Paiement par l'utilisateur ...................................................................
-Rémunération des avantages économiques .....................................
-Non-affectation des impôts principaux ..............................................
-Comptabilité .......................................................................................
-Types de crédits ................................................................................
+Principes de la gestion financière .....................................................
+Légalité ............................................................................................
+Equilibre budgétaire .........................................................................
+Emploi économe des moyens ..........................................................
+Emploi judicieux des moyens ...........................................................
+Paiement par l'utilisateur ..................................................................
+Rémunération des avantages économiques ....................................
+Non-affectation des impôts principaux .............................................
+Comptabilité .....................................................................................
+Types de crédits ...............................................................................
 
 1
 2
@@ -1047,13 +1081,13 @@ Types de crédits ..............................................................
 CHAPITRE 2
 Comptabilité
 2.1. Principes
-Clarté et sincérité ..............................................................................
-Annualité ...........................................................................................
-Universalité ........................................................................................
-Produit brut ........................................................................................
-Échéance ..........................................................................................
-Spécialité temporelle .........................................................................
-Spécialité qualitative ..........................................................................
+Clarté et sincérité .............................................................................
+Annualité ..........................................................................................
+Universalité ......................................................................................
+Produit brut ......................................................................................
+Échéance .........................................................................................
+Spécialité temporelle ........................................................................
+Spécialité qualitative ........................................................................
 
 12
 13
@@ -1064,21 +1098,21 @@ Spécialité qualitative .......................................................
 18
 
 2.2. Plan financier
-Principe .............................................................................................
-Contenu .............................................................................................
+Principe ............................................................................................
+Contenu ...........................................................................................
 
 19
 20
 
 2.3. Budget
-Principe et établissement ..................................................................
-Structure ............................................................................................
-Budget de fonctionnement .................................................................
-Budget des investissements ..............................................................
-Adoption ............................................................................................
-Equilibre budgétaire ..........................................................................
-Refus du budget ................................................................................
-Fiscalité imposée ...............................................................................
+Principe et établissement .................................................................
+Structure ..........................................................................................
+Budget de fonctionnement ...............................................................
+Budget des investissements .............................................................
+Adoption ...........................................................................................
+Equilibre budgétaire .........................................................................
+Refus du budget ...............................................................................
+Fiscalité imposée .............................................................................
 
 21
 22
@@ -1091,16 +1125,16 @@ Fiscalité imposée ............................................................
 
 2.4. Comptes
 2.4.1. Plan comptable
-Principe .............................................................................................
-Contenu .............................................................................................
+Principe ............................................................................................
+Contenu ...........................................................................................
 
 29
 30
 
 2.4.1.1. Bilan
-Principe .............................................................................................
-Actif ...................................................................................................
-Patrimoine financier ...........................................................................
+Principe ............................................................................................
+Actif ..................................................................................................
+Patrimoine financier .........................................................................
 
 31
 32
@@ -1108,14 +1142,14 @@ Patrimoine financier ...........................................................
 13
 
 171.15
-Patrimoine administratif .....................................................................
-Avances aux financements spéciaux ................................................
-Découvert ..........................................................................................
-Passif .................................................................................................
-Engagements ....................................................................................
+Patrimoine administratif ....................................................................
+Avances aux financements spéciaux ...............................................
+Découvert ........................................................................................
+Passif ...............................................................................................
+Engagements ...................................................................................
 Engagements envers les financements spéciaux .............................
-Fortune nette .....................................................................................
-Engagements conditionnels ..............................................................
+Fortune nette ...................................................................................
+Engagements conditionnels .............................................................
 
 34
 35
@@ -1127,9 +1161,9 @@ Engagements conditionnels ......................................................
 41
 
 2.4.1.2. Compte administratif
-Principe .............................................................................................
-Compte de fonctionnement ...............................................................
-Compte des investissements .............................................................
+Principe ............................................................................................
+Compte de fonctionnement ..............................................................
+Compte des investissements ...........................................................
 
 42
 43
@@ -1137,15 +1171,15 @@ Compte des investissements .....................................................
 
 2.5. Tenue de la comptabilité
 2.5.1. Comptabilisation
-Principe .............................................................................................
-Contenu .............................................................................................
-Comptabilisation ................................................................................
-Pièces justificatives ...........................................................................
-Visa ...................................................................................................
-Bilan d'entrée .....................................................................................
-Tenue à jour ......................................................................................
-Ecritures comptables .........................................................................
-Contrôle des disponibilités ................................................................
+Principe ............................................................................................
+Contenu ...........................................................................................
+Comptabilisation ..............................................................................
+Pièces justificatives ..........................................................................
+Visa ..................................................................................................
+Bilan d'entrée ...................................................................................
+Tenue à jour .....................................................................................
+Ecritures comptables ........................................................................
+Contrôle des disponibilités ...............................................................
 
 45
 46
@@ -1159,12 +1193,12 @@ Contrôle des disponibilités ..................................................
 
 2.5.2. Dispositions particulières
 2.5.2.1. Principes d'évaluation
-Inscription des actifs au bilan ............................................................
+Inscription des actifs au bilan ...........................................................
 Neutralisation du gain comptable en cas de pseudo-privatisation ....
-Transferts entre patrimoines ..............................................................
-Vente de biens ..................................................................................
-Transferts immobiliers .......................................................................
-Prêts et participations ........................................................................
+Transferts entre patrimoines ............................................................
+Vente de biens .................................................................................
+Transferts immobiliers ......................................................................
+Prêts et participations .......................................................................
 
 54
 54a
@@ -1174,12 +1208,12 @@ Prêts et participations .......................................................
 58
 
 2.5.2.2. Amortissements
-Principe .............................................................................................
-Immeubles bâtis ................................................................................
-Amortissements supplémentaires .....................................................
-Suspension d'amortissements ...........................................................
-Services industriels ...........................................................................
-Découvert ..........................................................................................
+Principe ............................................................................................
+Immeubles bâtis ...............................................................................
+Amortissements supplémentaires ....................................................
+Suspension d'amortissements ..........................................................
+Services industriels ..........................................................................
+Découvert ........................................................................................
 
 59
 60
@@ -1189,17 +1223,17 @@ Découvert .....................................................................
 64
 
 2.5.2.3. Imputations internes
-Imputations internes ..........................................................................
+Imputations internes .........................................................................
 
 65
 
 2.5.2.4. Présentation des comptes et clôture
-Présentation des comptes .................................................................
-Clôture ...............................................................................................
-Modèles .............................................................................................
-Classification .....................................................................................
-Délai ..................................................................................................
-Statistique financière .........................................................................
+Présentation des comptes ................................................................
+Clôture .............................................................................................
+Modèles ...........................................................................................
+Classification ....................................................................................
+Délai ................................................................................................
+Statistique financière ........................................................................
 
 14
 
@@ -1214,11 +1248,11 @@ Statistique financière ........................................................
 CHAPITRE 3
 Compétences financières et types de crédits
 3.1. Compétences financières
-Compétences du Conseil communal .................................................
-Placements ........................................................................................
-Participations et garanties financières ...............................................
-Commission financière ......................................................................
-Contrôle fiduciaire .............................................................................
+Compétences du Conseil communal ................................................
+Placements ......................................................................................
+Participations et garanties financières ..............................................
+Commission financière .....................................................................
+Contrôle fiduciaire ............................................................................
 
 72
 73
@@ -1227,13 +1261,13 @@ Contrôle fiduciaire ...........................................................
 76
 
 3.2. Types de crédits
-Crédit d'engagement .........................................................................
-Crédit complémentaire ......................................................................
-Montant brut ......................................................................................
-Amortissement ...................................................................................
-Clause d'urgence ...............................................................................
-Crédit budgétaire ...............................................................................
-Dépassement d'un crédit budgétaire .................................................
+Crédit d'engagement ........................................................................
+Crédit complémentaire .....................................................................
+Montant brut .....................................................................................
+Amortissement .................................................................................
+Clause d'urgence .............................................................................
+Crédit budgétaire .............................................................................
+Dépassement d'un crédit budgétaire ................................................
 
 77
 78
@@ -1245,8 +1279,8 @@ Dépassement d'un crédit budgétaire ..........................................
 
 CHAPITRE 4
 Dispositions finales
-Abrogation .........................................................................................
-Entrée en vigueur ..............................................................................
+Abrogation .......................................................................................
+Entrée en vigueur .............................................................................
 
 84
 85
