@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/839"
 title: "Verordnung vom 27. Oktober 2010 über die landwirtschaftliche Forschung (VLF)"
 short: "VLF"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/839/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-839-20110101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/839/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-839-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 915.7
 
 (VLF)
-vom 27. Oktober 2010 (Stand am 1. Januar 2011)
+vom 27. Oktober 2010 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 177 des Landwirtschaftsgesetzes vom 29. April 19981,
@@ -87,11 +87,10 @@ Art. 3
 
 Landwirtschaftlicher Forschungsrat
 
-1 Das
+1 Der
 
-Eidgenössische Volkswirtschaftsdepartement (EVD) setzt als beratendes
-Organ den ständigen Landwirtschaftlichen Forschungsrat ein. Es wählt die Präsidentin oder den Präsidenten sowie seine weiteren Mitglieder für eine Amtsdauer von
-vier Jahren.
+Bundesrat setzt als beratendes Organ den ständigen Landwirtschaftlichen
+Forschungsrat ein. Er wählt die Präsidentin oder den Präsidenten sowie seine weiteren Mitglieder für eine Amtsdauer von vier Jahren.2
 
 2 Dem Forschungsrat gehören an:
 
@@ -124,6 +123,11 @@ Agroscope
 1 Der Bund betreibt unter dem Namen Agroscope die folgenden drei landwirtschaft-
 
 lichen Forschungsanstalten:
+
+2
+
+2
+
 a.
 
 Agroscope Changins-Wädenswil (ACW);
@@ -136,26 +140,25 @@ c.
 
 Agroscope Reckenholz-Tänikon (ART).
 
-2 Der Bundesrat erteilt Agroscope zur Aufgabenerfüllung einen Leistungsauftrag.
-3 Das leitende Organ von Agroscope ist die Geschäftsleitung. Diese erlässt für
-Agroscope eine Geschäftsordnung.
-
-2
+Fassung gemäss Ziff. I 6.7 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
 
 Landwirtschaftliche Forschung
 
 915.7
 
+2 Der Bundesrat erteilt Agroscope zur Aufgabenerfüllung einen Leistungsauftrag.
+3 Das leitende Organ von Agroscope ist die Geschäftsleitung. Diese erlässt für
+Agroscope eine Geschäftsordnung.
 4 Die Geschäftsleitung besteht aus den Direktorinnen und Direktoren der Forschungsanstalten sowie dem zuständigen Direktionsmitglied des BLW. Das Direktionsmitglied des BLW führt den Vorsitz.
 5 Die
 
 Forschungsanstalten werden je von einer Direktorin oder einem Direktor
 geleitet. Die Direktorin oder der Direktor schliesst mit dem BLW eine Leistungsvereinbarung ab.
 
-6 Das
+6 Die landwirtschaftlichen Forschungsanstalten setzen Fachausschüsse ein.3
+7 Die jeweilige Forschungsanstalt entscheidet je nach Sachgebiet und Aufgabe über
 
-BLW setzt für die landwirtschaftlichen Forschungsanstalten begleitende
-Expertengruppen als beratende Organe ein. Es regelt deren Aufgaben und Zuständigkeiten in einer Geschäftsordnung.
+die Zusammensetzung der Fachausschüsse und über deren Einberufung.4
 
 3. Abschnitt: Aufgaben und Zuständigkeiten von Agroscope
 Art. 5
@@ -183,6 +186,9 @@ Agroscope Changins-Wädenswil
 ACW ist in den folgenden Bereichen federführend:
 a.
 
+3
+4
+
 in Bezug auf Forschung und Entwicklung:
 1. Pflanzenbau (Pflanzenzüchtung und genetische Ressourcen, Ackerbau,
 Weidesysteme, Rebbau und Önologie, Obst-, Gemüse-, Beeren-, Medizinal- und Gewürzpflanzenbau, Gewächshauskulturen sowie weitere
@@ -190,6 +196,15 @@ Spezialkulturen),
 2. Grundlagen für den Pflanzenschutz,
 3. Qualität und Sicherheit pflanzlicher Produkte sowie deren Wert für die
 menschliche Ernährung und Gesundheit (inklusive Lagerung und Verarbeitung);
+
+Fassung gemäss Ziff. I 6.7 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+Eingefügt durch Ziff. I 6.7 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+
+3
+
+915.7
+
+Landwirtschaft
 
 b.
 
@@ -204,20 +219,12 @@ c.
 in Bezug auf Vollzugsaufgaben:
 1. Sortenprüfung im Ackerbau, Anerkennung von Pflanzgut, Genbank und
 phytosanitäre Massnahmen,
+2. Prüfung von Pflanzenschutzmitteln sowie Düngungsrichtlinien für
+Acker- und Spezialkulturen,
+3. Kontrolle von Weinen für die Ausfuhr.
 
-3
-
-915.7
-
-Landwirtschaft
-
-2.
-3.
 Art. 7
 
-Prüfung von Pflanzenschutzmitteln sowie Düngungsrichtlinien für
-Acker- und Spezialkulturen,
-Kontrolle von Weinen für die Ausfuhr.
 Agroscope Liebefeld-Posieux
 
 ALP-Haras ist in den folgenden Bereichen federführend:
@@ -226,8 +233,7 @@ a.
 in Bezug auf Forschung und Entwicklung:
 1. Milch- und Fleischproduktion sowie -verarbeitung (insbesondere Fütterung sowie Käse- und Kulturenherstellung),
 2. Imkerei, Bienengesundheit und -zucht sowie landwirtschaftliche Pferdehaltung und -zucht,
-3. Qualität und Sicherheit von Milch-, Fleisch- und Bienenprodukten
-sowie deren Wert für die menschliche Ernährung und Gesundheit;
+3. Qualität und Sicherheit von Milch-, Fleisch- und Bienenprodukten sowie deren Wert für die menschliche Ernährung und Gesundheit;
 
 b.
 
@@ -250,17 +256,24 @@ Art. 8
 Agroscope Reckenholz-Tänikon
 
 ART ist in den folgenden Bereichen federführend:
+a.
 
 4
-
-a.
 
 in Bezug auf Forschung und Entwicklung:
 1. landwirtschaftliche Produktion und natürliche Ressourcen (Boden,
 Wasser, Luft, Biodiversität, Landschaft) sowie Klimawandel und
 Landwirtschaft,
-2. Futterpflanzenzüchtung, Grasland- und Ackerbausysteme mit Schwerpunkt Biolandbau,
-3. Agrar- und Sozioökonomie sowie Agrartechnik (einschliesslich landwirtschaftliches Bauwesen und Verfahrenstechnik der Nutztierhaltung);
+
+Landwirtschaftliche Forschung
+
+2.
+3.
+
+915.7
+
+Futterpflanzenzüchtung, Grasland- und Ackerbausysteme mit Schwerpunkt Biolandbau,
+Agrar- und Sozioökonomie sowie Agrartechnik (einschliesslich landwirtschaftliches Bauwesen und Verfahrenstechnik der Nutztierhaltung);
 
 b.
 
@@ -269,13 +282,7 @@ in Bezug auf Politikberatung, Expertise, Evaluation und Monitoring:
 2. ökonomische, ökologische und soziale Auswirkungen politischer Massnahmen auf den Agrarsektor,
 3. Agrarumweltindikatoren;
 
-Landwirtschaftliche Forschung
-
 c.
-
-Art. 9
-
-915.7
 
 in Bezug auf Vollzugsaufgaben:
 1. Grundlagen für die Düngung, Hof- und Recyclingdünger, Düngungsrichtlinien für den Futterbau sowie Referenzmethoden und Laboranerkennung für Dünger- und Bodenanalysen,
@@ -284,6 +291,9 @@ Rahmen der nationalen Bodenbeobachtung,
 3. Anerkennung von Saatgut aller Kulturen, Sortenprüfung im Futterbau,
 4. Prüfung von technischen Einrichtungen und Fahrzeugen sowie Bewilligung von Stalleinrichtungen,
 5. Ermittlung der wirtschaftlichen Lage der Landwirtschaft.
+
+Art. 9
+
 Zuständigkeiten im Einzelnen
 
 Die Geschäftsleitung von Agroscope legt die Zuständigkeiten der Forschungsanstalten im Einzelnen fest.
@@ -307,6 +317,12 @@ unterschiedlichen Standorten bearbeitet werden müssen.
 
 lichen Verwaltungen, Behörden, Fachhochschulen, Universitäten, den Eidgenössischen Technischen Hochschulen, anderen Lehranstalten, Berufs- oder Fachorganisationen und Beratungszentralen sowie den landwirtschaftlichen Produzentinnen und
 Produzenten, dem Gewerbe und der Wirtschaft zusammen.
+5
+
+915.7
+
+Landwirtschaft
+
 3 Sie
 
 arbeiten zudem mit der nationalen und internationalen wissenschaftlichen
@@ -320,12 +336,6 @@ Rechte an Immaterialgütern
 
 Arbeitsverhältnis mit Agroscope und in Ausübung ihrer dienstlichen Tätigkeit
 geschaffen worden sind; ausgenommen sind die Urheberrechte.
-5
-
-915.7
-
-Landwirtschaft
-
 2 Über die Ausübung der Rechte an Immaterialgütern, die dem Bund zustehen,
 
 entscheidet die betroffene Forschungsanstalt.
@@ -367,6 +377,13 @@ BLW anerkannten Kosten.
 3 Entscheidet das BLW auf Zuerkennung eines Forschungsbeitrages, so schliesst es
 
 mit der Gesuchstellerin oder dem Gesuchsteller einen Vertrag ab. Es kann die Leistung der Beiträge an Bedingungen knüpfen.
+
+6
+
+Landwirtschaftliche Forschung
+
+915.7
+
 4 Die Frage des Eigentums und der Ausübung der Rechte an Immaterialgütern ist
 
 vertraglich zu regeln.
@@ -376,20 +393,12 @@ Art. 16
 
 Vollzug
 
-Das BLW vollzieht diese Verordnung, soweit nicht das EVD mit dem Vollzug
-betraut ist.
-
-6
-
-Landwirtschaftliche Forschung
-
+Das BLW vollzieht diese Verordnung, soweit nicht das Eidgenössische Volkswirtschaftsdepartement mit dem Vollzug betraut ist.
 Art. 17
-
-915.7
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 9. Juni 20062 über die landwirtschaftliche Forschung wird
+Die Verordnung vom 9. Juni 20065 über die landwirtschaftliche Forschung wird
 aufgehoben.
 Art. 18
 
@@ -397,7 +406,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 
-2
+5
 
 [AS 2006 2499]
 

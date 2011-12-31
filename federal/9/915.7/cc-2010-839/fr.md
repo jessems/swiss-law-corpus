@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/839"
 title: "Ordonnance du 27 octobre 2010 sur la recherche agronomique (ORAgr)"
 short: "ORAgr"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/839/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-839-20110101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/839/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-839-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la recherche agronomique
 915.7
 
 (ORAgr)
-du 27 octobre 2010 (Etat le 1er janvier 2011)
+du 27 octobre 2010 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 177 de la loi du 29 avril 1998 sur l’agriculture1,
@@ -93,10 +93,10 @@ Art. 3
 
 Conseil de la recherche agronomique
 
-1 Le Département fédéral de l’économie (DFE) institue un conseil permanent de la
+1 Le Conseil fédéral institue un conseil permanent de la recherche agronomique à
 
-recherche agronomique en tant qu’organe consultatif. Il en désigne le président et les
-autres membres pour un mandat de quatre ans.
+titre d’organe consultatif. Il en désigne le président et les autres membres pour un
+mandat de quatre ans.2
 2 Le Conseil de la recherche agronomique comprend:
 
 a.
@@ -147,16 +147,21 @@ Agroscope Reckenholz-Tänikon (ART).
 2 Le Conseil fédéral attribue à Agroscope un mandat de prestations pour la réalisa-
 
 tion des tâches qui lui incombent.
-3 L’organe
-
-dirigeant d’Agroscope est sa direction. Celle-ci édicte un règlement
-intérieur pour Agroscope.
+2
 
 2
+
+Nouvelle teneur selon le ch. I 6.7 de l’O du 9 nov. 2011 (Réexamen des commissions
+extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
 
 Recherche agronomique
 
 915.7
+
+3 L’organe
+
+dirigeant d’Agroscope est sa direction. Celle-ci édicte un règlement
+intérieur pour Agroscope.
 
 4 La direction comprend les directeurs des stations de recherche et le membre com-
 
@@ -165,11 +170,10 @@ présidence.
 5 Chacune des stations de recherche est dirigée par un directeur. Le directeur conclut
 
 un contrat de prestations avec l’OFAG.
-6 L’OFAG
+6 Les stations de recherche agronomique instituent des comités d’experts.3
+7 Chaque station de recherche décide de la composition des comités d’experts et de
 
-institue, pour les stations de recherche agronomique, des groupes
-d’experts comme organes consultatifs. Il règle leurs tâches et leurs compétences
-dans un règlement intérieur.
+leur convocation en fonction du domaine et de la tâche à accomplir.4
 
 Section 3
 
@@ -199,6 +203,10 @@ Art. 6
 Agroscope Changins-Wädenswil
 
 ACW est responsable des domaines suivants:
+
+3
+4
+
 a.
 
 pour ce qui est de la recherche et du développement:
@@ -214,10 +222,11 @@ b.
 pour ce qui est du conseil aux politiques, des expertises, des évaluations et
 du monitoring:
 1. production végétale et ressources génétiques,
-2. protection des végétaux, fumure des grandes cultures et des cultures
-spéciales,
-3. qualité et sécurité des produits d’origine végétale et de leurs produits de
-transformation;
+
+Nouvelle teneur selon le ch. I 6.7 de l’O du 9 nov. 2011 (Réexamen des commissions
+extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
+Introduit par le ch. I 6.7 de l’O du 9 nov. 2011 (Réexamen des commissions
+extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
 
 3
 
@@ -225,16 +234,22 @@ transformation;
 
 Agriculture
 
+2.
+3.
 c.
+
+Art. 7
+
+protection des végétaux, fumure des grandes cultures et des cultures
+spéciales,
+qualité et sécurité des produits d’origine végétale et de leurs produits de
+transformation;
 
 pour ce qui est des tâches d’exécution:
 1. examen des variétés dans les domaines des grandes cultures, de la certification de plants, de la banque de gènes et des mesures phytosanitaires,
 2. examen de produits phytosanitaires et directives de fumure pour les
 grandes cultures et les cultures spéciales,
 3. contrôle de vins destinés à l’exportation.
-
-Art. 7
-
 Agroscope Liebefeld-Posieux
 
 ALP-Haras est responsable des domaines suivants:
@@ -277,15 +292,19 @@ a.
 pour ce qui est de la recherche et du développement:
 1. production agricole et ressources naturelles (sol, eau, air, biodiversité,
 paysage), ainsi que changement climatique et agriculture,
-2. sélection des plantes fourragères, systèmes herbagers et systèmes de
-grandes cultures, avec comme point fort l’agriculture biologique,
-3. économie rurale et économie sociale, technologie agricole (y compris
-constructions rurales et techniques de fabrication dans le domaine de
-l’élevage des animaux);
 
 Recherche agronomique
 
+2.
+3.
+
 915.7
+
+sélection des plantes fourragères, systèmes herbagers et systèmes de
+grandes cultures, avec comme point fort l’agriculture biologique,
+économie rurale et économie sociale, technologie agricole (y compris
+constructions rurales et techniques de fabrication dans le domaine de
+l’élevage des animaux);
 
 b.
 
@@ -329,12 +348,6 @@ Collaboration
 des raisons technico-scientifiques ou des problèmes liés à une région (par ex. en
 raison du climat, de la topographie ou de la qualité du sol) impliquent des études en
 des lieux différents.
-2 Elles collaborent entre elles et avec d’autres institutions, notamment les adminis-
-
-trations publiques, les autorités, les hautes écoles spécialisées, les universités, les
-écoles polytechniques fédérales, d’autres instituts de formation, les organisations
-professionnelles, les organisations spécialisées et les centrales de vulgarisation ainsi
-qu’avec les producteurs agricoles, l’artisanat et l’économie.
 
 5
 
@@ -342,6 +355,12 @@ qu’avec les producteurs agricoles, l’artisanat et l’économie.
 
 Agriculture
 
+2 Elles collaborent entre elles et avec d’autres institutions, notamment les adminis-
+
+trations publiques, les autorités, les hautes écoles spécialisées, les universités, les
+écoles polytechniques fédérales, d’autres instituts de formation, les organisations
+professionnelles, les organisations spécialisées et les centrales de vulgarisation ainsi
+qu’avec les producteurs agricoles, l’artisanat et l’économie.
 3 Elles collaborent en outre avec la communauté scientifique nationale et internatio-
 
 nale, en particulier dans le cadre de projets de recherche et de développement communs. A cet effet, elles s’emploient à obtenir des moyens financiers auprès
@@ -394,12 +413,6 @@ Contributions à la recherche
 instituts de recherche publics ou privés des contributions pour la réalisation de
 projets de recherche conformes au but et à l’orientation de la recherche agronomique
 de la Confédération au sens de l’art. 1.
-2 Les contributions se montent au maximum à 75 % des coûts attestés et reconnus
-
-par l’OFAG.
-3 Si l’OFAG décide l’octroi d’une contribution, il conclut un contrat avec le requé-
-
-rant. Il peut lier l’octroi de ces contributions à certaines conditions.
 
 6
 
@@ -407,6 +420,12 @@ Recherche agronomique
 
 915.7
 
+2 Les contributions se montent au maximum à 75 % des coûts attestés et reconnus
+
+par l’OFAG.
+3 Si l’OFAG décide l’octroi d’une contribution, il conclut un contrat avec le requé-
+
+rant. Il peut lier l’octroi de ces contributions à certaines conditions.
 4 La question de la propriété et de l’exercice des droits sur des biens immatériels est
 réglée par contrat.
 
@@ -419,19 +438,19 @@ Art. 16
 Exécution
 
 L’OFAG est chargé de l’exécution de la présente ordonnance, dans la mesure où elle
-n’incombe pas au DFE.
+n’incombe pas au Département fédéral de l’économie.
 Art. 17
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 9 juin 2006 sur la recherche agronomique2 est abrogée.
+L’ordonnance du 9 juin 2006 sur la recherche agronomique5 est abrogée.
 Art. 18
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2011.
 
-2
+5
 
 [RO 2006 2499]
 
