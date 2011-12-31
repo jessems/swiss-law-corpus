@@ -1,29 +1,29 @@
 ---
 jurisdiction: "FR"
 number: "631.48"
-title: "Verordnung über die abziehbaren Prämien der Kranken- und Unfallversicherung für die Steuerperiode 2011"
+title: "Verordnung über die abziehbaren Prämien der Kranken- und Unfallversicherung für die Steuerperiode 2012"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/24642/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/24643/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5511"
 format: "pdf"
 ---
 
 631.48
 Verordnung
-vom 26. Oktober 2010
+vom 11. Oktober 2011
 
 über die abziehbaren Prämien der Kranken- und
-Unfallversicherung für die Steuerperiode 2011
+Unfallversicherung für die Steuerperiode 2012
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf den Artikel 34 Abs. 1 Bst. g des Gesetzes vom 6. Juni 2000
-über die direkten Kantonssteuern (DStG);
+gestützt auf Artikel 34 Abs. 1 Bst. g des Gesetzes vom 6. Juni 2000 über
+die direkten Kantonssteuern (DStG);
 in Erwägung:
 Der Staatsrat bestimmt für jede Versicherungskategorie die abziehbaren
-Pauschalprämien der Kranken- und Unfallversicherung, wobei er sich auf
-das vom Bundesamt für Gesundheit (BAG) veröffentlichte Zahlenmaterial
-stützt.
+Pauschalprämien der Kranken- und Unfallversicherung und stützt sich
+dabei auf das vom Bundesamt für Gesundheit (BAG) veröffentlichte
+Zahlenmaterial.
 Die Pauschalbeträge entsprechen den kantonalen Durchschnittsprämien der
 Krankenpflege-Grundversicherung (mit Unfall), aufgerundet auf die
 nächsten zehn Franken.
@@ -31,7 +31,7 @@ Auf Antrag der Finanzdirektion,
 
 beschliesst:
 Art. 1
-Für die Steuerperiode 2011 werden die abziehbaren Prämien an die
+Für die Steuerperiode 2012 werden die abziehbaren Prämien an die
 Kranken- und Unfallversicherung für jede Versicherungsgruppe pauschal
 wie folgt festgesetzt:
 Fr. pro Jahr
@@ -43,19 +43,19 @@ die unterhalten werden
 c) für die Kinder (bis zum vollendeten 18. Altersjahr),
 die unterhalten werden
 
-4 130.–
+4 310.–
 
-3 640.–
-1 000.–
+3 890.–
+1 040.–
 
 1
 
 631.48
 Art. 2
 Der Anspruch auf den Abzug wird für jede Versichertenkategorie aufgrund
-des Alters am 31. Dezember 2011 oder am Ende der Steuerpflicht
+des Alters am 31. Dezember 2012 oder am Ende der Steuerpflicht
 festgelegt.
 Art. 3
-Diese Verordnung tritt am 1. Januar 2011 in Kraft.
+Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
 2
