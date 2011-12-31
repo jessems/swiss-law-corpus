@@ -3,512 +3,339 @@ jurisdiction: "GL"
 number: "V A/11/2"
 title: "Polizeiverordnung"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/33416/de"
+version: "2012-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20A/11/2/versions/1368/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6812"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Glarus
-1995
-
 V A/11/2
 
 Polizeiverordnung
-(Vom 29. April 2008)
+
+Vom 29.04.2008 (Stand 01.01.2012)
 
 Der Regierungsrat,
-gestützt auf Artikel 45 des Polizeigesetzes vom 7. Mai 2007,1)
+
+gestützt auf Artikel 45 des Polizeigesetzes vom 7. Mai 2007,[^1]
+
 beschliesst:
 
-I. Führung, Organisation
-Art. 1
-Unterstellung, Leitung, Zusammensetzung
-1
-
-Die Kantonspolizei ist dem Departement Sicherheit und Justiz (Departement) unterstellt. Sie steht unter der Leitung des Polizeikommandanten 2).
-2
-Die Kantonspolizei setzt sich aus Korpsangehörigen (Polizeifunktionären),
-Sicherheitsassistenten und Zivilangestellten zusammen.
-3 Die Kantonspolizei kann zu ihrer Unterstützung die Zivilschutzpolizei
-beiziehen. Sie ist bei einem von der Kantonspolizei geführten Einsatz dieser
-unterstellt.
-Art. 2
-Organisation
-1 Die Kantonspolizei gliedert sich in Abteilungen und einen Stab.
-2 Der Regierungsrat genehmigt die Schaffung sowie Aufhebung von Abteilungen und des Stabes. Er entscheidet des Weiteren über die Bildung und
-Aufhebung von Aussenstandorten.
-3 Die Aufgabenzuteilung, Gliederung und Personenstärke der Abteilungen
-und des Stabes sowie die räumliche und örtliche Zuständigkeit bestimmt
-der Polizeikommandant.
-
-Art. 3
-Führung
-1 Der Polizeikommandant sowie die ihm direkt unterstellten Abteilungsleiter
-
-und Stabsmitarbeiter bilden zusammen den Führungsstab der Kantonspolizei (Polizeikommando). Er steht unter der Leitung des Polizeikommandanten.
-2 Die Stellvertreter des Polizeikommandanten rekrutieren sich aus den
-Direktunterstellten.
-1)
-
-GS V A /11/1
-in dieser Verordnung verwendeten Personen- und Funktionsbezeichnungen
-beziehen sich auf beide Geschlechter.
-
-2) Die
-
-1. 7. 2008 – 33
-
-1
-
-V A/11/2
-
-Polizeiverordnung
-
-3 Zur Sicherstellung der permanenten Polizeiführung setzt der Polizeikommandant Pikettchefs ein.
-
-Art. 4
-Dienstweg
-Polizeiliche Aufträge und Ersuchen von Behörden und Verwaltungsstellen
-sind an das Polizeikommando zu richten.
-
-II. Bestand, Dienstgrad
-Art. 5
-Dienstgradeinstufung, Lohnbandzuordnung
-1 Dienstgradeinstufung und Lohnbandzuordnung erfolgen getrennt.
-2 Die Lohnbandzuordnung richtet sich nach den Bestimmungen der Lohn-
-
-verordnung1), die Gradeinstufung gemäss den Bestimmungen der vorliegenden Verordnung.
-Art. 6
-Bezeichnung der Dienstgrade
-Es bestehen folgende Dienstgrade:
-Sicherheitsassistent
-Polizist
-Gefreiter
-Gefreiter mit besonderen Aufgaben
-Korporal
-Korporal mit besonderen Aufgaben
-Wachtmeister
-Wachtmeister mit besonderen Aufgaben
-Feldweibel
-Feldweibel mit besonderen Aufgaben
-Adjutant
-Adjutant mit besonderen Aufgaben
-Leutnant
-Oberleutnant
-Hauptmann
-Major
-
-1)
-
-2
-
-GS II C/1/1
-
-Abkürzung
-
-Sichas
-Pol
-Gfr
-Gfr mbA
-Kpl
-Kpl mbA
-Wm
-Wm mbA
-Fw
-Fw mbA
-Adj
-Adj mbA
-Lt
-Oblt
-Hptm
-Maj
-
-Polizeiverordnung
-
-V A/11/2
-
-Art. 7
-Dienstgrad, Funktion
-1
-
-Die Dienstgrade werden den bei der Kantonspolizei ausgeübten Funktionen zugewiesen.
-2
-Das Departement legt die Zuweisung der Dienstgrade zu den Funktionen
-in einem separaten Funktionsraster fest.
-Art. 8
-Dienstgradeinstufung, Dienstgradanstieg
-1
-Die Dienstgradeinstufung und der Dienstgradanstieg richten sich nach
-Eignung, Leistung und Funktion der Korpsangehörigen.
-2 Sind für eine Funktion mehrere Dienstgrade vorgesehen, erfolgt bei der
-Funktionsübernahme die Einstufung in der Regel im niedrigsten dafür
-vorgesehenen Grad.
-3
-Bei der Übernahme einer Funktion mit tieferer Dienstgradeinstufung wird
-der bisherige Dienstgrad beibehalten.
-
-Art. 9
-Dienstgradanstieg innerhalb der gleichen Funktion
-Sind für eine Funktion mehrere Dienstgrade vorgesehen, kann der Anstieg in
-den nächst höheren Grad frühestens nach vier Jahren im aktuellen Grad und
-konstant guter Mitarbeiterbeurteilung erfolgen.
-Art. 10
-Festlegung Dienstgradeinstufung und Dienstgradanstieg
-1
-
-Dienstgradeinstufung und der Dienstgradanstieg werden durch das Departement verfügt.
-2
-Dienstgradanstiege erfolgen in der Regel auf den 1. Januar.
-
-III. Rechte, Pflichten
-Art. 11
-Verhalten, Disziplin
-Die Mitarbeitenden der Kantonspolizei haben innerhalb und ausserhalb des
-Dienstes alles zu unterlassen, was dem Ansehen des Korps schaden
-könnte.
-Art. 12
-Pikettdienst, Alarmbereitschaft
-1 Soweit erforderlich haben die Korpsangehörigen Pikettdienst zu leisten.
-
-1. 7. 2008 – 33
-
-3
-
-V A/11/2
-
-Polizeiverordnung
-
-2 Die
-
-Korpsangehörigen können bei Bedarf stets, auch ausserhalb des
-Pikettdienstes bzw. der Arbeitszeit, aufgeboten werden.
-3 Der Polizeikommandant regelt die Einzelheiten der Pikettstellung und der
-Alarmbereitschaft.
-Art. 13
-Versetzungspflicht
-1 Mitarbeiter der Kantonspolizei sind verpflichtet, sich versetzen zu lassen.
-2 Über
-
-Versetzungen entscheidet der Polizeikommandant aufgrund der
-dienstlichen Bedürfnisse.
-Art. 14
-Wohnsitzpflicht
-Wenn es die dienstlichen Bedürfnisse erfordern, kann der Polizeikommandant über den Wohn- und Aufenthaltsort der Korpsangehörigen entscheiden.
-Art. 15
-Uniform, Ausrüstung, Bewaffnung
-1
-
-Korpsangehörige werden uniformiert, ausgerüstet und bewaffnet.
-Die Verwendung von Uniform und Waffen erfolgt nach Anweisung des
-Polizeikommandanten. Vorbehalten bleibt die Vorschrift über den Einsatz
-von Waffen gemäss Artikel 29 des Polizeigesetzes.
-3 Bei Austritt aus dem Korps entscheidet der Polizeikommandant über die
-Rückgabe der Uniform, Ausrüstung und Bewaffnung.
-2
-
-Art. 16
-Rechtsbeistand
-Bei Eröffnung eines Strafverfahrens gegen Korpsangehörige wegen einer
-Handlung, die sie in Ausübung ihres Dienstes begangen haben, kann ihnen
-der Polizeikommandant auf Kosten des Kantons einen Rechtsbeistand zur
-Verfügung stellen.
-
-IV. Aufnahme in das Polizeikorps, Rekrutierung
-Art. 17
-Voraussetzungen
-1 In
-
-das Polizeikorps kann aufgenommen werden, wer das Schweizer
-Bürgerrecht besitzt, die erforderlichen geistigen, charakterlichen und
-körperlichen Voraussetzungen erfüllt, mündig ist sowie eine polizeiliche
-4
-
-Polizeiverordnung
-
-V A/11/2
-
-oder eine für die Erfüllung der in Frage stehenden Aufgaben ausreichende
-andere Ausbildung absolviert hat.
-2
-Nicht erforderlich ist das Schweizer Bürgerrecht oder die Absolvierung
-einer polizeilichen Grundausbildung bei Sicherheitsassistenten und Zivilangestellten.
-Art. 18
-Ausbildung
-1
-Die Ausbildung der Polizeiaspiranten erfolgt in einer anerkannten Polizeischule. Die Voraussetzungen für die Aufnahme entsprechen denjenigen von
-Artikel 19 Absatz 1 für die Aufnahme in das Polizeikorps.
-2
-Die Anstellung der Polizeiaspiranten erfolgt für die Dauer der Grundausbildung an der Polizeischule provisorisch. Deren Bestehen ist zusammen
-mit den übrigen Qualifikationen massgeblich für die definitive Anstellung.
-
-Art. 19
-Rückererstattung von Ausbildungskosten
-1 Polizeiaspiranten
-
-haben sich für vier Jahre bei der Kantonspolizei zu
-verpflichten. Bei einem vorzeitigen Austritt aus dem Polizeikorps sind die
-Ausbildungskosten anteilsmässig zurückzuerstatten. Vor Beginn der Polizeischule sind entsprechende Vereinbarungen abzuschliessen.
-2 Kommt es zu keiner definitiven Anstellung des Polizeiaspiranten, insbesondere weil die Ausbildung abgebrochen oder nicht erfolgreich abgeschlossen wurde, werden die entstandenen Ausbildungskosten zurückgefordert.
-3
-Bei Vorliegen wichtiger Gründe für die Beendigung des Anstellungsverhältnisses kann auf die Rückerstattung der Ausbildungskosten verzichtet
-werden.
-Art. 20
-Amtseid
-1
-Vor der Aufnahme des praktischen Dienstes während der Ausbildung
-werden die Polizeiaspiranten vom Polizeikommandanten zu gewissenhafter
-Erfüllung der Dienstpflichten, zur Wahrheit in allen Dienstangaben und
-Verschwiegenheit in dienstlichen Angelegenheiten zwischenvereidigt.
-2 Die neu in das Polizeikorps aufgenommenen Polizisten haben dem Departementsvorsteher folgenden Amtseid zu leisten: «Ich gelobe und schwöre,
-die Verfassung und verfassungsmässigen Gesetze strenge zu befolgen, die
-Rechte und Freiheiten des Volkes und der Bürger zu achten und die
-Vorschriften und Pflichten meines Amtes oder meiner Bedienstung treu und
-gewissenhaft zu erfüllen, so wahr als ich bitte, dass mir Gott helfe.»
-
-1. 7. 2008 – 33
-
-5
-
-V A/11/2
-
-Polizeiverordnung
-
-V. Arbeitszeit, Mehrstunden, Urlaub, Feiertage
-Art. 21
-Arbeitszeit
-1
-
-Bei der Kantonspolizei wird täglich 8,5 Stunden nach festen Arbeitszeiten
-gearbeitet.
-2 Korpsangehörige können auch zu unregelmässigen Zeiten sowie an Feiertagen und arbeitsfreien Tagen zum Einsatz aufgeboten werden.
-3
-Der Polizeikommandant regelt die Einzelheiten der Arbeits- und Dienstplanung. Er kann in besonderen Fällen die Anwendung der Bestimmungen
-des kantonalen Arbeitszeitreglementes vorsehen.
-Art. 22
-Ausgleichsruhetage
-1
-
-Korpsangehörigen, die während der Feiertage oder an arbeitsfreien Tagen
-arbeiten müssen, wird entsprechender Ersatz in Form von Ausgleichsruhetagen gewährt.
-2 Es besteht grundsätzlich Anspruch auf zwei Ausgleichsruhetage pro
-Woche, wobei diese nicht auf einen Samstag, Sonntag oder einen Feiertag
-gelegt werden müssen.
-3 Krankheits- und Unfalltage sowie Urlaubstage, die auf Ausgleichsruhetage
-fallen, werden nicht nachgewährt.
-Art. 23
-Bezug von Ausgleichsruhetagen
-1
-
-Ausgleichsruhetage sind grundsätzlich innerhalb eines Monats zu beziehen. Sie beginnen um 06.00 Uhr eines Tages und enden um 06.00 Uhr des
-nächsten Tages.
-2 Über den Zeitpunkt des Bezuges befindet das Polizeikommando im
-Rahmen der Arbeits- und Dienstplanung. Es berücksichtigt nach Möglichkeit die Wünsche und Bedürfnisse der Korpsangehörigen, wobei der Dienstbetrieb vorgeht.
-3 Ausgleichsruhetage für an den arbeitsfreien Nachmittagen des 24. und
-31. Dezember geleisteten Dienst können beliebig bezogen werden. Gleiches
-gilt für den Ausgleich der um eine Stunde reduzierten Arbeitszeit vor dem
-Fahrtsfest, dem Karfreitag, der Auffahrt, dem 1. August und dem 1. November sowie des infolge der festen täglichen Arbeitszeit von 8,5 Stunden
-zusätzlich geleisteten Dienstes von 0,5 Stunden wöchentlich.
-
-6
-
-Polizeiverordnung
-
-V A/11/2
-
-Art. 24
-Mehrstunden
-1
-
-Geleistete Mehrstunden sind grundsätzlich mit Freizeit von gleicher Dauer
-zu kompensieren, wobei höchstens 40 Mehrstunden auf ein neues Kalenderjahr übertragen werden dürfen.
-2
-Die Kompensation von Mehrstunden ist mit dem Polizeikommando frühzeitig abzusprechen.
-Art. 25
-Abwesenheiten, Urlaube
-1 Abwesenheiten für private Zwecke (gelegentliche Arzt- und Zahnarztbesu-
-
-che usw.) gelten nicht als Arbeitszeit und haben grundsätzlich ausserhalb
-derselben zu erfolgen.
-2 Der Bezug von bezahlten Urlaubstagen gemäss Artikel 30 Absatz 1 der
-Personalverordnung1) ist so früh wie möglich mit dem Polizeikommando
-abzusprechen.
-3
-Unbezahlter Urlaub bis zu einem Monat kann vom Polizeikommandanten
-gewährt werden, wenn die betrieblichen Verhältnisse es gestatten.
-Art. 26
-Zeiterfassung
-Die Zeiterfassung erfolgt durch alle Mitarbeiter der Kantonspolizei
-persönlich mit den dafür bestimmten Zeiterfassungsgeräten oder manuell
-auf Zeiterfassungsbogen. Der Polizeikommandant regelt die weiteren
-Einzelheiten.
-
-VI. Zuständigkeiten, Verfahren
-Art. 27
-Weisungsbefugnisse
-Der Polizeikommandant erlässt die erforderlichen Dienstbefehle und -anweisungen, insbesondere betreffend Führung, Organisation, Rekrutierung,
-Aus- und Weiterbildung, Kommunikation, Führung im Polizeieinsatz sowie
-Bekleidung und Ausrüstung.
-Art. 28
-Massnahmen bei Verletzung von Pflichten
-Der Polizeikommandant kann Mitarbeitern der Kantonspolizei, die ihre
-Pflichten vorsätzlich oder fahrlässig verletzen schriftliche Verweise erteilen
-1) GS II A /6/2
-
-1. 7. 2008 – 33
-
-7
-
-V A/11/2
-
-Polizeiverordnung
-
-oder deren Versetzung anordnen. Für weitergehende Disziplinarmassnahmen ist das Departement zuständig.
-Art. 29
-Massnahmen zur Wahrung der inneren Sicherheit
-Zuständig für polizeiliche Massnahmen gemäss Artikel 24b (Rayonverbot),
-24d (Meldeauflage) und 24e (Polizeigewahrsam) des Bundesgesetzes über
-Massnahmen zur Wahrung der inneren Sicherheit ist die Kantonspolizei.
-Art. 30
-Überwachung des Fernmeldeverkehrs bei einer Notsuche
-1 Zur Anordnung der Überwachung des Fernmeldeverkehrs im Rahmen der
-
-Suche und Rettung vermisster Personen gestützt auf das Bundesgesetz
-betreffend die Überwachung des Post- und Fernmeldeverkehrs ist die
-Kantonspolizei zuständig.
-2
-Die Überwachungsanordnung ist dem Kantonsgerichtspräsidenten innert
-24 Stunden zur Genehmigung zu unterbreiten.
-Art. 31
-Auflagen
-Die Kantonspolizei kann im Rahmen der Erfüllung ihrer gesetzlichen Aufgaben, für die Durchführung von Veranstaltungen sowie die Erteilung von
-Bewilligungen Auflagen machen.
-
-VII. Zusammenarbeit mit Ortsgemeinden
-Art. 32
-Die Kantonspolizei kann nach Rücksprache mit dem Departement mit den
-Gemeinden gegen kostendeckende Entschädigung spezifische Dienstleistungspakete im Bereich der polizeilichen Aufgaben vereinbaren.
-
-VIII. Bearbeiten von Personendaten
-Art. 33
-Geltungsbereich
-1
-
-Die Bestimmungen dieses Abschnitts gelten für die Bearbeitung von
-personen-, fall- und sachbezogener Daten durch die Kantonspolizei, soweit
-sie nicht als Gerichtspolizei tätig ist.
-2
-Die Bearbeitung gerichtspolizeilicher Daten untersteht der Strafprozessordnung. Dies betrifft sämtliche Daten, welche zur Abklärung einer strafbaren Handlung erhoben werden.
-
-8
-
-Polizeiverordnung
-
-V A/11/2
-
-3 Für Daten, welche in Systemen des Bundes bearbeitet werden, gelten die
-
-bundesrechtlichen Bestimmungen.
-Art. 34
-Datenerhebung
-1
-Die Kantonspolizei kann Informationen und Daten zur Erfüllung ihres
-gesetzlichen Auftrags aus offenen, privaten und amtlichen Quellen erheben
-oder entgegennehmen.
-2
-Sie kann Daten ausländischer, eidgenössischer und kantonaler Polizei-,
-Strafverfolgungs- und Verwaltungsbehörden entgegennehmen oder im
-Abrufverfahren anfragen.
-3 Kantonale und kommunale Amtsstellen oder Behörden sowie meldepflichtige Private können für die Kantonspolizei relevante Daten im Abrufverfahren zugänglich machen.
-
-Art. 35
-Datenzugriff
-1 Mitarbeitende der Kantonspolizei haben Zugang zu den Daten, soweit dies
-für die Erfüllung gerichts- oder sicherheitspolizeilicher Aufgaben notwendig
-ist.
-2 Das Polizeikommando regelt die Verantwortlichkeiten und weiteren Einzelheiten.
-
-Art. 35 a
-ViCLAS-Konkordat
-1 Die Kantonspolizei meldet gemäss Artikel 13 ViCLAS-Konkordat der Aus-
-
-senstelle die löschungspflichtigen Daten bzw. den Fristenstillstand während
-des Vollzugs einer Freiheitsstrafe oder einer Massnahme.
-2 Ihr haben hierfür folgende Stellen ohne Verzug anzuzeigen:
-a. Fachstelle Justizvollzug und Staats- und Jugendanwaltschaft als Vollzugsbehörde im Jugendstrafrecht den Beginn und das Ende einer Freiheitsstrafe oder einer stationären Massnahme (Art. 13 Abs. 1 Bst. d
-ViCLAS-Konkordat);
-b. urteilende Gerichte die erfolgten Freisprüche (Art. 13 Abs. 1 Bst. e und f
-ViCLAS-Konkordat);
-c. Staats- und Jugendanwaltschaft die definitive Ausräumung eines Verdachts (Art. 13 Bst. e ViCLAS-Konkordat).
-3 Die meldepflichtigen Stellen gemäss Absatz 2 werden von der Kantonspolizei hinsichtlich der Personen, die im ViCLAS verzeichnet sind, entsprechend informiert.
-
-7. 7. 2011– 35
-
-9
-
-V A/11/2
-
-Polizeiverordnung
-
-Art. 36
-Datenaufbewahrung, Löschung
-1
-
-Sicherheitspolizeiliche Daten sind zu vernichten, sofern innert fünf Jahren
-keine sicherheitsrelevanten Erkenntnisse mehr anfallen.
-2 Verwaltungspolizeiliche Daten unterliegen keinen Löschungsfristen.
-Art. 37
-Organisation, Aufsicht
-1
-
-Für die Datensicherheit gelten die allgemeinen kantonalen Vorschriften.1)
-2 Die Kantonspolizei ist verantwortlich für die Datenerhaltung und Datenpflege. Sie trifft die notwendigen Massnahmen zum Schutz der Daten
-vor unberechtigtem Zugriff und Verlust.
-
-IX. Schlussbestimmungen
-Art. 38
-Übergangsbestimmungen
-Die Überführung der Dienstgrade in die neue Gradstruktur gemäss den
-Artikeln 5 ff. erfolgt auf den 1. Januar 2010 (Zeitpunkt auf den die Löhne der
-Staatsangestellten gemäss Art. 29 Abs. 3 Lohnverordnung in die neuen
-Lohnbänder überführt werden). Bis zu diesem Zeitpunkt gilt insoweit das
-bisherige Recht.
-Art. 39
-Änderung bisherigen Rechts
-Mit dem Inkrafttreten dieser Verordnung werden folgende Erlasse aufgehoben:
-a. Dienstreglement vom 30. November 1964 für das Polizeikorps des
-Kantons Glarus;
-b. Reglement vom 1. Dezember 1997 über die Beförderungen bei der
-Kantonspolizei (mit Ausnahme der Übergangsregelung gemäss Art. 38
-der vorliegenden Verordnung);
-c. Verordnung vom 20. Dezember 1988 über die Arbeitszeit, Ruhetage,
-Ferien und Urlaube der Angehörigen der Kantonspolizei Glarus;
-d. sämtliche weiteren im Widerspruch mit dieser Verordnung stehenden
-Bestimmungen und Beschlüsse zur Kantonspolizei.
-Art. 40
-Inkrafttreten
-Der Regierungsrat bestimmt das Inkrafttreten.
-1)
-
-GS I F
-
-10
-
-Polizeiverordnung
-
-V A/11/2
-
-Datum des Inkrafttretens: 1. Mai 2008 1)
-Änderung der Verordnung:
-RR 7. Juli 2011
-(SBE 12. Bd.
-)
-Art. 35 a (n) in Kraft ab 1. Juli 2011
-
-1)
-
-B des RR vom 29. April 2008
-
-7. 7. 2011– 35
-
-11
+# 1. Führung, Organisation
+
+###### Art. 1 Unterstellung, Leitung, Zusammensetzung
+
+<sup>1</sup> Die Kantonspolizei ist dem Departement Sicherheit und Justiz (Departement) unterstellt. Sie steht unter der Leitung des Polizeikommandanten[^2].
+
+<sup>2</sup> Die Kantonspolizei setzt sich aus Korpsangehörigen (Polizeifunktionären), Sicherheitsassistenten und Zivilangestellten zusammen.
+
+<sup>3</sup> Die Kantonspolizei kann zu ihrer Unterstützung die Zivilschutzpolizei beiziehen. Sie ist bei einem von der Kantonspolizei geführten Einsatz dieser unterstellt.
+
+###### Art. 2 Organisation
+
+<sup>1</sup> Die Kantonspolizei gliedert sich in Abteilungen und einen Stab.
+
+<sup>2</sup> Der Regierungsrat genehmigt die Schaffung sowie Aufhebung von Abteilungen und des Stabes. Er entscheidet des Weiteren über die Bildung und Aufhebung von Aussenstandorten.
+
+<sup>3</sup> Die Aufgabenzuteilung, Gliederung und Personenstärke der Abteilungen und des Stabes sowie die räumliche und örtliche Zuständigkeit bestimmt der Polizeikommandant.
+
+###### Art. 3 Führung
+
+<sup>1</sup> Der Polizeikommandant sowie die ihm direkt unterstellten Abteilungsleiter und Stabsmitarbeiter bilden zusammen den Führungsstab der Kantonspolizei (Polizeikommando), welcher unter der Leitung des Polizeikommandanten steht.
+
+<sup>2</sup> Die Stellvertreter des Polizeikommandanten rekrutieren sich aus den Direktunterstellten.
+
+<sup>3</sup> Zur Sicherstellung der permanenten Polizeiführung setzt der Polizeikommandant Pikettchefs ein.
+
+###### Art. 4 Dienstweg
+
+<sup>1</sup> Polizeiliche Aufträge und Ersuchen von Behörden und Verwaltungsstellen sind an das Polizeikommando zu richten.
+
+# 2. Bestand, Dienstgrad
+
+###### Art. 5 Dienstgradeinstufung, Lohnbandzuordnung
+
+<sup>1</sup> Dienstgradeinstufung und Lohnbandzuordnung erfolgen getrennt.
+
+<sup>2</sup> Die Lohnbandzuordnung richtet sich nach den Bestimmungen der Lohnverordnung[^3], die Gradeinstufung gemäss den Bestimmungen der vorliegenden Verordnung.
+
+###### Art. 6 Bezeichnung der Dienstgrade
+
+<sup>1</sup> Es bestehen folgende Dienstgrade:
+
+| Dienstgrad | Abkürzung |
+|---|---|
+| Sicherheitsassistent | Sichas |
+| Polizist | Pol |
+| Gefreiter | Gfr |
+| Gefreiter mit besonderen Aufgaben | Gfr mbA |
+| Korporal | Kpl |
+| Korporal mit besonderen Aufgaben | Kpl mbA |
+| Wachtmeister | Wm |
+| Wachtmeister mit besonderen Aufgaben | Wm mbA |
+| Feldweibel | Fw |
+| Feldweibel mit besonderen Aufgaben | Fw mbA |
+| Adjutant | Adj |
+| Adjutant mit besonderen Aufgaben | Adj mbA |
+| Leutnant | Lt |
+| Oberleutnant | Oblt |
+| Hauptmann | Hptm |
+| Major | Maj |
+
+###### Art. 7 Dienstgrad, Funktion
+
+<sup>1</sup> Die Dienstgrade werden den bei der Kantonspolizei ausgeübten Funktionen zugewiesen.
+
+<sup>2</sup> Das Departement legt die Zuweisung der Dienstgrade zu den Funktionen in einem separaten Funktionsraster fest.
+
+###### Art. 8 Dienstgradeinstufung, Dienstgradanstieg
+
+<sup>1</sup> Die Dienstgradeinstufung und der Dienstgradanstieg richten sich nach Eignung, Leistung und Funktion der Korpsangehörigen.
+
+<sup>2</sup> Sind für eine Funktion mehrere Dienstgrade vorgesehen, erfolgt bei der Funktionsübernahme die Einstufung in der Regel im niedrigsten dafür vorgesehenen Grad.
+
+<sup>3</sup> Bei der Übernahme einer Funktion mit tieferer Dienstgradeinstufung wird der Dienstgrad angepasst. \*
+
+###### Art. 9 Dienstgradanstieg innerhalb der gleichen Funktion
+
+<sup>1</sup> Sind für eine Funktion mehrere Dienstgrade vorgesehen, kann der Anstieg in den nächst höheren Grad frühestens nach vier Jahren im aktuellen Grad und konstant guter Mitarbeiterbeurteilung erfolgen.
+
+###### Art. 10 Festlegung Dienstgradeinstufung und Dienstgradanstieg
+
+<sup>1</sup> Dienstgradeinstufung und der Dienstgradanstieg werden durch das Departement verfügt.
+
+<sup>2</sup> Dienstgradanstiege erfolgen in der Regel auf den 1. Januar.
+
+# 3. Rechte, Pflichten
+
+###### Art. 11 Verhalten, Disziplin
+
+<sup>1</sup> Die Mitarbeitenden der Kantonspolizei haben innerhalb und ausserhalb des Dienstes alles zu unterlassen, was dem Ansehen des Korps schaden könnte.
+
+###### Art. 12 Pikettdienst, Alarmbereitschaft
+
+<sup>1</sup> Soweit erforderlich haben die Korpsangehörigen Pikettdienst zu leisten.
+
+<sup>2</sup> Die Korpsangehörigen können bei Bedarf stets, auch ausserhalb des Pikettdienstes bzw. der Arbeitszeit, aufgeboten werden.
+
+<sup>3</sup> Der Polizeikommandant regelt die Einzelheiten der Pikettstellung und der Alarmbereitschaft.
+
+###### Art. 13 Versetzungspflicht
+
+<sup>1</sup> Mitarbeiter der Kantonspolizei sind verpflichtet, sich versetzen zu lassen.
+
+<sup>2</sup> Über Versetzungen entscheidet der Polizeikommandant aufgrund der dienstlichen Bedürfnisse.
+
+###### Art. 14 Wohnsitzpflicht
+
+<sup>1</sup> Wenn es die dienstlichen Bedürfnisse erfordern, kann der Polizeikommandant über den Wohn- und Aufenthaltsort der Korpsangehörigen entscheiden.
+
+###### Art. 15 Uniform, Ausrüstung, Bewaffnung
+
+<sup>1</sup> Korpsangehörige werden uniformiert, ausgerüstet und bewaffnet.
+
+<sup>2</sup> Die Verwendung von Uniform und Waffen erfolgt nach Anweisung des Polizeikommandanten. Vorbehalten bleibt die Vorschrift über den Einsatz von Waffen gemäss Artikel 29 des Polizeigesetzes.
+
+<sup>3</sup> Bei Austritt aus dem Korps entscheidet der Polizeikommandant über die Rückgabe der Uniform, Ausrüstung und Bewaffnung.
+
+###### Art. 16 Rechtsbeistand
+
+<sup>1</sup> Bei Eröffnung eines Strafverfahrens gegen Korpsangehörige wegen einer Handlung, die sie in Ausübung ihres Dienstes begangen haben, kann ihnen der Polizeikommandant auf Kosten des Kantons einen Rechtsbeistand zur Verfügung stellen.
+
+# 4. Aufnahme in das Polizeikorps, Rekrutierung
+
+###### Art. 17 Voraussetzungen
+
+<sup>1</sup> In das Polizeikorps kann aufgenommen werden, wer das Schweizer Bürgerrecht besitzt, die erforderlichen geistigen, charakterlichen und körperlichen Voraussetzungen erfüllt, mündig ist sowie eine polizeiliche oder eine für die Erfüllung der in Frage stehenden Aufgaben ausreichende andere Ausbildung absolviert hat.
+
+<sup>2</sup> Nicht erforderlich ist das Schweizer Bürgerrecht oder die Absolvierung einer polizeilichen Grundausbildung bei Sicherheitsassistenten und Zivilangestellten.
+
+###### Art. 18 Ausbildung
+
+<sup>1</sup> Die Ausbildung der Polizeiaspiranten erfolgt in einer anerkannten Polizeischule. Die Voraussetzungen für die Aufnahme entsprechen denjenigen von Artikel 17 Absatz 1 für die Aufnahme in das Polizeikorps.
+
+<sup>2</sup> Die Anstellung der Polizeiaspiranten erfolgt für die Dauer der Grundausbildung an der Polizeischule provisorisch. Deren Bestehen ist zusammen mit den übrigen Qualifikationen massgeblich für die definitive Anstellung.
+
+###### Art. 19 Rückererstattung von Ausbildungskosten
+
+<sup>1</sup> Polizeiaspiranten haben sich für vier Jahre bei der Kantonspolizei zu verpflichten. Bei einem vorzeitigen Austritt aus dem Polizeikorps sind die Ausbildungskosten anteilsmässig zurückzuerstatten. Vor Beginn der Polizeischule sind entsprechende Vereinbarungen abzuschliessen.
+
+<sup>2</sup> Kommt es zu keiner definitiven Anstellung des Polizeiaspiranten, insbesondere weil die Ausbildung abgebrochen oder nicht erfolgreich abgeschlossen wurde, werden die entstandenen Ausbildungskosten zurückgefordert.
+
+<sup>3</sup> Bei Vorliegen wichtiger Gründe für die Beendigung des Anstellungsverhältnisses kann auf die Rückerstattung der Ausbildungskosten verzichtet werden.
+
+###### Art. 20 Amtseid
+
+<sup>1</sup> Vor der Aufnahme des praktischen Dienstes während der Ausbildung werden die Polizeiaspiranten vom Polizeikommandanten zu gewissenhafter Erfüllung der Dienstpflichten, zur Wahrheit in allen Dienstangaben und Verschwiegenheit in dienstlichen Angelegenheiten zwischenvereidigt.
+
+<sup>2</sup> Die neu in das Polizeikorps aufgenommenen Polizisten haben dem Departementsvorsteher folgenden Amtseid zu leisten: «Ich gelobe und schwöre, die Verfassung und verfassungsmässigen Gesetze strenge zu befolgen, die Rechte und Freiheiten des Volkes und der Bürger zu achten und die Vorschriften und Pflichten meines Amtes oder meiner Bedienstung treu und gewissenhaft zu erfüllen, so wahr als ich bitte, dass mir Gott helfe.»
+
+# 5. Arbeitszeit, Mehrstunden, Urlaub, Feiertage
+
+###### Art. 21 Arbeitszeit
+
+<sup>1</sup> Bei der Kantonspolizei wird täglich 8,5 Stunden nach festen Arbeitszeiten gearbeitet.
+
+<sup>2</sup> Korpsangehörige können auch zu unregelmässigen Zeiten sowie an Feiertagen und arbeitsfreien Tagen zum Einsatz aufgeboten werden.
+
+<sup>3</sup> Der Polizeikommandant regelt die Einzelheiten der Arbeits- und Dienstplanung. Er kann in besonderen Fällen die Anwendung der Bestimmungen des kantonalen Arbeitszeitreglementes[^4] vorsehen.
+
+###### Art. 22 Ausgleichsruhetage
+
+<sup>1</sup> Korpsangehörigen, die während der Feiertage oder an arbeitsfreien Tagen arbeiten müssen, wird entsprechender Ersatz in Form von Ausgleichsruhetagen gewährt.
+
+<sup>2</sup> Es besteht grundsätzlich Anspruch auf zwei Ausgleichsruhetage pro Woche, wobei diese nicht auf einen Samstag, Sonntag oder einen Feiertag gelegt werden müssen.
+
+<sup>3</sup> Krankheits- und Unfalltage sowie Urlaubstage, die auf Ausgleichsruhetage fallen, werden nicht nachgewährt.
+
+###### Art. 23 Bezug von Ausgleichsruhetagen
+
+<sup>1</sup> Ausgleichsruhetage sind grundsätzlich innerhalb eines Monats zu beziehen. Sie beginnen um 06.00 Uhr eines Tages und enden um 06.00 Uhr des nächsten Tages.
+
+<sup>2</sup> Über den Zeitpunkt des Bezuges befindet das Polizeikommando im Rahmen der Arbeits- und Dienstplanung. Es berücksichtigt nach Möglichkeit die Wünsche und Bedürfnisse der Korpsangehörigen, wobei der Dienstbetrieb vorgeht.
+
+<sup>3</sup> Ausgleichsruhetage für an den arbeitsfreien Nachmittagen des 24. und 31. Dezember geleisteten Dienst können beliebig bezogen werden. Gleiches gilt für den Ausgleich der um eine Stunde reduzierten Arbeitszeit vor dem Fahrtsfest, dem Karfreitag, der Auffahrt, dem 1. August und dem 1. November sowie des infolge der festen täglichen Arbeitszeit von 8,5 Stunden zusätzlich geleisteten Dienstes von 0,5 Stunden wöchentlich.
+
+###### Art. 24 Mehrstunden
+
+<sup>1</sup> Geleistete Mehrstunden sind grundsätzlich mit Freizeit von gleicher Dauer zu kompensieren, wobei höchstens 40 Mehrstunden auf ein neues Kalenderjahr übertragen werden dürfen.
+
+<sup>2</sup> Die Kompensation von Mehrstunden ist mit dem Polizeikommando frühzeitig abzusprechen.
+
+###### Art. 25 Abwesenheiten, Urlaube
+
+<sup>1</sup> Abwesenheiten für private Zwecke (gelegentliche Arzt- und Zahnarztbesuche usw.) gelten nicht als Arbeitszeit und haben grundsätzlich ausserhalb derselben zu erfolgen.
+
+<sup>2</sup> Der Bezug von bezahlten Urlaubstagen gemäss Artikel 30 Absatz 1 der Personalverordnung[^5] ist so früh wie möglich mit dem Polizeikommando abzusprechen.
+
+<sup>3</sup> Unbezahlter Urlaub bis zu einem Monat kann vom Polizeikommandanten gewährt werden, wenn die betrieblichen Verhältnisse es gestatten.
+
+###### Art. 26 Zeiterfassung
+
+<sup>1</sup> Die Zeiterfassung erfolgt durch alle Mitarbeiter der Kantonspolizei persönlich mit den dafür bestimmten Zeiterfassungsgeräten oder manuell auf Zeiterfassungsbogen. Der Polizeikommandant regelt die weiteren Einzelheiten.
+
+# 6. Zuständigkeiten, Verfahren
+
+###### Art. 27 Weisungsbefugnisse
+
+<sup>1</sup> Der Polizeikommandant erlässt die erforderlichen Dienstbefehle und -anweisungen, insbesondere betreffend Führung, Organisation, Rekrutierung, Aus- und Weiterbildung, Kommunikation, Führung im Polizeieinsatz sowie Bekleidung und Ausrüstung.
+
+###### Art. 28 Massnahmen bei Verletzung von Pflichten
+
+<sup>1</sup> Der Polizeikommandant kann Mitarbeitern der Kantonspolizei, die ihre Pflichten vorsätzlich oder fahrlässig verletzen schriftliche Verweise erteilen oder deren Versetzung anordnen. Für weitergehende Disziplinarmassnahmen ist das Departement zuständig.
+
+###### Art. 29 Massnahmen zur Wahrung der inneren Sicherheit
+
+<sup>1</sup> Zuständig für polizeiliche Massnahmen gemäss Artikel 24b (Rayonverbot), 24d (Meldeauflage) und 24e (Polizeigewahrsam) des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit ist die Kantonspolizei.
+
+###### Art. 30 Überwachung des Fernmeldeverkehrs bei einer Notsuche
+
+<sup>1</sup> Zur Anordnung der Überwachung des Fernmeldeverkehrs im Rahmen der Suche und Rettung vermisster Personen gestützt auf das Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs ist die Kantonspolizei zuständig.
+
+<sup>2</sup> Die Überwachungsanordnung ist dem Kantonsgerichtspräsidenten innert 24 Stunden zur Genehmigung zu unterbreiten.
+
+###### Art. 31 Auflagen
+
+<sup>1</sup> Die Kantonspolizei kann im Rahmen der Erfüllung ihrer gesetzlichen Aufgaben, für die Durchführung von Veranstaltungen sowie die Erteilung von Bewilligungen Auflagen machen.
+
+# 7. Zusammenarbeit mit Ortsgemeinden
+
+###### Art. 32
+
+<sup>1</sup> Die Kantonspolizei kann nach Rücksprache mit dem Departement mit den Gemeinden gegen kostendeckende Entschädigung spezifische Dienstleistungspakete im Bereich der polizeilichen Aufgaben vereinbaren.
+
+# 8. Bearbeiten von Personendaten
+
+###### Art. 33 Geltungsbereich
+
+<sup>1</sup> Die Bestimmungen dieses Abschnitts gelten für die Bearbeitung von personen-, fall- und sachbezogener Daten durch die Kantonspolizei, soweit sie nicht als Gerichtspolizei tätig ist.
+
+<sup>2</sup> Die Bearbeitung gerichtspolizeilicher Daten untersteht der Strafprozessordnung. Dies betrifft sämtliche Daten, welche zur Abklärung einer strafbaren Handlung erhoben werden.
+
+<sup>3</sup> Für Daten, welche in Systemen des Bundes bearbeitet werden, gelten die bundesrechtlichen Bestimmungen.
+
+###### Art. 34 Datenerhebung
+
+<sup>1</sup> Die Kantonspolizei kann Informationen und Daten zur Erfüllung ihres gesetzlichen Auftrags aus offenen, privaten und amtlichen Quellen erheben oder entgegennehmen.
+
+<sup>2</sup> Sie kann Daten ausländischer, eidgenössischer und kantonaler Polizei-, Strafverfolgungs- und Verwaltungsbehörden entgegennehmen oder im Abrufverfahren anfragen.
+
+<sup>3</sup> Kantonale und kommunale Amtsstellen oder Behörden sowie meldepflichtige Private können für die Kantonspolizei relevante Daten im Abrufverfahren zugänglich machen.
+
+###### Art. 35 Datenzugriff
+
+<sup>1</sup> Mitarbeitende der Kantonspolizei haben Zugang zu den Daten, soweit dies für die Erfüllung gerichts- oder sicherheitspolizeilicher Aufgaben notwendig ist.
+
+<sup>2</sup> Das Polizeikommando regelt die Verantwortlichkeiten und weiteren Einzelheiten.
+
+###### Art. 35a \* ViCLAS-Konkordat
+
+<sup>1</sup> Die Kantonspolizei meldet gemäss Artikel 13 ViCLAS-Konkordat der Aussenstelle die löschungspflichtigen Daten bzw. den Fristenstillstand während des Vollzugs einer Freiheitsstrafe oder einer Massnahme.
+
+<sup>2</sup> Ihr haben hierfür folgende Stellen ohne Verzug anzuzeigen:
+
+- a. Fachstelle Justizvollzug und Staats- und Jugendanwaltschaft als Vollzugsbehörde im Jugendstrafrecht den Beginn und das Ende einer Freiheitsstrafe oder einer stationären Massnahme (Art. 13 Abs. 1 Bst. d ViCLAS-Konkordat);
+- b. urteilende Gerichte die erfolgten Freisprüche (Art. 13 Abs. 1 Bst. e und f ViCLAS-Konkordat);
+- c. Staats- und Jugendanwaltschaft die definitive Ausräumung eines Verdachts (Art. 13 Bst. e ViCLAS-Konkordat).
+
+<sup>3</sup> Die meldepflichtigen Stellen gemäss Absatz 2 werden von der Kantonspolizei hinsichtlich der Personen, die im ViCLAS verzeichnet sind, entsprechend informiert.
+
+###### Art. 36 Datenaufbewahrung, Löschung
+
+<sup>1</sup> Sicherheitspolizeiliche Daten sind zu vernichten, sofern innert fünf Jahren keine sicherheitsrelevanten Erkenntnisse mehr anfallen.
+
+<sup>2</sup> Verwaltungspolizeiliche Daten unterliegen keinen Löschungsfristen.
+
+###### Art. 37 Organisation, Aufsicht
+
+<sup>1</sup> Für die Datensicherheit gelten die allgemeinen kantonalen Vorschriften.[^6], und [^7],
+
+<sup>2</sup> Die Kantonspolizei ist verantwortlich für die Datenerhaltung und Datenpflege. Sie trifft die notwendigen Massnahmen zum Schutz der Daten vor unberechtigtem Zugriff und Verlust.
+
+# 9. Schlussbestimmungen
+
+###### Art. 38 Übergangsbestimmungen
+
+<sup>1</sup> Die Überführung der Dienstgrade in die neue Gradstruktur gemäss den Artikeln 5 ff. erfolgt auf den 1. Januar 2010 (Zeitpunkt auf den die Löhne der Staatsangestellten gemäss Art. 29 Abs. 3 Lohnverordnung in die neuen Lohnbänder überführt werden). Bis zu diesem Zeitpunkt gilt insoweit das bisherige Recht.
+
+###### Art. 39 Änderung bisherigen Rechts
+
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden folgende Erlasse aufgehoben:
+
+- a. Dienstreglement vom 30. November 1964 für das Polizeikorps des Kantons Glarus;
+- b. Reglement vom 1. Dezember 1997 über die Beförderungen bei der Kantonspolizei (mit Ausnahme der Übergangsregelung gemäss Art. 38 der vorliegenden Verordnung);
+- c. Verordnung vom 20. Dezember 1988 über die Arbeitszeit, Ruhetage, Ferien und Urlaube der Angehörigen der Kantonspolizei Glarus;
+- d. sämtliche weiteren im Widerspruch mit dieser Verordnung stehenden Bestimmungen und Beschlüsse zur Kantonspolizei.
+
+###### Art. 40 Inkrafttreten
+
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.
+
+Datum des Inkrafttretens: 1. Mai 2008[^8]
+
+SBE X/7 458
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 29.04.2008 | 01.05.2008 | Erlass | Erstfassung | SBE X/7 458 |
+| 07.07.2011 | 01.07.2011 | Art. 35a | eingefügt | SBE XII/3 164 |
+| 29.11.2011 | 01.01.2012 | Art. 8 Abs. 3 | geändert | SBE XII/3 218 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 29.04.2008 | 01.05.2008 | Erstfassung | SBE X/7 458 |
+| Art. 8 Abs. 3 | 29.11.2011 | 01.01.2012 | geändert | SBE XII/3 218 |
+| Art. 35a | 07.07.2011 | 01.07.2011 | eingefügt | SBE XII/3 164 |
+
+[^1]: GS V A/11/1
+[^2]: Die in dieser Verordnung verwendeten Personen- und Funktionsbezeichnungen beziehen sich auf beide Geschlechter.
+[^3]: GS II C/1/1
+[^4]: GS II A/6/7
+[^5]: GS II A/6/2
+[^6]: GS I F/1
+[^7]: GS I F/2
+[^8]: B des RR vom 29. April 2008
