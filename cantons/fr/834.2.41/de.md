@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.41"
 title: "Verordnung über die Liste der Pflegeheime des Kantons Freiburg"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/23359/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/23361/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5317"
 format: "pdf"
 ---
@@ -56,46 +56,46 @@ Résidence Les Martinets, 1752 Villars-sur-Glâne
 Résidence Les Epinettes, 1723 Marly
 
 110
-88
+92
 70
 87
 32
-65
+68
 50
 1
 
 Liste der Pflegeheime – V
-
-834.2.41
 
 1.8 Résidence Saint-Martin, 1741 Cottens
 1.9 Home du Gibloux, 1726 Farvagny
 1.10 Le Manoir, 1762 Givisiez
 1.11 Villa Beausite, 1700 Freiburg
 1.12 Maison Sainte Jeanne-Antide, 1762 Givisiez
-
-83
-48
-55
-76
-28
-
 Betten für Kurzaufenthalte
+1.2 EMS La Providence, 1700 Freiburg
 1.5 Foyer La Rose d’Automne, 1752 Villars-sur-Glâne
 (vormals Foyer Jean-Paul II)
 1.6 Résidence Les Martinets, 1752 Villars-sur-Glâne
+1.8 Résidence Saint-Martin, 1741 Cottens
 1.11 Villa Beausite, 1700 Freiburg
-
-4
-3
-5
-
 Betreuungsplätze im Tagesheim
 1.1 Home médicalisé de la Sarine,
 1752 Villars-sur-Glâne
 1.9 Home du Gibloux, 1726 Farvagny
 (Foyer de jour du Gibloux, 1726 Farvagny)
 2
+
+834.2.41
+102
+48
+55
+80
+28
+19
+4
+3
+2
+5
 
 8
 5
@@ -122,7 +122,7 @@ Pflegeheim Auried, 3175 Flamatt
 93
 49
 42
-34
+36
 31
 43
 42
@@ -132,31 +132,31 @@ Betten für Kurzaufenthalte
 2.2 Pflegeheim Sonnmatt, 3185 Schmitten
 2.3 Pflegeheim Wolfacker, 3186 Düdingen
 2.4 Alters- und Pflegeheim Region Aergera, 1735 Giffers
-2.6 Alters- und Pflegeheim St. Martin, 1712 Tafers
-2.7 Pflegeheim Auried, 3175 Flamatt
 
 3
 1
 2
 1
-3
-3
 2
 
 Liste der Pflegeheime – V
 
 834.2.41
 
+2.6 Alters- und Pflegeheim St. Martin, 1712 Tafers
+2.7 Pflegeheim Auried, 3175 Flamatt
 2.8 La Famille au Jardin, 1717 St. Ursen
 
-1
+3
+3
+2
 
 Betreuungsplätze im Tagesheim
 2.3 Pflegeheim Wolfacker, 3186 Düdingen
 (Tagesheim St. Wolfgang, 3186 Düdingen)
 2.8 La Famille au Jardin, 1717 St. Ursen
 
-8
+15
 10
 
 3
@@ -181,51 +181,55 @@ Betten für Langzeitaufenthalte
 85
 48
 44
-46
+47
 47
 44
-38
+40
 31
 31
-22
+25
 
 Betten für Kurzaufenthalte
 3.3 Home de la Vallée de la Jogne, 1637 Charmey
 3.10 Foyer Saint-Joseph, 1625 Sâles
+Betreuungsplätze im Tagesheim
+3.3 Home de la Vallée de la Jogne, 1637 Charmey
 4
 
-1
+2
 3
+7
 
 SEE
 
 Betten für Langzeitaufenthalte
-4.1
-4.2
-4.3
-4.4
-4.5
-
-Medizinisches Pflegeheim des Seebezirks, 3280 Murten
-Pflegeheim Jeuss, 1793 Jeuss
-Home médicalisé Saint-François, 1784 Courtepin
-Home pour personnes âgées du Vully, 1786 Sugiez
-Alters- und Pflegeheim Kerzers, 3210 Kerzers
+4.1 Medizinisches Pflegeheim des Seebezirks, 3280 Murten
 
 65
-46
-44
-32
-34
 3
 
 Liste der Pflegeheime – V
 
+4.2
+4.3
+4.4
+4.5
+4.6
+4.7
+
 834.2.41
 
-4.6 Altersheim Ulmiz, 3214 Ulmiz
-4.7 Résidence Beaulieu, 3280 Murten
+Pflegeheim Jeuss, 1793 Jeuss
+Home médicalisé Saint-François, 1784 Courtepin
+Home pour personnes âgées du Vully, 1786 Sugiez
+Alters- und Pflegeheim Kerzers, 3210 Kerzers
+Altersheim Ulmiz, 3214 Ulmiz
+Résidence Beaulieu, 3280 Murten
 
+46
+44
+32
+34
 18
 20
 
@@ -234,7 +238,7 @@ Betten für Kurzaufenthalte
 4.2 Pflegeheim Jeuss, 1793 Jeuss
 
 3
-1
+3
 
 Betreuungsplätze im Tagesheim
 4.2 Pflegeheim Jeuss, 1793 Jeuss
@@ -251,7 +255,7 @@ Betten für Langzeitaufenthalte
 5.3 Foyer Sainte-Marguerite, 1687 Vuisternens-devantRomont
 
 89
-55
+57
 42
 
 Betten für Kurzaufenthalte
@@ -277,6 +281,12 @@ Betten für Langzeitaufenthalte
 38
 
 Betten für Kurzaufenthalte
+4
+
+Liste der Pflegeheime – V
+
+834.2.41
+
 6.1 Résidence Les Mouettes, 1470 Estavayer-le-Lac
 6.4 Les Fauvettes, 1776 Montagny-la-Ville
 
@@ -284,16 +294,11 @@ Betten für Kurzaufenthalte
 7
 
 Betreuungsplätze im Tagesheim
-
-4
-
-Liste der Pflegeheime – V
-
 6.1 Résidence Les Mouettes, 1470 Estavayer-le-Lac
 (Foyer de jour Les Mouettes, 1470 Estavayer-le-Lac)
+
 7
 
-834.2.41
 7
 
 VIVISBACH
