@@ -1,225 +1,184 @@
 ---
 jurisdiction: "NE"
 number: "821.121.2"
-title: "Arrêté fixant la liste des hôpitaux et des établissements médico-sociaux du canton de Neuchâtel admis à pratiquer à la charge de l'assurance obligatoire des soins"
+title: "Arrêté fixant la liste des hôpitaux neuchâtelois admis à pratiquer à charge de l'assurance obligatoire des soins (loi fédérale sur l'assurance-maladie (LAMal))"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/62327/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/62330/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11780"
 format: "pdf"
 ---
 
 821.121.2
-15
+21
 décembre
-1999
+2011
 
 Arrêté
-fixant la liste des hôpitaux et des établissements
-médico-sociaux du canton de Neuchâtel
-admis à pratiquer à la charge
-de l'assurance obligatoire des soins
+fixant la liste des hôpitaux neuchâtelois admis à pratiquer
+à charge de l'assurance obligatoire des soins (loi fédérale
+sur l'assurance-maladie (LAMal))
 
-Etat au
-24 mai 2006
-
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941);
-vu la loi de santé, du 6 février 19952);
-vu la loi sur l'aide aux institutions de santé (LAIS), du 25 mars 19963);
-vu la loi sur les établissements spécialisés pour personnes âgées (LESPA), du
-21 mars 19724);
-vu le rapport d'information du Conseil d'Etat au Grand Conseil concernant la
-planification sanitaire, du 25 août 1999;
-sur la proposition de la conseillère d'Etat, cheffe du Département de la justice,
-de la santé et de la sécurité,
+Le Conseil d’Etat de la République et Canton de Neuchâtel,
+vu les articles 25, 35, lettre h et 39, alinéa 1, lettre e de la loi fédérale sur
+l'assurance-maladie (LAMal), du 18 mars 19941);
+vu en particulier les articles 58a à 58e de l'ordonnance fédérale sur
+l'assurance-maladie (OAMal), du 27 juin 19952);
+vu la loi de santé (LS), du 6 février 19953);
+vu la loi sur l'établissement hospitalier multisite cantonal (LEHM), du 30
+novembre 20044);
+vu la loi sur le Centre neuchâtelois de psychiatrie (LCNP), du 29 janvier 20085);
+vu l'arrêté fixant la liste des conditions à remplir par un hôpital pour pouvoir
+figurer sur la liste hospitalière cantonale 2012-2014, du 6 septembre 2011;
+vu la Convention intercantonale relative à la médecine hautement spécialisée
+(CIMHS), du 14 mars 2008)6;
+vu la décision du Comité directeur de la Conférence des directrices et des
+directeurs cantonaux de la santé (CDS) concernant le concept de groupes de
+prestations: planification hospitalière dès 2012, du 27 janvier 2011;
+vu le préavis du Conseil des hôpitaux, du 6 décembre 2011;
+sur la proposition de la conseillère d'Etat, cheffe du Département de la santé et
+des affaires sociales,
 arrête:
 
-I. DISPOSITIONS GENERALES
-Article premier En application des articles 25, 35, lettres h et k, et 39 de la
-loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 1994, le présent
-arrêté fixe la liste des hôpitaux et des établissements médico-sociaux admis à
-pratiquer à la charge de l'assurance obligatoire des soins (ci-après: la liste).
-Art. 25) La liste distingue:
-1. les hôpitaux relevant de la loi sur l'aide aux institutions de santé (LAIS), du
-25 mars 1996;
-2. les cliniques privées, à savoir les établissements sanitaires privés qui ne
-bénéficient d'aucune aide financière de la part de l'Etat et qui sont pris en
-compte uniquement pour leurs divisions privées et demi-privées;
-Art. 3 1Les missions confiées aux hôpitaux reconnus d'utilité publique figurent
-dans une annexe qui fait partie intégrante du présent arrêté.
-2
+But
 
-Les cliniques privées qui figurent dans la liste pour leurs divisions privées et
-demi-privées n'ont aucun mandat de prestations.
+Article premier Le présent arrêté fixe la liste des hôpitaux neuchâtelois
+admis à pratiquer à charge de l'assurance obligatoire des soins et qui
+bénéficient d'une subvention de l'Etat (ci-après: la liste).
 
-FO 1999 No 99
+Liste
+
+Art. 2 Les hôpitaux du canton de Neuchâtel admis dans la liste sont:
+a) Hôpitaux de soins physiques:
+– Etablissement hospitalier multisite cantonal (EHM), à Neuchâtel (Hôpital
+neuchâtelois (HNe));
+– Hôpital de la Providence, à Neuchâtel.
+b) Hôpitaux de soins psychiatriques:
+
+o
+
+FO 2011 N 51
 1)
 RS 832.10
 2)
-RSN 800.1
+RS 832.102
 3)
-RSN 802.10
+RSN 800.1
 4)
-RSN 832.30
+RSN 802.4
 5)
-Teneur selon A du 9 février 2001 (FO 2001 N° 12)
+RSN 802.310
+6)
+RSN 800.100.040
 
 1
 
 821.121.2
-II. LISTE DES HOPITAUX ET DES ETABLISSEMENTS MEDICOSOCIAUX AU SENS DE L'ARTICLE 39 LAMal
-Art. 46) Les hôpitaux et les établissements médico-sociaux du canton de
-Neuchâtel admis sont les suivants:
-1. Hôpitaux relevant de la loi sur l'aide aux institutions de santé
-Hôpitaux de soins physiques:
-Hôpitaux Cadolles/Pourtalès .................................
-Hôpital de la Providence ........................................
-Hôpital de la Béroche ............................................
-Hôpital du Val-de-Travers ......................................
-Hôpital du Val-de-Ruz/Landeyeux .........................
-Hôpital du Locle .....................................................
-Hôpital communal ..................................................
+– Centre neuchâtelois de psychiatrie (CNP), à Boudry.
+Mandats de
+prestations
 
-Neuchâtel
-Neuchâtel
-Saint-Aubin
-Couvet
-Fontaines
-Le Locle
-La Chaux-de-Fonds
+Art. 3 Les mandats de prestations confiés aux hôpitaux sont fixés dans
+l'annexe au présent arrêté.
 
-Hôpitaux de soins psychiatriques:
-Maison de santé de Préfargier ............................... Marin
-Hôpital psychiatrique cantonal de Perreux ............ Boudry
-Hôpitaux de transition:
-Hôpital de la Rochelle ............................................ Vaumarcus
-Centre de référence en soins palliatifs
-La Chrysalide ......................................................... La Chaux-de-Fonds
-2. Cliniques privées prises en compte uniquement pour leurs divisions
-privées et demi-privées
-Clinique Lanixa ...................................................... La Chaux-de-Fonds
-Clinique de La Tour ............................................... La Chaux-de-Fonds
-Art. 5
+Effet suspensif
+
+Art. 4 Tout recours contre le présent arrêté est dépourvu d’effet suspensif.
+
+Exécution
+
+Art. 5 Le Département de la santé et des affaires sociales est chargé de
+veiller à l'exécution du présent arrêté.
+
+Abrogation
+
+Art. 6 L'arrêté fixant la liste des hôpitaux et des établissements médicosociaux du canton de Neuchâtel admis à pratiquer à charge de l'assurance
+obligatoire des soins, du 15 décembre 19997), est abrogé.
+
+Entrée en vigueur Art. 7
+et durée de validité
 
 1
 
-Le présent arrêté prend effet au 15 décembre 1999.
+Le présent arrêté entre en vigueur le 1er janvier 2012.
 
 2
 
-La liste peut être modifiée en tout temps par décision du Conseil d'Etat.
+Il est valable jusqu'au 31 décembre 2014.
 
-Art. 6 L'arrêté du 22 décembre 1997 fixant la liste cantonale 1998 des
-hôpitaux et des établissements médico-sociaux en application de l'article 39
-LAMal, ainsi que les deux arrêtés complémentaires des 23 septembre 1998 et
-24 février 1999 sont abrogés.
-Art. 77) Le Département de la santé et des affaires sociales est chargé de
-l'exécution du présent arrêté, qui sera publié dans la Feuille officielle et inséré
-au Recueil de la législation neuchâteloise.
+Publication
 
-6)
+Art. 8 Le présent arrêté est publié dans la Feuille officielle et inséré au
+Recueil de la législation neuchâteloise.
+
 7)
 
 2
 
-Teneur selon A du 9 février 2001 (FO 2001 N° 12)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+FO 1999 N° 99
 
-821.121.2
-Annexe à l'arrêté du 15 décembre 1999
-fixant la liste des hôpitaux et des établissements médico-sociaux du canton de
-Neuchâtel admis à pratiquer à charge de l'assurance obligatoire des soins
-er
-
-(teneur selon arrêté du 5 mars 2003 (FO 2003 N° 20) avec effet rétroactif au 1 janvier 2003)
-
-Tableau des missions confiées aux hôpitaux subventionnés
-du canton de Neuchâtel selon la planification sanitaire cantonale
-Missions
-Méd.
-int. de
-base
+821.102.2
+Annexe
+Tableau des mandats de prestations confiés aux hôpitaux neuchâtelois
+selon la planification sanitaire cantonale
+Soins somatiques aigus:
 
 Hôpital
 
-Chirurgie de
-base
+Domaines de prestations
 
-Gyné.
-obstétrique
+neuchâtelois
 
-Pédia
-trie
-
-Néonatalogie
-
-Soins
-intensifs
-
-Rhumatologie
-
-ORL
-
-Dialyse
-
-Ophtalmologie
-
-Radiothérapie
-
-Méd.
-nucléaire
-
-Psychiatrie
-
-Transition
-
-Soins physiques
-Hôpital de
-La Chx-de-Fds1)
-La Chx-de-Fonds
-Hôpitaux
-Cadolles/
-Pourtalès1)
-Neuchâtel
-Hôpital de la
+Hôpital
+de
 Providence
-Neuchâtel
-Hôpital du Locle
-Le Locle
-Hôpital
-du Val-de-Ruz
-Fontaines
-Hôpital du Valde-Travers
-Couvet
-Hôpital de la
-Béroche2)
-Saint-Aubin
 
+la
+
+Centre
+neuchâtelois
+psychiatrie
+
+de
+
+Paquet de base
+Paquet de base programmé
+(Radio-)Oncologie
+Autres traitements
+Blessures graves
+Cardiologie et angiologie
+Chirurgie
+vasculaire
+
+cardiaque
+
+et
+
+Chirurgie thoracique
+Chirurgie Viscérale
+Dermatologie
+Endocrinologie
+Gynécologie
+Hématologie
+Infectiologie
+Néonatologie
+Néphrologie
+Neurochirurgie
+Neurologie
+Obstétrique
+Ophtalmologie
+Orthopédie
+Oto-rhino-laryngologie
+Pneumologie
+Psychiatrie et toxicologie
+Rhumatologie
+Transferts et décès
+Transplantations
+Urologie
 Soins psychiatriques
-Maison de santé
-de Préfargier
-Marin
-Hôpital
-psychiatrique
-de Perreux
-Boudry
-
-Hôpitaux de transition
-Hôpital
-de la Rochelle
-Vaumarcus
-Centre de soins
-palliatifs
-La Chrysalide
-La Chx-de-Fds
-1)
-
-Centre hospitalier principal
-
-2)
-
-Le service de médecine comprend une unité spécialisée dans le domaine des pathologies mixtes à
-composante comportementale
+Psychiatrie
+Soins somatiques non aigus
+Réadaptation
+Soins palliatifs
 
 3
