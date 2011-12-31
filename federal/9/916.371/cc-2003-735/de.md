@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/735"
 title: "Verordnung vom 26. November 2003 über den Eiermarkt (Eierverordnung, EiV)"
 short: "EiV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/735/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-735-20080101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/735/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-735-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.371
 
 (Eierverordnung, EiV)
-vom 26. November 2003 (Stand am 1. Januar 2008)
+vom 26. November 2003 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 177 Absatz 1 des Landwirtschaftsgesetzes vom 29. April 19981
@@ -28,7 +28,7 @@ verordnet:
 1. Abschnitt: Geltungsbereich
 Art. 13
 Diese Verordnung gilt für Vogeleier in der Schale, Eiprodukte getrocknet und
-Eiprodukte andere als getrocknet der im Anhang aufgeführten Zolltarifnummern4.
+Eiprodukte andere als getrocknet der in Anhang 1 Ziffer 5 der Agrareinfuhrverordnung vom 26. Oktober 20114 aufgeführten Zolltarifnummern.
 
 2. Abschnitt: Einfuhr
 Art. 2
@@ -42,31 +42,32 @@ Annahme der Einfuhrzollanmeldung zugeteilt.5
 2 Konsumeier, die nicht von Hühnern «Gallus domesticus» stammen, dürfen ohne
 
 Anrechnung an die zu verteilende Teilzollkontingentsmenge zum Kontingentszollansatz (KZA) eingeführt werden.
-Art. 3
 
-Einfuhr von Eiprodukten
-
-Bei den Zollkontingenten Nr. 10 (Eiprodukte getrocknet) und 11 (Eiprodukte andere) wird auf eine Regelung zur Verteilung verzichtet.
 AS 2003 4947
 1
 SR 910.1
 2
 SR 817.0
 3
-Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4923).
+Fassung gemäss Anhang 7 Ziff. 9 der Agrareinfuhrverordnung vom 26. Okt. 2011, in
+Kraft seit 1. Jan. 2012 (AS 2011 5325).
 4
-SR 632.10 Anhang
+SR 916.01
 5
 Fassung gemäss Anhang 4 Ziff. 58 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+1. Mai 2007 (AS 2007 1469).
 
 1
 
 916.371
-Art. 4
+Art. 3
 
 Landwirtschaft
+
+Einfuhr von Eiprodukten
+
+Bei den Zollkontingenten Nr. 10 (Eiprodukte getrocknet) und 11 (Eiprodukte andere) wird auf eine Regelung zur Verteilung verzichtet.
+Art. 4
 
 Marktverkehr6
 
@@ -102,8 +103,7 @@ den Endkonsumenten verkauft werden, sowie Eier, die vollständig gefärbt sind.1
 2 Die Stempelung muss den Namen des Herkunftslandes aufweisen, ausgeschriebe-
 
 nen oder in verständlicher Form abgekürzt in mindestens 2 mm hohen lateinischen
-Buchstaben. Als Abkürzung ist ausschliesslich der ISO 2-Code gemäss dem Länderverzeichnis für die Aussenhandelsstatistik im Gebrauchstarif12 in der Fassung vom
-1. Januar 2004 zugelassen.
+Buchstaben. Als Abkürzung ist ausschliesslich der ISO 2-Code gemäss dem Länder-
 
 6
 7
@@ -111,26 +111,25 @@ Buchstaben. Als Abkürzung ist ausschliesslich der ISO 2-Code gemäss dem Lände
 9
 10
 11
-12
 
 2
 
 Fassung gemäss Anhang 4 Ziff. 58 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+1. Mai 2007 (AS 2007 1469).
 Fassung gemäss Anhang 4 Ziff. 58 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+1. Mai 2007 (AS 2007 1469).
 Fassung gemäss Anhang 4 Ziff. 58 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+1. Mai 2007 (AS 2007 1469).
 SR 631.0
 SR 631.01
 Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3061).
-Der Gebrauchstarif kann bei der Oberzolldirektion, Monbijoustrasse 40, 3003 Bern
-eingesehen und bezogen werden.
 
 916.371
 
 Eierverordnung
 
+verzeichnis für die Aussenhandelsstatistik im Gebrauchstarif12 in der Fassung vom
+1. Januar 2004 zugelassen.
 3 Der Vollzug dieser Bestimmungen richtet sich nach der Lebensmittelgesetzgebung.
 
 Die Eidgenössische Zollverwaltung vollzieht sie im Rahmen der Zollveranlagung,
@@ -172,19 +171,17 @@ Investitionsbeitrag wird ausgerichtet für Ställe unter 1 Grossvieheinheit
 3 Der Investitionsbeitrag beträgt 600 Franken pro GVE, jedoch insgesamt höchstens
 
 die Hälfte der Baukosten.
-4 Das
 
-Gesuch muss vor Baubeginn mit dem dafür vorgesehenen Formular und
-sachdienlichen Hinweisen beim Bundesamt eingereicht werden. Ab dem 1. Oktober
-2006 können keine Gesuche mehr eingereicht werden.
-
+12
 13
 14
 15
 16
 
+Der Gebrauchstarif kann bei der Oberzolldirektion, Monbijoustrasse 40, 3003 Bern
+eingesehen oder bezogen werden.
 Fassung gemäss Anhang 4 Ziff. 58 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+1. Mai 2007 (AS 2007 1469).
 SR 910.13
 Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3061).
 SR 913.1
@@ -194,6 +191,12 @@ SR 913.1
 916.371
 
 Landwirtschaft
+
+4 Das
+
+Gesuch muss vor Baubeginn mit dem dafür vorgesehenen Formular und
+sachdienlichen Hinweisen beim Bundesamt eingereicht werden. Ab dem 1. Oktober
+2006 können keine Gesuche mehr eingereicht werden.
 
 5 Das Bundesamt bezahlt 50 Prozent des Investitionsbeitrages nach Baubeginn und
 
@@ -228,30 +231,15 @@ Aufgehoben durch Ziff. IV 73 der V vom 22. Aug. 2007 zur formellen Bereinigung d
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 [AS 1999 126, 2001 2513, 2002 2841]
 
-916.371
-
 Eierverordnung
 
-Anhang
-(Art. 1)
-Tarifnummer
+916.371
+Anhang19
 
-Warenbezeichnung
+19
 
-0407.0010, 0090
-
-Vogeleier in der Schale, frisch, haltbar gemacht oder gekocht
-
-0408.1110, 1190, Eigelb, frisch, getrocknet, in Wasser oder Dampf gekocht,
-1910, 1990
-geformt, gefroren oder in anderer Weise haltbar gemacht, auch
-mit Zusatz von Zucker oder anderen Süssstoffen.
-0408.9110, 9190, Vogeleier ohne Schale, frisch, getrocknet, in Wasser oder Dampf
-9910, 9990
-gekocht, geformt, gefroren oder in anderer Weise haltbar
-gemacht, auch mit Zusatz von Zucker oder anderen Süssstoffen.
-3502.1110, 1190, Eieralbumin, zu anderen als technischen Zwecken
-1910, 1990
+Aufgehoben durch Anhang 7 Ziff. 9 der Agrareinfuhrverordnung vom 26. Okt. 2011, mit
+Wirkung seit 1. Jan. 2012 (AS 2011 5325).
 
 5
 
