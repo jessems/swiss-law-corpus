@@ -4,8 +4,8 @@ sr: "415.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1703_1703_1703"
 title: "Ordinanza del 21 ottobre 1987 sul promovimento della ginnastica e dello sport (Ordinanza sul promovimento dello sport)"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1703_1703_1703/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1703_1703_1703-20080101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1703_1703_1703/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1703_1703_1703-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul promovimento della ginnastica e dello sport
 415.01
 
 (Ordinanza sul promovimento dello sport)1
-del 21 ottobre 1987 (Stato 1° gennaio 2008)
+del 21 ottobre 1987 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 16 capoverso 2 della legge federale del 17 marzo 19722
@@ -115,11 +115,11 @@ Per l’insegnamento dell’educazione fisica nelle scuole professionali fa stat
 
 2
 
-Nuovo testo giusta il n. I 3 dell’O del 7 nov. 2007 sulla Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-Abrogato dal n. I 3 dell’O del 7 nov. 2007 sulla Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, con effetto dal
+Nuovo testo giusta il n. I 3 dell’O del 7 nov. 2007 (nuova impostazione della perequazione
+finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1°
+gen. 2008 (RU 2007 5823).
+Abrogato dal n. I 3 dell’O del 7 nov. 2007 (nuova impostazione della perequazione
+finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
 1° gen. 2008 (RU 2007 5823).
 Nuovo testo giusta il n. I dell’O del 13 nov. 1996, in vigore dal 1° gen. 1997
 (RU 1996 3018).
@@ -134,9 +134,7 @@ Art. 6
 1 I Cantoni provvedono affinché complementarmente all’insegnamento obbligatorio
 
 dell’educazione fisica sia offerto lo sport scolastico facoltativo.
-2 La Commissione federale dello sport (CFS) funge da organo di collegamento nelle
-
-manifestazioni internazionali dello sport scolastico facoltativo.9
+2 ...9
 
 Sezione 4: Formazione e perfezionamento del personale insegnante
 Art. 7
@@ -171,7 +169,6 @@ nizzati dall’Associazione svizzera d’educazione fisica nelle scuole per gli 
 di educazione fisica:
 
 9
-
 10
 
 11
@@ -189,25 +186,26 @@ corsi eventuali per insegnanti d’educazione fisica nelle scuole normali,
 c.
 
 corsi centrali per il personale insegnante,
-Nuovo testo giusta il n. I 3 dell’O del 7 nov. 2007 sulla Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta modifica è stato
-tenuto conto in tutto il presente testo.
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta modifica è stato
-tenuto conto in tutto il presente testo.
+
+d.
+
+riunioni e manifestazioni sportive organizzate su piano nazionale.
+
+Abrogato dal n. I 4.2 dell’O del 9 nov. 2011 (verifica delle commissioni
+extraparlamentari), con effetto dal 1° gen. 2012 (RU 2011 5227).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è tenuto
+conto in tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è tenuto
+conto in tutto il presente testo.
 RS 415.023
 
 3
 
 415.01
-d.
 
 Ginnastica e sport
-
-riunioni e manifestazioni sportive organizzate su piano nazionale.
 
 2 Essa può assegnare contributi al promovimento delle manifestazioni indette dalla
 
@@ -332,14 +330,10 @@ federali interessate collaborano a titolo consultivo.
 5
 
 415.01
-Art. 15
 
 Ginnastica e sport
 
-Commissioni consultive
-
-Il Dipartimento può istituire commissioni consultive nelle quali sono rappresentati
-Cantoni nonché le associazioni e le istituzioni federali interessate.
+Art. 1515
 
 Sezione 2: Partecipanti
 Art. 16
@@ -390,7 +384,12 @@ formatore o esperto.
 Liechtenstein nonché gli stranieri domiciliati in Svizzera. Gli stranieri non domiciliati in Svizzera sono ammessi se sono attivi per un organizzatore della formazione
 dei giovani o della formazione dei quadri.
 
+15
+
 6
+
+Abrogato dal n. I 4.2 dell’O del 9 nov. 2011 (verifica delle commissioni
+extraparlamentari), con effetto dal 1° gen. 2012 (RU 2011 5227).
 
 Promovimento dello sport
 
@@ -481,7 +480,7 @@ Confederazione conformemente agli importi stabiliti nell’allegato 3 della pres
 ordinanza.
 
 Sezione 4: Prestazioni della Confederazione
-Art. 2315
+Art. 2316
 Art. 23a
 
 Contributi per la formazione dei giovani
@@ -489,7 +488,7 @@ Contributi per la formazione dei giovani
 1 Su domanda, nel limite dei crediti stanziati sono versati contributi per la forma-
 
 zione dei giovani e per i coach G+S. Le domande devono essere presentate
-all’UFSPO al più tardi un mese dopo la conclusione dell’attività G+S.16
+all’UFSPO al più tardi un mese dopo la conclusione dell’attività G+S.17
 2 I contributi sono versati agli organizzatori delle offerte G+S.
 3 L’UFSPO può ridurre o rifiutare i contributi agli organizzatori:
 
@@ -507,11 +506,11 @@ nel caso in cui contro l’organizzatore o i suoi organi sia in corso un procedi
 4 Nei casi di esigua gravità, l’UFSPO può impartire dapprima un ammonimento.
 5 Se la domanda sotto forma di conteggio è presentata tardivamente, l’UFSPO può
 
-rifiutare il contributo.17
+rifiutare il contributo.18
 
-15
 16
 17
+18
 
 8
 
@@ -638,22 +637,14 @@ Formazione dei quadri
 
 quadri. Essa versa un’indennità agli organizzatori che svolgono le altre offerte inerenti alla formazione dei quadri.
 1bis I documenti contabili devono essere presentati all’UFSPO al più tardi un mese
-dopo la conclusione della formazione dei quadri.18
-1ter Se tale termine non è rispettato, l’indennità può essere rifiutata.19
+dopo la conclusione della formazione dei quadri.19
+1ter Se tale termine non è rispettato, l’indennità può essere rifiutata.20
 2 L’entità delle indennità è stabilita nell’allegato 3.
 3 La formazione dei quadri organizzata dalle associazioni giovanili è indennizzata
 
-secondo le quote stabilite nella legge federale del 6 ottobre 198920 per la promozione
+secondo le quote stabilite nella legge federale del 6 ottobre 198921 per la promozione
 delle attività giovanili extrascolastiche.
-Art. 23i
-
-Indennità per i membri delle commissioni consultive
-
-1 La Confederazione versa un’indennità per le attività consultive di cui all’artico-
-
-lo 14.
-2 L’entità delle indennità è stabilita nell’allegato 4.
-
+Art. 23i22
 Art. 23j
 
 Indennità forfettarie per le federazioni
@@ -661,15 +652,19 @@ Indennità forfettarie per le federazioni
 1 La Confederazione può versare un’indennità forfettaria alle federazioni delle disci-
 
 pline sportive G+S a cui l’UFSPO non fornisce alcuna prestazione per quanto concerne la direzione della pertinente disciplina sportiva.
-18
+
 19
 20
+21
+22
 
 10
 
 Introdotto dal n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4593).
 Introdotto dal n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4593).
 RS 446.1
+Abrogato dal n. I 4.2 dell’O del 9 nov. 2011 (verifica delle commissioni
+extraparlamentari), con effetto dal 1° gen. 2012 (RU 2011 5227).
 
 Promovimento dello sport
 
@@ -710,19 +705,19 @@ L’UFSPO stabilisce caso per caso la parte dei costi a carico del destinatario.
 e alla distribuzione dei mezzi didattici.
 
 Capitolo 3:
-Associazione olimpica svizzera21, federazioni di ginnastica e di sport e
+Associazione olimpica svizzera23, federazioni di ginnastica e di sport e
 altre organizzazioni sportive
 Sezione 1: Contributi federali
 Art. 24
 
 Condizioni
 
-1 La Confederazione assegna contributi all’Associazione olimpica svizzera (AOS)22
+1 La Confederazione assegna contributi all’Associazione olimpica svizzera (AOS)24
 
 e alle federazioni di ginnastica e di sport che le sono affiliate alla condizione che:
 
-21
-22
+23
+24
 
 a.
 
@@ -738,9 +733,9 @@ c.
 garantiscano con la loro organizzazione e direzione un impiego dei mezzi
 federali conforme alla finalità prestabilita.
 Nuova denominazione giusta il n. I dell’O del 13 nov. 1996, in vigore dal 1° gen. 1997
-(RU 1996 3018). Di detta modificazione è stato tenuto conto in tutto il presente testo.
+(RU 1996 3018). Di detta mod. è tenuto conto in tutto il presente testo.
 Nuova denominazione giusta il n. I dell’O del 13 nov. 1996, in vigore dal 1° gen. 1997
-(RU 1996 3018). Di detta modificazione è stato tenuto conto in tutto il presente testo.
+(RU 1996 3018). Di detta mod. è tenuto conto in tutto il presente testo.
 
 11
 
@@ -767,7 +762,7 @@ coprirne i costi di pianificazione e di organizzazione.
 vani e degli adulti come anche quelli per altri sforzi effettuati in questo settore sono
 forfettari. Essi devono essere segnatamente impiegati per la formazione dei monitori
 e per coprirne i costi di pianificazione e di organizzazione.
-4 ...23
+4 ...25
 5 Il Dipartimento disciplina i particolari della ripartizione e dell’utilizzazione dei
 
 contributi federali.
@@ -787,10 +782,10 @@ Ricerca scientifica nell’ambito sportivo
 
 delle scienze sportive come la medicina, la sociologia, la psicologia e la pedagogia
 sportive nonché della sistemazione degli impianti sportivi. Esso partecipa alla pianificazione e al coordinamento in materia di politica della ricerca conformemente alla
-legge del 7 ottobre 198324 sulla ricerca.
+legge del 7 ottobre 198326 sulla ricerca.
 
-23
-24
+25
+26
 
 12
 
@@ -870,18 +865,16 @@ completiva.
 
 Ginnastica e sport
 
-Art. 31
+Art. 3127
 
 Decisione
 
-1 Il Dipartimento, su proposta della CFS e con l’autorizzazione dell’Amministrazio-
+1 Il Dipartimento decide, d’intesa con l’Amministrazione federale delle finanze, in
 
-ne federale delle finanze, decide in merito alla concessione di contributi finanziari o
-di una garanzia di deficit per le manifestazioni di importanza mondiale o paneuropea
-organizzate in Svizzera.25
-2 Il Dipartimento, su proposta della CFS, decide di assegnare i contributi federali
+merito alla concessione di contributi finanziari o di una garanzia di deficit per le
+manifestazioni di importanza mondiale o paneuropea organizzate in Svizzera.
+2 Il Dipartimento decide di assegnare i contributi federali destinati:
 
-destinati:26
 a.
 
 alle federazioni civili di ginnastica e di sport e alle altre organizzazioni sportive;
@@ -897,8 +890,6 @@ al perfezionamento degli insegnanti;
 d.
 
 ai progetti di ricerca scientifica nell’ambito sportivo.
-
-3 La CFS vigila sulla regolare utilizzazione dei contributi federali.27
 
 Art. 32
 
@@ -925,8 +916,6 @@ questo è stato versato indebitamente sulla base di indicazioni errate o incompl
 
 resse se:
 
-25
-26
 27
 28
 
@@ -940,11 +929,8 @@ b.
 
 il beneficiario non adempie il proprio compito o lo adempie soltanto parzialmente.
 
-Nuovo testo giusta il n. I dell’O del 10 nov. 2004 (RU 2004 4593).
-Nuovo testo giusta il n. I dell’O del 13 nov. 1996, in vigore dal 1° gen. 1997
-(RU 1996 3018).
-Nuovo testo giusta il n. I dell’O del 13 nov. 1996, in vigore dal 1° gen. 1997
-(RU 1996 3018).
+Nuovo testo giusta il n. I 4.2 dell’O del 9 nov. 2011 (verifica delle commissioni
+extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
 Introdotto dal n. I dell’O del 10 nov. 2004 (RU 2004 4593).
 
 Promovimento dello sport
@@ -971,12 +957,10 @@ dell’esercito partecipa all’esame delle attitudini fisiche nell’ambito del
 2bis Esso propone, in collaborazione con la scuola universitaria professionale di
 Berna, un ciclo federale di studi universitari professionali nel campo dello sport. La
 Confederazione e il Cantone di Berna regolano la collaborazione in un contratto.30
-3 Assume compiti amministrativi della CFS e designa i delegati che collaborano nei
-
-gruppi di lavoro e nei gruppi di progetto.31
+3 ...31
 4 Esso tratta per l’Ufficio federale della formazione professionale e della tecnologia32
-
-e per l’Ufficio federale dell’agricoltura i problemi tecnici concernenti l’insegnamento dell’educazione fisica nelle scuole professionali.
+e per l’Ufficio federale dell’agricoltura i problemi tecnici concernenti
+l’insegnamento dell’educazione fisica nelle scuole professionali.
 5 Acquista il materiale di ginnastica e di sport della Confederazione.
 
 Art. 36
@@ -1005,9 +989,11 @@ d.
 
 corsi nel campo delle scienze sportive;
 
-Nuovo testo giusta il n. 2 dell’all. 2 all’O del 10 apr. 2002 sul reclutamento (RS 511.11).
+Nuovo testo giusta il n. 2 dell’all. 2 all’O del 10 apr. 2002 sul reclutamento
+(RU 2002 723).
 Introdotto dal n. I dell’O del 13 mag. 1998 (RU 1998 1472).
-Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2966).
+Abrogato dal n. I 4.2 dell’O del 9 nov. 2011 (verifica delle commissioni
+extraparlamentari), con effetto dal 1° gen. 2012 (RU 2011 5227).
 La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 Nuovo testo giusta il n. I dell’O del 6 nov. 2002, in vigore dal 1° gen. 2003
@@ -1109,186 +1095,31 @@ Tasse e emolumenti
 
 Il Dipartimento emana un regolamento delle trasse e degli emolumenti per le prestazioni dell’UFSPO.
 
-Capitolo 8: Commissione federale dello sport
-Art. 4042
+Capitolo 8: ...
+Art. 40 a 4842
 
-Composizione, nomine e subordinazione
-
-1 La CFS consta di rappresentanti dei Cantoni, dei Comuni, dei settori della scuola e
-
-formazione, della ricerca, dell’AOS e delle federazioni sportive, dell’esercito come
-anche di altre personalità competenti.
-2 Il Dipartimento nomina il presidente e i membri della CFS. ...43
-3 La CFS è direttamente subordinata al capo del Dipartimento.
-
-Art. 41
-
-Compiti quale organo tecnico
-
-1 La CFS44, in qualità di organo tecnico della Confederazione, assume i compiti
-
-seguenti:
-a.
+Capitolo 9: Giurisdizione
+Art. 4943
+La procedura di ricorso contro decisioni di prima istanza pronunciate dall’UFSPO è
+retta dalle disposizioni generali concernenti l’organizzazione giudiziaria.
 
 39
 40
 41
 42
 43
-44
 
-presta consulenza al Dipartimento in tutti i problemi fondamentali riguardanti la ginnastica e gli sport;
-
-Abrogato dal n. I dell’O del 22 ago. 2007, con effetto dal 1° dic. 2007
-(RU 2007 4297).
+Abrogato dal n. I dell’O del 22 ago. 2007, con effetto dal 1° dic. 2007 (RU 2007 4297).
 Nuovo testo giusta il n. I dell’O del 22 ago. 2007, in vigore dal 1° dic. 2007
 (RU 2007 4297).
-Introdotto dal n. I dell’O del 12 gen. 2005 (RU 2005 257). Abrogato dal n. I dell’O del 22
-ago. 2007, con effetto dal 1° dic. 2007 (RU 2007 4297).
-Nuovo testo giusta il n. I dell’O del 13 nov. 1996, in vigore dal 1° gen. 1997
-(RU 1996 3018).
-Per. abrogato dal n. I dell’O del 4 dic. 2000 (RU 2000 2966).
-Nuova denominazione giusta il n. I dell’O del 13 nov. 1996, in vigore dal 1° gen. 1997
-(RU 1996 3018). Di detta modificazione è stato tenuto conto in tutto il presente testo.
+Introdotto dal n. I dell’O del 12 gen. 2005 (RU 2005 257). Abrogato dal n. I dell’O del
+22 ago. 2007, con effetto dal 1° dic. 2007 (RU 2007 4297).
+Abrogati dal n. I 4.2 dell’O del 9 nov. 2011 (verifica delle commissioni
+extraparlamentari), con effetto dal 1° gen. 2012 (RU 2011 5227).
+Nuovo testo giusta il n. II 28 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione
+giudiziaria federale), in vigore dal 1° gen. 2007 (RU 2006 4705).
 
 17
-
-415.01
-b.
-
-Ginnastica e sport
-
-segue l’evoluzione della ginnastica e degli sport in Svizzera e all’estero, partecipa ai lavori delle organizzazioni nazionali e internazionali specializzate e
-sostiene i congressi nazionali e internazionali indetti in Svizzera.
-
-2 La CFS svolge il suo compito consultivo per incarico del Dipartimento oppure
-
-secondo il proprio apprezzamento. Il Dipartimento la consulta prima di ogni decisione importante.
-Art. 4245
-
-Compiti della CFS quale organo di sorveglianza della Divisione
-SFSM e della Scuola universitaria professionale federale dello
-sport46
-
-1 La CFS esercita la sorveglianza sulla Divisione SFSM, segnatamente per quanto
-
-riguarda la Scuola universitaria professionale federale dello sport.47 Effettua presso
-quest’ultima visite periodiche e si fa informare sulle pratiche importanti.
-2 La CFS deve essere consultata per le questioni fondamentali riguardanti l’organiz-
-
-zazione e gli incarichi e presenta un resoconto al Dipartimento.48
-Art. 4349
-
-Sorveglianza su G+S
-
-1 La CFS si accerta del buon andamento di G+S.
-2 Essa nomina un delegato che fa regolarmente rapporto alla Commissione.50
-
-Art. 44
-
-Alta vigilanza esercitata in materia di formazione d’insegnanti
-d’educazione fisica
-
-La CFS coordina e sorveglia la formazione degli insegnanti d’educazione fisica
-giusta l’ordinanza del 21 ottobre 198751 sulla preparazione dei maestri di ginnastica
-e di sport nelle università.
-Art. 4552
-
-Alta vigilanza sull’educazione fisica nelle scuole professionali
-
-1 Unitamente all’Ufficio federale della formazione professionale e della tecnologia,
-
-la CFS esercita l’alta vigilanza sull’educazione fisica nelle scuole professionali.
-2 A tale scopo, la CFS può nominare un delegato che le fa regolarmente rapporto.53
-
-45
-46
-47
-48
-49
-50
-51
-52
-53
-
-18
-
-Nuovo testo giusta il n. I dell’O del 13 nov. 1996, in vigore dal 1° gen. 1997
-(RU 1996 3018).
-Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2966).
-Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2966).
-Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2966).
-Nuovo testo giusta il n. I dell’O del 13 nov. 1996, in vigore dal 1° gen. 1997
-(RU 1996 3018).
-Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2966).
-RS 415.023
-Nuovo testo giusta il n. I dell’O del 13 mag. 1998 (RU 1998 1472).
-Introdotto dal n. I dell’O del 4 dic. 2000 (RU 2000 2966).
-
-Promovimento dello sport
-
-Art. 46
-
-415.01
-
-Compiti riguardanti l’educazione fisica nella scuola elementare
-e media
-
-1 La CFS organizza periodicamente la CRCEFS.54
-2 Coordina
-
-la formazione degli insegnanti incaricati dell’educazione fisica nelle
-scuole elementari.
-
-3 Sorveglia
-
-le manifestazioni e i corsi centrali di perfezionamento organizzati
-dall’Associazione svizzera d’educazione fisica scolastica e dalla Conferenza dei
-direttori degli istituti universitari sportivi.
-Art. 47
-
-Coordinamento della ricerca scientifica in materia di sport
-
-La CFS coordina la ricerca scientifica in materia di sport e collabora specialmente
-con la Conferenza universitaria svizzera.
-Art. 4855
-
-Organizzazione
-
-1 La CFS può:
-
-a.
-
-impiegare gruppi di lavoro composti di propri specialisti e di specialisti
-esterni per la preparazione delle sue pratiche;
-
-b.
-
-designare delegati e gruppi di progetto per compiti speciali.
-
-2 Essa dirige la segreteria generale e nomina il segretario generale. Sul piano ammi-
-
-nistrativo, la segreteria generale è subordinata all’UFSPO.
-
-Capitolo 9: Giurisdizione
-Art. 4956
-La procedura di ricorso contro decisioni di prima istanza pronunciate dall’UFSPO è
-retta dalle disposizioni generali concernenti l’organizzazione giudiziaria.
-
-54
-
-55
-56
-
-Nuovo testo giusta il n. I 3 dell’O del 7 nov. 2007 sulla Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2966).
-Nuovo testo giusta il n. II 28 dell’O dell’8 nov. 2006 concernente l’adeguamento di
-ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
-federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-
-19
 
 415.01
 
@@ -1302,20 +1133,20 @@ Abrogazione del diritto anteriore
 Sono abrogate:
 1.
 
-l’ordinanza del 26 giugno 197257 concernente la legge federale che promuove la ginnastica e lo sport;
+l’ordinanza del 26 giugno 197244 concernente la legge federale che promuove la ginnastica e lo sport;
 
 2.
 
-l’ordinanza del DMF del 21 dicembre 197258 concernente l’educazione fisica
+l’ordinanza del DMF del 21 dicembre 197245 concernente l’educazione fisica
 nella scuola;
 
 3.
 
-l’ordinanza del 20 dicembre 197259 sui sussidi alle attrezzature per l’educazione sportiva;
+l’ordinanza del 20 dicembre 197246 sui sussidi alle attrezzature per l’educazione sportiva;
 
 4.
 
-l’ordinanza del DMF del 27 febbraio 197360 concernente le domande di sussidi per gli impianti di ginnastica e sport.
+l’ordinanza del DMF del 27 febbraio 197347 concernente le domande di sussidi per gli impianti di ginnastica e sport.
 
 Art. 51
 
@@ -1323,192 +1154,83 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1988.
 
-57
-58
-59
-60
+44
+45
+46
+47
 
-20
+18
 
 [RU 1972 1181, 1976 1403 art. 18, 1977 2273 n. I 51, 1983 1055 art. 3 lett. a]
 [RU 1973 323, 1978 38, 1983 1055 art. 15 cpv. 2 lett. a]
 [RU 1973 185, 1977 2273 n. I 52, 1983 1055 art. 3 lett. b]
 [RU 1976 505, 1978 39, 1983 1055 art. 15 cpv. 2 lett. f]
 
-70.00
+415.01
 
-1
-180.00
+Promovimento dello sport
 
-2
-360.00
+Allegato 148
+(art. 23b–23e)
 
-3
-540.00
-80.00
+Contributi per la formazione dei giovani
+Gruppo di utenti 1
+Genere di
+corso
 
-1
-200.00
+Corso annuale (CA)
 
-700.00
-300.00
-900.00
-900.00
-900.00
-900.00
-2
-400.00
-
-3
-600.00
-
-70.00
-
-80.00
-
-–
-× 0.5
-
-× 0.5
-× 0.5
-× 0.5
-× 0.5
-× 0.5
-× 0.5
-
-× 0.5
-× 0.5
-× 0.5
-× 0.5
-× 0.5
-× 0.5
-–
-× 0.5
-
-8–24
-
-≥90’
+Corso annuale (CA)
 
 Corso
 stagionale
 (CS)
+
+Corso
+stagionale
+(CS)
+
+CA/CS
+
+CA/CS
+
+CA/CS
+
+Durata della
+lezione
+
+90’
+
+90’
+
+90’
+
+90’
+
+–
+
+–
+
+60’
+
+Dimensione
+del gruppo
 
 8–16
 
-≥90’
+8–24
 
-Corso
-stagionale
-(CS)
+8–16
 
-–
-× 0.45
-× 0.45
+8–24
 
-× 0.5
-
-× 0.45
-× 0.45
-× 0.45
-× 0.45
-× 0.45
-× 0.45
+3–7
+(8–16)
 
 3–7
 (8–24)
 
 –
-
-CA/CS
-
-–
-× 0.5
-
-× 0.5
-× 0.5
-× 0.5
-× 0.5
-× 0.5
-× 0.5
-
-3–7
-(8–16)
-
-–
-
-CA/CS
-
-415.01
-
-–
-
-–
-–
-
-× 0.8
-× 0.8
-× 0.8
-× 0.8
-× 0.8
-× 0.8
-
-–
-
-≥60’
-
-CA/CS
-
-21
-
-Allegato 161
-(art. 23b–23e)
-
-Introdotto dall’O del 6 nov. 2002 (RU 2002 4003). Nuovo testo giusta il n. II dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4593).
-
-massimo
-
-Giorno di campo
-
-61
-
-Categoria
-massimo
-
-Competizione
-
-600.00
-250.00
-800.00
-800.00
-800.00
-800.00
-
-8–16
-
-Dimensione
-del gruppo
-
-massimo
-massimo
-massimo
-massimo
-massimo
-massimo
-
-≥90’
-
-≥90’
-
-Durata della
-lezione
-8–24
-
-Corso annuale (CA)
-
-Corso annuale (CA)
-
-Genere di
-corso
 
 Sussidio di base
 1° allenamento
@@ -1517,11 +1239,163 @@ Sussidio di base
 4° allenamento
 5° allenamento
 
-Gruppo di utenti 1
+massimo
+massimo
+massimo
+massimo
+massimo
+massimo
 
-Contributi per la formazione dei giovani
+600.00
+250.00
+800.00
+800.00
+800.00
+800.00
 
-Promovimento dello sport
+700.00
+300.00
+900.00
+900.00
+900.00
+900.00
+
+ 0.5
+ 0.5
+ 0.5
+ 0.5
+ 0.5
+ 0.5
+
+ 0.5
+ 0.5
+ 0.5
+ 0.5
+ 0.5
+ 0.5
+
+ 0.5
+ 0.5
+ 0.5
+ 0.5
+ 0.5
+ 0.5
+
+ 0.45
+ 0.45
+ 0.45
+ 0.45
+ 0.45
+ 0.45
+
+ 0.8
+ 0.8
+ 0.8
+ 0.8
+ 0.8
+ 0.8
+
+Competizione
+
+Categoria
+massimo
+
+1
+180.00
+
+–
+ 0.5
+
+–
+ 0.5
+
+–
+ 0.5
+
+–
+ 0.45
+
+–
+–
+
+Giorno di campo
+
+massimo
+
+70.00
+
+70.00
+
+80.00
+
+ 0.5
+
+ 0.45
+
+–
+
+48
+
+2
+360.00
+
+3
+540.00
+
+1
+200.00
+80.00
+
+2
+400.00
+
+3
+600.00
+
+Introdotto dall’O del 6 nov. 2002 (RU 2002 4003). Nuovo testo giusta il n. II dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4593).
+
+19
+
+415.01
+
+Ginnastica e sport
+
+Gruppo di utenti 2 (alpinismo, sci-escursionismo e arrampicata sportiva non compresi)
+
+Sussidio di base
+60 ore
+120 ore
+180 ore
+240 ore
+300 ore
+360 ore
+420 ore
+480 ore
+540 ore
+
+Genere di corso
+
+Corso annuale (CA)
+
+Corso stagionale (CS)
+
+1/2 corso stagionale
+
+CA/CS
+
+1/2 CS
+
+Dimensione del gruppo
+
+8–12
+
+8–12
+
+8–12
+
+3–7
+
+3–7
 
 massimo
 massimo
@@ -1545,10 +1419,6 @@ massimo
 700.00
 700.00
 
-8–12
-
-Dimensione del gruppo
-
 × 0.5
 × 0.5
 × 0.5
@@ -1559,53 +1429,6 @@ Dimensione del gruppo
 × 0.5
 × 0.5
 × 0.5
-
-8–12
-
-22
-
-Per giorno e per partecipante
-
-Gruppo di utenti 3
-
-Sussidio di base
-Per ogni 60 «ore/partecipante»
-
-massimo
-
-indoor
-massimo
-
-6.00
-
-60.00
-
-outdoor
-massimo
-120.00
-
-Corso stagionale (CS)
-
-Gruppo di utenti 2 (alpinismo, sci-escursionismo e arrampicata sportiva)
-
-Sussidio di base
-60 ore
-120 ore
-180 ore
-240 ore
-300 ore
-360 ore
-420 ore
-480 ore
-540 ore
-
-Corso annuale (CA)
-
-Genere di corso
-
-Gruppo di utenti 2 (alpinismo, sci-escursionismo e arrampicata sportiva non compresi)
-
-Ginnastica e sport
 
 × 0.25
 –
@@ -1618,10 +1441,6 @@ Ginnastica e sport
 –
 –
 
-8–12
-
-1/2 corso stagionale
-
 × 0.5
 × 0.5
 × 0.5
@@ -1632,10 +1451,6 @@ Ginnastica e sport
 × 0.5
 × 0.5
 × 0.5
-
-3–7
-
-CA/CS
 
 × 0.125
 –
@@ -1648,17 +1463,49 @@ CA/CS
 –
 –
 
-3–7
+Gruppo di utenti 2 (alpinismo, sci-escursionismo e arrampicata sportiva)
+Sussidio di base
+Per ogni 60 «ore/partecipante»
 
-1/2 CS
+indoor
+massimo
+
+60.00
+
+massimo
+
+6.00
+
+Gruppo di utenti 3
+Per giorno e per partecipante
+
+20
+
+outdoor
+massimo
+
+120.00
 
 415.01
+
+Promovimento dello sport
+
+Gruppo di utenti 4
+(alpinismo e sci-escursionismo non compresi)
+Per giorno e per partecipante
 
 massimo
 
 7.00
 
-23
+Gruppo di utenti 4 (alpinismo e sci-escursionismo )
+Per giorno e per partecipante
+
+massimo
+
+60.00
+
+Gruppo di utenti 5
 
 Sussidio di base
 1° allenamento
@@ -1669,7 +1516,68 @@ Sussidio di base
 Per giorno
 e per partecipante
 
-Gruppo di utenti 5
+21
+
+Genere di corso
+
+Corso annuale
+(CA)
+
+Corso
+stagionale
+(CS)
+
+1/2 corso
+stagionale
+
+CA/CS
+
+1/2 corso
+stagionale
+
+CA/CS
+
+Campo
+(vacanze)
+
+Campo
+(scuola)
+
+Durata della lezione
+
+90’
+
+90’
+
+–
+
+–
+
+–
+
+60’
+
+–
+
+–
+
+Dimensione del gruppo
+
+8–16
+
+8–16
+
+8–16
+
+3–7
+
+3–7
+
+–
+
+–
+
+–
 
 massimo
 massimo
@@ -1687,6 +1595,14 @@ massimo
 800.00
 –
 
+ 0.5
+ 0.5
+ 0.5
+ 0.5
+ 0.5
+ 0.5
+–
+
 110.00
 –
 –
@@ -1695,70 +1611,13 @@ massimo
 –
 –
 
+ 0.5
+ 0.5
+ 0.5
+ 0.5
+ 0.5
+ 0.5
 –
-
-× 0.5
-× 0.5
-× 0.5
-× 0.5
-× 0.5
-× 0.5
-–
-
-8–16
-
-Dimensione del gruppo
-
-8–16
-
-≥90’
-
-≥90’
-
-Durata della lezione
-
-1/2 corso
-stagionale
-
-8–16
-
-Corso
-stagionale
-(CS)
-
-60.00
-
-Corso annuale
-(CA)
-
-massimo
-
-Genere di corso
-
-Per giorno e per partecipante
-
-Gruppo di utenti 4 (alpinismo e sci-escursionismo )
-
-Per giorno e per partecipante
-
-Gruppo di utenti 4
-(alpinismo e sci-escursionismo non compresi)
-
-Promovimento dello sport
-
-× 0.5
-× 0.5
-× 0.5
-× 0.5
-× 0.5
-× 0.5
-–
-
-3–7
-
-–
-
-CA/CS
 
 55.–
 –
@@ -1768,26 +1627,13 @@ CA/CS
 –
 –
 
-3–7
-
+ 0.8
+ 0.8
+ 0.8
+ 0.8
+ 0.8
+ 0.8
 –
-
-1/2 corso
-stagionale
-
-× 0.8
-× 0.8
-× 0.8
-× 0.8
-× 0.8
-× 0.8
-–
-
-–
-
-≥60’
-
-CA/CS
 
 –
 –
@@ -1798,13 +1644,6 @@ CA/CS
 7.00
 
 –
-
-–
-
-Campo
-(vacanze)
-
-–
 –
 –
 –
@@ -1812,151 +1651,141 @@ Campo
 –
 3.50
 
-–
-
-–
-
-Campo
-(scuola)
-
 415.01
 
-24
+Ginnastica e sport
 
-Sussidio di base
-50 ore
-Per ogni 10 ore
+Gruppo di utenti 7 (promovimento delle nuove leve)
+Genere di corso
 
-massimo
-massimo
-massimo
+Corso annuale
+(CA)
+
+Corso annuale
+(CA)
+
+Corso annuale
+(CA)
+
+8–12
+
+8–16
 
 Livello
 
-Dimensione del
-gruppo
+1
 
-Genere di corso
+massimo
+massimo
+massimo
 
 550.00
 650.00
 130.00
 
-1
+Dimensione del
+gruppo
+
+Sussidio di base
+50 ore
+Per ogni 10 ore
+
+22
+
+CA
+
+CA
+
+CA
+
+CA
+
+CA
+
+CA
+
+8–24
 
 8–12
+8–16
+8–24
 
-Corso annuale
-(CA)
+8–12
+8–16
+8–24
 
-Gruppo di utenti 7 (promovimento delle nuove leve)
+8–12
+8–16
+8–24
 
-Ginnastica e sport
+3–7
+(8–12)
+
+3–7
+(8–16)
+
+3–7
+(8–24)
+
+1
+
+1
+
+1
+
+2
+
+3
+
+tutti
+
+tutti
+
+tutti
 
 600.00
 700.00
 140.00
 
-1
-
-8–16
-
-Corso annuale
-(CA)
-
 650.00
 750.00
 150.00
 
-1
+ 1.5
+ 1.5
+ 1.5
 
-8–24
+ 2.5
+ 2.5
+ 2.5
 
-Corso annuale
-(CA)
+ 3.0
+ 3.0
+ 3.0
 
-2
+ 0.5
+ 0.5
+ 0.5
 
-× 2.5
-× 2.5
-× 2.5
+ 0.46
+ 0.46
+ 0.46
 
-× 1.5
-× 1.5
-× 1.5
-
-8–12
-8–16
-8–24
-
-CA
-
-1
-
-8–12
-8–16
-8–24
-
-CA
-
-× 3.0
-× 3.0
-× 3.0
-
-3
-
-8–12
-8–16
-8–24
-
-CA
-
-× 0.5
-× 0.5
-× 0.5
-
-tutti
-
-3–7
-(8–12)
-
-CA
-
-× 0.46
-× 0.46
-× 0.46
-
-tutti
-
-3–7
-(8–16)
-
-CA
-
-× 0.42
-× 0.42
-× 0.42
-
-tutti
-
-3–7
-(8–24)
-
-CA
-
-415.01
+ 0.42
+ 0.42
+ 0.42
 
 415.01
 
 Promovimento dello sport
 
-Allegato 262
+Allegato 249
 (art. 23f)
 
 Indennità per guide alpine patentate titolari
 di un riconoscimento G+S
 
-62
+49
 
 1.
 
@@ -1972,13 +1801,13 @@ L’indennità forfettaria giornaliera è versata, nel caso di campi G+S, per og
 
 Introdotto dall’O del 6 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4003).
 
-25
+23
 
 415.01
 
 Ginnastica e sport
 
-Allegato 363
+Allegato 350
 (art. 23h)
 
 Indennità per la formazione dei quadri
@@ -1989,9 +1818,6 @@ Formazione dei quadri da parte dell’UFSPO
 1.1
 
 I partecipanti hanno diritto:
-
-1.2
-
 –
 
 all’alloggio e al vitto gratuiti,
@@ -2004,6 +1830,8 @@ pubblici,
 –
 
 all’indennità per perdita di guadagno.
+
+1.2
 
 L’indennità per perdita di guadagno è versata per le offerte inerenti alla
 formazione dei quadri.
@@ -2018,9 +1846,9 @@ I partecipanti hanno diritto:
 
 2.2
 
-63
+50
 
-26
+24
 
 –
 
@@ -2078,46 +1906,27 @@ La Confederazione versa agli organizzatori le indennità seguenti:
 buoni di trasporto per i viaggi a metà prezzo dei partecipanti, della
 direzione e del personale del corso con i mezzi di trasporto pubblici.
 
-27
+25
 
 415.01
 
 Ginnastica e sport
 
-Allegato 464
-(art. 23i)
+Allegato 451
 
-Indennità per le commissioni consultive
+51
 
-64
+26
 
-28
-
-1.
-
-Indennità per le spese di funzione: 60 franchi al giorno. Per meno di tre ore
-di attività nel quadro di G+S (viaggio compreso) l’importo dell’indennità per
-le spese è dimezzato.
-
-2.
-
-Indennità di pernottamento: 50 franchi. In caso di pernottamento in un edificio della Confederazione, l’importo dell’indennità di pernottamento è dimezzato.
-
-3.
-
-Rimborso delle spese di viaggio, 2a classe, prezzo del biglietto intero.
-
-4.
-
-Ai collaboratori dei Cantoni non sono versate indennità finanziarie.
-
-Introdotto dall’O del 6 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4003).
+Introdotto dall’O del 6 nov. 2002 (RU 2002 4003). Abrogato dal n. I 4.2 dell’O del
+9 nov. 2011 (verifica delle commissioni extraparlamentari), con effetto dal 1° gen. 2012
+(RU 2011 5227).
 
 415.01
 
 Promovimento dello sport
 
-Allegato 565
+Allegato 552
 (art. 23j)
 
 Indennità forfettaria per le federazioni
@@ -2130,7 +1939,7 @@ franchi
 
 2.
 
-65
+52
 
 a.
 
@@ -2158,10 +1967,10 @@ prestazioni non finanziarie dell’UFSPO.
 
 Introdotto dall’O del 6 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4003).
 
-29
+27
 
 415.01
 
-30
+28
 
 Ginnastica e sport
