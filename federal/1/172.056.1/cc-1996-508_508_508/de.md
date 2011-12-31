@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Bundesgesetz vom 16. Dezember 1994 über das öffentliche Beschaffungswesen (BöB)"
 short: "BöB"
 lang: "de"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20100701-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 172.056.1
 
 (BöB)
-vom 16. Dezember 1994 (Stand am 1. Juli 2010)
+vom 16. Dezember 1994 (Stand am 1. Januar 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 85 Ziffer 1 der Bundesverfassung1,
@@ -122,7 +122,8 @@ Aufträge an Behinderteninstitutionen, Wohltätigkeitseinrichtungen und Strafans
 
 b.
 
-Aufträge, die im Rahmen von Agrar- oder Ernährungshilfsprogrammen erteilt werden;
+Aufträge, die im Rahmen von Agrar- oder Ernährungshilfsprogrammen
+erteilt werden;
 
 c.
 
@@ -173,7 +174,8 @@ Ausländische Anbieter und Anbieterinnen
 Dieses Gesetz ist anwendbar auf Angebote von Anbietern und Anbieterinnen aus:
 a.
 
-den Vertragsstaaten des GATT-Übereinkommens über das öffentliche Beschaffungswesen, soweit diese Staaten Gegenrecht gewähren;
+den Vertragsstaaten des GATT-Übereinkommens über das öffentliche
+Beschaffungswesen, soweit diese Staaten Gegenrecht gewähren;
 
 b.
 
@@ -195,8 +197,9 @@ durch Kauf, Leasing, Miete, Pacht oder Mietkauf;
 
 b.
 
-Dienstleistungsauftrag: Vertrag zwischen der Auftraggeberin und einem Anbieter oder einer Anbieterin über die Erbringung einer Dienstleistung nach
-Anhang 1 Annex 4 des GATT-Übereinkommens;
+Dienstleistungsauftrag: Vertrag zwischen der Auftraggeberin und einem
+Anbieter oder einer Anbieterin über die Erbringung einer Dienstleistung
+nach Anhang 1 Annex 4 des GATT-Übereinkommens;
 
 c.
 
@@ -214,36 +217,33 @@ Umfang des Auftrags
 
 1 Dieses Gesetz ist nur anwendbar, wenn der geschätzte Wert des zu vergebenden
 
-öffentlichen Auftrages folgenden Schwellenwert ohne Mehrwertsteuer erreicht:7
+öffentlichen Auftrages folgenden Schwellenwert ohne Mehrwertsteuer erreicht:
+a.
 
-7
+230 000 Franken für Lieferungen;
 
-Für das zweite Semester des Jahres 2010 und das Jahr 2011 betragen die Schwellenwerte:
-230 000 Franken für Lieferungen und Dienstleistungen, 8,7 Millionen Franken für Bauwerke und 700 000 Fr. bei Lieferungen und Dienstleistungen nach Bst. d (Art. 1 der V des
-EVD vom 11. Juni 2010 – AS 2010 2647).
+b.
+
+230 000 Franken für Dienstleistungen;
+
+c.
+
+8,7 Millionen Franken für Bauwerke;
 
 3
 
 172.056.1
+d.
 
 Weisungen an die Verwaltung
 
-a.
+700 000 Franken für:
+1. Lieferungen und Dienstleistungen im Auftrag einer Auftraggeberin
+nach Artikel 2 Absatz 2 BöB,
+2. Aufträge, welche die Automobildienste der Schweizerischen Post zur
+Durchführung ihrer in der Schweiz ausgeübten Tätigkeit im Bereich des
+Personentransports vergeben.7
 
-263 000 Franken bei Lieferungen;
-
-b.
-
-263 000 Franken bei Dienstleistungen;
-
-c.
-
-10,07 Millionen Franken bei Bauwerken;
-
-d.8 806 000 Franken bei Lieferungen und Dienstleistungen im Auftrag einer
-Auftraggeberin nach Artikel 2 Absatz 2 oder für Aufträge, welche die
-Automobildienste der Schweizerischen Post zur Durchführung ihrer in der
-Schweiz ausgeübten Tätigkeit im Bereich des Personentransports vergeben.
 2 Das Eidgenössische Volkswirtschaftsdepartement (EVD) passt die Schwellenwerte
 
 im Einvernehmen mit dem Eidgenössischen Finanzdepartement (EFD) periodisch
@@ -257,9 +257,7 @@ Auftragswert
 Gesetzes zu umgehen.
 2 Vergibt die Auftraggeberin für die Realisierung eines Bauwerkes mehrere Bau-
 
-aufträge, so ist deren Gesamtwert massgebend. Der Bundesrat legt den Wert der
-einzelnen Bauaufträge fest, die auf jeden Fall den Bestimmungen dieses Gesetzes
-unterstehen. Er bestimmt, welchen prozentualen Anteil sie am Gesamtbauwerk ausmachen müssen (Bagatellklausel).
+aufträge, so ist deren Gesamtwert massgebend. Der Bundesrat legt den Wert der einzelnen Bauaufträge fest, die auf jeden Fall den Bestimmungen dieses Gesetzes unterstehen. Er bestimmt, welchen prozentualen Anteil sie am Gesamtbauwerk ausmachen müssen (Bagatellklausel).
 3 Vergibt
 
 die Auftraggeberin mehrere gleichartige Liefer- oder Dienstleistungsaufträge oder teilt sie einen Liefer- oder Dienstleistungsauftrag in mehrere gleichartige Einzelaufträge (Lose), so berechnet sich der Auftragswert aufgrund:
@@ -269,7 +267,8 @@ des tatsächlichen Wertes der während der vergangenen zwölf Monate vergebenen 
 
 b.
 
-des geschätzten Wertes der wiederkehrenden Aufträge, die in den zwölf Monaten nach der Vergabe des ersten Auftrages vergeben werden.
+des geschätzten Wertes der wiederkehrenden Aufträge, die in den zwölf
+Monaten nach der Vergabe des ersten Auftrages vergeben werden.
 
 4 Enthält ein Auftrag die Option auf Folgeaufträge, so ist der Gesamtwert mass-
 
@@ -284,14 +283,15 @@ Verfahrensgrundsätze
 
 a.
 
-8
+7
 
 4
 
 Die Auftraggeberin achtet in allen Phasen des Verfahrens auf die Gleichbehandlung der inländischen und der ausländischen Anbieter und Anbieterinnen.
 
-Fassung gemäss Anhang Ziff. 3 des Postorganisationsgesetzes vom 30. April 1997,
-in Kraft seit 1. Jan. 1998 (AS 1997 2465; BBl 1996 III 1306).
+Fassung gemäss Art. 1 der V des EVD vom 23. Nov. 2011 über die Anpassung der
+Schwellenwerte im öffentlichen Beschaffungswesen für die Jahre 2012 und 2013, in Kraft
+vom 1. Jan. 2012 bis 31. Dez. 2013 (AS 2011 5581).
 
 Öffentliches Beschaffungswesen. BG
 
@@ -312,8 +312,10 @@ erbringen, die Gleichbehandlung von Frau und Mann in Bezug auf die Lohngleichhei
 
 d.
 
-Sie wahrt den vertraulichen Charakter sämtlicher vom Anbieter oder der Anbieterin gemachten Angaben. Vorbehalten bleiben die nach der Zuschlagserteilung zu publizierenden Mitteilungen und die im Rahmen von Artikel 23
-Absätze 2 und 3 zu erteilenden Auskünfte.
+Sie wahrt den vertraulichen Charakter sämtlicher vom Anbieter oder der
+Anbieterin gemachten Angaben. Vorbehalten bleiben die nach der
+Zuschlagserteilung zu publizierenden Mitteilungen und die im Rahmen von
+Artikel 23 Absätze 2 und 3 zu erteilenden Auskünfte.
 
 2 Der Auftraggeberin steht das Recht zu, die Einhaltung der Arbeitsschutzbestim-
 
@@ -326,7 +328,8 @@ Eignungskriterien
 
 1 Die Auftraggeberin kann die Anbieter und Anbieterinnen auffordern, einen Nach-
 
-weis ihrer finanziellen, wirtschaftlichen und technischen Leistungsfähigkeit zu erbringen. Sie stellt dazu Eignungskriterien auf.
+weis ihrer finanziellen, wirtschaftlichen und technischen Leistungsfähigkeit zu
+erbringen. Sie stellt dazu Eignungskriterien auf.
 2 Sie gibt die Eignungskriterien und die erforderlichen Nachweise in der Ausschrei-
 
 bung oder in den Ausschreibungsunterlagen bekannt.
@@ -455,7 +458,7 @@ wird, muss einzeln ausgeschrieben werden.
 
 Auftraggeberinnen nach Artikel 2 Absatz 2 und die Automobildienste der Schweizerischen Post, soweit sie Aufträge zur Durchführung ihrer in der Schweiz ausgeübten Tätigkeit im Bereich des Personentransports vergeben, dürfen statt dessen
 Aufträge, die für einen bestimmten Zeitraum geplant sind, gesamthaft in einer einzigen Publikation veröffentlichen. Sie dürfen diese Aufträge auch im Rahmen eines
-Prüfungssystems nach Artikel 10 ausschreiben.9
+Prüfungssystems nach Artikel 10 ausschreiben.8
 
 Art. 19
 
@@ -481,7 +484,8 @@ es wird in der Ausschreibung darauf hingewiesen; oder
 
 b.
 
-kein Angebot erscheint als das wirtschaftlich günstigste nach Artikel 21 Absatz 1.
+kein Angebot erscheint als das wirtschaftlich günstigste nach Artikel 21
+Absatz 1.
 
 2 Der Bundesrat regelt das Verfahren nach den Grundsätzen der Vertraulichkeit, der
 
@@ -496,7 +500,7 @@ wirtschaftlich günstigste Angebot erhält den Zuschlag. Es wird ermittelt,
 indem verschiedene Kriterien berücksichtigt werden, insbesondere Termin, Qualität,
 Preis, Wirtschaftlichkeit, Betriebskosten, Kundendienst, Zweckmässigkeit der Leistung, Ästhetik, Umweltverträglichkeit, technischer Wert.
 
-9
+8
 
 Fassung gemäss Anhang Ziff. 3 des Postorganisationsgesetzes vom 30. April 1997,
 in Kraft seit 1. Jan. 1998 (AS 1997 2465; BBl 1996 III 1306).
@@ -507,6 +511,10 @@ in Kraft seit 1. Jan. 1998 (AS 1997 2465; BBl 1996 III 1306).
 
 Weisungen an die Verwaltung
 
+1bis Teilt die Auftraggeberin die zu beschaffenden Leistungen in Teilleistungen
+(Lose) auf, so kann sie festlegen, dass ein einzelner Anbieter oder eine einzelne
+Anbieterin nur eine beschränkte Anzahl Lose erhalten kann. Sie kündigt dies in der
+Ausschreibung an.9
 2 Die Zuschlagskriterien sind in den Ausschreibungsunterlagen in der Reihenfolge
 
 ihrer Bedeutung aufzuführen.
@@ -517,9 +525,12 @@ Art. 2210
 
 Vertragsschluss
 
-1 Der Vertrag mit dem Anbieter oder der Anbieterin darf nach dem Zuschlag abge-
+1 Der
 
-schlossen werden, es sei denn, das Bundesverwaltungsgericht habe einer Beschwerde die aufschiebende Wirkung nach Artikel 28 Absatz 2 erteilt.
+Vertrag mit dem Anbieter oder der Anbieterin darf nach dem Zuschlag
+abgeschlossen werden, es sei denn, das Bundesverwaltungsgericht habe einer
+Beschwerde die aufschiebende Wirkung nach Artikel 28 Absatz 2 erteilt.
+
 2 Ist ein Beschwerdeverfahren gegen die Zuschlagsverfügung hängig, so teilt die
 
 Auftraggeberin den Vertragsschluss umgehend dem Bundesverwaltungsgericht mit.
@@ -554,9 +565,16 @@ e.
 
 die ausschlaggebenden Merkmale und Vorteile des berücksichtigten Angebotes.
 
-3 Die Auftraggeberin muss Informationen nach Absatz 2 nicht liefern, wenn da-
+3 Die
 
-durch:
+Auftraggeberin muss Informationen nach Absatz 2 nicht liefern, wenn
+dadurch:
+
+9
+10
+
+8
+
 a.
 
 gegen Bundesrecht verstossen oder öffentliche Interessen verletzt würden;
@@ -565,7 +583,16 @@ b.
 
 berechtigte wirtschaftliche Interessen der Anbieter und Anbieterinnen beeinträchtigt oder der lautere Wettbewerb zwischen ihnen verletzt würde.
 
+Eingefügt durch Anhang Ziff. 1 des BG vom 18. März 2011 (6. IV-Revision, erstes
+Massnahmenpaket), in Kraft seit 1. Jan. 2012 (AS 2011 5659; BBl 2010 1817).
+Fassung gemäss Anhang Ziff. 11 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+
+Öffentliches Beschaffungswesen. BG
+
 Art. 24
+
+172.056.1
 
 Veröffentlichungen
 
@@ -573,18 +600,6 @@ Veröffentlichungen
 
 organ.
 2 Ausschreibung und Zuschlag sind immer zu veröffentlichen.
-
-10
-
-8
-
-Fassung gemäss Anhang Ziff. 11 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-
-Öffentliches Beschaffungswesen. BG
-
-172.056.1
-
 3 Bei Bauaufträgen und damit verbundenen Lieferungen sowie Dienstleistungen im
 
 Zusammenhang mit Bauvorhaben sind die Ausschreibung und der Zuschlag wenigstens in der Amtssprache des Standortes der Baute zu veröffentlichen, bei allen
@@ -630,12 +645,6 @@ Aufschiebende Wirkung
 2 Das Bundesverwaltungsgericht kann die aufschiebende Wirkung auf Gesuch hin
 
 erteilen.13
-Art. 29
-
-Anfechtbare Verfügungen
-
-Als durch Beschwerde selbständig anfechtbare Verfügungen gelten:
-
 11
 12
 13
@@ -649,9 +658,13 @@ in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 9
 
 172.056.1
+Art. 29
 
 Weisungen an die Verwaltung
 
+Anfechtbare Verfügungen
+
+Als durch Beschwerde selbständig anfechtbare Verfügungen gelten:
 a.
 
 Zuschlag oder Abbruch des Vergabeverfahrens;
@@ -709,14 +722,9 @@ Schadenersatz
 
 tung haften für einen Schaden, den sie durch eine Verfügung verursacht haben,
 deren Rechtswidrigkeit im Verfahren nach Artikel 32 Absatz 2 oder Artikel 33 festgestellt worden ist.
-2 Die Haftung nach Absatz 1 beschränkt sich auf Aufwendungen, die dem Anbieter
-
-oder der Anbieterin im Zusammenhang mit dem Vergabe- und Rechtsmittelverfahren erwachsen sind.
-3 Im Übrigen ist das Verantwortlichkeitsgesetz vom 14. März 195816 anwendbar.
 
 14
 15
-16
 
 10
 
@@ -724,13 +732,17 @@ Fassung gemäss Anhang Ziff. 11 des Verwaltungsgerichtsgesetzes vom 17. Juni 200
 in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 Fassung gemäss Anhang Ziff. 11 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-SR 170.32
 
 Öffentliches Beschaffungswesen. BG
 
-Art. 35
-
 172.056.1
+
+2 Die Haftung nach Absatz 1 beschränkt sich auf Aufwendungen, die dem Anbieter
+
+oder der Anbieterin im Zusammenhang mit dem Vergabe- und Rechtsmittelverfahren erwachsen sind.
+3 Im Übrigen ist das Verantwortlichkeitsgesetz vom 14. März 195816 anwendbar.
+
+Art. 35
 
 Schadenersatzbegehren und Frist
 
@@ -769,10 +781,12 @@ Referendum und Inkrafttreten
 
 Datum des Inkrafttretens: 1. Januar 199619
 
+16
 17
 18
 19
 
+SR 170.32
 Fassung gemäss Anhang Ziff. 11 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 Die Änderung kann unter AS 1996 508 konsultiert werden.
