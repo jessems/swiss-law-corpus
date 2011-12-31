@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.25"
 title: "Reglement über die Entschädigungen an Mitglieder und Beauftragte landeskirchlicher Behörden und Kommissionen"
 lang: "de"
-version: "2011-10-01"
-source: "https://zh.odat.ch/cc/181.25-074.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/181.25-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22696"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -137,10 +137,12 @@ Die Mitglieder kirchenrätlicher Kommissionen erhalten die Entschädigungen gem�
 
 <sup>1</sup> Die Mitglieder der Bezirkskirchenpflegen erhalten für Visitationen und Sitzungen die Entschädigungen gemäss § 1.
 
-<sup>2</sup> Jeder Bezirkskirchenpflege steht für das Präsidium und weitere Funktionen eine jährliche Pauschale zur Verfügung. Sie beträgt:
+<sup>2</sup> Jeder Bezirkskirchenpflege steht für das Präsidium und weitere Funktionen eine jährliche Pauschale zur Verfügung. Sie beträgt[^6]
 
-- für die kirchlichen Bezirke Winterthur, Zürich rechts und links der Limmat Fr. 4500
-- für die übrigen kirchlichen Bezirke Fr. 3500
+- a. für Bezirkskirchenpflegen mit 5 Mitgliedern Fr. 7000,
+- b. für Bezirkskirchenpflegen mit 7 Mitgliedern Fr. 10 000,
+- c. für Bezirkskirchenpflegen mit 9 Mitgliedern Fr. 14 000,
+- d. für Bezirkskirchenpflegen mit 11 und mehr Mitgliedern Fr. 20 000.
 
 <sup>3</sup> Die Bezirkskirchenpflege entscheidet zu Beginn jeder Amtsdauer über die Aufteilung der Pauschale. Sie meldet den Verteilerschlüssel dem Kirchenrat.
 
@@ -167,3 +169,4 @@ Dieses Reglement tritt auf den 15. Juni 2007 in Kraft und ersetzt das Entschädi
 [^3]: LS 181.40.
 [^4]: Fassung gemäss B vom 14. Juni 2011 (OS 66, 497; ABl 2011, 1834). In Kraft seit 1. Oktober 2011.
 [^5]: Aufgehoben durch B vom 14. Juni 2011 (OS 66, 497; ABl 2011, 1834). In Kraft seit 1. Oktober 2011.
+[^6]: Fassung gemäss B vom 14. Juni 2011 (OS 66, 497; ABl 2011, 1834). In Kraft seit 1. Januar 2012.
