@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "132.1"
 title: "Gesetz über den Kantonsrat"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/69475/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/69476/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13595"
 format: "pdf"
 ---
@@ -12,11 +12,11 @@ format: "pdf"
 132.1
 Gesetz
 über den Kantonsrat (Kantonsratsgesetz)
-vom 21. April 20051
+vom 21. April 2005 1
 
 Der Kantonsrat des Kantons Obwalden,
 gestützt auf Artikel 60 und 67 Absatz 2 der Kantonsverfassung vom 19. Mai
-19682,
+1968 2,
 beschliesst:
 
 I. Allgemeine Bestimmungen
@@ -89,9 +89,10 @@ Ausstand.
 ABl 2005, 516 und 710; geändert durch das Gesetz über den Datenschutz
 (Datenschutzgesetz) vom 25. Januar 2008, in Kraft seit 1. November 2008 (ABl 2008,
 146), den Nachtrag vom 26. Juni 2009, in Kraft seit 1. Juli 2009 (ABl 2009, 1078), den
-Nachtrag vom 11. März 2010, in Kraft seit 1. Mai 2010 (ABl 2010, 534), und das
-Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (ABl 2010,
-1032 Ziff. I. 4. und 1327)
+Nachtrag vom 11. März 2010, in Kraft seit 1. Mai 2010 (ABl 2010, 534), das Gesetz
+über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (ABl 2010, 1032
+Ziff. I. 4. und 1327), und Art. 105 des Finanzhaushaltsgesetzes vom 11. März 2010, in
+Kraft seit 1. Januar 2012 (ABl 2010, 480 und 783)
 GDB 101
 
 Kantonsratsgesetz
@@ -169,7 +170,7 @@ Die Mitglieder des Kantonsrats und des Regierungsrats haben bei Wahlen
 und Sachgeschäften, die sie unmittelbar betreffen, in den Ausstand zu
 treten, insbesondere:
 a. wenn sie selber oder eine ihnen gemäss Art. 14 Abs. 1 Bst. a und b des
-Gerichtsorganisationsgesetzes3 nahestehende Person in die Wahl
+Gerichtsorganisationsgesetzes 3 nahestehende Person in die Wahl
 kommen;
 b. wenn ein Geschäft einer natürlichen oder juristischen Person zur
 Beratung steht, an dem sie in Beratungsfunktion bzw. in deren Leitung
@@ -192,7 +193,7 @@ Art. 9
 
 Entschädigung
 
-Die Entschädigung der Ratsmitglieder richtet sich nach dem Behördengesetz4.
+Die Entschädigung der Ratsmitglieder richtet sich nach dem Behördengesetz 4.
 C. Fraktionen
 Art. 10
 
@@ -305,7 +306,7 @@ Einberufung
 1
 
 Die Ratspräsidentin oder der Ratspräsident beruft die Sitzungen in den
-Fällen von Art. 68 der Kantonsverfassung5 oder auf Beschluss der Ratsleitung ein.
+Fällen von Art. 68 der Kantonsverfassung 5 oder auf Beschluss der Ratsleitung ein.
 2
 
 Die ordentlichen Sitzungsdaten werden von der Ratsleitung für das
@@ -431,7 +432,7 @@ An den Sitzungen der Ratsleitung nehmen mit beratender Stimme teil:
 a. der Landammann,
 b. die Präsidentinnen und Präsidenten der Fraktionen,
 c. die Landschreiberin oder der Landschreiber,
-d. die Ratssekretärin oder der Ratssekretär.6
+d. die Ratssekretärin oder der Ratssekretär. 6
 2
 
 Sie fördern die Zusammenarbeit und gegenseitige Information zwischen
@@ -512,16 +513,20 @@ notwendigen Abklärungen und erstatten dem Kantonsrat Bericht und stellen
 Antrag.
 
 2
+3
 
 Die Kommissionen können Motionen und Postulate einreichen.
-
-3
 
 Die Kommissionen können Ausschüsse einsetzen, welche für sie
 Abklärungen vornehmen oder Ratsgeschäfte vorbereiten. Aufgaben und
 Zuständigkeit der Ausschüsse regeln die Kommissionen im Einzelfall oder in
 einem Reglement.
+
+Kantonsratsgesetz
+
 Art. 28
+
+132.1
 
 Vertraulichkeit
 
@@ -532,10 +537,6 @@ Die Kommissionsberatungen dienen der freien Meinungsbildung.
 2
 
 Nicht bekannt gegeben werden dürfen:
-
-Kantonsratsgesetz
-
-132.1
 
 a. dem Amtsgeheimnis unterstehende Gegenstände der Kommissionsberatungen;
 b. die Urheber einzelner Meinungsäusserungen.
@@ -564,8 +565,8 @@ c. wählt die Mitglieder interparlamentarischer Geschäftsprüfungskommissionen,
 Sitze zustehen, und regelt deren periodische Berichterstattung;
 d. berät die Rechenschaftsberichte des Regierungsrats und der Staatsverwaltung sowie anderer Träger kantonaler öffentlicher Aufgaben vor,
 soweit keine besonderen Kommissionen eingesetzt sind;
-e. berät den rollenden Integrierten Aufgaben- und Finanzplan, den
-Voranschlag und die Nachtragskredite vor;
+e. berät den rollenden Integrierten Aufgaben- und Finanzplan, das Budget
+und die Nachtragskredite vor; 7
 f. überwacht die Ordnungsmässigkeit der Rechnungsführung und der
 Rechnungslegung der Staatsverwaltung;
 g. berät Erlasse, die Finanzhaushalt, Personal, Besoldungen und Organisation betreffen, vor;
@@ -584,26 +585,28 @@ Die Rechtspflegekommission, unter Vorbehalt besonderer gesetzlicher
 Regelungen:
 a. übt die Oberaufsicht über die Rechtspflege (Gerichtsbehörden,
 Strafuntersuchungsbehörden, Betreibungs- und Konkursamt) und den
-Datenschutz, eingeschlossen Voranschlag und Rechnung, aus;7
+Datenschutz, eingeschlossen Budget und Rechnung, aus; 8
 b. berät die Anträge zur Wahl der Staatsanwaltschaft vor und bereitet die
-Wahl der Gerichtspräsidien vor;8
+Wahl der Gerichtspräsidien vor; 9
 c. berät die Erlasse der Gerichtsorganisation und der Rechtspflege vor;
-d. berät vor oder entscheidet über Begnadigungsgesuche;
-e. berät vor oder beantwortet Petitionen;
-f. berät Einbürgerungsgesuche vor;
-g. berät Erläuterungen (authentische Interpretationen) der Kantonsverfassung und Gesetzgebung vor;
-h. stellt Antrag für die Wahlerwahrung bei Vorliegen von Wahlbeschwerden;
 
 7
 8
+9
 
-Geändert durch Anhang zum Datenschutzgesetz (Ziff. 2.)
+Geändert durch Art. 105 des Finanzhaushaltsgesetzes vom 11. März 2010
+Geändert durch Art. 105 des Finanzhaushaltsgesetzes vom 11. März 2010
 Geändert durch das Gesetz über die Justizreform (Ziff. I. 4.)
 
 Kantonsratsgesetz
 
 132.1
 
+d. berät vor oder entscheidet über Begnadigungsgesuche;
+e. berät vor oder beantwortet Petitionen;
+f. berät Einbürgerungsgesuche vor;
+g. berät Erläuterungen (authentische Interpretationen) der Kantonsverfassung und Gesetzgebung vor;
+h. stellt Antrag für die Wahlerwahrung bei Vorliegen von Wahlbeschwerden;
 i. behandelt Beschwerden, soweit der Kantonsrat in der Gesetzgebung als
 Beschwerdeinstanz bezeichnet wird, sowie Aufsichtsbeschwerden gegen
 den Regierungsrat, das Obergericht und das Verwaltungsgericht oder
@@ -665,6 +668,11 @@ Die Redaktionskommission prüft auf Sprache, Gesetzestechnik und formale
 a. Verfassungs- und Gesetzesvorlagen,
 b. Verordnungen des Kantonsrats,
 c. weitere Vorlagen, welche ihr der Kantonsrat zuweist.
+
+Kantonsratsgesetz
+
+132.1
+
 3. Nichtständige Kommissionen
 Art. 34
 1
@@ -672,10 +680,6 @@ Art. 34
 Fachkommissionen
 
 Die Fachkommissionen beraten inhaltlich und/oder zeitlich zusammen-
-
-Kantonsratsgesetz
-
-132.1
 
 hängende Sachgeschäfte und Folgegeschäfte eines bestimmten Fachbereichs während der Amts- oder Projektdauer.
 2
@@ -720,8 +724,8 @@ Ermittlung
 2
 
 Für die Ermittlung des Sachverhalts und die Beweiserhebung gelten
-sachgemäss die Bestimmungen der Verordnung über das Verwaltungsgerichtsverfahren9. Anwendbar ist ebenfalls Art. 292 des Schweizerischen
-Strafgesetzbuchs10. Die Untersuchungskommission kann insbesondere:
+sachgemäss die Bestimmungen der Verordnung über das Verwaltungsgerichtsverfahren 10. Anwendbar ist ebenfalls Art. 292 des Schweizerischen
+Strafgesetzbuchs 11. Die Untersuchungskommission kann insbesondere:
 a. Zeuginnen oder Zeugen einvernehmen und von ihnen Akten edieren;
 b. Auskunftspersonen befragen;
 c. von Amtsstellen, Behördenmitgliedern, Personen aus der Staatsverwaltung und Privatpersonen mündliche oder schriftliche Auskünfte
@@ -735,7 +739,18 @@ f. Augenscheine vornehmen.
 
 Richtet sich eine Untersuchung ganz oder vorwiegend gegen eine
 bestimmte Person, so darf diese nur als Auskunftsperson befragt werden.
+
+10
+11
+
+GDB 134.14
+SR 311.0
+
+Kantonsratsgesetz
+
 Art. 37
+
+132.1
 
 Besondere Auskunftspflichten
 
@@ -746,18 +761,7 @@ Ausübung ihres Dienstes oder öffentlichen Auftrags gemacht haben und die
 ihre dienstliche Obliegenheiten betreffen, wahrheitsgemäss Auskunft zu
 erteilen sowie allfällige Akten zu nennen, die den Gegenstand der
 Untersuchung betreffen.
-
-9
-10
-
-GDB 134.14
-SR 311.0
-
-Kantonsratsgesetz
-
 Art. 38
-
-132.1
 
 Betroffene
 
@@ -813,7 +817,12 @@ Grundsatz
 Der Kantonsrat, die Ratsorgane und die Ratsmitglieder haben im Rahmen
 dieses Gesetzes Anspruch auf alle Informationen, die zur Erfüllung ihrer
 Aufgaben geeignet und erforderlich sind.
+
+Kantonsratsgesetz
+
 Art. 42
+
+132.1
 
 Ratsmitglieder
 
@@ -828,18 +837,12 @@ b. Akten, die zur Vorbereitung von Erlassen und Finanzbeschlüssen in der
 Staatsverwaltung erstellt worden sind;
 c. Gutachten, statistische Erhebungen, allgemeine Vollzugsanweisungen
 und Untersuchungen zum Vollzug von Erlassen und Beschlüssen.
-
 2
 
 Bei Verweigerung der Auskunft oder Einsichtnahme kann das betroffene
 Ratsmitglied die Ratsleitung anrufen. Diese entscheidet nach Anhören des
 Ratsmitglieds und des Regierungsrats.
-
-Kantonsratsgesetz
-
 Art. 43
-
-132.1
 
 Kommissionen im Allgemeinen
 
@@ -887,6 +890,11 @@ Beratungen beiziehen und die Herausgabe von Akten der Gerichtsverwaltung verlang
 Werden Personen aus der Verwaltung ohne Beisein des Vorgesetzten oder
 zuständigen Mitglieds des Regierungsrats angehört, so sind diese über das
 Ergebnis der Anhörung in geeigneter Weise zu informieren.
+
+Kantonsratsgesetz
+
+132.1
+
 B. Amtsgeheimnis
 Art. 45
 
@@ -907,21 +915,17 @@ oder Akten erhalten, die dem Amtsgeheimnis unterstehen, sind sie ihrerseits
 daran gebunden.
 Art. 46
 
-1
-
 Entbindung vom Amtsgeheimnis
+
+1
 
 Mitglieder des Regierungsrats und Personen aus der Staatsverwaltung
 können für Befragungen durch die Kommission und ihre Ausschüsse nur
 durch den Regierungsrat, Mitglieder der Gerichtsbehörden und Personen
 aus der Gerichtsverwaltung nur durch das Obergericht von dem für sie
-
-Kantonsratsgesetz
-
-132.1
-
 geltenden Amtsgeheimnis entbunden und zur Herausgabe der Akten
 ermächtigt werden, die dem Amtsgeheimnis unterstehen.
+
 2
 
 Der Regierungsrat bzw. das Obergericht kann an Stelle der Herausgabe
@@ -966,14 +970,18 @@ Beteiligung an den Rats- und Kommissionssitzungen
 Der Regierungsrat lässt an den Rats- und Kommissionssitzungen seine
 Vorlagen und Anträge durch die zuständigen Mitglieder vertreten, die
 Gerichtsbehörden durch die Obergerichtspräsidentin oder den Obergerichtspräsidenten.
-
 2
 
 Das Mitglied des Regierungsrats kann sich an den Verhandlungen der
 Kommission von Personen aus der Staatsverwaltung oder von
 aussenstehenden Sachverständigen begleiten lassen. Das gleiche Recht
 steht der Obergerichtspräsidentin oder dem Obergerichtspräsidenten zu.
+
+Kantonsratsgesetz
+
 Art. 49
+
+132.1
 
 Zuständiges Departement und Gerichtsverwaltung
 
@@ -982,7 +990,7 @@ Zuständiges Departement und Gerichtsverwaltung
 Das zuständige Departement bzw. die Gerichtsverwaltung stellt für die
 vorberatenden Kommissionen die Sekretärin oder den Sekretär zur
 Verfügung, soweit das Sekretariat nicht durch das Ratssekretariat
-wahrgenommen wird.11
+wahrgenommen wird. 12
 
 2
 
@@ -994,7 +1002,7 @@ bei der Ausarbeitung von Kommissionsanträgen behilflich.
 Es oder sie erteilt Auskünfte an die Mitglieder des Kantonsrats.
 
 V. Ratsdienste
-Art. 5012
+Art. 50 13
 
 Ratssekretariat
 
@@ -1008,17 +1016,6 @@ verfassungsmässige Amtsdauer gewählt.
 
 Das Ratssekretariat wird von der Ratssekretärin oder dem Ratssekretär mit
 nachstehenden Aufgaben geführt. Sie oder er:
-
-11
-12
-
-Geändert durch Nachtrag vom 26. Juni 2009
-Fassung gemäss Nachtrag vom 26. Juni 2009
-
-Kantonsratsgesetz
-
-132.1
-
 a. unterstützt die Planung und Organisation der Sitzungen des Kantonsrats
 und der Ratsleitung;
 b. nimmt an den Kantonsratssitzungen teil und ist für die Protokollführung
@@ -1043,7 +1040,7 @@ Ratsorganen verantwortlich.
 Vom Kantonsrat oder von der Ratsleitung ausgehende Schriftstücke
 werden neben dem Ratspräsidium oder in dessen Auftrag von der
 Ratssekretärin oder vom Ratssekretär unterzeichnet.
-Art. 5113
+Art. 51 14
 
 Landschreiberin oder Landschreiber
 
@@ -1075,7 +1072,19 @@ der Staatskanzlei zugewiesen.
 
 Die Staatskanzlei sorgt für den Weibeldienst an den Ratssitzungen.
 
+12
+13
+14
+
+Geändert durch Nachtrag vom 26. Juni 2009
+Fassung gemäss Nachtrag vom 26. Juni 2009
+Fassung gemäss Nachtrag vom 26. Juni 2009
+
+Kantonsratsgesetz
+
 Art. 53
+
+132.1
 
 Sekretariate ständiger Kommissionen
 
@@ -1087,29 +1096,15 @@ Die Finanzkontrolle führt das Sekretariat der Geschäfts- und Rechnungsprüfung
 
 Das Ratssekretariat führt das Sekretariat der Rechtspflegekommission, der
 Kommission für strategische Planungen und Aussenbeziehungen sowie der
-Redaktionskommission.14
+Redaktionskommission. 15
 
 3
 
-...15
+... 16
 
 4
 
-...16
-
-13
-14
-15
-16
-
-Fassung gemäss Nachtrag vom 26. Juni 2009
-Geändert durch Nachtrag vom 26. Juni 2009
-Aufgehoben durch Nachtrag vom 26. Juni 2009
-Aufgehoben durch Nachtrag vom 26. Juni 2009
-
-Kantonsratsgesetz
-
-132.1
+... 17
 
 VI. Verhandlungsgegenstände und Beratung
 A. Parlamentarische Vorstösse
@@ -1186,6 +1181,18 @@ Der Regierungsrat erstattet im Geschäftsbericht über den Stand der
 Bearbeitung des Vorstossens oder allenfalls unmittelbar über die Erledigung
 eines Postulats Bericht.
 
+15
+16
+17
+
+Geändert durch Nachtrag vom 26. Juni 2009
+Aufgehoben durch Nachtrag vom 26. Juni 2009
+Aufgehoben durch Nachtrag vom 26. Juni 2009
+
+Kantonsratsgesetz
+
+132.1
+
 4
 
 Eine Kommission oder der Regierungsrat können die Abschreibung
@@ -1208,10 +1215,6 @@ Kanton betreffen.
 
 Der Regierungsrat bzw. das Obergericht antwortet in der Regel schriftlich
 bis zur nächsten Sitzung.
-
-Kantonsratsgesetz
-
-132.1
 
 3
 
@@ -1260,6 +1263,11 @@ Volksmotionen
 
 Eine Volksmotion wird dem Regierungsrat zum Mitbericht und der
 Rechtspflegekommission zur Vorberatung und Antragsstellung überwiesen.
+
+Kantonsratsgesetz
+
+132.1
+
 C. Sachvorlagen
 Art. 61
 
@@ -1273,10 +1281,9 @@ und Ziele der Regierungspolitik;
 b. jährlich eine rollende Integrierte Aufgaben- und Finanzplanung;
 c. besondere Planungsberichte oder Berichte zu einzelnen Sachbereichen.
 2
-
 Der Regierungsrat und das Obergericht unterbreiten dem Kantonsrat
 jährlich bzw. zweijährlich Geschäfts- und Verwaltungsberichte sowie jährlich
-Voranschlag und Staatsrechnung.
+Budget und Staatsrechnung. 18
 3
 
 Der Regierungsrat unterbreitet mit seiner Stellungnahme Geschäftsberichte
@@ -1285,17 +1292,13 @@ kantonaler öffentlicher Aufgaben, welche auf Grund besonderer Vorschriften
 der Genehmigung oder Kenntnisnahme durch den Kantonsrat bedürfen.
 Art. 62
 
-1
-
 Stellungnahme und parlamentarische Anmerkung
+
+1
 
 Der Kantonsrat nimmt von den Berichten zustimmend, ablehnend, mit
 Anmerkungen oder ohne Stellungnahme Kenntnis. Anmerkungen zur
 Rechtsprechung der Gerichte sind unzulässig.
-
-Kantonsratsgesetz
-
-132.1
 
 2
 
@@ -1332,11 +1335,20 @@ Geschäftsordnung
 
 Der Kantonsrat erlässt zum Vollzug dieses Gesetzes eine Geschäftsordnung. Er regelt insbesondere den allgemeinen Ratsbetrieb, die
 Verfahrensordnung und die Protokollführung.
+
+18
+
+Geändert durch Art. 105 des Finanzhaushaltsgesetzes vom 11. März 2010
+
+Kantonsratsgesetz
+
 Art. 66
+
+132.1
 
 Änderung bisherigen Rechts
 
-Das Staatsverwaltungsgesetz vom 8. Juni 199717 wird wie folgt geändert:
+Das Staatsverwaltungsgesetz vom 8. Juni 1997 19 wird wie folgt geändert:
 a. Art. 6 Abs. 2 und 3
 Aufgehoben
 b. Art. 7 Abs. 1
@@ -1350,18 +1362,18 @@ Art. 67
 
 Aufhebung bisherigen Rechts
 
-Die Geschäftsordnung für den Kantonsrat vom 12. März 197118 wird
+Die Geschäftsordnung für den Kantonsrat vom 12. März 1971 20 wird
 aufgehoben.
 Art. 68
 
 Inkrafttreten und Referendum
 
-Das Gesetz tritt auf Beginn der kantonsrätlichen Amtsdauer 2006 in Kraft.19
+Das Gesetz tritt auf Beginn der kantonsrätlichen Amtsdauer 2006 in Kraft. 21
 Es unterliegt dem fakultativen Referendum.
 
-17
-18
 19
+20
+21
 
 GDB 130.1
 LB XIII, 305; XVII, 265; XIX, 349; XX, 14; XXII, 116, und XXV, 205
