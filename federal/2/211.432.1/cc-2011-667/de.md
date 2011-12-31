@@ -1,0 +1,3866 @@
+---
+jurisdiction: "CH"
+sr: "211.432.1"
+eli: "https://fedlex.data.admin.ch/eli/cc/2011/667"
+title: "Grundbuchverordnung vom 23. September 2011 (GBV)"
+short: "GBV"
+lang: "de"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/667/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-667-20120101-de-pdf-a.pdf"
+format: "pdf"
+---
+
+Grundbuchverordnung
+
+211.432.1
+
+(GBV)
+vom 23. September 2011 (Stand am 1. Januar 2012)
+
+Der Schweizerische Bundesrat,
+gestützt auf die Artikel 943 Absatz 2, 945 Absatz 2, 949 Absatz 1, 949a Absatz 2,
+962 Absatz 3, 967 Absatz 3, 970 Absatz 3, 977 Absatz 3 und Schlusstitel Artikel 18
+Absatz 2 des Zivilgesetzbuchs1 (ZGB),
+Artikel 102 Buchstabe b des Fusionsgesetzes vom 3. Oktober 20032 (FusG)
+und die Artikel 5, 6, 13 Absätze 1–4 und 24 Absatz 2 des Geoinformationsgesetzes
+vom 5. Oktober 20073 (GeoIG),
+verordnet:
+
+1. Titel: Allgemeine Bestimmungen
+1. Kapitel: Gegenstand und Begriffe
+Art. 1
+
+Gegenstand
+
+Diese Verordnung regelt:
+a.
+
+die Organisation der Grundbuchführung;
+
+b.
+
+den Aufbau, den Inhalt und die Rechtswirkungen des Grundbuchs;
+
+c.
+
+den elektronischen Geschäftsverkehr mit dem Grundbuchamt;
+
+d.
+
+das Verfahren zur Eintragung, Änderung und Löschung von dinglichen
+Rechten an Grundstücken sowie von Vormerkungen und Anmerkungen;
+
+e.
+
+die Auskunftserteilung und die Einsichtnahme in das Grundbuch.
+
+Art. 2
+
+Begriffe
+
+In dieser Verordnung bedeuten:
+a.
+
+Liegenschaft: jede Bodenfläche mit genügend bestimmten Grenzen;
+
+b.
+
+Grundbuch: öffentliches Register über die dinglichen Rechte an Grundstücken sowie über die Vormerkungen und Anmerkungen, bestehend aus dem
+Hauptbuch, dem Tagebuch, dem Plan für das Grundbuch und den Belegen;
+
+c.
+
+Hauptbuch: Gesamtheit aller Daten über die rechtswirksamen und die
+gelöschten dinglichen Rechte, Vormerkungen und Anmerkungen an den im
+Grundbuch aufgenommenen Grundstücken;
+
+AS 2011 4659
+1
+SR 210
+2
+SR 221.301
+3
+SR 510.62
+
+1
+
+211.432.1
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+d.
+
+Hauptbuchblatt: Sammlung aller Daten über die rechtswirksamen und die
+gelöschten dinglichen Rechte, Vormerkungen und Anmerkungen eines
+bestimmten Grundstücks des Hauptbuchs;
+
+e.
+
+Tagebuch: chronologisches Protokoll über die Behandlung der Geschäftsfälle, namentlich der Anmeldungen zu Eintragungen, Änderungen und
+Löschungen im Grundbuch sowie der Aufnahme eines Grundstücks in das
+Grundbuch, der Entlassung aus dem Grundbuch, der Änderung von Grundstücksgrenzen oder der Eintragung von Gläubigern und Gläubigerinnen bei
+Pfandrechten;
+
+f.
+
+Plan für das Grundbuch: Auszug aus den Daten der amtlichen Vermessung
+nach Artikel 7 der Verordnung vom 18. November 19924 über die amtliche
+Vermessung (VAV);
+
+g.
+
+Belege: Sammelbegriff für die Grundbuchanmeldung, den Rechtsgrundausweis sowie Beilagen dazu, insbesondere Vollmachten, Zustimmungserklärungen und Bewilligungen.
+
+Art. 3
+
+Gleichwertigkeit der Formen
+
+1 Soweit
+
+diese Verordnung nichts Abweichendes vorsieht, gelten die folgenden
+Papierformen und elektronischen Formen jeweils als gleichwertig:
+a.
+
+Schriftform:
+1. Papierdokument mit eigenhändiger Unterschrift,
+2. elektronisches Dokument mit einer qualifizierten elektronischen Signatur nach Artikel 14 Absatz 2bis des Obligationenrechts5 (OR);
+
+b.
+
+öffentliche Urkunde:
+1. nach kantonalem Recht beurkundetes Papierdokument,
+2. nach Artikel 3 der Verordnung vom 23. September 20116 über die
+elektronische öffentliche Beurkundung (EÖBV) beurkundetes elektronisches Dokument;
+
+c.
+
+Beglaubigung:
+1. nach kantonalem Recht erstellte Beglaubigung auf Papier,
+2. nach der EÖBV erstellte elektronische Beglaubigung;
+
+d.
+
+Anmelden:
+1. Zustellen eines Papierdokuments,
+2. Übermittlung eines elektronischen Dokuments über eine Zustellplattform nach Artikel 40.
+
+2 Die Verwendung elektronischer Dokumente setzt voraus, dass der Kanton für das
+
+entsprechende Grundbuchamt den elektronischen Geschäftsverkehr zugelassen hat
+(Art. 39).
+4
+5
+6
+
+2
+
+SR 211.432.2
+SR 220
+SR 943.033
+
+Grundbuchverordnung
+
+211.432.1
+
+2. Kapitel: Behörden, Amtssprache und Eröffnung von Entscheiden
+Art. 4
+
+Grundbuchämter
+
+Die Organisation der Grundbuchämter und der Grundbuchführung obliegt den
+Kantonen. Sie gewährleisten eine fachlich qualifizierte Führung des Grundbuchs.
+Art. 5
+
+Amtssprache
+
+1 Die Kantone bestimmen, in welcher Amtssprache oder in welchen Amtssprachen
+
+das Hauptbuch in einem Grundbuchkreis geführt wird.
+2 Die Anmeldungen sind in einer der Amtssprachen des Grundbuchkreises einzurei-
+
+chen, in dem die Eintragung erfolgen soll. Die Kantone können vorsehen, dass die
+Anmeldungen auch in einer anderen Amtssprache des Kantons eingereicht werden
+dürfen.
+3 Mitteilungen und Verfügungen des Grundbuchamts sind rechtswirksam, wenn sie
+
+in einer der Amtssprachen seines Grundbuchkreises verfasst sind.
+4 Rechtsgrundausweise und Beilagen werden nach Möglichkeit in einer Amtsspra-
+
+che des Grundbuchkreises eingereicht. Werden sie in einer andern Sprache eingereicht, so kann das Grundbuchamt eine Übersetzung verlangen. Es kann eine Übersetzerin oder einen Übersetzer bezeichnen.
+Art. 6
+
+Oberaufsicht des Bundes
+
+1 Das Eidgenössische Amt für Grundbuch- und Bodenrecht (EGBA) im Bundesamt
+
+für Justiz übt die Oberaufsicht über die Grundbuchführung in den Kantonen und
+über die von ihm bestimmten Trägerorganisationen ausserhalb der Bundesverwaltung aus.
+2 Es erstellt den Datenkatalog für das Grundbuch und bereitet die Festlegung von
+
+Datenmodellen und einheitlichen Schnittstellen für die Grundbuchführung vor.
+3 Es kann insbesondere:
+
+a.
+
+Weisungen über den Vollzug dieser Verordnung und der Ausführungsbestimmungen des Eidgenössischen Justiz- und Polizeidepartements (EJPD)
+und des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport (VBS) erlassen;
+
+b.
+
+Inspektionen der Grundbuchämter durchführen;
+
+c.
+
+Projekte und Konzepte der Kantone für die Grundbuchführung einsehen,
+Systeme auf ihre Tauglichkeit und ihre Übereinstimmung mit dem Bundesrecht prüfen;
+
+d.
+
+Weisungen über die Vernetzung mit den Geodiensten nach Artikel 13
+Absatz 2 GeoIG erlassen;
+
+e.
+
+Weisungen über die langfristige Sicherung, die Auslagerung und die Aufbewahrung von Grundbuchdaten erlassen;
+
+3
+
+211.432.1
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+f.
+
+Mustervorlagen für Vereinbarungen über den erweiterten Zugang (Art. 29)
+abgeben;
+
+g.
+
+Mustervorlagen für die Grundbuchführung auf Papier abgeben;
+
+h.
+
+Mustervorlagen für die elektronische Übermittlung von Eingaben öffentlich
+zugänglich machen (Art. 41 Abs. 2);
+
+i.
+
+Mustervorlagen für Pfandtitel abgeben (Art. 144 Abs. 2);
+
+j.
+
+Verfügungen und Beschwerdeentscheide in Grundbuchsachen bei den kantonalen Beschwerdeinstanzen (Art. 956a ZGB) und beim Bundesgericht anfechten.
+
+Art. 7
+
+Eröffnung von Beschwerdeentscheiden
+
+Alle kantonalen Instanzen eröffnen dem EGBA ihre Beschwerdeentscheide in
+Grundbuchsachen sofort und unentgeltlich.
+
+3. Kapitel: Führung, Inhalt und Rechtswirkungen des Grundbuchs
+Art. 8
+
+Führung des Grundbuchs
+
+1 Hauptbuch und Tagebuch werden für denselben Grundbuchkreis geführt.
+2 Bei der Grundbuchführung mittels Informatik (informatisiertes Grundbuch) wer-
+
+den die Daten des Hauptbuchs und des Tagebuchs im gleichen System bearbeitet
+und zueinander in Beziehung gesetzt. Die Daten sind sowohl über die Grundstücksbezeichnung als auch mittels weiterer Suchkriterien wie Personennamen und gegebenenfalls Grundstücksadressen oder Flurbezeichnungen erschliessbar.
+3 Das Grundbuchamt hat Zugriff auf die Daten der amtlichen Vermessung.
+4 Bei der Grundbuchführung auf Papier (Papiergrundbuch) wird das Hauptbuch vom
+
+Tagebuch getrennt geführt, grundstücksbezogen entweder in einem Buch oder auf
+Loseblättern. Zum Auffinden von Personen und Rechten werden das Eigentümerregister und das Gläubigerregister geführt.
+5 Die Kantone können weitere Hilfsregister führen.
+
+Art. 9
+
+Gliederung des Hauptbuchblatts
+
+1 Die
+
+Daten des Hauptbuchblatts, einschliesslich der jeweils rechtserheblichen
+Bemerkungen (Art. 130), müssen sich nach den folgenden Abteilungen gegliedert
+darstellen lassen:
+
+4
+
+a.
+
+Eigentum;
+
+b.
+
+Dienstbarkeiten;
+
+c.
+
+Grundlasten;
+
+d.
+
+Grundpfandrechte;
+
+Grundbuchverordnung
+
+e.
+
+Vormerkungen;
+
+f.
+
+Anmerkungen.
+
+211.432.1
+
+2 Dienstbarkeiten und Grundlasten können in derselben Abteilung aufgeführt wer-
+
+den; dabei sind Grundlasten als solche zu bezeichnen.
+Art. 10
+
+Tagebuch
+
+1 Die Daten des Tagebuchs müssen sich für den ganzen Grundbuchkreis in chrono-
+
+logischer Reihenfolge darstellen lassen.
+2 Die Führung des Tagebuchs kann mit einer Geschäftskontrolle verbunden werden.
+
+Art. 11
+
+Eigentümerregister
+
+Das Eigentümerregister des Papiergrundbuchs enthält die Namen der Eigentümerinnen und Eigentümer in alphabetischer Reihenfolge sowie die Bezeichnungen der
+ihnen gehörenden Grundstücke.
+Art. 12
+
+Gläubigerregister
+
+1 In das Gläubigerregister des Papiergrundbuchs eingetragen werden, jeweils auf
+
+Antrag der berechtigen Person, die Namen:
+a.
+
+der Grundpfandgläubiger und -gläubigerinnen einer Grundpfandverschreibung oder eines Papier-Schuldbriefs;
+
+b.
+
+der Fahrnispfandgläubiger und -gläubigerinnen bei der Grundpfandverschreibung oder an einem Papier-Schuldbrief.
+
+2 Statt in das Gläubigerregister können diese Gläubiger und Gläubigerinnen auf dem
+Hauptbuchblatt in die Abteilung «Grundpfandrechte» eingetragen werden.
+
+Art. 13
+
+Hilfsregister
+
+1 Das Grundbuchamt kann Verzeichnisse über die Adressen der berechtigten Perso-
+
+nen und andere Hilfsregister wie Strassenverzeichnisse und Gebäuderegister führen.
+2 Es kann die Daten für diese Register aus anderen Informationssystemen beziehen.
+
+Art. 14
+
+Verfügbarkeit der Grundbuchdaten
+
+Alle Daten des informatisierten Grundbuchs, einschliesslich der Tagebuchdaten
+hängiger Bearbeitungsverfahren, sind sofort abrufbar. Die Kantone sorgen dafür,
+dass diese Daten während der Öffnungszeiten beim Grundbuchamt eingesehen
+werden können.
+Art. 15
+
+Meldung von Systemänderungen
+
+Die Kantone sorgen dafür, dass dem EGBA wesentliche Änderungen des für das
+informatisierte Grundbuch verwendeten Systems, insbesondere Änderungen an den
+Konzepten oder Weiterentwicklungen, vor ihrer Einführung mitgeteilt werden.
+5
+
+211.432.1
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+4. Kapitel:
+Aufnahme, Identifikation, Darstellung und Beschreibung
+von Grundstücken
+Art. 16
+
+Örtliche Zuständigkeit
+
+1 Die Grundstücke werden in das Grundbuch des Kreises aufgenommen, in dem sie
+
+liegen.
+2 Die Grenzen der Grundbuchkreise folgen dem Verlauf der Liegenschaftsgrenzen.
+3 Vor dem Inkrafttreten dieser Verordnung erfolgte Haupt- und Nebenaufnahmen
+
+von Grundstücken, die in mehreren Grundbuchkreisen liegen, bleiben bestehen.
+Art. 17
+
+Aufnahme von Grundstücken in das Grundbuch
+
+Ein Grundstück wird in das Grundbuch aufgenommen, indem:
+a.
+
+es im Plan für das Grundbuch, soweit darin darstellbar, aufgezeichnet wird;
+
+b.
+
+dafür ein Hauptbuchblatt eröffnet wird; und
+
+c.
+
+eine Grundstücksbeschreibung erstellt wird.
+
+Art. 18
+
+Bezeichnung der Grundstücke
+
+1 Jedes in das Grundbuch aufgenommene Grundstück wird so bezeichnet, dass es
+
+landesweit eindeutig identifizierbar ist.
+2 Die Bezeichnung beinhaltet:
+
+a.
+
+die Gemeinde und eine Grundstücksnummer; ist die Gemeinde grundbuchmässig in mehrere Einheiten aufgeteilt, so werden auch diese angegeben;
+
+b.
+
+für den Datenaustausch zwischen Informatiksystemen eine eidgenössische
+Grundstücksidentifikation (E-GRID).
+
+3 Die Bezeichnung des Grundstücks im Plan für das Grundbuch stimmt mit derjeni-
+
+gen im Hauptbuch überein.
+4 Wird ein Hauptbuchblatt geschlossen, so wird die Bezeichnung nicht für ein ande-
+
+res Grundstück verwendet.
+Art. 19
+
+Eidgenössische Grundstücksidentifikation
+
+1 Die E-GRID lässt keine Rückschlüsse auf das Grundstück zu, dem sie zugewiesen
+
+ist.
+2 Das VBS stellt den Kantonen die Methode für die Erstellung und Vergabe der
+
+E-GRID zur Verfügung.
+3 Die Kantone ordnen die E-GRID den einzelnen Grundstücken zu.
+4 Das EJPD und das VBS regeln gemeinsam die Einzelheiten.
+
+6
+
+Grundbuchverordnung
+
+Art. 20
+
+211.432.1
+
+Grundstücksbeschreibung
+
+1 Die Grundstücksbeschreibung enthält Angaben wie:
+
+a.
+
+Lage (Strasse, Ort, Flurbezeichnung) des Grundstücks;
+
+b.
+
+Bodenfläche und Bodenbedeckung von Liegenschaften;
+
+c.
+
+gegebenenfalls flächenmässige Ausdehnung des Rechts bei selbstständigen
+und dauernden Rechten;
+
+d.
+
+Gebäude und deren Nummern;
+
+e.
+
+Anzahl Räume und Lage von Stockwerkeinheiten;
+
+f.
+
+Steuer- und Versicherungswert.
+
+2 Die
+
+Angaben der Grundstücksbeschreibung haben keine Grundbuchwirkung
+(Art. 971–974 ZGB).
+
+3 Das Grundbuchamt kann diese Angaben aus anderen Systemen beziehen.
+4 Beim Inkrafttreten dieser Verordnung bestehende Anmerkungen und Bemerkungen
+
+in der Grundstücksbeschreibung behalten ihre Gültigkeit.
+Art. 21
+
+Darstellung von Grundstücken im Plan für das Grundbuch
+
+Liegenschaften und flächenmässig ausgeschiedene, im Grundbuch aufzunehmende
+selbstständige und dauernde Rechte werden nach den Vorschriften über die amtliche
+Vermessung erfasst, verwaltet und dargestellt.
+Art. 22
+
+Aufnahme von selbstständigen und dauernden Rechten
+und Bergwerken
+
+1 Die folgenden Rechte werden auf schriftliches Begehren der berechtigten Person
+
+als Grundstücke in das Grundbuch aufgenommen:
+a.
+
+selbstständige und dauernde Rechte an Grundstücken:
+1. auf mindestens 30 Jahre oder auf unbestimmte Zeit begründete und
+übertragbare Dienstbarkeiten wie Baurechte und Quellenrechte
+(Art. 943 Abs. 1 Ziff. 2 ZGB),
+2. auf mindestens 30 Jahre verliehene Wasserrechte an öffentlichen
+Gewässern (Art. 59 des Wasserrechtsgesetzes vom 22. Dez. 19167);
+
+b.
+
+Bergwerke.
+
+2 Die Aufnahme geschieht durch Eröffnung eines Hauptbuchblatts und durch eine
+
+Grundstücksbeschreibung, unter Angabe der Bezeichnung des belasteten Grundstücks und gegebenenfalls der Dauer des Rechts.
+3 Bei einem Wasserrecht wird auf dem Hauptbuchblatt zudem ein Hinweis auf die
+
+betroffene Gewässerstrecke und gegebenenfalls auf die Wasserrechtsverzeichnisse
+nach Artikel 31 des Wasserrechtsgesetzes vom 22. Dezember 1916 angebracht.
+
+7
+
+SR 721.80
+
+7
+
+211.432.1
+Art. 23
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+Aufnahme von Miteigentumsanteilen
+
+1 Ein
+
+Miteigentumsanteil wird als Grundstück in das Grundbuch aufgenommen,
+wenn er:
+a.
+
+mit einem Grundpfandrecht belastet wird; oder
+
+b.
+
+Stockwerkeigentum ist.
+
+2 Er kann als Grundstück in das Grundbuch aufgenommen werden, wenn dies der
+
+Klarheit und Übersichtlichkeit dient.
+3 Miteigentumsanteile werden aufgenommen, indem:
+
+a.
+
+auf dem Hauptbuchblatt des Stammgrundstücks in der Abteilung «Eigentum» an Stelle des Eigentümers oder der Eigentümerin die Grundstücksbezeichnungen der Miteigentumsanteile eingetragen werden; und
+
+b.
+
+für jeden Miteigentumsanteil ein Hauptbuchblatt eröffnet wird.
+
+4 Stockwerkeigentum wird aufgenommen, indem:
+
+a.
+
+auf dem Hauptbuchblatt des Stammgrundstücks die Angaben nach Artikel
+97 eingetragen werden; und
+
+b.
+
+für jede Stockwerkeinheit ein Hauptbuchblatt mit Beschreibung der Einheit
+eröffnet wird.
+
+5 Das Hauptbuchblatt des aufzunehmenden Anteils enthält folgende Angaben:
+
+a.
+
+die Bezeichnung des Stammgrundstücks;
+
+b.
+
+bei Miteigentum: den Anteil am Stammgrundstück;
+
+c.
+
+bei Stockwerkeigentum: die Bezeichnung des Eigentumsverhältnisses als
+Stockwerkeigentum und die Wertquote.
+
+5. Kapitel: Übertragung und Schliessung eines Hauptbuchblatts
+Art. 24
+
+Übertragung im Papiergrundbuch
+
+Nehmen im Papiergrundbuch die Einträge in einer Abteilung eines Hauptbuchblatts
+den ganzen verfügbaren Raum ein oder ist das Blatt unübersichtlich geworden, so
+überträgt das Grundbuchamt die nicht gelöschten Einträge unter der bisherigen
+Grundstücksbezeichnung auf ein neues Hauptbuchblatt oder legt ein Ergänzungsblatt an.
+Art. 25
+
+Schliessung eines Hauptbuchblatts
+
+1 Ein Hauptbuchblatt wird geschlossen, indem nach Löschung aller Einträge die
+
+Grundstücksbezeichnung unter Angabe des Datums und des Belegs in den Bestand
+der nicht mehr rechtswirksamen (historischen) Daten übergeführt wird.
+2 Im Papiergrundbuch wird das Hauptbuchblatt zudem diagonal gestrichen.
+
+8
+
+Grundbuchverordnung
+
+211.432.1
+
+6. Kapitel: Öffentlichkeit des Grundbuchs
+Art. 26
+
+Öffentlich zugängliche Daten des Hauptbuchs
+
+1 Jede Person kann vom Grundbuchamt, ohne ein Interesse glaubhaft zu machen,
+
+Auskunft oder einen Auszug über die folgenden rechtswirksamen Daten des Hauptbuchs verlangen:
+a.
+
+die Bezeichnung des Grundstücks und die Grundstücksbeschreibung, den
+Namen und die Identifikation des Eigentümers oder der Eigentümerin, die
+Eigentumsform und das Erwerbsdatum (Art. 970 Abs. 2 ZGB);
+
+b.
+
+die Dienstbarkeiten und Grundlasten;
+
+c.
+
+die Anmerkungen mit Ausnahme von:
+1. Grundbuchsperren nach den Artikeln 55 Absatz 1 und 56,
+2. Veräusserungsbeschränkungen zur Sicherung des Vorsorgezwecks nach
+Artikel 30e Absatz 2 des Bundesgesetzes vom 25. Juni 19828 über die
+berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG),
+3. Eigentumsbeschränkungen zur Sicherung der Zweckerhaltung nach den
+Vorschriften des Bundes und der Kantone zur Förderung des Wohnbaus
+und des Wohneigentums,
+4. auf kantonalem Recht beruhenden, mit Pfandrechten vergleichbaren
+Eigentumsbeschränkungen.
+
+2 Eine Auskunft oder ein Auszug darf nur für ein bestimmtes Grundstück abgegeben
+
+werden.
+Art. 27
+
+Elektronische Auskunft und Einsichtnahme
+
+1 Die Kantone können die nach Artikel 26 Absatz 1 Buchstabe a ohne Interessen-
+
+nachweis einsehbaren Daten des Hauptbuchs im Internet öffentlich zugänglich
+machen.
+2 Sie stellen sicher, dass die Daten nur grundstücksbezogen abgerufen werden kön-
+
+nen und dass die Auskunftssysteme vor Serienabfragen geschützt sind.
+3 Das EGBA oder eine von ihm bestimmte Trägerorganisation ausserhalb der Bun-
+
+desverwaltung kann einen gesamtschweizerischen Grundstücksindex einrichten, der
+den Zugang zu den ohne Interessennachweis einsehbaren Daten mittels öffentlicher
+Datennetze ermöglicht.
+4 Die Kantone stellen die Daten über die Schnittstelle nach Artikel 949a Absatz 3
+
+ZGB zur Verfügung.
+
+8
+
+SR 831.40
+
+9
+
+211.432.1
+Art. 28
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+Erweiterter Zugang: Zugriffsberechtigung
+
+1 Aufgrund besonderer Vereinbarungen kann folgenden Personen Zugang zu den
+
+Daten des Hauptbuchs, des Tagebuchs und der Hilfsregister gewährt werden, ohne
+dass sie im Einzelfall ein Interesse glaubhaft machen müssen:
+a.
+
+Urkundspersonen, im Geometerregister eingetragenen Ingenieur-Geometerinnen und -Geometern, Steuerbehörden sowie anderen Behörden zu den
+Daten, die sie zur Erfüllung ihrer gesetzlichen Aufgaben benötigen;
+
+b.
+
+Banken, der Schweizerischen Post, Pensionskassen, Versicherungen und
+vom Bund anerkannten Institutionen nach Artikel 76 Absatz 1 Buchstabe a
+des Bundesgesetzes vom 4. Oktober 19919 über das bäuerliche Bodenrecht
+(BGBB) zu den Daten, die sie zur Erfüllung ihrer Aufgaben im Hypothekargeschäft benötigen;
+
+c.
+
+im Anwaltsregister eingetragenen Rechtsanwältinnen und Rechtsanwälten
+zu den Daten, die sie zur Ausübung des Berufs benötigen;
+
+d.
+
+bestimmten Personen zu den Daten:
+1. der Grundstücke, die ihnen gehören, oder
+2. der Grundstücke, an denen ihnen Rechte zustehen, sofern sie die Daten
+zur Ausübung ihrer Geschäftstätigkeit oder der Wahrnehmung ihrer
+Rechte benötigen.
+
+2 Urkundspersonen kann auch Zugang zu den Belegen gewährt werden.
+
+Art. 29
+
+Erweiterter Zugang: Regelung der Einzelheiten
+
+Die Kantone oder die Trägerorganisation schliessen mit den Benutzerinnen und
+Benutzern nach dem Muster des EGBA Vereinbarungen ab. Diese regeln mindestens:
+a.
+
+die Art und Weise des Zugriffs;
+
+b.
+
+die Zugriffskontrolle;
+
+c.
+
+den Verwendungszweck der bezogenen Daten;
+
+d.
+
+den Schutz vor unbefugtem Zugang zu den Daten;
+
+e.
+
+die Einschränkungen hinsichtlich der Weitergabe von Daten an Dritte;
+
+f.
+
+die Folgen missbräuchlicher Bearbeitung der Daten.
+
+Art. 30
+
+Erweiterter Zugang: Verfahren
+
+1 Der erweiterte Zugang nach Artikel 28 wird den Berechtigten durch einen elektro-
+
+nischen Zugriff im Abrufverfahren gewährt.
+2 Zugriffe werden vom Auskunftssystem automatisch protokolliert. Die Protokolle
+
+werden während zwei Jahren aufbewahrt.
+
+9
+
+10
+
+SR 211.412.11
+
+Grundbuchverordnung
+
+211.432.1
+
+3 Werden die bezogenen Daten missbräuchlich bearbeitet, so entzieht der Kanton
+
+oder die Trägerorganisation die Zugriffsberechtigung unverzüglich. Als Missbrauch
+gilt insbesondere die Verwendung der Daten zu Kundenwerbung.
+Art. 31
+
+Inhalt von Auszügen aus dem Grundbuch
+
+1 Ein Auszug aus dem Hauptbuch gibt die darin über ein bestimmtes Grundstück
+
+enthaltenen rechtswirksamen Daten wieder.
+2 Er kann sich auch auf bestimmte Daten oder die Aussage beschränken, dass ein
+
+bestimmter Eintrag im Hauptbuch nicht vorhanden ist. Ein solcher Auszug wird als
+Teilauszug gekennzeichnet.
+3 Der Auszug wird übersichtlich nach den Abteilungen des Hauptbuchblatts darge-
+
+stellt. Er kann sich auch auf bestimmte gelöschte Daten beziehen; diese werden klar
+als solche bezeichnet.
+4 Er enthält zudem:
+
+a.
+
+die Bezeichnung des Grundstücks;
+
+b.
+
+den Zeitpunkt, in dem der Auszug erstellt ist, und gegebenenfalls die Angabe, auf welchen Zeitpunkt sich die darin enthaltenen Daten beziehen;
+
+c.
+
+bei Miteigentumsanteilen, für die eigene Blätter angelegt worden sind, sowie
+bei Stockwerkeinheiten: die Daten des Hauptbuchblatts des Stammgrundstücks;
+
+d.
+
+bei den als Grundstücken aufgenommenen selbstständigen und dauernden
+Rechten: die Daten, die über die eingetragenen Rechte und vorgehenden
+Belastungen auf dem Blatt des belasteten Grundstücks vorhanden sind;
+
+e.
+
+den Hinweis auf Anmeldungen, die im Tagebuch, aber noch nicht im Hauptbuch eingetragen sind;
+
+f.
+
+einen entsprechenden Hinweis, wenn es sich um eine Grundbucheinrichtung
+nach kantonalem Recht handelt.
+
+5 Auszüge werden auch aus dem Tagebuch, den Hilfsregistern und den Belegen
+
+erstellt.
+Art. 32
+
+Erstellung von Auszügen
+
+1 Elektronische Auszüge aus dem informatisierten Grundbuch werden nach Arti-
+
+kel 44 Absatz 1 signiert.
+2 Papierauszüge aus dem informatisierten Grundbuch werden als Ausdrucke aus dem
+
+System erstellt und durch die zuständige Person des Grundbuchamts mit Datum und
+Unterschrift beglaubigt.
+3 Auszüge aus dem Papiergrundbuch werden als Kopien oder Abschriften erstellt
+
+und durch die zuständige Person des Grundbuchamts mit Datum und Unterschrift
+beglaubigt. Erfordern die Umstände nichts anderes, so können Auszüge, die durch
+Kopie eines Hauptbuchblatts erstellt werden, auch gelöschte Daten wiedergeben.
+
+11
+
+211.432.1
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+4 Die Kantone können elektronische Auszüge aus dem Papiergrundbuch anbieten. In
+
+diesem Fall wird nach Artikel 44 Absatz 1 signiert.
+Art. 33
+
+Nichtbeglaubigte Kopien und Ausdrucke
+
+Das Grundbuchamt kann zu Informationszwecken auch nichtbeglaubigte Ausdrucke
+aus dem informatisierten Grundbuch sowie nichtbeglaubigte Kopien aus dem
+Papiergrundbuch und den Hilfsregistern abgeben.
+Art. 34
+
+Elektronische Veröffentlichung der Handänderungen
+
+Die Kantone können die Daten, die sie nach Artikel 970a Absatz 1 ZGB zur Veröffentlichung vorsehen, in elektronischer Form öffentlich zugänglich machen.
+
+7. Kapitel: Datensicherheit und Aufbewahrungspflicht
+Art. 35
+
+Datensicherheit
+
+1 Die
+
+Daten des informatisierten Grundbuchs, einschliesslich der elektronischen
+Belege, werden so gespeichert und gesichert, dass sie in Bestand und Qualität erhalten bleiben. Die Sicherung erfolgt nach anerkannten Normen und entsprechend
+dem jeweiligen Stand der Technik nach kantonalem Konzept.
+
+2 Die im informatisierten Hauptbuch gespeicherten Daten werden periodisch durch
+
+den Bund in digitaler Form langfristig gesichert.
+3 Die Kantone stellen die Daten für die langfristige Sicherung über die Schnittstelle
+
+nach Artikel 949a Absatz 3 ZGB zur Verfügung.
+Art. 36
+
+Aufbewahrung des Papiergrundbuchs und der Hilfsregister
+
+1 Das Hauptbuch und die Hilfsregister des Papiergrundbuchs, einschliesslich der
+
+ausgeschiedenen Hauptbuchblätter, werden geordnet, unbefristet und sicher aufbewahrt.
+2 Weder das Hauptbuch noch einzelne Hauptbuchblätter werden herausgegeben.
+
+Art. 37
+
+Aufbewahrung von Belegen auf Papier
+
+1 Belege auf Papier werden fortlaufend oder entsprechend der Ordnungsnummer des
+
+Tagebuchs nummeriert.
+2 Für die Eintragung in das Hauptbuch massgebende Belege werden geordnet, unbe-
+
+fristet und sicher aufbewahrt.
+3 Belege
+
+werden nur an Gerichte und nur gegen eine Empfangsbescheinigung
+herausgegeben. Eine vom Grundbuchamt beglaubigte Abschrift oder Kopie bleibt
+bei den Grundbuchakten. Nach Abschluss des gerichtlichen Verfahrens werden die
+Belege dem Grundbuchamt zurückgegeben.
+
+12
+
+Grundbuchverordnung
+
+211.432.1
+
+4 Belege können ausserhalb des Grundbuchamts an einem sicheren Ort aufbewahrt
+
+werden, wenn sie weiterhin innert kurzer Frist verfügbar sind oder hinsichtlich eines
+Geschäfts vollständig elektronisch eingelesen und derart gespeichert und gesichert
+sind, dass die Daten nicht mehr verändert werden können. Die eingelesenen Daten
+haben nicht die Rechtswirkungen des informatisierten Grundbuchs.
+5 Die Kantone regeln die Archivierung der übrigen Grundbuchakten.
+
+2. Titel: Geschäftsverkehr mit dem Grundbuchamt
+1. Kapitel: Begriff
+Art. 38
+Der Geschäftsverkehr mit dem Grundbuchamt umfasst:
+a.
+
+Eingaben an das Grundbuchamt, insbesondere:
+1. die Anmeldung,
+2. das Gesuch um Ausstellung einer Bescheinigung,
+3. das Gesuch um Ausstellung eines Grundbuchauszugs;
+
+b.
+
+Zustellungen des Grundbuchamts an die beteiligten Parteien, insbesondere:
+1. die Bescheinigung des Eintrags im Tagebuch,
+2. die Bescheinigung des Eintrags im Hauptbuch,
+3. das Ansetzen der Frist zur Einleitung eines Bewilligungsverfahrens,
+4. das Ansetzen einer Nachfrist zur Ergänzung der Anmeldung,
+5. die Abweisungsverfügung,
+6. den Grundbuchauszug,
+7. die Anzeige von grundbuchlichen Verfügungen, die ohne Wissen der
+Beteiligten erfolgten (Art. 969 ZGB).
+
+2. Kapitel: Elektronischer Geschäftsverkehr
+Art. 39
+
+Zulässigkeit von elektronischen Eingaben und anwendbares Recht
+
+1 Die Kantone können für ihre Grundbuchämter den elektronischen Geschäftsver-
+
+kehr zulassen.
+2 Soweit das Grundbuchrecht nichts Abweichendes bestimmt, richtet sich der elekt-
+
+ronische Geschäftsverkehr sinngemäss nach der Verordnung vom 18. Juni 201010
+über die elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen
+sowie von Schuldbetreibungs- und Konkursverfahren.
+
+10
+
+SR 272.1
+
+13
+
+211.432.1
+Art. 40
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+Übermittlung
+
+1 Elektronische Eingaben an die Grundbuchämter können über die Zustellplattfor-
+
+men nach den Artikeln 2 und 4 der Verordnung vom 18. Juni 201011 über die elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie von Schuldbetreibungs- und Konkursverfahren oder über Internetseiten des Bundes oder der
+Kantone erfolgen, sofern diese:
+a.
+
+die Vertraulichkeit (Verschlüsselung) gewährleisten; und
+
+b.
+
+eine mit einem Zertifikat und einem Zeitstempel einer anerkannten Anbieterin von Zertifizierungsdiensten signierte Quittung über die Eingabe ausstellen.
+
+2 Das
+
+EJPD kann die Abwicklung und Automatisierung des elektronischen
+Geschäftsverkehrs regeln, namentlich in Bezug auf Formulare, Datenformate,
+Datenstrukturen, Geschäftsprozesse und alternative Übermittlungsverfahren.
+Art. 41
+
+Datenformate und Mustervorlagen
+
+1 Das EJPD legt die für den elektronischen Geschäftsverkehr zulässigen Datenfor-
+
+mate fest.
+2 Das EGBA macht Mustervorlagen öffentlich zugänglich, die für die elektronische
+
+Übermittlung von Eingaben verwendet werden können.
+Art. 42
+
+Gemischte Eingaben an das Grundbuchamt
+
+Die Kantone bestimmen, ob bei elektronischen Eingaben alle für den Vollzug des
+Geschäfts nötigen Belege zuhanden des Grundbuchamts elektronisch zu übermitteln
+sind oder ob die gemischte Einreichung von elektronischen Belegen und solchen in
+Papierform zulässig ist.
+Art. 43
+
+Zeitpunkt des Eingangs
+
+Eingaben gelten in dem Zeitpunkt als beim Grundbuchamt eingegangen, den die
+Quittung der Zustellplattform als Zeitpunkt des Eingangs angibt.
+Art. 44
+
+Zustellungen durch das Grundbuchamt
+
+1 Zustellungen des Grundbuchamts müssen mit einer qualifizierten elektronischen
+
+Signatur unterzeichnet sein, die auf einem qualifizierten Zertifikat einer anerkannten
+Anbieterin von Zertifizierungsdiensten im Sinne des Bundesgesetzes vom
+19. Dezember 200312 über die elektronische Signatur (ZertES) beruht.
+2 Die Zertifikate müssen folgende Attribute nach Artikel 7 Absatz 2 Buchstabe a
+
+ZertES enthalten:
+
+11
+12
+
+14
+
+SR 272.1
+SR 943.03
+
+Grundbuchverordnung
+
+211.432.1
+
+a.
+
+den Namen und Vornamen sowie die offizielle Funktionsbezeichnung der
+Zertifikatinhaberin oder des Zertifikatinhabers;
+
+b.
+
+die Bezeichnung der Organisation und den Kantonsnamen.
+
+3 Eine
+
+anerkannte Anbieterin von Zertifizierungsdiensten darf ein qualifiziertes
+Zertifikat nur ausstellen, wenn der Kanton die offizielle Funktionsbezeichnung der
+Zertifikatinhaberin oder des Zertifikatinhabers und die Bezeichnung der Organisation bestätigt.
+4 Zustellungen
+
+des Grundbuchamts erfolgen in ein elektronisches Postfach der
+beteiligten Partei, das auf einer Zustellplattform nach persönlicher Identifikation der
+Inhaberin oder des Inhabers des Postfachs eingerichtet wurde.
+
+5 Zustellungen auf elektronischem Weg können erfolgen, wenn die beteiligte Partei
+
+auf einer Zustellplattform eingetragen ist und dem Grundbuchamt ihr Einverständnis
+mit der elektronischen Zustellung mitgeteilt hat.
+Art. 45
+
+Zeitpunkt der Zustellung
+
+Zustellungen des Grundbuchamts gelten in dem Zeitpunkt als erfolgt, den die Quittung der Zustellplattform als Zeitpunkt des Herunterladens durch die beteiligte
+Partei angibt, spätestens jedoch am siebten Tag nach dem Eingang der Zustellung im
+elektronischen Postfach.
+
+3. Titel: Eintragung, Änderung und Löschung
+1. Kapitel: Anmeldung
+1. Abschnitt: Allgemeine Bestimmungen
+Art. 46
+
+Anmeldungsprinzip
+
+1 Das Grundbuchamt nimmt Eintragungen in das Grundbuch nur auf Anmeldung hin
+
+vor.
+2 Vorbehalten bleiben die im ZGB und in dieser Verordnung vorgesehenen Aus-
+
+nahmen, in denen das Verfahren von Amtes wegen eingeleitet wird.
+Art. 47
+
+Inhalt der Anmeldung
+
+1 Die Anmeldung erfolgt unbedingt und vorbehaltlos. Sie kann nicht ohne Zustim-
+
+mung der begünstigten Personen zurückgezogen werden.
+2 In der Anmeldung ist jede vorzunehmende Eintragung einzeln aufzuführen.
+3 Werden mehrere Anmeldungen gleichzeitig eingereicht, die miteinander im
+Zusammenhang stehen, so ist anzugeben, in welcher Reihenfolge sie behandelt
+werden sollen.
+4 In der Anmeldung kann verlangt werden, dass die Eintragung nicht ohne eine
+
+bestimmte andere Eintragung vorzunehmen ist.
+
+15
+
+211.432.1
+Art. 48
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+Form
+
+1 Die Anmeldung bedarf der schriftlichen Form.
+2 Behörden und Gerichte können in dringenden Fällen die folgenden Eintragungen
+
+formlos anmelden:
+a.
+
+die Vormerkung einer Verfügungsbeschränkung nach Artikel 960 Absatz 1
+Ziffern 1 und 2 ZGB;
+
+b.
+
+die Vormerkung einer vorläufigen Eintragung nach Artikel 961 Absatz 1
+Ziffer 1 ZGB;
+
+c.
+
+die Anmerkung der eherechtlichen Verfügungsbeschränkung nach Artikel 55
+Absatz 1;
+
+d.
+
+die Anmerkungen des Schuldbetreibungs- und Konkursrechts nach Artikel 55 Absatz 3;
+
+e.
+
+die Anmerkung einer Grundbuchsperre nach Artikel 56.
+
+3 Die formlose Anmeldung wird mit dem Datum und der Uhrzeit der Übermittlung
+
+in das Tagebuch eingetragen.
+4 Bei
+
+einer formlosen Anmeldung ist die schriftliche Anmeldung unverzüglich
+nachzureichen. Trifft sie nicht innert der üblichen Zustellfrist für Briefpost ein, so
+weist das Grundbuchamt die Anmeldung ab.
+Art. 49
+
+Anmeldung durch eine zur Vertretung berechtigte Person
+
+1 Erfolgt die Anmeldung für eine Gesellschaft, eine juristische Person, eine öffent-
+
+lich-rechtliche Körperschaft oder durch eine zur Vertretung der verfügungsberechtigten Person berechtigte Person, so wird ein Nachweis der Vertretungsmacht oder
+ein Ausweis über das Vertretungsverhältnis der handelnden Personen eingereicht.
+2 Für die Fälle, in denen der Rechtsgrundausweis (Art. 62–80) in öffentlicher Beur-
+
+kundung auszufertigen ist, kann das kantonale Recht vorsehen, dass die Urkundsperson die Anmeldung vornehmen kann.
+Art. 50
+
+Anmeldung durch den Willensvollstrecker
+oder die Willensvollstreckerin
+
+1 Wer sich mit einer Bestätigung der zuständigen Behörde als Willensvollstrecker
+
+oder Willensvollstreckerin ausweist, ist ohne die Mitwirkung der Erbinnen und
+Erben befugt, die folgenden Vorgänge anzumelden:
+
+16
+
+a.
+
+die Veräusserung oder Belastung eines Grundstücks oder eines dinglichen
+Rechts, das zum Nachlass gehört;
+
+b.
+
+die Eintragungen zur Ausrichtung eines Vermächtnisses, das ein zum Nachlass gehörendes Grundstück oder dingliches Recht beinhaltet;
+
+c.
+
+die Eintragungen, die sich aus einem Erbteilungsvertrag ergeben, sofern dieser den Anforderungen von Artikel 64 Absatz 1 Buchstabe b entspricht.
+
+Grundbuchverordnung
+
+211.432.1
+
+2 Wurden mehrere Personen mit der Willensvollstreckung beauftragt, so kann eine
+
+dieser Personen nur selbstständig handeln, wenn sie das Recht dazu nachweist.
+Art. 51
+
+Anmeldungsbelege
+
+1 Die Anmeldungsbelege müssen folgende Angaben über die verfügende Person und
+
+die erwerbende Person enthalten:
+a.
+
+für natürliche Personen: den Namen, die Vornamen, das Geburtsdatum, das
+Geschlecht, den Wohnort, den Heimatort oder die Staatsangehörigkeit; den
+Anmeldungsbelegen ist eine Kopie des Passes oder der Identitätskarte beizulegen; nach Erfassung der Personalien wird die Kopie vernichtet;
+
+b.
+
+für juristische Personen sowie Kollektiv- und Kommanditgesellschaften: die
+Firma oder den Namen, den Sitz, die Rechtsform, wenn diese nicht aus der
+Firma oder dem Namen hervorgeht, sowie die Unternehmens-Identifikationsnummer (UID);
+
+c.
+
+für andere Gesellschaften und Gemeinschaften, in denen die beteiligten Personen durch Gesetzesvorschrift oder Vertrag verbunden und Gesamteigentümer sind: die Angaben über die daran beteiligten Personen nach Buchstabe a oder b.
+
+2 Sie müssen zudem die Angaben zur Beurteilung enthalten, ob für die Verfügung
+
+über ein Grundstück die Bewilligung einer Behörde oder die Zustimmung Dritter
+(z.B. des Ehegatten) nötig ist.
+3 Beim Erwerb von gemeinschaftlichem Eigentum sind die Angaben zu machen, die
+
+für die Darstellung des Gemeinschaftsverhältnisses nach Artikel 96 erforderlich
+sind.
+
+2. Abschnitt: Anmeldung von unmittelbaren gesetzlichen Pfandrechten
+Art. 52
+1 Unmittelbare gesetzliche Pfandrechte nach ZGB (Art. 808 Abs. 4, 810 Abs. 3, 819
+
+Abs. 2 ZGB) werden auf Anmeldung des Grundpfandgläubigers oder der Grundpfandgläubigerin eingetragen, wenn:
+a.
+
+der Eigentümer oder die Eigentümerin die Pfandsumme anerkennt; oder
+
+b.
+
+die Pfandsumme gerichtlich festgestellt ist.
+
+2 Die Eintragungsfrist wird durch die Vormerkung einer vorläufigen Eintragung zur
+
+Sicherung behaupteter dinglicher Rechte gewahrt (Art. 961 Abs. 1 Ziff. 1 ZGB).
+
+17
+
+211.432.1
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+3. Abschnitt: Anmeldung von Anmerkungen
+Art. 53
+
+Befugnis zur Anmeldung im Allgemeinen
+
+1 Zur Anmeldung der Anmerkung einer Eigentumsbeschränkung befugt ist:
+
+a.
+
+der Eigentümer oder die Eigentümerin;
+
+b.
+
+jede Person, die ein von der Anmerkung betroffenes dingliches Recht hat.
+
+2 Öffentlich-rechtliche Eigentumsbeschränkungen und andere öffentlich-rechtliche
+
+Pflichten, die mit einem Grundstück oder einem Recht an einem Grundstück verbunden sind, werden angemerkt auf Anmeldung:
+a.
+
+der nach kantonalem Recht für die Entstehung zuständigen Behörde;
+
+b.
+
+des Eigentümers oder der Eigentümerin;
+
+c.
+
+der Person, die das betroffene dingliche Recht hat.
+
+Art. 54
+
+Privatrechtliche Rechtsverhältnisse
+
+1 Beim
+
+Miteigentum kann jeder Miteigentümer und jede Miteigentümerin die
+Anmerkung einer Nutzungs- und Verwaltungsordnung, eines Reglements oder von
+Verwaltungsbeschlüssen anmelden (Art. 647 Abs. 1 ZGB); beim Stockwerkeigentum ist zudem auch der Verwalter oder die Verwalterin dazu befugt.
+
+2 Die vom kantonalen Recht bezeichnete Behörde kann die Anmerkung der Zugehö-
+
+rigkeit eines Grundstücks zu einem Gebiet mit dauernden Bodenverschiebungen
+anmelden (Art. 660a Abs. 3 ZGB).
+3 Handwerker, Handwerkerinnen, Unternehmer und Unternehmerinnen können die
+
+Anmerkung des Werkbeginns auf dem Grundstück anmelden, auf dem sie arbeiten
+(Art. 841 Abs. 3 ZGB).
+4 Die vertretungsberechtigten Personen und die Behörden können die Anmerkung
+
+einer Vertretung nach Artikel 962a ZGB anmelden.
+5 Nachkommen des Verpächters oder der Verpächterin eines landwirtschaftlichen
+
+Gewerbes können die Anmerkung des Vorpachtrechts (Art. 5 des BG vom 4. Okt.
+198513 über die landwirtschaftliche Pacht) anmelden.
+Art. 55
+
+Bundesrechtliche Verfügungsbeschränkungen
+
+1 Die zuständige richterliche Behörde oder gestützt auf deren vollstreckbare Anord-
+
+nung der Ehegatte, die Ehegattin, der eingetragene Partner oder die eingetragene
+Partnerin kann die Anmerkung einer Beschränkung der Verfügungsbefugnis über ein
+Grundstück nach Artikel 178 Absatz 3 ZGB oder Artikel 22 Absatz 2 des Partnerschaftsgesetzes vom 18. Juni 200414 anmelden.
+
+13
+14
+
+18
+
+SR 221.213.2
+SR 211.231
+
+Grundbuchverordnung
+
+211.432.1
+
+2 Vorsorgeeinrichtungen dürfen die Anmerkung einer Veräusserungsbeschränkung
+
+zur Sicherung des Vorsorgezwecks nach Artikel 30e Absatz 2 BVG15 nur mit
+Zustimmung des Eigentümers oder der Eigentümerin anmelden.
+3 Das Konkurs- oder Nachlassgericht und das zuständige Betreibungs- oder Kon-
+
+kursamt können die in den Artikeln 176 Absatz 2, 296, 319 und 345 des Bundesgesetzes vom 11. April 188916 über Schuldbetreibung und Konkurs sowie in Artikel 23a der Verordnung vom 23. April 192017 über die Zwangsverwertung von
+Grundstücken vorgesehenen Anmerkungen anmelden.
+Art. 56
+
+Grundbuchsperre
+
+Der Eigentümer, die Eigentümerin oder die zuständige Behörde kann die Anmerkung einer Grundbuchsperre anmelden, wenn ein vollstreckbarer Entscheid ergangen ist betreffend:
+a.
+
+eine Beschlagnahme im Strafverfahren (Art. 266 Abs. 3 der Strafprozessordnung18) und im Verwaltungsstrafverfahren (Art. 46 des BG vom 22. März
+197419 über das Verwaltungsstrafrecht);
+
+b.
+
+eine vorsorgliche Massnahme im Zivilprozess (Art. 262 Bst. c der Zivilprozessordnung20) mit Ausnahme der Fälle, in denen das ZGB eine Vormerkung vorsieht (Art. 960, 961 ZGB);
+
+c.
+
+vorsorgliche Massnahmen, die von der zuständigen Behörde in Anwendung
+des Bundesgesetzes vom 16. Dezember 198321 über den Erwerb von
+Grundstücken durch Personen im Ausland angeordnet wurden;
+
+d.
+
+vorsorgliche Massnahmen, die von der zuständigen Behörde in Anwendung
+von kantonalem Recht angeordnet wurden, sofern sich das Verfahren nach
+kantonalem Recht richtet.
+
+Art. 57
+
+Bäuerliches Bodenrecht
+
+Die nach Artikel 80 BGBB22 zuständige Behörde meldet die Anmerkung der Unterstellung oder Nichtunterstellung eines Grundstücks unter das bäuerliche Bodenrecht
+an (Art. 86 BGBB, Art. 3 der V vom 4. Okt. 199323 über das bäuerliche Bodenrecht).
+
+15
+16
+17
+18
+19
+20
+21
+22
+23
+
+SR 831.40
+SR 281.1
+SR 281.42
+SR 312.0
+SR 313.0
+SR 272
+SR 211.412.41
+SR 211.412.11
+SR 211.412.110
+
+19
+
+211.432.1
+Art. 58
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+Trustverhältnis
+
+Die Anmerkung eines Trustverhältnisses (Art. 149d des BG vom 18. Dez. 198724
+über das Internationale Privatrecht) wird eingetragen gestützt auf:
+a.
+
+eine Anmeldung des im Grundbuch eingetragenen Begründers oder der im
+Grundbuch eingetragenen Begründerin im Zusammenhang mit dem Einbringen des Grundstücks in den Trust;
+
+b.
+
+eine Anmeldung von im Grundbuch eingetragenen Trustees;
+
+c.
+
+ein Urteil eines schweizerischen Gerichts.
+
+Art. 59
+
+Enteignungsentschädigung
+
+Die Auszahlung einer Entschädigung für die Enteignung von Nachbarrechten wird
+angemerkt auf Anmeldung:
+a.
+
+der Schätzungskommission;
+
+b.
+
+des Enteigners oder der Enteignerin mit Zustimmung des Grundeigentümers
+oder der Grundeigentümerin bei vertraglich vereinbarten Entschädigungen.
+
+Art. 60
+
+Änderungen der Landesgrenze
+
+1 Soll die Landesgrenze geändert werden, so meldet die kantonale Vermessungsauf-
+
+sicht nach Artikel 42 Absatz 1 VAV25 dem Grundbuchamt des Kreises die Änderung zur Anmerkung an.
+2 Das Grundbuchamt merkt den Tatbestand auf den Hauptbuchblättern der betroffe-
+
+nen Grundstücke an.
+3 Ist die Änderung der Landesgrenze vollzogen und das Grundbuch nachgeführt, so
+
+löscht das Grundbuchamt die Anmerkungen von Amtes wegen.
+Art. 61
+
+Gesetzliche Wegrechte
+
+Das kantonale Recht kann vorsehen, dass unmittelbare gesetzliche Wegrechte von
+bleibendem Bestand (Art. 696 Abs. 2 ZGB) von Amtes wegen angemerkt werden; es
+bestimmt in diesem Fall die zuständige Behörde und das Verfahren.
+
+2. Kapitel: Rechtsgrundausweise
+1. Abschnitt: Allgemeine Bestimmungen
+Art. 62
+
+Belege für Rechtsgrundausweise
+
+1 Die Belege für Rechtsgrundausweise sind im Original oder, wenn eine Behörde
+
+oder Urkundsperson zur Aufbewahrung des Originals verpflichtet ist, als Ausfertigung oder beglaubigte Kopie einzureichen.
+24
+25
+
+20
+
+SR 291
+SR 211.432.2
+
+Grundbuchverordnung
+
+211.432.1
+
+2 Wird ein Verfahren von Amtes wegen eingeleitet, so werden das Stichwort der
+
+Eintragung und die Gründe dafür in einem Beleg festgehalten.
+3 Die Kantone können Vorschriften über formelle Anforderungen an die Belege
+
+erlassen.
+Art. 63
+
+Ausländische öffentliche Urkunden und Beglaubigungen
+
+Im Ausland errichtete öffentliche Urkunden und Beglaubigungen werden anerkannt,
+wenn:
+a.
+
+sie mit einer Bescheinigung der am Errichtungsort zuständigen Behörde versehen sind, die bestätigt, dass sie von der zuständigen Urkundsperson errichtet worden sind (Apostille); und
+
+b.
+
+eine Beglaubigung der ausländischen Regierung und der zuständigen diplomatischen oder konsularischen Vertretung der Schweiz beigefügt wird,
+sofern nicht ein Staatsvertrag etwas anderes vorsieht.
+
+2. Abschnitt: Eigentum
+Art. 64
+
+Erwerb durch Eintragung
+
+1 Ist für den Erwerb des Eigentums die Eintragung in das Grundbuch konstitutiv
+
+(Art. 656 Abs. 1 ZGB), so wird der Rechtsgrundausweis für die Eigentumsübertragung mit den folgenden Belegen erbracht:
+
+26
+
+a.
+
+bei einem privatrechtlichen Vertrag: durch eine öffentliche Urkunde oder
+einen Vertrag in der vom Bundesrecht vorgesehenen Form;
+
+b.
+
+bei der Erbteilung: durch die schriftliche Zustimmungserklärung aller Miterbinnen und Miterben oder durch einen schriftlichen Teilungsvertrag;
+
+c.
+
+bei einem Vermächtnis: durch eine beglaubigte Kopie der Verfügung von
+Todes wegen und die Annahmeerklärung des Vermächtnisnehmers oder der
+Vermächtnisnehmerin;
+
+d.
+
+bei der Ausübung eines Vorkaufsrechts: durch den Kaufvertrag und die Ausübungserklärung der vorkaufsberechtigten Person; bei einem vertraglichen
+Vorkaufsrecht, das nicht vorgemerkt ist, zudem durch den Vorkaufsvertrag
+(Art. 216 Abs. 2 und 3 OR26);
+
+e.
+
+bei der Ausübung eines Kaufs- oder Rückkaufsrechts: durch die Ausübungserklärung der berechtigten Person; bei einem vertraglichen Kaufs- oder
+Rückkaufsrecht, das nicht vorgemerkt ist, zudem durch den Kaufrechts- oder
+Rückkaufsrechtsvertrag;
+
+f.
+
+bei einem völkerrechtlichen Vertrag oder einem verwaltungsrechtlichen Vertrag zwischen öffentlich-rechtlichen Organisationen mit Rechtspersönlich-
+
+SR 220
+
+21
+
+211.432.1
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+keit über die Übertragung von Grundstücken des Verwaltungsvermögens:
+durch eine beglaubigte Kopie dieses Vertrags;
+g.
+
+bei einer Verfügung einer Verwaltungsbehörde: durch die rechtskräftige
+Verfügung;
+
+h.
+
+bei einem Leistungsurteil: durch das Urteil mit der Bescheinigung der
+Rechtskraft;
+
+i.
+
+bei einem Zuschlag anlässlich einer freiwilligen öffentlichen Versteigerung:
+durch den im kantonalen Recht vorgesehenen Ausweis oder, wenn kein
+Ausweis vorgesehen ist, durch das von der Versteigerungsbehörde unterzeichnete Steigerungsprotokoll und den Nachweis ihrer Ermächtigung.
+
+2 Der Nachweis des Verfügungsrechts bleibt vorbehalten (Art. 84).
+
+Art. 65
+
+Erwerb vor Eintragung
+
+1 Wird das Eigentum vor der Eintragung in das Grundbuch erworben (Art. 656
+
+Abs. 2 ZGB), so wird der Rechtsgrundausweis für den Eigentumserwerb mit den
+folgenden Belegen erbracht:
+a.
+
+bei einem Erbgang: durch die Bescheinigung, dass die erwerbenden Personen als einzige gesetzliche und eingesetzte Erben und Erbinnen anerkannt
+sind;
+
+b.
+
+bei einer Enteignung: durch einen dem angewendeten Enteignungsrecht entsprechenden Ausweis;
+
+c.
+
+bei einer Güterzusammenlegung oder Landumlegung in einem öffentlichrechtlichen Verfahren: durch einen dem angewendeten Verfahrensrecht entsprechenden Ausweis;
+
+d.
+
+bei einer Zwangsvollstreckung: durch die vom Betreibungsamt oder von der
+Konkursverwaltung ausgestellte Bescheinigung des Zuschlags;
+
+e.
+
+bei einem Gestaltungsurteil: durch das Urteil mit der Bescheinigung der
+Rechtskraft.
+
+2 In den übrigen Fällen wird der Rechtsgrundausweis für den Eigentumserwerb vor
+
+der Eintragung in das Grundbuch erbracht durch:
+a.
+
+die Urkunden in der vom Gesetz vorgeschriebenen Form über das Rechtsgeschäft;
+
+b.
+
+die rechtskräftige Verfügung; oder
+
+c.
+
+den rechtskräftigen Entscheid.
+
+Art. 66
+
+Erwerb und Umwandlung nach dem Fusionsgesetz
+
+1 Wird das Eigentum aufgrund von Tatbeständen nach dem Fusionsgesetz erworben,
+
+so wird der Rechtsgrundausweis für den Eigentumsübergang mit den folgenden
+Belegen erbracht:
+
+22
+
+Grundbuchverordnung
+
+211.432.1
+
+a.
+
+bei einer Fusion, wenn der übernehmende Rechtsträger im Handelsregister
+eingetragen ist: durch einen beglaubigten Handelsregisterauszug des übernehmenden Rechtsträgers;
+
+b.
+
+bei einer Fusion von Vereinen oder Stiftungen, wenn der übertragende oder
+der übernehmende Rechtsträger nicht im Handelsregister eingetragen ist:
+durch eine öffentliche Urkunde über die Tatsache, dass das Eigentum an den
+Grundstücken auf den übernehmenden Rechtsträger übergegangen ist, und
+einen beglaubigten Handelsregisterauszug des eingetragenen Rechtsträgers;
+
+c.
+
+bei einer Aufspaltung: durch einen beglaubigten Handelsregisterauszug des
+die Grundstücke übernehmenden Rechtsträgers und einen beglaubigten Auszug aus dem im Spaltungsvertrag oder Spaltungsplan enthaltenen Inventar
+über die Zuordnung der Grundstücke;
+
+d.
+
+bei einer Abspaltung: durch einen beglaubigten Handelsregisterauszug des
+die Grundstücke übernehmenden Rechtsträgers und eine öffentliche
+Urkunde über die Tatsache, dass das Eigentum an den Grundstücken auf den
+übernehmenden Rechtsträger übertragen wurde;
+
+e.
+
+bei einer Vermögensübertragung: durch einen beglaubigten Handelsregisterauszug des die Grundstücke übertragenden Rechtsträgers und einen beglaubigten Auszug aus dem öffentlich beurkundeten Teil des Übertragungsvertrags über die übertragenen Grundstücke.
+
+2 Bei einer Umwandlung wird der Rechtsgrundausweis durch einen beglaubigten
+
+Handelsregisterauszug des umgewandelten Rechtsträgers erbracht.
+3 Bei einer Fusion von Instituten des öffentlichen Rechts mit Rechtsträgern des
+
+Privatrechts, der Umwandlung solcher Institute in Rechtsträger des Privatrechts oder
+der Vermögensübertragung unter Beteiligung eines Instituts des öffentlichen Rechts
+wird der Rechtsgrundausweis erbracht durch einen beglaubigten Handelsregisterauszug des übernehmenden oder umgewandelten Rechtsträgers und einen beglaubigten
+Auszug aus dem Inventar, der die Grundstücke enthält.
+Art. 67
+
+Erwerb im Zusammenhang mit einem Trust
+
+1 Erfolgt der Eigentumsübergang im Zusammenhang mit einem Trust, so wird der
+
+Rechtsgrundausweis mit den folgenden Belegen erbracht:
+a.
+
+durch einen öffentlich beurkundeten Vertrag:
+1. bei der Übertragung eines Grundstücks vom Begründer oder von der
+Begründerin auf den oder die Trustee bei Errichtung eines Trusts durch
+Rechtsgeschäft unter Lebenden,
+2. bei der Weiterübertragung eines Grundstücks von Zwischenberechtigten (Erbschaftsverwalter oder -verwalterin, Willensvollstrecker oder
+-vollstreckerin), Erben oder Erbinnen des Begründers oder der Begründerin auf den oder die Trustee,
+3. bei der Übertragung eines zu einem Trust gehörenden und im Alleineigentum stehenden Grundstücks zwischen zwei Trustees,
+
+23
+
+211.432.1
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+4.
+
+bei der Weiterübertragung von Grundstücken von Zwischenberechtigten, Erben oder Erbinnen verstorbener Trustees auf nachfolgende
+Trustees,
+bei der Übertragung von zu einem Trust gehörenden Grundstücken von
+Trustees auf Begünstigte;
+
+5.
+b.
+
+durch das Erbfolgezeugnis oder eine Bescheinigung der zuständigen Erbgangsbehörde:
+1. bei Errichtung eines Trusts durch Verfügung von Todes wegen und
+direktem Übergang eines Grundstücks vom Begründer oder von der
+Begründerin auf den oder die Trustee,
+2. bei direktem Übergang von zu einem Trust gehörenden Grundstücken
+von verstorbenen Trustees auf nachfolgende Trustees,
+3. beim Erwerb durch zur Weiterübertragung verpflichtete Zwischenberechtigte, Erben oder Erbinnen des Begründers, der Begründerin oder
+von Trustees;
+
+c.
+
+beim Erwerb eines Grundstücks von Erben oder Erbinnen des Begründers
+oder der Begründerin durch Vermächtnis: durch eine beglaubigte Kopie der
+Verfügung von Todes wegen und die schriftliche Annahmeerklärung des
+oder der Trustee;
+
+d.
+
+beim Eigentumsübergang infolge Änderung der Zusammensetzung eines
+Trusts mit mehreren Trustees: durch eine von allen Trustees unterzeichnete
+schriftliche Urkunde, die das Ausscheiden bisheriger oder den Eintritt neuer
+Trustees bescheinigt.
+
+2 Für den Erwerb eines Grundstücks von einer am bestehenden Trust nicht beteilig-
+
+ten Drittperson oder den Erwerb eines zu einem Trust gehörenden Grundstücks
+durch eine solche Person gelten die Artikel 64 und 65.
+3 Der Nachweis der Zugehörigkeit eines Grundstücks zu einem Trust wird durch
+
+eine Anmerkung, die Trusturkunde, den Übertragungsvertrag oder einen gerichtlichen Entscheid erbracht. Fehlt der Nachweis, so prüft das Grundbuchamt die Zugehörigkeit des Grundstücks zu einem Trust nicht von Amtes wegen.
+Art. 68
+
+Aufteilungsplan bei Stockwerkeigentum
+
+1 Die räumliche Lage, die Abgrenzung und die Zusammensetzung der Stockwerk-
+
+einheiten müssen im Begründungsakt klar und bestimmt angegeben sein.
+2 Fehlen diese Angaben, so setzt das Grundbuchamt eine Frist zur Beibringung eines
+
+von allen Eigentümern und Eigentümerinnen unterzeichneten Aufteilungsplans und
+nötigenfalls einer amtlichen Bestätigung nach kantonaler Vorschrift, dass die zu
+Sonderrecht ausgeschiedenen Räume ganze in sich abgeschlossene Wohnungen oder
+geschäftlichen oder anderen Zwecken dienende Raumeinheiten mit eigenem Zugang
+sind.
+3 Für die Eintragung altrechtlichen Stockwerkeigentums bleibt Artikel 20bis SchlT
+
+ZGB vorbehalten.
+
+24
+
+Grundbuchverordnung
+
+Art. 69
+
+211.432.1
+
+Eintragung von Stockwerkeigentum vor Erstellung des Gebäudes
+
+1 Die Eintragung von Stockwerkeigentum vor Erstellung des Gebäudes kann nur
+
+verlangt werden, wenn mit der Anmeldung der Aufteilungsplan eingereicht wird.
+2 Das Grundbuchamt trägt auf dem Hauptbuchblatt des Stammgrundstücks und auf
+
+den Blättern der Stockwerke die Anmerkung «Begründung des StWE vor der Erstellung des Gebäudes» ein.
+3 Die Stockwerkeigentümer und -eigentümerinnen und der Verwalter oder die Ver-
+
+walterin müssen dem Grundbuchamt innert dreier Monate nach der Bauausführung
+die Fertigstellung des Gebäudes anzeigen, gegebenenfalls unter Einreichung des
+nach der Bauausführung berichtigten Aufteilungsplans. Auf Verlangen des Grundbuchamts ist dieser durch die amtliche Bestätigung nach Artikel 68 Absatz 2 zu
+ergänzen.
+4 Wird diese Bestätigung nicht beigebracht oder sonstwie festgestellt, dass die zu
+
+Sonderrecht ausgeschiedenen Räume nicht in sich abgeschlossene Wohnungen oder
+geschäftlichen oder andern Zwecken dienende Raumeinheiten mit eigenem Zugang
+sind, so wird das Stockwerkeigentum nach fruchtloser Fristansetzung und in Ermangelung eines Gerichtsurteils in sinngemässer Anwendung der Artikel 976a und 976b
+ZGB in gewöhnliches Miteigentum umgewandelt.
+
+3. Abschnitt: Dienstbarkeiten, Grundlasten und ähnliche Rechte
+Art. 70
+
+Dienstbarkeiten und Grundlasten
+
+1 Für die Eintragung von Dienstbarkeiten und Grundlasten gelten für die einzurei-
+
+chenden Belege die Artikel 64 und 65 sinngemäss, unabhängig davon, ob das Gesetz
+für ihre Errichtung eine öffentliche Beurkundung oder die Schriftform verlangt.
+2 Beruht der Anspruch auf Eintragung unmittelbar auf dem Gesetz und ergibt sich
+
+dies aus dem Rechtsgrundausweis, so genügt für diesen die Schriftform.
+3 Ist dem Rechtsgrundausweis ein Auszug des Planes für das Grundbuch beizufügen
+
+(Art. 732 Abs. 2 ZGB), so ist die örtliche Lage im Planauszug von den Parteien
+geometrisch eindeutig darzustellen.
+4 Die Errichtung einer Nutzniessung durch Vermögensübertragung richtet sich nach
+
+Artikel 66 Absatz 1 Buchstabe e.
+Art. 71
+
+Rechte an Wasserrechten und Bergwerken
+
+Für die Eintragung von Rechten an Wasserrechten (Art. 22 Abs. 1 Bst. a Ziff. 2) und
+an Bergwerken (Art. 22 Abs. 1 Bst. b) ist zusätzlich zu den in den Artikeln 62–64
+genannten Rechtsgrundausweisen der Nachweis erforderlich, dass die besonderen
+Voraussetzungen nach Bundesrecht und kantonalem Recht, insbesondere nötigenfalls eine schriftliche Einwilligung der Verleihungsbehörde, erfüllt sind.
+
+25
+
+211.432.1
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+4. Abschnitt: Pfandrechte
+Art. 72
+
+Eintragung eines Pfandrechts
+
+Für die Eintragung eines Pfandrechts gelten für den Rechtsgrundausweis die Artikel 64 und 65 sinngemäss.
+Art. 73
+
+Umwandlung von Pfandrechten
+
+1 Die
+
+Rechtsgrundausweise für die folgenden Umwandlungen von Pfandrechten
+müssen öffentlich beurkundet werden:
+a.
+
+Umwandlung eines Papier-Schuldbriefs in einen Register-Schuldbrief und
+umgekehrt;
+
+b.
+
+Umwandlung eines Inhaberschuldbriefs in einen Namenschuldbrief und
+umgekehrt;
+
+c.
+
+Umwandlung einer Grundpfandverschreibung in einen Schuldbrief und
+umgekehrt.
+
+2 Absatz 1 gilt auch für Eigentümer-Schuldbriefe.
+
+Art. 74
+
+Vereinfachte Umwandlung eines Papier-Schuldbriefs
+in einen Register-Schuldbrief
+
+Ein vor dem 1. Januar 2012 errichteter Inhaber- oder Namenschuldbrief wird auf
+Anmeldung des Grundeigentümers, der Grundeigentümerin, des Grundpfandgläubigers oder der Grundpfandgläubigerin und gestützt auf einen schriftlichen Vertrag
+zwischen dem Grundeigentümer oder der Grundeigentümerin und den am Schuldbrief berechtigten Personen in einen Register-Schuldbrief umgewandelt.
+Art. 75
+
+Pfandrechte bei Bodenverbesserungen
+
+1 Der Rechtsgrundausweis für die Eintragung eines Pfandrechts bei Bodenverbesse-
+
+rungen, die unter Mitwirkung oder Aufsicht öffentlicher Behörden durchgeführt
+werden, wird durch eine Bescheinigung der zuständigen Behörde über die Höhe der
+auf das Grundstück entfallenden Kosten erbracht.
+2 Wird die Bodenverbesserung ohne staatliche Subvention durchgeführt, so ist die
+
+Einwilligung aller am Grundstück dinglich Berechtigten oder eine Verfügung des
+Gerichts erforderlich.
+Art. 76
+
+Gesetzliche Grundpfandrechte
+
+1 Der Rechtsgrundausweis für die Eintragung eines gesetzlichen Grundpfandrechts
+
+wird durch die Urkunden erbracht, die zur Begründung der Forderungen nötig sind,
+für die das Grundpfandrecht eingetragen werden soll.
+2 In den folgenden Fällen ist als Rechtsgrundausweis ein schriftlicher Nachweis
+
+erforderlich, dass der Eigentümer oder die Eigentümerin die Pfandsumme anerkennt
+oder die Eintragung bewilligt oder dass die Pfandsumme gerichtlich festgestellt ist:
+26
+
+Grundbuchverordnung
+
+211.432.1
+
+a.
+
+bei einer Entschädigungsforderung anstelle des gelöschten Baurechts
+(Art. 779d Abs. 2 und 3 ZGB);
+
+b.
+
+bei einem Bauhandwerkerpfandrecht (Art. 837 Abs. 1 Ziff. 3 ZGB);
+
+c.
+
+bei einem Pfandrecht zur Sicherung des Baurechtszinses (Art. 779i und 779k
+ZGB);
+
+d.
+
+bei einem Pfandrecht zur Sicherung der Beitragsforderungen der Gemeinschaft gegenüber den Stockwerkeigentümern und -eigentümerinnen
+(Art. 712i ZGB).
+
+3 Die Frist nach den Artikeln 779d Absatz 3 und 839 Absatz 2 ZGB wird durch
+
+Vormerkung einer vorläufigen Eintragung zur Sicherung behaupteter dinglicher
+Rechte gewahrt (Art. 961 Abs. 1 Ziff. 1 ZGB).
+
+5. Abschnitt: Vormerkungen und Anmerkungen
+Art. 77
+
+Vormerkungen im Allgemeinen
+
+1 Der
+
+Rechtsgrundausweis für eine Vormerkung muss die Bedingungen für die
+Ausübung des vorgemerkten Rechts und allfällige Beschränkungen seiner Dauer
+enthalten.
+
+2 Ausgenommen ist die Vormerkung einer Verfügungsbeschränkung auf Anmeldung
+
+der Zwangsvollstreckungsbehörden.
+3 Der Rechtsgrundausweis für Vormerkungen, die auf einer amtlichen Anordnung
+
+beruhen (Art. 960 Abs. 1 Ziff. 1, 961 Abs. 1 ZGB), besteht im vollstreckbaren
+vorläufigen Entscheid.
+Art. 78
+
+Vormerkung persönlicher Rechte
+
+1 Der
+
+Rechtsgrundausweis zur Vormerkung vertraglich vereinbarter persönlicher
+Rechte bedarf der öffentlichen Beurkundung bei:
+
+27
+28
+
+a.
+
+Kaufs- und Rückkaufsrechten;
+
+b.
+
+Vorkaufsrechten mit zum Voraus bestimmtem Preis (Art. 216 Abs. 2 OR27,
+Art. 712c Abs. 1 ZGB);
+
+c.
+
+Rückfallsrechten bei Schenkungen (Art. 247 OR);
+
+d.
+
+Aufhebung des Teilungsanspruchs (Art. 650 Abs. 2 ZGB);
+
+e.
+
+Aufhebung oder Abänderung des Zuweisungsanspruchs im bäuerlichen
+Bodenrecht (Art. 39 BGBB28);
+
+f.
+
+Aufhebung oder Abänderung gesetzlicher Vorkaufsrechte an Grundstücken
+(Art. 681b ZGB);
+
+SR 220
+SR 211.412.11
+
+27
+
+211.432.1
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+g.
+
+Nachrückungsrechten von Grundpfandgläubigern und -gläubigerinnen
+(Art. 814 Abs. 3 ZGB);
+
+h.
+
+Vormerkungen im Zusammenhang mit Dienstbarkeiten (Art. 740a, 779a
+Abs. 2 ZGB).
+
+2 Zur Vormerkung von statutarischen Bestimmungen einer Genossenschaft, wonach
+
+die Mitgliedschaft bei Veräusserung des Grundstücks auf den Erwerber oder die
+Erwerberin übergeht (Art. 850 Abs. 3 OR), genügt eine beglaubigte Kopie der
+Statuten.
+3 In allen anderen Fällen von Vormerkungen persönlicher Rechte genügt ein Rechts-
+
+grundausweis in schriftlicher Form.
+Art. 79
+
+Verfügungsbeschränkungen
+
+Der Rechtsgrundausweis für die Vormerkung von Verfügungsbeschränkungen wird
+erbracht:
+a.
+
+bei streitigen oder vollziehbaren Ansprüchen sowie bei Pfändung, Pfandverwertung und Arrest: durch den vollstreckbaren Entscheid der zuständigen
+Behörde;
+
+b.
+
+bei Nacherbeneinsetzung und Nachvermächtnis: durch eine beglaubigte
+Kopie der Verfügung von Todes wegen.
+
+Art. 80
+
+Anmerkungen
+
+1 Die Belege für Anmerkungen bedürfen der schriftlichen Form, sofern nicht die
+
+öffentliche Beurkundung vorgeschrieben ist.
+2 Reglemente
+
+und Verwaltungsbeschlüsse von Miteigentümergemeinschaften
+(Art. 649a Abs. 2 ZGB) müssen von allen Miteigentümern und Miteigentümerinnen
+unterschrieben sein.
+
+3 Reglemente
+
+von Stockwerkeigentümergemeinschaften müssen von allen Stockwerkeigentümern und -eigentümerinnen unterschrieben sein. Als Beleg für ihre
+Anmerkung gilt auch das Protokoll ihrer Annahme durch Beschluss der Stockwerkeigentümergemeinschaft.
+
+4 Der Rechtsgrundausweis für Anmerkungen, die auf einem Entscheid einer Behörde
+
+beruhen, besteht im vollstreckbaren Entscheid.
+
+3. Kapitel: Eintragungsverfahren
+Art. 81
+
+Behandlung der Anmeldung
+
+1 In das Tagebuch eingetragen werden:
+
+28
+
+a.
+
+Anmeldungen: sofort nach ihrem Eingang;
+
+b.
+
+von Amtes wegen eingeleitete Verfahren: sofort nach ihrer Einleitung.
+
+Grundbuchverordnung
+
+211.432.1
+
+2 Jeder Tagebucheintrag enthält:
+
+a.
+
+eine fortlaufende Ordnungsnummer, deren Zählung mit jedem Kalenderjahr
+neu beginnt;
+
+b.
+
+das Datum und die genaue Uhrzeit der Anmeldung oder der Einleitung des
+Verfahrens;
+
+c.
+
+den Namen oder die Firma und den Wohnort oder den Sitz der anmeldenden
+Person;
+
+d.
+
+den Inhalt des beantragten Hauptbucheintrags in Stichworten und die
+Bezeichnung der betroffenen Grundstücke oder einen Hinweis auf die
+Anmeldung. Sind alle Angaben der Anmeldung (Art. 47) bereits in einer
+Geschäftskontrolle erfasst, so genügt im Tagebuch der Hinweis auf diese.
+
+3 Der Eintrag im Tagebuch wird auf Wunsch bescheinigt.
+
+Art. 82
+
+Hinweis auf hängige Anmeldungen beim Papiergrundbuch
+
+Ist eine Eintragung in das Tagebuch hängig, so wird im Papiergrundbuch auf dem
+Hauptbuchblatt darauf hingewiesen.
+Art. 83
+
+Allgemeine Prüfungspflicht des Grundbuchamts
+
+1 Das Grundbuchamt prüft, gestützt auf die mit der Anmeldung eingereichten weite-
+
+ren Belege, ob die gesetzlichen Voraussetzungen für die Eintragung in das Hauptbuch erfüllt sind.
+2 Es prüft:
+
+a.
+
+die Form und den Inhalt der Anmeldung;
+
+b.
+
+die Identität der anmeldenden Person;
+
+c.
+
+die Verfügungsberechtigung der anmeldenden Person (Art. 84);
+
+d.
+
+bei Anmeldung durch einen Vertreter oder eine Vertreterin: die Vertretungsmacht;
+
+e.
+
+die Handlungsfähigkeit, wenn sie nach den eingereichten Belegen oder nach
+dem Grundbuch eingeschränkt ist;
+
+f.
+
+die Eintragungsfähigkeit der beantragten Eintragung;
+
+g.
+
+die Rechtsgrundausweise, insbesondere deren Form;
+
+h.
+
+die Vollständigkeit der Anmeldungsbelege;
+
+i.
+
+die erforderlichen Bewilligungen und Zustimmungen.
+
+Art. 84
+
+Prüfung der Verfügungsberechtigung
+
+1 Geht die Anmeldung vom eingetragenen Eigentümer oder von der eingetragenen
+
+Eigentümerin aus, so prüft das Grundbuchamt, ob die anmeldende mit der eingetragenen Person identisch ist.
+
+29
+
+211.432.1
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+2 Geht die Anmeldung von einer Person aus, die ein Recht schon vor der Eintragung
+
+erworben hat (Art. 656 Abs. 2, 665 Abs. 2 und 3, 836, 963 Abs. 2 ZGB, Art. 34
+Abs. 3 BGBB29, Art. 22 Abs. 1, 52 und 73 Abs. 2 FusG), so prüft es, ob die anmeldende mit der berechtigten Person identisch ist.
+3 Geht die Anmeldung von der aus dem Eintrag berechtigten Person aus (Art. 964
+
+Abs. 1 ZGB), so prüft es, ob die anmeldende mit der berechtigten Person identisch
+ist.
+Art. 85
+
+Prüfung bei Anmeldung durch eine Behörde
+
+Erfolgt die Anmeldung durch eine Behörde oder eine Person mit öffentlichen Aufgaben (Grundbuchamt, Urkundsperson, Gerichts-, Betreibungs- oder Konkursbehörde), so prüft das Grundbuchamt, ob sie für die Anmeldung zuständig ist.
+Art. 86
+
+Beglaubigung von Unterschriften
+
+1 Kann sich das Grundbuchamt nicht selber von der Echtheit einer Unterschrift
+
+vergewissern, so verlangt es deren Beglaubigung.
+2 Die Unterschrift der anmeldenden Person muss nicht beglaubigt werden, wenn die
+
+Beglaubigung schon in einer öffentlichen Urkunde enthalten ist.
+3 Die elektronische Beglaubigung einer elektronischen Signatur richtet sich nach
+
+Artikel 14 EÖBV30.
+Art. 87
+
+Mangelhafte Anträge
+
+1 Sind die Voraussetzungen für die Eintragung in das Hauptbuch nicht erfüllt, so
+
+weist das Grundbuchamt den Antrag ab.
+2 Das Grundbuchamt kann der anmeldenden Person eine kurze Frist zur Beibringung
+
+von fehlenden Belegen setzen. Nach Ablauf der Frist weist es den Antrag ab, wenn
+der Mangel nicht behoben ist.
+3 Die Gründe der Abweisung werden der anmeldenden Person und allen anderen, die
+von der Abweisung berührt sind, schriftlich und mit Rechtsmittelbelehrung mitgeteilt. Im Tagebuch wird auf die Abweisungsverfügung hingewiesen.
+4 Wird gegen die Abweisungsverfügung Beschwerde erhoben, so trägt das Grund-
+
+buchamt diese Tatsache in das Tagebuch ein. Die Kantone können eine Anmerkung
+im Hauptbuch vorsehen.
+Art. 88
+
+Aussetzen des Eintragungsverfahrens
+
+1 Sieht ein Erlass des Bundes vor, dass das Grundbuchamt eine Anmeldung nicht in
+
+das Hauptbuch eintragen darf, bevor eine andere Behörde darüber entschieden hat,
+ob das angemeldete Geschäft einer Bewilligung bedarf, so trägt das Grundbuchamt
+die Anmeldung in das Tagebuch ein und setzt der anmeldenden Person die vom
+29
+30
+
+30
+
+SR 211.412.11
+SR 943.033
+
+Grundbuchverordnung
+
+211.432.1
+
+anwendbaren Erlass vorgesehene Frist zur Einleitung des Feststellungs- oder Bewilligungsverfahrens.
+2 Wird das Feststellungs- oder Bewilligungsverfahren innert der vorgeschriebenen
+
+Frist eingeleitet, so trägt das Grundbuchamt diese Tatsache in das Tagebuch ein. Die
+Kantone können eine Anmerkung im Hauptbuch vorsehen.
+3 Wird das Feststellungs- oder Bewilligungsverfahren nicht fristgerecht eingeleitet
+
+oder wird die Bewilligung verweigert, so weist das Grundbuchamt die Anmeldung
+ab.
+4 Die Anmerkungen im Hauptbuch werden von Amts wegen gelöscht, wenn die
+
+Anmeldung im Hauptbuch vollzogen wird oder wenn sie rechtskräftig abgewiesen
+worden ist.
+
+4. Kapitel: Eintragung in das Hauptbuch
+1. Abschnitt: Grundsätze und Verfahren
+Art. 89
+
+Grundsätze
+
+1 Das Grundbuchamt trägt in das Hauptbuch nur ein, was in der Anmeldung bean-
+
+tragt wird.
+2 Die Eintragungen werden in den dafür vorgesehenen Abteilungen des Hauptbuchs
+
+vorgenommen.
+3 Der Eintrag im Hauptbuch erhält das Datum des Eintrags im Tagebuch.
+4 Bemerkungen zu den Einträgen können in alle Abteilungen eingetragen werden
+
+und sind Teil des Eintrags.
+Art. 90
+
+Bezeichnung von Personen
+
+1 Zur
+
+Bezeichnung des Eigentümers oder der Eigentümerin oder von Personen,
+denen ein anderes Recht am Grundstück zusteht (Art. 958–961 ZGB), werden angegeben:
+a.
+
+für natürliche Personen: der Name, die Vornamen, das Geburtsdatum, das
+Geschlecht, der Heimatort oder die Staatsangehörigkeit;
+
+b.
+
+für juristische Personen und für Kollektiv- und Kommanditgesellschaften:
+die Firma oder der Name, der Sitz und die Rechtsform, wenn diese nicht aus
+dem Namen oder der Firma hervorgeht, sowie die UID;
+
+c.
+
+für einfache Gesellschaften und Gemeinschaften, in denen die beteiligten
+Personen gesetzlich oder vertraglich verbunden und Gesamteigentümer oder
+-eigentümerinnen sind: die Angaben über die Beteiligten nach den Buchstaben a und b.
+
+2 Weitere Personendaten werden nur angegeben, soweit sie zur Identifikation nötig
+
+sind.
+
+31
+
+211.432.1
+Art. 91
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+Bearbeitungsverfahren
+
+1 Das Verfahren zur Bearbeitung der Daten des Hauptbuchs wird mit der Eintragung
+
+in das Tagebuch eingeleitet.
+2 Die Daten, die aufgrund einer Tagebucheintragung in das Hauptbuch eingetragen
+
+oder darin geändert oder gelöscht werden sollen, sind während des Bearbeitungsverfahrens beliebig veränderbar, ohne dass die rechtswirksamen Daten des Hauptbuchs
+in ihrem Bestand berührt werden.
+3 Das Grundbuchamt schliesst das Bearbeitungsverfahren ab, indem es durch je eine
+
+besondere Eingabe:
+a.
+
+die Aufnahme, Änderung oder Löschung der Daten des Hauptbuchs für
+rechtswirksam erklärt;
+
+b.
+
+festhält, dass die Anmeldung rechtskräftig abgewiesen ist;
+
+c.
+
+festhält, dass die Anmeldung zurückgezogen wurde; oder
+
+d.
+
+eine versehentliche Eintragung in das Tagebuch für ungültig erklärt.
+
+Art. 92
+
+Reihenfolge der Eintragung, Rangverhältnisse der Einträge
+
+1 Die Eintragungen in das Hauptbuch werden in der Reihenfolge vorgenommen, die
+
+sich aus dem Tagebuch ergibt.
+2 Sind in einem Hauptbuchblatt mehrere an demselben Tag angemeldete Eintragun-
+
+gen vorzunehmen und sollen sie nach den Anträgen der Parteien oder nach der
+Reihenfolge der Eintragung in das Tagebuch verschiedene Ränge erhalten, so wird
+dies im Hauptbuch in geeigneter Weise festgehalten, etwa durch Angabe der Uhrzeit
+der Anmeldung oder durch Angabe des Rangverhältnisses bei jedem Eintrag.
+3 Soll sich der Rang eines Eintrags nicht aufgrund des Eintragungsdatums ergeben,
+
+muss dies ausdrücklich aus dem Hauptbuchblatt hervorgehen.
+4 Die besonderen Vorschriften über die Rangverhältnisse bei Grundpfandrechten
+
+(Art. 118 Abs. 2 Bst. c) bleiben vorbehalten.
+Art. 93
+
+Bescheinigung der Eintragung
+
+Auf Verlangen der Parteien bescheinigt das Grundbuchamt die Eintragung auf den
+für die Parteien bestimmten Urkunden; es kann dies auch tun, indem es über den
+neuen Zustand einen vollständigen oder teilweisen Auszug aus dem Hauptbuch
+abgibt.
+
+2. Abschnitt: Eigentum
+Art. 94
+
+Inhalt des Eintrags
+
+1 Der Eintrag des Eigentums enthält:
+
+a.
+32
+
+die Bezeichnung des Eigentümers oder der Eigentümerin;
+
+Grundbuchverordnung
+
+211.432.1
+
+b.
+
+das Datum der Eintragung in das Tagebuch;
+
+c.
+
+den Erwerbsgrund;
+
+d.
+
+den Hinweis auf den Beleg;
+
+e.
+
+die Bezeichnung der Miteigentümer und Miteigentümerinnen mit einer Ziffer oder einem Buchstaben, wenn für die Miteigentumsanteile keine besonderen Hauptbuchblätter angelegt worden sind.
+
+2 Im
+
+Papiergrundbuch genügen zur Bezeichnung einer Erbengemeinschaft die
+Angaben über den Erblasser oder die Erblasserin mit dem Hinweis, dass es sich bei
+den Eigentümern und Eigentümerinnen um die Erben und Erbinnen handelt.
+Art. 95
+
+Unselbstständiges Grundeigentum
+
+1 Soll
+
+das Eigentum an einem Grundstück (unselbstständiges Grundstück oder
+Anmerkungsgrundstück) dem jeweiligen Eigentümer oder der jeweiligen Eigentümerin eines anderen Grundstücks (Hauptgrundstück) zustehen (Art. 655a Abs. 1
+ZGB), so wird auf dem Blatt des unselbstständigen Grundstücks in der Abteilung
+«Eigentum» statt des Namens des Eigentümers oder der Eigentümerin die Bezeichnung des Hauptgrundstücks eingetragen.
+
+2 Ist das unselbstständige Grundstück ein Miteigentumsanteil, so müssen alle Mitei-
+
+gentümer und Miteigentümerinnen der Verknüpfung zustimmen. Damit verzichten
+sie bezüglich der verknüpften Anteile auf ihr Vorkaufsrecht (Art. 682 ZGB) und auf
+ihren Anspruch auf Aufhebung des Miteigentums (Art. 650 ZGB). Diese Vereinbarung bedarf der öffentlichen Beurkundung.
+3 Die Verknüpfung kann nur stattfinden, wenn auf dem unselbstständigen Grund-
+
+stück keine Grundpfandrechte und Grundlasten eingetragen sind oder diese im
+Zeitpunkt der Verknüpfung auf das Hauptgrundstück übertragen und auf dem
+unselbstständigen Grundstück gelöscht werden.
+4 Ist das unselbstständige Grundstück ein Miteigentumsanteil, so muss auch das zu
+
+Miteigentum ausgestaltete Grundstück während der gesamten Dauer der Verknüpfung pfandfrei und grundlastenfrei sein.
+5 Die Verknüpfung wird auf dem Blatt des Hauptgrundstücks in die Grundstücks-
+
+beschreibung oder in die Abteilung «Anmerkungen» eingetragen.
+Art. 96
+
+Mit- und Gesamteigentum
+
+1 Bei Miteigentum wird der Anteil jedes Miteigentümers und jeder Miteigentümerin
+
+durch den entsprechenden Zusatz («zu ½», «zu ⅓» usw.) zum Namen jedes Miteigentümers und jeder Miteigentümerin angegeben.
+2 Die
+
+Kantone können vorsehen, dass Miteigentumsverhältnisse an gegenseitig
+überragenden Bauten oder an Bauwerken auf fremdem Boden (Art. 670 ZGB) als
+Dienstbarkeit eingetragen werden können.
+
+3 Bei Gesamteigentum wird zusätzlich zu den Angaben nach Artikel 90 Absatz 1
+
+Buchstabe c das Rechtsverhältnis angegeben, das die Gemeinschaft oder Gesellschaft begründet.
+33
+
+211.432.1
+Art. 97
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+Stockwerkeigentum
+
+1 Stockwerkeigentum wird auf dem Hauptbuchblatt des Stammgrundstücks in der
+
+Abteilung «Eigentum» eingetragen.
+2 Der Eintrag umfasst:
+
+a.
+
+die Nummer des Blatts jeder Stockwerkeinheit;
+
+b.
+
+den Anteil (Wertquote) jeder Stockwerkeinheit, ausgedrückt in Bruchteilen
+mit einem gemeinsamen Nenner;
+
+c.
+
+die Bezeichnung des Eigentumsverhältnisses als Stockwerkeigentum mit der
+Abkürzung «StWE»;
+
+d.
+
+das Datum der Eintragung in das Tagebuch;
+
+e.
+
+die Angabe des Begründungsakts;
+
+f.
+
+den Hinweis auf die Belege.
+
+3. Abschnitt: Dienstbarkeiten und Grundlasten
+Art. 98
+
+Dienstbarkeiten
+
+1 Eine Dienstbarkeit wird in die Abteilung «Dienstbarkeiten» des Hauptbuchblatts
+
+des belasteten Grundstücks eingetragen. Eine Grunddienstbarkeit wird zudem auf
+dem Hauptbuchblatt des berechtigten Grundstücks in dieselbe Abteilung eingetragen.
+2 Der Eintrag auf dem Hauptbuchblatt enthält:
+
+34
+
+a.
+
+die Bezeichnung mit einer Ziffer oder einem Buchstaben;
+
+b.
+
+die Bezeichnung als Last oder als Recht;
+
+c.
+
+die Bezeichnung des Inhalts der Dienstbarkeit mit einem Stichwort;
+
+d.
+
+gegebenenfalls die folgenden Angaben:
+1. die Bezeichnung als gesetzliche Dienstbarkeit,
+2. die Angabe, dass es sich um ein selbstständiges und dauerndes Recht
+handelt,
+3. die Angabe einer nebensächlichen Leistungspflicht, deren Eintragung
+beantragt wurde;
+
+e.
+
+auf dem Hauptbuchblatt des belasteten Grundstücks die Bezeichnung des
+berechtigten Grundstücks oder der berechtigten Person;
+
+f.
+
+auf dem Hauptbuchblatt des berechtigten Grundstücks die Bezeichnung des
+belasteten Grundstücks; ist eine grosse Zahl von Grundstücken belastet, so
+kann beim Papiergrundbuch auf deren Bezeichnung verzichtet und auf den
+Beleg hingewiesen werden;
+
+g.
+
+das Datum der Eintragung in das Tagebuch;
+
+h.
+
+den Hinweis auf den Beleg.
+
+Grundbuchverordnung
+
+211.432.1
+
+3 Die Stichworte für die Dienstbarkeit und für die nebensächlichen Leistungspflich-
+
+ten werden vom Grundbuchamt festgelegt.
+Art. 99
+
+Dienstbarkeiten auf Kollektivblättern
+
+1 Steht das Grundstück, zu dessen Lasten oder zu dessen Gunsten eine Grunddienst-
+
+barkeit eingetragen werden soll, auf einem Kollektivblatt, so werden bei der Eintragung auf diesem Blatt stets die Bezeichnungen des belasteten und des berechtigten
+Grundstücks angegeben.
+2 Sind das belastete und das berechtigte Grundstück auf einem Kollektivblatt verei-
+
+nigt, so bedarf es nur einer Eintragung, unter Angabe der Bezeichnungen des
+belasteten und des berechtigten Grundstücks.
+Art. 100
+
+Grundlasten
+
+1 Eine
+
+Grundlast wird in die Abteilung «Grundlasten» des Hauptbuchblatts des
+belasteten Grundstücks eingetragen. Eine Grundlast, die dem jeweiligen Eigentümer
+eines Grundstücks zusteht, wird zudem auf dem Hauptbuchblatt des berechtigten
+Grundstücks in dieselbe Abteilung eingetragen.
+
+2 Der Eintrag auf dem Hauptbuchblatt enthält:
+
+a.
+
+die Bezeichnung mit einer Ziffer oder einem Buchstaben;
+
+b.
+
+die Bezeichnung als Last oder als Recht;
+
+c.
+
+die Bezeichnung mit einem Stichwort;
+
+d.
+
+auf dem Hauptbuchblatt des belasteten Grundstücks die Bezeichnung des
+berechtigten Grundstücks oder der berechtigten Person;
+
+e.
+
+auf dem Hauptbuchblatt des berechtigten Grundstücks die Bezeichnung des
+belasteten Grundstücks; ist eine grosse Zahl von Grundstücken belastet, so
+kann beim Papiergrundbuch auf deren Bezeichnung verzichtet und auf den
+Beleg hingewiesen werden;
+
+f.
+
+das Datum der Eintragung in das Tagebuch;
+
+g.
+
+den Hinweis auf den Beleg;
+
+h.
+
+den Gesamtwert nach Artikel 783 Absatz 2 ZGB.
+
+3 Das Stichwort für die Grundlast wird vom Grundbuchamt festgelegt.
+4 Ist die Grundlast mit einer unablösbaren Grunddienstbarkeit verbunden, so wird
+
+auf Antrag in der Abteilung «Grundlasten» als Bemerkung auf die Dienstbarkeit
+hingewiesen.
+
+35
+
+211.432.1
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+4. Abschnitt: Pfandrechte
+Art. 101
+
+Inhalt des Eintrags
+
+1 Die Grundpfandrechte werden in die Abteilung «Grundpfandrechte» des Haupt-
+
+buchblatts eingetragen.
+2 Der Eintrag enthält:
+
+a.
+
+die Bezeichnung mit einer Ziffer oder einem Buchstaben;
+
+b.
+
+die Art des Grundpfandrechts;
+
+c.
+
+im Fall eines Schuldbriefs: die Bezeichnung als Register-Schuldbrief oder
+als Papier-Schuldbrief;
+
+d.
+
+zur Bezeichnung des Gläubigers oder der Gläubigerin die Angaben nach
+Artikel 90 Absatz 1 oder die Bezeichnung «Inhaber»;
+
+e.
+
+die Pfandsumme und gegebenenfalls den höchsten Zinsfuss, für den das
+Pfandrecht nach Artikel 818 Absatz 2 ZGB Sicherheit bietet;
+
+f.
+
+für rechtsgeschäftliche Pfandrechte: die Pfandstelle;
+
+g.
+
+das Datum der Eintragung in das Tagebuch;
+
+h.
+
+den Hinweis auf den Beleg.
+
+3 Im Eintrag kann auf eine Vormerkung zum Nachrückungsrecht verwiesen werden.
+
+Art. 102
+
+Bemerkungen zu den Grundpfandeinträgen im Papiergrundbuch
+
+1 Im Papiergrundbuch werden die Bemerkungen zum Eintrag eines Grundpfand-
+
+rechts unter dessen Ziffer oder Buchstaben angebracht und so weit wie möglich
+zusammengestellt.
+2 Am Ende jedes Eintrags wird eine Zeile für Verweise auf Bemerkungen zum
+Grundpfandrecht leer gelassen.
+3 Bei dem Eintrag, auf den sich die Bemerkung bezieht, wird auf diese verwiesen.
+
+Art. 103
+
+Eintragungen ohne Grundbuchwirkung
+
+1 Auf Antrag der berechtigten Person können ohne Grundbuchwirkungen auf dem
+
+Hauptbuchblatt in der Abteilung «Grundpfandrechte» folgende Rechtsübergänge
+und Rechte in Bezug auf einen Papierschuldbrief oder eine Grundpfandverschreibung eingetragen werden:
+a.
+
+der Übergang des Gläubigerrechts;
+
+b.
+
+das Fahrnis- oder Faustpfandrecht;
+
+c.
+
+die Nutzniessung.
+
+2 Die Rechtsstellung ist gegenüber dem Grundbuchamt glaubhaft zu machen.
+
+36
+
+Grundbuchverordnung
+
+211.432.1
+
+3 Das Grundbuchamt richtet alle Anzeigen an die berechtigte Person, soweit diese
+nicht eine bevollmächtigte Person nach Artikel 105 Absatz 1 Buchstabe a bestellt
+hat.
+4 In einem Auszug wird darauf hingewiesen, dass die Bezeichnung der eingetra-
+
+genen berechtigten Person keine Grundbuchwirkungen entfaltet.
+Art. 104
+
+Register-Schuldbrief: Gläubiger oder Gläubigerin, Nutzniessung
+und Pfändung
+
+1 Ein neuer Gläubiger oder eine neue Gläubigerin des Register-Schuldbriefs wird auf
+Anmeldung des bisherigen Gläubigers oder der bisherigen Gläubigerin in das
+Hauptbuch eingetragen.
+2 Wer sich nicht durch den Eintrag im Hauptbuch als Gläubiger oder Gläubigerin
+
+ausweisen kann, muss durch einen Erwerbstitel nachweisen, dass die Gläubigerstellung schon vor der Eintragung in das Grundbuch erworben wurde.
+3 Der Fahrnispfandgläubiger oder die Fahrnispfandgläubigerin des Register-Schuld-
+
+briefs wird auf Anmeldung des Gläubigers oder der Gläubigerin, der oder die im
+Hauptbuch eingetragen ist, in das Hauptbuch eingetragen. Er oder sie wird in der
+Abteilung «Grundpfandrechte» mit der Bezeichnung als Fahrnispfandgläubiger oder
+-gläubigerin des Schuldbriefs eingetragen.
+4 Eine Nutzniessung an einem Register-Schuldbrief wird in der Abteilung «Grund-
+
+pfandrechte» eingetragen.
+5 Die Pfändung des Register-Schuldbriefs und weitere zwangsvollstreckungsrecht-
+
+liche Verfügungsbeschränkungen werden als Bemerkungen zum Pfandrecht eingetragen.
+Art. 105
+
+Vertretungsberechtigte Person bei Schuldbrief
+und Anleihensobligationen
+
+1 In der Abteilung «Grundpfandrechte» wird unter den Bemerkungen eingetragen:
+
+a.
+
+die Bezeichnung der bevollmächtigten Person bei einem Schuldbrief
+(Art. 850 ZGB): auf Verlangen des Vollmachtgebers oder der Vollmachtgeberin;
+
+b.
+
+die Bezeichnung der vertretungsberechtigten Person bei Anleihensobligationen (Art. 875 Ziff. 1 ZGB).
+
+2 Zur
+
+nachträglichen Angabe einer vertretungsberechtigten Person oder zur
+Löschung der Bemerkung bedarf es der Zustimmung aller Beteiligten oder einer
+Verfügung des Gerichts.
+Art. 106
+
+Nebenvereinbarungen, Abzahlungen
+
+1 Haben
+
+die Parteien schuldrechtliche Nebenvereinbarungen über Verzinsung,
+Abzahlung und von den gesetzlichen Bestimmungen (Art. 846 Abs. 2 ZGB) abweichende Kündigungsbestimmungen oder andere die Forderung betreffende Neben-
+
+37
+
+211.432.1
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+bestimmungen getroffen oder werden solche geändert, so kann unter den Bemerkungen zu den Pfandrechten darauf verwiesen werden.
+2 Auf Verlangen des Schuldners oder der Schuldnerin und mit Zustimmung des
+
+Pfandgläubigers oder der Pfandgläubigerin werden Abzahlungen ohne Reduktion
+der Schuld- und Pfandsumme (Art. 852 ZGB) unter den Bemerkungen eingetragen.
+Art. 107
+
+Umwandlung eines Schuldbriefs
+
+1 Ein Schuldbrief wird umgewandelt, indem auf dem Hauptbuchblatt die folgenden
+
+Angaben geändert werden:
+a.
+
+Bezeichnung der neuen Pfandrechtsart;
+
+b.
+
+bei der Umwandlung eines Papier-Schuldbriefs in einen Register-Schuldbrief: Bezeichnung des Gläubigers oder der Gläubigerin;
+
+c.
+
+bei der Umwandlung eines Register-Schuldbriefs in einen Papier-Schuldbrief: Bezeichnung des Gläubigers oder der Gläubigerin oder Bezeichnung
+«Inhaber»;
+
+d.
+
+bei der Umwandlung eines Inhaberschuldbriefs in einen Namenschuldbrief
+und umgekehrt: Bezeichnung des Gläubigers oder der Gläubigerin oder Bezeichnung «Inhaber»; auf dem Pfandtitel wird ein entsprechender Vermerk
+angebracht.
+
+2 Absatz 1 gilt sinngemäss auch für die Umwandlung einer Grundpfandverschrei-
+
+bung in einen Schuldbrief und umgekehrt.
+Art. 108
+
+Vereinfachte Umwandlung eines Papier-Schuldbriefs
+
+1 Die vereinfachte Umwandlung eines Papier-Schuldbriefs in einen Register-Schuld-
+
+brief (Art. 33b SchlT ZGB) erfolgt durch die Änderung des Pfandrechtseintrags auf
+dem Hauptbuchblatt mit folgenden Angaben:
+a.
+
+Bezeichnung als Register-Schuldbrief;
+
+b.
+
+Bezeichnung des Gläubigers oder der Gläubigerin.
+
+2 Das Grundbuchamt nimmt die Umwandlung erst vor, wenn ihm der Pfandtitel zur
+
+Entkräftung oder eine Kraftloserklärung des Gerichts eingereicht wird.
+3 In einer Bemerkung wird das Datum der Umwandlung angegeben und auf die
+
+Anmeldungsbelege hingewiesen.
+Art. 109
+
+Grundpfandrechte auf Kollektivblättern
+
+1 Grundpfandrechte
+
+werden nur auf einem Kollektivblatt eingetragen, wenn alle
+darauf enthaltenen Grundstücke verpfändet werden sollen.
+
+2 Wird
+
+ein Grundpfandrecht nur für einzelne auf dem Kollektivblatt enthaltene
+Grundstücke zur Eintragung angemeldet, so überträgt das Grundbuchamt von Amtes
+wegen diese Grundstücke oder die anderen Grundstücke des Blatts auf ein neues
+Hauptbuchblatt.
+
+38
+
+Grundbuchverordnung
+
+Art. 110
+
+211.432.1
+
+Gesamtpfandrechte
+
+1 Soll auf mehrere, nicht in einem Kollektivblatt vereinigte Grundstücke desselben
+
+Grundbuchkreises für eine Forderung ein Grundpfandrecht (Gesamtpfandrecht)
+errichtet werden (Art. 798 Abs. 1 ZGB), so werden bei dessen Eintragung auf den
+einzelnen Hauptbuchblättern jeweils als Pfandsumme der ganze Betrag der Forderung und in den Bemerkungen der Hinweis auf die mitverpfändeten Grundstücke
+aufgenommen (z.B. «zu A: Nummer … mitverpfändet»).
+2 Soll das Gesamtpfandrecht für eine Forderung auf mehreren, in verschiedenen
+
+Grundbuchkreisen gelegenen Grundstücken errichtet werden, so sind die Anmeldung und die Eintragung zuerst im Grundbuchkreis, in dem die grössere Fläche der
+zu verpfändenden Grundstücke liegt, für die in diesem Kreis gelegenen Grundstücke
+vorzunehmen.
+3 Gestützt
+
+auf die Bestätigung über die Eintragung in diesem Kreis meldet der
+Eigentümer, die Eigentümerin, der Erwerber oder die Erwerberin in den übrigen
+Grundbuchkreisen die Eintragung des Grundpfandrechts an. Jedes Grundbuchamt
+vermerkt bei der Eintragung die Nummern aller mitverpfändeten Grundstücke des
+eigenen und der anderen Kreise und teilt den Grundbuchämtern der anderen Kreise
+zum selben Zweck alle Verpfändungen unter Angabe der Nummern mit.
+
+4 Für den Fall, dass die zu verpfändenden Grundstücke nur in einem Kanton liegen,
+
+können die Kantone das Grundbuchamt, bei dem die erste Anmeldung nach
+Absatz 2 erfolgt, verpflichten, von Amtes wegen die Eintragung der Grundpfandrechte in den übrigen Grundbuchkreisen zu veranlassen.
+Art. 111
+
+Gesamtpfandrechte auf Grundstücken verschiedener Eigentümer
+und Eigentümerinnen
+
+Gehören in den Fällen nach Artikel 110 Absatz 1 oder 2 mehrere Grundstücke
+innerhalb eines Grundbuchkreises verschiedenen Eigentümern oder Eigentümerinnen, so muss die Anmeldung für alle Grundstücke gleichzeitig eingereicht werden.
+Art. 112
+
+Gesamtpfandrechte bei nachträglicher Belastung
+weiterer Grundstücke
+
+Artikel 110 gilt sinngemäss, wenn nachträglich noch andere Grundstücke nach
+Artikel 798 Absatz 1 ZGB mit dem an einem Grundstück bestehenden Grundpfandrecht belastet werden sollen.
+Art. 113
+
+Eintragung von Teilpfandrechten
+
+1 Werden
+
+mehrere auf verschiedenen Hauptbuchblättern aufgenommene Grundstücke für dieselbe Forderung verpfändet, ohne dass ein Gesamtpfandrecht errichtet
+werden soll, so wird jedes Grundstück mit dem von den Parteien bei der Anmeldung
+angegebenen Teilbetrag belastet (Art. 798 Abs. 2 ZGB).
+
+2 Haben die Parteien über die Verteilung nichts bestimmt, so kann das Grundbuch-
+
+amt entweder die Anmeldung abweisen oder in den Fällen, in denen für die
+Grundstücke ein Schatzungswert im Grundbuch angegeben ist, die Verteilung unter
+39
+
+211.432.1
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+Mitteilung an die Parteien nach dem Schatzungswert vornehmen und die entsprechenden Belastungen in das Grundbuch eintragen.
+3 Die Teilbeträge werden auf den nächsten ganzen Franken aufgerundet.
+
+Art. 114
+
+Gesetzlicher Übergang der Gläubigerrechte einer Teilforderung
+
+1 Gehen die Gläubigerrechte für eine Teilforderung von Gesetzes wegen auf einen
+
+neuen Gläubiger oder eine neue Gläubigerin über (Art. 110 OR31), so wird auf
+Antrag der beteiligten Gläubiger und Gläubigerinnen unter entsprechender Reduktion des bisherigen Pfandrechts ein Teilpfandrecht in diesem Betrag und an derselben Pfandstelle eingetragen.
+2 Geht das Teilpfandrecht dem bisherigen Pfandrecht im Rang nach, so wird die
+
+Pfandstelle geteilt.
+Art. 115
+
+Verteilung der Pfandbelastung bei Veräusserung eines von
+mehreren insgesamt verpfändeten Grundstücken
+
+1 Wird eines von mehreren insgesamt verpfändeten Grundstücken veräussert und
+
+verpflichtet sich der Erwerber oder die Erwerberin nicht solidarisch für die Schuld,
+für die das Grundstück haftet, so gilt Artikel 113. Das Grundbuchamt nimmt jedoch
+die Verteilung der Belastung nach Artikel 113 Absatz 2 in allen Fällen vor, in denen
+die Parteien keine Teilbeträge angegeben haben.
+2 Das Grundbuchamt informiert die Beteiligten unverzüglich über die Verteilung.
+
+Art. 116
+
+Grundpfandrechte und Grundlasten auf Miteigentumsanteilen
+
+Werden Grundpfandrechte oder Grundlasten auf den Hauptbuchblättern von Miteigentumsanteilen oder Stockwerkeinheiten eingetragen, so wird von Amtes wegen
+durch eine Anmerkung auf dem Blatt des Stammgrundstücks darauf hingewiesen.
+Art. 117
+
+Vorbehaltener Vorgang und leere Pfandstelle
+
+Für die Eintragung des vorbehaltenen Vorgangs (Art. 813 Abs. 2 ZGB) und der
+leeren Pfandstelle (Art. 815 ZGB) gilt Artikel 101. Statt der Bezeichnung des Gläubigers oder der Gläubigerin wird jedoch «vorbehaltener Vorgang» oder «leere
+Pfandstelle» eingetragen; unter «Grundpfandart» wird nichts eingetragen.
+Art. 118
+
+Gesetzliche Grundpfandrechte
+
+1 Die gesetzlichen Grundpfandrechte werden in der Abteilung «Grundpfandrechte»
+
+eingetragen.
+2 Der Eintrag enthält:
+
+a.
+
+31
+
+40
+
+die Angaben nach Artikel 101 Absatz 2 Buchstaben a, d, e, g und h;
+
+SR 220
+
+Grundbuchverordnung
+
+211.432.1
+
+b.
+
+einen Hinweis auf die Art der gesicherten Forderung, beispielsweise Bauhandwerkerforderung, Baurechtszins, Heimfallentschädigung, Grundsteuerforderung, Strassenbeiträge;
+
+c.
+
+unter den Bemerkungen gegebenenfalls einen Hinweis auf ein vom Eintragungsdatum abweichendes Rangverhältnis zu den übrigen Pfandrechten.
+
+3 Die Kantone können für gesetzliche Pfandrechte die gleiche Darstellung wie für
+
+vertragliche Pfandrechte vorsehen.
+4 Das Grundbuchamt teilt die Eintragung eines gesetzlichen Pfandrechts mit Rang-
+
+vorgang unverzüglich allen Personen mit, die aus einem auf demselben Hauptbuchblatt eingetragenen beschränkten dinglichen Recht berechtigt sind.
+Art. 119
+
+Grundpfandrechte für Bodenverbesserungen
+
+1 Die
+
+Grundpfandrechte für Bodenverbesserungen (Art. 820 ZGB) werden nach
+Artikel 101 eingetragen; statt der Pfandstelle wird jedoch die Abkürzung «B–V»
+eingetragen.
+
+2 Wird das Pfandrecht für eine Bodenverbesserung eingetragen, die ohne staatliche
+
+Subvention durchgeführt wird, so wird ausserdem die Bemerkung «Tilgung durch
+Annuitäten von … %» beigefügt.
+Art. 120
+
+Bauhandwerkerpfandrechte und gesetzliche Pfandrechte
+bei Baurecht
+
+Der Eintrag der folgenden Pfandrechte enthält zusätzlich zu den Angaben nach
+Artikel 101:
+a.
+
+beim Bauhandwerkerpfandrecht (Art. 837 Abs. 1 Ziff. 3 ZGB): die Bemerkung «Baupfandrecht»;
+
+b.
+
+beim gesetzlichen Pfandrecht für den Baurechtszins (Art. 779i und 779k
+ZGB): die Bemerkung «Baurechtszins»;
+
+c.
+
+beim gesetzlichen Pfandrecht für die Heimfallsentschädigung (Art. 779d
+Abs. 2 und 3 ZGB):
+1. die Bemerkung «Heimfallsentschädigung»,
+2. statt der Pfandstelle die Abkürzung «HfE» und die Bemerkung, dass
+das Pfandrecht den Rang des gelöschten Baurechts hat.
+
+Art. 121
+
+Anleihensobligationen
+
+Werden Anleihensobligationen durch Errichtung einer Grundpfandverschreibung
+oder eines Schuldbriefs sichergestellt (Art. 875 Ziff. 1 ZGB), so enthält der Eintrag
+in der Abteilung «Grundpfandrechte» die Angaben nach Artikel 101; eingetragen
+werden jedoch:
+a.
+
+als Gläubiger oder Gläubigerinnen «die aus den Anleihensobligationen
+Berechtigten»;
+
+41
+
+211.432.1
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+b.
+
+der Betrag, die Anzahl und die Art der Obligationen (Namen- oder Inhaberobligationen);
+
+c.
+
+die Bezeichnung der vertretungsberechtigten Person unter den Bemerkungen.
+
+Art. 122
+
+Rangänderungen
+
+1 Rangänderungen von Grundpfandrechten gegenüber Dienstbarkeiten, Grundlasten
+
+oder Vormerkungen sowie Rangänderungen innerhalb der Dienstbarkeiten, Grundlasten und Vormerkungen bedürfen einer schriftlichen Zustimmung der dadurch
+benachteiligten Personen.
+2 Sie werden im Hauptbuch als Bemerkung in die entsprechende Abteilung eingetra-
+
+gen.
+
+5. Abschnitt: Vormerkungen, Anmerkungen und Bemerkungen
+Art. 123
+
+Vormerkungen
+
+1 Für die Vormerkungen gelten die Bestimmungen über die Eintragung der ding-
+
+lichen Rechte.
+2 Die Vormerkung enthält überdies:
+
+a.
+
+den wesentlichen Inhalt des vorgemerkten Rechts;
+
+b.
+
+die Bezeichnung der berechtigten Person oder des berechtigten Grundstücks;
+
+c.
+
+das Datum der Eintragung in das Tagebuch;
+
+d.
+
+den Hinweis auf den Beleg.
+
+3 Sie enthält einen Hinweis auf das Recht, auf das sie sich bezieht:
+
+a.
+
+bei Dienstbarkeiten mit Beteiligung an einer gemeinschaftlichen Vorrichtung (Art. 740a Abs. 2 ZGB);
+
+b.
+
+beim Baurecht (Art. 779a Abs. 2 ZGB);
+
+c.
+
+beim Nachrückungsrecht (Art. 814 Abs. 3 ZGB).
+
+4 Bezieht
+
+sich die Vormerkung auf eine als Grundstück aufgenommene Dienstbarkeit, so wird die Vormerkung auch auf dem Hauptbuchblatt dieses Rechts eingetragen.
+
+5 Soll ein persönliches Recht vorgemerkt werden (Art. 959 ZGB), das dem jeweili-
+
+gen Eigentümer oder der jeweiligen Eigentümerin eines Grundstücks zusteht, so
+wird die Vormerkung auch in die gleichnamige Abteilung des Hauptbuchblatts des
+berechtigten Grundstücks eingetragen.
+
+42
+
+Grundbuchverordnung
+
+Art. 124
+
+211.432.1
+
+Vormerkung vorläufiger Eintragungen
+
+1 Für die Vormerkung vorläufiger Eintragungen bedarf es der schriftlichen Einwilli-
+
+gung des Eigentümers oder der Eigentümerin und der übrigen Beteiligten oder einer
+Anordnung des Gerichts.
+2 Vorläufige Eintragungen werden als solche bezeichnet und enthalten:
+
+a.
+
+Stichworte zum wesentlichen Inhalt des Rechts;
+
+b.
+
+die Bezeichnung der berechtigten Person;
+
+c.
+
+das Datum der Anmeldung;
+
+d.
+
+den Hinweis auf den Beleg.
+
+Art. 125
+
+Anmerkungen
+
+1 Anmerkungen werden auf dem Hauptbuchblatt mit einem Stichwort, dem Datum
+
+und dem Hinweis auf den Beleg eingetragen.
+2 Bezieht sich die Anmerkung auf ein beschränktes dingliches Recht, so wird beim
+
+Eintrag dieses Rechts auf die Anmerkung hingewiesen.
+Art. 126
+
+Anmerkung von Projektmutationen mit aufgeschobener Vermarkung
+
+1 Erfolgt die Teilung eines Grundstücks durch eine Projektmutation mit aufgescho-
+
+bener Vermarkung, so ist dies in den Anmeldungsbelegen festzuhalten.
+2 Das Grundbuchamt trägt auf den Hauptbuchblättern der betroffenen Grundstücke
+
+eine Anmerkung «Projektmutation» ein.
+3 Nach der Vermarkung teilt die zuständige Ingenieur-Geometerin oder der zustän-
+
+dige Ingenieur-Geometer dem Grundbuchamt mit:
+a.
+
+dass die Anmerkung gelöscht werden kann; oder:
+
+b.
+
+dass eine Korrekturmutation erfolgen wird und die Anmerkung erst nach
+deren Vollzug zu löschen ist.
+
+Art. 127
+
+Anmerkung eines gesetzlichen Wegrechts
+
+Die Anmerkung eines gesetzlichen Wegrechts von bleibendem Bestand (Art. 696
+ZGB) wird ohne besonderen Ausweis mit einem Stichwort nach kantonalem Recht
+auf dem Hauptbuchblatt des belasteten Grundstücks eingetragen.
+Art. 128
+
+Anmerkung eines Trustverhältnisses
+
+Die Anmerkung eines Trustverhältnisses enthält den Hinweis, dass das Grundstück
+zu einem Trust gehört, und die Kurzbezeichnung des Trusts.
+Art. 129
+
+Öffentlich-rechtliche Eigentumsbeschränkungen
+
+1 Die
+
+von einem Träger einer öffentlichen Aufgabe gestützt auf die kantonale
+Gesetzgebung durch Verwaltungsverfügung oder durch einen verwaltungsrechtli43
+
+211.432.1
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+chen Vertrag für ein einzelnes Grundstück angeordnete öffentlich-rechtliche Eigentumsbeschränkung mit länger dauernder Wirkung wird im Grundbuch angemerkt,
+wenn sie die folgenden Rechtsgebiete betrifft:
+a.
+
+Natur-, Heimat- und Umweltschutz, mit Ausnahme der Altlasten und der
+belasteten Standorte;
+
+b.
+
+Wasserrecht und Wasserbau;
+
+c.
+
+Strassenbau und Strassenpolizei;
+
+d.
+
+Förderung des Wohnungsbaus;
+
+e.
+
+Förderung der Land- und Forstwirtschaft;
+
+f.
+
+amtliche Vermessung;
+
+g.
+
+Baugesetzgebung;
+
+h.
+
+Enteignungsrecht.
+
+2 Bei
+
+öffentlich-rechtlichen Eigentumsbeschränkungen, die im Grundbuch angemerkt werden sollen und gleichzeitig Gegenstand des Katasters der öffentlich-rechtlichen Eigentumsbeschränkungen sind, besteht die Anmerkung im Grundbuch in
+einem Hinweis auf den Kataster.
+
+3 Die Kantone können Anmerkungen aus weiteren Rechtsgebieten vorsehen.
+4 Die Kantone erstellen eine Liste der einzelnen Anmerkungstatbestände der kanto-
+
+nalen Gesetzgebung und stellen diese dem EGBA zu.
+Art. 130
+
+Bemerkungen
+
+1 Bemerkungen werden als Hinweise auf besondere rechtserhebliche Umstände zu
+
+den Einträgen in allen Abteilungen eingetragen, beispielsweise als Hinweis auf:
+a.
+
+Änderungen von Rangverhältnissen;
+
+b.
+
+mitverpfändete Grundstücke beim Gesamtpfand;
+
+c.
+
+Ernennung einer bevollmächtigten Person (Art. 105);
+
+d.
+
+Nebenvereinbarungen und Abzahlungen beim Schuldbrief;
+
+e.
+
+Verfügungsbeschränkungen beim Register-Schuldbrief.
+
+2 Bemerkungen aus der amtlichen Vermessung können auch in die Grundstücksbe-
+
+schreibung eingetragen werden.
+
+5. Kapitel: Änderung und Löschung
+Art. 131
+1 Die
+
+Voraussetzungen
+
+Bestimmungen über die Anmeldung zur Eintragung gelten auch für die
+Anmeldung zur Änderung oder Löschung eines Eintrags.
+
+44
+
+Grundbuchverordnung
+
+211.432.1
+
+2 Ausserdem bedarf es einer schriftlichen Ermächtigung der aus dem Eintrag be-
+
+rechtigten Personen, des Gerichts oder einer anderen zuständigen Behörde.
+3 Die
+
+besonderen Bestimmungen über die Voraussetzungen der Änderung oder
+Löschung ungerechtfertigter oder bedeutungslos gewordener Einträge (Art. 975–
+976b ZGB) bleiben vorbehalten.
+Art. 132
+
+Vorgehen
+
+1 Einträge werden gelöscht, indem die Daten des Hauptbuchs vom Bestand der
+
+rechtswirksamen in denjenigen der nicht mehr rechtswirksamen (historischen) Daten
+übergeführt werden.
+2 Einträge werden geändert, indem die neuen Daten in den Bestand der rechtswirk-
+
+samen Daten des Hauptbuchs aufgenommen und die geänderten Daten in den
+Bestand der nicht mehr rechtswirksamen (historischen) Daten übergeführt werden.
+3 Nicht mehr rechtswirksame (historische) Daten sind unter Angabe von Datum und
+
+Beleg der Löschung oder Änderung als solche zu kennzeichnen.
+Art. 133
+
+Löschungen und Änderungen im Papiergrundbuch
+
+1 Ein Eintrag im Papiergrundbuch wird gelöscht, indem er im Hauptbuch vollständig
+
+gestrichen und bei der betreffenden Stelle die Bemerkung «… gelöscht» eingetragen
+wird.
+2 Ein Eintrag im Papiergrundbuch wird geändert, indem im Hauptbuch der ganze
+
+Eintrag oder der zu ändernde Teil gestrichen und durch den neuen Wortlaut ersetzt
+wird.
+3 Datum und Beleg der Löschung oder Änderung werden angegeben.
+
+Art. 134
+
+Löschung von Grundpfandrechten
+
+1 Wird ein vorgehendes Grundpfandrecht getilgt, ohne dass an seiner Stelle sofort
+
+und für die ganze ursprüngliche Pfandsumme ein neues errichtet wird und ohne dass
+die nachgehenden Grundpfandgläubiger und -gläubigerinnen nachrücken, so wird
+zugleich mit der Löschung unter bisherigem Datum und mit bisheriger Pfandstelle
+eine leere Pfandstelle (Art. 117) eingetragen.
+2 Papier-Schuldbrief und Gült dürfen im Hauptbuch nicht gelöscht werden, bevor
+
+der Pfandtitel entkräftet oder durch das Gericht für kraftlos erklärt worden ist.
+Art. 135
+
+Änderung von Pfandrechtseinträgen
+
+1 Bei
+
+Papier-Schuldbriefen und Gülten werden Angaben, die zum notwendigen
+Inhalt des Pfandtitels gehören, im Hauptbuch nur geändert, wenn die Änderung
+gleichzeitig auch im Pfandtitel vorgenommen wird.
+
+2 Ist der Pfandtitel abhanden gekommen, so wird eine Änderung nur vorgenommen,
+
+wenn der Titel vom Gericht kraftlos erklärt und an seiner Stelle ein Ersatztitel (Duplikat) ausgestellt worden ist.
+45
+
+211.432.1
+Art. 136
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+Löschung einer Anmerkung auf Antrag
+
+1 Anmerkungen des Privatrechts werden auf Antrag aller Personen, deren Rechte
+
+vom angemerkten Rechtsverhältnis betroffen sind, oder auf Antrag des Gerichts oder
+einer anderen zuständigen Behörde gelöscht.
+2 Anmerkungen des öffentlichen Rechts werden auf Antrag oder mit Zustimmung
+
+der zuständigen Behörde gelöscht.
+Art. 137
+
+Löschung der Anmerkung eines Trustverhältnisses
+
+1 Die Löschung der Anmerkung eines Trustverhältnisses erfordert den Nachweis:
+
+a.
+
+der Zustimmung einer vom Begründer oder von der Begründerin zur
+Löschung ermächtigten Person;
+
+b.
+
+der Zustimmung der begünstigten Personen;
+
+c.
+
+der Zustimmung der ausländischen Aufsichtsbehörde über den Trust; oder
+
+d.
+
+einer Anordnung eines schweizerischen Gerichts.
+
+2 Das Grundbuchamt kann eine notarielle Feststellungsurkunde einer schweizeri-
+
+schen Urkundsperson verlangen, worin diese bestätigt, dass der Nachweis erbracht
+ist.
+Art. 138
+
+Löschung einer Anmerkung von Amtes wegen
+
+1 Das
+
+Grundbuchamt kann die nach Artikel 962 Absatz 2 ZGB vorgesehene
+Löschung von Amtes wegen anlässlich einer neuen Eintragung auf dem betreffenden
+Hauptbuchblatt oder anlässlich einer allgemeinen Überprüfung der Einträge vornehmen.
+
+2 Gelangt das Grundbuchamt auf Antrag einer berechtigten Person oder von Amtes
+
+wegen vorläufig zur Überzeugung, dass eine von Artikel 962 Absatz 2 ZGB erfasste
+Anmerkung des öffentlichen Rechts ihre rechtliche Bedeutung verloren hat, so
+fordert es die zuständige Behörde schriftlich auf, sich zur Löschung zu äussern.
+3 Ordnet die Behörde die Löschung an und ist ihr Entscheid vollstreckbar, so löscht
+
+das Grundbuchamt die Anmerkung und benachrichtigt die Betroffenen.
+4 Kommt die Behörde der Aufforderung auch nach einer Mahnung nicht nach, so
+
+nimmt das Grundbuchamt die Löschung vor, sofern sie ihm als gerechtfertigt
+erscheint. Es benachrichtigt die Betroffenen.
+5 Die zuständige Behörde kann die Wiedereintragung verlangen.
+
+Art. 139
+
+Löschung von Bemerkungen
+
+1 Bemerkungen werden von Amtes wegen gelöscht, wenn der entsprechende Eintrag
+
+gelöscht wird oder wenn sie infolge einer neuen Bemerkung hinfällig werden.
+2 Mit der Bemerkung wird zugleich der Hinweis darauf beim Eintrag gelöscht oder
+
+angepasst.
+
+46
+
+Grundbuchverordnung
+
+211.432.1
+
+6. Kapitel: Berichtigungen
+Art. 140
+
+Pflicht zur Berichtigung
+
+1 Berichtigungen sind Veränderungen von unrichtigen rechtswirksamen Daten.
+2 Das
+
+Grundbuchamt ist verpflichtet, festgestellte Fehler nach Möglichkeit zu
+berichtigen.
+Art. 141
+
+Berichtigung von blossen Schreibfehlern
+
+Schreibfehler, die den materiellen Inhalt eines Rechts oder die Identifikation einer
+Person nicht berühren, berichtigt das Grundbuchamt jederzeit von sich aus.
+Art. 142
+
+Berichtigung von sinnverändernden Fehlern
+
+1 Kann das Grundbuchamt fehlerhafte Einträge oder Löschungen nicht sofort von
+
+sich aus berichtigen, so kennzeichnet es sie mit einer Anmerkung. Es löscht diese
+nach der Berichtigung von Amtes wegen.
+2 Es ersucht die betroffenen Personen um Zustimmung zur Berichtigung.
+3 Verweigert eine betroffene Person die Zustimmung, so ersucht das Grundbuchamt
+
+das zuständige Gericht um Anordnung der Berichtigung.
+4 Es weist im berichtigten Eintrag auf den Eintrag im Tagebuch hin.
+
+Art. 143
+
+Berichtigungen im Papiergrundbuch
+
+1 Im Papiergrundbuch können alle Berichtigungen vorgenommen werden, solange
+
+keine Beteiligten oder Dritte vom unrichtigen Eintrag oder der unrichtigen Löschung
+Kenntnis erhalten haben.
+2 Die Berichtigung durch Rasuren, Korrekturen, Randbemerkungen oder Einschie-
+
+bungen irgendwelcher Art ist untersagt.
+3 Im Übrigen sind die Artikel 141 und 142 anwendbar.
+
+4. Titel: Ausstellung, Änderung und Entkräftung von Pfandtiteln
+1. Kapitel: Ausstellung des Pfandtitels
+Art. 144
+
+Inhalt des Pfandtitels
+
+1 Soll ein Papier-Schuldbrief errichtet werden, so stellt das Grundbuchamt sofort
+
+nach der Eintragung des Pfandrechts in das Hauptbuch den Pfandtitel aus.
+2 Der Pfandtitel wird nach dem Muster des EGBA erstellt. Darin werden mindestens
+
+aufgeführt:
+
+47
+
+211.432.1
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+a.
+
+die Bezeichnung als Schuldbrief und die Bezeichnung des Gläubigers oder
+der Gläubigerin, oder die Angabe, dass der Titel auf den Inhaber oder die
+Inhaberin lautet;
+
+b.
+
+das Datum der Eintragung des Pfandrechts und die Angabe des Belegs;
+
+c.
+
+die Pfandtitelnummer;
+
+d.
+
+die Pfandsumme, die Zins-, Kündigungs- und Abzahlungsbestimmungen sowie gegebenenfalls der höchste Zinsfuss, für den das Pfandrecht Sicherheit
+bietet (Art. 818 Abs. 2 ZGB), und die Bemerkungen über Änderungen im
+Rechtsverhältnis (Art. 852 ZGB);
+
+e.
+
+die Bezeichnung des Grundstücks, das als Pfand eingesetzt ist, mit der Identifikation (Art. 18 und 94 Abs. 1 Bst. e) und, wenn der Titel nicht mit einem
+Auszug aus dem Hauptbuch verbunden ist, mit der Rechtsnatur des Grundstücks (Art. 655 ZGB);
+
+f.
+
+sofern das Grundstück in einer Grundbucheinrichtung nach kantonalem
+Recht aufgenommen ist: ein entsprechender Hinweis;
+
+g.
+
+die Pfandstelle;
+
+h.
+
+die bereits auf dem Grundstück ruhenden Rechte und die vorgehenden und
+gleichrangigen Lasten (Dienstbarkeiten, Grundlasten, Pfandrechte, einschliesslich der leeren Pfandstellen und der vorbehaltenen Vorgänge, Vormerkungen);
+
+i.
+
+bei Belastung von Miteigentum und Stockwerkeigentum: die vorgehende
+Pfandbelastung der ganzen Sache;
+
+j.
+
+gegebenenfalls der Name der bevollmächtigten Person nach Artikel 850
+ZGB oder der vertretungsberechtigten Person für die Gläubiger und Gläubigerinnen nach Artikel 875 Ziffer 1 ZGB;
+
+k.
+
+die Unterschrift der Person, die den Titel ausstellt.
+
+3 Wird
+
+ein Gesamtpfandrecht errichtet, so wird dieses im Pfandtitel als solches
+bezeichnet. Zudem werden für alle als Pfand eingesetzten Grundstücke die Angaben
+nach Absatz 2 Buchstaben e–i aufgeführt.
+
+4 Anstelle der Angaben nach Absatz 2 Buchstaben h und i kann im Titel ein Auszug
+
+aus dem Hauptbuch wiedergegeben werden. Der Titel kann auch Hinweise auf ein
+Drittpfandverhältnis sowie auf die Übertragung, Aufbewahrung oder Kraftloserklärung des Titels und Ähnliches enthalten.
+5 Umfasst
+
+der Titel einschliesslich eines Auszugs aus dem Hauptbuch mehrere
+Seiten und bilden diese keine körperliche Einheit, so wird auf jeder beschrifteten
+Seite die Titelnummer angegeben; die Seiten werden durch gegenseitige Hinweise
+auf die Seitenzahl miteinander verbunden.
+
+6 Ist die Darstellung der Angaben nach Absatz 2 Buchstaben h und i oder eines
+
+Auszugs nach Absatz 4 zu aufwendig oder würde der Titel dadurch unübersichtlich
+oder zu umfangreich, so können die Angaben auf diejenigen über die vorgehenden
+und gleichrangigen Pfandrechte (einschliesslich der leeren Pfandstellen und vorbehaltenen Vorgänge), Grundlasten, selbstständigen und dauernden Rechte, Nutznies48
+
+Grundbuchverordnung
+
+211.432.1
+
+sungen und Wohnrechte beschränkt werden. In diesem Fall wird im Titel darauf
+hingewiesen, dass andere vorgehende Belastungen aus dem Hauptbuch ersichtlich
+sind.
+7 Wird
+
+ein neuer Pfandtitel für einen kraftlos erklärten oder entkräfteten Titel
+(Art. 152) ausgestellt, so enthält er die Angabe, dass er an dessen Stelle tritt.
+Art. 145
+
+Ausstellung der Titel bei Gesamtpfandrechten und Teilpfandrechten
+
+1 Sollen für einen Schuldbriefbetrag mehrere Grundstücke verpfändet werden, so
+
+wird nur ein Pfandtitel ausgestellt, sofern:
+a.
+
+die zu verpfändenden Grundstücke auf einem Kollektivblatt vereinigt sind;
+oder
+
+b.
+
+es sich um ein Gesamtpfandrecht (Art. 110) handelt.
+
+2 In den andern Fällen (Art. 113) kann:
+
+a.
+
+für jeden Teilbetrag, mit dem ein Grundstück belastet wird, ein besonderer
+Titel ausgestellt werden; oder
+
+b.
+
+für die verschiedenen Grundstücke, unter Angabe des auf jedem lastenden
+Teilbetrags, ein einziger Pfandtitel ausgestellt werden, sofern der Titel übersichtlich bleibt.
+
+Art. 146
+
+Ausstellung eines Titels bei Pfandvermehrung
+
+Sollen nach Errichtung eines Schuldbriefs weitere Grundstücke desselben Grundbuchkreises damit belastet werden, so gilt für die Ausstellung des Pfandtitels Artikel 145.
+Art. 147
+
+Ausstellung der Pfandtitel bei Grundstücken
+in mehreren Grundbuchkreisen
+
+1 Wird ein Schuldbrief auf mehrere, in verschiedenen Grundbuchkreisen gelegene
+
+Grundstücke als Gesamtpfand errichtet, so werden alle belasteten Grundstücke in
+den Pfandtitel aufgenommen.
+2 Der Pfandtitel wird von der zuständigen Person (Art. 144 Abs. 2 Bst. k) jedes
+
+betroffenen Kreises unterschrieben.
+3 Die Kantone können für mehrere im selben Kanton gelegene Grundstücke eine
+
+abweichende Regelung vorsehen.
+Art. 148
+
+Aushändigung der Pfandtitel
+
+1 Der Pfandtitel wird dem Gläubiger, der Gläubigerin oder einer vertretungsberech-
+
+tigten Person nur ausgehändigt, wenn der Schuldner oder die Schuldnerin sowie der
+Eigentümer oder die Eigentümerin des belasteten Grundstücks schriftlich ihre
+Zustimmung erklärt haben (Art. 861 Abs. 3 ZGB).
+2 Diese Einwilligung kann in die Anmeldung zur Eintragung des Pfandrechts in das
+
+Grundbuch aufgenommen werden.
+49
+
+211.432.1
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+Art. 149
+
+Auszüge für Grundpfandverschreibungen und Register-Schuldbriefe
+
+Wird über eine Grundpfandverschreibung oder einen Register-Schuldbrief ein
+Auszug aus dem Grundbuch erstellt (Art. 825 Abs. 2 ZGB), so gelten die Bestimmungen über den Inhalt des Pfandtitels (Art. 144) sinngemäss.
+
+2. Kapitel: Änderung und Entkräftung des Pfandtitels
+Art. 150
+
+Änderung des Pfandtitels
+
+Änderungen nach den Artikeln 105 und 106 werden gleichzeitig im Pfandtitel nachgetragen und durch Unterschrift der zuständigen Person (Art. 144 Abs. 2 Bst. k)
+bestätigt.
+Art. 151
+
+Änderung des Pfandtitels von Amtes wegen
+
+In den Pfandtiteln werden von Amtes wegen alle Änderungen nachgetragen, die sich
+aus den Eintragungen und Löschungen in den anderen Abteilungen des Hauptbuchblatts ergeben und die sich auf das Pfandrecht auswirken, beispielsweise Pfandentlassungen, Löschungen von Dienstbarkeiten, Grundlasten und Vormerkungen.
+Art. 152
+
+Entkräftung von Pfandtiteln
+
+1 Ein Pfandtitel wird entkräftet, indem er mit einem Löschungsvermerk versehen
+
+und zerschnitten, perforiert oder diagonal durchgestrichen wird. Der Löschungsvermerk wird datiert und von der zuständigen Person des Grundbuchamts unterschrieben.
+2 Ist ein Pfandtitel schadhaft, unleserlich oder unübersichtlich geworden oder erweist
+
+sich eine Neuausstellung als zweckmässiger als die Änderung, so stellt das Grundbuchamt unter Entkräftung des alten einen neuen Pfandtitel aus und vermerkt darauf
+die Neuausstellung. Wird ein Namentitel neu ausgestellt, so wird als Gläubiger oder
+Gläubigerin die Person angegeben, an die der Titel zuletzt übertragen wurde.
+3 Auf Verlangen der berechtigten Person wird ihr der entkräftete Pfandtitel zusam-
+
+men mit dem neuen Titel ausgehändigt. Das kantonale Recht kann eine andere
+Regelung vorsehen.
+4 Wird das Grundpfandrecht im Grundbuch gelöscht, so wird der entkräftete Titel
+
+dem Grundeigentümer oder der Grundeigentümerin auf Verlangen ausgehändigt.
+
+5. Titel: Teilung und Vereinigung von Grundstücken
+1. Kapitel: Teilung von Grundstücken
+Art. 153
+
+Eröffnung neuer Hauptbuchblätter
+
+1 Wird die Teilung eines Grundstücks angemeldet, so wird das bisherige Haupt-
+
+buchblatt in der Regel für einen Teil weitergeführt.
+50
+
+Grundbuchverordnung
+
+211.432.1
+
+2 Soweit die anderen Teile nicht mit angrenzenden Grundstücken vereinigt werden,
+
+werden für sie neue Hauptbuchblätter eröffnet.
+3 Bei allen geänderten und neuen Grundstücken werden das Datum und der Beleg
+
+der Teilung angegeben.
+Art. 154
+
+Bereinigung der Dienstbarkeiten
+
+Dienstbarkeiten werden nach den Artikeln 743 und 974a ZGB bereinigt.
+Art. 155
+
+Bereinigung der Grundpfandrechte
+
+1 Grundpfandrechte werden gemäss Antrag des Eigentümers oder der Eigentümerin
+
+und gegebenenfalls mit Zustimmung der Pfandgläubiger und -gläubigerinnen verteilt.
+2 Kann dem Antrag auf Verteilung der Pfandhaft nicht entsprochen werden, so wird
+
+die Anmeldung auf Grundstücksteilung abgewiesen.
+3 Wird kein Antrag auf Verteilung der Pfandhaft gestellt, so richtet sich das Verfah-
+
+ren nach Artikel 833 ZGB. Das Grundbuchamt teilt den Grundpfandgläubigern und
+-gläubigerinnen die Verteilung unverzüglich mit.
+Art. 156
+
+Bereinigung der Grundlasten
+
+1 Bei der Teilung eines Grundstücks, das mit einer Grundlast belastet ist, wird deren
+
+Gesamtwert (Ablösungssumme) im Verhältnis der Werte der entstandenen Teile
+verteilt (Art. 792 Abs. 2 ZGB).
+2 Hat die geschuldete Leistung nur einen Bezug zur wirtschaftlichen Natur eines der
+
+entstandenen Teile, so wird die Grundlast nur auf diesen Teil übertragen.
+3 Das Grundbuchamt teilt den an der Grundlast Beteiligten die Verteilung unter
+
+Hinweis auf Artikel 787 ZGB unverzüglich mit.
+Art. 157
+
+Bereinigung von Vormerkungen und Anmerkungen
+
+1 Vormerkungen und Anmerkungen werden nach Artikel 974a ZGB bereinigt.
+2 Wurden die Anmerkungen in die Grundstücksbeschreibung aufgenommen, so gilt
+
+Artikel 974a ZGB sinngemäss.
+
+2. Kapitel: Vereinigung von Grundstücken
+Art. 158
+1 Die Voraussetzungen für die Vereinigung von Grundstücken richten sich nach
+
+Artikel 974b ZGB.
+2 Bei
+
+der Vereinigung wird in der Regel eines der bisherigen Hauptbuchblätter
+weitergeführt und die andern werden geschlossen.
+51
+
+211.432.1
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+3 Bei allen betroffenen Hauptbuchblättern werden das Datum und der Beleg der
+
+Vereinigung angegeben.
+
+6. Titel: Schlussbestimmungen
+Art. 159
+
+Vorprüfungsverfahren für die Grundbuchführung mittels Informatik
+
+1 Will ein Kanton das Grundbuch mittels Informatik führen, so stellt er beim EGBA
+
+ein Gesuch um Vorprüfung.
+2 Dem Gesuch werden beigelegt:
+
+a.
+
+die kantonalen Ausführungsbestimmungen im Entwurf oder als Beschluss;
+
+b.
+
+eine Beschreibung des Systems;
+
+c.
+
+ein Zeitplan für die Einführung des informatisierten Grundbuchs in den einzelnen Grundbuchämtern oder Grundbuchkreisen.
+
+3 Die Beschreibung des Systems enthält insbesondere:
+
+a.
+
+die Darstellung des Systemaufbaus in Worten und in grafischer Form;
+
+b.
+
+den Datenkatalog mit den Typologien und ein Beziehungsschema;
+
+c.
+
+die Ausführungen über technische und organisatorische Massnahmen zur
+Gewährleistung der Datenintegrität (Konsistenzen, Plausibilitäten);
+
+d.
+
+das Betriebskonzept sowie die Konzepte über den Datenschutz und die
+Datensicherheit;
+
+e.
+
+die Ergebnisse der angewandten funktionalen Prüfungen.
+
+4 Das EGBA:
+
+a.
+
+beurteilt das System aufgrund der eingereichten Unterlagen theoretisch und
+nach den Ergebnissen im praxisbezogenen Betrieb;
+
+b.
+
+gibt dem Kanton innerhalb dreier Monate nach Eingang des Gesuchs das
+Ergebnis der Vorprüfung bekannt.
+
+5 Es kann das Vorprojekt während der Vorprüfung begleiten.
+
+Art. 160
+
+Ermächtigung
+
+1 Das EJPD ermächtigt den Kanton zur Führung des informatisierten Grundbuchs,
+
+wenn:
+a.
+
+die kantonalen Ausführungsbestimmungen genehmigt sind oder ohne Vorbehalt genehmigt werden können; und
+
+b.
+
+das System den gesetzlichen Anforderungen entspricht.
+
+2 Mit der Ermächtigung genehmigt das EJPD die kantonalen Ausführungsbestim-
+
+mungen, wenn diese noch der Genehmigung bedürfen.
+
+52
+
+Grundbuchverordnung
+
+211.432.1
+
+3 Im Übrigen richtet sich das Verfahren nach den Artikeln 27k–27n der Regierungsund Verwaltungsorganisationsverordnung vom 25. November 199832.
+4 Entspricht
+
+das System den gesetzlichen Anforderungen nicht oder können die
+kantonalen Ausführungsbestimmungen nicht ohne Vorbehalt genehmigt werden, so
+weist das EJPD das Gesuch zurück.
+Art. 161
+
+Aufhebung bisherigen Rechts
+
+Die Verordnung vom 22. Februar 191033 betreffend das Grundbuch wird aufgehoben.
+Art. 162
+
+Änderung bisherigen Rechts
+
+Die Änderung bisherigen Rechts wird im Anhang geregelt.
+Art. 163
+
+Bestehende Schuldbriefe
+
+Die im Grundbuch vor dem 1. Januar 2012 eingetragenen, als Schuldbrief bezeichneten Grundpfandrechte sind Papier-Schuldbriefe, solange sie nicht nach Artikel 33b
+SchlT ZGB umgewandelt sind.
+Art. 164
+
+Bestehende öffentlich-rechtliche Eigentumsbeschränkungen
+
+Öffentlich-rechtliche Eigentumsbeschränkungen, die vor dem 1. Januar 2012 rechtskräftig angeordnet wurden, müssen im Grundbuch nicht angemerkt werden.
+Art. 165
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 2012 in Kraft.
+
+32
+33
+
+SR 172.010.1
+[BS 2 530; AS 1964 413 456, 1965 467 1255, 1987 1600, 1988 876, 1993 2904 Art. 7
+Ziff. 1, 1995 14, 1996 3106, 2004 2669 Anhang Ziff. 2, 2005 1343, 2006 2923 Anhang 2
+Ziff. 3 4705 Ziff. II 19, 2008 2745 Anhang Ziff. I, 2009 4723 Anhang Ziff. I]
+
+53
+
+211.432.1
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+Anhang
+(Art. 162)
+
+Änderung bisherigen Rechts
+Die nachstehenden Verordnungen werden wie folgt geändert:
+…34
+
+34
+
+54
+
+Die Änderungen können unter AS 2011 4659 konsultiert werden.
