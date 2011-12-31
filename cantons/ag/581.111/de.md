@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "581.111"
 title: "Verordnung zum Feuerwehrgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/581.111/versions/637/show_as_json"
+version: "2012-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/581.111/versions/1181/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1020"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Verordnung<br>zum Feuerwehrgesetz
 
-Vom 04.12.1996 (Stand 01.01.2008)
+(Feuerwehrverordnung, FwV)
+
+Vom 04.12.1996 (Stand 01.01.2012)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -221,7 +223,7 @@ beschliesst:
 
 <sup>4</sup> Nach dem Ausscheiden aus dem aktiven Dienst kann der Instruktionsdienst mit Genehmigung der Aargauischen Gebäudeversicherung noch höchstens zwei Jahre weitergeführt werden. \*
 
-<sup>5</sup> Er muss nach Vollendung des 60. Altersjahres beendet werden. Vorbehalten bleibt die Instruktionstätigkeit von in der Aargauischen Gebäudeversicherung beschäftigten Personen. Im Übrigen kann der Instruktionsdienst für Spezialaufgaben im Einvernehmen mit der Aargauischen Gebäudeversicherung bis zur Pensionierung verlängert werden. \*
+<sup>5</sup> Er muss nach Vollendung des 55. Altersjahres beendet werden. Vorbehalten bleibt die Instruktionstätigkeit von in der Aargauischen Gebäudeversicherung beschäftigten Personen. Im Übrigen kann der Instruktionsdienst für Spezialaufgaben im Einvernehmen mit der Aargauischen Gebäudeversicherung bis zur Pensionierung verlängert werden. \*
 
 ###### § 23 Versicherung (§ 12 FwG)
 
@@ -373,6 +375,7 @@ Pfirter
 | 02.05.2007 | 01.01.2008 | § 29 Abs. 3 | geändert | 2007 S. 193 |
 | 02.05.2007 | 01.01.2008 | § 29a | eingefügt | 2007 S. 193 |
 | 02.05.2007 | 01.01.2008 | § 30 | totalrevidiert | 2007 S. 193 |
+| 03.11.2010 | 01.01.2012 | § 22 Abs. 5 | geändert | 2011/6-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -405,6 +408,7 @@ Pfirter
 | § 22 Abs. 1 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
 | § 22 Abs. 4 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
 | § 22 Abs. 5 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
+| § 22 Abs. 5 | 03.11.2010 | 01.01.2012 | geändert | 2011/6-02 |
 | § 24 Abs. 1 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
 | § 25 Abs. 1 | 02.05.2007 | 01.01.2008 | eingefügt | 2007 S. 193 |
 | § 25 Abs. 3 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
