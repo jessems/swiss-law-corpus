@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "741.1"
 title: "Strassengesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/20426/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/20430/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4686"
 format: "pdf"
 ---
@@ -21,8 +21,12 @@ beschliesst:
 1. KAPITEL
 Allgemeine Bestimmungen
 Art. 1
+
 Geltungsbereich
-1 Die Bestimmungen des vorliegenden Gesetzes finden auf öffentliche
+
+1
+
+Die Bestimmungen des vorliegenden Gesetzes finden auf öffentliche
 Strassen Anwendung:
 a) auf Strassen im öffentlichen Eigentum des Staates oder der Gemeinden;
 b) auf Privatstrassen im Gemeingebrauch, sofern das Gesetz nichts
@@ -33,9 +37,7 @@ Strassengesetzgebung, insbesondere dem Bundesgesetz vom 8. März 1960
 über die Nationalstrassen, und ihren Ausführungsbestimmungen nicht
 widersprechen.
 Art. 2
-
 Bestandteile der Strasse
-
 Als Bestandteile der Strasse gelten ausser der eigentlichen Fahrbahn alle
 für ihren Betrieb notwendigen Anlagen, namentlich Brücken, Tunnels und
 andere Kunstbauten, Trottoirs, Radstreifen, an die Strasse angrenzende
@@ -48,8 +50,8 @@ Eigentum der Strassen und Vermarkung
 
 1 Die Kantonsstrassen gehören zu den öffentlichen Sachen des Staates.
 2 Die Gemeindestrassen gehören zu den öffentlichen Sachen der Gemeinde,
-
 auf deren Gebiet sie liegen.
+
 1
 
 Strassengesetz
@@ -77,18 +79,13 @@ der Artikel 13–16 des Raumplanungs- und Baugesetzes (RPBG) geplant.
 2 Der Staatsrat legt auf der Grundlage dieser Planung periodisch das
 Arbeitsprogramm für den Bau und Ausbau der Kantonsstrassen fest.
 Art. 5
-
 Gemeindestrassennetz
-
 1 Das Gemeindestrassennetz wird im Rahmen des Gemeinderichtplanes für
-
 das gesamte Gemeindegebiet geplant (Art.41 RPBG).
-Für die Planung des regionalen Gemeindestrassennetzes sind die
+2 Für die Planung des regionalen Gemeindestrassennetzes sind die
 Bestimmungen der Artikel 23 ff. RPBG anwendbar.
 3 Die Planung des Strassennetzes nach den Absätzen 1 und 2 muss mit jener
 des kantonalen Strassennetzes übereinstimmen.
-2
-
 Art. 6
 
 Strassennamen
@@ -104,7 +101,6 @@ Die öffentlichen Strassen umfassen:
 2. die Kantonsstrassen;
 3. die Gemeindestrassen;
 4. die Privatstrassen im Gemeingebrauch;
-
 2
 
 Strassengesetz
@@ -235,7 +231,7 @@ Signalisation und die Reklame.
 Zivilgesetzbuch anwendbar.
 Art. 14
 Beschränkung der Zugänge
-Die Kantons- und Gemeindestrassen werden in Kategorien, die den
+1 Die Kantons- und Gemeindestrassen werden in Kategorien, die den
 Begrenzungsgrad ihrer Zugänge bestimmen, eingeteilt:
 a) in Strassen, die dem Schnellverkehr für Motorfahrzeuge vorbehalten
 und an gewissen Punkten zugänglich sind; im Allgemeinen weisen sie
@@ -255,8 +251,6 @@ die
 wichtige
 Änderung
 der
-1
-
 5
 
 Strassengesetz
@@ -369,6 +363,7 @@ gemeinsamen Einvernehmen auszuarbeiten.
 vorbehalten.
 Art. 23
 Von Amtes wegen angeordnete Arbeiten
+1
 Wird der Bau oder Ausbau einer Gemeindestrasse, eines
 Strassenanschlusses, eines Radweges oder eines Radstreifens notwendig,
 und können sich die an solchen Arbeiten interessierten Gemeinden nicht
@@ -380,8 +375,6 @@ notwendigen Arbeiten an Ort und Stelle zu Lasten der säumigen Gemeinde
 anordnet.
 3 Diese Vorschriften sind ebenfalls anwendbar, wenn die erforderlichen
 Arbeiten nur eine einzige Gemeinde betreffen.
-1
-
 Art. 24
 
 Trottoirs und andere Schutzanlagen
@@ -398,6 +391,7 @@ können diesen gleichgestellt werden.
 Reglement bestimmt.
 Art. 25
 Strassenkreuzungen
+1
 Die Kreuzungen umfassen Abzweigungen, höhengleiche und
 höhenungleiche Kreuzungen sowie die Anschlüsse von Strassen.
 2 Die Kosten für den Bau neuer Kreuzungen fallen zu Lasten der neuen
@@ -407,8 +401,6 @@ Strasse oder Strassen.
 Kreuzungen im Verhältnis des Verkehrs jedes Armes sowie der jedem Arm
 zugute kommenden erhöhten Sicherheit und Verbesserung auf die
 zuführenden Strassen aufgeteilt. Das Ausführungsreglement legt die
-1
-
 8
 
 Strassengesetz
@@ -504,11 +496,8 @@ Kantonsstrasse erheblich erschweren würden.
 belegte Zone oder der Baugrenzenplan nicht öffentlich aufgelegt wurde.
 C. Strassenpläne
 Art. 32
-
 Planarten
-
 1 Die Strassenpläne umfassen in der Regel:
-
 a) die Pläne der belegten Zonen;
 b) die Baugrenzenpläne;
 c) die Pläne des Ausführungsprojekts.
@@ -663,11 +652,8 @@ beizufügen.
 3 Die Anmerkung wird vom Grundbuchverwalter bei der Eintragung der
 Eigentumsübertragung von Amtes wegen gelöscht.
 Art. 42
-
 II. Enteignung
-
 1 Der Erwerb der erforderlichen Grundstücke und Rechte durch Enteignung
-
 erfolgt nach dem Enteignungsgesetz und den Bestimmungen des siebenten
 Titels des Raumplanungs- und Baugesetzes.
 2 Der Enteigner kann jedoch eine vorzeitige Besitzeinweisung erwirken,
@@ -700,11 +686,8 @@ vom Staatsrat angeordnet.
 2 Die Ausschreibung und die Bauleitung obliegen dem Tiefbauamt.
 3 Der Staatsrat vergibt die Arbeiten.
 Art. 45
-
 II. Gemeindestrassen
-
 1 Die Ausführung der Bau- und Ausbauarbeiten an Gemeindestrassen wird
-
 vom Gemeinderat angeordnet, gegebenenfalls vom Vorstand des
 Zweckverbandes der beteiligten Gemeinden.
 2 Die Bestimmungen des Gesetzes über die Gemeinden betreffend die
@@ -720,7 +703,8 @@ Art. 47 und 48
 ...
 Art. 49
 Kosten zu Lasten des Strassenkontos
-Die Ausgaben für Projektierung, Grundstückerwerb, Arbeiten,
+1 Die
+Ausgaben für Projektierung, Grundstückerwerb, Arbeiten,
 Bauaufsicht und Vermarkung gehen zu Lasten des Strassenkontos.
 2 ...
 3 Die Kosten für Arbeiten, Bauten und Anlagen städtebaulichen Charakters
@@ -728,8 +712,6 @@ fallen jedoch nicht zu Lasten der Strassenrechnung, sondern bleiben zu
 Lasten der Gemeinde oder der beteiligten Dritten.
 4 Die Kosten für den Bau von Trottoirs auf Brücken und in Tunnels gehen
 zu Lasten des Strassenkontos.
-1
-
 Art. 50
 ...
 
@@ -859,14 +841,12 @@ Art. 65c-68
 ...
 Art. 69
 Ausschreibung und Aufsicht
-Die Ausschreibung und die Vergabe der Arbeiten werden durch die
+1 Die Ausschreibung und die Vergabe der Arbeiten werden durch die
 Spezialgesetzgebung geregelt.
 2 ...
 3 Mit der Aufsicht über die Arbeiten muss eine qualifizierte Person
 beauftragt werden, die vom ausführenden Unternehmen unabhängig ist.
 4 ...
-1
-
 Art. 70
 
 Leistungen des Staates
@@ -1068,20 +1048,16 @@ Art. 80
 
 Vernachlässigung des Unterhalts
 
-1 Ist der Strassenunterhalt durch Verschulden der Gemeinde
+1 Ist der Strassenunterhalt durch Verschulden der Gemeinde mangelhaft
 
-mangelhaft
 und versäumt sie, den Mangel innert der gesetzten Frist zu beheben, so
 können die notwendigen Arbeiten zu ihren Lasten von der Direktion
 angeordnet werden.
 2 In dringenden Fällen kann die Direktion die Arbeiten ausführen.
 C. Unterhaltskosten der Kantonsstrassen
 Art. 81
-
 Grundsatz
-
 1 Die Kosten für die Unterhaltsarbeiten an Kantonsstrassen nach Artikel 77
-
 gehen zu Lasten des Staates.
 2 ...
 3 Jede Gemeinde trägt die Kosten jener Unterhaltsarbeiten, die sie gemäss
@@ -1175,7 +1151,7 @@ Benützung der Strassen
 A. Allgemeine Bestimmungen
 Art. 84
 Gemeingebrauch
-Jeder kann im Rahmen der Gesetzesbestimmungen eine öffentliche
+1 Jeder kann im Rahmen der Gesetzesbestimmungen eine öffentliche
 Strasse benützen.
 2 Im Rahmen des Gemeingebrauches geniesst der fliessende Verkehr
 gegenüber dem ruhenden den Vorrang. Wird die Strasse vorwiegend für
@@ -1183,8 +1159,6 @@ andere Zwecke als diejenigen des Verkehrs benützt, liegt kein
 Gemeingebrauch vor.
 3 Der Gemeingebrauch kann aus polizeilichen Gründen eingeschränkt
 werden.
-1
-
 B. Sonderbestimmungen für die Benützung der öffentlichen Strassen
 Art. 85
 
@@ -1240,9 +1214,8 @@ Art. 88
 
 Haltestellen
 
-1 Die Haltestellen öffentlicher und privater Verkehrsbetriebe
+1 Die Haltestellen öffentlicher und privater Verkehrsbetriebe mit festem
 
-mit festem
 Fahrplan werden, nach Anhören des konzessionierten Unternehmens, bei
 Kantonsstrassen von der Direktion und bei Gemeindestrassen vom
 Gemeinderat bestimmt.
@@ -1259,9 +1232,9 @@ Holzschleifen
 
 Belag versehen sind, ist untersagt.
 2 Es ist auf anderen Strassen nur zulässig, wenn sie mit genügend Schnee
-
 oder Eis bedeckt sind, um den Schutz der Fahrbahn zu gewährleisten, und
 nur soweit, als es den Verkehr nicht behindert.
+
 Art. 90
 Fahrzeuge ohne Gummibereifung
 Es ist untersagt, mit Bitumenbelägen versehene Strassen mit schweren
@@ -1281,7 +1254,6 @@ Missbräuchliche Benützung der Strasse
 
 beschädigen.
 2 Wer eine Strasse verunreinigt oder versperrt, hat sie unverzüglich wieder
-
 instand zu setzen. Widrigenfalls besorgen dies die öffentlichen Dienste auf
 Kosten der verantwortlichen Person.
 3 Die Reparaturkosten der beschädigten Strasse gehen zu Lasten des
@@ -1437,7 +1409,6 @@ noch ihre Benützer behelligen.
 2 Die bereits vorhandenen Miststöcke in einer geringeren Entfernung sind
 mit einer Schutzmauer zu umgeben, deren Höhe 90 Zentimeter nicht
 übersteigen darf.
-
 27
 
 Strassengesetz
@@ -1504,7 +1475,6 @@ Dritten verursacht, oder droht ein solches Ereignis durch ihr Verhalten, so
 sind sie gehalten, die notwendigen Arbeiten auszuführen. In dringenden
 Fällen oder bei Untätigkeit des Verantwortlichen handelt der Staat oder die
 Gemeinde von Amtes wegen auf Kosten des Fehlbaren.
-
 28
 
 741.1
@@ -1592,17 +1562,19 @@ oder zu beschädigen, die dazu bestimmt sind, das Abwasser der Strasse
 oder der auf gleicher Höhe oder höher gelegenen Grundstücke zu sammeln
 und abzuleiten.
 Art. 114 Pflichten des Eigentümers einer öffentlichen Kanalisation
-Der Eigentümer einer öffentlichen Kanalisation ist verpflichtet, das
+1 Der Eigentümer einer öffentlichen Kanalisation ist verpflichtet, das
 Strassenabwasser aufzunehmen, sofern seine Anlage hiezu geeignet ist. Es
 kann ein Benützungsbeitrag erhoben werden.
 2…
 3 Die Anschlüsse an die Sammelleitung werden vom Strasseneigentümer
 erstellt und unterhalten.
-1
-
 D. Baugrenzen
-Art. 115 I. Baugrenzen
+Art. 115
+
+I. Baugrenzen
+
 1 Die Baugrenzen bestimmen die Grenze, bis zu der beidseits der Strasse
+
 Häuser, Anlagen und andere Bauten erstellt werden dürfen.
 2 ...
 3…
@@ -1703,12 +1675,10 @@ Für die Auskragungen in der Bauverbotszone finden die Bestimmungen der
 Baugesetzgebung Anwendung.
 E. Private Zufahrten
 Art. 122 Bewilligung
-Die Erstellung neuer Zufahrten und die wesentliche Änderung
+1 Die Erstellung neuer Zufahrten und die wesentliche Änderung
 bestehender Zufahrten zu einer öffentlichen Strasse unterliegen der im
 Raumplanungs- und Baugesetz vorgesehenen Baubewilligung.
 2 Artikel 14 Abs. 3 ist anwendbar.
-1
-
 Art. 123
 
 Anforderungen
@@ -1731,12 +1701,8 @@ die ausgebaute Strasse, die Tieferlegung oder Verstärkung der Trottoirs
 oder der Schultern verursacht werden, sind vom Eigentümer der Zufahrt zu
 tragen.
 F. Unterhalt und Aufhebung der Anlagen
-Art. 124
-
-Unterhalt
-
+Art. 124 Unterhalt
 1 Die Mauern, Einfriedungen, Bäume, Bauten und andere Anlagen längs
-
 der Strasse müssen in gutem Zustand gehalten werden.
 2 Stellen sie eine Gefahr dar, so hat der Eigentümer oder der
 verantwortliche Dritte sofort Vorkehren zu treffen, um die Sicherheit der
@@ -1747,14 +1713,11 @@ Untätigkeit des Eigentümers
 
 …
 Art. 126 Entschädigung
-Anlagen, Bepflanzungen und andere bestehende Objekte können nur
+1 Anlagen, Bepflanzungen und andere bestehende Objekte können nur
 gegen eine angemessene Entschädigung, in Anwendung von Artikel 93
 Abs. 3, beseitigt werden, wenn ihr Eigentümer im Genusse eines
 wohlerworbenen Rechts steht.
 2 In Ermangelung einer Einigung entscheidet der Enteignungsrichter.
-
-1
-
 5bis. KAPITEL
 Ausführung der Massnahmen
 Art. 126a Ersatzvornahme
@@ -1767,7 +1730,6 @@ ausführen und die betreffenden Objekte auf dessen Kosten entfernen.
 Ausführung der in Artikel 14 Abs. 3 vorgesehenen Massnahmen
 sicherzustellen.
 3 In dringenden Fällen trifft die Behörde sofort die notwendigen Vorkehren.
-
 33
 
 Strassengesetz
@@ -1776,18 +1738,22 @@ Strassengesetz
 
 Art. 126b Festlegung und Eintreibung der Kosten
 1 Die Kosten zur Ausführung der Massnahmen in Anwendung der Artikel
-
 14 Abs. 3, 23 Abs. 2, 80 Abs. 1, 82, 83a Abs. 5 und 126a werden durch
 einen besonderen Entscheid der Behörde festgelegt, welche die Ausführung
 durch einen Dritten angeordnet hat. …
 2…
 3 Diese Kosten können durch ein im Grundbuch eingetragenes gesetzliches
-Grundpfandrecht sichergestellt werden, das den bereits eingetragenen
-Pfandrechten vorgeht.
+Grundpfandrecht sichergestellt werden (Art. 324 EGZGB).
+
 6. KAPITEL
 Ausführungsorgane
-Art. 127 Staatsrat
-1 Der Staatsrat übt, vorbehaltlich der Zuständigkeit des Bundes, die
+Art. 127
+
+Staatsrat
+
+1
+
+Der Staatsrat übt, vorbehaltlich der Zuständigkeit des Bundes, die
 Oberaufsicht über die öffentlichen Strassen des Kantons aus, insbesondere:
 a) erlässt er das kantonale Ausführungsreglement;
 b) …
@@ -1802,15 +1768,12 @@ Direktion
 1 Der Direktion 1) obliegt die Aufsicht über die öffentlichen Strassen des
 
 Kantons.
+
 2 Sie übt ihre Befugnisse durch das Tiefbauamt aus.
 1) Heute: Raumplanungs-, Umwelt- und Baudirektion.
 
-Art. 129
-
-Oberamtmann
-
+Art. 129 Oberamtmann
 1 Der Oberamtmann übt die Befugnisse aus, die ihm gemäss diesem Gesetz
-
 zustehen, und erfüllt die Aufgaben, die ihm vom Staatsrat übertragen
 werden.
 2 Insbesondere koordiniert er von Amtes wegen oder auf Ersuchen die von
@@ -1860,7 +1823,6 @@ Die in Anwendung dieses Gesetzes getroffenen Entscheide sind mit
 Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege
 anfechtbar.
 2 ...
-
 7. KAPITEL
 Strafbestimmungen
 Art. 133 Widerhandlungen
@@ -1950,5 +1912,9 @@ Inkrafttreten
 Der Staatsrat ist mit der Ausführung dieses Gesetzes beauftragt; er setzt
 sein Inkrafttreten fest. 1)
 1) Datum des Inkrafttretens: 15. April 1968 (StRB 2.4.1968).
+
+Genehmigung
+Die Änderung vom 8.9.2011 ist vom Eidgenössischen Justiz- und
+Polizeidepartement am 21.12.2011 genehmigt worden.
 
 37
