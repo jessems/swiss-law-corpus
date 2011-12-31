@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.13"
 title: "Asylfürsorgeverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/124620/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/124624/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22372"
 format: "pdf"
 ---
@@ -20,12 +20,12 @@ gestützt auf §§ 5 a und 5 b des Gesetzes über die öffentliche Sozialhilfe
 (Sozialhilfegesetz) vom 14. Juni 19812,
 beschliesst:
 I. Allgemeines
-§ 1. Als Asylsuchende im Sinne dieser Verordnung gelten
+§ 1.8 Als Asylsuchende im Sinne dieser Verordnung gelten
 Begriff
-a.7 Personen mit hängigem Asylverfahren, ihre Ehegatten, ihre eingetragenen Partnerinnen oder Partner und ihre minderjährigen
-Kinder,
-b. vorläufig Aufgenommene,
-c. Schutzbedürftige ohne Aufenthaltsbewilligung.
+a. Personen mit hängigem Asylverfahren, ihre Ehegatten, ihre eingetragenen Partnerinnen oder Partner und ihre minderjährigen Kinder,
+b. Schutzbedürftige ohne Aufenthaltsbewilligung.
+7
+
 § 2. 1 Die Leistungen an Asylsuchende umfassen
 Leistungen an
 Asylsuchende
@@ -44,7 +44,8 @@ d. das Verhalten der oder des Asylsuchenden gegenüber den zuständigen Behörde
 § 4. Das kantonale Sozialamt vollzieht die dem Kanton in der Vollzug
 Betreuung, Unterbringung und Unterstützung der Asylsuchenden übertragenen Aufgaben. Vorbehalten bleibt die Zuständigkeit des Amtes
 für Jugend und Berufsberatung gemäss § 13.
-1. 1. 07 - 55
+
+1. 1. 12 - 75
 
 1
 
@@ -62,9 +63,7 @@ gemäss § 2
 
 § 6. 1 Der Kanton sorgt während einer ersten Phase für die Leistungen gemäss § 2 für durch den Bund neu zugewiesene Asylsuchende.
 Die Errichtung der notwendigen Unterkünfte bedarf keiner Einwilligung der Standortgemeinde.
-2 Danach weist der Kanton die Asylsuchenden den einzelnen
-Gemeinden zu. Mit der Zuweisung geht die Zuständigkeit für die
-Erbringung der Leistungen gemäss § 2 an die Gemeinden über.
+2 Danach weist der Kanton die Asylsuchenden den einzelnen Gemeinden zu. Mit der Zuweisung geht die Zuständigkeit für die Erbringung der Leistungen gemäss § 2 an die Gemeinden über.
 
 Zuweisung
 
@@ -86,7 +85,8 @@ Verletzung
 der Aufnahmepflicht
 
 § 9. Kommt eine Gemeinde ihren Pflichten nicht nach, so ordnet
-das kantonale Sozialamt die Ersatzvornahme an. Die säumige Gemeinde hat dem Kanton sämtliche Kosten, einschliesslich der entstehenden Verwaltungskosten, zu ersetzen.
+das kantonale Sozialamt die Ersatzvornahme an. Die säumige Gemeinde
+hat dem Kanton sämtliche Kosten, einschliesslich der entstehenden Verwaltungskosten, zu ersetzen.
 
 Beiträge des
 Kantons
@@ -107,12 +107,11 @@ Asylfürsorgeverordnung (AfV)
 
 851.13
 
-§ 12. 1 Der Kanton kann für Asylsuchende mit besonderen Asylsuchende
-Bedürfnissen geeignete Einrichtungen zur Verfügung stellen, in denen mit besonderen
+§ 12. 1 Der Kanton kann für Asylsuchende mit besonderen Be- Asylsuchende
+dürfnissen geeignete Einrichtungen zur Verfügung stellen, in denen mit besonderen
 Bedürfnissen
 die Leistungen gemäss § 2 Abs. 1 erbracht werden.
-2 Die Unterbringung und Betreuung in einer Einrichtung für
-besondere Bedürfnisse bewirkt keine Änderung in der Sozialhilfezuständigkeit.
+2 Die Unterbringung und Betreuung in einer Einrichtung für besondere Bedürfnisse bewirkt keine Änderung in der Sozialhilfezuständigkeit.
 § 13. 1 Das Amt für Jugend und Berufsberatung erfüllt die Auf- Unbegleitete
 gaben nach Art. 7 Abs. 2 der Asylverordnung 13. Entscheide in der minderjährige
 Asylsuchende
@@ -124,8 +123,8 @@ Bevölkerungszahl abgestuften Beitrag.
 gaben im Asylwesen ganz oder teilweise Dritten überlassen.
 2 Erfüllt der Kanton Aufgaben aus dem Zuständigkeitsbereich der
 Gemeinden, so kann er von ihnen Beiträge erheben.
-§ 15. 1 Die kantonalen und kommunalen Amtsstellen informieren Informationssich gegenseitig über die für den Vollzug der kantonalen und kommu- austausch und
-nalen Aufgaben im Asylwesen notwendigen Tatsachen, insbesondere Meldepflicht
+§ 15. 1 Die kantonalen und kommunalen Amtsstellen informie- Informationsren sich gegenseitig über die für den Vollzug der kantonalen und kom- austausch und
+munalen Aufgaben im Asylwesen notwendigen Tatsachen, insbesondere Meldepflicht
 betreffend die Arbeitstätigkeit von Asylsuchenden und die Krankenund Unfallversicherung. Sie tauschen die erforderlichen Daten aus.
 2 Die Gemeinden sind verpflichtet, dem Kanton Veränderungen in
 den persönlichen Verhältnissen der Asylsuchenden unverzüglich zu
@@ -143,7 +142,7 @@ eine Hausordnung. Sie ergreifen Massnahmen, wenn dies zur Wahrung
 der Sicherheit des Betreuungspersonals, der Mitbewohnerinnen und
 Mitbewohner sowie zur Aufrechterhaltung der Ordnung in den Unterkünften notwendig ist.
 
-1. 1. 07 - 55
+1. 1. 12 - 75
 
 3
 
@@ -153,8 +152,8 @@ Asylfürsorgeverordnung (AfV)
 
 Einhaltung weiterer Pflichten
 
-§ 17. 1 Verletzen Asylsuchende ihnen obliegende Pflichten, so
-können die für die Sozialhilfe zuständigen Behörden folgende Sanktionen anordnen:
+§ 17. 1 Verletzen Asylsuchende ihnen obliegende Pflichten, so können die für die Sozialhilfe zuständigen Behörden folgende Sanktionen
+anordnen:
 a. Kürzung von Unterstützungsleistungen,
 b. Beschränkung auf Nothilfe für eine angemessene Dauer,
 c. Verweigerung von individuellem Wohnraum,
@@ -168,7 +167,8 @@ macht,
 c. Unterstützungsleistungen unzweckmässig verwendet,
 d. Auflagen oder Weisungen missachtet.
 3 Die für die Sozialhilfe zuständigen Behörden können zudem bei
-der für Arbeitsbewilligungen zuständigen Behörde deren Verweigerung oder Entzug beantragen.
+der für Arbeitsbewilligungen zuständigen Behörde deren Verweigerung
+oder Entzug beantragen.
 4 Die Anordnung einer Sanktion gemäss Abs. 1 und der Antrag
 gemäss Abs. 3 werden der asylsuchenden Person vorgängig angedroht.
 Eine solche Androhung kann mit der durchzusetzenden Auflage oder
@@ -180,8 +180,8 @@ von Leistungen
 § 18. 1 Wer unter unwahren oder unvollständigen Angaben Sozialhilfe erwirkt hat, ist zur Rückerstattung der bezogenen Leistungen verpflichtet. Ist die Person weiterhin auf Sozialhilfe angewiesen, können
 die Leistungen auf ein Minimum gekürzt werden, unter Anrechnung
 des gekürzten Teils auf die Rückerstattung.
-2 Asylsuchende haben erhaltene Sozialhilfe insbesondere auch
-dann zurückzuerstatten, wenn
+2 Asylsuchende haben erhaltene Sozialhilfe insbesondere auch dann
+zurückzuerstatten, wenn
 a. sie rückwirkend Leistungen von Sozial- oder Privatversicherungen,
 haftpflichtigen oder anderen Dritten erhalten, davon ausgenommen sind Genugtuungsleistungen,
 b. sie aus Erbschaft, Lotteriegewinn oder anderen nicht auf eigene
@@ -211,6 +211,11 @@ IV. Schlussbestimmung
 
 Inkrafttreten
 
+Übergangsbestimmung zur Änderung vom 26. Oktober 2011
+(OS 66, 926)
+Das Kantonale Sozialamt und die Gemeinden können die Leistungen an die vorläufig Aufgenommenen bis spätestens 30. April 2012
+weiterhin nach dieser Verordnung bemessen.
+
 1
 
 OS 60, 168.
@@ -223,8 +228,10 @@ seit 1. Mai 2006.
 Kraft seit 1. Januar 2007.
 7 Fassung gemäss RRB vom 29. November 2006 (OS 61, 500; ABl 2006, 1696).
 In Kraft seit 1. Januar 2007.
+8 Fassung gemäss RRB vom 26. Oktober 2011 (OS 66, 926; ABl 2011, 3171). In
+Kraft seit 1. Januar 2012.
 2
 
-1. 1. 07 - 55
+1. 1. 12 - 75
 
 5
