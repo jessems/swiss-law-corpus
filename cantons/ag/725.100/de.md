@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "725.100"
 title: "Gesetz über die Grundbuchabgaben"
 lang: "de"
-version: "2009-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/725.100/versions/480/show_as_json"
+version: "2012-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/725.100/versions/1669/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/452"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Grundbuchabgaben
 
-Vom 07.05.1980 (Stand 01.07.2009)
+Vom 07.05.1980 (Stand 01.01.2012)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -75,7 +75,7 @@ beschliesst:
 
 ###### § 10 Weitere Leistungen des Käufers, Zugehör, Tauschverträge
 
-<sup>1</sup> Abgabepflicht erstreckt sich auf alle vertraglichen Leistungen, welche die Parteien zu erbringen haben, auch wenn sie im beurkundeten Kaufpreis nicht inbegriffen sind, aber den Wert der Liegenschaft erhöhen.
+<sup>1</sup> Die Abgabepflicht erstreckt sich auf alle vertraglichen Leistungen, welche die Parteien zu erbringen haben, auch wenn sie im beurkundeten Kaufpreis nicht inbegriffen sind, aber den Wert der Liegenschaft erhöhen.
 
 <sup>2</sup> Die im Grundbuch angemerkte Zugehör wird, soweit sie nicht im Kaufpreis inbegriffen ist, zum Wert der Liegenschaft hinzugerechnet.
 
@@ -149,7 +149,7 @@ beschliesst:
   -  bei gleichzeitiger Abtretung an Dritte oder bei Ausstellung eines Schuldbriefes:
 - c) leere Pfandstelle:
 - d) Aufteilung oder Zusammenlegung von Pfandstellen:
-- e) Umwandlung einer Pfandart oder eines Inhaberschuldbriefes in einen Namenschuldbrief oder umgekehrt:
+- e) \* …
 
 ###### § 24 Pfandvermehrungen
 
@@ -239,6 +239,7 @@ Bd. 10 S. 243
 | 25.11.2008 | 01.07.2009 | Titel 2.3. | aufgehoben | 2009 S. 105 |
 | 25.11.2008 | 01.07.2009 | § 22 | aufgehoben | 2009 S. 105 |
 | 25.11.2008 | 01.07.2009 | § 23 Abs. 1, lit. a) | geändert | 2009 S. 105 |
+| 24.05.2011 | 01.01.2012 | § 23 Abs. 1, lit. e) | aufgehoben | 2011/6-07 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -254,6 +255,7 @@ Bd. 10 S. 243
 | § 22 | 25.11.2008 | 01.07.2009 | aufgehoben | 2009 S. 105 |
 | § 23 Abs. 1 | 21.03.1995 | 01.01.1996 | geändert | 1995 S. 139 |
 | § 23 Abs. 1, lit. a) | 25.11.2008 | 01.07.2009 | geändert | 2009 S. 105 |
+| § 23 Abs. 1, lit. e) | 24.05.2011 | 01.01.2012 | aufgehoben | 2011/6-07 |
 | § 30 | 04.12.2007 | 01.01.2009 | totalrevidiert | 2008 S. 369 |
 | § 34 | 09.03.1999 | 01.08.1999 | totalrevidiert | 1999 S. 117 |
 
