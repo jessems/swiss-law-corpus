@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/127506/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/127511/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -616,7 +616,8 @@ die Aufsicht über die pharmazeutischen Berufe und Hilfsberufe,
 
 f
 
-die Aufsicht über die Apotheken, Drogerien und andere Betriebe für die Herstellung von oder den Handel mit Heilmitteln,
+die Aufsicht über die Apotheken, Drogerien und andere Betriebe für die Herstellung oder den Handel von Heilmitteln,
+soweit nicht andere Institutionen oder Behörden dafür zuständig sind, [Fassung vom 21. 9. 2011]
 
 g
 
@@ -892,3 +893,5 @@ BAG 09–18, in Kraft am 1. 1. 2009
 BAG 10–19, in Kraft am 1. 1. 2010
 1.6.2011 V
 BAG 11–56, in Kraft am 1. 7. 2011
+21.9.2011 V
+Kantonale Verordnung über die Tierarzneimittel, BAG 11–111 (Art. 17), in Kraft am 1. 1. 2012
