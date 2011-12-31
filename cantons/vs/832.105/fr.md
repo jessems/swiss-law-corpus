@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "832.105"
-title: "Verordnung über die obligatorische Krankenversicherung und die kantonalen Subventionen"
+title: "Verordnung über die obligatorische Krankenversicherung und die individuellen Prämienverbilligungen"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/94027/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/94029/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18677"
 format: "pdf"
 ---
@@ -14,312 +14,480 @@ format: "pdf"
 
 Ordonnance
 concernant l'assurance-maladie obligatoire et les
-subventions cantonales
-du 19 janvier 2005
-
+réductions individuelles des primes
+du 16 novembre 2011
 Le Conseil d'Etat du canton du Valais
 vu l'article 17 de la loi cantonale sur l'assurance-maladie du 22 juin 1995
 (LcAM);
-sur la proposition du dép artement de la santé, des affaires sociales et de
-l’énergie,
+sur la proposition du département des finances, des institutions et de la santé
+(DFIS) (ci-après le département),
 ordonne:
 
-Section 1: Assurance obligatoire
-Article premier Contrôles et affiliation
-Les communes veillent à l'application, sur leur territoire, de l'assurancemaladie obligatoire des soins.
+Section 1:
+
+Assurance obligatoire
+
+Art. 1
+Contrôles et affiliation
+1
+Les communes veillent à l'application, sur leur territoire, de
+l'assurance-maladie obligatoire des soins.
+2
 Elles doivent notamment:
-a) vérifier que toute personne domiciliée dans la commune soit assurée pour
+a) vérifier que toute personne domiciliée dans la commune est assurée pour
 les soins en cas de maladie auprès d'un assureur autorisé à pratiquer au
-sens de la loi fédérale sur l'assurance-maladie du 18 mars 1994 (LAMal);
-b) s'assurer que toute nouvelle personne domiciliée dans la commune soit
-affiliée auprès d'un assureur suisse reconnu, dans les délais prévus par la
-législation fédérale;
-c) s'assurer que toute nouvelle personne, en provenance d’un pays membre de
-la Communauté européenne, habitant dans la commune soit affiliée auprès
-d'un assureur, dans les délais prévus par la législation fédérale;
-d) procéder à l'affiliation d'office des personnes refusant de se soumettre à
-l'obligation prévue dans la loi en veillant à une répartition équitable entre
-les assureurs;
-e) adresser, pour le 31 mars, un rapport annuel au Département de la santé,
-des affaires sociales et de l’énergie (ci-après le département) sur l'application du présent article.
-Art. 2
-Non-paiement des primes
-Une fois les procédures de recouvrement et de subventionnement menées à
-terme, et après application de la législation fédérale et cantonale sur l'assurance-maladie, les communes interviennent, au besoin, en tant qu'autorité
-d'assistance conformément à la législation sur l'aide sociale pour la prise en
+sens de la loi fédérale sur l'assurance-maladie du 18 mars 1994 (LAMal)
+(ci-après: assureur suisse reconnu);
+b) s'assurer que toute personne nouvellement domiciliée, suisse ou étrangère,
+est affiliée auprès d'un assureur suisse reconnu, dans les délais prévus par
+la législation fédérale. Demeurent réservées les prescriptions prévues par
+le droit fédéral, notamment celles relatives aux accords bilatéraux (UE et
+AELE);
+c) procéder à l'affiliation d'office des personnes refusant de se soumettre à
+l'obligation prévue dans la LAMal, en veillant à une répartition équitable
+entre les assureurs;
+d) adresser, pour le 31 mars, un rapport annuel au Service de la santé
+publique sur l'application du présent article.
+3
+Les communes qui omettent de procéder aux contrôles et à l'affiliation
+d'office requis par la législation fédérale et la présente ordonnance sont
+responsables du paiement des frais des soins urgents non couverts par un
+assureur reconnu.
+4
+La suspension ou la résiliation du contrat d'assurance en cas de disparition de
+l'assuré est soumise à autorisation du Service de l'action sociale.
 
-823.105
--2charge des primes et participations aux coûts arriérés, y compris les intérêts de
-retard et les frais de poursuite.
+Section 2:
 
-Section 2: Subventions
-Art. 3
+Réduction individuelle des primes
+
+832.105
+-2Art. 2
 Bénéficiaires
 1
-Peut bénéficier d'une subvention destinée à réduire les primes des assurés et
-des familles de condition économique modeste toute personne qui remplit les
-conditions suivantes:
+Les assurés de condition économique modeste peuvent bénéficier d'un
+subside pour le paiement de tout ou d’une partie de leurs primes d’assurance
+obligatoire des soins (réduction individuelle des primes).
+2
+Sont considérées comme assurés de condition économique modeste les
+personnes dont le revenu est égal ou inférieur au revenu déterminant calculé
+conformément à l’article 8.
+3
+Ne sont notamment pas considérées comme assurés de condition économique
+modeste les personnes disposant de ressources financières insuffisantes en
+raison d'un choix délibéré de leur part.
+Art. 3
+Condition d’octroi
+1
+Peut bénéficier d'une réduction individuelle des primes toute personne qui
+remplit les conditions suivantes:
 a) être assurée pour les soins en cas de maladie auprès d'un assureur suisse
-autorisé à pratiquer au sens de la LAMal;
-b) être domiciliée en Valais au 1er janvier de l'année de subventionnement.
-Demeurent réservées les prescriptions fédérales;
-c) ne pas dépasser les limites de revenus pour l'obtention des subventions
-cantonales fixées selon la présente ordonnance.
+reconnu;
+b) être domiciliée en Valais au 1er janvier de l'année pour laquelle une
+réduction individuelle de primes est envisagée. Demeurent réservées les
+prescriptions prévues par le droit fédéral, notamment celles relatives aux
+accords bilatéraux (UE et AELE);
+c) ne pas dépasser les limites de revenus fixées par le Conseil d’Etat selon la
+présente ordonnance.
 2
 Les personnes arrivées en Valais en cours d’année, déjà au bénéfice d’une
-aide sociale cantonale, peuvent bénéficier des subventions depuis leur établissement en Valais.
+prestation complémentaire AVS/AI ou d’une aide sociale cantonale, peuvent
+bénéficier des subsides depuis leur établissement en Valais.
 3
-Les assurés âgés de 20 ans au 31 décembre de l'année précédant le subventionnement sont considérés à titre individuel.
-Art. 41
+Les assurés âgés de 20 ans au 31 décembre de l'année précédant l’octroi
+d’une réduction individuelle des primes sont considérés à titre individuel.
+Demeure réservé l’article 9 alinéa 2.
+4
+Les étudiants étrangers qui vivent seuls en Suisse devant disposer des
+moyens financiers nécessaires au sens de l'ordonnance limitant le nombre des
+étrangers du 6 octobre 1986 (OLE) n'ont en principe pas droit au subside, sous
+réserve de la survenance d’un cas extraordinaire prévu à l'article 4.
+Art. 4
+Cas extraordinaires
+Indépendamment du revenu déterminant, sur requête motivée, une réduction
+individuelle des primes de durée limitée peut être accordée par le département
+dans des cas particulièrement pénibles et dignes d'intérêt.
+Art. 5
+Primes de référence pour les réductions de primes cantonales
+1
+Les primes de référence sont celles qui sont déterminées chaque année par la
+Confédération.
+2
+Pour la réduction individuelle des primes des jeunes entre 19 et 25 ans, la
+prime de référence des adultes est appliquée.
+Art. 6
 Calcul
 1
-La subvention cantonale s'élève au minimum au 20 pour cent et au maximum
-au 100 pour cent des primes moyennes régionales retenues, selon une échelle
-dégressive établie en fonction des revenus.
+La réduction individuelle des primes s'élève au minimum au 20 pour cent et
+au maximum au 100 pour cent des primes de référence, selon une échelle
+
+832.105
+-3dégressive établie par le Conseil d’Etat en fonction des revenus.
 2
-Pour les familles au bénéfice d’une réduction de prime entre 20 et 100 pour
-cent, la subvention attribuée aux enfants et aux jeunes adultes jusqu’à 20 ans
-ne peut pas être inférieure à 50 pour cent de la prime moyenne de référence.
+Pour les familles au bénéfice d’une réduction des primes entre 20 et 100 pour
+cent, le subside attribué aux enfants et aux jeunes adultes jusqu’à 20 ans ne
+peut pas être inférieur à 50 pour cent de la prime moyenne de référence.
 3
 Les jeunes adultes encore en formation, âgés de 21 à 25 ans, au bénéfice
-d’une réduction de prime inférieure à 50 pour cent, peuvent demander un
-complément de subvention à la Caisse de compensation du canton du Valais,
-jusqu’à concurrence de 50 pour cent de la prime moyenne de référence.
+d’une réduction des primes inférieure à 50 pour cent, peuvent demander un
+subside complémentaire à la Caisse de compensation du canton du Valais
+(ci-après: la Caisse de compensation), jusqu’à concurrence de 50 pour cent de
+la prime moyenne de référence.
 4
 Les primes moyennes sont également prises en considération pour les assurés
 ayant conclu une assurance avec franchise.
 5
-La subvention cantonale ne peut excéder le montant de la prime effective de
-l'assurance-maladie obligatoire des soins.
+Les bénéficiaires des prestations complémentaires à l'AVS/AI et les
+bénéficiaires de l’aide sociale obtiennent une réduction correspondant au 100
+pour cent de la prime de référence.
 6
-Les bénéficiaires des prestations complémentaires à l'AVS/AI et les bénéficiaires de l’aide sociale, obtiennent le subventionnement intégral de la prime
-moyenne de référence.
-Art. 5
+La réduction individuelle de primes ne peut excéder le montant de la prime
+effective de l'assurance-maladie obligatoire des soins.
+Art. 7
 Limites de revenus et échelle dégressive
-Le Conseil d'Etat fixe annuellement les limites de revenus donnant droit aux
-subventions et l'échelle dégressive. Pour ce faire, il se fonde notamment sur:
+Le Conseil d'Etat fixe annuellement les limites de revenus donnant droit à la
+réduction individuelle des primes et l'échelle dégressive. Il se fonde
+notamment sur:
 a) les moyens financiers à disposition;
-b) la législation sur les prestations complémentaires (PC) à l'assurancevieillesse et survivants (AVS) et à l'assurance-invalidité (AI);
-
-832.105
--3c) la situation familiale des personnes concernées.
-Art. 6
+b) la législation sur les prestations complémentaires (PC) à l'assurance
+vieillesse et survivants (AVS) et à l'assurance-invalidité (AI);
+c) la situation familiale des personnes concernées.
+Art. 8
 Revenu déterminant
 1
-Le revenu déterminant le droit à la subvention est le revenu net avant les
-déductions personnelles (chiffre 24) du bordereau d'impôt de la période fiscale
-prise en compte, auquel s'ajoute le cinq pour cent de la fortune revalorisée
-nette. Les éléments de revenus et de fortune acquis à l'étranger sont pris en
-compte dans le calcul du revenu déterminant.
+Le revenu déterminant le droit au subside est le revenu net avant les
+déductions personnelles (chiffre 24) tel qu’il ressort du bordereau d'impôt de
+la période fiscale qui précède de deux ans l’année pour laquelle une réduction
+individuelle de primes est envisagée (année x – 2 ans), auquel s'ajoutent le
+cinq pour cent de la fortune revalorisée nette et les prestations en capital.
+Demeure réservée la période fiscale retenue en cas de demande spéciale au
+sens de l’article 12 de la présente ordonnance ou pour les personnes entamant
+une activité lucrative à l’issue d’une formation au sens de l’article 10 alinéa 4
+de la présente ordonnance.
 2
+Les éléments de revenus et de fortune acquis à l'étranger sont pris en compte
+dans le calcul du revenu déterminant.
+3
 La fortune revalorisée nette correspond à la fortune fiscale revalorisée brute
 diminuée des dettes et des déductions forfaitaires. La valeur des bâtiments est
 réévaluée sur la base d'un coefficient fixé par le Conseil d'Etat.
-3
-Les assurés ou familles dont la fortune revalorisée brute exc ède un montant
-fixé par le Conseil d'Etat n'ont pas droit aux subventions.
 4
-Sont déduites du revenu déterminant les pensions alimentaires versées en
-vertu du droit de la famille ou d'une convention et les prestations en capital.
+Les assurés ou familles dont la fortune revalorisée brute excède un montant
+fixé par le Conseil d'Etat n'ont pas droit au subside.
 5
-Pour les personnes imposées à la source, le revenu correspond au 80 pour
+Sont déduites du revenu déterminant les pensions alimentaires versées en
+vertu du droit de la famille ou d'une convention.
+6
+Les revenus de la fortune immobilière négatifs ne sont pas retenus pour la
+réduction de primes.
+
+832.105
+-4Pour les personnes imposées à la source, le revenu correspond au 80 pour
 cent du revenu brut soumis à l'impôt l'année précédente ou l'année en cours
 auquel s'ajoutent les éléments de fortune.
-Art. 7
+7
+
+Art. 9
 Personnes prises en compte
 1
-Sont inclus dans le calcul du droit des parents à la subvention les enfants
-jusqu'à l'âge de 20 ans.
+Sont inclus dans le calcul du droit des parents au subside les enfants jusqu'à
+l'âge de 20 ans.
 2
-Lorsque des personnes âgées de 18 à 20 ans n’ont pas le même domicile
-légal que leurs parents, une demande de subvention individuelle peut être déposée.
+Lorsque des personnes âgées de 18 à 20 ans n’ont pas le même domicile légal
+et fiscal que leurs parents, une demande de réduction individuelle des primes
+peut être déposée.
 3
 Lorsque deux époux vivent séparés sans enfants à charge, la limite de revenu
 pour personnes seules leur est appliquée et leur revenu déterminant est calculé
 individuellement.
 4
 Les époux sont considérés comme vivant séparés:
-a) en cas de séparation durable de droit;
-b) en cas de séparation de fait.
-Art. 8
-Détermination du droit à la subvention
+a) en cas de séparation de droit;
+b) en cas de séparation durable de fait.
+5
+En cas de garde partagée des enfants de parents divorcés, séparés ou
+concubins, la prise en considération des enfants est effectuée pour le parent
+qui a le revenu net imposable le plus élevé.
+Art. 10
+Détermination du droit au subside
 1
 Les dispositions applicables pour le calcul de l'impôt cantonal sont retenues
-pour la détermination du droit à la subvention, sous réserve des dispositions
-ci-après.
+pour la détermination du droit à la réduction individuelle des primes, sous
+réserve des dispositions prévues aux alinéas suivants.
 2
-La situation familiale au 1er janvier de l'année de subventionnement est déterminante. Le département se prononce sur des cas particuliers.
+La situation familiale déterminante est celle qui prévaut au 31 décembre
+précédant l'année pour laquelle une réduction individuelle de primes est
+envisagée.
 3
 Les changements dans la situation familiale ou personnelle intervenant en
 cours d'année sont pris en compte l'année suivante.
 4
-Si lors de la notification du droit à la subvention, le revenu pris en compte
-s'est modifié de façon essentielle et durable l’année précédente, le droit à la
-subvention est réexaminé.
+Si, lors de la notification du droit à une réduction individuelle des primes, le
+revenu pris en compte s'est modifié de façon essentielle et durable l’année
+précédente, par exemple pour les personnes entamant une activité lucrative à
+l’issue d’une formation, le droit à la réduction de primes est examiné d’après la
+période fiscale qui précède l’année du subside (année x – 1 an).
 5
-Dans le cas où le revenu déterminant a augmenté de façon essentielle et durable au cours de l'année de subventionnement, la subvention accordée reste
-acquise. Le droit aux subventions de l'année suivante est réexaminé.
-
-823.105
--46
-
-Lorsqu'un assuré transfère son domicile dans un autre canton, le droit au
-subventionnement des primes existe pour toute la durée de l'année civile
-considérée.
-
-Section 3: Organisation
-Art. 9
-Tâches incombant aux assureurs
-Les assureurs:
-- transmettent à la Caisse de compensation le bordereau des demandes pour
-ses assurés (support informatique) dans les délais fixés par le département;
-- reçoivent les subventions accordées à ses assurés, les portent en déduction
-des primes dues par ceux-ci pour l'année en cours et leur donnent le décompte;
-- remboursent les subventions qui ne peuvent pas être portées en déduction
-des primes de l'année en cours, notamment en raison de décès ou de départ
-à l'étranger. Une liste de ces cas doit être adressée en même temps que les
-subventions en retour au Service de la santé;
-- en cas de changement d'assureur en cours d'année, l'ancien assureur verse
-au nouvel assureur la part de subvention non utilisée.
-Art. 10
-Tâches incombant à la Caisse de compensation
-1
-La Caisse de compensation:
-- procède aux calculs permettant de définir les limites de revenus en fonction
-des primes moyennes régionales retenues pour adultes et pour enfants,
-compte tenu des moyens financiers à disposition;
-- établit les décisions sur la base des données fiscales et des limites de revenus fixées par le Conseil d'Etat;
-- examine les demandes spéciales prévues à l'article 15 ci-après;
-- notifie les décisions du département aux bénéficiaires;
-- prépare les bordereaux de paiement;
-- adresse aux assureurs la liste des bénéficiaires de subventions;
-- renseigne les assurés, les assureurs et les administrations communales;
-- établit le décompte des frais d'administration;
-- transmet au Service de la santé les renseignements nécessaires à l'établissement du rapport annuel de gestion.
-2
-Pour l'exécution de cette "autre tâche", au sens de l'article 63, alinéa 4, de la
-LAVS, l'Etat remboursera à la Caisse de compensation le montant des dépenses occasionnées.
-Art. 11
-Tâches incombant au Département de la santé
-Le Service de la santé exécute les tâches suivantes incombant au département;
-en particulier il:
-- informe les assurés conformément à l'article 19 ci-après;
-- détermine les primes moyennes régionales, après avoir consulté Santésuisse;
-- propose au Conseil d'Etat les primes moyennes régionales, les limites de
-revenus et l'échelle de subventionnement à retenir;
-- paie les subventions sur la base des bordereaux établis par la Caisse de
+Lorsque la situation financière de l’année précédant le subside s'écarte de 30
+pour cent ou plus du revenu déterminant au sens de l'article 8, il est possible,
+pour des motifs d'équité, sur demande motivée, de se fonder sur cette situation
+en calculant le revenu déterminant sur la base de la déclaration fiscale établie
+par le requérant l’année précédant l’année pour laquelle une réduction
+individuelle des primes est envisagée.
+6
+Lorsque la situation financière s’est fortement dégradée durant l’année du
+subside, l’autorité communale statue sur le droit à l’aide sociale. Pour ces
+personnes, le subside est octroyé sur la base de cette décision.
+7
+Dans le cas où le revenu déterminant a augmenté de façon essentielle et
+durable au cours de l'année pour laquelle une réduction individuelle des
+primes est octroyée, la réduction accordée reste acquise.
 
 832.105
--5compensation;
-- encaisse les subventions versées indûment;
-- effectue les avances de frais à la Caisse de compensation;
-- peut procéder à des contrôles auprès des assureurs sur les conditions d'octroi des subventions, ainsi que sur leur utilisation.
-Art. 12
-Obligation générale de renseigner
-Le bénéficiaire de subvention doit communiquer sans retard à la Caisse de
-compensation tout changement durable dans sa situation personnelle ou matérielle.
-Art. 13
-Modalités
+-5Lorsqu'un assuré transfère son domicile dans un autre canton, le droit à la
+réduction des primes existe pour toute la durée de l'année civile considérée,
+excepté pour les bénéficiaires de la prestation complémentaire AVS/AI et les
+bénéficiaires de l’aide sociale.
+8
+
+Art. 11
+Notification du droit à la réduction individuelle des primes
 1
-Les personnes ayant droit aux subventions sont déterminées préalablement
-chaque année par la Caisse de compensation sur la base des données fiscales.
+Les personnes satisfaisant aux conditions d’une réduction individuelle des
+primes reçoivent une décision relative à leur droit, rendue sur la base des
+données fiscales. Les intéressés doivent exercer ce droit auprès de la Caisse de
+compensation dans un délai impératif de cinq ans après la notification de la
+décision.
 2
-La Caisse de compensation adresse aux ayants droit les décisions accompagnées des attestations qui doivent être complétées. Les intéressés font valoir
-leur droit à la subvention en transmettant ces documents aux assureurs dans
-les délais fixés par le département.
-3
-Les assureurs présentent à la Caisse de compensation une liste de demandes
-des assurés qui ont fait valoir leur droit à la subvention. Sur la base de cette
-liste, la Caisse de compensation établit le bordereau de paiement.
-4
-Les assurés figurant au fichier fiscal ayant fait valoir une première fois leur
-droit à la subvention reçoivent les années suivantes une notification confirmant leur droit sans démarche particulière de leur part auprès de leurs assureurs. Cette disposition s'applique pour autant que l'assureur et les critères
-d'obtention de la subvention n'aient pas changé.
+Les personnes susceptibles de satisfaire aux conditions d’une réduction
+individuelle des primes n'ayant pas reçu de décision à ce sujet doivent
+présenter une requête motivée auprès de la Caisse de compensation, dans un
+délai impératif de cinq ans à compter du 31 décembre de l’année pour laquelle
+un subside aurait pu être versé.
+Art. 12
+Demandes spéciales
+1
+Les situations particulières sont traitées sur la base d’une demande spéciale
+motivée.
+2
+Les demandes spéciales concernent notamment:
+a) les changements de situation familiale au sens de l’article 10 alinéa 3 de la
+présente ordonnance;
+b) les modifications essentielles et durables du revenu au sens de l’article 10
+alinéa 5 de la présente ordonnance;
+c) les assurés âgés entre 18 et 20 ans n’ayant pas le même domicile fiscal et
+légal que leurs parents au sens de l’article 9 alinéa 2 de la présente
+ordonnance;
+d) le transfert de domicile en Valais pour les bénéficiaires de la prestation
+complémentaire AVS/AI et les bénéficiaires de l’aide sociale au sens de
+l’article 10 alinéa 8 de la présente ordonnance;
+e) les cas extraordinaires au sens de l’article 4 de la présente ordonnance.
+Art. 13
+Obligation générale de renseigner
+Le bénéficiaire d’une réduction individuelle des primes doit communiquer
+sans retard à la Caisse de compensation tout changement durable dans sa
+situation personnelle ou matérielle.
+
+Section 3:
+
+Organisation
+
 Art. 14
+Tâches incombant aux assureurs
+1
+Les assureurs transmettent à la Caisse de compensation les fichiers selon les
+dispositions prévues dans l’Ordonnance fédérale sur l’assurance-maladie
+(OAMal).
+2
+Lorsque l'employeur participe au paiement de la prime de l'assurance
+obligatoire des soins, l’assureur doit communiquer la prime effectivement à la
+charge de l'assuré.
+
+832.105
+-6Les subsides accordés aux assurés sont portés en déduction des primes dues.
+4
+Les assureurs accomplissent gratuitement les tâches qui leur sont dévolues au
+sens de la présente ordonnance, à savoir:
+a) ils reçoivent les subsides accordés à leurs assurés, les portent en déduction
+des primes dues par ceux-ci pour l'année en cours et leur donnent le
+décompte;
+b) ils remboursent les subsides qui ne peuvent pas être portés en déduction
+des primes de l'année en cours, notamment en raison d’un décès, d’un
+départ à l'étranger ou d’un service militaire de plus de 60 jours;
+c) ils transmettent, sur demande, les informations nécessaires pour le
+traitement de la réduction des primes au canton, notamment la liste
+nominative de l’ensemble de leurs assurés valaisans.
+3
+
+Art. 15
+Tâches incombant à la Caisse de compensation
+1
+La Caisse de compensation effectue les tâches suivantes:
+a) elle procède aux calculs permettant de définir les limites de revenus en
+fonction des primes de référence et compte tenu des moyens financiers à
+disposition;
+b) elle établit les décisions sur la base des données fiscales et des limites de
+revenus fixées par le Conseil d'Etat;
+c) elle examine les demandes spéciales prévues à l'article 12;
+d) elle notifie les décisions du département aux bénéficiaires;
+e) elle prépare les bordereaux de paiement des réductions individuelles de
+primes et du contentieux;
+f) elle informe les assureurs des bénéficiaires de subsides selon l’OAMal;
+g) elle renseigne les assurés, les assureurs et les administrations communales;
+h) elle établit le décompte de ses frais administratifs;
+i) elle transmet au Service de la santé les renseignements nécessaires à
+l'établissement du rapport annuel de gestion.
+2
+Pour l'exécution des tâches déléguées au sens de l’article 63 alinéa 4 LAVS,
+l'Etat rembourse à la Caisse de compensation le montant des dépenses
+occasionnées.
+Art. 16
+Tâches incombant au département
+Le Service de la santé exécute les tâches déléguées par le département; en
+particulier il:
+a) informe les assurés conformément à l'article 23 ci-après;
+b) propose au Conseil d'Etat les limites de revenus et l'échelle de
+subventionnement à retenir;
+c) paie les subsides sur la base des bordereaux établis par la Caisse de
+compensation;
+d) encaisse les subsides versés indûment;
+e) effectue les avances des frais administratifs à la Caisse de compensation;
+f) peut procéder à des contrôles auprès des assureurs sur les conditions
+d'octroi des subsides, ainsi que sur leur utilisation.
+Art. 17
 Frais administratifs
 1
 Les frais administratifs de la Caisse de compensation sont inclus dans les
 frais de fonctionnement du Service de la santé.
-2
-L'Etat fait à la Caisse de compensation des avances trimestrielles correspondant aux dépenses prévisibles. Le règlement final intervient en fin d'exercice, sur la base de la facture établie par la Caisse cantonale de compensation.
-Art. 15
-Cas particuliers
-Les personnes susceptibles de satisfaire aux conditions de subventionnement
-n'ayant pas reçu de décision de subventionnement doivent présenter une requête personnelle auprès de la Caisse de compensation dans les délais et selon
-les directives fixées par le département.
-Art. 16
-Modalités de versement des subventions
-1
-L'Etat verse par acomptes réguliers, en tenant compte des avances effectuées
-par la Confédération, les subventions aux assureurs qui en créditent leurs affiliés en déduction des primes de l'année en cours.
-2
-Les subventions qui ne pourront pas être portées en déduction des primes de
-l'année en cours, en raison notamment du décès, du départ à l'étranger d'un
-assuré ou d’un service militaire de plus de 60 jours, deviennent caduques et
-sont remboursables au canton.
-
-823.105
--6Art. 17
-Restitution des subventions
-1
-Les subventions indûment touchées, notamment par des déclarations fausses
-ou incomplètes, doivent être restituées par le bénéficiaire ou par ses héritiers.
-2
-La restitution ne sera toutefois pas exigée lorsque la personne était de bonne
-foi et lorsqu'elle lui imposerait une charge trop lourde.
-3
-La Caisse de compensation est chargée de gérer les demandes de restitution.
-Art. 18
-Responsabilité de tiers
-Les assureurs qui n'auront pas transmis dans les délais prévus les demandes
-des assurés pourront être appelés à verser la contrepartie de la subvention
-qu'auraient touchée les personnes faisant l'objet du retard dans la transmission
-des dossiers.
-
-Section 4: Dispositions diverses
-Art. 19
-Information
-1
-Le Service de la santé fait paraître au moins une fois par an dans la presse
-valaisanne et dans le Bulletin officiel les informations sur l'obligation d'assurance et sur les conditions d'obtention des subventions cantonales.
-2
-Au besoin, les administrations cantonales et communales ainsi que les assureurs fourniront gratuitement les renseignements complémentaires.
-Art. 20
-Voies de droit
-1
-Les décisions de subventionnement du département peuvent faire l'objet
-d'une réclamation auprès de ce même département dans les 30 jours à compter
-de leur notification.
-2
-Les décisions prises sur réclamation peuvent faire l'objet d'un recours auprès
-du Conseil d'Etat dans les 30 jours à compter de leur notification dans les
-formes prévues par la législation cantonale sur la procédure et la juridiction
-administratives.
-Art. 21
-Dispositions finales
-1
-Le département est chargé de l’application de la présente ordonnance.
-2
-La présente ordonnance abroge celle du 8 novembre 1995 sur le même objet;
-elle sera publiée au Bulletin officiel pour entrer en vigueur avec effet rétroactif au 1er janvier 2005.
-Ainsi adopté en Conseil d’Etat, à Sion, le 19 janvier 2005.
-Le président du Conseil d’Etat: Jean-René Fournier
-Le chancelier d’Etat: Henri v. Roten
 
 832.105
--7Intitulé et modification
-O concernant l’assurance-maladie obligatoire et
-les subventions cantonales du 19 janvier 2005
+-7L'Etat fait à la Caisse de compensation des avances trimestrielles
+correspondant aux dépenses prévisibles. Le règlement final intervient en fin
+d'exercice, sur la base de la facture établie par la Caisse de compensation.
+2
+
+Art. 18
+Modalités de versement des subsides
 1
-modification du 19 octobre 2005: n.t.: art. 4
-a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+L'Etat verse par acomptes réguliers les subsides aux assureurs qui en
+créditent leurs affiliés en déduction des primes de l'année en cours.
+2
+La Caisse de compensation doit être informée, en cours d’année, des subsides
+qui ne peuvent pas être portés en déduction des primes de l'année en cours, en
+raison notamment d’un décès, d’un départ à l'étranger d'un assuré ou d’un
+service militaire de plus de 60 jours, conformément aux dispositions figurant
+dans l’OAMal.
+Art. 19
+Restitution des subsides
+1
+Les subsides indûment touchés, notamment après avoir communiqué des
+indications fausses ou incomplètes ou omis de signaler un changement
+important dans la situation personnelle ou matérielle, doivent être restitués par
+le bénéficiaire ou ses héritiers.
+2
+La restitution ne sera toutefois pas exigée lorsque la personne concernée était
+de bonne foi et qu’il en résulterait une charge trop lourde pour elle.
+3
+La Caisse de compensation est chargée de gérer les demandes de restitution,
+en collaboration avec le Service de la santé.
 
-Publication
+Section 4:
 
-BO No 4/2005
-BO No. 44/2005
+Non-paiement des primes et gestion du contentieux
 
-Entrée en
-vigueur
-1.1.2005
-1.1.2006
+Art. 20
+Autorité compétente
+En matière de non-paiement des primes et de gestion du contentieux, le
+Service de la santé publique est l’autorité cantonale compétente.
+Art. 21
+Principes et procédure
+1
+Les dispositions en matière de non-paiement des primes et de gestion du
+contentieux s’appliquent à tous les assurés domiciliés dans le canton du Valais
+au moment de la délivrance de l’acte de défaut de biens, et ayant une
+couverture d’assurance obligatoire des soins auprès d’un assureur suisse
+reconnu.
+2
+Le département précise, par voie de directives, les principes et la procédure
+en matière de prise en charge des arriérés de primes, de participations aux
+coûts, d’intérêts moratoires et de frais de l’office des poursuites. Les directives
+définissent notamment:
+a) les personnes ne devant pas faire l’objet de poursuites;
+b) les modalités des annonces relatives aux poursuites;
+c) les modalités des annonces relatives aux actes de défaut de biens;
+d) les titres considérés comme équivalents à un acte de défaut de biens;
+e) l’attribution rétroactive d’un subside;
+f) les modalités de paiement entre les assureurs et le canton;
+g) le contenu du décompte et du rapport de l’organe de révision externe de
+l’assureur relatifs au contentieux.
+
+832.105
+-8Art. 22
+Financement
+1
+Une fois les procédures de recouvrement menées à terme par les assureurs, le
+Service de la santé publique prend en charge les créances liées au contentieux,
+conformément aux dispositions fédérales.
+2
+Les assureurs doivent poursuivre séparément les créances liées à l’assurance
+obligatoire des soins et celles liées à l’assurance complémentaire.
+3
+Le Service de l’action sociale et les communes interviennent en tant
+qu'autorités d'assistance conformément à la législation sur l'aide sociale pour
+la prise en charge de la part de prime excédant la prime de référence ainsi que
+pour les participations aux coûts arriérés, y compris les intérêts de retard et les
+frais de poursuites.
+4
+Le Service de la santé publique facture ces prestations au Service de l’action
+sociale, sur la base d’un taux forfaitaire défini par le Conseil d’Etat, qui est
+chargé de les répartir entre les communes, en application de la loi sur
+l'harmonisation du financement des régimes sociaux et d'insertion
+socio-professionnelle.
+
+Section 5:
+
+Dispositions diverses
+
+Art. 23
+Information
+1
+Le Service de la santé fait paraître au moins une fois par an dans le Bulletin
+officiel les informations sur l'obligation d'assurance et sur les conditions
+d'obtention des réductions individuelles de primes.
+2
+Au besoin, les administrations cantonales et communales ainsi que les
+assureurs fournissent gratuitement les renseignements complémentaires.
+Art. 24
+Voies de droit
+1
+Les décisions de réduction individuelle de primes peuvent faire l'objet d'une
+réclamation auprès du département, dans les 30 jours à compter de leur
+notification.
+2
+Les décisions prises sur réclamation peuvent faire l'objet d'un recours auprès
+du Conseil d'Etat dans les 30 jours à compter de leur notification, dans les
+formes prévues par la législation cantonale sur la procédure et la juridiction
+administrative.
+Art. 25
+Dispositions transitoires et finales
+1
+L’ordonnance concernant l’assurance-maladie obligatoire et les subventions
+cantonales du 19 janvier 2005 est abrogée.
+2
+Les procédures qui visent à établir l’existence d’un droit à une réduction
+individuelle des primes ou l’étendue de ce droit avant le 31 décembre 2011
+sont traitées en exécution de l’ancien droit, soit de l’ordonnance concernant
+l’assurance-maladie obligatoire et les subventions cantonales du 19 janvier
+2005.
+3
+Le département est chargé de l’application de la présente ordonnance.
+4
+La présente ordonnance est publiée au Bulletin officiel et entre en vigueur le
+1er janvier 2012.
+
+832.105
+-9Ainsi adopté en Conseil d’Etat, à Sion, le 16 novembre 2011.
+Le président du Conseil d’Etat: Jacques Melly
+Le chancelier d’Etat: Philipp Spörri
+
+Powered by TCPDF (www.tcpdf.org)
