@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.11"
 title: "Gemeindegesetz"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/122894/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/122918/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22123"
 format: "pdf"
 ---
@@ -1648,11 +1648,15 @@ l'urbanisation, ainsi que leur harmonisation mutuelle,
 
 b
 
-l'encouragement des activités culturelles à l'échelle régionale, et
+l'encouragement des activités culturelles à l'échelle régionale, [Teneur du 15. 5. 2011]
 
 c
 
-les tâches régionales découlant de la législation sur la politique régionale.
+les tâches régionales découlant de la législation sur la politique régionale,
+
+d
+
+le conseil en matière d'énergie. [Introduite le 15. 5. 2011]
 
 2 La loi peut attribuer d'autres tâches obligatoires aux conférences régionales.
 
@@ -1725,7 +1729,6 @@ les commissions, dans la mesure où elles ont un pouvoir décisionnel.
 2 L'assemblée régionale désigne un président ou une présidente. Les autres membres du directoire sont
 
 des personnes siégeant à l'assemblée régionale.
-
 3 Au sein de la conférence régionale de Biel/Bienne-Seeland-Jura bernois, les débats ont lieu en
 
 allemand (ou en dialecte) et en français; ils sont traduits simultanément dans l'autre langue. Les
@@ -1811,6 +1814,7 @@ commune située hors du périmètre de la conférence régionale. [Teneur du 24.
 4 Le transfert de compétences décisionnelles aux commissions requiert une base dans le règlement
 
 d'organisation. [Anciens alinéas 3 et 4]
+
 5 En cas de besoin, les commissions peuvent instituer des sections (sous-commissions) et faire appel à
 
 des tiers (représentations du canton et des régions voisines, spécialistes, etc.). Les tiers ne disposent pas
@@ -1901,6 +1905,7 @@ l'édiction ou la modification du règlement d'organisation.
 référendum des autorités.
 Art. 151 [Introduit le 17. 6. 2007]
 Initiative populaire et initiative des autorités
+
 1 Cinq pour cent du corps électoral ou vingt pour cent des communes peuvent exiger par le biais d'une
 
 initiative
@@ -1976,6 +1981,7 @@ communes. Elles peuvent se constituer une fortune nette. [Teneur du 24. 3. 2010]
 par analogie. [Teneur du 24. 3. 2010]
 Art. 155 [Introduit le 17. 6. 2007]
 Financement et répartition des coûts
+
 1 Les frais administratifs liés à la gestion d'une conférence régionale sont répartis entre les communes
 
 membres en fonction de leur importance démographique.
@@ -2036,8 +2042,8 @@ Adaptation des prescriptions communales
 
 l'entrée en vigueur de la réglementation. S'agissant des mandats au sein du conseil communal exercés à
 titre principal ou, s'ils occasionnent une charge de travail comparable, à titre accessoire, les communes
-adaptent leurs prescriptions dans un délai de trois ans. [Introduit le 23. 6. 2004]
 
+adaptent leurs prescriptions dans un délai de trois ans. [Introduit le 23. 6. 2004]
 Art. 161 [Anciens articles 137 à 142]
 Prescriptions du Conseil-exécutif
 1 Le Conseil-exécutif édicte les prescriptions nécessaires à l'exécution de la présente loi.
@@ -2086,7 +2092,9 @@ Les actes législatifs suivants sont modifiés:
 1. Loi du 5 mai 1980 sur les droits politiques (LDP) [RSB 141.1]
 2. Loi du 19 mars 1992 sur l'école obligatoire (LEO) [RSB 432.210]
 3. Loi du 16 novembre 1989 sur la protection de l'air [RSB 823.1]
-4. Loi du 9 septembre 1975 sur le maintien de locaux d'habitation [RSB 853.1]
+4. Loi du 9 septembre 1975 sur le maintien de locaux d'habitation [RSB 853.1, n'est plus valable;
+ROB 10–73]
+
 5. Loi du 23 juin 1993 portant introduction de la loi fédérale sur l'assurance-vieillesse et survivants
 (LiLAVS) [RSB 841.11]
 6. Loi du 16 novembre 1989 sur les prestations complémentaires à l'assurance-vieillesse,
@@ -2124,9 +2132,9 @@ f
 décret du 9 janvier 1919 concernant le pouvoir répressif des communes.
 
 Art. 164 [Anciens articles 137 à 142]
+
 Entrée en vigueur
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
-
 Berne, 16 mars 1998
 Au nom du Grand Conseil,
 le président: Seiler
@@ -2174,3 +2182,6 @@ ROB 09–147 (art. 99); L sur l'organisation des autorités judiciaires et du Mi
 vigueur dès le 1. 1. 2011 [ [ACE no 591 du 21. 4. 2010; ROB 10–44]]
 24.3.2010 L
 ROB 10–75; en vigueur dès le 1. 11. 2010
+15.5.2011 L
+
+ROB 11–91 (art. 73); L cantonale sur l'énergie (LCEn); en vigueur dès le 1. 1. 2012

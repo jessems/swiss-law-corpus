@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.11"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/122894/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/122918/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22123"
 format: "pdf"
 ---
@@ -643,7 +643,7 @@ d
 
 die Einzelheiten des Wahlverfahrens.
 
-3.9 Ausstand, Protokoll, Rügepflicht [ [Titel Fassung vom 10. 4. 2008]]
+3.9 Ausstand, Protokoll, Rügepflicht [Titel Fassung vom 10. 4. 2008]
 Art. 47
 Ausstand
 1 Wer an einem Geschäft unmittelbar persönliche Interessen hat, ist bei dessen Behandlung
@@ -1632,12 +1632,16 @@ Abstimmung,
 
 b
 
-die regionale Kulturförderung und
+die regionale Kulturförderung,
 
 c
 
 die Erfüllung der regionalen Aufgaben nach den Vorgaben der Gesetzgebung über die
 Regionalpolitik.
+
+d
+
+die Energieberatung. [Eingefügt am 15. 5. 2011]
 
 2 Durch Gesetz können den Regionalkonferenzen weitere obligatorische Aufgaben übertragen werden.
 
@@ -1720,8 +1724,8 @@ Regionalkonferenzen unterliegen der Genehmigung durch die zuständige kantonale 
 5 Die amtlichen Bekanntmachungen der Regionalkonferenzen werden in den amtlichen Anzeigern
 
 veröffentlicht. [Eingefügt am 24. 3. 2010]
-Art. 145 [Eingefügt am 17. 6. 2007]
 
+Art. 145 [Eingefügt am 17. 6. 2007]
 Regionalversammlung
 1. Zusammensetzung, Weisungsrecht
 1 In der Regionalversammlung nehmen die Gemeinderatspräsidentinnen und die
@@ -1969,11 +1973,11 @@ werden auf die Gemeinden nach Massgabe ihrer Einwohnerzahl verteilt.
 3 Der Kanton gewährt angemessene Beiträge an die Verwaltungskosten der Regionalkonferenzen in
 
 Form von Grundbeiträgen und zusätzlichen Pro-Kopf-Beiträgen. Die Übersetzungskosten der
+
 Regionalkonferenz Biel/Bienne-Seeland-Jura bernois werden durch erhöhte Beiträge entschädigt.
 4 Die besondere Gesetzgebung regelt die Kostenverteilung und die Ausrichtung von Staatsbeiträgen an
 
 Vorhaben im Bereich der obligatorischen Aufgaben.
-
 5 Das Reglement legt die Finanzierung und Kostenverteilung im Bereich der von den Gemeinden
 
 übertragenen weiteren Aufgaben fest.
@@ -2026,6 +2030,7 @@ Höchstaltersgrenzen (Art. 35 Abs. 4) gilt ab dem Zeitpunkt des Inkrafttretens. 
 im Hauptamt oder im Nebenamt mit einer vergleichbaren Belastung besteht jedoch eine Übergangsfrist
 von drei Jahren zur Anpassung der Vorschriften. [Eingefügt am 23. 6. 2004]
 Art. 161 [Die Artikel 159 bis 164 entsprechen den bisherigen Artikeln 137 bis 142]
+
 Vorschriften des Regierungsrates
 1 Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes nötigen Vorschriften.
 2 Er erlässt namentlich Vorschriften über
@@ -2072,7 +2077,7 @@ Folgende Erlasse werden geändert:
 1. Gesetz vom 5. Mai 1980 über die politischen Rechte [BSG 141.1]
 2. Volksschulgesetz vom 19. März 1992 [BSG 432.210]
 3. Gesetz vom 16. November 1989 zur Reinhaltung der Luft [BSG 823.1]
-4. Gesetz vom 9. September 1975 über die Erhaltung von Wohnraum [BSG 853.1]
+4. Gesetz vom 9. September 1975 über die Erhaltung von Wohnraum [nicht mehr gültig; BAG 10–73]
 5. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Alters- und
 Hinterlassenenversicherung [BSG 841.11]
 6. Gesetz vom 16. November 1989 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und
@@ -2116,8 +2121,8 @@ Dekret vom 9. Januar 1919 über das Busseneröffnungsverfahren in den Gemeinden.
 Art. 164 [Die Artikel 159 bis 164 entsprechen den bisherigen Artikeln 137 bis 142]
 Inkrafttreten
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
-Bern, 16. März 1998
 
+Bern, 16. März 1998
 Im Namen des Grossen Rates
 Der Präsident: Seiler
 Der Staatsschreiber: Nuspliger
@@ -2160,3 +2165,5 @@ Baugesetz, BAG 09–64 (II.), in Kraft am 1. 9. 2009
 am 1. 1. 2011
 24.3.2010 G
 BAG 10–75, in Kraft am 1. 11. 2010
+15.5.2011 G
+Kantonales Energiegesetz, BAG 11–91 (Art. 73), in Kraft am 1. 1. 2012
