@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.11"
 title: "Kulturförderungsgesetz"
 lang: "fr"
-version: "2009-05-01"
-source: "https://www.lexfind.ch/tolv/117746/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/117750/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21405"
 format: "pdf"
 ---
@@ -76,43 +76,9 @@ la mise en œuvre de mesures répondant aux besoins spécifiques des nomades. [I
 II. Tâches particulières liées à l'encouragement des activités culturelles [Titre selon teneur du 27. 6.
 1995]
 
-Art. 5 [Teneur du 27. 6. 1995]
+Art. 5 à 5c
 
-1. Ecoles de musique, conservatoires et écoles de musique à buts spéciaux
-a Principe, reconnaissance [Teneur du 27. 6. 1995]
-1 Les écoles de musique, les conservatoires et les écoles de musique à buts spéciaux reconnus par le
-
-canton font partie intégrante des institutions de formation régionales et cantonales. Le canton et les
-communes participent au financement de ces écoles et conservatoires.
-2 Le canton statue sur la reconnaissance des institutions précitées. Le Grand Conseil définit les conditions
-
-de reconnaissance de ces institutions par voie de décret.
-Art. 5a [Introduit le 27. 6. 1995]
-b Ecoles de musique
-1 La participation au financement des écoles de musique reconnues incombe aux communes. Le canton
-
-subventionne les frais déterminants à raison de 20 pour cent. [Teneur du 27. 11. 2000]
-2 Les communes définissent les principes présidant à l'exploitation des écoles de musique dans les limites
-
-fixées par les conditions de reconnaissance.
-Art. 5b [Introduit le 27. 6. 1995]
-c Conservatoires et écoles de musique à buts spéciaux
-1 La participation au financement des conservatoires et des écoles de musique à buts spéciaux reconnus
-
-incombe au canton. Les communes-sièges subventionnent les frais non couverts par les recettes propres
-jusqu'à concurrence de 20 pour cent pour les conservatoires et de 25 pour cent pour les écoles de
-musique à buts spéciaux.
-2 Le Conseil-exécutif définit les principes présidant à l'exploitation des conservatoires et des écoles de
-
-musique à buts spéciaux dans les limites fixées par les conditions de reconnaissance.
-Art. 5c [Introduit le 27. 6. 1995]
-d Dispositions d'exécution
-1 Le Grand Conseil fixe les dispositions de détail par voie de décret. Il peut déléguer la réglementation de
-
-certains domaines au Conseil-exécutif.
-2 Les subventions octroyées par les communes sur la base du décret constituent des dépenses liées. Les
-
-subventions octroyées par le canton sont autorisées exclusivement par le Conseil-exécutif.
+... [Abrogés le 8. 6. 2011]
 Art. 6 [Teneur du 27. 6. 1995]
 2. Dispositions sur les mesures d'encouragement [Teneur du 27. 6. 1995]
 Le Conseil-exécutif fixe par voie d'ordonnance les dispositions générales régissant les mesures
@@ -138,7 +104,6 @@ Art. 8
 4. Coordination, information, documentation
 Le canton [Teneur du 27. 6. 1995] assure la coordination judicieuse des efforts culturels en tenant compte
 de la variété de la vie culturelle; il assure aussi l'information et la documentation sur les problèmes
-
 culturels à l'intérieur et à l'extérieur du canton. Il transmet aux communes, à d'autres institutions culturelles
 et au public des suggestions qui revêtent de l'importance pour l'ensemble du canton.
 Art. 9
@@ -169,6 +134,7 @@ promises ne peuvent être réduites en vertu de la législation sur les subventi
 
 Art. 12 [Teneur du 27. 6. 1995]
 2. Conditions
+
 1 En règle générale, le canton subordonne l'octroi de subventions à des prestations appropriées des
 
 communes, d'autres collectivités et de particuliers, et à des prestations appropriées des bénéficiaires des
@@ -196,7 +162,6 @@ a Principe
 
 canton et ponctuellement d'autres corporations de droit public assurent conjointement le financement des
 institutions culturelles importantes des communes centrales des régions (responsables du financement).
-
 2 Les institutions culturelles et les responsables du financement forment ensemble des conférences
 
 culturelles régionales.
@@ -283,7 +248,6 @@ résilier le contrat qu'à la demande d'au moins deux tiers des communes périph
 des subventions, pour autant qu'ils représentent au moins trois quarts de la population desdites
 communes.
 Art. 13f [Introduit le 27. 6. 1995]
-
 e Approbation par le Grand Conseil
 1 Si les responsables du financement adhèrent au contrat, mais que le nombre de communes
 
@@ -363,30 +327,15 @@ A moins de dispositions contraires, l'accomplissement des tâches attribuées au
 l'instruction publique, le cas échéant en collaboration avec d'autres Directions intéressées.
 Art. 15
 2. Groupes de travail, spécialistes
-
 Le Conseil-exécutif peut, de cas en cas et sur proposition de la Direction de l'instruction publique,
 constituer des groupes de travail ou faire appel à des experts. Des groupes de spécialistes institués sur la
 base de l'article 2, 2e alinéa, sont à la disposition de l'administration en tant qu'organes consultatifs.
 VI. Dispositions finales
-Art. 16
+Art. 16 [Teneur du 8. 6. 2011]
 1. Textes d'application
 a du Grand Conseil [Teneur du 27. 6. 1995]
-Le Grand Conseil, fixe par voie de décret: [Teneur du 27. 6. 1995]
-a
-
-les dispositions sur les institutions publiques destinées à développer la vie culturelle (art. 2, 2e
-al.);
-
-b
-
-des dispositions concernant les écoles de musique, les conservatoires et les écoles de musique
-à buts spéciaux ainsi que les subventions cantonales et communales correspondantes (art. 5 à 5
-c); [Teneur du 27. 6. 1995]
-
-c
-
-... [Abrogé le 27. 6. 1995]
-
+Le Grand Conseil fixe par voie de décret les dispositions sur les institutions publiques destinées à
+développer la vie culturelle (art. 2, al. 2).
 Art. 17 [Teneur du 27. 6. 1995]
 b du Conseil-exécutif [Teneur du 27. 6. 1995]
 Le Conseil-exécutif fixe par voie d'ordonnance les dispositions nécessaires à l'exécution de la présente
@@ -401,6 +350,7 @@ vigueur dès 1. 1. 1980), l'article 5 et l'article 7, 2e alinéa. ACE No 3641 du
 l'article 5 avec effet rétroactif au 1. 1. 1985] après son adoption à une date que fixera le Conseil-exécutif.
 
 Berne, 11 février 1975
+
 Au nom du Grand Conseil,
 le président: Meyer
 le chancelier p. s.: Rentsch
@@ -420,5 +370,6 @@ dès le 1. 1. 2002
 17.6.2007 L
 ROB 07–103 (II.); L sur les communes (LCo); en vigueur dès le 1. 1. 2008
 8.9.2008 L
-
 ROB 09–22; en vigueur dès le 1. 5. 2009
+8.6.2011 L
+ROB 11–115 (art. 21); L sur les écoles de musique (LEMu); en vigueur dès le 1. 1. 2012
