@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410"
 title: "Bundesgesetz vom 4. Oktober 1991 über das bäuerliche Bodenrecht (BGBB)"
 short: "BGBB"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1410_1410_1410-20110101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1410_1410_1410-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 211.412.11
 
 (BGBB)
-vom 4. Oktober 1991 (Stand am 1. Januar 2011)
+vom 4. Oktober 1991 (Stand am 1. Januar 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 22ter, 31octies und 64 der Bundesverfassung1, 2
@@ -349,8 +349,8 @@ Ansprüche die Nutzniessung an einer Wohnung oder ein Wohnrecht eingeräumt
 13
 
 Eingefügt durch Ziff. II des BG vom 20. März 1998 (AS 2000 2042; BBl 1996 III 513).
-Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4123; BBl 2002 4721).
+Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4123; BBl 2002 4721).
 Eingefügt durch Anhang Ziff. 9 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
 seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 
@@ -1330,7 +1330,7 @@ Verbesserung unzweckmässiger Grenzen mitwirken.
 höchstens fünf Aren fordern, wenn dadurch die Grenze eine wesentliche Verbesserung erfährt.
 
 3. Titel:
-Öffentlichrechtliche Beschränkungen des Verkehrs
+Öffentlich-rechtliche Beschränkungen des Verkehrs
 mit landwirtschaftlichen Gewerben und Grundstücken
 1. Kapitel:
 Realteilung landwirtschaftlicher Gewerbe und Zerstückelung
@@ -1366,8 +1366,8 @@ Art. 59
 
 Ausnahmen
 
-Das Realteilungs- und das Zerstückelungsverbot gilt nicht für eine Abtrennung oder
-Teilung:
+Das Realteilungs- und das Zerstückelungsverbot gelten nicht für eine Abtrennung
+oder Teilung:
 a.
 
 im Rahmen einer Bodenverbesserung, bei der eine Behörde mitwirkt;
@@ -1918,23 +1918,29 @@ Institution, die das Darlehen verbürgt oder verzinst, oder der Behörde, die es
 2 Dient das Darlehen der Finanzierung von Betriebsinventar, so ist eine Rückzah-
 
 lungsfrist festzusetzen, die der Abschreibungsdauer der finanzierten Sache entspricht.
-3 Ist ein zurückbezahltes Darlehen durch einen Schuldbrief oder eine Gült gesichert
+3 Ist ein zurückbezahltes Darlehen durch einen Schuldbrief oder eine Gült (Art. 33a
 
-und werden diese nicht als Sicherheit für ein neues Darlehen nach den Artikeln 76
-und 77 verwendet, so muss der Gläubiger dafür sorgen, dass die Pfandsumme,
-soweit sie die Belastungsgrenze übersteigt, im Grundbuch und auf dem Pfandtitel
-geändert oder gelöscht wird. Personen oder Institutionen, die das Darlehen verbürgen oder verzinsen, und die Behörde, die es geprüft hat, sind berechtigt, zu diesem
-Zweck beim Grundbuchamt die Löschung zu beantragen.
-4 Der Pfandtitel darf dem Schuldner nicht herausgegeben werden, bevor die Erfor-
+SchlT ZGB58) gesichert und werden diese nicht als Sicherheit für ein neues Darlehen nach den Artikeln 76 und 77 verwendet, so muss der Gläubiger dafür sorgen,
+dass die Pfandsumme, soweit sie die Belastungsgrenze übersteigt, im Grundbuch
+und auf dem Pfandtitel geändert oder gelöscht wird. Personen oder Institutionen, die
+das Darlehen verbürgen oder verzinsen, und die Behörde, die es geprüft hat, sind
 
-dernisse nach Absatz 3 erfüllt sind.
+58
+
 28
+
+SR 210
 
 Bäuerliches Bodenrecht
 
-Art. 79
-
 211.412.11
+
+berechtigt, zu diesem Zweck beim Grundbuchamt die Änderung oder Löschung zu
+beantragen.59
+4 Der Pfandtitel darf dem Schuldner nicht herausgegeben werden, bevor die Erfor-
+
+dernisse nach Absatz 3 erfüllt sind.
+Art. 79
 
 Anerkennung von Genossenschaften, Stiftungen und
 kantonalen Institutionen
@@ -1983,6 +1989,17 @@ gen über die Anerkennung von Genossenschaften und Stiftungen.
 verpflichtet, dem Eidgenössischen Justiz- und Polizeidepartement regelmässig über
 ihre Geschäftstätigkeit Bericht zu erstatten.
 
+59
+
+Fassung gemäss Ziff. II 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere
+Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+
+29
+
+211.412.11
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
 5. Titel: Verfahren, Rechtsschutz
 1. Kapitel: Verfahrensvorschriften
 1. Abschnitt: Allgemeine Bestimmungen
@@ -1997,13 +2014,7 @@ oder Schätzung des Ertragswerts ist bei der kantonalen Behörde einzureichen.
 
 Erteilung einer Bewilligung oder den Erlass einer Feststellungsverfügung derjenige
 Kanton zuständig, in dem sich der wertvollere Teil befindet.
-
-29
-
-211.412.11
 Art. 81
-
-Ergänzungs- und Ausführungserlasse zum ZGB
 
 Behandlung durch den Grundbuchverwalter
 
@@ -2025,7 +2036,7 @@ Bewilligungspflicht und allenfalls über das Gesuch entschieden ist.
 Grundbuchverwalter setzt eine Frist von 30 Tagen zur Einreichung eines
 Gesuchs um einen Entscheid über die Bewilligungspflicht oder um Bewilligungserteilung. Läuft die Frist unbenutzt ab oder wird die Bewilligung verweigert, so weist
 er die Anmeldung ab.
-Art. 8258
+Art. 8260
 
 Art. 83
 
@@ -2040,17 +2051,23 @@ kantonalen Aufsichtsbehörde (Art. 90 Bst. b), dem Pächter sowie Kaufs-, Vorkau
 3 Gegen die Verweigerung der Bewilligung können die Vertragsparteien, gegen die
 
 Erteilung der Bewilligung die kantonale Aufsichtsbehörde, der Pächter sowie
+60
+
+30
+
+Aufgehoben durch Anhang Ziff. 3 des Gerichtsstandsgesetzes vom 24. März 2000
+(AS 2000 2355; BBl 1999 2829).
+
+Bäuerliches Bodenrecht
+
+211.412.11
+
 Kaufs-, Vorkaufs- oder Zuweisungsberechtigte bei der kantonalen Beschwerdeinstanz (Art. 88) Beschwerde führen.
 Art. 84
 
 Feststellungsverfügung
 
 Wer ein schutzwürdiges Interesse hat, kann von der Bewilligungsbehörde insbesondere feststellen lassen, ob:
-
-58
-
-30
-
 a.
 
 ein landwirtschaftliches Gewerbe oder Grundstück dem Realteilungsverbot,
@@ -2061,19 +2078,12 @@ b.
 der Erwerb eines landwirtschaftlichen Gewerbes oder Grundstücks bewilligt
 werden kann.
 
-Aufgehoben durch Anhang Ziff. 3 des Gerichtsstandsgesetzes vom 24. März 2000
-(AS 2000; BBl 1999 2829).
-
-Bäuerliches Bodenrecht
-
 Art. 85
-
-211.412.11
 
 Änderung eines Nutzungsplanes
 
 Wird bei der Überprüfung eines Nutzungsplanes im Sinne von Artikel 21 Absatz 2
-des Raumplanungsgesetzes vom 22. Juni 197959 auch ein landwirtschaftliches
+des Raumplanungsgesetzes vom 22. Juni 197961 auch ein landwirtschaftliches
 Gewerbe oder Grundstück erfasst, so kann ein hängiger Prozess oder ein hängiges
 Verfahren auf Antrag eines Beteiligten bis zur Neufestsetzung der Nutzungszone,
 längstens aber für fünf Jahre, eingestellt werden.
@@ -2105,14 +2115,25 @@ Schätzung des Ertragswerts
 
 Berechtigten geschätzt. Bei geplanten Bauten oder Anlagen kann die Behörde eine
 vorläufige Schätzung vornehmen.
-1bis Wer berechtigt ist, die Schätzung des Ertragswerts zu verlangen, kann beantragen, dass das Inventar mit seinem Nutzwert geschätzt wird.60
+1bis Wer berechtigt ist, die Schätzung des Ertragswerts zu verlangen, kann beantragen, dass das Inventar mit seinem Nutzwert geschätzt wird.62
+
+61
+62
+
+SR 700
+Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4123; BBl 2002 4721).
+
+31
+
+211.412.11
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
 2 Der Ertragswert kann auch von einem Experten geschätzt werden; eine solche
 
 Schätzung ist verbindlich, wenn die Behörde sie genehmigt hat.
 3 Die Schätzung des Ertragswerts können verlangen:
-
-59
-60
 
 a.
 
@@ -2130,26 +2151,16 @@ oder wenn sich der Wert des Grundstücks oder Gewerbes infolge von Naturereignis
 Fläche, Neu- oder Umbauten, Abbruch oder Stilllegung eines Gebäudes,
 Zweckentfremdung oder ähnlicher Umstände geändert hat.
 
-SR 700
-Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4123; BBl 2002 4721).
-
-31
-
-211.412.11
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
 4 Die Behörde teilt dem Eigentümer, dem Antragsteller und dem Grundbuchamt den
 
 neuen Ertragswert mit; dabei muss sie auch angeben, welche Beträge auf den Wert
 der nichtlandwirtschaftlichen Teile entfallen. Sie gibt zudem den Nutzwert des
-Inventars an, wenn dieser geschätzt worden ist.61
+Inventars an, wenn dieser geschätzt worden ist.63
 
 2. Kapitel: Rechtsschutz
 Art. 88
 
-…62
+…64
 
 1 Gegen eine Verfügung aufgrund dieses Gesetzes (Art. 80 Abs. 1 und Art. 87) kann
 
@@ -2160,39 +2171,22 @@ erhoben werden.
 zeidepartement mitzuteilen.
 3 Im Übrigen richtet sich der Rechtsschutz nach den allgemeinen Bestimmungen
 
-über die Bundesrechtspflege.63
-Art. 8964
+über die Bundesrechtspflege.65
+Art. 8966
 
 Beschwerde an das Bundesgericht
 
 Letztinstanzliche kantonale Beschwerdeentscheide unterliegen der Beschwerde in
-öffentlich-rechtlichen Angelegenheiten nach den Artikeln 82–89 des Bundesgerichtsgesetzes vom 17. Juni 200565.
-
-6. Titel: Schlussbestimmungen
-1. Kapitel: Vollzug
-Art. 90
-
-Zuständigkeit der Kantone
-
-1 Die Kantone bezeichnen die Behörden, die zuständig sind:
-
-61
-62
-
+öffentlich-rechtlichen Angelegenheiten nach den Artikeln 82–89 des Bundesgerichtsgesetzes vom 17. Juni 200567.
 63
-
 64
+
 65
 
+66
+67
+
 32
-
-a.
-
-eine Bewilligung nach den Artikeln 60, 63, 64 und 65 zu erteilen;
-
-b.
-
-Entscheide der Bewilligungsbehörde gemäss Artikel 83 Absatz 3 anzufechten (Aufsichtsbehörde);
 
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4123; BBl 2002 4721).
@@ -2206,6 +2200,22 @@ SR 173.110
 Bäuerliches Bodenrecht
 
 211.412.11
+
+6. Titel: Schlussbestimmungen
+1. Kapitel: Vollzug
+Art. 90
+
+Zuständigkeit der Kantone
+
+1 Die Kantone bezeichnen die Behörden, die zuständig sind:
+
+a.
+
+eine Bewilligung nach den Artikeln 60, 63, 64 und 65 zu erteilen;
+
+b.
+
+Entscheide der Bewilligungsbehörde gemäss Artikel 83 Absatz 3 anzufechten (Aufsichtsbehörde);
 
 c.
 
@@ -2227,7 +2237,7 @@ f.
 
 2 Kantonale Erlasse, die sich auf dieses Gesetz stützen, müssen dem Eidgenössi-
 
-schen Justiz- und Polizeidepartement zur Kenntnis gebracht werden.66
+schen Justiz- und Polizeidepartement zur Kenntnis gebracht werden.68
 Art. 91
 
 Zuständigkeit des Bundes
@@ -2235,7 +2245,7 @@ Zuständigkeit des Bundes
 1 Der Bundesrat erlässt die Vollzugsbestimmungen zu den Artikeln 10 Absatz 2 und
 
 86 Absatz 2.
-2 …67
+2 …69
 3 Das Eidgenössische Justiz- und Polizeidepartement entscheidet über die Anerken-
 
 nung von Genossenschaften und Stiftungen des Privatrechts und von kantonalen
@@ -2246,41 +2256,37 @@ Art. 92
 
 Änderung bisherigen Rechts
 
-…68
+…70
 Art. 93
 
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 
-66
-67
 68
 69
 70
-
-a.
-
-das Bundesgesetz vom 12. Juni 195169 über die Erhaltung des bäuerlichen
-Grundbesitzes;
-
-b.
-
-das Bundesgesetz vom 12. Dezember 194070 über die Entschuldung landwirtschaftlicher Heimwesen.
 
 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4123; BBl 2002 4721).
 Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. Jan. 2004
 (AS 2003 4123; BBl 2002 4721).
 Die Änderungen können unter AS 1993 1410 konsultiert werden.
-[AS 1952 403, 1973 93 Ziff. I 3, 1977 237 Ziff. II 4, 1986 926 Art. 59 Ziff. 2]
-[BS 9 80; AS 1955 685, 1962 1273 Art. 54 Abs. 1 Ziff. 4 Abs. 2, 1979 802]
 
 33
 
 211.412.11
 
 Ergänzungs- und Ausführungserlasse zum ZGB
+
+a.
+
+das Bundesgesetz vom 12. Juni 195171 über die Erhaltung des bäuerlichen
+Grundbesitzes;
+
+b.
+
+das Bundesgesetz vom 12. Dezember 194072 über die Entschuldung landwirtschaftlicher Heimwesen.
 
 3. Kapitel: Übergangsrecht
 Art. 94
@@ -2318,41 +2324,45 @@ Rechtsgeschäfte, die nach Inkrafttreten dieses Gesetzes beim Grundbuchamt angem
 
 den nach dem neuen Recht beurteilt, wenn das Rechtsgeschäft beim Inkrafttreten
 dieses Gesetzes noch nicht beim Grundbuchamt angemeldet war.
-Art. 95a71
+Art. 95a73
 
 Übergangsbestimmungen zur Änderung vom 20. Juni 2003
 
 Die übergangsrechtlichen Bestimmungen der Artikel 94 und 95 finden auch auf die
 Änderung vom 20. Juni 2003 Anwendung.
-Art. 95b72
+71
+72
+73
+
+34
+
+[AS 1952 403, 1973 93 Ziff. I 3, 1977 237 Ziff. II 4, 1986 926 Art. 59 Ziff. 2]
+[BS 9 80; AS 1955 685, 1962 1273 Art. 54 Abs. 1 Ziff. 4 Abs. 2, 1979 802]
+Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4123; BBl 2002 4721).
+
+Bäuerliches Bodenrecht
+
+Art. 95b74
+
+211.412.11
 
 Übergangsbestimmung zur Änderung vom 5. Oktober 2007
 
 Die Artikel 94 und 95 gelten auch für die Änderung vom 5. Oktober 2007.
-
-71
-72
-
-34
-
-Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4123; BBl 2002 4721).
-Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Sept. 2008
-(AS 2008 3585; BBl 2006 6337).
-
-Bäuerliches Bodenrecht
-
-211.412.11
 
 4. Kapitel: Referendum und Inkrafttreten
 Art. 96
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 199473
+Datum des Inkrafttretens: 1. Januar 199475
 
-73
+74
+75
 
+Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Sept. 2008
+(AS 2008 3585; BBl 2006 6337).
 BRB vom 3. Febr. 1993
 
 35
