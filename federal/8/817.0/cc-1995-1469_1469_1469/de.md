@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469"
 title: "Bundesgesetz vom 9. Oktober 1992 über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz, LMG)"
 short: "LMG"
 lang: "de"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1469_1469_1469-20080401-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1469_1469_1469-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 817.0
 
 (Lebensmittelgesetz, LMG)
-vom 9. Oktober 1992 (Stand am 1. April 2008)
+vom 9. Oktober 1992 (Stand am 1. Januar 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 32ter, 64 und 69bis der Bundesverfassung1,2
@@ -39,8 +39,8 @@ den hygienischen Umgang mit Lebensmitteln sicherzustellen;
 
 c.
 
-die Konsumenten im Zusammenhang mit Lebensmitteln vor Täuschungen zu
-schützen.
+die Konsumenten im Zusammenhang mit Lebensmitteln vor Täuschungen
+zu schützen.
 
 Art. 2
 
@@ -70,7 +70,7 @@ AS 1995 1469
 Abs. 2 und 123 der Bundesverfassung vom 18. April 1999 (SR 101).
 2
 Fassung gemäss Anhang Ziff. 6 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
-1. Jan. 2004 (SR 814.91).
+1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 3
 BBl 1989 I 893
 
@@ -81,6 +81,7 @@ BBl 1989 I 893
 Lebensmittel und Gebrauchsgegenstände
 
 3 Für importierte Nahrungsmittel gelten die gleichen Bestimmungen, soweit nicht
+
 Verpflichtungen aus internationalen Abkommen entgegenstehen.
 4 Das Gesetz gilt nicht:
 
@@ -135,11 +136,10 @@ eine der folgenden Produktekategorien fallen:6
 2
 
 Fassung gemäss Ziff. I des BG vom 18. Juni 2004, in Kraft seit 1. März 2005
-(AS 2005 971 972; BBl 2004 1455 1465).
-Fassung gemäss Anhang Ziff. 3 des BG vom 6. Okt. 1995 über die technischen
-Handelshemmnisse, in Kraft seit 1. Juli 1996 (SR 946.51).
+(AS 2005 971; BBl 2004 1455 1465).
+Fassung gemäss Anhang Ziff. 3 des BG vom 6. Okt. 1995 über die technischen Handelshemmnisse, in Kraft seit 1. Juli 1996 (AS 1996 1725; BBl 1995 II 521).
 Fassung gemäss Anhang Ziff. II 5 des Heilmittelgesetzes vom 15. Dez. 2000, in Kraft seit
-1. Jan. 2002 (SR 812.21).
+1. Jan. 2002 (AS 2001 2790; BBl 1999 3452).
 
 Lebensmittelgesetz
 
@@ -228,9 +228,10 @@ Art. 8
 
 Zulässige Lebensmittel
 
-1 Der Bundesrat legt die zulässigen Arten von Lebensmitteln fest, umschreibt sie und
+1 Der Bundesrat legt die zulässigen Arten von Lebensmitteln fest, umschreibt sie
 
-bestimmt die Sachbezeichnung; er kann die entsprechenden Anforderungen regeln.
+und bestimmt die Sachbezeichnung; er kann die entsprechenden Anforderungen
+regeln.
 2 Die
 
 zuständige Bundesstelle kann Lebensmittel, die der Bundesrat noch nicht
@@ -273,7 +274,6 @@ a.8 landwirtschaftliche Hilfsstoffe (Art. 158 und 159 des Landwirtschaftsgesetze
 b.10 physikalische, chemische, mikrobiologische oder gentechnische Verfahren
 zur Herstellung oder Behandlung von Lebensmitteln oder Gebrauchsgegenständen; er beachtet dabei auch die Anforderungen des Gentechnikgesetzes
 vom 21. März 200311.
-
 7
 8
 9
@@ -283,12 +283,12 @@ vom 21. März 200311.
 4
 
 Fassung gemäss Anhang Ziff. II 5 des Heilmittelgesetzes vom 15. Dez. 2000, in Kraft seit
-1. Jan. 2002 (SR 812.21).
+1. Jan. 2002 (AS 2001 2790; BBl 1999 3452).
 Fassung gemäss Anhang Ziff. 5 des Landwirtschaftsgesetzes vom 29. April 1998,
-in Kraft seit 1. Jan. 1999 (SR 910.1).
+in Kraft seit 1. Jan. 1999 (AS 1998 3033; BBl 1996 IV 1).
 SR 910.1
 Fassung gemäss Anhang Ziff. 6 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
-1. Jan. 2004 (SR 814.91).
+1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 SR 814.91
 
 Lebensmittelgesetz
@@ -359,7 +359,7 @@ nicht unmittelbar oder in unerwarteter Weise gefährden.
 12
 
 Aufgehoben durch Ziff. I des BG vom 18. Juni 2004, mit Wirkung seit 1. März 2005
-(AS 2005 971 972; BBl 2004 1455 1465).
+(AS 2005 971; BBl 2004 1455 1465).
 
 5
 
@@ -428,7 +428,7 @@ Stelle abgeben, Ausbildungsanforderungen aus dem Bereich der Hygiene vorsehen.13
 6
 
 Eingefügt durch Ziff. II des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006
-(AS 2006 2363 2366; BBl 2005 465).
+(AS 2006 2363; BBl 2005 465).
 
 Lebensmittelgesetz
 
@@ -501,10 +501,9 @@ Lebensmittels zu wecken.
 15
 
 Aufgehoben durch Ziff. I des BG vom 5. Okt. 2007, mit Wirkung seit 1. April 2008
-(AS 2008 785 788; BBl 2006 6337).
-Eingefügt durch Ziff. I des BG vom 8. Okt. 1999 (AS 2002 775; BBl 1999 6128).
-Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008 (AS 2008
-785 788; BBl 2006 6337).
+(AS 2008 785; BBl 2006 6337).
+Eingefügt durch Ziff. I des BG vom 8. Okt. 1999 (AS 2002 775; BBl 1999 6128). Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008 (AS 2008 785;
+BBl 2006 6337).
 
 7
 
@@ -547,8 +546,9 @@ Besondere Kennzeichnung
 
 1 Der Bundesrat bestimmt, ob dem Konsumenten weitere Angaben, namentlich über
 
-Haltbarkeit, Aufbewahrungsart, Herkunft (Ort, Hersteller, Importeur oder Verkäufer), Produktionsart, Zubereitungsart, besondere Wirkungen, Warnaufschriften sowie
-Nährwert zu machen sind. Er kann besondere Vorschriften erlassen über die Kennzeichnung fertig zubereiteter Speisen auf Menükarten.
+Haltbarkeit, Aufbewahrungsart, Herkunft (Ort, Hersteller, Importeur oder Verkäufer), Produktionsart, Zubereitungsart, besondere Wirkungen, Warnaufschriften
+sowie Nährwert zu machen sind. Er kann besondere Vorschriften erlassen über die
+Kennzeichnung fertig zubereiteter Speisen auf Menükarten.
 2 Er kann überdies Vorschriften erlassen über die Kennzeichnung zum Schutz:
 
 a.
@@ -565,7 +565,6 @@ der Ware oder der Art des Handels besonders leicht getäuscht werden können.
 setzt worden sind, die als lebensnotwendig oder physiologisch nützlich erachtet
 werden (Vitamine, Spuren- und Mengenelemente).
 4 Der Bundesrat legt die Voraussetzungen fest, denen die Lebensmittel entsprechen
-
 müssen, wenn sie mit dem Hinweis auf die spezifischen Anbauarten (insbesondere
 
 16
@@ -573,7 +572,7 @@ müssen, wenn sie mit dem Hinweis auf die spezifischen Anbauarten (insbesondere
 8
 
 Fassung gemäss Anhang Ziff. 3 des BG vom 6. Okt. 1995 über die technischen
-Handelshemmnisse, in Kraft seit 1. Juli 1996 (SR 946.51).
+Handelshemmnisse, in Kraft seit 1. Juli 1996 (AS 1996 1725; BBl 1995 II 521).
 
 Lebensmittelgesetz
 
@@ -612,11 +611,8 @@ oder abgegebene Lebensmittel oder Gebrauchsgegenstände die Gesundheit gefährde
 geschädigt werden. Befinden sich die Lebensmittel oder Gebrauchsgegenstände
 nicht mehr unter der unmittelbaren Kontrolle der betreffenden Person, so muss diese
 unverzüglich die zuständige Vollzugsbehörde informieren und mit dieser zusammenarbeiten.17
-3 Der
-
-Bundesrat regelt, unter welchen Voraussetzungen im Einzelfall von einer
+3 Der Bundesrat regelt, unter welchen Voraussetzungen im Einzelfall von einer
 Untersuchung abgesehen werden kann.
-
 4 Halter und Abnehmer von Schlachttieren müssen den amtlichen Tierarzt oder den
 
 amtlichen Fachassistenten informieren, wenn bei einem Tier Gesundheitsstörungen
@@ -628,11 +624,11 @@ aufgetreten sind oder wenn ein Tier mit Arzneimitteln behandelt worden ist.18
 19
 
 Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
-(AS 2008 785 788; BBl 2006 6337).
+(AS 2008 785; BBl 2006 6337).
 Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
-(AS 2008 785 788; BBl 2006 6337).
+(AS 2008 785; BBl 2006 6337).
 Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Juni 2002
-(AS 2002 775 776; BBl 1999 6128).
+(AS 2002 775; BBl 1999 6128).
 
 9
 
@@ -675,11 +671,8 @@ Rechte und Pflichten der Hersteller und Händler
 
 lagert, abgibt, einführt oder ausführt, muss den Kontrollorganen bei der Wahrnehmung ihrer Aufgaben unentgeltlich behilflich sein und die erforderlichen Auskünfte
 erteilen.
-2 Wer
-
-Tiere schlachtet, stellt die für die Schlachttier- und Fleischuntersuchung
+2 Wer Tiere schlachtet, stellt die für die Schlachttier- und Fleischuntersuchung
 zweckmässigen Räume, Einrichtungen und Hilfskräfte unentgeltlich zur Verfügung.
-
 3 Der Betroffene hat Anspruch auf eine schriftliche Mitteilung über das Ergebnis der
 
 Kontrolle; die Mitteilung erfolgt an ihn oder seinen Vertreter am Ort der Kontrolle.
@@ -700,9 +693,9 @@ tung das Fleisch von:21
 10
 
 Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
-(AS 2008 785 788; BBl 2006 6337).
+(AS 2008 785; BBl 2006 6337).
 Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
-(AS 2008 785 788; BBl 2006 6337).
+(AS 2008 785; BBl 2006 6337).
 
 Lebensmittelgesetz
 
@@ -792,11 +785,12 @@ b.
 soweit erkennbar den Anforderungen des Bestimmungslandes nicht entsprechen.
 
 5 Die Kontrollorgane können Waren, die offensichtlich gesundheitsgefährdend sind,
+
 bei der Durchfuhr beanstanden.
 22
 
 Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Juni 2002
-(AS 2002 775 776; BBl 1999 6128).
+(AS 2002 775; BBl 1999 6128).
 
 11
 
@@ -849,9 +843,10 @@ Mängel an.
 
 von Räumen, Einrichtungen, Fahrzeugen und landwirtschaftlichen Böden dauernd
 oder für eine bestimmte Zeit verbieten.
-3 Gefährden die Verhältnisse in einem Betrieb die öffentliche Gesundheit unmittelbar und in erheblichem Masse, so kann die hiefür zuständige Vollzugsbehörde den
-Betrieb sofort schliessen.
+3 Gefährden die Verhältnisse in einem Betrieb die öffentliche Gesundheit unmittel-
 
+bar und in erheblichem Masse, so kann die hiefür zuständige Vollzugsbehörde den
+Betrieb sofort schliessen.
 Art. 30
 
 Vorsorgliche Massnahmen
@@ -1008,16 +1003,16 @@ gegenstände für anwendbar erklären, die von internationalen Organisationen em
 14
 
 Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Juni 2002
-(AS 2002 775 776; BBl 1999 6128).
+(AS 2002 775; BBl 1999 6128).
 Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
-(AS 2008 785 788; BBl 2006 6337).
+(AS 2008 785; BBl 2006 6337).
 SR 812.21
 SR 910.1
 SR 916.40
 Eingefügt durch Anhang Ziff. II 5 des Heilmittelgesetzes vom 15. Dez. 2000, in Kraft seit
-1. Jan. 2002 (SR 812.21).
+1. Jan. 2002 (AS 2001 2790; BBl 1999 3452).
 Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Juni 2002
-(AS 2002 775 776; BBl 1999 6128).
+(AS 2002 775; BBl 1999 6128).
 
 Lebensmittelgesetz
 
@@ -1073,11 +1068,11 @@ von Proben beauftragen.
 32
 
 Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
-(AS 2008 785 788; BBl 2006 6337).
+(AS 2008 785; BBl 2006 6337).
 Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
-(AS 2008 785 788; BBl 2006 6337).
+(AS 2008 785; BBl 2006 6337).
 Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
-(AS 2008 785 788; BBl 2006 6337).
+(AS 2008 785; BBl 2006 6337).
 
 15
 
@@ -1097,9 +1092,9 @@ Art. 41a33
 
 Prüfungskommissionen
 
-1 Das zuständige Departement ernennt Prüfungskommissionen, welche die Prüfun-
+1 Der Bundesrat ernennt Prüfungskommissionen, welche die Prüfungen der Personen
 
-gen der Personen durchführen, die Funktionen beim Vollzug dieses Gesetzes wahrnehmen.
+durchführen, die Funktionen beim Vollzug dieses Gesetzes wahrnehmen.34
 2 Die Prüfungskommissionen eröffnen die Prüfungsergebnisse in Form einer Verfü-
 
 gung.
@@ -1130,7 +1125,7 @@ oder Verkäufer sowie die Konsumentenorganisationen an.
 3 Ist die Bevölkerung mehrerer Kantone gefährdet, so obliegen die Information und
 
 die Abgabe von Empfehlungen den Bundesbehörden.
-Art. 43a34
+Art. 43a35
 
 Mitarbeit Dritter
 
@@ -1142,13 +1137,15 @@ diesem Zwecke geeignete Organisationen schaffen.
 
 33
 34
+35
 
 16
 
 Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
-(AS 2008 785 788; BBl 2006 6337).
+(AS 2008 785; BBl 2006 6337).
+Fassung gemäss Ziff. I 2.8 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
 Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
-(AS 2008 785 788; BBl 2006 6337).
+(AS 2008 785; BBl 2006 6337).
 
 Lebensmittelgesetz
 
@@ -1192,8 +1189,8 @@ Gebühren
 renfrei.
 2 Gebühren werden erhoben für:
 
-a.35 die Schlachttier- und Fleischuntersuchung, soweit sie dem Zweck dieses Gesetzes dient;
-abis.36 die Kontrollen von Zerlegebetrieben;
+a.36 die Schlachttier- und Fleischuntersuchung, soweit sie dem Zweck dieses Gesetzes dient;
+abis.37 die Kontrollen von Zerlegebetrieben;
 b.
 
 Kontrollen, die von den Bundesbehörden durchgeführt werden;
@@ -1208,20 +1205,20 @@ besondere Dienstleistungen und Kontrollen, die nicht von Amtes wegen
 durchgeführt worden sind und einen Aufwand verursacht haben, der über die
 übliche Kontrolltätigkeit hinausgeht;
 
-e.37 Bewilligungen, einschliesslich Betriebsbewilligungen für Schlachtanlagen
+e.38 Bewilligungen, einschliesslich Betriebsbewilligungen für Schlachtanlagen
 und Zerlegebetriebe; die übrigen Betriebsbewilligungen nach Artikel 17a
 Absatz 1 sind gebührenfrei.
 
-35
 36
 37
+38
 
 Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
-(AS 2008 785 788; BBl 2006 6337).
+(AS 2008 785; BBl 2006 6337).
 Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
-(AS 2008 785 788; BBl 2006 6337).
+(AS 2008 785; BBl 2006 6337).
 Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
-(AS 2008 785 788; BBl 2006 6337).
+(AS 2008 785; BBl 2006 6337).
 
 17
 
@@ -1238,7 +1235,7 @@ Art. 46
 Der Bundesrat regelt die Ermittlung des Schlachtgewichts.
 
 7. Kapitel: Strafbestimmungen und Rechtsschutz
-1. Abschnitt: Strafbestimmungen38
+1. Abschnitt: Strafbestimmungen
 Art. 47
 
 Vergehen
@@ -1270,39 +1267,34 @@ e.
 gesundheitsgefährdende Lebensmittel und Gebrauchsgegenstände ein- oder
 ausführt.
 
-2 Handelt der Täter gewerbsmässig oder aus Gewinnsucht, so ist die Strafe Freiheits-
-
-strafe bis zu fünf Jahren oder Geldstrafe.41
+2 Handelt der Täter gewerbsmässig oder aus Gewinnsucht, so ist die Strafe Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe.41
 3 Handelt der Täter fahrlässig, so ist die Strafe Geldstrafe bis zu 180 Tagessätzen.42
-
-38
+4 Die Erfüllung der Informationspflicht nach Artikel 23 Absatz 2bis kann als Strafmilderungsgrund berücksichtigt werden.43
 
 39
 40
 41
 42
+43
 
 18
 
-Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
-von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
 Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
-(AS 2008 785 788; BBl 2006 6337).
+(AS 2008 785; BBl 2006 6337).
 Aufgehoben durch Ziff. I des BG vom 18. Juni 2004, mit Wirkung seit 1. März 2005
-(AS 2005 971 972; BBl 2004 1455 1465).
+(AS 2005 971; BBl 2004 1455 1465).
 Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
-(AS 2008 785 788; BBl 2006 6337).
+(AS 2008 785; BBl 2006 6337).
 Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
-(AS 2008 785 788; BBl 2006 6337).
+(AS 2008 785; BBl 2006 6337).
+Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
+(AS 2008 785; BBl 2006 6337).
 
 Lebensmittelgesetz
 
-817.0
-
-4 Die Erfüllung der Informationspflicht nach Artikel 23 Absatz 2bis kann als Strafmilderungsgrund berücksichtigt werden.43
-
 Art. 48
+
+817.0
 
 Übertretungen
 
@@ -1359,17 +1351,19 @@ den auf dieses Gesetz gestützten Werbebeschränkungen für alkoholische Geträn
 m. den Vorschriften über die Ermittlung des Schlachtgewichts zuwiderhandelt;
 n. 45 den Vorschriften über die Bewilligungs- und Meldepflicht nach Artikel 17a,
 die Selbstkontrolle nach Artikel 23 Absatz 1, die Informationspflicht nach
-
-43
+Artikel 23 Absatz 2bis Buchstabe a oder die Rückverfolgbarkeit nach Artikel 23a zuwiderhandelt.
+1bis Wer fahrlässig handelt, wird mit Busse bis zu 20 000 Franken bestraft.46
+2 Versuch und Gehilfenschaft sind strafbar.
 44
 45
+46
 
-Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
-(AS 2008 785 788; BBl 2006 6337).
 Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
-(AS 2008 785 788; BBl 2006 6337).
+(AS 2008 785; BBl 2006 6337).
 Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
-(AS 2008 785 788; BBl 2006 6337).
+(AS 2008 785; BBl 2006 6337).
+Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
+(AS 2008 785; BBl 2006 6337).
 
 19
 
@@ -1377,9 +1371,6 @@ Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
 
 Lebensmittel und Gebrauchsgegenstände
 
-Artikel 23 Absatz 2bis Buchstabe a oder die Rückverfolgbarkeit nach Artikel 23a zuwiderhandelt.
-1bis Wer fahrlässig handelt, wird mit Busse bis zu 20 000 Franken bestraft.46
-2 Versuch und Gehilfenschaft sind strafbar.
 3 In besonders leichten Fällen kann auf Strafverfolgung und Bestrafung verzichtet
 
 werden.
@@ -1398,6 +1389,7 @@ Strafverfolgung
 Bundes zuständige Bundesamt kann die kantonalen Behörden verpflichten, eine
 Untersuchung einzuleiten.
 2 Die Zollverwaltung untersucht und beurteilt Widerhandlungen gegen die auf dieses
+
 Gesetz gestützten Vorschriften über die Einfuhr, Durchfuhr und Ausfuhr.
 3 Stellt eine Widerhandlung gleichzeitig eine nach Absatz 2 sowie eine durch die
 
@@ -1414,9 +1406,9 @@ Verfahrenskosten
 
 Der Verurteilte trägt die Verfahrenskosten, einschliesslich der Kosten des Verwaltungsverfahrens.
 
-46
 47
 48
+
 49
 
 50
@@ -1425,15 +1417,15 @@ Der Verurteilte trägt die Verfahrenskosten, einschliesslich der Kosten des Verw
 
 20
 
-Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
-(AS 2008 785 788; BBl 2006 6337).
 SR 313.0
-SR 455
+[AS 1981 562, 1991 2345, 1995 1469 Art. 59 Ziff. 1, 2003 4181 4803 Anhang Ziff. 3,
+2003 4181, 2006 2197 Anhang Ziff. 45. AS 2008 2965 Art. 43]. Siehe heute: das BG vom
+16. Dez. 2005 (SR 455).
 [BS 6 465; AS 1956 587, 1959 1343 Art. 11 Ziff. III, 1973 644, 1974 1857 Anhang Ziff.
 7, 1980 1793 Ziff. I 1, 1992 1670 Ziff. III, 1994 1634 Ziff. I 3, 1995 1816, 1996 3371
-Anhang 2 Ziff. 2, 1997 2465 Anhang Ziff. 13, 2000 1300 Art. 92 1891 Ziff. VI 6, 2002
-248 Ziff. I 1 Art. 41, 2004 4763 Anhang Ziff. II 1, 2006 2197 Anhang Ziff. 50. AS 2007
-1411 Art. 131 Abs. 1]. Heute: das Zollgesetz vom 18. März 2005 (SR 631.0).
+Anhang 2 Ziff. 2, 1997 2465 Anhang Ziff. 13, 2000 1300 Art. 92 1891 Ziff. VI 6,
+2002 248 Ziff. I 1 Art. 41, 2004 4763 Anhang Ziff. II 1, 2006 2197 Anhang Ziff. 50.
+AS 2007 1411 Art. 131 Abs. 1]. Heute: das BG vom 18. März 2005 (SR 631.0).
 SR 916.40
 SR 922.0
 [AS 1975 2345, 1985 660 Ziff. I 81, 1991 362 Ziff. III, 1992 1860 Art. 75 Ziff. 1.
@@ -1486,8 +1478,7 @@ Aufschiebende Wirkung und vorsorgliche Massnahmen
 Beschwerde die aufschiebende Wirkung entziehen.
 2 Wird der Einsprache oder Beschwerde die aufschiebende Wirkung gewährt, so
 
-kann die verfügende Behörde oder die Beschwerdeinstanz vorsorgliche Massnahmen
-treffen.
+kann die verfügende Behörde oder die Beschwerdeinstanz vorsorgliche Massnahmen treffen.
 Art. 57
 
 Haftung
@@ -1502,7 +1493,7 @@ einen Entscheid über die vorsorglichen Massnahmen getroffen hat (Art. 30
 und 56);
 
 Fassung gemäss Anhang Ziff. 94 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 21
 
@@ -1547,44 +1538,7 @@ Art. 59
 
 Änderung bisherigen Rechts
 
-1. Das Tierschutzgesetz vom 9. März 197857 wird wie folgt geändert:
-Art. 32 Abs. 2 und 2bis
-...
-2. Das Tierseuchengesetz vom 1. Juli 196658 wird wie folgt geändert:
-Art. 10b
-...
-Art. 52 Abs. 2 und 2bis
-...
-
-54
-55
-56
-57
-58
-
-22
-
-[BS 4 459; AS 1979 1758, 1985 1992 Ziff. I 1, 1991 362 Ziff. II 404]
-[BS 4 658]
-[BS 4 682]
-SR 455. Text eingefügt im genannten Gesetz.
-SR 916.40. Text eingefügt im genannten Gesetz.
-
-Lebensmittelgesetz
-
-817.0
-
-3. Das Landwirtschaftsgesetz vom 3. Oktober 195159 wird wie folgt geändert:
-Art. 39a
-...
-Art. 47 Abs. 3
-...
-Art. 70 Abs. 1
-...
-Art. 71 Abs. 1
-...
-Art. 73
-...
+...57
 Art. 60
 
 Übergangsbestimmung
@@ -1592,7 +1546,7 @@ Art. 60
 Bis zum Erlass besonderer Bestimmungen über Werbebeschränkungen in diesem
 Gesetz kann der Bundesrat die Werbung für alkoholische Getränke und für Tabak,
 welche sich speziell an die Jugend richtet, einschränken. Vorbehalten bleiben die
-Werbebeschränkungen nach dem Bundesgesetz vom 21. Juni 199160 über Radio und
+Werbebeschränkungen nach dem Bundesgesetz vom 21. Juni 199158 über Radio und
 Fernsehen.
 Art. 61
 
@@ -1601,26 +1555,20 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juli 199561
+Datum des Inkrafttretens: 1. Juli 199559
 
+54
+55
+56
+57
+58
 59
 
-60
-61
+22
 
-[AS 1953 1073, 1962 1144 Art. 14, 1967 722, 1968 92, 1971 1465 Schl- und Ueb X. Tit.
-Art. 6 Ziff. 7, 1974 763, 1977 2249 Ziff. I 921 942 931, 1979 2058, 1982 1676 Anhang
-Ziff. 6, 1988 640, 1989 504 Art. 33 Bst. c, 1991 362 Ziff. II 51 857 Anhang Ziff. 25 2611,
-1992 1860 Art. 75 Ziff. 5 1986 Art. 36 Abs. 1, 1993 1571 2080 Anhang Ziff. 11,
-1994 28, 1995 1837 3517 Ziff. I 2, 1996 2588 Anhang Ziff. 2, 1997 1187 1190,
-1998 1822 Art. 15. AS 1998 3033 Anhang Bst. c]
+[BS 4 459; AS 1979 1758, 1985 1992 Ziff. I 1, 1991 362 Ziff. II 404]
+[BS 4 658]
+[BS 4 682]
+Die Änderungen können unter AS 1995 1469 konsultiert werden.
 SR 784.40
-BRB vom 1. März 1995 (AS 1995 1487)
-
-23
-
-817.0
-
-24
-
-Lebensmittel und Gebrauchsgegenstände
+BRB vom 1. März 1995
