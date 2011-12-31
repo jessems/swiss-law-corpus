@@ -1,92 +1,147 @@
 ---
 jurisdiction: "GR"
 number: "180.100"
-title: "Verordnung über die Herausgabe eines neuen Bündner Rechtsbuches und die Weiterführung der Amtlichen Gesetzessammlung"
+title: "Gesetz über die Gesetzessammlungen und das Amtsblatt"
 lang: "rm"
-version: "1977-06-01"
-source: "https://www.lexfind.ch/tolv/49499/rm"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/263066/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9344"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-180.100
+Lescha davart las collecziuns da leschas e davart il fegl uffizial (lescha da publicaziun, LPubl)
 
-Ordinaziun davart l'ediziun d'in nov cudesch da
-dretg grischun e davart la cuntinuaziun da la collecziun uffiziala da leschas
-relaschada dal cussegl grond ils 28 da matg 1975 1)
-Art. 1 2)
-1
-La regenza publitgescha ina nova collecziun repassada dals relaschs ver- Nov cudesch da
-tents dal chantun sco cudesch da dretg grischun en furma da fegls libers. dretg
-Quella remplazza il cudesch da dretg da l'onn 1957.
-2 3)
-Il cudesch da dretg grischun vegn publitgà per tudestg, per rumantsch
-e per talian.
-3
-... 4)
-Art. 2
-La regenza po proveder il nov cudesch da dretg u parts da quel cun l'ef- Vigur legala
-fect che tut ils relaschs legislativs dal cussegl grond, ils quals n'èn betg in- negativa
-tegrads en il cudesch da dretg, valan sco abolids.
-2
-La regenza fixescha il di da referenza 5).
-1
+dals 19-10-2011 (versiun dals 01-01-2012)
 
-Art. 3 6)
-Ils relaschs legislativs ch'èn vegnids concludids suenter il di da referenza Collecziun
-dal cudesch da dretg vegnan publitgads per tudestg en ina nova seria da la uffiziala
-collecziun uffiziala da leschas.
+Il cussegl grond dal chantun Grischun[^1],
 
-1) M dals 17 da mars 1975, 15; PCG 1975/76, 44
-2) versiun tenor CCG dals 29 da matg 1977; M dals 14 da mars 1977, 10; PCG
+sa basond sin l'art. 31 da la constituziun chantunala[^2],
 
-1977/78, 149; entrada en vigur il 1. da zercladur 1977
-3) versiun tenor CCG dals 29 da november 2000, M dals 29 d'avust 2000, 475;
+suenter avair gì invista da la missiva da la regenza dals 28 da zercladur 2011[^3],
 
-PCG 2000/01, 507
-4) abolì tenor CCG dals 29 da november 2000; M dals 29 d'avust 2000, 475; PCG
+concluda:
 
-2000/01, 507
-5) vesair l'art. 4 al. 2 qua sutvart
-6) versiun tenor CCG dals 29 da matg 1977; M dals 14 da mars 1977, 10; PCG
+# 1. Organs uffizials da publicaziun
 
-1977/78, 149; entrada en vigur il 1. da zercladur 1977
+###### Art. 1 Organs uffizials da publicaziun
 
-1
+<sup>1</sup> Il chantun ha ils suandants organs uffizials da publicaziun:
 
-180.100
+- a) la collecziun uffiziala da leschas (CUL);
+- b) la collecziun sistematica da leschas (cudesch da dretg grischun, DG);
+- c) il fegl uffizial.
 
-Disposiziuns
-executivas ed
-entrada en vigur
+# 2. Collecziuns da leschas
 
-Ediziun dal cudesch da dretg e cuntinuaziun da la CUL
+## 2.1. COLLECZIUN UFFIZIALA DA LESCHAS
 
-Art. 4
-1
-La regenza relascha las disposiziuns executivas necessarias 1).
-2
-Ella fixescha la data da l'entrada en vigur da questa ordinaziun 2). Cun
-quest termin vegn abolida l'ordinaziun dals 23 da november 1957 davart
-l'ediziun d'in cudesch da dretg grischun e la cuntinuaziun da la collecziun
-uffiziala da leschas 3).
+###### Art. 2 Cuntegn
 
-1) Cun il conclus nr. 2537 dal 1. da december 1975 ha la regenza declerà ch'ils
+<sup>1</sup> La CUL è ina collecziun cronologica dal dretg chantunal e cumpara en il fegl uffizial.
 
-suandants art. 3 e 4 da las disposiziuns executivas dals 10 d'avrigl 1959 (CUL
-1959, 44) da l'ordinaziun vertenta davart l'ediziun dal cudesch da dretg e la collecziun uffiziala da leschas possian vegnir applitgads per la nova publicaziun:
-Art. 3. En la nova seria da la collecziun uffiziala da leschas (CUL) che cumenza
-il 1. da fanadur 1957 vegn integrà: 1. midadas da la constituziun chantunala, 2.
-leschas chantunalas, 3. ordinaziuns chantunalas ed auters relaschs chantunals da
-natira generalmain impegnativa u d'interess general, 4. concordats ed autras
-cunvegnas generalmain impegnativas, 5. relaschs davart ils dretgs e las obligaziuns da commembers da las autoritads e d'uffiziants en general. Art. 4. En la
-collecziun uffiziala da leschas na vegn betg integrà: 1. conclus da verificaziun,
-2. conclus davart il preventiv chantunal e la fixaziun dal pe da taglia sco er conclus d'expensas, uschenavant che quels na prevesan betg contribuziuns publicas
-per in temp illimità, 3. circularas, instrucziuns da servetsch, plans d'instrucziun,
-4. relaschs dals organs da las baselgias chantunalas, 5. relaschs che ston vegnir
-tegnids secrets en l'interess superiur dal pajais.
-2) messa en vigur cun CR nr. 2537 dal 1. da december 1975 per il 1. da schaner
-1976 sco di da referenza
-3) vDG 218
+<sup>2</sup> En la CUL vegnan publitgads:
 
-2
+- a) la constituziun chantunala;
+- b) las leschas chantunalas;
+- c) las ordinaziuns dal cussegl grond;
+- d) las ordinaziuns da la regenza sco er ulteriurs relaschs legislativs d'autoritads chantunalas e d'instituts autonoms da dretg public;
+- e) cunvegnas interchantunalas legislativas ch'èn generalmain impegnativas;
+- f) relaschs legislativs d'auters organs interchantunals.
+
+###### Art. 3 Publicaziun tras renviament
+
+<sup>1</sup> En cas motivads po la publicaziun avair lieu cun inditgar il titel sco er la referenza u la funtauna.
+
+## 2.2. COLLECZIUN SISTEMATICA DA LESCHAS
+
+###### Art. 4 Cuntegn
+
+<sup>1</sup> Il DG è ina collecziun rectifitgada dal dretg ch'è vegnì publitgà en la CUL; il DG è ordinà tenor domenas.
+
+<sup>2</sup> El vegn actualisà cuntinuadamain.
+
+## 2.3. DISPOSIZIUNS CUMINAIVLAS
+
+###### Art. 5 Publicaziun ordinaria
+
+<sup>1</sup> La publicaziun ordinaria dals relaschs e da las cunvegnas interchantunalas ha lieu en la CUL.
+
+###### Art. 6 Publicaziun extraordinaria
+
+<sup>1</sup> En cas d'ina urgenza speziala, per segirar l'effect u en cas da circumstanzas extraordinarias po ina publicaziun avair lieu en la procedura extraordinaria:
+
+- a) en l'internet;
+- b) tras la pressa, tras il radio e tras la televisiun;
+- c) cun agid d'auters meds adequats.
+
+<sup>2</sup> La publicaziun ordinaria sto vegnir prendida suenter uschè svelt sco pussaivel.
+
+###### Art. 7 Publicaziun en las linguas uffizialas
+
+<sup>1</sup> La publicaziun ha lieu en las trais linguas uffizialas tudestg, rumantsch e talian. Las trais versiuns èn liantas da medema maniera.
+
+###### Art. 8 Effects giuridics da la publicaziun
+
+<sup>1</sup> Tras ils relaschs e tras las cunvegnas vegnan las singulas persunas obligadas mo, sche lur publicaziun ha gì lieu tenor questa lescha.
+
+###### Art. 9 Versiun decisiva
+
+<sup>1</sup> Decisiva è la versiun ch'è vegnida publitgada en la CUL. Sch'in text cumpara là mo cun il titel sco er cun la referenza u cun la funtauna, è decisiva la versiun, a la quala i vegn renvià.
+
+<sup>2</sup> La versiun decisiva da cunvegnas interchantunalas e da relaschs legislativs d'organs interchantunals sa drizza tenor lur disposiziuns.
+
+###### Art. 10 Furmas da cumpariziun
+
+<sup>1</sup> La CUL cumpara en furma stampada ed en furma electronica. La regenza po concluder da renunziar a la furma stampada[^4].
+
+<sup>2</sup> Il DG cumpara en furma electronica.
+
+###### Art. 11 Rectificaziuns formalas
+
+<sup>1</sup> La chanzlia chantunala curregia en la CUL sbagls che midan il senn e formulaziuns che na correspundan betg al conclus da l'organ decretant.
+
+###### Art. 12 Rectificaziuns ed adattaziuns nunformalas
+
+<sup>1</sup> La chanzlia chantunala curregia nunformalmain en il DG sbagls che na midan betg il senn.
+
+<sup>2</sup> Ella adatta nunformalmain en il DG indicaziuns sco designaziuns d'unitads administrativas, renviaments, referenzas u scursanidas.
+
+# 3. Fegl uffizial
+
+###### Art. 13 Ediziun e cuntegn
+
+<sup>1</sup> Il chantun edescha il fegl uffizial dal chantun Grischun.
+
+<sup>2</sup> Quel cuntegna la CUL sco er publicaziuns uffizialas, en spezial dal chantun e da las vischnancas, e plinavant communicaziuns privatas.
+
+<sup>3</sup> La regenza fixescha la furma da cumpariziun[^5].
+
+<sup>4</sup> La regenza po excorporar la redacziun, la producziun e la vendita.
+
+# 4. Disposiziun finala
+
+###### Art. 14 Referendum ed entrada en vigur
+
+<sup>1</sup> Questa lescha è suttamessa al referendum facultativ[^6].
+
+<sup>2</sup> La regenza metta en vigur questa lescha[^7].
+
+Tabella da las modificaziuns - tenor conclus
+
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 19-10-2011 | 01-01-2012 | relasch | emprima versiun | - |
+
+Tabella da las modificaziuns - tenor element
+
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 19-10-2011 | 01-01-2012 | emprima versiun | - |
+
+[^1]: PCG 2011/2012, 266
+[^2]: DG 110.100
+[^3]: pagina 575
+[^4]: Cun CR dal 1. da fanadur 2014 dapi il 1. da schaner 2016 mo pli en furma electronica.
+[^5]: Cun CR dal 1. da fanadur 2014 dapi il 1. da schaner 2016 mo pli en furma electronica.
+[^6]: Il termin da referendum è scadì ils 25 da schaner 2012. Entaifer quest termin n'èn vegnids inoltrads nagins referendums.
+[^7]: messa en vigur retroactivamain cun CR dals 31 da schaner 2012 per il 1. da schaner 2012
