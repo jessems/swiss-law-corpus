@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "802.310"
 title: "Loi sur le Centre neuchâtelois de psychiatrie"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/54117/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/54119/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10174"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur le Centre neuchâtelois de psychiatrie (LCNP)
 
 Etat au
 er
-1 janvier 2009
+1 janvier 2012
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 5, alinéa 1, lettre e, 13 et 34, alinéa 1, lettre d, de la Constitution
@@ -63,7 +63,9 @@ f) contribuer à la formation postgraduée des psychiatres-psychothérapeutes et
 des psychologues-psychothérapeutes;
 g) contribuer à la prévention des maladies psychiques.
 
-FO 2008 No 11
+o
+
+FO 2008 N 11
 1)
 RSN 101
 2)
@@ -455,21 +457,21 @@ subventions
 Art. 40 Toutes les subventions de l'Etat, sous forme d'indemnités, aux
 prestations psychiatriques hospitalières et ambulatoires sont versées au CNP.
 
-Part cantonale des Art. 41 La part cantonale des hospitalisations hors canton
-hospitalisations
-compte dans le subventionnement global annuel du CNP.
-hors canton
-Relations avec les
-partenaires
+Etendue des
+subventions
 
-est prise en
+Art. 415) Le subventionnement global annuel du CNP comprend notamment:
+a) le coût de la part cantonale au financement des prestations hospitalières
+réalisées par le CNP, conformément à son mandat;
+b) le coût de la part cantonale au financement des prestations hospitalières
+réalisées hors canton dans un hôpital répertorié, en application de l'article
+41, alinéa 1bis LAMal, ou dans un hôpital non répertorié au sens de l'article
+41, alinéa 3 LAMal, pour raisons médicales;
+c) le coût des prestations d'intérêt général au sens de l'article 49, alinéa 3
+LAMal, fournies par le CNP, conformément à son mandat;
+d) le coût qui résulte de la prise en charge des patient-e-s par ses partenaires.
+Art. 426)
 
-Art. 42 1Le CNP négocie avec ses partenaires la prise en charge des
-patient-e-s.
-2
-
-Le coût qui en résulte est pris en charge dans le subventionnement global
-annuel du CNP.
 Paiement des
 indemnités
 
@@ -490,12 +492,35 @@ Chaque convention d'intégration doit être approuvée par le Conseil d'Etat.
 Cadre des
 négociations
 
-Art. 455) Les principes généraux suivants doivent prévaloir dans le cadre des
+Art. 457) Les principes généraux suivants doivent prévaloir dans le cadre des
 négociations, à savoir:
 a) le personnel des institutions est repris par le CNP sur la base de la
 convention collective de travail CCT Santé 21 de droit public, l'article 44 de
-la loi sur le statut de la fonction publique (LSt), du 28 juin 19956), n'étant pas
+la loi sur le statut de la fonction publique (LSt), du 28 juin 19958), n'étant pas
 applicable à cette reprise;
+
+5)
+
+6)
+
+7)
+8)
+
+er
+
+Teneur selon L du 27 septembre 2011 (RSN 800.1; FO 2011 N° 41) avec effet au 1 janvier
+2012
+er
+Abrogé par L du 27 septembre 2011 (RSN 800.1; FO 2011 N° 41) avec effet au 1 janvier
+2012
+er
+er
+Teneur selon L du 1 octobre 2008 (FO 2008 N° 48) avec effet au 1 janvier 2009
+RSN 152.510
+
+7
+
+802.310
 b) le personnel des institutions repris doit être affilié à une Caisse de pensions
 publique; celle-ci est déterminée par le Conseil d'Etat qui définit et gère les
 modalités de transfert;
@@ -504,16 +529,6 @@ psychiatriques ambulatoires ou hospitaliers des institutions sont seuls loués
 ou vendus, en toute propriété ou en droit de superficie, au CNP;
 d) les valeurs des biens vendus au CNP ne doivent pas excéder leur valeur au
 bilan;
-
-5)
-6)
-
-Teneur selon L du 1er octobre 2008 (FO 2008 N° 48) avec effet au 1er janvier 2009
-RSN 152.510
-
-7
-
-802.310
 e) les institutions gardent la propriété de l'ensemble de leur patrimoine
 extrahospitalier.
 Durée des
@@ -541,7 +556,6 @@ aboutissement des institutions, elles conservent leur statut et leur mode de fin
 négociations
 
 jusqu'au 31 décembre 2008.
-
 2
 
 Un accord de partenariat ou de collaboration, au sens de l'article 21, lettre c,
@@ -564,15 +578,11 @@ Section 3: Modification du droit antérieur
 Loi de santé
 
 Art. 50 La loi de santé (LS), du 6 février 1995, est modifiée comme suit:
-Art. 9, al. 2, let. g7)
-Art. 83, al. 4 (nouveau)8)
+Art. 9, al. 2, let. g9)
+Art. 83, al. 4 (nouveau)10)
 Art. 97, al. 1, let. c
-Abrogée
-Art. 98, let. c
-Abrogée
-
-7)
-8)
+9)
+10)
 
 8
 
@@ -580,6 +590,9 @@ Texte inséré dans ladite L
 Texte inséré dans ladite L
 
 802.310
+Abrogée
+Art. 98, let. c
+Abrogée
 Loi sur l’Hôpital
 psychiatrique
 cantonal de
@@ -587,7 +600,7 @@ Perreux sur
 Boudry
 
 Art. 51 La loi sur l’Hôpital psychiatrique cantonal de Perreux sur Boudry, du
-14 mars 19789), est abrogée.
+14 mars 197811), est abrogée.
 
 Référendum
 facultatif
@@ -612,7 +625,7 @@ Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 Loi promulguée par le Conseil d'Etat le 5 mars 2008.
 L'entrée en vigueur est immédiate.
 
-9)
+11)
 
 RLN VI 893
 
