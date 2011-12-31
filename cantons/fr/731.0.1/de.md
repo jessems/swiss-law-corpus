@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "731.0.1"
 title: "Gesetz betreffend die Feuerpolizei und den Schutz gegen Elementarschäden"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/18341/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/18344/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4289"
 format: "pdf"
 ---
@@ -292,11 +292,14 @@ Brand- und Elementarschäden auszuführen.
 2 Kommt der Eigentümer der Aufforderung des Oberamtmannes innert der
 festgesetzten Frist nicht nach, so kann die Gemeinde die Arbeiten auf
 Kosten des Eigentümers ausführen lassen; die Bezahlung wird durch ein
-gesetzliches Grundpfandrecht, ohne Grundbucheintrag, im Vorrang
-gegenüber allen eingetragenen Grundpfandverpflichtungen sichergestellt.
+gesetzliches Grundpfandrecht sichergestellt (Art. 324 EGZGB).
 Art. 26
+
 Allgemeine Schutzvorrichtungen
-1 Der Staatsrat kann einer Gemeinde oder andern öffentlich-rechtlichen
+
+1
+
+Der Staatsrat kann einer Gemeinde oder andern öffentlich-rechtlichen
 Körperschaften die Ausführung von besonderen Schutzvorrichtungen wie
 Stützmauern, Stauwehren, Dämmen, Kanalisationen usw. gegen
 Elementarschäden vorschreiben.
@@ -304,8 +307,12 @@ Elementarschäden vorschreiben.
 4. KAPITEL
 Reinigung der Kamine
 Art. 27
+
 Grundsätze
-1 Die periodische Reinigung der Feuerstellen, Herde, Rohre, Kamine,
+
+1
+
+Die periodische Reinigung der Feuerstellen, Herde, Rohre, Kamine,
 Rauchkammern sowie aller Feuereinrichtungen ist obligatorisch. Sie wird
 von einem konzessionierten Kaminfeger vorgenommen.
 
@@ -847,5 +854,9 @@ Inkrafttreten
 Der Staatsrat ist mit der Ausführung dieses Gesetzes beauftragt; er setzt es
 in Kraft. 1)
 1) Promulgierung durch Beschluss vom 29.12.1964.
+
+Genehmigung
+Die Änderung vom 8.9.2011 ist vom Eidgenössischen Justiz- und
+Polizeidepartement am 21.12.2011 genehmigt worden.
 
 16
