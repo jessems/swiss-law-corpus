@@ -2,736 +2,346 @@
 jurisdiction: "CH"
 sr: "172.222.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/313"
-title: "Bundesgesetz vom 20. Dezember 2006 über die Pensionskasse des Bundes (Publica-Gesetz)"
+title: "Bundesgesetz vom 20. Dezember 2006 über die Pensionskasse des Bundes (PUBLICA-Gesetz)"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/313/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-313-20080701-de-pdf-a.pdf"
-format: "pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/313/20120101/de/xml/fedlex-data-admin-ch-eli-cc-2007-313-20120101-de-xml-6.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über die Pensionskasse des Bundes
-
 172.222.1
+
+Bundesgesetz<br>über die Pensionskasse des Bundes
 
 (PUBLICA-Gesetz)
-vom 20. Dezember 2006 (Stand am 1. Juli 2008)
+
+vom 20. Dezember 2006 (Stand am 1. Januar 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 113 Absatz 1 und 173 Absatz 2 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 23. September 20052,
+
+gestützt auf die Artikel 113 Absatz 1 und 173 Absatz 2 der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 23. September 2005[^2],
+
 beschliesst:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Gegenstand
+###### Art. 1 Gegenstand
 
-Dieses Gesetz regelt die Organisation der Pensionskasse des Bundes (PUBLICA)
-und legt ihre Aufgaben und Zuständigkeiten fest.
-Art. 2
+Dieses Gesetz regelt die Organisation der Pensionskasse des Bundes (PUBLICA) und legt ihre Aufgaben und Zuständigkeiten fest.
 
-Rechtsform und Sitz
+###### Art. 2 Rechtsform und Sitz
 
-1 PUBLICA ist eine öffentlichrechtliche Anstalt des Bundes mit eigener Rechtsper-
+<sup>1</sup> PUBLICA ist eine öffentlichrechtliche Anstalt des Bundes mit eigener Rechtspersönlichkeit.
 
-sönlichkeit.
-2 Sie hat ihren Sitz in Bern und ist im Handelsregister eingetragen.
+<sup>2</sup> Sie hat ihren Sitz in Bern und ist im Handelsregister eingetragen.
 
-Art. 3
+###### Art. 3 Aufgaben
 
-Aufgaben
+<sup>1</sup> PUBLICA versichert Arbeitnehmende gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod. Sie führt die Vorsorge durch gemäss dem Bundesgesetz vom 25. Juni 1982[^3] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) und dem Freizügigkeitsgesetz vom 17. Dezember 1993[^4] (FZG). Sie ist im Register für die berufliche Vorsorge eingetragen.
 
-1 PUBLICA
+<sup>2</sup> Der Bundesrat kann PUBLICA weitere Aufgaben übertragen, soweit diese mit dem Aufgabenbereich nach diesem Gesetz in einem sachlichen Zusammenhang stehen. Der Bund trägt die entsprechenden Kosten.
 
-versichert Arbeitnehmende gegen die wirtschaftlichen Folgen von
-Alter, Invalidität und Tod. Sie führt die Vorsorge durch gemäss dem Bundesgesetz
-vom 25. Juni 19823 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) und dem Freizügigkeitsgesetz vom 17. Dezember 19934 (FZG). Sie ist
-im Register für die berufliche Vorsorge eingetragen.
-2 Der Bundesrat kann PUBLICA weitere Aufgaben übertragen, soweit diese mit dem
+###### Art. 4 Anschluss
 
-Aufgabenbereich nach diesem Gesetz in einem sachlichen Zusammenhang stehen.
-Der Bund trägt die entsprechenden Kosten.
+<sup>1</sup> PUBLICA angeschlossen sind Arbeitgeber nach Artikel 32*b* des Bundespersonalgesetzes vom 24. März 2000[^5] (BPG).
 
-AS 2007 2239
-1
-SR 101
-2
-BBl 2005 5829
-3
-SR 831.40
-4
-SR 831.42
+<sup>2</sup> PUBLICA können sich ausserdem Arbeitgeber anschliessen, die dem Bund nahe stehen oder öffentliche Aufgaben des Bundes, eines Kantons oder einer Gemeinde erfüllen. Über den Anschluss entscheidet PUBLICA.
 
-1
+<sup>3</sup> Der Anschluss eines Arbeitgebers an PUBLICA erfolgt über einen Anschlussvertrag. Die Vorsorgereglemente sowie die Festlegung der Verwaltungskosten sind Bestandteil der Anschlussverträge.
 
-172.222.1
-Art. 4
+###### Art. 5 Rückgriff auf haftpflichtige Dritte
 
-Bundespersonal
+Gegenüber einem Dritten, der für den Versicherungsfall haftet, tritt PUBLICA bis auf die Höhe der reglementarischen Leistungen in die Ansprüche der versicherten Person und ihrer Hinterlassenen ein. Abwicklung und Umfang des Rückgriffs richten sich nach den Artikeln 72–75 des Bundesgesetzes vom 6. Oktober 2000[^6] über den allgemeinen Teil des Sozialversicherungsrechts (ATSG).
 
-Anschluss
+###### Art. 6 Datenbearbeitung
 
-1 PUBLICA angeschlossen sind Arbeitgeber nach Artikel 32b des Bundespersonal-
+<sup>1</sup> PUBLICA bearbeitet die für die Durchführung der beruflichen Vorsorge notwendigen Personendaten der Versicherten und deren Angehörigen.
 
-gesetzes vom 24. März 20005 (BPG).
-2 PUBLICA können sich ausserdem Arbeitgeber anschliessen, die dem Bund nahe
+<sup>2</sup>
 
-stehen oder öffentliche Aufgaben des Bundes, eines Kantons oder einer Gemeinde
-erfüllen. Über den Anschluss entscheidet PUBLICA.
-3 Der Anschluss eines Arbeitgebers an PUBLICA erfolgt über einen Anschlussver-
+Soweit es zur Erfüllung ihrer Aufgaben notwendig ist, kann sie folgende besonders schützenswerte Personendaten bearbeiten:
 
-trag. Die Vorsorgereglemente sowie die Festlegung der Verwaltungskosten sind
-Bestandteil der Anschlussverträge.
-Art. 5
+- a. Daten über die Gesundheit;
+- b. Daten über Sozialmassnahmen und Betreibungen.
 
-Rückgriff auf haftpflichtige Dritte
+<sup>3</sup> Zum Zweck der Kontrolle der Angaben von Versicherten kann PUBLICA insbesondere elektronisch eigene Daten mit Daten von in- und ausländischen Vorsorgeeinrichtungen und Sozialversicherungen vergleichen, namentlich mit solchen der Eidgenössischen Ausgleichskasse, der Zentralen Ausgleichsstelle, der Schweizerischen Ausgleichskasse, der Militärversicherung, der Schweizerischen Unfallversicherungsanstalt und der IV-Stelle für Versicherte im Ausland.
 
-Gegenüber einem Dritten, der für den Versicherungsfall haftet, tritt PUBLICA bis
-auf die Höhe der reglementarischen Leistungen in die Ansprüche der versicherten
-Person und ihrer Hinterlassenen ein. Abwicklung und Umfang des Rückgriffs richten sich nach den Artikeln 72–75 des Bundesgesetzes vom 6. Oktober 20006 über
-den allgemeinen Teil des Sozialversicherungsrechts (ATSG).
-Art. 6
+<sup>4</sup>
 
-Datenbearbeitung
+Die Kassenkommission (Art. 10 Bst. a) regelt:
 
-1 PUBLICA bearbeitet die für die Durchführung der beruflichen Vorsorge notwen-
+- a. die Zuständigkeit für die Bearbeitung der Daten;
+- b. die Aufbewahrungsfrist;
+- c. die Organisation und den Betrieb automatisierter Systeme;
+- d. die Datensicherheit.
 
-digen Personendaten der Versicherten und deren Angehörigen.
-2 Soweit es zur Erfüllung ihrer Aufgaben notwendig ist, kann sie folgende besonders
+# 2. Abschnitt: Vorsorgewerke
 
-schützenswerte Personendaten bearbeiten:
-a.
+###### Art. 7 Bildung von Vorsorgewerken
 
-Daten über die Gesundheit;
+<sup>1</sup> Für jeden angeschlossenen Arbeitgeber und seine Arbeitnehmenden sowie die ihm zugeordneten Rentenbeziehenden bildet PUBLICA ein eigenes Vorsorgewerk.
 
-b.
+<sup>2</sup> PUBLICA kann für mehrere angeschlossene Arbeitgeber ein gemeinschaftliches Vorsorgewerk bilden.
 
-Daten über Sozialmassnahmen und Betreibungen.
+<sup>3</sup> Vorsorgewerke können auch gebildet oder weitergeführt werden, wenn einem Arbeitgeber nur Rentenbeziehende zugeordnet sind. Will ein angeschlossener Arbeitgeber ein Vorsorgewerk ohne Arbeitnehmende weiterführen, so ist ein neuer Anschlussvertrag abzuschliessen.
 
-3 Zum Zweck der Kontrolle der Angaben von Versicherten kann PUBLICA insbe-
+###### Art. 8 Versicherungstechnische Risiken
 
-sondere elektronisch eigene Daten mit Daten von in- und ausländischen Vorsorgeeinrichtungen und Sozialversicherungen vergleichen, namentlich mit solchen der
-Eidgenössischen Ausgleichskasse, der Zentralen Ausgleichsstelle, der Schweizerischen Ausgleichskasse, der Militärversicherung, der Schweizerischen Unfallversicherungsanstalt und der IV-Stelle für Versicherte im Ausland.
-4 Die Kassenkommission (Art. 10 Bst. a) regelt:
+<sup>1</sup> Jedes Vorsorgewerk trägt seine versicherungstechnischen Risiken selbst.
 
-5
-6
+<sup>2</sup>
 
-2
+PUBLICA bildet für die Gesamtheit der Vorsorgewerke:
 
-a.
+- a. eine Rückstellung zum Ausgleich der in den Vorsorgewerken auftretenden Schwankungen im Risikoverlauf bei Tod und Invalidität, soweit die Schwankungen nicht durch die Risikoprämien gedeckt werden können. Von diesem Risikoausgleich ausgenommen sind Vorsorgewerke ohne Arbeitnehmende (Art. 7 Abs. 3);
+- b. eine Rückstellung für Leistungen in besonderen Härtefällen.
 
-die Zuständigkeit für die Bearbeitung der Daten;
+###### Art. 9 Paritätisches Organ
 
-b.
+<sup>1</sup> Für jedes Vorsorgewerk besteht ein paritätisches Organ, das aus Vertreterinnen und Vertretern des Arbeitgebers und der Arbeitnehmenden zusammengesetzt ist. Bei den nur aus Rentenbeziehenden bestehenden Vorsorgewerken kann auf ein paritätisches Organ verzichtet werden, wenn der Bund, ein Kanton oder eine Gemeinde eine Garantie für die Ausrichtung der Leistungen übernimmt.
 
-die Aufbewahrungsfrist;
+<sup>2</sup> Der Abschluss, die Änderung und die Auflösung des Anschlussvertrages bedarf der Mitwirkung und der Zustimmung des paritätischen Organs.
 
-c.
+<sup>3</sup> Das paritätische Organ nimmt die Aufgaben und Kompetenzen wahr, welche ihm durch dieses Gesetz, das Geschäfts- und Organisationsreglement von PUBLICA und durch den Anschlussvertrag zugeteilt werden.
 
-die Organisation und den Betrieb automatisierter Systeme;
+<sup>4</sup> Der Arbeitgeber und seine Arbeitnehmenden bestimmen ihre Vertreterinnen und Vertreter im paritätischen Organ.
 
-d.
+# 3. Abschnitt: Organisation
 
-die Datensicherheit.
-
-SR 172.220.1
-SR 830.1
-
-PUBLICA-Gesetz
-
-172.222.1
-
-2. Abschnitt: Vorsorgewerke
-Art. 7
-
-Bildung von Vorsorgewerken
-
-1 Für jeden angeschlossenen Arbeitgeber und seine Arbeitnehmenden sowie die ihm
-
-zugeordneten Rentenbeziehenden bildet PUBLICA ein eigenes Vorsorgewerk.
-2 PUBLICA kann für mehrere angeschlossene Arbeitgeber ein gemeinschaftliches
-
-Vorsorgewerk bilden.
-3 Vorsorgewerke
-
-können auch gebildet oder weitergeführt werden, wenn einem
-Arbeitgeber nur Rentenbeziehende zugeordnet sind. Will ein angeschlossener
-Arbeitgeber ein Vorsorgewerk ohne Arbeitnehmende weiterführen, so ist ein neuer
-Anschlussvertrag abzuschliessen.
-Art. 8
-
-Versicherungstechnische Risiken
-
-1 Jedes Vorsorgewerk trägt seine versicherungstechnischen Risiken selbst.
-2 PUBLICA bildet für die Gesamtheit der Vorsorgewerke:
-
-a.
-
-eine Rückstellung zum Ausgleich der in den Vorsorgewerken auftretenden
-Schwankungen im Risikoverlauf bei Tod und Invalidität, soweit die
-Schwankungen nicht durch die Risikoprämien gedeckt werden können. Von
-diesem Risikoausgleich ausgenommen sind Vorsorgewerke ohne Arbeitnehmende (Art. 7 Abs. 3);
-
-b.
-
-eine Rückstellung für Leistungen in besonderen Härtefällen.
-
-Art. 9
-
-Paritätisches Organ
-
-1 Für jedes Vorsorgewerk besteht ein paritätisches Organ, das aus Vertreterinnen
-
-und Vertretern des Arbeitgebers und der Arbeitnehmenden zusammengesetzt ist. Bei
-den nur aus Rentenbeziehenden bestehenden Vorsorgewerken kann auf ein paritätisches Organ verzichtet werden, wenn der Bund, ein Kanton oder eine Gemeinde
-eine Garantie für die Ausrichtung der Leistungen übernimmt.
-2 Der Abschluss, die Änderung und die Auflösung des Anschlussvertrages bedarf
-
-der Mitwirkung und der Zustimmung des paritätischen Organs.
-3 Das paritätische Organ nimmt die Aufgaben und Kompetenzen wahr, welche ihm
-
-durch dieses Gesetz, das Geschäfts- und Organisationsreglement von PUBLICA und
-durch den Anschlussvertrag zugeteilt werden.
-4 Der Arbeitgeber und seine Arbeitnehmenden bestimmen ihre Vertreterinnen und
-
-Vertreter im paritätischen Organ.
-
-3
-
-172.222.1
-
-Bundespersonal
-
-3. Abschnitt: Organisation
-Art. 10
-
-Organe
+###### Art. 10 Organe
 
 PUBLICA verfügt über folgende Organe:
-a.
 
-Kassenkommission;
+- a. Kassenkommission;
+- b. Delegiertenversammlung;
+- c. Direktion;
+- d. Revisionsstelle nach Artikel 53 Absatz 1 BVG[^7].
 
-b.
+###### Art. 11 Aufgaben der Kassenkommission
 
-Delegiertenversammlung;
+<sup>1</sup> Die Kassenkommission ist das oberste Organ von PUBLICA. Sie übt die Leitung sowie die Aufsicht und Kontrolle über die Geschäftsführung von PUBLICA aus.
 
-c.
+<sup>2</sup>
 
-Direktion;
+Sie hat zudem namentlich die folgenden Aufgaben:
 
-d.
+- a. Abschluss und Auflösung von Anschlussverträgen;
+- b Ernennung der Direktion;
+- c. Wahl der Revisionsstelle und der Expertin oder des Experten für berufliche Vorsorge;
+- d. Genehmigung der Jahresrechnung;
+- e. Einleitung von Sanierungsmassnahmen;
+- f. Entscheid über die Äufnung von Rückstellungen nach Artikel 8 Absatz 2;
+- g. Entscheid über die Bildung gemeinschaftlicher Vorsorgewerke (Art. 7 Abs. 2);
+- h. Bestimmung der internen Beschwerdeinstanz nach Artikel 35 Absatz 1 BPG[^8].
 
-Revisionsstelle nach Artikel 53 Absatz 1 BVG7.
+<sup>3</sup>
 
-Art. 11
+Sie erlässt namentlich:
 
-Aufgaben der Kassenkommission
+- a. das Geschäfts- und Organisationsreglement;
+- b. die Grundsätze der Risikopolitik;
+- c. das Reglement über die Rückstellungen und Reserven;
+- d.[^9] das Anlagereglement, einschliesslich der Anlagestrategien (Art. 15 Abs. 2);
+- e. das Datenbearbeitungsreglement (Art. 6 Abs. 4);
+- f. das Kostenreglement;
+- g. das Mustervorsorgereglement;
+- h. den Musteranschlussvertrag.
 
-1 Die Kassenkommission ist das oberste Organ von PUBLICA. Sie übt die Leitung
+###### Art. 12 Wahl und Organisation der Kassenkommission
 
-sowie die Aufsicht und Kontrolle über die Geschäftsführung von PUBLICA aus.
-2 Sie hat zudem namentlich die folgenden Aufgaben:
+<sup>1</sup> Die Kassenkommission besteht aus 16 Mitgliedern; die Amtsdauer der Mitglieder beträgt vier Jahre.
 
-a.
+<sup>2</sup> Sie ist paritätisch zusammengesetzt. Die Anzahl der Vertreterinnen und Vertreter der Arbeitgeber und Arbeitnehmenden pro Vorsorgewerk richtet sich nach dem Anteil des Deckungskapitals der einzelnen Vorsorgewerke am gesamten Deckungskapital von PUBLICA. Mindestens je ein Sitz steht der Gesamtheit der Verwaltungseinheiten der dezentralen Bundesverwaltung nach Artikel 32*a* Absatz 2 BPG[^10] und der Gesamtheit der angeschlossenen Arbeitgeber nach Artikel 4 Absatz 2 dieses Gesetzes zu.
 
-Abschluss und Auflösung von Anschlussverträgen;
+<sup>3</sup> Die Vertretung der Arbeitnehmenden wird durch die Delegiertenversammlung gewählt.
 
-b
+<sup>4</sup> Die Arbeitgeber bestimmen ihre Vertretung in der Kassenkommission. Arbeitgeber können sich zusammenschliessen und eine gemeinsame Vertretung bestimmen.
 
-Ernennung der Direktion;
+<sup>5</sup> Die von den Arbeitnehmenden und den Arbeitgebern gewählten Mitglieder der Kassenkommission müssen nicht Versicherte von PUBLICA sein.
 
-c.
+<sup>6</sup> Die Kassenkommission konstituiert sich selbst. Sie kann Fachleute beiziehen und Ausschüsse einsetzen, deren Mitglieder nicht der Kassenkommission angehören müssen.
 
-Wahl der Revisionsstelle und der Expertin oder des Experten für berufliche
-Vorsorge;
+###### Art. 13 Delegiertenversammlung
 
-d.
+<sup>1</sup> Die Delegiertenversammlung setzt sich aus Arbeitnehmenden der angeschlossenen Arbeitgeber zusammen. Sie wählt die Vertretung der Arbeitnehmenden in die Kassenkommission.
 
-Genehmigung der Jahresrechnung;
+<sup>2</sup> Sie kann zu allen Belangen von PUBLICA Anträge an die Kassenkommission stellen.
 
-e.
+<sup>3</sup> Sie wird jährlich von der Kassenkommission und der Direktion über den Geschäftsverlauf von PUBLICA orientiert.
 
-Einleitung von Sanierungsmassnahmen;
+<sup>4</sup> Die Delegiertenversammlung hat 80 Mitglieder. Die Anzahl der Delegierten pro Vorsorgewerk richtet sich nach dem Anteil des Deckungskapitals der einzelnen Vorsorgewerke am gesamten Deckungskapital von PUBLICA. Vorsorgewerke können sich zusammenschliessen und eine gemeinsame Vertretung in der Delegiertenversammlung bestimmen.
 
-f.
+<sup>5</sup> Die Amtsdauer der Delegierten beträgt vier Jahre.
 
-Entscheid über die Äufnung von Rückstellungen nach Artikel 8 Absatz 2;
+###### Art. 14 Direktion
 
-g.
+<sup>1</sup> Die Direktion besorgt die laufenden Geschäfte von PUBLICA. Sie nimmt in beratender Funktion an den Sitzungen der Kassenkommission und deren Ausschüssen teil und kann Anträge stellen. Sie ernennt das Personal von PUBLICA.
 
-Entscheid über die Bildung gemeinschaftlicher Vorsorgewerke (Art. 7 Abs. 2);
+<sup>2</sup> Die Direktion und das übrige Personal von PUBLICA unterstehen dem BPG[^11]. Sie sind für die berufliche Vorsorge bei PUBLICA versichert.
 
-h.
+# 4. Abschnitt: Vermögensanlage und Rechnungslegung
 
-Bestimmung der internen Beschwerdeinstanz nach Artikel 35 Absatz 1
-BPG8.
+###### Art. 15[^12] Anlage des Vermögens und Verwendung der Vermögenserträge
 
-3 Sie erlässt namentlich:
+<sup>1</sup> Das Vermögen wird gestützt auf die von der Kassenkommission verabschiedeten Grundsätze der Risikopolitik und die entsprechenden Anlagestrategien angelegt.
 
-7
-8
+<sup>2</sup>
 
-4
+Die Kassenkommission bestimmt je eine eigene Anlagestrategie für:
 
-a.
+- a. die Vermögenswerte der Vorsorgewerke nach Artikel 7 Absatz 1;
+- b. die Vermögenswerte der Vorsorgewerke nach Artikel 7 Absatz 3;
+- c. die übrigen Vermögenswerte von PUBLICA, insbesondere die Rückstellungen nach Artikel 8 Absatz 2 und das Betriebskapital.
 
-das Geschäfts- und Organisationsreglement;
+<sup>3</sup> Der Ertrag beziehungsweise der Verlust aus der Anlage des Vermögens wird jährlich auf die einzelnen Vorsorgewerke und auf PUBLICA entsprechend dem Anteil am Vermögen und der massgebenden Anlagestrategie aufgeteilt.
 
-b.
+<sup>4</sup> Das paritätische Organ des einzelnen Vorsorgewerks entscheidet über die Verwendung der dem Vorsorgewerk nach Äufnung seiner reglementarischen Rückstellungen und Reserven verbleibenden Erträge. Bei Vorsorgewerken nach Artikel 7 Absatz 3 entscheidet anstelle des paritätischen Organs die Kassenkommission.
 
-die Grundsätze der Risikopolitik;
+###### Art. 16 Bilanzierung
 
-c.
+<sup>1</sup> PUBLICA führt die Vorsorgwerke nach dem Grundsatz der Bilanzierung in geschlossener Kasse.
 
-das Reglement über die Rückstellungen und Reserven;
+<sup>2</sup> Vom Grundsatz der Bilanzierung in geschlossener Kasse kann ein einzelnes Vorsorgewerk abweichen, wenn der Bund, ein Kanton oder eine Gemeinde die Garantie für die Ausrichtung der Leistungen übernimmt.
 
-d.
+###### Art. 17 Rechnungslegung
 
-das Anlagereglement, einschliesslich der Anlagestrategie;
+<sup>1</sup> PUBLICA führt für jedes Vorsorgewerk getrennt Rechnung.
 
-e.
+<sup>2</sup> Umfasst ein Vorsorgewerk mehrere Arbeitgeber, so kann PUBLICA auf Verlangen nach Arbeitgebern getrennt Rechnung führen. Die Arbeitgeber tragen die Mehrkosten.
 
-das Datenbearbeitungsreglement (Art. 6 Abs. 4);
+<sup>3</sup> Die Rückstellungen nach Artikel 8 Absatz 2 werden der Bilanz von PUBLICA zugeordnet.
 
-f.
+# 5. Abschnitt: Übergangsbestimmungen
 
-das Kostenreglement;
+###### Art. 18 Übergang der Vorsorgeverhältnisse
 
-g.
+<sup>1</sup> Die Freizügigkeitsleistung nach dem FZG[^13] wird den Versicherten auf den Zeitpunkt des Inkrafttretens dieses Gesetzes als Einmaleinlage gutgeschrieben.
 
-das Mustervorsorgereglement;
+<sup>2</sup> Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes wird für PUBLICA und jedes Vorsorgewerk je eine Eröffnungsbilanz erstellt. Diese gibt Auskunft über die Vermögenswerte, Verpflichtungen, Reserven und Rückstellungen sowie die freien Mittel.
 
-h.
+<sup>3</sup> Alle unter bisherigem Recht entstandenen Invalidenrenten sowie die reglementarischen Zuschläge zu den Renten werden unverändert übernommen. Ändern sich die individuellen Leistungsvoraussetzungen nach der Überführung, so werden die Leistungsansprüche gestützt auf die jeweils geltenden Bestimmungen beurteilt.
 
-den Musteranschlussvertrag.
+<sup>4</sup> Versicherte, deren Rechte durch Artikel 71 Absatz 1 der Verordnung vom 24. August 1994[^14] über die Pensionskasse des Bundes (PKB-Statuten) geregelt werden, behalten diese auch unter dem neuen Recht. Das für die Finanzierung der Leistungen im Zeitpunkt der Pensionierung fehlende Deckungskapital ist PUBLICA von den jeweiligen Arbeitgebern zu vergüten. Diese können dafür Arbeitgeberbeitragsreserven verwenden.
 
-SR 831.40
-SR 172.220.1
+###### Art. 19 Fehlbetragsschuld nach den PKB-Statuten
 
-PUBLICA-Gesetz
+<sup>1</sup> Der Bund übernimmt den Fehlbetragsanteil gemäss Schlussabrechnung der Pensionskasse des Bundes (PKB) per 31. Mai 2003 in der Höhe von 11 935 517 302 Franken.
 
-Art. 12
+<sup>2</sup> Die von der PKB zu PUBLICA migrierten angeschlossenen Organisationen schulden PUBLICA ihren während der Geltungsdauer der PKB-Statuten[^15] betragsmässig festgelegten Fehlbetrag (eingefrorener Fehlbetrag). Die vor dem 1. Juni 2003 aus der PKB ausgetretenen Organisationen schulden über den beim Austritt bezahlten eingefrorenen Fehlbetrag hinaus keinen zusätzlichen Fehlbetrag. Vorbehalten bleiben spezialrechtliche Normen, welche die Übernahme des fehlenden Deckungskapitals durch den Arbeitgeber vorsehen.
 
-172.222.1
+<sup>3</sup> Der Bund kann die Fehlbetragsschuld von einzelnen PUBLICA angeschlossenen Organisationen, die ihm besonders nahe stehen, ganz oder teilweise übernehmen, wenn die Bezahlung für die betreffende Organisation eine schwerwiegende finanzielle Härte zur Folge hat. Der Bundesrat regelt die Voraussetzungen, die Begrenzung und die Modalitäten der Übernahme.
 
-Wahl und Organisation der Kassenkommission
+<sup>4</sup> Die vor dem 1. Juni 2003 aus der PKB ausgetretenen Arbeitgeber, bei denen während der Geltungsdauer der PKB-Statuten kein eingefrorener Fehlbetragsanteil festgelegt wurde, schulden über den beim Austritt gestützt auf Artikel 59 Absatz 3 der PKB-Statuten berechneten und fällig gewordenen Fehlbetrag hinaus keinen zusätzlichen Fehlbetrag. Vorbehalten bleiben spezialrechtliche Normen, welche die Übernahme des fehlenden Deckungskapitals durch den Arbeitgeber vorsehen.
 
-1 Die Kassenkommission besteht aus 16 Mitgliedern; die Amtsdauer der Mitglieder
+###### Art. 20 Begleichung und Verzinsung der Fehlbetragsschulden
 
-beträgt vier Jahre.
-2 Sie ist paritätisch zusammengesetzt. Die Anzahl der Vertreterinnen und Vertreter
+<sup>1</sup> Der Bund trägt seine Fehlbetragsschuld nach Artikel 19 Absatz 1 bis am 31. Mai 2008 ab.
 
-der Arbeitgeber und Arbeitnehmenden pro Vorsorgewerk richtet sich nach dem
-Anteil des Deckungskapitals der einzelnen Vorsorgewerke am gesamten Deckungskapital von PUBLICA. Mindestens je ein Sitz steht der Gesamtheit der Verwaltungseinheiten der dezentralen Bundesverwaltung nach Artikel 32a Absatz 2 BPG9
-und der Gesamtheit der angeschlossenen Arbeitgeber nach Artikel 4 Absatz 2 dieses
-Gesetzes zu.
-3 Die
+<sup>2</sup> Fehlbetragsschulden der PUBLICA angeschlossenen Organisationen sind innert einer mit PUBLICA vertraglich festzulegenden Frist abzutragen, längstens aber innert acht Jahren nach Inkrafttreten dieses Gesetzes.
 
-Vertretung der Arbeitnehmenden wird durch die Delegiertenversammlung
-gewählt.
+<sup>3</sup> Der Bund trägt die als Folge von Härtefällen (Art. 19 Abs. 3) übernommenen Fehlbetragsschulden innert fünf Jahren ab dem Zeitpunkt ab, in dem das Härtefallgesuch ganz oder teilweise gutgeheissen wurde.
 
-4 Die Arbeitgeber bestimmen ihre Vertretung in der Kassenkommission. Arbeitgeber
+<sup>4</sup> Fehlbetragsschulden sind zum für die aktiven Versicherten jeweils geltenden technischen Zinssatz zu verzinsen.
 
-können sich zusammenschliessen und eine gemeinsame Vertretung bestimmen.
-5 Die von den Arbeitnehmenden und den Arbeitgebern gewählten Mitglieder der
+<sup>5</sup> Die dem Bund aus der Rückzahlung der Fehlbetragsschuld entstehende Belastung wird in der Bestandesrechnung des Bundes aktiviert und zu Lasten der Erfolgsrechnungen späterer Jahre abgeschrieben.
 
-Kassenkommission müssen nicht Versicherte von PUBLICA sein.
-6 Die Kassenkommission konstituiert sich selbst. Sie kann Fachleute beiziehen und
+###### Art. 21 Aufhebung von Bundesgarantien
 
-Ausschüsse einsetzen, deren Mitglieder nicht der Kassenkommission angehören
-müssen.
-Art. 13
+<sup>1</sup>
 
-Delegiertenversammlung
+Rückwirkend erlöschen unter Vorbehalt von Absatz 2 alle Garantien gemäss Eröffnungsbilanz von PUBLICA, wonach der Bund das fehlende Deckungskapital für den Fall übernommen hat, dass:
 
-1 Die Delegiertenversammlung setzt sich aus Arbeitnehmenden der angeschlossenen
+- a. PUBLICA bei Pensionierungen von weiblichen Angehörigen der Eintrittsgeneration Forderungen gegenüber angeschlossenen Organisationen gemäss Artikel 74 der Verordnung vom 25. April 2001[^16] über die Versicherung im Kernplan des Bundes gerichtlich nicht einbringen kann;
+- b. die neue Regelung für die freiwillige vorzeitige Pensionierung nicht auf den 1. Januar 2005 in Kraft gesetzt werden kann, bis zu deren Inkraftsetzung, spätestens jedoch bis zum Ablauf einer allfälligen Übergangsfrist;
+- c. ein rechtskräftiges Gerichtsurteil zu Ungunsten von PUBLICA oder des Bundes vorliegt, soweit der Anspruch auf die vorsorgerechtliche Leistung vor der Migration entstanden ist, namentlich im Fall von zum Migrationszeitpunkt pendenten Prozessen.
 
-Arbeitgeber zusammen. Sie wählt die Vertretung der Arbeitnehmenden in die Kassenkommission.
-2 Sie kann zu allen Belangen von PUBLICA Anträge an die Kassenkommission
+<sup>2</sup> Die Bundesgarantie nach Absatz 1 Buchstabe c bleibt für Gerichtsfälle von besonderer finanzieller Tragweite bestehen. Als Gerichtsfall mit besonderer finanzieller Tragweite gilt ein Urteil, das auf Grund seines präjudiziellen Charakters die Anpassung zusätzlicher Versicherungsverhältnisse erfordert und das wegen der Höhe der fehlenden Deckungskapitalien oder wegen des für PUBLICA aus der Anpassung der Versicherungsverhältnisse entstehenden Bearbeitungsaufwandes ausserordentlich hohe Kosten verursacht.
 
-stellen.
-3 Sie
+###### Art. 22 Betriebskapital
 
-wird jährlich von der Kassenkommission und der Direktion über den
-Geschäftsverlauf von PUBLICA orientiert.
+Zur Finanzierung der betrieblich notwendigen Erstaufwendungen für die Errichtung von PUBLICA per 1. Juni 2003 bezahlt der Bund an PUBLICA einen einmaligen Betrag von 10 Millionen Franken.
 
-4 Die Delegiertenversammlung hat 80 Mitglieder. Die Anzahl der Delegierten pro
+###### Art. 23 Einmaliger Bundesbeitrag für den Rentnerbestand
 
-Vorsorgewerk richtet sich nach dem Anteil des Deckungskapitals der einzelnen
-Vorsorgewerke am gesamten Deckungskapital von PUBLICA. Vorsorgewerke
-können sich zusammenschliessen und eine gemeinsame Vertretung in der Delegiertenversammlung bestimmen.
-5 Die Amtsdauer der Delegierten beträgt vier Jahre.
+<sup>1</sup> Der Bund bezahlt PUBLICA mittels einer Einmaleinlage den erforderlichen Betrag, um den zusätzlichen Deckungskapitalbedarf auszugleichen, der sich aus der Senkung des technischen Zinssatzes nach Absatz 3 auf dem in Absatz 2 definierten Rentnerbestand am Tag des Inkrafttretens dieses Gesetzes ergibt.
 
-Art. 14
+<sup>2</sup> Als Rentnerbestand gelten die Alters-, Invaliden- und Hinterlassenenrentnerinnen und -rentner, deren Renten spätestens am Tag vor dem Inkrafttreten dieses Gesetzes zu laufen begonnen haben. Darin eingeschlossen sind die Rentnerinnen und Rentner, die beim Austritt ihres Arbeitgebers vor dem 1. Juni 2003 bei der PKB zurück geblieben sind (geschlossene Rentnerbestände).
 
-Direktion
+<sup>3</sup> Der technische Zinssatz wird auf den geschlossenen Rentnerbeständen auf 3 Prozent und auf dem restlichen Rentnerbestand auf 3,5 Prozent gesenkt.
 
-1 Die Direktion besorgt die laufenden Geschäfte von PUBLICA. Sie nimmt in bera-
+<sup>4</sup> Der vom Bund nach Absatz 1 geschuldete Betrag reduziert sich um die Rückstellung, die PUBLICA für die geschlossenen Rentnerbestände gebildet hat.
 
-tender Funktion an den Sitzungen der Kassenkommission und deren Ausschüssen
-teil und kann Anträge stellen. Sie ernennt das Personal von PUBLICA.
+<sup>5</sup> PUBLICA weist die Einmaleinlage des Bundes den einzelnen Vorsorgewerken unter Beachtung der unterschiedlich hohen technischen Zinssätze (Abs. 3) sowie anteilsmässig zum Deckungskapital ihres Bestandes an Alters-, Invaliden- und Hinterlassenenrentnerinnen und -rentnern zu.
 
-9
+<sup>6</sup> Mit der Einmaleinlage übernimmt der Bund gegenüber dem Rentnerbestand nach Absatz 2, insbesondere auch gegenüber den geschlossenen Rentnerbeständen, keine Arbeitgeberpflichten. Vorbehalten bleiben seine Verpflichtungen als Arbeitgeber gegenüber seinen eigenen Rentnerinnen und Rentnern (Art. 32*b* Abs. 1 BPG[^17]).
 
-SR 172.220.1
+###### Art. 24 Bildung und Auflösung von Vorsorgewerken der geschlossenen Rentnerbestände
 
-5
+<sup>1</sup> Die geschlossenen Rentnerbestände werden in eigenen Vorsorgewerken geführt; die Bildung gemeinschaftlicher Vorsorgewerke ist möglich. Die Kassenkommission nimmt die Funktion des paritätischen Organs wahr. Im Falle einer Überführung dieser Rentnerinnen und Rentner in das Vorsorgewerk Bund nach Absatz 4 übernimmt dessen paritätisches Organ diese Funktion.
 
-172.222.1
+<sup>2</sup> Die Auflösung eines Vorsorgewerks eines geschlossenen Rentnerbestandes richtet sich nach den Grundsätzen der Gesamtliquidation. Ein allfälliger Vermögensüberschuss wird auf die verbleibenden Vorsorgewerke der geschlossenen Rentnerbestände anteilsmässig zu ihren Deckungskapitalien verteilt*.*
 
-Bundespersonal
+<sup>3</sup> Hat das letzte Vorsorgewerk der geschlossenen Rentnerbestände keine Rentnerinnen und Rentner mehr und verbleiben nach seiner Auflösung freie Mittel, so werden diese dem Vorsorgewerk Bund zugewiesen.
 
-2 Die Direktion und das übrige Personal von PUBLICA unterstehen dem BPG10. Sie
-sind für die berufliche Vorsorge bei PUBLICA versichert.
+<sup>4</sup> Der Bundesrat kann die geschlossenen Rentnerbestände vorzeitig auflösen lassen und die verbleibenden Rentnerinnen und Rentner zusammen mit dem vorhandenen Vorsorgevermögen in sein Vorsorgewerk überführen. Die ehemaligen Arbeitgeber bleiben auch in diesem Fall zur Finanzierung einer allfälligen ausserordentlichen Teuerungsanpassung zuständig.
 
-4. Abschnitt: Vermögensanlage und Rechnungslegung
-Art. 15
+###### Art. 25 Garantie der Altersrenten für die Übergangsgeneration
 
-Anlage des Vermögens und Verwendung der Vermögenserträge
+Alle aktiven Versicherten, die im Zeitpunkt des Inkrafttretens dieses Gesetzes das 55., aber noch nicht das 65. Altersjahr vollendet haben, haben Anspruch auf eine statische Besitzstandsgarantie im Umfang von 95 Prozent der nach bisherigem Recht im Alter von 62 Jahren erreichbaren Altersrente, mindestens aber auf die Altersleistungen nach diesem Gesetz. Erfolgt die freiwillige vorzeitige Pensionierung vor dem vollendeten 62. Altersjahr, so wird der garantierte Anspruch versicherungsmathematisch gekürzt. Die aus der Besitzstandsgarantie resultierenden Kosten trägt PUBLICA.
 
-1 Das Vermögen aller PUBLICA angeschlossenen Vorsorgewerke wird gestützt auf
+###### Art. 26 Vorbereitung des Wechsels zur Sammeleinrichtung PUBLICA
 
-die von der Kassenkommission verabschiedeten Grundsätze der Risikopolitik angelegt.
-2 Nach Äufnung der Rückstellungen nach Artikel 8 Absatz 2 wird der Ertrag bezie-
+<sup>1</sup> Die Arbeitgeber und ihre Arbeitnehmenden bestimmen vor dem Inkrafttreten dieses Gesetzes ihre Vertretung im paritätischen Organ.
 
-hungsweise Verlust aus der Anlage nach Absatz 1 jährlich auf die einzelnen Vorsorgewerke einschliesslich jene der geschlossenen Rentnerbestände (Art. 24 Abs. 1)
-entsprechend ihrem jeweiligen Anteil am gesamten Vermögen der Vorsorgewerke
-aufgeteilt.
-3 Das paritätische Organ des einzelnen Vorsorgewerks entscheidet über die Verwen-
+<sup>2</sup> Das nach Absatz 1 bestellte paritätische Organ trifft die notwendigen Massnahmen, damit der Anschlussvertrag einschliesslich der Vorsorgereglemente auf den Zeitpunkt des Inkrafttretens dieses Gesetzes wirksam werden kann.
 
-dung der dem Vorsorgewerk nach Äufnung seiner reglementarischen Rückstellungen und Reserven verbleibenden Erträge.
-Art. 16
+<sup>3</sup> Die bisherige Kassenkommission nach PKB-Gesetz vom 23. Juni 2000[^18] trifft vor dem Inkrafttreten dieses Gesetzes die notwendigen Entscheide. Die Kassenkommission nach diesem Gesetz ist innert eines Jahres nach Inkrafttreten dieses Gesetzes zu bestellen. Bis sie bestellt ist, nimmt die bisherige Kassenkommission die Aufgaben nach Artikel 11 dieses Gesetzes wahr.
 
-Bilanzierung
+# 6. Abschnitt: Schlussbestimmungen
 
-1 PUBLICA
+###### Art. 27 Aufhebung des PKB-Gesetzes
 
-führt die Vorsorgwerke nach dem Grundsatz der Bilanzierung in
-geschlossener Kasse.
+Das PKB-Gesetz vom 23. Juni 2000[^19] wird aufgehoben.
 
-2 Vom Grundsatz der Bilanzierung in geschlossener Kasse kann ein einzelnes Vor-
-
-sorgewerk abweichen, wenn der Bund, ein Kanton oder eine Gemeinde die Garantie
-für die Ausrichtung der Leistungen übernimmt.
-Art. 17
-
-Rechnungslegung
-
-1 PUBLICA führt für jedes Vorsorgewerk getrennt Rechnung.
-2 Umfasst ein Vorsorgewerk mehrere Arbeitgeber, so kann PUBLICA auf Verlangen
-
-nach Arbeitgebern getrennt Rechnung führen. Die Arbeitgeber tragen die Mehrkosten.
-3 Die Rückstellungen nach Artikel 8 Absatz 2 werden der Bilanz von PUBLICA
-
-zugeordnet.
-
-5. Abschnitt: Übergangsbestimmungen
-Art. 18
-
-Übergang der Vorsorgeverhältnisse
-
-1 Die Freizügigkeitsleistung nach dem FZG11 wird den Versicherten auf den Zeit-
-
-punkt des Inkrafttretens dieses Gesetzes als Einmaleinlage gutgeschrieben.
-10
-
-6
-
-SR 172.220.1
-
-PUBLICA-Gesetz
-
-172.222.1
-
-2 Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes wird für PUBLICA und jedes
-
-Vorsorgewerk je eine Eröffnungsbilanz erstellt. Diese gibt Auskunft über die Vermögenswerte, Verpflichtungen, Reserven und Rückstellungen sowie die freien
-Mittel.
-3 Alle unter bisherigem Recht entstandenen Invalidenrenten sowie die reglementa-
-
-rischen Zuschläge zu den Renten werden unverändert übernommen. Ändern sich die
-individuellen Leistungsvoraussetzungen nach der Überführung, so werden die Leistungsansprüche gestützt auf die jeweils geltenden Bestimmungen beurteilt.
-4 Versicherte,
-
-deren Rechte durch Artikel 71 Absatz 1 der Verordnung vom
-24. August 199412 über die Pensionskasse des Bundes (PKB-Statuten) geregelt
-werden, behalten diese auch unter dem neuen Recht. Das für die Finanzierung der
-Leistungen im Zeitpunkt der Pensionierung fehlende Deckungskapital ist PUBLICA
-von den jeweiligen Arbeitgebern zu vergüten. Diese können dafür Arbeitgeberbeitragsreserven verwenden.
-Art. 19
-
-Fehlbetragsschuld nach den PKB-Statuten
-
-1 Der Bund übernimmt den Fehlbetragsanteil gemäss Schlussabrechnung der Pen-
-
-sionskasse des Bundes (PKB) per 31. Mai 2003 in der Höhe von 11 935 517 302
-Franken.
-2 Die von der PKB zu PUBLICA migrierten angeschlossenen Organisationen schul-
-
-den PUBLICA ihren während der Geltungsdauer der PKB-Statuten13 betragsmässig
-festgelegten Fehlbetrag (eingefrorener Fehlbetrag). Die vor dem 1. Juni 2003 aus der
-PKB ausgetretenen Organisationen schulden über den beim Austritt bezahlten eingefrorenen Fehlbetrag hinaus keinen zusätzlichen Fehlbetrag. Vorbehalten bleiben
-spezialrechtliche Normen, welche die Übernahme des fehlenden Deckungskapitals
-durch den Arbeitgeber vorsehen.
-3 Der Bund kann die Fehlbetragsschuld von einzelnen PUBLICA angeschlossenen
-
-Organisationen, die ihm besonders nahe stehen, ganz oder teilweise übernehmen,
-wenn die Bezahlung für die betreffende Organisation eine schwerwiegende finanzielle Härte zur Folge hat. Der Bundesrat regelt die Voraussetzungen, die Begrenzung und die Modalitäten der Übernahme.
-4 Die vor dem 1. Juni 2003 aus der PKB ausgetretenen Arbeitgeber, bei denen wäh-
-
-rend der Geltungsdauer der PKB-Statuten kein eingefrorener Fehlbetragsanteil
-festgelegt wurde, schulden über den beim Austritt gestützt auf Artikel 59 Absatz 3
-der PKB-Statuten berechneten und fällig gewordenen Fehlbetrag hinaus keinen
-zusätzlichen Fehlbetrag. Vorbehalten bleiben spezialrechtliche Normen, welche die
-Übernahme des fehlenden Deckungskapitals durch den Arbeitgeber vorsehen.
-
-11
-12
-13
-
-SR 831.42
-[AS 1995 533]
-[AS 1995 533 3705, 1999 2451. AS 2004 301 Art. 1]
-
-7
-
-172.222.1
-Art. 20
-
-Bundespersonal
-
-Begleichung und Verzinsung der Fehlbetragsschulden
-
-1 Der Bund trägt seine Fehlbetragsschuld nach Artikel 19 Absatz 1 bis am 31. Mai
-
-2008 ab.
-2 Fehlbetragsschulden der PUBLICA angeschlossenen Organisationen sind innert
-
-einer mit PUBLICA vertraglich festzulegenden Frist abzutragen, längstens aber
-innert acht Jahren nach Inkrafttreten dieses Gesetzes.
-3 Der Bund trägt die als Folge von Härtefällen (Art. 19 Abs. 3) übernommenen
-
-Fehlbetragsschulden innert fünf Jahren ab dem Zeitpunkt ab, in dem das Härtefallgesuch ganz oder teilweise gutgeheissen wurde.
-4 Fehlbetragsschulden
-
-sind zum für die aktiven Versicherten jeweils geltenden
-technischen Zinssatz zu verzinsen.
-
-5 Die dem Bund aus der Rückzahlung der Fehlbetragsschuld entstehende Belastung
-
-wird in der Bestandesrechnung des Bundes aktiviert und zu Lasten der Erfolgsrechnungen späterer Jahre abgeschrieben.
-Art. 21
-
-Aufhebung von Bundesgarantien
-
-1 Rückwirkend
-
-erlöschen unter Vorbehalt von Absatz 2 alle Garantien gemäss
-Eröffnungsbilanz von PUBLICA, wonach der Bund das fehlende Deckungskapital
-für den Fall übernommen hat, dass:
-a.
-
-PUBLICA bei Pensionierungen von weiblichen Angehörigen der Eintrittsgeneration Forderungen gegenüber angeschlossenen Organisationen gemäss
-Artikel 74 der Verordnung vom 25. April 200114 über die Versicherung im
-Kernplan des Bundes gerichtlich nicht einbringen kann;
-
-b.
-
-die neue Regelung für die freiwillige vorzeitige Pensionierung nicht auf den
-1. Januar 2005 in Kraft gesetzt werden kann, bis zu deren Inkraftsetzung,
-spätestens jedoch bis zum Ablauf einer allfälligen Übergangsfrist;
-
-c.
-
-ein rechtskräftiges Gerichtsurteil zu Ungunsten von PUBLICA oder des
-Bundes vorliegt, soweit der Anspruch auf die vorsorgerechtliche Leistung
-vor der Migration entstanden ist, namentlich im Fall von zum Migrationszeitpunkt pendenten Prozessen.
-
-2 Die Bundesgarantie nach Absatz 1 Buchstabe c bleibt für Gerichtsfälle von beson-
-
-derer finanzieller Tragweite bestehen. Als Gerichtsfall mit besonderer finanzieller
-Tragweite gilt ein Urteil, das auf Grund seines präjudiziellen Charakters die Anpassung zusätzlicher Versicherungsverhältnisse erfordert und das wegen der Höhe der
-fehlenden Deckungskapitalien oder wegen des für PUBLICA aus der Anpassung der
-Versicherungsverhältnisse entstehenden Bearbeitungsaufwandes ausserordentlich
-hohe Kosten verursacht.
-
-14
-
-8
-
-SR 172.222.034.1
-
-PUBLICA-Gesetz
-
-Art. 22
-
-172.222.1
-
-Betriebskapital
-
-Zur Finanzierung der betrieblich notwendigen Erstaufwendungen für die Errichtung
-von PUBLICA per 1. Juni 2003 bezahlt der Bund an PUBLICA einen einmaligen
-Betrag von 10 Millionen Franken.
-Art. 23
-
-Einmaliger Bundesbeitrag für den Rentnerbestand
-
-1 Der
-
-Bund bezahlt PUBLICA mittels einer Einmaleinlage den erforderlichen
-Betrag, um den zusätzlichen Deckungskapitalbedarf auszugleichen, der sich aus der
-Senkung des technischen Zinssatzes nach Absatz 3 auf dem in Absatz 2 definierten
-Rentnerbestand am Tag des Inkrafttretens dieses Gesetzes ergibt.
-
-2 Als Rentnerbestand gelten die Alters-, Invaliden- und Hinterlassenenrentnerinnen
-
-und -rentner, deren Renten spätestens am Tag vor dem Inkrafttreten dieses Gesetzes
-zu laufen begonnen haben. Darin eingeschlossen sind die Rentnerinnen und Rentner,
-die beim Austritt ihres Arbeitgebers vor dem 1. Juni 2003 bei der PKB zurück
-geblieben sind (geschlossene Rentnerbestände).
-3 Der
-
-technische Zinssatz wird auf den geschlossenen Rentnerbeständen auf
-3 Prozent und auf dem restlichen Rentnerbestand auf 3,5 Prozent gesenkt.
-
-4 Der vom Bund nach Absatz 1 geschuldete Betrag reduziert sich um die Rückstel-
-
-lung, die PUBLICA für die geschlossenen Rentnerbestände gebildet hat.
-5 PUBLICA weist die Einmaleinlage des Bundes den einzelnen Vorsorgewerken
-
-unter Beachtung der unterschiedlich hohen technischen Zinssätze (Abs. 3) sowie
-anteilsmässig zum Deckungskapital ihres Bestandes an Alters-, Invaliden- und
-Hinterlassenenrentnerinnen und -rentnern zu.
-6 Mit der Einmaleinlage übernimmt der Bund gegenüber dem Rentnerbestand nach
-
-Absatz 2, insbesondere auch gegenüber den geschlossenen Rentnerbeständen, keine
-Arbeitgeberpflichten. Vorbehalten bleiben seine Verpflichtungen als Arbeitgeber
-gegenüber seinen eigenen Rentnerinnen und Rentnern (Art. 32b Abs. 1 BPG15).
-Art. 24
-
-Bildung und Auflösung von Vorsorgewerken der geschlossenen
-Rentnerbestände
-
-1 Die geschlossenen Rentnerbestände werden in eigenen Vorsorgewerken geführt;
-
-die Bildung gemeinschaftlicher Vorsorgewerke ist möglich. Die Kassenkommission
-nimmt die Funktion des paritätischen Organs wahr. Im Falle einer Überführung
-dieser Rentnerinnen und Rentner in das Vorsorgewerk Bund nach Absatz 4 übernimmt dessen paritätisches Organ diese Funktion.
-2 Die Auflösung eines Vorsorgewerks eines geschlossenen Rentnerbestandes richtet
-
-sich nach den Grundsätzen der Gesamtliquidation. Ein allfälliger Vermögensüberschuss wird auf die verbleibenden Vorsorgewerke der geschlossenen Rentnerbestände anteilsmässig zu ihren Deckungskapitalien verteilt.
-
-15
-
-SR 172.220.1
-
-9
-
-172.222.1
-
-Bundespersonal
-
-3 Hat das letzte Vorsorgewerk der geschlossenen Rentnerbestände keine Rentnerin-
-
-nen und Rentner mehr und verbleiben nach seiner Auflösung freie Mittel, so werden
-diese dem Vorsorgewerk Bund zugewiesen.
-4 Der Bundesrat kann die geschlossenen Rentnerbestände vorzeitig auflösen lassen
-
-und die verbleibenden Rentnerinnen und Rentner zusammen mit dem vorhandenen
-Vorsorgevermögen in sein Vorsorgewerk überführen. Die ehemaligen Arbeitgeber
-bleiben auch in diesem Fall zur Finanzierung einer allfälligen ausserordentlichen
-Teuerungsanpassung zuständig.
-Art. 25
-
-Garantie der Altersrenten für die Übergangsgeneration
-
-Alle aktiven Versicherten, die im Zeitpunkt des Inkrafttretens dieses Gesetzes das
-55., aber noch nicht das 65. Altersjahr vollendet haben, haben Anspruch auf eine
-statische Besitzstandsgarantie im Umfang von 95 Prozent der nach bisherigem Recht
-im Alter von 62 Jahren erreichbaren Altersrente, mindestens aber auf die Altersleistungen nach diesem Gesetz. Erfolgt die freiwillige vorzeitige Pensionierung vor dem
-vollendeten 62. Altersjahr, so wird der garantierte Anspruch versicherungsmathematisch gekürzt. Die aus der Besitzstandsgarantie resultierenden Kosten trägt
-PUBLICA.
-Art. 26
-
-Vorbereitung des Wechsels zur Sammeleinrichtung PUBLICA
-
-1 Die
-
-Arbeitgeber und ihre Arbeitnehmenden bestimmen vor dem Inkrafttreten
-dieses Gesetzes ihre Vertretung im paritätischen Organ.
-
-2 Das nach Absatz 1 bestellte paritätische Organ trifft die notwendigen Massnahmen,
-damit der Anschlussvertrag einschliesslich der Vorsorgereglemente auf den Zeitpunkt des Inkrafttretens dieses Gesetzes wirksam werden kann.
-3 Die bisherige Kassenkommission nach PKB-Gesetz vom 23. Juni 200016 trifft vor
-
-dem Inkrafttreten dieses Gesetzes die notwendigen Entscheide. Die Kassenkommission nach diesem Gesetz ist innert eines Jahres nach Inkrafttreten dieses Gesetzes zu
-bestellen. Bis sie bestellt ist, nimmt die bisherige Kassenkommission die Aufgaben
-nach Artikel 11 dieses Gesetzes wahr.
-
-6. Abschnitt: Schlussbestimmungen
-Art. 27
-
-Aufhebung des PKB-Gesetzes
-
-Das PKB-Gesetz vom 23. Juni 200017 wird aufgehoben.
-Art. 28
-
-Änderung bisherigen Rechts
+###### Art. 28 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
-16
-17
+###### Art. 29 Inkrafttreten
 
-10
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-[AS 2001 707, 2004 5265, 2006 2197 Anhang Ziff. 13, 2007 2821]
-[AS 2001 707, 2004 5265, 2006 2197 Anhang Ziff. 13, 2007 2821]
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-PUBLICA-Gesetz
-
-Art. 29
-
-172.222.1
-
-Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Datum des Inkrafttretens: 1. Juli 200818
-Artikel 26 sowie Anhang (Art. 32e Abs. 3 und 41a Abs. 1 BPG): 1. Mai 200719
-
-18
-19
-
-V vom 7. Dez. 2007 (AS 2008 577)
-BRB vom 2. Mai 2007 (AS 2007 2249)
-
-11
-
-172.222.1
-
-Bundespersonal
+Datum des Inkrafttretens: 1. Juli 2008[^20] <br>Artikel 26 sowie Anhang (Art. 32*e* Abs. 3 und 41*a* Abs. 1 BPG): 1. Mai 2007[^21]
 
 Anhang
+
 (Art. 28)
 
-Änderung bisherigen Rechts
-Das Bundespersonalgesetz vom 24. März 200020 wird wie folgt geändert:
-Gliederungstitel nach Art. 32
+# Änderung bisherigen Rechts
 
-…
-Art. 32a–32m
-…
-Art. 41a
-…
+…[^22]
 
-20
-
-12
-
-SR 172.220.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+[^1]: SR 101
+[^2]: BBl 2005 5829
+[^3]: SR 831.40
+[^4]: SR 831.42
+[^5]: SR 172.220.1
+[^6]: SR 830.1
+[^7]: SR 831.40
+[^8]: SR 172.220.1
+[^9]: Fassung gemäss Ziff. I 2 des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5583; BBl 2010 7059).
+[^10]: SR 172.220.1
+[^11]: SR 172.220.1
+[^12]: Fassung gemäss Ziff. I 2 des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5583; BBl 2010 7059).
+[^13]: SR 831.42
+[^14]: [AS 1995 533]
+[^15]: [AS 1995 533 3705, 1999 2451. AS 2004 301 Art. 1]
+[^16]: SR 172.222.034.1
+[^17]: SR 172.220.1
+[^18]: [AS 2001 707, 2004 5265, 2006 2197 Anhang Ziff. 13, 2007 2821]
+[^19]: [AS 2001 707, 2004 5265, 2006 2197 Anhang Ziff. 13, 2007 2821]
+[^20]: V vom 7. Dez. 2007 (AS 2008 577)
+[^21]: BRB vom 2. Mai 2007
+[^22]: Die Änderung kann unter AS 2007 2239 konsultiert werden.
