@@ -3,3369 +3,2021 @@ jurisdiction: "SO"
 number: "831.1"
 title: "Sozialgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/80986/de"
+version: "2012-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/831.1/versions/3926/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16393"
-format: "pdf"
+format: "lexwork"
 ---
 
-Sozialgesetz (SG)
-Vom 31. Januar 2007 (Stand 1. Januar 2011)
+831.1
+
+Sozialgesetz
+
+(SG)
+
+Vom 31.01.2007 (Stand 01.01.2012)
 
 Der Kantonsrat von Solothurn
-gestützt auf die Artikel 3, 22, 40, 50, 71, 73, 74, 78, 85, 94, 95, 96, 97, 99,
-100 Absatz 2, 101, 113, 121 Absatz 1 und 124 der Verfassung des Kantons
-Solothurn (KV) vom 8. Juni 19861), Artikel 80 des Asylgesetzes (AsylG) vom
-26. Juni 19982), Artikel 293 Absatz 2 und Artikel 328 des schweizerischen
-Zivilgesetzbuches (ZGB) vom 10. Dezember 19073), Artikel 3 der Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption (PAVO)
-vom 19. Oktober 19774), Artikel 274 des Bundesgesetz vom 30. März 1911
-betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter
-Teil: Obligationenrecht, OR)5), Artikel 119 Absatz 4 des schweizerischen
-Strafgesetzbuches (StGB) vom 21. Dezember 19376), Artikel 3 und 16 des
-Bundesgesetzes über die Hilfe an Opfer von Straftaten (Opferhilfegesetz,
-OHG) vom 4. Oktober 19917), Artikel 34 des Bundesgesetzes über die Betäubungsmittel (Betäubungsmittelgesetz, BetmG) vom 3. Oktober 19518),
-Artikel 32 und Artikel 41 Absatz 2 des Bundesgesetzes über die Arbeitsvermittlung und den Personalverleih (Arbeitsvermittlungsgesetz, AVG)
-vom 6. Oktober 19899), Artikel 57, 79 und 82 des Bundesgesetzes über den
-Allgemeinen Teil des Sozialversicherungsrechts (ATSG) vom 6. Oktober
-200010), Artikel 61 und 63 Absatz 4 des Bundesgesetzes über die Alters- und
-Hinterlassenenversicherung (AHVG) vom 20. Dezember 194611), Artikel 54
-des Bundesgesetzes über die Invalidenversicherung (IVG) vom 19. Juni
-195912), Artikel 2 und 21 des Bundesgesetzes vom 6. Oktober 2006 über
-Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)13), Artikel 61, 73 und 97 des Bundesgesetzes über die berufliche
-Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 198214),
-Artikel 6, 65 und 89 des Bundesgesetzes über die Krankenversicherung
-(KVG) vom 18. März 199415), Artikel 57, 80, 86, und 98 des Bundesgesetzes
-über die Unfallversicherung (UVG) vom 20. März 198116), Artikel 27 des
-Bundesgesetzes über die Militärversicherung (MVG) vom 19. Juni 199217),
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
-10)
-11)
-12)
-13)
-14)
-15)
-16)
-17)
 
-BGS 111.1.
-SR 142.31.
-SR 210.
-SR 211.222.338.
-SR 220.
-SR 311.0.
-SR 312.5.
-SR 812.121.
-SR 823.11.
-SR 830.1.
-SR 831.10.
-SR 831.20.
-SR 831.30.
-SR 831.40.
-SR 832.10.
-SR 832.20.
-SR 833.1.
+gestützt auf die Artikel 3, 22, 40, 50, 71, 73, 74, 78, 85, 94, 95, 96, 97, 99, 100 Absatz 2, 101, 113, 121 Absatz 1 und 124 der Verfassung des Kantons Solothurn (KV) vom 8. Juni 1986[^1], Artikel 80 des Asylgesetzes (AsylG) vom 26. Juni 1998[^2], Artikel 293 Absatz 2 und Artikel 328 des schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907[^3], Artikel 3 der Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption (PAVO) vom 19. Oktober 1977[^4], Artikel 274 des Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht, OR)[^5], Artikel 119 Absatz 4 des schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937[^6], Artikel 3 und 16 des Bundesgesetzes über die Hilfe an Opfer von Straftaten (Opferhilfegesetz, OHG) vom 4. Oktober 1991[^7], Artikel 34 des Bundesgesetzes über die Betäubungsmittel (Betäubungsmittelgesetz, BetmG) vom 3. Oktober 1951[^8], Artikel 32 und Artikel 41 Absatz 2 des Bundesgesetzes über die Arbeitsvermittlung und den Personalverleih (Arbeitsvermittlungsgesetz, AVG) vom 6. Oktober 1989[^9], Artikel 57, 79 und 82 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) vom 6. Oktober 2000[^10], Artikel 61 und 63 Absatz 4 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^11], Artikel 54 des Bundesgesetzes über die Invalidenversicherung (IVG) vom 19. Juni 1959[^12], Artikel 2 und 21 des Bundesgesetzes vom 6. Oktober 2006 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)[^13], Artikel 61, 73 und 97 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 1982[^14], Artikel 6, 65 und 89 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^15], Artikel 57, 80, 86, und 98 des Bundesgesetzes über die Unfallversicherung (UVG) vom 20. März 1981[^16], Artikel 27 des Bundesgesetzes über die Militärversicherung (MVG) vom 19. Juni 1992[^17], Artikel 16 b ff, 17, 21 Absatz 2, 24 und 33 des Bundesgesetzes über den Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz, EOG)[^18], Artikel 13, 21, und 24 des Bundesgesetzes über die Familienzulagen in der Landwirtschaft (FLG) vom 20. Juni 1952[^19], Artikel 113 des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsgesetz, AVIG) vom 25. Juni 1982[^20], Artikel 35 Absatz 2 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger (Zuständigkeitsgesetz, ZUG) vom 24. Juni 1977[^21] und Artikel 2 des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG) vom 6. Oktober 2006
+
+nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 12. Juli 2005 (RRB Nr. 2005/1617)
+
+beschliesst:
+
+# 1. Allgemeine Bestimmungen
+
+## 1.1. Grundlagen und Grundsätze
+
+### 1.1.1. Zweck und Geltungsbereich
+
+###### § 1 Ziel und Zweck
+
+<sup>1</sup> Kanton und Einwohnergemeinden verwirklichen die verfassungsmässigen Sozialziele, indem sie
+
+- a) die Eigenverantwortung stärken, die Selbständigkeit des Menschen erhalten, Armut oder soziale Notlagen verhindern, beheben oder mindern;
+- b) Menschen in wirtschaftlich bescheidenen Verhältnissen unterstützen;
+- c) Menschen in sozialen Notlagen helfen oder Überlebenshilfe gewähren;
+- d) den Missbrauch von Leistungen nach diesem Gesetz verhindern und bekämpfen.
+
+###### § 2 Sachliche Geltung
+
+<sup>1</sup> Dieses Gesetz regelt
+
+- a)\* den Vollzug des Sozialversicherungsrechtes des Bundes, soweit dieser dem Kanton übertragen ist, nämlich in:
+  -  der Arbeitslosenversicherung (AVIG),
+  -  der beruflichen Vorsorge (BVG),
+  -  der Alters- und Hinterlassenenversicherung (AHVG),
+  -  der Invalidenversicherung (IVG),
+  -  dem Erwerbsersatz für Dienstleistende und bei Mutterschaft (EOG),
+  -  den Familienzulagen in der Landwirtschaft (FLG),
+  -  der Unfallversicherung (UVG),
+  -  der Militärversicherung (MVG);
+  -  der Krankenversicherung
+- b) die Ausrichtung von Kinderzulagen als kantonale Sozialversicherung;
+- c) den Vollzug sozialer Ergänzungshilfen soweit dieser dem Kanton übertragen ist, nämlich in:
+  -  den Ergänzungsleistungen (ELG),
+  -  der Krankenversicherung (KVG);
+  -  Alimentenbevorschussung und -inkassohilfe,
+- d) die Unterstützung und Hilfe von Kanton und Einwohnergemeinden für die folgenden Lebens- und Problemlagen:
+  -  Familie, Kinder, Jugend und Alter,
+  -  Integration der ausländischen Wohnbevölkerung,
+  -  Wohnen und Miete,
+  -  Arbeitslosenhilfe,
+  -  Opferhilfe,
+  -  Suchthilfe,
+  -  Menschen mit Behinderungen,
+  -  Pflege,
+  -  Bestattung.
+- e) die Sozialhilfe und Nothilfe durch die Einwohnergemeinden für Menschen in sozialen Notlagen.
+
+<sup>2</sup> Dieses Gesetz bezieht sich grundsätzlich nicht auf die Aufgaben des Kantons und der Gemeinden:
+
+- a) im Gesundheitswesen;
+- b) im Bereich der Bildung;
+- c) im Vormundschaftsrecht;
+- d) im Straf- und Massnahmenvollzug.
+
+###### § 3 Örtliche Geltung
+
+<sup>1</sup> Enthält dieses Gesetz nicht ausdrücklich eine andere Regelung, sind seine Bestimmungen nur auf Personen anwendbar, die ihren zivilrechtlichen Wohnsitz oder gewöhnlichen Aufenthalt in einer Einwohnergemeinde des Kantons haben. Die Bestimmungen des Bundesrechts bleiben vorbehalten.
+
+<sup>2</sup> Der zivilrechtliche Wohnsitz richtet sich nach den Artikeln 23 - 26 des Zivilgesetzbuches[^22]. Den gewöhnlichen Aufenthalt hat eine Person an dem Ort, an dem sie nicht nur vorübergehend verweilt, sondern während längerer Zeit lebt, selbst wenn diese Zeit zum vornherein befristet ist.
+
+<sup>3</sup> Der sozialhilferechtliche innerkantonale Unterstützungswohnsitz oder Aufenthaltsort richtet sich analog nach den Bestimmungen des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger (ZUG)[^23]. Als Aufenthalt gilt dabei die tatsächliche Anwesenheit in einer Einwohnergemeinde.
+
+### 1.1.2. Massnahmen und Leistungen
+
+###### § 4 Soziale Aufgaben
+
+<sup>1</sup> Kanton und Einwohnergemeinden erfüllen ihre sozialen Aufgaben, indem sie der Bevölkerung Dienstleistungen der sozialen Sicherheit anbieten und individuelle und kollektive Sozialleistungen erbringen.
+
+<sup>2</sup> Sie fördern die private soziale Tätigkeit und die Aus-, Fort- und Weiterbildung der mit sozialen Aufgaben beauftragten Personen.
+
+###### § 5 Dienstleistungen
+
+<sup>1</sup> Der Kanton gewährleistet und sorgt mit den Einwohnergemeinden dafür, dass Dienstleistungen der sozialen Sicherheit erbracht, finanziert und vollzogen werden.
+
+<sup>2</sup> Dienstleistungen sind insbesondere präventive Hilfen, Beratung in Lebenslagen und persönliche Hilfen in Problemlagen.
+
+###### § 6 Sozialleistungen
+
+<sup>1</sup> Der Kanton gewährleistet und sorgt mit den Einwohnergemeinden dafür, dass die Sozialleistungen in den jeweiligen Leistungsfeldern unter Vorbehalt der Eigenleistungen erbracht, finanziert und vollzogen werden.
+
+<sup>2</sup> Individuelle Sozialleistungen werden als Sachleistungen oder als Geldleistungen der Sozialversicherungen, des Kantons oder der Einwohnergemeinden erbracht.
+
+<sup>3</sup> Kollektive Sozialleistungen werden vom Kanton oder den Einwohnergemeinden erbracht, indem sie selber soziale Institutionen betreiben oder indem sie andere Gemeinwesen oder öffentliche oder private Institutionen durch Subventionen finanziell unterstützen.
+
+<sup>4</sup> Subventionen werden als Beiträge, Darlehen, Bürgschaften und Abgeltungen gewährt.
+
+###### § 7 Sachleistungen
+
+<sup>1</sup> Sachleistungen sind insbesondere individuelle Vorsorge- und Eingliederungsmassnahmen, Heilbehandlungen, Krankenpflege, Krankheits- und Behinderungskosten nach ELG, Transporte, Hilfsmittel und Naturalleistungen anstelle von Geldleistungen.
+
+###### § 8 Geldleistungen
+
+<sup>1</sup> Geldleistungen sind insbesondere Taggelder, Renten, Erwerbsersatzleistungen, Mutterschaftsentschädigungen, Kinderzulagen, jährliche Ergänzungsleistungen, Hilflosenentschädigungen, Prämienverbilligungen, individuelle finanzielle Unterstützungen in Lebens- und Problemlagen (Unterstützungsleistungen) sowie individuelle finanzielle Leistungen der Sozialhilfe.
+
+<sup>2</sup> Geldleistungen der Sozialversicherungen werden versicherten Personen gewährt, unabhängig ihrer wirtschaftlichen Leistungsfähigkeit oder sozialen Lage.
+
+<sup>3</sup> Der Anspruch auf Ergänzungsleistungen richtet sich nach den Bestimmungen des ELG, der Anspruch auf Prämienverbilligungen nach dem KVG, dabei sind das Einkommen und das Vermögen der anspruchsberechtigten Personen zu berücksichtigen.
+
+<sup>4</sup> Unterstützungsleistungen sowie Leistungen der Sozialhilfe werden vom Gemeinwesen Menschen gewährt, deren Eigenleistungen aus Eigenmitteln, privaten und sozialen Versicherungsleistungen sowie deren Leistungen aus familienrechtlichen Unterhalts- und Unterstützungsverpflichtungen unzureichend sind (Bedarfsleistungen).
+
+###### § 9 Subsidiarität
+
+<sup>1</sup> Eigenleistungen und Sozialversicherungsleistungen gehen Bedarfsleistungen vor.
+
+<sup>2</sup> Ergänzungsleistungen, Prämienverbilligungen und Unterstützungsleistungen gehen den Sozialhilfeleistungen vor.
+
+<sup>3</sup> Die Sozialhilfeleistungen sind subsidiär zu den Eigenleistungen und den andern Geldleistungen.
+
+###### § 10 Anspruch auf Bedarfsleistungen
+
+<sup>1</sup> Auf Bedarfsleistungen haben Menschen einen Rechtsanspruch, wenn
+
+- a) sie die wirtschaftlichen Voraussetzungen nach diesem Gesetz erfüllen oder
+- b) sie trotz Eigenmitteln, Privat- und Sozialversicherungsleistungen, die kostendeckenden Taxen oder Gebühren einer notwendigen sozialen Dienst- oder Sachleistung, namentlich von anerkannten Institutionen nicht oder nur teilweise bezahlen können.
+
+<sup>2</sup> Auf Sozialhilfeleistungen haben Menschen in sozialen Notlagen einen Rechtsanspruch, wenn
+
+- a) die zumutbaren Eigenleistungen nicht ausreichen;
+- b) unterhalts- und unterstützungspflichtige Familienangehörige nicht rechtzeitig Unterstützung leisten;
+- c) kein Anspruch auf Sozialversicherungsleistungen oder andere Bedarfsleistungen besteht oder deren Leistungen den Lebensbedarf nicht ausreichend oder nicht rechtzeitig decken.
+
+###### § 11 Berechnung, Auszahlung und Zuordnung der Bedarfsleistungen
+
+<sup>1</sup> Die Bedarfsleistungen orientieren sich grundsätzlich am individuellen Bedarf, können aber auch pauschaliert werden.
+
+<sup>2</sup> Sie können
+
+- a) als Geldleistung ausbezahlt, bevorschusst oder als Sachleistung gewährt werden;
+- b) von einer Kostengutsprache abhängig gemacht werden;
+- c) zugunsten der anspruchsberechtigten Person direkt derjenigen Institution ausbezahlt werden, welche für die anspruchsberechtigte Person Leistungen erbringt. Vorbehalten bleibt Artikel 20 ATSG[^24].
+
+<sup>3</sup> Es besteht kein Anspruch darauf, dass die erforderliche Leistung in der beantragten Art erbracht wird.
+
+###### § 12 Subventionen
+
+<sup>1</sup> Kanton und Einwohnergemeinden leisten anderen Gemeinwesen oder sozialen Institutionen Subventionen um
+
+- a) präventive Massnahmen zu ermöglichen;
+- b) wirtschaftlich schwächeren Personen den Zugang zu den angebotenen Dienst- oder Sachleistungen zu verhelfen;
+- c) den Start einer sozialen Institution zu erleichtern;
+- d) gemeinwirtschaftliche Leistungen oder übertragene soziale Aufgaben abzugelten.
+
+<sup>2</sup> Die Subvention ist geknüpft an:
+
+- a) eine gesetzliche Verpflichtung;
+- b) eine Bewilligung;
+- c) einen Leistungsauftrag oder eine Leistungsvereinbarung.
+
+<sup>3</sup> Bürgschaften können eingegangen werden, um sozialen Institutionen Investitionen oder die Sicherung der Liquidität zu ermöglichen.
+
+### 1.1.3. Nachforderung und Rückerstattung von Sozialleistungen
+
+###### § 13 Nachforderung nicht bezogener Sozialleistungen
+
+<sup>1</sup> Wer eine gesetzlich zustehende Kinderzulage oder eine andere rechtmässig zugesicherte Sozialleistung nicht oder nur teilweise bezogen hat, kann die zustehende Sozialleistung nachfordern.
+
+<sup>2</sup> Der Anspruch verjährt nach Ablauf von fünf Jahren.
+
+<sup>3</sup> Der Anspruch auf bereits zugesprochene aber unzustellbare Ergänzungsleistungen erlischt, wenn innert Jahresfrist keine Zahlung verlangt wird.
+
+###### § 14 Rückerstattung von Sozialhilfeleistungen
+
+<sup>1</sup> Personen, die Geldleistungen der Sozialhilfe erhalten haben, sind zur Rückerstattung verpflichtet, wenn sie in finanziell günstige Verhältnisse gelangen. Die Rückerstattungsforderungen sind unverzinslich.
+
+<sup>2</sup> Erben, durch ein Vermächtnis bedachte Personen sowie Begünstigte aus Lebensversicherungen sind zur Rückerstattung der von einer verstorbenen Person bezogenen Geldleistungen der Sozialhilfe verpflichtet, soweit sie aus dem Nachlass oder aus Begünstigungen von Lebensversicherungen geldwerte Leistungen erhalten haben.
+
+<sup>3</sup> Der Kanton prüft und verfügt die Rückerstattung. Die Amtschreiberei zeigt der Prüfstelle die Inventare über den Vermögensnachlass an.
+
+<sup>4</sup> Während der Unmündigkeit und bis zum Abschluss der ordentlichen Erstausbildung oder während der Dauer der Teilnahme an einer beruflichen Integrationsmassnahme ausgerichtete oder mit Gegenleistungen abgegoltene Sozialhilfeleistungen sind nicht zurückzuerstatten.
+
+<sup>5</sup> In Härtefällen und aus Billigkeitsgründen kann die Rückerstattung auf Gesuch hin ganz oder teilweise erlassen werden.
+
+###### § 15 Verjährung und Verwirkung
+
+<sup>1</sup> Die Pflicht zur Rückerstattung verwirkt nach zehn Jahren seit der letzten Leistungszahlung. Vorbehalten bleibt Artikel 25 Absatz 2 ATSG[^25]
+
+<sup>2</sup> Grundpfandlich sichergestellte Forderungen und Ansprüche auf Rückerstattung verwirken nicht.
+
+<sup>3</sup> Die nach § 14 Absatz 2 entstandenen Ansprüche müssen innerhalb von zwei Jahren seit dem Tod der Empfängerin oder des Empfängers der nach § 14 Absatz 1 rückerstattungspflichtigen Leistung geltend gemacht werden.
+
+<sup>4</sup> Die strafrechtliche Verfolgung bleibt vorbehalten. Ergibt sich der Rückerstattungsanspruch aus einer strafbaren Handlung, für welche das Strafrecht eine längere Verjährungsfrist festsetzt, so gilt diese Frist auch für die Rückerstattung.
+
+### 1.1.4. Rechte und Pflichten von gesuchstellenden und leistungsbeziehenden Personen
+
+###### § 16 Anhörung und Mitsprache
+
+<sup>1</sup> Im Verfahren über die Ausrichtung von Sozialleistungen und über den Entscheid zu Massnahmen sind die betroffenen Menschen anzuhören.
+
+<sup>2</sup> Soweit mit Massnahmen, Bedingungen und Auflagen in die Lebensgestaltung der betroffenen Menschen eingewirkt wird, haben diese ein angemessenes Recht auf Mitsprache.
+
+###### § 17 Mitwirkungspflichten
+
+<sup>1</sup> Gesuchstellende und leistungsbeziehende Personen sowie deren gesetzliche oder bevollmächtigte Vertretung sind verpflichtet:
+
+- a) aktiv am Verfahren mitzuwirken, insbesondere über die massgebenden Verhältnisse alle erforderlichen Auskünfte wahrheitsgetreu und vollständig zu erteilen und soweit möglich zu belegen;
+- b) Einsicht in schriftliche Unterlagen zu gewähren;
+- c) Behörden und Institutionen zu ermächtigen, soweit erforderlich Auskunft zu erteilen;
+- d) Auflagen und Weisungen zu befolgen;
+- d<sup>bis</sup>)\* Eigenleistungen entsprechend ihrer zumutbaren wirtschaftlichen Leistungsfähigkeit zu erbringen;
+- e) zweckgebundene Leistungen zweckmässig zu verwenden;
+- f) eingetretene Änderungen umgehend mitzuteilen.
+
+###### § 18 Auskunftspflichten
+
+<sup>1</sup> Gemeinden und soziale Institutionen sind verpflichtet, dem Kanton die für Aufsicht und für die Planung notwendigen Auskünfte zu erteilen, namentlich Einsicht in die Betriebs- und Rechnungsführung zu gewähren.
+
+<sup>2</sup> Die Behörden des Kantons und der Gemeinden sowie Arbeitgebende, Sozialversicherungsträger und andere Stellen, welche Personen unterstützen, sind gegenüber den jeweiligen Leistungserbringenden verpflichtet, unentgeltlich diejenigen Auskünfte zu erteilen und Unterlagen einzureichen, die notwendig sind, um die Sozialleistungen festzulegen, zu ändern, sicherzustellen, an Dritte auszuzahlen oder zurückzufordern.
+
+###### § 19 Schweigepflicht
+
+<sup>1</sup> Personen, die sich mit dem Vollzug dieses Gesetzes befassen, sind gegenüber Dritten verpflichtet, über die ihnen in ihrer Stellung zur Kenntnis gelangenden Angelegenheiten Stillschweigen zu bewahren.
+
+<sup>2</sup> Vorbehalten bleiben Mitwirkungs- und Auskunftspflichten unter Behörden und Organen nach Artikel 32 ATSG[^26] sowie anderen an der Durchführung dieses Gesetzes beteiligten Personen sowie wichtige öffentliche Interessen.
+
+<sup>3</sup> Im übrigen gilt das Bundesgesetz über den Datenschutz (DSG)[^27] und das Informations- und Datenschutzgesetz[^28].
+
+## 1.2. Wirkungsorientierte Verwaltungsführung
+
+###### § 20 Sozialplanung, Sozialprogramme und Sozialbericht
+
+<sup>1</sup> Der Regierungsrat legt in Zusammenarbeit mit den Einwohnergemeinden die Grundsätze seiner Sozialpolitik nach Artikel 73 der Kantonsverfassung in einer Sozialplanung oder entsprechend den sozialen Leistungsfeldern in Teilplänen fest und passt sie periodisch den veränderten Verhältnissen an.
+
+<sup>2</sup> Die Sozialplanung enthält insbesondere Angaben über:
+
+- a) Ist- und Sollzustand;
+- b) Ziele und Prioritäten;
+- c) Bedarfszahlen und regionale Bedürfnisse;
+- d) Grundangebot und Basisqualität;
+- e) notwendige Trägerschaften;
+- f) weitere notwendige rechtliche, wirtschaftliche und organisatorische Massnahmen.
+
+<sup>3</sup> Der Kantonsrat beschliesst die Sozialplanung.
+
+<sup>4</sup> Der Regierungsrat und die Einwohnergemeinden setzen die Sozialplanung in Sozialprogrammen um.
+
+<sup>5</sup> Der Regierungsrat berichtet dem Kantonsrat periodisch in einem Sozialbericht, ob die Ziele, Resultate und Wirkungen erreicht worden sind und wo die Sozialplanung anzupassen ist. Der Kantonsrat genehmigt den Bericht.
+
+###### § 21 Bewilligung und Aufsicht
+
+<sup>1</sup> Das Departement bewilligt und beaufsichtigt das Erbringen von sozialen Aufgaben und den Betrieb sozialer Institutionen, die
+
+- a) Leistungen nach diesem Gesetz erbringen oder
+- b) Beiträge der öffentlichen Hand erhalten.
+
+<sup>2</sup> Davon ausgenommen sind grundsätzlich Leistungen, welche der Kanton oder die Einwohnergemeinden selbst erbringen.
+
+<sup>3</sup> Die Bewilligung wird in der Regel als Betriebsbewilligung, Anerkennung oder Berufsausübungsbewilligung erteilt.
+
+<sup>4</sup> Das Departement kann in einzelnen sozialen Leistungsfeldern die Oberämter oder die Sozialorgane der Einwohnergemeinden ermächtigen, Bewilligungen oder Anerkennungen zu erteilen.
+
+###### § 22 Voraussetzungen für die Bewilligung
+
+<sup>1</sup> Die Bewilligung oder Anerkennung setzt voraus, dass
+
+- a) der Bedarf entsprechend der Sozialplanung nachgewiesen ist;
+- b) ein Grundangebot in geforderter Basisqualität erbracht wird;
+- c) ein Betriebskonzept oder Leistungsauftrag vorliegt;
+- d) die soziale Aufgabe wirtschaftlich erbracht, die soziale Institution wirtschaftlich geführt, die eigene wirtschaftliche Leistungsfähigkeit angemessen berücksichtigt wird, die Finanzierung gesichert ist und angemessene Betriebsreserven gebildet werden;
+- e) die Bereitschaft zur Zusammenarbeit (Vernetzung) besteht.
+
+<sup>2</sup> Jede Bewilligung ist befristet und kann mit Bedingungen und Auflagen verbunden werden, namentlich über:
+
+- a) die Eignung des Personals in fachlicher und persönlicher Hinsicht;
+- b) die Begleitung, Betreuung und Behandlung der betroffenen Menschen;
+- c) die bauliche Gestaltung;
+- d) die Betriebsführung und Organisation;
+- e) die Taxgestaltung;
+- f)\* die Versicherungen;
+- g)\* eine angemessene Beteiligung an der Aus- und Weiterbildung der Berufe im Gesundheitswesen.
+
+<sup>3</sup> Die Bewilligung kann entschädigungslos entzogen werden, wenn die Voraussetzungen nach Absatz 1 nicht mehr erfüllt sind.
+
+<sup>4</sup> Die Bewilligung ist insbesondere zu überprüfen, wenn Investitionen getätigt werden, die eine vom Departement bestimmte Höhe überschreiten.
+
+###### § 23 Leistungsvereinbarungen und Controlling
+
+<sup>1</sup> Der Regierungsrat kann in den kantonalen, die Einwohnergemeinden können in den kommunalen Leistungsfeldern Leistungsvereinbarungen mit Dritten abschliessen.
+
+<sup>2</sup> In den Leistungsvereinbarungen ist sicherzustellen, dass
+
+- a) die Wirkungsziele und Resultate überprüfbar sind und evaluiert werden;
+- b) die geforderte Qualität erreicht wird;
+- c) die Mittel wirtschaftlich eingesetzt werden;
+- d) der Rechtsschutz gewährleistet ist.
+
+<sup>3</sup> Die beauftragende Stelle überprüft, ob die Vorgaben eingehalten werden.
+
+<sup>4</sup> Werden die Vorgaben nicht erreicht, ist die Leistungsvereinbarung anzupassen oder aufzulösen. Vorbehalten bleiben vertraglich festgelegte Sanktionen.
+
+###### § 24 Statistik
+
+<sup>1</sup> Kanton, Einwohnergemeinden und die nach diesem Gesetz mit Aufgaben betrauten Institutionen erheben und liefern nach Vorgabe des Bundes und der kantonalen Departemente unentgeltlich alle relevanten statistischen Daten, um eine aussagekräftige Sozialstatistik und einen Sozialbericht, die Sozialforschung und wissenschaftliche Arbeiten zu ermöglichen.
+
+## 1.3. Organisation
+
+### 1.3.1. Kanton und Gemeinden
+
+###### § 25 Aufgaben des Kantons
+
+<sup>1</sup> Der Kanton stellt im Rahmen der Sozialplanung die sozialen Aufgaben sicher, indem er
+
+- a) das Grundangebot und die Basisqualität gewährleistet;
+- b) den Betrieb sozialer Institutionen bewilligt und beaufsichtigt;
+- c) Leistungsvereinbarungen mit Dritten abschliesst;
+- d) von der Bundesgesetzgebung vorgeschriebene Listen über zugelassene inner- und ausserkantonale soziale Institutionen und Heime erstellt;
+- e) Resultate und Wirkungen evaluiert und prüft;
+- f) den Rechtsschutz und die Gleichbehandlung garantiert;
+- g) Bundesregelungen, interkantonale Regelungen und internationale Übereinkommen vollzieht.
+
+<sup>2</sup> Er sorgt dafür, dass die sozialen Aufgaben in folgenden Leistungsfeldern erfüllt und im Rahmen dieses Gesetzes finanziert werden:
+
+- a) Vollzug der Sozialversicherungen nach Bundesrecht;
+- b) Kinderzulagen nach kantonalem Recht;
+- c) Ergänzungsleistungen unter Vorbehalt der Finanzierung als Verbundaufgabe mit den Einwohnergemeinden;
+- d) Prämienverbilligung in der Krankenversicherung;
+- e) Wohnen-Miete;
+- f) Opferhilfe;
+- g) Menschen mit einer Behinderung.
+
+<sup>3</sup> Er kann konkrete soziale Projekte unterstützen.
+
+<sup>4</sup> Wenn es das öffentliche Interesse erfordert und geeignete Institutionen fehlen, kann der Kanton eigene Institutionen schaffen.
+
+###### § 26 Aufgaben der Einwohnergemeinden
+
+<sup>1</sup> Die Einwohnergemeinden sorgen dafür, dass die sozialen Aufgaben in folgenden Leistungsfeldern erfüllt und im Rahmen dieses Gesetzes finanziert werden:
+
+- a) Familie, Kinder, Jugend und Alter;
+- b) Alimentenbevorschussung und Inkassohilfe;
+- c) Integration der ausländischen Wohnbevölkerung;
+- d) Arbeitslosenhilfe;
+- e) Suchthilfe;
+- f) ambulante und stationäre Betreuung und Pflege;
+- g) Sozialhilfe;
+- h) Bestattung.
+
+<sup>2</sup> Sie können konkrete soziale Projekte unterstützen.
+
+###### § 27 Sozialregionen
+
+<sup>1</sup> Die Einwohnergemeinden erbringen die ihnen zugewiesenen Aufgaben der Sozialhilfe, der interinstitutionellen Zusammenarbeit und des Vormundschaftsrechtes in Sozialregionen.
+
+<sup>2</sup> Eine Sozialregion muss mindestens 12'000 Einwohner und Einwohnerinnen umfassen. Der Regierungsrat kann mit Rücksicht auf die regionalen Verhältnisse Sozialregionen mit einer geringeren Einwohnerzahl zulassen.
+
+<sup>3</sup> Die Einwohnergemeinden können weitere soziale Aufgaben grundsätzlich nur jener Sozialregion übertragen, welcher sie für die Sozialhilfe angehören. Der Regierungsrat kann in begründeten Fällen Ausnahmen bewilligen.
+
+<sup>4</sup> Sozialregionen können sich zusammenschliessen, um soziale Aufgaben gemeinsam zu erfüllen.
+
+###### § 28 Sozialkommission, Vormundschaftsbehörde und Sozialdienst
+
+<sup>1</sup> Die Sozialregion
+
+- a) wählt eine Sozialkommission und Vormundschaftsbehörde, die
+  -  grundsätzliche Fragestellungen der sozialen Sicherheit beurteilt,
+  -  insbesondere die Sozialhilfe plant, den Bedarf erfasst, die Qualität sichert und darüber entscheidet, ob eine Sozialleistung oder eine Dienstleistung gewährt wird,
+  -  vormundschaftliche Massnahmen anordnet.
+- b) führt einen Sozialdienst, der
+  -  im Einzelfall die Entscheidgrundlagen für die Sozialleistungen und vormundschaftlichen Massnahmen liefert,
+  -  mit Klienten und Klientinnen individuelle Ziele vereinbart und die Massnahmen vollzieht und überprüft.
+
+<sup>2</sup> Die Einwohnergemeinden können eigene Sozialkommissionen und Vormundschaftsbehörden bestimmen.
+
+### 1.3.2. Ausgleichskasse und IV-Stelle
+
+###### § 29 Aufgaben
+
+<sup>1</sup> Die Ausgleichskasse des Kantons Solothurn (AKSO) vollzieht
+
+- a) das Bundesrecht über die
+  -  Alters- und Hinterlassenenversicherung (AHVG),
+  -  Invalidenversicherung (IVG) nach Artikel 60 IVG[^29],
+  -  Erwerbsersatzleistungen für Dienstleistende und bei Mutterschaft (EOG),
+  -  Familienzulagen in der Landwirtschaft (FLG);
+- b) das kantonale Recht über die
+  -  Ergänzungsleistungen (ELG),
+  -  Kinderzulagen,
+  -  die individuelle Prämienverbilligung (KVG).
+
+<sup>2</sup> Der Regierungsrat kann der Ausgleichskasse mit Zustimmung der Bundesorgane weitere Aufgaben übertragen.
+
+<sup>3</sup> Die IV-Stelle führt die Versicherung nach IVG in Zusammenarbeit mit den Organen der Alters- und Hinterlassenenversicherung durch.
+
+###### § 30 Rechtsform und Bundesaufsicht
+
+<sup>1</sup> Die Ausgleichskasse und die IV-Stelle sind von der kantonalen Verwaltung unabhängige Anstalten des öffentlichen Rechts mit eigener Rechtspersönlichkeit. Deren Verwaltungsrat bestimmt ihren Sitz.
+
+<sup>2</sup> Die Ausgleichskasse steht unter fachlicher Aufsicht des Bundes und erfüllt ihre Aufgaben gestützt auf die Bundesgesetzgebung und die Weisungen der Bundesorgane.
+
+<sup>3</sup> Die IV-Stelle steht unter fachlicher, administrativer und wirtschaftlicher Aufsicht des Bundes und erfüllt ihre Aufgaben gestützt auf die Bundesgesetzgebung und die entsprechenden Weisungen der Bundesorgane.
+
+<sup>4</sup> Die Ausgleichskasse und die IV-Stelle verkehren in ihren Zuständigkeitsbereichen direkt mit den Bundesbehörden.
+
+###### § 31 Verwaltungsrat
+
+<sup>1</sup> Der Regierungsrat wählt für die Ausgleichskasse und die IV-Stelle einen gemeinsamen Verwaltungsrat und dessen Präsidenten oder Präsidentin.
+
+<sup>2</sup> Der Verwaltungsrat besteht aus 5-7 Mitgliedern. Die Leiter oder Leiterinnen von Ausgleichskasse und IV-Stelle nehmen an den Sitzungen des Verwaltungsrates mit beratender Stimme teil.
+
+<sup>3</sup> Der Verwaltungsrat
+
+- a) erlässt ein Organisations- und Geschäftsreglement;
+- b) beschliesst den Stellenplan und das Organigramm der Ausgleichskasse und der IV-Stelle; Organigramm und Stellenplan der IV-Stelle sind vom Bundesamt zu genehmigen;
+- c) schlägt die Geschäftsleiter oder Geschäftsleiterinnen der Ausgleichskasse und der IV-Stelle vor;
+- d) wählt die Revisionsstelle der AKSO und IVSTSO;
+- e) beaufsichtigt die Ausgleichskasse, IV-Stelle und Familienausgleichskassen und überwacht deren Geschäftsführung;
+- f) genehmigt Voranschläge, Jahresrechnungen und Jahresberichte der Ausgleichskasse und der kantonalen Familienausgleichskasse;
+- g) berät die Geschäfte, die vom Regierungsrat oder Kantonsrat zu beschliessen sind;
+- h) behandelt Aufsichtsbeschwerden gegen Ausgleichskasse, IV-Stelle und die kantonale Familienausgleichskasse;
+- i) setzt die Beiträge an die Verwaltungskosten der Ausgleichskasse und ihrer Zweigstellen und die Vergütungen an die Zweigstellen fest;
+- j) kann der Leitung der Ausgleichskasse und der IV-Stelle Weisungen erteilen.
+
+###### § 32 Geschäftsleitung
+
+<sup>1</sup> Die Befugnisse und Pflichten der Geschäftsleitung der Ausgleichskasse und der Geschäftsleitung der IV-Stelle werden im Organisations- und Geschäftsreglement geregelt.
+
+<sup>2</sup> Der Regierungsrat regelt insbesondere die Grundzüge der Kassenorganisation und der Zusammenarbeit zwischen Ausgleichskasse und IV-Stelle in einer Verordnung.
+
+###### § 33 Zweigstellen
+
+<sup>1</sup> Die Ausgleichskasse führt Zweigstellen, erteilt ihnen Weisungen und beaufsichtigt sie.
+
+<sup>2</sup> Sie kann mit Sozialregionen vereinbaren, dass diese eine Zweigstelle führen.
+
+###### § 34 Revisionsstelle und Arbeitgeberkontrolle
+
+<sup>1</sup> Die Revisionsstelle prüft periodisch die Geschäftstätigkeit der Ausgleichskasse und der IV-Stelle nach den Vorschriften der Bundesgesetzgebung. Sie orientiert den Verwaltungsrat.
+
+<sup>2</sup> Die Ausgleichskasse nimmt eine Kontrolle der Arbeitgebenden vor oder bestimmt Kontrollstellen.
+
+###### § 35 Verwaltungskostenbeiträge
+
+<sup>1</sup> Die Ausgleichskasse erhebt für die bundesrechtlichen Aufgaben von den ihr angeschlossenen Arbeitgebenden, Selbstständigerwerbenden und Nichterwerbstätigen Verwaltungskostenbeiträge, welche ihren Verwaltungsaufwand, einschliesslich der Vergütungen für die Aufgaben ihrer Zweigstellen sowie die Revisions- und Kontrollkosten decken.
+
+<sup>2</sup> Der Kanton vergütet der Ausgleichskasse die Verwaltungskosten für die ihr vom Kanton übertragenen Aufgaben.
+
+###### § 36 Haftung des Kantons
+
+<sup>1</sup> Die Haftung des Kantons für den Vollzug der bundesrechtlichen Aufgaben richtet sich ausschliesslich nach der Bundesgesetzgebung.
+
+<sup>2</sup> Bei den vom Kanton der Ausgleichskasse übertragenen Aufgaben gilt das Verantwortlichkeitsgesetz[^30].
+
+### 1.3.3. Familienausgleichskassen
+
+###### § 37 Durchführung\*
+
+<sup>1</sup> Die Familienausgleichskassen haben die Kinderzulagen nach eidgenössischem und kantonalem Recht festzusetzen und auszuzahlen sowie die Beiträge der Arbeitgebenden und nichterwerbstätigen Personen zu erheben.\*
+
+<sup>2</sup> Die Familienausgleichskassen
+
+- a)\* müssen mindestens die im Bundesgesetz vom 24. März 2006 über die Familienzulagen (FamZG) vorgeschriebenen Kinder- und Ausbildungszulagen ausrichten und gewährleisten, dass sie ihre Tätigkeit geordnet und im Einklang mit dem Bundesgesetz, diesem Gesetz und mit ihren eigenen Vorschriften ausüben;
+- b) können die Auszahlung der Kinderzulagen für Arbeitnehmende den Arbeitgebenden übertragen.
+
+<sup>3</sup> Die Familienausgleichskassen sind von kantonalen und kommunalen Steuern befreit.
+
+###### § 38 Private Familienausgleichskassen
+
+<sup>1</sup> Als private Familienausgleichskassen werden Familienausgleichskassen schweizerischer und kantonaler Berufsverbände von Arbeitgebenden sowie kantonaler zwischenberuflicher Verbände von Arbeitgebenden anerkannt, sofern sie folgenden Bedingungen entsprechen:
+
+- a) beschränkt sich der Tätigkeitsbereich der Familienausgleichskasse auf den Kanton Solothurn, so müssen ihr wenigstens 50 Arbeitgebende oder wenigstens 500 Arbeitnehmende angehören;
+- b)\* erstreckt sich der Tätigkeitsbereich der Familienausgleichskasse auf mehrere Kantone oder auf die ganze Schweiz, so müssen ihr in mindestens zwei Kantonen wenigstens 50 Arbeitgebende und 500 Arbeitnehmende oder, ohne Rücksicht auf die Zahl der Arbeitgebenden, wenigstens 1000 Arbeitnehmende angehören.
+
+<sup>2</sup> Für Familienausgleichskassen, welche von Verbandsausgleichskassen der AHV geführt werden, sind die Voraussetzungen gemäss Absatz 1 sowie die Absätze 3 und 4 nicht anwendbar. Diese Familienausgleichskassen melden sich beim Regierungsrat für die Registrierung.\*
+
+<sup>3</sup> Der Regierungsrat anerkennt selbstständige Familienausgleichskassen, wenn diese die gesetzlichen Voraussetzungen erfüllen.\*
+
+<sup>4</sup> Er entzieht die Anerkennung, wenn die Familienausgleichskasse die gesetzlichen Voraussetzungen nicht mehr erfüllt und sie trotz Aufforderung innert angemessener Frist den gesetzmässigen Zustand nicht wieder herstellt.\*
+
+<sup>5</sup> Die Bestimmung der Begriffe Arbeitgebende und Arbeitnehmende richtet sich sinngemäss nach dem Bundesgesetz über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946 (AHVG)[^31].\*
+
+###### § 39 Kantonale Familienausgleichskasse
+
+<sup>1</sup> Der Kanton führt eine kantonale Familienausgleichskasse als selbständige öffentlich-rechtliche Anstalt. Er überträgt die Geschäftsführung der Ausgleichskasse des Kantons Solothurn.
+
+<sup>2</sup> Die kantonale Familienausgleichskasse
+
+- a)\* kontrolliert die Beitragspflicht der ihr angeschlossenen Arbeitgebenden, Arbeitnehmenden nicht beitragspflichtiger Arbeitgebender und nichterwerbstätigen Personen;
+- b) erhebt die Beiträge für die Kinderzulagen von den beitragspflichtigen Unternehmen und Personen;
+- c) vergütet der Ausgleichskasse die Verwaltungskosten;
+- d) vollzieht das Bundesgesetz über die Familienzulagen in der Landwirtschaft (FLG) nach § 77ff.
+
+###### § 40 Kassenzugehörigkeit
+
+<sup>1</sup> Arbeitgebende, die Mitglieder eines Berufsverbandes mit eigener privater Familienausgleichskasse sind, haben dieser beizutreten.
+
+<sup>2</sup> Beitragspflichtige, die sowohl einem Berufsverband als auch einem zwischenberuflichen Verband angehören, werden nach freier Wahl der Familienausgleichskasse einer der beiden Verbände angeschlossen.
+
+<sup>3</sup> Der kantonalen Familienausgleichskasse haben all diejenigen beizutreten, die keiner privaten Familienausgleichskasse angehören.
+
+<sup>4</sup> Die Bestimmungen des AHVG[^32] über die Kassenzugehörigkeit und den Kassenwechsel sind sinngemäss anwendbar.
+
+###### § 41 Kassenrevisionen und Arbeitgeberkontrollen
+
+<sup>1</sup> Die Familienausgleichskassen sind periodisch zu revidieren.
+
+<sup>2</sup> Die den Familienausgleichskassen angeschlossenen Arbeitgebenden sind periodisch auf die Einhaltung der gesetzlichen Vorschriften hin zu kontrollieren.
+
+<sup>3</sup> Die Bestimmungen des AHVG über die Kassenrevisionen und die Arbeitgeberkontrollen sind sinngemäss anwendbar.
+
+###### § 42 Berichterstattung und Aufsicht
+
+<sup>1</sup> Die Familienausgleichskassen haben dem Verwaltungsrat der Ausgleichskasse des Kantons Solothurn (Verwaltungsrat) den Geschäftsbericht einschliesslich des Revisionsberichtes der Kontrollstelle einzureichen.\*
+
+<sup>1<sup>bis</sup></sup> Der Geschäftsbericht oder die zusätzliche besondere Berichterstattung müssen insbesondere je getrennt die Höhe der Beitragssätze und die Summe der Beiträge, das Total der beitragspflichtigen Lohnsummen der diesem Gesetz unterstellten Arbeitgebenden, das Total der Familienzulagen an deren Arbeitnehmende, das Total der Beitragseinnahmen von Seiten der nichterwerbstätigen Person sowie das Total der Familienzulagen an nichterwerbstätige Personen enthalten. Der Verwaltungsrat kann die Einzelheiten der Berichterstattung näher umschreiben.\*
+
+<sup>2</sup> Der Verwaltungsrat der Ausgleichskasse übt die Aufsicht aus. Er
+
+- a) entscheidet über Streitigkeiten zwischen den Familienausgleichskassen;
+- b) genehmigt den Geschäftsbericht;
+- c) berät das Departement.
+
+### 1.3.4. Fachstelle Arbeitslosenversicherung
+
+###### § 43 Arbeitslosenversicherung; Aufgaben des Kantons
+
+<sup>1</sup> Der Kanton betreibt eine öffentliche Arbeitslosenkasse. Er bezeichnet eine Amtsstelle und führt regionale Arbeitsvermittlungszentren (RAV) sowie eine Logistik-Stelle (LAM), um arbeitsmarktliche Massnahmen bereitzustellen.
+
+<sup>2</sup> Der Regierungsrat kann Aufgaben der kantonalen Amtsstelle nach Artikel 85 AVIG[^33] an die RAV und das LAM übertragen.
+
+<sup>3</sup> Für die RAV setzt der Kanton als tripartite Kommission die Kommission für kantonale Arbeitsmarktpolitik (KAP) ein.
+
+###### § 44 Aufgaben der Einwohnergemeinden
+
+<sup>1</sup> Jede Einwohnergemeinde führt auf ihre Kosten ein Gemeindearbeitsamt oder delegiert diese Aufgaben an die RAV oder eine andere regionale Stelle.
+
+<sup>2</sup> Der Regierungsrat kann den Gemeindearbeitsämtern weitere Aufgaben übertragen, die mit der Anmeldung zur öffentlichen Arbeitsvermittlung und zum Bezug von Leistungen der Arbeitslosenversicherung zusammenhängen.
+
+###### § 45 Finanzierung
+
+<sup>1</sup> Die Finanzierung der Verwaltungskosten der AVIG-Vollzugsstellen und der arbeitsmarktlichen Massnahmen richtet sich nach der Bundesgesetzgebung.
+
+### 1.3.5. Zusammenarbeit
+
+###### § 46 Interkantonale Zusammenarbeit und Anerkennung
+
+<sup>1</sup> Der Regierungsrat kann Verträge mit andern Kantonen abschliessen, um soziale Aufgaben gemeinsam zu erbringen und die Kosten gemeinsam zu tragen.
+
+<sup>2</sup> Der Kanton anerkennt in der Regel ausserkantonale soziale Institutionen, wenn der Träger- oder Standortkanton den Betrieb aufgrund interkantonaler Vereinbarungen oder bundesgesetzlich vorgeschriebener Listen bewilligt hat.
+
+<sup>3</sup> Kanton und Einwohnergemeinden ermöglichen den Besuch oder Aufenthalt in ausserkantonalen Institutionen, wenn
+
+- a) kantonal entsprechende Institutionen oder Plätze fehlen;
+- b) die Institution besser geeignet oder erreichbar ist;
+- c) andere wichtige Gründe vorliegen.
+
+###### § 47 Innerkantonale Partnerschaft
+
+<sup>1</sup> Kanton, Einwohnergemeinden, Sozialversicherungsträger und soziale Institutionen arbeiten partnerschaftlich zusammen.
+
+<sup>2</sup> Kanton und Einwohnergemeinden können mit Bürger- und Kirchgemeinden sowie mit privaten Organisationen oder Einzelpersonen zusammenarbeiten, um soziale Aufgaben zu erfüllen.
+
+<sup>3</sup> Die Einwohnergemeinden können einzelne soziale Aufgaben oder Leistungsfelder an den Kanton oder an soziale Institutionen oder Privatpersonen übertragen.
+
+###### § 48 Interinstitutionelle Zusammenarbeit
+
+<sup>1</sup> Kanton, Einwohnergemeinden und Sozialversicherungsträgerinnen errichten gemeinsam Anlaufstellen (Intake) und eine Institution zur Fallführung (Case-Management), um soziale Aufgaben zu erfüllen.
+
+<sup>2</sup> Sie können dafür mit Dritten Leistungsvereinbarungen abschliessen oder die Aufgaben den Sozialregionen übertragen.
+
+###### § 49 Freiwilligenarbeit
+
+<sup>1</sup> Kanton und Einwohnergemeinden können die Freiwilligenarbeit unterstützen und die Zusammenarbeit mit Freiwilligen sowie die Familien- und Nachbarschaftshilfe fördern.
+
+###### § 50 Fachkommissionen
+
+<sup>1</sup> Der Regierungsrat kann in einzelnen sozialen Leistungsfeldern Fachkommissionen einsetzen.
+
+<sup>2</sup> Für die interinstitutionelle Zusammenarbeit ernennt der Regierungsrat ein Leitungsorgan aus Vertretungen der Arbeitslosenversicherung, der Ausgleichskasse, der Invalidenversicherungs-Stelle und des Verbandes solothurnischer Einwohnergemeinden, das für Intake und Case-Management die strategischen Ziele festlegt und bei Bedarf steuernd eingreift.
+
+## 1.4. Finanzierung durch Kanton und Einwohnergemeinden
+
+###### § 51 Leistungsvergütung durch Taxen
+
+<sup>1</sup> Die Gemeinwesen und die anerkannten sozialen Institutionen stellen ihre an Einzelpersonen erbrachten Leistungen gestützt auf eine von ihnen festgelegte Taxordnung in Rechnung. Die Taxen berücksichtigen die vollen Kosten der erbrachten Leistungen.
+
+<sup>2</sup> Kapitalfolgekosten (Zinsen und Abschreibungen) anrechenbarer Investitionen sowie Rückstellungen für zukünftige Investitionen (Errichtung, Ausbau, Erneuerung und Einrichtung) gelten als Betriebsaufwand. Der Regierungsrat legt die Höhe der anrechenbaren Kapitalfolgekosten und Rückstellungen fest.
+
+<sup>3</sup> Leistungen der Gemeinwesen an anerkannte Institutionen werden grundsätzlich als leistungsbezogener Beitrag an die Taxen festgelegt (Subjektfinanzierung). Sie werden direkt der Institution ausgerichtet und vermindern die in Rechnung gestellten Taxen entsprechend.
+
+<sup>4</sup> Das Gesetz kann auch Subventionen vorsehen, welche nicht leistungsbezogen ausgerichtet werden (Objektfinanzierung).
+
+###### § 52 Genehmigung der Taxen
+
+<sup>1</sup> Der Regierungsrat legt für anerkannte Institutionen generelle Höchsttaxen fest.
+
+<sup>2</sup> Das Departement bewilligt die massgebenden individuellen Taxen.
+
+<sup>3</sup> In streitigen Fällen legt das Departement die individuellen Taxen fest.
+
+<sup>4</sup> Vorbehalten bleiben Regelungen interkantonaler Vereinbarungen.
+
+###### § 53 Übernahme der Taxen
+
+<sup>1</sup> Schuldner oder Schuldnerin der Taxen sind grundsätzlich diejenigen Personen, welche die Leistungen beziehen.
+
+<sup>2</sup> Das Gemeinwesen oder die Sozialversicherung vergütet den anspruchsberechtigten Personen die Taxen ganz oder teilweise durch individuelle Sozialleistungen nach diesem Gesetz. Werden die Taxen durch die Sozialleistungen nicht vollständig gedeckt, muss die Differenz durch den Bezüger oder die Bezügerin der Leistung getragen werden.
+
+###### § 54 Kostentragung durch Kanton und Einwohnergemeinden
+
+<sup>1</sup> Kanton und Einwohnergemeinden kommen unter Vorbehalt von Absatz 3 in den ihnen zugeordneten Leistungsfeldern für die finanziellen Verpflichtungen nach diesem Gesetz auf.
+
+<sup>2</sup> Der Kanton leistet die nach dem Bundesrecht verlangten kantonalen Beiträge an die Sozialversicherungen des Bundes.
+
+<sup>3</sup> Die nach Abzug der Bundessubventionen verbleibenden jährlichen Aufwendungen für die Ergänzungsleistungen und die Verwaltungskosten werden als Verbundaufgabe vom Kanton und von der Gesamtheit der Einwohnergemeinden getragen. Der Verteilschlüssel wird vom Regierungsrat nach § 172 auf den Zeitpunkt des Inkrafttretens dieses Gesetzes erstmals festgelegt.
+
+<sup>4</sup> Der Regierungsrat überprüft alle vier Jahre die Auswirkungen der Aufteilung der Kosten zwischen Kanton und Einwohnergemeinden. Haben sich die Anteile an den Gesamtkosten zwischen Kanton und Einwohnergemeinden erheblich verändert, beantragt er dem Kantonsrat eine Änderung des Verteilschlüssels. Der Verteilschlüssel ist ebenfalls zu überprüfen, wenn durch Änderungen des Bundesrechts oder dieses Gesetzes die finanzielle Belastung des Kantons oder der Einwohnergemeinden wesentlich erhöht oder vermindert wird.
+
+<sup>5</sup> Die Infrastruktur- und Betriebskosten (Verwaltungskosten) der interinstitutionellen Zusammenarbeit werden wie folgt getragen:
+
+- a) Intake über
+  -  die Abgeltung der Ausgleichskasse des Kantons Solothurn an die Zweigstellen (AHV),
+  -  den Abgeltungsanteil des Kantons an die Zweigstellen (EL),
+  -  Beiträge der Einwohnergemeinden;
+- b) Case-Management über
+  -  40% von der Arbeitslosenversicherung,
+  -  20% von der Invalidenversicherung im Rahmen des administrativen Durchführungskosten,
+  -  40% von den Einwohnergemeinden.
+
+###### § 55 Lastenausgleich unter den Einwohnergemeinden
+
+<sup>1</sup> Folgende Leistungen unterliegen unter den Einwohnergemeinden dem Lastenausgleich:
+
+- a) Beiträge an die Ergänzungsleistungen;
+- b) Beiträge an die interinstitutionelle Zusammenarbeit;
+- c) Alimentenbevorschussung;
+- d) Arbeitslosenhilfe, soweit sie nicht über die Arbeitslosenversicherung finanziert werden;
+- e) Suchthilfe;
+- f)\* Sozialhilfe;
+- g)\* Pflegekostenbeiträge nach § 144<sup>bis</sup> und § 144<sup>ter</sup>.
+
+<sup>2</sup> Der Lastenausgleich umfasst alle Geldleistungen und Rückerstattungen beziehungsweise nicht eingebrachten Forderungen, einschliesslich der mit dem Inkasso verbundenen Betreibungs- und Prozesskosten.
+
+<sup>3</sup> Die Kosten des Sozialdienstes und der Sozialadministration trägt die jeweilige Einwohnergemeinde unter Vorbehalt von Absatz 4 selber.
+
+<sup>4</sup> Die Verwaltungskosten der Sozialregionen fallen in den Lastenausgleich unter den Einwohnergemeinden, wenn
+
+- a) die Sozialregion die gesetzlichen Vorgaben erfüllt und die vom Regierungsrat festgelegten quantitativen, qualitativen, personellen und wirtschaftlichen Anforderungen der Leistungserbringung erfüllt und
+- b) Sozialdienst und Sozialadministration mit mindestens 2.5 vollen Stellen geführt werden.
+
+<sup>5</sup> Der Kanton vollzieht den Lastenausgleich.
+
+<sup>6</sup> Die in den Lastenausgleich fallenden Geldleistungen und Verwaltungskosten werden im Verhältnis der Einwohnerzahl nach der aktuellen kantonalen Bevölkerungsstatistik auf die Gesamtheit der Einwohnergemeinden verteilt.
+
+<sup>7</sup> Der Regierungsrat kann den Verteilschlüssel nach Absatz 6 ergänzen, um für die Einwohnergemeinden und die Sozialregionen Anreize für eine effizientere Organisation der dem Lastenausgleich unterliegenden Aufgaben zu schaffen.
+
+###### § 56 Ausgabenbewilligungen
+
+<sup>1</sup> Der Kantonsrat bewilligt
+
+- a) die erforderlichen jährlich wiederkehrenden Ausgaben im Voranschlag endgültig;
+- b) neue einmalige Ausgaben im Rahmen der verfassungsmässigen Kompetenzordnung;
+- c)\* die Erhöhung des Kantonsanteils in der Prämienverbilligung nach § 93 Absatz 3 bis zu einem Höchstbetrag von 30 Millionen Franken endgültig.
+
+<sup>2</sup> Der Regierungsrat
+
+- a) beschliesst jährlich wiederkehrende oder einmalige Ausgaben für Ersatzvornahmen bis zu einer Million Franken endgültig;
+- b) gewährt kantonale Bürgschaften bis zu fünf Millionen Franken im Einzelfall.
+
+<sup>3</sup> Die Einwohnergemeinden beschliessen die Ausgaben nach den Regelungen der Gemeindeordnung.
+
+<sup>4</sup> Die Verwendung von Mitteln aus dem Lotteriefonds und anderen Fonds bleibt ausdrücklich vorbehalten.
+
+###### § 57 Gebührentarif
+
+<sup>1</sup> Kantonale Gebühren werden nach dem Gebührentarif[^34] erhoben.
+
+<sup>2</sup> Kommunale Gebühren sind in rechtsetzenden Reglementen der Einwohnergemeinde festzulegen.
+
+# 2. Prävention
+
+###### § 58 Verhältnisprävention
+
+<sup>1</sup> Der Kanton bekämpft die Ursachen einer sozialen Gefährdung oder Notlage bei den einzelnen sozialen Verhältnissen, indem er
+
+- a) Massnahmen in der Spezialgesetzgebung trifft;
+- b) soziale Problemlagen thematisiert, darüber informiert und kommuniziert, sowie Kampagnen in den jeweiligen Lebenswelten durchführt;
+- c) Fachstellen errichtet oder unterstützt.
+
+###### § 59 Verhaltensprävention
+
+<sup>1</sup> Kanton und Einwohnergemeinden befähigen die Menschen unabhängig ihrer wirtschaftlichen Leistungsfähigkeit oder ihres sozialen Status zu einem selbstbestimmten und eigenverantwortlichen Handeln.
+
+<sup>2</sup> Kanton und Einwohnergemeinden fördern in den ihnen nach dem Gesetz zugewiesenen Leistungsfeldern die Prävention mit geeigneten Massnahmen, indem sie
+
+- a) die individuellen Kompetenzen im sozialen Verhalten durch Erstberatung, durch Vermittlung von Dienstleistungen sowie durch Massnahmen der Ausbildung und durch Angebote des Trainings stärken;
+- b) Menschen durch Beratung, Unterstützung zur Selbsthilfe und Begleitung befähigen, sich einer sozialen Gefährdung zu entziehen oder aus einer sozialen Notlage zu befreien.
+
+###### § 60 Alkoholzehntel
+
+<sup>1</sup> Der Regierungsrat verwendet den Alkoholzehntel im Rahmen der Zweckbestimmung des Bundes zur Bekämpfung des Suchtverhaltens sowie zur Finanzierung von Projekten der Prävention im Sozial- und im Gesundheitsbereich.
+
+# 3. Sozialversicherungen und Ergänzungshilfen
+
+## 3.1. Sozialversicherungen nach Bundesrecht
+
+###### § 61 Ziel und Zweck
+
+<sup>1</sup> Ziel und Zweck der bundesrechtlichen Sozialversicherungen ergeben sich aus dem Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^35] und der jeweiligen Spezialgesetzgebung des Bundes.
+
+###### § 62 Berufliche Vorsorge; Aufsicht
+
+<sup>1</sup> Das Departement führt die Aufsicht über die Vorsorgeeinrichtungen nach Artikel 48 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)[^36].
+
+###### § 63 Erlass von Mindestbeiträgen an die AHV, IV und EO
+
+<sup>1</sup> Die Ausgleichskasse beschliesst über Gesuche zum Erlass von Mindestbeiträgen an die AHV, IV und EO. Der Kanton ist vor dem Erlass anzuhören.
+
+<sup>2</sup> Der Kanton trägt erlassene Mindestbeiträge.
+
+###### § 64 Vollzug der obligatorischen Krankenpflegeversicherung durch den Kanton
+
+<sup>1</sup> Die Erstellung der Spitalplanung und der Spitalliste im Sinne des Bundesgesetzes über die Krankenversicherung (KVG)[^37] richtet sich nach den Bestimmungen des Spitalgesetzes[^38]. Der Regierungsrat erstellt die Planung und die Liste der für die obligatorische Krankenpflegeversicherung zugelassenen Pflegeheime.
+
+<sup>2</sup> Die Prämienverbilligung im Sinne des KVG richtet sich nach den §§ 89 bis 94.
+
+<sup>3</sup> Das Departement nimmt die übrigen dem Kanton nach der Gesetzgebung des Bundes dem Kanton übertragenen Aufgaben im Bereich der obligatorischen Krankenpflegeversicherung wahr, soweit diese nach § 65 nicht den Einwohnergemeinden übertragen sind. Es ist ermächtigt
+
+- a) die notwendigen Weisungen zu erlassen;
+- b) über bundesrechtliche Ausnahmen von der Versicherungspflicht zu entscheiden.
+
+###### § 64<sup>bis</sup>\* Zahlungsverzug und Leistungsaufschub
+
+<sup>1</sup> Leitet ein Versicherer bei Zahlungsverzug der versicherten Person die Betreibung ein oder stellt er das Fortsetzungsbegehren, hat er dies unter Angabe der notwendigen Daten gleichzeitig dem Departement mitzuteilen. Die gleiche Mitteilung hat er zu machen, wenn eine versicherte Person, welche dem Departement bereits gemeldet wurde oder für welche eine Leistungssperre gilt, ihre Schuld beglichen hat.
+
+<sup>2</sup> Das Departement prüft und verfügt, ob die Daten der versicherten Person elektronisch in einer Liste zu erfassen oder aus dieser zu entfernen sind. Nach Rechtskraft der Verfügung erfolgt eine Meldung an den jeweiligen Versicherer, welcher daraufhin die Leistungen aufzuschieben oder wieder auszurichten hat.
+
+<sup>3</sup> Die Liste steht den Leistungserbringern nach KVG, den Einwohnergemeinden sowie den Steuerbehörden des Kantons Solothurn zur Einsicht offen.
+
+###### § 64<sup>ter</sup>\* Übernahme der Verlustscheine und gleichgesetzte Rechtstitel
+
+<sup>1</sup> Die Revisionsstellen der Versicherer bestätigen die Angaben der Versicherer bezüglich der Verlustscheine.
+
+<sup>2</sup> Meldet der Versicherer dem Departement, dass er eine Betreibung eingeleitet hat, zeigt das Departement dem Versicherer an, ob die betriebenen Forderungen wegen Sozialhilfe- oder Ergänzungsleistungsbezugs bereits vor Ausstellung eines Verlustscheines vergütet werden. Die schriftliche Mitteilung des Departments gilt als Rechtstitel, der einem Verlustschein gleichgesetzt ist. Betreibungskosten, welche nach Meldung des Departements entstanden sind, werden nicht vergütet.
+
+###### § 65 Vollzug durch die Einwohnergemeinden
+
+<sup>1</sup> Die Einwohnergemeinden
+
+- a) sorgen dafür und kontrollieren, dass ihre Einwohner und Einwohnerinnen die Versicherungspflicht einhalten;
+- b) informieren die Bevölkerung situativ über die Versicherungspflicht;
+- c) können von jeder Person in der Einwohnergemeinde einen Versicherungsnachweis verlangen; neu zuziehende Personen haben den Nachweis innert 14 Tagen nach der Anmeldung bei der Einwohnerkontrolle zu erbringen;
+- d) weisen versicherungspflichtige Personen ohne nachgewiesenen Versicherungsschutz direkt einem Versicherer der sozialen Krankenversicherung zu.
+
+## 3.2. Familienzulagen\*
+
+### 3.2.1. Grundsatz
+
+###### § 66\* Ziel und Zweck
+
+<sup>1</sup> Die Familienzulagen bezwecken, anspruchsberechtigte Familien zu unterstützen und zu fördern.
+
+### 3.2.2. Verfahren\*
+
+###### § 67\* …
+
+###### § 68\* …
+
+###### § 69\* …
+
+###### § 70\* …
+
+###### § 71\* Unterstellung und Beitragspflicht nichterwerbstätiger Personen
+
+<sup>1</sup> Nichterwerbstätige Personen gehören der Familienausgleichskasse derjenigen AHV-Ausgleichskasse an, der sie die AHV-Beiträge entrichten. Wenn diese in ihrem Wohnsitzkanton keine Familienausgleichskasse führt, ist die kantonale Familienausgleichskasse zuständig.
+
+###### § 72\* Finanzierung der Familienausgleichskassen
+
+<sup>1</sup> Die Beiträge an die Familienausgleichskassen werden in Prozenten der AHV-pflichtigen Lohnsumme erhoben.
+
+<sup>2</sup> Von nichterwerbstätigen Personen, deren AHV-Beitrag den Mindestbeitrag nach Artikel 10 AHVG übersteigt, werden Beiträge in Prozenten des AHV-Beitrags erhoben. Der Regierungsrat setzt den Prozentsatz einheitlich für alle Familienausgleichskassen, die das vorliegende Gesetz vollziehen, fest.
+
+<sup>3</sup> Die Beiträge an die kantonale Familienausgleichskasse werden vom Verwaltungsrat festgesetzt und sind für die ihr angeschlossenen Beitragspflichtigen der Gruppen Arbeitgebende und Arbeitnehmende nicht beitragspflichtiger Arbeitgebender gleich hoch.
+
+<sup>4</sup> Die Beiträge dienen dazu, die Kinderzulagen zu finanzieren, die Verwaltungskosten der Familienausgleichskassen abzugelten, eine angemessene Schwankungsreserve zu bilden und allfällige Zahlungen an die Lastenausgleiche zu finanzieren.
+
+###### § 73\* Lastenausgleich betreffend Familienzulagen an Arbeitnehmende 1. Durchführung
+
+<sup>1</sup> Unter den zugelassenen Familienausgleichskassen wird für jedes Kalenderjahr ein Lastenausgleich durchgeführt.
+
+<sup>2</sup> Die kantonale Familienausgleichskasse führt das Lastenausgleichsverfahren durch. Die daraus entstehenden Kosten werden ihr vergütet und durch einen Zuschlag auf den Beitragszahlungen in den Lastenausgleich finanziert.
+
+<sup>3</sup> Die Revisionsstelle der kantonalen Familienausgleichskasse erstellt zu Handen des Verwaltungsrats einen Bericht über die gesetzeskonforme Durchführung des Ausgleichsverfahrens.
+
+###### § 74\* 2. Ermittlung des Lastenausgleichs- und Risikosatzes
+
+<sup>1</sup> Der Lastenausgleich basiert auf einem Lastenausgleichssatz und einem Risikosatz.
+
+<sup>2</sup> Der in Prozenten ausgedrückte Lastenausgleichssatz ergibt sich aus dem Verhältnis zwischen den von allen Familienaugleichskassen im gesetzlichen Umfang ausgerichteten Familienzulagen und der AHV-pflichtigen Lohnsumme aller Familienausgleichskassen. Die Familienzulagen nichterwerbstätiger Personen werden dabei nicht berücksichtigt. Der Risikosatz in Prozenten berechnet sich auf die gleiche Weise wie der Lastenausgleichssatz, bezieht sich aber auf das Verhältnis der geleisteten Familienzulagen zur beitragspflichtigen Lohnsumme der einzelnen Familienausgleichskasse.
+
+<sup>3</sup> Der Risikosatz der einzelnen Familienausgleichskasse ergibt sich aufgrund der gleichen Berechnung bezogen auf die betreffende Familienausgleichskasse.
+
+###### § 75\* 3. Ausgleichsverfahren
+
+<sup>1</sup> Familienausgleichskassen, deren eigener Risikosatz unter dem Lastenausgleichssatz liegt, zahlen den entsprechenden Differenzbetrag in den Lastenausgleich ein.
+
+<sup>2</sup> Familienausgleichskassen, deren eigener Risikosatz über dem Lastenausgleichssatz liegt, erhalten einen entsprechenden Differenzbetrag aus dem Lastenausgleich ausbezahlt.
+
+###### § 76\* Lastenausgleich betreffend Finanzierung der Familienzulagen an nichterwerbstätige Personen
+
+<sup>1</sup> Unter den Familienausgleichskassen nach den §§ 38 und 39 wird für jedes Kalenderjahr ein besonderer Lastenausgleich betreffend Finanzierung der Familienzulagen an nichterwerbstätige Personen durchgeführt.
+
+<sup>2</sup> Die kantonale Familienausgleichskasse führt das Lastenausgleichsverfahren durch. Die daraus entstehenden Kosten werden ihr aus den Lastenausgleichszahlungen vergütet. Der Kanton übernimmt einen allfälligen Fehlbetrag der Durchführungskosten.
+
+<sup>3</sup> Familienausgleichskassen, deren Beitragseinnahmen von nichterwerbstätigen Personen höher sind als die an nichterwerbstätige Personen ausgerichteten gesetzlichen Familienzulagen einschliesslich der Verwaltungskosten, zahlen den Überschuss in diesen Lastenausgleich. Familienausgleichskassen, deren Beitragseinnahmen von nichterwerbstätigen Personen tiefer sind als die an nichterwerbstätige Personen ausgerichteten gesetzlichen Familienzulagen einschliesslich der Verwaltungskosten, erhalten den Fehlbetrag aus dem Lastenausgleich.
+
+<sup>4</sup> Reichen die Überschusszahlungen in den besonderen Lastenausgleich nicht aus, um die Fehlbeträge zu decken, trägt der Kanton die Differenz. Resultiert nach den Ausgleichszahlungen ein Überschuss im besonderen Lastenausgleich, wird er zur Finanzierung der Ausgleichszahlungen in Folgejahren verwendet.
+
+###### § 76<sup>bis</sup>\* Ergänzendes Recht
+
+<sup>1</sup> Die Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000 (ATSG)[^39] und des AHVG finden Anwendung, soweit das FamZG, die Verordnung über die Familienzulagen (FamZV)[^40] das Sozialgesetz und die kantonalen Vollzugsvorschriften keine Regelung enthalten.
+
+<sup>2</sup> Insbesondere sind die Bestimmungen des AHVG und die entsprechenden Ausführungsbestimmungen anwendbar auf
+
+- a) die Kassenrevision und die Kontrolle der Arbeitgebenden;
+- b) die Festsetzung und den Bezug der Beiträge samt Verzugszinsen. Dies gilt ebenfalls für die Beiträge an die Lastenausgleiche nach den §§ 73 bis 76.
+
+###### § 76<sup>ter</sup>\* Verwendung der AHV-Versichertennummer
+
+<sup>1</sup> Alle nach Sozialgesetz anerkannten Familienausgleichskassen sind berechtigt, die AHV-Versichertennummer systematisch zu verwenden, um die Familienzulagenregelung durchzuführen.
+
+### 3.3.3. …\*
+
+###### § 77\* …
+
+###### § 78\* …
+
+###### § 79\* …
+
+###### § 80\* …
+
+## 3.3. Ergänzungsleistungen
+
+### 3.3.1. Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung\*
+
+###### § 81 Ziel und Zweck
+
+<sup>1</sup> Personen mit zivilrechtlichem Wohnsitz oder gewöhnlichem Aufenthalt im Kanton Solothurn haben im Rahmen der Bundesvorschriften Anspruch auf Ergänzungsleistungen.
+
+###### § 82 Bundesvorgaben und kantonale Bemessungsgrundlagen
+
+<sup>1</sup> Die Leistungen richten sich grundsätzlich nach den Vorgaben des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)[^41].
+
+<sup>2</sup> Soweit die Kantone nach ELG[^42] dazu ermächtigt sind, bestimmt der Regierungsrat insbesondere:
+
+- a) die persönlichen Auslagen der Heimbewohner und Heimbewohnerinnen;
+- b) die Begrenzung der Kosten, die wegen eines Aufenthalts in einem Heim berücksichtigt werden, soweit dadurch keine Sozialhilfe beansprucht werden muss;
+- c) die Begrenzung der Vergütung von Kosten, die wegen Krankheit oder Behinderung entstehen im Rahmen der wirtschaftlichen und zweckmässigen Leistungserbringung;
+- d) den anrechenbaren Vermögensverzehr.
+
+<sup>3</sup> Grundstücke, die nicht zu eigenen Wohnzwecken der leistungsbezieheden oder einer in die EL-Berechnung eingeschlossenen Person dienen, werden zum Verkehrswert in die Berechnung eingesetzt.
+
+###### § 83 Anmeldung
+
+<sup>1</sup> Anmeldungen zum Bezug einer Ergänzungsleistung sind der AHV-Zweigstelle einzureichen.
+
+###### § 84 Durchführung
+
+<sup>1</sup> Die Ausgleichskasse entscheidet über das Begehren nach Artikel 49 Absatz 1 ATSG[^43] in der Regel mit einer Verfügung und zahlt die Ergänzungsleistungen in der Regel monatlich aus.
+
+<sup>2</sup> Die Ausgleichskasse führt über die Aufwendungen für Ergänzungsleistungen und die ihr erwachsenen Verwaltungskosten je eine besondere Rechnung, macht über das Departement die Bundes-, Kantons- und Gemeindebeiträge geltend und rechnet nach Abschluss des Rechnungsjahres ab.
+
+<sup>3</sup> Die Bestimmungen zum Vollzug der AHV und IV (Organisation, Geschäftsführung, Aufsicht, Verantwortlichkeit sowie Revision) sind sinngemäss anzuwenden.
+
+###### § 85 Verwaltungskosten
+
+<sup>1</sup> Kanton und Einwohnergemeinden vergüten der Ausgleichskasse die Kosten, die ihr durch die übertragene Aufgabe erwachsen entsprechend dem Verteilschlüssel der Ergänzungsleistungen.
+
+### 3.3.2. Ergänzungsleistungen für einkommensschwache Familien\*
+
+###### § 85<sup>bis</sup>\* Anspruchsberechtigte
+
+<sup>1</sup> Personen haben Anspruch auf Ergänzungsleistungen für Familien, wenn sie folgende Voraussetzungen kumulativ erfüllen:
+
+- a) sie haben Wohnsitz oder gewöhnlichen Aufenthalt im Kanton Solothurn und erfüllen diese Voraussetzungen ununterbrochen während 2 Jahren unmittelbar vor dem Zeitpunkt, von welchem an die Ergänzungsleistung für Familien verlangt wird;
+- b) sie leben in häuslicher Gemeinschaft mit Kindern unter 6 Jahren;
+- c) sie erzielen ein Bruttoeinkommen
+  -  bei Familien mit mindestens einem Kind unter 3 Jahren und entweder einer erwachsenen Person von mehr als 7‘500 Franken oder zwei erwachsenen Personen von mehr als 30'000 Franken;
+  -  bei Familien ohne Kinder unter 3 Jahren und entweder einer erwachsenen Personen von mehr als 15'000 Franken oder zwei erwachsenen Personen von mehr als 30'000 Franken;
+- d) die anerkannten Ausgaben nach § 85<sup>quinquies</sup> übersteigen die anrechenbaren Einnahmen nach § 85<sup>sexies</sup>.
+
+<sup>2</sup> Als Kinder im Sinne von Absatz 1 Buchstabe b gelten:
+
+- a) Kinder, zu denen ein Kindsverhältnis im Sinne des Zivilgesetzbuches besteht;
+- b) Stiefkinder;
+- c) Pflegekinder, die unentgeltlich zu dauernder Pflege und Erziehung aufgenommen worden sind.
+
+<sup>3</sup> Lebt ein Elternteil mit einem Partner oder einer Partnerin ohne gemeinsame Kinder länger als zwei Jahre in häuslicher Gemeinschaft, so werden deren Einkommen zusammengezählt.
+
+###### § 85<sup>ter</sup>\* Anspruchskonkurrenz
+
+<sup>1</sup> Der Anspruch auf eine jährliche Ergänzungsleistung zur AHV und zur IV schliesst den Anspruch auf Ergänzungsleistungen für Familien aus.
+
+<sup>2</sup> Hat mehr als eine Person für das gleiche Kind Anspruch auf Ergänzungsleistungen für Familien, so steht der Anspruch in folgender Reihenfolge der Person zu, welche:
+
+- a) die Obhut inne hat;
+- b) die elterliche Sorge innehat und sofern diese gemeinsam ausgeübt wird, der Mutter;
+- c) dauernd und unentgeltlich für das Kind aufkommt.
+
+###### § 85<sup>quater</sup>\* Berechnung und Höhe der jährlichen Ergänzungsleistung
+
+<sup>1</sup> Die jährliche Ergänzungsleistung für Familien entspricht dem Betrag, um den die anerkannten Ausgaben die anerkannten Einnahmen übersteigen, darf aber im Kalenderjahr das Doppelte des jährlichen Mindestbetrages der Altersrente nach Artikel 34 Absatz 5 AHVG nicht überschreiten.
+
+<sup>2</sup> Zählt die Familie mehr als zwei Kinder, wird der Höchstbetrag im Sinne von Absatz 1 um 5'000 Franken für jedes weitere Kind hinaufgesetzt.
+
+<sup>3</sup> Besteht der Anspruch auf Ergänzungsleistungen für Familien nicht während eines ganzen Jahres, so wird der Höchstbetrag nach Massgabe der Anspruchsdauer begrenzt.
+
+<sup>4</sup> Die anerkannten Ausgaben und anrechenbaren Einnahmen der Familie werden zusammengerechnet.
+
+<sup>5</sup> Zur Familie gehören:
+
+- a) die anspruchsberechtigte Person;
+- b) die Kinder nach § 85<sup>bis</sup>;
+- c) der Ehegatte, wenn die Ehe nicht gerichtlich getrennt ist;
+- d) andere Personen, die zu den Kindern im Sinne von § 85<sup>bis</sup>
+  -  ein Verwandtschafts- oder Pflegeverhältnis haben und mit ihnen in häuslicher Gemeinschaft leben;
+  -  kein Verwandtschafts- oder Pflegeverhältnis haben, aber mit ihnen länger als zwei Jahre in häuslicher Gemeinschaft leben.
+
+###### § 85<sup>quinquies</sup>\* Anerkannte Ausgaben
+
+<sup>1</sup> Die anerkannten Ausgaben richten sich nach Artikel 10 ELG. Zusätzlich berücksichtigt werden die nachgewiesenen Kosten für die externe Betreuung von Kindern unter 6 Jahren bis maximal 6'000 Franken je Kind.
+
+<sup>2</sup> Der Regierungsrat kann den Betrag für den Lebensbedarf und den Betrag für die Mietzinsausgaben jeweils um maximal 20 Prozent vermindern.
+
+###### § 85<sup>sexies</sup>\* Anrechenbare Einnahmen
+
+<sup>1</sup> Folgende Beträge werden pro Jahr immer als Nettoerwerbseinkommen angerechnet:
+
+- a) bei Familien mit mindestens einem Kind unter 3 Jahren und
+  -  einer erwachsenen Person
+  -  zwei erwachsenen Personen
+- b) bei Familien ohne Kinder unter 3 Jahren und
+  -  einer erwachsenen Person
+  -  zwei erwachsenen Personen
+
+<sup>2</sup> Das tatsächlich erzielte jährliche Nettoerwerbseinkommen, welches über den Beträgen nach Absatz 1 liegt, wird bis zu nachstehenden Beträgen zu 80 Prozent angerechnet:
+
+- a) 10'000 Franken bei Familien mit einer erwachsenen Person;
+- b) 20'000 Franken bei Familien mit zwei erwachsenen Personen.
+
+<sup>3</sup> Vom gesamten Reinvermögen der Familie wird ein Zehntel angerechnet, soweit es 40‘000 Franken übersteigt; bewohnt die Familie ein Eigenheim, kommen die Bestimmungen der EL zur AHV/IV zur Anwendung.
+
+<sup>4</sup> Im Übrigen ist Artikel 11 ELG anwendbar.
+
+###### § 85<sup>septies</sup>\* Verfahren
+
+<sup>1</sup> Das Verfahren richtet sich nach den §§ 83 und 84 dieses Gesetzes.
+
+## 3.4. Prämienverbilligung in der Krankenversicherung
+
+### 3.4.1. Prämienverbilligung
+
+###### § 86 Ziel und Zweck
+
+<sup>1</sup> Die Prämienverbilligung erfolgt in Vollzug des Bundesgesetzes über die Krankenversicherung.[^44]
+
+###### § 87 Persönliche Anspruchsvoraussetzungen
+
+<sup>1</sup> Personen, deren Aufwendungen für die Prämien der obligatorischen Krankenpflegeversicherung den vom Regierungsrat festgelegten Prozentsatz des massgebenden Einkommens übersteigen, haben Anspruch auf Beiträge zur Prämienverbilligung, wenn sie
+
+- a) bei einem vom Bund anerkannten Versicherer für die obligatorische Krankenpflegeversicherung versichert sind;
+- b) am 1. Januar des Anspruchsjahres im Kanton Solothurn Wohnsitz hatten.
+
+<sup>2</sup> Personen, die gemeinsam besteuert werden, haben einen Gesamtanspruch auf Prämienverbilligung. Sie können eine getrennte Auszahlung verlangen.
+
+<sup>3</sup> Massgebend sind die persönlichen und familiären Verhältnisse am 1. Januar des Anspruchsjahres.
+
+###### § 88 Anrechenbare Prämien
+
+<sup>1</sup> Der Regierungsrat legt generelle Richtprämien für die Berechnung des Anspruches auf Prämienverbilligung fest. Dabei orientiert er sich an kantonalen Durchschnittsprämien der obligatorischen Krankenpflegeversicherung.
+
+###### § 89 Berechnung des Anspruches
+
+<sup>1</sup> Das massgebende Einkommen basiert auf Steuerwerten der letzten rechtskräftigen Steuerveranlagung nach kantonalem Steuergesetz[^45] und besteht aus einem korrigierten satzbestimmenden Einkommen und einem Anteil des satzbestimmenden Vermögens.
+
+<sup>2</sup> Der Regierungsrat
+
+- a) legt die Parameter, den Anteil des steuerbaren Vermögens und den Prozentsatz des massgebenden Einkommens fest;
+- b) kann die Auszahlung von minimalen Prämienverbilligungsbeiträgen ausschliessen.
+
+<sup>3</sup> Personen, welche nach Ermessen steuerlich veranlagt werden, haben keinen Anspruch auf Prämienverbilligung.\*
+
+###### § 90 Sonderfälle
+
+<sup>1</sup> Der Anspruch auf Prämienverbilligung in Sonderfällen, insbesondere für Personen, die Ergänzungsleistungen zur AHV/IV oder Sozialhilfe beziehen, für selbständig besteuerte Personen in Ausbildung, quellenbesteuerte Personen, asyl- und schutzsuchende Personen, kann der Regierungsrat abweichend regeln.
+
+<sup>2</sup> Weicht das in einem späteren Zeitpunkt rechtskräftig festgesetzte steuerbare Einkommen wesentlich von dem der Berechnung der Prämienverbilligung zugrundeliegenden Einkommen ab, kann im Kalenderjahr ein Antrag auf Nachvergütung gestellt oder von Amtes wegen eine Rückerstattung eingeleitet werden.
+
+<sup>3</sup> Entsprechen die Steuerwerte der gesuchstellenden Person offensichtlich nicht der wirtschaftlichen Leistungsfähigkeit, ist auf diese abzustellen.
+
+###### § 91 Auszahlung
+
+<sup>1</sup> Die Auszahlung der Prämienverbilligung erfolgt direkt an die Versicherer. Die Versicherer bringen die so übermittelten Prämienbeiträge von den Prämien des laufenden Jahres in Abzug und weisen die Prämienverbilligung gegenüber den Versicherten im Einzelfall aus.\*
+
+<sup>2</sup> …\*
+
+###### § 92 Drittauszahlung
+
+<sup>1</sup> Die von den Einwohnergemeinden übernommenen Zahlungen werden ausgerichtet an:
+
+- a) Behörden, Amtsstellen, Sozialdienste, Angehörige oder Dritte, welche Mitgliederleistungen der obligatorischen Krankenpflegeversicherung von Versicherten bevorschussen;
+- b) Versicherer, bei denen fällige Prämien für die obligatorische Krankenpflegeversicherung Versicherter ausstehen.
+
+<sup>2</sup> Die Auszahlung kann nur so weit erfolgen, als Zahlungen, Vorschüsse oder ausstehende Prämien nachgewiesen werden.
+
+### 3.4.2. Finanzierung
+
+###### § 93 Bundes- und Kantonsbeiträge
+
+<sup>1</sup> Die Prämienverbilligung wird finanziert mit:
+
+- a) Beiträgen des Bundes;
+- b) Beiträgen des Kantons.
+
+<sup>2</sup> Der Kantonsbeitrag entspricht 80% des Bundesbeitrags.\*
+
+<sup>3</sup> Den Kantonsbeitrag legt der Kantonsrat endgültig fest. Er kann den Kantonsbeitrag um höchstens 30 Millionen Franken erhöhen.\*
+
+## 3.5. Alimentenbevorschussung und Inkassohilfe
+
+### 3.5.1. Alimentenbevorschussung
+
+###### § 94 Ziel und Zweck
+
+<sup>1</sup> Die Alimentenbevorschussung bezweckt die Existenzsicherung des Kindes in wirtschaftlich bescheidenen Verhältnissen, indem sein Unterhaltsanspruch subsidiär und bedarfsgerecht erfüllt wird.
+
+###### § 95 Anspruch
+
+<sup>1</sup> Anspruch auf Bevorschussung haben Kinder, die nicht mit beiden Eltern zusammenwohnen.
+
+<sup>2</sup> Ist das Kind, nachdem es mündig geworden ist, noch in Ausbildung, so besteht sein Anspruch auf Bevorschussung so lange, bis die Erstausbildung ordentlicherweise abgeschlossen werden kann, längstens aber bis zum zurückgelegten 25. Altersjahr.
+
+<sup>3</sup> Bevorschusst werden Unterhaltsbeiträge des Vaters oder der Mutter, die in einer vollstreckbaren Verfügung, einem vollstreckbaren Urteil oder einem Unterhaltsvertrag festgelegt sind.
+
+<sup>4</sup> Vorschüsse werden auch gewährt, wenn die Höhe der Unterhaltsbeiträge noch nicht gerichtlich oder vertraglich festgesetzt ist oder nicht festgestellt werden konnte.
+
+<sup>5</sup> Vorschüsse werden nur bezahlt für
+
+- a) Unterhaltsbeiträge, die im Zeitpunkt der ersten Gesuchstellung nicht seit mehr als drei Monaten verfallen sind;
+- b) Laufende Unterhaltsbeiträge.
+
+<sup>6</sup> Keine Vorschüsse werden gewährt, wenn sich der gewöhnliche Aufenthalt des Kindes im Ausland befindet.
+
+###### § 96 Anspruchsgrenze
+
+<sup>1</sup> Vorschüsse werden nur geleistet, wenn das jährliche, steuerbare Einkommen
+
+- a) des anspruchberechtigten Kindes 14'000 Franken nicht übersteigt;
+- b) des Elternteils oder bei Wiederverheiratung seiner Familie, bei der das Kind lebt, nach Abzug der bevorschussten Alimente 44'000 Franken nicht übersteigt;
+- c) des Elternteils, bei dem das Kind lebt, und jenes der Partnerin oder des Partners des Elternteils, nach Abzug der bevorschussten Alimente zusammen 44‘000 Franken nicht übersteigt, und nach dem Steuergesetz[^46] für den Elternteil der Familientarif zur Anwendung gelangt.
+
+<sup>2</sup> Der Regierungsrat kann die Einkommensgrenzen entsprechend der Entwicklung der steuerbaren, durchschnittlichen Jahreseinkommen um 10 % nach oben oder unten anpassen.
+
+<sup>3</sup> Entsprechen die Steuerwerte offensichtlich nicht der wirtschaftlichen Leistungsfähigkeit der Gesuchstellerin oder des Gesuchstellers, ist auf diese abzustellen.
+
+<sup>4</sup> Keine Vorschüsse werden gewährt, wenn das Kind, der Elternteil oder die Familie bei der das Kind lebt, steuerbares Vermögen ausweist.
+
+###### § 97 Umfang des Vorschusses
+
+<sup>1</sup> Der Vorschuss entspricht maximal dem gerichtlich, behördlich oder vertraglich festgelegten individuellen Unterhaltsbeitrag, höchstens aber dem Durchschnitt der minimalen und maximalen einfachen Waisenrente nach dem Bundesgesetz über die Alters- und Hinterlassenenversicherung (AHVG)[^47].
+
+<sup>2</sup> Regelmässige Teilzahlungen der unterhaltspflichtigen Person werden an den Vorschuss angerechnet.
+
+<sup>3</sup> Ist der Unterhaltsbeitrag noch nicht festgesetzt, so legen die Bevorschussungs- und Inkassostellen den Vorschuss im Rahmen der generellen Begrenzung einheitlich fest.
+
+###### § 98 Verfahren
+
+<sup>1</sup> Die gesuchstellende Person hat glaubhaft zu machen, dass die Unterhaltsbeiträge nicht im Umfang der möglichen Bevorschussungshöhe einzubringen sind.
+
+<sup>2</sup> Vorschüsse werden auf Gesuch hin verfügt.
+
+<sup>3</sup> Die Bevorschussungs- und Inkassostelle überprüft periodisch, ob die Voraussetzungen noch erfüllt sind und hebt die Bevorschussung auf, wenn die Voraussetzungen zur Ausrichtung von Vorschüssen nicht mehr erfüllt sind.
+
+###### § 99 Inkasso in Bevorschussungsfällen
+
+<sup>1</sup> Die Bevorschussungs- und Inkassostelle treibt die bevorschussten Unterhaltsbeiträge beim Unterhaltsschuldner oder der Unterhaltsschuldnerin ein.
+
+<sup>2</sup> Die Bevorschussungs- und Inkassostelle schöpft alle rechtlichen Möglichkeiten aus und erwirkt Zahlungen, indem sie insbesondere:
+
+- a) Rechtshandlungen nach dem Bundesgesetz über die Schuldbetreibung und den Konkurs[^48] vornimmt;
+- b) Lohnzessionen und Direktzahlungen geltend macht;
+- c) Kinderrenten der Sozialversicherungen direkt zusprechen oder überweisen lässt;
+- d) Arrestforderungen von Vorsorgeguthaben nach dem Bundesgesetz über die berufliche Vorsorge[^49] stellt;
+- e) Sicherheitsleistungen beantragt;
+- f) Strafanträge wegen Vernachlässigung der Unterstützungspflichten stellt.
+
+<sup>3</sup> Nicht einbringbare Forderungen sind von den Einwohnergemeinden zu tragen.
+
+### 3.5.2. Inkassohilfe
+
+###### § 100 Ziel und Zweck
+
+<sup>1</sup> Die Inkassohilfe bezweckt, den Unterhaltsanspruch des Kindes und den Unterhaltsanspruch geschiedener Ehegatten zu vollstrecken.
+
+###### § 101 Inkassoaufträge
+
+<sup>1</sup> Auf Gesuch hin führt die Bevorschussungs- und Inkassostelle in geeigneter Weise auch das Inkasso nicht bevorschusster Kinderalimente und anderer nicht einbringbarer Unterhaltsbeiträge in der Schweiz, die einer unterhaltsberechtigten Person persönlich zustehen.
+
+<sup>2</sup> Die Bevorschussungs- und Inkassostelle bearbeitet auch Gesuche vom und ins Ausland. Der Regierungsrat bestimmt die kantonale Verbindungsstelle.
+
+###### § 102 Kostentragung
+
+<sup>1</sup> Die mit dem Inkassoauftrag zusammenhängenden Vollstreckungs- und Verfahrenskosten werden von der unterhaltsberechtigten Person getragen.
+
+<sup>2</sup> Bei Erwachsenenalimenten wird zur Deckung des Verwaltungsaufwandes eine Gebühr von 4% des Inkassoerfolges erhoben. In Härtefällen und aus Billigkeitsgründen kann die Gebühr erlassen werden.
+
+<sup>3</sup> Die Inkassohilfe für Kinderunterhaltsbeiträge erfolgt unentgeltlich.
+
+###### § 103 Einstellung des Inkassoauftrages
+
+<sup>1</sup> Der Inkassoauftrag wird eingestellt bei Rückzug des Inkassoauftrags und bei objektiver Uneinbringlichkeit, in jedem Fall aber ein Jahr nach Eingang der letzten Zahlung.
+
+<sup>2</sup> Ein allfälliger Verlustschein wird der unterhaltsberechtigten Person ausgehändigt, sobald die Betreibungskosten gedeckt sind.
+
+###### § 104 Organisation der Alimentenbevorschussung und Inkassohilfe
+
+<sup>1</sup> Der Kanton gewährt im Namen der Einwohnergemeinden die Hilfeleistung.
+
+<sup>2</sup> Die mit der Hilfeleistung beauftragte kantonale Stelle hört die kommunalen oder regionalen Sozialorgane an.
+
+# 4. Unterstützung und Hilfe in Lebens- und Problemlagen
+
+## 4.1. Familie, Kinder, Jugend und Alter
+
+### 4.1.1. Familie und Kinder
+
+###### § 105 Ziel und Zweck
+
+<sup>1</sup> Kanton und Einwohnergemeinden garantieren, dass das Kindeswohl bei allen Massnahmen, welche Kinder und Jugendliche direkt berühren, vorrangig berücksichtigt und die besonderen Anhörungsrechte für Kinder und Jugendliche umgesetzt werden.
+
+###### § 106 Familienberatung
+
+<sup>1</sup> Die Einwohnergemeinden organisieren die Schwangerschafts-, Säuglings-, Ehe- und Familienberatung.
+
+###### § 107 Förderung familienergänzender Betreuungsangebote
+
+<sup>1</sup> Die Gemeinden fördern familienergänzende Betreuungsangebote, indem sie insbesondere Hilfe leisten:
+
+- a) für familien- und schulergänzende Betreuungsangebote, wie Tagesschulen, Mittagstische, Aufgabenhilfe;
+- b) für familienergänzende Betreuungsangebote wie Spielgruppen, Kinderhorte und Kindertagesstätten.
+
+###### § 108 Schulsozialarbeit
+
+<sup>1</sup> Die Einwohnergemeinden können an den Volksschulen im Rahmen der Jugendhilfe für die Schulsozialarbeit sorgen.
+
+<sup>2</sup> Die Schulsozialarbeit
+
+- a) hilft mit, soziale und kulturelle Schwierigkeiten bei der Lebensbewältigung von Schülern und Schülerinnen frühzeitig zu erkennen, zu verhindern oder zu bewältigen;
+- b) interveniert in sozialen Krisensituationen sofort und gezielt.
+
+<sup>3</sup> Die Schulsozialarbeit arbeitet mit den Kindern und Jugendlichen, Eltern betroffener Kinder und Jugendlichen, Lehrpersonen, schul- und jugendpsychologischen und –psychiatrischen Diensten sowie sozialen Diensten situativ zusammen.
+
+###### § 109 Kindesschutz
+
+<sup>1</sup> Die Vormundschaftsbehörden treffen nach dem Zivilgesetzbuch[^50] die geeigneten Massnahmen zum Schutze des Kindes.
+
+<sup>2</sup> Die Einwohnergemeinden können ein ausreichendes Angebot von zusätzlichen Massnahmen zum Schutz der Kinder, insbesondere durch spezialisierte Beratungsstellen organisieren. Der Kanton sorgt für die Koordination der Angebote.
+
+<sup>3</sup> Aufgaben und Verantwortung von Kanton und Einwohnergemeinden im Bereich des öffentlich-rechtlichen Kindesschutzes richten sich nach der Spezialgesetzgebung.
+
+###### § 110 Pflegekinder
+
+<sup>1</sup> Der Kanton bewilligt und beaufsichtigt die Aufnahme von unmündigen Personen ausserhalb des Elternhauses (Pflegekinder).
+
+<sup>2</sup> Die Pflegekinderaufsicht erstreckt sich über die Familienpflege, Tagespflege und Heimpflege.
+
+<sup>3</sup> Die Voraussetzungen der Bewilligung und Aufsicht richten sich nach der Verordnung des Bundes über die Aufnahme von Kindern zur Pflege und zur Adoption (PAVO)[^51].
+
+<sup>4</sup> Vorbehalten bleiben Bestimmungen für Institutionen, die nach diesem Gesetz oder der Spezialgesetzgebung einer besonderen Bewilligungspflicht und Aufsicht unterstehen.
+
+###### § 111 Versicherung für Pflegekinder
+
+<sup>1</sup> Pflegekinder in Heim- oder Familienpflege sind angemessen gegen die Folgen von Krankheit, Unfall und Haftpflicht zu versichern.
+
+<sup>2</sup> Für Pflegekinder in Tagespflege ist eine Haftpflichtversicherung abzuschliessen.
+
+### 4.1.2. Jugend
+
+###### § 112 Ziel und Zweck
+
+<sup>1</sup> Kanton und Einwohnergemeinden unterstützen die spezifischen Anliegen jüngerer Menschen und sorgen dafür, dass die Angebote zielgerichtet koordiniert und die Zusammenarbeit gefördert werden.
+
+###### § 113 Einwohnergemeinden
+
+<sup>1</sup> Die Einwohnergemeinden können eine Ansprechstelle für Jugendfragen bestimmen.
+
+<sup>2</sup> Sie fördern die Jugendarbeit, Jugendkultur und Partizipation indem sie insbesondere:
+
+- a) Beiträge leisten;
+- b) Raum und Infrastruktur zur Verfügung stellen;
+- c) Beteiligungsmodelle für Kinder und Jugendliche schaffen.
+
+###### § 114 Kanton
+
+<sup>1</sup> Der Kanton führt eine Anlauf- und Koordinationsstelle für Jugendfragen mit dem Ziel
+
+- a) Gemeinden, öffentliche und private Institutionen fachlich zu beraten;
+- b) Institutionen und Aktivitäten von Kindern und Jugendlichen zu unterstützen;
+- c) Projekte der Jugendarbeit fachlich zu begleiten;
+- d) Projekte der Jugendkultur zu unterstützen;
+- e) die Partizipation von Kindern und Jugendlichen zu fördern.
+
+###### § 115 Finanzierung
+
+<sup>1</sup> Die Einwohnergemeinden legen fest, in welchem Umfang Beiträge ausgerichtet und Raum und Infrastrukturen zur Verfügung gestellt werden.
+
+<sup>2</sup> Kantonale Beiträge sind subsidiär. Sofern die Voraussetzungen gegeben sind, richtet der Kanton aus den Erträgen staatlicher Fonds Beiträge aus.
+
+<sup>3</sup> Die Beiträge können einseitig oder vertraglich an Bedingungen geknüpft, mit Auflagen oder mit einer Leistungsvereinbarung verbunden werden.
+
+### 4.1.3. Alter
+
+###### § 116 Ziel und Zweck
+
+<sup>1</sup> Kanton und Einwohnergemeinden unterstützen die spezifischen Anliegen älterer Menschen und sorgen dafür, dass die Angebote zielgerichtet koordiniert und die Zusammenarbeit gefördert werden.
+
+###### § 117 Einwohnergemeinden
+
+<sup>1</sup> Die Einwohnergemeinden können eine Ansprechstelle für Altersfragen bestimmen.
+
+<sup>2</sup> Sie fördern Projekte zum Alter, zur Alterskultur und -partizipation, indem sie
+
+- a) Beiträge leisten;
+- b) Raum und Infrastruktur zur Verfügung stellen;
+- c) Kompetenzzentren für ältere Menschen schaffen.
+
+###### § 118 Kanton
+
+<sup>1</sup> Der Kanton führt eine Koordinationsstelle mit dem Ziel
+
+- a) Gemeinden, öffentliche und private Institutionen fachlich zu beraten;
+- b) Institutionen und Aktivitäten von älteren Menschen zu unterstützen;
+- c) Projekte zum Alter, zur Alterskultur und -partizipation zu begleiten und zu fördern.
+
+###### § 119 Finanzierung
+
+<sup>1</sup> Die Einwohnergemeinden legen fest, in welchem Umfang Beiträge ausgerichtet und Raum und Infrastrukturen zur Verfügung gestellt werden.
+
+<sup>2</sup> Kantonale Beiträge sind subsidiär. Sofern die Voraussetzungen gegeben sind, richtet der Kanton aus den Erträgen staatlicher Fonds Beiträge aus.
+
+<sup>3</sup> Die Beiträge können einseitig oder vertraglich an Bedingungen geknüpft, mit Auflagen oder mit einer Leistungsvereinbarung verbunden werden.
+
+## 4.2. Integration der ausländischen Wohnbevölkerung
+
+###### § 120 Ziel und Zweck
+
+<sup>1</sup> Integration bezweckt , zwischen schweizerischen Staatsangehörigen und ausländischen Staatsangehörigen mit rechtmässig und auf Dauer geregeltem Aufenthaltsstatus
+
+- a) ein friedliches, von gegenseitigem Respekt geprägtes Verständnis und Zusammenleben zu ermöglichen;
+- b) gleichberechtigte Teilhabe und Mitverantwortung am wirtschaftlichen, sozialen und kulturellen Leben der Gesellschaft zu bewirken.
+
+<sup>2</sup> Integration verlangt von den ausländischen Staatsangehörigen, dass sie
+
+- a) die geltenden Grundwerte und die demokratisch-rechtsstaatliche Ordnung der Schweiz anerkennen;
+- b) bereit und gewillt sind, sich in die Gesellschaft der Schweiz einzugliedern, indem sie insbesondere die deutsche Sprache erlernen, am Bildungsangebot und dem Wirtschafts- und Arbeitsleben teilnehmen und sich mit der geltenden Kultur auseinandersetzen.
+
+<sup>3</sup> Integration verlangt von den schweizerischen Staatsangehörigen, dass sie sich mit andern Kulturen auseinandersetzen und die Eingliederung von ausländischen Staatsangehörigen unterstützen.
+
+###### § 121 Einwohnergemeinden
+
+<sup>1</sup> Die Einwohnergemeinden können eine Ansprechstelle für Integrationsfragen bestimmen.
+
+<sup>2</sup> Sie fördern die Integration, indem sie insbesondere
+
+- a) ausländische Staatsangehörige mit der deutschen Sprache und den örtlichen Lebensbedingungen vertraut machen;
+- b) Projektbeiträge leisten;
+- c) Raum und Infrastruktur zur Verfügung stellen;
+- d) die Partizipation der ausländischen Bevölkerung fördern.
+
+###### § 122 Kanton
+
+<sup>1</sup> Der Kanton führt eine Anlauf- und Koordinationsstelle für Integration und gegen Rassismus mit dem Ziel
+
+- a) die deutsche Sprache und die Mehrsprachigkeit zur Integration an Schulen zu fördern;
+- b) Sprach- und Integrationskurse für ausländische Staatsangehörige zu unterstützen;
+- c) den interkulturellen und interreligiösen Dialog zu fördern, um das gegenseitige Verständnis zwischen schweizerischer und ausländischer Bevölkerung zu verbessern;
+- d) Institutionen und Aktivitäten von und für ausländische Staatsangehörige zu unterstützen;
+- e) jegliche Formen von Diskriminierung und Fremdenfeindlichkeit zu verhindern und zu bekämpfen;
+- f) auf die Einbürgerung vorzubereiten.
+
+###### § 123 Verpflichtung zu Sprach- und Integrationskursen
+
+<sup>1</sup> Die Erteilung einer neuen Aufenthaltsbewilligung kann mit der Bedingung verbunden werden, dass Sprach- oder Integrationskurse besucht werden. Diese Bedingung gilt auch für Bewilligungsverfahren im Rahmen des Familiennachzuges.
+
+<sup>2</sup> Ausländische Staatsangehörige, die bereits im Kanton wohnen, können zu Sprach- oder Integrationskursen verpflichtet werden, wenn sie Leistungen der interinstitutionellen Zusammenarbeit oder Sozialhilfe beziehen.
+
+###### § 124 Finanzierung
+
+<sup>1</sup> Der Kanton und die Einwohnergemeinden gewähren für die Integration finanzielle Beiträge.
+
+<sup>2</sup> Die Beiträge können einseitig oder vertraglich an Bedingungen geknüpft, mit Auflagen oder mit einer Leistungsvereinbarung verbunden werden.
+
+## 4.3. Wohnen und Miete
+
+###### § 125 Preisgünstiger Wohnraum
+
+<sup>1</sup> Die Förderung von Wohnraum für Haushalte mit geringem Einkommen sowie des Zugangs zu Wohneigentum, insbesondere im Interesse von Familien, allein erziehenden Personen, Menschen mit Behinderungen, bedürftigen älteren Menschen und Personen in Ausbildung, richtet sich nach den Bestimmungen des Bundesgesetzes über die Förderung von preisgünstigem Wohnraum[^52].
+
+###### § 126\* …
+
+## 4.4. Arbeitslosenhilfe und Arbeitsvermittlung
+
+###### § 127 Zusätzliche arbeitsmarktliche Massnahmen und öffentliche Arbeitsvermittlung
+
+<sup>1</sup> Wenn besondere regionale oder kommunale Interessen vorliegen, können die Einwohnergemeinden die Arbeitsvermittlung der Arbeitslosenversicherung ergänzend unterstützen und weitere arbeitsmarktliche Massnahmen treffen, die nicht oder nur teilweise von der Arbeitslosenversicherung mit getragen werden.
+
+<sup>2</sup> Die Einwohnergemeinden können zu diesem Zweck
+
+- a) die Ergänzungsmassnahmen selber treffen;
+- b) Subventionen an Trägerschaften von Arbeitsvermittlungen und arbeitsmarktlichen Massnahmen gewähren;
+- c) Kosten für die Arbeitsvermittlung und Kosten und Entschädigungen aus arbeitsmarktlichen Massnahmen, welche betroffene Personen nicht oder nur teilweise bezahlen können, als Sozialhilfeleistung verrechnen.
+
+###### § 128 Private Arbeitsvermittlung und Personalverleih
+
+<sup>1</sup> Der Regierungsrat regelt die Aufsicht über die im Kanton tätigen privaten Arbeitsvermittlungs- und Personalverleihunternehmungen. Er bezeichnet die Behörde, bei der das Bewilligungsgesuch einzureichen sowie die Stelle, bei der eine zu leistende Kaution zu hinterlegen ist.
+
+## 4.5. Opferhilfe
+
+###### § 129 Ziel und Zweck
+
+<sup>1</sup> Die Opferhilfe bezweckt die Hilfestellung für Menschen, die als Opfer einer Straftat in ihrer körperlichen, psychischen oder sexuellen Integrität unmittelbar beeinträchtigt wurden.
+
+<sup>2</sup> Die Opferhilfe umfasst Soforthilfe, längerfristige Hilfe, Entschädigung und Genugtuung sowie Schutz des Opfers und Wahrung seiner Rechte im Strafverfahren.
+
+<sup>3</sup> Die Massnahmen und Leistungen der Opferhilfe sowie die Zuständigkeit des Kantons richten sich nach dem Bundesgesetz über die Hilfe an Opfer von Straftaten (Opferhilfegesetz; OHG)[^53].
+
+###### § 130 Beratungsstellen der Opferhilfe
+
+<sup>1</sup> Der Kanton sorgt für eine oder mehrere fachlich selbständige öffentliche oder private Beratungsstellen.
+
+<sup>2</sup> Die vom Opfer gewählte Beratungsstelle ist zur Beratung und Hilfeleistung verpflichtet und bleibt so lange verantwortlich, bis eine andere Stelle die Beratung übernimmt.
+
+<sup>3</sup> Die Beratungsstellen geben andern anerkannten Beratungsstellen auf Anfrage Auskunft, ob eine Person von ihnen betreut wird. Die Auskunfts- und Schweigepflicht richtet sich dabei nach dem Bundesgesetz über die Hilfe an Opfer von Straftaten.
+
+###### § 131 Soforthilfe und längerfristige Hilfe
+
+<sup>1</sup> Die Soforthilfe wird unmittelbar nach der Straftat oder bei akut aufbrechenden Spätfolgen unentgeltlich und zeitlich befristet geleistet. Sie umfasst Erstberatung, Notfallunterbringung, Vermittlung von spezialisierten Diensten und Geldleistungen.
+
+<sup>2</sup> Die längerfristige Hilfe erfolgt subsidiär sowie bedarfsabhängig und wird geleistet, solange sie notwendig ist. Sie umfasst Beratungen, Abklärungen und Behandlungen. Darunter fallen insbesondere medizinische, therapeutische, soziale und rechtliche Hilfestellungen.
+
+###### § 132 Entschädigung und Genugtuung
+
+<sup>1</sup> Kann die Täterschaft die Entschädigung und Genugtuung nicht leisten, setzt das Departement die Beträge oder Vorschüsse fest und richtet sie aus.
+
+<sup>2</sup> Ein Entschädigungsvorschuss wird an die Schlussentschädigung angerechnet.
+
+###### § 133 Inkasso bei der Täterschaft (Regress)
+
+<sup>1</sup> Leistet der Kanton eine Entschädigung oder Genugtuung, macht das Departement die Ansprüche des Kantons gegenüber der Täterschaft geltend.
+
+<sup>2</sup> Der Kanton verzichtet von Amtes wegen darauf, seine Ansprüche gegenüber der Täterschaft geltend zu machen, wenn glaubhaft nachgewiesen ist, dass der Verzicht für deren Wiedereingliederung notwendig ist.
+
+###### § 134 Schutz und Rechte des Opfers im Strafverfahren
+
+<sup>1</sup> Schutz und Rechte des Opfers im Strafverfahren richten sich nach der Bundesgesetzgebung und der kantonalen Strafprozessordnung.
+
+## 4.6. Suchthilfe
+
+###### § 135 Ziel und Zweck
+
+<sup>1</sup> Einwohnergemeinden und Kanton
+
+- a) fördern eine suchtarme Lebensweise, die auch befähigt, sinnvoll und vernünftig mit Suchtmitteln umzugehen;
+- b) bauen eine Suchthilfe auf, welche Abhängigkeiten vorbeugt und süchtig machende Einflüsse eindämmt;
+- c) sorgen dafür, dass die individuellen, sozialen und gesundheitlichen Auswirkungen des Suchtmittelmissbrauchs vermindert werden.
+
+###### § 136 Einwohnergemeinden
+
+<sup>1</sup> Die Einwohnergemeinden sorgen dafür, dass
+
+- a) ambulante Suchthilfe angeboten wird mit
+  -  Beratungs- und Unterstützungsangeboten für suchtgefährdete Menschen,
+  -  flankierenden Massnahmen, insbesondere niederschwelligen Angeboten, welche Schaden und Risiken der Sucht mindern;
+- b) teilstationäre und stationäre Suchthilfe angeboten wird, welche suchtkranke Menschen behandelt und therapiert.
+
+###### § 137 Kanton
+
+<sup>1</sup> Der Kanton führt eine Anlauf- und Koordinationsstelle für Suchthilfe mit dem Ziel
+
+- a) Gemeinden, öffentliche und private Institutionen zu beraten;
+- b) Institutionen und Aktivitäten der Suchthilfe zu unterstützen;
+- c) Projekte der Suchthilfe fachlich begleiten und zu unterstützen.
+
+<sup>2</sup> Suchtmittelabhängige Personen können nach den Bestimmungen über die fürsorgerische Freiheitsentziehung[^54] zwangshospitalisiert oder in eine geeignete Institution eingewiesen werden.
+
+###### § 138 Finanzierung
+
+<sup>1</sup> Die Einwohnergemeinden
+
+- a) gewähren Subventionen an Beratungsinstitutionen, ambulante Dienste und Projekte, die im Rahmen der Sozialplanung eine anerkannte Suchthilfe anbieten und über eine Bewilligung des Departementes verfügen;
+- b) verrechnen Kosten für den stationären Aufenthalt, welche betroffene Personen nicht oder nur teilweise bezahlen können, als Sozialhilfeleistung.
+
+## 4.7. Menschen mit einer Behinderung
+
+###### § 139 Ziel und Zweck
+
+<sup>1</sup> Kanton und Gemeinden sorgen dafür, dass Benachteiligungen von Menschen mit Behinderungen beseitigt oder verringert werden. Sie treffen in ihren Zuständigkeitsbereichen gestützt auf das Behindertengleichstellungsgesetz des Bundes[^55] Massnahmen, um Benachteiligungen von Menschen mit Behinderungen zu verringern oder zu beseitigen.
+
+<sup>2</sup> Kanton und Gemeinden ermöglichen, dass erwachsene Menschen mit einer Behinderung in privaten und öffentlich-rechtlichen Institutionen und Heimen diejenigen Leistungen erhalten, die ihrer besonderen Situation angepasst sind.
+
+###### § 140 Früherfassung und Sonderschulung für Kinder und Jugendliche
+
+<sup>1</sup> Das Volksschulgesetz[^56] regelt die Massnahmen für die Schulung und die behinderungsbedingten Internatsaufenthalte von Kindern und Jugendlichen mit Behinderungen sowie die Früherfassung von vorschulpflichtigen Kindern.
+
+###### § 141 Geschützte Werkstätten, Wohnheime und Tagesstätten für Erwachsene
+
+<sup>1</sup> Der Kanton sichert Menschen mit Behinderungen in Ergänzung der nach § 9 vorbehaltenen Leistungen mit Betreuungszulagen den Besuch und Aufenthalt in geschützten Werkstätten, Wohnheimen und Tagesstätten.
+
+<sup>2</sup> Die Betreuungszulagen für Menschen mit Behinderungen sind keine Sozialhilfeleistungen.
+
+<sup>3</sup> Als Menschen mit Behinderung gelten Personen, deren Behinderung nach der Invalidenversicherungsgesetzgebung[^57] des Bundes einen Leistungsanspruch begründet sowie Personen im Rentenalter der AHV, die im Zeitpunkt des Heimeintritts einen Anspruch auf eine Rente der Invalidenversicherung gehabt haben.
+
+## 4.8. Pflege
+
+###### § 142 Ziel und Zweck
+
+<sup>1</sup> Die Einwohnergemeinden sorgen dafür, dass
+
+- a) ambulante und teilstationäre Dienste geführt werden, mit dem Ziel
+  -  die selbständige Lebensführung von betagten und behinderten, sowie kranken und rekonvaleszenten Menschen in ihrer gewohnten Umgebung zu unterstützen und zu fördern,
+  -  die Familien- und Nachbarschaftshilfe zu unterstützen,
+  -  die Pflege in Heimen, Wohngemeinschaften und andern Institutionen der Langzeitpflege zu ergänzen und zu entlasten;
+- b) Heime für pflegebedürftige Personen betrieben werden, mit dem Ziel, den Bewohnern und Bewohnerinnen ein ihrer Persönlichkeit und ihrem Gesundheitszustand entsprechendes normales und aktives Leben zu ermöglichen.
+
+###### § 143 Ambulante Dienste
+
+<sup>1</sup> Zur Grundversorgung gehören folgende Basisdienste
+
+- a) Grundpflege und Behandlungspflege;
+- b) Haushilfe.
+
+<sup>2</sup> Ergänzende Dienste können sein:
+
+- a) Mahlzeitendienst;
+- b) Transportdienst;
+- c) Begleit- und Betreuungsdienst;
+- d) Entlastungs- und Vermittlungsdienst;
+- e) weitere Dienst- und Sachleistungen.
+
+<sup>3</sup> Auf die Basisdienste hat Anspruch, wer in seiner Selbsthilfe oder Autonomie eingeschränkt ist oder medizinisch behandelt werden muss.
+
+###### § 144 Stationäre Pflege
+
+<sup>1</sup> Die Einwohnergemeinden sichern pflegebedürftigen Personen in Ergänzung der nach § 9 vorbehaltenen Leistungen mit Betreuungszulagen den Besuch und den Aufenthalt in Pflegeheimen.
+
+<sup>2</sup> Die Betreuungszulagen für Menschen in Pflegeheimen sind Sozialhilfeleistungen
+
+<sup>3</sup> Als Pflegeheime gelten Institutionen, für den dauernden Aufenthalt von pflegebedürftigen Personen, deren Pflege und Betreuung nicht von der Invalidenversicherung oder vom Kanton gestützt auf § 141 mitfinanziert werden.
+
+###### § 144<sup>bis</sup>\* Regelung der Finanzierung der häuslichen Pflege
+
+<sup>1</sup> Die verrechenbaren Kosten der häuslichen Pflege setzen sich zusammen aus:
+
+- a) Kosten der nicht-pflegerischen Leistungen (gemeinwirtschaftliche Leistungen der Leistungserbringenden, Betreuungskosten sowie Leistungen nach § 143 Absatz 1 Buchstabe b sowie Absatz 2 Buchstaben a-e;
+- b) Pflegekosten.
+
+<sup>2</sup> Die Pflegekosten gelten durch die Beiträge der Krankenversicherung sowie der Patientenbeteiligung von höchstens 20% nach Artikel 25a Absatz 5 KVG grundsätzlich als gedeckt.
+
+<sup>3</sup> Die Patientenbeteiligung von Kindern und Jugendlichen bis zum vollendeten 18. Altersjahr wird von der Einwohnergemeinde am zivilrechtlichen Wohnsitz der versicherten Person getragen.
+
+###### § 144<sup>ter</sup>\* Regelung der Restfinanzierung der Pflegeleistungen für die stationäre Pflege nach Artikel 25a KVG
+
+<sup>1</sup> Die verrechenbaren Kosten der stationären Heimpflege setzen sich zusammen aus:
+
+- a) Hotelleriekosten (Unterkunft und Verpflegung, Investitionskostenpauschale, Ausbildungspauschale);
+- b) Betreuungskosten;
+- c) Pflegekosten (Krankenversicherungsbeitrag, Patientenbeteiligung, Pflegekostenbeitrag der Einwohnergemeinden).
+
+<sup>2</sup> Die Pflegekosten setzen sich zusammen aus:
+
+- a) Beiträgen der Krankenversicherung im Rahmen von 40-60%;
+- b) Patientenbeteiligung der versicherten Person von höchstens 20% nach Artikel 25a Abs. 5 KVG;
+- c) Pflegekostenbeiträgen als Restfinanzierung der Einwohnergemeinden am zivilrechtlichen Wohnsitz der versicherten Person.
+
+<sup>3</sup> Erbringen ausserkantonale Leistungserbringende für versicherte Personen mit Wohnsitz im Kanton Solothurn Pflegeleistungen, werden für die Finanzierung höchstens die für die Leistungserbringenden im Kanton Solothurn geltenden Kostenansätze angewendet.
+
+###### § 144<sup>quater</sup>\* Festlegung der Finanzierungsanteile
+
+<sup>1</sup> Der Regierungsrat legt die jeweiligen Anteile der Patientenbeteiligung, der Pflegekosten und der Betreuungskosten fest.
+
+<sup>2</sup> Das Departement erlässt Vorschriften über die Ausstellung der Pflegekostenausweise und die Rechnungsstellung.
+
+## 4.9. Bestattung
+
+###### § 145 Ziel und Zweck
+
+<sup>1</sup> Die Einwohnergemeinden gewährleisten eine würdige Bestattung.
+
+###### § 146 Einwohnergemeinden
+
+<sup>1</sup> Die Einwohnergemeinden
+
+- a) sorgen für geeignete Bestattungsanlagen;
+- b) ermöglichen unterschiedliche Bestattungsarten;
+- c) gewährleisten grundsätzlich eine Mindestgrabesruhe von 20 Jahren;
+- d) erlassen ein Bestattungs- und Friedhofreglement;
+
+<sup>2</sup> Bestattungen dürfen erst erfolgen, wenn ﻿
+
+- a) ein Arzt oder eine Ärztin den Tod festgestellt hat;
+- b) nach dem Hinschied mindestens 48 Stunden verstrichen sind.
+
+<sup>3</sup> Eine Exhumierung erdbestatteter Personen ist von einem Organ der Einwohnergemeinde zu bewilligen.
+
+# 5. Sozialhilfe
+
+## 5.1. Grundsätze
+
+###### § 147 Ziel und Zweck
+
+<sup>1</sup> Die Einwohnergemeinden richten die Sozialhilfe an Personen aus, die sich in einer sozialen Notlage befinden; sie sind zur wirksamen Hilfeleistung verpflichtet.
+
+<sup>2</sup> Sozialhilfe bezweckt die Existenzsicherung, fördert die wirtschaftliche und persönliche Selbständigkeit und unterstützt die berufliche und gesellschaftliche Integration.
+
+<sup>3</sup> Vorbehalten bleiben die einschränkenden Bestimmungen dieses Gesetzes über asyl- und schutzsuchende Personen ohne Aufenthaltsbewilligung, über vorläufig aufgenommene Personen sowie über Personen mit einem rechtskräftigen Nichteintretensentscheid.
+
+###### § 148 Individualisierung und Gegenleistung
+
+<sup>1</sup> Sozialhilfe wird auf der Basis einer individuellen Zielvereinbarung (Hilfeplan) gewährt und berücksichtigt angemessen die persönlichen Verhältnisse.
+
+<sup>2</sup> Sozialhilfe setzt aktive Mitwirkung der hilfesuchenden Person voraus und beruht auf dem Prinzip der Gegenleistung. Sie kann an Bedingungen und Auflagen gebunden werden, insbesondere darauf
+
+- a) aktiv eine Arbeitsstelle zu suchen und zumutbare Arbeit anzunehmen;
+- b) an Sprach-, Fort- und Weiterbildungskursen teilzunehmen;
+- c) sich an der Familienarbeit und Freiwilligenarbeit zu beteiligen;
+- d) Beratungsstellen aufzusuchen und sich notwendigen Behandlungen zu unterziehen;
+- e) die Geldleistung für einen bestimmten Zweck zu verwenden.
+
+<sup>3</sup> Eigen- und Gegenleistungen sind bei der Bemessung der Geldleistungen angemessen zu berücksichtigen.
+
+## 5.2. Massnahmen und Leistungen
+
+###### § 149 Dienstleistungen
+
+<sup>1</sup> Präventive und persönliche Hilfen sind für hilfesuchende Personen unentgeltlich; dazu gehören auch Integrationsangebote, wie Qualifizierungsprogramme, Integrationshilfen in den Arbeitsmarkt und Beschäftigungsprogramme.
+
+###### § 150 Sach- und Geldleistungen
+
+<sup>1</sup> Sachleistungen werden entsprechend den Vorgaben des Hilfeplanes angeboten.
+
+<sup>2</sup> Die Geldleistungen decken den Grundbedarf für den Lebensunterhalt und ermöglichen der hilfesuchenden Person die Teilnahme am sozialen Leben. Vorbehalten bleiben Kürzungen oder Einstellungen der Leistung.
+
+<sup>3</sup> Geldleistungen dürfen weder gepfändet noch abgetreten noch mit Gegenforderungen der Gemeinde verrechnet oder zur Bezahlung von Schulden verwendet werden.
+
+###### § 151 Massnahmen aus Strafrecht, Vormundschaftsrecht und Verhaltensauffälligkeit
+
+<sup>1</sup> Vormundschaftliche Massnahmen, einschliesslich Kindesschutzmassnahmen, sowie Betreuungsmassnahmen und Heimaufenthalte von verhaltensauffälligen Menschen ohne IV-Anspruch gelten unter Vorbehalt der Spezialgesetzgebung als Sozialhilfeleistung.
+
+<sup>2</sup> Die Kosten für den Strafvollzug und strafrechtliche Massnahmen werden vom Kanton getragen.
+
+###### § 152 Richtlinien für die Bemessung
+
+<sup>1</sup> Die Bemessung der Sozialhilfeleistungen richtet sich grundsätzlich nach den Richtlinien der Schweizerischen Konferenz für öffentliche Sozialhilfe (SKOS-Richtlinien).
+
+<sup>2</sup> Der Regierungsrat kann Ausnahmen von der generellen Anwendbarkeit der SKOS-Richtlinien festlegen.
+
+###### § 153 Abtretung von Ansprüchen und Sicherstellung
+
+<sup>1</sup> Geldleistungen sind davon abhängig zu machen, dass die hilfesuchende Person vermögensrechtliche Ansprüche abtritt, soweit sie nicht von Gesetzes wegen übergehen, oder soweit realisierbare Vermögenswerte sich nicht grundpfandlich oder anders sicherstellen lassen.
+
+<sup>2</sup> Sozialhilfeleistungen, die als Vorschuss im Hinblick auf Leistungen einer Sozialversicherung, einer Privatversicherung, haftpflichtiger Dritter und anderer Dritter gewährt werden, sind zurückzuerstatten, sobald diese Drittleistung ausgerichtet wird. Das vorschussleistende Gemeinwesen hat beim Dritten die direkte Auszahlung zu verlangen.
+
+###### § 154 Unterhaltspflicht- und Verwandtenunterstützungspflicht
+
+<sup>1</sup> Die Einwohnergemeinde prüft das Vorliegen von Ansprüchen aus der Unterhaltspflicht der Eltern und setzt sie durch, indem sie mit pflichtigen Personen eine Vereinbarung über Art und Umfang der Leistung trifft oder die erforderlichen zivilprozessualen Massnahmen ergreift.
+
+<sup>2</sup> Der Kanton prüft Ansprüche aus der Unterstützungspflicht der Verwandten und setzt sie durch, indem er mit pflichtigen Personen eine Vereinbarung trifft oder die erforderlichen zivilprozessualen Massnahmen ergreift.
+
+## 5.3. Leistungen bei Asyl
+
+###### § 155 Aufnahme und Zuweisung von asyl- und schutzsuchenden Personen
+
+<sup>1</sup> Der Kanton nimmt vom Bund zugewiesene asyl- und schutzsuchende Personen in regionalen Asylzentren auf und macht sie mit den elementaren Grundlagen unserer Sprache, unseres Rechtssystems und unserer Lebensweise vertraut.
+
+<sup>2</sup> Die Einwohnergemeinden nehmen die vom Kanton aus den Asylzentren zugewiesenen asyl- und schutzsuchenden Personen auf. Der Kanton sorgt im Verhältnis zu den Einwohnerzahlen für eine gleichmässige Verteilung
+
+<sup>3</sup> Die Einwohnergemeinden betreuen und unterstützen asyl- und schutzsuchende Personen, soweit diese ihren Unterhalt nicht eigenständig bestreiten können.
+
+###### § 156 Sozialhilfeleistungen an asyl- und schutzsuchende Personen ohne Aufenthaltsbewilligung
+
+<sup>1</sup> Die Sozialhilfe an asyl- und schutzsuchende Personen ohne Aufenthaltsbewilligung sowie an vorläufig aufgenommene Personen richtet sich im Rahmen der vom Bund gewährten Beiträge nach den Bestimmungen des Bundesrechts[^58]. Der Regierungsrat erlässt Richtlinien über die Leistungen.
+
+<sup>2</sup> Der Kanton vergütet die Aufwendungen der Einwohnergemeinden und entrichtet ihnen einen Pauschalbeitrag an die Verwaltungskosten.
+
+###### § 157 Sozialhilfeleistungen an schutzsuchende Personen mit Aufenthaltsbewilligung und an Flüchtlinge
+
+<sup>1</sup> Die Sozialhilfe an schutzsuchende Personen mit Aufenthaltsbewilligung sowie an Flüchtlinge wird nach den Bestimmungen über die Sozialhilfe gewährt.
+
+## 5.4. Leistungen an Personen mit illegalem Aufenthalt
+
+###### § 158 Illegaler Aufenthalt
+
+<sup>1</sup> Personen mit illegalem Aufenthalt, insbesondere auch Personen mit einem rechtskräftigen Nichteintretensentscheid, werden in Notlage nur im Rahmen einer Nothilfe unterstützt.
+
+<sup>2</sup> Die Notlage muss glaubwürdig nachgewiesen werden.
+
+# 6. Rechtsschutz
+
+###### § 159 Rechtsmittel im Allgemeinen
+
+<sup>1</sup> Der Rechtsschutz richtet sich nach dem Gesetz über die Gerichtsorganisation[^59] und dem Verwaltungsrechtspflegegesetz[^60], sofern nicht Bundesrecht anwendbar ist oder dieses Gesetz nichts anderes bestimmt.
+
+<sup>2</sup> Gegen erstinstanzliche Verfügungen der Behörden der Einwohnergemeinden und der Sozialregionen kann innert zehn Tagen beim Departement Beschwerde geführt werden.
+
+<sup>3</sup> Gegen Verfügungen des Departementes und Entscheide des Verwaltungsrates der Ausgleichskasse ist die Beschwerde an das Verwaltungsgericht zulässig.
+
+###### § 160 Rechtsmittel bei Sozialversicherungen und Ergänzungsleistungen
+
+<sup>1</sup> Gegen Verfügungen der Sozialversicherungsträger, die gestützt auf das Sozialversicherungsrecht des Bundes und das ELG ergehen, kann nach den Vorschriften des Bundesgesetzes über den allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^61] und der Spezialgesetzgebung des Bundes ein Rechtsmittel erhoben werden; davon ausgenommen sind prozess- und verfahrensleitende Verfügungen.
+
+<sup>2</sup> Auf Verfügungen der Sozialversicherungsträger über die Kinderzulagen nach kantonalem Recht und über die Prämienverbilligungen nach KVG sind die Bestimmungen des ATSG[^62] sinngemäss anwendbar.
+
+<sup>3</sup> Gegen Einspracheentscheide und verfahrensleitende Verfügungen der Sozialversicherungsträger kann beim Versicherungsgericht Beschwerde geführt werden.
+
+###### § 161 Schiedsgerichte
+
+<sup>1</sup> Der Kantonsrat setzt die Schiedsgerichte für Streitigkeiten nach Artikel 26 IVG[^63] Artikel 89 KVG[^64], Artikel 57 UVG[^65] und Artikel 27 MVG[^66] ein. Er bezeichnet für alle Schiedsgerichte einen gemeinsamen Obmann und ein gemeinsames Sekretariat. Er bestimmt das Verfahren und die Organisation.
+
+###### § 162\* …
+
+###### § 163\* …
+
+# 7. Sanktionen
+
+## 7.1. Massnahmen
+
+###### § 164 Rückerstattung unrechtmässiger Leistungen
+
+<sup>1</sup> Unrechtmässig erwirkte Geldleistungen sind zurückzuerstatten. Für die Kinderzulagen gelten die Bestimmungen des ATSG[^67] sinngemäss.
+
+<sup>2</sup> Geldleistungen, die trotz festgelegter Bedingungen und Auflagen und nach Mahnung zweckwidrig verwendet werden, sind zurückzuerstatten.
+
+<sup>3</sup> Die Rückerstattung minimaler Beiträge kann ausgeschlossen werden.
+
+<sup>4</sup> In Härtefällen und aus Billigkeitsgründen kann die Rückerstattung auf Gesuch hin ganz oder teilweise erlassen werden.
+
+###### § 165 Verweigerung, Kürzung oder Einstellung einer Dienstleistung oder Sozialleistung
+
+<sup>1</sup> Eine Dienstleistung oder Sozialleistung kann befristet verweigert, gekürzt oder in schweren Fällen eingestellt werden, wenn die Verpflichtungen nach § 17 in unentschuldbarer Weise missachtet werden. Die betroffene Person muss vorher schriftlich auf die Rechtsfolgen hingewiesen werden.
+
+###### § 166 Entzug einer Bewilligung
+
+<sup>1</sup> Eine Bewilligung kann entschädigungslos entzogen werden, wenn die vorgegebenen Bedingungen und Auflagen missachtet werden.
+
+###### § 167 Abschiebeverbot
+
+<sup>1</sup> Personen, welche um eine Sozialleistung nachsuchen, dürfen weder aktiv noch passiv veranlasst werden, die Einwohnergemeinde zu verlassen oder daran gehindert werden, in eine andere Einwohnergemeinde zu ziehen.
+
+<sup>2</sup> Verstösst eine Einwohnergemeinde gegen dieses Verbot, hat sie die Kosten während längstens fünf Jahren zu tragen.
+
+###### § 168 Ersatzvornahme
+
+<sup>1</sup> Erfüllen die Einwohnergemeinden ihre sozialen Aufgaben nicht oder ungenügend, sorgt der Regierungsrat dafür, dass die Aufgabe erfüllt wird.
+
+<sup>2</sup> Der Regierungsrat kann zu diesem Zweck verbindliche Rahmenbedingungen und Qualitätsstandards festlegen, Leistungsaufträge an Dritte erteilen und private oder öffentliche Institutionen zulasten der Einwohnergemeinden beauftragen.
+
+<sup>3</sup> Verweigert eine Einwohnergemeinde die rechtzeitige notwendige individuelle Not-, Notfall-, Soforthilfe oder allgemeine Hilfeleistung, sorgt das Departement zulasten der Einwohnergemeinde für die erforderliche Hilfe.
+
+###### § 169 Zuweisung zu einer Sozialregion
+
+<sup>1</sup> Erbringen Einwohnergemeinden fünf Jahre nach Inkrafttreten dieses Gesetzes die zugewiesenen Aufgaben der Sozialhilfe, der interinstitutionellen Zusammenarbeit oder des Vormundschaftsrechtes noch nicht in einer Sozialregion, legt der Regierungsrat die Sozialregion fest oder weist Einwohnergemeinden einer bestehenden Sozialregion zu.
+
+## 7.2. Strafen
+
+###### § 170 Strafbestimmungen nach kantonalem Recht
+
+<sup>1</sup> Mit Busse bis zu 10’000 Franken wird bestraft, wer
+
+- a) durch unwahre oder unvollständige Angaben oder in anderer Weise für sich oder einen anderen eine Leistung auf Grund dieses Gesetzes erwirkt, die ihm nicht zukommt;
+- b) sich durch unwahre oder unvollständige Angaben oder in anderer Weise der Beitragspflicht ganz oder teilweise entzieht;
+- c) als Arbeitgeber einem Arbeitnehmer Beiträge vom Lohn ab zieht, sie indessen dem vorgesehenen Zwecke entfremdet;
+- d) die Schweigepflicht verletzt oder bei der Durchführung dieses Gesetzes seine Stellung als Organ oder Funktionär zum Nachteil Dritter oder zum eigenen Vorteil missbraucht;
+- e) als Revisor oder Revisionsgehilfe die ihm bei der Durchführung einer Revision bzw. Kontrolle oder bei Abfassung oder Erstattung des Revisions- bzw. Kontrollberichtes obliegenden Pflichten in grober Weise verletzt;
+- f) die Auskunftspflicht verletzt, indem er wissentlich unwahre Auskunft erteilt oder die Auskunft verweigert;
+- g) sich einer von der zuständigen Stelle angeordneten Kontrolle widersetzt oder diese auf andere Weise verunmöglicht;
+- h) die vorgeschriebenen Formulare absichtlich nicht oder nicht wahrheitsgetreu ausfüllt.
+
+###### § 171 Strafbestimmungen nach Bundesrecht
+
+<sup>1</sup> Die Strafbestimmungen des Bundesrechtes bleiben vorbehalten, insbesondere die mit einer höheren Strafe bedrohten Verbrechen oder Vergehen des Strafgesetzbuches[^68] und die Bestimmungen des Sozialversicherungsrechtes des Bundes.
+
+# 8. Schlussbestimmungen
+
+###### § 172 Verteilschlüssel Ergänzungsleistungen
+
+<sup>1</sup> Der prozentuale Verteilschlüssel für die Kosten der Ergänzungsleistungen (EL) zwischen Kanton und der Gesamtheit der Einwohnergemeinden wird aufgrund des Durchschnittsergebnisses der zwei seit dem Inkrafttreten dieses Gesetzes vorausgehenden Jahresabrechnungen von Bund und Kanton wie folgt festgelegt:
+
+- a) Der EL-Anteil des Kantons und der Gesamtheit der Einwohnergemeinden wird nach den revidierten und vom Regierungsrat genehmigten Ausgleichsrechnungen nach dem Gesetz über die Aufgabenreform "soziale Sicherheit" vom 7. Juni 1998[^69] berechnet.
+- b) Das Ergebnis nach Buchstabe a wird korrigiert, indem
+  -  Die vom Regierungsrat festgelegten Verwaltungskosten, welche die Einwohnergemeinden dem Kanton bisher für den Lastenausgleich Sozialhilfe, die Alimentenbevorschussung und das Alimenteninkasso sowie den Vollzug der Prämienverbilligung bezahlten, vom EL-Anteil des Kantons abgezogen und dem Anteil der Einwohnergemeinden zugeschlagen werden.
+  -  Die bisher von den Einwohnergemeinden über die Sozialhilfe bezahlten und neu vom Kanton zu tragenden Kosten für strafrechtliche Massnahmen nach § 151 dieses Gesetzes vom EL-Anteil des Kantons abgezogen und dem EL-Anteil der Einwohnergemeinden zugeschlagen werden.
+  -  Die bisherigen Beiträge des Bundes zur Förderung der Altershilfe nach Artikel 101<sup>bis</sup> des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^70] an die Pflege zu Hause mit Inkrafttreten der Neugestaltung des Finanzausgleichs und der Aufgaben zwischen Bund und Kantonen (NFA) vom EL-Anteil der Einwohnergemeinden abgezogen und dem EL-Anteil des Kantons zugeschlagen werden.
+  -  Die Auswirkungen der Heimfinanzierung nach § 82 Absatz 2 Buchstabe b zwischen dem Kanton und der Gesamtheit der Einwohnergemeinden kostenneutral berücksichtigt werden.
+  -  Die Auswirkungen der Ergänzungsleistungen für Familien nach §§ 85<sup>bis</sup> ff. für die Gesamtheit der Einwohnergemeinden kostenneutral berücksichtigt werden.
+
+###### § 173 Sozialverordnung
+
+<sup>1</sup> Der Regierungsrat regelt den Vollzug in einer Sozialverordnung. Er erlässt insbesondere die Einführungs- und Vollzugsbestimmungen zu den bundesrechtlichen Bestimmungen über die soziale Sicherheit nach § 2 Absatz 1.
+
+###### § 174 Änderung bestehender Gesetze
+
+<sup>1</sup> Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
+
+###### § 175 Änderung von Verordnungen des Kantonsrates
+
+<sup>1</sup> Die Änderungen wurden im entsprechenden Erlass nachgeführt.
+
+###### § 176 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Alle diesem Gesetz widersprechenden Bestimmungen sind aufgehoben, insbesondere
+
+- a) das Gesetz über die Aufgabenreform "soziale Sicherheit" Kanton und Einwohnergemeinden[^71];
+- b) die Verordnung zum Bundesgesetz über die Krankenversicherung[^72];
+- c) das Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung (EG AHV/IV - SO)[^73];
+- d) das Gesetz über die Ergänzungsleistungen zur Alters- und Hinterlassenen- und Invalidenversicherung[^74];
+- e) die Verordnung zur Einführung des Opferhilfegesetzes[^75]
+- f) das Kinderzulagengesetz[^76]
+- g) das Gesetz über die öffentliche Sozialhilfe[^77];
+- h) das Alters- und Pflegeheimgesetz[^78]
+- i) das Gesetz über Vorschüsse für den Unterhalt von Kindern (Alimentenbevorschussungsgesetz)[^79];
+- j) das Suchthilfegesetz[^80];
+- k) das Gesetz über die Säuglingsfürsorge, Familienfürsorge und Schwangerschaftsberatung[^81];
+- l) das Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung sowie zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih (EG AVIG/AVG)[^82].
+
+<sup>2</sup> Die Bestimmungen des Gesetzes über heilpädagogische Institutionen (HIG)[^83] werden aufgehoben, mit Ausnahme der Bestimmungen über die Früherfassung, die Sonderschulung und die behinderungsbedingten Internatsaufenthalte von Kindern und Jugendlichen.
+
+###### § 177 Inkrafttreten
+
+<sup>1</sup> Das Gesetz tritt auf einen vom Regierungsrat zu bestimmenden Zeitpunkt und nach Genehmigung der einschlägigen Bestimmungen durch den Bundesrat in Kraft.
+
+###### § 178\* Übergangsbestimmung zu den Änderungen vom 27. August 2008
+
+<sup>1</sup> Bisher von der Unterstellung unter die kantonale Familienzulagenregelung befreite Arbeitgebende haben sich mit Wirkung auf das Inkrafttreten der Änderungen vom 27. August 2008 einer Familienausgleichskasse anzuschliessen.
+
+<sup>2</sup> Der Beitritt ist dem Volkswirtschaftsdepartement bis zum 31. März nach dem Inkrafttreten der Änderungen vom 27. August 2008 schriftlich bekannt zu geben.
+
+<sup>3</sup> Arbeitgebende, welche die Frist nach Absatz 2 unbenutzt verstreichen lassen, werden durch das Volkswirtschaftsdepartement der für sie zuständigen Familienausgleichskasse angeschlossen. Beitritt oder Anschluss erfolgen rückwirkend auf den Tag des Inkrafttretens dieses Gesetzes.
+
+###### § 179\* Übergangsbestimmung zu den Änderungen vom 9. November 2011
+
+<sup>1</sup> Die Pflegekostenbeiträge an die stationäre Pflege werden vom Kanton und der Gesamtheit der Einwohnergemeinden je zur Hälfte getragen, bis der Verteilschlüssel nach Absatz 2 neu festgelegt wird.
+
+<sup>2</sup> Die in § 54 Absatz 4 vorgesehene Frist von vier Jahren wird auf fünf Jahre erstreckt. Der prozentuale Verteilschlüssel der Ergänzungsleistungen und Verwaltungskosten wird im Jahre 2013 vom Kantonsrat unter Berücksichtigung der Pflegekostenbeiträge neu festgelegt.
+
+Dieser Beschluss unterliegt dem fakultativen Referendum.
+
+Die Referendumsfrist ist am 18. Mai 2007 unbenutzt abgelaufen.
+
+Vom Eidg. Departement des Innern am 10. Mai 2007 genehmigt.
+
+Vom Eidg. Volkswirtschaftsdepartement (Bestimmungen über Arbeitslosenversicherung) am 30. Mai 2007 genehmigt.
+
+Inkrafttreten am 1. Januar 2008.
+
+§§ 56 Absatz 1 Buchstabe c und 93 in der Fassung vom 27. Juni 2007 (Änderung des Sozialgesetzes als Gegenvorschlag zur Gesetzesinitiative für eine wirksame Verbilligung der Krankenkassenprämien, KRB Nr. VI 039/2007) treten am 15. Oktober 2007 in Kraft.
+
+Die Referendumsfrist ist am 12. Oktober 2007 unbenutzt abgelaufen.
+
+§ 55 Absatz 4 tritt am 1. Januar 2009 in Kraft.
+
+Publiziert im Amtsblatt vom 19. Oktober 2007.
 
 GS 102, 14
 
-1
-
-831.1
-Artikel 16 b ff, 17, 21 Absatz 2, 24 und 33 des Bundesgesetzes über den
-Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz, EOG)1), Artikel 13, 21, und 24 des Bundesgesetzes über die Familienzulagen in der Landwirtschaft (FLG) vom 20. Juni 19522), Artikel 113 des
-Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die
-Insolvenzentschädigung (Arbeitslosenversicherungsgesetz, AVIG) vom
-25. Juni 19823), Artikel 35 Absatz 2 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger (Zuständigkeitsgesetz, ZUG) vom
-24. Juni 19774) und Artikel 2 des Bundesgesetzes über die Institutionen zur
-Förderung der Eingliederung von invaliden Personen (IFEG) vom 6. Oktober 2006
-nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom
-12. Juli 2005 (RRB Nr. 2005/1617)
-beschliesst:
-
-1. Allgemeine Bestimmungen
-1.1. Grundlagen und Grundsätze
-1.1.1. Zweck und Geltungsbereich
-§ 1
-
-Ziel und Zweck
-
-1
-
-Kanton und Einwohnergemeinden verwirklichen die verfassungsmässigen
-Sozialziele, indem sie
-a)
-die Eigenverantwortung stärken, die Selbständigkeit des Menschen
-erhalten, Armut oder soziale Notlagen verhindern, beheben oder
-mindern;
-b)
-Menschen in wirtschaftlich bescheidenen Verhältnissen unterstützen;
-c)
-Menschen in sozialen Notlagen helfen oder Überlebenshilfe gewähren;
-d)
-den Missbrauch von Leistungen nach diesem Gesetz verhindern und
-bekämpfen.
-§ 2
-Sachliche Geltung
-Dieses Gesetz regelt
-a)
-den Vollzug des Sozialversicherungsrechtes des Bundes soweit dieser
-dem Kanton übertragen ist, nämlich in:
-1.
-der Arbeitslosenversicherung (AVIG),
-
-1
-
-1)
-2)
-3)
-4)
-
-2
-
-SR 834.1.
-SR 836.1.
-SR 837.0.
-SR 851.1.
-
-2.
-3.
-4.
-5.
-
-der beruflichen Vorsorge (BVG),
-der Alters- und Hinterlassenenversicherung (AHVG),
-der Invalidenversicherung (IVG),
-dem Erwerbsersatz für Dienstleistende und bei Mutterschaft
-(EOG),
-6.
-den Familienzulagen in der Landwirtschaft (FLG),
-7.
-der Unfallversicherung (UVG),
-8.
-der Militärversicherung (MVG);
-b)
-die Ausrichtung von Kinderzulagen als kantonale Sozialversicherung;
-c)
-den Vollzug sozialer Ergänzungshilfen soweit dieser dem Kanton
-übertragen ist, nämlich in:
-1.
-den Ergänzungsleistungen (ELG),
-2.
-der Krankenversicherung (KVG);
-3.
-Alimentenbevorschussung und -inkassohilfe,
-d)
-die Unterstützung und Hilfe von Kanton und Einwohnergemeinden
-für die folgenden Lebens- und Problemlagen:
-1.
-Familie, Kinder, Jugend und Alter,
-2.
-Integration der ausländischen Wohnbevölkerung,
-3.
-Wohnen und Miete,
-4.
-Arbeitslosenhilfe,
-5.
-Opferhilfe,
-6.
-Suchthilfe,
-7.
-Menschen mit Behinderungen,
-8.
-Pflege,
-9.
-Bestattung.
-e)
-die Sozialhilfe und Nothilfe durch die Einwohnergemeinden für
-Menschen in sozialen Notlagen.
-2
-Dieses Gesetz bezieht sich grundsätzlich nicht auf die Aufgaben des Kantons und der Gemeinden:
-a)
-im Gesundheitswesen;
-b)
-im Bereich der Bildung;
-c)
-im Vormundschaftsrecht;
-d)
-im Straf- und Massnahmenvollzug.
-§ 3
-Örtliche Geltung
-Enthält dieses Gesetz nicht ausdrücklich eine andere Regelung, sind seine
-Bestimmungen nur auf Personen anwendbar, die ihren zivilrechtlichen
-Wohnsitz oder gewöhnlichen Aufenthalt in einer Einwohnergemeinde des
-Kantons haben. Die Bestimmungen des Bundesrechts bleiben vorbehalten.
-2
-Der zivilrechtliche Wohnsitz richtet sich nach den Artikeln 23 - 26 des
-Zivilgesetzbuches1). Den gewöhnlichen Aufenthalt hat eine Person an dem
-Ort, an dem sie nicht nur vorübergehend verweilt, sondern während längerer Zeit lebt, selbst wenn diese Zeit zum vornherein befristet ist.
-3
-Der sozialhilferechtliche innerkantonale Unterstützungswohnsitz oder
-1
-
-1)
-
-SR 210.
-
-3
-
-831.1
-Aufenthaltsort richtet sich analog nach den Bestimmungen des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger (ZUG)1). Als
-Aufenthalt gilt dabei die tatsächliche Anwesenheit in einer Einwohnergemeinde.
-1.1.2. Massnahmen und Leistungen
-§ 4
-Soziale Aufgaben
-Kanton und Einwohnergemeinden erfüllen ihre sozialen Aufgaben, indem sie der Bevölkerung Dienstleistungen der sozialen Sicherheit anbieten
-und individuelle und kollektive Sozialleistungen erbringen.
-2
-Sie fördern die private soziale Tätigkeit und die Aus-, Fort- und Weiterbildung der mit sozialen Aufgaben beauftragten Personen.
-1
-
-§ 5
-Dienstleistungen
-Der Kanton gewährleistet und sorgt mit den Einwohnergemeinden dafür,
-dass Dienstleistungen der sozialen Sicherheit erbracht, finanziert und vollzogen werden.
-2
-Dienstleistungen sind insbesondere präventive Hilfen, Beratung in Lebenslagen und persönliche Hilfen in Problemlagen.
-1
-
-§ 6
-Sozialleistungen
-Der Kanton gewährleistet und sorgt mit den Einwohnergemeinden dafür,
-dass die Sozialleistungen in den jeweiligen Leistungsfeldern unter Vorbehalt der Eigenleistungen erbracht, finanziert und vollzogen werden.
-2
-Individuelle Sozialleistungen werden als Sachleistungen oder als Geldleistungen der Sozialversicherungen, des Kantons oder der Einwohnergemeinden erbracht.
-3
-Kollektive Sozialleistungen werden vom Kanton oder den Einwohnergemeinden erbracht, indem sie selber soziale Institutionen betreiben oder
-indem sie andere Gemeinwesen oder öffentliche oder private Institutionen
-durch Subventionen finanziell unterstützen.
-4
-Subventionen werden als Beiträge, Darlehen, Bürgschaften und Abgeltungen gewährt.
-1
-
-§ 7
-Sachleistungen
-Sachleistungen sind insbesondere individuelle Vorsorge- und Eingliederungsmassnahmen, Heilbehandlungen, Krankenpflege, Krankheits- und
-Behinderungskosten nach ELG, Transporte, Hilfsmittel und Naturalleistungen anstelle von Geldleistungen.
-
-1
-
-§ 8
-Geldleistungen
-Geldleistungen sind insbesondere Taggelder, Renten, Erwerbsersatzleistungen, Mutterschaftsentschädigungen, Kinderzulagen, jährliche Ergänzungsleistungen, Hilflosenentschädigungen, Prämienverbilligungen, individuelle finanzielle Unterstützungen in Lebens- und Problemlagen (Unterstützungsleistungen) sowie individuelle finanzielle Leistungen der Sozial-
-
-1
-
-1)
-
-4
-
-SR 851.1.
-
-hilfe.
-2
-Geldleistungen der Sozialversicherungen werden versicherten Personen
-gewährt, unabhängig ihrer wirtschaftlichen Leistungsfähigkeit oder sozialen Lage.
-3
-Der Anspruch auf Ergänzungsleistungen richtet sich nach den Bestimmungen des ELG, der Anspruch auf Prämienverbilligungen nach dem KVG,
-dabei sind das Einkommen und das Vermögen der anspruchsberechtigten
-Personen zu berücksichtigen.
-4
-Unterstützungsleistungen sowie Leistungen der Sozialhilfe werden vom
-Gemeinwesen Menschen gewährt, deren Eigenleistungen aus Eigenmitteln, privaten und sozialen Versicherungsleistungen sowie deren Leistungen aus familienrechtlichen Unterhalts- und Unterstützungsverpflichtungen unzureichend sind (Bedarfsleistungen).
-§ 9
-Subsidiarität
-Eigenleistungen und Sozialversicherungsleistungen gehen Bedarfsleistungen vor.
-2
-Ergänzungsleistungen, Prämienverbilligungen und Unterstützungsleistungen gehen den Sozialhilfeleistungen vor.
-3
-Die Sozialhilfeleistungen sind subsidiär zu den Eigenleistungen und den
-andern Geldleistungen.
-1
-
-§ 10
-Anspruch auf Bedarfsleistungen
-Auf Bedarfsleistungen haben Menschen einen Rechtsanspruch, wenn
-a)
-sie die wirtschaftlichen Voraussetzungen nach diesem Gesetz erfüllen oder
-b)
-sie trotz Eigenmitteln, Privat- und Sozialversicherungsleistungen, die
-kostendeckenden Taxen oder Gebühren einer notwendigen sozialen
-Dienst- oder Sachleistung, namentlich von anerkannten Institutionen nicht oder nur teilweise bezahlen können.
-2
-Auf Sozialhilfeleistungen haben Menschen in sozialen Notlagen einen
-Rechtsanspruch, wenn
-a)
-die zumutbaren Eigenleistungen nicht ausreichen;
-b)
-unterhalts- und unterstützungspflichtige Familienangehörige nicht
-rechtzeitig Unterstützung leisten;
-c)
-kein Anspruch auf Sozialversicherungsleistungen oder andere Bedarfsleistungen besteht oder deren Leistungen den Lebensbedarf
-nicht ausreichend oder nicht rechtzeitig decken.
-1
-
-§ 11
-Berechnung, Auszahlung und Zuordnung der Bedarfsleistungen
-1
-Die Bedarfsleistungen orientieren sich grundsätzlich am individuellen
-Bedarf, können aber auch pauschaliert werden.
-2
-Sie können
-a)
-als Geldleistung ausbezahlt, bevorschusst oder als Sachleistung gewährt werden;
-b)
-von einer Kostengutsprache abhängig gemacht werden;
-c)
-zugunsten der anspruchsberechtigten Person direkt derjenigen Institution ausbezahlt werden, welche für die anspruchsberechtigte Per-
-
-5
-
-831.1
-son Leistungen erbringt. Vorbehalten bleibt Artikel 20 ATSG1).
-Es besteht kein Anspruch darauf, dass die erforderliche Leistung in der
-beantragten Art erbracht wird.
-
-3
-
-§ 12
-Subventionen
-Kanton und Einwohnergemeinden leisten anderen Gemeinwesen oder
-sozialen Institutionen Subventionen um
-a)
-präventive Massnahmen zu ermöglichen;
-b)
-wirtschaftlich schwächeren Personen den Zugang zu den angebotenen Dienst- oder Sachleistungen zu verhelfen;
-c)
-den Start einer sozialen Institution zu erleichtern;
-d)
-gemeinwirtschaftliche Leistungen oder übertragene soziale Aufgaben abzugelten.
-2
-Die Subvention ist geknüpft an:
-a)
-eine gesetzliche Verpflichtung;
-b)
-eine Bewilligung;
-c)
-einen Leistungsauftrag oder eine Leistungsvereinbarung.
-3
-Bürgschaften können eingegangen werden, um sozialen Institutionen
-Investitionen oder die Sicherung der Liquidität zu ermöglichen.
-1
-
-1.1.3. Nachforderung und Rückerstattung von Sozialleistungen
-§ 13
-Nachforderung nicht bezogener Sozialleistungen
-Wer eine gesetzlich zustehende Kinderzulage oder eine andere rechtmässig zugesicherte Sozialleistung nicht oder nur teilweise bezogen hat, kann
-die zustehende Sozialleistung nachfordern.
-2
-Der Anspruch verjährt nach Ablauf von fünf Jahren.
-3
-Der Anspruch auf bereits zugesprochene aber unzustellbare Ergänzungsleistungen erlischt, wenn innert Jahresfrist keine Zahlung verlangt wird.
-1
-
-§ 14
-Rückerstattung von Sozialhilfeleistungen
-Personen, die Geldleistungen der Sozialhilfe erhalten haben, sind zur
-Rückerstattung verpflichtet, wenn sie in finanziell günstige Verhältnisse
-gelangen. Die Rückerstattungsforderungen sind unverzinslich.
-2
-Erben, durch ein Vermächtnis bedachte Personen sowie Begünstigte aus
-Lebensversicherungen sind zur Rückerstattung der von einer verstorbenen
-Person bezogenen Geldleistungen der Sozialhilfe verpflichtet, soweit sie
-aus dem Nachlass oder aus Begünstigungen von Lebensversicherungen
-geldwerte Leistungen erhalten haben.
-3
-Der Kanton prüft und verfügt die Rückerstattung. Die Amtschreiberei
-zeigt der Prüfstelle die Inventare über den Vermögensnachlass an.
-4
-Während der Unmündigkeit und bis zum Abschluss der ordentlichen Erstausbildung oder während der Dauer der Teilnahme an einer beruflichen
-Integrationsmassnahme ausgerichtete oder mit Gegenleistungen abgegoltene Sozialhilfeleistungen sind nicht zurückzuerstatten.
-5
-In Härtefällen und aus Billigkeitsgründen kann die Rückerstattung auf
-1
-
-1)
-
-6
-
-SR 830.1.
-
-Gesuch hin ganz oder teilweise erlassen werden.
-§ 15
-Verjährung und Verwirkung
-1
-Die Pflicht zur Rückerstattung verwirkt nach zehn Jahren seit der letzten
-Leistungszahlung. Vorbehalten bleibt Artikel 25 Absatz 2 ATSG1)
-2
-Grundpfandlich sichergestellte Forderungen und Ansprüche auf Rückerstattung verwirken nicht.
-3
-Die nach § 14 Absatz 2 entstandenen Ansprüche müssen innerhalb von
-zwei Jahren seit dem Tod der Empfängerin oder des Empfängers der nach
-§ 14 Absatz 1 rückerstattungspflichtigen Leistung geltend gemacht werden.
-4
-Die strafrechtliche Verfolgung bleibt vorbehalten. Ergibt sich der Rückerstattungsanspruch aus einer strafbaren Handlung, für welche das Strafrecht eine längere Verjährungsfrist festsetzt, so gilt diese Frist auch für die
-Rückerstattung.
-1.1.4. Rechte und Pflichten von gesuchstellenden und leistungsbeziehenden Personen
-§ 16
-Anhörung und Mitsprache
-1
-Im Verfahren über die Ausrichtung von Sozialleistungen und über den
-Entscheid zu Massnahmen sind die betroffenen Menschen anzuhören.
-2
-Soweit mit Massnahmen, Bedingungen und Auflagen in die Lebensgestaltung der betroffenen Menschen eingewirkt wird, haben diese ein angemessenes Recht auf Mitsprache.
-§ 17
-Mitwirkungspflichten
-Gesuchstellende und leistungsbeziehende Personen sowie deren gesetzliche oder bevollmächtigte Vertretung sind verpflichtet:
-a)
-aktiv am Verfahren mitzuwirken, insbesondere über die massgebenden Verhältnisse alle erforderlichen Auskünfte wahrheitsgetreu und
-vollständig zu erteilen und soweit möglich zu belegen;
-b)
-Einsicht in schriftliche Unterlagen zu gewähren;
-c)
-Behörden und Institutionen zu ermächtigen, soweit erforderlich
-Auskunft zu erteilen;
-d)
-Auflagen und Weisungen zu befolgen;
-dbis)* Eigenleistungen entsprechend ihrer zumutbaren wirtschaftlichen
-Leistungsfähigkeit zu erbringen;
-e)
-zweckgebundene Leistungen zweckmässig zu verwenden;
-f)
-eingetretene Änderungen umgehend mitzuteilen.
-1
-
-§ 18
-Auskunftspflichten
-1
-Gemeinden und soziale Institutionen sind verpflichtet, dem Kanton die
-für Aufsicht und für die Planung notwendigen Auskünfte zu erteilen, namentlich Einsicht in die Betriebs- und Rechnungsführung zu gewähren.
-2
-Die Behörden des Kantons und der Gemeinden sowie Arbeitgebende,
-1)
-
-SR 830.1.
-
-7
-
-831.1
-Sozialversicherungsträger und andere Stellen, welche Personen unterstützen, sind gegenüber den jeweiligen Leistungserbringenden verpflichtet,
-unentgeltlich diejenigen Auskünfte zu erteilen und Unterlagen einzureichen, die notwendig sind, um die Sozialleistungen festzulegen, zu ändern,
-sicherzustellen, an Dritte auszuzahlen oder zurückzufordern.
-§ 19
-Schweigepflicht
-Personen, die sich mit dem Vollzug dieses Gesetzes befassen, sind gegenüber Dritten verpflichtet, über die ihnen in ihrer Stellung zur Kenntnis
-gelangenden Angelegenheiten Stillschweigen zu bewahren.
-2
-Vorbehalten bleiben Mitwirkungs- und Auskunftspflichten unter Behörden und Organen nach Artikel 32 ATSG1) sowie anderen an der Durchführung dieses Gesetzes beteiligten Personen sowie wichtige öffentliche Interessen.
-3
-Im übrigen gilt das Bundesgesetz über den Datenschutz (DSG)2) und das
-Informations- und Datenschutzgesetz3).
-1
-
-1.2. Wirkungsorientierte Verwaltungsführung
-§ 20
-Sozialplanung, Sozialprogramme und Sozialbericht
-1
-Der Regierungsrat legt in Zusammenarbeit mit den Einwohnergemeinden
-die Grundsätze seiner Sozialpolitik nach Artikel 73 der Kantonsverfassung
-in einer Sozialplanung oder entsprechend den sozialen Leistungsfeldern in
-Teilplänen fest und passt sie periodisch den veränderten Verhältnissen an.
-2
-Die Sozialplanung enthält insbesondere Angaben über:
-a)
-Ist- und Sollzustand;
-b)
-Ziele und Prioritäten;
-c)
-Bedarfszahlen und regionale Bedürfnisse;
-d)
-Grundangebot und Basisqualität;
-e)
-notwendige Trägerschaften;
-f)
-weitere notwendige rechtliche, wirtschaftliche und organisatorische
-Massnahmen.
-3
-Der Kantonsrat beschliesst die Sozialplanung.
-4
-Der Regierungsrat und die Einwohnergemeinden setzen die Sozialplanung in Sozialprogrammen um.
-5
-Der Regierungsrat berichtet dem Kantonsrat periodisch in einem Sozialbericht, ob die Ziele, Resultate und Wirkungen erreicht worden sind und
-wo die Sozialplanung anzupassen ist. Der Kantonsrat genehmigt den Bericht.
-§ 21
-Bewilligung und Aufsicht
-1
-Das Departement bewilligt und beaufsichtigt das Erbringen von sozialen
-Aufgaben und den Betrieb sozialer Institutionen, die
-a)
-Leistungen nach diesem Gesetz erbringen oder
-1)
-2)
-3)
-
-8
-
-SR 830.1.
-SR 235.1.
-BGS 114.1.
-
-b)
-Beiträge der öffentlichen Hand erhalten.
-2
-Davon ausgenommen sind grundsätzlich Leistungen, welche der Kanton
-oder die Einwohnergemeinden selbst erbringen.
-3
-Die Bewilligung wird in der Regel als Betriebsbewilligung, Anerkennung
-oder Berufsausübungsbewilligung erteilt.
-4
-Das Departement kann in einzelnen sozialen Leistungsfeldern die Oberämter oder die Sozialorgane der Einwohnergemeinden ermächtigen, Bewilligungen oder Anerkennungen zu erteilen.
-§ 22
-Voraussetzungen für die Bewilligung
-Die Bewilligung oder Anerkennung setzt voraus, dass
-a)
-der Bedarf entsprechend der Sozialplanung nachgewiesen ist;
-b)
-ein Grundangebot in geforderter Basisqualität erbracht wird;
-c)
-ein Betriebskonzept oder Leistungsauftrag vorliegt;
-d)
-die soziale Aufgabe wirtschaftlich erbracht, die soziale Institution
-wirtschaftlich geführt, die eigene wirtschaftliche Leistungsfähigkeit
-angemessen berücksichtigt wird, die Finanzierung gesichert ist und
-angemessene Betriebsreserven gebildet werden;
-e)
-die Bereitschaft zur Zusammenarbeit (Vernetzung) besteht.
-2
-Jede Bewilligung ist befristet und kann mit Bedingungen und Auflagen
-verbunden werden, namentlich über:
-a)
-die Eignung des Personals in fachlicher und persönlicher Hinsicht;
-b)
-die Begleitung, Betreuung und Behandlung der betroffenen Menschen;
-c)
-die bauliche Gestaltung;
-d)
-die Betriebsführung und Organisation;
-e)
-die Taxgestaltung;
-f)
-die Versicherungen.
-3
-Die Bewilligung kann entschädigungslos entzogen werden, wenn die
-Voraussetzungen nach Absatz 1 nicht mehr erfüllt sind.
-4
-Die Bewilligung ist insbesondere zu überprüfen, wenn Investitionen getätigt werden, die eine vom Departement bestimmte Höhe überschreiten.
-1
-
-§ 23
-Leistungsvereinbarungen und Controlling
-Der Regierungsrat kann in den kantonalen, die Einwohnergemeinden
-können in den kommunalen Leistungsfeldern Leistungsvereinbarungen mit
-Dritten abschliessen.
-2
-In den Leistungsvereinbarungen ist sicherzustellen, dass
-a)
-die Wirkungsziele und Resultate überprüfbar sind und evaluiert
-werden;
-b)
-die geforderte Qualität erreicht wird;
-c)
-die Mittel wirtschaftlich eingesetzt werden;
-d)
-der Rechtsschutz gewährleistet ist.
-3
-Die beauftragende Stelle überprüft, ob die Vorgaben eingehalten werden.
-4
-Werden die Vorgaben nicht erreicht, ist die Leistungsvereinbarung anzupassen oder aufzulösen. Vorbehalten bleiben vertraglich festgelegte Sanktionen.
-1
-
-9
-
-831.1
-§ 24
-Statistik
-1
-Kanton, Einwohnergemeinden und die nach diesem Gesetz mit Aufgaben
-betrauten Institutionen erheben und liefern nach Vorgabe des Bundes und
-der kantonalen Departemente unentgeltlich alle relevanten statistischen
-Daten, um eine aussagekräftige Sozialstatistik und einen Sozialbericht, die
-Sozialforschung und wissenschaftliche Arbeiten zu ermöglichen.
-
-1.3. Organisation
-1.3.1. Kanton und Gemeinden
-§ 25
-Aufgaben des Kantons
-1
-Der Kanton stellt im Rahmen der Sozialplanung die sozialen Aufgaben
-sicher, indem er
-a)
-das Grundangebot und die Basisqualität gewährleistet;
-b)
-den Betrieb sozialer Institutionen bewilligt und beaufsichtigt;
-c)
-Leistungsvereinbarungen mit Dritten abschliesst;
-d)
-von der Bundesgesetzgebung vorgeschriebene Listen über zugelassene inner- und ausserkantonale soziale Institutionen und Heime erstellt;
-e)
-Resultate und Wirkungen evaluiert und prüft;
-f)
-den Rechtsschutz und die Gleichbehandlung garantiert;
-g)
-Bundesregelungen, interkantonale Regelungen und internationale
-Übereinkommen vollzieht.
-2
-Er sorgt dafür, dass die sozialen Aufgaben in folgenden Leistungsfeldern
-erfüllt und im Rahmen dieses Gesetzes finanziert werden:
-a)
-Vollzug der Sozialversicherungen nach Bundesrecht;
-b)
-Kinderzulagen nach kantonalem Recht;
-c)
-Ergänzungsleistungen unter Vorbehalt der Finanzierung als Verbundaufgabe mit den Einwohnergemeinden;
-d)
-Prämienverbilligung in der Krankenversicherung;
-e)
-Wohnen-Miete;
-f)
-Opferhilfe;
-g)
-Menschen mit einer Behinderung.
-3
-Er kann konkrete soziale Projekte unterstützen.
-4
-Wenn es das öffentliche Interesse erfordert und geeignete Institutionen
-fehlen, kann der Kanton eigene Institutionen schaffen.
-§ 26
-Aufgaben der Einwohnergemeinden
-Die Einwohnergemeinden sorgen dafür, dass die sozialen Aufgaben in
-folgenden Leistungsfeldern erfüllt und im Rahmen dieses Gesetzes finanziert werden:
-a)
-Familie, Kinder, Jugend und Alter;
-b)
-Alimentenbevorschussung und Inkassohilfe;
-c)
-Integration der ausländischen Wohnbevölkerung;
-
-1
-
-10
-
-d)
-Arbeitslosenhilfe;
-e)
-Suchthilfe;
-f)
-ambulante und stationäre Betreuung und Pflege;
-g)
-Sozialhilfe;
-h)
-Bestattung.
-2
-Sie können konkrete soziale Projekte unterstützen.
-§ 27
-Sozialregionen
-Die Einwohnergemeinden erbringen die ihnen zugewiesenen Aufgaben
-der Sozialhilfe, der interinstitutionellen Zusammenarbeit und des Vormundschaftsrechtes in Sozialregionen.
-2
-Eine Sozialregion muss mindestens 12'000 Einwohner und Einwohnerinnen umfassen. Der Regierungsrat kann mit Rücksicht auf die regionalen
-Verhältnisse Sozialregionen mit einer geringeren Einwohnerzahl zulassen.
-3
-Die Einwohnergemeinden können weitere soziale Aufgaben grundsätzlich nur jener Sozialregion übertragen, welcher sie für die Sozialhilfe angehören. Der Regierungsrat kann in begründeten Fällen Ausnahmen bewilligen.
-4
-Sozialregionen können sich zusammenschliessen, um soziale Aufgaben
-gemeinsam zu erfüllen.
-1
-
-§ 28
-Sozialkommission, Vormundschaftsbehörde und Sozialdienst
-Die Sozialregion
-a)
-wählt eine Sozialkommission und Vormundschaftsbehörde, die
-1.
-grundsätzliche Fragestellungen der sozialen Sicherheit beurteilt,
-2.
-insbesondere die Sozialhilfe plant, den Bedarf erfasst, die
-Qualität sichert und darüber entscheidet, ob eine Sozialleistung oder eine Dienstleistung gewährt wird,
-3.
-vormundschaftliche Massnahmen anordnet.
-b)
-führt einen Sozialdienst, der
-1.
-im Einzelfall die Entscheidgrundlagen für die Sozialleistungen
-und vormundschaftlichen Massnahmen liefert,
-2.
-mit Klienten und Klientinnen individuelle Ziele vereinbart und
-die Massnahmen vollzieht und überprüft.
-2
-Die Einwohnergemeinden können eigene Sozialkommissionen und Vormundschaftsbehörden bestimmen.
-1
-
-1.3.2. Ausgleichskasse und IV-Stelle
-§ 29
-Aufgaben
-Die Ausgleichskasse des Kantons Solothurn (AKSO) vollzieht
-a)
-das Bundesrecht über die
-1.
-Alters- und Hinterlassenenversicherung (AHVG),
-2.
-Invalidenversicherung (IVG) nach Artikel 60 IVG1),
-
-1
-
-1)
-
-SR 831.20.
-
-11
-
-831.1
-3.
-
-Erwerbsersatzleistungen für Dienstleistende und bei Mutterschaft (EOG),
-4.
-Familienzulagen in der Landwirtschaft (FLG);
-b)
-das kantonale Recht über die
-1.
-Ergänzungsleistungen (ELG),
-2.
-Kinderzulagen,
-3.
-die individuelle Prämienverbilligung (KVG).
-2
-Der Regierungsrat kann der Ausgleichskasse mit Zustimmung der Bundesorgane weitere Aufgaben übertragen.
-3
-Die IV-Stelle führt die Versicherung nach IVG in Zusammenarbeit mit den
-Organen der Alters- und Hinterlassenenversicherung durch.
-§ 30
-Rechtsform und Bundesaufsicht
-1
-Die Ausgleichskasse und die IV-Stelle sind von der kantonalen Verwaltung
-unabhängige Anstalten des öffentlichen Rechts mit eigener Rechtspersönlichkeit. Deren Verwaltungsrat bestimmt ihren Sitz.
-2
-Die Ausgleichskasse steht unter fachlicher Aufsicht des Bundes und erfüllt
-ihre Aufgaben gestützt auf die Bundesgesetzgebung und die Weisungen
-der Bundesorgane.
-3
-Die IV-Stelle steht unter fachlicher, administrativer und wirtschaftlicher
-Aufsicht des Bundes und erfüllt ihre Aufgaben gestützt auf die Bundesgesetzgebung und die entsprechenden Weisungen der Bundesorgane.
-4
-Die Ausgleichskasse und die IV-Stelle verkehren in ihren Zuständigkeitsbereichen direkt mit den Bundesbehörden.
-§ 31
-Verwaltungsrat
-1
-Der Regierungsrat wählt für die Ausgleichskasse und die IV-Stelle einen
-gemeinsamen Verwaltungsrat und dessen Präsidenten oder Präsidentin.
-2
-Der Verwaltungsrat besteht aus 5-7 Mitgliedern. Die Leiter oder Leiterinnen von Ausgleichskasse und IV-Stelle nehmen an den Sitzungen des Verwaltungsrates mit beratender Stimme teil.
-3
-Der Verwaltungsrat
-a)
-erlässt ein Organisations- und Geschäftsreglement;
-b)
-beschliesst den Stellenplan und das Organigramm der Ausgleichskasse und der IV-Stelle; Organigramm und Stellenplan der IV-Stelle sind
-vom Bundesamt zu genehmigen;
-c)
-schlägt die Geschäftsleiter oder Geschäftsleiterinnen der Ausgleichskasse und der IV-Stelle vor;
-d)
-wählt die Revisionsstelle der AKSO und IVSTSO;
-e)
-beaufsichtigt die Ausgleichskasse, IV-Stelle und Familienausgleichskassen und überwacht deren Geschäftsführung;
-f)
-genehmigt Voranschläge, Jahresrechnungen und Jahresberichte der
-Ausgleichskasse und der kantonalen Familienausgleichskasse;
-g)
-berät die Geschäfte, die vom Regierungsrat oder Kantonsrat zu beschliessen sind;
-h)
-behandelt Aufsichtsbeschwerden gegen Ausgleichskasse, IV-Stelle
-und die kantonale Familienausgleichskasse;
-i)
-setzt die Beiträge an die Verwaltungskosten der Ausgleichskasse
-und ihrer Zweigstellen und die Vergütungen an die Zweigstellen
-12
-
-j)
-
-fest;
-kann der Leitung der Ausgleichskasse und der IV-Stelle Weisungen
-erteilen.
-
-§ 32
-Geschäftsleitung
-1
-Die Befugnisse und Pflichten der Geschäftsleitung der Ausgleichskasse
-und der Geschäftsleitung der IV-Stelle werden im Organisations- und Geschäftsreglement geregelt.
-2
-Der Regierungsrat regelt insbesondere die Grundzüge der Kassenorganisation und der Zusammenarbeit zwischen Ausgleichskasse und IV-Stelle in
-einer Verordnung.
-§ 33
-Zweigstellen
-Die Ausgleichskasse führt Zweigstellen, erteilt ihnen Weisungen und beaufsichtigt sie.
-2
-Sie kann mit Sozialregionen vereinbaren, dass diese eine Zweigstelle führen.
-1
-
-§ 34
-Revisionsstelle und Arbeitgeberkontrolle
-Die Revisionsstelle prüft periodisch die Geschäftstätigkeit der Ausgleichskasse und der IV-Stelle nach den Vorschriften der Bundesgesetzgebung. Sie
-orientiert den Verwaltungsrat.
-2
-Die Ausgleichskasse nimmt eine Kontrolle der Arbeitgebenden vor oder
-bestimmt Kontrollstellen.
-1
-
-§ 35
-Verwaltungskostenbeiträge
-1
-Die Ausgleichskasse erhebt für die bundesrechtlichen Aufgaben von den
-ihr angeschlossenen Arbeitgebenden, Selbstständigerwerbenden und
-Nichterwerbstätigen Verwaltungskostenbeiträge, welche ihren Verwaltungsaufwand, einschliesslich der Vergütungen für die Aufgaben ihrer
-Zweigstellen sowie die Revisions- und Kontrollkosten decken.
-2
-Der Kanton vergütet der Ausgleichskasse die Verwaltungskosten für die
-ihr vom Kanton übertragenen Aufgaben.
-§ 36
-Haftung des Kantons
-Die Haftung des Kantons für den Vollzug der bundesrechtlichen Aufgaben richtet sich ausschliesslich nach der Bundesgesetzgebung.
-2
-Bei den vom Kanton der Ausgleichskasse übertragenen Aufgaben gilt das
-Verantwortlichkeitsgesetz1).
-1
-
-1.3.3. Familienausgleichskassen
-§ 37
-Durchführung*
-1
-Die Familienausgleichskassen haben die Kinderzulagen nach eidgenössischem und kantonalem Recht festzusetzen und auszuzahlen sowie die Beiträge der Arbeitgebenden und nichterwerbstätigen Personen zu erheben.*
-1)
-
-BGS 124.21.
-
-13
-
-831.1
-2
-
-Die Familienausgleichskassen
-a)*
-müssen mindestens die im Bundesgesetz vom 24. März 2006 über die
-Familienzulagen (FamZG) vorgeschriebenen Kinder- und Ausbildungszulagen ausrichten und gewährleisten, dass sie ihre Tätigkeit
-geordnet und im Einklang mit dem Bundesgesetz, diesem Gesetz
-und mit ihren eigenen Vorschriften ausüben;
-b)
-können die Auszahlung der Kinderzulagen für Arbeitnehmende den
-Arbeitgebenden übertragen.
-3
-Die Familienausgleichskassen sind von kantonalen und kommunalen
-Steuern befreit.
-§ 38
-Private Familienausgleichskassen
-Als private Familienausgleichskassen werden Familienausgleichskassen
-schweizerischer und kantonaler Berufsverbände von Arbeitgebenden sowie kantonaler zwischenberuflicher Verbände von Arbeitgebenden anerkannt, sofern sie folgenden Bedingungen entsprechen:
-a)
-beschränkt sich der Tätigkeitsbereich der Familienausgleichskasse
-auf den Kanton Solothurn, so müssen ihr wenigstens 50 Arbeitgebende oder wenigstens 500 Arbeitnehmende angehören;
-b)* erstreckt sich der Tätigkeitsbereich der Familienausgleichskasse auf
-mehrere Kantone oder auf die ganze Schweiz, so müssen ihr in mindestens zwei Kantonen wenigstens 50 Arbeitgebende und 500 Arbeitnehmende oder, ohne Rücksicht auf die Zahl der Arbeitgebenden, wenigstens 1000 Arbeitnehmende angehören.
-2
-Für Familienausgleichskassen, welche von Verbandsausgleichskassen der
-AHV geführt werden, sind die Voraussetzungen gemäss Absatz 1 sowie die
-Absätze 3 und 4 nicht anwendbar. Diese Familienausgleichskassen melden
-sich beim Regierungsrat für die Registrierung.*
-3
-Der Regierungsrat anerkennt selbstständige Familienausgleichskassen,
-wenn diese die gesetzlichen Voraussetzungen erfüllen.*
-4
-Er entzieht die Anerkennung, wenn die Familienausgleichskasse die gesetzlichen Voraussetzungen nicht mehr erfüllt und sie trotz Aufforderung
-innert angemessener Frist den gesetzmässigen Zustand nicht wieder herstellt.*
-5
-Die Bestimmung der Begriffe Arbeitgebende und Arbeitnehmende richtet sich sinngemäss nach dem Bundesgesetz über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946 (AHVG)1).*
-1
-
-§ 39
-Kantonale Familienausgleichskasse
-1
-Der Kanton führt eine kantonale Familienausgleichskasse als selbständige
-öffentlich-rechtliche Anstalt. Er überträgt die Geschäftsführung der Ausgleichskasse des Kantons Solothurn.
-2
-Die kantonale Familienausgleichskasse
-a)*
-kontrolliert die Beitragspflicht der ihr angeschlossenen Arbeitgebenden, Arbeitnehmenden nicht beitragspflichtiger Arbeitgebender
-und nichterwerbstätigen Personen;
-b)
-erhebt die Beiträge für die Kinderzulagen von den beitragspflichtigen Unternehmen und Personen;
-c)
-vergütet der Ausgleichskasse die Verwaltungskosten;
-1)
-
-14
-
-SR 831.10.
-
-d)
-
-vollzieht das Bundesgesetz über die Familienzulagen in der Landwirtschaft (FLG) nach § 77ff.
-
-§ 40
-Kassenzugehörigkeit
-1
-Arbeitgebende, die Mitglieder eines Berufsverbandes mit eigener privater
-Familienausgleichskasse sind, haben dieser beizutreten.
-2
-Beitragspflichtige, die sowohl einem Berufsverband als auch einem zwischenberuflichen Verband angehören, werden nach freier Wahl der Familienausgleichskasse einer der beiden Verbände angeschlossen.
-3
-Der kantonalen Familienausgleichskasse haben all diejenigen beizutreten,
-die keiner privaten Familienausgleichskasse angehören.
-4
-Die Bestimmungen des AHVG1) über die Kassenzugehörigkeit und den
-Kassenwechsel sind sinngemäss anwendbar.
-§ 41
-Kassenrevisionen und Arbeitgeberkontrollen
-Die Familienausgleichskassen sind periodisch zu revidieren.
-2
-Die den Familienausgleichskassen angeschlossenen Arbeitgebenden sind
-periodisch auf die Einhaltung der gesetzlichen Vorschriften hin zu kontrollieren.
-3
-Die Bestimmungen des AHVG über die Kassenrevisionen und die Arbeitgeberkontrollen sind sinngemäss anwendbar.
-1
-
-§ 42
-Berichterstattung und Aufsicht
-Die Familienausgleichskassen haben dem Verwaltungsrat der Ausgleichskasse des Kantons Solothurn (Verwaltungsrat) den Geschäftsbericht einschliesslich des Revisionsberichtes der Kontrollstelle einzureichen.*
-1bis
-Der Geschäftsbericht oder die zusätzliche besondere Berichterstattung
-müssen insbesondere je getrennt die Höhe der Beitragssätze und die
-Summe der Beiträge, das Total der beitragspflichtigen Lohnsummen der
-diesem Gesetz unterstellten Arbeitgebenden, das Total der Familienzulagen an deren Arbeitnehmende, das Total der Beitragseinnahmen von Seiten der nichterwerbstätigen Person sowie das Total der Familienzulagen
-an nichterwerbstätige Personen enthalten. Der Verwaltungsrat kann die
-Einzelheiten der Berichterstattung näher umschreiben.*
-2
-Der Verwaltungsrat der Ausgleichskasse übt die Aufsicht aus. Er
-a)
-entscheidet über Streitigkeiten zwischen den Familienausgleichskassen;
-b)
-genehmigt den Geschäftsbericht;
-c)
-berät das Departement.
-1
-
-1.3.4. Fachstelle Arbeitslosenversicherung
-§ 43
-Arbeitslosenversicherung; Aufgaben des Kantons
-Der Kanton betreibt eine öffentliche Arbeitslosenkasse. Er bezeichnet
-eine Amtsstelle und führt regionale Arbeitsvermittlungszentren (RAV) sowie eine Logistik-Stelle (LAM), um arbeitsmarktliche Massnahmen bereitzustellen.
-
-1
-
-1)
-
-SR 831.10.
-
-15
-
-831.1
-2
-Der Regierungsrat kann Aufgaben der kantonalen Amtsstelle nach Artikel 85 AVIG1) an die RAV und das LAM übertragen.
-3
-Für die RAV setzt der Kanton als tripartite Kommission die Kommission
-für kantonale Arbeitsmarktpolitik (KAP) ein.
-
-§ 44
-Aufgaben der Einwohnergemeinden
-1
-Jede Einwohnergemeinde führt auf ihre Kosten ein Gemeindearbeitsamt
-oder delegiert diese Aufgaben an die RAV oder eine andere regionale Stelle.
-2
-Der Regierungsrat kann den Gemeindearbeitsämtern weitere Aufgaben
-übertragen, die mit der Anmeldung zur öffentlichen Arbeitsvermittlung
-und zum Bezug von Leistungen der Arbeitslosenversicherung zusammenhängen.
-§ 45
-Finanzierung
-Die Finanzierung der Verwaltungskosten der AVIG-Vollzugsstellen und
-der arbeitsmarktlichen Massnahmen richtet sich nach der Bundesgesetzgebung.
-
-1
-
-1.3.5. Zusammenarbeit
-§ 46
-Interkantonale Zusammenarbeit und Anerkennung
-Der Regierungsrat kann Verträge mit andern Kantonen abschliessen, um
-soziale Aufgaben gemeinsam zu erbringen und die Kosten gemeinsam zu
-tragen.
-2
-Der Kanton anerkennt in der Regel ausserkantonale soziale Institutionen,
-wenn der Träger- oder Standortkanton den Betrieb aufgrund interkantonaler Vereinbarungen oder bundesgesetzlich vorgeschriebener Listen bewilligt hat.
-3
-Kanton und Einwohnergemeinden ermöglichen den Besuch oder Aufenthalt in ausserkantonalen Institutionen, wenn
-a)
-kantonal entsprechende Institutionen oder Plätze fehlen;
-b)
-die Institution besser geeignet oder erreichbar ist;
-c)
-andere wichtige Gründe vorliegen.
-1
-
-§ 47
-Innerkantonale Partnerschaft
-Kanton, Einwohnergemeinden, Sozialversicherungsträger und soziale
-Institutionen arbeiten partnerschaftlich zusammen.
-2
-Kanton und Einwohnergemeinden können mit Bürger- und Kirchgemeinden sowie mit privaten Organisationen oder Einzelpersonen zusammenarbeiten, um soziale Aufgaben zu erfüllen.
-3
-Die Einwohnergemeinden können einzelne soziale Aufgaben oder Leistungsfelder an den Kanton oder an soziale Institutionen oder Privatpersonen übertragen.
-1
-
-1)
-
-16
-
-SR 837.0.
-
-§ 48
-Interinstitutionelle Zusammenarbeit
-1
-Kanton, Einwohnergemeinden und Sozialversicherungsträgerinnen errichten gemeinsam Anlaufstellen (Intake) und eine Institution zur Fallführung (Case-Management), um soziale Aufgaben zu erfüllen.
-2
-Sie können dafür mit Dritten Leistungsvereinbarungen abschliessen oder
-die Aufgaben den Sozialregionen übertragen.
-§ 49
-Freiwilligenarbeit
-Kanton und Einwohnergemeinden können die Freiwilligenarbeit unterstützen und die Zusammenarbeit mit Freiwilligen sowie die Familien- und
-Nachbarschaftshilfe fördern.
-
-1
-
-§ 50
-Fachkommissionen
-Der Regierungsrat kann in einzelnen sozialen Leistungsfeldern Fachkommissionen einsetzen.
-2
-Für die interinstitutionelle Zusammenarbeit ernennt der Regierungsrat
-ein Leitungsorgan aus Vertretungen der Arbeitslosenversicherung, der
-Ausgleichskasse, der Invalidenversicherungs-Stelle und des Verbandes solothurnischer Einwohnergemeinden, das für Intake und Case-Management
-die strategischen Ziele festlegt und bei Bedarf steuernd eingreift.
-1
-
-1.4. Finanzierung durch Kanton und Einwohnergemeinden
-§ 51
-Leistungsvergütung durch Taxen
-1
-Die Gemeinwesen und die anerkannten sozialen Institutionen stellen ihre
-an Einzelpersonen erbrachten Leistungen gestützt auf eine von ihnen festgelegte Taxordnung in Rechnung. Die Taxen berücksichtigen die vollen
-Kosten der erbrachten Leistungen.
-2
-Kapitalfolgekosten (Zinsen und Abschreibungen) anrechenbarer Investitionen sowie Rückstellungen für zukünftige Investitionen (Errichtung, Ausbau, Erneuerung und Einrichtung) gelten als Betriebsaufwand. Der Regierungsrat legt die Höhe der anrechenbaren Kapitalfolgekosten und Rückstellungen fest.
-3
-Leistungen der Gemeinwesen an anerkannte Institutionen werden grundsätzlich als leistungsbezogener Beitrag an die Taxen festgelegt (Subjektfinanzierung). Sie werden direkt der Institution ausgerichtet und vermindern die in Rechnung gestellten Taxen entsprechend.
-4
-Das Gesetz kann auch Subventionen vorsehen, welche nicht leistungsbezogen ausgerichtet werden (Objektfinanzierung).
-§ 52
-Genehmigung der Taxen
-Der Regierungsrat legt für anerkannte Institutionen generelle Höchsttaxen fest.
-2
-Das Departement bewilligt die massgebenden individuellen Taxen.
-3
-In streitigen Fällen legt das Departement die individuellen Taxen fest.
-4
-Vorbehalten bleiben Regelungen interkantonaler Vereinbarungen.
-1
-
-17
-
-831.1
-§ 53
-Übernahme der Taxen
-1
-Schuldner oder Schuldnerin der Taxen sind grundsätzlich diejenigen Personen, welche die Leistungen beziehen.
-2
-Das Gemeinwesen oder die Sozialversicherung vergütet den anspruchsberechtigten Personen die Taxen ganz oder teilweise durch individuelle Sozialleistungen nach diesem Gesetz. Werden die Taxen durch die Sozialleistungen nicht vollständig gedeckt, muss die Differenz durch den Bezüger
-oder die Bezügerin der Leistung getragen werden.
-§ 54
-Kostentragung durch Kanton und Einwohnergemeinden
-Kanton und Einwohnergemeinden kommen unter Vorbehalt von Absatz
-3 in den ihnen zugeordneten Leistungsfeldern für die finanziellen Verpflichtungen nach diesem Gesetz auf.
-2
-Der Kanton leistet die nach dem Bundesrecht verlangten kantonalen Beiträge an die Sozialversicherungen des Bundes.
-3
-Die nach Abzug der Bundessubventionen verbleibenden jährlichen Aufwendungen für die Ergänzungsleistungen und die Verwaltungskosten
-werden als Verbundaufgabe vom Kanton und von der Gesamtheit der
-Einwohnergemeinden getragen. Der Verteilschlüssel wird vom Regierungsrat nach § 172 auf den Zeitpunkt des Inkrafttretens dieses Gesetzes erstmals festgelegt.
-4
-Der Regierungsrat überprüft alle vier Jahre die Auswirkungen der Aufteilung der Kosten zwischen Kanton und Einwohnergemeinden. Haben sich
-die Anteile an den Gesamtkosten zwischen Kanton und Einwohnergemeinden erheblich verändert, beantragt er dem Kantonsrat eine Änderung
-des Verteilschlüssels. Der Verteilschlüssel ist ebenfalls zu überprüfen, wenn
-durch Änderungen des Bundesrechts oder dieses Gesetzes die finanzielle
-Belastung des Kantons oder der Einwohnergemeinden wesentlich erhöht
-oder vermindert wird.
-5
-Die Infrastruktur- und Betriebskosten (Verwaltungskosten) der interinstitutionellen Zusammenarbeit werden wie folgt getragen:
-a)
-Intake über
-1.
-die Abgeltung der Ausgleichskasse des Kantons Solothurn an
-die Zweigstellen (AHV),
-2.
-den Abgeltungsanteil des Kantons an die Zweigstellen (EL),
-3.
-Beiträge der Einwohnergemeinden;
-b)
-Case-Management über
-1.
-40% von der Arbeitslosenversicherung,
-2.
-20% von der Invalidenversicherung im Rahmen des administrativen Durchführungskosten,
-3.
-40% von den Einwohnergemeinden.
-1
-
-§ 55
-Lastenausgleich unter den Einwohnergemeinden
-Folgende Leistungen unterliegen unter den Einwohnergemeinden dem
-Lastenausgleich:
-a)
-Beiträge an die Ergänzungsleistungen;
-b)
-Beiträge an die interinstitutionelle Zusammenarbeit;
-c)
-Alimentenbevorschussung;
-d)
-Arbeitslosenhilfe, soweit sie nicht über die Arbeitslosenversicherung
-finanziert werden;
-
-1
-
-18
-
-e)
-Suchthilfe;
-f)
-Sozialhilfe.
-2
-Der Lastenausgleich umfasst alle Geldleistungen und Rückerstattungen
-beziehungsweise nicht eingebrachten Forderungen, einschliesslich der mit
-dem Inkasso verbundenen Betreibungs- und Prozesskosten.
-3
-Die Kosten des Sozialdienstes und der Sozialadministration trägt die jeweilige Einwohnergemeinde unter Vorbehalt von Absatz 4 selber.
-4
-Die Verwaltungskosten der Sozialregionen fallen in den Lastenausgleich
-unter den Einwohnergemeinden, wenn
-a)
-die Sozialregion die gesetzlichen Vorgaben erfüllt und die vom Regierungsrat festgelegten quantitativen, qualitativen, personellen
-und wirtschaftlichen Anforderungen der Leistungserbringung erfüllt
-und
-b)
-Sozialdienst und Sozialadministration mit mindestens 2.5 vollen Stellen geführt werden.
-5
-Der Kanton vollzieht den Lastenausgleich.
-6
-Die in den Lastenausgleich fallenden Geldleistungen und Verwaltungskosten werden im Verhältnis der Einwohnerzahl nach der aktuellen kantonalen Bevölkerungsstatistik auf die Gesamtheit der Einwohnergemeinden
-verteilt.
-7
-Der Regierungsrat kann den Verteilschlüssel nach Absatz 6 ergänzen, um
-für die Einwohnergemeinden und die Sozialregionen Anreize für eine effizientere Organisation der dem Lastenausgleich unterliegenden Aufgaben
-zu schaffen.
-§ 56
-Ausgabenbewilligungen
-1
-Der Kantonsrat bewilligt
-a)
-die erforderlichen jährlich wiederkehrenden Ausgaben im Voranschlag endgültig;
-b)
-neue einmalige Ausgaben im Rahmen der verfassungsmässigen
-Kompetenzordnung;
-c)*
-die Erhöhung des Kantonsanteils in der Prämienverbilligung nach §
-93 Absatz 3 bis zu einem Höchstbetrag von 30 Millionen Franken
-endgültig.
-2
-Der Regierungsrat
-a)
-beschliesst jährlich wiederkehrende oder einmalige Ausgaben für
-Ersatzvornahmen bis zu einer Million Franken endgültig;
-b)
-gewährt kantonale Bürgschaften bis zu fünf Millionen Franken im
-Einzelfall.
-3
-Die Einwohnergemeinden beschliessen die Ausgaben nach den Regelungen der Gemeindeordnung.
-4
-Die Verwendung von Mitteln aus dem Lotteriefonds und anderen Fonds
-bleibt ausdrücklich vorbehalten.
-§ 57
-Gebührentarif
-Kantonale Gebühren werden nach dem Gebührentarif1) erhoben.
-2
-Kommunale Gebühren sind in rechtsetzenden Reglementen der Einwoh1
-
-1)
-
-BGS 615.11.
-
-19
-
-831.1
-nergemeinde festzulegen.
-
-2. Prävention
-§ 58
-Verhältnisprävention
-1
-Der Kanton bekämpft die Ursachen einer sozialen Gefährdung oder Notlage bei den einzelnen sozialen Verhältnissen, indem er
-a)
-Massnahmen in der Spezialgesetzgebung trifft;
-b)
-soziale Problemlagen thematisiert, darüber informiert und kommuniziert, sowie Kampagnen in den jeweiligen Lebenswelten durchführt;
-c)
-Fachstellen errichtet oder unterstützt.
-§ 59
-Verhaltensprävention
-Kanton und Einwohnergemeinden befähigen die Menschen unabhängig
-ihrer wirtschaftlichen Leistungsfähigkeit oder ihres sozialen Status zu einem selbstbestimmten und eigenverantwortlichen Handeln.
-2
-Kanton und Einwohnergemeinden fördern in den ihnen nach dem Gesetz
-zugewiesenen Leistungsfeldern die Prävention mit geeigneten Massnahmen, indem sie
-a)
-die individuellen Kompetenzen im sozialen Verhalten durch Erstberatung, durch Vermittlung von Dienstleistungen sowie durch Massnahmen der Ausbildung und durch Angebote des Trainings stärken;
-b)
-Menschen durch Beratung, Unterstützung zur Selbsthilfe und Begleitung befähigen, sich einer sozialen Gefährdung zu entziehen
-oder aus einer sozialen Notlage zu befreien.
-1
-
-§ 60
-Alkoholzehntel
-1
-Der Regierungsrat verwendet den Alkoholzehntel im Rahmen der Zweckbestimmung des Bundes zur Bekämpfung des Suchtverhaltens sowie zur
-Finanzierung von Projekten der Prävention im Sozial- und im Gesundheitsbereich.
-
-3. Sozialversicherungen und Ergänzungshilfen
-3.1. Sozialversicherungen nach Bundesrecht
-§ 61
-Ziel und Zweck
-1
-Ziel und Zweck der bundesrechtlichen Sozialversicherungen ergeben sich
-aus dem Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)1) und der jeweiligen Spezialgesetzgebung des Bundes.
-
-1)
-
-20
-
-SR 830.1.
-
-§ 62
-Berufliche Vorsorge; Aufsicht
-1
-Das Departement führt die Aufsicht über die Vorsorgeeinrichtungen nach
-Artikel 48 des Bundesgesetzes über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge (BVG)1).
-§ 63
-Erlass von Mindestbeiträgen an die AHV, IV und EO
-1
-Die Ausgleichskasse beschliesst über Gesuche zum Erlass von Mindestbeiträgen an die AHV, IV und EO. Der Kanton ist vor dem Erlass anzuhören.
-2
-Der Kanton trägt erlassene Mindestbeiträge.
-§ 64
-
-Vollzug der obligatorischen Krankenpflegeversicherung durch
-den Kanton
-1
-Die Erstellung der Spitalplanung und der Spitalliste im Sinne des Bundesgesetzes über die Krankenversicherung (KVG)2) richtet sich nach den Bestimmungen des Spitalgesetzes3). Der Regierungsrat erstellt die Planung
-und die Liste der für die obligatorische Krankenpflegeversicherung zugelassenen Pflegeheime.
-2
-Die Prämienverbilligung im Sinne des KVG richtet sich nach den §§ 89 bis
-94.
-3
-Das Departement nimmt die übrigen dem Kanton nach der Gesetzgebung des Bundes dem Kanton übertragenen Aufgaben im Bereich der obligatorischen Krankenpflegeversicherung wahr, soweit diese nach § 65
-nicht den Einwohnergemeinden übertragen sind. Es ist ermächtigt
-a)
-die notwendigen Weisungen zu erlassen;
-b)
-über bundesrechtliche Ausnahmen von der Versicherungspflicht zu
-entscheiden.
-§ 65
-Vollzug durch die Einwohnergemeinden
-Die Einwohnergemeinden
-a)
-sorgen dafür und kontrollieren, dass ihre Einwohner und Einwohnerinnen die Versicherungspflicht einhalten;
-b)
-informieren die Bevölkerung situativ über die Versicherungspflicht;
-c)
-können von jeder Person in der Einwohnergemeinde einen Versicherungsnachweis verlangen; neu zuziehende Personen haben den
-Nachweis innert 14 Tagen nach der Anmeldung bei der Einwohnerkontrolle zu erbringen;
-d)
-weisen versicherungspflichtige Personen ohne nachgewiesenen Versicherungsschutz direkt einem Versicherer der sozialen Krankenversicherung zu.
-
-1
-
-1)
-2)
-3)
-
-SR 831.40.
-SR 832.10.
-BGS 817.11.
-
-21
-
-831.1
-3.2. Familienzulagen*
-3.2.1. Grundsatz
-§ 66* Ziel und Zweck
-1
-Die Familienzulagen bezwecken, anspruchsberechtigte Familien zu unterstützen und zu fördern.
-3.2.2. Verfahren*
-§ 67*
-
-…
-
-§ 68*
-
-…
-
-§ 69*
-
-…
-
-§ 70*
-
-…
-
-§ 71* Unterstellung und Beitragspflicht nichterwerbstätiger Personen
-Nichterwerbstätige Personen gehören der Familienausgleichskasse derjenigen AHV-Ausgleichskasse an, der sie die AHV-Beiträge entrichten. Wenn
-diese in ihrem Wohnsitzkanton keine Familienausgleichskasse führt, ist die
-kantonale Familienausgleichskasse zuständig.
-
-1
-
-§ 72* Finanzierung der Familienausgleichskassen
-Die Beiträge an die Familienausgleichskassen werden in Prozenten der
-AHV-pflichtigen Lohnsumme erhoben.
-2
-Von nichterwerbstätigen Personen, deren AHV-Beitrag den Mindestbeitrag nach Artikel 10 AHVG übersteigt, werden Beiträge in Prozenten des
-AHV-Beitrags erhoben. Der Regierungsrat setzt den Prozentsatz einheitlich
-für alle Familienausgleichskassen, die das vorliegende Gesetz vollziehen,
-fest.
-3
-Die Beiträge an die kantonale Familienausgleichskasse werden vom Verwaltungsrat festgesetzt und sind für die ihr angeschlossenen Beitragspflichtigen der Gruppen Arbeitgebende und Arbeitnehmende nicht beitragspflichtiger Arbeitgebender gleich hoch.
-4
-Die Beiträge dienen dazu, die Kinderzulagen zu finanzieren, die Verwaltungskosten der Familienausgleichskassen abzugelten, eine angemessene
-Schwankungsreserve zu bilden und allfällige Zahlungen an die Lastenausgleiche zu finanzieren.
-1
-
-§ 73*
-
-Lastenausgleich betreffend Familienzulagen an Arbeitnehmende
-1. Durchführung
-1
-Unter den zugelassenen Familienausgleichskassen wird für jedes Kalenderjahr ein Lastenausgleich durchgeführt.
-2
-Die kantonale Familienausgleichskasse führt das Lastenausgleichsverfahren durch. Die daraus entstehenden Kosten werden ihr vergütet und durch
-22
-
-einen Zuschlag auf den Beitragszahlungen in den Lastenausgleich finanziert.
-3
-Die Revisionsstelle der kantonalen Familienausgleichskasse erstellt zu
-Handen des Verwaltungsrats einen Bericht über die gesetzeskonforme
-Durchführung des Ausgleichsverfahrens.
-§ 74* 2. Ermittlung des Lastenausgleichs- und Risikosatzes
-1
-Der Lastenausgleich basiert auf einem Lastenausgleichssatz und einem
-Risikosatz.
-2
-Der in Prozenten ausgedrückte Lastenausgleichssatz ergibt sich aus dem
-Verhältnis zwischen den von allen Familienaugleichskassen im gesetzlichen
-Umfang ausgerichteten Familienzulagen und der AHV-pflichtigen Lohnsumme aller Familienausgleichskassen. Die Familienzulagen nichterwerbstätiger Personen werden dabei nicht berücksichtigt. Der Risikosatz in Prozenten berechnet sich auf die gleiche Weise wie der Lastenausgleichssatz,
-bezieht sich aber auf das Verhältnis der geleisteten Familienzulagen zur
-beitragspflichtigen Lohnsumme der einzelnen Familienausgleichskasse.
-3
-Der Risikosatz der einzelnen Familienausgleichskasse ergibt sich aufgrund
-der gleichen Berechnung bezogen auf die betreffende Familienausgleichskasse.
-§ 75* 3. Ausgleichsverfahren
-Familienausgleichskassen, deren eigener Risikosatz unter dem Lastenausgleichssatz liegt, zahlen den entsprechenden Differenzbetrag in den Lastenausgleich ein.
-2
-Familienausgleichskassen, deren eigener Risikosatz über dem Lastenausgleichssatz liegt, erhalten einen entsprechenden Differenzbetrag aus dem
-Lastenausgleich ausbezahlt.
-1
-
-§ 76*
-
-Lastenausgleich betreffend Finanzierung der Familienzulagen an
-nichterwerbstätige Personen
-1
-Unter den Familienausgleichskassen nach den §§ 38 und 39 wird für jedes
-Kalenderjahr ein besonderer Lastenausgleich betreffend Finanzierung der
-Familienzulagen an nichterwerbstätige Personen durchgeführt.
-2
-Die kantonale Familienausgleichskasse führt das Lastenausgleichsverfahren durch. Die daraus entstehenden Kosten werden ihr aus den Lastenausgleichszahlungen vergütet. Der Kanton übernimmt einen allfälligen Fehlbetrag der Durchführungskosten.
-3
-Familienausgleichskassen, deren Beitragseinnahmen von nichterwerbstätigen Personen höher sind als die an nichterwerbstätige Personen ausgerichteten gesetzlichen Familienzulagen einschliesslich der Verwaltungskosten, zahlen den Überschuss in diesen Lastenausgleich. Familienausgleichskassen, deren Beitragseinnahmen von nichterwerbstätigen Personen tiefer
-sind als die an nichterwerbstätige Personen ausgerichteten gesetzlichen
-Familienzulagen einschliesslich der Verwaltungskosten, erhalten den Fehlbetrag aus dem Lastenausgleich.
-4
-Reichen die Überschusszahlungen in den besonderen Lastenausgleich
-nicht aus, um die Fehlbeträge zu decken, trägt der Kanton die Differenz.
-Resultiert nach den Ausgleichszahlungen ein Überschuss im besonderen
-Lastenausgleich, wird er zur Finanzierung der Ausgleichszahlungen in Folgejahren verwendet.
-23
-
-831.1
-§ 76bis* Ergänzendes Recht
-1
-Die Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des
-Sozialversicherungsrechts vom 6. Oktober 2000 (ATSG)1) und des AHVG
-finden Anwendung, soweit das FamZG, die Verordnung über die Familienzulagen (FamZV)2) das Sozialgesetz und die kantonalen Vollzugsvorschriften keine Regelung enthalten.
-2
-Insbesondere sind die Bestimmungen des AHVG und die entsprechenden
-Ausführungsbestimmungen anwendbar auf
-a)
-die Kassenrevision und die Kontrolle der Arbeitgebenden;
-b)
-die Festsetzung und den Bezug der Beiträge samt Verzugszinsen.
-Dies gilt ebenfalls für die Beiträge an die Lastenausgleiche nach den
-§§ 73 bis 76.
-§ 76ter* Verwendung der AHV-Versichertennummer
-1
-Alle nach Sozialgesetz anerkannten Familienausgleichskassen sind berechtigt, die AHV-Versichertennummer systematisch zu verwenden, um die
-Familienzulagenregelung durchzuführen.
-3.3.3. …*
-§ 77*
-
-…
-
-§ 78*
-
-…
-
-§ 79*
-
-…
-
-§ 80*
-
-…
-
-3.3. Ergänzungsleistungen
-3.3.1. Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung*
-§ 81
-Ziel und Zweck
-1
-Personen mit zivilrechtlichem Wohnsitz oder gewöhnlichem Aufenthalt
-im Kanton Solothurn haben im Rahmen der Bundesvorschriften Anspruch
-auf Ergänzungsleistungen.
-§ 82
-Bundesvorgaben und kantonale Bemessungsgrundlagen
-Die Leistungen richten sich grundsätzlich nach den Vorgaben des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
-Invalidenversicherung (ELG)3).
-
-1
-
-1)
-2)
-3)
-
-24
-
-SR 830.1.
-SR 836.21.
-SR 831.30.
-
-2
-Soweit die Kantone nach ELG1) dazu ermächtigt sind, bestimmt der Regierungsrat insbesondere:
-a)
-die persönlichen Auslagen der Heimbewohner und Heimbewohnerinnen;
-b)
-die Begrenzung der Kosten, die wegen eines Aufenthalts in einem
-Heim berücksichtigt werden, soweit dadurch keine Sozialhilfe beansprucht werden muss;
-c)
-die Begrenzung der Vergütung von Kosten, die wegen Krankheit
-oder Behinderung entstehen im Rahmen der wirtschaftlichen und
-zweckmässigen Leistungserbringung;
-d)
-den anrechenbaren Vermögensverzehr.
-3
-Grundstücke, die nicht zu eigenen Wohnzwecken der leistungsbezieheden oder einer in die EL-Berechnung eingeschlossenen Person dienen,
-werden zum Verkehrswert in die Berechnung eingesetzt.
-
-§ 83
-Anmeldung
-Anmeldungen zum Bezug einer Ergänzungsleistung sind der AHV-Zweigstelle einzureichen.
-
-1
-
-§ 84
-Durchführung
-Die Ausgleichskasse entscheidet über das Begehren nach Artikel 49 Absatz 1 ATSG2) in der Regel mit einer Verfügung und zahlt die Ergänzungsleistungen in der Regel monatlich aus.
-2
-Die Ausgleichskasse führt über die Aufwendungen für Ergänzungsleistungen und die ihr erwachsenen Verwaltungskosten je eine besondere
-Rechnung, macht über das Departement die Bundes-, Kantons- und Gemeindebeiträge geltend und rechnet nach Abschluss des Rechnungsjahres
-ab.
-3
-Die Bestimmungen zum Vollzug der AHV und IV (Organisation, Geschäftsführung, Aufsicht, Verantwortlichkeit sowie Revision) sind sinngemäss anzuwenden.
-1
-
-§ 85
-Verwaltungskosten
-Kanton und Einwohnergemeinden vergüten der Ausgleichskasse die Kosten, die ihr durch die übertragene Aufgabe erwachsen entsprechend dem
-Verteilschlüssel der Ergänzungsleistungen.
-1
-
-3.3.2. Ergänzungsleistungen für einkommensschwache Familien*
-§ 85bis* Anspruchsberechtigte
-1
-Personen haben Anspruch auf Ergänzungsleistungen für Familien, wenn
-sie folgende Voraussetzungen kumulativ erfüllen:
-a)
-sie haben Wohnsitz oder gewöhnlichen Aufenthalt im Kanton Solothurn und erfüllen diese Voraussetzungen ununterbrochen während
-2 Jahren unmittelbar vor dem Zeitpunkt, von welchem an die Ergänzungsleistung für Familien verlangt wird;
-1)
-2)
-
-SR 831.30.
-SR 830.1.
-
-25
-
-831.1
-b)
-c)
-
-sie leben in häuslicher Gemeinschaft mit Kindern unter 6 Jahren;
-sie erzielen ein Bruttoeinkommen
-1.
-bei Familien mit mindestens einem Kind unter 3 Jahren und
-entweder einer erwachsenen Person von mehr als 7‘500 Franken oder zwei erwachsenen Personen von mehr als 30'000
-Franken;
-2.
-bei Familien ohne Kinder unter 3 Jahren und entweder einer
-erwachsenen Personen von mehr als 15'000 Franken oder
-zwei erwachsenen Personen von mehr als 30'000 Franken;
-d)
-die anerkannten Ausgaben nach § 85quinquies übersteigen die anrechenbaren Einnahmen nach § 85sexies.
-2
-Als Kinder im Sinne von Absatz 1 Buchstabe b gelten:
-a)
-Kinder, zu denen ein Kindsverhältnis im Sinne des Zivilgesetzbuches
-besteht;
-b)
-Stiefkinder;
-c)
-Pflegekinder, die unentgeltlich zu dauernder Pflege und Erziehung
-aufgenommen worden sind.
-3
-Lebt ein Elternteil mit einem Partner oder einer Partnerin ohne gemeinsame Kinder länger als zwei Jahre in häuslicher Gemeinschaft, so werden
-deren Einkommen zusammengezählt.
-§ 85ter* Anspruchskonkurrenz
-Der Anspruch auf eine jährliche Ergänzungsleistung zur AHV und zur IV
-schliesst den Anspruch auf Ergänzungsleistungen für Familien aus.
-2
-Hat mehr als eine Person für das gleiche Kind Anspruch auf Ergänzungsleistungen für Familien, so steht der Anspruch in folgender Reihenfolge
-der Person zu, welche:
-a)
-die Obhut inne hat;
-b)
-die elterliche Sorge innehat und sofern diese gemeinsam ausgeübt
-wird, der Mutter;
-c)
-dauernd und unentgeltlich für das Kind aufkommt.
-1
-
-§ 85quater* Berechnung und Höhe der jährlichen Ergänzungsleistung
-Die jährliche Ergänzungsleistung für Familien entspricht dem Betrag, um
-den die anerkannten Ausgaben die anerkannten Einnahmen übersteigen,
-darf aber im Kalenderjahr das Doppelte des jährlichen Mindestbetrages
-der Altersrente nach Artikel 34 Absatz 5 AHVG nicht überschreiten.
-2
-Zählt die Familie mehr als zwei Kinder, wird der Höchstbetrag im Sinne
-von Absatz 1 um 5'000 Franken für jedes weitere Kind hinaufgesetzt.
-3
-Besteht der Anspruch auf Ergänzungsleistungen für Familien nicht während eines ganzen Jahres, so wird der Höchstbetrag nach Massgabe der
-Anspruchsdauer begrenzt.
-4
-Die anerkannten Ausgaben und anrechenbaren Einnahmen der Familie
-werden zusammengerechnet.
-5
-Zur Familie gehören:
-a)
-die anspruchsberechtigte Person;
-b)
-die Kinder nach § 85bis;
-c)
-der Ehegatte, wenn die Ehe nicht gerichtlich getrennt ist;
-1
-
-26
-
-d)
-
-andere Personen, die zu den Kindern im Sinne von § 85bis
-1.
-ein Verwandtschafts- oder Pflegeverhältnis haben und mit ihnen in häuslicher Gemeinschaft leben;
-2.
-kein Verwandtschafts- oder Pflegeverhältnis haben, aber mit
-ihnen länger als zwei Jahre in häuslicher Gemeinschaft leben.
-
-§ 85quinquies* Anerkannte Ausgaben
-1
-Die anerkannten Ausgaben richten sich nach Artikel 10 ELG. Zusätzlich
-berücksichtigt werden die nachgewiesenen Kosten für die externe Betreuung von Kindern unter 6 Jahren bis maximal 6'000 Franken je Kind.
-2
-Der Regierungsrat kann den Betrag für den Lebensbedarf und den Betrag
-für die Mietzinsausgaben jeweils um maximal 20 Prozent vermindern.
-§ 85sexies* Anrechenbare Einnahmen
-Folgende Beträge werden pro Jahr immer als Nettoerwerbseinkommen
-angerechnet:
-a)
-bei Familien mit mindestens einem Kind unter 3 Jahren und
-1.
-einer erwachsenen Person
-10‘000 Franken
-2.
-zwei erwachsenen Personen
-40'000 Franken
-b)
-bei Familien ohne Kinder unter 3 Jahren und
-1.
-einer erwachsenen Person
-20'000 Franken
-2.
-zwei erwachsenen Personen
-40'000 Franken
-2
-Das tatsächlich erzielte jährliche Nettoerwerbseinkommen, welches über
-den Beträgen nach Absatz 1 liegt, wird bis zu nachstehenden Beträgen zu
-80 Prozent angerechnet:
-a)
-10'000 Franken bei Familien mit einer erwachsenen Person;
-b)
-20'000 Franken bei Familien mit zwei erwachsenen Personen.
-3
-Vom gesamten Reinvermögen der Familie wird ein Zehntel angerechnet,
-soweit es 40‘000 Franken übersteigt; bewohnt die Familie ein Eigenheim,
-kommen die Bestimmungen der EL zur AHV/IV zur Anwendung.
-4
-Im Übrigen ist Artikel 11 ELG anwendbar.
-1
-
-§ 85septies* Verfahren
-Das Verfahren richtet sich nach den §§ 83 und 84 dieses Gesetzes.
-
-1
-
-3.4. Prämienverbilligung in der Krankenversicherung
-3.4.1. Prämienverbilligung
-§ 86
-Ziel und Zweck
-1
-Die Prämienverbilligung erfolgt in Vollzug des Bundesgesetzes über die
-Krankenversicherung.1)
-
-1)
-
-SR 832.10.
-
-27
-
-831.1
-§ 87
-Persönliche Anspruchsvoraussetzungen
-1
-Personen, deren Aufwendungen für die Prämien der obligatorischen
-Krankenpflegeversicherung den vom Regierungsrat festgelegten Prozentsatz des massgebenden Einkommens übersteigen, haben Anspruch auf
-Beiträge zur Prämienverbilligung, wenn sie
-a)
-bei einem vom Bund anerkannten Versicherer für die obligatorische
-Krankenpflegeversicherung versichert sind;
-b)
-am 1. Januar des Anspruchsjahres im Kanton Solothurn Wohnsitz
-hatten.
-2
-Personen, die gemeinsam besteuert werden, haben einen Gesamtanspruch auf Prämienverbilligung. Sie können eine getrennte Auszahlung
-verlangen.
-3
-Massgebend sind die persönlichen und familiären Verhältnisse am 1. Januar des Anspruchsjahres.
-§ 88
-Anrechenbare Prämien
-1
-Der Regierungsrat legt generelle Richtprämien für die Berechnung des
-Anspruches auf Prämienverbilligung fest. Dabei orientiert er sich an kantonalen Durchschnittsprämien der obligatorischen Krankenpflegeversicherung.
-§ 89
-Berechnung des Anspruches
-1
-Das massgebende Einkommen basiert auf Steuerwerten der letzten
-rechtskräftigen Steuerveranlagung nach kantonalem Steuergesetz1) und
-besteht aus einem korrigierten satzbestimmenden Einkommen und einem
-Anteil des satzbestimmenden Vermögens.
-2
-Der Regierungsrat
-a)
-legt die Parameter, den Anteil des steuerbaren Vermögens und den
-Prozentsatz des massgebenden Einkommens fest;
-b)
-kann die Auszahlung von minimalen Prämienverbilligungsbeiträgen
-ausschliessen.
-3
-Personen, die keine Steuererklärung einreichen, obwohl sie dazu verpflichtet wären, haben keinen Anspruch auf Prämienverbilligung.
-§ 90
-Sonderfälle
-1
-Der Anspruch auf Prämienverbilligung in Sonderfällen, insbesondere für
-Personen, die Ergänzungsleistungen zur AHV/IV oder Sozialhilfe beziehen,
-für selbständig besteuerte Personen in Ausbildung, quellenbesteuerte Personen, asyl- und schutzsuchende Personen, kann der Regierungsrat abweichend regeln.
-2
-Weicht das in einem späteren Zeitpunkt rechtskräftig festgesetzte steuerbare Einkommen wesentlich von dem der Berechnung der Prämienverbilligung zugrundeliegenden Einkommen ab, kann im Kalenderjahr ein Antrag auf Nachvergütung gestellt oder von Amtes wegen eine Rückerstattung eingeleitet werden.
-3
-Entsprechen die Steuerwerte der gesuchstellenden Person offensichtlich
-nicht der wirtschaftlichen Leistungsfähigkeit, ist auf diese abzustellen.
-
-1)
-
-28
-
-BGS 614.11.
-
-§ 91
-Auszahlung
-1
-Die Auszahlung der Prämienverbilligung erfolgt grundsätzlich direkt an
-die Versicherer. Die Versicherer bringen die so übermittelten Prämienbeiträge von den Prämien des laufenden Jahres in Abzug und weisen die
-Prämienverbilligung gegenüber den Versicherten im Einzelfall aus.
-2
-Ausnahmsweise können die Prämienverbilligungsbeiträge mittels Barzahlung, bargeldlosem Zahlungsverkehr oder in Gutscheinform (Garantieerklärung) an die Versicherten ausbezahlt werden.
-§ 92
-Drittauszahlung
-Die von den Einwohnergemeinden übernommenen Zahlungen werden
-ausgerichtet an:
-a)
-Behörden, Amtsstellen, Sozialdienste, Angehörige oder Dritte, welche Mitgliederleistungen der obligatorischen Krankenpflegeversicherung von Versicherten bevorschussen;
-b)
-Versicherer, bei denen fällige Prämien für die obligatorische Krankenpflegeversicherung Versicherter ausstehen.
-2
-Die Auszahlung kann nur so weit erfolgen, als Zahlungen, Vorschüsse
-oder ausstehende Prämien nachgewiesen werden.
-1
-
-3.4.2. Finanzierung
-§ 93
-Bundes- und Kantonsbeiträge
-Die Prämienverbilligung wird finanziert mit:
-a)
-Beiträgen des Bundes;
-b)
-Beiträgen des Kantons.
-2
-Der Kantonsbeitrag entspricht 80% des Bundesbeitrags.*
-3
-Den Kantonsbeitrag legt der Kantonsrat endgültig fest. Er kann den Kantonsbeitrag um höchstens 30 Millionen Franken erhöhen.*
-1
-
-3.5. Alimentenbevorschussung und Inkassohilfe
-3.5.1. Alimentenbevorschussung
-§ 94
-Ziel und Zweck
-1
-Die Alimentenbevorschussung bezweckt die Existenzsicherung des Kindes
-in wirtschaftlich bescheidenen Verhältnissen, indem sein Unterhaltsanspruch subsidiär und bedarfsgerecht erfüllt wird.
-§ 95
-Anspruch
-Anspruch auf Bevorschussung haben Kinder, die nicht mit beiden Eltern
-zusammenwohnen.
-2
-Ist das Kind, nachdem es mündig geworden ist, noch in Ausbildung, so
-besteht sein Anspruch auf Bevorschussung so lange, bis die Erstausbildung
-ordentlicherweise abgeschlossen werden kann, längstens aber bis zum
-1
-
-29
-
-831.1
-zurückgelegten 25. Altersjahr.
-3
-Bevorschusst werden Unterhaltsbeiträge des Vaters oder der Mutter, die
-in einer vollstreckbaren Verfügung, einem vollstreckbaren Urteil oder einem Unterhaltsvertrag festgelegt sind.
-4
-Vorschüsse werden auch gewährt, wenn die Höhe der Unterhaltsbeiträge
-noch nicht gerichtlich oder vertraglich festgesetzt ist oder nicht festgestellt
-werden konnte.
-5
-Vorschüsse werden nur bezahlt für
-a)
-Unterhaltsbeiträge, die im Zeitpunkt der ersten Gesuchstellung nicht
-seit mehr als drei Monaten verfallen sind;
-b)
-Laufende Unterhaltsbeiträge.
-6
-Keine Vorschüsse werden gewährt, wenn sich der gewöhnliche Aufenthalt des Kindes im Ausland befindet.
-§ 96
-Anspruchsgrenze
-1
-Vorschüsse werden nur geleistet, wenn das jährliche, steuerbare Einkommen
-a)
-des anspruchberechtigten Kindes 14'000 Franken nicht übersteigt;
-b)
-des Elternteils oder bei Wiederverheiratung seiner Familie, bei der
-das Kind lebt, nach Abzug der bevorschussten Alimente 44'000
-Franken nicht übersteigt;
-c)
-des Elternteils, bei dem das Kind lebt, und jenes der Partnerin oder
-des Partners des Elternteils, nach Abzug der bevorschussten Alimente zusammen 44‘000 Franken nicht übersteigt, und nach dem Steuergesetz1) für den Elternteil der Familientarif zur Anwendung gelangt.
-2
-Der Regierungsrat kann die Einkommensgrenzen entsprechend der Entwicklung der steuerbaren, durchschnittlichen Jahreseinkommen um 10 %
-nach oben oder unten anpassen.
-3
-Entsprechen die Steuerwerte offensichtlich nicht der wirtschaftlichen
-Leistungsfähigkeit der Gesuchstellerin oder des Gesuchstellers, ist auf diese
-abzustellen.
-4
-Keine Vorschüsse werden gewährt, wenn das Kind, der Elternteil oder die
-Familie bei der das Kind lebt, steuerbares Vermögen ausweist.
-§ 97
-Umfang des Vorschusses
-Der Vorschuss entspricht maximal dem gerichtlich, behördlich oder vertraglich festgelegten individuellen Unterhaltsbeitrag, höchstens aber dem
-Durchschnitt der minimalen und maximalen einfachen Waisenrente nach
-dem Bundesgesetz über die Alters- und Hinterlassenenversicherung
-(AHVG)2).
-2
-Regelmässige Teilzahlungen der unterhaltspflichtigen Person werden an
-den Vorschuss angerechnet.
-3
-Ist der Unterhaltsbeitrag noch nicht festgesetzt, so legen die Bevorschussungs- und Inkassostellen den Vorschuss im Rahmen der generellen Begrenzung einheitlich fest.
-1
-
-1)
-2)
-
-30
-
-BGS 614.11.
-SR 831.10.
-
-§ 98
-Verfahren
-1
-Die gesuchstellende Person hat glaubhaft zu machen, dass die Unterhaltsbeiträge nicht im Umfang der möglichen Bevorschussungshöhe einzubringen sind.
-2
-Vorschüsse werden auf Gesuch hin verfügt.
-3
-Die Bevorschussungs- und Inkassostelle überprüft periodisch, ob die Voraussetzungen noch erfüllt sind und hebt die Bevorschussung auf, wenn die
-Voraussetzungen zur Ausrichtung von Vorschüssen nicht mehr erfüllt sind.
-§ 99
-Inkasso in Bevorschussungsfällen
-Die Bevorschussungs- und Inkassostelle treibt die bevorschussten Unterhaltsbeiträge beim Unterhaltsschuldner oder der Unterhaltsschuldnerin
-ein.
-2
-Die Bevorschussungs- und Inkassostelle schöpft alle rechtlichen Möglichkeiten aus und erwirkt Zahlungen, indem sie insbesondere:
-a)
-Rechtshandlungen nach dem Bundesgesetz über die Schuldbetreibung und den Konkurs1) vornimmt;
-b)
-Lohnzessionen und Direktzahlungen geltend macht;
-c)
-Kinderrenten der Sozialversicherungen direkt zusprechen oder
-überweisen lässt;
-d)
-Arrestforderungen von Vorsorgeguthaben nach dem Bundesgesetz
-über die berufliche Vorsorge2) stellt;
-e)
-Sicherheitsleistungen beantragt;
-f)
-Strafanträge wegen Vernachlässigung der Unterstützungspflichten
-stellt.
-3
-Nicht einbringbare Forderungen sind von den Einwohnergemeinden zu
-tragen.
-1
-
-3.5.2. Inkassohilfe
-§ 100 Ziel und Zweck
-Die Inkassohilfe bezweckt, den Unterhaltsanspruch des Kindes und den
-Unterhaltsanspruch geschiedener Ehegatten zu vollstrecken.
-
-1
-
-§ 101 Inkassoaufträge
-Auf Gesuch hin führt die Bevorschussungs- und Inkassostelle in geeigneter Weise auch das Inkasso nicht bevorschusster Kinderalimente und anderer nicht einbringbarer Unterhaltsbeiträge in der Schweiz, die einer unterhaltsberechtigten Person persönlich zustehen.
-2
-Die Bevorschussungs- und Inkassostelle bearbeitet auch Gesuche vom und
-ins Ausland. Der Regierungsrat bestimmt die kantonale Verbindungsstelle.
-1
-
-§ 102 Kostentragung
-Die mit dem Inkassoauftrag zusammenhängenden Vollstreckungs- und
-Verfahrenskosten werden von der unterhaltsberechtigten Person getra-
-
-1
-
-1)
-2)
-
-SR 281.1.
-SR 831.40.
-
-31
-
-831.1
-gen.
-2
-Bei Erwachsenenalimenten wird zur Deckung des Verwaltungsaufwandes
-eine Gebühr von 4% des Inkassoerfolges erhoben. In Härtefällen und aus
-Billigkeitsgründen kann die Gebühr erlassen werden.
-3
-Die Inkassohilfe für Kinderunterhaltsbeiträge erfolgt unentgeltlich.
-§ 103 Einstellung des Inkassoauftrages
-Der Inkassoauftrag wird eingestellt bei Rückzug des Inkassoauftrags und
-bei objektiver Uneinbringlichkeit, in jedem Fall aber ein Jahr nach Eingang
-der letzten Zahlung.
-2
-Ein allfälliger Verlustschein wird der unterhaltsberechtigten Person ausgehändigt, sobald die Betreibungskosten gedeckt sind.
-1
-
-§ 104 Organisation der Alimentenbevorschussung und Inkassohilfe
-1
-Der Kanton gewährt im Namen der Einwohnergemeinden die Hilfeleistung.
-2
-Die mit der Hilfeleistung beauftragte kantonale Stelle hört die kommunalen oder regionalen Sozialorgane an.
-
-4. Unterstützung und Hilfe in Lebens- und Problemlagen
-4.1. Familie, Kinder, Jugend und Alter
-4.1.1. Familie und Kinder
-§ 105 Ziel und Zweck
-1
-Kanton und Einwohnergemeinden garantieren, dass das Kindeswohl bei
-allen Massnahmen, welche Kinder und Jugendliche direkt berühren, vorrangig berücksichtigt und die besonderen Anhörungsrechte für Kinder und
-Jugendliche umgesetzt werden.
-§ 106 Familienberatung
-Die Einwohnergemeinden organisieren die Schwangerschafts-, Säuglings-,
-Ehe- und Familienberatung.
-
-1
-
-§ 107 Förderung familienergänzender Betreuungsangebote
-Die Gemeinden fördern familienergänzende Betreuungsangebote, indem
-sie insbesondere Hilfe leisten:
-a)
-für familien- und schulergänzende Betreuungsangebote, wie Tagesschulen, Mittagstische, Aufgabenhilfe;
-b)
-für familienergänzende Betreuungsangebote wie Spielgruppen,
-Kinderhorte und Kindertagesstätten.
-
-1
-
-32
-
-§ 108 Schulsozialarbeit
-1
-Die Einwohnergemeinden können an den Volksschulen im Rahmen der
-Jugendhilfe für die Schulsozialarbeit sorgen.
-2
-Die Schulsozialarbeit
-a)
-hilft mit, soziale und kulturelle Schwierigkeiten bei der Lebensbewältigung von Schülern und Schülerinnen frühzeitig zu erkennen,
-zu verhindern oder zu bewältigen;
-b)
-interveniert in sozialen Krisensituationen sofort und gezielt.
-3
-Die Schulsozialarbeit arbeitet mit den Kindern und Jugendlichen, Eltern
-betroffener Kinder und Jugendlichen, Lehrpersonen, schul- und jugendpsychologischen und –psychiatrischen Diensten sowie sozialen Diensten
-situativ zusammen.
-§ 109 Kindesschutz
-1
-Die Vormundschaftsbehörden treffen nach dem Zivilgesetzbuch1) die geeigneten Massnahmen zum Schutze des Kindes.
-2
-Die Einwohnergemeinden können ein ausreichendes Angebot von zusätzlichen Massnahmen zum Schutz der Kinder, insbesondere durch spezialisierte Beratungsstellen organisieren. Der Kanton sorgt für die Koordination der Angebote.
-3
-Aufgaben und Verantwortung von Kanton und Einwohnergemeinden im
-Bereich des öffentlich-rechtlichen Kindesschutzes richten sich nach der
-Spezialgesetzgebung.
-§ 110 Pflegekinder
-Der Kanton bewilligt und beaufsichtigt die Aufnahme von unmündigen
-Personen ausserhalb des Elternhauses (Pflegekinder).
-2
-Die Pflegekinderaufsicht erstreckt sich über die Familienpflege, Tagespflege und Heimpflege.
-3
-Die Voraussetzungen der Bewilligung und Aufsicht richten sich nach der
-Verordnung des Bundes über die Aufnahme von Kindern zur Pflege und
-zur Adoption (PAVO)2).
-4
-Vorbehalten bleiben Bestimmungen für Institutionen, die nach diesem
-Gesetz oder der Spezialgesetzgebung einer besonderen Bewilligungspflicht und Aufsicht unterstehen.
-1
-
-§ 111 Versicherung für Pflegekinder
-Pflegekinder in Heim- oder Familienpflege sind angemessen gegen die
-Folgen von Krankheit, Unfall und Haftpflicht zu versichern.
-2
-Für Pflegekinder in Tagespflege ist eine Haftpflichtversicherung abzuschliessen.
-1
-
-4.1.2. Jugend
-§ 112 Ziel und Zweck
-Kanton und Einwohnergemeinden unterstützen die spezifischen Anlie-
-
-1
-
-1)
-2)
-
-SR 210.
-SR 211.222.238.
-
-33
-
-831.1
-gen jüngerer Menschen und sorgen dafür, dass die Angebote zielgerichtet
-koordiniert und die Zusammenarbeit gefördert werden.
-§ 113 Einwohnergemeinden
-1
-Die Einwohnergemeinden können eine Ansprechstelle für Jugendfragen
-bestimmen.
-2
-Sie fördern die Jugendarbeit, Jugendkultur und Partizipation indem sie
-insbesondere:
-a)
-Beiträge leisten;
-b)
-Raum und Infrastruktur zur Verfügung stellen;
-c)
-Beteiligungsmodelle für Kinder und Jugendliche schaffen.
-§ 114 Kanton
-Der Kanton führt eine Anlauf- und Koordinationsstelle für Jugendfragen
-mit dem Ziel
-a)
-Gemeinden, öffentliche und private Institutionen fachlich zu beraten;
-b)
-Institutionen und Aktivitäten von Kindern und Jugendlichen zu unterstützen;
-c)
-Projekte der Jugendarbeit fachlich zu begleiten;
-d)
-Projekte der Jugendkultur zu unterstützen;
-e)
-die Partizipation von Kindern und Jugendlichen zu fördern.
-
-1
-
-§ 115 Finanzierung
-Die Einwohnergemeinden legen fest, in welchem Umfang Beiträge ausgerichtet und Raum und Infrastrukturen zur Verfügung gestellt werden.
-2
-Kantonale Beiträge sind subsidiär. Sofern die Voraussetzungen gegeben
-sind, richtet der Kanton aus den Erträgen staatlicher Fonds Beiträge aus.
-3
-Die Beiträge können einseitig oder vertraglich an Bedingungen geknüpft,
-mit Auflagen oder mit einer Leistungsvereinbarung verbunden werden.
-1
-
-4.1.3. Alter
-§ 116 Ziel und Zweck
-1
-Kanton und Einwohnergemeinden unterstützen die spezifischen Anliegen älterer Menschen und sorgen dafür, dass die Angebote zielgerichtet
-koordiniert und die Zusammenarbeit gefördert werden.
-§ 117 Einwohnergemeinden
-Die Einwohnergemeinden können eine Ansprechstelle für Altersfragen
-bestimmen.
-2
-Sie fördern Projekte zum Alter, zur Alterskultur und -partizipation, indem
-sie
-a)
-Beiträge leisten;
-b)
-Raum und Infrastruktur zur Verfügung stellen;
-c)
-Kompetenzzentren für ältere Menschen schaffen.
-1
-
-34
-
-§ 118 Kanton
-1
-Der Kanton führt eine Koordinationsstelle mit dem Ziel
-a)
-Gemeinden, öffentliche und private Institutionen fachlich zu beraten;
-b)
-Institutionen und Aktivitäten von älteren Menschen zu unterstützen;
-c)
-Projekte zum Alter, zur Alterskultur und -partizipation zu begleiten
-und zu fördern.
-§ 119 Finanzierung
-1
-Die Einwohnergemeinden legen fest, in welchem Umfang Beiträge ausgerichtet und Raum und Infrastrukturen zur Verfügung gestellt werden.
-2
-Kantonale Beiträge sind subsidiär. Sofern die Voraussetzungen gegeben
-sind, richtet der Kanton aus den Erträgen staatlicher Fonds Beiträge aus.
-3
-Die Beiträge können einseitig oder vertraglich an Bedingungen geknüpft,
-mit Auflagen oder mit einer Leistungsvereinbarung verbunden werden.
-
-4.2. Integration der ausländischen Wohnbevölkerung
-§ 120 Ziel und Zweck
-1
-Integration bezweckt , zwischen schweizerischen Staatsangehörigen und
-ausländischen Staatsangehörigen mit rechtmässig und auf Dauer geregeltem Aufenthaltsstatus
-a)
-ein friedliches, von gegenseitigem Respekt geprägtes Verständnis
-und Zusammenleben zu ermöglichen;
-b)
-gleichberechtigte Teilhabe und Mitverantwortung am wirtschaftlichen, sozialen und kulturellen Leben der Gesellschaft zu bewirken.
-2
-Integration verlangt von den ausländischen Staatsangehörigen, dass sie
-a)
-die geltenden Grundwerte und die demokratisch-rechtsstaatliche
-Ordnung der Schweiz anerkennen;
-b)
-bereit und gewillt sind, sich in die Gesellschaft der Schweiz einzugliedern, indem sie insbesondere die deutsche Sprache erlernen,
-am Bildungsangebot und dem Wirtschafts- und Arbeitsleben teilnehmen und sich mit der geltenden Kultur auseinandersetzen.
-3
-Integration verlangt von den schweizerischen Staatsangehörigen, dass sie
-sich mit andern Kulturen auseinandersetzen und die Eingliederung von
-ausländischen Staatsangehörigen unterstützen.
-§ 121 Einwohnergemeinden
-Die Einwohnergemeinden können eine Ansprechstelle für Integrationsfragen bestimmen.
-2
-Sie fördern die Integration, indem sie insbesondere
-a)
-ausländische Staatsangehörige mit der deutschen Sprache und den
-örtlichen Lebensbedingungen vertraut machen;
-b)
-Projektbeiträge leisten;
-c)
-Raum und Infrastruktur zur Verfügung stellen;
-d)
-die Partizipation der ausländischen Bevölkerung fördern.
-1
-
-35
-
-831.1
-§ 122 Kanton
-1
-Der Kanton führt eine Anlauf- und Koordinationsstelle für Integration
-und gegen Rassismus mit dem Ziel
-a)
-die deutsche Sprache und die Mehrsprachigkeit zur Integration an
-Schulen zu fördern;
-b)
-Sprach- und Integrationskurse für ausländische Staatsangehörige zu
-unterstützen;
-c)
-den interkulturellen und interreligiösen Dialog zu fördern, um das
-gegenseitige Verständnis zwischen schweizerischer und ausländischer Bevölkerung zu verbessern;
-d)
-Institutionen und Aktivitäten von und für ausländische Staatsangehörige zu unterstützen;
-e)
-jegliche Formen von Diskriminierung und Fremdenfeindlichkeit zu
-verhindern und zu bekämpfen;
-f)
-auf die Einbürgerung vorzubereiten.
-§ 123 Verpflichtung zu Sprach- und Integrationskursen
-Die Erteilung einer neuen Aufenthaltsbewilligung kann mit der Bedingung verbunden werden, dass Sprach- oder Integrationskurse besucht
-werden. Diese Bedingung gilt auch für Bewilligungsverfahren im Rahmen
-des Familiennachzuges.
-2
-Ausländische Staatsangehörige, die bereits im Kanton wohnen, können
-zu Sprach- oder Integrationskursen verpflichtet werden, wenn sie Leistungen der interinstitutionellen Zusammenarbeit oder Sozialhilfe beziehen.
-1
-
-§ 124 Finanzierung
-Der Kanton und die Einwohnergemeinden gewähren für die Integration
-finanzielle Beiträge.
-2
-Die Beiträge können einseitig oder vertraglich an Bedingungen geknüpft,
-mit Auflagen oder mit einer Leistungsvereinbarung verbunden werden.
-1
-
-4.3. Wohnen und Miete
-§ 125 Preisgünstiger Wohnraum
-1
-Die Förderung von Wohnraum für Haushalte mit geringem Einkommen
-sowie des Zugangs zu Wohneigentum, insbesondere im Interesse von Familien, allein erziehenden Personen, Menschen mit Behinderungen, bedürftigen älteren Menschen und Personen in Ausbildung, richtet sich nach den
-Bestimmungen des Bundesgesetzes über die Förderung von preisgünstigem Wohnraum1).
-§ 126* …
-
-1)
-
-36
-
-SR 842.
-
-4.4. Arbeitslosenhilfe und Arbeitsvermittlung
-§ 127
-
-Zusätzliche arbeitsmarktliche Massnahmen und öffentliche Arbeitsvermittlung
-1
-Wenn besondere regionale oder kommunale Interessen vorliegen, können die Einwohnergemeinden die Arbeitsvermittlung der Arbeitslosenversicherung ergänzend unterstützen und weitere arbeitsmarktliche Massnahmen treffen, die nicht oder nur teilweise von der Arbeitslosenversicherung mit getragen werden.
-2
-Die Einwohnergemeinden können zu diesem Zweck
-a)
-die Ergänzungsmassnahmen selber treffen;
-b)
-Subventionen an Trägerschaften von Arbeitsvermittlungen und arbeitsmarktlichen Massnahmen gewähren;
-c)
-Kosten für die Arbeitsvermittlung und Kosten und Entschädigungen
-aus arbeitsmarktlichen Massnahmen, welche betroffene Personen
-nicht oder nur teilweise bezahlen können, als Sozialhilfeleistung
-verrechnen.
-§ 128 Private Arbeitsvermittlung und Personalverleih
-Der Regierungsrat regelt die Aufsicht über die im Kanton tätigen privaten Arbeitsvermittlungs- und Personalverleihunternehmungen. Er bezeichnet die Behörde, bei der das Bewilligungsgesuch einzureichen sowie die
-Stelle, bei der eine zu leistende Kaution zu hinterlegen ist.
-
-1
-
-4.5. Opferhilfe
-§ 129 Ziel und Zweck
-1
-Die Opferhilfe bezweckt die Hilfestellung für Menschen, die als Opfer
-einer Straftat in ihrer körperlichen, psychischen oder sexuellen Integrität
-unmittelbar beeinträchtigt wurden.
-2
-Die Opferhilfe umfasst Soforthilfe, längerfristige Hilfe, Entschädigung
-und Genugtuung sowie Schutz des Opfers und Wahrung seiner Rechte im
-Strafverfahren.
-3
-Die Massnahmen und Leistungen der Opferhilfe sowie die Zuständigkeit
-des Kantons richten sich nach dem Bundesgesetz über die Hilfe an Opfer
-von Straftaten (Opferhilfegesetz; OHG)1).
-§ 130 Beratungsstellen der Opferhilfe
-Der Kanton sorgt für eine oder mehrere fachlich selbständige öffentliche
-oder private Beratungsstellen.
-2
-Die vom Opfer gewählte Beratungsstelle ist zur Beratung und Hilfeleistung verpflichtet und bleibt so lange verantwortlich, bis eine andere Stelle
-die Beratung übernimmt.
-3
-Die Beratungsstellen geben andern anerkannten Beratungsstellen auf
-Anfrage Auskunft, ob eine Person von ihnen betreut wird. Die Auskunftsund Schweigepflicht richtet sich dabei nach dem Bundesgesetz über die
-1
-
-1)
-
-SR 312.5.
-
-37
-
-831.1
-Hilfe an Opfer von Straftaten.
-§ 131 Soforthilfe und längerfristige Hilfe
-1
-Die Soforthilfe wird unmittelbar nach der Straftat oder bei akut aufbrechenden Spätfolgen unentgeltlich und zeitlich befristet geleistet. Sie umfasst Erstberatung, Notfallunterbringung, Vermittlung von spezialisierten
-Diensten und Geldleistungen.
-2
-Die längerfristige Hilfe erfolgt subsidiär sowie bedarfsabhängig und wird
-geleistet, solange sie notwendig ist. Sie umfasst Beratungen, Abklärungen
-und Behandlungen. Darunter fallen insbesondere medizinische, therapeutische, soziale und rechtliche Hilfestellungen.
-§ 132 Entschädigung und Genugtuung
-Kann die Täterschaft die Entschädigung und Genugtuung nicht leisten,
-setzt das Departement die Beträge oder Vorschüsse fest und richtet sie aus.
-2
-Ein Entschädigungsvorschuss wird an die Schlussentschädigung angerechnet.
-1
-
-§ 133 Inkasso bei der Täterschaft (Regress)
-Leistet der Kanton eine Entschädigung oder Genugtuung, macht das Departement die Ansprüche des Kantons gegenüber der Täterschaft geltend.
-2
-Der Kanton verzichtet von Amtes wegen darauf, seine Ansprüche gegenüber der Täterschaft geltend zu machen, wenn glaubhaft nachgewiesen
-ist, dass der Verzicht für deren Wiedereingliederung notwendig ist.
-1
-
-§ 134 Schutz und Rechte des Opfers im Strafverfahren
-Schutz und Rechte des Opfers im Strafverfahren richten sich nach der
-Bundesgesetzgebung und der kantonalen Strafprozessordnung.
-
-1
-
-4.6. Suchthilfe
-§ 135 Ziel und Zweck
-1
-Einwohnergemeinden und Kanton
-a)
-fördern eine suchtarme Lebensweise, die auch befähigt, sinnvoll und
-vernünftig mit Suchtmitteln umzugehen;
-b)
-bauen eine Suchthilfe auf, welche Abhängigkeiten vorbeugt und
-süchtig machende Einflüsse eindämmt;
-c)
-sorgen dafür, dass die individuellen, sozialen und gesundheitlichen
-Auswirkungen des Suchtmittelmissbrauchs vermindert werden.
-§ 136 Einwohnergemeinden
-Die Einwohnergemeinden sorgen dafür, dass
-a)
-ambulante Suchthilfe angeboten wird mit
-1.
-Beratungs- und Unterstützungsangeboten für suchtgefährdete Menschen,
-2.
-flankierenden Massnahmen, insbesondere niederschwelligen
-Angeboten, welche Schaden und Risiken der Sucht mindern;
-b)
-teilstationäre und stationäre Suchthilfe angeboten wird, welche
-1
-
-38
-
-suchtkranke Menschen behandelt und therapiert.
-§ 137 Kanton
-1
-Der Kanton führt eine Anlauf- und Koordinationsstelle für Suchthilfe mit
-dem Ziel
-a)
-Gemeinden, öffentliche und private Institutionen zu beraten;
-b)
-Institutionen und Aktivitäten der Suchthilfe zu unterstützen;
-c)
-Projekte der Suchthilfe fachlich begleiten und zu unterstützen.
-2
-Suchtmittelabhängige Personen können nach den Bestimmungen über
-die fürsorgerische Freiheitsentziehung1) zwangshospitalisiert oder in eine
-geeignete Institution eingewiesen werden.
-§ 138 Finanzierung
-1
-Die Einwohnergemeinden
-a)
-gewähren Subventionen an Beratungsinstitutionen, ambulante
-Dienste und Projekte, die im Rahmen der Sozialplanung eine anerkannte Suchthilfe anbieten und über eine Bewilligung des Departementes verfügen;
-b)
-verrechnen Kosten für den stationären Aufenthalt, welche betroffene Personen nicht oder nur teilweise bezahlen können, als Sozialhilfeleistung.
-
-4.7. Menschen mit einer Behinderung
-§ 139 Ziel und Zweck
-1
-Kanton und Gemeinden sorgen dafür, dass Benachteiligungen von Menschen mit Behinderungen beseitigt oder verringert werden. Sie treffen in
-ihren Zuständigkeitsbereichen gestützt auf das Behindertengleichstellungsgesetz des Bundes2) Massnahmen, um Benachteiligungen von Menschen mit Behinderungen zu verringern oder zu beseitigen.
-2
-Kanton und Gemeinden ermöglichen, dass erwachsene Menschen mit
-einer Behinderung in privaten und öffentlich-rechtlichen Institutionen und
-Heimen diejenigen Leistungen erhalten, die ihrer besonderen Situation
-angepasst sind.
-§ 140 Früherfassung und Sonderschulung für Kinder und Jugendliche
-Das Volksschulgesetz3) regelt die Massnahmen für die Schulung und die
-behinderungsbedingten Internatsaufenthalte von Kindern und Jugendlichen mit Behinderungen sowie die Früherfassung von vorschulpflichtigen
-Kindern.
-1
-
-§ 141
-
-Geschützte Werkstätten, Wohnheime und Tagesstätten für Erwachsene
-1
-Der Kanton sichert Menschen mit Behinderungen in Ergänzung der nach
-§ 9 vorbehaltenen Leistungen mit Betreuungszulagen den Besuch und
-1)
-2)
-3)
-
-SR 210; BGS 211.1.
-SR 151.3.
-BGS 413.111.
-
-39
-
-831.1
-Aufenthalt in geschützten Werkstätten, Wohnheimen und Tagesstätten.
-2
-Die Betreuungszulagen für Menschen mit Behinderungen sind keine Sozialhilfeleistungen.
-3
-Als Menschen mit Behinderung gelten Personen, deren Behinderung nach
-der Invalidenversicherungsgesetzgebung1) des Bundes einen Leistungsanspruch begründet sowie Personen im Rentenalter der AHV, die im Zeitpunkt des Heimeintritts einen Anspruch auf eine Rente der Invalidenversicherung gehabt haben.
-
-4.8. Pflege
-§ 142 Ziel und Zweck
-1
-Die Einwohnergemeinden sorgen dafür, dass
-a)
-ambulante und teilstationäre Dienste geführt werden, mit dem Ziel
-1.
-die selbständige Lebensführung von betagten und behinderten, sowie kranken und rekonvaleszenten Menschen in ihrer
-gewohnten Umgebung zu unterstützen und zu fördern,
-2.
-die Familien- und Nachbarschaftshilfe zu unterstützen,
-3.
-die Pflege in Heimen, Wohngemeinschaften und andern Institutionen der Langzeitpflege zu ergänzen und zu entlasten;
-b)
-Heime für pflegebedürftige Personen betrieben werden, mit dem
-Ziel, den Bewohnern und Bewohnerinnen ein ihrer Persönlichkeit
-und ihrem Gesundheitszustand entsprechendes normales und aktives Leben zu ermöglichen.
-§ 143 Ambulante Dienste
-Zur Grundversorgung gehören folgende Basisdienste
-a)
-Grundpflege und Behandlungspflege;
-b)
-Haushilfe.
-2
-Ergänzende Dienste können sein:
-a)
-Mahlzeitendienst;
-b)
-Transportdienst;
-c)
-Begleit- und Betreuungsdienst;
-d)
-Entlastungs- und Vermittlungsdienst;
-e)
-weitere Dienst- und Sachleistungen.
-3
-Auf die Basisdienste hat Anspruch, wer in seiner Selbsthilfe oder Autonomie eingeschränkt ist oder medizinisch behandelt werden muss.
-1
-
-§ 144 Stationäre Pflege
-Die Einwohnergemeinden sichern pflegebedürftigen Personen in Ergänzung der nach § 9 vorbehaltenen Leistungen mit Betreuungszulagen den
-Besuch und den Aufenthalt in Pflegeheimen.
-2
-Die Betreuungszulagen für Menschen in Pflegeheimen sind Sozialhilfeleistungen
-3
-Als Pflegeheime gelten Institutionen, für den dauernden Aufenthalt von
-1
-
-1)
-
-40
-
-SR 831.20.
-
-pflegebedürftigen Personen, deren Pflege und Betreuung nicht von der
-Invalidenversicherung oder vom Kanton gestützt auf § 141 mitfinanziert
-werden.
-
-4.9. Bestattung
-§ 145 Ziel und Zweck
-1
-Die Einwohnergemeinden gewährleisten eine würdige Bestattung.
-§ 146 Einwohnergemeinden
-Die Einwohnergemeinden
-a)
-sorgen für geeignete Bestattungsanlagen;
-b)
-ermöglichen unterschiedliche Bestattungsarten;
-c)
-gewährleisten grundsätzlich eine Mindestgrabesruhe von 20 Jahren;
-d)
-erlassen ein Bestattungs- und Friedhofreglement;
-2
-Bestattungen dürfen erst erfolgen, wenn
-a)
-ein Arzt oder eine Ärztin den Tod festgestellt hat;
-b)
-nach dem Hinschied mindestens 48 Stunden verstrichen sind.
-3
-Eine Exhumierung erdbestatteter Personen ist von einem Organ der Einwohnergemeinde zu bewilligen.
-1
-
-5. Sozialhilfe
-5.1. Grundsätze
-§ 147 Ziel und Zweck
-1
-Die Einwohnergemeinden richten die Sozialhilfe an Personen aus, die sich
-in einer sozialen Notlage befinden; sie sind zur wirksamen Hilfeleistung
-verpflichtet.
-2
-Sozialhilfe bezweckt die Existenzsicherung, fördert die wirtschaftliche
-und persönliche Selbständigkeit und unterstützt die berufliche und gesellschaftliche Integration.
-3
-Vorbehalten bleiben die einschränkenden Bestimmungen dieses Gesetzes
-über asyl- und schutzsuchende Personen ohne Aufenthaltsbewilligung,
-über vorläufig aufgenommene Personen sowie über Personen mit einem
-rechtskräftigen Nichteintretensentscheid.
-§ 148 Individualisierung und Gegenleistung
-Sozialhilfe wird auf der Basis einer individuellen Zielvereinbarung (Hilfeplan) gewährt und berücksichtigt angemessen die persönlichen Verhältnisse.
-
-1
-
-41
-
-831.1
-2
-
-Sozialhilfe setzt aktive Mitwirkung der hilfesuchenden Person voraus und
-beruht auf dem Prinzip der Gegenleistung. Sie kann an Bedingungen und
-Auflagen gebunden werden, insbesondere darauf
-a)
-aktiv eine Arbeitsstelle zu suchen und zumutbare Arbeit anzunehmen;
-b)
-an Sprach-, Fort- und Weiterbildungskursen teilzunehmen;
-c)
-sich an der Familienarbeit und Freiwilligenarbeit zu beteiligen;
-d)
-Beratungsstellen aufzusuchen und sich notwendigen Behandlungen
-zu unterziehen;
-e)
-die Geldleistung für einen bestimmten Zweck zu verwenden.
-3
-Eigen- und Gegenleistungen sind bei der Bemessung der Geldleistungen
-angemessen zu berücksichtigen.
-
-5.2. Massnahmen und Leistungen
-§ 149 Dienstleistungen
-1
-Präventive und persönliche Hilfen sind für hilfesuchende Personen unentgeltlich; dazu gehören auch Integrationsangebote, wie Qualifizierungsprogramme, Integrationshilfen in den Arbeitsmarkt und Beschäftigungsprogramme.
-§ 150 Sach- und Geldleistungen
-Sachleistungen werden entsprechend den Vorgaben des Hilfeplanes angeboten.
-2
-Die Geldleistungen decken den Grundbedarf für den Lebensunterhalt
-und ermöglichen der hilfesuchenden Person die Teilnahme am sozialen
-Leben. Vorbehalten bleiben Kürzungen oder Einstellungen der Leistung.
-3
-Geldleistungen dürfen weder gepfändet noch abgetreten noch mit Gegenforderungen der Gemeinde verrechnet oder zur Bezahlung von Schulden verwendet werden.
-1
-
-§ 151
-
-Massnahmen aus Strafrecht, Vormundschaftsrecht und Verhaltensauffälligkeit
-1
-Vormundschaftliche Massnahmen, einschliesslich Kindesschutzmassnahmen, sowie Betreuungsmassnahmen und Heimaufenthalte von verhaltensauffälligen Menschen ohne IV-Anspruch gelten unter Vorbehalt der
-Spezialgesetzgebung als Sozialhilfeleistung.
-2
-Die Kosten für den Strafvollzug und strafrechtliche Massnahmen werden
-vom Kanton getragen.
-§ 152 Richtlinien für die Bemessung
-Die Bemessung der Sozialhilfeleistungen richtet sich grundsätzlich nach
-den Richtlinien der Schweizerischen Konferenz für öffentliche Sozialhilfe
-(SKOS-Richtlinien).
-2
-Der Regierungsrat kann Ausnahmen von der generellen Anwendbarkeit
-der SKOS-Richtlinien festlegen.
-1
-
-42
-
-§ 153 Abtretung von Ansprüchen und Sicherstellung
-1
-Geldleistungen sind davon abhängig zu machen, dass die hilfesuchende
-Person vermögensrechtliche Ansprüche abtritt, soweit sie nicht von Gesetzes wegen übergehen, oder soweit realisierbare Vermögenswerte sich
-nicht grundpfandlich oder anders sicherstellen lassen.
-2
-Sozialhilfeleistungen, die als Vorschuss im Hinblick auf Leistungen einer
-Sozialversicherung, einer Privatversicherung, haftpflichtiger Dritter und
-anderer Dritter gewährt werden, sind zurückzuerstatten, sobald diese
-Drittleistung ausgerichtet wird. Das vorschussleistende Gemeinwesen hat
-beim Dritten die direkte Auszahlung zu verlangen.
-§ 154 Unterhaltspflicht- und Verwandtenunterstützungspflicht
-Die Einwohnergemeinde prüft das Vorliegen von Ansprüchen aus der
-Unterhaltspflicht der Eltern und setzt sie durch, indem sie mit pflichtigen
-Personen eine Vereinbarung über Art und Umfang der Leistung trifft oder
-die erforderlichen zivilprozessualen Massnahmen ergreift.
-2
-Der Kanton prüft Ansprüche aus der Unterstützungspflicht der Verwandten und setzt sie durch, indem er mit pflichtigen Personen eine Vereinbarung trifft oder die erforderlichen zivilprozessualen Massnahmen ergreift.
-1
-
-5.3. Leistungen bei Asyl
-§ 155
-
-Aufnahme und Zuweisung von asyl- und schutzsuchenden Personen
-1
-Der Kanton nimmt vom Bund zugewiesene asyl- und schutzsuchende Personen in regionalen Asylzentren auf und macht sie mit den elementaren
-Grundlagen unserer Sprache, unseres Rechtssystems und unserer Lebensweise vertraut.
-2
-Die Einwohnergemeinden nehmen die vom Kanton aus den Asylzentren
-zugewiesenen asyl- und schutzsuchenden Personen auf. Der Kanton sorgt
-im Verhältnis zu den Einwohnerzahlen für eine gleichmässige Verteilung
-3
-Die Einwohnergemeinden betreuen und unterstützen asyl- und schutzsuchende Personen, soweit diese ihren Unterhalt nicht eigenständig bestreiten können.
-§ 156
-
-Sozialhilfeleistungen an asyl- und schutzsuchende Personen ohne
-Aufenthaltsbewilligung
-1
-Die Sozialhilfe an asyl- und schutzsuchende Personen ohne Aufenthaltsbewilligung sowie an vorläufig aufgenommene Personen richtet sich im
-Rahmen der vom Bund gewährten Beiträge nach den Bestimmungen des
-Bundesrechts1). Der Regierungsrat erlässt Richtlinien über die Leistungen.
-2
-Der Kanton vergütet die Aufwendungen der Einwohnergemeinden und
-entrichtet ihnen einen Pauschalbeitrag an die Verwaltungskosten.
-§ 157
-
-Sozialhilfeleistungen an schutzsuchende Personen mit Aufenthaltsbewilligung und an Flüchtlinge
-1
-Die Sozialhilfe an schutzsuchende Personen mit Aufenthaltsbewilligung
-1)
-
-SR 142.31.
-
-43
-
-831.1
-sowie an Flüchtlinge wird nach den Bestimmungen über die Sozialhilfe
-gewährt.
-
-5.4. Leistungen an Personen mit illegalem Aufenthalt
-§ 158 Illegaler Aufenthalt
-1
-Personen mit illegalem Aufenthalt, insbesondere auch Personen mit einem rechtskräftigen Nichteintretensentscheid, werden in Notlage nur im
-Rahmen einer Nothilfe unterstützt.
-2
-Die Notlage muss glaubwürdig nachgewiesen werden.
-
-6. Rechtsschutz
-§ 159 Rechtsmittel im Allgemeinen
-1
-Der Rechtsschutz richtet sich nach dem Gesetz über die Gerichtsorganisation1) und dem Verwaltungsrechtspflegegesetz2), sofern nicht Bundesrecht
-anwendbar ist oder dieses Gesetz nichts anderes bestimmt.
-2
-Gegen erstinstanzliche Verfügungen der Behörden der Einwohnergemeinden und der Sozialregionen kann innert zehn Tagen beim Departement Beschwerde geführt werden.
-3
-Gegen Verfügungen des Departementes und Entscheide des Verwaltungsrates der Ausgleichskasse ist die Beschwerde an das Verwaltungsgericht zulässig.
-§ 160 Rechtsmittel bei Sozialversicherungen und Ergänzungsleistungen
-Gegen Verfügungen der Sozialversicherungsträger, die gestützt auf das
-Sozialversicherungsrecht des Bundes und das ELG ergehen, kann nach den
-Vorschriften des Bundesgesetzes über den allgemeinen Teil des Sozialversicherungsrechts (ATSG)3) und der Spezialgesetzgebung des Bundes ein
-Rechtsmittel erhoben werden; davon ausgenommen sind prozess- und
-verfahrensleitende Verfügungen.
-2
-Auf Verfügungen der Sozialversicherungsträger über die Kinderzulagen
-nach kantonalem Recht und über die Prämienverbilligungen nach KVG
-sind die Bestimmungen des ATSG4) sinngemäss anwendbar.
-3
-Gegen Einspracheentscheide und verfahrensleitende Verfügungen der
-Sozialversicherungsträger kann beim Versicherungsgericht Beschwerde
-geführt werden.
-1
-
-§ 161 Schiedsgerichte
-Der Kantonsrat setzt die Schiedsgerichte für Streitigkeiten nach Artikel 26
-IVG5) Artikel 89 KVG6), Artikel 57 UVG1) und Artikel 27 MVG2) ein. Er be1
-
-1)
-2)
-3)
-4)
-5)
-6)
-
-44
-
-BGS 125.12.
-BGS 124.11.
-SR 830.1.
-SR 830.1.
-SR 831.20.
-SR 832.10.
-
-zeichnet für alle Schiedsgerichte einen gemeinsamen Obmann und ein
-gemeinsames Sekretariat. Er bestimmt das Verfahren und die Organisation.
-§ 162* …
-§ 163* …
-
-7. Sanktionen
-7.1. Massnahmen
-§ 164 Rückerstattung unrechtmässiger Leistungen
-1
-Unrechtmässig erwirkte Geldleistungen sind zurückzuerstatten. Für die
-Kinderzulagen gelten die Bestimmungen des ATSG3) sinngemäss.
-2
-Geldleistungen, die trotz festgelegter Bedingungen und Auflagen und
-nach Mahnung zweckwidrig verwendet werden, sind zurückzuerstatten.
-3
-Die Rückerstattung minimaler Beiträge kann ausgeschlossen werden.
-4
-In Härtefällen und aus Billigkeitsgründen kann die Rückerstattung auf
-Gesuch hin ganz oder teilweise erlassen werden.
-§ 165
-
-Verweigerung, Kürzung oder Einstellung einer Dienstleistung
-oder Sozialleistung
-1
-Eine Dienstleistung oder Sozialleistung kann befristet verweigert, gekürzt
-oder in schweren Fällen eingestellt werden, wenn die Verpflichtungen
-nach § 17 in unentschuldbarer Weise missachtet werden. Die betroffene
-Person muss vorher schriftlich auf die Rechtsfolgen hingewiesen werden.
-§ 166 Entzug einer Bewilligung
-1
-Eine Bewilligung kann entschädigungslos entzogen werden, wenn die
-vorgegebenen Bedingungen und Auflagen missachtet werden.
-§ 167 Abschiebeverbot
-1
-Personen, welche um eine Sozialleistung nachsuchen, dürfen weder aktiv
-noch passiv veranlasst werden, die Einwohnergemeinde zu verlassen oder
-daran gehindert werden, in eine andere Einwohnergemeinde zu ziehen.
-2
-Verstösst eine Einwohnergemeinde gegen dieses Verbot, hat sie die Kosten während längstens fünf Jahren zu tragen.
-§ 168 Ersatzvornahme
-1
-Erfüllen die Einwohnergemeinden ihre sozialen Aufgaben nicht oder
-ungenügend, sorgt der Regierungsrat dafür, dass die Aufgabe erfüllt wird.
-2
-Der Regierungsrat kann zu diesem Zweck verbindliche Rahmenbedingungen und Qualitätsstandards festlegen, Leistungsaufträge an Dritte erteilen
-1)
-2)
-3)
-
-SR 832.20.
-SR 833.1.
-SR 830.1.
-
-45
-
-831.1
-und private oder öffentliche Institutionen zulasten der Einwohnergemeinden beauftragen.
-3
-Verweigert eine Einwohnergemeinde die rechtzeitige notwendige individuelle Not-, Notfall-, Soforthilfe oder allgemeine Hilfeleistung, sorgt das
-Departement zulasten der Einwohnergemeinde für die erforderliche Hilfe.
-§ 169 Zuweisung zu einer Sozialregion
-Erbringen Einwohnergemeinden fünf Jahre nach Inkrafttreten dieses
-Gesetzes die zugewiesenen Aufgaben der Sozialhilfe, der interinstitutionellen Zusammenarbeit oder des Vormundschaftsrechtes noch nicht in
-einer Sozialregion, legt der Regierungsrat die Sozialregion fest oder weist
-Einwohnergemeinden einer bestehenden Sozialregion zu.
-
-1
-
-7.2. Strafen
-§ 170 Strafbestimmungen nach kantonalem Recht
-1
-Mit Busse bis zu 10’000 Franken wird bestraft, wer
-a)
-durch unwahre oder unvollständige Angaben oder in anderer Weise
-für sich oder einen anderen eine Leistung auf Grund dieses Gesetzes
-erwirkt, die ihm nicht zukommt;
-b)
-sich durch unwahre oder unvollständige Angaben oder in anderer
-Weise der Beitragspflicht ganz oder teilweise entzieht;
-c)
-als Arbeitgeber einem Arbeitnehmer Beiträge vom Lohn ab zieht, sie
-indessen dem vorgesehenen Zwecke entfremdet;
-d)
-die Schweigepflicht verletzt oder bei der Durchführung dieses Gesetzes seine Stellung als Organ oder Funktionär zum Nachteil Dritter
-oder zum eigenen Vorteil missbraucht;
-e)
-als Revisor oder Revisionsgehilfe die ihm bei der Durchführung einer
-Revision bzw. Kontrolle oder bei Abfassung oder Erstattung des Revisions- bzw. Kontrollberichtes obliegenden Pflichten in grober Weise verletzt;
-f)
-die Auskunftspflicht verletzt, indem er wissentlich unwahre Auskunft erteilt oder die Auskunft verweigert;
-g)
-sich einer von der zuständigen Stelle angeordneten Kontrolle widersetzt oder diese auf andere Weise verunmöglicht;
-h)
-die vorgeschriebenen Formulare absichtlich nicht oder nicht wahrheitsgetreu ausfüllt.
-§ 171 Strafbestimmungen nach Bundesrecht
-1
-Die Strafbestimmungen des Bundesrechtes bleiben vorbehalten, insbesondere die mit einer höheren Strafe bedrohten Verbrechen oder Vergehen des Strafgesetzbuches1) und die Bestimmungen des Sozialversicherungsrechtes des Bundes.
-
-1)
-
-46
-
-SR 311.0.
-
-8. Schlussbestimmungen
-§ 172 Verteilschlüssel Ergänzungsleistungen
-1
-Der prozentuale Verteilschlüssel für die Kosten der Ergänzungsleistungen
-(EL) zwischen Kanton und der Gesamtheit der Einwohnergemeinden wird
-aufgrund des Durchschnittsergebnisses der zwei seit dem Inkrafttreten
-dieses Gesetzes vorausgehenden Jahresabrechnungen von Bund und Kanton wie folgt festgelegt:
-a)
-Der EL-Anteil des Kantons und der Gesamtheit der Einwohnergemeinden wird nach den revidierten und vom Regierungsrat genehmigten Ausgleichsrechnungen nach dem Gesetz über die Aufgabenreform "soziale Sicherheit" vom 7. Juni 19981) berechnet.
-b)
-Das Ergebnis nach Buchstabe a wird korrigiert, indem
-1.
-Die vom Regierungsrat festgelegten Verwaltungskosten, welche die Einwohnergemeinden dem Kanton bisher für den Lastenausgleich Sozialhilfe, die Alimentenbevorschussung und
-das Alimenteninkasso sowie den Vollzug der Prämienverbilligung bezahlten, vom EL-Anteil des Kantons abgezogen und
-dem Anteil der Einwohnergemeinden zugeschlagen werden.
-2.
-Die bisher von den Einwohnergemeinden über die Sozialhilfe
-bezahlten und neu vom Kanton zu tragenden Kosten für
-strafrechtliche Massnahmen nach § 151 dieses Gesetzes vom
-EL-Anteil des Kantons abgezogen und dem EL-Anteil der Einwohnergemeinden zugeschlagen werden.
-3.
-Die bisherigen Beiträge des Bundes zur Förderung der Altershilfe nach Artikel 101bis des Bundesgesetzes über die Altersund Hinterlassenenversicherung (AHVG) vom 20. Dezember
-19462) an die Pflege zu Hause mit Inkrafttreten der Neugestaltung des Finanzausgleichs und der Aufgaben zwischen Bund
-und Kantonen (NFA) vom EL-Anteil der Einwohnergemeinden
-abgezogen und dem EL-Anteil des Kantons zugeschlagen
-werden.
-4.
-Die Auswirkungen der Heimfinanzierung nach § 82 Absatz 2
-Buchstabe b zwischen dem Kanton und der Gesamtheit der
-Einwohnergemeinden kostenneutral berücksichtigt werden.
-5.*
-Die Auswirkungen der Ergänzungsleistungen für Familien
-nach §§ 85bis ff. für die Gesamtheit der Einwohnergemeinden
-kostenneutral berücksichtigt werden.
-§ 173 Sozialverordnung
-Der Regierungsrat regelt den Vollzug in einer Sozialverordnung. Er erlässt
-insbesondere die Einführungs- und Vollzugsbestimmungen zu den bundesrechtlichen Bestimmungen über die soziale Sicherheit nach § 2 Absatz 1.
-
-1
-
-§ 174 Änderung bestehender Gesetze
-Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
-
-1
-
-1)
-2)
-
-BGS 131.81.
-SR 831.10.
-
-47
-
-831.1
-§ 175 Änderung von Verordnungen des Kantonsrates
-1
-Die Änderungen wurden im entsprechenden Erlass nachgeführt.
-§ 176 Aufhebung bisherigen Rechts
-Alle diesem Gesetz widersprechenden Bestimmungen sind aufgehoben,
-insbesondere
-a)
-das Gesetz über die Aufgabenreform "soziale Sicherheit" Kanton
-und Einwohnergemeinden1);
-b)
-die Verordnung zum Bundesgesetz über die Krankenversicherung2);
-c)
-das Einführungsgesetz zu den Bundesgesetzen über die Alters- und
-Hinterlassenenversicherung und über die Invalidenversicherung (EG
-AHV/IV - SO)3);
-d)
-das Gesetz über die Ergänzungsleistungen zur Alters- und Hinterlassenen- und Invalidenversicherung4);
-e)
-die Verordnung zur Einführung des Opferhilfegesetzes5)
-f)
-das Kinderzulagengesetz6)
-g)
-das Gesetz über die öffentliche Sozialhilfe7);
-h)
-das Alters- und Pflegeheimgesetz8)
-i)
-das Gesetz über Vorschüsse für den Unterhalt von Kindern (Alimentenbevorschussungsgesetz)9);
-j)
-das Suchthilfegesetz10);
-k)
-das Gesetz über die Säuglingsfürsorge, Familienfürsorge und
-Schwangerschaftsberatung11);
-l)
-das Einführungsgesetz zum Bundesgesetz über die obligatorische
-Arbeitslosenversicherung und die Insolvenzentschädigung sowie
-zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih (EG AVIG/AVG)12).
-2
-Die Bestimmungen des Gesetzes über heilpädagogische Institutionen
-(HIG)13) werden aufgehoben, mit Ausnahme der Bestimmungen über die
-Früherfassung, die Sonderschulung und die behinderungsbedingten Internatsaufenthalte von Kindern und Jugendlichen.
-1
-
-§ 177 Inkrafttreten
-1
-Das Gesetz tritt auf einen vom Regierungsrat zu bestimmenden Zeitpunkt
-und nach Genehmigung der einschlägigen Bestimmungen durch den Bundesrat in Kraft.
-
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
-10)
-11)
-12)
-13)
-
-48
-
-GS 94, 473 (BGS 131.81).
-GS 93, 930 (BGS 832.13).
-GS 92, 904 (BGS 831.11).
-GS 94, 983 (BGS 831.31).
-GS 92, 730 (BGS 321.2).
-GS 88, 85 (BGS 833.11).
-GS 91, 388 (BGS 835.221).
-GS 91, 847 (BGS 838.11).
-GS 88, 461 (BGS 212.222).
-GS 92, 895 (BGS 835.41).
-GS 89, 628 (BGS 835.31).
-GS 99, 260 (BGS 834.11).
-GS 85, 197 (BGS 837.11).
-
-§ 178* Übergangsbestimmung zu den Änderungen vom 27. August 2008
-1
-Bisher von der Unterstellung unter die kantonale Familienzulagenregelung befreite Arbeitgebende haben sich mit Wirkung auf das Inkrafttreten
-der Änderungen vom 27. August 2008 einer Familienausgleichskasse anzuschliessen.
-2
-Der Beitritt ist dem Volkswirtschaftsdepartement bis zum 31. März nach
-dem Inkrafttreten der Änderungen vom 27. August 2008 schriftlich bekannt zu geben.
-3
-Arbeitgebende, welche die Frist nach Absatz 2 unbenutzt verstreichen
-lassen, werden durch das Volkswirtschaftsdepartement der für sie zuständigen Familienausgleichskasse angeschlossen. Beitritt oder Anschluss erfolgen rückwirkend auf den Tag des Inkrafttretens dieses Gesetzes.
-Dieser Beschluss unterliegt dem fakultativen Referendum.
-Die Referendumsfrist ist am 18. Mai 2007 unbenutzt abgelaufen.
-Vom Eidg. Departement des Innern am 10. Mai 2007 genehmigt.
-Vom Eidg. Volkswirtschaftsdepartement (Bestimmungen über Arbeitslosenversicherung) am 30. Mai 2007 genehmigt.
-Inkrafttreten am 1. Januar 2008.
-§§ 56 Absatz 1 Buchstabe c und 93 in der Fassung vom 27. Juni 2007 (Änderung des Sozialgesetzes als Gegenvorschlag zur Gesetzesinitiative für eine
-wirksame Verbilligung der Krankenkassenprämien, KRB Nr. VI 039/2007)
-treten am 15. Oktober 2007 in Kraft.
-Die Referendumsfrist ist am 12. Oktober 2007 unbenutzt abgelaufen.
-§ 55 Absatz 4 tritt am 1. Januar 2009 in Kraft.
-Publiziert im Amtsblatt vom 19. Oktober 2007.
-
-49
-
-831.1
-Änderungstabelle - Nach Beschluss
-Beschluss
-27.06.2007
-27.06.2007
-27.06.2007
-27.08.2008
-
-Inkrafttreten
-15.10.2007
-15.10.2007
-15.10.2007
-01.01.2009
-
-Element
-§ 56 Abs. 1, c)
-§ 93 Abs. 2
-§ 93 Abs. 3
-§ 37
-
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-17.05.2009
-
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-
-17.05.2009
-17.05.2009
-17.05.2009
-17.05.2009
-17.05.2009
-17.05.2009
-17.05.2009
-17.05.2009
-17.05.2009
-
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-
-10.03.2010
-
-01.01.2011
-
-§ 37 Abs. 1
-§ 37 Abs. 2, a)
-§ 38 Abs. 1, b)
-§ 38 Abs. 2
-§ 38 Abs. 3
-§ 38 Abs. 4
-§ 38 Abs. 5
-§ 39 Abs. 2, a)
-§ 42 Abs. 1
-§ 42 Abs. 1bis
-Titel 3.2.
-§ 66
-Titel 3.2.2.
-§ 67
-§ 68
-§ 69
-§ 70
-§ 71
-§ 72
-§ 73
-§ 74
-§ 75
-§ 76
-§ 76bis
-§ 76ter
-Titel 3.3.3.
-§ 77
-§ 78
-§ 79
-§ 80
-§ 178
-§ 17 Abs. 1,
-dbis)
-Titel 3.3.1.
-Titel 3.3.2.
-§ 85bis
-§ 85ter
-§ 85quater
-§ 85quinquies
-§ 85sexies
-§ 85septies
-§ 172 Abs. 1,
-b), 5.
-§ 126
-
-50
-
-Änderung
-eingefügt
-geändert
-eingefügt
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-totalrevidiert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-
-GS Fundstelle
--
-
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
--
-
-aufgehoben
-
--
-
--
-
-Beschluss
-10.03.2010
-10.03.2010
-
-Inkrafttreten
-01.01.2011
-01.01.2011
-
-Element
-§ 162
-§ 163
-
-Änderung
-aufgehoben
-aufgehoben
-
-GS Fundstelle
--
-
-51
-
-831.1
-Änderungstabelle - Nach Artikel
-Element
-§ 17 Abs. 1,
-dbis)
-§ 37
-
-Beschluss
-17.05.2009
-
-Inkrafttreten
-01.01.2009
-
-Änderung
-eingefügt
-
-GS Fundstelle
--
-
-27.08.2008
-
-01.01.2009
-
--
-
-§ 37 Abs. 1
-§ 37 Abs. 2, a)
-§ 38 Abs. 1, b)
-§ 38 Abs. 2
-§ 38 Abs. 3
-§ 38 Abs. 4
-§ 38 Abs. 5
-§ 39 Abs. 2, a)
-§ 42 Abs. 1
-§ 42 Abs. 1bis
-§ 56 Abs. 1, c)
-Titel 3.2.
-§ 66
-Titel 3.2.2.
-§ 67
-§ 68
-§ 69
-§ 70
-§ 71
-§ 72
-§ 73
-§ 74
-§ 75
-§ 76
-§ 76bis
-§ 76ter
-Titel 3.3.3.
-§ 77
-§ 78
-§ 79
-§ 80
-Titel 3.3.1.
-Titel 3.3.2.
-§ 85bis
-§ 85ter
-§ 85quater
-§ 85quinquies
-§ 85sexies
-§ 85septies
-§ 93 Abs. 2
-§ 93 Abs. 3
-§ 126
-§ 162
-§ 163
-
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.06.2007
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-27.08.2008
-17.05.2009
-17.05.2009
-17.05.2009
-17.05.2009
-17.05.2009
-17.05.2009
-17.05.2009
-17.05.2009
-27.06.2007
-27.06.2007
-10.03.2010
-10.03.2010
-10.03.2010
-
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-15.10.2007
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-15.10.2007
-15.10.2007
-01.01.2011
-01.01.2011
-01.01.2011
-
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-totalrevidiert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-
-52
-
--
-
-Element
-§ 172 Abs. 1,
-b), 5.
-§ 178
-
-Beschluss
-17.05.2009
-
-Inkrafttreten
-01.01.2009
-
-Änderung
-eingefügt
-
-GS Fundstelle
--
-
-27.08.2008
-
-01.01.2009
-
-eingefügt
-
--
-
-53
+# \* Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 31.01.2007 | 01.01.2008 | Erlass | Erstfassung | GS 102, 14 |
+| 27.06.2007 | 15.10.2007 | § 56 Abs. 1, c) | eingefügt | - |
+| 27.06.2007 | 15.10.2007 | § 93 Abs. 2 | geändert | - |
+| 27.06.2007 | 15.10.2007 | § 93 Abs. 3 | eingefügt | - |
+| 27.08.2008 | 01.01.2009 | § 37 | Sachüberschrift geändert | - |
+| 27.08.2008 | 01.01.2009 | § 37 Abs. 1 | geändert | - |
+| 27.08.2008 | 01.01.2009 | § 37 Abs. 2, a) | geändert | - |
+| 27.08.2008 | 01.01.2009 | § 38 Abs. 1, b) | geändert | - |
+| 27.08.2008 | 01.01.2009 | § 38 Abs. 2 | geändert | - |
+| 27.08.2008 | 01.01.2009 | § 38 Abs. 3 | eingefügt | - |
+| 27.08.2008 | 01.01.2009 | § 38 Abs. 4 | eingefügt | - |
+| 27.08.2008 | 01.01.2009 | § 38 Abs. 5 | eingefügt | - |
+| 27.08.2008 | 01.01.2009 | § 39 Abs. 2, a) | geändert | - |
+| 27.08.2008 | 01.01.2009 | § 42 Abs. 1 | geändert | - |
+| 27.08.2008 | 01.01.2009 | § 42 Abs. 1<sup>bis</sup> | eingefügt | - |
+| 27.08.2008 | 01.01.2009 | Titel 3.2. | geändert | - |
+| 27.08.2008 | 01.01.2009 | § 66 | totalrevidiert | - |
+| 27.08.2008 | 01.01.2009 | Titel 3.2.2. | geändert | - |
+| 27.08.2008 | 01.01.2009 | § 67 | aufgehoben | - |
+| 27.08.2008 | 01.01.2009 | § 68 | aufgehoben | - |
+| 27.08.2008 | 01.01.2009 | § 69 | aufgehoben | - |
+| 27.08.2008 | 01.01.2009 | § 70 | aufgehoben | - |
+| 27.08.2008 | 01.01.2009 | § 71 | totalrevidiert | - |
+| 27.08.2008 | 01.01.2009 | § 72 | totalrevidiert | - |
+| 27.08.2008 | 01.01.2009 | § 73 | totalrevidiert | - |
+| 27.08.2008 | 01.01.2009 | § 74 | totalrevidiert | - |
+| 27.08.2008 | 01.01.2009 | § 75 | totalrevidiert | - |
+| 27.08.2008 | 01.01.2009 | § 76 | totalrevidiert | - |
+| 27.08.2008 | 01.01.2009 | § 76<sup>bis</sup> | eingefügt | - |
+| 27.08.2008 | 01.01.2009 | § 76<sup>ter</sup> | eingefügt | - |
+| 27.08.2008 | 01.01.2009 | Titel 3.3.3. | aufgehoben | - |
+| 27.08.2008 | 01.01.2009 | § 77 | aufgehoben | - |
+| 27.08.2008 | 01.01.2009 | § 78 | aufgehoben | - |
+| 27.08.2008 | 01.01.2009 | § 79 | aufgehoben | - |
+| 27.08.2008 | 01.01.2009 | § 80 | aufgehoben | - |
+| 27.08.2008 | 01.01.2009 | § 178 | eingefügt | - |
+| 17.05.2009 | 01.01.2009 | § 17 Abs. 1, d<sup>bis</sup>) | eingefügt | - |
+| 17.05.2009 | 01.01.2009 | Titel 3.3.1. | eingefügt | - |
+| 17.05.2009 | 01.01.2009 | Titel 3.3.2. | eingefügt | - |
+| 17.05.2009 | 01.01.2009 | § 85<sup>bis</sup> | eingefügt | - |
+| 17.05.2009 | 01.01.2009 | § 85<sup>ter</sup> | eingefügt | - |
+| 17.05.2009 | 01.01.2009 | § 85<sup>quater</sup> | eingefügt | - |
+| 17.05.2009 | 01.01.2009 | § 85<sup>quinquies</sup> | eingefügt | - |
+| 17.05.2009 | 01.01.2009 | § 85<sup>sexies</sup> | eingefügt | - |
+| 17.05.2009 | 01.01.2009 | § 85<sup>septies</sup> | eingefügt | - |
+| 17.05.2009 | 01.01.2009 | § 172 Abs. 1, b), 5. | eingefügt | - |
+| 10.03.2010 | 01.01.2011 | § 126 | aufgehoben | - |
+| 10.03.2010 | 01.01.2011 | § 162 | aufgehoben | - |
+| 10.03.2010 | 01.01.2011 | § 163 | aufgehoben | - |
+| 24.08.2011 | 01.01.2012 | § 22 Abs. 2, f) | geändert | GS 2011, 21 |
+| 24.08.2011 | 01.01.2012 | § 22 Abs. 2, g) | eingefügt | GS 2011, 21 |
+| 09.11.2011 | 01.01.2012 | § 2 Abs. 1, a) | geändert | GS 2011, 30 |
+| 09.11.2011 | 01.01.2012 | § 2 Abs. 1, a) | geändert | GS 2011, 30 |
+| 09.11.2011 | 01.01.2012 | § 2 Abs. 1, a), 9. | eingefügt | GS 2011, 30 |
+| 09.11.2011 | 01.01.2012 | § 2 Abs. 1, a), 9. | eingefügt | GS 2011, 30 |
+| 09.11.2011 | 01.01.2012 | § 55 Abs. 1, f) | geändert | GS 2011, 29 |
+| 09.11.2011 | 01.01.2012 | § 55 Abs. 1, g) | eingefügt | GS 2011, 29 |
+| 09.11.2011 | 01.01.2012 | § 64<sup>bis</sup> | eingefügt | GS 2011, 30 |
+| 09.11.2011 | 01.01.2012 | § 64<sup>bis</sup> | eingefügt | GS 2011, 30 |
+| 09.11.2011 | 01.01.2012 | § 64<sup>ter</sup> | eingefügt | GS 2011, 30 |
+| 09.11.2011 | 01.01.2012 | § 64<sup>ter</sup> | eingefügt | GS 2011, 30 |
+| 09.11.2011 | 01.01.2012 | § 89 Abs. 3 | geändert | GS 2011, 30 |
+| 09.11.2011 | 01.01.2012 | § 89 Abs. 3 | geändert | GS 2011, 30 |
+| 09.11.2011 | 01.01.2012 | § 91 Abs. 1 | geändert | GS 2011, 30 |
+| 09.11.2011 | 01.01.2012 | § 91 Abs. 1 | geändert | GS 2011, 30 |
+| 09.11.2011 | 01.01.2012 | § 91 Abs. 2 | aufgehoben | GS 2011, 30 |
+| 09.11.2011 | 01.01.2012 | § 91 Abs. 2 | aufgehoben | GS 2011, 30 |
+| 09.11.2011 | 01.01.2012 | § 144<sup>bis</sup> | eingefügt | GS 2011, 29 |
+| 09.11.2011 | 01.01.2012 | § 144<sup>ter</sup> | eingefügt | GS 2011, 29 |
+| 09.11.2011 | 01.01.2012 | § 144<sup>quater</sup> | eingefügt | GS 2011, 29 |
+| 09.11.2011 | 01.01.2012 | § 179 | eingefügt | GS 2011, 29 |
+
+# \* Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 31.01.2007 | 01.01.2008 | Erstfassung | GS 102, 14 |
+| § 2 Abs. 1, a) | 09.11.2011 | 01.01.2012 | geändert | GS 2011, 30 |
+| § 2 Abs. 1, a) | 09.11.2011 | 01.01.2012 | geändert | GS 2011, 30 |
+| § 2 Abs. 1, a), 9. | 09.11.2011 | 01.01.2012 | eingefügt | GS 2011, 30 |
+| § 2 Abs. 1, a), 9. | 09.11.2011 | 01.01.2012 | eingefügt | GS 2011, 30 |
+| § 17 Abs. 1, d<sup>bis</sup>) | 17.05.2009 | 01.01.2009 | eingefügt | - |
+| § 22 Abs. 2, f) | 24.08.2011 | 01.01.2012 | geändert | GS 2011, 21 |
+| § 22 Abs. 2, g) | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 21 |
+| § 37 | 27.08.2008 | 01.01.2009 | Sachüberschrift geändert | - |
+| § 37 Abs. 1 | 27.08.2008 | 01.01.2009 | geändert | - |
+| § 37 Abs. 2, a) | 27.08.2008 | 01.01.2009 | geändert | - |
+| § 38 Abs. 1, b) | 27.08.2008 | 01.01.2009 | geändert | - |
+| § 38 Abs. 2 | 27.08.2008 | 01.01.2009 | geändert | - |
+| § 38 Abs. 3 | 27.08.2008 | 01.01.2009 | eingefügt | - |
+| § 38 Abs. 4 | 27.08.2008 | 01.01.2009 | eingefügt | - |
+| § 38 Abs. 5 | 27.08.2008 | 01.01.2009 | eingefügt | - |
+| § 39 Abs. 2, a) | 27.08.2008 | 01.01.2009 | geändert | - |
+| § 42 Abs. 1 | 27.08.2008 | 01.01.2009 | geändert | - |
+| § 42 Abs. 1<sup>bis</sup> | 27.08.2008 | 01.01.2009 | eingefügt | - |
+| § 55 Abs. 1, f) | 09.11.2011 | 01.01.2012 | geändert | GS 2011, 29 |
+| § 55 Abs. 1, g) | 09.11.2011 | 01.01.2012 | eingefügt | GS 2011, 29 |
+| § 56 Abs. 1, c) | 27.06.2007 | 15.10.2007 | eingefügt | - |
+| § 64<sup>bis</sup> | 09.11.2011 | 01.01.2012 | eingefügt | GS 2011, 30 |
+| § 64<sup>bis</sup> | 09.11.2011 | 01.01.2012 | eingefügt | GS 2011, 30 |
+| § 64<sup>ter</sup> | 09.11.2011 | 01.01.2012 | eingefügt | GS 2011, 30 |
+| § 64<sup>ter</sup> | 09.11.2011 | 01.01.2012 | eingefügt | GS 2011, 30 |
+| Titel 3.2. | 27.08.2008 | 01.01.2009 | geändert | - |
+| § 66 | 27.08.2008 | 01.01.2009 | totalrevidiert | - |
+| Titel 3.2.2. | 27.08.2008 | 01.01.2009 | geändert | - |
+| § 67 | 27.08.2008 | 01.01.2009 | aufgehoben | - |
+| § 68 | 27.08.2008 | 01.01.2009 | aufgehoben | - |
+| § 69 | 27.08.2008 | 01.01.2009 | aufgehoben | - |
+| § 70 | 27.08.2008 | 01.01.2009 | aufgehoben | - |
+| § 71 | 27.08.2008 | 01.01.2009 | totalrevidiert | - |
+| § 72 | 27.08.2008 | 01.01.2009 | totalrevidiert | - |
+| § 73 | 27.08.2008 | 01.01.2009 | totalrevidiert | - |
+| § 74 | 27.08.2008 | 01.01.2009 | totalrevidiert | - |
+| § 75 | 27.08.2008 | 01.01.2009 | totalrevidiert | - |
+| § 76 | 27.08.2008 | 01.01.2009 | totalrevidiert | - |
+| § 76<sup>bis</sup> | 27.08.2008 | 01.01.2009 | eingefügt | - |
+| § 76<sup>ter</sup> | 27.08.2008 | 01.01.2009 | eingefügt | - |
+| Titel 3.3.3. | 27.08.2008 | 01.01.2009 | aufgehoben | - |
+| § 77 | 27.08.2008 | 01.01.2009 | aufgehoben | - |
+| § 78 | 27.08.2008 | 01.01.2009 | aufgehoben | - |
+| § 79 | 27.08.2008 | 01.01.2009 | aufgehoben | - |
+| § 80 | 27.08.2008 | 01.01.2009 | aufgehoben | - |
+| Titel 3.3.1. | 17.05.2009 | 01.01.2009 | eingefügt | - |
+| Titel 3.3.2. | 17.05.2009 | 01.01.2009 | eingefügt | - |
+| § 85<sup>bis</sup> | 17.05.2009 | 01.01.2009 | eingefügt | - |
+| § 85<sup>ter</sup> | 17.05.2009 | 01.01.2009 | eingefügt | - |
+| § 85<sup>quater</sup> | 17.05.2009 | 01.01.2009 | eingefügt | - |
+| § 85<sup>quinquies</sup> | 17.05.2009 | 01.01.2009 | eingefügt | - |
+| § 85<sup>sexies</sup> | 17.05.2009 | 01.01.2009 | eingefügt | - |
+| § 85<sup>septies</sup> | 17.05.2009 | 01.01.2009 | eingefügt | - |
+| § 89 Abs. 3 | 09.11.2011 | 01.01.2012 | geändert | GS 2011, 30 |
+| § 89 Abs. 3 | 09.11.2011 | 01.01.2012 | geändert | GS 2011, 30 |
+| § 91 Abs. 1 | 09.11.2011 | 01.01.2012 | geändert | GS 2011, 30 |
+| § 91 Abs. 1 | 09.11.2011 | 01.01.2012 | geändert | GS 2011, 30 |
+| § 91 Abs. 2 | 09.11.2011 | 01.01.2012 | aufgehoben | GS 2011, 30 |
+| § 91 Abs. 2 | 09.11.2011 | 01.01.2012 | aufgehoben | GS 2011, 30 |
+| § 93 Abs. 2 | 27.06.2007 | 15.10.2007 | geändert | - |
+| § 93 Abs. 3 | 27.06.2007 | 15.10.2007 | eingefügt | - |
+| § 126 | 10.03.2010 | 01.01.2011 | aufgehoben | - |
+| § 144<sup>bis</sup> | 09.11.2011 | 01.01.2012 | eingefügt | GS 2011, 29 |
+| § 144<sup>ter</sup> | 09.11.2011 | 01.01.2012 | eingefügt | GS 2011, 29 |
+| § 144<sup>quater</sup> | 09.11.2011 | 01.01.2012 | eingefügt | GS 2011, 29 |
+| § 162 | 10.03.2010 | 01.01.2011 | aufgehoben | - |
+| § 163 | 10.03.2010 | 01.01.2011 | aufgehoben | - |
+| § 172 Abs. 1, b), 5. | 17.05.2009 | 01.01.2009 | eingefügt | - |
+| § 178 | 27.08.2008 | 01.01.2009 | eingefügt | - |
+| § 179 | 09.11.2011 | 01.01.2012 | eingefügt | GS 2011, 29 |
+
+[^1]: BGS 111.1.
+[^2]: SR 142.31.
+[^3]: SR 210.
+[^4]: SR 211.222.338.
+[^5]: SR 220.
+[^6]: SR 311.0.
+[^7]: SR 312.5.
+[^8]: SR 812.121.
+[^9]: SR 823.11.
+[^10]: SR 830.1.
+[^11]: SR 831.10.
+[^12]: SR 831.20.
+[^13]: SR 831.30.
+[^14]: SR 831.40.
+[^15]: SR 832.10.
+[^16]: SR 832.20.
+[^17]: SR 833.1.
+[^18]: SR 834.1.
+[^19]: SR 836.1.
+[^20]: SR 837.0.
+[^21]: SR 851.1.
+[^22]: SR 210.
+[^23]: SR 851.1.
+[^24]: SR 830.1.
+[^25]: SR 830.1.
+[^26]: SR 830.1.
+[^27]: SR 235.1.
+[^28]: BGS 114.1.
+[^29]: SR 831.20.
+[^30]: BGS 124.21.
+[^31]: SR 831.10.
+[^32]: SR 831.10.
+[^33]: SR 837.0.
+[^34]: BGS 615.11.
+[^35]: SR 830.1.
+[^36]: SR 831.40.
+[^37]: SR 832.10.
+[^38]: BGS 817.11.
+[^39]: SR 830.1.
+[^40]: SR 836.21.
+[^41]: SR 831.30.
+[^42]: SR 831.30.
+[^43]: SR 830.1.
+[^44]: SR 832.10.
+[^45]: BGS 614.11.
+[^46]: BGS 614.11.
+[^47]: SR 831.10.
+[^48]: SR 281.1.
+[^49]: SR 831.40.
+[^50]: SR 210.
+[^51]: SR 211.222.238.
+[^52]: SR 842.
+[^53]: SR 312.5.
+[^54]: SR 210; BGS 211.1.
+[^55]: SR 151.3.
+[^56]: BGS 413.111.
+[^57]: SR 831.20.
+[^58]: SR 142.31.
+[^59]: BGS 125.12.
+[^60]: BGS 124.11.
+[^61]: SR 830.1.
+[^62]: SR 830.1.
+[^63]: SR 831.20.
+[^64]: SR 832.10.
+[^65]: SR 832.20.
+[^66]: SR 833.1.
+[^67]: SR 830.1.
+[^68]: SR 311.0.
+[^69]: BGS 131.81.
+[^70]: SR 831.10.
+[^71]: GS 94, 473 (BGS 131.81).
+[^72]: GS 93, 930 (BGS 832.13).
+[^73]: GS 92, 904 (BGS 831.11).
+[^74]: GS 94, 983 (BGS 831.31).
+[^75]: GS 92, 730 (BGS 321.2).
+[^76]: GS 88, 85 (BGS 833.11).
+[^77]: GS 91, 388 (BGS 835.221).
+[^78]: GS 91, 847 (BGS 838.11).
+[^79]: GS 88, 461 (BGS 212.222).
+[^80]: GS 92, 895 (BGS 835.41).
+[^81]: GS 89, 628 (BGS 835.31).
+[^82]: GS 99, 260 (BGS 834.11).
+[^83]: GS 85, 197 (BGS 837.11).
