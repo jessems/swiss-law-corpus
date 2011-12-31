@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "152.200"
 title: "Gesetz über die Organisation des Grossen Rates und über den Verkehr zwischen dem Grossen Rat, dem Regierungsrat und dem Obergericht"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.200/versions/948/show_as_json"
+version: "2012-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.200/versions/1411/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/803"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation des Grossen Rates und über den Verkehr zwische
 
 (Geschäftsverkehrsgesetz, GVG)
 
-Vom 19.06.1990 (Stand 01.01.2011)
+Vom 19.06.1990 (Stand 01.01.2012)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -31,7 +31,7 @@ beschliesst:
 
 ###### § 2 Wahl des Grossen Rates
 
-<sup>1</sup> Der Regierungsrat ordnet die Erneuerungswahl des Grossen Rates spätestens auf den März desjenigen Jahres an, in dem die Amtsperiode zu Ende geht. \*
+<sup>1</sup> Der Regierungsrat ordnet die Erneuerungswahl des Grossen Rates spätestens auf den Oktober desjenigen Jahres an, in dem die Amtsperiode zu Ende geht. \*
 
 <sup>2</sup> Die Amtsperiode läuft am Vortag der konstituierenden Sitzung des neu gewählten Rates ab.
 
@@ -354,7 +354,7 @@ beschliesst:
 
 <sup>2</sup> Im ersten Wahlgang ist gewählt, wer das absolute Mehr der gültig abgegebenen Stimmen erreicht. Erreichen mehr Kandidaten, als zu wählen sind, das absolute Mehr, sind diejenigen mit der höchsten Stimmenzahl gewählt. Erreichen im ersten Wahlgang weniger Kandidaten, als zu wählen sind, das absolute Mehr, entscheidet im zweiten Wahlgang das relative Mehr.
 
-<sup>3</sup> Soweit Verfassung, Gesetz oder ein darauf gestütztes Dekret keine abweichende Regelung vorsehen, beginnt die Amtsdauer für die vom Grossen Rat gewählten Behörden und Mitarbeiter des Kantons am 1. Oktober desjenigen Jahres, in dem die Amtsdauer des Grossen Rates und des Regierungsrates beginnt. \*
+<sup>3</sup> Soweit Verfassung, Gesetz oder ein darauf gestütztes Dekret keine abweichende Regelung vorsehen, beginnt die vierjährige Amtsperiode für die vom Grossen Rat gewählten Behörden und Mitarbeitenden des Kantons 24 Monate nach derjenigen des Grossen Rates und des Regierungsrates. \*
 
 <sup>4</sup> Die vom Grossen Rat gewählten Behörden und Mitarbeiter des Kantons bleiben bis zur vollzogenen Erneuerungswahl durch den neu gewählten Grossen Rat im Amt. \*
 
@@ -606,6 +606,8 @@ Bd. 13 S. 531
 | 24.02.2009 | 01.04.2009 | § 58a | eingefügt | 2009 S. 162 |
 | 24.02.2009 | 01.04.2009 | § 58b | eingefügt | 2009 S. 162 |
 | 23.03.2010 | 01.01.2011 | § 25 Abs. 2 | geändert | 2010/5-07 |
+| 03.05.2011 | 01.01.2012 | § 2 Abs. 1 | geändert | 2011/6-05 |
+| 03.05.2011 | 01.01.2012 | § 40 Abs. 3 | geändert | 2011/6-05 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -613,6 +615,7 @@ Bd. 13 S. 531
 |---|---|---|---|---|
 | Erlass | 19.06.1990 | 01.08.1991 | Erstfassung | Bd. 13 S. 531 |
 | § 2 Abs. 1 | 08.06.2004 | 01.11.2004 | geändert | 2004 S. 124 |
+| § 2 Abs. 1 | 03.05.2011 | 01.01.2012 | geändert | 2011/6-05 |
 | § 3 Abs. 2 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
 | § 10 Abs. 3 | 11.01.2005 | 01.04.2006 | geändert | 2005 S. 203 |
 | § 10 Abs. 4 | 11.01.2005 | 01.04.2006 | geändert | 2005 S. 203 |
@@ -651,6 +654,7 @@ Bd. 13 S. 531
 | § 40 | 11.01.2005 | 01.08.2005 | Titel geändert | 2005 S. 203 |
 | § 40 Abs. 1 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
 | § 40 Abs. 3 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
+| § 40 Abs. 3 | 03.05.2011 | 01.01.2012 | geändert | 2011/6-05 |
 | § 40 Abs. 4 | 11.01.2005 | 01.08.2005 | eingefügt | 2005 S. 203 |
 | § 41 Abs. 1 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
 | § 41 Abs. 1<sup>bis</sup> | 11.01.2005 | 01.08.2005 | eingefügt | 2005 S. 203 |
