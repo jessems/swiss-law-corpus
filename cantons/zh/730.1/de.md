@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "730.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2011-03-01"
-source: "https://zh.odat.ch/cc/730.1-072.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/730.1-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22687"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -174,13 +174,13 @@ Die Gemeinden fördern die Information und die Beratung in Energiefragen.
 
 <sup>1</sup> Der Kanton[^1] kann die Energieplanung, Massnahmen zur rationellen Energienutzung und zur Nutzung von Abwärme und erneuerbaren Energien, die Ausarbeitung von Unterlagen für die Energieversorgung sowie die Information und die berufliche Weiterbildung auf den Gebieten der Energieversorgung und -nutzung fördern.
 
-<sup>2</sup> Der Kantonsrat bewilligt einen Rahmenkredit, aus dem der Regierungsrat oder die Direktion Subventionen gewähren kann[^1]
+<sup>2</sup> Der Kantonsrat bewilligt einen Rahmenkredit, aus dem der Regierungsrat oder die zuständige Direktion Subventionen gewähren kann[^16]
 
-- 1. bis zur Hälfte der beitragsberechtigten Ausgaben
-  - a. an die Energieplanung der Gemeinden nach ihrer finanziellen Leistungsfähigkeit,
-  - b. an Projekte und Anlagen zur Erprobung der Rückgewinnung von Energie, energiesparender Systeme oder erneuerbarer Energien;
-- 2. bis 80% der beitragsberechtigten Ausgaben von privaten Vereinigungen, soweit diese im Auftrag des Kantons[^1] wesentliche öffentliche Aufgaben der Information, der Beratung und der beruflichen Weiterbildung auf dem Gebiet der Energieversorgung und -nutzung erfüllen;
-- 3. bis höchstens 400 Franken pro einsparbare oder nutzbare Jahresmegawattstunde an Massnahmen zur rationellen Energienutzung sowie zur Nutzung von Abwärme und erneuerbaren Energien.
+- a. bis zur Hälfte der beitragsberechtigten Ausgaben
+  - 1. an die Energieplanung der Gemeinden,
+  - 2. an Projekte und Anlagen zur Erprobung der Rückgewinnung von Energie, energiesparender Systeme oder erneuerbarer Energien;
+- b. bis 80% der beitragsberechtigten Ausgaben von privaten Vereinigungen, soweit diese im Auftrag des Kantons wesentliche öffentliche Aufgaben der Information, der Beratung und der beruflichen Weiterbildung auf dem Gebiet der Energieversorgung und -nutzung erfüllen;
+- c. bis höchstens 400 Franken pro einsparbare oder nutzbare Jahresmegawattstunde an Massnahmen zur rationellen Energienutzung sowie zur Nutzung von Abwärme und erneuerbaren Energien.
 
 # IV. Schlussbestimmungen
 
@@ -190,24 +190,24 @@ Die Gemeinden fördern die Information und die Beratung in Energiefragen.
 
 <sup>2</sup> Die Verordnung bedarf der Genehmigung durch den Kantonsrat.
 
-###### § 18[^16] Strafbestimmung
+###### § 18[^17] Strafbestimmung
 
 Wer den Bestimmungen der §§ 10, 11, 12 und 13 sowie ausführenden Erlassen zu § 9 zuwiderhandelt, wird mit Busse bestraft.
 
 ###### § 19 Änderung bisherigen Rechts
 
-Das Gesetz über die Raumplanung und das öffentliche Baurecht (Planungs- und Baugesetz) vom 7. September 1975 wird wie folgt geändert: . . .[^17]
+Das Gesetz über die Raumplanung und das öffentliche Baurecht (Planungs- und Baugesetz) vom 7. September 1975 wird wie folgt geändert: . . .[^18]
 
 ###### § 20 Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung.
 
-<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^18].
+<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^19].
 
 # Übergangsbestimmungen[^10]
 
-- 1. [^19]
-- 2. [^7] Während der Geltungsdauer des Energienutzungsbeschlusses vom 14. Dezember 1990[^20] finden die §§ 12 Abs. 2 und 13 Abs. 2 des Energiegesetzes keine Anwendung.
+- 1. [^20]
+- 2. [^7] Während der Geltungsdauer des Energienutzungsbeschlusses vom 14. Dezember 1990[^21] finden die §§ 12 Abs. 2 und 13 Abs. 2 des Energiegesetzes keine Anwendung.
 - 3. Bestehende lüftungstechnische Anlagen sind spätestens fünf Jahre nach Inkrafttreten dieser Gesetzesänderung mit Wärmerückgewinnungseinrichtungen auszurüsten, soweit dies im Einzelfall wirtschaftlich ist.
 
 [^1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
@@ -225,8 +225,9 @@ Das Gesetz über die Raumplanung und das öffentliche Baurecht (Planungs- und Ba
 [^13]: Eingefügt durch G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Januar 1996 (OS 53, 302).
 [^14]: LS 700.1.
 [^15]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
-[^16]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
-[^17]: Text siehe OS 48, 757.
-[^18]: In Kraft gesetzt auf 1. Juli 1986 (OS 49, 589).
-[^19]: Aufgehoben durch G vom 2. Juli 2001 (OS 57, 51). In Kraft seit 1. Mai 2002 (OS 57, 157).
-[^20]: Aufgehoben per 1. Januar 1999.
+[^16]: Fassung gemäss Finanzausgleichsgesetz vom 12. Juli 2010; (OS 66, 747ABl 2009, 172). In Kraft seit 1. Januar 2012.
+[^17]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+[^18]: Text siehe OS 48, 757.
+[^19]: In Kraft gesetzt auf 1. Juli 1986 (OS 49, 589).
+[^20]: Aufgehoben durch G vom 2. Juli 2001 (OS 57, 51). In Kraft seit 1. Mai 2002 (OS 57, 157).
+[^21]: Aufgehoben per 1. Januar 1999.
