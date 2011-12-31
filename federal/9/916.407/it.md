@@ -4,8 +4,8 @@ sr: "916.407"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/743"
 title: "Ordinanza del 10 novembre 2004 concernente l'assegnazione di contributi ai costi per l'eliminazione dei sottoprodotti di origine animale"
 lang: "it"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/743/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-743-20110701-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/743/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-743-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 concernente l’assegnazione di contributi ai costi
 per l’eliminazione dei sottoprodotti di origine animale
-del 10 novembre 2004 (Stato 1° luglio 2011)
+del 10 novembre 2004 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 53 capoverso 1 e 62 capoverso 3 della legge del 1° luglio 19661
@@ -104,13 +104,13 @@ tutte le date di arrivo nell’azienda e di partenza dalla stessa.
 4 I contributi ai macelli sono assegnati soltanto se i sottoprodotti derivati da animali
 
 delle specie bovina, ovina, caprina e suina sono eliminati in stabilimenti d’eliminazione e soddisfano i requisiti di cui all’articolo 36 capoverso 2 OESA6.7
-Art. 3
+Art. 38
 
 Versamento e compensazione dei contributi
 
 Il gestore della banca dati sul traffico di animali stila un conteggio e versa i contributi.
-Può compensare tali contributi con gli emolumenti dovuti dall’azienda in virtù
-dell’ordinanza del 28 marzo 20018 sugli emolumenti per il traffico di animali.
+Può compensare tali contributi con emolumenti dovuti all’azienda in virtù
+dell’ordinanza del 16 giugno 20069 sugli emolumenti per il traffico di animali.
 Art. 4
 
 Rimedi giuridici
@@ -121,9 +121,9 @@ federale dell’agricoltura di emanare una decisione.
 2 Il
 
 ricorso contro tale decisione è retto dalle disposizioni generali concernenti
-l’organizzazione giudiziaria.9
+l’organizzazione giudiziaria.10
 
-3 …10
+3 …11
 
 Art. 5
 
@@ -140,19 +140,19 @@ capoverso 3.
 6
 7
 8
-
 9
-
 10
+
+11
 
 2
 
 RS 916.441.22
 Nuovo testo giusta il n. II 5 dell'all. 8 all'O del 25 mag. 2011 concernente l’eliminazione dei
 sottoprodotti di origine animale, in vigore dal 1° lug. 2011 (RU 2011 2699).
-[RU 2001 1349, 2002 4323, 2003 4953, 2005 5567 art. 19. RU 2006 2705 art. 5]. Vedi ora
-l’O del 16 giu. 2006 sugli emolumenti per il traffico di animali, in vigore dal 1° ago. 2006
-(RS 916.404.2).
+Nuovo testo giusta il n. III dell’O del 26 ott. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5475).
+RS 916.404.2
 Nuovo testo giusta il n. II 103 dell’O dell’8 nov. 2006 concernente l’adeguamento di
 ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
 federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
