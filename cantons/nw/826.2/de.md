@@ -3,625 +3,437 @@ jurisdiction: "NW"
 number: "826.2"
 title: "Gesetz über die Viehversicherung"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/63765/de"
+version: "2012-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/826.2/versions/697/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12174"
-format: "pdf"
+format: "lexwork"
 ---
 
-826.2 Gesetz über die Viehversicherung
-vom 28. April 1974 1
+826.2
+
+Gesetz<br>über die Viehversicherung \*
+
+(Viehversicherungsgesetz, ViehVG)
+
+vom 28.04.1974 (Stand 01.01.2012)
+
 Die Landsgemeinde,
+
 gestützt auf Art. 52 und in Ausführung von Art. 31 der Kantonsverfassung,
+
 beschliesst:
-I.
 
-BEDINGT OBLIGATORISCHE VERSICHERUNG
+# 1 Bedingt obligatorische Versicherung
 
-1.
+## 1.1 Allgemeine Bestimmungen
 
-Allgemeine Bestimmungen
+###### Art. 1 \* Obligatorium
 
-Art. 1
+<sup>1</sup> Die Versicherung von Tieren der Rindergattung ist nach Massgabe dieses Gesetzes bedingt obligatorisch.
 
-Obligatorium 6
+###### Art. 2 Errichtung von Viehversicherungskassen 1. Gründungsversammlung a) Einberufung
 
-Die Versicherung von Tieren der Rindergattung ist nach Massgabe dieses Gesetzes bedingt obligatorisch.
-Art. 2
+<sup>1</sup> Wenn mindestens ein Viertel aller Rindviehbesitzer einer politischen Gemeinde das Begehren auf Errichtung einer Viehversicherungskasse einreichen, hat der Gemeinderat:
 
-Errichtung von Viehversicherungskassen
-1. Gründungsversammlung
-a) Einberufung
+- 1. ein Verzeichnis sämtlicher Rindviehbesitzer in der Gemeinde zu erstellen;
+- 2. sämtliche Rindviehbesitzer in der Gemeinde schriftlich zu einer Versammlung einzuberufen, die darüber zu beschliessen hat, ob eine Viehversicherungskasse gegründet werden soll.
 
-Wenn mindestens ein Viertel aller Rindviehbesitzer einer politischen Gemeinde das Begehren auf Errichtung einer
-Viehversicherungskasse einreichen, hat der Gemeinderat:
-1.
+###### Art. 3 b) Leitung, Protokoll
 
-ein Verzeichnis sämtlicher Rindviehbesitzer in der Gemeinde zu erstellen;
+<sup>1</sup> Der Gemeindepräsident leitet die Gründungsversammlung.
 
-2.
+<sup>2</sup> Der Gemeindeschreiber führt über die Verhandlungen Protokoll.
 
-sämtliche Rindviehbesitzer in der Gemeinde schriftlich zu einer Versammlung einzuberufen, die darüber zu
-beschliessen hat, ob eine Viehversicherungskasse gegründet werden soll.
+###### Art. 4 c) Beschlussfassung
 
-Art. 3
+<sup>1</sup> Stimmen in der Gründungsversammlung mehr als die Hälfte der anwesenden Rindviehbesitzer für die Errichtung einer Viehversicherungskasse, ist diese gegründet, und es müssen ihr sämtliche Rindviehbesitzer des betreffenden Viehversicherungskreises beitreten.
 
-b) Leitung, Protokoll
+<sup>2</sup> Bei der Beschlussfassung verfügt jeder Betrieb über eine Stimme; die Viehbesitzer können sich mit schriftlicher Vollmacht vertreten lassen, doch ist die mehrfache Vertretung durch die gleiche Person unzulässig.
 
-1 Der Gemeindepräsident leitet die Gründungsversammlung.
-2 Der Gemeindeschreiber führt über die Verhandlungen Protokoll.
+###### Art. 5 d) Kommission
 
-Art. 4
+<sup>1</sup> Ist der Gründungsbeschluss zustandegekommen, hat die Versammlung eine Kommission von drei Mitgliedern zu bestellen, welche den Entwurf für die Statuten ausarbeiten muss.
 
-c) Beschlussfassung
+###### Art. 6 2. Statuten
 
-1 Stimmen in der Gründungsversammlung mehr als die Hälfte der anwesenden Rindviehbesitzer für die Errichtung
-einer Viehversicherungskasse, ist diese gegründet, und es müssen ihr sämtliche Rindviehbesitzer des betreffenden
-Viehversicherungskreises beitreten.
-2 Bei der Beschlussfassung verfügt jeder Betrieb über eine Stimme; die Viehbesitzer können sich mit schriftlicher
-Vollmacht vertreten lassen, doch ist die mehrfache Vertretung durch die gleiche Person unzulässig.
+<sup>1</sup> Die Statuten müssen über den Zweck und die Organisation der Viehversicherungskasse sowie über die Rechte und Pflichten der Kasse und der Mitglieder Aufschluss geben.
 
-Art. 5
+<sup>2</sup> Die gemäss Art. 5 gewählte Kommission hat binnen zwei Monaten seit der Gründungsversammlung sämtliche Rindviehbesitzer des Versicherungskreises zu einer weiteren Versammlung einzuberufen und dieser den Statutenentwurf zur Beschlussfassung vorzulegen.
 
-d) Kommission
+<sup>3</sup> Wird der Statutenentwurf abgelehnt oder zur Überarbeitung zurückgewiesen, treten für die betreffende Viehversicherungskasse die vom Regierungsrat zu erlassenden Normalstatuten in Kraft; diese sind solange verbindlich, bis die eigenen Statuten der Viehversicherungskasse Rechtskraft erlangt haben.
 
-Ist der Gründungsbeschluss zustandegekommen, hat die Versammlung eine Kommission von drei Mitgliedern zu
-bestellen, welche den Entwurf für die Statuten ausarbeiten muss.
-Art. 6
+<sup>4</sup> Die Statuten bedürfen zu ihrer Gültigkeit der Genehmigung durch den Regierungsrat.
 
-2. Statuten
+###### Art. 7 Rechtsform
 
-1 Die Statuten müssen über den Zweck und die Organisation der Viehversicherungskasse sowie über die Rechte und
-Pflichten der Kasse und der Mitglieder Aufschluss geben.
-2 Die gemäss Art. 5 gewählte Kommission hat binnen zwei Monaten seit der Gründungsversammlung sämtliche
-Rindviehbesitzer des Versicherungskreises zu einer weiteren Versammlung einzuberufen und dieser den
-Statutenentwurf zur Beschlussfassung vorzulegen.
-3 Wird der Statutenentwurf abgelehnt oder zur Überarbeitung zurückgewiesen, treten für die betreffende
-Viehversicherungskasse die vom Regierungsrat zu erlassenden Normalstatuten in Kraft; diese sind solange verbindlich,
-bis die eigenen Statuten der Viehversicherungskasse Rechtskraft erlangt haben.
-4 Die Statuten bedürfen zu ihrer Gültigkeit der Genehmigung durch den Regierungsrat.
+<sup>1</sup> Die Viehversicherungskassen sind öffentlichrechtliche Körperschaften.
 
-Art. 7
+###### Art. 8 Aufsicht
 
-Rechtsform
+<sup>1</sup> Die Viehversicherungskassen unterstehen der Aufsicht der zuständigen Direktion. \*
 
-Die Viehversicherungskassen sind öffentlichrechtliche Körperschaften.
-Art. 8
+<sup>2</sup> Die Organe der zuständigen Direktion sind berechtigt, jederzeit Kontrollen durchzuführen und in sämtliche Unterlagen Einsicht zu nehmen; die Organe der Viehversicherungskassen sind verpflichtet, die erforderlichen Auskünfte zu erteilen. \*
 
-Aufsicht
+<sup>3</sup> Für die Buchführung und das Rechnungswesen sowie die Berichterstattung werden den Viehversicherungskassen von der zuständigen Direktion gegen Verrechnung der Selbstkosten einheitliche Formulare zur Verfügung gestellt. \*
 
-1 Die Viehversicherungskassen unterstehen der Aufsicht der zuständigen Direktion 5 .
+###### Art. 9 Versicherungskreis
 
-2 Die Organe der zuständigen Direktion 5 sind berechtigt, jederzeit Kontrollen durchzuführen und in sämtliche
+<sup>1</sup> Der Tätigkeitsbereich einer Viehversicherungskasse erstreckt sich in der Regel auf das Gebiet einer politischen Gemeinde.
 
-Unterlagen Einsicht zu nehmen; die Organe der Viehversicherungskassen sind verpflichtet, die erforderlichen Auskünfte
-zu erteilen.
-3 Für die Buchführung und das Rechnungswesen sowie die Berichterstattung werden den Viehversicherungskassen
-von der zuständigen Direktion 5 gegen Verrechnung der Selbstkosten einheitliche Formulare zur Verfügung gestellt.
+<sup>2</sup> Liegen besondere Verhältnisse vor, kann der Regierungsrat das Obligatorium nur für ein Teilgebiet einer Gemeinde verbindlich erklären oder den Zusammenschluss von Viehversicherungskassen verschiedener Gemeinden zu einer Kasse bewilligen; in diesen Fällen hat der Regierungsrat die Grenzen des Versicherungskreises festzulegen.
 
-Art. 9
+###### Art. 10 Mitgliedschaft
 
-Versicherungskreis
+<sup>1</sup> Mitglied der Versicherungskasse ist, wer im Viehversicherungskreis Tiere der Rindergattung hält oder als Aussenstehender als Mitglied des Vorstandes, als Rechnungsrevisor oder als Schätzer gewählt wird; vorbehalten bleibt Art. 25.
 
-1 Der Tätigkeitsbereich einer Viehversicherungskasse erstreckt sich in der Regel auf das Gebiet einer politischen
-Gemeinde.
-2 Liegen besondere Verhältnisse vor, kann der Regierungsrat das Obligatorium nur für ein Teilgebiet einer Gemeinde
-verbindlich erklären oder den Zusammenschluss von Viehversicherungskassen verschiedener Gemeinden zu einer
-Kasse bewilligen; in diesen Fällen hat der Regierungsrat die Grenzen des Versicherungskreises festzulegen.
+<sup>2</sup> Hält ein Tierbesitzer in mehreren Viehversicherungskreisen Vieh, bestimmt die zuständige Direktion die Zugehörigkeit zu einer Viehversicherungskasse. \*
 
-Art. 10
+###### Art. 11 Amtszwang
 
-Mitgliedschaft
+<sup>1</sup> Jedes Mitglied ist verpflichtet, eine Wahl als Mitglied des Vorstandes, als Rechnungsrevisor oder als Schätzer für eine Amtsdauer von vier Jahren anzunehmen.
 
-1 Mitglied der Versicherungskasse ist, wer im Viehversicherungskreis Tiere der Rindergattung hält oder als
-Aussenstehender als Mitglied des Vorstandes, als Rechnungsrevisor oder als Schätzer gewählt wird; vorbehalten bleibt
-Art. 25.
-2 Hält ein Tierbesitzer in mehreren Viehversicherungskreisen Vieh, bestimmt die zuständige Direktion 5 die
+<sup>2</sup> Diese Verpflichtung gilt nicht, wenn der Betroffene wegen einer Krankheit oder wegen eines Gebrechens nicht in der Lage ist, ein solches Amt auszuüben.
 
-Zugehörigkeit zu einer Viehversicherungskasse.
-Art. 11
+###### Art. 12 Haftung
 
-Amtszwang
+<sup>1</sup> Für die Verbindlichkeiten haftet die Viehversicherungskasse mit ihrem Vermögen.
 
-1 Jedes Mitglied ist verpflichtet, eine Wahl als Mitglied des Vorstandes, als Rechnungsrevisor oder als Schätzer für
-eine Amtsdauer von vier Jahren anzunehmen.
-2 Diese Verpflichtung gilt nicht, wenn der Betroffene wegen einer Krankheit oder wegen eines Gebrechens nicht in der
-Lage ist, ein solches Amt auszuüben.
+<sup>2</sup> Die Mitglieder haften nur im Rahmen der in den Statuten umschriebenen Nachschusspflicht.
 
-Art. 12
+###### Art. 13 Auflösung
 
-Haftung
+<sup>1</sup> Eine Viehversicherungskasse kann aufgelöst werden, wenn die Mitgliederversammlung mit einem Mehr von zwei Dritteln der anwesenden Mitglieder, die zugleich Eigentümer von mindestens zwei Dritteln der versicherten Tiere sein müssen, die Auflösung beschliesst.
 
-1 Für die Verbindlichkeiten haftet die Viehversicherungskasse mit ihrem Vermögen.
-2 Die Mitglieder haften nur im Rahmen der in den Statuten umschriebenen Nachschusspflicht.
+## 1.2 Organisation
 
-Art. 13
+###### Art. 14 Mitgliederversammlung 1. allgemein
 
-Auflösung
+<sup>1</sup> Die Mitgliederversammlung bildet das oberste Organ der Viehversicherungskasse.
 
-Eine Viehversicherungskasse kann aufgelöst werden, wenn die Mitgliederversammlung mit einem Mehr von zwei Dritteln
-der anwesenden Mitglieder, die zugleich Eigentümer von mindestens zwei Dritteln der versicherten Tiere sein müssen,
-die Auflösung beschliesst.
-2.
+<sup>2</sup> Sie ist ordentlicherweise jährlich bis zum Ende des Monats März einzuberufen; ausserordentlicherweise versammelt sich die Mitgliederversammlung auf Anordnung des Vorstandes oder wenn die Einberufung von einem Fünftel der Mitglieder unter Nennung der zu behandelnden Gegenstände schriftlich verlangt wird.
 
-Organisation
+###### Art. 15 2. Zuständigkeit
 
-Art. 14
+<sup>1</sup> Die Mitgliederversammlung wählt auf eine Amtsdauer von vier Jahren den Vorstand, die Rechnungsrevisoren und die Schätzer und entscheidet in allen Angelegenheiten, die durch die Gesetzgebung oder die Statuten nicht ausdrücklich einem andern Organ der Kasse übertragen sind.
 
-Mitgliederversammlung
-1. allgemein
+<sup>2</sup> Die Statuten bestimmen, ob die Wahlen so festzusetzen sind, dass alle zwei Jahre die Hälfte der Mandatsinhaber zu wählen ist.
 
-1 Die Mitgliederversammlung bildet das oberste Organ der Viehversicherungskasse.
-2 Sie ist ordentlicherweise jährlich bis zum Ende des Monats März einzuberufen; ausserordentlicherweise versammelt
-sich die Mitgliederversammlung auf Anordnung des Vorstandes oder wenn die Einberufung von einem Fünftel der
-Mitglieder unter Nennung der zu behandelnden Gegenstände schriftlich verlangt wird.
+###### Art. 16 3. Geschäftsordnung
 
-Art. 15
+<sup>1</sup> Die Geschäftsordnung wird vom Vorstand aufgestellt.
 
-2. Zuständigkeit
+<sup>2</sup> Über Gegenstände, die vor der Versammlung nicht vorschriftsgemäss bekannt gemacht wurden, dürfen keine endgültigen Beschlüsse gefasst werden.
 
-1 Die Mitgliederversammlung wählt auf eine Amtsdauer von vier Jahren den Vorstand, die Rechnungsrevisoren und die
-Schätzer und entscheidet in allen Angelegenheiten, die durch die Gesetzgebung oder die Statuten nicht ausdrücklich
-einem andern Organ der Kasse übertragen sind.
-2 Die Statuten bestimmen, ob die Wahlen so festzusetzen sind, dass alle zwei Jahre die Hälfte der Mandatsinhaber zu
-wählen ist.
+###### Art. 17 4. Stimmrecht
 
-Art. 16
+<sup>1</sup> In der Mitgliederversammlung hat jedes Mitglied ohne Rücksicht auf die Grösse seines Viehbestandes eine Stimme.
 
-3. Geschäftsordnung
+<sup>2</sup> Handlungsfähige Mitglieder können sich in der Mitgliederversammlung durch eine andere handlungsfähige Person vertreten lassen, die nicht Mitglied sein muss; mehrfache Vertretungen durch die gleiche Person sind unzulässig.
 
-1 Die Geschäftsordnung wird vom Vorstand aufgestellt.
-2 Über Gegenstände, die vor der Versammlung nicht vorschriftsgemäss bekannt gemacht wurden, dürfen keine
+<sup>3</sup> Handlungsunfähige Mitglieder üben ihr Stimmrecht durch ihren gesetzlichen Vertreter oder durch eine von diesem bevollmächtigte handlungsfähige Person aus.
 
-endgültigen Beschlüsse gefasst werden.
-Art. 17
+###### Art. 18 \* Wählbarkeit
 
-4. Stimmrecht
+<sup>1</sup> Als Mitglieder des Vorstandes, als Rechnungsrevisorin und Rechnungsrevisor oder als Schätzerin und Schätzer können Versicherungsnehmerinnen und Versicherungsnehmer sowie Aussenstehende gewählt werden.
 
-1 In der Mitgliederversammlung hat jedes Mitglied ohne Rücksicht auf die Grösse seines Viehbestandes eine Stimme.
-2 Handlungsfähige Mitglieder können sich in der Mitgliederversammlung durch eine andere handlungsfähige Person
-vertreten lassen, die nicht Mitglied sein muss; mehrfache Vertretungen durch die gleiche Person sind unzulässig.
-3 Handlungsunfähige Mitglieder üben ihr Stimmrecht durch ihren gesetzlichen Vertreter oder durch eine von diesem
-bevollmächtigte handlungsfähige Person aus.
+<sup>2</sup> Eltern und Kinder, Ehegatten beziehungsweise Partnerinnen und Partner einer eingetragenen Partnerschaft sowie Geschwister und Verschwägerte im ersten Grad dürfen gleichzeitig weder dem Vorstand angehören noch als Rechnungsrevisorinnen und Rechnungsrevisoren oder als Schätzerinnen und Schätzer tätig sein.
 
-Art. 18
+###### Art. 19 6. Verfahren
 
-Wählbarkeit 9
+<sup>1</sup> Für das Verfahren in den Mitgliederversammlungen gelten im übrigen sinngemäss die Verfahrensvorschriften für Gemeindeversammlungen[^1].
 
-1 Als Mitglieder des Vorstandes, als Rechnungsrevisorin und Rechnungsrevisor oder als Schätzerin und Schätzer
-können Versicherungsnehmerinnen und Versicherungsnehmer sowie Aussenstehende gewählt werden.
-2 Eltern und Kinder, Ehegatten beziehungsweise Partnerinnen und Partner einer eingetragenen Partnerschaft sowie
-Geschwister und Verschwägerte im ersten Grad dürfen gleichzeitig weder dem Vorstand angehören noch als
-Rechnungsrevisorinnen und Rechnungsrevisoren oder als Schätzerinnen und Schätzer tätig sein.
+###### Art. 20 Vorstand 1. Zusammensetzung
 
-Art. 19
+<sup>1</sup> Der Vorstand besteht aus drei bis sieben Mitgliedern; die Mitgliederzahl wird durch die Statuten festgesetzt.
 
-6. Verfahren
+<sup>2</sup> Der Vorstand bezeichnet einen Sekretär, der ihm nicht angehören muss.
 
-Für das Verfahren in den Mitgliederversammlungen gelten im übrigen sinngemäss die Verfahrensvorschriften für
-Gemeindeversammlungen 2 .
-Art. 20
+###### Art. 21 2. Befugnisse
 
-Vorstand
-1. Zusammensetzung
+<sup>1</sup> Der Vorstand ist verpflichtet, die Angelegenheiten der Viehversicherungskasse gemäss den Befugnissen zu besorgen, die ihm durch die Statuten eingeräumt werden.
 
-1 Der Vorstand besteht aus drei bis sieben Mitgliedern; die Mitgliederzahl wird durch die Statuten festgesetzt.
-2 Der Vorstand bezeichnet einen Sekretär, der ihm nicht angehören muss.
+<sup>2</sup> Der Vorstand vertritt die Viehversicherungskasse nach aussen.
 
-Art. 21
+<sup>3</sup> Sofern die Statuten nicht etwas anderes bestimmen, führen der Präsident und der Kassier Einzelunterschrift.
 
-2. Befugnisse
+###### Art. 22 Rechnungsrevisoren
 
-1 Der Vorstand ist verpflichtet, die Angelegenheiten der Viehversicherungskasse gemäss den Befugnissen zu
-besorgen, die ihm durch die Statuten eingeräumt werden.
-2 Der Vorstand vertritt die Viehversicherungskasse nach aussen.
-3 Sofern die Statuten nicht etwas anderes bestimmen, führen der Präsident und der Kassier Einzelunterschrift.
+<sup>1</sup> Die Mitgliederversammlung wählt zwei Rechnungsrevisoren.
 
-Art. 22
+<sup>2</sup> Diese überwachen und prüfen die Rechnungsführung und erstatten über ihren Befund der Mitgliederversammlung schriftlich Bericht.
 
-Rechnungsrevisoren
+###### Art. 23 Schätzer
 
-1 Die Mitgliederversammlung wählt zwei Rechnungsrevisoren.
-2 Diese überwachen und prüfen die Rechnungsführung und erstatten über ihren Befund der Mitgliederversammlung
-schriftlich Bericht.
+<sup>1</sup> Die Mitgliederversammlung wählt zwei bis vier Schätzer; dem Vorstand darf höchstens die Hälfte der Schätzer angehören.
 
-Art. 23
+<sup>2</sup> Die Schätzer haben die Schatzungen gemäss den Vorschriften der Gesetzgebung und der Statuten vorzunehmen.
 
-Schätzer
+## 1.3 Aufnahme in die Versicherung
 
-1 Die Mitgliederversammlung wählt zwei bis vier Schätzer; dem Vorstand darf höchstens die Hälfte der Schätzer
-angehören.
-2 Die Schätzer haben die Schatzungen gemäss den Vorschriften der Gesetzgebung und der Statuten vorzunehmen.
+###### Art. 24 Anmeldung
 
-3.
+<sup>1</sup> Wer versicherungspflichtige Tiere erwirbt, hat dies binnen fünf Tagen dem Vorstand zu melden.
 
-Aufnahme in die Versicherung
+<sup>2</sup> Die Anmeldung von Kälbern, die das Mindestalter für die Aufnahme in die Versicherung erreicht haben, richtet sich nach den Statuten.
 
-Art. 24
+###### Art. 25 Voraussetzungen
 
-Anmeldung
+<sup>1</sup> Tiere der Rindergattung werden erst im Alter von drei Monaten in die Versicherung aufgenommen; die Viehversicherungskassen können das Mindestalter in den Statuten auf zwei Monate herabsetzen.
 
-1 Wer versicherungspflichtige Tiere erwirbt, hat dies binnen fünf Tagen dem Vorstand zu melden.
-2 Die Anmeldung von Kälbern, die das Mindestalter für die Aufnahme in die Versicherung erreicht haben, richtet sich
-nach den Statuten.
+<sup>2</sup> Tiere im Alter von über zwölf Jahren können nicht mehr in die Versicherung aufgenommen werden.
 
-Art. 25
+<sup>3</sup> In die Viehversicherung darf nur gesundes Vieh aufgenommen werden; bestehen Zweifel über die Gesundheit eines angemeldeten Tieres, ist vor der Aufnahme eine tierärztliche Untersuchung vorzunehmen, deren Kosten je zur Hälfte vom Tierbesitzer und von der Versicherung zu tragen sind.
 
-Voraussetzungen
+<sup>4</sup> Handels- und Schlachtvieh, das sich im Besitz von Viehhändlern, Metzgern oder entsprechenden Gesellschaften oder Genossenschaften befindet, darf nicht in die Viehversicherung aufgenommen werden; der ganze Viehstand eines patentierten Viehhändlers gilt als Handelsvieh, wenn er für einzelne Tiere nicht den Nachweis erbringt, dass sie dauernd bei ihm eingestellt bleiben.
 
-1 Tiere der Rindergattung werden erst im Alter von drei Monaten in die Versicherung aufgenommen; die
-Viehversicherungskassen können das Mindestalter in den Statuten auf zwei Monate herabsetzen.
-2 Tiere im Alter von über zwölf Jahren können nicht mehr in die Versicherung aufgenommen werden.
+<sup>5</sup> … \*
 
-3 In die Viehversicherung darf nur gesundes Vieh aufgenommen werden; bestehen Zweifel über die Gesundheit eines
-angemeldeten Tieres, ist vor der Aufnahme eine tierärztliche Untersuchung vorzunehmen, deren Kosten je zur Hälfte
-vom Tierbesitzer und von der Versicherung zu tragen sind.
-4 Handels- und Schlachtvieh, das sich im Besitz von Viehhändlern, Metzgern oder entsprechenden Gesellschaften
-oder Genossenschaften befindet, darf nicht in die Viehversicherung aufgenommen werden; der ganze Viehstand eines
-patentierten Viehhändlers gilt als Handelsvieh, wenn er für einzelne Tiere nicht den Nachweis erbringt, dass sie dauernd
-bei ihm eingestellt bleiben.
-5 Der Landrat kann weitere Aufnahmebedingungen aufstellen.
+###### Art. 26 Einschätzung
 
-Art. 26
+<sup>1</sup> Sofern die Prämien nicht in der Form fester Stückbeiträge erhoben werden, sind alle unter die Versicherungspflicht fallenden Tiere jährlich mindestens zweimal einzuschätzen.
 
-Einschätzung
+<sup>2</sup> Generelle Bestandesschätzungen gehen zulasten der Kasse und sind von mindestens zwei Schätzern vorzunehmen; die Tierbesitzer sind zur Mithilfe verpflichtet.
 
-1 Sofern die Prämien nicht in der Form fester Stückbeiträge erhoben werden, sind alle unter die Versicherungspflicht
-fallenden Tiere jährlich mindestens zweimal einzuschätzen.
-2 Generelle Bestandesschätzungen gehen zulasten der Kasse und sind von mindestens zwei Schätzern vorzunehmen;
-die Tierbesitzer sind zur Mithilfe verpflichtet.
-3 Einzelschätzungen und Zwischenschätzungen können von einem Schätzer ausgeführt werden.
-4 Bei der Schätzung der Tiere ist deren Verkehrswert angemessen zu berücksichtigen, wobei der von den Statuten
-festgesetzte Höchstbetrag in keinem Fall überschritten werden darf; Tiere im Alter von über zwölf Jahren sind
-herabzuschätzen.
-5 Das Ergebnis der Schätzung ist dem Versicherungsnehmer schriftlich mitzuteilen.
+<sup>3</sup> Einzelschätzungen und Zwischenschätzungen können von einem Schätzer ausgeführt werden.
 
-Art. 27
+<sup>4</sup> Bei der Schätzung der Tiere ist deren Verkehrswert angemessen zu berücksichtigen, wobei der von den Statuten festgesetzte Höchstbetrag in keinem Fall überschritten werden darf; Tiere im Alter von über zwölf Jahren sind herabzuschätzen.
 
-Zeitpunkt der Aufnahme
+<sup>5</sup> Das Ergebnis der Schätzung ist dem Versicherungsnehmer schriftlich mitzuteilen.
 
-1 Die Aufnahme in die Versicherung erfolgt in der Regel mit der Einschätzung der Tiere.
-2 Bisher nicht versicherte Tiere können frühestens neun Tage nach dem Einstellen endgültig in die Versicherung
-aufgenommen werden.
+###### Art. 27 Zeitpunkt der Aufnahme
 
-Art. 28
+<sup>1</sup> Die Aufnahme in die Versicherung erfolgt in der Regel mit der Einschätzung der Tiere.
 
-Sonderfälle
+<sup>2</sup> Bisher nicht versicherte Tiere können frühestens neun Tage nach dem Einstellen endgültig in die Versicherung aufgenommen werden.
 
-1 Beim Mastvieh sind Pauschalversicherungen zulässig.
-2 Im Eigentum Dritter stehende Tiere, die zur Mast, zur Sömmerung oder Winterung oder zu andern Zwecken
-vorübergehend eingestellt werden, können nach einer tierärztlichen Untersuchung entsprechend den Statuten in die
-Versicherung aufgenommen werden.
+###### Art. 28 Sonderfälle
 
-4.
+<sup>1</sup> Beim Mastvieh sind Pauschalversicherungen zulässig.
 
-Leistungen der Kassen
+<sup>2</sup> Im Eigentum Dritter stehende Tiere, die zur Mast, zur Sömmerung oder Winterung oder zu andern Zwecken vorübergehend eingestellt werden, können nach einer tierärztlichen Untersuchung entsprechend den Statuten in die Versicherung aufgenommen werden.
 
-Art. 29
+## 1.4 Leistungen der Kassen
 
-Allgemein
+###### Art. 29 Allgemein
 
-1 Die Leistungen der Kassen richten sich nach der kantonalen Gesetzgebung sowie nach den Statuten der
-Viehversicherungskassen.
-2 Bei versicherten Tieren, die zur Sömmerung oder Winterung oder aus andern Gründen vorübergehend ausserhalb
-des Versicherungskreises verbracht werden, bleibt der Versicherungsschutz vollumfänglich gewährt, sofern die
-Verstellung ordnungsgemäss gemeldet wird; die Meldepflicht besteht nicht für Tiere, die innerhalb des Kantons
-vorübergehend verstellt werden.
-3 Die Statuten regeln die Kassenleistungen bei Tieren, die den Versicherungskreis endgültig verlassen oder an einen
-Händler verkauft werden.
+<sup>1</sup> Die Leistungen der Kassen richten sich nach der kantonalen Gesetzgebung sowie nach den Statuten der Viehversicherungskassen.
 
-Art. 30
+<sup>2</sup> Bei versicherten Tieren, die zur Sömmerung oder Winterung oder aus andern Gründen vorübergehend ausserhalb des Versicherungskreises verbracht werden, bleibt der Versicherungsschutz vollumfänglich gewährt, sofern die Verstellung ordnungsgemäss gemeldet wird; die Meldepflicht besteht nicht für Tiere, die innerhalb des Kantons vorübergehend verstellt werden.
 
-Schadenvergütung bei Tierverlust
-1. Voraussetzungen
+Die Statuten regeln die Kassenleistungen bei Tieren, die den Versicherungskreis endgültig verlassen oder an einen Händler verkauft werden.
 
-1 Die Kassen ersetzen den Schaden, den ein Versicherungsnehmer dadurch erleidet, dass ein versichertes Tier wegen
-Krankheit oder Unfall geschlachtet werden muss oder verendet.
-2 Wird ein Tier, das gutgläubig nicht für ernstlich krank gehalten wurde, geschlachtet und vom Fleischschauer nicht
-oder nur teilweise als bankwürdig erachtet, kann der Schaden nach Massgabe der Statuten gedeckt werden.
+###### Art. 30 Schadenvergütung bei Tierverlust 1. Voraussetzungen
 
-Art. 31
+<sup>1</sup> Die Kassen ersetzen den Schaden, den ein Versicherungsnehmer dadurch erleidet, dass ein versichertes Tier wegen Krankheit oder Unfall geschlachtet werden muss oder verendet.
 
-2. Abschlachtungszeugnis
+<sup>2</sup> Wird ein Tier, das gutgläubig nicht für ernstlich krank gehalten wurde, geschlachtet und vom Fleischschauer nicht oder nur teilweise als bankwürdig erachtet, kann der Schaden nach Massgabe der Statuten gedeckt werden.
 
-Die Kassen dürfen einen Schadenfall erst übernehmen, wenn für das betreffende Tier ein Abschlachtungszeugnis
-vorliegt; ausgenommen sind Notschlachtungen sowie Schlachtungen im Sinne von Art. 30 Abs. 2.
+###### Art. 31 2. Abschlachtungszeugnis
 
-Art. 32
+<sup>1</sup> Die Kassen dürfen einen Schadenfall erst übernehmen, wenn für das betreffende Tier ein Abschlachtungszeugnis vorliegt; ausgenommen sind Notschlachtungen sowie Schlachtungen im Sinne von Art. 30 Abs. 2.
 
-3. Ermittlung des massgeblichen Schadens
+###### Art. 32 3. Ermittlung des massgeblichen Schadens
 
-1 Im Schadenfall ist der Schätzungswert des Tieres neu festzusetzen; dabei ist vom Wert des Tieres vor der Krankheit
-oder dem Unfall auszugehen.
-2 Kassen, die jährlich mindestens zwei Bestandesschätzungen durchführen, sind zu einer neuen Schätzung im
-Schadenfalle nicht verpflichtet.
-3 Zur Ermittlung des massgeblichen Schadens wird der Erlös aus den verwertbaren Teilen des Tieres vom
-Schätzungswert abgezogen.
+<sup>1</sup> Im Schadenfall ist der Schätzungswert des Tieres neu festzusetzen; dabei ist vom Wert des Tieres vor der Krankheit oder dem Unfall auszugehen.
 
-Art. 33
+Kassen, die jährlich mindestens zwei Bestandesschätzungen durchführen, sind zu einer neuen Schätzung im Schadenfalle nicht verpflichtet.
 
-4. Höhe der Entschädigung
+<sup>2</sup> Zur Ermittlung des massgeblichen Schadens wird der Erlös aus den verwertbaren Teilen des Tieres vom Schätzungswert abgezogen.
 
-Die Entschädigung beträgt 60 bis 80 Prozent des massgeblichen Schadens.
-Art. 34
+###### Art. 33 4. Höhe der Entschädigung
 
-5. Verweigerungsgründe
+<sup>1</sup> Die Entschädigung beträgt 60 bis 80 Prozent des massgeblichen Schadens.
 
-Die Kasse leistet keine Entschädigung, wenn:
-1.
+###### Art. 34 5. Verweigerungsgründe
 
-der Schaden auf einen Brand, ein Kriegs- oder Elementarereignis zurückzuführen ist;
+<sup>1</sup> Die Kasse leistet keine Entschädigung, wenn:
 
-2.
+- 1. der Schaden auf einen Brand, ein Kriegs- oder Elementarereignis zurückzuführen ist;
+- 2. der Versicherungsnehmer aufgrund der Tierseuchengesetzgebung entschädigt wird;
+- 3. der Versicherungsnehmer den Schaden absichtlich verschuldet hat;
+- 4. ein Tier gegen dasselbe Risiko anderweitig versichert ist, unter Vorbehalt der privaten Zusatzversicherung für den bei der Kasse nicht versicherten Mehrwert besonders wertvoller Zuchttiere;
+- 5. der Schaden infolge Diebstahls oder spurlosem Verschwinden eingetreten ist;
+- 6. der Schaden durch blosse Wertverminderung des Tieres entstanden ist.
 
-der Versicherungsnehmer aufgrund der Tierseuchengesetzgebung entschädigt wird;
+###### Art. 35 6. Herabsetzungsgründe
 
-3.
+<sup>1</sup> Der Vorstand setzt die Entschädigung herab oder verweigert sie ganz, wenn der Versicherungsnehmer:
 
-der Versicherungsnehmer den Schaden absichtlich verschuldet hat;
+- 1. den Schaden fahrlässig verschuldet hat;
+- 2. gegen die Vorschriften über die Viehversicherung verstossen hat;
+- 3. den Schaden durch zivilrechtliche Ansprüche gegen Dritte ganz oder teilweise decken kann;
+- 4. Tatsachen, welche die Leistungspflicht der Versicherung ausschliessen oder herabsetzen, zum Zwecke der Täuschung unrichtig mitgeteilt oder verschwiegen hat.
 
-4.
+<sup>2</sup> Bei leichtem Verschulden kann von einer Herabsetzung abgesehen werden.
 
-ein Tier gegen dasselbe Risiko anderweitig versichert ist, unter Vorbehalt der privaten Zusatzversicherung für den
-bei der Kasse nicht versicherten Mehrwert besonders wertvoller Zuchttiere;
+###### Art. 36 7. Zusätzliche Pflichten der Mitglieder
 
-5.
+<sup>1</sup> Bei der Schlachtung von Tieren, die durch die Kasse übernommen werden, können die Mitglieder zur Mithilfe und nach Massgabe der Statuten zum Bezug des geniessbaren Fleisches verpflichtet werden.
 
-der Schaden infolge Diebstahls oder spurlosem Verschwinden eingetreten ist;
+###### Art. 37 Weitere Kassenleistungen
 
-6.
+<sup>1</sup> Die Kassen übernehmen die Kosten der ordentlichen Bestandesschätzungen sowie im Entschädigungsfall die Kosten der Schlachtung, der Fleischschau, des Fleischschauberichtes und der Fleischverwertung.
 
-der Schaden durch blosse Wertverminderung des Tieres entstanden ist.
+<sup>2</sup> Die Kosten der Einzelschätzungen und Zwischenschätzungen können nach Massgabe der Statuten ganz oder teilweise durch die Kassen übernommen werden.
 
-Art. 35
+<sup>3</sup> Die Kassen können nach Massgabe der Statuten versicherbare Schäden übernehmen, die beim Hertransport neu erworbener, versicherungsfähiger Tiere entstehen.
 
-6. Herabsetzungsgründe
+<sup>4</sup> Die Statuten bestimmen, in welchem Ausmass die Kassen Beiträge an die Kosten lebensrettender Operationen und an die Schäden bei Finnenbefall von Schlachttieren leisten dürfen.
 
-1 Der Vorstand setzt die Entschädigung herab oder verweigert sie ganz, wenn der Versicherungsnehmer:
+###### Art. 38 Einrichtungen und Hilfsmittel der Kassen
 
-1.
+<sup>1</sup> Die Kassen können eigene Schlachtanlagen erstellen sowie andere der Erfüllung des Versicherungszweckes dienende Einrichtungen und Hilfsmittel anschaffen.
 
-den Schaden fahrlässig verschuldet hat;
+<sup>2</sup> An gemeinschaftlichen Einrichtungen und Hilfsmitteln können sich die Kassen beteiligen.
 
-2.
+## 1.5 Finanzielle Bestimmungen
 
-gegen die Vorschriften über die Viehversicherung verstossen hat;
+###### Art. 39 Einnahmen
 
-3.
+<sup>1</sup> Die Einnahmen der Viehversicherungskassen setzen sich aus den Prämien der Versicherungsnehmerinnen und Versicherungsnehmer sowie den Zinsen und allfällig weiteren Einkünften zusammen. \*
 
-den Schaden durch zivilrechtliche Ansprüche gegen Dritte ganz oder teilweise decken kann;
+<sup>2</sup> Die Statuten können vorsehen, dass beim Eintritt von Mitgliedern ein einmaliges Eintrittsgeld zu entrichten ist.
 
-4.
+###### Art. 40 Betriebskapital
 
-Tatsachen, welche die Leistungspflicht der Versicherung ausschliessen oder herabsetzen, zum Zwecke der
-Täuschung unrichtig mitgeteilt oder verschwiegen hat.
-2 Bei leichtem Verschulden kann von einer Herabsetzung abgesehen werden.
+<sup>1</sup> Die Viehversicherungskassen sollen jederzeit über ein ausreichendes Betriebskapital verfügen.
 
-Art. 36
+###### Art. 41 Versicherungsprämien
 
-7. Zusätzliche Pflichten der Mitglieder
+<sup>1</sup> Die Versicherungsprämien können aufgrund der Schätzungswerte oder in der Form von Stückbeiträgen festgesetzt werden; für jedes versicherte Stück Vieh ist eine ganze Jahresprämie zu entrichten.
 
-Bei der Schlachtung von Tieren, die durch die Kasse übernommen werden, können die Mitglieder zur Mithilfe und nach
-Massgabe der Statuten zum Bezug des geniessbaren Fleisches verpflichtet werden.
-Art. 37
+<sup>2</sup> Die Prämien sind durch die Mitgliederversammlung unter Berücksichtigung der voraussichtlich zu deckenden Schäden und der Vermögenslage der Viehversicherungskasse festzusetzen.
 
-Weitere Kassenleistungen
+<sup>3</sup> Reichen die Mittel der Kasse zur Deckung der Ausgaben nicht aus, kann eine ausserordentliche Mitgliederversammlung Nachschüsse der Versicherungsnehmer beschliessen.
 
-1 Die Kassen übernehmen die Kosten der ordentlichen Bestandesschätzungen sowie im Entschädigungsfall die Kosten
-der Schlachtung, der Fleischschau, des Fleischschauberichtes und der Fleischverwertung.
-2 Die Kosten der Einzelschätzungen und Zwischenschätzungen können nach Massgabe der Statuten ganz oder
-teilweise durch die Kassen übernommen werden.
-3 Die Kassen können nach Massgabe der Statuten versicherbare Schäden übernehmen, die beim Hertransport neu
-erworbener, versicherungsfähiger Tiere entstehen.
-4 Die Statuten bestimmen, in welchem Ausmass die Kassen Beiträge an die Kosten lebensrettender Operationen und
-an die Schäden bei Finnenbefall von Schlachttieren leisten dürfen.
+<sup>4</sup> Die Kassen können Versicherungsnehmern, die während mehreren Jahren die Versicherung nicht in Anspruch genommen haben, eine Ermässigung der Prämie gewähren.
 
-Art. 38
+###### Art. 42 \* …
 
-Einrichtungen und Hilfsmittel der Kassen
+###### Art. 43 Rechnungswesen
 
-1 Die Kassen können eigene Schlachtanlagen erstellen sowie andere der Erfüllung des Versicherungszweckes
-dienende Einrichtungen und Hilfsmittel anschaffen.
-2 An gemeinschaftlichen Einrichtungen und Hilfsmitteln können sich die Kassen beteiligen.
+<sup>1</sup> Die Viehversicherungskassen sind verpflichtet, einen Reservefonds anzulegen.
 
-5.
+<sup>2</sup> Rechnungsjahr ist das Kalenderjahr.
 
-Finanzielle Bestimmungen
+<sup>3</sup> Die von der Mitgliederversammlung genehmigten Jahresrechnungen sind spätestens Ende März bei der zuständigen Direktion zur Kontrolle einzureichen. \*
 
-Art. 39
+<sup>4</sup> … \*
 
-Einnahmen
+###### Art. 44 \* Liquidation
 
-1 Die Einnahmen der Viehversicherungskassen setzen sich aus den Prämien der Versicherungsnehmer, den Beiträgen
+<sup>1</sup> Wird eine Viehversicherungskasse aufgelöst, ist das vorhandene Vermögen an die Versicherungsnehmerinnen und Versicherungsnehmer im Verhältnis ihrer Beiträge, die sie in den letzten drei Jahren geleistet haben, auszubezahlen.
 
-des Bundes 3 und des Kantons sowie den Zinsen und allfällig weiteren Einkünften zusammen.
-2 Die Statuten können vorsehen, dass beim Eintritt von Mitgliedern ein einmaliges Eintrittsgeld zu entrichten ist.
+## 1.6 Rechtsmittel
 
-Art. 40
+###### Art. 45 \* Beschwerde gegen Einschätzungen
 
-Betriebskapital
+<sup>1</sup> Gegen Einschätzungen der Tiere durch die Schätzerinnen und Schätzer kann binnen fünf Tagen nach erfolgter Zustellung beim Vorstand schriftlich Beschwerde erhoben werden.
 
-Die Viehversicherungskassen sollen jederzeit über ein ausreichendes Betriebskapital verfügen.
-Art. 41
+<sup>2</sup> Die an der Einschätzung beteiligten Vorstandsmitglieder haben in den Ausstand zu treten.
 
-Versicherungsprämien
+<sup>3</sup> Schätzungsentscheide des Vorstandes können binnen fünf Tagen nach erfolgter Zustellung mit Beschwerde beim Verwaltungsgericht angefochten werden. \*
 
-1 Die Versicherungsprämien können aufgrund der Schätzungswerte oder in der Form von Stückbeiträgen festgesetzt
-werden; für jedes versicherte Stück Vieh ist eine ganze Jahresprämie zu entrichten.
-2 Die Prämien sind durch die Mitgliederversammlung unter Berücksichtigung der voraussichtlich zu deckenden
-Schäden und der Vermögenslage der Viehversicherungskasse festzusetzen.
-3 Reichen die Mittel der Kasse zur Deckung der Ausgaben nicht aus, kann eine ausserordentliche
-Mitgliederversammlung Nachschüsse der Versicherungsnehmer beschliessen.
-4 Die Kassen können Versicherungsnehmern, die während mehreren Jahren die Versicherung nicht in Anspruch
-genommen haben, eine Ermässigung der Prämie gewähren.
+###### Art. 46 \* Übrige Beschwerde
 
-Art. 42
+<sup>1</sup> Beschwerden gegen das Obligatorium der Viehversicherung, gegen Verfügungen und Entscheide des Vorstandes sowie gegen Beschlüsse und Wahlen der Mitgliederversammlung können binnen 20 Tagen bei der zuständigen Direktion eingereicht werden.
 
-Kantonsbeiträge 6
+<sup>2</sup> Entscheide der zuständigen Direktion können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde beim Verwaltungsgericht angefochten werden.
 
-1 Der Kanton leistet an die anerkannten Viehversicherungskassen jährliche Beiträge.
-2 Die Höhe der Beiträge und die Voraussetzungen für die Entrichtung von Beiträgen werden durch den Landrat in der
+# 2 Freiwillige Versicherung
 
-Vollziehungsverordnung 4 festgelegt.
-3 Sind die jährlichen Prämienleistungen der Tierbesitzer kleiner als die Kantonsbeiträge, wird der Kantonsbeitrag auf
-die Höhe der Leistung des Tierbesitzers gekürzt.
+###### Art. 47 Versicherbare Tiere
 
-Art. 43
+<sup>1</sup> Schafe, Ziegen und Schweine im Alter von mindestens acht Wochen können nach Massgabe der kantonalen Gesetzgebung und der Statuten in die Viehversicherung aufgenommen werden; die Beschränkung der Versicherung auf Zuchttiere sowie auf Tiere nichtindustrieller Zucht und Mastbetriebe ist zulässig.
 
-Rechnungswesen
+<sup>2</sup> Der Besitzer hat sämtliche versicherbaren Tiere einer Gattung versichern zu lassen.
 
-1 Die Viehversicherungskassen sind verpflichtet, einen Reservefonds anzulegen.
-2 Rechnungsjahr ist das Kalenderjahr.
-3 Die von der Mitgliederversammlung genehmigten Jahresrechnungen sind spätestens Ende März bei der zuständigen
+###### Art. 48 Mitgliedschaft
 
-Direktion 5 zur Kontrolle einzureichen.
-4 Die zuständige Direktion 5 sorgt für den Eingang der Bundesbeiträge und bezahlt diese zusammen mit den
-Kantonsbeiträgen für das abgelaufene Jahr den Viehversicherungskassen aus.
+<sup>1</sup> Wer nur Schafe, Ziegen oder Schweine besitzt, erwirbt durch die Aufnahme seiner Tiere in die Viehversicherung die Mitgliedschaft der Kasse, hat aber in Angelegenheiten, die ausschliesslich die obligatorische Viehversicherung betreffen, kein Stimmrecht.
 
-Art. 44
+###### Art. 49 Versicherungsprämien
 
-Liquidation
+<sup>1</sup> Bei der Versicherung von Schafen, Ziegen und Schweinen sind Pauschalprämien zulässig.
 
-1 Wird eine Viehversicherungskasse aufgelöst, ist das vorhandene Vermögen bei der Kantonalbank zinstragend
-anzulegen.
-2 Wird binnen zehn Jahren im gleichen Versicherungskreis wieder eine Viehversicherungskasse nach den gesetzlichen
-Bestimmungen gegründet, sind das Vermögen sowie die Zinsen dieser neuen Kasse zur Bildung ihres Reservefonds zu
-übergeben.
-3 Erfolgt binnen der genannten Frist keine Neugründung einer Viehversicherungskasse, fallen das Vermögen sowie die
-Zinsen der kantonalen Tierseuchenkasse zu.
+###### Art. 50 Anwendbare Vorschriften
 
-6.
+<sup>1</sup> Auf die freiwillige Viehversicherung sind im übrigen die Vorschriften über die obligatorische Versicherung sinngemäss anzuwenden.
 
-Rechtsmittel
+<sup>2</sup> Der Vorstand kann jedoch auf die tierärztliche Untersuchung gemäss Art. 25 Abs. 3 verzichten.
 
-Art. 45
+###### Art. 51 Pferde
 
-Beschwerde gegen Einschätzungen 7
+<sup>1</sup> Pferde können nicht in die Viehversicherung aufgenommen werden.
 
-1 Gegen Einschätzungen der Tiere durch die Schätzerinnen und Schätzer kann binnen fünf Tagen nach erfolgter
-Zustellung beim Vorstand schriftlich Beschwerde erhoben werden.
-2 Die an der Einschätzung beteiligten Vorstandsmitglieder haben in den Ausstand zu treten.
+# 3 Straf-, Übergangs- und Schlussbestimmungen
 
-3 Schätzungsentscheide des Vorstandes können binnen fünf Tagen nach erfolgter Zustellung mit Beschwerde bei der
-zuständigen Direktion angefochten werden, die endgültig entscheidet.
+###### Art. 52 \* …
 
-Art. 46
+###### Art. 53 Statuten
 
-Übrige Beschwerde 7
+<sup>1</sup> Die Statuten der bei Inkrafttreten dieses Gesetzes bereits bestehenden Viehversicherungskassen sind bis zum 31. Dezember 1974 diesem Gesetz anzupassen.
 
-1 Beschwerden gegen das Obligatorium der Viehversicherung, gegen Verfügungen und Entscheide des Vorstandes
-sowie gegen Beschlüsse und Wahlen der Mitgliederversammlung können binnen 20 Tagen bei der zuständigen
-Direktion eingereicht werden.
-2 Entscheide der zuständigen Direktion können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde beim
-Verwaltungsgericht angefochten werden.
+###### Art. 54 \* Vollzug
 
-II.
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
 
-FREIWILLIGE VERSICHERUNG
+###### Art. 55 Rechtskraft
 
-Art. 47
+<sup>1</sup> Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde in Kraft.
 
-Versicherbare Tiere
-
-1 Schafe, Ziegen und Schweine im Alter von mindestens acht Wochen können nach Massgabe der kantonalen
-Gesetzgebung und der Statuten in die Viehversicherung aufgenommen werden; die Beschränkung der Versicherung auf
-Zuchttiere sowie auf Tiere nichtindustrieller Zucht und Mastbetriebe ist zulässig.
-2 Der Besitzer hat sämtliche versicherbaren Tiere einer Gattung versichern zu lassen.
-
-Art. 48
-
-Mitgliedschaft
-
-Wer nur Schafe, Ziegen oder Schweine besitzt, erwirbt durch die Aufnahme seiner Tiere in die Viehversicherung die
-Mitgliedschaft der Kasse, hat aber in Angelegenheiten, die ausschliesslich die obligatorische Viehversicherung betreffen,
-kein Stimmrecht.
-Art. 49
-
-Versicherungsprämien
-
-Bei der Versicherung von Schafen, Ziegen und Schweinen sind Pauschalprämien zulässig.
-Art. 50
-
-Anwendbare Vorschriften
-
-1 Auf die freiwillige Viehversicherung sind im übrigen die Vorschriften über die obligatorische Versicherung sinngemäss
-anzuwenden.
-2 Der Vorstand kann jedoch auf die tierärztliche Untersuchung gemäss Art. 25 Abs. 3 verzichten.
-
-Art. 51
-
-Pferde
-
-Pferde können nicht in die Viehversicherung aufgenommen werden.
-III.
-
-STRAF-, ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-
-Art. 52
-
-Übertretungen, Disziplinarvergehen
-
-1 Übertretungen dieses Gesetzes, der Vollziehungsverordnung 4 sowie der Statuten der Viehversicherungskassen
-
-werden mit Busse 8 bestraft.
-2 Disziplinarvergehen kann der Vorstand der Viehversicherungskasse mit Verweis oder mit einer Ordnungsbusse bis
-zu Fr. 100.- bestrafen.
-3 Nach erfolgloser Mahnung kann der Vorstand die einem Säumigen obliegenden Arbeiten auf dessen Kosten durch
-Dritte besorgen lassen.
-
-Art. 53
-
-Statuten
-
-Die Statuten der bei Inkrafttreten dieses Gesetzes bereits bestehenden Viehversicherungskassen sind bis zum 31.
-Dezember 1974 diesem Gesetz anzupassen.
-Art. 54
-
-Vollzug
-
-Der Landrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Vorschriften 4 .
-Art. 55
-
-Rechtskraft
-
-1 Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde in Kraft.
-2 Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben.
-
-Endnoten
-1
+<sup>2</sup> Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben.
 
 A 1974, 863
 
-2
+# Änderungstabelle - Nach Beschluss
 
-NG 171.1
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 28.04.1974 | 28.04.1974 | Erlass | Erstfassung | A 1974, 863 |
+| 24.04.1994 | 24.04.1994 | Art. 8 Abs. 1 | geändert | A 1994, 682 |
+| 24.04.1994 | 24.04.1994 | Art. 8 Abs. 2 | geändert | A 1994, 682 |
+| 24.04.1994 | 24.04.1994 | Art. 8 Abs. 3 | geändert | A 1994, 682 |
+| 24.04.1994 | 24.04.1994 | Art. 10 Abs. 2 | geändert | A 1994, 682 |
+| 24.04.1994 | 24.04.1994 | Art. 43 Abs. 3 | geändert | A 1994, 682 |
+| 23.10.1994 | 01.01.1995 | Art. 1 | totalrevidiert | A 1994, 1747 |
+| 24.10.2001 | 01.01.2002 | Art. 45 | totalrevidiert | A 2001 1459, A 2002, 6 |
+| 24.10.2001 | 01.01.2002 | Art. 46 | totalrevidiert | A 2001 1459, A 2002, 6 |
+| 25.10.2006 | 01.01.2007 | Art. 52 | totalrevidiert | A 2006, 1705, A 2007, 5 |
+| 23.01.2008 | 01.05.2008 | Art. 18 | totalrevidiert | A 2008, 179, 694 |
+| 19.10.2011 | 01.01.2012 | Erlasstitel | geändert | A 2011, 1377, A 2012, 100 |
+| 19.10.2011 | 01.01.2012 | Art. 25 Abs. 5 | aufgehoben | A 2011, 1377, A 2012, 100 |
+| 19.10.2011 | 01.01.2012 | Art. 39 Abs. 1 | geändert | A 2011, 1377, A 2012, 100 |
+| 19.10.2011 | 01.01.2012 | Art. 42 | aufgehoben | A 2011, 1377, A 2012, 100 |
+| 19.10.2011 | 01.01.2012 | Art. 43 Abs. 4 | aufgehoben | A 2011, 1377, A 2012, 100 |
+| 19.10.2011 | 01.01.2012 | Art. 44 | totalrevidiert | A 2011, 1377, A 2012, 100 |
+| 19.10.2011 | 01.01.2012 | Art. 45 Abs. 3 | geändert | A 2011, 1377, A 2012, 100 |
+| 19.10.2011 | 01.01.2012 | Art. 52 | aufgehoben | A 2011, 1377, A 2012, 100 |
+| 19.10.2011 | 01.01.2012 | Art. 54 | totalrevidiert | A 2011, 1377, A 2012, 100 |
 
-3
+# Änderungstabelle - Nach Artikel
 
-Heute: aufgehoben gemäss Bundesgesetz vom 5. Mai 1977 über Massnahmen zum Ausgleich des Bundeshaushaltes,
-SR 611.04
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 28.04.1974 | 28.04.1974 | Erstfassung | A 1974, 863 |
+| Erlasstitel | 19.10.2011 | 01.01.2012 | geändert | A 2011, 1377, A 2012, 100 |
+| Art. 1 | 23.10.1994 | 01.01.1995 | totalrevidiert | A 1994, 1747 |
+| Art. 8 Abs. 1 | 24.04.1994 | 24.04.1994 | geändert | A 1994, 682 |
+| Art. 8 Abs. 2 | 24.04.1994 | 24.04.1994 | geändert | A 1994, 682 |
+| Art. 8 Abs. 3 | 24.04.1994 | 24.04.1994 | geändert | A 1994, 682 |
+| Art. 10 Abs. 2 | 24.04.1994 | 24.04.1994 | geändert | A 1994, 682 |
+| Art. 18 | 23.01.2008 | 01.05.2008 | totalrevidiert | A 2008, 179, 694 |
+| Art. 25 Abs. 5 | 19.10.2011 | 01.01.2012 | aufgehoben | A 2011, 1377, A 2012, 100 |
+| Art. 39 Abs. 1 | 19.10.2011 | 01.01.2012 | geändert | A 2011, 1377, A 2012, 100 |
+| Art. 42 | 19.10.2011 | 01.01.2012 | aufgehoben | A 2011, 1377, A 2012, 100 |
+| Art. 43 Abs. 3 | 24.04.1994 | 24.04.1994 | geändert | A 1994, 682 |
+| Art. 43 Abs. 4 | 19.10.2011 | 01.01.2012 | aufgehoben | A 2011, 1377, A 2012, 100 |
+| Art. 44 | 19.10.2011 | 01.01.2012 | totalrevidiert | A 2011, 1377, A 2012, 100 |
+| Art. 45 | 24.10.2001 | 01.01.2002 | totalrevidiert | A 2001 1459, A 2002, 6 |
+| Art. 45 Abs. 3 | 19.10.2011 | 01.01.2012 | geändert | A 2011, 1377, A 2012, 100 |
+| Art. 46 | 24.10.2001 | 01.01.2002 | totalrevidiert | A 2001 1459, A 2002, 6 |
+| Art. 52 | 25.10.2006 | 01.01.2007 | totalrevidiert | A 2006, 1705, A 2007, 5 |
+| Art. 52 | 19.10.2011 | 01.01.2012 | aufgehoben | A 2011, 1377, A 2012, 100 |
+| Art. 54 | 19.10.2011 | 01.01.2012 | totalrevidiert | A 2011, 1377, A 2012, 100 |
 
-4
-
-NG 826.21
-
-5
-
-Fassung gemäss Landsgemeindebeschluss vom 24. April 1994, A 1994, 682
-
-6
-
-Fassung gemäss Landsgemeindebeschluss vom 23. Oktober 1994, A 1994, 1747; in Kraft seit 1. Januar 1995
-
-7
-
-Fassung gemäss Landratsbeschluss vom 24. Oktober 2001, A 2001 1459, A 2002, 6; in Kraft seit 1. Januar 2002; vom
-Bund genehmigt am 28. Januar 2002
-
-8
-
-Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
-
-9
-
-Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft seit 1. Mai 2008
+[^1]: NG 171.1
