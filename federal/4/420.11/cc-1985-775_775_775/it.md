@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/775_775_775"
 title: "Ordinanza del 10 giugno 1985 relativa alla legge federale sulla promozione della ricerca e dell'innovazione (Ordinanza sulla promozione della ricerca e dell'innovazione, O-LPRI)"
 short: "O-LPRI"
 lang: "it"
-version: "2011-10-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/775_775_775/20111013/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-775_775_775-20111013-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/775_775_775/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-775_775_775-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ della ricerca e dell’innovazione
 420.11
 
 (Ordinanza sulla promozione della ricerca e dell’innovazione, O-LPRI)1
-del 10 giugno 1985 (Stato 13 ottobre 2011)
+del 10 giugno 1985 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 16b capoverso 1 lettera d e 32 della legge federale
@@ -378,7 +378,7 @@ incombono al centro di competenze sono segnatamente i seguenti:
 23
 
 Introdotto dal n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1861).
-Le presenti direttive non sono pubblicate nella RU; sono disponibili presso la Segreteria
+Le presenti direttive non sono pubblicate nella RU, sono disponibili presso la Segreteria
 di Stato (RU 2004 4263).
 Introdotta dal n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1861).
 
@@ -602,7 +602,7 @@ dell’anno civile.
 
 8
 
-Le presenti direttive non sono pubblicate nella RU; sono disponibili presso la Segreteria
+Le presenti direttive non sono pubblicate nella RU, sono disponibili presso la Segreteria
 di Stato (RU 2004 4263).
 Introdotta dal n. I dell’O del 26 set. 2008, in vigore dal 1° nov. 2008 (RU 2008 4617).
 
@@ -1139,37 +1139,6 @@ prodotti o dei procedimenti di affermarsi sul mercato.
 3 Sono esclusi contributi diretti ai partner attuatori.
 
 Art. 10obis 45
-
-Misure straordinarie adottate a causa della forza del franco svizzero
-(Art. 16b e 16f cpv. 1 LPRI)
-
-La CTI può ampliare temporaneamente le sue misure promozionali nel modo
-seguente:
-a.
-
-in deroga all’articolo 10o capoverso 2, può sostenere un progetto fino
-all’immissione sul mercato dei prodotti o dei procedimenti;
-
-b.
-
-può fissare una partecipazione del partner attuatore ai costi complessivi del
-progetto inferiore al 50 per cento senza tener conto delle limitazioni di cui
-all’articolo 10q capoverso 3;
-
-c.
-
-può includere i costi seguenti nei costi complessivi di progetto computabili:
-1. in deroga all’articolo 10s capoverso 3 lettera a, i costi per l’ottimizzazione del prodotto e dei processi di fabbricazione in serie;
-2. in deroga all’articolo 10s capoverso 3 lettera c, i costi per l’immissione
-sul mercato;
-
-d.
-
-in deroga all’articolo 10s capoverso 6, può accordare contributi per i costi
-per il personale secondo la tariffa C dell’allegato a tutte le istituzioni di
-ricerca aventi diritto ai contributi e, in aggiunta a ciò, versare a queste ultime
-overhead pari al 20 per cento.
-
 Art. 10p
 
 Istituzioni di ricerca aventi diritto ai contributi
@@ -1198,21 +1167,8 @@ le alte scuole pedagogiche riconosciute secondo il diritto cantonale.
 
 criteri:
 a.
-45
-46
-47
-
-16
 
 l’attività di ricerca è lo scopo del centro di ricerca;
-Introdotto dal n. I dell’O del 12 ott. 2011, in vigore dal 13 ott. 2011 con effetto fino al
-31 dic. 2011 (RU 2011 4541).
-RS 414.20
-RS 414.71
-
-Ordinanza sulla promozione della ricerca e dell’innovazione
-
-420.11
 
 b.
 
@@ -1241,7 +1197,25 @@ una parte uguale almeno al 10 per cento dei contributi federali.
 
 a.
 
+45
+46
+47
+48
+
+16
+
 ... 48
+
+Introdotto dal n. I dell’O del 12 ott. 2011, in vigore dal 13 ott. 2011 con effetto fino al
+31 dic. 2011 (RU 2011 4541).
+RS 414.20
+RS 414.71
+Sospesa fino al 14 lug. 2012 giusta il n. II dell’O del 22 giu. 2011, in vigore dal
+15 lug. 2011 (RU 2011 3151).
+
+Ordinanza sulla promozione della ricerca e dell’innovazione
+
+420.11
 
 abis 49 fissare un’aliquota inferiore al 10 per cento oppure rinunciare del tutto alla
 parte in contanti qualora le capacità economiche del partner attuatore non
@@ -1280,22 +1254,9 @@ progetti con un significativo potenziale innovativo e senza partner attuatori se
 progetti preliminari:
 a.
 
-48
-49
-
 forniscono risultati segnatamente sotto forma di simulazioni computerizzate,
 modelli di calcolo, risultati di misurazioni sperimentali, dati statistici nonché
 rapporti su studi clinici e preclinici;
-Sospesa fino al 14 lug. 2012 giusta il n. II dell’O del 22 giu. 2011, in vigore dal 15 lug.
-2011 (RU 2011 3151).
-Introdotta dal n. I dell’O del 22 giu. 2011, in vigore dal 15 lug. 2011 con effetto fino al
-14 lug. 2012 (RU 2011 3151).
-
-17
-
-420.11
-
-Scienza e ricerca
 
 b.
 
@@ -1319,6 +1280,17 @@ sviluppo
 
 dei partner attuatori sono calcolati in base ai costi complessivi di progetto computabili.
 2 I costi complessivi di progetto computabili sono:
+
+49
+
+Introdotta dal n. I dell’O del 22 giu. 2011, in vigore dal 15 lug. 2011 con effetto fino al
+14 lug. 2012 (RU 2011 3151).
+
+17
+
+420.11
+
+Scienza e ricerca
 
 a.
 
@@ -1352,28 +1324,14 @@ l’immissione sul mercato.
 4 I contributi CTI coprono i costi degli aventi diritto ai contributi di cui al capo-
 
 verso 2 lettera a. In casi motivati, coprono inoltre i costi di cui al capoverso 2 lettera b.
-5 ... 50
-5bis I contributi coprono in ogni caso al massimo la metà dei costi complessivi di
-progetto computabili. Sono fatti salvi contributi CTI più cospicui erogati per progetti
-di cui agli articoli 10obis lettera b, 10q capoverso 3 lettere a e b nonché 10r.51
+5 I contributi coprono in ogni caso al massimo la metà dei costi complessivi di pro-
+
+getto computabili. Sono fatti salvi contributi CTI più cospicui erogati per progetti di
+cui all’articolo 10q capoverso 3 lettere a e b nonché all’articolo 10r. 50
+5bis ...51
 6 I contributi per i costi indiretti di progetto (overhead) sono accordati unicamente
 alle scuole universitarie professionali con una contabilità analitica. Essi confluiscono
-nei contributi per i costi del personale.
-
-50
-51
-
-18
-
-Sospeso fino al 31 dic. 2011 giusta il n. III dell’O del 12 ott. 2011, in vigore dal 13 ott.
-2011 (RU 2011 4541).
-Introdotto dal n. I dell’O del 12 ott. 2011, in vigore dal 13 ott. 2011 con effetto fino al
-31 dic. 2011 (RU 2011 4541).
-
-Ordinanza sulla promozione della ricerca e dell’innovazione
-
-420.11
-
+nei contributi per i costi del personale.52
 7 I dettagli relativi al calcolo dei contributi sono definiti nell’allegato.
 
 Art. 10t
@@ -1397,7 +1355,23 @@ sono definiti in base al decreto di finanziamento del Parlamento.
 4 Un’impresa può ricevere al massimo un assegno per l’innovazione ogni quattro
 
 anni.
+
+50
+51
+52
+
+18
+
+Vedi anche la disp. trans. della mod. del 12 ott. 2011 alla fine del presente testo.
+Introdotto dal n. I dell’O del 12 ott. 2011, in vigore dal 13 ott. 2011 con effetto fino al
+31 dic. 2011 (RU 2011 4541).
+Vedi anche la disp. trans. della mod. del 24 nov. 2010 alla fine del presente testo.
+
+Ordinanza sulla promozione della ricerca e dell’innovazione
+
 Art. 10u
+
+420.11
 
 Imprenditorialità basata sulla scienza
 (art. 16c cpv. 1 LPRI)
@@ -1442,12 +1416,7 @@ il prodotto, il processo o il piano imprenditoriale:
 1. è innovativo e basato sulla scienza, e
 2. presenta un importante potenziale di mercato;
 
-19
-
-420.11
 c.
-
-Scienza e ricerca
 
 il gruppo costitutivo mostra un grande impegno nel progetto e dispone delle
 competenze necessarie per l’attuazione.
@@ -1470,6 +1439,12 @@ l’economia.
 1, un limite di spesa annuo entro i limiti dei fondi disponibili. Essa considera a tal
 fine gli altri flussi di capitali da parte di enti pubblici e di terzi a favore delle organizzazioni in questione e altre misure regionali nel settore del trasferimento di sapere
 e tecnologie.
+
+19
+
+420.11
+
+Scienza e ricerca
 
 Art. 10x
 
@@ -1521,13 +1496,6 @@ competenze dei richiedenti necessarie per la riuscita del progetto.
 4 Se l’istituzione di ricerca non è ancora stata individuata, il partner attuatore può
 
 richiedere la garanzia di assunzione dei costi. La domanda include:
-
-20
-
-Ordinanza sulla promozione della ricerca e dell’innovazione
-
-420.11
-
 a.
 
 una descrizione del progetto che fornisca informazioni sul livello innovativo
@@ -1544,11 +1512,11 @@ la garanzia di assunzione dei costi richiesta;
 
 d.
 
-le prestazioni proprie dei partner attuatori previste.52
+le prestazioni proprie dei partner attuatori previste.53
 
 Art. 10y
 
-Concessione di misure promozionali53
+Concessione di misure promozionali54
 (art. 16f cpv. 1 e 28a cpv. 1 lett. c LPRI)
 
 1 Se la CTI approva una domanda di contribuzione o un’altra misura promozionale,
@@ -1564,7 +1532,21 @@ gli obblighi dei richiedenti.
 
 2 Se la CTI vincola la concessione di contributi alla condizione che il partner di
 
-ricerca e il partner attuatore abbiano stipulato una convenzione sulla proprietà intellettuale e sui diritti di utilizzazione, oppure se il partner di ricerca e il partner attuatore presentano tale convenzione alla CTI prima della stipula del contratto di cui al
+ricerca e il partner attuatore abbiano stipulato una convenzione sulla proprietà intel53
+54
+
+20
+
+Introdotto dal n. I dell’O del 22 giu. 2011, in vigore dal 15 lug. 2011 con effetto fino al
+14 lug. 2013 (RU 2011 3151).
+Nuovo testo giusta il n. I dell’O del 22 giu. 2011, in vigore dal 15 lug. 2011 con effetto
+fino al 14 lug. 2013 (RU 2011 3151).
+
+Ordinanza sulla promozione della ricerca e dell’innovazione
+
+420.11
+
+lettuale e sui diritti di utilizzazione, oppure se il partner di ricerca e il partner attuatore presentano tale convenzione alla CTI prima della stipula del contratto di cui al
 capoverso 1, tale convenzione deve stabilire segnatamente:
 a.
 
@@ -1593,24 +1575,7 @@ colo 10x capoverso 4, la CTI assicura mediante decisione un importo massimo
 corrispondente e fissa il termine entro il quale deve essere presentata una domanda ai
 sensi dell’articolo 10x capoversi 1–3. La CTI può vincolare la decisione a ulteriori
 condizioni e oneri. L’importo complessivo disponibile per la garanzia di assunzione
-dei costi è determinato tenendo conto dei crediti approvati dal Parlamento.54
-52
-53
-54
-
-Introdotto dal n. I dell’O del 22 giu. 2011, in vigore dal 15 lug. 2011 con effetto fino al
-14 lug. 2013 (RU 2011 3151).
-Nuovo testo giusta il n. I dell’O del 22 giu. 2011, in vigore dal 15 lug. 2011 con effetto
-fino al 14 lug. 2013 (RU 2011 3151).
-Introdotto dal n. I dell’O del 22 giu. 2011, in vigore dal 15 lug. 2011 con effetto fino al
-14 lug. 2013 (RU 2011 3151).
-
-21
-
-420.11
-
-Scienza e ricerca
-
+dei costi è determinato tenendo conto dei crediti approvati dal Parlamento.55
 Art. 10z
 
 Programmi e progetti internazionali
@@ -1638,12 +1603,21 @@ promuove l’informazione sui programmi internazionali.
 nali:
 a.
 
+55
+
 partecipa alla concezione, alla pianificazione e alla realizzazione di attività di
 promozione nonché alla valutazione di progetti internazionali in seno a organi internazionali, per quanto negli accordi internazionali non sia prevista una
 diversa assegnazione delle competenze. Essa valuta tali progetti, emette raccomandazioni e decide in merito alla concessione di contributi CTI ai partner
 ricercatori svizzeri;
+Introdotto dal n. I dell’O del 22 giu. 2011, in vigore dal 15 lug. 2011 con effetto fino al
+14 lug. 2013 (RU 2011 3151).
 
+21
+
+420.11
 b.
+
+Scienza e ricerca
 
 promuove l’informazione sui programmi, per quanto negli accordi internazionali non sia prevista una diversa assegnazione delle competenze.
 
@@ -1656,10 +1630,10 @@ Finalità della politica svizzera di ricerca
 
 1 Il DFI fissa il termine entro il quale il Consiglio svizzero della scienza e della
 
-tecnologia deve presentare le sue proposte concernenti le finalità della politica svizzera di ricerca.55
+tecnologia deve presentare le sue proposte concernenti le finalità della politica svizzera di ricerca.56
 2 Il DFI e il DFE svolgono le consultazioni di cui all’articolo 22 capoverso 2 LPRI
 
-nei loro rispettivi settori di competenza.56
+nei loro rispettivi settori di competenza.57
 Art. 12
 
 Programmi pluriennali
@@ -1669,24 +1643,10 @@ Programmi pluriennali
 previste nella prossima legislatura, in particolare su:
 a.
 
-55
-56
-
-22
-
 gli scopi principali e le priorità che hanno stabilito e la loro concordanza con
 le finalità della politica svizzera di ricerca;
 
-Nuovo testo giusta il n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000
-(RU 2000 1861).
-Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5461).
-
-Ordinanza sulla promozione della ricerca e dell’innovazione
-
 b.
-
-420.11
 
 la ripartizione dei loro mezzi finanziari in comparazione con l’attività finora
 svolta;
@@ -1702,11 +1662,11 @@ le ripercussioni a livello del personale e a livello finanziario.
 2 La Segreteria di Stato fissa per le istituzioni di promovimento della ricerca, e
 
 l’UFFT per la CTI, il termine entro il quale devono presentare i loro programmi
-pluriennali. 57
+pluriennali. 58
 3 I Politecnici federali e gli istituti annessi coordinano i loro programmi pluriennali
 
-con la pianificazione secondo la legge federale dell’8 ottobre 199958 sull’aiuto alle
-università.59
+con la pianificazione secondo la legge federale dell’8 ottobre 199959 sull’aiuto alle
+università.60
 Art. 13
 
 Verificazione dei programmi pluriennali
@@ -1714,9 +1674,31 @@ Verificazione dei programmi pluriennali
 1 Ogni organo della ricerca verifica, all’atto dell’allestimento della pianificazione
 
 annua secondo l’articolo 27 LPRI, la validità del suo programma pluriennale.
+56
+57
+58
+59
+60
+
+22
+
+Nuovo testo giusta il n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000
+(RU 2000 1861).
+Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5461).
+Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5461).
+RS 414.20
+Nuovo testo giusta il n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000
+(RU 2000 1861).
+
+Ordinanza sulla promozione della ricerca e dell’innovazione
+
+420.11
+
 2 L’organo della ricerca, ad eccezione della CTI, comunica al DFI i motivi per i quali
 
-sono necessarie eventuali modifiche; la CTI li comunica al DFE.60
+sono necessarie eventuali modifiche; la CTI li comunica al DFE.61
 Art. 14
 
 Piano di ripartizione delle istituzioni di promovimento della ricerca
@@ -1727,45 +1709,20 @@ dell’onere complessivo; a titolo di comparazione, devono essere menzionate le 
 corrispondenti dei due anni precedenti. La ripartizione prevista dev’essere motivata.
 
 Sezione 5: Disposizioni comuni per gli organi della ricerca
-(art. 28a, 31 e 31a LPRI)61
+(art. 28a, 31 e 31a LPRI)62
 
 Art. 15
 
-Rapporti62
+Rapporti63
 
 1 Le istituzioni di promovimento della ricerca e la Conferenza universitaria svizzera
 
 presentano al DFI, per il rapporto di gestione, un rapporto sommario della loro
 attività.
-
-57
-58
-59
-60
-61
-62
-
-Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5461).
-RS 414.20
-Nuovo testo giusta il n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000
-(RU 2000 1861).
-Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5461).
-Nuovo testo giusta il n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000
-(RU 2000 1861).
-Introdotto dal n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1861).
-
-23
-
-420.11
-
-Scienza e ricerca
-
 2 Le istituzioni di promovimento della ricerca includono nei loro programmi plurien-
 
 nali un rapporto su attività finanziate con risorse federali durante i quattro anni precedenti.
-Art. 15a63
+Art. 15a64
 
 Proprietà intellettuale
 
@@ -1773,6 +1730,12 @@ Proprietà intellettuale
 
 tive al promovimento della valorizzazione dei risultati della ricerca, tali condizioni
 comprendono in particolare i seguenti punti:
+
+61
+62
+63
+64
+
 a.
 
 i diritti di proprietà intellettuale sui risultati che il ricercatore ha ottenuto
@@ -1793,15 +1756,28 @@ d.
 
 se l’istituzione per la quale il ricercatore lavora sfrutta i diritti di proprietà
 intellettuale sui risultati della ricerca, versa al ricercatore un equo compenso
-secondo i principi dell’articolo 332 capoverso 4 del Codice delle obbligazioni64;
 
+Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5461).
+Nuovo testo giusta il n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000
+(RU 2000 1861).
+Introdotto dal n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1861).
+Introdotto dal n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1861).
+
+23
+
+420.11
+
+Scienza e ricerca
+
+secondo i principi dell’articolo 332 capoverso 4 del Codice delle obbligazioni65;
 e.
 
 se l’istituzione per la quale il ricercatore lavora non sfrutta i diritti di proprietà intellettuale sui risultati della ricerca entro sei mesi dall’annuncio da
 parte del ricercatore, quest’ultimo può chiedere il ritrasferimento dei diritti di
 proprietà intellettuale;
 
-f.65 se nell’esercizio di un’attività finanziata dalla Confederazione e da terzi si
+f.66 se nell’esercizio di un’attività finanziata dalla Confederazione e da terzi si
 ottengono risultati rilevanti in materia di diritti di proprietà intellettuale,
 l’istituzione sostenuta dalla Confederazione partecipa allo sfruttamento di tali diritti almeno nella proporzione in cui la Confederazione ha partecipato al
 costo complessivo del progetto in questione. Sono esclusi i progetti di ricerca
@@ -1811,26 +1787,11 @@ applicata e di sviluppo di cui all’articolo 10o. Le disposizioni di cui alle l
 colati allo stanziamento di aiuti federali, la Confederazione può ridurre i contributi
 versati o richiederne la restituzione.
 
-63
-64
-65
-
-24
-
-Introdotto dal n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1861).
-RS 220
-Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5461).
-
-Ordinanza sulla promozione della ricerca e dell’innovazione
-
-420.11
-
 Sezione 6: Entrata in vigore
 Art. 16
 La presente ordinanza entra in vigore il 1° luglio 1985.
 
-Disposizioni transitorie della modifica del 26 settembre 200866
+Disposizioni transitorie della modifica del 26 settembre 200867
 Per l’anno 2009 vige quanto segue:
 a.
 
@@ -1840,18 +1801,36 @@ b.
 
 i contributi sono versati in un’unica rata entro la fine dell’anno.
 
-Disposizione transitoria della modifica del 24 novembre 201067
+Disposizione transitoria della modifica del 24 novembre 201068
 In deroga all’articolo 10s capoverso 6, fino al 31 dicembre 2013 i contributi per
 l’overhead possono essere concessi anche ad altre istituzioni di ricerca di cui
 all’articolo 10p se tali istituzioni dimostrano di tenere una contabilità analitica e
 hanno ricevuto dalla CTI i contributi per l’overhead prima dell’entrata in vigore
 della modifica del 24 novembre 2010 della presente ordinanza.
-
+65
 66
 67
+68
 
+24
+
+RS 220
+Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5461).
 RU 2008 4617
 RU 2010 5461
+
+Ordinanza sulla promozione della ricerca e dell’innovazione
+
+420.11
+
+Disposizione transitoria della modifica del 12 ottobre 201169
+L’articolo 10s capoverso 5 e il numero 3 dell’allegato sono sospesi per il periodo di
+validità di cui alla modifica del 12 ottobre 2011 della presente ordinanza.
+
+69
+
+RU 2011 4541
 
 25
 
@@ -1859,7 +1838,7 @@ RU 2010 5461
 
 Scienza e ricerca
 
-Allegato68
+Allegato70
 (art. 10s cpv.7)
 
 Calcolo dei contributi CTI a favore di progetti di ricerca
@@ -1894,23 +1873,18 @@ I costi per il personale sono composti dal salario lordo (inclusa la 13a mensili
 
 3.
 
-... 69
-
-3bis
-
-Per ogni categoria vale il rispettivo importo massimo orario seguente:
+Per ogni categoria vale il rispettivo importo massimo orario (con e senza
+overhead) seguente:
 Categoria
 
 Tariffa A
-(con overhead)
+(con
+overhead)
 Fr.
 
 Tariffa B
-(senza overhead)
-Fr.
-
-Tariffa C
-(senza overhead)
+(senza
+overhead)
 Fr.
 
 Responsabile di progetto
@@ -1919,13 +1893,11 @@ Responsabile di progetto
 
 105
 
-225
+Sostituto responsabile di progetto
 
-Sostituto responsabile di progetto 127
+127
 
 87
-
-184
 
 Scienziato esperto
 
@@ -1933,15 +1905,11 @@ Scienziato esperto
 
 71
 
-164
-
 Collaboratore scientifico
 
 84
 
 60
-
-144
 
 Tecnico, programmatore
 
@@ -1949,33 +1917,31 @@ Tecnico, programmatore
 
 54
 
-100
-
 Tariffa A: è applicata alle scuole universitarie professionali con contabilità
 analitica e comprende le prestazioni sociali del datore di lavoro e i costi
-comuni generati dal progetto (overhead). È fatta salva la disposizione transitoria della modifica del 24 novembre 2010.
+comuni generati dal progetto (overhead). È fatta la salva la disposizione transitoria della modifica del 24 novembre 2010.
 Tariffa B: è applicata alle scuole universitarie che non rientrano nella tariffa
-A nonché ai centri di ricerca senza scopo di lucro e comprende le prestazioni
-sociali del datore di lavoro. È fatta salva la disposizione transitoria della
-modifica del 24 novembre 2010.
-68
+A e ai centri di ricerca senza scopo di lucro e comprende le prestazioni
+sociali del datore di lavoro. È fatta la salva la disposizione transitoria della
+modifica del 24 novembre 2010.71
 
-69
+70
+71
 
 26
 
-Introdotto dal n. II dell’O del 24 nov. 2010 (RU 2010 5461). Aggiornato dal n. II e
-III dell’O del 12 ott. 2011, in vigore dal 13 ott. 2011 con effetto fino al 31 dic. 2011
-(RU 2011 4541).
+Introdotto dal n. II dell’O del 24 nov. 2010 (RU 2010 5461). Vedi anche la disp. trans.
+della mod. del 12 ott. 2011 qui avanti.
 Sospeso fino al 31 dic. 2011.
 
 Ordinanza sulla promozione della ricerca e dell’innovazione
 
+3bis
+
 420.11
 
-Tariffa C: è applicata, nel quadro delle misure straordinarie adottate a causa
-della forza del franco svizzero, a tutte le istituzioni di ricerca aventi diritto ai
-contributi e comprende le prestazioni sociali del datore di lavoro.
+...
+
 4. Il massimo di ore lavorative computabili è:
 a)
 152 ore lavorative per persona e mese;
