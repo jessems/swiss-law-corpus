@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "732.1"
 title: "Strassengesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/81853/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/81854/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16605"
 format: "pdf"
 ---
@@ -776,13 +776,9 @@ Art. 83.
 1 Beiträge können gegen angemessene Verzinsung bis zu zehn Jahren
 gestundet werden, bei eingezonten Grundstücken nur aus wichtigen Gründen.
 Gesetzliches Grundpfandrecht
-Art. 84.
-1
-Für Beiträge besteht ein gesetzliches Grundpfandrecht, das allen
-eingetragenen Grundpfandrechten im Rang vorgeht.53
-2 Die zuständige Gemeindebehörde kann das gesetzliche Grundpfandrecht zur
-Anmerkung im Grundbuch54 anmelden. Werden Beiträge gestundet, so ist sie
-dazu verpflichtet.
+Art. 84.53
+1 Für Beiträge besteht ein gesetzliches Grundpfandrecht, das allen
+eingetragenen Grundpfandrechten im Rang vorgeht.54
 Nachträgliche Baubeiträge
 a) Grundsätze
 Art. 85.
@@ -791,11 +787,11 @@ wenn ihnen innert fünfzehn Jahren nach dem Bau der Strasse ein
 Sondervorteil entsteht.
 b) Verwendung
 Art. 86.
-
 1 Nachträgliche Baubeiträge werden für Bau und Unterhalt der betreffenden
-
 Strassen verwendet.
-2 Sie werden von der politischen Gemeinde verwaltet, wenn der Unterhalt
+2
+Sie werden von der politischen Gemeinde verwaltet, wenn der Unterhalt
+
 nicht gemeinschaftlich besorgt wird.
 3
 Sie fallen an die politische Gemeinde, soweit diese die Unterhaltskosten
@@ -805,7 +801,8 @@ trägt.
 Kantonsbeiträge
 a) Grundsatz
 Art. 87.56
-1 Der Kanton leistet den politischen Gemeinden pauschale Beiträge für:
+1
+Der Kanton leistet den politischen Gemeinden pauschale Beiträge für:
 a) die Unterhaltskosten des Betriebs der Beleuchtung an Kantonsstrassen
 zweiter Klasse innerhalb der Bauzonen;
 b) Reinigung und Winterdienst der Geh- und Radwege entlang den
@@ -816,14 +813,14 @@ d) die allgemeinen Auswirkungen des Strassenverkehrs innerhalb der
 Bauzonen.
 2 Die Höhe der Kantonsbeiträge liegt zwischen acht und zwölf Prozent des
 Reinertrags der Strassenverkehrsabgaben.
-3 Der Kantonsrat beschliesst über die Höhe mit dem Strassenbauprogramm.
+3
+Der Kantonsrat beschliesst über die Höhe mit dem Strassenbauprogramm.
 b) Berechnung
 Art. 88.57
 1 Für die Berechnung der Beiträge sind massgebend:
 a) die Länge der Kantonsstrassen innerhalb der Bauzonen;
 b) die Länge der Geh- und Radwege entlang den Kantonsstrassen.
-2
-Die Regierung erlässt durch Verordnung ergänzende Vorschriften über die
+2 Die Regierung erlässt durch Verordnung ergänzende Vorschriften über die
 Berechnung der Beiträge und die Kontrolle.
 Art. 89.58
 Art. 90.59
@@ -858,13 +855,11 @@ leisten, wenn:
 a) Strassen durch Naturereignisse beschädigt oder gefährdet werden;
 b) das Vorhaben einem dringenden Bedürfnis entspricht;
 c) die Kosten für Grundeigentümer und politische Gemeinde nicht tragbar
-
 sind.
-
 d) Höhe
+
 Art. 97.67
-1
-Die werkgebundenen Beiträge, einschliesslich allfälliger Bundesbeiträge,
+1 Die werkgebundenen Beiträge, einschliesslich allfälliger Bundesbeiträge,
 betragen:
 a) 50 Prozent der anrechenbaren Kosten von strassenverkehrsbedingten
 Umweltschutzmassnahmen;
@@ -881,8 +876,7 @@ des Strassenverkehrs finanziert.
 dem Kantonsvoranschlag.
 f) Zuteilung und Auszahlung
 Art. 99.
-1
-Das zuständige Departement teilt die werkgebundenen Beiträge zu und zahlt
+1 Das zuständige Departement teilt die werkgebundenen Beiträge zu und zahlt
 sie aus nach:
 a) sachlicher und zeitlicher Dringlichkeit;
 b) Verfügbarkeit der Mittel.
@@ -890,7 +884,8 @@ b) Verfügbarkeit der Mittel.
 VII. Strassenpolizeiliche Bestimmungen
 Grundsätze
 Art. 100.
-1 Der Bestand von Strassen und die Sicherheit ihrer Benützer dürfen nicht
+1
+Der Bestand von Strassen und die Sicherheit ihrer Benützer dürfen nicht
 beeinträchtigt werden.
 2 Unzulässig sind insbesondere Beeinträchtigungen durch:
 a) Bauten und Anlagen;
@@ -898,12 +893,10 @@ b) Pflanzen;
 c) Einfriedungen.
 Begriffe
 Art. 101.
-1
-Der Strassenabstand ist der Mindestabstand zur Strasse.
+1 Der Strassenabstand ist der Mindestabstand zur Strasse.
 2 Die Sichtzone ist der Bereich, der aus Gründen der Verkehrssicherheit für
 die freie Sicht offenzuhalten ist.
-3
-Die Zutrittsverbotslinie begrenzt den Bereich, in dem der seitliche Zutritt
+3 Die Zutrittsverbotslinie begrenzt den Bereich, in dem der seitliche Zutritt
 zur Strasse aus Gründen der Verkehrssicherheit verboten ist.
 4 Die Immissionslinie umgrenzt den Bereich, in dem Baubeschränkungen und
 andere Massnahmen zum Schutz von Personen und Sachen vor unzumutbaren
@@ -911,8 +904,7 @@ Immissionen angeordnet werden.
 Erlass von Vorschriften
 a) im Allgemeinen
 Art. 102.69
-1
-Strassenabstände, Sichtzonen, Zutrittsverbotslinien und Immissionslinien
+1 Strassenabstände, Sichtzonen, Zutrittsverbotslinien und Immissionslinien
 werden festgelegt durch:
 a) Verordnung der Regierung für Kantonsstrassen;
 b) Reglement der politischen Gemeinde für Gemeindestrassen und für
@@ -928,13 +920,14 @@ Grundbuch anmelden.
 b) Baulinien
 Art. 102bis.70
 1 Erlass und Rechtswirkungen der Baulinien richten sich nach dem Baugesetz.
-
 2
-
 Die zuständige Stelle des Kantons erlässt Baulinienpläne für
 Kantonsstrassen. Die Vorschriften des Baugesetzes über den
 Überbauungsplan werden sachgemäss angewendet.
-3 Für An- und Nebenbauten sowie Anlagen innerhalb der Baulinien kann die
+
+3
+
+Für An- und Nebenbauten sowie Anlagen innerhalb der Baulinien kann die
 zuständige Behörde Ausnahmen bewilligen, wenn keine öffentlichen
 Interessen entgegenstehen. Sie kann den Bewilligungsnehmer verpflichten,
 An- und Nebenbauten sowie Anlagen auf Verlangen entschädigungslos zu
@@ -943,8 +936,7 @@ Eigentumsbeschränkung zur Anmerkung im Grundbuch an.
 
 Planungszone
 Art. 103.71
-1
-Erlass und Rechtswirkungen der Planungszone richten sich nach dem
+1 Erlass und Rechtswirkungen der Planungszone richten sich nach dem
 Baugesetz.
 2 Die zuständige Stelle des Kantons erlässt Planungszonen für
 Kantonsstrassen.
@@ -969,8 +961,7 @@ Bestimmungen des Baugesetzes über die Bestandes- und
 Erweiterungsgarantie sachgemäss angewendet.74
 c) Lichtraum
 Art. 106.
-1
-Pflanzen dürfen nicht in den Lichtraum der Strasse ragen.
+1 Pflanzen dürfen nicht in den Lichtraum der Strasse ragen.
 2 Ohne besondere Vorschriften beträgt die Höhe des Lichtraums:
 a) 4,50 m über Verkehrsflächen, die für den Fahrverkehr bestimmt sind;
 b) 2,50 m über Verkehrsflächen, die nicht für den Fahrverkehr bestimmt sind.
@@ -978,20 +969,17 @@ d) Messweise
 Art. 107.
 1 Die Abstände werden ab Strassengrenze gemessen. Ist keine
 Strassenparzelle ausgeschieden, so wird ab Strassenrand gemessen.
-2
-Als Strassenrand gilt die Abgrenzung der Verkehrsfläche.
+2 Als Strassenrand gilt die Abgrenzung der Verkehrsfläche.
 3 Für Bäume und Wälder gelten die Abstände ab Stockgrenze.
 e) Ausnahmen
 Art. 108.
-1
-Keine Abstände gelten für:
+1 Keine Abstände gelten für:
 a) Bauten, die dem öffentlichen Verkehr dienen;
 b) Anlagen, die dem Verkehr dienen;
 c) Bäume, die der Gestaltung des Strassenraums dienen, wenn weder
 Verkehrssicherheit noch Strasse beeinträchtigt wird. Die Pflanzung bedarf
 einer Bewilligung jener Behörde, welche die Hoheit über die Strasse hat.75
-2
-Die zuständige Behörde kann Ausnahmen von Strassenabstandsvorschriften
+2 Die zuständige Behörde kann Ausnahmen von Strassenabstandsvorschriften
 bewilligen, wenn:
 a) weder Verkehrssicherheit noch Strasse beeinträchtigt werden;
 b) Schutzgegenstände nach Art. 98 des Baugesetzes 76 zu erhalten sind;
@@ -1000,14 +988,16 @@ Lärmschutzgesetzgebung dienen.
 
 VIII. Schlussbestimmungen
 Strafbestimmung
-
 Art. 109.78
-1 Mit Busse bis Fr. 20 000.- wird bestraft, wer:
+1
+Mit Busse bis Fr. 20 000.- wird bestraft, wer:
 a) ohne Bewilligung oder Konzession Strassen über den Gemeingebrauch
+
 hinaus benutzt;
 b) gegen Vorschriften einer Bewilligung oder einer Konzession verstösst;
 c) Strassen beschädigt oder beeinträchtigt;
 d) ohne Bewilligung Zufahrten zu Strassen erstellt oder ändert.
+
 Änderung bisherigen Rechts
 a) G über Referendum und Initiative
 Art. 110.
@@ -1049,7 +1039,8 @@ Werken, wie Strassen und Gewässer.
 Entstehung und Aufhebung
 
 Art. 201ter (neu).
-1 Das gemeinschaftliche Unternehmen entsteht durch
+1
+Das gemeinschaftliche Unternehmen entsteht durch
 einstimmigen Beschluss der Grundeigentümer und
 Genehmigung der Statuten durch die zuständige
 Gemeindebehörde.
@@ -1070,12 +1061,12 @@ Mitgliedschaft
 Art. 201quinquies (neu).
 1 Die Eigentümer der in den Statuten bezeichneten Grundstücke
 sind Mitglieder.
+
 Organisation
 
 Art. 201sexies (neu).
 1 Die Statuten regeln die Organisation.
-2
-Die Verwaltungskommission führt die Geschäfte und vertritt
+2 Die Verwaltungskommission führt die Geschäfte und vertritt
 das gemeinschaftliche Unternehmen nach aussen.
 3 Die zuständige Gemeindebehörde amtet als
 Verwaltungskommission, wenn keine bestellt ist.
@@ -1087,7 +1078,8 @@ gemeinschaftliche Unternehmen.
 c) Realgenossenschaften
 
 Art. 260bis (neu).
-1 Neue Realgenossenschaften können nicht gebildet werden.
+1
+Neue Realgenossenschaften können nicht gebildet werden.
 Bisherige Realgenossenschaften können bestehenbleiben.
 2 Entstehen Streitigkeiten und kann die Realgenossenschaft nicht
 ersatzlos aufgehoben werden, so wird ein gemeinschaftliches
@@ -1098,8 +1090,7 @@ Das Meliorationsgesetz vom 31. März 1977 84 wird wie folgt geändert:
 b) Durchführung und Unterhalt
 
 Art. 3.
-1
-Durchführung und Unterhalt gemeinschaftlicher
+1 Durchführung und Unterhalt gemeinschaftlicher
 Bodenverbesserungen sind Sache der beteiligten
 Grundeigentümer.
 Art. 49 lit. a und i (neu).
@@ -1110,8 +1101,7 @@ i)Grenzbereinigungen.
 Grundsatz
 
 Art. 50.
-1
-Die Vorschriften dieses Gesetzes über die
+1 Die Vorschriften dieses Gesetzes über die
 Güterzusammenlegung werden sachgemäss angewendet.
 Zuständigkeit
 
@@ -1136,7 +1126,9 @@ Art. 7 Abs. 1.
 1 Der Reinertrag der Steuer deckt die Aufwendungen des Staates
 für Bau und Unterhalt der Strassen nach Strassengesetz86 sowie
 für die Kontrolle des Strassenverkehrs, soweit nicht andere
+
 Mittel zur Verfügung stehen.
+
 Art. 7 Abs. 2 wird aufgehoben.
 e) EG zum eidgenössischen Eisenbahngesetz
 Art. 114.
@@ -1161,8 +1153,7 @@ Art. 51 Abs. 5 (neu).
 Strassengesetz89 durchgeführt, soweit keine besonderen
 Vorschriften gelten.
 Art. 78 Abs. 2 lit. i.
-1
-Bewilligungspflichtig sind insbesondere:
+1 Bewilligungspflichtig sind insbesondere:
 i)Privatstrassen einschliesslich Zufahrten zu öffentlichen
 Strassen;
 Art. 107 Abs. 3.
@@ -1191,12 +1182,13 @@ Art. 43 Abs. 3 wird aufgehoben.
 i) G über die Verwaltungsrechtspflege
 Art. 118.
 Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 196592 wird wie
-
 folgt geändert:
 
 Art. 41 lit. b Ziff. 6 und lit. c Ziff. 3 werden aufgehoben.
+
 Art. 41 lit. c Ziff.
-1 4. Bei der Verwaltungsrekurskommission können mit Rekurs
+1
+4. Bei der Verwaltungsrekurskommission können mit Rekurs
 angefochten werden:
 c)Schätzungen:
 4.Entscheide der zuständigen Gemeindebehörde oder der
@@ -1211,8 +1203,7 @@ Art. 59 Abs. 1 lit. c Ziff. 8bis (neu). 94
 cbis) solidarische Haftung
 
 Art. 96bis (neu).
-1
-Mehrere für die gleiche Amtshandlung Gebührenpflichtige
+1 Mehrere für die gleiche Amtshandlung Gebührenpflichtige
 haften solidarisch, soweit die Behörde nichts anderes verfügt.
 k) G über die Strafrechtspflege
 Art. 119 95
@@ -1230,8 +1221,7 @@ vom 28. März 194999.
 Übergangsbestimmungen
 a) Strassenplan
 Art. 121.
-1
-Der Grossratsbeschluss über den Staatsstrassenplan 100 wird mit diesem
+1 Der Grossratsbeschluss über den Staatsstrassenplan 100 wird mit diesem
 Gesetz rechtsgültig.
 2 Der Gemeindestrassenplan wird innert zweier Jahre nach Vollzugsbeginn
 dieses Gesetzes öffentlich aufgelegt. Die Regierung 101 kann die Frist auf
@@ -1242,11 +1232,11 @@ Art. 122.
 sechs Monaten nach Vollzugsbeginn dieses Gesetzes einen vorläufigen
 Strassenplan zur Genehmigung ein. Das Planverfahren nach diesem Gesetz
 wird nicht durchgeführt.
-2 Der vorläufige Strassenplan dient als Grundlage für die Ausrichtung der
+2
+Der vorläufige Strassenplan dient als Grundlage für die Ausrichtung der
 nicht werkgebundenen Beiträge nach diesem Gesetz, bis der
 Gemeindestrassenplan rechtsgültig ist.
-3
-Der vorläufige Strassenplan wird angepasst, wenn wesentliche Änderungen
+3 Der vorläufige Strassenplan wird angepasst, wenn wesentliche Änderungen
 eintreten.
 c) Anteil für nicht werkgebundene Staatsbeiträge
 Art. 123.
@@ -1257,11 +1247,10 @@ d) Anwendung des neuen Rechts
 Art. 124.
 1 Die Strasseneinteilung nach bisherigem Recht gilt bis zur Neueinteilung.
 Die Vorschriften dieses Gesetzes werden sachgemäss angewendet.
-
 2 Gemeindestrassen und Gemeindewege nach bisherigem Recht gelten bis zur
-
 Neueinteilung als Gemeindestrassen erster Klasse.
 3 Nebenstrassen, Nebenwege und Güterstrassen nach bisherigem Recht gelten
+
 bis zur Neueinteilung als Gemeindestrassen dritter Klasse.
 
 e) Fuss- und Wanderwegnetze
@@ -1316,15 +1305,16 @@ Nachtrags zum StP vom 21. November 2006, nGS 42-30 (sGS 962.1); Art. 60
 des FAG vom 23. September 2007, nGS 43-38 (sGS 813.1); Art. 10 des G
 über die Umsetzung der Neugestaltung des Finanzausgleichs und der
 Aufgabenteilung zwischen Bund und Kantonen vom 27. September 2007,
-nGS 43-40 (sGS 813.6).
+nGS 43-40 (sGS 813.6); Abschnitt II Ziff. 2 des X. Nachtrags zum EG-ZGB
+vom 31. Januar 2012, nGS 47-58 (sGS 911.1).
 2 ABl 1986, 1585 und 1706.
 3 Aufgehoben, nGS 25-61 (sGS 111.1)
 4 SR 725.11.
 5 SR 704.
 6 Fassung gemäss III. Nachtrag.
-
 7 Siehe GRB über den Staatsstrassenplan, sGS 732.15.
 8 Geändert durch G über die Umsetzung der Neugestaltung des
+
 Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen.
 9 Fassung gemäss III. Nachtrag.
 10 Fassung gemäss III. Nachtrag.
@@ -1377,10 +1367,9 @@ Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen.
 50 Fassung gemäss III. Nachtrag.
 51 sGS 951.1.
 52 sGS 951.1.
-53 Siehe Art. 836 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
-1907, SR 210.
-54 Vom Bundesrat am 5. September 1988 genehmigt; siehe Art. 962 des
-Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
+53 Geändert durch X. Nachtrag zum EG-ZGB.
+54 Siehe Art. 836 des Schweizerischen Zivilgesetzbuches vom
+10. Dezember 1907, SR 210.
 55 Fassung gemäss III. Nachtrag.
 56 Geändert durch FAG.
 57 Geändert durch FAG.
@@ -1395,10 +1384,10 @@ Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
 66 Fassung gemäss III. Nachtrag.
 67 Geändert durch G über die Umsetzung der Neugestaltung des
 Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen.
-
 68 Fassung gemäss III. Nachtrag.
 69 Fassung gemäss III. Nachtrag.
 70 Eingefügt durch III. Nachtrag.
+
 71 Fassung gemäss III. Nachtrag.
 72 Fassung gemäss III. Nachtrag.
 73 Fassung gemäss III. Nachtrag.
