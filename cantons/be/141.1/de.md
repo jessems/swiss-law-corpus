@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.1"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/129182/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/129188/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22992"
 format: "pdf"
 ---
@@ -1656,7 +1656,7 @@ Der in Artikel 24b bezeichnete Wahlkreis Mittelland-Süd besteht aus den folgend
 2. ... [Aufgehoben am 19. 10. 2010]
 3. Arni (BE),
 4. Belp,
-5. Belpberg,
+5. ... [Aufgehoben am 14. 12. 2011]
 6. Biglen,
 7. Bleiken bei Oberdiessbach,
 8. Bowil,
@@ -1784,3 +1784,5 @@ am 1. 1. 2010
 Gemeindegesetz, BAG 10–75 (II.), in Kraft am 1. 11. 2010
 19.10.2010 GRB
 BAG 10–111, in Kraft am 1. 1. 2011
+14.12.2011 G
+über die Organisation des Regierungsrates und der Verwaltung, BAG 12–7 (II.), in Kraft am 1. 1. 2012
