@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/417"
 title: "Ordinanza del 16 giugno 2006 sugli emolumenti per il traffico di animali (OEm-BDTA)"
 short: "OEm-BDTA"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/417/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-417-20110101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/417/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-417-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli emolumenti per il traffico di animali
 916.404.2
 
 (OEm-BDTA)
-del 16 giugno 2006 (Stato 1° gennaio 2011)
+del 16 giugno 2006 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 15b della legge del 1° luglio 19661 sulle epizoozie,
@@ -26,10 +26,7 @@ Art. 12
 Oggetto
 
 La presente ordinanza disciplina gli emolumenti riscossi presso:
-a.
-
-i detentori di animali secondo i numeri 1–5 lettera c, nonché 6–7 dell’allegato;
-
+a.3 i detentori di animali secondo i numeri 1–5, 6, 7 e 10 dell’allegato;
 b.
 
 i servizi ufficiali per estratti di dati o per la loro valutazione secondo il
@@ -44,34 +41,16 @@ d.
 le organizzazioni di allevamento, di produttori e di produzione con label,
 nonché i servizi d’igiene veterinaria secondo il numero 8 dell’allegato;
 
-e.
-
-i proprietari di animali secondo i numeri 5a, 5b, 6 e 7 dell’allegato;
-
-f.
-
-gli incaricati di cui all’articolo 9a dell’ordinanza del 23 novembre 20053
-concernente la banca dati sul traffico di animali (Ordinanza BDTA).
+e.4 i proprietari di animali secondo i numeri 5a, 5b, e 6 dell’allegato;
+f.5
 
 Art. 2
 
+gli incaricati delle notifiche alla banca dati sul traffico di animali secondo il
+numero 8 dell’allegato.
 Applicabilità dell’ordinanza generale sugli emolumenti
 
-Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 20044 sugli emolumenti (OgeEm).
-Art. 35
-
-Riscossione degli emolumenti
-
-1 I seguenti emolumenti sono riscossi secondo le tariffe di cui all’allegato:
-
-a.
-
-gli emolumenti sui marchi auricolari;
-
-b.
-
-gli emolumenti in base alla notifica relativa alla macellazione di animali
-delle specie bovina, suina ed equina;
+Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 20046 sugli emolumenti (OgeEm).
 
 RU 2006 2705
 1
@@ -80,41 +59,32 @@ RS 916.40
 Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° gen. 2011
 (RU 2010 2545).
 3
-RS 916.404
+Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5475).
 4
-RS 172.041.1
+Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5475).
 5
-Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° gen. 2011
-(RU 2010 2545).
+Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5475).
+6
+RS 172.041.1
 
 1
 
 916.404.2
+Art. 37
 
 Agricoltura
 
-c.
+Calcolo e riscossione degli emolumenti
 
-gli emolumenti per la registrazione della nascita e della prima importazione
-di un equide;
+1 Le tariffe degli emolumenti sono stabilite nell’allegato.
+2 Il gestore della banca dati sul traffico di animali secondo l’ordinanza del 26 ottobre
+20118 concernente la banca dati sul traffico di animali (BDTA) fattura gli emolumenti su incarico dell’Ufficio federale dell’agricoltura.
+3 Gli emolumenti per la consultazione e l’acquisizione di dati della banca dati sul
 
-d.
-
-gli emolumenti sull’acquisizione di dati dalla banca dati sul traffico di animali;
-
-e.
-
-gli emolumenti per notifiche mancanti, tardive e lacunose;
-
-f.
-
-gli emolumenti per richiami relativi a mancati pagamenti.
-
-2 I costi di spedizione dei marchi auricolari sono fatturati separatamente.
-3 Il gestore della banca dati sul traffico di animali secondo l’ordinanza BDTA6
-
-fattura gli emolumenti per incarico dell’Ufficio federale
-dell’agricoltura.
+traffico di animali non sono riscossi se l’importo complessivo è inferiore a 20 franchi per anno civile.
 Art. 4
 
 Decisione sugli emolumenti
@@ -125,26 +95,29 @@ Art. 5
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 28 marzo 20017 sugli emolumenti per il traffico di animali è abrogata.
+L’ordinanza del 28 marzo 20019 sugli emolumenti per il traffico di animali è abrogata.
 Art. 6
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2006.
 
-6
 7
+8
+9
 
 2
 
-RS 916.404
+Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5475).
+RS 916.404.1
 [RU 2001 1349, 2002 4323, 2003 4953, 2005 5573 art. 19]
 
 916.404.2
 
 Emolumenti per il traffico di animali
 
-Allegato8
+Allegato10
 (art. 3)
 
 Emolumenti per il traffico di animali
@@ -223,12 +196,13 @@ della prima importazione
 
 40.—
 
-8
+10
 
 Aggiornato dai n. II delle O del 14 nov. 2007 (RU 2007 6437), del 25 giu. 2008
 (RU 2008 3579), del 14 gen. 2009 (RU 2009 581), dal n. 2 dell'all. all'O del
-19 ago. 2009, in vigore dal 1° gen. 2011 (RU 2009 4255) e dal n. II dell’O del
-12 mag. 2010, in vigore dal 1° gen. 2011 (RU 2010 2545).
+19 ago. 2009, in vigore dal 1° gen. 2011 (RU 2009 4255), dal n. II delle O del
+12 mag. 2010 (RU 2010 2545) e del 26 ott. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5475).
 
 3
 
@@ -236,7 +210,7 @@ Aggiornato dai n. II delle O del 14 nov. 2007 (RU 2007 6437), del 25 giu. 2008
 
 Agricoltura
 
-6. Tassa amministrativa di cui all’articolo 3 capoverso 1 per:
+6. Tasse amministrative per:
 a.
 
 l’indicazione mancante o lacunosa della razza, del colore,
@@ -286,25 +260,23 @@ d.
 e.
 f.
 
-7. Costi forfettari per la fatturazione più le spese di spedizione
-secondo la tariffa postale
+7. Costi forfettari per l’invio di marchi auricolari più le spese
+di spedizione secondo la tariffa postale
 
 1.50
 
-8. Emolumenti per consultazioni ai sensi dell’articolo 6 capoverso
-2 dell’ordinanza BDTA9, sempre che non siano gratuite, e per
-l’acquisizione e l’utilizzazione dei dati di cui all’articolo 8
-dell’ordinanza BDTA:
+8. Emolumenti per la consultazione e l’acquisizione di dati secondo gli articoli 14
+e 17 capoverso 2 dell’ordinanza BDTA del 26 ottobre 201111:
 a.
 
 b.
 
-9
+11
 
 4
 
-per i dati di base di cui all’allegato numero 1 lettera a e
-numero 3 lettera a dell’ordinanza BDTA e per il nome e
+per i dati di cui all’allegato 1 numero 1 lettera a e numero
+3 lettera a dell’ordinanza BDTA, nonché per il nome e
 l’indirizzo del detentore degli animali che teneva
 l’animale al momento della nascita: per ogni animale e
 destinatario dei dati. Richieste ripetute da parte dello
@@ -313,14 +285,16 @@ sono gratuite
 
 –.20
 
-per i dati riguardanti le variazioni di cui all’allegato
-numero 1 lettere a–g e numero 3 lettere a–m dell’ordinanza BDTA: per ogni animale e destinatario dei dati.
-Richieste ripetute da parte dello stesso destinatario dei
-dati riguardanti lo stesso animale sono gratuite
-
+per i dati di cui all’allegato 1 numero 1 lettere a–g e
+numero 3 lettere a–m dell’ordinanza BDTA, nonché per il
+nome e l’indirizzo del detentore degli animali che teneva
+l’animale al momento della nascita: per ogni animale e
+destinatario dei dati. Richieste ripetute da parte dello
+stesso destinatario dei dati riguardanti lo stesso animale
 –.50
+sono gratuite
 
-RS 916.404
+RS 916.404.1
 
 916.404.2
 
@@ -328,24 +302,31 @@ Emolumenti per il traffico di animali
 
 c.
 
-per i dati riguardanti l’effettivo di un’azienda detentrice di
-animali nel corso di un anno civile, secondo gli articoli 2
-lettera e, nonché 3 capoverso 1 lettere b-d dell’ordinanza
-BDTA del 23 novembre 2005, e per il numero di identificazione, il sesso, la razza e il colore dei singoli animali
-che si trovano nell’azienda detentrice o che vi si trovavano
-dall’inizio dell’anno civile. L’emolumento si intende per
-anno civile, azienda detentrice di animali e destinatario dei
-dati. Richieste ripetitive riguardanti lo stesso animale e
-provenienti dallo stesso destinatario dei dati sono soggette
-a emolumento solo se sono state presentate nel corso di
-anni civili diversi.
-2.––
+per i dati di cui all’allegato 1 numero 1 lettere a–g
+dell’ordinanza BDTA, nonché per il nome e l’indirizzo del
+detentore degli animali che teneva l’animale al momento
+della nascita: per ogni animale maschio, se la richiesta
+proviene da un’organizzazione di allevamento. Richieste
+ripetute da parte della stessa organizzazione di allevamen–.20
+to riguardanti lo stesso animale sono gratuite
 
 d.
 
-per i dati riguardanti le variazioni di cui all’allegato
-numero 2 lettere a–d dell’ordinanza BDTA: per ogni
-gruppo di animali e destinatario dei dati
+per il numero BDTA dell’azienda detentrice di animali, i
+dati di cui all’articolo 4 capoverso 1 lettere b–d
+dell’ordinanza BDTA, e per il numero di identificazione, il
+sesso, la razza e il colore dei singoli animali che si trovano
+nell’azienda detentrice o che vi si trovavano all’inizio
+dell’anno civile: per ogni anno civile, azienda detentrice di
+animali e specie animale è riscosso un unico emolumento
+2.–
+per ogni destinatario dei dati.
+
+e.
+
+per i dati di cui all’allegato 1 numero 2 lettere a–d
+dell’ordinanza BDTA: per ogni gruppo di animali e
+destinatario dei dati
 
 9. Per estratti di dati non consultabili in Internet o per la loro
 valutazione all’attenzione dei servizi ufficiali autorizzati
@@ -358,6 +339,15 @@ tariffa oraria di
 75.–; i primi
 500.– sono
 gratuiti
+
+10. Emolumenti per l’invio per scritto dell’elenco degli animali di
+cui all’articolo 21 capoverso 1 dell’ordinanza BDTA del
+26 ottobre 201112
+10.–
+
+12
+
+RS 916.404.1
 
 5
 

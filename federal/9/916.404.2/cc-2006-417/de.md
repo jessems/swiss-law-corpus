@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/417"
 title: "Verordnung vom 16. Juni 2006 über die Gebühren für den Tierverkehr (GebV-TVD)"
 short: "GebV-TVD"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/417/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-417-20110101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/417/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-417-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.404.2
 
 (GebV-TVD)
-vom 16. Juni 2006 (Stand am 1. Januar 2011)
+vom 16. Juni 2006 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 15b des Tierseuchengesetzes vom 1. Juli 19661,
@@ -26,10 +26,8 @@ Art. 12
 Gegenstand
 
 Diese Verordnung regelt die Gebühren:
-a.
-
-die bei den Tierhalterinnen und Tierhaltern nach den Ziffern 1–5 Buchstabe c sowie 6–7 des Anhangs erhoben werden;
-
+a.3 die bei den Tierhalterinnen und Tierhaltern nach den Ziffern 1–5, 6, 7 und
+10 des Anhangs erhoben werden;
 b.
 
 die bei den Amtsstellen für Datenauszüge oder deren Auswertung nach Ziffer 9 des Anhangs erhoben werden;
@@ -42,31 +40,17 @@ d.
 
 die bei den Zucht-, Produzenten- und Labelorganisationen sowie den Tiergesundheitsdiensten nach Ziffer 8 des Anhangs erhoben werden;
 
-e.
-
-die bei den Tiereigentümerinnen und Tiereigentümern nach den Ziffern 5a,
-5b, 6 und 7 des Anhangs erhoben werden;
-
-f.
-
-die bei den Beauftragten gemäss Artikel 9a der Verordnung vom
-23. November 20053 über die Tierverkehrdatenbank (TDV-Verordnung)
-erhoben werden.
+e.4 die bei den Tiereigentümerinnen und Tiereigentümern nach den Ziffern 5a,
+5b und 6 des Anhangs erhoben werden;
+f.5
 
 Art. 2
 
+die bei den mit Meldungen an die Tierverkehrsdatenbank Beauftragten nach
+Ziffer 8 des Anhangs erhoben werden.
 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 20044.
-Art. 35
-
-Gebührenerhebung
-
-1 Folgende Gebühren werden nach den Ansätzen im Anhang erhoben:
-
-a.
-
-die Gebühren auf den Ohrmarken;
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 20046.
 
 AS 2006 2705
 1
@@ -75,49 +59,34 @@ SR 916.40
 Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 2545).
 3
-SR 916.404
+Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5475).
 4
-SR 172.041.1
+Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5475).
 5
-Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 2545).
+Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5475).
+6
+SR 172.041.1
 
 1
 
 916.404.2
+Art. 37
 
 Landwirtschaft
 
-b.
+Gebührenbemessung und -erhebung
 
-die Gebühren aufgrund der Meldung über die Schlachtung von Tieren der
-Rinder-, der Schweine- und der Pferdegattung;
+1 Die Ansätze für die Gebühren sind im Anhang festgelegt.
+2 Die Betreiberin der Tierverkehrsdatenbank nach der Verordnung vom 26. Oktober
 
-c.
+20118 über die Tierverkehrsdatenbank (TVD-Verordnung) stellt im Auftrag des
+Bundesamtes für Landwirtschaft die Gebühren in Rechnung.
+3 Gebühren für die Einsichtnahme und Beschaffung von Daten der Tierverkehrs-
 
-die Gebühren für die Registrierung der Geburt und der erstmaligen Einfuhr
-eines Equiden;
-
-d.
-
-die Gebühren für das Beschaffen von Daten der Tierverkehr-Datenbank;
-
-e.
-
-die Gebühren für fehlende, verspätete und mangelhafte Meldungen;
-
-f.
-
-die Gebühren für Mahnungen für ausstehende Zahlungen.
-
-2 Die
-
-Kosten für den Versand der Ohrmarken werden gesondert in Rechnung
-gestellt.
-
-3 Der Betreiber der Tierverkehr-Datenbank gemäss TDV-Verordnung6 stellt im
-Auftrag des Bundesamtes für Landwirtschaft die Gebühren in Rechnung.
-
+datenbank sind bis zu einem Gesamtbetrag von weniger als 20 Franken pro Kalenderjahr nicht geschuldet.
 Art. 4
 
 Gebührenverfügung
@@ -128,7 +97,7 @@ Art. 5
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 28. März 20017 über die Gebühren für den Tierverkehr wird
+Die Verordnung vom 28. März 20019 über die Gebühren für den Tierverkehr wird
 aufgehoben.
 Art. 6
 
@@ -136,19 +105,22 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2006 in Kraft.
 
-6
 7
+8
+9
 
 2
 
-SR 916.404
+Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5475).
+SR 916.404.1
 [AS 2001 1349, 2002 4323, 2003 4953, 2005 5573 Art. 19]
 
 916.404.2
 
 Gebühren für den Tierverkehr
 
-Anhang8
+Anhang10
 (Art. 3)
 
 Gebühren für den Tierverkehr
@@ -184,7 +156,7 @@ ausgenommen Zootiere
 2. Wird eine Lieferfrist von weniger als drei Wochen beantragt, so beträgt der Zuschlag pro Ohrmarke (für Rinder: Doppelohrmarke) bei Lieferungen innerhalb von:
 a.
 
-...
+…
 
 b.
 
@@ -229,10 +201,10 @@ der erstmaligen Einfuhr
 
 40.—
 
-6. Bearbeitungsgebühr nach Artikel 3 Absatz 2 für:
+6. Bearbeitungsgebühren für:
 a.
 
-8
+10
 
 fehlende oder mangelhafte Angabe der Rasse, der Farbe,
 des Geschlechtes, der Nummer der Herkunftstierhaltung
@@ -242,8 +214,8 @@ oder der Abgangsart, pro Meldekarte
 
 Bereinigt gemäss Ziff. II der V vom 14. Nov. 2007 (AS 2007 6437), 25. Juni 2008
 (AS 2008 3579), 14. Jan. 2009 (AS 2009 581), Anhang Ziff. 2 der V vom 19. Aug. 2009,
-AS 2009 4255) und Ziff. II der V vom 12. Mai 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 2545).
+AS 2009 4255), Ziff. II der V vom 12. Mai 2010 (AS 2010 2545) und vom 26. Okt. 2011,
+in Kraft seit 1. Jan. 2012 (AS 2011 5475).
 
 3
 
@@ -285,25 +257,20 @@ Mahnung für ausstehende Zahlungen
 
 20.—
 
-7. Pauschale für Rechnungsstellung, zusätzlich Porto
-nach Posttarif
-
-1.50
-
 d.
 e.
 f.
 
-8. Gebühren für Abfragen nach Artikel 6 Absatz 2 der TVD-Verordnung9, sofern sie
-nicht kostenlos sind, und für die Datenbeschaffung und -verwendung nach Artikel 8
-der TVD-Verordnung:
+7. Pauschale für den Versand von Ohrmarken,
+zusätzlich Porto nach Posttarif
+
+1.50
+
+8. Gebühren für die Einsichtnahme und die Datenbeschaffung nach den Artikeln 14
+und 17 Absatz 2 der TVD-Verordnung vom 26. Oktober 201111:
 a.
 
-9
-
-4
-
-für Grunddaten nach dem Anhang Ziffer 1 Buchstabe a
+für Daten nach Anhang 1 Ziffer 1 Buchstabe a
 und Ziffer 3 Buchstabe a der TVD-Verordnung sowie
 Name und Adresse des Tierhalters, der das Tier zum
 Zeitpunkt der Geburt gehalten hat: pro Tier und Datenempfänger. Wiederholte Abfragen auf das gleiche Tier
@@ -313,49 +280,73 @@ durch den gleichen Datenempfänger sind kostenlos
 
 b.
 
-für Bewegungsdaten nach dem Anhang Ziffer 1
+für Daten nach Anhang 1 Ziffer 1
 Buchstaben a–g und Ziffer 3 Buchstaben a–m der
-TVD-Verordnung pro Tier und Datenempfänger.
-Wiederholte Abfragen auf das gleiche Tier durch
-den gleichen Datenempfänger sind kostenlos
+TVD-Verordnung sowie Name und Adresse des Tierhalters, der das Tier zum Zeitpunkt der Geburt gehalten hat:
+pro Tier und Datenempfänger. Wiederholte Abfragen
+auf das gleiche Tier durch den gleichen Datenempfänger
+sind kostenlos
 
 –.50
 
+für Daten nach Anhang 1 Ziffer 1 Buchstaben a–g
+der TVD-Verordnung sowie Name und Adresse des
+Tierhalters, der das Tier zum Zeitpunkt der Geburt
+gehalten hat: pro männliches Tier, wenn die Abfrage
+durch eine Zuchtorganisation erfolgt.
+Wiederholte Abfragen auf das gleiche Tier
+durch die gleiche Zuchtorganisation sind kostenlos
+
+–.20
+
 c.
 
-für Bestandesdaten einer Tierhaltung während einem
-Kalenderjahr nach den Artikeln 2 Buchstabe e, 3 Absatz 1
-Buchstabe b–d der TVD-Verordnung vom 23. November
-2005 sowie Identifikationsnummer, Geschlecht, Rasse und
-Farbe der einzelnen Tiere, die bei der Tierhaltung stehen
-oder seit Anfang des Kalenderjahres gestanden sind.
+11
 
-SR 916.404
+4
+
+SR 916.404.1
 
 916.404.2
 
 Gebühren für den Tierverkehr
 
-Diese Gebühr versteht sich pro Kalenderjahr, Tierhaltung
-und Datenempfänger. Wiederholte Abfragen auf die
-gleiche Tierhaltung durch den gleichen Datenempfänger
-sind nur kostenpflichtig, wenn sie in einem neuen Kalenderjahr anfallen.
 d.
 
-für Bewegungsdaten nach dem Anhang Ziffer 2
-Buchstaben a–d der TVD-Verordnung: pro Tiergruppe
-und Datenempfänger
+für die TVD-Nummer der Tierhaltung, die Daten nach
+Artikel 4 Absatz 1 Buchstaben b–d der TVD-Verordnung
+sowie Identifikationsnummer, Geschlecht, Rasse und
+Farbe der einzelnen Tiere, die in der Tierhaltung stehen
+oder seit Anfang des Kalenderjahres gestanden sind:
+pro Kalenderjahr, Tierhaltung und Tiergattung wird
+eine einmalige Gebühr pro Datenempfänger erhoben
+
+2.–
+
+e.
+
+für Daten nach Anhang 1 Ziffer 2
+Buchstaben a–d der TVD-Verordnung:
+pro Tiergruppe und Datenempfänger
+
+–.10
 
 9. Für nicht ab Internet abrufbare Datenauszüge oder
 deren Auswertung zu Handen der berechtigten Amtsstellen
 
-2.–
+10. Gebühren für die schriftliche Zustellung des Tierverzeichnisses nach Artikel 21 Absatz 1 der TVD-Verordnung vom
+26. Oktober 201112
 
-–.10
+12
+
 nach Zeitaufwand,
 zu einem Stundenansatz von 75.–;
 die ersten 500.–
 sind gratis
+
+10.–
+
+SR 916.404.1
 
 5
 
