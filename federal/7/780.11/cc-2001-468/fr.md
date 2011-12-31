@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/468"
 title: "Ordonnance du 31 octobre 2001 sur la surveillance de la correspondance par poste et télécommunication (OSCPT)"
 short: "OSCPT"
 lang: "fr"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/468/20070901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-468-20070901-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/468/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-468-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et télécommunication
 780.11
 
 (OSCPT)
-du 31 octobre 2001 (Etat le 1er septembre 2007)
+du 31 octobre 2001 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 17 de la loi fédérale du 6 octobre 2000 sur la surveillance de la
@@ -63,21 +63,19 @@ f.
 aux exploitants de réseaux de télécommunication internes ou de centraux
 domestiques.
 
-Art. 2
+Art. 22
 
-Définitions
+Termes et abréviations
 
-Au sens de la présente ordonnance, on entend par:
-a.
-
-fournisseur d’accès à Internet: le fournisseur de services de télécommunication ou le secteur d’un fournisseur de services de télécommunication qui
-offre une prestation publique de transmission d’informations sur la base de
-la technologie IP (protocole du réseau Internet [Internet Protocol]) et
-d’adresses IP publiques;
+Les termes et abréviations utilisés dans la présente ordonnance sont définis dans
+l’annexe.
 
 RO 2001 3111
 1
 RS 780.1
+2
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
 
 1
 
@@ -85,96 +83,13 @@ RS 780.1
 
 Mesures de surveillance
 
-b.
-
-exploitants de réseaux de télécommunication internes ou de centraux
-domestiques: les personnes qui décident de l’acquisition, de la mise en
-œuvre et de l’exploitation de ces équipements;
-
-c.
-
-surveillance en temps réel: l’interception en temps réel et la transmission
-simultanée, légèrement différée ou périodique des données afférentes à la
-correspondance par poste ou télécommunication, y compris des informations
-utiles, par les fournisseurs de services postaux ou de télécommunication
-conformément aux instructions figurant sur l’ordre de surveillance;
-
-d.
-
-surveillance rétroactive: la remise des données relatives au trafic et à la facturation des six mois précédents par les fournisseurs de services postaux ou
-de télécommunication;
-
-e.
-
-branchement direct: la transmission directe de la correspondance par télécommunication des personnes surveillées entre le service et l’autorité ayant
-ordonné la surveillance, qui enregistre elle-même ces données;
-
-f.
-
-informations utiles: la part de la correspondance par télécommunication à
-surveiller qui contient les informations échangées entre les utilisateurs ou
-entre leurs installations terminales (p. ex. sons, télécopies, e-mails);
-
-g.
-
-données relatives au trafic et à la facturation: les informations relatives à la
-correspondance par poste ou télécommunication des usagers que les fournisseurs de services enregistrent comme justificatif des envois postaux ou des
-communications et de la facturation;
-
-h.
-
-ressources d’adressage: les paramètres de communication ainsi que les éléments de numérotation tels que les indicatifs, les numéros d’appel et les
-numéros courts (art. 3, let. f, de la loi du 30 avril 1997 sur les télécommunications, LTC2);
-
-i.
-
-paramètres de communication: les éléments permettant d’identifier les personnes, les processus informatiques, les machines, les appareils ou les installations de télécommunication qui interviennent dans une opération de télécommunication (art. 3, let. g, LTC);
-
-j.
-
-informations de l’enveloppe: l’ensemble des ressources d’adressage accompagnant les datagrammes constitutifs d’un e-mail;
-
-k.
-
-informations figurant en en-tête: l’ensemble des informations précédant le
-contenu d’un message;
-
-l.
-
-protocole SMTP: le protocole de courrier électronique pour le transfert de
-messages sur Internet (Simple Mail Transfer Protocol);
-
-m. numéro SIM: le numéro de la carte d’identification de tout usager de la téléphonie mobile (Subscriber Identity Module);
-
-2
-
-2
-
-RS 784.10
-
-Postes et télécommunications – O
-
-780.11
-
-n.
-
-numéro IMSI: le numéro d’identification international de tout usager de la
-téléphonie mobile (International Mobile Subscribers Identity);
-
-o.
-
-numéro IMEI: le numéro d’identification international des équipements de la
-téléphonie mobile (International Mobile Equipment Identity);
-
-p.3 carte SIM à prépaiement: carte SIM pour laquelle les clients de téléphonie
-mobile n’ont pas souscrit d’abonnement.
 Art. 3
 
 Service
 
 1 Le service est rattaché administrativement au Département fédéral de justice et
 
-police (DFJP).4
+police (DFJP).3
 2 Il prend les mesures nécessaires pour être à même de recevoir des ordres de sur-
 
 veillance et de procéder à la vérification prévue aux art. 11, al. 1, let. a, et 13, al. 1,
@@ -222,20 +137,7 @@ confirmé son ordre par un moyen de transmission mentionné à l’al. 1, let. a
 
 toute modification ou toute prorogation de l’ordre de surveillance ainsi que tout
 complément qui y est apporté.
-
-3
-4
-
-Introduite par le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er août 2004
-(RO 2004 3383).
-Nouvelle teneur selon le ch. I de l'O du 22 août 2007 (RO 2007 4029).
-
-3
-
-780.11
 Art. 6
-
-Mesures de surveillance
 
 Communication de la décision de l’autorité habilitée
 à autoriser la surveillance
@@ -243,6 +145,16 @@ Communication de la décision de l’autorité habilitée
 L’autorité habilitée à autoriser la surveillance communique immédiatement, par
 écrit, sa décision au service ainsi que les éventuelles mesures supplémentaires de
 protection de la personnalité.
+
+3
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du 22 août 2007 (RO 2007 4029).
+
+Postes et télécommunications. O
+
+780.11
 
 Section 2
 Traitements de données personnelles effectués dans le cadre
@@ -272,7 +184,7 @@ Centre de traitement
 
 1 Le service crée et exploite un centre de traitement des données recueillies lors de la
 
-surveillance de la correspondance par télécommunication, y compris lors de la surveillance des accès à Internet.
+surveillance de la correspondance par télécommunication.4
 2 Le centre de traitement doit être opérationnel 24 heures sur 24 pour:
 
 a.
@@ -290,24 +202,40 @@ mettre les données à la disposition des autorités de poursuite pénale concer
 tés auxquelles ces données sont destinées.
 4 Le service peut aussi leur communiquer les données sous une autre forme.
 
-4
+Art. 95
 
-Postes et télécommunications – O
-
-Art. 9
-
-780.11
-
-Sécurité des données
+Protection et sécurité des données
 
 1 La sécurité des données traitées par le service est régie par les dispositions de
 
-l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données5
-et par les art. 14 et 15 de l’ordonnance du 23 février 2000 sur l’informatique dans
-l’administration fédérale6.
-2 Les fournisseurs de service postaux ou de télécommunication se conforment aux
+l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données6
+et par les dispositions relatives à la sécurité des technologies de l’information et de
+la communication de l’ordonnance du 26 septembre 2003 sur l’informatique dans
+l’administration fédérale7.
 
-instructions du service pour les questions de sécurité des données liées à la transmission des données résultant d’une surveillance.
+4
+5
+6
+7
+
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
+RS 235.11
+RS 172.010.58
+
+3
+
+780.11
+
+Mesures de surveillance
+
+2 Les fournisseurs de services postaux ou de télécommunication se conforment aux
+
+instructions du service pour les questions de sécurité des données relatives à la
+transmission des données provenant d’une surveillance. Ils sont responsables de la
+sécurité des données jusqu’au point de transmission des données au service.
 Art. 10
 
 Destruction des données
@@ -319,7 +247,7 @@ la levée de la surveillance.
 2 Il détruit les données figurant dans le système de suivi des affaires une année après
 
 la levée de la surveillance.
-3 L’art. 962 du code des obligations7 et la législation sur l’archivage sont réservés.
+3 L’art. 962 du code des obligations8 et la législation sur l’archivage sont réservés.
 
 Section 3
 
@@ -330,11 +258,6 @@ Art. 11
 Ordre de surveillance
 
 L’ordre de surveillance transmis au service doit contenir les indications suivantes:
-
-5
-6
-7
-
 a.
 
 le nom de l’autorité qui a ordonné la surveillance;
@@ -348,10 +271,14 @@ c.
 pour autant que ces informations soient connues: les noms, adresses et professions des suspects et des autres personnes qui doivent, le cas échéant, être
 également surveillées;
 
-d.
+d.9 dans le cas de personnes tenues au secret professionnel au sens de l’art. 271,
+al. 1, du code de procédure pénale (CPP)10: une mention indiquant cette particularité;
 
-dans le cas de personnes tenues au secret professionnel au sens de l’art. 4,
-al. 3, LSCPT: une mention indiquant cette particularité;
+8
+9
+10
+
+4
 
 e.
 
@@ -366,17 +293,6 @@ g.
 
 les types de surveillance ordonnés;
 
-RS 235.11
-[RO 2000 1227. RO 2003 3687 annexe ch. I 1]. Voir actuellement l’O du 26 sept. 2003
-(RS 172.010.58)
-RS 220
-
-5
-
-780.11
-
-Mesures de surveillance
-
 h.
 
 si nécessaire, les renseignements complémentaires sur la correspondance par
@@ -387,7 +303,16 @@ i.
 
 le début et la fin de la surveillance.
 
+RS 220
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
+RS 312.0
+
+Postes et télécommunications. O
+
 Art. 12
+
+780.11
 
 Types de surveillance
 
@@ -437,28 +362,29 @@ réel ou au moment d’exécuter un nouvel ordre de surveillance, il en avise im
 
 renseignements complémentaires peuvent être exécutées et si les données demandées relatives au trafic et à la facturation sont disponibles. Il informe de ses constatations l’autorité ayant ordonné la surveillance et, le cas échéant, la conseille quant à
 la marche à suivre.
-
-6
-
-Postes et télécommunications – O
-
 Art. 14
-
-780.11
 
 Obligations des fournisseurs de services postaux
 
 1 Chaque fournisseur de services postaux doit être en mesure d’exécuter les types de
 
 surveillance énoncés à l’art. 12 qui concernent les services qu’il offre.
+
+5
+
+780.11
+
+Mesures de surveillance
+
 2 Il doit être en mesure de recevoir des ordres de surveillance en dehors des heures
 
 de service et de les exécuter dans les meilleurs délais. Il communique au service le
 nom des personnes de contact.
 
 Section 4
-Surveillance de la correspondance par télécommunication, à l’exception
-d’Internet
+
+Surveillance des services téléphoniques11
+
 Art. 15
 
 Ordre de surveillance
@@ -478,11 +404,8 @@ c.
 pour autant que ces informations soient connues: les noms, adresses et professions des suspects et des autres personnes qui doivent, le cas échéant, être
 également surveillées;
 
-d.
-
-dans le cas des personnes tenues au secret professionnel au sens de l’art. 4,
-al. 3, LSCPT: une mention indiquant cette particularité;
-
+d.12 dans le cas de personnes tenues au secret professionnel au sens de l’art. 271,
+al. 1, CPP13: une mention indiquant cette particularité;
 e.
 
 l’infraction que la surveillance doit permettre de révéler;
@@ -503,8 +426,8 @@ i.
 
 si nécessaire, les demandes relatives:
 1. à l’autorisation d’effectuer un branchement direct,
-2. à l’autorisation générale de surveiller plusieurs raccordements sans
-qu’il soit nécessaire de demander à chaque fois une nouvelle autorisation (art. 4, al. 4, LSCPT), et
+2.14 à l’autorisation générale de surveiller plusieurs raccordements sans
+qu’il soit nécessaire de demander à chaque fois une nouvelle autorisation (art. 272, al. 2 et 3, CPP); et
 3. à des mesures supplémentaires de protection de la personnalité;
 
 j.
@@ -520,54 +443,116 @@ les tâches demandées au service en vertu de l’art. 13, al. 2, LSCPT.
 que l’ordre de surveillance transmis au service contienne des indications techniques
 supplémentaires.
 
-7
+11
+12
+13
+14
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
+RS 312.0
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
+
+Postes et télécommunications. O
+
+Art. 1615
 
 780.11
-Art. 16
 
-Mesures de surveillance
-
-Types de surveillance
+Types de surveillance (en temps réel et rétroactive)
 
 Les types de surveillance suivants peuvent être ordonnés:
+
+15
+
 a.
 
 la transmission de la correspondance par télécommunication (surveillance en
-temps réel des informations utiles);
+temps réel du contenu);
 
 b.
 
-la détermination et la transmission périodique de la position et de la direction d’émission de l’antenne de téléphonie mobile avec laquelle l’installation
-de télécommunication de la personne surveillée est momentanément reliée,
-si son installation est enclenchée (surveillance en temps réel);
+pour la téléphonie mobile: la détermination et la transmission simultanée ou
+périodique de l’identification cellulaire (Cell ID), de la position et de la direction d’émission de l’antenne de téléphonie mobile avec laquelle
+l’équipement terminal de la personne surveillée est momentanément reliée
+(surveillance en temps réel);
 
 c.
 
-la mise à disposition et la transmission simultanée ou périodique des renseignements suivants sur la correspondance par télécommunication, même si la
-communication ne peut pas être établie (surveillance en temps réel):
-1. les ressources d’adressage disponibles (numéros appelé et appelant),
-2. la destination réelle connue et les numéros intermédiaires disponibles,
-si l’appel a été dévié ou transféré,
+la mise à disposition et la transmission simultanée ou périodique des renseignements suivants, même si la communication n’est pas établie (surveillance
+en temps réel):
+1. les ressources d’adressage disponibles (numéros d’appel des communications entrantes et sortantes),
+2. le numéro d’appel de destination réel connu et les numéros intermédiaires disponibles, si l’appel a été dévié ou transféré,
 3. les signaux émis par le raccordement surveillé, y compris le signal
-d’accès, les caractéristiques des installations terminales (comme le
-numéro SIM, le numéro IMSI et le numéro IMEI)) et les signaux émis
-pour effectuer des audioconférences ou des transferts d’appels,
-4. la position et la direction d’émission de l’antenne de téléphonie mobile
-avec laquelle l’installation de télécommunication de la personne surveillée était reliée au moment de la communication,
-5. la date, l’heure et la durée de la correspondance;
+d’accès, les caractéristiques des installations de télécommunication (par
+exemple le numéro IMSI et le numéro IMEI) et les signaux émis pour
+effectuer des audioconférences ou des transferts d’appels,
+4. pour la téléphonie mobile: l’identification cellulaire (Cell ID), la position et la direction d’émission de l’antenne de téléphonie mobile avec
+laquelle l’équipement terminal de la personne surveillée est relié au
+moment de la communication,
+5. la date et l’heure;
 
 d.
 
 la transmission des données suivantes, si la communication a été établie
 (surveillance rétroactive):
-1. les ressources d’adressage disponibles (numéros appelé et appelant, si
-ceux-ci sont connus du fournisseur de services de télécommunication),
-2. les caractéristiques des installations terminales (comme le numéro SIM,
-le numéro IMSI et le numéro IMEI),
-3 la position et la direction d’émission de l’antenne de téléphonie mobile
-avec laquelle l’installation de télécommunication de la personne surveillée était reliée au moment de la communication,
-4. la date, l’heure et la durée de la correspondance.
+1. les ressources d’adressage disponibles (numéros d’appel des communications entrantes et sortantes, pour autant qu’ils soient connus du fournisseur de services de télécommunication),
+2. les paramètres de communication de l’équipement terminal de la téléphonie mobile et les paramètres pour l’identification de l’usager (comme le numéro IMSI et le numéro IMEI),
+3. pour la téléphonie mobile: l’identification cellulaire (Cell-ID), la position et la direction d’émission de l’antenne de téléphonie mobile avec
+laquelle l’équipement terminal de la personne surveillée est reliée au
+moment de la communication,
+4. la date, l’heure et la durée de la correspondance;
 
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
+
+7
+
+780.11
+e.
+
+Mesures de surveillance
+
+la recherche par champ d’antennes: recherche rétroactive de toutes les communications effectuées par téléphonie mobile à un endroit précis et durant un
+laps de temps déterminé si une communication a été établie.
+
+Art. 16a16
+
+Recherche et sauvetage de personnes disparues
+
+Pour la recherche et le sauvetage de personnes disparues selon l’art. 3 LSCPT seuls
+peuvent être ordonnés les types de surveillance suivants:
+a.
+
+les types de surveillance selon l’art. 16, let. b, c et d;
+
+b.
+
+dans la mesure du possible la détermination du dernier lieu de localisation
+enregistré de l’équipement terminal mobile de la personne disparue et la
+transmission de toutes les données nécessaires à la détermination de la position telles que:
+1. l’identification cellulaire (Cell ID),
+2. la position,
+3. la direction d’émission et la bande de fréquence de l’antenne de téléphonie mobile.
+
+Art. 16b17
+
+Mesures de surveillance en rapport avec l’étranger
+
+1 Les mesures de surveillance selon l’art. 16, let. a, c, ch. 1, 2, 3 et 5, et let. d, ch. 1,
+
+2 et 4, peuvent avoir pour cible toute ressource d’adressage, indépendamment de la
+position de l’équipement terminal, de l’indicatif national et de l’appartenance de
+réseau.
+2 Les mesures de surveillance selon l’art. 16, let. a, b, c, ch. 4, et let. d, ch. 3, et selon
+
+l’art. 16a peuvent également avoir pour cible une ressource d’adressage étrangère se
+trouvant dans le réseau d’un fournisseur de services de télécommunication suisse.
 Art. 17
 
 Mise en œuvre de la surveillance
@@ -579,35 +564,50 @@ l’autorité ayant ordonné cette dernière.
 2 Si le service constate que la surveillance ordonnée concerne les raccordements de
 
 personnes tenues au secret professionnel et qu’aucune mesure spéciale de protection
-au sens de l’art. 4, al. 5 et 6, LSCPT n’a été ordonnée, il enregistre les communications et avise l’autorité qui a autorisé la surveillance.
-
-8
-
-Postes et télécommunications – O
-
-780.11
-
+au sens de l’art. 271, al. 1, CPP18 n’a été ordonnée, il enregistre les communications
+et avise l’autorité qui a autorisé la surveillance.19
 3 Chaque
 
 fournisseur de services de télécommunication annonce au service
 l’exécution des mesures ordonnées.
 
-4 Il met à la disposition du service les interfaces à partir desquelles la correspon-
+16
+17
+18
+19
 
-dance par télécommunication des personnes surveillées peut être transmise en temps
-réel et sans interruption au centre de traitement. Le département fixe la spécification
-de ces interfaces après avoir consulté les fournisseurs de services et en tenant
-compte des standards de l’Institut européen des normes de télécommunication
-(ETSI).
-5 Si, suite à une panne technique ou de toute autre nature, un fournisseur de services
+8
+
+Introduit par le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
+Introduit par le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
+RS 312.0
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
+
+Postes et télécommunications. O
+
+780.11
+
+4 Il transmet sur demande les données au service. Le service, après audition des
+
+fournisseurs de services de télécommunication, règlemente dans ses directives les
+spécifications de cette transmission en tenant compte des normes de l’institut européen des normes de télécommunication (ETSI).20
+5 En cas de mesures de surveillance ne figurant pas explicitement dans la présente
+
+ordonnance, il met à la disposition du service les interfaces existantes à partir desquelles la correspondance par télécommunication des personnes surveillées peut être
+transmise en temps réel et sans interruption au centre de traitement. Le service
+réglemente les modalités de la surveillance dans chaque cas.21
+6 Si, suite à une panne technique ou de toute autre nature, un fournisseur de services
 
 de télécommunication est temporairement empêché de remplir ses obligations lors
 d’une surveillance en temps réel ou au moment d’exécuter un nouvel ordre de surveillance, il en avise immédiatement le service. Les données relatives au trafic qui
-ne peuvent pas être transmises au service doivent être livrées après coup.
-6 La surveillance doit être mise en œuvre de façon à ce que ni les personnes surveil-
+ne peuvent pas être transmises au service doivent être livrées après coup.22
+7 La surveillance doit être mise en œuvre de façon à ce que ni les personnes surveil-
 
 lées ni d’autres usagers n’en aient connaissance. Elle doit être conçue de façon à
-empêcher une utilisation non autorisée ou abusive des informations recueillies.
+empêcher une utilisation non autorisée ou abusive des informations recueillies.23
 Art. 18
 
 Obligations des fournisseurs de services de télécommunication
@@ -615,19 +615,49 @@ Obligations des fournisseurs de services de télécommunication
 1 Chaque
 
 fournisseur de services de télécommunication doit être en mesure
-d’exécuter les types de surveillance énoncés à l’art. 16 qui concernent les services
-qu’il offre.
+d’exécuter ou de faire exécuter par des tiers les types de surveillance énoncés dans la
+présente section qui concernent les services qu’il propose.24
 
 2 La surveillance de la correspondance par télécommunication doit être assurée dès
 
 le début de l’exploitation commerciale d’un service de télécommunication.
-3 Chaque fournisseur de services de télécommunication doit être en mesure de rece-
+3 Chaque
 
-voir des ordres de surveillance en dehors des heures de service et de les exécuter
-dans les meilleurs délais. Il communique au service le nom des personnes de contact.
+fournisseur de services de télécommunication doit être en mesure de
+recevoir des ordres de surveillance également en dehors des heures de service et de
+les exécuter dans les meilleurs délais. Il communique par écrit au service le nom des
+personnes de contact responsables.25
+
 4 Il doit pouvoir assurer la surveillance simultanée d’un nombre de raccordements
 
 fixé par le service en proportion du nombre de ses usagers.
+
+20
+21
+22
+23
+24
+25
+
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
+Introduit par le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
+
+9
+
+780.11
+
+Mesures de surveillance
+
 5 Durant la période fixée sur l’ordre de surveillance, il doit garantir qu’il peut exé-
 
 cuter la surveillance de toute la correspondance par télécommunication qui transite
@@ -648,17 +678,14 @@ si elle est consultée sur ces installations techniques.
 
 collaborent pour exécuter les surveillances des communications qui traversent plus
 d’un réseau ou qui sont traitées par plus d’un fournisseur de services.
-7 Les fournisseurs de services de télécommunication sont tenus d’autoriser temporai-
+7 Les fournisseurs de services de télécommunication sont tenus d’autoriser le service
 
-rement les collaborateurs du service à utiliser gratuitement les services de télécommunication qu’ils fournissent pour que ces collaborateurs puissent contrôler la
-manière dont sont exécutés les différents types de surveillance. Ils apportent, si
-nécessaire, leur soutien au service pour vérifier que les informations recueillies pro9
+à utiliser gratuitement leurs services pour le contrôle de l’aptitude à effectuer les
+surveillances.26
+8 Si nécessaire, les fournisseurs de services de télécommunication apportent leur
 
-780.11
-
-Mesures de surveillance
-
-viennent bien de la correspondance par télécommunication effectuée depuis le raccordement des personnes surveillées.
+soutien au service pour vérifier que les informations transmises lors de la surveillance correspondent bien à la correspondance par télécommunication des personnes
+surveillées.27
 
 Section 5
 Renseignements sur les raccordements de télécommunication,
@@ -683,6 +710,12 @@ si elle est disponible, l’identité des personnes dont les raccordements corre
 2 Le système de commutation recherche le nom du fournisseur de services de télé-
 
 communication et les données prévues à l’art. 14, al. 1, LSCPT:
+
+26
+27
+
+10
+
 a.
 
 par consultation automatisée du répertoire des raccordements de télécommunication tenu par le fournisseur de services de télécommunication; ou
@@ -690,6 +723,15 @@ par consultation automatisée du répertoire des raccordements de télécommunic
 b.
 
 par transmission de la demande de renseignements au fournisseur de services de télécommunication.
+
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
+Introduit par le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
+
+Postes et télécommunications. O
+
+780.11
 
 3 Les fournisseurs de services de télécommunication sont tenus de répondre aux
 
@@ -703,24 +745,13 @@ mois pour l’octroi de renseignements.
 
 inhérents à l’infrastructure dont ils ont besoin pour traiter les demandes de renseignements; le service prend à sa charge les frais d’installation et d’exploitation du
 système de commutation.
-Art. 19a8
+Art. 19a28
 
 Saisie de données personnelles lors de la vente
 de cartes SIM à prépaiement
 
 Les fournisseurs de services de télécommunication doivent s’assurer que, lors de la
-vente de cartes SIM à prépaiement, les données personnelles du client (nom, pré8
-
-10
-
-Introduit par le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er août 2004
-(RO 2004 3383).
-
-Postes et télécommunications – O
-
-780.11
-
-nom, adresse, date de naissance) sont enregistrées sur présentation d’un passeport ou
+vente de cartes SIM à prépaiement, les données personnelles du client (nom, prénom, adresse, date de naissance) sont enregistrées sur présentation d’un passeport ou
 d’une carte d’identité valable ou d’un autre document de voyage reconnu pour entrer
 en Suisse. Le type et le numéro de la pièce d’identité doivent également être saisis.
 Art. 20
@@ -756,6 +787,18 @@ permettant de déterminer quelles données ont été consultées. Il les détrui
 3 Les fournisseurs de services de télécommunication sont autorisés à journaliser les
 
 demandes de renseignements sous une forme anonyme.
+
+28
+
+Introduit par le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3383).
+
+11
+
+780.11
+
+Mesures de surveillance
+
 Art. 22
 
 Octroi de renseignements par le service
@@ -772,7 +815,7 @@ conservation.
 
 Section 6
 
-Surveillance des accès à Internet
+Surveillance de l’Internet29
 
 Art. 23
 
@@ -787,22 +830,13 @@ b.
 
 le nom de l’autorité de poursuite pénale à laquelle les résultats de la surveillance sont destinés;
 
-11
-
-780.11
-
-Mesures de surveillance
-
 c.
 
 pour autant que ces informations soient connues: les noms, adresses et professions des suspects et des autres personnes qui doivent, le cas échéant, être
 également surveillées;
 
-d.
-
-dans le cas des personnes tenues au secret professionnel au sens de l’art. 4,
-al. 3, LSCPT: une mention indiquant cette particularité;
-
+d.30 dans le cas de personnes tenues au secret professionnel au sens de l’art. 271,
+al. 1, CPP31: une mention indiquant cette particularité;
 e.
 
 l’infraction que la surveillance doit permettre de révéler;
@@ -811,13 +845,21 @@ f.
 
 le nom du fournisseur d’accès à Internet, si celui-ci est connu;
 
-g.
-
-les types de surveillance ordonnés ainsi que:
-1. les ressources d’adressage connues (adresses e-mail, case postale électronique, équipement de courrier électronique, IP),
+g.32 les types de surveillance ordonnés ainsi que:
+1. les ressources d’adressage connues (par exemple adresse e-mail, case
+postale électronique, équipement de courrier électronique, adresse IP,
+nom d’utilisateur, adresse MAC, numéro E.164, numéro IMSI, numéro
+IMEI),
 2. les données connues utilisées pour la procédure d’identification (login),
 3. l’autorisation d’effectuer un branchement direct,
 4. les demandes de mesures pour protéger les utilisateurs non concernés;
+
+29
+30
+31
+32
+
+12
 
 h.
 
@@ -826,114 +868,183 @@ le début et la fin de la surveillance;
 i.
 
 les tâches demandées au service en vertu de l’art. 13, al. 2, LSCPT.
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
+RS 312.0
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
 
-Art. 24
+Postes et télécommunications. O
 
-Types de surveillance
-
-Les types de surveillance suivants peuvent être ordonnés:
-
-12
-
-a.
-
-la transmission des informations utiles suivantes relatives aux e-mails
-entrant sur une case postale électronique exploitée pour sa clientèle par le
-fournisseur d’accès à Internet (surveillance en temps réel):
-1. la date et l’heure de la réception sur la case postale électronique,
-2. le contenu,
-3. les informations figurant en en-tête,
-4. les pièces jointes;
-
-b.
-
-la mise à disposition et la transmission simultanée ou périodique, sous la
-forme de listes, des paramètres de communication suivants recueillis lors de
-la surveillance en temps réel des e-mails entrant sur une case postale électronique exploitée pour sa clientèle par le fournisseur d’accès à Internet:
-1. la date et l’heure de la réception sur la case postale électronique,
-2. les informations de l’enveloppe selon le protocole SMTP,
-3. l’adresse IP de l’équipement de courrier électronique de l’expéditeur;
-
-c.
-
-la mise à disposition et la transmission simultanée ou périodique, sous la
-forme de listes, des paramètres de communication suivants recueillis lors de
-la surveillance en temps réel des accès à Internet effectués aux fins de
-consulter une case postale électronique exploitée pour sa clientèle par le
-fournisseur d’accès à Internet:
-1. la date et l’heure de la consultation de la case postale électronique,
-2. l’adresse IP de la source,
-3. le protocole utilisé pour la consultation;
-
-Postes et télécommunications – O
+Art. 2433
 
 780.11
 
+Accès Internet et applications pouvant faire l’objet
+d’une surveillance
+
+1 Les accès Internet suivants peuvent faire l’objet d’une surveillance:
+
+a.
+
+accès via un serveur d’accès distant par ligne commutée;
+
+b.
+
+accès à large bande (par exemple xDSL, modem câble);
+
+c.
+
+accès par réseau mobile à commutation de paquets (par exemple GPRS,
+LTE);
+
 d.
 
-la transmission des informations utiles suivantes relatives aux e-mails
-envoyés depuis une adresse e-mail par un équipement de courrier électronique exploité pour sa clientèle par le fournisseur d’accès à Internet (surveillance en temps réel):
-1. la date et l’heure de l’envoi depuis la case postale électronique,
-2. le contenu,
-3. les informations figurant en en-tête,
-4. les pièces jointes;
+accès Internet sans fil (par exemple Wi-Fi, Wimax, WLL);
 
 e.
 
-la mise à disposition et la transmission simultanée ou périodique de listes
-contenant les paramètres de communication suivants recueillis lors de la
-surveillance en temps réel des e-mails envoyés depuis une adresse e-mail par
-un équipement de courrier électronique exploité pour sa clientèle par le
-fournisseur d’accès à Internet:
-1. la date et l’heure de l’envoi,
-2. les informations de l’enveloppe selon le protocole SMTP,
-3. l’adresse IP de l’expéditeur ou de l’équipement de courrier électronique
-expéditeur ou destinataire;
+autres accès de couche OSI 2 au réseau (par exemple Ethernet par accès
+FTTH);
 
 f.
 
-l’octroi de renseignements sur les données suivantes relatives au trafic et à la
-facturation lors de l’attribution dynamique des adresses IP (surveillance
-rétroactive):
-1. le type de connexion ou de raccordement,
-2. pour autant que l’heure de la connexion en cause soit connue avec suffisamment de précision: les données utilisées pour la procédure
-d’identification (login),
-3. les ressources d’adressage de la source si celles-ci sont connues du
-fournisseur d’accès à Internet,
-4. pour autant que ces informations soient connues: le nom, l’adresse et la
-profession des usagers;
+autres accès de couche OSI 3 au réseau (par exemple accès IP à large
+bande).
 
-g.
+2 Les applications suivantes peuvent faire l’objet d’une surveillance:
 
-la transmission des données suivantes relatives au trafic et à la facturation
-lors d’accès effectués par le biais d’un réseau public de télécommunication
-(surveillance rétroactive):
-1. la date et l’heure du début et de la fin de la connexion,
-2. les données utilisées pour la procédure d’identification (login),
-3. le type de connexion,
-4. si celles-ci sont connues du fournisseur d’accès à Internet: les ressources d’adressage de l’origine de l’accès au réseau public de télécommunication;
+a.
 
-h.
+services de messagerie synchrones et asynchrones (par exemple messagerie
+instantanée, e-mails);
 
-la transmission des données suivantes relatives au trafic et à la facturation
-lors de l’envoi ou de la réception de e-mails par le biais des équipements de
-courrier électronique mis à la disposition des usagers (surveillance rétroactive):
-1. la date et l’heure de l’envoi ou de la réception de e-mails auprès du
-fournisseur d’accès à Internet,
+b.
+
+services de télécommunication fondés sur des médias numériques (par
+exemple VoIP, transmission audio et vidéo).
+
+Art. 24a34
+
+Types de surveillance (en temps réel)
+
+Comme mesure de surveillance en temps réel, les types de surveillance suivants
+peuvent être ordonnés:
+
+33
+34
+
+a.
+
+la transmission de toutes les données envoyées ou reçues par le biais de
+l’accès surveillé.
+
+b.
+
+la mise à disposition et la transmission simultanée ou périodique des données suivantes sur l’accès Internet:
+1. la date et l’heure de début et de fin d’une connexion,
+2. le type de connexion ou de raccordement,
+3. les données utilisées pour la procédure d’identification (login),
+4. les ressources d’adressage disponibles, en particulier celles de l’origine
+de la communication,
+5. les paramètres de communication des équipements terminaux et les
+paramètres pour l’identification de l’abonné (par exemple adresse
+MAC, numéro IMSI, numéro IMEI),
+
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
+Introduit par le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
+
 13
 
 780.11
 
 Mesures de surveillance
 
-2.
-3.
+6.
 
+7.
+
+en cas d’accès par un réseau téléphonique mobile: la détermination et la
+transmission périodique de l’identification cellulaire (Cell ID), de la
+position et de la direction d’émission de l’antenne de téléphonie mobile
+avec laquelle l’équipement terminal de la personne surveillée est
+momentanément relié (surveillance en temps réel),
+les changements techniques qui ont lieu pendant la connexion et leurs
+raisons, dans le cas où elles sont connues;
+
+c.
+
+la transmission des contenus des communications effectuées par le biais de
+l’application faisant l’objet d’une surveillance;
+
+d.
+
+la mise à disposition et la transmission simultanée ou périodique des données suivantes relatives à l’application surveillée:
+1. la date et l’heure de la communication (début et fin),
+2. les ressources d’adressage disponibles, en particulier celles de l’origine
+et de la destination de la communication,
+3. les données utilisées pour la procédure d’identification (login),
+4. pour la surveillance du trafic par e-mail: les informations de l’enveloppe selon le protocole utilisé,
+5. les autres paramètres de communication disponibles,
+6. les changements techniques lors de la communication et leurs causes si
+elles sont connues.
+
+Art. 24b35
+
+Types de surveillance (rétroactive)
+
+Comme mesure de surveillance rétroactive, les types de surveillance suivants peuvent être ordonnés:
+a.
+
+35
+
+14
+
+la transmission des données suivantes relatives à l’accès surveillé:
+1. la date et l’heure de début et de fin d’une connexion,
+2. le type de connexion ou de raccordement,
+3. les données utilisées pour la procédure d’identification (login),
+4. les ressources d’adressage disponibles, en particulier celles de l’origine
+de la communication,
+5. les paramètres de communication et les paramètres pour l’identification
+de l’usager des équipements terminaux (par exemple adresse MAC,
+numéro IMEI, numéro IMSI),
+6. en cas d’accès par un réseau téléphonique mobile: l’identification cellulaire (Cell ID), la position et la direction d’émission de l’antenne de
+téléphonie mobile avec laquelle l’équipement terminal de la personne
+surveillée est relié au moment de la communication,
+
+Introduit par le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
+
+Postes et télécommunications. O
+
+b.
+
+780.11
+
+la transmission des données suivantes lors de l’envoi ou de la réception de
+messages par le biais d’un service de messagerie électronique asynchrone:
+1. la date et l’heure de l’envoi ou de la réception de messages auprès du
+fournisseur d’accès à Internet,
+2. lors de la surveillance du trafic par e-mail: les informations de l’enveloppe selon le protocole utilisé,
+3. les adresses IP de l’équipement de courrier électronique expéditeur et
+destinataire du service de messagerie électronique asynchrone,
+4. les autres ressources d’adressage disponibles.
+
+Art. 24c36
+
+Mesures de surveillance en rapport avec l’étranger
+
+Les mesures de surveillance selon l’art. 24a, let. a et b, et l’art. 24b, let. a, peuvent
+également avoir pour cible des raccordements selon l’art. 24, al. 1, let. c et d, ayant
+une ressource d’adressage étrangère se trouvant dans le réseau d’un fournisseur de
+services de télécommunication suisse.
 Art. 25
 
-les informations de l’enveloppe selon le protocole SMTP,
-l’adresse IP de l’expéditeur ou de l’équipement de courrier électronique
-expéditeur ou destinataire.
 Mise en œuvre de la surveillance
 
 1 Le service détermine dans chaque cas:
@@ -946,49 +1057,107 @@ cette dernière;
 
 b.
 
-le type de support de données à utiliser, la manière de transmettre les données en temps réel et les formats de données admis, après avoir consulté le
-fournisseur d’accès à Internet.
+le type de support de données à utiliser, la manière de transmettre les données et les formats de données admis, si nécessaire après avoir consulté le
+fournisseur d’accès à Internet. 37
 
-2 Si le service constate que la surveillance ordonnée concerne le courrier électroni-
+2 Si le service constate que la surveillance ordonnée concerne des personnes tenues
 
-que de personnes tenues au secret professionnel et qu’aucune mesure spéciale de
-protection au sens de l’art. 4, al. 5 et 6, LSCPT n’a été ordonnée, il enregistre le
-courrier électronique et avise l’autorité qui a autorisé la surveillance.
+au secret professionnel et qu’aucune mesure spéciale de protection au sens de
+l’art. 271, al. 1, CPP38 n’a été ordonnée, il enregistre les communications et avise
+l’autorité qui a autorisé la surveillance. 39
 3 Les fournisseurs d’accès à Internet annoncent au service l’exécution des mesures
 
 ordonnées.
-4 Si, suite à une panne technique ou de toute autre nature, un fournisseur d’accès à
+4 Ils transmettent sur demande les données au service. Le service, après audition des
+
+fournisseurs de services de télécommunication, règlemente dans ses directives les
+spécifications de cette transmission en tenant compte des normes de l’institut européen des normes de télécommunication (ETSI). 40
+36
+37
+38
+39
+40
+
+Introduit par le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
+RS 312.0
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
+
+15
+
+780.11
+
+Mesures de surveillance
+
+5 En cas de mesures de surveillance ne figurant pas explicitement dans la présente
+
+ordonnance, ils mettent à la disposition du service les interfaces existantes à partir
+desquelles la correspondance par télécommunication des personnes surveillées peut
+être transmise en temps réel et sans interruption au centre de traitement. Le service
+réglemente les modalités de la surveillance dans chaque cas. 41
+6 Si, suite à une panne technique ou de toute autre nature, un fournisseur d’accès à
 
 Internet est temporairement empêché de remplir ses obligations lors d’une surveillance en temps réel ou au moment d’exécuter un nouvel ordre de surveillance, il en
 avise immédiatement le service. Les données relatives au trafic qui ne peuvent pas
-être transmises au service doivent être livrées après coup.
-5 La surveillance doit être mise en œuvre de façon à ce que ni les personnes surveil-
+être transmises au service doivent être livrées après coup. 42
+7 La surveillance doit être mise en œuvre de façon à ce que ni les personnes surveil-
 
 lées ni d’autres usagers n’en aient connaissance. Elle doit être conçue de façon à
-empêcher une utilisation non autorisée ou abusive des informations recueillies.
-Art. 26
+empêcher une utilisation non autorisée ou abusive des informations recueillies. 43
+Art. 2644
 
 Obligations des fournisseurs d’accès à Internet
 
-1 Chaque fournisseur d’accès à Internet doit être en mesure d’exécuter les types de
+1 Chaque fournisseur d’accès à Internet doit être en mesure d’exécuter ou de faire
 
-surveillance énoncés à l’art. 24 qui concernent les services qu’il offre.
+exécuter par des tiers les types de surveillance énoncés dans la présente section qui
+concernent les services qu’il propose.
 2 La surveillance de la correspondance par télécommunication doit être assurée dès
 
-le début de l’exploitation commerciale d’un service d’accès à Internet.
-3 Chaque fournisseur d’accès à Internet doit être en mesure d’exécuter les ordres de
+le début de l’exploitation commerciale d’un service Internet.
+3 Chaque fournisseur d’accès à Internet doit être en mesure de recevoir les ordres de
 
-surveillance dans les meilleurs délais. Il communique au service le nom des personnes de contact.
-4 Durant la période fixée sur l’ordre de surveillance, il doit garantir qu’il peut exé-
+surveillance également en dehors des heures d’ouverture de bureau et de les exécuter
+dans les meilleurs délais. Il communique par écrit au service le nom des personnes
+de contact responsables.
+4 Chaque fournisseur d’accès à Internet doit garantir pouvoir exécuter la surveillance
 
-cuter la surveillance de tout le courrier électronique transitant par sa propre infrastructure et soumis aux surveillances énoncées à l’art. 24, en provenance ou à destination des adresses e-mail faisant l’objet d’une surveillance.
-5 Il doit garantir que tous les systèmes liés à une surveillance ne s’écartent pas de
+de tout le trafic Internet transitant par sa propre infrastructure défini dans l’ordre de
+surveillance et soumis aux surveillances énoncées aux art. 24 à 24c.
+5 Le service peut contraindre le fournisseur d’accès à Internet de collaborer en vue
 
-plus de cinq secondes de l’heure officielle suisse qui est diffusée sur Internet.
+d’exécuter la surveillance de la correspondance par télécommunication effectuée par
+le biais de plus d’un réseau.
+6 Les fournisseurs d’accès à Internet sont tenus d’autoriser le service à utiliser gra-
 
-14
+tuitement leurs services pour le contrôle de l’aptitude à effectuer les surveillances.
+7 Si nécessaire, les fournisseurs d’accès à Internet apportent leur soutien au service
 
-Postes et télécommunications – O
+pour vérifier que les informations recueillies lors de la surveillance correspondent
+bien à la correspondance par télécommunication des personnes surveillées.
+
+41
+42
+43
+44
+
+16
+
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
+
+Postes et télécommunications. O
 
 Art. 27
 
@@ -1001,27 +1170,30 @@ Renseignements sur les usagers d’Internet
 les données suivantes:
 a.
 
-dans le cas des adresses IP attribuées de manière définitive: le type de raccordement et la date de sa mise en exploitation, le nom, l’adresse et, si elle
-est connue, la profession de l’usager ainsi que les autres adresses IP que le
-fournisseur d’accès à Internet lui a attribuées;
+dans le cas des adresses IP attribuées: le type de raccordement, la date et
+l’heure de l’attribution ou la date et l’heure du début et le cas échéant de la
+fin de la période de l’attribution, le nom, l’adresse, les données utilisées pour
+la procédure d’identification (login) et, si elle est connue, la profession de
+l’usager ainsi que les autres adresses IP que le fournisseur d’accès à Internet
+lui a attribuées;
 
 b.
 
-dans la cas des systèmes informatiques: les noms des domaines et d’autres
-éléments d’adressage de ces systèmes que les fournisseurs d’accès à Internet
-connaissent;
+dans le cas des systèmes informatiques: si ces informations sont disponibles,
+les noms des domaines et d’autres éléments d’adressage de ces systèmes que
+les fournisseurs d’accès à Internet connaissent;
 
 c.
 
-dans le cas des adresses e-mail qui proviennent d’installations de courrier
-électronique mises à la disposition de la clientèle par des fournisseurs
-d’accès à Internet: pour autant que ces informations soient connues: le nom,
-l’adresse et la profession des usagers.
+dans le cas de services de messagerie électronique pour autant qu’ils soient
+aménagés par les fournisseurs d’accès Internet pour une exploitation par une
+clientèle: si ces informations sont connues, le nom, l’adresse et la profession
+de l’usager.45
 
-2 Le service recherche, au moyen des banques de données accessibles publiquement,
+2 Le service recherche, au moyen des banques de données accessibles au public, le
 
-le fournisseur d’accès à Internet concerné par les demandes de renseignements et les
-surveillances des accès à Internet.
+fournisseur d’accès à Internet concerné par les demandes de renseignements et les
+surveillances des accès à Internet.46
 3 Il conserve durant une année les demandes de renseignements et les réponses don-
 
 nées à ces demandes. Il détruit ces données à l’expiration du délai de conservation.
@@ -1045,15 +1217,24 @@ Mise en œuvre de la surveillance
 
 l’exploitant du réseau de télécommunication interne ou du central domestique si
 celui-ci y consent et dispose des équipements adéquats.
-2 Lorsque l’exécution est confiée à l’exploitant, le mandat doit contenir les exigen-
 
-ces en matière de sécurité des données.
+45
+46
 
-15
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
+
+17
 
 780.11
 
 Mesures de surveillance
+
+2 Lorsque l’exécution est confiée à l’exploitant, le mandat doit contenir les exigen-
+
+ces en matière de sécurité des données.
 
 Section 8
 
@@ -1063,7 +1244,7 @@ Art. 30
 
 Emoluments et indemnités
 
-1 et 2 ...9
+1 et 2 ...47
 3 Les autorités qui ordonnent une surveillance peuvent demander au service de leur
 
 communiquer le montant prévisible des émoluments exigibles pour la surveillance
@@ -1078,7 +1259,7 @@ prestations fournies à l’autorité ayant ordonné la surveillance.
 2 Les fournisseurs de services postaux ou de télécommunication font parvenir au
 
 service leurs décomptes deux mois au plus tard après la levée de la surveillance.
-Art. 3210
+Art. 3248
 
 Voies de droit
 
@@ -1094,6 +1275,12 @@ Art. 33
 Exécution
 
 1 Le département règle:
+
+47
+
+48
+
+18
 
 a.
 
@@ -1114,35 +1301,22 @@ d.
 
 au besoin, les indications techniques supplémentaires visées à l’art. 15, al. 2;
 
-e.
-
-...11
-
-1bis Le service règle dans des directives les détails techniques et administratifs rela-
-
-tifs à la mise en œuvre de chaque type de surveillance.12
-9
-
-10
-
-11
-12
-
-16
-
 Abrogés par l’art. 7 de l’O du 7 avril 2004 sur les émoluments et les indemnités
 en matière de surveillance de la correspondance par poste et télécommunication
-(RS 780.115.1).
+(RO 2004 2021).
 Nouvelle teneur selon le ch. II 77 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
 du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
 1er janv. 2007 (RO 2006 4705).
-Abrogée par le ch. I de l’O du 12 mars 2004 (RO 2004 1431).
-Introduit par le ch. I de l’O du 12 mars 2004 (RO 2004 1431).
 
-Postes et télécommunications – O
+Postes et télécommunications. O
+
+e.
 
 780.11
 
+...49
+
+1bis Le service règle dans des directives les détails techniques et administratifs relatifs à la mise en œuvre de chaque type de surveillance.50
 2 Il fixe la forme et le contenu des formulaires suivants:
 
 a.
@@ -1168,14 +1342,12 @@ Art. 34
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 1er décembre 1997 sur le service de surveillance de la correspondance postale et des télécommunications13 est abrogée.
+L’ordonnance du 1er décembre 1997 sur le service de surveillance de la correspondance postale et des télécommunications51 est abrogée.
 Art. 35
 
 Modification du droit en vigueur
 
-L’ordonnance du 6 octobre 1997 sur les services de télécommunication14 est modifiée comme suit:
-Art. 50, al. 1
-...
+...52
 Art. 36
 
 Dispositions transitoires
@@ -1193,20 +1365,24 @@ transmet par branchement direct à l’autorité de poursuite pénale à laquell
 
 service, dans les trois mois qui suivent l’entrée en vigueur de la présente ordonnance, les types de surveillance qu’ils ne sont pas en mesure d’exécuter dans le
 cadre des services qu’ils proposent. Ils prennent les dispositions nécessaires pour
-être en mesure d’exécuter ces types de surveillance dans les délais fixés au cas par
-cas par le service et avisent le service dès qu’ils sont à même de le faire.
-13
-14
+49
+50
+51
+52
 
+Abrogée par le ch. I de l’O du 12 mars 2004 (RO 2004 1431).
+Introduit par le ch. I de l’O du 12 mars 2004 (RO 2004 1431).
 [RO 1997 3022]
-[RO 1997 2833, 2000 1044. RO 2001 2759 art. 83]
+Le mod. peut être consultée au RO 2001 3111.
 
-17
+19
 
 780.11
 
 Mesures de surveillance
 
+être en mesure d’exécuter ces types de surveillance dans les délais fixés au cas par
+cas par le service et avisent le service dès qu’ils sont à même de le faire.
 4 Le 1er avril 2004 au plus tard, les fournisseurs de services de télécommunication
 
 transmettent les données recueillies lors de chaque surveillance de la correspondance
@@ -1216,15 +1392,15 @@ fournisseurs qui appliquent déjà les nouvelles exigences entre le 1er avril 20
 1er avril 2004; les frais supplémentaires ne sont pas répercutés sur les autorités ayant
 ordonné la surveillance. Il peut convenir avec un fournisseur de reporter la transmission des données selon les nouvelles exigences. Ce report dépend des capacités
 techniques du fournisseur; les nouvelles exigences doivent être satisfaites au plus
-tard au moment où les centres régionaux sont supprimés.15
+tard au moment où les centres régionaux sont supprimés.53
 5 Dès le 1er avril 2003, les fournisseurs d’accès à Internet transmettent au service les
 
 données recueillies lors de chaque surveillance. Auparavant, ils sont tenus de fournir
 les renseignements visés à l’art. 14 LSCPT et de transmettre les données relatives au
 trafic dont ils sont en possession.
-6 ...16
+6 ...54
 
-Art. 36a17
+Art. 36a55
 
 Disposition transitoire relative à la modification du 23 juin 2004
 
@@ -1232,39 +1408,185 @@ D’ici le 31 octobre 2004, les fournisseurs de services de télécommunication 
 enregistrer les données mentionnées à l’art. 19a et concernant les clients dont la
 carte SIM à prépaiement a été mise en service après le 1er novembre 2002. A
 l’expiration de ce délai, les numéros des clients non enregistrés seront mis hors service.
+Art. 36b56
+
+Disposition transitoire relative à la modification du
+23 novembre 2011
+
+Les fournisseurs d’accès fixe et d’accès mobile à Internet doivent être mesure, dans
+les 12 mois à compter de l’entrée en vigueur de la présente modification, d’exécuter
+les nouvelles mesures de surveillance définies dans la section 6 de la présente ordonnance. Les interfaces existantes visées à l’art. 25, al. 5, doivent, elles, être mises
+à la disposition du service dès l’entrée en vigueur de la présente modification.
 Art. 37
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2002.
 
-15
-16
-17
+53
+54
+55
+56
 
-18
+20
 
 Nouvelle teneur selon le ch. I de l’O du 12 mars 2004 (RO 2004 1431).
 Abrogé par l’art. 7 de l’O du 7 avril 2004 sur les émoluments et les indemnités en matière
-de surveillance de la correspondance par poste et télécommunication (RS 780.115.1).
+de surveillance de la correspondance par poste et télécommunication (RO 2004 2021).
 Introduit par le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er août 2004
 (RO 2004 3383).
+Introduit par le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
 
-Postes et télécommunications – O
-
-780.11
-Annexe18
-
-18
-
-Abrogée par l’art. 7 de l’O du 7 avril 2004 sur les émoluments et les indemnités
-en matière de surveillance de la correspondance par poste et télécommunication
-(RS 780.115.1).
-
-19
+Postes et télécommunications. O
 
 780.11
+Annexe57
+(art. 2)
 
-20
+Termes et abréviations
+
+57
+58
+
+1.
+
+fournisseur d’accès à Internet: le fournisseur de services de télécommunication ou le secteur d’un fournisseur de services de télécommunication qui
+offre une prestation publique de transmission d’informations sur la base de
+la technologie IP (protocole du réseau internet [Internet Protocol]) et
+d’adresses IP;
+
+2.
+
+exploitant de réseaux de télécommunication internes ou de centraux domestiques: les personnes qui décident de l’acquisition, de la mise en œuvre et de
+l’exploitation de ces équipements;
+
+3.
+
+surveillance en temps réel: l’interception en temps réel et la transmission
+simultanée, légèrement différée ou périodique de données relatives à la correspondance par poste ou télécommunication, y compris des contenus, par
+les fournisseurs de services postaux ou de télécommunication conformément
+aux instructions figurant sur l’ordre de surveillance;
+
+4.
+
+surveillance rétroactive: la remise des données relatives au trafic et à la facturation des six mois précédents par les fournisseurs de services postaux ou
+de télécommunication;
+
+5.
+
+branchement direct: la transmission directe de la correspondance par télécommunication des personnes surveillées entre le service et l’autorité ayant
+ordonnée la surveillance;
+
+6.
+
+contenu: la part de la correspondance par télécommunication à surveiller qui
+contient les informations échangées entre les utilisateurs ou entre les installations terminales (par ex.: sons, télécopies, e-mails et données);
+
+7.
+
+données relatives au trafic et à la facturation: les informations relatives à la
+correspondance par poste ou télécommunication des usagers que les fournisseurs de services enregistrent comme justificatif des envois postaux ou des
+communications et de la facturation;
+
+8.
+
+ressources d’adressage: les paramètres de communication ainsi que les éléments de numérotation tels que les indicatifs, les numéros d’appel et les
+numéros courts (art. 3, let. f, de la loi du 30 avril 1997 sur les télécommunications, LTC58);
+
+9.
+
+paramètres de communication: les éléments permettant d’identifier les
+personnes, les processus informatiques, les machines, les appareils ou les
+installations de télécommunication qui interviennent dans une opération de
+télécommunication (art. 3, let. g, LTC);
+
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5955).
+RS 784.10
+
+21
+
+780.11
+
+Mesures de surveillance
+
+10. numéro E.164: ressources d’adressage du plan de numérotation E.164 (cf.
+chap. 2 de l’ordonnance du 6 octobre 1997 sur les ressources d’adressage
+dans le domaine des télécommunications59);
+11. numéro IMEI (International Mobile Equipment Identity): numéro d’identification international d’équipements de téléphonie mobile;
+12. numéro IMSI (International Mobile Subscribers Identity): numéro d’identification international de tout usager dans un réseau de téléphonie mobile;
+13. adresse IP (Internet Protocol Address): adresse qui identifie tout équipement connecté à un réseau informatique utilisant le protocole Internet;
+14. adresse MAC (Media Access Control Address): adresse matérielle stockée
+dans une carte ou un adaptateur réseau et utilisée comme identifiant unique
+au niveau de la couche 2 du modèle OSI;
+15. numéro SIM (Subscriber Identity Module): numéro de série de la carte SIM
+l’identifiant de manière univoque;
+16. Cell ID: identifiant statique d’une cellule (Cell global identitfication) de la
+téléphonie mobile;
+17. informations de l’enveloppe: ensemble des ressources d’adressage accompagnant les datagrammes constitutifs d’un e-mail;
+18. DSL (Digital Subscriber Line): mode d’accès à Internet à large bande permettant un haut débit de données par le biais d’une couche physique mise en
+œuvre sur une ligne de raccordement d’usager;
+19. xDSL: famille de techniques relatives à la technologie DSL. Le préfixe «x»
+définit différentes abréviations caractérisant les technologies DSL;
+20. FTTH (Fiber To The Home): ligne à fibre optique allant jusqu’au domicile
+de l’usager;
+21. modem câble: type de modem qui permet de se connecter à Internet en étant
+relié à un réseau de télévision par câble.
+22. carte SIM (Subscriber Identity Module): carte à puce permettant d’identifier
+les usagers dans un réseau mobile;
+23. carte SIM à prépaiement: carte SIM pour laquelle les clients de téléphonie
+mobile n’ont pas souscrit d’abonnement;
+24. GPRS (General Packet Radio Service): service de téléphonie mobile permettant la transmission de données par paquets sur le réseau GSM;
+25. GSM (Global System for Mobile Communications): standard de deuxième
+génération pour la téléphonie mobile cellulaire;
+26. UMTS (Universal Mobile Telecommunications System): standard de troisième génération pour la téléphonie mobile cellulaire;
+27. LTE (Long Term Evolution): standard de quatrième génération pour la téléphonie mobile cellulaire;
+59
+
+22
+
+RS 784.104
+
+Postes et télécommunications. O
+
+780.11
+
+28. modèle OSI (Open Systems Interconnection): modèle selon la norme ISO
+7498 servant à décrire des architectures de communication ouvertes dans les
+réseaux informatiques;
+29. couche OSI 2: couche liaison de données (angl. Data Link Layer) du modèle
+OSI;
+30. couche OSI 3: couche réseau (angl. Network Layer) du modèle OSI;
+31. Ethernet: famille de technologies de réseau des couches OSI 1 et 2 basée sur
+la norme IEEE 802.3;
+32. serveur d’accès distant: serveur exploité par un fournisseur d’accès à Internet pour permettre à ses clients d’accéder au réseau;
+33. messagerie instantanée: communication en temps réel synchrone entre deux
+ou plusieurs usagers. Il existe de nombreux services de messagerie instantanée qui sont partiellement basés sur des protocoles propriétaires. Outre des
+messages sous forme texte, des contenus multimédia peuvent souvent être
+transmis;
+34. VoIP (Voice over IP, aussi téléphonie IP ou téléphonie Internet): technique
+permettant la communication vocale au moyen du protocole IP;
+35. Wi-Fi: standard pour les réseaux sans fil selon la norme IEEE 802.11;
+36. Wimax (Worldwide Interoperability for Microwave Access): standard pour
+les réseaux sans fil selon la norme IEEE 802.16;
+37. WLL (Wireless Local Loop): accès d’usagers sans fil représentant une alternative au réseau d’accès câblé;
+38. IEEE (Institute of Electrical and Electronics Engineers): organisation
+d’intérêt général assurant la publication de ses propres normes rédigées par
+ses membres;
+39. IETF (Internet Engineering Task Force): groupe informel, international, qui
+élabore la plupart des normes relatives à l’Internet;
+40. ISO (Organisation internationale de normalisation): organisation mondiale
+édictant et publiant des normes internationales;
+41. UIT (Union internationale des télécommunications): institution internationale des Nations Unies qui se consacre à l’expansion et au développement
+durable de la technologie de télécommunication et d’information;
+42. UIT-T: secteur de l’UIT qui publie des recommandations dans le domaine
+des normes de télécommunication.
+
+23
+
+780.11
+
+24
 
 Mesures de surveillance
