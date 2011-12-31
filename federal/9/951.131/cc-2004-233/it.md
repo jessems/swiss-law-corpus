@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/233"
 title: "Ordinanza del 18 marzo 2004 relativa alla legge federale sulla Banca nazionale svizzera (Ordinanza sulla Banca nazionale, OBN)"
 short: "OBN"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20100101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 relativa alla legge federale sulla Banca nazionale svizzera
 (Ordinanza sulla Banca nazionale, OBN)
-del 18 marzo 2004 (Stato 1° gennaio 2010)
+del 18 marzo 2004 (Stato 1° gennaio 2012)
 
 La Banca nazionale svizzera,
 visti gli articoli 15 capoverso 3, 17 capoverso 2, 18 capoverso 5, 20 capoverso 3 e 23
@@ -1122,6 +1122,9 @@ La presente ordinanza entra in vigore il 1° maggio 2004.
 Ordinanza sulla Banca nazionale
 
 Allegato19
+(art. 5 cpv. 1)
+
+Rilevazioni
 Denominazione della
 rilevazione:
 
@@ -1172,8 +1175,8 @@ Disposizioni speciali:
 
 –
 
-Nuovo testo giusta il n. II dell’O della BNS del 3 set. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6373).
+Nuovo testo giusta il n. II dell’O della BNS del 3 set. 2009 (RU 2009 6373). Aggiornato
+dal n. I dell'O della BNS del 23 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5043).
 Art. 23–27 dell’O del 17 mag. 1972 sulle banche (RS 952.02) e circolare FINMA 2008/2
 del 20 nov. 2008 concernenti la presentazione dei conti di banche.
 
@@ -1270,8 +1273,8 @@ Disposizioni speciali:
 
 21
 
-Art. 23–27 dell’ordinanza del 17 mag. 1972 sulle banche (RS 952.02) e circolare FINMA
-2008/2 del 20 nov. 2008 concernenti la presentazione dei conti di banche.
+Art. 23–27 dell’O del 17 mag. 1972 sulle banche (RS 952.02) e circolare FINMA 2008/2
+del 20 nov. 2008 concernenti la presentazione dei conti di banche.
 
 19
 
@@ -1418,6 +1421,55 @@ Ordinanza sulla Banca nazionale
 Denominazione della
 rilevazione:
 
+Inchiesta sulla concessione di crediti
+
+Oggetto della rilevazione:
+
+Indicazioni sulle modifiche dei criteri di concessione
+dei crediti, delle condizioni di credito e della domanda di crediti; ripartizione dei debitori nelle categorie
+imprese (con suddivisione per dimensioni dell’impresa) ed economie domestiche private, per tipo di
+credito, durata residua e sede o domicilio dei clienti
+in Svizzera o all’estero
+
+Tipo di rilevazione:
+
+Rilevazione parziale
+
+Istituti tenuti a informare:
+
+Crediti in Svizzera: banche i cui crediti al settore non
+bancario in Svizzera superano 8 miliardi di franchi
+Crediti all’estero: banche in mani svizzere i cui
+crediti al settore non bancario all’estero superano
+10 miliardi di franchi
+
+Livello della rilevazione:
+
+Crediti in Svizzera: direzione
+Crediti all’estero: gruppo di società (conglomerato)
+
+Periodicità:
+
+Trimestrale
+
+Termine d’inoltro dopo il
+giorno di riferimento:
+
+20 giorni
+
+Disposizioni speciali:
+
+–
+
+23
+
+951.131
+
+Credito
+
+Denominazione della
+rilevazione:
+
 Statistica relativa ai tassi d’interesse
 
 Oggetto della rilevazione:
@@ -1457,11 +1509,11 @@ Disposizioni speciali:
 
 –
 
-23
+24
 
 951.131
 
-Credito
+Ordinanza sulla Banca nazionale
 
 Denominazione della
 rilevazione:
@@ -1503,13 +1555,13 @@ Notifica annuale: 3 mesi
 
 Disposizioni speciali:
 
-24
-
 –
+
+25
 
 951.131
 
-Ordinanza sulla Banca nazionale
+Credito
 
 Denominazione della
 rilevazione:
@@ -1551,11 +1603,11 @@ Disposizioni speciali:
 
 –
 
-25
+26
 
 951.131
 
-Credito
+Ordinanza sulla Banca nazionale
 
 Denominazione della
 rilevazione:
@@ -1605,13 +1657,13 @@ Disposizioni speciali:
 
 22
 
-26
-
 RS 951.31
+
+27
 
 951.131
 
-Ordinanza sulla Banca nazionale
+Credito
 
 Denominazione della
 rilevazione:
@@ -1647,15 +1699,15 @@ giorno di riferimento:
 
 Disposizioni speciali:
 
+28
+
 Se le condizioni dell’articolo 5 capoverso 2 OBN
 sono adempiute, il termine d’inoltro può essere
 ridotto a 24 ore
 
-27
-
 951.131
 
-Credito
+Ordinanza sulla Banca nazionale
 
 Denominazione della
 rilevazione:
@@ -1697,11 +1749,11 @@ Disposizioni speciali:
 
 –
 
-28
+29
 
 951.131
 
-Ordinanza sulla Banca nazionale
+Credito
 
 Denominazione della
 rilevazione
@@ -1741,11 +1793,11 @@ Disposizioni speciali:
 
 –
 
-29
+30
 
 951.131
 
-Credito
+Ordinanza sulla Banca nazionale
 
 Denominazione della
 rilevazione:
@@ -1785,11 +1837,11 @@ Disposizioni speciali:
 
 –
 
-30
+31
 
 951.131
 
-Ordinanza sulla Banca nazionale
+Credito
 
 Denominazione della
 rilevazione:
@@ -1834,11 +1886,11 @@ Disposizioni speciali:
 
 –
 
-31
+32
 
 951.131
 
-Credito
+Ordinanza sulla Banca nazionale
 
 Denominazione della
 rilevazione:
@@ -1850,21 +1902,24 @@ Oggetto della rilevazione:
 
 Commercio internazionale di merci (tranne il commercio con l’estero in base alla rilevazione della
 Direzione generale delle dogane) e servizi, commercio di transito, redditi internazionali da lavoro e
-capitale, trasferimenti e movimenti di capitale
-(flussi) conformemente alle direttive del Fondo
-monetario internazionale. Ripartizione per Stati, tipo
-di transazione e settori economici
+capitale, trasferimenti e movimenti di capitale (flussi) conformemente alle direttive del Fondo monetario
+internazionale (FMI) e ai requisiti dell’Unione europea (UE) secondo l’accordo bilaterale sulla cooperazione nel settore statistico23. Ripartizione per Stati,
+tipo di transazione e settori economici
+– Rilevazione della bilancia delle partite correnti
+(servizi, merci specifiche, redditi da capitale e trasferimenti) mediante questionari di carattere generale presso imprese di tutti i settori e questionari
+specifici supplementari presso banche, assicurazioni e ditte di spedizione e logistica
+– Rilevazione degli investimenti diretti
+(redditi inclusi)
+– Rilevazione degli altri crediti e impegni
+(redditi inclusi)
 
 Tipo di rilevazione:
 
-Rilevazione parziale
+Rilevazioni parziali
 
 Istituti tenuti a informare:
 
-Persone giuridiche e società, se il valore di transazione nel periodo di riferimento supera i 100 000
-franchi per oggetto di rilevazione (1 milione di
-franchi per oggetto di rilevazione nell’ambito del
-traffico dei capitali)
+Persone giuridiche e società, se il valore di transazione supera i 100 000 franchi per oggetto di rilevazione (1 milione di franchi per oggetto di rilevazione nell’ambito del traffico dei capitali)
 
 Livello della rilevazione:
 
@@ -1876,18 +1931,24 @@ Trimestrale o annuale
 
 Termine d’inoltro dopo il
 giorno di riferimento:
+
+Notifica trimestrale: 1 mese
+Notifica annuale: 3 mesi
+
 Disposizioni speciali:
 
-32
-
-Notifica trimestrale: 1 mese;
-Notifica annuale: 3 mesi
 L’obbligo di fornire informazioni è adempiuto anche
 se la transazione è annunciata dalla banca che partecipa alle operazioni di pagamento
 
+23
+
+Acc. del 26 ott. 2004 tra la Confederazione Svizzera e la Comunità europea sulla cooperazione nel settore statistico (RS 0.431.026.81).
+
+33
+
 951.131
 
-Ordinanza sulla Banca nazionale
+Credito
 
 Denominazione della
 rilevazione:
@@ -1899,19 +1960,19 @@ patrimonio all’estero)
 Oggetto della rilevazione:
 
 Crediti e impegni finanziari (entità) nei confronti
-dell’estero, investimenti diretti della Svizzera
-all’estero e investimenti diretti esteri in Svizzera
-conformemente alle direttive del Fondo monetario
-internazionale. Ripartizione per Stato, entità e settori
-economici.
+dell’estero, investimenti diretti della Svizzera all’estero e investimenti diretti esteri in Svizzera conformemente alle direttive del Fondo monetario internazionale (FMI) e ai requisiti dell’Unione europea
+(UE) secondo l’accordo bilaterale sulla cooperazione
+nel settore statistico24. Ripartizione per Stato, entità e
+settori economici. La rilevazione degli investimenti
+diretti include indicazioni sugli effettivi del personale degli investitori diretti e delle imprese d’investimento diretto
 
 Tipo di rilevazione:
 
 Rilevazione parziale
 
-Persone tenute a informare:
+Istituti tenuti a informare:
 
-Persone giuridiche e società, i cui crediti, impegni o
+Persone giuridiche e società i cui crediti, impegni o
 investimenti diretti al momento della rilevazione
 superano 10 milioni di franchi per oggetto di rilevazione
 
@@ -1925,55 +1986,19 @@ Trimestrale o annuale
 
 Termine d’inoltro dopo il
 giorno di riferimento:
-Disposizioni speciali:
 
 Notifica trimestrale: 1 mese
-Notifica annuale: 3 mesi
-–
-
-33
-
-951.131
-
-Credito
-
-Denominazione della
-rilevazione:
-
-Operazioni su interessi, in commissione
-e di negoziazione
-
-Oggetto della rilevazione:
-
-Operazioni su interessi, in commissione e di negoziazione con clienti e banche all’estero
-
-Tipo di rilevazione:
-
-Rilevazione parziale
-
-Istituti tenuti a informare:
-
-Banche, commercianti di titoli e gestori patrimoniali
-i cui beni all’estero, rispettivamente impegni all’estero, superano 1,5 miliardi di franchi e/o che amministrano per clienti stranieri titoli di un valore superiore a 1,5 miliardi di franchi
-
-Livello della rilevazione:
-
-Direzione
-
-Periodicità:
-
-Trimestrale
-
-Termine d’inoltro dopo il
-giorno di riferimento:
-
-1 mese
+notifica annuale: 3 mesi
 
 Disposizioni speciali:
 
 –
 
+24
+
 34
+
+Acc. del 26 ott. 2004 tra la Confederazione Svizzera e la Comunità europea sulla cooperazione nel settore statistico (RS 0.431.026.81).
 
 951.131
 
@@ -2255,6 +2280,49 @@ Ordinanza sulla Banca nazionale
 Denominazione della
 rilevazione:
 
+Traffico scritturale dei pagamenti – pagamenti
+della clientela presso le banche e PostFinance
+
+Oggetto della rilevazione:
+
+Pagamenti della clientela presso le banche e PostFinance effettuati o ricevuti nel corso di un trimestre;
+suddivisione dei pagamenti in entrata e in uscita;
+ripartizione per pagamenti in Svizzera e internazionali e per moneta; ulteriore ripartizione dei pagamenti in uscita in franchi svizzeri per tipo di ordine
+
+Tipo di rilevazione:
+
+Rilevazione parziale
+
+Istituti tenuti a informare:
+
+Le 25 banche più importanti per il traffico dei pagamenti in Svizzera e PostFinance
+
+Livello della rilevazione:
+
+Direzione
+
+Periodicità:
+
+Trimestrale
+
+Termine d’inoltro dopo il
+giorno di riferimento:
+
+1 mese
+
+Disposizioni speciali:
+
+–
+
+41
+
+951.131
+
+Credito
+
+Denominazione della
+rilevazione:
+
 Distributori automatici di banconote
 
 Oggetto della rilevazione:
@@ -2286,10 +2354,4 @@ Disposizioni speciali:
 
 –
 
-41
-
-951.131
-
 42
-
-Credito
