@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.326.2"
 title: "Gesetz betreffend die Handänderungssteuer"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/120904/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/120907/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21875"
 format: "pdf"
 ---
@@ -255,9 +255,9 @@ Art. 22
 1 Aucune inscription ne peut être faite au grand livre avant l'acquittement de l'impôt; l'article 25, 3e alinéa
 
 est réservé.
-2 L'impôt est garanti par un gage immobilier légal primant toutes les charges de droit privé et pouvant être
+2 L'impôt est garanti par une hypothèque légale au sens de l'article 109, alinéa 1, lettre d de la loi du 28
 
-mentionné au registre foncier.
+mai 1911 sur l'introduction du Code civil suisse (LiCCS) [RSB 211.1]. [Teneur du 16. 6. 2011]
 Art. 23 [Teneur du 9. 4. 2009]
 Remise et sursis
 1. Accordé par la Direction de la justice, des affaires communales et des affaires ecclésiastiques [Teneur
@@ -379,9 +379,11 @@ ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur d
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
 
 29.10.2008 O
-ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
+ROB 08–123; O sur l'adaptation terminologique de lois et de décrets à la modification de la loi sur la
 procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
 9.4.2009 L
 ROB 09–99; en vigueur dès le 1. 10. 2009
 17.11.2009 L
 ROB 09–145; en vigueur dès le 1. 1. 2010
+16.6.2011 L
+ROB 11–116 (II.); L sur l'introduction du Code civil suisse (LiCCS); en vigueur dès le 1. 1. 2012
