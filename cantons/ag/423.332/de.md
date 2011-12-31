@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.332"
 title: "Verordnung über die Fachmittelschule"
 lang: "de"
-version: "2011-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.332/versions/1106/show_as_json"
+version: "2012-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.332/versions/1325/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1496"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Fachmittelschule
 
 (V FMS)
 
-Vom 19.05.2010 (Stand 01.08.2011)
+Vom 19.05.2010 (Stand 01.01.2012)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -82,7 +82,7 @@ beschliesst:
 
 <sup>1</sup> Zeugnisse werden an den Promotionsterminen und am Ende des 3. Schuljahrs ausgestellt.
 
-<sup>2</sup> Das Zeugnis enthält die Noten sämtlicher Fächer, an den Promotions-terminen den Promotionsentscheid und in den Fällen von § 5 Abs. 2 eine zusätzliche Begründung.
+<sup>2</sup> Das Zeugnis enthält die Noten sämtlicher Fächer, an den Promotionsterminen den Promotionsentscheid und in den Fällen von § 5 Abs. 2 eine zusätzliche Begründung.
 
 ###### § 9 Zwischenbeurteilung
 
@@ -412,7 +412,11 @@ beschliesst:
 - a) Fachmaturitätsnoten der Prüfungsfächer gemäss § 31,
 - b) Auflistung der besuchten Fächer, die nicht geprüft wurden.
 
-# 6. Schlussbestimmung
+# 6. Übergangs- und Schlussbestimmungen \*
+
+###### § 45a \* Übergangsbestimmung
+
+<sup>1</sup> Schülerinnen und Schüler, die ihre Ausbildung vor dem oder im Schuljahr 2010/11 begonnen haben, können am Ende des Schuljahrs 2012/13 in die 3. Klasse des Gymnasiums übertreten, wenn sie in den Abschlussfächern einen Notendurchschnitt von mindestens 4,5 erreichen. Repetentinnen beziehungsweise Repetenten müssen am Ende des Schuljahrs 2013/14 in den vorerwähnten Fächern jedoch einen Notendurchschnitt von mindestens 5 erreichen, um in die 3. Klasse des Gymnasiums übertreten zu können.
 
 ###### § 46 Publikation und Inkrafttreten
 
@@ -446,6 +450,8 @@ Dr. Grünenfelder
 | 02.03.2011 | 01.05.2011 | § 43 Abs. 1, lit. b) | geändert | 2011/2-03 |
 | 02.03.2011 | 01.05.2011 | § 45 Abs. 2, lit. d) | geändert | 2011/2-03 |
 | 11.05.2011 | 01.08.2011 | § 24 Abs. 1 | geändert | 2011/3-33 |
+| 02.11.2011 | 01.01.2012 | Titel 6. | geändert | 2011/6-19 |
+| 02.11.2011 | 01.01.2012 | § 45a | eingefügt | 2011/6-19 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -461,5 +467,7 @@ Dr. Grünenfelder
 | § 41 Abs. 2 | 02.03.2011 | 01.05.2011 | geändert | 2011/2-03 |
 | § 43 Abs. 1, lit. b) | 02.03.2011 | 01.05.2011 | geändert | 2011/2-03 |
 | § 45 Abs. 2, lit. d) | 02.03.2011 | 01.05.2011 | geändert | 2011/2-03 |
+| Titel 6. | 02.11.2011 | 01.01.2012 | geändert | 2011/6-19 |
+| § 45a | 02.11.2011 | 01.01.2012 | eingefügt | 2011/6-19 |
 
 [^1]: SAR 423.120
