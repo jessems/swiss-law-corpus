@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/122178/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/122191/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22036"
 format: "pdf"
 ---
@@ -769,16 +769,18 @@ Art. 57 [Fassung vom 20. 5. 1973]
 B. Erbberechtigtes Gemeinwesen
 Erbberechtigtes Gemeinwesen ist der Staat. Die Hälfte des Nachlasses fällt der letzten
 Wohnsitzgemeinde des Erblassers zu.
-Art. 58
+Art. 58 [Fassung vom 16. 6. 2011]
 C. Massregeln für die Sicherung der Erbschaft
 I. Siegelung
 1. Fälle
-Die Erbschaft ist ohne Verzug unter Siegel zu legen:
-1. wenn sich eine letztwillige Verfügung vorfindet;
-2. wenn die bekannten Erben nicht alle anwesend oder vertreten oder wenn sie nicht alle mündig
-sind;
-3. wenn ein Erbe ein öffentliches Inventar verlangt;
-4. wenn einer der Erben die Siegelung der Erbschaft ausdrücklich verlangt.
+1 Bei einem Todesfall nimmt die für die Siegelung zuständige Behörde ein Siegelungsprotokoll auf.
+2 Sie kann amtliche Siegel anlegen, wenn das Vermögen gegen eine unrechtmässige Veränderung oder
+
+Verschleierung gesichert werden muss oder wenn eine voraussichtlich erbberechtigte Person die
+Siegelung verlangt.
+3 Wertgegenstände, Wertschriften, Belege und andere Vermögenswerte sind soweit tunlich in vorläufige
+
+Verwahrung zu nehmen.
 Art. 59
 2. Verfahren
 1 Die Erben des Verstorbenen, und wenn diese nicht bekannt oder nicht anwesend sind, seine Familien-
@@ -809,6 +811,7 @@ lastenden Verpflichtungen enthalten. [Fassung vom 22. 11. 2005]
 2 Der Regierungsrat regelt das Verfahren des Erbschaftsinventars durch Verordnung.
 
 Art. 62
+
 III. Aufbewahrung letztwilliger Verfügungen
 1 Die letztwilligen Verfügungen bleiben nach ihrer Eröffnung in der Verwahrung der Eröffnungsbehörde.
 2 Wird die Erbschaft durch eine im Notariatsregister des Kantons Bern eingetragene Notarin oder einen im
@@ -868,7 +871,6 @@ Regierungsstatthalters, der, wenn die Miterben es verlangen, auch die Sicherstel
 585 ZGB).
 Art. 68
 III. Rechnungsruf
-
 1 Der Rechnungsruf (Art. 582 ZGB) ist am Wohnsitze des Erblassers öffentlich bekannt zu machen und,
 
 wo der Massaverwalter es für nötig findet, auch in denjenigen Blättern zu veröffentlichen, durch welche die
@@ -1137,38 +1139,14 @@ wirtschaftlichen Bestimmungen der Statutarrechte auch fernerhin Geltung.
 2 Die bezüglichen Vorschriften sind in einem Dekret des Grossen Rates zu sammeln und näher zu
 
 ordnen. Die daraus sich ergebenden Rechte sind im Grundbuch nicht einzutragen.
-Art. 83
-D. Öffentlichrechtliche Beschränkungen
-I. Altertümer, Naturdenkmäler usw.
-1 Der Regierungsrat ist berechtigt, auf dem Verordnungswege zum Schutz und zur Erhaltung von
-
-Altertümern, Naturdenkmälern, Alpenpflanzen und anderen seltenen Pflanzen, zur Sicherung der
-Landschaften, Ortschaftsbilder und Aussichtspunkte vor Verunstaltung und zum Schutze von Heilquellen
-die nötigen Verfügungen zu treffen und Strafbestimmungen aufzustellen.
-2 Soweit und solange der Regierungsrat von dieser Berechtigung nicht Gebrauch macht, steht sie den
-
-Gemeinden zu. Die Verordnungen der Gemeinden bedürfen zu ihrer Gültigkeit der staatlichen
-Genehmigung. [Fassung vom 23. 6. 1993]
-3 Staat und Gemeinden sind berechtigt, derartige Altertümer, Naturdenkmäler, Landschaften,
-
-Ortschaftsbilder und Aussichtspunkte auf dem Wege der Zwangsenteignung, insbesondere auch durch
-Errichtung einer öffentlich-rechtlichen Dienstbarkeit zu schützen und zugänglich zu machen. Sie können
-dieses Recht an gemeinnützige Vereine und Stiftungen übertragen.
-4 Die den Gemeinden in den Artikeln 9 ff. des Baugesetzes vom 9. Juni 1985 (BauG [BSG 721.0] )
-
-eingeräumten Rechte bleiben vorbehalten. [Fassung vom 11. 6. 2009]
+Art. 83 [Fassung vom 16. 6. 2011]
+D. Öffentlich-rechtliche Beschränkungen
+I. Liste der Anmerkungstatbestände
+Die Liste der Anmerkungstatbestände nach Artikel 962 Absatz 3 ZGB wird von der Justiz-, Gemeindeund Kirchendirektion erstellt und nachgeführt.
 Art. 84
-II. Schutzvorrichtungen gegen Naturereignisse
-Dem Staat und den Gemeinden steht das Recht zu, behufs Erstellung von Schutzvorrichtungen gegen
-Naturereignisse wie Lawinen, Schneewehen, Erdrutsche, Überschwemmungen und dergleichen die
-Abtretung des nötigen Grund und Bodens oder die Einräumung dinglicher Rechte gegen volle
-Entschädigung zu verlangen. Schon bestehende derartige Schutzvorrichtungen dürfen ohne Zustimmung
-
-des Gemeinderates nicht beseitigt werden.
+... [Aufgehoben am 16. 6. 2011]
 Art. 85
-III. Sicherung durch Einfriedigung
-Die Gemeinden sind berechtigt, zur Verhütung von Unfällen Bestimmungen zu erlassen betreffend die
-Einfriedigung von offenen Kanälen, Gräben und dergleichen.
+... [Aufgehoben am 16. 6. 2011]
 Art. 86
 IV. Vermessungszeichen
 ... [Aufgehoben am 15. 1. 1996]
@@ -1177,6 +1155,7 @@ V. Bodenverbesserungen
 ... [Aufgehoben am 26. 5. 1963]
 Art. 101 [Fassung vom 11. 6. 2009]
 E. Fortleitung von Quellen
+
 In Bezug auf die Fortleitung von Quell- und Grundwasser findet das Wassernutzungsgesetz vom 23.
 November 1997 (WNG [BSG 752.41]) Anwendung.
 Art. 102
@@ -1217,7 +1196,6 @@ Seybuch.
 2 Kuhrechte können veräussert und verpfändet werden, doch ist eine Verteilung unter einem Viertel
 
 Kuhrecht untersagt und darf nicht in das Seybuch eingetragen werden.
-
 3 Die Veräusserungs- und Verpfändungsverträge bedürfen der öffentlichen Beurkundung, soweit dies das
 
 Bundesrecht im Zusammenhang mit Grundstücksgeschäften vorschreibt. [Fassung vom 21. 6. 1995]
@@ -1236,6 +1214,7 @@ Art. 107
 H. Grundpfandrechte
 I. Einseitige Ablösung
 1 Die einseitige Ablösung von Grundpfandrechten (Art. 828 bis 830 ZGB) ist gestattet.
+
 2 Der Betrag der Ablösungssumme kann auf Begehren der sämtlichen Gläubiger und im Einverständnis
 
 mit dem Erwerber durch amtliche Schätzung (Art. 113 EG) festgesetzt werden. [Fassung vom 21. 6. 1995]
@@ -1244,78 +1223,171 @@ II. Grundpfandrechte der Hypothekarkasse
 Bis zu seiner Revision wird das Gesetz vom 18. Juli 1875 über die Hypothekarkasse [Aufgehoben durch
 BAG 03–108] abgeändert und ergänzt wie folgt:
 
-Art. 109
+Art. 109 [Fassung vom 16. 6. 2011]
 III. Gesetzliche Grundpfandrechte
-1 Ein Anspruch auf Eintragung eines gesetzlichen Pfandrechtes besteht zugunsten der
-
-Flurgenossenschaften für die Kostenanteile bei Bodenverbesserungen aller Art. Dieses gesetzliche
-Pfandrecht geht allen Grundpfandrechten vor (Art. 93 Abs. 2 EG).
-2 Ein gesetzliches Grundpfandrecht besteht ohne Eintrag in das Grundbuch: [Fassung vom 11. 6. 2001]
-
-1. ... [Aufgehoben am 29. 10. 1944]
-2. ... [Aufgehoben am 29. 10. 1944]
-3. Zu Gunsten der kantonalen Gebäudeversicherung des Kantons Bern, der Grundsteuerforderung
-des Staates und der Gemeinde nachgehend, für die von den Gebäudeeigentümern schuldigen
-zwei letzten zur Zeit der Konkurseröffnung oder des Verwertungsbegehrens verfallenen
-Versicherungsbeiträge und den Beitrag des laufenden Jahres auf den versicherten Gebäuden;
-4. zu Gunsten des Staates, einzig der Grundsteuerforderung des Staates und der Gemeinde und
-den Versicherungsbeiträgen der Gebäudeversicherung des Kantons Bern nachgehend, für die
-zwei letzten zur Zeit der Konkurseröffnung oder des Verwertungsbegehrens verfallenen und die
-laufenden Wasserrechtsabgaben auf den Anlagen und Bauten des Wasserwerkes und dem dazu
-gehörenden Grund und Boden;
-5. zu Gunsten des Staates, allen übrigen Pfandrechten mit Ausnahme desjenigen der Gemeinde für
-die Beiträge der Grundeigentümer (Ziff. 6) nachgehend, für die Erbschafts- und
-Schenkungssteuer auf den in der Erbschaft oder Schenkung inbegriffenen Grundstücken,
-insofern die Steuerforderung binnen zwei Jahren vom Empfang der Erbschafts- und
-Schenkungsanzeige an gerechnet geltend gemacht wird;
-6. zu Gunsten der Gemeinde, allen übrigen Pfandrechten nachgehend, für die durch Reglement
-geordneten Beiträge der Grundeigentümer an den Kosten der Erstellung und des Unterhalts von
-Strasse, Trottoirs, Abzugskanälen, Beleuchtungs- und Wasserleitungsanlagen und dergleichen
-auf den betreffenden Grundstücken. Die Gemeinden sind berechtigt, dieses Pfandrecht in das
-Grundbuch eintragen zu lassen;
-
-7. zu Gunsten der Gemeinde, allen übrigen Pfandrechten nachgehend, zur Sicherung ihres
-Rückforderungsanspruchs für die dem Grundeigentümer auf Grund des Sozialhilfegesetzes
-gewährte wirtschaftliche Hilfe auf den Grundstücken des Hilfeempfängers. [Eingefügt am 11. 6.
-2001]
-
-Art. 110 [Fassung vom 21. 6. 1995]
-IV. Schuldbrief und Gült
-1. Mitunterzeichnung
-Beim Grundpfandvertrag ist die Mitwirkung des Gläubigers bei der Beurkundung des Pfandrechtes nicht
-erforderlich.
-Art. 111
-2. Anmeldung von Eigentümer- oder Inhabertiteln
-Die Anmeldung für die Eintragung eines Eigentümer- oder Inhaberpfandtitels hat, wenn sie nicht vom
-Eigentümer dem Grundbuchamt [Fassung vom 28. 3. 2006] persönlich eingereicht wird, durch einen Notar
-zu geschehen.
-Art. 112
-3. Schuldenabzug
-... [Aufgehoben am 14. 3. 1995]
-Art. 113 [Fassung vom 21. 6. 1995]
-4. Amtliche Schätzung
-1 Die Gültschätzungskommissionen sind zuständig für die amtliche Schätzung
-
+1. Zu Gunsten des Kantons
+Zu Gunsten des Kantons besteht ohne Eintragung in das Grundbuch ein gesetzliches Grundpfandrecht
+zur Sicherung
 a
 
-bei einseitigen Ablösungen von Grundpfandrechten nach Artikel 107 EG,
+der auf die Grundstücke und Wasserkräfte entfallenden Vermögenssteuer der zwei letzten zur
+Zeit der Konkurseröffnung oder des Verwertungsbegehrens abgelaufenen Steuerjahre und des
+laufenden Jahres an den der Steuer unterworfenen Grundstücken und Wasserkräften,
 
 b
 
-für die Errichtung von Schuldbriefen nach Artikel 843 ZGB und
+der Grundstückgewinnsteuer am veräusserten Grundstück,
 
 c
 
-für die Errichtung einer Gült auf einem nichtlandwirtschaftlichen Grundstück nach Artikel 848
-Absatz 2 ZGB.
+der Erbschafts- oder Schenkungssteuer an dem von Todes wegen oder durch Schenkung
+erworbenen Grundstück,
 
-2 Die Gültschätzungskommissionen setzen sich aus Kantons- und Gemeindevertretern zusammen. Die
+d
 
-Kantonsvertreter werden vom Regierungsrat ernannt. Die Gemeindevertreter werden von den Gemeinden
-bestimmt.
-3 Der Regierungsrat regelt in einer Verordnung die Organisation dieser Kommissionen und das Verfahren
+der Handänderungssteuer an dem von der Handänderung betroffenen Grundstück,
 
-und setzt kostendeckende Gebühren fest.
+e
+
+der zwei letzten zur Zeit der Konkurseröffnung oder des Verwertungsbegehrens verfallenen und
+der laufenden Wasserrechtsabgaben an den Anlagen und Bauten des Wasserwerkes und am
+dazu gehörenden Grund und Boden,
+
+f
+
+der Rückforderung von Strukturverbesserungsbeiträgen nach dem Kantonalen
+Landwirtschaftsgesetz vom 16. Juni 1997 (KLwG) [BSG 910.1],
+
+g
+
+der Rückforderung von Beiträgen oder Darlehen nach dem Gesetz vom 7. Februar 1978 über die
+Verbesserung des Wohnungsangebotes [BSG 854.1].
+
+Art. 109a [Eingefügt am 16. 6. 2011]
+2. Zu Gunsten der Gemeinden
+Zu Gunsten der Gemeinden besteht ohne Eintragung in das Grundbuch ein gesetzliches Grundpfandrecht
+zur Sicherung
+a
+
+der auf die Grundstücke und Wasserkräfte entfallenden Vermögenssteuer der zwei letzten zur
+Zeit der Konkurseröffnung oder des Verwertungsbegehrens abgelaufenen Steuerjahre und des
+laufenden Jahres an den der Steuer unterworfenen Grundstücken und Wasserkräften,
+
+b
+
+der Grundstückgewinnsteuer am veräusserten Grundstück,
+
+c
+
+der Liegenschaftssteuer an der betreffenden Liegenschaft,
+
+d
+
+der Beiträge der Grundeigentümerinnen und Grundeigentümer an die Kosten von
+Erschliessungsanlagen nach Artikel 115 des Baugesetzes vom 9. Juni 1985 (BauG) [BSG 721.1]
+und nach dem vom Grossen Rat gestützt auf Artikel 143 Absatz 1 Buchstabe c BauG erlassenen
+Dekret am betreffenden Grundstück,
+
+e
+
+der Rückforderung von Kosten der Ersatzvornahme nach Artikel 47 Absatz 2 BauG am
+betreffenden Grundstück,
+
+f
+
+der Rückforderung von Strukturverbesserungsbeiträgen nach dem KLwG.
+
+Art. 109b [Eingefügt am 16. 6. 2011]
+3. Zu Gunsten anderer Träger öffentlicher Aufgaben
+Ein gesetzliches Grundpfandrecht besteht ohne Eintragung in das Grundbuch zu Gunsten
+a
+
+der Gebäudeversicherung Bern zur Sicherung der Prämienforderungen, die für das versicherte
+Gebäude für das Jahr geschuldet sind, in dem der Konkurs über die Hauseigentümerin oder den
+Hauseigentümer eröffnet oder das Verwertungsbegehren gestellt wird, sowie für die zwei
+vorausgegangenen Jahre am versicherten Gebäude,
+
+b
+
+der Trägerschaft des Sozialdienstes zur Sicherung eines durch die Realisierbarkeit oder
+Realisierung des Werts eines Grundstücks entstehenden Rückforderungsanspruchs nach Artikel
+40 Absatz 2 SHG [BSG 860.1] für die der Grundeigentümerin oder dem Grundeigentümer
+aufgrund von Artikel 34 Absatz 1 SHG gewährte wirtschaftliche Hilfe an den Grundstücken der
+Hilfeempfängerin oder des Hilfeempfängers,
+
+c
+
+der Trägerschaft eines gemeinschaftlichen Unternehmens zur Sicherung der Kostenanteile bei
+Boden- und Waldverbesserungen nach dem Gesetz vom 16. Juni 1997 über das Verfahren bei
+Boden- und Waldverbesserungen (VBWG) [BSG 913.1] am betreffenden Grundstück,
+
+d
+
+der Umlegungsgenossenschaft zur Sicherung ihrer Forderungen gegen beteiligte
+Grundeigentümerinnen und Grundeigentümer nach dem vom Grossen Rat gestützt auf Artikel
+143 Absatz 1 Buchstabe d BauG erlassenen Dekret.
+
+Art. 109c [Eingefügt am 16. 6. 2011]
+4. Zu Gunsten einer Privatperson
+Zur Sicherung der Lastenausgleichsforderung nach Artikel 30 Absatz 3 BauG besteht ohne Eintragung in
+das Grundbuch ein gesetzliches Grundpfandrecht am betreffenden Grundstück.
+Art. 109d [Eingefügt am 16. 6. 2011]
+5. Wirksamkeit
+1 Mit Ausnahme des Grundpfandrechts nach Artikel 109b Buchstabe a erlöschen die gesetzlichen
+
+Grundpfandrechte, wenn sie nicht innerhalb von sechs Monaten im Grundbuch eingetragen werden. Die
+Frist beginnt zu laufen
+a
+
+bei einem Grundpfandrecht nach den Artikeln 109, 109a und 109b Buchstabe b und c mit dem
+Eintritt der Rechtskraft der Veranlagung oder Verfügung,
+
+b
+
+bei einem Grundpfandrecht nach Artikel 109c mit dem Eintritt der Rechtskraft des Urteils über die
+Lastenausgleichsforderung.
+
+2 Das gesetzliche Grundpfandrecht nach Artikel 109b Buchstabe a erlischt, wenn es nicht innerhalb von
+
+zwölf Monaten seit Rechtskraft der den Rechtsvorschlag aufhebenden Verfügung eingetragen wird.
+3 Bei einem Zahlungsaufschub in Form einer Stundung oder Gewährung von Teilzahlungen verschiebt
+
+sich die Frist zur Eintragung um dessen Dauer.
+4 Grundpfandrechte im Betrag von über 1000 Franken können gegenüber Dritten, die sich in gutem
+
+Glauben auf das Grundbuch verlassen, nur geltend gemacht werden, wenn sie innert vier Monaten seit
+Fälligkeit der Forderung oder spätestens innert zwei Jahren seit der Entstehung der Forderung im
+Grundbuch eingetragen werden.
+Art. 109e [Eingefügt am 16. 6. 2011]
+6. Rangfolge
+1 Die gesetzlichen Grundpfandrechte nach den Artikeln 109 und 109a gehen den gesetzlichen
+
+Grundpfandrechten nach den Artikeln 109b und 109c sowie allen anderen Pfandrechten vor. Sie stehen
+untereinander im gleichen Rang.
+2 Die gesetzlichen Grundpfandrechte nach Artikel 109b gehen dem Grundpfandrecht nach Artikel 109c
+
+und den privaten Grundpfandrechten vor. Sie stehen untereinander im gleichen Rang.
+Art. 110 [Fassung vom 21. 6. 1995]
+IV. Errichtung von Grundpfandrechten
+1. Mitunterzeichnung [Fassung vom 16. 6. 2011]
+Beim Grundpfandvertrag ist die Mitwirkung des Gläubigers bei der Beurkundung des Pfandrechtes nicht
+erforderlich.
+Art. 111
+... [Aufgehoben am 16. 6. 2011]
+Art. 112
+3. Schuldenabzug
+
+... [Aufgehoben am 14. 3. 1995]
+Art. 113 [Fassung vom 16. 6. 2011]
+4. Amtliche Schätzung
+1 Die Gültschätzungskommissionen sind zuständig für die amtliche Schätzung bei einseitigen Ablösungen
+
+von Grundpfandrechten nach Artikel 107.
+2 Der Regierungsrat regelt durch Verordnung die Organisation dieser Kommissionen sowie das Verfahren
+
+und setzt kostendeckende Gebühren fest. Er ernennt die Kommissionsmitglieder.
+3 ... [Aufgehoben am 16. 6. 2011]
+
 Art. 114
 J. Fahrnispfandrecht
 I. Viehverpfändung
@@ -1332,7 +1404,6 @@ Dekret des Grossen Rates.
 Art. 117 bis 120
 ... [Aufgehoben am 11. 6. 2009]
 Art. 121
-
 L. Grundbuch
 I. Anlage [Fassung vom 14. 3. 1995]
 Die Anlage des Grundbuches erfolgt nach Einwohnergemeinden.
@@ -1340,6 +1411,10 @@ Art. 121a [Fassung vom 14. 3. 1995]
 Ia. Elektronische Datenverarbeitung
 Die Justiz-, Gemeinde- und Kirchendirektion kann im Rahmen der Vorschriften des Bundes die Führung
 des Grundbuches mit Hilfe der elektronischen Datenverarbeitung verfügen.
+Art. 121b [Eingefügt am 16. 6. 2011]
+Ib. Elektronischer Geschäftsverkehr
+Der Regierungsrat kann durch Verordnung den elektronischen Geschäftsverkehr mit den
+Grundbuchämtern einführen. Er erlässt die erforderlichen Ausführungsbestimmungen.
 Art. 122 [Fassung vom 28. 3. 2006]
 Organisation der Grundbuchämter
 1 In jeder der fünf Verwaltungsregionen des Kantons besteht ein Grundbuchamt.
@@ -1385,15 +1460,79 @@ Art. 128
 3. Anmeldung der Eintragung durch den Notar
 Der Notar hat die von ihm beurkundeten Geschäfte binnen 30 Tagen nach der Beurkundung von Amtes
 wegen zur Eintragung in das Grundbuch anzumelden.
+Art. 129 [Fassung vom 16. 6. 2011]
+V. Öffentliches Bereinigungsverfahren
+1. Bereinigungsanordnung
+1 Die Bereinigung einer grösseren Zahl von Dienstbarkeiten, Vor- oder Anmerkungen, die ganz oder
 
-Art. 129
-... [Aufgehoben am 14. 12. 2004]
-Art. 130
-V. Grundbuchgebühren
-... [Aufgehoben am 14. 3. 1995]
-Art. 131
-VI. Nachführung der Vermessungswerke
-... [Aufgehoben am 15. 1. 1996]
+weitgehend hinfällig geworden sind oder deren Lage nicht mehr bestimmbar ist (Art. 976c ZGB), wird auf
+Antrag des Grundbuchamts, in dessen Zuständigkeitsbereich die Mehrheit der betroffenen Grundstücke
+liegt, von der Justiz-, Gemeinde- und Kirchendirektion angeordnet.
+2 Die Anordnung der Bereinigung erfolgt durch Verfügung. In der Verfügung werden der örtliche und der
+
+sachliche Umfang der Bereinigung festgelegt.
+3 Die Verfügung wird in den kantonalen Amtsblättern veröffentlicht und den Eigentümerinnen und
+
+Eigentümern der Grundstücke im Bereinigungsperimeter schriftlich mitgeteilt.
+4 Gegen die Verfügung der Justiz-, Gemeinde- und Kirchendirektion kann innert 30 Tagen Beschwerde
+
+beim Regierungsrat geführt werden.
+Art. 130 [Fassung vom 16. 6. 2011]
+2. Durchführung der Bereinigung
+1 Die Bereinigung wird durch das zuständige Grundbuchamt durchgeführt. Sie ist auf allen Grundstücken
+
+im Bereinigungsperimeter anzumerken.
+
+2 Das Grundbuchamt überprüft im Bereinigungsperimeter die Dienstbarkeiten, Vor- und Anmerkungen auf
+
+ihre aktuelle rechtliche und tatsächliche Bedeutung. Es erstellt für jedes Grundstück ein Verzeichnis mit
+den bleibenden und zu löschenden Dienstbarkeiten, Vor- und Anmerkungen.
+3 Es kann, insbesondere bei Dienstbarkeiten, zusätzlich einen Plan über die örtliche Lage der bleibenden
+
+Lasten und Rechte erstellen, der Bestandteil dieser Lasten bzw. Rechte wird.
+Art. 131 [Fassung vom 16. 6. 2011]
+3. Bekanntgabe und Einspracheverfahren
+1 Das Grundbuchamt eröffnet die Verzeichnisse mit den bleibenden und zu löschenden Dienstbarkeiten,
+
+Vor- und Anmerkungen durch Verfügung
+a
+
+den Berechtigten aus den zu löschenden Dienstbarkeiten, Vor- und Anmerkungen,
+
+b
+
+den Belasteten aus den zu löschenden Dienstbarkeiten, Vor- und Anmerkungen, wenn sie durch
+die Löschung in schutzwürdigen Interessen betroffen sein könnten,
+
+c
+
+sämtlichen aus der jeweiligen Dienstbarkeit Betroffenen, wenn im Rahmen der Bereinigung ein
+Plan im Sinne von Artikel 130 Absatz 3 erstellt oder abgeändert worden ist.
+
+2 Gegen die Verfügung kann innert 30 Tagen schriftlich und begründet beim Grundbuchamt Einsprache
+
+erhoben werden. Das Grundbuchamt kann eine Einspracheverhandlung durchführen.
+3 Rechtskräftige Änderungen trägt das Grundbuchamt von Amtes wegen in das Grundbuch ein. Es löscht
+
+die Anmerkung der Bereinigung zusammen mit dem Eintrag oder mit dem Abschluss des
+Bereinigungsverfahrens für das betreffende Grundstück, wenn die Einträge im Grundbuch keine Änderung
+erfahren.
+Art. 131a [Eingefügt am 16. 6. 2011]
+4. Rechtspflege
+1 Gegen die Einspracheverfügung des Grundbuchamts kann innert 30 Tagen Beschwerde bei der Justiz-,
+
+Gemeinde- und Kirchendirektion erhoben werden.
+2 Beschwerdeentscheide der Justiz-, Gemeinde- und Kirchendirektion können innert 30 Tagen an das
+
+Obergericht weitergezogen werden.
+Art. 131b [Eingefügt am 16. 6. 2011]
+5. Verfahren
+1 Die Kosten für die Anordnung der Bereinigung durch die Justiz-, Gemeinde- und Kirchendirektion sowie
+
+für das Bereinigungsverfahren vor dem Grundbuchamt trägt der Kanton.
+2 Im Übrigen richten sich die Verfahren vor dem Grundbuchamt und den Rechtspflegebehörden nach den
+
+Bestimmungen des Gesetzes über die Verwaltungsrechtspflege.
 Sechster Abschnitt: Obligationenrecht
 Art. 132 [Fassung vom 16. 2. 1977]
 A. Versteigerung
@@ -1413,6 +1552,7 @@ Art. 133
 II. Andere Versteigerungen
 Versteigerungen, bei denen die Vorschriften des Artikels 132 EG nicht beobachtet werden, stehen unter
 den Vorschriften des gewöhnlichen Kaufvertrages.
+
 Art. 134
 III. Verbot von Missbräuchen
 1 Jede Versteigerung muss vor der Polizeistunde geschlossen werden.
@@ -1434,7 +1574,6 @@ D. Ferienordnung für Arbeitnehmer und Lehrlinge
 Art. 138
 ... [Aufgehoben am 11. 6. 2009]
 Art. 138a
-
 F. Hinterlegung der Einzahlungen auf das Aktienkapital
 ... [Aufgehoben am 14. 3. 1995]
 Art. 139 [Fassung vom 28. 3. 2006]
@@ -1452,7 +1591,9 @@ Ausbildung oder einen Hochschul- oder Fachhochschulabschluss im Bereich Betriebs
 
 Handelsregisteramt. Sie übt die Aufsicht über dessen administrative, organisatorische und fachliche
 Führung aus und legt mit ihm die Leistungsvereinbarung fest. [Fassung vom 11. 6. 2009]
-5 ... [Aufgehoben am 11. 6. 2009]
+5 Gegen Verfügungen des Handelsregisteramtes kann innert 30 Tagen Beschwerde beim Obergericht
+
+geführt werden. [Fassung vom 16. 6. 2011]
 6 Der Regierungsrat regelt die Aufsicht und Steuerung durch Verordnung. [Eingefügt am 11. 6. 2009]
 
 Art. 140
@@ -1463,6 +1604,7 @@ Die Eintragungen über die Gemeinderschaftsvertreter (Art. 341 Abs. 3 ZGB) sind 
 Amtsblatt zu veröffentlichen.
 Dritter Teil: Übergangsbestimmungen
 Erster Abschnitt: Familienrecht
+
 Art. 141 bis 156
 ... [Aufgehoben am 22. 11. 1989]
 Art. 157
@@ -1517,6 +1659,7 @@ Art. 164
 1 Für die Eintragung und die Ausstellung der gemäss den Bestimmungen in Artikel 160 und 161
 
 ausgefertigten neuen Titel darf keine Gebühr erhoben werden.
+
 2 Für die Eintragung und die Ausstellung der gemäss der Bestimmung in Artikel 163 ausgefertigten neuen
 
 Titel darf keine Prozentgebühr, sondern nur eine fixe Gebühr erhoben werden, deren Höhe durch ein
@@ -1537,13 +1680,11 @@ hypothécaires» des neuen Kantonsteils.
 Ziffern 1, 3 und 4 des französischen Zivilgesetzbuches vorgesehenen Vorzugsrechte der
 Verkäufer, der Miterben und Miteigentümer und der Baumeister, Bauunternehmer, Maurer und
 anderer Arbeiter.
-
 Art. 166
 III. Nachrücken bei amortisationsweiser Rückzahlung
 Hat nach dem Grundpfandtitel des bisherigen Rechtes die Rückzahlung durch jährliche Amortisationen
 stattzufinden, so werden die nachfolgenden Pfandgläubiger als zum Nachrücken berechtigt betrachtet.
 Sowohl der Gläubiger als der Schuldner kann dieses Recht auf das Nachrücken im Sinne des Artikels 814
-
 ZGB im Grundbuch vormerken lassen.
 Art. 167
 C. Grundbuch
@@ -1579,20 +1720,15 @@ III. Unzulässige dingliche Rechte
 Dingliche Rechte, die nach dem Zivilgesetzbuch nicht mehr begründet werden können, sind entweder auf
 Verlangen der Beteiligten in zulässige dingliche Rechte (z. B. Miteigentum oder Grunddienstbarkeit)
 umzuwandeln und als solche einzutragen oder in zweckdienlicher Weise anzumerken.
-Art. 170 [Fassung vom 28. 3. 2006]
-IV. Leitung der Bereinigungs- und Einführungsarbeiten [Fassung vom 14. 3. 1995]
-1 Für die Leitung der Arbeiten zur Bereinigung der kantonalen Grundbücher und zur Einführung des
 
-Schweizerischen Grundbuches ernennt die Justiz-, Gemeinde- und Kirchendirektion für das ganze
-Kantonsgebiet eine besondere Grundbuchverwalterin oder einen besonderen Grundbuchverwalter.
-2 Für die Voraussetzungen der Ernennung gilt Artikel 122 Absatz 5.
-
+Art. 170
+... [Aufgehoben am 16. 6. 2011]
 Art. 171
-V. Verordnung des Regierungsrates
-1 Die weitern zur vollständigen Durchführung der Grundbuchbereinigung und zur Einführung des
+V. Ergänzende Bestimmungen [Fassung vom 16. 6. 2011]
+1 Die Artikel 129 bis 131b gelten auch für die Bereinigung der kantonalen Grundbücher und die
 
-schweizerischen Grundbuches notwendigen Vorschriften stellt der Regierungsrat auf dem
-Verordnungsweg auf.
+Einführung des schweizerischen Grundbuchs. Die weiteren Vorschriften erlässt der Regierungsrat durch
+Verordnung. [Fassung vom 16. 6. 2011]
 2 Durch die Verordnung soll namentlich auch festgesetzt werden, unter welchen Bedingungen allfällig
 
 nicht eingegebene dingliche Rechte nachträglich noch im kantonalen Grundbuch eingetragen werden
@@ -1604,7 +1740,6 @@ Art. 172
 A. Zivilgesetzbuch als ergänzendes Recht
 Für diejenigen zivilrechtlichen Verhältnisse, deren Ordnung dem kantonalen Recht überlassen bleibt,
 gelten das schweizerische Zivilgesetzbuch und das Bundesgesetz vom 30. März 1911 betreffend die
-
 Ergänzung desselben (fünfter Teil: Obligationenrecht) als ergänzendes Recht.
 Art. 173
 B. Innerkantonales Recht
@@ -1637,6 +1772,7 @@ Erlasse.
 Art. 178
 F. Inkrafttreten des Gesetzes
 1 Dieses Gesetz tritt auf 1. Januar 1912 in Kraft.
+
 2 Die Bestimmungen in Artikel 2, 3, 9 und 14 dieses Gesetzes, die sich auf das Obligationenrecht
 
 beziehen, erhalten nur Rechtskraft, wenn das Bundesgesetz vom 30. März 1911 betreffend die Ergänzung
@@ -1659,7 +1795,6 @@ hier weggelassen; sie befinden sich im Band II der GS, Seiten 515 ff.
 Anhang III
 21.3.1911 G
 GS II/457, in Kraft am 1. 1. 1912
-
 Änderungen
 3. 9. 1939 G
 über die Regierungsstatthalter, GS V/447 (Art. 24), in Kraft am 1. 1. 1940
@@ -1691,6 +1826,7 @@ GS 1972/300, in Kraft am 1. 1. 1973
 GS 1973/54, in Kraft am 1. 8. 1973
 20. 5. 1973 G
 Gemeindegesetz, GS 1973/178 (Art. 151, Buchst. d), BSG 170.11, in Kraft am 1. 1. 1974
+
 16. 2. 1977 G
 GS 1977/42, in Kraft am 1. 7. 1977
 8. 2. 1978 G
@@ -1710,7 +1846,6 @@ GS 1993/425, in Kraft am 1. 1. 1994
 10. 11. 1993 V
 GS 1993/696, in Kraft am 1. 1. 1994
 24. 3. 1994 G
-
 über den Finanzhaushalt, BAG 94–89 (II.), in Kraft am 1. 1. 1995
 21. 6. 1995 G
 über das bäuerliche Boden- und Pachtrecht, BAG 95–109 (Art. 21), in Kraft am 1. 1. 1996
@@ -1743,6 +1878,7 @@ Notariatsgesetz, BAG 06–40 (Art. 63), in Kraft am 1. 7. 2006
 über die Harmonisierung amtlicher Register, BAG 07–50 (Art. 16), in Kraft am 1. 7. 2007
 28.3.2006 B
 BAG 07–73, in Kraft am 1. 9. 2007
+
 28.3.2006 G
 über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
 2010
@@ -1755,3 +1891,5 @@ zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnu
 97),[BAG 10–5], in Kraft am 1. 1. 2010 bzw. 1. 1. 2011
 24.3.2010 G
 Gemeindegesetz, BAG 10–75 (II.), in Kraft am 1. 11. 2010
+16.6.2011 G
+BAG 11–116, in Kraft am 1. 1. 2012
