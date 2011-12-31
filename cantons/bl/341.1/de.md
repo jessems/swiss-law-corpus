@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "341.1"
 title: "Dekret zum Gesetz über die Verkehrsabgaben"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/9766/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/9767/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2728"
 format: "pdf"
 ---
@@ -13,15 +13,11 @@ format: "pdf"
 
 341.1
 
-> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
-
 Dekret
 zum Gesetz über die Verkehrsabgaben
 Vom 27. November 2008
 
+Vademekum
 Erlasstitel
 
 Dekret zum Gesetz über die Verkehrsabgaben
@@ -34,24 +30,15 @@ GS-Nr.
 
 36.839
 
-GS 36.0839
-
 Erlassdatum 27. November 2008
-In Kraft seit
+GS 36.0839 – Vademekum dieses Erlasses
 
-Der Landrat des Kantons Basel-Landschaft, gestützt auf § 15 Absatz 1 Buchstabe b des Gesetzes vom 25. Juni 1981 1 über die Verkehrsabgaben beschliesst:
+In Kraft seit
 
 1. Januar 2009
 
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-Datum
-
-GS-Nr.
-
-In Kraft seit
-
-Bemerkungen
-
+> Übersicht Systematische Gesetzessammlung des Kantons BL
+Der Landrat des Kantons Basel-Landschaft, gestützt auf § 15 Absatz 1 Buchstabe b des Gesetzes vom 25. Juni 1981 1 über die Verkehrsabgaben beschliesst:
 §1
 Erlass der Verkehrssteuer
 1
@@ -73,17 +60,37 @@ Inkraftsetzung zur Anwendung.
 §2
 Schlussbestimmungen
 1
-Dieses Dekret tritt am 1. Januar 2009 in Kraft und gilt bis 31. Dezember 2011.
+Dieses Dekret tritt am 1. Januar 2009 in Kraft.3
 2
-Das Dekret vom 4. September 2003 3 zum Gesetz über die Verkehrsabgaben
+Das Dekret vom 4. September 2003 4 zum Gesetz über die Verkehrsabgaben
 wird aufgehoben.
 
 1
 2
 3
+4
 
 GS 27.762, SGS 341
 SR 741.41
+Fassung vom 27. November 2008 (GS 37.799), in Kraft seit 1. Januar 2012.
 GS 34.1165, SGS 341.1
 
-82 - 1.1.2009
+88 - 1.1.2012
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
+woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
+sind. > Mehr
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+Datum
+
+GS-Nr.
+
+In Kraft seit
+
+17.11.2011
+
+37.799
+
+01.01.2012
+
+Bemerkungen
