@@ -3,292 +3,188 @@ jurisdiction: "TG"
 number: "956.13"
 title: "Schätzungsverordnung des Verwaltungsrates der Gebäudeversicherung"
 lang: "de"
-version: "1995-11-20"
-source: "https://www.lexfind.ch/tolv/85912/de"
+version: "2012-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/956.13/versions/2403/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17474"
-format: "pdf"
+format: "lexwork"
 ---
 
 956.13
 
-Schätzungsverordnung des Verwaltungsrates der
-Gebäudeversicherung
-vom 22. September 1977
-
-A. Allgemeines
-§ 1
-Für die Schätzung der Gebäude sind massgebend:
-a. das Gesetz über die Gebäudeversicherung vom 23. August 1976 1);
-b. das Reglement des Verwaltungsrates über die Versicherungsbedingungen vom 2. Juni 1977 2):
-c. das Reglement über die Abgrenzung von Gebäude und Mobiliar 3).
-§ 2 4)
-Das Schätzungswesen wird gebietsweise organisiert.
-§ 3 5)
-1 Der Verwaltungsrat bestimmt die erforderlichen baufachkundigen
-Schätzer und für jedes Gebiet einen Obmann. Die Direktion weist jedem
-Gebiet einen Ersatzobmann und bei Bedarf andere Schätzer zu.
-2 Das Dienstverhältnis der Schätzer ist öffentlich-rechtlicher Natur. Die
-Anstellung erfolgt auf unbestimmte Zeit, längstens bis zum Ende des
-Jahres, in dem das ordentliche AHV-Alter erreicht wird.
-3 Soweit diese Verordnung keine Abweichungen vorsieht, gelten sinngemäss die Bestimmungen der Verordnung des Regierungsrates über die
-Rechtsstellung des Staatspersonals 6) und subsidiär die Bestimmungen
-des Schweizerischen Obligationenrechts 7).
-
-Rechtsgrundlage
-
-Schätzungskreise
-
-Schätzer, Dienstverhältnis
-
-1)
-956.1
-2)
-956.12
-3)
-956.21
-4)
-
-Fassung gemäss B des Verwaltungsrates der Gebäudeversicherung vom 20. November 1995.
-5)
-Fassung gemäss B des Verwaltungsrates der Gebäudeversicherung vom 20.
-November 1995.
-6)
-177.112
-7)
-SR 220
-
-2/1999
-
-1
-
-956.13
-
-Entschädigung
-
-Gebäudeversicherung – Schätzungsverordnung
-
-§ 4 1)
-1 Die Schätzer sind nebenamtliche Mitarbeiter der Gebäudeversicherung.
-2 Die Schätzer werden für ihre Tätigkeit nach Aufwand entschädigt.
-Zusätzlich werden die Spesen vergütet. Der Verwaltungsrat setzt die
-Entschädigungen und die vergütungsberechtigten Spesen periodisch fest.
-3 In der Entschädigung enthalten sind der anteilsmässige 13. Monatslohn
-sowie die Abgeltung der Ferien und der Feiertage.
-4 Die Ausnahmebestimmungen gemäss § 11 der Verordnung des Regierungsrates zur Besoldungsverordnung 2) betreffend Sozialzulagen, Dienstaltersgeschenk sowie Entschädigung bei Arbeitsverhinderung gelten
-sinngemäss.
-
-Sachverständige
+Schätzungsverordnung des Verwaltungsrates der Gebäudeversicherung
 
-§ 5 1)
-Der Beizug von Sachverständigen bei besonderen Fällen ist Sache der
-Direktion.
+vom 22.09.1977 (Stand 01.01.2012)
 
-Kostenauflage
-bei Schätzungsverschiebung
+# 1. Allgemeines
 
-§ 6
-Kann eine Gebäudeschätzung oder Schadenschätzung aus Verschulden
-des Eigentümers oder seines Vertreters nicht durchgeführt werden, ist
-ein neuer Schätzungstermin anzusetzen. In diesem Falle sind die
-Schätzungskosten dem Gebäudeeigentümer zu belasten.
-
-Rekurs
-
-§ 7 1)
-Gegen Schätzungen kann innert 20 Tagen schriftlich und unter Angabe
-der Gründe Rekurs erhoben werden nach den Bestimmungen von § 44
-des Gesetzes 3).
-
-B. Gebäudeeinschätzung
-
-Schätzungsauftrag
-
-§ 8
-1 Die Gebäudeversicherung erteilt dem Schätzungsobmann den Auftrag,
-die Schätzung vorzunehmen. Sie ist innerhalb von drei Monaten durch
-
-1)
-
-Fassung gemäss B des Verwaltungsrates der Gebäudeversicherung vom 20. November 1995.
-2)
-177.223
-3)
-956.1
-
-2
-
-2/1999
+###### § 1 Rechtsgrundlage
 
-Gebäudeversicherung – Schätzungsverordnung
+<sup>1</sup> Für die Schätzung der Gebäude sind massgebend:
 
-956.13
+- 1. das Gesetz über die Gebäudeversicherung vom 23. August 1976[^1];
+- 2. das Reglement des Verwaltungsrates über die Versicherungsbedingungen vom 2. Juni 1977[^2];
+- 3. das Reglement über die Abgrenzung von Gebäude und Mobiliar[^3].
 
-zwei Schätzer durchzuführen. Ist dies nicht möglich, muss die Gebäudeversicherung rechtzeitig verständigt werden.
-1)2
-...
-§ 9 2)
-1 Der Schätzungsobmann hat dafür zu sorgen, dass dem Gebäudeeigentümer der Zeitpunkt der Schätzung eine Woche zum voraus bekanntgegeben wird. Der Gebäudeeigentümer oder sein Vertreter können der Schätzung beiwohnen.
-2 Der Eigentümer oder sein Vertreter haben die erforderlichen Auskünfte
-zu erteilen und zu allen Räumen Zutritt zu gewähren. Baupläne und Bauabrechnungen sind auf Wunsch vorzulegen.
-§ 10
-1 Die Schätzer sind verpflichtet, sich auszuweisen. Sie haben das
-Gebäude zu begehen.
-2 Die Schätzer haben das Gebäude nach den SIA-Normen auszumessen
-und den Kubikinhalt zu bestimmen. Die Neuwerte sind nach den ortsüblichen Durchschnittsansätzen für gleichartige Gebäude festzulegen.
-3 Die Versicherungswerte werden auf volle tausend Franken aufgerundet.
-4 Der massgebliche Indexansatz ist aufzuführen. Prämienbeeinflussende
-Risiken in der Feuer- oder Elementarschadenversicherung sind anzuführen, allenfalls zu begründen.
-§ 11
-Die Gebäudeversicherung ist berechtigt, einwandfrei feststellbare
-Wertzu- oder -abgänge verwaltungsmässig und ohne Schätzung nachzutragen. Die Änderung ist dem Gebäudeeigentümer schriftlich mitzuteilen. Ist er mit dem Ergebnis nicht einverstanden, steht ihm das Recht
-zu, das Gebäude schätzen zu lassen.
-§ 12
-Gebäudeähnliche Objekte, die der Eigentümer bei der Gebäudeversicherung zu versichern wünscht, sind im Protokoll einzeln aufzuführen.
+###### § 2 \* Schätzungskreise
 
-Pflichten bei
-der Schätzung
+<sup>1</sup> Das Schätzungswesen wird gebietsweise durch den Verwaltungsrat organisiert.
 
-Schätzung
+###### § 3 \* Schätzer, Dienstverhältnis
 
-Änderungen
-ohne Schätzung
+<sup>1</sup> Die Direktion bestimmt die erforderlichen baufachkundigen Schätzer und für jedes Gebiet eine Teamleitung und deren Stellvertretung und weist jedem Schätzungsgebiet bei Bedarf andere Schätzer zu. \*
 
-Gebäudeähnliche
-Objekte
+<sup>2</sup> Das Dienstverhältnis der Schätzer ist öffentlich-rechtlicher Natur. Die Anstellung erfolgt auf unbestimmte Zeit, längstens bis zum Ende des Jahres, in dem das ordentliche AHV-Alter erreicht wird.
 
-1)
+<sup>3</sup> Soweit diese Verordnung keine Abweichungen vorsieht, gelten sinngemäss die Bestimmungen der Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals[^4] und subsidiär die Bestimmungen des Schweizerischen Obligationenrechts[^5].
 
-Aufgehoben durch B des Verwaltungsrates der Gebäudeversicherung vom 20. November 1995.
-2)
-Fassung gemäss B des Verwaltungsrates der Gebäudeversicherung vom 20. November 1995.
+###### § 4 \* Entschädigung
 
-2/1999
+<sup>1</sup> Die Schätzer sind nebenamtliche Mitarbeiter der Gebäudeversicherung.
 
-3
+<sup>2</sup> Die Schätzer werden für ihre Tätigkeit nach Aufwand entschädigt. Zusätzlich werden die Spesen vergütet. Der Verwaltungsrat setzt die Entschädigungen und die vergütungsberechtigten Spesen periodisch fest.
 
-956.13
+<sup>3</sup> In der Entschädigung enthalten sind der anteilsmässige 13. Monatslohn sowie die Abgeltung der Ferien und der Feiertage.
 
-Schätzungsergebnisse
+<sup>4</sup> Die Ausnahmebestimmungen gemäss § 48 der Verordnung des Regierungsrates zur Besoldungsverordnung[^6] betreffend Sozialzulagen, Dienstaltersgeschenk sowie Entschädigung bei Arbeitsverhinderung gelten sinngemäss. \*
 
-Ausschlüsse
+###### § 5 \* Sachverständige
 
-Feste Versicherungssumme
+<sup>1</sup> Der Beizug von Sachverständigen bei besonderen Fällen ist Sache der Direktion.
 
-Numerierung
-der Gebäude
+###### § 6 Kostenauflage bei Schätzungsverschiebung
 
-Kollektiveigentum
+<sup>1</sup> Kann eine Gebäudeschätzung oder Schadenschätzung aus Verschulden des Eigentümers oder seines Vertreters nicht durchgeführt werden, ist ein neuer Schätzungstermin anzusetzen. In diesem Falle sind die Schätzungskosten dem Gebäudeeigentümer zu belasten.
 
-Gebäudeversicherung – Schätzungsverordnung
+###### § 7 \* Rekurs
 
-§ 13 1)
-Die Schätzer erstellen, überprüfen oder ergänzen die Protokolle und stellen diese unterzeichnet der Gebäudeversicherung zu.
-§ 14
-Die Schätzer haben festzustellen, ob und warum ein Gebäude ganz oder
-teilweise für bestimmte Gefahren oder Teile ausgeschlossen werden
-muss. Diese Ausschlüsse sind im Protokoll festzuhalten.
-§ 15 1)
-Auf Wunsch des Eigentümers können in besonderen Fällen die Schätzer
-der Gebäudeversicherung eine feste Versicherungssumme beantragen.
-Der Entscheid darüber liegt bei der Direktion, welche auch die
-Hypothekargläubiger verständigt.
-§ 16
-Jedes als besondere Einheit bestehende Gebäude erhält eine eigene
-Versicherungsnummer.
-§ 17
-Gebäude im Kollektiveigentum (Gesamteigentum, Miteigentum, Stockwerkeigentum) bilden ein untrennbares Ganzes. Diese Zusammenfassung
-erfolgt bei der Antragstellung, Einschätzung und Schadenschätzung.
+<sup>1</sup> Gegen Schätzungen kann innert 20 Tagen schriftlich und unter Angabe der Gründe Rekurs erhoben werden nach den Bestimmungen von § 44 des Gesetzes[^7].
 
-C. Schadenschätzung
+# 2. Gebäudeeinschätzung
 
-Schadenfeststellung
+###### § 8 Schätzungsauftrag
 
-Massgebende
-Versicherungswerte
+<sup>1</sup> Die Gebäudeversicherung erteilt der Teamleitung den Auftrag, die Schätzung vorzunehmen. Sie ist innerhalb von drei Monaten durch zwei Schätzer durchzuführen. Ist dies nicht möglich, muss die Gebäudeversicherung rechtzeitig verständigt werden. \*
 
-§ 18 1)
-Gestützt auf eine Schadenmeldung entscheidet die Gebäudeversicherung,
-ob und wie ein Schaden geschätzt wird. Die Schadenschätzung von
-Feuerschäden ist in der Regel innert 24 Stunden durchzuführen. Die
-Direktion erlässt die erforderlichen Weisungen.
-§ 19
-Massgebend für die Schadenschätzung sind die bei der letzten Schätzung
-ermittelten, in der letzten Prämienrechnung baukostenmässig angepassten Versicherungswerte und die Bauversicherungssummen.
-1)
+<sup>2</sup> … \*
 
-4
+###### § 9 \* Pflichten bei der Schätzung
 
-Fassung gemäss B des Verwaltungsrates der Gebäudeversicherung vom 20. November 1995.
+<sup>1</sup> Die Teamleitung hat dafür zu sorgen, dass dem Gebäudeeigentümer der Zeitpunkt der Schätzung eine Woche zum voraus bekanntgegeben wird. Der Gebäudeeigentümer oder sein Vertreter können der Schätzung beiwohnen. \*
 
-2/1999
+<sup>2</sup> Der Eigentümer oder sein Vertreter haben die erforderlichen Auskünfte zu erteilen und zu allen Räumen Zutritt zu gewähren. Baupläne und Bauabrechnungen sind auf Wunsch vorzulegen.
 
-Gebäudeversicherung – Schätzungsverordnung
+###### § 10 Schätzung
 
-§ 20
-Bei der Schadenschätzung ist zu prüfen, ob
-a. die beschädigten Gebäudeteile versichert sind;
-b. Versicherungswerte vor dem Schadenfall entfernt worden sind;
-c. beschädigte Gebäudeteile schlecht unterhalten oder zum Abbruch
-bestimmt waren.
+<sup>1</sup> Die Schätzer sind verpflichtet, sich auszuweisen. Sie haben das Gebäude zu begehen.
 
-956.13
+<sup>2</sup> Die Schätzer haben das Gebäude nach der ehemaligen SIA-Norm 116 auszumessen. Die Neuwerte sind nach den ortsüblichen Durchschnittsansätzen für gleichartige Gebäude festzulegen. \*
 
-Schadenvoraussetzungen
+<sup>3</sup> Die Versicherungswerte werden auf volle tausend Franken aufgerundet.
 
-§ 21
-Beträgt der Zeitwert eines neuwertversicherten Gebäudes bei der
-Abschätzung weniger als 50 % des Neuwertes, ist in Abweichung von
-§ 19 dieser Verordnung der Zeitwertschaden festzustellen. Die Entschädigung beträgt in diesem Fall den doppelten Zeitwertschaden.
+<sup>4</sup> Der massgebliche Indexansatz ist aufzuführen. Prämienbeeinflussende Risiken in der Feuer- oder Elementarschadenversicherung sind anzuführen, allenfalls zu begründen.
 
-Ausscheidung
-aus Neuwertversicherung
+###### § 11 Änderungen ohne Schätzung
 
-§ 22 1)
-Schäden über 50 % des Versicherungswertes sind in der Regel aufgrund
-der baukostenmässig angepassten Versicherungswerte und der beschädigten Gebäudekubatur zu schätzen (kubische Abschätzung).
+<sup>1</sup> Die Gebäudeversicherung ist berechtigt, einwandfrei feststellbare Wertzu- oder -abgänge verwaltungsmässig und ohne Schätzung nachzutragen. Die Änderung ist dem Gebäudeeigentümer schriftlich mitzuteilen. Ist er mit dem Ergebnis nicht einverstanden, steht ihm das Recht zu, das Gebäude schätzen zu lassen.
 
-Neuwertversicherung
+###### § 12 Gebäudeähnliche Objekte
 
-§ 23
-Der Schaden wird nach § 22 dieser Verordnung auf Grund des Neuwertes ermittelt. Die Entschädigung richtet sich nach dem Verhältnis des
-Versicherungswertes zum Neuwert.
+<sup>1</sup> Gebäudeähnliche Objekte, die der Eigentümer bei der Gebäudeversicherung zu versichern wünscht, sind im Protokoll einzeln aufzuführen.
 
-Zeit- und Festwert
+###### § 13 \* Schätzungsergebnisse
 
-§ 24
-Die Verkehrswerte nicht wieder aufgebauter Gebäude werden von der
-Gebäudeversicherung ermittelt.
-§ 25
-Erneute Schäden, die vor oder während der Wiederherstellung eines
-bereits beschädigten Gebäudes entstehen, lösen eine neue Schadenschätzung aus.
-§ 26
-Die Nebenleistungen werden pauschal oder nach Ergebnis festgesetzt.
-Dabei ist zu berücksichtigen, inwieweit der Eigentümer oder Dritte an
-den Vorkehren Nutzen ziehen. Die Abfuhr des Bauschuttes wird nur bis
-zum nächsten zulässigen Ablagerungsplatz vergütet.
-1)
+<sup>1</sup> Die Schätzer erstellen, überprüfen oder ergänzen die Protokolle und stellen diese unterzeichnet der Gebäudeversicherung zu.
 
-Verkehrswertermittlung
+###### § 14 Ausschlüsse
 
-Zweitschäden
+<sup>1</sup> Die Schätzer haben festzustellen, ob und warum ein Gebäude ganz oder teilweise für bestimmte Gefahren oder Teile ausgeschlossen werden muss. Diese Ausschlüsse sind im Protokoll festzuhalten.
 
-Nebenleistungen
+###### § 15 \* Feste Versicherungssumme
 
-Fassung gemäss B des Verwaltungsrates der Gebäudeversicherung vom 20. November 1995.
+<sup>1</sup> Auf Wunsch des Eigentümers können in besonderen Fällen die Schätzer der Gebäudeversicherung eine feste Versicherungssumme beantragen. Der Entscheid darüber liegt bei der Direktion, welche auch die Hypothekargläubiger verständigt.
 
-2/1999
+###### § 16 Numerierung der Gebäude
 
-5
+<sup>1</sup> Jedes als besondere Einheit bestehende Gebäude erhält eine eigene Versicherungsnummer.
 
-956.13
+###### § 17 Kollektiveigentum
 
-Gebäudeversicherung – Schätzungsverordnung
+<sup>1</sup> Gebäude im Kollektiveigentum (Gesamteigentum, Miteigentum, Stockwerkeigentum) bilden ein untrennbares Ganzes. Diese Zusammenfassung erfolgt bei der Antragstellung, Einschätzung und Schadenschätzung.
 
-Inkrafttreten
+# 3. Schadenschätzung
 
-§ 27
-Diese Verordnung tritt am 1. Januar 1978 in Kraft.
+###### § 18 \* Schadenfeststellung
 
-6
+<sup>1</sup> Gestützt auf eine Schadenmeldung entscheidet die Gebäudeversicherung, ob und wie ein Schaden geschätzt wird. Die Schadenschätzung von Feuerschäden ist in der Regel innert 24 Stunden durchzuführen. Die Direktion erlässt die erforderlichen Weisungen.
 
-2/1999
+###### § 19 Massgebende Versicherungswerte
+
+<sup>1</sup> Massgebend für die Schadenschätzung sind die bei der letzten Schätzung ermittelten, in der letzten Prämienrechnung baukostenmässig angepassten Versicherungswerte und die Bauversicherungssummen.
+
+###### § 20 Schadenvoraussetzungen
+
+<sup>1</sup> Bei der Schadenschätzung ist zu prüfen, ob
+
+- 1. die beschädigten Gebäudeteile versichert sind;
+- 2. Versicherungswerte vor dem Schadenfall entfernt worden sind;
+- 3. beschädigte Gebäudeteile schlecht unterhalten oder zum Abbruch bestimmt waren.
+
+###### § 21 Ausscheidung aus Neuwertversicherung
+
+<sup>1</sup> Beträgt der Zeitwert eines neuwertversicherten Gebäudes bei der Abschätzung weniger als 50 % des Neuwertes, ist in Abweichung von § 19 dieser Verordnung der Zeitwertschaden festzustellen. Die Entschädigung beträgt in diesem Fall den doppelten Zeitwertschaden.
+
+###### § 22 \* Neuwertversicherung
+
+<sup>1</sup> Schäden über 50 % des Versicherungswertes sind in der Regel aufgrund der baukostenmässig angepassten Versicherungswerte und der beschädigten Gebäudekubatur zu schätzen (kubische Abschätzung).
+
+###### § 23 Zeit- und Festwert
+
+<sup>1</sup> Der Schaden wird nach § 22 dieser Verordnung auf Grund des Neuwertes ermittelt. Die Entschädigung richtet sich nach dem Verhältnis des Versicherungswertes zum Neuwert.
+
+###### § 24 Verkehrswertermittlung
+
+<sup>1</sup> Die Verkehrswerte nicht wieder aufgebauter Gebäude werden von der Gebäudeversicherung ermittelt.
+
+###### § 25 Zweitschäden
+
+<sup>1</sup> Erneute Schäden, die vor oder während der Wiederherstellung eines bereits beschädigten Gebäudes entstehen, lösen eine neue Schadenschätzung aus.
+
+###### § 26 Nebenleistungen
+
+<sup>1</sup> Die Nebenleistungen werden pauschal oder nach Ergebnis festgesetzt. Dabei ist zu berücksichtigen, inwieweit der Eigentümer oder Dritte an den Vorkehren Nutzen ziehen. Die Abfuhr des Bauschuttes wird nur bis zum nächsten zulässigen Ablagerungsplatz vergütet.
+
+###### § 27 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 1978 in Kraft.
+
+45/1977
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 22.09.1977 | 01.01.1978 | Erstfassung | 45/1977 |
+| § 2 | 07.11.2011 | 01.01.2012 | geändert | 46/2011 |
+| § 3 | 20.11.1995 | 01.01.1996 | geändert | 48/1995 |
+| § 3 Abs. 1 | 07.01.2011 | 01.01.2012 | geändert | 46/2011 |
+| § 4 | 20.11.1995 | 01.01.1996 | geändert | 48/1995 |
+| § 4 Abs. 4 | 07.11.2011 | 01.01.2012 | geändert | 46/2011 |
+| § 5 | 20.11.1995 | 01.01.1996 | geändert | 48/1995 |
+| § 7 | 20.11.1995 | 01.01.1996 | geändert | 48/1995 |
+| § 8 Abs. 1 | 07.11.2011 | 01.01.2012 | geändert | 46/2011 |
+| § 8 Abs. 2 | 20.11.1995 | 01.01.1996 | aufgehoben | 48/1995 |
+| § 9 | 20.11.1995 | 01.01.1996 | geändert | 48/1995 |
+| § 9 Abs. 1 | 07.11.2011 | 01.01.2012 | geändert | 46/2011 |
+| § 10 Abs. 2 | 07.11.2011 | 01.01.2012 | geändert | 46/2011 |
+| § 13 | 20.11.1995 | 01.01.1996 | geändert | 48/1995 |
+| § 15 | 20.11.1995 | 01.01.1996 | geändert | 48/1995 |
+| § 18 | 20.11.1995 | 01.01.1996 | geändert | 48/1995 |
+| § 22 | 20.11.1995 | 01.01.1996 | geändert | 48/1995 |
+
+[^1]: RB 956.1
+[^2]: RB 956.12
+[^3]: Heute: Reglement des Verwaltungsrates der Gebäudeversicherung über die Abgrenzung von Gebäude und Fahrhabe (RB 956.21)
+[^4]: RB 177.112
+[^5]: SR 220
+[^6]: RB 177.223
+[^7]: RB 956.1
