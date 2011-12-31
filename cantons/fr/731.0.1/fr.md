@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "731.0.1"
 title: "Gesetz betreffend die Feuerpolizei und den Schutz gegen Elementarschäden"
 lang: "fr"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/18341/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/18344/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4289"
 format: "pdf"
 ---
@@ -287,8 +287,8 @@ consolidation nécessaires à prévenir les incendies et les dommages que
 pourraient causer les forces de la nature.
 2 Si, dans le délai convenable fixé par le préfet, le propriétaire n’obtempère
 pas à l’ordre reçu, la commune peut faire exécuter les travaux aux frais du
-propriétaire : le paiement en est garanti par une hypothèque légale sans
-inscription au registre foncier, primant tous les gages immobiliers inscrits.
+propriétaire ; le paiement en est garanti par une hypothèque légale (art. 324
+LACC).
 Art. 26
 
 Travaux de protection générale
@@ -778,4 +778,14 @@ Le Conseil d’Etat est chargé de l’exécution de la présente loi, dont il f
 date d’entrée en vigueur. 1)
 1) Promulgation par arrêté du 29.12.1964.
 
+Approbation
+La modification du 8.9.2011 a été approuvée par le Département fédéral de
+justice et police le 21.12.2011.
+
 15
+
+Police du feu – L
+
+731.0.1
+
+16
