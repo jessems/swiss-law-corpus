@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "850.1"
 title: "Gesetz über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/89495/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/89497/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18069"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ Zuständigkeit
 
 2) Fassung gemäss G vom 21. April 1999, in Kraft gesetzt auf den 1. Januar 2000.
 
-2/2008
+1/2012
 
 1
 
@@ -117,7 +117,7 @@ Die Bewilligung wird erteilt, sofern
 
 2
 
-2/2008
+1/2012
 
 Sozialhilfe - G
 
@@ -160,7 +160,7 @@ Unterstützung
 
 1) Fassung gemäss G vom 21. Mai 2003, in Kraft gesetzt auf den 1. Oktober 2003.
 
-2/2008
+1/2012
 
 3
 
@@ -209,7 +209,7 @@ Kraft gesetzt auf den 1. Januar 2008.
 
 4
 
-2/2008
+1/2012
 
 Sozialhilfe - G
 
@@ -263,14 +263,15 @@ von Bevorschussungen
 3) Fassung gemäss G vom 21. April 1999, in Kraft gesetzt auf den 1. Januar 2000.
 4) Fassung gemäss G vom 21. Mai 2003, in Kraft gesetzt auf den 1. Oktober 2003.
 
-2/2008
+1/2012
 
 5
 
 850.1
 
-Rückerstattungen
-durch thurgauische Gemeinden
+Sozialhilfe - G
+
+§ 20 1)
 
 Kosten für
 anerkannte
@@ -283,16 +284,7 @@ Beiträge an
 stationäre
 Aufenthalte
 
-Sozialhilfe - G
-
-§ 20
-1)1 Die Heimatgemeinde ersetzt der hilfepflichtigen Gemeinde für die
-ersten zwei Jahre seit Wohnsitznahme eines Thurgauer Bürgers die
-gesamten Unterstützungskosten.
-2
-Im übrigen gelten für die Unterstützung im Kanton wohnhafter Hilfsbedürftiger sinngemäss die Vorschriften des Bundes über die Zuständigkeit für die Unterstützung Bedürftiger 2). Für Unterstützungsanzeige,
-Abrechnung und Abweisung ist die Fürsorgebehörde zuständig.
-§ 20a 3)
+§ 20a 2)
 1
 Der Kanton ersetzt den Gemeinden die Hälfte der ausgewiesenen Kosten
 für anerkannte Flüchtlinge.
@@ -305,49 +297,51 @@ insbesondere an:
 1. Erwerb, Bau oder Betrieb von Einrichtungen für Hilfsbedürftige;
 2. anerkannte Hilfswerke, soweit diese der Verhinderung oder Linderung sozialer Not dienen;
 3. Ausbildung von Fachpersonal.
-§ 21a 4)
-1)1 Der Kanton gewährt den Gemeinden ab Eingang ihres Kostengutsprachegesuchs Beiträge an den stationären Aufenthalt von:
+§ 21a 3)
+4)1 Der Kanton gewährt den Gemeinden ab Eingang ihres Kostengutsprachegesuchs Beiträge an den stationären Aufenthalt von:
 1. Hilfsbedürftigen, deren Aufenthalt aus Mitteln der öffentlichen
 Sozialhilfe finanziert wird;
 2. nicht versicherten Ausländern ohne festen Wohnsitz in der Schweiz,
 die infolge Krankheit oder Unfall einer unaufschiebbaren Behandlung bedürfen, sofern eine Kostengutsprache des Kantons eingeholt
 worden ist.
+4)2 Der Regierungsrat regelt die näheren Voraussetzungen für die Beiträge.
+Die Höhe der Beiträge entspricht den anerkannten Aufenthaltskosten,
+soweit diese nach Abzug von eigenen Mitteln des Hilfsbedürftigen und
+Leistungen Dritter den Grundbetrag übersteigen. Übersteigt der Kantonsbeitrag ebenfalls die Höhe des Grundbetrages, tragen Gemeinde und
+Kanton die darüber hinausgehenden Kosten je zur Hälfte.
 
-1) Fassung gemäss G vom 21. April 1999, in Kraft gesetzt auf den 1. Januar 2000.
-2) SR 851.1
-3) Fassung gemäss G über die Umsetzung der Neugestaltung des Finanzausgleichs
+1) Fassung gemäss G vom 12. Januar 2011, in Kraft gesetzt auf den 1. Januar 2012.
+2) Fassung gemäss G über die Umsetzung der Neugestaltung des Finanzausgleichs
 
 und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 25. April
 2007, in Kraft gesetzt auf den 1. Januar 2008.
-4) Eingefügt durch G vom 17. August 1994, in Kraft gesetzt auf den 1. Oktober
+3) Eingefügt durch G vom 17. August 1994, in Kraft gesetzt auf den 1. Oktober
 1995.
+4) Fassung gemäss G vom 21. April 1999, in Kraft gesetzt auf den 1. Januar 2000.
 
 6
 
-2/2008
+1/2012
 
 Sozialhilfe - G
 
 850.1
 
-1)2 Der Regierungsrat regelt die näheren Voraussetzungen für die Beiträge.
-Die Höhe der Beiträge entspricht den anerkannten Aufenthaltskosten,
-soweit diese nach Abzug von eigenen Mitteln des Hilfsbedürftigen und
-Leistungen Dritter den Grundbetrag übersteigen. Übersteigt der Kantonsbeitrag ebenfalls die Höhe des Grundbetrages, tragen Gemeinde und
-Kanton die darüber hinausgehenden Kosten je zur Hälfte.
-3
 Der Grundbetrag entspricht den Heimkosten, die beim Maximum von
 einfacher AHV-Rente und Ergänzungsleistungen für Heimbewohner
 gedeckt werden.
 
+3
+
 § 21b 1)
-1
 Der Kanton richtet einer pflichtigen Gemeinde ab Eingang ihres Kostengutsprachegesuches Beiträge an die Nettotageskosten abzüglich Kostgeld
 (Restdefizit) gemäss Interkantonaler Vereinbarung über Vergütungen an
 Betriebsdefizite und die Zusammenarbeit zugunsten von Kinder- und
 Jugendheimen sowie von Behinderteneinrichtungen (Heimvereinbarung) 2) aus.
 2
 § 21a Absatz 2 gilt sinngemäss.
+1
+
 § 22
 1
 Öffentliche Sammlungen für gemeinnützige oder wohltätige Zwecke
@@ -368,41 +362,41 @@ Betteln
 IV. Verfahrensvorschriften
 § 23
 Wer Aufgaben der öffentlichen Sozialhilfe wahrnimmt, ist zur Verschwiegenheit verpflichtet.
-
-Schweigepflicht
-
-1) Fassung gemäss G vom 21. April 1999, in Kraft gesetzt auf den 1. Januar 2000.
-2) Jetzt Interkantonale Vereinbarung für soziale Einrichtungen IVSE; 850.6.
-
-2/2008
-
-7
-
-850.1
-
-Beginn und
-Durchführung
-der Hilfe
-
-Pflichten des
-Hilfsbedürftigen
-
-Rechtsmittel
-
-Sozialhilfe - G
-
 § 24
+1
 Die Fürsorgebehörde leistet die in diesem Gesetz vorgesehene Hilfe,
 sobald sie Kenntnis von drohender oder bestehender sozialer Not erhält.
 Sie benachrichtigt die Vormundschaftsbehörde, wenn für den Hilfsbedürftigen oder seine Angehörigen vormundschaftliche Massnahmen notwendig werden.
 2
 Bedarf jemand unaufschiebbar der Hilfe, kann der Fürsorger in Absprache mit dem Präsidenten der Fürsorgekommission die notwendigen
 Massnahmen bis zum Entscheid der Behörde treffen.
-3
+
+Schweigepflicht
+
+Beginn und
+Durchführung
+der Hilfe
+
+1) Fassung gemäss G vom 21. April 1999, in Kraft gesetzt auf den 1. Januar 2000.
+2) Jetzt Interkantonale Vereinbarung für soziale Einrichtungen IVSE; 850.6.
+
+1/2012
+
+7
+
+850.1
+
+Sozialhilfe - G
+
 Die Hilfe erfolgt in Zusammenarbeit mit dem Hilfsbedürftigen. Seine
 berechtigten Interessen sowie diejenigen der Angehörigen sind zu
 berücksichtigen.
-1
+3
+
+Pflichten des
+Hilfsbedürftigen
+
+Rechtsmittel
 
 § 25
 1
@@ -423,6 +417,12 @@ Beiträge nach § 21a werden auch ausgerichtet, wenn der stationäre
 Aufenthalt vor dem Inkrafttreten dieses Gesetzes angetreten worden ist
 und andauert.
 
+Inkrafttreten
+
+§ 28
+Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom
+Regierungsrat zu bestimmenden Zeitpunkt in Kraft.
+
 1) Fassung gemäss G vom 21. April 1999, in Kraft gesetzt auf den 1. Januar 2000.
 2) Fassung gemäss G vom 21. Mai 2003, in Kraft gesetzt auf den 1. Oktober 2003.
 3) Aufhebung bisherigen Rechtes, ABl. 1985, Seite 212. Wieder eingefügt durch G
@@ -432,18 +432,4 @@ vom 17. August 1994, III. Schlussbestimmungen; in Kraft gesetzt auf den
 
 8
 
-2/2008
-
-Sozialhilfe - G
-
-§ 28
-Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom
-Regierungsrat zu bestimmenden Zeitpunkt in Kraft.
-
-2/2008
-
-850.1
-
-Inkrafttreten
-
-9
+1/2012
