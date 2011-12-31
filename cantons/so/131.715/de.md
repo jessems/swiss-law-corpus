@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.715"
 title: "Steuerungsgrössen im direkten Finanzausgleich"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/131.715/versions/3691/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/131.715/versions/3882/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15990"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Steuerungsgrössen im direkten Finanzausgleich
 
-Vom 28.09.1987 (Stand 01.01.2011)
+Vom 28.09.1987 (Stand 01.01.2012)
 
 Der Kantonsrat von Solothurn
 
@@ -30,11 +30,11 @@ beschliesst:
 <sup>1</sup> Steuerungsgrössen der Einwohnergemeinden:\*
 
 - a) Das Gewicht (g_1E) des Steuerbedarfsindexes beträgt für alle Gemeinden mit Ausnahme der Städte 0.5 und jenes (g_2E) des Steuerkraftindexes 0.5. Das Gewicht (g_1S) des Steuerbedarfsindexes für die Städte beträgt 0.55 und jenes (g_2S) des Steuerkraftindexes 0.45.
-- b)\* Der Grenzindex (GI), errechnet aus dem Steuerbedarfsindex von 145 und dem Steuerkraftindex von 100, liegt bei 114 Indexpunkten.
-- c)\* Die maximale Entlastung erfolgt von 345 (FI_max) auf 173,459 (FIO_max) Indexpunkte.
-- d)\* Die maximale Belastung erfolgt von 106 (FI_min) auf 106,454 (FIU_min) Indexpunkte
+- b)\* Der Grenzindex (GI), errechnet aus dem Steuerbedarfsindex von 135 und dem Steuerkraftindex von 100, liegt bei 111 Indexpunkten.
+- c)\* Die maximale Entlastung erfolgt von 345 (FI_max) auf 200,951 (FIO_max) Indexpunkte.
+- d)\* Die maximale Belastung erfolgt von 106 (FI_min) auf 106,339 (FIU_min) Indexpunkte.
 - e) Der Verstärkungsfaktor (v) beträgt 1.30.
-- f)\* Der Grenzindex für Investitionsbeiträge (GIIB) liegt bei 123 Indexpunkten.
+- f)\* Der Grenzindex für Investitionsbeiträge (GIIB) liegt bei 121 Indexpunkten.
 - g) Die Mindestkostengrenze für die Anspruchsberechtigung auf Investitionsbeiträge liegt pro Projekt bei Nettokosten, welche 10 % des des Staatsteueraufkommens der Basisjahre überschreiten. Sie wird nach kaufmännischen Grundsätzen auf tausend Franken gerundet.
 
 ###### § 2\* …
@@ -66,6 +66,10 @@ GS 90, 985
 | 24.08.2010 | 01.01.2011 | § 1 Abs. 1, c) | geändert | - |
 | 24.08.2010 | 01.01.2011 | § 1 Abs. 1, d) | geändert | - |
 | 24.08.2010 | 01.01.2011 | § 1 Abs. 1, f) | geändert | - |
+| 24.08.2011 | 01.01.2012 | § 1 Abs. 1, b) | geändert | GS 2011, 44 |
+| 24.08.2011 | 01.01.2012 | § 1 Abs. 1, c) | geändert | GS 2011, 44 |
+| 24.08.2011 | 01.01.2012 | § 1 Abs. 1, d) | geändert | GS 2011, 44 |
+| 24.08.2011 | 01.01.2012 | § 1 Abs. 1, f) | geändert | GS 2011, 44 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -74,9 +78,13 @@ GS 90, 985
 | Erlass | 28.09.1987 | 01.01.1988 | Erstfassung | GS 90, 985 |
 | § 1 Abs. 1 | 10.09.2003 | 01.01.2004 | geändert | - |
 | § 1 Abs. 1, b) | 24.08.2010 | 01.01.2011 | geändert | - |
+| § 1 Abs. 1, b) | 24.08.2011 | 01.01.2012 | geändert | GS 2011, 44 |
 | § 1 Abs. 1, c) | 24.08.2010 | 01.01.2011 | geändert | - |
+| § 1 Abs. 1, c) | 24.08.2011 | 01.01.2012 | geändert | GS 2011, 44 |
 | § 1 Abs. 1, d) | 24.08.2010 | 01.01.2011 | geändert | - |
+| § 1 Abs. 1, d) | 24.08.2011 | 01.01.2012 | geändert | GS 2011, 44 |
 | § 1 Abs. 1, f) | 24.08.2010 | 01.01.2011 | geändert | - |
+| § 1 Abs. 1, f) | 24.08.2011 | 01.01.2012 | geändert | GS 2011, 44 |
 | § 2 | 15.09.1999 | 01.01.2000 | aufgehoben | - |
 
 [^1]: BGS 131.71.
