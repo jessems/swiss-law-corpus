@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.911"
 title: "Verordnung über die deutschsprachige Pädagogische Hochschule"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/113478/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/113497/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20955"
 format: "pdf"
 ---
@@ -858,7 +858,7 @@ Formations de base
 
 Art. 50 [Teneur du 25. 5. 2011]
 2. Taxe d'études
-1 La taxe d'études s'élève à 600 francs par semestre.
+1 La taxe d'études s'élève à 750 [Teneur du 9. 11. 2011] francs par semestre.
 2 Des taxes d'études supplémentaires s'élevant à 350 francs par point ECTS sont prélevées pour les
 
 étudiants et les étudiantes extracantonaux dont le canton de domicile ne prend pas en charge les taxes
@@ -878,7 +878,9 @@ remboursée. Le délai de retrait admis est fixé dans les règlements d’étud
 Art. 52 [Teneur du 12. 3. 2008]
 Cours préparatoire aux formations de base
 1 La taxe d'inscription au cours préparatoire s'élève à 100 francs.
-2 La taxe perçue pour le cours préparatoire aux formations de base s'élève à 600 francs par semestre.
+2 La taxe perçue pour le cours préparatoire aux formations de base s'élève à 750 [Teneur du 9. 11. 2011]
+
+francs par semestre.
 3 La taxe perçue pour le cours préparatoire aux formations de base s'élève à 3 500 francs par semestre
 
 pour les personnes dont le domicile légal en matière de subsides de formation se situe dans un autre
@@ -894,7 +896,7 @@ Art. 55
 Auditeurs et auditrices
 Les auditeurs et les auditrices sont des personnes qui fréquentent certains cours des formations de base
 pour lesquels elles manifestent un intérêt. Ils s'acquittent de 50 francs par heure de cours hebdomadaire
-sur un semestre, mais de 600 francs par semestre au plus.
+sur un semestre, mais de 750 [Teneur du 9. 11. 2011] francs par semestre au plus.
 Art. 56
 Formation continue du corps enseignant
 Le conseil de l’école fixe les taxes pour la formation continue du corps enseignant. Le règlement requiert
@@ -995,13 +997,15 @@ Le conseil de l’école fondateur/premier conseil de l’école édicte le règ
 dans un délai permettant l’organisation des premiers examens d’admission avant le début du semestre
 d’hiver 2005/2006.
 Art. 63
-Modification d’actes législatifs
+Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
 
 1. Ordonnance du 21 décembre 1994 sur le statut du personnel enseignant (OSE): [Abrogée par O
 du 28. 3. 2007 sur le statut du corps enseignant (OSE); RSB 430.251.0; ROB 07–57]
 
-2. Ordonnance du 27 mai 1998 sur l’Université (OUni): [RSB 436.111.1]
+2. Ordonnance du 27 mai 1998 sur l'Université (OUni): [Abrogée par O du 12. 9. 2012 sur l'Université
+(OUni); RSB 436.111.1]
+
 3. Ordonnance du 5 mai 2004 sur la Haute école spécialisée bernoise (OHESB): [RSB 436.811]
 Art. 64
 Abrogation d’actes législatifs
@@ -1046,8 +1050,8 @@ Präsidium und Vizepräsidium.
 Art. 66
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er septembre 2005.
-Berne, le 13 avril 2005
 
+Berne, le 13 avril 2005
 Au nom du Conseil-exécutif,
 la présidente: Egger-Jenzer
 le chancelier: Nuspliger
@@ -1075,3 +1079,6 @@ Dispositions transitoires
 1. L'article 38a est applicable à partir de l'année d'études 2011/2012.
 2. Les taxes sont applicables à partir du semestre de printemps 2012 conformément aux
 dispositions de la présente modification.
+9.11.2011 O
+ROB 11–134 (II.); O fixant les émoluments de l'administration cantonale (O sur les émoluments; OEmo);
+en vigueur dès le 1. 1. 2012
