@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.155"
 title: "Taxordnung des Universitätsspitals Zürich"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/132759/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/132760/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23649"
 format: "pdf"
 ---
@@ -26,12 +26,14 @@ A. Allgemeine Bestimmungen
 § 1. 1 Das Universitätsspital Zürich erhebt für seine Leistungen Gebührenerhebung
 Gebühren nach dieser Verordnung. Vorbehalten bleiben:
 a. Regelungen im Bereich der obligatorischen Sozialversicherungsgesetzgebung des Bundes,
-b. Vereinbarungen zwischen dem Spital und Versicherern, Amtsstellen oder anderen Taxgaranten
-c. Vereinbarungen gemäss § 4 Abs. 2 USZG und/oder § 9 Ziff. 8 USZG.
+b. Vereinbarungen zwischen dem Spital und Versicherern, Amtsstellen oder anderen Taxgaranten.
+c.11
 2 Die Gebührenordnung für die Verwaltungsbehörden3 kommt ergänzend zur Anwendung.
-§ 2. 1 Patientinnen und Patienten im Sinne dieser Verordnung Patientinnen
-sind Personen, die im Spital behandelt werden. Ihnen gleichgestellt und Patienten
-sind Personen, die sich aufgrund einer fürsorgerischen Freiheitsentziehung im Spital aufhalten oder dort im Rahmen eines Massnahmenvollzugs gemäss StGB8 behandelt werden.
+§ 2. 1 Patientinnen und Patienten im Sinne dieser Verordnung sind Patientinnen
+Personen, die im Spital behandelt werden. Ihnen gleichgestellt sind und Patienten
+Personen, die sich aufgrund einer fürsorgerischen Freiheitsentziehung
+im Spital aufhalten oder dort im Rahmen eines Massnahmenvollzugs
+gemäss StGB8 behandelt werden.
 2 Als Behandlung gelten alle medizinischen, pflegerischen und
 betreuerischen Massnahmen zur Untersuchung und Therapie.
 § 3. 1 Die Patientinnen und Patienten werden nach ihrem Wohn- Patientengruppen
@@ -39,7 +41,7 @@ sitz wie folgt unterschieden:
 a. Zürcherische Patientinnen und Patienten sind Personen, die zivilrechtlichen Wohnsitz im Kanton haben oder die wirtschaftliche
 Hilfe gemäss dem Sozialhilfegesetz6 des Kantons Zürich beanspruchen können.
 
-1. 7. 09 - 65
+1. 1. 12 - 75
 
 1
 
@@ -48,7 +50,7 @@ Hilfe gemäss dem Sozialhilfegesetz6 des Kantons Zürich beanspruchen können.
 Taxordnung des Universitätsspitals Zürich
 
 b. Schweizerische Patientinnen und Patienten sind Personen mit zivilrechtlichem Wohnsitz in anderen Kantonen. Diesen gleichgestellt
-sind Personen im Geltungsbereich von Art. 95 a KVG9. Die Gleichstellung erfolgt nur für die in der genannten Bestimmung vorgesehenen Leistungen und nur so weit, als sie im Anwendungsbereich
+sind Personen im Geltungsbereich von Art. 95a KVG9. Die Gleichstellung erfolgt nur für die in der genannten Bestimmung vorgesehenen Leistungen und nur so weit, als sie im Anwendungsbereich
 dieser Verordnung liegen.
 c. Ausländische Patientinnen und Patienten sind Personen mit zivilrechtlichem Wohnsitz im Ausland, die nicht unter lit. b Satz 2 fallen.
 2 Massgebend ist der Wohnsitz zu Beginn der ambulanten Behandlung oder des Aufenthaltes im Spital.
@@ -75,8 +77,15 @@ Ambulante
 Behandlung
 
 § 6. 1 Bei ambulanter Behandlung erbringt das Spital Basisleistungen nach den Standards der obligatorischen Krankenpflegeversicherung (ambulant Basis).
-2 Das Spital kann Zusatzleistungen anbieten, die über die Standards von Abs. 1 hinausgehen oder für die keine Standards bestehen
-(ambulant Privat).
+2 Das Spital kann Zusatzleistungen anbieten, die über die Standards
+von Abs. 1 hinausgehen oder für die keine Standards bestehen (ambulant Privat).
+
+Stationäre
+Behandlung
+a. Allgemeine
+Abteilung
+
+§ 7. 1 In der allgemeinen Abteilung erbringt das Spital Basisleistungen nach den Standards der obligatorischen Krankenpflegeversicherung.
 
 2
 
@@ -84,13 +93,9 @@ Taxordnung des Universitätsspitals Zürich
 
 813.155
 
-§ 7. 1 In der allgemeinen Abteilung erbringt das Spital Basisleis- Stationäre
-tungen nach den Standards der obligatorischen Krankenpflegeversiche- Behandlung
-a. Allgemeine
-rung.
-Abteilung
 2 Es bestimmt die zur Verfügung gestellte Infrastruktur sowie Zeitpunkt und Ablauf der Behandlung im Rahmen der Vorschriften der
 Gesundheits- und Patientengesetzgebung. Die Patientinnen und Patienten haben insbesondere keinen Anspruch auf Arzt- und Zimmerwahl.
+
 § 8. 1 In den halbprivaten und privaten Abteilungen bietet das b. Halbprivate
 Spital den Patientinnen und Patienten Zusatzleistungen an wie bei und private
 Unterkunft und Verpflegung, der Behandlung oder im administrativen Abteilung
@@ -99,11 +104,9 @@ Bereich.
 der Regel Anspruch auf:
 a. Unterbringung in einem Zweierzimmer,
 b. Behandlung durch die Leitende Ärztin oder den Leitenden Arzt
-oder eine andere Fachärztin oder einen anderen Facharzt mit
-entsprechender Berechtigung; sie haben keinen Anspruch auf
-Behandlung durch die Chefärztin oder den Chefarzt.
-3 Patientinnen und Patienten der Privatabteilung haben in der
-Regel Anspruch auf:
+oder eine andere Fachärztin oder einen anderen Facharzt mit entsprechender Berechtigung; sie haben keinen Anspruch auf Behandlung durch die Chefärztin oder den Chefarzt.
+3 Patientinnen und Patienten der Privatabteilung haben in der Regel
+Anspruch auf:
 a. Unterbringung in einem Einerzimmer,
 b. Behandlung durch die Chefärztin oder den Chefarzt oder eine
 Stellvertretung mit entsprechender Berechtigung.
@@ -120,8 +123,10 @@ a. TARMED für die darin definierten Leistungen,
 Basis
 b. weitere vom Bundesrat genehmigte Regelwerke, insbesondere solche für zahnärztliche Behandlung, Physio-, Ergo- und Logotherapie, Ernährungsberatung, Diabetesberatung, Still- und Stomaberatung sowie ambulante Pflege, Analysen und Arzneimittel, Mittel
 und Gegenstände.
+2 Von diesen Regelwerken nicht erfasste Leistungen werden wie
+jene Leistungen verrechnet, denen sie nach Anforderungen und Aufwand am nächsten kommen.
 
-1. 7. 09 - 65
+1. 1. 12 - 75
 
 3
 
@@ -129,8 +134,6 @@ und Gegenstände.
 
 Taxordnung des Universitätsspitals Zürich
 
-2 Von diesen Regelwerken nicht erfasste Leistungen werden wie
-jene Leistungen verrechnet, denen sie nach Anforderungen und Aufwand am nächsten kommen.
 3 Es kommen die im Bereich der Unfall-, Invaliden- und Militärversicherung geltenden Taxpunkte und Taxpunktwerte zur Anwendung.
 4 Für Behandlungen von schweizerischen und ausländischen Patientinnen und Patienten gemäss § 3 Abs. 1 lit. b und c können auf den
 Taxen Zuschläge nach marktwirtschaftlichen Grundsätzen erhoben
@@ -150,15 +153,12 @@ Stationäre
 Behandlung
 a. Grundsatz
 
-§ 12. 1 Für stationäre Behandlungen werden in der Regel Pauschalen verrechnet.
-2 Die Taxen können nach Abteilungen innerhalb des Spitals, medizinischen Fachgebieten, Fallgruppen sowie nach Patientengruppen
-gemäss § 3 abgestuft werden.
-3 Die Kosten für Behandlungen auf einer Intensivpflegestation,
-der Verbrennungsstation, der Sterilpflegestation, für Implantate, für
-Medikamente sowie für weitere besondere diagnostische, pflegerische
-oder therapeutische Leistungen können getrennt in Rechnung gestellt
-werden, soweit sie nicht in den Pauschalen enthalten sind.
-4 Bei Behandlungen, deren Kosten wesentlich von den durchschnittlichen Fallkosten abweichen, können ganz oder teilweise Einzelleistungen nach den Regeln und Grundsätzen von §§ 10 und 11 verrechnet oder Spezialpauschalen festgelegt werden.
+§ 12.10 1 Für stationäre Behandlungen werden die Taxen nach dem
+Tarifsystem SwissDRG ermittelt und verrechnet.
+2 Die Fallpauschalen können nach Patientengruppen gemäss § 3
+abgestuft werden.
+3 Bei Behandlungen, deren Kosten wesentlich von den durchschnittlichen Fallkosten abweichen, können ganz oder teilweise Einzelleistungen nach den Regeln und Grundsätzen von §§ 10 und 11 verrechnet
+oder Spezialpauschalen festgelegt werden.
 
 b. Grundtaxe
 
@@ -168,17 +168,19 @@ Grundtaxe.
 3 Für Behandlungen von schweizerischen und ausländischen Patientinnen und Patienten können Zuschläge auf die Grundtaxen nach
 marktwirtschaftlichen Grundsätzen erhoben werden.
 
+c. Zusatztaxen
+
+§ 14. 1 Für Zusatzleistungen gemäss § 8 erhebt das Spital Zusatztaxen.
+2 Die Zusatztaxen werden nach marktwirtschaftlichen Grundsätzen festgelegt.
+3 Die Rechnungsstellung für die Beanspruchung einer honorarberechtigten Ärztin oder eines honorarberechtigten Arztes richtet sich
+nach § 16.
+
 4
 
 Taxordnung des Universitätsspitals Zürich
 
 813.155
 
-§ 14. 1 Für Zusatzleistungen gemäss § 8 erhebt das Spital Zusatz- c. Zusatztaxen
-taxen.
-2 Die Zusatztaxen werden nach marktwirtschaftlichen Grundsätzen festgelegt.
-3 Die Rechnungsstellung für die Beanspruchung einer honorarberechtigten Ärztin oder eines honorarberechtigten Arztes richtet sich
-nach § 16.
 § 15. Die Taxen für Leistungen gemäss § 9 werden vom Spital Taxen
 nach marktwirtschaftlichen Grundsätzen festgelegt. Sie können nach für weitere
 Leistungen
@@ -186,12 +188,14 @@ Patientengruppen gemäss § 3 abgestuft werden.
 § 16. 1 Ambulante Privatpatientinnen und Privatpatienten sowie Ärztliche
 stationäre Patientinnen und Patienten der Halbprivat- und Privat- Zusatzhonorare
 abteilungen schulden für die Beanspruchung einer honorarberechtigten Ärztin oder eines honorarberechtigten Arztes ein Zusatzhonorar.
-2 Die Spitaldirektion erlässt eine Honorarordnung.
+2 Es gelten weiterhin die Empfehlungen der Gesundheitsdirektion
+des Kantons Zürich zur Verrechnung der ärztlichen Zusatzhonorare.
+Die Spitaldirektion kann bei Bedarf eine Honorarordnung erlassen.10
 § 17. Für Sonderleistungen wie besondere Transporte oder Be- Sonderrichte und Gutachten für private Auftraggeber sowie für die Befriedi- leistungen
 gung persönlicher Bedürfnisse erhebt das Spital Taxen nach marktwirtschaftlichen Grundsätzen.
-§ 18. 1 Das Spital verrechnet für gesunde Neugeborene auf der Besondere
-PatientenWöchnerinnenabteilung keine Taxen.
-gruppen
+§ 18. 1 Das Spital verrechnet für jedes Neugeborene (ob krank Besondere
+oder gesund) eine eigene Fallpauschale. Die Rechnungsstellung erfolgt Patientensowohl beim gesunden als auch beim kranken Neugeborenen an die gruppen
+Mutter.10
 2 Für Pflegepatientinnen und -patienten werden neben den Taxen
 für die Behandlung kostendeckende Taxen für Unterkunft, Verpflegung und Betreuung erhoben.
 3 Das Spital erhebt kostendeckende Taxen für Personen, die
@@ -201,11 +205,16 @@ aufhalten,
 c. sich während der Ferien der sie sonst betreuenden Personen im
 Spital aufhalten,
 d. Patientinnen oder Patienten begleiten.
-§ 19. Das Spital stellt die Ein- und Austrittstage bei stationärer Ein- und
-Austrittstag
-Behandlung zu vollen Ansätzen in Rechnung.
+§ 19.10 Das Spital stellt für den stationären Spitalaufenthalt Rech- Aufenthalt
+nung gemäss den Regeln und Definitionen zur Fallabrechnung unter
+SwissDRG.
+§ 20. Beim Übertritt einer Patientin oder eines Patienten in die Übertritt
+Halbprivat- oder Privatabteilung verrechnet das Spital die für die neue
+Leistungskategorie geltenden Taxen inkl. Arzthonorare vom Übertrittstag an. Die Taxen der höheren Kategorie werden angemessen
+ermässigt, soweit die Zusatzleistungen aus betrieblichen Gründen erst
+mit Verspätung zur Verfügung gestellt werden.
 
-1. 7. 09 - 65
+1. 1. 12 - 75
 
 5
 
@@ -213,21 +222,12 @@ Behandlung zu vollen Ansätzen in Rechnung.
 
 Taxordnung des Universitätsspitals Zürich
 
-Übertritt
-
-§ 20. Beim Übertritt einer Patientin oder eines Patienten in die
-Halbprivat- oder Privatabteilung verrechnet das Spital die für die neue
-Leistungskategorie geltenden Taxen inkl. Arzthonorare vom Übertrittstag an. Die Taxen der höheren Kategorie werden angemessen
-ermässigt, soweit die Zusatzleistungen aus betrieblichen Gründen erst
-mit Verspätung zur Verfügung gestellt werden.
-
-Verzug und
 Urlaub
 
-§ 21. 1 Tritt eine Patientin oder ein Patient die vereinbarte Behandlung nicht termingerecht an oder nimmt sie oder er während des
-Spitalaufenthalts Urlaub, so verrechnet das Spital die Taxen für die
-versicherte Kategorie für höchstens drei Tage.
-2 Bei Urlaub werden Aus- und Wiedereintrittstag zu vollen Ansätzen verrechnet.
+§ 21.10 Wenn ein Patient während eines Aufenthaltes das Spital
+für 24 Stunden oder länger verlässt, gilt dies als administrativer Urlaub.
+Die relevante Urlaubsdauer ermittelt sich gemäss den Regeln und
+Definitionen zur Fallabrechnung unter SwissDRG.
 
 Taxermässigung
 
@@ -237,8 +237,9 @@ für eine Patientin oder einen Patienten eine besondere Härte bedeuten würden.
 D. Aufnahme von Patientinnen und Patienten
 Grundsatz
 
-§ 23. 1 Das Spital gewährt zürcherischen Patientinnen oder Patienten sowie Patientinnen und Patienten mit Wohnsitz in einem Kanton, dem gegenüber sich der Kanton Zürich vertraglich zur Versorgung seiner Bevölkerung verpflichtet hat, bei der Aufnahme den
-Vorrang. Vorbehalten bleibt die Aufnahmepflicht nach dem Gesundheitsgesetz4.
+§ 23. 1 Das Spital gewährt zürcherischen Patientinnen oder Patienten sowie Patientinnen und Patienten mit Wohnsitz in einem Kanton, dem gegenüber sich der Kanton Zürich vertraglich zur Versorgung
+seiner Bevölkerung verpflichtet hat, bei der Aufnahme den Vorrang.
+Vorbehalten bleibt die Aufnahmepflicht nach dem Gesundheitsgesetz4.
 2 Es nimmt andere Patientinnen oder Patienten auf, soweit es die
 räumlichen und personellen Verhältnisse gestatten.
 
@@ -252,13 +253,6 @@ c. das Zeugnis der einweisenden Ärztin oder des einweisenden Arztes, ausser in 
 d. bei stationärer Behandlung eine vorbehaltlose Kostengutsprache
 eines Versicherers, einer Amtsstelle oder eines anderen vom Spital
 anerkannten Garanten,
-
-6
-
-Taxordnung des Universitätsspitals Zürich
-
-813.155
-
 e. soweit nach den Umständen möglich, eine schriftliche Bestätigung
 der Patientin oder des Patienten, dass sie oder er über die von ihr
 oder ihm persönlich zu übernehmenden, voraussichtlichen Kosten
@@ -267,9 +261,16 @@ der Behandlung in Kenntnis gesetzt wurde.
 bei Notfällen nicht innert fünf Arbeitstagen nachgereicht, kann das
 Spital eine unverzinsliche Sicherstellung im Umfang des mutmasslichen Rechnungsbetrages verlangen.
 3 Die Kosten für die Abklärungen des Spitals werden den Patientinnen oder Patienten nach § 1 Abs. 2 in Rechnung gestellt.
+
+6
+
+Taxordnung des Universitätsspitals Zürich
+
+813.155
+
 4 Das Spital ist berechtigt, bei den Gemeinden Auskünfte zur Feststellung des Wohnsitzes von Patientinnen oder Patienten einzuholen.
-Zürcherische Gemeinden dürfen für die Erteilung der Auskünfte
-keine Gebühren erheben.
+Zürcherische Gemeinden dürfen für die Erteilung der Auskünfte keine
+Gebühren erheben.
 
 E. Taxbezug
 § 25. Die Taxen werden geschuldet:
@@ -294,28 +295,22 @@ zehn Jahren nach Abschluss der Behandlung.
 4 Die Bestimmungen des Obligationenrechts7 über Abtretung und
 Schuldübernahme sind anwendbar.
 
-1. 7. 09 - 65
-
-7
-
-813.155
-
-Taxordnung des Universitätsspitals Zürich
-
 F. Verschiedene Bestimmungen
-Taxverträge
-
-§ 28. 1 Die Spitaldirektion kann mit Versicherern, Amtsstellen
+§ 28. 1 Die Spitaldirektion kann mit Versicherern, Amtsstellen Taxverträge
 und anderen Taxgaranten Verträge abschliessen, in denen von dieser
 Verordnung abgewichen wird.
 2 Die Verträge bedürfen der Genehmigung durch den Spitalrat,
 soweit sie von dieser Taxordnung abweichen.
+§ 29. Die Spitaldirektion vollzieht diese Verordnung. Sie bestimmt Vollzug
+insbesondere die Einzelheiten bei der Berechnung der Taxen.
+1. 1. 12 - 75
 
-Vollzug
+7
 
-§ 29. Die Spitaldirektion vollzieht diese Verordnung. Sie bestimmt insbesondere die Einzelheiten bei der Berechnung der Taxen.
-
+813.155
 Rechtsmittel
+
+Taxordnung des Universitätsspitals Zürich
 
 § 30. Gegen die Taxfestsetzung durch die Spitaldirektion kann
 beim Spitalrat Rekurs erhoben werden.
@@ -334,6 +329,10 @@ LS 175.2.
 7 SR 220.
 8 SR 311.0.
 9 SR 832.10.
+10 Fassung gemäss B vom 28. Oktober 2011 (OS 66, 942; ABl 2011, 3200). In Kraft
+seit 1. Januar 2012.
+11 Aufgehoben durch B vom 28. Oktober 2011 (OS 66, 942; ABl 2011, 3200). In
+Kraft seit 1. Januar 2012.
 2
 
 8
