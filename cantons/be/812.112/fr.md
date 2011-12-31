@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "812.112"
 title: "Spitalversorgungsverordnung"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/105407/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/105431/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20136"
 format: "pdf"
 ---
@@ -65,21 +65,15 @@ acteurs concernés, en particulier les prestataires de soins hospitaliers et pr�
 
 d’affectation ou de mission ou qu’il mette un terme à ses activités, un délai approprié lui est accordé.
 Art. 3
-Liste des hôpitaux
-1 La liste des hôpitaux comprend tous les prestataires requis pour fournir les prestations hospitalières
-
-nécessaires à la population, qu’ils aient ou non conclu un contrat en ce sens avec le canton.
-2 Elle se fonde sur les dispositions de la législation fédérale sur l’assurance-maladie et sur la planification
-
-des soins.
+... [Abrogé le 2. 11. 2011]
 Art. 4
 Commission des soins hospitaliers
-
 1 La Commission des soins hospitaliers se compose de 20 à 25 membres disposant du droit de vote.
 2 Elle est présidée par le directeur ou la directrice de la santé publique et de la prévoyance sociale.
 3 Elle comprend des représentants et des représentantes des prestataires, des assureurs et d’autres
 
 organisations du domaine de la santé ainsi qu’un membre de la Commission des soins psychiatriques et
+
 un membre de la Commission des soins préhospitaliers.
 4 Les différentes spécialités et les deux sexes y sont représentés équitablement.
 
@@ -133,11 +127,11 @@ exécutif pour une période de quatre ans, sur proposition de la SAP.
 
 Art. 11
 3. Tâches
-
 La commission prend position sur des questions ayant trait aux soins psychiatriques, en particulier les
 développements aux plans national et international, la planification des soins, la planification des
 investissements et les essais pilotes.
 Art. 12
+
 4. Organisation et indemnisation
 1 Le secrétariat est assuré par l'Office des hôpitaux. [Teneur du 21. 1. 2009]
 2 L’article 7, alinéas 2 et 3 ainsi que l’article 8 sont applicables par analogie.
@@ -179,15 +173,13 @@ Le Conseil-exécutif conclut avec une personne ou une institution appropriée un
 portant sur la gestion d’un organe de médiation pour le secteur hospitalier.
 Art. 19
 2. Ayants droit
-1 En cas de contestation, les patients et les patientes des prestataires de soins hospitaliers avec lesquels
+1 En cas de contestation, les patients et les patientes des hôpitaux et maisons de naissance répertoriés
 
-le canton a passé un contrat de prestations peuvent s’adresser à l’organe de médiation par écrit ou par
-oral.
-2 Lorsqu’un patient ou une patiente n’est pas en mesure de défendre ses droits, ses proches ou la
+peuvent s'adresser à l'organe de médiation par écrit ou par oral. [Teneur du 2. 11. 2011]
+2 Lorsqu'un patient ou une patiente n'est pas en mesure de défendre ses droits, ses proches ou la
 
-personne assurant sa représentation légale sont habilités à saisir l’organe de médiation.
+personne assurant sa représentation légale sont habilités à saisir l'organe de médiation.
 Art. 20
-
 3. Tâches
 1 L’organe de médiation fait office d’intermédiaire entre les parties et propose des solutions de
 
@@ -195,6 +187,7 @@ conciliation. Il avise la SAP lorsque l’intervention des autorités lui paraî
 2 Avec le consentement du patient ou de la patiente, il peut consulter la documentation des soins et
 
 requérir l’avis du personnel concerné dans la mesure nécessaire pour clarifier les faits.
+
 Art. 21
 Service compétent de la SAP
 Le service de la SAP compétent pour exécuter les tâches découlant de la législation sur les soins
@@ -217,57 +210,31 @@ c
 2.1 Contrats de prestations
 Art. 22
 Contrat de prestations
-Le canton peut conclure un contrat portant sur la four-niture de prestations hospitalières avec
+Le canton peut conclure un contrat portant sur la fourniture de prestations avec [Teneur du 2. 11. 2011]
 a
 
-les hôpitaux universitaires, les centres hospitaliers régionaux, l’Hôpital du Jura bernois et les
+les hôpitaux universitaires, les centres hospitaliers régionaux, l'Hôpital du Jura bernois et les
 cliniques psychiatriques cantonales,
 
 b
 
-d’autres prestataires intracantonaux ou extracantonaux désignés par arrêté du Conseil-exécutif
-pour assurer la couverture en soins.
+d'autres hôpitaux et maisons de naissance répertoriés situés dans le canton ou hors du canton.
+[Teneur du 2. 11. 2011]
 
-Art. 23
+Art. 23 [Teneur du 2. 11. 2011]
 Prestations
-1 Les prestataires de soins hospitaliers au bénéfice d’un contrat de prestations avec le canton assurent en
-
-principe les prestations suivantes:
+Le contrat peut porter sur des prestations qui ne sont pas comprises dans la rémunération au sens de
+l'article 49a de la loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal) [RS 832.10], notamment
+sur
 a
 
-soins médicaux, infirmiers, thérapeutiques et médico-thérapeutiques aux patients et aux
-patientes en traitement hospitalier,
+des prestations de base fixes nécessaires pour assurer l'existence des structures de soins selon
+l'article 30, alinéa 3, lettre b LSH,
 
 b
 
-hébergement et repas,
-
-c
-
-admission et prise en charge 24 heures sur 24,
-
-d
-
-aumônerie,
-
-e
-
-service social hospitalier,
-
-f
-
-formation pratique aux professions de la santé selon l’annexe.
-
-2 Le contrat de prestations peut prévoir des prestations supplémentaires telles que
-
-a
-
-des prestations de base fixes au sens de l’article 30, alinéa 3, lettre b LSH,
-
-b
-
-des soins médicaux, infirmiers, thérapeutiques ou médico-thérapeutiques aux patients et aux
-patientes en traitement semi-hospitalier ou ambulatoire,
+des soins médicaux infirmiers, thérapeutiques ou médico-techniques aux patients et aux
+patientes ambulatoires,
 
 c
 
@@ -275,15 +242,10 @@ des prestations pédagogiques,
 
 d
 
-des cours de perfectionnement dans les professions de la santé selon l’annexe,
-
-e
-
 des consultations en matière de grossesse.
 
 Art. 24
 Assurance-qualité
-
 1 Sont mentionnés dans le contrat cadre
 
 a
@@ -298,27 +260,9 @@ les mesures de qualité effectuées par le prestataire.
 2 Les résultats des mesures de qualité sont présentés sur demande au service compétent de la SAP.
 
 Art. 25
-Formation pratique
-1 Le canton peut conclure un contrat portant sur la mise à disposition de places de formation avec tous les
-
-prestataires de soins hospitaliers.
-2 La participation du prestataire à la formation pratique aux professions de la santé selon les lettres a à c
-
-de l’annexe ainsi que les exigences qualitatives à respecter sont définies dans le contrat cadre.
-3 Le nombre de places de formation est calculé en fonction du besoin probable du prestataire en
-
-personnel qualifié pour chacune des catégories professionnelles.
-4 Le nombre effectif de places que le prestataire est appelé à proposer pour chacune des formations est
-
-fixé dans le contrat de prestations annuel.
+... [Abrogé le 2. 11. 2011]
 Art. 26
-Perfectionnement
-1 La SAP rétribue les frais de perfectionnement du personnel du prestataire aux conditions de l’article 33
-
-LSH.
-2 Le nombre de cours de perfectionnement selon la lettre d de l’annexe et la participation financière par
-
-formation sont spécifiés dans le contrat de prestations annuel.
+... [Abrogé le 2. 11. 2011]
 Art. 27
 Conditions relatives au droit du personnel
 1 Le prestataire de soins hospitaliers atteste qu’il satisfait aux conditions relatives au droit du personnel
@@ -349,94 +293,31 @@ Conseil, de nouvelles négociations sont ouvertes. En cas d’échec, le Conseil
 obligations et le volume des prestations à fournir par voie de décision.
 2.2 Financement
 2.2.1 Dispositions générales
-Art. 30
-
+Art. 30 [Teneur du 2. 11. 2011]
 Principe
-1 La rétribution des prestations hospitalières et des prestations de formation au sens de la LSH et de la
-
-présente ordonnance requiert la conclusion d’un contrat de prestations avec le canton.
-2 Le canton rétribue le prestataire pour
-
-a
-
-les prestations convenues,
-
-b
-
-les investissements sous forme de forfait lié aux prestations,
-
-c
-
-les investissements sous forme de contributions par projet.
-
+Si les prestations ne sont pas comprises dans la rémunération prévue à l'article 49a LAMal, le canton
+verse une rémunération à condition que les fournisseurs de prestations aient conclu un contrat avec la
+SAP.
 Art. 31
 Droit applicable
-1 La rétribution des prestations convenues et des investissements est soumise aux dispositions du droit
+1 La rétribution des prestations convenues [Teneur du 2. 11. 2011] est soumise aux dispositions du droit
 
 fédéral des assurances sociales et de la législation sur les soins hospitaliers.
-2 Les prestataires de soins hospitaliers classent les prestations convenues et en calculent les coûts en
+2 Les prestataires de soins hospitaliers comptabilisent les prestations fournies et en calculent les coûts
 
-appliquant les dispositions de la législation fédérale sur l’assurance-maladie.
-3 La SAP peut édicter des directives complémentaires sur la tenue et la présentation des comptes des
+selon les dispositions de la législation fédérale sur les assurances sociales et la législation sur les soins
+hospitaliers. [Teneur du 2. 11. 2011]
+3 ... [Abrogé le 2. 11. 2011]
+4 ... [Abrogé le 2. 11. 2011]
 
-prestataires en vue de l’établissement de rapports sur les prestations fournies, en particulier pour la
-comptabilité financière, le calcul des coûts et des prestations, la comptabilité des immobilisations et les
-taux d’amortissement des investissements.
-4 La définition des investissements est donnée par l’ordonnance fédérale du 3 juillet 2002 sur le calcul des
-
-coûts et le classement des prestations par les hôpitaux et les établissements médico-sociaux dans
-l’assurance-maladie (OCP) [RS 832.104].
 Art. 32
 Prestataires cantonaux
 Les dispositions de la présente ordonnance relatives au financement des prestations et des
 investissements sont applicables par analogie aux prestataires cantonaux dans la mesure où elles sont
 compatibles avec la législation cantonale sur le pilotage des finances et des prestations.
 2.2.2 Rétribution des prestations
-Art. 33
-Traitements hospitaliers
-1. Principe
-1 Le canton rétribue les traitements hospitaliers convenus sur la base d’un forfait par cas prédéfini et du
-
-nombre de cas escomptés.
-2 Les revenus que le prestataire peut faire valoir envers des tiers sont déduits de la rétribution versée par
-
-le canton.
-3 Lorsque le nombre de cas est supérieur ou inférieur au chiffre convenu, le canton prend en compte
-
-uniquement les coûts variables supportés par le prestataire.
-4 Les détails de la rétribution sont convenus dans le contrat de prestations annuel.
-
-Art. 34
-2. Forfaits par cas
-1 Les forfaits par cas sont calculés sur la base des coûts moyens par cas enregistrés les années
-
-précédentes, de facteurs de coûts supplémentaires prévisibles et des ressources financières libérées par
-le Grand Conseil.
-2 Ils couvrent les charges pour les prestations énumérées à l’article 23, alinéa 1, lettres a à e.
-3 Les forfaits par cas applicables aux prestations fournies par les hôpitaux universitaires sont calculés
-
-séparément.
-4 Les forfaits par cas sont en principe déterminés selon la version du système de classification des
-
-patients liée au diagnostic «All Patient Diagnosis Related Groups» (APDRG Suisse) mentionnée dans le
-contrat de prestations annuel.
-Art. 35
-
-3. Autres systèmes de rétribution
-Le contrat cadre peut prévoir d’autres systèmes de rétribution axés sur les prestations, en particulier pour
-la psychiatrie et la réadaptation ou pour des prestataires extracantonaux.
-Art. 36
-Prestation de base fixe
-La prestation de base fixe est rétribuée par des contributions distinctes, pour autant qu’elle soit
-mentionnée comme telle dans le contrat de prestations.
-Art. 37
-Formation
-1 Les prestations fournies pour la formation pratique aux professions de la santé selon les lettres a à c de
-
-l’annexe sont rétribuées sous forme de contributions forfaitaires particulières versées aux prestataires.
-2 La SAP fixe le montant de la rétribution forfaitaire par formation sur la base des coûts non couverts des
-
-prestations de formation.
+Art. 33 à 37
+... [Abrogés le 2. 11. 2011]
 Art. 38
 Traitements semi-hospitaliers et ambulatoires
 1 Sauf exception, les traitements semi-hospitaliers et ambulatoires, coûts des investissements compris,
@@ -445,9 +326,7 @@ sont intégralement rétribués par les personnes soignées ou par des tiers pay
 2 Le contrat cadre peut prévoir une réglementation divergente pour certaines prestations ou spécialités.
 
 Art. 39
-Patients et patientes d’autres cantons
-Les traitements de patients et de patientes en provenance d’autres cantons, coûts des investissements
-compris, sont intégralement rétribués par les personnes soignées ou par des tiers payants.
+... [Abrogé le 2. 11. 2011]
 Art. 40
 Autres prestations
 1 Aucune rétribution n’est versée en vertu de la législation sur les soins hospitaliers pour les prestations
@@ -471,198 +350,21 @@ incombent en vertu du contrat de prestations et de la législation sur les soins
 Art. 43
 Décompte
 Le service compétent de la SAP établit le décompte final l’année suivante par voie de décision.
-2.2.3 Rétribution des investissements liée aux prestations
-Art. 44
-Principe
-
-1 Le canton verse chaque année aux prestataires une rétribution dépendante des prestations sous forme
-
-de forfait d’investissement à affectation liée.
-2 Le forfait d’investissement est fixé par la SAP et correspond à un pourcentage des charges annuelles
-
-d’exploitation nettes. [Teneur du 28. 10. 2009]
-3 Les charges d’exploitation nettes sont calculées selon l’article 44a. [Teneur du 28. 10. 2009]
-4 Les prestataires utilisent le forfait pour financer les investissements inférieurs à 500 000 francs. Pour
-
-l’Hôpital de l’Ile, le seuil est fixé à 2 millions de francs. [Ancien alinéa 3]
-Art. 44a [Introduit le 28. 10. 2009]
-Calcul des charges d’exploitation nettes
-1 Pour autant que le canton rétribue les prestations de traitement et de séjour des patients et des
-
-patientes selon le système du forfait par cas, les charges d’exploitation nettes équivalent à la somme des
-sorties pondérées multipliée par le prix de base.
-2 Si les prestations sont rétribuées selon un système évoqué à l’article 35, les charges d’exploitation
-
-nettes équivalent à la somme des journées de soins multipliée par le forfait journalier.
-3 Le forfait journalier est calculé par analogie selon les dispositions de l’article 34, alinéas 1 à 3.
-
-Art. 45
-Affectation
-1 La rétribution liée aux prestations sert à financer les coûts des investissements pour [Teneur du 28. 10.
-
-2009]
-
-a
-
-les acquisitions de remplacement et le renouvellement d’installations médicales et techniques,
-
-b
-
-les acquisitions nouvelles, dans la mesure où elles sont nécessaires à l’accomplissement des
-tâches prévues dans le contrat cadre.
-
-2 Au moment de la présentation des comptes annuels, les prestataires remettent au service compétent de
-
-la SAP un rapport sur l’utilisation de la rétribution liée aux prestations.
-3 Aucune rétribution n’est versée pour les projets d’investissement non utiles à l’accomplissement des
-
-tâches prévues dans le contrat de prestations conclu en vertu de la législation sur les soins hospitaliers.
-4 Si la rétribution liée aux prestations n’a pas été utilisée aux fins convenues, le remboursement du
-
-montant en cause est exigé.
-Art. 46
-Parts des revenus imputables aux investissements
-Les parts imputables aux investissements des revenus obtenus pour les prestations fournies par le
-prestataire doivent être affectées au financement des investissements.
-2.2.4 Rétribution des investissements par projet
-Art. 47
-Principe
-Les projets d’investissement dont les coûts prévus sont égaux ou supérieurs à 500 000 francs ou, pour
-l’Hôpital de l’Ile, à 2 millions de francs peuvent faire l’objet d’une rétribution distincte individuelle.
-Art. 48
-Fonds d’investissements hospitaliers
-Les investissements financés par projet sont rétribués par le biais du Fonds d’investissements
-hospitaliers.
-Art. 49
-Planification des investissements du prestataire
-1 Les prestataires tiennent une planification des investissements pour les projets dont les coûts prévus
-
-sont égaux ou supérieurs à 500 000 francs ou, pour l’Hôpital de l’Ile, à 2 millions de francs.
-2 La planification des investissements contient pour chaque projet une brève description, une estimation
-
-des coûts, le mode de financement retenu et la date de réalisation prévue.
-3 Portant sur l’année budgétaire et les sept années civiles suivantes, elle est actualisée chaque année et
-
-remise pour information au service compétent de la SAP.
-Art. 50
-Planification financière des investissements du canton
-1 La SAP tient une planification financière des investissements des prestataires ayant fait l’objet d’une
-
-demande de rétribution par projet.
-2 La planification financière des investissements porte sur l’année budgétaire et les sept années civiles
-
-suivantes. Elle est actualisée chaque année.
-3 Dans les limites des ressources à disposition, les investissements financés par projet sont inscrits dans
-
-la planification financière des investissements du canton, pour autant que le projet soit conforme à la
-planification des investissements du prestataire et à la planification des soins adoptée par le Conseilexécutif.
-4 Avec le concours de la Direction des travaux publics, des transports et de l’énergie, la SAP planifie la
-
-répartition des ressources financières disponibles en tenant compte des consignes stratégiques à long
-terme formulées dans la planification des soins et des besoins des prestataires en matière d’exploitation.
-Art. 51
-Fonds propres du prestataire
-Le prestataire verse une participation minimale de 500 000 francs aux investissements dont il sollicite le
-financement par projet. Pour l’Hôpital de l’Ile, la participation minimale est fixée à 2 millions de francs.
-Art. 52
-Autorisation de la rétribution
-1 Les projets d’investissement selon l’article 47 requièrent une autorisation de l’organe compétent en
-
-matière d’autorisation de dépenses.
-2 L’autorisation est octroyée à condition que
-
-a
-
-le projet soit conforme à la planification des investissements du prestataire, à la planification des
-soins et à la planification financière des investissements de la SAP;
-
-b
-
-le canton dispose de ressources financières suffisantes.
-
-3 Lorsqu’un investissement est urgent, inévitable et imprévisible, il peut être renoncé exceptionnellement
-
-aux exigences énoncées à l’alinéa 2, lettre a.
-4 En l’absence d’autorisation préalable, le canton n’est pas tenu de prendre en charge les coûts.
-
-Art. 53
-Demande d’autorisation de la rétribution
-Le requérant ou la requérante remet au service compétent de la SAP tous les documents nécessaires à
-l’évaluation du projet d’investissement et au calcul de sa rétribution.
-Art. 54
-Calcul de la rétribution
-1. Principe
-1 Les dispositions de la législation sur le pilotage des finances et des prestations relatives aux types de
-
-dépenses sont applicables pour délimiter les différents projets d’un prestataire.
-2 Le calcul de la rétribution des investissements par projet tient compte des coûts d’acquisition du terrain,
-
-de construction et d’installation selon les dispositions ci-après.
-Art. 55
-2. Coûts d’acquisition du terrain
-Les coûts d’acquisition du terrain comprennent le prix d’achat ainsi que les coûts accessoires tels que les
-frais d’estimation, de bornage et de mutation.
-Art. 56
-
-3. Coûts de construction
-Sont considérés comme coûts de construction les frais engagés par le prestataire pour
-a
-
-les travaux de planification et d’élaboration de projets,
-
-b
-
-l’exécution des travaux et la rénovation générale de bâtiments, y compris les honoraires de
-planification, les raccordements nécessaires aux services publics, les voies de communication
-sur le terrain du prestataire, les locaux de protection civile prescrits par les autorités en la matière
-et les travaux d’aménagement extérieur appropriés,
-
-c
-
-une décoration artistique appropriée, des voyages d’études, des expertises, des bouquets et
-inaugurations, des mémorandums et autres dépenses liées aux travaux, selon l’affectation du
-bâtiment et les circonstances, à hauteur maximale de deux millièmes du montant total des
-travaux.
-
-Art. 57
-4. Coûts d’installation
-Sont considérés comme coûts d’installation les frais engagés par le prestataire pour
-a
-
-l’équipement d’origine d’un nouveau bâtiment ou d’une nouvelle division d’hôpital avec tout le
-matériel fixe et mobile nécessaire,
-
-b
-
-les acquisitions supplémentaires ultérieures, nécessaires en raison de nouvelles prestations
-convenues
-
-c
-
-le renouvellement d’installations médicales et techniques.
-
+2.2.3 ... [Abrogé le 2. 11. 2011]
+Art. 44 à 46
+... [Abrogés le 2. 11. 2011]
+2.2.4 Rémunération des investissements [Teneur du 2. 11. 2011]
+Art. 47 à 57
+... [Abrogés le 2. 11. 2011]
 Art. 58
 Fixation provisoire de la rétribution et versement
-1 L’organe compétent en matière d’autorisation de dépenses fixe
-
-a
-
-le plafond définitif des coûts imputables,
-
-b
-
-le montant provisoire de la rétribution,
-
-c
-
-les modalités de paiement.
-
+1 ... [Abrogé le 2. 11. 2011]
 2 Le service compétent de la SAP verse des avances sur la rétribution en tenant compte du plafond fixé
 
 pour les coûts imputables et des investissements effectués.
 3 Le prestataire renseigne périodiquement et, sur demande, ponctuellement le service compétent de la
 
-SAP sur l’état d’avancement du projet et l’évolution des coûts.
+SAP sur l'état d'avancement du projet et l'évolution des coûts.
 4 Si le service compétent de la SAP constate des écarts par rapport aux conditions approuvées, il peut
 
 suspendre le versement de la rétribution.
@@ -672,6 +374,7 @@ Décompte final
 
 du décompte des travaux approuvé par l’organe compétent du prestataire et contrôlé par un service
 spécialisé.
+
 2 Dès que la décision est entrée en force, il s’acquitte de la rétribution après déduction des avances
 
 versées.
@@ -764,7 +467,6 @@ Art. 66
 Les charges d’infrastructure, les charges de personnel et les charges pour biens, services et
 marchandises occasionnées par l’activité médicale privée pour les consultations en cabinet privé sont
 intégralement rétribuées sur la base d’un accord contractuel entre l’hôpital et le médecin habilité.
-
 Art. 67
 Indemnité
 1. Règlement
@@ -818,6 +520,7 @@ Transparence
 Le prestataire remet au service compétent de la SAP les données concernant les contrats régissant
 l’activité médicale privée, les revenus sur les honoraires bruts autres que ceux provenant des
 consultations en cabinet privé, les indemnisations des charges et les indemnités versées pour l’activité
+
 médicale privée.
 Art. 72
 Réduction de la rétribution
@@ -828,7 +531,6 @@ Art. 73
 Convention avec l’Hôpital de l’Ile
 Le Conseil-exécutif conclut avec l’organe compétent de la fondation de l’Hôpital de l’Ile une convention
 réglant la direction, l’organisation et les conditions de propriété de l’hôpital.
-
 2 Sont réservés les instruments de pilotage prévus dans la LSH, en particulier la conclusion des contrats
 
 cadres et des contrats de prestations annuels. Une réglementation divergente peut être adoptée pour la
@@ -907,21 +609,82 @@ psychiatrique universitaire.
 
 Art. 77
 Audition préalable aux nominations
-1 Compte tenu de sa fonction d’hôpital universitaire, l’Hôpital de l’Ile entend la direction de l’Université, la
+1 Compte tenu de sa fonction d'hôpital universitaire, l'Hôpital de l'Ile entend la direction de l'Université, la
 
-SAP et la Direction de l’instruction publique avant de nommer le président ou la présidente de sa direction
+SAP et la Direction de l'instruction publique avant de nommer le président ou la présidente de sa direction
 ainsi que les membres de cette dernière responsables du domaine médical et du domaine de
-l’enseignement et de la recherche.
+l'enseignement et de la recherche.
+2 Le Conseil-exécutif entend la direction de l'Université avant de nommer le président ou la présidente du
 
-2 Le Conseil-exécutif entend la direction de l’Université avant de nommer le président ou la présidente du
-
-comité de direction de l’hôpital psychiatrique universitaire.
+comité de direction de l'hôpital psychiatrique universitaire.
 3 Lorsque les fonctions de direction ne sont pas entièrement réglées par la nomination de professeurs et
 
 de professeures ordinaires ou extraordinaires, les hôpitaux universitaires entendent la direction de
-l’Université, la SAP et la Direction de l’instruction publique avant d’attribuer des fonctions de direction au
-sein des unités administratives figurant à l’annexe 2 de l’ordonnance du 27 mai 1998 sur l’Université
-(OUni) [RSB 436.111.1] .
+l'Université, la SAP et la Direction de l'instruction publique avant d'attribuer des fonctions de direction au
+sein des unités administratives figurant à l'annexe 2 de l'ordonnance du 27 mai 1998 sur l'Université
+(OUni) [Abrogée par O du 12. 9. 2012 sur l'Université (OUni); RSB 436.111.1] .
+2.5 Infrastructure [Introduit le 2. 11. 2011]
+Art. 77a [Introduit le 2. 11. 2011]
+Gestion des cycles de vie
+1 La gestion des cycles de vie regroupe toute l'infrastructure que les hôpitaux et maisons de naissance
+
+répertoriés financent par le biais de la part de l'investissement découlant de la rémunération au sens de
+l'article 49a LAMal.
+2 L'infrastructure comprend en particulier les éléments suivants:
+
+a
+
+les bâtiments,
+
+b
+
+la technique médicale,
+
+c
+
+l'informatique,
+
+d
+
+le mobilier.
+
+3 La gestion des cycles de vie s'effectue selon le Code des frais de construction pour hôpitaux, norme
+
+suisse 506 504 du Centre suisse d'études pour la rationalisation de la construction (édition 2003).
+Art. 77b [Introduit le 2. 11. 2011]
+Données de la gestion des cycles de vie
+Le Conseil-exécutif définit par voie d'ordonnance les données contenues dans la gestion des cycles de
+vie et à communiquer à l'Office des hôpitaux.
+Art. 77c [Introduit le 2. 11. 2011]
+Evaluation
+1 L'Office des hôpitaux évalue les données que les hôpitaux et les maisons de naissance répertoriés lui
+
+ont transmises.
+2 La SAP condense ses remarques sur cette évaluation dans un rapport.
+3 Elle transmet ce rapport au Conseil-exécutif, le publie et entretient par ce biais le dialogue avec chaque
+
+hôpital et maison de naissance répertoriés, afin que ces derniers adaptent le cas échéant leur stratégie
+d'investissement.
+2.6 Présentation des comptes [Introduit le 2. 11. 2011]
+Art. 77d [Introduit le 2. 11. 2011]
+Les hôpitaux et maisons de naissance répertoriés situés dans le canton de Berne appliquent l'un des
+modèles de présentation des comptes suivants:
+
+a
+
+les normes comptables suisses (Swiss GAAP RPC) publiées par la Fondation pour les
+recommandations relatives à la présentation des comptes,
+
+b
+
+les normes comptable internationales (IFRS) publiées par l'organisme international de
+normalisation comptable (IASB).
+
+2.7 Comptabilité analytique [Introduit le 2. 11. 2011]
+Art. 77e [Introduit le 2. 11. 2011]
+Les hôpitaux répertoriés situés dans le canton de Berne tiennent leur comptabilité analytique
+conformément à la méthode révisée du calcul des coûts et de saisie des prestations (Rekole®) de
+l'Association H+ Les hôpitaux de Suisse.
 3. Soins préhospitaliers
 3.1 Prestataires et contrats de prestations
 Art. 78
@@ -982,10 +745,10 @@ Contrats de prestations
 Les articles 25 à 29 s’appliquent par analogie.
 3.2 Financement
 3.2.1 Rétribution des prestations
+
 Art. 82
 Tarif et prix
 Les prestations de sauvetage sont rétribuées par les patients et les patientes ou leurs assureurs selon les
-
 tarifs et les prix en vigueur conformément aux prescriptions du droit fédéral des assu-rances sociales.
 Art. 83
 Prestation de base fixe
@@ -1027,18 +790,137 @@ maladie concernant les hôpitaux est applicable par analogie, sous réserve de l
 
 prestations portant sur la fourniture de soins préhospitaliers.
 Art. 88
-Fonds d’investissements hospitaliers
-Les projets d’investissement sont rétribués par le biais du Fonds d’investissements hospitaliers.
+... [Abrogé le 2. 11. 2011]
 Art. 89
 Parts imputables aux investissements des revenus
 Les parts imputables aux investissements des revenus obtenus pour les prestations de sauvetage
 fournies par le prestataire doivent être affectées au financement des investissements d’un montant
 inférieur à 50 000 francs.
-Art. 90
-Dispositions applicables
-Les articles 49 et 50, les articles 52 à 59, l’article 60, lettres a à e ainsi que les articles 61 et 62 sont
-applicables par analogie pour le financement des investissements.
+Art. 90 [Teneur du 2. 11. 2011]
+Planification des investissements du fournisseur de prestations [Teneur du 2. 11. 2011]
 
+1 La planification des investissements comprend pour chaque projet une brève description, une estimation
+
+des coûts, le mode de financement retenu et la date de réalisation prévue.
+2 Portant sur l'exercice budgétaire et les sept années suivantes, elle est actualisée chaque année et
+
+remise pour information à l'Office des hôpitaux.
+Art. 90a [Introduit le 2. 11. 2011]
+Planification financière des investissements du canton
+1 La SAP établit une planification financière des investissements des projets pour lesquels les
+
+fournisseurs de prestations ont fait une demande de rémunération des investissements.
+2 La planification financière des investissements porte sur l'exercice budgétaire et les sept années
+
+suivantes. Elle est actualisée chaque année.
+3 Dans les limites des ressources à disposition, les investissements avec demande de rémunération sont
+
+inscrits dans la planification financière du canton, pour autant que le projet soit conforme à la planification
+des investissements du fournisseur de prestations et à la planification des soins adoptée par le Conseilexécutif.
+4 La SAP planifie la répartition des ressources financières disponibles en tenant compte des consignes
+
+stratégiques à long terme formulées dans la planification des soins et des besoins des fournisseurs de
+prestations en matière d'exploitation.
+Art. 90b [Introduit le 2. 11. 2011]
+Rémunération des investissements
+1 L'Office des hôpitaux octroie des subventions aux projets des fournisseurs de prestations sous forme de
+
+rémunération des investissements.
+2 La rémunération des investissements suppose notamment
+
+a
+
+que le projet soit conforme à la planification des investissements du fournisseur de prestations, à
+la planification des soins et à la planification financière des investissements de la SAP;
+
+b
+
+que le canton dispose de ressources financières suffisantes et
+
+c
+
+que l'organe compétent ait autorisé l'octroi d'une subvention.
+
+3 En cas d'investissement urgent, inévitable et imprévisible, il peut être renoncé exceptionnellement à la
+
+condition énoncée à l'alinéa 2, lettre a.
+4 Aucune rémunération d'investissement n'est octroyée si le fournisseur de prestations a procédé aux
+
+investissements avant que l'Office des hôpitaux lui ait notifié sa décision.
+Art. 90c [Introduit le 2. 11. 2011]
+Demande de rémunération des investissements
+Le requérant ou la requérante remet à l'Office des hôpitaux tous les documents nécessaires à l'évaluation
+du projet d'investissement et de la rémunération des investissements.
+Art. 90d [Introduit le 2. 11. 2011]
+Calcul de la rémunération des investissements
+1. Principe
+1 Les dispositions de la législation sur le pilotage des finances et des prestations relatives aux types de
+
+dépenses sont applicables pour délimiter les différents projets d'un fournisseur de prestations.
+2 Le calcul de la rémunération des investissements tient compte des coûts d'acquisition du terrain, de
+
+construction et d'installation selon les dispositions ci-après.
+Art. 90e [Introduit le 2. 11. 2011]
+2. Coûts d'acquisition du terrain
+Les coûts d'acquisition du terrain comprennent le prix d'achat ainsi que les coûts accessoires tels que les
+frais d'estimation, de bornage et de mutation.
+Art. 90f [Introduit le 2. 11. 2011]
+3. Coûts de construction
+
+Sont considérés comme coûts de construction les frais engagés par le fournisseur de prestations pour
+a
+
+les travaux de planification et d'élaboration du projet;
+
+b
+
+l'exécution des travaux et la rénovation générale de bâtiments, y compris les honoraires de
+planification, les raccordements nécessaires aux services publics, les voies de communication
+sur le terrain du fournisseur de prestations, les locaux de protection civile prescrits par les
+autorités et les travaux d'aménagement extérieur appropriés;
+
+c
+
+une décoration artistique appropriée, des voyages d'études, des expertises, des bouquets et
+inaugurations, des mémorandums et autres dépenses liées aux travaux, selon l'affectation du
+bâtiment et les circonstances, à hauteur maximale de deux pour mille du montant total des
+travaux.
+
+Art. 90g [Introduit le 2. 11. 2011]
+4. Coûts d'installation
+Sont considérés comme coûts d'installation les frais engagés par le fournisseur de prestations pour
+a
+
+l'équipement d'origine avec le matériel fixe et mobile nécessaire,
+
+b
+
+les acquisitions supplémentaires ultérieures, nécessaires en raison de nouvelles prestations
+convenues,
+
+c
+
+le renouvellement des installations médicales et techniques.
+
+Art. 90h [Introduit le 2. 11. 2011]
+Rémunération provisoire et paiement
+L'Office des hôpitaux fixe
+a
+
+le plafond définitif des coûts imputables,
+
+b
+
+le montant provisoire de la rémunération des investissements,
+
+c
+
+les modalités de paiement.
+
+Art. 90i [Introduit le 2. 11. 2011]
+Dispositions applicables
+L'article 58, alinéas 2 à 4, l'article 59, l'article 60, lettres a à e, ainsi que l'article 61 et l'article 62, lettre b,
+sont applicables par analogie au versement, au décompte final et à l'obligation de rembourser.
 Art. 91
 Acquisition commune
 1 Au moment d’autoriser la rétribution, il est possible d’imposer à des prestataires d’acquérir en commun
@@ -1052,6 +934,113 @@ Les tâches et les compétences de la SAP en matière de protection de la popula
 la loi cantonale du 24 juin 2004 sur la protection de la population et sur la protection civile (LCPPCi) [RSB
 521.1]et par l’ordonnance cantonale du 27 octobre 2004 sur la protection de la population (OPP) [RSB
 521.10].
+4a. Formation et perfectionnement [Introduit le 2. 11. 2011]
+Art. 92a [Introduit le 2. 11. 2011]
+Professions de la santé non universitaires
+Les fournisseurs de prestations participent à la formation et au perfectionnement des professions de la
+santé non universitaires désignées à l'annexe 1.
+Art. 92b [Introduit le 2. 11. 2011]
+
+Potentiel de formation
+1 Le potentiel de formation est fixé individuellement pour chaque formation et chaque perfectionnement
+
+sous forme de norme.
+2 La norme définit le nombre de semaines de formation et de perfectionnement qu'un fournisseur de
+
+prestations doit dispenser par année par poste à plein temps de la profession de la santé concernée
+représentée dans son établissement.
+3 L'annexe 2 définit les normes applicables aux différentes professions de la santé.
+
+Art. 92c [Introduit le 2. 11. 2011]
+Pondération
+1 La pondération de la formation et du perfectionnement tient compte des besoins en la matière définis
+
+par la planification des soins.
+2 Elle est définie à l'annexe 3.
+
+Art. 92d [Introduit le 2. 11. 2011]
+Rémunération
+1 Les fournisseurs de prestations sont rémunérés sous forme de forfaits pour chaque place de formation
+
+et de perfectionnement.
+2 La rémunération correspond aux dépenses occasionnées par la personne en formation ou en
+
+perfectionnement.
+3 L'annexe 4 définit la rémunération applicable à chaque formation et perfectionnement.
+
+Art. 92e [Introduit le 2. 11. 2011]
+Prestation de formation et de perfectionnement
+1. Généralité
+L'Office des hôpitaux fixe la prestation de formation et de perfectionnement du fournisseur de prestations
+sous forme de points de formation et de montants en francs.
+Art. 92f [Introduit le 2. 11. 2011]
+2. Points de formation et de perfectionnement
+1 La prestation de formation et de perfectionnement correspond au total des points de formation et de
+
+perfectionnement prévus à l'alinéa 2.
+2 La prestation pour chaque formation et chaque perfectionnement dispensés par un fournisseur de
+
+prestations s'obtient en multipliant
+a
+
+le nombre de postes à plein temps de la profession concernée par
+
+b
+
+la pondération prévue à l'article 92c, alinéa 2, et par
+
+c
+
+la norme prévue à l'article 92b, alinéa 3.
+
+Art. 92g [Introduit le 2. 11. 2011]
+3. Montant en francs
+1 La prestation de formation et de perfectionnement sous forme de montant en francs correspond au total
+
+des montants prévus à l'alinéa 2.
+2 Le montant pour chaque formation et chaque perfectionnement dispensés par un fournisseur de
+
+prestations s'obtient en multipliant
+a
+
+le nombre de postes à plein temps de la profession concernée par
+
+b
+
+la rémunération prévue à l'article 92d, alinéa 3, et par
+
+c
+
+la norme prévue à l'article 92b, alinéa 3.
+
+Art. 92h [Introduit le 2. 11. 2011]
+Rémunération
+1 L'Office des hôpitaux verse la rémunération prévue à l'annexe 4 pour la formation et le perfectionnement
+
+fournis par le fournisseur de prestations, après déduction des indemnités que celui-ci perçoit en vertu de la
+LAMal.
+2 Si la rémunération due pour la formation et le perfectionnement effectivement fournis est inférieure à la
+
+somme reçue sur la base de l'article 92g, alinéa 1 pendant l'exercice, le fournisseur de prestations verse la
+différence à l'Office des hôpitaux.
+3 Si la rémunération due pour la formation et le perfectionnement effectivement fournis est supérieur à la
+
+somme reçue sur la base de l'article 92g, alinéa 1 pendant l'exercice, l'Office des hôpitaux verse la
+différence au fournisseur de prestations.
+Art. 92i [Introduit le 2. 11. 2011]
+Compensation
+1 Le fournisseur de prestations verse une compensation à la SAP si la prestation de formation et de
+
+perfectionnement fournie en points est inférieure de plus de dix pour cent à celle qui est prévue à l'article
+92f, alinéa 1.
+2 Le montant de la compensation correspond à trois fois la différence mentionnée à l'article 92h, alinéa 2.
+3 Si la rémunération due pour la formation et le perfectionnement effectivement fournis est supérieure à la
+
+somme reçue sur la base de l'article 92g, alinéa 1 pendant l'exercice mais que le nombre de points est
+inférieur, la compensation représente le triple du montant obtenu en multipliant la différence en pour cent
+entre la prestation effective en points (convertie en francs) et la somme reçue.
+4 L'Office des hôpitaux fixe la compensation par voie de décision.
+
 5. Sociétés anonymes dans lesquelles le canton détient une participation pour assurer les soins
 hospitaliers et préhospitaliers
 Art. 93
@@ -1097,6 +1086,7 @@ pour les membres du conseil d’administration ainsi que la désignation de l’
 
 Art. 96
 Contrôle des finances
+
 1 Le Contrôle des finances est autorisé à consulter les livres des sociétés dans la mesure nécessaire pour
 
 exercer la surveillance prévue à l’article 14, lettre d de la loi cantonale du 1er décembre 1999 sur le
@@ -1106,7 +1096,6 @@ lettre a LCCF.
 
 risques.
 Art. 97
-
 Prêts et cautionnements
 L’organe cantonal compétent en matière d’autorisation de dépenses peut accorder des prêts et des
 cautionnements aux sociétés afin d’assurer les ressources financières nécessaires.
@@ -1170,6 +1159,7 @@ La prise en charge des urgences est organisée par le prestataire de sorte qu’
 principe intervenir dans un délai maximal de 15 minutes.
 Art. 102
 5. Approvisionnement pharmaceutique
+
 1 L’approvisionnement pharmaceutique est assuré dans les hôpitaux par une pharmacie d’hôpital interne
 
 à l’établissement et dans les autres institutions de soins aigus par une pharmacie privée interne
@@ -1179,7 +1169,6 @@ de l’ordonnance du 24 octobre 2001 sur les activités professionnelles dans le
 2 Il peut être renoncé exceptionnellement à cette exigence lorsque la gestion d’une pharmacie d’hôpital ou
 
 d’une pharmacie privée interne n’est pas pertinente pour des raisons d’exploitation.
-
 3 La procédure d’autorisation concernant une pharmacie d’hôpital ou une pharmacie privée est intégrée
 
 dans la procédure d’autorisation d’exploiter un hôpital ou une autre institution de soins aigus.
@@ -1233,19 +1222,23 @@ Obligation d’informer
 Les titulaires d’une autorisation d’exploiter sont tenus d’informer l’Office des hôpitaux [Teneur du 20. 1.
 2010] avant de procéder à des modifications importantes du programme d’exploitation.
 
-6.3 Remise de données, établissement de statistiques et protection des données
+6.3 Communication et protection des données [Teneur du 2. 11. 2011]
 Art. 108
-Remise de données et établissement de statistiques
-1 Les prestataires tenus de remettre des données à la Confédération pour l’établissement des statistiques
+Communication des données [Teneur du 2. 11. 2011]
+1 Les prestataires tenus de remettre des données à la Confédération pour l'établissement des statistiques
 
 fédérales obligatoires dans le domaine hospitalier doivent également mettre ces informations à la
 disposition des services compétents de la SAP, en particulier les données pour la statistique des hôpitaux,
 la statistique médicale et la statistique des établissements de santé non hospitaliers.
-2 Le service compétent de la SAP peut relever d’autres données à des fins de surveillance et de
+2 Les fournisseurs de prestations hospitalières et les maisons de naissance remettent les données au
 
-planification des soins hospitaliers et préhospitaliers.
+service compétent de la SAP conformément à l'annexe 5, les fournisseurs de prestations de sauvetage
+conformément à l'annexe 6. [Teneur du 2. 11. 2011]
+3 L'Office des hôpitaux est habilité à rassembler d'autres données si celles-ci sont nécessaires à son
+
+activité de surveillance. Les données sont rendues anonymes afin d'exclure tout recoupement avec
+d'autres personnes que les fournisseurs de prestations. [Introduit le 2. 11. 2011]
 Art. 109
-
 Loi sur la protection des données
 La Commission des soins hospitaliers, la Commission des soins psychiatriques, la Commission des soins
 préhospitaliers, l’organe de médiation ainsi que les prestataires de soins hospitaliers et préhospitaliers qui
@@ -1281,6 +1274,7 @@ Les demandes d’investissement dans le domaine des soins hospitaliers et prého
 au droit en vigueur au moment de l’octroi de l’autorisation de la rétribution par l’organe compétent en
 matière d’autorisation de dépenses.
 Art. 118
+
 Fonds d’investissements hospitaliers
 1 Après l’entrée en vigueur de la LSH, le Fonds d’investissements hospitaliers selon l’article 44 de la loi du
 
@@ -1321,19 +1315,22 @@ Les autorisations d’exploiter délivrées aux services de sauvetage en vertu d
 valables après l’entrée en vigueur de la présente ordonnance jusqu’à l’échéance prévue.
 8. Dispositions finales
 Art. 123
-Modification d’actes législatifs
+Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
-1. Ordonnance du 29 novembre 2000 sur l’organisation et les tâches de la Direction de la santé
-publique et de la prévoyance sociale (ordonnance d’organisation SAP, OO SAP) [RSB
+1. Ordonnance du 29 novembre 2000 sur l'organisation et les tâches de la Direction de la santé
+publique et de la prévoyance sociale (ordonnance d'organisation SAP, OO SAP) [RSB
 152.221.121]
 
-2. Ordonnance du 27 mai 1998 sur l’Université (OUni) [RSB 436.111.1]
+2. Ordonnance du 27 mai 1998 sur l'Université (OUni) [Abrogée par O du 12. 9. 2012 sur l'Université
+(OUni); RSB 436.111.1]
+
 3. Ordonnance du 27 octobre 2004 sur la protection de la population (OPP) [RSB 521.10]
 Art. 124
 Abrogation d’actes législatifs
 Les actes législatifs suivants sont abrogés:
 1. ordonnance du 30 juin 1999 sur le service sanitaire dans les situations extraordinaires
 (ordonnance sur le service sanitaire, OSS) (RSB 521.15),
+
 2. ordonnance du 18 décembre 1996 concernant l’indemnisation des hôpitaux publics pour les
 activités médicales privées exercées en leur sein (RSB 812.113),
 3. ordonnance du 2 octobre 1985 sur l’autorisation d’exploiter un hôpital privé ou une autre
@@ -1342,7 +1339,6 @@ institution de soins aux malades (RSB 812.131.11),
 (OCASS) (RSB 812.143.21)
 5. ordonnance du 30 juin 1999 sur l’école préparant aux soins infirmiers en psychiatrie (OPsy) (RSB
 812.241),
-
 6. ordonnance du 16 décembre 1981 sur la Commission de surveillance des cliniques
 psychiatriques (RSB 812.511.1),
 7. ordonnance du 19 décembre 1979 concernant les taxes de traitement ambulatoire dans les
@@ -1363,51 +1359,784 @@ Berne, le 30 novembre 2005
 Au nom du Consei-exécutif,
 le président: Annoni
 le chancelier: Nuspliger
-Annexe
-Les professions de la santé selon l’article 2, lettre f LSH sont les sui-vantes:
+Annexe 1 [Teneur du 2. 11. 2011]
+à l'article 92a
+Les professions de la santé sont les suivantes:
 a
 
-Formation professionnelle de base:
-1. Aide-soignant et aide-soignante
-2. Assistant en soins et santé communautaire et assistante en soins et santé
-communautaire
+Formation professionnelle initiale
+1. aide en soins et accompagnement AFP (attestation fédérale de formation
+professionnelle)
+2. assistant/assistante en soins et santé communautaire (ASSC)
 
 b
 
-Formation professionnelle supérieure (école supérieure, ES):
-1. Infirmier diplômé et infirmière diplômée de niveau I
-2. Infirmier diplômé ES et infirmière diplômée ES
-3. Technicien en salle d’opération diplômé ES et technicienne en salle d’opération
-diplômée ES
-4. Ambulancier diplômé ES et ambulancière diplômée ES
-5. Homme sage-femme diplômé ES et sage-femme diplômée ES (jusqu’en 2007)
-6. Technicien en analyses biomédicales diplômé ES et technicienne en analyses
-biomédicales diplômée ES
-7. Hygiéniste dentaire diplômé ES et hygiéniste dentaire diplômée ES
-8. Technicien en radiologie médicale diplômé ES et technicienne en radiologie médicale
-diplômée ES
-9. Diététicien diplômé ES et diététicienne diplômée ES (jusqu’en 2007)
+Formation professionnelle supérieure (école supérieure, ES)
+1. infirmier/infirmière ES
+2. technicien/technicienne en salle d'opération ES
+3. ambulancier/ambulancière ES
+4. technicien/technicienne en analyse biomédicale ES
+5. hygiéniste dentaire ES
+6. technicien/technicienne en radiologie médicale ES
+7. spécialiste en activation ES
 
 c
 
-Formation en haute école spécialisée (HES):
-1. Infirmier diplômé HES et infirmière diplômée HES
-2. Physiothérapeute diplômé HES et physiothérapeute diplômée HES
-3. Ergothérapeute diplômé HES et ergothérapeute diplômée HES
-4. Homme sage-femme diplômé HES et sage-femme diplômée HES (à partir de 2007)
-5. Diététicien diplômé HES et diététicienne diplômée HES (à partir de 2007)
+Formation en haute école spécialisée (HES)
+1. infirmier/infirmière HES
+2. physiothérapeute HES
+3. ergothérapeute HES
+4. homme sage-femme HES et sage-femme HES et
+5. diététicien/diététicienne HES
 
 d
 
 Perfectionnement:
-1. Soins intensifs
-2. Anesthésie
-3. Salle d’opération
-4. Infirmier de santé publique et infirmière de santé publique
-5. Infirmier clinicien et infirmière clinicienne de niveaux 1 et 2
+1. expert/experte en soins intensifs EPD ES
+2. expert/experte en soins intensifs pédiatriques EPD ES
+3. expert/experte en soins d'anesthésie EPD ES
+4. expert/experte en soins d'urgence EPD ES
+5. infirmier/infirmière de santé publique EPD ES
+6. conseil en soins infirmiers (EPD ES)
+7. santé mentale et psychiatrie sociale (Certificate of Advanced Studies, CAS)
+8. psychiatrie et santé mentale (Diploma of Advanced Studies, DAS)
+9. Master of Advanced Studies (MAS) inMental Health
+
+Annexe 2 [Introduite le 2. 11. 2011]
+à l'article 92b, alinéa 3
+S'applique aux professions de la santé mentionnées à l'annexe 1 la norme suivante:
+Profession ou groupe de professions
+
+Norme en nombre de semaines
+
+groupe de professions soins et assistance
+comprenant les professions suivantes:
+
+11.9 (hôpitaux répertoriés)
+7.9 (psychiatrie)
+7.9 (cliniques de rééducation
+
+–
+
+aide en soins et accompagnement AFP
+
+–
+
+assistant/assistante en soins et santé
+communautaire (ASSC)
+
+–
+
+infirmier/infirmière ES
+
+–
+
+infirmier/infirmière HES
+
+technicien/technicienne en salle d'opération ES
+
+9.3
+
+ambulancier/ambulancière ES
+
+9.0
+
+technicien/technicienne en analyse biomédicale
+ES
+
+4.1
+
+technicien/technicienne en radiologie médicale ES 6.0
+physiothérapeute HES
+
+4.9
+
+ergothérapeute HES
+
+6.3
+
+homme sage-femme HES et sage-femme HES
+
+6.5
+
+diététicien/diététicienne HES
+
+16.0
+
+Annexe 3 [Introduite le 2. 11. 2011]
+à l'article 92c, alinéa 2
+La formation et le perfectionnement des professions de la santé selon l'annexe 1 sont pondérés comme
+suit:
+Pondération
+
+Orientation professionnelle
+journée portes ouvertes dans les professions de
+la santé
+stages d'information professionnelle dans les
+professions de la santé
+
+1.0
+
+Formation professionnelle initiale
+aide en soins et accompagnement AFP
+
+1.0
+
+assistant/assistante en soins et santé
+communautaire (ASSC)
+
+1.0
+
+assistant/assistante en soins et santé
+communautaire avec cours préparatoire
+dematurité professionnelle
+
+1.0
+
+assistant/assistante en soins et santé
+communautaire avec maturité professionnelle
+intégrée
+
+1.0
+
+assistant/assistante en soins et santé
+communautaire Adultes (ASSC-A)
+
+1.0
+
+stage professionnel d'école de culture générale
+
+1.0
+
+stage dematurité professionnelle santé
+
+1.0
+
+Formation professionnelle supérieure (ES)
+stage d'aptitude école supérieure en soins
+infirmiers
+
+1.0
+
+infirmier/infirmière ES
+
+1.0
+
+infirmier/infirmière ES (formation raccourcie)
+
+1.0
+
+technicien/technicienne en salle d'opération ES
+
+1.0
+
+ambulancier/ambulancière ES
+
+1.0
+
+technicien/technicienne en analyse biomédicale
+ES
+
+1.0
+
+hygiéniste dentaire ES
+
+1.0
+
+technicien/technicienne en radiologie médicale ES 1.0
+spécialiste en activation ES
+
+1.0
+
+Formation en haute école spécialisée (HES)
+modules complémentaires A
+
+1.0
+
+infirmier/infirmière HES
+
+1.0
+
+physiothérapeute HES
+
+1.0
+
+ergothérapeute HES
+
+1.0
+
+homme sage-femme HES et sage-femme HES
+
+1.0
+
+diététicien/diététicienne HES
+
+1.0
+
+modules complémentaires B
+
+1.0
+
+Perfectionnement:
+expert/experte en soins intensifs EPD ES
+
+1.0
+
+expert/experte en soins intensifs pédiatriques
+EPD ES
+
+1.0
+
+expert/experte en soins d'anesthésie EPD ES
+
+1.0
+
+expert/experte en soins d'urgence EPD ES
+
+1.0
+
+Annexe 4 [Introduite le 2. 11. 2011]
+à l'article 92d, alinéa 3
+La formation et le perfectionnement des professions de la santé selon l'annexe 1 sont rémunérés comme
+suit:
+Par apprentissage ou par
+formation
+
+Par semaine de
+formation en CHF
+
+Par jour de formation en
+CHF
+
+Orientation
+professionnelle
+journée portes ouvertes
+dans les professions de la
+santé
+
+190.00
+
+stages d'information
+professionnelle dans les
+professions de la santé
+
+95.00
+
+Formation professionnelle
+initiale
+aide en soins et
+accompagnement AFP
+
+75.34
+
+assistant/assistante en soins
+et santé communautaire
+(ASSC)
+
+58.02
+
+assistant/assistante en soins
+et santé communautaire
+avec cours préparatoire de
+maturité professionnelle
+
+109.20
+
+assistant/assistante en soins
+et santé communautaire
+avec maturité
+professionnelle intégrée
+
+273.22
+
+assistant/assistante en soins
+et santé communautaire
+Adultes (ASSC-A)
+
+0.00
+
+stage professionnel d'école
+de culture générale
+
+235.00
+
+stage dematurité
+professionnelle santé
+
+0.00
+
+Formation professionnelle
+supérieure (ES)
+
+stage d'aptitude école
+supérieure en soins
+infirmiers
+
+150.00
+
+infirmier/infirmière ES
+
+300.00
+
+infirmier/infirmière ES
+(formation raccourcie)
+
+300.00
+
+technicien/technicienne en
+salle d'opération ES
+
+300.00
+
+ambulancier/ambulancière ES
+
+300.00
+
+technicien/technicienne en
+analyse biomédicale ES
+
+300.00
+
+hygiéniste dentaire ES
+
+300.00
+
+technicien/technicienne en
+radiologie médicale ES
+
+300.00
+
+spécialiste en activation
+ES
+
+300.00
+
+Formation en haute école
+spécialisée (HES)
+modules complémentaires A
+
+0.00
+
+infirmier/infirmière HES
+
+450.00
+
+physiothérapeute HES
+
+300.00
+
+ergothérapeute HES
+
+300.00
+
+homme sage-femme HES
+et sagefemme HES
+
+300.00
+
+diététicien/diététicienne HES
+
+300.00
+
+modules complémentaires B
+
+0.00
+
+Perfectionnement:
+expert/experte en soins
+intensifs EPD ES
+
+26 000.00
+
+expert/experte en soins
+26 000.00
+intensifs pédiatriques EPD
+ES
+expert/experte en soins
+d'anesthésie EPD ES
+
+26 000.00
+
+expert/experte en soins
+d'urgence EPD ES
+
+26 000.00
+
+Annexe 5 [Introduite le 2. 11. 2011]
+à l'article 108, alinéa 2
+Les hôpitaux et les maisons de naissance figurant sur la liste du canton de Berne remettent les données
+suivantes à la SAP:
+
+Hôpitaux et maisons Fréquence
+de naissance
+
+Date
+
+Forme
+
+Bases légales
+
+statistique des
+annuelle
+hôpitaux (patients,
+données financières,
+données personnelles)
+
+un mois après la
+clôture annuelle
+des comptes
+
+par voie
+électronique
+
+art. 49, al. 7
+LAMal
+
+rapport de gestion
+(comptes annuels
+
+annuelle
+
+trois mois après la par courrier et par
+clôture annuelle
+voie électronique
+des comptes
+
+art. 13 OiLAMal
+
+trimestrielle
+
+un mois après le
+bouclement
+trimestriel
+
+par voie
+électronique
+
+art. 13 OiLAMal
+
+statistique médicale
+trimestrielle
+(données des patients)
+y c. questionnaire
+cantonal par site et
+questionnaire
+psychiatrie
+
+un mois après le
+bouclement
+trimestriel
+
+par voie
+électronique
+
+art. 84a, al. 1, lit.
+f LAMal
+
+centres de coûts selon trimestrielle
+RekRec (coûts et
+patients)
+
+un mois après le
+bouclement
+trimestriel
+
+par voie
+électronique
+
+art. 13 OiLAMal
+
+assurance qualité
+(indicateurs,
+indications relatives à
+la structure, aux
+processus et au
+résultat)
+
+selon mandat
+
+par courrier et par
+voie électronique
+
+art. 13 OiLAMal
+
+[Bilan, compte de
+pertes et profits, tableau
+des flux de trésorerie,
+justificatif de capital
+propre, annexe], rapport
+
+annuel)
+controlling y c.
+statistique du
+personnel (état des
+postes [Pour ce qui
+concerne le calcul de la
+formation et du
+perfectionnement])
+
+rapport de qualité
+
+annuelle
+
+trois mois après la par voie
+clôture annuelle
+électronique
+des comptes
+
+art. 13 OiLAMal
+
+état et refinancement
+des infrastructures
+
+annuelle
+
+1er octobre
+
+par voie
+électronique
+
+art. 45 OSH
+
+droit de recours du
+canton selon l'article
+79a LAMal
+
+trimestrielle
+
+un mois après le
+bouclement
+trimestriel
+
+par courrier
+
+art. 13 OiLAMal
+et art. 79a
+LAMal
+
+Formation et
+perfectionnement
+
+Fréquence
+
+Date
+
+Forme
+
+Bases légales
+
+état des postes soins et
+assistance ainsi que
+professions
+médicotechniques et
+médicothérapeutiques
+
+annuelle
+
+quatre mois
+avant la fin de
+l'année
+
+par voie
+électronique
+
+art. 13 et 16
+OiLAMal
+
+montant de la formation
+effective
+
+annuelle
+
+deux mois
+après la fin de
+l'année
+
+par voie
+électronique
+
+art. 13 et 17
+OiLAMal
+
+Annexe 6 [Introduite le 2. 11. 2011]
+
+à l'article 108, alinéa 2
+Les institutions de sauvetage du canton de Berne remettent les données suivantes à la SAP:
+Sauvetage
+
+Fréquence
+
+Date
+
+rapport de gestion
+(comptes annuels
+
+annuelle
+
+trois mois après la par courrier et par
+clôture annuelle
+voie électronique
+des comptes
+
+art. 13 OiLAMal
+
+comptabilité par centre annuelle
+de coûts
+
+trois mois après la par voie
+clôture annuelle
+électronique
+des comptes
+
+art. 13 OiLAMal
+
+assurance qualité
+(indicateurs,
+indications relatives à
+la structure, au
+système et au résultat)
+
+selon mandat
+
+art. 13 OiLAMal
+
+[Bilan, compte de
+pertes et profits, tableau
+des flux de trésorerie,
+justificatif de capital
+propre, annexe], rapport
+
+Forme
+
+Base légale
+
+annuel)
+
+par courrier et par
+voie électronique
+
+rapport de qualité
+
+annuelle
+
+trois mois après la par voie
+clôture annuelle
+électronique
+des comptes
+
+art. 13 OiLAMal
+
+état et refinancement
+des infrastructures
+
+annuelle
+
+1er octobre
+
+par voie
+électronique
+
+art. 45 OSH
+
+nombre d'interventions trimestrielle
+(selon contrat de
+prestations, art. 81
+OSH), s'il n'est pas
+enregistré dans le
+système AVANTI
+
+un mois après le
+bouclement
+trimestriel
+
+par voie
+électronique
+
+art. 13 OiLAMal
+
+informations relatives
+au personnel, aux
+sites et aux véhicules
+(selon contrat de
+prestations, art. 81
+OSH)
+
+annuelle
+
+trois mois après la par voie
+clôture annuelle
+électronique
+des comptes
+
+art. 13 OiLAMal
+
+controlling y c.
+statistique du
+personnel (état des
+postes [Pour ce qui
+
+trimestrielle
+
+un mois après le
+bouclement
+trimestriel
+
+par voie
+électronique
+
+art. 13 OiLAMal
+
+concerne le calcul de la
+formation et du
+perfectionnement])
+
+Formation et
+perfectionnement
+
+Fréquence
+
+Date
+
+Forme
+
+Bases légales
+
+état des postes soins et
+assistance ainsi que
+professions
+médicotechniques et
+médicothérapeutiques
+
+annuelle
+
+quatre mois
+avant la fin de
+l'année
+
+par voie
+électronique
+
+art. 13 et 16
+OiLAMal
+
+montant de la formation
+effective
+
+annuelle
+
+deux mois
+après la fin de
+l'année
+
+par voie
+électronique
+
+art. 13 et 17
+OiLAMal
 
 Appendice
 30.11.2005 O
+
 ROB 06–10; en vigueur dès le 1. 1. 2006, le 1. 7. 2006, le 1. 1. 2007 et le 1. 1. 2008
 Modifications
 22.10.2008 O
@@ -1419,3 +2148,29 @@ sociale (O d'organisation SAP, OO SAP); en vigueur dès le 1. 1. 2009
 ROB 09–129; en vigueur dès le 1. 1. 2010
 20.1.2010 O
 ROB 10–21; en vigueur dès le 1. 1. 2010
+2.11.2011 O
+ROB 11–130; en vigueur dès le 1. 1. 2012
+Dispositions transitoires
+1. Les hôpitaux et les maisons de naissance répertoriés situés dans le canton de Berne appliquent
+le modèle de présentation des comptes selon l'article 77d au plus tard lors de l'exercice annuel
+échéant en 2013.
+Les hôpitaux répertoriés situés dans le canton de Berne prouvent à l'Office des hôpitaux jusqu'au
+31 décembre 2013 que leur comptabilité analytique répond à la certification de l'article 77e.
+2. Les hôpitaux et les maisons de naissance répertoriés communiquent à l'Office des hôpitaux les
+données relatives à l'état et au refinancement de leur infrastructure jusqu'au 1er octobre 2012.
+3. En dérogation à l'article 92i, le fournisseur de prestations verse une compensation au canton si la
+prestation de formation et de perfectionnement qu'il a assurée
+a
+
+est inférieure de plus de 70 pour cent à la prestation de formation et de
+perfectionnement selon l'article 92f, alinéa 1, en 2012;
+
+b
+
+est inférieure de plus de 40 pour cent à la prestation de formation et de
+perfectionnement selon l'article 92f, alinéa 1, en 2013;
+
+c
+
+est inférieure de plus de 25 pour cent à la prestation de formation et de
+perfectionnement selon l'article 92f, alinéa 1, en 2014.

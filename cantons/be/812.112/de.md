@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "812.112"
 title: "Spitalversorgungsverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/105407/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/105431/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20136"
 format: "pdf"
 ---
@@ -65,17 +65,9 @@ Rettungsleistungen, die Krankenversicherer und die Personalverbände.
 
 oder seine Aufgabe ändert oder aufgibt, ist ihm eine angemessene Frist für den Vollzug einzuräumen.
 Art. 3
-Spitalliste
-1 Die Spitalliste umfasst alle Leistungserbringer, die zur Versorgung der Bevölkerung mit Spitalleistungen
-
-erforderlich sind, unabhängig vom Abschluss eines Leistungsvertrags mit dem Kanton zur Erbringung von
-Spitalleistungen.
-2 Sie stützt sich auf die Bestimmungen der eidgenössischen Krankenversicherungsgesetzgebung und auf
-
-die Versorgungsplanung.
+... [Aufgehoben am 2. 11. 2011]
 Art. 4
 Spital- versorgungskommission
-
 1. Zusammensetzung
 1 Die Spitalversorgungskommission besteht aus 20 bis 25 stimmberechtigten Mitgliedern.
 2 Sie wird durch die Gesundheits- und Fürsorgedirektorin oder den Gesundheits- und Fürsorgedirektor
@@ -135,11 +127,11 @@ Kommission auf Antrag der Gesundheits- und Fürsorgedirektion für eine Amtsdaue
 
 Art. 11
 3. Aufgaben
-
 Die Kommission Psychiatrie nimmt Stellung zu Fragen der Psychiatrieversorgung, insbesondere
 betreffend gesamtschweizerische und internationale Entwicklungen, Versorgungsplanung,
 Investitionsplanung sowie Modellversuche.
 Art. 12
+
 4. Organisation und Entschädigung
 1 Das Spitalamt führt das Sekretariat. [Fassung vom 21. 1. 2009]
 2 Die Artikel 7 Absätze 2 und 3 sowie Artikel 8 gelten sinngemäss.
@@ -181,15 +173,13 @@ Der Regierungsrat schliesst mit einer geeigneten Person oder Institution einen L
 Führung einer Ombudsstelle für das Spitalwesen ab.
 Art. 19
 2. Personenkreis
-1 Patientinnen und Patienten der Erbringer von Spitalleistungen, mit denen der Kanton einen
+1 Patientinnen und Patienten von Listenspitälern und Listengeburtshäusern können sich im Fall einer
 
-Leistungsvertrag abgeschlossen hat, können sich im Fall einer Beanstandung schriftlich oder mündlich an
-die Ombudsstelle wenden.
+Beanstandung schriftlich oder mündlich an die Ombudsstelle wenden. [Fassung vom 2. 11. 2011]
 2 Bei Personen, die ihre Rechte nicht selber wahrnehmen können, steht das Recht gemäss Absatz 1 den
 
 ihnen nahe stehenden Personen oder der mit ihrer gesetzlichen Vertretung betrauten Person zu.
 Art. 20
-
 3. Aufgaben
 1 Die Ombudsstelle vermittelt zwischen den Beteiligten, schlägt einvernehmliche Lösungen vor und
 
@@ -221,7 +211,9 @@ c
 2.1 Leistungsverträge
 Art. 22
 Leistungsvertrag
-Der Kanton kann einen Leistungsvertrag zur Erbringung von Spitalleistungen abschliessen mit
+Der Kanton kann einen Leistungsvertrag zur Erbringung von Leistungen abschliessen mit [Fassung vom 2.
+11. 2011]
+
 a
 
 den Universitätsspitälern, den Regionalen Spitalzentren, dem Hôpital du Jura bernois und den
@@ -229,42 +221,13 @@ kantonalen psychiatrischen Kliniken,
 
 b
 
-weiteren inner- und ausserkantonalen Leistungserbringern, die zur Gewährleistung der
-Versorgungssicherheit erforderlich und vom Regierungsrat durch Beschluss bezeichnet worden
-sind.
+weiteren inner- und ausserkantonalen Listenspitälern und Listengeburtshäusern. [Fassung vom 2.
+11. 2011]
 
-Art. 23
+Art. 23 [Fassung vom 2. 11. 2011]
 Leistungserbringung
-1 Die Erbringer von Spitalleistungen, die einen Leistungsvertrag mit dem Kanton abgeschlossen haben,
-
-stellen grundsätzlich folgende Leistungen bereit:
-a
-
-medizinische, pflegerische, therapeutische und medizinisch-technische Leistungen für
-Patientinnen und Patienten des stationären Bereichs,
-
-b
-
-Unterkunft und Verpflegung,
-
-c
-
-die Dienst- und Aufnahmebereitschaft während 24 Stunden am Tag,
-
-d
-
-die Spitalseelsorge,
-
-e
-
-den Sozialdienst des Spitals,
-
-f
-
-die praktische Ausbildung in den Gesundheitsberufen gemäss Anhang.
-
-2 Im Leistungsvertrag können zusätzliche Leistungen vereinbart werden, insbesondere
-
+Im Leistungsvertrag können Leistungen vereinbart werden, die nicht im Tarif gemäss Artikel 49a KVG
+enthalten sind, insbesondere
 a
 
 Vorhalteleistungen nach Artikel 30 Absatz 3 Buchstabe b SpVG,
@@ -272,7 +235,7 @@ Vorhalteleistungen nach Artikel 30 Absatz 3 Buchstabe b SpVG,
 b
 
 medizinische, pflegerische, therapeutische oder medizinisch-technische Leistungen für
-Patientinnen und Patienten des teilstationären und ambulanten Bereichs,
+Patientinnen und Patienten des ambulanten Bereichs,
 
 c
 
@@ -280,14 +243,9 @@ pädagogische Leistungen,
 
 d
 
-Weiterbildung in den Gesundheitsberufen gemäss Anhang,
-
-e
-
 die Schwangerschaftsberatung.
 
 Art. 24
-
 Qualitätssicherung
 1 Im Rahmenleistungsvertrag werden festgelegt:
 
@@ -304,29 +262,11 @@ die Qualitätsmessungen, die der Leistungserbringer durchführt.
 
 Fürsorgedirektion zur Verfügung zu halten.
 Art. 25
-Praktische Ausbildung
-1 Der Kanton kann mit allen Erbringern von Spitalleistungen einen Vertrag zur Erbringung von
-
-Ausbildungsleistungen abschliessen.
-2 Der Rahmenleistungsvertrag umschreibt, welche Anzahl Ausbildungsplätze für die praktische
-
-Ausbildung in den Gesundheitsberufen gemäss den Buchstaben a bis c des Anhangs auf den
-Leistungserbringer entfallen und welche qualitativen Anforderungen der Leistungserbringer zu erfüllen hat.
-3 Die Anzahl Ausbildungsplätze richtet sich nach dem voraussichtlichen Bedarf des Leistungserbringers
-
-an ausgebildeten Fachkräften der entsprechenden Berufsgruppe.
-4 Der Jahresleistungsvertrag legt die konkrete Anzahl Ausbildungsplätze fest, welche der
-
-Leistungserbringer für die einzelnen Ausbildungen bereitzustellen hat.
+... [Aufgehoben am 2. 11. 2011]
 Art. 26
-Weiterbildung
-1 Die Gesundheits- und Fürsorgedirektion gilt den Leistungserbringern unter den Voraussetzungen von
-
-Artikel 33 SpVG die Kosten für Weiterbildungen des Personals ab.
-2 Die Anzahl Weiterbildungen gemäss Buchstabe d des Anhangs und der pro Weiterbildung finanzierte
-
-Betrag werden im Jahresleistungsvertrag vereinbart.
+... [Aufgehoben am 2. 11. 2011]
 Art. 27
+
 Personalrechtliche Voraussetzungen
 1 Der Erbringer von Spitalleistungen muss vor Abschluss des Jahresleistungsvertrags nachweisen, dass
 
@@ -357,98 +297,34 @@ Regierungsrat Pflicht und Umfang der Leistungserbringung durch Verfügung festle
 Weise genehmigt, als er dem Vertrag zugrunde gelegt wurde, werden Nachverhandlungen geführt. Bei
 deren Scheitern kann der Regierungsrat Pflicht und Umfang der Leistungserbringung durch Verfügung
 festlegen.
-
 2.2 Finanzierung
 2.2.1 Allgemeine Bestimmungen
-Art. 30
+Art. 30 [Fassung vom 2. 11. 2011]
 Grundsatz
-1 Spital- und Ausbildungsleistungen nach den Bestimmungen des SpVG und dieser Verordnung werden
-
-nur abgegolten, wenn ein Leistungserbringer einen Leistungsvertrag mit dem Kanton abgeschlossen hat.
-2 Der Kanton entrichtet den Leistungserbringern
-
-a
-
-eine Abgeltung für die vereinbarten Leistungen,
-
-b
-
-eine leistungsbezogene Investitionsabgeltung,
-
-c
-
-eine projektbezogene Investitionsabgeltung.
-
+Sind Leistungen nicht im Tarif gemäss Artikel 49a KVG enthalten, entrichtet der Kanton nur dann eine
+Abgeltung, wenn der Leistungserbringer einen Leistungsvertrag mit der Gesundheits- und
+Fürsorgedirektion abgeschlossen hat.
 Art. 31
 Anwendbares Recht
-1 Die Abgeltung der vereinbarten Leistungen und der Investitionen erfolgt nach den Bestimmungen der
+1 Die Abgeltung der vereinbarten Leistungen [Fassung vom 2. 11. 2011] erfolgt nach den Bestimmungen
 
-eidgenössischen Sozialversicherungsgesetzgebung und der Spitalversorgungsgesetzgebung.
-2 Die Erbringer von Spitalleistungen erfassen die vereinbarten Leistungen und ermitteln deren Kosten
+der eidgenössischen Sozialversicherungsgesetzgebung und der Spitalversorgungsgesetzgebung.
+2 Die Erbringer von Spitalleistungen erfassen die erbrachten Leistungen und ermitteln deren Kosten nach
 
-nach den Vorschriften der eidgenössischen Krankenversicherungsgesetzgebung.
-3 Die Gesundheits- und Fürsorgedirektion kann ergänzende Weisungen erlassen betreffend die
+den Vorschriften der eidgenössischen Sozialversicherungsgesetzgebung und der
+Spitalversorgungsgesetzgebung. [Fassung vom 2. 11. 2011]
+3 und 4 ... [Aufgehoben am 2. 11. 2011]
 
-Buchführung und die Rechnungslegung der Leistungserbringer zum Zweck der Berichterstattung über die
-Leistungserbringung, insbesondere über die Führung der Finanzbuchhaltung, der Kosten- und
-Leistungsrechnung, der Anlagenbuchhaltung sowie über die Abschreibungssätze für die Investitionen.
-4 Der Begriff der Investition richtet sich nach der eidgenössischen Verordnung vom 3. Juli 2002 über die
-
-Kostenermittlung und die Leistungserfassung durch Spitäler und Pflegeheime in der Krankenversicherung
-(VKL [SR 832.104]).
 Art. 32
 Kantonale Leistungserbringer
 Die Bestimmungen dieser Verordnung betreffend die Finanzierung von Leistungen und Investitionen sind
 für kantonale Leistungserbringer sinngemäss zu berücksichtigen, soweit es die Kantonale Gesetzgebung
 über die Steuerung der Finanzen und Leistungen zulässt.
 2.2.2 Abgeltung der Leistungen
-Art. 33
-Stationärer Bereich
-1. Grundsatz
-1 Der Kanton vergütet den Leistungserbringern die vereinbarten Leistungen im stationären Bereich auf der
-
-Grundlage einer im Voraus festgelegten Fallpauschale und der voraussichtlichen Anzahl
-Behandlungsfälle.
-2 Er leistet die Abgeltung an die Leistungserbringer unter Abzug der Erträge, auf die die
-
-Leistungserbringer gegenüber Dritten Anspruch haben.
-3 Bei einer Über- oder Unterschreitung der vereinbarten Anzahl Fälle berücksichtigt der Kanton
-
-ausschliesslich die variablen Kosten der Leistungserbringung.
-4 Die Abgeltung der Leistungen wird im Einzelnen im Jahresleistungsvertrag vereinbart.
-
-Art. 34
-2. Fallpauschalen
-1 Die Fallpauschalen werden aufgrund der durchschnittlichen Kosten der vergangenen Jahre pro Fall,
-
-zusätzlicher absehbarer Kostenfaktoren sowie der vom Grossen Rat bereit gestellten finanziellen Mittel
-berechnet.
-2 Sie umfassen den Aufwand für die Leistungen nach Artikel 23 Absatz 1 Buchstaben a bis e.
-3 Die Höhe der Fallpauschalen wird für die Leistungen der Universitätsspitäler und für diejenigen der
-
-übrigen Leistungserbringer getrennt berechnet.
-4 Die Fallpauschalen werden in der Regel nach der im Jahresleistungsvertrag bezeichneten Fassung des
-
-Diagnose bezogenen Fallgruppierungssystems All Patient Diagnosis Related Groups (AP-DRG Schweiz)
-festgelegt.
-Art. 35
-3. Andere Abgeltungssysteme
-Im Rahmenleistungsvertrag können andere leistungsbezogene Abgeltungssysteme festgelegt werden,
-insbesondere für die Psychiatrie und die Rehabilitation oder für ausserkantonale Leistungserbringer.
-Art. 36
-Vorhalteleistung
-Eine Leistungsbereitschaft wird als Vorhalteleistung mit separaten Beiträgen abgegolten, wenn sie im
-Leistungsvertrag als solche vereinbart ist.
-Art. 37
-Ausbildung
-1 Die Leistungen für die praktische Ausbildung, welche die Leistungserbringer in den Gesundheitsberufen
-
-gemäss den Buchstaben a bis c des Anhangs erbringen, werden mit besonderen pauschalen Beiträgen
-abgegolten.
-2 Die Gesundheits- und Fürsorgedirektion legt die Höhe der Pauschalabgeltung pro Ausbildung auf der
-
-Grundlage der ungedeckten Kosten der Ausbildungsleistungen fest.
+Art. 33 bis Art. 37
+... [Aufgehoben am 2. 11. 2011]
 Art. 38
+
 Ambulanter und teilstationärer Bereich
 1 Die Leistungen im ambulanten und teilstationären Bereich, einschliesslich der Kosten für die
 
@@ -458,10 +334,7 @@ Kostenträger abzugelten.
 
 Regelung vorsehen.
 Art. 39
-Ausserkantonale Patientinnen und Patienten
-Die Leistungen für die Behandlung von ausserkantonalen Patientinnen und Patienten, einschliesslich der
-Kosten für die Anlagenutzung, sind vollumfänglich durch die betroffene Person oder durch dritte
-Kostenträger abzugelten.
+... [Aufgehoben am 2. 11. 2011]
 Art. 40
 Weitere Leistungen
 1 Leistungen, die sich nicht auf den Aufenthalt und die Behandlung der Patientinnen und Patienten durch
@@ -488,201 +361,15 @@ werden nicht abgegolten.
 Art. 43
 Abrechnung
 Die zuständige Stelle der Gesundheits- und Fürsorgedirektion verfügt die Endabrechnung im Folgejahr.
-2.2.3 Leistungsbezogene Investitionsabgeltung
-Art. 44
-Grundsatz
-1 Der Kanton entrichtet den Leistungserbringern jährlich eine leistungsbezogene Investitionsabgeltung in
-
-der Form einer zweckgebundenen Investitionspauschale.
-2 Die Gesundheits- und Fürsorgedirektion legt die Höhe der Investitionspauschale als prozentualen Anteil
-
-des jährlichen Nettobetriebsaufwandes fest. [Fassung vom 28. 10. 2009]
-3 Der Nettobetriebsaufwand wird gemäss Artikel 44a berechnet. [Fassung vom 28. 10. 2009]
-4 Mit der Investitionspauschale finanzieren die Leistungserbringer Investitionen mit Kosten von weniger
-
-als 500 000 Franken. Für das Inselspital beträgt der massgebliche Höchstbetrag weniger als 2 Millionen
-Franken. [Entspricht dem bisherigen Absatz 3]
-Art. 44a [Eingefügt am 28. 10. 2009]
-Berechnung des Nettobetriebsaufwandes
-1 Sofern der Kanton dem Leistungserbringer die Abgeltung für die Behandlung und den Aufenthalt von
-
-Patientinnen und Patienten auf der Basis eines Fallgruppierungssystems entrichtet, gilt als
-Nettobetriebsaufwand die Summe der gewichteten Austritte multipliziert mit dem Basispreis.
-2 Sofern der Kanton dem Leistungserbringer die Abgeltung für die Behandlung und den Aufenthalt von
-
-Patientinnen und Patienten auf der Basis eines Abgeltungssystems nach Artikel 35 entrichtet, gilt als
-Nettobetriebsaufwand die Summe der Pflegetage multipliziert mit der Tagespauschale.
-3 Die Tagespauschale wird sinngemäss nach Artikel 34 Absätze 1 bis 3 berechnet.
-
-Art. 45
-Verwendungszweck
-1 Die leistungsbezogene Investitionsabgeltung dient der Finanzierung von Anlagenutzungskosten
-
-[Fassung vom 28. 10. 2009]
-
-a
-
-der Ersatzanschaffungen und Erneuerungen medizinischer und technischer Einrichtungen,
-
-b
-
-der Neuanschaffungen, soweit sie zur Erfüllung der Aufgaben gemäss Rahmenleistungsvertrag
-erforderlich sind.
-
-2 Die Leistungserbringer erstatten der zuständigen Stelle der Gesundheits- und Fürsorgedirektion im
-
-Rahmen der Rechnungslegung jährlich Bericht über die Verwendung der leistungsbezogenen
-Investitionsabgeltung.
-3 Investitionsvorhaben, die nicht der Erfüllung des Leistungsvertrags nach der
-
-Spitalversorgungsgesetzgebung dienen, werden nicht abgegolten.
-4 Wird die leistungsbezogene Investitionsabgeltung zweckwidrig verwendet, so ist der entsprechende
-
-Betrag rückzuerstatten.
-Art. 46
-Investitionsanteile von Erträgen
-Investitionsanteile von Erträgen, die der Leistungserbringer für die von ihm erbrachten Leistungen erzielt
-hat, sind für die Finanzierung der Investitionen zu verwenden.
-2.2.4 Projektbezogene Investitionsabgeltung
-Art. 47
-
-Grundsatz
-Für Investitionsvorhaben mit voraussichtlichen Gesamtkosten von mindestens 500 000 Franken bzw. für
-das Inselspital von mindestens 2 Millionen Franken können den Leistungserbringern separate,
-projektbezogene Investitionsabgeltungen gewährt werden.
-Art. 48
-Fonds für Spitalinvestitionen
-Die projektbezogene Investitionsabgeltung durch den Kanton erfolgt aus dem Fonds für
-Spitalinvestitionen.
-Art. 49
-Investitionsplanung des Leistungserbringers
-1 Die Leistungserbringer führen eine Investitionsplanung für die von ihnen beabsichtigten
-
-Investitionsvorhaben mit voraussichtlichen Gesamtkosten von mindestens 500 000 Franken bzw. für das
-Inselspital von mindestens 2 Millionen Franken.
-2 Die Investitionsplanung umfasst für jedes Investitionsvorhaben eine Kurzbeschreibung, eine
-
-Kostenschätzung, die vorgesehene Finanzierungsart sowie den beabsichtigten Realisierungszeitpunkt.
-3 Sie umfasst das Voranschlagsjahr und die sieben darauf folgenden Kalenderjahre. Sie wird jährlich
-
-aktualisiert und der zuständigen Stelle der Gesundheits- und Fürsorgedirektion zur Kenntnisnahme
-zugestellt.
-Art. 50
-Investitionsfinanzplanung des Kantons
-1 Die Gesundheits- und Fürsorgedirektion führt eine Investitionsfinanzplanung für die Investitionsvorhaben
-
-der Leistungserbringer, für die projektbezogene Investitionsabgeltungen beantragt worden sind.
-2 Die Investitionsfinanzplanung umfasst das Voranschlagsjahr und die sieben darauf folgenden
-
-Kalenderjahre. Sie wird jährlich aktualisiert.
-3 Investitionsvorhaben mit projektbezogener Investitionsabgeltung werden entsprechend den verfügbaren
-
-finanziellen Mitteln des Kantons in die Investitionsfinanzplanung aufgenommen, sofern das
-Investitionsvorhaben der Investitionsplanung des Leistungserbringers sowie der Versorgungsplanung des
-Regierungsrates entspricht.
-4 Die Gesundheits- und Fürsorgedirektion plant die Zuteilung der verfügbaren finanziellen Mittel unter
-
-Einbezug der Bau-, Verkehrs- und Energiedirektion aufgrund der langfristigen strategischen Vorgaben der
-Versorgungsplanung und der betrieblichen Erfordernisse der Leistungserbringer.
-Art. 51
-Eigene Mittel des Leistungserbringers
-Der Leistungserbringer hat für die Investitionsvorhaben, für die er eine projektbezogene
-Investitionsabgeltung beantragt, einen Anteil an eigenen finanziellen Mitteln von mindestens 500 000
-Franken bzw. das Inselspital von mindestens 2 Millionen Franken einzusetzen.
-Art. 52
-Bewilligung der Investitionsabgeltung
-1 Die Investitionsvorhaben gemäss Artikel 47 bedürfen einer Bewilligung des für die Ausgabe zuständigen
-
-Organs.
-2 Die Bewilligungserteilung setzt insbesondere voraus, dass
-
-a
-
-das Investitionsvorhaben der Investitionsplanung des Leistungserbringers sowie der
-Versorgungsplanung und der Investitionsfinanzplanung der Gesundheits- und Fürsorgedirektion
-entspricht und
-
-b
-
-der Kanton über hinreichende finanzielle Mittel verfügt.
-
-3 Auf die Voraussetzung von Absatz 2 Buchstabe a kann ausnahmsweise verzichtet werden, wenn die
-
-Investition dringlich, unvermeidbar und unvorhersehbar ist.
-4 Ohne vorgängige Bewilligung entfällt der Anspruch auf Kostenübernahme durch den Kanton.
-
-Art. 53
-Gesuch um Bewilligung der Investitionsabgeltung
-Die Gesuchstellerin oder der Gesuchsteller hat der zuständigen Stelle der Gesundheits- und
-Fürsorgedirektion sämtliche Unterlagen einzureichen, die für die Beurteilung des Investitionsvorhabens
-und der Investitionsabgeltung erforderlich sind.
-Art. 54
-Bemessung der Investitionsabgeltung
-1. Grundsatz
-1 Die Abgrenzung mehrerer Investitionsvorhaben eines Leistungserbringers erfolgt nach den
-
-Bestimmungen der Gesetzgebung über die Steuerung von Finanzen und Leistungen betreffend die Arten
-von Ausgaben.
-2 Für die Bemessung der projektbezogenen Investitionsabgeltung werden Landerwerbs-, Bau- und
-
-Einrichtungskosten gemäss den nachfolgenden Bestimmungen berücksichtigt.
-Art. 55
-2. Landerwerbskosten
-Als Landerwerbskosten gelten der Grundstückspreis sowie Nebenkosten wie Schätzungs-,
-Vermarchungs- und Verschreibungskosten.
-Art. 56
-3. Baukosten
-Als Baukosten gelten dem Leistungserbringer entstehende Kosten
-a
-
-für die Planungs- und Projektierungsarbeiten,
-
-b
-
-für die Ausführung der Bauten und die wesentlichen Gebäudeerneuerungen, einschliesslich
-Planungshonorare, Werkanschlüsse, Verkehrswege auf dem Grundstück des
-Leistungserbringers, von den zuständigen Zivilschutzbehörden vorgeschriebene
-Zivilschutzräume und angemessene Umgebungsarbeiten,
-
-c
-
-für angemessene künstlerische Ausschmückungen, Studienreisen, Gutachten, Aufrichte- und
-Einweihungsfeiern, Denkschriften und andere mit dem Bau in Zusammenhang stehende
-Ausgaben, entsprechend dem Gebäudezweck und den konkreten Verhältnissen bis höchstens
-zwei Promille der Bausumme.
-
-Art. 57
-4. Einrichtungskosten
-Als Einrichtungskosten gelten dem Leistungserbringer entstehende Kosten
-a
-
-für die erstmalige Ausrüstung eines Spitalneubaus oder einer neuen Spitalabteilung mit dem
-nötigen festen und beweglichen Inventar,
-
-b
-
-für spätere zusätzliche Anschaffungen, die infolge neuer vereinbarter Leistungen nötig werden,
-
-c
-
-für die Erneuerung medizinischer und technischer Einrichtungen.
-
+2.2.3 ... [Aufgehoben am 2. 11. 2011]
+Art. 44 bis Art. 46
+... [Aufgehoben am 2. 11. 2011]
+2.2.4 Investitionsabgeltung [Titel Fassung vom 2. 11. 2011]
+Art. 47 bis Art. 57
+... [Aufgehoben am 2. 11. 2011]
 Art. 58
 Vorläufige Festsetzung der Abgeltung und Auszahlung
-1 Das für die Bewilligung der Ausgabe zuständige Organ legt fest
-
-a
-
-die höchstzulässigen anrechenbaren Kosten definitiv,
-
-b
-
-die Höhe der Investitionsabgeltung vorläufig,
-
-c
-
-die Zahlungsmodalitäten.
-
+1 ... [Aufgehoben am 2. 11. 2011]
 2 Die zuständige Stelle der Gesundheits- und Fürsorgedirektion leistet im Rahmen der festgelegten
 
 höchstzulässigen anrechenbaren Kosten und nach Massgabe der ausgeführten Investitionen Vorschüsse
@@ -767,6 +454,7 @@ Berechnung der Aufwandsentschädigung
 
 stationären Bereich des Leistungserbringers verursacht wird, ist auf der Grundlage der Kosten- und
 Leistungsrechnung zu ermitteln und vollumfänglich abzugelten.
+
 2 An Stelle der Aufwandsentschädigung gemäss Absatz 1 kann der Leistungserbringer eine
 
 Pauschalabgabe erheben. Sie beträgt
@@ -835,9 +523,9 @@ zeitlichen oder finanziellen Ausgleich der Arbeitszeit, die über die Arbeitszei
 Personalrecht hinausgeht.
 Art. 70
 Berufliche Vorsorge
-
 Der Leistungserbringer darf zu Lasten der Betriebsrechnung keine Arbeitgeberbeiträge an die berufliche
 Vorsorge von Ärztinnen und Ärzten für die Honorare und Zulagen aus privatärztlicher Tätigkeit entrichten,
+
 soweit diese zusammen mit dem Grundlohn den koordinierten Lohn gemäss dem Bundesgesetz vom 25.
 Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG [SR 831.40])
 übersteigen.
@@ -946,6 +634,66 @@ Professorinnen oder Professoren nicht bereits abschliessend geregelt sind, höre
 die Universitätsleitung, die Gesundheits- und Fürsorgedirektion sowie die Erziehungsdirektion an, bevor
 sie Leitungsfunktionen in Organisationseinheiten gemäss Anhang 2 der Verordnung vom 27. Mai 1998
 über die Universität (Universitätsverordnung, UniV [BSG 436.111.1]) übertragen.
+2.5 Infrastruktur [Eingefügt am 2. 11. 2011]
+Art. 77a [Eingefügt am 2. 11. 2011]
+Lebenszyklusmanagement
+1 Das Lebenszyklusmanagement umfasst die gesamte Infrastruktur, die die Listenspitäler und
+
+Listengeburtshäuser mit dem Investitionsanteil aus dem Tarif gemäss Artikel 49a KVG finanzieren.
+2 Die Infrastruktur setzt sich insbesondere zusammen aus
+
+a
+
+Gebäuden,
+
+b
+
+Medizintechnik,
+
+c
+
+Informatik,
+
+d
+
+Mobiliar.
+
+3 Grundlage des Lebenszyklusmanagements bildet der Spitalbaukostenplan Schweizer Norm 506 504 der
+
+Schweizerischen Zentralstelle für Baurationalisierung (Ausgabe 2003).
+Art. 77b [Eingefügt am 2. 11. 2011]
+Daten des Lebenszyklusmanagements
+Der Regierungsrat legt die Daten, die das Lebenszyklusmanagement enthalten muss und dem Spitalamt
+mitzuteilen sind, durch separate Verordnung fest.
+Art. 77c [Eingefügt am 2. 11. 2011]
+Auswertung
+1 Das Spitalamt wertet die von den Listenspitälern und Listengeburtshäusern erhaltenen Daten aus.
+2 Die Gesundheits- und Fürsorgedirektion fasst ihre Erkenntnisse aus der Auswertung in einem Bericht
+
+zusammen.
+3 Sie bringt diesen Bericht dem Regierungsrat zur Kenntnis, veröffentlicht ihn und pflegt auf dessen
+
+Grundlage mit den einzelnen Listenspitälern und Listengeburtshäusern den Dialog, damit diese ihre
+
+Investitionsstrategie gegebenenfalls anpassen.
+2.6 Rechnungslegung [Eingefügt am 2. 11. 2011]
+Art. 77d [Eingefügt am 2. 11. 2011]
+Die im Kanton Bern gelegenen Listenspitäler und Listengeburtshäuser wenden einen der folgenden
+Rechnungslegungsstandards an:
+a
+
+Swiss General Accepted Accounting Principles (Swiss GAAP FER) der Stiftung für
+Fachempfehlungen zur Rechnungslegung,
+
+b
+
+International Financial Reporting Standards (IFRS) des International Accounting Standards Board
+(IASB).
+
+2.7 Kostenrechnung [Eingefügt am 2. 11. 2011]
+Art. 77e [Eingefügt am 2. 11. 2011]
+Die im Kanton Bern gelegenen Listenspitäler erstellen ihre Kostenrechnung auf der Grundlage der
+Revision der Kosten- und Leistungsrechnung (Rekole® ) des Verbands H+ die Spitäler der Schweiz.
 3. Rettungswesen
 3.1 Leistungserbringer und Leistungsverträge
 Art. 78
@@ -1001,6 +749,7 @@ Bevölkerung mit Rettungsleistungen erforderlich ist.
 
 oder Dienstarzt erforderlich ist.
 Art. 81
+
 Leistungsverträge
 Die Artikel 25 bis 29 gelten sinngemäss.
 3.2 Finanzierung
@@ -1049,16 +798,138 @@ von mindestens 50 000 Franken.
 
 Leistungsvertrag zur Erbringung von Rettungsleistungen abgeschlossen hat.
 Art. 88
-Fonds für Spitalinvestitionen
-Die Abgeltung der Investitionsvorhaben durch den Kanton erfolgt aus dem Fonds für Spitalinvestitionen.
+... [Aufgehoben am 2. 11. 2011]
 Art. 89
 Investitionsanteile von Erträgen
 Investitionsanteile von Erträgen, die der Leistungserbringer für die von ihm erbrachten Rettungsleistungen
+
 erzielt hat, sind für die Finanzierung der Investitionen von unter 50 000 Franken zu verwenden.
-Art. 90
+Art. 90 [Fassung vom 2. 11. 2011]
+Investitionsplanung des Leistungserbringers
+1 Die Investitionsplanung umfasst für jedes Investitionsvorhaben eine Kurzbeschreibung, eine
+
+Kostenschätzung, die vorgesehene Finanzierungsart sowie den beabsichtigten Realisierungszeitpunkt.
+2 Sie umfasst das Voranschlagsjahr und die sieben darauf folgenden Kalenderjahre. Sie wird jährlich
+
+aktualisiert und dem Spitalamt zur Kenntnisnahme zugestellt.
+Art. 90a [Eingefügt am 2. 11. 2011]
+Investitionsfinanzplanung des Kantons
+1 Die Gesundheits- und Fürsorgedirektion führt eine Investitionsfinanzplanung für die
+
+Investitionsvorhaben, für die die Leistungserbringer Investitionsabgeltungen beantragt haben.
+2 Die Investitionsfinanzplanung umfasst das Voranschlagsjahr und die sieben darauf folgenden
+
+Kalenderjahre. Sie wird jährlich aktualisiert.
+3 Investitionsvorhaben mit Investitionsabgeltung werden entsprechend den verfügbaren finanziellen
+
+Mitteln des Kantons in die Investitionsfinanzplanung aufgenommen, sofern das Investitionsvorhaben der
+Investitionsplanung des Leistungserbringers sowie der Versorgungsplanung des Regierungsrates
+entspricht.
+4 Die Gesundheits- und Fürsorgedirektion plant die Zuteilung der verfügbaren finanziellen Mittel aufgrund
+
+der langfristigen strategischen Vorgaben der Versorgungsplanung und der betrieblichen Erfordernisse der
+Leistungserbringer.
+Art. 90b [Eingefügt am 2. 11. 2011]
+Investitionsabgeltung
+1 Das Spitalamt gewährt Beiträge für Investitionsvorhaben der Leistungserbringer in Form einer
+
+Investitionsabgeltung.
+2 Die Investitionsabgeltung setzt insbesondere voraus, dass
+
+a
+
+das Investitionsvorhaben der Investitionsplanung des Leistungserbringers sowie der
+Versorgungsplanung und der Investitionsfinanzplanung der Gesundheits- und Fürsorgedirektion
+entspricht,
+
+b
+
+der Kanton über hinreichende finanzielle Mittel verfügt und
+
+c
+
+das für die Ausgabe zuständige Organ die Ausgabe für den Investitionsbeitrag bewilligt hat.
+
+3 Auf die Voraussetzung von Absatz 2 Buchstabe a kann ausnahmsweise verzichtet werden, wenn die
+
+Investition dringlich, unvermeidbar und unvorhersehbar ist.
+4 Die Investitionsabgeltung wird nicht gewährt, wenn der Leistungserbringer die Investition getätigt hat,
+
+bevor ihm das Spitalamt die Beitragsverfügung eröffnet hat.
+Art. 90c [Eingefügt am 2. 11. 2011]
+Gesuch um Gewährung der Investitionsabgeltung
+Die Gesuchstellerin oder der Gesuchsteller hat dem Spitalamt sämtliche Unterlagen einzureichen, die für
+die Beurteilung des Investitionsvorhabens und der Investitionsabgeltung erforderlich sind.
+Art. 90d [Eingefügt am 2. 11. 2011]
+Bemessung der Investitionsabgeltung
+1. Grundsatz
+1 Die Abgrenzung mehrerer Investitionsvorhaben eines Leistungserbringers erfolgt nach den
+
+Bestimmungen der Gesetzgebung über die Steuerung von Finanzen und Leistungen betreffend die Arten
+von Ausgaben.
+2 Für die Bemessung der Investitionsabgeltung werden Landerwerbs-, Bau- und Einrichtungskosten
+
+gemäss den nachfolgenden Bestimmungen berücksichtigt.
+Art. 90e [Eingefügt am 2. 11. 2011]
+
+2. Landerwerbskosten
+Als Landerwerbskosten gelten der Grundstückspreis sowie Nebenkosten wie Schätzungs-,
+Vermarchungs- und Verschreibungskosten.
+Art. 90f [Eingefügt am 2. 11. 2011]
+3. Baukosten
+Als Baukosten gelten dem Leistungserbringer entstehende Kosten
+a
+
+für die Planungs- und Projektierungsarbeiten,
+
+b
+
+für die Ausführung der Bauten und die wesentlichen Gebäudeerneuerungen, einschliesslich
+Planungshonorare, Werkanschlüsse, Verkehrswege auf dem Grundstück des
+Leistungserbringers, von den zuständigen Zivilschutzbehörden vorgeschriebene
+Zivilschutzräume und angemessene Umgebungsarbeiten,
+
+c
+
+für angemessene künstlerische Ausschmückungen, Studienreisen, Gutachten, Aufrichte- und
+Einweihungsfeiern, Denkschriften und andere mit dem Bau in Zusammenhang stehende
+Ausgaben, entsprechend dem Gebäudezweck und den konkreten Verhältnissen bis höchstens
+zwei Promille der Bausumme.
+
+Art. 90g [Eingefügt am 2. 11. 2011]
+4. Einrichtungskosten
+Als Einrichtungskosten gelten dem Leistungserbringer entstehende Kosten
+a
+
+für die erstmalige Ausrüstung mit dem nötigen festen und beweglichen Inventar,
+
+b
+
+für spätere zusätzliche Anschaffungen, die infolge neuer vereinbarter Leistungen nötig werden,
+
+c
+
+für die Erneuerung medizinischer und technischer Einrichtungen.
+
+Art. 90h [Eingefügt am 2. 11. 2011]
+Vorläufige Festsetzung der Abgeltung und Auszahlung
+Das Spitalamt legt fest
+a
+
+die höchstzulässigen anrechenbaren Kosten definitiv,
+
+b
+
+die Höhe der Investitionsabgeltung vorläufig,
+
+c
+
+die Zahlungsmodalitäten.
+
+Art. 90i [Eingefügt am 2. 11. 2011]
 Anwendbare Bestimmungen
-Betreffend die Finanzierung der Investitionen gelten die Artikel 49, 50, 52 bis 59, Artikel 60 Buchstaben a
-bis e, Artikel 61 und 62 sinngemäss.
+Betreffend Auszahlung, Endabrechnung und Rückerstattungspflicht gelten die Artikel 58 Absätze 2 bis 4,
+Artikel 59, Artikel 60 Buchstaben a bis e, Artikel 61 und 62 Buchstabe b sinngemäss.
 Art. 91
 Gemeinsame Beschaffung
 1 Mit der Bewilligung der Investitionsabgeltung kann den Leistungserbringern auferlegt werden, dass sie
@@ -1070,8 +941,113 @@ Investitionsgüter gemeinsam beschaffen.
 Art. 92
 Die Aufgaben und Zuständigkeiten der Gesundheits- und Fürsorgedirektion im Bevölkerungsschutz
 richten sich nach dem Kantonalen Bevölkerungsschutz- und Zivilschutzgesetz vom 24. Juni 2004 (KBZG
-[BSG 521.1]) ) und der kantonalen Verordnung vom 27. Oktober 2004 über den Bevölkerungsschutz
+[BSG 521.1]) und der kantonalen Verordnung vom 27. Oktober 2004 über den Bevölkerungsschutz
 (Kantonale Bevölkerungsschutzverordnung, BeV [BSG 521.10]).
+4a. Aus- und Weiterbildung [Eingefügt am 2. 11. 2011]
+Art. 92a [Eingefügt am 2. 11. 2011]
+
+Nichtuniversitäre Gesundheitsberufe
+Die Leistungserbringer beteiligen sich an der Aus- und Weiterbildung in den nichtuniversitären
+Gesundheitsberufen gemäss Anhang 1.
+Art. 92b [Eingefügt am 2. 11. 2011]
+Ausbildungspotenzial
+1 Das Ausbildungspotenzial wird für jede Aus- oder Weiterbildung einzeln als Standard festgelegt.
+2 Der Standard legt fest, wie viele Aus- oder Weiterbildungswochen ein Leistungserbringer pro
+
+Vollzeitstelle, die in seinem Betrieb im betreffenden Gesundheitsberuf besteht, pro Jahr erbringen muss.
+3 Anhang 2 enthält die Standards für die einzelnen Gesundheitsberufe.
+
+Art. 92c [Eingefügt am 2. 11. 2011]
+Gewichtung der Aus- und Weiterbildungen
+1 Die Gewichtung der Aus- und Weiterbildungen beachtet insbesondere den in der Versorgungsplanung
+
+erhobenen Bedarf an Aus- und Weiterbildungen.
+2 Anhang 3 enthält die Gewichtung der Aus- und Weiterbildungen.
+
+Art. 92d [Eingefügt am 2. 11. 2011]
+Abgeltung der einzelnen Aus- und Weiterbildungen
+1 Die Abgeltung an die Leistungserbringer für die einzelnen Aus- und Weiterbildungsplätze erfolgt in Form
+
+von Pauschalen.
+2 Sie entspricht dem Aus- und Weiterbildungsaufwand, den die in Aus- oder Weiterbildung stehende
+
+Person verursacht.
+3 Anhang 4 enthält die Abgeltungen für die einzelnen Aus- und Weiterbildungen.
+
+Art. 92e [Eingefügt am 2. 11. 2011]
+Aus- und Weiterbildungsleistung
+1. allgemein
+Das Spitalamt legt die Aus- und Weiterbildungsleistung des Leistungserbringers in Form von
+Ausbildungspunkten und in Form des Frankenbetrags fest.
+Art. 92f [Eingefügt am 2. 11. 2011]
+2. in Form von Aus- und Weiterbildungspunkten
+1 Die Aus- und Weiterbildungsleistung in Form von Aus- und Weiterbildungspunkten ergibt sich aus der
+
+Summe der Aus- und Weiterbildungspunkte gemäss Absatz 2.
+2 Die Aus- und Weiterbildungsleistung in Form von Ausbildungspunkten ergibt sich für die einzelne von
+
+einem Leistungserbringer erbrachten Aus- oder Weiterbildung aus der Multiplikation von
+a
+
+Anzahl Vollzeitstellen des Leistungserbringers im betreffenden Gesundheitsberuf,
+
+b
+
+Gewichtung gemäss Artikel 92c Absatz 2,
+
+c
+
+Standard gemäss Artikel 92b Absatz 3.
+
+Art. 92g [Eingefügt am 2. 11. 2011]
+3. in Form des Frankenbetrags
+1 Die Aus- und Weiterbildungsleistung in Form des Frankenbetrags ergibt sich aus der Summe der
+
+Frankenbeträge gemäss Absatz 2.
+2 Die Aus- und Weiterbildungsleistung in Form des Frankenbetrags ergibt sich für die einzelne von einem
+
+Leistungserbringer erbrachte Aus- oder Weiterbildung aus der Multiplikation von
+a
+
+Anzahl Vollzeitstellen des Leistungserbringers im betreffenden Gesundheitsberuf,
+
+b
+
+Abgeltung gemäss Artikel 92d Absatz 3,
+
+c
+
+Standard gemäss Artikel 92b Absatz 3.
+
+Art. 92h [Eingefügt am 2. 11. 2011]
+Abgeltung der Aus- und Weiterbildungsleistung
+1 Das Spitalamt entrichtet für die durch den Leistungserbringer erbrachte Aus- und Weiterbildungsleistung
+
+die Abgeltung gemäss Anhang 4 abzüglich der Vergütungen für die Aus- und Weiterbildungsleistung, die
+der Leistungserbringer gemäss KVG erhält.
+2 Liegt die Summe dieser Abgeltungen für die tatsächlich erbrachte Aus- und Weiterbildungsleistung unter
+
+der Summe, die der Leistungserbringer nach Artikel 92g Absatz 1 im betreffenden Rechnungsjahr erhalten
+hat, zahlt der Leistungserbringer die Differenz an das Spitalamt.
+3 Liegt die Summe dieser Abgeltungen für die tatsächlich erbrachte Aus- und Weiterbildungsleistung über
+
+der Summe, die der Leistungserbringer nach Artikel 92g Absatz 1 im betreffenden Rechnungsjahr erhalten
+hat, zahlt das Spitalamt die Differenz an den Leistungserbringer.
+Art. 92i [Eingefügt am 2. 11. 2011]
+Ausgleichszahlung
+1 Der Leistungserbringer hat eine Ausgleichzahlung an die Gesundheits- und Fürsorgedirektion zu leisten,
+
+wenn die erbrachte Aus- und Weiterbildungsleistung mehr als zehn Prozent unter der Aus- und
+Weiterbildungsleistung gemäss Artikel 92f Absatz 1 liegt.
+2 Die Höhe der Ausgleichszahlung entspricht der dreifachen Differenz nach Artikel 92h Absatz 2.
+3 Liegt die Abgeltung für die tatsächlich erbrachte Aus- und Weiterbildungsleistung über der Summe, die
+
+der Leistungserbringer nach Artikel 92g Absatz 1 im betreffenden Rechnungsjahr erhalten hat, entspricht
+die Ausgleichszahlung dem dreifachen Betrag, der sich aus der Multiplikation der prozentualen
+Abweichung zwischen verfügter und effektiv erbrachter Aus- und Weiterbildungsleistung mit der verfügten
+Abgeltung ergibt.
+4 Das Spitalamt legt die Ausgleichszahlung durch Verfügung fest.
+
 5. Aktiengesellschaften mit kantonaler Beteiligung zur Erbringung von Spital- und
 Rettungsleistungen
 Art. 93
@@ -1094,7 +1070,6 @@ Art. 95
 
 Bevölkerung mit Spital- und Rettungsleistungen vorrangig durch Leistungsverträge mit den Erbringern von
 Spital- und Rettungsleistungen gewährleistet.
-
 2 In der Eigentümerstrategie legt der Regierungsrat insbesondere fest, welche Anforderungen er als
 
 Aktionär stellt an
@@ -1184,6 +1159,7 @@ das Konzept zur Gewährleistung der erforderlichen Hygiene.
 
 Art. 101
 4. Notfallkonzept
+
 Das Notfallkonzept des Leistungserbringers gewährleistet in der Regel eine ärztliche
 Interventionsmöglichkeit innerhalb von höchstens 15 Minuten.
 Art. 102
@@ -1249,16 +1225,22 @@ Art. 107
 Meldepflicht
 Inhaberinnen und Inhaber von Betriebsbewilligungen haben dem Spitalamt [Fassung vom 20. 1. 2010] vor
 der Realisierung wesentliche Änderungen des Betriebskonzepts zu melden.
-6.3 Datenbekanntgabe, Datenschutz und Führung von Statistiken
+
+6.3 Datenlieferung und Datenschutz [Fassung vom 2. 11. 2011]
 Art. 108
-Datenbekanntgabe und Führung von Statistiken
+Datenlieferung [Fassung vom 2. 11. 2011]
 1 Wer Daten für den Vollzug der obligatorischen Bundesstatistiken im Bereich Spitalversorgung zuhanden
 
 des Bundes zur Verfügung stellen muss, hat diese Daten auch den zuständigen Stellen der Gesundheitsund Fürsorgedirektion zur Verfügung zu stellen, insbesondere die Daten für die Krankenhausstatistik, die
 medizinische Statistik und die Statistik der sozialmedizinischen Institutionen.
-2 Die zuständige Stelle der Gesundheits- und Fürsorgedirektion kann weitere Daten erheben, die für die
+2 Die Erbringer von Spitalleistungen und die Geburtshäuser liefern der zuständigen Stelle der
 
-Aufsichtstätigkeit und die Planung der Spitalversorgung und des Rettungswesens erforderlich sind.
+Gesundheits- und Fürsorgedirektion die Daten gemäss Anhang 5 und die Erbringer von
+Rettungsleistungen die Daten gemäss Anhang 6. [Fassung vom 2. 11. 2011]
+3 Das Spitalamt kann weitere Daten erheben, die für die Aufsichtstätigkeit erforderlich sind. Die Daten
+
+sind soweit zu anonymisieren, dass Rückschlüsse auf andere Personen als die Leistungserbringer
+ausgeschlossen sind. [Eingefügt am 2. 11. 2011]
 Art. 109
 Datenschutzgesetz
 Die Spitalversorgungskommission, die Kommission Psychiatrie, die Kommission Rettungswesen, die
@@ -1287,10 +1269,9 @@ beide Parteien zu unterzeichnen.
 Art. 116
 Inselvertrag
 Der Inselvertrag nach Artikel 73 wird bis spätestens nach Ablauf von zwei Jahren seit Inkrafttreten des
-SpVG abgeschlossen. Der Vertrag vom 21. Mai 1984 zwischen dem Kanton Bern und der Inselspital-
-
-Stiftung bleibt bis zum Inkrafttreten des neuen Vertrags in Kraft.
+SpVG abgeschlossen. Der Vertrag vom 21. Mai 1984 zwischen dem Kanton Bern und der InselspitalStiftung bleibt bis zum Inkrafttreten des neuen Vertrags in Kraft.
 Art. 117
+
 Investitionsgesuche
 Auf Investitionsgesuche im Bereich der Spitalversorgung und des Rettungswesens ist das Recht
 anwendbar, das zum Zeitpunkt der Bewilligung der Investitionsabgeltung durch das für die Bewilligung der
@@ -1346,8 +1327,8 @@ behalten ihre Gültigkeit nach Inkrafttreten dieser Verordnung für die in der B
 Art. 123
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
-
 1. Verordnung vom 29. November 2000 über die Organisation und die Aufgaben der Gesundheitsund Fürsorgedirektion (Organisationsverordnung GEF, OrV GEF [BSG 152.221.121]):
+
 2. Verordnung vom 27. Mai 1998 über die Universität (Universitätsverordnung, UniV [BSG
 436.111.1]):
 3. Verordnung vom 27. Oktober 2004 über den Bevölkerungsschutz (Kantonale
@@ -1384,29 +1365,28 @@ Bern, 30. November 2005
 Im Namen des Regierungsrates
 Der Präsident: Annoni
 Der Staatsschreiber: Nuspliger
-Anhang 1
-Gesundheitsberufe gemäss Artikel 2 Buchstabe f SpVG sind
+Anhang 1 [Fassung vom 2. 11. 2011]
+Zu Artikel 92a
+Gesundheitsberufe sind:
 a
 
-Berufliche Grundbildung:
-1. Pflegeassistentin und Pflegeassistent
-2. Fachangestellte Gesundheit und Fachangestellter Gesundheit
+Berufliche Grundbildung::
+1. Assistentin Gesundheit und Soziales EBA und Assistent Gesundheit und Soziales EBA
+2. Fachfrau Gesundheit FaGe und Fachmann Gesundheit FaGe
 
 b
 
 Höhere Berufsbildung (Höhere Fachschule):
-1. Pflegefachfrau Diplomniveau I und Pflegefachmann Diplomniveau I
-2. Diplomierte Pflegefachfrau HF und diplomierter Pflegefachmann HF
-3. Diplomierte Technische Operationsfachfrau HF und Technischer Operationsfachmann
-HF
-4. Diplomierte Rettungssanitäterin HF und diplomierter Rettungssanitäter HF
-5. Diplomierte Hebammen HF und diplomierter Entbindungspfleger HF (bis 2007)
-6. Diplomierte Biomedizinische Analytikerin HF und diplomierter Biomedizinische
+1. Diplomierte Pflegefachfrau HF und diplomierter Pflegefachmann HF
+2. Diplomierte Fachfrau Operationstechnik HF und diplomierter Fachmann
+Operationstechnik HF
+3. Diplomierte Rettungssanitäterin HF und diplomierter Rettungssanitäter HF
+4. Diplomierte Biomedizinische Analytikerin HF und diplomierter Biomedizinischer
 Analytiker HF
-7. Diplomierte Dentalhygienikerin HF und diplomierter Dentalhygieniker HF
-8. Diplomierte Fachfrau und diplomierter Fachmann in medizinisch-technischer Radiologie
-HF
-9. Diplomierte Ernährungsberaterin HF und diplomierter Ernährungsberater HF (bis 2007)
+5. Diplomierte Dentalhygienikerin HF und diplomierter Dentalhygieniker HF
+6. Diplomierte Fachfrau in medizinisch-technischer Radiologie HF und diplomierter
+Fachmann in medizinisch-technischer Radiologie HF
+7. Diplomierte Aktivierungsfachfrau HF und diplomierter Aktivierungsfachmann HF
 
 c
 
@@ -1414,19 +1394,726 @@ Fachhochschulbildung:
 1. Diplomierte Pflegefachfrau FH und diplomierter Pflegefachmann FH
 2. Diplomierte Physiotherapeutin FH und diplomierter Physiotherapeut FH
 3. Diplomierte Ergotherapeutin FH und diplomierter Ergotherapeut FH
-4. Diplomierte Hebammen FH und diplomierter Entbindungspfleger FH (ab 2007)
-5. Diplomierte Ernährungsberaterin FH und diplomierter Ernährungsberater FH (ab 2007)
+4. Diplomierte Hebamme FH und diplomierter Entbindungspfleger FH
+5. Diplomierte Ernährungsberaterin FH und diplomierter Ernährungsberater FH
 
 d
 
 Weiterbildungen:
-1. Intensivpflege
-2. Anästhesiepflege
-3. Operationspflege
-4. Gesundheitsschwester und Gesundheitspfleger
-5. Höhere Fachausbildung Stufen 1 und 2
+1. Diplomierte Expertin Intensivpflege Erwachsene NDS HF und diplomierter Experte
+Intensivpflege Erwachsene NDS HF
+2. Diplomierte Expertin Intensivpflege Pädiatrie NDS HF und diplomierter Experte
+Intensivpflege Pädiatrie NDS HF
+3. Diplomierte Expertin Anästhesiepflege NDS HF und diplomierter Experte
+Anästhesiepflege NDS HF
+4. Diplomierte Expertin Notfallpflege NDS HF und diplomierter Experte NDS HF
+5. Diplomierte Gesundheitsschwester und diplomierter Gesundheitspfleger (NDS HF
+Pflege, Gesundheitsförderung und Prävention)
+6. Diplomierte Pflegefachfrau Pflegeberatung und diplomierter Pflegefachmann
+Pflegeberatung (NDS HF Pflegeberatung)
+7. Psychische Gesundheit in der Gesellschaft (Certificate of Advanced Studies CAS)
+8. Psychische Gesundheit (Diploma of advanced Studies DAS)
+9. Master of Advanced Studies (MAS) in Mental Health
 
-Anhang 2
+Anhang 2 [Fassung vom 2. 11. 2011]
+Zu Artikel 92b Absatz 3
+Für die einzelnen Gesundheitsberufe gemäss Anhang 1 gilt folgender Standard:
+Beruf oder Berufsgruppe
+
+Standard in Anzahl Wochen
+
+Berufsgruppe Pflege und Betreuung, umfassend
+die Berufe
+–
+
+Assistentin und Assistent Gesundheit und
+Soziales EBA
+
+–
+
+Fachfrau und Fachmann Gesundheit
+(FaGe)
+
+–
+
+Diplomierte Pflegefachfrau HF und
+diplomierter Pflegefachmann HF
+
+–
+
+Diplomierte Pflegefachfrau FH und
+diplomierter Pflegefachmann FH
+
+11.9 (Listenspitäler)
+7.9 (Psychiatrie)
+7.9 (Rehabilitationskliniken)
+
+Diplomierte Fachfrau Operationstechnik HF und
+diplomierter Fachmann Operationstechnik HF
+
+9.3
+
+Diplomierte Rettungssanitäterin HF und
+diplomierter Rettungssanitäter HF
+
+9.0
+
+Diplomierte Biomedizinische Analytikerin HF und
+diplomierter Biomedizinischer Analytiker HF
+
+4.1
+
+Diplomierte Fachfrau in medizinisch-technischer
+Radiologie HF und diplomierter Fachmann in
+medizinisch-technischer Radiologie HF
+
+6.0
+
+Diplomierte Physiotherapeutin FH und
+diplomierter Physiotherapeut FH
+
+4.9
+
+Diplomierte Ergotherapeutin FH und diplomierter
+Ergotherapeut FH
+
+6.3
+
+Diplomierte Hebamme FH und diplomierter
+Entbindungspfleger FH
+
+6.5
+
+Diplomierte Ernährungsberaterin FH und
+diplomierter Ernährungsberater FH
+
+16.0
+
+Anhang 3 [Fassung vom 2. 11. 2011]
+Zu Artikel 92c Absatz 2
+Die Aus- und Weiterbildungen in den Gesundheitsberufen gemäss Anhang 1 werden folgendermassen
+gewichtet:
+Ausbildungsgewicht
+Berufswahlvorbereitung
+Einblickstag Gesundheitsberufe
+Berufswahlpraktika Gesundheitsberufe
+
+1.0
+
+Berufliche Grundbildung
+Assistentin und Assistent Gesundheit und
+Soziales EBA
+
+1.0
+
+Fachfrau und Fachmann Gesundheit (FaGe)
+
+1.0
+
+Fachfrau und Fachmann Gesundheit mit Vorkurs
+Berufsmaturität
+
+1.0
+
+Fachfrau und Fachmann Gesundheit mit
+integrierter Berufsmaturität
+
+1.0
+
+Fachfrau und Fachmann Gesundheit Erwachsene 1.0
+(FaGe-E)
+Berufspraktikum Fachmittelschule FMS
+
+1.0
+
+Praktikum Fachmaturität Gesundheit
+
+1.0
+
+Höhere Berufsbildung
+Eignungspraktikum Höhere Fachschule Pflege
+
+1.0
+
+Diplomierte Pflegefachfrau HF und diplomierter
+Pflegefachmann HF
+
+1.0
+
+Diplomierte Pflegefachfrau HF und diplomierter
+Pflegefachmann HF (verkürzte Ausbildung)
+
+1.0
+
+Diplomierte Fachfrau Operationstechnik HF und
+diplomierter Fachmann Operationstechnik HF
+
+1.0
+
+Diplomierte Rettungssanitäterin HF und
+diplomierter Rettungssanitäter HF
+
+1.0
+
+Diplomierte Biomedizinische Analytikerin HF und
+diplomierter Biomedizinischer Analytiker HF
+
+1.0
+
+Diplomierte Dentalhygienikerin HF und
+diplomierter Dentalhygieniker HF
+
+1.0
+
+Diplomierte Fachfrau in medizinisch-technischer
+Radiologie HF und diplomierter Fachmann in
+medizinisch-technischer Radiologie HF
+
+1.0
+
+Diplomierte Aktivierungsfachfrau HF und
+diplomierter Aktivierungsfachmann HF
+
+1.0
+
+Fachhochschulbildung
+Zusatzmodule A
+
+1.0
+
+Diplomierte Pflegefachfrau FH und diplomierter
+Pflegefachmann FH
+
+1.0
+
+Diplomierte Physiotherapeutin FH und
+diplomierter Physiotherapeut FH
+
+1.0
+
+Diplomierte Ergotherapeutin FH und diplomierter
+Ergotherapeut FH
+
+1.0
+
+Diplomierte Hebamme FH und diplomierter
+Entbindungspfleger FH
+
+1.0
+
+Diplomierte Ernährungsberaterin FH und
+diplomierter Ernährungsberater FH
+
+1.0
+
+Zusatzmodule B
+
+1.0
+
+Weiterbildungen
+Diplomierte Expertin Intensivpflege Erwachsene
+NDS HF und diplomierter Experte Intensivpflege
+Erwachsene NDS HF
+
+1.0
+
+Diplomierte Expertin Intensivpflege Pädiatrie NDS 1.0
+HF und diplomierter Experte Intensivpflege
+Pädiatrie NDS HF
+Diplomierte Expertin Anästhesiepflege NDS HF
+und diplomierter Experte Anästhesiepflege NDS
+HF
+
+1.0
+
+Diplomierte Expertin Notfallpflege NDS HF und
+diplomierter Experte NDS HF
+
+1.0
+
+Anhang 4 [Fassung vom 2. 11. 2011]
+Zu Artikel 92d Absatz 3
+Die Aus- und Weiterbildungen in den Gesundheitsberufen gemäss Anhang 1 werden folgendermassen
+abgegolten:
+Abgeltung pro Lehrstelle
+oder Ausbildungsgang
+
+Abgeltung pro
+Abgeltung pro
+Ausbildungswoche in CHF Ausbildungstag in CHF
+
+Berufswahlvorbereitung
+Einblickstag
+Gesundheitsberufe
+
+190.00
+
+Berufswahlpraktika
+Gesundheitsberufe
+
+95.00
+
+Berufliche Grundbildung
+Assistentin und Assistent
+Gesundheit und Soziales
+EBA
+
+75.34
+
+Fachfrau und Fachmann
+Gesundheit (FaGe)
+
+58.02
+
+Fachfrau und Fachmann
+Gesundheit mit Vorkurs
+Berufsmaturität
+
+109.20
+
+Fachfrau und Fachmann
+Gesundheit mit integrierter
+Berufsmaturität
+
+273.22
+
+Fachfrau und Fachmann
+Gesundheit Erwachsene
+(FaGe-E)
+
+0.00
+
+Berufspraktikum
+Fachmittelschule FMS
+
+235.00
+
+Praktikum Fachmaturität
+Gesundheit
+
+0.00
+
+Höhere Berufsbildung
+Eignungspraktikum Höhere
+Fachschule Pflege
+Diplomierte Pflegefachfrau
+HF und diplomierter
+Pflegefachmann HF
+
+150.00
+
+300.00
+
+Diplomierte Pflegefachfrau
+HF und diplomierter
+Pflegefachmann HF
+(verkürzte Ausbildung)
+
+300.00
+
+Diplomierte Fachfrau
+Operationstechnik HF und
+diplomierter Fachmann
+Operationstechnik HF
+
+300.00
+
+Diplomierte
+Rettungssanitäterin HF und
+diplomierter
+Rettungssanitäter HF
+
+300.00
+
+Diplomierte Biomedizinische
+Analytikerin HF und
+diplomierter
+Biomedizinischer Analytiker
+HF
+
+300.00
+
+Diplomierte
+Dentalhygienikerin HF und
+diplomierter
+Dentalhygieniker HF
+
+300.00
+
+Diplomierte Fachfrau in
+medizinisch-technischer
+Radiologie HF und
+diplomierter Fachmann in
+medizinisch-technischer
+Radiologie HF
+
+300.00
+
+Diplomierte
+Aktivierungsfachfrau HF und
+diplomierter
+Aktivierungsfachmann HF
+
+300.00
+
+Fachhochschulbildung
+Zusatzmodule A
+
+0.00
+
+Diplomierte Pflegefachfrau
+FH und diplomierter
+Pflegefachmann FH
+
+450.00
+
+Diplomierte
+Physiotherapeutin FH und
+diplomierter Physiotherapeut
+FH
+
+300.00
+
+Diplomierte Ergotherapeutin
+FH und diplomierter
+Ergotherapeut FH
+
+300.00
+
+Diplomierte Hebamme FH
+und diplomierter
+Entbindungspfleger FH
+
+300.00
+
+Diplomierte
+Ernährungsberaterin FH und
+diplomierter
+Ernährungsberater FH
+
+300.00
+
+Zusatzmodule B
+
+0.00
+
+Weiterbildungen
+Diplomierte Expertin
+26 000.00
+Intensivpflege Erwachsene
+NDS HF und diplomierter
+Experte Intensivpflege
+Erwachsene NDS HF
+Diplomierte Expertin
+Intensivpflege Pädiatrie
+NDS HF und diplomierter
+Experte Intensivpflege
+Pädiatrie NDS HF
+
+26 000.00
+
+Diplomierte Expertin
+Anästhesiepflege NDS HF
+und diplomierter Experte
+Anästhesiepflege NDS HF
+
+26 000.00
+
+Diplomierte Expertin
+26 000.00
+Notfallpflege NDS HF und
+diplomierter Experte NDS
+HF
+Anhang 5 [Fassung vom 2. 11. 2011]
+Zu Artikel 108 Absatz 2
+Die Erbringer von Spitalleistungen und die Geburtshäuser liefern der zuständigen Stelle der Gesundheitsund Fürsorgedirektion insbesondere folgende Daten:
+Spitalversorgung
+
+Periodizität Zeitpunkt
+
+Art der
+Lieferung
+
+Rechtsgrundlage
+
+Krankenhausstatistik
+jährlich
+(Patienten/Finanzdaten/Personaldaten)
+
+einen Monat nach elektronisch Art. 49 Abs. 7
+Jahresabschluss
+KVG
+
+Geschäftsbericht (Jahresrechnung
+
+drei Monate nach in
+Art. 13 EV KVG
+Jahresabschluss Papierform
+und
+elektronisch
+
+jährlich
+
+[Bilanz, Erfolgsrechnung,
+Geldflussrechnung, Eigenkapitalnachweis,
+Anhang]), Jahresbericht)
+
+Controllingdatei inkl. Personalstatistik
+(Stellenplan) [ Für die Belange der
+
+vierteljährlich einen Monat nach elektronisch Art. 13 EV KVG
+Quartalsabschluss
+
+Berechnungen der Aus- und
+Weiterbildung]
+
+Medizinische Statistik (Patientendaten) vierteljährlich einen Monat nach elektronisch Art. 84a Abs. 1
+inkl. kantonaler Datensatz, nach
+Quartalsabschluss
+Bst. f KVG
+Standort sowie Zusatzdatensatz
+Psychiatrie
+Kostenträgerdaten nach RekRec
+(Kosten-/Patientendaten)
+
+vierteljährlich einen Monat nach elektronisch Art. 13 EV KVG
+Quartalsabschluss
+
+Daten zur Qualitätssicherung
+(Qualitätsindikatoren, Angaben zur
+Struktur-, Prozess- und
+Ergebnisqualität)
+
+gemäss Auftrag
+
+in
+Art. 13 EV KVG
+Papierform
+und
+elektronisch
+
+Qualitätsbericht
+
+jährlich
+
+drei Monate nach elektronisch Art. 13 EV KVG
+Jahresabschluss
+
+Zustand und Refinanzierung der
+Infrastruktur
+
+jährlich
+
+1. Oktober
+
+Ausübung des Rückgriffrechts des
+Kantons nach Artikel 79a KVG
+
+vierteljährlich einen Monat nach in
+Art. 13 EV KVG
+Quartalsabschluss Papierform und Art. 79a KVG
+
+elektronisch Art. 45 SpVV
+
+Aus- und
+Periodizität
+Weiterbildungsleistungen
+
+Zeitpunkt
+
+Ist-Stellenplan Pflege und
+jährlich
+Betreuung und MTT-Berufe
+
+vier Monate vor elektronisch
+Jahresende
+
+Art. 13 und Art. 16
+EV KVG
+
+Höhe der tatsächlich
+erbrachten
+Ausbildungsleistung
+
+zwei Monate
+nach
+Jahresende
+
+Art. 13 und Art. 17
+EV KVG
+
+jährlich
+
+Art der
+Lieferung
+
+elektronisch
+
+Rechtsgrundlage
+
+Anhang 6 [Fassung vom 2. 11. 2011]
+Zu Artikel 108 Absatz 2
+Die Erbringer von Rettungsleistungen liefern der zuständigen Stelle der Gesundheits- und
+Fürsorgedirektion insbesondere folgende Daten:
+Rettungswesen
+
+Periodizität
+
+Zeitpunkt
+
+Art der
+Lieferung
+
+Rechtsgrundlage
+
+Geschäftsbericht
+(Jahresrechnung
+
+jährlich
+
+drei Monate nach
+Jahresabschluss
+
+in Papierform
+und
+elektronisch
+
+Art. 13 EV KVG
+
+jährlich
+
+drei Monate nach
+Jahresabschluss
+
+elektronisch
+
+Art. 13 EV KVG
+
+gemäss Auftrag
+
+in Papierform
+und
+elektronisch
+
+Art. 13 EV KVG
+
+[Bilanz, Erfolgsrechnung,
+Geldflussrechnung,
+Eigenkapitalnachweis,
+Anhang], Jahresbericht)
+
+Kostenstellenrechnung
+Daten zur
+Qualitätssicherung
+(Qualitätsindikatoren,
+Angaben zur Struktur-,
+Prozess- und
+Ergebnisqualität)
+Qualitätsbericht
+
+jährlich
+
+drei Monate nach
+Jahresabschluss
+
+elektronisch
+
+Art. 13 EV KVG
+
+Zustand und
+Refinanzierung der
+Infrastruktur
+
+jährlich
+
+1. Oktober
+
+elektronisch
+
+Art. 45 SpVV
+
+Einsatzzahlen (gem.
+vierteljährlich
+Definition im
+Leistungsvertrag, Art. 81
+SpVV), sofern sie nicht
+im System AVANTI
+erfasst sind
+
+einen Monat nach
+Quartalsabschluss
+
+elektronisch
+
+Art. 13 EV KVG
+
+Information zu Personal, jährlich
+Standorten und
+Fahrzeugen (gem.
+Definition im
+Leistungsvertrag, Art. 81
+SpVV)
+
+drei Monate nach
+Jahresabschluss
+
+elektronisch
+
+Art. 13 EV KVG
+
+Controllingdatei inkl.
+Personalstatistik
+(Stellenplan) [Für die
+
+einen Monat nach
+Quartalsabschluss
+
+elektronisch
+
+Art. 13 EV KVG
+
+Art der
+Lieferung
+
+Rechtsgrundlage
+
+vierteljährlich
+
+Belange der
+Berechnungen der Ausund Weiterbildung]
+
+Aus- und
+Periodizität
+Weiterbildungsleistungen
+
+Zeitpunkt
+
+Ist-Stellenplan Pflege und
+jährlich
+Betreuung und MTT-Berufe
+
+vier Monate vor elektronisch
+Jahresende
+
+Art. 13 und Art. 16
+EV KVG
+
+Höhe der tatsächlich
+erbrachten
+Ausbildungsleistung
+
+jährlich
+
+zwei Monate
+nach
+Jahresende
+
+elektronisch
+
+Art. 13 und Art. 17
+EV KVG
+
+Anhang 7
 30.11.2005 V
 BAG 06–10, in Kraft am 1. 1. 2006 bzw. 1. 1. 2007 und 1. 1. 2008
 Änderungen
@@ -1439,3 +2126,29 @@ am 1. 1. 2009
 BAG 09–129, in Kraft am 1. 1. 2010
 20.1.2010 V
 BAG 10–21, in Kraft am 1. 1. 2010
+2.11.2011 V
+BAG 11–130, in Kraft am 1. 1. 2012
+Übergangsbestimmungen
+1. Die im Kanton Bern gelegenen Listenspitäler und Listengeburtshäuser wenden den
+Rechnungslegungsstandard gemäss Artikel 77d spätestens für jenes Geschäftsjahr an, das im
+Laufe des Jahres 2013 endet.
+Die im Kanton Bern gelegenen Listenspitäler weisen bis am 31. Dezember 2013 gegenüber dem
+Spitalamt nach, dass ihre nach Artikel 77e erstellte Kostenrechnung zertifiziert ist.
+2. Die Listenspitäler und Listengeburtshäuser liefern dem Spitalamt die Daten über den Zustand
+und die Refinanzierung ihrer Infrastruktur erstmals am 1. Oktober 2012.
+3. Abweichend von Artikel 92i hat der Leistungserbringer erst dann eine Ausgleichszahlung an den
+Kanton zu leisten, wenn die erbrachte Aus- und Weiterbildungsleistung
+a
+
+im Jahr 2012 mehr als 70 Prozent unter der Aus- und Weiterbildungsleistung gemäss
+Artikel 92f Absatz 1 liegt,
+
+b
+
+im Jahr 2013 mehr als 40 Prozent unter der Aus- und Weiterbildungsleistung gemäss
+Artikel 92f Absatz 1 liegt,
+
+c
+
+im Jahr 2014 mehr als 25 Prozent unter der Aus- und Weiterbildungsleistung gemäss
+Artikel 92f Absatz 1 liegt.
