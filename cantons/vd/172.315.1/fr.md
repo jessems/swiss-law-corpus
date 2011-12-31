@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "172.315.1"
 title: "RÈGLEMENT relatif à la classification des fonctions"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/135322/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/135325/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24199"
 format: "pdf"
 ---
 
-Adopté le 28.11.2008, entrée en vigueur le 01.12.2008 - Etat au 01.01.2011 (en vigueur)
+Adopté le 28.11.2008, entrée en vigueur le 01.12.2008 - Etat au 01.01.2012 (en vigueur)
 
 RÈGLEMENT
 relatif à la classification des fonctions
@@ -68,13 +68,10 @@ Juge cantonal
 Président de tribunal
 Juge de paix
 Juge des assurances
-Procureur général
 Magistrats politiques
 Conseiller d’Etat
-Préfet
 Divers
 Organiste
-Nettoyeur*
 Intervenant
 Traducteur
 Expert
@@ -82,7 +79,7 @@ Le libellé des fonctions s’applique indifféremment aux femmes et aux hommes 
 nettoyeurs employés par l’Etat feront l’objet d’un barème, qui sera négocié ultérieurement (cf. art. 17 de la présente
 Convention)
 
-2
+1
 
 e
 
@@ -1403,18 +1400,18 @@ Direction de service
 
 2
 
+en vigueur
+Etat au 01.01.2012
+
 Tableau des modifications ( RCF )
 
 172.315.1
-
-en vigueur
-Etat au 01.01.2011
 
 Règlement relatif à la classification des fonctions (RCF)
 
 172.315.1-01
 
-du 28.10.2008
+du 28.11.2008
 
 (RA/FAO 02.12.2008)
 
@@ -1423,15 +1420,39 @@ ev le 01.12.2008
 (RA/FAO 02.12.2008)
 
 modif. en
+bloc le 19.05.2010
 
 (RA/FAO 15.06.2010)
 
 ev le 01.01.2011
 
 (RA/FAO 15.06.2010)
-
-bloc le 19.05.2010
 Actes liés
+
+Art.
+Annexe
+
+Alinéa(s)
+
+172.315.1-02
+
+En vigueur le
+
+modif. en
+bloc le 19.12.2011
+
+Etat
+Modification
+
+(RA/FAO 27/30.12.2011)
+
+historique
+
+ev le 01.01.2012
+
+(RA/FAO 27/30.12.2011)
+Actes liés
+
 Art.
 Annexe
 
@@ -1451,10 +1472,11 @@ lien vers acte en vigueur
 
 Règlement relatif à la classification des fonctions (RCF)
 du 28.11.2008
+
 Préambule
 Comm. A :
 
-Loi du 12.11.2001 sur le personnel de l’Etat de Vaud ( RSV 172.31)
+Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (RSV 172.31)
 
 en vigueur
 
@@ -1487,13 +1509,10 @@ Juge cantonal
 Président de tribunal
 Juge de paix
 Juge des assurances
-Procureur général
 Magistrats politiques
 Conseiller d’Etat
-Préfet
 Divers
 Organiste
-Nettoyeur*
 Intervenant
 Traducteur
 Expert
@@ -1501,7 +1520,7 @@ Le libellé des fonctions s’applique indifféremment aux femmes et aux hommes 
 nettoyeurs employés par l’Etat feront l’objet d’un barème, qui sera négocié ultérieurement (cf. art. 17 de la présente
 Convention)
 
-2
+1
 
 e
 
