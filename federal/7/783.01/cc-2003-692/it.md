@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/692"
 title: "Ordinanza sulle poste del 26 novembre 2003 (OPO)"
 short: "OPO"
 lang: "it"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/692/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-692-20090701-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/692/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-692-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle poste
 783.01
 
 (OPO)
-del 26 novembre 2003 (Stato 1° luglio 2009)
+del 26 novembre 2003 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 3, 4 capoverso 2, 5 capoverso 1, 6 capoversi 1 e 5,
@@ -173,11 +173,11 @@ Trasferimento e chiusura di un ufficio postale
 1 Prima di trasferire o chiudere un ufficio postale, la Posta consulta le autorità dei
 
 Comuni interessati. Ricerca una soluzione di comune accordo.
-2 Il Dipartimento istituisce una commissione indipendente alla quale viene sottopo-
+2 Qualora non si giunga a una soluzione consensuale, la decisione corredata dei
 
-sta la decisione corredata dei pareri delle autorità di cui al capoverso 1 qualora non
-si giunga ad una soluzione di comune accordo; la commissione giudica l’accesso
-della regione interessata al servizio universale ed emana una raccomandazione.
+pareri delle autorità di cui al capoverso 1 è sottoposta alla commissione indipendente
+permanente, istituita dal Consiglio federale. La commissione giudica l’accesso della
+regione interessata al servizio universale ed emana una raccomandazione.6
 3 La Posta decide in via definitiva; essa tiene conto in particolare del risultato della
 
 consultazione giusta il capoverso 1 e della raccomandazione della commissione
@@ -200,8 +200,9 @@ Distribuzione
 
 minimo però cinque giorni alla settimana, all’indirizzo privato o professionale
 indicato; i giornali in abbonamento sono recapitati tutti i giorni feriali. La distribuzione a domicilio è garantita di massima in tutti gli insediamenti abitati tutto l’anno.
-2 Per la distribuzione a domicilio va installata una cassetta delle lettere adeguata o
-un’installazione di recapito adeguata; il Dipartimento disciplina i dettagli.
+6
+
+Nuovo testo giusta il n. I 7.1 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
 
 3
 
@@ -209,6 +210,8 @@ un’installazione di recapito adeguata; il Dipartimento disciplina i dettagli.
 
 Posta
 
+2 Per la distribuzione a domicilio va installata una cassetta delle lettere adeguata o
+un’installazione di recapito adeguata; il Dipartimento disciplina i dettagli.
 3 Se il domicilio è raggiungibile soltanto con difficoltà sproporzionate, la Posta può
 
 sollecitare il destinatario a ritirare gli invii presso l’ufficio d’accettazione più vicino
@@ -233,7 +236,7 @@ zioni preliminari ed accessorie (come le tessere di pagamento e gli assegni).
 2 La Posta è autorizzata ad offrire forme d’investimento sul mercato monetario a
 
 condizione che non sia richiesta un’autorizzazione giusta la legge del 24 marzo
-19956 sulle borse. Le condizioni per l’offerta di forme di investimento sul mercato
+19957 sulle borse. Le condizioni per l’offerta di forme di investimento sul mercato
 monetario saranno fissate tramite la convenzione di liquidità conclusa tra la Posta e
 l’Amministrazione federale delle finanze.
 3 La Posta può gestire per conto della clientela conti con o senza limiti di prelievo,
@@ -256,7 +259,7 @@ Nei servizi liberi rientrano anche la teletrasmissione di messaggi nell’ambito
 dell’erogazione di servizi postali e del traffico dei pagamenti nonché le relative
 prestazioni preliminari ed accessorie (come la consegna di programmi informatici).
 
-6
+7
 
 4
 
@@ -289,7 +292,7 @@ Denuncia all’autorità di vigilanza
 
 1 Chiunque è autorizzato a presentare all’autorità di regolazione denunce relative al
 
-servizio universale. Sono eccettuate le denunce relative ai prezzi del servizio universale.7
+servizio universale. Sono eccettuate le denunce relative ai prezzi del servizio universale.8
 2 L’autorità di regolazione accerta i fatti e risponde. La Posta e gli operatori conces-
 
 sionari forniscono tutte le informazioni necessarie e consentono all’autorità di regolazione di prendere visione degli atti, sempre che questo sia necessario per accertare
@@ -307,15 +310,15 @@ contabilità dei costi totali e allestisce la contabilità in modo tale che i co
 2 L’autorità di regolazione può fissare altre esigenze per il calcolo dei costi del
 
 servizio universale.
-Art. 188
+Art. 189
 
 Divieto di sovvenzionamento trasversale
 
 1 La Posta fornisce ogni anno all’autorità di regolazione la prova che il prezzo dei
 
 servizi liberi non è ridotto con proventi del servizio universale.
-7
 8
+9
 
 Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° lug. 2009
 (RU 2009 1665).
@@ -331,7 +334,7 @@ Posta
 2 La Posta è tenuta a fornire tale prova, su denuncia o d’ufficio, anche nel singolo
 
 caso.
-Art. 18a9
+Art. 18a10
 
 Competenze
 
@@ -343,7 +346,7 @@ trasversale.
 2 L’autorità di regolazione istruisce la procedura ed esegue le decisioni del Diparti-
 
 mento.
-Art. 1910
+Art. 1911
 
 Verifica indipendente
 
@@ -392,8 +395,8 @@ di regola siffatti invii tutti i giorni feriali.
 
 o invii della posta rapida o fornisce prestazioni di servizio di corriere o altri servizi
 liberi conformemente all’articolo 9 LPO.
-9
 10
+11
 
 6
 
@@ -660,7 +663,7 @@ Sistema esterno di controllo
 
 L’autorità di regolazione può prevedere un sistema esterno di controllo al fine di
 controllare la correttezza dei dati forniti dai concessionari.
-Art. 3611
+Art. 3612
 
 Rimedi giuridici
 
@@ -674,19 +677,17 @@ Art. 37
 
 zo.
 
-Sezione 9:12 …
-Art. 38
-
-11
+Sezione 9: …
+Art. 3813
 
 12
+13
 
 10
 
-Nuovo testo giusta il n. II 78 dell’O dell’8 nov. 2006 concernente l’adeguamento di
-ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
-federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-Abrogata dal n. I dell'O del 31 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5649).
+Nuovo testo giusta il n. II 78 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione
+giudiziaria federale), in vigore dal 1° gen. 2007 (RU 2006 4705).
+Abrogato dal n. I dell’O del 31 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5649).
 
 783.01
 
@@ -727,7 +728,7 @@ b.
 garantisce la verifica indipendente del rispetto dei principi della contabilità
 dei costi e delle prestazioni nonché del divieto di sovvenzionamento trasversale;
 
-c.13 tratta le denunce che le sono presentate in quanto autorità di vigilanza
+c.14 tratta le denunce che le sono presentate in quanto autorità di vigilanza
 secondo l’articolo 16.
 2 Adempie inoltre, all’attenzione del Dipartimento, i compiti sovrani nel settore
 
@@ -754,7 +755,7 @@ Obblighi di informare della Posta
 1 La Posta presenta ogni anno all’autorità di regolazione, al più tardi il 1° aprile, i
 
 seguenti dati relativi all’anno precedente per scritto e in forma elettronica:
-13
+14
 
 Nuovo testo giusta il n. I dell’O del 22 apr. 2009, in vigore dal 1° lug. 2009
 (RU 2009 1665).
@@ -855,16 +856,12 @@ Art. 45
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 29 ottobre 199714 sulle poste è abrogata.
+L’ordinanza del 29 ottobre 199715 sulle poste è abrogata.
 Art. 46
 
 Modifica del diritto vigente
 
-L’ordinanza del 6 dicembre 199915 sull’organizzazione del Dipartimento federale
-dell’ambiente, dei trasporti, dell’energia e delle comunicazioni è modificata come
-segue:
-Art. 13a
-…
+…16
 Art. 47
 
 Primo rilascio della concessione
@@ -878,11 +875,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-14
 15
+16
 
 [RU 1997 2461, 2000 1662]
-RS 172.217.1. La modifica qui appresso é inserita nell’O menzionata.
+La mod. può essere consultata alla RU 2003 4753.
 
 13
 
