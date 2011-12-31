@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05.04"
 title: "Règlement d’application de diverses dispositions de la loi générale sur les contributions publiques"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/177266/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/177268/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31586"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 30 décembre 1958
 (Entrée en vigueur : 1 er avril 1959)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 15 de la loi générale sur les contributions publiques, du 9 novembre 1887 (ci-après : la loi),
 arrête :
 
@@ -291,67 +291,67 @@ verser à d’autres communes, où ils réalisent un revenu ou ont de la fortune
 total des impôts personnes physiques qu’elle a encaissé au cours du dernier exercice connu, et pour autant que le taux de ses centimes additionnels ait été supérieur au taux moyen
 pondéré des centimes de toutes les communes.
 2 Le taux de la part privilégiée est augmenté de 10% si cet excédent a été supérieur à 25% dudit total.
-Art. 11C(224) Taux de la part privilégiée
-La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 5 points d'une année à l'autre, est la suivante pour l'année 2011 :
+Art. 11C(226) Taux de la part privilégiée
+La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 5 points d'une année à l'autre, est la suivante pour l'année 2012 :
 1. Aire-la-Ville
 
 80% 24. Gy
 
-80%
+79%
 
 2. Anières
 
 20% 25. Hermance
 
-58%
+53%
 
 3. Avully
 
 80% 26. Jussy
 
-67%
+62%
 
 4. Avusy
 
 80% 27. Laconnex
 
-75%
+74%
 
 5. Bardonnex
 
-73% 28. Lancy
+72% 28. Lancy
 
-60%
+59%
 
 6. Bellevue
 
-61% 29. Meinier
+59% 29. Meinier
 
 57%
 
 7. Bernex
 
-79% 30. Meyrin
+80% 30. Meyrin
 
-40%
+35%
 
 8. Carouge
 
-26% 31. Onex
+25% 31. Onex
 
 80%
 
 9. Cartigny
 
-56% 32. Perly-Certoux
+53% 32. Perly-Certoux
 
-60%
+58%
 
 10. Céligny
 
 20% 33. Plan-les-Ouates
 
-28%
+27%
 
 11. Chancy
 
@@ -359,11 +359,11 @@ La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 
 
 12. Chêne-Bougeries 26% 35. Presinge
 
-42%
+37%
 
 13. Chêne-Bourg
 
-73% 36. Puplinge
+72% 36. Puplinge
 
 74%
 
@@ -371,7 +371,7 @@ La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 
 
 56% 37. Russin
 
-80%
+78%
 
 15. Collex-Bossy
 
@@ -387,23 +387,23 @@ La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 
 
 20% 40. Thônex
 
-63%
+60%
 
 18. Confignon
 
-79% 41. Troinex
+77% 41. Troinex
 
-33%
+30%
 
 19. Corsier
 
-27% 42. Vandœuvres
+28% 42. Vandœuvres
 
 20%
 
 20. Dardagny
 
-69% 43. Vernier
+72% 43. Vernier
 
 80%
 
@@ -417,12 +417,12 @@ La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 
 
 20% 45. Veyrier
 
-44%
+39%
 
-23. Grand-Saconnex 43%
+23. Grand-Saconnex 48%
 
-Art. 12(224) Péréquation centimes additionnels 2011
-Le nombre de centimes additionnels à percevoir en 2011 au profit du fonds de péréquation financière intercommunale est de 44,5. Une part, égale à 20% de l'impôt cantonal sur le
+Art. 12(226) Péréquation centimes additionnels 2012
+Le nombre de centimes additionnels à percevoir en 2012 au profit du fonds de péréquation financière intercommunale est de 44,5. Une part, égale à 20% de l'impôt cantonal sur le
 bénéfice et le capital des personnes morales, leur sert de base d'application.
 
 Chapitre II(26) Taxe professionnelle communale
@@ -447,11 +447,11 @@ c) location, sous-location et affermage d’emplacements publicitaires
 3. Agences de voyages
 a) s/commissions
 
-3,2(221)
+1,9(227)
 
 b) s/chiffre d’affaires
 
-0,2(221)
+0,1(227)
 
 4. (213)
 5. Agences de presse
@@ -464,7 +464,7 @@ b) s/chiffre d’affaires
 9. Armuriers, articles de chasse et de pêche
 10. Artistes, journalistes, écrivains
 
-0,7(213)
+1,0(227)
 2,3(221)
 0,4(221)
 0,7(221)
@@ -505,7 +505,7 @@ b) s/commissions et autres produits
 17. Bateaux, matériel lacustre et chantiers navals
 
 1,1(221)
-0,6(203)
+0,3(227)
 
 18. (221)
 19. (142)
@@ -572,14 +572,14 @@ c) ambulances
 40. Laboratoires d’analyses
 
 1,2(221)
-1,6(221)
+1,9(227)
 
 41. (124)
 42. Cinémas
 43. Cliniques
 44. Combustibles solides et liquides, esssence (détail)
 
-1,9(221)
+2,1(227)
 1,8(221)
 0,1(221)
 
@@ -587,7 +587,7 @@ c) ambulances
 46. Comptables et fiduciaires
 47. Commissaires-priseurs
 
-2,0(197)
+1,8(227)
 4,8(221)
 
 48. (108)
@@ -600,7 +600,7 @@ c) ambulances
 0,3(207)
 0,4(221)
 0,4(221)
-0,3(221)
+0,6(227)
 1,2(221)
 
 54. (108)
@@ -645,7 +645,7 @@ b) entreprise générale
 66. Produits alimentaires
 a) vente au détail
 
-0,4(221)
+0,2(227)
 
 b) vente en gros
 
@@ -683,7 +683,7 @@ b) fabrication et gros
 
 1,2(221)
 1,7(221)
-0,3(221)
+0,4(227)
 
 81. Hôtels
 
@@ -714,7 +714,10 @@ b) fabrication et gros
 94. Matériels de bureau et informatique (vente, location et entretien)
 95. Magasins d’assortiments et grands magasins
 96. Marbriers, tailleurs de pierre
-97. Prestations de services en matière informatique (conseil, analyse et programmation)
+97.
+
+Prestations de services en matière informatique (conseil, analyse et programmation)
+
 98. Matériaux de construction (fabriques et vente en gros)
 99. Techniciens-dentistes, prothèses dentaires
 100. Médecins et professions assimilées
@@ -740,11 +743,11 @@ b) fabrication et gros
 
 106. (108)
 107. Casinos
-108. Antiquaires, galeries de tableaux et d’objets d’art
 
 6,0(225)
-0,5(216)
 
+108. Antiquaires, galeries de tableaux et d’objets d’art
+0,5(216)
 109. (213)
 110. Vente d’animaux et produits y relatifs
 111. Opticiens, acousticiens
@@ -774,13 +777,15 @@ b) fabrication et gros
 
 121. (114)
 122. Pharmacies
+123.
 
-0,5(225)
-
-123. (225)
 124. Photographes et laboratoires de développement
 125. Pierres précieuses, pierres artificielles et industrielles (en gros)
 126. (225)
+
+0,5(225)
+
+(225)
 
 1,7(225)
 0,4(225)
@@ -958,25 +963,22 @@ la taxe personnelle lors du renouvellement du permis.
 accordées par le département des finances(166).
 
 Chapitre II Impôt sur les chiens
-Art. 27A(211) Lieu de paiement de l'impôt
-La marque attestant du paiement de l'impôt est délivrée par la commune de domicile du propriétaire de chien ou par le département des finances.
-Art. 28(211) Date de paiement de l'impôt
-1 L'impôt est payé jusqu’au 1 er avril de l'année en cours.
-2 La marque acquise pour l'année précédente est valable jusqu'à cette date.
-3 Dans le courant de décembre, les possesseurs de chiens sont informés, par un avis publié dans la Feuille d'avis officielle et un avis affiché dans tout le canton, de l'époque de
-paiement de l'impôt, du délai dans lequel il doit être effectué, et du lieu où doit s'opérer le retrait des marques numérotées.
-Art. 28A(211) Remboursement de l'impôt
-1 Le remboursement d'une marque rendue dans le courant de l'exercice peut être obtenu au lieu où la marque a été retirée.
-2 Le requérant doit produire une pièce de légitimation de la personne au nom de laquelle la marque a été établie.
-3 Il est perçu un émolument de 5 F pour chaque marque rendue.
-Art. 29(211) Remplacement des marques disparues
-1 Seul le département des finances remplace les marques disparues.
-2 Les frais d'annulation de la marque, dont la publication dans la Feuille d'avis officielle, sont fixés à 15 F.
-Art. 29A(211) Identification du chien
-
-Tout chien doit être porteur, pour être identifié, outre de la puce électronique prévue par la loi, d'une médaille avec le nom, l’adresse et le numéro de téléphone de son propriétaire.
+Art. 27A(228)
+Art. 28(228) Perception de l'impôt et des taxes
+1 L'administration fiscale cantonale procède à la perception de l'impôt sur les chiens et des taxes mentionnées à l'alinéa 3 du présent article par voie de bordereau.
+2 La délivrance de la marque de contrôle, aux conditions énoncées par l'article 16, alinéa 4, de la loi sur les chiens, du 18 mars 2011, est indépendante du paiement de l'impôt par le
+contribuable.
+3 Les détenteurs de chiens exonérés du paiement de l'impôt selon l'article 394 de la loi, qui demeurent toutefois soumis au paiement des taxes destinées à lutter contre les épizooties
+et à la couverture des dommages provoqués par les chiens errants, acquittent un émolument de perception de 5 F.
+Art. 28A(228)
+Art. 29(228) Commune déterminante pour la perception des centimes additionnels
+Est déterminante pour la perception des centimes additionnels communaux la commune de domicile du détenteur au moment de la taxation.
+Art. 29A(228) Calcul de l’impôt et remboursement du trop perçu
+1 Si la date du début de la détention du chien coïncide avec le premier jour d'un trimestre, l’impôt est dû dès ce trimestre; sinon, il est dû dès le trimestre suivant.
+2 Le remboursement de l'impôt perçu en trop en cas de fin de détention ou de départ du détenteur hors du canton est effectué sur demande et présentation des justificatifs requis.
 
 Chapitre IIA(95) Impôt sur les cycles et véhicules assimilés
+
 Art. 29B(211)
 Les communes autorisées à délivrer les signes distinctifs avec permis pour cyclomoteurs reçoivent à titre de rétrocession une somme de 3 F prélevée sur l’impôt perçu à l’occasion de
 la délivrance du signe distinctif.
@@ -1050,6 +1052,7 @@ Tout changement apporté à un bateau de nature à entraîner une modification d
 Art. 45A(218)
 
 Chapitre IV(125)
+
 [Art. 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57] (125)
 
 Chapitre V Taxe sur les compagnies d’assurance contre l’incendie
@@ -1314,12 +1317,12 @@ n.t. : 11C, 12
 106. n.t. : 2/2
 107. n.t. : 12A/1 (n° : 163)
 108. n. : 13A;
-n.t. : 12A/1 (n° : 3, 5, 7-8, 12-13, 17-19, 21-25, 27, 30, 37-38, 40, 44-45, 50, 52, 58, 62, 63a-b, 64, 67-68, 70-71, 76,
-78-79, 81, 85-86, 127), 12A/2-5, 13;
+n.t. : 12A/1 (n° : 3, 5, 7-8, 12-13, 17-19, 21-25, 27, 30, 37-38, 40, 44-45, 50, 52, 58, 62, 63a-b, 64, 67-68, 70-71, 76, 78-79, 81, 85-86, 127), 12A/2-5, 13;
 a. : 12A/1 (n° : 33, 35-36, 47-49, 54, 60, 63c, 74-75, 77, 97, 106, 118, 141, 161, 166), 12A/6-12, 12B-12C
 109. a. : 11
 110. n. : 5C
 111. n.t. : 5A
+112. n. : 9E; n.t. : 9D
 
 03.12.1979 01.01.1980
 27.08.1980 01.01.1981
@@ -1339,7 +1342,6 @@ a. : 12A/1 (n° : 33, 35-36, 47-49, 54, 60, 63c, 74-75, 77, 97, 106, 118, 141, 1
 08.06.1983 01.01.1984
 17.08.1983 25.08.1983
 
-112. n. : 9E; n.t. : 9D
 113. n.t. : 2/2
 114. n. : 12A/1 (n° : 49, 97);
 n.t. : 12A/1 (n° : 44, 63, 89-91, 93-94, 96, 98-100, 103-104, 109, 112-113, 115, 117, 119-120, 122-123, 126, 129-132, 135, 139, 145-147, 151, 153, 155-156, 165, 168-169);
@@ -1366,8 +1368,7 @@ n.t. : 9B/2, 9B/5
 130. n. : 5C/3; n.t. : 5C/2
 131. n.t. : 2/2
 132. n.t. : 5A
-133. n.t. : 12A/1 (n° : 6, 11, 15, 86a-b, 87, 105, 108, 128, 136, 143-144, 149, 156,
-159-160, 164);
+133. n.t. : 12A/1 (n° : 6, 11, 15, 86a-b, 87, 105, 108, 128, 136, 143-144, 149, 156, 159-160, 164);
 a. : 12A/1 (n° : 1c-d, 84, 133, 134c)
 134. n.t. : 14/3e, 14/3g, 14/3i
 135. n.t. : 42/1
@@ -1379,8 +1380,7 @@ a. : 12A/1 (n° : 1c-d, 84, 133, 134c)
 141. n. : 11;
 n.t. : chap. V de la première partie
 142. n. : 12A/1 (n° : 77);
-n.t. : 12A/1 (n° : 3-9, 12-14, 22-25, 27, 29-30, 37-38, 40, 44, 49, 52, 58-59,
-62-63, 66, 70-71, 76, 78-79, 85);
+n.t. : 12A/1 (n° : 3-9, 12-14, 22-25, 27, 29-30, 37-38, 40, 44, 49, 52, 58-59, 62-63, 66, 70-71, 76, 78-79, 85);
 a. : 12A/1 (n° : 19, 21)
 143. n.t. : 11C, 12
 144. n.t. : 11
@@ -1388,8 +1388,10 @@ a. : 12A/1 (n° : 19, 21)
 146. n.t. : 5A
 147. n.t. : 12A/1 (n° : 89-100, 102-104, 110-111, 114-115, 117, 119-120, 122-127, 129-131, 134, 138-140, 146-147, 151, 153, 163, 165, 168)
 148. n. : 41/4; n.t. : 36A
+149. n.t. : 11C, 12
+150. n.t. : 5A
+151. n.t. : 2/2
 
-05.11.1986 13.11.1986
 05.11.1986 01.01.1987
 08.12.1986 01.01.1987
 
@@ -1416,6 +1418,7 @@ a. : 12A/1 (n° : 19, 21)
 21.05.1986 01.01.1986
 09.07.1986 17.07.1986
 06.10.1986 01.01.1987
+05.11.1986 13.11.1986
 
 14.01.1987 22.01.1987
 04.02.1987 01.01.1987
@@ -1437,7 +1440,6 @@ a. : 12A/1 (n° : 19, 21)
 26.10.1988 01.01.1989
 12.12.1988 01.01.1989
 12.12.1988 01.01.1989
-
 21.12.1988 01.01.1989
 22.03.1989 04.04.1989
 05.04.1989 13.04.1989
@@ -1454,13 +1456,12 @@ a. : 12A/1 (n° : 19, 21)
 21.11.1990 01.01.1991
 03.12.1990 01.01.1991
 10.12.1990 01.01.1991
+16.09.1991 01.01.1992
+16.10.1991 01.01.1992
+02.12.1991 01.01.1992
 
-149. n.t. : 11C, 12
-150. n.t. : 5A
-151. n.t. : 2/2
 152. n.t. : 11
-153. n.t. : 12A/1 (n° : 1, 11, 15-17, 20, 25,
-31-32, 34, 39, 42-43, 46-47, 55, 61, 65, 68-69, 72-73, 80, 83, 104)
+153. n.t. : 12A/1 (n° : 1, 11, 15-17, 20, 25, 31-32, 34, 39, 42-43, 46-47, 55, 61, 65, 68-69, 72-73, 80, 83, 104)
 154. n.t. : 11C, 12
 155. n.t. : 12A/1 (n° : 15, 87, 105, 108, 143-144, 150, 155-156, 159-160, 164, 169);
 a. : 12A/1 (n° : 149)
@@ -1469,19 +1470,11 @@ a. : 12A/1 (n° : 149)
 158. n.t. : 14 phr. 1, 14 (note), 14/3e, 14/3i
 159. n.t. : 5C/2b
 160. n.t. : 2/2
-
-16.09.1991 01.01.1992
-16.10.1991 01.01.1992
-02.12.1991 01.01.1992
-02.12.1991 01.01.1992
-18.12.1991 01.01.1992
-
 161. n.t. : chap. IIIA de la première partie, 9B/6
 162. n.t. : 11C, 12
 163. n.t. : 5A
 164. n. : 12A/6;
-n.t. : 12A/1 (n° : 3-9, 12, 14, 23-25, 27, 29-30, 37-38, 40, 44, 49, 51-52, 58,
-62-64, 66, 70-71, 76-79)
+n.t. : 12A/1 (n° : 3-9, 12, 14, 23-25, 27, 29-30, 37-38, 40, 44, 49, 51-52, 58, 62-64, 66, 70-71, 76-79)
 165. n.t. : 2/2
 166. n.t. : dénomination du département (13/d, 19/1, 27/2, 27/4, 30/2, 40, 41/1, 44-45, 45A-45B)
 167. n.t. : 14
@@ -1495,9 +1488,7 @@ n.t. : 12A/1 (n° : 3-9, 12, 14, 23-25, 27, 29-30, 37-38, 40, 44, 49, 51-52, 58,
 a. : chap. V de la première partie, 11
 174. n.t. : 11C, 12
 175. n.t. : 5A
-176. n.t. : 12A/1 (n° : 1a-c, 2, 10, 11a-d,
-15-18, 20, 22, 28, 31a-c, 32, 34, 39,
-42-43, 45-47, 50, 53, 55, 61, 65, 68a-b, 69, 72-73, 80-83, 85)
+176. n.t. : 12A/1 (n° : 1a-c, 2, 10, 11a-d, 15-18, 20, 22, 28, 31a-c, 32, 34, 39, 42-43, 45-47, 50, 53, 55, 61, 65, 68a-b, 69, 72-73, 80-83, 85)
 177. n.t. : 12A/1 (n° : 11d, 15b)
 178. n.t. : 11C, 12
 179. n.t. : 5A
@@ -1505,13 +1496,10 @@ a. : chap. V de la première partie, 11
 155-156, 159-160, 162, 164, 169)
 181. n.t. : 11C, 12
 182. n.t. : 5A
-183. n.t. : 12A/1 (n° : 3-9, 11-15, 23-25,
-27-30, 37-38, 40, 44, 49, 51-52, 58-59,
-62-64, 66-67, 70-71, 76-79, 85)
+183. n.t. : 12A/1 (n° : 3-9, 11-15, 23-25, 27-30, 37-38, 40, 44, 49, 51-52, 58-59, 62-64, 66-67, 70-71, 76-79, 85)
 184. n.t. : 11C, 12
 185. n.t. : 5A
-186. n.t. : 12A/1 (n° : 91, 94-101, 111,
-113-115, 117, 120, 123, 127, 131-132, 134-136, 138-140, 151, 153, 157, 163, 165, 168)
+186. n.t. : 12A/1 (n° : 91, 94-101, 111, 113-115, 117, 120, 123, 127, 131-132, 134-136, 138-140, 151, 153, 157, 163, 165, 168)
 187. n.t. : 11C, 12
 188. n.t. : 5A
 189. n.t. : 12A/1 (n° : 3, 31, 34, 42-43, 45, 61, 81)
@@ -1549,12 +1537,6 @@ a. : 12A/1 (n° : 2, 4, 6, 23, 24, 25, 30, 45, 72, 82, 83, 92, 107, 109, 127, 12
 215. n.t. : 11C, 12
 216. n.t. : 12A/1 (n° : 87, 89, 104, 105, 108, 122, 138, 139, 140, 143, 144, 145, 146, 147, 150a, 151, 155, 164, 165, 169), 12B/a
 217. n.t. : 3 e partie (note);
-
-07.04.1993 15.04.1993
-15.09.1993 01.01.1994
-04.10.1993 01.01.1994
-20.10.1993 01.01.1994
-
 a. : chap. I de la 3 e partie, chap. II de la 3 e partie, 15, 16, 17, 18, 19, 20, 21, 22, 23
 218. n.t. : 37 (note), 40, 42/4, 45;
 a. : 37/2 (d. : 37/3 >> 37/2), 41, 44, 45A
@@ -1563,7 +1545,19 @@ a. : 37/2 (d. : 37/3 >> 37/2), 41, 44, 45A
 221. n.t. : 12A/1 (n° : 1a, 1c, 3, 5, 8, 9, 10, 11a, 11b, 12a, 15a, 16, 20, 22, 29, 31, 32, 34, 37, 38, 39, 40, 42, 43, 44, 47, 50, 51, 52, 53, 59, 61, 62, 63a, 64, 65, 66, 68a, 69,
 70, 71, 76, 78, 79, 80, 81, 85, 110);
 a. : 12A/1 (n° : 11c, 13, 18, 58, 67, 73, 77)
+222. n.t. : 13A
+223. n.t. : rectification selon 7C/1, B 2 05 (30, 32/1, 32/3, 32/7, 40)
+224. n.t. : 11C, 12
+225. n. : 12A/1 (n° : 107);
+n.t. : 12A/1 (n° : 86, 87, 89, 90, 91, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 104, 105, 107, 110, 111, 112, 113, 115, 117, 119, 120, 122, 124, 125, 128, 131, 132, 134, 135,
+136a, 138, 139, 140, 144, 145, 146, 147, 148, 151, 153, 154, 156, 157, 159, 160, 162, 163, 164, 165, 169);
+a. : 12A/1 (n° : 123, 126, 136c)
+226. n.t. : 11C, 12
+227. n.t. : 12A/1 (n° : 3, 7, 17, 40, 42, 46, 52, 66a, 80)
+228. n.t. : 28, 29, 29A; a. : 27A, 28A
 
+02.12.1991 01.01.1992
+18.12.1991 01.01.1992
 21.09.1992 01.01.1993
 04.11.1992 01.01.1993
 11.11.1992 01.01.1993
@@ -1571,7 +1565,10 @@ a. : 12A/1 (n° : 11c, 13, 18, 58, 67, 73, 77)
 07.12.1992 01.01.1993
 23.12.1992 01.01.1993
 03.02.1993 01.01.1993
-
+07.04.1993 15.04.1993
+15.09.1993 01.01.1994
+04.10.1993 01.01.1994
+20.10.1993 01.01.1994
 29.11.1993 01.01.1994
 22.12.1993 01.01.1993
 22.12.1993 01.01.1994
@@ -1584,7 +1581,6 @@ a. : 12A/1 (n° : 11c, 13, 18, 58, 67, 73, 77)
 18.09.1995 01.01.1996
 25.09.1995 01.01.1996
 08.11.1995 01.01.1996
-
 14.02.1996 01.01.1996
 30.10.1996 01.01.1997
 18.12.1996 01.01.1997
@@ -1592,7 +1588,6 @@ a. : 12A/1 (n° : 11c, 13, 18, 58, 67, 73, 77)
 22.10.1997 01.01.1998
 12.11.1997 01.01.1998
 08.12.1997 01.01.1998
-
 21.10.1998 01.01.1999
 10.03.1999 01.01.1999
 26.05.1999 01.01.1999
@@ -1633,15 +1628,11 @@ a. : 12A/1 (n° : 11c, 13, 18, 58, 67, 73, 77)
 30.11.2009 01.01.2010
 13.01.2010 01.01.2010
 
-222. n.t. : 13A
-223. n.t. : rectification selon 7C/1, B 2 05 (30, 32/1, 32/3, 32/7, 40)
-224. n.t. : 11C, 12
-225. n. : 12A/1 (n° : 107);
-n.t. : 12A/1 (n° : 86, 87, 89, 90, 91, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 104, 105, 107, 110, 111, 112, 113, 115, 117, 119, 120, 122, 124, 125, 128, 131, 132, 134, 135,
-136a, 138, 139, 140, 144, 145, 146, 147, 148, 151, 153, 154, 156, 157, 159, 160, 162, 163, 164, 165, 169);
-a. : 12A/1 (n° :123, 126, 136c)
-
 10.03.2010 01.06.2010
 18.05.2010 18.05.2010
 03.11.2010 01.01.2011
 22.12.2010 01.01.2011
+
+16.11.2011 01.01.2012
+21.12.2011 01.01.2012
+30.05.2012 01.01.2012
