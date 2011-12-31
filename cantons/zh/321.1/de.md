@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "321.1"
 title: "Verordnung über die Zuständigkeit der Gemeinden im Übertretungsstrafrecht"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/126613/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/126617/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22644"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ c. Vorschriften über den Strassenverkehr, soweit die Zuwiderhandlung begangen w
 oder von Fahrzeugen, die bundesrechtlich den Fahrrädern gleichgestellt sind, jedoch unter Ausschluss der Motorfahrräder;
 d. signalisierten Fahrverboten, einschliesslich des Befahrens von Einbahnstrassen in verbotener Richtung;
 e. Vorschriften über das Anhalten und das Parkieren im Strassenverkehr.
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 1
 
@@ -66,10 +66,7 @@ kantonalen und
 kommunalen
 Rechts
 
-§ 3. Gemeinden, denen die Verfolgung und Beurteilung von
-Übertretungen des Bundesrechts übertragen wurde, sind auch für die
-Verfolgung und Beurteilung von Übertretungen des kantonalen und
-kommunalen Rechts zuständig.
+§ 3. Gemeinden, denen die Verfolgung und Beurteilung von Übertretungen des Bundesrechts übertragen wurde, sind auch für die Verfolgung und Beurteilung von Übertretungen des kantonalen und kommunalen Rechts zuständig.
 
 Überweisung
 
@@ -80,6 +77,36 @@ kommunalen Rechts zuständig.
 OS 65, 761; Begründung siehe ABl 2010, 2429.
 Inkrafttreten: 1. Januar 2011.
 3 LS 211.1.
+4 Eingefügt durch RRB vom 2. November 2011 (OS 66, 954; ABl 2011, 3213).
+In Kraft seit 1. Januar 2012.
+5 Eingefügt durch RRB vom 30. November 2011 (OS 66, 984; ABl 2011, 3524).
+In Kraft seit 1. Januar 2012.
 2
 
 2
+
+Zuständigkeit der Gemeinden im Übertretungsstrafrecht – V
+
+321.1
+
+Anhang4
+Gemeinden mit Befugnis zur Verfolgung und Beurteilung von Übertretungen:
+1.
+2.
+3.
+4.
+5.
+6.5
+7.5
+
+Dübendorf
+Kloten
+Uster
+Winterthur
+Zürich
+Dietikon
+Schlieren
+
+1. 1. 12 - 75
+
+3
