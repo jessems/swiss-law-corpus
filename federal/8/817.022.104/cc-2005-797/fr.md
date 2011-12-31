@@ -4,8 +4,8 @@ sr: "817.022.104"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/797"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les aliments spéciaux"
 lang: "fr"
-version: "2010-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/797/20101101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-797-20101101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/797/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-797-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur les aliments spéciaux
 
 817.022.104
 
-du 23 novembre 2005 (Etat le 1er novembre 2010)
+du 23 novembre 2005 (Etat le 1er janvier 2012)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 4, al. 2, 26, al. 2 et 5, et 27, al. 3, de l’ordonnance du 23 novembre 2005
@@ -132,12 +132,12 @@ Exigences
 
 ordinaires (produits ordinaires) par leur composition et leur procédé de fabrication.
 2 ...12
-
 3 Les aliments spéciaux doivent satisfaire aux mêmes exigences que les produits
 
 ordinaires correspondants, à moins que leur destination particulière ne requiert des
 dérogations.
 4 Les aliments spéciaux ne doivent être remis au consommateur que préemballés, à
+
 moins qu’ils ne soient consommés sur place.
 5 Ils ne doivent pas être mélangés avec des boissons alcoolisées.13
 
@@ -253,8 +253,9 @@ l’acide adipique, l’acide carbonique, l’acide succinique, l’acide lactiq
 citrique, l’acide malique, l’acide tartrique, l’acide acétique, l’acide chlorhydrique ou
 l’acide orthophosphorique.
 2 La teneur en sodium ne peut dépasser 0,12 g par 100 g.
-3 La teneur en sodium et la teneur en potassium du produit prêt à consommer doivent être indiquées en grammes par 100 g ou par 100 ml.
+3 La teneur en sodium et la teneur en potassium du produit prêt à consommer doi-
 
+vent être indiquées en grammes par 100 g ou par 100 ml.
 Art. 8
 
 Denrées alimentaires pauvres en protéines
@@ -286,6 +287,7 @@ denrées alimentaires qui ont été spécialement fabriquées, préparées et tr
 répondre aux besoins diététiques spéciaux des personnes souffrant d’une intolérance
 au gluten.
 2 Si ces denrées alimentaires sont constituées d’un ou plusieurs ingrédients fabriqués
+
 à partir de blé, y compris toutes les espèces de Triticum, de seigle, d’orge, d’avoine
 ou de leurs variétés croisées ou qu’elles contiennent de tels ingrédients, et qu’elles
 ont été spécialement traitées pour réduire leur teneur en gluten, la teneur en gluten
@@ -317,7 +319,6 @@ alinéa.
 
 spécialement fabriquée, préparée et traitée de façon à éviter une contamination par
 du blé, y compris toutes les espèces de Triticum, du seigle, de l’orge ou leurs variétés croisées. Sa teneur en gluten ne dépasse pas 20 mg/kg.
-
 4 Les denrées alimentaires destinées aux personnes souffrant d’une intolérance au
 
 gluten et constituées d’un ou plusieurs ingrédients se substituant au blé, y compris
@@ -328,17 +329,14 @@ mention «sans gluten».
 5 Les mentions «très faible teneur en gluten» ou «sans gluten» figurent à proximité
 
 de la dénomination spécifique.
-
 6 Les pâtes exemptes de gluten peuvent être fabriquées entièrement ou partiellement
 
 à partir d’amidon, en dérogation aux dispositions relatives aux pâtes de l’ordonnance
 du DFI du 23 novembre 2005 sur les céréales, les légumineuses, les protéines végétales et leurs dérivés24.
-
 7 Si des pâtes exemptes de gluten sont essentiellement composées d’amidon, ceci
 
 doit être indiqué dans la dénomination spécifique (par ex. pâtes à l’amidon).
 Art. 10 à 1225
-
 Art. 13
 
 Denrées alimentaires pouvant être consommées par les diabétiques
@@ -421,7 +419,6 @@ pour les produits destinés à remplacer un ou plusieurs repas: «substitut de
 repas pour contrôle du poids».
 
 6 En dérogation à l’art. 29 OEDAl28, la valeur énergétique, la teneur en protéines, en
-
 glucides et en lipides, ainsi que la teneur en vitamines et sels minéraux répertoriés à
 l’annexe 1, doivent être indiquées par quantité spécifiée du produit prêt à consommer et commercialisé comme tel. Pour les produits destinés à remplacer un ou
 plusieurs repas, la déclaration des vitamines et des sels minéraux doit comporter, en
@@ -429,7 +426,6 @@ sus de l’indication de la teneur, la valeur en pourcentage de l’apport journ
 recommandé selon l’annexe 1 de l’ordonnance du DFI du 23 novembre 2005 sur
 l’addition de substances essentielles ou physiologiquement utiles aux denrées
 alimentaires29.30
-
 7 Les indications requises à l’art. 4, al. 1, doivent être complétées par les informa-
 
 tions suivantes:
@@ -494,7 +490,6 @@ appropriés.
 2 Une préparation qui n’est pas en soi une préparation pour nourrisson au sens de
 
 l’al. 1 ne peut être mise sur le marché ou distribuée en tant que telle.
-
 3 Les préparations pour nourrissons doivent satisfaire aux exigences suivantes:
 
 31
@@ -560,11 +555,9 @@ Préparations pour nourrissons: étiquetage
 1 La dénomination spécifique des préparations pour nourrissons est «préparation
 
 pour nourrissons».
-
 2 Les préparations pour nourrissons fabriquées exclusivement à partir de protéines
 
 lactiques doivent être dénommées «aliment lacté pour nourrissons».
-
 3 Outre les indications requises à l’art. 4, al. 1, les informations suivantes doivent
 
 figurer sur l’emballage ou l’étiquette des préparations:
@@ -618,17 +611,18 @@ de la puériculture.
 
 nutriments énumérés à l’annexe 3 par 100 ml du produit prêt à la consommation, au
 cas où une telle mention ne serait pas déjà prescrite par l’art. 17a, al. 3, let. b.
-5 Des allégations nutritionnelles et de santé ne peuvent figurer sur l’emballage,
+5 Des
+
+allégations nutritionnelles et de santé ne peuvent figurer sur l’emballage,
 l’étiquette ou la notice d’emballage que dans les cas répertoriés à l’annexe 4, et
 conformément aux conditions qui y sont fixées.
+
 6 Les termes «humanisé», «maternisé», «adapté» et autres expressions similaires ne
 
 sont pas admis.
-
 7 Les préparations pour nourrissons doivent être étiquetées de telle sorte qu’elles se
 
 différencient clairement des préparations de suite.
-
 8 L’emballage, l’étiquette et la notice d’emballage ne peuvent comporter aucune
 
 illustration ni aucun texte de nature à idéaliser le produit; en particulier, aucune
@@ -644,8 +638,8 @@ Préparations pour nourrissons: obligation d’annoncer
 
 pour nourrissons doit l’annoncer à l’OFSP.
 2 L’annonce comprend la remise d’un emballage ou d’une étiquette, sous forme
-d’original ou d’impression laser.
 
+d’original ou d’impression laser.
 Art. 1836
 
 Préparations de suite: définition et exigences
@@ -701,6 +695,7 @@ Préparations de suite: étiquetage
 
 1 La dénomination spécifique des préparations de suite est «préparation de suite».
 2 Les préparations de suite fabriquées exclusivement à partir de protéines lactiques
+
 doivent être dénommées «lait de suite».
 3 Outre les indications requises à l’art. 4, al. 1, les informations suivantes doivent
 
@@ -754,7 +749,9 @@ Aliments spéciaux
 
 817.022.104
 
-5 L’étiquetage peut comporter, outre les indications concernant la teneur en vitamines et en sels minéraux, des indications exprimées en pourcentages des valeurs de
+5 L’étiquetage peut comporter, outre les indications concernant la teneur en vitami-
+
+nes et en sels minéraux, des indications exprimées en pourcentages des valeurs de
 référence fixées à l’annexe 6.
 6 Les termes «humanisé», «maternisé», «adapté» et autres expressions similaires ne
 
@@ -816,7 +813,6 @@ du lait ou d’autres liquides appropriés.
 bas âge doivent être fabriqués à partir d’ingrédients dont il a été démontré par des
 données scientifiques généralement reconnues qu’ils conviennent à l’alimentation
 particulière des enfants selon l’al. 1.
-
 5 Leur composition doit satisfaire aux exigences suivantes:
 
 a.
@@ -846,10 +842,8 @@ des préparations à base de céréales et des autres aliments pour nourrissons 
 enfants en bas âge.
 
 6 L’adjonction de vitamines, de sels minéraux et d’oligoéléments aux préparations à
-
 base de céréales et aux autres aliments destinés aux nourrissons et aux enfants en bas
 âge doit être conforme aux teneurs maximales fixées à l’annexe 10.
-
 7 Outre les indications requises à l’art. 4, al. 1, l’étiquette, l’emballage ou la notice
 
 d’emballage des préparations à base de céréales et autres aliments pour nourrissons
@@ -880,7 +874,6 @@ si nécessaire, des instructions concernant la préparation appropriée du produ
 riés à l’annexe 6, exprimée par 100 g ou 100 ml du produit tel qu’il est vendu et, le
 cas échéant, par portion dudit produit, si ladite indication ne relève pas des dispositions de l’al. 7, let. c. 41
 10 Outre les informations numériques visées aux al. 7 et 9, l’étiquetage nutritionnel
-
 peut indiquer la quantité, pour les vitamines et les sels minéraux répertoriés à
 l’annexe 6 et se rapportant aux autres aliments, en pourcentage de la valeur de
 référence. La mention en pourcentage n’est autorisée que si les quantités présentes
@@ -949,21 +942,14 @@ satisfaire aux exigences prescrites à l’annexe 11, ch. II.
 7 Les substances admises et leurs teneurs maximales et minimales sont définies aux
 
 annexes 12, 13 et 14. 43
-
 8 Pour répondre aux besoins nutritionnels spécifiques de certains groupes de popula-
 
 tion, la teneur en vitamines de la ration journalière peut être augmentée jusqu’à
 concurrence de 300 % de la teneur fixée à l’annexe 13. Pour la vitamine A et la
 vitamine D, le surdosage maximal admis est respectivement de 200 % et de 150 %,
 rapporté à l’apport journalier recommandé.44
-
-9 Seuls les complexes nutritifs répertoriés à l’annexe 14 sont admis dans la fabrica-
-
-tion des aliments d’appoint.45
-
-10 L’Office
-
-fédéral de la santé publique (OFSP) peut, sur demande, autoriser
+9 Seuls les complexes nutritifs répertoriés à l’annexe 14 sont admis dans la fabrication des aliments d’appoint.45
+10 L’Office fédéral de la santé publique (OFSP) peut, sur demande, autoriser
 d’autres adjonctions. Il examine l’innocuité de la substance ajoutée, l’opportunité de
 
 43
@@ -986,8 +972,8 @@ Denrées alimentaires et objets usuels
 l’ajout, l’étiquetage ainsi que la publicité correspondante.46 L’art. 6, al. 1 et 4, ODAlOUs est applicable par analogie.47
 11 La dénomination spécifique est régie par l’art. 3, al. 3, let. a, OEDAl48.
 12 Dans le cas des aliments d’appoint, les indications requises à l’art. 4, al. 1, doivent
-
 être complétées par les informations suivantes:
+
 a.
 
 une description de la destination particulière de l’aliment;
@@ -1000,7 +986,6 @@ un mode d’emploi.
 
 vitamines, des sels minéraux et des autres nutriments sont régis par les annexes 12 et
 13.49
-
 14 L’étiquetage doit mentionner la teneur en vitamines au terme du délai de conservation.
 15 Les boissons peuvent être qualifiées d’isotoniques lorsque leur osmolarité est de
 250 à 340 mOsmol/l.
@@ -1079,11 +1064,8 @@ d’un trouble ou d’une maladie, ne peuvent pas constituer la seule source
 d’alimentation.
 
 3 Les aliments visés à l’al. 2, let. a et b, peuvent aussi être utilisés pour remplacer
-
 une partie du régime alimentaire du patient ou servir de complément.
-
 4 La composition des aliments diététiques destinés à des fins médicales spéciales est
-
 basée sur des principes médicaux et nutritionnels rationnels. Ils doivent être utilisés
 de manière sûre et efficace, conformément aux instructions du fabricant. Les aliments diététiques doivent répondre aux besoins nutritionnels particuliers des personnes auxquelles ils sont destinés; cela doit être établi par des données scientifiques
 étayées, généralement admises. Ils doivent respecter les règles de composition
@@ -1094,7 +1076,6 @@ l’annexe 14.
 que destiné à des fins médicales spéciales et satisfaisant aux exigences de l’annexe
 14a, doit l’annoncer à l’OFSP. Il doit remettre à l’OFSP un exemplaire original ou
 une copie laser de l’emballage ou de l’étiquette, avec la composition du produit.
-
 6 Tout fabricant ou importateur qui entend mettre sur le marché un aliment diététi-
 
 que destiné à des fins médicales spéciales, mais ne satisfaisant pas aux exigences de
@@ -1103,7 +1084,6 @@ du point de vue de la santé, de la pertinence, de l’étiquetage et de la publ
 7 La dénomination spécifique est «aliment diététique destiné à des fins médicales
 
 spéciales».
-
 8 Les indications requises à l’art. 2 OEDAl54 doivent être complétées par les infor-
 
 mations suivantes:
@@ -1160,8 +1140,8 @@ le cas échéant, un avertissement indiquant que le produit ne doit pas être
 administré par voie parentérale.
 
 9 Les emballages ou les étiquettes doivent porter les indications suivantes, précédées
-des mots «avis important» (ou d’une formule équivalente):
 
+des mots «avis important» (ou d’une formule équivalente):
 a.
 
 une mention indiquant que le produit doit être utilisé sous contrôle médical;
@@ -1204,13 +1184,8 @@ Aliments spéciaux
 minimale en extrait de malt se rapporte à la matière sèche sans les composants
 lactiques.
 4 Les aliments contenant de l’extrait de malt doivent contenir les vitamines et les sels
-
 minéraux répertoriés à l’annexe 13, dans les quantités qui y sont fixées.
-
-5 Seuls les complexes nutritifs répertoriés à l’annexe 14 sont admis dans la fabrica-
-
-tion des aliments contenant de l’extrait de malt.55
-
+5 Seuls les complexes nutritifs répertoriés à l’annexe 14 sont admis dans la fabrication des aliments contenant de l’extrait de malt.55
 6 Leur ration journalière doit être indiquée sur l’emballage ou sur l’étiquette.
 
 Art. 22
@@ -1221,7 +1196,6 @@ Compléments alimentaires
 
 sels minéraux ou d’autres substances sous forme concentrée et ayant un effet nutritionnel ou physiologique, et qui sont destinés à compléter l’alimentation avec ces
 substances.56
-
 2 Ils sont proposés dans les formes galéniques telles que capsules, comprimés, liqui-
 
 des ou poudres.57
@@ -1237,18 +1211,18 @@ b.
 que les denrées alimentaires spécifiées.58
 
 4 La ration journalière recommandée doit contenir au minimum 15 % de l’apport
+
 journalier admissible pour les adultes selon l’annexe 13.59
-5 Pour répondre aux besoins nutritionnels spécifiques de certains groupes de population, la teneur en vitamines de la ration journalière peut être augmentée jusqu’à
+5 Pour répondre aux besoins nutritionnels spécifiques de certains groupes de popula-
+
+tion, la teneur en vitamines de la ration journalière peut être augmentée jusqu’à
 concurrence de 300 % de la teneur fixée à l’annexe 13. Pour la vitamine A et la
 vitamine D, le surdosage maximal admis est respectivement de 200 % et de 150 %,
 rapporté à l’apport journalier recommandé.60
-6 Seuls les complexes nutritifs répertoriés à l’annexe 14 sont admis dans la fabrica-
-
-tion des compléments alimentaires.61
-
+6 Seuls les complexes nutritifs répertoriés à l’annexe 14 sont admis dans la fabrication des compléments alimentaires.61
 6bis Les compléments alimentaires avec des sels minéraux basiques contiennent des
-
 sels basiques appropriés (bicarbonate, carbonate et citrate) de magnésium, de potassium ou de calcium.62
+
 55
 56
 57
@@ -1298,7 +1272,6 @@ minéraux et autres substances ainsi que le pourcentage par rapport à l’appor
 recommandé est régi par l’annexe 1 de l’ordonnance du DFI du 23 novembre 2005
 sur l’addition de substances essentielles ou physiologiquement utiles aux denrées
 alimentaires66.67
-
 9 L’étiquetage doit mentionner la teneur en vitamines au terme du délai de conser-
 
 vation.
@@ -1308,8 +1281,8 @@ ajoutées en raison de leur effet nutritionnel ou physiologique doit figurer à 
 immédiate de l’étiquetage nutritionnel et dans le même champ visuel que celui-ci, ou
 sur l’étiquetage nutritionnel, en quantité par ration journalière.68
 11 Les compléments alimentaires avec des sels minéraux basiques peuvent porter une
-
 mention indiquant qu’ils aident à réguler l’équilibre acido-basique. 69
+
 Art. 22a70
 
 Levures alimentaires
@@ -1350,6 +1323,7 @@ Aliments spéciaux
 817.022.104
 
 2 Les emballages et les étiquettes doivent porter la mention du type de levure. A
+
 défaut d’une dénomination commerciale ou en cas d’ambiguïté, il faut indiquer la
 dénomination latine. Le type de traitement doit être indiqué.
 3 Les levures alimentaires enrichies en vitamines ou en sels minéraux en cours de
@@ -1366,15 +1340,10 @@ Art. 22b71
 Micro-algues et algues rouges calcaires72
 
 1 Les espèces d’algues Chlorella vulgaris et Chlorella pyrenoidosa sont des algues
-
 vertes microscopiques unicellulaires (micro-algues) comestibles.
-2 L’espèce
-
-d’algue Spirulina platensis (Spirulina pacifica) est une algue bleue
+2 L’espèce d’algue Spirulina platensis (Spirulina pacifica) est une algue bleue
 microscopique unicellulaire (micro-algue) comestible.
-2bis Les algues rouges calcaires (maërl) sont les algues calcifiées des espèces Litho-
-
-thamnium corallioides, Phymatolithon calcareum ou des mélanges de ces espèces.73
+2bis Les algues rouges calcaires (maërl) sont les algues calcifiées des espèces Lithothamnium corallioides, Phymatolithon calcareum ou des mélanges de ces espèces.73
 3 Les emballages et les étiquettes doivent porter la mention de l’espèce d’algue. A
 
 défaut d’une dénomination commerciale ou en cas d’ambiguïté, il faut indiquer la
@@ -1382,8 +1351,9 @@ dénomination latine de la souche d’algue.
 4 Les algues chlorelles et spirulines enrichies en vitamines ou en sels minéraux en
 
 cours de production doivent être désignées comme telles.
+5 Les micro-algues peuvent contenir les vitamines, sels minéraux et autres nutri-
 
-5 Les micro-algues peuvent contenir les vitamines, sels minéraux et autres nutriments répertoriés à l’annexe 13, dans les quantités qui y sont fixées.
+ments répertoriés à l’annexe 13, dans les quantités qui y sont fixées.
 6 Seuls les complexes nutritifs répertoriés à l’annexe 14 sont admis dans la produc-
 
 tion des micro-algues.
@@ -1403,9 +1373,8 @@ b.
 
 elles présentent une teneur en caféine supérieure à 25 mg par 100 ml.
 
-2 L’adjonction
+2 L’adjonction de taurine, de glucuronolactone, d’inositol, de vitamines, de sels
 
-de taurine, de glucuronolactone, d’inositol, de vitamines, de sels
 minéraux et de dioxyde de carbone est admise.
 71
 72
@@ -1425,7 +1394,6 @@ Denrées alimentaires et objets usuels
 3 Les quantités maximales sont fixées à l’annexe 15. Les quantités maximales se
 
 rapportent à la teneur au terme du délai de conservation. 74
-
 4 Dans le cas des boissons spéciales contenant de la caféine, les indications requises
 
 à l’art. 4, al. 1, doivent être complétées par les informations suivantes:
@@ -1450,7 +1418,6 @@ l’indication de leur pourcentage.
 5 La dénomination spécifique «Boisson énergisante» ou «Energy Drink» est admise
 
 pour les boissons spéciales contenant de la caféine.75
-
 6 L’étiquetage doit indiquer la teneur en vitamines au terme du délai de conserva-
 
 tion.
@@ -1504,21 +1471,25 @@ Les denrées alimentaires non conformes aux dispositions de la modification du
 11 mai 2009 de la présente ordonnance peuvent être importées, fabriquées, étiquetées et remises selon l’ancien droit jusqu’au 31 octobre 2012.
 
 Disposition transitoire de la modification du 13 octobre 201080
-Les denrées alimentaires non conformes à la présente ordonnance, dans la version de
-la modification du 13 octobre 2010, peuvent être importées, fabriquées et étiquetées
-selon l’ancien droit jusqu’au 31 décembre 2011. Elles peuvent être remises au
+1 Les denrées alimentaires non conformes à la présente ordonnance, dans la version
+
+de la modification du 13 octobre 2010, peuvent être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au 31 décembre 2011. Elles peuvent être remises au
 consommateur jusqu’à épuisement des stocks.
+2 La durée de validité de l’al. 1 est prolongée jusqu’au 31 décembre 2012.81
 
 77
 78
 79
 80
+81
 
 RO 2008 961
 Introduit par le ch. I de l’O du DFI du 17 mars 2010, en vigueur depuis le 1er avril 2010
 (RO 2010 973).
 RO 2009 1997
 RO 2010 4615
+Introduit par le ch. I de l’O du DFI du 6 déc. 2011, en vigueur depuis le 1er janvier 2012
+(RO 2011 6253).
 
 21
 
@@ -1567,11 +1538,11 @@ Les dispositions du ch. 21 se rapportent aux protéines dont l’indice chimique
 est égal à celui de la protéine de référence correspondante selon l’OAA/
 OMS (1985).
 
-81
+82
 
 22
 
-Protéine de référence81
+Protéine de référence82
 
 g/100 g protéine
 
@@ -1667,7 +1638,7 @@ Vitamine B1 (Thiamine)
 Vitamine B2 (Riboflavine)
 
 (µg équivalent rétinol)
-(μg)
+(g)
 (mg équivalent tocophérol)
 (mg)
 (mg)
@@ -1706,9 +1677,9 @@ Denrées alimentaires et objets usuels
 
 (mg équivalent nicotinamide)
 (mg)
-(μg)
-(μg)
-(μg)
+(g)
+(g)
+(g)
 (mg)
 (mg)
 (mg)
@@ -1716,8 +1687,8 @@ Denrées alimentaires et objets usuels
 (mg)
 (mg)
 (mg)
-(μg)
-(μg)
+(g)
+(g)
 (mg)
 (mg)
 (mg)
@@ -1744,7 +1715,7 @@ Denrées alimentaires et objets usuels
 
 Aliments spéciaux
 
-Annexe 282
+Annexe 283
 (art. 17, al. 3, let. a, ch. 1, let. b et c, 4, let. a et b, et 17a, al. 3, let. b)
 
 Exigences applicables à la composition des préparations
@@ -1760,19 +1731,22 @@ Minimum
 (60 kcal/100 ml)
 
 2
-21
 
 Maximum
 295 kJ/100 ml
 (70 kcal/100 ml)
 
 Protéines
+
+21
+
 Définitions
-Teneur en protéines = teneur en azote × 6,25.
 
 22
 
 Préparations pour nourrissons à base de protéines lactiques
+
+Teneur en protéines = teneur en azote × 6,25.
 Minimum
 0,45 g/100 kJ
 (1,8 g/100 kcal)
@@ -1794,7 +1768,7 @@ ait été démontrée par des études réalisées sur la base de recommandations
 reconnues, émises par des spécialistes en vue de la planification et de la
 conduite de telles études.
 
-82
+83
 
 Nouvelle teneur selon le ch. III al. 2 de l’O du DFI du 7 mars 2008 (RO 2008 961).
 
@@ -2118,11 +2092,11 @@ Phosphore (mg)
 Magnésium (mg)
 Fer (mg)
 Zinc (mg)
-Cuivre (μg)
-Iode (μg)
-Sélénium (μg)
-Manganèse (μg)
-Fluor (μg)
+Cuivre (g)
+Iode (g)
+Sélénium (g)
+Manganèse (g)
+Fluor (g)
 
 par 100 kcal
 
@@ -2236,8 +2210,8 @@ Vitamines
 par 100 kJ
 Minimum
 
-Vitamine A (μg-ER)83
-Vitamine D (μg)84
+Vitamine A (g-ER)84
+Vitamine D (g)85
 
 par 100 kcal
 Maximum
@@ -2246,35 +2220,35 @@ Maximum
 43
 0,25
 0,65
-Vitamine B1 (thiamine) (µg) 14
 72
+Vitamine B1 (thiamine) (µg) 14
 Vitamine B2 (riboflavine) (µg) 19
 95
-Niacine (μg)85
+Niacine (g)86
 72
 375
-Acide pantothénique (µg)
 95
 475
+Acide pantothénique (µg)
 Vitamine B6 (µg)
 9
 42
+Biotine (µg)
 0,4
 1,8
-Biotine (µg)
-Acide folique (µg)
 2,5
 12
+Acide folique (µg)
 Vitamine B12 (µg)
 0,025
 0,12
+Vitamine C (mg)
 2,5
 7,5
-Vitamine C (mg)
-Vitamine K (µg)
 1
 6
-Vitamine E (mg-α-ET)86
+Vitamine K (µg)
+Vitamine E (mg--ET)87
 0,5/g
 1,2
 d’acides
@@ -2282,20 +2256,20 @@ polyinsaturés
 exprimés en
 acide linoléique corrigé
 des doubles
-liaisons87,
+liaisons88,
 mais en
 aucun cas
 inférieur à
 0,1 mg/100
 kJ disponibles
 
-83
 84
 85
 86
 87
-
 88
+
+89
 
 Minimum
 
@@ -2332,7 +2306,7 @@ polyinsaturés
 exprimés en
 acide linoléique corrigé
 des doubles
-liaisons88,
+liaisons89,
 mais en
 aucun cas
 inférieur à
@@ -2342,7 +2316,7 @@ kcal disponibles
 ER = équivalent rétinol all-trans.
 Sous forme de cholécalciférol ou ergocalciférol, dont 10 µg = 400 UI de vitamines D.
 Niacine préformée.
-α–ET= d–α–équivalent tocophérol.
+–ET= d––équivalent tocophérol.
 0,5 mg α-ET/1 g acide linoléique (18:2 n-6); 0,75 mg α-ET/1 g acide α-linolénique
 (18:3 n-3); 1,0 mg α-ET/1 g acide arachidonique (20:4 n-6); 1,25 mg α-ET/1 g acide eicosapentaénoïque (20:5 n-3); 1,5 mg α-ET/1 g acide docosahexaénoïque (22:6 n-3).
 0,5 mg α-ET/1 g acide linoléique (18:2 n-6); 0,75 mg α-ET/1 g acide α-linolénique
@@ -2365,14 +2339,14 @@ Monophosphate 5’ d’adénosine
 Monophosphate 5’ de guanosine
 Monophosphate 5’ d’inosine
 
-89
 90
+91
 
 32
 
-Maximum89
-
 Maximum90
+
+Maximum91
 
 (mg/100 kJ)
 
@@ -2397,7 +2371,7 @@ La concentration en nucléotides ne peut dépasser 1,2 mg/100 kJ (5 mg/100 kcal)
 
 Aliments spéciaux
 
-Annexe 2a91
+Annexe 2a92
 (art. 17, al. 3, let. c)
 
 Spécifications concernant la teneur en protéines,
@@ -2456,7 +2430,7 @@ une dénaturation des protéines inférieure à 70 %, et
 
 une teneur en cendres maximale de 3,5 %.
 
-91
+92
 
 Introduite par le ch. III al. 1 de l’O du DFI du 7 mars 2008 (RO 2008 961).
 Nouvelle teneur selon le ch. II de l'O du DFI du 11 mai 2009, en vigueur depuis le
@@ -2529,7 +2503,7 @@ Pour 100 kcal
 
 Aliments spéciaux
 
-Annexe 392
+Annexe 393
 (art. 17, al. 3, let. e, 17a, al. 4, 18, al. 2, let. d, et 18a, al. 4)
 
 Nutriments admis dans les préparations pour nourrissons et
@@ -2604,7 +2578,7 @@ D-alpha-tocophérol
 DL-alpha-tocophérol
 Acétate de D-alpha-tocophérol
 
-92
+93
 
 Nouvelle teneur selon le ch. II de l'O du DFI du 11 mai 2009, en vigueur depuis le
 25 mai 2009 (RO 2009 1997).
@@ -2738,7 +2712,7 @@ Sélénite de sodium
 Denrées alimentaires et objets usuels
 
 3. Acides aminés et autres composés azotés
-L-arginine et son chlorhydrate93
+L-arginine et son chlorhydrate94
 L-cystine et ses chlorhydrates
 L-histidine et ses chlorhydrates
 L-isoleucine et ses chlorhydrates
@@ -2767,7 +2741,7 @@ Citrates de choline
 Tartrates de choline
 Inositol
 
-93
+94
 
 38
 
@@ -2778,7 +2752,7 @@ préparations pour nourrissons visées à l’art. 17, al. 3, let. c.
 
 Aliments spéciaux
 
-Annexe 494
+Annexe 495
 (art. 17a, al. 5)
 
 Allégations nutritionnelles et de santé pour les préparations pour
@@ -2824,7 +2798,7 @@ et conformément aux conditions fixées à
 l’annexe 2.
 143 nucléotides
 
-94
+95
 
 Ajout volontaire à une concentration adaptée
 à l’alimentation particulière des nourrissons
@@ -2846,15 +2820,15 @@ Mention publicitaire
 
 Conditions pour les mentions publicitaires
 
-21 Réduction du risque d’allergie
 a. Les préparations satisfont aux dispositions
-aux protéines lactiques.
-de l’annexe 2, ch. 22. La quantité de proCette mention peut comporter des téines immunoréactives doit être mesurée
-termes faisant référence à la
+21 Réduction du risque d’allergie
+de l’annexe 2, ch. 22. La quantité de proaux protéines lactiques.
+Cette mention peut comporter des téines immunoréactives doit être mesurée
 par des méthodes reconnues et ne peut
-réduction de la teneur en allergèexcéder 1 % des substances contenant de
+termes faisant référence à la
+excéder 1 % des substances contenant de
+réduction de la teneur en allergèl’azote dans les préparations.
 nes ou en antigènes.
-l’azote dans les préparations.
 b. Une indication précisant que le produit ne
 doit pas être consommé par des nourrissons allergiques aux protéines intactes qui
 sont à la base de la préparation doit figurer
@@ -2877,7 +2851,7 @@ bien-fondé des propriétés revendiquées.
 
 Aliments spéciaux
 
-Annexe 595
+Annexe 596
 (art. 18, al. 2, let. a, ch. 1, et b, et 18a, al. 3, let. c)
 
 Exigences applicables à la composition des préparations de suite
@@ -2937,7 +2911,7 @@ selon annexe 2, ch. 26). Toutefois, pour ces calculs, les concentrations de
 méthionine et de cystine peuvent être comptées ensemble, pour autant que le
 rapport méthionine/cystine ne soit pas supérieur à 3. Les concentrations de
 
-95
+96
 
 Nouvelle teneur selon le ch. III al. 2 de l’O du DFI du 7 mars 2008 (RO 2008 961).
 
@@ -3073,16 +3047,14 @@ Minimum
 2,2 g/100 kJ
 (9 g/100 kcal)
 
+61
+62
+
 Maximum
 3,4 g/100 kJ
 (14 g/100 kcal)
 
-61
-
 L’utilisation d’ingrédients contenant du gluten est interdite.
-
-62
-
 Lactose
 Minimum
 1,1 g/100 kJ
@@ -3203,10 +3175,10 @@ Aliments spéciaux
 
 par 100 kJ
 
-Iode (μg)
-Sélénium (μg)
-Manganèse (μg)
-Fluor (μg)
+Iode (g)
+Sélénium (g)
+Manganèse (g)
+Fluor (g)
 
 par 100 kcal
 
@@ -3275,41 +3247,6 @@ Maximum
 2,5
 100
 
-Vitamines
-par 100 kJ
-Minimum
-
-Vitamine A (μg-ER)96
-14
-Vitamine D (μg)97
-0,25
-Vitamine B1 (thiamine) (µg) 14
-Vitamine B2 (riboflavine) (µg) 19
-Niacine (μg)98
-72
-Acide pantothénique (µg)
-95
-Vitamine B6 (µg)
-9
-Biotine (µg)
-0,4
-Acide folique (µg)
-2,5
-Vitamine B12 (µg)
-0,025
-Vitamine C (mg)
-2,5
-Vitamine K (µg)
-1
-Vitamine E (mg-α-ET)99
-0,5/g
-
-96
-97
-98
-99
-
-par 100 kcal
 Maximum
 
 Minimum
@@ -3358,10 +3295,46 @@ Maximum
 25
 5
 
+Vitamines
+par 100 kJ
+Minimum
+
+Vitamine A (g-ER)97
+14
+Vitamine D (g)98
+0,25
+Vitamine B1 (thiamine) (µg) 14
+Vitamine B2 (riboflavine) (µg) 19
+Niacine (g)99
+72
+95
+Acide pantothénique (µg)
+Vitamine B6 (µg)
+9
+Biotine (µg)
+0,4
+2,5
+Acide folique (µg)
+Vitamine B12 (µg)
+0,025
+Vitamine C (mg)
+2,5
+1
+Vitamine K (µg)
+Vitamine E (mg--ET)100
+0,5/g
+
+97
+98
+99
+100
+
+par 100 kcal
+
 ER = équivalent rétinol all-trans.
 Sous forme de cholécalciférol ou ergocalciférol, dont 10 µg = 400 UI de vitamines D.
 Niacine préformée.
-α–ET= d–α–équivalent tocophérol.
+–ET= d––équivalent tocophérol.
 
 45
 
@@ -3375,26 +3348,12 @@ Minimum
 par 100 kcal
 Maximum
 
-Maximum
-
 d’acides
 polyinsaturés
 exprimés en
 acide linoléique corrigé
 des doubles
 liaisons101,
-mais en
-aucun cas
-inférieur à
-0,5 mg/100
-kcal disponibles
-
-d’acides
-polyinsaturés
-exprimés en
-acide linoléique corrigé
-des doubles
-liaisons100,
 mais en
 aucun cas
 inférieur à
@@ -3405,6 +3364,20 @@ kJ disponibles
 
 Minimum
 
+Maximum
+
+d’acides
+polyinsaturés
+exprimés en
+acide linoléique corrigé
+des doubles
+liaisons102,
+mais en
+aucun cas
+inférieur à
+0,5 mg/100
+kcal disponibles
+
 Nucléotides
 Les nucléotides suivants peuvent être ajoutés:
 
@@ -3414,11 +3387,11 @@ Monophosphate 5’ d’adénosine
 Monophosphate 5’ de guanosine
 Monophosphate 5’ d’inosine
 
-100
-
-Maximum102
+101
 
 Maximum103
+
+Maximum104
 
 (mg/100 kJ)
 
@@ -3438,10 +3411,10 @@ Maximum103
 
 0,5 mg α-ET/1 g acide linoléique (18:2 n-6); 0,75 mg α-ET/1 g acide α-linolénique
 (18:3 n-3); 1,0 mg α-ET/1 g acide arachidonique (20:4 n-6); 1,25 mg α-ET/1 g acide eicosapentaénoïque (20:5 n-3); 1,5 mg α-ET/1 g acide docosahexaénoïque (22:6 n-3).
-101 0,5 mg α-ET/1 g acide linoléique (18:2 n-6); 0,75 mg α-ET/1 g acide α-linolénique
+102 0,5 mg α-ET/1 g acide linoléique (18:2 n-6); 0,75 mg α-ET/1 g acide α-linolénique
 (18:3 n-3); 1,0 mg α-ET/1 g acide arachidonique (20:4 n-6); 1,25 mg α-ET/1 g acide eicosapentaénoïque (20:5 n-3); 1,5 mg α-ET/1 g acide docosahexaénoïque (22:6 n-3).
-102 La concentration en nucléotides ne peut dépasser 1,2 mg/100 kJ (5 mg/100 kcal).
 103 La concentration en nucléotides ne peut dépasser 1,2 mg/100 kJ (5 mg/100 kcal).
+104 La concentration en nucléotides ne peut dépasser 1,2 mg/100 kJ (5 mg/100 kcal).
 
 46
 
@@ -3449,7 +3422,7 @@ Maximum103
 
 Aliments spéciaux
 
-Annexe 6104
+Annexe 6105
 (art. 18a, al. 5, et 19, al. 10)
 
 Valeurs de référence pour l’étiquetage nutritionnel des
@@ -3485,16 +3458,16 @@ Cuivre
 Magnésium
 Manganèse
 
-104
+105
 
-(μg)
+(g)
 400
 7
-(μg)
+(g)
 (mg ET)
 5
-(μg)
 12
+(g)
 (mg)
 45
 (mg)
@@ -3505,14 +3478,14 @@ Manganèse
 7
 (mg)
 0,7
-(μg)
+(g)
 125
-(μg)
+(g)
 0,8
 (mg)
 3
-(μg)
 10
+(g)
 (mg)
 550
 (mg)
@@ -3528,8 +3501,8 @@ Manganèse
 (mg)
 5
 80
-(μg)
-(μg)
+(g)
+(g)
 20
 (mg)
 0,5
@@ -3943,7 +3916,7 @@ vitamine C du produit fini ne peut pas être inférieure à 6 mg/100 kJ
 
 Vitamine A
 Dans les jus de légumes, la teneur en vitamine A du produit fini ne peut pas
-être inférieure à 25 μg ER/100 kJ (100 μg ER/100 kcal)105. L’adjonction de
+être inférieure à 25 μg ER/100 kJ (100 μg ER/100 kcal)106. L’adjonction de
 vitamine A aux aliments autres que les préparations à base de céréales n’est
 pas admise.
 
@@ -3953,7 +3926,7 @@ Vitamine D
 L’adjonction de vitamine D aux aliments autres que les préparations à base
 de céréales n’est pas admise.
 
-105
+106
 
 ER: tous les équivalents trans rétinol.
 
@@ -4132,7 +4105,7 @@ L-chlorhydrate de carnitine
 
 Denrées alimentaires et objets usuels
 
-Annexe 10106
+Annexe 10107
 (art. 19, al. 6)
 
 Teneurs maximales applicables aux vitamines,
@@ -4208,7 +4181,7 @@ Teneur maximale applicable aux préparations à base de céréales.
 Teneur maximale applicable aux produits visés à l’art. 19, al. 3, let. a et b.
 Teneur maximale applicable aux produits visés à l’art. 19, al. 3, let. d.
 
-106
+107
 
 Nouvelle teneur selon le ch. III al. 2 de l’O du DFI du 7 mars 2008 (RO 2008 961).
 
@@ -4280,67 +4253,56 @@ compris les protéines absorbées avec la nourriture ordinaire
 
 59
 
-Annexe 12107
-(art. 20, al. 7 et 13)
-
 817.022.104
 
-en g par ration journalière
+Denrées alimentaires et divers objets usuels
 
-en g par ration journalière
+Annexe 12108
+(art. 20, al. 7 et 13)
 
-Monohydrate
+Liste des substances admises dans les aliments destinés aux personnes ayant besoin d’un apport énergétique
+ou nutritionnel accru (aliments d’appoint)
+Substance
 
-Pyruvate
+Sels
 
-Créatine
+Déclaration
 
-60
+Exigences
 
-Augmentation des performances musculaires
-anaérobies de courte
-durée.
+Mention admise
+
+Conditions
+
+L-carnitine
+
+Base, tartrate,
+fumarate
+
+en mg par ration
+journalière
+
+max. 1000 mg/jour
 
 Sert à transporter les
 acides gras dans les mitochondries et permet leur
 oxydation optimale
 (libération d’énergie).
 
-Mention admise
-
-Remarques
-
-Ne convient pas aux
-Il y a lieu de
-enfants ni aux jeunes en mentionner qu’une
-période de croissance, prise de poids peut
-ne convient pas pour les intervenir.
-traitements de longue
-durée.
-
 Ne doit pas être revendiqué comme produit
 amaigrissant ou pour la
 réduction de la masse
 graisseuse.
 
-Conditions
+Créatine
 
-Nouvelle teneur selon le ch. II de l'O du DFI du 11 mai 2009 (RO 2009 1997). Mise à jour selon le ch. II al. 2 de l'O du DFI du 13 oct. 2010, en vigueur depuis
-le 1er nov. 2010 (RO 2010 4615).
+Monohydrate
 
-max. 200 mg par 100 ml
+en g par ration journalière
 
-D-Ribose
+Pyruvate
 
-107
-
-300 à 1000 mg/jour
-
-Inositol
-
-en mg par 100 ml
-
-max. 1 g par jour
+en g par ration journalière
 
 Dose initiale: jusqu’à
 20 g/jour, durant 7 jours
@@ -4348,30 +4310,78 @@ Dose d’entretien:
 2 à 4 g/jour
 5g
 
-max. 1000 mg/jour
+Augmentation des performances musculaires
+anaérobies de courte
+durée.
 
-Exigences
+Il y a lieu de
+Ne convient pas aux
+enfants ni aux jeunes en mentionner qu’une
+période de croissance, prise de poids peut
+ne convient pas pour les intervenir.
+traitements de longue
+durée.
 
 Choline
 
-en mg par ration
-journalière
+max. 1 g par jour
 
-Base, tartrate,
-fumarate
+Inositol
 
-L-carnitine
+300 à 1000 mg/jour
 
-Déclaration
+D-Ribose
 
-Sels
+108
+
+60
+
+en mg par 100 ml
+
+Remarques
+
+max. 200 mg par 100 ml
+
+Nouvelle teneur selon le ch. II de l'O du DFI du 11 mai 2009 (RO 2009 1997). Mise à jour selon le ch. II al. 2 de l'O du DFI du 13 oct. 2010, en vigueur depuis
+le 1er nov. 2010 (RO 2010 4615).
+
+817.022.104
+
+Aliments spéciaux
 
 Substance
 
-Liste des substances admises dans les aliments destinés aux personnes ayant besoin d’un apport énergétique
-ou nutritionnel accru (aliments d’appoint)
+Déclaration
 
-Denrées alimentaires et divers objets usuels
+Exigences
+
+Caféine
+
+en mg par 100 ml,
+en mg par 100 g,
+en mg par ration
+journalière ou en
+pourcentage
+
+max. 160 mg/jour, en plus Augmentation de courte
+de l’apport normal en
+durée des performances
+physiques
+caféine
+
+Glucuronolactone
+
+en mg par 100 ml
+
+max. 240 mg par 100 ml
+
+L-arginine
+
+en mg par ration journalière max. 2 g/jour
+
+L-ornithine
+L-glutamine
+L-glycine
 
 en mg par ration journalière max. 2 g/jour
 en g par ration journalière
@@ -4379,25 +4389,19 @@ max. 10 g/jour
 en g par ration journalière
 max. 5 g/jour
 
+Taurine
+
 en mg par ration journalière jusqu’à 1000 mg/portion
+
+Acides aminés
 
 en mg par ration
 journalière ou en
 mg/100 g de protéines
 
-L-ornithine
-L-glutamine
-L-glycine
-
-Taurine
-
-Acides aminés
-
 61
 
-en mg par ration journalière max. 2 g/jour
-
-L-arginine
+Sels
 
 apport journalier minimum
 (l’apport optimal est env.
@@ -4410,39 +4414,11 @@ L-valine 800 mg
 L-phénylalanine 1,1 g
 L-isoleucine 700 mg
 
-max. 240 mg par 100 ml
-
-en mg par 100 ml
-
 Mention admise
 
-max. 160 mg/jour, en plus Augmentation de courte
-de l’apport normal en
-durée des performances
-physiques
-caféine
-
-Exigences
-
-Glucuronolactone
-
-Déclaration
-
-en mg par 100 ml,
-en mg par 100 g,
-en mg par ration
-journalière ou en
-pourcentage
-
-Sels
-
-Caféine
-
-Substance
-
-Aliments spéciaux
-
 Conditions
+
+Remarques
 
 Remarque:
 à consommer avec
@@ -4456,15 +4432,11 @@ aux femmes qui
 allaitent ni aux
 personnes sensibles à la caféine.
 
-Remarques
-
-817.022.104
-
 817.022.104
 
 Denrées alimentaires et divers objets usuels
 
-Annexe 13108
+Annexe 13109
 (art. 20, al. 7 et 8, 21, al. 4, 22, al. 3, 4 et 5, 22a, al. 4 et 22b, al. 5)
 
 Vitamines, sels minéraux et autres nutriments:
@@ -4475,7 +4447,7 @@ Apports journaliers admissibles pour les adultes
 
 Vitamines
 Vitamine A
-β-carotène (provitamine A)
+-carotène (provitamine A)
 Vitamine D
 Vitamine E
 Vitamine C
@@ -4489,19 +4461,19 @@ Vitamine B12
 Biotine
 Acide pantothénique
 
-800 μg
+800 g
 4,8 mg
-5 μg
+5 g
 12 mg
 80 mg
-75 μg
+75 g
 1,1 mg
 1,4 mg
 16 mg
 1,4 mg
-200 μg
-2,5 μg
-50 μg
+200 g
+2,5 g
+50 g
 6 mg
 
 Sels minéraux et oligo-éléments
@@ -4525,12 +4497,12 @@ Silicium
 14 mg
 375 mg
 10 mg
-150 μg
-55 μg
+150 g
+55 g
 1 mg
 2 mg
-40 μg
-50 μg
+40 g
+50 g
 2000 mg
 800 mg
 200 mg
@@ -4538,7 +4510,7 @@ Silicium
 Autres nutriments
 Coenzyme Q 10
 Isoflavones
-108
+109
 
 62
 
@@ -4591,7 +4563,7 @@ adolescents et aux personnes sous traitement anticoagulant.
 
 Denrées alimentaires et divers objets usuels
 
-Annexe 14109
+Annexe 14110
 (art. 20, al. 7 et 9, 20a, al. 4, 21, al. 5, 22, al. 6, 22a, al. 5, et 22b, al. 6)
 
 Complexes nutritifs admis
@@ -4611,18 +4583,18 @@ Acétate de D-alpha-tocophérol
 Acétate de DL-alpha-tocophérol
 Succinate acide de D-alpha-tocophérol
 Succinate de D-alpha-tocophéryl polyéthylène glycol 1000
-Mélange de tocophérols110
-Tocotriénol tocophérol111
+Mélange de tocophérols111
+Tocotriénol tocophérol112
 Vitamine K
 Phylloquinone (phytoménadione)
-Ménaquinone112
+Ménaquinone113
 
-109
+110
 
 Nouvelle teneur selon le ch. II al. 3 de l'O du DFI du 13 oct. 2010, en vigueur depuis le
 1er nov. 2010 (RO 2010 4615).
-110 Alpha-tocophérol < 20 %, bêta-tocophérol < 10 %, gamma-tocophérol 50–70 % et deltatocophérol 10–30 %
-111 Niveaux typiques des différents tocophérols et tocotriénols:
+111 Alpha-tocophérol < 20 %, bêta-tocophérol < 10 %, gamma-tocophérol 50–70 % et deltatocophérol 10–30 %
+112 Niveaux typiques des différents tocophérols et tocotriénols:
 – 115 mg/g d’alpha-tocophérol (101 mg/g minimum),
 – 5 mg/g de bêta-tocophérol (< 1 mg/g minimum),
 – 45 mg/g de gamma-tocophérol (25 mg/g minimum),
@@ -4631,7 +4603,7 @@ Nouvelle teneur selon le ch. II al. 3 de l'O du DFI du 13 oct. 2010, en vigueur 
 – < 1 mg/g de bêta-tocotriénol (< 1 mg/g minimum),
 – 82 mg/g de gamma-tocotriénol (45 mg/g minimum),
 – 5 mg/g de delta-tocotriénol (1 mg/g minimum).
-112 Ménaquinone se présentant principalement sous la forme de ménaquinone-7 et, dans une
+113 Ménaquinone se présentant principalement sous la forme de ménaquinone-7 et, dans une
 moindre mesure, de ménaquinone-6
 
 64
@@ -4835,7 +4807,7 @@ Malate de potassium
 Sels potassiques de l’acide orthophosphorique
 Sélénium
 L-sélénométhionine
-Levure enrichie en sélénium113
+Levure enrichie en sélénium114
 Acide sélénieux
 Sélénate de sodium
 Hydrogénosélénite de sodium
@@ -4859,7 +4831,7 @@ Bore
 Acide borique
 Borate de sodium
 
-113
+114
 
 Levures enrichies en sélénium produites par culture en présence de sélénite de sodium
 comme source de sélénium et dont la teneur en sélénium, sous la forme déshydratée telle
@@ -4958,7 +4930,7 @@ Zéaxanthine (extrait de tagète)
 
 Denrées alimentaires et divers objets usuels
 
-Annexe 14a114
+Annexe 14a115
 (art. 20a)
 
 Composition essentielle des aliments diététiques destinés à des
@@ -4966,7 +4938,7 @@ fins médicales spéciales
 Les spécifications portent sur les produits prêts à l’emploi qui sont commercialisés
 tels quels ou qui doivent être reconstitués selon les instructions du fabricant.
 
-114
+115
 
 72
 
@@ -5314,11 +5286,11 @@ Vitamine A
 
 Vitamine D (μg)
 
-0,12
-
 0,65/0,75a
 
 0,5
+
+0,12
 
 2,5/3a
 
@@ -5551,24 +5523,25 @@ Cuivre (μg)
 
 15
 
-60
-
-500
-
 Iode (μg)
 
 1,55
 
+Sélénium (μg)
+
+0,6
+
 125
+
+60
+
+500
+
 8,4
 
 6,5
 
 35
-
-Sélénium (μg)
-
-0,6
 
 2,5
 
