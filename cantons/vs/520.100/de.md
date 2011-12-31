@@ -1,750 +1,749 @@
 ---
 jurisdiction: "VS"
 number: "520.100"
-title: "Vollzugsverordnung zum Ausführungsgesetz des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz"
+title: "Ausführungsverordnung zum Gesetz über den Zivilschutz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/97325/de"
+version: "2012-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/520.100/versions/2424/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19131"
-format: "pdf"
+format: "lexwork"
 ---
 
 520.100
--1-
 
-Vollzugsverordnung
-zum Ausführungsgesetz des Bundesgesetzes über
-den Bevölkerungsschutz und den Zivilschutz
-vom 7. Dezember 2005
+Ausführungsverordnung zum Gesetz über den Zivilschutz
+
+(AZV)
+
+vom 26.01.2011 (Stand 01.01.2012)
 
 Der Staatsrat des Kantons Wallis
-eingesehen die Artikel 57 Absatz 1 der Kantonsverfassung und Artikel 89 des
-Gesetzes über die Organisation der Räte und die Beziehungen zwischen den
-Gewalten;
-eingesehen die Artikel 2, 5, 10 und 21 des Ausführungsgesetzes über den Bevölkerungsschutz und den Zivilschutz vom 11. Februar 2005;
-auf Antrag des Departements für Finanzen, Institutionen und Sicherheit,
+
+eingesehen Artikel 57 Absatz 1 der Kantonsverfassung;
+
+eingesehen Artikel 89 des Gesetzes über die Organisation der Räte und die Beziehungen zwischen den Gewalten;
+
+eingesehen Artikel 54 des kantonalen Gesetzes über den Zivilschutz vom 10. September 2010 (GZS);
+
+eingesehen die Bundesverordnung über den Zivilschutz vom 5. Dezember 2003;
+
+eingesehen die Bundesverordnung über Einsätze des Zivilschutzes zugunsten der Gemeinschaft vom 6. Juni 2008;
+
+eingesehen die Bundesverordnung über die Funktionen, die Grade und den Sold im Zivilschutz vom 9. Dezember 2003;
+
+eingesehen die Weisungen des Bundes im Bereich des Zivilschutzes;
+
+eingesehen das Gemeindegesetz vom 5. Februar 2004;
+
+auf Antrag des Departements für Sicherheit, Sozialwesen und Integration,
+
 verordnet:
 
-1. Kapitel: Information
-Art. 1
-Allgemeine Informationen
-1
-Das kantonale Amt für Zivilschutz (kantonales Amt), die Gemeinden und die
-Zivilschutzkommandanten informieren die Bevölkerung regelmässig über den
-Zweck und die Aufgaben des Zivilschutzes.
-2
-Das für den Zivilschutz verantwortliche Departement (Departement), die
-Gemeinden und die Betreiber von Stauanlagen informieren die Bevölkerung
-regelmässig über die Verhaltensmassnahmen im Falle eines allgemeinen
-Alarms und bei Wasseralarm.
-3
-Das Departement und die Gemeinden suchen die Zusammenarbeit mit den
-Walliser-Zivilschutzverbänden, den Partnern des Bevölkerungsschutzes und
-weiteren Institutionen.
-Art. 2
-Information der Behörden
-Das Departement informiert den Staatsrat und den Grossen Rat periodisch
-über den Vorbereitungsstand des Zivilschutzes.
-Art. 3
-Information bei einem Einsatz
-1
-Im Falle eines Einsatzes des Zivilschutzes bei Ereignissen kleineren Ausmasses obliegt die öffentliche Information der Bevölkerung, unter Vorbehalt
-einer Kompetenzabtretung, dem kantonalen Amt.
-2
-Bei Grossereignissen obliegt sie dem Staatsrat, bzw. dem Präfekten oder dem
-Gemeinderat.
+# 1 Allgemeine Bestimmungen und zuständige Behörden
 
-520.100
--2-
+###### Art. 1 Zweck
 
-2. Kapitel: Alarm
-Art. 4
+<sup>1</sup> Die vorliegende Verordnung hat zum Ziel, die Bestimmungen des kantonalen Gesetzes über den Zivilschutz vom 10. September 2010 (nachstehend: das Gesetz) zu erläutern und zu ergänzen.
 
-Vorbereitung, Anordnung der Alarmierung und Verbreitung der
-Verhaltensanweisungen
-Die Vorbereitung des Alarms, die Anordnung zur Alarmauslösung und die
-Verbreitung der Verhaltensanweisungen sind im Gesetz über die Organisation
-im Falle von Katastrophen und ausserordentlichen Lagen geregelt.
-2
-Bis zum Inkrafttreten der diesbezüglichen Bestimmungen des Gesetzes über
-die Organisation im Falle von Katastrophen und ausserordentlichen Lagen
-werden die Vorbereitung des Alarms, die Anordnung zur Alarmauslösung und
-die Verbreitung der Verhaltensanweisungen durch eine Richtlinie des Staatsrates geregelt.
-1
+###### Art. 2 Ausführung der Aufgaben (Art. 5, 6 GZS)
 
-Art. 5
-Auslösung
-Die Gemeinde bestimmt die Verantwortlichen, damit die Auslösung des allgemeinen Alarms zu jeder Zeit sichergestellt ist.
-Art. 6
-Bereitstellung der Alarmmittel
-1
-Die Gemeinden installieren die stationären Alarmmittel zur Auslösung des
-allgemeinen Alarms gemäss den Vorschriften der Bundesorgane und des kantonalen Amtes.
-2
-Sie schaffen für Gebiete, die nicht mit stationären Sirenen abgedeckt werden
-können, mobile Sirenen an.
-3
-Sie planen die notwendigen Massnahmen zur Information der Bewohner, die
-mit den üblichen Alarmmitteln nicht erreicht werden können.
-Art. 7
-Probealarme
-1
-Die Probealarme erfolgen gemäss Vorschriften der zuständigen Bundesstellen und des kantonalen Amtes.
-2
-Das Departement informiert die Bevölkerung darüber im Amtsblatt und über
-die Medien.
-3
-Die Zivilschutzorganisationen beteiligen sich an den jährlichen Alarmproben
-gemäss den Anordnungen des kantonalen Amtes.
-Art. 8
-Aufsicht
-Das kantonale Amt wacht darüber, dass die Gemeinden ihre Pflichten im Bereiche der Alarmierung erfüllen.
-Art 9
-Aufgaben des Zivilschutzkommandanten
-1
-Der Zivilschutzkommandant plant in Zusammenarbeit mit dem kantonalen
-Amt, dem kommunalen oder interkommunalen zivilen Führungsorgan, den
-Betreibern von Stauanlagen und den Partnerorganisationen die Schutzmassnahmen zu Gunsten der Bevölkerung.
-2
-Diese Massnahmen betreffen insbesondere:
-a) den Schutz der Bevölkerung am Ort;
-b) die Anweisungen zur Evakuierung;
-c) die zu benützenden Sammelplätze und Fluchtwege;
+<sup>1</sup> Das für die Sicherheit zuständige Departement nimmt seine Führungs-, Koordinations- und Aufsichtsaufgaben im Zivilschutz über die Dienststelle wahr, welcher der Zivilschutz unterstellt ist (nachstehend: die Dienststelle).
 
-520.100
--3d) die Modalitäten zur Information an die Bevölkerung.
-3
-Er überwacht insbesondere die gute Funktionstüchtigkeit der Einrichtungen
-des allgemeinen Alarms und die flächendeckende Alarmierung der Wohnund Arbeitsgebiete bei einem allgemeinen Alarm und bei Wasseralarm. Im
-Falle von Mängeln unterbreitet er Verbesserungsvorschläge an die zuständigen Behörden.
-4
-Im Falle der Alarmauslösung befasst sich der Zivilschutzkommandant insbesondere mit folgenden Aufgaben:
-a) Mithilfe bei der Übermittlung des mobilen und telephonischen Alarmes für
-Gebiete, die nicht mit den stationären Mitteln abgedeckt werden können;
-b) Evakuierung der Bevölkerung der gefährdeten Gebiete;
-c) Organisation und Betrieb von Betreuungsstellen;
-d) Unterstützung der Partnerorganisationen.
-Art. 10
-Kosten
-1
-Die Kosten betreffend die Anschaffung der Mittel zur Alarmierung gehen zu
-Lasten des Bundes.
-2
-Der Kanton trägt die Kosten für den Betrieb und den Unterhalt der Alarmzentralen (allgemeiner Alarm).
-3
-Die Gemeinden tragen die Kosten für den Betrieb und den Unterhalt des
-Alarmübermittlungssystems an die Bevölkerung (allgemeiner Alarm) auf ihrem Gebiet.
+<sup>2</sup> Die Dienststelle nimmt ihre Aufgaben insbesondere über das kantonale Zivilschutzamt wahr (nachstehend: Amt).
 
-3. Kapitel: Hilfeleistung und regionale Einsatzdetachemente
-1. Abschnitt: Hilfeleistung
-Art. 11
-Grundsatz
-1
-Die Hilfeleistung wird gemäss den im Gesetz über die Organisation im Falle
-von Katastrophen und ausserordentlichen Lagen festgelegten Prinzipien der
-Solidarität und der Subsidiarität organisiert.
-2
-Die Zivilschutzorganisationen (ZSO) sind gehalten, sich gegenseitig Hilfe zu
-leisten.
-3
-Das Departement entscheidet abschliessend bei Streitfällen zwischen den
-Gemeinden betreffend die gegenseitige Hilfeleistung.
-Art. 12
-Zuständige Behörden
-1
-Die Hilfeleistung der angrenzenden Gemeinden wird durch die geschädigte
-Gemeinde angefordert.
-2
-Die Hilfeleistung auf regionaler, kantonaler und interkantonaler Ebene liegt
-in der Zuständigkeit des Departements.
-Art. 13
-Zurverfügungstellung
-Auf Antrag des Departements sind die Gemeinden gehalten, Angehörige der
-ZSO, das Material, Schutzbauten und öffentliche Schutzräume der geschädigten Gemeinde zur Verfügung zu stellen.
+<sup>3</sup> Für den Abschluss von Leistungsaufträgen mit den Standortgemeinden der ZSO ist das Departement zuständig. Die Kompetenz, mit den Standortgemeinden der ZSO Leistungsaufträge abzuschliessen, liegt beim Departement. Die Dienststelle beteiligt sich gemäss den Angaben des Departements und den Richtlinien des Staatsrats an der Vorbereitung der Programmvereinbarungen (Leistungsaufträge) und der Ausführungspläne.
 
-520.100
--4Art. 14
-Gemeinsame Bestimmungen a) Führung
-Die Zivilschutzformationen, welche für die Hilfeleistung eingesetzt sind, werden durch ihren Zivilschutzkommandanten oder durch eine von ihm bezeichnete Person geführt.
-Art. 15
-b) Dienst
-Das kantonale Amt kann den Ersatz von Kursen und kommunalen Wiederholungskursen durch Hilfseinsätze im Rahmen der gegenseitigen Hilfeleistung
-verlangen.
+<sup>4</sup> Die Kompetenz, Zusatzvereinbarungen für Leistungsaufträge abzuschliessen, welche mit den Standortgemeinden der ZSO vereinbart wurden, wird an die Dienststelle delegiert.
 
-2. Abschnitt: Kantonale und regionale Formationen
-Art. 16
-Struktur
-1
-Jedes regionale Einsatzdetachement umfasst folgende Dienste:
-a) Führungsunterstützung;
-b) Betreuung;
-c) Unterstützung:
-d) Logistik.
-2
-Das kantonale Spezialistendetachement umfasst folgende Dienste:
-a) ABC-Schutz (atomar, biologisch, chemisch);
-b) Psychologische Hilfe:
-c) Beurteilung und Unterstützung bei Naturgefahren.
-3
-Die Sanitätselemente umfassen folgende Dienste:
-a) ein medizinischer Dienst;
-b) ein Pflegedienst.
-Art. 17
-Sanitätsdienst
-Der Sanitätsdienst hat zu gewährleisten:
-a) die Unterstützung der Einsatzpartner und des Gesundheitsdienstes in ausserordentlichen Lagen;
-b) die Aufnahme von kranken, älteren Personen oder Behinderten bei Evakuierungen.
-Art. 18
-Einsatzbereitschaft
-1
-Formationen der regionalen Einsatzdetachemente, des kantonalen Spezialistendetachementes und der Sanitätsdetachemente müssen innert ein bis sechs
-Stunden im Schadengebiet eingesetzt werden können.
-2
-Die Sektion medizinischer Dienst muss jedoch sofort einsatzbereit sein.
-3
-Die Modalitäten betreffend die Vorbereitung der Detachemente werden
-durch Weisungen des Departements geregelt.
+<sup>5</sup> Das für die Gesundheit zuständige Departement ist mittels der Dienststelle für Gesundheitswesen, im Einverständnis mit der Dienststelle zuständig, dem Staat obliegende Massnahmen für die Bauten des Sanitätsdienstes zu treffen.
 
-3. Abschnitt: Kommunale und interkommunale
-Zivilschutzorganisationen (ZSO)
-Art. 19
-Struktur
-1
-Die ZSO umfassen folgende Dienste:
-a) Führungsunterstützung;
+###### Art. 3 Information
 
-520.100
--5b) Schutz und Betreuung;
-c) Kulturgüterschutz (KGS);
-d) Unterstützung;
-e) Logistik.
-2
-Das kantonale Amt kann gewisse Dienste auf regionaler Ebene organisieren.
-Art. 20
-Einsatzbereitschaft a) Grundsatz
-1
-Die ZSO müssen mit den Ersteinsatzgruppen innert ein bis vier Stunden im
-Schadengebiet eingesetzt werden können. Die übrigen Mittel, mit Ausnahme
-der Reservisten, müssen innert 24 Stunden eingesetzt werden können.
-2
-Die Modalitäten betreffend die Einsatzbereitschaft der ZSO sind in Weisungen des Departements geregelt.
-Art. 21
-b) Vorbeugende Massnahmen
-Um bestimmten ausserordentlichen Lagen vorzubeugen, kann der Staatsrat
-anordnen, dass die ZSO den betroffenen Gemeinden oder den Behörden folgende Mittel zur Verfügung stellen:
-a) ihre Zivilschutzpflichtigen;
-b) ihr Material;
-c) die Schutzbauten und öffentlichen Schutzräume.
-Art. 22
-Zuteilung der Schutzdienstpflichtigen
-Die Zuteilung der neuen Schutzdienstpflichtigen an die verschiedenen ZSO
-erfolgt durch das kantonale Amt. In der Regel findet diese Zuteilung anlässlich der Grundausbildung statt.
-Art. 23
-Grade
-Der Staatsrat bestimmt durch Beschluss die Grade:
-a) der Zivilschutzkommandanten und deren Stellvertreter;
-b) der kantonalen und regionalen Detachementchefs und deren Stellvertreter;
-c) der Kader und Spezialisten der Sanitätsdetachemente;
-d) der Kader und Spezialisten der Spezialistendetachemente.
-Art. 24
-Zivilschutzkommandant
-Der Zivilschutzkommandant, welcher über die erforderliche Ausbildung verfügen muss, wird vom Gemeinderat nach Anhörung des kantonalen Amtes
-ernannt.
+<sup>1</sup> Die Information der Öffentlichkeit beim Einsatz des Zivilschutzes obliegt normalerweise der Dienststelle oder diese Kompetenz kann ihr delegiert werden.
 
-4. Kapitel: Material
-Art. 25
-Beschaffung
-1
-Das kantonale Amt bestimmt über die Zuteilung des vom Bund abgegebenen
-Materials an die ZSO.
-2
-Es beschafft die persönliche Ausrüstung sowie das Material der kantonalen
-Detachemente und Formationen.
+<sup>2</sup> Die Information in besonderen und ausserordentlichen Lagen wird durch die Gesetzgebung über die Organisation im Falle von Katastrophen und ausserordentlichen Lagen geregelt.
 
-520.100
--63
+# 2 Zivilschutzorganisationen
 
-Jede ZSO beschafft die zusätzliche persönliche Ausrüstung sowie das zur
-Erfüllung seiner Aufgaben benötigte Material. Der Staatsrat kann die Anschaffung von gewissem Material anordnen.
-4
-Das mit Ersatzbeiträgen angeschaffte Material ist Eigentum der ZSO.
-Art. 26
+###### Art. 4 Einsatzzonen (Art. 8 GZS)
 
-Unterhalt a) Begriff
+<sup>1</sup> Um einen ortsnahen Einsatz und eine Koordination der Mittel auf lokaler Ebene garantieren zu können, ist jede Zivilschutzorganisation (nachstehend: ZSO) in Einsatzzonen unterteilt.
 
-1
+<sup>2</sup> In der Abgrenzung der Einsatzzonen werden insbesondere folgende Kriterien berücksichtigt:
 
-Unter Unterhalt versteht man die Massnahmen zur Erhaltung des Materials
-und die Sicherstellung der Einsatzbereitschaft derselben.
-2
-Der Unterhalt bezieht sich auf die Wartungsarbeiten, Reparaturen und Kontrollen.
-Art. 27
-b) Verantwortliche des Zivilschutzmaterials
-1
-Das kantonale Amt und die ZSO bestimmen einen oder mehrere Materialwarte die für die Lagerung und den Unterhalt ihres Materials verantwortlich
-sind.
-2
-Die kommunale oder interkommunale Zivilschutzstelle führt ein detailliertes
-Inventar über das Material der ZSO. Es stellt auch dessen Verwaltung sicher.
-Art. 28
-c) Reparaturen
-1
-Die ZSO kann die Reparaturarbeiten durch das kantonale Reparaturzentrum
-(Zentrum) oder ein Privatunternehmen vornehmen lassen. Das Zentrum verrechnet die Reparaturarbeiten zu den üblichen Tarifen.
-2
-Das Zentrum stellt im Rahmen der Möglichkeiten die Lieferung der Ersatzteile sicher.
-Art. 29
+- a) ein bestehendes oder sich im Aufbau befindendes kommunales oder interkommunales Führungsorgan;
+- b) das Resultat der Risikoanalyse und der Gefahren der betreffenden Region;
+- c) die Existenz einer Stützpunktfeuerwehr vom Typ B;
+- d) die Existenz von regionalen Kommandoposten;
+- e) die ständige Wohnbevölkerung, die Anzahl der touristischen Betten und die Verkehrsachsen.
 
-Offizielle Kontrollen
+###### Art. 5 Struktur und Sollbestand (Art. 8 GZS)
 
-Das kantonale Amt kontrolliert regelmässig die Lagerung, die Verwaltung und
-den Unterhalt des Materials der ZSO. Es schreibt geeignete Massnahmen zur
-Behebung der Mängel vor.
-Art. 30
-Zivilschutzfremde Benützung
-1
-Der ZS-Kommandant ist befugt das überzählige ZS-Material an Partner oder
-Dritte leihweise abzugeben. Er übermittelt dem kantonalen Amt ein Verzeichnis.
-2
-Das Ersteinsatzmaterial kann nicht an Dritte zur Verfügung gestellt werden.
-3
-Das Departement bestimmt das notwendige Ersteinsatzmaterial der ZSO.
-Art: 31
-Verwaltung des überschüssigen Materials
-1
-Im Rahmen der regionalen Hilfeleistung bildet das kantonale Amt mit dem
-überschüssigen Material einen Material-Pool.
-2
-Die Verwaltung des überschüssigen Materials obliegt dem kantonalen Amt.
+<sup>1</sup> Die beiden nachstehenden ZSO Typen setzen sich wie folgt zusammen:
 
-520.100
--7-
+- a) die ZSO vom Typ A mit 600 Schutzdienstpflichtigen;
+- b) die ZSO vom Typ B mit 450 Schutzdienstpflichtigen.
 
-5. Kapitel: Sanitarische Beurteilung zur Feststellung
-der Tauglichkeit zu einem Zivilschutzdienst
-Art. 32
-Vertrauensärzte
-1
-Für jeden Dienstanlass bestimmt die aufbietende Stelle einen Vertrauensarzt,
-der die sanitarische Beurteilung derjenigen Personen vornimmt die:
-a) aus gesundheitlichen Gründen nicht einrücken können;
-b) eine sanitarische Eintrittmusterung verlangen;
-c) während des Dienstes eine sanitarische Behandlung benötigen;
-d) sich anlässlich eines Dienstes zur sanitarischen Austrittsmusterung stellen.
-2
-Die Verordnung vom 5. Dezember 2003 über die ärztliche Beurteilung der
-Schutzdienstpflichtigen (VABS) ist des Weiteren massgebend.
-Art. 33
-Honorare
-Die Honorare der Vertrauensärzte werden gemäss „medizinischem Tarif
-UV/MV/IV“ berechnet, welcher auf schweizerischer Ebene ausserhalb der
-Spitäler durch die Unfallversicherer angewendet wird.
-Art. 34
-Kosten
-1
-Auf Vorweisung der entsprechenden Belege übernimmt der Kanton die Reisekosten mit öffentlichen Verkehrsmitteln, welche im Zusammenhang mit
-Aufgeboten zu Vertrauensärzten entstehen.
-2
-Die Schutzdienstpflichtigen tragen die Kosten im Zusammenhang mit den
-von ihnen vorgelegten ärztlichen Unterlagen.
+<sup>2</sup> Die ZSO von Visp, Sitten und Martigny sind Organisationen vom Typ A.
 
-6. Kapitel: Kontrollführung der Zivilschutzpflichtigen
-Art. 35
-Zuständige Behörde
-Die Führung der Stammkontrolle der Zivilschutzpflichtigen obliegt dem kantonalen Amt.
-Art. 36
+<sup>3</sup> Die ZSO von Brig-Glis, Siders und Monthey sind Organisationen vom Typ B.
 
-Aufgaben der kommunalen oder interkommunalen
-Zivilschutzstelle:
-Die kommunale oder interkommunale Zivilschutzstelle:
-a) führt gemäss den kantonalen Vorschriften ein Verzeichnis über sämtliche
-Diensttage, die von Angehörigen des ZS auf kommunaler oder interkommunaler Stufe absolviert wurden und Anspruch auf Sold oder Erwerbsausfallentschädigung geben;
-b) meldet dem kantonalen Amt einmal pro Trimester die Mutationen der Zivilschutzpflichtigen;
-c) leitet bei einem Wohnortswechsel die Kontrollunterlagen des betreffenden
-Dienstpflichtigen an die neue Wohngemeinde weiter;
-d) überweist dem kantonalen Amt die sanitarischen Unterlagen der Personen,
-die eine Neubeurteilung Schutzdiensttauglichkeit verlangen;
-e) meldet dem kantonalen Amt jährlich die Anzahl der im Rahmen der ZSO
-geleisteten Diensttage der Zivilschutzpflichtigen;
+<sup>4</sup> Jede ZSO verfügt über mindestens eine Schnelleinsatzgruppe (nachstehend: SEG), welche innerhalb von einer bis vier Stunden zur Unterstützung der anderen Zivilschutzpartner einsatzbereit ist.
 
-520.100
--8f) meldet dem kantonalen Amt die Zivilschutzpflichtigen, welche Anrecht
-auf eine Reduktion der Wehrpflichtersatzabgabe haben.
+<sup>5</sup> Die Dienststelle erläutert mittels Weisungen den für jede Organisation notwendigen Sollbestand sowie deren organisatorische Struktur.
 
-7. Kapitel: Realisierung der Schutzanlagen
-Art. 37
-Neue Schutzanlagen
-1
-Die Schutzanlagen welche durch die ZSO (Kommandoposten, Bereitstellungsanlagen) und den kantonalen Gesundheitsdienst (geschützte Sanitätsstellen, geschützte Spitäler) benötigt werden, sind dem vom Bundesamt bestimmten speziellen administrativen Verfahren unterstellt.
-2
-Vor der Erstellung dieser Bauten hat die Gemeinde oder der Gemeindeverband ein entsprechendes Gesuch an das kantonale Amt einzureichen, welches
-sich zur Notwendigkeit, zum Standort und zu den technischen Ausführungen
-äussert.
-3
-Die für die kantonale Sanitätsplanung anwendbaren Vorschriften sowie die
-ordentliche Gesetzgebung über das Baurecht sind vorbehalten.
-4
-Das kantonale Amt kontrolliert periodisch die Einsatzbereitschaft der
-Schutzanlagen.
-5
-Bei Mängeln schreibt das kantonale Amt die notwendigen Korrekturmassnahmen vor und legt eine Frist für deren Ausführung fest. Wenn nach Ablauf
-dieser Frist die Mängel immer noch teilweise oder ganz bestehen, veranlasst
-das kantonale Amt das Vollzugsverfahren gemäss den Bestimmungen der
-Bundesgesetzgebung und des Gesetzes über das Verwaltungsverfahren und
-die Verwaltungsrechtspflege.
-Art. 38
-Bestehende Schutzbauten
-In Absprache mit dem Bund bestimmt der Kanton die für die Abdeckung der
-Bedürfnisse des Bevölkerungsschutzes notwendigen Schutzbauten.
-Art. 39
-Zivilschutzfremde Nutzung
-1
-Sofern die Einsatzfähigkeit der ZSO jederzeit sichergestellt ist, kann das
-kantonale Amt eine Verwendung der Schutzbauten für andere Zwecke genehmigen.
-2
-Das Gesundheitsdepartement ist, nach Anhörung des kantonalen Amtes,
-zuständig um die Verwendung der geschützten Sanitätsstellen und der geschützten Spitäler für andere Zwecke zu genehmigen und um den Bereitschaftsgrad dieser Bauten herabzusetzen.
-3
-Die Verwendung für Zwecke ausserhalb des Zivilschutzes darf die periodischen Kontrollen der Schutzbauten nicht beeinträchtigen oder verhindern.
-4
-Die Genehmigung des kantonalen Amtes ist unerlässlich für jegliche beabsichtigte Änderung im Innern einer Schutzbaute. Zudem müssen die Vorschriften der Baupolizei und der Feuerpolizei sowie die Bestimmungen betreffend die Arbeitssicherheit und den Umweltschutz eingehalten werden.
+###### Art. 6 Auftrag (Art. 3 GZS)
 
-520.100
--9Art. 40
-Kosten
-Der Staatsrat regelt die Deckung der Kosten für den Unterhalt und den Betrieb
-der geschützten Sanitätsstellen und der geschützten Spitäler.
+<sup>1</sup> Jede ZSO ist beauftragt, den Einsatz der Zivilschutzformationen im normalen, besonderen und ausserordentlichen Fall gemäss den in den Leistungsaufträgen festgelegten Grundsätzen zu planen, zu verwalten und zu führen.
 
-8. Kapitel: Vorzeitige Entlassung, Ausschluss, Neueinteilung
-Art. 41
-Vorzeitige Entlassung
-1
-Dienstpflichtige, welche für eine Partnerorganisation unentbehrlich sind,
-können vorzeitig von der Dienstpflicht im ZS befreit werden.
-2
-Das Gesuch um eine vorzeitige Entlassung muss schriftlich beim kantonalen
-Amt eingereicht werden. Es muss begründet und mit den entsprechenden Belegen versehen sein.
-3
-Das kantonale Amt entscheidet über die vorzeitige Entlassung.
-Art. 42
-Ausschluss, Wiedereinteilung
-Das kantonale Amt entscheidet über den Ausschluss und die Wiedereinteilung.
+<sup>2</sup> Jede ZSO ist verpflichtet, die anderen Partnerorganisationen, welche in Artikel 3 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz erwähnt sind, zu unterstützen.
 
-9. Kapitel: Ausbildung
-Art. 43
-Grundausbildung
-1
-Der Kanton stellt die Grundausbildung sowie diejenige der Kader sicher und
-erteilt die in der Bundesgesetzgebung vorgesehene Weiterausbildung.
-2
-Dauer der Ausbildung:
-a) zwei Wochen für die Grundausbildung (Art. 33 BZG)
-b) eine Woche für jede neue Kaderfunktion (Art. 34 BZG)
-c) im Maximum fünf Tage für die Weiterausbildung, je nach ausgeübter
-Funktion (Art 35 BZG)
-3
-Das kantonale Amt regelt die interkantonale Zusammenarbeit bezüglich der
-Ausbildung.
-Art. 44
-Wiederholungskurse
-1
-Der Kanton und die ZSO organisieren jährlich im folgenden Rahmen Wiederholungskurse für ihre jeweiligen Dienstpflichtigen:
-a) mindestens zwei Tage und maximal eine Woche für die Eingeteilten auf
-Stufe Mannschaft und Spezialisten;
-b) mindestens eine Woche und maximal zwei Wochen für die Kader.
-2
-Die ZSO werden alle zwei Jahre von einem Berufsinstruktor des kantonalen
-Amtes inspiziert.
-Art. 45
-Nachholdienst
-Falls einer Person eine Verschiebung eines Wiederholungskurses gewährt
-wurde, muss diese innerhalb eines Jahres, gerechnet ab dem Dispensationsentscheid, zu einem Nachholdienst aufgeboten werden. Dieser Kurs kann ausserhalb der angestammten ZSO absolviert werden.
+# 3 Kommission der ZSO
 
-520.100
-- 10 Art. 46
-Kantonale Vorschriften
-1
-Das kantonale Amt kann den ZSO die Durchführung gewisser Wiederholungskurse vorschreiben.
-2
-Es kann anordnen, dass Wiederholungskurs im kantonalen Ausbildungszentrum stattfinden.
-3
-Es erlässt Vorschriften für die Ausbildung der Dienstpflichtigen, im speziellen für die Ausbildung der Kader des ZS und der Zivilschutzstellenleiter.
-Art. 47
-Gemeinsame Übungen
-1
-Das kantonale Amt und die ZSO organisieren kommunale und regionale
-Übungen grundsätzlich in Zusammenarbeit mit den Partnerorganisationen im
-Sinne der Bundesgesetzgebung (Artikel 3 BZG) und den Armeetruppen.
-2
-Die ZSO informieren das kantonale Amt über die Übungen mit den Partnerorganisationen und der Armee.
-Art. 48
-Vorbereitungsmassnahmen
-1
-Mindestens acht Wochen vor Beginn des Wiederholungskurses unterbreiten
-die ZS-Kommandanten dem kantonalen Amt folgende Unterlagen zur Genehmigung:
-a) die Aufgebote;
-b) ein ausführliches Arbeitsprogramm.
-2
-Jedem Wiederholungskurs mit einem Einsatz von Formationen geht ein Kaderkurs von ein bis drei Tagen voraus.
-Art. 49
-Personalreserve
-1
-Das kantonale Amt kann dienstpflichtige Personen in die Personalreserve
-einteilen. Es informiert die kommunale oder interkommunale ZS-Stelle.
-2
-Die kommunale oder interkommunale ZS-Stelle meldet dem kantonalen Amt
-die Dienstpflichtigen, welche in die Personalreserve eingeteilt werden sollen.
-3
-Die in der Personalreserve eingeteilten Personen müssen nicht zur Grundausbildung und zu den Wiederholungskursen aufgeboten werden und haben
-keinen Anspruch auf Schutzdienstleistung.
-Art. 50
-Planung
-1
-Das kantonale Amt erstellt jedes Jahr eine allgemeine Planung der Kurse und
-Wiederholungskurse die im Kanton stattfinden. Diese Planung beinhaltet insbesondere die Art, den Ort und die Daten der Dienstanlässe.
-2
-Die Organisation der Ausbildungsdienste ist der Genehmigung des Departements unterstellt.
-3
-Die ZSO melden gemäss den Weisungen des kantonalen Amtes:
-a) die Personen, die an den Bundeskursen teilnehmen müssen;
-b) die Personen, die in den Kader- und Spezialistenkursen auszubilden sind;
-c) die Wiederholungskurse.
+###### Art. 7 Zusammensetzung der Kommission der ZSO (Art. 10 GZS)
 
-520.100
-- 11 Art. 51
-Aufgebot
-1
-Das kantonale Amt bietet alle Dienstpflichtigen zur Grundausbildung sowie
-seine eigenen Bestände zu Wiederholungskursen auf.
-2
-Jede ZSO bietet ihre Dienstpflichtigen zu ihren Wiederholungskursen auf.
-Art. 52
-Ausbildungspersonal
-1
-Unter dem Begriff Ausbildungspersonal versteht man die voll- und nebenamtlichen Instruktoren.
-2
-Der Staatsrat bestimmt periodisch, unter Berücksichtigung des Ausbildungsbedarfes, die Anzahl der voll- und nebenamtlichen Instruktoren.
-3
-Das Departement legt von Fall zu Fall die von den Instruktoren zu absolvierende Ausbildung fest. Es bestimmt ihre Rechte und Pflichten in einem Pflichtenheft.
-4
-Die Instruktoren werden durch den Staatsrat ernannt.
+<sup>1</sup> Der Staatsrat ernennt am Anfang jeder kommunalen Verwaltungsperiode eine Kommission pro ZSO.
 
-10. Kapitel: Schutzräume
-1. Abschnitt: Baupflicht
-Art. 53
-Pflichten der Gemeinde
-Jede Gemeinde ist verpflichtet die erforderlichen Schutzräume für den Schutz
-Ihrer Wohnbevölkerung zu bauen.
-Art. 54
-Pflichten der Eigentümer
-1
-Die Verpflichtung zum Bau der Schutzräume wird ausschliesslich in der
-Bundesgesetzgebung und im kantonalen AGBZG festgelegt.
-2
-Eine Befreiung im Sinne von Artikel 17 Absatz 2 des AGBZG kann erteilt
-werden:
-a) wenn der Schutzraumbau Mehrkosten bewirkt die höher sind als die durch
-die Bundesgesetzgebung vorgeschriebene Kostenbegrenzung;
-b) wenn in der betreffenden Region (Beurteilungsgebiet) genügend Schutzplätze vorhanden sind;
-c) für sämtliche allein stehenden Gebäude in denen sich Personen nur temporär aufhalten;
-d) wenn sich das Gebäude in einem stark gefährdeten Gebiet, namentlich in
-stark überbauten Regionen oder solchen, die sehr stark der Feuergefahr
-oder Naturgefahren ausgesetzt sind, befindet;
-e) wenn das Gebäude weniger als fünf obligatorische Schutzraumplätze aufweist;
-f) für Gebäude die nach dem Minergie-Standard (SIA-Norm) erstellt werden.
-Art. 55
-Inventar
-1
-Die Gemeinden beurteilen in enger Zusammenarbeit mit dem kantonalen
-Amt die Deckung an vollwertigen Schutzplätzen für die ständige Wohnbevölkerung und ermitteln allfällige Schutzplatzdefizite.
+<sup>2</sup> Der Dienstchef oder der Amtschef nimmt in den Kommissionen Einsitz.
 
-520.100
-- 12 2
+<sup>3</sup> Der Zivilschutzkommandant oder sein Stellvertreter, Vertreter der Kantonsverwaltung und der Gemeindeverwaltungen oder Experten können in die Sitzungen der ZSO Kommission eingeladen werden und sich mit konsultativer Stimme beteiligen.
 
-Es wird angenommen, dass in einer Gemeinde oder Region der Schutzraumbedarf dann gedeckt ist, wenn für jeden ständigen Einwohner in der Nähe
-seines Wohnortes ein vollwertiger Schutzplatz verfügbar ist.
-Art. 56
-Verwendung der Eratzbeiträge
-1
-Unter der Oberaufsicht des Kantons können die Ersatzbeträge zugewiesen
-werden:
-a) zur Deckung der anerkannten Mehrkosten für den Bau, die Ausrüstung,
-den Betrieb, den Unterhalt und die Werterhaltung der öffentlichen Schutzräume;
-b) zur Deckung der Kosten für die Ausrüstung der bestehenden vollwertigen
-obligatorischen Schutzräume in öffentlichen Gebäuden;
-c) zur Deckung der Betriebs- und Unterhaltskosten der Schutzanlagen der
-ZSO, sofern diese den Pauschalbeitrag des Bundes übersteigen;
-d) für die Deckung der Kosten die aus der periodischen Kontrolle der Schutzanlagen und der Schutzräume entstehen;
-e) für die Deckung der Kosten die durch die qualitative Klassifizierung der
-Schutzräume entstehen.
-2
-Mit dem Einverständnis des kantonalen Amtes sind die Gemeinden, die
-sämtliche Schutzräume erstellt, modernisiert und ausgerüstet haben, sowie
-jene, deren Finanzierung der noch zu erstellenden oder zu renovierenden
-Schutzräume vollumfänglich mit den Ersatzbeiträgen sichergestellt sind, berechtigt, einen Teil der Ersatzbeiträge zur Bezahlung folgender Kosten zu
-verwenden:
-a) bezüglich der informatisierten Verwaltung des Zivilschutzes;
-b) Betrieb und Unterhalt des Alarm- und Übermittlungsnetzes;
-c) Ausbildung der Dienstpflichtigen;
-d) Anschaffung zusätzlicher persönlicher Ausrüstung der Zivilschutzpflichtigen;
-e) Ausrüstung mit Korpsmaterial;
-f) Ausrüstung mit Informatikmitteln;
-g) Anschaffung von Transportmitteln für Personal und Material.
-3
-Der Staatsrat kann mittels Beschlussverfahren noch weitere Verwendungen
-zulassen.
+<sup>4</sup> Die ZSO Kommission bezeichnet einen Kommissionspräsidenten und einen Sekretär.
 
-2. Abschnitt: Verfahren
-Art. 57
-Spezialbewilligung des Zivilschutzes
-1
-Vor dem Entscheid muss die für die Erteilung der Baubewilligung zuständige Behörde dem Departement im Bereiche des Zivilschutzes alle Projekte für
-den Bau von Wohnhäusern, Heimen, Spitälern und sozial-medizinischen Einrichtungen zum Entscheid unterbreiten.
-2
-Das Departement unterbreitet dem Bundesamt für Bevölkerungsschutz die
-Bauprojekte, für die das Bundesamt zuständig ist. Im Weiteren handelt es
-nach den Vorschriften des AGBZG und der vorliegenden Verordnung.
+<sup>5</sup> Die Dienststelle gewährleistet die juristische und administrative Unterstützung.
 
-520.100
-- 13 Art. 58
-Vorzuweisende Dokumente
-Folgende Unterlagen sind zu unterbreiten
-a) diejenigen Unterlagen, welche für das betreffende Bauobjekt durch das
-kantonale Baugesetz vorgeschrieben sind;
-b) diejenigen Unterlagen, welche durch die Vorschriften des kantonalen Amtes für den Schutzraumbau vorgeschrieben sind (Schutzraumkarte, Schutzraumplan, statische Berechnung, Inneneinrichtung, Ventilation, Kanalisation, usw.).
-Art. 59
-Entscheid
-1
-Das Departement entscheidet über die Schutzraumbaupflicht. Gegebenenfalls genehmigt es die diesbezüglichen Pläne und Unterlagen und verlangt
-Sicherheitsleistungen, wenn Bauten etappenweise erstellt werden und der
-Schutzraum nicht in der ersten Baute realisiert wird.
-2
-Es entscheidet über ein Befreiungsgesuch und legt gegebenenfalls den Ersatzbeitrag fest. Es kann auf das Einkassieren des Ersatzbeitrages für die im
-der Bundesgesetzgebung vorgesehenen Fälle verzichten.
-Art. 60
-Abänderung des Projektes
-Eine Abänderung der Baupläne und der erstellten Schutzräume kann nur mit
-der Bewilligung des Departements vorgenommen werden. Es entscheidet gemäss dem für die Genehmigung anwendbaren Verfahren.
+###### Art. 8 Zuteilungen (Art. 10 GZS)
 
-3. Abschnitt: Abnahme, Kontrolle und Unterhalt
-der Schutzräume
-Art. 61
-Abnahme und Kontrolle a) durch das kantonale Amt
-Nach Abschluss der Arbeiten führt das kantonale Amt die Abnahme und Kontrolle der öffentlichen Schutzräume durch.
-Art. 62
-b) durch den Gemeindeverantwortlichen
-1
-Für die privaten Schutzräume bestimmt die Gemeinde oder die interkommunale ZSO einen oder mehrere Verantwortliche und meldet sie dem kantonalen
-Amt.
-2
-Der Verantwortliche der Bauten ist verpflichtet:
-a) die vom kantonalen Amt speziell organisierten Ausbildungskurse zu besuchen;
-b) sicherzustellen, dass kein Schutzraum erstellt wird, ohne dass eine spezielle Bewilligung im Bereiche des Zivilschutzes vorliegt;
-c) während der Bauphase zu überwachen, dass der Schutzraum gemäss den
-genehmigten Plänen erstellt wird. Er nimmt nach Fertigstellung des
-Schutzraumes die Abnahme aufgrund des Protokollberichtes vor und stellt
-diesen dem Kommandanten der ZSO und dem kantonalen Amt zu.
-d) in Zusammenarbeit mit der Zivilschutzorganisation periodische Kontrollen, mindestens alle fünf Jahre, über den Unterhalt und die Ausrüstung der
-Schutzräume durchzuführen;
+<sup>1</sup> Jede Kommission teilt ihre Vormeinung der Dienstelle mit, wenn diese verlangt wird, insbesondere über:
 
-520.100
-- 14 e) der Gemeinde oder der interkommunalen ZSO allfällige Mängel zu melden;
-f) sich an die besonderen Weisungen des Departements zu halten.
-Art. 63
-Mängel
-1
-Bei Mängeln beim Bau, bei der Ausrüstung und beim Unterhalt des Schutzraumes setzt das kantonale Amt beziehungsweise die Gemeinde dem Hauseigentümer oder dem Verantwortlichen eine dreimonatige Frist zur Behebung
-derselben. Nach Ablauf dieser Frist führt der Schutzraumverantwortliche erneut eine Kontrolle durch.
-2
-Falls nach Ablauf der Frist die Mängel noch ganz oder teilweise bestehen,
-wird der Hauseigentümer dem Departement angezeigt, welches das Vollzugsverfahren gemäss dem eidgenössischen Schutzbautengesetz und dem kantonalen Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege
-einleitet.
-Art. 64
-Benützung der öffentlichen Schutzräume durch Dritte
-1
-Die Vorgaben zur Benützung der öffentlichen Schutzräume durch Dritte sind
-durch Weisungen des Departements geregelt. Das kantonale Amt kann Kontrollen durchführen.
-2
-Die Genehmigung durch das kantonale Amt ist unerlässlich für jegliche vorgesehene Änderung im Innern eines Schutzraumes. Die Vorschriften der Bauund Feuerpolizei sowie die Vorschriften betreffend die Arbeitssicherheit und
-den Umweltschutz müssen befolgt werden. Ausserdem muss die Benutzung
-der öffentlichen Schutzräume durch die Bevölkerung im Falle von Katastrophen oder ausserordentlichen Lagen sichergestellt werden können.
+- a) die Ernennung von ZSO Berufsleuten;
+- b) das Budget der ZSO;
+- c) die wichtigen Optionen in Sachen Sicherheitspolitik innerhalb der ZSO;
+- d) alle anderen technischen oder gemeinnützigen Fragen.
 
-11. Kapitel: Einsatz zu Gunsten der Gemeinschaft
-Art. 65
-Einsatzbedingungen
-Insofern dass die in der Bundesverordnung betreffend die Einsätze zu Gunsten
-der Gemeinschaft festgehaltenen Vorga ben erfüllt sind, können die Zivilschutzangehörigen zur Erledigung von Aufträgen zu Gunsten der Gemeinschaft aufge boten werden.
-Art. 66
-Zuständige Behörden und Bewilligung
-1
-Für die Einsätze zu Gunsten der Gemeinschaft auf kommunaler und interkommunaler Ebene, muss der Antragsteller spätestens drei Monate vor dem
-vorgesehenen Einsatz ein schriftliches Gesuch an die kommunale oder interkommunale Zivilschutzstelle einreichen, welche dieses unverzüglich an das
-kantonale Amt weiterleitet.
-2
-Für die Einsätze zu Gunsten der Gemeinschaft auf kantonaler Ebene, hat der
-Antragsteller drei Monate vor dem vorgesehenen Einsatz ein schriftliches
-Gesuch an das kantonale Amt einzureichen
-3
-Das Gesuch beinhaltet das schriftliche Einverständnis der einzusetzenden
-ZSO und die detaillierten Aufträge für den Zivilschutz.
+<sup>2</sup> Jede Kommission kann an die ZSO-Direktion Anträge über den Einsatz des Zivilschutzes zu Gunsten der Gemeinschaft stellen.
 
-520.100
-- 15 4
+<sup>3</sup> Jede Kommission wird regelmässig durch den Kommandanten über die Aktivitäten der ZSO informiert.
 
-Das kantonale Amt entscheidet über das Gesuch.
+<sup>4</sup> Jede Kommission kann beantragen, über die in Absatz 1 erwähnten Punkte angehört zu werden oder jeden ihr sachdienlich erscheinenden Vorschlag vorzubringen.
 
-Art. 67
-Einsatzleitung
-Der Einsatz der Zivilschutzangehörigen zu Gunsten der Gemeinschaft erfolgt
-unter der Verantwortung des Zivilschutzkommandanten oder unter derjenigen
-eines von ihm bestimmten Zivilschutzangehörigen.
+###### Art. 9 Funktionsweise (Art. 10 GZS)
 
-12. Kapitel: Diverse Bestimmungen
-Art. 68
-Wehrpflichtersatzabgabe
-1
-Die kommunale oder interkommunale Zivilschutzstelle meldet dem kantonalen Amt jährlich bis spätestens am 10. Januar die von den Zivilschutzpflichtigen anlässlich der Wiederholungskurse (Art. 36 BZG), in der Zivilschutzverwaltung (Art. 37 BZG) und bei Einsätzen (Art. 27 Abs. 2 BZG) geleisteten
-Diensttage, welche Anrecht auf eine Reduktion der Wehrpflichtabgabe geben.
-2
-Das kantonale Amt meldet der kantonalen Sektion für Wehrpflichtersatz
-jährlich bis spätestens am 31. Januar die Personen, welche Anrecht auf eine
-Reduktion der Wehrpflichtersatzabgabe haben.
-Art. 69
-Freiwilliger Schutzdienst
-1
-Personen, welche sich freiwillig im Zivilschutz engagieren wollen, übermitteln dem kantonalen Amt ein schriftliches Gesuch.
-2
-Für die Gesuche betreffend die Zuteilung an eine ZSO, konsultiert das kantonale Amt vorgängig die kommunale oder interkommunale Zivilschutzstelle,
-um deren Bedürfnisse zu ermitteln.
-3
-Für Personen, welche nicht an der Rekrutierung im Sinne von Artikel 1 Absatz 2 der Verordnung über den Zivilschutz teilgenommen haben, organisiert
-das kantonale Amt das Einteilungsverfahren in Zusammenarbeit mit der zuständigen kantonalen Behörde.
-4
-Das Departement entscheidet über die Aufnahme von Freiwilligen.
-Art. 70
-Verfahren
-Das Verfahren wird durch das Gesetz über das Verwaltungsverfahren und die
-Verwaltungsrechtspflege geregelt.
+<sup>1</sup> Die Entscheide, Vormeinungen und Vorschläge der Kommissionen werden durch die Mehrheit der anwesenden Mitglieder beschlossen.
 
-13. Kapitel: Übergangs- und Schlussbestimmungen
-Art. 71
-Übergangsrecht
-1
-Bei ihrer Inkraftsetzung ist die vorliegende Verordnung auf hängige Verfahren anwendbar.
-2
-Die gestützt auf die frühere Gesetzgebung vom Departement erlassenen
-Richtlinien sind bis zu deren Neugestaltung weiterhin anwendbar, sofern sie
-nicht im Widerspruch zum BZG und zur vorliegenden Verordnung stehen.
+<sup>2</sup> Wenn die Umstände es erfordern, können die Kommissionen per brieflicher oder elektronischer Korrespondenz konsultiert werden.
 
-520.100
-- 16 Art. 72
-Ausserkraftsetzung
-Alle gegensätzlichen Bestimmungen sind aufgehoben, namentlich die Ausführungsverordnung vom 5. Juni 1996 zum Ausführungsgesetz vom 27 September 1989 zur Bundesgesetzgebung über den Zivilschutz und Schutzräume.
-Art. 73
-Inkraftsetzung
-Die vorliegende Verordnung wird im kantonalen Amtsblatt veröffentlich und
-tritt gleichzeitig mit dem Ausführungsge setz über das Bundesgesetz über den
-Bevölkerungsschutz und Zivilschutz vom 11. Februar 2005 in Kraft.
-So verordnet im Staatsrat zu Sitten, den 7. Dezember 2005.
-Der Präsident des Staatsrates: Claude Roch
-Der Staatskanzler: Henri v. Roten
+<sup>3</sup> Jede Kommission versammelt sich mindestens einmal pro Jahr. Diese gilt als Bericht.
+
+<sup>4</sup> Die diesbezüglichen Betriebsausgaben werden vom ordentlichen Budget der betroffenen ZSO gedeckt.
+
+<sup>5</sup> Im Übrigen erlässt das Departement die notwendigen Richtlinien für die Organisation und den Betrieb der Kommissionen.
+
+# 4 Zivilschutzpersonal
+
+###### Art. 10 Meldung bei den Rekrutierungszentren (Art. 11 GZS)
+
+<sup>1</sup> Das Amt teilt den Kommandanten der Rekrutierungszentren die notwendige Anzahl an Schutzdienstpflichtigen mit, eingeteilt nach Grundfunktionen, sowie die Zeitspanne und den Ort der Grundausbildung.
+
+###### Art. 11 Zuteilung der Schutzdienstpflichtigen (Art. 11 GZS)
+
+<sup>1</sup> Am Ende der Grundausbildung teilt das Amt die Schutzdienstpflichtigen zu.
+
+<sup>2</sup> Die ZSO teilt sie den verschiedenen Abteilungen zu.
+
+<sup>3</sup> Im Übrigen bleibt Artikel 11 Absatz 3 des Gesetzes vorbehalten.
+
+###### Art. 12 Personalreserve, Bedingungen und Kompetenz (Art. 11 GZS)
+
+<sup>1</sup> Grundsätzlich können Schutzdienstpflichtige in die Personalreserve eingeteilt werden, sofern der Sollbestand erreicht ist.
+
+<sup>2</sup> Der Schutzdienstpflichtige, der nach dem abgeschlossenen 26. Lebensjahr noch keine Grundausbildung absolviert hat, wird in die Personalreserve eingeteilt.
+
+<sup>3</sup> Personen, welche am Ende der Grundausbildung nicht über die erforderlichen Qualifikationen verfügen oder deren Verhalten den problemlosen Ablauf der Zivilschutzdienste gestört hat, können ebenfalls in die Personalreserve eingeteilt werden.
+
+<sup>4</sup> Die nicht ausgebildeten Personen in der Personalreserve können nicht zu Einsätzen und Wiederholungskursen aufgeboten werden.
+
+<sup>5</sup> Die ausgebildeten Personen der Personalreserve können in besonderen und ausserordentlichen Situationen zu Einsätzen aufgeboten werden.
+
+<sup>6</sup> Das Amt ist für die Zuteilung der Schutzdienstpflichtigen in die Personalreserve zuständig.
+
+###### Art. 13 Freiwilliger Schutzdienst - Verfahren (Art. 12 GZS)
+
+<sup>1</sup> Die Person, die freiwillig Schutzdienst leisten möchte, reicht beim Zivilschutzkommandanten seines Wohnortes mittels eines dafür vorgesehenen Formulars ein schriftliches Gesuch ein.
+
+<sup>2</sup> Der Kommandant leitet das Gesuch zusammen mit seiner Vormeinung an das Amt weiter.
+
+<sup>3</sup> Das Amt entscheidet über die Zulassung des Freiwilligen, unter Vorbehalt des Tauglichkeitsentscheides gemäss der Bundesverordnung über die Rekrutierung.
+
+<sup>4</sup> Der Freiwillige, dessen Zulassungsgesuch akzeptiert ist und sofern er sich einer Rekrutierung unterzieht, erhält die notwendigen Informationen über die Rekrutierung vom zuständigen Amt für Militärwesen.
+
+###### Art. 14 Freiwilliger Schutzdienst - Dauer (Art. 12 GZS)
+
+<sup>1</sup> Die minimale Dauer für einen freiwilligen Schutzdienst beträgt drei Jahre.
+
+<sup>2</sup> Am Ende dieser Frist wird der freiwillige Schutzdienst stillschweigend von Jahr zu Jahr verlängert, bis die Person ihr 50. Altersjahr abgeschlossen hat und sofern sie kein schriftliches Dienstbefreiungsgesuch eingereicht hat.
+
+<sup>3</sup> Das Dienstbefreiungsgesuch muss dem Amt spätestens drei Monate vor Ende des abgemachten Engagements zugestellt werden.
+
+###### Art. 15 Vorzeitige Befreiung (Art. 13 GZS)
+
+<sup>1</sup> Gemäss den diesbezüglichen eidgenössischen Richtlinien entscheidet das Amt über eine vorzeitige Befreiung und eine Wiedereingliederung in den Zivilschutz.
+
+<sup>2</sup> Das vorzeitige Befreiungsgesuch muss vom Antragsteller mittels eines zu diesem Zweck vorgesehenen Formulars und zusammen mit dem Dienstbüchlein des Schutzdienstpflichtigen dem Amt zugestellt werden.
+
+<sup>3</sup> Für die vorzeitige Befreiung der Feuerwehrleute ist die Vormeinung des kantonalen Amtes für Feuerwesen erforderlich.
+
+<sup>4</sup> Wenn das Motiv der vorzeitigen Befreiung beendet ist, muss der Gesuchsteller dies dem Amt innert drei Monaten ab Ablauf des Befreiungsmotivs melden.
+
+###### Art. 16 Freistellung - Ausschluss (Art. 14 GZS)
+
+<sup>1</sup> Die Freistellung vom Zivilschutz wird von Amts wegen durch das Amt ausgesprochen, sofern die durch Bundesrecht vorgesehenen Bedingungen erfüllt sind.
+
+<sup>2</sup> Am Ende jedes Kalenderjahres nimmt das Amt die Freistellung der Schutzdienstpflichtigen vor, die ihre Dienstverpflichtungen erfüllt haben, und setzt die interessierten Personen in Kenntnis.
+
+<sup>3</sup> Nach Anhörung des zuständigen Kommandanten entscheidet die Dienststelle über den Ausschluss oder die Wiedereingliederung in den Zivilschutz.
+
+###### Art. 17 Dienstverschiebung und Urlaub - Kompetenz (Art. 15 GZS)
+
+<sup>1</sup> Die für das Aufgebot zuständige Stelle entscheidet über Dienstverschiebung und Urlaub, welche vor dem Dienstanfang beantragt werden.
+
+<sup>2</sup> Während des Dienstes liegt die Kompetenz zur Erteilung von Urlaub und administrativen Entlassungen beim Kursleiter, resp. beim Kurskommandanten, der für die Ausbildung engagiert worden ist.
+
+<sup>3</sup> Die Dienstverschiebung und der Urlaub können nur aus zwingenden Gründen gewährt werden. Die Bestimmungen der Bundesverordnung über die Militärpflicht sind analog anwendbar.
+
+<sup>4</sup> Im Falle einer Verschiebung eines Ausbildungsdienstes, setzt das Amt den Nachholdienst grundsätzlich innerhalb desselben Jahres fest.
+
+<sup>5</sup> Im Falle einer Verschiebung eines Wiederholungskurses setzt der Kommandant den Nachholdienst grundsätzlich innerhalb desselben Jahres fest.
+
+###### Art. 18 Dienstverschiebung und Urlaub aus Gesundheitsgründen (Art. 15 GZS)
+
+<sup>1</sup> Die ärztliche Beurteilung über die Dienstpflichttauglichkeit der Schutzdienstpflichtigen liegt in der Kompetenz:
+
+- a) des beratenden Arztes der aufbietenden Behörde, sofern das Gesuch vor Dienstantritt gestellt wird;
+- b) des diensthabenden Arztes, sofern das Gesuch während des Dienstes gestellt wird.
+
+<sup>2</sup> Die kranke oder verunfallte Person, die fähig ist sich fortzubewegen, muss beim Dienstantritt anwesend sein.
+
+<sup>3</sup> Im Übrigen ist die Bundesverordnung über die medizinische Beurteilung der Diensttauglichkeit und der Dienstfähigkeit anwendbar.
+
+###### Art. 19 Grad und Bedingungen zur Ernennung der Zivilschutzkommandanten und des hauptberuflichen Personals (Art. 45 GZS)
+
+<sup>1</sup> Die Ernennung zum ZSO Kommandanten unterliegt folgenden Bedingungen:
+
+- a) er muss seit mindestens drei Jahren als Abteilungsleiter im Zivilschutz tätig sein;
+- b) er muss die verlangte eidgenössische Ausbildung absolviert haben oder sich verpflichten, diese innerhalb eines Jahres nach der Ernennung zu absolvieren;
+- c) er muss den verlangten eidgenössischen Lehrgang für das nebenberufliche Zivilschutzlehrpersonal absolviert haben oder sich verpflichten, diesen innerhalb eines Jahres nach Ernennung zu absolvieren.
+
+<sup>2</sup> Das Departement legt durch Verfügung die den ZSO Kommandanten zugeteilten Grade fest.
+
+<sup>3</sup> Die Führungsebene der ZSO setzt sich maximal aus 400 Prozent hauptberuflichen Stellen zusammen.
+
+<sup>4</sup> Die Dienststelle teilt die Schutzdienstpflichtigen den verschiedenen Funktionen zu und erteilt nach Anhörung des Kommandanten die Grade. Diese werden gemäss der Bundesverordnung über die Funktionen, die Grade und den Sold im Zivilschutz zugeteilt.
+
+<sup>5</sup> Kader können erst nach der Absolvierung der notwendigen Ausbildung zur Ausübung ihrer neuen Funktion befördert werden.
+
+<sup>6</sup> Nachdem die interessierte Person mindestens zwei Wiederholungskurse absolviert hat, ist die Dienststelle nach Anhörung des Kommandanten zuständig, Offiziere, Unteroffiziere und Soldaten des Zivilschutzes zum nächst höheren Grad zu befördern.
+
+# 5 Aufgebot und Kontrollführung
+
+###### Art. 20 Aufgebot hinsichtlich Einsätzen in einer normalen Lage (Art. 16, 18 GZS)
+
+<sup>1</sup> In einer normalen Lage muss das schriftliche Aufgebot den Schutzdienstpflichtigen mindestens sechs Wochen vor Beginn des Einsatzes zugestellt werden.
+
+<sup>2</sup> Die jährliche Planung der Unterhaltsdienste, die dem Unterhaltspersonal der Schutzanlagen und des Materials zugestellt wird, gilt als Aufgebot. Wiederkehrende Dienstleistungen von jeweils mindestens zwei aufeinander folgenden Stunden werden bei der letzten Dienstleistung im Kalenderjahr vergütet; je acht Stunden oder ein Rest von mindestens zwei Stunden geben Anrecht auf einen Tagessold.
+
+<sup>3</sup> Das vom Kanton verfügte Aufgebot von Schutzdienstpflichtigen hinsichtlich Einsätzen zu Gunsten der Gemeinschaft auf kantonaler, nationaler oder internationaler Ebene, wird vom Amt zugestellt.
+
+<sup>4</sup> Das Aufgebot von Schutzdienstpflichtigen hinsichtlich eines Einsatzes zu Gunsten der Gemeinschaft auf regionaler Ebene wird von der betroffenen ZSO zugestellt.
+
+<sup>5</sup> Das Aufgebot von Schnelleinsatztruppen (SET) kann umgehend vom Amt oder dem ZSO Kommandanten verordnet werden und wird gemäss Artikel 22 Absatz 2 der vorliegenden Verordnung weitergeleitet.
+
+###### Art. 21 Einsatz zu Gunsten der Gemeinschaft, Beschränkung der Anzahl Diensttage (Art. 18 GZS)
+
+<sup>1</sup> Die Anzahl Diensttage für Einsätze zu Gunsten der Gemeinschaft auf kantonaler Ebene ist auf 14 Tage pro Kalenderjahr und Schutzdienstpflichtiger beschränkt.
+
+###### Art. 22 Aufgebot hinsichtlich eines Einsatzes in einer besonderen oder ausserordentlichen Lage (Art. 17 GZS)
+
+<sup>1</sup> In einer besonderen oder ausserordentlichen Lage können die Schutzdienstpflichtigen vom Amt oder vom Kommandanten der betroffenen ZSO unverzüglich aufgeboten werden.
+
+<sup>2</sup> Auf Antrag der zuständigen Führungsorgane oder des Zivilschutzkommandanten leitet die Alarmzentrale der Feuerwehr den Einsatzbefehl dem Zivilschutz des vom Ereignis betroffenen Ortes weiter.
+
+<sup>3</sup> Der Einsatzbefehl wird durch den Telefonalarm oder mit Hilfe anderer elektronischer Mittel weitergeleitet und gilt als Aufgebot.
+
+<sup>4</sup> Gemäss dem erhaltenen Befehl ist der Schutzdienstpflichtige verpflichtet einzurücken.
+
+###### Art. 23 Kontrollführung (Art. 20 GZS)
+
+<sup>1</sup> Die Kontrolldatei der Schutzdienstpflichtigen beinhaltet Name, Vorname, Adresse, Burgerort, Wohnort, Geburtsdatum, Muttersprache, AHV-Nummer, Beruf, Funktion, Grad, Zuteilung, absolvierte Tage und Dienste, Gründe für vorzeitige Dienstbefreiung, Freistellung oder Ausschluss.
+
+<sup>2</sup> Die unter Absatz 1 aufgelisteten Angaben werden spätestens ein Jahr nach der Entlassung aus der Dienstpflicht oder am Ende des freiwilligen Schutzdienstes vernichtet.
+
+<sup>3</sup> Gemäss den diesbezüglichen eidgenössischen Bestimmungen verfügt die Dienststelle über die Daten des Personal-Informationssystems der Armee.
+
+<sup>4</sup> Für die notwendigen Daten zur Kontrolle des Wohnortes der Schutzdienstpflichtigen verfügt die Dienststelle über einen Zugang zur kantonalen Informatikplattform des Einwohnerregisters.
+
+<sup>5</sup> Im Übrigen ist das Gesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister anwendbar.
+
+###### Art. 24 Wehrpflichtersatz
+
+<sup>1</sup> Das Amt teilt der kantonalen Verwaltungseinheit, welche für den Wehrpflichtersatz zuständig ist, per elektronischer Übermittlung bis spätestens zum 31. Januar jedes Kalenderjahres die Liste der Schutzdienstpflichtigen mit, die im vorhergehenden Jahr im Zivilschutz Dienst geleistet haben.
+
+# 6 Ausbildung
+
+###### Art. 25 Ausbildung (Art. 21 GZS)
+
+<sup>1</sup> Unter Vorbehalt der Kompetenz, welche gemäss Bundesrecht ausdrücklich dem Bund zusteht, stellt das Amt die Ausbildung der Schutzdienstpflichtigen sicher.
+
+<sup>2</sup> Dazu verfügt es über das notwendige Personal an Berufsinstruktoren, über das hauptberufliche Personal der ZSO und ein kantonales Ausbildungszentrum.
+
+<sup>3</sup> Es erlässt die notwendigen Anweisungen über die Ausbildung der Schutzdienstpflichtigen, insbesondere über die Ausbildung des Kaders und der Spezialisten der ZSO.
+
+<sup>4</sup> Die Ausbildung des Kaders und der Spezialisten wird in Zusammenarbeit mit dem Bund und den anderen Kantonen organisiert.
+
+<sup>5</sup> Die Dienststelle regelt die interkantonale Zusammenarbeit in Sachen Ausbildung.
+
+###### Art. 26 Ausbildungsdauer (Art. 21 GZS)
+
+<sup>1</sup> Der Ausbildungsdienst dauert:
+
+- a) zwei Wochen für die Grundausbildung;
+- b) eine Woche für jede neue Kaderfunktion;
+- c) maximal fünf Tage für die Fortbildung, je nach ausgeübter Funktion.
+
+###### Art. 27 Allgemeine Jahresplanung (Art. 22 GZS)
+
+<sup>1</sup> Die Dienststelle erarbeitet jedes Jahr eine allgemeine Jahresplanung der Ausbildungsdienste und der Wiederholungskurse, die im Kanton stattfinden.
+
+<sup>2</sup> Dieser Plan erläutert insbesondere Art, Ort und Datum dieser Dienste.
+
+<sup>3</sup> Die Planung der Wiederholungskursdaten wird durch das Amt erstellt, im Einverständnis mit den ZSO Kommandanten, und muss grundsätzlich das ganze Jahr hindurch ein Engagement des Zivilschutzes sicherstellen.
+
+<sup>4</sup> Die Dienststelle legt alljährlich die Zielsetzungen der Wiederholungskurse fest und überwacht die Vorbereitung und die Ausführung.
+
+###### Art. 28 Dauer der Wiederholungskurse - Inspektionen der ZSO (Art. 21 GZS)
+
+<sup>1</sup> Die Dauer der Vorbereitungskurse ist auf maximal drei Tage pro Jahr festgelegt.
+
+<sup>2</sup> Die Dauer der Wiederholungskurse der Mitglieder des Personals, der Kader und der Spezialisten ist durch das Bundesrecht festgelegt.
+
+<sup>3</sup> Die ZSO werden mindestens alle zwei Jahre durch einen Berufsinstruktor des Amtes inspiziert.
+
+<sup>4</sup> Das Amt kann anordnen, dass die Wiederholungskurse im kantonalen Ausbildungszentrum durchgeführt werden.
+
+###### Art. 29 Jahresprogramm und Vorankündigung des Dienstes (Art. 22 GZS)
+
+<sup>1</sup> In Übereinstimmung mit dem zwischen Kanton und Standortgemeinden abgeschlossenen Leistungsauftrag veröffentlicht das Amt alljährlich das Programm der Wiederholungskurse und der zu erreichenden Zielsetzungen, welches von der Dienststelle festgelegt wird.
+
+<sup>2</sup> Jedem betroffenen Schutzdienstpflichtigen wird am Ende jedes Kalenderjahres durch die für das Aufgebot zuständige Behörde eine Vorankündigung des Dienstes zugestellt.
+
+# 7 Bewilligungspflicht
+
+###### Art. 30 Wiederholungskurs - Verfahren
+
+<sup>1</sup> Mindestens acht Wochen vor Beginn des Wiederholungskurses übermittelt der Zivilschutzkommandant dem Amt einen schriftlichen Antrag mittels eines dafür vorgesehenen Formulars, zusammen mit folgenden Dokumenten:
+
+- a) einem detaillierten Programm des Dienstes;
+- b) dem Budget des Kurses;
+- c) eventuellen Materialanfragen.
+
+<sup>2</sup> Nach dem Dienst übermittelt er dem Amt:
+
+- a) einen Bericht über den Kurs;
+- b) die Vorschläge für die Ausbildungsdienste für einen höheren Grad.
+
+###### Art. 31 Einsätze zu Gunsten der Gemeinschaft - Gesuch der Gemeinden
+
+<sup>1</sup> Gemeinden, die zu ihren Gunsten einen Einsatz des Zivilschutzes beantragen, stellen ein schriftliches Gesuch an die Dienststelle, grundsätzlich bis zum 30. September des Vorjahres der geplanten Arbeiten.
+
+###### Art. 32 Einsätze zu Gunsten der Gemeinschaft - Gesuch einer öffentlichen oder privaten Institution
+
+<sup>1</sup> Die Gesuche von Organisationen, Verbänden oder Ausstellern für einen Zivilschutzeinsatz müssen bis zum 30. September des Vorjahres des geplanten Einsatzes bei der Dienststelle schriftlich eingereicht werden.
+
+<sup>2</sup> Die Gesuchsteller müssen den Bedarf, sowie die Art und die Dauer des Einsatzes darlegen.
+
+<sup>3</sup> Sie legen dem Gesuch insbesondere folgende Dokumente bei:
+
+- a) eine Kopie der Verbandsstatuten;
+- b) ein detailliertes Programm der Veranstaltung;
+- c) das Budget der Veranstaltung oder die verlangten Arbeiten.
+
+###### Art. 33 Zuständige Behörde und Verfügung
+
+<sup>1</sup> Die fristgerecht eingereichten Gesuche an die Dienststelle werden dem betroffen ZSO Kommandanten zum Entscheid weitergeleitet.
+
+<sup>2</sup> Die betroffene ZSO-Direktion schickt die Dossiers, zusammen mit ihrer Vormeinung, dem Amt zurück.
+
+<sup>3</sup> Das Amt entscheidet über die Gesuche und meldet dem zuständigen Bundesamt alle genehmigten Einsätze, bevor diese beginnen.
+
+<sup>4</sup> Wenn der Einsatz mehrere ZSO betrifft, bestimmt das Amt eine ZSO, die mit der Koordination und der Führung beauftragt wird.
+
+<sup>5</sup> In der Verfügung werden insbesondere die Dauer des Einsatzes, die maximal für das Ereignis aufgewendete Anzahl Diensttage, sowie der Gesamtbetrag festgelegt.
+
+<sup>6</sup> Vorbehalten bleibt das vom Bundesrecht vorgesehene Verfahren für Gemeinschaftseinsätze auf nationaler Ebene.
+
+###### Art. 34 Einsätze zu Gunsten der Gemeinschaft auf nationaler Ebene
+
+<sup>1</sup> Gemäss der Bundesverordnung über die Einsätze des Zivilschutzes zugunsten der Gemeinschaft wird jedes Gesuch für einen Zivilschutzeinsatz zu Gunsten der Gemeinschaft auf nationaler Ebene an das Amt gestellt, und zwar mittels eines dafür vorgesehenen offiziellen Formulars und spätestens zwei Jahre und drei Monate vor Anfang des Einsatzes.
+
+<sup>2</sup> Dieses ergänzt das Gesuch mit einer Stellungnahme über die Einsatzmöglichkeiten und Verfügbarkeit der Personal-, sowie der Materialressourcen und leitet es an das zuständige Bundesamt zum Entscheid weiter.
+
+# 8 Material und telematische Systeme
+
+###### Art. 35 Unterhalt und periodische Kontrolle des Materials und Verfahrensbestimmungen (Art. 24 GZS)
+
+<sup>1</sup> Gemäss den diesbezüglichen Richtlinien des Bundes kontrolliert das Amt mindestens alle fünf bis sieben Jahre die Lagerung, die Verwaltung und den Unterhalt des Materials der ZSO.
+
+<sup>2</sup> Unter Unterhalt des Materials wird jede Massnahme verstanden, die dazu dient, das Material zu erhalten und nach einem Einsatz oder einem Instruktionsdienst den ursprünglich intakten Zustand wiederherzustellen.
+
+<sup>3</sup> Sollten Mängel festgestellt werden, mahnt das Amt die ZSO und räumt ihr folgende Fristen ein, um die festgestellten Mängel zu beheben:
+
+- a) droht ein Mangel Menschenleben zu gefährden, wird der Gebrauch des betroffenen Materials sofort verboten;
+- b) droht ein Mangel einen schon bestehenden Mangel zu verschlimmern: zwei Wochen;
+- c) in allen andern Fällen: drei Monate.
+
+<sup>4</sup> Falls die ZSO nach der gewährten Frist sich weigert, die vorgeschriebenen Massnahmen auszuführen, trifft das Amt einen Entscheid und lässt sie auf Kosten der säumigen ZSO ausführen.
+
+###### Art. 36 Reparaturen (Art. 24 GZS)
+
+<sup>1</sup> Die ZSO kann die Reparaturarbeiten der kantonalen Reparaturwerkstätte oder einem Privatunternehmen anvertrauen.
+
+<sup>2</sup> Die kantonale Reparaturwerkstätte verrechnet die erbrachten Leistungen zum gängigen Tarif, der regelmässig vom Staatsrat festgelegt wird.
+
+<sup>3</sup> Die kantonale Reparaturwerkstätte stellt im Rahmen des Möglichen die Lieferungen von Ersatzteilen an die ZSO sicher.
+
+###### Art. 37 Verwaltung des überschüssigen Materials (Art. 23 GZS)
+
+<sup>1</sup> Im Rahmen der gegenseitigen regionalen Hilfeleistung bildet die Dienststelle ein Lager an überschüssigem Material.
+
+<sup>2</sup> Die Einlagerung und der Unterhalt des überschüssigen Materials obliegen dem Amt.
+
+# 9 Schutzbauten
+
+## 9.1 Schutzräume im Allgemeinen
+
+###### Art. 38 Pflicht der Gemeinde (Art. 26 GZS)
+
+<sup>1</sup> Jede Gemeinde ist verpflichtet die erforderlichen Schutzräume für den Schutz Ihrer Wohnbevölkerung zu bauen.
+
+<sup>2</sup> Im Einverständnis mit der Gemeinde legt die Dienststelle den Zeitplan für die Ausführung fest.
+
+<sup>3</sup> In jedem Fall sind die Gemeinden, deren Deckungsgrad unter 50 Prozent liegt, dazu verpflichtet, die fehlenden Schutzräume innerhalb der von der Dienststelle festgelegten Fristen zu erstellen.
+
+###### Art. 39 Pflicht der Eigentümer (Art. 26 GZS)
+
+<sup>1</sup> Die Eigentümer sind verpflichtet, ihre Schutzbauten und ihr Material gemäss den diesbezüglichen eidgenössischen und kantonalen Vorschriften zu unterhalten.
+
+###### Art. 40 Befreiung (Art. 26 GZS)
+
+<sup>1</sup> Eine Befreiung im Sinne von Artikel 26 Absatz 3 des Gesetzes kann gemäss den diesbezüglichen Bestimmungen der Bundesverordnung über den Zivilschutz und den Anweisungen des Bundes gewährt werden.
+
+###### Art. 41 Verwaltung der Schutzplätze - Inventar
+
+<sup>1</sup> In enger Zusammenarbeit mit den Gemeinden und unter Aufsicht des Amtes beurteilt die ZSO die Deckung an den notwendigen vollwertigen Schutzplätzen für die ständige Wohnbevölkerung und ermittelt allfällige Defizite.
+
+<sup>2</sup> In Zusammenarbeit mit den Gemeinden und den ZSO Kommissionen legt das Amt die Beurteilungsgebiete für die Gewährung der Schutzplätze fest.
+
+<sup>3</sup> Am 31. März jedes Kalenderjahres:
+
+- a) teilt jede Gemeinde der ZSO und dem Amt die Anzahl der ständigen Einwohner auf dem Gemeindegebiet und die Anzahl der neuen und aktuellen Schutzplätze mit;
+- b) die ZSO aktualisiert die Verwaltung der Schutzplätze und teilt sie dem Amt mit.
+
+<sup>4</sup> Man geht davon aus, dass in einer Gemeinde oder in einem Beurteilungsgebiet der Schutzraumbedarf dann gedeckt ist, wenn für jeden ständigen Einwohner in der Nähe seines Wohnsitzes ein vollwertiger Schutzplatz verfügbar ist.
+
+###### Art. 42 Verwendung der von den Gemeinden einkassierten Ersatzbeiträge (Art. 32, 33, 57 GZS)
+
+<sup>1</sup> Die Ersatzbeiträge, die von den Gemeinden vor dem Inkrafttreten des Zivilschutzgesetzes vom 10. September 2010 einkassiert wurden, dienen in erster Linie der Finanzierung des Baus, der Ausrüstung, des Betriebes, des Unterhalts, des Umbaus, der Werterhaltung und Renovierung der öffentlichen Schutzräume und Schutzbauten, der Werterhaltungskosten der privaten Schutzräume, sowie der Gesamtheit der durch das Bundesgesetz über die Schutzbauten vorgesehenen Massnahmen.
+
+<sup>2</sup> Mit der Bewilligung der Dienststelle können die Gemeinden, welche den Grossteil ihrer Schutzräume erstellt, modernisiert und ausgerüstet haben, einen Teil der einkassierten Ersatzbeiträge für andere Zivilschutzmassnahmen einsetzen, insbesondere:
+
+- a) für die Betriebs- und Unterhaltskosten des Alarm- und Übermittlungsnetzes;
+- b) für die Kosten der notwendigen telematischen Ausrüstungen, in den Schutzanlagen, die als Kommandoposten für die kommunalen oder interkommunalen Führungsorgane eingerichtet wurden, unter Berücksichtigung der Situation der Stabsmitarbeiter;
+- c) für die Modernisierung der Ausrüstungen der Kommandoposten und der öffentlichen Schutzräume, welche in der Planung der aktiven Schutzanlagen bei bewaffneten Konflikten (Erwerb von Mitteln für den Radio- und den audiovisuellen Empfang sowie von Informatikmitteln, Verbesserung des Innenkomforts der Anlage) vorgesehen sind.
+
+<sup>3</sup> Die Dienststelle entscheidet über die Verwendung der Ersatzbeiträge der Gemeinden.
+
+<sup>4</sup> Mittels Weisungen präzisiert die Dienststelle insbesondere das Administrativverfahren und den vollständigen Katalog der Zivilschutzmassnahmen, für welche die kommunalen Ersatzbeiträge verwendet werden können.
+
+###### Art. 43 Verwendung der vom Staat einkassierten Ersatzbeiträge (Art. 33, 57 GZS)
+
+<sup>1</sup> Das Departement entscheidet über die Verwendung der vom Staat einkassierten Ersatzbeiträge, insbesondere:
+
+- a) zur Deckung der anerkannten Mehrkosten für den Bau, die Ausrüstung, den Betrieb, den Unterhalt, den Umbau, die Werterhaltung und Renovierung der öffentlichen Schutzräume;
+- b) für die Deckung der anerkannten Kosten für die Werterhaltung der öffentlichen Schutzräume;
+- c) für die Deckung der Kosten für die Ausrüstung der bestehenden vollwertigen obligatorischen Schutzräume in öffentlichen Gebäuden;
+- d) für die Deckung der Betriebs- und Unterhaltskosten der Schutzanlagen, sofern diese den Pauschalbeitrag des Bundes übersteigen;
+- e) für die Deckung der Kosten, die aus der periodischen Kontrolle der Schutzanlagen und der Schutzräume entstehen;
+- f) für die Deckung der Kosten, die durch die qualitative Klassifizierung der Schutzräume entstehen;
+- g) für die Deckung der Kosten, die durch die Aufhebung von Schutzräumen entstehen;
+- h) nach der Umsetzung der Reform für den Finanzausgleich und der Aufgabenteilung zwischen Kanton und Gemeinden, zur Finanzierung aller oder eines Teils der im Kostenvoranschlag der ZSO vorgesehenen Kosten;
+- i) für die Anschaffung und zum Unterhalt von Software und Informatikmitteln des Zivilschutzes;
+- j) für den Betrieb und Unterhalt des kantonalen Alarmnetzes;
+- k) für die Anschaffung zusätzlicher persönlicher Ausrüstung der Schutzdienstpflichtigen;
+- l) für die Anschaffung von Einsatzmaterial;
+- m) für die Anschaffung von Transportmitteln für Personal und Material;
+- n) für die Lohnauszahlung des hauptberuflichen Zivilschutzpersonals;
+- o) für die Ausbildung der Schutzdienstpflichtigen.
+
+<sup>2</sup> Durch Beschluss kann der Staatsrat im Rahmen des Bundesrechts andere Verwendungsarten vorsehen.
+
+## 9.2 Schutzräume - Verfahrensbestimmungen
+
+###### Art. 44 Baubewilligung (Art. 27 GZS)
+
+<sup>1</sup> Vor dem Entscheid unterbreitet die für die Erteilung der Baubewilligung zuständige Behörde dem Amt im Bereich des Zivilschutzes alle Projekte für den Bau von Wohnhäusern, Heimen, Spitälern und sozial-medizinischen Einrichtungen zum Entscheid.
+
+<sup>2</sup> Die Dienststelle unterbreitet dem zuständigen Bundesamt die Projekte, die dessen Zustimmung erfordern.
+
+<sup>3</sup> Im Übrigen handelt das Amt nach den Bestimmungen des Gesetzes und der vorliegenden Verordnung.
+
+###### Art. 45 Vorzuweisende Dokumente (Art. 27 GZS)
+
+<sup>1</sup> Folgende Unterlagen sind zu unterbreiten:
+
+- a) diejenigen Unterlagen, welche für das betreffende Bauobjekt durch die kantonale Baugesetzgebung vorgeschrieben sind;
+- b) diejenigen Unterlagen, welche durch eine Weisung des Amtes für den Schutzraumbau vorgeschrieben sind (Schutzraumkarte, Schutzraumplan, statische Berechnung, Inneneinrichtung, Ventilation, Kanalisation, Pläne und Querschnitte der Architekten und Pläne der Ingenieure).
+
+###### Art. 46 Entscheid (Art. 27 GZS)
+
+<sup>1</sup> Das Amt entscheidet über die Schutzraumbaupflicht.
+
+<sup>2</sup> Gegebenenfalls bewilligt das Amt die diesbezüglichen Pläne und Unterlagen und verlangt Sicherheitsleistungen falls:
+
+- a) der Bau etappenweise erstellt wird;
+- b) der Schutzraum nicht in der ersten Baute realisiert wird.
+
+<sup>3</sup> Das Amt entscheidet über ein Befreiungsgesuch und legt gegebenenfalls den Ersatzbeitrag fest.
+
+<sup>4</sup> Es kann auf das Einkassieren von Ersatzbeiträgen für die im Bundesrecht vorgesehenen Fälle verzichten.
+
+###### Art. 47 Abänderung des Projektes (Art. 27 GZS)
+
+<sup>1</sup> Eine Abänderung der Baupläne und der erstellten Schutzräume kann nur mit der Bewilligung des Amtes vorgenommen werden. Es entscheidet gemäss dem für die Zustimmung anwendbaren Verfahren.
+
+###### Art. 48 Stilllegung
+
+<sup>1</sup> Die Anträge für die Stilllegung von Schutzräumen sind über den Gemeinderat an das Amt zu richten.
+
+<sup>2</sup> Gemäss den vom Bund und der Dienststelle erlassenen Vorschriften entscheidet das Amt über die Anträge für die Stilllegung von öffentlichen und privaten Schutzräumen.
+
+<sup>3</sup> Sollte eine Stilllegung ohne vorgängige Bewilligung durchgeführt werden, unternimmt das Amt alle zweckdienlichen Massnahmen.
+
+###### Art. 49 Stilllegung - Bedingungen
+
+<sup>1</sup> Schutzräume können stillgelegt werden, wenn:
+
+- a) sie unverhältnismässig behindernd sind oder den Umbau von existierenden Gebäuden verunmöglichen;
+- b) sie sich in sehr bedrohten Zonen befinden;
+- c) sie nicht mehr den minimalen Schutzanforderungen entsprechen und nicht modernisiert werden können;
+- d) sie sich in Zonen befinden, die ausreichend mit vollwertigen Schutzräumen ausgestattet sind.
+
+<sup>2</sup> Werden öffentliche Schutzräume stillgelegt, die den Minimalanforderungen entsprechen, so müssen die eidgenössischen und kantonalen Beiträge, die für den Bau ausbezahlt wurden, dem Bund, beziehungsweise dem Staat zurückbezahlt werden.
+
+<sup>3</sup> Wird ein Schutzraum stillgelegt, muss sein Eigentümer dem Staat eine finanzielle Entschädigung zahlen, welche den durchschnittlichen Mehrkosten für den Bau eines gleichwertigen Schutzraumes entspricht.
+
+## 9.3 Schutzräume, Abnahme, Kontrolle und Unterhalt
+
+###### Art. 50 Abnahme und Kontrolle der öffentlichen Schutzräume
+
+<sup>1</sup> Nach Abschluss der Bauarbeiten oder der Modernisierung im Sinne des Bundesrechts führt das Amt die Abnahme und Kontrolle der öffentlichen Schutzräume durch.
+
+<sup>2</sup> Gemäss den Vorschriften des Bundes und in Zusammenarbeit mit den ZSO und den Gemeinden kontrolliert das Amt periodisch den Unterhalt und die Ausrüstung der öffentlichen Schutzräume.
+
+###### Art. 51 Abnahme und Kontrolle der privaten Schutzräume (Art. 34 GZS)
+
+<sup>1</sup> Der Gemeinderat und die ZSO ernennen ihre Verantwortlichen für die Schutzanlagen und informieren das Amt.
+
+<sup>2</sup> Der Gemeindeverantwortliche für die Schutzanlagen muss:
+
+- a) die vom Amt erteilten Ausbildungskurse besuchen;
+- b) darauf achten, dass kein Schutzraum erstellt, verändert oder stillgelegt wird ohne eine Spezialbewilligung im Bereich des Zivilschutz;
+- c) während der Bauphase überwachen, dass der Schutzraum gemäss den genehmigten Plänen erstellt wird;
+- d) nach Fertigstellung des Schutzraumes die Abnahme aufgrund des Protokollberichtes vornehmen und diesen dem Amt, dem Gemeindebauamt, dem Eigentümer und der ZSO zustellen;
+- e) dem Gemeinderat und dem Amt allfällige Mängel melden;
+- f) mit der Organisation zusammenarbeiten und an der Durchführung der periodischen Kontrollen durch den Verantwortlichen der ZSO Schutzanlagen teilnehmen.
+
+<sup>3</sup> Der Verantwortliche der ZSO Schutzanlagen muss:
+
+- a) die vom Amt erteilten Ausbildungskurse besuchen;
+- b) gemäss den eidgenössischen Vorschriften und in Zusammenarbeit mit den Gemeinden den Unterhalt und die Ausrüstung der Schutzräume periodisch kontrollieren;
+- c) dem betroffenen Gemeinderat und dem Amt allfällige Mängel melden.
+
+<sup>4</sup> Das Amt:
+
+- a) bestätigt die Abnahmeprotokolle und übermittelt sie, zusammen mit der Schutzraumkarte, an die betroffene Gemeinde und die ZSO;
+- b) meldet gegebenenfalls dem Gemeinderat und der ZSO festgestellte Mängel.
+
+###### Art. 52 Säumnis (Art. 36 GZS)
+
+<sup>1</sup> Im Falle einer Säumnis beim Bau, bei der Ausrüstung und beim Unterhalt der Schutzräume schreibt die ZSO, beziehungsweise der Gemeinderat oder das Amt, dem Eigentümer oder dem Verantwortlichen die notwendigen Verbesserungsmassnahmen vor und setzt eine Frist von drei Monaten für deren Vollzug. Nach Ablauf dieser Frist unternimmt der Verantwortliche der Schutzanlagen eine neue Kontrolle.
+
+<sup>2</sup> Bleibt die Säumnis nach Ablauf dieser Frist ganz oder teilweise bestehen, wird der Eigentümer beim Amt angezeigt. Dieses verordnet folgende Massnahmen:
+
+- a) die Ausführung auf Kosten des Säumigen;
+- b) die rückwirkende Zahlung eines Ersatzbeitrages für jeden nicht realisierten oder nicht konformen Platz.
+
+<sup>3</sup> Im Falle einer Säumnis der Gemeinden nimmt der Staatsrat die notwendigen Massnahmen vor oder beauftragt einen Dritten mit der Ausführung dieser Aufgabe an Stelle und zu Lasten der betroffenen Gemeinde.
+
+###### Art. 53 Benützung öffentlicher Schutzräume durch Dritte und Änderungen
+
+<sup>1</sup> Die Bedingungen für die Benützung der öffentlichen Schutzräume durch Dritte sind in einer Weisung der Dienststelle geregelt.
+
+<sup>2</sup> Das Amt kann Kontrollen durchführen.
+
+<sup>3</sup> Für jede vorgesehene Änderung der Innenausstattung eines Schutzraumes braucht es die Zustimmung des Amtes.
+
+<sup>4</sup> Die Vorschriften der Bau- und der Feuerpolizei sowie die Vorschriften betreffend die Arbeitssicherheit und den Umweltschutz müssen befolgt werden.
+
+<sup>5</sup> Die Benützung der Schutzräume durch die Bevölkerung in besonderen und ausserordentlichen Lagen muss jederzeit sichergestellt sein.
+
+## 9.4 Schutzanlagen
+
+###### Art. 54 Neue Schutzanlagen (Art. 35 GZS)
+
+<sup>1</sup> Die Schutzanlagen, die für die Organisation des Zivilschutzes (Kommandoposten, Bereitstellungsanlagen) und der Dienststelle für Gesundheitswesen (geschützte Sanitätsstellen und geschützte Spitäler) benötigt werden, sind dem vom zuständigen Bundesamt bestimmten speziellen administrativen Verfahren unterstellt.
+
+<sup>2</sup> Vor der Erstellung dieser Bauten hat die Gemeinde oder das für die Gesundheit zuständige Departement beim Amt ein entsprechendes Gesuch einzureichen, welches sich zur Zweckmässigkeit, zum Standort und zu den technischen Ausführungen des Baus äussert.
+
+<sup>3</sup> Die für die kantonale Sanitätsplanung anwendbaren Bestimmungen, sowie die ordentliche Gesetzgebung über das Baurecht bleiben vorbehalten.
+
+###### Art. 55 Schutzanlagen des Sanitätsdienstes (Art. 35 GZS)
+
+<sup>1</sup> Der Staatsrat legt die kantonale Planung der Zivilschutzanlagen fest (geschützte Sanitätsstellen und geschützte Spitäler). Diese enthält insbesondere den Standort, den Bau, die Ausrüstung und die Verwaltung dieser Schutzanlagen.
+
+<sup>2</sup> Das für die Gesundheit zuständige Departement stellt über seine Dienststelle für Gesundheitswesen den Bau, die Ausrüstung, den Unterhalt und die Modernisierung der Schutzanlagen des Sanitätsdienstes sicher.
+
+<sup>3</sup> Es kann mittels einer Vereinbarung alle oder einen Teil der Aufgaben an eine andere Instanz delegieren.
+
+<sup>4</sup> Im Übrigen sind die eidgenössischen Bestimmungen über den koordinierten Sanitätsdienst anwendbar.
+
+###### Art. 56 Mängelkontrolle
+
+<sup>1</sup> Mit der Unterstützung des Beauftragten für die Schutzanlagen kontrolliert das Amt periodisch den Bereitschaftsgrad der kantonalen Schutzanlagen.
+
+<sup>2</sup> Im Einverständnis mit der Dienststelle für Gesundheitswesen und dem Walliser Gesundheitsnetz kontrolliert das Amt periodisch die Einsatzbereitschaft der geschützten Spitäler; es kann diese Aufgaben den ZSO delegieren.
+
+<sup>3</sup> Bei Mängeln schreibt das Amt die notwendigen Verbesserungsmassnahmen vor und legt eine Frist für deren Ausführung fest.
+
+<sup>4</sup> Wenn nach Ablauf dieser Frist die Mängel immer noch teilweise oder ganz bestehen, veranlasst das Amt das Vollzugsverfahren gemäss den Bestimmungen des Bundesrechts und des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege.
+
+###### Art. 57 Benützung zu anderen Zwecken und Abänderungen
+
+<sup>1</sup> Nach Anhörung der Dienststelle ist das für das Gesundheitswesen zuständige Departement kompetent, die Benützung der geschützten Sanitätsstellen und der geschützten Spitäler zu anderen Zwecken zu bewilligen und den Bereitschaftsgrad dieser Schutzanlagen zu reduzieren.
+
+<sup>2</sup> Die Benützung zu anderen Zwecken als für den Bevölkerungsschutz darf die periodischen Kontrollen der Schutzanlagen weder beeinträchtigen noch verhindern.
+
+<sup>3</sup> Für jede vorgesehene Änderung im Innern einer Schutzanlage ist die Zustimmung des Amtes unerlässlich.
+
+<sup>4</sup> Die Vorschriften der Bau- und der Feuerpolizei, sowie die Vorschriften betreffend die Arbeitssicherheit und den Umweltschutz müssen befolgt werden.
+
+###### Art. 58 Feste Beträge
+
+<sup>1</sup> Gemäss den diesbezüglichen eidgenössischen Vorschriften erhält die Dienststelle die vom Bund geleisteten festen Beträge für die Unterhaltskosten der Schutzanlagen.
+
+<sup>2</sup> Sie verteilt die erhaltenen Beträge unter den Anspruchsberechtigten.
+
+###### Art. 59 Kosten
+
+<sup>1</sup> Der Staatsrat regelt die Deckung der Unterhalts- und Betriebskosten der geschützten Spitäler mittels Weisungen.
+
+# 10 Finanzielle Bestimmungen
+
+###### Art. 60 Voranschlag und Rechnung der ZSO (Art. 40, 45 GZS)
+
+<sup>1</sup> Die Standortgemeinden übermitteln der Dienstelle spätestens Ende Februar jedes Jahres den Voranschlag der ZSO.
+
+<sup>2</sup> Die Standortgemeinde achtet darauf, dass die Lohnkosten des hauptberuflichen Personals den im Leistungsauftrag festgesetzten Betrag nicht übersteigen.
+
+<sup>3</sup> Die Rechnung der ZSO gehört zum Voranschlag der Standortgemeinde, die für die Buchhaltung verantwortlich ist.
+
+###### Art. 61 Einsatzkosten des Zivilschutzes
+
+<sup>1</sup> Die Einsatzkosten des Zivilschutzes zu Gunsten der Gemeinden gehen grundsätzlich zu Lasten der betroffenen ZSO.
+
+<sup>2</sup> Die Einsatzkosten des Zivilschutzes zu Gunsten von Organisationen, Verbänden oder Ausstellern gehen zu Lasten des Antragstellers.
+
+<sup>3</sup> Diese Kosten werden vom Staat zu Gunsten des Zivilschutzes einkassiert und beinhalten insbesondere:
+
+- a) eine Verwaltungsgebühr;
+- b) den Sold der Schutzdienstpflichtigen;
+- c) die Verpflegungs-, Transport- und Unterkunftskosten;
+- d) die Gebrauchs- und Wiederinstandstellungskosten der persönlichen Ausrüstung, des Materials und der Fahrzeuge.
+
+# 11 Hauptberufliches Personal der ZSO
+
+###### Art. 62 Klassifizierung der Funktionen (Art. 45 GZS)
+
+<sup>1</sup> Nach Anhörung der Standortgemeinden wird die Klassifizierung jeder Funktion im Rahmen der Leistungsaufträge vom Staatsrat festgelegt.
+
+<sup>2</sup> Sie stützt sich auf die Lohntabelle des Staatspersonals.
+
+# 12 Rechtliche Bestimmungen
+
+###### Art. 63 Verwarnung und strafrechtliche Verurteilung (Art. 50 GZS)
+
+<sup>1</sup> Das Amt ist zuständig für die Verwarnung in weniger schweren Fällen.
+
+<sup>2</sup> Jeder Kommandant muss dem Amt innerhalb von 14 Tagen ab Dienstende mittels eines dafür vorgesehenen Formulars die ihm bekannten Vergehen melden.
+
+<sup>3</sup> Gemäss den Grundsätzen der Artikel 422 und folgende der Strafprozessordnung und des Gesetzes betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden vom 11. Februar 2009 werden bei der Verfügung einer Verwarnung Verwaltungsgebühren von 150 bis 400 Franken erhoben.
+
+<sup>4</sup> Die zuständige Strafbehörde übermittelt dem Amt die verfügten Strafurteile.
+
+###### Art. 64 Ordnungsbussen (Art. 51 GZS)
+
+<sup>1</sup> Die während des Dienstes verfügte Ordnungsbusse wird dem Amt zum Vollzug übermittelt.
+
+<sup>2</sup> Der Entscheid enthält mindestens nachfolgende Elemente und wird mittels eines dafür vorgesehenen Formulars verfasst:
+
+- a) die Behörde, welche die Strafe verhängt;
+- b) die Identität der bestraften Person (Name, Vorname, Grad, Geburtsdatum, Heimatort, Wohnort, Zivilstand, Adresse, Eingliederung und Funktion);
+- c) Tatbestand (Zeitpunkt und Ort der strafbaren Handlung, Sachverhalt);
+- d) gesetzliche Einordnung der strafbaren Handlung;
+- e) Stellungnahme des Beschuldigten;
+- f) Untersuchung der Gründe, die für die Strafe ausschlaggebend waren;
+- g) Strafe;
+- h) Rechtswege;
+- i) Datum der Mitteilung;
+- j) Unterschrift des zuständigen Kommandanten.
+
+# 13 Übergangs- und Schlussbestimmungen
+
+###### Art. 65 Ausführungsbestimmungen
+
+<sup>1</sup> Die Weisungen und Anordnungen der Dienststelle sind der Öffentlichkeit zugänglich und werden auf der Internetseite des Staates veröffentlicht.
+
+###### Art. 66 Übergangsbestimmungen - Finanzierung (Art. 57 GZS)
+
+<sup>1</sup> Der Kostenanteil der Gemeinden im Sinne des Artikels 57 des Gesetzes beträgt zehn Franken pro Einwohner und wird spätestens Ende Februar verrechnet.
+
+<sup>2</sup> Die Zahlung des kommunalen Anteils erfolgt innert 30 Tagen ab dem Rechnungsdatum.
+
+###### Art. 67 Übergangsbestimmungen - Schaffung der ZSO und Rückkauf des von den Gemeinden erworbenen Materials (Art. 57 GZS)
+
+<sup>1</sup> Die ZSO werden spätestens ein Jahr nach Inkrafttreten des Gesetzes und der vorliegenden Verordnung geschaffen.
+
+<sup>2</sup> Das erhaltene oder durch die Ersatzbeiträge erworbene Material wird dem Staat kostenlos vor Inkrafttreten des Gesetzes übergeben.
+
+<sup>3</sup> Nach Inkrafttreten der vorliegenden Verordnung müssen die Gemeinden dem Amt bis zum 31. Dezember 2011 die nicht realisierten Bauprojekte unterbreiten.
+
+###### Art. 68 Aufhebung
+
+<sup>1</sup> Alle der vorliegenden Verordnung zuwiderlaufenden Bestimmungen werden aufgehoben, insbesondere die Vollzugsverordnung zum Ausführungsgesetz des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz vom 7. Dezember 2005.
+
+###### Art. 69 Inkraftsetzung
+
+<sup>1</sup> Die vorliegende Verordnung wird im kantonalen Amtsblatt veröffentlicht und tritt gleichzeitig mit dem Gesetz über den Zivilschutz vom 10. September 2010 in Kraft.
+
+CSW BO/Abl. 12/2011
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 26.01.2011 | 01.01.2012 | Erlass | Erstfassung | BO/Abl. 12/2011 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 26.01.2011 | 01.01.2012 | Erstfassung | BO/Abl. 12/2011 |
