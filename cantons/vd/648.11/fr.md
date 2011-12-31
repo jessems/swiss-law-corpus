@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "648.11"
 title: "LOI concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les successions et donations"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/106877/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/106907/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20265"
 format: "pdf"
 ---
 
-Adopté le 27.02.1963, entrée en vigueur le 01.07.1963 - Etat au 01.01.2011 (en vigueur)
+Adopté le 27.02.1963, entrée en vigueur le 01.07.1963 - Etat au 01.01.2012 (en vigueur)
 
 LOI
 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les
@@ -33,11 +33,8 @@ Art. 1
 1
 
 L'Etat perçoit, en se conformant aux dispositions de la présente loi :
-a.
-b.
-
-un droit de mutation sur les transferts immobiliers entre vifs à titre onéreux ;
-un impôt sur les successions et sur les donations.
+a. un droit de mutation sur les transferts immobiliers entre vifs à titre onéreux ;
+b. un impôt sur les successions et sur les donations.
 
 2
 
@@ -45,41 +42,39 @@ Sont réservées, dans les relations intercantonales, les règles découlant de 
 les relations internationales, les conventions tendant à éviter la double imposition B.
 
 TITRE II
+Art. 2
+1
 
 DROIT DE MUTATION SUR LES TRANSFERTS IMMOBILIERS ENTRE VIFS À TITRE
 ONÉREUX
-
-Art. 2
-
 Objet du droit
 a) principe
-1
+
 Le droit de mutation est perçu en cas de transfert entre vifs à titre onéreux de la propriété d'un immeuble ou d'une part
 d'immeuble situé dans le canton.
 2
-
 Est également considérée comme un transfert immobilier soumis au droit de mutation la cession du droit d'acquérir un
 immeuble ou une part d'immeuble situé dans le canton. Il en va de même de la renonciation à ce droit, lorsqu'elle a fait
 l'objet d'une contre-prestation en faveur du renonçant.
 3
-
 Le droit de mutation est perçu en outre sur les actes suivants, lorsqu'ils interviennent à titre onéreux:
-a. en cas de constitution, de transfert ou d'extinction d'un droit réel restreint (droit de superficie, servitude,
-usufruit, droit d'habitation, charge foncière, droit à une source, etc.), à l'exception du gage immobilier;
-b. s'agissant d'un immeuble en propriété commune, en cas de changement dans la composition des propriétaires
-ou de modification dans la répartition de leurs quotes-parts;
-c. en cas de partage d'un immeuble en propriété commune, sur le montant de la part attribuée aux copartageants
-qui excède la quote-part de chacun d'eux dans la propriété de l'immeuble;
-d. lorsque le propriétaire d'un fonds concède à un tiers le droit d'en exploiter la substance (carrière, gravière,
-tourbière et fonds semblables).
+a. en cas de constitution, de transfert ou d'extinction d'un droit réel restreint (droit de superficie, servitude, usufruit,
+droit d'habitation, charge foncière, droit à une source, etc.), à l'exception du gage immobilier;
+b. s'agissant d'un immeuble en propriété commune, en cas de changement dans la composition des propriétaires ou de
+modification dans la répartition de leurs quotes-parts;
+c. en cas de partage d'un immeuble en propriété commune, sur le montant de la part attribuée aux copartageants qui
+excède la quote-part de chacun d'eux dans la propriété de l'immeuble;
+d. lorsque le propriétaire d'un fonds concède à un tiers le droit d'en exploiter la substance (carrière, gravière, tourbière
+et fonds semblables).
 
 648.11
+Art. 3
+1
 
 L. droit de mutation et impôt sur les successions et donations
 
-b) exceptions 1, 4, 9, 12, 13, 14, 17, 19, 20
-Art. 3
-1
+b) exceptions 1, 4, 9, 12, 13, 14, 17, 19, 20, 23
+
 Le droit de mutation n'est pas perçu :
 a.
 sur les transferts immobiliers à la Confédération et aux établissements de
@@ -91,6 +86,10 @@ b.
 sur les transferts immobiliers aux personnes morales de droit public
 cantonal, pour les immeubles directement affectés à des services publics
 improductifs ;
+bbis. sur les transferts immobiliers aux entreprises de transport et
+d'infrastructure au sens de l'article 90, alinéa 2 de la loi
+du 4 juillet 2000 sur les impôts directs cantonaux, pour les immeubles
+acquis en vue de faire durablement partie de l'exploitation principale
 c.
 sur les transferts immobiliers aux Eglises reconnues de droit public
 (art. 170, al. 1 Cst-VD B), aux paroisses et aux personnes juridiques à but
@@ -142,103 +141,102 @@ sur les transferts d'immeubles lors de restructurations au sens des
 articles 22, alinéas 1 et 3 et 97, alinéas 1 et 3 de la loi du 4 juillet 2000 sur
 les impôts directs cantonaux. Le droit de mutation est cependant perçu en
 cas de rappel d'impôt au sens des articles 22, alinéa 2 et 97, alinéa 2 de la
+
+Droits de mutation, successions, donations
+
+648.11
+
 loi du 4 juillet 2000 sur les impôts directes cantonaux G.
 Art. 4
 Contribuables
 1
 Les parties à l'acte imposable sont solidairement responsables du paiement du droit de mutation.
 2
-
 Sauf convention contraire, le droit de mutation est dû :
-a.
-b.
-c.
-
+a. par l'acquéreur de la propriété d'un immeuble ou d'une part d'immeuble ;
+b. par la personne au profit de laquelle une servitude, un autre droit réel restreint ou un droit d'exploiter la substance
+d'un fonds est constitué, transféré ou abandonné ;
+c. par la personne qui cède le droit d'acquérir un immeuble ou y renonce.
 3
-
-par l'acquéreur de la propriété d'un immeuble ou d'une part d'immeuble ;
-par la personne au profit de laquelle une servitude, un autre droit réel restreint ou un droit d'exploiter la
-substance d'un fonds est constitué, transféré ou abandonné ;
-par la personne qui cède le droit d'acquérir un immeuble ou y renonce.
 
 Si les parties n'ont pas dérogé à la présomption de l'alinéa 2, lettre a, et que le vendeur, en raison de la responsabilité
 solidaire prévue à l'alinéa premier, ait cependant dû acquitter le droit, il est subrogé aux droits conférés à l'Etat et à la ou les
 communes par l'hypothèque légale (art. 62).
-
-Droits de mutation, successions, donations
-
-648.11
-
 Art. 5
 1
 
 Lorsqu'un associé d'une société de personnes transfère à celle-ci un immeuble dont il est propriétaire, le droit est dû par
 ses coassociés en proportion de leur part aux actifs sociaux. Pour le calcul du droit de mutation, les associés sont présumés
 avoir des parts égales, sauf preuve du contraire.
-Bases de calcul 17
-a) en général
-1
-Le droit de mutation se calcule sur la valeur de l'immeuble y compris les accessoires (art. 644 CCS) A, ou sur celle du
-droit constitué, transféré ou éteint.
 Art. 6
 
-2
+Bases de calcul 17
+a) en général
 
+1
+
+Le droit de mutation se calcule sur la valeur de l'immeuble y compris les accessoires (art. 644 CCS) A, ou sur celle du
+droit constitué, transféré ou éteint.
+2
 Les parties ont l'obligation d'indiquer dans l'acte le prix réellement convenu; celui-ci est présumé représenter la valeur de
 l'immeuble ou du droit.
 2bis
-
 La création, le transfert ou l'extinction d'un droit de superficie est soumis au droit de mutation sur toutes les prestations
 convenues ; la redevance périodique capitalisée n'est cependant imposée que lors de la constitution du droit.
 3
-
 Les prestations accessoires mises à la charge de l'acquéreur s'ajoutent au prix d'achat, sauf si elles ont déjà donné lieu à la
 perception d'un droit de mutation.
 4
-
 Au cas où un immeuble est vendu en même temps que le commerce ou l'industrie qui y est exploité, le contrat de vente
 doit porter à la fois sur l'immeuble, le mobilier de l'entreprise et les valeurs immatérielles de celle-ci. L'ensemble de ces
 éléments est soumis au droit sans déduction.
 5
-
 Si la valeur de l'immeuble ou du droit n'est pas déterminée, ou si le prix convenu paraît inférieur à la valeur réelle,
 l'autorité de taxation l'apprécie sur la base des données qu'elle peut réunir.
 6
-
 Les dispositions qui précèdent s'appliquent, par analogie, en cas d'acquisition d'un immeuble ou d'une part d'immeuble
 aux enchères publiques.
-b) donation mixte 17
 Art. 7
+
+b) donation mixte 17
+
 1
+
 En cas de transfert d'un immeuble par donation mixte (art. 15), le droit de mutation se calcule sur la valeur des prestations
 échangées à titre onéreux.
 2
-
 Le droit est réduit de moitié sur le montant correspondant aux dettes en relation directe avec l'immeuble qui sont reprises
 par le donataire.
-c) échange, cession ou renonciation
 Art. 8
+
+c) échange, cession ou renonciation
+
 1
+
 En cas d'échange d'immeubles, un droit réduit de moitié est dû par chacune des parties sur la valeur égale des immeubles,
 un droit entier étant prélevé sur la soulte éventuelle.
 2
-
 Le droit de mutation afférent à la cession du droit d'acquérir un immeuble ou à la renonciation à ce droit (art. 2, al. 2) se
 calcule sur la moitié du prix convenu entre le vendeur et le cédant ou le renonçant.
-d) prestations périodiques
 Art. 9
+
+d) prestations périodiques
+
 1
+
 Les rentes, pensions, usufruits ou autres droits à des prestations périodiques qui interviennent dans le calcul du droit de
 mutation à titre de prix ou d'objet sont estimés pour leur valeur capitalisée selon un barème adapté aux normes usuelles des
 compagnies d'assurance.
 2
-
 Ce barème est arrêté par le Conseil d'Etat A.
-
 Art. 10
 Taux
 1
 Le droit de mutation est perçu au taux de 2,2 %.
+
+648.11
+
+L. droit de mutation et impôt sur les successions et donations
 
 TITRE III
 
@@ -251,24 +249,14 @@ L'impôt est perçu sur l'acquisition par succession:
 a. d'immeubles ou de parts d'immeubles situés dans le canton, de droits réels grevant des immeubles situés dans le
 canton, quel que soit le lieu d'ouverture de la succession;
 b. de tous biens mobiliers compris dans une succession ouverte dans le canton, où qu'ils soient situés;
-c. de tous biens mobiliers compris dans une succession ouverte hors de Suisse, lorsqu'une convention
-internationale en matière de double imposition attribue le pouvoir d'imposer à la Suisse.
+c. de tous biens mobiliers compris dans une succession ouverte hors de Suisse, lorsqu'une convention internationale en
+matière de double imposition attribue le pouvoir d'imposer à la Suisse.
 2
-
 Sont également soumis à l'impôt sur les successions :
-a.
-b.
-c.
-
-l'affectation de biens à la création d'une fondation, par disposition à cause de mort ;
-...
-les prestations versées ensuite de décès provenant d'assurances de capitaux privées susceptibles de rachat ainsi
-que d'assurances de rentes viagères relevant de la prévoyance individuelle libre.
-
-648.11
-
-L. droit de mutation et impôt sur les successions et donations
-
+a. l'affectation de biens à la création d'une fondation, par disposition à cause de mort ;
+b. ...
+c. les prestations versées ensuite de décès provenant d'assurances de capitaux privées susceptibles de rachat ainsi que
+d'assurances de rentes viagères relevant de la prévoyance individuelle libre.
 Art. 12
 Objet de l'impôt sur les donations
 1
@@ -277,20 +265,18 @@ a. d'immeubles ou de parts d'immeubles situés dans le canton, de droits réels 
 canton, quel que soit le domicile du donateur ou du donataire;
 b. de tous les biens mobiliers, pour autant que le donateur soit domicilié dans le canton.
 2
-
 L'impôt est également perçu:
 a. en cas d'affectation de biens à la création d'une fondation, par acte entre vifs;
 b. en cas d'avancement d'hoirie, qu'il soit sujet au rapport ou non;
-c. en cas de conclusion d'un pacte successoral de renonciation à titre onéreux (art. 495 CCS) Apour les prestations
-qui en résultent;
+c. en cas de conclusion d'un pacte successoral de renonciation à titre onéreux (art. 495 CCS) Apour les prestations qui
+en résultent;
 d. en cas de remise de dette en faveur d'un débiteur solvable.
-
 Art. 13 1, 7
+Art. 14
+
+7
 
 …
-
-Art. 14 7
-
 …
 
 Art. 15
@@ -300,7 +286,6 @@ Les actes juridiques dans lesquels la prestation de l'une des parties est en dis
 partie sont assimilés à une donation pour la différence de valeur entre les deux prestations, calculée selon les règles
 d'évaluation de la présente loi, à moins que les parties ne démontrent qu'elles n'ont pas entendu faire une libéralité.
 2
-
 Il n'y a pas donation mixte au sens de l'alinéa 1er lorsque les seules prestations à titre onéreux consistent en la reprise par
 le donataire des dettes en relation directe avec l'immeuble donné.
 Art. 16
@@ -322,6 +307,11 @@ et libéralités d'un employeur à ses employés ensuite d'un rapport de
 service, lorsqu'elles sont imposables comme revenu;
 e. sur les biens faisant retour au donateur, lorsque la clause de retour a été
 stipulée par le donateur en cas de prédécès du donataire (art. 247 CO) B.
+
+Droits de mutation, successions, donations
+
+648.11
+
 Art. 17
 1
 
@@ -335,24 +325,15 @@ L'impôt sur les successions est dû par les héritiers ou par les bénéficiair
 qui en répondent solidairement entre eux. Les héritiers sont tenus de payer l'impôt sur les legs, sauf à eux de se le faire
 restituer par les légataires.
 2
-
 L'impôt sur les donations est dû par le donataire.
-
 3
-
 Le légataire et le donateur sont solidairement responsables pour le paiement de l'impôt dû.
-
 Art. 19
 1
 
 L'impôt sur les biens grevés d'usufruit, calculé conformément à l'article 32, est dû par le nu-propriétaire solidairement
 avec l'usufruitier; sauf convention contraire entre le nu-propriétaire et l'usufruitier, il est prélevé sur la substance des biens
 grevés.
-
-Droits de mutation, successions, donations
-
-648.11
-
 Art. 20
 Exemptions 7, 13, 14
 1
@@ -372,14 +353,11 @@ désintéressée, à la bienfaisance, à l'éducation, à l'instruction ou à d'
 buts de pure utilité publique ;
 e. le conjoint ou le partenaire enregistré du défunt ou du donateur.
 2
-
 Les autres cantons suisses, leurs communes ainsi que les personnes morales domiciliées dans ces cantons et qui ont un but
 de pure utilité publique, peuvent être exonérés de l'impôt sur les successions et sur les donations à condition que ces
 cantons garantissent la réciprocité.
 3
-
 Le Conseil d'Etat est compétent pour conclure des accords de réciprocité C.
-
 Art. 21
 Evaluation des biens, principe
 1
@@ -394,28 +372,33 @@ Art. 22
 L'estimation du mobilier de ménage, des machines, du matériel et du mobilier d'exploitation est présumée correspondre à
 50 % de leur valeur d'assurance contre l'incendie.
 2
-
 Les héritiers ou donataires et l'autorité de taxation peuvent demander une estimation de ces biens à leur valeur vénale.
+Art. 23
 
 Immeubles 1, 12
 a) en général
+
 1
+
 Les immeubles sont comptés pour 80 % du montant de leur estimation fiscale.
-Art. 23
-
-2
-
 L'autorité fiscale peut demander la révision de cette estimation ; dans cette éventualité, c'est le 80% du montant de la
 nouvelle estimation qui est déterminant pour le calcul de l'impôt.
 3
-
 Les parties disposent du même droit jusqu'à l'entrée en force de la taxation.
+2
 
-b) agricoles
 Art. 24
 1
+
+b) agricoles
+
 Si, lors du partage, un immeuble rural est attribué pour une valeur inférieure à 80 % de l'estimation fiscale (art. 617 et 620
 CCS) A, l'estimation faite en vertu de l'article 23 est ramenée à la valeur d'attribution et l'impôt restitué pour la différence.
+
+648.11
+
+L. droit de mutation et impôt sur les successions et donations
+
 2
 
 Lorsque, dans les quinze ans après l'attribution, l'héritier aliène l'immeuble pour un prix supérieur à celui pour lequel il l'a
@@ -433,7 +416,6 @@ de capitaux privées susceptibles de rachat, au montant de la somme acquise par 
 d'assurance de rentes viagères, à 60% de la somme acquise par le bénéficiaire ou à 60% de la valeur capitalisée des rentes
 obtenues, calculées selon le barème prévu à l'article 9.
 2
-
 Les assurances dévolues gratuitement, qui ne sont pas échues au décès du défunt ou lors de leur donation, sont estimées à
 leur valeur de rachat.
 Art. 26
@@ -441,22 +423,22 @@ Prestations périodiques viagères 1
 1
 Les rentes, pensions et autres prestations périodiques viagères, créées par donation entre vifs ou par disposition pour cause
 de mort, sont estimées à leur valeur capitalisée, calculée selon le barème prévu à l'article 9.
-
-648.11
-
-L. droit de mutation et impôt sur les successions et donations
+Art. 27
 
 Déductions 17
 a) charge
+
 1
+
 Lorsque les biens dévolus par donation ou succession sont grevés d'une charge (usufruit, rente, droit d'habitation, etc.),
 l'estimation en est faite sans déduction de la valeur de cette charge, sauf si la constitution de celle-ci donne ou a donné lieu,
 directement ou indirectement, à perception d'un droit de mutation ou d'un impôt sur les successions ou les donations.
-Art. 27
+Art. 28
 
 b) en cas de succession 1, 7, 8
-Art. 28
+
 1
+
 Sont déduits de l'actif brut de la succession :
 a.
 les dettes dont le défunt répondait personnellement à l'ouverture de sa
@@ -482,27 +464,35 @@ peut dépasser toutefois 10'000 francs pour les enfants qui ne sont pas
 dbis. ...
 e.
 l'impôt étranger sur les successions en cas de double imposition effective.
-c) en cas de donation 17
 Art. 29
+
+c) en cas de donation 17
+
 1
+
 Les dettes du donateur mises à la charge du donataire par l'acte de donation sont déduites de la valeur, au sens de la
 présente loi, des biens donnés.
-d) en cas de succession et donation d'entreprises 7
 Art. 29a
 1
+
+d) en cas de succession et donation d'entreprises 7
+
 Est déduit de la valeur de la libéralité le 50 pour cent de la fortune commerciale nette pour les transferts par succession et
 donation, entre descendants en ligne directe, d'entreprises de personnes situées dans le canton. L'héritier ou le donataire doit
 occuper une fonction dirigeante au sein de l'entreprise et en détenir au minimum 33%.
 2
-
 L'abattement de 50% au sens de l'alinéa 1 est également accordé pour les transferts d'une participation dans une société de
 capitaux ou une société coopérative, si cette société a une exploitation commerciale et le siège dans le canton et si l'héritier
 ou le donataire occupe une fonction dirigeante en tant qu'employé de l'entreprise et qu'il est domicilié dans le Canton de
 Vaud au regard du droit fiscal.
 3
-
 La même réduction est consentie pour les participations à une holding. L'abattement ne porte toutefois que sur la valeur de
 l'entreprise détenue par la société holding, aux conditions prévues à l'alinéa 2.
+
+Droits de mutation, successions, donations
+
+648.11
+
 4
 
 Il y a participation lorsque les droits de participation représentent au moins 40 pour cent du capital-actions ou du capital
@@ -513,7 +503,6 @@ Suppression de la réduction 7
 La réduction est supprimée si, dans les cinq ans suivant le transfert imposé, les conditions prévues à l'article 29a, alinéa 1
 ne sont plus remplies. Dans ce cas, un impôt complémentaire est perçu.
 2
-
 La réduction au sens de l'article 29a, alinéas 2 et 3 est supprimée si la participation est aliénée à titre onéreux dans les cinq
 ans suivant le transfert imposé, si elle est cédée à une personne qui ne remplit pas les conditions donnant droit à la
 réduction, si la hauteur de la participation passe en-dessous de 40 pour cent, si l'héritier ou le donataire cesse d'occuper une
@@ -525,25 +514,16 @@ Calcul de l'impôt 7
 L'impôt se calcule d'après la valeur nette des biens dévolus à chaque souche héréditaire dans la première parentèle et à
 chaque héritier, légataire ou donataire dans les autres cas.
 2
-3
-
 Les legs en faveur d'un héritier s'ajoutent à la part de cet héritier pour le calcul de l'impôt.
-
+3
 Lorsque le même donateur a fait deux ou plusieurs donations successives au même donataire, l'impôt sur les donations
 postérieures se calcule en tenant compte des donations antérieures, y compris les donations exonérées de l'impôt
 conformément aux dispositions de l'article 16, lettres a et b, pour fixer le taux d'imposition.
-
-Droits de mutation, successions, donations
-
-648.11
-
 4
-
 De même, lorsqu'un donataire devient plus tard héritier ou légataire du donateur, il est tenu compte des donations
 antérieures, y compris les donations exonérées de l'impôt en application des dispositions de l'article 16, lettres a et b, pour
 le calcul du taux d'imposition sur la succession ou le legs et, le cas échéant, pour le dégrèvement.
 5
-
 Il est également tenu compte, pour la détermination du taux d'imposition et du dégrèvement afférents à la part d'un
 héritier, des montants déduits de l'actif brut de la succession, en application de l'article 28, lettre d, que cet héritier a
 prélevés à titre d'indemnité.
@@ -553,15 +533,10 @@ Montant exonéré 1, 7
 Pour le calcul de l'impôt successoral, il est déduit 250'000 francs du montant net de la part revenant à chaque souche
 héréditaire de la première parentèle, lorsque cette part n'atteint pas 251'000 francs.
 2
-
 Si la part atteint 251'000 francs, la déduction est réduite de 1/250e par tranche de mille francs à partir de 251'000 francs.
-
 3
-
 Il est tenu compte des dégrèvements prévus aux alinéas 1 et 2 dans un barème spécial.
-
 4
-
 Les parts revenant aux autres héritiers et aux légataires sont exonérées si elles sont inférieures à 10'000 francs par
 bénéficiaire.
 Art. 32
@@ -571,11 +546,8 @@ En cas d'usufruit, l'impôt est perçu, d'une part, sur la valeur capitalisée d
 parenté entre le défunt ou le donateur et l'usufruitier - et, d'autre part, sur la différence entre le montant du capital grevé et
 ladite valeur capitalisée, au taux correspondant au degré de parenté entre le défunt ou le donateur et le nu-propriétaire.
 2
-
 Il n'est pas prélevé d'impôt lors de l'extinction de l'usufruit.
-
 3
-
 La détermination de la valeur capitalisée de l'usufruit s'opère d'après le barème prévu à l'article 9. Le Conseil d'Etat fixera,
 en outre, des règles permettant de faciliter le calcul du rendement moyen supputé des biens grevés A.
 Art. 33
@@ -584,7 +556,6 @@ Substitution fidéicommissaire ordinaire 1, 11
 En cas de substitution fidéicommissaire, le montant net des biens dévolus au grevé est frappé de l'impôt le plus élevé
 calculé d'après le degré de parenté entre le disposant, d'une part, le grevé ou l'appelé, d'autre part.
 2
-
 Si la substitution ne s'ouvre pas, il est, le cas échéant, restitué avec intérêt un montant correspondant à la différence entre
 l'impôt payé et l'impôt calculé d'après le degré de parenté entre le disposant et le grevé. Le taux d'intérêt est fixé par le
 Conseil d'Etat A.
@@ -593,50 +564,51 @@ Substitution fidéicommissaire sur les biens résiduels 11
 1
 La substitution fidéicommissaire sur les biens résiduels est assimilée à deux successions consécutives.
 2
-
 En dérogation aux règles ordinaires, la substitution s'ouvre au for du décès du disposant et le taux de l'impôt dû par
 l'appelé se détermine selon son degré de parenté avec le disposant.
 Art. 34
+1
 
 Montant de l'impôt
 a) généralités
-1
-L'impôt sur les successions ou sur les donations est perçu d'après les barèmes annexés à la présente loi.
-2
 
+L'impôt sur les successions ou sur les donations est perçu d'après les barèmes annexés à la présente loi.
 Lorsqu'une partie seulement de la succession ou de la donation est imposable dans le canton, l'impôt se calcule au taux
 applicable à la valeur nette totale des biens dévolus.
-b) alliés, enfant naturel, adopté 13
+2
+
+648.11
 Art. 35
+
+L. droit de mutation et impôt sur les successions et donations
+
+b) alliés, enfant naturel, adopté 13
+
 1
+
 Pour le calcul de l'impôt, les alliés du défunt ou du donateur qui sont ou étaient également parents de son conjoint ou de
 son partenaire enregistré - hormis les descendants de ces derniers - sont assimilés à des parents. Les autres alliés, à
 l'exception du conjoint ou du partenaire enregistré, du gendre et de la bru, sont considérés comme non-parents.
 2
-
 L'enfant naturel dont la filiation est établie conformément au droit civil est assimilé à l'enfant légitime et réciproquement
 l'héritier, le légataire ou le donataire dudit enfant naturel est assimilé à l'héritier, au légataire ou au donataire de l'enfant
 légitime.
 3
-
 Les dispositions de l'alinéa 2 s'appliquent également pour l'adopté et ses descendants, ainsi que pour l'adoptant et ses
 ascendants.
-c) réduction pour les étrangers 1
 Art. 36
+
+c) réduction pour les étrangers 1
+
 1
+
 L'impôt sur les successions d'étrangers ouvertes dans le canton est réduit de moitié.
-2
-3
-
 La même réduction est accordée pour les donations faites par des étrangers domiciliés dans le canton.
-
+3
 La présente disposition vise les étrangers à la Suisse qui n'y exercent et n'y ont jamais exercé d'activité lucrative, et pour la
 part de la masse successorale qui est entièrement imposable dans le canton de Vaud, sans participation étrangère due à
 l'application d'une convention de double imposition.
-
-648.11
-
-L. droit de mutation et impôt sur les successions et donations
+2
 
 TITRE IV
 
@@ -646,10 +618,7 @@ Chapitre I
 
 Mesures préliminaires
 
-Art. 37
-
-6, 11
-
+Art. 37 6, 11
 1
 
 Les notaires, les préposés aux poursuites et faillites, les greffiers des tribunaux et le juge de paix, ainsi que les préposés
@@ -657,11 +626,9 @@ aux impôts remettent au conservateur du registre foncier de leur district, dans
 deux exemplaires, la désignation de tous actes, ordonnances et jugements qu'ils auront instrumentés ou enregistrés dans le
 mois précédent et se rapportant à une opération imposable en vertu de la présente loi.
 2
-
 Le conservateur vérifie et complète, s'il y a lieu, les désignations puis en transmet, pour le 20 de chaque mois, un
 exemplaire à l'Administration cantonale des impôts et un exemplaire au préposé aux impôts de son district.
 3
-
 En outre, le conservateur désigne à l'Administration cantonale des impôts et au préposé aux impôts de son district les
 transferts d'immeubles provenant de successions ouvertes hors du canton ainsi que les actes sous seing privé se rapportant à
 une opération imposable en vertu de la présente loi.
@@ -671,12 +638,10 @@ Art. 38 8
 Les actes sous seing privé qui entraînent la perception d'un droit de mutation doivent être déclarés par les parties au
 préposé aux impôts du district de situation de l'immeuble dans les trente jours dès la date de l'acte.
 2
-
 Les donations imposables qui ne font pas l'objet d'un acte authentique doivent être déclarées par les parties à
 l'Administration cantonale des impôts dans les trente jours qui suivent l'entrée en possession des biens par le donataire ou,
 au plus tard, au moment du dépôt de la prochaine déclaration d'impôt.
 3
-
 Le préposé désigne les actes mentionnés à l'alinéa 1 et les donations imposables dont il a connaissance à l'Administration
 cantonale des impôts.
 Art. 39
@@ -695,93 +660,71 @@ Annonce du décès et mesures conservatoires 6, 8, 11
 L'officier de l'état civil informe immédiatement le préposé aux impôts et le juge de paix compétents, ainsi que
 l'Administration cantonale des impôts, de tout décès survenu dans son arrondissement.
 2
-
 Un représentant de l'Administration cantonale des impôts prend contact avec le juge de paix qui le renseigne sur les
 constatations faites et sur les mesures conservatoires prises en application de la loi civile A.
 3
-
 Un représentant de l'Administration cantonale des impôts peut assister aux séances de mesures conservatoires.
-
 4
-
 L'Administration cantonale des impôts peut, de son côté, requérir du juge de paix des mesures conservatoires dans les cas
 où elles ne sont pas prescrites par la loi civile, notamment le report de la délivrance aux héritiers des pièces justificatives de
 leur qualité, ou l'interdiction de disposer des avoirs de la succession (art. 45), lorsque ces mesures se justifient pour
 l'application de la présente loi. Ces mesures peuvent être maintenues jusqu'à la clôture de l'inventaire prévu à l'article 41.
+
+Droits de mutation, successions, donations
+
+648.11
+
 5
 
 Les mesures prévues à l'alinéa 4 peuvent également être requises par le notaire chargé de l'inventaire. Celui-ci peut
 toutefois se dessaisir du dossier. L'article 41, alinéa 4 est alors applicable.
 6
-
 Le juge de paix envoie d'office à l'Administration cantonale des impôts le testament et la liste des héritiers et légataires.
-
 Art. 41
 Inventaire 6, 7, 8, 21
 1
 L'Administration cantonale des impôts établit un inventaire fiscal, sauf s'il s'agit d'une personne notoirement sans
 ressource ou si l'actif net est manifestement absorbé par les dégrèvements prévus à l'article 31.
 2
-
 L'administration cantonale des impôts commet un notaire, avec mission de liquider le régime matrimonial sur le plan
 fiscal, de dresser l'inventaire des actifs et des passifs du défunt et de son conjoint, comprenant les dettes mentionnées à
 l'article 28 et les biens inventoriés qui sont revendiqués par le conjoint survivant, les héritiers, les parents du défunt ou des
 tiers. Les règles de la loi sur le notariat Aconcernant la récusation sont applicables par analogie.
 3
-
 L'Administration cantonale des impôts communique au notaire chargé de l'inventaire fiscal toutes les informations dont
 elle dispose et qui sont nécessaires à l'accomplissement de sa tâche.
 4
-
 Lorsque le notaire est empêché dans l'accomplissement de son mandat, il en avise immédiatement l'Administration
 cantonale des impôts et lui transmet les renseignements déjà obtenus, sauf refus des héritiers. L'autorité applique les
 mesures prévues à l'article 60 et délie le notaire de ses obligations.
 5
-
 Lorsque la loi civile prévoit un inventaire civil, celui-ci sert de base à l'établissement de l'inventaire fiscal.
-
-Droits de mutation, successions, donations
-
-648.11
-
 6
-
 Un représentant de l'Administration cantonale des impôts peut assister aux opérations de l'inventaire civil de même qu'à
 l'inventaire fiscal si celui-ci est établi par un notaire.
 7
-
 Dans les cas prévus aux alinéas 4 et 5, l'Administration cantonale des impôts peut établir elle-même l'inventaire fiscal.
-
 8
-
 La forme de l'inventaire est régie par les règles du code de droit privé judiciaire vaudois.
-
 9
-
 Un émolument est perçu auprès des héritiers pour couvrir les frais de l'inventaire.
-
 Art. 42
 Objet de l'inventaire{6}{7} 8
 1
 L'inventaire comprend l'ensemble des biens du défunt et de son conjoint.
 2
-
 L'inventaire comprend également les biens qui doivent être revendiqués auprès de tiers ainsi que les biens revendiqués par
 des tiers.
 3
-
 Le notaire chargé de l'inventaire ou l'Administration cantonale des impôts procède à toutes investigations et recherches ; il
 prend toutes mesures utiles pour s'assurer de l'état véritable de la succession. Un expert peut être désigné ; l'assistance du
 juge de paix peut également être requise.
 4
-
 L'Administration cantonale des impôts complète l'inventaire si elle apprend l'existence d'éléments nouveaux qui n'ont pas
 été annoncés ou dont les héritiers ont nié l'existence ou la valeur lorsque l'inventaire a été établi. L'article 41, alinéas 1 et 2
 est applicable.
 5
-
 Les biens sont évalués conformément aux dispositions de la présente loi.
-
 Art. 43
 Obligations des héritiers et du notaire 6, 8
 1
@@ -790,12 +733,10 @@ l'inventaire fiscal et l'Administration cantonale des impôts sur tous faits et 
 elle le demande, d'ouvrir tous locaux et meubles et de produire tous livres, documents et pièces justificatives, quel qu'en
 soit le support.
 2
-
 Si, malgré sommation du notaire chargé de l'inventaire fiscal ou de l'Administration cantonale des impôts, les héritiers,
 leurs représentants légaux et l'exécuteur testamentaire ne s'acquittent pas des obligations prévues au premier alinéa, l'article
 72 est applicable. Le notaire peut se dessaisir de l'inventaire.
 3
-
 Le notaire qui est définitivement empêché d'établir l'inventaire doit communiquer à l'Administration cantonale des impôts
 les informations qu'il a obtenues dans le cadre de son mandat, sauf refus des héritiers.
 Art. 44
@@ -805,15 +746,17 @@ L'héritier ou le légataire d'une succession ouverte hors du canton, auquel son
 canton, ou des biens mobiliers dans les cas prévus à l'article 11, alinéa 1, lettre c doit produire à l'Administration cantonale
 des impôts les titres et pièces justificatives de sa qualité.
 2
-
 Les biens sont inventoriés conformément aux dispositions de la présente loi.
-
 3
-
 Si les biens de la succession, imposables dans le canton, sont exclusivement des immeubles, l'héritier ou le légataire a la
 faculté, au lieu d'avoir recours à la procédure des alinéas 1 et 2, de demander à un notaire du district de situation des
 immeubles d'en requérir directement le transfert au registre foncier. Dans ce cas, le notaire désigne le transfert à l'autorité
 fiscale.
+
+648.11
+
+L. droit de mutation et impôt sur les successions et donations
+
 4
 
 …
@@ -837,18 +780,13 @@ Les notaires ne peuvent délivrer aucune attestation de transfert de valeurs mob
 et recevoir le partage entre les ayants droit qu'après s'être assurés que ces valeurs ont été portées à l'inventaire de la
 succession de laquelle résulte le transfert et avoir requis, le cas échéant, un inventaire complémentaire.
 2
-
 La présente disposition s'applique également à la justice de paix dans la mesure où elle la concerne.
-
 Art. 48a 6, 8
 1
 
 Le Conseil d'Etat arrête les dispositions d'application relatives à l'inventaire fiscal Aet à la désignation du notaire.
 
-648.11
 Chapitre III
-
-L. droit de mutation et impôt sur les successions et donations
 
 Procédure de taxation
 
@@ -857,19 +795,13 @@ Taxation 2, 8, 18
 1
 L'autorité fiscale arrête le montant du droit de mutation et celui de l'impôt sur les successions et les donations.
 2
-
 L'Administration cantonale des impôts notifie l'inventaire fiscal aux héritiers ou à leur représentant en même temps que la
 décision relative à l'impôt sur les successions.
 3
-
 A cet effet, elle vérifie les actes, désignations ou déclarations et procède à toutes les investigations nécessaires.
-
 4
-
 Elle notifie la taxation au contribuable sous forme d'un bordereau ou, s'il y a lieu, d'un avis de taxation motivé.
-
 5
-
 Les dispositions générales de la loi sur les impôts directs cantonaux Aconcernant les procédures de taxation et de
 réclamation sont applicables par analogie. Pour le surplus, la loi sur la procédure administrative Best applicable.
 Art. 49a
@@ -880,7 +812,6 @@ elles ont connaissance dans l'exercice de leurs fonctions ainsi que sur les dél
 consultation des dossiers fiscaux. Les dispositions de la loi cantonale du 12 novembre 2001 sur le personnel de l'Etat de
 Vaud Aet celles du Code pénal suisse Bsont applicables.
 2
-
 Des renseignements peuvent être communiqués dans la mesure où une base légale fédérale ou cantonale le prévoit
 expressément.
 
@@ -893,11 +824,8 @@ Réclamation 2, 5, 18
 1
 Le contribuable peut former une réclamation contre la décision de l'autorité de taxation.
 2
-
 …
-
 3
-
 Les dispositions de la loi sur les impôts directs cantonaux relatives à la procédure de réclamation s'appliquent par analogie
 (art. 185 à 188 LI A). Pour le surplus, la loi sur la procédure administrative Best applicable.
 Art. 51
@@ -905,28 +833,25 @@ Effet suspensif 2
 1
 En cas de réclamation, l'impôt est dû sur les éléments admis par le contribuable.
 2
-
 …
-
 Art. 52
 Autorité 2
 1
 L'Administration cantonale des impôts prend une décision sur la réclamation.
+
+Droits de mutation, successions, donations
+
+648.11
+
 2
 
 …
-
-3
-
 …
-
 4
-
 …
-
 5
-
 …
+3
 
 Art. 53
 Recours 2, 5, 15, 18
@@ -934,15 +859,10 @@ Recours 2, 5, 15, 18
 Les dispositions de la loi sur les impôts directs cantonaux Arelatives au droit de recours s'appliquent par analogie au
 recours contre les décisions sur réclamation. Pour le surplus, la loi sur la procédure administrative Best applicable.
 2
-
 …
-
 3
-
 …
-
 4
-
 En cas de recours, l'impôt est dû sur les éléments admis par le contribuable.
 
 Chapitre V
@@ -958,15 +878,9 @@ b. lorsque la décision a été prise en violation des règles essentielles de l
 c. lorsque le requérant découvre des faits nouveaux importants ou des preuves qu'il n'avait pu invoquer dans la
 procédure de taxation ou de recours.
 2
-
 Cette révision peut intervenir dans les trois mois dès la découverte du motif de révision, mais au plus tard, pour les cas
 visés sous lettres a et b, dans les quatre ans dès la communication de la décision attaquée et, pour le cas prévu sous lettre c,
 dans les dix ans dès ladite communication.
-
-Droits de mutation, successions, donations
-
-648.11
-
 Art. 55
 Succession d'un absent
 1
@@ -978,17 +892,12 @@ Procédure 2
 La demande de révision est adressée à l'autorité qui a pris la décision. Le requérant doit indiquer le motif de la révision et
 ses conclusions.
 2
-
 Lorsque l'autorité admet la révision, elle annule sa décision et statue à nouveau.
-
 3
-
 La décision sur demande de révision peut être attaquée par les mêmes voies de droit que la décision dont la révision est
 requise.
 4
-
 …
-
 Art. 57
 Révision par l'autorité fiscale 2
 1
@@ -997,11 +906,9 @@ révision, mais au plus tard dans les dix ans dès la communication de la décis
 nouveaux importants ou des preuves qu'elle n'avait pu invoquer dans la procédure de taxation, de réclamation ou de
 recours.
 2
-
 Lorsque le contribuable conteste la nouvelle décision, il dispose du même droit de réclamation que contre la décision
 initiale.
 3
-
 L'article 24, alinéa 2, est réservé.
 
 Chapitre VI
@@ -1014,11 +921,9 @@ Exigibilité 1, 3
 Le droit de mutation et l'impôt sur les successions et donations devront être acquittés dans les trente jours dès la
 notification du bordereau provisoire ou définitif.
 2
-
 Lorsque les circonstances le justifient, l'autorité de perception peut prolonger le délai de paiement ou autoriser un
 paiement par acomptes. Elle peut alors exiger des sûretés.
 3
-
 Le Conseil d'Etat fixe le taux de l'intérêt Aà bonifier pour le droit ou l'impôt payé avant la notification du bordereau et le
 taux de l'intérêt de retard dû dès l'exigibilité.
 Art. 58a
@@ -1030,6 +935,11 @@ Intérêt compensatoire 8
 1
 Un intérêt compensatoire en faveur de l'Etat est dû dès l'échéance par les héritiers, sur les montants d'impôt encore
 impayés.
+
+648.11
+
+L. droit de mutation et impôt sur les successions et donations
+
 Art. 59
 Bordereau provisoire
 1
@@ -1044,19 +954,13 @@ donations. La demande de sûretés indique le montant à garantir. Elle est imm�
 recours. Dans la procédure de poursuite, elle est assimilée à un jugement exécutoire au sens de l'article 80 de la loi fédérale
 du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP) A.
 2
-
 Sur réquisition de l'Administration cantonale des impôts, le juge compétent diffère la délivrance aux héritiers des pièces
 justificatives de leur qualité, ainsi que les titres et autres valeurs de la succession, jusqu'au moment où ils auront fourni les
 garanties prévues par le présent article.
 3
-
 Les décisions rendues par l'Administration cantonale des impôts en vertu de l'alinéa 1er peuvent faire l'objet d'un recours
 au Tribunal cantonal.
-
-648.11
 Art. 61 2, 16
-
-L. droit de mutation et impôt sur les successions et donations
 
 …
 
@@ -1067,7 +971,6 @@ Le paiement du droit de mutation ou de l'impôt sur les successions et les donat
 rapporte à des immeubles, est garanti par une hypothèque légale privilégiée, conformément au code de droit privé judiciaire
 vaudois A.
 2
-
 L'hypothèque d'un montant supérieur à 1'000 francs est inscrite au registre foncier sur la réquisition de l'autorité fiscale
 indiquant le nom du débiteur, les immeubles grevés et la durée de la garantie. La réquisition est accompagnée d'une copie
 du bordereau certifiée conforme à l'original, ainsi que, le cas échéant, des décisions prises par l'autorité de réclamation ou
@@ -1079,7 +982,6 @@ Lors des opérations visées à l'article 2 LMSD, donnant lieu à la perception 
 consigner le 2,2% du prix de vente indiqué dans l'acte authentique, augmenté de la part communale (art. 23 LICom A),
 auprès d'un officier public ou d'un établissement reconnu à cet effet.
 2
-
 Cette consignation est libératoire de la solidarité entre parties et de l'hypothèque légale privilégiée (art. 62) à concurrence
 du montant consigné.
 Art. 63
@@ -1089,9 +991,7 @@ Les bordereaux du droit de mutation ou d'impôt, les prononcés sur réclamation
 les listes de frais de recouvrement qui sont entrés en force, ainsi que les demandes de sûretés (art. 60), ont force exécutoire,
 au sens de l'article 80 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite A.
 2
-
 Les autorités fiscales sont dispensées de produire leurs créances dans les inventaires officiels et les appels aux créanciers.
-
 Art. 64
 Remise 20
 1
@@ -1107,23 +1007,26 @@ a. lorsque, par erreur, il a payé ce qu'il ne devait pas ou plus qu'il ne devai
 b. lorsque la décision en vertu de laquelle il a payé est annulée ou modifiée par suite de recours ou de révision;
 c. dans le cas de l'article 86 de la loi fédérale sur la poursuite pour dettes et la faillite A.
 2
-
 La restitution se fait avec intérêt. Le droit à la restitution se prescrit par un an à dater du moment où le contribuable a
 connaissance de son droit à la restitution et, au plus tard, par cinq ans après le paiement.
 Art. 66 2, 16
 1
 
 La demande de restitution doit être adressée à l'Administration cantonale des impôts.
+…
 
 2
-
-…
 
 Art. 67
 Erreurs de calcul
 1
 Les erreurs de calcul ou de transcription peuvent être corrigées dans les trois ans dès la notification du bordereau au
 contribuable.
+
+Droits de mutation, successions, donations
+
+648.11
+
 Art. 67a
 Dation en paiement 10
 1
@@ -1135,14 +1038,9 @@ Réclamation 16
 A l’exception des décisions rendues en application des articles 60 et 67a, les décisions rendues en application du présent
 chapitre peuvent faire l’objet d’une réclamation. L'autorité statue dans un délai d'une année dès le dépôt de la réclamation.
 2
-
 Les articles 50 à 52 s’appliquent par analogie.
 
-Droits de mutation, successions, donations
-
 Chapitre VII
-
-648.11
 
 Infractions
 
@@ -1153,11 +1051,9 @@ Toute personne qui se soustrait au droit de mutation ou à l'impôt sur les succ
 intentionnellement ou par négligence les obligations qui lui incombent en vertu de la présente loi commet une
 contravention.
 2
-
 Cette contravention est réprimée par une amende pouvant atteindre cinq fois le montant du droit ou de l'impôt soustrait,
 indépendamment de celui-ci.
 3
-
 Le montant de l'amende est fixé d'après le degré de la faute du contrevenant. L'amende est réduite notamment en cas de
 déclaration du contrevenant ou de ses héritiers avant que l'infraction ait été constatée par l'autorité fiscale.
 Art. 69
@@ -1166,13 +1062,11 @@ Responsabilité du représentant
 Si l'infraction a été commise par le représentant légal d'une personne physique, cette dernière ne doit que le montant
 soustrait et l'intérêt de retard. Le représentant légal est frappé de la peine prévue à l'article 68, alinéa 2.
 2
-
 Si l'infraction a été commise par un représentant contractuel, elle est imputée à la personne représentée, à moins que
 celle-ci ne prouve qu'elle n'aurait pas été en mesure d'empêcher l'infraction ou d'en faire disparaître les effets. Dans ce cas,
 le représentant est frappé de la peine prévue à l'article 68, alinéa 2. Le représenté doit, en tout état de cause, le montant
 soustrait et l'intérêt de retard.
 3
-
 Si l'infraction a été commise dans la gestion ou la représentation d'une personne morale, la peine prévue à l'article 68,
 alinéa 2, est prononcée contre la ou les personnes physiques qui ont agi ou auraient dû agir comme organes de la personne
 morale. Celle-ci doit, dans tous les cas, le montant soustrait et l'intérêt de retard. Elle répond, en outre, solidairement du
@@ -1182,7 +1076,6 @@ Participation et infraction à l'inventaire 8, 12
 1
 L'instigateur et le complice sont passibles de la peine prévue à l'article 68.
 2
-
 Le notaire chargé de l'inventaire qui enfreint intentionnellement ou par négligence des dispositions de la présente loi est
 frappé d'une amende pouvant atteindre cinq fois le montant du droit ou de l'impôt soustrait.
 Art. 71
@@ -1191,11 +1084,8 @@ Procédure en cas d'infraction 8
 Lorsque le préposé aux impôts constate ou présume une soustraction du droit de mutation au sens des articles 68 à 70, il
 transmet le dossier avec ses observations à l'Administration cantonale des impôts.
 2
-
 Celle-ci procède aux investigations nécessaires et fait rapport au Département des finances, qui prononce l'amende.
-
 3
-
 L'alinéa 2 s'applique également lorsque l'Administration cantonale des impôts présume une soustraction de l'impôt sur les
 successions et sur les donations au sens des articles 68 à 70.
 Art. 72
@@ -1210,7 +1100,6 @@ Réclamation et recours 2, 18
 Les prononcés d'amende rendus par l'Administration cantonale des impôts peuvent faire l'objet d'une réclamation. Les
 articles 50 à 53 sont applicables.
 2
-
 Les prononcés d'amende du département en charge des finances peuvent faire l'objet d'un recours, conformément à la loi
 sur la procédure administrative A.
 Art. 74 2
@@ -1223,8 +1112,11 @@ Solidarité des contrevenants
 Les héritiers et légataires répondent solidairement du paiement des rappels d'impôts sur les successions. Il en est de même
 des donataires ayant reçu les biens donnés en propriété commune pour les rappels d'impôts sur les donations.
 2
-
 La responsabilité du légataire est toutefois limitée à son enrichissement.
+
+648.11
+
+L. droit de mutation et impôt sur les successions et donations
 
 Art. 76
 Décès du contrevenant
@@ -1232,10 +1124,7 @@ Décès du contrevenant
 Au décès du contrevenant, l'obligation de payer le droit ou l'impôt soustrait, les intérêts et l'amende passe à ses héritiers;
 cette obligation ne peut excéder le montant de leur part héréditaire.
 
-648.11
 Chapitre VIII
-
-L. droit de mutation et impôt sur les successions et donations
 
 Prescription
 
@@ -1246,19 +1135,15 @@ Les procédures de taxation, de rappel du droit de mutation ou de l'impôt sur l
 être introduites dans les dix ans dès la fin de l'année au cours de laquelle a eu lieu le transfert immobilier ou l'acte qui lui est
 assimilé, l'ouverture de la succession ou l'exécution de la donation.
 2
-
 Pour les transferts d'immeubles résultant d'une succession ouverte hors du canton, le délai mentionné à l'alinéa précédent
 commence à courir du jour où l'autorité de taxation a eu connaissance du transfert.
 3
-
 L'action pénale se prescrit par dix ans dès le jour où la contravention a été commise.
-
 Art. 78
 Prescription 8
 1
 Les créances découlant de la présente loi se prescrivent par cinq ans dès leur exigibilité.
 2
-
 L'article 170, alinéas 2 et 3 LI Aest applicable.
 
 Chapitre IX
@@ -1284,9 +1169,9 @@ Art. 80
 Dispositions abrogatoires
 1
 Sont abrogées:
-a. la loi du 27 décembre 1911 sur la perception du droit de mutation, modifiée le 1er décembre 1919, le 1er
-septembre 1925, le 27 novembre 1928, le 11 mars 1931, le 15 décembre 1936, le 3 septembre 1945, le 18 mai
-1948, le 12 décembre 1949;
+a. la loi du 27 décembre 1911 sur la perception du droit de mutation, modifiée le 1er décembre 1919, le 1er septembre
+1925, le 27 novembre 1928, le 11 mars 1931, le 15 décembre 1936, le 3 septembre 1945, le 18 mai 1948, le 12
+décembre 1949;
 b. toute disposition contraire à la présente loi.
 Art. 81
 Exécution
@@ -9246,12 +9131,12 @@ au-dessus
 
 25,000
 
+en vigueur
+Etat au 01.01.2012
+
 Tableau des modifications ( LMSD )
 
 648.11
-
-en vigueur
-Etat au 01.01.2011
 
 Loi concernant le droit de mutation sur les transferts immobiliers et
 l'impôt sur les successions et donations (LMSD)
@@ -9276,6 +9161,7 @@ EMPL :
 648.11-01
 
 modif. en
+bloc le 08.12.1987
 
 (RA/FAO 1987 582)
 
@@ -9298,94 +9184,153 @@ EMPL :
 
 (RA/FAO 1987 582)
 
-bloc le 08.12.1987
-
 L'art. 3 de cette loi prévoit la disposition transitoire suivante: "Les dispositions nouvelles de l'article 25a ne s'appliquent que pour les prestations
 d'assurance relevant de contrats conclus à partir du 1er janvier 1988. Les prestations d¿assurance imposables en vertu de l¿article 11, al. 2, lettre c,
 et contractées avant le 1er janvier 1988 sont estimées à la moitié de la somme acquise par le bénéﬁciaire ou la valeur de rachat de l¿assurance
 calculée au moment de la mort de la personne assurée, si cette valeur dépasse la moitié de la prestation reçue.
 Art.
+Annexe
+
 Alinéa(s)
+
+3
+
 En vigueur le
+
 Etat
 Modification
+
 historique
-Annexe
+
 1 a bis,f bis
+
 Introduction
+
 historique
+
 3
+
 1 b,e,f
+
 Modification
+
 historique
-3
+
+11
+
 2b
+
 Modification
+
 historique
+
 11
+
 2c
+
 Introduction
+
 historique
-11
+
+13
+
 1 a,c
+
 Modification
+
 historique
+
 13
+
 2
+
 Introduction
+
 historique
-13
-1 c,d
-Modification
-historique
+
 16
-2
+
+1 c,d
+
 Modification
+
 historique
+
 23
-Modification
-historique
-25
-Introduction
-historique
-25a
-Modification
-historique
-26
-1c
-Modification
-historique
-28
-1 d bis
-Introduction
-historique
-28
-Modification
-historique
-31
+
 2
+
 Modification
+
 historique
+
+25
+
+Modification
+
+historique
+
+25a
+
+Introduction
+
+historique
+
+26
+
+Modification
+
+historique
+
+28
+
+1c
+
+Modification
+
+historique
+
+28
+
+1 d bis
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+31
 33
-Modification
-historique
+
+2
+
 36
-3
-Modification
-historique
 58
+
+3
 
 648.11-02
 
 modif. en
+bloc le 18.12.1989
 
 (RA/FAO 1989 701)
 
-ev le 01.07.1991
-
-(RA/FAO 1991 162)
-
-bloc le 18.12.1989
 EMPL :
 21.11.1989 am 514, 673
 
@@ -9398,119 +9343,183 @@ EMPL :
 
 Art.
 46
-46
-47
-49
-50
-51
-51
-52
-52
-53
-56
-56
-57
-61
-62
-63
-66
+
+Alinéa(s)
+2
 
 En vigueur le
 
 Etat
 Modification
-Introduction
-Modification
-Introduction
-Modification
-Modification
-Abrogation
-Modification
-Abrogation
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
 
-Alinéa(s)
-2
+historique
+
+46
+
 3,4
-4
-4
-1
-2
-1
-2-5
-3
-4
-1,2
-2
-2 tt2
-1
+
+Introduction
 
 historique
+
+47
+
+4
+
+Modification
+
 historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
+
+49
+
+4
+
+Introduction
+
 historique
 
 Modification
+
+historique
+
+50
+
+ev le 01.07.1991
+
+(RA/FAO 1991 162)
+
+51
+
+1
+
+Modification
+
+historique
+
+51
+
+2
+
 Abrogation
+
+historique
+
+52
+
+1
+
+Modification
+
+historique
+
+52
+
+2-5
+
+Abrogation
+
+historique
+
+Modification
+
+historique
+
+53
+56
+
+3
+
+Modification
+
+historique
+
+56
+
+4
+
+Abrogation
+
+historique
+
+57
+
+1,2
+
+Modification
+
+historique
+
+61
+
+2
+
+Modification
+
+historique
+
+62
+
+2 tt2
+
+Modification
+
+historique
+
+63
+
+1
+
+Modification
+
+historique
+
+66
+
+Modification
+
+historique
 
 73
+
+Modification
+
+historique
+
 74
+
+Abrogation
+
+historique
 
 648.11-03
 
 modif. en
+bloc le 26.02.1997
 
 (RA/FAO 1997 40)
-
-historique
-historique
 
 ev le 26.02.1997
 
 (RA/FAO 1997 40)
 
-bloc le 26.02.1997
 Modifié par le règlement du 26.02.1997 concernant la perception des contributions
 Art.
+58
+
 Alinéa(s)
+
 En vigueur le
+
 Etat
 Modification
-58
 
 648.11-04
 
 modif. en
-
-(RA/FAO 1998 435)
-
-historique
-
-ev le 01.01.1999
-
-(RA/FAO 1998 435)
-
 bloc le 10.11.1998
+
+(RA/FAO 1998 435)
+
 EMPL :
 03.11.1998 pm 3656, 3690
 
@@ -9531,19 +9540,23 @@ Abrogation
 Alinéa(s)
 1g
 
-648.11-05
+historique
 
-modif. en
+ev le 01.01.1999
 
-(RA/FAO 2000 443)
+(RA/FAO 1998 435)
 
 historique
 
-ev le 01.01.2001
+648.11-05
+
+modif. en
+bloc le 04.07.2000
 
 (RA/FAO 2000 443)
 
-bloc le 04.07.2000
+ev le 01.01.2001
+
 EMPL :
 30.05.2000 pm 723
 
@@ -9555,29 +9568,47 @@ EMPL :
 
 Art.
 46
-50
-53
-62
+
+Alinéa(s)
+2
 
 En vigueur le
 
 Etat
 Modification
-Modification
-Modification
+
+historique
+
+50
+
+3
+
 Modification
 
-Alinéa(s)
-2
+historique
+
+53
+
 3
-3
+
+Modification
+
+historique
+
+62
+
 1
 
-(RA/FAO 2001 809)
+Modification
+
+historique
 
 648.11-06
 
 modif. en
+bloc le 05.12.2001
+
+(RA/FAO 2001 809)
 
 EMPL :
 06.11.2001 pm 4300
@@ -9590,81 +9621,114 @@ EMPL :
 
 Art.
 37
-40
-40
-41
-41
-42
-43
-44
-44
-46
-47
-48a
+
+Alinéa(s)
+1
 
 En vigueur le
 
 Etat
 Modification
+
+historique
+
+40
+
+2,3
+
 Modification
-Introduction
-Introduction
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
+
+historique
+
+40
+
+4,5
+
 Introduction
 
 historique
+
+41
+
+4,5
+
+Introduction
+
 historique
+
+41
+
+1-3
+
+Modification
+
 historique
+
+42
+
+2-5
+
+Modification
+
 historique
+
+Modification
+
+historique
+
+43
 
 ev le 01.10.2004
 
+(RA/FAO 2000 443)
+
 (RA/FAO 2004 630)
 
-bloc le 05.12.2001
+44
 
-Alinéa(s)
-1
-2,3
-4,5
-4,5
-1-3
-2-5
 1,2
+
+Modification
+
+historique
+
+44
+
 4
+
+Abrogation
+
+historique
+
+46
+
 1,2
+
+Modification
+
+historique
+
+47
+
 1,3
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
+48a
 
 648.11-07
 
 modif. en
-
-(RA/FAO 2004 201)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-ev le 01.01.2005
-
-(RA/FAO 2004 201)
-
 bloc le 02.03.2004
+
+(RA/FAO 2004 201)
+
 EMPL :
 17.02.2004 pm 7645, 7687
 
@@ -9676,65 +9740,139 @@ EMPL :
 
 Art.
 Annexe
-13
-14
-16
-20
-25
-28
-29a
-29b
 
 En vigueur le
+01.01.2005
 
 Etat
 Modification
+
+historique
+
+13
+
+01.01.2005
+
 Abrogation
+
+historique
+
+14
+
+01.01.2005
+
 Abrogation
-Introduction
-Introduction
-Modification
-Abrogation
-Introduction
-Introduction
+
+historique
 
 Alinéa(s)
 
+ev le 31.12.2004
+
+(RA/FAO 2004 201)
+
+16
+
 1 cbis
-1e
-2
-1 dbis
+
+01.01.2005
+
+Introduction
 
 historique
+
+20
+
+1e
+
+01.01.2005
+
+Introduction
+
 historique
+
+25
+
+2
+
+01.01.2005
+
+Modification
+
 historique
+
+28
+
+1 dbis
+
+01.01.2005
+
+Abrogation
+
 historique
+
+29a
+
+01.01.2005
+
+Introduction
+
 historique
-historique
-historique
-historique
+
+29b
+
+01.01.2005
+
+Introduction
+
 historique
 
 30
+
+1
+
+01.01.2005
+
+Modification
+
+historique
+
 31
+
+1,2
+
+01.01.2005
+
+Modification
+
+historique
+
 41t
+
+1
+
+01.01.2005
+
+Modification
+
+historique
+
 42
 
 1
-1,2
-1
-1
+
+01.01.2005
 
 Modification
-Modification
-Modification
-Modification
 
-(RA/FAO 2004 1023)
+historique
 
 648.11-08
 
 modif. en
+bloc le 21.12.2004
+
+(RA/FAO 2004 1023)
 
 EMPL :
 07.12.2004 pm 5337
@@ -9747,110 +9885,165 @@ EMPL :
 21.12.2004 pm 6667, 6686,
 6688
 
+ev le 01.01.2005
+
+(RA/FAO 2004 1023)
+
+Les modiﬁcations 7 et 8 entrent en vigueur au 1er janvier 2005. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur diﬀérentes
+sont mentionnées.
 Art.
 28
+
+Alinéa(s)
+1b
+
 38
-40
-41
-42
-43
-44
-46
-46
-47
-48a
-49
-49a
-58a
-58b
-60
-70
-70
-71
-78
-79a
+
+2,3
 
 En vigueur le
 
 Etat
 Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Abrogation
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Modification
-Modification
-Introduction
-Modification
-Modification
-Introduction
 
 historique
+
+Modification
+
 historique
+
+40
+
+Modification
+
 historique
+
+41
+
+Modification
+
 historique
 
-ev le 01.01.2005
+42
 
-(RA/FAO 2004 1023)
+Modification
 
-bloc le 21.12.2004
+historique
 
-Alinéa(s)
-1b
-2,3
+43
+
+Modification
+
+historique
+
+44
 
 1,2
+
+Modification
+
+historique
+
+46
+
 1
+
+Modification
+
+historique
+
+46
+
 2-4
 
+Abrogation
+
+historique
+
+47
+
+Abrogation
+
+historique
+
+48a
+
+Modification
+
+historique
+
+49
+
+Modification
+
+historique
+
+49a
+
+Introduction
+
+historique
+
+58a
+
+Introduction
+
+historique
+
+58b
+
+Introduction
+
+historique
+
+60
+
+Modification
+
+historique
+
+70
+
 t
+
+Modification
+
+historique
+
+70
+
 2
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
+71
+78
+
 2
+
+79a
 
 648.11-09
 
 modif. en
+bloc le 03.05.2005
 
 (RA/FAO 24.05.2005)
 
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-ev le 01.07.2005
-
-(RA/FAO 08.07.2005)
-
-bloc le 03.05.2005
 EMPL :
 19.04.2005 pm 9071
 
@@ -9872,21 +10065,19 @@ Modification
 Alinéa(s)
 1 abis
 
-648.11-10
-
-modif. en
+ev le 01.07.2005
 
 historique
 
+648.11-10
+
+modif. en
+bloc le 27.09.2005
+
 (RA/FAO 21.10.2005)
 
-ev le 01.01.2006
-3ème débat :
-27.09.2005 am 4082
+ev le 31.12.2005
 
-(RA/FAO 13.12.2005)
-
-bloc le 27.09.2005
 EMPL :
 20.09.2005 am 3720
 
@@ -9896,21 +10087,30 @@ EMPL :
 2ème débat :
 27.09.2005 am 4082
 
+3ème débat :
+27.09.2005 am 4082
+
 Art.
 67a
 
 En vigueur le
+01.01.2006
 
 Etat
 Introduction
 
-Alinéa(s)
+modif. en
+bloc le 14.12.2005
+
+(RA/FAO 27.12.2005)
 
 648.11-11
 
-modif. en
+Alinéa(s)
 
-(RA/FAO 27.12.2005)
+(RA/FAO 08.07.2005)
+
+(RA/FAO 13.12.2005)
 
 historique
 
@@ -9918,7 +10118,6 @@ ev le 01.01.2006
 
 (RA/FAO 17.02.2006)
 
-bloc le 14.12.2005
 EMPL :
 06.12.2005 am 5614,
 
@@ -9928,64 +10127,87 @@ EMPL :
 2ème débat :
 14.12.2005 am 6222
 
+Les modiﬁcations 10 et 11 entrent en vigueur au 1er janvier 2006. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur
+différentes sont mentionnées.
 Art.
 33
-33a
-37
-40
-46
-48
-60
-63
-
-En vigueur le
-
-Etat
-Modification
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
 
 Alinéa(s)
 t
-1
-4
-2
-1
-1
 
-historique
-historique
-historique
-historique
-historique
-historique
-historique
+En vigueur le
+
+33a
+
+Etat
+Modification
+
 historique
 
 Introduction
+
+historique
+
+37
+
+1
+
+Modification
+
+historique
+
+40
+
+4
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+46
+48
+
+2
+
+Modification
+
+historique
+
+60
+
+1
+
+Modification
+
+historique
+
+63
+
+1
+
+Modification
+
+historique
+
+Introduction
+
+historique
 
 79b
 
 648.11-12
 
 modif. en
-
-historique
+bloc le 19.12.2006
 
 (RA/FAO 29.12.2006)
 
-ev le 01.01.2007
-3ème débat :
-19.12.2006 am 7058
+ev le 30.12.2006
 
-(RA/FAO 20.02.2007)
-
-bloc le 19.12.2006
 EMPL :
 05.12.2006 pm 5934
 
@@ -10000,42 +10222,99 @@ pm 6568
 12.12.2006 pm 6579,
 13.12.2006 am 6605
 
+3ème débat :
+19.12.2006 am 7058
+
 Art.
 3
-11
-11
-23
-23
-25
-25a
-70
-
-En vigueur le
-
-Etat
-Modification
-Abrogation
-Modification
-Modification
-Introduction
-Abrogation
-Modification
-Modification
 
 Alinéa(s)
 1f
+
+En vigueur le
+01.01.2007
+
+Etat
+Modification
+
+historique
+
+11
+
 2b
+
+01.01.2007
+
+Abrogation
+
+historique
+
+11
+
 2c
+
+01.01.2007
+
+Modification
+
+historique
+
+23
+
 2
+
+01.01.2007
+
+Modification
+
+historique
+
+23
+
 3
+
+01.01.2007
+
+Introduction
+
+historique
+
+01.01.2007
+
+Abrogation
+
+historique
+
+25
+
+(RA/FAO 20.02.2007)
+
+25a
+
 1
+
+01.01.2007
+
+Modification
+
+historique
+
+70
+
 t
 
-(RA/FAO 29.12.2006)
+01.01.2007
+
+Modification
+
+historique
 
 648.11-13
 
 modif. en
+bloc le 19.12.2006
+
+(RA/FAO 29.12.2006)
 
 EMPL :
 13.12.2006 am 6638
@@ -10048,48 +10327,60 @@ EMPL :
 
 Art.
 Annexe
-3
-20
-35
+
+Alinéa(s)
 
 En vigueur le
+01.01.2007
 
 Etat
 Modification
-Modification
-Modification
-Modification
 
 historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
 
-ev le 01.01.2007
+3
 
-(RA/FAO 20.02.2007)
-
-bloc le 19.12.2006
-
-Alinéa(s)
 1f
+
+01.01.2007
+
+Modification
+
+historique
+
+20
+
 1e
+
+01.01.2007
+
+Modification
+
+historique
+
+35
+
 1
 
+01.01.2007
+
+Modification
+
 historique
-historique
-historique
-historique
+
+648.11-14
+
+modif. en
+bloc le 09.01.2007
 
 (RA/FAO 23.01.2007)
 
 ev le 01.01.2007
 
 (RA/FAO 16.03.2007)
+
+EMPL :
+13.12.2006 pm 6839
 
 1er débat :
 13.12.2006 pm 6934,
@@ -10104,200 +10395,308 @@ ev le 01.01.2007
 
 Actes liés
 
-En vigueur le
+ev le 31.12.2006
 
-Etat
-Modification
-Introduction
+(RA/FAO 20.02.2007)
 
-648.11-14
-
-modif. en
-
-EMPL :
-13.12.2006 pm 6839
-
+Les modiﬁcations 12, 13 et 14 entrent en vigueur au 1er janvier 2007. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur
+différentes sont mentionnées.
 Art.
 3
-20
-
-bloc le 09.01.2007
 
 Alinéa(s)
 1c
+
+20
+
 1 cbis
 
 648.11-15
 
+En vigueur le
+
 modif. en
+bloc le 12.06.2007
 
-(RA/FAO 21.08.2007)
+Etat
+Modification
 
 historique
+
+Introduction
+
 historique
+
+(RA/FAO 20.06.2007)
 
 ev le 01.01.2008
 
 (RA/FAO 21.08.2007)
-
-bloc le 12.06.2007
 Actes liés
+
 Art.
-53
 
 Alinéa(s)
+
+53
+
 1
+
+En vigueur le
+
+Etat
+Modification
+
+historique
 
 648.11-16
 
-En vigueur le
-
 modif. en
-
-Etat
-Modification
+bloc le 06.05.2008
 
 (RA/FAO 20.05.2008)
 
-historique
+EMPL :
+Législature 2007-2012,
+TOME 4 Conseil d'Etat 217
 
-ev le 01.01.2009
+1er débat :
+TOME 4 Grand Conseil 497
 
-(RA/FAO 12.09.2008)
+2ème débat :
+TOME 3 Grand Conseil 79
 
-bloc le 06.05.2008
-Actes liés
 Art.
 60
-61
-66
+
+En vigueur le
+01.01.2009
+
+Etat
+Introduction
+
+historique
+
+01.01.2009
+
+Abrogation
+
+historique
+
+01.01.2009
+
+Abrogation
+
+historique
+
 67b
+
+01.01.2009
+
+Introduction
+
+historique
 
 648.11-17
 
-Alinéa(s)
-3
-
-En vigueur le
-
-2
-
 modif. en
-
-Etat
-Introduction
-Abrogation
-Abrogation
-Introduction
+bloc le 02.09.2008
 
 (RA/FAO 12.09.2008)
 
-historique
-historique
-historique
-historique
+EMPL :
+Législature 2007-2012,
+TOME 6 Conseil d'Etat 304
 
-ev le 01.01.2009
+1er débat :
+TOME 6 Grand Conseil 12
 
-(RA/FAO 07.11.2008)
-
-bloc le 02.09.2008
-Actes liés
+2ème débat :
+TOME 6 Grand Conseil 63
 
 Art.
 3
-6
-7
-15
-15
-27
-29
-62a
 
 Alinéa(s)
 1h
-2bis
-2
-1
-2
-
-648.11-18
 
 En vigueur le
-
-modif. en
+01.01.2009
 
 Etat
 Introduction
+
+historique
+
+6
+
+2bis
+
+01.01.2009
+
 Introduction
+
+historique
+
+7
+
+2
+
+01.01.2009
+
 Introduction
+
+historique
+
+15
+
+1
+
+01.01.2009
+
 Modification
+
+historique
+
+15
+
+2
+
+01.01.2009
+
 Introduction
+
+historique
+
+27
+
+01.01.2009
+
 Modification
+
+historique
+
+29
+
+01.01.2009
+
 Modification
+
+historique
+
+62a
+
+01.01.2009
+
 Introduction
+
+historique
+
+648.11-18
+
+modif. en
+bloc le 28.10.2008
 
 (RA/FAO 11.11.2008)
 
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
+EMPL :
+Législature 2007-2012,
+TOME 6 Conseil d'Etat 368
+
+1er débat :
+TOME 6 Grand Conseil 356
+
+2ème débat :
+TOME 6 Grand Conseil 499
+
+Alinéa(s)
+3
+
+61
+66
+
+2
+
+ev le 30.12.2008
+
+(RA/FAO 12.09.2008)
+Actes liés
+
+ev le 31.12.2008
+
+(RA/FAO 07.11.2008)
+Actes liés
 
 ev le 01.01.2009
 
 (RA/FAO 30.12.2008)
-
-bloc le 28.10.2008
 Actes liés
+
+Les modiﬁcations 16, 17 et 18 entrent en vigueur au 1er janvier 2009. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur
+différentes sont mentionnées.
 Art.
 49
-50
-50
-53
-53
-73
 
 Alinéa(s)
 5
-2
-3
-1
-2-3
 
-648.11-19
+50
 
 En vigueur le
 
-modif. en
-
 Etat
 Modification
+
+historique
+
+2
+
 Abrogation
+
+historique
+
+50
+
+3
+
 Modification
+
+historique
+
+53
+
+1
+
 Modification
+
+historique
+
+53
+
+2-3
+
 Abrogation
+
+historique
+
 Modification
+
+historique
+
+73
+
+648.11-19
+
+modif. en
+bloc le 17.12.2008
 
 (RA/FAO 30.12.2008)
-
-historique
-historique
-historique
-historique
-historique
-historique
 
 ev le 01.07.2009
 
 (RA/FAO 27.02.2009)
-
-bloc le 17.12.2008
 Actes liés
+
 Art.
 3
 
@@ -10309,6 +10708,7 @@ Alinéa(s)
 En vigueur le
 
 modif. en
+bloc le 09.12.2009
 
 Etat
 Introduction
@@ -10320,105 +10720,131 @@ historique
 ev le 01.01.2010
 
 (RA/FAO 19.02.2010)
-
-bloc le 09.12.2009
 Actes liés
+
 Art.
 3
-3
-62
-64
 
 Alinéa(s)
 1 f,fbis,i
+
+3
+
 1 fter
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+Introduction
+
+historique
+
+62
+
 2
+
+64
 
 648.11-21
 
-En vigueur le
-
 modif. en
+bloc le 16.12.2009
 
-Etat
 Modification
-Introduction
+
+historique
+
 Modification
-Modification
+
+historique
 
 (RA/FAO 16.12.2009)
 
-historique
-historique
-historique
-historique
-
-ev le 01.01.2011
+ev le 31.12.2010
 
 (RA/FAO 27.04.2010)
-
-bloc le 16.12.2009
 Actes liés
+
 Art.
 41
-62
 
 Alinéa(s)
 2,8
-1
-
-648.11-22
 
 En vigueur le
-
-modif. en
+01.01.2011
 
 Etat
 Modification
+
+historique
+
+62
+
+1
+
+01.01.2011
+
 Modification
 
 historique
-historique
+
+modif. en
+bloc le 14.12.2010
 
 (RA/FAO 24/28/31.12.2010) ev le 01.01.2011
 
 (RA/FAO 18.02.2011)
 
-bloc le 14.12.2010
+648.11-22
+
 Actes liés
+Les modiﬁcations 21 et 22 entrent en vigueur au 1er janvier 2011. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur
+différentes sont mentionnées.
 Art.
 62a
-63
-63
 
 Alinéa(s)
 1
+
+63
+63
+
+Etat
+Modification
+
+historique
+
 t
+
+Modification
+
+historique
+
 2
+
+Introduction
+
+historique
 
 648.11-23
 
 En vigueur le
 
 modif. en
-
-Etat
-Modification
-Modification
-Introduction
+bloc le 11.10.2011
 
 (RA/FAO 14.01.2011)
-
-historique
-historique
-historique
 
 ev le 01.01.2012
 
 (RA/FAO 02.12.2011)
-
-bloc le 11.10.2011
 Actes liés
+
 Art.
 3
 
@@ -10443,12 +10869,13 @@ lien vers acte en vigueur
 Loi concernant le droit de mutation sur les transferts immobiliers et l'impôt sur
 les successions et donations (LMSD)
 du 27.02.1963
+
 Art. 1
 
 lien vers article
 
 Comm. A : Voir les diﬀérentes conventions intercantonales concernant la réciprocité en matière d'impôt sur
-les successions et donations ( RSV 670.95.1 et ss)
+les successions et donations (RSV 670.95.1 et ss)
 Comm. B : Voir les diﬀérentes conventions internationales à ce sujet (RS 0.672 et ss) ainsi que l'arrêté du
 22.06.1951 concernant l'exécution des conventions internationales conclues par la Confédération
 en vue d'éviter les doubles impositions (RS 672.2)
@@ -10464,16 +10891,16 @@ fer fédéraux (RS 742.31); art. 71 al.4 de la loi fédérale du 21.06.1932 sur 
 de la loi fédérale du 18.03.1994 sur l'assurance-maladie (RS 832.10); art.8 de la loi fédérale du
 03.10.2003 sur la Banque Nationale (RS 951.11); art.94 al.1 de la loi fédérale du 20.12.1946 sur
 l'assurance-vieillesse et survivants (RS 831.10)
-Comm. B : Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
+Comm. B : Constitution du Canton de Vaud du 14.04.2003 (RSV 101.01)
 Comm. C : Voir loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11) et le
 règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et
-les constructions ( RSV 700.11.1)
-Comm. D : Voir loi du 29.11.1961 sur les améliorations foncières ( RSV 913.11) et le règlement du
-13.01.1988 d'application de la loi du 29.11.1961 sur les améliorations foncières ( RSV 913.11.1)
+les constructions (RSV 700.11.1)
+Comm. D : Voir loi du 29.11.1961 sur les améliorations foncières ( RSV 913.11) et le règlement du 13.01.1988
+d'application de la loi du 29.11.1961 sur les améliorations foncières (RSV 913.11.1)
 Comm. E : Code civil suisse du 10.12.1907 (RS 210)
 Comm. F : Loi fédérale du 18.06.2004 sur le partenariat enregistré entre personnes du même sexe (RS
 211.231)
-Comm. G : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+Comm. G : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
 
 Art. 6
 
@@ -10486,7 +10913,7 @@ Art. 9
 lien vers article
 
 Comm. A : Voir arrêté du 01.06.2005 d’application de la loi du 27.02.1963 concernant le droit de mutation sur
-les transferts immobiliers et l’impôt sur les successions et donations ( RSV 648.11.1)
+les transferts immobiliers et l’impôt sur les successions et donations (RSV 648.11.1)
 
 Art. 12 lien vers article
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
@@ -10503,53 +10930,54 @@ fer fédéraux (RS 742.31); art. 71 al.4 de la loi fédérale du 21.06.1932 sur 
 de la loi fédérale du 18.03.1994 sur l'assurance-maladie (RS 832.10); art.8 de la loi fédérale du
 03.10.2003 sur la Banque Nationale (RS 951.11); art.94 al.1 de la loi fédérale du 20.12.1946 sur
 l'assurance-vieillesse et survivants (RS 831.10)
-Comm. B : Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
+Comm. B : Constitution du Canton de Vaud du 14.04.2003 (RSV 101.01)
 Comm. C : Voir arrêtés du Conseil d'Etat accordant la réciprocité intercantonale en matière d'impôt sur les
-successions et donations ( RSV 670.95.1 et ss)
+successions et donations (RSV 670.95.1 et ss)
 
 Art. 24 lien vers article
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 
 Art. 28 lien vers article
 Comm. A : Actuellement arrêté du 01.06.2005 d’application de la loi du 27.02.1963 concernant le droit de
-mutation sur les transferts immobiliers et l’impôt sur les successions et donations ( RSV 648.11.1)
+mutation sur les transferts immobiliers et l’impôt sur les successions et donations (RSV 648.11.1)
 Comm. B : Code civil suisse du 10.12.1907 (RS 210)
 
 Art. 32 lien vers article
 Comm. A : Voir arrêté du 01.06.2005 d’application de la loi du 27.02.1963 concernant le droit de mutation sur
-les transferts immobiliers et l’impôt sur les successions et donations ( RSV 648.11.1)
+les transferts immobiliers et l’impôt sur les successions et donations (RSV 648.11.1)
 
 Art. 33 lien vers article
 Comm. A : Voir règlement du 16.03.2005 concernant la perception des contributions ( RSV 642.11.6)
 
 Art. 39 lien vers article
 Comm. A : Voir arrêté du 01.06.2005 d’application de la loi du 27.02.1963 concernant le droit de mutation sur
-les transferts immobiliers et l’impôt sur les successions et donations ( RSV 648.11.1)
+les transferts immobiliers et l’impôt sur les successions et donations (RSV 648.11.1)
 
 Art. 40 lien vers article
 Comm. A : Art. 551ss du Code civil suisse du 10.12.1907 (RS 210)
 
 Art. 41 lien vers article
-Comm. A : Loi du 29.06.2004 sur le notariat ( RSV 178.11)
+Comm. A : Loi du 29.06.2004 sur le notariat (RSV 178.11)
 
 Art. 48a lien vers article
+
 Comm. A : Voir arrêté du 01.06.2005 d’application de la loi du 27.02.1963 concernant le droit de mutation sur
-les transferts immobiliers et l’impôt sur les successions et donations ( RSV 648.11.1)
+les transferts immobiliers et l’impôt sur les successions et donations (RSV 648.11.1)
 
 Art. 49 lien vers article
-Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
 Comm. B : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 49a lien vers article
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
 Comm. B : Code pénal suisse du 21.12.1937 (RS 311.0)
 
 Art. 50 lien vers article
-Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
 Comm. B : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 53 lien vers article
-Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
 Comm. B : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 58 lien vers article
@@ -10559,11 +10987,10 @@ Art. 60 lien vers article
 Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
 
 Art. 62 lien vers article
-Comm. A : Code de droit privé judiciaire vaudois du 12.01.2010 ( RSV 211.02)
+Comm. A : Code de droit privé judiciaire vaudois du 12.01.2010 (RSV 211.02)
 
 Art. 62a lien vers article
-Comm. A : Loi du 05.12.1956 sur les impôts communaux ( RSV 650.11)
-
+Comm. A : Loi du 05.12.1956 sur les impôts communaux (RSV 650.11)
 Art. 63 lien vers article
 Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
 
@@ -10578,7 +11005,7 @@ Art. 73 lien vers article
 Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 78 lien vers article
-Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
 
 I. BAREME SPECIAL DE L'IMPOT SUR LES SUCCESSIONS
 (art. 31, al. 1 à 3) - valable dès le 1er janvier 2005
