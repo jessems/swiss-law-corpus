@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "211.01"
 title: "LOI d'introduction dans le Canton de Vaud du Code civil suisse"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/95477/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/95483/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18874"
 format: "pdf"
 ---
 
-Adopté le 30.11.1910, entrée en vigueur le 01.01.1912 - Etat au 01.01.2011 (en vigueur)
+Adopté le 30.11.1910, entrée en vigueur le 01.01.1912 - Etat au 01.01.2012 (en vigueur)
 
 LOI
 d'introduction dans le Canton de Vaud du Code civil suisse
@@ -509,6 +509,53 @@ Sont dispensés de la tutelle, outre les personnes mentionnées à l'article 383
 1. les membres du Conseil d'Etat et le chancelier;
 2. le procureur général et ses substituts;
 3. les préfets.
+Art. 97a 53
+1
+
+Sont en principe confiés à un tuteur/curateur privé :
+a.
+
+les mandats tutélaires pour lesquels une personne respectant les conditions légales de nomination se propose
+volontairement ou accepte sa désignation sur demande du pupille ;
+b. les mandats tutélaires pouvant être confiés à un notaire, un avocat, une fiduciaire ou tout autre intervenant privé
+ayant les compétences professionnelles requises pour gérer un patrimoine financier ;
+c. les mandats tutélaires qui concernent les pupilles placés dans une institution qui assume une prise en charge
+continue ;
+d. les mandats tutélaires qui, après leur ouverture et leur mise à jour complète, n'appellent qu'une gestion
+administrative et financière des biens du pupille ;
+e. tous les cas qui ne relèvent pas de l'alinéa 4.
+2
+Le tuteur/curateur privé ne peut être nommé qu'après s'être vu proposer une formation de base gratuite. Il est veillé à la
+formation continue du tuteur/curateur. Il reçoit un dossier de tutelle/curatelle complet et mis à jour comprenant notamment
+toutes les données financières du pupille.
+3
+
+L'Etat apporte un soutien technique approprié aux tuteurs et curateurs privés.
+
+4
+
+Sont en principe confiés à l'Office du tuteur général, les mandats tutélaires présentant à l'évidence les caractéristiques
+suivantes :
+a.
+b.
+
+problèmes de dépendance liés aux drogues dures ;
+tout autre problème de dépendance non stabilisé ou dont la médication ou la thérapie prescrite n'est pas suivie
+par la personne concernée ;
+c. maladies psychiques graves non stabilisées ;
+d. atteinte à la santé dont le traitement implique des réunions de divers intervenants sociaux ou médicaux ;
+e. déviance comportementale ;
+f. marginalisation ;
+g. problèmes liés à un dessaisissement de fortune ;
+h. tous les cas d'urgence au sens de l'article 386 CCS, sous réserve des cas visés par les lettres a) et b) de
+l'alinéa 1 de la présente disposition ;
+i. tout autre cas qui, en regard des lettres a) à h) du présent alinéa, peut être objectivement évalué comme trop
+lourd à gérer pour un tuteur/curateur privé.
+5
+D'office ou sur requête, la Justice de paix examine si les mandats confiées à des tuteurs privés présentent l'une des
+caractéristiques prévues à l'alinéa 4. Si tel est le cas, elle les attribue sans délai à l'Office du tuteur général. A l'inverse, sur
+requête de l'OTG, la Justice de paix attribue sans délai à un tuteur privé les mandats qui ne remplissent plus aucune des
+conditions prévues à l'alinéa 4.
 Art. 98
 (392 à 394; CCS)
 1
@@ -518,6 +565,10 @@ paix.
 2
 
 Le juge de paix s'assure des circonstances qui rendent la nomination nécessaire.
+
+211.01
+
+L. d'intr. du Code civil
 
 3
 
@@ -570,11 +621,6 @@ Le tuteur est tenu de rendre compte annuellement à la justice de paix qui l'a n
 
 Il présente, en même temps, un rapport écrit sur les conditions d'entretien, d'éducation et autres dans lesquelles se trouve
 le pupille.
-
-211.01
-
-L. d'intr. du Code civil
-
 3
 
 La justice de paix peut d'ailleurs, en tout temps, exiger un compte du tuteur et la présentation des titres et de l'argent, ainsi
@@ -613,6 +659,11 @@ Art. 108
 
 Les requêtes, recours, mémoires adressés aux autorités de tutelle et toutes autres pièces produites devant ces autorités ne
 sont pas soumis au timbre.
+
+Dispositions complémentaires du Code civil en général
+
+211.01
+
 Art. 109
 (420; CCS) 44
 1
@@ -667,10 +718,6 @@ Toute destitution doit être motivée.
 
 La justice de paix est tenue de statuer dans le plus bref délai possible sur toute requête à fin de destitution.
 
-Dispositions complémentaires du Code civil en général
-
-211.01
-
 3
 
 Elle peut charger le juge de paix de procéder, avec l'assistance du greffier, à l'enquête prévue par l'article 447 du Code
@@ -711,6 +758,11 @@ comptabilité, la forme des rapports, la reddition des comptes de tutelle et les
 Il édicte également, en complément des dispositions qui précèdent et dans la limite de l'article 425 du Code civil suisse,
 les prescriptions réglementaires propres à assurer la coopération des autorités tutélaires en vue de la bonne administration
 des tutelles et curatelles.
+
+211.01
+
+L. d'intr. du Code civil
+
 Art. 118bis 7, 45, 48
 1
 
@@ -738,7 +790,7 @@ Tableau des modifications ( LVCC )
 211.01
 
 en vigueur
-Etat au 01.01.2011
+Etat au 01.01.2012
 
 Loi d'introduction dans le Canton de Vaud du Code civil
 suisse (LVCC)
@@ -3399,22 +3451,22 @@ Art. 1
 
 lien vers article
 
-Comm. A : Loi du 12.12.1979 d'organisation judiciaire ( RSV 173.01)
+Comm. A : Loi du 12.12.1979 d'organisation judiciaire (RSV 173.01)
 
 Art. 2
 
 lien vers article
 
-Comm. A : Code rural et foncier du 08.12.1987 ( RSV 211.41)
+Comm. A : Code rural et foncier du 08.12.1987 (RSV 211.41)
 
 Art. 4
 
 lien vers article
 
-Comm. A : Loi du 25.11.1987 sur l'état civil ( RSV 211.11)
-Comm. B : Code de procédure civile du 14.12.1966 ( RSV 270.11)
+Comm. A : Loi du 25.11.1987 sur l'état civil (RSV 211.11)
+Comm. B : Code de procédure civile du 14.12.1966 (RSV 270.11)
 Comm. C : Voir aussi arrêté du 18.6.1965 relatif à la propriété par étages ( RSV 211.43.1)
-Comm. D : Code rural et foncier du 08.12.1987 ( RSV 211.41)
+Comm. D : Code rural et foncier du 08.12.1987 (RSV 211.41)
 
 Art. 61
 
@@ -3427,13 +3479,13 @@ Art. 63
 lien vers article
 
 Comm. A : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-Comm. B : Code de procédure civile du 14.12.1966 ( RSV 270.11)
+Comm. B : Code de procédure civile du 14.12.1966 (RSV 270.11)
 
 Art. 67
 
 lien vers article
 
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
+Comm. A : Code de procédure civile du 14.12.1966 (RSV 270.11)
 
 Art. 68
 
@@ -3445,7 +3497,7 @@ Art. 70
 
 lien vers article
 
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
+Comm. A : Code de procédure civile du 14.12.1966 (RSV 270.11)
 
 Art. 89
 
@@ -3475,7 +3527,7 @@ Art. 109
 
 lien vers article
 
-Comm. A : Art. 486 ss du Code de procédure civile du 14.12.1966 ( RSV 270.11)
+Comm. A : Art. 486 ss du Code de procédure civile du 14.12.1966 (RSV 270.11)
 
 Art. 118
 
@@ -3485,21 +3537,20 @@ Comm. A : Voir règlement du 20.10.1982 concernant l'administration des tutelles
 211.255.1)
 
 Art. 118bis lien vers article
-Comm. A : Voir arrêté du 19.10.1983 sur l'Office du tuteur général ( RSV 211.255.5)
+Comm. A : Voir arrêté du 19.10.1983 sur l'Office du tuteur général (RSV 211.255.5)
 
 Art. 138
 
 lien vers article
 
 Comm. A : Voir notamment Code rural et foncier du 08.12.1987 ( RSV 211.41); loi du 10.12.1991 sur les
-routes ( RSV 725.01); loi du 05.09.1944 sur l'utilisation des lacs et cours d'eau dépendant du
-domaine public ( RSV 731.01); loi du 03.12.1957 sur la police des eaux dépendant du domaine
-public ( RSV 721.01) et loi du 06.02.1891 sur les mines ( RSV 931.11)
+routes (RSV 725.01); loi du 05.09.1944 sur l'utilisation des lacs et cours d'eau dépendant du
+domaine public (RSV 731.01); loi du 03.12.1957 sur la police des eaux dépendant du domaine
+public (RSV 721.01) et loi du 06.02.1891 sur les mines (RSV 931.11)
 
 Art. 139
 
 lien vers article
 
-Comm. A : Loi du 23.05.1972 sur le registre foncier, le cadastre et le système d'information sur le territoire
-( RSV 211.61)
-Comm. B : Art. 519 ss du Code de procédure civile du 14.12.1966 ( RSV 270.11)
+Comm. A : Actuellement loi du 09.10.2012 sur le registre foncier ( RSV 211.61)
+Comm. B : Art. 519 ss du Code de procédure civile du 14.12.1966 (RSV 270.11)
