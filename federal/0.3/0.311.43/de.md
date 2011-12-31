@@ -1,0 +1,1948 @@
+---
+jurisdiction: "CH"
+sr: "0.311.43"
+eli: "https://fedlex.data.admin.ch/eli/cc/2011/888"
+title: "Übereinkommen vom 23. November 2001 über die Cyberkriminalität"
+lang: "de"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/888/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-888-20120101-de-pdf-a.pdf"
+format: "pdf"
+---
+
+Übersetzung1
+
+0.311.43
+
+Übereinkommen
+über die Cyberkriminalität2
+Abgeschlossen in Budapest am 23. November 2001
+Von der Bundesversammlung genehmigt am 18. März 20113
+Schweizerische Ratifikationsurkunde hinterlegt am 21. September 2011
+In Kraft getreten für die Schweiz am 1. Januar 2012
+
+(Stand am 1. Januar 2012)
+
+Präambel
+Die Mitgliedstaaten des Europarats
+und
+die anderen Staaten, die dieses Übereinkommen unterzeichnen,
+in der Erwägung, dass es das Ziel des Europarats ist, eine engere Verbindung zwischen seinen Mitgliedern herbeizuführen;
+in Anerkennung der Bedeutung einer verstärkten Zusammenarbeit mit den anderen
+Staaten, die Vertragsparteien dieses Übereinkommens sind;
+überzeugt von der Notwendigkeit, vorrangig eine gemeinsame Strafrechtspolitik zu
+verfolgen, die den Schutz der Gesellschaft vor Computerkriminalität, unter anderem
+durch die Annahme geeigneter Rechtsvorschriften und die Förderung der internationalen Zusammenarbeit, zum Ziel hat;
+eingedenk der tiefgreifenden Veränderungen, die durch die Digitalisierung, die
+Konvergenz und die kontinuierliche Globalisierung von Rechnernetzen hervorgerufen werden;
+besorgt über die Gefahr, dass Rechnernetze und elektronische Informationen auch
+zur Begehung von Straftaten benutzt und Beweismaterial für Straftaten über solche
+Netze gespeichert und übermittelt werden können;
+in der Erkenntnis, dass die Staaten und die Privatwirtschaft bei der Bekämpfung der
+Computerkriminalität zusammenarbeiten und berechtigte Interessen am Einsatz und
+an der Entwicklung von Informationstechnologien geschützt werden müssen;
+in der Überzeugung, dass zur wirksamen Bekämpfung der Computerkriminalität
+eine verstärkte, zügige und gut funktionierende internationale Zusammenarbeit in
+Strafsachen nötig ist;
+
+AS 2011 6297; BBl 2010 4697
+1
+Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+2
+Aufgrund der mittlerweile eingetretenen Gebräuchlichkeit und der technologischen
+Entwicklung im Bereich der Datenbearbeitung und -übertragung wird beim deutschsprachigen Titel des Übereinkommens von der im Jahre 2003 gemeinsam mit Deutschland
+und Österreich erarbeiteten Version («Übereinkommen über Computerkriminalität») abgewichen.
+3
+Art. 1 Abs. 1 des BB vom 18. März 2011 (AS 2011 6293)
+
+1
+
+0.311.43
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+in der Überzeugung, dass dieses Übereinkommen notwendig ist, um Handlungen
+gegen die Vertraulichkeit, Unversehrtheit und Verfügbarkeit von Computersystemen, Netzen und Computerdaten sowie den Missbrauch solcher Systeme, Netze und
+Daten zu verhüten, indem die Kriminalisierung des in diesem Übereinkommen
+beschriebenen Verhaltens und hinreichende Befugnisse zur wirksamen Bekämpfung
+dieser Straftaten vorgesehen werden, indem die Aufdeckung, Untersuchung und
+strafrechtliche Verfolgung solcher Straftaten sowohl auf nationaler als auch auf
+internationaler Ebene erleichtert werden und indem Vorkehrungen für eine rasche
+und zuverlässige internationale Zusammenarbeit getroffen werden;
+eingedenk dessen, dass ein angemessenes Gleichgewicht gewahrt werden muss
+zwischen den Interessen der Strafverfolgung und der Achtung der grundlegenden
+Menschenrechte im Sinne der Konvention des Europarats von 19504 zum Schutz der
+Menschenrechte und Grundfreiheiten, des Internationalen Pakts der Vereinten Nationen von 19665 über bürgerliche und politische Rechte und anderer anwendbarer
+völkerrechtlicher Verträge auf dem Gebiet der Menschenrechte, in denen das Recht
+auf unbehinderte Meinungsfreiheit sowie das Recht auf freie Meinungsäusserung
+einschliesslich des Rechts, ohne Rücksicht auf Staatsgrenzen Informationen und
+Ideen jeder Art sich zu beschaffen, zu empfangen und weiterzugeben, und das Recht
+auf Achtung des Privatlebens bekräftigt werden;
+eingedenk auch des Rechts auf Schutz personenbezogener Daten, wie es zum Beispiel im Übereinkommen des Europarats von 19816 zum Schutz des Menschen bei
+der automatischen Verarbeitung personenbezogener Daten vorgesehen ist;
+in Anbetracht des Übereinkommens der Vereinten Nationen von 19897 über die
+Rechte des Kindes sowie des Übereinkommens der Internationalen Arbeitsorganisation von 19998 über die schlimmsten Formen der Kinderarbeit;
+unter Berücksichtigung der bestehenden Übereinkommen des Europarats über die
+Zusammenarbeit auf strafrechtlichem Gebiet sowie ähnlicher Verträge zwischen
+Mitgliedstaaten des Europarats und anderen Staaten und unter Hinweis darauf, dass
+diese Übereinkünfte durch das vorliegende Übereinkommen ergänzt werden sollen,
+damit die strafrechtlichen Ermittlungen und Verfahren in Bezug auf Straftaten in
+Zusammenhang mit Computersystemen und -daten wirksamer werden und Beweismaterial in elektronischer Form für eine Straftat erhoben werden kann;
+erfreut über jüngste Entwicklungen, welche die internationale Verständigung und
+Zusammenarbeit bei der Bekämpfung der Computerkriminalität einschliesslich der
+Massnahmen der Vereinten Nationen, der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung, der Europäischen Union und der G8-Staaten weiter
+fördern;
+unter Hinweis auf die Empfehlungen des Ministerkomitees Nr. R (85) 10 über die
+praktische Anwendung des Europäischen Übereinkommens über die Rechtshilfe in
+
+4
+5
+6
+7
+8
+
+2
+
+SR 0.101
+SR 0.103.2
+SR 0.235.1
+SR 0.107
+SR 0.822.728.2
+
+Cyberkriminalität. Übereink.
+
+0.311.43
+
+Strafsachen9 in Bezug auf Rechtshilfeersuchen um Überwachung des Telekommunikationsverkehrs, Nr. R (88) 2 über die Piraterie im Bereich des Urheberrechts und
+verwandter Schutzrechte, Nr. R (87) 15 zur Regelung der Nutzung personenbezogener Daten im Polizeibereich, Nr. R (95) 4 über den Schutz personenbezogener Daten
+im Bereich der Telekommunikationsdienste unter besonderer Berücksichtigung von
+Telefondiensten sowie Nr. R (89) 9 über computerbezogene Straftaten, die Leitlinien
+für die nationalen Gesetzgeber betreffend die Definition bestimmter Computerstraftaten enthält, und Nr. R (95) 13 über strafprozessrechtliche Probleme in Zusammenhang mit der Informationstechnologie;
+unter Hinweis auf die auf der 21. Konferenz der europäischen Justizminister (Prag,
+10. und 11. Juni 1997) angenommene Entschliessung Nr. 1, mit der dem Ministerkomitee empfohlen wurde, die Arbeit des Europäischen Ausschusses für Strafrechtsfragen (CDPC) auf dem Gebiet der Computerkriminalität zu unterstützen, um die
+innerstaatlichen Strafrechtsbestimmungen einander anzunähern und den Einsatz
+wirksamer Mittel zur Untersuchung solcher Straftaten zu ermöglichen, sowie im
+Hinblick auf die auf der 23. Konferenz der europäischen Justizminister (London, 8.
+und 9. Juni 2000) angenommene Entschliessung Nr. 3, mit der die an den Verhandlungen beteiligten Parteien ermuntert wurden, sich weiter um geeignete Lösungen zu
+bemühen, damit möglichst viele Staaten Vertragsparteien des Übereinkommens
+werden können, und in der anerkannt wurde, dass ein schnelles und wirksames
+System der internationalen Zusammenarbeit nötig ist, das den besonderen Erfordernissen der Bekämpfung der Computerkriminalität gebührend Rechnung trägt;
+ferner im Hinblick auf den Aktionsplan, den die Staats- und Regierungschefs des
+Europarats bei ihrer zweiten Gipfelkonferenz (Strassburg, 10. und 11. Oktober 1997)
+angenommen haben und mit dem auf der Grundlage der Standards und Werte des
+Europarats gemeinsame Antworten auf die Entwicklung der neuen Informationstechnologien gefunden werden sollen,
+sind wie folgt übereingekommen:
+
+Kapitel I: Begriffsbestimmungen
+Art. 1
+
+Begriffsbestimmungen
+
+Im Sinne dieses Übereinkommens bedeutet:
+
+9
+
+a.
+
+«Computersystem» eine Vorrichtung oder eine Gruppe miteinander verbundener oder zusammenhängender Vorrichtungen, die einzeln oder zu mehreren auf der Grundlage eines Programms automatische Datenverarbeitung
+durchführen;
+
+b.
+
+«Computerdaten» jede Darstellung von Tatsachen, Informationen oder Konzepten in einer für die Verarbeitung in einem Computersystem geeigneten
+Form einschliesslich eines Programms, das die Ausführung einer Funktion
+durch ein Computersystem auslösen kann;
+
+SR 0.351.1
+
+3
+
+0.311.43
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+c.
+
+«Diensteanbieter»
+i. jede öffentliche oder private Stelle, die es Nutzern ihres Dienstes ermöglicht, mit Hilfe eines Computersystems zu kommunizieren,
+ii. jede andere Stelle, die für einen solchen Kommunikationsdienst oder
+für seine Nutzer Computerdaten verarbeitet oder speichert;
+
+d.
+
+«Verkehrsdaten» alle Computerdaten in Zusammenhang mit einer Kommunikation unter Nutzung eines Computersystems, die von einem Computersystem, das Teil der Kommunikationskette war, erzeugt wurden und aus denen der Ursprung, das Ziel, der Leitweg, die Uhrzeit, das Datum, der
+Umfang oder die Dauer der Kommunikation oder die Art des für die Kommunikation benutzten Dienstes hervorgeht.
+
+Kapitel II: Innerstaatlich zu treffende Massnahmen
+Abschnitt 1: Materielles Strafrecht
+Titel 1:
+Straftaten gegen die Vertraulichkeit, Unversehrtheit
+und Verfügbarkeit von Computerdaten und -systemen
+Art. 2
+
+Rechtswidriger Zugang
+
+Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Massnahmen, um den unbefugten Zugang zu einem Computersystem als Ganzem oder zu
+einem Teil davon, wenn vorsätzlich begangen, nach ihrem innerstaatlichen Recht als
+Straftat zu umschreiben. Eine Vertragspartei kann als Voraussetzung vorsehen, dass
+die Straftat unter Verletzung von Sicherheitsmassnahmen, in der Absicht, Computerdaten zu erlangen, in anderer unredlicher Absicht oder in Zusammenhang mit
+einem Computersystem, das mit einem anderen Computersystem verbunden ist,
+begangen worden sein muss.
+Art. 3
+
+Rechtswidriges Abfangen
+
+Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Massnahmen, um das mit technischen Hilfsmitteln bewirkte unbefugte Abfangen nichtöffentlicher Computerdatenübermittlungen an ein Computersystem, aus einem
+Computersystem oder innerhalb eines Computersystems einschliesslich elektromagnetischer Abstrahlungen aus einem Computersystem, das Träger solcher Computerdaten ist, wenn vorsätzlich begangen, nach ihrem innerstaatlichen Recht als Straftat
+zu umschreiben. Eine Vertragspartei kann als Voraussetzung vorsehen, dass die
+Straftat in unredlicher Absicht oder in Zusammenhang mit einem Computersystem,
+das mit einem anderen Computersystem verbunden ist, begangen worden sein muss.
+Art. 4
+
+Eingriff in Daten
+
+1 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Mass-
+
+nahmen, um das unbefugte Beschädigen, Löschen, Beeinträchtigen, Verändern oder
+4
+
+Cyberkriminalität. Übereink.
+
+0.311.43
+
+Unterdrücken von Computerdaten, wenn vorsätzlich begangen, nach ihrem innerstaatlichen Recht als Straftat zu umschreiben.
+2 Eine Vertragspartei kann sich das Recht vorbehalten, als Voraussetzung vorzu-
+
+sehen, dass das in Absatz 1 beschriebene Verhalten zu einem schweren Schaden
+geführt haben muss.
+Art. 5
+
+Eingriff in ein System
+
+Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Massnahmen, um die unbefugte schwere Behinderung des Betriebs eines Computersystems durch Eingeben, Übermitteln, Beschädigen, Löschen, Beeinträchtigen, Verändern oder Unterdrücken von Computerdaten, wenn vorsätzlich begangen, nach
+ihrem innerstaatlichen Recht als Straftat zu umschreiben.
+Art. 6
+
+Missbrauch von Vorrichtungen
+
+1 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Mass-
+
+nahmen, um folgende Handlungen, wenn vorsätzlich und unbefugt begangen, nach
+ihrem innerstaatlichen Recht als Straftaten zu umschreiben:
+a.
+
+das Herstellen, Verkaufen, Beschaffen zwecks Gebrauchs, Einführen,
+Verbreiten oder anderweitige Verfügbarmachen:
+i. einer Vorrichtung einschliesslich eines Computerprogramms, die in erster Linie dafür ausgelegt oder hergerichtet worden ist, eine nach den
+Artikeln 2–5 umschriebene Straftat zu begehen,
+ii. eines Computerpassworts, eines Zugangscodes oder ähnlicher Daten,
+die den Zugang zu einem Computersystem als Ganzem oder zu einem
+Teil davon ermöglichen,
+mit dem Vorsatz, sie zur Begehung einer nach den Artikeln 2–5 umschriebenen Straftat zu verwenden; und
+
+b.
+
+den Besitz eines unter Buchstabe a Ziffer i oder ii bezeichneten Mittels mit
+dem Vorsatz, es zur Begehung einer nach den Artikeln 2–5 umschriebenen
+Straftat zu verwenden. Eine Vertragspartei kann als gesetzliche Voraussetzung vorsehen, dass die strafrechtliche Verantwortlichkeit erst mit Besitz einer bestimmten Anzahl dieser Mittel eintritt.
+
+2 Dieser Artikel darf nicht so ausgelegt werden, als begründe er die strafrechtliche
+
+Verantwortlichkeit in Fällen, in denen das Herstellen, Verkaufen, Beschaffen
+zwecks Gebrauchs, Einführen, Verbreiten oder anderweitige Verfügbarmachen
+oder der Besitz nach Absatz 1 nicht zum Zweck der Begehung einer nach den Artikeln 2–5 umschriebenen Straftat, sondern beispielsweise zum genehmigten Testen
+oder zum Schutz eines Computersystems erfolgt.
+3 Jede Vertragspartei kann sich das Recht vorbehalten, Absatz 1 nicht anzuwenden,
+
+sofern der Vorbehalt nicht das Verkaufen, Verbreiten oder anderweitige Verfügbarmachen der in Absatz 1 Buchstabe a Ziffer ii bezeichneten Mittel betrifft.
+
+5
+
+0.311.43
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+Titel 2: Computerbezogene Straftaten
+Art. 7
+
+Computerbezogene Fälschung
+
+Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Massnahmen, um folgende Handlungen, wenn vorsätzlich und unbefugt begangen, nach
+ihrem innerstaatlichen Recht als Straftat zu umschreiben: das zu unechten Daten
+führende Eingeben, Verändern, Löschen oder Unterdrücken von Computerdaten in
+der Absicht, dass diese Daten für rechtliche Zwecke so angesehen oder einer Handlung zugrunde gelegt werden, als wären sie echt, gleichviel, ob die Daten unmittelbar lesbar und verständlich sind. Eine Vertragspartei kann als Voraussetzung vorsehen, dass die strafrechtliche Verantwortlichkeit erst in Verbindung mit einer
+betrügerischen oder ähnlichen unredlichen Absicht eintritt.
+Art. 8
+
+Computerbezogener Betrug
+
+Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Massnahmen, um folgende Handlung, wenn vorsätzlich und unbefugt begangen, nach
+ihrem innerstaatlichen Recht als Straftat zu umschreiben: die Beschädigung des
+Vermögens eines anderen durch:
+a.
+
+Eingeben, Verändern, Löschen oder Unterdrücken von Computerdaten;
+
+b.
+
+Eingreifen in den Betrieb eines Computersystems;
+
+in der betrügerischen oder unredlichen Absicht, sich oder einem anderen unbefugt
+einen wirtschaftlichen Vorteil zu verschaffen.
+
+Titel 3: Inhaltsbezogene Straftaten
+Art. 9
+
+Straftaten mit Bezug zu Kinderpornographie
+
+1 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Mass-
+
+nahmen, um folgende Handlungen, wenn vorsätzlich und unbefugt begangen, nach
+ihrem innerstaatlichen Recht als Straftaten zu umschreiben:
+
+6
+
+a.
+
+das Herstellen von Kinderpornographie zum Zweck ihrer Verbreitung über
+ein Computersystem;
+
+b.
+
+das Anbieten oder Verfügbarmachen von Kinderpornographie über ein
+Computersystem;
+
+c.
+
+das Verbreiten oder Übermitteln von Kinderpornographie über ein Computersystem;
+
+d.
+
+das Beschaffen von Kinderpornographie über ein Computersystem für sich
+selbst oder einen anderen;
+
+e.
+
+den Besitz von Kinderpornographie in einem Computersystem oder auf einem Computerdatenträger.
+
+Cyberkriminalität. Übereink.
+
+0.311.43
+
+2 Im Sinne des Absatzes 1 umfasst der Ausdruck «Kinderpornographie» pornogra-
+
+phisches Material mit der visuellen Darstellung:
+a.
+
+einer minderjährigen Person bei eindeutig sexuellen Handlungen;
+
+b.
+
+einer Person mit dem Erscheinungsbild einer minderjährigen Person bei eindeutig sexuellen Handlungen;
+
+c.
+
+real erscheinender Bilder, die eine minderjährige Person bei eindeutig sexuellen Handlungen zeigen.
+
+3 Im Sinne des Absatzes 2 umfasst der Ausdruck «minderjährige Person» alle Perso-
+
+nen, die das 18. Lebensjahr noch nicht vollendet haben. Eine Vertragspartei kann
+jedoch eine niedrigere Altersgrenze vorsehen, wobei 16 Jahre nicht unterschritten
+werden dürfen.
+4 Jede Vertragspartei kann sich das Recht vorbehalten, Absatz 1 Buchstaben d und e
+
+sowie Absatz 2 Buchstaben b und c ganz oder teilweise nicht anzuwenden.
+
+Titel 4:
+Straftaten in Zusammenhang mit Verletzungen des Urheberrechts und
+verwandter Schutzrechte
+Art. 10
+
+Straftaten in Zusammenhang mit Verletzungen des Urheberrechts
+und verwandter Schutzrechte
+
+1 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Mass-
+
+nahmen, um Urheberrechtsverletzungen, wie sie im Recht dieser Vertragspartei
+aufgrund ihrer Verpflichtungen nach der Pariser Fassung der Berner Übereinkunft
+zum Schutz von Werken der Literatur und Kunst vom 24. Juli 197110, dem Übereinkommen über handelsbezogene Aspekte der Rechte des geistigen Eigentums11 und
+dem WIPO-Urheberrechtsvertrag12 festgelegt sind, mit Ausnahme der nach diesen
+Übereinkünften verliehenen Urheberpersönlichkeitsrechte, wenn diese Handlungen
+vorsätzlich, in gewerbsmässigem Umfang und mittels eines Computersystems
+begangen werden, nach ihrem innerstaatlichen Recht als Straftaten zu umschreiben.
+2 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Mass-
+
+nahmen, um Verletzungen verwandter Schutzrechte, wie sie im Recht dieser Vertragspartei aufgrund ihrer Verpflichtungen nach dem Internationalen Abkommen
+über den Schutz der ausübenden Künstler, der Hersteller von Tonträgern und der
+Sendeunternehmen13 (Abkommen von Rom), dem Übereinkommen über handelsbezogene Aspekte der Rechte des geistigen Eigentums und dem WIPO-Vertrag über
+Darbietungen und Tonträger14 festgelegt sind, mit Ausnahme der nach diesen Übereinkünften verliehenen Urheberpersönlichkeitsrechte, wenn diese Handlungen vor-
+
+10
+11
+12
+13
+14
+
+SR 0.231.15
+SR 0.632.20 Anhang 1.C
+SR 0.231.151
+SR 0.231.171
+SR 0.231.171.1
+
+7
+
+0.311.43
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+sätzlich, in gewerbsmässigem Umfang und mittels eines Computersystems begangen
+werden, nach ihrem innerstaatlichen Recht als Straftaten zu umschreiben.
+3 Eine Vertragspartei kann sich das Recht vorbehalten, eine strafrechtliche Verant-
+
+wortlichkeit nach den Absätzen 1 und 2 unter einer begrenzten Zahl von Umständen
+nicht vorzusehen, sofern andere wirksame Abhilfen zur Verfügung stehen und dieser
+Vorbehalt die internationalen Verpflichtungen dieser Vertragspartei aus den in den
+Absätzen 1 und 2 genannten völkerrechtlichen Übereinkünften nicht beeinträchtigt.
+
+Titel 5: Weitere Formen der Verantwortlichkeit und Sanktionen
+Art. 11
+
+Versuch und Beihilfe oder Anstiftung
+
+1 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Mass-
+
+nahmen, um die vorsätzliche Beihilfe oder Anstiftung zur Begehung einer nach den
+Artikeln 2–10 umschriebenen Straftat mit dem Vorsatz, dass eine solche Straftat
+begangen werde, nach ihrem innerstaatlichen Recht als Straftat zu umschreiben.
+2 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Mass-
+
+nahmen, um den Versuch der Begehung einer nach den Artikeln 3–5 sowie 7, 8 und
+9 Absatz 1 Buchstaben a und c umschriebenen Straftat, wenn vorsätzlich begangen,
+nach ihrem innerstaatlichen Recht als Straftat zu umschreiben.
+3 Jede Vertragspartei kann sich das Recht vorbehalten, Absatz 2 ganz oder teilweise
+
+nicht anzuwenden.
+Art. 12
+
+Verantwortlichkeit juristischer Personen
+
+1 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Mass-
+
+nahmen, um sicherzustellen, dass juristische Personen für eine nach diesem Übereinkommen umschriebene Straftat verantwortlich gemacht werden können, die zu
+ihren Gunsten von einer natürlichen Person begangen wird, die entweder allein oder
+als Teil eines Organs der juristischen Person handelt und die eine Führungsposition
+innerhalb der juristischen Person innehat aufgrund:
+a.
+
+einer Vertretungsmacht für die juristische Person;
+
+b.
+
+einer Befugnis, Entscheidungen im Namen der juristischen Person zu treffen;
+
+c.
+
+einer Kontrollbefugnis innerhalb der juristischen Person.
+
+2 Neben den in Absatz 1 bereits vorgesehenen Fällen trifft jede Vertragspartei die
+
+erforderlichen Massnahmen, um sicherzustellen, dass eine juristische Person verantwortlich gemacht werden kann, wenn mangelnde Überwachung oder Kontrolle
+durch eine in Absatz 1 genannte natürliche Person die Begehung einer nach diesem
+Übereinkommen umschriebenen Straftat zugunsten der juristischen Person durch
+eine ihr unterstellte natürliche Person ermöglicht hat.
+3 Vorbehaltlich der Rechtsgrundsätze der Vertragspartei kann die Verantwortlichkeit
+
+einer juristischen Person straf-, zivil- oder verwaltungsrechtlicher Art sein.
+8
+
+Cyberkriminalität. Übereink.
+
+0.311.43
+
+4 Diese Verantwortlichkeit berührt nicht die strafrechtliche Verantwortlichkeit der
+
+natürlichen Personen, welche die Straftat begangen haben.
+Art. 13
+
+Sanktionen und Massnahmen
+
+1 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Mass-
+
+nahmen, um sicherzustellen, dass die nach den Artikeln 2–11 umschriebenen Straftaten mit wirksamen, verhältnismässigen und abschreckenden Sanktionen, einschliesslich Freiheitsentziehung, bedroht werden.
+2 Jede Vertragspartei stellt sicher, dass juristische Personen, die nach Artikel 12
+
+verantwortlich gemacht werden, wirksamen, verhältnismässigen und abschreckenden strafrechtlichen oder nichtstrafrechtlichen Sanktionen oder Massnahmen, einschliesslich Geldsanktionen, unterliegen.
+
+Abschnitt 2: Verfahrensrecht
+Titel 1: Allgemeine Bestimmungen
+Art. 14
+
+Geltungsbereich verfahrensrechtlicher Bestimmungen
+
+1 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Mass-
+
+nahmen, um die Befugnisse und Verfahren zu schaffen, die in diesem Abschnitt für
+die Zwecke spezifischer strafrechtlicher Ermittlungen oder Verfahren vorgesehen
+sind.
+2 Sofern in Artikel 21 nichts anderes vorgesehen ist, wendet jede Vertragspartei die
+
+in Absatz 1 bezeichneten Befugnisse und Verfahren an in Bezug auf:
+
+3
+
+a.
+
+die nach den Artikeln 2–11 umschriebenen Straftaten;
+
+b.
+
+andere mittels eines Computersystems begangene Straftaten;
+
+c.
+
+die Erhebung von in elektronischer Form vorhandenem Beweismaterial für
+eine Straftat.
+
+a.
+
+Jede Vertragspartei kann sich das Recht vorbehalten, die in Artikel 20 bezeichneten Massnahmen nur auf Straftaten oder Kategorien von Straftaten
+anzuwenden, die in dem Vorbehalt bezeichnet sind; die Reihe dieser Straftaten oder Kategorien von Straftaten darf nicht enger gefasst sein als die
+Reihe der Straftaten, auf die sie die in Artikel 21 bezeichneten Massnahmen
+anwendet. Jede Vertragspartei prüft die Möglichkeit, einen solchen Vorbehalt zu beschränken, damit die in Artikel 20 bezeichnete Massnahme im
+weitesten Umfang angewendet werden kann.
+
+b.
+
+Kann eine Vertragspartei aufgrund von Beschränkungen in ihren Rechtsvorschriften, die im Zeitpunkt der Annahme dieses Übereinkommens in Kraft
+sind, die in den Artikeln 20 und 21 bezeichneten Massnahmen nicht auf
+Kommunikationen anwenden, die innerhalb eines Computersystems eines
+Diensteanbieters übermittelt werden, das:
+
+9
+
+0.311.43
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+i.
+ii.
+
+für eine geschlossene Nutzergruppe betrieben wird, und
+sich keiner öffentlichen Kommunikationsnetze bedient und nicht mit
+einem anderen öffentlichen oder privaten Computersystem verbunden
+ist,
+
+so kann diese Vertragspartei sich das Recht vorbehalten, diese Massnahmen
+auf solche Kommunikationen nicht anzuwenden. Jede Vertragspartei prüft
+die Möglichkeit, einen solchen Vorbehalt zu beschränken, damit die in den
+Artikeln 20 und 21 bezeichneten Massnahmen im weitesten Umfang angewendet werden können.
+Art. 15
+
+Bedingungen und Garantien
+
+1 Jede Vertragspartei stellt sicher, dass für die Schaffung, Umsetzung und Anwen-
+
+dung der in diesem Abschnitt vorgesehenen Befugnisse und Verfahren Bedingungen
+und Garantien ihres innerstaatlichen Rechts gelten, die einen angemessenen Schutz
+der Menschenrechte und Freiheiten einschliesslich der Rechte vorsehen, die sich aus
+ihren Verpflichtungen nach dem Übereinkommen des Europarats von 1950 zum
+Schutz der Menschenrechte und Grundfreiheiten, dem Internationalen Pakt der
+Vereinten Nationen von 1966 über bürgerliche und politische Rechte und anderen
+anwendbaren völkerrechtlichen Übereinkünften auf dem Gebiet der Menschenrechte
+ergeben und zu denen der Grundsatz der Verhältnismässigkeit gehören muss.
+2 Diese Bedingungen und Garantien umfassen, soweit dies in Anbetracht der Art der
+
+betreffenden Befugnis oder des betreffenden Verfahrens angebracht ist, unter anderem eine gerichtliche oder sonstige unabhängige Kontrolle, eine Begründung der
+Anwendung sowie die Begrenzung des Umfangs und der Dauer der Befugnis oder
+des Verfahrens.
+3 Soweit
+
+es mit dem öffentlichen Interesse, insbesondere mit einer geordneten
+Rechtspflege, vereinbar ist, berücksichtigt jede Vertragspartei die Auswirkungen der
+in diesem Abschnitt vorgesehenen Befugnisse und Verfahren auf die Rechte, Verantwortlichkeiten und berechtigten Interessen Dritter.
+
+Titel 2: Umgehende Sicherung gespeicherter Computerdaten
+Art. 16
+
+Umgehende Sicherung gespeicherter Computerdaten
+
+1 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Mass-
+
+nahmen, damit ihre zuständigen Behörden die umgehende Sicherung bestimmter
+Computerdaten einschliesslich Verkehrsdaten, die mittels eines Computersystems
+gespeichert wurden, anordnen oder in ähnlicher Weise bewirken können, insbesondere wenn Gründe zu der Annahme bestehen, dass bei diesen Computerdaten eine
+besondere Gefahr des Verlusts oder der Veränderung besteht.
+2 Führt eine Vertragspartei Absatz 1 so durch, dass eine Person im Wege einer
+
+Anordnung aufgefordert wird, bestimmte gespeicherte Computerdaten, die sich in
+ihrem Besitz oder unter ihrer Kontrolle befinden, sicherzustellen, so trifft diese
+Vertragspartei die erforderlichen gesetzgeberischen und anderen Massnahmen, um
+10
+
+Cyberkriminalität. Übereink.
+
+0.311.43
+
+diese Person zu verpflichten, die Unversehrtheit dieser Computerdaten so lange wie
+notwendig, längstens aber 90 Tage, zu sichern und zu erhalten, um den zuständigen
+Behörden zu ermöglichen, deren Weitergabe zu erwirken. Eine Vertragspartei kann
+vorsehen, dass diese Anordnung anschliessend verlängert werden kann.
+3 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Mass-
+
+nahmen, um den Verwahrer oder eine andere Person, welche die Computerdaten zu
+sichern hat, zu verpflichten, die Durchführung dieser Verfahren für den nach ihrem
+innerstaatlichen Recht vorgesehenen Zeitraum vertraulich zu behandeln.
+4 Die Befugnisse und Verfahren nach diesem Artikel unterliegen den Artikeln 14
+
+und 15.
+Art. 17
+
+Umgehende Sicherung und teilweise Weitergabe von Verkehrsdaten
+
+1 Jede Vertragspartei trifft in Bezug auf Verkehrsdaten, die nach Artikel 16 zu
+
+sichern sind, die erforderlichen gesetzgeberischen und anderen Massnahmen, um
+sicherzustellen:
+a.
+
+dass die umgehende Sicherung von Verkehrsdaten unabhängig davon möglich ist, ob ein oder mehrere Diensteanbieter an der Übermittlung dieser
+Kommunikation beteiligt waren; und
+
+b.
+
+dass Verkehrsdaten in einem solchen Umfang umgehend an die zuständige
+Behörde der Vertragspartei oder an eine von dieser Behörde bezeichnete
+Person weitergegeben werden, dass die Vertragspartei die Diensteanbieter
+und den Weg feststellen kann, auf dem die Kommunikation übermittelt wurde.
+
+2 Die Befugnisse und Verfahren nach diesem Artikel unterliegen den Artikeln 14
+
+und 15.
+
+Titel 3: Anordnung der Herausgabe
+Art. 18
+
+Anordnung der Herausgabe
+
+1 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Mass-
+
+nahmen, um ihre zuständigen Behörden zu ermächtigen anzuordnen:
+a.
+
+dass eine Person in ihrem Hoheitsgebiet bestimmte Computerdaten, die sich
+in ihrem Besitz oder unter ihrer Kontrolle befinden und die in einem Computersystem oder auf einem Computerdatenträger gespeichert sind, vorzulegen hat; und
+
+b.
+
+dass ein Diensteanbieter, der seine Dienste im Hoheitsgebiet der Vertragspartei anbietet, Bestandsdaten in Zusammenhang mit diesen Diensten, die
+sich in seinem Besitz oder unter seiner Kontrolle befinden, vorzulegen hat.
+
+2 Die Befugnisse und Verfahren nach diesem Artikel unterliegen den Artikeln 14
+
+und 15.
+
+11
+
+0.311.43
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+3 Im Sinne dieses Artikels bedeutet der Ausdruck «Bestandsdaten» alle in Form von
+
+Computerdaten oder in anderer Form enthaltenen Informationen, die bei einem
+Diensteanbieter über Teilnehmer seiner Dienste vorliegen, mit Ausnahme von
+Verkehrsdaten oder inhaltsbezogenen Daten, und durch die Folgendes festgestellt
+werden kann:
+a.
+
+die Art des genutzten Kommunikationsdienstes, die dafür getroffenen technischen Massnahmen und die Dauer des Dienstes;
+
+b.
+
+die Identität des Teilnehmers, seine Post- oder Hausanschrift, Telefon- und
+sonstige Zugangsnummer sowie Angaben über Rechnungsstellung und Zahlung, die auf der Grundlage des Vertrags oder der Vereinbarung in Bezug
+auf den Dienst zur Verfügung stehen;
+
+c.
+
+andere Informationen über den Ort, an dem sich die Kommunikationsanlage
+befindet, die auf der Grundlage des Vertrags oder der Vereinbarung in Bezug auf den Dienst vorliegen.
+
+Titel 4:
+Durchsuchung und Beschlagnahme gespeicherter Computerdaten
+Art. 19
+
+Durchsuchung und Beschlagnahme gespeicherter Computerdaten
+
+1 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Mass-
+
+nahmen, um ihre zuständigen Behörden zu ermächtigen:
+a.
+
+ein Computersystem oder einen Teil davon sowie die darin gespeicherten
+Computerdaten; und
+
+b.
+
+einen Computerdatenträger, auf dem Computerdaten gespeichert sein können;
+
+in ihrem Hoheitsgebiet zu durchsuchen oder in ähnlicher Weise darauf Zugriff zu
+nehmen.
+2 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Mass-
+
+nahmen, um sicherzustellen, dass ihre Behörden, wenn sie ein bestimmtes Computersystem oder einen Teil davon nach Absatz 1 Buchstabe a durchsuchen oder in
+ähnlicher Weise darauf Zugriff nehmen und Grund zu der Annahme haben, dass die
+gesuchten Daten in einem anderen Computersystem oder einem Teil davon im
+Hoheitsgebiet der betreffenden Vertragspartei gespeichert sind, und diese Daten von
+dem ersten System aus rechtmässig zugänglich oder verfügbar sind, die Durchsuchung oder den ähnlichen Zugriff rasch auf das andere System ausdehnen können.
+3 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Mass-
+
+nahmen, um ihre zuständigen Behörden zu ermächtigen, Computerdaten, auf die
+nach Absatz 1 oder 2 Zugriff genommen wurde, zu beschlagnahmen oder in ähnlicher Weise sicherzustellen. Diese Massnahmen umfassen die Befugnis:
+
+12
+
+Cyberkriminalität. Übereink.
+
+0.311.43
+
+a.
+
+ein Computersystem oder einen Teil davon oder einen Computerdatenträger
+zu beschlagnahmen oder in ähnlicher Weise sicherzustellen;
+
+b.
+
+eine Kopie dieser Computerdaten anzufertigen und zurückzubehalten;
+
+c.
+
+die Unversehrtheit der einschlägigen gespeicherten Computerdaten zu erhalten;
+
+d.
+
+diese Computerdaten in dem Computersystem, auf das Zugriff genommen
+wurde, unzugänglich zu machen oder sie daraus zu entfernen.
+
+4 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Mass-
+
+nahmen, um ihre zuständigen Behörden zu ermächtigen anzuordnen, dass jede
+Person, die Kenntnisse über die Funktionsweise des Computersystems oder über
+Massnahmen zum Schutz der darin enthaltenen Daten hat, in vernünftigem Mass die
+notwendigen Auskünfte zu erteilen hat, um die Durchführung der in den Absätzen 1
+und 2 genannten Massnahmen zu ermöglichen.
+5 Die Befugnisse und Verfahren nach diesem Artikel unterliegen den Artikeln 14
+
+und 15.
+
+Titel 5: Erhebung von Computerdaten in Echtzeit
+Art. 20
+
+Erhebung von Verkehrsdaten in Echtzeit
+
+1 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Mass-
+
+nahmen, um ihre zuständigen Behörden zu ermächtigen:
+a.
+
+Verkehrsdaten, die mit bestimmten in ihrem Hoheitsgebiet mittels eines
+Computersystems übermittelten Kommunikationen in Zusammenhang stehen, durch Anwendung technischer Mittel im Hoheitsgebiet dieser Vertragspartei in Echtzeit zu erheben oder aufzuzeichnen; und
+
+b.
+
+einen Diensteanbieter im Rahmen seiner bestehenden technischen Möglichkeiten zu verpflichten:
+i. solche Verkehrsdaten durch Anwendung technischer Mittel im Hoheitsgebiet dieser Vertragspartei in Echtzeit zu erheben oder aufzuzeichnen,
+oder
+ii. bei der Erhebung oder Aufzeichnung solcher Verkehrsdaten in Echtzeit
+mit den zuständigen Behörden zusammenzuarbeiten und diese zu unterstützen.
+
+2 Kann eine Vertragspartei die in Absatz 1 Buchstabe a bezeichneten Massnahmen
+aufgrund der in ihrer innerstaatlichen Rechtsordnung festgelegten Grundsätze nicht
+treffen, so kann sie stattdessen die erforderlichen gesetzgeberischen und anderen
+Massnahmen treffen, um sicherzustellen, dass Verkehrsdaten, die mit bestimmten in
+ihrem Hoheitsgebiet übermittelten Kommunikationen in Zusammenhang stehen,
+durch Anwendung technischer Mittel in diesem Hoheitsgebiet in Echtzeit erhoben
+oder aufgezeichnet werden.
+
+13
+
+0.311.43
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+3 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Mass-
+
+nahmen, um einen Diensteanbieter zu verpflichten, die Tatsache, dass eine nach
+diesem Artikel vorgesehene Befugnis ausgeübt wird, sowie alle Informationen
+darüber vertraulich zu behandeln.
+4 Die Befugnisse und Verfahren nach diesem Artikel unterliegen den Artikeln 14
+
+und 15.
+Art. 21
+
+Erhebung von Inhaltsdaten in Echtzeit
+
+1 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Mass-
+
+nahmen, um ihre zuständigen Behörden in Bezug auf eine Reihe schwerer Straftaten,
+die durch ihr innerstaatliches Recht zu bestimmen sind, zu ermächtigen:
+a.
+
+inhaltsbezogene Daten bestimmter Kommunikationen in ihrem Hoheitsgebiet, die mittels eines Computersystems übermittelt wurden, durch Anwendung technischer Mittel im Hoheitsgebiet dieser Vertragspartei in Echtzeit
+zu erheben oder aufzuzeichnen; und
+
+b.
+
+einen Diensteanbieter im Rahmen seiner bestehenden technischen Möglichkeiten zu verpflichten:
+i. solche inhaltsbezogenen Daten durch Anwendung technischer Mittel im
+Hoheitsgebiet dieser Vertragspartei in Echtzeit zu erheben oder aufzuzeichnen, oder
+ii. bei der Erhebung oder Aufzeichnung solcher inhaltsbezogener Daten in
+Echtzeit mit den zuständigen Behörden zusammenzuarbeiten und diese
+zu unterstützen.
+
+2 Kann eine Vertragspartei die in Absatz 1 Buchstabe a bezeichneten Massnahmen
+aufgrund der in ihrer innerstaatlichen Rechtsordnung festgelegten Grundsätze nicht
+treffen, so kann sie stattdessen die erforderlichen gesetzgeberischen und anderen
+Massnahmen treffen, um sicherzustellen, dass inhaltsbezogene Daten bestimmter
+Kommunikationen in ihrem Hoheitsgebiet durch Anwendung technischer Mittel in
+diesem Hoheitsgebiet in Echtzeit erhoben oder aufgezeichnet werden.
+3 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Mass-
+
+nahmen, um einen Diensteanbieter zu verpflichten, die Tatsache, dass eine nach
+diesem Artikel vorgesehene Befugnis ausgeübt wird, sowie alle Informationen
+darüber vertraulich zu behandeln.
+4 Die Befugnisse und Verfahren nach diesem Artikel unterliegen den Artikeln 14
+
+und 15.
+
+Abschnitt 3: Gerichtsbarkeit
+Art. 22
+
+Gerichtsbarkeit
+
+1 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Mass-
+
+nahmen, um ihre Gerichtsbarkeit über die nach den Artikeln 2–11 umschriebenen
+Straftaten zu begründen, wenn die Straftat wie folgt begangen wird:
+14
+
+Cyberkriminalität. Übereink.
+
+0.311.43
+
+a.
+
+in ihrem Hoheitsgebiet;
+
+b.
+
+an Bord eines Schiffes, das die Flagge dieser Vertragspartei führt;
+
+c.
+
+an Bord eines Luftfahrzeugs, das nach dem Recht dieser Vertragspartei eingetragen ist; oder
+
+d.
+
+von einem ihrer Staatsangehörigen, wenn die Straftat nach dem am Tatort
+geltenden Recht strafbar ist oder die Straftat ausserhalb des Hoheitsbereichs
+irgendeines Staates begangen wird.
+
+2 Jede Vertragspartei kann sich das Recht vorbehalten, die in Absatz 1 Buchstaben b
+
+bis d oder in Teilen davon enthaltenen Vorschriften in Bezug auf die Gerichtsbarkeit
+nicht oder nur in bestimmten Fällen oder unter bestimmten Bedingungen anzuwenden.
+3 Jede Vertragspartei trifft die erforderlichen Massnahmen, um ihre Gerichtsbarkeit
+über die in Artikel 24 Absatz 1 bezeichneten Straftaten in den Fällen zu begründen,
+in denen sich eine verdächtige Person in ihrem Hoheitsgebiet befindet und sie sie,
+nachdem ein Auslieferungsersuchen gestellt worden ist, nur deshalb nicht an eine
+andere Vertragspartei ausliefert, weil sie ihre Staatsangehörige ist.
+4 Dieses Übereinkommen schliesst die Ausübung einer Strafgerichtsbarkeit durch
+
+eine Vertragspartei nach ihrem innerstaatlichen Recht nicht aus.
+5 Wird die Gerichtsbarkeit für eine mutmassliche Straftat, die nach diesem Überein-
+
+kommen umschrieben ist, von mehr als einer Vertragspartei geltend gemacht, so
+konsultieren die beteiligten Vertragsparteien einander, soweit angebracht, um die für
+die Strafverfolgung geeignetste Gerichtsbarkeit zu bestimmen.
+
+Kapitel III: Internationale Zusammenarbeit
+Abschnitt 1: Allgemeine Grundsätze
+Titel 1: Allgemeine Grundsätze der internationalen Zusammenarbeit
+Art. 23
+
+Allgemeine Grundsätze der internationalen Zusammenarbeit
+
+Die Vertragsparteien arbeiten untereinander im Einklang mit diesem Kapitel im
+grösstmöglichen Umfang zusammen, indem sie einschlägige völkerrechtliche Übereinkünfte über die internationale Zusammenarbeit in Strafsachen sowie Übereinkünfte, die auf der Grundlage einheitlicher oder auf Gegenseitigkeit beruhender
+Rechtsvorschriften getroffen wurden, und innerstaatliche Rechtsvorschriften für
+Zwecke der Ermittlungen oder Verfahren in Bezug auf Straftaten in Zusammenhang
+mit Computersystemen und -daten oder für die Erhebung von Beweismaterial in
+elektronischer Form für eine Straftat anwenden.
+
+15
+
+0.311.43
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+Titel 2: Grundsätze der Auslieferung
+Art. 24
+1
+
+Auslieferung
+
+a.
+
+Dieser Artikel findet auf die Auslieferung zwischen den Vertragsparteien
+wegen der nach den Artikeln 2–11 umschriebenen Straftaten Anwendung,
+sofern sie nach den Rechtsvorschriften der beiden beteiligten Vertragsparteien mit einer Freiheitsstrafe im Höchstmass von mindestens einem Jahr
+oder mit einer schwereren Strafe bedroht sind.
+
+b.
+
+Gilt nach einer Übereinkunft auf der Grundlage einheitlicher oder auf Gegenseitigkeit beruhender Rechtsvorschriften oder nach einem Auslieferungsvertrag einschliesslich des Europäischen Auslieferungsübereinkommens15 (SEV Nr. 24), der zwischen zwei oder mehr Vertragsparteien
+anwendbar ist, eine andere Mindeststrafe, so findet die nach dieser Übereinkunft oder nach diesem Vertrag vorgesehene Mindeststrafe Anwendung.
+
+2 Die in Absatz 1 beschriebenen Straftaten gelten als in jeden zwischen den Ver-
+
+tragsparteien bestehenden Auslieferungsvertrag einbezogene der Auslieferung
+unterliegende Straftaten. Die Vertragsparteien verpflichten sich, diese Straftaten als
+der Auslieferung unterliegende Straftaten in jeden zwischen ihnen zu schliessenden
+Auslieferungsvertrag aufzunehmen.
+3 Erhält eine Vertragspartei, welche die Auslieferung vom Bestehen eines Vertrags
+
+abhängig macht, ein Auslieferungsersuchen von einer anderen Vertragspartei, mit
+der sie keinen Auslieferungsvertrag hat, so kann sie dieses Übereinkommen als
+Rechtsgrundlage für die Auslieferung in Bezug auf die in Absatz 1 bezeichneten
+Straftaten ansehen.
+4 Vertragsparteien,
+
+welche die Auslieferung nicht vom Bestehen eines Vertrags
+abhängig machen, erkennen unter sich die in Absatz 1 bezeichneten Straftaten als
+der Auslieferung unterliegende Straftaten an.
+
+5 Die Auslieferung unterliegt den im Recht der ersuchten Vertragspartei oder in den
+
+geltenden Auslieferungsverträgen vorgesehenen Bedingungen einschliesslich der
+Gründe, aus denen die ersuchte Vertragspartei die Auslieferung ablehnen kann.
+6 Wird die Auslieferung wegen einer in Absatz 1 bezeichneten Straftat allein auf-
+
+grund der Staatsangehörigkeit der verfolgten Person oder deswegen abgelehnt, weil
+die ersuchte Vertragspartei der Auffassung ist, sie habe die Gerichtsbarkeit über die
+Straftat, so unterbreitet die ersuchte Vertragspartei auf Ersuchen der ersuchenden
+Vertragspartei den Fall ihren zuständigen Behörden zum Zweck der Strafverfolgung
+und teilt der ersuchenden Vertragspartei zu gegebener Zeit das endgültige Ergebnis
+mit. Diese Behörden treffen ihre Entscheidung und betreiben ihre Ermittlungen und
+ihr Verfahren in derselben Weise wie bei jeder anderen vergleichbaren Straftat nach
+dem Recht dieser Vertragspartei.
+
+15
+
+16
+
+SR 0.353.1
+
+Cyberkriminalität. Übereink.
+
+7
+
+0.311.43
+
+a.
+
+Jede Vertragspartei teilt dem Generalsekretär des Europarats bei der Unterzeichnung oder bei der Hinterlegung ihrer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde die Bezeichnung und Anschrift jeder Behörde mit, die, falls kein Vertrag besteht, für die Stellung oder
+Entgegennahme eines Ersuchens um Auslieferung oder vorläufige Verhaftung zuständig ist.
+
+b.
+
+Der Generalsekretär des Europarats erstellt und aktualisiert ein Verzeichnis
+der von den Vertragsparteien so bestimmten Behörden. Jede Vertragspartei
+stellt sicher, dass die in dem Verzeichnis enthaltenen Angaben stets richtig
+sind.
+
+Titel 3: Allgemeine Grundsätze der Rechtshilfe
+Art. 25
+
+Allgemeine Grundsätze der Rechtshilfe
+
+1 Die Vertragsparteien leisten einander im grösstmöglichen Umfang Rechtshilfe für
+
+Zwecke der Ermittlungen oder Verfahren in Bezug auf Straftaten in Zusammenhang
+mit Computersystemen und -daten oder für die Erhebung von Beweismaterial in
+elektronischer Form für eine Straftat.
+2 Jede Vertragspartei trifft ferner die erforderlichen gesetzgeberischen und anderen
+
+Massnahmen, um den in den Artikeln 27–35 bezeichneten Verpflichtungen nachzukommen.
+3 In dringenden Fällen kann jede Vertragspartei Rechtshilfeersuchen oder damit in
+Zusammenhang stehende Mitteilungen durch schnelle Kommunikationsmittel einschliesslich Telefax oder elektronischer Post übersenden, soweit diese Mittel einen
+angemessenen Sicherheits- und Authentisierungsstandard bieten (erforderlichenfalls
+auch unter Einsatz einer Verschlüsselung) und eine förmliche Bestätigung folgt,
+wenn die ersuchte Vertragspartei dies verlangt. Die ersuchte Vertragspartei nimmt
+das Ersuchen entgegen und beantwortet es mit einem dieser schnellen Kommunikationsmittel.
+4 Soweit in den Artikeln dieses Kapitels nicht ausdrücklich etwas anderes vorgese-
+
+hen ist, unterliegt die Rechtshilfe den im Recht der ersuchten Vertragspartei oder in
+den anwendbaren Rechtshilfeverträgen vorgesehenen Bedingungen einschliesslich
+der Gründe, aus denen die ersuchte Vertragspartei die Zusammenarbeit ablehnen
+kann. Die ersuchte Vertragspartei darf das Recht auf Verweigerung der Rechtshilfe
+in Bezug auf die in den Artikeln 2–11 bezeichneten Straftaten nicht allein mit der
+Begründung ausüben, dass das Ersuchen eine Straftat betrifft, die von ihr als fiskalische Straftat angesehen wird.
+5 Darf
+
+die ersuchte Vertragspartei nach diesem Kapitel die Rechtshilfe von der
+Bedingung abhängig machen, dass die beiderseitige Strafbarkeit gegeben ist, so gilt,
+gleichviel, ob die Straftat nach ihrem Recht in dieselbe Kategorie von Straftaten fällt
+oder mit dem gleichen Begriff benannt ist wie nach dem Recht der ersuchenden
+Vertragspartei, diese Bedingung als erfüllt, wenn die Handlung, die der Straftat,
+
+17
+
+0.311.43
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+derentwegen um Rechtshilfe ersucht wird, zugrunde liegt, nach ihrem Recht eine
+Straftat darstellt.
+Art. 26
+
+Unaufgeforderte Übermittlung von Informationen
+
+1 Eine Vertragspartei kann einer anderen Vertragspartei, soweit ihr innerstaatliches
+
+Recht es erlaubt und ohne vorheriges Ersuchen, Informationen übermitteln, die sie
+im Rahmen eigener Ermittlungen gewonnen hat, wenn sie der Auffassung ist, dass
+die Übermittlung dieser Informationen der anderen Vertragspartei bei der Einleitung
+oder Durchführung von Ermittlungen oder Verfahren wegen nach diesem Übereinkommen umschriebener Straftaten helfen oder dazu führen könnte, dass diese Vertragspartei ein Ersuchen um Zusammenarbeit nach diesem Kapitel stellt.
+2 Vor Übermittlung dieser Informationen kann die übermittelnde Vertragspartei um
+
+vertrauliche Behandlung oder um Verwendung nur unter bestimmten Bedingungen
+ersuchen. Kann die andere Vertragspartei diesem Ersuchen nicht entsprechen, so
+teilt sie dies der übermittelnden Vertragspartei mit; diese entscheidet dann, ob die
+Informationen dennoch übermittelt werden sollen. Nimmt die andere Vertragspartei
+die Informationen unter den vorgeschriebenen Bedingungen an, so ist sie an diese
+Bedingungen gebunden.
+
+Titel 4:
+Verfahren für Rechtshilfeersuchen ohne anwendbare völkerrechtliche
+Übereinkünfte
+Art. 27
+
+Verfahren für Rechtshilfeersuchen ohne anwendbare
+völkerrechtliche Übereinkünfte
+
+1 Ist zwischen der ersuchenden und der ersuchten Vertragspartei ein Rechtshilfever-
+
+trag oder eine Übereinkunft, die auf der Grundlage einheitlicher oder auf Gegenseitigkeit beruhender Rechtsvorschriften getroffen wurde, nicht in Kraft, so finden die
+Absätze 2–9 Anwendung. Liegen ein solcher Vertrag, eine solche Übereinkunft oder
+solche Rechtsvorschriften vor, so findet dieser Artikel nur Anwendung, wenn die
+betreffenden Vertragsparteien übereinkommen, an Stelle des Vertrags, der Übereinkunft oder der Rechtsvorschriften die Absätze 2–9 ganz oder teilweise anzuwenden.
+2
+
+18
+
+a.
+
+Jede Vertragspartei bestimmt eine oder mehrere zentrale Behörden, welche
+die Aufgabe haben, Rechtshilfeersuchen abzusenden, zu beantworten, zu erledigen oder an die für die Erledigung zuständigen Behörden weiterzuleiten.
+
+b.
+
+Die zentralen Behörden verkehren unmittelbar miteinander.
+
+c.
+
+Jede Vertragspartei teilt dem Generalsekretär des Europarats bei der Unterzeichnung oder bei der Hinterlegung ihrer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde die Bezeichnung und Anschrift der nach
+diesem Absatz bestimmten Behörden mit.
+
+Cyberkriminalität. Übereink.
+
+d.
+
+0.311.43
+
+Der Generalsekretär des Europarats erstellt und aktualisiert ein Verzeichnis
+der von den Vertragsparteien so bestimmten zentralen Behörden. Jede Vertragspartei stellt sicher, dass die in dem Verzeichnis enthaltenen Angaben
+stets richtig sind.
+
+3 Rechtshilfeersuchen nach diesem Artikel werden nach den von der ersuchenden
+
+Vertragspartei bezeichneten Verfahren erledigt, sofern dies mit dem Recht der
+ersuchten Vertragspartei nicht unvereinbar ist.
+4 Zusätzlich zu den Ablehnungsgründen nach Artikel 25 Absatz 4 kann die ersuchte
+
+Vertragspartei die Rechtshilfe verweigern, wenn:
+a.
+
+das Ersuchen eine Straftat betrifft, die von der ersuchten Vertragspartei als
+politische oder als mit einer solchen zusammenhängende Straftat angesehen
+wird; oder
+
+b.
+
+sie der Ansicht ist, dass die Erledigung des Ersuchens geeignet ist, ihre Souveränität, Sicherheit, öffentliche Ordnung (ordre public) oder andere wesentliche Interessen zu beeinträchtigen.
+
+5 Die ersuchte Vertragspartei kann die Durchführung der in einem Ersuchen genann-
+
+ten Massnahmen aufschieben, wenn die Gefahr besteht, dass sie die von ihren Behörden geführten strafrechtlichen Ermittlungen oder Verfahren beeinträchtigen.
+6 Bevor die ersuchte Vertragspartei die Rechtshilfe verweigert oder aufschiebt, prüft
+
+sie, gegebenenfalls nach Konsultation der ersuchenden Vertragspartei, ob dem
+Ersuchen zum Teil oder vorbehaltlich der von ihr als erforderlich erachteten Bedingungen entsprochen werden kann.
+7 Die ersuchte Vertragspartei teilt der ersuchenden Vertragspartei umgehend das
+
+Ergebnis der Erledigung eines Rechtshilfeersuchens mit. Jede Ablehnung und jeder
+Aufschub des Ersuchens ist zu begründen. Die ersuchte Vertragspartei teilt der
+ersuchenden Vertragspartei gegebenenfalls auch die Gründe mit, aus denen die
+Erledigung des Ersuchens unmöglich ist oder sich wahrscheinlich erheblich verzögern wird.
+8 Die ersuchende Vertragspartei kann die ersuchte Vertragspartei bitten, das Vorlie-
+
+gen eines Ersuchens nach diesem Kapitel und dessen Inhalt vertraulich zu behandeln, soweit die Erledigung des Ersuchens nichts anderes gebietet. Kann die ersuchte
+Vertragspartei der erbetenen Vertraulichkeit nicht entsprechen, so teilt sie dies der
+ersuchenden Vertragspartei umgehend mit; diese entscheidet dann, ob das Ersuchen
+dennoch erledigt werden soll.
+9
+
+a.
+
+In dringenden Fällen können Rechtshilfeersuchen und damit in Zusammenhang stehende Mitteilungen unmittelbar von den Justizbehörden der ersuchenden Vertragspartei an die Justizbehörden der ersuchten Vertragspartei
+übermittelt werden. In diesen Fällen ist gleichzeitig über die zentrale Behörde der ersuchenden Vertragspartei eine Kopie an die zentrale Behörde der
+ersuchten Vertragspartei zu senden.
+
+b.
+
+Jedes Ersuchen oder jede Mitteilung nach diesem Absatz kann über die Internationale Kriminalpolizeiliche Organisation (Interpol) übermittelt werden.
+
+19
+
+0.311.43
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+c.
+
+Wird ein Ersuchen nach Buchstabe a übermittelt und ist die befasste Behörde für die Erledigung nicht zuständig, so leitet sie das Ersuchen an die zuständige Behörde ihres Landes weiter und setzt die ersuchende Vertragspartei unmittelbar davon in Kenntnis.
+
+d.
+
+Ersuchen oder Mitteilungen nach diesem Absatz, die keine Zwangsmassnahmen erfordern, können unmittelbar von den zuständigen Behörden der
+ersuchenden Vertragspartei den zuständigen Behörden der ersuchten Vertragspartei übermittelt werden.
+
+e.
+
+Jede Vertragspartei kann dem Generalsekretär des Europarats bei der Unterzeichnung oder bei der Hinterlegung ihrer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde mitteilen, dass Ersuchen nach diesem Absatz
+aus Gründen der Effizienz an ihre zentrale Behörde zu richten sind.
+
+Art. 28
+
+Vertraulichkeit und Beschränkung der Verwendung
+
+1 Ist zwischen der ersuchenden und der ersuchten Vertragspartei ein Rechtshilfevertrag
+
+oder eine Übereinkunft, die auf der Grundlage einheitlicher oder auf Gegenseitigkeit
+beruhender Rechtsvorschriften getroffen wurde, nicht in Kraft, so findet dieser Artikel
+Anwendung. Liegen ein solcher Vertrag, eine solche Übereinkunft oder solche Rechtsvorschriften vor, so findet dieser Artikel nur Anwendung, wenn die betreffenden
+Vertragsparteien übereinkommen, an Stelle des Vertrags, der Übereinkunft oder der
+Rechtsvorschriften die Absätze 2–4 ganz oder teilweise anzuwenden.
+2 Die ersuchte Vertragspartei kann die Überlassung von Informationen oder Unter-
+
+lagen in Erledigung eines Ersuchens von der Bedingung abhängig machen, dass sie:
+a.
+
+vertraulich behandelt werden, wenn das Rechtshilfeersuchen ohne diese Bedingung nicht erledigt werden könnte; oder
+
+b.
+
+nicht für andere als die in dem Ersuchen genannten Ermittlungen oder Verfahren verwendet werden.
+
+3 Kann die ersuchende Vertragspartei einer Bedingung nach Absatz 2 nicht entspre-
+
+chen, so setzt sie die andere Vertragspartei umgehend davon in Kenntnis; diese
+entscheidet dann, ob die Informationen dennoch zur Verfügung gestellt werden
+sollen. Nimmt die ersuchende Vertragspartei die Bedingung an, so ist sie daran
+gebunden.
+4 Jede Vertragspartei, die Informationen oder Unterlagen unter einer in Absatz 2
+
+genannten Bedingung zur Verfügung stellt, kann von der anderen Vertragspartei
+verlangen, dass sie in Zusammenhang mit dieser Bedingung Angaben über die
+Verwendung der Informationen oder Unterlagen macht.
+
+20
+
+Cyberkriminalität. Übereink.
+
+0.311.43
+
+Abschnitt 2: Besondere Bestimmungen
+Titel 1: Rechtshilfe bei vorläufigen Massnahmen
+Art. 29
+
+Umgehende Sicherung gespeicherter Computerdaten
+
+1 Eine Vertragspartei kann eine andere Vertragspartei um Anordnung oder anderwei-
+
+tige Bewirkung der umgehenden Sicherung von Daten ersuchen, die mittels eines
+Computersystems gespeichert sind, das sich im Hoheitsgebiet der anderen Vertragspartei befindet, und derentwegen die ersuchende Vertragspartei beabsichtigt, ein
+Rechtshilfeersuchen um Durchsuchung oder ähnlichen Zugriff, Beschlagnahme oder
+ähnliche Sicherstellung oder Weitergabe der Daten zu stellen.
+2 Ein Ersuchen um Sicherung nach Absatz 1 hat Folgendes genau zu bezeichnen:
+
+a.
+
+die Behörde, die um die Sicherung ersucht;
+
+b.
+
+die Straftat, die Gegenstand der strafrechtlichen Ermittlungen oder Verfahren ist, und eine kurze Sachverhaltsdarstellung;
+
+c.
+
+die gespeicherten Computerdaten, die zu sichern sind, und der Zusammenhang zwischen ihnen und der Straftat;
+
+d.
+
+alle verfügbaren Informationen zur Ermittlung des Verwahrers der gespeicherten Computerdaten oder des Standorts des Computersystems;
+
+e.
+
+die Notwendigkeit der Sicherung; und
+
+f.
+
+die Absicht der Vertragspartei, ein Rechtshilfeersuchen um Durchsuchung
+oder ähnlichen Zugriff, Beschlagnahme oder ähnliche Sicherstellung oder
+Weitergabe der gespeicherten Computerdaten zu stellen.
+
+3 Nach Eingang des von einer anderen Vertragspartei gestellten Ersuchens trifft die
+ersuchte Vertragspartei alle geeigneten Massnahmen zur umgehenden Sicherung der
+bezeichneten Daten in Übereinstimmung mit ihrem innerstaatlichen Recht. Für die
+Zwecke der Erledigung eines Ersuchens wird die beiderseitige Strafbarkeit als
+Voraussetzung für die Vornahme dieser Sicherung nicht verlangt.
+4 Eine Vertragspartei, welche die beiderseitige Strafbarkeit als Voraussetzung für die
+
+Erledigung eines Rechtshilfeersuchens um Durchsuchung oder ähnlichen Zugriff,
+Beschlagnahme oder ähnliche Sicherstellung oder Weitergabe gespeicherter Daten
+verlangt, kann sich in Bezug auf andere als die nach den Artikeln 2–11 umschriebenen Straftaten das Recht vorbehalten, Ersuchen um Sicherung nach diesem Artikel
+abzulehnen, wenn sie Grund zu der Annahme hat, dass im Zeitpunkt der Weitergabe
+die Voraussetzung der beiderseitigen Strafbarkeit nicht erfüllt werden kann.
+5 Darüber hinaus kann ein Ersuchen um Sicherung nur abgelehnt werden, wenn:
+
+a.
+
+das Ersuchen eine Straftat betrifft, die von der ersuchten Vertragspartei als
+politische oder als mit einer solchen zusammenhängende Straftat angesehen
+wird, oder
+
+b.
+
+die ersuchte Vertragspartei der Ansicht ist, dass die Erledigung des Ersuchens geeignet ist, ihre Souveränität, Sicherheit, öffentliche Ordnung (ordre
+public) oder andere wesentliche Interessen zu beeinträchtigen.
+21
+
+0.311.43
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+6 Ist durch die Sicherung nach Ansicht der ersuchten Vertragspartei die künftige
+
+Verfügbarkeit der Daten nicht gewährleistet oder die Vertraulichkeit der Ermittlungen der ersuchenden Vertragspartei gefährdet oder in anderer Weise beeinträchtigt,
+so setzt sie die ersuchende Vertragspartei umgehend davon in Kenntnis; diese entscheidet dann, ob das Ersuchen dennoch erledigt werden soll.
+7 Jede Sicherung, die in Erledigung des in Absatz 1 bezeichneten Ersuchens vorge-
+
+nommen wird, erfolgt für mindestens 60 Tage, damit die ersuchende Vertragspartei
+ein Ersuchen um Durchsuchung oder ähnlichen Zugriff, Beschlagnahme oder ähnliche Sicherstellung oder Weitergabe der Daten stellen kann. Nach Eingang eines
+solchen Ersuchens werden die Daten weiterhin gesichert, bis über das Ersuchen
+entschieden worden ist.
+Art. 30
+
+Umgehende Weitergabe gesicherter Verkehrsdaten
+
+1 Stellt die ersuchte Vertragspartei bei der Erledigung eines Ersuchens nach Arti-
+
+kel 29 um Sicherung von Verkehrsdaten bezüglich einer bestimmten Kommunikation fest, dass ein Diensteanbieter in einem anderen Staat an der Übermittlung dieser
+Kommunikation beteiligt war, so gibt die ersuchte Vertragspartei Verkehrsdaten in
+so ausreichender Menge an die ersuchende Vertragspartei umgehend weiter, dass
+dieser Diensteanbieter und der Weg, auf dem die Kommunikation übermittelt wurde,
+festgestellt werden können.
+2 Von der Weitergabe von Verkehrsdaten nach Absatz 1 darf nur abgesehen werden,
+
+wenn:
+a
+
+das Ersuchen eine Straftat betrifft, die von der ersuchten Vertragspartei als
+politische oder als mit einer solchen zusammenhängende Straftat angesehen
+wird; oder
+
+b
+
+die ersuchte Vertragspartei der Ansicht ist, dass die Erledigung des Ersuchens geeignet ist, ihre Souveränität, Sicherheit, öffentliche Ordnung (ordre
+public) oder andere wesentliche Interessen zu beeinträchtigen.
+
+Titel 2: Rechtshilfe in Bezug auf Ermittlungsbefugnisse
+Art. 31
+
+Rechtshilfe beim Zugriff auf gespeicherte Computerdaten
+
+1 Eine Vertragspartei kann eine andere Vertragspartei um Durchsuchung oder ähn-
+
+lichen Zugriff, um Beschlagnahme oder ähnliche Sicherstellung und um Weitergabe
+von Daten ersuchen, die mittels eines Computersystems gespeichert sind, das sich
+im Hoheitsgebiet der ersuchten Vertragspartei befindet, einschliesslich Daten, die
+nach Artikel 29 gesichert worden sind.
+2 Die ersuchte Vertragspartei erledigt das Ersuchen, indem sie die in Artikel 23
+
+bezeichneten völkerrechtlichen Übereinkünfte, sonstigen Übereinkünfte und Rechtsvorschriften anwendet und die anderen einschlägigen Bestimmungen dieses Kapitels
+einhält.
+
+22
+
+Cyberkriminalität. Übereink.
+
+0.311.43
+
+3 Das Ersuchen ist umgehend zu erledigen, wenn:
+
+a.
+
+Gründe zu der Annahme bestehen, dass bei den einschlägigen Daten eine
+besondere Gefahr des Verlusts oder der Veränderung besteht; oder
+
+b.
+
+die in Absatz 2 bezeichneten Übereinkünfte und Rechtsvorschriften eine
+umgehende Zusammenarbeit vorsehen.
+
+Art. 32
+
+Grenzüberschreitender Zugriff auf gespeicherte Computerdaten
+mit Zustimmung oder wenn diese öffentlich zugänglich sind
+
+Eine Vertragspartei darf ohne die Genehmigung einer anderen Vertragspartei:
+a.
+
+auf öffentlich zugängliche gespeicherte Computerdaten (offene Quellen)
+zugreifen, gleichviel, wo sich die Daten geographisch befinden; oder
+
+b.
+
+auf gespeicherte Computerdaten, die sich im Hoheitsgebiet einer anderen
+Vertragspartei befinden, mittels eines Computersystems in ihrem Hoheitsgebiet zugreifen oder diese Daten empfangen, wenn sie die rechtmässige und
+freiwillige Zustimmung der Person einholt, die rechtmässig befugt ist, die
+Daten mittels dieses Computersystems an sie weiterzugeben.
+
+Art. 33
+
+Rechtshilfe bei der Erhebung von Verkehrsdaten in Echtzeit
+
+1 Die Vertragsparteien leisten einander Rechtshilfe bei der Erhebung von Verkehrs-
+
+daten in Echtzeit in Zusammenhang mit bestimmten Kommunikationen in ihrem
+Hoheitsgebiet, die mittels eines Computersystems übermittelt werden. Vorbehaltlich
+des Absatzes 2 unterliegt die Rechtshilfe den nach innerstaatlichem Recht vorgesehenen Bedingungen und Verfahren.
+2 Jede Vertragspartei leistet zumindest in Bezug auf die Straftaten Rechtshilfe, bei
+
+denen die Erhebung von Verkehrsdaten in Echtzeit in einem gleichartigen inländischen Fall möglich wäre.
+Art. 34
+
+Rechtshilfe bei der Erhebung von Inhaltsdaten in Echtzeit
+
+Die Vertragsparteien leisten einander Rechtshilfe bei der Erhebung oder Aufzeichnung von Inhaltsdaten bestimmter Kommunikationen, die mittels eines Computersystems übermittelt werden, in Echtzeit, soweit dies nach ihren anwendbaren Verträgen und innerstaatlichen Rechtsvorschriften zulässig ist.
+
+Titel 3: 24/7-Netzwerk
+Art. 35
+
+24/7-Netzwerk
+
+1 Jede
+
+Vertragspartei bestimmt eine Kontaktstelle, die an sieben Wochentagen
+24 Stunden täglich zur Verfügung steht, um für Zwecke der Ermittlungen oder
+Verfahren in Bezug auf Straftaten in Zusammenhang mit Computersystemen und
+-daten oder für die Erhebung von Beweismaterial in elektronischer Form für eine
+
+23
+
+0.311.43
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+Straftat unverzüglich für Unterstützung zu sorgen. Diese Unterstützung umfasst die
+Erleichterung oder, sofern dies nach innerstaatlichem Recht und innerstaatlicher
+Praxis zulässig ist, die unmittelbare Durchführung folgender Massnahmen:
+
+2
+
+a.
+
+fachliche Beratung;
+
+b.
+
+Sicherung von Daten nach den Artikeln 29 und 30; und
+
+c.
+
+Erheben von Beweismaterial, Erteilen von Rechtsauskünften und Ausfindigmachen verdächtiger Personen.
+
+a.
+
+Die Kontaktstelle einer Vertragspartei muss über Möglichkeiten zur schnellen Kommunikation mit der Kontaktstelle einer anderen Vertragspartei verfügen.
+
+b.
+
+Ist die von einer Vertragspartei bestimmte Kontaktstelle nicht Teil der für
+die internationale Rechtshilfe oder Auslieferung zuständigen Behörde oder
+Behörden dieser Vertragspartei, so stellt die Kontaktstelle sicher, dass sie
+sich mit dieser Behörde oder diesen Behörden schnell abstimmen kann.
+
+3 Jede Vertragspartei stellt sicher, dass geschultes und entsprechend ausgestattetes
+
+Personal zur Verfügung steht, um die Arbeit des Netzwerks zu erleichtern.
+
+Kapitel IV: Schlussbestimmungen
+Art. 36
+
+Unterzeichnung und Inkrafttreten
+
+1 Dieses
+
+Übereinkommen liegt für die Mitgliedstaaten des Europarats und für
+Nichtmitgliedstaaten, die sich an der Ausarbeitung des Übereinkommens beteiligt
+haben, zur Unterzeichnung auf.
+
+2 Dieses Übereinkommen bedarf der Ratifikation, Annahme oder Genehmigung. Die
+
+Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Generalsekretär des Europarats hinterlegt.
+3 Dieses Übereinkommen tritt am ersten Tag des Monats in Kraft, der auf einen
+
+Zeitabschnitt von drei Monaten nach dem Tag folgt, an dem fünf Staaten einschliesslich mindestens drei Mitgliedstaaten des Europarats nach den Absätzen 1
+und 2 ihre Zustimmung ausgedrückt haben, durch das Übereinkommen gebunden zu
+sein.
+4 Für jeden Unterzeichnerstaat, der später seine Zustimmung ausdrückt, durch das
+
+Übereinkommen gebunden zu sein, tritt es am ersten Tag des Monats in Kraft, der
+auf einen Zeitabschnitt von drei Monaten nach dem Tag folgt, an dem er nach den
+Absätzen 1 und 2 seine Zustimmung ausgedrückt hat, durch das Übereinkommen
+gebunden zu sein.
+Art. 37
+
+Beitritt zum Übereinkommen
+
+1 Nach Inkrafttreten dieses Übereinkommens kann das Ministerkomitee des Europa-
+
+rats nach Konsultation der Vertragsstaaten des Übereinkommens und mit deren
+einhelliger Zustimmung jeden Staat, der nicht Mitglied des Rates ist und der sich
+24
+
+Cyberkriminalität. Übereink.
+
+0.311.43
+
+nicht an der Ausarbeitung des Übereinkommens beteiligt hat, einladen, dem Übereinkommen beizutreten. Der Beschluss wird mit der in Artikel 20 Buchstabe d der
+Satzung des Europarats vorgesehenen Mehrheit und mit einhelliger Zustimmung der
+Vertreter der Vertragsstaaten, die Anspruch auf einen Sitz im Ministerkomitee
+haben, gefasst.
+2 Für jeden Staat, der dem Übereinkommen nach Absatz 1 beitritt, tritt es am ersten
+
+Tag des Monats in Kraft, der auf einen Zeitabschnitt von drei Monaten nach Hinterlegung der Beitrittsurkunde beim Generalsekretär des Europarats folgt.
+Art. 38
+
+Räumlicher Geltungsbereich
+
+1 Jeder Staat kann bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifi-
+
+kations-, Annahme-, Genehmigungs- oder Beitrittsurkunde einzelne oder mehrere
+Hoheitsgebiete bezeichnen, auf die dieses Übereinkommen Anwendung findet.
+2 Jeder Staat kann jederzeit danach durch eine an den Generalsekretär des Europarats
+
+gerichtete Erklärung die Anwendung dieses Übereinkommens auf jedes weitere in
+der Erklärung bezeichnete Hoheitsgebiet erstrecken. Das Übereinkommen tritt für
+dieses Hoheitsgebiet am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt
+von drei Monaten nach Eingang der Erklärung beim Generalsekretär folgt.
+3 Jede nach den Absätzen 1 und 2 abgegebene Erklärung kann in Bezug auf jedes
+
+darin bezeichnete Hoheitsgebiet durch eine an den Generalsekretär des Europarats
+gerichtete Notifikation zurückgenommen werden. Die Rücknahme wird am ersten
+Tag des Monats wirksam, der auf einen Zeitabschnitt von drei Monaten nach Eingang der Notifikation beim Generalsekretär folgt.
+Art. 39
+
+Wirkungen des Übereinkommens
+
+1 Zweck dieses Übereinkommens ist es, die zwischen den Vertragsparteien beste-
+
+henden zwei- oder mehrseitigen Verträge oder Übereinkünfte zu ergänzen einschliesslich:
+–
+
+des am 13. Dezember 195716 in Paris zur Unterzeichnung aufgelegten Europäischen Auslieferungsübereinkommens (SEV Nr. 24);
+
+–
+
+des am 20. April 1959 in Strassburg zur Unterzeichnung aufgelegten Europäischen Übereinkommens über die Rechtshilfe in Strafsachen (SEV
+Nr. 30);
+
+–
+
+des am 17. März 1978 in Strassburg zur Unterzeichnung aufgelegten Zusatzprotokolls zum Europäischen Übereinkommen über die Rechtshilfe in
+Strafsachen (SEV Nr. 99).
+
+2 Haben
+
+zwei oder mehr Vertragsparteien bereits eine Übereinkunft oder einen
+Vertrag über Fragen geschlossen, die in diesem Übereinkommen geregelt sind, oder
+haben sie ihre Beziehungen in diesen Fragen anderweitig geregelt oder sollten sie
+dies in Zukunft tun, so sind sie auch berechtigt, die Übereinkunft oder den Vertrag
+oder die entsprechenden Regelungen anzuwenden. Regeln Vertragsparteien ihre
+
+16
+
+SR 0.353.1
+
+25
+
+0.311.43
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+Beziehungen in den in diesem Übereinkommen geregelten Fragen jedoch anders als
+hierin vorgesehen, so tun sie dies in einer Weise, die zu den Zielen und Grundsätzen
+des Übereinkommens nicht in Widerspruch steht.
+3 Dieses
+
+Übereinkommen lässt andere Rechte, Beschränkungen, Pflichten und
+Verantwortlichkeiten einer Vertragspartei unberührt.
+Art. 40
+
+Erklärungen
+
+Jeder Staat kann durch eine an den Generalsekretär des Europarats gerichtete schriftliche Notifikation bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde erklären, dass er von der
+Möglichkeit Gebrauch macht, nach Artikel 2, 3, 6 Absatz 1 Buchstabe b, 7, 9 Absatz 3
+und 27 Absatz 9 Buchstabe e zusätzliche Merkmale als Voraussetzung vorzusehen.
+Art. 41
+
+Bundesstaatsklausel
+
+1 Ein Bundesstaat kann sich das Recht vorbehalten, Verpflichtungen nach Kapitel II
+
+so weit zu übernehmen, wie sie mit den Grundprinzipien vereinbar sind, welche die
+Beziehungen zwischen seiner Zentralregierung und seinen Gliedstaaten oder anderen gleichartigen Gebietseinheiten regeln, vorausgesetzt, er ist noch zur Zusammenarbeit nach Kapitel III in der Lage.
+2 Bringt ein Bundesstaat einen Vorbehalt nach Absatz 1 an, so darf er diesen Vorbehalt nicht anwenden, um seine Verpflichtungen nach Kapitel II auszuschliessen oder
+wesentlich einzuschränken. Er sieht auf jeden Fall umfassende und wirksame Strafverfolgungsmöglichkeiten in Bezug auf Massnahmen nach Kapitel II vor.
+3 Hinsichtlich derjenigen Bestimmungen dieses Übereinkommens, für deren An-
+
+wendung die Gliedstaaten oder anderen gleichartigen Gebietseinheiten die Gesetzgebungszuständigkeit besitzen, ohne nach der Verfassungsordnung des Bundes zum
+Erlass von Rechtsvorschriften verpflichtet zu sein, bringt die Bundesregierung den
+zuständigen Stellen dieser Staaten die genannten Bestimmungen befürwortend zur
+Kenntnis und ermutigt sie, geeignete Massnahmen zu treffen, um sie durchzuführen.
+Art. 42
+
+Vorbehalte
+
+Jeder Staat kann durch eine an den Generalsekretär des Europarats gerichtete schriftliche Notifikation bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde erklären, dass er von einem
+oder mehreren der in Artikel 4 Absatz 2, 6 Absatz 3, 9 Absatz 4, 10 Absatz 3, 11
+Absatz 3, 14 Absatz 3, 22 Absatz 2, 29 Absatz 4 und 41 Absatz 1 vorgesehenen
+Vorbehalten Gebrauch macht. Weitere Vorbehalte sind nicht zulässig.
+Art. 43
+
+Status und Rücknahme von Vorbehalten
+
+1 Eine Vertragspartei, die einen Vorbehalt nach Artikel 42 angebracht hat, kann ihn
+
+durch eine an den Generalsekretär des Europarats gerichtete Notifikation ganz oder
+teilweise zurücknehmen. Die Rücknahme wird mit dem Eingang der Notifikation
+beim Generalsekretär wirksam. Wird in der Notifikation erklärt, dass die Rücknah26
+
+Cyberkriminalität. Übereink.
+
+0.311.43
+
+me eines Vorbehalts zu einem in der Notifikation angegebenen Zeitpunkt wirksam
+werden soll, und liegt dieser Zeitpunkt später als der Zeitpunkt, an dem die Notifikation beim Generalsekretär eingeht, so wird die Rücknahme zu diesem späteren
+Zeitpunkt wirksam.
+2 Eine Vertragspartei, die einen Vorbehalt nach Artikel 42 angebracht hat, nimmt
+
+diesen Vorbehalt ganz oder teilweise zurück, sobald die Umstände dies erlauben.
+3 Der Generalsekretär des Europarats kann sich in regelmässigen Abständen bei den
+
+Vertragsparteien, die einen oder mehrere Vorbehalte nach Artikel 42 angebracht
+haben, nach den Aussichten für eine Rücknahme dieses Vorbehalts oder dieser
+Vorbehalte erkundigen.
+Art. 44
+
+Änderungen
+
+1 Jede Vertragspartei kann Änderungen dieses Übereinkommens vorschlagen; der
+
+Generalsekretär des Europarats übermittelt jeden Vorschlag den Mitgliedstaaten des
+Europarats, den Nichtmitgliedstaaten, die sich an der Ausarbeitung dieses Übereinkommens beteiligt haben, sowie jedem Staat, der nach Artikel 37 diesem Übereinkommen beigetreten oder zum Beitritt eingeladen worden ist.
+2 Jede von einer Vertragspartei vorgeschlagene Änderung wird dem CDPC übermit-
+
+telt; dieser unterbreitet dem Ministerkomitee seine Stellungnahme zu dem Änderungsvorschlag.
+3 Das Ministerkomitee prüft den Änderungsvorschlag und die vom CDPC unterbrei-
+
+tete Stellungnahme und kann nach Konsultation der Nichtmitgliedstaaten, die Vertragsparteien des Übereinkommens sind, die Änderung annehmen.
+4 Der Wortlaut jeder vom Ministerkomitee nach Absatz 3 angenommenen Änderung
+
+wird den Vertragsparteien zur Annahme übermittelt.
+5 Jede nach Absatz 3 angenommene Änderung tritt am 30. Tag nach dem Tag in
+
+Kraft, an dem alle Vertragsparteien dem Generalsekretär mitgeteilt haben, dass sie
+sie angenommen haben.
+Art. 45
+
+Beilegung von Streitigkeiten
+
+1 Der CDPC wird über die Auslegung und Anwendung dieses Übereinkommens auf
+
+dem Laufenden gehalten.
+2 Im Fall einer Streitigkeit zwischen den Vertragsparteien über die Auslegung oder
+
+Anwendung dieses Übereinkommens bemühen sich die Vertragsparteien, die Streitigkeit durch Verhandlungen oder andere friedliche Mittel ihrer Wahl beizulegen,
+einschliesslich der Befassung des CDPC, eines Schiedsgerichts, das für die Streitparteien bindende Entscheidungen fällt, oder des Internationalen Gerichtshofs, je
+nach Vereinbarung der betroffenen Vertragsparteien.
+
+27
+
+0.311.43
+Art. 46
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+Konsultationen der Vertragsparteien
+
+1 Die Vertragsparteien konsultieren einander bei Bedarf in regelmässigen Abstän-
+
+den, um Folgendes zu erleichtern:
+a.
+
+die wirksame Anwendung und Durchführung dieses Übereinkommens einschliesslich des Erkennens dabei etwa auftretender Probleme sowie im Hinblick auf die Folgen von Erklärungen oder Vorbehalten, die nach diesem
+Übereinkommen abgegeben oder angebracht wurden;
+
+b.
+
+den Informationsaustausch über wichtige rechtliche, politische und technologische Entwicklungen in Bezug auf die Computerkriminalität und die
+Erhebung von Beweismaterial in elektronischer Form;
+
+c.
+
+Überlegungen über eine etwaige Ergänzung oder Änderung des Übereinkommens.
+
+2 Der CDPC wird in regelmässigen Abständen von dem Ergebnis der in Absatz 1
+
+bezeichneten Konsultationen unterrichtet.
+3 Der CDPC fördert gegebenenfalls die in Absatz 1 bezeichneten Konsultationen
+
+und trifft die erforderlichen Massnahmen, um die Vertragsparteien bei ihren Bemühungen um Ergänzung oder Änderung des Übereinkommens zu unterstützen. Spätestens drei Jahre nach Inkrafttreten dieses Übereinkommens führt der CDPC in
+Zusammenarbeit mit den Vertragsparteien eine Überprüfung aller Bestimmungen
+des Übereinkommens durch und empfiehlt gegebenenfalls geeignete Änderungen.
+4 Kosten, die bei der Durchführung des Absatzes 1 entstehen, werden von den Ver-
+
+tragsparteien in der von ihnen zu bestimmenden Weise getragen, soweit sie nicht
+vom Europarat übernommen werden.
+5 Die Vertragsparteien werden bei der Wahrnehmung ihrer Aufgaben nach diesem
+
+Artikel vom Sekretariat des Europarats unterstützt.
+Art. 47
+
+Kündigung
+
+1 Jede
+
+Vertragspartei kann dieses Übereinkommen jederzeit durch eine an den
+Generalsekretär des Europarats gerichtete Notifikation kündigen.
+
+2 Die Kündigung wird am ersten Tag des Monats wirksam, der auf einen Zeitab-
+
+schnitt von drei Monaten nach Eingang der Notifikation beim Generalsekretär folgt.
+Art. 48
+
+Notifikation
+
+Der Generalsekretär des Europarats notifiziert den Mitgliedstaaten des Europarats,
+den Nichtmitgliedstaaten, die sich an der Ausarbeitung dieses Übereinkommens
+beteiligt haben, sowie jedem Staat, der diesem Übereinkommen beigetreten oder
+zum Beitritt eingeladen worden ist:
+
+28
+
+a.
+
+jede Unterzeichnung;
+
+b.
+
+jede Hinterlegung einer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde;
+
+Cyberkriminalität. Übereink.
+
+0.311.43
+
+c.
+
+jeden Zeitpunkt des Inkrafttretens dieses Übereinkommens nach den Artikeln 36 und 37;
+
+d.
+
+jede Erklärung nach Artikel 40 und jeden Vorbehalt nach Artikel 42;
+
+e.
+
+jede andere Handlung, Notifikation oder Mitteilung in Zusammenhang mit
+diesem Übereinkommen.
+
+Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
+Geschehen zu Budapest am 23. November 2001 in englischer und französischer
+Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die
+im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen Mitgliedstaaten des Europarats, den Nichtmitgliedstaaten, die sich an
+der Ausarbeitung des Übereinkommens beteiligt haben, sowie allen zum Beitritt zu
+diesem Übereinkommen eingeladenen Staaten beglaubigte Abschriften.
+(Es folgen die Unterschriften)
+
+29
+
+0.311.43
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+Geltungsbereich am 24. Oktober 201117
+Vertragsstaaten
+
+Ratifikation
+
+Inkrafttreten
+
+Albanien
+Armenien
+Aserbaidschan*
+Bosnien und Herzegowina
+Bulgarien*
+Deutschland*
+Dänemark* a
+Estland
+Finnland*
+Frankreich*
+Island*
+Italien
+Kroatien
+Lettland*
+Litauen*
+Mazedonien
+Moldau*
+Montenegro*
+Niederlandeb
+Norwegen*
+Portugal*
+Rumänien
+Schweiz*
+Serbien
+Slowakei*
+Slowenien
+Spanien*
+Ukraine*
+Ungarn*
+Vereinigte Staaten*
+Vereinigtes Königreich*
+Zypern
+
+20. Juni
+2002
+12. Oktober
+2006
+15. März
+2010
+19. Mai
+2006
+7. April
+2005
+9. März
+2009
+21. Juni
+2005
+12. Mai
+2003
+24. Mai
+2007
+10. Januar
+2006
+29. Januar
+2007
+5. Juni
+2008
+17. Oktober
+2002
+14. Februar
+2007
+18. März
+2004
+15. September 2004
+12. Mai
+2009
+3. März
+2010
+16. November 2006
+30. Juni
+2006
+24. März
+2010
+12. Mai
+2004
+21. September 2011
+14. April
+2009
+8. Januar
+2008
+8. September 2004
+3. Juni
+2010
+10. März
+2006
+4. Dezember 2003
+29. September 2006
+25. Mai
+2011
+19. Januar
+2005
+
+1. Juli
+2004
+1. Februar
+2007
+1. Juli
+2010
+1. September 2006
+1. August
+2005
+1. Juli
+2009
+1. Oktober
+2005
+1. Juli
+2004
+1. September 2007
+1. Mai
+2006
+1. Mai
+2007
+1. Oktober
+2008
+1. Juli
+2004
+1. Juni
+2007
+1. Juli
+2004
+1. Januar
+2005
+1. September 2009
+1. Juli
+2010
+1. März
+2007
+1. Oktober
+2006
+1. Juli
+2010
+1. September 2004
+1. Januar
+2012
+1. August
+2009
+1. Mai
+2008
+1. Januar
+2005
+1. Oktober
+2010
+1. Juli
+2006
+1. Juli
+2004
+1. Januar
+2007
+1. September 2011
+1. Mai
+2005
+
+*
+
+a
+b
+
+17
+
+30
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
+des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Das Übereinkommen gilt nicht für Färöer-Inseln und Grönland.
+Das Übereinkommen gilt nur für das Königreich in Europa.
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
+
+Cyberkriminalität. Übereink.
+
+0.311.43
+
+Vorbehalte und Erklärungen
+Schweiz18
+a. Erklärung zu Art. 2:
+Die Schweiz erklärt, dass sie Artikel 2 nur insoweit anwendet, als die Tat unter
+Verletzung von Sicherheitsmassnahmen begangen wird.
+b. Erklärung zu Art. 3:
+Die Schweiz erklärt, dass sie Artikel 3 nur insoweit anwendet, als die Tat in der
+Absicht unrechtmässiger Bereicherung begangen wird.
+c. Vorbehalt gemäss Art. 6 Abs. 3:
+Die Schweiz behält sich das Recht vor, Artikel 6 Absatz 1 nur insoweit anzuwenden,
+als die Tat im Verkaufen, Verbreiten oder anderweitigen Verfügbarmachen von
+Mitteln gemäss Artikel 6 Absatz 1 Buchstabe a Ziffer ii besteht.
+d. Erklärung zu Art. 7:
+Die Schweiz erklärt, dass sie Artikel 7 nur insoweit anwendet, als die Tat in der
+Absicht begangen wird, sich oder einem andern einen unrechtmässigen Vorteil zu
+verschaffen oder einen Schaden zu verursachen.
+e. Erklärung gemäss Art. 9 Abs. 3:
+Die Schweiz erklärt, dass sie für die Bestimmung einer «minderjährigen Person» im
+Sinne von Artikel 9 Absatz 2 eine Altersgrenze von 16 Jahren vorsieht.
+f. Vorbehalt gemäss Art. 9 Abs. 4:
+Die Schweiz behält sich das Recht vor, Artikel 9 Absatz 2 Buchstabe b nicht anzuwenden.
+g. Vorbehalt gemäss Art. 14 Abs. 3:
+Die Schweiz behält sich das Recht vor, die in Artikel 20 bezeichneten Massnahmen
+nur auf Verbrechen oder Vergehen im Sinne des Schweizerischen Strafgesetzbuches
+anzuwenden.
+h. Erklärung zu Art. 27 Abs. 9:
+Die Schweiz erklärt, dass das Bundesamt für Justiz des Eidgenössischen Justiz- und
+Polizeidepartements, 3003 Bern, in dringenden Fällen im Sinne von Artikel 27
+Absatz 9 die zentrale Behörde darstellt, an welche alle Rechtshilfeersuchen an die
+Schweiz zu richten sind.
+i. Vorbehalt gemäss Art. 29 Abs. 4:
+Die Schweiz behält sich das Recht vor, die Ausführung eines Rechtshilfeersuchens,
+welche die Anwendung einer Zwangsmassnahme erforderlich macht, der Voraussetzung gemäss Artikel 29 Absatz 4 zu unterstellen.
+
+18
+
+Art. 1 Abs. 3 und 4 des BB vom 18. März 2011 (AS 2011 6293)
+
+31
+
+0.311.43
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+Der Bundesrat macht dem Generalsekretär des Europarates die folgenden Mitteilungen:
+
+32
+
+a.
+
+Gemäss Artikel 24 Absatz 7 ist das Bundesamt für Justiz des Eidgenössischen Justiz- und Polizeidepartements, 3003 Bern, die zuständige Behörde
+für die Stellung und die Entgegennahme eines Ersuchens um Auslieferung
+oder vorläufige Festnahme.
+
+b.
+
+Gemäss Artikel 27 Absatz 2 ist das Bundesamt für Justiz des Eidgenössischen Justiz- und Polizeidepartements, 3003 Bern, die zuständige zentrale
+Behörde für die Stellung und die Entgegennahme von Rechtshilfeersuchen.
+
+c.
+
+Gemäss Artikel 35 ist das Bundesamt für Polizei des Eidgenössischen Justizund Polizeidepartements, 3003 Bern, die zuständige 7/24-Kontaktstelle.
