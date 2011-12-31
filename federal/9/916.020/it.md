@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/752"
 title: "Ordinanza del 23 novembre 2005 concernente la produzione primaria (OPPrim)"
 short: "OPPrim"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20110101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la produzione primaria
 916.020
 
 (OPPrim)
-del 23 novembre 2005 (Stato 1° gennaio 2011)
+del 23 novembre 2005 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 15 capoverso 3 e 37 della legge del 9 ottobre 19921
@@ -92,13 +92,9 @@ a.
 
 forniscono ai consumatori, direttamente o per il tramite di esercizi di commercio al dettaglio locali, esclusivamente prodotti primari di propria produzione; o
 
-b.
-
-non hanno diritto al versamento di pagamenti diretti conformemente
-all’articolo 18 dell’ordinanza del 7 dicembre 19985 sui pagamenti diretti e
-non devono essere registrate conformemente all’articolo 7 dell’ordinanza del
-27 giugno 19956 sulle epizoozie.
-
+b.5 non hanno diritto al versamento di pagamenti diretti conformemente all’articolo 18 dell’ordinanza del 7 dicembre 19986 sui pagamenti diretti e non
+devono essere registrate conformemente all’articolo 7 o 18a dell’ordinanza
+del 27 giugno 19957 sulle epizoozie.
 3 L’Ufficio federale dell’agricoltura tiene un registro delle aziende notificate. Esso
 
 emana direttive a destinazione dei Cantoni in merito alle modalità di rilevazione dei
@@ -117,6 +113,7 @@ animali.
 4
 5
 6
+7
 
 2
 
@@ -148,8 +145,9 @@ f.
 
 al momento dell’introduzione di nuovi animali in un effettivo, siano previste
 particolari misure di sicurezza per prevenire la contaminazione da malattie.
-
 RS 919.117.71
+Nuovo testo giusta il n. 6 dell’all. 2 all’O del 26 ott. 2011 sul coordinamento dei controlli,
+in vigore dal 1° gen. 2012 (RU 2011 5297).
 RS 910.13
 RS 916.401
 
@@ -218,12 +216,12 @@ sull’agricoltura, sulle epizoozie e sugli agenti terapeutici.
 3 I Cantoni possono coinvolgere nell’esecuzione dei controlli organismi che siano
 
 accreditati conformemente alla norma europea ISO/IEC 17020 «Criteri generali per
-il funzionamento di vari tipi di organismi che effettuano attività di ispezione»7 o a
+il funzionamento di vari tipi di organismi che effettuano attività di ispezione»8 o a
 un’altra norma più pertinente ai fini dei compiti delegati in materia e che diano
 garanzie di competenza e d’indipendenza; l’attività di controllo degli organismi
 coinvolti è sorvegliata per campionatura.
 
-7
+8
 
 Il testo della presente norma può essere ottenuto presso il Centro svizzero d’informazione
 sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur (www.snv.ch).
@@ -239,30 +237,20 @@ Agricoltura
 un’ispezione emerge che tali organismi non svolgono in modo regolare i compiti
 loro delegati, la delega può essere revocata. La delega è revocata immediatamente,
 se l’organismo di controllo non adotta per tempo misure correttive adeguate.
-Art. 8
+Art. 89
 
 Esigenze relative ai controlli
 
-1 Nell’esecuzione della presente ordinanza, le competenti autorità cantonali devono
+1 La frequenza e il coordinamento dei controlli e la registrazione dei dati di controllo
 
-in particolare:
-a.
+sono retti dall’ordinanza del 26 ottobre 201110 sul coordinamento dei controlli.
+2 I controllori devono essere indipendenti dalle aziende che controllano. Nei casi di
 
-provvedere affinché i controlli siano svolti regolarmente e in maniera proporzionata al rischio nonché garantire un controllo di qualità uniforme;
+cui all’articolo 10 della legge federale del 20 dicembre 196811 sulla procedura
+amministrativa devono ricusarsi.
+3 I servizi cantonali competenti ordinano misure adeguate in caso di inosservanza
 
-b.
-
-ordinare misure adeguate in caso di inosservanza delle disposizioni della
-presente ordinanza;
-
-c.
-
-trasmettere adeguatamente gli esiti dei controlli all’Ufficio federale
-dell’agricoltura.
-
-2 Gli organismi di controllo devono essere indipendenti dalle aziende che controllano. Essi devono ricusarsi nei casi previsti dall’articolo 10 della legge federale del
-20 dicembre 19688 sulla procedura amministrativa.
-
+delle disposizioni della presente ordinanza.
 Art. 9
 
 Competenze degli Uffici federali
@@ -273,8 +261,9 @@ federale dell’agricoltura, in collaborazione con l’Ufficio federale di
 veterinaria e con l’Ufficio federale della sanità pubblica, vigila sull’esecuzione delle
 prescrizioni relative alla produzione primaria nei Cantoni. Può emanare istruzioni
 sul controllo dopo aver consultato le competenti autorità cantonali. Sono fatte salve
-le disposizioni dell’articolo 16 dell’ordinanza del 20 ottobre 20109 sul controllo del
-latte.10
+le disposizioni dell’articolo 16 dell’ordinanza del 20 ottobre 201012 sul controllo del
+latte.13
+
 2 L’Ufficio federale dell’agricoltura, dopo aver sentito le competenti autorità canto-
 
 nali e d’intesa con l’Ufficio federale di veterinaria e con l’Ufficio federale della
@@ -288,9 +277,11 @@ Piani d’emergenza
 tonali e la Direzione generale delle dogane e d’intesa con l’Ufficio federale di veterinaria e con l’Ufficio federale della sanità pubblica, allestisce piani d’emergenza
 per la gestione delle situazioni di crisi. Questi piani contengono in particolare informazioni riguardanti:
 
-8
 9
 10
+11
+12
+13
 
 4
 
@@ -302,32 +293,35 @@ b.
 
 i rispettivi compiti in situazioni di crisi;
 
+c.
+
+le procedure per lo scambio delle informazioni tra i servizi ufficiali e le
+organizzazioni coinvolti.
+
+Nuovo testo giusta il n. 6 dell’all. 2 all’O del 26 ott. 2011 sul coordinamento dei controlli,
+in vigore dal 1° gen. 2012 (RU 2011 5297).
+RS 910.15
 RS 172.021
 RS 916.351.0
-Nuovo testo giusta l'art. 18 n. 1 dell' O del 20 ott. 2010 sul controllo del latte, in vigore
+Nuovo testo giusta l’art. 18 n. 1 dell’O del 20 ott. 2010 sul controllo del latte, in vigore
 dal 1° gen. 2011 (RU 2010 5019).
 
 Produzione primaria
 
-c.
-
 916.020
-
-le procedure per lo scambio delle informazioni tra i servizi ufficiali e le
-organizzazioni coinvolti.
 
 2 I piani d’emergenza devono essere se necessario adeguati, in particolare in caso di
 
 riorganizzazione delle competenti autorità o sulla base delle conoscenze acquisite fra
 l’altro nell’ambito di esercitazioni in preparazione a situazioni di crisi.
-Art. 1111
+Art. 1114
 Art. 12
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-11
+14
 
 Abrogato dal n. IV 63 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
