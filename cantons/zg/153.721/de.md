@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.721"
 title: "Verfügung über die Delegation der Zeichnungsberechtigung und von Entscheidungsbefugnissen in der Direktion für Bildung und Kultur"
 lang: "de"
-version: "2010-12-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.721/versions/45/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.721/versions/749/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21103"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfügung über die Delegation von Entscheidungsbefugnissen in der Direktion für Bildung und Kultur
 
-Vom 29. Februar 2008 (Stand 1. Dezember 2010)
+Vom 29. Februar 2008 (Stand 1. Januar 2012)
 
 Die Direktion für Bildung und Kultur des Kantons Zug,
 
@@ -27,10 +27,10 @@ verfügt:
 
 ###### § 2 Personalgeschäfte
 
-<sup>1</sup> Die Leiterinnen und Leiter der Ämter bzw. die Abteilungsleiterinnen und Abteilungsleiter des Amts für Mittelschulen entscheiden vorbehältlich der Bestimmungen des Finanzhaushaltgesetzes und unter Zustellung dieser Entscheide an das Direktionssekretariat über folgende Personalgeschäfte: \*
+<sup>1</sup> Die Leiterinnen und Leiter der Ämter bzw. die Abteilungsleiterinnen und Abteilungsleiter des Amts für Mittelschulen entscheiden vorbehältlich der Bestimmungen des Finanzhaushaltgesetzes und unter Zustellung dieser Entscheide an die Direktionsvorsteherin oder den Direktionsvorsteher über folgende Personalgeschäfte: \*
 
 - a) Begründung, Änderung und Auflösung von öffentlichrechtlichen oder privatrechtlichen Arbeitsverhältnissen (befristet oder unbefristet) gemäss §§ 8, 9, 10 Abs. 1 und 3 (Kündigung / Kürzung der Kündigungsfrist), 19 (einvernehmliche Auflösung), 32 (Funktionsänderung), 47 (Besoldungseinreihung), 48 (Beförderung) und 50 PG (Gehaltskürzung), § 9 Abs. 2 Personalverordnung PV[^4] (Arbeitszeugnisse) mit Ausnahme der Arbeitsverhältnisse mit den stellvertretenden Amtsleiterinnen bzw. Amtsleitern, den Rektorinnen und Rektoren der Kantonsschule Zug, den Prorektorinnen und Prorektoren der weiteren kantonalen Schulen, den Abteilungsleiterinnen und Abteilungsleitern sowie den Bereichsleiterinnen und Bereichsleitern (§ 1 Abs. 3 PG).
-- b) Anordnung von Massnahmen gemäss § 10 Abs. 4 PG;
+- b) \* Anordnung von Massnahmen gemäss § 10 Abs. 4 und 5 PG;
 - c) Bewilligung zur Ausübung einer Nebenerwerbstätigkeit (§ 35 PG, § 15 Abs. 1 PV) und eines öffentlichen Nebenamtes (§ 34 PG, § 15 Abs. 1 PV);
 - d) Vergütung der Überstundenarbeit (§ 31 Abs. 2 PG);
 - e) Anordnung und Bewilligung von Weiter- und Zusatzbildungen (§ 37 PG; § 2 Reglement über die Weiter- oder Zusatzbildung sowie den Studienurlaub des Staatspersonals; Weiterbildungsreglement) und Ausrichtung von Kantonsbeiträgen an diese Kurse; davon ausgenommen ist die Bewilligung von Studienurlauben für die Lehrpersonen der kantonalen Schulen, über diese entscheidet die Leiterin bzw. der Leiter des Amtes für Mittelschulen;
@@ -42,7 +42,7 @@ verfügt:
 
 <sup>3</sup> Die Kompetenzdelegationen zur Funktionsänderung gemäss §§ 10 Abs. 4 und 32 PG sowie zur einvernehmlichen Auflösung des Arbeitsverhältnisses gemäss § 19 PG setzen zudem voraus, dass keine Leistungen ausgerichtet werden, die über die ordentliche Besoldung gemäss § 40 PG in der neuen Funktion hinausgehen bzw. dass keine Leistungen ausgerichtet werden, die über die Besoldung gemäss § 40 PG während der Dauer des Arbeitsverhältnisses und über die gesetzlich vorgesehenen Entschädigungen gemäss §§ 24 – 26 PG hinausgehen.
 
-<sup>4</sup> Die Auflösung der Arbeitsverhältnisse bedarf zudem der vorgängigen Rücksprache mit der Direktionsvorsteherin bzw. dem Direktionsvorsteher.
+<sup>4</sup> Die Begründung bzw. Änderung eines Arbeitsverhältnisses bedarf mit Ausnahme der Arbeitsverhältnisse für Stellvertreterinnen und Stellvertretern von Lehrpersonen bis zur Anstellungsdauer von einem halben Jahr der vorgängigen Zustimmung der Direktionsvorsteherin oder des Direktionsvorstehers. Die Auflösung eines Arbeitsverhältnisses bedarf der vorgängigen Rücksprache mit der Direktionsvorsteherin oder dem Direktionsvorsteher. \*
 
 <sup>5</sup> Die in diesem Paragraphen erwähnten Geschäfte bedürfen der vorgängigen Rücksprache gemäss § 3a Abs. 2 PV mit dem Personalamt.
 
@@ -63,7 +63,7 @@ verfügt:
 
 <sup>2</sup> Die Leiterin bzw. der Leiter des Amts für Mittelschulen entscheidet über die Lehrmittel und die dazugehörigen Unterrichtshilfen für die obligatorische Schulzeit des Gymnasiums (§ 66 Abs. 3 Bst. g SchulG). \*
 
-<sup>3</sup> Der bzw. die Beauftragte für Sonderpädagogik entscheidet über die Mitfianzierung von Sonderschulbesuchen sowie die Finanzierung der heilpädagogischen Früherziehung, sofern im Einzelfall der Betrag Fr. 20 000.– nicht übersteigt (§ 34 Abs. 4 und § 37 Abs. 1 SchulG). \*
+<sup>3</sup> Die Leiterin bzw. der Leiter der Abteilung Sonderpädagogik entscheidet über die Mitfinanzierung von Sonderschulbesuchen sowie die Finanzierung der heilpädagogischen Früherziehung, sofern im Einzelfall der Betrag Fr. 20 000.– nicht übersteigt (§ 34 Abs. 3 und § 37 Abs. 3 SchulG). \*
 
 ###### § 5 Verwaltungs- und Beschwerdeverfahren
 
@@ -96,6 +96,10 @@ GS 29, 685
 | 14.06.2010 | 01.08.2010 | § 4 Abs. 3 | eingefügt | GS 30, 711 |
 | 30.11.2010 | 01.12.2010 | § 2 Abs. 1 | geändert | GS 30, 789 |
 | 30.11.2010 | 01.12.2010 | § 4 Abs. 1, f) | eingefügt | GS 30, 789 |
+| 20.07.2011 | 01.08.2011 | § 2 Abs. 1 | geändert | GS 31, 209 |
+| 20.07.2011 | 01.08.2011 | § 2 Abs. 1, b) | geändert | GS 31, 209 |
+| 20.07.2011 | 01.08.2011 | § 2 Abs. 4 | geändert | GS 31, 209 |
+| 30.11.2011 | 01.01.2012 | § 4 Abs. 3 | geändert | GS 31, 313 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -103,6 +107,9 @@ GS 29, 685
 |---|---|---|---|---|
 | Erlass | 29.02.2008 | 01.03.2008 | Erstfassung | GS 29, 685 |
 | § 2 Abs. 1 | 30.11.2010 | 01.12.2010 | geändert | GS 30, 789 |
+| § 2 Abs. 1 | 20.07.2011 | 01.08.2011 | geändert | GS 31, 209 |
+| § 2 Abs. 1, b) | 20.07.2011 | 01.08.2011 | geändert | GS 31, 209 |
+| § 2 Abs. 4 | 20.07.2011 | 01.08.2011 | geändert | GS 31, 209 |
 | § 3 Abs. 1 | 01.06.2008 | 01.06.2008 | geändert | GS 29, 795 |
 | § 4 Abs. 1, a) | 15.07.2008 | 01.08.2008 | geändert | GS 29, 875 |
 | § 4 Abs. 1, e) | 14.06.2010 | 01.08.2010 | geändert | GS 30, 711 |
@@ -110,6 +117,7 @@ GS 29, 685
 | § 4 Abs. 2 | 15.07.2008 | 01.08.2008 | geändert | GS 29, 875 |
 | § 4 Abs. 2 | 14.06.2010 | 01.08.2010 | geändert | GS 30, 711 |
 | § 4 Abs. 3 | 14.06.2010 | 01.08.2010 | eingefügt | GS 30, 711 |
+| § 4 Abs. 3 | 30.11.2011 | 01.01.2012 | geändert | GS 31, 313 |
 
 [^1]: BGS 153.1
 [^2]: BGS 153.3
