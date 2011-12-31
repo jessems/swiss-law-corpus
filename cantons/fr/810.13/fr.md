@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.13"
 title: "Ausführungsbeschluss zur Stoffverordnung des Bundesrates"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/22344/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/22346/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5099"
 format: "pdf"
 ---
@@ -71,17 +71,16 @@ Art. 5
 Les décisions prises en application du présent arrêté sont sujettes à recours
 conformément au code de procédure et de juridiction administrative.
 Art. 6
-
 1
 
 Les autorisations, les mesures de contrôle et les prestations spéciales
 découlant de l’ordonnance fédérale et du présent arrêté donnent lieu à la
 perception d’émoluments.
-2 Le tarif du 9 janvier 1968 des émoluments administratifs, l’arrêté du 24
-mars 1992 fixant les émoluments du Service de l’environnement et le tarif
-pour le contrôle officiel des denrées alimentaires édicté par l’Association
-des chimistes cantonaux de la Suisse (système de points selon le temps
-utilisé) sont applicables.
+2 Le tarif du 9 janvier 1968 des émoluments administratifs, l’ordonnance du
+20 décembre 2011 fixant les émoluments du Service de l’environnement et
+le tarif pour le contrôle officiel des denrées alimentaires édicté par
+l’Association des chimistes cantonaux de la Suisse (système de points selon
+le temps utilisé) sont applicables.
 Art. 7
 1 Cet arrêté entre en vigueur le 1er mai 1990.
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et

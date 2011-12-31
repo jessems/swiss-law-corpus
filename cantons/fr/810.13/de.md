@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.13"
 title: "Ausführungsbeschluss zur Stoffverordnung des Bundesrates"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/22344/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/22346/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5099"
 format: "pdf"
 ---
@@ -49,6 +49,7 @@ Transformatoren zu erstellen (Anhang 4.8 StoV).
 3 Es hört die Abteilungen und Organisationen an, die sich mit der
 Anwendung und der Beseitigung von umweltgefährdenden Stoffen
 befassen (namentlich das Amt für Landwirtschaft, das Landwirtschaftliche
+
 1
 
 810.13
@@ -73,14 +74,13 @@ Art. 6
 aufgrund der Bundesratsverordnung (StoV) und des vorliegenden
 Beschlusses werden Gebühren erhoben.
 2 Es sind anwendbar: der Tarif der Verwaltungsgebühren vom 9. Januar
-1968, der Beschluss vom 24. März 1992 über die Gebühren des Amtes für
-Umwelt und der Gebührentarif für die amtliche Lebensmittelkontrolle des
-Verbandes der Kantonschemiker der Schweiz (Berechnung nach
-Zeitaufwand).
+1968, die Verordnung vom 20. Dezember 2011 über die Gebühren des
+Amtes für Umwelt und der Gebührentarif für die amtliche
+Lebensmittelkontrolle des Verbandes der Kantonschemiker der Schweiz
+(Berechnung nach Zeitaufwand).
 Art. 7
 1 Dieser Beschluss tritt am 1. Mai 1990 in Kraft.
 2
-
 Er ist im Amtsblatt zu veröffentlichen, in die Amtliche
 Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
 
