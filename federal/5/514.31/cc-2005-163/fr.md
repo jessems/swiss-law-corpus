@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/163"
 title: "Ordonnance du 23 février 2005 concernant les véhicules automobiles de la Confédération et leurs conducteurs (OVCC)"
 short: "OVCC"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-163-20070101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-163-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 concernant les véhicules automobiles de la Confédération
 et leurs conducteurs
 (OVCC)
-du 23 février 2005 (Etat le 5 décembre 2006)
+du 23 février 2005 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 43 et 47 de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -151,7 +151,8 @@ e.
 
 employés de la Confédération: les personnes qui travaillent pour la Confédération sur la base d’un contrat de durée déterminée ou indéterminée.
 
-RS 510.211.1
+[RO 1986 910. RO 2007 6801 art. 35 let. a, 2008 547]. Voir actuellement l’O du DDPS
+du 6 déc. 2007 sur le matériel de l’armée (RS 514.20).
 RS 510.710
 RS 171.10
 RS 510.710
@@ -169,6 +170,9 @@ Sigles
 a.
 
 DDPS
+
+pour le Département fédéral de la défense, de la protection de
+la population et des sports;
 
 b.
 
@@ -188,9 +192,6 @@ OCRNA
 
 pour l’Office de la circulation routière et de la navigation de
 l’armée au sein du DDPS.
-
-pour le Département fédéral de la défense, de la protection de
-la population et des sports;
 
 2 Les sigles suivants sont utilisés pour désigner des actes:
 
@@ -249,7 +250,7 @@ une personne responsable de l’entretien de sa flotte de véhicules.
 10
 
 RS 0.741.621
-RS 510.212
+RS 513.74
 
 3
 
@@ -385,7 +386,7 @@ a.
 
 assistance d’hôtes étrangers qui séjournent en Suisse pour une visite officielle;
 
-RS 510.212
+RS 513.74
 
 5
 
@@ -676,12 +677,12 @@ Mise hors service de véhicules de l’administration
 2 Ils réalisent les véhicules mis hors service selon les critères et tarifs usuels du
 
 marché.
-Art. 27
+Art. 2718
 
-Immatriculation de cyclomoteurs et de cycles
+Immatriculation de cyclomoteurs
 
-Les cyclomoteurs et les cycles sont immatriculés par l’OCRNA avec des plaques de
-contrôle de la Poste et de la régie (plaques PR).
+Les cyclomoteurs sont immatriculés par l’OCRNA avec des plaques de contrôle de
+la Poste et de la régie (plaques PR).
 Art. 28
 
 Véhicules militaires
@@ -709,6 +710,7 @@ contrôle actuels jusqu’à l’immatriculation cantonale.
 
 16
 17
+18
 
 10
 
@@ -716,6 +718,8 @@ Nouvelle teneur selon le ch. I de l’O du 22 fév. 2006, en vigueur depuis le 1
 (RO 2006 793).
 Nouvelle teneur selon le ch. I de l’O du 22 fév. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 793).
+Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4923).
 
 Véhicules automobiles de la Confédération et leurs conducteurs
 
@@ -730,9 +734,9 @@ Art. 31
 
 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 15 mars 2005.18
+La présente ordonnance entre en vigueur le 15 mars 2005.19
 
-18
+19
 
 RO 2005 1635
 
@@ -751,47 +755,43 @@ Sont abrogés:
 1.
 
 l’ordonnance du 31 mars 1971 concernant les véhicules automobiles de la
-Confédération et leurs conducteurs (OVCC)19;
+Confédération et leurs conducteurs (OVCC)20;
 
 2.
 
 l’ordonnance du 5 décembre 1978 sur les véhicules du Service de sécurité de
-l’armée et leurs conducteurs20;
+l’armée et leurs conducteurs21;
 
 3.
 
 l’ordonnance du 21 novembre 1990 relative à l’utilisation de véhicules de
-location et de véhicules de la flotte officielle par des agents de la Confédération21;
+location et de véhicules de la flotte officielle par des agents de la Confédération22;
 
 4.
 
 l’ordonnance du 20 décembre 1978 sur l’octroi de subventions pour les
-véhicules à moteur utilisables par l’armée22;
+véhicules à moteur utilisables par l’armée23;
 
 5.
 
-l’arrêté du Conseil fédéral du 29 novembre 1949 réglant la remise de véhicules à moteur de service23;
+l’arrêté du Conseil fédéral du 29 novembre 1949 réglant la remise de véhicules à moteur de service24;
 
 6.
 
 l’ordonnance du DMF du 16 janvier 1967 concernant la remise de véhicules
-à moteur de service24.
+à moteur de service25.
 
 II
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
+...26
 
-1. Ordonnance du 30 décembre 1958 relative à la loi
-sur la responsabilité25
-Art. 5, al. 1
-...
-
-19
 20
 21
 22
 23
 24
 25
+26
 
 12
 
@@ -802,103 +802,4 @@ Art. 5, al. 1
 [RO 1979 61, 1985 254, 1988 565, 1990 16]
 [RO 1949 1701, 1953 154, 1971 359]
 [RO 1967 94]
-RS 170.321. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-
-Véhicules automobiles de la Confédération et leurs conducteurs
-
-514.31
-
-2. Ordonnance du 20 novembre 1959 sur l’assurance des véhicules
-(OAV)26
-Art. 5, al. 1, let. b
-...
-Annexe 3, let. B
-...
-
-3. Ordonnance du 19 juin 1995 concernant les exigences techniques
-requises pour les véhicules routiers (OETV)27
-Art. 29, al. 3
-...
-Art. 33, al. 5
-...
-
-4. Ordonnance du 27 octobre 1976 réglant l’admission des personnes
-et des véhicules à la circulation routière (OAC)28
-Art. 63
-Abrogé
-Art. 64, al. 2 et 3
-2 Abrogé
-3 ...
-
-Art. 69
-...
-
-26
-27
-28
-
-RS 741.31. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 741.41. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 741.51. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-13
-
-514.31
-
-Equipement
-
-Art. 71, al. 1, let. a
-...
-Art. 84, al. 3
-...
-Art. 151g29
-...
-
-5. Ordonnance du 25 novembre 1998 sur les concessions pour
-le transport des voyageurs (OCTV)30
-Art. 25a
-...
-Art. 26, al. 1
-...
-Art. 27
-...
-Art. 31, al. 2
-...
-
-6. Ordonnance du 6 juillet 1951 sur les trolleybus31
-Art. 15, al. 5
-...
-
-29
-30
-31
-
-14
-
-RO 2005 1587
-RS 744.11. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 744.211. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-
-Véhicules automobiles de la Confédération et leurs conducteurs
-
-514.31
-
-7. Ordonnance du 19 juin 1995 sur les chauffeurs32
-Art. 4, al. 2, let. c
-...
-
-32
-
-RS 822.221. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-
-15
-
-514.31
-
-16
-
-Equipement
+Les mod. peuvent être consultées au RO 2005 1167.

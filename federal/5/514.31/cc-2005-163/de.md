@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/163"
 title: "Verordnung vom 23. Februar 2005 über die Fahrzeuge des Bundes und ihre Führer und Führerinnen (VFBF)"
 short: "VFBF"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-163-20070101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/163/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-163-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und Führerinnen
 514.31
 
 (VFBF)
-vom 23. Februar 2005 (Stand am 5. Dezember 2006)
+vom 23. Februar 2005 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 und 47 des Regierungs- und
@@ -150,7 +150,7 @@ e.
 als Angestellte des Bundes Personen, die auf Grund eines befristeten oder
 unbefristeten Vertrages in einem Arbeitsverhältnis mit dem Bund stehen.
 
-SR 510.211.1
+[AS 1986 910. AS 2007 6801 Art. 35 Bst. a, 2008 547]. Siehe heute: die Armeematerialverordnung vom 6. Dez. 2007 (SR 514.20).
 SR 510.710
 SR 171.10
 SR 510.710
@@ -254,7 +254,7 @@ Angestellten zuständig.
 10
 
 SR 0.741.621
-SR 510.212
+SR 513.74
 
 3
 
@@ -316,10 +316,13 @@ Mitfahrende
 keine Drittpersonen mitgeführt werden.
 2 Drittpersonen dürfen im direkten Zusammenhang mit dem Zweck der Dienstfahrt
 
-sowie in Notfällen, zur Hilfeleistung oder im Rahmen von bewilligten Truppeneinsätzen gemäss VEMZ mitgeführt werden. Das Mitführen zu anderen Zwecken
+sowie in Notfällen, zur Hilfeleistung oder im Rahmen von bewilligten Truppeneinsätzen gemäss VEMZ11 mitgeführt werden. Das Mitführen zu anderen Zwecken
 bedarf der Zustimmung des SVSAA.
+11
 
 4
+
+SR 513.74
 
 Fahrzeuge des Bundes und ihre Führer und Führerinnen
 
@@ -549,7 +552,7 @@ Privatfahrzeugen erfolgt die Schadenregulierung unter Einbezug des Generalsekret
 
 Generalsekretariat VBS (Schadenzentrum) entscheidet erstinstanzlich über
 Rückgriffe und Schadensbeteiligungen gegenüber Angestellten des Bundes aus
-Schadenfällen im Zusammenhang mit Bundesfahrzeugen. ...11
+Schadenfällen im Zusammenhang mit Bundesfahrzeugen. ...12
 
 3 Fahrzeugführerinnen und Fahrzeugführer des Bundes dürfen keine Schuldanerken-
 
@@ -564,7 +567,7 @@ Weisungen der Untersuchungsorgane oder des SVSAA.
 
 6. Abschnitt:
 Beschaffung, Zulassung und Instandhaltung von Bundesfahrzeugen
-Art. 2312
+Art. 2313
 
 Beschaffung von Verwaltungsfahrzeugen
 
@@ -579,9 +582,9 @@ sich diese Beschaffungsarten als ökonomisch und ökologisch sinnvoller erweisen
 
 len, insbesondere nach dem Grundsatz der Energieeffizienz. Nicht gestattet ist die
 
-11
-
 12
+
+13
 
 8
 
@@ -596,10 +599,10 @@ Fahrzeuge des Bundes und ihre Führer und Führerinnen
 514.31
 
 Beschaffung von Fahrzeugen der Energieeffizienz-Kategorien E, F und G (Anhang
-3.6 der Energieverordnung vom 7. Dez. 199813).
+3.6 der Energieverordnung vom 7. Dez. 199814).
 4 Die Beschaffung persönlicher Dienstfahrzeuge richtet sich nach Artikel 71 der
 
-Bundespersonalverordnung vom 3. Juli 200114.
+Bundespersonalverordnung vom 3. Juli 200115.
 Art. 24
 
 Zulassung und Prüfung von Verwaltungsfahrzeugen
@@ -625,13 +628,13 @@ Instandhaltung von Verwaltungsfahrzeugen
 
 1 Die Stellen nach Artikel 2 Absatz 1 sind für die Instandhaltung ihrer Verwaltungs-
 
-fahrzeuge verantwortlich. Sie beauftragen für die Instandhaltungsarbeiten die offiziellen Markenvertretungen. Entsprechende Kredite sind im Rahmen des Voranschlages der betreffenden Stellen einzustellen.15
+fahrzeuge verantwortlich. Sie beauftragen für die Instandhaltungsarbeiten die offiziellen Markenvertretungen. Entsprechende Kredite sind im Rahmen des Voranschlages der betreffenden Stellen einzustellen.16
 2 Die Logistikbetriebe der LBA erbringen gegenüber den zivilen Stellen nach Arti-
 
 kel 2 Absatz 1 grundsätzlich keine Dienstleistungen. In begründeten Fällen oder für
 Fahrzeuge mit sensiblen oder klassifizierten Ausrüstungen können sie Ausnahmen
 bewilligen.
-Art. 2616
+Art. 2617
 
 Ausserdienststellung von Verwaltungsfahrzeugen
 
@@ -642,10 +645,10 @@ lich.
 
 und Preisen.
 
-13
 14
 15
 16
+17
 
 SR 730.01
 SR 172.220.111.3
@@ -657,13 +660,14 @@ Fassung gemäss Ziff. I der V vom 22. Febr. 2006, in Kraft seit 1. Jan. 2007
 9
 
 514.31
-Art. 27
+Art. 2718
 
 Ausrüstung
 
-Zulassung von Motorfahrrädern und Fahrrädern
+Zulassung von Motorfahrrädern
 
-Motorfahrräder und Fahrräder werden durch das SVSAA mit Post- und RegieKontrollschildern (PR-Schilder) in Verkehr gesetzt.
+Motorfahrräder werden durch das SVSAA mit Post- und Regie-Kontrollschildern
+(PR-Schilder) in Verkehr gesetzt.
 Art. 28
 
 Militärfahrzeuge
@@ -689,16 +693,19 @@ Art. 30
 Aufhebung und Änderung bisherigen Rechts
 
 Die Aufhebung und Änderung bisherigen Rechts ist im Anhang geregelt.
-Art. 3117
+Art. 3119
 
 Inkrafttreten
 
 Diese Verordnung tritt am 15. März 2005 in Kraft.
 
-17
+18
+19
 
 10
 
+Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4923).
 AS 2005 1635
 
 Fahrzeuge des Bundes und ihre Führer und Führerinnen
@@ -712,47 +719,43 @@ I
 Folgende Erlasse werden aufgehoben:
 1.
 
-Verordnung vom 31. März 197118 über die Motorfahrzeuge des Bundes und
+Verordnung vom 31. März 197120 über die Motorfahrzeuge des Bundes und
 ihre Führer (VMBF);
 
 2.
 
-Verordnung vom 5. Dezember 197819 über die Motorfahrzeuge des Sicherheitsdienstes der Armee und ihre Führer;
+Verordnung vom 5. Dezember 197821 über die Motorfahrzeuge des Sicherheitsdienstes der Armee und ihre Führer;
 
 3.
 
-Verordnung vom 21. November 199020 über die Benützung von Leih- und
+Verordnung vom 21. November 199022 über die Benützung von Leih- und
 Repräsentationsfahrzeugen durch Bedienstete des Bundes;
 
 4.
 
-Verordnung vom 20. Dezember 197821 über Beiträge an armeetaugliche
+Verordnung vom 20. Dezember 197823 über Beiträge an armeetaugliche
 Motorfahrzeuge;
 
 5.
 
-Bundesratsbeschluss vom 29. November 194922 über die Abgabe von
+Bundesratsbeschluss vom 29. November 194924 über die Abgabe von
 Dienstmotorfahrzeugen;
 
 6.
 
-Verfügung des EMD vom 16. Januar 196723 über die Abgabe von Dienstmotorfahrzeugen.
+Verfügung des EMD vom 16. Januar 196725 über die Abgabe von Dienstmotorfahrzeugen.
 
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
+...26
 
-1. Verordnung vom 30. Dezember 195824 zum
-Verantwortlichkeitsgesetz
-Art. 5 Abs. 1
-...
-
-18
-19
 20
 21
 22
 23
 24
+25
+26
 
 [AS 1971 399, 1983 627 Art. 88 Ziff. 2, 1985 907, 1989 937, 1990 1838 Art. 8,
 1994 2211 Art. 63 Ziff. 2, 1998 1796 Art. 1 Ziff. 16, 1999 891]
@@ -761,90 +764,12 @@ Art. 5 Abs. 1
 [AS 1979 61, 1985 254, 1988 565, 1990 16]
 [AS 1949 1601, 1953 154 184, 1971 359]
 [AS 1967 86]
-SR 170.321. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+Die Änderungen können unter AS 2005 1167 konsultiert werden.
 
 11
 
 514.31
 
-Ausrüstung
-
-2. Verkehrsversicherungsverordnung vom 20. November 195925 (VVV)
-Art. 5 Abs. 1 Bst. b
-...
-Anhang 3 Buchstabe B
-...
-
-3. Verordnung vom 19. Juni 199526 über
-die technischen Anforderungen an Strassenfahrzeuge (VTS)
-Art. 29 Abs. 3
-...
-Art. 33 Abs. 5
-...
-
-4. Verkehrszulassungsverordnung vom 27. Oktober 197627 (VZV)
-Art. 63
-Aufgehoben
-Art. 64 Abs. 2 und 3
-2 Aufgehoben
-3 ...
-
-Art. 69
-...
-Art. 71 Abs. 1 Bst. a
-...
-Art. 84 Abs. 3
-...
-25
-26
-27
-
 12
-
-SR 741.31. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 741.41. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 741.51. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-Fahrzeuge des Bundes und ihre Führer und Führerinnen
-
-514.31
-
-Art. 151g28
-...
-
-5. Verordnung vom 25. November 199829 über die
-Personenbeförderungskonzession (VPK)
-Art. 25a
-...
-Art. 26 Abs. 1
-...
-Art. 27
-...
-Art. 31 Abs. 2
-...
-
-6. Trolleybus-Verordnung vom 6. Juli 195130
-Art. 15 Abs. 5
-...
-
-7. Chauffeurverordnung vom 19. Juni 199531
-Art. 4 Abs. 2 Bst. c
-...
-
-28
-29
-30
-31
-
-AS 2005 1587
-SR 744.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 744.211. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 822.221. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-
-13
-
-514.31
-
-14
 
 Ausrüstung
