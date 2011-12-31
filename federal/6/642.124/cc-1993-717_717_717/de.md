@@ -4,8 +4,8 @@ sr: "642.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/717_717_717"
 title: "Verordnung des EFD vom 10. Dezember 1992 über Fälligkeit und Verzinsung der direkten Bundessteuer"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20110101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ der direkten Bundessteuer
 
 642.124
 
-vom 10. Dezember 1992 (Stand am 1. Januar 2011)
+vom 10. Dezember 1992 (Stand am 1. Januar 2012)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 161–164 und 168 des Bundesgesetzes
@@ -148,7 +148,7 @@ Fälligkeit und Verzinsung der direkten Bundessteuer
 
 Anhang4
 (Art. 3 Abs. 2, 4 Abs. 3 und 5 Abs. 2)
-Für das Kalenderjahr 2011 gelten für den Verzugszins (Art. 3 Abs. 2), den Vergütungszins (Art. 4 Abs. 3) und den Rückerstattungszins (Art. 5 Abs. 2) die Prozentsätze gemäss nachstehender Tabelle5.
+Für das Kalenderjahr 2012 gelten für den Verzugszins (Art. 3 Abs. 2), den Vergütungszins (Art. 4 Abs. 3) und den Rückerstattungszins (Art. 5 Abs. 2) die Prozentsätze gemäss nachstehender Tabelle5.
 Gültig für
 
 Verzugs- und
@@ -159,20 +159,21 @@ Vergütungszins
 für Vorauszahlungen
 (in Prozenten)
 
-2011
-20106
-20097
-20088
-20079
-200610
-200511
-200412
-200313
-200214
-200115
-200016
-199917
+2012
+20116
+20107
+20098
+20089
+200710
+200611
+200512
+200413
+200314
+200215
+200116
+200017
 
+3,0
 3,5
 3,5
 4,0
@@ -185,8 +186,8 @@ für Vorauszahlungen
 4,0
 4,5
 4,0
-4,0
 
+1,0
 1,0
 1,0
 1,5
@@ -198,7 +199,6 @@ für Vorauszahlungen
 1,5
 1,5
 2,0
-1,5
 1,5
 
 4
@@ -218,22 +218,22 @@ für Vorauszahlungen
 17
 
 Eingefügt durch Ziff. I der V des EFD vom 29. Nov. 1994 (AS 1994 2786). Fassung
-gemäss Ziff. I der V des EFD vom 5. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5189).
+gemäss Ziff. I der V des EFD vom 29. Sept. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4545).
 Die Tabelle enthält pro memoria auch früher festgelegte, noch häufig zur Anwendung
 gelangende Zinssätze.
-Änderung vom 22. Sept. 2009 (AS 2009 5397)
-Änderung vom 18. Nov. 2008 (AS 2008 5735)
-Änderung vom 17. Sept. 2007 (AS 2007 4701)
-Änderung vom 9. Nov. 2006 (AS 2006 4661)
-Änderung vom 21. Okt. 2005 (AS 2005 5027)
-Änderung vom 2. Nov. 2004 (AS 2004 4621)
-Änderung vom 19. Nov. 2003 (AS 2003 4287)
-Änderung vom 19. Nov. 2002 (AS 2002 4055)
-Änderung vom 28. Nov. 2001 (AS 2001 3088)
-Änderung vom 27. Nov. 2000 (AS 2000 2862)
-Änderung vom 26. Nov. 1999 (AS 1999 3136)
-Änderung vom 3. Nov. 1998 (AS 1998 2724)
+Änderung vom 23. Nov. 2010, AS 2010 5189
+Änderung vom 22. Sept. 2009, AS 2009 5397
+Änderung vom 18. Nov. 2008, AS 2008 5735
+Änderung vom 17. Sept. 2007, AS 2007 4701
+Änderung vom 9. Nov. 2006, AS 2006 4661
+Änderung vom 21. Okt. 2005, AS 2005 5027
+Änderung vom 2. Nov. 2004, AS 2004 4621
+Änderung vom 19. Nov. 2003, AS 2003 4287
+Änderung vom 19. Nov. 2002, AS 2002 4055
+Änderung vom 28. Nov. 2001, AS 2001 3088
+Änderung vom 27. Nov. 2000, AS 2000 2862
+Änderung vom 26. Nov. 1999, AS 1999 3136
 
 3
 
