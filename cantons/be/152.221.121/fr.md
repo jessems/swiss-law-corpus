@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion"
 lang: "fr"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/127506/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/127511/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -592,8 +592,8 @@ l'aspect pharmaceutique de la prévention et de la promotion de la santé,
 
 b
 
-l’exécution des législations sur l’usage des produits thérapeutiques et sur les stupéfiants, pour autant qu’elle ne ressortisse p
-à d’autres institutions ou autorités, [Teneur du 3. 8. 2005]
+l'exécution des législations sur l'usage des produits thérapeutiques et sur les stupéfiants, pour autant qu'elle ne ressortisse p
+à d'autres institutions ou autorités, [Teneur du 3. 8. 2005]
 
 c
 
@@ -609,8 +609,8 @@ la surveillance des professions pharmaceutiques et des professions pharmaceutiqu
 
 f
 
-la surveillance des pharmacies, drogueries et autres établissements de fabrication et de vente de produits thérapeutiques,
-[Teneur du 3. 8. 2005]
+la surveillance des pharmacies, drogueries et autres établissements de fabrication et de vente de produits thérapeutiques, po
+autant qu'elle ne ressortisse pas à d'autres institutions ou autorités; [Teneur du 21. 9. 2011]
 
 g
 
@@ -885,3 +885,5 @@ ROB 09–18; en vigueur dès le 1. 1. 2009
 ROB 10–19; en vigueur dès le 1. 1. 2010
 1.6.2011 O
 ROB 11–56; en vigueur dès le 1. 7. 2011
+21.9.2011 O
+ROB 11–111 (art. 17); O cantonale sur les médicaments vétérinaires (OCMédV); en vigueur dès le 1. 1. 2012
