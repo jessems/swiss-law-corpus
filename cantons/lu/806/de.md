@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "806"
 title: "Verordnung über die anderen bewilligungspflichtigen Berufe im Gesundheitswesen und über die bewilligungspflichtigen Betriebe mit solchen Berufsleuten"
 lang: "de"
-version: "2011-02-01"
-source: "https://www.lexfind.ch/tolv/59028/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/59030/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11176"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 im Gesundheitswesen und über die
 bewilligungspflichtigen Betriebe mit solchen
 Berufsleuten
-vom 28. April 2009 * (Stand 1. Februar 2011)
+vom 28. April 2009* (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 16 Absatz 1, 17 Absatz 2, 20 Absätze 1c und 2, 21, 22 Absatz 1,
@@ -33,7 +33,9 @@ Geltungsbereich
 
 Die Verordnung
 a. bestimmt die nichtuniversitären, anderen Berufe im Gesundheitswesen gemäss § 36
-des Gesundheitsgesetzes vom 13. September 2005 2, die eine Berufsausübungsbewilligung gemäss § 16 Absatz 1 dieses Gesetzes benötigen, regelt die fachlichen Anforderungen für diese Berufsausübungsbewilligungen und legt die mit der Berufsausübung verbundenen besonderen Rechte und Pflichten fest,
+des Gesundheitsgesetzes vom 13. September 2005 2, die eine Berufsausübungsbewilligung gemäss § 16 Absatz 1 dieses Gesetzes benötigen, regelt die fachlichen
+Anforderungen für diese Berufsausübungsbewilligungen und legt die mit der
+Berufsausübung verbundenen besonderen Rechte und Pflichten fest,
 b. regelt die Einzelheiten für die Betriebe im Gesundheitswesen gemäss § 37 Absatz 1d
 des Gesundheitsgesetzes.
 
@@ -111,7 +113,7 @@ Nr. 806
 §5
 
 3
-Fortbildungspflich
+Fortbildungspflicht
 
 1
 
@@ -137,7 +139,8 @@ gemäss den ärztlichen Anordnungen behandelt werden.
 
 Aufzeichnungspflicht
 Über die berufliche Tätigkeit sind Aufzeichnungen zu machen. Diese müssen Angaben
-zur Person oder zum Tier und die Diagnose sowie den Zeitpunkt und die Art der Behandlung enthalten.
+zur Person oder zum Tier und die Diagnose sowie den Zeitpunkt und die Art der
+Behandlung enthalten.
 
 §9
 
@@ -198,8 +201,9 @@ n. Rettungssanitäter oder -sanitäterin.
 Die Dienststelle Gesundheit ist zuständig für alle Entscheide im Zusammenhang mit
 der Berufsausübungsbewilligung und allenfalls der Betriebsbewilligung sowie für die
 Publikation der erteilten Bewilligungen, der Entzüge oder des anderweitigen Erlöschens
-von Bewilligungen gemäss § 21 des Gesundheitsgesetzes. Vorbehalten bleibt die Betriebsbewilligung für Organisationen der Krankenpflege und der Hilfe zu Hause gemäss
-§ 36 Absatz 3.
+von Bewilligungen gemäss § 21 des Gesundheitsgesetzes. Vorbehalten bleibt die
+Betriebsbewilligung für Organisationen der Krankenpflege und der Hilfe zu Hause
+gemäss § 36 Absatz 3.
 
 § 12
 1
@@ -242,21 +246,20 @@ Bewilligungsvoraussetzungen
 Eine Bewilligung als Augenoptiker oder -optikerin erhält, wer
 a. den eidgenössische Fähigkeitsausweis als gelernter Augenoptiker oder als gelernte
 Augenoptikerin oder
-b. das Diplom der höheren Fachprüfung als diplomierter Augenoptiker oder diplomierte Augenoptikerin oder den eidgenössischen Fähigkeitsausweis als diplomierter Orthoptist HF oder als diplomierte Orthoptistin HF erworben hat.
+b. das Diplom der höheren Fachprüfung als diplomierter Augenoptiker oder diplomierte Augenoptikerin oder als Optometrist FH oder Optometristin FH erworben hat 11.
 2
-
 Ausländische Fähigkeitsausweise werden berücksichtigt, wenn sie vom Bundesamt für
 Berufsbildung und Technologie als gleichwertig anerkannt sind.
 
 § 14
 
 Tätigkeitsbereich
-
-1
-
 Die Bewilligung gemäss § 13 Absatz 1a berechtigt zum Verkauf und zur Anfertigung
 von Brillen und anderen Sehhilfen nach ärztlicher Verordnung oder aufgrund von optometrischen Messungen, die von einer dazu berechtigten Person vorgenommen wurden.
+1
+
 2
+
 Die Bewilligung gemäss § 13 Absatz 1b berechtigt zum Verkauf und zur Anfertigung
 von Brillen und anderen Sehhilfen, zur Durchführung von optometrischen Messungen
 sowie zur Anpassung und selbständigen Abgabe von Kontaktlinsen.
@@ -265,16 +268,20 @@ sowie zur Anpassung und selbständigen Abgabe von Kontaktlinsen.
 Die Bewilligungsinhaberinnen und -inhaber
 a. müssen Aufzeichnungen machen über die nach ärztlicher Verordnung oder eigener
 Brillenglasbestimmung angefertigten Brillen und Kontaktlinsen,
-b. müssen eine augenärztliche Untersuchung empfehlen, wenn sie krankhafte oder altersbedingte Augenveränderungen vermuten,
+b. müssen eine augenärztliche Untersuchung empfehlen, wenn sie krankhafte oder
+altersbedingte Augenveränderungen vermuten,
 c. müssen ärztliche Rezepte befolgen,
 d. dürfen keine Heilbehandlungen am Auge vornehmen,
 e. dürfen keine Arzneimittel abgeben; davon ausgenommen sind die Mittel, die üblicherweise bei der Anpassung von Kontaktlinsen abgegeben werden,
 f. dürfen ohne vorgängige augenärztliche Untersuchung keine erstmalige Anpassung
 von Kontaktlinsen und keine erstmalige Refraktionsbestimmung bei Personen unter
 16 Jahren vornehmen.
+
 10
+11
 
 Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).
+Fassung gemäss Änderung vom 9. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 398).
 
 6
 
@@ -311,14 +318,14 @@ Die Bewilligung berechtigt dazu,
 a. Zahnreinigungen und Zahnsteinentfernungen sowie lokale Fluoridierungen vorzunehmen,
 b. Patientinnen und Patienten über Mundhygiene und Prophylaxe zu beraten und anzuleiten,
 c. im Rahmen der Berufsausübung diejenigen Arzneimittel anzuwenden, die von der
-Dienststelle Gesundheit 11 bezeichnet werden.
+Dienststelle Gesundheit 12 bezeichnet werden.
 1
 
 2
 
-Dentalhygienische Leistungen, welche über den Tätigkeitsbereich von Absatz 1 hinausgehen, insbesondere paradontaltherapeutische Leistungen, dürfen vom Dentalhygieniker oder von der Dentalhygienikerin nur auf Verordnung eines zugelassenen Zahn-
-
-11
+Dentalhygienische Leistungen, welche über den Tätigkeitsbereich von Absatz 1
+hinausgehen, insbesondere paradontaltherapeutische Leistungen, dürfen vom Dentalhygieniker oder von der Dentalhygienikerin nur auf Verordnung eines zugelassenen
+12
 
 Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde in
 den §§ 17, 20, 22 und 43 die Bezeichnung «Kantonsapotheker oder Kantonsapothekerin» durch
@@ -328,9 +335,9 @@ Nr. 806
 
 7
 
-arztes oder einer zugelassenen Zahnärztin beziehungsweise eines zugelassenen Arztes
-oder einer zugelassenen Ärztin erbracht werden. Solche Leistungen dürfen nur so weit
-gehen, als diese Behandlungen keine zahnärztlichen Fachkenntnisse voraussetzen.
+Zahnarztes oder einer zugelassenen Zahnärztin beziehungsweise eines zugelassenen
+Arztes oder einer zugelassenen Ärztin erbracht werden. Solche Leistungen dürfen nur so
+weit gehen, als diese Behandlungen keine zahnärztlichen Fachkenntnisse voraussetzen.
 3
 
 Bei Verdacht auf Komplikationen oder auf Erkrankungen der Zähne oder der Mundhöhle ist ein Zahnarzt oder eine Zahnärztin beizuziehen oder der Patient oder die Patientin ist an eine solche Fachperson zu verweisen.
@@ -390,14 +397,16 @@ als diplomierte Hebamme HF oder einen vom Bundesamt für Berufsbildung und
 Technologie als gleichwertig anerkannten ausländischen Fähigkeitsausweis oder
 b. das Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule oder ein
 von dieser Stelle als gleichwertig anerkanntes Diplom erworben hat und
-c. eine zweijährige praktische Tätigkeit bei einem Entbindungshelfer oder einer Hebamme, der oder die nach der eidgenössischen Verordnung über die Krankenversicherung vom 27. Juni 1995 12 zugelassen ist, in der geburtshilflichen Abteilung eines
-Spitals oder in einer fachärztlichen Praxis unter der Leitung eines Entbindungshelfers oder einer Hebamme nachweist.
+c. eine zweijährige praktische Tätigkeit bei einem Entbindungshelfer oder einer
+Hebamme, der oder die nach der eidgenössischen Verordnung über die Krankenversicherung vom 27. Juni 1995 13 zugelassen ist, in der geburtshilflichen Abteilung
+eines Spitals oder in einer fachärztlichen Praxis unter der Leitung eines Entbindungshelfers oder einer Hebamme nachweist.
 1
 
 2
 
 Hebammen und Entbindungshelfern, die ihren Beruf während dreier Jahre nicht mehr
-ausgeübt haben, wird die selbständige Berufsausübung erst nach einer Fortbildung bewilligt, die von der Dienststelle Gesundheit 13 festgelegt wird.
+ausgeübt haben, wird die selbständige Berufsausübung erst nach einer Fortbildung
+bewilligt, die von der Dienststelle Gesundheit 14 festgelegt wird.
 3
 
 Die Dienststelle Gesundheit kann die Bewilligung auf die Betreuung während der
@@ -421,16 +430,16 @@ Dienststelle Gesundheit bezeichnet werden.
 Hebammen und Entbindungshelfer haben
 a. bei Komplikationen während der Schwangerschaft, der Geburt oder des Wochenbetts einen Arzt oder eine Ärztin beizuziehen,
 b. Patientinnen und Patienten in Notfällen in ein Spital einzuweisen,
-c. der Dienststelle Gesundheit jährlich die betreuten Geburten zu melden 14.
+c. der Dienststelle Gesundheit jährlich die betreuten Geburten zu melden 15.
 
-12
+13
 
 SR 832.102. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde in
 den §§ 21, 23 und 24 die Bezeichnung «Kantonsarzt oder Kantonsärztin» durch «Dienststelle Gesundheit» ersetzt.
-14
+15
 Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).
-13
+14
 
 Nr. 806
 
@@ -439,13 +448,14 @@ Nr. 806
 9
 Fortbildung
 
-Hebammen und Entbindungshelfer, die ihren Beruf fachlich selbständig ausüben, müssen die von der Dienststelle Gesundheit festgelegten periodischen Fortbildungskurse besuchen.
+Hebammen und Entbindungshelfer, die ihren Beruf fachlich selbständig ausüben, müssen die von der Dienststelle Gesundheit festgelegten periodischen Fortbildungskurse
+besuchen.
 
 § 24
 
 Befreiung vom Berufsgeheimnis
 
-Zuständig für die Befreiung der Hebammen und Entbindungshelfer vom Berufsgeheimnis im Sinn von Artikel 321 Ziffer 2 des Schweizerischen Strafgesetzbuches 15 ist die
+Zuständig für die Befreiung der Hebammen und Entbindungshelfer vom Berufsgeheimnis im Sinn von Artikel 321 Ziffer 2 des Schweizerischen Strafgesetzbuches 16 ist die
 Dienststelle Gesundheit.
 
 6. Ergotherapeut oder -therapeutin und Organisationen der Ergotherapie
@@ -461,13 +471,15 @@ diplomierte Ergotherapeutin HF oder einen vom Bundesamt für Berufsbildung und
 Technologie als gleichwertig anerkannten ausländischen Fähigkeitsausweis oder
 b. das Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule oder ein
 von dieser Stelle als gleichwertig anerkanntes Diplom erworben hat und
-c. eine zweijährige praktische Tätigkeit bei einem Ergotherapeuten oder einer Ergotherapeutin, der oder die nach der eidgenössischen Verordnung über die Krankenversicherung zugelassen ist, oder in einem Spital, einer Arztpraxis oder einer Organisation der Ergotherapie unter der Leitung eines Ergotherapeuten oder einer
+c. eine zweijährige praktische Tätigkeit bei einem Ergotherapeuten oder einer Ergotherapeutin, der oder die nach der eidgenössischen Verordnung über die Krankenversicherung zugelassen ist, oder in einem Spital, einer Arztpraxis oder einer
+Organisation der Ergotherapie unter der Leitung eines Ergotherapeuten oder einer
 Ergotherapeutin nachweist, welcher oder welche die Zulassungsvoraussetzungen der
 Verordnung über die Krankenversicherung erfüllt.
-
 2
 
-Organisationen der Ergotherapie erhalten eine Betriebsbewilligung, wenn sie durch eine Person geleitet werden, die eine Bewilligung gemäss Absatz 1 besitzt, über das Fachpersonal verfügen, das für die Erbringung der Leistungen notwendig ist, und entsprechend eingerichtet sind.
+Organisationen der Ergotherapie erhalten eine Betriebsbewilligung, wenn sie durch
+eine Person geleitet werden, die eine Bewilligung gemäss Absatz 1 besitzt, über das
+Fachpersonal verfügen, das für die Erbringung der Leistungen notwendig ist, und entsprechend eingerichtet sind.
 
 § 26
 
@@ -476,12 +488,13 @@ Tätigkeitsbereich
 1
 
 Die Bewilligung berechtigt zur Behandlung von Kranken, Verletzten oder Behinderten
-mit dem Ziel, deren körperliche oder geistige Selbständigkeit zu verbessern oder zu erhalten.
+mit dem Ziel, deren körperliche oder geistige Selbständigkeit zu verbessern oder zu
+erhalten.
 2
 
 Die Behandlung wird in der Regel nach ärztlicher Anordnung ausgeführt.
 
-15
+16
 
 SR 311.0
 
@@ -498,9 +511,9 @@ a. den eidgenössischen Fähigkeitsausweis als diplomierter Ernährungsberater H
 als diplomierte Ernährungsberaterin HF oder einen vom Bundesamt für Berufsbildung und Technologie als gleichwertig anerkannten ausländischen Fähigkeitsausweis oder
 b. das Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule oder ein
 von dieser Stelle als gleichwertig anerkanntes Diplom erworben hat und
-c. eine zweijährige praktische Tätigkeit bei einem Ernährungsberater oder einer Ernährungsberaterin, der oder die nach der eidgenössischen Verordnung über die Krankenversicherung zugelassen ist, oder in einem Spital, einer Arztpraxis oder einer anderen privaten oder öffentlichen Organisation unter der Leitung eines
-Ernährungsberaters oder einer Ernährungsberaterin nachweist, welcher oder welche
-die Zulassungsvoraussetzungen der Verordnung über die Krankenversicherung erfüllt.
+c. eine zweijährige praktische Tätigkeit bei einem Ernährungsberater oder einer Ernährungsberaterin, der oder die nach der eidgenössischen Verordnung über die Krankenversicherung zugelassen ist, oder in einem Spital, einer Arztpraxis oder einer
+anderen privaten oder öffentlichen Organisation unter der Leitung eines Ernährungsberaters oder einer Ernährungsberaterin nachweist, welcher oder welche die
+Zulassungsvoraussetzungen der Verordnung über die Krankenversicherung erfüllt.
 
 § 28
 
@@ -508,23 +521,13 @@ Tätigkeitsbereich
 
 Die Bewilligung berechtigt, nach ärztlicher Anordnung Patientinnen und Patienten mit
 Krankheiten gemäss Artikel 9b der eidgenössischen Verordnung über Leistungen in der
-obligatorischen Krankenpflegeversicherung vom 29. September 1995 16 zu beraten.
+obligatorischen Krankenpflegeversicherung vom 29. September 1995 17 zu beraten.
 
 8. Leiter oder Leiterin eines Laboratoriums
 § 29
-
 Bewilligungsvoraussetzungen und Tätigkeitsbereich
-
 Eine Bewilligung als Leiter oder Leiterin eines Laboratoriums für medizinischchemische, hämatologische, histologische, zytologische oder mikrobiologische Untersuchungen erhält, wer die Voraussetzungen der Artikel 53 und 54 der eidgenössischen
 Verordnung über die Krankenversicherung erfüllt.
-
-16
-
-SR 832.112.31
-
-Nr. 806
-
-11
 
 9. Logopäde oder Logopädin
 § 30
@@ -532,50 +535,58 @@ Nr. 806
 Bewilligungsvoraussetzungen
 Eine Bewilligung als Logopäde oder Logopädin erhält, wer die Voraussetzungen von
 Artikel 50 der eidgenössischen Verordnung über die Krankenversicherung erfüllt.
+17
+
+SR 832.112.31
+
+Nr. 806
 
 § 31
 
+11
 Tätigkeitsbereich
 
-Die Bewilligung berechtigt zur Behandlung von Störungen der sprachlichen Kommunikationsfähigkeit, insbesondere der gesprochenen und der geschriebenen Sprache, der Artikulation, der Stimme, des Schluckvorganges und des Redeflusses.
+Die Bewilligung berechtigt zur Behandlung von Störungen der sprachlichen Kommunikationsfähigkeit, insbesondere der gesprochenen und der geschriebenen Sprache, der
+Artikulation, der Stimme, des Schluckvorganges und des Redeflusses.
 
 10. Medizinischer Masseur oder medizinische Masseurin
 § 32
 
 Bewilligungsvoraussetzungen
-
 Eine Bewilligung als medizinischer Masseur oder als medizinische Masseurin erhält,
 wer
 a. das Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule für medizinische Massage oder ein von dieser Stelle als gleichwertig anerkanntes Diplom
 erworben hat und
-b. eine zweijährige praktische Tätigkeit unter der Leitung eines medizinischen Masseurs oder einer medizinischen Masseurin nachweist, welcher oder welche die Zulassungsvoraussetzungen dieser Verordnung erfüllt.
+b. eine zweijährige praktische Tätigkeit unter der Leitung eines medizinischen Masseurs oder einer medizinischen Masseurin nachweist, welcher oder welche die
+Zulassungsvoraussetzungen dieser Verordnung erfüllt.
 
 § 33
 
 Tätigkeitsbereich
 
-Die Bewilligung berechtigt dazu, passive physikalische Heilanwendungen durchzuführen, soweit die Behandlungsmethode keine ärztlichen, chiropraktorischen oder physiotherapeutischen Fachkenntnisse voraussetzt.
+Die Bewilligung berechtigt dazu, passive physikalische Heilanwendungen durchzuführen, soweit die Behandlungsmethode keine ärztlichen, chiropraktorischen oder
+physiotherapeutischen Fachkenntnisse voraussetzt.
 
 11. Osteopath oder Osteopathin
 § 34
-
 Bewilligungsvoraussetzungen
-
 Eine Bewilligung als Osteopath oder Osteopathin erhält, wer das interkantonale Diplom
 gemäss dem Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren für die interkantonale Prüfung von Osteopathinnen und
-Osteopathen in der Schweiz vom 23. November 2006 17 erworben hat.
-17
+Osteopathen in der Schweiz vom 23. November 2006 18 erworben hat.
+§ 35
+
+Tätigkeitsbereich
+
+Die Bewilligung berechtigt dazu, osteopathische Diagnosen zu stellen sowie Patientinnen und Patienten im Fachgebiet selbständig oder auf ärztliche Überweisung hin zu
+behandeln.
+
+18
 
 vgl. www.gdk-cds.ch in der Rubrik «Bildung»
 
 12
 
-§ 35
-
 Nr. 806
-Tätigkeitsbereich
-
-Die Bewilligung berechtigt dazu, osteopathische Diagnosen zu stellen sowie Patientinnen und Patienten im Fachgebiet selbständig oder auf ärztliche Überweisung hin zu behandeln.
 
 12. Pflegefachmann oder -fachfrau und Organisationen der
 Krankenpflege und der Hilfe zu Hause (Spitex)
@@ -586,7 +597,7 @@ Bewilligungsvoraussetzungen
 1
 
 Eine Bewilligung als Pflegefachmann oder -fachfrau erhält, wer
-a. einen nach dem Bundesgesetz über die Berufsbildung vom 13. September 2002 18
+a. einen nach dem Bundesgesetz über die Berufsbildung vom 13. September 2002 19
 anerkannten Fähigkeitsausweis, das Diplom einer vom Schweizerischen Roten
 Kreuz anerkannten Schule für Gesundheits- und Krankenpflege oder ein von dieser
 Stelle als gleichwertig anerkanntes Diplom erworben hat und
@@ -613,9 +624,13 @@ Krankenpflege erbracht wird.
 1
 
 Tätigkeitsbereich
+
 Die Pflegefachleute sorgen für die Gesundheits- und Krankenpflege zu Hause.
 
-18
+2
+Sie dürfen diagnostische und therapeutische Verrichtungen nur nach ärztlicher Anordnung ausführen.
+
+19
 
 SR 412.10
 
@@ -623,45 +638,51 @@ Nr. 806
 
 13
 
-2
-Sie dürfen diagnostische und therapeutische Verrichtungen nur nach ärztlicher Anordnung ausführen.
-
 13. Physiotherapeut oder -therapeutin
 § 38
 
 Bewilligungsvoraussetzungen
-
 Eine Bewilligung als Physiotherapeut oder -therapeutin erhält, wer
 a. den eidgenössischen Fähigkeitsausweis als diplomierter Physiotherapeut HF oder als
 diplomierte Physiotherapeutin HF oder einen vom Bundesamt für Berufsbildung und
 Technologie als gleichwertig anerkannten ausländischen Fähigkeitsausweis oder
 b. das Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule oder ein
 von dieser Stelle als gleichwertig anerkanntes Diplom erworben hat und
-c. eine zweijährige praktische Tätigkeit bei einem Physiotherapeuten oder einer Physiotherapeutin, der oder die nach der eidgenössischen Verordnung über die Krankenversicherung zugelassen ist, in einer physikalisch-therapeutischen Spezialabteilung
-eines Spitals oder in einer fachärztlichen Praxis unter der Leitung eines Physiotherapeuten oder einer Physiotherapeutin nachweist, welcher oder welche die Zulassungsvoraussetzungen der Verordnung über die Krankenversicherung erfüllt.
+c. eine zweijährige praktische Tätigkeit bei einem Physiotherapeuten oder einer
+Physiotherapeutin, der oder die nach der eidgenössischen Verordnung über die
+Krankenversicherung zugelassen ist, in einer physikalisch-therapeutischen Spezialabteilung eines Spitals oder in einer fachärztlichen Praxis unter der Leitung eines
+Physiotherapeuten oder einer Physiotherapeutin nachweist, welcher oder welche die
+Zulassungsvoraussetzungen der Verordnung über die Krankenversicherung erfüllt.
 
 § 39
 
 Tätigkeitsbereich
 
+1
+
 Die Bewilligung berechtigt dazu, Massnahmen gemäss Artikel 5 der eidgenössischen
 Verordnung über Leistungen in der obligatorischen Krankenpflegeversicherung durchzuführen.
+2
+Die Dienststelle Gesundheit kann Physiotherapeutinnen und -therapeuten mit den entsprechenden Fachkenntnissen die Anwendung der Dry-Needling-Methode bewilligen. 20
 
 14. Podologe oder Podologin
 § 40
-
 Bewilligungsvoraussetzungen
-
-Eine Bewilligung als Podologe oder Podologin erhält, wer den eidgenössischen Fähigkeitsausweis als diplomierter Podologe HF oder als diplomierte Podologin HF oder einen vom Bundesamt für Berufsbildung und Technologie als gleichwertig anerkannten
+Eine Bewilligung als Podologe oder Podologin erhält, wer den eidgenössischen Fähigkeitsausweis als diplomierter Podologe HF oder als diplomierte Podologin HF oder
+einen vom Bundesamt für Berufsbildung und Technologie als gleichwertig anerkannten
 ausländischen Fähigkeitsausweis erworben hat.
-
 § 41
-1
 
 Tätigkeitsbereich
 
+1
+
 Die Bewilligung berechtigt zu Arbeiten am Fuss, insbesondere an dessen Epidermis, an
-den Zehen und den Zehennägeln. Dabei können Massnahmen zum Schutz, zur Aufrechterhaltung und zur Verbesserung der Bewegungsfähigkeit der Patientinnen und Patienten durchgeführt werden.
+den Zehen und den Zehennägeln. Dabei können Massnahmen zum Schutz, zur Aufrechterhaltung und zur Verbesserung der Bewegungsfähigkeit der Patientinnen und
+Patienten durchgeführt werden.
+20
+
+Eingefügt durch Änderung vom 9. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 398).
 
 14
 
@@ -690,10 +711,11 @@ a. den eidgenössischen Fähigkeitsausweis als diplomierter Rettungssanitäter H
 als diplomierte Rettungssanitäterin HF oder einen vom Bundesamt für Berufsbildung und Technologie als gleichwertig anerkannten ausländischen Fähigkeitsausweis oder
 b. das Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule oder ein
 von dieser Stelle als gleichwertig anerkanntes Diplom erworben hat.
+
 2
 
-Rettungsorganisationen erhalten eine Betriebsbewilligung, wenn sie die Minimalanforderungen der Richtlinien des Interverbandes für Rettungswesen zur Anerkennung von
-Rettungsdiensten 19 erfüllen.
+Rettungsorganisationen erhalten eine Betriebsbewilligung, wenn sie die Minimalanforderungen der Richtlinien des Interverbandes für Rettungswesen zur Anerkennung
+von Rettungsdiensten 21 erfüllen.
 
 § 43
 Tätigkeitsbereich
@@ -708,7 +730,7 @@ Dienststelle Gesundheit bezeichnet werden.
 Bewilligungsvoraussetzungen
 
 Eine Bewilligung als Zahntechniker oder -technikerin erhält, wer
-19
+21
 
 vgl. www.ivr.ch
 
@@ -735,6 +757,7 @@ c. Herstellung von Kieferbruchschienen und Epithesen.
 
 Zahntechnische Arbeiten dürfen mit Ausnahme der Reparatur gebrochener Gebisse und
 des Ersatzes von herausgefallenen oder zerbrochenen Zähnen von Prothesen nur aufgrund einer zahnärztlichen Verordnung am Modell ausgeführt werden.
+
 3
 
 Arbeiten am Patienten oder an der Patientin, insbesondere das Abdrucknehmen für ein
@@ -746,8 +769,9 @@ III. Schlussbestimmungen
 § 46
 
 Strafbestimmungen
-Wer vorsätzlich oder fahrlässig die Bestimmungen der §§ 2–4, 6–8, 9 Absatz 1, 10 Absätze 1 und 2, 11, 14, 15, 17, 19, 20, 22, 26, 28, 29, 31, 33, 35, 37, 39, 41, 43 und 45
-übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft.
+Wer vorsätzlich oder fahrlässig die Bestimmungen der §§ 2–4, 6–8, 9 Absatz 1,
+10 Absätze 1 und 2, 11, 14, 15, 17, 19, 20, 22, 26, 28, 29, 31, 33, 35, 37, 39, 41, 43 und
+45 übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft.
 
 § 47
 
@@ -769,10 +793,11 @@ Nr. 806
 Aufhebung bisherigen Rechts
 
 Folgende Erlasse werden aufgehoben:
-a. Verordnung über die Berufe der Gesundheitspflege vom 17. Dezember 1985 20,
-b. Verordnung über die Ausübung des Berufes einer Dentalhygienikerin vom 27. Februar 1970 21,
+a. Verordnung über die Berufe der Gesundheitspflege vom 17. Dezember 1985 22,
+b. Verordnung über die Ausübung des Berufes einer Dentalhygienikerin vom
+27. Februar 1970 23,
 c. Verordnung über die Zuständigkeiten im Gesundheitswesen vom 9. Dezember
-2008 22.
+2008 24.
 
 § 49
 
@@ -785,9 +810,9 @@ Im Namen des Regierungsrates
 Der Präsident: Max Pfister
 Der Staatsschreiber: Markus Hodel
 
-20
-21
 22
+23
+24
 
 G 1985 203 (SRL Nr. 806)
 V XVII 840 (SRL Nr. 813)
