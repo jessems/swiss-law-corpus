@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "731.1.46"
 title: "Beschluss über den Kaminfegertarif"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/22851/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/22856/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5200"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Arrêté
 du 10 décembre 1996
 
 concernant le tarif de ramonage
-
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 12 novembre 1964 sur la police du feu et la protection contre
 les éléments naturels ;
@@ -55,13 +54,13 @@ Art. 1
 
 Champ d’application
 
-1
-
 Le présent tarif réglemente la rémunération de tous les travaux de
 nettoyage et de contrôle entrepris par le maître ramoneur conformément
 aux dispositions réglementaires.
 2 Il réglemente en outre le rémunération de toutes les autres prestations
 effectuées en relation avec les travaux de nettoyage et de contrôle.
+1
+
 Art. 2
 Méthode de nettoyage
 1 Le ramoneur applique la méthode de nettoyage qui, adaptée aux
@@ -73,8 +72,9 @@ Art. 3
 
 Rémunération des travaux de ramonage
 
-1 La rémunération des travaux de ramonage est calculée principalement
+1 La
 
+rémunération des travaux de ramonage est calculée principalement
 selon l’objet (taxe d’objet), secondairement d’après le temps effectif. A
 cela s’ajoutent la taxe de base prévue à l’article 4, certains frais spéciaux et
 les frais de vérification des cheminées conformément aux articles 11 et 12.
@@ -158,24 +158,23 @@ a) heures supplémentaires faites de 18 à 20 heures et de 6 à
 7 heures
 25 %
 b) travaux faits de nuit et le samedi (de 20 à 6 heures)
+
 50 %
+
 c) travaux faits le dimanche et les jours fériés
+
 100 %
 3
 
 Tarif de ramonage – A
 
-Art. 11
-
 731.1.46
 
+Art. 11
 Frais spéciaux
-
 1 Les frais relatifs aux produits courants utilisés pour le nettoyage sont
-
 inclus dans la taxe d’objet et le tarif selon le temps effectif.
 2 Les frais concernant l’utilisation du gaz, les produits de conservation et de
-
 nettoyage chimique ainsi que les enduits sont toutefois facturés en plus.
 Art. 12
 
@@ -185,11 +184,12 @@ Chaque canal de fumée doit être contrôlé par le maître ramoneur de
 cantonnement avant la mise en service. Les temps impartis sont les
 suivants:
 a) pour le premier canal
-55 minutes
 b) pour chaque canal supplémentaire dans le même
 bâtiment
-27 minutes
 Art. 13
+
+55 minutes
+27 minutes
 
 Voies de droit
 
@@ -218,7 +218,7 @@ Fr.
 
 Maître ramoneur, employés
 
-70.55
+74.10
 
 4
 
@@ -231,7 +231,7 @@ Tarif de ramonage – A
 Apprentis
 (uniquement pour le travail selon le temps effectif)
 
-26.25
+27.55
 
 B. Taxe de base
 La taxe de base correspond à seize minutes selon le salaire horaire du
@@ -246,84 +246,152 @@ temps effectif
 1.1
 Puissance
 kW
-jusqu’à
-30,1
-40,1
-50,1
-60,1
-70,1
-80,1
-90,1
-100,1
-150,1
-200,1
-250,1
-300,1
-350,1
-
-30
-40
-50
-60
-70
-80
-90
-100
-150
-200
-250
-300
-350
-400
 
 kcal/h
 (1kW = 860 kcal/h)
-jusqu’à
-25 801
-34 401
-43 001
-51 601
-60 201
-68 801
-77 401
-86 001
-129 001
-172 001
-215 001
-258 001
-301 001
-
-25 800
-34 400
-43 000
-51 600
-60 200
-68 800
-77 400
-86 000
-129 000
-172 000
-215 000
-258 000
-301 000
-344 000
 
 Temps
 imparti
 en minutes
+
+jusqu’à
+
+30
+
+jusqu’à
+
+25 800
+
 50
+
+30,1
+
+40
+
+25 801
+
+34 400
+
 60
+
+40,1
+
+50
+
+34 401
+
+43 000
+
 65
+
+50,1
+
+60
+
+43 001
+
+51 600
+
 70
+
+60,1
+
+70
+
+51 601
+
+60 200
+
 75
+
+70,1
+
 80
-85
+
+60 201
+
+68 800
+
+80
+
+80,1
+
 90
+
+68 801
+
+77 400
+
+85
+
+90,1
+
+100
+
+77 401
+
+86 000
+
+90
+
+100,1
+
+150
+
+86 001
+
+129 000
+
 110
+
+150,1
+
+200
+
+129 001
+
+172 000
+
 125
+
+200,1
+
+250
+
+172 001
+
+215 000
+
 140
+
+250,1
+
+300
+
+215 001
+
+258 000
+
 155
+
+300,1
+
+350
+
+258 001
+
+301 000
+
 170
+
+350,1
+
+400
+
+301 001
+
+344 000
+
 180
 5
 
@@ -333,71 +401,118 @@ Tarif de ramonage – A
 
 Puissance
 kW
-400,1
-450,1
-500,1
-600,1
-700,1
-800,1
-900,1
-
-450
-500
-600
-700
-800
-900
-1000
 
 kcal/h
 (1kW = 860 kcal/h)
-344 001
-387 001
-430 001
-516 001
-602 001
-688 001
-774 001
-
-387 000
-430 000
-516 000
-602 000
-688 000
-774 000
-860 000
 
 Temps
 imparti
 en minutes
+
+400,1
+
+450
+
+344 001
+
+387 000
+
 190
+
+450,1
+
+500
+
+387 001
+
+430 000
+
 200
+
+500,1
+
+600
+
+430 001
+
+516 000
+
 210
+
+600,1
+
+700
+
+516 001
+
+602 000
+
 220
+
+700,1
+
+800
+
+602 001
+
+688 000
+
 230
+
+800,1
+
+900
+
+688 001
+
+774 000
+
 240
+
+900,1
+
+1000
+
+774 001
+
+860 000
+
 250
 
 Pour les installations au-delà de 1000 kW: selon le temps effectif
 1.2. Majoration pour chicanes et éléments d’aide à la combustion
 – jusqu’à 5
 compris dans le temps imparti
-– à partir de 6
+–
+
+à partir de 6
+
 1/10 du temps imparti
+
 1.3. Nettoyage des installations de filtrage
 selon le temps effectif
 2. Cuisinières, poêles en faïence et fours à chauffage central avec trois
 carneaux
 – Jusqu’à 20 kW (17 200 kcal/h)
+–
+–
+–
+
 40 minutes
-– Dès 20,1 kW (17 201 kcal/h)
-50 minutes
-– Majoration pour chaque carneau supplémentaire
+
+Dès 20,1 kW (17 201 kcal/h)
+Majoration pour chaque carneau supplémentaire
 (deux carneaux de moins de 50 cm chacun
 représentent un carneau)
+
+50 minutes
+
+Majoration pour four à rôtir
+
 4 minutes
-– Majoration pour four à rôtir
+
 4 minutes
+
 3. Fourneaux, fourneaux à banc, fourneaux portatifs, fourneaux en
 faïence, fourneaux de bain, fours et installations similaires
 – Taxe d’objet avec un carneau
@@ -408,47 +523,80 @@ représentent un carneau)
 4 minutes
 6
 
+731.1.46
+
 Tarif de ramonage – A
 
 –
 
 Majoration par chapiteau
 
-4. Cuisinières à trous
-– Taxe d’objet avec trois trous de cuisson
-– Majoration pour chaque trou supplémentaire (sont
-considérés comme trous de cuisson le four, le bainmarie amovible ou fixe et les plaques de cuisson)
-– Majoration pour chauffe-eau et bouilleur intégrés
-5. Cuisinières à plaques
-– Jusqu’à une surface de cuisinière de 30 dm2
-– Majoration pour chaque tranche de 10 dm2
-supplémentaire
-– Majoration pour chauffe-eau et bouilleur intégrés
-– Majoration pour four à rôtir
-6. Fourneaux à mazout
-– Jusqu’à 10 kW (8600 kcal/h), 1 brûleur
-– Dès 10,1 kW (8601 kcal/h), 1 brûleur
-– Majoration pour le démontage et le montage du
-dispositif d’allumage électrique
-– Pulseur d’air nécessaire à la combustion
-
-731.1.46
 6 minutes
 
+4. Cuisinières à trous
+–
+–
+–
+
+Taxe d’objet avec trois trous de cuisson
+Majoration pour chaque trou supplémentaire (sont
+considérés comme trous de cuisson le four, le bainmarie amovible ou fixe et les plaques de cuisson)
+
 10 minutes
 
+Majoration pour chauffe-eau et bouilleur intégrés
+
 4 minutes
+
 4 minutes
+
+5. Cuisinières à plaques
+–
+–
+
+Jusqu’à une surface de cuisinière de 30 dm2
+Majoration pour chaque tranche de 10 dm2
+supplémentaire
 
 16 minutes
-4 minutes
-4 minutes
+
+–
+
+Majoration pour chauffe-eau et bouilleur intégrés
+
 4 minutes
 
+–
+
+Majoration pour four à rôtir
+
+4 minutes
+
+4 minutes
+
+6. Fourneaux à mazout
+–
+
+Jusqu’à 10 kW (8600 kcal/h), 1 brûleur
+
 20 minutes
+
+–
+–
+
+Dès 10,1 kW (8601 kcal/h), 1 brûleur
+Majoration pour le démontage et le montage du
+dispositif d’allumage électrique
+
 25 minutes
-5 minutes
+
+–
+
+Pulseur d’air nécessaire à la combustion
+
 10 minutes
+
+5 minutes
 
 7. Cheminées de salon, fumoirs, chambres-fumoirs et installations
 similaires
@@ -470,11 +618,15 @@ Tarif de ramonage – A
 
 8.1. Cheminées
 Jusqu’à 9,00 m de longueur
-9,01 m–15,00 m de longueur
-15,01 m de longueur et plus
 
 12 minutes
+
+9,01 m–15,00 m de longueur
+
 16 minutes
+
+15,01 m de longueur et plus
+
 20 minutes
 
 8.2. Cheminées pénétrables
@@ -484,15 +636,23 @@ selon le temps effectif
 8.3. Brûlage
 selon le temps effectif
 8.4.Tuyaux de raccordement
-6 minutes
 3,00 m–5,00 m de longueur
+
+6 minutes
+
 5,01 m–8,00 m de longueur
+
 10 minutes
+
 8,01 m de longueur et plus
+
 selon le temps effectif
+
 (pour le calcul, deux coudes constituent 1 m)
 9. Installations de chauffage à gaz
-– Installations et cheminées
+–
+
+Installations et cheminées
 
 selon le temps effectif
 
