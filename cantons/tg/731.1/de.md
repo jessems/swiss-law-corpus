@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "731.1"
 title: "Gesetz über die Energienutzung"
 lang: "de"
-version: "2011-02-06"
-source: "https://www.lexfind.ch/tolv/89196/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/89198/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18021"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ Hand
 
 2011.
 
-2/2011
+1/2012
 
 1
 
@@ -97,36 +97,37 @@ dieses Gesetzes dienen.
 2
 Dazu gehören insbesondere Massnahmen betreffend:
 1. sparsame und rationelle Energienutzung;
-2. Nutzung von erneuerbaren und umweltverträglich produzierten Energien sowie Abwärme;
+2. 1) Nutzung von erneuerbaren und umweltverträglich produzierten Energien, insbesondere Elektrizität aus Neuanlagen, welche Sonnenenergie, Biomasse, Geothermie und natur- und landschaftsverträglich gewonnene Wasserkraft verwenden;
+2a. 1)Nutzung von Abwärme;
 3. Information, Beratung, Planung und Marketing im Energiebereich;
-4. Aus- und Weiterbildung im Energiebereich, insbesondere von Fachleuten.
-1)3
-Die Ausrichtung von Beiträgen ist auf den Rahmen des bewilligten
-Budgetkredites beschränkt.
-1) Fassung gemäss G vom 10. September 2008 betreffend die Änderung des G
 
-über die Verwaltungsrechtspflege, in Kraft gesetzt auf den 1. Januar 2009.
+1) Fassung gemäss G vom 8. Dezember 2010, in Kraft gesetzt auf den 1. Januar
+
+2012.
 
 2
 
-2/2011
+1/2012
 
 Energienutzung - G
 
-§ 6a 1)
+731.1
+
+4.
+
+Aus- und Weiterbildung im Energiebereich, insbesondere von Fachleuten.
+1)3 Die Ausrichtung von Beiträgen ist auf den Rahmen des bewilligten
+Budgetkredites beschränkt.
+§ 6a 2)
 1
 Der Kanton errichtet einen Fonds zur Förderung erneuerbarer Energien
 und der Energieeffizienz.
-2
-Der Fonds wird durch allgemeine Staatsmittel geäufnet.
-3
-Der Grosse Rat legt den Staatsbeitrag im Voranschlag so fest, dass für
+3)2 Der Fonds wird durch Erträge aus Beteiligungen an Energiegesellschaften und allgemeine Staatsmittel geäufnet.
+3)3 Der Grosse Rat legt den Staatsbeitrag im Voranschlag so fest, dass für
 das Budgetjahr inklusive Fondsbestand eine kantonale Fördersumme von
-sieben bis zehn Millionen Franken zur Verfügung steht.
+zwölf bis zweiundzwangzig Millionen Franken zur Verfügung steht.
 4
 Das Departement erlässt ein Förderprogramm.
-
-731.1
 
 Energiefonds
 
@@ -150,12 +151,6 @@ Der Regierungsrat regelt die Berechnung des Standard-Wärmebedarfs
 und die Ausnahmen.
 1
 
-§ 9 2)
-1
-Neubauten und neue Gebäudegruppen mit zentraler Wärmeversorgung
-für fünf oder mehr Nutzungseinheiten sind mit den nötigen Geräten zur
-Erfassung des individuellen Wärmeverbrauchs für Heizung und Warmwasser auszurüsten.
-
 Bauten und
 Anlagen
 
@@ -163,25 +158,41 @@ Erweiterte
 Anforderungen
 an Neubauten
 
-Verbrauchsabhängige Heiz- und
-Warmwasserkostenabrechnung
+1) Fassung gemäss G vom 10. September 2008 betreffend die Änderung des G
 
-1) Fassung gemäss G vom 10. September 2008, in Kraft gesetzt auf den 1. Januar
+über die Verwaltungsrechtspflege, in Kraft gesetzt auf den 1. Januar 2009.
+
+2) Fassung gemäss G vom 10. September 2008, in Kraft gesetzt auf den 1. Januar
 
 2009.
 
-2) Fassung gemäss G vom 27. Oktober 2010, in Kraft gesetzt auf den 6. Februar
+3) Fassung gemäss G vom 8. Dezember 2010, in Kraft gesetzt auf den 1. Januar
 
-2011.
+2012.
 
-2/2011
+1/2012
 
 3
 
 731.1
 
+Verbrauchsabhängige Heiz- und
+Warmwasserkostenabrechnung
+
+Kühlung,
+Befeuchtung,
+Entfeuchtung
+
+Grenzwerte für
+den Elektrizitätsbedarf
+
 Energienutzung - G
 
+§ 9 1)
+1
+Neubauten und neue Gebäudegruppen mit zentraler Wärmeversorgung
+für fünf oder mehr Nutzungseinheiten sind mit den nötigen Geräten zur
+Erfassung des individuellen Wärmeverbrauchs für Heizung und Warmwasser auszurüsten.
 2
 Bestehende Bauten mit zentraler Wärmeversorgung für fünf oder mehr
 Nutzungseinheiten sind bei einer Gesamterneuerung des Heizungssystems
@@ -200,14 +211,6 @@ Der Regierungsrat regelt die Ausnahmen von der Ausrüstungs- und
 Abrechnungspflicht für Bauten und Gebäudegruppen mit geringer
 installierter Wärmeerzeugerleistung, hohem Anteil erneuerbarer Energie
 oder niedrigem spezifischen Energieverbrauch.
-
-Kühlung,
-Befeuchtung,
-Entfeuchtung
-
-Grenzwerte für
-den Elektrizitätsbedarf
-
 § 10 1)
 1
 Zur Kühlung, Befeuchtung oder Entfeuchtung von Räumen sind
@@ -228,7 +231,7 @@ Kälte einzuhalten.
 
 4
 
-2/2011
+1/2012
 
 Energienutzung - G
 
@@ -290,7 +293,7 @@ Elektrizitätserzeugungsanlagen
 
 2011.
 
-2/2011
+1/2012
 
 5
 
@@ -346,7 +349,7 @@ bei einer Verpflichtung mehrerer Politischer Gemeinden eines zusammenhängenden 
 
 6
 
-2/2011
+1/2012
 
 Energienutzung - G
 
@@ -401,7 +404,7 @@ Strafbestimmung
 
 1) 700
 
-2/2011
+1/2012
 
 7
 
@@ -437,4 +440,4 @@ Zeitpunkt in Kraft.
 
 8
 
-2/2011
+1/2012
