@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.21"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2011-03-01"
-source: "https://zh.odat.ch/cc/413.21-072.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/413.21-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21983"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -127,6 +127,18 @@ Der Bildungsrat ist abschliessend zuständig für:
 
 <sup>2</sup> Die Lehrperson kann bei Bedarf zur Mithilfe bei der Ausbildung von Mittelschullehrkräften beigezogen werden.
 
+###### § 11a[^6] Entzug des Lehrdiploms
+
+<sup>1</sup> Die für das Bildungswesen zuständige Direktion kann ein im Kanton Zürich verliehenes Lehrdiplom entziehen, wenn eine Lehrperson ihre Berufspflichten wiederholt oder schwer verletzt hat oder wenn ihre Vertrauenswürdigkeit in anderer Weise schwer beeinträchtigt erscheint, insbesondere wegen Verurteilung zu einer Freiheits- oder Geldstrafe infolge eines Verbrechens oder Vergehens.
+
+<sup>2</sup> Bei einer Verurteilung infolge eines Verbrechens oder Vergehens gegen die sexuelle Integrität von Kindern oder Abhängigen erfolgt der Entzug des Lehrdiploms zwingend.
+
+<sup>3</sup> Einer Lehrperson mit einem anderen anerkannten Lehrdiplom wird unter den Voraussetzungen von Abs. 1 und 2 die Unterrichtsberechtigung im Kanton Zürich verweigert oder entzogen.
+
+<sup>4</sup> Die Massnahmen gemäss Abs. 1–3 können befristet oder unbefristet angeordnet werden. Befristete Massnahmen können mit Auflagen wie Supervision, Therapie, Begutachtung oder Verhaltensanweisungen verbunden werden.
+
+<sup>5</sup> Die Direktion meldet die Verweigerung oder den Entzug der Unterrichtsberechtigung der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren und jener Instanz, die das Lehrdiplom ausstellte. Den Entzug des Lehrdiploms meldet sie der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren.
+
 ###### § 12 Weiterbildung
 
 <sup>1</sup> Die Lehrperson ist verpflichtet, sich weiterzubilden. Eine mit der Weiterbildung verbundene Beurlaubung vom Unterricht hat die Interessen der Schule zu wahren.
@@ -209,7 +221,7 @@ Die Schülerinnen und Schüler können grundsätzlich nach freier Wahl an eine S
 
 <sup>1</sup> Der Bildungsrat erlässt auf Antrag der Schulkommission den Lehrplan, welcher die Ziele und die Stundentafel der obligatorischen Fächer festlegt.
 
-<sup>2</sup> Im Lehrplan für das 10. oder 11. Schuljahr ist eine Grundausbildung in Ernährungs- und Gesundheitslehre, Kochen, Haushaltführung, Werken und Nähen in Form eines dreiwöchigen Internatskurses vorzusehen.[^6]
+<sup>2</sup> Im Lehrplan für das 10. oder 11. Schuljahr ist eine Grundausbildung in Ernährungs- und Gesundheitslehre, Kochen, Haushaltführung, Werken und Nähen in Form eines dreiwöchigen Internatskurses vorzusehen.[^7]
 
 <sup>3</sup> Das Freifachangebot wird von der Schulleitung bestimmt.
 
@@ -225,7 +237,7 @@ Einzelne Aufgaben erledigen die Schulen gemeinsam, wenn dadurch die Qualität de
 
 <sup>2</sup> Die Schulleiterkonferenz fördert die Zusammenarbeit zwischen den Mittelschulen und übernimmt Koordinationsaufgaben.
 
-###### § 30a[^7] Mitwirkung der Lehrerschaft
+###### § 30a[^8] Mitwirkung der Lehrerschaft
 
 <sup>1</sup> Die an einer Mittelschule unterrichtenden Lehrpersonen bilden die Lehrpersonenkonferenz der Mittelschulen. Diese führt höchstens zwei Versammlungen jährlich während der Unterrichtszeit durch.
 
@@ -242,9 +254,9 @@ Einzelne Aufgaben erledigen die Schulen gemeinsam, wenn dadurch die Qualität de
 
 <sup>1</sup> Der Betrieb der kantonalen Mittelschulen wird leistungsbezogen finanziert. Die Aufwendungen für Neu-, Um- und Erweiterungsbauten sowie für den Erneuerungsunterhalt werden gesondert finanziert.
 
-<sup>2</sup> Für im Kanton Zürich wohnhafte Schülerinnen und Schüler, welche die 1. und 2. Klasse einer kantonalen Mittelschule im Anschluss an die 6. Klasse der Primarschule absolvieren, leisten die Gemeinden einen Beitrag an die Ausbildungskosten. Der Beitrag ist für die Schülerinnen und Schüler geschuldet, deren Zahl 5 Prozent der Gesamtzahl der in einer Gemeinde wohnhaften Schülerinnen und Schüler des 7. und 8. Schuljahres übersteigt.[^8]
+<sup>2</sup> Für im Kanton Zürich wohnhafte Schülerinnen und Schüler, welche die 1. und 2. Klasse einer kantonalen Mittelschule im Anschluss an die 6. Klasse der Primarschule absolvieren, leisten die Gemeinden einen Beitrag an die Ausbildungskosten. Der Beitrag ist für die Schülerinnen und Schüler geschuldet, deren Zahl 5 Prozent der Gesamtzahl der in einer Gemeinde wohnhaften Schülerinnen und Schüler des 7. und 8. Schuljahres übersteigt.[^9]
 
-<sup>3</sup> Die Beiträge sollen mittelfristig die Hälfte der Kosten für die Schülerinnen und Schüler der 1. und 2. Klasse der kantonalen Mittelschulen decken.[^8]
+<sup>3</sup> Die Beiträge sollen mittelfristig die Hälfte der Kosten für die Schülerinnen und Schüler der 1. und 2. Klasse der kantonalen Mittelschulen decken.[^9]
 
 ###### § 32 Benutzungsgebühren
 
@@ -282,7 +294,7 @@ Die Errichtung und Führung nichtstaatlicher Mittelschulen bedarf der Bewilligun
 
 <sup>3</sup> Die Anerkennung kann mit Bedingungen und Auflagen verbunden werden. Sie kann befristet und geänderten Gegebenheiten angepasst oder entzogen werden, sofern die Voraussetzungen nicht mehr erfüllt sind.
 
-###### § 37[^9] Finanzielle Leistungen
+###### § 37[^10] Finanzielle Leistungen
 
 <sup>1</sup> Der Kanton kann an nichtstaatliche Mittelschulen mit schweizerisch anerkannten Abschlüssen für Schülerinnen und Schüler mit Wohnsitz im Kanton Zürich pauschale Subventionen bis höchstens zu einem Drittel der Kosten für Schülerinnen und Schüler an staatlichen Schulen ausrichten. Voraussetzung ist, dass sie die Vorgaben für die staatlichen Mittelschulen einhalten und dass ihr Angebot im Interesse des Kantons liegt.
 
@@ -290,13 +302,17 @@ Die Errichtung und Führung nichtstaatlicher Mittelschulen bedarf der Bewilligun
 
 <sup>3</sup> Die für das Bildungswesen zuständige Direktion verfügt die Höhe der Subvention und legt die Auflagen fest. Sie erhält Einblick in die Rechnungsführung dieser Schulen und kann Richtlinien über die Kostenrechnung erlassen.
 
-###### § 38[^9] Aufsicht
+###### § 38[^10] Aufsicht
 
 Nichtstaatliche Mittelschulen, die kantonal anerkannte Ausbildungsabschlüsse anbieten, unterstehen der Aufsicht des Kantons.
 
+###### § 38a[^6] Entzug des Lehrdiploms
+
+Die Regelung gemäss § 11 a über den Entzug des Lehrdiploms und die Unterrichtsberechtigung gilt auch für Lehrpersonen an nichtstaatlichen Mittelschulen, die über eine Bewilligung gemäss § 35 verfügen oder deren Ausbildungsabschlüsse gemäss § 36 anerkannt werden.
+
 # 4. Teil: Rechtspflege
 
-###### § 39[^10] Rechtspflege
+###### § 39[^11] Rechtspflege
 
 <sup>1</sup> Entscheide der Schulorgane kantonaler Mittelschulen unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes dem Rekurs an die für das Bildungswesen zuständige Direktion.
 
@@ -323,10 +339,10 @@ Mit Inkrafttreten dieses Gesetzes werden folgende Gesetze aufgehoben:
 
 Die nachfolgenden Gesetze werden wie folgt geändert:
 
-- a. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^11]
-- b. Das Unterrichtsgesetz vom 23. Dezember 1859: . . .[^11]
+- a. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^12]
+- b. Das Unterrichtsgesetz vom 23. Dezember 1859: . . .[^12]
 
-###### § 43[^8] Übergangsbestimmung
+###### § 43[^9] Übergangsbestimmung
 
 Die Beiträge gemäss § 31 Abs. 3 werden bis Ende 2004 zur Hälfte erhoben.
 
@@ -335,9 +351,10 @@ Die Beiträge gemäss § 31 Abs. 3 werden bis Ende 2004 zur Hälfte erhoben.
 [^3]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Juli 2003 (OS 58, 153).
 [^4]: Aufgehoben durch Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Juli 2003 (OS 58, 153).
 [^5]: LS 413.211.
-[^6]: Eingefügt durch G vom 2. Juli 2007 (OS 66, 122; ABl 2005, 1389). In Kraft seit 1. März 2011.
-[^7]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 21. August 2006 (OS 61, 219).
-[^8]: Eingefügt durch G vom 24. März 2003 (OS 58, 155; ABl 2002, 1095). In Kraft seit 1. Januar 2004 (OS 58, 373).
-[^9]: In Kraft seit 1. Januar 2004 (OS 58, 373).
-[^10]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Januar 2004 (OS 58, 271).
-[^11]: Text siehe OS 55, 432.
+[^6]: Eingefügt durch G über die Administrativmassnahmen bei Lehrpersonen an der Volksschule und an den Mittel- und Berufsfachschulen vom 16. Mai 2011 (OS 66, 586; ABl 2010, 2980). In Kraft seit 1. Januar 2012.
+[^7]: Eingefügt durch G vom 2. Juli 2007 (OS 66, 122; ABl 2005, 1389). In Kraft seit 1. März 2011.
+[^8]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 21. August 2006 (OS 61, 219).
+[^9]: Eingefügt durch G vom 24. März 2003 (OS 58, 155; ABl 2002, 1095). In Kraft seit 1. Januar 2004 (OS 58, 373).
+[^10]: In Kraft seit 1. Januar 2004 (OS 58, 373).
+[^11]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Januar 2004 (OS 58, 271).
+[^12]: Text siehe OS 55, 432.
