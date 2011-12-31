@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 06"
 title: "Loi sur le réseau de soins et le maintien à domicile"
 lang: "fr"
-version: "2011-02-08"
-source: "https://www.lexfind.ch/tolv/179672/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/179673/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31845"
 format: "pdf"
 ---
@@ -97,8 +97,8 @@ Art. 12 Communication
 
 autorisée, avec le consentement du bénéficiaire, entre les différents partenaires publics et/ou privés lorsqu'elles sont nécessaires à l'accomplissement des tâches prévues par la
 présente loi.
-2 L'autorité compétente en matière d'orientation peut obtenir, y compris par voie électronique, d'autres institutions publiques ou privées les données personnelles nécessaires à
-l'évaluation des ressources des bénéficiaires, et ce de manière à permettre une orientation adéquate.
+2 L'institution compétente en matière d'orientation peut obtenir, y compris par voie électronique, d'autres institutions publiques ou privées les données personnelles nécessaires à
+l'évaluation des ressources des bénéficiaires, et ce de manière à permettre une orientation adéquate.(3)
 
 Titre IV Maintien à domicile
 Chapitre I Dispositions générales
@@ -122,7 +122,7 @@ Art. 16 Lieux d'intervention
 Les prestations favorisant le maintien à domicile s'effectuent :
 a) en priorité au domicile des personnes ainsi qu'au cabinet médical du médecin traitant;
 b) dans les services de soins ambulatoires, publics et privés;
-c) dans les centres de maintien à domicile de la fondation de droit privé des services d'aide et de soins à domicile (FSASD);
+c) dans les centres de maintien à domicile de l'Institution de maintien, d'aide et de soins à domicile, et dans leurs antennes; (3)
 d) dans les structures intermédiaires.
 
 Chapitre II Organisation d'aide et de soins à domicile
@@ -209,7 +209,12 @@ Entrée en vigueur
 06.07.2010
 08.02.2011
 
+18.03.2011
+
+01.01.2012
+
 Modifications :
 1. n. : 28/2
 2. n. : (d. : 14/b-c >> 14/c-d) 14/b;
 n.t. : 22 phr. 1, 22/c, 22/d, 22/g, 23
+3. n.t. : 12/2, 16/c
