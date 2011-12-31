@@ -1,17 +1,17 @@
 ---
 jurisdiction: "NW"
 number: "741.32"
-title: "Verordnung zur Begrenzung der anrechenbaren Pflegeheimkosten im Bereich der Ergänzungsleistungen für das Jahr 2011"
+title: "Verordnung zur Begrenzung der anrechenbaren Pflegeheimkosten im Bereich der Ergänzungsleistungen für das Jahr 2012"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/69102/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/69103/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13504"
 format: "pdf"
 ---
 
 741.32 Verordnung zur Begrenzung der anrechenbaren Pflegeheimkosten im Bereich
-der Ergänzungsleistungen für das Jahr 2011
-vom 21. Dezember 2010 1
+der Ergänzungsleistungen für das Jahr 2012
+vom 20. Dezember 2011 1
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Anwendung von Art. 4 Ziff. 2a des Einführungsgesetzes zum
 Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen und Invalidenversicherung
@@ -29,12 +29,11 @@ begrenzt.
 
 Inkrafttreten
 
-Diese Verordnung tritt rückwirkend unter Vorbehalt der Genehmigung durch den Bund 4 auf den 1. Januar 2011 in
-Kraft.
+Diese Verordnung tritt rückwirkend unter Vorbehalt der Genehmigung durch den Bund auf den 1. Januar 2012 in Kraft.
 Endnoten
 1
 
-A 2011, 2
+A 2012, 8; vom Bund genehmigt am 25. April 2012
 
 2
 
@@ -43,7 +42,3 @@ NG 741.3
 3
 
 SR 831.30
-
-4
-
-vom Bund genehmigt am 26. Januar 2011
