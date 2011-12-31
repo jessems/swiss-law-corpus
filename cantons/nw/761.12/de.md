@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "761.12"
 title: "Vollziehungsverordnung zum Sozialhilfegesetz betreffend die Leistung von Investitionsbeiträgen an Heime"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/63986/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/63988/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12229"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ Grundsatz 7
 
 1 Diese Verordnung regelt die Leistung von Investitionsbeiträgen beziehungsweise bedingt rückzahlbaren, zinslosen
 
-Darlehen (Art. 58-64 Sozialhilfegesetz) 8 an folgende Heime und Anstalten im Kanton, die dem Vollzug der
+Darlehen (Art. 58–64 Sozialhilfegesetz) 8 an folgende Heime und Anstalten im Kanton, die dem Vollzug der
 Sozialhilfegesetzgebung dienen:
 1.
 
@@ -87,7 +87,7 @@ einzureichen.
 
 Beitragszusicherung 7
 
-Investitionsbeiträge gemäss Art. 58-60 des Sozialhilfegesetzes 8 werden durch den Regierungsrat zugesichert.
+Investitionsbeiträge gemäss Art. 58–60 des Sozialhilfegesetzes 8 werden durch den Regierungsrat zugesichert.
 § 5
 
 Baubeginn
@@ -125,7 +125,7 @@ Kostenpauschale
 
 1 Die Kostenpauschale je Pflegebett für die im Sinne von Art. 92 des Sozialhilfegesetzes 2 notwendigen
 
-Investitionskosten (Baukosten inklusive Einrichtung) beträgt Fr. 300 000.–. 5
+Investitionskosten (Baukosten inklusive Einrichtung) beträgt Fr. 300'000.–. 5
 2 Die Kostenpauschale je Pflegebett beinhaltet anteilmässig die Kosten der erforderlichen Betriebsräume und
 Betriebseinrichtungen.
 3 Die Kostenpauschale je Pflegebett basiert auf dem Stand des Zürcher Baukostenindexes von 113,5 Punkten (Basis
@@ -214,18 +214,13 @@ volle Übernahme persönlicher Angelegenheiten;
 
 intensive Einzelbetreuung bezüglich der Alltagsgestaltung.
 
-2 Darlehen werden gewährt, wenn für die Erbringung der Hilfeleistungen gemäss Abs. 1 zusätzlich zur ordentlichen
-Pensionstaxe für Zusatzleistungen im Betrage von mindestens Fr. 600.– je Monat Rechnung gestellt wird.
+2 Darlehen an die Heime werden für Heimbewohnerinnen und -bewohner mit Wohnsitz in Nidwalden gewährt, die
+mindestens in die unterste Pflegebedarfsstufe gemäss Art. 7a Abs. 3 lit. a der Krankenpflege-Leistungsverordnung (KLV)
+10 eingestuft sind. 9
 
 § 15
 
-Anpassung an die Teuerung
-
-1 Der monatliche Mindestbetrag gemäss § 14 beruht auf dem Landesindex der Konsumentenpreise von 120,2 Punkten
-(Stand Ende Dezember 1982 = 100 Punkte).
-2 Verändert sich dieser Index, erfolgt aufgrund des Indexstandes vom 30. November für das folgende Jahr eine
-Anpassung, wobei ein Indexpunkt 0,83 Prozent Zulage oder Abbau zur Folge hat; der monatliche Mindesbetrag
-gemäss § 14 wird jeweils auf die nächsten zehn Franken aufgerundet.
+… 9
 
 § 16
 
@@ -236,10 +231,10 @@ Darlehensberechnung 7
 Kostenpauschale x 0,4 x Anzahl beanspruchte Betten
 2 Die Anzahl der von pflegebedürftigen Personen beanspruchten Betten richtet sich nach der effektiven Belegung
 jedes Heimes im Vorjahr. Betten, für die der Kanton einen Investitionsbeitrag ausgerichtet hat, werden nicht
-berücksichtigt. Die Zahl der Betten werden nach folgender Formel berechnet:
+berücksichtigt. Die Zahl der Betten wird nach folgender Formel berechnet:
 
 Anzahl berechtigte Pflegetage des Vorjahres
-––––––––––––––––––––––––––––––––––––
+–––––––––––––––––––––––––––––––––––––
 365 Tage
 3 Bei der sich ergebenden Zahl werden nach dem Komma nur die ersten zwei Stellen berücksichtigt.
 4 Die Kostenpauschale je Pflegebett (§ 8) ist unter Berücksichtigung des Baukostenindexes festzulegen; massgebend
@@ -249,11 +244,11 @@ ist der drittletzte Stand des Zürcher Baukostenindexes vor der Betriebseröffnu
 Amortisationssatz je Jahr wird je Heim individuell nach folgender Formel berechnet:
 
 100
-––––––––––––––––––––––––––––––––––––––––
+–––––––––––––––––––––––––––––––––––––––––
 50 Jahre ./. Anzahl berücksichtigte Jahre bis 2007
 6 Sofern die Zahl der von den pflegebedürftigen Personen beanspruchten Betten ändert, erfolgt zu Beginn des
 darauffolgenden Kalenderjahres eine Erhöhung oder eine teilweise Rückzahlung der Darlehen. Die Berechnung erfolgt
-gemäss § 16 Absatz 1-4.
+gemäss § 16 Absatz 1–4.
 
 § 17
 
@@ -267,14 +262,13 @@ Auskünfte, insbesondere Einblick in die Buchführung und Belege z u verlangen.
 Darlehensbetrag anweisen.
 
 IV.
-
-SCHLUSSBESTIMMUNG
-
 § 18
 
+SCHLUSSBESTIMMUNG
 Rechtskraft
 
 1 Diese Verordnung untersteht dem fakultativen Referendum; sie ist im Amtsblatt zu veröffentlichen.
+
 2 Sie tritt gemäss Art. 46 des Organisationsgesetzes 4 auf den 1. Januar 1992 in Kraft und ist in die
 
 Gesetzessammlung aufzunehmen.
@@ -310,3 +304,11 @@ Fassung gemäss Landratsbeschluss vom 19. September 2007, A 2007, 1541; in Kraft
 8
 
 NG 761.1: Sozialhilfegesetz vom 29. Januar 1997
+
+9
+
+Fassung gemäss Landratsbeschluss vom 8. Februar 2012, A 2012, 265, 996; in Kraft seit 1. Januar 2012
+
+10
+
+SR 832.112.31
