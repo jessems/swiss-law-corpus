@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "70.1125"
 title: "REGLEMENT über die Berufsmaturitätsschule"
 lang: "de"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/87725/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/87726/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17790"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 70.1125
 REGLEMENT
 über die Berufsmaturitätsschule
-(vom 3. März 2009 1 ; Stand am 1. April 2009)
+(vom 3. März 2009 1 ; Stand am 1. Januar 2012)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 23 Absatz 2 der Verordnung vom 20. Dezember 2006
@@ -179,8 +179,8 @@ Prüfungsfreie Aufnahme
 
 1 Prüfungsfrei ins lehrbegleitende Modell wird aufgenommen, wer im Durch-
 
-schnitt der Promotionsfächer im 5. Semester der Oberstufe eine 5,0 erreicht
-und in allen Fächern die höchste Niveaustufe besucht hat.
+schnitt der Fächer Deutsch, Französisch, Englisch und Mathematik im
+5. Semester der Oberstufe eine 5,0 erreicht und in allen Fächern die höchste Niveaustufe besucht hat. Massgebend für die Berechnung des Durchschnitts sind die Noten im Zeugnis. 6
 2 Die Schulkommission kann in Einzelfällen die prüfungsfreie Aufnahme ins
 Vollzeitmodell bewilligen, wenn die Bewerberin oder der Bewerber aufgrund
 der Leistungen in einer vorher absolvierten Ausbildung den Anforderungen
@@ -206,7 +206,7 @@ Artikel 16
 
 Unterrichtsfächer
 
-Die Schulkommission bestimmt im Rahmen der Berufsmaturitätsverordnung 6 die Unterrichtsfächer.
+Die Schulkommission bestimmt im Rahmen der Berufsmaturitätsverordnung 7 die Unterrichtsfächer.
 Artikel 17
 
 Dispensation vom Unterricht
@@ -214,6 +214,18 @@ Dispensation vom Unterricht
 Wer in einem Fach über die Kenntnisse gemäss Rahmenlehrplan verfügt,
 kann durch den Rektor oder die Rektorin vom Unterricht in diesem Fach
 dispensiert werden.
+
+___________
+6
+
+Fassung gemäss RRB vom 1. März 2011, in Kraft gesetzt auf den 1. Januar 2012 (AB
+vom 11. März 2011).
+7
+SR 412.103.1
+
+4
+
+70.1125
 6. Abschnitt:
 
 Promotion
@@ -221,20 +233,8 @@ Promotion
 Artikel 18
 1 Die
 
-Promotion richtet sich nach Artikel 14 der Berufsmaturitätsverordnung 7 .
-
-___________
-6
-7
-
-SR 412.103.1
-SR 412.103.1
-
-4
-
-70.1125
+Promotion richtet sich nach Artikel 14 der Berufsmaturitätsverordnung 8 .
 2 Die Klassenkonferenzen entscheiden aufgrund des Zeugnisses über die
-
 Promotion.
 7. Abschnitt:
 
@@ -244,9 +244,9 @@ Artikel 19
 
 Zulassung
 
-1 Zur
+1 Zur Berufsmaturitätsprüfung wird zugelassen, wer die Berufsmaturitätss-
 
-Berufsmaturitätsprüfung wird zugelassen, wer die Berufsmaturitätsschule besucht hat und die Promotion ins letzte Semester gemäss Artikel 18
+chule besucht hat und die Promotion ins letzte Semester gemäss Artikel 18
 dieses Reglements erfüllt.
 2 Für die Vollzeitausbildung hat die provisorische Promotion ins zweite Semester keine Auswirkungen auf die Zulassung zur Berufsmaturitätsprüfung.
 Artikel 20
@@ -258,7 +258,7 @@ Artikel 21
 
 Prüfungsfächer
 
-Die Schulkommission legt im Rahmen der Berufsmaturitätsverordnung 8 die
+Die Schulkommission legt im Rahmen der Berufsmaturitätsverordnung 9 die
 Prüfungsfächer fest.
 Artikel 22
 
@@ -278,16 +278,18 @@ Schulkommission legt den Zeitpunkt fest.
 2 Im Falle der lehrbegleitenden Ausbildung können drei Prüfungsfächer am
 
 Ende des vierten Semesters abgeschlossen werden. Die Prüfungsfächer
-werden bei Beginn des Studienganges durch die Schulkommission festgelegt.
-3 Im Rahmen der Rahmenlehrpläne kann die Prüfung mündlich oder schriftlich erfolgen. Die Schulkommission legt auf Antrag der Berufsmaturitätskonferenz die Prüfungsart und die Dauer der einzelnen Prüfungen fest.
 ___________
 8
+9
 
+SR 412.103.1
 SR 412.103.1
 
 5
 
 70.1125
+werden bei Beginn des Studienganges durch die Schulkommission festgelegt.
+3 Im Rahmen der Rahmenlehrpläne kann die Prüfung mündlich oder schriftlich erfolgen. Die Schulkommission legt auf Antrag der Berufsmaturitätskonferenz die Prüfungsart und die Dauer der einzelnen Prüfungen fest.
 Artikel 24
 
 Vorbereitung und Durchführung der Prüfungen
@@ -326,32 +328,23 @@ von der Rektorin, je nach Schwere der Verfehlung, als nicht bestanden erklärt w
 2 Der Rektor oder die Rektorin entscheidet, ob die Prüfung im betreffenden
 Fach wiederholt werden kann.
 3 In besonders schweren Fällen kann der Rektor oder die Rektorin den Ausschluss für die gesamte Prüfung verfügen.
+
+6
+
+70.1125
 Artikel 27
 
 Bestehen der Berufsmaturitätsprüfung
 
-Die Maturitätsprüfung ist bestanden, wenn die Voraussetzungen nach Artikel 28 der Verordnung über die Berufsmaturität 9 erfüllt sind.
+Die Maturitätsprüfung ist bestanden, wenn die Voraussetzungen nach Artikel 28 der Verordnung über die Berufsmaturität 10 erfüllt sind.
 Artikel 28
 
 Wiederholung der Berufsmaturitätsprüfung
 
 1 Das Verfahren zur Wiederholung der Berufsmaturitätsprüfung richtet sich
 
-nach Artikel 29 der Berufsmaturitätsverordnung 10 .
-___________
-
-9
-
-SR 412.103.1
-SR 412.103.1
-
-10
-
-6
-
-70.1125
+nach Artikel 29 der Berufsmaturitätsverordnung 11 .
 2 Die Wiederholung findet in der Regel frühestens nach einem Jahr statt.
-
 Über Ausnahmen entscheidet der Rektor oder die Rektorin.
 Artikel 29
 
@@ -359,7 +352,7 @@ Berufsmaturitätsnoten
 
 1 Die
 
-Notengebung richtet sich nach der Verordnung über die Berufsbildung 11 .
+Notengebung richtet sich nach der Verordnung über die Berufsbildung 12 .
 2 Die Schulkommission regelt auf Antrag der Berufsmaturitätskonferenz die
 Berechnung der Fachnoten.
 3 Die Berufsmaturitätskonferenz, ergänzt durch den Rektor oder die Rektorin, bestimmt unter Leitung eines Mitgliedes der Schulkommission die Berufsmaturitätsnoten im Einzelfall.
@@ -387,6 +380,18 @@ direkt der Verwaltungsgerichtsbeschwerde an das Obergericht.
 
 2 Einsprachentscheide
 
+___________
+10
+11
+12
+
+SR 412.103.1
+SR 412.103.1
+SR 412.101
+
+7
+
+70.1125
 9. Abschnitt:
 
 Schlussbestimmungen
@@ -395,18 +400,7 @@ Artikel 32
 
 Aufhebung bisherigen Rechts
 
-Das Reglement der kantonalen Berufsbildungskommission Uri über die Berufsmaturität im Kanton Uri vom 9. März 1999 12 wird aufgehoben.
-
-___________
-11
-12
-
-SR 412.101
-RB 70.1125
-
-7
-
-70.1125
+Das Reglement der kantonalen Berufsbildungskommission Uri über die Berufsmaturität im Kanton Uri vom 9. März 1999 13 wird aufgehoben.
 Artikel 33
 
 Inkrafttreten
@@ -417,4 +411,9 @@ Im Namen des Regierungsrats
 Der Landammann: Isidor Baumann
 Der Kanzleidirektor: Dr. Peter Huber
 
+___________
+13
+
 8
+
+RB 70.1125
