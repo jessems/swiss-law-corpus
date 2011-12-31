@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "180.11"
 title: "Verordnung zum Kirchengesetz und zum Gesetz über die anerkannten jüdischen Gemeinden"
 lang: "de"
-version: "2010-01-01"
-source: "https://zh.odat.ch/cc/180.11-067.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/180.11-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23720"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -166,7 +166,7 @@ Die anspruchsberechtigten Körperschaften reichen ihre Tätigkeitsprogramme der 
 
 <sup>1</sup> Die Direktion legt jeweils bis Ende April die Anteile der anspruchsberechtigten Körperschaften am jährlichen Anteil des Rahmenkredits für das Folgejahr fest.
 
-<sup>2</sup> Die Anteile werden nach der Anzahl Mitglieder der anspruchsberechtigten Körperschaften bemessen, wie sie in der jüngsten Erhebung zur Wohnbevölkerung ausgewiesen wurde.
+<sup>2</sup> Die Anteile werden nach der Anzahl Mitglieder der anspruchsberechtigten Körperschaften bemessen. Massgebend ist die Zahl der Personen, die gemäss § 1 der Finanzausgleichsverordnung vom 17. August 2011[^5] zum Einwohnerbestand einer Gemeinde gehören und deren Zugehörigkeit zur betreffenden Körperschaft am Stichtag in den Einwohnerregistern erfasst ist.[^6]
 
 <sup>3</sup> Die Tätigkeitsprogramme der anspruchsberechtigten Körperschaften werden bei der Festlegung der Anteile an den Kostenbeiträgen insbesondere berücksichtigt, wenn:
 
@@ -199,7 +199,7 @@ Die anspruchsberechtigten Körperschaften reichen ihre Tätigkeitsprogramme der 
 
 ###### § 26 Rückerstattung (§ 22 Abs. 3 KiG)
 
-Die Rückerstattung von Kostenbeiträgen richtet sich nach dem Staatsbeitragsgesetz vom 1. April 1990[^6].
+Die Rückerstattung von Kostenbeiträgen richtet sich nach dem Staatsbeitragsgesetz vom 1. April 1990[^7].
 
 ## C. Steuern natürlicher und juristischer Personen
 
@@ -271,4 +271,5 @@ Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 [^3]: LS 184.1.
 [^4]: LS 631.1.
 [^5]: LS 132.11.
-[^6]: LS 132.2.
+[^6]: Fassung gemäss RRB vom 17. August 2011 (OS 66, 786; ABl 2011, 2425). In Kraft seit 1. Januar 2012.
+[^7]: LS 132.2.
