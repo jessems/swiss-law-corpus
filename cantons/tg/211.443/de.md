@@ -1,319 +1,275 @@
 ---
 jurisdiction: "TG"
 number: "211.443"
-title: "Verordnung des Regierungsrates über die Gebühren für Vermessungsdaten"
+title: "Verordnung des Regierungsrates über die amtliche Vermessung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/90616/de"
+version: "2012-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/211.443/versions/665/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18244"
-format: "pdf"
+format: "lexwork"
 ---
 
 211.443
 
-Verordnung des Regierungsrates über die Gebühren
-für Vermessungsdaten
-vom 15. September 1998
-
-I. Allgemeine Bestimmungen
-§ 1 1)
-1
-Diese Verordnung regelt die Erhebung von Gebühren für den Bezug von
-Daten der amtlichen Vermessung sowie von rasch und provisorisch
-numerisierten Daten zur einfachen Nutzung.
-2
-Die Bezahlung der bundesrechtlich geregelten Gebühren für die Reproduktion von Daten der amtlichen Vermessung befreit nicht von der Gebührenpflicht nach dieser Verordnung.
-§ 2
-1
-Benützer und Benützerinnen haben für den Bezug von Daten einen
-Investitions- und einen Betriebskostenanteil sowie die zeitabhängigen
-Personal- und auftragsbedingten Materialkosten (Bearbeitungskosten) zu
-entrichten.
-2
-Die Entschädigung für die Bearbeitungskosten wird, sofern nicht etwas
-anderes bestimmt ist, nach Aufwand berechnet.
-3
-Wird aus technischen oder betrieblichen Gründen eine grössere als die
-beantragte Fläche abgegeben, berechnet sich die Gebühr nach dem
-Umfang der beantragten Fläche.
-§ 3
-Beim Bezug von Daten ist der Verwendungszweck anzugeben.
-2
-Die Investitions- und Betriebskostenanteile sind pro Verwendungszweck
-zu entrichten. Bei kommunalen Ver- und Entsorgungsbetrieben gilt der
-Bezug für jeden Sektor mit selbständiger Rechnungsführung als eigener
-Verwendungszweck.
-1
-
-Geltungsbereich
-
-Umfang der
-Gebühren
-
-Verwendungszweck
-
-1) Fassung
-
-gemäss RRV vom 30. November 2004, in Kraft gesetzt auf den
-1. Januar 2005.
-
-1/2008
-
-1
-
-211.443
-
-Gebühren für Vermessungsdaten - RRV
-
-3
-Die auftragsbezogene Weitergabe von Daten löst keine zusätzliche
-Gebührenpflicht aus.
-
-Ausnahmen von
-der Gebührenpflicht
-
-Anpassung der
-Gebührenansätze
-
-§ 4
-1
-Keine Gebühren sind zu entrichten:
-1. für die Einsichtnahme, sofern keine weitere Bearbeitung nötig ist;
-2. für Verifikationszwecke.
-2
-Nur die Bearbeitungskosten dürfen in Rechnung gestellt werden:
-1. dem Kanton und der Bundesverwaltung, mit Ausnahme der Post und
-der SBB;
-2. beim Bezug für schulische und wissenschaftliche Zwecke und für die
-Ausübung politischer Rechte;
-3. für graphische Auszüge (Kopien) im Originalmassstab aus dem Plan
-für das Grundbuch oder dem Übersichtsplan;
-4. für den Bezug der Koordinaten bis zu zwanzig Punkten.
-3
-Die Gemeinden zahlen mit Ausnahme ihrer Ver- und Entsorgungsbetriebe mit eigener Rechnungsführung nur die Bearbeitungs- und
-Betriebskosten.
-§ 5
-Die Gebühren basieren auf dem Landesindex der Konsumentenpreise zum
-Stande von Ende Januar 1998 und erhöhen sich jeweils auf den nächstfolgenden ersten Januar, sobald eine Teuerung von 3 % eingetreten ist.
-
-II. Bezug von Daten in numerischer Form
-Dauerbenützung
-
-§ 6
-1)1 Als Dauerbenützer oder Dauerbenützerin gilt, wer durch schriftlichen
-Vertrag mit dem Amt für Geoinformation für fünf oder mehr Jahre das
-Recht zum Datenbezug über eine zusammenhängende, in einer oder
-mehreren Gemeinden liegende Fläche von mindestens 50 Hektaren oder
-über das ganze Baugebiet einer Gemeinde erwirbt.
-2
-Der Vertrag verlängert sich jeweils um ein Jahr, wenn er nicht spätestens
-sechs Monate vor Vertragsende gekündigt wird.
-3
-Der einmalige Investitionskostenanteil wird bei Vertragsabschluss und
-der Betriebskostenanteil zu Beginn jedes Kalenderjahres fällig.
-1) Fassung
-
-gemäss RRV vom 30. November 2004, in Kraft gesetzt auf den
-1. Januar 2005.
-
-2
-
-1/2008
-
-Gebühren für Vermessungsdaten - RRV
-
-§ 7
-1
-Wer nicht Dauerbenützer oder -benützerin ist, gilt als gelegentlicher
-Benützer.
-2
-Die Gebühren werden mit jedem Datenbezug fällig.
-§ 8
-1
-Die Gebühr für die Investitionskosten beträgt für den gesamten Grunddatensatz oder für Teile davon pro Hektare bezogene Gebietsfläche:
-1. für das Baugebiet
-Fr. 85.–
-2. für das Nichtbaugebiet
-Fr. 15.–
-1)2 Die Gebühr reduziert sich beim Bezug von rasch oder provisorisch
-numerisierten Daten um 30 Prozent.
-3
-Die Mindestgebühr beträgt für den Datenbezug über eine Gebietsfläche:
-1. bis 03 Hektaren
-Fr. 100.–
-2. bis 06 Hektaren
-Fr. 200.–
-3. bis 20 Hektaren
-Fr. 300.–
-§ 9
-Die Gebühr für die Betriebskosten beträgt für den gesamten Grunddatensatz oder für Teile davon pro Hektare bezogene Gebietsfläche:
-1. für das Baugebiet
-Fr.
-5.–
-2. für das Nichtbaugebiet
-Fr. –.50
-§ 9a 1)
-1
-Beim Bezug über eine Gebietsfläche von mehr als 20 000 Hektaren wird
-auf dem Investitionskostenanteil ein Rabatt nach folgender Formel
-gewährt:
-Rabatt in Prozenten = beantragte Fläche in Hektaren - 20 000
-1 320
-2
-Werden über eine Gebietsfläche von mehr als 20 000 Hektaren nur
-Informationen einzelner Datenebenen bezogen, werden die Gebühren für
-den Investitions- und Betriebskostenanteil herabgesetzt. Sie betragen für:
-
-211.443
-
-Gelegentliche
-Benützung
-
-Investitionskosten
-
-Betriebskosten
-
-Mengenrabatt
-und Teilbezüge
-
-1) Fassung
-
-gemäss RRV vom 30. November 2004, in Kraft gesetzt auf den
-1. Januar 2005.
-
-1/2008
-
-3
-
-211.443
-
-Gebühren für Vermessungsdaten - RRV
-
-1.
-2.
-
-Liegenschaften
-30 Prozent
-Bodenbedeckung
-20 Prozent
-2.1 Gebäude
-10 Prozent
-2.2 Strassen und Wege, Gewässer und Wald je
-4 Prozent
-2.3 übrige Bodenbedeckungsarten je
-1 Prozent
-3. übrige Informationsebenen
-10 Prozent
-3
-Werden nur Gebäudeadressen bezogen, beträgt die Gebühr pro Gebäudeadresse 5 Rappen, mindestens jedoch Fr. 100.–.
-4
-Die Rabatte gemäss Absatz 1 und 2 sind kumulierbar.
-
-Bearbeitungskosten
-
-§ 10
-Die Entschädigung für die Bearbeitungskosten beträgt bei der Standardausgabe über eine Gebietsfläche:
-1. bis 3 Hektaren
-Fr. 100.–
-2. bis 6 Hektaren
-Fr. 150.–
-3. ab06 Hektaren
-Fr. 200.–
-
-III. Bezug von Daten in graphischer Form oder im
-Rasterformat
-Investitionskostenanteil
-
-Betriebskostenanteil
-
-4
-
-§ 11
-Es wird kein Investitionskostenanteil erhoben.
-§ 12
-Die Gebühr für die Betriebskosten beträgt:
-1. für Daten aus elektronisch gerasterten Vorlagen Fr. 6.– je Quadratdezimeter nutzbare Planfläche im Originalmassstab;
-2. für besondere graphische Ausgaben (Plotausgaben), die nach Inhalt
-oder Massstab vom Originalplan abweichen, Fr. 10.– je Quadratdezimeter nutzbare Planfläche; bei Vergrösserungen gilt der Originalmassstab als Berechnungsgrundlage.
-
-1/2008
-
-Gebühren für Vermessungsdaten - RRV
-
-§ 12a 1)
-Beim Bezug von mehr als 800 Quadratdezimeter nutzbare Planfläche wird
-auf dem Betriebskostenanteil ein Rabatt gemäss folgender Formel
-gewährt:
-Rabatt in Prozenten: beantragte Fläche in Quadratdezimeter - 800
-53
-§ 13
-Es werden mindestens 5 Quadratdezimeter Planfläche berechnet.
-§ 14
-Die Entschädigung für die Bearbeitungskosten beträgt für die Standardausgabe:
-1. von einer Datei (Plan)
-Fr. 100.–
-2. von mehr als einer Datei (Plan)
-Fr. 150.–
-
-211.443
-
-Mengenrabatt
-
-Mindestgebühr
-
-Bearbeitungskosten
-
-IV. Weitere Bestimmungen
-§ 15
-1)1 Den Gebühreneinzug besorgt die Datenausgabestelle bei der gelegentlichen Benützung und das Amt bei der Dauerbenützung.
-2
-Sie können einen Kostenvorschuss verlangen.
-3
-Für alle Gebühren besteht eine Zahlungsfrist von einem Monat. Nach
-Ablauf dieser Frist ist ein Verzugszins von fünf Prozent zu entrichten.
-1)4 Mit dem Kanton ist jährlich abzurechnen.
-§ 16
-1
-Die Entschädigung für die Bearbeitungskosten steht der Datenausgabestelle zu.
-2)2 Die Gebühreneinnahmen stehen dem Kanton zu.
-2)3 ...
-
-Gebühreneinzug
-
-Gebührenverteilung
-
-1) Fassung
-
-gemäss RRV vom 30. November 2004, in Kraft gesetzt auf den
-1. Januar 2005.
-2) Fassung gemäss RRV vom 11. Dezember 2007, in Kraft gesetzt auf den 1. Januar 2008.
-
-1/2008
-
-5
-
-211.443
-
-Gebühren für Vermessungsdaten - RRV
-
-Gebührenumgehung
-
-§ 17
-Wer Daten der amtlichen Vermessung widerrechtlich benützt oder an
-Dritte weitergibt, bezahlt als Schadenersatz den dreifachen Gebührenbetrag. Die strafrechtliche Verfolgung bleibt vorbehalten.
-
-Aufhebung
-bisherigen
-Rechtes
-
-§ 18
-Die Verordnung des Regierungsrates über die Gebühren für Vermessungsdaten vom 26. November 1996 wird aufgehoben.
-
-Inkrafttreten
-
-§ 19
-Diese Verordnung tritt auf den 1. Oktober 1998 in Kraft.
-
-6
-
-1/2008
+Verordnung des Regierungsrates über die amtliche Vermessung
+
+vom 22.11.2011 (Stand 01.01.2012)
+
+# 1. Allgemeine Bestimmungen
+
+###### § 1 Departement
+
+<sup>1</sup> Zuständiges Departement ist das Departement für Inneres und Volkswirtschaft.
+
+###### § 2 Amt für Geoinformation
+
+<sup>1</sup> Das Amt für Geoinformation übt die Aufsicht über die amtliche Vermessung aus und erlässt die notwendigen technischen und administrativen Weisungen.
+
+<sup>2</sup> Es koordiniert Vermessungsvorhaben mit anderen Geodatenprojekten.
+
+###### § 3 Kantonsgeometer
+
+<sup>1</sup> Als Kantonsgeometer bezeichnet das Departement eine im eidgenössischen Register der Ingenieur-Geometerinnen und Ingenieur-Geometer eingetragene Person.
+
+# 2. Vermarkung
+
+###### § 4 Grenzfeststellung
+
+<sup>1</sup> Liegenschaftsgrenzen sind unter der Leitung einer im eidgenössischen Register der Ingenieur-Geometerinnen und Ingenieur-Geometer eingetragenen Person festzustellen und anschliessend zu verpflocken.
+
+<sup>2</sup> Grundeigentümerinnen und -eigentümer wirken bei der Grenzfeststellung mit. Wer die Mitwirkung verweigert, haftet für die entstehenden Mehrkosten.
+
+###### § 5 Einsprache und Klage
+
+<sup>1</sup> Nach dem Anbringen der Grenzzeichen ist den Grundeigentümerinnen und -eigentümern eine Einsprachefrist von 30 Tagen zu eröffnen, innert welcher sie die Grenzfestsetzung beim Gemeinderat anfechten können.
+
+<sup>2</sup> Erfolgt eine Einsprache und erzielt der Gemeinderat keine Einigung, ist eine Frist von 30 Tagen zur Einreichung der zivilrechtlichen Klage anzusetzen.
+
+<sup>3</sup> Bei unbenütztem Fristablauf wird die Grenzfestsetzung rechtsgültig.
+
+###### § 6 Grenzzeichen
+
+<sup>1</sup> Grundstücksgrenzen sind entsprechend den Vorgaben des Bundes zu vermarken.
+
+<sup>2</sup> Die Gemeinden können entlang von Flur- und Waldstrassen auf das Anbringen von Grenzzeichen in Absprache mit dem Amt für Geoinformation teilweise verzichten.
+
+###### § 7 Gemeindegrenzen
+
+<sup>1</sup> Die Gemeindegrenzen sind entlang von natürlichen oder künstlichen Grenzen wie Bächen, Strassen und Eisenbahnlinien sowie entlang von Grundstücksgrenzen zu verlegen.
+
+<sup>2</sup> Wo dies nicht möglich ist, sind die Grenzlinien als möglichst lange Geraden oder als Kreisbogen zu definieren.
+
+<sup>3</sup> Grundstücke, die durch Gemeindegrenzen zerschnitten werden, sind entlang der Gemeindegrenzen aufzuteilen.
+
+# 3. Prüfung, Auflage und Genehmigung
+
+###### § 8 Verifikation
+
+<sup>1</sup> Alle Bestandteile der amtlichen Vermessung unterliegen der Prüfung durch das Amt für Geoinformation.
+
+<sup>2</sup> Die Verifikation ist in der Regel innerhalb eines Jahres nach Abschluss der Ersterhebung und Erneuerung abzuschliessen.
+
+<sup>3</sup> Festgestellte Mängel sind vor der öffentlichen Auflage zu beseitigen.
+
+###### § 9 Öffentliche Auflage
+
+<sup>1</sup> Der Plan für das Grundbuch und die weiteren zum Zweck der Grundbuchführung erstellten Auszüge aus dem Grunddatensatz sind nach einer Ersterhebung oder Erneuerung, bei denen Grundeigentümerinnen oder -eigentümer in ihren Rechten berührt sind, während 30 Tagen öffentlich aufzulegen.
+
+<sup>2</sup> Die Auflage ist im kantonalen Amtsblatt und im Publikationsorgan der Gemeinde anzukündigen.
+
+<sup>3</sup> Zu Beginn der Auflage ist den Grundeigentümerinnen und -eigentümern, deren Adresse bekannt ist, unter Eröffnung einer Einsprachefrist von 30 Tagen ein Güterzettel mit der Grundstücksbeschreibung zuzustellen.
+
+###### § 10 Einsprache
+
+<sup>1</sup> Gegen das aufgelegte Vermessungswerk und die Angaben im Güterzettel kann innerhalb der angesetzten Frist beim Gemeinderat Einsprache erhoben werden.
+
+###### § 11 Genehmigung
+
+<sup>1</sup> Der Plan für das Grundbuch und die weiteren zum Zwecke der Grundbuchführung erstellten Auszüge aus dem Grunddatensatz unterliegen der Genehmigung des Regierungsrates.
+
+<sup>2</sup> Werden nicht rechtsrelevante Informationsebenen bearbeitet, erfolgt die Genehmigung durch das Amt für Geoinformation.
+
+<sup>3</sup> Die Genehmigung erfolgt gestützt auf den Verifikationsbericht des Amtes für Geoinformation und eine Bescheinigung der auftraggebenden Stelle über die erfolgte öffentliche Auflage des Vermessungswerkes und die Erledigung aller Rechtsmittel, die gerichtlich anhängigen Fälle ausgenommen.
+
+# 4. Geografische Namen
+
+###### § 12 Zuständiges Amt
+
+<sup>1</sup> Das Amt für Geoinformation ist zuständige kantonale Behörde für geografische Namen, soweit die Fachgesetzgebung nichts anderes bestimmt.
+
+<sup>2</sup> Es ist insbesondere zuständig für die Festlegung der geografischen Namen der amtlichen Vermessung (Flurnamen, Ortsnamen, Geländenamen, Bodenbedeckung und Einzelobjekte).
+
+###### § 13 Nomenklaturkommission
+
+<sup>1</sup> Die Nomenklaturkommission ist Fachstelle des Kantons für die geografischen Namen der amtlichen Vermessung.
+
+<sup>2</sup> Sie besteht aus zwei vom Departement bestimmten und zwei von der betroffenen Gemeinde bestimmten Mitgliedern. Sind mehrere Gemeinden betroffen, bestimmt jede Gemeinde ein Mitglied.
+
+<sup>3</sup> Das Departement bestimmt:
+
+- 1. für das Präsidium eine geeignete Person aus dem Amt für Geoinformation;
+- 2. eine Fachperson aus dem Bereich der Sprachwissenschaften.
+
+# 5. Nachführung und Unterhalt
+
+## 5.1. Nachführungsmandat
+
+###### § 14 Vergabe
+
+<sup>1</sup> Die Gemeinde beauftragt eine im eidgenössischen Register der Ingenieur-Geometerinnen und Ingenieur-Geometer eingetragene Person (Nachführungsgeometer) mit der Nachführung der amtlichen Vermessung (Nachführungsmandat).
+
+<sup>2</sup> Das Nachführungsmandat wird in der Regel direkt vergeben.
+
+<sup>3</sup> Wird eine Ausschreibung durchgeführt, sind die von der Konferenz der kantonalen Vermessungsämter und den Ingenieur-Geometern Schweiz erarbeiteten Empfehlungen für die Ausschreibung von Nachführungsmandaten in der amtlichen Vermessung einzuhalten.
+
+<sup>4</sup> Der Zuschlag ist im Amtsblatt zu publizieren.
+
+###### § 15 Vertrag
+
+<sup>1</sup> Der Vertrag regelt den Inhalt des Nachführungsmandates und die Stellvertretung. Er ist mit einer Kündigungsfrist von zwölf Monaten jeweils per Ende eines Kalenderjahres kündbar.
+
+<sup>2</sup> Zum Nachführungsmandat gehört die Verwaltung des originalen und massgeblichen Datenbestandes.
+
+<sup>3</sup> Die Nachführungsverträge unterliegen der Genehmigung des Amtes für Geoinformation.
+
+## 5.2. Laufende Nachführung
+
+###### § 16 Zuständige Person
+
+<sup>1</sup> Der von der Gemeinde beauftragte Nachführungsgeometer ist für die fachgerechte laufende Nachführung der amtlichen Vermessung zuständig.
+
+###### § 17 Meldepflicht der Gemeinde
+
+<sup>1</sup> Die Gemeinde meldet dem Nachführungsgeometer:
+
+- 1. Bewilligung und Vollendung oder Abbruch von Bauten und Anlagen, die eine Änderung des Inhalts der amtlichen Vermessung bewirken;
+- 2. Änderungen von Strassennamen;
+- 3. neue und geänderte Gebäudeadressen.
+
+###### § 18 Meldepflicht der Fachstellen
+
+<sup>1</sup> Die nach der Fachgesetzgebung zuständigen Stellen melden dem Nachführungsgeometer:
+
+- 1. Änderungen von Bauten, Strassen, Wegen und anderen Objekten der Bodenbedeckung;
+- 2. Änderungen am Waldwegnetz, Rodungen, Aufforstungen und Waldfeststellungen;
+- 3. bauliche Veränderungen von Verkehrsanlagen und öffentlichen Gewässern;
+- 4. Änderungen von Lage- und Höhenfixpunkten 1 und 2;
+- 5. Änderungen von Hoheitsgrenzen.
+
+###### § 19 Weitere Meldepflichten
+
+<sup>1</sup> Die Werke melden dem Nachführungsgeometer Erstellung und Abbruch von oberirdischen Starkstromleitungen sowie Rohrleitungen, die dem Bundesgesetz über Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brenn- oder Treibstoffe[^1] unterstellt sind.
+
+<sup>2</sup> Die kantonale Gebäudeversicherung meldet alle neuen und geänderten Gebäudeversicherungsnummern.
+
+<sup>3</sup> Verursacherinnen oder Verursacher melden gefährdete oder zerstörte Lage- oder Höhenfixpunkte.
+
+###### § 20 Grenzänderungen
+
+<sup>1</sup> Grundeigentümerinnen und -eigentümer haben dem Grundbuchamt zuhanden des Nachführungsgeometers für geplante Grenzänderungen einen Vermessungsauftrag einzureichen.
+
+<sup>2</sup> Das Grundbuchamt bestätigt dem Nachführungsgeometer die grundbuchliche Erledigung der Grenzänderungen innert Wochenfrist.
+
+###### § 21 Rückmutation
+
+<sup>1</sup> Können Grenzänderungen nicht innert einem Jahr seit Abgabe des Mutationsplanes im Grundbuch eingetragen werden, setzt das Grundbuchamt unter der Androhung der Rückmutation eine Frist von höchstens drei Monaten an.
+
+<sup>2</sup> Nach unbenütztem Fristablauf erteilt das Grundbuchamt dem Nachführungsgeometer den Auftrag zur Rückmutation der Grenzänderung.
+
+<sup>3</sup> Die Kosten gehen zu Lasten der Person, die den ursprünglichen Vermessungsauftrag erteilt hat.
+
+###### § 22 Berichtigungsmutation
+
+<sup>1</sup> Zur Behebung von Widersprüchen in der amtlichen Vermessung reicht das Amt für Geoinformation dem Grundbuchamt zuhanden des Nachführungsgeometers den Auftrag für eine Berichtigungsmutation ein.
+
+###### § 23 Kosten der Nachführung, Inkasso
+
+<sup>1</sup> Die Kosten der Nachführung werden nach einem vom Regierungsrat genehmigten Tarif berechnet.
+
+<sup>2</sup> Der Nachführungsgeometer stellt die Kosten mittels Entscheid in Rechnung und besorgt das Inkasso. Bei Grenzänderungen kann er einen Kostenvorschuss verlangen.
+
+<sup>3</sup> Nach erfolgloser Betreibung geht die Forderung gegen Vergütung der Nachführungs- und Betreibungskosten auf die Gemeinde über.
+
+###### § 24 Erhaltung der Vermessungszeichen
+
+<sup>1</sup> Im Rahmen der Nachführung sind Vermarkung und Fixpunkte zu überprüfen.
+
+<sup>2</sup> Festgestellte Mängel sind auf Kosten jener Person zu beheben, welche die Mängel verursacht hat.
+
+## 5.3. Periodische Nachführung
+
+###### § 25 Zuständigkeit des Kantons
+
+<sup>1</sup> Das Amt für Geoinformation ist für die periodische Nachführung und für besondere Anpassungen von aussergewöhnlich hohem nationalem Interesse zuständig.
+
+###### § 26 Öffentliche Auflage
+
+<sup>1</sup> Die öffentliche Auflage ist gemäss § 9 anzukündigen und durchzuführen.
+
+<sup>2</sup> Wird eine Informationsveranstaltung im Sinne von § 27 durchgeführt, kann auf die Zustellung eines Güterzettels an Grundeigentümerinnen und -eigentümer mit Wohnsitz im betroffenen Gebiet verzichtet werden.
+
+<sup>3</sup> Auf Verlangen ist den Grundeigentümerinnen und -eigentümern gegen Gebühr ein Planausschnitt über ihre Liegenschaften oder flächenmässig ausgeschiedene selbständige und dauernde Rechte zuzustellen.
+
+###### § 27 Informationsveranstaltung
+
+<sup>1</sup> Vor der öffentlichen Auflage kann im betroffenen Gebiet eine öffentliche Informationsveranstaltung durchgeführt werden.
+
+<sup>2</sup> Die Veranstaltung ist im kantonalen Amtsblatt und in den Publikationsorganen der Gemeinden des betroffenen Gebietes anzukündigen.
+
+<sup>3</sup> An der Veranstaltung ist insbesondere über die geplanten Änderungen und die Einsprachemöglichkeiten zu informieren.
+
+###### § 28 Einsprache
+
+<sup>1</sup> Gegen die aufgelegte Nachführung und die Angaben im Güterzettel kann innerhalb der angesetzten Frist beim Amt für Geoinformation Einsprache erhoben werden.
+
+<sup>2</sup> Im Einspracheverfahren sind die betroffenen kantonalen Fachstellen anzuhören.
+
+## 5.4. Unterhalt
+
+###### § 29 Aufgaben der Gemeinden
+
+<sup>1</sup> Den Gemeinden obliegt der Unterhalt der amtlichen Vermessung, insbesondere:
+
+- 1. Ergänzung des Netzes der Lagefixpunkte 3;
+- 2. Reparatur von Lagefixpunkten 3;
+- 3. Nachtrag und Änderung von Gebäudeversicherungsnummern und eidgenössischem Gebäudeidentifikator;
+- 4. Ersatz ungenauer Daten durch lokale Entzerrungen;
+- 5. Erfassung und Änderung von Strassennamen und Hausnummern;
+- 6. Planaufbewahrung;
+- 7. Datenhaltung (Verwaltung, Sicherung und Aufbewahrung).
+
+###### § 30 Aufgaben des Kantons
+
+<sup>1</sup> Dem Amt für Geoinformation obliegt der Unterhalt der Lage- und Höhenfixpunkte 2 sowie der Kantonsgrenze.
+
+# 6. Weitere Bestimmungen
+
+###### § 31 Beglaubigung
+
+<sup>1</sup> Einen Auszug aus der amtlichen Vermessung darf nur amtlich beglaubigen, wer das Nachführungsmandat beziehungsweise die Stellvertretung für das entsprechende Gebiet hat.
+
+###### § 32 Beitragskürzung
+
+<sup>1</sup> Das Departement kann Beiträge an die Kosten der amtlichen Vermessung verweigern oder kürzen, wenn nicht das wirtschaftlich günstigste Angebot berücksichtigt wurde.
+
+<sup>2</sup> Die Angebote sind dem Amt für Geoinformation auf Verlangen einzureichen.
+
+# 7. Schlussbestimmungen
+
+###### § 33 Aufhebung bisherigen Rechtes
+
+<sup>1</sup> Die Verordnung des Regierungsrates über die amtliche Vermessung vom 28. November 1998 wird aufgehoben.
+
+###### § 34 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 2012 in Kraft.
+
+ABl. 47/2011
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 22.11.2011 | 01.01.2012 | Erstfassung | ABl. 47/2011 |
+
+[^1]: SR 746.1
