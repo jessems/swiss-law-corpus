@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.7"
 title: "Verordnung über die Zeichnungs- und Anweisungsberechtigung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/115157/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/115159/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21123"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ BGS 611.1
 2)
 
 1
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2012 – 15
 
 153.7
 §3
@@ -64,7 +64,6 @@ Unterschriften sind eigenhändig vorzunehmen. Ausnahmen richten sich
 nach Art. 14 f. des Obligationenrechts.
 4
 Bis zu einem Betrag von Fr. 20 000.– kann für alltägliche oder dringende Geschäfte von der Schriftlichkeit abgesehen werden.
-
 §5
 Zeichnungsberechtigungen
 1
@@ -78,12 +77,16 @@ für Ausgaben der Abteilung:
 für Ausgaben der Staatskanzlei oder des Amtes:
 – die Leitung der Staatskanzlei oder die Amtsleitung
 (einzeln),
-c) bis Fr. 100 000.– für Ausgaben der Abteilung:
+c) bis Fr. 150 000.– für Ausgaben der Abteilung1):
 – die Amtsleitung mit der Abteilungsleitung (kollektiv),
 für Ausgaben der Staatskanzlei oder des Amtes:
 – die Leitung der Staatskanzlei oder die Amtsleitung
 jeweils mit der Stellvertretung (kollektiv),
+1)
+
 2
+
+Fassung gemäss Änderung vom 1. März 2011 (GS 31, 143); in Kraft am 1. Jan. 2012.
 
 153.7
 d) in beliebiger Höhe für Ausgaben der Abteilung, des Amtes und der Direktion:
@@ -98,15 +101,7 @@ Die Direktionsvorsteherin oder der Direktionsvorsteher kann in begründeten Fäl
 4
 Die Abweichungen sind in öffentlich zugänglichen und von der Direktionsvorsteherin oder vom Direktionsvorsteher visierten Verzeichnissen über
 die Zeichnungsberechtigungen laufend nachzuführen.
-§6
-Pilotprojekt Pragma
-1
-Die Pilotämter des Projektes Pragma können im Rahmen von § 9
-Verordnung über die Erprobung der Verwaltungsführung mit Leistungsauftrag und Globalbudget «Pragma»1) die Zeichnungsberechtigungen bis
-Fr. 150 000.– unabhängig von § 5 Abs. 1 und 2 vorstehend festlegen. Verträge ab Fr. 20 000.– sind immer kollektiv zu unterzeichnen.
-2
-Die Abweichungen von den Zeichnungsberechtigungen gemäss § 5
-Abs. 1 und 2 sind in öffentlich zugänglichen Verzeichnissen über die Zeichnungsberechtigungen laufend nachzuführen.
+§ 6 …1)
 §7
 Ausgabensumme
 1
@@ -116,15 +111,6 @@ eine solche, ist vom Marktwert der Einzelbestellung auszugehen.
 Bei Dauerverträgen wie Miet-, Service- und Unterhaltsverträgen bestimmt sich die Ausgabensumme anhand des geschätzten Gesamtwertes für
 die Laufzeit des Vertrages, bei Verträgen mit unbestimmter Laufzeit anhand
 der vierfachen jährlichen Ausgaben.
-
-1)
-
-BGS 153.63
-
-3
-2. A. – 1. 1. 2008 – 3
-
-153.7
 §8
 Arbeitsverträge
 1
@@ -136,6 +122,14 @@ Arbeitsverträge von Amtsleitenden unterzeichnet nebst der Leiterin oder
 dem Leiter des Personalamts die zuständige Direktionsvorsteherin oder der
 zuständige Direktionsvorsteher sowie die Finanzdirektorin oder der Finanzdirektor. Bei Amtsleitenden der Finanzdirektion unterzeichnet nebst der Leiterin oder dem Leiter des Personalamts sowie der Finanzdirektorin oder dem
 Finanzdirektor auch deren oder dessen Stellvertretung.
+1)
+
+Aufgehoben durch Änderung vom 1. März 2011 (GS 31, 143); in Kraft am 1. Jan. 2012.
+
+3
+2. A. – 1. 1. 2012 – 15
+
+153.7
 §9
 Anweisungsberechtigung im Zahlungsverkehr
 1
