@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "482.1"
 title: "Gesetz über den Schutz der Kulturgüter"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/27473/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/27476/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5907"
 format: "pdf"
 ---
@@ -26,7 +26,9 @@ Décrète :
 CHAPITRE PREMIER
 Dispositions générales
 Art. 1
+
 Objet
+
 La présente loi énonce les règles relatives à la protection des biens
 culturels, sauf celles qui relèvent de l’aménagement du territoire et de la
 police des constructions.
@@ -37,11 +39,8 @@ a) Protection
 L’expression protection désigne l’ensemble des mesures qui concourent à
 la conservation et à la mise en valeur des biens culturels.
 Art. 3
-
 b) Bien culturel
-
 1 L’expression bien culturel désigne un objet, immeuble ou meuble, ancien
-
 ou contemporain, qui présente, pour la communauté, de l’importance
 comme témoin de l’activité spirituelle, de la création artistique et de la vie
 sociale.
@@ -188,19 +187,19 @@ objectifs fixés par la Confédération, le montant de l’aide financière est
 déterminé en fonction des moyens globaux obtenus dans le cadre d’une
 convention-programme.
 Art. 17
-
 e) Restitution
-
 1 Outre les cas ordinaires dans lesquels une décision de subvention peut être
-
 révoquée, l’Etat exige la restitution, totale ou partielle, de l’aide financière
 attribuée lorsque le propriétaire aliène son bien dans les dix ans qui suivent
 le dépôt des décomptes finals et qu’il réalise un gain imposable ; le montant
 de la restitution diminue d’année en année.
 2 Les modalités de la restitution sont fixées dans le règlement.
 Art. 18
+
 f) Compétence
+
 1 Les décisions relatives à l’octroi d’aides financières par l’Etat sont de la
+
 compétence du Conseil d’Etat lorsque la dépense excède le montant indiqué
 par le règlement ; dans les autres cas, elles relèvent de la Direction
 compétente en matière de culture 1) (ci-après : la Direction).
@@ -243,7 +242,6 @@ b) Meubles
 
 l’Etat.
 2 Les biens culturels meubles sont mis sous protection selon la procédure
-
 prévue par le Conseil d’Etat. Celui-ci peut prévoir une mise sous protection
 par voie contractuelle, lorsque l’intérêt de la protection l’exige.
 3 Lorsqu’un meuble fait partie d’un immeuble mis sous protection par une
@@ -326,11 +324,8 @@ premier.
 2 Le droit de préemption peut être cédé à la paroisse pour des objets
 appartenant au patrimoine religieux.
 Art. 26
-
 b) Délai
-
 1 Le délai pour exercer le droit est de trois mois à compter du jour où l’Etat
-
 ou la commune a connaissance de la vente. Le droit s’éteint à l’expiration
 d’un délai de cinq ans à compter de l’aliénation.
 2 Le propriétaire d’un bien culturel meuble protégé doit en annoncer la
@@ -384,12 +379,10 @@ SECTION 3
 Contrôle de la restauration et du commerce
 Art. 30
 Contrôle de la restauration
-L’Etat peut exiger la tenue d’une documentation sur les travaux de
+1 L’Etat peut exiger la tenue d’une documentation sur les travaux de
 restauration des biens culturels protégés.
 2 Il peut assujettir à autorisation la restauration de biens culturels meubles
 protégés.
-1
-
 Art. 31
 Contrôle du commerce
 Le commerce de biens culturels meubles peut être soumis à des conditions
@@ -479,10 +472,8 @@ SECTION 6
 Délégation à des tiers
 Art. 36
 1 La commune et l’Etat peuvent confier à des tiers l’exercice, sous leur
-
 contrôle, de tâches déterminées de protection de biens culturels.
 2 La délégation à des tiers par décision de l’Etat est de la compétence du
-
 Conseil d’Etat.
 CHAPITRE IV
 Fouilles archéologiques
@@ -545,11 +536,8 @@ Financement
 L’Etat finance les fouilles archéologiques qu’il effectue. Il peut octroyer
 des subventions aux tiers autorisés à faire des fouilles.
 Art. 43
-
 Procédure
-
 1 Le Conseil d’Etat édicte des dispositions sur la compétence de décider des
-
 fouilles archéologiques et sur la procédure à suivre, en particulier sur la
 consultation des propriétaires, des autres personnes touchées et de la
 commune.
@@ -611,7 +599,6 @@ Inventaire des biens culturels protégés
 
 par l’Etat.
 2 L’inventaire est tenu par les services concernés de la Direction.
-
 CHAPITRE VI
 Inobservation de prescriptions
 Art. 49
@@ -642,8 +629,7 @@ Protection des biens culturels – L
 
 Si les frais sont avancés par l’Etat et que les mesures concernent un
 immeuble, la créance de l’Etat contre le propriétaire est garantie par une
-hypothèque légale, conformément à l’article 324 ch. 6 de la loi
-d’application du code civil suisse.
+hypothèque légale (art. 324 LACC).
 Art. 51
 
 Dispositions pénales
@@ -675,22 +661,23 @@ et par la réglementation d’exécution ;
 d) il prend toute mesure utile pour assurer la collaboration intercantonale
 en matière de biens culturels.
 Art. 54
+
 Direction
+
 La Direction 1) exerce les attributions suivantes :
 a) elle prend les initiatives propres à mettre en œuvre la protection des
 biens culturels, compte tenu des attributions respectives des organes
 d’exécution ;
 b) elle exerce les attributions qui lui sont confiées par la présente loi et par
 la réglementation d’exécution ;
-
+c) elle exerce toutes les attributions, en matière de protection des biens
+culturels, qui ne sont pas expressément attribuées à un autre organe par
 13
 
 Protection des biens culturels – L
 
 482.1
 
-c) elle exerce toutes les attributions, en matière de protection des biens
-culturels, qui ne sont pas expressément attribuées à un autre organe par
 la présente loi, par la réglementation d’exécution ou par la législation
 spéciale.
 1) Actuellement : Direction de l’instruction publique, de la culture et du sport.
@@ -723,7 +710,6 @@ b) Organisation
 
 1 La Commission est rattachée administrativement à la Direction.
 2 Le bureau de la Commission est formé du président et de quatre autres
-
 membres de la commission désignés par le Conseil d’Etat. Il traite, par
 délégation de compétence, des objets d’importance secondaire et des cas
 urgents.
@@ -731,14 +717,14 @@ urgents.
 l’accomplissement de tâches particulières. Elles sont présidées par des
 membres de la Commission.
 4 Le Conseil d’Etat édicte les dispositions d’exécution nécessaires.
+
 Art. 58
-
 c) Attributions
-
 1 La Commission exerce les attributions suivantes :
-
 a) elle propose toute mesure propre à promouvoir la protection des biens
 culturels ;
+b) elle propose aux communes et au Conseil d’Etat les mesures de
+protection adéquates ;
 
 14
 
@@ -746,8 +732,6 @@ Protection des biens culturels – L
 
 482.1
 
-b) elle propose aux communes et au Conseil d’Etat les mesures de
-protection adéquates ;
 c) elle donne son avis sur les principes généraux régissant la protection
 des biens culturels ;
 d) sur requête de la Direction ou de ses services, elle donne son préavis sur
@@ -915,5 +899,9 @@ date d’entrée en vigueur. 1)
 
 dont l’entrée en vigueur est fixée au 1er janvier 1995 (ACE 17.3.1992, tel que
 modifié par l’arrêté du 22.2.1994).
+
+Approbation
+La modification du 8.9.2011 a été approuvée par le Département fédéral de
+justice et police le 21.12.2011.
 
 18
