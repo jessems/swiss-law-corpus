@@ -1,224 +1,425 @@
 ---
 jurisdiction: "VS"
 number: "704.1"
-title: "Ausführungsgesetz zum Bundesgesetz über Fuss- und Wanderwege"
+title: "Gesetz über die Wege des Freizeitverkehrs"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/98756/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/98758/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19335"
 format: "pdf"
 ---
 
 704.1
--1-
 
-Ausführungsgesetz
-zum Bundesgesetz über Fussund Wanderwege (AGFWG)
-vom 27. Januar 1988
+Gesetz
+über die Wege des Freizeitverkehrs
+(GWFV)
+vom 14.09.2011 (Stand 01.01.2012)
 
 Der Grosse Rat des Kantons Wallis
-gestützt auf die Artikel 15,17, 30, 44 und 69 - 71 der Kantonsverfassung;
-gestützt auf das Bundesgesetz über Fuss- und Wanderwege vom 4. Oktober
-1985 (FWG);
+eingesehen das Bundesgesetz über Fuss- und Wanderwege vom 4. Oktober 1985 (FWG);
+eingesehen Artikel 31 der Kantonsverfassung;
 auf Antrag des Staatsrates,
-beschliesst:
+verordnet:
 
-1. Kapitel: Allgemeine Bestimmungen
-Art. 12
+1 Allgemeine Bestimmungen
+Art. 1
+
 Zweck
+
+Das vorliegende Gesetz regelt das Verfahren für die Genehmigung und
+die Änderung von Plänen der Wege des Freizeitverkehrs sowie das Verfahren für die Errichtung der dazugehörigen Bauwerke. Es soll die Anlage, die
+Kennzeichnung, den Unterhalt und den Erhalt dieser Wege und Bauwerke
+gewährleisten und die Grundsätze für Beitragsleistungen festlegen.
 1
-Dieses Gesetz bestimmt das Verfahren der Planung, Anlage, Erhaltung und
-des Ersatzes zusammenhängender Fuss- und Wanderwegnetze im Interesse
-der Bevölkerung und des Tourismus.
+
+Die genehmigten Pläne der Wege des Freizeitverkehrs begründen ein öffentliches Durchgangsrecht. Sollten Enteignungen erforderlich sein, sind die
+Bestimmungen des Strassengesetzes anwendbar.
 2
-Die genehmigten Pläne der Fuss- und Wanderwegnetze begründen ein öffentliches Durchgangsrecht.
-Art. 22
-Geltungsbereich; Vorbehalt anderer Gesetze
+
+Art. 2
+
+Definition und Geltungsbereich
+
+Als Weg des Freizeitverkehrs gilt jeder Weg, der einer nicht motorisierten
+Art der Fortbewegung dient, deren primärer Zweck in der Freizeitgestaltung
+oder Erholung liegt. Der Freizeitverkehr unterscheidet sich vom Berufs-,
+Schul- und Pendlerverkehr, der sich hauptsächlich auf städtische Gebiete
+und Agglomerationen konzentriert.
 1
-Dieses Gesetz findet Anwendung auf die in genehmigten Plänen gemäss
-Artikel 6 und folgende festgelegten Fuss- und Wanderwegnetze.
-2
-Vorbehalten bleiben die speziellen Vorschriften anderer Gesetze, insbesondere diejenigen des Strassengesetzes, welches für das Baubewilligungsverfahren betreffend die Werke der Fuss- und Wanderwegnetze anwendbar ist.
-Art. 32
-Netze
+
+* Änderungstabellen am Schluss des Erlasses
+
 1
-Fusswegnetze sind Verkehrsverbindungen für Fussgänger die in der Regel
-im Siedlungsgebiet liegen.
-2
-Wanderwegnetze dienen vorwiegend der Erholung. Sie liegen in der Regel
-ausserhalb des Siedlungsgebietes. Sie sind gegliedert in:
-a) ein Hauptwanderwegnetz, das namentlich erschliesst: internationale und
-interkantonale Verbindungen, nationale und kantonale Wanderrouten, die
-Wandertouren in den Bergmassiven, besonders schöne Gebiete, historische
-und kulturelle Stätten, Pässe, Suonen, wichtige Uferzonen, touristische Anlagen und öffentliche Verkehrshaltestellen;
 
 704.1
--2b) ein Nebenwanderwegnetz, welches andere Verbindungen von regionaler
-oder lokaler Bedeutung enthält.
-Art. 42
+Das vorliegende Gesetz ist auf die genehmigten Wege des Freizeitverkehrs anwendbar.
+2
+
+Bei den Wegen des Freizeitverkehrs wird namentlich unterschieden zwischen:
+3
+
+a)
+
+b)
+c)
+d)
+
+Fuss- und Wanderwegen, welche zu den Wegnetzen gehören, die
+durch das Bundesgesetz über die Fuss- und Wanderwege geregelt
+werden. Auf kantonaler Ebene werden die Wanderwegnetze unterteilt
+in:
+1.
+ein Hauptwanderwegnetz, das namentlich die internationalen
+und interkantonalen sowie die nationalen und kantonalen Wanderrouten, die Wandertouren in den Bergmassiven, die sehenswerten Landschaften, die historischen und kulturellen Stätten,
+die Pässe, die Suonen und Uferzonen von Bedeutung, die touristischen Anlagen und Haltestellen des öffentlichen Verkehrs
+erschliesst,
+2.
+kantonale Fuss- und Wanderwege,
+3.
+ein Nebenwanderwegnetz für die Verbindungen von regionaler
+oder lokaler Bedeutung;
+Fahrradrouten, zu denen namentlich Radwege und Radstreifen gehören;
+Mountainbike-Pisten, zu denen auch die Mountainbike-Abfahrtsstrecken gehören;
+Routen für Winter- und Schneeschuhwanderungen sowie Langlaufloipen.
+
+Art. 3
+
 Zuständigkeit
-1
-Die mit der Raumplanung beauftragte kantonale Dienststelle erstellt in Zusammenarbeit mit den Gemeinden das generelle Konzept und die Sachpläne
-des Hauptwanderwegnetzes.
-2
-Die Planung, Anlage, Kennzeichnung, Erhaltung und der Ersatz der Fussund Wanderwegnetze sind Aufgabe der Gemeinden.
-3
-Die Gemeinden können sich zur Erfüllung ihrer Aufgaben zu Gemeindevereinigungen zusammenschliessen. Sie können überdies bestimmte Aufgaben an
-touristische Vereinigungen oder private Fachorganisationen delegieren.
-Art. 52
-Koordination
-1
-Bei der Planung sind die Konzepte und Sachpläne des Kantons, des Bundes,
-der Nachbarkantone und Nachbarländer zu berücksichtigen.
-2
-Die Netze berücksichtigen andere Interessen, insbesondere diejenigen des
-Tourismus und der Landwirtschaft.
-3
-Der Kanton, insbesondere durch seine Fachstellen, und die Gemeinden arbeiten in allen wesentlichen Bereichen zum Vollzug dieses Gesetzes zusammen.
 
-2. Kapitel: Planung, Anlage, Kennzeichnung, Erhaltung
-und Ersatz
-Art. 62
-Form der Pläne; Auflageverfahren
+Die mit der Raumplanung beauftragte Dienststelle erarbeitet in Zusammenarbeit mit den anderen beteiligten Dienststellen und den Gemeinden
+das generelle Konzept für die Wege des Freizeitverkehrs und erstellt die
+Planung. Die Aufgaben und Zuständigkeiten der anderen kantonalen
+Dienststellen werden im Vollzugsreglement näher bestimmt.
 1
-Die Pläne der Fuss- und Wanderwegnetze sind in der Regel im Massstab
-1:5000 anzufertigen.
+
+Die Planerstellung, die Anlage, die Kennzeichnung, der Unterhalt und der
+Erhalt der Wege und der dazugehörigen Bauwerke fällt unter die Zuständigkeit der Gemeinden, mit Ausnahme der kantonalen Fahrradroute Oberwald - St-Gingolph. Dasselbe gilt auch für die polizeilichen Massnahmen,
+unter Vorbehalt besonderer Kompetenzen anderer Behörden.
 2
-Die Pläne werden von der Gemeindebehörde während 30 Tagen auf dem
-Gemeindebüro öffentlich aufgelegt.
-3
-Diese Auflage ist im Amtsblatt und durch öffentlichen Anschlag in der interessierten Gemeinde bekanntzugeben.
-4
-Aufgehoben.
-5
-Bei unbedeutenden Projekten oder geringfügigen Planänderungen kann auf
-das öffentliche Auflageverfahren verzichtet werden, wenn die Betroffenen
-dem Projekt schriftlich zugestimmt haben oder ihnen Gelegenheit geboten
-wurde, in die abgeänderten Pläne Einsicht zu nehmen und Einsprache zu erheben.
-Art. 7
-Einsprachen
-1
-Einsprachen sind innert 30 Tagen seit der Veröffentlichung im Amtsblatt
-dem Gemeinderat schriftlich und begründet einzureichen.
+
 2
-Zur Einsprache berechtigt sind Personen, die durch die Pläne berührt sind
-und ein schutzwürdiges Interesse an deren Aufhebung oder Änderung haben.
-Einspracheberechtigte Personen sowie die vom Eidgenössischen Departement
-des Innern anerkannten Fachorganisationen von gesamtschweizerischer Be-
 
 704.1
--3deutung haben nach Massgabe von Artikel 44, Absatz 2, VVRG bereits im
-Einspracheverfahren zu handeln.
-Art. 82
-Wirkung der Planauflage; Überweisung der Akten
-1
-Von der Planauflage an darf auf den betroffenen Grundstücken nichts vorgekehrt werden, was die Ausführung des Planes behindert.
-2
-Nach Ablauf der Einsprachefrist überweist die Gemeinde die aufgelegten
-Pläne mit den allfälligen Einsprachen und ihrer Vormeinung dem mit der
-Raumplanung beauftragten Departement.
-Art. 92
-Behandlung der Einsprachen; Genehmigung der Pläne, Wirkung
-1
-Der Staatsrat entscheidet erstinstanzlich über die im Verlaufe der Auflage
-erhobenen Einsprachen, sofern sie nicht privatrechtlicher Natur sind. Er genehmigt die Pläne oder lehnt sie ab.
-2
-Bei der Erstellung eines Werkes im Fuss- und Wanderwegnetz erlässt der
-Staatsrat einen Gesamtentscheid oder einen koordinierten Entscheid, sofern
-dies die Verfahrensvorschriften zulassen.
+Der Kanton ist für die Anlage der kantonalen Fahrradroute Oberwald - StGingolph und deren Anbindung an die wichtigsten Bahnhöfe zuständig. Der
+Kanton ist für die Anlage, die Kennzeichnung, den Unterhalt und den Erhalt
+dieser Fahrradroute verantwortlich. Insbesondere wo kommunale Verkehrswege betroffen sind, agiert der Kanton in Zusammenarbeit mit den Gemeinden. Vorbehalten ist die Übertragung des Unterhalts gemäss der Gesetzgebung über den Wasserbau.
 3
-Die genehmigten Pläne sind im Amtsblatt zu veröffentlichen. Ab diesem
-Zeitpunkt werden sie rechtskräftig.
+
+Die Gemeinden arbeiten zur Erfüllung ihrer Aufgaben gemäss den Bestimmungen der diesbezüglichen Gesetzgebung zusammen.
 4
+
+Art. 4
+
+Koordination und Zusammenarbeit
+
+Bei der Erstellung der Wegpläne sind die Konzepte und allfälligen Sachpläne des Kantons, des Bundes, der Nachbarkantone und der Nachbarländer zu berücksichtigen.
+1
+
+Bei der Ausführung ihrer spezifischen Aufgaben hören die zuständigen
+Behörden jede andere betroffene Behörde an. Sie wägen die verschiedenen vorhandenen Interessen ab, namentlich jene des privaten Grundbesitzes, des Tourismus, der Landwirtschaft, der Forstwirtschaft, der Wildtiere,
+der Natur und Landschaft.
+2
+
+Der Kanton, durch seine Fachstellen, die Gemeinden und die privaten Fachorganisationen arbeiten bei allen für die Anwendung des vorliegenden
+Gesetzes bedeutenden Tätigkeiten zusammen.
+3
+
+2 Plangenehmigung - Aufgaben und Pflichten - Finanzierung
+2.1 Plangenehmigung
+Art. 5
+
+Auflageverfahren
+
+Die Pläne werden von der Standortgemeinde während 30 Tagen auf dem
+Gemeindebüro öffentlich aufgelegt. Die Auflage ist durch Ausschreibung im
+Amtsblatt bekannt zu geben.
+1
+
+Im Vollzugsreglement werden Form und Inhalt der Pläne und der entsprechenden Begleitdokumente für die öffentliche Auflage festgelegt.
+2
+
+3
+
+704.1
+Wenn die Errichtung eines Bauwerks oder eine Bewilligung nach einer
+Spezialgesetzgebung erforderlich sein sollte, sind die dazugehörigen Unterlagen gleichzeitig mit den Unterlagen des betreffenden Weges aufzulegen. Die Spezialgesetze sind anwendbar, unter Vorbehalt der Wahrung des
+Koordinationsgrundsatzes.
+3
+
+Auf die öffentliche Auflage kann verzichtet werden, wenn es sich um ein
+Projekt von geringer Bedeutung oder um geringfügige Änderungen handelt
+und wenn die betroffenen Eigentümer schriftlich ihr Einverständnis gegeben
+haben oder wenn ihnen Gelegenheit zur Kenntnisnahme und zur Einsprache gegeben wurde.
+4
+
+Art. 6
+
+Wirkung der Planauflage
+
+Vom Zeitpunkt der Planauflage an darf auf den betroffenen Grundstücken
+nichts vorgekehrt werden, was die Ausführung des Plans behindert.
+1
+
+Art. 7
+
+Einsprachen
+
+Einsprachen sind innert 30 Tagen seit der Veröffentlichung im Amtsblatt
+der Standortgemeinde schriftlich und begründet einzureichen.
+1
+
+Nach Ablauf der Einsprachefrist überweist die Gemeinde die aufgelegten
+Pläne mit den allfälligen Einsprachen und ihrer Vormeinung an die für die
+Verfahrenskoordination zuständige kantonale Dienststelle.
+2
+
+Art. 8
+
+Behandlung der Einsprachen - Genehmigung der Pläne Rechtswirkung
+
+Die interessierten Dienststellen des Kantons und die privaten Fachorganisationen sind im Genehmigungsverfahren und beim Ersatz von Verkehrswegen anzuhören.
+1
+
+Der Staatsrat entscheidet erstinstanzlich über die während der öffentlichen Planauflage erhobenen Einsprachen, sofern sie nicht privatrechtlicher
+Natur sind. Er genehmigt die Pläne oder lehnt sie ab.
+2
+
+Bei Erstellung von Bauwerken im Zusammenhang mit dem Wegnetz oder
+bei einem Bewilligungsgesuch nach einer Spezialgesetzgebung erlässt der
+Staatsrat einen alleinigen Gesamtentscheid. Die Bewilligungen nach einer
+Spezialgesetzgebung werden in den Gesamtentscheid integriert.
+3
+
+4
+
+Das Inkrafttreten der genehmigten Pläne wird im Amtsblatt veröffentlicht.
+
 Diese Vorschriften gelten sinngemäss für die Abänderung und Anpassung
 der Pläne.
-Art. 10
+5
+
+4
+
+704.1
+2.2 Aufgaben und Pflichten
+Art. 9
+
 Leistung der öffentlichen Körperschaften
-Die Gemeinden, Burgergemeinden und der Staat erlauben den unentgeltlichen
-Durchgang auf ihrem unkultivierten Boden, dessen Gebrauch für Anlage,
-Änderung oder Ersatz von Fuss- und Wanderwegen nötig ist. Im übrigen sind
-die entsprechenden Bestimmungen des Strassengesetzes sinngemäss anwendbar.
+
+Die Gemeinden, Burgergemeinden und der Staat erlauben den unentgeltlichen Durchgang auf ihrem unkultivierten Boden, dessen Nutzung für die
+Anlage oder den Ersatz von Verkehrswegen des Freizeitverkehrs nötig ist,
+vorausgesetzt, dass der Durchgang mit diesem Boden vereinbar ist.
+1
+
+Art. 10
+
+Freie Begehbarkeit und polizeiliche Massnahmen
+
+Die Gemeinde garantiert im Rahmen der geltenden Rechtsordnung die
+freie und möglichst gefahrlose Begehbarkeit der Wege des Freizeitverkehrs
+und sichert den öffentlichen Zugang zu diesen rechtlich ab.
+1
+
+Sie verfügt die Einstellung von Arbeiten, die diesem Gesetz zuwiderlaufen,
+und verlangt die Wiederherstellung des ursprünglichen Zustands.
+2
+
 Art. 11
-Freie Begehbarkeit
-Die Gemeinde garantiert im Rahmen der geltenden Rechtsordnung die freie
-und möglichst gefahrlose Begehbarkeit dieser Wege und sichert den öffentlichen Zugang zu diesen rechtlich ab.
+
+Überlagerung und Kreuzung unterschiedlicher Verkehrswege
+
+Die Verkehrswege sind so anzulegen, dass sich Verkehrswege von unterschiedlicher Art möglichst nicht überlagern. In jedem Fall sind bei Kreuzungen oder Überlagerungen unterschiedlicher Verkehrswege besondere
+Massnahmen wie Zugangsverbot oder Vortrittsregelung zu treffen.
+1
+
 Art. 12
+
+Vortrittsregelung auf Fuss- und Wanderwegen
+
+Auf Fuss- und Wanderwegen haben Fussgänger gegenüber anderen
+Wegbenutzern, die gegebenenfalls zum Anhalten verpflichtet sind, den Vortritt. Unter aussergewöhnlichen Umständen sind Ausnahmen zu dieser Regelung möglich.
+1
+
+Art. 13
+
 Ersatz
+
+Müssen die in den Plänen enthaltenen Wegnetze des Freizeitverkehrs
+oder Teile davon definitiv oder provisorisch aufgehoben werden, hat derjenige, der dies veranlasst, unter Berücksichtigung der lokalen Verhältnisse
+und ganz besonders in den vom Bundesgesetz über Fuss- und Wanderwege vorgesehenen Fällen für angemessenen Ersatz durch bestehende oder
+neu zu schaffende Wege zu sorgen. Für Mountainbike-Abfahrtsstrecken ist
+ein Ersatz allerdings nicht erforderlich.
 1
-Müssen in Plänen rechtskräftig festgelegte Fuss- und Wanderwegnetze ganz
-oder teilweise aufgehoben werden, hat der Verursacher nach den Grundsätzen
-des Bundes hiefür Ersatz zu leisten (Art. 87 FWG).
-2
-Die Artikel 6 ff. dieses Gesetzes sind für die Aufhebung und den Ersatz anwendbar.
-Art. 132
-Vernehmlassung
-Die interessierten Dienststellen des Kantons und die spezialisierten Privatorganisation sind bei der Planung, Anlage, Kennzeichnung, Aufhebung und
-beim Ersatz von Fuss- und Wanderwegen anzuhören.
+
+5
 
 704.1
--42
+Die Artikel 5 und folgende des vorliegenden Gesetzes sind für die Aufhebung und den Ersatz anwendbar.
+2
 
+2.3 Finanzierung
 Art. 14
-Kantonsbeiträge
+
+Finanzierung - Kantonsbeiträge
+
+Für die Finanzierung der Verkehrswege und der Bauwerke kommen die
+Gemeinden auf, mit Ausnahme der kantonalen Fahrradroute Oberwald - StGingolph.
 1
-Der Kanton entrichtet den Gemeinden Beiträge an die Kosten der Planung,
-der Anlage, der Instandstellung, der Verbesserung und der Kennzeichnung des
-Hauptwanderwegnetzes.
+
+Für die kantonale Fahrradroute Oberwald - St-Gingolph übernimmt der
+Kanton die gesamten Kosten für den Bau auf Grundeigentum der Gemeinden und 70 Prozent der Kosten für den Bau auf Grundeigentum des
+Kantons. Der Restbetrag wird von der Gesamtheit der Gemeinden des
+Kantons getragen. Der Unterhalt auf Grundeigentum des Kantons sowie
+die zusätzlichen Kosten betreffend Unterhalt auf Grundeigentum der
+Gemeinden gehen zu 70 Prozent zulasten des Kantons und zu 30 Prozent
+zulasten sämtlicher Gemeinden des Kantons. Die Kennzeichnung wird vom
+Kanton zu 70 Prozent und von der Gesamtheit der Gemeinden zu 30 Prozent finanziert.
 2
-Die Beiträge betragen, zwischen 10 und 40%. Sie werden festgelegt unter
-Berücksichtigung des allgemeinen Interesses, der Gesamtkosten und der Finanzkraft der Gemeinde.
+
+Der Kanton entrichtet den Gemeinden Beiträge an die Kosten der Planer stellung, der Anlage, der Instandstellung, der Verbesserung und der Kennzeichnung. An den laufenden Unterhalt werden keine Beiträge entrichtet.
 3
-Der Kanton kann den privaten Fachorganisationen, namentlich der Walliser
-Dachvereinigung für Wanderwege, für ihre Tätigkeiten im Rahmen dieses
-Gesetzes Beiträge ausrichten.
-Art. 14bis1 Vorbehalt des Subventionsgesetzes
-Die Bestimmungen des Subventionsgesetzes vom 13. November 1995 sind
-auf alle in diesem Erlass vorgesehenen Subventionen unmittelbar und vollumfänglich anwendbar. Die Bestimmungen des vorliegenden Erlasses bleiben
-nur insoweit anwendbar, als sie den Bestimmungen des Subventionsgesetzes
-nicht entgegenstehen.
 
-3. Kapitel: Rechtsschutz und Ausführungsbestimmung
-Art. 152
-Rechtsmittel
-Die Gesetzgebung über das Verwaltungsverfahren und die Verwaltungsrechtspflege ist anwendbar.
-Art. 16
-Ausführung
-1
-Der Staatsrat ist mit dem Vollzug dieses Gesetzes beauftragt.
-2
-Er erlässt ein Ausführungsreglement betreffend die Artikel 3, Absatz 2, 5, 6
-Absatz 1,10,12 Absatz 1 und 14.
+Für die Wege des Hauptwanderwegnetzes sowie für die kantonalen Fussund Wanderwege beträgt der Subventionssatz 50 Prozent. Die Mountainbike-Abfahrtsstrecken werden nicht subventioniert. Des Weiteren können
+Subventionen nur für offiziell genormte Kennzeichnungen entrichtet werden.
+4
 
-4. Kapitel: Schlussbestimmung
-Art. 17
-Inkrafttreten
+Der Kanton kann den privaten Fachorganisationen, namentlich der Walliser Vereinigung für Wanderwege, für ihre Tätigkeit im Rahmen des vorliegenden Gesetzes Beiträge ausrichten.
+5
+
+Art. 15
+
+Vorbehalt des Subventionsgesetzes
+
+Die Bestimmungen des kantonalen Subventionsgesetzes gelten direkt und
+vollständig für die Subventionen gemäss dem vorliegenden Gesetz.
 1
-Dieses Gesetz unterliegt der Volksabstimmung.
-2
-Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens.
-So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 27. Januar
-1988.
-Der Präsident des Grossen Rates: Edouard Delalay
-Die Schriftführer: Antoine Burrin, Peter Amherd
+
+6
 
 704.1
--5Titel und Änderungen
-Publikation
-Ausführungsgesetz zum Bundesbeschluss über
-Fuss- und Wanderwege vom 27. Januar 1988
-GS/VS 1989, 8
+3 Verfahren und Strafbestimmungen
+Art. 16
+
+Verfahren und Rechtsmittel
+
+Ohne anders lautende Bestimmung im vorliegenden Gesetz ist das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege anwendbar.
 1
-Subventionsgesetz vom 13. November 1995: n.:
-Art. 14bis
-GS/VS 1996, 55
+
+Art. 17
+1
+
+Strafbestimmungen
+
+Mit einer Busse belegt wird, wer vorsätzlich oder fahrlässig:
+
+a)
+b)
+c)
+
+eine Pflicht, eine Bedingung, eine Aufgabe, ein Verbot oder eine Einschränkung, die ihm von Gesetzes wegen auferlegt wird, missachtet;
+den in Anwendung des vorliegenden Gesetzes und unter Hinweis auf
+den vorliegenden Absatz verfügten Anweisungen zuwiderhandelt;
+in jedweder Form gegen die Bestimmungen des Gesetzes oder dessen Vollzugsbestimmungen verstösst.
+
+Für die Ahndung von Zuwiderhandlungen sind die Gemeinden beziehungsweise im Fall der Fahrradroute der Kanton zuständig.
 2
-Änderung vom 6. Dezember 2002: n.t.: Art. 1-6, 8,
-9, 14, 15
-Abl. Nr. 17/2006
 
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+4 Schlussbestimmungen
+Art. 18
 
-In Kraft
-18.8.1989
-1.5.1996
-1.5.2006
+Vollzug
+
+Der Staatsrat erlässt die zum Vollzug des vorliegenden Gesetzes notwendigen Bestimmungen.
+1
+
+Art. 19
+
+Gesetzesänderungen und -aufhebungen
+
+Alle dem vorliegenden Gesetz zuwiderlaufenden Bestimmungen werden
+mit dessen Inkrafttreten aufgehoben. Dies gilt insbesondere für das Ausführungsgesetz zum Bundesgesetz über Fuss- und Wanderwege vom 27. Januar 1988 (AGFWG).
+1
+
+2
+
+Das Strassengesetz vom 3. September 1965 wird geändert.
+
+7
+
+704.1
+Art. 20
+
+Übergangsbestimmungen
+
+Die Bestimmungen des vorliegenden Gesetzes sind auf die Verfahren, die
+zum Zeitpunkt der Inkraftsetzung des Gesetzes bereits eingeleitet worden
+sind, anwendbar.
+1
+
+Unter Vorbehalt von Absatz 3 ist jeder Weg des Freizeitverkehrs den Anforderungen des vorliegenden Gesetzes unterstellt und innerhalb von fünf
+Jahren nach dessen Inkraftsetzung einem Genehmigungsverfahren zu unterziehen.
+2
+
+Für die nachstehenden Fälle gelten die folgenden Übergangsbestimmungen:
+3
+
+a)
+
+b)
+
+c)
+
+d)
+
+8
+
+sämtliche Genehmigungen betreffend Fuss- und Wanderwegnetze,
+welche gemäss der Gesetzgebung über die Fuss- und Wanderwege
+genehmigt wurden, werden anerkannt;
+sämtliche Genehmigungen betreffend Fahrradrouten, welche von der
+für die Strassensignalisation zuständigen kantonalen Behörde genehmigt wurden, werden anerkannt;
+sämtliche Genehmigungen betreffend Mountainbike-Pisten, welche
+gemäss der Strassengesetzgebung genehmigt wurden, werden anerkannt;
+sämtliche Genehmigungen betreffend Rollerskate-Pisten, welche von
+der für die Strassensignalisation zuständigen kantonalen Behörde genehmigt wurden, werden anerkannt.
+
+704.1
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+14.09.2011
+
+Inkrafttreten
+01.01.2012
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+Quelle Publikation
+BO/Abl. 38/2011
+
+9
+
+704.1
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+
+10
+
+Beschluss
+14.09.2011
+
+Inkrafttreten
+01.01.2012
+
+Änderung
+Erstfassung
+
+Quelle Publikation
+BO/Abl. 38/2011
