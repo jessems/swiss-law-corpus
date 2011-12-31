@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.1"
 title: "Organisationsverordnung der Direktion der Justiz und des Innern"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/132980/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/132982/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23692"
 format: "pdf"
 ---
@@ -33,9 +33,8 @@ a. Bereiche:
 4. Gemeindeamt (GAZ),
 b. Fachämter:
 1. Handelsregisteramt (HRA),
-2. Amt für berufliche Vorsorge und Stiftungen (BVS),
-3. Statistisches Amt (STAT),
-4. Staatsarchiv (StAZ),
+2.15 Statistisches Amt (STAT),
+3.15 Staatsarchiv (StAZ),
 c. Fachstellen:
 1. Fachstelle für Gleichstellung von Frau und Mann (FFG),
 2. Fachstelle für Integrationsfragen (FS Integration),
@@ -44,7 +43,7 @@ c. Fachstellen:
 2 Die Gliederung der Bereiche und der Fachämter richtet sich nach
 Anhang 1 dieser Verordnung.
 
-1. 4. 11 - 72
+1. 4. 12 - 76
 
 1
 
@@ -55,7 +54,7 @@ Bereiche
 
 Organisationsverordnung – Direktion der Justiz und des Innern
 
-§ 2.14 1 Der Direktion sind die Bezirksratskanzleien angegliedert.
+§ 2. 1 Der Direktion sind die Statthalterämter und die Bezirksratskanzleien angegliedert.15
 2 Für diese gilt die Verordnung direkt, wo es ausdrücklich erwähnt
 ist, und sinngemäss, soweit dies mit deren Funktion und Aufgaben vereinbar ist.
 
@@ -131,7 +130,7 @@ e. Qualitätsmanagement.
 4 Sie oder er kann im Einvernehmen mit der Direktionsvorsteherin
 oder dem Direktionsvorsteher bestimmte Aufgaben an seine Stellvertretung oder andere Mitarbeitende des Generalsekretariats zur selbstständigen Erledigung übertragen.
 
-1. 4. 11 - 72
+1. 4. 12 - 76
 
 3
 
@@ -212,7 +211,7 @@ f. Case Management (Rehabilitations-Unterstützung),
 g. Unterstützung der Verwaltungseinheiten bei personalrechtlichen
 Konflikten und Vertretung der Direktion bei Personalrechtsstreitigkeiten.
 
-1. 4. 11 - 72
+1. 4. 12 - 76
 
 5
 
@@ -302,7 +301,7 @@ c. Beförderungen, die eine Überschreitung der hierfür zur Verfügung
 stehenden Lohnsumme nach sich ziehen,
 d. Festlegung ihrer oder seiner Stellvertretung.
 
-1. 4. 11 - 72
+1. 4. 12 - 76
 
 7
 
@@ -384,7 +383,7 @@ das Budget gedeckt sind.
 2 Reicht das Budget einer Verwaltungseinheit oder des Generalsekretariats voraussichtlich nicht aus, ist der Direktionsvorsteherin
 oder dem Direktionsvorsteher frühzeitig ein Antrag für einen Nachtragskredit zu unterbreiten.
 
-1. 4. 11 - 72
+1. 4. 12 - 76
 
 9
 
@@ -445,32 +444,31 @@ ihrer Ziele ein und nutzen die ihnen gewährten Freiräume.
 
 B. Führungsinstrumente der Direktionsvorsteherin oder des
 Direktionsvorstehers
-§ 29. 1 Die Geschäftsleitung der Direktion setzt sich aus der GeschäftsDirektionsvorsteherin oder dem Direktionsvorsteher und aus folgen- leitung
-a. Zusammenden Mitgliedern zusammen:
+§ 29.15 1 Die Leitungskonferenz setzt sich aus der Direktionsvor- Leitungssteherin oder dem Direktionsvorsteher und aus folgenden Mitgliedern konferenz
+a. Zusammenzusammen:
 setzung und
-a. Generalsekretärin oder Generalsekretär und deren bzw. dessen Aufgaben
-Stellvertretung,
-b. Leiterinnen und Leiter der Bereiche gemäss § 1 Abs. 1 lit. a,
-c. Leiterin oder Leiter eines Fachamts gemäss § 1 Abs. 1 lit. b mit
-Rotation nach 2 Jahren,
-d. Leiterin oder Leiter der Hauptabteilung LFC und des Personaldienstes,
-e. Direktionscontrollerin oder Direktionscontroller.
-2 Die Geschäftsleitung
+a. dem ihr oder ihm direkt unterstellten Kader,
+Aufgaben
+b. dem der Generalsekretärin oder dem Generalsekretär direkt unterstellten Kader,
+c. der Direktionscontrollerin oder dem Direktionscontroller.
+2 Die Leitungskonferenz
 a. unterstützt und berät die Direktionsvorsteherin oder den Direktionsvorsteher in Fragen der Führung und Aufgabenerfüllung der
 Direktion,
 b. erarbeitet Grundlagen für die Direktionsstrategie in den Querschnittaufgaben, insbesondere für die Personalpolitik und für die
 Informatik sowie für den Einsatz von Controllinginstrumenten,
-c. pflegt den Informationsaustausch.
-§ 30. 1 Die Sitzungen der Geschäftsleitung finden in der Regel b. Sitzungen
-alle zwei Monate statt. Sie werden von der Direktionsvorsteherin oder und Klausur
-dem Direktionsvorsteher, im Verhinderungsfall von der Generalsekretärin oder dem Generalsekretär geleitet. Das Generalsekretariat stellt
-den Mitgliedern die Traktandenliste und begleitende Unterlagen rechtzeitig vor der Sitzung zu.
-2 Die Geschäftsleitung führt jährlich eine Klausurtagung zu besonderen Schwerpunktthemen durch.
+c. pflegt den Informationsaustausch,
+d. erörtert Schwerpunktthemen aus aktuellem Anlass, die die Mehrheit der Verwaltungseinheiten betreffen.
+§ 30.15 1 Die Sitzungen der Leitungskonferenz finden zwei- bis b. Sitzungen
+und Klausur
+dreimal pro Jahr statt.
+2 Einmal pro Jahr wird eine Klausur zu besonderen Schwerpunktthemen durchgeführt.
 3 Bei Bedarf werden Fachpersonen oder Vertretungen der Verwaltungseinheiten beigezogen.
-4 Zu den Sitzungen und Klausuren werden ein Beschlussprotokoll
-und eine Pendenzenliste geführt.
+§ 31.15 1 Zur Koordination der Planung und Steuerung der Aufga- Strafjustizbenerfüllung im Bereich der Strafjustiz führt die Direktionsvorstehe- rapport
+rin oder der Direktionsvorsteher drei- bis fünfmal pro Jahr einen besonderen Rapport durch, an welchem teilnehmen:
+a. die Generalsekretärin oder der Generalsekretär und deren bzw.
+dessen Stellvertretung,
 
-1. 4. 11 - 72
+1. 4. 12 - 76
 
 11
 
@@ -478,16 +476,9 @@ und eine Pendenzenliste geführt.
 
 Organisationsverordnung – Direktion der Justiz und des Innern
 
-Rapport
-Strafjustiz
-
-§ 31. 1 Zur Koordination der Planung und Steuerung der Aufgabenerfüllung im Bereich der Strafjustiz führt die Direktionsvorsteherin oder der Direktionsvorsteher vor den ordentlichen Sitzungen der
-Geschäftsleitung einen besonderen Rapport durch, an welchen teilnehmen:
-a. Generalsekretärin oder Generalsekretär und deren bzw. dessen
-Stellvertretung,
-b. Leiterinnen und Leiter des Amtes für Justizvollzug, des Bereichs
-Strafverfolgung Erwachsene und des Bereichs Jugendstrafrechtspflege,
-c. weitere Personen nach Bedarf und vorgängiger Absprache.
+b. die Leiterinnen und Leiter des Amtes für Justizvollzug, des Bereichs Strafverfolgung Erwachsene und des Bereichs Jugendstrafrechtspflege,
+c. eine Vertreterin oder ein Vertreter der Statthalterinnen und Statthalter, sofern Themen aus dem Bereich des Übertretungsstrafrechts behandelt werden,
+d. weitere Personen nach Bedarf und vorgängiger Absprache.
 2 Im Rapport werden insbesondere folgende Inhalte thematisiert:
 a. Strategieentwicklung und Strategiekoordination einschliesslich
 Massnahmenplanung und Controlling,
@@ -495,7 +486,6 @@ b. Entwicklung und Evaluation von gemeinsamen Projekten, allenfalls unter Einbez
 c. Koordination, Festlegung und Bereinigung von Abläufen und
 Schnittstellen.
 3 Das Generalsekretariat bereitet im Einvernehmen mit den Teilnehmenden die Traktandenliste vor, besorgt die Verteilung von Unterlagen und erstellt ein Beschlussprotokoll sowie eine Pendenzenliste.
-
 Rapporte der
 Verwaltungseinheiten
 a. Zweck, Inhalt
@@ -511,6 +501,8 @@ d. Orientierung über wichtige Projekte, Entwicklungen, besondere
 Vorfälle und Personalia aus der Verwaltungseinheit und ihrem
 Umfeld,
 e. Zielvereinbarung und Mitarbeitendenbeurteilung mit den Leiterinnen und Leitern der Verwaltungseinheiten.
+3 Die Rapporttermine werden mit den Verwaltungseinheiten frühzeitig für das ganze Jahr vereinbart. Nach Bedarf können zusätzliche
+Sitzungen festgelegt werden.
 
 12
 
@@ -518,48 +510,44 @@ Organisationsverordnung – Direktion der Justiz und des Innern
 
 172.110.1
 
-3 Die Rapporttermine werden mit den Verwaltungseinheiten frühzeitig für das ganze Jahr vereinbart. Nach Bedarf können zusätzliche
-Sitzungen festgelegt werden.
-
-§ 33. 1 An den Rapporten nehmen teil:
+§ 33.15 1 An den Rapporten nehmen teil:
 b. Teilnehmende
 a. die Direktionsvorsteherin oder der Direktionsvorsteher,
-b. die Generalsekretärin oder der Generalsekretär und/oder deren
+b. die Leiterin oder der Leiter der Verwaltungseinheit,
+c. nach Bedarf:
+1. die Generalsekretärin oder der Generalsekretär und/oder deren
 bzw. dessen Stellvertretung,
-c. die Leiterin oder der Leiter der Verwaltungseinheit,
-d. weitere Personen nach Bedarf.
+2. die Leiterin oder der Leiter des zuständigen Fachteams des Bereichs SFR,
+3. weitere Personen.
 2 Die Sitzungen werden von der Direktionsvorsteherin oder dem
 Direktionsvorsteher und im Verhinderungsfall von der Generalsekretärin oder dem Generalsekretär geleitet.
 § 34. 1 Die Leiterin oder der Leiter der Verwaltungseinheit ist c. Vorbereitung
 für die Erstellung einer Traktandenliste besorgt. Traktandenliste und und Protokoll
 begleitende Unterlagen werden den Teilnehmenden rechtzeitig übermittelt. Ergänzungen der Traktandenliste durch weitere Teilnehmende
-werden der Leiterin oder dem Leiter der Verwaltungseinheit rechtzeitig mitgeteilt.
+werden der Leiterin oder dem Leiter der Verwaltungseinheit rechtzeitig mitgeteilt.15
 2 Die Verwaltungseinheit erstellt ein Beschlussprotokoll und eine
 Pendenzenliste.
-§ 35. 1 Die Direktionsvorsteherin oder der Direktionsvorsteher Direktionsrapport
-führt zweimal jährlich einen Direktionsrapport durch.
-2 Am Rapport nehmen teil:
-a. die ihr oder ihm direkt unterstellten Kader,
-b. die erste Kaderstufe der Verwaltungseinheiten und des Generalsekretariats,
-c. Kadervertretungen der administrativ angegliederten Bereiche.
-3 Die Direktionsrapporte dienen der Information, der Koordination
-und der gegenseitigen Vernetzung. Hierfür werden insbesondere folgende Inhalte thematisiert:
-a. Zielvorgaben, Planung und allgemeine Informationen aus dem
-Regierungsrat,
-b. Zielvorgaben, Planung, Projekte und Weisungen der Direktion,
-c. Zielvorgaben, Aufgaben, Planung und Projekte der Verwaltungseinheiten,
-d. Informationen aus anderen Gremien, insbesondere Bundesbehörden, interkantonalen Konferenzen, dem Kantonsrat und den Gerichten.
+§ 35.15 1 Die Direktionsvorsteherin oder der Direktionsvorsteher Direktionskonferenz
+führt ein- bis zweimal jährlich eine Direktionskonferenz durch.
+2 An der Konferenz nehmen teil:
+a. die Teilnehmenden der Leitungskonferenz gemäss § 29 Abs. 1,
+b. die zweite Kaderstufe der Bereiche und Fachämter gemäss Anhang 1,
+c. Kadervertretungen der administrativ angegliederten Bereiche,
+d. weitere Personen nach Bedarf und vorgängiger Absprache.
+3 Die Direktionskonferenz dient der Information, der Koordination und der gegenseitigen Vernetzung. Hierfür werden insbesondere
+folgende Inhalte thematisiert:
+a. Querschnittthemen,
+b. direktionsübergreifende Schwerpunktthemen,
+c. Weiterbildung,
+d. Informationen durch Externe aus ausgewählten Bereichen.
 
-1. 4. 11 - 72
+1. 4. 12 - 76
 
 13
 
 172.110.1
 
 Organisationsverordnung – Direktion der Justiz und des Innern
-
-4 Die Direktion führt bei Bedarf weitere, den in Abs. 3 genannten
-Zwecken dienende Veranstaltungen durch.
 
 C. Kommunikation
 Grundsatz
@@ -597,23 +585,22 @@ in den Verwaltungseinheiten.
 2 Die Fachverantwortlichen im Generalsekretariat erteilen Aufträge
 in der Regel per E-Mail an die zuständige Fachperson in der Verwaltungseinheit. Sie bedienen die Leiterin oder den Leiter der Verwaltungseinheit sowie die Direktionsvorsteherin oder den Direktionsvorsteher oder die Generalsekretärin oder den Generalsekretär zeitgleich
 mit Kopien.
+3 Die Auftragserteilung enthält Angaben zu
+a. Gegenstand und Kontext,
+b. Terminen und Form,
+c. Zuständigkeiten.
 14
 
 Organisationsverordnung – Direktion der Justiz und des Innern
 
 172.110.1
 
-3
-
-Die Auftragserteilung enthält Angaben zu
-a. Gegenstand und Kontext,
-b. Terminen und Form,
-c. Zuständigkeiten.
 4 Die Empfängerin oder der Empfänger besorgt den Einbezug von
 Vorgesetzten und weiteren Beteiligten in der Verwaltungseinheit und
 sorgt für die fristgerechte Zustellung der Erledigung.
 5 Anträge und Anfragen von Verwaltungseinheiten an die Querschnittdienste des Generalsekretariats von grundsätzlicher Bedeutung
 erfolgen immer schriftlich oder per E-Mail über die Leitung.
+
 § 40. 1 Der Personaldienst steht sämtlichen Mitarbeitenden für Beratungen
 personalrechtliche Fragen sowie für die persönliche Beratung direkt des Personaldienstes
 zur Verfügung.
@@ -630,29 +617,25 @@ der Bundeskanzlei.
 § 40 c.13 1 In jeder Verwaltungseinheit verfügen mindestens eine SignaturPerson und eine Stellvertretung über eine qualifizierte elektronische berechtigte
 Signatur nach Art. 7 VeÜ-ZSSchK11 (signaturberechtigte Personen). Person
 2 Die Verwaltungseinheiten melden die signaturberechtigten Personen der Hauptabteilung LFC. Sie führt eine Liste über diese Personen.
-
-1. 4. 11 - 72
-
-15
-
-172.110.1
-
-Organisationsverordnung – Direktion der Justiz und des Innern
-
-Elektronische
+§ 40 d.13 1 Die signaturberechtigte Person prüft regelmässig, ob Elektronische
 Eingabe an die
-Verwaltung
-
-§ 40 d.13 1 Die signaturberechtigte Person prüft regelmässig, ob
 elektronische Eingaben eingegangen sind.
+Verwaltung
 2 Erfolgt eine elektronische Eingabe, führt sie den Trägerwandel
 nach Art. 13 VeÜ-ZSSchK11 durch und stellt den Papierausdruck der
 zuständigen Person auf dem üblichen Postweg zu.
 
+1. 4. 12 - 76
+
+15
+
+172.110.1
 Elektronische
 Zustellung
 durch die
 Verwaltung
+
+Organisationsverordnung – Direktion der Justiz und des Innern
 
 § 40 e.13 1 Verlangt eine Person die elektronische Zustellung von
 Mitteilungen gemäss Art. 9 Abs. 3 oder Art. 12 Abs. 1 VeÜ-ZSSchK11,
@@ -679,16 +662,19 @@ Verwaltungseinheiten der Direktion, ist es dem Generalsekretariat zu
 überweisen.
 4 In Zweifelsfällen nehmen die Verwaltungseinheiten vor der Erteilung von Auskünften an Medien und Dritte auf dem Dienstweg Rücksprache mit der Direktion.
 
+Medienmitteilungen
+
+§ 42. 1 Die Verwaltungseinheiten stellen Medienmitteilungen und
+Einladungen zu Medienanlässen der oder dem Kommunikationsbeauftragten der Direktion zu. Diese oder dieser leitet sie an die Kommunikationsabteilung des Regierungsrates zur zentralen Verbreitung weiter.
+2 Vorbehalten bleibt die Verbreitung von Medieninformationen über
+die entsprechenden Dienste der Polizeikorps im Rahmen von Strafuntersuchung und Strafvollzug.
+
 16
 
 Organisationsverordnung – Direktion der Justiz und des Innern
 
 172.110.1
 
-§ 42. 1 Die Verwaltungseinheiten stellen Medienmitteilungen und MedienEinladungen zu Medienanlässen der oder dem Kommunikationsbeauf- mitteilungen
-tragten der Direktion zu. Diese oder dieser leitet sie an die Kommunikationsabteilung des Regierungsrates zur zentralen Verbreitung weiter.
-2 Vorbehalten bleibt die Verbreitung von Medieninformationen über
-die entsprechenden Dienste der Polizeikorps im Rahmen von Strafuntersuchung und Strafvollzug.
 § 43. 1 Ton- und Bildaufnahmen, die den Alltag von Verwaltungs- Ton- und Bildeinheiten, die in sensiblen Aufgabenbereichen tätig sind, dokumentie- aufnahmen,
 ren und inhaltlich über Kurzinterviews hinausgehen, sind von der Lei- Dokumentationen
 terin oder dem Leiter der Verwaltungseinheit zu bewilligen.
@@ -709,15 +695,6 @@ haben Inhalt und Erscheinung ihres Auftritts der Bedeutung der Angelegenheit und
 6. Abschnitt: Schlussbestimmungen14
 § 45. Die Verwaltungseinheiten erlassen die Organisationsrege- Umsetzung
 lungen gemäss § 15 bis 31. Dezember 2010.
-
-1. 4. 11 - 72
-
-17
-
-172.110.1
-
-Organisationsverordnung – Direktion der Justiz und des Innern
-
 § 46. Diese Verordnung tritt am 1. November 2009 in Kraft.
 
 Inkrafttreten
@@ -730,8 +707,20 @@ LS 170.4.
 4 LS 172.16.
 5 LS 175.2.
 6 LS 611.
-7 LS 611.2.
-8 SR 210.
+2
+
+1. 4. 12 - 76
+
+17
+
+172.110.1
+
+7
+
+Organisationsverordnung – Direktion der Justiz und des Innern
+
+LS 611.2.
+SR 210.
 9 SR 211.112.2.
 10 SR 272.
 11 SR 272.1.
@@ -740,7 +729,9 @@ LS 170.4.
 Kraft seit 1. Januar 2011.
 14 Fassung gemäss Vfg. vom 9. Dezember 2010 (OS 66, 6; ABl 2010, 3096). In
 Kraft seit 1. Januar 2011.
-2
+15 Fassung gemäss Vfg. vom 16. Januar 2012 (OS 67, 77; ABl 2012, 129). In Kraft
+seit 1. Januar 2012.
+8
 
 18
 
@@ -754,7 +745,9 @@ Verwaltungseinheit
 Gliederung
 
 1. Bereiche
-1.1 Amt für Justizvollzug
+1.1
+
+Amt für Justizvollzug
 
 a. Stabsdienst
 b. Bewährungs- und Vollzugsdienste
@@ -763,14 +756,21 @@ d.14 Justizvollzugsanstalt Pöschwies
 e. Massnahmenzentrum Uitikon
 f. Gefängnisse Kanton Zürich
 
-1.2 Strafverfolgung Erwachsene a.
+1.2
+
+Strafverfolgung
+Erwachsene
+
+a.
 b.
 
 c.
 
-1.3 Jugendstrafrechtspflege
+1.3
 
-1. 4. 11 - 72
+Jugendstrafrechtspflege
+
+1. 4. 12 - 76
 
 Oberstaatsanwaltschaft (OSTA)
 Allgemeine Staatsanwaltschaften (ASTA):
@@ -805,7 +805,7 @@ Verwaltungseinheit
 
 Gliederung
 
-1.4 Gemeindeamt
+1.4
 
 a.
 b.
@@ -829,17 +829,7 @@ Finanzen und Controlling
 Kundendienst und Logistik
 Sachbearbeitungen 1–3
 
-2. Fachämter
-2.1 Handelsregisteramt
-
-2.2 Amt für berufliche Vorsorge a.
-und Stiftungen
-b.
-
-Teams 1 und 2
-Team Support
-
-2.3 Statistisches Amt
+2.215 Statistisches Amt
 
 a.
 b.
@@ -853,7 +843,7 @@ Analysen und Studien
 Wahlen, Abstimmungen und E-Voting
 Spezielle Projekte und Prozesse
 
-2.4 Staatsarchiv
+2.315 Staatsarchiv
 
 a.
 b.
@@ -867,7 +857,14 @@ Individuelle Kundendienste
 Beständeerhaltung
 Editionsprojekte
 
+Gemeindeamt
+
+2. Fachämter
+2.1
+
 20
+
+Handelsregisteramt
 
 Organisationsverordnung – Direktion der Justiz und des Innern
 
@@ -893,24 +890,26 @@ kommunaler Zivilstandsämter,
 c. Geschäfte als vormundschaftliche Aufsichtsbehörde
 zweiter Instanz, soweit nicht der Rekurs an das Obergericht gegeben ist.
 
-Anhang 3: Allgemeine Ausgabenkompetenzen (§ 21 Abs. 1 lit. a)
+Anhang 3: Allgemeine Ausgabenkompetenzen (§ 21 Abs. 1 lit. a)15
 Einheiten
 
-Generalsekretariat:
+a. Generalsekretariat:
 – Generalsekretär/in
 – LFC
 – PD
-Bereiche
-Fachämter
-Fachstellen
+b. Bereiche
+c. Fachämter
+d. Fachstellen
+e. Statthalter/-in
+f. Bezirksratspräsident/-in
 
-1. 4. 11 - 72
+1. 4. 12 - 76
 
 Kompetenzgrenzen (in Fr.)
 Einmalige
-Jährliche wiederkehrende
+Wiederkehrende Ausgaben
 Ausgaben
-Ausgaben
+jährlich bis
 
 500 000
 200 000
@@ -918,12 +917,16 @@ Ausgaben
 1 000 000
 300 000
 150 000
+150 000
+150 000
 
 100 000
 100 000
 20 000
 200 000
 60 000
+30 000
+30 000
 30 000
 
 21
@@ -933,22 +936,48 @@ Ausgaben
 Organisationsverordnung – Direktion der Justiz und des Innern
 
 Anhang 4: Ausgabenkompetenzen beim Gesetzesvollzug
-(§ 21 Abs. 1 b)
+(§ 21 Abs. 1 lit. b)
 Nr.
 
 Erlass
+
+LS 132.115 Finanzausgleichsgesetz
+– Ressourcenzuschuss
+– Demografischer
+Sonderlastenausgleich
+– Geografisch-topografischer
+Sonderlastenausgleich
+– Individueller Sonderlastenausgleich
+– Zentrumslastenausgleich
+– Übergangsausgleich
+LS 161
+
+LS 321
+SR 312.0
+
+LS 331
+
+22
 
 Norm
 
 Ausgabenkompetenz
 (in Franken)
 
-§ 11 Abs. 2
-§ 20
-§ 26
+§ 12
+§ 19
 
 unbegrenzt
-einmalig bis 2 Mio.
+unbegrenzt
+
+§ 22
+
+unbegrenzt
+
+§ 25
+unbegrenzt
+§§ 29 und 30 unbegrenzt
+§ 37
 unbegrenzt
 
 Gesetz über die politischen Rechte
@@ -982,20 +1011,8 @@ unbegrenzt
 
 unbegrenzt
 
-LS 132.1 Finanzausgleichsgesetz
-– Steuerkraftausgleich
-– Investitionsbeiträge
-– Steuerfussausgleich
-LS 161
-
-LS 321
-
-SR 312.0 Schweizerische Strafprozessordnung
+Schweizerische Strafprozessordnung
 – Kosten einer Strafuntersuchung
-LS 331
-
-LS 341
-
 Straf- und Justizvollzugsgesetz
 – Kosten des Vollzugs einer strafrechtlichen Sanktion gegenüber
 einer erwachsenen Person
@@ -1003,15 +1020,36 @@ einer erwachsenen Person
 Schutzmassnahmen und Strafen
 gemäss Jugendstrafrecht
 
+Organisationsverordnung – Direktion der Justiz und des Innern
+Nr.
+
+Erlass
+
+LS 341
+
 Einführungsgesetz zum Opferhilfegesetz
 – Entschädigung und Genugtuung
-§§ 8 ff.
 an Opfer
 
-SR 312.5 Opferhilfegesetz
+SR 312.5
+
+1. 4. 12 - 76
+
+Opferhilfegesetz
 – Beiträge für Hilfeleistungen Dritter
 
-22
+172.110.1
+
+Norm
+
+Ausgabenkompetenz
+(in Franken)
+
+§§ 8 ff.
+
+– einmalig bis 1 Mio.
+– wiederkehrend bis
+200 000
 
 Art. 16
 
@@ -1019,6 +1057,4 @@ Art. 16
 – wiederkehrend bis
 200 000
 
-– einmalig bis 1 Mio.
-– wiederkehrend bis
-200 000
+23
