@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Legge federale del 16 dicembre 1994 sugli acquisti pubblici (LAPub)"
 short: "LAPub"
 lang: "it"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20100701-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ sugli acquisti pubblici
 172.056.1
 
 (LAPub)
-del 16 dicembre 1994 (Stato 1° luglio 2010)
+del 16 dicembre 1994 (Stato 1° gennaio 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto l’articolo 85 numero 1 della Costituzione federale1;
+visto l’articolo 85 numero 1 della Costituzione federale1 (Cost.);
 in esecuzione dell’Accordo GATT del 15 aprile 19942 sugli appalti pubblici
 (Accordo GATT);
 visto il messaggio del Consiglio federale del 19 settembre 19943,
@@ -64,7 +64,7 @@ i Politecnici federali ed i loro istituti di ricerca;
 
 RU 1996 508
 1
-[CS 1 3]. Vedi ora l’art. 164 cpv. 1 lett. g della Cost. federale del 18 apr. 1999 (RS 101).
+[CS 1 3]. Vedi ora l’art. 164 cpv. 1 lett. g della Cost. del 18 apr. 1999 (RS 101).
 2
 RS 0.632.231.422
 3
@@ -207,26 +207,22 @@ Entità della commessa
 1 La presente legge si applica unicamente se il valore stimato della commessa pub-
 
 blica da appaltare raggiunge il seguente valore soglia, esclusa l’imposta sul valore
-aggiunto:7
-
-7
-
+aggiunto:
 a.
 
-263 000 franchi per forniture;
+230 000 franchi per forniture;
 
 b.
 
-263 000 franchi per prestazioni di servizi;
+230 000 franchi per servizi;
 
 c.
 
-10,07 milioni di franchi per opere edili;
+8,7 milioni di franchi per opere edili;
 
-Per il secondo semestre dell’anno 2010 e per l’anno 2011 questi valori soglia ammontano
-rispettivamente a 230 000 franchi per forniture e per prestazioni di servizi; 8,7 milioni di
-franchi per opere edili e 700 000 franchi per forniture, prestazioni di servizi e commesse
-giusta la lett. d (art. 1 dell’O del DFE dell'11 giu. 2010 – RU 2010 2647).
+d.
+
+700 000 franchi per:
 
 3
 
@@ -234,12 +230,18 @@ giusta la lett. d (art. 1 dell’O del DFE dell'11 giu. 2010 – RU 2010 2647).
 
 Regolamenti per l'amministrazione
 
-d.8 806i000 franchi per forniture e servizi su incarico di un committente giusta
-l’articolo 2 capoverso 2 o per commesse che i servizi automobilistici della
-Posta svizzera appaltano in esecuzione delle loro attività di trasporto passeggeri in Svizzera.
+1.
+
+forniture e servizi su incarico di un committente giusta l’articolo 2
+capoverso 2 LAPub,
+commesse che i servizi automobilistici della Posta Svizzera appaltano
+in esecuzione della loro attività di trasporto passeggeri in Svizzera.7
+
+2.
+
 2 D’intesa con il Dipartimento federale delle finanze (DFF), il Dipartimento federale
 
-dell’economia (DFE)9 adegua periodicamente i valori soglia ai dati dell’Accordo
+dell’economia (DFE)8 adegua periodicamente i valori soglia ai dati dell’Accordo
 GATT.
 Art. 7
 
@@ -276,28 +278,31 @@ Principi procedurali
 1 Nell’aggiudicazione di commesse pubbliche devono essere osservati i seguenti
 
 principi:
-a.
+
+7
 
 8
-9
 
 4
 
+a.
+
 il committente assicura in tutte le fasi della procedura la parità di trattamento
 tra gli offerenti svizzeri ed esteri;
-
-Nuovo testo giusta il n. 3 dell’all. alla L sull’organizzazione delle poste del
-30 apr. 1997, in vigore dal 1° gen. 1998 (RU 1997 2465; FF 1996 III 1201).
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-
-172.056.1
-
-Acquisti pubblici
 
 b.
 
 il committente aggiudica la commessa per prestazioni in Svizzera solo ad
 offerenti che garantiscono il rispetto delle disposizioni in materia di protezione del lavoro e delle condizioni di lavoro della manodopera. Sono determinanti le disposizioni vigenti nel luogo della prestazione;
+
+Aggiornato giusta l’art. 1 dell’O del DFE del 23 nov. 2011 sull’adeguamento dei valori
+soglia degli acquisti pubblici per gli anni 2012 e 2013, in vigore il 1° gen. 2012 al
+31 dic. 2013 (RU 2011 5581).
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+
+172.056.1
+
+Acquisti pubblici
 
 c.
 
@@ -328,7 +333,7 @@ Art. 10
 
 Sistema di verifica
 
-1 Il committente10 può disporre un sistema di verifica dell’idoneità al quale saranno
+1 Il committente9 può disporre un sistema di verifica dell’idoneità al quale saranno
 
 sottoposti gli offerenti.
 2 Gli offerenti che soddisfano i criteri di cui all’articolo 9 vengono iscritti in un
@@ -342,9 +347,6 @@ Esclusione o revoca dell’aggiudicazione
 
 Il committente può revocare l’aggiudicazione o escludere determinati offerenti dalla
 procedura nonché stralciarli dall’elenco di cui all’articolo 10, in particolare qualora:
-
-10
-
 a.
 
 non adempiano più i criteri d’idoneità previsti dall’articolo 9;
@@ -368,21 +370,25 @@ abbiano pattuito comportamenti tali da impedire un’effettiva libera concorrenz
 f.
 
 penda nei loro confronti una procedura di fallimento.
-Termine rettificato dalla Commissione di redazione dell’AF [art. 33 LRC –
-RU 1974 1051].
 
-5
-
-172.056.1
 Art. 12
-
-Regolamenti per l'amministrazione
 
 Specificazioni tecniche
 
 1 Il committente definisce le necessarie specificazioni tecniche nella documentazione
 
 del bando, dell’aggiudicazione e del contratto.
+9
+
+Termine rettificato dalla Commissione di redazione dell’AF (art. 33 LRC;
+RU 1974 1051).
+
+5
+
+172.056.1
+
+Regolamenti per l'amministrazione
+
 2 A tal fine tiene conto, per quanto possibile, delle norme internazionali o di quelle
 
 nazionali che traspongono norme internazionali.
@@ -431,13 +437,6 @@ Termini
 Il Consiglio federale fissa i termini che devono essere osservati secondo l’Accordo
 GATT nella procedura di aggiudicazione e nella pubblicazione della decisione di
 appalto.
-
-6
-
-172.056.1
-
-Acquisti pubblici
-
 Art. 18
 
 Bando
@@ -448,9 +447,15 @@ tiva deve essere messa a pubblico concorso singolarmente.
 2 I committenti di cui all’articolo 2 capoverso 2 e i servizi automobilistici della Posta
 
 svizzera, per quanto l’aggiudicazione avvenga in esecuzione delle loro attività di
+6
+
+172.056.1
+
+Acquisti pubblici
+
 trasporto passeggeri in Svizzera, possono pubblicare le commesse previste per un
 determinato periodo di tempo in un unico bando. Essi possono mettere a concorso
-queste commesse anche nell’ambito di un sistema di verifica giusta l’articolo 10.11
+queste commesse anche nell’ambito di un sistema di verifica giusta l’articolo 10.10
 Art. 19
 
 Requisiti formali
@@ -488,6 +493,9 @@ Criteri d’aggiudicazione
 
 minata considerando diversi criteri, segnatamente il termine, la qualità, il prezzo,
 l’economicità, i costi d’esercizio, il servizio clientela, l’opportunità della prestazione, l’estetica, la compatibilità ambientale e il valore tecnico.
+1bis Se il committente ripartisce le prestazioni che intende acquistare in prestazioni
+parziali (lotti), può stabilire che un offerente riceva unicamente un numero limitato
+di lotti. Deve indicarlo nel bando.11
 2 I criteri di aggiudicazione devono essere indicati nei documenti del bando, in
 
 ordine d’importanza.
@@ -495,10 +503,13 @@ ordine d’importanza.
 
 avvenire anche tenendo conto unicamente del criterio del minor prezzo.
 
+10
 11
 
 Nuovo testo giusta il n. 3 dell’all. alla L sull’organizzazione delle poste del
 30 apr. 1997, in vigore dal 1° gen. 1998 (RU 1997 2465; FF 1996 III 1201).
+Introdotto dal n. 1 dell’all. alla LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di
+misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
 
 7
 
@@ -731,7 +742,7 @@ Acquisti pubblici
 Sezione 6: Disposizioni finali
 Art. 36
 
-Modificazione del diritto vigente
+Modifica del diritto vigente
 
 …20
 Art. 37
@@ -754,7 +765,7 @@ Data dell’entrata in vigore: 1° gennaio 199621
 20
 21
 
-Le modifiche possono essere consultate alla RU 1996 508.
+La mod. può essere consultata alla RU 1996 508.
 DCF dell’11 dic. 1995
 
 11
