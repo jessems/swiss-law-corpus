@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/680"
 title: "Bundesgesetz vom 20. März 2009 über die Personenbeförderung (Personenbeförderungsgesetz, PBG)"
 short: "PBG"
 lang: "de"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20111001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-680-20111001-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-680-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 745.1
 
 (Personenbeförderungsgesetz, PBG)
-vom 20. März 2009 1 (Stand am 1. Oktober 2011)
+vom 20. März 2009 1 (Stand am 1. Januar 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 87, 92, 95 Absatz 1 und 122 der Bundesverfassung2,
@@ -754,11 +754,6 @@ Finanzielle Aufteilung
 1 Der Anteil des Bundes an der gesamten Abgeltung der durch Bund und Kantone
 
 gemeinsam bestellten Angebote im regionalen Personenverkehr beträgt 50 Prozent.
-1bis Im
-
-Rahmen von wirtschaftlichen Stützungsprogrammen kann der Bund eine
-zusätzliche Abgeltung alleine leisten. Bestehende Angebotsvereinbarungen können
-entsprechend angepasst werden.5
 2 Der Bundesrat legt mindestens alle vier Jahre die Anteile des Bundes und der
 
 einzelnen Kantonen an der Abgeltung fest. Er hört vorher die Kantone an und
@@ -769,9 +764,9 @@ Absatz 1.
 4 Sind an einer Linie mehrere Kantone finanziell beteiligt, so bemessen sich ihre
 
 Anteile, soweit keine andere Übereinkunft getroffen wird, nach der Verkehrsbedienung der Stationen und der Linienlänge (Betriebslänge) auf ihrem Gebiet.
-5 Die Kantone bestimmen, ob Gemeinden oder andere Körperschaften an der Ab-
+5 Die Kantone bestimmen, ob Gemeinden oder andere Körperschaften an der Abgel-
 
-geltung beteiligt werden.
+tung beteiligt werden.
 Art. 34
 
 Finanzhilfen
@@ -786,22 +781,16 @@ ist. Das BAV regelt die Form und die Bedingungen der Garantie im Einzelnen.
 
 fördern, an die Beschaffung von Fahrzeugen und an die Erstellung von Anlagen und
 Einrichtungen Beiträge leisten sowie unverzinsliche Darlehen gewähren.
-5
+3 Er kann zur Finanzierung von Ersatz- und Erneuerungsinvestitionen im Verkehrs-
 
-Eingefügt durch Ziff. I 2 des BG vom 30. Sept. 2011 über Massnahmen zur Abfederung
-der Frankenstärke und zur Verbesserung der Wettbewerbsfähigkeit, in Kraft vom 1. Okt.
-2011 bis zum 30. Sept. 2012 (AS 2011 4497; BBl 2011 6749).
+bereich die rückzahlbaren Darlehen in bedingt rückzahlbare Darlehen umwandeln
+oder deren Rückzahlungen sistieren.
 
 11
 
 745.1
 
 Personenbeförderung
-
-3 Er kann zur Finanzierung von Ersatz- und Erneuerungsinvestitionen im Verkehrs-
-
-bereich die rückzahlbaren Darlehen in bedingt rückzahlbare Darlehen umwandeln
-oder deren Rückzahlungen sistieren.
 
 7. Abschnitt: Rechnungswesen
 Art. 35
@@ -812,7 +801,7 @@ Grundsätze
 
 UVEK regelt durch Verordnung nach Konsultation des Eidgenössischen
 Finanzdepartements und der Kantone die Rechnungslegung der Unternehmen mit
-einer Konzession nach Artikel 6 dieses Gesetzes oder Artikel 5 des Eisenbahngesetzes vom 20. Dezember 19576.
+einer Konzession nach Artikel 6 dieses Gesetzes oder Artikel 5 des Eisenbahngesetzes vom 20. Dezember 19575.
 
 2 Es
 
@@ -820,7 +809,7 @@ kann insbesondere weitere Buchungs-, Bilanzierungs- und Abschreibungsvorschrifte
 Spartengliederung, die Linienerfolgsrechnung und die Auskunftspflicht gegenüber
 Bund und Kantonen erlassen.
 
-3 Im Übrigen gelten die Bestimmungen des Obligationenrechts7 über die kaufmän-
+3 Im Übrigen gelten die Bestimmungen des Obligationenrechts6 über die kaufmän-
 
 nische Buchführung.
 Art. 36
@@ -839,10 +828,9 @@ so weist das Unternehmen mindestens zwei Drittel dieses Überschusses der Spezia
 zu. Erreicht die Spezialreserve der Verkehrssparten 25 Prozent des Jahresumsatzes
 der abgeltungsberechtigten Verkehrssparten oder beträgt sie 12 Millionen Franken,
 so steht der Gewinn dem Unternehmen zur freien Verfügung.
-3 Beendet
+3 Beendet das Unternehmen seine Tätigkeit in abgeltungsberechtigten Verkehrsspar-
 
-das Unternehmen seine Tätigkeit in abgeltungsberechtigten Verkehrssparten, so muss es die Spezialreserve auflösen.
-
+ten, so muss es die Spezialreserve auflösen.
 4 Übersteigen die Erträge einer nicht abgeltungsberechtigten Sparte des konzessio-
 
 nierten Verkehrs die Gesamtaufwendungen einer Sparte, so ist der entstandene
@@ -850,9 +838,17 @@ Ertragsüberschuss frei verfügbar. Das Unternehmen kann diesen oder einen Teil
 davon zur Deckung künftiger Fehlbeträge dieser Sparten zurückstellen. Beendet es
 seine Tätigkeit in konzessionierten Sparten, so muss die Rückstellung aufgelöst
 werden.
+Art. 37
 
+Subventionsrechtliche Prüfung durch die Aufsichtsbehörde
+
+1 Die Rechnungen und Bilanzen sind auf Ende des Geschäftsjahres abzuschliessen.
+
+Unternehmen, die von der öffentlichen Hand Beiträge oder Darlehen erhalten,
+reichen die Jahresrechnung mit den dazugehörenden Nachweisen dem BAV zur
+
+5
 6
-7
 
 12
 
@@ -863,14 +859,6 @@ SR 220
 
 Bundesgesetz
 
-Art. 37
-
-Subventionsrechtliche Prüfung durch die Aufsichtsbehörde
-
-1 Die Rechnungen und Bilanzen sind auf Ende des Geschäftsjahres abzuschliessen.
-
-Unternehmen, die von der öffentlichen Hand Beiträge oder Darlehen erhalten,
-reichen die Jahresrechnung mit den dazugehörenden Nachweisen dem BAV zur
 Prüfung und Genehmigung ein. Das BAV kann von den Unternehmen zusätzliche
 Unterlagen verlangen.
 2 Das BAV prüft, ob die Rechnungen mit den gesetzlichen Vorschriften und den
@@ -900,7 +888,7 @@ Art. 39
 Revisionsstelle
 
 Das Unternehmen bestellt unabhängig von seiner Rechtsform eine Revisionsstelle
-nach den Bestimmungen des Obligationenrechts8 über die Revisionsstelle der
+nach den Bestimmungen des Obligationenrechts7 über die Revisionsstelle der
 Aktiengesellschaften.
 
 8. Abschnitt: Besondere Leistungen für öffentliche Verwaltungen
@@ -911,17 +899,7 @@ Grundsatz
 Besondere Leistungen der Unternehmen für Bund, Kantone, Gemeinden und andere
 öffentliche Körperschaften sowie deren Anstalten und Betriebe sind, soweit dieses
 Gesetz nichts anderes bestimmt oder die Beteiligten nichts Abweichendes vereinbaren, nach den im kaufmännischen Verkehr geltenden Grundsätzen zu vergüten.
-
-8
-
-SR 220
-
-13
-
-745.1
 Art. 41
-
-Personenbeförderung
 
 Transporte im Rahmen der nationalen Sicherheitskooperation
 
@@ -929,6 +907,16 @@ Die Unternehmen sind in besonderen und ausserordentlichen Lagen verpflichtet,
 Transporte zugunsten von Bund und Kantonen vorrangig durchzuführen. Zu diesem
 Zweck kann der Bundesrat die Betriebs-, Transport-, Tarif- und Fahrplanpflicht
 aufheben.
+
+7
+
+SR 220
+
+13
+
+745.1
+
+Personenbeförderung
 
 9. Abschnitt: Vertragliche Haftung
 Art. 42
@@ -991,15 +979,16 @@ auf dessen Linie das Ereignis stattgefunden hat, das den Anspruch begründet.
 2 Ist die Klage gegen eines dieser Unternehmen erhoben worden, so kann gegen die
 
 andern nicht mehr geklagt werden.
+3 Klagt eines der andern Unternehmen gegen die berechtigte Person, so kann diese
+
+ihre Ansprüche mit Widerklage oder Einrede auch gegen dieses Unternehmen geltend machen.
+
 14
 
 745.1
 
 Bundesgesetz
 
-3 Klagt eines der andern Unternehmen gegen die berechtigte Person, so kann diese
-
-ihre Ansprüche mit Widerklage oder Einrede auch gegen dieses Unternehmen geltend machen.
 Art. 47
 
 Erlöschen der Ansprüche
@@ -1059,13 +1048,6 @@ dieser auf dem ganzen Transportweg eingehalten wird.
 2 Das folgende Unternehmen, das den Transport ausführt, tritt mit allen Rechten und
 
 Pflichten in den Transportvertrag ein.
-
-15
-
-745.1
-
-Personenbeförderung
-
 Art. 50
 
 Pfandrecht
@@ -1075,14 +1057,20 @@ eines Faustpfandgläubigers am Reisegepäck. Das Pfandrecht besteht, solange sic
 das Reisegepäck im Besitz des Unternehmens oder einer Drittperson befindet, von
 der es das Reisegepäck zurückverlangen kann.
 
+15
+
+745.1
+
+Personenbeförderung
+
 10. Abschnitt: Ausservertragliche Haftung
 Art. 51
 1 Für die ausservertragliche Haftung der konzessionierten Unternehmen gelten die
 
-Artikel 40b–40f des Eisenbahngesetzes vom 20. Dezember 19579.
+Artikel 40b–40f des Eisenbahngesetzes vom 20. Dezember 19578.
 2 Für
 
-Motorfahrzeuge gelten die Haftpflichtbestimmungen des Strassenverkehrsgesetzes vom 19. Dezember 195810.
+Motorfahrzeuge gelten die Haftpflichtbestimmungen des Strassenverkehrsgesetzes vom 19. Dezember 19589.
 
 11. Abschnitt: Aufsicht
 Art. 52
@@ -1117,12 +1105,18 @@ sicherheitsrelevanten Bestimmungen durch das Unternehmen ermöglichen. Es kann
 insbesondere informieren über:
 a.
 
+den Entzug oder Widerruf von Konzessionen und Bewilligungen;
+
+b.
+
+Verstösse gegen Bestimmungen über den Arbeitsschutz oder die Arbeitsbedingungen.
+
+5 Der Bundesrat regelt die Einzelheiten, insbesondere die Form der Bekanntgabe.
+
+8
 9
-10
 
 16
-
-den Entzug oder Widerruf von Konzessionen und Bewilligungen;
 
 SR 742.101
 SR 741.01
@@ -1131,19 +1125,13 @@ SR 741.01
 
 Bundesgesetz
 
-b.
-
-Verstösse gegen Bestimmungen über den Arbeitsschutz oder die Arbeitsbedingungen.
-
-5 Der Bundesrat regelt die Einzelheiten, insbesondere die Form der Bekanntgabe.
-
 Art. 54
 
 Datenbearbeitung durch Unternehmen
 
 1 Die Unternehmen unterstehen für ihre konzessionierten und bewilligten Tätig-
 
-keiten den Artikeln 16–25bis des Bundesgesetzes vom 19. Juni 199211 über den
+keiten den Artikeln 16–25bis des Bundesgesetzes vom 19. Juni 199210 über den
 Datenschutz (DSG). Handeln sie dabei privatrechtlich, so unterstehen sie stattdessen
 den Artikeln 12–15 DSG.
 2 Sie können besonders schützenswerte Personendaten sowie Persönlichkeitsprofile
@@ -1178,16 +1166,6 @@ die Unternehmen Anzeige erstatten oder Rechtsansprüche geltend machen, bekannt
 gegeben werden.
 6 Der Bundesrat regelt die Einzelheiten, namentlich wie Videosignale aufzubewahren und vor Missbrauch zu schützen sind.
 
-11
-
-SR 235.1
-
-17
-
-745.1
-
-Personenbeförderung
-
 12. Abschnitt:
 Rechtspflege, Strafbestimmungen und Verwaltungsmassnahmen
 Art. 56
@@ -1200,6 +1178,17 @@ nehmen beurteilt der Zivilrichter.
 2 Für
 
 die übrigen Streitigkeiten gelten die Vorschriften der Bundesverwaltungsrechtspflege.
+
+10
+
+SR 235.1
+
+17
+
+745.1
+
+Personenbeförderung
+
 Art. 57
 
 Übertretungen
@@ -1256,21 +1245,12 @@ Art. 59
 
 Verfolgung von Amtes wegen
 
-Nach dem Strafgesetzbuch12 strafbare Handlungen werden von Amtes wegen verfolgt, wenn sie gegen folgende Personen während deren Dienstausübung begangen
+Nach dem Strafgesetzbuch11 strafbare Handlungen werden von Amtes wegen verfolgt, wenn sie gegen folgende Personen während deren Dienstausübung begangen
 werden:
 a.
 
-12
-
-18
-
 Angestellte von Unternehmen mit einer Konzession oder Bewilligung nach
 den Artikeln 6–8;
-SR 311.0
-
-745.1
-
-Bundesgesetz
 
 b.
 
@@ -1287,9 +1267,20 @@ gegen Artikel 57 Absatz 1 Buchstabe a und 2 sowie Artikel 58.
 2 Das BAV ist zuständig für die Verfolgung und Beurteilung von Verstössen gegen
 
 Artikel 57 Absatz 1 Buchstaben b–d.
-3 Das Verfahren richtet sich nach dem Bundesgesetz vom 22. März 197413 über das
 
+11
+
+18
+
+SR 311.0
+
+745.1
+
+Bundesgesetz
+
+3 Das Verfahren richtet sich nach dem Bundesgesetz vom 22. März 197412 über das
 Verwaltungsstrafrecht.
+
 Art. 61
 
 Verwaltungsmassnahmen
@@ -1334,17 +1325,6 @@ Bundesrat erlässt die Ausführungsvorschriften. Er regelt insbesondere die
 Einzelheiten der Transportverträge.
 
 2 Er setzt die für den Vollzug dieses Gesetzes zu erhebenden Abgaben fest.
-
-13
-
-SR 313.0
-
-19
-
-745.1
-
-Personenbeförderung
-
 3 Er kann Bestimmungen über die Aufbewahrungsfrist und die Versteigerung von
 
 Sachen erlassen, die auf Bahngebiet gefunden werden.
@@ -1352,11 +1332,21 @@ Sachen erlassen, die auf Bahngebiet gefunden werden.
 
 UVEK kann bewilligen, dass Unternehmen bei besonderen betrieblichen
 Schwierigkeiten vorübergehend von den Bestimmungen über die Transporte abweichen.
+
+12
+
+SR 313.0
+
+19
+
+745.1
 Art. 64
+
+Personenbeförderung
 
 Aufhebung bisherigen Rechts
 
-Das Personenbeförderungsgesetz vom 18. Juni 199314 wird aufgehoben.
+Das Personenbeförderungsgesetz vom 18. Juni 199313 wird aufgehoben.
 Art. 65
 
 Übergangsbestimmung
@@ -1366,10 +1356,10 @@ nach Artikel 29 Absatz 1 Buchstabe e nicht erfüllen, dürfen bis drei Jahre nac
 Inkrafttreten dieses Gesetzes im Amt bleiben, ohne dass das Unternehmen deswegen
 den Anspruch auf Abgeltungen verliert.
 Datum des Inkrafttretens: 1. Januar 2010
-Art. 29 Abs. 1 Bst. d tritt am 1. Januar 2012 in Kraft15
+Art. 29 Abs. 1 Bst. d tritt am 1. Januar 2012 in Kraft14
 
+13
 14
-15
 
 20
 

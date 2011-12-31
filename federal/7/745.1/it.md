@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/680"
 title: "Legge federale del 20 marzo 2009 sul trasporto di viaggiatori (Legge sul trasporto di viaggiatori, LTV)"
 short: "LTV"
 lang: "it"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20111001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-680-20111001-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-680-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul trasporto di viaggiatori
 745.1
 
 (Legge sul trasporto di viaggiatori, LTV)
-del 20 marzo 20091 (Stato 1° ottobre 2011)
+del 20 marzo 2009 1 (Stato 1° gennaio 2010)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 87, 92, 95 capoverso 1 e 122 della Costituzione federale2;
@@ -776,9 +776,6 @@ Ripartizione finanziaria
 1 La quota di partecipazione della Confederazione all’indennità globale delle offerte
 
 di trasporto nel traffico regionale viaggiatori15, ordinate congiuntamente dalla Confederazione e dai Cantoni, ammonta al 50 per cento.
-1bis Nell’ambito di programmi di sostegno all’economia, la Confederazione può
-versare unilateralmente un’indennità supplementare. Le convenzioni sull’offerta
-esistenti possono essere debitamente adeguate.16
 2 Il Consiglio federale stabilisce almeno ogni quattro anni le quote di indennità
 
 dovute dalla Confederazione e dai singoli Cantoni. Consulta previamente i Cantoni e
@@ -786,29 +783,23 @@ tiene conto delle loro condizioni strutturali.
 3 Il Consiglio federale stabilisce lo scarto temporaneo massimo dalla quota federale
 
 di cui al capoverso 1.
-
-15
-16
-
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
-RS 171.10).
-Introdotto dal n. I 2 della LF del 30 set. 2011 sulle misure per attenuare la forza del franco
-e migliorare la competitività, in vigore dal 1° ott. 2011 al 30 set. 2012 (RU 2011 4497; FF
-2011 6005).
-
-11
-
-745.1
-
-Trasporto di viaggiatori
-
 4 Salvo accordo contrario, se più Cantoni partecipano al finanziamento di una linea
 
 le loro quote sono calcolate in funzione di come le stazioni sono servite e della
 lunghezza della tratta sul loro territorio.
 5 I Cantoni stabiliscono se i Comuni o altre collettività partecipano all’indennità.
 
+15
+
+Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
+RS 171.10).
+
+11
+
+745.1
 Art. 34
+
+Trasporto di viaggiatori
 
 Aiuti finanziari
 
@@ -831,14 +822,14 @@ Principi
 1 Consultati il Dipartimento federale delle finanze e i Cantoni, il DATEC disciplina
 
 mediante ordinanza la presentazione dei conti delle imprese titolari di una concessione secondo l’articolo 6 della presente legge o secondo l’articolo 5 della legge
-federale del 20 dicembre 195717 sulle ferrovie.
+federale del 20 dicembre 195716 sulle ferrovie.
 2 Il
 
 DATEC può in particolare emanare ulteriori prescrizioni sull’allibramento,
 l’iscrizione a bilancio e gli ammortamenti, nonché disposizioni sugli accantonamenti, il conto di costruzione, la suddivisione in settori, il conto economico per ogni
 linea e l’obbligo d’informare la Confederazione e i Cantoni.
 
-3 Del rimanente si applicano le disposizioni del Codice delle obbligazioni18 sulla
+3 Del rimanente si applicano le disposizioni del Codice delle obbligazioni17 sulla
 contabilità commerciale.
 
 Art. 36
@@ -847,10 +838,16 @@ Presentazione dei risultati conseguiti nei singoli settori
 
 1 L’impresa che non può coprire i costi globali di un settore di trasporto per mezzo
 
-dei suoi ricavi19 e delle prestazioni finanziarie della Confederazione e dei Cantoni
+dei suoi ricavi18 e delle prestazioni finanziarie della Confederazione e dei Cantoni
 risponde essa stessa del suo disavanzo. Essa lo riporta nel nuovo esercizio.
-2 Se i ricavi20 e le prestazioni finanziarie della Confederazione e dei Cantoni superano i costi globali di un settore di trasporto che dà diritto all’indennità, l’impresa
+2 Se i ricavi19 e le prestazioni finanziarie della Confederazione e dei Cantoni superano i costi globali di un settore di trasporto che dà diritto all’indennità, l’impresa
+attribuisce almeno due terzi di tale eccedenza alla riserva speciale per la copertura di
+disavanzi futuri dei settori di trasporto che danno diritto all’indennità. Se la riserva
+speciale dei settori di trasporto raggiunge il 25 per cento della cifra d’affari annuale
+dei settori che danno diritto all’indennità o 12 milioni di franchi, l’impresa può
+disporre liberamente dell’utile.
 
+16
 17
 18
 19
@@ -861,20 +858,17 @@ RS 742.101
 RS 220
 Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
 RS 171.10).
+Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
+RS 171.10).
 
 745.1
 
 Legge
 
-attribuisce almeno due terzi di tale eccedenza alla riserva speciale per la copertura di
-disavanzi futuri dei settori di trasporto che danno diritto all’indennità. Se la riserva
-speciale dei settori di trasporto raggiunge il 25 per cento della cifra d’affari annuale
-dei settori che danno diritto all’indennità o 12 milioni di franchi, l’impresa può
-disporre liberamente dell’utile.
 3 Se l’impresa cessa la sua attività nel settore di trasporto che dà diritto all’indennità,
 
 la riserva speciale deve essere sciolta.
-4 Se i ricavi21 di un settore del traffico concessionario che non dà diritto all’indennità
+4 Se i ricavi20 di un settore del traffico concessionario che non dà diritto all’indennità
 
 superano i costi globali di tale settore, l’impresa può disporre liberamente dell’eccedenza dei ricavi. Essa può accantonarla integralmente o in parte per la copertura di
 disavanzi futuri dello stesso settore. Se cessa la sua attività nel settore concessionario, l’impresa deve sciogliere l’accantonamento.
@@ -909,25 +903,24 @@ articoli 35–37, l’UFT, sentita l’impresa, prende i provvedimenti necessari
 
 l’utile netto, la somma litigiosa è disponibile solo dopo che la controversia sia stata
 risolta con decisione passata in giudicato.
+Art. 39
+
+Ufficio di revisione
+
+Indipendentemente dalla sua forma giuridica, l’impresa designa un ufficio di revisione secondo le disposizioni del Codice delle obbligazioni21 sull’ufficio di revisione della società anonima.
 
 20
 21
 
 Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
 RS 171.10).
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
-RS 171.10).
+RS 220
 
 13
 
 745.1
-Art. 39
 
 Trasporto di viaggiatori
-
-Ufficio di revisione
-
-Indipendentemente dalla sua forma giuridica, l’impresa designa un ufficio di revisione secondo le disposizioni del Codice delle obbligazioni22 sull’ufficio di revisione della società anonima.
 
 Sezione 8:
 Prestazioni particolari a favore di amministrazioni pubbliche
@@ -970,21 +963,14 @@ Sono nulle le disposizioni tariffali e le convenzioni tra l’impresa e gli uten
 escludono anticipatamente, del tutto o in parte, la responsabilità dell’impresa o che
 attribuiscono l’onere della prova all’utente. Per il rimanente, il contratto di trasporto
 rimane valido.
-22
-
-14
-
-RS 220
-
-745.1
-
-Legge
-
 Art. 45
 
 Legittimazione attiva
 
 Possono far valere nei confronti dell’impresa pretese fondate sul contratto di trasporto:
+
+14
+
 a.
 
 il viaggiatore;
@@ -993,6 +979,10 @@ b.
 
 nell’ambito del trasporto di bagagli, chi prova di avere il diritto di ritirare il
 bagaglio secondo l’articolo 24.
+
+745.1
+
+Legge
 
 Art. 46
 
@@ -1060,12 +1050,7 @@ quando l’annuncio immediato di cui al capoverso 2 non è possibile perché la
 stazione è incustodita e l’impresa non mette a disposizione installazioni per
 comunicare con una stazione custodita.
 
-15
-
-745.1
 Art. 48
-
-Trasporto di viaggiatori
 
 Prescrizione
 
@@ -1074,7 +1059,13 @@ Prescrizione
 
 l’impresa. Riprende non appena l’impresa respinge il reclamo. I successivi reclami
 sullo stesso oggetto non sospendono la prescrizione.
+
+15
+
+745.1
 Art. 49
+
+Trasporto di viaggiatori
 
 Responsabilità collettiva delle imprese
 
@@ -1095,36 +1086,20 @@ si trova in possesso dell’impresa o di un terzo al quale può chiederne la res
 Sezione 10: Responsabilità extracontrattuale
 Art. 51
 1 La responsabilità extracontrattuale delle imprese titolari di una concessione è retta
-dagli articoli 40b–40f della legge federale del 20 dicembre 195723 sulle ferrovie.
+dagli articoli 40b–40f della legge federale del 20 dicembre 195722 sulle ferrovie.
 2 Ai veicoli a motore si applicano le disposizioni sulla responsabilità della legge
 
-federale del 19 dicembre 195824 sulla circolazione stradale.
+federale del 19 dicembre 195823 sulla circolazione stradale.
 
 Sezione 11: Vigilanza
 Art. 52
 
 Autorità di vigilanza
 
-Il trasporto pubblico di viaggiatori25 sottostà alla vigilanza dell’UFT. Esso può
+Il trasporto pubblico di viaggiatori24 sottostà alla vigilanza dell’UFT. Esso può
 abrogare le decisioni e le istruzioni di organi o servizi delle imprese o a impedirne
 l’applicazione se infrangono la presente legge, la concessione, l’autorizzazione o
 accordi internazionali oppure ledono importanti interessi nazionali.
-
-23
-24
-25
-
-16
-
-RS 742.101
-RS 741.01
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
-RS 171.10).
-
-745.1
-
-Legge
-
 Art. 53
 
 Trattamento di dati da parte dell’UFT
@@ -1139,6 +1114,21 @@ interessate e elaborarli.
 
 vare e trasmettergli dati relativi alle tratte. Può divulgarli nella misura necessaria per
 conseguire gli obiettivi prefissati e se sussiste un interesse pubblico preponderante.
+22
+23
+24
+
+16
+
+RS 742.101
+RS 741.01
+Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
+RS 171.10).
+
+745.1
+
+Legge
+
 4 Dopo aver valutato la proporzionalità del provvedimento, l’UFT può pubblicare
 
 dati degni di particolare protezione se essi consentono di trarre conclusioni sul
@@ -1160,7 +1150,7 @@ Trattamento di dati da parte delle imprese
 
 1 Per le loro attività che rientrano nella concessione o nell’autorizzazione, le imprese
 
-sottostanno agli articoli 16–25bis della legge federale del 19 giugno 199226 sulla
+sottostanno agli articoli 16–25bis della legge federale del 19 giugno 199225 sulla
 protezione dei dati (LPD). Se agiscono secondo il diritto privato, sottostanno invece
 agli articoli 12–15 LPD.
 2 Le imprese possono trattare dati personali degni di particolare protezione e profili
@@ -1185,16 +1175,6 @@ della legislazione sulla protezione dei dati.
 3 I segnali video possono essere registrati. Di principio devono essere analizzati al
 
 più tardi il giorno feriale successivo alla registrazione.
-26
-
-RS 235.1
-
-17
-
-745.1
-
-Trasporto di viaggiatori
-
 4 Dopo l’analisi, i segnali video devono essere conservati in un luogo a prova di
 
 furto. I segnali video conservati devono essere protetti dagli abusi e distrutti al più
@@ -1206,6 +1186,16 @@ valere pretese legali.
 6 Il Consiglio federale disciplina i dettagli, segnatamente il modo in cui i segnali
 
 video devono essere conservati e protetti dagli abusi.
+
+25
+
+RS 235.1
+
+17
+
+745.1
+
+Trasporto di viaggiatori
 
 Sezione 12:
 Rimedi giuridici, disposizioni penali e misure amministrative
@@ -1247,8 +1237,6 @@ trasporta viaggiatori senza la relativa concessione o autorizzazione.
 
 2 È altresì punito con la multa fino a 10 000 franchi, chiunque intenzionalmente:
 
-18
-
 a.
 
 durante la corsa, sale sul veicolo, ne scende, ne apre la porta o ne getta
@@ -1267,10 +1255,6 @@ d.
 
 insudicia gli impianti o i veicoli.
 
-745.1
-
-Legge
-
 Art. 58
 
 Delitti
@@ -1282,8 +1266,19 @@ Art. 59
 
 Perseguimento d’ufficio
 
-I reati previsti dal Codice penale27 sono perseguiti d’ufficio se sono commessi
+I reati previsti dal Codice penale26 sono perseguiti d’ufficio se sono commessi
 contro le seguenti persone durante il loro servizio:
+
+26
+
+18
+
+RS 311.0
+
+Legge
+
+745.1
+
 a.
 
 gli impiegati delle imprese titolari di una concessione o autorizzazione
@@ -1303,7 +1298,7 @@ capoversi 1 lettera a e 2 e dell’articolo 58 competono ai Cantoni.
 2 Il perseguimento e il giudizio delle infrazioni alle disposizioni dell’articolo 57
 
 capoverso 1 lettere b–d competono all’UFT.
-3 La procedura è retta dalla legge federale del 22 marzo 197428 sul diritto penale
+3 La procedura è retta dalla legge federale del 22 marzo 197427 sul diritto penale
 
 amministrativo.
 Art. 61
@@ -1333,19 +1328,7 @@ fondati devono essere destituiti da tali funzioni.
 4 Le misure di cui ai capoversi 1–3 possono essere prese indipendentemente dall’av-
 
 vio e dall’esito di un procedimento penale.
-
-27
-28
-
-RS 311.0
-RS 313.0
-
-19
-
-745.1
 Art. 62
-
-Trasporto di viaggiatori
 
 Obbligo di notifica
 
@@ -1359,6 +1342,17 @@ Esecuzione
 1 Il Consiglio federale emana le disposizioni esecutive. Disciplina segnatamente i
 
 particolari concernenti i contratti di trasporto.
+
+27
+
+RS 313.0
+
+19
+
+745.1
+
+Trasporto di viaggiatori
+
 2 Il Consiglio federale stabilisce le tasse da riscuotere per l’esecuzione della presente
 legge.
 3 Il Consiglio federale può emanare disposizioni sul termine di custodia e sulla
@@ -1372,7 +1366,7 @@ Art. 64
 
 Diritto previgente: abrogazione
 
-La legge del 18 giugno 199329 sul trasporto viaggiatori è abrogata.
+La legge del 18 giugno 199328 sul trasporto viaggiatori è abrogata.
 Art. 65
 
 Disposizione transitoria
@@ -1382,10 +1376,10 @@ condizioni di cui all’articolo 29 capoverso 1 lettera e possono rimanere in ca
 a tre anni dopo l’entrata in vigore della presente legge, senza che l’impresa perda il
 diritto alle indennità.
 Data dell’entrata in vigore: 1° gennaio 2010
-L’art. 29 cpv. 1 lett. d entra in vigore il 1° gennaio 201230
+L’art. 29 cpv. 1 lett. d entra in vigore il 1° gennaio 201229
 
+28
 29
-30
 
 20
 
