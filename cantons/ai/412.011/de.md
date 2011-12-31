@@ -3,16 +3,16 @@ jurisdiction: "AI"
 number: "412.011"
 title: "Standeskommissionsbeschluss zur Gymnasialverordnung"
 lang: "de"
-version: "2006-08-14"
-source: "https://www.lexfind.ch/tolv/187582/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/3102/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/970"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 1
 
-461
+412.011
 
 Standeskommissionsbeschluss
 zur Gymnasialverordnung
@@ -22,7 +22,9 @@ Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 3 Abs. 3, 12 Abs. 1, 15 Abs. 1, 27 und 28 der Gymnasialverordnung
 vom 30. November 1998 (GymV),
 beschliesst:
+
 I. Stellenpläne
+
 Art. 1
 Der Stellenplan des Gymnasiums St. Antonius, Appenzell, umfasst die Stellen der
 Lehrer*, der Schulleitung, der schulischen Mitarbeiter, der Verwaltung und des
@@ -64,19 +66,19 @@ Für die Verwaltung werden folgende Stellen bewilligt:
 
 Verwalter: die Tätigkeit als Verwalter gilt als 30 %-Stelle;
 
--
-
-Sekretariat: die Tätigkeit im Sekretariat umfasst anderthalb Sekretariatsstellen.
-
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
 
-461
+412.011
+
+-
 
 2
 
+Sekretariat: die Tätigkeit im Sekretariat umfasst anderthalb Sekretariatsstellen.
 Art. 6
+
 Für den Hausdienst werden folgende Stellen bewilligt:
 -
 
@@ -97,6 +99,7 @@ Das Erziehungsdepartement (nachfolgend Departement genannt) kann Weisungen
 betreffend die Anstellung des Personals gemäss den Art. 3 - 5 dieses Beschlusses
 erlassen.
 II. Lehrpensen
+
 Art. 9
 1
 
@@ -107,6 +110,7 @@ Minuten pro Woche.
 Für die übrigen Lehrer beträgt das volle Pensum 28 Lektionen à 45 Minuten pro
 Woche.
 III. Ferienanspruch der Lehrer
+
 Art. 10
 1
 
@@ -117,20 +121,21 @@ von acht Wochen im Jahr.
 Sie haben ihre unterrichtsfreie Arbeitszeit für die Unterrichtsplanung (Jahresplanung, Semesterplanung), für die Vorbereitung der Lektionen, die Fortbildung und
 gegebenenfalls für wissenschaftliche Arbeit einzusetzen.
 IV. Besoldung der Lehrer
+
 Art. 11
 Lehrer in akademischen Fächern werden in die Klasse 16 oder 17 der im Anhang
 aufgeführten Einstufungstabelle eingereiht.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2007
+3
+
+412.011
+
 Art. 12
 1
 
 Lehrer in gestalterischen und musischen Fächern werden in die Klassen 15-17 der
 im Anhang aufgeführten Einstufungstabelle eingereiht.
-
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-3
-
-461
-
 2
 
 Turnlehrer werden in die Klasse 15 oder 16 der im Anhang aufgeführten Einstufungstabelle eingereiht.
@@ -163,57 +168,21 @@ Für besonders zeitaufwendige Nebenaufgaben kann eine Entschädigung ausgerichte
 
 Auf jeden Fall werden die notwendigen Spesen ersetzt.
 V. Übergangsbestimmung und Inkrafttreten
+
 Art. 18
-
-1
-
 Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
 
-2
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 
-Durch diesen Beschluss werden alle widersprechenden Vorschriften und Erlasse
-aufgehoben, insbesondere:
-der Standeskommissionsbeschluss betreffend die Stellenpläne am Gymnasium
-Appenzell vom 15. Dezember 1998 (GS 461.1)
--
-
-der Standeskommissionsbeschluss betreffend die Lehrpensen am Gymnasium
-Appenzell vom 15. Dezember 1998 (GS 461.2)
-
--
-
-der Standeskommissionsbeschluss betreffend den Ferienanspruch der Lehrer
-am Gymnasium Appenzell vom 15. Dezember 1998 (GS 461.3)
-
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-
-461
-
-3
+412.011
 
 4
-
-der Standeskommissionsbeschluss betreffend die Besoldung der Lehrer am
-Gymnasium Appenzell vom 11.Mai 1999 (GS 461.4)
-
-Die Standeskommission hebt die Abs. 2 und 3 dieses Artikels nach dessen Vollzug
-auf.
-
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-5
-
-461
 
 Anhang
 Für die im Standeskommissionsbeschluss festgelegten Einreihungen ist die nachstehende Einstufungstabelle massgebend:
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-
-461
-
-6
-
-Jahreslohn inkl. 13. Monatslohn 2006 inkl. 1,0% Erhöhung gem. Entscheid des Erziehungsdirektors vom 3.12.05)
+Gehaltsskala 2012 (ab 1.1.2012)
+Standeskommissionsbeschluss vom 26. April 2011
 Kl.
 
 1
@@ -246,405 +215,120 @@ Kl.
 
 15
 
-5
-
-51'316
-
-52'905
-
-6
-
-54'678
-
-56'366
-
-54'494
-
-56'083
-
-57'671
-
-59'260
-
-60'848
-
-62'437
-
-64'025
-
-65'614
-
-66'805
-
-67'996
-
-69'188
-
-70'379
-
-71'571
-
-58'054
-
-59'742
-
-61'430
-
-63'117
-
-64'805
-
-66'493
-
-68'181
-
-69'868
-
-71'146
-
-72'422
-
-73'699
-
-74'975
-
-7
-
-57'784
-
-76'251
-
-59'463
-
-61'358
-
-63'146
-
-64'933
-
-66'720
-
-68'507
-
-70'294
-
-72'082
-
-73'869
-
-75'230
-
-76'592
-
-77'953
-
-79'613
-
-8
-
-80'677
-
-61'288
-
-63'160
-
-65'033
-
-67'274
-
-68'777
-
-70'649
-
-72'522
-
-74'394
-
-76'266
-
-78'138
-
-79'599
-
-81'060
-
-82'520
-
-83'981
-
-85'442
-90'067
-
-9
-
-64'394
-
-66'380
-
-68'365
-
-70'351
-
-72'337
-
-74'323
-
-76'309
-
-78'294
-
-80'279
-
-82'265
-
-83'826
-
-85'386
-
-86'946
-
-88'507
-
-10
-
-68'322
-
-70'422
-
-72'522
-
-74'620
-
-76'720
-
-78'818
-
-80'918
-
-83'018
-
-85'116
-
-87'216
-
-88'889
-
-90'563
-
-92'236
-
-93'910
-
-95'584
-
-11
-
-71'954
-
-74'180
-
-76'407
-
-78'634
-
-80'862
-
-83'088
-
-85'315
-
-87'542
-
-89'769
-
-91'995
-
-93'840
-
-95'683
-
-97'527
-
-99'371
-
-101'215
-
-12
-
-75'769
-
-78'166
-
-80'563
-
-82'960
-
-85'357
-
-87'754
-
-90'152
-
-92'549
-
-94'946
-
-97'343
-
-99'286 101'229
-
-103'172
-
-105'116
-
-107'059
-
-13
-
-79'471
-
-81'982
-
-84'492
-
-87'003
-
-89'503
-
-92'024
-
-94'535
-
-97'044
-
-99'555
-
-102'066
-
-104'137 106'208
-
-108'279
-
-110'350
-
-112'420
-
-14
-
-85'442
-
-88'094
-
-90'748
-
-93'400
-
-96'052
-
-98'704
-
-101'356
-
-104'009
-
-106'662
-
-109'314
-
-111'541 113'768
-
-115'994
-
-118'221
-
-120'448
-
-15
-
-89'882
-
-92'662
-
-95'442
-
-98'222
-
-101'002
-
-103'782
-
-106'562
-
-109'342
-
-112'122
-
-114'902
-
-117'327 119'753
-
-122'178
-
-124'604
-
-127'030
-
 16
-
-94'350
-
-97'286
-
-100'222
-
-103'158
-
-106'094
-
-109'030
-
-111'966
-
-114'902
-
-117'839
-
-120'774
-
-123'328 125'880
-
-128'433
-
-130'987
-
-133'540
 
 17
 
-98'648
+18
 
-101'754
+19
 
-104'860
+20
 
-107'966
+21
 
-111'072
+22
 
-114'179
+23
 
-117'285
+24
 
-120'391
+25
 
-123'498
+5
 
-126'604
+54'623
 
-129'284 131'965
+56'315
 
-134'646
+58'005 59'696 61'387 63'078 64'769 66'460 68'150 69'842 71'110 72'378 73'646 74'914 76'183 76'628 77'088 77'548 78'009 78'469 78'929 79'389 79'849 80'309 80'769
 
-137'327
+6
+7
 
-140'008
+58'201
+
+59'998
+
+61'795 63'591 65'388 67'185 68'981 70'778 72'574 74'371 75'730 77'089 78'447 79'806 81'165 81'639 82'129 82'619 83'109 83'600 84'090 84'580 85'070 85'560 86'050
+
+61'508
+
+63'294
+
+65'312 67'215 69'117 71'019 72'921 74'823 76'727 78'629 80'078 81'527 82'976 84'743 85'876 86'378 86'896 87'415 87'933 88'452 88'971 89'489 90'008 90'526 91'045
+
+8
+
+65'237
+
+67'229
+
+69'223 71'609 73'208 75'201 77'195 79'187 81'180 83'173 84'728 86'283 87'838 89'393 90'948 91'479 92'029 92'578 93'127 93'676 94'226 94'775 95'324 95'873 96'423
+
+9
+
+68'543
+
+70'657
+
+72'771 74'885 76'998 79'112 81'226 83'339 85'452 87'566 89'227 90'888 92'549 94'210 95'871 96'431 97'010 97'589 98'168 98'747 99'326 99'905 100'484 101'063 101'642
+
+10
+
+72'725
+
+74'960
+
+77'195 79'429 81'663 83'897 86'132 88'367 90'601 92'836 94'617 96'399 98'180 99'962 101'743 102'337 102'952 103'566 104'180 104'795 105'409 106'024 106'638 107'253 107'867
+
+11
+
+76'590
+
+78'960
+
+81'331 83'701 86'072 88'442 90'813 93'183 95'553 97'923 99'886 101'848 103'812 105'774 107'737 108'366 109'017 109'668 110'318 110'969 111'620 112'270 112'921 113'572 114'222
+
+12
+13
+
+80'652
+
+83'203
+
+85'755 88'306 90'857 93'409 95'961 98'513 101'064 103'615 105'683 107'752 109'820 111'889 113'957 114'623 115'311 115'999 116'688 117'376 118'064 118'752 119'440 120'129 120'817
+
+84'592
+
+87'265
+
+89'936 92'609 95'270 97'954 100'626 103'298 105'970 108'643 110'847 113'051 115'256 117'460 119'664 120'364 121'086 121'809 122'532 123'254 123'977 124'700 125'422 126'145 126'868
+
+14
+
+90'948
+
+93'771
+
+96'595 99'418 102'241 105'064 107'888 110'711 113'535 116'358 118'728 121'098 123'469 125'839 128'209 128'958 129'732 130'507 131'281 132'055 132'829 133'604 134'378 135'152 135'927
+
+15
+
+95'674
+
+98'633
+
+101'592 104'552 107'510 110'469 113'429 116'387 119'347 122'306 124'887 127'469 130'051 132'633 135'215 136'005 136'822 137'638 138'455 139'271 140'088 140'904 141'721 142'538 143'354
+
+16
+
+100'430 103'555
+
+106'680 109'805 112'930 116'056 119'181 122'306 125'432 128'556 131'274 133'992 136'709 139'427 142'144 142'975 143'833 144'692 145'550 146'409 147'267 148'126 148'984 149'842 150'701
+
+17
+
+105'004 108'311
+
+111'616 114'923 118'229 121'536 124'842 128'149 131'456 134'762 137'615 140'468 143'322 146'176 149'029 149'900 150'800 151'700 152'600 153'500 154'400 155'300 156'200 157'100 158'000
