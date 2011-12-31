@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "910.1"
 title: "Landwirtschaftsgesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/910.1-072.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/910.1-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22453"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -499,21 +499,23 @@ Die Rechnungsrevisoren prüfen die Rechnungsführung des Vorstands. Sie müssen 
 
 <sup>2</sup> Wird das genehmigte Projekt nicht begonnen oder nicht vollendet, entfällt jede Beitragsleistung, und die Aufwendungen des Staates sind nach Massgabe einer Verfügung der zuständigen Direktion von den Grundeigentümern zu übernehmen.
 
-###### § 68 Streitigkeiten
+###### § 68[^13] Streitigkeiten
 
-<sup>1</sup> Können sich vertraglich zusammengeschlossene Grundeigentümer während der Durchführung des Unternehmens über eine Vorkehr nicht einigen, entscheidet die Mehrheit der Beteiligten.
+<sup>1</sup> Können sich vertraglich zusammengeschlossene Grundeigentümer über ein Vorhaben nicht einigen, entscheidet die Mehrheit der Beteiligten.
 
-<sup>2</sup> Bezieht sich der Mehrheitsbeschluss auf eine Frage, welche gemäss § 70 im genossenschaftlichen Verfahren dem Landwirtschaftsgericht vorgelegt werden kann, ist der Beschluss den Beteiligten schriftlich und eingeschrieben mitzuteilen.
+<sup>2</sup> Bezieht sich der Mehrheitsbeschluss auf eine Frage, welche gemäss § 70 im genossenschaftlichen Verfahren dem Baurekursgericht[^14] vorgelegt werden kann, ist der Beschluss den Beteiligten schriftlich und eingeschrieben mitzuteilen.
 
-<sup>3</sup> Grundeigentümer, welche nicht zugestimmt haben, können innert 20 Tagen seit der Mitteilung beim Landwirtschaftsgericht Klage einreichen. Verstreicht die Frist ungenutzt, gilt der Entscheid der Mehrheit als anerkannt.
+<sup>3</sup> Grundeigentümer, welche nicht zugestimmt haben, können innert 30 Tagen seit der Mitteilung beim Baurekursgericht[^14] Klage einreichen. Verstreicht die Frist ungenutzt, gilt der Entscheid der Mehrheit als anerkannt.
 
-### 6. Rekurse und Einsprachen, Landwirtschaftsgericht
+<sup>4</sup> Das Baurekursgericht[^14] ist auch zuständig für die Beurteilung von vertraglich zusammengeschlossenen Grundeigentümern mit Dritten, wie auch von einzelnen Dritten, sofern die Entscheidung bei genossenschaftlicher Durchführung in seine Zuständigkeit fiele.
 
-###### § 69 Rekurs
+<sup>5</sup> Bei Uneinigkeit unter den Grundeigentümern treten jene, die einem Mehrheitsbeschluss nicht zugestimmt haben, als Kläger gegenüber den Zustimmenden auf, bei Streitigkeiten mit Dritten die vertraglich zusammengeschlossenen Grundeigentümer oder der einzelne.
 
-<sup>1</sup> Gegen Beschlüsse der Grundeigentümerversammlungen und des Vorstands kann innert 20 Tagen[^13] seit der Mitteilung oder, mangels einer solchen, seit der Kenntnisnahme beim Bezirksrat Rekurs erhoben werden, sofern kein anderes Verfahren vorgesehen ist.
+### 6. Rechtsschutz[^13]
 
-<sup>2</sup> Die Bestimmungen über das Rekursrecht in Gemeindeangelegenheiten gelten sinngemäss.
+###### § 69[^13] Rekurs
+
+Gegen Beschlüsse der Grundeigentümerversammlungen und des Vorstands kann beim Bezirksrat Rekurs erhoben werden, sofern kein anderes Verfahren vorgesehen ist.
 
 ###### § 70 Einsprachebehandlung durch den Vorstand
 
@@ -521,31 +523,17 @@ Die Rechnungsrevisoren prüfen die Rechnungsführung des Vorstands. Sie müssen 
 
 <sup>2</sup> Will der Vorstand eine Einsprache ganz oder teilweise anerkennen und würden dadurch andere Grundeigentümer unmittelbar betroffen, sind diese zu den Verhandlungen beizuziehen.
 
-<sup>3</sup> Ist eine allseitige Verständigung zunächst nicht möglich, setzt der Vorstand den Betroffenen Frist zu schriftlicher Mitteilung darüber, ob sie den Vorstandsvorschlag annehmen oder dessen Beurteilung durch das Landwirtschaftsgericht verlangen. Stillschweigen gilt als Zustimmung zum Vorschlag des Vorstands.
+<sup>3</sup> Ist eine allseitige Verständigung zunächst nicht möglich, setzt der Vorstand den Betroffenen Frist zu schriftlicher Mitteilung darüber, ob sie den Vorstandsvorschlag annehmen oder dessen Beurteilung durch das Baurekursgericht[^14] verlangen. Stillschweigen gilt als Zustimmung zum Vorschlag des Vorstandes.[^13]
 
-<sup>4</sup> Kommt eine Verständigung nicht zustande, überweist der Vorstand die Einsprache durch Klage an das Landwirtschaftsgericht.
+<sup>4</sup> Kommt eine Verständigung nicht zustande, überweist der Vorstand die Einsprache durch Klage ans Baurekursgericht[^14].[^13]
 
-###### § 71 Landwirtschaftsgericht – a. Zusammensetzung
+###### § 71[^15]
 
-<sup>1</sup> Das Landwirtschaftsgericht besteht aus einem rechtskundigen Präsidenten und vier Fachleuten der Land- und Forstwirtschaft sowie den nötigen Ersatzleuten.
+###### § 72[^16]
 
-<sup>2</sup> Der Kantonsrat wählt auf unverbindlichen Vorschlag des Regierungsrates die Mitglieder und die Ersatzleute auf eine Amtsdauer von vier Jahren. Die verschiedenen Regionen des Kantons sollen im Landwirtschaftsgericht nach Möglichkeit vertreten sein.
+###### § 73[^13] Verfahren vor Baurekursgericht
 
-<sup>3</sup> Das Landwirtschaftsgericht bestimmt einen rechtskundigen Sekretär, der beratende Stimme hat.
-
-<sup>4</sup> Für Ausschluss und Ablehnung gelten sinngemäss die Bestimmungen des Gerichtsverfassungsgesetzes[^14].
-
-<sup>5</sup> Der Regierungsrat regelt die Entschädigung der Mitglieder, der Ersatzleute, des Sekretärs und der Kanzlei des Landwirtschaftsgerichts.
-
-###### § 72 b. Stellung
-
-<sup>1</sup> In seiner richterlichen Tätigkeit ist das Landwirtschaftsgericht unabhängig und nur dem Gesetz unterworfen.
-
-<sup>2</sup> Es erstattet dem Kantonsrat jährlich Bericht über seine Tätigkeit.
-
-###### § 73 c. Verfahren
-
-<sup>1</sup> Im Verfahren vor Landwirtschaftsgericht tritt der Vorstand als Kläger gegenüber denjenigen auf, welche den endgültigen Vorschlag des Vorstands abgelehnt haben.
+<sup>1</sup> Im Verfahren vor dem Baurekursgericht[^14] tritt der Vorstand als Kläger gegenüber denjenigen auf, welche den endgültigen Vorschlag des Vorstandes abgelehnt haben.
 
 <sup>2</sup> Der Vorsitzende kann weitere betroffene Grundeigentümer als Partei in das Verfahren einbeziehen.
 
@@ -555,21 +543,11 @@ Die Rechnungsrevisoren prüfen die Rechnungsführung des Vorstands. Sie müssen 
 
 <sup>5</sup> Das Gericht ist nicht an die Anträge der Parteien gebunden.
 
-<sup>6</sup> Es erhebt Gebühren und Kosten, deren Auferlegung der Regierungsrat durch Verordnung regelt.
+###### § 74[^13] Rechtsmittel
 
-<sup>7</sup> Im Übrigen gelten die §§ 85 und 86 des Verwaltungsrechtspflegegesetzes[^15].
+Gegen Entscheide des Baurekursgerichts[^14] über landwirtschaftliche Streitigkeiten kann Beschwerde beim Verwaltungsgericht erhoben werden.
 
-###### § 74 d. Rechtsmittel
-
-Gegen Entscheide des Landwirtschaftsgerichts kann nur Revision gemäss Verwaltungsrechtspflegegesetz[^15] verlangt werden.
-
-###### § 75 e. Zuständigkeit ausserhalb des genossenschaftlichen Verfahrens
-
-<sup>1</sup> Das Landwirtschaftsgericht ist als einzige kantonale Instanz auch zuständig zur Beurteilung von Streitigkeiten von vertraglich zusammengeschlossenen Grundeigentümern unter sich oder mit Dritten, wie auch von einzelnen mit Dritten, sofern die Entscheidung bei genossenschaftlicher Durchführung des Unternehmens in seine Zuständigkeit fiele.
-
-<sup>2</sup> Bei Uneinigkeit unter den Grundeigentümern treten jene, welche einem Mehrheitsbeschluss nicht zugestimmt haben, als Kläger gegenüber den Zustimmenden auf, bei Streitigkeiten mit Dritten die vertraglich zusammengeschlossenen Grundeigentümer oder der einzelne.
-
-<sup>3</sup> Im Übrigen gelten die §§ 71–74.
+###### § 75[^16]
 
 ## C. Güterzusammenlegungen
 
@@ -714,7 +692,7 @@ Nach Erledigung der Rekurse und Einsprachen übermittelt der Vorstand dem Regier
 
 <sup>1</sup> Solange das Vermessungswerk über das zusammengelegte Gebiet nicht rechtskräftig ist, wird der neue Besitzstand nur soweit in das Grundbuch oder die kantonale Übergangseinrichtung aufgenommen, als dies zur Begründung, Änderung und Aufhebung von Rechtsverhältnissen an Grundstücken erforderlich ist.
 
-<sup>2</sup> Im Übrigen erfolgen die Aufnahme der Grundstücke und die Eintragung der beschränkten dinglichen Rechte, Vormerkungen und Anmerkungen spätestens im Grundbucheinführungsverfahren. § 271 EG zum ZGB[^16] ist anwendbar.
+<sup>2</sup> Im Übrigen erfolgen die Aufnahme der Grundstücke und die Eintragung der beschränkten dinglichen Rechte, Vormerkungen und Anmerkungen spätestens im Grundbucheinführungsverfahren. § 271 EG zum ZGB[^17] ist anwendbar.
 
 ###### § 96 Eigentumsbeschränkungen
 
@@ -735,7 +713,7 @@ Nach Erledigung der Rekurse und Einsprachen übermittelt der Vorstand dem Regier
 <sup>2</sup> Der Kanton[^3] gewährt aus dem Rahmenkredit gemäss Abs. 1 für Güterzusammenlegungen folgende Subventionen:
 
 - a. an die Kosten der Landumlegung die Hälfte der beitragsberechtigten Ausgaben;
-- b. [^17] an die baulichen Massnahmen einschliesslich Vermarkung 25% bis 45% der beitragsberechtigten Ausgaben. Führt eine Waldzusammenlegung zu gemeinsamer Bewirtschaftung und Benutzung, kann der Beitragssatz um 5% erhöht werden.
+- b. [^18] an die baulichen Massnahmen einschliesslich Vermarkung 25% bis 45% der beitragsberechtigten Ausgaben. Führt eine Waldzusammenlegung zu gemeinsamer Bewirtschaftung und Benutzung, kann der Beitragssatz um 5% erhöht werden.
 
 <sup>3</sup> Der Staat übernimmt die Kosten der technischen Vorarbeiten und der Projektierung bis zur staatlichen Projektgenehmigung, vermittelt den Bundesbeitrag und überwacht Ausführung und Unterhalt des Werks durch Sachverständige in Zusammenarbeit mit der Genossenschaft.
 
@@ -791,7 +769,7 @@ Sollen die Anlagen und deren Unterhalt durch die Gemeinde übernommen werden, um
 
 <sup>2</sup> Die Unterhaltsorganisation regelt den Unterhalt und die Benützung der bestehenden sowie den Bau neuer Anlagen in einer Unterhaltsordnung, welche vom Regierungsrat zu genehmigen ist.
 
-<sup>3</sup> Zur Ordnung der Benützung notwendige Verbote sind im Sinne von § 225 der Zivilprozessordnung[^18] beim Richter zu beantragen.
+<sup>3</sup> Zur Ordnung der Benützung notwendige Verbote sind im Sinne von § 225 der Zivilprozessordnung[^19] beim Richter zu beantragen.
 
 ###### § 105 Nachträglich zu erstellende Bodenverbesserungsanlagen
 
@@ -824,7 +802,7 @@ Sollen die Anlagen und deren Unterhalt durch die Gemeinde übernommen werden, um
 - a. Genossenschaftswege: Sie stehen im Privateigentum einer öffentlich-rechtlichen Genossenschaft und sind als ausgeschiedene Grundstücke ins Grundbuch aufzunehmen; sie werden durch die Genossenschaft erstellt oder sind von ihr zu Eigentum übernommen worden;
 - b. Flurwege: Sie stehen im Gesamteigentum der Anstösser und sind als ausgeschiedene Grundstücke ins Grundbuch aufzunehmen; das Verhältnis unter den Beteiligten richtet sich vorbehältlich besonderer Bestimmungen nach Privatrecht.
 
-<sup>2</sup> Besondere Holzabfuhrwege gemäss der Waldgesetzgebung[^19] werden als in der Regel nicht ausgeschiedene private Wege erstellt, deren Bestand durch öffentlich-rechtliche Eigentumsbeschränkung sichergestellt und im Grundbuch angemerkt wird. Sie können auch als Flur- oder Genossenschaftswege erstellt werden.[^17]
+<sup>2</sup> Besondere Holzabfuhrwege gemäss der Waldgesetzgebung[^20] werden als in der Regel nicht ausgeschiedene private Wege erstellt, deren Bestand durch öffentlich-rechtliche Eigentumsbeschränkung sichergestellt und im Grundbuch angemerkt wird. Sie können auch als Flur- oder Genossenschaftswege erstellt werden.[^18]
 
 <sup>3</sup> Andere private Wege im Eigentum einer oder mehrerer Personen des Privatrechts können ausnahmsweise gemäss § 132 unterstützt werden.
 
@@ -866,7 +844,7 @@ Sollen die Anlagen und deren Unterhalt durch die Gemeinde übernommen werden, um
 
 ###### § 114 Verbote
 
-<sup>1</sup> Die Eigentümer der Wege und die Aufsichtsbehörden können Unberechtigten die Benützung durch ein richterliches Verbot gemäss § 225 der Zivilprozessordnung[^18] untersagen.
+<sup>1</sup> Die Eigentümer der Wege und die Aufsichtsbehörden können Unberechtigten die Benützung durch ein richterliches Verbot gemäss § 225 der Zivilprozessordnung[^19] untersagen.
 
 <sup>2</sup> Die mit der Überwachung der Verbote betrauten Organe der Genossenschaften sind befugt, Personen zur Feststellung der Identität anzuhalten und Unberechtigte zu verzeigen.
 
@@ -882,7 +860,7 @@ Sollen die Anlagen und deren Unterhalt durch die Gemeinde übernommen werden, um
 
 <sup>4</sup> Die Rückerstattung allfälliger Staatsbeiträge bleibt vorbehalten.
 
-<sup>5</sup> Die Aufhebung des Flurwegs und die Streichung im Flurwegverzeichnis bleiben ohne Einfluss auf den tatsächlichen Bestand des Wegs. Die Aufhebung ist nötigenfalls mit der Begründung von Wegrechten zugunsten betroffener Berechtigter zu verbinden. Das Verhältnis unter den Anstössern und das Eigentum am Weggebiet richten sich fortan ausschliesslich nach Bundesprivatrecht. Den Anstössern bleibt vorbehalten, Miteigentum gemäss Art. 646 ZGB[^20] zu begründen oder die Teilung gemäss Art. 651 ZGB[^20] durchzuführen.
+<sup>5</sup> Die Aufhebung des Flurwegs und die Streichung im Flurwegverzeichnis bleiben ohne Einfluss auf den tatsächlichen Bestand des Wegs. Die Aufhebung ist nötigenfalls mit der Begründung von Wegrechten zugunsten betroffener Berechtigter zu verbinden. Das Verhältnis unter den Anstössern und das Eigentum am Weggebiet richten sich fortan ausschliesslich nach Bundesprivatrecht. Den Anstössern bleibt vorbehalten, Miteigentum gemäss Art. 646 ZGB[^21] zu begründen oder die Teilung gemäss Art. 651 ZGB[^21] durchzuführen.
 
 <sup>6</sup> Die Umwandlung von Flur- in Genossenschaftswege kann durch Gründung einer Genossenschaft gemäss § 129 oder durch Erweiterung des Beizugsgebiets einer bestehenden Genossenschaft erfolgen.
 
@@ -926,9 +904,13 @@ Sollen die Anlagen und deren Unterhalt durch die Gemeinde übernommen werden, um
 
 <sup>3</sup> Werden von einzelnen Grundstücken kleine, für die Bewirtschaftung unzweckmässig geformte Teile abgetrennt, können die Eigentümer verlangen, dass diese von den Anstössern gegen angemessene Entschädigung übernommen werden.
 
+<sup>4</sup> Kommt keine Einigung zustande, entscheidet der Vorstand. Gegen seinen Entscheid kann Einsprache nach § 70 erhoben werden.[^22]
+
 ###### § 120 Beanspruchung fremden Bodens
 
-Lässt sich ein Weg, eine Entwässerungs- oder Bewässerungsanlage, auch durch einen einzelnen, ohne Beanspruchung von ausserhalb des Beizugsgebiets gelegenem Boden nicht zweckmässig oder nur mit unverhältnismässigen Kosten erstellen oder verbessern und fällt ein Beizug des Grundstücks ausser Betracht, so hat der Dritte den Eingriff zu dulden, sofern sich für ihn daraus keine unverhältnismässigen Nachteile ergeben. Er ist verpflichtet, nötigenfalls den erforderlichen Boden abzutreten oder sein Grundstück mit einer Dienstbarkeit belasten zu lassen; er hat Anspruch auf volle Entschädigung.
+<sup>1</sup> Lässt sich ein Weg, eine Entwässerungs- oder Bewässerungsanlage, auch durch einen einzelnen, ohne Beanspruchung von ausserhalb des Beizugsgebiets gelegenem Boden nicht zweckmässig oder nur mit unverhältnismässigen Kosten erstellen oder verbessern und fällt ein Beizug des Grundstücks ausser Betracht, so hat der Dritte den Eingriff zu dulden, sofern sich für ihn daraus keine unverhältnismässigen Nachteile ergeben. Er ist verpflichtet, nötigenfalls den erforderlichen Boden abzutreten oder sein Grundstück mit einer Dienstbarkeit belasten zu lassen; er hat Anspruch auf volle Entschädigung.
+
+<sup>2</sup> Kommt keine Einigung zustande, entscheidet der Vorstand. Gegen seinen Entscheid kann Einsprache nach § 70 erhoben werden.[^22]
 
 ### 3. Kosten
 
@@ -938,7 +920,7 @@ Lässt sich ein Weg, eine Entwässerungs- oder Bewässerungsanlage, auch durch e
 
 <sup>2</sup> Der Staat übernimmt die Kosten der technischen Vorarbeiten und der Projektierung, vermittelt den Bundesbeitrag und überwacht Ausführung und Unterhalt des Werks durch Sachverständige.
 
-<sup>3</sup> Die Beitragsleistung an Wege im Wald richtet sich nach dem Waldgesetz[^19].[^17]
+<sup>3</sup> Die Beitragsleistung an Wege im Wald richtet sich nach dem Waldgesetz[^20].[^18]
 
 ###### § 122 Kostentragung bei Verzicht auf Durchführung
 
@@ -952,13 +934,13 @@ Haben die Grundeigentümer unter Zustimmung zu einem Vorprojekt die Ausarbeitung
 
 - a. die Erstellung von Siedlungen,
 - b. die Erstellung von Feldscheunen und ähnlichen Bauten zur besseren Erschliessung von abgelegenem Land,
-- c. [^21] die bauliche Verbesserung landwirtschaftlicher Heimwesen im Berggebiet und in der voralpinen Hügelzone sowie abgelegener Heimwesen im Flachland als Hofsanierung,
+- c. [^23] die bauliche Verbesserung landwirtschaftlicher Heimwesen im Berggebiet und in der voralpinen Hügelzone sowie abgelegener Heimwesen im Flachland als Hofsanierung,
 - d. [^1] die Erstellung von Wohnungen für verheiratete oder in eingetragener Partnerschaft lebende landwirtschaftliche Angestellte des Betriebs,
 - e. Stallsanierungen,
-- f. [^21] die Erstellung und Verbesserung von Alpgebäuden und Verwertungseinrichtungen bei erschwerter Bewirtschaftung sowie im Berggebiet und in der voralpinen Hügelzone,
+- f. [^23] die Erstellung und Verbesserung von Alpgebäuden und Verwertungseinrichtungen bei erschwerter Bewirtschaftung sowie im Berggebiet und in der voralpinen Hügelzone,
 - g. die Erstellung von Anlagen zur Gewinnung und Nutzung von Energie, die auf dem Betrieb anfällt,
-- h. [^21] weitere bauliche Massnahmen, die im Interesse einer besseren Bewirtschaftung oder Betriebsweise geboten sind, namentlich Gebäuderationalisierungen; dabei werden ausserhalb des Berggebiets und der voralpinen Hügelzone unter Vorbehalt von Abs. 2 Wohnbauten nur unterstützt, wenn die bauliche Massnahme durch die Verbesserung des Ökonomiegebäudes bedingt ist,
-- i. [^22] den Einbau von Altenteilen und die Verbesserung der sanitären Einrichtungen, sofern der Fortbestand des Betriebes gewährleistet ist.
+- h. [^23] weitere bauliche Massnahmen, die im Interesse einer besseren Bewirtschaftung oder Betriebsweise geboten sind, namentlich Gebäuderationalisierungen; dabei werden ausserhalb des Berggebiets und der voralpinen Hügelzone unter Vorbehalt von Abs. 2 Wohnbauten nur unterstützt, wenn die bauliche Massnahme durch die Verbesserung des Ökonomiegebäudes bedingt ist,
+- i. [^24] den Einbau von Altenteilen und die Verbesserung der sanitären Einrichtungen, sofern der Fortbestand des Betriebes gewährleistet ist.
 
 <sup>2</sup> Er kann den Kauf landwirtschaftlicher Gebäude unterstützen, sofern sich damit Massnahmen im Sinne von Abs. 1 ganz oder teilweise erübrigen und insgesamt eine Einsparung erzielt wird.[^8]
 
@@ -996,7 +978,7 @@ Haben die Grundeigentümer unter Zustimmung zu einem Vorprojekt die Ausarbeitung
 
 ###### § 127 Freiwillige Güterzusammenlegung
 
-<sup>1</sup> Die freiwillige Güterzusammenlegung gemäss eidgenössischem Landwirtschaftsgesetz[^23] wird durch vertraglich zusammengeschlossene Grundeigentümer durchgeführt.
+<sup>1</sup> Die freiwillige Güterzusammenlegung gemäss eidgenössischem Landwirtschaftsgesetz[^25] wird durch vertraglich zusammengeschlossene Grundeigentümer durchgeführt.
 
 <sup>2</sup> Für das Verfahren und die Durchführung gelten die §§ 67, 68 und 120 sowie die Bestimmungen über die Güterzusammenlegung sinngemäss.
 
@@ -1044,7 +1026,7 @@ Der Staat kann die Erneuerung und die Neupflanzung von veredelten Reben innerhal
 
 <sup>3</sup> Für die Vorarbeiten und die Durchführung der Massnahmen gelten die §§ 45–122 sinngemäss.
 
-###### § 132a[^24] Beiträge aus dem Natur- und Heimatschutzfonds
+###### § 132a[^26] Beiträge aus dem Natur- und Heimatschutzfonds
 
 <sup>1</sup> Für die Erhaltung von Magerwiesen (Mähwiesen) und Hecken, welche nicht von überkommunalen Inventaren nach § 209 des Planungs- und Baugesetzes erfasst sind, werden dem Bewirtschafter auf Antrag Flächenbeiträge ausgerichtet, sofern er sich verpflichtet, die Flächen während mindestens sechs Jahren diesem Ziel entsprechend zu bewirtschaften.
 
@@ -1052,15 +1034,15 @@ Der Staat kann die Erneuerung und die Neupflanzung von veredelten Reben innerhal
 
 <sup>3</sup> Widerspricht die Bewirtschaftung den eingegangenen Verpflichtungen, sind die Beiträge nebst einem Zins von 5% seit der Auszahlung zurückzuzahlen.
 
-## G. Zusätzliche Massnahmen im Berggebiet und in der voralpinen Hügelzone[^21]
+## G. Zusätzliche Massnahmen im Berggebiet und in der voralpinen Hügelzone[^23]
 
 ###### § 133 Berggebiet und voralpine Hügelzone; Bergkommission
 
-<sup>1</sup> Der Umfang des Berggebiets und der voralpinen Hügelzone wird durch den eidgenössischen Viehwirtschaftskataster bestimmt.[^21]
+<sup>1</sup> Der Umfang des Berggebiets und der voralpinen Hügelzone wird durch den eidgenössischen Viehwirtschaftskataster bestimmt.[^23]
 
 <sup>2</sup> Der Regierungsrat wählt auf eine Amtsdauer von vier Jahren eine Kommission für die Zürcher Berglandwirtschaft, in der die Gemeinden des Berggebiets angemessen vertreten sind.
 
-<sup>3</sup> Die Bergkommission berät den Regierungsrat bei den Massnahmen im Berggebiet. Sie stellt bei baulichen Massnahmen kleineren Umfangs gemäss § 137 Antrag über die Durchführung und den Staatsbeitrag.[^21]
+<sup>3</sup> Die Bergkommission berät den Regierungsrat bei den Massnahmen im Berggebiet. Sie stellt bei baulichen Massnahmen kleineren Umfangs gemäss § 137 Antrag über die Durchführung und den Staatsbeitrag.[^23]
 
 ###### § 134[^8] Zusätzliche Subventionen – a. Grundsatz
 
@@ -1070,7 +1052,7 @@ Der Kanton[^3] kann zusätzlich zu den ordentlichen Staats- oder Bundesbeiträge
 
 <sup>1</sup> Ein Zusatzbeitrag wird ausgerichtet, wenn
 
-- a. [^21] die Verbesserung im Interesse der Erhaltung der Landwirtschaft im Berggebiet und in der voralpinen Hügelzone geboten ist,
+- a. [^23] die Verbesserung im Interesse der Erhaltung der Landwirtschaft im Berggebiet und in der voralpinen Hügelzone geboten ist,
 - b. der Fortbestand des bäuerlichen Betriebs gesichert erscheint,
 - c. für die Kostendeckung trotz Ausschöpfung aller bestehenden Finanzierungsmöglichkeiten eine Finanzierungslücke verbleibt und
 - d. [^1] die Bewirtschaftung unmittelbar durch den Eigentümer selbst oder pachtweise unmittelbar durch einen Nachkommen, dessen Ehegatten, dessen eingetragene Partnerin oder dessen eingetragenen Partner erfolgt.
@@ -1087,17 +1069,17 @@ Der Kanton[^3] kann zusätzlich zu den ordentlichen Staats- oder Bundesbeiträge
 
 <sup>2</sup> Zu den eigenen Mitteln zählen neben Anwartschaften alle Eigenleistungen in Form von Baustoffen und Arbeit, die der Gesuchsteller selber erbringen kann.
 
-<sup>3</sup> In der voralpinen Hügelzone dürfen die Beiträge von Bund und Kanton zusammen 75% der beitragsberechtigten Aufwendungen nicht übersteigen; in begründeten Fällen können höhere Beiträge geleistet werden.[^25]
+<sup>3</sup> In der voralpinen Hügelzone dürfen die Beiträge von Bund und Kanton zusammen 75% der beitragsberechtigten Aufwendungen nicht übersteigen; in begründeten Fällen können höhere Beiträge geleistet werden.[^27]
 
 ###### § 137 Verbesserungsmassnahmen kleineren Umfangs
 
-<sup>1</sup> Bauliche Massnahmen kleineren Umfangs, die den sachlichen Voraussetzungen für die Gewährung eines ordentlichen Beitrags nicht entsprechen und dennoch eine zweckmässige Verbesserung eines Betriebs im Berggebiet oder in der voralpinen Hügelzone bewirken, können durch einen ausserordentlichen Beitrag unterstützt werden, der wie ein Zusatzbeitrag bemessen wird.[^21]
+<sup>1</sup> Bauliche Massnahmen kleineren Umfangs, die den sachlichen Voraussetzungen für die Gewährung eines ordentlichen Beitrags nicht entsprechen und dennoch eine zweckmässige Verbesserung eines Betriebs im Berggebiet oder in der voralpinen Hügelzone bewirken, können durch einen ausserordentlichen Beitrag unterstützt werden, der wie ein Zusatzbeitrag bemessen wird.[^23]
 
 <sup>2</sup> Für die Beitragsvoraussetzungen gelten § 135 Abs. 1 lit. a, b und d sowie Abs. 2 sinngemäss.
 
 <sup>3</sup> Nach Leistung des Beitrags werden dem gleichen Empfänger während mindestens zehn Jahren keine weitern Staatsbeiträge an landwirtschaftliche Hochbauten mehr ausgerichtet.
 
-###### § 138[^21] Räumlich beschränkte Landumlegung – a. Voraussetzung
+###### § 138[^23] Räumlich beschränkte Landumlegung – a. Voraussetzung
 
 Ist für die wirtschaftliche Bewerbung eines oder mehrerer Betriebe im Berggebiet oder in der voralpinen Hügelzone ein höherer Arrondierungsgrad erforderlich, kann eine räumlich beschränkte Landumlegung durchgeführt werden. Der Staat übernimmt die Kosten.
 
@@ -1175,9 +1157,9 @@ Grundstücke, die zum Betriebsareal einer mit öffentlichen Mitteln erstellten o
 
 <sup>2</sup> Diese Rückerstattungspflicht besteht unabhängig von den übrigen Beschränkungen.
 
-### 2. Zusätzliche Eigentumsbeschränkungen bei der Leistung von Zusatzbeiträgen im Berggebiet und in der voralpinen Hügelzone[^21]
+### 2. Zusätzliche Eigentumsbeschränkungen bei der Leistung von Zusatzbeiträgen im Berggebiet und in der voralpinen Hügelzone[^23]
 
-###### § 150[^21] Anwendungsbereich
+###### § 150[^23] Anwendungsbereich
 
 Wird im Berggebiet oder in der voralpinen Hügelzone ein Werk mit einem Zusatzbeitrag unterstützt, finden neben den allgemeinen Eigentumsbeschränkungen die §§ 151–153 Anwendung.
 
@@ -1199,7 +1181,7 @@ Wird im Berggebiet oder in der voralpinen Hügelzone ein Werk mit einem Zusatzbe
 
 <sup>3</sup> Der Staat ist gehalten, den übernommenen Betrieb zu kostendeckendem Preis wieder an einen selbstbewirtschaftenden Landwirt zu veräussern.
 
-<sup>4</sup> Der Regierungsrat beschliesst über die Ausübung des Kaufsrechts und über die Höhe des Selbstkostenpreises. Im Streitfall entscheidet das Landwirtschaftsgericht auf Klage des Regierungsrates.
+<sup>4</sup> Die Direktion beschliesst über die Ausübung des Kaufsrechts und über die Höhe des Selbstkostenpreises.[^13]
 
 <sup>5</sup> Der Staat kann die Gemeinde im Kaufs- oder Heimschlagsfall in seine Rechte eintreten lassen.
 
@@ -1221,7 +1203,7 @@ Wird im Berggebiet oder in der voralpinen Hügelzone ein Werk mit einem Zusatzbe
 
 <sup>1</sup> Die im Einzelfall geltenden öffentlich-rechtlichen Eigentumsbeschränkungen, der Zeitpunkt ihrer Wirksamkeit und die davon betroffenen Grundstücke werden bei der Zusicherung der Subvention festgesetzt. Dabei ist auf Beschränkungen zu verzichten, die angesichts der Beitragshöhe unverhältnismässig erscheinen.
 
-<sup>2</sup> Die Befreiung der Beschränkung gemäss § 13 des Staatsbeitragsgesetzes[^26] und der Verstoss gegen Beschränkungen bewirkt grundsätzlich während 30 Jahren die Rückerstattungspflicht für die Staatsbeiträge. Die Rückerstattung kann jedoch aus wichtigen Gründen ganz oder teilweise erlassen werden.
+<sup>2</sup> Die Befreiung der Beschränkung gemäss § 13 des Staatsbeitragsgesetzes[^28] und der Verstoss gegen Beschränkungen bewirkt grundsätzlich während 30 Jahren die Rückerstattungspflicht für die Staatsbeiträge. Die Rückerstattung kann jedoch aus wichtigen Gründen ganz oder teilweise erlassen werden.
 
 <sup>3</sup> Die Rückerstattung befreit, vorbehältlich gegenteiliger Anordnung, nicht von der Beschränkung.
 
@@ -1235,7 +1217,7 @@ Wird im Berggebiet oder in der voralpinen Hügelzone ein Werk mit einem Zusatzbe
 
 ###### § 156 Rückerstattungspflicht
 
-<sup>1</sup> . . .[^4]
+1 . . . 24
 
 <sup>2</sup> Neben dem Rückerstattungsbetrag sind bei Zweckentfremdung auch der verursachte Schaden, bei Verletzung der Rebverpflichtung auch die Kosten für die Wiederherstellung der Geschlossenheit der Reblage vom Verursacher zu tragen.
 
@@ -1343,23 +1325,23 @@ Der Regierungsrat kann Bestimmungen zum Schutz landwirtschaftlichen Bodens erlas
 
 ###### § 168 c. Abfindung für Schäden
 
-Bei Schäden, die aufgrund von Versuchen, Erhebungen, behördlich angeordneten Abwehrmassnahmen oder ähnlichen Vorkehren entstehen, richtet der Staat dem Geschädigten eine Abfindung nach Billigkeit aus, sofern nicht das Haftungsgesetz[^27]
+Bei Schäden, die aufgrund von Versuchen, Erhebungen, behördlich angeordneten Abwehrmassnahmen oder ähnlichen Vorkehren entstehen, richtet der Staat dem Geschädigten eine Abfindung nach Billigkeit aus, sofern nicht das Haftungsgesetz[^29]
 
 Anwendung findet.
 
-# Fünfter Abschnitt: Förderung der naturnahen Landwirtschaft[^28]
+# Fünfter Abschnitt: Förderung der naturnahen Landwirtschaft[^30]
 
-###### § 168a[^28] Umweltschonende Produktion
+###### § 168a[^30] Umweltschonende Produktion
 
 Der Staat fördert umweltschonende Produktionsformen durch Beratung und Weiterbildung. Praxisversuche und besonders umweltschonende Produktionsformen können mit Subventionen unterstützt werden.
 
-###### § 168b[^29] Umstellungsbeiträge
+###### § 168b[^31] Umstellungsbeiträge
 
 <sup>1</sup> Der Staat leistet Kostenanteile an die Umstellung von Landwirtschaftsbetrieben auf biologische Bewirtschaftungsweise. Die Kostenanteile werden während zwei Jahren bis zur vollen Höhe der durch die Umstellung verursachten Einkommenseinbussen geleistet.
 
 <sup>2</sup> Der Regierungsrat kann durch Verordnung Umstellungspauschalen nach Massgabe der Produktionsflächen und der Betriebszweige festlegen.
 
-###### § 168c[^30] Biologischer Landbau
+###### § 168c[^32] Biologischer Landbau
 
 <sup>1</sup> Biologischer Landbau im Sinne des Gesetzes ist die Bewirtschaftungsweise nach den Richtlinien der vom Staat anerkannten schweizerischen Vereinigungen für biologischen Landbau.
 
@@ -1383,15 +1365,15 @@ Der Staat leistet an die Kosten der Betriebshelferdienste, die von anerkannten l
 
 <sup>1</sup> Der Staat kann wirtschaftliche Massnahmen des Bundes zugunsten der Landwirtschaft soweit unterstützen, als sie eine kantonale Beteiligung voraussetzen. Der Staatsbeitrag darf den Bundesbeitrag nicht übersteigen.[^8]
 
-<sup>2</sup> Der Staat richtet Sömmerungsbeiträge und an die Bewirtschafter von Hanglagen Flächenbeiträge aus. Für deren Höhe und die weiteren Bestimmungen wird das Bundesrecht über die Ausrichtung von Bewirtschaftungsbeiträgen an die Landwirtschaft mit erschwerten Produktionsbedingungen sinngemäss als kantonales Recht angewendet.[^25]
+<sup>2</sup> Der Staat richtet Sömmerungsbeiträge und an die Bewirtschafter von Hanglagen Flächenbeiträge aus. Für deren Höhe und die weiteren Bestimmungen wird das Bundesrecht über die Ausrichtung von Bewirtschaftungsbeiträgen an die Landwirtschaft mit erschwerten Produktionsbedingungen sinngemäss als kantonales Recht angewendet.[^27]
 
 ###### § 171a Kinder- und Ausbildungszulagen
 
-<sup>1</sup> Der Staat zahlt den Bezügern von Kinder- und Ausbildungszulagen gemäss Bundesgesetz über die Familienzulagen in der Landwirtschaft eine Differenzzulage, soweit die einzelne Zulage den Mindestbetrag der Familienzulagen gemäss Einführungsgesetz zum Bundesgesetz über die Familienzulagen (EG FamZG) vom 19. Januar 2009[^31] nicht erreicht.[^32]
+<sup>1</sup> Der Staat zahlt den Bezügern von Kinder- und Ausbildungszulagen gemäss Bundesgesetz über die Familienzulagen in der Landwirtschaft eine Differenzzulage, soweit die einzelne Zulage den Mindestbetrag der Familienzulagen gemäss Einführungsgesetz zum Bundesgesetz über die Familienzulagen (EG FamZG) vom 19. Januar 2009[^33] nicht erreicht.[^34]
 
 <sup>2</sup> Die Durchführung wird der kantonalen AHV-Ausgleichskasse übertragen, die für diese Aufgabe entschädigt wird.
 
-<sup>3</sup> Das Verfahren richtet sich nach den Bestimmungen über die Ausrichtung von Kinder- und Familienzulagen gemäss Bundesgesetz über die Familienzulagen in der Landwirtschaft vom 20. Juni 1952[^33].[^3]
+<sup>3</sup> Das Verfahren richtet sich nach den Bestimmungen über die Ausrichtung von Kinder- und Familienzulagen gemäss Bundesgesetz über die Familienzulagen in der Landwirtschaft vom 20. Juni 1952[^35].[^3]
 
 ###### § 172 Landwirtschaftskommission
 
@@ -1415,7 +1397,7 @@ Der Regierungsrat kann für einzelne Zweige der Landwirtschaft besondere beraten
 
 Wer Signale, Pfähle oder andere Zeichen, die im Zusammenhang mit einer Bodenverbesserungsmassnahme zur Vermessung oder Aussteckung angebracht worden sind, vorsätzlich beschädigt oder beseitigt, wird durch das Statthalteramt mit Busse bis zu Fr. 500 bestraft.
 
-###### § 176[^34] Widersetzlichkeit gegen obligatorische Bekämpfungsmassnahmen
+###### § 176[^36] Widersetzlichkeit gegen obligatorische Bekämpfungsmassnahmen
 
 Wer obligatorisch erklärte Massnahmen zur Bekämpfung von gemeingefährlichen Krankheiten, Schädlingen oder Unkräutern nicht durchführt oder wer in diesem Zusammenhang ergangenen schriftlichen Anordnungen der Vollzugsorgane nicht nachkommt, wird durch das Statthalteramt mit Busse bestraft.
 
@@ -1448,7 +1430,7 @@ Die nachstehenden Gesetze werden aufgehoben:
 
 ###### § 181 Änderung bisherigen Rechts
 
-Die nachstehenden Gesetze werden wie folgt geändert: . . .[^35]
+Die nachstehenden Gesetze werden wie folgt geändert: . . .[^37]
 
 ###### § 182 Übergangsbestimmungen
 
@@ -1471,7 +1453,7 @@ Die nachstehenden Gesetze werden wie folgt geändert: . . .[^35]
 
 ###### § 184 Inkrafttreten
 
-Dieses Gesetz tritt nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses über die Erwahrung und der Genehmigung durch den Bundesrat auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^36].
+Dieses Gesetz tritt nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses über die Erwahrung und der Genehmigung durch den Bundesrat auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^38].
 
 [^1]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
 [^2]: OS 47, 257 und GS VII, 11.
@@ -1485,29 +1467,34 @@ Dieses Gesetz tritt nach der amtlichen Veröffentlichung des Kantonsratsbeschlus
 [^10]: LS 161.
 [^11]: Fassung gemäss Gesetz über die politischen Rechte vom 1. September 2003 (OS 58, 289). In Kraft seit 1. Januar 2005 (OS 59, 194).
 [^12]: LS 131.1.
-[^13]: Heute 30 Tage gemäss Verwaltungsrechtspflegegesetz in der Fassung vom 8. Juni 1997 (OS 54, 268).
-[^14]: LS 211.1.
-[^15]: LS 175.2.
-[^16]: LS 230.
-[^17]: Fassung gemäss G vom 7. Juni 1998 (OS 54, 658). In Kraft seit 1. April 1999 (OS 55, 160).
-[^18]: LS 271.
-[^19]: LS 921.1.
-[^20]: SR 210.
-[^21]: Fassung gemäss G vom 6. September 1987 (OS 50, 213). In Kraft seit 1. Januar 1988 (OS 50, 291).
-[^22]: Eingefügt durch Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
-[^23]: SR 910.1.
-[^24]: Eingefügt durch G vom 6. September 1987 (OS 50, 213). In Kraft seit 1. April 1990 (OS 51, 43).
-[^25]: Eingefügt durch G vom 6. September 1987 (OS 50, 213). In Kraft seit 1. Januar 1988 (OS 50, 291).
-[^26]: LS 132.2.
-[^27]: LS 170.1.
-[^28]: Eingefügt durch G vom 8. Dezember 1991 (OS 52, 51). In Kraft seit 1. Januar 1994 (OS 52, 558).
-[^29]: Eingefügt durch G vom 8. Dezember 1991 (OS 52, 51). In Kraft seit 1. Januar 1990.
-[^30]: Eingefügt durch G vom 8. Dezember 1991 (OS 52, 51). In Kraft seit 1. Januar 1990 (OS 52, 558).
-[^31]: LS 836.1.
-[^32]: Fassung gemäss EG FamZG vom 19. Januar 2009 (OS 64, 142; ABl 2008, 1046). In Kraft seit 1. Juli 2009.
-[^33]: SR 836.1.
-[^34]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
-[^35]: Text siehe OS 47, 306.
-[^36]: Vom Bundesrat genehmigt am 9. Oktober 1979. In Kraft seit 1. Januar 1980.
-[^37]: SR 921.0.
-[^38]: Eingefügt durch G über das Sozialversicherungsgericht vom 30. August 2004 (OS 59, 398). In Kraft seit 1. Januar 2005 (OS 59, 410).
+[^13]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Januar 2012.
+[^14]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953, 390; ABl 2010, 266). In Kraft seit 1. Januar 2012.
+[^15]: Aufgehoben durch G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953, 390; ABl 2010, 266). In Kraft seit 1. Januar 2012.
+[^16]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Januar 2012.
+[^17]: LS 230.
+[^18]: Fassung gemäss G vom 7. Juni 1998 (OS 54, 658). In Kraft seit 1. April 1999 (OS 55, 160).
+[^19]: LS 271.
+[^20]: LS 921.1.
+[^21]: SR 210.
+[^22]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Januar 2012.
+[^23]: Fassung gemäss G vom 6. September 1987 (OS 50, 213). In Kraft seit 1. Januar 1988 (OS 50, 291).
+[^24]: Eingefügt durch Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
+[^25]: SR 910.1.
+[^26]: Eingefügt durch G vom 6. September 1987 (OS 50, 213). In Kraft seit 1. April 1990 (OS 51, 43).
+[^27]: Eingefügt durch G vom 6. September 1987 (OS 50, 213). In Kraft seit 1. Januar 1988 (OS 50, 291).
+[^28]: LS 132.2.
+[^29]: LS 170.1.
+[^30]: Eingefügt durch G vom 8. Dezember 1991 (OS 52, 51). In Kraft seit 1. Januar 1994 (OS 52, 558).
+[^31]: Eingefügt durch G vom 8. Dezember 1991 (OS 52, 51). In Kraft seit 1. Januar 1990.
+[^32]: Eingefügt durch G vom 8. Dezember 1991 (OS 52, 51). In Kraft seit 1. Januar 1990 (OS 52, 558).
+[^33]: LS 836.1.
+[^34]: Fassung gemäss EG FamZG vom 19. Januar 2009 (OS 64, 142; ABl 2008, 1046). In Kraft seit 1. Juli 2009.
+[^35]: SR 836.1.
+[^36]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+[^37]: Text siehe OS 47, 306.
+[^38]: Vom Bundesrat genehmigt am 9. Oktober 1979. In Kraft seit 1. Januar 1980.
+[^39]: LS 175.2.
+[^40]: LS 211.1.
+[^41]: SR 921.0.
+[^42]: Heute 30 Tage gemäss Verwaltungsrechtspflegegesetz in der Fassung vom 8. Juni 1997 (OS 54, 268).
+[^43]: Eingefügt durch G über das Sozialversicherungsgericht vom 30. August 2004 (OS 59, 398). In Kraft seit 1. Januar 2005 (OS 59, 410).
