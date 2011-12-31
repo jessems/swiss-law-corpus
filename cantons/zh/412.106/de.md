@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.106"
 title: "Verordnung über die Finanzierung der Sonderschulung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/131921/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/131923/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23485"
 format: "pdf"
 ---
@@ -52,51 +52,54 @@ Einweisung nicht eindeutig feststellbar sind.
 den Schulheimen Pauschalen fest.
 3 Die zuständigen Gemeindeorgane arbeiten zusammen. Sie bestimmen, wer den Vertrag mit dem Schulheim abschliesst.
 
-1. 1. 10 - 67
+1. 1. 12 - 75
 
 1
 
 412.106
+Beitragsberechtigung
 
 Verordnung über die Finanzierung der Sonderschulung
 
-Beitragsberechtigung
-
-§ 5. 1 Der Kanton richtet Kostenanteile nur an Sonderschulen
-und Schulheime aus, die über eine Bewilligung verfügen und einem
-öffentlichen Bedürfnis entsprechen.
+§ 5. 1 Der Kanton richtet Kostenanteile nur an Sonderschulen und
+Schulheime aus, die über eine Bewilligung verfügen und einem öffentlichen Bedürfnis entsprechen.
 2 Ein öffentliches Bedürfnis besteht, wenn
 a. die Einrichtung in die kantonale Angebotsstruktur passt und
 b. nicht genügend Plätze in vergleichbaren, beitragsberechtigten Sonderschulen oder Schulheimen vorhanden sind.
-
-Kostenanteile
-an die auswärtige Sonderschulung
-
-§ 6. 1 Die Kostenanteile an die auswärtige Sonderschulung berechnen sich aus den Kosten der bewilligten Sonderschulen und Schulheime abzüglich der Beiträge von Eltern und Dritten.
-2 Die Beitragssätze betragen bei auswärtiger Sonderschulung nach
-Finanzkraft der Gemeinden gemäss Anhang mindestens 3% und höchstens 75% der Kosten.
-
-Kostenanteile
-an die schulpsychologischen
-Dienste
-
-§ 7. 1 Die Kostenanteile an die schulpsychologischen Dienste berechnen sich auf der Grundlage der für die Lehrerbesoldung geltenden
-Beitragssätze gemäss § 3 der Finanzverordnung zum Volksschulgesetz4.
-2 Die Höhe der Kostenanteile bemisst sich nach der Schülerzahl
-des Vorjahres.
+§§ 6 und 7.8
 
 B. Sonderschulen
-Beitragsberechtigte Betriebskosten
+Beitragsberechtigte
+Betriebskosten
 
-§ 8. 1 Der Kanton richtet Beiträge aus für:
-a. Personalkosten,
-b. weitere Betriebskosten, die für die Sonderschulung notwendig sind
-und im Rahmen einer wirtschaftlich zweckmässigen Betriebsführung anfallen.
-2 Die Bildungsdirektion legt die Zahl der beitragsberechtigten Stellen im Rahmen des Pensenpools fest. Die Personalkosten werden nur
+§ 8.7 1 Bei kommunalen Sonderschulen trägt der Kanton 50% der
+beitragsberechtigten Personalkosten.
+2 Bei Sonderschulen mit privater Trägerschaft richtet der Kanton
+Beiträge an die beitragsberechtigten Personalkosten aus. Er beteiligt
+sich an weiteren Betriebskosten, die für die Sonderschulung notwendig sind und im Rahmen einer wirtschaftlich zweckmässigen Betriebsführung anfallen.
+3 Die Bildungsdirektion legt die Zahl der beitragsberechtigten Stellen im Rahmen des Pensenpools fest. Die Personalkosten werden nur
 so weit vergütet, als die Besoldungen gemäss Lehrpersonalverordnung5
 und Personalverordnung2 für die entsprechenden Lehr- und Fachpersonen nicht überschritten werden.
-3 Die Bildungsdirektion erlässt Richtlinien zur Berechnung der
+4 Die Bildungsdirektion erlässt Richtlinien zur Berechnung der
 beitragsberechtigten Betriebskosten und der von ihr geleisteten Kostenanteile sowie zur einheitlichen Rechnungslegung und zur Berichterstattung.
+§ 9.8
+
+Beiträge an
+Sonderschulen
+mit privater
+Trägerschaft
+a. Versorgertaxe
+
+§ 10. 1 Die Bildungsdirektion legt für Sonderschulen mit privater
+Trägerschaft eine Versorgertaxe fest, mit der keine grösseren Betriebsgewinne erzielt werden dürfen.
+2 Die Versorgertaxe wird den zuweisenden Behörden aus dem
+Kanton Zürich in Rechnung gestellt.
+
+b. Kostenanteile
+an private
+Trägerschaften
+
+§ 11. 1 Die Bildungsdirektion legt die Kostenanteile an die Sonderschulen mit privaten Trägerschaften nach deren finanziellen Verhältnissen fest.
 
 2
 
@@ -104,43 +107,38 @@ Verordnung über die Finanzierung der Sonderschulung
 
 412.106
 
-§ 9. Die Beitragssätze für kommunale Sonderschulen betragen Beitragssätze
-für kommunale
-nach Finanzkraft der Gemeinden gemäss Anhang:
-Sonderschulen
-a. mindestens 50% und höchstens 75% für die Personalkosten,
-b. mindestens 3% und höchstens 75% für die übrigen Kosten,
-c. mindestens 2% und höchstens 50% für Gebäude und Landerwerb.
-§ 10. 1 Die Bildungsdirektion legt für Sonderschulen mit privater Beiträge an
-Trägerschaft eine Versorgertaxe fest, mit der keine grösseren Betriebs- Sonderschulen
-mit privater
-gewinne erzielt werden dürfen.
-Trägerschaft
-2 Die Versorgertaxe wird den zuweisenden Behörden aus dem
-a. Versorgertaxe
-Kanton Zürich in Rechnung gestellt.
-§ 11. 1 Die Bildungsdirektion legt die Kostenanteile an die Son- b. Kostenanteile
-derschulen mit privaten Trägerschaften nach deren finanziellen Ver- an private
-Trägerschaften
-hältnissen fest.
-2 Die Leistungen Dritter werden in der Erfolgsrechnung ausgewiesen
-und bei der Berechnung der Kostenanteile von den beitragsberechtigten Bruttotageskosten in Abzug gebracht. Die Anrechenbarkeit von
+2 Die Leistungen Dritter werden in der Erfolgsrechnung ausgewiesen und bei der Berechnung der Kostenanteile von den beitragsberechtigten Bruttotageskosten in Abzug gebracht. Die Anrechenbarkeit von
 Spenden richtet sich nach den Richtlinien der Interkantonalen Vereinbarung für soziale Einrichtungen zur Leistungsabgeltung und zur Kostenrechnung (IVSE-Richtlinien).
 3 Die private Trägerschaft trägt die nicht beitragsberechtigten Kosten und übernimmt in der Regel die Vorfinanzierung des Betriebs. Das
 Volksschulamt kann Teilzahlungen gewähren.
-§ 12. 1 Für die Beitragsberechtigung der Kosten für Gebäude und InvestitionsLanderwerb gelten die §§ 7–13 der Finanzverordnung zum Volksschul- beiträge
-gesetz4 sinngemäss.
-2 Investitionsbeiträge an private Trägerschaften können auch an
-bewegliche Einrichtungen ausgerichtet werden.
+
+§ 12.7 1 Als beitragsberechtigte Investitionen gelten Schulhaus- c. Investitionsanlagen mit Schulhäusern einschliesslich die für den Schulbetrieb not- beiträge
+wendigen Nebengebäude und die für den Schulunterricht erforderlichen
+Aussenanlagen.
+2 Die Bildungsdirektion und die Baudirektion erlassen gemeinsame
+Richtlinien über die Mindestanforderungen, Richtraumflächen und weitere Erfordernisse an Schulhausanlagen, über das Verfahren und die
+Bemessung der Staatsbeiträge.
+3 Investitionsbeiträge können auch für bewegliche Einrichtungen
+ausgerichtet werden.
 
 C. Schulheime
 § 13. 1 Die Bildungsdirektion legt für jedes Schulheim mit priva- Kalkulierte
 ter Trägerschaft die kalkulierten beitragsberechtigten Nettotageskos- beitragsberechtigte Nettoten gesondert fest.
 tageskosten
-2 Die kalkulierten beitragsberechtigten Nettotageskosten berechnen sich aufgrund der kalkulierten beitragsberechtigten Bruttotageskosten gemäss § 16 abzüglich der Beiträge des Bundes und der Leistungen Dritter. Die Anrechenbarkeit von Spenden richtet sich nach
-den IVSE-Richtlinien.
+2 Die kalkulierten beitragsberechtigten Nettotageskosten berechnen
+sich aufgrund der kalkulierten beitragsberechtigten Bruttotageskosten
+gemäss § 16 abzüglich der Beiträge des Bundes und der Leistungen
+Dritter. Die Anrechenbarkeit von Spenden richtet sich nach den
+IVSE-Richtlinien.
+3 Die private Trägerschaft trägt die nicht beitragsberechtigten Kosten und übernimmt in der Regel die Vorfinanzierung des Betriebs. Das
+Volksschulamt kann Teilzahlungen gewähren.
+§ 14. 1 Die Bildungsdirektion stellt für jedes Schulheim die zur Datenblatt
+Berechnung des kantonalen Kostenanteils erforderlichen Angaben
+zusammen (Datenblatt).
+2 Das Datenblatt stellt eine rechnerische Grundlage dar und ist
+Bestandteil der von der Bildungsdirektion erlassenen Verfügung.
 
-1. 1. 10 - 67
+1. 1. 12 - 75
 
 3
 
@@ -148,20 +146,11 @@ den IVSE-Richtlinien.
 
 Verordnung über die Finanzierung der Sonderschulung
 
-3 Die private Trägerschaft trägt die nicht beitragsberechtigten Kosten und übernimmt in der Regel die Vorfinanzierung des Betriebs. Das
-Volksschulamt kann Teilzahlungen gewähren.
+3
 
-Datenblatt
-
-§ 14. 1 Die Bildungsdirektion stellt für jedes Schulheim die zur
-Berechnung des kantonalen Kostenanteils erforderlichen Angaben
-zusammen (Datenblatt).
-2 Das Datenblatt stellt eine rechnerische Grundlage dar und ist
-Bestandteil der von der Bildungsdirektion erlassenen Verfügung.
-3 Es wird durch die Bildungsdirektion angepasst bei:
+Es wird durch die Bildungsdirektion angepasst bei:
 a. massgeblichen Veränderungen der kantonalen Rahmenbedingungen,
 b. einer von der Bildungsdirektion anerkannten Änderung des Rahmenkonzeptes.
-
 Beitragsberechtigte Stellen
 
 § 15. Die Bildungsdirektion legt die Zahl der beitragsberechtigten Stellen fest.
@@ -179,8 +168,7 @@ anrechenbarer
 Nettoaufwand
 
 § 17. Die Bildungsdirektion legt für jedes Angebot den zur Umsetzung des bewilligten Rahmenkonzeptes erforderlichen Personal-,
-Liegenschaften- und Sachaufwand einschliesslich Fremdkapitalkosten
-fest. Aus diesem Betrag, abzüglich der anrechenbaren Erträge und
+Liegenschaften- und Sachaufwand einschliesslich Fremdkapitalkosten fest. Aus diesem Betrag, abzüglich der anrechenbaren Erträge und
 Aufwandminderungen, ergibt sich der kalkulierte anrechenbare Nettoaufwand.
 
 c. Sollauslastung
@@ -198,6 +186,13 @@ Leistungen
 § 19. 1 Der Kanton vergütet den Schulheimen pro anrechenbaren
 Aufenthaltstag die kalkulierten beitragsberechtigten Nettotageskosten abzüglich der Versorgertaxen.
 2 Die Schulheime stellen den zuweisenden Behörden aus dem Kanton Zürich pro anrechenbaren Aufenthaltstag die im Datenblatt festgelegte Versorgertaxe in Rechnung.
+3 Der Kanton richtet den Schulheimen Kostenanteile aus für Kinder und Jugendliche mit zivilrechtlichem Wohnsitz im Kanton Zürich.
+4 An den Unterricht in Tagessonderschulen von Schulheimen entrichtet er Beiträge für Kinder und Jugendliche mit Aufenthaltsort im
+Kanton Zürich.
+
+Schwankungsfonds
+
+§ 20. Die Schulheime bilden einen Schwankungsfonds zum Ausgleich von Schwankungen des Betriebsergebnisses.
 
 4
 
@@ -205,12 +200,6 @@ Verordnung über die Finanzierung der Sonderschulung
 
 412.106
 
-3 Der Kanton richtet den Schulheimen Kostenanteile aus für Kinder und Jugendliche mit zivilrechtlichem Wohnsitz im Kanton Zürich.
-4 An den Unterricht in Tagessonderschulen von Schulheimen entrichtet er Beiträge für Kinder und Jugendliche mit Aufenthaltsort im
-Kanton Zürich.
-
-§ 20. Die Schulheime bilden einen Schwankungsfonds zum Aus- Schwankungsfonds
-gleich von Schwankungen des Betriebsergebnisses.
 § 21. 1 Die Trägerschaft führt
 Rechnungsa. für jedes von ihr betriebene Schulheim eine eigene, transparente, legung
 nach Angeboten gemäss Datenblatt getrennte Kostenrechnung,
@@ -224,23 +213,13 @@ der Bildungsdirektion nach den IVSE-Richtlinien.
 § 23.
 Schliesst das abgelaufene Rechnungsjahr mit einem Ver- Massnahmenlust ab, der nicht aus dem Schwankungsfonds gedeckt werden kann, plan
 informiert die Trägerschaft des Schulheims unverzüglich das Volksschulamt. Sie legt diesem einen Bericht vor, zusammen mit den erforderlichen Nachweisen.
-2 Das Volksschulamt prüft gemeinsam mit der Trägerschaft die
-Notwendigkeit eines Massnahmenplans.
+2 Das Volksschulamt prüft gemeinsam mit der Trägerschaft die Notwendigkeit eines Massnahmenplans.
 § 24. Die Bildungsdirektion erlässt Richtlinien zur Berechnung Richtlinien
 der beitragsberechtigten Bruttotageskosten und der Kostenanteile sowie
 zur einheitlichen Rechnungslegung und -prüfung und zur Berichterstattung.
-§ 25. 1 Für die Beitragsberechtigung der Kosten für Gebäude und InvestitionsLanderwerb gelten die §§ 7–13 der Finanzverordnung zum Volksschul- beiträge
-gesetz4 sinngemäss.
-2 Investitionsbeiträge an private Trägerschaften können auch an
-bewegliche Einrichtungen ausgerichtet werden.
-
-1. 1. 10 - 67
-
-5
-
-412.106
-
-Verordnung über die Finanzierung der Sonderschulung
+§ 25.7 1 Für die Beitragsberechtigung gilt § 12.
+Investitions2 Die Beitragsberechtigung für Wohnbauten richtet sich nach der beiträge
+Regelung für Jugendheime.
 
 D. Schlussbestimmung
 § 26. Diese Verordnung tritt am 1. Januar 2008 in Kraft.
@@ -253,74 +232,27 @@ OS 62, 550; Begründung siehe ABl 2007, 2280.
 LS 177.11.
 3 LS 412.100.
 4 LS 412.105.
-5 LS 412.311; heute: Lehrpersonalverordnung.
-6 Fassung gemäss RRB vom 2. Dezember 2009 (OS 64, 727; ABl 2009, 2395). In
-Kraft seit 1. Januar 2010.
 2
 
-6
+1. 1. 12 - 75
+
+5
 
 412.106
 
 Verordnung über die Finanzierung der Sonderschulung
 
-Anhang
-Beitragssätze für Sonderschulung (§ 6 Abs. 2, § 9)
+Anhang8
 
-Finanzkraftindex
-
-bis 103
-104–105
-106–107
-108–109
-110–111
-112–113
-114–115
-116–117
-118–119
-120 und mehr
-
-1. 1. 10 - 67
-
-Staatsanteil % (Beitragssätze)
-§ 9 lit. a
-
-§ 9 lit. b
-§ 6 Abs. 2
-
-§ 9 lit. c
-
-75
-66
-62
-58
-55
-54
-53
-52
-51
-50
-
-75
-40
-20
-14
-11
-9
-7
 5
-4
-3
 
-50
-20
-15
-12
-9
-7
-5
-4
-3
-2
+LS 412.311; heute: Lehrpersonalverordnung.
+Fassung gemäss RRB vom 2. Dezember 2009 (OS 64, 727; ABl 2009, 2395). In
+Kraft seit 1. Januar 2010.
+7 Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 898; ABl 2011, 2886). In
+Kraft seit 1. Januar 2012.
+8 Aufgehoben durch RRB vom 5. Oktober 2011 (OS 66, 898; ABl 2011, 2886).
+In Kraft seit 1. Januar 2012.
+6
 
-7
+6
