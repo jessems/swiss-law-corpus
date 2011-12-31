@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "651.111"
-title: "Arrêté fixant les paramètres applicables en matière de péréquation financière pour l'année 2011"
+title: "Arrêté fixant les paramètres applicables en matière de péréquation financière pour l'année 2012"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/50663/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/50665/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9577"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ format: "pdf"
 
 Arrêté
 fixant les paramètres applicables en matière de péréquation
-financière pour l'année 2011
-du 30 novembre 2010
+financière pour l'année 2012
+du 6 décembre 2011
 Le Gouvernement de la République et Canton du Jura,
 vu la loi du 20 octobre 2004 concernant la péréquation financière1),
 vu l'ordonnance du 23 mai 2006 concernant la péréquation financière2),
@@ -48,7 +48,7 @@ d) Indice des ressources
 
 :
 
-2'519,28 CHF/habitant
+2'454,17 CHF/habitant
 (arrondi)
 Selon liste par commune en
 annexe3)
@@ -90,8 +90,8 @@ Q générale moyenne
 :
 
 0.085
-0.525
-350
+0.50
+400
 100
 
 :
@@ -100,11 +100,11 @@ Q générale moyenne
 :
 :
 
-1.30 (arrondi)
-2.30 (arrondi)
+1.31 (arrondi)
+2.31 (arrondi)
 1
 0.75
-2.30 (arrondi)
+2.31 (arrondi)
 1
 
 651.111
@@ -164,7 +164,7 @@ habitant S com hab
 Surface moyenne par habitant S com hab :
 
 Selon tableau en annexe3)
-1,20 ha/hab
+1,19 ha/hab
 
 Coefficient de compensation ks
 
@@ -257,8 +257,8 @@ e) Répartition
 pour le district
 de Porrentruy
 
-CHF 930'847
-CHF 218'478
+CHF 839'132
+CHF 212'024
 Communes
 de la couronne
 
@@ -379,19 +379,19 @@ financier conditionnel sont fixés dans le tableau annexé3).
 
 Abrogation
 
-Art. 7 L'arrêté du Gouvernement du 26 janvier 2010 fixant les paramètres
-applicables en matière de péréquation financière pour l'année 2010 est
+Art. 7 L'arrêté du Gouvernement du 30 novembre 2010 fixant les paramètres
+applicables en matière de péréquation financière pour l'année 2011 est
 abrogé.
 
 Entrée en
 vigueur
 
-Art. 8 Le présent arrêté entre en vigueur le 1er janvier 2011.
-Delémont, le 30 novembre 2010
+Art. 8 Le présent arrêté entre en vigueur le 1er janvier 2012.
+Delémont, le 6 décembre 2011
 
 AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
-Le président : Charles Juillard
+Le président : Philippe Receveur
 Le chancelier : Sigismond Jacquod
 
 1)
@@ -401,6 +401,6 @@ Le chancelier : Sigismond Jacquod
 RSJU 651
 RSJU 651.11
 Cette annexe n'est pas publiée dans le Recueil systématique du droit jurassien, mais elle
-se trouve dans le Journal officiel 2010, n° 45, p. 871-872
+se trouve dans le Journal officiel 2011, n° 45, p. 873-874
 
 4
