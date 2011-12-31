@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/748"
 title: "Ordinanza del 20 ottobre 2010 sulla protezione d'emergenza in prossimità degli impianti nucleari (Ordinanza sulla protezione d'emergenza, OPE)"
 short: "OPE"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/748/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-748-20110101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/748/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-748-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ degli impianti nucleari
 732.33
 
 (Ordinanza sulla protezione d’emergenza, OPE)
-del 20 ottobre 2010 (Stato 1° gennaio 2011)
+del 20 ottobre 2010 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5 capoverso 4 e 101 capoverso 1 della legge federale
@@ -546,11 +546,11 @@ Comuni delle zone 1 e 2, inclusi i settori di pericolo
 Denominazioni delle centrali nucleari:
 
 Distretto,
-Circondario amministrativo
+circondario amministrativo
 
 Centrale
 
-Aarau13
+Aarau
 Aarberg
 Aarburg
 Aegerten
@@ -562,7 +562,7 @@ Arboldswil
 Attelwil
 Auenstein
 Auenstein
-Avenches
+Avenches13
 Bachs
 Bad Zurzach
 Baden
@@ -572,7 +572,8 @@ Barberêche
 Bargen (BE)
 Bas-Vully
 Belfaux
-(in parte)14
+(solo Cutterwil)
+Bellmund
 
 Aarau
 Seeland
@@ -641,14 +642,16 @@ M
 M
 
 La Sarine
+Biel/Bienne
 
 FR
+BE
 
+M
 M
 
 12
 13
-14
 
 10
 
@@ -750,20 +753,21 @@ X
 
 X
 
-Nuovo testo giusta il n. I dell’O del IFSN dell’8 dic. 2010, in vigore dal 1° gen. 2011
-(RU 2010 6137).
-Fusione con Rohr (AG)
-Solamente la frazione di Cutterwil si trova nella zona 2
+X
 
 X
 
+X
+
+Nuovo testo giusta il n. I dell’O del IFSN del 1° dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6209).
+Fusione con Oleyres
+
 732.33
 
-Bellerive (VD)
-Bellmund
-Belp
+Belp14
 Bennwil
-Bern
+Berna
 Biberstein
 Biel/Bienne
 Biezwil
@@ -785,7 +789,7 @@ Bözen
 Bözen
 Bremgarten bei Bern
 Brittnau
-Brugg15
+Brugg
 Brügg
 Brunegg
 Brunegg
@@ -794,9 +798,9 @@ Bubendorf
 Buchs (AG)
 Büchslen
 Buckten
+Büetigen
+Bühl
 
-La Broye-Vully
-Biel/Bienne
 Bern-Mittelland
 Waldenburg
 Bern-Mittelland
@@ -830,11 +834,11 @@ Liestal
 Aarau
 See / du Lac
 Sissach
+Seeland
+Seeland
 
-15
+14
 
-VD
-BE
 BE
 BL
 BE
@@ -868,9 +872,9 @@ BL
 AG
 FR
 BL
+BE
+BE
 
-M
-M
 M
 G
 M
@@ -904,11 +908,13 @@ G
 G
 M
 G
+M
+M
 
 Zona 1
 
 Distretto,
-Circondario amministrativo
+circondario amministrativo
 
 Centrale
 
@@ -938,91 +944,100 @@ X
 
 4
 
-X
-
-X
-
-X
-
 5
+
+X
+
+X
+
+X
+
+X
+X
+X
+
+X
+
+X
+
+X
+
+X
+X
+
+X
+X
+X
+X
+X
+X
+
+X
+
+X
+
+X
+X
+
+X
+X
+X
+X
+
+X
+
+X
+X
+
+X
+
+X
+X
+
+X
+
+X
+X
+X
+
+X
+
+X
+X
+X
+
+X
+X
+
+X
+X
+X
+
+X
+X
+
+X
+X
+
+X
+
+X
+
+X
+X
+
+X
+X
+
+X
+X
+X
 
 6
 
 X
 
 X
-
-X
-
-X
-
-X
-X
-X
-
-X
-
-X
-
-X
-
-X
-X
-
-X
-X
-X
-X
-X
-X
-
-X
-
-X
-
-X
-X
-
-X
-X
-X
-X
-
-X
-
-X
-X
-
-X
-
-X
-X
-
-X
-
-X
-X
-X
-
-X
-X
-
-X
-X
-X
-
-X
-
-X
-X
-X
-
-X
-X
-
-X
-X
-
 X
 
 X
@@ -1038,41 +1053,23 @@ X
 X
 
 X
-
 X
 X
 
-X
-
-X
-X
-
-X
-X
-
-X
-
-X
-
-Fusione con Umiken
+Fusione con Belpberg
 
 11
 
 732.33
 
 Distretto,
-Circondario amministrativo
+circondario amministrativo
 
 Centrale
 
-Büetigen
-Bühl
 Büron
-Busswil bei Büren
 Buus
-Chabrey
 Clavaleyres
-Constantine
 Cornaux
 Courgevaux
 Courlevon
@@ -1102,15 +1099,15 @@ Egerkingen
 Egliswil
 Ehrendingen
 Eiken
+Eiken
+Elfingen
+Elfingen
+Endingen
+Ennetbaden
 
-Seeland
-Seeland
 Sursee
-Seeland
 Sissach
-La Broye-Vully
 Bern-Mittelland
-La Broye-Vully
 Neuchâtel
 See / du Lac
 See / du Lac
@@ -1121,14 +1118,9 @@ La Broye-Vully
 Willisau
 Olten
 
-BE
-BE
 LU
-BE
 BL
-VD
 BE
-VD
 NE
 FR
 FR
@@ -1139,13 +1131,8 @@ VD
 LU
 SO
 
-M
-M
 G
-M
 G
-M
-M
 M
 M
 M
@@ -1176,6 +1163,11 @@ Gäu
 Lenzburg
 Baden
 Laufenburg
+Laufenburg
+Brugg
+Brugg
+Zurzach
+Baden
 
 BE
 AG
@@ -1193,6 +1185,11 @@ AG
 AG
 AG
 SO
+AG
+AG
+AG
+AG
+AG
 AG
 AG
 AG
@@ -1217,6 +1214,11 @@ G
 G
 B/L
 B/L
+G
+B/L
+G
+B/L
+B/L
 
 12
 
@@ -1234,26 +1236,8 @@ Settori di pericolo
 
 2
 
-X
-
 3
 
-5
-
-6
-
-X
-X
-
-X
-X
-
-X
-X
-
-X
-X
-
 X
 
 X
@@ -1262,19 +1246,16 @@ X
 X
 X
 X
+
 X
 
+X
 X
 
 4
 
 X
 X
-
-X
-X
-X
-X
 X
 X
 X
@@ -1282,14 +1263,12 @@ X
 X
 X
 
-X
+5
+
+6
 
 X
 
-X
-X
-
-X
 X
 
 X
@@ -1310,14 +1289,6 @@ X
 X
 
 X
-
-X
-X
-
-X
-X
-X
-
 X
 
 X
@@ -1329,7 +1300,6 @@ X
 
 X
 
-X
 X
 X
 
@@ -1344,43 +1314,77 @@ X
 X
 
 X
+X
 
+X
+
+X
+X
+X
+
+X
+X
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+X
+
+X
+X
+
+X
+X
+
+X
+X
+
+X
 X
 
 732.33
 
 Distretto,
-Circondario amministrativo
+circondario amministrativo
 
 Centrale
 
-Eiken
-Elfingen
-Elfingen
-Endingen
-Ennetbaden
 Eppenberg-Wöschnau
 Epsach
 Eptingen
 Erlach
 Erlinsbach (AG)
 Erlinsbach (SO)
-(in parte)16
+(solo ex comune di
+Niedererlinsbach)
 Erlinsbach (SO)
-(in parte)17
-Evilard
+(solo ex comune di
+Obererlinsbach)
+Evilard / Leubringen
 Faoug
 Ferenbalm
-(in parte)18
+(solo Weiler Haselhof)
 Ferenbalm
-(in parte)19
+(escluso Weiler
+Haselhof)
 Finsterhennen
 Fisibach
 Fislisbach
 Fräschels
 Frauenkappelen
 Freienwil
-Fribourg
+Friburgo
 Frick
 Frick
 Fulenbach
@@ -1389,34 +1393,25 @@ Gallenkirch
 Gallenkirch
 Galmiz
 Gals
+Gampelen
+Gansingen
+Gebenstorf
+Gelterkinden
+Gempenach
+Gipf-Oberfrick
 
-Laufenburg
-Brugg
-Brugg
-Zurzach
-Baden
 Olten
 Seeland
 Waldenburg
 Seeland
 Aarau
 
-AG
-AG
-AG
-AG
-AG
 SO
 BE
 BL
 BE
 AG
 
-G
-B/L
-G
-B/L
-B/L
 G
 M
 G
@@ -1463,6 +1458,12 @@ Brugg
 Brugg
 See / du Lac
 Seeland
+Seeland
+Laufenburg
+Baden
+Sissach
+See / du Lac
+Laufenburg
 
 BE
 BE
@@ -1480,6 +1481,12 @@ AG
 AG
 FR
 BE
+BE
+AG
+AG
+BL
+FR
+AG
 
 M
 M
@@ -1497,11 +1504,12 @@ B/L
 G
 M
 M
-
-16
-17
-18
-19
+M
+B/L
+B/L
+G
+M
+B/L
 
 Zona 1
 
@@ -1519,28 +1527,29 @@ Settori di pericolo
 
 3
 
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
 4
 
-X
-
-X
-
 5
-
-X
-X
-X
-X
 
 6
 
 X
 X
-X
-X
-X
 
-X
 X
 X
 X
@@ -1549,19 +1558,6 @@ X
 X
 
 X
-
-X
-
-X
-
-X
-X
-
-X
-X
-X
-X
-
 X
 
 X
@@ -1628,27 +1624,36 @@ X
 
 X
 X
+X
+X
+
+X
+
+X
 
 X
 
 X
 X
 
-Ex Comune di Niedererlinsbach
-Ex Comune di Obererlinsbach
-Parte del Comune nella zona 1
-Parte del Comune nella zona 2
+X
+X
+X
+X
+
+X
+
+X
+X
+
+X
+
+X
 
 13
 
 732.33
 
-Gampelen
-Gansingen
-Gebenstorf
-Gelterkinden
-Gempenach
-Gipf-Oberfrick
 Gipf-Oberfrick
 Golaten
 Gontenschwil
@@ -1659,7 +1664,19 @@ Gretzenbach
 Grossaffoltern
 Gunzgen
 Gurbrü
-Gurmels20
+
+Laufenburg
+Bern-Mittelland
+Kulm
+La Sarine
+Aarau
+See / du Lac
+Olten
+Seeland
+Olten
+Bern-Mittelland
+
+Gurmels15
 Habsburg
 Habsburg
 Häfelfingen
@@ -1678,23 +1695,16 @@ Hermrigen
 Hersberg
 Herznach
 Herznach
+Hirschthal
+Holderbank (AG)
+Holderbank (AG)
+Holderbank (SO)
+Hölstein
+Holziken
+15
 
-Seeland
-Laufenburg
-Baden
-Sissach
-See / du Lac
-Laufenburg
-Laufenburg
-Bern-Mittelland
-Kulm
-La Sarine
-Aarau
-See / du Lac
-Olten
-Seeland
-Olten
-Bern-Mittelland
+14
+
 See / du Lac
 Brugg
 Brugg
@@ -1714,31 +1724,39 @@ Seeland
 Liestal
 Laufenburg
 Laufenburg
+Aarau
+Lenzburg
+Lenzburg
+Thal
+Waldenburg
+Kulm
 
-20
-
-14
-
+AG
 BE
+AG
+FR
+AG
+FR
+SO
+BE
+SO
+BE
+
+G
+M
+G
+M
+G
+M
+G
+M
+G
+M
+
+FR
 AG
 AG
 BL
-FR
-AG
-AG
-BE
-AG
-FR
-AG
-FR
-SO
-BE
-SO
-BE
-FR
-AG
-AG
-BL
 SO
 BE
 AG
@@ -1753,28 +1771,16 @@ AG
 BE
 BL
 AG
+AG
+AG
+AG
+AG
+SO
+BL
 AG
 
 M
 B/L
-B/L
-G
-M
-B/L
-G
-M
-X
-G
-M
-G
-M
-G
-X
-M
-G
-M
-M
-B/L
 G
 G
 G
@@ -1791,12 +1797,18 @@ G
 M
 G
 B/L
+G
+G
+B/L
+G
+G
+G
 G
 
 Zona 1
 
 Distretto,
-Circondario amministrativo
+circondario amministrativo
 
 Centrale
 
@@ -1812,105 +1824,82 @@ Settori di pericolo
 
 2
 
-X
-
 3
-
-X
-X
 
 4
 
 5
 
 X
-X
-
-X
-X
-X
-
-X
-
-X
-X
-
-X
-X
-X
-X
-
-X
-X
-X
-
-X
-
-X
-X
-X
-
-X
-X
-X
-X
-
-X
-
-X8
-
-X
-
-X
-X
-X
-
-X
-X
-X
-
-X
-X
-X
-
-X
-X
-X
-X
-
-X
-X
-
-X
-X
-X
-
-X
-
-X
-X
-
-X
-
-X
-
-X8
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
 
 6
 
 X
+
+X
+
+X
+
+X
+X
+X
+
+X
+X
+X
+
+X
+
+X
+
+X
+X
+
+X
+X
+
+X
+X
+
+X
+X
+
+X1
+5
+
+X
+
+X
+X
+X
+X1
+5
+
+X
+
+X
+
+X
+X
+X
+
+X
+X
+X
+
+X
+X
+X
+X
+
+X
+X
+
+X
+
+X
+
+X
 X
 X
 
@@ -1930,8 +1919,42 @@ X
 
 X
 X
+X
 
-L’ex Comune di Wallenbuch è attribuito anche ai settori di pericolo 2 e 5
+X
+
+X
+
+X
+
+X
+X
+
+X
+X
+
+X
+X
+X
+
+X
+
+X
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+L’ex comune di Wallenbuch è attribuito anche ai settori di pericolo 2 e 5
 
 X
 X
@@ -1939,16 +1962,10 @@ X
 732.33
 
 Distretto,
-Circondario amministrativo
+circondario amministrativo
 
 Centrale
 
-Hirschthal
-Holderbank (AG)
-Holderbank (AG)
-Holderbank (SO)
-Hölstein
-Holziken
 Hornussen
 Hornussen
 Hunzenschwil
@@ -1958,12 +1975,13 @@ Ipsach
 Itingen
 Ittigen
 Jegenstorf
-(in parte)21
+(solo ex comune di
+Ballmoos)
 Jens
 Jeuss
 Kaiserstuhl
-Kaisten22
-Kaisten11
+Kaisten
+Kaisten
 Kallnach
 Känerkinden
 Kappel (SO)
@@ -1978,13 +1996,15 @@ Kirchleerau
 Kirchlindach
 Kleinbösingen
 Klingnau
+Knutwil
+Koblenz
+Kölliken
+Köniz
+Kriechenwil
+Küttigen
+La Neuveville
+La Sonnaz
 
-Aarau
-Lenzburg
-Lenzburg
-Thal
-Waldenburg
-Kulm
 Laufenburg
 Laufenburg
 Lenzburg
@@ -1997,24 +2017,12 @@ Bern-Mittelland
 AG
 AG
 AG
-SO
-BL
-AG
-AG
-AG
-AG
 BE
 BE
 BE
 BL
 BE
 
-G
-B/L
-G
-G
-G
-G
 B/L
 G
 G
@@ -2044,6 +2052,14 @@ Zofingen
 Bern-Mittelland
 See / du Lac
 Zurzach
+Sursee
+Zurzach
+Zofingen
+Bern-Mittelland
+Bern-Mittelland
+Aarau
+Jura bernois
+La Sarine
 
 BE
 BE
@@ -2065,6 +2081,14 @@ AG
 BE
 FR
 AG
+LU
+AG
+AG
+BE
+BE
+AG
+BE
+FR
 
 M
 M
@@ -2086,9 +2110,14 @@ G
 M
 M
 B/L X
-
-21
-22
+G
+B/L X
+G
+M
+M
+G
+M
+M
 
 Zona 1
 
@@ -2102,6 +2131,10 @@ Zona 2
 Settori di pericolo
 1
 
+X
+X
+X
+
 2
 
 3
@@ -2111,32 +2144,6 @@ Settori di pericolo
 X
 
 X
-
-X
-X
-
-X
-
-X
-
-X
-X
-X
-
-X
-X
-X
-X
-
-X
-
-X
-X
-
-X
-X
-
-X
 X
 X
 X
@@ -2175,12 +2182,56 @@ X
 
 X
 
+X
+
+X
+X
+
+X
+X
+X
+
+X
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+X
+X
+X
+
+X
+
+X
+X
+X
+X
+
+X
+
+X
+
+X
+X
+X
+X
+
+X
+X
+
+X
 X
 
 6
 
 X
-
 X
 
 X
@@ -2189,18 +2240,6 @@ X
 
 X
 X
-X
-X
-
-X
-X
-
-X
-X
-
-X
-X
-X
 
 X
 X
@@ -2213,42 +2252,27 @@ X
 
 X
 X
-X
-X
 
 X
 X
-
-X
-X
-
-Fusione con Ballmoos; solamente l’ex Comune Ballmoos si trova nella zona 2
-Fusione con Ittenthal
 
 15
 
 732.33
 
 Distretto,
-Circondario amministrativo
+circondario amministrativo
 
 Centrale
 
-Knutwil
-Koblenz
-Kölliken
-Köniz
-Kriechenwil
-Küttigen
-La Neuveville
-La Sonnaz
 La Tène
 Lampenberg
 Langenbruck
 Langenthal
-(in parte)23
+(solo ex comune di
+Untersteckholz)
 Läufelfingen
-Laufenburg24
+Laufenburg
 Laupen
 Lausen
 Le Landeron
@@ -2267,40 +2291,25 @@ Lupfig
 Lupfig
 Lurtigen
 Lüscherz
-Lyss
+Lyss16
+Mägenwil
+Mägenwil
+Maisprach
+Mandach
+Meienried
+Meikirch
+Mellikon
+Mellingen
+Merzligen
 
-Sursee
-Zurzach
-Zofingen
-Bern-Mittelland
-Bern-Mittelland
-Aarau
-Jura bernois
-La Sarine
 Neuchâtel
 Waldenburg
 Waldenburg
 
-LU
-AG
-AG
-BE
-BE
-AG
-BE
-FR
 NE
 BL
 BL
 
-G
-B/L X
-G
-M
-M
-G
-M
-M
 M
 G
 G
@@ -2327,6 +2336,15 @@ Brugg
 See / du Lac
 Seeland
 Seeland
+Baden
+Baden
+Sissach
+Brugg
+Seeland
+Bern-Mittelland
+Zurzach
+Baden
+Seeland
 
 BE
 BL
@@ -2350,6 +2368,15 @@ AG
 FR
 BE
 BE
+AG
+AG
+BL
+AG
+BE
+BE
+AG
+AG
+BE
 
 G
 G
@@ -2357,28 +2384,37 @@ B/L
 M
 G
 M
-B/L X
+B/L
 G
 B/L
 G
-B/L X
+B/L
 G
 G
 M
 B/L
 G
 G
-X
 B/L
 G
 M
 M
 M
-
-23
-24
+B/L
+G
+G
+B/L
+M
+M
+B/L
+B/L
+M
 
 16
+
+16
+
+Fusione con Busswil bei Büren
 
 Zona 1
 
@@ -2392,10 +2428,6 @@ Zona 2
 Settori di pericolo
 1
 
-X
-X
-X
-
 2
 
 3
@@ -2405,31 +2437,15 @@ X
 X
 
 X
-X
-X
-X
 
-X
-X
+4
 
-X
+5
 
 X
 X
 X
 
-X
-
-X
-
-X
-
-X
-X
-X
-X
-X
-X
 X
 X
 X
@@ -2442,20 +2458,6 @@ X
 X
 X
 
-X
-
-X
-X
-
-X
-
-X
-X
-
-X
-
-X
-X
 X
 
 X
@@ -2468,20 +2470,8 @@ X
 6
 
 X
-
-X
-
 X
 X
-
-5
-
-X
-X
-
-X
-
-4
 
 X
 X
@@ -2492,6 +2482,27 @@ X
 X
 
 X
+X
+
+X
+
+X
+
+X
+X
+X
+
+X
+X
+
+X
+
+X
+
+X
+X
+
+X
 
 X
 X
@@ -2499,37 +2510,60 @@ X
 X
 X
 
-Fusione con Untersteckholz; solamente l’ex Comune di Untersteckholz si trova nella
-zona 2
-Fusione con Sulz (AG)
+X
+
+X
+
+X
+
+X
+X
+
+X
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+X
+
+X
+
+X
+
+X
+
+X
+X
+X
+
+X
+X
 
 X
 
 732.33
 
 Distretto,
-Circondario amministrativo
+circondario amministrativo
 
 Centrale
 
-Mägenwil
-Mägenwil
-Maisprach
-Mandach
-Meienried
-Meikirch
-Mellikon
-Mellingen
-Merzligen
-Messen25
+Messen
 Mettauertal
-(in parte)26
+(solo ex comune di Wil)
 Mettauertal
-(in parte)27
+(escluso ex comune di
+Wil)
 Meyriez
 Misery-Courtion
 Mönthal
-Montmagny
 Moosleerau
 Moosseedorf
 Mörigen
@@ -2537,47 +2571,34 @@ Möriken-Wildegg
 Möriken-Wildegg
 Muhen
 Mühleberg
-(in parte)28
+(a nord della linea
+ferroviaria)
 Mühleberg
-(in parte)29
+(a sud della linea
+ferroviaria)
 Mülligen
 Münchenbuchsee
 Münchenwiler
 Münchwilen (AG)
 Münchwilen (AG)
 Muntelier
+Müntschemier
+Murgenthal
+Muri bei Bern
+Murten
+Nebikon
+Neerach
+Neuendorf
+Neuenegg
+Neuenhof
+Nidau
+Niederbuchsiten
+Niederdorf
 
-Baden
-Baden
-Sissach
-Brugg
-Seeland
-Bern-Mittelland
-Zurzach
-Baden
-Seeland
 Bucheggberg
 
-AG
-AG
-BL
-AG
-BE
-BE
-AG
-AG
-BE
 SO
 
-B/L
-G
-G
-B/L X
-M
-M
-B/L
-B/L
-M
 M
 
 Laufenburg
@@ -2590,7 +2611,6 @@ Laufenburg
 See / du Lac
 See / du Lac
 Brugg
-La Broye-Vully
 Zofingen
 Bern-Mittelland
 Biel/Bienne
@@ -2602,7 +2622,6 @@ AG
 FR
 FR
 AG
-VD
 AG
 BE
 BE
@@ -2614,7 +2633,6 @@ B/L
 M
 M
 B/L
-M
 G
 M
 M
@@ -2635,6 +2653,18 @@ Bern-Mittelland
 Laufenburg
 Laufenburg
 See / du Lac
+Seeland
+Zofingen
+Bern-Mittelland
+See / du Lac
+Willisau
+Dielsdorf
+Gäu
+Bern-Mittelland
+Baden
+Biel/Bienne
+Gäu
+Waldenburg
 
 BE
 AG
@@ -2643,6 +2673,18 @@ BE
 AG
 AG
 FR
+BE
+AG
+BE
+FR
+LU
+ZH
+SO
+BE
+AG
+BE
+SO
+BL
 
 M
 B/L
@@ -2651,12 +2693,18 @@ M
 B/L
 G
 M
-
-25
-26
-27
-28
-29
+M
+G
+M
+M
+G
+B/L
+G
+M
+B/L
+M
+G
+G
 
 Zona 1
 
@@ -2674,66 +2722,37 @@ Settori di pericolo
 
 3
 
-X
-
-X
-
-X
-X
-
-X
-X
-
-X
-X
-
 4
 
 5
 
+X
+
+X
+
+X
+
+X
+X
+X
+X
+X
+
+X
+X
+X
+X
+
+X
+
+X
+X
+X
+X
+
 6
 
 X
-
-X
-
-X
-
-X
-X
-
-X
-
-X
-X
-
-X
-
-X
-
-X
-
-X
-X
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-
-X
-
-X
-
-X
-X
-
-X
 X
 X
 
@@ -2754,12 +2773,6 @@ X
 X
 
 X
-
-X
-X
-
-X
-
 X
 
 X
@@ -2771,6 +2784,24 @@ X
 X
 
 X
+X
+X
+
+X
+
+X
+
+X
+X
+X
+X
+
+X
+X
+
+X
+X
+X
 
 X
 X
@@ -2779,29 +2810,27 @@ X
 
 X
 
-Fusione di Balm bei Messen, Brunnenthal, Messen, Oberramsern
-Ex Comune Wil (AG) si trova nella zona 1
-Fusione di Etzgen, Hottwil, Mettau, Oberhofen (AG), Wil (AG)
-Parte del Comune nella zona 1
-Parte del Comune nella zona 2
+X
+
+X
+
+X
+
+X
+X
+
+X
+X
+X
+
+X
+X
+X
 
 17
 
 732.33
 
-Müntschemier
-Mur (VD)
-Murgenthal
-Muri bei Bern
-Murten
-Nebikon
-Neerach
-Neuendorf
-Neuenegg
-Neuenhof
-Nidau
-Niederbuchsiten
-Niederdorf
 Niedergösgen
 Niederlenz
 Niederlenz
@@ -2826,20 +2855,20 @@ Obermumpf
 Oberrohrdorf
 Obersiggenthal
 Oberweningen
+Oeschgen
+Oeschgen
+Oftringen
+Olten
+Oltingen
+Ormalingen
+Orpund
+Ostermundigen
+Otelfingen
+Othmarsingen
+Othmarsingen
+Pfaffnau
+Port
 
-Seeland
-La Broye-Vully
-Zofingen
-Bern-Mittelland
-See / du Lac
-Willisau
-Dielsdorf
-Gäu
-Bern-Mittelland
-Baden
-Biel/Bienne
-Gäu
-Waldenburg
 Gösgen
 Lenzburg
 Lenzburg
@@ -2864,60 +2893,60 @@ Rheinfelden
 Baden
 Baden
 Dielsdorf
+Laufenburg
+Laufenburg
+Zofingen
+Olten
+Sissach
+Sissach
+Biel/Bienne
+Bern-Mittelland
+Dielsdorf
+Lenzburg
+Lenzburg
+Willisau
+Biel/Bienne
 
 18
 
-BE
-VD
+SO
+AG
 AG
 BE
-FR
+BE
+AG
+ZH
+BL
+BE
+AG
+AG
+SO
+BL
+AG
+AG
+AG
+SO
+AG
+AG
+AG
+AG
+AG
+AG
+ZH
+AG
+AG
+AG
+SO
+BL
+BL
+BE
+BE
+ZH
+AG
+AG
 LU
-ZH
-SO
 BE
-AG
-BE
-SO
-BL
-SO
-AG
-AG
-BE
-BE
-AG
-ZH
-BL
-BE
-AG
-AG
-SO
-BL
-AG
-AG
-AG
-SO
-AG
-AG
-AG
-AG
-AG
-AG
-ZH
 
-M
-M
-G
-M
-M
-G
-B/L
-G
-M
-B/L
-M
-G
-G
 G
 X
 B/L
@@ -2944,11 +2973,24 @@ G
 B/L
 B/L
 B/L
+B/L
+G
+G
+G
+G
+G
+M
+M
+B/L
+B/L
+G
+G
+M
 
 Zona 1
 
 Distretto,
-Circondario amministrativo
+circondario amministrativo
 
 Centrale
 
@@ -2965,120 +3007,72 @@ Settori di pericolo
 2
 
 X
+X
+
+X
+X
 
 X
 
 X
+X
 
 X
-X
-X
+
 X
 
 3
 
 4
 
+X
+
+X
+
+X
+
 5
-
-X
-
-X
-X
-
-X
-X
-X
-
-X
-X
-
-X
-X
-
-X
-
-X
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-X
-X
-
-X
-
-X
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-X
-
-X
-X
-X
-
-X
-
-X
-X
-
-X
-
-X
-
-X
-
-X
-X
-X
-
-X
-
-X
-
-X
-X
-
-X
-X
-X
-
-X
-
-X
-X
-X
-
-X
-X
-X
-
-X
-X
-
-X
 
 6
 
 X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+X
+X
+
+X
+
+X
+
+X
+X
+
+X
+X
+X
+
+X
+
+X
+X
+X
+
+X
 X
 X
 
@@ -3086,6 +3080,60 @@ X
 X
 
 X
+
+X
+X
+X
+
+X
+X
+
+X
+
+X
+
+X
+
+X
+X
+
+X
+X
+X
+
+X
+
+X
+X
+
+X
+X
+X
+X
+
+X
+X
+
+X
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+X
+X
+X
+
+X
+X
+X
+
 X
 
 X
@@ -3093,29 +3141,17 @@ X
 732.33
 
 Distretto,
-Circondario amministrativo
+circondario amministrativo
 
 Centrale
 
-Oeschgen
-Oeschgen
-Oftringen
-Oleyres
-Olten
-Oltingen
-Ormalingen
-Orpund
-Ostermundigen
-Otelfingen
-Othmarsingen
-Othmarsingen
-Pfaffnau
-Port
 Prêles
 Radelfingen
-(in parte)30
+(solo Matzwil, Oberruntigen, Oltigen, Talmatt)
 Radelfingen
-(in parte)31
+(esclusi Matzwil,
+Oberruntigen, Oltigen,
+Talmatt)
 Ramlinsburg
 Rapperswil (BE)
 Regensberg
@@ -3132,53 +3168,26 @@ Roggliswil
 Roggwil (BE)
 Rohr (SO)
 Rothenfluh
+Rothrist
+Rüeggisberg
+Rüfenach
+Rümikon
+Rümlingen
+Rünenberg
+Rupperswil
+Rupperswil
+Ruppoldsried
+Safenwil
+Salvenach
+Schafisheim
+Scherz
+Scherz
+Scheunen
 
-Laufenburg
-Laufenburg
-Zofingen
-La Broye-Vully
-Olten
-Sissach
-Sissach
-Biel/Bienne
-Bern-Mittelland
-Dielsdorf
-Lenzburg
-Lenzburg
-Willisau
-Biel/Bienne
 Jura bernois
 
-AG
-AG
-AG
-VD
-SO
-BL
-BL
-BE
-BE
-ZH
-AG
-AG
-LU
-BE
 BE
 
-B/L
-G
-G
-M
-G
-G
-G
-M
-M
-B/L
-B/L
-G
-G
-M
 M
 
 Seeland
@@ -3204,6 +3213,21 @@ Willisau
 Oberaargau
 Gösgen
 Sissach
+Zofingen
+Bern-Mittelland
+Brugg
+Zurzach
+Sissach
+Sissach
+Lenzburg
+Lenzburg
+Seeland
+Zofingen
+See / du Lac
+Lenzburg
+Brugg
+Brugg
+Bern-Mittelland
 
 BE
 BL
@@ -3222,6 +3246,21 @@ LU
 BE
 SO
 BL
+AG
+BE
+AG
+AG
+BL
+BL
+AG
+AG
+BE
+AG
+FR
+AG
+AG
+AG
+BE
 
 M
 G
@@ -3241,9 +3280,21 @@ G
 G
 X
 G
-
-30
-31
+G
+M
+B/L
+B/L
+G
+G
+B/L
+G
+M
+G
+M
+G
+B/L
+G
+M
 
 Zona 1
 
@@ -3270,46 +3321,16 @@ X
 X
 
 X
-
-X
 X
 
-X
 X
 X
 
 6
 
 X
-X
-X
-X
 
 X
-X
-X
-
-X
-X
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-X
-X
-X
-
-X
-X
-X
-
 X
 X
 
@@ -3321,19 +3342,6 @@ X
 X
 
 X
-X
-
-X
-
-X
-X
-X
-X
-
-X
-
-X
-
 X
 
 X
@@ -3352,9 +3360,6 @@ X
 
 X
 X
-X
-X
-X
 
 X
 X
@@ -3365,6 +3370,32 @@ X
 X
 
 X
+X
+X
+X
+X
+
+X
+X
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+X
+
+X
+X
 
 X
 
@@ -3374,28 +3405,41 @@ X
 X
 X
 
-Parte del Comune nella zona 1
-Parte del Comune nella zona 2
+X
+
+X
+
+X
+
+X
+X
+
+X
+X
+
+X
+X
+X
+
+X
+
+X
+
+X
+X
+X
+
+X
 
 19
 
 732.33
 
-Rothrist
-Rüeggisberg
-Rüfenach
-Rümikon
-Rümlingen
-Rünenberg
-Rupperswil
-Rupperswil
-Ruppoldsried
-Safenwil
-Salvenach
-Schafisheim
-Scherz
-Scherz
-Scheunen
+Distretto,
+circondario amministrativo
+
+Centrale
+
 Scheuren
 Schinznach-Bad
 Schinznach-Bad
@@ -3416,22 +3460,25 @@ Schupfart
 Schüpfen
 Schwaderloch
 Schwadernau
+Schwarzenburg
+Schwarzhäusern
+Seedorf (BE)
+(solo Trümlen)
+Seedorf (BE)
+(escluso Trümlen)
+Seengen
+Seon
+Siglistorf
+Siselen
+Sissach
+Sisseln
+Sisseln
+St. Antoni
+Stadel
+Staffelbach
+Starrkirch-Wil
+Staufen
 
-Zofingen
-Bern-Mittelland
-Brugg
-Zurzach
-Sissach
-Sissach
-Lenzburg
-Lenzburg
-Seeland
-Zofingen
-See / du Lac
-Lenzburg
-Brugg
-Brugg
-Bern-Mittelland
 Biel/Bienne
 Brugg
 Brugg
@@ -3452,24 +3499,9 @@ Rheinfelden
 Seeland
 Laufenburg
 Biel/Bienne
+Bern-Mittelland
+Oberaargau
 
-20
-
-AG
-BE
-AG
-AG
-BL
-BL
-AG
-AG
-BE
-AG
-FR
-AG
-AG
-AG
-BE
 BE
 AG
 AG
@@ -3490,22 +3522,9 @@ AG
 BE
 AG
 BE
+BE
+BE
 
-G
-M
-B/L
-B/L
-G
-G
-B/L
-G
-M
-G
-M
-G
-B/L
-G
-M
 M
 B/L
 G
@@ -3527,185 +3546,6 @@ G
 M
 B/L X
 M
-
-Zona 1
-
-Distretto,
-Circondario amministrativo
-
-Centrale
-
-Comune
-
-Cantone
-
-Energia
-
-Zona 2
-Settori di pericolo
-1
-
-X
-
-X
-X
-
-2
-
-X
-X
-X
-
-X
-X
-
-4
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-X
-
-X
-X
-
-X
-
-X
-
-5
-
-6
-
-X
-X
-
-X
-X
-
-X
-X
-X
-
-X
-
-3
-
-X
-
-X
-X
-X
-
-X
-X
-
-X
-
-X
-
-X
-
-X
-X
-X
-
-X
-X
-X
-
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-X
-
-X
-X
-
-X
-X
-
-X
-X
-
-X
-X
-
-X
-X
-X
-
-732.33
-
-Distretto,
-Circondario amministrativo
-
-Centrale
-
-Schwarzenburg32
-Schwarzhäusern
-Seedorf (BE)
-(in parte)33
-Seedorf (BE)
-(in parte)34
-Seengen
-Seon
-Siglistorf
-Siselen
-Sissach
-Sisseln
-Sisseln
-St. Antoni
-Stadel
-Staffelbach
-Starrkirch-Wil
-Staufen
-Stein (AG)
-Stein (AG)
-Steinmaur
-Stettlen
-Strengelbach
-Studen (BE)
-Stüsslingen
-Suhr
-Sutz-Lattrigen
-Tafers
-Täuffelen
-Tecknau
-Tegerfelden
-Tenniken
-Teufenthal (AG)
-Thalheim (AG)
-Thalheim (AG)
-
-Bern-Mittelland
-Oberaargau
-
-BE
-BE
-
 M
 G
 
@@ -3728,23 +3568,6 @@ Dielsdorf
 Zofingen
 Olten
 Lenzburg
-Rheinfelden
-Rheinfelden
-Dielsdorf
-Bern-Mittelland
-Zofingen
-Seeland
-Gösgen
-Aarau
-Biel/Bienne
-Sense
-Seeland
-Sissach
-Zurzach
-Sissach
-Kulm
-Brugg
-Brugg
 
 BE
 AG
@@ -3759,23 +3582,6 @@ ZH
 AG
 SO
 AG
-AG
-AG
-ZH
-BE
-AG
-BE
-SO
-AG
-BE
-FR
-BE
-BL
-AG
-BL
-AG
-AG
-AG
 
 M
 G
@@ -3790,28 +3596,8 @@ B/L
 G
 G
 G
-B/L
-G
-B/L
-M
-G
-M
-G
-X
-G
-M
-M
-M
-G
-B/L
-G
-G
-B/L
-G
 
-32
-33
-34
+20
 
 Zona 1
 
@@ -3819,7 +3605,7 @@ Comune
 
 Cantone
 
-Ordinanza sulla protezione d’emergenza
+Energia
 
 Zona 2
 Settori di pericolo
@@ -3834,6 +3620,7 @@ Settori di pericolo
 X
 
 X
+
 X
 
 X
@@ -3851,29 +3638,11 @@ X
 X
 
 X
-
-X
-X
-X
 X
 X
 
 X
 X
-X
-X
-X
-
-X
-X
-
-X
-
-X
-X
-
-X
-
 X
 X
 X
@@ -3884,26 +3653,8 @@ X
 X
 X
 X
-
 X
 X
-X
-
-X
-
-X
-
-X
-
-X
-X
-
-X
-
-X
-
-X
-
 X
 
 X
@@ -3920,12 +3671,9 @@ X
 X
 
 X
-
-X
 X
 
 X
-
 X
 
 X
@@ -3938,20 +3686,63 @@ X
 
 X
 X
+X
+
+X
 
 X
 
 X
 X
+X
+X
+X
 
-Fusione di Albligen con Wahlern
-Parte del Comune nella zona 1
-Parte del Comune nella zona 2
+X
+X
+X
+X
+X
 
-21
+X
+X
+
+X
+
+X
+X
+X
+X
+X
+X
+
+X
+X
+X
+
+X
+
+X
 
 732.33
 
+Stein (AG)
+Stein (AG)
+Steinmaur
+Stettlen
+Strengelbach
+Studen (BE)
+Stüsslingen
+Suhr
+Sutz-Lattrigen
+Tafers
+Täuffelen
+Tecknau
+Tegerfelden
+Tenniken
+Teufenthal (AG)
+Thalheim (AG)
+Thalheim (AG)
 Thürnen
 Titterten
 Treiten
@@ -3959,7 +3750,7 @@ Triengen
 Trimbach
 Tschugg
 Turgi
-Twann-Tüscherz35
+Twann-Tüscherz
 Ueberstorf
 Ueken
 Ueken
@@ -3972,22 +3763,24 @@ Unterentfelden
 Unterkulm
 Untersiggenthal
 Urtenen-Schönbühl
-Vallamand
-Veltheim (AG)
-Veltheim (AG)
-Villarepos
-Villars-le-Grand
-Villigen
-Villnachern
-Villnachern
-Vinelz
-Vordemwald
-Wald (BE)
-Waldenburg
-Wallenried
-Walperswil
-Walterswil (SO)
 
+Rheinfelden
+Rheinfelden
+Dielsdorf
+Bern-Mittelland
+Zofingen
+Seeland
+Gösgen
+Aarau
+Biel/Bienne
+Sense
+Seeland
+Sissach
+Zurzach
+Sissach
+Kulm
+Brugg
+Brugg
 Sissach
 Waldenburg
 Seeland
@@ -4008,28 +3801,24 @@ Aarau
 Kulm
 Baden
 Bern-Mittelland
-La Broye-Vully
-Brugg
-Brugg
-See / du Lac
-La Broye-Vully
-Brugg
-Brugg
-Brugg
-Seeland
-Zofingen
-Bern-Mittelland
-Waldenburg
-See / du Lac
-Seeland
-Olten
 
-35
-
-22
-
-Fusione di Twann con Tüscherz-Alfermée
-
+AG
+AG
+ZH
+BE
+AG
+BE
+SO
+AG
+BE
+FR
+BE
+BL
+AG
+BL
+AG
+AG
+AG
 BL
 BL
 BE
@@ -4050,22 +3839,25 @@ AG
 AG
 AG
 BE
-VD
-AG
-AG
-FR
-VD
-AG
-AG
-AG
-BE
-AG
-BE
-BL
-FR
-BE
-SO
 
+B/L
+G
+B/L
+M
+G
+M
+G
+X
+G
+M
+M
+M
+G
+B/L
+G
+G
+B/L
+G
 G
 G
 M
@@ -4086,26 +3878,11 @@ G
 G
 B/L
 M
-M
-B/L
-G
-M
-M
-B/L X
-B/L
-G
-M
-G
-M
-G
-M
-M
-G
 
 Zona 1
 
 Distretto,
-Circondario amministrativo
+circondario amministrativo
 
 Centrale
 
@@ -4113,28 +3890,25 @@ Comune
 
 Cantone
 
-Energia
+Ordinanza sulla protezione d’emergenza
 
 Zona 2
 Settori di pericolo
 1
 
+X
+X
+
+X
+
 2
 
+X
+X
 X
 
 3
 
-X
-X
-
-X
-
-X
-
-X
-
-X
 X
 
 4
@@ -4149,54 +3923,11 @@ X
 X
 
 X
-X
-X
-
-X
-X
-
-X
-X
-X
 
 X
 
 X
 
-X
-X
-
-X
-X
-X
-X
-
-X
-X
-X
-
-X
-X
-X
-
-X
-X
-X
-X
-
-X
-X
-X
-X
-
-X
-
-X
-
-X
-
-X
-X
 X
 
 X
@@ -4210,14 +3941,6 @@ X
 
 X
 
-X
-X
-
-X
-
-X
-X
-X
 X
 
 X
@@ -4240,17 +3963,101 @@ X
 X
 
 X
+
 X
 
 X
+
+X
+X
+
+X
+
+X
+
+X
+
+X
+X
+
+X
+X
+
+X
+X
+X
+
+X
+X
+
+X
+X
+X
+
+X
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+X
+X
+X
+
+X
+X
+
+X
+X
+X
+
+X
+X
+X
+
+X
+X
+X
+X
+
+X
+X
+X
+X
+
+X
+
+X
+
+21
 
 732.33
 
 Distretto,
-Circondario amministrativo
+circondario amministrativo
 
 Centrale
 
+Veltheim (AG)
+Veltheim (AG)
+Villarepos
+Villigen
+Villnachern
+Villnachern
+Vinelz
+Vordemwald
+Vully-les-Lacs17
+Wald (BE)
+Waldenburg
+Wallenried
+Walperswil
+Walterswil (SO)
 Wangen bei Olten
 Wegenstetten
 Weiach
@@ -4270,23 +4077,22 @@ Wittinsburg
 Wittnau
 Wittnau
 Wohlen bei Bern
-(in parte)36
-Wohlen bei Bern
-(in parte)37
-Wohlenschwil
-Wölflinswil
-Wölflinswil
-Wolfwil
-Worben
-Wünnewil-Flamatt
-Würenlingen
-Würenlos
-Wynau
-Zeglingen
-Zeihen
-Zeihen
-Zetzwil
+(in parte)18
 
+Brugg
+Brugg
+See / du Lac
+Brugg
+Brugg
+Brugg
+Seeland
+Zofingen
+La Broye-Vully
+Bern-Mittelland
+Waldenburg
+See / du Lac
+Seeland
+Olten
 Olten
 Rheinfelden
 Dielsdorf
@@ -4306,6 +4112,20 @@ Sissach
 Laufenburg
 Laufenburg
 
+AG
+AG
+FR
+AG
+AG
+AG
+BE
+AG
+VD
+BE
+BL
+FR
+BE
+SO
 SO
 AG
 ZH
@@ -4325,8 +4145,22 @@ BL
 AG
 AG
 
-G
 B/L
+G
+M
+B/L X
+B/L
+G
+M
+G
+M
+M
+G
+M
+M
+G
+G
+G
 B/L
 M
 G
@@ -4351,6 +4185,174 @@ Bern-Mittelland
 BE
 
 M
+
+17
+18
+
+22
+
+Zona 1
+
+Comune
+
+Cantone
+
+Energia
+
+Zona 2
+Settori di pericolo
+1
+
+X
+
+2
+
+3
+
+4
+
+X
+
+X
+
+5
+
+X
+
+X
+
+X
+
+X
+X
+
+X
+X
+
+X
+X
+X
+X
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+X
+
+X
+
+X
+X
+
+X
+
+X
+
+X
+X
+
+X
+
+X
+
+X
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+X
+
+X
+X
+
+X
+
+X
+
+X
+
+X
+
+6
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+X
+X
+
+X
+
+X
+
+X
+
+X
+
+Fusione dei comuni: Bellerive (VD), Chabrey, Constantine, Montmagny, Mur (VD),
+Vallamand, Villars-le-Grand
+solo Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher
+
+X
+
+732.33
+
+Wohlen bei Bern
+(in parte)19
+Wohlenschwil
+Wölflinswil
+Wölflinswil
+Wolfwil
+Worben
+Wünnewil-Flamatt
+Würenlingen
+Würenlos
+Wynau
+Zeglingen
+Zeihen
+Zeihen
+Zetzwil
+Zofingen
+Zollikofen
+Zunzgen
+Zuzgen
+Zuzwil (BE)
 
 Bern-Mittelland
 Baden
@@ -4366,6 +4368,11 @@ Sissach
 Laufenburg
 Laufenburg
 Kulm
+Zofingen
+Bern-Mittelland
+Sissach
+Rheinfelden
+Bern-Mittelland
 
 BE
 AG
@@ -4381,6 +4388,11 @@ BL
 AG
 AG
 AG
+AG
+BE
+BL
+AG
+BE
 
 M
 B/L
@@ -4396,11 +4408,18 @@ G
 B/L
 G
 G
-
-36
-37
+G
+M
+G
+G
+M
 
 Zona 1
+
+Distretto,
+circondario amministrativo
+
+Centrale
 
 Comune
 
@@ -4412,10 +4431,12 @@ Zona 2
 Settori di pericolo
 1
 
-X
+2
+
 X
 
-2
+X
+X
 
 3
 
@@ -4426,74 +4447,6 @@ X
 6
 
 X
-
-X
-X
-
-X
-
-X
-
-X
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-X
-
-X
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-X
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-X
-
-X
-X
-
-X
 X
 X
 
@@ -4514,16 +4467,7 @@ X
 X
 
 X
-
 X
-X
-X
-
-X
-X
-
-X
-
 X
 
 X
@@ -4533,91 +4477,56 @@ X
 
 X
 
-Parte del Comune nella zona 1
-Parte del Comune nella zona 2
+X
+
+X
+
+X
+X
+X
+
+X
+X
+
+X
+
+X
+X
+X
+X
+
+X
+X
+X
+X
+
+Nota:
+L’assegnazione dei comuni alle zone può essere consultata sulla home page
+dell’IFSN: www.ensi.ch/de/notfallschutz/notfallschutz-und-zonenpläne/
+
+19
+
+esclusi Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher
 
 23
 
 732.33
 
-Zofingen
-Zollikofen
-Zunzgen
-Zuzgen
-Zuzwil (BE)
-
-Zofingen
-Bern-Mittelland
-Sissach
-Rheinfelden
-Bern-Mittelland
-
-AG
-BE
-BL
-AG
-BE
-
-G
-M
-G
-G
-M
-
-Zona 1
-
-Distretto,
-Circondario amministrativo
-
-Centrale
-
-Comune
-
-Cantone
-
 Energia
 
-Zona 2
-Settori di pericolo
-1
-
-2
-
-3
-
-4
-
-X
-
-X
-
-X
-
-5
-
-6
-
-X
-X
-
-X
-X
-X
-X
-
-X
-
-X
-
 Zona di pericolo speciale PSI/ZWILAG (zona 1)
-1 La zona di pericolo speciale PSI/ZWILAG comprende le regioni dei Comuni di
+1 La zona di pericolo speciale PSI/ZWILAG comprende i comuni di Döttingen a sud
 
-Beznau, Böttstein, Villigen e Würenlingen.
-2 Le regioni sono rilevate, aggiornate e gestite dall’IFSN conformemente all’ordi-
+della Surb, di Böttstein escluso Kleindöttingen, l’area di Siggenthal-Station di
+Untersiggenthal, di Villigen e di Würelingen.
+2 Le regioni sono rilevate, aggiornate e gestite dall’IFSN come geodati conforme-
 
-nanza del 21 maggio 200838 sulla geoinformazione.
+mente all’ordinanza del 21 maggio 200820 sulla geoinformazione.
+Nota:
+La zona di pericolo speciale PSI/ZWILAG può essere consultata sulla home page
+dell’IFSN: www.ensi.ch/de/notfallschutz/notfallschutz-und-zonenpläne/
 
-38
+20
 
 24
 
