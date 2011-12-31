@@ -1,101 +1,80 @@
 ---
 jurisdiction: "VS"
 number: "405.1"
-title: "Gesetzüber den Beitrag der Gemeinden an die Gehälter des Lehrpersonals der Primar- und Orientierungsschulen"
+title: "Gesetz über den Gemeindeanteil an den Gehältern des Personals der obligatorischen Schulzeit und an den Betriebsausgaben der spezialisierten Institutionen"
 lang: "de"
-version: "1996-05-01"
-source: "https://www.lexfind.ch/tolv/95977/de"
+version: "2012-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/405.1/versions/1714/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18951"
-format: "pdf"
+format: "lexwork"
 ---
 
 405.1
--1-
 
-Gesetz
-über den Beitrag der Gemeinden an die
-Gehälter des Lehrpersonals der Primar- und
-Orientierungsschulen
-vom 13. November 1974
+Gesetz<br>über den Gemeindeanteil an den Gehältern des Personals der obligatorischen Schulzeit und an den Betriebsausgaben der spezialisierten Institutionen
+
+vom 14.09.2011 (Stand 01.01.2012)
 
 Der Grosse Rat des Kantons Wallis
-eingesehen die Artikel 187 und 189 des Finanzdepartementes vom 6. Februar
-1960;
-eingesehen die Bestimmungen des Gesetzes vom 4. Juli 1962 über das öffentliche Unterrichtswesen;
-eingesehen das Gesetz vom 12. Mai 1971 betreffend die Organisation des
-Walliser Schulwesens;
+
+eingesehen die Artikel 31 Absatz 1 Buchstabe a und 42 Absatz 1 der Kantonsverfassung;
+
 auf Antrag des Staatsrates,
+
 verordnet:
 
-1. Primarschulen
-Art. 1
-Das Anfangsgehalt und die Wohnortszulagen des Lehrpersonals der Primarschulen sind bis zu einem Betrag von höchstens 10% der auf dem mittleren
-Steuerfuss aller Walliser Gemeinden berechneten Steuereinnahmen und 2%
-ihrer besondern Einkünfte von den Gemeinden zu bezahlen.
+###### Art. 1 Grundsätze
 
-2. Orientierungsschulen
-Art. 2
-Das Anfangsgehalt des Lehrpersonals der Orientierungsschulen ist zu Lasten
-der Gemeinden bis zu einem Betrag von 2% der auf den mittleren Steuerfuss
-aller Walliser Gemeinden berechneten Steuereinnahmen.
-Auf keinen Fall darf der Beitrag 50% der Anfangsgehälter des Lehrpersonals,
-das die Gemeinde für ihre Bedürfnisse gemäss Artikel 3 des vorliegenden
-Gesetzes notwendig hat, übersteigen.
-Art. 2bis1 Vorbehalt des Subventionsgesetzes
-Die Bestimmungen des Subventionsgesetzes vom 13. November 1995 sind
-auf alle in diesem Erlass vorgesehenen Subventionen unmittelbar und vollumfänglich anwendbar. Die Bestimmungen des vorliegenden Erlasses bleiben
+<sup>1</sup> Der Kanton ist für das Unterrichtswesen verantwortlich. In diesem Sinn übernimmt er die Gehälter des Personals, das in den öffentlichen Schulen der obligatorischen Schulzeit unterrichtet, und die Gehälter des Lehrpersonals der anerkannten Institutionen für sonderpädagogische Erziehung und Unterricht (nachstehend: spezialisierte Institutionen), wie im Rahmen des vorliegenden Gesetzes vorgesehen ist.
 
-405.1
--2nur insoweit anwendbar, als sie den Bestimmungen des Subventionsgesetzes
-nicht entgegenstehen.
+<sup>2</sup> Die Gemeinden sind für die Aufgaben im Bereich Logistik der Schulen der obligatorischen Schulzeit und im Bereich Finanzierung der sozialen und erzieherischen Betreuung in den spezialisierten Institutionen verantwortlich. In diesem Sinn übernehmen sie die Betriebsausgaben (ausgenommen die Gehälter des Personals) der Schulen der obligatorischen Schulzeit unter Vorbehalt der Bestimmungen, die in der spezifischen Gesetzgebung vorgesehen sind, sowie die Kosten im Zusammenhang mit dem Betrieb (ausgenommen die Gehälter des Personals) der kantonalen spezialisierten Institutionen und die Taggelder für Kinder in ausserkantonalen Institutionen, wie im Rahmen des vorliegenden Gesetzes vorgesehen ist.
 
-3. Besondere Bestimmungen
-Art. 3
-Das Gehalt für das Lehrpersonal der interkommunalen Schulen wird im Verhältnis zur Schülerzahl zwischen den einzelnen Gemeinden aufgeteilt.
-Art. 4
-Die Bundesbeiträge für den Haushaltungsunterricht an den Orientierungsschulen, verbleiben dem Staat, mit Ausnahme der Beiträge, die für Bauten und
-Einrichtungen ausbezahlt werden.
-Art. 5
-Die Unentgeltlichkeit, gemäss Artikel 11 des Gesetzes vom 4. Juli 1962 über
-das öffentliche Unterrichtswesen, wird den Schülern, welche mit Zustimmung
-der Eltern oder ihres gesetzlichen Vertreters die für ihren Wohnsitz vorgesehene öffentliche Schule besuchen, zugesichert.
-Die Bestimmungen von Artikel 37 des Gesetzes vom 4. Juli 1962 über das
-öffentliche Unterrichtswesen bleiben vorbehalten.
-Art. 6
-Neue Klassen können nur mit vorheriger Ermächtigung des Erziehungsdepartementes eröffnet werden.
-Art. 7
-Die Art der Auszahlung der Gehälter des Lehrpersonals erfolgt nach den betreffenden Gesetzen und Reglementen.
-Art. 8
-Der Beitrag der Gemeinden und das Gehalt des Lehrpersonals der Primar- und
-Orientierungsschulen wird auf Grund der Steuereinnahmen des vergangenen
-Jahres errechnet.
+<sup>3</sup> Die Platzierungskosten für Kinder und Jugendliche in Strukturen ausserhalb der obligatorischen Schulzeit werden nach Abzug des Elternanteils von den Pensionskosten und vom persönlichen Budget vom Kanton übernommen.
 
-4. Übergangs- und Schlussbestimmungen
-Art. 9
-Das vorliegende Gesetz tritt am 1. September 1974 in Kraft und ersetzt dasjenige vom 15. November 1960.
-Art. 10
-Während der Übergangszeit sind die Haushaltungs- und Abschlussschulen den
-Orientierungsschulen gemäss den Bestimmungen von Artikel 2 des vorliegenden Gesetzes gleichgestellt.
+###### Art. 2 Berechnungsmodus der Durchschnittskosten der Gehälter des Personals pro Schüler
 
-405.1
--3Art. 11
-Der Staatsrat ist mit der Anwendung des vorliegenden Gesetzes beauftragt.
-So angenommen in zweiter Lesung in der Sitzung des Grossen Rates zu Sitten, den 13. November 1974.
-Der Präsident des Grossen Rates: G. Berra
-Die Schriftführer: E. Rossier, P. Pfammatter
-Titel und Änderungen
+<sup>1</sup> Die Gehälter des Personals beziehen sich auf:
 
-Publikation
+- a) den Unterricht auf der Kindergarten- und Primarschulstufe;
+- b) den Unterricht auf der Sekundarstufe I;
+- c) den Unterricht im Bereich Sonderschulwesen in den kommunalen/regionalen Schulstrukturen der obligatorischen Schulzeit;
+- d) den Unterricht im Bereich Sonderschulwesen der obligatorischen Schulzeit in spezialisierten Institutionen.
 
-G über den Beitrag der Gemeinden an die Gehälter des Lehrpersonals der Primar- und Orientierungsschulen vom 13. Nove mber 1974
-GS/VS 1974, 135
-1
-Subventionsgesetz vom 13. November 1995: n.:
-Art. 2bis
-GS/VS 1996, 55
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+<sup>2</sup> Die Durchschnittskosten der Gehälter des Personals werden jährlich basierend auf der gesamten dem betreffenden Personal ausbezahlten Lohnmasse (Brutto-Lohnmasse einschliesslich Sozialausgaben des Arbeitgebers, ausschliesslich PKWAL-Aufkapitalisierung) berechnet, dividiert durch die Anzahl Schüler der obligatorischen Schulzeit und Schüler in den spezialisierten Institutionen gemäss den Statistiken des Departements für Erziehung, Kultur und Sport (nachstehend: Departement).
 
-In Kraft
+<sup>3</sup> Der Anteil der Gemeinden an den Durchschnittskosten der Gehälter des Personals pro Schüler gemäss Absatz 2 beträgt 30 Prozent.
 
-1.9.1974
-1.5.1996
+###### Art. 3 Berechnungsmodus der durchschnittlichen Betriebskosten der spezialisierten Institutionen pro Schüler
+
+<sup>1</sup> Die durchschnittlichen Betriebskosten der spezialisierten Institutionen werden jährlich basierend auf dem Restbetrag der Betriebskosten (ausgenommen die Gehälter des Lehrpersonals) der spezialisierten Institutionen berechnet, dividiert durch die Anzahl Schüler der obligatorischen Schulzeit gemäss den Statistiken des Departements. Die Betriebskosten (ausgenommen die Gehälter des Lehrpersonals) im Zusammenhang mit der Integration von Schülern mit besonderen Bedürfnissen werden analog eingeschlossen.
+
+<sup>2</sup> Der Anteil der Gemeinden an den durchschnittlichen Betriebskosten der spezialisierten Institutionen pro Schüler gemäss Absatz 1 beträgt 70 Prozent.
+
+###### Art. 4 Gemeindeanteil
+
+<sup>1</sup> Gemäss den in Artikel 1 vorgesehenen Grundsätzen stellt der Staat jeder Gemeinde jährlich und entsprechend der Anzahl Schüler, die auf dem Gemeindegebiet wohnhaft sind, die beiden unter den Artikeln 2 und 3 festgelegten Anteile in Rechnung.
+
+###### Art. 5 Übergangsbestimmungen
+
+<sup>1</sup> Bei der Anwendung des vorliegenden Gesetzes wird der Restbetrag jeder Gemeinde nach dem alten Berechnungsmodus berücksichtigt.
+
+###### Art. 6 Aufhebungen
+
+<sup>1</sup> Das vorliegende Gesetz hebt alle ihm zuwiderlaufenden Bestimmungen auf, namentlich:
+
+- a) Artikel 235 des Steuergesetzes;
+- b) das Gesetz über den Beitrag der Gemeinden an die Gehälter des Lehrpersonals der Primar- und Orientierungsschulen vom 13. November 1974.
+
+CSW BO/Abl. 52/2011
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 14.09.2011 | 01.01.2012 | Erlass | Erstfassung | BO/Abl. 52/2011 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 14.09.2011 | 01.01.2012 | Erstfassung | BO/Abl. 52/2011 |
