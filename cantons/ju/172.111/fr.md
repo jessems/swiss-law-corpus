@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "172.111"
 title: "Décret d'organisation du Gouvernement et de l'administration cantonale"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/48740/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/48741/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9197"
 format: "pdf"
 ---
@@ -1532,7 +1532,9 @@ SECTION 1 : Service juridique
 Attributions
 
 Art. 10848) Le Service juridique a les attributions suivantes :
-a) élaboration de la législation en collaboration avec les autorités et organes
+a)
+
+élaboration de la législation en collaboration avec les autorités et organes
 intéressés;
 b) préparation de la publication des lois, décrets, ordonnances, arrêtés,
 règlements, instructions, directives et autres actes publics émanant du
@@ -1546,15 +1548,16 @@ partie;
 f) tâches de surveillance en matière de tutelle et de curatelle, conseils et
 appui aux autorités tutélaires et aux tribunaux dans l'exécution de leurs
 tâches sociales;
-g) à la demande du Département de la Justice, surveillance administrative du
-registre foncier et du registre du commerce;
+g) à la demande du Département de la Justice, surveillance administrative
+du registre foncier et du registre du commerce;
 h) …66);
-i) surveillance des fondations relevant par leur destination du Canton, du
-district ou de plusieurs communes; surveillance des communes dans leur
-activité de surveillance des fondations relevant de leur autorité;
-j) surveillance des notaires;
+i)72) tâches de l’autorité de surveillance des fondations ressortissant au
+Canton;
+j)
+surveillance des notaires;
 k) exécution des peines;
-l) gestion des prisons;
+l)
+gestion des prisons;
 m) relations avec le casier judiciaire fédéral;
 
 27
@@ -2346,6 +2349,9 @@ Nouvelle teneur selon le ch. I du décret du 27 avril 2011, en vigueur depuis le
 Introduit(e) par le ch. I du décret du 27 avril 2011, en vigueur depuis le 1er août 2011
 71)
 Abrogé(e) par le ch. I du décret du 27 avril 2011, en vigueur depuis le 1er août 2011
+72)
+Nouvelle teneur selon le ch. I du décret du 22 juin 2011, en vigueur depuis le 1er janvier
+2012
 
 40
 
