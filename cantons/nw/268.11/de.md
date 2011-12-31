@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "268.11"
 title: "Vollziehungsverordnung zum Gesetz über die öffentliche Beurkundung"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/66806/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/66808/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12993"
 format: "pdf"
 ---
 
 268.11 Vollziehungsverordnung zum Gesetz über die öffentliche Beurkundung
-(Beurkundungsverordnung)
+(Beurkundungsverordnung, BeurkV) 17
 vom 09. November 1974 1
 Der Landrat,
 gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 5 des Gesetzes vom 27. April 1969 über die
@@ -818,7 +818,7 @@ mündlicher oder schriftlicher Verweis für nicht schwerwiegende oder erstmalige
 
 2.
 
-Ordnungsbussen bis zu Fr. 1000.- für schwerwiegende oder wiederholte Verfehlungen;
+Ordnungsbussen bis zu Fr. 1000.– für schwerwiegende oder wiederholte Verfehlungen;
 
 3.
 
@@ -932,3 +932,7 @@ Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5;
 16
 
 Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft seit 1. Mai 2008
+
+17
+
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1773; A 2012, 558; in Kraft seit 1. Januar 2012
