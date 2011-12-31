@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.261.1"
 title: "Verordnung für die Wahl der Delegierten der Bernischen Lehrerversicherungskasse"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/116293/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/116305/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21230"
 format: "pdf"
 ---
@@ -417,7 +417,8 @@ Berne, le 24 août 2005
 Au nom du Conseil-exécutif,
 le président: Annoni
 le chancelier: Nuspliger
-Annexe [Teneur du 22. 12. 2010]
+Annexe [Teneur du 14. 12. 2011]
+à l'article 1, alinéa 2
 Commune
 
 Cercle électoral
@@ -807,10 +808,6 @@ Allmendingen
 Berne-Sud
 
 Belp
-
-Berne-Sud
-
-Belpberg
 
 Berne-Sud
 
@@ -1975,3 +1972,5 @@ ROB 09–142 (II.); O sur les conférences régionales (OCR); en vigueur dès le
 ROB 10–105 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2011
 22.12.2010 O
 ROB 11–6 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2011
+14.12.2011 O
+ROB 12–8 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2012
