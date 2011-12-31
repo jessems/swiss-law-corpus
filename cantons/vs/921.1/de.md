@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "921.1"
-title: "Forstgesetz"
+title: "Gesetz über den Wald und die Naturgefahren"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/97778/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/97780/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19191"
 format: "pdf"
 ---
@@ -12,426 +12,696 @@ format: "pdf"
 921.1
 -1-
 
-Forstgesetz
-vom 1. Februar 1985
-______________________________________________________________
+Gesetz
+über den Wald und die Naturgefahren
+vom 14. September 2011
 Der Grosse Rat des Kantons Wallis
-eingesehen die Artikel 15, 30, 44, 69-71 und 80 der Kantonsverfassung;
-eingesehen die Bundesgesetzgebung über das Forstwesen;
+eingesehen das Bundesgesetz über den Wald vom 4. Oktober 1991;
+eingesehen die Artikel 15, 30, 44, 69 bis 71 und 80 der Kantonsverfassung;
+eingesehen die Artikel 43 und 94 des Gesetzes über die Organisation der Räte
+und die Beziehungen zwischen den Gewalten vom 28. März 1996;
 auf Antrag des Staatsrates,
-beschliesst:
+verordnet:
 
-1. Kapitel: Allgemeine Bestimmungen
+1. Kapitel:
+
+Allgemeine Bestimmungen
+
 Art. 1
 Zweck und Geltungsbereich
 1
-Dieses Gesetz bezweckt:
-a) die Erhaltung der Wälder und die Sicherstellung ihrer Pflege zur Wahrung
-und Verbesserung der Schutz- und Wohlfahrtsfunktionen;
-b) die Steigerung der Ertragsfähigkeit der Wälder und die Förderung ihrer
-Bewirtschaftung im Interesse der Eigentümer und der Öffentlichkeit;
-c) die Pflege und Erhaltung der Kulturlandschaft und einer gesunden Umwelt.
+Das vorliegende Gesetz bezweckt die Sicherstellung:
+a) der dauerhaften Erfüllung der Funktionen des Waldes, namentlich seiner
+Schutz-, Umwelt-, Wohlfahrts- und Nutzfunktionen;
+b) der qualitativen und quantitativen Walderhaltung;
+c) des Schutzes des Waldes als naturnahe Lebensgemeinschaft und Element
+der Kulturlandschaft, sowie dessen Aufwertung zugunsten der
+Biodiversität;
+d) der Förderung der Wald- und Holzwirtschaft;
+e) der Abwehr von Naturgefahren zum Schutz von Menschen und
+erheblichen Sachwerten im Falle von Lawinen, Bodeninstabilitäten und
+bei Murgängen in Wasserläufen im Wald. Vorbehalten bleiben die
+Zuständigkeitsbereiche, die der Gesetzgebung über den Wasserbau
+unterstellt sind;
+f) der Verhinderung der Verwaldung innerhalb der Bauzone und deren
+unmittelbaren Umgebung.
 2
-Das Gesetz hat Geltung für alle Wälder im Kanton, sowohl öffentliche als
-auch private.
+Es gilt für alle Wälder im Kanton, sowohl für öffentliche als auch private.
 3
-Dieses Gesetz ergänzt die Forstgesetzgebung des Bundes.
+Es vollzieht und ergänzt die Waldgesetzgebung des Bundes.
 Art. 2
-Waldbegriff
+Begriff des Waldes
 1
-Eine vorhandene Bestockung aus Waldbäumen oder Waldsträuchern gilt als
-rechtlich geschütztes Waldareal, wenn sie folgende Minimalerfordernisse
-erfüllt:
-– 600 m2 Fläche inkl. 2 m Waldrand;
-– 12 m Breite inkl. 2 m Waldrand;
-– Alter von 25 Jahren für neue Bestockungen.
-Für Schutz- und Sicherheitsstreifen sowie Ufergehölze sind diese quantitativen Kriterien nicht massgebend. 1
+Als Wald gilt jede Fläche, die mit Waldbäumen oder Waldsträuchern
+bestockt ist und Waldfunktionen erfüllen kann. Entstehung, Nutzungsart und
+Bezeichnung im Grundbuch sind nicht massgebend.
 2
-Das Vollziehungsreglement regelt die Detailbestimmungen. Der Staatsrat
-kann, soweit es das Bundesrecht zulässt, die im Absatz 1 enthaltenen Minimalerfordernisse im Interesse der Eigentümer erhöhen.
-Art. 3
-Waldkategorien
-1
-Als öffentliche Wälder gelten Wälder, welche im Eigentum oder in der Verwaltung öffentlich rechtlichen Körperschaften sind.
-1
-
-Art. 2 Abs. 1 ist nicht anwendbar, weil bundesgesetzwidrig gemäss Bundesratsent scheid vom 3. Feb. 1986 (s. Beschluss vom 30. April 1986, Abl Nr. 18/1986)
+Der Staatsrat legt die massgeblichen Kriterien fest, nach welchen bestimmt
+wird, ob eine bestockte Fläche als Wald gilt.
 
 921.1
-
 -2-
 
-2
+2. Kapitel:
 
-Der Staatsrat kann auf Gesuch der Einwohnergemeinden zur Sicherstellung
-von Schutz- und Wohlfahrtsfunktionen Privatwälder den für den öffentlichen
-Wald geltenden Vorschriften unterstellen.
-3
-In der Regel gelten alle Wälder des Kantons als Schutzwald im Sinne der
-Bundesgesetzgebung. Der Staatsrat kann im Einverständnis mit den Einwohnergemeinden nach Anhören der Waldeigentümer Ausnahmen von dieser
-Regel bestimmen. Sofern die Burgergemeinden betroffen sind, ist auch ihr
-Einverständnis notwendig.
+Zuständige Behörden
 
-2. Kapitel: Forstorganisation
+Art. 3
+Staatsrat
+Der Staatsrat übt die Oberaufsicht über die Anwendung von Bundes- und
+Kantonsrecht im Wald- und Naturgefahrenbereich aus.
 Art. 4
-Aufbau des Forstdienstes
+Departement
 1
-Der kantonale Forstdienst besteht aus dem Kantonsforstamt und den Kreisforstämtern. Er untersteht dem zuständigen Departement.
+Das für den Wald und die Naturgefahren beauftragte Departement
+(nachstehend: Departement) ist für die Anwendung des diesbezüglichen
+Bundes- und Kantonsrechts zuständig.
 2
-Der kommunale Forstdienst besteht aus den Revierförstern und dem ihnen
-unterstellten Forstpersonal. Entsprechend der gesetzlichen Zuständigkeitsregelung untersteht er im kantonalen Aufgabenbereich dem Kreis- und Kantonsförster, im kommunalen Bereich den Forstbehörden der Gemeinden und im
-übrigen den revierbildenden Waldeigentümern.
-3
-Der Kantonsförster leitet den kantonalen und beaufsichtigt den kommunalen
-Forstdienst.
+Vorbehalten bleiben die Kompetenzen, die ausdrücklich einer anderen
+Behörde erteilt werden.
 Art. 5
-Forstkreise
+Dienststelle
 1
-Das Kantonsgebiet wird vom Staatsrat in Forstkreise eingeteilt.
+Die für den Wald und die Naturgefahren zuständige Dienststelle
+(nachstehend: Dienststelle) setzt sich aus der zentralen Fachstelle sowie den
+Kreisen zusammen.
 2
-Zahl und Grösse der Kreise ist so bemessen, dass die sorgfältige Erfüllung
-der dem Kreisförster übertragenen Aufgaben möglich ist. Die Einwohnergemeinden sind als Ganzes je einem Kreis zuzuteilen.
+Sie übt alle ihr durch das vorliegende Gesetz übertragenen Kompetenzen aus.
 3
-Die Kreisförster überwachen den Vollzug der eidgenössischen und kantonalen Forstgesetzgebung und beraten die Gemeinden, Waldeigentümer und Revierförster in allen forstwirtschaftlichen und forsttechnischen Fragen.
+Zur Erfüllung ihrer Aufgaben arbeitet die Dienststelle im Bedarfsfall mit
+anderen betroffenen Dienststellen zusammen.
+4
+Vorbehalten bleiben die Kompetenzen, die ausdrücklich einer anderen
+Behörde erteilt werden.
 Art. 6
+Kreise
+1
+Das Kantonsgebiet wird durch den Staatsrat in Kreise eingeteilt.
+2
+Diese beraten die Gemeinden, die Waldeigentümer sowie Dritte in allen
+Fragen betreffend den Wald und die Naturgefahren.
+Art. 7
 Forstreviere
 1
-'Die Forstkreise sind in Reviere einzuteilen, welche eine oder mehrere Gemeinden umfassen.
+Damit die Erfüllung der gesetzlichen Aufgaben im Forstwesen auf
+kommunaler und regionaler Ebene gewährleistet wird, sind die Kreise in
+Forstreviere einzuteilen, welche einen oder mehrere Waldeigentümer
+umfassen. Die Einwohnergemeinden können sich dem Forstrevier
+anschliessen.
 2
-Die Reviere sind so zu begrenzen, dass möglichst ein vollamtlicher Revierförster und weiteres Forstpersonal eingesetzt werden können. Für die Revierbildung sind die Bestimmungen des Gemeindegesetzes über die Gemeindevereinigungen anwendbar. Private Waldeigentümer können diesen Vereinigungen beitreten.
+Die Forstreviere sind so auszugestalten, dass ein vollamtlicher Revierförster
+eingesetzt werden kann. Die Bildung von Forstrevieren mit mehreren
+Waldeigentümern bedarf der Genehmigung durch den Staatsrat.
 3
-Die Revierbildung untersteht der Genehmigung des Staatsrates. Der Staatsrat
-kann die öffentlichen Waldeigentümer zur gemeinsamen Revierbildung zwingen, wenn die Erfüllung der forstpolizeilichen Aufgaben es erfordert.
-Art. 7
+Der Staatsrat kann die Waldeigentümer zur gemeinsamen Revierbildung
+zwingen, wenn dies für die Erfüllung der forstpolizeilichen Aufgaben und für
+die Waldbewirtschaftung erforderlich ist.
+Art. 8
 Revierförster
 1
-Der Revierförster ist Angestellter der revierbildenden öffentlichen Waldeigentümer oder des Revierverbandes. Er wird von seinem Arbeitgeber ernannt.
+Der Revierförster ist Angestellter des Forstreviers und wird von seinem
+Arbeitgeber ernannt.
+2
+Es dürfen nur Inhaber eines Diploms einer anerkannten Försterschule oder
+spezialisierten Fachhochschule als Revierförster ernannt werden. Die
 
 921.1
--32
-
-Es dürfen nur Inhaber eines Diploms einer Försterschule oder eines kantonalen Försterpatentes als Revierförster ernannt werden.
+-3Ernennung des Revierförsters bedarf der Genehmigung durch die Dienststelle.
 3
-Die Besoldung des Revierförsters ist Sache des Arbeitgebers. Die Territorialgemeinden haben auf Verlangen des Arbeitgebers bis zur Hälfte der Besoldung zu übernehmen. In den Revierverbänden ist die Beteiligung der Einwohnergemeinden im Verbandsstatut zu regeln.
-Art. 8
+Der Revierförster untersteht für die Erledigung der sich aus dem
+vorliegenden Gesetz ergebenden Aufgaben der Dienststelle. Dafür beteiligt
+sich die Dienststelle am Gehalt des Revierförsters mittels Gewährung einer
+Entschädigung.
+4
+Die Einwohnergemeinden beteiligen sich mit 30 Prozent am Gehalt des
+Revierförsters für allgemeine Aufgaben, die dieser im Rahmen seiner
+Tätigkeit im Interesse der Allgemeinheit wahrnimmt.
+Art. 9
+Kompetenzdelegation
+1
+Die zuständigen Behörden können die sich aus dem vorliegenden Gesetz
+ergebenden Entscheidungskompetenzen generell oder fallweise an
+untergeordnete Behörden delegieren.
+2
+Die Delegation wird im Amtsblatt veröffentlicht.
+Art. 10
+Koordination
+1
+Wenn ein Projekt mehrere Bewilligungen von unterschiedlichen Behörden
+erfordert, werden die einzelnen Entscheide zu einem Gesamtentscheid
+zusammengefasst, welcher von der für das massgebliche Verfahren
+zuständigen Behörde gefällt wird und gegen welchen es nur einen
+Rechtsmittelweg gibt.
+2
+Falls bei Widersprüchen keine Einigung erzielt werden kann, fällt die für das
+massgebliche Verfahren zuständige Behörde einen Entscheid.
+3
+Die Entscheide werden separat, jedoch gleichzeitig eröffnet, wenn eine
+Konzentration der Kompetenzen nicht realisierbar ist, namentlich wenn das
+massgebliche Verfahren auf Gemeindeebene entschieden wird.
+Art. 11
 Kostenverrechnung und Gebühren
 1
-Für Arbeiten, die der kantonale Forstdienst im Auftrag der Gemeinden, der
-Waldeigentümer oder Dritter ausführt, wie Projekte, Bauleitung oder Wirtschaftspläne, stellt der Kanton Rechnung.
+Leistungen, welche die Dienststelle im Auftrag der Einwohnergemeinden,
+der Waldeigentümer oder Dritter erbringt, können in Rechnung gestellt
+werden.
 2
-Für die Bearbeitung von Gesuchen sind Gebühren zu erheben gemäss den
-allgemeinen Bestimmungen über das Verwaltungsverfahren.
+Für die Bearbeitung von Gesuchen sind Gebühren gemäss den allgemeinen
+Bestimmungen
+über
+das
+Verwaltungsverfahren
+und
+die
+Verwaltungsrechtspflege zu erheben.
 3
-Die Reviere können ihrerseits entsprechende Regelungen treffen.
-
-3. Kapitel: Schutz und Erhaltung der Wälder
-Art. 9
-Walderhaltung und Rodung
+Die Forstreviere können ihrerseits entsprechende Regelungen treffen.
+Art. 12
+Forstfonds
 1
-Jede Rodung erfordert eine Bewilligung. Das Vollziehungsreglement bestimmt das Verfahren.
+Damit die Erfüllung von Verpflichtungen, die sich aus dem Vollzug des
+vorliegenden Gesetzes ergeben, gewährleistet wird, kann die zuständige
+Behörde Sicherheiten verlangen (Kaution, Bankgarantie mit solidarischer
+Bürgschaft, Versicherung usw.).
 2
-Den natürlichen Gegebenheiten und den wirtschaftlichen, insbesondere touristischen Bedürfnissen ist Rechnung zu tragen. Rodungen zur Beschaffung
-von Bauland sowie diejenigen, die für die Landwirtschaft nötig sind, sollen im
-Rahmen der Ortsplanung ermöglicht werden, soweit die Schutzfunktionen
-gesichert bleiben.
+Der Kanton schafft einen Forstfonds zur Finanzierung von Massnahmen, die
+er selbst als Ersatzvornahme trifft, von Massnahmen im Zusammenhang mit
+Rodungsersatz sowie von anderen Massnahmen, die durch das vorliegende
+Gesetz begründet sind.
+
+921.1
+-4In diesen Fonds fliessen die verlangten Sicherheiten, die Mehrwerte sowie
+Bussgelder, die im Rahmen des Vollzugs des Forstrechts des Bundes und des
+Kantons eingenommen werden.
+4
+Die hinterlegten Sicherheiten werden nur für die Ausführung der von der
+zuständigen Behörde verlangten Verpflichtungen verwendet.
 3
-Rodungsbewilligungen können mit den für die Walderhaltung und den Landschaftsschutz nötigen Bedingungen und Auflagen verbunden werden.
-Art. 10
+
+3. Kapitel:
+1. Abschnitt:
+
+Schutz und Erhaltung der Wälder
+Waldfeststellung und Rodung
+
+Art. 13
+Waldfeststellung
+1
+Der Staatsrat ist für die Waldfeststellung zuständig.
+2
+Diese erfolgt:
+a) von Amtes wegen zur definitiven Abgrenzung von Wald und Bauzonen
+und falls sie für die Erfüllung öffentlicher Aufgaben notwendig ist;
+b) auf Gesuch hin bei Vorliegen eines schutzwürdigen Interesses des
+Gesuchstellers;
+c) von Amtes wegen oder auf Gesuch hin ausserhalb der Bauzonen in einem
+vereinfachten Verfahren.
+Art. 14
+Begriff der Rodung
+1
+Eine Rodung ist die Zweckentfremdung von Waldboden für nichtforstliche
+Zwecke.
+2
+Eine dauernde Rodung ist die permanente Zweckentfremdung von
+Waldboden unter Leistung von Ersatz an einem anderen Ort.
+3
+Eine vorübergehende Rodung ist die zeitlich befristete Zweckentfremdung
+von Waldboden unter Leistung von Ersatz an demselben Ort.
+4
+Nicht als Rodung gilt die Beanspruchung von Waldboden für:
+a) forstliche Bauten und Anlagen;
+b) nichtforstliche Kleinbauten und Kleinanlagen.
+5
+Der beanspruchte Waldboden bleibt in beiden Fällen der Waldgesetzgebung
+unterstellt.
+Art. 15
+Rodungsverbot und Ausnahmebewilligung
+1
+Rodungen sind verboten.
+2
+Das Departement kann unter Vorbehalt der Einhaltung der von der
+Bundesgesetzgebung festgelegten Bedingungen Ausnahmebewilligungen für
+Rodungen erteilen, wenn das Gesamtinteresse an einem Vorhaben das
+Interesse an der Walderhaltung übertrifft.
+Art. 16
 Rodungsersatz
 1
-Für die Rodung ist in der Regel vom Bewilligungsnehmer durch eine flächengleiche Aufforstung in derselben Gemeinde oder Gegend Ersatz zu leisten.
+Für die Rodung ist in der Regel vom Gesuchsteller quantitativ und qualitativ
+gleichwertiger Realersatz in derselben Gegend zu leisten.
 2
-Ist dies nicht möglich oder mit Rücksicht auf andere schützenswerte Interessen, besonders landwirtschaftliche, nicht angebracht, so hat der Pflichtige
-einen entsprechenden Geldersatz in den kantonalen Aufforstungsfonds zu
-leisten. Der Forstdienst sorgt in solchen Fällen für einen möglichst flächenoder funktionsgerechten Rodungsersatz.
-3
-Die laufende natürliche Waldausdehnung soll als Realersatz angenommen
-werden. Das Einverständnis des Eigentümers bleibt vorbehalten.
-Art. 11
-Wiederbestockung
-1
-Schlagflächen und durch Naturelemente entstandene Blössen sind innert
-vernünftiger Frist durch den Waldeigentümer im Rahmen des Möglichen in
-standortgerechter Weise wieder zu bestocken.
+Ist dies nach Ansicht der Dienststelle mit Rücksicht auf andere
+schützenswerte Interessen, insbesondere solcher landwirtschaftlicher und
+natur- oder heimatschützerischer Art, nicht zweckmässig, hat der
+Gesuchsteller einen entsprechenden Geldersatz an den Forstfonds zu leisten.
 
 921.1
+-5Die Dienststelle sorgt in solchen Fällen für einen möglichst flächen- oder
+funktionsgerechten Rodungsersatz mittels gleichwertiger Massnahmen
+zugunsten von Natur und Landschaft.
+3
 
--4-
-
-2
-
-Für die Behebung von aussergewöhnlichen Waldschäden sind im Einvernehmen mit dem Forstdienst umgehend die nötigen Wiederherstellungsprojekte auszuarbeiten.
-Art. 12
-Aufforstungen und Waldeinwuchs
+Art. 17
+Mehrwertabgabe
 1
-Der Kanton fördert die Neuanlage von Wald, soweit dafür ein überwiegendes forstliches Interesse besteht.
+Durch die Rodungsbewilligung auf dem Bodenwert entstandene Mehrwerte
+sind vom Gesuchsteller an den Forstfonds zu entrichten.
 2
-Es soll darauf verzichtet werden, Boden aufzuforsten für dessen unbestockte
-Erhaltung ein besonderes Interesse besteht.
-3
-Der Rückhau des natürlichen Waldeinwuchses zur Verhinderung einer unerwünschten Waldausdehnung ist Sache des Eigentümers. Der Forstdienst muss
-innerhalb und in der Nähe der Bauzone auf den bevorstehenden Waldeinwuchs hinweisen.
-Art. 13
-Teilung und Veräusserung
-1
-Die Aufteilung der öffentlichen Wälder unter die Mitglieder der betreffenden
-Körperschaften ist verboten.
-2
-Ihre teilweise oder gesamthafte Veräusserung ist nur mit Bewilligung des
-Staatsrates gestattet.
-Art. 14
-Nebennutzungen, Dienstbarkeiten und Rechte
-1
-Nebennutzungen, die eine gute Waldwirtschaft beeinträchtigen, wie insbesondere der Weidgang und die Streunutzung, sind in den Schutzwaldungen zu
-untersagen oder nur in beschränktem Masse zu gestatten.
-2
-Bestehende waldschädliche Dienstbarkeiten und Rechte sind abzulösen oder
-durch entsprechende Regelung auf ein tragbares Mass zu beschränken.
-3
-Die Errichtung neuer waldschädlicher Belastungen ist nur mit Bewilligung
-des Waldeigentümers und des Departementes zulässig.
-Art. 15
-Betretungsrecht- und Einzäunungen
-1
-Das Betreten des Waldes ist jedermann gestattet. Waldareal darf nur eingezäunt oder der Zutritt verboten werden, soweit es seine Verjüngung oder andere überwiegende Interessen erfordern.
-2
-Waldflächen im Innern von eingezäunten Grundstücken bleiben der Forstgesetzgebung unterstellt.
-3
-Das Befahren der Wälder mit Motorfahrzeugen abseits der Strassen ist mit
-Ausnahme der forstwirtschaftlich nötigen Fahrten verboten. Bewilligungen
-können im Einverständnis mit dem Eigentümer und Kreisförster von der Kantonspolizei erteilt werden.
-Art. 16
-Hütten und Kleinbauten im Wald
-1
-Die Erstellung von Forsthütten, Jagdhütten und anderen Kleinbauten im
-Wald darf bewilligt werden, wenn ein forstliches oder ein öffentliches Bedürfnis nachgewiesen ist.
-2
-Für die Bewilligung von Forsthütten im Privatwald ist eine Mindestfläche
-des Waldes von 1 Hektare erforderlich.
-3
-Bewilligungen, die durch andere Gesetze geregelt sind, bleiben vorbehalten.
-
-921.1
--5Art. 17
-Abstände
-1
-Bauten und Anlagen am Waldrand haben einen Mindestabstand von 5 m
-einzuhalten. Die Einwohnergemeinden können generell oder für bestimmte
-Gebiete grössere Abstände vorschreiben. 2
-2
-Bodenveränderungen (Terrassierungen, Nivellierungen usw.) für die Anlage
-von Kulturen sind bis zu 3 m an den Waldrand zulässig. Der Bodeneigentümer ist verpflichtet diesen Sicherheitsabstand zu unterhalten.
-3
-Ausnahmsweise können kleinere Abstände bewilligt werden, wenn weder
-die Waldbewirtschaftung noch der Waldzugang oder die Erholungsfunktion
-beeinträchtigt werden.
+Der Staatsrat legt die massgeblichen Kriterien fest.
 Art. 18
-Krankheiten und Schädlinge
+Aufforstung und Waldverteilung
 1
-Die Waldeigentümer sind gemäss den Weisungen des Forstdienstes zur Bekämpfung von tierischen und pflanzlichen Schädlingen verpflichtet. Die Jagdgesetzgebung bleibt vorbehalten.
+Die Dienststelle fördert die Aufforstung, soweit dafür ein überwiegendes
+öffentliches Interesse besteht.
 2
-Bei Nichtbeachtung der forstdienstlichen Weisungen trifft das Departement
-nach Anhören der Gemeindebehörden die nötigen Ersatzmassnahmen auf
-Kosten des Pflichtigen.
+Die Beseitigung des natürlichen Waldeinwuchses zur Verhinderung einer
+unerwünschten Waldausdehnung ist Sache des Grundeigentümers.
 3
-Die Jagdinstanzen sind verpflichtet, in Zusammenarbeit mit dem Forstdienst
-die nötigen Massnahmen zur Verminderung der Wildschäden zu treffen.
+Die Einwohnergemeinden bestimmen im Rahmen der kommunalen und
+regionalen Planung und in Zusammenarbeit mit der Dienststelle die langfristig
+gewünschten Veränderungen betreffend die Waldverteilung.
 Art. 19
-Ablagerungen und Ausbeutungen
+Anmerkung im Grundbuch
 1
-Ohne Bewilligung des Kreisforstamtes und des Eigentümers ist die Ablagerung von festen oder flüssigen Stoffen im Wald verboten. Die Verwendung
-von giftigen Mitteln im Rahmen der Waldbewirtschaftung erfordert die
-Bewilligung des Kreisforstamtes und des Eigentümers.
+Auf Begehren der Dienststelle sind im Grundbuch anzumerken:
+a) verfügte oder vertraglich vereinbarte Massnahmen;
+b) die Pflicht zur Leistung von Rodungsersatz.
 2
-Die Ausbeutung von Steinen, Kies, Lehm oder anderen Materialien ist nur
-im Einverständnis mit dem Eigentümer und mit Genehmigung des Kreisforstamtes gestattet. Vorbehalten bleiben grössere, dem Rodungsverfahren unterstehende Ausbeutungen.
+Die Kosten der Anmerkung tragen in den Fällen von Absatz 1 Buchstabe a
+die Entscheidbehörde beziehungsweise die Vertragsparteien gemäss
+Vereinbarung und in den Fällen von Absatz 1 Buchstabe b der Empfänger der
+Rodungsbewilligung.
+
+2. Abschnitt:
+
+Wald und Raumplanung
+
 Art. 20
-Feuern im Wald
-1
-Jede Handlung, die zu Feuerschäden oder Waldbränden führen kann, ist verboten.
-2
-Feuer im Wald und in Waldesnähe dürfen nur an dazu bezeichneten oder
-sonst gefahrlosen Stellen entfacht werden. Jedes Feuer ist zu beaufsichtigen
-und vor dem Verlassen zu löschen.
-3
-In Zeiten besonderer Brandgefahr kann der Forstdienst jegliches Feuer im
-Wald und in Waldesnähe verbieten. Das Vollziehungsreglement regelt die
-weiteren Vorschriften.
+Einbezug von Wald in Nutzungspläne
+Die Zuweisung von Wald in eine Nutzungszone
+Rodungsbewilligung.
 
-2
+bedarf
 
-Art . 17 Abs. 1 ist nicht anwendbar, weil bundesgesetzwidrig gemäss Bundesratsent scheid vom 3. Feb. 1986 (s. Beschluss vom 30. April 1986, Abl. Nr. 18/1986)
-
-921.1
-
--6-
+einer
 
 Art. 21
-Brandverhütung und Brandbekämpfung
+Forstliche Bauten und Anlagen im Wald
 1
-Wer einen Waldbrand bemerkt, hat sofort Alarm zu geben und die Feuermeldestelle zu benachrichtigen. In der Nähe befindliche Personen sind zur
-Hilfeleistung verpflichtet.
+Als forstliche Bauten und Anlagen im Wald gelten Einrichtungen, die für die
+zweckmässige Bewirtschaftung des Waldes am vorgesehenen Standort
+notwendig sind und grundsätzlich einen forstlichen Zweck verfolgen.
 2
-Die Gemeindebehörde trifft sofort die nötigen Massnahmen. Sie unterrichtet
-unverzüglich die zuständigen kantonalen Stellen.
+Diese bedürfen keiner Rodungsbewilligung, jedoch einer Bewilligung durch
+die zuständige Behörde gemäss der Gesetzgebung über die Raumplanung.
 3
-Der Staatsrat kann auf Antrag des Kantonsforstamtes Verhütungsmassnahmen anordnen.
+Es dürfen keine überwiegenden öffentlichen Interessen gegen ihre Errichtung
+vorliegen, wobei eine nichtforstliche Nutzung in beschränktem Masse
+möglich ist.
+4
+Vorbehalten bleiben Bewilligungen, die durch andere Gesetze geregelt sind.
 Art. 22
-Verkehrsbeschränkungen auf Waldstrassen
+Nichtforstliche Kleinbauten und Kleinanlagen im Wald
 1
-Der Verkehr auf Waldstrassen kann von den Einwohnergemeinden nach
-Anhören der Eigentümer auf ein für die Waldbewirtschaftung und die Waldfunktionen tragbares Mass beschränkt werden.
-2
-Gegen den Entscheid der Einwohnergemeinde kann vom Waldeigentümer
-oder von anderen Betroffenen Beschwerde an den Staatsrat erhoben werden.
-Art. 23
-Unterhalt der Waldstrassen
-1
-Der Unterhalt öffentlich befahrbarer Waldstrassen ist Aufgabe der Einwohnergemeinde des betroffenen Gebietes. Die Waldeigentümer und andere
-Nutzniesser haben sich anteilsmässig zu beteiligen.
-2
-Für nicht öffentlich befahrbare Waldstrassen haben die Grundeigentümer
-oder Drittpersonen, welche die Strasse benützen, den Unterhalt anteilsmässig
-zu tragen. Sie bilden eine Unterhaltsgenossenschaft im Sinne des Gesetzes.
-3
-Können sich die Beteiligten nicht einigen, so entscheidet das Departement.
+Nichtforstliche Kleinbauten und Kleinanlagen im Wald bedürfen keiner
+Rodungsbewilligung, jedoch einer forstlichen Bewilligung der Dienststelle
 
-4. Kapitel: Bewirtschaftung der Wälder
+921.1
+-6sowie einer Ausnahmebewilligung durch die zuständige Behörde gemäss der
+Gesetzgebung über die Raumplanung.
+2
+Vorbehalten bleiben Bewilligungen, die durch andere Gesetze geregelt sind.
+Art. 23
+Waldabstand
+1
+Bauten und Anlagen am Waldrand haben einen Mindestabstand von zehn
+Metern einzuhalten. Ausnahmsweise können auch kleinere Abstände bewilligt
+werden. Die für das Baubewilligungsverfahren zuständige Behörde kann diese
+Ausnahmebewilligung nur mit schriftlicher Zustimmung der Dienststelle
+erteilen.
+2
+Im Rahmen ihrer Planungsaufgaben können die Gemeinden auf eigene
+Initiative oder auf Gesuch der Dienststelle grössere Abstände und/oder
+Abstandslinien für einen Teil oder die Gesamtheit ihres Gebiets vorschreiben.
+3
+Bodenveränderungen (z.B. Terrassierungen, Nivellierungen, Kultivierungen
+usw.) sind bis zu drei Metern Abstand an den Waldrand zulässig.
+4
+Die Grundeigentümer haben dafür zu sorgen, dass durch die Ausdehnung des
+Waldes die Minimalabstände zu den Bauten und Anlagen nicht unterschritten
+werden.
+5
+Vorbehalten bleiben die brandschutzrechtlichen Bestimmungen.
+
+3. Abschnitt:
+
+Betreten und Befahren des Waldes
+
 Art. 24
+Zugänglichkeit
+1
+Das Betreten des Waldes ist jedermann gestattet.
+2
+Einzäunungen und andere Einrichtungen, welche die Zugänglichkeit des
+Waldes einschränken, sind nur zum Schutz der Verjüngung oder anderer
+überwiegender öffentlicher Interessen zulässig.
+3
+Die Durchführung von grossen Veranstaltungen im Wald erfordert eine
+schriftliche Bewilligung der zuständigen Behörde.
+4
+Vorbehalten bleiben weitere Einschränkungen, die durch die Dienststelle zur
+Wahrung überwiegender öffentlicher Interessen angeordnet werden.
+Art. 25
+Motorfahrzeugverkehr
+1
+Der
+Motorfahrzeugverkehr
+im
+Wald,
+auf
+Forststrassen
+und
+Waldwanderwegen ist auschliesslich zu forstlichen Zwecken erlaubt.
+2
+Motorfahrzeugverkehr, der an besondere Standorte oder Tätigkeiten,
+namentlich das Befahren zu land- und alpwirtschaftlichen Zwecken sowie für
+die Hege und Jagd, gebunden ist, kann durch die Dienststelle generell oder
+individuell bewilligt werden.
+3
+Die Einwohnergemeinden können im Einverständnis mit der Dienststelle
+weitere Bewilligungen erteilen.
+4
+Die Einwohnergemeinden sorgen für eine angemessene Signalisation und die
+nötigen Kontrollen.
+5
+Vorbehalten bleibt der durch die Bundesgesetzgebung geregelte
+Motorfahrzeugverkehr.
+
+921.1
+-7Art. 26
+Freizeitverkehr
+Die Gesetzgebung über den Freizeitverkehr regelt die Vorschriften,
+insbesondere das Plangenehmigungs- und Baubewilligungsverfahren.
+
+4. Abschnitt:
+
+Schutz vor anderen Beeinträchtigungen
+
+Art. 27
+Nachteilige Nutzung
+1
+Nachteilige Nutzungen des Waldes, die aufgrund ihres geringen Ausmasses
+keiner Rodungsbewilligung bedürfen, jedoch die Erfüllung der
+Waldfunktionen beeinträchtigen oder gefährden, erfordern eine
+Ausnahmebewilligung durch die Dienststelle sowie das Einverständnis der
+betroffenen Waldeigentümer.
+2
+Bestehende Rechte an nachteiligen Nutzungen sind abzulösen, wenn nötig
+durch Enteignung.
+3
+Vorbehalten bleiben Bewilligungen, die durch andere Gesetze geregelt sind.
+Art. 28
+Teilung und Verkauf
+1
+Die Teilung und der Verkauf von öffentlichem Wald und Wald von
+Allmendgenossenschaften und ähnlichen Körperschaften(Geteilschaften)
+sowie die Teilung von Privatwald erfordern eine forstliche Bewilligung der
+Dienststelle.
+2
+Der Verkauf von Privatwald bedarf keiner forstlichen Bewilligung.
+3
+Vorbehalten bleiben Bewilligungen, die durch andere Gesetze geregelt sind.
+
+5. Abschnitt:
+
+Schutz vor natürlichen Beeinträchtigungen
+
+Art. 29
+Waldbrandgefahr
+1
+Jede Handlung, die zu Feuerschäden oder Waldbränden führen kann, ist
+verboten. Ausgenommen sind kontrollierte Feuer zum Schutz des Waldes.
+2
+Feuer im Wald und in Waldesnähe dürfen nur an den hierfür von den
+Einwohnergemeinden bezeichneten oder an offensichtlich gefahrlosen Stellen
+entfacht werden. Jedes Feuer ist zu beaufsichtigen und vor dem Verlassen zu
+löschen.
+3
+Bei erhöhter Brandgefahr kann das Departement jegliches Feuer im Wald
+und in Waldesnähe verbieten. Der Staatsrat kann andere vorbeugende
+Massnahmen festlegen.
+4
+Die Dienststelle erarbeitet ein Waldbrandbekämpfungskonzept und bestimmt
+die vorrangigen Risikozonen.
+5
+Die Einwohnergemeinden ergreifen in Zusammenarbeit mit den involvierten
+Dienststellen die Präventions- und Schutzmassnahmen zur Reduzierung des
+Waldbrandrisikos.
+Art. 30
+Schädlinge und Neophyten
+1
+Die Waldeigentümer sind gemäss den Weisungen der Dienststelle zur
+Bekämpfung von biotischen Schädlingen und Neophyten verpflichtet.
+
+921.1
+-8Bei Nichtbeachtung dieser Weisungen, und wenn es zur Aufrechterhaltung
+der prioritären Waldfunktionen erforderlich ist, trifft die Dienststelle nach
+Anhörung der betroffenen Einwohnergemeinden die notwendigen
+Ersatzmassnahmen auf Kosten des Pflichtigen.
+2
+
+Art. 31
+Wildschäden
+1
+Die Dienststelle legt im Rahmen der forstlichen Planung die Grundlagen
+einer nachhaltigen Bewirtschaftung von Wald und Wild fest.
+2
+Die Waldeigentümer integrieren in die Bewirtschaftung ihrer Wälder und
+gemäss
+ihren
+finanziellen
+Möglichkeiten
+Lebensraumverbesserungsmassnahmen zugunsten des Wilds.
+3
+Die Jagdbehörden treffen in Zusammenarbeit mit den betroffenen
+Dienststellen die notwendigen Massnahmen zur Beschränkung von
+Wildschäden auf ein tragbares Mass, damit der in Artikel 1 des vorliegenden
+Gesetzes begründete Zweck nicht gefährdet wird.
+
+4. Kapitel:
+
+Waldbewirtschaftung
+
+Art. 32
 Grundsätze der Bewirtschaftung
 1
 Die Bewirtschaftung der Wälder ist Sache ihrer Eigentümer.
 2
-Die öffentlichen Wälder sind unter Wahrung ihrer Schutz- und Wohlfahrtsfunktionen so zu pflegen und zu bewirtschaften, dass sie einen nachhaltigen
-wirtschaftlichen Nutzen erbringen.
+Der Kanton ist für Schäden aus Naturereignissen, die infolge
+Vernachlässigung der Bewirtschaftungspflicht der Eigentümer entstehen,
+nicht haftbar. Vorbehalten bleiben die zivilrechtlichen Bestimmungen.
 3
-Der Forstdienst fördert die fachgerechte Bewirtschaftung durch die Aufklärung und Beratung der Eigentümer. Er erteilt die nötigen Weisungen nach
-Massgabe der geltenden Vorschriften.
-Art. 25
-Wirtschaftsplanung und Hiebsatz
+Der Wald ist durch einen naturnahen Waldbau nachhaltig zu bewirtschaften,
+damit seine Funktionen in ihrer Gesamtheit gewährleistet sind.
+4
+Wird die Bewirtschaftungspflicht des Waldes offensichtlich vernachlässigt,
+so dass seine Schutzfunktion oder angrenzende Grundstücke beeinträchtigt
+oder gefährdet sind, ordnet die Einwohnergemeinde, oder wenn diese dem
+Vollzug ihrer Aufgaben nicht nachkommt die Dienststelle, die notwendigen
+Massnahmen auf Kosten des Pflichtigen an.
+Art. 33
+Forstliche Planung
 1
-Die Eigentümer öffentlicher Wälder haben für ihre Waldungen einen Wirtschaftsplan zu erstellen. Das Departement erlässt eine Instruktion über die
-Errichtung, Revision und Kontrolle der Wirtschaftspläne.
+Die forstliche Planung setzt die Forstpolitik mit dem Zweck um, die
+Entwicklungs- und Bewirtschaftungsziele festzusetzen, den raumplanerischen
+Massnahmen Rechnung zu tragen und die Koordination mit anderen von Wald
+betroffenen Bereichen zu regeln.
 2
-Der Wirtschaftsplan basiert auf der Inventur und Analyse der Wälder. Er
-bestimmt die notwendigen Massnahmen zur Erhaltung der Schutz- und Wohlfahrtsfunktionen und zur Erreichung der Wirtschaftsziele. Er setzt den Hiebsatz fest und regelt die Pflege und Nutzung der Wälder nach dem Grundsatz
-der Nachhaltigkeit.
+Sie umfasst:
+a) die Konzepte und die Planungsgrundlagen;
+b) den kantonalen und/oder regionalen Waldentwicklungsplan;
+c) den Betriebsplan.
 3
-Mit Annahme durch den Eigentümer und der Genehmigung durch das Departement werden die Wirtschaftspläne verbindlich. Abweichungen sind so-
+Die Dienststelle beschafft und aktualisiert die Grundlagendaten über den
+Walliser Wald. Sie erarbeitet in Zusammenarbeit mit den beteiligten Partnern
+den kantonalen oder regionalen Waldentwicklungsplan und hält ihn auf dem
+aktuellen Stand.
+4
+Die Waldeigentümer können einen Bewirtschaftungsplan erarbeiten.
+5
+Die Dienststelle sorgt für die Einbeziehung und die Information der
+Behörden und der Bevölkerung.
 
 921.1
--7weit möglich in den folgenden Jahren auszugleichen. Bei grösseren Über- und
-Unternutzungen ist die Planung zu überprüfen.
-Art. 26
-Sicherstellung der Waldpflege
-1
-Wird ein Wald so offensichtlich vernachlässigt, dass seine Schutzfunktionen
-oder angrenzende Grundstücke gefährdet sind, ordnet die Einwohnergemeinde
-oder bei Unterlassung das Departement die nötigen Massnahmen an.
-2
-Unterlässt der Eigentümer oder Besitzer die angeordneten Pflegemassnahmen, kann sie die Einwohnergemeinde bzw. das Departement nach erfolgter
-Fristansetzung ausführen lassen.
-3
-Für die Finanzierung von Pflegemassnahmen und Sanierungsschlägen in
-gefährdeten Schutzwaldungen ist Artikel 33 anwendbar.
-Art. 27
+-9Art. 34
 Holzschläge
 1
-Alle Holzschläge sollen in Zusammenarbeit mit dem Waldeigentümer vom
-Forstdienst angezeichnet werden. Im Privatwald kann der Eigentümer für seinen Eigengebrauch 5 m3 pro Jahr ohne Anzeichnung aufgrund einer Bewilligung des Revierförsters schlagen.
+Holzschläge und Pflegeeingriffe im öffentlichen Wald sowie im Privatwald
+erfordern eine forstliche Bewilligung der Dienststelle.
 2
-Die Bewilligung im Privatwald ist mit den nötigen Auflagen und Instruktionen für die Schlagausführung zu verbinden. Die Schlagbewilligung ist zu
-verweigern, wenn Schutz- oder Wohlfahrtswirkungen des Waldes durch den
-Schlag gefährdet würden, oder der Waldeigentümer Bedingungen des vorangehenden Schlages nicht nachgekommen ist.
+Der Revierförster nimmt die Anzeichnung der Holzschläge vor, unter
+Vorbehalt besonderer Bestimmungen, welche die Dienststelle festlegt. Er
+kann dazu die Unterstützung des Kreisingenieurs anfordern.
 3
-Die Holzanzeichnung im öffentlichen Wald richtet sich nach dem Wirtschaftsplan und den Marktverhältnissen. Das Holz ist unter Leitung und Aufsicht des Forstdienstes fachgerecht zu rüsten und zu messen.
-4
-Der Holzverkauf ist Sache des Eigentümers. Beim Verkauf auf dem Stock
-bedarf der Vertrag der Genehmigung des Kreisförsters. Diese darf nur verweigert werden, wenn keine Gewähr für eine pflegliche Nutzung besteht.
-5
-Die öffentlichen Waldeigentümer können in Zusammenarbeit mit dem Revierförster Bewilligungen zur Brennholznutzung für die Bedürfnisse des Gesuchstellers erteilen. Sie erleichtern das Sammeln von Abfall- und Dürrholz.
-Art. 28
-Forstrechnung, Forstreserve, Statistik
+Im Privatwald kann der Eigentümer ohne Anzeichnung des Revierförsters,
+aber mit dessen schriftlichem Einverständnis, bis zu zehn Kubikmeter Holz
+pro Jahr nutzen.
+Art. 35
+Forstrechnung, Forstreservefonds und Statistik
 1
-Die öffentlichen Waldeigentümer haben eine Forstrechnung zu führen.
+Die Forstreviere haben eine Forstrechnung zu führen.
 2
-Soweit der Zustand des Waldes es erfordert ist der Ertrag der öffentlichen
-Wälder in erster Linie für die Waldbewirtschaftung zu verwenden.
+Jeder öffentliche Waldeigentümer hat einen Forstreservefonds zu bilden, der
+mit den Erträgen aus der Bewirtschaftung des Waldes geäufnet wird. Er kann
+die Fondsverwaltung an das Forstrevier, dem er angehört, übertragen.
 3
-Jeder öffentliche Waldeigentümer hat einen Forstreservefonds zu bilden in
-welchen mindestens 10% vom Reinertrag des Holzverkaufs einzuzahlen sind.
-Das Vollziehungsreglement regelt die Einlagen und die Verwendung des
-Fonds. Der Forstreservefonds ist von jeder Steuer befreit.
+Die Verwendung des Fonds hat in erster Linie zugunsten der
+Waldbewirtschaftung zu erfolgen. Der Staatsrat legt die diesbezüglichen
+Verwendungsbedingungen fest. Der Forstreservefonds ist steuerfrei.
 4
-Die Waldeigentümer haben dem Forstdienst die Angaben für die Forststatistik des Bundes und des Kantons zu liefern.
-Art. 29
-Niederwälder und Gebüschwälder
-Die Umwandlung und Überführung von Niederwälder und Gebüschwälder in
+Die Waldeigentümer haben der Dienststelle nach Abschluss der
+Jahresrechnung Auskunft über den Kontostand des Fonds zu erteilen.
+5
+Die Waldeigentümer haben zwecks Führung der Forststatistik des Bundes
+und des Kantons der Dienststelle die notwendigen Angaben und Daten zu
+liefern.
+Art. 36
+Waldreservate
+1
+Die Waldreservate haben zum Ziel, ökologisch, wissenschaftlich und
+landschaftlich wichtige Wälder zu schützen und zu erhalten. Die
+Waldreservate können grundsätzlich mit anderen Schutzgebieten von
+nationaler und kantonaler Bedeutung verbunden werden.
+2
+Die Dienststelle erarbeitet ein Konzept für die Ausscheidung möglicher
+Waldreservate.
+3
+Der Kanton schliesst mit den Waldeigentümern entsprechende
+Vereinbarungen ab. Die Waldeigentümer haben Anspruch auf eine
+angemessene Entschädigung für die Einhaltung der vertraglich vereinbarten
+Leistungen.
+4
+Die Nutzungsbeschränkungen sind, auf Begehren der Dienststelle, als
+Personaldienstbarkeit
+zulasten
+der
+einzelnen
+Grundstücke
+der
+Waldeigentümer und zugunsten des Kantons in das Grundbuch einzutragen.
+Art. 37
+Wiederbestockung
+Durch Naturereignisse oder durch Eingriffe verursachte Blössen, welche die
+Funktion von prioritärem Schutzwald beeinträchtigen oder gefährden, sind mit
+standortgerechten Baum- und Straucharten innert einer angemessenen Frist
+wieder aufzuforsten, sofern sich die Verjüngung nicht auf natürliche Weise
+einstellt.
 
 921.1
-
--8-
-
-Hochwald ist auf Verlangen des Eigentümers zu fördern, soweit es die natürlichen Gegebenheiten zulassen.
-Art. 30
+- 10 Art. 38
 Walderschliessung
 1
-Um die Bewirtschaftung zu erleichtern, sind die Wälder von ihren Eigentümern im Rahmen des Möglichen zu erschliessen.
+Die Wälder sind von ihren Eigentümern in dem Umfang zu erschliessen, dass
+eine optimale Bewirtschaftung gewährleistet ist.
 2
-Beim Bau neuer Strassen ist die Verbindung zu den bestehenden Wegen
-wiederherzustellen.
+Der Unterhalt von Waldstrassen, die nicht ausschliesslich forstlich genutzt
+werden, ist Aufgabe der betroffenen Einwohnergemeinden. Grundeigentümer
+oder Drittpersonen, die eine Waldstrasse benützen, beteiligen sich
+anteilsmässig am Unterhalt.
 3
-Jeder Waldeigentümer hat für die Bewirtschaftung seiner Wälder gegen einen angemessenen Beitrag an die Unterhaltskosten Anspruch auf Benutzung
-der vorhandenen Strassen und Wege. Soweit keine Zufahrt besteht, haben die
-benachbarten Waldeigentümer den für die Bewirtschaftung nötigen Zugang
-über ihren Boden zu dulden. Allfällige Schäden sind zu entschädigen.
+Soweit keine Zufahrt besteht, haben die benachbarten Grundeigentümer den
+für die Bewirtschaftung notwendigen Zugang über ihren Boden zu dulden.
+Allfällige Kosten und Schäden sind durch die Waldeigentümer zu
+entschädigen.
 4
-Können sich die Beteiligten über die Anlage, den Unterhalt, den Zugang zu
-einer Waldstrasse und das Durchgangsrecht über andere Waldböden nicht
-einigen, so entscheidet das Departement.
-
-5. Kapitel: Förderung der Forstwirtschaft
-1. Abschnitt: Berufsbildung
-Art. 31
-Berufsbildung und Forschung
+Können sich die Beteiligten über die Anlage, die Erschliessung, den
+Unterhalt, den Zugang zu einer Waldstrasse oder das Durchgangsrecht über
+anderen Boden sowie die Entschädigung nicht einigen, entscheidet die
+Dienststelle.
+Art. 39
+Unterhalt der Wälder entlang von Strassen und Wasserläufen
 1
-Der Kanton beteiligt sich an den Kosten der Aus- und Weiterbildung des
-Forstpersonals sowie an der Errichtung und dem Betrieb interkantonaler Försterschulen.3
+Die von öffentlichen Verkehrswegen mit Motorfahrzeugverkehr
+durchquerten oder berührten Wälder müssen vom Strasseneigentümer auf
+eigene Kosten auf eine genügende Breite unterhalten werden, um die
+Verkehrssicherheit zu gewährleisten. Das Departement kann weitere
+Ausführungsbestimmungen erlassen.
 2
-Er unterstützt die forstliche Forschung in den Bereichen Wald und Naturgefahren. 4
+Der Unterhalt von Bestockungen entlang von Wasserläufen wird durch die
+Gesetzgebung über den Wasserbau geregelt.
 3
-…5
+Vorbehalten bleiben die Bestimmungen des Artikels 38.
 
-2. Abschnitt:
+5. Kapitel:
 
-Finanzierung der Schutzmassnahmen gegen Naturgefahren, der Waldbewirtschaftung, der Biodiversität und der Forstwirtschaft
+Schutz vor Naturgefahren
 
-Art. 32 6 Grundsätze
+Art. 40
+Grundsätze
+Falls es der Schutz von Menschen und von erheblichen Sachwerten erfordert,
+sind die betroffenen Gebiete durch geeignete Massnahmen gegen
+Naturgefahren wie Lawinen, Bodeninstabilitäten und Murgänge in
+Wasserläufen im Wald zu sichern.
+Art. 41
+Gefahrenkataster und Gefahrenkarten
 1
-Die Förderungsbeiträge im Sinne des vorliegenden Gesetzes werden im
+Die Dienststelle erstellt und unterhält den Gefahrenkataster.
+2
+Die Gefahrenkarten werden von den Einwohnergemeinden in
+Zusammenarbeit mit der Dienststelle und den zuständigen Organen erstellt
+und laufend nachgeführt.
 3
-
-Fassung gemäss Ziff II/17 des Gesetzes über die Umsetzung der Neugestaltung des
-Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
-vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
+Für die öffentliche Auflage und die Ausscheidung der Gefahrenzonen wird
+dasselbe Verfahren angewendet, das in der Gesetzgebung über den Wasserbau
+vorgesehen ist.
 4
-Fassung gemäss Ziff II/17 des Gesetzes über die Umsetzung der Neugestaltung des
-Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
-vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
-5
-Aufgehoben durch Ziff II/17 des Gesetzes über die Umsetzung der Neugestaltung des
-Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
-vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
-6
-Fassung gemäss Ziff II/17 des Gesetzes über die Umsetzung der Neugestaltung des
-Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
-vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
+Die Einwohnergemeinden müssen der Dienststelle gemäss deren Weisungen
+sämtliche verfügbaren Daten liefern, die dem Risikomanagement und der
+Information der Öffentlichkeit nützlich sind.
 
 921.1
--9Rahmen der verfügbaren Kredite zu folgenden Bedingungen gewährt:
-a) die Massnahmen müssen wirtschaftlich und durch kompetente Personen
-umgesetzt werden;
-b) die Massnahmen müssen in einem Gesamtkontext beurteilt werden, insbesondere im Lichte anderer zweckdienlicher Bundesbestimmungen;
+- 11 Art. 42
+Beobachtung und Prävention
+1
+Die Einwohnergemeinden benennen in Zusammenarbeit mit der Dienststelle
+kommunale oder regionale Beobachtungsbeauftragte, die mit der
+Datenbeschaffung und der Information und Beratung der Entscheidungsträger
+auf kantonaler und kommunaler Ebene betraut werden.
+2
+Die Dienststelle sorgt für eine zweckmässige Organisation und die
+Ausbildung der Beobachtungsbeauftragten.
+3
+In Ergänzung zum nationalen Messnetz errichtet, leitet und betreibt die
+Dienststelle in Zusammenarbeit mit den Einwohnergemeinden ein kantonales
+Messnetz zur Beschaffung von Entscheidungsgrundlagen für die Warnung,
+die Erkennung und die Untersuchung von Naturereignissen.
+Art. 43
+Schutzmassnahmen
+1
+Die Einwohnergemeinden oder die betroffenen Dritten planen und ergreifen
+in Zusammenarbeit mit der Dienststelle die geeigneten Schutzmassnahmen
+zur Gefahrenverminderung.
+2
+Die Dienststelle kann, soweit notwendig, die erforderlichen Massnahmen
+anordnen.
+
+6. Kapitel:
+
+Förderungsmassnahmen
+
+Art. 44
+Grundsätze
+1
+Die Förderungsbeiträge im Sinne des vorliegenden Gesetzes werden im
+Rahmen der verfügbaren Kredite zu folgenden Bedingungen gewährt:
+a) die Massnahmen müssen wirtschaftlich und fachgerecht umgesetzt
+werden;
+b) die Massnahmen müssen in einem Gesamtkontext beurteilt werden,
+insbesondere
+unter
+Berücksichtigung
+anderer
+zweckdienlicher
+Gesetzesbestimmungen;
 c) der Begünstigte muss eine eigene Leistung erbringen, entsprechend seinen
 Möglichkeiten, dem von ihm zu erwartenden Personaleinsatz und anderen
 verfügbaren Finanzquellen;
@@ -440,282 +710,285 @@ der Finanzierung beteiligen;
 e) allfällige Streitigkeiten müssen nachhaltig und zur Gewährleistung der
 Walderhaltung geregelt werden.
 2
-Die kantonale Subvention enthält die Beteiligungen des Bundes und wird auf
-der Grundlage eines Leistungsauftrags oder einer Verfügung gewährt. Sie
-kann als Pauschalsubvention aus gesprochen werden.
+In den Kantonsbeiträgen enthalten sind allfällige finanzielle Beteiligungen
+des Bundes, die im Rahmen von Programmvereinbarungen vorgesehen sind.
 3
-Der Staatsrat kann vorsehen, dass Geldleistungen nur an Begünstigte ausgerichtet werden, die sich an Unterstützungsmassnahmen für die Waldwirtschaft
-und die Holzindustrie beteiligen.
-Art. 32bis7 Subventionierung der Schutzmassnahmen gegen Naturgefahren
-Der Kanton unterstützt die Ausführung von Massnahmen zum Schutz der
-Bevölkerung und erheblicher Sachwerte vor Naturgefahren durch die Gewährung von Subventionen bis zu 95 Prozent für:
-a) den Bau, die Instandstellung und den Ersatz von Werken und Installationen
-gegen Lawinengefahr, Murgänge und Bodeninstabilitäten (Rutschungen,
-Steinschlag, Felssturz);
-b) die Erarbeitung und Aktualisierung der Gefahrengrundlagen, insbesondere
-der Gefahrenkataster und –karten für die Risikobewirtschaftung;
-c) die Errichtung und den Betrieb von Frühwarndiensten und Messsystemen
-sowie für die Ausbildung der Sicherheitsbeauftragten;
-d) die Aufforstung und Pflege von Jungwald mit Schutzfunktion.
-Art. 33 8 Beiträge für Schutzwälder
+Die Kriterien für die Gewährung von Beiträgen werden in der Verordnung
+geregelt.
+4
+Die Beiträge können pauschal oder in Prozent der anerkannten Kosten
+gewährt werden.
+Art. 45
+
+Berufsbildung,
+Forschung,
+Waldbewirtschaftung
+und
+Holzwirtschaft
 1
-Der Kanton unterstützt die Erhaltung der Schutzwaldungen durch Beiträge
-bis zu 90 Prozent an:
-a) den Unterhalt der Schutzwaldungen, einschliesslich der Prävention und der
-Schadensbehebung,
-b) die Schaffung und die Erhaltung von Infrastrukturen für den Unterhalt.
-2
-Die Einwohnergemeinden, auf deren Territorium der Wald liegt, können für
-einen Beitrag bis zu zehn Prozent herangezogen werden.
-
-7
-
-Eingefügt durch Ziff II/17 des Gesetzes über die Umsetzung der Neugestaltung des
-Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton un d Gemeinden
-vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
-8
-Fassung gemäss Ziff II/17 des Gesetzes über die Umsetzung der Neugestaltung des
-Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
-vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
+Innerhalb der Grenzen ihres Globalbudgets kann sich die Dienststelle an den
+Kosten der Aus- und Weiterbildung des Forstpersonals sowie am Betrieb
 
 921.1
-
-- 10 -
-
-Art. 33bis9 Beiträge an die Biodiversität des Waldes
-Der Kanton fördert Massnahmen zur Verbesserung oder Erhaltung der Biodiversität, indem er Beiträge bis zu 80 Prozent gewährt für:
-a) die Schaffung und Erhaltung von Waldreservaten und für die Erhaltung
-von Altholzbeständen;
-b) die Schaffung, die Erhaltung und die Vernetzung von Waldbiotopen sowie
-für den Artenschutz;
-c) die Erhaltung der traditionellen Waldbewirtschaftung, einschliesslich der
-Waldränder.
-Art. 33ter 10 Beiträge an die Waldwirtschaft
-1
-Der Kanton fördert Massnahmen zur Verbesserung der Waldbewirtschaftung
-durch die Gewährung von Beiträgen bis zu 80 Prozent für:
-a) Massnahmen zur strukturellen Verbesserung der Forstreviere und der
-Forstbetriebe;
-b) forstliche Planungsgrundlagen;
-c) die Pflege der Jungwälder;
-d) Massnahmen zur Verbesserung der Holzwirtschaft.
+- 12 interkantonaler Försterschulen beteiligen. Das Departement kann Vorschriften
+über die minimale Ausbildung der Waldarbeiter erlassen.
 2
-Der Kanton unterstützt die Organisationen der Waldwirtschaft und der
-Holzwirtschaft.
+Die Dienststelle unterstützt die Forschung in den Bereichen Wald und
+Naturgefahren.
 3
-Im Rahmen der technischen Möglichkeiten fördern die kantonalen Organe die
-Verwendung von einheimischem Holz.
-Art. 34
-Beiträge Dritter
+Sie kann kantonale und regionale Vereinigungen mit Aufgaben betrauen, die
+der Waldbewirtschaftung und der Holzverwertung dienen, indem sie hierfür
+Beiträge entrichtet.
+Art. 46
+Förderung der Holznutzung
 1
-Zur Beitragsleistung an die Kosten von Arbeiten gemäss den Artikeln 32 und
-33 und deren Unterhalt können Grund- und Werkeigentümer herangezogen
-werden, die aus den entsprechenden Arbeiten Vorteile ziehen.
+Die betroffenen Dienststellen fördern bei der Ausarbeitung von kantonalen
+Projekten die Nutzung von einheimischem Holz im Rahmen ihrer
+Möglichkeiten und unter Berücksichtigung der nachhaltigen Entwicklung.
 2
-Es gelten sinngemäss die Vorschriften über die Erhebung von Mehrwertbeiträgen.
-Art. 35
+Die Dienststelle unterstützt die Projekte zur Förderung der Holznutzung.
+Art. 47
+Beiträge für Schutzmassnahmen gegen Naturgefahren
+1
+Der Kanton unterstützt durch die Gewährung von Beiträgen von bis zu 90
+Prozent der anerkannten Kosten die Grundlagenstudien sowie alle baulichen
+und organisatorischen Massnahmen, die zum Schutz der Bevölkerung und
+erheblicher Sachwerte vor Naturgefahren geeignet sind.
+2
+Der Kanton kann die Gewährung von Beiträgen für Bauten zum Schutz vor
+Elementarschäden verweigern, falls bei der Bestimmung der Bodennutzung
+auf mögliche Gefahren nicht gebührend Rücksicht genommen wurde,
+insbesondere bei Missachtung von Gefahrenkarten und amtlichen Weisungen.
+Art. 48
+Beiträge für Schutzwälder
+1
+Der Kanton unterstützt die Schaffung, die Erhaltung und die Instandstellung
+der Schutzwälder und ihrer Infrastrukturen durch Beiträge von bis zu 90
+Prozent der anerkannten Kosten.
+2
+Die Einwohnergemeinden, auf deren Gebiet der Wald liegt, haben einen
+Beitrag von bis zu zehn Prozent der anerkannten Kosten zu leisten.
+Art. 49
+Beiträge an die Biodiversität des Waldes
+1
+Der Kanton fördert Massnahmen zugunsten der Biodiversität durch die
+Gewährung von Beiträgen von bis zu 90 Prozent der anerkannten Kosten.
+2
+Die Einwohnergemeinden, auf deren Gebiet der Wald liegt, haben einen
+Beitrag von bis zu zehn Prozent der anerkannten Kosten zu leisten.
+Art. 50
+Beiträge an die Forstwirtschaft
+Der Kanton fördert Massnahmen zur Verbesserung der Waldbewirtschaftung
+und der Wertschöpfungskette Holz durch die Gewährung von Beiträgen von
+bis zu 80 Prozent der anerkannten Kosten.
+Art. 51
 Unterhalt subventionierter Werke
 1
-Die Bezüger von Beiträgen des Bundes oder des Kantons und ihre Rechtsnachfolger sind verpflichtet, die Werke ordnungsgemäss zu unterhalten und
-bestimmungsgemäss zu verwenden.
-2
-Wird der Unterhalt eines subventionierten Werkes offensichtlich vernachlässigt, so kann das Departement die Instandstellung auf Kosten des Säumigen
-oder die Rückerstattung der ausgerichteten Beiträge verfügen.
-3
-Bei Zweckentfremdung sind die Beiträge vom Eigentümer ganz oder teilweise zurückzuerstatten. Diese Pflicht erlischt dreissig Jahre nach Abnahme der
-Schlussabrechnung. Unterhalts- und Rückerstattungspflicht können im Grundbuch angemerkt werden.
-9
-
-Eingefügt durch Ziff II/17 des Gesetzes über die Umsetzung der Neugestaltung des
-Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
-vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
-10
-Eingefügt durch Ziff II/17 des Gesetzes über die Umsetzung der Neugestaltung des
-Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden
-vom 16. Juni 2010. In Kraft seit dem 1. Jan. 2011 (Abl. Nr. 28/2010)
+Die Empfänger von Beiträgen sowie ihre Rechtsnachfolger sind verpflichtet,
+die Funktionsfähigkeit der subventionierten Werke und Güter zu
+gewährleisten, ordnungsgemäss zu unterhalten und bestimmungsgemäss zu
 
 921.1
-- 11 Art. 36
-Bauten in gefährdeten Gebieten
-Der Kanton kann Beiträge für den Schutz von Bauten vor Elementarschäden
-verweigern, wenn bei der Bestimmung der Bodennutzung auf mögliche Gefahren zuwenig Rücksicht genommen wurde, wie Missachtung von Gefahrenkarten und amtliche Warnungen.
-Art. 37
-Massnahmen in Notlagen
-Zur Behebung von Notlagen der Forstwirtschaft trifft der Staatsrat in Zusammenarbeit mit dem Bund die geeigneten Massnahmen.
-Art. 38
+- 13 verwenden.
+2
+Wird dieser Unterhalt offensichtlich vernachlässigt, kann das Departement
+die Instandstellung auf Kosten des Pflichtigen und/oder die Rückerstattung
+der ausgerichteten Beiträge verfügen.
+3
+Bei Zweckentfremdung sind die Beiträge vom Empfänger oder dessen
+Rechtsnachfolgern ganz oder teilweise rückzuerstatten.
+4
+Die Unterhalts- und Rückerstattungspflicht kann durch die Dienststelle im
+Grundbuch angemerkt werden.
+Art. 52
+Investitionskredite
+Der
+Kanton
+kann
+die
+Forstreviere
+und
+Forstbetriebe
+zur
+Bewirtschaftungsrationalisierung mit Investitionskrediten in Form von
+unverzinslichen Darlehen unterstützen.
+Art. 53
+Notlagen und Katastrophenfälle
+1
+Der Staatsrat trifft in Zusammenarbeit mit dem Bund die geeigneten
+Massnahmen zur Behebung von Notlagen in der Forstwirtschaft.
+2
+Die Einwohnergemeinden können im Einverständnis mit der Dienststelle in
+Katastrophenfällen und bei Beeinträchtigung oder Gefährdung von Menschen
+oder erheblichen Sachwerten aufgrund von ausserordentlichen Ereignissen
+unverzüglich alle notwendigen Massnahmen treffen. Allfällige erforderliche
+Bewilligungen können nachträglich eingeholt werden.
+3
+Der Kanton kann im Falle einer Naturkatastrophe oder eines Waldbrands die
+Finanzierung der aufgrund der Notlage gebotenen Massnahmen unterstützen.
+Art. 54
 Abgeltung gemeinwirtschaftlicher Aufwendungen
 1
-Werden Wälder durch die Öffentlichkeit übermässig beansprucht und geschädigt, hat der Eigentümer Anrecht auf Beiträge der interessierten Einwohnergemeinden an die notwendigen Massnahmen. Vorbehalten bleibt der
-Rückgriff auf die Verursacher.
-2
 Werden aufgrund der besonderen Funktionen der Wälder als Erholungsraum
-besondere Anlagen oder Massnahmen notwendig oder betriebliche Verbesserungen verunmöglicht, hat der Eigentümer Anspruch auf eine angemessene
-Abgeltung der betreffenden Kosten durch die interessierten Einwohnergemeinden.
-3
+besondere Anlagen oder Massnahmen notwendig oder betriebliche
+Verbesserungen verunmöglicht, haben die interessierten Einwohnergemeinden
+dem Waldeigentümer eine angemessene Abgeltung der betreffenden Kosten
+zu leisten.
+2
 Wird die Bewirtschaftung von Wäldern durch den Bestand von Strassen,
-Eisenbahnen, elektrischen Leitungen oder anderen grösseren Werken verteuert, erschwert oder verunmöglicht, hat der Waldeigentümer Anspruch auf eine
-angemessene Abgeltung durch die Werkeigentümer.
+Eisenbahnen, elektrischen Leitungen oder anderen grösseren Werken
+verteuert, erschwert oder verunmöglicht, hat der Waldeigentümer Anspruch
+auf eine angemessene Entschädigung durch den Werkeigentümer.
 
-6. Kapitel: Spezielle Aufgaben
-Art. 39
-Rodungs- und Aufforstungsplan
-1
-Die Einwohnergemeinden und Regionen bestimmen im Rahmen der Ortsund Regionalplanung in Zusammenarbeit mit dem Forstdienst die längerfristig
-anzustrebenden Änderungen in der Verteilung von Wald und offenem Land.
-2
-Der Staatsrat entscheidet über die Aufnahme dieser Pläne in die kantonale
-Richtplanung.
-Art. 40
-Schützenswerte Lebensräume
-1
-Die für die Erhaltung und Förderung von schützenswerten Lebensräumen
-(Biotope) im Waldgebiet nötigen Anordnungen sollen vom Waldeigentümer
-in Zusammenarbeit mit dem Forst- und Jagddienst im Wirtschaftsplan getroffen werden.
-2
-Der Kanton kann die Schutzmassnahmen unterstützen und seine Unterstützung von einer angemessenen Beteiligung der Einwohnergemeinden abhängig
-machen.
+7. Kapitel:
 
-921.1
+Strafbestimmungen und Verwaltungszwang
 
-- 12 -
-
-Art. 40bis11
-Vorbehalt des Subventionsgesetzes
-Die Bestimmungen des Subventionsgesetzes vom 13. November 1995 sind
-auf alle in diesem Erlass vorgesehenen Subventionen unmittelbar und vollumfänglich anwendbar. Die Bestimmungen des vorliegenden Erlasses bleiben
-nur insoweit anwendbar, als sie den Bestimmungen des Subventionsgesetzes
-nicht entgegenstehen.
-Art. 41
-Lawinen und Steinschlagkataster
-Die Einwohnergemeinden erstellen in Zusammenarbeit mit dem Forstdienst
-und den interessierten Organisationen einen Kataster, in welchem die bekannten Lawinenniedergänge und Steinschlaggebiete aufgezeichnet und beschrieben werden.
-Art. 42
-Gefahrenkarte
-1
-Die Gefahrenkarte bezeichnet, gestützt auf den Lawinen- und Steinschlagkataster, die gefährdeten Gebiete.
-2
-Sie werden im Auftrag der Einwohnergemeinden unter der Aufsicht des
-Forstdienstes ausgearbeitet.
-3
-Die Gefahrenkarten sind von den Einwohnergemeinden und vom Kanton bei
-der Zonenplanung und Bewilligung von Bauten und Anlagen zu berücksichtigen.
-Art. 43
-Ufergehölze und Windschutzstreifen
-1
-Die Eigentümer von Bächen und Flüssen sind gehalten, innert dem Rahmen
-ihrer Möglichkeiten an den Ufern, einen beholzten Rand oder eine Baumpflanzung zu erhalten.
-2
-Der Staatsrat sorgt dafür, dass im Zusammenhang mit öffentlichen Projekten
-und Meliorationen entsprechende Massnahmen getroffen werden für die Erhaltung und Schaffung der Ufergehölze und Windschutzstreifen.
-
-7. Kapitel: Verwaltungszwang und Rechtsschutz
-Art. 44
+Art. 55
 Forstpolizei
 1
-Die Forstpolizei wird vom zuständigen Forstdienst ausgeübt. Die Angehörigen des Forstdienstes, sowie die Wildhüter, Fischereiaufseher und die Organe
-der Gemeindepolizei sind zur Anzeige von Widerhandlungen gegen dieses
-Gesetz verpflichtet.12
+Die Forstpolizei wird durch die Dienststelle und die Revierförster
+gewährleistet. Die Vertreter der Dienststelle, die Revierförster, die Wildhüter,
+die Fischereiaufseher, die kantonale Baupolizei sowie die Organe der
+Gemeindepolizei sind zur Anzeige von Widerhandlungen gegen das
+vorliegende Gesetz und dessen Ausführungsbestimmungen verpflichtet.
 2
-Der Forstdienst kann widerrechtlich gefälltes Holz beschlagnahmen.
-3
-Der Forstdienst verfügt die Einstellung unbewilligter Holzschläge und anderer gegen dieses Gesetz verstossender Arbeiten. Das zuständige Amt kann die
-Unterlassung weiterer Eingriffe oder die Wiederherstellung des gesetzlichen
-Zustandes unter Androhung der in Artikel 292 des Schweizerischen Strafge11
-
-Eingefügt durch Anhang I des Subventionsgesetzes vom 13. Nov. 1995. In Kraft seit
-1. Mai 1996 (GS/VS 1996, 55)
-12
-Fassung gemäss Ziff. II/5 des Gesetzes zur Abänderung des Gesetzes über die Kantonspolizei vom 20. Jan. 1953 und anderer Gesetze zur Entlastung der Kantonspolizei
-von Verwaltungsaufgaben vom 23. Nov. 1995 (GS/VS 1996, 76 und 491)
+In Wahrnehmung ihrer Aufgaben können die forstpolizeilich beauftragten
+Personen von Zuwiderhandelnden verlangen, dass diese sich ausweisen.
 
 921.1
-- 13 setzbuches vorgesehenen Strafen anordnen.
-Art. 45
-Strafbestimmungen
-1
-Wer gegen die Vorschriften dieses Gesetzes und das dazu erlassene Vollziehungsreglement verstösst, wird mit Busse bis Fr. 10 000.– bestraft. Das Vollziehungsreglement bestimmt den Strafrahmen für die wichtigsten Straftatbestände. In leichten Fällen kann eine Verwarnung ausgesprochen werden.
-2
-In schweren Fällen sowie bei Rückfällen kann der Richter Bussen bis zu
-Fr. 100 000.- aussprechen. Das Departement und der Waldeigentümer sind
-berechtigt Strafklage einzureichen.
-3
-Die Verpflichtung zum Schadenersatz und zur Wiederherstellung des gesetzlich vorgeschriebenen Zustandes bleiben vorbehalten.
+- 14 Der Revierförster kann widerrechtlich gefälltes Holz beschlagnahmen.
 4
-Ist die Widerhandlung im Geschäftsbetrieb einer juristischen Person begangen worden, haftet diese für Bussen, Gebühren und Kosten solidarisch.
-Art. 46
-Strafverfahren
-1
-Widerhandlungen gegen dieses Gesetz und der dazugehörigen Reglemente
-werden nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege und das Verwaltungsverfahren vom Departement geahndet.
-2
-Der Vorsteher des Departements kann diese Befugnis ganz oder teilweise an
-den Vorsteher des Kantonsforstamtes delegieren.
+Die Dienststelle oder der Revierförster verfügen die Einstellung
+unbewilligter Holzschläge und anderer gegen das vorliegende Gesetz
+verstossender Arbeiten und Tätigkeiten.
+5
+Zum Vollzug der Verfügungen kann die Hilfe der Kantonspolizei
+beansprucht werden.
 3
-Die Übertretung und die Strafe verjähren gemäss den Bestimmungen des
-Schweizerischen Strafgesetzbuches.
-Art. 47
-Rechtsmittel
-1
-Erstinstanzliche Entscheide aufgrund dieses Gesetzes können innert dreissig
-Tagen durch Beschwerde beim Staatsrat angefochten werden.
-2
-Die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege und das
-Verwaltungsverfahren sind anwendbar.
-Art. 48
-Delegationskompetenzen
-Die zuständigen kantonalen Behörden können die sich aus diesem Gesetz
-ergebenden Entscheidungskompetenzen generell oder fallweise an untergeordnete Instanzen oder an die Gemeinden delegieren. Die Beschwerde an den
-Staatsrat bleibt vorbehalten.
 
-8. Kapitel: Schlussbestimmungen
-Art. 49
-Übergangsbestimmungen
+Art. 56
+Wiederherstellung
 1
-Die Bestimmungen dieses Gesetzes sind auf Verfahren, die bei dessen Inkrafttreten bereits hängig sind, anwendbar, soweit sie für den Betroffenen von
-Vorteil sind.
+Wenn infolge einer widerrechtlichen Handlung oder Unterlassung
+Wiederherstellungsarbeiten notwendig sind, kann die für die Bewilligung
+zuständige Behörde diese verfügen.
 2
-Die Forstreviere gemäss Artikel 6 sollen innert zehn Jahren nach Inkrafttreten des Gesetzes gebildet werden. Nach Ablauf dieser Frist kann der Staatsrat
-die Revierbildung verfügen.
+Vorbehalten bleibt ausdrücklich die Zuständigkeit der Dienststelle für die
+Anordnung der Wiederherstellung von Bauten und Anlagen gemäss den
+Artikeln 21 und 22 des vorliegenden Gesetzes.
+Art. 57
+Ersatzvornahme
+1
+Im Falle der Nichtausführung von gesetzlichen Verpflichtungen innert
+angesetzter Frist ordnet die zuständige Behörde diese an oder ergreift die
+erforderlichen Massnahmen auf Kosten des Pflichtigen.
+2
+Falls eine Behörde ihren Aufgaben nicht nachkommt, ordnet das Department
+diese an oder ergreift die erforderlichen Massnahmen auf Kosten des
+Pflichtigen.
+Art. 58
+Verjährung
+1
+Nach Ablauf von zehn Jahren ab Beendigung der widerrechtlichen Tätigkeit
+kann die Wiederherstellung des rechtmässigen Zustandes nur verlangt werden,
+wenn überwiegende öffentliche Interessen oder spezielle Vorschriften es
+verlangen.
+2
+Nach 30 Jahren verjährt der Anspruch auf Wiederherstellung in jedem Fall.
+Art. 59
+Gesetzliches Grundpfandrecht
+1
+Die Rückzahlung der Kosten, die durch die Ausführung von
+Ersatzmassnahmen für den Grundeigentümer verursacht werden, an die
+zuständige Behörde sowie die Bezahlung der Verwaltungskosten werden
+durch ein gesetzliches Grundpfandrecht garantiert.
+2
+Das Grundpfandrecht entsteht ohne Eintragung, gleichzeitig wie die
+Forderung, die es garantiert. Die Forderung sowie die Zinsen,
+Realisierungskosten und übrigen Kosten sind im ersten Rang in Rangparität
+mit den übrigen öffentlich-rechtlichen gesetzlichen Grundpfandrechten und
+gehen jedem weiteren Grundpfand vor.
+3
+Für die Eintragung des Grundpfandrechts im Grundbuch genügt das
+Begehren der zuständigen Behörde.
+Art. 60
+Strafverfolgung
+1
+Wer gegen die Vorschriften des vorliegenden Gesetzes und dessen
+Ausführungsbestimmungen verstösst, wird mit Busse bis zu 20'000 Franken
+bestraft.
 
 921.1
-
-- 14 -
-
-Art. 50
-Vollzugsvorschriften
-1
-Der Staatsrat erlässt das zum Vollzug dieses Gesetzes erforderliche Ausführungsreglement, das dem Grossen Rat zur Genehmigung zu unterbreiten ist.
+- 15 Die Dienststelle ahndet die im Bundes- oder Kantonsrecht genannten
+Übertretungen. Es gelten die Bestimmungen der Schweizerischen
+Strafprozessordnung
+beziehungsweise
+des
+Gesetzes
+über
+das
+Verwaltungsverfahren und die Verwaltungsrechtspflege. Der Dienststelle
+stehen im Verfahren die Rechte einer Partei zu.
+3
+Die Revierförster können, gemäss dem in der Verordnung festgelegten
+vereinfachten Verfahren, kantonale Übertretungen durch Ordnungsbussen bis
+zu einem Betrag von 500 Franken ahnden. Es wird weder dem Vorleben noch
+den persönlichen Verhältnissen des Zuwiderhandelnden Rechnung getragen.
+Diese Übertretungen werden in der Verordnung aufgeführt.
+4
+Die vom Bundesrecht genannten Vergehen werden von der Dienststelle bei
+den ordentlichen Strafbehörden angezeigt, die in Anwendung der
+Schweizerischen Strafprozessordnung tätig werden. Der Dienststelle stehen
+im Verfahren die Rechte einer Partei zu. Die richterliche Behörde ist
+verpflichtet, der Dienststelle die Polizeirapporte zuzustellen, und ihr den
+Entscheid, den sie auf Anzeige der Dienststelle hin gefällt hat, zu eröffnen.
 2
-Der Staatsrat, das Departement, das Kantonsforstamt und die Gemeinden
-können im Rahmen ihrer gesetzlichen Befugnisse mit den entsprechenden
-Instanzen der benachbarten ausserkantonalen Gebiete Vereinbarungen über
-die Lösung gemeinsamer Aufgaben treffen.
-Art. 51
+
+Art. 61
+Verfahren
+Das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege
+ist anwendbar, sofern das Verfahren nicht durch Bestimmungen des
+Bundesrechts oder des massgeblichen Verfahrens geregelt wird.
+
+8. Kapitel:
+
+Schlussbestimmungen
+
+Art. 62
+Übergangsbestimmungen
+Die Bestimmungen des vorliegenden Gesetzes sind auf Verfahren, die bei
+dessen Inkrafttreten bereits hängig sind, anwendbar, soweit sie für den
+Betroffenen günstiger sind.1
+Art. 63
+Vollzug
+1
+Der Staatsrat erlässt die zum Vollzug des vorliegenden Gesetzes
+erforderlichen Ausführungsbestimmungen.
+2
+Der Staatsrat, das Departement, die Dienststelle und die
+Einwohnergemeinden können im Rahmen ihrer gesetzlichen Befugnisse mit
+den entsprechenden Instanzen der benachbarten ausserkantonalen Gebiete
+Vereinbarungen zur Lösung gemeinsamer Aufgaben eingehen.
+Art. 64
 Aufhebung und Abänderung von Erlassen
 1
-Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
-a) das Forstgesetz vom 11. Mai 1910;
-b) gegenstandslos;
-c) alle weiteren diesem Gesetz widersprechenden Bestimmungen.
+Mit dem Inkrafttreten des vorliegenden Gesetzes werden aufgehoben:
+a) das Forstgesetz vom 1. Februar 1985;
+b) alle weiteren dem vorliegenden Gesetz zuwiderlaufenden Bestimmungen.
 2
-Die geltenden forstlichen Verordnungen, Reglemente und Vereinbarungen
-bleiben, soweit sie diesem Gesetz nicht widersprechen, bis zur formellen Aufhebung in Kraft.
-3
-Der Artikel 177 des Einführungsgesetzes vom 15. Mai 1912 zum Schweizerischen Zivilgesetzbuch wird mit folgendem Absatz ergänzt:
-gegenstandslos
-Art. 52
-Volksabstimmung und Inkrafttreten
+Die geltenden gesetzlichen Bestimmungen sowie die Vereinbarungen
+bleiben, soweit sie dem vorliegenden Gesetz nicht zuwiderlaufen, bis zur
+formellen Aufhebung in Kraft.
+
 1
-Das vorliegende Gesetz wird der Volksabstimmung unterbreitet.
-2
-Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes nach
-dessen Genehmigung durch den Bundesrat.13
-So angenommen in zweiter Lesung, im Grossen Rat zu Sitten, den 1. Februar
-1985.
-Der Präsident des Grossen Rates: R. Gertschen
-Die Schriftführer: P. Amherd, A. Burri
 
-13
+Inkrafttreten am 1.01.2012 gemäss Beschluss des Staatsrates vom 23.12.2011 (Abl. Nr. 38/2011; 52/2011)
 
-Am 3. Feb. 1986 vom Bundesrat mit Vorbehalten genehmigt. Inkrafttreten am 1. Mai
-1986 (GS/VS 1985, 33)
+921.1
+- 16 So angenommen in zweiter Lesung im Grossen Rat in Sitten, den 14.
+September 2011.
+Der Präsident des Grossen Rates: Jean-Albert Ferrez
+Der Chef des Parlamentsdienstes: Claude Bumann
+
+Powered by TCPDF (www.tcpdf.org)
