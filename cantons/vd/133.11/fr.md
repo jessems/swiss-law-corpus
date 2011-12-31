@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "133.11"
 title: "LOI sur la police cantonale"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/4dd0af07-8ed2-46ca-97f4-408204bc273d/html"
+version: "2012-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/23b939a8-e1b2-48a4-ab1b-c3dc9e9b8b54/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21548"
 format: "portal-html"
 ---
@@ -73,15 +73,9 @@ décrète
 
 <sup>7</sup> La police cantonale supprime ou réduit la subvention ou en exige la restitution totale ou partielle aux conditions de l'article 29 de la loi sur les subventions.
 
-###### Art. 2 Rattachement[^6]
+###### Art. 2 …[^6]
 
-<sup>1</sup> La police cantonale est rattachée au Département de la sécurité et de l'environnement (ci-après : le département), dont elle constitue l'un des services.
-
-###### Art. 3 Commandant de la police cantonale[^7]
-
-<sup>1</sup> La police cantonale est dirigée par un commandant assisté d'un état-major.
-
-<sup>2</sup> Le commandant de la police cantonale est chef de la police judiciaire.
+###### Art. 3 …[^7]
 
 ###### Art. 4 Personnel et effectif[^8]
 
@@ -91,19 +85,9 @@ décrète
 
 <sup>3</sup> Il fixe l'effectif du personnel de la police cantonale.
 
-###### Art. 5 Coopération de la police cantonale et des polices municipales[^9] – a) Principe
+###### Art. 5 …[^9]
 
-<sup>1</sup> Chaque fois que les circonstances le commandent, la police cantonale et les polices municipales se prêtent aide réciproque dans leurs activités ordinaires, notamment par la transmission de renseignements.
-
-<sup>2</sup> Les dispositions de la loi sur la police judiciaire sont réservées.
-
-###### Art. 6[^10] – b) Police d'ordre
-
-<sup>1</sup> Les préfets, les syndics et, dans les cas urgents, les autres membres des municipalités peuvent requérir l'aide de la police cantonale lorsque la police municipale n'est pas en mesure, par ses seuls moyens, d'assurer l'ordre ou de le rétablir. Dans cette éventualité, la police cantonale peut aussi intervenir d'office; elle prend contact avec les autorités communales.
-
-<sup>2</sup> Les polices municipales sont également tenues, en cas de besoin, de prêter aide, même en dehors de leur territoire, à la police cantonale quand celle-ci le requiert. Si l'aide est demandée en dehors du territoire communal, la réquisition doit émaner du chef du département.
-
-<sup>3</sup> Lorsque, dans les cas précités, il y a coopération des deux polices dans une même action, la police cantonale assume en règle générale le commandement des opérations.
+###### Art. 6 …[^10]
 
 ###### Art. 7 Assistance prêtée par des tiers
 
@@ -131,9 +115,9 @@ décrète
 
 ###### Art. 10 Conditions spéciales de nomination[^14]
 
-<sup>1</sup> Le Conseil d'Etat fixe les conditions spéciales que les candidats doivent remplir, en plus des conditions générales d'accès aux fonctions publiques cantonales, pour pouvoir être nommés fonctionnaires de police.
+<sup>1</sup> Sous réserve des exigences fixées par la loi d'organisation policière vaudoise[^15] , le Conseil d'Etat fixe les conditions spéciales que les candidats doivent remplir, en plus des conditions générales d'accès aux fonctions, pour pouvoir être nommés fonctionnaires de police.
 
-###### Art. 11 Ecole de police[^15]
+###### Art. 11 Ecole de police[^16]
 
 <sup>1</sup> En règle générale, la formation des fonctionnaires de police s'acquiert au cours d'une période d'instruction suivie avec succès comme aspirant dans une école de police reconnue par le Conseil d'Etat.
 
@@ -151,11 +135,11 @@ décrète
 
 <sup>1</sup> Avant d'entrer en fonctions, les fonctionnaires de police font, devant le chef du département, une promesse solennelle selon la formule suivante:
 
-- «Vous promettez d'être fidèle à la Constitution fédérale et à la Constitution du canton de Vaud[^16] ».
+- «Vous promettez d'être fidèle à la Constitution fédérale et à la Constitution du canton de Vaud[^17] ».
 - «Vous promettez de maintenir et de défendre en toutes occasions et de tout votre pouvoir les droits, la liberté et l'indépendance du pays, de procurer et d'avancer son honneur et profit, comme aussi d'éviter ou d'empêcher ce qui pourrait lui porter perte ou dommage».
 - «Vous promettez de plus d'exercer vos fonctions en toute conscience et de remplir avec zèle, assiduité et fidélité les devoirs qui vous sont imposés, de vous conformer strictement aux lois, de maintenir et d'observer une discipline sévère, d'obéir scrupuleusement et ponctuellement aux ordres de vos chefs; enfin d'observer le secret le plus absolu sur les choses et affaires qui ne se doivent pas révéler».
 
-###### Art. 14 Promotions[^17]
+###### Art. 14 Promotions[^18]
 
 <sup>1</sup> Les promotions des fonctionnaires de police sont gérées selon le système spécifique mis en place au sein de la police cantonale, qui tient compte notamment de l'évaluation, de la formation et de la sélection des candidats. Elles s'effectuent sur la base de critères relatifs à l'expérience, à la compétence, aux prestations et aux responsabilités.
 
@@ -163,7 +147,7 @@ décrète
 
 <sup>3</sup> …
 
-###### Art. 14a Progression salariale[^18]
+###### Art. 14a Progression salariale[^19]
 
 <sup>1</sup> La progression salariale des fonctionnaires de police, en dehors des cas de promotions, est définie par le Conseil d'Etat. Elle n'est pas basée sur des critères susceptibles de générer des dysfonctionnements (tels que concurrence, rétention d'informations) entre fonctionnaires de police ou unités.
 
@@ -171,7 +155,7 @@ décrète
 
 <sup>1</sup> Lorsqu'un fonctionnaire de police a accompli un acte particulier de courage ou de dévouement, il est cité à l'ordre du corps.
 
-###### Art. 16 Obligations en dehors de l'horaire normal de travail[^19]
+###### Art. 16 Obligations en dehors de l'horaire normal de travail[^20]
 
 <sup>1</sup> Les fonctionnaires de police sont astreints, en dehors de l'horaire normal de travail, à des services de piquet et de permanence durant lesquels ils peuvent être requis en tout temps.
 
@@ -181,23 +165,23 @@ décrète
 
 <sup>4</sup> Le Conseil d'Etat fixe de même les indemnités pour le travail de nuit et pour celui du dimanche et des jours fériés.
 
-###### Art. 17 Maladie non professionnelle et frais dentaires[^20]
+###### Art. 17 Maladie non professionnelle et frais dentaires[^21]
 
-<sup>1</sup> Le Conseil d'Etat fixe par voie d'arrêté[^21] la quotité de la participation des fonctionnaires de police à l'assurance-maladie non professionnelle qu'il peut conclure avec une caisse ou une compagnie d'assurance.
+<sup>1</sup> Le Conseil d'Etat fixe par voie d'arrêté[^22] la quotité de la participation des fonctionnaires de police à l'assurance-maladie non professionnelle qu'il peut conclure avec une caisse ou une compagnie d'assurance.
 
 <sup>2</sup> Les prestations peuvent être réduites ou supprimées si la maladie a été causée intentionnellement ou par négligence grave.
 
 <sup>3</sup> Il appartient également au Conseil d'Etat de définir les limites de sa contribution aux frais dentaires des policiers.
 
-###### Art. 18 Transfert[^22]
+###### Art. 18 Transfert[^23]
 
 <sup>1</sup> En cas d'inaptitude physique ou psychique attestée médicalement et lorsque le commandant de la police cantonale ne peut pas transférer le fonctionnaire de police à un autre poste au sein de la police cantonale, le chef du département peut transférer le fonctionnaire de police dans un autre poste de l'administration cantonale vaudoise, avec l'appui du Service du personnel.
 
 <sup>2</sup> Les conditions salariales et sociales demeurent inchangées. Les dispositions de l'article 18d concernant l'invalidité totale et définitive ou le décès s'appliquent pour le surplus.
 
-<sup>3</sup> Pour le surplus, les dispositions de la loi sur le personnel[^23] s'appliquent.
+<sup>3</sup> Pour le surplus, les dispositions de la loi sur le personnel[^24] s'appliquent.
 
-###### Art. 18a Suspension préventive[^24]
+###### Art. 18a Suspension préventive[^25]
 
 <sup>1</sup> En cas d'urgence, le chef du département peut prononcer la suspension préventive d'un officier de police, le commandant de la police cantonale celle des autres fonctionnaires de police.
 
@@ -205,7 +189,7 @@ décrète
 
 <sup>3</sup> La décision de suspension préventive peut être contestée devant le tribunal et dans le délai prévu par la loi sur le personnel. S'il estime la suspension injustifiée, il se prononce sur les éventuelles compensations financières à verser aux collaborateurs.
 
-###### Art. 18b Cessation des rapports de service[^25]
+###### Art. 18b Cessation des rapports de service[^26]
 
 <sup>1</sup> Les rapports de service prennent fin en cas de :
 
@@ -214,17 +198,17 @@ décrète
 - c. invalidité totale et définitive ou décès;
 - d. résiliation.
 
-###### Art. 18c Démission[^26]
+###### Art. 18c Démission[^27]
 
 <sup>1</sup> Pendant la période probatoire, le fonctionnaire de police peut démissionner moyennant un préavis de deux mois pour la fin d'un mois, sous réserve d'un accord différent.
 
 <sup>2</sup> Après la période probatoire, il peut démissionner moyennant un préavis de trois mois pour la fin d'un mois, sous réserve d'un accord différent.
 
-###### Art. 18d Retraite, invalidité totale et définitive ou décès[^27]
+###### Art. 18d Retraite, invalidité totale et définitive ou décès[^28]
 
 <sup>1</sup> En cas de retraite, invalidité totale et définitive ou décès, les dispositions de la loi sur le personnel et de la loi sur la caisse de pensions s'appliquent.
 
-###### Art. 18e Résiliation[^28]
+###### Art. 18e Résiliation[^29]
 
 <sup>1</sup> Pendant la période probatoire, le chef du département peut résilier le contrat moyennant un préavis de deux mois pour la fin d'un mois.
 
@@ -233,17 +217,17 @@ décrète
 - a. violation avérée, grave ou répétée des devoirs de service ou des devoirs légaux;
 - b. inaptitude avérée du collaborateur autre que celle mentionnée à l'article 18, alinéa 1.
 
-###### Art. 18f Violation avérée, grave ou répétée des devoirs de service ou des devoirs légaux[^29]
+###### Art. 18f Violation avérée, grave ou répétée des devoirs de service ou des devoirs légaux[^30]
 
 <sup>1</sup> En cas de violation avérée, grave ou répétée des devoirs de service ou des devoirs légaux, la résiliation intervient moyennant un préavis de trois mois pour la fin d'un mois.
 
 <sup>2</sup> Le chef du département peut également décider du déplacement du collaborateur concerné dans un autre poste de l'administration.
 
-###### Art. 18g Inaptitude avérée du collaborateur[^30]
+###### Art. 18g Inaptitude avérée du collaborateur[^31]
 
 <sup>1</sup> En cas d'inaptitude avérée du collaborateur autre que celle mentionnée à l'article 18, la résiliation intervient moyennant un préavis de quatre mois pour la fin d'un mois. Dans des cas particuliers, le chef du département peut prolonger le délai jusqu'à six mois.
 
-###### Art. 18h Décès[^31]
+###### Art. 18h Décès[^32]
 
 <sup>1</sup> Les frais d'obsèques du fonctionnaire de police décédé en fonction sont payés par l'Etat.
 
@@ -261,7 +245,7 @@ décrète
 
 <sup>2</sup> Si la personne n'est pas en mesure de justifier de son identité ou qu'un contrôle supplémentaire se révèle nécessaire à cet égard, elle peut être conduite dans un poste ou bureau de police pour y être identifiée.
 
-###### Art. 21 Mesures sur la personne[^32]
+###### Art. 21 Mesures sur la personne[^33]
 
 <sup>1</sup> …
 
@@ -277,7 +261,7 @@ décrète
 
 <sup>2</sup> Les dispositions du Code de procédure pénale sont réservées.
 
-###### Art. 23 Accès aux lieux ouverts au public[^33]
+###### Art. 23 Accès aux lieux ouverts au public[^34]
 
 <sup>1</sup> Les fonctionnaires de police ont accès en tout temps, pour les besoins du service, aux lieux, manifestations et établissements ouverts au public.
 
@@ -303,7 +287,7 @@ décrète
 
 <sup>2</sup> Le fonctionnaire de police qui a fait usage de son arme en avise dès que possible ses supérieurs. Il leur adresse un rapport circonstancié à l'intention du commandant de la police cantonale.
 
-###### Art. 26a Protection de la personnalité[^34]
+###### Art. 26a Protection de la personnalité[^35]
 
 <sup>1</sup> Lorsqu'un fonctionnaire de police encourt des risques personnels ou pour sa famille du fait de sa mission, le commandant de la police cantonale prend les dispositions utiles pour protéger la personnalité de l'intéressé.
 
@@ -313,21 +297,21 @@ décrète
 
 # Chapitre IV Résolution des conflits
 
-###### Art. 27 Grève[^35]
+###### Art. 27 Grève[^36]
 
 <sup>1</sup> Les fonctionnaires de police ne peuvent recourir à la grève.
 
 <sup>2</sup> Est considéré comme grève tout débrayage ou arrêt de travail, sous quelque forme que ce soit.
 
-###### Art. 28 Lien entre les associations et le Conseil d'Etat[^36]
+###### Art. 28 Lien entre les associations et le Conseil d'Etat[^37]
 
 <sup>1</sup> Les associations représentant les fonctionnaires de police sont reconnues par le Conseil d'Etat dès le moment où leur taux de représentativité dépasse les 40% du secteur ou de l'entité administrative concernée au sein de la police cantonale.
 
-<sup>2</sup> Si les associations professionnelles reconnues détiennent un taux de représentativité supérieur à 50% dans leur secteur respectif, elles remplacent les commissions du personnel et, à ce titre, sont au bénéfice des droits prévus par la loi sur le personnel de l'Etat de Vaud[^23] .
+<sup>2</sup> Si les associations professionnelles reconnues détiennent un taux de représentativité supérieur à 50% dans leur secteur respectif, elles remplacent les commissions du personnel et, à ce titre, sont au bénéfice des droits prévus par la loi sur le personnel de l'Etat de Vaud[^24] .
 
 <sup>3</sup> Elles sont associées directement et dès le départ à tout projet visant à modifier le statut des fonctionnaires de police assermentés ou ayant une incidence importante sur leurs conditions sociales, salariales ou professionnelles.
 
-###### Art. 29 Négociation et médiation[^37]
+###### Art. 29 Négociation et médiation[^38]
 
 <sup>1</sup> Les conflits collectifs de travail sont réglés par la négociation.
 
@@ -335,9 +319,9 @@ décrète
 
 <sup>3</sup> Un ou plusieurs médiateurs sont désignés, d'un commun accord entre les parties.
 
-###### Art. 30 Arbitrage[^38]
+###### Art. 30 Arbitrage[^39]
 
-<sup>1</sup> En cas d'échec de la médiation, les parties se soumettent à une procédure d'arbitrage, au sens de la loi sur la prévention et le règlement des conflits collectifs[^39] .
+<sup>1</sup> En cas d'échec de la médiation, les parties se soumettent à une procédure d'arbitrage, au sens de la loi sur la prévention et le règlement des conflits collectifs[^40] .
 
 <sup>2</sup> Selon la nature et l'importance du litige, les parties désignent un arbitre unique ou trois arbitres. Dans ce dernier cas, chaque partie désigne un arbitre. Les deux arbitres désignés choisissent un surarbitre.
 
@@ -349,7 +333,7 @@ décrète
 
 <sup>6</sup> Les parties concluent une clause compromissoire réglant notamment les modalités de désignation du ou des arbitres et la procédure d'arbitrage applicable.
 
-###### Art. 31 …[^40]
+###### Art. 31 …[^41]
 
 # Chapitre V Organisation
 
@@ -375,11 +359,11 @@ décrète
 
 <sup>4</sup> La gendarmerie et la police de sûreté détachent dans les services généraux les fonctionnaires de police nécessaires. Ces fonctionnaires restent portés sur les contrôles de leurs corps respectifs.
 
-###### Art. 35 Gendarmerie[^41] – a) Caractère militaire ; uniforme
+###### Art. 35 Gendarmerie[^42] – a) Caractère militaire ; uniforme
 
 <sup>1</sup> Le corps de la gendarmerie est organisé selon des principes militaires.
 
-<sup>2</sup> Sauf instructions contraires, la gendarmerie accomplit son service en uniforme. L'uniforme des polices municipales ne doit pas prêter à confusion avec celui de la gendarmerie. Cette disposition s'applique aussi aux entreprises de police privée.
+<sup>2</sup> Sauf instructions contraires, la gendarmerie accomplit son service en uniforme. L'uniforme des entreprises de sécurité privée ne doit prêter à confusion ni avec celui de la gendarmerie, ni avec celui des assistants de sécurité publique.
 
 ###### Art. 36 b) Attributions
 
@@ -397,7 +381,7 @@ décrète
 - 2. des services spécialisés;
 - 3. des postes répartis dans le canton et chargés de la police générale.
 
-###### Art. 38 d) Loyers des postes[^42]
+###### Art. 38 d) Loyers des postes[^43]
 
 <sup>1</sup> Les loyers des postes sont à la charge de l'Etat.
 
@@ -409,11 +393,7 @@ décrète
 
 <sup>2</sup> Ils reçoivent une indemnité de logement et, lors des transferts, une indemnité de déménagement dont le Conseil d'Etat fixe le montant et les modalités.
 
-###### Art. 40[^43] – f) Services de police locale
-
-<sup>1</sup> A la demande d'une commune, la gendarmerie peut être chargée de tâches de police ressortissant aux autorités municipales.
-
-<sup>2</sup> Le département fixe le montant de l'indemnité due à l'Etat de ce chef.
+###### Art. 40 …[^44]
 
 ###### Art. 41 Police de sûreté – a) Attributions
 
@@ -436,17 +416,17 @@ décrète
 
 <sup>3</sup> La police de sûreté accomplit son service en tenue civile.
 
-# Chapitre VI Dispositions transitoires et finales[^44]
+# Chapitre VI Dispositions transitoires et finales[^45]
 
 ###### Art. 43 Dispositions d'application
 
-<sup>1</sup> Le Conseil d'Etat édicte les dispositions d'application de la présente loi[^21] .
+<sup>1</sup> Le Conseil d'Etat édicte les dispositions d'application de la présente loi[^22] .
 
 ###### Art. 44 Clause abrogatoire
 
 <sup>1</sup> La loi sur l'organisation de la police cantonale du 26 mai 1943, modifiée par la loi du 17 décembre 1946, par la loi du 17 décembre 1947 de coordination de diverses lois vaudoises avec la loi du 9 juin 1947 sur le statut général des fonctions publiques cantonales, par la loi du 12 décembre 1951 sur la Caisse de pensions de l'Etat de Vaud et par les lois du 8 septembre 1954 et du 19 novembre 1956 est abrogée.
 
-###### Art. 44a Disposition transitoire[^45]
+###### Art. 44a Disposition transitoire[^46]
 
 <sup>1</sup> Dans un délai de deux ans à compter de l'entrée en vigueur de l'article 1b, les frais d'intervention de la police cantonale liés à certaines manifestations peuvent faire l'objet d'une exonération décidée par le Conseil d'Etat.
 
@@ -468,39 +448,39 @@ décrète
 [^12]: Historique: Modif. 5 du 21.05.2002 (Modification Art. 9; entrée en vigueur au 01.01.2003)
 [^13]: Historique: Modif. 5 du 21.05.2002 (Introduction Art. 9a; entrée en vigueur au 01.01.2003)
 [^14]: Historique: Modif. 11 du 13.09.2011 (Modification Al. 1; entrée en vigueur au 01.01.2012)
-[^15]: Historique: Modif. 5 du 21.05.2002 (Modification Art. 11; entrée en vigueur au 01.01.2003)
-[^16]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
-[^17]: Historique: Modif. 5 du 21.05.2002 (Modification Al. 1,2; entrée en vigueur au 01.01.2003; Abrogation Al. 3; entrée en vigueur au 01.01.2003)
-[^18]: Historique: Modif. 5 du 21.05.2002 (Introduction Art. 14a; entrée en vigueur au 01.01.2003)
-[^19]: Historique: Modif. 5 du 21.05.2002 (Modification Al. 3; entrée en vigueur au 01.01.2003)
-[^20]: Historique: Modif. 3 du 18.06.1984 (Modification Al. 1,2; entrée en vigueur au 01.01.1985; Abrogation Al. 3; entrée en vigueur au 01.01.1985) / Modif. 4 du 15.12.1992 (Modification Art. 17; entrée en vigueur au 01.01.1993)
-[^21]: Règlement du 30.06.1976 d'application de la loi du 17.11.1975 sur la police cantonale (BLV 133.11.1)
-[^22]: Historique: Modif. 5 du 21.05.2002 (Modification Art. 18; entrée en vigueur au 01.01.2003)
-[^23]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[^24]: Historique: Modif. 5 du 21.05.2002 (Introduction Art. 18a; entrée en vigueur au 01.01.2003)
-[^25]: Historique: Modif. 5 du 21.05.2002 (Introduction Art. 18b; entrée en vigueur au 01.01.2003)
-[^26]: Historique: Modif. 5 du 21.05.2002 (Introduction Art. 18c; entrée en vigueur au 01.01.2003)
-[^27]: Historique: Modif. 5 du 21.05.2002 (Introduction Art. 18d; entrée en vigueur au 01.01.2003) / Modif. 15 du 10.05.2016 (Modification Al. 1; entrée en vigueur au 01.09.2016)
-[^28]: Historique: Modif. 5 du 21.05.2002 (Introduction Art. 18e; entrée en vigueur au 01.01.2003)
-[^29]: Historique: Modif. 5 du 21.05.2002 (Introduction Art. 18f; entrée en vigueur au 01.01.2003)
-[^30]: Historique: Modif. 5 du 21.05.2002 (Introduction Art. 18g; entrée en vigueur au 01.01.2003)
-[^31]: Historique: Modif. 5 du 21.05.2002 (Introduction Art. 18h; entrée en vigueur au 01.01.2003)
-[^32]: Historique: Modif. 9 du 19.05.2009 (Abrogation Al. 1,4; entrée en vigueur au 01.01.2011; Modification Al. 2; entrée en vigueur au 01.01.2011)
-[^33]: Historique: Modif. 9 du 19.05.2009 (Abrogation Al. 2; entrée en vigueur au 01.01.2011)
-[^34]: Historique: Modif. 5 du 21.05.2002 (Introduction Art. 26a; entrée en vigueur au 01.01.2003) / Modif. 7 du 05.04.2005 (Introduction Al. 3; entrée en vigueur au 15.06.2005) / Modif. 9 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011; Abrogation Al. 2,3; entrée en vigueur au 01.01.2011)
-[^35]: Historique: Modif. 5 du 21.05.2002 (Modification Art. 27; entrée en vigueur au 01.01.2003)
-[^36]: Historique: Modif. 5 du 21.05.2002 (Modification Art. 28; entrée en vigueur au 01.01.2003)
-[^37]: Historique: Modif. 5 du 21.05.2002 (Modification Art. 29; entrée en vigueur au 01.01.2003)
-[^38]: Historique: Modif. 5 du 21.05.2002 (Modification Art. 30; entrée en vigueur au 01.01.2003)
-[^39]: Loi du 28.10.2003 sur la prévention et le règlement des conflits collectifs (BLV 821.01)
-[^40]: Historique: Modif. 5 du 21.05.2002 (Abrogation Art. 31; entrée en vigueur au 01.01.2003)
-[^41]: Historique: Modif. 11 du 13.09.2011 (Modification Al. 2; entrée en vigueur au 01.01.2012)
-[^42]: Historique: Modif. 2 du 23.11.1982 (Modification Art. 38; entrée en vigueur au 01.01.1983)
-[^43]: Historique: Modif. 11 du 13.09.2011 (Abrogation Art. 40; entrée en vigueur au 01.01.2012)
-[^44]: Historique: Modif. 8 du 31.03.2009 (Modification ; entrée en vigueur au 01.07.2009)
-[^45]: Historique: Modif. 8 du 31.03.2009 (Introduction Art. 44a; entrée en vigueur au 01.07.2009)
-[^46]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
-[^47]: Loi du 13.09.2011 sur l'organisation policière vaudoise (BLV 133.05)
+[^15]: Loi du 13.09.2011 sur l'organisation policière vaudoise (BLV 133.05)
+[^16]: Historique: Modif. 5 du 21.05.2002 (Modification Art. 11; entrée en vigueur au 01.01.2003)
+[^17]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^18]: Historique: Modif. 5 du 21.05.2002 (Modification Al. 1,2; entrée en vigueur au 01.01.2003; Abrogation Al. 3; entrée en vigueur au 01.01.2003)
+[^19]: Historique: Modif. 5 du 21.05.2002 (Introduction Art. 14a; entrée en vigueur au 01.01.2003)
+[^20]: Historique: Modif. 5 du 21.05.2002 (Modification Al. 3; entrée en vigueur au 01.01.2003)
+[^21]: Historique: Modif. 3 du 18.06.1984 (Modification Al. 1,2; entrée en vigueur au 01.01.1985; Abrogation Al. 3; entrée en vigueur au 01.01.1985) / Modif. 4 du 15.12.1992 (Modification Art. 17; entrée en vigueur au 01.01.1993)
+[^22]: Règlement du 30.06.1976 d'application de la loi du 17.11.1975 sur la police cantonale (BLV 133.11.1)
+[^23]: Historique: Modif. 5 du 21.05.2002 (Modification Art. 18; entrée en vigueur au 01.01.2003)
+[^24]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^25]: Historique: Modif. 5 du 21.05.2002 (Introduction Art. 18a; entrée en vigueur au 01.01.2003)
+[^26]: Historique: Modif. 5 du 21.05.2002 (Introduction Art. 18b; entrée en vigueur au 01.01.2003)
+[^27]: Historique: Modif. 5 du 21.05.2002 (Introduction Art. 18c; entrée en vigueur au 01.01.2003)
+[^28]: Historique: Modif. 5 du 21.05.2002 (Introduction Art. 18d; entrée en vigueur au 01.01.2003) / Modif. 15 du 10.05.2016 (Modification Al. 1; entrée en vigueur au 01.09.2016)
+[^29]: Historique: Modif. 5 du 21.05.2002 (Introduction Art. 18e; entrée en vigueur au 01.01.2003)
+[^30]: Historique: Modif. 5 du 21.05.2002 (Introduction Art. 18f; entrée en vigueur au 01.01.2003)
+[^31]: Historique: Modif. 5 du 21.05.2002 (Introduction Art. 18g; entrée en vigueur au 01.01.2003)
+[^32]: Historique: Modif. 5 du 21.05.2002 (Introduction Art. 18h; entrée en vigueur au 01.01.2003)
+[^33]: Historique: Modif. 9 du 19.05.2009 (Abrogation Al. 1,4; entrée en vigueur au 01.01.2011; Modification Al. 2; entrée en vigueur au 01.01.2011)
+[^34]: Historique: Modif. 9 du 19.05.2009 (Abrogation Al. 2; entrée en vigueur au 01.01.2011)
+[^35]: Historique: Modif. 5 du 21.05.2002 (Introduction Art. 26a; entrée en vigueur au 01.01.2003) / Modif. 7 du 05.04.2005 (Introduction Al. 3; entrée en vigueur au 15.06.2005) / Modif. 9 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011; Abrogation Al. 2,3; entrée en vigueur au 01.01.2011)
+[^36]: Historique: Modif. 5 du 21.05.2002 (Modification Art. 27; entrée en vigueur au 01.01.2003)
+[^37]: Historique: Modif. 5 du 21.05.2002 (Modification Art. 28; entrée en vigueur au 01.01.2003)
+[^38]: Historique: Modif. 5 du 21.05.2002 (Modification Art. 29; entrée en vigueur au 01.01.2003)
+[^39]: Historique: Modif. 5 du 21.05.2002 (Modification Art. 30; entrée en vigueur au 01.01.2003)
+[^40]: Loi du 28.10.2003 sur la prévention et le règlement des conflits collectifs (BLV 821.01)
+[^41]: Historique: Modif. 5 du 21.05.2002 (Abrogation Art. 31; entrée en vigueur au 01.01.2003)
+[^42]: Historique: Modif. 11 du 13.09.2011 (Modification Al. 2; entrée en vigueur au 01.01.2012)
+[^43]: Historique: Modif. 2 du 23.11.1982 (Modification Art. 38; entrée en vigueur au 01.01.1983)
+[^44]: Historique: Modif. 11 du 13.09.2011 (Abrogation Art. 40; entrée en vigueur au 01.01.2012)
+[^45]: Historique: Modif. 8 du 31.03.2009 (Modification ; entrée en vigueur au 01.07.2009)
+[^46]: Historique: Modif. 8 du 31.03.2009 (Introduction Art. 44a; entrée en vigueur au 01.07.2009)
+[^47]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
 [^48]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
 [^49]: Loi du 18.06.2013 sur la Caisse de pensions de l'Etat de Vaud (BLV 172.43)
 [^50]: Code de procédure pénale suisse du 05.10.2007 (RS 312.0)
