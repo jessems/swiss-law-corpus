@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.1"
 title: "Gesetz über den Wald und den Schutz vor Naturereignissen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/26744/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/26748/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5816"
 format: "pdf"
 ---
@@ -57,8 +57,8 @@ Geltungsbereich
 
 1 Dieses Gesetz gilt für alle Wälder des Kantons.
 2 Es ist zudem auf alle Ereignisse anwendbar, die ein Naturereignis im
-
 Sinne der Waldgesetzgebung des Bundes darstellen.
+
 Art. 3
 
 Begriff des Waldes
@@ -133,15 +133,20 @@ Vorstehers des Amtes. Sie gewährleistet die Koordination der Aktivitäten
 innerhalb des Amtes und mit den übrigen betroffenen Bereichen sowie die
 Bereitstellung der erforderlichen Arbeitsinstrumente.
 Art. 9
+
 Forstkreise
+
 1 Das Kantonsgebiet ist in Forstkreise unterteilt, deren Anzahl und Grösse
+
 der Staatsrat festsetzt.
-2 Jeder Forstkreis wird von einer Kreisforstingenieurin oder einem
+Jeder Forstkreis wird von einer Kreisforstingenieurin oder einem
 Kreisforstingenieur geleitet.
 3 Die Kreisforstingenieurin oder der Kreisforstingenieur leitet die
 forstlichen Angelegenheiten des Kreises in Zusammenarbeit mit den
 betroffenen Behörden. Sie oder er kann mit besonderen Aufgaben
 beauftragt werden.
+2
+
 Art. 10
 
 Forstreviere und Revierkörperschaften
@@ -156,18 +161,21 @@ Wald und Schutz vor Naturereignissen – G
 2 Sie werden so abgegrenzt, dass sie rationelle Betriebseinheiten für die
 
 zum Revier gehörenden öffentlichen Wälder bilden.
-3 Die Grenzen der Reviere und der Betriebseinheiten werden in
+Die Grenzen der Reviere und der Betriebseinheiten werden in
 gegenseitigem Einvernehmen zwischen dem Amt und den Eigentümerinnen
 und Eigentümern der betreffenden öffentlichen Wälder festgelegt.
 Gegebenenfalls entscheidet die Direktion.
 4 Jedes Revier wird der Verantwortung einer Revierförsterin oder eines
 Revierförsters unterstellt.
+3
+
 Art. 11
 
 b) Revierkörperschaft
 
 1 Jedes Revier bildet gleichzeitig eine Revierkörperschaft.
 2 Die Eigentümerinnen und Eigentümer der öffentlichen Wälder, die eine
+
 Betriebseinheit bilden, geben sich die geeignete rechtliche Organisation.
 Der Staatsrat erlässt Mindestvorschriften und regelt die Beteiligung des
 Staates an den Kosten der von der Körperschaft wahrgenommenen
@@ -175,7 +183,6 @@ Aufgaben, für die der Kanton aufgrund der Bundesgesetzgebung zuständig
 ist.
 3 Sobald die Revierkörperschaft gegründet ist, unterstützt sie die Integration
 der Eigentümerinnen und Eigentümer von Privatwäldern.
-
 Art. 12
 
 c) Revierförsterin oder Revierförster
@@ -216,10 +223,10 @@ Beseitigung rechtswidriger Zustände
 1 Das Amt verlangt die Beseitigung rechtswidriger Zustände.
 2 Die Direktion kann die Beseitigung von Amtes wegen anordnen.
 3 Die Beseitigungskosten werden durch ein im Grundbuch eingetragenes
-gesetzliches Grundpfandrecht gesichert, das allen bereits eingetragenen
-Pfandrechten vorgeht. Die Grundpfandgläubiger und -gläubigerinnen
-werden vorgängig informiert.
 
+gesetzliches Grundpfandrecht gesichert (Art. 324 EGZGB). Die
+Grundpfandgläubiger und -gläubigerinnen werden durch die Direktion
+vorgängig informiert.
 Art. 16
 ...
 
@@ -279,8 +286,11 @@ Das Ausführungsreglement regelt die Bezugsmodalitäten und die
 Verwendung der Ersatzabgabe nach Artikel 8 des Bundesgesetzes über den
 Wald.
 Art. 20
+
 d) Mehrwertabgabe
+
 1 Entsteht durch eine Rodungsbewilligung ein erheblicher Vorteil, so muss
+
 ein angemessener Ausgleich in der Form einer Mehrwertabgabe entrichtet
 werden. Das Amt erhebt die Abgabe.
 2 Diese Abgabe entspricht 50 % des durch die Rodung entstandenen
@@ -329,8 +339,11 @@ a) forstlicher Natur
 die Nutzung des Waldes erforderlich sind.
 2 Sie unterstehen der Zustimmung des Amtes.
 Art. 25
+
 b) nichtforstlicher Natur
+
 1 Eine Ausnahmebewilligung für den Bau von nichtforstlichen Kleinbauten
+
 und -anlagen im Wald im Sinne von Artikel 24 des Bundesgesetzes über
 die Raumplanung kann nur mit der Zustimmung des Amtes erteilt werden.
 2 Die Bestimmungen des kantonalen Raumplanungs- und Baugesetzes und
@@ -412,7 +425,9 @@ Feuer im Wald
 1 Wenn es die Walderhaltung erfordert, kann das Amt jegliches Feuer im
 
 Wald oder in bestimmten Waldgebieten verbieten.
+
 2 Wenn ein sachlicher Grund vorliegt, können die Eigentümerinnen und
+
 Eigentümer jegliches Feuer in ihrem Wald verbieten.
 
 8
@@ -456,10 +471,10 @@ des Waldes in den Gewässereinzugsgebieten sowie für den forstlichen
 Bachverbau.
 2 Bei Naturereignissen streckt der Staat die für erste Sofortmassnahmen
 erforderlichen finanziellen Mittel vor.
-Art. 37
 
+Art. 37
 Vorbeugende Massnahmen
-Politik zur Bekämpfung der Naturgefahren fest. Er
+1 Der Staat legt die Politik zur Bekämpfung der Naturgefahren fest. Er
 gewährleistet die Koordination der einschlägigen Massnahmen. Er verfügt
 zu diesem Zweck über die Naturgefahrenkommission.
 2 Das Amt beteiligt sich am Vollzug dieser Massnahmen. Es erstellt und
@@ -468,8 +483,6 @@ Gefahrenkarten nach geografischen Kriterien, insbesondere nach
 Gewässereinzugsgebieten mit.
 3 Der kantonale Richtplan im Bereich der Raumplanung setzt die
 Grundsätze sowie die passiven vorbeugenden Massnahmen und die
-1 Der Staat legt die
-
 9
 
 Wald und Schutz vor Naturereignissen – G
@@ -504,9 +517,11 @@ Privatwald
 1 Die Bewirtschaftung des Privatwaldes ist Sache der Eigentümerinnen und
 
 Eigentümer.
-2 Der Staat überwacht die Bewirtschaftung des Privatwaldes. Er sorgt
+Der Staat überwacht die Bewirtschaftung des Privatwaldes. Er sorgt
 insbesondere für die Wahrung der Waldfunktionen und unterstützt die
 Eigentümerinnen und Eigentümer gemäss diesem Gesetz.
+2
+
 Art. 40
 Öffentlicher Wald
 Das Amt überwacht die öffentlichen Wälder in technischer Hinsicht.
@@ -537,13 +552,15 @@ Waldreservate
 1 Der Staat kann Waldreservate ausscheiden. Zu diesem Zweck arbeitet er
 
 mit den betroffenen Waldeigentümerinnen und -eigentümern zusammen.
-2 Die Waldreservate haben den Zweck, die Erhaltung der Artenvielfalt,
+Waldreservate haben den Zweck, die Erhaltung der Artenvielfalt,
 insbesondere der seltenen Pflanzengesellschaften und der bedrohten
 Pflanzen- und Tierarten, zu gewährleisten, die besonderen
 Bewirtschaftungsformen zu erhalten und das charakteristische
 Landschaftsbild zu schonen.
 3 Der Staatsrat scheidet die Waldreservate auf Antrag des Amtes aus und
 ergreift die erforderlichen Schutzmassnahmen.
+2 Die
+
 Art. 43
 Fällen von Bäumen im Wald
 1 Die privaten Eigentümerinnen und Eigentümer brauchen für ihren
@@ -626,8 +643,9 @@ Waldflächen besonderer Art, die Koordination der Projekte, die Interessen
 und die Beilegung von Streitigkeiten.
 Art. 49
 b) Erstellung
-1 Der Entwurf des regionalen Waldentwicklungsplans wird vom Amt
+Der Entwurf des regionalen Waldentwicklungsplans wird vom Amt
 erstellt.
+1
 
 12
 
@@ -658,10 +676,14 @@ regionalen Waldentwicklungsplans und unterbreitet ihn, sofern wesentliche
 Änderungen vorgenommen wurden, den Gemeinderäten, die zuhanden des
 Staatsrates Stellung nehmen.
 Art. 51
+
 d) Genehmigung und Wirkung
+
 1 Der Staatsrat genehmigt den regionalen Waldentwicklungsplan.
 2 Der Waldentwicklungsplan ist für die Kantons- und Gemeindebehörden
+
 verbindlich.
+
 Art. 52
 e) Änderung
 Der regionale Waldentwicklungsplan wird angepasst, sobald es die
@@ -691,7 +713,6 @@ Wald und Schutz vor Naturereignissen – G
 
 Erstellung eines Betriebsplans ersuchen.
 4 Der Entwurf des Betriebsplans wird vom Amt und von der Eigentümerin
-
 oder vom Eigentümer erstellt. Wird die Zusammenarbeit verweigert, so
 erstellt das Amt den Plan allein.
 Art. 55
@@ -714,7 +735,7 @@ wird mindestens alle 25 Jahre überprüft.
 Verhütung und Behebung von Waldschäden
 Art. 58
 Massnahmen und Aufsicht
-1 Das Amt ergreift die in der Bundesgesetzgebung vorgesehenen
+Das Amt ergreift die in der Bundesgesetzgebung vorgesehenen
 Massnahmen zur Verhütung und Behebung von Waldschäden. Werden die
 Massnahmen nicht ausgeführt, so kann es die Ausführung von Amtes
 wegen anordnen.
@@ -725,6 +746,7 @@ Organismen wie Schädlingen oder Krankheiten.
 Massnahmen treffen, um die Ausbreitung schädlicher Organismen zu
 verhindern, sofern die Erhaltung und die Stabilität der Waldbestände
 gefährdet sind.
+1
 
 14
 
@@ -1035,7 +1057,9 @@ Budgetrahmen
 1 Für die im Auftrag festgesetzten Leistungen kann dem Amt ein Beitrag in
 
 Form eines Budgetrahmens zur Verfügung gestellt werden.
+
 2 Der durch die Bewirtschaftung des Staatswaldes entstandene Ertrags- und
+
 Aufwandüberschuss wird in die neue Rechnung übertragen.
 Art. 74
 
@@ -1070,7 +1094,9 @@ d) Wälder von grossem ökologischem Wert zu schützen.
 8. KAPITEL
 Rechtsmittel
 Art. 76
-1 Die aufgrund dieses Gesetzes getroffenen Entscheide können mit
+1
+
+Die aufgrund dieses Gesetzes getroffenen Entscheide können mit
 Beschwerde im Sinne des Gesetzes über die Verwaltungsrechtspflege
 angefochten werden.
 2 Die in Anwendung der Artikel 28 Abs. 1, 31, 32 Abs. 1 und 45 dieses
@@ -1078,7 +1104,6 @@ Gesetzes getroffenen Entscheide des Amtes können mit Beschwerde an das
 Kantonsgericht angefochten werden.
 3 Die Direktion ist befugt, gegen Entscheide der Oberamtspersonen und der
 Gemeinden bezüglich Wälder und des Schutzes vor Naturereignissen, die in
-
 21
 
 Wald und Schutz vor Naturereignissen – G
@@ -1239,7 +1264,6 @@ Art. 90
 f) Strassengesetz
 Das Strassengesetz vom 15. Dezember 1967 (SGF 741.1) wird wie folgt
 geändert:
-
 24
 
 Wald und Schutz vor Naturereignissen – G
@@ -1272,5 +1296,7 @@ Genehmigung
 Die Artikel 26, 31, 39, 40, 41 Abs. 1 und 2 und 46 bis 57 sind vom
 Eidgenössischen Departement für Umwelt, Verkehr, Energie und
 Kommunikation am 13.7.1999 genehmigt worden.
+Die Änderung vom 8.9.2011 ist vom Eidgenössischen Justiz- und
+Polizeidepartement am 21.12.2011 genehmigt worden.
 
 25
