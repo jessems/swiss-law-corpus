@@ -4,8 +4,8 @@ sr: "531.215.17"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/208"
 title: "Ordonnance du 25 avril 2001 sur le stockage obligatoire de céréales, de céréales spéciales, ainsi que d'aliments riches en énergie et en protéines à l'affouragement (Ordonnance sur le stockage obligatoire de céréales)"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/208/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-208-20070501-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/208/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-208-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur le stockage obligatoire de céréales,
 de céréales spéciales, ainsi que d’aliments riches
 en énergie et en protéines destinés à l’affouragement
 (Ordonnance sur le stockage obligatoire de céréales)
-du 25 avril 2001 (Etat le 1er mai 2007)
+du 25 avril 2001 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 8, 52, 53, 55 et 57 de la loi du 8 octobre 1982
@@ -56,10 +56,10 @@ RO 2001 1451
 RS 531
 2
 Nouvelle teneur selon le ch. 7 de l’annexe à l’O du 2 juillet 2003 sur les préparatifs en
-matière d’approvisionnement économique du pays (RS 531.12).
+matière d’approvisionnement économique du pays (RO 2003 2167).
 3
 Nouvelle teneur selon le ch. 12 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 
 1
 
@@ -116,9 +116,9 @@ mesure où elles sont mises en circulation en Suisse.5
 2
 
 Nouvelle teneur selon le ch. 7 de l’annexe à l’O du 2 juillet 2003 sur les préparatifs en
-matière d’approvisionnement économique du pays (RS 531.12).
+matière d’approvisionnement économique du pays (RO 2003 2167).
 Nouvelle teneur selon le ch. 12 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 
 Stockage obligatoire de céréales
 
@@ -189,7 +189,7 @@ b.
 le volume et la qualité des réserves obligatoires ainsi que les éléments permettant de calculer l’ampleur des réserves obligatoires de chaque propriétaire.
 
 Nouvelle teneur selon le ch. 7 de l’annexe à l’O du 2 juillet 2003 sur les préparatifs en
-matière d’approvisionnement économique du pays (RS 531.12).
+matière d’approvisionnement économique du pays (RO 2003 2167).
 
 3
 
@@ -254,16 +254,16 @@ La présente ordonnance entre en vigueur le 1er juillet 2001.
 4
 
 Nouvelle teneur selon le ch. 7 de l’annexe à l’O du 2 juillet 2003 sur les préparatifs en
-matière d’approvisionnement économique du pays (RS 531.12).
+matière d’approvisionnement économique du pays (RO 2003 2167).
 [RO 1983 994, 1987 2333, 1995 1805, 1996 3284, 1997 2496, 1999 314 art. 2 1707]
 Nouvelle teneur selon le ch. 7 de l’annexe à l’O du 2 juillet 2003 sur les préparatifs en
-matière d’approvisionnement économique du pays (RS 531.12).
+matière d’approvisionnement économique du pays (RO 2003 2167).
 
 Stockage obligatoire de céréales
 
 531.215.17
 Annexe 110
-(art. 1, al. 1)
+(art. 1)
 
 Liste de marchandises
 1. Céréales
@@ -272,17 +272,18 @@ douanier11
 
 1001.
 
-1032
-9032
+1921
+9921
 
-1002. 0032
-1007. 0021
+1002. 9021
+1007. 9021
 1008.
 
-1021
-2021
-9022
-9051
+2921
+4021
+5021
+6031
+9023
 
 Froment (blé) et méteil:
 – froment (blé) dur, pour l’alimentation humaine, importé dans les limites du
@@ -294,14 +295,16 @@ tarifaire (c. no 27)12
 Sorgho à grains, pour l’alimentation humaine, importé dans les limites
 du contingent tarifaire (c. no 27)12
 Sarrasin, millet, triticale et autres céréales:
-– Sarrasin, pour l’alimentation humaine, importé dans les limites
-du contingent tarifaire (c. no 27)12
-– Millet, pour l’alimentation humaine, importé dans les limites du contingent
-tarifaire (c. no 27)12
-– Triticale, pour l’alimentation humaine, importée dans les limites du
-contingent tarifaire (c. no 27)12
-– Autres céréales, pour l’alimentation humaine, importées dans les limites du
-contingent tarifaire (c. no 27)13
+– millet, pour l’alimentation humaine, importé dans les limites du contingent
+tarifaire (c. no 27)
+– fonio (Digitaria spp.), pour l’alimentation humaine, importé dans les limites
+du contingent tarifaire (c. no 27)
+– quinoa (Chenopodium quinoa), pour l’alimentation humaine, importé dans
+les limites du contingent tarifaire (c. no 27)
+– triticale, pour l’alimentation humaine, importé dans les limites du contingent
+tarifaire (c. no 27)
+– autres céréales, pour l’alimentation humaine, importées dans les limites
+du contingent tarifaire (c. no 27)
 
 2. ...
 
@@ -313,13 +316,13 @@ contingent tarifaire (c. no 27)13
 
 Mise à jour selon le ch. 4 de l’annexe à l’O du 3 juillet 2001 (RO 2001 2091), le ch. I
 des O du DFE du 21 janv. 2004 (RO 2004 639), du 5 juillet 2004 (RO 2004 3865),
-le ch. 3 de l’annexe à l’O du 22 déc. 2004 sur la modification du tarif des douanes annexé
-à la loi sur le tarif des douanes ainsi que d’autres actes législatifs en relation avec l’accord
-du 26 octobre 2004 entre la Suisse et la CE sur les produits agricoles transformés,
-(RO 2005 503), le ch. 7 de l’annexe à l’O du 1er mars 2006 modifiant les annexes de la loi
-sur le tarif des douanes et d’autres actes législatifs en relation avec la suppression de la
-dénaturation de blé panifiable (RO 2006 867) et le ch. II 2 de l’annexe 4 à l’O du
-28 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2995).
+le ch. 3 de l’annexe à l’O du 22 déc. 2004 (Actes législatifs en relation avec l’accord du
+26 octobre 2004 entre la Suisse et la CE sur les produits agricoles transformés;
+RO 2005 503), le ch. 7 de l’annexe à l’O du 1er mars 2006 (Actes législatifs en relation
+avec la suppression de la dénaturation de blé panifiable; RO 2006 867), le ch. II 2 de
+l’annexe 4 à l’O du 28 juin 2006 (RO 2006 2995), le ch. 4 de l’annexe 3 à l’O du 22 juin
+2011 modifiant le tarif des douanes (RO 2011 3331) et le ch. I al. 2 de l’O du 26 oct. 2011
+(Céréales fourragères), en vigueur depuis le 1er janv. 2012 (RO 2011 5249).
 RS 632.10 annexe
 C. no 26 contingent pour froment (blé) dur 110 000 t max./année
 C. no 27 contingent pour froment (blé) tendre 70 000 t max./année
@@ -342,7 +345,7 @@ douanier
 9911
 9919
 0708. 9010
-0709. 9091
+0709. 9991
 0712. 9070
 0713.
 1011
@@ -356,14 +359,17 @@ douanier
 3291
 3311
 3391
+3411
+3491
+3511
+3591
 3911
 3991
 4011
 4091
 5012
 5091
-9011
-9091
+6011
 
 6
 
@@ -400,6 +406,13 @@ Wilczek:
 – – haricots communs (Phaseolus vulgaris):
 – – – en grains entiers, non travaillés, pour l’alimentation des animaux
 – – – autres pour l’alimentation des animaux
+– – pois Bambara (pois de terre) (Vigna subterranea ou Voandzeia
+subterranea):
+– – – en grains entiers, non travaillés, pour l’alimentation des animaux
+– – – autres, pour l’alimentation des animaux
+– – dolique à oeil noir (pois du Brésil, Niébé) (Vigna unguiculata):
+– – – en grains entiers, non travaillés, pour l’alimentation des animaux
+– – – autres, pour l’alimentation des animaux
 – – autres:
 – – – en grains entiers, non travaillés, pour l’alimentation des animaux
 – – – autres pour l’alimentation des animaux
@@ -410,9 +423,8 @@ Wilczek:
 Vicia faba var. minor):
 – – en grains entiers, non travaillés, pour l’alimentation des animaux
 – – autres pour l’alimentation des animaux
-– autres:
+– pois d’Ambrevade ou pois d’Angole (Cajanus cajan):
 – – en grains entiers, non travaillés, pour l’alimentation des animaux
-– – autres pour l’alimentation des animaux
 
 Stockage obligatoire de céréales
 
@@ -421,11 +433,17 @@ Stockage obligatoire de céréales
 Numéro du tarif Description de la marchandise
 douanier
 
+6091
+9021
+9081
 0714.
 
 1010
 2010
-9010
+3010
+4010
+5010
+9020
 0802.
 2110
 2120
@@ -445,21 +463,23 @@ douanier
 
 5092
 0901. 9011
-1001. 1060
-9060
-1002. 0060
-1003.
-0030
-0070
-1004. 0040
-1005. 9030
+1001.
+1931
+1939
 
+– – autres, pour l’alimentation des animaux
+– autres:
+– – en grains entiers, non travaillés, pour l’alimentation des animaux
+– – autres pour l’alimentation des animaux
 Racines de manioc, d’arrow-root ou de salep, topinambours, patates douces et
 racines et tubercules similaires à haute teneur en fécule ou en inuline, frais,
 réfrigérés, congelés ou séchés, même débités en morceaux ou agglomérés sous
 forme de pellets; moelle de sagoutier:
 – racines de manioc pour l’alimentation des animaux
 – patates douces pour l’alimentation des animaux
+– ignames (Dioscorea spp.), pour l’alimentation des animaux
+– colocases (Colocasia spp.), pour l’alimentation des animaux
+– yautias (Xanthosoma spp.), pour l’alimentation des animaux
 – autres pour l’alimentation des animaux
 Autres fruits à coques, frais ou secs, même sans leurs coques ou décortiqués:
 – noisettes (Corylus spp.):
@@ -497,15 +517,9 @@ en poids n’excédant pas, en totalité, 20 % d’abricots et/ou de fruits
 – – – – contenant des fruits des nos 0813.4081 au 0813.4099,
 pour l’alimentation des animaux
 Coques et pellicules de café, pour l’alimentation des animaux
-– froment (blé) dur, pour l’alimentation des animaux
-– froment (blé) tendre (y compris l’épeautre) et méteil, pour l’alimentation
-des animaux
-– Seigle, pour l’alimentation des animaux
-Orge:
-– prémaltée ou pour la fabrication d’orge prémaltée
-– autre, pour l’alimentation des animaux
-Avoine, pour l’alimentation des animaux
-Maïs, pour l’alimentation des animaux
+– blé dur, pour l’alimentation des animaux
+– – contenant d’autres céréales du chapitre 10
+– – autre
 
 7
 
@@ -516,28 +530,126 @@ Défense économique
 Numéro du tarif Description de la marchandise
 douanier
 
+9931
+9939
+1002.
+1003.
+
+9031
+9039
+9020
+9051
+9059
+
+1004.
+1005.
+
+9031
+9039
+9031
+9039
+
 1006.
+1021
+1029
+2021
+2029
+3021
+3029
+4021
+4029
+1007.
 
-1020
-2020
-3020
+9031
+9039
 
-4020
-1007. 0030
 1008.
-1030
-2030
-3030
-9033
-9061
+1031
+1039
+2931
+2939
+3031
+3039
+4031
+4039
+5031
+5039
+6041
+6049
+
+8
+
+– blé tendre (y compris épeautre) et méteil , pour l’alimentation des animaux
+– – contenant d’autres céréales du chapitre 10
+– – autres
+Seigle, pour l’alimentation des animaux
+– contenant d’autres céréales du chapitre 10
+– autre
+Orge:
+– prémaltée ou pour la fabrication d’orge prémaltée
+– – autres, pour l’alimentation des animaux
+– – – contenant d’autres céréales du chapitre 10
+– – – autre
+Avoine, pour l’alimentation des animaux
+– contenant d’autres céréales du chapitre 10
+– autre
+Maïs, pour l’alimentation des animaux
+– contenant d’autres céréales du chapitre 10
+– autre
+Riz:
+– – riz en paille (riz paddy), pour l’alimentation des animaux
+– – – contenant d’autres céréales du chapitre 10
+– – – autre
+– riz décortiqué (riz cargo ou riz brun), pour l’alimentation des animaux
+– – contenant d’autres céréales du chapitre 10
+– – autre
+– riz semi-blanchi ou blanchi, même poli ou glacé, pour l’alimentation
+des animaux
+– – contenant d’autres céréales du chapitre 10
+– – autre
+– riz en brisures, pour l’alimentation des animaux
+– – contenant d’autres céréales du chapitre 10
+– – autre
+Sorgho à grains, pour l’alimentation des animaux
+– contenant d’autres céréales du chapitre 10
+– autre
+Sarrasin, millet et alpiste; autres céréales:
+– sarrasin, pour l’alimentation des animaux
+– – contenant d’autres céréales du chapitre 10
+– – autre
+– millet, pour l’alimentation des animaux
+– – contenant d’autres céréales du chapitre 10
+– – autre
+– alpiste, pour l’alimentation des animaux
+– – contenant d’autres céréales du chapitre 10
+– – autre
+– fonio (Digitaria spp.), pour l’alimentation des animaux
+– – contenant d’autres céréales du chapitre 10
+– – autre
+– quinoa (Chenopodium quinoa), pour l’alimentation des animaux
+– – contenant d’autres céréales du chapitre 10
+– – autre
+– triticale, pour l’alimentation des animaux
+– – contenant d’autres céréales du chapitre 10
+– – autre
+
+Stockage obligatoire de céréales
+
+531.215.17
+
+Numéro du tarif Description de la marchandise
+douanier
+
+9035
+9037
 1101.
 
 0051
 0059
 
 1102.
-1051
-1059
+9045
+9046
 2020
 9013
 9052
@@ -559,23 +671,16 @@ douanier
 1912
 1922
 1993
+2230
+2320
+2912
+2923
+2933
+2993
 
-8
-
-Riz:
-– riz en paille (riz paddy), pour l’alimentation des animaux
-– riz décortiqué (riz cargo ou riz brun), pour l’alimentation des animaux
-– riz semi-blanchi ou blanchi, même poli ou glacé, pour l’alimentation
-des animaux
-– riz en brisures, pour l’alimentation des animaux
-Sorgho à grains, pour l’alimentation des animaux
-Sarrasin, millet et alpiste; autres céréales:
-– sarrasin, pour l’alimentation des animaux
-– millet, pour l’alimentation des animaux
-– alpiste, pour l’alimentation des animaux
-– autres céréales:
-– – triticale, pour l’alimentation des animaux
-– – autres, pour l’alimentation des animaux
+– autres céréales , pour l’alimentation des animaux
+– – contenant d’autres céréales du chapitre 10
+– – autres
 Farines de froment (blé) ou de méteil:
 – farines de gonflement, pour l’alimentation des animaux
 – autres farines, pour l’alimentation des animaux
@@ -585,7 +690,6 @@ Farines de céréales autres que de froment (blé) ou de méteil:
 – – autres, pour l’alimentation des animaux
 – farine de maïs:
 – – pour l’alimentation des animaux
-– – farine de riz:
 – autres:
 – – de triticale, pour l’alimentation des animaux
 – – de riz, pour l’alimentation des animaux
@@ -616,20 +720,27 @@ céréales, entiers, aplatis, en flocons ou moulus:
 des animaux
 – – – d’orge, pour l’alimentation des animaux
 – – – d’autres céréales, pour l’alimentation des animaux
+– autres grains travaillés (mondés, perlés, tranchés ou concassés, p. ex.):
+– – d’avoine, pour l’alimentation des animaux
+– – de maïs, pour l’alimentation des animaux
+– – d’autres céréales:
+– – – de froment (blé), de seigle, de méteil ou de triticale, pour l’alimentation
+des animaux
+– – – de millet, pour l’alimentation des animaux
+– – – d’orge, pour l’alimentation des animaux
+– – – d’autres céréales, pour l’alimentation des animaux
+– germes de céréales, entiers, aplatis, en flocons ou moulus:
+– – pour la fabrication de graisses ou huiles pour l’alimentation humaine ou
+pour usages techniques:
 
-Stockage obligatoire de céréales
+9
 
 531.215.17
 
+Défense économique
+
 Numéro du tarif Description de la marchandise
 douanier
-
-2230
-2320
-2912
-2923
-2933
-2993
 
 3011
 3012
@@ -660,19 +771,19 @@ douanier
 1912
 1992
 2020
+1201.
 
-– autres grains travaillés (mondés, perlés, tranchés ou concassés, p. ex.):
-– – d’avoine, pour l’alimentation des animaux
-– – de maïs, pour l’alimentation des animaux
-– – d’autres céréales:
-– – – de froment (blé), de seigle, de méteil ou de triticale, pour l’alimentation
-des animaux
-– – – de millet, pour l’alimentation des animaux
-– – – d’orge, pour l’alimentation des animaux
-– – – d’autres céréales, pour l’alimentation des animaux
-– germes de céréales, entiers, aplatis, en flocons ou moulus:
-– – pour la fabrication de graisses ou huiles pour l’alimentation humaine ou
-pour usages techniques:
+9010
+9021
+9023
+9024
+9026
+9027
+
+1202.
+
+10
+
 – – – germes de maïs:
 – – – – pour entreprises d’extraction
 – – – – pour entreprises de pressage
@@ -713,38 +824,38 @@ Amidons et fécules; inuline:
 – – amidon du riz, pour l’alimentation des animaux
 – – autres, pour l’alimentation des animaux
 – inuline, pour l’alimentation des animaux
+Fèves de soja, même concassées:
+– pour l’alimentation des animaux, à des fins autres que la fabrication d’huile
+– pour la fabrication d’huile:
+– – pour l’alimentation des animaux
+– – pour la fabrication d’huile comestible:
+– – – par extraction
+– – – par pressage
+– – autres:
+– – – par extraction
+– – – par pressage
+Arachides non grillées ni autrement cuites, même décortiquées ou concassées:
+– en coques:
 
-9
+Stockage obligatoire de céréales
 
 531.215.17
-
-Défense économique
 
 Numéro du tarif Description de la marchandise
 douanier
 
-1201.
-
-0010
-0021
-0023
-0024
-0026
-0027
-
-1202.
-1010
-1021
-1023
-1024
-1026
-1027
-2010
-2021
-2023
-2024
-2026
-2027
+4110
+4121
+4123
+4124
+4126
+4127
+4210
+4221
+4223
+4224
+4226
+4227
 1203.
 
 0010
@@ -763,20 +874,14 @@ douanier
 0026
 0027
 
-10
+1205.
+1010
+1021
+1023
+1024
+1026
+1027
 
-Fèves de soja, même concassées:
-– pour l’alimentation des animaux, à des fins autres que la fabrication d’huile
-– pour la fabrication d’huile:
-– – pour l’alimentation des animaux
-– – pour la fabrication d’huile comestible:
-– – – par extraction
-– – – par pressage
-– – autres:
-– – – par extraction
-– – – par pressage
-Arachides non grillées ni autrement cuites, même décortiquées ou concassées:
-– en coques:
 – – pour l’alimentation des animaux, à des fins autres que la fabrication
 d’huile
 – – pour la fabrication d’huile:
@@ -818,21 +923,29 @@ Graines de lin, même concassées:
 – – autres:
 – – – par extraction
 – – – par pressage
+Graines de navette ou de colza, même concassées:
+– graines de navette ou de colza à faible teneur en acide érucique
+– – graines de navette:
+– – – pour l’alimentation des animaux, autres que celles pour la fabrication
+d’huile
+– – – pour la fabrication d’huile:
+– – – – pour l’alimentation des animaux
+– – – – pour la fabrication d’huile comestible:
+– – – – – par extraction
+– – – – – par pressage
+– – – – autres:
+– – – – – par extraction
+– – – – – par pressage
 
-Stockage obligatoire de céréales
+11
 
 531.215.17
+
+Défense économique
 
 Numéro du tarif Description de la marchandise
 douanier
 
-1205.
-1010
-1021
-1023
-1024
-1026
-1027
 1040
 1051
 1053
@@ -856,20 +969,17 @@ douanier
 0021
 0023
 0024
+0026
+0027
+0040
+0041
+0053
+0054
+0056
+0057
 
-Graines de navette ou de colza, même concassées:
-– graines de navette ou de colza à faible teneur en acide érucique
-– – graines de navette:
-– – – pour l’alimentation des animaux, autres que celles pour la fabrication
-d’huile
-– – – pour la fabrication d’huile:
-– – – – pour l’alimentation des animaux
-– – – – pour la fabrication d’huile comestible:
-– – – – – par extraction
-– – – – – par pressage
-– – – – autres:
-– – – – – par extraction
-– – – – – par pressage
+12
+
 – – graines de colza:
 – – – pour l’alimentation des animaux, autres que celles pour la fabrication
 d’huile
@@ -912,52 +1022,6 @@ Graines de tournesol, même concassées:
 – – – pour la fabrication d’huile comestible:
 – – – – par extraction
 – – – – par pressage
-
-11
-
-531.215.17
-
-Défense économique
-
-Numéro du tarif Description de la marchandise
-douanier
-
-0026
-0027
-0040
-0041
-0053
-0054
-0056
-0057
-1207.
-2010
-2021
-2023
-2024
-2026
-2027
-4010
-4021
-4023
-4024
-4026
-4027
-5010
-5021
-5023
-5024
-5026
-5027
-9111
-9113
-9114
-9115
-9116
-9117
-
-12
-
 – – – autres:
 – – – – par extraction
 – – – – par pressage
@@ -971,9 +1035,72 @@ douanier
 – – – autres:
 – – – – par extraction
 – – – – par pressage
+
+Stockage obligatoire de céréales
+
+531.215.17
+
+Numéro du tarif Description de la marchandise
+douanier
+
+1207.
+1010
+1021
+1023
+1024
+1026
+1027
+2910
+2921
+2923
+2924
+2926
+2927
+3010
+3021
+3023
+3024
+3026
+3027
+4010
+4021
+4023
+4024
+4026
+4027
+5010
+5021
+5023
+5024
+5026
+5027
+
 Autres graines et fruits oléagineux, même concassés:
+– noix et amandes de palmiste:
+– – pour l’alimentation des animaux, autres que celles pour la fabrication
+d’huile
+– – pour la fabrication d’huile:
+– – – pour l’alimentation des animaux
+– – – pour la fabrication d’huile comestible:
+– – – – par extraction
+– – – – par pressage
+– – – autres:
+– – – – par extraction
+– – – – par pressage
 – graines de coton:
-– – pour l’alimentation des animaux, à des fins autres que la fabrication d’huile
+– – pour l’alimentation des animaux, autres que celles pour la fabrication
+d’huile
+– – pour la fabrication d’huile:
+– – – pour l’alimentation des animaux
+– – – pour la fabrication d’huile comestible:
+– – – – par extraction
+– – – – par pressage
+– – – autres:
+– – – – par extraction
+– – – – par pressage
+– graines de ricin:
+– – pour l’alimentation des animaux, autres que celles pour la fabrication
+d’huile
 – – pour la fabrication d’huile:
 – – – pour l’alimentation des animaux
 – – – pour la fabrication d’huile comestible:
@@ -1002,6 +1129,71 @@ Autres graines et fruits oléagineux, même concassés:
 – – – autres:
 – – – – par extraction
 – – – – par pressage
+
+13
+
+531.215.17
+
+Défense économique
+
+Numéro du tarif Description de la marchandise
+douanier
+
+6010
+6021
+6023
+6024
+6026
+6027
+7010
+7021
+7023
+7024
+7026
+7027
+9111
+9113
+9114
+9115
+9116
+9117
+9921
+9922
+9923
+9924
+9925
+9926
+9981
+9983
+9984
+9985
+9986
+9987
+
+14
+
+– graines de carthame (Carthamus tinctorius):
+– – pour l’alimentation des animaux, autres que celles pour la fabrication
+d’huile
+– – pour la fabrication d’huile:
+– – – pour l’alimentation des animaux
+– – – pour la fabrication d’huile comestible:
+– – – – par extraction
+– – – – par pressage
+– – – autres:
+– – – – par extraction
+– – – – par pressage
+– graines de melon:
+– – pour l’alimentation des animaux, autres que celles pour la fabrication
+d’huile
+– – pour la fabrication d’huile:
+– – – pour l’alimentation des animaux
+– – – pour la fabrication d’huile comestible:
+– – – – par extraction
+– – – – par pressage
+– – – autres:
+– – – – par extraction
+– – – – par pressage
 – autres:
 – – graines de pavot:
 – – – pour l’alimentation des animaux, à des fins autres que la fabrication
@@ -1014,45 +1206,6 @@ d’huile
 – – – – autres:
 – – – – – par extraction
 – – – – – par pressage
-
-Stockage obligatoire de céréales
-
-531.215.17
-
-Numéro du tarif Description de la marchandise
-douanier
-
-9921
-9922
-9923
-9924
-9925
-9926
-9931
-9932
-9933
-9934
-9935
-9936
-9941
-9942
-9943
-9944
-9945
-9946
-9951
-9952
-9953
-9954
-9955
-9956
-9991
-9993
-9994
-9995
-9996
-9997
-
 – – autres:
 – – – graines de karité:
 – – – – pour l’alimentation des animaux, autres que celles pour la fabrication
@@ -1065,40 +1218,7 @@ d’huile
 – – – – – autres:
 – – – – – – par extraction
 – – – – – – par pressage
-– – – noix et amandes de palmiste:
-– – – – pour l’alimentation des animaux, autres que celles pour la fabrication
-d’huile
-– – – – pour la fabrication d’huile:
-– – – – – pour l’alimentation des animaux
-– – – – – pour la fabrication d’huile comestible:
-– – – – – – par extraction
-– – – – – – par pressage
-– – – – – autres:
-– – – – – – par extraction
-– – – – – – par pressage
-– – – graines de ricin:
-– – – – pour l’alimentation des animaux, autres que celles pour la fabrication
-d’huile
-– – – – pour la fabrication d’huile:
-– – – – – pour l’alimentation des animaux
-– – – – – pour la fabrication d’huile comestible:
-– – – – – – par extraction
-– – – – – – par pressage
-– – – – – autres:
-– – – – – – par extraction
-– – – – – – par pressage
-– – – graines de carthame:
-– – – – pour l’alimentation des animaux, autres que celles pour la fabrication
-d’huile
-– – – – pour la fabrication d’huile:
-– – – – – pour l’alimentation des animaux
-– – – – – – pour la fabrication d’huile comestible:
-– – – – – – par extraction
-– – – – – – par pressage
-– – – – – autres:
-– – – – – – par extraction
-– – – – – – par pressage
-– – – autres (à l’exception des graines du hêtre [ou faînes]):
+– – – autres:
 – – – – pour l’alimentation des animaux, autres que celles pour la fabrication
 d’huile
 – – – – pour la fabrication d’huile:
@@ -1110,11 +1230,9 @@ d’huile
 – – – – – – par extraction
 – – – – – – par pressage
 
-13
+Stockage obligatoire de céréales
 
 531.215.17
-
-Défense économique
 
 Numéro du tarif Description de la marchandise
 douanier
@@ -1131,28 +1249,30 @@ douanier
 
 1212.
 
-2010
+2910
 9110
-9911
-9922
-9991
+9291
+9310
+9410
+9920
 1213. 0099
 1214.
 1010
 9019
 1404. 9010
 1501.
-0012
-0013
-0022
-0023
+1011
+1019
+2011
+2019
+9011
+9019
 1502.
-0011
-0012
-0019
-1503. 0010
-
-14
+1011
+1019
+9011
+9012
+9019
 
 Farines de graines ou de fruits oléagineux, autres que la farine de moutarde:
 – de fèves de soja, pour l’alimentation des animaux
@@ -1172,10 +1292,11 @@ non dénommés ni compris ailleurs:
 – algues, farines pour l’alimentation des animaux
 – autres:
 – – betteraves à sucre, pour l’alimentation des animaux
-– – racines de chicorée, séchées, pour l’alimentation des animaux
 – – caroubes (à l’exception des graines entières), même en forme de poudre
 (y compris la farine de graines), pour l’alimentation des animaux
-– – autres
+– – cannes à sucre, pour l’alimentation des animaux
+– – racines de chicorée, pour l’alimentation des animaux
+– – autres, pour l’alimentation des animaux
 Pailles et balles de céréales brutes, même hachées, moulues, pressées
 ou agglomérées sous forme de pellets, autres
 Rutabagas, betteraves fourragères, racines fourragères, foin, luzerne, trèfle,
@@ -1189,29 +1310,35 @@ produits et déchets ainsi que les brisures de guarée pour l’alimentation des
 animaux
 Graisses de porc (y compris le saindoux) et graisses de volailles, autres que
 celles des nos 0209 ou 1503:
-– Graisses de porc (y compris le saindoux), pour l’alimentation des animaux:
+– saindoux, pour l’alimentation des animaux:
+– – brut
+– – autre
+– autres graisses de porc, pour l’alimentation des animaux:
 – – brutes
 – – autres
-– graisses de volailles, pour l’alimentation des animaux:
+– autres, pour l’alimentation des animaux:
 – – brutes
 – – autres
 Graisses des animaux des espèces bovine, ovine ou caprine, autres que celles
 du no 1503, pour l’alimentation des animaux:
-– non fondues ni autrement extraites
+– suif:
+– – brut
+– – autre
+– autres, non fondues ni autrement extraites
 – autres:
 – – brutes
 – – autres
-Stéarine solaire, huile de saindoux, oléo-stéarine, oléo-margarine et huile
-de suif, non émulsionnées, ni mélangées ni autrement préparées,
-pour l’alimentation des animaux
 
-Stockage obligatoire de céréales
+15
 
 531.215.17
+
+Défense économique
 
 Numéro du tarif Description de la marchandise
 douanier
 
+1503. 0010
 1504.
 1091
 2010
@@ -1245,6 +1372,11 @@ douanier
 1512.
 1110
 
+16
+
+Stéarine solaire, huile de saindoux, oléo-stéarine, oléo-margarine et huile
+de suif, non émulsionnées, ni mélangées ni autrement préparées,
+pour l’alimentation des animaux
 Graisses et huiles et leurs fractions, de poissons ou de mammifères marins,
 même raffinées, mais non chimiquement modifiées:
 – huiles de foies de poissons et leurs fractions, pour l’alimentation
@@ -1296,11 +1428,9 @@ mais non chimiquement modifiées:
 – huiles de tournesol ou de carthame et leurs fractions:
 – – huiles brutes, pour l’alimentation des animaux
 
-15
+Stockage obligatoire de céréales
 
 531.215.17
-
-Défense économique
 
 Numéro du tarif Description de la marchandise
 douanier
@@ -1337,8 +1467,6 @@ douanier
 1516.
 1010
 2010
-
-16
 
 – – autres:
 – – – fractions ayant un point de fusion situé au-dessus de celui des huiles
@@ -1396,9 +1524,11 @@ des animaux
 – graisses et huiles végétales et leurs fractions, pour l’alimentation
 des animaux
 
-Stockage obligatoire de céréales
+17
 
 531.215.17
+
+Défense économique
 
 Numéro du tarif Description de la marchandise
 douanier
@@ -1427,6 +1557,8 @@ douanier
 1091
 2011
 2021
+
+18
 
 Margarine; mélanges ou préparations alimentaires de graisses ou d’huiles
 animales ou végétales ou de fractions de différentes graisses ou huiles du
@@ -1481,11 +1613,9 @@ pour l’alimentation des animaux
 – – autres micro-organismes monocellulaires morts, pour l’alimentation
 des animaux
 
-17
+Stockage obligatoire de céréales
 
 531.215.17
-
-Défense économique
 
 Numéro du tarif Description de la marchandise
 douanier
@@ -1521,8 +1651,6 @@ douanier
 6010
 9011
 9021
-
-18
 
 Préparations pour sauces et sauces préparées; condiments et assaisonnements
 composés; farine de moutarde et moutarde préparée; farine de moutarde et
@@ -1579,9 +1707,11 @@ nos 2304 ou 2305:
 – de germes de maïs, pour l’alimentation des animaux
 – autres, pour l’alimentation des animaux
 
-Stockage obligatoire de céréales
+19
 
 531.215.17
+
+Défense économique
 
 Numéro du tarif Description de la marchandise
 douanier
@@ -1609,6 +1739,8 @@ douanier
 1110
 1210
 1910
+
+20
 
 Matières végétales et déchets végétaux, résidus et sous-produits végétaux,
 même agglomérés sous forme de pellets, des types utilisés pour l’alimentation
@@ -1652,12 +1784,9 @@ alcools gras industriels:
 – – autres (à l’exception des acides gras provenant du tallöl),
 pour l’alimentation des animaux
 
-19
+Stockage obligatoire de céréales
 
 531.215.17
-
-Défense économique
-
 Annexe 214
 (art. 7)
 
@@ -1682,7 +1811,13 @@ d’aliments riches en énergie et en protéines selon l’annexe 1, ch. 3.
 
 14
 
-20
-
 Mise à jour selon le ch. I de l’O du DFE du 21 janv. 2004, en vigueur depuis le
 1er juillet 2004 (RO 2004 639).
+
+21
+
+531.215.17
+
+22
+
+Défense économique
