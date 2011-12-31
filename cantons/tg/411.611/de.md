@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.611"
 title: "Verordnung des Regierungsrates zum Gesetz über Beitragsleistungen an die Schulgemeinden"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/88120/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/88122/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17853"
 format: "pdf"
 ---
@@ -26,9 +26,9 @@ Stufe. Die entsprechende Besoldung wird durch das erteilte Pensum pro
 Stufe dividiert.
 2
 Der Regierungsrat legt die durchschnittliche Lehrerbesoldung pro Lektion jährlich fest.
-3
-Die durchschnittliche Lehrerbesoldung pro Lektion erhöht sich um 18 %
-zur Deckung der Besoldungsnebenkosten und um weitere 2 % zur Finanzierung der Stellvertretung.
+1)3 Die durchschnittliche Lehrerbesoldung pro Lektion erhöht sich um
+19 % zur Deckung der Besoldungsnebenkosten und um weitere 2 % zur
+Finanzierung der Stellvertretung.
 § 2
 1
 Zur Berechnung des Lektionenfaktors werden folgende Grössen verwendet:
@@ -38,20 +38,13 @@ Zur Berechnung des Lektionenfaktors werden folgende Grössen verwendet:
 21 Schülerinnen und Schüler;
 3. Sekundarschule
 20 Schülerinnen und Schüler.
-2
-Die Lektionenfaktoren betragen:
+1)2 Die Lektionenfaktoren betragen:
 1. Kindergarten
 1.67;
 2. Primarschule
-1.68;
+1.70;
 3. Sekundarschule
 2.20.
-§ 3
-1
-Als anrechenbare Besoldung der Schulleitung gilt die Lohnklasse 22,
-Normalzone 125 %.
-
-1/2011
 
 Durchschnittliche
 Lehrerbesoldung
@@ -59,24 +52,34 @@ pro Lektion
 
 Lektionenfaktor
 
-Besoldung
-Schulleitung
+1) Fassung gemäss RRV vom 20. Dezember 2011, in Kraft gesetzt auf den 1. Ja-
+
+nuar 2012.
+
+1/2012
 
 1
 
 411.611
 
+Besoldung
+Schulleitung
+
+Besoldungspauschale
+
 Beitragsverordnung - RRV
 
+§ 3
+Als anrechenbare Besoldung der Schulleitung gilt die Lohnklasse 22,
+Normalzone 125 %.
+2
 Die anrechenbare Besoldung der Schulleitung pro Schülerin oder
 Schüler ergibt sich aus der Berechnung des Minimalpensums gemäss § 19
 Absatz 1 der Verordnung des Regierungsrates über die Volksschule 1).
 3
 Die anrechenbare Besoldung der Schulleitung erhöht sich um 18 % zur
 Deckung der Besoldungsnebenkosten.
-2
-
-Besoldungspauschale
+1
 
 § 4
 Für die Berechnung der Besoldungspauschale wird die durchschnittliche
@@ -91,11 +94,6 @@ der Primarstufe
 Beitrag aufgrund
 der Grösse einer
 Sekundarschule
-
-Anzahl
-ausländische
-Schülerinnen und
-Schüler
 
 § 5
 Als zusätzlicher Beitrag für Primarschülerinnen und -schüler in
@@ -115,23 +113,28 @@ Schulgemeinden, bei welchen der Wechsel zur nächsten Kategorie zu
 einer Reduktion der Anzahl Lektionen führt, wird die Differenz zum
 Faktor aufgerechnet. Ausgangspunkt ist die Situation vor dem Wechsel
 der Kategorie.
-§ 7
-Die Bestimmung der Anzahl ausländischer Schülerinnen und Schüler aus
-fremdsprachigen Ländern richtet sich nach deren Nationalität. Doppelbürgerinnen und -bürger mit Schweizer Bürgerrecht gelten als Schweizer.
 
 1) 411.111
 
 2
 
-1/2011
+1/2012
 
 Beitragsverordnung - RRV
 
+§ 7
+Die Bestimmung der Anzahl ausländischer Schülerinnen und Schüler aus
+fremdsprachigen Ländern richtet sich nach deren Nationalität. Doppelbürgerinnen und -bürger mit Schweizer Bürgerrecht gelten als Schweizer.
 § 8
 Für die gezielte Entlastung von einzelnen Lehrpersonen wird den Schulgemeinden ein Beitrag in der Höhe von Fr. 30.– pro Schülerin oder
 Schüler angerechnet.
 
 411.611
+
+Anzahl
+ausländische
+Schülerinnen und
+Schüler
 
 Beitrag für
 gezielte
@@ -172,10 +175,9 @@ Werden Sonderschulungsmassnahmen in der Regelschule durchgeführt,
 legt das Amt für Volksschule (Amt) den zusätzlichen Beitrag fest.
 2
 Der Beitrag richtet sich nach dem voraussichtlichen zusätzlichen
-Besoldungsaufwand für die Sonderschulungsmassnahmen. Die Obergrenze inklusive der ordentlichen Besoldungspauschale bilden die Kosten
-einer vergleichbaren separativen Sonderschulung.
+Besoldungsaufwand für die Sonderschulungsmassnahmen. Die Ober-
 
-1/2011
+1/2012
 
 Sonderschulung
 in der Regelschule
@@ -186,11 +188,10 @@ in der Regelschule
 
 Beitragsverordnung - RRV
 
-Begabtenförderung
+grenze inklusive der ordentlichen Besoldungspauschale bilden die Kosten
+einer vergleichbaren separativen Sonderschulung.
 
-§ 12
-Der Kanton richtet den anerkannten Schulen mit Begabtenförderung in
-Sport oder Musik einen Koordinationsbeitrag von Fr. 1 800.– pro anerkannter Schülerin oder anerkanntem Schüler aus.
+Begabtenförderung
 
 Timeout-Klassen
 
@@ -199,13 +200,16 @@ Abgangsentschädigung
 Primarschulgemeinde ohne
 Sekundarschule
 
+§ 12
+Der Kanton richtet den anerkannten Schulen mit Begabtenförderung in
+Sport oder Musik einen Koordinationsbeitrag von Fr. 1 800.– pro anerkannter Schülerin oder anerkanntem Schüler aus.
 § 13
 Schulgemeinden, welche eine Timeout-Klasse führen, erhalten pro Schultag der Schülerinnen und Schüler folgende Beiträge:
 1. vom Kanton Fr. 160.–;
 2. von der abgebenden Schulgemeinde Fr. 100.–.
 § 14
 Abgangsentschädigungen nach § 22 der Verordnung des Regierungsrates
-über die Rechtsstellung der Lehrpersonen an den Volksschulen 2) werden
+über die Rechtsstellung der Lehrpersonen an den Volksschulen 1) werden
 zu 80 % vom Kanton übernommen.
 § 15
 Bei Schulgemeinden, die keiner Sekundarschulgemeinde angehören, wird
@@ -224,29 +228,32 @@ ergibt sich aus dem Durchschnitt der Schülerbestände am 15. Februar und
 15. September.
 2
 Schülerinnen und Schüler, deren Schulort sich nach § 36 Absatz 1 des
-Gesetzes über die Volksschule 3) ausserhalb des Kantons befindet, werden
+Gesetzes über die Volksschule 2) ausserhalb des Kantons befindet, werden
 bei der Ermittlung der massgebenden Schülerzahl nicht angerechnet. Das
 Departement regelt die Anrechnung weiterer Sonderfälle.
-3
-Erfolgt durch die Schulaufsicht eine Umteilung im Rahmen von § 36
-Absatz 2 des Gesetzes über die Volksschule oder besucht eine Schülerin
-oder ein Schüler im Rahmen der Begabtenförderung eine andere Schule,
-werden die Schülerinnen und Schüler dieser Schulgemeinde angerechnet.
 
 1) 411.114
 2) 411.11
 
 4
 
-1/2011
+1/2012
 
 Beitragsverordnung - RRV
+
+411.611
+
+Erfolgt durch die Schulaufsicht eine Umteilung im Rahmen von § 36
+Absatz 2 des Gesetzes über die Volksschule oder besucht eine Schülerin
+oder ein Schüler im Rahmen der Begabtenförderung eine andere Schule,
+werden die Schülerinnen und Schüler dieser Schulgemeinde angerechnet.
+
+3
 
 § 17
 Die Beitragszahlungen des Kantons gelten für das dem Beitragsjahr
 vorangehende Jahr.
 § 18
-1
 Das Amt legt die zu erhebenden Daten und die Form der Bekanntgabe
 fest, welche zur Festlegung der Berechnungselemente notwendig sind.
 2
@@ -256,6 +263,8 @@ dem Hinweis auf die Säumnisfolgen.
 Nach unbenütztem Ablauf der Nachfrist verfällt bei beitragsberechtigten
 Schulgemeinden der Beitragsanspruch. Bei ausgleichszahlungspflichtigen
 Schulgemeinden legt das Amt die Ausgleichszahlung nach Ermessen fest.
+1
+
 § 19
 Die Höhe der Beiträge des Kantons sowie der Ausgleichszahlungen der
 Schulgemeinden werden von Amt festgelegt.
@@ -271,7 +280,7 @@ Juli 70 % ihrer mutmasslichen Zahlung, Ende Oktober der Restbetrag in
 Rechnung gestellt.
 1
 
-411.611
+1/2012
 
 Rechnungsjahr
 
@@ -285,32 +294,21 @@ Beiträge
 Beitragszahlung
 und Ausgleichszahlung
 
-V. Übergangs- und Schlussbestimmungen
-§ 21
-1
-Für ein Kind im Kindergarten vor Einführung der Blockzeiten wird der
-Lektionenfaktor um 0,17 Wochenlektionen und im Jahr der Einführung
-der Blockzeiten um 0,09 reduziert.
-2
-Für ein Kind an der Primarschule vor Einführung der Blockzeiten wird
-der Lektionenfaktor um 0,02 Wochenlektionen und im Jahr der Einführung der Blockzeiten um 0,01 reduziert.
-
-1/2011
-
-Lektionenfaktoren für
-Schulen ohne
-Blockzeiten
-
 5
 
 411.611
 
 Beitragsverordnung - RRV
 
-Voraussetzung für den Wegfall der Reduktion ist, dass die Blockzeiten
-für alle Schulstandorte und Schulstufen gleichzeitig eingeführt werden.
-3
+V. Übergangs- und Schlussbestimmungen
+Lektionenfaktoren für
+Schulen ohne
+Blockzeiten
 
+Lektionenfaktor
+Primarschule im
+Rechnungsjahr
+2012
 Anwendung Beitragsverordnung
 
 Übergangsregelung
@@ -322,10 +320,20 @@ Aufhebung
 bisherigen
 Rechtes
 
-Inkrafttreten
-
-6
-
+§ 21
+1
+Für ein Kind im Kindergarten vor Einführung der Blockzeiten wird der
+Lektionenfaktor um 0,17 Wochenlektionen und im Jahr der Einführung
+der Blockzeiten um 0,09 reduziert.
+2
+Für ein Kind an der Primarschule vor Einführung der Blockzeiten wird
+der Lektionenfaktor um 0,02 Wochenlektionen und im Jahr der Einführung der Blockzeiten um 0,01 reduziert.
+3
+Voraussetzung für den Wegfall der Reduktion ist, dass die Blockzeiten
+für alle Schulstandorte und Schulstufen gleichzeitig eingeführt werden.
+§ 21a 1)
+Im Rechnungsjahr 2012 beträgt der Lektionenfaktor für die Primarschule
+1.69.
 § 22
 Mit Ausnahme der §§ 11 bis 14 gelten die Bestimmungen dieser Verordnung erstmals für das Beitragsjahr 2012.
 § 23
@@ -342,7 +350,24 @@ einzureichen, welches über das Gesuch entscheidet.
 § 24
 Die Verordnung des Regierungsrates zum Gesetz über Beitragsleistungen
 an die Kosten der Volksschule und des Kindergartens (Beitragsverordnung) vom 6. Juli 2001 wird aufgehoben.
+
+1) Fassung gemäss RRV vom 20. Dezember 2011, in Kraft gesetzt auf den 1. Ja-
+
+nuar 2012.
+
+6
+
+1/2012
+
+Beitragsverordnung - RRV
+
 § 25
 Diese Verordnung tritt auf den 1. Januar 2011 in Kraft.
 
-1/2011
+1/2012
+
+411.611
+
+Inkrafttreten
+
+7
