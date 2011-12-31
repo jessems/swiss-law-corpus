@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.4.11"
 title: "Ausführungsbeschluss zum Gesetz über die Besteuerung der Motorfahrzeuge und Anhänger"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/22258/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/22262/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5079"
 format: "pdf"
 ---
@@ -26,13 +26,13 @@ La loi du 14 décembre 1967 sur l’imposition des véhicules automobiles et
 des remorques a fait l’objet d’un arrêté d’exécution, pris le 22 décembre
 1967 par le Conseil d’Etat. Cette loi a été par la suite plusieurs fois
 modifiée ; plusieurs dispositions de l’arrêté d’exécution ont alors été
-matériellement abrogées. Notons aussi que certaines dispositions de
-l’arrêté font, dès l’origine, double emploi avec des dispositions de la loi.
-Cela étant, un nouvel arrêté d’exécution doit être édicté, dans le but,
-d’abord, d’épurer la réglementation d’exécution et, aussi, de préciser
-clairement, à cette occasion, que l’Office de la circulation et de la
-navigation est l’autorité désignée par le Conseil d’Etat pour déterminer
-l’impôt dû en fonction de la catégorie.
+matériellement abrogées. Notons aussi que certaines dispositions de l’arrêté
+font, dès l’origine, double emploi avec des dispositions de la loi. Cela étant,
+un nouvel arrêté d’exécution doit être édicté, dans le but, d’abord, d’épurer
+la réglementation d’exécution et, aussi, de préciser clairement, à cette
+occasion, que l’Office de la circulation et de la navigation est l’autorité
+désignée par le Conseil d’Etat pour déterminer l’impôt dû en fonction de la
+catégorie.
 Sur la proposition de la Direction de la justice, de la police et des affaires
 militaires,
 
@@ -40,13 +40,16 @@ Arrête :
 Art. 1
 L’Office de la circulation et de la navigation (ci-après : l’OCN) détermine
 la catégorie dans laquelle chaque véhicule est classé pour l’impôt.
-
-1
-
-635.4.11
 Art. 1a
 1 L’OCN est autorisé à accorder des conditions tarifaires particulières aux
 entreprises de location de véhicules ayant leur siège en Suisse, pour autant
+
+1
+
+Imposition des véhicules automobiles – A
+
+635.4.11
+
 que le nombre de véhicules concernés immatriculés dans le canton dépasse
 en moyenne 500 unités.
 2 Les dispositions de l’article 9 al. 2 de la loi du 14 décembre 1967 sur
@@ -69,23 +72,27 @@ impôts à payer.
 mentionnés aux alinéas 1 et 2 ainsi qu’aux véhicules fonctionnant au gaz.
 Toutefois, les voitures de tourisme hybrides et celles qui fonctionnent au
 gaz ne bénéficient de cette réduction spéciale que si leur première mise en
-circulation a eu lieu avant le 1er janvier 2011.
+circulation a eu lieu avant le 1er janvier 2011. Les voitures de tourisme
+électriques ne bénéficient de cette réduction spéciale que si leur première
+mise en circulation a eu lieu avant le 1er janvier 2012.
 4 Les cyclomoteurs à assistance électrique au pédalage sont exemptés
 d’impôt.
 Art. 1c
-Le Conseil d’Etat fixe à 2,2 % la majoration tarifaire applicable en 2011
-aux voitures de tourisme des catégories d’efficience D, E, F, G et sans
-étiquette.
+Le Conseil d’Etat fixe à 4 % la majoration tarifaire applicable en 2012 aux
+voitures de tourisme des catégories d’efficience D, E, F, G et sans étiquette.
 Art. 2
-Les organes de police cantonale et communale ont l’obligation de signaler
-à l’OCN les véhicules non immatriculés dans le canton et qui y stationnent
+Les organes de police cantonale et communale ont l’obligation de signaler à
+l’OCN les véhicules non immatriculés dans le canton et qui y stationnent
 depuis un mois. L’avis mentionnera le nom, le prénom, l’adresse du
+détenteur, la date à laquelle le stationnement a débuté, la marque du
+véhicule et le numéro des plaques de contrôle de l’Etat ou du canton qui les
+a délivrées.
 2
 
+Imposition des véhicules automobiles – A
+
 635.4.11
-détenteur, la date à laquelle le stationnement a débuté, la marque du
-véhicule et le numéro des plaques de contrôle de l’Etat ou du canton qui
-les a délivrées.
+
 Art. 3
 L’arrêté du 22 décembre 1967 d’exécution de la loi du 14 décembre 1967
 sur l’imposition des véhicules automobiles, des remorques et des cycles
@@ -93,6 +100,7 @@ sur l’imposition des véhicules automobiles, des remorques et des cycles
 Art. 4
 1 Le présent arrêté entre en vigueur le 1er mai 1997.
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
+
 imprimé en livrets.
 
 3
