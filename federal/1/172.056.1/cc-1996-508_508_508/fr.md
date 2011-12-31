@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Loi fédérale du 16 décembre 1994 sur les marchés publics (LMP)"
 short: "LMP"
 lang: "fr"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20100701-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les marchés publics
 172.056.1
 
 (LMP)
-du 16 décembre 1994 (Etat le 1er juillet 2010)
+du 16 décembre 1994 (Etat le 1er janvier 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 85, ch. 1, de la constitution1;
@@ -69,19 +69,14 @@ c.
 
 les écoles polytechniques fédérales et leurs établissements de recherche;
 
-d.4 les services postaux et les services des automobiles de la Poste Suisse, pour
-autant que leurs activités ne concurrencent pas celles de tiers non soumis à
 RO 1996 508
 1
-[RS 1 3]. A la disposition mentionnée correspond actuellement l’art. 164 al. 1 let. g de la
-Constitution du 18 avril 1999 (RS 101).
+[RS 1 3]. A la disp. mentionnée correspond actuellement l’art. 164 al. 1 let. g de la Cst. du
+18 avril 1999 (RS 101).
 2
 RS 0.632.231.422
 3
 FF 1994 IV 995
-4
-Nouvelle teneur selon le ch. 3 de l’appendice à loi du 30 avril 1997 sur l’organisation de
-la Poste, en vigueur depuis le 1er janv. 1998 (RO 1997 2465; FF 1996 III 1260).
 
 1
 
@@ -89,6 +84,8 @@ la Poste, en vigueur depuis le 1er janv. 1998 (RO 1997 2465; FF 1996 III 1260).
 
 Règlements pour l'administration
 
+d.4 les services postaux et les services des automobiles de la Poste Suisse, pour
+autant que leurs activités ne concurrencent pas celles de tiers non soumis à
 l’Accord GATT. En outre, les services des automobiles de la Poste Suisse ne
 sont soumis à la loi que pour les marchés qu’ils passent dans le cadre de
 l’activité qu’ils exercent en Suisse dans le domaine du transport de personnes;
@@ -134,16 +131,26 @@ e.
 2 L’adjudicateur n’est pas tenu d’adjuger un marché selon les dispositions de la pré-
 
 sente loi:
+a.
 
+4
 5
 6
 
 2
 
-a.
-
 lorsque celui-ci risque d’être contraire aux bonnes mœurs ou qu’il met en
 danger l’ordre et la sécurité publics;
+Nouvelle teneur selon le ch. 3 de l’appendice à loi du 30 avril 1997 sur l’organisation de
+la Poste, en vigueur depuis le 1er janv. 1998 (RO 1997 2465; FF 1996 III 1260).
+Introduite par l’art. 25 ch. 1 de la LF du 22 juin 2007 sur l’Inspection fédérale de la
+sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2007 5635; FF 2006 8383).
+Introduite par l’art. 27 de la loi du 12 juin 2009 sur les musées et les collections,
+en vigueur depuis le 1er janv. 2010 (RO 2009 5113 6427; FF 2007 6437).
+
+Marchés publics. LF
+
+172.056.1
 
 b.
 
@@ -153,16 +160,8 @@ plantes l’exige ou
 c.
 
 lorsqu’il porte atteinte aux droits de la propriété intellectuelle.
-Introduite par l’art. 25 ch. 1 de la LF du 22 juin 2007 sur l'Inspection fédérale de la
-sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2007 5635; FF 2006 8383).
-Introduite par l’art. 27 de la loi du 12 juin 2009 sur les musées et les collections,
-en vigueur depuis le 1er janv. 2010 (RO 2009 5113 6427; FF 2007 6437).
-
-Marchés publics - LF
 
 Art. 4
-
-172.056.1
 
 Soumissionnaires étrangers
 
@@ -208,36 +207,23 @@ Ampleur du marché
 
 1 La présente loi n’est applicable que si la valeur estimée du marché public à adjuger
 
-atteint le seuil ci-après sans la taxe sur la valeur ajoutée:7
-
-7
-
-8
-
+atteint le seuil ci-après sans la taxe sur la valeur ajoutée:
 a.
 
-263 000 francs pour les fournitures;
+230 000 francs pour les fournitures;
 
 b.
 
-263 000 francs pour les services;
+230 000 francs pour les services;
 
 c.
 
-10,07 millions de francs pour les ouvrages;
+8,7 millions de francs pour les ouvrages;
 
-d.8
+d.
 
-806 000 francs pour les fournitures et les services qui se rapportent à un
-adjudicateur désigné à l’art. 2, al. 2, et pour les marchés que les services des
-automobiles de la Poste Suisse passent dans le cadre de l’activité qu’ils exercent en Suisse dans le domaine du transport de personnes.
-
-Pour le deuxième semestre de l’année 2010 et l'année 2011, ces valeurs seuils se montent
-à 230 000 fr. pour les fournitures et pour les services, à 8,7 millions pour les ouvrages et à
-700 000 fr. pour les fournitures, les services et les marchés visés à la let. d (art. 1 de l’O
-du DFE du 11 juin 2010 – RO 2010 2647).
-Nouvelle teneur selon le ch. 3 de l’appendice à loi du 30 avril 1997 sur l’organisation de
-la Poste, en vigueur depuis le 1er janv. 1998 (RO 1997 2465; FF 1996 III 1260).
+700 000 francs pour:
+1. les fournitures et les services qui se rapportent à un adjudicateur désigné à l’art. 2, al. 2, LMP,
 
 3
 
@@ -245,9 +231,15 @@ la Poste, en vigueur depuis le 1er janv. 1998 (RO 1997 2465; FF 1996 III 1260).
 
 Règlements pour l'administration
 
+2.
+
+les marchés que les services des automobiles de La Poste Suisse passent
+dans le cadre de l’activité qu’ils exercent en Suisse dans le domaine du
+transport de personnes.7
+
 2 Après entente avec le Département fédéral des finances (DFF), le Département
 
-fédéral de l’économie9 (DFE) adapte périodiquement ces valeurs seuils aux dispositions de l’Accord GATT.
+fédéral de l’économie8 (DFE) adapte périodiquement ces valeurs seuils aux dispositions de l’Accord GATT.
 Art. 7
 
 Valeur du marché
@@ -291,7 +283,9 @@ Principes
 principes ci-après doivent être observés lors de la passation de marchés
 publics:
 
-9
+7
+
+8
 
 4
 
@@ -305,19 +299,22 @@ b.
 pour les prestations fournies en Suisse, il n’adjuge le marché qu’à un soumissionnaire observant les dispositions relatives à la protection des travailleurs et les conditions de travail. Les prescriptions en vigueur au lieu où la
 prestation est fournie sont déterminantes;
 
+Mis à jour selon l’art. 1 de l’O du DFE du 23 nov. 2011 sur l’adaptation des valeurs seuils
+des marchés publics pour les années 2012 et 2013, en vigueur du 1er janv. 2012 au
+31 déc. 2013 (RO 2011 5581).
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+
+Marchés publics. LF
+
+172.056.1
+
 c.
 
 il n’adjuge le marché qu’à un soumissionnaire garantissant à ses salariés
 l’égalité de traitement entre femmes et hommes, sur le plan salarial, pour les
 prestations fournies en Suisse;
 
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-
-Marchés publics - LF
-
 d.
-
-172.056.1
 
 il s’engage à observer le caractère confidentiel de toutes les indications fournies par les soumissionnaires. Sont réservées les informations publiées après
 l’adjudication ainsi que les renseignements donnés conformément à l’art. 23,
@@ -382,7 +379,12 @@ f.
 
 ils font l’objet d’une procédure de faillite.
 
+5
+
+172.056.1
 Art. 12
+
+Règlements pour l'administration
 
 Spécifications techniques
 
@@ -392,11 +394,6 @@ concernant l’appel d’offres et l’adjudication ainsi que dans les contrats.
 2 Ce faisant, il tient compte dans la mesure du possible des normes internationales ou
 
 des normes nationales qui concrétisent des normes internationales.
-5
-
-172.056.1
-
-Règlements pour l'administration
 
 Section 4
 
@@ -452,19 +449,19 @@ Appel d’offres
 1 Chaque marché prévu, passé selon la procédure ouverte ou sélective, doit faire
 
 l’objet d’un appel d’offres séparé.
+
+6
+
+Marchés publics. LF
+
+172.056.1
+
 2 Les adjudicateurs désignés à l’art. 2, al. 2, et les services des automobiles de la
 
 Poste Suisse, pour les marchés qu’ils passent dans le cadre de l’activité qu’ils exercent en Suisse dans le domaine du transport de personnes, peuvent rassembler dans
 une seule publication les marchés prévus durant une certaine période. Ils peuvent
-
-6
-
-Marchés publics - LF
-
-172.056.1
-
 également, pour ces marchés, lancer un appel d’offres selon un des systèmes de
-contrôle prévus à l’art. 10.10
+contrôle prévus à l’art. 10.9
 Art. 19
 
 Prescriptions de forme
@@ -504,13 +501,30 @@ Critères d’adjudication
 économiquement. Celle-ci est évaluée en fonction de différents critères, notamment
 le délai de livraison, la qualité, le prix, la rentabilité, les coûts d’exploitation, le service après-vente, l’adéquation de la prestation, le caractère esthétique, le caractère
 écologique et la valeur technique.
+1bis Si l’adjudicateur a divisé en lots les prestations à acquérir, il peut décider qu’un
+soumissionnaire ne peut obtenir qu’un nombre limité de lots. Il le précise dans
+l’appel d’offres.10
 2 Les critères d’adjudication doivent figurer par ordre d’importance dans les docu-
 
 ments concernant l’appel d’offres.
 3 L’adjudication pour des biens largement standardisés peut se faire exclusivement
 
 selon le critère du prix le plus bas.
+
+9
+10
+
+Nouvelle teneur selon le ch. 3 de l’appendice à la loi du 30 avril 1997 sur l’organisation
+de la Poste, en vigueur depuis le 1er janv. 1998 (RO 1997 2465; FF 1996 III 1260).
+Introduit par le ch. 1 de l’annexe à la LF du 18 mars 2011 (6e révision de l’AI, premier
+volet), en vigueur depuis le 1er janv. 2012 (RO 2011 5659; FF 2010 1647).
+
+7
+
+172.056.1
 Art. 2211
+
+Règlements pour l'administration
 
 Conclusion du contrat
 
@@ -521,20 +535,7 @@ sens de l’art. 28, al. 2.
 2 Si une procédure de recours est en suspens, l’adjudicateur informe immédiatement
 
 le tribunal de la conclusion du contrat.
-10
-11
-
-Nouvelle teneur selon le ch. 3 de l’appendice à la loi du 30 avril 1997 sur l’organisation
-de la Poste, en vigueur depuis le 1er janv. 1998 (RO 1997 2465; FF 1996 III 1260).
-Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-
-7
-
-172.056.1
 Art. 23
-
-Règlements pour l'administration
 
 Notification de décisions
 
@@ -594,16 +595,24 @@ d’autres fournitures et services.
 4 Si l’appel d’offres n’est pas rédigé en français, on lui adjoindra un résumé en lan-
 
 gue française, anglaise ou espagnole.
+
+11
+
+8
+
+Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+
+Marchés publics. LF
+
 Art. 25
+
+172.056.1
 
 Statistique
 
 L’adjudicateur établit chaque année une statistique sur les marchés qu’il passe en
 vertu de l’Accord GATT et la transmet au service fédéral compétent.
-
-8
-
-Marchés publics - LF
 
 Section 5
 
@@ -612,8 +621,6 @@ Procédure et voies de droit
 Art. 26
 
 Droit applicable
-
-172.056.1
 
 1 La procédure est régie par les dispositions générales de la procédure administrative
 
@@ -670,7 +677,6 @@ Délai de recours
 
 Les recours doivent être déposés dans les vingt jours à compter de la notification de
 la décision.
-
 12
 13
 14
@@ -750,7 +756,7 @@ RS 170.32
 Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 
-Marchés publics - LF
+Marchés publics. LF
 
 Section 6
 
@@ -784,7 +790,7 @@ Date de l’entrée en vigueur: 1er janvier 199620
 19
 20
 
-La modification peut être consultée au RO 1996 508.
+La mod. peut être consultée au RO 1996 508.
 ACF du 11 déc. 1995
 
 11
