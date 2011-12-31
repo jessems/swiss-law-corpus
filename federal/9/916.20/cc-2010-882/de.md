@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/882"
 title: "Verordnung vom 27. Oktober 2010 über Pflanzenschutz (Pflanzenschutzverordnung, PSV)"
 short: "PSV"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/882/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-882-20110101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/882/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-882-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.20
 
 (Pflanzenschutzverordnung, PSV)
-vom 27. Oktober 2010 (Stand am 1. Januar 2011)
+vom 27. Oktober 2010 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 148a Absatz 3, 149 Absatz 2, 152, 153, 168, 177 und 180
@@ -1740,6 +1740,11 @@ Art. 61
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 …16
+Art. 62
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 
 14
 
@@ -7825,12 +7830,9 @@ amylovora (Burr.) Winsl. et al. unverzüglich zu beseitigen. Die Ergebnisse dies
 dem Eidgenössischen Pflanzenschutzdienst jährlich zu übermitteln;
 und
 bb. die ebenso wie die Sicherheitszone
-vor Beginn der vollständigen Vegetationsperiode, die der letzten
-vollständigen Vegetationsperiode
-vorausgeht, für den Anbau von
-Pflanzen nach Massgabe dieser
-Nummer amtlich zugelassen wurde,
-und
+vor Beginn der vollständigen Vegetationsperiode, die der letzten voll
+ständigen Vegetationsperiode vorausgeht, für den Anbau von Pflanzen nach Massgabe dieser Nummer
+amtlich zugelassen wurde, und
 cc. die ebenso wie der Umkreis von
 mindestens 500 m Breite seit Beginn der letzten vollständigen Vegetationsperiode bei amtlichen Inspektionen, die wie folgt
 durchgeführt wurden, als frei von
@@ -7851,34 +7853,26 @@ wurden, nach einer geeigneten Labormethode amtlich auf latente Infektionen unter
 Unbeschadet der Verbote, die für die
 Pflanzen gemäss Anhang 3 Teil A
 Nummern 9, 9.1, 9.2 und 18 und Anhang 3
+Teil B Nummer 1 gegebenenfalls gelten,
 
 99
 
 916.20
 
-Landwirtschaft
-
 Waren
+
+Landwirtschaft
 
 Besondere Anforderungen
 
 Schutzgebiete
 
-Teil B Nummer 1 gegebenenfalls gelten,
 – Mitgliedstaaten der Amtliche Feststellung, dass
 europäischen Union – in Gebieten, die in den Mitgliedstaaten
 der Europäischen Union als Schutzgebiet in Bezug auf Erwinia
 amylovora (Burr.) Winsl. et al amtlich
 erklärt sind.,
 oder
-
-– andere Länder
-
-21.3 Bienenstöcke, vom
-15. März bis 30. Juni
-
-100
-
 – die Pflanzen auf einer Fläche erzeugt
 wurden bzw. bei Verbringung in eine
 Sicherheitszone während eines Zeitraums von mindestens sieben Monaten,
@@ -7896,6 +7890,7 @@ die betreffenden Pflanzen zur Einfuhr in
 Schutzgebiete in Bezug auf Erwinia
 amylovora (Burr.) Winsl. et al. der Mitgliedstaaten der Europäischen
 Union zugelassen sind;
+– andere Länder
 Amtliche Feststellung, dass
 a. die Pflanzen ihren Ursprung in Ländern
 haben, die vom BLW als frei von Erwinia amylovora (Burr.) Winsl. et al.
@@ -7906,8 +7901,10 @@ nach dem einschlägigen Internationalen
 Standard für phytosanitäre Massnahmen
 als frei von Erwinia amylovora (Burr.)
 Winsl. et al. gelten und vom BLW entsprechend anerkannt worden sind.
+21.3 Bienenstöcke, vom
 Es muss schriftlich nachgewiesen sein,
 Kanton VS
+15. März bis 30. Juni
 dass die Bienenstöcke
 a. aus Ländern stammen, die vom BLW
 als frei von Erwinia amylovora (Burr.)
@@ -7917,6 +7914,10 @@ b. aus einem Gebiet stammen, das in
 einem Mitgliedstaat der Europäischen
 Union bezüglich Erwinia amylovora
 (Burr.) Winsl. et al. amtlich als Schutzgebiet erklärt ist
+oder
+c. aus den in der rechten Spalte aufgeführten Schutzgebieten stammen
+
+100
 
 916.20
 
@@ -7924,23 +7925,18 @@ Pflanzenschutzverordnung
 
 Waren
 
-Besondere Anforderungen
-
-Schutzgebiete
-
-oder
-c. aus den in der rechten Spalte aufgeführten Schutzgebieten stammen
-oder
-d. vor der Verbringung einer geeigneten
-Quarantänemassnahme unterzogen
-wurden.
-
 32.
 
 Pflanzen von Vitis L.,
 ausser Früchten und
 Samen
 
+Besondere Anforderungen
+
+oder
+d. vor der Verbringung einer geeigneten
+Quarantänemassnahme unterzogen
+wurden.
 Unbeschadet der Bestimmungen, die für
 die in Anhang 3 Teil A Nummer 15 und
 Anhang 4 Teil A Abschnitt II Nummer 17
@@ -7981,6 +7977,8 @@ warmem Wasser 45 Minuten lang
 behandelt wurden, um das Vorhandensein von Grapevine flavescence
 dorée MLO auszuschliessen
 
+Schutzgebiete
+
 Alle Kantone
 ausser TI und
 das Misox-Tal
@@ -7992,7 +7990,7 @@ das Misox-Tal
 
 Landwirtschaft
 
-Anhang 5
+Anhang 527
 (Art. 2, 8–10, 15, 25, 29 und 32)
 
 Teil A
@@ -8012,7 +8010,7 @@ Pflanzen und Pflanzenerzeugnisse.
 Pflanzen von Abies Mill., Cedrus Trew, Larix Mill., Picea A. Dietr.,
 Pinus L., Pseudotsuga Carr. und Tsuga Carr., ausser Früchte und Samen,
 mit Ursprung in abgegrenzten Gebieten Portugals gemäss der Entscheidung
-2006/133/EG27
+2006/133/EG28
 
 1.1
 
@@ -8054,9 +8052,13 @@ b. einer der folgenden Warenbezeichnungen entspricht:
 
 27
 
-102
-
+Bereinigt gemäss Ziff. Anhang 3 Ziff. 17 der V vom 22. Juni 2011 über die Änderung des
+Zolltarifs, in Kraft seit 1. Jan. 2012 (AS 2011 3331).
 Siehe Fussnote zu Anhang 4 Teil A Abschnitt II Ziff. 3.1.
+
+28
+
+102
 
 916.20
 
@@ -8066,7 +8068,7 @@ HS-Code
 
 4401.10 00
 4401.22 00
-ex 4401.30 00
+ex 4401.39 00
 4403.10 00
 ex 4403.99
 
@@ -8084,7 +8086,7 @@ Pellets, Briketts, Scheiten oder ähnlichen Formen zusammengepresst
 Rohholz, mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt, auch entrindet, vom Splint befreit
 oder zwei- oder vierseitig grob zugerichtet
 Holz von anderen als Nadelbäumen ausser von den in der
-Unterpositions-Anmerkung 1 zu Kapitel 44 des Zolltarifs28
+Unterpositions-Anmerkung 1 zu Kapitel 44 des Zolltarifs29
 genannten tropischen Hölzern und anderen tropischen Hölzern, Eiche (Quercus spp.) und Buche (Fagus spp.), roh, auch
 entrindet, vom Splint befreit oder zwei- oder vierseitig grob
 zugerichtet, nicht mit Farbe, Beize, Kreosot oder anderen
@@ -8102,7 +8104,7 @@ einer Dicke von mehr als 6 mm
 1.8
 
 Holz und lose Rinde von Nadelbäumen (Coniferales), ausgenommen Thuja
-L., mit Ursprung in abgegrenzten Gebieten Portugals29 gemäss der Entscheidung 2006/133/EG30.
+L., mit Ursprung in abgegrenzten Gebieten Portugals30 gemäss der Entscheidung 2006/133/EG31.
 
 2.
 
@@ -8119,8 +8121,8 @@ Anhang 5 Teil A Abschnitt I Punkt 1.8 gelten, zum Anpflanzen bestimmte
 Pflanzen, ausgenommen Samen, der Gattungen Abies Mill., Apium graveolens L., Argyranthemum spp., Aster spp., Brassica L., Castanea Mill.,
 Cucumis spp., Dendranthema (DC) Des Moul, Dianthus L. und Hybriden,
 
-28
 29
+30
 
 SR 632.10 Anhang
 Bei Verpackungsholz im Sinne von Anhang 4 Teil A Abschnitt II Ziffer 3.3 und 3.4
@@ -8129,7 +8131,7 @@ international trade) den Pflanzenpass. Dieses Dokument kann unter folgender Adre
 eingesehen werden: www.fao.org/docrep/010/a0785e/a0785e00.HTM
 Siehe Fussnote zu Anhang 4 Teil A Abschnitt II Ziff. 3.1.
 
-30
+31
 
 103
 
@@ -8307,7 +8309,7 @@ ex
 
 106
 
-4401.30 00
+4401.39 00
 
 Warenbezeichnung
 
@@ -8376,7 +8378,7 @@ Verpackungsmittel, aus Holz; Kabeltrommeln aus Holz;
 Flachpaletten, Boxpaletten und andere Ladungsträger, aus
 Holz; Palettenaufsatzwände aus Holz
 
-4401.30 00
+4401.39 00
 4403.10 00
 
 ex
@@ -8655,7 +8657,7 @@ Anhang 10
 
 Anforderungen an die Behandlung und Kennzeichnung
 von Verpackungsmaterialien aus unverarbeitetem Holz
-(gemäss Internationalem Standard für Phytosanitäre Massnahmen Nr. 15 der FAO31)
+(gemäss Internationalem Standard für Phytosanitäre Massnahmen Nr. 15 der FAO32)
 
 1
 
@@ -8698,7 +8700,7 @@ Sie ist deutlich sichtbar anzubringen.
 
 Als Farben dürfen weder Rot noch Orange verwendet werden.
 
-31
+32
 
 Guidelines for regulating wood packaging material in international trade. Dieses Dokument kann unter folgender Adresse eingesehen werden:
 www.fao.org/docrep/010/a0785e/a0785e00.HTM
