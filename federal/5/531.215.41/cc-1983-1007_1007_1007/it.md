@@ -4,8 +4,8 @@ sr: "531.215.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007"
 title: "Ordinanza del 6 luglio 1983 concernente la costituzione di scorte obbligatorie di carburanti e combustibili liquidi"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1007_1007_1007-20070101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1007_1007_1007-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ obbligatorie di carburanti e combustibili liquidi
 
 531.215.41
 
-del 6 luglio 1983 (Stato 2 agosto 2006)
+del 6 luglio 1983 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8, 27, 52 e 55 della legge dell’8 ottobre 19821
@@ -88,26 +88,34 @@ RS 531
 2
 RS 631.0
 3
-RS 632.10, Allegato
+RS 632.10, all.
 
 1
 
 531.215.41
 
+Voce di tariffa
+
 2710.
 
-1111
-1112
-1119
-1191
-1192
+1211
+1212
+1219
+ex
+
+1291
+1292
 1911
 1912
 1919
 1991
 1992
+1999
+
 ex
-1199, 1999
+
+2010
+2090
 2901. 2902.
 2901.
 1091
@@ -124,33 +132,29 @@ ex
 4410
 6010
 7010
-9010
-2905.
-1110
-1210
-1410
-1610
 
 2
 
 Difesa economica
 
-Oli di petroli o di minerali bituminosi, diversi dagli oli greggi;
+Designazione della merce
+
+Oli di petrolio o di minerali bituminosi, diversi dagli oli greggi;
 preparazioni non nominate né comprese altrove, contenenti in peso
 70 % o più di oli di petrolio o di minerali bituminosi e delle quali
 questi oli costituiscono l’elemento base; residui di oli:
-– oli di petrolio o di minerali bituminosi, diversi dagli oli greggi;
-preparazioni non nominate né comprese altrove, contenenti
-in peso 70 % o più di oli di petrolio o di minerali bituminosi e
-delle quali questi oli costituiscono l’elemento base, diversi dai
-residui di oli:
+– oli di petrolio o di minerali bituminosi (diversi dagli oli greggi) e
+preparazioni non nominate né comprese altrove, contenenti in
+peso 70% o più di oli di petrolio o di minerali bituminosi e delle
+quali questi oli costituiscono l’elemento base, diversi da quelli
+contenenti biodiesel e diversi dai residui di oli:
 – – oli leggeri e preparazioni:
 – – – destinati a essere utilizzati come carburante:
 – – – – benzina e sue frazioni
 – – – – white spirit
 – – – – altri
 – – – destinati ad altri usi:
-– – – – benzina e sue frazioni, per la produzione di gas e per la
+– – – – benzina e sue frazioni, per la produzione di gas e la
 trasformazione petrochimica nonché per il riscaldamento
 industriale
 – – – – white spirit
@@ -159,10 +163,17 @@ industriale
 – – – – petrolio
 – – – – olio Diesel
 – – – – altri
-– – destinati ad altri usi:
+– – – destinati ad altri usi:
 – – – – petrolio
 – – – – oli per il riscaldamento
 – – – – gasolio per la lavatura di gas greggi; «spikes» di gasolio
+– oli di petrolio o di minerali bituminosi (diversi dagli oli greggi)
+e preparazioni non nominate né comprese altrove, contenenti
+in peso 70 % o più di oli di petrolio o di minerali bituminosi
+e delle quali questi oli costituiscono l’elemento base, contenenti
+biodiesel, diversi dai residui di oli
+– – destinati a essere utilizzati come carburante
+– – destinati ad altri usi
 Idrocarburi e loro derivati alogenati, solfonati, nitrati o nitrosi
 Idrocarburi aciclici
 – destinati ad essere utilizzati come carburante:
@@ -183,18 +194,17 @@ Idrocarburi ciclici:
 – – miscele di isomeri dello xilene
 – – etilbenzene
 – – cumene
-– – altri
-Alcoli aciclici e loro derivati alogenati, solfonati, nitrati o nitrosi:
-– destinati a essere utilizzati come carburante
-– – monoalcoli saturi
-– – – metanolo (alcole metilico)
-– – – propan-1-olo (alcole propilico) e propan-2-olo (alcole
-isopropilico)
-– – – altri butanoli
-– – – ottanolo (alcole ottilico) e suoi isomeri
 
-Scorte obbligatorie di carburanti e combustibili liquidi
+Costituzione di scorte obbligatorie di carburanti e combustibili liquidi
 
+Voce di tariffa
+
+2902. 9010
+2905.
+1110
+1210
+1410
+1610
 1920
 2110
 2210
@@ -228,6 +238,17 @@ ex
 
 531.215.41
 
+Designazione della merce
+
+– – altri
+Alcoli aciclici e loro derivati alogenati, solfonati, nitrati o nitrosi:
+– destinati a essere utilizzati come carburante
+– – monoalcoli saturi
+– – – metanolo (alcole metilico)
+– – – propan-1-olo (alcole propilico) e propan-2-olo (alcole
+isopropilico)
+– – – altri butanoli
+– – – ottanolo (alcole ottilico) e suoi isomeri
 – – – altri
 – – monoalcoli non saturi:
 – – – alcole allilico
@@ -269,26 +290,32 @@ Leganti preparati per forme o per anime da fonderia; prodotti
 chimici e preparazioni delle industrie chimiche o delle industrie
 connesse (comprese quelle costituite da miscele di prodotti
 naturali), non nominati né compresi altrove:
-– prodotti destinati a essere utilizzati come carburante.4
-
-2 La Centrale svizzera per l’importazione di carburanti e di combustibili liquidi
-
-(CARBURA) è competente per il rilascio del permesso. Esso decide su mandato
-dell’Ufficio federale per l’approvvigionamento economico del Paese (Ufficio federale).
-
-4
-
-Nuovo testo giusta il n. I dell’O del 30 nov. 1987 (RU 1987 2338). Aggiornato giusta
-l’art. 3 n. 5 dell’O del 25 ott. 1995 (RU 1995 4932), il n. 6 dell’all. all’O del 3 lug. 2001
-(RU 2001 2091) ed il n. II 4 dell’all. 4 all’O del 28 giu. 2006, in vigore dal 1° gen. 2007
-(RU 2006 2995).
+– prodotti destinati a essere utilizzati come carburante.
 
 3
 
 531.215.41
 
+Voce di tariffa
+
+3826.
+0010
+0090
+
 Difesa economica
 
+Designazione della merce
+
+Biodiesel e sue miscele, non contenenti oli di petrolio né minerali
+bituminosi o contenenti, in peso, meno del 70 %:
+– destinati a essere utilizzati come carburante
+– altri
+.4
+
+2 La Centrale svizzera per l’importazione di carburanti e di combustibili liquidi
+
+(CARBURA) è competente per il rilascio del permesso. Esso decide su mandato
+dell’Ufficio federale per l’approvvigionamento economico del Paese (Ufficio federale).
 3 ...5
 4 I quantitativi di merci sino a 20 kg lordi possono essere importati senza permesso.
 
@@ -300,8 +327,7 @@ Procedura
 2 Udito
 
 il Dipartimento federale delle finanze (DFF), il Dipartimento federale
-dell’economia (DFE)6 può disporre che i permessi siano rilasciati giusta la procedura
-della licenza generale.
+dell’economia (DFE)6 può disporre che i permessi siano rilasciati giusta la procedura della licenza generale.
 Art. 3
 
 Condizioni per il rilascio del permesso
@@ -323,8 +349,29 @@ Revoca e rifiuto di permessi individuali o di licenze generali
 L’Ufficio federale può, di moto proprio o su proposta della CARBURA, revocare o
 rifiutare permessi individuali o licenze generali qualora l’importatore violi o non
 adempia le condizioni connesse concernenti la costituzione di scorte obbligatorie o
-gli impegni assunti in connessione con l’esenzione dall’obbligo di costituire le scorte.
+gli impegni assunti in connessione con l’esenzione dall’obbligo di costituire le
+scorte.
+4
+
+5
+6
+
+4
+
+Nuovo testo giusta il n. I dell’O del 30 nov. 1987 (RU 1987 2338). Aggiornato dall’art. 3
+n. 5 dell’O del 25 ott. 1995 (RU 1995 4932), dal n. 6 dell’all. all’O del 3 lug. 2001
+(RU 2001 2091), dal n. II 4 dell’all. 4 all’O del 28 giu. 2006 (RU 2006 2995) e dal n. 5
+dell’all. 3 all’O del 22 giu. 2011 concernente la modifica della tariffa doganale, in vigore
+dal 1° gen. 2012 (RU 2011 3331).
+Abrogato dal n. I dell’O del 30 nov. 1987 (RU 1987 2338).
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta mod. è
+tenuto conto in tutto il presente testo.
+
+Costituzione di scorte obbligatorie di carburanti e combustibili liquidi
+
 Art. 5
+
+531.215.41
 
 Volume e qualità delle scorte obbligatorie
 
@@ -335,8 +382,7 @@ le merci che devono essere immagazzinate;
 
 b.
 
-il volume e la qualità delle scorte obbligatorie per la difesa nazionale economica e per le situazioni di grave penuria, come anche i criteri per determinare
-il volume delle scorte obbligatorie dei singoli depositari.
+il volume e la qualità delle scorte obbligatorie per la difesa nazionale economica e per le situazioni di grave penuria, come anche i criteri per determinare il volume delle scorte obbligatorie dei singoli depositari.
 
 Art. 6
 
@@ -344,21 +390,7 @@ Contratti per scorte obbligatorie
 
 I particolari circa la costituzione delle scorte obbligatorie sono regolati mediante
 contratti uniformi tra l’Ufficio federale e i depositari delle scorte.
-
-5
-6
-
-4
-
-Abrogato dal n. I dell’O del 30 nov. 1987 (RU 1987 2338).
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta
-modificazione è stato tenuto conto in tutto il presente testo.
-
-Scorte obbligatorie di carburanti e combustibili liquidi
-
 Art. 7
-
-531.215.41
 
 Annuncio obbligatorio
 
@@ -393,9 +425,9 @@ il decreto del Consiglio federale dell’8 febbraio 195710 concernente il deposi
 10
 
 Introdotto dal n. 3 dell’appendice all’O del 20 nov. 1996 sull’imposizione degli oli
-minerali, in vigore dal 1° gen. 1997 (RS 641.611).
+minerali, in vigore dal 1° gen. 1997 (RU 1996 3393).
 Abrogato dal n. 3 dell’appendice all’O del 20 nov. 1996 sull’imposizione degli oli
-minerali (RS 641.611).
+minerali (RU 1996 3393).
 [RU 1961 564, 1974 2011]
 [RU 1957 146]
 

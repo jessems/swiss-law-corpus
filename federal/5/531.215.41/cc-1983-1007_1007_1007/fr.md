@@ -4,8 +4,8 @@ sr: "531.215.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007"
 title: "Ordonnance du 6 juillet 1983 sur la constitution de réserves obligatoires de carburants et combustibles liquides"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1007_1007_1007-20070101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1007_1007_1007-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de carburants et combustibles liquides
 
 531.215.41
 
-du 6 juillet 1983 (Etat le 2 août 2006)
+du 6 juillet 1983 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 8, 27, 52 et 55 de la loi du 8 octobre 1982 sur l’approvisionnement du pays
@@ -100,21 +100,24 @@ Numéro du tarif douanier
 
 2710.
 
-1111
-1112
-1119
+1211
+1212
+1219
 ex
 
-1191
-1192
+1291
+1292
 1911
 1912
 1919
-
 1991
 1992
+1999
+
 ex
-1199, 1999
+
+2010
+2090
 2901. 2902
 2901.
 1091
@@ -128,10 +131,6 @@ ex
 4110
 4210
 4310
-4410
-6010
-7010
-9010
 
 2
 
@@ -140,15 +139,15 @@ Défense économique
 Désignation de la marchandise
 
 Huiles de pétrole ou de minéraux bitumineux, autres que les huiles
-brutes; préparations non dénommées ni comprises ailleurs,
-contenant en poids 70 % ou plus d’huiles de pétrole ou de minéraux
-bitumineux et dont ces huiles constituent l’élément de base; déchets
+brutes; préparations non dénommées ni comprises ailleurs, contenant
+en poids 70 % ou plus d’huiles de pétrole ou de minéraux bitumineux et dont ces huiles constituent l’élément de base; déchets
 d’huiles:
-– huiles de pétrole ou de minéraux bitumineux (autres que les
-huiles brutes) et préparations non dénommées ni comprises
-ailleurs, contenant en poids 70 % ou plus d’huiles de pétrole ou
-de minéraux bitumineux et dont ces huiles constituent l’élément
-de base; autres que les déchets:
+– huiles de pétrole ou de minéraux bitumineux (autres que les huiles
+brutes) et préparations non dénommées ni comprises ailleurs,
+contenant en poids 70 % ou plus d’huiles de pétrole ou de
+minéraux bitumineux et dont ces huiles constituent l’élément de
+base, autres que celles contenant du biodiesel et autres que les
+déchets d’huiles:
 – – huiles légères et préparations:
 – – – destinées à être utilisées comme carburant:
 – – – – essence et ses fractions
@@ -168,6 +167,13 @@ industriel
 – – – – pétrole
 – – – – huiles pour le chauffage
 – – – – gas-oil pour le lavage de gaz bruts; spikes de gas-oil
+– huiles de pétrole ou de minéraux bitumineux (autres que les huiles
+brutes) et préparations non dénommées ni comprises ailleurs,
+contenant en poids 70 % ou plus d’huiles de pétrole ou de
+minéraux bitumineux et dont ces huiles constituent l’élément de
+base, contenant du biodiesel, autres que les déchets d’huiles:
+– – destinées à être utilisées comme carburant
+– – destinées à d’autres usages
 Hydrocarbures et leurs dérivés halogénés, sulfonés, nitrés
 ou nitrosés
 Hydrocarbures acycliques:
@@ -187,15 +193,15 @@ cycloterpéniques
 – – o-xylène
 – – m-xylène
 – – p-xylène
-– – isomères du xylène en mélange
-– – éthylbenzène
-– – cumène
-– – autres
 
 Réserves obligatoires de carburants et combustibles liquides
 
 Numéro du tarif douanier
 
+4410
+6010
+7010
+9010
 2905.
 
 1110
@@ -234,6 +240,10 @@ ex
 
 Désignation de la marchandise
 
+– – isomères du xylène en mélange
+– – éthylbenzène
+– – cumène
+– – autres
 Alcools acycliques et leurs dérivés halogénés, sulfonés, nitrés
 ou nitrosés:
 – destinés à être utilisés comme carburant:
@@ -295,6 +305,9 @@ Numéro du tarif douanier
 3824.
 
 9030
+3826.
+0010
+0090
 
 Désignation de la marchandise
 
@@ -302,7 +315,12 @@ Liants préparés pour moules ou noyaux de fonderie; produits
 chimiques et préparations des industries chimiques ou des
 industries connexes (y compris celles consistant en mélanges de
 produits naturels), non dénommés ni compris ailleurs:
-– produits destinés à être utilisés comme carburant.4
+– produits destinés à être utilisés comme carburant.
+Biodiesel et ses mélanges, ne contenant pas d’huiles de pétrole ni
+de minéraux bitumineux ou en contenant moins de 70 % en poids:
+– destinés à être utilisés comme carburant
+– autres
+.4
 
 2 L’Office central suisse pour l’importation des carburants et combustibles liquides
 
@@ -334,14 +352,7 @@ réserve obligatoire de carburants et de combustibles liquides.
 
 dises non soumises au stockage obligatoire (art. 5) peuvent être octroyés si l’importateur s’engage par écrit à assumer les mêmes charges financières que celles qui
 résulteraient pour lui d’un contrat de stockage.
-Art. 4
 
-Retrait et refus de permis individuels ou de licences générales
-
-L’Office fédéral peut, de son propre chef ou sur proposition de Carbura, retirer ou
-refuser des permis individuels ou des licences générales lorsque l’importateur enfreint ou ne remplit pas les conditions liées à l’octroi du permis ou de la licence
-générale, qu’elles concernent les réserves obligatoires ou l’exemption de l’obligation
-de constituer de telles réserves.
 4
 
 5
@@ -351,17 +362,26 @@ de constituer de telles réserves.
 
 Nouvelle teneur selon le ch. I de l’O du 30 nov. 1987 (RO 1987 2338). Mis à jour selon
 l’art. 3 ch. 5 de l’O du 25 oct. 1995 (RO 1995 4932), le ch. 6 de l’annexe à l’O
-du 3 juillet 2001 (RO 2001 2091) et le ch. II 4 de l’annexe 4 à l’O du 28 juin 2006,
-en vigueur depuis le 1er janv. 2007 (RO 2006 2995).
+du 3 juillet 2001 (RO 2001 2091), le ch. II 4 de l’annexe 4 à l’O du 28 juin 2006
+(RO 2006 2995) et le ch. 5 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif des
+douanes, en vigueur depuis le 1er janv. 2012 (RO 2011 3331).
 Abrogé par le ch. I de l’O du 30 nov. 1987 (RO 1987 2338).
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte
 de cette modification dans tout le présent texte.
 
 Réserves obligatoires de carburants et combustibles liquides
 
-Art. 5
+Art. 4
 
 531.215.41
+
+Retrait et refus de permis individuels ou de licences générales
+
+L’Office fédéral peut, de son propre chef ou sur proposition de Carbura, retirer ou
+refuser des permis individuels ou des licences générales lorsque l’importateur enfreint ou ne remplit pas les conditions liées à l’octroi du permis ou de la licence
+générale, qu’elles concernent les réserves obligatoires ou l’exemption de l’obligation
+de constituer de telles réserves.
+Art. 5
 
 Volume et qualité des réserves obligatoires
 
@@ -404,9 +424,22 @@ Dispositions finales
 
 1.
 
+7
+8
+9
+
 l’arrêté du Conseil fédéral du 7 juillet 19619 sur la constitution de réserves de
 carburants et de combustibles liquides;
 
+Introduit par le ch. 3 de l’annexe à l’O du 20 nov. 1996 sur l’imposition des huiles
+minérales, en vigueur depuis le 1er janv. 1997 (RO 1996 3393).
+Abrogé par le ch. 3 de l’annexe à l’O du 20 nov. 1996 sur l’imposition des huiles
+minérales (RO 1996 3393).
+[RO 1961 551, 1974 2011]
+
+5
+
+531.215.41
 2.
 
 l’arrêté du Conseil fédéral du 8 février 195710 concernant le placement en
@@ -414,22 +447,10 @@ entrepôt privé, exempt d’intérêt, de carburants constituant des réserves 
 
 3 La présente ordonnance entre en vigueur le 1er septembre 1983.
 
-7
-8
-9
 10
-
-Introduit par le ch. 3 de l’annexe à l’O du 20 nov. 1996 sur l’imposition des huiles
-minérales, en vigueur depuis le 1er janv. 1997 (RS 641.611).
-Abrogé par le ch. 3 de l’annexe à l’O du 20 nov. 1996 sur l’imposition des huiles
-minérales (RS 641.611).
-[RO 1961 551, 1974 2011]
-[RO 1957 141]
-
-5
-
-531.215.41
 
 6
 
 Défense économique
+
+[RO 1957 141]
