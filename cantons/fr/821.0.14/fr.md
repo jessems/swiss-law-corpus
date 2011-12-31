@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.14"
 title: "Verordnung über das Verfahren bei straflosem Schwangerschaftsabbruch"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/29262/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/29264/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6165"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ du 24 septembre 2002
 
 concernant la procédure à suivre en matière d’interruption
 non punissable de grossesse
-
 Le Conseil d’Etat du canton de Fribourg
 Vu les articles 119 et 120 du code pénal suisse du 21 décembre 1937
 (CPS) ;
@@ -26,7 +25,9 @@ Sur la proposition de la Direction de la santé et des affaires sociales,
 
 Arrête :
 Art. 1
+
 Objet
+
 La présente ordonnance a pour objet l’exécution des dispositions du code
 pénal suisse relatives à l’interruption non punissable de grossesse. Elle
 définit les autorités compétentes en la matière, précise les conditions
@@ -35,12 +36,13 @@ particulières relatives à la pratique de cette intervention et fixe la procéd
 Art. 2
 
 Autorités
-a) Service de planning familial et d’information sexuelle
-1 Le Service de planning familial et d’information sexuelle est le centre
-public de consultation en matière de grossesse. Il informe et conseille
-également le public et toutes les personnes qui le souhaitent sur les
-questions liées à une éventuelle interruption de grossesse. Il assure
-également le suivi des personnes qui le demandent.
+a) Secteur planning familial et information sexuelle du Service
+du médecin cantonal
+1 Le secteur planning familial et information sexuelle du Service du
+médecin cantonal est le centre public de consultation en matière de
+grossesse. Il informe et conseille également le public et toutes les personnes
+qui le souhaitent sur les questions liées à une éventuelle interruption de
+grossesse. Il assure également le suivi des personnes qui le demandent.
 2 Il collabore avec les hôpitaux et les médecins du canton, en mettant à leur
 disposition des informations sur leurs prestations et des informations
 générales concernant l’interruption de grossesse.
@@ -49,18 +51,16 @@ générales concernant l’interruption de grossesse.
 
 Interruption non punissable de grossesse, procédure à suivre – O
 
-Art. 3
-
 821.0.14
 
+Art. 3
 b) Service du médecin cantonal
-
 1 Le Service du médecin cantonal, conformément à la législation sur la
-
 santé, contrôle si les interruptions de grossesse se font dans les règles de
 l’art et si les professionnels de la santé remplissent leur devoir en la
 matière.
 2 Il tient un fichier anonymisé des interruptions de grossesse.
+
 Art. 4
 
 c) Direction de la santé et des affaires sociales
@@ -110,30 +110,22 @@ Interruption non punissable de grossesse, procédure à suivre – O
 enceinte, la conseiller, l’informer des risques médicaux de l’intervention et
 lui remettre le dossier d’information établi par la Direction.
 Art. 9
-
 c) Femme enceinte de moins de 16 ans
-
 Le ou la médecin gynécologue qui procède à une interruption de grossesse
 d’une femme de moins de 16 ans doit s’assurer qu’un entretien avec un
-collaborateur ou une collaboratrice du Service de planning familial et
-d’information sexuelle a eu lieu. La Direction établit une formule
-d’attestation à cet effet.
+collaborateur ou une collaboratrice du secteur planning familial et
+information sexuelle du Service du médecin cantonal a eu lieu. La
+Direction établit une formule d’attestation à cet effet.
 Art. 10
-
 Interruption de grossesse après douze semaines
-
 L’avis médical exigé à l’article 119 al. 1 CPS doit être fait par écrit. Il est
 intégré au dossier de la patiente. Cet avis médical peut également être établi
 par un ou une autre médecin que celui ou celle qui procède à l’interruption
 de grossesse, à condition qu’il ou elle soit autorisé-e à pratiquer dans le
 canton de Fribourg.
 Art. 11
-
 Transfert des informations et protection des données
-
-1
-
-Le ou la médecin gynécologue qui a procédé à une interruption de
+1 Le ou la médecin gynécologue qui a procédé à une interruption de
 grossesse doit le déclarer sur la formule officielle à l’intention du Service
 du médecin cantonal.
 2 Les informations personnelles sont soumises au secret médical. Tout

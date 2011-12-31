@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.14"
 title: "Verordnung über das Verfahren bei straflosem Schwangerschaftsabbruch"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/29262/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/29264/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6165"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ vom 24. September 2002
 
 über das Verfahren bei straflosem
 Schwangerschaftsabbruch
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 119 und 120 des Schweizerischen
 Strafgesetzbuches vom 21. Dezember 1937 (StGB);
@@ -27,9 +26,7 @@ auf Antrag der Direktion für Gesundheit und Soziales,
 
 beschliesst:
 Art. 1
-
 Gegenstand
-
 Diese Verordnung führt die Bestimmungen des Schweizerischen
 Strafgesetzbuches über den straflosen Schwangerschaftsabbruch aus. Sie
 bezeichnet die zuständigen Behörden, präzisiert die besonderen
@@ -38,29 +35,32 @@ Verfahren.
 Art. 2
 
 Behörden
-a) Dienst für Familienplanung und Sexualinformation
-1 Der Dienst für Familienfragen und Sexualinformation ist die öffentliche
-Beratungsstelle für Schwangerschaftsfragen. Er informiert und berät die
-Öffentlichkeit und alle Personen, die dies wünschen, ebenfalls über Fragen
-im Zusammenhang mit einem allfälligen Schwangerschaftsabbruch. Er
-gewährleistet die Weiterbetreuung von Personen, die dies verlangen.
+a) Sektor für Familienplanung und Sexualinformation des
+Kantonsarztamtes
+1
+Der Sektor für Familienplanung und Sexualinformation des
+Kantonsarztamtes
+ist
+die
+öffentliche
+Beratungsstelle
+für
+Schwangerschaftsfragen. Er informiert und berät die Öffentlichkeit und alle
+Personen, die dies wünschen, ebenfalls über Fragen im Zusammenhang mit
+einem allfälligen Schwangerschaftsabbruch. Er gewährleistet die
+Weiterbetreuung von Personen, die dies verlangen.
 2 Er arbeitet mit den Spitälern und Ärzten des Kantons zusammen, indem er
 ihnen Informationen über seine Dienstleistungen und allgemeine
 Informationen über den Schwangerschaftsabbruch zur Verfügung stellt.
-
 1
 
 Verfahren bei straflosem Schwangerschaftsabbruch – V
 
-Art. 3
-
 821.0.14
 
+Art. 3
 b) Kantonsarztamt
-
-1
-
-Das Kantonsarztamt überwacht gemäss der Gesetzgebung über das
+1 Das Kantonsarztamt überwacht gemäss der Gesetzgebung über das
 Gesundheitswesen, ob die Schwangerschaftsabbrüche fachgerecht
 durchgeführt werden und ob die Gesundheitsfachpersonen ihre Aufgaben in
 diesem Gebiet erfüllen.
@@ -119,12 +119,10 @@ Die Direktion erstellt zu diesem Zweck ein Formular.
 
 Verfahren bei straflosem Schwangerschaftsabbruch – V
 
-Art. 8
-
 821.0.14
 
+Art. 8
 b) Gespräch und Übermittlung von Informationen
-
 Die
 Gynäkologinnen
 und
@@ -136,9 +134,7 @@ Gespräch mit der schwangeren Frau führen, sie beraten, sie über die
 gesundheitlichen Risiken des Eingriffs informieren und ihr den von der
 Direktion erstellten Leitfaden aushändigen.
 Art. 9
-
 c) Schwangere Frau unter 16 Jahren
-
 Die
 Gynäkologinnen
 und
@@ -147,9 +143,9 @@ die
 einen
 Schwangerschaftsabbruch bei einer Frau unter 16 Jahren vornehmen,
 müssen sich vergewissern, dass mit einer Mitarbeiterin oder einem
-Mitarbeiter des Dienstes für Familienplanung und Sexualinformation ein
-Gespräch stattgefunden hat. Die Direktion erstellt zu diesem Zweck ein
-Bestätigungsformular.
+Mitarbeiter des Sektors für Familienplanung und Sexualinformation des
+Kantonsarztamtes ein Gespräch stattgefunden hat. Die Direktion erstellt zu
+diesem Zweck ein Bestätigungsformular.
 Art. 10
 
 Schwangerschaftsabbruch nach 12 Wochen
@@ -175,7 +171,9 @@ amtlichen Formular dem Kantonsarztamt mitteilen.
 Daten zu statistischen Zwecken muss vorgängig der Kantonale Behörde für
 Öffentlichkeit und Datenschutz zur Stellungnahme unterbreitet werden.
 Art. 12
+
 Inkrafttreten
+
 Diese Verordnung tritt am 1. Oktober 2002 in Kraft.
 
 3
