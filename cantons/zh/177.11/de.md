@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.11"
 title: "Personalverordnung"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/128582/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/128584/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22910"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ I. Allgemeine Bestimmungen
 § 1. 1 Diese Verordnung regelt den Vollzug des Personalgesetzes2 Zweck,
 Geltungsfür das Personal der Verwaltung und der Rechtspflege.
 bereich,
-2 In dieser Verordnung werden bezeichnet16
+2 In dieser Verordnung werden bezeichnet15
 Begriffe
 a. als Personal der Verwaltung: das Personal der Zentral- und Bezirksverwaltung und der unselbständigen staatlichen Anstalten,
 b. als Personal der Rechtspflege: das Personal der obersten kantonalen Gerichte, der dem Obergericht angegliederten Gerichte, der
@@ -28,13 +28,13 @@ und der Notariate,
 c. als Direktion: die Direktionen des Regierungsrates und die Staatskanzlei.
 § 2. 1 Soweit keine besonderen gesetzlichen Vorschriften beste- Behörden
 hen, gelten das Personalgesetz2 und seine Ausführungsbestimmungen im Nebenamt
-auch für16
+auch für15
 a.
 die Mitglieder und Ersatzmitglieder der Bezirksräte,
 b.
 nicht vollamtliche Bezirksrichterinnen und Bezirksrichter sowie
 Ersatzmitglieder der Bezirksgerichte,
-c.16, 17 die Mitglieder des Verkehrsrates,
+c.15, 16 die Mitglieder des Verkehrsrates,
 d.
 die Mitglieder des Handelsgerichts, die Beisitzenden der Arbeitsgerichte und der Mietgerichte sowie die Mitglieder und Ersatzmitglieder des Landwirtschaftsgerichts,
 e.
@@ -46,7 +46,7 @@ für die Mitglieder der Kommissionen des Regierungsrates und seiner
 Direktionen sowie für Personen mit weiteren nebenamtlichen Aufgaben nach Massgabe der besonderen Verordnungen und Beschlüsse des
 Regierungsrates.
 
-1. 7. 11 - 73
+1. 1. 12 - 75
 
 1
 
@@ -135,7 +135,7 @@ die Stellen ab Lohnklasse 24 ein sowie neugeschaffene Stellen, für die
 der Einreihungsplan keine Richtposition vorsieht. Sie bestimmen die
 Zuständigkeit zur Einreihung bis Lohnklasse 23.
 
-1. 7. 11 - 73
+1. 1. 12 - 75
 
 3
 
@@ -190,8 +190,8 @@ Einreihungsklasse 29 keine.
 Anfangslohn,
 Anlaufstufen
 
-§ 15. 1 Der Anfangslohn wird in der Regel in den Lohnstufen 1–
-17 der Einreihungsklasse festgesetzt.14
+§ 15. 1 Der Anfangslohn wird in der Regel in den Lohnstufen 1–17
+der Einreihungsklasse festgesetzt.14
 
 4
 
@@ -232,7 +232,7 @@ Individuelle Lohnerhöhung in die erste Leistungsklasse gewährt werden.
 Lohnerhöhung in die zweite Leistungsklasse gewährt werden.
 3 Der Regierungsrat regelt die Lohnentwicklung bei der Überführung in die neue Klasse.
 
-1. 7. 11 - 73
+1. 1. 12 - 75
 
 5
 
@@ -325,7 +325,7 @@ die Einzelheiten.14
 4 Einmalzulagen sind nur im Rahmen der bewilligten Kredite und
 Quoten zulässig.14
 
-1. 7. 11 - 73
+1. 1. 12 - 75
 
 7
 
@@ -381,22 +381,22 @@ Personalverordnung
 3 Der Regierungsrat, das Obergericht und der Kantonsrat legen
 den Beschäftigungsgrad in der Regel auf Beginn der Amtsdauer, bei
 Bedarf auch während derselben, auf der Grundlage der Geschäftslast
-der betreffenden Behörde fest.16
+der betreffenden Behörde fest.15
 
 § 30. Die Mitglieder der Bezirksräte und die nicht vollamtlichen BezirksMitglieder der Bezirksgerichte werden gemäss Lohnklasse 23 besoldet. behörden
-§ 31.16 1 Die Mitglieder des Baurekursgerichts werden gemäss BaurekursLohnklasse 23, die Abteilungspräsidentinnen und Abteilungspräsi- gericht
+§ 31.15 1 Die Mitglieder des Baurekursgerichts werden gemäss BaurekursLohnklasse 23, die Abteilungspräsidentinnen und Abteilungspräsi- gericht
 denten gemäss Lohnklasse 24 entlöhnt.
 2 Das Verwaltungsgericht legt die Höhe der besonderen Entschädigungen für Referententätigkeit, Teilnahme an Augenscheinen, schriftliche Fachberichte und für weitere besondere Leistungen sowie die
 jährlichen Zulagen für die Gerichtspräsidentin oder den Gerichtspräsidenten und die Gerichtsvizepräsidentin oder den Gerichtsvizepräsidenten fest.
 § 32. 1 Die Mitglieder des Verkehrsrates werden gemäss Lohn- Verkehrsrat
-klasse 24 entlöhnt.16, 17
+klasse 24 entlöhnt.15, 16
 2 Für jede Sitzung wird ihnen ausserdem das gleiche Taggeld wie
 den Mitgliedern der Kommissionen des Kantonsrates ausgerichtet,
 ausgenommen die Vertreterinnen oder Vertreter des Kantons im Verkehrsrat.
 
 2. Taggelder und weitere Vergütungen
 § 33. Die Mitglieder nebenamtlicher Behörden nach §§ 34, 38 Grundsatz
-und 39 erhalten Taggelder gemäss dem Minimum der jeweiligen Lohnklasse.16 Diese gelten für eine ganztägige Beanspruchung und schliessen den Anteil für Ferien und Frei-Tage sowie, soweit nichts anderes
+und 39 erhalten Taggelder gemäss dem Minimum der jeweiligen Lohnklasse.15 Diese gelten für eine ganztägige Beanspruchung und schliessen den Anteil für Ferien und Frei-Tage sowie, soweit nichts anderes
 bestimmt ist, den Aufwand für Vorbereitungen mit ein. Für Beanspruchungen von weniger als einem Tag wird die Vergütung anteilmässig
 ausgerichtet.
 § 34. 1 Ersatzmitglieder der Bezirksräte erhalten ein Taggeld Ersatzmitglieder
@@ -407,7 +407,7 @@ Lohnklasse 24. Die Präsidentin oder der Präsident des Bezirksgerichts
 kann für Referate oder die Beteiligung an der Prozessleitung nach
 Massgabe der geleisteten Arbeit zusätzlich ganze oder halbe Taggelder
 gewähren.
-1. 7. 11 - 73
+1. 1. 12 - 75
 
 9
 
@@ -417,7 +417,7 @@ des Baurekursgerichts
 
 Personalverordnung
 
-§ 35.16 Ersatzmitglieder des Baurekursgerichts erhalten eine Fallpauschale, die das Verwaltungsgericht festlegt. Für Referententätigkeit,
+§ 35.15 Ersatzmitglieder des Baurekursgerichts erhalten eine Fallpauschale, die das Verwaltungsgericht festlegt. Für Referententätigkeit,
 Augenscheine und Fachberichte werden zusätzlich die besonderen
 Vergütungen nach § 31 ausgerichtet.
 § 36.9
@@ -425,7 +425,7 @@ Vergütungen nach § 31 ausgerichtet.
 
 Handelsgericht
 
-§ 38.16 1 Handelsrichterinnen und Handelsrichter erhalten, die Vorbereitung eingeschlossen, ein Taggeld gemäss Lohnklasse 25.
+§ 38.15 1 Handelsrichterinnen und Handelsrichter erhalten, die Vorbereitung eingeschlossen, ein Taggeld gemäss Lohnklasse 25.
 2 Das Obergericht bestimmt für die Handelsrichterinnen und Handelsrichter die Vergütung für die Vorbereitung einer in der Folge nicht
 stattfindenden Sitzung und für die Mitwirkung bei Zirkularbeschlüssen. Für ausserordentliche Bemühungen kann die oder der Vorsitzende eine angemessene Zulage bewilligen.
 
@@ -434,11 +434,11 @@ Mietgerichte,
 Schlichtungsbehörden,
 Landwirtschaftsgericht
 
-§ 39. 1 Beisitzende der Arbeits- und Mietgerichte sowie die Mitglieder der Paritätischen Schlichtungsbehörden in Miet- und Pachtsachen erhalten ein Taggeld gemäss Lohnklasse 23.16
+§ 39. 1 Beisitzende der Arbeits- und Mietgerichte sowie die Mitglieder der Paritätischen Schlichtungsbehörden in Miet- und Pachtsachen erhalten ein Taggeld gemäss Lohnklasse 23.15
 2 Die Mitglieder der Paritätischen Schlichtungsbehörde für Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 19955 erhalten
 ein Taggeld gemäss Lohnklasse 23. Für die Vorsitzende oder den Vorsitzenden und für deren Stellvertretung gelten die Ansätze für Ersatzmitglieder der Bezirksgerichte; für die Beanspruchung ausserhalb von
 Sitzungen werden nach Massgabe der geleisteten Arbeit zusätzliche
-halbe oder ganze Taggelder ausgerichtet.16
+halbe oder ganze Taggelder ausgerichtet.15
 3 Den Mitgliedern und Ersatzmitgliedern des Landwirtschaftsgerichts wird ein Taggeld gemäss Lohnklasse 25 ausgerichtet. Die Präsidentin oder der Präsident und deren Stellvertretung erhalten für jede
 Sitzung ein Taggeld gemäss Lohnklasse 26.
 4 Das Taggeld einer Juristischen Sekretärin oder eines Juristischen
@@ -452,7 +452,7 @@ Vergütungen ausrichten.
 Ersatz der
 Fahrauslagen
 
-§ 40.16 Den in §§ 34, 35, 38 und 39 dieser Verordnung genannten
+§ 40.15 Den in §§ 34, 35, 38 und 39 dieser Verordnung genannten
 Behördenmitgliedern steht der Einsatz der Fahrauslagen vom Wohnort zum Arbeitsort gemäss den Regelungen betreffend den Ersatz der
 dienstlichen Auslagen zu.
 
@@ -493,7 +493,7 @@ Bundesgesetz über die Familienzulagen vom 24. März 20066 und dem Recht
 hierzu erlassenen kantonalen Einführungsrecht4.
 § 44.12
 
-1. 7. 11 - 73
+1. 1. 12 - 75
 
 11
 
@@ -586,7 +586,7 @@ oder dem Vorsitzenden der Stichentscheid zu.
 3 Über die Sitzungen wird ein Beschlussprotokoll geführt. Dieses
 wird der Amtsleitung zugestellt.
 
-1. 7. 11 - 73
+1. 1. 12 - 75
 
 13
 
@@ -666,15 +666,15 @@ In Kraft seit 1. Januar 2009.
 seit 1. Januar 2010.
 14 Fassung gemäss RRB vom 17. Juni 2009 (OS 65, 98; ABl 2009, 1076). In Kraft
 seit 1. Januar 2010.
-15 Fassung gemäss RRB vom 17. November 2010 (OS 65, 997; ABl 2010, 2610).
-In Kraft seit 1. Januar 2011.
-16 Fassung gemäss RRB vom 3. November 2010 (OS 66, 322; ABl 2010, 2407). In
+15 Fassung gemäss RRB vom 3. November 2010 (OS 66, 322; ABl 2010, 2407). In
 Kraft seit 1. Januar 2011.
-17 Fassung gemäss RRB vom 11. Februar 2009 (OS 64, 270; ABl 2009, 339). In
+16 Fassung gemäss RRB vom 11. Februar 2009 (OS 64, 270; ABl 2009, 339). In
 Kraft seit 1. Juli 2011.
+17 Fassung gemäss RRB vom 2. November 2011 (OS 66, 978; ABl 2011, 3236).
+In Kraft seit 1. Januar 2012.
 2
 
-1. 7. 11 - 73
+1. 1. 12 - 75
 
 15
 
@@ -682,7 +682,7 @@ Kraft seit 1. Juli 2011.
 
 Personalverordnung
 
-Anhang15
+Anhang17
 Mindest- und Höchstbeträge der Lohnklassen
 Lohnklasse
 
@@ -720,65 +720,65 @@ Maximum (LS 29)
 28
 29
 
-45 598
-46 194
-46 949
-47 884
-49 014
-50 359
-51 936
-53 774
-55 881
-58 280
-61 002
-64 063
-67 486
-71 295
-75 515
-80 167
-85 279
-90 873
-96 191
-102 836
-110 040
-117 048
-125 464
-134 528
-144 266
-154 709
-165 884
-177 829
-190 563
+45 826
+46 425
+47 184
+48 123
+49 259
+50 611
+52 196
+54 043
+56 160
+58 571
+61 307
+64 383
+67 823
+71 651
+75 893
+80 568
+85 705
+91 327
+96 672
+103 350
+110 590
+117 633
+126 091
+135 201
+144 987
+155 483
+166 713
+178 718
+191 516
 
-65 840
-66 714
-67 820
-69 181
-70 832
-72 797
-75 103
-77 777
-80 857
-84 363
-88 335
-92 807
-97 012
-102 573
-108 732
-114 736
-122 198
-130 370
-139 284
-148 985
-159 504
-170 889
-183 178
-196 408
-210 626
-225 872
-242 191
-254 293*
-266 788**
+66 169
+67 048
+68 159
+69 527
+71 186
+73 161
+75 479
+78 166
+81 261
+84 785
+88 777
+93 271
+97 497
+103 086
+109 276
+115 310
+122 809
+131 022
+139 980
+149 730
+160 302
+171 743
+184 094
+197 390
+211 679
+227 001
+243 402
+255 564*
+268 122**
 
 * In Lohnklasse 28 entspricht das Maximum der LS 27.
 ** In Lohnklasse 29 entspricht das Maximum der LS 25.
