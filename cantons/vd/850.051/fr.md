@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.051"
 title: "LOI sur l'action sociale vaudoise"
 lang: "fr"
-version: "2011-10-01"
-source: "https://www.lexfind.ch/tolv/114290/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/114307/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21037"
 format: "pdf"
 ---
 
-Adopté le 02.12.2003, entrée en vigueur le 01.01.2006 - Etat au 01.10.2011 (en vigueur)
+Adopté le 02.12.2003, entrée en vigueur le 01.01.2006 - Etat au 01.01.2013 (en vigueur)
 
 LOI
 sur l'action sociale vaudoise
@@ -140,39 +140,46 @@ Art. 7
 Compétences générales
 1
 Le département :
-a. veille en tant qu'autorité de surveillance, à l'application conforme de la présente loi; les dispositions des articles
-137 et suivants de la loi sur les communes As'appliquent par analogie;
+a.
+
+veille en tant qu'autorité de surveillance, à l'application conforme de la présente loi ; les dispositions des
+articles 137 et suivants de la loi sur les communes As'appliquent par analogie ;
 b. prend toute mesure utile pour déceler rapidement de nouvelles problématiques sociales susceptibles de justifier
-ou modifier son intervention;
+ou modifier son intervention ;
 c. contrôle l'application de la présente loi, des directives du département et vérifie les données financières et
-administratives qui en découlent;
-d. collabore avec les partenaires publics et privés et veille à une bonne coordination de l'action sociale;
+administratives qui en découlent ;
+d. collabore avec les partenaires publics et privés et veille à une bonne coordination de l'action sociale ;
 e. organise, avec le Service de l'emploi (ci-après : SDE) la collaboration des Offices régionaux de placement
-(ci-après : ORP) avec les autorités d'application en matière d'insertion;
-f. élabore les directives nécessaires au fonctionnement de l'action sociale;
+(ci-après : ORP) avec les autorités d'application en matière d'insertion ;
+f. élabore les directives nécessaires au fonctionnement de l'action sociale ;
 g. assure la formation des collaborateurs du département et, conjointement avec les associations de communes,
-celle des autorités d'application pour l'exécution de la présente loi;
+celle des autorités d'application pour l'exécution de la présente loi ;
 h. exerce l'action alimentaire conformément à l'article 329, alinéa 3 du Code civil B;
 i. engage la poursuite en vue de l'exécution forcée des décisions entrées en force au sens de l'article 43 de la
-présente loi;
+présente loi ;
 j. avalise la dénonciation ou, le cas échéant, dénonce aux autorités pénales compétentes les infractions à la
-présente loi;
-k. signale à la justice de paix les cas où une tutelle devrait être instituée (art. 369, al. 2 du Code civil; art. 379 du
-Code de procédure civile C);
-l. cautionne, sur demande des autorités d'application, l'allocation par celles-ci d'aides financières exceptionnelles;
+présente loi ;
+k. signale à la justice de paix les cas où une tutelle devrait être instituée (art. 369, al. 2 du Code civil ; art. 379 du
+Code de procédure civile C) ;
+l. cautionne, sur demande des autorités d'application, l'allocation par celles-ci d'aides financières exceptionnelles ;
 m. signale à l'autorité tutélaire les cas où les tuteurs ou curateurs négligent leurs devoirs envers leurs pupilles
-relevant de la présente loi;
+relevant de la présente loi ;
 n. traite avec le Département fédéral de justice et police ou avec les représentants diplomatiques intéressés, en cas
-d'aide financière allouée à des étrangers;
+d'aide financière allouée à des étrangers ;
 o. traite avec les gouvernements cantonaux s'agissant de l'octroi du RI aux Confédérés.
+
 Art. 8
 Compétences particulières 1
 1
 Le département applique l'action sociale dans certains domaines ou pour certaines catégories de personnes, notamment :
-a. l'aide aux personnes sous mandat suivies par la Fondation vaudoise de probation;
-b. l'aide aux personnes suivies par l'Office du tuteur général;
-c. l'aide aux victimes d'infractions.
+a.
+b.
+c.
 2
+
+l'aide aux personnes sous mandat suivies par la Fondation vaudoise de probation ;
+l'aide aux personnes suivies par l'Office du tuteur général ;
+l'aide aux victimes d'infractions.
 
 Le département, par le Service des assurances sociales et de l'hébergement (ci- après : SASH), applique l'aide aux
 personnes hospitalisées, ainsi qu'aux personnes hébergées dans des établissements médico-sociaux non reconnus d'intérêt
@@ -233,7 +240,7 @@ Evaluation
 Les effets de la présente loi sont évalués périodiquement.
 2
 
-Le Service cantonal de recherche et d'information statistiques (SCRIS) est chargé, en collaboration avec le département,
+Le Service cantonal de recherche et d'information statistiques (SCRIS) Aest chargé, en collaboration avec le département,
 de définir, rassembler, traiter et analyser les données collectées par le département et les autorités d'application.
 
 Chapitre II
@@ -251,7 +258,7 @@ CSC).
 Le CSC est compétent pour appliquer l'action sociale aux personnes sans domicile fixe ou rapatriées au sens de l'article 3
 de la loi fédérale sur l'assistance des Suisses de l'étranger A.
 Art. 16
-Centre social d'intégration des réfugiés 6
+Centre social d'intégration des réfugiés 6, 10
 1
 Il est institué, au sein du SPAS, un Centre social d'intégration des réfugiés (ci-après : CSIR).
 2
@@ -261,11 +268,12 @@ a.
 b.
 c.
 
-aux personnes réfugiées statutaires au bénéfice d'une autorisation de séjour ou d'établissement depuis moins de
-cinq ans dès la décision d'octroi d'asile ;
-aux personnes réfugiées au bénéfice d'une admission provisoire depuis moins de cinq ans ;
-aux personnes apatrides au bénéfice d'une autorisation de séjour ou d'une admission provisoire depuis moins de
-cinq ans dès la reconnaissance de leur statut.
+aux personnes réfugiées statutaires et apatrides au bénéfice d'une autorisation de séjour ou d'établissement au
+maximum durant cinq ans dès la date d'entrée en Suisse ;
+aux personnes réfugiées au bénéfice d'une admission provisoire au maximum durant sept ans dès la date
+d'entrée en Suisse ;
+aux personnes apatrides au bénéfice d'une admission provisoire au maximum durant sept ans dès la date
+d'entrée en Suisse.
 
 Art. 17
 Organisation
@@ -311,7 +319,6 @@ m. solliciter la collaboration des services sociaux cantonaux, des organismes pu
 délégataires qui poursuivent, sur le plan local et régional, des buts proches ou similaires à ceux qui sont fixés
 par la présente loi ;
 n. signaler au département les infractions à la présente loi.
-
 Art. 19
 Frais de sépulture
 1
@@ -420,10 +427,11 @@ SECTION I
 PRESTATION FINANCIÈRE
 
 Art. 31
-Définition 3, 6, 9
+Définition 3, 6, 9, 10
 1
-La prestation financière est composée d'un montant forfaitaire et d'un supplément correspondant au loyer effectif dans les
-limites fixées par le règlement A.
+La prestation financière est composée d'un montant forfaitaire pour l'entretien, d'un montant forfaitaire destiné à couvrir
+les frais particuliers pour les adultes et d'un supplément correspondant au loyer effectif dans les limites fixées par le
+règlement A.
 1bis
 
 …
@@ -432,13 +440,13 @@ limites fixées par le règlement A.
 
 La prestation financière est accordée dans les limites d'un barème établi par le règlement, après déduction des ressources
 du requérant, de son conjoint ou partenaire enregistré ou de la personne qui mène de fait une vie de couple avec lui et de
-ses enfants à charge.
+ses enfants mineurs à charge.
 2bis
 
-Le barème peut prévoir des limites inférieures s'agissant du loyer effectif et du montant forfaitaire alloués aux jeunes
-adultes âgés de 18 à 25 ans révolus, vivant seuls, sans charge de famille et sans activité lucrative. Le montant forfaitaire ne
-peut toutefois être inférieur au forfait pour l'entretien recommandé par la Conférence suisse des institutions d'action sociale
-(CSIAS).
+Le barème peut prévoir des limites inférieures s'agissant du montant forfaitaire pour l'entretien alloué aux jeunes adultes
+âgés de 18 à 25 ans révolus, vivant seuls, sans charge de famille et sans activité lucrative, ainsi qu'un montant forfaitaire
+pour le loyer et les charges. Le montant forfaitaire pour l'entretien ne peut toutefois être inférieur au forfait pour l'entretien
+recommandé par la Conférence suisse des institutions d'action sociale (CSIAS).
 2ter
 
 Le barème peut prévoir un supplément forfaitaire lorsque le jeune adulte visé par l’alinéa 2bis est inscrit à l'ORP ou
@@ -446,18 +454,18 @@ effectue une mesure d'insertion sociale ou professionnelle, ou un stage non rém
 3
 
 Une franchise est prise en compte lors de la déduction de ces ressources lorsque celles-ci proviennent d'une activité
-lucrative, à condition que cette activité ne constitue pas une mesure d'insertion professionnelle. Le règlement fixe les
-modalités et le montant de la franchise.
+lucrative, à condition que cette activité ne constitue pas une mesure d'insertion sociale ou professionnelle. Le règlement
+fixe les modalités et le montant de la franchise.
 Art. 32
 Limites de fortune
 1
 Cette prestation financière est versée selon les conditions de ressources prévues par la Conférence suisse des institutions
 d'action sociale (CSIAS).
 Art. 33
-Frais particuliers et charges
+Frais hors forfait 10
 1
-Selon les cas, certaines charges peuvent être déduites du revenu et des frais particuliers peuvent être payés en raison de
-problèmes en relation, notamment, avec l'état de santé, la situation économique, professionnelle et familiale du bénéficiaire.
+Les frais d'acquisition de revenu et d'insertion, de santé, de logement et les frais relatifs aux enfants mineurs dans le
+ménage, dûment justifiés, peuvent être payés en sus des forfaits entretien et frais particuliers.
 Art. 34
 Bénéficiaires
 1
@@ -602,16 +610,15 @@ Compensation 9
 L'autorité compétente peut compenser les montants indûment perçus avec les prestations futures en prélevant chaque mois
 un montant équivalent à 15% de la prestation financière allouée.
 Art. 44
-Prescription
+Prescription 10
 1
 L'obligation de remboursement se prescrit par dix ans à compter du jour où la dernière prestation a été versée. A l'égard
 des héritiers de la personne aidée, l'obligation de remboursement se prescrit par une année dès la dévolution de la
 succession.
 2
 
-Lorsqu'un bénéficiaire a induit en erreur l'autorité compétente sur sa situation financière, le délai de prescription court dès
-que l'erreur a été découverte. Toutefois la prescription est acquise dans tous les cas après vingt ans à compter du jour où la
-dernière prestation a été versée.
+…
+
 Art. 45
 Sanctions
 1
@@ -626,16 +633,18 @@ Effet suspensif 7
 1
 Les sanctions administratives au sens de l'article 45 sont directement exécutoires. Les recours n'ont pas d'effet suspensif.
 Art. 46
-Subrogation 9
+Subrogation 9, 10
 1
 Le bénéficiaire qui a déposé ou qui dépose une demande de prestations d'assurances sociales ou privées ou d'avances sur
-pensions alimentaires ou de bourses d'études en informe sans délai l'autorité compétente. Si ces prestations d'assurance sont
-octroyées rétroactivement, le bénéficiaire est tenu de restituer les montants reçus au titre de prestations du RI (y compris les
-frais particuliers ou circonstanciels).
+pensions alimentaires ou de bourses d'études ou de prestations complémentaires cantonales pour famille ou de prestations
+cantonales de la rente-pont en informe sans délai l'autorité compétente. Si ces prestations d'assurance sont octroyées
+rétroactivement, les montants reçus au titre de prestations du RI sont considérés comme des avances et le bénéficiaire est
+tenu de les restituer (y compris les frais particuliers ou exceptionnels).
 2
 
-L'autorité ayant octroyé le RI est subrogée dans les droits du bénéficiaire à concurrence des montants versés par elle.
-
+L'autorité ayant octroyé le RI est subrogée dans les droits du bénéficiaire à concurrence des montants versés par elle et
+peut demander aux assurances concernées que les arrérages des rentes soient versés en ses mains jusqu'à concurrence des
+prestations allouées.
 3
 
 L'Etat est subrogé aux droits des bénéficiaires créanciers de contributions au titre de l'obligation d'entretien ou de la dette
@@ -968,7 +977,7 @@ Tableau des modifications ( LASV )
 850.051
 
 en vigueur
-Etat au 01.10.2011
+Etat au 01.01.2013
 
 Loi sur l'action sociale vaudoise (LASV)
 du 02.12.2003
@@ -1328,9 +1337,14 @@ Art.
 Alinéa(s)
 1bis
 2bis-2ter
-1
 
 En vigueur le
+
+1
+
+850.051-10
+
+modif. en
 
 Etat
 Abrogation
@@ -1338,8 +1352,82 @@ Introduction
 Introduction
 Modification
 
+(RA/FAO 17.01.2012)
+
 historique
 historique
+historique
+historique
+
+ev le 01.01.2012
+
+(RA/FAO 09.03.2012)
+
+bloc le 13.12.2011
+Actes liés
+Art.
+16
+31
+33
+44
+46
+
+Alinéa(s)
+2
+1,2,2bis,3
+
+En vigueur le
+
+2
+1,2
+
+850.051-11
+
+modif. en
+
+Etat
+Modification
+Modification
+Modification
+Abrogation
+Modification
+
+(RA/FAO 26.06.2012)
+
+historique
+historique
+historique
+historique
+historique
+
+ev le 01.01.2013
+
+(RA/FAO 21.08.2012)
+
+bloc le 29.05.2012
+Actes liés
+Art.
+7
+
+Alinéa(s)
+1 k,m
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+8
+18
+
+1b
+1k
+
+Modification
+Modification
+
 historique
 historique
 
@@ -1399,6 +1487,13 @@ Comm. A : Règlement du 18.11.1977 d'application de la loi du 25 mai 1977 sur la
 sociales (RSV 850.051.1)
 Comm. B : Code civil suisse du 10.12.1907 (RS 210)
 Comm. C : Code de procédure civile du 14.12.1966 ( RSV 270.11)
+
+Art. 14
+
+lien vers article
+
+Comm. A : Actuellement Statistique Vaud, entité stratégique rattachée au Département des ﬁnances et
+des relations extérieures
 
 Art. 15
 
