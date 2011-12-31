@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "837.111"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2011-04-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/837.111/versions/1038/show_as_json"
+version: "2012-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/837.111/versions/1391/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/971"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>zum Einführungsgesetz zum Bundesgesetz über die Krankenversicher
 
 (V EG KVG)
 
-Vom 20.03.1996 (Stand 01.04.2011)
+Vom 20.03.1996 (Stand 01.01.2012)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf §§ 6, 8, 15 Abs. 3 und 21 Abs. 3 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung (EG KVG) vom 5. September 1995[^1] sowie Art. 10a Abs. 4 der Asylverordnung 2 vom 22. Mai 1991[^2],
+gestützt auf Art. 64a des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^1] und die §§ 6, 8, 15 Abs. 3 und 21 Abs. 3 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung (EG KVG) vom 5. September 1995[^2], \*
 
 beschliesst:
 
@@ -156,6 +156,16 @@ beschliesst:
 
 <sup>1</sup> Sofern die Prämienverbilligung ausbezahlt wird, erfolgt dies in der Regel spätestens im 3. Quartal.
 
+# 4<sup>bis</sup> Nichtbezahlung von Prämien und Kostenbeteiligungen \*
+
+###### § 16a \* Zuständige kantonale Behörde
+
+<sup>1</sup> Als zuständige kantonale Behörde gemäss Art. 64a Abs. 2 und 3 KVG wird die SVA Aargau bezeichnet.
+
+###### § 16b \* Revisionsstelle
+
+<sup>1</sup> Als vom Kanton zu bestimmende Revisionsstelle gemäss Art. 64a Abs. 3 KVG wird die Revisionsstelle des jeweiligen Versicherers nach Art. 86 KVV bezeichnet.
+
 # 5. Schluss- und Übergangsbestimmungen
 
 ###### § 17 Änderung bisherigen Rechts
@@ -224,12 +234,17 @@ Gut
 | 09.03.2011 | 01.04.2011 | § 2 | aufgehoben | 2011/2-04 |
 | 09.03.2011 | 01.04.2011 | § 3 | aufgehoben | 2011/2-04 |
 | 09.03.2011 | 01.04.2011 | § 4 | aufgehoben | 2011/2-04 |
+| 09.11.2011 | 01.01.2012 | Ingress | geändert | 2011/6-24 |
+| 09.11.2011 | 01.01.2012 | Titel 4<sup>bis</sup> | eingefügt | 2011/6-24 |
+| 09.11.2011 | 01.01.2012 | § 16a | eingefügt | 2011/6-24 |
+| 09.11.2011 | 01.01.2012 | § 16b | eingefügt | 2011/6-24 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.03.1996 | 01.05.1996 | Erstfassung | 1996 S. 69 |
+| Ingress | 09.11.2011 | 01.01.2012 | geändert | 2011/6-24 |
 | Titel 2. | 09.03.2011 | 01.04.2011 | aufgehoben | 2011/2-04 |
 | § 2 | 09.03.2011 | 01.04.2011 | aufgehoben | 2011/2-04 |
 | § 3 | 09.03.2011 | 01.04.2011 | aufgehoben | 2011/2-04 |
@@ -245,10 +260,13 @@ Gut
 | § 10d | 11.01.2006 | 01.01.2006 | eingefügt | 2006 S. 13 |
 | § 10e | 11.01.2006 | 01.01.2006 | eingefügt | 2006 S. 13 |
 | § 12 | 11.01.2006 | 01.01.2006 | totalrevidiert | 2006 S. 13 |
+| Titel 4<sup>bis</sup> | 09.11.2011 | 01.01.2012 | eingefügt | 2011/6-24 |
+| § 16a | 09.11.2011 | 01.01.2012 | eingefügt | 2011/6-24 |
+| § 16b | 09.11.2011 | 01.01.2012 | eingefügt | 2011/6-24 |
 | § 17a | 10.07.1996 | 01.08.1996 | eingefügt | 1996 S. 140 |
 
-[^1]: SAR 837.100
-[^2]: AS 1991 1166; aufgehoben (AS 1999 2318)
+[^1]: SR 832.10
+[^2]: SAR 837.100
 [^3]: SR 832.102
 [^4]: AGS Bd. 11 S. 29; aufgehoben (AGS 2006 S. 216)
 [^5]: SAR 320.111
