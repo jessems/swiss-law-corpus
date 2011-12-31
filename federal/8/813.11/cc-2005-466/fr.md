@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/466"
 title: "Ordonnance du 18 mai 2005 sur la protection contre les substances et les préparations dangereuses (Ordonnance sur les produits chimiques, OChim)"
 short: "OChim"
 lang: "fr"
-version: "2010-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/466/20101201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-466-20101201-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/466/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-466-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ les préparations dangereuses
 813.11
 
 (Ordonnance sur les produits chimiques, OChim)
-du 18 mai 2005 (Etat le 1er décembre 2010)
+du 18 mai 2005 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu la loi du 15 décembre 2000 sur les produits chimiques (LChim)1,
@@ -61,6 +61,7 @@ le traitement par les autorités d’exécution des données relatives aux subst
 
 sanitaires dans la mesure où l’ordonnance du 18 mai 2005 sur les produits biocides5
 ou l’ordonnance du 18 mai 2005 sur les produits phytosanitaires6 s’y réfère.
+
 RO 2005 2721
 1
 RS 813.1
@@ -72,8 +73,6 @@ RS 814.20
 RS 946.51
 5
 RS 813.12
-6
-RS 916.161
 
 1
 
@@ -122,6 +121,37 @@ sens de l’art. 7, al. 6, LPE.
 6 Seul l’art. 49 s’applique aux substances et préparations dangereuses importées et
 exportées après modification de leur étiquetage.12
 
+6
+
+7
+8
+9
+10
+
+11
+12
+
+2
+
+[RO 2005 3035 4097 5211, 2006 4851, 2007 821 ch. III 1469 annexe 4 ch. 54 1843 4541
+6291, 2008 2155 4377 annexe 5 ch. 11 5271, 2009 401 annexe 3 2845, 2010 2101.
+RO 2010 2331 art. 84]. Voir actuellement l’O du 12 mars 2010 (RS 916.161).
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
+RS 817.0
+RS 812.21
+[RO 1999 1780 2748 annexe 5 ch. 6, 2001 3294 ch. II 14, 2002 4065, 2003 4927,
+2005 973 2695 ch. II 19, 5555, 2007 4477 ch. IV 70, 2008 3655 4377 annexe 5 ch. 14,
+2009 2599, 2011 2405. RO 2011 5409 art. 77]. Voir actuellement l’O du 26 oct. 2011
+(RS 916.307).
+RS 514.54
+Introduit par le ch. I de l’O du 28 fév. 2007 (RO 2007 821). Nouvelle teneur selon le ch. I
+de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010 (RO 2010 5223).
+
+813.11
+
+Ordonnance
+
 Art. 2
 
 Définitions
@@ -130,37 +160,17 @@ Définitions
 
 a.
 
-7
-8
-9
-10
-11
-12
-
-2
-
 substance: tout élément chimique et ses composés, à l’état naturel ou obtenus par procédé de production, y compris tout additif nécessaire pour préserver la stabilité du produit et toute impureté dérivant du procédé, à
 l’exception de tout solvant qui peut être séparé sans affecter la stabilité de la
 substance ni modifier sa composition;
 
-Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
-(RO 2007 821).
-RS 817.0
-RS 812.21
-RS 916.307
-RS 514.54
-Introduit par le ch. I de l’O du 28 fév. 2007 (RO 2007 821). Nouvelle teneur selon le ch. I
-de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010 (RO 2010 5223).
-
-Ordonnance
-
 b.
-
-813.11
 
 …13
 
-c.14 fabricant:
+c.14
+
+fabricant:
 1. toute personne physique ou morale ayant son domicile, son siège social
 ou une succursale en Suisse et qui, à titre professionnel ou commercial,
 fabrique, produit ou importe des substances, des préparations ou des
@@ -175,6 +185,7 @@ d’origine,
 3. si une personne fait fabriquer en Suisse une substance, une préparation
 ou un objet par un tiers, elle est réputée fabricant à part entière si elle a
 son domicile, son siège social ou une succursale en Suisse.
+
 2 En outre, on entend par:
 
 a.15 objet: produit composé d’une ou de plusieurs substances ou préparations,
@@ -185,9 +196,18 @@ physique que par sa composition chimique;
 13
 14
 15
-16
 
-17
+Abrogée par le ch. I de l’O du 14 janv. 2009, avec effet au 1er fév. 2009 (RO 2009 401).
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
+Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
+(RO 2009 401).
+
+3
+
+813.11
+
+Produits chimiques
 
 b.
 
@@ -201,40 +221,30 @@ séquence d’un ou de plusieurs types d’unités monomères:
 1. contenant une simple majorité pondérale de molécules comprenant au
 moins trois unités monomères liées par liaison covalente à au moins
 une autre unité monomère ou une autre substance réactive, et
-
-Abrogée par le ch. I de l’O du 14 janv. 2009, avec effet au 1er fév. 2009 (RO 2009 401).
-Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
-(RO 2007 821).
-Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
-(RO 2009 401).
-JOCE no C 146 A du 15.6.1990, p.1, rectifié par JOCE no C 54 du 1.3.2002, p. 13.
-L’inventaire EINECS peut être consulté gratuitement auprès de l’organe de réception des
-notifications pour les produits chimiques, 3003 Berne; il peut également être consulté à
-l’adresse suivante: http://ecb.jrc.ec.europa.eu/esis/index.php?PGM=ein. *
-* Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le
-1er fév. 2009 (RO 2009 401).
-European inventory of existing commercial chemical substances (Inventaire européen des
-produits chimiques commercialisés). *
-* Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le
-1er fév. 2009 (RO 2009 401).
-
-3
-
-813.11
-
-Produits chimiques
-
 2.18 contenant une quantité inférieure à une simple majorité pondérale de
 molécules présentant le même poids moléculaire; ces molécules doivent
 être réparties sur un éventail de poids moléculaires, les écarts de poids
 moléculaire étant dus essentiellement aux différences de nombres
 d’unités monomères;
+
 cbis.19 monomère: substance capable de former des liens covalents avec une
 séquence d’autres molécules semblables ou non, dans les conditions de la
 réaction de formation du polymère pertinente pour le processus particulier;
 cter.20 unité monomère: forme réagie d’une substance monomère dans un polymère;
 d.21 produit intermédiaire: toute substance fabriquée et utilisée exclusivement
 pour des procédés de transformation chimique durant lesquels elle est transformée en une ou plusieurs autres substances;
+
+16
+
+17
+
+18
+19
+20
+21
+
+4
+
 e.
 
 produit secondaire: toute substance qui se forme par transformation chimique ou biochimique durant le stockage, l’emploi ou l’élimination d’une
@@ -246,7 +256,30 @@ classification: classement des substances selon les propriétés dangereuses
 définies aux art. 4 à 6 et mention des risques particuliers (phrases R) selon
 l’annexe 1, ch. 2.1 et 2.2;
 
+JOCE no C 146 A du 15.6.1990, p.1, rectifié par JOCE no C 54 du 1.3.2002, p. 13.
+L’inventaire EINECS peut être consulté gratuitement auprès de l’organe de réception des
+notifications pour les produits chimiques, 3003 Berne; il peut également être consulté à
+l’adresse suivante: http://ecb.jrc.ec.europa.eu/esis/index.php?PGM=ein. *
+* Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le
+1er fév. 2009 (RO 2009 401).
+European inventory of existing commercial chemical substances (Inventaire européen des
+produits chimiques commercialisés). *
+* Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le
+1er fév. 2009 (RO 2009 401).
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
+(RO 2010 5223).
+Introduite par le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
+(RO 2010 5223).
+Introduite par le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
+(RO 2010 5223).
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
+
+Ordonnance
+
 g.
+
+813.11
 
 représentant exclusif: toute personne physique ou morale habilitée par un
 fabricant dont le domicile ou le siège social est à l’étranger à notifier une
@@ -259,33 +292,6 @@ i.23 activités de recherche et développement axées sur les produits et les pr
 préparation ou un objet, dans le cadre de laquelle on utilise une installation
 pilote ou des essais de production pour définir le processus de production ou
 pour tester les domaines d’application de la substance;
-
-18
-19
-20
-21
-22
-23
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
-(RO 2010 5223).
-Introduite par le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
-(RO 2010 5223).
-Introduite par le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
-(RO 2010 5223).
-Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
-(RO 2007 821).
-Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
-(RO 2009 401).
-Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
-(RO 2009 401).
-
-813.11
-
-Ordonnance
-
 j.24 résumé d’essai consistant (robust study summary): un résumé détaillé des
 objectifs, des méthodes, des résultats et des conclusions d’un rapport d’essai
 complet, contenant des informations suffisantes pour permettre une évaluation indépendante de l’essai et réduisant au minimum la nécessité de prendre
@@ -297,7 +303,35 @@ base à la présente ordonnance sont comprises ici au sens de la LChim.
 
 Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16 décembre
 2008 relatif à la classification, à l’étiquetage et à l’emballage des substances et des
-mélanges, modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le règlement (CE) no 1907/2006 (Règlement SGH)25. 26
+mélanges, modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le règlement (CE) no 1907/2006 (Règlement SGH)25.26
+
+22
+23
+24
+25
+
+26
+
+Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
+(RO 2009 401).
+Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
+(RO 2009 401).
+Introduite par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
+(RO 2009 401).
+JO L 353 du 31.12.2008, p. 1. Ce texte peut être consulté à l’adresse suivante:
+www.cheminfo.ch *
+* Nouvelle teneur de la fin de la note selon le ch. I de l’O du 10 nov. 2010, en vigueur
+depuis le 1er déc. 2010 (RO 2010 5223). Il a été tenu compte de cette mod. dans tout le
+texte.
+Introduit par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
+(RO 2009 401).
+
+5
+
+813.11
+
+Produits chimiques
+
 Art. 327
 
 Propriétés dangereuses
@@ -312,12 +346,10 @@ Propriétés physico-chimiques dangereuses
 Sont réputées présenter des propriétés physico-chimiques dangereuses les substances
 et préparations qui ont l’une des propriétés suivantes:
 
-24
-25
-
-26
 27
 28
+
+6
 
 a.
 
@@ -328,29 +360,6 @@ b.
 
 comburantes: substances et préparations qui, au contact d’autres substances,
 notamment de substances inflammables, peuvent présenter une réaction fortement exothermique;
-
-Introduite par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
-(RO 2009 401).
-JO L 353 du 31.12.2008, p. 1. Ce texte peut être consulté à l’adresse suivante:
-www.cheminfo.ch *
-* Nouvelle teneur de la fin de la note selon le ch. I de l’O du 10 nov. 2010, en vigueur
-depuis le 1er déc. 2010 (RO 2010 5223). Il a été tenu compte de cette modification dans
-tout le présent texte.
-Introduit par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
-(RO 2009 401).
-Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
-(RO 2010 5223).
-Directive 67/548/CEE du Conseil, du 27 juin 1967, concernant le rapprochement des
-dispositions législatives, réglementaires et administratives relatives à la classification,
-l’emballage et l’étiquetage des substances dangereuses, JO L 196 du 16.8.1967, p. 1;
-modifiée en dernier lieu par la directive 2004/73/CE, JO L 152 du 30.4.2004, p. 1. Ce
-texte peut être consulté à l’adresse suivante: www.cheminfo.ch.
-
-5
-
-813.11
-
-Produits chimiques
 
 c.
 
@@ -373,15 +382,24 @@ e.
 inflammables: substances et préparations qui se caractérisent par un point
 d’éclair bas.
 
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
+(RO 2010 5223).
+Directive 67/548/CEE du Conseil, du 27 juin 1967, concernant le rapprochement des
+dispositions législatives, réglementaires et administratives relatives à la classification,
+l’emballage et l’étiquetage des substances dangereuses, JO L 196 du 16.8.1967, p. 1;
+modifiée en dernier lieu par la directive 2004/73/CE, JO L 152 du 30.4.2004, p. 1. Ce
+texte peut être consulté à l’adresse suivante: www.cheminfo.ch.
+
+813.11
+
+Ordonnance
+
 Art. 5
 
 Propriétés dangereuses pour la santé
 
 Sont réputées présenter des propriétés dangereuses pour la santé les substances et
 préparations qui présentent l’une des propriétés suivantes:
-
-6
-
 a.
 
 très toxiques: substances et préparations qui, par inhalation, ingestion ou
@@ -424,10 +442,6 @@ h.
 mutagènes: substances et préparations qui, par inhalation, ingestion ou pénétration cutanée, peuvent provoquer des défauts génétiques héréditaires ou en
 augmenter la fréquence;
 
-813.11
-
-Ordonnance
-
 i.
 
 toxiques pour la reproduction: substances et préparations qui, par inhalation,
@@ -441,6 +455,13 @@ Propriétés dangereuses pour l’environnement
 Sont réputées présenter des propriétés dangereuses pour l’environnement les substances et préparations qui, en cas de dispersion dans l’environnement, entraînent ou
 peuvent entraîner un risque immédiat ou différé pour une ou plusieurs composantes
 de l’environnement.
+
+7
+
+813.11
+
+Produits chimiques
+
 Art. 6a29
 
 Persistance, bioaccumulation et toxicité
@@ -464,37 +485,13 @@ Art. 7
 Dispositions générales32
 
 1 En vertu du contrôle autonome instauré par les art. 5 LChim et 26 LPE, le fabricant
+
 doit évaluer si les substances ou préparations peuvent mettre en danger la vie ou la
 santé humaines ou l’environnement. Il doit, conformément aux dispositions de la
 présente ordonnance:
-
 a.
-29
-30
-31
-
-32
 
 les classer;
-Introduit par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
-(RO 2009 401).
-Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
-(RO 2010 5223).
-Règlement (CE) no 1907/2006 du Parlement européen et du Conseil du 18 déc. 2006
-concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi
-que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le règlement (CEE) no 793/93 du Conseil et le règlement (CE) no 1488/94 de la Commission
-ainsi que la directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE,
-93/105/CE et 2000/21/CE de la Commission, JO L 396 du 30.12.2006, p. 1; modifié en
-dernier lieu par le règlement (UE) no 453/2010, JO L 133 du 31.5.2010, p. 1. Ce texte
-peut être consulté à l’adresse suivante: www.cheminfo.ch.
-Introduit par le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
-(RO 2010 5223).
-
-7
-
-813.11
-
-Produits chimiques
 
 b.
 
@@ -513,6 +510,39 @@ e.
 établir une fiche de données de sécurité.33
 
 1bis et 1ter ...34
+
+29
+30
+31
+
+32
+33
+34
+
+8
+
+Introduit par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
+(RO 2009 401).
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
+(RO 2010 5223).
+Règlement (CE) no 1907/2006 du Parlement européen et du Conseil du 18 déc. 2006
+concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi
+que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le règlement (CEE) no 793/93 du Conseil et le règlement (CE) no 1488/94 de la Commission
+ainsi que la directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE,
+93/105/CE et 2000/21/CE de la Commission, JO L 396 du 30.12.2006, p. 1; modifié en
+dernier lieu par le règlement (UE) no 453/2010, JO L 133 du 31.5.2010, p. 1. Ce texte
+peut être consulté à l’adresse suivante: www.cheminfo.ch.
+Introduit par le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
+(RO 2010 5223).
+Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
+(RO 2009 401).
+Introduits par le ch. I de l’O du 14 janv. 2009 (RO 2009 401). Abrogés par le ch. I de l’O
+du 10 nov. 2010, avec effet au 1er déc. 2010 (RO 2010 5223).
+
+813.11
+
+Ordonnance
+
 2 Dans le cas d’objets contenant des substances dangereuses (composants dange-
 
 reux) ou des substances évaluées PBT ou vPvB, le fabricant doit, en vertu du contrôle autonome instauré par l’art. 26 LPE, évaluer si ces substances peuvent mettre en
@@ -551,28 +581,6 @@ Classification par le fabricant
 67/548/CEE les substances qui ne font pas l’objet d’une classification officielle.
 2 La classification doit s’appuyer:
 
-33
-34
-35
-36
-37
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
-(RO 2009 401).
-Introduits par le ch. I de l’O du 14 janv. 2009 (RO 2009 401). Abrogés par le ch. I de l’O
-du 10 nov. 2010, avec effet au 1er déc. 2010 (RO 2010 5223).
-Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
-(RO 2009 401).
-Introduit par le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
-(RO 2010 5223).
-Cet alinéa n'est pas encore en vigueur.
-
-813.11
-
-Ordonnance
-
 a.
 
 pour les substances existantes: sur les données collectées en vertu de l’art. 7,
@@ -580,6 +588,26 @@ al. 3;
 
 b.38 pour les nouvelles substances: sur les données du dossier technique au sens
 de l’art. 18, al. 2, let. b.
+
+35
+36
+37
+38
+
+Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
+(RO 2009 401).
+Introduit par le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
+(RO 2010 5223).
+Cet alinéa n’est pas encore en vigueur.
+Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
+(RO 2009 401).
+
+9
+
+813.11
+
+Produits chimiques
+
 Art. 9
 
 Classification officielle
@@ -636,25 +664,14 @@ Directive 67/548/CEE.
 physico-chimiques de la préparation modifiée n’est pas requis si on peut supposer,
 en l’état des connaissances scientifiques, que ces propriétés n’entraînent aucune
 autre classification.
-
-38
-39
-
-Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
-(RO 2009 401).
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
-de cette modification dans tout le présent texte.
-
-9
-
-813.11
-
-Produits chimiques
-
 4 La classification en fonction des propriétés physico-chimiques dangereuses n’est
 
 pas requise:
+
+39
+
+10
+
 a.
 
 lorsque la préparation se compose exclusivement de substances qui ne sont
@@ -664,6 +681,14 @@ b.
 
 lorsque, selon toute probabilité, la préparation elle-même ne présente aucune
 des propriétés énumérées à la let. a.
+
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette mod. dans tout le texte.
+
+813.11
+
+Ordonnance
 
 Art. 12
 
@@ -698,14 +723,6 @@ la base de résultats d’essais, la classification sur la base des résultats d
 santé humaine diffèrent des effets pris en compte pour la classification selon les al. 1
 et 3, cette préparation doit être classée en fonction de ses effets sur l’être humain. La
 preuve doit être apportée:
-
-40
-
-41
-42
-
-10
-
 a.
 
 par des études épidémiologiques,
@@ -719,6 +736,19 @@ c.
 
 par des expériences pratiques statistiquement vérifiées en Suisse ou à
 l’étranger ainsi que par l’évaluation de données émanant de centres d’information toxicologiques ou de données sur les maladies professionnelles.
+
+6 Lorsqu’il peut être démontré, lors de la classification d’une préparation à l’aide de
+
+la méthode de calcul visée à l’al. 1, que les propriétés dangereuses pour la santé sont
+surestimées ou sous-estimées par rapport aux interactions entre les substances
+entrant dans la composition de la préparation, il y a lieu de tenir compte de ces
+interactions lors de la classification.
+
+40
+
+41
+42
+
 Directive 1999/45/CE du Parlement européen et du Conseil du 31 mai 1999 concernant le
 rapprochement des dispositions législatives, réglementaires et administratives des Etats
 membres relatives à la classification, à l’emballage et à l’étiquetage des préparations
@@ -730,17 +760,12 @@ Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le
 1er avril 2007 (RO 2007 821).
 
+11
+
 813.11
-
-Ordonnance
-
-6 Lorsqu’il peut être démontré, lors de la classification d’une préparation à l’aide de
-
-la méthode de calcul visée à l’al. 1, que les propriétés dangereuses pour la santé sont
-surestimées ou sous-estimées par rapport aux interactions entre les substances
-entrant dans la composition de la préparation, il y a lieu de tenir compte de ces
-interactions lors de la classification.
 Art. 13
+
+Produits chimiques
 
 Classification en fonction des propriétés dangereuses
 pour l’environnement
@@ -792,11 +817,11 @@ de la Directive 1999/45/CE,
 
 que la classification initiale n’est pas modifiée.
 
-11
+12
 
 813.11
 
-Produits chimiques
+Ordonnance
 
 Chapitre 2
 Notification des nouvelles substances et déclaration des nouvelles
@@ -815,7 +840,7 @@ objet duquel la substance est destinée à être rejetée dans des conditions no
 raisonnablement prévisibles d’utilisation.
 1bis Lorsqu’une nouvelle substance est contenue dans un polymère, sous forme de
 monomère ou d’unités monomères ou en tant que substance liée chimiquement,
-l’al. 1 s’applique à la substance elle-même. 44
+l’al. 1 s’applique à la substance elle-même.44
 2 L’organe de réception des notifications peut exiger la notification d’une nouvelle
 
 substance contenue dans un objet, lorsqu’il a des raisons de suspecter que la substance peut être libérée dans les conditions d’emploi de l’objet.
@@ -830,8 +855,6 @@ suivante:
 43
 44
 45
-
-12
 
 a.
 
@@ -864,9 +887,11 @@ Introduit par le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 
 Introduit par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
 (RO 2009 401).
 
+13
+
 813.11
 
-Ordonnance
+Produits chimiques
 
 Art. 1746
 
@@ -918,6 +943,8 @@ let. a et ch. 9, let. a.
 50
 51
 
+14
+
 Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
 (RO 2009 401).
 Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
@@ -934,11 +961,9 @@ Introduit par le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 
 (RO 2010 5223).
 Voir note relative à l’art. 6a, ch. 1.
 
-13
-
 813.11
 
-Produits chimiques
+Ordonnance
 
 Art. 1852
 
@@ -997,8 +1022,6 @@ des niveaux suivants:
 
 52
 
-14
-
 a.
 
 les limites de concentration visées à l’annexe II, partie B ou à l’annexe III,
@@ -1011,9 +1034,11 @@ les limites de concentration établies lors de la classification officielle (art
 Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
 (RO 2009 401).
 
+15
+
 813.11
 
-Ordonnance
+Produits chimiques
 
 c.
 
@@ -1081,16 +1106,16 @@ question.
 53
 54
 
-Introduit par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
-(RO 2009 401).
-Introduit par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
-(RO 2009 401).
+16
 
-15
+Introduit par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
+(RO 2009 401).
+Introduit par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
+(RO 2009 401).
 
 813.11
 
-Produits chimiques
+Ordonnance
 
 3 Lors de la première notification d’une nouvelle substance, l’organe de réception
 
@@ -1152,16 +1177,15 @@ d’autant.
 
 55
 
-16
-
 Abrogé par le ch. I de l’O du 14 janv. 2009, avec effet au 1er fév. 2009
 (RO 2009 401).
 
+17
+
 813.11
-
-Ordonnance
-
 Art. 22
+
+Produits chimiques
 
 Obligation de déposer une demande préalable pour les essais
 sur des vertébrés
@@ -1229,14 +1253,14 @@ un condensé des résultats utilisés; les dispositions relatives aux données c
 
 56
 
+18
+
 Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
 (RO 2009 401).
 
-17
-
 813.11
 
-Produits chimiques
+Ordonnance
 
 Art. 24
 
@@ -1294,8 +1318,6 @@ imprimée ou électronique.
 57
 58
 
-18
-
 a.
 
 les nom et adresse du fabricant;
@@ -1309,9 +1331,11 @@ Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
 (RO 2009 401).
 
+19
+
 813.11
 
-Ordonnance
+Produits chimiques
 
 c.
 
@@ -1373,6 +1397,8 @@ réception des notifications.
 61
 62
 
+20
+
 Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le
 1er avril 2007 (RO 2007 821).
 Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
@@ -1382,11 +1408,9 @@ Abrogé par le ch. I de l’O du 14 janv. 2009, avec effet au 1er fév. 2009
 Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
 (RO 2009 401).
 
-19
-
 813.11
 
-Produits chimiques
+Ordonnance
 
 Art. 29
 
@@ -1450,16 +1474,16 @@ Une substance soumise à déclaration peut être mise sur le marché:
 63
 64
 
-20
-
 Introduit par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
 (RO 2009 401).
 Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
 (RO 2009 401).
 
+21
+
 813.11
 
-Ordonnance
+Produits chimiques
 
 a.
 
@@ -1503,6 +1527,8 @@ b.
 
 68
 
+22
+
 selon les Lignes directrices de l’Organisation de coopération et de développement économiques (OCDE) pour les essais de produits chimiques, d’août
 2007 (lignes directrices de l’OCDE pour les essais)68.
 
@@ -1523,11 +1549,9 @@ réception des notifications pour les produits chimiques, 3003 Berne; elles peuv
 également être consultées à l’adresse suivante: www.cheminfo.ch ou
 http://www.oecd.org/.
 
-21
-
 813.11
 
-Produits chimiques
+Ordonnance
 
 2 D’autres méthodes d’essai peuvent être appliquées si:
 
@@ -1585,8 +1609,6 @@ humain ou l’environnement du fait du stockage, de l’entreposage ou du transp
 69
 70
 
-22
-
 a.
 
 ils doivent être fabriqués et constitués de manière à empêcher toute déperdition du contenu;
@@ -1604,11 +1626,12 @@ RS 813.112.1
 Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
 (RO 2009 401).
 
+23
+
 813.11
-
-Ordonnance
-
 d.
+
+Produits chimiques
 
 ils doivent résister de manière fiable aux contraintes prévisibles du fait de
 leur manutention; ils doivent en particulier être pourvus de fermetures résistantes.
@@ -1671,6 +1694,8 @@ toucher. Font exception les aérosols étiquetés seulement «extrêmement infla
 74
 75
 
+24
+
 Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le
 1er avril 2007 (RO 2007 821).
 Nouvelle expression selon le ch. I al. 1 de l’O du 28 fév. 2007, en vigueur depuis le
@@ -1683,11 +1708,9 @@ la substance.
 Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
 (RO 2009 401).
 
-23
-
 813.11
 
-Produits chimiques
+Ordonnance
 
 3 Les caractéristiques techniques des fermetures de sécurité pour enfants et des indi-
 
@@ -1724,8 +1747,6 @@ des préparations dangereuses doit veiller à ce que leur étiquetage mentionne:
 78
 79
 80
-
-24
 
 a.
 
@@ -1765,9 +1786,11 @@ RS 941.41
 Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
 (RO 2009 401).
 
+25
+
 813.11
 
-Ordonnance
+Produits chimiques
 
 g.
 
@@ -1829,10 +1852,13 @@ pour l’environnement».
 2 Si le fabricant entend mettre la composition d’une préparation sous protection, il
 
 doit déposer une demande écrite en ce sens auprès de l’organe de réception des notifications.
+
 81
 82
 83
 84
+
+26
 
 Numéro fixé par la Commission européenne pour toutes les substances anciennement ou
 nouvellement enregistrées.
@@ -1841,14 +1867,11 @@ Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1
 Abrogés par le ch. I de l’O du 14 janv. 2009, avec effet au 1er fév. 2009
 (RO 2009 401).
 Nouvelle expression selon le ch. I al. 4 de l’O du 28 fév. 2007, en vigueur depuis le
-1er avril 2007 (RO 2007 821). Il a été tenu compte de cette modification dans tout le
-présent texte.
-
-25
+1er avril 2007 (RO 2007 821). Il a été tenu compte de cette mod. dans tout le texte.
 
 813.11
 
-Produits chimiques
+Ordonnance
 
 3 La protection de la composition peut être requise pour une préparation:
 
@@ -1932,16 +1955,16 @@ organes d’évaluation.
 85
 86
 
-26
+Introduit par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
+(RO 2009 401).
+Introduit par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
+(RO 2009 401).
 
-Introduit par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
-(RO 2009 401).
-Introduit par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
-(RO 2009 401).
+27
 
 813.11
 
-Ordonnance
+Produits chimiques
 
 Art. 45
 
@@ -1988,6 +2011,8 @@ Emballage intérieur et emballage extérieur
 89
 90
 
+28
+
 a.
 
 si l’emballage extérieur est conforme aux dispositions régissant les transports par voie postale, ferrée, routière, aérienne, navigable et par conduite; et
@@ -2007,11 +2032,9 @@ Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le
 Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le
 1er avril 2007 (RO 2007 821).
 
-27
-
 813.11
 
-Produits chimiques
+Ordonnance
 
 2 En cas d’emballage unique, les symboles et les indications de danger peuvent être
 
@@ -2049,7 +2072,7 @@ Etiquetage des substances et des préparations dangereuses destinées
 1 Toute personne qui exporte des substances ou des préparations dangereuses doit les
 
 étiqueter en tenant compte des normes internationales déterminantes en la matière et
-en mentionnant au minimum les indications suivantes: 94
+en mentionnant au minimum les indications suivantes:94
 a.
 
 le nom du fabricant;
@@ -2075,8 +2098,6 @@ d’importation.
 94
 95
 
-28
-
 Introduit par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
 (RO 2009 401).
 Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
@@ -2088,9 +2109,11 @@ Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
 (RO 2010 5223).
 
+29
+
 813.11
 
-Ordonnance
+Produits chimiques
 
 Art. 5096
 
@@ -2151,17 +2174,17 @@ de la sécurité au travail et de la protection de l’environnement.
 97
 98
 
+30
+
 Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le
 1er avril 2007 (RO 2007 821).
-Actuellement "L'art. 39 ne s'applique pas ...".
+Actuellement "L’art. 39 ne s’applique pas ...".
 Introduite par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
 (RO 2009 401).
 
-29
-
 813.11
 
-Produits chimiques
+Ordonnance
 
 Art. 5299
 
@@ -2204,8 +2227,6 @@ limite d’exposition professionnelle.
 
 105
 
-30
-
 Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
 (RO 2009 401).
 Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
@@ -2231,11 +2252,12 @@ de valeurs limites indicatives d’exposition professionnelle en application de 
 98/24/CE du Conseil et portant modification de la directive 2000/39/CE de la Commission, JO L 338 du 19.12.2009, p. 87. Ce texte peut être consulté à l’adresse suivante:
 www.cheminfo.ch.
 
+31
+
 813.11
-
-Ordonnance
-
 Art. 53
+
+Produits chimiques
 
 Exigences relatives à la fiche de données de sécurité et
 à son établissement
@@ -2248,11 +2270,11 @@ sécurité.106
 
 sées selon l’art. 56c et étiquetées selon l’art. 56d doivent indiquer conjointement la
 classification selon le règlement (CE) no 1272/2008107 et selon les art. 8 et 10 à 15
-pour la substance, la préparation et chacun de ses composants. 108
+pour la substance, la préparation et chacun de ses composants.108
 1quater Les fiches de données de sécurité satisfaisant aux exigences de l’annexe II du
 règlement (CE) no 1907/2006109 sont considérées conformes à l’al. 1, pour autant
 qu’elles indiquent les informations mentionnées à l’annexe 2, ch. 1, al. 1, let. c et d,
-8.1, al. 1, 8.2, al. 3, 13, al. 2, et 15, al. 2. 110
+8.1, al. 1, 8.2, al. 3, 13, al. 2, et 15, al. 2.110
 2 Le DFI peut, d’entente avec le DFE et le DETEC, définir les qualifications profes-
 
 sionnelles requises pour l’établissement des fiches de données de sécurité.
@@ -2284,6 +2306,8 @@ remise.112
 111
 112
 
+32
+
 Introduit par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
 (RO 2009 401).
 Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16 déc. 2008
@@ -2303,11 +2327,9 @@ Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
 (RO 2009 401).
 
-31
-
 813.11
 
-Produits chimiques
+Ordonnance
 
 3 Si la remise de substances ou de préparations s’effectue par le biais du commerce
 
@@ -2353,7 +2375,6 @@ Equivalences
 utilisés dans le règlement (CE) no 1272/2008114 correspondent au terme de fabricant
 dans la présente ordonnance.
 2 Le terme de mélange utilisé dans le règlement (CE) no 1272/2008 correspond au
-
 terme de préparation dans la présente ordonnance.
 
 113
@@ -2362,11 +2383,11 @@ Introduit par le ch. I de l’O du 14 janv. 2009 (RO 2009 401). Nouvelle teneur 
 ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010 (RO 2010 5223).
 114 Voir note relative à l’art. 53, al. 1ter.
 
-32
+33
 
 813.11
 
-Ordonnance
+Produits chimiques
 
 Art. 56c
 
@@ -2422,6 +2443,23 @@ figurer sur l’étiquette si elles sont conformes aux prescriptions du Globally
 
 art. 39 à 50 mais qui doivent être étiquetées selon les prescriptions du règlement
 (CE) no 1272/2008 peuvent être mises sur le marché munies d’une étiquette conforme à ces prescriptions.
+
+115
+116
+117
+
+34
+
+Voir note relative à l’art. 53, al. 1ter.
+Voir note relative à l’art. 53, al. 1ter.
+Version des Nations Unies, New-York & Genève, 2009 (3e édition révisée).
+Ce texte peut être consulté aux adresses suivantes: www.cheminfo.ch ou
+www.unece.org/trans/danger/publi/ghs/ghs_rev03/03files_f.html.
+
+813.11
+
+Ordonnance
+
 Art. 56e
 
 Obligations subséquentes
@@ -2429,23 +2467,6 @@ Obligations subséquentes
 Concernant les obligations subséquentes liées à la classification ou à l’étiquetage des
 substances et des préparations qui, conformément aux art. 56c et 56d sont déjà
 classées et étiquetées selon le règlement (CE) no 1272/2008118, il faut prendre en
-115
-116
-117
-
-Voir note relative à l’art. 53, al. 1ter.
-Voir note relative à l’art. 53, al. 1ter.
-Version des Nations Unies, New-York & Genève, 2009 (3e édition révisée).
-Ce texte peut être consulté aux adresses suivantes: www.cheminfo.ch ou
-www.unece.org/trans/danger/publi/ghs/ghs_rev03/03files_f.html.
-118 Voir note relative à l’art. 53, al. 1ter.
-
-33
-
-813.11
-
-Produits chimiques
-
 considération la classification selon les art. 8 et 10 à 15 contenue dans la fiche de
 données de sécurité et l’étiquetage qui en résulte selon l’annexe 1, ch. 1 à 3.
 
@@ -2498,11 +2519,15 @@ l’environnement, aussi longtemps qu’il met sur le marché la substance, la p
 servi à l’évaluation et à la classification, y compris les résultats correspondants, pendant au moins dix ans après la dernière mise sur le marché. Il devra conserver les
 échantillons et les spécimens aussi longtemps que leur état en permet une évaluation.
 
-34
+118
+
+Voir note relative à l’art. 53, al. 1ter.
+
+35
 
 813.11
 
-Ordonnance
+Produits chimiques
 
 Chapitre 2
 Informations et rapports d’essais complémentaires concernant
@@ -2557,6 +2582,18 @@ ce qui concerne les quantités de substance importées annuellement par les impo
 
 nouvelle substance doivent informer celui-ci des quantités de substance importées
 annuellement.
+
+119
+
+36
+
+Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
+(RO 2009 401).
+
+813.11
+
+Ordonnance
+
 Art. 60120
 
 Informations à soumettre en fonction des quantités
@@ -2565,20 +2602,6 @@ Informations à soumettre en fonction des quantités
 
 données complémentaires suivantes, en fonction de la quantité déterminante de
 substance selon l’art. 16a:
-
-119
-
-Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
-(RO 2009 401).
-120 Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
-(RO 2009 401).
-
-35
-
-813.11
-
-Produits chimiques
-
 a.
 
 quantité égale ou supérieure à 10 tonnes par an: les informations mentionnées à l’annexe 3, ch. 8, let. b, et ch. 9, let. b, de même qu’un rapport sur la
@@ -2628,24 +2651,23 @@ a.
 s’il est prévisible qu’elle sera mise sur le marché en quantité supérieure à
 100 kg par an; ou
 
+120
+
+Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
+(RO 2009 401).
+121 Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
+(RO 2009 401).
+
+37
+
+813.11
+
+Produits chimiques
+
 b.122 si elle est classée très toxique, toxique, cancérogène, mutagène ou toxique
 pour la reproduction ou si elle est identifiée PBT ou vPvB ou si elle figure à
 l’annexe 4 et qu’il est prévisible qu’elle sera mise sur le marché en quantité
 supérieure à 10 kg par an.
-
-121
-
-Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
-(RO 2009 401).
-122 Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
-(RO 2010 5223).
-
-36
-
-813.11
-
-Ordonnance
-
 Art. 62123
 
 Obligation de communiquer certaines substances nouvelles
@@ -2680,14 +2702,15 @@ que la préparation est accessible au grand public; ou
 
 b.125 que la préparation contient au moins une substance figurant à l’annexe 4
 dans une concentration individuelle ≥ 0,1 % poids.
-2 Si l’étiquetage ne mentionne pas l’identité du fabricant, la communication men-
+2 Si l’étiquetage ne mentionne pas l’identité du fabricant, la communication mentionnée à l’al. 1 doit être effectuée au plus tard avant la première remise à des tiers.
 
-tionnée à l’al. 1 doit être effectuée au plus tard avant la première remise à des tiers.
 Art. 64
 
 Contenu de la communication
 
 1 La communication doit comporter les données suivantes:
+
+122
 
 a.
 
@@ -2703,30 +2726,37 @@ c.
 
 pour les substances au sens des art. 61 et 62:
 1. la désignation chimique au sens de l’art. 39, al. 2,
-2. le no CAS,
-3. le no CE,
-4. la classification et l’étiquetage,
-5. le cas échéant, l’identification comme substance PBT ou vPvB,
-6. le rapport sur la sécurité chimique disponible dans l’EEE, pour autant
-que le fabricant puisse se le procurer à des conditions raisonnables,
 
-123
-
-Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
+(RO 2010 5223).
+123 Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
 (RO 2009 401).
 124 Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
 (RO 2009 401).
 125 Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
 (RO 2010 5223).
 
-37
+38
 
 813.11
 
-Produits chimiques
+Ordonnance
 
+2.
+3.
+4.
+5.
+6.
+
+le no CAS,
+le no CE,
+la classification et l’étiquetage,
+le cas échéant, l’identification comme substance PBT ou vPvB,
+le rapport sur la sécurité chimique disponible dans l’EEE, pour autant
+que le fabricant puisse se le procurer à des conditions raisonnables,
 7.126 au surplus, pour les substances figurant à l’annexe 4, l’indication de
 l’existence d’une autorisation pour l’usage prévu délivrée par la Commission européenne;
+
 d.
 
 pour les préparations dangereuses au sens de l’art. 61 et les préparations non
@@ -2738,7 +2768,7 @@ s’appliquant à la fiche de données de sécurité,
 l’usage prévu,
 4. la classification et l’étiquetage,
 5. l’usage prévu,
-6. l’état physique. 127
+6. l’état physique.127
 
 2 S’agissant des préparations qui ont été notifiées ou déclarées avant l’entrée en
 
@@ -2759,9 +2789,6 @@ principaux groupes fonctionnels, soit par un nom substitutif, conformément aux 
 des substances nouvelles soumises à l’obligation de communiquer
 mentionnées à l’art. 62, il faut communiquer, en sus des données visées à l’art. 64,
 al. 1, let. c:
-
-126
-
 a.
 
 la formule moléculaire et structurelle;
@@ -2769,6 +2796,21 @@ la formule moléculaire et structurelle;
 b.
 
 la pureté en pourcentage;
+
+126
+
+Introduit par le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
+(RO 2010 5223).
+127 Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
+(RO 2009 401).
+128 Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le
+1er avril 2007 (RO 2007 821).
+
+39
+
+813.11
+
+Produits chimiques
 
 c.
 
@@ -2785,19 +2827,6 @@ l’état physique de la substance;
 f.
 
 toutes les informations disponibles concernant les propriétés physicochimiques, les propriétés dangereuses pour la santé et les propriétés dangereuses pour l’environnement;
-
-Introduit par le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
-(RO 2010 5223).
-127 Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
-(RO 2009 401).
-128 Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le
-1er avril 2007 (RO 2007 821).
-
-38
-
-813.11
-
-Ordonnance
 
 g.
 
@@ -2817,7 +2846,7 @@ de
 pour la reproduction, il faut communiquer, en sus des données visées à l’art. 64,
 al. 1, let. c, un répertoire avec le condensé de toutes les données sur lesquelles
 repose la classification. L’organe de réception des notifications peut, à la demande
-d’un organe d’évaluation, demander le dossier in extenso. 130
+d’un organe d’évaluation, demander le dossier in extenso.130
 4 S’agissant des substances existantes dangereuses pour l’environnement et des pré-
 
 parations dangereuses pour l’environnement, il faut communiquer, en sus des données visées à l’art. 64, al. 1, la quantité annuelle qu’il est prévu de remettre, ventilée
@@ -2856,13 +2885,6 @@ Modifications
 1 Les modifications touchant les données visées aux art. 64, al. 1, et 65, al. 1 à 3,
 
 doivent être communiquées dans les trois mois.
-2 Si, dans le cas des substances existantes dangereuses pour l’environnement et des
-
-préparations dangereuses pour l’environnement, la quantité annuelle effectivement
-remise ne correspond pas à la catégorie quantitative préalablement annoncée (selon
-art. 65, al. 4), il y a lieu de communiquer, jusqu’au 31 mars de l’année suivante, la
-quantité effectivement remise durant l’année précédente ventilée selon les catégories
-précisées à l’art. 65, al. 4.
 
 129
 
@@ -2871,12 +2893,19 @@ Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1
 130 Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
 (RO 2010 5223).
 
-39
+40
 
 813.11
 
-Produits chimiques
+Ordonnance
 
+2 Si, dans le cas des substances existantes dangereuses pour l’environnement et des
+
+préparations dangereuses pour l’environnement, la quantité annuelle effectivement
+remise ne correspond pas à la catégorie quantitative préalablement annoncée (selon
+art. 65, al. 4), il y a lieu de communiquer, jusqu’au 31 mars de l’année suivante, la
+quantité effectivement remise durant l’année précédente ventilée selon les catégories
+précisées à l’art. 65, al. 4.
 Art. 68131
 
 Formes substitutives de l’obligation de communiquer
@@ -2916,10 +2945,6 @@ g.136 les substances acquises en Suisse;
 h.137 les préparations acquises en Suisse et remises dans un emballage différent de
 celui prévu par le fabricant d’origine, pour autant que:
 1. le nom commercial, la composition et l’usage prévu ne soient pas modifiés, et que
-2. le nom du fabricant d’origine soit également mentionné;
-i.138 les mélanges gazeux composés exclusivement de gaz ayant fait l’objet d’une
-communication.
-
 131
 132
 133
@@ -2927,9 +2952,6 @@ communication.
 135
 136
 137
-138
-
-40
 
 Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
 (RO 2009 401).
@@ -2943,12 +2965,19 @@ Introduite par le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avri
 (RO 2007 821).
 Introduite par le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
 (RO 2007 821).
-Introduite par le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
-(RO 2007 821).
+
+41
 
 813.11
 
-Ordonnance
+Produits chimiques
+
+2.
+
+le nom du fabricant d’origine soit également mentionné;
+
+i.138 les mélanges gazeux composés exclusivement de gaz ayant fait l’objet d’une
+communication.
 
 Titre 4
 Chapitre 1
@@ -3005,6 +3034,18 @@ protégés contre toute détérioration dangereuse, en particulier de nature mé
 
 claire et ordonnée, à l’écart des autres marchandises. Tout entreposage à proximité
 immédiate de denrées alimentaires, d’aliments pour animaux ou de produits thérapeutiques est interdit.
+
+138
+
+42
+
+Introduite par le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
+
+813.11
+
+Ordonnance
+
 4 Les al. 1 à 3 s’appliquent aussi aux objets libérant des substances ou des prépara-
 
 tions en quantités susceptibles de mettre en danger l’être humain ou l’environnement.
@@ -3014,12 +3055,6 @@ dangereuses doivent être entreposées séparément les unes des autres.
 6 Les substances et préparations dangereuses qui ne sont pas destinées à être remises
 
 à titre commercial, ne peuvent être transvasées et entreposées que dans des récipients conformes aux exigences suivantes:
-41
-
-813.11
-
-Produits chimiques
-
 a.
 
 leurs emballages ne doivent pas pouvoir être confondus avec des emballages
@@ -3068,21 +3103,20 @@ usage ni une élimination non conforme.
 2 Les termes tels que «dégradable», «écologiquement inoffensif», «écocompatible»,
 
 «inoffensif pour les eaux» ne peuvent être utilisés en publicité que s’ils sont simultanément explicités.
-3 Toute personne qui fait de la publicité pour des substances ou des préparations
-dangereuses que le grand public a la possibilité d’acheter sans avoir vu préalablement l’étiquetage doit indiquer leurs propriétés dangereuses de manière compréhensible et clairement lisible ou audible.140
 
 139
 
 Introduit par le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
 (RO 2007 821).
-140 Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
-(RO 2007 821).
 
-42
+43
 
 813.11
 
-Ordonnance
+Produits chimiques
+
+3 Toute personne qui fait de la publicité pour des substances ou des préparations
+dangereuses que le grand public a la possibilité d’acheter sans avoir vu préalablement l’étiquetage doit indiquer leurs propriétés dangereuses de manière compréhensible et clairement lisible ou audible.140
 
 Chapitre 2
 Utilisation de substances et de préparations
@@ -3125,6 +3159,23 @@ rations particulièrement dangereuses.
 2 Toute personne qui entrepose de telles substances ou préparations doit veiller à ce
 
 qu’elles soient hors d’accès pour les personnes non autorisées.
+140
+
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
+141 Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
+(RO 2009 401).
+142 Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
+(RO 2010 5223).
+143 Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
+
+44
+
+813.11
+
+Ordonnance
+
 3 Les substances et préparations particulièrement dangereuses qui ne sont pas desti-
 
 nées à être remises à titre commercial ne peuvent être transvasées et conservées que
@@ -3135,21 +3186,7 @@ Exclusion de la vente en libre service
 
 1 Sont exclues de la vente en libre service:
 
-141
-
-Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
-(RO 2009 401).
-142 Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
-(RO 2010 5223).
-143 Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
-(RO 2007 821).
-
-43
-
-813.11
 a.
-
-Produits chimiques
 
 les substances et les préparations particulièrement dangereuses au sens de
 l’art. 76, let. a, lorsqu’elles sont remises au grand public;
@@ -3170,7 +3207,7 @@ au grand public.
 remises, à titre commercial, aux personnes mineures ou interdites.146
 3 L’al. 2 ne s’applique pas aux personnes mineures qui utilisent de telles substances
 
-ou préparations à titre professionnel ou commercial. 147
+ou préparations à titre professionnel ou commercial.147
 4 Les al. 1 et 2 ne s’appliquent pas aux carburants à moteur.
 
 Art. 80
@@ -3180,6 +3217,13 @@ Obligations particulières liées à la remise
 1 Toute personne qui remet une substance ou une préparation à titre commercial doit
 
 informer l’utilisateur en lui indiquant expressément les mesures de protection nécessaires et le mode d’élimination conforme aux prescriptions:
+
+144
+145
+146
+147
+148
+
 a.
 
 lorsqu’il s’agit d’une substance ou d’une préparation étiquetée:
@@ -3189,23 +3233,7 @@ lorsqu’il s’agit d’une substance ou d’une préparation étiquetée:
 
 b.
 
-lorsque la substance ou la préparation est considérée comme particulièrement dangereuse au sens de l’art. 76, let. b ou c. 148
-
-2 Toute personne qui, à titre commercial, remet au grand public une substance ou
-
-une préparation particulièrement dangereuse est tenue d’informer l’utilisateur de
-manière appropriée sur les mesures de protection nécessaires et le mode d’élimination conforme aux prescriptions.149
-3 Toute personne qui, à titre commercial, remet au grand public une substance ou
-
-une préparation étiquetée «toxique», «explosif» ou «corrosif» avec mention de la
-144
-145
-146
-147
-148
-149
-
-44
+lorsque la substance ou la préparation est considérée comme particulièrement dangereuse au sens de l’art. 76, let. b ou c.148
 
 Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
 (RO 2009 401 805).
@@ -3217,13 +3245,20 @@ Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1e
 (RO 2010 5223).
 Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
 (RO 2009 401).
-Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
-(RO 2007 821).
+
+45
 
 813.11
 
-Ordonnance
+Produits chimiques
 
+2 Toute personne qui, à titre commercial, remet au grand public une substance ou
+
+une préparation particulièrement dangereuse est tenue d’informer l’utilisateur de
+manière appropriée sur les mesures de protection nécessaires et le mode d’élimination conforme aux prescriptions.149
+3 Toute personne qui, à titre commercial, remet au grand public une substance ou
+
+une préparation étiquetée «toxique», «explosif» ou «corrosif» avec mention de la
 phrase R 35, ou une préparation destinée à l’autodéfense, doit, en sus des obligations
 visées à l’al. 2:150
 a.
@@ -3259,6 +3294,24 @@ Connaissances techniques requises pour la remise
 1 Toute personne qui, à titre commercial, remet au grand public une substance ou
 
 une préparation particulièrement dangereuse doit posséder des connaissances techniques particulières. Le DFI peut prévoir des exceptions.152
+
+149
+
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
+150 Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
+151 Introduit par le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
+152 Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
+
+46
+
+813.11
+
+Ordonnance
+
 2 Le DFI peut préciser:
 
 a.
@@ -3273,23 +3326,7 @@ connaissances techniques requises.
 
 3 L’art. 11 de l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux
 
-produits chimiques (ORRChim)153 s’applique par analogie. 154
-150
-
-Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
-(RO 2007 821).
-151 Introduit par le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
-(RO 2007 821).
-152 Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
-(RO 2007 821).
-153 RS 814.81
-
-45
-
-813.11
-
-Produits chimiques
-
+produits chimiques (ORRChim)153 s’applique par analogie.154
 Art. 82
 
 Vol, perte, mise sur le marché par erreur
@@ -3322,6 +3359,14 @@ Registre des produits
 1 L’organe de réception des notifications tient un registre des substances et des pré-
 
 parations qui tombent sous le coup des actes législatifs suivants:
+
+153
+154
+155
+156
+157
+158
+
 a.
 
 la présente ordonnance;
@@ -3337,6 +3382,23 @@ l’ordonnance du 18 mai 2005 sur les produits biocides157;
 d.
 
 l’ordonnance du 18 mai 2005 sur les produits phytosanitaires158.
+
+RS 814.81
+Introduit par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
+(RO 2009 401).
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
+(RO 2010 5223).
+RS 814.81
+RS 813.12
+[RO 2005 3035 4097 5211, 2006 4851, 2007 821 ch. III 1469 annexe 4 ch. 54 1843 4541
+6291, 2008 2155 4377 annexe 5 ch. 11 5271, 2009 401 annexe 3 2845, 2010 2101.
+RO 2010 2331 art. 84]. Voir actuellement l’O du 12 mars 2010 (RS 916.161).
+
+47
+
+813.11
+
+Produits chimiques
 
 2 Le registre est établi en fonction des données:
 
@@ -3357,26 +3419,6 @@ Données confidentielles
 
 maintien du secret présente un intérêt digne de protection, à moins qu’un intérêt
 public prépondérant n’en exige la diffusion.
-154
-155
-156
-157
-158
-
-46
-
-Introduit par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
-(RO 2009 401).
-Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
-(RO 2010 5223).
-RS 814.81
-RS 813.12
-RS 916.161
-
-813.11
-
-Ordonnance
-
 2 L’organe
 
 de réception des notifications définit, d’entente avec les organes
@@ -3440,6 +3482,13 @@ l’être humain et le risque de dispersion dans l’environnement.
 
 publiques les données qui figurent dans le registre des produits et qui ne sont en
 aucun cas réputées confidentielles.
+
+48
+
+813.11
+
+Ordonnance
+
 Art. 86
 
 Transmission de données à l’organe de réception des notifications
@@ -3449,22 +3498,12 @@ Si l’exécution de la présente ordonnance l’exige, l’organe de réception
 suivantes sur les substances, les préparations et les objets:
 a.
 
-159
-160
-
 les données recueillies par l’OFAG en application de:
 1. l’ordonnance du 10 janvier 2001 sur les engrais159,
 2. l’ordonnance du 26 mai 1999 sur les aliments pour animaux160,
 3. l’ordonnance du 18 mai 2005 sur les produits phytosanitaires161;
-RS 916.171
-RS 916.307
 
-47
-
-813.11
 b.
-
-Produits chimiques
 
 les données sur les substances étrangères et les composants présents dans les
 denrées alimentaires ainsi que sur les substances présentes dans les objets
@@ -3472,6 +3511,17 @@ usuels, recueillies par l’OFSP et par l’Office vétérinaire fédéral en ap
 
 c.163 les données recueillies par l’Administration fédérale des douanes par le biais
 des déclarations en douane;
+
+159
+160
+
+161
+
+162
+
+163
+164
+
 d.
 
 les données recueillies par le SECO, par la Caisse nationale suisse
@@ -3484,14 +3534,35 @@ les données recueillies par le centre d’information toxicologique (art. 91);
 
 f.
 
-les données recueillies par les organes responsables des examens et des permis au sens de l’art. 12, al. 3, ORRChim 164;
+les données recueillies par les organes responsables des examens et des permis au sens de l’art. 12, al. 3, ORRChim164;
 
 g.
 
 les données recueillies par les cantons en application de la présente ordonnance ou de tout autre acte législatif régissant la protection de l’être humain
 ou de l’environnement contre les risques liés aux substances, aux préparations et aux objets.
 
+RS 916.171
+[RO 1999 1780 2748 annexe 5 ch. 6, 2001 3294 ch. II 14, 2002 4065, 2003 4927,
+2005 973 2695 ch. II 19, 5555, 2007 4477 ch. IV 70, 2008 3655 4377 annexe 5 ch. 14,
+2009 2599, 2011 2405. RO 2011 5409 art. 77]. Voir actuellement l’O du
+26 oct. 2011 (RS 916.307).
+[RO 2005 3035 4097 5211, 2006 4851, 2007 821 ch. III 1469 annexe 4 ch. 54 1843 4541
+6291, 2008 2155 4377 annexe 5 ch. 11 5271, 2009 401 annexe 3 2845, 2010 2101.
+RO 2010 2331 art. 84]. Voir actuellement l’O du 12 mars 2010 (RS 916.161).
+[RO 1995 1491, 1996 1211, 1997 292 1145 1198 art. 24, 1998 108, 1999 303
+ch. I 8 1848, 2002 573, 2003 4793 ch. I 4 4915 ch. II, 2004 457 3035 3065 ch. II 1,
+2005 1057 1063 2695 ch. II 15. RO 2005 5451 annexe 2 ch. I 1]. Voir actuellement
+l’O du 23 nov. 2005 sur les denrées alimentaires et les objets usuels (RS 817.02).
+Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
+(RO 2009 401).
+RS 814.81
+
+49
+
+813.11
 Art. 87
+
+Produits chimiques
 
 Echanges de données
 
@@ -3509,9 +3580,6 @@ des procédures d’accès automatisées.
 qu’ils ont mises sur le marché, si ces données sont nécessaires à l’exécution, à
 savoir:
 
-161
-162
-
 a.
 
 aux organes d’évaluation;
@@ -3520,28 +3588,13 @@ b.
 
 aux autorités douanières;
 
-RS 916.161
-[RO 1995 1491, 1996 1211, 1997 292 1145 1198 art. 24, 1998 108, 1999 303
-ch. I 8 1848, 2002 573, 2003 4793 ch. I 4 4915 ch. II, 2004 457 3035 3065 ch. II 1,
-2005 1057 1063 2695 ch. II 15. RO 2005 5451 annexe 2 ch. I 1]. Voir actuellement
-l’O du 23 nov. 2005 sur les denrées alimentaires et les objets usuels (RS 817.02).
-163 Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
-(RO 2009 401).
-164 RS 814.81
-
-48
-
-813.11
-
-Ordonnance
-
 c.
 
 aux autorités cantonales mentionnées à l’al. 2;
 
 d.
 
-au centre d’information toxicologique (art. 91). 165
+au centre d’information toxicologique (art. 91).165
 
 3 Ils peuvent, dans des cas particuliers, transmettre aux services cantonaux ou fédé-
 
@@ -3563,6 +3616,20 @@ internationaux
 1 L’organe de réception des notifications et les organes d’évaluation peuvent trans-
 
 mettre des données non confidentielles aux autorités et aux institutions étrangères.
+
+165
+
+Introduit par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
+(RO 2009 401).
+166 Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
+(RO 2009 401).
+
+50
+
+813.11
+
+Ordonnance
+
 2 Ils peuvent transmettre des données confidentielles:
 
 a.
@@ -3603,19 +3670,7 @@ c.
 
 OFEV;
 
-165
-
-Introduit par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
-(RO 2009 401).
-166 Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
-(RO 2009 401).
-
-49
-
-813.11
 d.
-
-Produits chimiques
 
 SECO.
 
@@ -3661,6 +3716,13 @@ Centre d’information toxicologique
 1 Le centre d’information toxicologique prévu par l’art. 30 LChim est le Centre
 
 suisse d’information toxicologique de Zurich (CSIT).
+
+51
+
+813.11
+
+Produits chimiques
+
 2 L’OFSP conclut avec le CSIT une convention fixant le montant de l’indemnisation
 
 pour les prestations que celui-ci assure en vertu de l’art. 30, al. 2, LChim.167
@@ -3682,30 +3744,7 @@ associations de consommateurs ainsi que d’autres milieux intéressés.
 avec la législation sur les produits chimiques et son exécution; elle est habilitée à
 formuler des propositions de son propre chef. Elle peut faire appel à des experts
 externes.
-Art. 93
-
-Commission d’experts en écotoxicologie
-
-1 Le DETEC peut nommer une commission d’experts en écotoxicologie.
-
-167
-
-50
-
-Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
-(RO 2009 401).
-
-813.11
-
-Ordonnance
-
-2 La commission d’experts en écotoxicologie se compose de spécialistes des services
-
-fédéraux et cantonaux, des milieux scientifiques et économiques, des milieux de la
-protection de l’environnement ainsi que d’autres milieux intéressés.
-3 Elle conseille l’OFEV dans toutes les questions en rapport avec la chimie envi-
-
-ronnementale et l’écotoxicologie.
+Art. 93168
 
 Section 2
 
@@ -3728,6 +3767,9 @@ si elle fait l’objet d’un programme international de réévaluation.
 
 tions exige, à la demande d’un organe d’évaluation, les informations suivantes de
 tous les fabricants concernés:
+
+167
+
 a.
 
 les nom et adresse du fabricant et, en cas d’importation, les nom et adresse
@@ -3746,7 +3788,17 @@ d.
 
 les quantités mises sur le marché par chaque fabricant;
 
-e.168 le dossier d’enregistrement soumis à l’Agence européenne des produits chimiques, pour autant qu’il soit disponible et que le fabricant puisse se le procurer à des conditions raisonnables.
+Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
+(RO 2009 401).
+168 Abrogé par le ch. I 7.2 de l’O du 9 nov. 2011 (Réexamen des commissions extraparlementaires), avec effet au 1er janv. 2012 (RO 2011 5227).
+
+52
+
+813.11
+
+Ordonnance
+
+e.169 le dossier d’enregistrement soumis à l’Agence européenne des produits chimiques, pour autant qu’il soit disponible et que le fabricant puisse se le procurer à des conditions raisonnables.
 3 A la demande d’un organe d’évaluation, l’organe de réception des notifications
 
 exige d’un des fabricants des clarifications ou des analyses supplémentaires. Les
@@ -3763,17 +3815,6 @@ Vérification du contrôle autonome
 1 Les organes d’évaluation vérifient, dans leurs domaines respectifs, s’agissant des
 
 substances, des préparations et des objets:
-168
-
-Introduite par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
-(RO 2009 401).
-
-51
-
-813.11
-
-Produits chimiques
-
 a.
 
 l’évaluation et la classification;
@@ -3820,6 +3861,18 @@ qu’un objet, ses produits secondaires ou ses déchets peuvent mettre en danger
 5 Au surplus, les autorités d’exécution exercent les compétences que leur attribue
 
 l’art. 42 LChim et, en cas de danger pour l’environnement, l’art. 41 LChim.
+
+169
+
+Introduite par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
+(RO 2009 401).
+
+53
+
+813.11
+
+Produits chimiques
+
 6 Si un fabricant ne se conforme pas à une décision officielle, l’organe de réception
 
 des notifications lui interdit, à la demande d’un organe d’évaluation, de poursuivre
@@ -3828,7 +3881,7 @@ la remise des substances, préparations ou objets concernés.
 
 qui leur sont exclusivement destinés, le service compétent en la matière arrête les
 mesures à prendre. La collaboration de l’OFEV est régie par les art. 62a et 62b de la
-loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration169.
+loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration170.
 Art. 96
 
 Surveillance dans le contexte de la défense nationale
@@ -3836,17 +3889,6 @@ Surveillance dans le contexte de la défense nationale
 Dans les cas relevant de la défense nationale, l’organe de réception des notifications
 vérifie, d’entente avec les organes d’évaluation, si les dispositions de la présente
 ordonnance sont respectées.
-
-169
-
-52
-
-RS 172.010
-
-813.11
-
-Ordonnance
-
 Art. 97
 
 Surveillance des importations et des exportations
@@ -3862,7 +3904,7 @@ tions de déposer une requête conformément à l’al. 1.
 
 la marchandise à la frontière et à faire appel aux autres autorités d’exécution mentionnées dans la présente ordonnance. Celles-ci procèdent aux démarches nécessaires et arrêtent les mesures à prendre.
 
-Section 3a170
+Section 3a171
 
 Adaptation aux annexes de dispositions de la CE
 
@@ -3879,12 +3921,22 @@ Art. 98
 
 public ou à des particuliers tout ou partie des tâches et des attributions qui leur sont
 conférées par la présente ordonnance.
+170
+171
+
+54
+
+RS 172.010
+Introduite par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
+(RO 2009 401).
+
+813.11
+
+Ordonnance
+
 2 Pour ce qui est des dispositions sur la de protection de la santé, ils ne peuvent délé-
 
 guer que:
-
-170
-
 a.
 
 la vérification du contrôle autonome;
@@ -3902,15 +3954,6 @@ d.
 
 l’estimation des risques au sens de l’art. 16 LChim.
 
-Introduite par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
-(RO 2009 401).
-
-53
-
-813.11
-
-Produits chimiques
-
 Section 5
 
 Emoluments
@@ -3919,7 +3962,7 @@ Art. 99
 Le régime et le calcul des émoluments pour les actes administratifs auxquels les
 autorités fédérales d’exécution procèdent en vertu de la présente ordonnance sont
 régis par l’ordonnance du 18 mai 2005 sur les émoluments perçus en application de
-la législation sur les produits chimiques171.
+la législation sur les produits chimiques172.
 
 Chapitre 2
 Section 1
@@ -3935,6 +3978,8 @@ Tâches dévolues aux autorités cantonales d’exécution
 
 les préparations et les objets mis sur le marché.
 2 Dans le cadre de ces contrôles, elles vérifient:
+
+172
 
 a.
 
@@ -3961,7 +4006,14 @@ e.
 que les prescriptions sur la publicité (art. 75) sur les échantillons (art. 83)
 sont respectées.
 
+RS 813.153.1
+
+55
+
+813.11
 Art. 101
+
+Produits chimiques
 
 Collaboration entre les autorités d’exécution cantonales
 et fédérales
@@ -3976,16 +4028,6 @@ l’art. 95, al. 1.
 autorités cantonales d’exécution prélèvent des échantillons sur requête de
 l’organe de réception des notifications.
 
-171
-
-54
-
-RS 813.153.1
-
-813.11
-
-Ordonnance
-
 3 Si les contrôles donnent lieu à des contestations majeures, l’autorité qui a procédé
 
 au contrôle en informe l’organe de réception des notifications ainsi que les autorités
@@ -3993,7 +4035,7 @@ cantonales compétentes en matière de décisions en vertu de l’art. 102.
 4 En cas de soupçon fondé de classification incorrecte, l’autorité qui a procédé au
 
 contrôle en informe l’organe de réception des notifications.
-Art. 102172
+Art. 102173
 
 Décisions des autorités cantonales d’exécution
 
@@ -4011,13 +4053,24 @@ lières régissant l’utilisation des produits chimiques (art. 70 à 74 et 76 �
 L’art. 25, al. 1, 2e phrase, LChim, s’applique par analogie.
 2 Les cantons encouragent les comportements écocompatibles.
 
+173
+
+56
+
+Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
+(RO 2007 821).
+
+813.11
+
+Ordonnance
+
 Titre 7
 Chapitre 1
 
 Dispositions finales
 Dispositions transitoires
 
-Art. 104 à 109173
+Art. 104 à 109174
 Art. 110
 
 Connaissances techniques requises pour la remise et personne de
@@ -4030,24 +4083,12 @@ a.
 aux dispositions concernant les connaissances techniques requises pour la
 remise de substances et de préparations particulièrement dangereuses;
 
-172
-
-Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
-(RO 2007 821).
-173 Abrogés par le ch. I de l’O du 14 janv. 2009, avec effet au 1er fév. 2009
-(RO 2009 401).
-
-55
-
-813.11
 b.
-
-Produits chimiques
 
 aux dispositions concernant la personne de contact pour les produits chimiques.
 
-Art. 110a174
-Art. 110b175
+Art. 110a175
+Art. 110b176
 
 Dispositions transitoires de la modification du 14 janvier 2009
 
@@ -4074,6 +4115,21 @@ R 50/53 et mises sur le marché en quantité égale ou supérieure à
 3. mises sur le marché en quantité égale ou supérieure à 1000 tonnes par
 an;
 
+174
+
+Abrogés par le ch. I de l’O du 14 janv. 2009, avec effet au 1er fév. 2009
+(RO 2009 401).
+175 Introduit par le ch. I de l’O du 28 fév. 2007 (RO 2007 821). Abrogé par le ch. I de l’O du
+10 nov. 2010, avec effet au 1er déc. 2010 (RO 2010 5223).
+176 Introduit par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
+(RO 2009 401).
+
+57
+
+813.11
+
+Produits chimiques
+
 b.
 
 1er juin 2013 pour les substances mises sur le marché en quantité égale ou
@@ -4084,7 +4140,7 @@ c.
 1er juin 2018 pour les substances mises sur le marché en quantité égale ou
 supérieure à 10 tonnes par an.
 
-Art. 110c176
+Art. 110c177
 
 Dispositions transitoires de la modification du 10 novembre 2010
 
@@ -4102,21 +4158,6 @@ b.
 2 Les préparations emballées et étiquetées selon les dispositions des art. 35 à 50
 
 avant le 1er juin 2015 peuvent:
-174
-
-Introduit par le ch. I de l’O du 28 fév. 2007 (RO 2007 821). Abrogé par le ch. I de l’O du
-10 nov. 2010, avec effet au 1er déc. 2010 (RO 2010 5223).
-175 Introduit par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
-(RO 2009 401).
-176 Introduit par le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
-(RO 2010 5223).
-
-56
-
-813.11
-
-Ordonnance
-
 a.
 
 être mises sur le marché par le fabricant jusqu’au 31 mai 2016;
@@ -4136,13 +4177,18 @@ Entrée en vigueur
 Art. 111
 La présente ordonnance entre en vigueur le 1er août 2005.
 
-57
+177
+
+58
+
+Introduit par le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
+(RO 2010 5223).
 
 813.11
 
-Produits chimiques
+Ordonnance
 
-Annexe 1177
+Annexe 1178
 (art. 39, al. 1, 40, 46, 47, al. 2 et 100, al. 2, let. c)
 
 Etiquetage des substances et des préparations
@@ -4190,9 +4236,7 @@ Nocif
 
 Corrosif
 
-177
-
-58
+178
 
 F+
 
@@ -4200,9 +4244,11 @@ Nouvelle teneur selon le ch. II al. 1 de l’O du 28 fév. 2007 (RO 2007 821). M
 selon le ch. II al. 1 des O du 14 janv. 2009 (RO 2009 401) et du 10 nov. 2010, en vigueur
 depuis le 1er déc. 2010 (RO 2010 5223).
 
+59
+
 813.11
 
-Ordonnance
+Produits chimiques
 
 Xi
 
@@ -4285,11 +4331,12 @@ Peut exploser en mélange avec des matières combustibles.
 R 10
 
 Inflammable.
-59
+
+60
 
 813.11
 
-Produits chimiques
+Ordonnance
 
 R 11
 
@@ -4423,12 +4470,11 @@ Peut entraîner une sensibilisation par contact avec la peau.
 R 44
 
 Risque d’explosion si chauffé en ambiance confinée.
-
-60
+61
 
 813.11
 
-Ordonnance
+Produits chimiques
 
 R 45
 
@@ -4550,11 +4596,11 @@ R 20/21/22
 
 Nocif par inhalation, par contact avec la peau et par ingestion.
 
-61
+62
 
 813.11
 
-Produits chimiques
+Ordonnance
 
 R 21/22
 
@@ -4668,11 +4714,11 @@ avec la peau et par ingestion.
 
 R 39/26/27/28 Très toxique: danger d’effets irréversibles très graves par inhalation,
 par contact avec la peau et par ingestion.
-62
+63
 
 813.11
 
-Ordonnance
+Produits chimiques
 
 R 42/43
 
@@ -4769,11 +4815,12 @@ Nocif: possibilité d’effets irréversibles par contact avec la peau.
 R 68/22
 
 Nocif: possibilité d’effets irréversibles par ingestion.
-63
+
+64
 
 813.11
 
-Produits chimiques
+Ordonnance
 
 R 68/20/21
 
@@ -4838,16 +4885,15 @@ la catégorie «dangereux pour l’environnement»;
 suivants:
 a.
 
-64
-
 dans le cas de dangers engendrant des effets sur la santé:
 1. les phrases R correspondant à la catégorie de danger illustrée par un
 symbole. Dans certains cas, les phrases R doivent être adaptées conformément aux tableaux de l’annexe II, partie B de la Directive
 1999/45/CE. Plus spécifiquement, les phrases R des constituants qui
-
-Ordonnance
+65
 
 813.11
+
+Produits chimiques
 
 2.
 
@@ -4909,14 +4955,14 @@ qui sont classées comme dangereuses pour l’environnement et qui doivent
 
 R 12 ne doivent pas être indiquées.
 
-65
+66
 
 813.11
 
+Ordonnance
+
 3
 3.1
-
-Produits chimiques
 
 Conseils de prudence
 Phrases S
@@ -5035,11 +5081,11 @@ S 30
 
 Ne jamais verser de l’eau dans ce produit.
 
-66
+67
 
 813.11
 
-Ordonnance
+Produits chimiques
 
 S 33
 
@@ -5147,11 +5193,12 @@ Consulter le fabricant/fournisseur pour des informations relatives
 S 60
 
 Eliminer le produit et son récipient comme un déchet dangereux.
-67
+
+68
 
 813.11
 
-Produits chimiques
+Ordonnance
 
 S 61
 
@@ -5250,11 +5297,11 @@ S 36/37/39
 Porter un vêtement de protection approprié, des gants et un appareil
 de protection des yeux/du visage.
 
-68
+69
 
 813.11
 
-Ordonnance
+Produits chimiques
 
 S 36/39
 
@@ -5277,7 +5324,7 @@ Attribution des phrases S
 1 Les substances et préparations dangereuses doivent être étiquetées avec les phrases
 
 S correspondant à leur classification. L’attribution des phrases S est réglée à
-l’annexe VI de la directive 67/548/CEE178.
+l’annexe VI de la directive 67/548/CEE179.
 2 Les substances officiellement classées doivent être étiquetées avec les phrases S
 
 officiellement prescrites.
@@ -5317,15 +5364,15 @@ guïté.
 
 sur l’emballage, elles peuvent faire l’objet d’une notice d’information remise à part.
 
-178
+179
+
+70
 
 Voir note relative à l’art. 3.
 
-69
-
 813.11
 
-Produits chimiques
+Ordonnance
 
 3.4
 
@@ -5394,9 +5441,6 @@ sensibilisant.
 3 Sous réserve de l’al. 2, il n’est pas nécessaire d’indiquer les substances dange-
 
 reuses conférant à la préparation l’une des classifications suivantes:
-
-70
-
 a.
 
 explosible;
@@ -5425,9 +5469,11 @@ g.
 
 dangereux pour l’environnement.
 
+71
+
 813.11
 
-Ordonnance
+Produits chimiques
 
 4 S’agissant des préparations affectées des symboles T+, T ou Xn, seules les substances classées T+, T ou Xn doivent être prises en compte, sous réserve de l’al. 3, et
 pour autant que leur concentration soit égale ou supérieure à la limite la plus basse
@@ -5442,7 +5488,7 @@ b.
 dans la mesure où il n’y a pas de limite établie au sens de la let. a: la limite
 Xn selon l’annexe II, partie B, de la Directive 1999/45/CE du Parlement
 européen et du Conseil, du 31 mai 1999, concernant le rapprochement des
-dispositions législatives, réglementaires et administratives des Etats membres relatives à la classification, à l’emballage et à l’étiquetage des préparations dangereuses (Directive 1999/45/CE)179.
+dispositions législatives, réglementaires et administratives des Etats membres relatives à la classification, à l’emballage et à l’étiquetage des préparations dangereuses (Directive 1999/45/CE)180.
 
 5 S’agissant des préparations affectées du symbole C, seules les substances affectées
 
@@ -5486,18 +5532,18 @@ de poids moléculaire moyen  700
 Les préparations contenant des composés époxydiques de poids moléculaire moyen
  700 doivent porter l’indication suivante: «Contient des composés époxydiques.
 Voir les informations fournies par le fabricant.»
-179
+180
+
+72
 
 JOCE no L 200 du 30.7.1999, p. 1; modifiée en dernier lieu par la Directive 2006/8/CE
 (JOCE no L 19 du 24.01.2006, p. 12).
 
-71
-
 813.11
 
-5.4
+Ordonnance
 
-Produits chimiques
+5.4
 
 Préparations contenant du chlore actif
 
@@ -5521,15 +5567,15 @@ Préparations aérosols
 
 1 Les générateurs d’aérosol qui ne tombent pas sous le coup de la loi du 9 octobre
 
-1992 sur les denrées alimentaires180 sont régis, en sus des dispositions de la présente
+1992 sur les denrées alimentaires181 sont régis, en sus des dispositions de la présente
 ordonnance, par les art. 1, 2 et 8, al. 1bis, et par le paragraphe introductif du ch. 2 et
-par les ch. 2.2 et 2.3 de l’annexe de la directive 75/324/CEE181.
+par les ch. 2.2 et 2.3 de l’annexe de la directive 75/324/CEE182.
 2 Le nom et l’adresse du fabricant doivent figurer sur les générateurs d’aérosol non
 
 dangereux au sens de l’art. 3 de la présente ordonnance. Lorsqu’un générateur
 d’aérosol est importé d’un Etat membre de l’EEE, le nom du fabricant peut être
 remplacé par le nom de la personne responsable de la mise sur le marché dans
-l’EEE, définie à l’art. 10, ch. 2.2, de la directive 1999/45/CE182.
+l’EEE, définie à l’art. 10, ch. 2.2, de la directive 1999/45/CE183.
 
 5.7
 
@@ -5542,21 +5588,21 @@ moins aussi élevée que la concentration spécifiée dans la classification off
 (art. 9), doivent porter l’indication suivante: «Contient du/de la ‹nom de la substance
 sensibilisante›. Peut déclencher une réaction allergique.»
 
-180
 181
 182
-
-72
+183
 
 RS 817.0
 Voir note relative à l’art. 37, al. 4.
 Voir note relative à l’art. 12, al. 1.
 
+73
+
 813.11
 
-Ordonnance
-
 5.8
+
+Produits chimiques
 
 Préparations liquides contenant des hydrocarbures
 halogénés
@@ -5612,13 +5658,13 @@ lui-même, l’emballage contenant de telles préparations doit être accompagn�
 mode d’emploi précis et compréhensible par tous et comprenant, si nécessaire, des
 informations relatives à la destruction de l’emballage vide.
 
-73
+74
 
 813.11
 
-5.12
+Ordonnance
 
-Produits chimiques
+5.12
 
 Préparations dangereuses destinées à être mises en œuvre
 par pulvérisation
@@ -5675,11 +5721,11 @@ sécurité.
 
 toutefois être inférieur à 1 centimètre carré.
 
-74
+75
 
 813.11
 
-Ordonnance
+Produits chimiques
 
 5 On peut renoncer à l’étiquette si les indications requises aux art. 39 à 46 sont
 
@@ -5707,6 +5753,8 @@ Toxique pour les abeilles
 Mise en danger des eaux
 souterraines
 
+76
+
 Exemples de mention
 
 Ne pas pulvériser avant et pendant la
@@ -5729,14 +5777,12 @@ Entreposage interdit en zone de protection S
 (S 1, S 2 et S 3): zones de captage d’eaux de
 sources et d’eaux souterraines.
 
-75
-
 813.11
+
+Ordonnance
 
 7.2
 Chiffre
-
-Produits chimiques
 
 Indications de mesures de protection
 Pictogramme
@@ -5758,6 +5804,8 @@ usées.
 7.2.2
 Déchets spéciaux
 
+Remarque: la mention doit faire apparaître
+clairement le mode d’élimination recommandé.
 Ne pas jeter les résidus dans l’évier ou dans
 les toilettes, mais les évacuer avec les déchets
 urbains.
@@ -5768,19 +5816,16 @@ vente ou les confier au centre de collecte.
 7.2.3
 Interdit de jeter à l’égout
 
-76
-
 Remarque: la mention doit faire apparaître
 clairement le mode d’élimination recommandé.
 
-Remarque: la mention doit faire apparaître
-clairement le mode d’élimination recommandé.
+77
 
 813.11
 
-Ordonnance
+Produits chimiques
 
-Annexe 2183
+Annexe 2184
 (art. 53)
 
 Exigences relatives à la fiche de données de sécurité
@@ -5806,7 +5851,9 @@ de l’entreprise
 
 1 Doivent figurer:
 
-183
+184
+
+78
 
 a.
 
@@ -5831,15 +5878,14 @@ son numéro de téléphone ainsi que le courriel de la personne chargée de la
 fiche de données de sécurité;
 
 Nouvelle teneur selon le ch. II al. 2 de l’O du 14 janv. 2009 (RO 2009 401). Mise à jour
-selon le ch. II al. 1 de l'O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
+selon le ch. II al. 1 de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
 (RO 2010 5223).
 
-77
-
 813.11
-d.
 
-Produits chimiques
+Ordonnance
+
+d.
 
 le numéro de téléphone d’appel d’urgence. Il convient d’indiquer ici le
 numéro d’appel du fabricant pour les cas d’urgence. Préciser si ce numéro de
@@ -5882,35 +5928,34 @@ professionnel de reconnaître sans difficultés les dangers présentés par les 
 
 vants, avec leur concentration ou gamme de concentration:
 
-184
 185
 186
 187
-
-78
+188
 
 a.
 
 les substances dangereuses pour la santé ou pour l’environnement lorsque
 leur teneur dans la préparation est égale ou supérieure aux valeurs limites
-fixées à l’art. 3, al. 3, de la directive 1999/45/CE184, sauf si des limites inférieures sont fixées par la classification officielle (art. 9) ou par les annexes
+fixées à l’art. 3, al. 3, de la directive 1999/45/CE185, sauf si des limites inférieures sont fixées par la classification officielle (art. 9) ou par les annexes
 II, III ou V de la directive 1999/45/CE;
 
 b.
 
-les substances pour lesquelles les directives 2000/39/CE185, 2006/15/CE186
-ou 2009/161/UE187 fixent une valeur limite d’exposition professionnelle.
+les substances pour lesquelles les directives 2000/39/CE186, 2006/15/CE187
+ou 2009/161/UE188 fixent une valeur limite d’exposition professionnelle.
 
 Voir note relative à l’art. 12, al. 1.
 Voir note relative à l’art. 52, let. g.
 Voir note relative à l’art. 52, let. g.
 Voir note relative à l’art. 52, let. g.
 
-Ordonnance
-
-c.
+79
 
 813.11
+c.
+
+Produits chimiques
 
 les substances PBT ou vPvB, si la concentration d’une substance particulière
 est supérieure à 0,1 %.
@@ -5933,7 +5978,7 @@ pour les préparations gazeuses;
 
 c.
 
-les substances PBT ou vPvB, lorsque leur teneur individuelle est > 0,1 %
+les substances PBT ou vPvB, lorsque leur teneur individuelle est ≥ 0,1 %
 poids.
 
 4 Dans le cas des substances qui doivent figurer sur la fiche de données de sécurité
@@ -5950,7 +5995,7 @@ les propriétés physico-chimiques dangereuses;
 
 c.
 
-le cas échéant, le numéro CAS188, EINECS189 ou ELINCS190 et la désignation IUPAC191.
+le cas échéant, le numéro CAS189, EINECS190 ou ELINCS191 et la désignation IUPAC192.
 
 5 Si la mention de la désignation chimique des substances devant figurer sur la fiche
 
@@ -5958,28 +6003,28 @@ de données de sécurité en vertu des al. 2 et 3 contrevient au maintien du sec
 protégeant la composition de la préparation, le fabricant peut attribuer à ces substances un nom substitutif, pour autant que les conditions visées à l’art. 43 soient satisfaites. L’attribution du nom substitutif est régie par l’annexe VI, partie B, de la
 Directive 1999/45/CE.
 
-188
+189
 
 Numéro attribué par le Chemical Abstract Service (CAS) pour faciliter l’identification des
 substances.
-189 European inventory of existing commercial chemical substances (Inventaire européen des
+190 European inventory of existing commercial chemical substances (Inventaire européen des
 produits chimiques commercialisés). JOCE no C 146 A du 15.6.1990, p.1, rectifié par
 JOCE no C 54 du 1.3.2002, p. 13. L’inventaire EINECS peut être consulté gratuitement
 auprès de l’organe de réception des notifications pour les produits chimiques, 3003 Berne;
 il peut également être consulté à l’adresse suivante:
 http://ecb.jrc.ec.europa.eu/esis/index.php?PGM=ein.
-190 European List of Notified Chemical Substances (liste des substances chimiques notifiées).
+191 European List of Notified Chemical Substances (liste des substances chimiques notifiées).
 Communication de la Commission au Parlement européen – Sixième publication de
 Elincs (en application de l’art. 21 de la directive 67/548/CEE), COM (2003) 6 final.
-191 International Union of Pure and Applied Chemistry.
+192 International Union of Pure and Applied Chemistry.
 
-79
+80
 
 813.11
 
-4
+Ordonnance
 
-Produits chimiques
+4
 
 Premiers secours
 
@@ -6032,9 +6077,6 @@ Mesures à prendre en cas de dispersion accidentelle
 1 Selon la substance ou la préparation, il convient d’indiquer les mesures à prendre
 
 en cas de dispersion accidentelle, à savoir:
-
-80
-
 a.
 
 les précautions visant à protéger les personnes, par exemple éloigner les
@@ -6055,10 +6097,11 @@ les méthodes de nettoyage, par exemple utiliser des matières absorbantes
 les gaz ou les fumées par projection d’eau, diluer; il peut également être
 nécessaire de prévenir ou de recommander le recours à certains produits en
 ajoutant des mentions telles que «ne jamais utiliser» ou «neutraliser avec».
+81
 
 813.11
 
-Ordonnance
+Produits chimiques
 
 2 Le cas échéant, il y a lieu d’indiquer les limites d’exposition et les mesures de
 
@@ -6105,14 +6148,14 @@ Dans le cas de substances ou de préparations mises sur le marché pour un usage
 particulier, il y a lieu d’indiquer les recommandations à prendre pour garantir une
 utilisation sans danger aux fins prévues.
 
-81
+82
 
 813.11
 
+Ordonnance
+
 8
 8.1
-
-Produits chimiques
 
 Contrôle de l’exposition et protection individuelle
 Valeurs limites d’exposition
@@ -6121,7 +6164,7 @@ Valeurs limites d’exposition
 
 limites d’exposition sur le lieu de travail et les valeurs limites biologiques. Les
 valeurs limites des substances dangereuses pour la santé répertoriées dans la Liste
-des valeurs limites d’exposition192 publiée par la CNA doivent être indiquées. On
+des valeurs limites d’exposition193 publiée par la CNA doivent être indiquées. On
 mentionnera également les procédés de contrôle et les méthodes d’observation
 recommandés. Dans le cas des préparations, il faut indiquer les valeurs des composants devant être mentionnés sur la fiche de données de sécurité en vertu du ch. 3.
 2 Lorsque les scénarios d’exposition sont annexés à la fiche de données de sécurité,
@@ -6148,11 +6191,8 @@ viennent compléter les mesures déjà recommandées en vertu du ch. 7.1.
 3 Lorsqu’un équipement de protection personnel est nécessaire, on spécifiera de
 
 manière précise l’équipement requis pour garantir une protection adéquate. A cet
-égard, on se référera à l’ordonnance du 19 mai 2010 sur la sécurité des produits193 et
+égard, on se référera à l’ordonnance du 19 mai 2010 sur la sécurité des produits194 et
 aux normes pertinentes du Comité européen de normalisation:
-
-192
-
 a.
 
 protection respiratoire: dans le cas de vapeurs, poussières ou gaz dangereux,
@@ -6164,16 +6204,18 @@ protection des mains: on spécifiera le type de gants à porter lors de la manip
 gants et la résistance dudit matériau par rapport à l’intensité et à la durée
 d’exposition de la peau. Si nécessaire, on indiquera toute mesure supplémentaire pour assurer la protection des mains ou de la peau.
 
+193
+
 La brochure «Valeurs limites d’exposition aux postes de travail» est disponible contre
 facture auprès de la CNA, case postale, 6002 Lucerne; elle peut également être consultée
 à l’adresse suivante: www.suva.ch.
-193 RS 930.111
+194 RS 930.111
 
-82
+83
 
 813.11
 
-Ordonnance
+Produits chimiques
 
 c.
 
@@ -6253,6 +6295,9 @@ l.
 coefficient de partage n-octanol/eau;
 
 m. viscosité;
+
+84
+
 n.
 
 densité de vapeur;
@@ -6266,11 +6311,9 @@ p.
 autres données: indiquer les paramètres importants pour la sécurité, tels que
 miscibilité, conductivité, point ou intervalle de fusion, groupe de gaz, température d’auto-inflammabilité.
 
-83
-
 813.11
 
-Produits chimiques
+Ordonnance
 
 2 A défaut de toute mention des propriétés dangereuses visées à l’al. 1, let. f à h, il y
 
@@ -6311,9 +6354,6 @@ Produits de décomposition dangereux
 Il y a lieu d’énumérer les substances dangereuses qui peuvent se former en quantités
 critiques lors de la décomposition de la substance considérée. On indiquera en
 particulier:
-
-84
-
 a.
 
 la nécessité et la présence de stabilisateurs;
@@ -6336,11 +6376,13 @@ e.
 
 les possibilités de dégradation en produits instables.
 
+85
+
 813.11
 
-Ordonnance
-
 11
+
+Produits chimiques
 
 Informations toxicologiques
 
@@ -6400,15 +6442,16 @@ la préparation. Ces informations sont également requises pour les produits dan
 propriétés sont les suivantes:
 a.
 
+86
+
 écotoxicité: on indiquera les données connues en matière de toxicité aiguë
 ou chronique pour les organismes aquatiques tels que poissons, daphnies,
 algues et autres plantes aquatiques. On indiquera également, si elles existent,
 les données écotoxicologiques concernant les microorganismes et les macroorganismes vivant dans le sol ainsi que d’autres organismes écosensibles tels
-85
 
 813.11
 
-Produits chimiques
+Ordonnance
 
 qu’oiseaux, abeilles ou flore. Si la substance ou la préparation a un effet
 inhibiteur sur l’activité de certains microorganismes, il y a lieu d’indiquer
@@ -6466,18 +6509,18 @@ venant de l’usage prévu) risque d’entraîner des effets nuisibles ou gênan
 manipulation inadéquate, il convient de fournir une description de ces résidus ainsi
 que des informations sur la façon de les manipuler sans danger.
 
-86
+87
 
 813.11
 
-Ordonnance
+Produits chimiques
 
 2 Il y a lieu d’indiquer les méthodes appropriées pour l’élimination de la substance
 ou de la préparation ainsi que des emballages contaminés (recyclage, incinération,
 mise à la décharge, etc.). On observera à cet égard les dispositions de la législation
 en matière de protection de l’environnement, notamment celles de l’ordonnance du
-10 décembre 1990 sur le traitement des déchets (OTD)194 et de l’ordonnance du
-22 juin 2005 sur les mouvements de déchets195.
+10 décembre 1990 sur le traitement des déchets (OTD)195 et de l’ordonnance du
+22 juin 2005 sur les mouvements de déchets196.
 
 14
 
@@ -6512,8 +6555,10 @@ Autres informations
 On indiquera tout autre renseignement d’importance pour la sécurité ainsi que pour
 la protection de la santé et de l’environnement, par exemple:
 
-194
 195
+196
+
+88
 
 a.
 
@@ -6540,13 +6585,11 @@ les références des principales données utilisées dans la fiche.
 RS 814.600
 RS 814.610
 
-87
-
 813.11
 
-Produits chimiques
+Ordonnance
 
-Annexe 3196
+Annexe 3197
 (art. 16a, 17, al. 2, 18, al. 2, let. b et 60, al. 1)
 
 Dossier technique
@@ -6607,21 +6650,21 @@ les quantités annuelles que chaque importateur entend importer.
 Identification de la substance
 
 Il y a lieu de fournir des informations sur la substance conformément au ch. 2 de
-l’annexe VI du règlement (CE) no 1907/2006197.
+l’annexe VI du règlement (CE) no 1907/2006198.
 
-196
+197
 
 Introduite par le ch. II al. 3 de l’O du 14 janv. 2009 (RO 2009 401). Mise à jour selon le
-ch. II al. 1 de l'O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010 (RO 2010 5223).
-197 Voir note relative à l’art. 6a, ch. 1.
+ch. II al. 1 de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010 (RO 2010 5223).
+198 Voir note relative à l’art. 6a, ch. 1.
 
-88
+89
 
 813.11
 
-Ordonnance
-
 3
+
+Produits chimiques
 
 Informations sur la fabrication et l’utilisation
 
@@ -6700,11 +6743,11 @@ Informations sur l’exposition (1–10 tonnes par an)
 Pour les substances dont la quantité déterminante selon l’art. 16a est comprise entre
 1 et 10 tonnes par an, il y a lieu de fournir les informations suivantes sur l’exposition:
 
-89
+90
 
 813.11
 
-Produits chimiques
+Ordonnance
 
 a.
 
@@ -6752,9 +6795,6 @@ Informations toxicologiques
 
 Il y a lieu de fournir des résumés d’essais consistants concernant les informations
 suivantes:
-
-90
-
 a.
 
 pour les quantités égales ou dépassant 1 tonne par année: les informations
@@ -6777,12 +6817,13 @@ d.
 pour les quantités égales ou dépassant 1000 tonnes par année: en sus des
 informations exigées aux let. a à c, les informations mentionnées au ch. 8 de
 l’annexe X du Règlement (CE) no 1907/2006.
+91
 
 813.11
 
-Ordonnance
-
 9
+
+Produits chimiques
 
 Informations écotoxicologiques
 
@@ -6817,6 +6858,9 @@ Possibilité de renoncer à certains essais
 
 Il est possible de renoncer à certains essais mentionnées aux ch. 7 à 9 lorsque, en
 application des critères établis à l’annexe XI du Règlement (CE) no 1907/2006:
+
+92
+
 a.
 
 les essais n’apparaissent pas comme nécessaires du point de vue scientifique;
@@ -6829,24 +6873,28 @@ c.
 
 l’évaluation de l’exposition permet de renoncer à certains essais.
 
-91
-
 813.11
 
-Produits chimiques
+Ordonnance
 
-Annexe 4198
+Annexe 4199
 (art. 52, let. c, 63, al. 1, let. b, 64, al. 1, let. d, ch. 3, et 76, let. c)
 
 Liste des substances soumises à autorisation reprise de
 l’annexe XIV du règlement (CE) no 1907/2006
-Cette liste correspond à l’annexe XIV du règlement (CE) no 1907/2006199.
+Cette liste correspond à l’annexe XIV du règlement (CE) no 1907/2006200.
 
-198
+199
 
 Introduite par le ch. II al. 3 de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
-(RO 2009 401). Nouvelle teneur selon le ch. II al. 2 de l'O du 10 nov. 2010, en vigueur
+(RO 2009 401). Nouvelle teneur selon le ch. II al. 2 de l’O du 10 nov. 2010, en vigueur
 depuis le 1er déc. 2010 (RO 2010 5223).
-199 Voir note relative à l’art. 6a, ch. 1.
+200 Voir note relative à l’art. 6a, ch. 1.
 
-92
+93
+
+813.11
+
+94
+
+Produits chimiques
