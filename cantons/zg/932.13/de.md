@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "932.13"
 title: "Reglement über die Jagdprüfung"
 lang: "de"
-version: "2000-06-01"
-source: "https://www.lexfind.ch/tolv/111300/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/111303/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20719"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ GS 26, 655
 BGS 932.1
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2012 – 15
 
 932.13
 Ausschlussgründe sind:
@@ -128,7 +128,7 @@ a) Schiessprüfung: 31⁄2 Jahre;
 b) Fachprüfung Waffen, Munition und Optik: 31⁄2 Jahre;
 c) restliche Fachprüfungen: 21⁄2 Jahre (unter Vorbehalt von § 8 Abs. 3).
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2012 – 15
 
 932.13
 2
@@ -164,7 +164,7 @@ In den Gebühren sind die Kosten für den Jagdlehrgang nicht enthalten.
 § 12
 Anmeldung
 1
-Wer das 17. Altersjahr zurückgelegt hat, kann sich während der publizierten Frist beim Amt für Fischerei und Jagd für die Jagdprüfung anmelden.
+Wer das 17. Altersjahr zurückgelegt hat, kann sich während der publizierten Frist beim Amt für Wald und Wild1) für die Jagdprüfung anmelden.
 2
 Die Anmeldung hat zu umfassen:
 a) Vollständig ausgefülltes Anmeldeformular;
@@ -174,7 +174,11 @@ Lehrgang und Lehrgangausweis
 1
 Der Jagdlehrgang dient der Vorbereitung der verschiedenen Prüfungsteile und soll neben der Vermittlung von theoretischen und praktischen Kenntnissen die Kandidatinnen und Kandidaten auch mit dem Wesen und den
 Eigenheiten der Zuger Jagd vertraut machen.
+1)
+
 4
+
+Fassung gemäss Änderung vom 8. März 2011 (GS 31, 71); in Kraft am 1. Jan. 2012.
 
 932.13
 2
@@ -188,13 +192,13 @@ Prüfungskommission
 1
 Die Prüfungskommission legt den Prüfungsstoff fest und führt die Prüfungen durch.
 2
-Die Leiterin oder der Leiter des Amtes für Fischerei und Jagd ist von
+Die Leiterin oder der Leiter des Amtes für Wald und Wild1) ist von
 Amtes wegen Präsidentin/Präsident der Prüfungskommission und organisiert
 die Prüfungen.
 § 15
 Aufhebung bisherigen Rechts
 Mit dem Inkrafttreten dieses Reglements wird das Reglement über die
-Eignungsprüfung für Jäger vom 30. Oktober 19791) aufgehoben.
+Eignungsprüfung für Jäger vom 30. Oktober 19792) aufgehoben.
 § 16
 Übergangsbestimmungen
 1
@@ -203,15 +207,17 @@ abgelegt wurden, behalten ihre Gültigkeit bis zum 30. Juni 2005.
 2
 Für den laufenden Jagdlehrgang 1998/2000 gelten bis zum 31. Juli 2000
 die Bestimmungen im Reglement über die Eignungsprüfung für Jäger vom
-30. Oktober 19791).
+30. Oktober 19792).
 § 17
 Inkrafttreten
 Dieses Reglement tritt am 1. Juni 2000 nach Bekanntgabe im Amtsblatt in
 Kraft. Es ist in die amtliche Gesetzessammlung aufzunehmen.
 
 1)
+2)
 
+Fassung gemäss Änderung vom 8. März 2011 (GS 31, 71); in Kraft am 1. Jan. 2012.
 GS 21, 335
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2012 – 15
