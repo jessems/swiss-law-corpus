@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "213.401"
 title: "Verordnung über die Ersterfassung und Führung des Grundbuchs mittels Informatik"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/85032/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/85034/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17236"
 format: "pdf"
 ---
@@ -13,9 +13,10 @@ format: "pdf"
 Verordnung über die Ersterfassung und Führung des Grundbuchs mittels Informatik (Ik-GBV) 1
 (Vom 14. März 2006)
 
-Der Regierungsrat des Kantons Schwyz,
-gestützt auf die Eidgenössische Verordnung betreffend das Grundbuch vom 22.
-Februar 1910 (GBV)2 sowie § 79 Abs. 3 des Einführungsgesetzes zum Zivilgesetzbuch vom 14. September 1978 (EGzZGB),3
+Der Regierungsrat des Kantons Schwyz,2
+gestützt auf die Eidgenössische Grundbuchverordnung vom 23. September
+2011 (GBV)3 sowie § 79 Abs. 3 des Einführungsgesetzes zum Zivilgesetzbuch
+vom 14. September 1978 (EGzZGB),4
 
 beschliesst:
 I. Allgemeine Bestimmungen
@@ -64,99 +65,80 @@ eidgenössischen Grundbuchs verlegt werden.
 Dienstbarkeiten und Grundlasten
 
 Bei der Ersterfassung von Dienstbarkeiten und Grundlasten werden die Stichworte unter Wahrung des Inhalts den Bedürfnissen der informatisierten Grundbuchführung angepasst.
-SRSZ 1.2.2009
+SRSZ 1.2.2012
 
 1
 
 213.401
-§5
+§55
 
-Besondere Miteigentumsanteile
-
-Miteigentumsanteile, die im Eigentum von Ehegatten stehen, sowie Autoabstellplätze und dergleichen müssen im Rahmen der Bundesgesetzgebung und gemäss Art. 111c Abs. 2 GBV nicht als eigene Grundstücke geführt werden.
 II. Technische Ausführungsbestimmungen
 §6
 
 Schnittstellen
 
+1
 Es werden technische Schnittstellen eingerichtet, sofern deren Nutzen ausgewiesen ist und die technische Umsetzung keine geltenden Regelungen betreffend Datenschutz und Datensicherheit verletzt.
 2
 Insbesondere können dies Schnittstellen zu Personendaten, zu Geodaten oder
 Güterschätzungsdaten sein.
 3
 Der Regierungsrat bestimmt in Abstimmung mit den Bezirken die Schnittstellen.
-1
 
-§7
+§76
 
 Personendaten
 
-Neben den in Art. 31 Abs. 2 Bst. a sowie 108 Abs. 4 GBV4 vorgesehenen Personendaten können soweit vorhanden die folgenden Daten einer zentralen Personenverwaltung entnommen und in die Register aufgenommen werden:
-a) die AHV-Nummer,
+Neben den in Art. 13 Abs. 1 sowie 90 Abs. 1 Bst. a GBV vorgesehenen Personendaten können soweit vorhanden die folgenden Daten einer zentralen Personenverwaltung entnommen und in die Register aufgenommen werden:
+a) die AHV-Versichertennummer,
 b) der Primärschlüssel des Quellsystems als Fremdschlüssel,
-c) der Heimatort einer Person,
+c) (aufgehoben)
 d) der Zivilstand,
 e) der Güterstand.
-§8
+§87
 
 Amtliche Vermessung und Gebäudeattribute
 
+1
 Das Datenmodell der amtlichen Vermessung des Kantons Schwyz gemäss
-Technischer Verordnung über die amtliche Vermessung5 kann in der Ebene
+Technischer Verordnung über die amtliche Vermessung8 kann in der Ebene
 Bodenbedeckung durch eine detailliertere Gebäudeattributierung ergänzt werden.
 2
-Über die Ausgestaltung derselben entscheidet der Regierungsrat nach Anhörung der Bezirke, der Dienststelle Vermessung und Geoinformation sowie der
+Über die Ausgestaltung derselben entscheidet der Regierungsrat nach Anhörung der Bezirke, des Amtes für Vermessung und Geoinformation sowie der
 Abteilung Grundstückschätzung der Steuerverwaltung.
 3
 Allfällige Kosten der Ersterfassung dieser Daten gehen zu Lasten der Bezirke,
 die Nachführung zu Lasten des jeweiligen Auftraggebers.
-1
 
-§9
+§99
 
-Einsichtnahme
+Elektronische Einsichtnahme
 
 Im Rahmen der Möglichkeiten, welche das informatisierte Grundbuch im Kanton
-Schwyz bietet, sind die Gerichts- und Amtsstellen des Kantons, der Bezirke und
-Gemeinden und die Urkundspersonen nach § 10 EGzZGB sowie in limitiertem
+Schwyz bietet, sind die nach Art. 26 Abs. 1 Bst. a GBV ohne Interessennachweis
+einsehbaren Daten des Hauptbuchs im Internet öffentlich zugänglich.
 2
 
 213.401
-Umfang die Benützer und Benützerinnen des Internetgeodatenservers des Kanttons Schwyz zur elektronischen Einsichtnahme in alle Daten gemäss Art. 106a
-GBV befugt.
-§ 10 6
+§ 10 10
 
-Zugriff im Abrufverfahren
+Erweiterter Zugang
 
-1
-Gemäss Art. 111m GBV können die Schwyzer Steuerbehörden, die Nachführungsgeometer in ihrer amtlichen Funktion sowie die Notare auf Daten zugreifen,
-welche sie zur Erfüllung ihrer gesetzlichen Aufgabe benötigen; identifizierte
-Banken, Pensionskassen und Versicherungen auf jene, welche sie zur Erfüllung
-ihrer Aufgabe im Hypothekargeschäft benötigen.
+Der Regierungsrat ist zuständig für den Abschluss von besonderen Vereinbarungen über den erweiterten Zugang mit den in Art. 28 Abs. 1 GBV aufgeführten
+Personen. Er kann seine Kompetenzen delegieren.
 2
-Der Regierungsrat kann weiteren Behörden und Amtsstellen den Zugriff im Abrufverfahren gestatten, wenn die Voraussetzungen von Art. 111m Abs. 1 Bst. a
-GBV erfüllt sind.
-3
-Über den Zugriff, die Kostenfolgen gemäss Gebührentarif für Notare und
-Grundbuchverwalter sowie freiberufliche Urkundspersonen7 und die weiteren
-Modalitäten ist mit dem zuständigen Grundbuchamt eine Vereinbarung zu
-schliessen, welche vom Träger der Kosten für das Informatikgrundbuch des
-betreffenden Bezirks zu genehmigen und dem Grundbuchinspektorat zu melden
-ist.
-4
-Zugriffsgesuche sind an die Geschäftsstelle Informatikgrundbuch zu richten,
-welche sie an die zuständigen Grundbuchämter weiterleitet.
+Die Vereinbarungen regeln die Einzelheiten nach Art. 29 GBV, die Kostenfolgen gemäss Gebührentarif für Notare und Grundbuchverwalter sowie freiberufliche Urkundspersonen11 und allfällige weitere Modalitäten (z.B. Nutzerprofile).
+1
 
-§ 11
+§ 11 12
 
 Missbräuche beim Datenbezug
 
-Die Zulässigkeit der Abfragen richtet sich nach Art. 111 ff. GBV.
-Alle Zugriffe werden automatisch protokolliert und die Protokolle durch den
-Grundbuchinspektor periodisch auf missbräuchliche Zugriffe hin überprüft.
-3
-Werden missbräuchlich Daten bezogen oder bezogene Daten missbräuchlich
-weiterverwendet, so wird die Zugriffsberechtigung vom Grundbuchinspektor unverzüglich entzogen.
+Die Zulässigkeit der Abfragen richtet sich nach Art. 26 ff. GBV.
+Der Grundbuchinspektor ist zuständig für die Überprüfung der Protokolle und
+die Anordnung von Sanktionen bei missbräuchlicher Bearbeitung der bezogenen
+Daten (Art. 30 Abs. 2 und 3 GBV).
+
 1
 2
 
@@ -178,15 +160,11 @@ Der Regierungsrat regelt Organisation und Zusammensetzung in Abstimmung
 mit den Bezirken in einem Geschäftsreglement.
 1
 
-SRSZ 1.2.2009
-
-3
-
-213.401
 § 13
 
 Fachaufsicht
 
+1
 Das Kantonsgericht
 a) erlässt die erforderlichen Fachweisungen an die Grundbuchverwalter für die
 Ersterfassung und das Führen des Grundbuchs mit Informatikmitteln,
@@ -197,13 +175,16 @@ a) überwacht die Einführung des Informatikgrundbuchs im Kanton Schwyz,
 b) entwirft und beantragt die erforderlichen Fachweisungen,
 c) berichtet dem Kantonsgericht alljährlich über den Stand der Ersterfassung
 und den Betrieb des Informatikgrundbuchs.
-1
 
-§ 14 8
+SRSZ 1.2.2012
+
+3
+
+213.401
+§ 14 13
 
 Kosten
 
-1
 Die aus der gemeinsamen Führung des Grundbuchs mit Informatikmitteln
 entstehenden Kosten werden anteilmässig von allen Bezirken getragen.
 2
@@ -212,6 +193,7 @@ welche aus Zusatzprojekten des betreffenden Bezirks entstehen. Sie werden der
 Geschäftsstelle zu Handen der Vollkostenrechnung jährlich gemeldet.
 3
 Das Sicherheitsdepartement legt dem Regierungsrat nach Anhörung der Bezirke einen Kostenverteilschlüssel zum Entscheid vor.
+1
 
 § 15
 
@@ -232,7 +214,7 @@ Bestand bisherigen Rechts
 Das Papiergrundbuch wird bis zu seiner Ablösung nach bisherigem Recht
 weitergeführt.
 2
-Die Bestimmungen der Verordnung über die Bereinigung der dinglichen Rechte, die Anlage und Führung des eidgenössischen Grundbuchs,9 insbesondere
+Die Bestimmungen der Verordnung über die Bereinigung der dinglichen Rechte, die Anlage und Führung des eidgenössischen Grundbuchs,14 insbesondere
 §§ 49 ff., finden sinngemäss auf das informatisierte Grundbuch Anwendung.
 1
 
@@ -240,38 +222,51 @@ Die Bestimmungen der Verordnung über die Bereinigung der dinglichen Rechte, die
 
 Veröffentlichung und Inkrafttreten
 
+1
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 2
-Sie tritt rückwirkend auf den 14. Dezember 2005 in Kraft.10
+Sie tritt rückwirkend auf den 14. Dezember 2005 in Kraft.15
+
 1
+GS 21-62 mit Änderungen vom 17. Juni 2008 (GS 22-22e) und vom 13. Dezember 2011
+(Umsetzung Teilrevison ZGB, GS23-23a).
+2
+Fassung vom 13. Dezember 2011.
+3
+SR 211.432.1.
+4
+SRSZ 210.100.
+5
+Aufgehoben am 13. Dezember 2011.
+6
+Fassung vom 13. Dezember 2011.
+7
+Abs. 2 in der Fassung vom 13. Dezember 2011.
+8
+SR 211.432.21.
+9
+Fassung vom 13. Dezember 2011.
+10
+Überschrift und Abs. 1 und 2 in der Fassung vom und bisherige Abs. 3 und 4 aufgehoben am
+13. Dezember 2011.
 
 4
 
 213.401
-1
+11
 
-GS 21-62 mit Änderung vom 17. Juni 2008 (GS 22-22e).
-SR 211.432.1.
-3
-SRSZ 210.100.
-4
-SR 211.432.1.
-5
-SR 211.432.21.
-6
-Abs. 4 in der Fassung vom 17. Juni 2008.
-7
 SRSZ 213.512.
-8
+Abs. 1 und 2 in der Fassung vom und bisheriger Abs. 3 aufgehoben am 13. Dezember 2011.
+13
 Abs. 3 in der Fassung vom 17. Juni 2008.
-9
+14
 SRSZ 213.410.
-10
-Abl 2006 517. Inkrafttreten der Änderungen: vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008
-1339).
-2
+15
+Abl 2006 517. Änderungen vom 17. Juni 2008 sind am 1. Juli 2008 (Abl 2008 1339) und
+vom 13. Dezember 2011 am 1. Januar 2012 (Abl 2011 2676) in Kraft getreten.
+12
 
-SRSZ 1.2.2009
+SRSZ 1.2.2012
 
 5
