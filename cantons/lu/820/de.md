@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "820"
 title: "Reglement über die Organisation des Luzerner Kantonsspitals"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/58925/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/184844/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11150"
 format: "pdf"
 ---
@@ -12,42 +12,61 @@ format: "pdf"
 Nr. 820
 Reglement
 über die Organisation des Luzerner Kantonsspitals
-vom 20. November 2007* (Stand 1. Januar 2008)
+vom 20. November 2007 (Stand 1. Januar 2012)
 
 Der Spitalrat des Luzerner Kantonsspitals,
 gestützt auf § 16 Absatz 2g und k des Spitalgesetzes vom 11. September 2006 1,
 beschliesst:
 
-I. Allgemeine Bestimmung
-§1
-Zweck
-Dieses Reglement regelt die Organisation, die Aufgaben und die Befugnisse der Organe
-und der Geschäftsleitung des Luzerner Kantonsspitals.
+1 Allgemeine Bestimmung
+§ 1
 
-II. Organisation
-§2
+Zweck
+Dieses Reglement regelt die Organisation, die Aufgaben und die Befugnisse der Organe und der Geschäftsleitung des Luzerner Kantonsspitals.
+1
+
+2
+
+Während der Geltungsdauer des Rahmenvertrags betreffend Betrieb des Kantonsspitals
+Nidwalden durch das Luzerner Kantonsspital vom 14. Februar 2011 gilt dieses Reglement im Rahmen der Gesetzgebung des Kantons Nidwalden und des erwähnten Rahmenvertrags sinngemäss auch für die Belange des Kantonsspitals Nidwalden. *
+
+2 Organisation
+§ 2
+
 Organisation
 Das Luzerner Kantonsspital gliedert sich in die Organe, die Geschäftsleitung, die Departemente und die Stäbe.
-§3
-Organe
-Die Organe des Luzerner Kantonsspitals sind:
-– der Spitalrat,
-– der Direktor oder die Direktorin.
-
-* G 2007 565
 1
+
+1
+
+*
+
 SRL Nr. 800a
+Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+
+G 2007 565
 
 2
 
 Nr. 820
 
-§4
+§ 3
+
+Organe
+Die Organe des Luzerner Kantonsspitals sind:
+a.
+der Spitalrat,
+b.
+der Direktor oder die Direktorin.
+1
+
+§ 4
 
 Geschäftsleitung
 Die Geschäftsleitung besteht aus dem Direktor oder der Direktorin sowie den Departementsleiterinnen und -leitern.
+1
 
-§5
+§ 5
 
 Departemente
 Die Departemente sind die obersten Führungs- und Organisationseinheiten des Unternehmens. Sie umfassen, nach Fachbereichen gegliedert, die Kliniken, Institute und Abteilungen.
@@ -57,39 +76,33 @@ Die Departemente sind die obersten Führungs- und Organisationseinheiten des Unt
 
 Die Aufgaben und Befugnisse der Departemente sind im Führungs- und Organisationshandbuch geregelt.
 
-§6
+§ 6
 
 Stäbe
-Die Stäbe sind Organisationseinheiten zur Führungsunterstützung des Direktors oder der
-Direktorin. Sie umfassen
-– den Stab Medizin,
-– den Stab Direktion.
+Die Stäbe sind Organisationseinheiten zur Führungsunterstützung des Direktors oder
+der Direktorin. Sie umfassen
+a.
+den Stab Medizin,
+b.
+den Stab Direktion.
 Die Aufgaben und Befugnisse der Stäbe sind im Führungs- und Organisationshandbuch
 geregelt.
-
-III. Spitalrat
-§7
-Funktion
-Der Spitalrat ist das oberste Organ des Luzerner Kantonsspitals. Er ist verantwortlich für
-die strategische Unternehmensführung.
-§8
-
-Zusammensetzung
-
 1
 
+3 Spitalrat
+§ 7
+
+Funktion
+Der Spitalrat ist das oberste Organ des Luzerner Kantonsspitals. Er ist verantwortlich
+für die strategische Unternehmensführung.
+1
+
+§ 8
+
+Zusammensetzung
 Der Spitalrat konstituiert sich im Rahmen der Verordnung über die Spitalräte vom
 29. Juni 20072 selber.
-2
-
-Er wählt einen Vizepräsidenten oder eine Vizepräsidentin. Der Vizepräsident oder die
-Vizepräsidentin nimmt die Stellvertretung des Präsidenten oder der Präsidentin wahr.
-Zudem bezeichnet der Spitalrat einen Sekretär oder eine Sekretärin, der oder die nicht
-Mitglied des Spitalrates sein muss. Sofern nichts anderes bestimmt ist, nimmt der Leiter
-oder die Leiterin Stab Direktion diese Funktion wahr.
-3
-Das Nähere, insbesondere die Einzelheiten der Wahl und die Abberufung, sind in der
-Verordnung über die Spitalräte geregelt.
+1
 
 2
 
@@ -99,53 +112,95 @@ Nr. 820
 
 3
 
-§9
+2
+
+Er wählt einen Vizepräsidenten oder eine Vizepräsidentin. Der Vizepräsident oder die
+Vizepräsidentin nimmt die Stellvertretung des Präsidenten oder der Präsidentin wahr.
+Zudem bezeichnet der Spitalrat einen Sekretär oder eine Sekretärin, der oder die nicht
+Mitglied des Spitalrates sein muss. Sofern nichts anderes bestimmt ist, nimmt der Leiter
+oder die Leiterin Stab Direktion diese Funktion wahr.
+3
+
+Das Nähere, insbesondere die Einzelheiten der Wahl und die Abberufung, sind in der
+Verordnung über die Spitalräte geregelt.
+
+§ 9
+
 Aufgaben und Befugnisse
 Der Spitalrat
-a. legt die normativen und strategischen Vorgaben für das Luzerner Kantonsspital fest,
-b. bestimmt die Organisation des Luzerner Kantonsspitals und genehmigt das Führungs- und Organisationshandbuch,
-c. wirkt zusammen mit dem Gesundheits- und Sozialdepartement bei der Erarbeitung
-des Leistungsauftrages zuhanden des Regierungsrates mit,
-d. schliesst mit dem Kanton beziehungsweise dem Gesundheits- und Sozialdepartement die Leistungsvereinbarungen ab,
-e. beschliesst die Programme mit den entsprechenden Ressourcen (Budget, Stellen, Investitionen),
-f. gibt dem Gesundheits- und Sozialdepartement das Jahresbudget zur Kenntnis,
-g. unterbreitet dem Gesundheits- und Sozialdepartement den Finanz- und Entwicklungsplan zur Abstimmung mit der mittelfristigen Planung des Kantons,
-h. stellt dem Regierungsrat Antrag zur Höhe und zum Bezug des Dotationskapitals sowie zur Höhe des Globalbudgets,
-i. nimmt die durch den Direktor oder die Direktorin abzuschliessenden Tarifverträge
+a.
+legt die normativen und strategischen Vorgaben für das Luzerner Kantonsspital
+fest,
+b.
+bestimmt die Organisation des Luzerner Kantonsspitals und genehmigt das Führungs- und Organisationshandbuch,
+c.
+wirkt zusammen mit dem Gesundheits- und Sozialdepartement bei der Erarbeitung des Leistungsauftrages zuhanden des Regierungsrates mit,
+d.
+schliesst mit dem Kanton beziehungsweise dem Gesundheits- und Sozialdepartement die Leistungsvereinbarungen ab,
+e.
+beschliesst die Programme mit den entsprechenden Ressourcen (Budget, Stellen,
+Investitionen ),
+f.
+gibt dem Gesundheits- und Sozialdepartement das Jahresbudget zur Kenntnis,
+g.
+unterbreitet dem Gesundheits- und Sozialdepartement den Finanz- und Entwicklungsplan zur Abstimmung mit der mittelfristigen Planung des Kantons,
+h.
+stellt dem Regierungsrat Antrag zur Höhe und zum Bezug des Dotationskapitals
+sowie zur Höhe des Globalbudgets,
+i.
+nimmt die durch den Direktor oder die Direktorin abzuschliessenden Tarifverträge
 mit den Leistungsfinanzierern zur Kenntnis,
-j. legt die Rechnungslegungsgrundsätze nach anerkannten Richtlinien fest und berücksichtigt dabei die Vorgaben aus dem Leistungsauftrag,
-k. sorgt für ein dem Unternehmen angepasstes internes Kontrollsystem und Risikomanagement,
-l. erstellt den Geschäftsbericht (inkl. Jahresrechnung),
+j.
+legt die Rechnungslegungsgrundsätze nach anerkannten Richtlinien fest und berücksichtigt dabei die Vorgaben aus dem Leistungsauftrag,
+k.
+sorgt für ein dem Unternehmen angepasstes internes Kontrollsystem und Risikomanagement,
+l.
+erstellt den Geschäftsbericht (inkl. Jahresrechnung),
 m. erlässt die notwendigen Reglemente, namentlich das Spitalreglement, das Patientenreglement, das Personalreglement, das Finanzreglement und das Tarifreglement,
-n. wählt den Direktor oder die Direktorin und übt die Aufsicht über die Direktion aus,
-o. wählt die Mitglieder der Geschäftsleitung beziehungsweise die Departementsleitungen auf Antrag des Direktors oder der Direktorin,
-p. wählt die Chefärztinnen und -ärzte auf Antrag des Direktors oder der Direktorin,
-q. entscheidet über Beschwerden gegen Entscheide des Direktors oder der Direktorin,
-r. regelt die erstinstanzlichen Entscheidungsbefugnisse der Organe und Organisationseinheiten des Unternehmens,
-s. erstattet dem Gesundheits- und Sozialdepartement im Rahmen des Controllings Bericht,
-t. ordnet auf Antrag des Direktors oder der Direktorin Betriebseinschränkungen mit
+n.
+wählt den Direktor oder die Direktorin und übt die Aufsicht über die Direktion
+aus,
+o.
+wählt die Mitglieder der Geschäftsleitung beziehungsweise die Departementsleitungen auf Antrag des Direktors oder der Direktorin,
+p.
+wählt die Chefärztinnen und -ärzte auf Antrag des Direktors oder der Direktorin,
+q.
+entscheidet über Beschwerden gegen Entscheide des Direktors oder der Direktorin,
+1
+
+4
+
+Nr. 820
+
+r.
+
+regelt die erstinstanzlichen Entscheidungsbefugnisse der Organe und Organisationseinheiten des Unternehmens,
+erstattet dem Gesundheits- und Sozialdepartement im Rahmen des Controllings
+Bericht ,
+ordnet auf Antrag des Direktors oder der Direktorin Betriebseinschränkungen mit
 besonderem Ausmass an und hebt diese wieder auf,
-u. stellt der Revisionsstelle alle erforderlichen Unterlagen zur Verfügung und erteilt die
-notwendigen Auskünfte.
+stellt der Revisionsstelle alle erforderlichen Unterlagen zur Verfügung und erteilt
+die notwendigen Auskünfte.
+
+s.
+t.
+u.
+
 § 10
 1
 
 Sitzungen, Einberufung und Traktandierung
 Der Spitalrat tagt, sooft es die Geschäfte erfordern, mindestens aber viermal jährlich.
 
-4
-
-Nr. 820
-
 2
+
 Die Einberufung erfolgt durch den Präsidenten oder die Präsidentin. Jedes Mitglied des
 Spitalrates sowie der Direktor oder die Direktorin und die Vertretung des Gesundheitsund Sozialdepartementes sind berechtigt, die Einberufung unter Angabe der Gründe zu
 verlangen.
 3
 
 Die Einberufung erfolgt in der Regel 14 Tage im Voraus schriftlich und unter Angabe
-der Traktanden. Vorbehalten bleibt eine dringende Einberufung in ausserordentlichen
-Situationen.
+der Traktanden. Vorbehalten bleibt eine dringende Einberufung in ausserordentlichen Situationen.
 4
 
 Der Präsident oder die Präsidentin führt den Vorsitz.
@@ -156,9 +211,8 @@ Der Spitalrat kann die Vorbereitung und Ausführung seiner Beschlüsse und die �
 Spitalrates ist verantwortlich für eine angemessene Berichterstattung.
 6
 
-Über die Teilnahme von weiteren Personen, die nicht dem Spitalrat angehören oder
-gemäss Spitalgesetz vom 11. September 20063 ein Teilnahmerecht haben, entscheidet
-der Präsident oder die Präsidentin des Spitalrates.
+Über die Teilnahme von weiteren Personen, die nicht dem Spitalrat angehören oder gemäss Spitalgesetz vom 11. September 20063 ein Teilnahmerecht haben, entscheidet der
+Präsident oder die Präsidentin des Spitalrates.
 
 § 11
 1
@@ -170,18 +224,14 @@ Der Spitalrat ist beschlussfähig, wenn die Mehrheit seiner Mitglieder anwesend 
 
 Für Änderungen dieses Reglementes muss eine Mehrheit von zwei Dritteln der stimmberechtigten Mitglieder anwesend sein.
 3
+
 Der Spitalrat fasst seine Beschlüsse mit der Mehrheit der abgegebenen Stimmen. Bei
 Stimmengleichheit hat der Präsident oder die Präsidentin den Stichentscheid.
 4
 
-Auf Anordnung des Präsidenten oder der Präsidentin können Beschlüsse des Spitalrates auf dem Zirkularweg per Briefpost, Telefax oder E-Mail gefasst werden, ausgenommen ein stimmberechtigtes Mitglied verlangt die mündliche Beratung.
-5
-
-Die Beschlüsse sind mit einer in der Regel kurzen, zusammenfassenden Wiedergabe
-der Erwägungen zu protokollieren. Das Protokoll ist vom Präsidenten oder der Präsidentin und vom Sekretär oder der Sekretärin zu unterzeichnen. Es ist allen Mitgliedern, dem
-Direktor oder der Direktorin sowie der Vertretung des Gesundheits- und Sozialdepartementes zuzustellen. Dies gilt auch für Zirkularbeschlüsse.
-6
-Die Mitglieder des Spitalrates sind verpflichtet, in den Ausstand zu treten, wenn Geschäfte behandelt werden, die ihre eigenen Interessen oder die Interessen von ihnen nahestehenden natürlichen oder juristischen Personen berühren.
+Auf Anordnung des Präsidenten oder der Präsidentin können Beschlüsse des Spitalrates
+auf dem Zirkularweg per Briefpost, Telefax oder E-Mail gefasst werden, ausgenommen
+ein stimmberechtigtes Mitglied verlangt die mündliche Beratung.
 
 3
 
@@ -191,6 +241,15 @@ Nr. 820
 
 5
 
+5
+
+Die Beschlüsse sind mit einer in der Regel kurzen, zusammenfassenden Wiedergabe
+der Erwägungen zu protokollieren. Das Protokoll ist vom Präsidenten oder der Präsidentin und vom Sekretär oder der Sekretärin zu unterzeichnen. Es ist allen Mitgliedern, dem
+Direktor oder der Direktorin sowie der Vertretung des Gesundheits- und Sozialdepartementes zuzustellen. Dies gilt auch für Zirkularbeschlüsse.
+6
+
+Die Mitglieder des Spitalrates sind verpflichtet, in den Ausstand zu treten, wenn Geschäfte behandelt werden, die ihre eigenen Interessen oder die Interessen von ihnen nahestehenden natürlichen oder juristischen Personen berühren.
+
 § 12
 
 Berichterstattung und Auskunftsrecht
@@ -199,19 +258,29 @@ dem Präsidenten oder der Präsidentin des Spitalrates ohne Verzug zur Kenntnis 
 1
 
 2
-Soweit es für die Erfüllung einer Aufgabe erforderlich ist, kann jedes Mitglied des Spitalrates dem Präsidenten oder der Präsidentin beantragen, dass ihm Bücher und Akten
-vorgelegt werden. Weist der Präsident oder die Präsidentin ein Gesuch auf Auskunft,
+
+Soweit es für die Erfüllung einer Aufgabe erforderlich ist, kann jedes Mitglied des
+Spitalrates dem Präsidenten oder der Präsidentin beantragen, dass ihm Bücher und Akten vorgelegt werden. Weist der Präsident oder die Präsidentin ein Gesuch auf Auskunft,
 Anhörung oder Einsicht ab, so entscheidet der Spitalrat.
 
 § 13
+
 Präsident oder Präsidentin des Spitalrates
 Der Präsident oder die Präsidentin hat im Wesentlichen folgende Aufgaben:
-a. Festsetzung, Einberufung, Vorbereitung und Traktandierung der Sitzungen des Spitalrates,
-b. Leitung von Sitzungen des Spitalrates,
-c. Überwachung der Einhaltung und Durchsetzung der Beschlüsse des Spitalrates sowie der vom Spitalrat erlassenen oder genehmigten Reglemente, Richtlinien und
+a.
+Festsetzung, Einberufung, Vorbereitung und Traktandierung der Sitzungen des
+Spitalrates,
+b.
+Leitung von Sitzungen des Spitalrates,
+c.
+Überwachung der Einhaltung und Durchsetzung der Beschlüsse des Spitalrates sowie der vom Spitalrat erlassenen oder genehmigten Reglemente, Richtlinien und
 Weisungen,
-d. Informationsaustausch innerhalb des Spitalrates, mit dem Gesundheits- und Sozialdepartement sowie mit dem Direktor oder der Direktorin,
-e. Information gegen aussen über die Angelegenheiten des Spitalrates.
+d.
+Informationsaustausch innerhalb des Spitalrates, mit dem Gesundheits- und Sozialdepartement sowie mit dem Direktor oder der Direktorin,
+e.
+Information gegen aussen über die Angelegenheiten des Spitalrates.
+1
+
 § 14
 
 Zeichnungsberechtigung
@@ -227,20 +296,21 @@ Rechtskraftbescheinigungen betreffend Verfügungen des Direktors oder der Direkt
 zeichnet der Präsident oder die Präsidentin einzeln. Im Verhinderungsfall zeichnet der
 Vizepräsident oder die Vizepräsidentin einzeln.
 
+6
+
+Nr. 820
+
 3
 
 Die finanziellen Kompetenzen sowie die Zeichnungsbefugnisse im Zahlungsverkehr
 sind im Finanzreglement geregelt.
 
-IV. Direktion
+4 Direktion
 § 15
 
 Funktion
 Der Direktor oder die Direktorin ist für die operative und betriebliche Leitung des Luzerner Kantonsspitals verantwortlich und vertritt das Unternehmen nach aussen.
-
-6
-
-Nr. 820
+1
 
 § 16
 1
@@ -255,44 +325,67 @@ Departementsleiterin Betriebswirtschaft die Funktion des stellvertretenden Direk
 oder der stellvertretenden Direktorin wahr.
 
 § 17
+
 Aufgaben und Befugnisse
 Der Direktor oder die Direktorin
-a. erarbeitet die normative und strategische Ausrichtung zuhanden des Spitalrates,
-b. erarbeitet die Grundlagen für den Leistungsauftrag und die Leistungsvereinbarungen
-mit den Behörden zuhanden des Spitalrates,
-c. setzt den behördlichen Leistungsauftrag beziehungsweise die Leistungsvereinbarungen um,
-d. setzt die normativen und strategischen Ziele und Programme gemäss Beschluss des
-Spitalrates mit den entsprechenden Ressourcen (Budget, Stellen, Investitionen) um,
-e. unterstützt den Spitalrat in der Erstellung des Finanz- und Entwicklungsplans zur
+a.
+erarbeitet die normative und strategische Ausrichtung zuhanden des Spitalrates,
+b.
+erarbeitet die Grundlagen für den Leistungsauftrag und die Leistungsvereinbarungen mit den Behörden zuhanden des Spitalrates,
+c.
+setzt den behördlichen Leistungsauftrag beziehungsweise die Leistungsvereinbarungen um,
+d.
+setzt die normativen und strategischen Ziele und Programme gemäss Beschluss
+des Spitalrates mit den entsprechenden Ressourcen (Budget, Stellen, Investitionen) um,
+e.
+unterstützt den Spitalrat in der Erstellung des Finanz- und Entwicklungsplans zur
 Abstimmung mit der mittelfristigen Planung des Kantons,
-f. stellt die Betriebsführung nach anerkannten betriebswirtschaftlichen Grundsätzen sicher,
-g. unterbreitet dem Spitalrat Grundlagen für das Jahresbudget,
-h. bereitet den Geschäftsbericht (inkl. Jahresrechnung) zuhanden des Spitalrates vor,
-i. schliesst Tarifverträge nach Rücksprache mit dem Gesundheits- und Sozialdepartement ab,
-j. führt die Evaluation von Chefärztinnen und -ärzten und die Antragsstellung zuhanden des Spitalrates aus,
-k. wählt die Co-Chefärztinnen und Co-Chefärzte, die Leitenden Ärztinnen und Ärzte
-sowie die Oberärztinnen und -ärzte und orientiert den Spitalrat; weiter wählt er oder
-sie das übrige Personal, soweit er oder sie die Kompetenz nicht an andere Stellen
-oder Personen delegiert hat,
-l. beantragt dem Spitalrat die Wahl der Geschäftsleitungsmitglieder beziehungsweise
-der Departementsleitungen,
-m. stellt ein umfassendes Qualitätsmanagement sicher,
-n. stellt das Unternehmens- und Leistungscontrolling sicher,
-o. stellt ein dem Unternehmen angepasstes internes Kontrollsystem und Risikomanagement sicher,
-p. betreibt Öffentlichkeitsarbeit, entwickelt und pflegt Netzwerke,
-q. definiert Informationsgrundsätze und stellt die Koordination des Informationsflusses
-und der Zusammenarbeit zwischen den Departementen des Spitals sicher,
-r. erlässt Weisungen und Richtlinien im eigenen Kompetenzbereich sowie das Führungs- und Organisationshandbuch, welches durch den Spitalrat zu genehmigen ist,
-s. ordnet Betriebseinschränkungen an oder hebt diese auf,
+f.
+stellt die Betriebsführung nach anerkannten betriebswirtschaftlichen Grundsätzen
+sicher,
+g.
+unterbreitet dem Spitalrat Grundlagen für das Jahresbudget,
+h.
+bereitet den Geschäftsbericht (inkl. Jahresrechnung) zuhanden des Spitalrates vor,
+i.
+schliesst Tarifverträge nach Rücksprache mit dem Gesundheits- und Sozialdepartement ab,
+j.
+führt die Evaluation von Chefärztinnen und -ärzten und die Antragsstellung zuhanden des Spitalrates aus,
+k.
+wählt die Co-Chefärztinnen und Co-Chefärzte, die Leitenden Ärztinnen und Ärzte
+sowie die Oberärztinnen und -ärzte und orientiert den Spitalrat; weiter wählt er
+oder sie das übrige Personal, soweit er oder sie die Kompetenz nicht an andere
+Stellen oder Personen delegiert hat,
+1
 
 Nr. 820
+l.
+m.
+n.
+o.
+p.
+q.
+r.
+s.
+t.
+u.
+v.
 
 7
 
-t. nimmt zu Fragen des Spitalrates Stellung,
-u. stellt der Revisionsstelle im Auftrag des Spitalrates alle erforderlichen Unterlagen
+beantragt dem Spitalrat die Wahl der Geschäftsleitungsmitglieder beziehungsweise der Departementsleitungen,
+stellt ein umfassendes Qualitätsmanagement sicher,
+stellt das Unternehmens- und Leistungscontrolling sicher,
+stellt ein dem Unternehmen angepasstes internes Kontrollsystem und Risikomanagement sicher,
+betreibt Öffentlichkeitsarbeit, entwickelt und pflegt Netzwerke,
+definiert Informationsgrundsätze und stellt die Koordination des Informationsflusses und der Zusammenarbeit zwischen den Departementen des Spitals sicher,
+erlässt Weisungen und Richtlinien im eigenen Kompetenzbereich sowie das Führungs- und Organisationshandbuch, welches durch den Spitalrat zu genehmigen
+ist,
+ordnet Betriebseinschränkungen an oder hebt diese auf,
+nimmt zu Fragen des Spitalrates Stellung,
+stellt der Revisionsstelle im Auftrag des Spitalrates alle erforderlichen Unterlagen
 zur Verfügung und erteilt die notwendigen Auskünfte,
-v. führt alle weiteren Geschäfte, die keinem anderen Organ übertragen sind.
+führt alle weiteren Geschäfte, die keinem anderen Organ übertragen sind.
 
 § 18
 
@@ -308,6 +401,7 @@ Für Entscheide, Weisungen, Korrespondenz u.Ä. im Zusammenhang mit der Führung
 und Organisation der Unternehmung besitzt der Direktor oder die Direktorin im Rahmen
 der Kompetenzen die Einzelzeichnungsbefugnis.
 3
+
 Die Zeichnungsbefugnisse der Kader im operativen Geschäft werden vom Direktor
 oder von der Direktorin im Führungs- und Organisationshandbuch festgelegt.
 4
@@ -315,22 +409,25 @@ oder von der Direktorin im Führungs- und Organisationshandbuch festgelegt.
 Die finanziellen Kompetenzen sowie die Zeichnungsbefugnisse im Zahlungsverkehr
 sind im Finanzreglement geregelt.
 
-V. Geschäftsleitung
+5 Geschäftsleitung
 § 19
 1
+2
 
 Funktion
 Die Geschäftsleitung ist das beratende Gremium des Direktors oder der Direktorin.
 
-2
 Die Mitglieder der Geschäftsleitung wahren bei ihrer Tätigkeit die Gesamtinteressen
 des Spitals.
+
+8
+
+Nr. 820
 
 § 20
 
 Wahl und Stellvertretung
 Die Departementsleiterinnen und -leiter sind von Amtes wegen Mitglied der Geschäftsleitung und sind dem Direktor oder der Direktorin unterstellt.
-
 1
 
 2
@@ -347,15 +444,10 @@ oder der Protokollführerin an den Sitzungen der Geschäftsleitung teil.
 Die Geschäftsleitungsmitglieder können sich in besonderen Ausnahmesituationen in
 Absprache mit dem Direktor oder der Direktorin vertreten lassen oder ihre Stellungnahme zu Traktanden schriftlich einreichen.
 
-8
-
-Nr. 820
-
 § 21
 
 Aufgaben und Befugnisse
 Die Geschäftsleitung berät den Direktor oder die Direktorin bei Geschäften mit normativem oder unternehmensstrategischem Inhalt zuhanden des Spitalrates sowie bei operativen Fragen von hoher Bedeutung.
-
 1
 
 2
@@ -379,14 +471,17 @@ Es wird ein Protokoll geführt. Es ist allen Mitgliedern der Geschäftsleitung s
 Präsident oder der Präsidentin und dem Vizepräsidenten oder der Vizepräsidentin des
 Spitalrates zuzustellen.
 
-VI. Schlussbestimmungen
+6 Schlussbestimmungen
 § 23
 
 Ergänzende Bestimmungen
 Der Spitalrat regelt das Nähere in Reglementen, insbesondere im Finanzreglement, im
 Personalreglement, im Patientenreglement sowie im Tarifreglement.
-
 1
+
+Nr. 820
+
+9
 
 2
 
@@ -395,20 +490,63 @@ Die weitere Organisation des Luzerner Kantonsspitals legt der Direktor oder die 
 § 24
 
 Geheimhaltung
-Die Mitglieder der Organe und der Geschäftsleitung sind verpflichtet, gegenüber Dritten
-Stillschweigen über Tatsachen zu bewahren, die ihnen bei der Erfüllung ihrer Aufgaben
-zur Kenntnis gelangen. Die Schweigepflicht gilt uneingeschränkt über das Ende der Tätigkeit hinaus. Geschäftsakten sind spätestens beim Austritt aus einem Organ oder aus
+Die Mitglieder der Organe und der Geschäftsleitung sind verpflichtet, gegenüber Dritten Stillschweigen über Tatsachen zu bewahren, die ihnen bei der Erfüllung ihrer Aufgaben zur Kenntnis gelangen. Die Schweigepflicht gilt uneingeschränkt über das Ende der
+Tätigkeit hinaus. Geschäftsakten sind spätestens beim Austritt aus einem Organ oder aus
 der Geschäftsleitung zurückzugeben.
-
-Nr. 820
+1
 
 § 25
+1
+
 Inkrafttreten
 Das Reglement tritt am 1. Januar 2008 in Kraft. Es ist zu veröffentlichen.
 
-Luzern, 20. November 2007
-Im Namen des Spitalrates des Luzerner Kantonsspitals
-Der Präsident: Hans Amrein
-Der Sekretär: Jürg Aebi
+10
 
-9
+Nr. 820
+
+Änderungstabelle - nach Paragraf
+Element
+Erlass
+§ 1 Abs. 2
+
+Beschlussdatum
+20.11.2007
+23.11.2011
+
+Inkrafttreten
+01.01.2008
+01.01.2012
+
+Änderung
+Erstfassung
+eingefügt
+
+Fundstelle G
+G 2007 565
+G 2011 357
+
+Nr. 820
+
+11
+
+Änderungstabelle - nach Beschlussdatum
+Beschlussdatum
+20.11.2007
+23.11.2011
+
+Inkrafttreten
+01.01.2008
+01.01.2012
+
+Element
+Erlass
+§ 1 Abs. 2
+
+Änderung
+Erstfassung
+eingefügt
+
+Fundstelle G
+G 2007 565
+G 2011 357
