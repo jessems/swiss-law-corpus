@@ -3,135 +3,380 @@ jurisdiction: "BE"
 number: "854.1"
 title: "Gesetz über die Verbesserung des Wohnungsangebotes"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/103032/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/103046/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19907"
 format: "pdf"
 ---
 
+1
+
 854.1
-7. Februar 1978
 
 Gesetz
 über die Verbesserung des Wohnungsangebotes
+vom 07.02.1978 (Stand 01.01.2012)
+
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
 beschliesst:
-Art. 1–3
-... [Aufgehoben am 7. 4. 2003]
-Art. 4
-Massnahmen im Einzelfall, Voraussetzungen, Zuständigkeit [Fassung vom 3. 11. 1987]
-1 Der Grosse Rat ordnet durch Dekret die einzelnen Massnahmen. Er hat für jede Massnahme das Ziel im
+Art. 1 *
 
-Sinne von Artikel 2 unter Berücksichtigung der Wirtschafts- und Wohnungsmarktlage festzulegen.
+…
+
+Art. 2 *
+
+…
+
+Art. 3 *
+
+…
+
+Art. 4
+Massnahmen im Einzelfall, Voraussetzungen, Zuständigkeit *
+1
 Er regelt ferner:
-–
+a
+b
+c
+d
+e
 
 die Art und den Umfang der Leistungen;
-
-–
-
 die Dauer der Massnahmen;
-
-–
-
 die Anspruchsvoraussetzungen;
-
-–
-
 die Auflagen und Bedingungen;
+die Voraussetzungen der nachträglichen Leistungsverweigerung oder
+Rückforderung.
+2
+Über die Zusicherung von Staatsleistungen entscheidet der Regierungsrat
+endgültig. *
+Art. 5 *
 
-–
+…
 
-die Voraussetzungen der nachträglichen Leistungsverweigerung oder Rückforderung.
-
-2 Über die Zusicherung von Staatsleistungen entscheidet der Regierungsrat endgültig. [Eingefügt am 3. 11.
-
-1987]
-
-Art. 5
-... [Aufgehoben am 7. 4. 2003]
 Art. 6
-Begrenzung der Verpflichtungen [Fassung vom 3. 11. 1987]
-1 Die Verpflichtungen für Massnahmen aufgrund dieses Gesetzes dürfen insgesamt 13 Millionen Franken
+Begrenzung der Verpflichtungen *
+1
+Die Verpflichtungen für Massnahmen aufgrund dieses Gesetzes dürfen insgesamt 13 Millionen Franken jährlich nicht übersteigen. *
+2
 
-[Fassung vom 4. 11. 1992] jährlich nicht übersteigen. [Fassung vom 3. 11. 1987]
-2 Die Verpflichtungen für die in einem Dekret getroffenen Massnahmen sind je Jahr oder für die Dauer der
+Die Verpflichtungen für die in einem Dekret getroffenen Massnahmen sind je
+Jahr oder für die Dauer der Massnahme betragsmässig zu begrenzen. *
+3
 
-Massnahme betragsmässig zu begrenzen. [Fassung vom 3. 11. 1987]
-3 Die zuständige Stelle der Volkswirtschaftsdirektion [Fassung vom 29. 10. 1997] sorgt mit einer laufenden
+Die zuständige Stelle der Volkswirtschaftsdirektion sorgt mit einer laufenden
+Kreditkontrolle für die Einhaltung des gesetzlichen Verpflichtungsrahmens. *
 
-Kreditkontrolle für die Einhaltung des gesetzlichen Verpflichtungsrahmens. [Eingefügt am 3. 11. 1987]
+* Änderungstabellen am Schluss des Erlasses
+1978 d 42 | f 41
+
+854.1
+
+2
+
 Art. 7
 Zweckerhaltung und Rückforderung
-1 Zur Sicherung des Zweckes der Massnahmen können die Leistungen des Kantons mit zeitlich
+1
+Zur Sicherung des Zweckes der Massnahmen können die Leistungen des
+Kantons mit zeitlich befristeten Auflagen und Bedingungen verbunden werden,
+die über die Geltungsdauer der einzelnen Massnahmen hinaus rechtswirksam
+bleiben.
+2
 
-befristeten Auflagen und Bedingungen verbunden werden, die über die Geltungsdauer der einzelnen
-Massnahmen hinaus rechtswirksam bleiben.
-2 Wird ein Beitrag oder Darlehen nicht zweckgemäss verwendet oder werden die Auflagen und
+Wird ein Beitrag oder Darlehen nicht zweckgemäss verwendet oder werden
+die Auflagen und Bedingungen nicht eingehalten, so fordert der Staat seine
+Leistungen ganz oder teilweise samt Zinsen zurück und kündigt allfällige Bürgschaften.
+3
 
-Bedingungen nicht eingehalten, so fordert der Staat seine Leistungen ganz oder teilweise samt Zinsen
-zurück und kündigt allfällige Bürgschaften.
-3 Werden Behörden durch unwahre oder unvollständige Angaben irregeführt oder wird eine solche
+Werden Behörden durch unwahre oder unvollständige Angaben irregeführt
+oder wird eine solche Irreführung versucht, so wird die Zusicherung der Leistung verweigert; bereits abgegebene Zusicherungen werden rückgängig gemacht und geleistete Zahlungen samt Zinsen zurückgefordert. Allfällige Bürgschaften werden gekündigt.
+4
 
-Irreführung versucht, so wird die Zusicherung der Leistung verweigert; bereits abgegebene Zusicherungen
-werden rückgängig gemacht und geleistete Zahlungen samt Zinsen zurückgefordert. Allfällige
-Bürgschaften werden gekündigt.
-
-4 Die Auflagen und Bedingungen können als öffentlich-rechtliche Eigentumsbeschränkung im Grundbuch
-
-angemerkt werden. Der Staat kann die Eintragung eines gesetzlichen Pfandrechtes für die Rückforderung
-der Beiträge oder Darlehen beanspruchen.
+Die Auflagen und Bedingungen können als öffentlich-rechtliche Eigentumsbeschränkung im Grundbuch angemerkt werden. Zur Sicherung der Rückforderung von Beiträgen oder Darlehen besteht zu Gunsten des Kantons ein gesetzliches Grundpfandrecht im Sinne von Artikel 109 Buchstabe g des Gesetzes
+vom 28. Mai 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches (EG ZGB)1). *
 Art. 8
 Vollzug
-1 Der Grosse Rat kann den Regierungsrat ermächtigen, Ausführungsbestimmungen zu den einzelnen
+1
+Der Grosse Rat kann den Regierungsrat ermächtigen, Ausführungsbestimmungen zu den einzelnen Massnahmen dieses Gesetzes zu erlassen.
+2
 
-Massnahmen dieses Gesetzes zu erlassen.
-2 Die Gemeinden können beim Vollzug herangezogen werden.
+Die Gemeinden können beim Vollzug herangezogen werden.
 
-Art. 9 [Fassung vom 17. 9. 1992]
+Art. 9 *
 Rechtspflege
-Für Rechtsmittel gegen Verfügungen aufgrund dieses Gesetzes und seiner Ausführungserlasse gelten die
-Bestimmungen des Gesetzes über die Verwaltungsrechtspflege [BSG 155.21].
+1
+Für Rechtsmittel gegen Verfügungen aufgrund dieses Gesetzes und seiner
+Ausführungserlasse gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege2). *
 Art. 10
 Rechtswirkung
-Rechtskräftige Entscheide der kantonalen Vollzugsorgane sind einem vollstreckbaren gerichtlichen Urteil
-nach Artikel 80 des Schuldbetreibungs- und Konkursgesetzes [SR 281.1] gleichgestellt.
+1
+Rechtskräftige Entscheide der kantonalen Vollzugsorgane sind einem vollstreckbaren gerichtlichen Urteil nach Artikel 80 des Schuldbetreibungs- und
+Konkursgesetzes3) gleichgestellt.
+1)
+2)
+3)
+
+BSG 211.1
+BSG 155.21
+SR 281.1
+
+3
+
+854.1
+
 Art. 11
 Inkrafttreten und Aufhebung bisherigen Rechts
-1 Dieses Gesetz tritt auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft [1. 10. 1978].
-2 Mit dem Inkrafttreten dieses Gesetzes werden die Gesetze vom 20. Juni 1954 und 3. Juli 1960 über
+1
+Dieses Gesetz tritt auf einen vom Regierungsrat zu bestimmenden Zeitpunkt
+in Kraft1).
+2
 
-Beitragsleistungen an Wohnbauten für kinderreiche Familien aufgehoben.
-Art. 12 [Eingefügt am 7. 4. 2003]
+Mit dem Inkrafttreten dieses Gesetzes werden die Gesetze vom 20. Juni 1954
+und 3. Juli 1960 über Beitragsleistungen an Wohnbauten für kinderreiche Familien aufgehoben.
+Art. 12 *
 Befristung
-Der Regierungsrat hebt dieses Gesetz nach Abschluss sämtlicher gestützt auf dieses Gesetz getroffenen
-Förderungsmassnahmen auf. Dieser Beschluss ist in der Bernischen Amtlichen Gesetzessammlung (BAG)
-zu veröffentlichen.
+1
+Der Regierungsrat hebt dieses Gesetz nach Abschluss sämtlicher gestützt auf
+dieses Gesetz getroffenen Förderungsmassnahmen auf. Dieser Beschluss ist
+in der Bernischen Amtlichen Gesetzessammlung (BAG) zu veröffentlichen.
+
+T1 Übergangsbestimmung der Änderung vom 07.04.2003 *
+Art. T1-1 *
+1
+Für laufende Zahlungen auf Grund früher zugesicherter Leistungen ist der
+Wortlaut des am 31. Dezember 2003 geltenden Gesetzes massgebend, ebenso für neu gesprochene Beiträge nach dem Dekret vom 10. November 1980
+über die Verbesserung der Wohnverhältnisse in Berggebieten (Dekret II zum
+Gesetz über die Verbesserung des Wohnungsangebotes 2)) . Neue Massnahmen im Sinn von Artikel 4 werden nicht getroffen.
+
 Bern, 7. Februar 1978
+
+1)
+2)
+
+1.10.1978
+BSG 854.13
+
 Im Namen des Grossen Rates
 Der Präsident: Lehmann
 Der Staatsschreiber: Josi
-Anhang
-7.2.1978 G
-GS 1978/42, in Kraft am 1. 10. 1978
-Änderungen
-3.11.1987 G
-GS 1988/2, in Kraft am 1. 6. 1988
-17.9.1992 D
-GS 1992/332, in Kraft am 15. 12. 1992
-4.11.1992 G
-GS 1993/55, in Kraft am 1. 7. 1993
-30.6.1993 V
-GS 1993/472, in Kraft am 1. 1. 1993
-29.10.1997 V
-BAG 97–94, in Kraft am 1. 1. 1998
-7.4.2003 G
 
-BAG 03–118, in Kraft am 1. 1. 2004
-Übergangsbestimmung
-Für laufende Zahlungen auf Grund früher zugesicherter Leistungen ist der Wortlaut des am 31. Dezember
-2003 geltenden Gesetzes massgebend, ebenso für neu gesprochene Beiträge nach dem Dekret vom 10.
-November 1980 über die Verbesserung der Wohnverhältnisse in Berggebieten (Dekret II zum Gesetz über
-die Verbesserung des Wohnungsangebotes [BSG 854.13]) . Neue Massnahmen im Sinn von Artikel 4
-werden nicht getroffen.
+854.1
+
+4
+
+Änderungstabelle - nach Beschluss
+Beschluss
+07.02.1978
+03.11.1987
+03.11.1987
+03.11.1987
+03.11.1987
+03.11.1987
+03.11.1987
+17.09.1992
+04.11.1992
+30.06.1993
+29.10.1997
+07.04.2003
+07.04.2003
+07.04.2003
+07.04.2003
+07.04.2003
+07.04.2003
+07.04.2003
+16.06.2011
+
+Inkrafttreten
+01.10.1978
+01.06.1988
+01.06.1988
+01.06.1988
+01.06.1988
+01.06.1988
+01.06.1988
+15.12.1992
+01.07.1993
+01.01.1993
+01.01.1998
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2012
+
+Element
+Erlass
+Art. 4
+Art. 4 Abs. 2
+Art. 6
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 6 Abs. 3
+Art. 9
+Art. 6 Abs. 1
+Art. 9 Abs. 1
+Art. 6 Abs. 3
+Art. 1
+Art. 2
+Art. 3
+Art. 5
+Art. 12
+Titel T1
+Art. T1-1
+Art. 7 Abs. 4
+
+Änderung
+Erstfassung
+Titel geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+BAG-Fundstelle
+1978 d 42 | f 41
+1988 d 2 | f 2
+1988 d 2 | f 2
+1988 d 2 | f 2
+1988 d 2 | f 2
+1988 d 2 | f 2
+1988 d 2 | f 2
+1992 d 332 | f 346
+1993 d 55 | f 60
+1993 d 472 | f 494
+97-94
+03-118
+03-118
+03-118
+03-118
+03-118
+03-118
+03-118
+11-116
+
+5
+
+854.1
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Art. 1
+Art. 2
+Art. 3
+Art. 4
+Art. 4 Abs. 2
+Art. 5
+Art. 6
+Art. 6 Abs. 1
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 6 Abs. 3
+Art. 6 Abs. 3
+Art. 7 Abs. 4
+Art. 9
+Art. 9 Abs. 1
+Art. 12
+Titel T1
+Art. T1-1
+
+Beschluss
+07.02.1978
+07.04.2003
+07.04.2003
+07.04.2003
+03.11.1987
+03.11.1987
+07.04.2003
+03.11.1987
+03.11.1987
+04.11.1992
+03.11.1987
+03.11.1987
+29.10.1997
+16.06.2011
+17.09.1992
+30.06.1993
+07.04.2003
+07.04.2003
+07.04.2003
+
+Inkrafttreten
+01.10.1978
+01.01.2004
+01.01.2004
+01.01.2004
+01.06.1988
+01.06.1988
+01.01.2004
+01.06.1988
+01.06.1988
+01.07.1993
+01.06.1988
+01.06.1988
+01.01.1998
+01.01.2012
+15.12.1992
+01.01.1993
+01.01.2004
+01.01.2004
+01.01.2004
+
+Änderung
+Erstfassung
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+eingefügt
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+1978 d 42 | f 41
+03-118
+03-118
+03-118
+1988 d 2 | f 2
+1988 d 2 | f 2
+03-118
+1988 d 2 | f 2
+1988 d 2 | f 2
+1993 d 55 | f 60
+1988 d 2 | f 2
+1988 d 2 | f 2
+97-94
+11-116
+1992 d 332 | f 346
+1993 d 472 | f 494
+03-118
+03-118
+03-118
