@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/164"
 title: "Ordonnance du 3 juillet 2001 concernant la réduction des primes dans l’assurance-maladie en faveur des rentiers qui résident dans un État membre de l’Union européenne, en Islande, en Norvège ou au Royaume-Uni (ORPMUE)"
 short: "ORPMUE"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/164/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-164-20080101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/164/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-164-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ concernant la réduction des primes dans l’assurance-maladie
 en faveur des rentiers qui résident dans un Etat membre
 de la Communauté européenne, en Islande ou en Norvège1
 (ORPMCE)
-du 3 juillet 2001 (Etat le 1er janvier 2008)
+du 3 juillet 2001 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 66a, al. 3, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie2 (loi,
@@ -57,11 +57,13 @@ concerné.4
 
 RO 2002 929
 1
-Nouvelle teneur selon le ch. I de l’O du 22 mai 2002 (RO 2002 1641).
+Nouvelle teneur selon le ch. I de l’O du 22 mai 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1641).
 2
 RS 832.10
 3
-Nouvelle teneur selon le ch. I de l’O du 22 mai 2002 (RO 2002 1641).
+Nouvelle teneur selon le ch. I de l’O du 22 mai 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1641).
 4
 Nouvelle teneur selon le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 6645).
@@ -184,8 +186,10 @@ ou des représentations compétentes à l’étranger.
 13
 
 RS 831.111
-Nouvelle teneur selon le ch. I de l’O du 22 mai 2002 (RO 2002 1641).
-Nouvelle teneur selon le ch. I de l’O du 22 mai 2002 (RO 2002 1641).
+Nouvelle teneur selon le ch. I de l’O du 22 mai 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1641).
+Nouvelle teneur selon le ch. I de l’O du 22 mai 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1641).
 
 3
 
@@ -263,14 +267,14 @@ dans un Etat membre de la CE, en Islande ou en Norvège
 
 832.112.5
 
-2 Les assureurs réduisent, à raison du montant obtenu, les primes payables par les
-rentiers.
+2 Les art. 106b à 106e de l’ordonnance du 27 juin 1995 sur l’assurance-maladie15
+
+s’appliquent par analogie au paiement des réductions des primes.16
 3 Les montants inférieurs à 50 francs par famille et par année civile ne sont pas ver-
 
 sés.
-4 A la fin de l’année, l’institution commune établit avec l’assureur le décompte des
+4 ...17
 
-réductions de primes.
 Art. 15
 
 Restitution
@@ -282,7 +286,7 @@ Versement des subsides fédéraux
 
 1 Sur requête de l’institution commune, les subsides fédéraux nécessaires pour la
 
-réduction des primes sont versés par l’OFSP15 dans le cadre des crédits alloués.
+réduction des primes sont versés par l’OFSP18 dans le cadre des crédits alloués.
 2 Les subsides fédéraux non utilisés durant l’année en cours doivent faire l’objet
 
 d’un décompte avec les subsides fédéraux de l’année suivante.
@@ -292,12 +296,11 @@ Décompte et contrôle de l’utilisation des subsides fédéraux
 
 1 L’art. 5, al. 1 et 2, et l’art. 6 de l’ordonnance du 7 novembre 2007 sur les subsides
 
-fédéraux destinés à la réduction de primes dans l’assurance-maladie (ORPM)16 sont
-applicables par analogie en ce qui concerne le décompte et le contrôle de l’utilisation
-de ces subsides.17
+fédéraux destinés à la réduction de primes dans l’assurance-maladie19 sont applicables par analogie en ce qui concerne le décompte et le contrôle de l’utilisation de ces
+subsides.20
 2 Les données contenues dans la formule nécessaire pour le décompte doivent être
 différenciées selon les Etats membres de la Communauté européenne, l’Islande et la
-Norvège, et selon les assureurs.18
+Norvège, et selon les assureurs.21
 Art. 18
 
 Exécution
@@ -308,15 +311,25 @@ présente ordonnance.
 15
 16
 17
-
 18
+19
+20
 
+21
+
+RS 832.102
+Nouvelle teneur selon le ch. II 2 de l’O du 22 juin 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 3527).
+Abrogé par le ch. II 2 de l’O du 22 juin 2011, avec effet au 1er janv. 2012
+(RO 2011 3527).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 RS 832.112.4
-Nouvelle teneur selon l’art. 9 al. 2 de l’O du 7 nov. 2007 sur les subsides fédéraux destinés à la réduction des primes dans l’assurance-maladie, en vigueur depuis le 1er janv.
-2008 (RS 832.112.4).
-Nouvelle teneur selon le ch. I de l’O du 22 mai 2002 (RO 2002 1641).
+Nouvelle teneur selon l’art. 9 al. 2 de l’O du 7 nov. 2007 sur les subsides fédéraux
+destinés à la réduction des primes dans l’assurance-maladie, en vigueur depuis le
+1er janv. 2008 (RO 2007 6071).
+Nouvelle teneur selon le ch. I de l’O du 22 mai 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1641).
 
 5
 
@@ -324,27 +337,27 @@ Nouvelle teneur selon le ch. I de l’O du 22 mai 2002 (RO 2002 1641).
 
 Assurance-maladie
 
-Art. 1919
+Art. 1922
 Art. 20
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juin 2002.
 
-Disposition finale de la modification du 9 novembre 200520
+Disposition finale de la modification du 9 novembre 200523
 Durant les trois premières années civiles à compter de l’entrée en vigueur du Protocole du 26 octobre 2004 à l’accord entre la Confédération suisse, d’une part, et la
 Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation
 des personnes, concernant la participation, en tant que parties contractantes, de la
 République tchèque, de la République d’Estonie, de la République de Chypre, de la
 République de Lettonie, de la République de Lituanie, de la République de Hongrie,
-de la République de Malte, de la République de Pologne, de la République de Slovénie et de la République slovaque, à la suite de leur adhésion à l’Union européenne21 sont déterminantes pour le calcul de la réduction des primes des rentiers et
+de la République de Malte, de la République de Pologne, de la République de Slovénie et de la République slovaque, à la suite de leur adhésion à l’Union européenne24 sont déterminantes pour le calcul de la réduction des primes des rentiers et
 des membres assurés de leur famille résidant dans un des nouveaux Etats membres
 de la Communauté européenne, au lieu des primes moyennes visées à l’art. 7, les
 primes les plus basses de l’assurance obligatoire des soins, majorées de 15 %, applicables par nouvel Etat membre de la Communauté européenne.
 
-19
-20
-21
+22
+23
+24
 
 6
 
