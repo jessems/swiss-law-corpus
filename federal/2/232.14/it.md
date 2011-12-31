@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1955/871_893_899"
 title: "Legge federale del 25 giugno 1954 sui brevetti d'invenzione (Legge sui brevetti, LBI)"
 short: "LBI"
 lang: "it"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/871_893_899/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1955-871_893_899-20110701-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/871_893_899/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1955-871_893_899-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui brevetti d’invenzione
 232.14
 
 (Legge sui brevetti, LBI)1
-del 25 giugno 1954 (Stato 1° luglio 2011)
+del 25 giugno 1954 (Stato 1° gennaio 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 64 e 64bis della Costituzione federale2 (Cost.),3
@@ -206,7 +206,7 @@ Art. 5
 11
 12
 
-Nuova espressione giusta il n. I della LF del 9 ott. 1998, in vigore dal 1° mag. 1999
+Nuova espr. giusta il n. I della LF del 9 ott. 1998, in vigore dal 1° mag. 1999
 (RU 1999 1363; FF 1998 1187).
 Nuova espr. giusta il n. I della LF del 9 ott. 1998, in vigore dal 1° mag. 1999
 (RU 1999 1363; FF 1998 1187). Di detta mod. è tenuto conto in tutto il presente testo.
@@ -361,7 +361,7 @@ RS 0.945.11
 Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Nuovo testo
 giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551;
 FF 2006 1).
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl –
+Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
 RS 171.10).
 Introdotto dall’art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione della
 Conv. sul brevetto europeo e modifica la L sui brevetti (RU 2007 6479; FF 2005 3397).
@@ -425,7 +425,7 @@ brevetto si estendono a ogni materiale nel quale tale prodotto è
 incorporato e nel quale l’informazione genetica è contenuta e svolge la
 sua funzione. Sono fatti salvi gli articoli 1a capoverso 1 e 9a capoverso 3.29
 
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl –
+Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
 RS 171.10).
 Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
@@ -2456,7 +2456,7 @@ intenzionalmente oppure per negligenza o imprudenza
 commette uno degli atti indicati nell’articolo 66 è tenuto al risarcimento dei danni conformemente alle disposizioni del Codice delle
 obbligazioni165.
 
-2 …166
+2 ...166
 3 L’azione
 
 per risarcimento di danni può essere promossa soltanto
@@ -2544,45 +2544,61 @@ lo escluda espressamente.
 l’articolo 73 per far valere il danno da essi subito.
 Art. 76172
 Art. 77173
-E. Provvedimenti cautelari
+F. Provvedimenti 1 Chi chiede al giudice di ordinare provvedimenti cautelari può in
+cautelari
 
-Chi chiede al giudice di ordinare provvedimenti cautelari può in particolare esigere che il giudice ordini:
+particolare esigere che il giudice ordini:
 a.
+
+provvedimenti per assicurare le prove, salvaguardare lo stato di
+fatto o attuare a titolo provvisorio le pretese di omissione o di
+cessazione della turbativa;
+
+b.
 
 una descrizione esatta:
 1. dei procedimenti che si presumono applicati illecitamente,
 2. dei prodotti che si presumono fabbricati illecitamente e
-degli impianti e utensili che sono serviti alla loro fabbricazione; oppure
+dei mezzi tecnici che sono serviti alla loro fabbricazione;
+oppure
 
-b.
+c.
 
 il sequestro di tali oggetti.
 
-Art. 78174
-Art. 79 e 80175
+2 La parte che richiede una descrizione deve rendere verosimile che un
+
+suo diritto è stato violato o rischia di essere violato.
+3 Se la controparte fa valere segreti di fabbricazione o di affari, il
+
+giudice adotta i provvedimenti necessari alla loro tutela. Può vietare
+alla parte richiedente di partecipare alla realizzazione della descrizione.
+4 La descrizione, con o senza sequestro, è realizzata da un membro del
+
+Tribunale federale dei brevetti, all’occorrenza con l’ausilio di un
+perito. Se necessario, la descrizione è realizzata con la collaborazione
+delle autorità cantonali competenti.
+5 Prima che la parte richiedente prenda conoscenza del risultato della
+
+descrizione, la controparte ha la facoltà di pronunciarsi in merito.
 
 171
-172
-173
-174
-175
-
-36
 
 Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
-Abrogato dal n. II 12 dell'all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
+172 Abrogato dal n. II 12 dell'all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
 dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-Nuovo testo giusta il n. II 12 dell'all. 1 al Codice di procedura civile del 19 dic. 2008,
-in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-Abrogato dal n. 11 dell’all. alla L del 24 mar. 2000 sul foro (RU 2000 2355;
-FF 1999 2427).
-Abrogati dal n. II 12 dell'all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
-dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+173 Nuovo testo giusta il n. 4 dell'all. alla LF del 20 mar. 2009 sul Tribunale federale dei
+brevetti, in vigore dal 1° gen. 2012 (RU 2010 513, 2011 2241; FF 2008 349).
+
+36
 
 Brevetti d’invenzione. LF
 
 232.14
+
+Art. 78174
+Art. 79 e 80175
 
 Capo 3:
 Disposizioni speciali per la protezione di diritto penale
@@ -2627,6 +2643,35 @@ detentiva fino a un anno o con una pena pecuniaria.180
 
 2 Il giudice può ordinare la pubblicazione della sentenza.
 
+174
+175
+176
+177
+178
+179
+180
+
+Abrogato dal n. 11 dell’all. alla L del 24 mar. 2000 sul foro (RU 2000 2355;
+FF 1999 2427).
+Abrogati dal n. II 12 dell'all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
+dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2551; FF 2006 1).
+Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551;
+FF 2006 1).
+Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551;
+FF 2006 1).
+Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2551; FF 2006 1).
+Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2551; FF 2006 1).
+
+37
+
+232.14
+
+Proprietà industriale
+
 Art. 83
 B. Disposizioni
 generali del CP
@@ -2641,31 +2686,6 @@ C. Foro
 
 torità del luogo in cui l’autore ha agito o quella del luogo in cui
 l’evento s’è verificato; se entrano in considerazione più luoghi o se
-176
-177
-178
-179
-180
-181
-
-Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551; FF 2006 1).
-Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551;
-FF 2006 1).
-Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551;
-FF 2006 1).
-Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551; FF 2006 1).
-Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551; FF 2006 1).
-RS 311.0
-
-37
-
-232.14
-
-Proprietà industriale
-
 l’infrazione è stata commessa da più coautori, l’autorità competente è
 quella del luogo in cui fu compiuto il primo atto di istruzione.
 2 L’autorità competente per il perseguimento e il giudizio dell’autore
@@ -2705,8 +2725,10 @@ brevetto esiste a buon diritto, avvertendolo parimenti delle conseguenze della s
 finché l’azione sia stata oggetto di una decisione definitiva; nel frattempo, la prescrizione non decorre.
 3 …183
 
+181
 182
 
+RS 311.0
 Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
 183 Abrogato dal n. 11 dell’all. alla L del 24 mar. 2000 sul foro (RU 2000 2355;
