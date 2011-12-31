@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/792"
 title: "Ordinanza del 7 novembre 2007 concernente la perequazione finanziaria e la compensazione degli oneri (OPFC)"
 short: "OPFC"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/792/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-792-20110101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/792/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-792-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e la compensazione degli oneri
 613.21
 
 (OPFC)
-del 7 novembre 2007 (Stato 1° gennaio 2011)
+del 7 novembre 2007 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 3 ottobre 20031 concernente la perequazione finanziaria e
@@ -63,6 +63,13 @@ dei riparti fiscali determinanti dell’imposta federale diretta.
 2 Il potenziale di risorse della Svizzera corrisponde alla somma dei potenziali di
 
 risorse di tutti i Cantoni.
+Art. 2
+
+Anno di riferimento e di calcolo
+
+1 L’anno di riferimento del potenziale di risorse corrisponde all’anno per il quale il
+
+potenziale di risorse funge da base per la perequazione delle risorse.
 
 RU 2007 5887
 1
@@ -71,15 +78,9 @@ RS 613.2
 1
 
 613.21
-Art. 2
 
 Perequazione finanziaria
 
-Anno di riferimento e di calcolo
-
-1 L’anno di riferimento del potenziale di risorse corrisponde all’anno per il quale il
-
-potenziale di risorse funge da base per la perequazione delle risorse.
 2 Il potenziale di risorse di un anno di riferimento corrisponde alla media della base
 
 imponibile aggregata di tre anni consecutivi (anni di calcolo).
@@ -120,12 +121,6 @@ dall’applicazione di un’aliquota proporzionale d’imposta uniforme per tutt
 2 Il gettito fiscale standardizzato della Svizzera è fissato nell’allegato 1. Esso com-
 
 prende:
-
-2
-3
-
-2
-
 a.
 
 la somma delle entrate fiscali realizzate da tutti i Cantoni e i Comuni nella
@@ -139,19 +134,23 @@ la quota dei Cantoni alle entrate dell’imposta federale diretta conformemente
 all’articolo 196 capoverso 1 della legge federale del 14 dicembre 19903
 sull’imposta federale diretta (LIFD) nella media degli anni di calcolo.
 
-RS 431.012.1
-RS 642.11
-
-Perequazione finanziaria e compensazione degli oneri. O
-
-613.21
-
 3 L’aliquota d’imposta standardizzata corrisponde al rapporto tra il gettito fiscale
 
 standardizzato e il potenziale di risorse della Svizzera.
 4 L’indice dei gettiti fiscali standardizzati pro capite corrisponde all’indice delle
 
 risorse.
+2
+3
+
+2
+
+RS 431.012.1
+RS 642.11
+
+Perequazione finanziaria e compensazione degli oneri. O
+
+613.21
 
 Sezione 2: Reddito determinante delle persone fisiche
 Art. 6
@@ -190,12 +189,6 @@ Composizione
 Il reddito determinante tassato alla fonte di un determinato Cantone è fissato
 nell’allegato 3. Esso si compone della somma dei redditi determinanti tassati alla
 fonte:
-
-4
-5
-6
-7
-
 a.
 
 degli stranieri residenti sul territorio secondo l’articolo 83 LIFD7;
@@ -203,17 +196,6 @@ degli stranieri residenti sul territorio secondo l’articolo 83 LIFD7;
 b.
 
 dei consiglieri di amministrazione stranieri secondo l’articolo 93 LIFD;
-
-RS 642.11
-RS 642.11
-RS 642.11
-RS 642.11
-
-3
-
-613.21
-
-Perequazione finanziaria
 
 c.
 
@@ -229,6 +211,21 @@ Calcolo
 
 Il calcolo del reddito determinante tassato alla fonte di un determinato Cantone è
 effettuato conformemente all’allegato 3.
+4
+5
+6
+7
+
+RS 642.11
+RS 642.11
+RS 642.11
+RS 642.11
+
+3
+
+613.21
+
+Perequazione finanziaria
 
 Sezione 4: Sostanza determinante delle persone fisiche
 Art. 11
@@ -267,45 +264,44 @@ Calcolo del fattore alfa
 
 1 Il fattore alfa corrisponde all’aumento medio di valore della sostanza netta in
 
-percento della stessa. Esso si fonda sull’allegato 4.
-2 Le basi di calcolo del fattore alfa sono le percentuali medie rispetto alla sostanza
-
-netta e i rendimenti dei seguenti elementi patrimoniali nel corso degli ultimi 20 anni
-disponibili:
-
-4
+percento della stessa. Esso è arrotondato a tre cifre decimali e si fonda sull’allegato 4.8
+2 Le basi di calcolo del fattore alfa sono:
 
 a.
 
-titoli;
+le percentuali medie rispetto alla sostanza netta degli ultimi quattro anni
+disponibili; e
 
 b.
 
-conto di risparmio;
+i rendimenti di azioni e immobili adibiti a uso proprio degli ultimi 20 anni
+disponibili.9
 
-c.
-
-immobili adibiti a uso proprio;
-
-d.
-
-debiti ipotecari.
-
-Perequazione finanziaria e compensazione degli oneri. O
-
-613.21
-
-3 Le percentuali rispetto alla sostanza netta sono stabilite in modo che per un rischio
-
-minimo venga realizzato un rendimento reale medio del quattro per cento della
-sostanza netta.
+3 ...10
 4 Il fattore di ponderazione alfa è valido di volta in volta per un periodo quadriennale
 
 di perequazione delle risorse conformemente all’articolo 5 capoverso 1 LPFC.
 5 Il Dipartimento federale delle finanze (DFF) emana istruzioni sul calcolo e sui dati
 
 da utilizzare.
+
+8
+9
+10
+
+4
+
+Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5823).
+Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5823).
+Abrogato dal n. I dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5823).
+
+Perequazione finanziaria e compensazione degli oneri. O
+
 Art. 14
+
+613.21
 
 Sostanza determinante delle persone fisiche di un Cantone
 
@@ -320,7 +316,7 @@ Calcolo per la singola persona giuridica
 
 1 L’utile determinante di una persona giuridica senza statuto fiscale speciale corri-
 
-sponde all’utile netto imponibile conformemente all’articolo 58 LIFD8, dopo deduzione del reddito netto di partecipazioni secondo la LIFD.
+sponde all’utile netto imponibile conformemente all’articolo 58 LIFD11, dopo deduzione del reddito netto di partecipazioni secondo la LIFD.
 2 Se il reddito netto di partecipazioni è superiore all’utile netto imponibile, l’utile
 
 determinante è uguale a zero.
@@ -340,24 +336,31 @@ Calcolo per le singole persone giuridiche
 
 L’utile determinante di una persona giuridica con statuto fiscale speciale corrisponde
 alla somma:
+
+11
+12
+13
+
 a.
 
-8
-
 dell’utile imponibile proveniente da proventi dalla Svizzera conformemente
-all’articolo 28 capoversi 2–4 della legge federale del 14 dicembre 19909
+all’articolo 28 capoversi 2–4 della legge federale del 14 dicembre 199012
 sull’armonizzazione delle imposte dirette dei Cantoni e dei Comuni (LAID);
+
+b.
+
+dell’utile netto imponibile conformemente all’articolo 58 LIFD13, dopo deduzione del reddito netto da partecipazioni secondo la LIFD e dell’utile imponibile dalla Svizzera conformemente alla lettera a, ponderato con il fattore
+beta.
+
+RS 642.11
+RS 642.14
 RS 642.11
 
 5
 
 613.21
-b.
 
 Perequazione finanziaria
-
-dell’utile netto imponibile conformemente all’articolo 58 LIFD10, dopo deduzione del reddito netto da partecipazioni secondo la LIFD e dell’utile imponibile dalla Svizzera conformemente alla lettera a, ponderato con il fattore
-beta.
 
 Art. 18
 
@@ -371,7 +374,7 @@ Art. 19
 
 Calcolo dei fattori beta
 
-1 Per ogni singola persona giuridica secondo l’articolo 28 capoversi 2–4 LAID11
+1 Per ogni singola persona giuridica secondo l’articolo 28 capoversi 2–4 LAID14
 
 viene calcolato un fattore beta. I fattori beta sono fissati nell’allegato 6.
 2 I fattori beta sono identici per tutti i Cantoni.
@@ -382,9 +385,9 @@ perequazione delle risorse.
 4 I fattori beta corrispondono alla somma di un fattore di base e di un fattore di
 
 supplemento.
-5 Il fattore beta delle persone giuridiche con statuto fiscale speciale tassate solo
+5 Il fattore beta delle persone giuridiche con statuto fiscale speciale non tassate
 
-provvisoriamente è 1.
+definitivamente è 1.15
 Art. 20
 
 Fattore di base e fattore di supplemento
@@ -394,7 +397,7 @@ Fattore di base e fattore di supplemento
 a.
 
 per le persone giuridiche con statuto fiscale speciale ai sensi dell’articolo 28
-capoverso 2 LAID12: a zero;
+capoverso 2 LAID16: a zero;
 
 b.
 
@@ -409,16 +412,15 @@ capoverso 4 LAID: al primo quarto delle quote imponibili degli altri proventi da
 
 2 Il calcolo dei fattori di supplemento è effettuato conformemente all’allegato 6.
 
-9
-10
-11
-12
+14
+15
+16
 
 6
 
 RS 642.14
-RS 642.11
-RS 642.14
+Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5823).
 RS 642.14
 
 Perequazione finanziaria e compensazione degli oneri. O
@@ -531,12 +533,12 @@ Art. 27
 Dati di base
 
 I dati di base sono costituiti dalle statistiche della Confederazione secondo la legge
-federale del 9 ottobre 199213 sulla statistica federale, la legge federale del 26 giugno
-199814 sul censimento federale della popolazione e le relative ordinanze dell’ultimo
+federale del 9 ottobre 199217 sulla statistica federale, la legge federale del 26 giugno
+199818 sul censimento federale della popolazione e le relative ordinanze dell’ultimo
 anno di volta in volta disponibile.
 
-13
-14
+17
+18
 
 8
 
@@ -659,9 +661,6 @@ Art. 32
 Utilizzazione
 
 L’importo di compensazione è utilizzato nel modo seguente:
-
-10
-
 a.
 
 un terzo per compensare gli oneri speciali determinanti dovuti all’altitudine
@@ -682,17 +681,20 @@ d.
 un sesto per compensare gli oneri speciali determinanti dovuti alla densità
 demografica.
 
-Perequazione finanziaria e compensazione degli oneri. O
-
 Art. 33
-
-613.21
 
 Contributi ai Cantoni
 
 1 I contributi a un determinato Cantone sono proporzionali alla sua percentuale
 
 rispetto alla somma dei corrispondenti oneri speciali di tutti i Cantoni.
+
+10
+
+Perequazione finanziaria e compensazione degli oneri. O
+
+613.21
+
 2 Essi sono elencati nell’allegato 12.
 
 Capitolo 3: Compensazione dell’aggravio sociodemografico
@@ -724,11 +726,7 @@ permanente di abitanti stranieri non provenienti dagli Stati limitrofi e residen
 
 denaro orientate al bisogno, per quanto concesse a persone o economie domestiche e
 considerate nella statistica dei beneficiari dell’aiuto sociale conformemente
-all’ordinanza del 30 giugno 199315 sull’esecuzione di rilevazioni statistiche federali:
-
-15
-16
-
+all’ordinanza del 30 giugno 199319 sull’esecuzione di rilevazioni statistiche federali:
 a.
 
 l’aiuto sociale economico in virtù della legislazione cantonale sull’aiuto sociale;
@@ -740,7 +738,7 @@ l’anticipo di alimenti disciplinato a livello cantonale;
 c.
 
 le prestazioni complementari della Confederazione, ponderate in funzione
-della quota cantonale di finanziamento secondo l’articolo 13 della legge federale del 6 ottobre 200616 sulle prestazioni complementari all’assicurazione
+della quota cantonale di finanziamento secondo l’articolo 13 della legge federale del 6 ottobre 200620 sulle prestazioni complementari all’assicurazione
 per la vecchiaia, i superstiti e l’invalidità;
 
 d
@@ -761,19 +759,21 @@ g.
 le indennità di alloggio o gli anticipi cantonali di spese di alloggio riferiti
 alle persone o alle economie domestiche.
 
+3 Le prestazioni multiple sono contate una sola volta.
+4 Gli indicatori parziali dei Cantoni sono elencati nell’allegato 13.
+
+19
+20
+
 RS 431.012.1
 RS 831.30
 
 11
 
 613.21
+Art. 35
 
 Perequazione finanziaria
-
-3 Le prestazioni multiple sono contate una sola volta.
-4 Gli indicatori parziali dei Cantoni sono elencati nell’allegato 13.
-
-Art. 35
 
 Indice di aggravio e oneri speciali determinanti
 
@@ -827,13 +827,6 @@ Indice di aggravio e oneri speciali determinanti
 
 l’ausilio di un’analisi delle componenti principali. L’indice di aggravio di un Comune corrisponde alla prima componente principale standardizzata degli indicatori
 parziali standardizzati. Il calcolo si fonda sull’allegato 14.
-
-12
-
-Perequazione finanziaria e compensazione degli oneri. O
-
-613.21
-
 2 L’indice di aggravio di un determinato Cantone corrisponde al valore medio pon-
 
 derato degli indici di aggravio dei suoi Comuni. La popolazione residente permanente dei Comuni funge da fattore di ponderazione. L’indice di aggravio del Cantone è
@@ -842,6 +835,12 @@ arrotondato di tre cifre dopo la virgola.
 
 oneri per abitante di detto Cantone. Tale coefficiente corrisponde alla differenza tra
 l’indice di aggravio di detto Cantone e quello del Cantone con l’indice più basso.
+12
+
+Perequazione finanziaria e compensazione degli oneri. O
+
+613.21
+
 4 Gli oneri speciali determinanti delle città polo di un Cantone corrispondono alla
 differenza ponderata in funzione della popolazione residente permanente tra gli
 oneri per abitante del Cantone e il corrispondente valore medio degli oneri per
@@ -932,13 +931,37 @@ aggravio, l’Ufficio federale di statistica (UFS) effettua correzioni o stime i
 
 Cantone interessato e alla Conferenza dei direttori cantonali delle finanze (CDCF). Il
 Cantone interessato ha la possibilità di esprimersi entro breve termine sulle correzioni e le stime effettuate.
+Art. 42a21
+
+Correzione a posteriori dei versamenti di compensazione
+
+1 I versamenti di compensazione sono corretti a posteriori se l’errore rilevato in un
+
+Cantone corrisponde per abitante almeno allo 0,17 per cento del potenziale di risorse
+pro capite medio della Svizzera (soglia di rilevanza).
+2 Per il calcolo della soglia di rilevanza è determinante il potenziale delle risorse
+
+dell’anno di riferimento interessato dall’errore.
+3 I versamenti di compensazione sono corretti solo per l’anno di riferimento nel
+
+quale l’errore raggiunge la soglia di rilevanza.
 Art. 43
 
 Documentazione
 
 Le correzioni dei dati e le stime devono essere documentate. Deve essere garantita
 l’attuabilità.
+21
+
+14
+
+Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5823).
+
+Perequazione finanziaria e compensazione degli oneri. O
+
 Art. 44
+
+613.21
 
 Gruppo di studio per la garanzia della qualità
 
@@ -946,8 +969,6 @@ Gruppo di studio per la garanzia della qualità
 
 indici di aggravio, il DFF istituisce un gruppo di studio di accompagnamento composto in modo paritetico di rappresentanti della Confederazione e dei Cantoni.
 2 Il gruppo di studio si compone di:
-
-14
 
 a.
 
@@ -961,10 +982,6 @@ c.
 
 due rappresentanti ciascuno dei Cantoni finanziariamente forti e dei Cantoni
 finanziariamente deboli.
-
-Perequazione finanziaria e compensazione degli oneri. O
-
-613.21
 
 3 Dei rappresentanti dei Cantoni conformemente al capoverso 2 lettera c, almeno un
 
@@ -1013,7 +1030,16 @@ a.
 fornisce informazioni:
 1. sull’esecuzione della perequazione finanziaria, in particolare sull’acquisizione dei dati per la perequazione delle risorse e la compensazione
 degli oneri,
-2. sulla volatilità annuale dei contributi dei Cantoni finanziariamente forti
+
+15
+
+613.21
+
+Perequazione finanziaria
+
+2.
+
+sulla volatilità annuale dei contributi dei Cantoni finanziariamente forti
 nella perequazione orizzontale delle risorse e dei versamenti di compensazione ai Cantoni finanziariamente deboli nel periodo in rassegna;
 
 b.
@@ -1026,19 +1052,9 @@ c.
 presenta possibili provvedimenti, segnatamente:
 1. l’adeguamento delle dotazioni della perequazione delle risorse e della
 compensazione degli oneri,
-
-15
-
-613.21
-
-Perequazione finanziaria
-
-2.
-3.
-
-l’abrogazione totale o parziale della compensazione dei casi di rigore
+2. l’abrogazione totale o parziale della compensazione dei casi di rigore
 (art. 19 cpv. 4 LPFC),
-la necessità o l’opportunità di un limite massimo di aggravio dei Cantoni finanziariamente forti nella perequazione orizzontale delle risorse.
+3. la necessità o l’opportunità di un limite massimo di aggravio dei Cantoni finanziariamente forti nella perequazione orizzontale delle risorse.
 
 2 Il rapporto sull’efficacia può contenere raccomandazioni per la verifica delle basi
 di calcolo della perequazione delle risorse e della compensazione degli oneri.
@@ -1083,19 +1099,19 @@ forti e di quelli finanziariamente deboli.
 rappresentanti dell’AFF. Un rappresentante dell’AFF dirige il gruppo di studio.
 4 L’AFF ne assume il segretariato.
 
+16
+
+Perequazione finanziaria e compensazione degli oneri. O
+
 Art. 49
+
+613.21
 
 Consultazione
 
 Il rapporto sull’efficacia è sottoposto ai Cantoni per consultazione contestualmente
 ai decreti federali sulla perequazione delle risorse e sulla compensazione degli oneri
 e sulla compensazione dei casi di rigore.
-
-16
-
-Perequazione finanziaria e compensazione degli oneri. O
-
-613.21
 
 Titolo 5: Scadenza dei contributi
 Art. 50
@@ -1122,9 +1138,12 @@ Fattori beta
 
 I fattori beta per il primo periodo quadriennale ai sensi dell’articolo 5 capoverso 1
 LPFC ammontano:
+
+22
+
 a.
 
-al 2,4 per cento per le persone giuridiche ai sensi dell’articolo 28 capoverso 2 LAID17;
+al 2,4 per cento per le persone giuridiche ai sensi dell’articolo 28 capoverso 2 LAID22;
 
 b.
 
@@ -1134,16 +1153,6 @@ c.
 
 al 17,0 per cento per le persone giuridiche ai sensi dell’articolo 28 capoverso 4 LAID.
 
-Art. 54
-
-Indicazioni provvisorie
-
-L’articolo 19 capoverso 5 non si applica sino all’anno di calcolo 2013 purché le
-indicazioni provvisorie possano essere fornite in qualità equivalente a quella dei dati
-tassati definitivamente.
-
-17
-
 RS 642.14
 
 17
@@ -1151,6 +1160,17 @@ RS 642.14
 613.21
 
 Perequazione finanziaria
+
+Art. 5423
+
+Indicazioni provvisorie
+
+1 L’articolo 19 capoverso 5 non si applica sino all’anno di calcolo 2013 purché
+
+indicazioni provvisorie possano essere fornite in qualità equivalente a quella dei dati
+tassati definitivamente.
+2 Le indicazioni provvisorie sono di qualità equivalente se, al momento del rilevamento dei dati di un anno di calcolo, sono noti i redditi imponibili secondo
+l’articolo 17 basati sulla dichiarazione di imposta.
 
 Sezione 2: Compensazione dei casi di rigore
 Art. 55
@@ -1167,12 +1187,12 @@ stimato della Confederazione e dei Cantoni che risulta in media negli anni 2004 
 2005 conformemente:
 a.
 
-al decreto federale del 3 ottobre 200318 concernente la nuova impostazione
+al decreto federale del 3 ottobre 200324 concernente la nuova impostazione
 della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni;
 
 b.
 
-alla legge federale del 6 ottobre 200619 che emana e modifica atti legislativi
+alla legge federale del 6 ottobre 200625 che emana e modifica atti legislativi
 per la nuova impostazione della perequazione finanziaria e della ripartizione
 dei compiti tra Confederazione e Cantoni (NPC); e
 
@@ -1195,7 +1215,24 @@ anni 2004 e 2005 e dall’importo globale a disposizione per la compensazione de
 casi di rigore. Esso è calcolato conformemente all’allegato 18.
 3 I Cantoni il cui indice delle risorse nella media degli anni 2004 e 2005 è inferiore a
 
-100 punti e il cui sgravio netto in percento del gettito fiscale standardizzato è inferiore al valore limite ricevono negli anni 2008–2015 un contributo pari alla differenza tra lo sgravio netto e il valore limite (allegato 18). Gli altri Cantoni non ricevono
+100 punti e il cui sgravio netto in percento del gettito fiscale standardizzato è inferiore al valore limite ricevono negli anni 2008–2015 un contributo pari alla differen-
+
+23
+24
+25
+
+18
+
+Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5823).
+RU 2007 5765
+RU 2007 5779
+
+Perequazione finanziaria e compensazione degli oneri. O
+
+613.21
+
+za tra lo sgravio netto e il valore limite (allegato 18). Gli altri Cantoni non ricevono
 alcun contributo.
 4 A contare dal nono anno dall’entrata in vigore della presente ordinanza il contribu-
 
@@ -1205,18 +1242,6 @@ to diminuisce in ragione del cinque percento l’anno dell’importo iniziale.
 Cantoni perdono il diritto alla compensazione dei casi di rigore a contare
 dall’anno di riferimento in cui il loro indice delle risorse supera 100 punti.
 L’importo totale della compensazione dei casi di rigore è diminuito in modo corrispondente.
-
-18
-19
-
-18
-
-RU 2007 5765
-RU 2007 5779
-
-Perequazione finanziaria e compensazione degli oneri. O
-
-613.21
 
 Sezione 3: Rapporto sull’efficacia
 Art. 57
@@ -1234,11 +1259,11 @@ Diritto previgente: abrogazione
 Le seguenti ordinanze sono abrogate:
 1.
 
-ordinanza del 21 dicembre 197320 che disciplina la graduazione dei contributi federali secondo la capacità finanziaria dei Cantoni;
+ordinanza del 21 dicembre 197326 che disciplina la graduazione dei contributi federali secondo la capacità finanziaria dei Cantoni;
 
 2.
 
-ordinanza del 27 novembre 198921 sulla perequazione finanziaria mediante
+ordinanza del 27 novembre 198927 sulla perequazione finanziaria mediante
 la quota cantonale dell’imposta federale diretta.
 
 Art. 59
@@ -1247,8 +1272,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2008
 
-20
-21
+26
+27
 
 [RU 1974 146]
 [RU 1989 2470, 2002 3069]
@@ -1259,26 +1284,28 @@ La presente ordinanza entra in vigore il 1° gennaio 2008
 
 Perequazione finanziaria
 
-Allegato 122
+Allegato 128
 (art. 1–5)
 
 1. Potenziale delle risorse
-Valori cantonali per l’anno di riferimento 2011
+Valori cantonali per l’anno di riferimento 2012
 Cantone
 
-Potenziale di
-risorse 2011
+Potenziale
+di risorse
+2012
 (in 1000 fr.)
 
 Popolazione
 residente media
 negli anni di
-calcolo (valore
-medio 2005–2007)
+calcolo
+(valore medio
+2006–2008)
 
 Potenziale
-di risorse pro
-capite 2011
+di risorse
+pro capite 2012
 (in fr.)
 
 Indice delle
@@ -1311,145 +1338,145 @@ Neuchâtel
 Ginevra
 Giura
 
-51 474 149
-22 310 602
-8 183 722
-609 343
-5 966 373
-762 005
-1 509 456
-766 378
-8 152 481
-5 450 593
-5 839 141
-8 478 594
-8 046 855
-2 197 712
-1 194 530
-373 214
-10 507 578
-4 535 964
-14 907 069
-5 314 285
-9 551 706
-24 833 704
-5 812 683
-4 915 450
-19 888 924
-1 306 464
+48 309 013
+21 548 199
+8 160 794
+603 029
+6 204 723
+811 222
+1 446 222
+745 050
+8 068 572
+5 594 819
+5 877 258
+8 390 688
+8 044 056
+2 196 761
+1 215 441
+368 313
+10 599 022
+4 567 854
+14 995 432
+5 406 364
+9 656 133
+21 687 525
+5 910 864
+4 841 540
+19 523 255
+1 290 122
 
-1 307 309
-966 769
-358 649
-34 558
-138 181
-33 423
-39 345
-38 044
-107 509
-259 796
-247 806
-190 212
-265 913
-74 350
-52 345
-15 052
-463 263
-191 539
-572 912
-236 028
-324 871
-671 035
-293 251
-169 520
-439 421
-68 053
+1 325 599
+970 414
+362 202
+34 557
+140 022
+33 776
+39 618
+38 067
+108 856
+264 252
+249 052
+190 211
+267 442
+74 659
+52 381
+15 105
+466 380
+192 118
+579 660
+238 240
+328 023
+680 148
+297 091
+170 132
+442 833
+68 252
 
-39 374
-23 077
-22 818
-17 632
-43 178
-22 799
-38 365
-20 144
-75 830
-20 980
-23 563
-44 574
-30 261
-29 559
-22 820
-24 796
-22 682
-23 682
-26 020
-22 515
-29 402
-37 008
-19 822
-28 996
-45 262
-19 198
+36 443
+22 205
+22 531
+17 450
+44 312
+24 018
+36 504
+19 572
+74 122
+21 172
+23 598
+44 113
+30 078
+29 424
+23 204
+24 384
+22 726
+23 776
+25 869
+22 693
+29 437
+31 886
+19 896
+28 457
+44 087
+18 902
 
-127.8
-74.9
-74.1
-57.2
-140.1
-74.0
-124.5
-65.4
-246.1
-68.1
-76.5
-144.7
-98.2
-95.9
-74.1
-80.5
-73.6
-76.9
-84.5
-73.1
-95.4
-120.1
-64.3
-94.1
-146.9
-62.3
+123,0
+74,9
+76,0
+58,9
+149,5
+81,1
+123,2
+66,1
+250,1
+71,5
+79,6
+148,9
+101,5
+99,3
+78,3
+82,3
+76,7
+80,2
+87,3
+76,6
+99,3
+107,6
+67,1
+96,0
+148,8
+63,8
 
 Totale Cantoni
 
-232 888 974
+226 062 271
 
-7 559 154
+7 629 088
 
-30 809
+29 632
 
-100.0
+100,0
 
-22
+28
 
 20
 
-Nuovo testo giusta il n. I 1 dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5481).
+Nuovo testo giusta il n. II dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5823).
 
 Perequazione finanziaria e compensazione degli oneri. O
 
 613.21
 
 2. Gettito fiscale standardizzato
-Valori cantonali per l’anno di riferimento 2011
-Aliquota standard di imposta 2011 = 26,5 %
+Valori cantonali per l’anno di riferimento 2012
+Aliquota d’imposta standardizzata 2012 = 28,0 %
 Cantone
 
-Gettito fiscale standard 2011
-(in 1000 fr.)
+Gettito fiscale standardizzato
+2012 (in 1000 fr.)
 
-Gettito fiscale standard pro
-capite 2011 (in fr.)
+Gettito fiscale standardizzato
+pro capite 2012 (in fr.)
 
 Zurigo
 Berna
@@ -1478,65 +1505,65 @@ Neuchâtel
 Ginevra
 Giura
 
-13 650 475
-5 916 568
-2 170 248
-161 592
-1 582 228
-202 077
-400 294
-203 236
-2 161 963
-1 445 447
-1 548 487
-2 248 446
-2 133 952
-582 813
-316 778
-98 973
-2 786 514
-1 202 896
-3 953 219
-1 409 300
-2 533 025
-6 585 672
-1 541 470
-1 303 533
-5 274 361
-346 462
+13 508 494
+6 025 453
+2 281 977
+168 623
+1 735 007
+226 840
+404 402
+208 336
+2 256 189
+1 564 461
+1 643 439
+2 346 261
+2 249 333
+614 273
+339 870
+102 990
+2 963 771
+1 277 294
+4 193 125
+1 511 764
+2 700 113
+6 064 413
+1 652 836
+1 353 824
+5 459 225
+360 753
 
-10 442
-6 120
-6 051
-4 676
-11 450
-6 046
-10 174
-5 342
-20 110
-5 564
-6 249
-11 821
-8 025
-7 839
-6 052
-6 576
-6 015
-6 280
-6 900
-5 971
-7 797
-9 814
-5 256
-7 690
-12 003
-5 091
+10 190
+6 209
+6 300
+4 880
+12 391
+6 716
+10 208
+5 473
+20 726
+5 920
+6 599
+12 335
+8 411
+8 228
+6 488
+6 818
+6 355
+6 648
+7 234
+6 346
+8 231
+8 916
+5 563
+7 957
+12 328
+5 286
 
 Totale Cantoni
 
-61 760 031
+63 213 065
 
-8 170
+8 286
 
 21
 
@@ -1544,17 +1571,16 @@ Totale Cantoni
 
 Perequazione finanziaria
 
-Allegato 223
+Allegato 229
 (art. 7)
 
 Reddito determinante delle persone fisiche
-Valori cantonali per l’anno di riferimento 2011
-(anni di calcolo 2005, 2006 e 2007)
+Valori cantonali per l’anno di riferimento 2012
+(Anni di calcolo 2006, 2007 e 2008)
 Cantone
 
-Reddito determinante
-delle persone fisiche 2011
-(in 1000 fr.)
+Reddito determinante delle persone fisiche
+2012 (in 1000 fr.)
 
 Zurigo
 Berna
@@ -1583,49 +1609,49 @@ Neuchâtel
 Ginevra
 Giura
 
-31 254 703
-14 729 819
-5 744 876
-423 017
-4 177 245
-542 361
-1 073 486
-515 188
-3 910 882
-3 958 413
-4 144 915
-4 050 883
-6 079 589
-1 196 065
-849 944
-258 390
-6 964 118
-3 004 575
-10 598 655
-3 670 917
-5 607 517
-13 642 484
-4 310 095
-2 703 187
-11 007 898
-867 915
+32 568 730
+14 820 339
+5 881 116
+423 047
+4 619 405
+574 165
+1 087 841
+522 181
+4 236 814
+4 004 219
+4 201 986
+4 173 450
+6 157 032
+1 212 091
+869 763
+264 920
+7 034 456
+3 061 872
+10 768 861
+3 787 415
+5 809 991
+14 139 119
+4 376 428
+2 711 549
+11 538 779
+869 779
 
 Totale Cantoni
 
-145 287 135
+149 715 350
 
-23
+29
 
 22
 
-Nuovo testo giusta il n. I 1 dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5481).
+Nuovo testo giusta il n. II dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5823).
 
 613.21
 
 Perequazione finanziaria e compensazione degli oneri. O
 
-Allegato 324
+Allegato 330
 (art. 9 e 10)
 
 Reddito determinante tassato alla fonte
@@ -1642,8 +1668,8 @@ integralmente
 
 BQC
 
-Reddito lordo medio durante gli anni di calcolo dei frontalieri
-dell’Austria tassati limitatamente
+Reddito lordo medio durante gli anni di calcolo dei frontalieri dell’Austria
+tassati limitatamente
 
 BQD
 
@@ -1652,26 +1678,23 @@ Germania tassati limitatamente
 
 BQE
 
-Reddito lordo medio durante gli anni di calcolo dei frontalieri della
-Francia tassati limitatamente, con imposizione nel Cantone di Ginevra
+Reddito lordo medio durante gli anni di calcolo dei frontalieri della Francia
+tassati limitatamente, con imposizione nel Cantone di Ginevra
 
 BQF
 
-Reddito lordo medio durante gli anni di calcolo dei frontalieri della
-Francia tassati limitatamente, con imposizione in Francia
+Reddito lordo medio durante gli anni di calcolo dei frontalieri della Francia
+tassati limitatamente, con imposizione in Francia
 
 BQG
 
 Reddito lordo medio durante gli anni di calcolo dei frontalieri dell’Italia
 tassati limitatamente
 
-TCvecchio Aliquota massima d’imposta svizzera sui proventi lordi dei frontalieri
-dell’Austria tassati limitatamente conformemente all’articolo 5
-capoverso 4 della CDI-A fino all’anno di calcolo 2005
-TCnuovo
+TC
 
-Quota della perequazione fiscale che spetta all’Austria conformemente
-alla CDI-A a partire dall’anno di calcolo 2006
+Quota della perequazione fiscale che spetta all’Austria conformemente alla
+CDI-A
 
 TD
 
@@ -1681,8 +1704,8 @@ CDI-D
 
 TE
 
-Quota della somma lorda degli stipendi dei frontalieri della Francia
-tassati limitatamente, con imposizione nel Cantone di Ginevra,
+Quota della somma lorda degli stipendi dei frontalieri della Francia tassati
+limitatamente, con imposizione nel Cantone di Ginevra,
 rimborsata dal Cantone di Ginevra alla Francia conformemente alla
 convenzione del 29.01.1973 tra il Cantone di Ginevra e la Francia
 
@@ -1690,20 +1713,9 @@ TF
 
 Quota massima (aliquota d’imposta) della somma lorda degli stipendi dei
 frontalieri della Francia tassati limitatamente, con imposizione in Francia,
-rimborsata dalla Francia conformemente alla convenzione
-dell’11.04.1983 tra i Cantoni di Berna, Soletta, Basilea Città, Basilea
-Campagna, Vaud, Vallese e Neuchâtel e la Francia
-
-24
-
-Aggiornato dal n. I 2 delle O del 19 nov. 2008 (RU 2008 5965), del 18 nov. 2009
-(RU 2009 6207) e del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5481).
-
-23
-
-613.21
-
-Perequazione finanziaria
+rimborsata dalla Francia conformemente alla convenzione dell’11.04.1983
+tra i Cantoni di Berna, Soletta, Basilea Città, Basilea Campagna, Vaud,
+Vallese e Neuchâtel e la Francia
 
 TG
 
@@ -1711,6 +1723,17 @@ Aliquota massima d’imposta svizzera sui proventi lordi dei frontalieri
 dell’Italia tassati limitatamente conformemente all’articolo 14a
 capoverso 4 CDI-I e agli accordi dei Cantoni dei Grigioni,
 del Ticino e del Vallese con l’Italia
+
+30
+
+Nuovo testo giusta il n. II dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5823).
+
+23
+
+613.21
+
+Perequazione finanziaria
 
 SSTV
 
@@ -1720,56 +1743,58 @@ di riferimento
 γ
 
 Fattore gamma: rapporto tra il reddito determinante medio delle persone
-fisiche della Svizzera e il reddito primario medio delle economie domestiche private della Svizzera durante gli anni di calcolo, arrotondato a tre
-cifre decimali
+fisiche della Svizzera e il reddito primario medio delle economie
+domestiche private della Svizzera durante gli anni di calcolo, arrotondato a
+tre cifre decimali
+
+δ
+
+Fattore delta: fattore con il quale sono ponderati BQB, BQC, BQD, BQE,
+BQF e BQG
 
 2. Formule di calcolo
 (1)
 
-Reddito determinante tassato alla fonte degli stranieri residenti sul territorio
-e dei consiglieri d’amministrazione stranieri di un determinato Cantone:
+Reddito determinante tassato alla fonte degli stranieri residenti sul territorio e
+dei consiglieri d’amministrazione stranieri di un determinato Cantone:
 γ · BQA
 
 (2)
 
-Reddito determinante tassato alla fonte dei frontalieri tassati integralmente di un determinato Cantone:
-γ · BQB
+Reddito determinante tassato alla fonte dei frontalieri tassati integralmente
+di un determinato Cantone:
+γ · δ · BQB
 
 (3)
 
 Reddito determinante tassato alla fonte dei frontalieri dell’Austria tassati
 limitatamente:
-TC vecchio
-fino all’anno di calcolo 2005:
- BQC
-SSTV
-dopo l’anno di calcolo 2006: 1  TCnuovo    BQC
 
+1 TC     BQC
 (4)
 
 Reddito determinante tassato alla fonte dei frontalieri della Germania
 tassati limitatamente:
 
 TD
- BQD
+   BQD
 SSTV
 (5)
 
 Reddito determinante tassato alla fonte dei frontalieri della Francia tassati
 limitatamente, con imposizione nel Cantone di Ginevra:
-TE 
-
- 
-  BQE
-SSTV 
-
 
+    BQE 
 (6)
+
+TE
+   BQE
+SSTV
 
 Reddito determinante tassato alla fonte dei frontalieri della Francia tassati
 limitatamente, con imposizione in Francia:
 TF
- BQF
+   BQF
 SSTV
 
 (7)
@@ -1777,472 +1802,469 @@ SSTV
 Reddito determinante tassato alla fonte dei frontalieri dell’Italia tassati
 limitatamente:
 
-1  TG    BQG
+1  TG     BQG
+
 24
 
 Perequazione finanziaria e compensazione degli oneri. O
 
 613.21
 
-3. Valori parametrici per l’anno di riferimento 2011
+3. Valori parametrici per l’anno di riferimento 2012
 Parametro
 
 Valore
 
-γ
+γ2008
+γ2007
+γ2006
+δ
 SSTV
-TCvecchio
-TCnuovo
+TC
 TD
 TE
 TF
 TG
 
-0.398
-0.270
-0.03
-0.125
-0.045
-0.035
-0.045
-0.4
+0,391
+0,398
+0,391
+0,75
+0,265
+0,125
+0,045
+0,035
+0,045
+0,4
 
 4. Commento del calcolo
-
 Il reddito determinante tassato alla fonte si compone del reddito determinante tassato
 alla fonte degli stranieri residenti sul territorio e dei consiglieri d’amministrazione
 stranieri (BQA), del reddito dei frontalieri tassati integralmente (BQB) e del reddito
 dei frontalieri tassati limitatamente (BQC, BQD, BQE, BQF e BQG).
 Sono presi in considerazione i relativi redditi lordi. Con il fattore  i redditi lordi
-sono convertiti in un reddito imponibile di entità comparabile. Nel caso delle persone tassate integralmente, per determinare il reddito determinante è necessaria solo
-una moltiplicazione del relativo reddito lordo per il fattore  [formule di calcolo (1)
-e (2)].
+sono convertiti in un reddito imponibile di entità comparabile. Nel caso degli
+stranieri residenti sul territorio e dei consiglieri di amministrazione stranieri, per
+determinare il reddito determinante è necessaria solo una moltiplicazione del relativo reddito lordo per il fattore  [formula di calcolo (1)].
+Oltre al fattore , gli stipendi lordi dei frontalieri sono ora ponderati con il fattore δ,
+pari a 0,75. In tal modo, gli stipendi lordi dei frontalieri ponderati con il fattore δ
+confluiscono soltanto nella misura del 75 per cento nel calcolo dei redditi determinanti tassati alla fonte. Questo vale per tutte le categorie di frontalieri.
+–
+
+Formula (2), frontalieri tassati integralmente: il reddito imponibile determinante ammonta a γ  δ . BQB.
+
 Con le formule di calcolo (3)–(7) il reddito dei frontalieri tassati limitatamente è
 convertito in base alla relativa convenzione di doppia imposizione conclusa con
 Austria, Germania, Francia e Italia.
 –
 
-Formula (3), frontalieri dell’Austria: fino all’anno di calcolo 2005 i redditi
-lordi dei frontalieri sono tassati a un’aliquota pari al massimo al 3 per cento,
-TCvecchio. La quota di reddito imponibile in Svizzera è calcolata dividendo il
-gettito fiscale standardizzato, TCvecchio  BQC, per l’aliquota d’imposta standardizzata dell’anno precedente, SSTV. A partire dall’anno di calcolo 2006,
-i redditi lordi sono tassati in Svizzera e viene versata all’Austria una perequazione fiscale pari al 12,5 per cento del suo gettito fiscale. Il reddito imponibile determinante, γ  BQC, viene corretto della quota che spetta
-all’Austria, TCnuovo.
+Formula (3), frontalieri dell’Austria: i redditi lordi sono tassati in Svizzera e
+all’Austria viene versata una perequazione fiscale pari al 12,5 per cento del
+suo gettito fiscale. Il reddito imponibile determinante, γ  δ . BQC, viene
+corretto della quota che spetta all’Austria, TC.
 
 –
 
 Formula (4), frontalieri della Germania: i redditi lordi dei frontalieri sono
 tassati a un’aliquota pari al massimo al 4,5 per cento. La quota di reddito
-imponibile in Svizzera è calcolata dividendo il gettito fiscale, TD  BQD, per
-l’aliquota d’imposta standardizzata dell’anno precedente, SSTV.
+imponibile in Svizzera è calcolata dividendo il gettito fiscale, TD  δ . BQD,
+per l’aliquota d’imposta standardizzata dell’anno precedente, SSTV.
+25
+
+613.21
+
+26
+
+Perequazione finanziaria
 
 –
 
 Formula (5), frontalieri della Francia a Ginevra: l’imposizione ha luogo in
-Svizzera con un rimborso alla Francia del 3,5 per cento della somma salariale lorda. Dal reddito imponibile determinante in caso di imposizione inte-
+Svizzera con un rimborso alla Francia del 3,5 per cento della somma salariale lorda. Dal reddito imponibile determinante in caso di imposizione integrale da parte di Ginevra, γ  δ . BQE, viene dedotta la quota che deve essere
+versata alla Francia. Questa quota si calcola estrapolando l’imposta da versare alla Francia, TE  δ . BQE, dal reddito imponibile mediante divisione
+per l’aliquota d’imposta standardizzata dell’anno precedente, SSTV.
 
-25
+–
+
+Formula (6), frontalieri della Francia (esclusi i frontalieri della Francia a
+Ginevra): l’imposizione ha luogo da parte della Francia; la Svizzera riceve
+al massimo il 4,5 per cento del reddito lordo. La quota di reddito imponibile
+in Svizzera è calcolata dividendo il gettito fiscale, TF  δ . BQF, per l’aliquota d’imposta standardizzata dell’anno precedente, SSTV.
+
+–
+
+Formula (7), frontalieri dell’Italia: rimborso del 40 per cento dei gettiti
+fiscali all’Italia. Il reddito imponibile determinante, γ  δ . BQG, è corretto
+della quota che spetta all’Italia, TG.
 
 613.21
 
-Perequazione finanziaria
+Perequazione finanziaria e compensazione degli oneri. O
 
-grale da parte di Ginevra, γ  BQE, viene dedotta la quota che deve essere
-versata alla Francia. Questa quota si calcola estrapolando l’imposta da versare alla Francia, TE  BQE, dal reddito imponibile mediante divisione per
-l’aliquota d’imposta standardizzata dell’anno precedente, SSTV.
+5. Reddito determinante tassato alla fonte: valori cantonali per l’anno di riferimento 2012 (in 1000 fr.)
+(Anni di calcolo 2006, 2007 e 2008)
+Cantone
 
-26
-
-–
-
-Formula (6), frontalieri della Francia (fuori Ginevra): l’imposizione ha
-luogo da parte della Francia; la Svizzera riceve al massimo il 4,5 per cento
-del reddito lordo. La quota di reddito imponibile in Svizzera è calcolata dividendo il gettito fiscale, TF  BQF, per l’aliquota d’imposta standardizzata
-dell’anno precedente, SSTV.
-
-–
-
-Formula (7), frontalieri dell’Italia: rimborso del 40 per cento dei gettiti fiscali all’Italia. Il reddito imponibile determinante, γ  BQG, è corretto della
-quota che spetta all’Italia, TG.
+Zurigo
+Berna
+Lucerna
+Uri
+Svitto
+Obvaldo
+Nidvaldo
+Glarona
+Zugo
+Friburgo
+Soletta
+Basilea Città
+Basilea Campagna
+Sciaffusa
+Appenzello Esterno
+Appenzello Interno
 
 27
 
-Zurigo
-Berna
-Lucerna
-Uri
-Svitto
-Obvaldo
-Nidvaldo
-Glarona
-Zugo
-Friburgo
-Soletta
-Basilea Città
-Basilea Campagna
-Sciaffusa
-Appenzello Esterno
-Appenzello Interno
-
-Cantone
-
-1 321 094
-456 598
-201 773
-20 743
-79 135
-24 204
-21 454
-20 171
-131 054
-159 058
-100 883
-233 936
-122 171
-72 347
-26 124
-6 415
-
-Residenti
-sul territorio
-e consiglieri
+Redditi determinanti tassati alla fonte 2012
+Residenti sul
+territorio e consiglieri
 d’amministrazione
 
-6 312
-8 774
-0
-0
-16 330
-36
-1
-0
-860
-0
-1 012
-43 588
-18 430
-2 534
-439
-41
-
-Frontalieri
-tassati
+Frontalieri tassati
 integralmente
 
-0
-380
-0
-1 174
-660
-0
-209
-0
-841
-348
-196
-0
-5
-29
-2 960
-467
-
 Frontalieri
-dell’Austria
-tassati
+dell’Austria tassati
 limitatamente
-
-56 878
-652
-559
-0
-112
-0
-12
-0
-352
-0
-3 798
-183 241
-72 754
-46 528
-326
-84
 
 Frontalieri della
 Germania tassati
 limitatamente
 
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-
 Frontalieri della
 Francia tassati
-limitatamente,
-con tassazione nel
+limitatamente con
+tassazione nel
 Cantone di Ginevra
 
-Redditi determinanti tassati alla fonte 2011
-
-0
-12 343
-0
-0
-0
-0
-0
-0
-0
-0
-12 537
-229 110
-141 196
-0
-0
-0
-
 Frontalieri della
 Francia tassati
-limitatamente,
-con tassazione
-in Francia
-
-5. Reddito determinante tassato alla fonte: valori cantonali per l’anno di riferimento 2011 (in 1000 fr.)
-(anni di calcolo 2005, 2006 e 2007)
-
-Perequazione finanziaria e compensazione degli oneri. O
-
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
+limitatamente
+con tassazione in
+Francia
 
 Frontalieri
 dell’Italia tassati
 limitatamente
-
-1 384 284
-478 746
-202 331
-21 916
-96 236
-24 240
-21 676
-20 171
-133 108
-159 406
-118 426
-689 875
-354 555
-121 438
-29 848
-7 007
 
 Somma
 
+1 427 312
+490 121
+218 976
+20 901
+87 158
+24 172
+21 691
+22 025
+165 857
+165 291
+114 957
+242 460
+128 787
+79 564
+29 208
+6 666
+
+8 918
+13 075
+121
+0
+19 091
+132
+54
+10
+2 041
+0
+1 559
+34 355
+17 518
+4 479
+426
+241
+
+0
+537
+0
+1 569
+999
+3
+320
+0
+994
+510
+182
+32
+38
+42
+3 000
+586
+
+47 602
+768
+445
+0
+157
+0
+5
+0
+344
+0
+3 434
+146 924
+62 324
+37 790
+323
+71
+
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+0
+11 358
+0
+0
+0
+0
+0
+0
+0
+0
+9 923
+177 426
+112 588
+0
+0
+0
+
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+1 483 833
+515 859
+219 543
+22 470
+107 405
+24 307
+22 070
+22 035
+169 236
+165 801
+130 054
+601 198
+321 255
+121 875
+32 957
+7 563
+
 613.21
 
-5 685 190
+Perequazione finanziaria
 
-251 508
-0
-343 596
-136 166
-321 204
-611 204
-275 045
-113 323
-612 926
-23 058
+Cantone
 
-Residenti
-sul territorio
-e consiglieri
+San Gallo
+Grigioni
+Argovia
+Turgovia
+Ticino
+Vaud
+Vallese
+Neuchâtel
+Ginevra
+Giura
+Totale Cantoni
+
+Redditi determinanti tassati alla fonte 2012
+Residenti sul
+territorio e consiglieri
 d’amministrazione
 
-145 813
-
-14 914
-0
-0
-3 318
-25 402
-0
-986
-1 703
-0
-1 134
-
-Frontalieri
-tassati
+Frontalieri tassati
 integralmente
 
-116 896
-
-105 424
-0
-0
-4 204
-0
-0
-0
-0
-0
-0
-
 Frontalieri
-dell’Austria
-tassati
+dell’Austria tassati
 limitatamente
-
-503 955
-
-7 938
-0
-98 588
-31 916
-0
-0
-15
-0
-0
-203
 
 Frontalieri della
 Germania tassati
 limitatamente
 
-1 352 295
-
-0
-0
-0
-0
-0
-0
-0
-0
-1 352 295
-0
-
 Frontalieri della
 Francia tassati
-limitatamente,
-con tassazione nel
+limitatamente con
+tassazione nel
 Cantone di Ginevra
 
-Redditi determinanti tassati alla fonte 2011
-
-721 919
-
-0
-0
-0
-0
-0
-180 896
-8 503
-85 799
-0
-51 534
-
 Frontalieri della
 Francia tassati
-limitatamente,
-con tassazione
-in Francia
-
-502 843
-
-0
-0
-0
-0
-492 799
-0
-10 044
-0
-0
-0
+limitatamente
+con tassazione in
+Francia
 
 Frontalieri
 dell’Italia tassati
 limitatamente
+
+Somma
+
+279 521
+0
+344 885
+153 720
+259 835
+735 738
+293 057
+107 602
+666 102
+25 123
+
+12 056
+0
+19 076
+5 077
+41 493
+0
+1 070
+1 879
+0
+801
+
+105 821
+0
+60
+4 313
+562
+0
+0
+0
+0
+0
+
+6 950
+0
+81 877
+26 471
+0
+0
+28
+0
+0
+140
+
+0
+0
+0
+0
+0
+0
+0
+0
+1 075 397
+0
+
+0
+0
+0
+0
+0
+155 193
+7 302
+76 301
+0
+44 407
+
+0
+0
+0
+0
+392 531
+0
+7 612
+0
+0
+0
+
+404 348
+312 346
+445 898
+189 581
+694 421
+890 931
+309 069
+185 781
+1 741 499
+70 471
+
+6 110 730
+
+183 471
+
+119 566
+
+415 654
+
+1 075 397
+
+594 497
+
+400 143
+
+9 211 804
+
+Dati in corsivo = valori corretti secondo l’art. 42 cpv. 1 lett. a (JU 2006–2008) risp. valori stimati secondo l’art. 42 cpv. 1 lett. b (GR 2006 e 2007)
 
 28
 
-Dati in corsivo = Valori corretti secondo l’art. 42 cpv. 1 lett. a (JU 2005–2007) risp. valori stimati secondo l’art. 42 cpv. 1 lett. b (GR 2005–2007)
-
-Totale Cantoni
-
-San Gallo
-Grigioni
-Argovia
-Turgovia
-Ticino
-Vaud
-Vallese
-Neuchâtel
-Ginevra
-Giura
-
-Cantone
-
-Perequazione finanziaria
-
-9 343 342
-
-379 785
-314 431
-442 184
-175 604
-839 405
-792 100
-294 594
-200 825
-1 965 221
-75 928
-
-Somma
-
-613.21
-
 613.21
 
 Perequazione finanziaria e compensazione degli oneri. O
 
-Allegato 425
+Allegato 431
 (art. 13 e 14)
 
 Sostanza determinante delle persone fisiche
-Valori cantonali per l’anno di riferimento 2011
-(anni di calcolo 2005, 2006 e 2007)
-Fattore α = 1,2 %
+Valori cantonali per l’anno di riferimento 2012
+(Anni di calcolo 2006, 2007 e 2008)
+Fattore α = 0,7 %
 Cantone
 
 Zurigo
@@ -2270,39 +2292,38 @@ Vaud
 Vallese
 Neuchâtel
 
-25
+31
 
-Sostanza determinante
-delle persone fisiche 2011
-(in 1000 fr.)
+Sostanza determinante delle persone fisiche
+2012 (in 1000 fr.)
 
-3 675 848
-1 667 729
-611 014
-46 517
-625 593
-64 083
-231 162
-71 500
-466 656
-271 672
-247 597
-549 134
-422 060
-120 582
-118 233
-39 274
-892 708
-453 187
-986 476
-419 933
-469 068
-1 141 743
-402 260
-191 696
+2 149 678
+986 445
+354 621
+27 344
+421 240
+41 501
+138 752
+41 097
+282 734
+162 693
+146 860
+314 129
+245 632
+71 443
+73 250
+23 596
+530 563
+275 666
+587 010
+252 973
+294 539
+698 568
+254 327
+111 163
 
-Nuovo testo giusta il n. I 1 dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5481).
+Nuovo testo giusta il n. II dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5823).
 
 29
 
@@ -2314,32 +2335,28 @@ Ginevra
 Giura
 Totale Cantoni
 
+30
+
 Perequazione finanziaria
 
-Sostanza determinante
-delle persone fisiche 2011
-(in 1000 fr.)
+Sostanza determinante delle persone fisiche
+2012 (in 1000 fr.)
 
-821 020
-60 742
-15 067 484
-
-Dati in corsivo = Valori corretti secondo l’art. 42
-cpv. 1 lett. a (LU 2005)
-
-30
+519 751
+36 617
+9 042 190
 
 613.21
 
 Perequazione finanziaria e compensazione degli oneri. O
 
-Allegato 526
+Allegato 532
 (art. 16)
 
 Utili determinanti delle persone giuridiche
 senza statuto fiscale speciale
-Valori cantonali per l’anno di riferimento 2011
-(anni di calcolo 2005, 2006 e 2007)
+Valori cantonali per l’anno di riferimento 2012
+(Anni di calcolo 2006, 2007 e 2008)
 Cantone
 
 Zurigo
@@ -2367,40 +2384,39 @@ Vaud
 Vallese
 Neuchâtel
 
-26
+32
 
-Utili determinanti delle
-persone giuridiche senza
-statuto fiscale speciale 2011
+Utili determinanti delle persone giuridiche
+senza statuto fiscale speciale 2012
 (in 1000 fr.)
 
-14 294 466
-5 335 107
-1 445 971
-112 219
-816 370
-120 827
-155 761
-107 683
-1 709 830
-950 651
-1 279 431
-1 907 889
-1 124 489
-485 441
-195 485
-64 513
-2 056 729
-672 087
-2 818 713
-1 025 717
-2 222 583
-8 378 730
-750 776
-1 573 902
+11 891 691
+5 226 067
+1 563 841
+122 505
+840 694
+158 936
+174 969
+117 927
+1 811 676
+1 075 582
+1 345 701
+1 585 811
+1 260 264
+532 937
+233 997
+67 013
+2 412 520
+775 465
+3 136 508
+1 156 348
+2 424 128
+3 791 893
+874 547
+1 572 500
 
-Nuovo testo giusta il n. I 1 dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5481).
+Nuovo testo giusta il n. II dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5823).
 
 31
 
@@ -2410,20 +2426,19 @@ Cantone
 
 Perequazione finanziaria
 
-Utili determinanti delle
-persone giuridiche senza
-statuto fiscale speciale 2011
+Utili determinanti delle persone giuridiche
+senza statuto fiscale speciale 2012
 (in 1000 fr.)
 
 Ginevra
 Giura
 
-5 275 733
-281 951
+4 723 679
+291 130
 
 Totale Cantoni
 
-55 163 052
+49 168 330
 
 32
 
@@ -2431,18 +2446,17 @@ Totale Cantoni
 
 Perequazione finanziaria e compensazione degli oneri. O
 
-Allegato 627
-(art. 18–20)
+Allegato 633
+(art. 18–20a)
 
 Utili determinanti delle persone giuridiche
 con statuto fiscale speciale
 Fattori di supplemento per il calcolo dei fattori beta
-1. Definizione delle varabili e dei parametri
-
+1. Definizione delle variabili e dei parametri
 π
 
 Quota dei Cantoni all’imposta federale diretta conformemente
-all’articolo 196 capoverso 1 LIFD28
+all’articolo 196 capoverso 1 LIFD34
 
 TDBG
 
@@ -2458,13 +2472,11 @@ Fattore di base secondo l’articolo 20 capoverso 1
 Fattore di riduzione (retribuzione ai Cantoni per la riscossione
 dell’imposta federale diretta)
 
-SSTV
+SST2011
 
-Aliquota d’imposta standardizzata nell’anno precedente l’anno
-di riferimento
+Aliquota d’imposta standardizzata dell’anno di riferimento 2011
 
 2. Calcolo dei fattori di supplemento
-
 I fattori di supplemento conformemente all’articolo 20 capoverso 2 sono calcolati
 secondo la seguente formula:
 
@@ -2475,37 +2487,24 @@ secondo la seguente formula:
 
 TDBG
  1     1   
-SSTV
+SST2011
 
-3. Valori parametrici per l’anno di riferimento 2011
+3. Valori parametrici per l’anno di riferimento 2012
 Parametro
 
 Valore
 
 π
 TDBG
-SSTV
+SST2011
 ω
 
-0.17
-0.085
-0.270
-0.5
+0,17
+0,085
+0,265
+0,5
 
-27
-28
-
-Aggiornato dal n. I 2 delle O del 18 nov. 2009 (RU 2009 6207) e del 10 nov. 2010,
-in vigore dal 1° gen. 2011 (RU 2010 5481).
-RS 642.11
-
-33
-
-613.21
-
-Perequazione finanziaria
-
-4. Fattori beta per l’anno di riferimento 2011
+4. Fattori beta per gli anni di riferimento 2012–2015
 Fattore di base β*
 
 Fattore di supplemento
@@ -2514,39 +2513,56 @@ Fattore β
 
 Società holding
 
-0.0 %
+0,0 %
 
-2.4 %
+2,7 %
 
-2.4 %
+2,7 %
 
 Società di domicilio
 
-5.0 %
+6,2 %
 
-2.3 %
+2,6 %
 
-7.3 %
+8,8 %
+
+33
+34
+
+Nuovo testo giusta il n. II dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5823).
+RS 642.11
+
+33
+
+613.21
 
 Società miste
 
-15.0 %
+Perequazione finanziaria
 
-2.0 %
+Fattore di base β*
 
-17.0 %
+Fattore di supplemento
+
+Fattore β
+
+10,0 %
+
+2,5 %
+
+12,5 %
 
 5. Commento del calcolo dei fattori di supplemento
-
 I fattori beta si calcolano partendo da un fattore di base β* e da un fattore di supplemento. In una prima fase l’aliquota d’imposta sull’utile dell’imposta federale diretta,
 TDBG, è moltiplicata per l’aliquota cantonale,  (TDBG · π). Successivamente ha
 luogo una correzione pari alla parte già contenuta nel fattore di base (1–β*). Con
 un’ulteriore correzione (1–) si tiene conto del fatto che l’aliquota cantonale
-sull’imposta federale diretta equivale almeno in parte a un emolumento di riscossione ai Cantoni. In un’ultima fase, questa aliquota rettificata è estrapolata a un fattore
-applicabile all’utile mediante divisione per l’aliquota d’imposta standardizzata
-dell’anno precedente, SSTV.
-6. Valori cantonali per l’anno di riferimento 2011
-(anni di calcolo 2005, 2006 e 2007)
+sull’imposta federale diretta equivale almeno in parte a un emolumento di riscossione ai Cantoni. In un’ultima fase, questa aliquota rettificata è estrapolata a un
+fattore applicabile all’utile mediante divisione per l’aliquota d’imposta standardizzata dell’anno 2011, SST2011.
+6. Valori cantonali per l’anno di riferimento 2012
+(Anni di calcolo 2006, 2007 e 2008)
 Cantone
 
 Zurigo
@@ -2565,67 +2581,64 @@ Basilea Campagna
 Sciaffusa
 Appenzello Esterno
 Appenzello Interno
-34
-
-Utili determinanti
-delle persone giuridiche con
-statuto fiscale speciale 2011
-(in 1000 fr.)
-
-1 037 824
-177 187
-200 243
-2 119
-262 657
-7 403
-20 942
-44 779
-1 933 538
-121 709
-23 960
-1 292 362
-87 017
-270 921
-4 810
-4 738
-
-Perequazione finanziaria e compensazione degli oneri. O
-
-Cantone
-
 San Gallo
 Grigioni
 Argovia
 Turgovia
 Ticino
+34
+
+Utili determinanti delle persone giuridiche con
+statuto fiscale speciale 2012
+(in 1000 fr.)
+
+518 446
+143 078
+148 088
+2 295
+225 518
+7 934
+18 615
+32 860
+1 564 538
+191 193
+23 338
+1 738 230
+76 250
+252 935
+6 813
+4 917
+160 529
+44 266
+38 206
+14 460
+322 577
+
+613.21
+
+Perequazione finanziaria e compensazione degli oneri. O
+
+Cantone
+
+Utili determinanti delle persone giuridiche con
+statuto fiscale speciale 2012
+(in 1000 fr.)
+
 Vaud
 Vallese
 Neuchâtel
 Ginevra
 Giura
+
+1 934 123
+3 461
+380 101
+971 632
+15 834
+
 Totale Cantoni
 
-613.21
-
-Utili determinanti
-delle persone giuridiche con
-statuto fiscale speciale 2011
-(in 1000 fr.)
-
-177 027
-55 537
-58 394
-13 990
-332 060
-619 751
-3 283
-361 967
-808 061
-16 632
-7 938 913
-
-Dati in corsivo = Valori corretti secondo l’art. 42
-cpv. 1 lett. a (GE 2005)
+8 840 236
 
 35
 
@@ -2633,12 +2646,12 @@ cpv. 1 lett. a (GE 2005)
 
 Perequazione finanziaria
 
-Allegato 729
+Allegato 735
 (art. 21)
 
-Riparti fiscali determinanti dell’imposta federale diretta
-Valori cantonali per l’anno di riferimento 2011 (in 1000 franchi)
-(anni di calcolo 2005, 2006 e 2007)
+Riparti fiscali determinanti dell’imposta fiscale diretta
+Valori cantonali per l’anno di riferimento 2012 (in 1000 fr.)
+(Anni di calcolo 2006, 2007 e 2008)
 Cantone
 
 Zurigo
@@ -2669,55 +2682,53 @@ Ginevra
 Giura
 Totale Cantoni
 
-29
+35
 
 36
 
-Riparti fiscali
-determinanti dell’imposta
-federale diretta 2011
+Riparti fiscali determinanti dell’imposta
+fiscale diretta 2012
 
-–172 975
-–77 986
-–20 714
-3 555
-–11 728
-3 091
-6 429
-7 056
-–1 532
-–11 259
-24 812
-–11 548
-–20 855
-3 266
-–3 790
-–708
-37 212
-36 147
-2 648
-8 125
-81 073
-258 896
-51 675
-–116 126
-10 991
-3 296
-89 050
+–303 365
+–143 590
+–6 415
+5 367
+–9 538
+4 379
+3 975
+8 950
+3 574
+–4 669
+29 319
+–22 130
+–16 376
+5 479
+–1 338
+304
+56 606
+98 239
+18 950
+5 587
+110 477
+232 891
+93 032
+–119 554
+27 914
+6 292
+84 361
 
-Nuovo testo giusta il n. I 1 dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5481).
+Nuovo testo giusta il n. II dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5823).
 
 613.21
 
 Perequazione finanziaria e compensazione degli oneri. O
 
-Allegato 830
+Allegato 836
 (art. 25)
 
 Contributi dei Cantoni finanziariamente forti
 1. Definizione delle variabili e dei parametri
-
 A
 
 contributo complessivo dei Cantoni finanziariamente forti
@@ -2740,8 +2751,8 @@ n
 numero di Cantoni finanziariamente forti
 
 2. Calcolo
-
 Il contributo di un Cantone finanziariamente forte q è calcolato come segue:
+
 Aq 
 
 A
@@ -2765,23 +2776,23 @@ q 1
 Per determinare il contributo di un Cantone finanziariamente forte q, il suo indice
 delle risorse che supera 100 punti, RIq–100, è moltiplicato per la sua popolazione
 residente media, eq. Questo valore è infine messo in relazione con la somma dei
+valori di tutti i Cantoni n finanziariamente forti,
 n
 
-valori di tutti i Cantoni n finanziariamente forti,
-
- RI  100 e  . Ne risulta la
-q
-
+ RI  100 e 
 q
 
 q 1
 
-quota dei Cantoni finanziariamente forti al contributo globale, A.
+q
 
-30
+.
 
-Aggiornato dal n. I 2 delle O del 18 nov. 2009 (RU 2009 6207) e del 10 nov. 2010,
-in vigore dal 1° gen. 2011 (RU 2010 5481).
+Ne risulta la quota dei Cantoni finanziariamente forti al contributo globale, A.
+
+36
+
+Aggiornato dal n. III dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5823).
 
 37
 
@@ -2789,13 +2800,13 @@ in vigore dal 1° gen. 2011 (RU 2010 5481).
 
 Perequazione finanziaria
 
-4. Contributo per l’anno 2011
+4. Contributo per l’anno 2012
 Cantone
 
-Indice delle
-risorse 2011
+Indice delle risorse
+2012
 
-Contributi 2011
+Contributi 2012
 in fr.
 
 Zurigo
@@ -2825,65 +2836,65 @@ Neuchâtel
 Ginevra
 Giura
 
-127.8
-74.9
-74.1
-57.2
-140.1
-74.0
-124.5
-65.4
-246.1
-68.1
-76.5
-144.7
-98.2
-95.9
-74.1
-80.5
-73.6
-76.9
-84.5
-73.1
-95.4
-120.1
-64.3
-94.1
-146.9
-62.3
+123,0
+74,9
+76,0
+58,9
+149,5
+81,1
+123,2
+66,1
+250,1
+71,5
+79,6
+148,9
+101,5
+99,3
+78,3
+82,3
+76,7
+80,2
+87,3
+76,6
+99,3
+107,6
+67,1
+96,0
+148,8
+63,8
 
-550 654 412
+485 932 980
 0
 0
 0
-83 955 449
+110 468 636
 0
-14 605 221
+14 649 181
 0
-237 986 637
-0
-0
-128 825 662
+260 417 128
 0
 0
-0
-0
-0
+148 245 052
+6 393 767
 0
 0
 0
 0
-204 360 717
 0
 0
-312 255 077
+0
+0
+82 386 056
+0
+0
+344 426 020
 0
 
 Totale Cantoni
 
-100.0
+100,0
 
-1 532 643 174
+1 452 918 820
 
 38
 
@@ -2891,84 +2902,7 @@ Totale Cantoni
 
 Perequazione finanziaria e compensazione degli oneri. O
 
-4a. Correzione retroattiva degli errori nei contributi dell’anno 2008 dei
-Cantoni finanziariamente forti
-(+) Aumento dell’importo da versare
-(–) Riduzione dell’importo da versare
-Cantone
-
-Importi 20111
-in fr.
-
-Zurigo
-Berna
-Lucerna
-Uri
-Svitto
-Obvaldo
-Nidvaldo
-Glarona
-Zugo
-Friburgo
-Soletta
-Basilea Città
-Basilea Campagna
-Sciaffusa
-Appenzello Esterno
-Appenzello Interno
-San Gallo
-Grigioni
-Argovia
-Turgovia
-Ticino
-Vaud
-Vallese
-Neuchâtel
-Ginevra
-Giura
-
-515 602
-0
-0
-0
-7 166
-0
-–908
-0
-–449 836
-0
-0
-–166 930
-330 200
-0
-0
-0
-0
-0
-0
-0
-0
-430 725
-0
-0
-–666 020
-0
-
-Totale Cantoni
-1
-
-0
-
-Corrisponde a un terzo della correzione complessiva per il 2008,
-ripartita su 3 anni (2009–2011; 3a tranche)
-
-39
-
-613.21
-
-Perequazione finanziaria
-
-Allegato 931
+Allegato 937
 (art. 26)
 
 Contributi ai Cantoni finanziariamente deboli
@@ -3048,35 +2982,24 @@ m
  SSE CH r 1
 
 
+ 100  RI min
 
-  100  RI min
-
-
-
-
-
-e
-1
-p
-B
-100
- CH
-
+1  p   B 100 
+ e CH
 
 
 
 
 
-31
+37
 
-40
+Aggiornato dal n. III dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5823).
 
-Aggiornato dal n. I 2 delle O del 18 nov. 2009 (RU 2009 6207) e del 10 nov. 2010,
-in vigore dal 1° gen. 2011 (RU 2010 5481).
+39
 
 613.21
 
-Perequazione finanziaria e compensazione degli oneri. O
+Perequazione finanziaria
 
 3. Commento del calcolo
 
@@ -3085,21 +3008,22 @@ del suo indice delle risorse rispetto alla media svizzera di 100 punti, 100–RI
 elevata alla potenza con un fattore, 1+p. Il parametro p rappresenta l’entità della
 progressione. Successivamente il termine è moltiplicato per la popolazione residente
 media del Cantone, er, e messo in relazione con la somma corrispondente di tutti i
-
- 100  RI   e  . Ne risulta la sua quota sul
-m
-
 Cantoni finanziariamente deboli,
 
-r
-
-1 p
+ 100  RI   e 
+m
 
 r
 
 r 1
 
-contributo totale ai Cantoni finanziariamente deboli, B.
+1 p
+
+r
+
+.
+
+Ne risulta la sua quota sul contributo totale ai Cantoni finanziariamente deboli, B.
 La seconda formula indica una condizione per il parametro p. La media della perequazione delle risorse deve essere ripartita in modo che, a compensazione avvenuta,
 il Cantone finanziariamente più debole registri un valore il più possibile elevato in
 fatto di gettito fiscale standardizzato per abitante. A questo proposito, il parametro p
@@ -3109,19 +3033,19 @@ concerne il loro reddito fiscale standardizzato per abitante non venga modificat
 Queste condizioni sono raggiunte se l’equazione è soddisfatta. Il parametro p è
 stabilito mediante un processo iterativo.
 
-41
+40
 
 613.21
 
-Perequazione finanziaria
+Perequazione finanziaria e compensazione degli oneri. O
 
-4. Versamento per l’anno 2011
+4. Versamento per l’anno 2012
 Cantone
 
 Indice delle
-risorse 2011
+risorse 2012
 
-Perequazione delle risorse 2011 in franchi
+Perequazione delle risorse 2012 in franchi
 orizzontale
 
 verticale
@@ -3155,202 +3079,125 @@ Neuchâtel
 Ginevra
 Giura
 
-127.8
-74.9
-74.1
-57.2
-140.1
-74.0
-124.5
-65.4
-246.1
-68.1
-76.5
-144.7
-98.2
-95.9
-74.1
-80.5
-73.6
-76.9
-84.5
-73.1
-95.4
-120.1
-64.3
-94.1
-146.9
-62.3
+123,0
+74,9
+76,0
+58,9
+149,5
+81,1
+123,2
+66,1
+250,1
+71,5
+79,6
+148,9
+101,5
+99,3
+78,3
+82,3
+76,7
+80,2
+87,3
+76,6
+99,3
+107,6
+67,1
+96,0
+148,8
+63,8
 
 0
-362 026 127
-141 398 956
-31 065 918
+395 514 213
+137 606 461
+30 517 789
 0
-13 260 622
+8 822 925
 0
-24 124 410
+24 855 073
 0
-144 177 764
-83 289 335
+131 441 327
+73 334 329
 0
-1 319 092
-1 423 853
-20 637 248
-3 724 703
-188 465 014
-62 589 124
-97 272 437
-99 023 330
-7 514 521
 0
-195 753 901
-5 899 113
+111 099
+16 992 471
+3 560 076
+169 149 505
+53 982 831
+81 180 878
+86 988 385
+488 126
 0
-49 677 706
+185 084 145
+3 893 427
+0
+49 395 760
 
 0
-496 181 517
-193 796 920
-42 577 960
+577 166 470
+200 806 527
+44 534 036
 0
-18 174 588
+12 875 129
 0
-33 064 150
+36 270 542
 0
-197 605 467
-114 153 718
+191 809 862
+107 015 411
 0
-1 807 906
-1 951 488
-28 284 757
-5 104 960
-258 304 166
-85 782 666
-133 318 515
-135 718 233
-10 299 164
 0
-268 294 082
-8 085 137
+162 125
+24 796 795
+5 195 152
+246 836 698
+78 776 132
+118 465 733
+126 940 518
+712 313
 0
-68 086 686
+270 089 819
+5 681 605
+0
+72 082 305
 
 0
-858 207 644
-335 195 876
-73 643 878
+972 680 683
+338 412 988
+75 051 825
 0
-31 435 211
+21 698 053
 0
-57 188 560
+61 125 615
 0
-341 783 232
-197 443 052
-0
-3 126 999
-3 375 341
-48 922 005
-8 829 664
-446 769 180
-148 371 790
-230 590 952
-234 741 564
-17 813 686
-0
-464 047 983
-13 984 249
-0
-117 764 392
-
-Totale Cantoni
-
-100.0
-
-1 532 643 174
-
-2 100 592 081
-
-3 633 235 256
-
-42
-
-613.21
-
-Perequazione finanziaria e compensazione degli oneri. O
-
-4a. Correzione retroattiva degli errori nei contributi dell’anno 2008 a favore
-dei Cantoni finanziariamente deboli
-(+) Aumento dell’importo a favore dei Cantoni
-(–) Riduzione dell’importo a favore dei Cantoni
-Cantone
-
-Importi 20111
-in fr.
-
-Zurigo
-Berna
-Lucerna
-Uri
-Svitto
-Obvaldo
-Nidvaldo
-Glarona
-Zugo
-Friburgo
-Soletta
-Basilea Città
-Basilea Campagna
-Sciaffusa
-Appenzello Esterno
-Appenzello Interno
-San Gallo
-Grigioni
-Argovia
-Turgovia
-Ticino
-Vaud
-Vallese
-Neuchâtel
-Ginevra
-Giura
-
-0
-–8 375 378
-–3 113 543
-–286 602
-0
-–266 657
-0
-–301 766
-0
-–2 279 880
-–2 194 009
+323 251 188
+180 349 740
 0
 0
-–163 794
-–455 400
-–119 127
-29 078 335
-–1 450 403
-–3 432 043
-–2 175 010
-–536 825
+273 224
+41 789 266
+8 755 229
+415 986 203
+132 758 963
+199 646 611
+213 928 904
+1 200 438
 0
-–2 894 508
-–340 543
+455 173 964
+9 575 033
 0
-–692 846
+121 478 065
 
 Totale Cantoni
-1
 
-0
+100,0
 
-Corrisponde a un terzo della correzione complessiva per il 2008,
-ripartita su 3 anni (2009–2011; 3a tranche)
+1 452 918 820
 
-43
+2 120 217 172
+
+3 573 135 991
+
+41
 
 613.21
 
@@ -3362,7 +3209,7 @@ Allegato 10
 Definizione del concetto di territorio dell’agglomerato principale
 e di base dei dati
 
-44
+42
 
 –
 
@@ -3376,24 +3223,93 @@ La base dei dati è costituita dai dati per ettaro del censimento 2000.
 
 Sono considerati quartieri contigui gli ettari abitati limitrofi.
 
-45
+613.21
 
-32
+Perequazione finanziaria e compensazione degli oneri. O
 
-0.2 %
-9.7 %
-3.5 %
-17.6 %
-16.3 %
-14.9 %
-2.5 %
-6.5 %
-4.1 %
-12.0 %
-0.2 %
-0.0 %
-0.1 %
-0.0 %
+Allegato 1138
+(art. 29 e 30)
+
+Compensazione dell’aggravio geotopografico: indicatori parziali e oneri speciali determinanti 2012
+Cantone
+
+Indicatori parziali
+
+Indici degli oneri
+
+Declività
+Altitudine
+degli del terreno
+insedia- (m. s. l. m.)
+menti
+
+Zurigo
+Berna
+Lucerna
+Uri
+Svitto
+Obvaldo
+Nidvaldo
+Glarona
+Zugo
+Friburgo
+Soletta
+Basilea Città
+Basilea
+Campagna
+Sciaffusa
+38
+
+43
+
+Oneri speciali determinanti
+
+Declività
+Struttura
+Struttura
+Densità Altitudine
+degli
+degli del terreno
+degli demografica
+insedia- (m. s. l. m.) insediamenti
+insediamenti
+(ha per
+menti
+abitante)
+
+Densità
+demografica
+(ha per
+abitante)
+
+Altitudine
+degli
+insediamenti
+
+Declività
+del terreno
+(m. s. l. m.)
+
+Struttura degli
+insediamenti
+
+Densità
+demografica
+(ha per abitante)
+
+0,2 %
+9,7 %
+3,5 %
+17,6 %
+16,3 %
+14,9 %
+2,5 %
+6,5 %
+4,1 %
+12,0 %
+0,2 %
+0,0 %
+0,1 %
 
 511
 869
@@ -3408,120 +3324,90 @@ Sono considerati quartieri contigui gli ettari abitati limitrofi.
 552
 275
 507
-516
 
-Altitudi- Declività
-ne degli
-del
-insedia- terreno
-menti (m.s.l.m.)
+3,2 %
+11,3 %
+11,3 %
+13,7 %
+10,0 %
+13,3 %
+11,5 %
+6,5 %
+5,6 %
+14,2 %
+3,8 %
+0,5 %
+2,3 %
 
-Indicatori parziali
+0,13
+0,61
+0,40
+3,05
+0,63
+1,40
+0,68
+1,78
+0,22
+0,61
+0,31
+0,02
+0,19
 
-3.2 %
-11.3 %
-11.3 %
-13.7 %
-10.0 %
-13.3 %
-11.5 %
-6.5 %
-5.6 %
-14.2 %
-3.8 %
-0.5 %
-2.3 %
-4.1 %
+2,2
+128,6
+46,3
+232,6
+215,0
+197,1
+32,7
+85,3
+54,2
+158,5
+3,2
+0,0
+0,7
 
-Struttura
-dell’insediamento
+60,0
+102,1
+80,8
+183,0
+120,8
+151,5
+118,3
+154,6
+81,3
+89,0
+64,9
+32,3
+59,6
 
-0.13
-0.61
-0.41
-3.06
-0.63
-1.42
-0.68
-1.79
-0.22
-0.62
-0.31
-0.02
-0.19
-0.40
+46,1
+163,6
+164,5
+199,3
+144,6
+193,6
+166,3
+93,7
+80,9
+206,6
+54,6
+7,1
+33,9
 
-2.2
-128.6
-46.3
-232.6
-215.0
-197.1
-32.7
-85.3
-54.2
-158.5
-3.2
-0.0
-0.7
-0.2
-
-60.0
-102.1
-80.8
-183.0
-120.8
-151.5
-118.3
-154.6
-81.3
-89.0
-64.9
-32.3
-59.6
-60.6
-
-Declività
-del
-terreno
-(m.s.l.m.)
-
-Indici degli oneri
-Densità Altitudine
-demografica
-degli
-(ha per insediaabitante
-menti
-
-46.1
-163.6
-164.5
-199.3
-144.6
-193.6
-166.3
-93.7
-80.9
-206.6
-54.6
-7.1
-33.9
-59.5
-
-24.2
-114.7
-75.6
-571.2
-117.9
-265.8
-126.3
-333.2
-40.3
-116.1
-58.6
-3.7
-35.6
-73.9
+24,1
+115,4
+75,5
+574,6
+118,3
+264,1
+127,5
+335,9
+40,6
+115,3
+59,0
+3,7
+35,8
 
 0
 2 664 548
@@ -3533,7 +3419,6 @@ menti
 0
 0
 1 696 208
-0
 0
 0
 0
@@ -3551,38 +3436,6 @@ menti
 0
 0
 0
-0
-
-Declività
-del terreno
-(m.s.l.m.)
-
-Oneri speciali determinanti
-Struttura Densità Altitudine degli
-insediamenti
-dell’inse- demogradiamento
-fica
-(ha per
-abitante)
-
-Nuovo testo giusta il n. I 1 dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5481).
-
-Zurigo
-Berna
-Lucerna
-Uri
-Svitto
-Obvaldo
-Nidvaldo
-Glarona
-Zugo
-Friburgo
-Soletta
-Basilea Città
-Basilea Campagna
-Sciaffusa
-
-Cantone
 
 0
 6 869 182
@@ -3597,49 +3450,175 @@ Cantone
 0
 0
 0
+
+0
+15 003 219
+0
+16 769 991
+2 647 754
+5 748 751
+1 121 835
+9 077 196
+0
+4 179 333
+0
+0
 0
 
+0,0 %
+
+516
+
+4,1 %
+
+0,39
+
+0,2
+
+60,6
+
+59,5
+
+74,4
+
+0
+
+0
+
+0
+
+0
+
+Nuovo testo giusta il n. II dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5823).
+
+613.21
+
+Perequazione finanziaria
+
+Cantone
+
+Indicatori parziali
+
+Indici degli oneri
+
+Declività
+Altitudine
+degli del terreno
+insedia- (m. s. l. m.)
+menti
+
+Appenzello
+Esterno
+Appenzello
+Interno
+San Gallo
+Grigioni
+Argovia
+Turgovia
+Ticino
+Vaud
+Vallese
+Neuchâtel
+Ginevra
+Giura
+Totale Cantoni
+
+44
+
+Oneri speciali determinanti
+
+Declività
 Struttura
-dell’insediamento
+Struttura
+Densità Altitudine
+degli
+degli del terreno
+degli demografica
+insedia- (m. s. l. m.) insediamenti
+insediamenti
+(ha per
+menti
+abitante)
 
-Compensazione dell’aggravio geotopografico: indicatori parziali e oneri speciali determinanti 2011
+Densità
+demografica
+(ha per
+abitante)
 
-Perequazione finanziaria e compensazione degli oneri. O
+Altitudine
+degli
+insediamenti
 
-0
-14 248 695
-0
-16 568 334
-2 572 570
-5 708 328
-1 071 383
-8 947 884
-0
-4 323 446
-0
-0
-0
-0
+Declività
+del terreno
+(m. s. l. m.)
+
+Struttura degli
+insediamenti
 
 Densità
 demografica
 (ha per abitante)
 
-Allegato 1132
-(art. 29 e 30)
-
-613.21
-
-46
-
-851.0
-
-Totale Cantoni
-
-7.6 %
+56,8 %
 
 906
+
+12,7 %
+
+0,46
+
+750,8
+
+106,5
+
+184,7
+
+86,3
+
+19 792 130
+
+155 773
+
+577 061
+
+0
+
+60,5 %
+
 1 005
+
+24,8 %
+
+1,10
+
+798,6
+
+118,1
+
+360,3
+
+207,5
+
+6 174 227
+
+286 071
+
+945 410
+
+1 685 708
+
+4,7 %
+50,1 %
+0,0 %
+0,0 %
+2,9 %
+7,1 %
+33,9 %
+38,1 %
+0,0 %
+14,9 %
+
 790
 1 794
 466
@@ -3651,193 +3630,89 @@ Totale Cantoni
 425
 640
 
-Altitudi- Declività
-ne degli
-del
-insedia- terreno
-menti (m.s.l.m.)
+8,3 %
+14,7 %
+3,7 %
+10,9 %
+5,2 %
+6,9 %
+7,6 %
+6,1 %
+1,8 %
+11,9 %
 
-Indicatori parziali
+0,43
+3,70
+0,23
+0,40
+0,84
+0,46
+1,70
+0,47
+0,06
+1,20
 
-Appenzello Esterno 56.8 %
-Appenzello Interno 60.5 %
-San Gallo
-4.7 %
-Grigioni
-50.1 %
-0.0 %
-Argovia
-Turgovia
-0.0 %
-Ticino
-2.9 %
-Vaud
-7.1 %
-Vallese
-33.9 %
-Neuchâtel
-38.1 %
-Ginevra
-0.0 %
-Giura
-14.9 %
+62,3
+661,7
+0,0
+0,7
+37,9
+93,2
+448,3
+503,6
+0,0
+196,9
 
-Cantone
+92,8
+210,8
+54,8
+59,0
+136,9
+84,6
+188,1
+121,9
+49,9
+75,2
 
-Perequazione finanziaria
+120,4
+213,3
+53,7
+157,6
+75,9
+99,5
+110,6
+88,9
+25,8
+172,7
 
-6.9 %
+80,5
+698,4
+44,1
+76,3
+158,0
+86,3
+320,5
+88,2
+11,8
+225,5
 
-12.7 %
-24.8 %
-8.3 %
-14.7 %
-3.7 %
-10.9 %
-5.2 %
-6.9 %
-7.6 %
-6.1 %
-1.8 %
-11.9 %
-
-Struttura
-dell’insediamento
-
-100.0
-
-798.6
-62.3
-661.7
-0.0
-0.7
-37.9
-93.2
-448.3
-503.6
-0.0
-196.9
-
-1.11
-0.43
-3.73
-0.24
-0.41
-0.85
-0.47
-1.72
-0.47
-0.06
-1.20
-0.54
-
-750.8
-
-0.46
-
-100.0
-
-118.1
-92.8
-210.8
-54.8
-59.0
-136.9
-84.6
-188.1
-121.9
-49.9
-75.2
-
-106.5
-
-Declività
-del
-terreno
-(m.s.l.m.)
-
-Indici degli oneri
-Densità Altitudine
-demografica
-degli
-(ha per insediaabitante
-menti
-
-100.0
-
-360.3
-120.4
-213.3
-53.7
-157.6
-75.9
-99.5
-110.6
-88.9
-25.8
-172.7
-
-184.7
-
-85.4
-6 174 227
 0
-52 635 784
+0
+52 635 784 45 910 756
 0
 0
 0
 0
-32 197 549
-25 842 912
+0 7 085 501
+0
+0
+32 197 549 21 245 932
+25 842 912 1 556 236
+0
 0
 985 667
-
-19 792 130
-
-100.0 145 679 492
-
-207.0
-80.2
-696.0
-44.3
-76.5
-157.7
-87.1
-321.4
-87.6
-11.8
-224.0
-87 529 201
-
-286 071
-0
-45 910 756
-0
-0
-7 085 501
-0
-21 245 932
-1 556 236
-0
 0
 
-155 773
-
-Declività
-del terreno
-(m.s.l.m.)
-
-Oneri speciali determinanti
-Struttura Densità Altitudine degli
-insediamenti
-dell’inse- demogradiamento
-fica
-(ha per
-abitante)
-
-22 490 428
-
-945 410
 766 673
 3 117 676
 0
@@ -3849,59 +3724,67 @@ abitante)
 0
 590 615
 
-577 061
+0
+114 809 622
+0
+0
+19 471 760
+0
+67 779 936
+0
+0
+8 801 817
 
-Struttura
-dell’insediamento
+7,6 %
 
-263 612 300
+851,0
 
-1 663 743
-0
-113 513 564
-0
-0
-19 198 867
-0
-67 137 557
-0
-0
-8 657 928
+6,9 %
 
-0
+0,53
 
-Densità
-demografica
-(ha per abitante)
+100,0
 
-613.21
+100,0
+
+100,0
+
+100,0
+
+145 679 492 87 529 201
+
+22 490 428
+
+267 096 922
 
 613.21
 
 Perequazione finanziaria e compensazione degli oneri. O
 
-Allegato 1233
+Allegato 1239
 (art. 33)
 
-Compensazione dell’aggravio geotopografico: versamenti
-di compensazione 2011
+Compensazione dell’aggravio geotopografico:
+versamenti di compensazione 2012
 Cantone
 
 Importi di compensazione in franchi
-Totale
-
-Struttura
-Densità
-demografica
-dell’insediamento (ha per abitante)
-
-Altitudine
-degli
+Altitudine degli
 insediamenti
 
-Declività
-del terreno
-(m.s.l.m.)
+Declività del
+terreno
+(m. s. l. m.)
+
+Struttura degli
+insediamenti
+
+Densità
+demografica
+(ha per
+abitante)
+
+Totale
 
 Zurigo
 Berna
@@ -3931,162 +3814,162 @@ Ginevra
 Giura
 
 0
-2 148 246
+2 248 582
 0
-654 588
-1 942 046
-378 744
-0
-0
-0
-1 367 538
+685 162
+2 032 751
+396 433
 0
 0
 0
-0
-15 957 066
-4 977 865
-0
-42 436 702
+1 431 410
 0
 0
 0
 0
-25 958 724
-20 835 406
+16 702 356
+5 210 361
 0
-794 677
+44 418 748
+0
+0
+0
+0
+27 171 150
+21 808 543
+0
+831 793
 
 0
-1 354 938
+1 418 222
 0
-5 318 223
-2 028 376
-2 756 830
-512 901
-3 176 859
-0
-0
+5 566 616
+2 123 113
+2 885 590
+536 856
+3 325 237
 0
 0
 0
 0
-209 024
-383 865
-0
-61 605 633
 0
 0
-9 507 724
+218 787
+401 794
 0
-28 508 985
-2 088 245
+64 482 982
+0
+0
+9 951 791
+0
+29 840 525
+2 185 778
 0
 0
 
 0
-17 936 439
-6 697 685
-1 239 132
-1 494 611
-1 058 022
-739 391
+18 774 177
+7 010 506
+1 297 007
+1 564 418
+1 107 438
+773 925
 0
 0
-9 583 529
+10 031 137
 0
 0
 0
 0
-1 506 791
-2 468 603
-2 001 895
-8 140 709
+1 577 167
+2 583 901
+2 095 395
+8 520 928
 0
-3 741 551
-0
-0
-575 263
+3 916 304
 0
 0
-1 542 182
+602 131
+0
+0
+1 614 211
 
 0
-3 174 230
+3 452 782
 0
-3 690 984
-573 100
-1 271 664
-238 676
-1 993 350
+3 859 380
+609 344
+1 322 995
+258 175
+2 088 991
 0
-963 149
-0
-0
+961 815
 0
 0
 0
-370 638
-0
-25 287 799
 0
 0
-4 276 996
+387 942
 0
-14 956 460
+26 421 839
 0
 0
-1 928 756
+4 481 155
+0
+15 598 610
+0
+0
+2 025 616
 
 0
-24 613 853
-6 697 685
-10 902 927
-6 038 132
-5 465 259
-1 490 967
-5 170 209
+25 893 763
+7 010 506
+11 408 164
+6 329 625
+5 712 456
+1 568 956
+5 414 228
 0
-11 914 216
-0
-0
+12 424 362
 0
 0
-17 672 882
-8 200 971
-2 001 895
-137 470 842
 0
-3 741 551
-13 784 720
 0
-69 999 432
-22 923 651
+18 498 310
+8 583 999
+2 095 395
+143 844 497
 0
-4 265 615
+3 916 304
+14 432 946
+0
+73 212 416
+23 994 322
+0
+4 471 620
 
 Totale Cantoni
 
-117 451 602 117 451 602
+122 937 290 122 937 290
 
-58 725 801
+61 468 645
 
-58 725 801
+61 468 645
 
-352 354 807
+368 811 871
 
-33
+39
 
-Nuovo testo giusta il n. I 1 dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5481).
+Nuovo testo giusta il n. II dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5823).
 
-47
+45
 
 613.21
 
 Perequazione finanziaria
 
-Allegato 1334
+Allegato 1340
 (art. 34 e 35)
 
 Oneri speciali determinanti in base alla struttura demografica
@@ -4132,7 +4015,7 @@ ZSA k
 
 Indicatore parziale standardizzato «Povertà» del Cantone k
 
-ZSSk
+ZSS k
 
 Indicatore parziale standardizzato «Struttura di età» del Cantone k
 
@@ -4163,32 +4046,32 @@ Cantone k
 b) Gli indicatori parziali standardizzati sono calcolati come segue:
 ZSA k 
 
-34
+ZSSk 
+40
 
-48
+46
 
 TSA k  TSA
-,
 s TSA
+TSSk  TSS
+s TSS
 
-Aggiornato dal n. I 2 delle O del 19 nov. 2008 (RU 2008 5965), del 18 nov. 2009
-(RU 2009 6207) e del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5481).
+,
+
+,
+
+Aggiornato dal n. III dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5823).
 
 Perequazione finanziaria e compensazione degli oneri. O
 
-ZSSk 
-
-TSS k  TSS
-,
-s TSS
-
-ZSI k 
+ZSIk 
 
 TSI k  TSI
-.
 s TSI
 
 613.21
+
+.
 
 La standardizzazione ha luogo dividendo le divergenze degli indicatori parziali
 rispetto al valore medio svizzero per la divergenza standard.
@@ -4209,19 +4092,20 @@ Ai fini della ponderazione vale pertanto la formula:
 
 
  ZSS 
- x ZSS  ,
+ x ZSS 
 
 ZS  x
   ZSI 
 
 ZSI 
 
-
-
+
 
 μ ZS
 
 x ZS
+
+,
 
 dove
 μLS
@@ -4237,29 +4121,29 @@ xZS
 
 Vettore proprio del valore proprio λZS
 
-e) Fattori di ponderazione per l’anno 2011:
+e) Fattori di ponderazione per l’anno 2012:
 μZSA
 μZSS
 μZSI
 
-0.52
-0.30
-0.41
+0,52
+0,31
+0,41
 
-49
+47
 
 613.21
 
 Perequazione finanziaria
 
-2. Indicatori parziali e oneri speciali determinanti sulla base della struttura
-demografica 2011
+2. Indicatori parziali e oneri speciali determinanti sulla base della
+struttura demografica 2012
 Cantone
 
 Indicatori parziali
 
-Indice
-degli oneri
+Indice degli
+oneri
 
 Coefficiente
 dell’onere
@@ -4267,89 +4151,50 @@ dell’onere
 Oneri speciali
 determinanti
 
-8.3 %
-4.9 %
-5.9 %
-3.2 %
-5.6 %
-5.0 %
-3.6 %
-6.1 %
-8.6 %
-8.5 %
-5.6 %
-10.8 %
-5.6 %
-6.6 %
-3.4 %
-3.1 %
-6.3 %
-5.6 %
-6.3 %
-4.6 %
-5.2 %
-12.7 %
-8.1 %
-8.6 %
-17.4 %
-4.0 %
+8,3 %
+5,0 %
+5,7 %
+3,2 %
+5,5 %
+5,1 %
+3,5 %
+6,2 %
+8,8 %
+8,6 %
+5,5 %
+11,0 %
+5,7 %
 
-0.212
-0.455
-– 0.373
-– 0.800
-– 0.917
-– 0.879
-– 1.275
-– 0.049
-– 0.546
-– 0.200
-– 0.239
-2.397
-– 0.291
-0.585
-– 0.504
-– 1.165
-– 0.338
-– 0.460
-– 0.685
-– 0.738
-1.007
-1.332
-– 0.461
-1.340
-2.531
-0.060
+0,148
+0,453
+–0,423
+–0,808
+–0,924
+–0,903
+–1,287
+–0,081
+–0,470
+–0,301
+–0,170
+2,509
+–0,238
 
-1.487
-1.730
-0.902
-0.475
-0.358
-0.396
-0.000
-1.226
-0.729
-1.075
-1.036
-3.672
-0.984
-1.860
-0.771
-0.110
-0.937
-0.815
-0.590
-0.537
-2.282
-2.607
-0.814
-2.615
-3.806
-1.335
+1,435
+1,740
+0,864
+0,479
+0,363
+0,384
+0,000
+1,206
+0,817
+0,986
+1,117
+3,796
+1,049
 
-282 589
-441 068
+199 992
+441 328
 0
 0
 0
@@ -4359,34 +4204,59 @@ determinanti
 0
 0
 0
-447 460
+471 436
 0
-44 055
-0
-0
-0
-0
-0
-0
-335 078
-916 769
-0
-229 045
-1 129 111
-4 192
 
-7.7 %
+6,0 %
+5,6 %
 
-0.000
+6,5 %
+3,5 %
 
-1.275
+0,412
+–0,439
 
-3 829 368
+1,699
+0,848
+
+31 171
+0
 
 Povertà
 
 Struttura Integrazione
 di età degli stranieri
+
+5,0 %
+6,3 %
+4,2 %
+2,6 %
+2,7 %
+2,4 %
+1,9 %
+4,0 %
+3,6 %
+4,2 %
+4,5 %
+10,1 %
+3,9 %
+
+4,5 %
+5,7 %
+4,3 %
+5,0 %
+3,9 %
+4,3 %
+4,1 %
+5,2 %
+3,6 %
+3,7 %
+4,9 %
+7,0 %
+5,0 %
+
+4,6 %
+3,2 %
 
 Zurigo
 Berna
@@ -4400,10 +4270,13 @@ Zugo
 Friburgo
 Soletta
 Basilea Città
-Basilea Campagna
+Basilea
+Campagna
 Sciaffusa
-Appenzello Esterno
-Appenzello Interno
+Appenzello
+Esterno
+Appenzello
+Interno
 San Gallo
 Grigioni
 Argovia
@@ -4415,79 +4288,112 @@ Neuchâtel
 Ginevra
 Giura
 
-5.1 %
-6.3 %
-4.3 %
-2.4 %
-2.7 %
-2.5 %
-1.9 %
-4.0 %
-3.2 %
-4.5 %
-4.1 %
-9.3 %
-3.8 %
-5.3 %
-3.1 %
-2.0 %
-3.9 %
-2.9 %
-3.3 %
-2.9 %
-8.5 %
-7.5 %
-2.5 %
-8.0 %
-10.5 %
-5.5 %
+2,2 %
 
-4.5 %
-5.6 %
-4.3 %
-5.1 %
-3.8 %
-4.2 %
-4.0 %
-5.2 %
-3.5 %
-3.7 %
-4.8 %
-7.0 %
-4.8 %
-5.9 %
-5.5 %
-4.4 %
-4.4 %
-4.9 %
-3.9 %
-4.5 %
-5.7 %
-4.5 %
-4.3 %
-5.7 %
-4.4 %
-5.3 %
+4,5 %
+
+3,0 %
+
+–1,125
+
+0,162
+
+0
+
+4,0 %
+2,7 %
+3,3 %
+3,0 %
+8,5 %
+7,7 %
+2,8 %
+9,0 %
+10,4 %
+5,5 %
+
+4,5 %
+4,9 %
+4,0 %
+4,6 %
+5,8 %
+4,6 %
+4,4 %
+5,8 %
+4,4 %
+5,4 %
+
+6,2 %
+5,8 %
+6,3 %
+4,6 %
+5,1 %
+13,0 %
+8,4 %
+8,5 %
+18,0 %
+4,1 %
+
+–0,355
+–0,496
+–0,688
+–0,705
+0,973
+1,309
+–0,377
+1,482
+2,437
+0,067
+
+0,932
+0,791
+0,599
+0,582
+2,260
+2,596
+0,910
+2,769
+3,724
+1,354
+
+0
+0
+0
+0
+326 656
+918 298
+0
+254 381
+1 104 673
+4 699
 
 Totale Cantoni
 
-4.6 %
+4,7 %
 
-4.7 %
+4,8 %
 
-50
+6,7 %
+
+0,000
+
+1,287
+
+3 752 633
+
+48
 
 613.21
 
 Perequazione finanziaria e compensazione degli oneri. O
 
-Allegato 1435
+Allegato 1441
 (art. 37)
 
 Oneri speciali determinanti delle città polo
 1. Calcolo dell’indice di aggravio dei Comuni
 
 a) Variabili e parametri:
+
 TFG g
 
 Indicatore parziale «Grandezza del Comune» del Comune g
@@ -4496,7 +4402,7 @@ TFSg
 
 Indicatore parziale «Densità dell’insediamento» del Comune g
 
-TFB g
+TFBg
 
 Indicatore parziale «Tasso di occupazione» del Comune g
 
@@ -4525,7 +4431,7 @@ s TSB
 Deviazione standard degli indicatori parziali «Tasso di occupazione» dei
 Comuni
 
-ZFG g
+ZFGg
 
 Indicatore parziale standardizzato «Grandezza del Comune» del Comune g
 
@@ -4549,7 +4455,7 @@ Fattore di ponderazione per l’indicatore parziale «Densità dell’insediamen
  ZFB
 LFg
 
-35
+41
 
 Deviazione standard degli indicatori parziali «Grandezza del Comune» dei
 Comuni
@@ -4557,10 +4463,9 @@ Comuni
 Fattore di ponderazione per l’indicatore parziale «Tasso di occupazione»
 Indice di aggravio degli oneri speciali delle città polo del Comune g
 
-Aggiornato dal n. I 2 delle O del 19 nov. 2008 (RU 2008 5965), del 18 nov. 2009
-(RU 2009 6207) e del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5481).
+Aggiornato dal n. III dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5823).
 
-51
+49
 
 613.21
 
@@ -4568,65 +4473,70 @@ Perequazione finanziaria
 
 b) Gli indicatori parziali standardizzati sono calcolati come segue:
 
-ZFG g 
-
-TFG k  TFG
-,
-s TFG
+ZFGg 
 
 ZFSg 
 
-TFSk  TFS
-,
-s TFS
-
 ZFBg 
 
+TFG k  TFG
+s TFG
+TFSk  TFS
+s TFS
 TFBk  TFB
-.
 s TFB
+
+,
+
+,
+
+.
 
 La standardizzazione ha luogo dividendo le divergenze degli indicatori parziali
 rispetto al valore medio svizzero per la divergenza standard.
 c) L’indice di aggravio degli oneri speciali delle città polo di un Comune è calcolato
 come segue:
-LFg   ZFG  ZFG g   ZFS  ZFSg   ZFB  ZFBg
+
+LFg   ZFG  ZFGg   ZFS  ZFSg   ZFB  ZFBg
 d) Le ponderazioni sono calcolate con l’ausilio di un’analisi delle componenti principali. Ai fini della ponderazione vale pertanto la formula:
  x ZFG 
  ZFG 
-
 
 
 
+
 1
 
 
 
 
-  x ZFS  ,
-  ZFS  
-
-ZF 
-
-
+
+
+
+x
+ ZFS 
+ ZFS 
+ ZF 
 
+
+
 
 x
 
 
-ZFB
-ZFB
-
-
-
-
-
+ZFB
+ZFB
 
-
+
+
+
+
 
 μ ZF
 
 x ZF
+
+,
 
 dove
 μZF
@@ -4642,20 +4552,20 @@ xZF
 
 Vettore proprio del valore proprio λZF
 
-e) Fattori di ponderazione per l’anno 2011:
+e) Fattori di ponderazione per l’anno 2012:
 μZFG
 μZFS
 μZFB
 
-52
+50
 
-0.45
-0.48
-0.35
-
-Perequazione finanziaria e compensazione degli oneri. O
+0,45
+0,48
+0,35
 
 613.21
+
+Perequazione finanziaria e compensazione degli oneri. O
 
 2. Calcolo dell’indice di aggravio dei Cantoni
 
@@ -4698,32 +4608,12 @@ g , k 1
 
 ek
 
-53
-
-613.21
-
-Perequazione finanziaria
-
-3. Indicatori parziali e oneri speciali determinanti delle città polo 2011
+3. Indicatori parziali e oneri speciali determinanti delle città polo 2012
 Cantone
 
 Valori medi degli indicatori parziali dei Comuni
 Grandezza
-Tasso di
-del occupazione
-Comune
-
-Densità
-dell’insediamento
-
-Indice
-degli oneri
-
-Coefficiente
-dell’onere
-
-Oneri speciali
-determinanti
+del Comune
 
 Zurigo
 Berna
@@ -4737,10 +4627,156 @@ Zugo
 Friburgo
 Soletta
 Basilea Città
-Basilea Campagna
+Basilea
+Campagna
 Sciaffusa
-Appenzello Esterno
-Appenzello Interno
+Appenzello
+Esterno
+
+Tasso di
+Densità
+occupazione dell’insedia
+mento
+
+Indice degli
+oneri
+
+Coefficiente
+dell’onere
+
+Oneri speciali
+determinanti
+
+115 077
+25 522
+22 992
+4 205
+9 037
+6 049
+4 671
+2 930
+15 244
+7 948
+5 904
+149 212
+9 576
+
+59,1 %
+51,9 %
+48,7 %
+41,9 %
+41,4 %
+47,2 %
+44,4 %
+46,6 %
+73,2 %
+39,5 %
+46,5 %
+84,7 %
+45,6 %
+
+35,8
+17,2
+16,9
+5,0
+8,8
+1,5
+6,5
+2,5
+15,5
+13,9
+13,0
+128,5
+20,4
+
+6,488
+1,790
+1,624
+0,219
+0,577
+0,222
+0,336
+0,121
+1,587
+0,725
+0,702
+12,295
+1,161
+
+6,437
+1,739
+1,573
+0,168
+0,526
+0,171
+0,285
+0,070
+1,536
+0,674
+0,651
+12,244
+1,110
+
+6 333 893
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+1 971 852
+0
+
+18 084
+6 511
+
+50,2 %
+39,8 %
+
+10,1
+5,6
+
+1,142
+0,310
+
+1,091
+0,259
+
+0
+0
+
+51
+
+613.21
+
+Perequazione finanziaria
+
+Cantone
+
+Valori medi degli indicatori parziali dei Comuni
+Grandezza
+del Comune
+
+Tasso di
+Densità
+occupazione dell’insedia
+mento
+
+Indice degli
+oneri
+
+Coefficiente
+dell’onere
+
+Oneri speciali
+determinanti
+
+Appenzello
+Interno
 San Gallo
 Grigioni
 Argovia
@@ -4752,200 +4788,116 @@ Neuchâtel
 Ginevra
 Giura
 
-114 326
-25 380
-17 413
-4 174
-9 018
-5 970
-4 668
-2 898
-15 205
-7 836
-5 884
-148 002
-9 531
-18 189
-6 515
-3 539
-18 061
-8 112
-5 965
-7 605
-12 860
-28 249
-8 277
-17 091
-84 219
-3 632
+3 567
 
-60.0 %
-52.2 %
-49.2 %
-42.1 %
-41.7 %
-48.0 %
-44.4 %
-46.7 %
-73.5 %
-40.2 %
-46.7 %
-85.3 %
-45.9 %
-50.4 %
-39.8 %
-39.3 %
-51.4 %
-50.0 %
-46.2 %
-43.9 %
-53.5 %
-47.3 %
-43.0 %
-51.6 %
-61.7 %
-48.1 %
+38,9 %
 
-35.6
-17.2
-19.6
-5.0
-8.8
-1.5
-6.5
-2.4
-15.5
-13.8
-13.0
-127.9
-20.3
-10.1
-5.6
-2.8
-15.0
-5.5
-12.1
-9.8
-16.6
-27.4
-6.4
-12.9
-117.3
-3.5
+2,8
 
-6.552
-1.805
-1.525
-0.219
-0.585
-0.228
-0.337
-0.118
-1.591
-0.732
-0.703
-12.369
-1.168
-1.161
-0.312
-0.054
-1.381
-0.519
-0.661
-0.598
-1.259
-2.302
-0.470
-1.253
-8.824
-0.214
+0,051
 
-6.498
-1.751
-1.471
-0.165
-0.531
-0.174
-0.283
-0.064
-1.537
-0.678
-0.649
-12.315
-1.114
-1.107
-0.258
-0.000
-1.327
-0.465
-0.607
-0.544
-1.205
-2.248
-0.416
-1.199
-8.770
-0.160
+0,000
 
-6 325 942
+0
+
+18 215
+8 272
+6 289
+7 737
+13 254
+29 194
+8 391
+17 170
+85 402
+3 672
+
+51,0 %
+49,6 %
+45,6 %
+43,3 %
+53,0 %
+46,4 %
+42,4 %
+51,4 %
+60,7 %
+47,9 %
+
+15,0
+5,5
+12,0
+9,9
+16,7
+27,7
+6,5
+12,9
+118,2
+3,5
+
+1,374
+0,522
+0,660
+0,598
+1,265
+2,319
+0,465
+1,244
+8,806
+0,216
+
+1,323
+0,471
+0,609
+0,547
+1,214
+2,268
+0,414
+1,193
+8,755
+0,165
+
 0
 0
 0
 0
 0
+363 579
 0
 0
-0
-0
-0
-1 971 931
-0
-0
-0
-0
-0
-0
-0
-0
-0
-341 793
-0
-0
-3 131 046
+3 175 433
 0
 
 Totale Cantoni
 
-39 599
+40 332
 
-52.2 %
+51,6 %
 
-27.4
+27,5
 
-1.805
+1,801
 
-1.751
+1,750
 
-11 770 713
+11 844 757
 
-54
+52
 
 613.21
 
 Perequazione finanziaria e compensazione degli oneri. O
 
-Allegato 1536
+Allegato 1542
 (art. 40)
 
 Compensazione dell’aggravio sociodemografico:
-versamenti di compensazione 2011
+versamenti di compensazione 2012
 Cantone
 
 Oneri speciali dovuti alla
 struttura demografica
 
-Oneri speciali delle
-città polo
+Oneri speciali
+delle città polo
 
 Totale
 
@@ -4976,8 +4928,8 @@ Neuchâtel
 Ginevra
 Giura
 
-17 334 755
-27 056 258
+13 103 584
+28 916 086
 0
 0
 0
@@ -4987,23 +4939,23 @@ Giura
 0
 0
 0
-27 448 338
+30 888 754
 0
-2 702 456
-0
-0
+2 042 321
 0
 0
 0
 0
-20 554 538
-56 236 942
 0
-14 050 189
-69 262 581
-257 148
+0
+21 402 654
+60 167 365
+0
+16 667 175
+72 378 763
+307 880
 
-63 122 095
+65 739 773
 0
 0
 0
@@ -5014,7 +4966,7 @@ Giura
 0
 0
 0
-19 676 504
+20 465 947
 0
 0
 0
@@ -5024,14 +4976,14 @@ Giura
 0
 0
 0
-3 410 511
+3 773 607
 0
 0
-31 242 493
+32 957 964
 0
 
-80 456 850
-27 056 258
+78 843 357
+28 916 086
 0
 0
 0
@@ -5041,46 +4993,46 @@ Giura
 0
 0
 0
-47 124 841
+51 354 701
 0
-2 702 456
-0
-0
+2 042 321
 0
 0
 0
 0
-20 554 538
-59 647 452
 0
-14 050 189
-100 505 074
-257 148
+0
+21 402 654
+63 940 972
+0
+16 667 175
+105 336 727
+307 880
 
 Totale Cantoni
 
-234 903 205
+245 874 581
 
-117 451 602
+122 937 290
 
-352 354 807
+368 811 871
 
-36
+42
 
-Nuovo testo giusta il n. I 1 dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5481).
+Nuovo testo giusta il n. II dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5823).
 
-55
+53
 
 613.21
 
 Perequazione finanziaria
 
-Allegato 16
+Allegato 1643
 (art. 42)
 
-Stima del potenziale delle risorse in caso di dati mancanti
-o non ulteriormente sfruttabili
+Stima del potenziale delle risorse in caso di dati mancanti o
+non ulteriormente sfruttabili
 In caso di dati mancanti o non ulteriormente sfruttabili le componenti del potenziale
 delle risorse vengono stimate. Per determinare i coefficienti delle equazioni di stima
 vengono effettuate analisi di regressione con i dati dei Cantoni che li forniscono
@@ -5130,8 +5082,8 @@ k ,T
 Ponderazione del reddito lordo dei frontalieri dello Stato limitrofo X del
 Cantone k nell’anno di calcolo T secondo l’allegato 3
 
-BQX
-k,T
+BQ X
+k ,T
 
 Reddito lordo dei frontalieri dello Stato limitrofo X del Cantone k
 nell’anno di calcolo T secondo l’allegato 3
@@ -5150,36 +5102,37 @@ tvk,T
 Onere medio dell’imposta sulla sostanza del Cantone k nell’anno
 di calcolo T
 
+43
+
+54
+
+Aggiornato dal n. III dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5823).
+
+Perequazione finanziaria e compensazione degli oneri. O
+
+613.21
+
 GKk,T
 
 Somma degli utili tassati integralmente delle persone giuridiche per
 abitante del Cantone k nell’anno di calcolo T
 
-56
-
-Perequazione finanziaria e compensazione degli oneri. O
-
 EJPk,T
-
-613.21
 
 Reddito dell’imposta sull’utile per abitante del Cantone k nell’anno di
 calcolo T
 
 GDBk,T Utili secondo l’imposta federale diretta (dopo deduzione della
 partecipazione) per abitante del Cantone k nell’anno di calcolo T
- Tv
+g
 
-Fattore beta del tipo di società v (società holding, di domicilio o mista)
-nell’anno di calcolo T secondo l’allegato 6
+βT
 
-EX kv ,T
+Fattore beta del tipo di società «società mista» nell’anno di calcolo T
+secondo l’allegato 6
 
-Utili dall’estero del tipo di società v (società holding, di domicilio o mista)
-del Cantone k nell’anno di calcolo T secondo l’allegato 6
-
-WGDBt Tasso di crescita degli utili secondo l’imposta federale diretta di tutta la
-Svizzera nell’anno t
+WGDBt Tasso di crescita degli utili secondo l’imposta federale diretta di tutta
+la Svizzera nell’anno t
 2. Parametri da stimare
 
 a
@@ -5199,7 +5152,7 @@ uk,t
 
 Residui (errori di stima)
 
-57
+55
 
 613.21
 
@@ -5243,6 +5196,7 @@ con
 
 REVk ,T 
 REB k ,T 
+
  k ,T 
 
 EA k ,T  EK k ,T
@@ -5254,7 +5208,7 @@ ECH k ,T  EN k ,T
 
 X
 k ,T
-X  A ,D ,F,I
+X  A , D , F, I
 
 
 
@@ -5266,14 +5220,14 @@ k ,T
 X
 k ,T
 
-X  A ,D , F,I
+X  A , D , F, I
 
 
 
 IME k ,T  ME k ,T 1
 3
 
-Sostanza determi- RVk ,T  a  b  SKVk ,T  c  WAI k ,T  u k ,T
+Sostanza determi- RVk ,T  a  b  SKVk ,T  c  WAIk ,T  u k ,T
 nante delle
 persone fisiche
 con SKVk ,T  EVk ,T tv k ,T
@@ -5282,64 +5236,50 @@ con SKVk ,T  EVk ,T tv k ,T
 
 
 
-WAI k ,T  ME k ,T  tv k ,T 1
+WAIk ,T  ME k ,T  tv k ,T 1
 4
 
-Utile determinante Passo 1:
+Utili
+determinanti
 delle persone
-GK k ,T  a  b  EJPk ,T  c  TPk ,T 0.5  u k ,T
 giuridiche
+
+Passo 1:
 
 
 
-con
-
 
 
-TPk ,T  EJPk ,T GDB k ,T
+GK k ,T  a  b  EJPk ,T  c  TPk ,T 0.5  uk ,T
+con
+
+TPk ,T  EJPk ,T GDBk ,T
 
 Passo 2:
 
 
 
-MJ k ,T  GK k ,T  k ,T  GDB k ,T  GK k ,T
-
+g
+MJ k ,T  GK k ,T  T  GDBk ,T  GK k ,T
 5
 
-58
+56
 
 Utile secondo
 l’imposta
 federale diretta
 
-con
+
 
-k ,T 
+
 
 
 
 
 
- EX     EX
-v
-k ,T
-
-v h ,d ,g
-
-v
-T
-
-
-v
-k ,T
-
-vh ,d ,g
-
-
-
 
 
-log GDB k ,t  a  b  log GDB k ,t 1  c  WGDB t  v k  u k ,t
+log GDB k ,t  a  b  log GDB k ,t 1  c  WGDBt  v k  u k ,t
 
 per
 
@@ -5357,8 +5297,8 @@ Criteri e ordini di grandezza per la valutazione dell’efficacia
 
 –
 
-37
-38
+44
+45
 
 Rapporto tra i trasferimenti a destinazione vincolata e i trasferimenti a destinazione libera dalla Confederazione ai Cantoni
 
@@ -5413,7 +5353,7 @@ Comuni nel raffronto nazionale e internazionale
 
 –
 
-Agevolazioni fiscali in virtù della legge federale del 6 ottobre 199537 in favore delle zone di rilancio economico («Lex Bonny»)
+Agevolazioni fiscali in virtù della legge federale del 6 ottobre 199544 in favore delle zone di rilancio economico («Lex Bonny»)
 
 –
 
@@ -5426,7 +5366,7 @@ internazionale
 
 –
 
-Numero di società di gestione secondo l’articolo 28 capoversi 3 e 4 LAID38
+Numero di società di gestione secondo l’articolo 28 capoversi 3 e 4 LAID45
 
 –
 
@@ -5441,11 +5381,11 @@ Ripercussioni di importanti decisioni di politica fiscale su altri Cantoni
 Vedi ora la LF del 6 ott. 2006 sulla politica regionale (RS 901.0).
 RS 642.14
 
-59
+57
 
 613.21
 
-60
+58
 
 Perequazione finanziaria
 
@@ -5462,7 +5402,7 @@ degli oneri e percentuale di indennizzo dello spillover
 
 Perequazione finanziaria e compensazione degli oneri. O
 
-Allegato 1839
+Allegato 1846
 (art. 56)
 
 Compensazione dei casi di rigore
@@ -5485,13 +5425,10 @@ Gettito fiscale standardizzato del Cantone k nell’anno 2004
 
 SSE 05
 k
+04
+RI k
 
 Gettito fiscale standardizzato del Cantone k nell’anno 2005
-
-RI 04
-k
-
-Indice delle risorse del Cantone k nell’anno 2004
 
 RI 05
 k
@@ -5520,9 +5457,12 @@ HAk
 Contributo iniziale a titolo di compensazione dei casi di rigore per
 il Cantone k
 
+Indice delle risorse del Cantone k nell’anno 2004
+
 2. Valore limite per la compensazione dei casi di rigore
 
 Il valore limite per la compensazione dei casi di rigore à calcolato come segue:
+
 gw k   
 
 RI  100 RI  100
@@ -5540,12 +5480,11 @@ e 2005. I valori negativi significano uno sgravio, i valori positivi un aggravio
 formula risulta che il valore limite per un Cantone in media finanziariamente debole
 è negativo, vale a dire che si persegue uno sgravio.
 
-39
+46
 
-Aggiornato dal n. I 2 delle O del 19 nov. 2008 (RU 2008 5965), del 18 nov. 2009
-(RU 2009 6207) e del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5481).
+Aggiornato dal n. III dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5823).
 
-61
+59
 
 613.21
 
@@ -5588,9 +5527,11 @@ k  RI k
 2
 
 nesk ≤ gwk
-nesk > gwk
 
 HAk = 0
+
+nesk > gwk
+
 HA k  nes k  gw k 
 
 05
@@ -5601,19 +5542,21 @@ k  SSE k
 Condizione 1: Se l’indice medio delle risorse negli anni 2004 e 2005 è superiore alla
 media svizzera,
 05
-RI 04
+RI04
 k  RI k
- 100 ,
+ 100
 2
+,
 
 il Cantone non riceve una compensazione dei casi di rigore.
 Condizione 2: Se l’indice medio delle risorse negli anni 2004 e 2005 è inferiore alla
 media svizzera,
 05
-RI 04
+RI04
 k  RI k
- 100 ,
+ 100
 2
+,
 
 occorre distinguere tra due casi:
 Caso 2a: Se il risultato netto del bilancio globale in percento del gettito fiscale
@@ -5624,14 +5567,15 @@ standardizzato è superiore al valore limite (vale a dire che lo sgravio netto �
 allo sgravio perseguito o che il Cantone presenta un aggravio netto), il Cantone
 riceve una compensazione dei casi di rigore pari alla differenza tra il risultato netto e
 
-62
-
-Perequazione finanziaria e compensazione degli oneri. O
+60
 
 613.21
 
+Perequazione finanziaria e compensazione degli oneri. O
+
 il valore limite, moltiplicato per il suo gettito fiscale standardizzato medio negli anni
 2004 e 2005:
+
 HA k  nes k  gw k 
 
 05
@@ -5655,14 +5599,14 @@ h
 
 05
 05
- SSE 04
 
+ SSE 04
 RI 04
 z  100  RI z  100
 z  SSE z
-H.
-
+H
 nes z   
+
 2
 2
 
@@ -5671,12 +5615,15 @@ z 1 
 
 
 
+.
+
 Con z si definiscono i Cantoni finanziariamente deboli che hanno diritto alla compensazione dei casi di rigore, vale a dire tutti i Cantoni k, per i quali il risultato netto
 in percento del gettito fiscale standardizzato presenta un valore superiore al valore
 limite:
+
 nes k   
 
-RI  100 RI  100 .
+RI  100 RI  100
 04
 k
 
@@ -5685,9 +5632,11 @@ k
 
 2
 
+.
+
 Il fattore  e i Cantoni z sono stabiliti con un processo iterativo.
 
-63
+61
 
 613.21
 
@@ -5701,13 +5650,13 @@ Indice
 Valore limite Risultato netto Differenza tra
 medio delleper la riscossione
 del bilancio il risultato netto
-del bilancio
 risorse della compen- globale 2004/05
-globale e il
+del bilancio
 2004/05 sazione dei casi (in percento del
+globale e il
 di rigore
-valore limite
 gettito fiscale
+valore limite
 (in percento del standardizzato) (in percento del
 gettito fiscale
 gettito fiscale
@@ -5772,7 +5721,7 @@ Totale Cantoni
 
 100.0
 
-64
+62
 
 0.0 %
 -1.9 %
@@ -5891,15 +5840,18 @@ in franchi
 
 Perequazione finanziaria e compensazione degli oneri. O
 
-7. Contributi per l’anno 2011: appuramento del diritto sulla base dell’indice
-delle risorse 2011
-+ = Aggravio; – = Sgravio dei Cantoni
+7. Contributi per l’anno 2012: appuramento del diritto sulla base dell’indice
+delle risorse 2012
++ = Aggravio;
+
+– = Sgravio dei Cantoni
+
 Cantone
 
 Indice delle
-risorse 2011
+risorse 2012
 
-Compensazione dei casi di rigore appurata 2011
+Compensazione dei casi di rigore appurata 2012
 Versamento
 
 Contributo
@@ -5933,32 +5885,32 @@ Neuchâtel
 Ginevra
 Giura
 
-127.8
-74.9
-74.1
-57.2
-140.1
-74.0
-124.5
-65.4
-246.1
-68.1
-76.5
-144.7
-98.2
-95.9
-74.1
-80.5
-73.6
-76.9
-84.5
-73.1
-95.4
-120.1
-64.3
-94.1
-146.9
-62.3
+123,0
+74,9
+76,0
+58,9
+149,5
+81,1
+123,2
+66,1
+250,1
+71.5
+79,6
+148,9
+101,5
+99,3
+78,3
+82,3
+76,7
+80,2
+87,3
+76,6
+99,3
+107,6
+67,1
+96,0
+148,8
+63,8
 
 0
 –52 134 660
@@ -6043,7 +5995,7 @@ Giura
 
 Totale Cantoni
 
-100.0
+100,0
 
 –365 577 642
 
@@ -6051,13 +6003,13 @@ Totale Cantoni
 
 –243 718 428
 
-In virtù delle basi legali (art. 19 cpv. 6 LPFC), nel 2011 il numero dei Cantoni aventi diritto
+In virtù delle basi legali (art. 19 cpv. 6 LPFC), nel 2012 il numero dei Cantoni aventi diritto
 rimane invariato.
 
-65
+63
 
 613.21
 
-66
+64
 
 Perequazione finanziaria
