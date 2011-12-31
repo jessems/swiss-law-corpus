@@ -3,23 +3,50 @@ jurisdiction: "BL"
 number: "106.11"
 title: "Verordnung über das Amtsblatt"
 lang: "de"
-version: "2001-05-01"
-source: "https://www.lexfind.ch/tolv/15671/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/15672/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3676"
 format: "pdf"
 ---
 
+Erlasstitel
+
+Verordnung
+über das Amtsblatt
+
 1
+
+SGS-Nr.
 
 106.11
 
+GS-Nr.
+
+27.607
+
 Verordnung
 über das Amtsblatt1
+
+Erlass-Datum
+
+25. November 1980
+
+In Kraft seit
+
+1. Januar 1981
+
+Inkrafttreten der
+letzten Änderung
+
+1. Januar 2012
+
+106.11
+
 Vom 25. November 1980
 
 GS 27.607
-
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 22 der Staatsverfassung2, beschliesst:
+> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
+Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 22 der Staatsverfassung 2 , beschliesst:
 §1
 1
 Mit der Herausgabe und Administration (Rechnungstellung, Versand usw.) "des
@@ -45,7 +72,7 @@ Dienststellen, Ämter, Behörden, Mitglieder von Behörden, Schulen, Spitäler,
 § 37
 1
 Der Zeilenpreis für folgende Publikationen beträgt 3 Fr., pro Publikation aber
-mindestens 10 Fr.:
+mindestens 12 Fr.:8
 
 1
 2
@@ -54,6 +81,7 @@ mindestens 10 Fr.:
 5
 6
 7
+8
 
 Fassung vom 1. November 1994 (GS 31.806), in Kraft seit 1. Januar 1995.
 Aufgehoben. Heute: Kantonsverfassung vom 17. Mai 1984 (GS 29.276, SGS 100)
@@ -62,8 +90,9 @@ Eingefügt am 9. Dezember 1986 (GS 29.364), in Kraft seit 1. Januar 1987.
 Fassung vom 1. November 1994 (GS 31.806), in Kraft seit 1. Januar 1995.
 Ergänzung vom 29. Februar 2000 (GS 33.1163), rückwirkend in Kraft seit 1. Januar 2000.
 Fassung vom 3. April 2001 (GS 34.68), in Kraft seit 1. Mai 2001.
+Fassung vom 6. Dezember 2011 (GS 37.722), in Kraft seit 1. Januar 2012.
 
-67 - 1.9.2001
+88 - 1.1.2012
 
 2
 
@@ -84,57 +113,60 @@ Stellenausschreibungen;
 Gerichtliche Publikationen, ausgenommen der in Absatz 2 Buchstabe b
 genannten Vorladungen, Verbotsbewilligungen und Konkurseröffnungen
 bevorstehend;
-g. Betreibungs- und Konkursämter.
+Betreibungs- und Konkursämter.
+
+g.
+
+3
+
+106.11
+
+§6
+Es werden aufgehoben:
+a. die Regierungsratsverordnung vom 2. November 1976 1 über die Abonnements- und Publikationspreise für das Amtsblatt,
+b. der Regierungsratsbeschluss Nr. 3355 vom 15. Oktober 1974 2 betreffend
+Verwaltungsbeiträge an die Kosten des Amtsblattes.
+§7
+Diese Verordnung tritt am 1. Januar 1981 in Kraft.
+
 2
+
 Die Pauschale für folgende Publikationen beträgt:
 a. Pro Planauflage 35 Fr.
 b. Gerichtliche Publikationen:
 – für eine Vorladung 20 Fr.
 – für eine Verbotsbewilligung 30 Fr.
 – für eine Konkurseröffnung bevorstehend 20 Fr.
-c. Pro Submission 90 Fr.
+c.1 Pro Submission 90 Fr. bzw. Zeilenpreis
 d. Pro Erbenaufruf oder Erbschaftsausschlagung 25 Fr.
 3
-Für dreimalige Publikation eines Rechnungsrufes oder einer Testamentsanzeige
-wird eine Pauschale von 65 Fr. erhoben.
 
+Für dreimalige Publikation der übrigen erbschaftsamtlichen Publikationen wird
+eine Pauschale von 65 Fr. erhoben.2
 §4
 Die Publikationspreise sind zu entrichten für:
 a. die Veröffentlichung von Vorladungen, Urteilen, Bevormundungen, Verschollenerklärungen, Namensänderungen, Versteigerungen, Konzessionsgesuchen usw. durch die Zentral- und Bezirksverwaltung sowie die richterlichen Behörden,
 b. die Bekanntmachungen der Gemeinden,
 c. die Bekanntmachungen ausserkantonaler Amtsstellen und öffentlich-rechtlicher Anstalten,
 d. alle anderen amtlichen und halbamtlichen Publikationen.
-§ 51
-Die Verwaltungsbeiträge betragen für Veröffentlichungen:
-a. der Grundbucheintragungen durch die Bezirksschreibereien 120 Fr. pro
-Seite,
-b. die Handelsregistereintragungen durch das Handelsregisteramt 120 Fr. pro
-Seite,
-c. der Baugesuche durch das Bauinspektorat 10 Fr. pro Gesuch.
-1
-
-Fassung vom 3. April 2001 (GS 34.68), in Kraft seit 1. Mai 2001.
-
-3
-
-106.11
-
-§ 5a1
-Die Preise gemäss § 2 verstehen sich inkl. Mehrwertsteuer.
-§6
-Es werden aufgehoben:
-a. die Regierungsratsverordnung vom 2. November 19762 über die Abonnements- und Publikationspreise für das Amtsblatt,
-b. der Regierungsratsbeschluss Nr. 3355 vom 15. Oktober 19743 betreffend
-Verwaltungsbeiträge an die Kosten des Amtsblattes.
-§7
-Diese Verordnung tritt am 1. Januar 1981 in Kraft.
+§ 53
+§ 5a4
+Die Preise gemäss §§ 2 und 3 verstehen sich inklusive Mehrwertsteuer.
 
 1
 2
 3
+4
 
-Fassung vom 3. April 2001 (GS 34.68), in Kraft seit 1. Mai 2001.
+Fassung vom 6. Dezember 2011 (GS 37.722), in Kraft seit 1. Januar 2012.
+Fassung vom 6. Dezember 2011 (GS 37.722), in Kraft seit 1. Januar 2012.
+Aufgehoben am 6. Dezember 2011 (GS 37.722), mit Wirkung ab 1. Januar 2012.
+Fassung vom 6. Dezember 2011 (GS 37.722), in Kraft seit 1. Januar 2012.
+
+1
+2
+
 GS 26.207, 226
 Nicht publiziert.
 
-67 - 1.9.2001
+88 - 1.1.2012
