@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2011-03-01"
-source: "https://www.lexfind.ch/tolv/169773/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/169774/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -119,7 +119,7 @@ b) le secrétariat général, qui comprend :
 7° le service cantonal de la culture,
 8° le service Le Point,
 9° le service de l'enseignement privé,
-10° la coordination du sport;
+10° le service cantonal du sport; (10)
 c) la direction générale de l'office de la jeunesse, qui comprend :
 1° le service de protection des mineurs,
 2° le service de santé de la jeunesse,
@@ -213,8 +213,8 @@ a) les Services industriels de Genève (SIG);
 b) (1)
 c) (1)
 d) les offices de l'état civil;
-e) l'état-major civil cantonal de la défense;
 
+e) l'état-major civil cantonal de la défense;
 f) le centre d'accueil pour la Genève internationale;
 g) le Club suisse de la presse;
 h) les corps de musique d'Elite et de Landwehr;
@@ -233,9 +233,9 @@ a) le secrétariat général, qui comprend :
 5° la gestion des risques et le contrôle interne; (6)
 b) l'office de l'urbanisme, qui comprend :
 1° la direction de la planification directrice cantonale et régionale,
-2° la direction de la planification directrice localisée et mise en œuvre des grands projets,
+2° la direction des grands projets, (12)
 3° la direction des plans d'affectation et requêtes,
-4° la direction du projet Praille – Acacias – Vernets (PAV),
+4° la direction des missions opérationnelles, (12)
 5° la direction des autorisations de construire; (6)
 c) l’office du logement, qui comprend :
 1° le service immobilier,
@@ -287,11 +287,9 @@ c) la direction générale de l'agriculture, qui comprend :
 2° le service de la production et du développement agricoles,
 3° le service des contributions et des structures;
 d) la direction générale de la nature et du paysage, qui comprend :
-1° le service des forêts,
-2° le service de la conservation de la nature et du paysage,
-3° le service de la faune et de la pêche,
-4° le service des gardes de l'environnement et de la capitainerie,
-5° le service de l'exploitation et de l'entretien;
+1° la direction de la biodiversité,
+2° la direction des espaces naturels,
+3° la direction du paysage; (11)
 e) la direction générale de la mobilité, qui comprend :
 1° la direction de la planification et des offres de mobilité,
 2° la direction de l'organisation et de l'exploitation du réseau routier;
@@ -321,8 +319,7 @@ c) l'office cantonal de l'emploi, qui comprend :
 1° le service de l'office régional de placement,
 2° le service des mesures pour l'emploi,
 3° le service des employeurs, (3)
-4° le service des emplois de solidarité,
-5° le service de la caisse cantonale genevoise de chômage;
+4° le service des emplois de solidarité;
 d) l'office cantonal de l'inspection et des relations du travail, qui comprend :
 1° le service de la main-d'œuvre étrangère,
 2° le service de l’inspection du travail. (3)
@@ -342,7 +339,9 @@ familiales; caisses d'allocations familiales des administrations et institutions
 3° le fonds cantonal de compensation des allocations familiales,
 4° l'Hospice général,
 5° les établissements pour personnes handicapées (EPH),
-6° les établissements médico-sociaux (EMS).
+6° les établissements médico-sociaux (EMS);
+c) soit pour lui de la direction générale de l'office cantonal de l'emploi :
+– la caisse cantonale genevoise de chômage. (9)
 Art. 9 Affaires régionales, économie et santé (DARES)
 1 Le département des affaires régionales, de l'économie et de la santé comprend :
 a) le secrétariat général, qui comprend :
@@ -413,12 +412,20 @@ Entrée en vigueur
 22.12.2010
 01.01.2011
 02.03.2011
+27.07.2011
+12.09.2011
+21.09.2011
+30.11.2011
 
 09.12.2010
 16.12.2010
 01.01.2011
 01.01.2011
 01.03.2011
+01.01.2012
+20.09.2011
+01.11.2011
+01.01.2012
 
 Modifications :
 1. n.t. : 2/1a 1°;
@@ -432,3 +439,7 @@ a. : 6/1j, 8/1a 6°, 8/1d 3°, 9/1c (d. : 9/1d >> 9/1c), 9/1c 5°
 6. n. : 5/1g 7°; n.t. : 6/1a, 6/1b, 6/1g
 7. n.t. : rectification selon 7C/1, B 2 05 (2/1c 3°)
 8. n.t. : 3/1f, 3/1g
+9. n. : 8/2c; a. : 8/1c 5°
+10. n.t. : 4/1b 10°
+11. n.t. : 7/1d
+12. n.t. : 6/1b 2°, : 6/1b 4°
