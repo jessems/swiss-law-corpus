@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/804"
 title: "Loi fédérale du 6 octobre 2006 sur les prestations complémentaires à l'AVS et à l'AI (Loi sur les prestations complémentaires, LPC)"
 short: "LPC"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-804-20110101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-804-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ l’AVS et à l’AI
 831.30
 
 (Loi sur les prestations complémentaires, LPC)
-du 6 octobre 20061 (Etat le 1er janvier 2011)
+du 6 octobre 20061 (Etat le 1er janvier 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 112a et 112c, al. 2, de la Constitution2,
@@ -61,7 +61,7 @@ Les termes désignant des personnes s’appliquent également aux femmes et aux 
 1
 Ch. I 3 de la LF concernant l’adoption et la modification d’actes dans le cadre de la
 réforme de la péréquation financière et de la répartition des tâches entre la Confédération
-et les cantons (RPT) (RO 2007 5779).
+et les cantons (RPT; RO 2007 5779).
 2
 RS 101
 3
@@ -73,7 +73,7 @@ RS 830.1
 
 831.30
 
-Prestations complémentaires à l’AVS et à l’AI
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Art. 3
 
@@ -105,51 +105,56 @@ Conditions générales
 
 1 Les personnes qui ont leur domicile et leur résidence habituelle (art. 13 LPGA6) en
 
-Suisse ont droit à des prestations complémentaires, dès lors qu’elles:
-a.
-
-perçoivent une rente de vieillesse de l’assurance-vieillesse et survivants
-(AVS) ou ont droit à une rente de veuve, de veuf ou d’orphelin de l’AVS;
-
-b.
-
-auraient droit à une rente de l’AVS:
+Suisse ont droit à des prestations complémentaires dès lors qu’elles:
+a.7 perçoivent une rente de vieillesse de l’assurance-vieillesse et survivants
+(AVS);
+abis.8 ont droit à une rente de veuve ou de veuf de l’AVS tant qu’elles n’ont pas
+atteint l’âge de la retraite au sens de l’art. 21 de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)9 ou ont droit à une
+rente d’orphelin de l’AVS;
+ater.10 perçoivent, en vertu de l’art. 24b LAVS, une rente de veuve ou de veuf en
+lieu et place d’une rente de vieillesse;
+b.11 auraient droit à une rente de l’AVS:
 1. si elles justifiaient de la durée de cotisation minimale requise à l’art. 29,
-al. 1, de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse
-et survivants (LAVS)7,
-2. si la personne décédée avait pu justifier de cette durée de cotisation au
-moment du décès;
-
+al. 1, LAVS,
+2. si la personne décédée justifiait de cette durée de cotisation, pour autant
+que la personne veuve ou orpheline n’ait pas atteint l’âge de la retraite
+prévu à l’art. 21 LAVS;
 c.
-
-ont droit à une rente ou à une allocation pour impotent de l’assuranceinvalidité (AI) ou perçoivent des indemnités journalières de l’AI sans interruption pendant six mois au moins;
-
-d.8 auraient droit à une rente de l’AI si elles justifiaient de la durée de cotisation
-minimale requise à l’art. 36, al. 1, de la loi du 19 juin 1959 sur l’assuranceinvalidité9.
-2 Ont aussi droit à des prestations complémentaires les époux séparés et les person-
-
-nes divorcées qui ont leur domicile et leur résidence habituelle (art. 13 LPGA) en
-Suisse, s’ils perçoivent une rente complémentaire de l’AVS ou de l’AI.
 
 5
 6
 7
 8
 9
+10
+11
 
 2
 
+ont droit à une rente ou à une allocation pour impotent de l’assuranceinvalidité (AI) ou perçoivent des indemnités journalières de l’AI sans interruption pendant six mois au moins;
+
 RS 830.1
 RS 830.1
+Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 17 juin 2011 (Amélioration de la
+mise en oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
+Introduite par le ch. 3 de l’annexe à la LF du 17 juin 2011 (Amélioration de la mise en
+oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 RS 831.10
-Nouvelle teneur selon le ch. IV de la loi du 6 oct. 2006, en vigueur depuis le 1er janv.
-2008 (RO 2007 5129; FF 2005 4215).
-RS 831.20
+Introduite par le ch. 3 de l’annexe à la LF du 17 juin 2011 (Amélioration de la mise en
+oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
+Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 17 juin 2011 (Amélioration de la
+mise en oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
+
+Prestations complémentaires. LF
 
 831.30
 
-Loi fédérale
+d.12 auraient droit à une rente de l’AI si elles justifiaient de la durée de cotisation
+minimale requise à l’art. 36, al. 1, de la loi du 19 juin 1959 sur l’assuranceinvalidité13.
+2 Ont aussi droit à des prestations complémentaires les époux séparés et les person-
 
+nes divorcées qui ont leur domicile et leur résidence habituelle (art. 13 LPGA) en
+Suisse, s’ils perçoivent une rente complémentaire de l’AVS ou de l’AI.
 Art. 5
 
 Conditions supplémentaires pour les étrangers
@@ -164,11 +169,11 @@ complémentaire (délai de carence).
 vertu d’une convention de sécurité sociale peuvent prétendre au plus, tant qu’ils ne
 satisfont pas au délai de carence visé à l’al. 1, à une prestation complémentaire d’un
 montant équivalant au minimum de la rente ordinaire complète correspondante.
-4 Les étrangers qui ne sont ni des réfugiés ni des apatrides et qui n’entrent pas dans
+4 Les étrangers qui ne sont ni des réfugiés ni des apatrides et qui ne sont pas visés à
 
-le cadre des dispositions fixées à l’al. 3 ont droit aux prestations complémentaires
-s’ils satisfont au délai de carence visé à l’al. 1 et remplissent l’une des conditions
-fixées à l’art. 4, al. 1, let. a, b, ch. 2, et c, ou les conditions prévues à l’art. 4, al. 2.
+l’al. 3 ont droit aux prestations complémentaires s’ils satisfont au délai de carence
+visé à l’al. 1 et remplissent une des conditions fixées à l’art. 4, al. 1, let. a, abis, ater,
+b, ch. 2, et c, ou les conditions prévues à l’art. 4, al. 2.14
 Art. 6
 
 Age minimal
@@ -187,7 +192,25 @@ Art. 8
 Refus d’octroi de prestations complémentaires
 
 Les prestations complémentaires sont refusées temporairement ou définitivement si
-une rente a été refusée sur la base de l’art. 21, al. 1 ou 2, LPGA10.
+une rente a été refusée sur la base de l’art. 21, al. 1 ou 2, LPGA15.
+
+12
+13
+14
+15
+
+Nouvelle teneur selon le ch. IV de la loi du 6 oct. 2006, en vigueur depuis le
+1er janv. 2008 (RO 2007 5129; FF 2005 4215).
+RS 831.20
+Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 17 juin 2011 (Amélioration de la
+mise en oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
+RS 830.1
+
+3
+
+831.30
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Section 3
 
@@ -204,17 +227,6 @@ dépenses reconnues qui excède les revenus déterminants.
 
 qui ont des enfants ayant droit à une rente d’orphelin ou donnant droit à une rente
 pour enfant de l’AVS ou de l’AI sont additionnés. Il en va de même pour des orphelins faisant ménage commun.
-
-10
-
-RS 830.1
-
-3
-
-831.30
-
-Prestations complémentaires à l’AVS et à l’AI
-
 3 Pour les couples dont l’un des conjoints ou les deux vivent dans un home ou dans
 
 un hôpital, la prestation complémentaire annuelle est calculée séparément pour
@@ -259,7 +271,7 @@ les supporter lui-même;
 g.
 
 la coordination avec la réduction des primes prévues par la loi fédérale du
-18 mars 1994 sur l’assurance-maladie (LAMal)11;
+18 mars 1994 sur l’assurance-maladie (LAMal)16;
 
 h.
 
@@ -272,30 +284,23 @@ Dépenses reconnues
 1 Pour les personnes qui ne vivent pas en permanence ni pour une longue période
 
 dans un home ou dans un hôpital (personnes vivant à domicile), les dépenses reconnues comprennent:
-a.12 les montants destinés à la couverture des besoins vitaux, soit, par année:
-1. 18 140 francs pour les personnes seules,
-2. 27 210 francs pour les couples,
-
-11
-12
+16
 
 4
 
 RS 832.10
-Ces montants sont respectivement fixés à 19 050 fr., 28 575 fr. et 9945 fr. ( art. 1 de
-l’O 11 du 24 sept. 2010 - RS 831.304).
 
-Loi fédérale
+Prestations complémentaires. LF
 
 831.30
 
-3.
-
-9480 francs pour les enfants ayant droit à une rente d’orphelin ou donnant droit à une rente pour enfant de l’AVS ou de l’AI; la totalité du
+a.17 les montants destinés à la couverture des besoins vitaux, soit, par année:
+1. 18 140 francs pour les personnes seules,
+2. 27 210 francs pour les couples,
+3. 9480 francs pour les enfants ayant droit à une rente d’orphelin ou donnant droit à une rente pour enfant de l’AVS ou de l’AI; la totalité du
 montant déterminant étant prise en compte pour les deux premiers
 enfants, les deux tiers pour deux autres enfants et un tiers pour chacun
 des enfants suivants;
-
 b.
 
 le loyer d’un appartement et les frais accessoires y relatifs; en cas de présentation d’un décompte final des frais accessoires, ni demande de restitution, ni
@@ -311,7 +316,7 @@ la circulation d’une chaise roulante est nécessaire.
 2 Pour les personnes qui vivent en permanence ou pour une longue période dans un
 
 home ou dans un hôpital (personnes vivant dans un home ou un hôpital), les dépenses reconnues comprennent:
-a.13 la taxe journalière; les cantons peuvent fixer la limite maximale des frais à
+a.18 la taxe journalière; les cantons peuvent fixer la limite maximale des frais à
 prendre en considération en raison du séjour dans un home ou dans un hôpital; les cantons veillent à ce que le séjour dans un établissement médicosocial reconnu ne mène pas, en règle générale, à une dépendance de l’aide
 sociale;
 b.
@@ -320,7 +325,8 @@ un montant, arrêté par les cantons, pour les dépenses personnelles.
 
 3 Sont en outre reconnus comme dépenses, pour toutes les personnes:
 
-13
+17
+18
 
 a.
 
@@ -337,6 +343,18 @@ c.
 les cotisations aux assurances sociales de la Confédération, à l’exclusion des
 primes d’assurance-maladie;
 
+Ces montants sont respectivement fixés à 19 050 fr., 28 575 fr. et 9945 fr. (art. 1 de
+l’O 11 du 24 sept. 2010; RS 831.304).
+Nouvelle teneur selon le ch. I 2 de la LF du 13 juin 2008 sur le nouveau régime de
+financement des soins, en vigueur depuis le 1er janv. 2011 (RO 2009 3517
+6847 ch. I; FF 2005 1911).
+
+5
+
+831.30
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
 d.
 
 le montant forfaitaire annuel pour l’assurance obligatoire des soins; il doit
@@ -347,16 +365,7 @@ e.
 
 les pensions alimentaires versées en vertu du droit de la famille.
 
-Nouvelle teneur selon le ch. I 2 de la LF du 13 juin 2008 sur le nouveau régime de
-financement des soins, en vigueur depuis le 1er janv. 2011 (RO 2009 3517
-6847 ch. I; FF 2005 1911).
-
-5
-
-831.30
 Art. 11
-
-Prestations complémentaires à l’AVS et à l’AI
 
 Revenus déterminants
 
@@ -375,16 +384,13 @@ b.
 
 le produit de la fortune mobilière et immobilière;
 
-c.14
-
-un quinzième de la fortune nette, un dixième pour les bénéficiaires de rentes
+c.19 un quinzième de la fortune nette, un dixième pour les bénéficiaires de rentes
 de vieillesse, dans la mesure où elle dépasse 37 500 francs pour les personnes seules, 60 000 francs pour les couples et 15 000 francs pour les orphelins
 et les enfants donnant droit à des rentes pour enfants de l’AVS ou de l’AI; si
 le bénéficiaire de prestations complémentaires ou une autre personne comprise dans le calcul de ces prestations est propriétaire d’un immeuble qui sert
 d’habitation à l’une de ces personnes au moins, seule la valeur de
 l’immeuble supérieure à 112 500 francs entre en considération au titre de la
 fortune;
-
 d.
 
 les rentes, pensions et autres prestations périodiques, y compris les rentes de
@@ -411,31 +417,26 @@ les pensions alimentaires prévues par le droit de la famille.
 
 dérogation à l’art. 1, let. c, seule la valeur de l’immeuble supérieure à
 300 000 francs entre en considération au titre de la fortune lorsque l’une des conditions suivantes est remplie:
+a.
 
-14
-
-15
+19
 
 6
-
-a.
 
 un couple possède un immeuble qui sert d’habitation à l’un des conjoints
 tandis que l’autre vit dans un home ou dans un hôpital;
 
-b.
-
-le bénéficiaire d’une allocation pour impotent de l’AVS, de l’AI, de l’assurance-accident ou de l’assurance militaire vit dans un immeuble lui appartenant ou appartenant à son conjoint.15
-
 Nouvelle teneur selon le ch. I 2 de la LF du 13 juin 2008 sur le nouveau régime de
 financement des soins, en vigueur depuis le 1er janv. 2011 (RO 2009 3517 6847 ch. I;
 FF 2005 1911).
-Introduit par le ch. I 2 de la LF du 13 juin 2008 sur le nouveau régime de financement des
-soins, en vigueur depuis le 1er janv. 2011 (RO 2009 3517 6847 ch. I; FF 2005 1911).
+
+Prestations complémentaires. LF
+
+b.
 
 831.30
 
-Loi fédérale
+le bénéficiaire d’une allocation pour impotent de l’AVS, de l’AI, de l’assurance-accident ou de l’assurance militaire vit dans un immeuble lui appartenant ou appartenant à son conjoint.20
 
 2 Pour les personnes vivant dans un home ou dans un hôpital, les cantons peuvent
 
@@ -447,7 +448,7 @@ montant.
 a.
 
 les aliments fournis par les proches en vertu des art. 328 à 330 du code
-civil16;
+civil21;
 
 b.
 
@@ -464,8 +465,9 @@ les allocations pour impotents des assurances sociales;
 
 e.
 
-les bourses d’études et autres aides financières destinées à l’instruction.
+les bourses d’études et autres aides financières destinées à l’instruction;
 
+f.22 la contribution d’assistance versée par l’AVS ou par l’AI.
 4 Le Conseil fédéral détermine les cas dans lesquels les allocations pour impotents
 
 des assurances sociales doivent être prises en compte dans les revenus déterminants.
@@ -487,7 +489,26 @@ remplies.
 dépend cesse d’être remplie.
 4 Le Conseil fédéral édicte des dispositions sur le paiement des arriérés de presta-
 
-tions; il peut réduire la durée prévue à l’art. 24, al. 1, LPGA17.
+tions; il peut réduire la durée prévue à l’art. 24, al. 1, LPGA23.
+
+20
+21
+22
+23
+
+Introduit par le ch. I 2 de la LF du 13 juin 2008 sur le nouveau régime de financement des
+soins, en vigueur depuis le 1er janv. 2011 (RO 2009 3517 6847 ch. I; FF 2005 1911).
+RS 210
+Introduite par le ch. 5 de l’annexe à la LF du 18 mars 2011 (6e révision de l’AI, premier
+volet), en vigueur depuis le 1er janv. 2012 (RO 2011 5659; FF 2010 1647).
+RS 830.1
+
+7
+
+831.30
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
 Art. 13
 
 Financement
@@ -503,21 +524,9 @@ destinés à la couverture des besoins vitaux au sens de l’art. 10, al. 1, let
 loyer annuel maximal au sens de l’art. 10, al. 1, let. b, ch. 1, et les dépenses reconnues au sens de l’art. 10, al. 3, ne sont pas couverts par les revenus déterminants; les
 revenus en rapport direct avec le séjour en home ou à l’hôpital ne sont pas pris en
 compte. Le solde est à la charge des cantons.
-16
-17
-
-RS 210
-RS 830.1
-
-7
-
-831.30
-
-Prestations complémentaires à l’AVS et à l’AI
-
 3 Les subventions allouées par la Confédération sont prélevées sur les ressources
 générales, à moins qu’elles ne puissent l’être sur la réserve prévue à l’art. 111
-LAVS18.
+LAVS24.
 4 Le Conseil fédéral peut prévoir des procédures simplifiées pour déterminer la part
 
 fédérale et fixe la procédure à suivre pour son versement.
@@ -560,7 +569,7 @@ frais de moyens auxiliaires;
 
 g.
 
-frais payés au titre de la participation aux coûts selon l’art. 64 LAMal19.
+frais payés au titre de la participation aux coûts selon l’art. 64 LAMal25.
 
 2 Les cantons précisent quels frais peuvent être remboursés en vertu de l’al. 1. Ils
 
@@ -571,21 +580,27 @@ fourniture économique et adéquate des prestations.
 cantons peuvent fixer les montants maximaux des frais de maladie et
 d’invalidité qu’ils remboursent en plus de la prestation complémentaire annuelle. Par
 année, ceux-ci ne peuvent toutefois être inférieurs aux montants suivants:
-a.
 
-b.
-
-18
-19
+24
+25
 
 8
+
+RS 831.10
+RS 832.10
+
+831.30
+
+Prestations complémentaires. LF
+
+a.
 
 pour les personnes vivant à domicile
 1. personnes seules ou veuves,
 conjoints de personnes vivant dans un home
 ou un hôpital:
-2. couples:
-3. orphelins de père et de mère:
+couples:
+orphelins de père et de mère:
 
 25 000 francs
 50 000 francs
@@ -595,19 +610,16 @@ pour les personnes vivant dans un home ou un hôpital
 
 6 000 francs
 
-RS 831.10
-RS 832.10
-
-831.30
-
-Loi fédérale
+2.
+3.
+b.
 
 4 Pour les personnes vivant à domicile qui ont droit à une allocation pour impotent
 de l’AI ou de l’assurance-accidents, le montant minimal fixé à l’al. 3, let. a, ch. 1,
 s’élève à 90 000 francs lorsque l’impotence est grave, dans la mesure où les frais de
-soins et d’assistance ne sont pas couverts par l’allocation pour impotent. Le Conseil
-fédéral règle l’augmentation de ce montant pour les personnes dont l’impotence est
-moyenne ainsi que l’augmentation du montant pour les couples.
+soins et d’assistance ne sont pas couverts par l’allocation pour impotent et la contribution d’assistance de l’AVS ou de l’AI.26 Le Conseil fédéral règle l’augmentation
+de ce montant pour les personnes dont l’impotence est moyenne ainsi que
+l’augmentation du montant pour les couples.
 5 L’augmentation prévue à l’al. 4 subsiste pour les personnes bénéficiant d’une
 
 allocation pour impotent de l’AVS qui percevaient auparavant une allocation pour
@@ -638,6 +650,17 @@ Financement
 
 Les cantons financent les prestations prévues à l’art. 14.
 
+26
+
+Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 18 mars 2011 (6e révision de l’AI,
+premier volet), en vigueur depuis le 1er janv. 2012 (RO 2011 5659; FF 2010 1647).
+
+9
+
+831.30
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
 Chapitre 3
 
 Prestations des institutions d’utilité publique
@@ -664,18 +687,7 @@ un montant maximal de 2,7 millions de francs à la fondation suisse Pro
 Juventute.
 
 2 Le Conseil fédéral décide de l’augmentation des montants maximaux visés à l’al. 1
-lorsqu’il fixe les nouvelles rentes au sens de l’art. 33ter LAVS20.
-
-20
-
-RS 831.10
-
-9
-
-831.30
-
-Prestations complémentaires à l’AVS et à l’AI
-
+lorsqu’il fixe les nouvelles rentes au sens de l’art. 33ter LAVS27.
 3 Il fixe le montant des subventions annuelles. Il édicte des dispositions sur leur
 
 répartition entre les organes centraux, cantonaux et régionaux des institutions d’utilité publique.
@@ -715,7 +727,17 @@ des subventions.
 
 a.
 
+27
+
+10
+
 édicter des dispositions complémentaires sur l’affectation des subventions;
+
+RS 831.10
+
+Prestations complémentaires. LF
+
+831.30
 
 b.
 
@@ -736,19 +758,8 @@ Art. 19
 Adaptation des prestations
 
 Le Conseil fédéral peut, lorsqu’il fixe les nouvelles rentes conformément à
-l’art. 33ter LAVS21, adapter de manière appropriée le montant des dépenses reconnues (art. 10, al. 1), des revenus déterminants (art. 11, al. 1) et des frais de maladie et
+l’art. 33ter LAVS28, adapter de manière appropriée le montant des dépenses reconnues (art. 10, al. 1), des revenus déterminants (art. 11, al. 1) et des frais de maladie et
 d’invalidité (art. 14, al. 3 et 4).
-
-21
-
-10
-
-RS 831.10
-
-831.30
-
-Loi fédérale
-
 Art. 20
 
 Insaisissabilité des prestations
@@ -771,7 +782,28 @@ sociale.
 4 Les prestations complémentaires peuvent être versées conjointement avec la rente
 
 de l’AVS ou de l’AI.
+Art. 21a29
+
+Versement du montant forfaitaire de l’assurance-maladie
+
+En dérogation à l’art. 20 LPGA30, le montant forfaitaire annuel pour l’assurance
+obligatoire des soins visé à l’art. 10, al. 3, let. d, de la présente loi est versé directement à l’assureur-maladie.
+
+28
+29
+30
+
+RS 831.10
+Introduit par le ch. II de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2012
+(RO 2011 3523; FF 2009 5973 5987). Voir aussi les disp. trans. à la fin du présent texte.
+RS 830.1
+
+11
+
+831.30
 Art. 22
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Comptabilité
 
@@ -786,7 +818,7 @@ Révision
 révisés au moins une fois par an. La révision doit s’étendre à l’application des dispositions légales quant au fond, à la comptabilité et à la gestion en général.
 2 La révision d’une caisse de compensation qui fixe et verse les prestations complé-
 
-mentaires incombe au bureau de révision compétent en vertu de l’art. 68 LAVS22.
+mentaires incombe au bureau de révision compétent en vertu de l’art. 68 LAVS31.
 3 Le canton désigne le bureau de révision chargé de la révision des autres organes
 
 d’exécution. Il peut confier cette tâche à un bureau de révision reconnu comme
@@ -803,16 +835,6 @@ Répartition des frais administratifs
 
 complémentaires annuelles sont répartis entre la Confédération et les cantons en
 proportion de leur quote-part aux dépenses consacrées aux prestations complémentaires au sens de l’art. 13, al. 1 et 2.
-22
-
-RS 831.10
-
-11
-
-831.30
-
-Prestations complémentaires à l’AVS et à l’AI
-
 2 Le Conseil fédéral règle les modalités du calcul des frais et la procédure. Il peut
 établir un forfait par cas.
 
@@ -820,19 +842,46 @@ Art. 25
 
 Responsabilité en cas de dommage
 
-En dérogation à l’art. 78 LPGA23, la responsabilité en cas de dommage des organes
+En dérogation à l’art. 78 LPGA32, la responsabilité en cas de dommage des organes
 au sens de l’art. 21, al. 2, est régie par le droit cantonal.
-Art. 2624
+Art. 2633
 
 Application de dispositions de la LAVS
 
-Les dispositions de la LAVS25 sur le traitement de données personnelles et la communication de données, y compris celles qui dérogent à la LPGA26, ainsi que les
+Les dispositions de la LAVS34 sur le traitement de données personnelles et la communication de données, y compris celles qui dérogent à la LPGA35, ainsi que les
 dispositions de la LAVS sur le numéro d’assuré sont applicables par analogie.
+
+31
+32
+33
+
+34
+35
+
+12
+
+RS 831.10
+RS 830.1
+Nouvelle teneur selon le ch. III 2 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+RS 831.10
+RS 830.1
+
+Prestations complémentaires. LF
+
+Art. 26a36
+
+831.30
+
+Registre des prestations complémentaires
+
+La Centrale de compensation tient un registre qui recense les bénéficiaires de prestations complémentaires.
 Art. 27
 
 Effet suspensif
 
-L’art. 97 LAVS27 sur le retrait de l’effet suspensif est applicable par analogie.
+L’art. 97 LAVS37 sur le retrait de l’effet suspensif est applicable par analogie.
 Art. 28
 
 Surveillance de la Confédération
@@ -857,45 +906,40 @@ de la Confédération.
 
 bation de l’Office fédéral des assurances sociales; ils sont contraignants pour leurs
 organes.
-
-23
-24
-
-25
-26
-27
-
-12
-
-RS 830.1
-Nouvelle teneur selon le ch. III 2 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-RS 831.10
-RS 830.1
-RS 831.10
-
-831.30
-
-Loi fédérale
-
 Art. 30
 
 Exclusion du recours contre le tiers responsable
 
-Les art. 72 à 75 LPGA28 ne sont pas applicables.
+Les art. 72 à 75 LPGA38 ne sont pas applicables.
 Art. 31
 
 Dispositions pénales
 
 1 Est puni, à moins qu’il ne s’agisse d’un crime ou d’un délit frappé d’une peine plus
 
-élevée par le code pénal29, d’une peine pécuniaire n’excédant pas 180 jours-amende:
+élevée par le code pénal39, d’une peine pécuniaire n’excédant pas 180 jours-amende:
 a.
+
+36
+37
+38
+39
 
 celui qui, par des indications fausses ou incomplètes, ou de toute autre
 manière, obtient d’un canton ou d’une institution d’utilité publique, pour luimême ou pour autrui, l’octroi indu d’une prestation au sens de la présente
 loi;
+
+Introduit par le ch. 3 de l’annexe à la LF du 17 juin 2011 (Amélioration de la mise en
+oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
+RS 831.10
+RS 830.1
+RS 311.0
+
+13
+
+831.30
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 b.
 
@@ -908,7 +952,7 @@ celui qui n’observe pas l’obligation de garder le secret ou abuse, dans
 l’application de la présente loi, de sa fonction ou tire avantage de sa situation
 professionnelle au détriment de tiers ou pour son propre profit;
 
-d.30 celui qui manque à son obligation de communiquer (art. 31, al. 1, LPGA31).
+d.40 celui qui manque à son obligation de communiquer (art. 31, al. 1, LPGA41).
 2 Est puni d’une amende de 5000 francs au plus, à moins que les faits ne relèvent de
 
 l’al. 1:
@@ -921,7 +965,7 @@ b.
 celui qui s’oppose à un contrôle ordonné par l’autorité compétente ou rend
 ce contrôle impossible de toute autre manière.
 
-3 L’art. 90 LAVS32 est applicable.
+3 L’art. 90 LAVS42 est applicable.
 
 Chapitre 5
 
@@ -931,45 +975,53 @@ Art. 32
 1 Sont
 
 également applicables aux personnes visées à l’art. 2 du règlement
-no 1408/7133 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement,
+no 1408/7143 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement,
 tant qu’elles sont comprises dans le champ d’application matériel de la présente loi:
+a.44 l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
+d’autre part, la Communauté européenne et ses Etats membres sur la libre
+circulation des personnes (accord sur la libre circulation des personnes)45
+dans la version des protocoles du 26 octobre 200446 et du 27 mai 200847
+relatifs à l’extension de l’accord sur la libre circulation des personnes
 
-28
-29
-30
-31
-32
-33
+40
+41
+42
+43
 
-RS 830.1
-RS 311.0
+44
+
+45
+46
+47
+
+14
+
 Introduite par le ch. IV de la loi du 6 oct. 2006, en vigueur depuis le 1er janv. 2008
 (RO 2007 5129; FF 2005 4215).
 RS 830.1
 RS 831.10
-Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des
-régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux
-membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière
-version en vigueur selon l’accord sur la libre circulation des personnes
-(RS 0.831.109.268.1) et la Convention AELE révisée.
+R (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des régimes de
+sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de
+leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en
+vigueur selon l’Ac. sur la libre circulation des personnes (RS 0.831.109.268.1) et la Conv.
+AELE révisée.
+Nouvelle teneur selon l’art. 3 ch. 3 de l’AF du 13 juin 2008 (Reconduction et extension
+de l’ac. sur la libre circulation à la Bulgarie et à la Roumanie), en vigueur depuis le
+1er juin 2009 (RO 2009 2411; FF 2008 1927).
+RS 0.142.112.681
+RO 2006 995
+RS 0.142.112.681.1
 
-13
+Prestations complémentaires. LF
 
 831.30
 
-Prestations complémentaires à l’AVS et à l’AI
-
-a.34 l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
-d’autre part, la Communauté européenne et ses Etats membres sur la libre
-circulation des personnes (accord sur la libre circulation des personnes)35
-dans la version des protocoles du 26 octobre 200436 et du 27 mai 200837
-relatifs à l’extension de l’accord sur la libre circulation des personnes
 aux nouveaux Etats membres de la CE, son annexe II et les règlements
-nos 1408/71 et 574/7238 dans leur version adaptée;
+nos 1408/71 et 574/7248 dans leur version adaptée;
 b.
 
 la Convention du 4 janvier 1960 instituant l’Association européenne de
-libre-échange (AELE)39 dans la version de l’Accord du 21 juin 2001
+libre-échange (AELE)49 dans la version de l’Accord du 21 juin 2001
 amendant la Convention, son annexe K, l’appendice 2 de l’annexe K et les
 règlements nos 1408/71 et 574/72 dans leur version adaptée.
 
@@ -994,56 +1046,34 @@ Disposition transitoire
 Tant que les cantons n’ont pas défini les frais susceptibles d’être remboursés au sens
 de l’art. 14, al. 1, de la présente loi, les art. 3 à 18 de l’ordonnance du 29 décembre
 1997 relative au remboursement des frais de maladie et des frais résultant de
-l’invalidité en matière de prestations complémentaires40 dans sa version en vigueur
+l’invalidité en matière de prestations complémentaires50 dans sa version en vigueur
 le 31 décembre de l’année précédant l’entrée en vigueur de loi fédérale du 6 octobre
 2006 concernant l’adoption et la modification d’actes dans le cadre de la réforme de
 la péréquation financière et de la répartition des tâches entre la Confédération et les
-cantons41, restent applicables par analogie, mais pour une durée maximale de trois
+cantons51, restent applicables par analogie, mais pour une durée maximale de trois
 ans à compter de l’entrée en vigueur de la présente loi.
-34
-
-35
-36
-37
-38
-
-39
-40
-41
-
-14
-
-Nouvelle teneur selon l’art. 3 ch. 3 de l’AF du 13 juin 2008 (reconduction et extension de
-l’ac. sur la libre circulation à la Bulgarie et à la Roumanie), en vigueur depuis le
-1er juin 2009 (RO 2009 2411; FF 2008 1927).
-RS 0.142.112.681
-RO 2006 995
-RS 0.142.112.681.1
-Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités
-d’application du Règlement (CEE) 1408/71 relatif à l’application des régimes de sécurité
-sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur
-famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en
-vigueur selon l’accord sur la libre circulation des personnes (RS 0.831.109.268.11) et la
-Convention AELE révisée.
-RS 0.632.31
-[RO 1998 239, 2000 81, 2002 3728, 2003 4299, 2004 5399. RO 2007 5823 ch. II 9]
-RO 2007 5779
-
-831.30
-
-Loi fédérale
-
 Art. 35
 
 Abrogation du droit en vigueur
 
-La loi fédérale du 19 mars 1965 sur les prestations complémentaires à l’assurancevieillesse, survivants et invalidité42 est abrogée.
-Date de l’entrée en vigueur: 1er janvier 200843
+La loi fédérale du 19 mars 1965 sur les prestations complémentaires à l’assurancevieillesse, survivants et invalidité52 est abrogée.
+Date de l’entrée en vigueur: 1er janvier 200853
+48
 
-42
+49
+50
+51
+52
 
-43
+53
 
+R (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités d’application du R
+(CEE) 1408/71 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à
+l’intérieur de la Communauté; dans la dernière version en vigueur selon l’Ac. sur la libre
+circulation des personnes (RS 0.831.109.268.11) et la Conv. AELE révisée.
+RS 0.632.31
+[RO 1998 239, 2000 81, 2002 3728, 2003 4299, 2004 5399. RO 2007 5823 ch. II 9]
+RO 2007 5779
 [RO 1965 541, 1971 32, 1972 2537 ch. III, 1974 1589, 1978 391 ch. II 2, 1985 2017,
 1986 699, 1996 2466 annexe ch. 4, 1997 2952, 2000 2687, 2002 685 ch. I 5 701 ch. I 6
 3371 annexe ch. 9 3453, 2003 3837 annexe ch. 4, 2006 979 art. 2 ch. 8, 2007 5259
@@ -1054,6 +1084,15 @@ ACF du 7 nov. 2007
 
 831.30
 
+Assurance-vieillesse et survivants, assurance-invalidité
+
+Disposition transitoire de la modification du 19 mars 201054
+Les cantons sont autorisés à appliquer l’art. 21a dès la mise en œuvre du changement de système de la réduction des primes visée à l’art. 65, al. 1, LAMal55.
+
+54
+55
+
 16
 
-Prestations complémentaires à l’AVS et à l’AI
+RO 2011 3523; FF 2009 5973 5987
+RS 832.10
