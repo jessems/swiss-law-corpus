@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/192"
 title: "Verordnung vom 5. März 2004 über den Tabakpräventionsfonds (TPFV)"
 short: "TPFV"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/192/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-192-20100101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/192/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-192-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 641.316
 
 (TPFV)
-vom 5. März 2004 (Stand am 1. Januar 2010)
+vom 5. März 2004 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 28 Absatz 2 Buchstabe c des Bundesgesetzes vom
@@ -70,17 +70,6 @@ Verwaltung
 1 Der Fonds wird von einer Fachstelle im Bundesamt für Gesundheit (Fachstelle)
 
 verwaltet.
-
-AS 2004 1591
-1
-SR 641.31
-
-1
-
-641.316
-
-Steuern
-
 2 Die Fachstelle hat insbesondere folgende Aufgaben:
 
 a.
@@ -91,7 +80,16 @@ b.
 
 Sie gewährt Dritten finanzielle Leistungen an Präventionsprojekte.
 
+AS 2004 1591
+1
+SR 641.31
+
+1
+
+641.316
 c.
+
+Steuern
 
 Sie informiert die Öffentlichkeit über ihre Aktivitäten.
 
@@ -146,14 +144,13 @@ beabsichtigten Präventionswirkung ermöglichen.
 2 Die Gesuche enthalten insbesondere:
 
 a.3 umfassende Angaben über die Gesuchstellerin oder den Gesuchsteller;
+b.
 
 2
 
 3
 
 2
-
-b.
 
 eine ausführliche Projektbeschreibung mit Angaben über Ziel, Vorgehen und
 erwartete Wirkungen;
@@ -203,30 +200,27 @@ Auszahlung
 3 Die Auszahlung kann an den Nachweis von Leistungen gebunden werden.
 
 2a. Abschnitt:6 Expertenkommission für den Tabakpräventionsfonds
-Art. 7a
+Art. 7a7
 
 Stellung
 
 Die Expertenkommission für den Tabakpräventionsfonds (Expertenkommission) ist
-eine ständige Verwaltungskommission im Sinne der Artikel 4 Buchstabe b und 5
-Absatz 2 der Kommissionenverordnung vom 3. Juni 19967.
+eine ständige Verwaltungskommission im Sinne von Artikel 8a Absatz 2 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 19988.
 Art. 7b
 
 Einsetzung, Zusammensetzung und Organisation
 
-1 Das Eidgenössische Departement des Innern (EDI) setzt die Expertenkommission
-
-ein und ernennt deren Mitglieder.
+1 Der Bundesrat setzt die Expertenkommission ein und ernennt deren Mitglieder.9
 2 Die Expertenkommission setzt sich aus fünf bis sieben Fachpersonen aus dem
 
 Präventions- und Gesundheitsförderungsbereich zusammen.
-3 Sie bestimmt ihre Organisation und Arbeitsweise in einem Geschäftsreglement.
-4 Das Sekretariat der Expertenkommission wird von der Fachstelle geführt.
 
 4
 5
 6
 7
+8
+9
 
 Fassung gemäss Ziff. I der V vom 18. Juni 2008, in Kraft seit 1. Sept. 2008
 (AS 2008 3159).
@@ -234,14 +228,20 @@ Eingefügt durch Ziff. I der V vom 18. Juni 2008, in Kraft seit 1. Sept. 2008
 (AS 2008 3159).
 Eingefügt durch Ziff. I der V vom 18. Juni 2008, in Kraft seit 1. Sept. 2008
 (AS 2008 3159).
-SR 172.31
+Fassung gemäss Ziff. I 2.4 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+SR 172.010.1
+Fassung gemäss Ziff. I 2.4 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
 
 3
 
 641.316
-Art. 7c
 
 Steuern
+
+3 Sie bestimmt ihre Organisation und Arbeitsweise in einem Geschäftsreglement.
+4 Das Sekretariat der Expertenkommission wird von der Fachstelle geführt.
+
+Art. 7c
 
 Aufgabe
 
@@ -261,12 +261,11 @@ in den Ausstand.
 2 Sie unterstehen den für die Angestellten des Bundes geltenden Vorschriften über
 
 die Schweige- und die Zeugnispflicht.
-Art. 7e
+Art. 7e10
 
 Anwendbares Recht
 
-Im Übrigen gelten die Bestimmungen der Kommissionenverordnung vom 3. Juni
-19968.
+Im Übrigen gelten die Bestimmungen der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 199811.
 
 3. Abschnitt: Finanzen
 Art. 8
@@ -274,8 +273,16 @@ Art. 8
 Finanzierung
 
 Der Fonds wird finanziert durch:
-a.9 Abgaben nach Artikel 38 der Tabaksteuerverordnung vom 14. Oktober
-200910;
+a.12 Abgaben nach Artikel 38 der Tabaksteuerverordnung vom 14. Oktober
+200913;
+
+10
+11
+12
+13
+
+4
+
 b.
 
 direkte Zuwendungen Dritter;
@@ -289,38 +296,26 @@ d.
 
 Zinserträge und übrige Erträge aus der Verwaltung der Aktiven.
 
+Fassung gemäss Ziff. I 2.4 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+SR 172.010.1
+Fassung gemäss Art. 44 Ziff. 2 der Tabaksteuerverordnung vom 14. Okt. 2009, in Kraft
+seit 1. Jan. 2010 (AS 2009 5577).
+SR 641.311
+
+Tabakpräventionsfonds
+
 Art. 9
+
+641.316
 
 Verwaltung der Aktiven
 
 1 Die Aktiven des Fonds werden von der Eidgenössischen Finanzverwaltung separat
 
-verwaltet (Art. 35 Abs. 1 des Finanzhaushaltgesetzes vom 6. Okt. 198911).
-
-8
-9
-10
-11
-
-4
-
-SR 172.31
-Fassung gemäss Art. 44 Ziff. 2 der Tabaksteuerverordnung vom 14. Okt. 2009, in Kraft
-seit 1. Jan. 2010 (SR 641.311).
-SR 641.311
-[AS 1990 985, 1995 836, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang Ziff. 11,
-1998 1202 Art. 7 Ziff. 3 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang Ziff. 7,
-2001 707 Art. 31 Ziff. 2, 2002 2471, 2003 535 3543 Anhang Ziff. II 7 4265 5191,
-2004 1633 Ziff. I 6 1985 Anhang Ziff. II 3 2143. AS 2006 1275 Art. 64]. Siehe heute:
-das BG vom 7. Okt. 2005 (SR 611.0).
-
-Tabakpräventionsfonds
-
-641.316
-
+verwaltet (Art. 35 Abs. 1 des Finanzhaushaltgesetzes vom 6. Okt. 198914).
 2 Die Verzinsung richtet sich nach Artikel 46 Absatz 2 der Finanzhaushaltverord-
 
-nung vom 11. Juni 199012.
+nung vom 11. Juni 199015.
 3 Die Zinserträge und die übrigen Erträge werden dem Fonds jährlich gutgeschrie-
 
 ben.
@@ -333,7 +328,7 @@ Mittelverwendung
 3 Im Sinne eines Richtwerts ist eine Verwendung von 20 bis 30 Prozent der jähr-
 
 lichen Einnahmen für Projekte im Bereich Sport und Bewegung anzustreben.
-Art. 1113
+Art. 1116
 
 Verwaltungskosten und Entschädigungen
 
@@ -345,8 +340,16 @@ Art. 12
 
 Allgemeine Aufsicht
 
-1 Das EDI beaufsichtigt die Fachstelle.14
-2 Die Fachstelle erstellt zuhanden des EDI folgende Berichte:15
+1 Das EDI beaufsichtigt die Fachstelle.17
+2 Die Fachstelle erstellt zuhanden des EDI folgende Berichte:18
+
+14
+
+15
+
+16
+17
+18
 
 a.
 
@@ -360,19 +363,11 @@ c.
 
 eine Jahresrechnung.
 
-Art. 13
-
-Finanzaufsicht
-
-Die Eidgenössische Finanzkontrolle nimmt die Finanzaufsicht nach dem Finanzkontrollgesetz vom 28. Juni 196716 wahr.
-
-12
-
-13
-14
-15
-16
-
+[AS 1990 985, 1995 836, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang Ziff. 11,
+1998 1202 Art. 7 Ziff. 3 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang Ziff. 7,
+2001 707 Art. 31 Ziff. 2, 2002 2471, 2003 535 3543 Anhang Ziff. II 7 4265 5191,
+2004 1633 Ziff. I 6 1985 Anhang Ziff. II 3 2143. AS 2006 1275 Art. 64]. Siehe heute:
+das BG vom 7. Okt. 2005 (SR 611.0).
 [AS 1990 996, 1993 820 Anhang Ziff. 4, 1995 3204, 1996 2243 Ziff. I 42 3043,
 1999 1167 Anhang Ziff. 5, 2000 198 Art. 32 Ziff. 1, 2001 267 Art. 33 Ziff. 2, 2003 537,
 2004 4471 Art. 15. AS 2006 1295 Art. 76]. Siehe heute: die V vom vom 5. April 2006
@@ -383,25 +378,31 @@ Fassung gemäss Ziff. I der V vom 18. Juni 2008, in Kraft seit 1. Sept. 2008
 (AS 2008 3159).
 Fassung gemäss Ziff. I der V vom 18. Juni 2008, in Kraft seit 1. Sept. 2008
 (AS 2008 3159).
-SR 614.0
 
 5
 
 641.316
+Art. 13
 
 Steuern
 
+Finanzaufsicht
+
+Die Eidgenössische Finanzkontrolle nimmt die Finanzaufsicht nach dem Finanzkontrollgesetz vom 28. Juni 196719 wahr.
+
 5. Abschnitt: Schlussbestimmungen
-Art. 14 und 1517
+Art. 14 und 1520
 Art. 16
 
 Inkrafttreten
 
 Diese Verordnung tritt rückwirkend auf den 1. Januar 2004 in Kraft.
 
-17
+19
+20
 
 6
 
+SR 614.0
 Aufgehoben durch Ziff. I der V vom 18. Juni 2008, mit Wirkung seit 1. Sept. 2008
 (AS 2008 3159).
