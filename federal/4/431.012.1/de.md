@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Verordnung vom 30. Juni 1993 über die Durchführung von statistischen Erhebungen des Bundes (Statistikerhebungsverordnung)"
 lang: "de"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20111001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20111001-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Erhebungen des Bundes
 431.012.1
 
 (Statistikerhebungsverordnung)1
-vom 30. Juni 1993 (Stand am 1. Oktober 2011)
+vom 30. Juni 1993 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5 Absatz 1, 6 Absatz 1 und 10 Absatz 3quinquies des
@@ -674,7 +674,8 @@ Besondere Bestimmungen:
 
 Fassung gemäss Ziff. I der V vom 19. Aug. 2009 (AS 2009 3967). Bereinigt gemäss
 Ziff. II der V vom 18. Aug. 2010 (AS 2010 3875), Ziff. I der V vom 14. April 2010
-(AS 2010 1647) und vom 24. Aug. 2011, in Kraft seit 1. Okt. 2011 (AS 2011 4035).
+(AS 2010 1647), vom 24. Aug. 2011 (AS 2011 4035) und vom 12. Okt. 2011, in Kraft
+seit 1. Jan. 2012 (AS 2011 4921).
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -3120,7 +3121,10 @@ Vollerhebung
 
 Befragte:
 
-Kantonale und kommunale Polizeistellen
+Kantonale und kommunale Polizeistellen, Schadenzentrum des
+Eidgenössischen Departements für
+Verteidigung, Bevölkerungsschutz
+und Sport
 
 Auskunftspflicht:
 
@@ -3136,13 +3140,12 @@ Laufend
 
 Mitwirkende bei der Durchführung:
 
-Kantone, Gemeinden
+Kantone, Gemeinden, Militärpolizei
 
 Besondere Bestimmungen:
 
-Gemäss Verordnung vom
-14. April 2010 über das Strassenverkehrsunfall-Register (SURV;
-SR 741.57)
+Gemäss Verordnung vom 14. April
+2010 über das Strassenverkehrsunfall-Register (SURV; SR 741.57)
 
 61
 

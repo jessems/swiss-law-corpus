@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Ordonnance du 30 juin 1993 concernant l'exécution des relevés statistiques fédéraux (Ordonnance sur les relevés statistiques)"
 lang: "fr"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20111001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20111001-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des relevés statistiques fédéraux
 431.012.1
 
 (Ordonnance sur les relevés statistiques)1
-du 30 juin 1993 (Etat le 1er octobre 2011)
+du 30 juin 1993 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 5, al. 1, 6, al. 1, et 10, al. 3quinquies, de la loi du 9 octobre 1992
@@ -58,7 +58,7 @@ Nouvelle teneur selon le ch. I de l’O du 16 janv. 2008 (RO 2008 315).
 4
 RS 431.02
 5
-Paragraphe introduit par le ch. 5 de l’annexe à l’O du 21 nov. 2007 sur l’harmonisation de
+Par. introduit par le ch. 5 de l’annexe à l’O du 21 nov. 2007 sur l’harmonisation de
 registres (RO 2007 6719). Nouvelle teneur selon le ch. I de l’O du 18 août 2010,
 en vigueur depuis le 1er oct. 2010 (RO 2010 3875).
 6
@@ -178,6 +178,9 @@ Communication de données individuelles
 1 Les organes responsables peuvent mettre à la disposition de services publics ou
 
 privés et de services statistiques d’organisations internationales les données individuelles dont ceux-ci ont besoin pour effectuer des travaux statistiques, à condition:
+
+9
+
 a.
 
 qu’elles ne contiennent plus d’éléments d’identification des personnes;
@@ -191,29 +194,24 @@ c.
 
 que les mesures de sécurité nécessaires soient prises.
 
-1bis Pour la communication de données individuelles dans le cadre de l’Accord du
-
-26 octobre 2004 entre la Confédération suisse et l’Union européenne relatif à la
-coopération dans le domaine statistique10, sont applicables:
-a.
-
-9
-10
-11
-
-les dispositions du Règlement (CE) no 322/97 du Conseil du 17 février 1997
-relatif à la statistique communautaire11, dans sa version du 31 octobre 2003;
 RS 431.903
-RS 0.431.026.81
-JO L 52 du 22.2.1997, p. 1, modifié par le Règlement (CE) no 1882/2003 (JO L 284 du
-31.10.2003, p. 1).
 
 3
 
 431.012.1
-b.
 
 Statistique
+
+1bis Pour la communication de données individuelles dans le cadre de l’Accord du
+26 octobre 2004 entre la Confédération suisse et l’Union européenne relatif à la
+coopération dans le domaine statistique10, sont applicables:
+
+a.
+
+les dispositions du Règlement (CE) no 322/97 du Conseil du 17 février 1997
+relatif à la statistique communautaire11, dans sa version du 31 octobre 2003;
+
+b.
 
 les dispositions du Règlement (CE) no 831/2002 de la Commission du
 17 mai 2002 portant modalité d’application du règlement CE no 322/97 relatif à la statistique communautaire en ce qui concerne l’accès aux données
@@ -252,10 +250,9 @@ Répartition des frais
 
 les frais résultant de la préparation et de l’exécution des relevés, ainsi que de
 l’exploitation et de la publication des résultats. Les cantons et les communes prennent à leur charge les frais occasionnés par leur participation.
-2 Les cantons et les communes prennent à leur charge le surplus de frais occasionné
 
-par les relevés supplémentaires prévus à l’art. 4. Les dérogations à cette disposition
-sont mentionnées en annexe.
+10
+11
 
 12
 
@@ -263,20 +260,25 @@ sont mentionnées en annexe.
 
 4
 
-Le texte des ordonnances peut être obtenu auprès de l’Office fédéral de la statistique,
-2010 Neuchâtel, ou consulté à l’adresse Internet www.eur-lex.europa.eu.
+RS 0.431.026.81
+JO L 52 du 22.2.1997, p. 1, modifié par le Règlement (CE) no 1882/2003 (JO L 284 du
+31.10.2003, p. 1). Le texte des ordonnances peut être obtenu auprès de l’Office fédéral de
+la statistique, 2010 Neuchâtel, ou consulté à l’adresse Internet www.eur-lex.europa.eu.
 JO L 133 du 18.5.2002, p. 7, modifié par le Règlement (CE) no 1104/2006 (JO L 197 du
-19.7.2006, p. 3).
-Le texte des ordonnances peut être obtenu auprès de l’Office fédéral de la statistique,
-2010 Neuchâtel, ou consulté à l’adresse Internet www.eur-lex.europa.eu.
+19.7.2006, p. 3). Le texte des ordonnances peut être obtenu auprès de l’Office fédéral de
+la statistique, 2010 Neuchâtel, ou consulté à l’adresse Internet www.eur-lex.europa.eu.
 Introduit par le le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
 (RO 2007 3371).
 
 Exécution des relevés statistiques fédéraux
 
-Art. 1314
-
 431.012.1
+
+2 Les cantons et les communes prennent à leur charge le surplus de frais occasionné
+
+par les relevés supplémentaires prévus à l’art. 4. Les dérogations à cette disposition
+sont mentionnées en annexe.
+Art. 1314
 
 Taxes postales pour les recensements fédéraux
 
@@ -328,7 +330,26 @@ Règlement de traitement
 
 L’OFS édicte un règlement sur le traitement interne des données du registre
 d’échantillonnage.
+
+14
+15
+16
+17
+
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2002, en vigueur depuis le 1er août 2002
+(RO 2002 2067).
+Introduite par le ch. I de l’O du 16 janv. 2008 (RO 2008 315).
+Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
+(RO 2010 3875).
+Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
+(RO 2010 3875).
+
+5
+
+431.012.1
 Art. 13c18
+
+Statistique
 
 Transmission d’échantillons
 
@@ -339,28 +360,6 @@ pas autorisée.
 
 d’échantillonnage ne peuvent être transmises que si elles sont nécessaires pour
 réaliser:
-14
-15
-16
-17
-18
-
-Nouvelle teneur selon le ch. I de l’O du 14 juin 2002, en vigueur depuis le 1er août 2002
-(RO 2002 2067).
-Introduite par le ch. I de l’O du 16 janv. 2008 (RO 2008 315).
-Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
-(RO 2010 3875).
-Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
-(RO 2010 3875).
-Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
-(RO 2010 3875).
-
-5
-
-431.012.1
-
-Statistique
-
 a.
 
 des relevés faisant partie du programme pluriannuel de la statistique fédérale;
@@ -407,6 +406,13 @@ Données relatives aux clients du réseau téléphonique fixe
 
 Par données relatives aux clients du réseau téléphonique fixe de la Suisse (données
 relatives aux clients), on entend:
+
+18
+19
+20
+
+6
+
 a.
 
 le nom et le prénom ou la raison sociale;
@@ -423,7 +429,17 @@ d.
 
 éventuellement la langue de correspondance.
 
+Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
+(RO 2010 3875).
+RS 172.010.1
+Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
+(RO 2010 3875).
+
+Exécution des relevés statistiques fédéraux
+
 Art. 13e21
+
+431.012.1
 
 Livraison des données relatives aux clients
 
@@ -436,23 +452,6 @@ peut convenir avec les fournisseurs de services téléphoniques publics
 (fournisseurs) qu’ils lui livrent directement la langue de correspondance.
 
 3 Il vérifie si les données livrées sont complètes et actuelles.
-
-19
-20
-21
-
-6
-
-RS 172.010.1
-Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
-(RO 2010 3875).
-Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
-(RO 2010 3875).
-
-Exécution des relevés statistiques fédéraux
-
-431.012.1
-
 4 Il communique les défauts constatés au fournisseur concerné. Celui-ci lui livre
 
 directement les données correctes dans un délai de cinq jours ouvrables.
@@ -481,6 +480,23 @@ livraison des données, jusqu’à concurrence de 8000 francs par an.
 
 effectifs occasionnés, jusqu’à concurrence de 2000 francs par an.
 
+21
+22
+23
+
+Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
+(RO 2010 3875).
+Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
+(RO 2010 3875).
+Introduit par le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
+(RO 2010 3875).
+
+7
+
+431.012.1
+
+Statistique
+
 Section 3
 
 Dispositions finales24
@@ -490,15 +506,6 @@ Art. 14
 Abrogation du droit en vigueur
 
 Sont abrogés:
-
-22
-23
-24
-25
-26
-27
-28
-
 1.
 
 l’ordonnance du 25 juin 198625 sur la statistique du mouvement naturel de la
@@ -517,22 +524,6 @@ de la population;
 4.
 
 l’ordonnance du 12 mars 199028 concernant l’enquête suisse sur la population active;
-
-Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
-(RO 2010 3875).
-Introduit par le ch. I de l’O du 18 août 2010, en vigueur depuis le 1er oct. 2010
-(RO 2010 3875).
-Introduit par le ch. I de l’O du 16 janv. 2008 (RO 2008 315).
-[RO 1986 1362]
-[RO 1980 1699]
-[RO 1985 1866]
-[RO 1990 470]
-
-7
-
-431.012.1
-
-Statistique
 
 5.
 
@@ -564,14 +555,11 @@ l’ordonnance du 5 octobre 199233 sur le recensement fédéral du bétail en
 du tourisme;
 13. l’ordonnance du 16 novembre 197837 sur la statistique suisse du tourisme
 dans la parahôtellerie;
-14. l’ordonnance du 17 février 198838 sur la statistique des institutions de prévoyance professionnelle;
-15. l’ordonnance du 16 octobre 199139 concernant l’enquête suisse sur la santé;
-16. l’ordonnance du 9 juin 197540 sur l’exécution de relevés statistiques sur les
-écoles;
-17. l’ordonnance du 5 octobre 199241 concernant les relevés statistiques dans le
-domaine des hautes écoles et de la recherche scientifique;
-18. l’ordonnance du 25 mai 198842 sur la statistique pénitentiaire;
-
+24
+25
+26
+27
+28
 29
 30
 31
@@ -580,15 +568,14 @@ domaine des hautes écoles et de la recherche scientifique;
 34
 35
 36
-37
-38
-39
-40
-41
-42
 
 8
 
+Introduit par le ch. I de l’O du 16 janv. 2008 (RO 2008 315).
+[RO 1986 1362]
+[RO 1980 1699]
+[RO 1985 1866]
+[RO 1990 470]
 [RO 1984 502]
 [RS 3 96]
 RS 951.951
@@ -597,17 +584,18 @@ RS 951.951
 [RO 1988 1510]
 [RO 1991 631]
 [RS 4 297; RO 1951 970 let. A ch. 1 art. 1, 1974 1947]
-[RO 1978 1828]
-[RO 1988 498]
-[RO 1991 2285]
-[RO 1975 1032]
-[RO 1992 1849]
-[RO 1988 1108]
 
 Exécution des relevés statistiques fédéraux
 
 431.012.1
 
+14. l’ordonnance du 17 février 198838 sur la statistique des institutions de prévoyance professionnelle;
+15. l’ordonnance du 16 octobre 199139 concernant l’enquête suisse sur la santé;
+16. l’ordonnance du 9 juin 197540 sur l’exécution de relevés statistiques sur les
+écoles;
+17. l’ordonnance du 5 octobre 199241 concernant les relevés statistiques dans le
+domaine des hautes écoles et de la recherche scientifique;
+18. l’ordonnance du 25 mai 198842 sur la statistique pénitentiaire;
 19. l’ordonnance du 16 octobre 199043 sur le catalogue des établissements destinés à l’exécution des peines et des mesures et à la détention préventive;
 20. la décision du Département fédéral de l’intérieur sur la réalisation d’une analyse sur la récidive44 (disponible en allemand seulement);
 21. l’ordonnance du 26 juin 199145 concernant l’enquête sur la transformation
@@ -621,12 +609,24 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 1993.
 
+37
+38
+39
+40
+41
+42
 43
 44
 45
 46
 47
 
+[RO 1978 1828]
+[RO 1988 498]
+[RO 1991 2285]
+[RO 1975 1032]
+[RO 1992 1849]
+[RO 1988 1108]
 [RO 1990 1663]
 Non publiée au RO.
 [RO 1991 1472]
@@ -693,7 +693,8 @@ Dispositions particulières:
 
 Nouvelle teneur selon le ch. I de l’O du 19 août 2009 (RO 2009 3967). Mise à jour selon
 le ch. II de l’O du 18 août 2010 (RO 2010 3875), le ch. I des O du 14 avril 2010,
-(RO 2010 1647) et du 24 août 2011, en vigueur depuis le 1er oct. 2011 (RO 2011 4035).
+(RO 2010 1647), du 24 août 2011 (RO 2011 4035) et du 12 oct. 2011, en vigueur depuis
+le 1er janv. 2012 (RO 2011 4921).
 
 431.012.1
 
@@ -3210,7 +3211,10 @@ enquête exhaustive
 Milieux interrogés:
 
 services de police cantonaux et
-municipaux
+municipaux, Centre de dommages du
+Département fédéral de la défense, de
+la protection de la population et des
+sports
 
 Renseignement:
 
@@ -3226,14 +3230,13 @@ permanente
 
 Milieux participant à l’enquête:
 
-cantons, communes
+cantons, communes, police militaire
 
 Dispositions particulières:
 
-en vertu de l’ordonnance
-du 14 avril 2010 sur le registre
-des accidents de la route (ORAR;
-RS 741.57)
+en vertu de l’ordonnance du 14 avril
+2010 sur le registre des accidents de
+la route (ORAR; RS 741.57)
 
 61
 
