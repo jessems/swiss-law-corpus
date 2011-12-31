@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "837.1"
 title: "Gesetz über die Beschäftigung und die Massnahmen zugunsten von Arbeitslosen"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/98671/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/98672/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19321"
 format: "pdf"
 ---
@@ -13,14 +13,13 @@ format: "pdf"
 -1-
 
 Loi
-sur l'emploi et les mesures en faveur
-des chômeurs (LEMC)
+sur l'emploi et les mesures en faveur des chômeurs
+(LEMC)
 du 23 novembre 1995
-
 Le Grand Conseil du canton du Valais
 vu les articles 40 et 41, alinéa 2, de la loi fédérale du 6 octobre 1989 sur le
-service de l'emploi et la location de services (LSE) entrée en vigueur le
-1er juillet 1991;
+service de l'emploi et la location de services (LSE) entrée en vigueur le 1er
+juillet 1991;
 vu l'article 113 de la loi fédérale du 25 juin 1982 sur l'assurance-chômage
 obligatoire et l'indemnité en cas d'insolvabilité (LACI);
 vu les dispositions des articles 31 al. 1 et 42 al. 1 et 2 de la Constitution
@@ -33,6 +32,7 @@ Article premier
 
 Exécution et mesures complémentaires en faveur des
 chômeurs
+
 La présente loi règle:
 a) l'exécution de la législation fédérale sur le service de l'emploi et la location
 de services ainsi que sur l'assurance-chômage;
@@ -53,15 +53,18 @@ sociales du personnel temporaire soient conformes aux normes usuelles et
 contractuelles des professions concernées.
 
 Chapitre 3: Service public de l'emploi
-Section 1: Organisation des autorités du marché du travail
+Section 1:
+
+Organisation des autorités du marché du travail
+
 Art. 3
 Autorités
 Les autorités du marché du travail dans le canton se composent de:
 a) l'Office cantonal du travail;
+b) les offices communaux du travail;
 
 837.1
--2b) les offices communaux du travail;
-c) les offices régionaux de placement (ORP);
+-2c) les offices régionaux de placement (ORP);
 d) les commissions tripartites.
 Art. 4
 Offices communaux du travail
@@ -82,35 +85,54 @@ associations au sens de la loi sur le régime communal, créer un office
 intercommunal du travail pour l'exécution des tâches qui leur incombent en
 vertu de la présente législation. L'accord de l'Office cantonal du travail doit
 être requis.
-Art. 5
-Création des offices régionaux de placement
+Art. 5 2
+
+Offices régionaux de placement
+
 1
-Le Conseil d'Etat désigne les ORP et délimite le territoire de leurs activités,
-les communes concernées entendues.
+
+Le Conseil d’Etat désigne les ORP qui sont rattachés à l’Office cantonal du
+travail. Il délimite le territoire de leurs activités, les communes concernées
+entendues.
 2
-Il ne peut être créé plus d'un ORP par région socio-économique. En cas de
-faible chômage, l'activité d'un ORP peut être étendue à plusieurs régions par
-décision du Conseil d'Etat.
+En cas de faible chômage, l’activité d’un ORP peut être étendue par décision
+du Conseil d’Etat.
 3
 L'ORP est implanté dans une commune-centre.
 4
 Le Conseil d'Etat peut conclure des accords intercantonaux en vue de la
 création et de l'exploitation d'ORP communs lorsque la structure des marchés
 régionaux de l'emploi les justifient.
-Art. 6
-Exploitation des offices régionaux de placement
+Art. 6 2
 1
-Les communes rattachées à un même ORP concluent une convention ou
-s'associent pour l'engagement du personnel et l'exploitation des ORP.
+
+Statut du personnel des offices régionaux de placement
+
+Le Conseil d’Etat engage les collaborateurs des ORP pour une durée
+déterminée ou indéterminée. Les rapports de travail sont régis par le droit
+public.
 2
-L'Office cantonal du travail participe à la présélection des candidats aux
-postes de conseillers régionaux en personnel.
+Sous réserve de dispositions spéciales édictées par le Conseil d’Etat, la
+législation cantonale sur le personnel de l’Etat est applicable. Le Conseil
+d’Etat fait notamment en sorte que l’effectif du personnel puisse en tout temps
+être adapté aux besoins du marché du travail (évolution du nombre de
+demandeurs d’emploi) et par là-même aux moyens financiers mis à disposition
+par le Fonds fédéral de compensation de l’assurance-chômage.
 3
-Les conseillers régionaux en personnel sont engagés sous forme de contrats
-de droit privé. Le Conseil d'Etat règle les conditions-cadres d'engagement.
+Abrogé
 4
 Le nombre des conseillers régionaux en personnel tient compte de celui des
 demandeurs d'emploi.
+
+837.1
+-3Art. 6bis
+
+2
+
+Collaboration de l’Office cantonal du travail avec les communes et
+les régions socio-économiques
+L’Office cantonal du travail veille à instaurer une collaboration étroite et
+efficace avec les communes et les régions socio-économiques.
 Art. 7
 Commissions tripartites
 1
@@ -119,9 +141,7 @@ Conseil d'Etat. Elle est composée d'un nombre égal de représentants des
 travailleurs, des employeurs et des autorités du marché de l'emploi.
 2
 Une commission tripartite peut appuyer plusieurs ORP.
-
-837.1
--3Art. 8
+Art. 8
 Système d'information
 1
 L'Office cantonal du travail, les ORP et les offices communaux où sont
@@ -132,19 +152,26 @@ demandeurs d'emploi et les places vacantes.
 Le système d'information est utilisé pour le service du placement,
 l'observation du marché du travail et l'établissement de statistiques à ce sujet.
 
-Section 2: Compétences
+Section 2:
 Art. 9
+
+2
+
+Compétences
 Office cantonal du travail
+
 1
+
 L'Office cantonal du travail est responsable de l'exécution des prescriptions
 sur le service public de l'emploi.
 2
-Il exerce la surveillance des offices communaux du travail et des ORP,
-coordonne et approuve leurs actions, arrête les directives nécessaires et veille
-à la formation et au perfectionnement de leurs collaborateurs.
+Il exerce la surveillance des offices communaux du travail, coordonne et
+approuve leurs actions, arrête les directives nécessaires et veille à la formation
+et au perfectionnement de leurs collaborateurs.
 3
 Il veille à instaurer une collaboration efficace:
-a) entre les organes compétents en matière de placement et d'assurancechômage;
+a) entre les organes compétents en matière de placement et
+d'assurance-chômage;
 b) avec les entreprises privées de placement;
 c) avec les associations d'employeurs et de travailleurs ainsi qu'avec d'autres
 organisations professionnelles et spécialisées s'occupant de placement;
@@ -154,10 +181,18 @@ Il collabore avec d'autres organismes publics et privés, notamment avec les
 services de la formation et de l'orientation professionnelles, de la protection
 des travailleurs et des relations du travail, ainsi qu'avec les divers organes des
 assurances sociales.
+5
+L’Office cantonal du travail délègue aux communes qui en font la demande
+la compétence de procéder à l’inscription et à la désinscription des
+demandeurs d’emploi, dans la mesure où le droit fédéral ne s’y oppose pas.
+Les communes financent elles-mêmes les frais inhérents à ces tâches qui leur
+sont déléguées.
 Art. 10
+
 Offices communaux du travail
-1
-Les offices communaux du travail exécutent les prescriptions sur le service
+
+837.1
+-4Les offices communaux du travail exécutent les prescriptions sur le service
 public de l'emploi qui leur incombent en vertu de la présente législation.
 2
 Ils enregistrent les demandeurs d'emploi qui se présentent et les places
@@ -167,9 +202,14 @@ placement.
 Ils dirigent vers l'ORP tous les demandeurs d'emploi pour lesquels ses
 services sont nécessaires. Ils s'efforcent de placer les autres demandeurs
 d'emploi.
-Art. 11
-Offices régionaux de placement
 1
+
+Art. 11 2
+
+Offices régionaux de placement
+
+1
+
 Les ORP entretiennent des contacts réguliers avec les entreprises de la
 région.
 2
@@ -179,14 +219,15 @@ disposition des employeurs dans leurs recherches de personnel.
 Ils s'efforcent de pourvoir les places vacantes et de placer la main-d'oeuvre
 de manière appropriée. Ils coopèrent notamment avec les entreprises privées
 de placement liées par convention-cadre avec l'Office cantonal du travail.
-
-837.1
--44
-
+4
 Lors de l'exécution de ces tâches, ils collaborent avec les instances
 poursuivant des buts similaires, notamment avec le Centre d'information et
 d'orientation pour adultes (CIO), les associations professionnelles ainsi que
 d'autres organisations s'occupant de placement.
+5
+Les ORP sont compétents pour procéder à l’inscription et à la désinscription
+des demandeurs d’emploi, dans la mesure où cette compétence n’a pas été
+déléguée. La procédure est réglée par le règlement.
 Art. 12
 Commissions tripartites
 1
@@ -208,21 +249,30 @@ fédérale.
 3
 Le Conseil d'Etat fixe les modalités.
 
-Section 3: Financement
+Section 3:
+
+Financement
+
 Art. 14
 Prise en charge des coûts
 1
 La commune supporte les coûts liés à la gestion de son office communal du
 travail.
-2
-Le Fonds cantonal pour l'emploi finance les coûts d'installation et
-d'exploitation des ORP qui ne sont pas pris en charge par l'assurancechômage.
+
+837.1
+-5Le Fonds cantonal pour l'emploi finance les coûts d'installation et
+d'exploitation des ORP qui ne sont pas pris en charge par
+l'assurance-chômage.
 3
 Les coûts engendrés par la coopération avec les entreprises privées de
 placement (art. 13 alinéa 2) sont également supportés par le Fonds cantonal
 pour l'emploi.
+2
 
-Section 4: Annonces obligatoires par les employeurs
+Section 4:
+
+Annonces obligatoires par les employeurs
+
 Art. 15
 Licenciements
 1
@@ -230,8 +280,8 @@ L'employeur est tenu d'annoncer à l'Office cantonal du travail, les
 licenciements et les fermetures d'entreprises touchant au moins six
 travailleurs.
 2
-L'annonce doit intervenir le plus tôt possible, mais au plus tard au moment
-de la résiliation des contrats de travail.
+L'annonce doit intervenir le plus tôt possible, mais au plus tard au moment de
+la résiliation des contrats de travail.
 3
 L'Office cantonal du travail informe l'ORP et l'office communal du travail
 concernés des licenciements annoncés.
@@ -239,15 +289,16 @@ Art. 16
 Places vacantes
 En cas de chômage prononcé et persistant, le Conseil d'Etat peut introduire
 l'obligation d'annoncer les places vacantes dans les branches particulièrement
-
-837.1
--5touchées, respectivement dans toutes les branches, sans préjudice du droit
+touchées, respectivement dans toutes les branches, sans préjudice du droit
 patronal de choisir librement son personnel.
 
 Chapitre 4: Assurance-chômage
-Art. 17
+Art. 17 2
+
 Compétence et exécution
+
 1
+
 Dans la mesure où la compétence d'une autre autorité n'est pas expressément
 réservée, l'Office cantonal du travail est l'autorité cantonale compétente pour
 l'application des dispositions fédérales sur l'assurance-chômage. Il prononce
@@ -258,8 +309,7 @@ s'astreignent pas aux mesures prescrites.
 Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la
 législation fédérale.
 3
-Il fixe notamment les jours du contrôle par pointage et peut ordonner sa
-suppression.
+Abrogé
 4
 Il décide de la délégation de tâches aux ORP.
 Art. 18
@@ -269,10 +319,12 @@ Les offices communaux du travail enregistrent les chômeurs, les dirigent
 immédiatement vers la caisse de leur choix et exécutent les prescriptions sur le
 contrôle.
 2
-Ils conseillent les chômeurs et dirigent vers l'ORP tous ceux pour lesquels
-ses services sont nécessaires. Ils s'efforcent de placer les autres chômeurs en
-les assignant à des emplois convenables.
-Art. 19
+Ils conseillent les chômeurs et dirigent vers l'ORP tous ceux pour lesquels ses
+services sont nécessaires. Ils s'efforcent de placer les autres chômeurs en les
+assignant à des emplois convenables.
+
+837.1
+-6Art. 19
 Offices régionaux de placement
 1
 Les ORP convoquent les chômeurs qui leur sont annoncés à un entretien
@@ -302,10 +354,7 @@ Caisse publique cantonale de chômage
 Le canton gère une caisse publique cantonale de chômage.
 2
 La caisse est un établissement autonome de droit public.
-
-837.1
--63
-
+3
 Le Conseil d'Etat fixe son organisation et sa gestion dans un règlement et est
 responsable, en sa qualité de fondateur, envers les autorités fédérales.
 Art. 21
@@ -316,7 +365,10 @@ Conception sont les jours fériés cantonaux qui donnent droit à l'indemnité
 lorsqu'ils tombent sur un jour ouvrable.
 
 Chapitre 5: Mesures de réinsertion professionnelle
-Section 1: Champ d'application
+Section 1:
+
+Champ d'application
+
 Art. 22
 Mesures
 Sont considérées comme mesures de réinsertion professionnelle:
@@ -324,10 +376,14 @@ a) les mesures relatives au marché du travail financées tout ou partie par
 l'assurance-chômage;
 b) les mesures complémentaires cantonales de réinsertion professionnelle.
 
-Section 2: Mesures relatives au marché du travail
-et indemnités journalières versées en compensation
-de mesures manquantes
-Art. 23
+Section 2:
+
+Mesures relatives au marché du travail et indemnités
+journalières versées en compensation de mesures
+manquantes
+
+837.1
+-7Art. 23
 Participations financières
 1
 Des participations sont accordées pour les mesures relatives au marché du
@@ -359,18 +415,18 @@ Le Conseil d'Etat répartit chaque année le contingent de mesures relatives au
 marché du travail que le canton doit mettre à disposition. La répartition se fait
 par ORP, compte tenu de la population active et du taux de chômage recensés
 sur leurs territoires d'activité respectifs.
-
-837.1
--72
-
+2
 Lorsque le nombre de mesures organisées sur le territoire d'activité d'un ORP
 n'atteint pas celui fixé selon l'alinéa précédent, les communes de l'ORP
 concerné et le Fonds cantonal pour l'emploi financent, à raison de 50 pour
 cent chacun, la part des indemnités journalières compensatoires mise à la
 charge du canton. Le Conseil d'Etat fixe la clé de répartition.
 
-Section 3: Mesures complémentaires cantonales de réinsertion
+Section 3:
+
+Mesures complémentaires cantonales de réinsertion
 professionnelle
+
 Art. 26
 Mesures
 Sont prévues au titre des mesures complémentaires cantonales de réinsertion
@@ -382,7 +438,9 @@ d) les études en matière de marché de l'emploi qui ne sont pas subventionnée
 par l'assurance-chômage;
 e) d'autres mesures qui servent à l'intégration et qui ne sont pas
 subventionnées par l'assurance-chômage.
-Art. 27
+
+837.1
+-8Art. 27
 Allocations cantonales d'initiation au travail: conditions
 1
 Des allocations cantonales d'initiation au travail peuvent être versées en
@@ -392,12 +450,13 @@ cette période elles peuvent escompter un engagement aux conditions usuelles
 dans la branche et la région.
 2
 Peuvent bénéficier des allocations cantonales d'initiation au travail:
-a) les chômeurs ayant épuisé leurs droits aux prestations de l'assurancechômage;
+a) les chômeurs ayant épuisé leurs droits aux prestations de
+l'assurance-chômage;
 b) les personnes ayant exercé une activité indépendante et qui n'ont de ce fait
 pas droit aux prestations de l'assurance-chômage.
 3
-Le bénéficiaire présente la demande d'allocation à l'autorité compétente
-avant le début de la mise au courant.
+Le bénéficiaire présente la demande d'allocation à l'autorité compétente avant
+le début de la mise au courant.
 4
 Le Conseil d'Etat règle les détails. Il peut élargir le cercle des bénéficiaires
 pour favoriser la reconversion et la réintégration professionnelles.
@@ -419,9 +478,7 @@ Les allocations cantonales d'initiation au travail sont versées par
 l'intermédiaire de l'employeur, en complément du salaire convenu.
 L'employeur doit payer les cotisations usuelles aux assurances sociales sur
 l'intégralité du salaire et prélever la part du travailleur.
-
-837.1
--8Art. 29
+Art. 29
 Contributions cantonales aux frais de déplacement: conditions
 1
 Les travailleurs auxquels il n'a pas été possible d'attribuer un travail
@@ -442,7 +499,9 @@ précédente.
 La demande de prestations au sens de l'alinéa 1 doit être présentée à l'autorité
 compétente avant l'épuisement du droit aux contributions fédérales
 correspondantes ou avant la prise d'un emploi à l'extérieur.
-Art. 30
+
+837.1
+-9Art. 30
 Montant et durée
 1
 La contribution cantonale aux frais de déplacement quotidien couvre les frais
@@ -472,7 +531,8 @@ participer les entreprises privées, les institutions et les associations à
 l'exécution de la mesure.
 2
 Peuvent bénéficier d'emplois temporaires:
-a) les chômeurs ayant épuisé leurs droits aux prestations de l'assurancechômage;
+a) les chômeurs ayant épuisé leurs droits aux prestations de
+l'assurance-chômage;
 b) les personnes ayant exercé une activité indépendante et qui n'ont de ce fait
 pas droit aux prestations de l'assurance-chômage.
 3
@@ -480,9 +540,7 @@ L'emploi temporaire a un caractère subsidiaire par rapport à l'allocation
 cantonale d'initiation au travail.
 4
 La prise d'un emploi temporaire proposé est obligatoire.
-
-837.1
--9Art. 32
+Art. 32
 Montant et durée
 1
 La rémunération correspond au maximum à celle versée à un chômeur qui
@@ -493,15 +551,18 @@ Art. 33
 Autres mesures
 Le Conseil d'Etat peut prévoir d'autres mesures qui servent à l'intégration et
 qui ne sont pas subventionnées par l'assurance-chômage.
-Art. 34
-Compétence
+Art. 34 2
 1
+
+Compétence
+
 L'Office cantonal du travail est compétent pour l'application des dispositions
 sur les mesures complémentaires cantonales de réinsertion professionnelle.
 2
-Le Conseil d'Etat édicte les dispositions nécessaires. Il peut déléguer tout ou
-partie des compétences de l'Office cantonal du travail aux ORP.
-Art. 35
+Abrogé
+
+837.1
+- 10 Art. 35
 Financement
 1
 Le Fonds cantonal pour l'emploi finance l'organisation et la réalisation des
@@ -512,18 +573,21 @@ frais liés aux contrats d'insertion. Le Conseil d'Etat fixe les conditions et l
 limites de cette participation.
 
 Chapitre 6: Fonds cantonal pour l'emploi
-Art. 361
+Art. 36 1
+
 Alimentation
+
 1
-Le Fonds cantonal pour l’emploi est un fonds spécial de financement au sens
+
+Le Fonds cantonal pour l'emploi est un fonds spécial de financement au sens
 de la loi sur la gestion et le contrôle administratifs et financiers du canton.
 2
-Le Fonds cantonal pour l’emploi est alimenté par l’Etat et les communes
-conformément aux dispositions de la loi sur l’harmonisation du financement
+Le Fonds cantonal pour l'emploi est alimenté par l'Etat et les communes
+conformément aux dispositions de la loi sur l'harmonisation du financement
 des régimes sociaux et d'insertion socio-professionnelle.
 3
-Le Grand Conseil arrête lors de la fixation du budget de l’Etat le montant
-global affecté au Fonds cantonal pour l’emploi pour l’exercice à venir. Les
+Le Grand Conseil arrête lors de la fixation du budget de l'Etat le montant
+global affecté au Fonds cantonal pour l'emploi pour l'exercice à venir. Les
 communes versent périodiquement leurs contributions au fonds.
 Art. 37
 Utilisation
@@ -541,9 +605,7 @@ e) au cofinancement des indemnités journalières versées en compensation des
 mesures manquantes (art. 25, al. 2);
 f) au financement des mesures complémentaires cantonales de réinsertion
 professionnelle (art. 26ss);
-
-837.1
-- 10 g) à la couverture des frais de formation et de perfectionnement du personnel
+g) à la couverture des frais de formation et de perfectionnement du personnel
 de placement;
 h) au financement des coûts d'intérêt des prêts octroyés par le canton au fonds
 de compensation de l'assurance-chômage.
@@ -560,23 +622,26 @@ Gestion
 La Caisse publique cantonale de chômage est chargée de la gestion du Fonds
 cantonal pour l'emploi et du paiement des mesures complémentaires
 cantonales de réinsertion professionnelle.
-2
-Les frais d'administration et de gestion sont pris en charge par le fonds. Le
+
+837.1
+- 11 Les frais d'administration et de gestion sont pris en charge par le fonds. Le
 Conseil d'Etat détermine les frais à prendre en compte.
 3
 L'Inspectorat cantonal des finances fonctionne comme organe de contrôle.
+2
 
 Chapitre 7: Voies de droit et dispositions pénales
-Section 1: Autorités de recours
-Art. 39
+Section 1:
+
 Autorités de recours
+
+Art. 39 2 Autorités de recours
 Les autorités de recours sont:
-a) l'Office cantonal du travail s'il s'agit de décisions des offices communaux
-du travail prises en vertu de la présente loi;
-b) la Commission de recours en matière de chômage, s'il s'agit de décisions,
-de l'Office cantonal du travail, des ORP et des caisses de chômage prises
-en vertu de la loi fédérale sur l'assurance-chômage et des dispositions
-relatives aux mesures complémentaires cantonales;
+a) abrogé
+b) le Tribunal cantonal des assurances, s'il s'agit de décisions, de l'Office
+cantonal du travail, des ORP et des caisses de chômage prises en vertu de
+la loi fédérale sur l'assurance-chômage et des dispositions relatives aux
+mesures complémentaires cantonales;
 c) les autorités compétentes en vertu de la loi sur la procédure et la juridiction
 administratives s'il s'agit des autres décisions de l'Office cantonal du
 travail;
@@ -585,91 +650,26 @@ placement passé entre le placeur privé et le demandeur d'emploi (art. 10
 LSE) ainsi que ceux qui relèvent d'un contrat de travail passé entre le
 bailleur de services et le travailleur (art. 23 LSE).
 
-Section 2: Procédure de recours devant l'Office cantonal
-du travail
-Art. 40
-Délai de recours et procédure
-1
-Les décisions des offices communaux du travail prises en vertu de la
-présente loi peuvent faire l'objet d'un recours à interjeter, dans les dix jours,
-auprès de l'Office cantonal du travail.
-2
-La procédure est simple, rapide et gratuite.
+Section 2:
 
-837.1
-- 11 -
+Procédure de recours devant l'Office cantonal du
+travail
+
+Art. 40 2
+Abrogé
 
 Section 3:
 
-Procédure devant la Commission cantonale
-de recours en matière de chômage
+Procédure devant la Commission cantonale de
+recours en matière de chômage
 
-Art. 41
-Organisation
-1
-La Commission cantonale de recours en matière de chômage (la
-Commission) est composée d'un président, de deux présidents substituts, de
-formation juridique, de deux membres assesseurs ainsi que de quatre
-assesseurs substituts. Elle est assistée de greffiers en principe de formation
-juridique.
-2
-La Commission siège valablement à trois membres, dont le président ou un
-président substitut. Plusieurs cours peuvent siéger simultanément.
-3
-Le Conseil d'Etat nomme, au début de chaque période administrative, les
-présidents et les membres de la Commission.
-4
-Un président et deux assesseurs au moins sont de langue allemande.
-5
-L'instruction et le greffe sont assurés par le Service social de protection des
-travailleurs et des relations du travail.
-Art. 42
+Art. 41 à 46 2
+Abrogés
 
-Procédure
+Section 4:
 
-1
+Dispositions complémentaires
 
-La procédure est simple et rapide.
-2
-Il n'y a pas de féries en procédure devant la Commission.
-Art. 43
-Délai de recours
-Le recours est déposé dans les 30 jours dès la notification de la décision.
-Art. 44
-
-Décision sur recours
-
-1
-
-La Commission établit d'office les faits et apprécie librement les moyens de
-preuve; elle n'est pas liée par les conclusions des parties. Elle statue sur la
-base du dossier.
-2
-Lorsque la Commission entre en matière, elle statue elle-même sur le fond
-ou renvoie le dossier avec des instructions obligatoires à l'autorité inférieure
-pour qu'elle se prononce à nouveau.
-Art. 45
-Effet suspensif
-Le recours n'a pas d'effet suspensif, sauf lorsqu'il est interjeté à l'encontre
-d'une décision exigeant la restitution de prestations en application de l'article
-95 LACI.
-Art. 46
-1
-
-Frais et dépens
-
-La procédure est gratuite sauf en cas de recours téméraire.
-Dans les causes complexes, la Commission peut allouer, sur requête, des
-dépens au recourant ayant obtenu entièrement ou partiellement gain de cause.
-3
-Le dispositif indique le montant des dépens alloués qui sont mis à la charge
-de la partie déboutée.
-2
-
-837.1
-- 12 -
-
-Section 4: Dispositions complémentaires
 Art. 47
 Procédure administrative
 1
@@ -682,7 +682,9 @@ Art. 48
 Procédure civile
 Le Tribunal du travail applique de manière analogique la procédure civile en
 matière de contestations de droit civil résultant du contrat de travail.
-Art. 49
+
+837.1
+- 12 Art. 49
 Dispositions pénales
 1
 Celui qui contrevient aux dispositions de la présente loi, à ses dispositions
@@ -702,10 +704,11 @@ respectivement par l'Office cantonal du travail, est susceptible de réclamation
 puis d'appel auprès du juge instructeur qui prononce en dernière instance
 cantonale.
 4
-Les délits prévus aux articles 105 et 107 de la loi fédérale sur l'assurancechômage, et 39 alinéa 4, de la loi fédérale sur le service de l'emploi et la
-location de services, si la peine à infliger est l'emprisonnement, relèvent des
-autorités pénales ordinaires qui statuent en application du Code de procédure
-pénale.
+Les délits prévus aux articles 105 et 107 de la loi fédérale sur
+l'assurance-chômage, et 39 alinéa 4, de la loi fédérale sur le service de
+l'emploi et la location de services, si la peine à infliger est l'emprisonnement,
+relèvent des autorités pénales ordinaires qui statuent en application du Code
+de procédure pénale.
 5
 L'Office cantonal du travail ainsi que les autres organes chargés de
 l'application de la loi dénoncent au juge pénal les infractions qu'ils constatent
@@ -724,9 +727,7 @@ présente loi.
 2
 L'Office cantonal du travail est compétent pour l'exécution, sauf dispositions
 contraires de la loi.
-
-837.1
-- 13 Art. 51
+Art. 51
 Dispositions transitoires
 1
 Les mesures décidées dont l'exécution a débuté avant l'entrée en vigueur de
@@ -741,15 +742,18 @@ présente législation.
 3
 Dès l'entrée en vigueur de la présente loi, les procédures pendantes sont
 jugées d'après le nouveau droit.
-Art. 52
+
+837.1
+- 13 Art. 52
 Modification du droit en vigueur
 La loi du 14 novembre 1984 concernant l'exécution de la loi fédérale du
 19 avril 1978 sur la formation professionnelle est complétée comme suit:
 Art. 10bis (nouveau)
 1
 Les offices d'orientation scolaire et professionnelle exploitent un centre
-d'information et d'orientation pour adultes (CIO) par région socioéconomique. Le Conseil d'Etat peut cependant étendre l'activité d'un CIO à
-plusieurs régions.
+d'information et d'orientation pour adultes (CIO) par région
+socio-économique. Le Conseil d'Etat peut cependant étendre l'activité d'un
+CIO à plusieurs régions.
 2
 Les CIO assurent l'orientation et la réorientation des adultes, notamment des
 chômeurs, avec la collaboration des offices régionaux de placement (ORP). Ils
@@ -771,25 +775,42 @@ Référendum facultatif et entrée en vigueur
 La présente loi est sujette au référendum facultatif.
 2
 Le Conseil d'Etat fixe la date de son entrée en vigueur.
-Ainsi adopté en seconds débats en séance du Grand Conseil, à Sion, le
-23 novembre 1995.
+Ainsi adopté en seconds débats en séance du Grand Conseil, à Sion, le 23
+novembre 1995.
 Le président du Grand Conseil: Jean-René Fournier
 Les secrétaires: Florian Boisset, Herbert Marty
-Intitulé et modifications
+Dispositions transitoires de la modification du 15 septembre 2011:
+1
+A la suite de l’intégration des ORP en son sein, l’Etat du Valais est chargé
+de procéder à la reprise des rapports de travail des collaborateurs des ORP
+avec effet dès l’entrée en vigueur de la présente modification de loi.
+2
+Les contrats de bail concernant les locaux des ORP doivent également être
+repris par l’Etat du Valais dans un délai maximum de quatre mois dès l’entrée
+en vigueur de la présente modification de loi.
+
+837.1
+- 14 Intitulé et modifications
+1
+
+Modification du 8.04.2004
+2
+Nouvelle teneur selon le ch. II/20 de la loi
+concernant la deuxième étape de la mise en
+oevre de la réforme de la pérequation
+financière et de la répartition des tâches entre
+la Confédération, le canton et les communes
+du 15.09.2011
+
+Powered by TCPDF (www.tcpdf.org)
 
 Publication
+RO/VS 1996, 61
+BO No 19/2004
+BO No 38/2011
 
 Entrée en
 vigueur
-
-L sur l’emploi et les mesures en faveur des
-chômeurs du 13 novembre 1995
-1
-modification du 8 avril 2004: n.t.: art. 36
-a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
-
-RO/VS 1996, 61
-BO No 19/2004
-
-1.5.1996
-1.1.2005
+1.05.1996
+1.01.2005
+1.01.2012
