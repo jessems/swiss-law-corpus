@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/670"
 title: "Verordnung vom 26. September 2008 über die Abgabe zur Sanierung von Altlasten (VASA)"
 short: "VASA"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/670/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-670-20090101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/670/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-670-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 814.681
 
 (VASA)
-vom 26. September 2008 (Stand am 1. Januar 2009)
+vom 26. September 2008 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 32e Absätze 1, 2 und 5 des Umweltschutzgesetzes
@@ -404,9 +404,9 @@ Art. 16
 
 Zusicherung und Auszahlung der Abgeltungen
 
-1 Sind die Voraussetzungen für die Abgeltung erfüllt, so sichert das BAFU im
+1 Sind die Voraussetzungen für die Abgeltung erfüllt, so sichert das BAFU im Rah-
 
-Rahmen der vorhandenen Mittel eine Abgeltung zu und legt den voraussichtlichen
+men der vorhandenen Mittel eine Abgeltung zu und legt den voraussichtlichen
 Abgeltungsbetrag fest.
 2 Es verfügt die Auszahlung der Abgeltungen, wenn:
 
@@ -466,22 +466,7 @@ Abgabe zur Sanierung von Altlasten
 3 Die Kantone unterstützen das BAFU beim Vollzug dieser Verordnung. Insbeson-
 
 dere informieren sie das BAFU unverzüglich, wenn sie feststellen, dass abgabepflichtige Personen unvollständige oder falsche Angaben gemacht haben.
-Art. 18
-
-Fachkommission
-
-1 Für die Beratung des BAFU bei der Behandlung von Abgeltungsgesuchen wird
-
-eine Kommission eingesetzt.
-2 Die Kommission beurteilt grundsätzliche Fragen der Umweltverträglichkeit, Wirt-
-
-schaftlichkeit und Technik von Untersuchungs-, Überwachungs- und Sanierungsmassnahmen.
-3 In der Kommission sind das BAFU (zwei Mitglieder und Vorsitz), die Kantone
-
-(vier Mitglieder) und die Wirtschaft (vier Mitglieder) vertreten.
-4 Das UVEK ernennt die Mitglieder der Kommission. Das BAFU beruft diese nach
-
-Bedarf ein.
+Art. 187
 
 5. Kapitel: Schlussbestimmungen
 Art. 19
@@ -516,6 +501,10 @@ Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
 7
 
+Aufgehoben durch Ziff. I 7.3 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), mit Wirkung seit 1. Jan. 2012 (AS 2011 5227).
+
+7
+
 814.681
 
 Schutz des ökologischen Gleichgewichts
@@ -525,54 +514,16 @@ Anhang
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Die Verordnung vom 5. April 20007 über die Abgabe zur Sanierung von Altlasten
+Die Verordnung vom 5. April 20008 über die Abgabe zur Sanierung von Altlasten
 wird aufgehoben.
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
+…9
 
-1. Technische Verordnung vom 10. Dezember 19908
-über Abfälle
-Art. 3 Abs. 7
-…
-Art. 9 Abs. 1 Bst. a
-…
-Art. 16 Abs. 2 Bst. f und Abs. 3 Bst. d
-…
-Anhänge 1–3
-…
-
-7
 8
+9
 
 8
 
 [AS 2000 1398, 2007 4525 Ziff. II 6]
-SR 814.600. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-Abgabe zur Sanierung von Altlasten
-
-814.681
-
-2. Altlasten-Verordnung vom 26. August 19989
-Art. 12
-…
-Art. 16
-…
-Art. 19
-…
-Art. 21 Abs. 1 und 1bis
-…
-Anhänge 1 und 3
-…
-
-9
-
-SR 814.680. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-9
-
-814.681
-
-10
-
-Schutz des ökologischen Gleichgewichts
+Die Änderungen können unter AS 2008 4771 konsultiert werden.
