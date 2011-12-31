@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/839"
 title: "Ordinanza del 27 ottobre 2010 concernente la ricerca agronomica (ORAgr)"
 short: "ORAgr"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/839/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-839-20110101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/839/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-839-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la ricerca agronomica
 915.7
 
 (ORAgr)
-del 27 ottobre 2010 (Stato 1° gennaio 2011)
+del 27 ottobre 2010 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 177 della legge del 29 aprile 19981 sull’agricoltura,
@@ -45,15 +45,13 @@ contribuire all’alimentazione e alla salute umana e animale;
 c.
 
 favorire uno sfruttamento parsimonioso delle risorse naturali quali il suolo,
-l’acqua, l’aria, la flora, la fauna e contribuire al mantenimento e alla promozione della biodiversità come pure a sviluppare e curare paesaggi rurali
-diversificati.
+l’acqua, l’aria, la flora, la fauna e contribuire al mantenimento e alla promozione della biodiversità come pure a sviluppare e curare paesaggi rurali diversificati.
 
 3 La ricerca agronomica della Confederazione è orientata alle esigenze dei beneficiari delle prestazioni, segnatamente:
 
 a.
 
-le persone attive nell’agricoltura e nella filiera alimentare (i produttori,
-inclusi i livelli a monte e a valle, le persone attive nella formazione e nella
+le persone attive nell’agricoltura e nella filiera alimentare (i produttori, inclusi i livelli a monte e a valle, le persone attive nella formazione e nella
 consulenza);
 
 b.
@@ -90,10 +88,10 @@ Art. 3
 
 Consiglio della ricerca agronomica
 
-1 Il Dipartimento federale dell’economia (DFE) istituisce un Consiglio permanente
+1 Il Consiglio federale istituisce un Consiglio permanente della ricerca agronomica
 
-della ricerca agronomica quale organo consultivo. Ne nomina il presidente e gli altri
-membri per un mandato di quattro anni.
+quale organo consultivo. Ne nomina il presidente e gli altri membri per un mandato
+di quattro anni.2
 2 Fanno parte del Consiglio della ricerca:
 
 a.
@@ -108,8 +106,7 @@ specialisti attivi nella ricerca rilevante per l’agricoltura e la filiera alim
 c.
 
 persone che si occupano di questioni relative alla politica della ricerca,
-dell’economia, dell’ambiente e della società rilevanti per l’agricoltura e la
-filiera alimentare.
+dell’economia, dell’ambiente e della società rilevanti per l’agricoltura e la filiera alimentare.
 
 3 Il Consiglio della ricerca tiene conto degli obiettivi politici del Consiglio federale
 
@@ -130,6 +127,11 @@ Agroscope
 1 La Confederazione gestisce sotto il nome di Agroscope le tre stazioni di ricerca
 
 agronomica seguenti:
+
+2
+
+2
+
 a.
 
 Agroscope Changins-Wädenswil (ACW);
@@ -142,6 +144,12 @@ c.
 
 Agroscope Reckenholz-Tänikon (ART).
 
+Nuovo testo giusta il n. I 6.7 dell’O del 9 nov. 2011 (Verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+
+Ricerca agronomica
+
+915.7
+
 2 Il
 
 Consiglio federale conferisce ad Agroscope un mandato di prestazioni per
@@ -150,13 +158,6 @@ l’adempimento dei compiti.
 3 L’organo direttivo di Agroscope è la sua direzione. Quest’ultima emana un rego-
 
 lamento interno per Agroscope.
-
-2
-
-Ricerca agronomica
-
-915.7
-
 4 La direzione si compone dei direttori delle stazioni di ricerca e del membro respon-
 
 sabile della direzione dell’UFAG. Il membro della direzione dell’UFAG assume la
@@ -164,9 +165,9 @@ presidenza.
 5 Ogni stazione di ricerca è diretta da un direttore. Il direttore conclude con l’UFAG
 
 una convenzione sulle prestazioni.
-6 Per le stazioni di ricerca agronomica l’UFAG istituisce gruppi di esperti con fun-
-
-zione consultiva. Disciplina i compiti e le competenze di tali gruppi in un regolamento interno.
+6 Le stazioni di ricerca agronomica istituiscono comitati di esperti.3
+7 Ogni stazione di ricerca decide, a seconda del settore specifico e dei compiti, in
+merito alla composizione dei comitati di esperti e alla loro convocazione.4
 
 Sezione 3: Compiti e competenze di Agroscope
 Art. 5
@@ -180,8 +181,7 @@ ricerca e sviluppo a favore del settore agroalimentare;
 
 b.
 
-consulenza ai politici, perizie, valutazioni e monitoraggio ai sensi della
-ricerca settoriale della Confederazione;
+consulenza ai politici, perizie, valutazioni e monitoraggio ai sensi della ricerca settoriale della Confederazione;
 
 c.
 
@@ -194,12 +194,24 @@ Agroscope Changins-Wädenswil
 ACW è responsabile dei settori seguenti:
 a.
 
+3
+4
+
 per quanto concerne la ricerca e lo sviluppo:
 1. produzione vegetale (coltivazione delle piante e risorse genetiche, campicoltura, sistemi pastorali, viticoltura e enologia, frutticoltura, orticoltura, coltivazione di bacche, di piante medicinali e di piante aromatiche,
 colture protette e altre colture speciali),
 2. basi della protezione fitosanitaria,
 3. qualità e sicurezza dei prodotti vegetali, nonché del loro valore per
 l’alimentazione e la salute umana (inclusa la conservazione e la trasformazione);
+
+Nuovo testo giusta il n. I 6.7 dell’O del 9 nov. 2011 (Verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+Introdotto dal n. I 6.7 dell’O del 9 nov. 2011 (Verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+
+3
+
+915.7
+
+Agricoltura
 
 b.
 
@@ -212,31 +224,20 @@ monitoraggio:
 c.
 
 per quanto concerne i compiti in materia di esecuzione:
-1. esame delle varietà nella campicoltura, riconoscimento di materiale
-vegetale, banca genetica e misure fitosanitarie,
+1. esame delle varietà nella campicoltura, riconoscimento di materiale vegetale, banca genetica e misure fitosanitarie,
+2. esame di prodotti fitosanitari e norme di concimazione per le colture
+campicole e speciali,
+3. controllo dei vini destinati all’esportazione.
 
-3
-
-915.7
-
-Agricoltura
-
-2.
-3.
 Art. 7
 
-esame di prodotti fitosanitari e norme di concimazione per le colture
-campicole e speciali,
-controllo dei vini destinati all’esportazione.
 Agroscope Liebefeld-Posieux
 
 ALP-Haras è responsabile dei settori seguenti:
 a.
 
 per quanto concerne la ricerca e lo sviluppo:
-1. produzione e trasformazione del latte e della carne (in particolare
-foraggiamento nonché produzione di formaggio e preparazione delle
-colture),
+1. produzione e trasformazione del latte e della carne (in particolare foraggiamento nonché produzione di formaggio e preparazione delle colture),
 2. apicoltura, salute e allevamento di api, nonché detenzione e allevamento di cavalli nell’agricoltura,
 3. qualità e sicurezza dei prodotti lattieri, carnei e apistici nonché del loro
 valore per l’alimentazione e la salute umana;
@@ -262,17 +263,24 @@ Art. 8
 Agroscope Reckenholz-Tänikon
 
 ART è responsabile dei settori seguenti:
+a.
 
 4
 
-a.
-
 per quanto concerne la ricerca e lo sviluppo:
-1. produzione agricola e risorse naturali (suolo, acqua, aria, biodiversità,
+
+Ricerca agronomica
+
+1.
+2.
+3.
+
+915.7
+
+produzione agricola e risorse naturali (suolo, acqua, aria, biodiversità,
 paesaggio), mutamenti climatici e agricoltura,
-2. coltivazione di piante foraggere, sistemi di gestione di erbai e campi incentrati sull’agricoltura biologica,
-3. economia agraria e sociale nonché tecnologia agraria (comprese le
-costruzioni rurali e la tecnica dei processi nella detenzione di animali da
+coltivazione di piante foraggere, sistemi di gestione di erbai e campi incentrati sull’agricoltura biologica,
+economia agraria e sociale nonché tecnologia agraria (comprese le costruzioni rurali e la tecnica dei processi nella detenzione di animali da
 reddito);
 
 b.
@@ -281,20 +289,11 @@ per quanto concerne la consulenza ai politici, le perizie, la valutazione e il
 monitoraggio:
 1. bilanci delle sostanze nutritive ed ecobilanci, protezione delle acque e
 del suolo nonché emissioni della detenzione di animali da reddito,
-
-Ricerca agronomica
-
-2.
-3.
-c.
-
-Art. 9
-
-915.7
-
-ripercussioni economiche, ecologiche e sociali delle misure politiche
+2. ripercussioni economiche, ecologiche e sociali delle misure politiche
 nel settore agricolo,
-indicatori ambientali nel settore agricolo;
+3. indicatori ambientali nel settore agricolo;
+
+c.
 
 per quanto concerne i compiti in materia di esecuzione:
 1. basi per la concimazione, concimi aziendali e concimi ottenuti dal riciclaggio, norme di concimazione per la foraggicoltura e metodi di riferimento e riconoscimento dei laboratori autorizzati all’analisi dei concimi e del suolo,
@@ -303,6 +302,9 @@ dell’osservatorio nazionale dei suoli,
 3. riconoscimento delle sementi di tutti i tipi di colture, esame delle varietà nella foraggicoltura,
 4. esame dei dispositivi tecnici e dei veicoli agricoli nonché autorizzazione di attrezzature per le stalle,
 5. esame della situazione economica dell’agricoltura.
+
+Art. 9
+
 Competenze in dettaglio
 
 La direzione di Agroscope definisce in dettaglio le competenze delle stazioni di
@@ -324,6 +326,12 @@ Collaborazione
 ragione delle tematiche settoriali o delle specificità regionali (p. es. caratteristiche
 climatiche, topografiche o del suolo), richiedono lo svolgimento di ricerche in luoghi
 diversi.
+5
+
+915.7
+
+Agricoltura
+
 2 Le stazioni di ricerca collaborano vicendevolmente e con altre istituzioni, segnata-
 
 mente con le amministrazioni pubbliche, le autorità, le scuole universitarie professionali, le università, i politecnici federali, altri istituti di formazione, le organizzazioni professionali o specializzate e le centrali di consulenza nonché con i produttori
@@ -333,13 +341,7 @@ agricoli, l’artigianato e l’economia.
 internazionale, in particolare nel quadro di progetti di ricerca e di sviluppo comuni.
 A tale scopo si prefiggono di ottenere i mezzi finanziari necessari presso organi
 riconosciuti di promozione della ricerca a livello nazionale e internazionale.
-
-5
-
-915.7
 Art. 12
-
-Agricoltura
 
 Diritti su beni immateriali
 
@@ -387,6 +389,13 @@ Contributi per la ricerca
 di ricerca pubblici o privati contributi destinati all’esecuzione di progetti di ricerca
 che servono a realizzare lo scopo e l’orientamento della ricerca agronomica della
 Confederazione ai sensi dell’articolo 1.
+
+6
+
+Ricerca agronomica
+
+915.7
+
 2 I contributi ammontano al massimo al 75 per cento dei costi comprovati e ricono-
 
 sciuti dall’UFAG.
@@ -396,31 +405,25 @@ con il richiedente. Può subordinare il versamento dei contributi a determinate 
 4 La questione della proprietà e dell’esercizio dei diritti sui beni immateriali
 dev’essere disciplinata contrattualmente.
 
-6
-
-Ricerca agronomica
-
-915.7
-
 Sezione 5: Disposizioni finali
 Art. 16
 
 Esecuzione
 
 L’UFAG è incaricato dell’esecuzione della presente ordinanza, sempreché tale
-compito non incomba al DFE.
+compito non incomba al Dipartimento federale dell’economia.
 Art. 17
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 9 giugno 20062 concernente la ricerca agronomica è abrogata.
+L’ordinanza del 9 giugno 20065 concernente la ricerca agronomica è abrogata.
 Art. 18
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2011.
 
-2
+5
 
 [RU 2006 2499]
 
