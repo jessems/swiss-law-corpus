@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/692"
 title: "Postverordnung vom 26. November 2003 (VPG)"
 short: "VPG"
 lang: "de"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/692/20090701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-692-20090701-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/692/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-692-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Postverordnung
 783.01
 
 (VPG)
-vom 26. November 2003 (Stand am 1. Juli 2009)
+vom 26. November 2003 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 3, 4 Absatz 2, 5 Absatz 1, 6 Absätze 1 und 5,
@@ -41,9 +41,8 @@ Post in Konkurrenz mit anderen Anbieterinnen erbringt und zu deren Erbringung di
 
 d.
 
-Poststellen: Publikumseinrichtungen, in denen Dienstleistungen der Post
-angeboten werden; als Poststellen gelten sowohl die von der Post als auch
-die von Dritten betriebenen Einrichtungen;
+Poststellen: Publikumseinrichtungen, in denen Dienstleistungen der Post angeboten werden; als Poststellen gelten sowohl die von der Post als auch die
+von Dritten betriebenen Einrichtungen;
 
 e.
 
@@ -79,8 +78,7 @@ Post
 i.
 
 Paketpost-Schnellsendungen: Pakete, für deren Beförderung das Zweifache
-des Grundpreises der Post für die Beförderung eines Paketes der ersten
-Gewichtsstufe bezahlt wird;
+des Grundpreises der Post für die Beförderung eines Paketes der ersten Gewichtsstufe bezahlt wird;
 
 j.
 
@@ -176,11 +174,11 @@ Verlegung und Schliessung einer Poststelle
 1 Vor der Verlegung oder Schliessung einer Poststelle hört die Post die Behörden der
 
 betroffenen Gemeinden an. Sie strebt eine einvernehmliche Lösung an.
-2 Das Departement beruft eine unabhängige Kommission ein, der das Entscheiddos-
+2 Kommt keine einvernehmliche Lösung zustande, so wird das Entscheiddossier mit
 
-sier mit den Stellungnahmen der Behörden nach Absatz 1 unterbreitet wird, falls
-keine einvernehmliche Lösung zustande kommt; die Kommission beurteilt den
-Zugang zum Universaldienst der betroffenen Region und gibt eine Empfehlung ab.
+den Stellungnahmen der Behörden nach Absatz 1 der ständigen, vom Bundesrat
+eingesetzten unabhängigen Kommission unterbreitet. Die Kommission beurteilt den
+Zugang zum Universaldienst der betroffenen Region und gibt eine Empfehlung ab.6
 3 Die Post entscheidet endgültig; sie berücksichtigt insbesondere das Ergebnis der
 
 Anhörung nach Absatz 1 und die Empfehlung der Kommission nach Absatz 2.
@@ -203,6 +201,9 @@ Zustellung
 Werktagen, mindestens aber an fünf Tagen pro Woche, an das in der Anschrift
 genannte Wohn- oder Geschäftsdomizil zugestellt; abonnierte Zeitungen werden an
 allen Werktagen zugestellt. Die Hauszustellung erfolgt grundsätzlich in allen ganzjährig bewohnten Siedlungen.
+6
+
+Fassung gemäss Ziff. I 7.1 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
 
 3
 
@@ -236,7 +237,7 @@ Zahlungsverkehr
 serhalb des Universaldienstes und die damit zusammenhängenden Vor- und Nebenleistungen wie Kartengeldprodukte und Checkverkehr.
 2 Die Post kann Geldmarktanlagen anbieten, soweit dafür keine Bewilligung nach
 
-dem Börsengesetz vom 24. März 19956 erforderlich ist. Die Bedingungen für das
+dem Börsengesetz vom 24. März 19957 erforderlich ist. Die Bedingungen für das
 Angebot von Geldmarktanlagen werden in der Tresorerievereinbarung zwischen der
 Post und der Eidgenössischen Finanzverwaltung geregelt.
 3 Die Post darf für ihre Kundschaft Konten mit oder ohne Rückzugsbeschränkungen
@@ -258,7 +259,7 @@ Zu den Wettbewerbsdiensten gehören auch die fernmeldetechnische Übertragung
 von Mitteilungen beim Erbringen von Post- und Zahlungsverkehrsdienstleistungen
 sowie die damit zusammenhängenden Vor- und Nebenleistungen wie die Abgabe
 von Softwareprogrammen.
-6
+7
 
 4
 
@@ -292,7 +293,7 @@ Aufsichtsrechtliche Anzeige
 
 1 Jede Person ist berechtigt, bei der Regulationsbehörde Anzeigen zum Universal-
 
-dienst zu machen. Ausgenommen davon sind Anzeigen zu den Preisen des Universaldienstes.7
+dienst zu machen. Ausgenommen davon sind Anzeigen zu den Preisen des Universaldienstes.8
 2 Die Regulationsbehörde klärt den Sachverhalt ab und beantwortet die Anzeige. Die
 
 Post sowie die konzessionierten Anbieterinnen und Anbieter erteilen alle notwendigen Auskünfte und gewähren der Regulationsbehörde Akteneinsicht, soweit dies zur
@@ -312,7 +313,7 @@ gestaltet das Rechnungswesen so aus, dass Kosten und Erlöse der einzelnen Diens
 
 des Universaldienstes festlegen.
 
-7
+8
 
 Fassung gemäss Ziff. I der V vom 22. April 2009, in Kraft seit 1. Juli 2009
 (AS 2009 1665).
@@ -323,7 +324,7 @@ Fassung gemäss Ziff. I der V vom 22. April 2009, in Kraft seit 1. Juli 2009
 
 Post
 
-Art. 188
+Art. 189
 
 Quersubventionierungsverbot
 
@@ -333,7 +334,7 @@ bewerbsdienste nicht mit Erträgen aus dem Universaldienst verbilligt werden.
 2 Sie muss diesen Nachweis auch im Einzelfall auf Anzeige hin oder von Amtes
 
 wegen erbringen.
-Art. 18a 9
+Art. 18a10
 
 Zuständigkeiten
 
@@ -343,7 +344,7 @@ bots.
 2 Die Regulationsbehörde instruiert das Verfahren und vollzieht die Verfügungen
 
 des Departements.
-Art. 1910
+Art. 1911
 
 Unabhängige Prüfung
 
@@ -358,8 +359,7 @@ Absatz 1;
 
 b.
 
-ob die Vorgaben zur Kosten- und Leistungsrechnung nach Artikel 17
-Absatz 1 eingehalten sind;
+ob die Vorgaben zur Kosten- und Leistungsrechnung nach Artikel 17 Absatz 1 eingehalten sind;
 
 c.
 
@@ -384,9 +384,9 @@ Umsatz von mindestens 100 000 Franken erreicht.
 2 Gewerbsmässig handelt, wer Sendungen nach Absatz 1 für Dritte befördert, um
 
 damit einen wirtschaftlichen Erfolg zu erzielen.
-8
 9
 10
+11
 
 6
 
@@ -532,14 +532,7 @@ die Deklaration der Einhaltung des anwendbaren Rechts, der Konzessionsbestimmung
 
 b.
 
-den gemäss
-Umsatz;
-
-Konzessionsumfang
-
-erzielten
-
-mehrwertsteuerpflichtigen
+den gemäss Konzessionsumfang erzielten mehrwertsteuerpflichtigen Umsatz;
 
 c.
 
@@ -677,7 +670,7 @@ Externes Kontrollsystem
 
 Die Regulationsbehörde kann ein externes Kontrollsystem vorsehen, um die von den
 Konzessionärinnen gelieferten Daten auf ihre Richtigkeit zu überprüfen.
-Art. 3611
+Art. 3612
 
 Rechtsschutz
 
@@ -693,19 +686,19 @@ Aufdruck «Helvetia» verwenden.
 2 Das Departement regelt die Herausgabe von Sondermarken mit und ohne Ver-
 
 kaufszuschlag.
-11
+
+12
 
 10
 
-Fassung gemäss Ziff. II 78 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
-(AS 2006 4705).
+Fassung gemäss Ziff. II 78 der V vom 8. Nov. 2006 (Totalrevision der Bundesrechtspflege), in Kraft seit 1. Jan. 2007 (AS 2006 4705).
 
 783.01
 
 Verordnung
 
-9. Abschnitt:12 …
-Art. 38
+9. Abschnitt: …
+Art. 3813
 
 10. Abschnitt:
 Bearbeitung und Weitergabe von Daten über Postadressen
@@ -737,16 +730,15 @@ Dienstleistungen des Universaldienstes und des Zugangs zu diesem sicher;
 
 b.
 
-stellt sie die unabhängige Prüfung der Einhaltung der Grundsätze der Kosten- und Leistungsrechnung sowie des Quersubventionierungsverbotes
-sicher;
+stellt sie die unabhängige Prüfung der Einhaltung der Grundsätze der Kosten- und Leistungsrechnung sowie des Quersubventionierungsverbotes sicher;
 
-c.13 behandelt sie aufsichtsrechtliche Anzeigen nach Artikel 16.
+c.14 behandelt sie aufsichtsrechtliche Anzeigen nach Artikel 16.
 2 Im Übrigen nimmt sie zuhanden des Departements die hoheitlichen Aufgaben im
 
 Postwesen wahr. Insbesondere:
 
-12
 13
+14
 
 a.
 
@@ -756,9 +748,6 @@ b.
 
 bereitet sie Preisentscheide des Departements vor;
 
-c.
-
-evaluiert sie die schrittweise Marktöffnung.
 Aufgehoben durch Ziff. I der V vom 31. Okt. 2007, mit Wirkung seit 1. Jan. 2008
 (AS 2007 5648).
 Fassung gemäss Ziff. I der V vom 22. April 2009, in Kraft seit 1. Juli 2009
@@ -767,8 +756,11 @@ Fassung gemäss Ziff. I der V vom 22. April 2009, in Kraft seit 1. Juli 2009
 11
 
 783.01
+c.
 
 Post
+
+evaluiert sie die schrittweise Marktöffnung.
 
 3 Sie veröffentlicht jährlich einen Tätigkeitsbericht, der insbesondere über relevante
 
@@ -821,8 +813,7 @@ und der Kundenzufriedenheit;
 
 j.
 
-die Absichten zur Weiterentwicklung des Universaldienstes und des
-Zugangs zu diesem;
+die Absichten zur Weiterentwicklung des Universaldienstes und des Zugangs zu diesem;
 
 k.
 
@@ -831,10 +822,9 @@ die Entwicklung der Arbeitsplätze der Post nach kantonaler Gliederung.
 2 Sie informiert die Regulationsbehörde jährlich über die für die nächsten zwei
 
 Kalenderjahre geplanten grundsätzlichen Massnahmen im Universaldienst, insbesondere im Bereich der Dienstleistungen, des Poststellennetzes und der Zustellung.
-3 Sie
+3 Sie erteilt der Regulationsbehörde alle weiteren Auskünfte, die diese für die Erfül-
 
-erteilt der Regulationsbehörde alle weiteren Auskünfte, die diese für die
-Erfüllung ihrer Aufgaben benötigt, und gewährt Akteneinsicht.
+lung ihrer Aufgaben benötigt, und gewährt Akteneinsicht.
 Art. 43
 
 Bearbeitung von Personendaten
@@ -865,16 +855,12 @@ Art. 45
 
 Aufhebung bisherigen Rechts
 
-Die Postverordnung vom 29. Oktober 199714 wird aufgehoben.
+Die Postverordnung vom 29. Oktober 199715 wird aufgehoben.
 Art. 46
 
 Änderung bisherigen Rechts
 
-Die Organisationsverordnung vom 6. Dezember 199915 für das Eidgenössische
-Departement für Umwelt, Verkehr, Energie und Kommunikation wird wie folgt
-geändert:
-Art. 13a
-…
+…16
 Art. 47
 
 Erstmalige Konzessionserteilung
@@ -888,11 +874,11 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-14
 15
+16
 
 [AS 1997 2461, 2000 1662]
-SR 172.217.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+Die Änderung kann unter AS 2003 4753 konsultiert werden.
 
 13
 
