@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.516.1"
 title: "Regierungsbeschluss über die Genehmigung des Tarifvertrags über den Taxpunktwert zu TARMED zwischen der Stiftung Klinik Valens und santésuisse - Die Schweizer Krankenversicherer"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/74374/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/74376/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14725"
 format: "pdf"
 ---
@@ -26,9 +26,6 @@ Art. 1.
 Krankenversicherer abgeschlossene Tarifvertrag3 über den Taxpunktwert zu
 TARMED vom 12. Dezember 2006 wird genehmigt.
 Art. 1a.4
-1 Der zwischen der Stiftung Klinik Valens und santésuisse - Die Schweizer
-Krankenversicherer am 8. / 13. Dezember 2010 vereinbarte Anhang A zum
-Tarifvertrag wird genehmigt.
 Art. 2.
 1 Der Regierungsbeschluss zum Tarifvertrag über den TARMEDTaxpunktwert für Vergütungen der Krankenversicherer für ambulante
 ärztliche Leistungen in der Klinik Valens vom 30. März 20045 wird
@@ -43,10 +40,13 @@ erhoben werden.
 1 nGS 42-45; nGS 44-65; nGS 45-54. Im Amtsblatt veröffentlicht am
 22. Januar 2007, ABl 2007, 299; in Vollzug ab 1. Januar 2006. Geändert
 durch Nachtrag vom 24. Februar 2009, nGS 44-64; II. Nachtrag vom
-9. Februar 2010, nGS 45-53; III. Nachtrag vom 1. Februar 2011, nGS 46-77.
+9. Februar 2010, nGS 45-53; III. Nachtrag vom 1. Februar 2011, nGS 46-77;
+Art. 2 des RRB über den TARMED-Taxpunktwert für die Stiftung Kliniken
+Valens und Walenstadtberg vom 6. März 2012, nGS 47-77 (sGS 331.516.2).
 2 SR 832.10.
 3 Zu beziehen beim Amt für Gesundheitsversorgung des Kantons St.Gallen,
 Gesundheitsdepartement, Davidstrasse 27, 9001 St.Gallen.
-4 Fassung gemäss III. Nachtrag.
+4 Aufgehoben durch RRB über den TARMED-Taxpunktwert für die
+Stiftung Kliniken Valens und Walenstadtberg.
 5 nGS 39-85 (sGS 331.516.1.).
 6 SR 832.10.
