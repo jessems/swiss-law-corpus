@@ -4,266 +4,144 @@ sr: "172.327.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/124"
 title: "Verordnung vom 10. Dezember 2004 über die Schlichtungskommission Gleichstellungsgesetz"
 lang: "de"
-version: "2005-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/124/20050301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-124-20050301-de-pdf-a.pdf"
-format: "pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/124/20120101/de/xml/fedlex-data-admin-ch-eli-cc-2005-124-20120101-de-xml-5.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Schlichtungskommission
-gemäss Gleichstellungsgesetz
-
 172.327.1
 
-vom 10. Dezember 2004 (Stand am 22. Februar 2005)
+Verordnung<br>über die Schlichtungskommission <br>gemäss Gleichstellungsgesetz
+
+vom 10. Dezember 2004 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 13 Absatz 3 des Gleichstellungsgesetzes vom
-24. März 19951 (Gleichstellungsgesetz, GlG),
+
+gestützt auf die Artikel 13 Absatz 3 des Gleichstellungsgesetzes vom <br>24. März 1995[^1] (Gleichstellungsgesetz, GlG),
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-1 Diese Verordnung regelt Organisation und Verfahren der Schlichtungskommission
+<sup>1</sup> Diese Verordnung regelt Organisation und Verfahren der Schlichtungskommission gemäss Gleichstellungsgesetz für das Personal der Bundesverwaltung nach Artikel 6 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^2] (Schlichtungskommission).
 
-gemäss Gleichstellungsgesetz für das Personal der Bundesverwaltung nach Artikel 6
-der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November
-19982 (Schlichtungskommission).
-2 Die Bundesversammlung (für die Parlamentsdienste), die Schweizerische Post, die
+<sup>2</sup> Die Bundesversammlung (für die Parlamentsdienste), die Schweizerische Post, die Schweizerischen Bundesbahnen, das Bundesgericht und der ETH-Rat setzen für ihr Personal je eine eigene Schlichtungskommission ein.
 
-Schweizerischen Bundesbahnen, das Bundesgericht und der ETH-Rat setzen für ihr
-Personal je eine eigene Schlichtungskommission ein.
-Art. 2
+###### Art. 2 Aufgabe
 
-Aufgabe
+<sup>1</sup> Die Schlichtungskommission informiert und berät die Parteien bei Streitigkeiten, die in den Bereich des Gleichstellungsgesetzes fallen. Sie versucht, eine Einigung herbeizuführen.
 
-1 Die Schlichtungskommission informiert und berät die Parteien bei Streitigkeiten,
+<sup>2</sup> Sie informiert das Bundespersonal regelmässig, mindestens jährlich, über ihr Angebot.
 
-die in den Bereich des Gleichstellungsgesetzes fallen. Sie versucht, eine Einigung
-herbeizuführen.
-2 Sie
+###### Art. 3 Unabhängigkeit
 
-informiert das Bundespersonal regelmässig, mindestens jährlich, über ihr
-Angebot.
-Art. 3
+<sup>1</sup> Die Schlichtungskommission ist weisungsungebunden.
 
-Unabhängigkeit
+<sup>2</sup> Sie ist administrativ dem Eidgenössischen Personalamt angegliedert.
 
-1 Die Schlichtungskommission ist weisungsungebunden.
-2 Sie ist administrativ dem Eidgenössischen Personalamt angegliedert.
+# 2. Abschnitt: Organisation
 
-AS 2005 1025
-1
-SR 151.1
-2
-SR 172.010.1
+###### Art. 4 Zusammensetzung und Entschädigung
 
-1
+<sup>1</sup> Der Schlichtungskommission gehören an: die Präsidentin oder der Präsident, die Vizepräsidentin oder der Vizepräsident sowie weitere vier Mitglieder und vier Ersatzmitglieder. Die Mitglieder und Ersatzmitglieder vertreten zu gleichen Teilen die Bundesverwaltung (Arbeitgeberin) und deren Personal. Das Eidgenössische Personalamt hat einen Sitz aus dem Kontingent der Bundesverwaltung inne.
 
-172.327.1
+<sup>2</sup> Die Schlichtungskommission zählt gleich viele Frauen wie Männer.
 
-Ausserparlamentarische Kommissionen
+<sup>3</sup> Die Entschädigungen richten sich nach der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^3].[^4]
 
-2. Abschnitt: Organisation
-Art. 4
+###### Art. 5 Wählbarkeit
 
-Zusammensetzung und Entschädigung
+Die Mitglieder der Schlichtungskommission müssen in Fragen der Gleichstellung von Frau und Mann spezialisiert sein und über eingehende Kenntnisse auf dem Gebiet des Personalwesens, des Arbeits- und Bundespersonalrechts oder der Arbeitswissenschaft verfügen. Die Präsidentin oder der Präsident muss zusätzlich über eine juristische Ausbildung und vorzugsweise über Erfahrung in Mediation verfügen.
 
-1 Der Schlichtungskommission gehören an: die Präsidentin oder der Präsident, die
+###### Art. 6 Wahl
 
-Vizepräsidentin oder der Vizepräsident sowie weitere vier Mitglieder und vier
-Ersatzmitglieder. Die Mitglieder und Ersatzmitglieder vertreten zu gleichen Teilen
-die Bundesverwaltung (Arbeitgeberin) und deren Personal. Das Eidgenössische
-Personalamt hat einen Sitz aus dem Kontingent der Bundesverwaltung inne.
-2 Die Schlichtungskommission zählt gleich viele Frauen wie Männer.
-3 Die Entschädigungen richten sich nach der Kommissionsverordnung vom 3. Juni
+<sup>1</sup> Die Präsidentin oder der Präsident, die Vizepräsidentin oder der Vizepräsident sowie zwei Mitglieder und zwei Ersatzmitglieder werden vom Bundesrat gewählt.
 
-19963.
-Art. 5
-Wählbarkeit
-Die Mitglieder der Schlichtungskommission müssen in Fragen der Gleichstellung
-von Frau und Mann spezialisiert sein und über eingehende Kenntnisse auf dem
-Gebiet des Personalwesens, des Arbeits- und Bundespersonalrechts oder der
-Arbeitswissenschaft verfügen. Die Präsidentin oder der Präsident muss zusätzlich
-über eine juristische Ausbildung und vorzugsweise über Erfahrung in Mediation
-verfügen.
-Art. 6
+<sup>2</sup> Zwei Mitglieder und zwei Ersatzmitglieder werden gewählt von den gesamtschweizerischen Organisationen des Personals der Bundesverwaltung, die nach ihren Statuten dessen Interessen wahrnehmen.
 
-Wahl
+<sup>3</sup> Das Eidgenössische Personalamt koordiniert die Wahlvorbereitungen. Es achtet darauf, dass die doppelte Parität nach Artikel 4 Absätze 1 und 2 eingehalten wird und die Sprachgemeinschaften angemessen vertreten sind.
 
-1 Die Präsidentin oder der Präsident, die Vizepräsidentin oder der Vizepräsident
+###### Art. 7 Sekretariat
 
-sowie zwei Mitglieder und zwei Ersatzmitglieder werden vom Bundesrat gewählt.
-2 Zwei
+<sup>1</sup> Das Sekretariat wird von der Präsidentin oder vom Präsidenten im Mandat geführt.
 
-Mitglieder und zwei Ersatzmitglieder werden gewählt von den gesamtschweizerischen Organisationen des Personals der Bundesverwaltung, die nach ihren
-Statuten dessen Interessen wahrnehmen.
+<sup>2</sup> Die Entschädigung für die Sekretariatsarbeit richtet sich nach dem Aufwand. Sie wird in einem Vertrag zwischen dem Eidgenössischen Personalamt und der Präsidentin oder dem Präsidenten geregelt.
 
-3 Das Eidgenössische Personalamt koordiniert die Wahlvorbereitungen. Es achtet
+# 3. Abschnitt: Verfahren
 
-darauf, dass die doppelte Parität nach Artikel 4 Absätze 1 und 2 eingehalten wird
-und die Sprachgemeinschaften angemessen vertreten sind.
-Art. 7
+###### Art. 8 Freiwilligkeit und Verpflichtung
 
-Sekretariat
+<sup>1</sup> Das Schlichtungsverfahren ist für das Bundespersonal freiwillig.
 
-1 Das Sekretariat wird von der Präsidentin oder vom Präsidenten im Mandat geführt.
-2 Die Entschädigung für die Sekretariatsarbeit richtet sich nach dem Aufwand. Sie
+<sup>2</sup> Die Bundesverwaltung (Arbeitgeberin) ist verpflichtet, sich in jedem Fall auf das Schlichtungsverfahren einzulassen.
 
-wird in einem Vertrag zwischen dem Eidgenössischen Personalamt und der Präsidentin oder dem Präsidenten geregelt.
+###### Art. 9 Einleitung
 
-3
+<sup>1</sup> Das Schlichtungsverfahren ist bei der Präsidentin oder beim Präsidenten schriftlich unter Angabe der Begehren zu beantragen.
 
-2
+<sup>2</sup> Ist bereits eine Verfügung ergangen, so ist das Schlichtungsbegehren vor Anhebung einer Beschwerde innerhalb der Beschwerdefrist nach Art. 50 des Bundesgesetzes vom 20. Dezember 1968[^5] über das Verwaltungsverfahren zu stellen. Das Einreichen eines Schlichtungsbegehrens wahrt die Rechtsmittelfrist. Misslingt der Schlichtungsversuch, so beginnt mit der Zustellung des Protokolls die ordentliche Rechtsmittelfrist neu zu laufen.
 
-SR 172.31
+###### Art. 10 Einigungsversuch
 
-Schlichtungskommission gemäss Gleichstellungsgesetz
+<sup>1</sup> Nach Eingang eines Schlichtungsbegehrens beruft die Präsidentin oder der Präsident die Schlichtungskommission ein und lädt die Parteien zu einer Schlichtungsverhandlung ein.
 
-172.327.1
+<sup>2</sup> Alle Verwaltungseinheiten der Bundesverwaltung sind gegenüber der Präsidentin oder dem Präsidenten zur Mithilfe verpflichtet (zum Beispiel Gewährung von Auskünften und Akteneinsicht).
 
-3. Abschnitt: Verfahren
-Art. 8
+###### Art. 11 Schlichtungsverhandlung
 
-Freiwilligkeit und Verpflichtung
+<sup>1</sup> Neben dem Präsidenten oder der Präsidentin nehmen an der Schlichtungsverhandlung zwei Mitglieder teil, die unter Wahrung der doppelten Parität nach Artikel 4 Absätze 1 und 2 bestimmt wurden.
 
-1 Das Schlichtungsverfahren ist für das Bundespersonal freiwillig.
-2 Die Bundesverwaltung (Arbeitgeberin) ist verpflichtet, sich in jedem Fall auf das
+<sup>2</sup> Die Parteien haben zur Schlichtungsverhandlung in der Regel persönlich zu erscheinen. Die Präsidentin oder der Präsident kann ihnen in Ausnahmefällen bewilligen, sich durch eine schriftlich bevollmächtigte Person vertreten zu lassen.
 
-Schlichtungsverfahren einzulassen.
-Art. 9
+###### Art. 12 Mündlichkeit
 
-Einleitung
+<sup>1</sup> Die Verhandlung vor der Schlichtungskommission ist mündlich.
 
-1 Das Schlichtungsverfahren ist bei der Präsidentin oder beim Präsidenten schriftlich
+<sup>2</sup> über die Parteiausführungen wird kein Protokoll geführt.
 
-unter Angabe der Begehren zu beantragen.
-2 Ist bereits eine Verfügung ergangen, so ist das Schlichtungsbegehren vor Anhe-
+###### Art. 13 Abschluss
 
-bung einer Beschwerde innerhalb der Beschwerdefrist nach Art. 50 des Bundesgesetzes vom 20. Dezember 19684 über das Verwaltungsverfahren zu stellen. Das
-Einreichen eines Schlichtungsbegehrens wahrt die Rechtsmittelfrist. Misslingt der
-Schlichtungsversuch, so beginnt mit der Zustellung des Protokolls die ordentliche
-Rechtsmittelfrist neu zu laufen.
-Art. 10
+<sup>1</sup> Am Ende der Schlichtungsverhandlung wird protokollarisch festgehalten, ob eine Einigung zustande gekommen ist oder nicht.
 
-Einigungsversuch
+<sup>2</sup> Ein von den Parteien unterzeichneter und von der Schlichtungskommission genehmigter Vergleich hat Rechtskraft und ist wie ein Urteil vollstreckbar.
 
-1 Nach Eingang eines Schlichtungsbegehrens beruft die Präsidentin oder der Präsi-
+<sup>3</sup> Das Schlichtungsverfahren ist in der Regel innerhalb von 60 Tagen nach Eingang des Schlichtungsbegehrens abgeschlossen.
 
-dent die Schlichtungskommission ein und lädt die Parteien zu einer Schlichtungsverhandlung ein.
-2 Alle Verwaltungseinheiten der Bundesverwaltung sind gegenüber der Präsidentin
+###### Art. 14 Ausstand
 
-oder dem Präsidenten zur Mithilfe verpflichtet (zum Beispiel Gewährung von Auskünften und Akteneinsicht).
-Art. 11
+<sup>1</sup> Mitglieder der Schlichtungskommission und des Sekretariats treten in den Ausstand, wenn ein Ausstandsgrund nach Artikel 10 Absatz 1 des Bundesgesetzes vom 20. Dezember 1968[^6] über das Verwaltungsverfahren vorliegt, oder wenn sie direkte Vorgesetzte oder Mitarbeitende der Antragstellerin oder des Antragstellers sind.
 
-Schlichtungsverhandlung
-dem Präsidenten oder der Präsidentin nehmen an der Schlichtungsverhandlung zwei Mitglieder teil, die unter Wahrung der doppelten Parität nach Artikel
-4 Absätze 1 und 2 bestimmt wurden.
-2 Die Parteien haben zur Schlichtungsverhandlung in der Regel persönlich zu
-erscheinen. Die Präsidentin oder der Präsident kann ihnen in Ausnahmefällen bewilligen, sich durch eine schriftlich bevollmächtigte Person vertreten zu lassen.
-1 Neben
+<sup>2</sup> über den Ausstand entscheidet die Präsidentin oder der Präsident. Betreffen die Ausstandsgründe die Präsidentin oder den Präsidenten, so entscheidet die Vizepräsidentin oder der Vizepräsident. Sind beide von den Ausstandsgründen betroffen, entscheidet ein von der Schlichtungskommission bestimmtes Mitglied über den Ausstand.
 
-Art. 12
+###### Art. 15 Verschwiegenheit
 
-Mündlichkeit
+Die Mitglieder der Schlichtungskommission und des Sekretariats sind verpflichtet, über die Verhandlungen in der Schlichtungskommission Verschwiegenheit zu bewahren.
 
-1 Die Verhandlung vor der Schlichtungskommission ist mündlich.
-2 Über die Parteiausführungen wird kein Protokoll geführt.
-
-4
-
-SR 172.021
-
-3
-
-172.327.1
-Art. 13
-
-Ausserparlamentarische Kommissionen
-
-Abschluss
-
-1 Am Ende der Schlichtungsverhandlung wird protokollarisch festgehalten, ob eine
-
-Einigung zustande gekommen ist oder nicht.
-2 Ein
-
-von den Parteien unterzeichneter und von der Schlichtungskommission
-genehmigter Vergleich hat Rechtskraft und ist wie ein Urteil vollstreckbar.
-
-3 Das Schlichtungsverfahren ist in der Regel innerhalb von 60 Tagen nach Eingang
-
-des Schlichtungsbegehrens abgeschlossen.
-Art. 14
-
-Ausstand
-
-1 Mitglieder der Schlichtungskommission und des Sekretariats treten in den Aus-
-
-stand, wenn ein Ausstandsgrund nach Artikel 10 Absatz 1 des Bundesgesetzes vom
-20. Dezember 19685 über das Verwaltungsverfahren vorliegt, oder wenn sie direkte
-Vorgesetzte oder Mitarbeitende der Antragstellerin oder des Antragstellers sind.
-2 Über den Ausstand entscheidet die Präsidentin oder der Präsident. Betreffen die
-
-Ausstandsgründe die Präsidentin oder den Präsidenten, so entscheidet die Vizepräsidentin oder der Vizepräsident. Sind beide von den Ausstandsgründen betroffen,
-entscheidet ein von der Schlichtungskommission bestimmtes Mitglied über den
-Ausstand.
-Art. 15
-
-Verschwiegenheit
-
-Die Mitglieder der Schlichtungskommission und des Sekretariats sind verpflichtet,
-über die Verhandlungen in der Schlichtungskommission Verschwiegenheit zu
-bewahren.
-Art. 16
-
-Unentgeltlichkeit
+###### Art. 16 Unentgeltlichkeit
 
 Das Schlichtungsverfahren ist unentgeltlich ausser bei Mutwilligkeit.
-Art. 17
 
-Subsidiäres Recht
+###### Art. 17 Subsidiäres Recht
 
-Soweit diese Verordnung keine besonderen Bestimmungen enthält, richtet sich das
-Schlichtungsverfahren nach dem Bundesgesetz vom 20. Dezember 19686 über das
-Verwaltungsverfahren.
+Soweit diese Verordnung keine besonderen Bestimmungen enthält, richtet sich das Schlichtungsverfahren nach dem Bundesgesetz vom 20. Dezember 1968[^7] über das Verwaltungsverfahren.
 
-5
-6
+# 4. Abschnitt: Schlussbestimmungen
 
-4
+###### Art. 18 Aufhebung bisherigen Rechts
 
-SR 172.021
-SR 172.021
+Die Verordnung vom 9. Dezember 1996[^8] über die Begutachtende Fachkommission Gleichstellungsgesetz wird aufgehoben.
 
-Schlichtungskommission gemäss Gleichstellungsgesetz
-
-172.327.1
-
-4. Abschnitt: Schlussbestimmungen
-Art. 18
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 9. Dezember 19967 über die Begutachtende Fachkommission
-Gleichstellungsgesetz wird aufgehoben.
-Art. 19
-
-Inkrafttreten
+###### Art. 19 Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2005 in Kraft.
 
-7
-
-[AS 1997 240, 2001 2197 Anhang Ziff. II 3]
-
-5
-
-172.327.1
-
-6
-
-Ausserparlamentarische Kommissionen
+[^1]: SR 151.1
+[^2]: SR 172.010.1
+[^3]: SR 172.010.1
+[^4]: Fassung gemäss Ziff. I 5.1 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+[^5]: SR 172.021
+[^6]: SR 172.021
+[^7]: SR 172.021
+[^8]: [AS 1997 240, 2001 2197 Anhang Ziff. II 3]
