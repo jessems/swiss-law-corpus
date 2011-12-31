@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "521.11"
 title: "Kantonale Verordnung über den Zivilschutz"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/111845/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/111862/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20781"
 format: "pdf"
 ---
@@ -146,7 +146,7 @@ Zivilschutzorganisationen und der Infrastruktur gestützt auf die Vorgaben von B
 d
 
 Es regelt Bereitstellung, Ausrüstung, Ausbildung und Kontrollführung der kantonalen
-Formationen.
+Formationen, führt diese und setzt sie ein. [Fassung vom 23. 11. 2011]
 
 e
 
@@ -163,24 +163,34 @@ Es genehmigt Organigramm und Bestandestabelle der Zivilschutzorganisationen.
 
 h
 
-Es überprüft die Bewilligungen der Einsätze der Zivilschutzorganisationen zu Gunsten der
-Gemeinschaft anhand der Verordnung vom 5. Dezember 2003 über Einsätze des Zivilschutzes
-zu Gunsten der Gemeinschaft (VEZG [SR 520.14]).
+Es bewilligt die Einsätze der Zivilschutzorganisationen zugunsten der Gemeinschaft anhand der
+Verordnung vom 6. Juni 2008 über Einsätze des Zivilschutzes zugunsten der Gemeinschaft
+(VEZG) [ SR 520.14] . [Fassung vom 23. 11. 2011]
 
 i
 
-Es bewilligt die Gesuche um vorzeitige Entlassung aus der Schutzdienstpflicht.
+Es entscheidet über Ausnahmeregelungen bei Instandstellungsarbeiten. [Fassung vom 23. 11.
+2011]
 
 k
 
-Es genehmigt die Gesuche in den Bereichen Schutzbauten, Alarmierung und Übermittlung und
-legt periodisch die Ersatzbeiträge fest.
+Es bewilligt die Gesuche um vorzeitige Entlassung aus der Schutzdienstpflicht zugunsten einer
+Partnerorganisation des Bevölkerungsschutzes. [Fassung vom 23. 11. 2011]
 
 l
 
-Es überprüft die Wirkungsziele in Katastrophen- und Notlagen.
+Es genehmigt die Gesuche in den Bereichen Schutzbauten, Alarmierung und Übermittlung.
+[Fassung vom 23. 11. 2011]
 
-m Es erlässt Weisungen in seinem Zuständigkeitsbereich.
+m Es besorgt das Inkasso und die Verwaltung der Ersatzbeiträge. [Fassung vom 23. 11. 2011]
+n
+
+Es überprüft die Wirkungsziele bei Katastrophen und in Notlagen. [Eingefügt am 23. 11. 2011]
+
+o
+
+Es erlässt Weisungen in seinem Zuständigkeitsbereich. [Eingefügt am 23. 11. 2011]
+
 3 Dem BSM obliegen, im Einvernehmen mit dem Amt für Kultur, für den Bereich Kulturgüterschutz
 
 folgende Aufgaben:
@@ -197,7 +207,6 @@ c
 Es erlässt die nötigen Weisungen im Kulturgüterschutz.
 
 Art. 8
-
 Amt für Kultur
 Das Amt für Kultur
 a
@@ -223,9 +232,9 @@ historischen Abteilungen der Gemeinden und berät die Vollzugsorgane in Fragen d
 archivalischen Kulturgütern.
 Art. 10
 Gemeinde
-1 Der Gemeinderat ist verantwortlich, dass unter Berücksichtigung der Vorgaben von Bund und Kanton im
+1 Die Gemeinde ist verantwortlich, dass unter Berücksichtigung der Vorgaben von Bund und Kanton im
 
-Zivilschutz geregelt werden
+Zivilschutz geregelt werden [Fassung vom 23. 11. 2011]
 a
 
 die personellen und materiellen Mittel,
@@ -249,9 +258,13 @@ materiellen Mittel,
 
 f
 
+die periodische Nachführung der Zuweisungsplanung, [Fassung vom 23. 11. 2011]
+
+g
+
 die Pflichten und Befugnisse der Kommandantin oder des Kommandanten der
-Zivilschutzorganisation und der Zivilschutzstellenleiterin oder des Zivilschutzstellenleiters sowie
-deren Stellvertreterin oder Stellvertreter.
+Zivilschutzorganisation und der Geschäftsleiterin oder des Geschäftsleiters der
+Zivilschutzorganisation sowie deren Stellvertretung. [Eingefügt am 23. 11. 2011]
 
 2 Im Weitern regelt er
 
@@ -280,20 +293,24 @@ Die Leitungen der Zivilschutzorganisationen (ZSO) besuchen periodisch die vom Ka
 Informations- und Ausbildungsanlässe.
 4. Einsätze
 Art. 12
+
 Aufgebot
 1 Das BSM regelt das Aufgebot der kantonalen Formationen.
 2 Es kann ZSO zu Einsätzen verpflichten und die zuständige Stelle der Gemeinde mit dem Aufgebot
 
 beauftragen.
 Art. 13
-
 Aufgebotsform, Aufgebotsfrist
-1 Aufgebote zu Dienstleistungen des Zivilschutzes erfolgen in der Regel schriftlich und mindestens sechs
+1 Aufgebote zu Dienstleistungen des Zivilschutzes erfolgen in der Regel schriftlich und mindestens 42
 
-Wochen vor dem Dienstanlass.
-2 Kürzere Fristen sind zulässig, wenn die Art des Einsatzes eine sechswöchige Frist nicht zulässt.
+Tage [Fassung vom 23. 11. 2011] vor dem Dienstanlass.
+2 Kürzere Fristen sind zulässig, wenn die Art des Einsatzes eine 42-tägige [Fassung vom 23. 11. 2011]
+
+Frist nicht zulässt.
 3 Im Ereignisfall sind auch mündliche oder technisch übermittelte Aufgebote verbindlich.
+4 Ein mündliches oder elektronisch übermitteltes Aufgebot wird nachträglich in schriftlicher Form durch die
 
+aufbietende Stelle bestätigt. [Eingefügt am 23. 11. 2011]
 Art. 14
 Dienstleistungspflicht
 Die Vorgaben des Bundes gemäss den Artikeln 7 bis 10 der Verordnung vom 5. Dezember 2003 über den
@@ -332,13 +349,14 @@ und die unaufschiebbaren Räumungsarbeiten.
 2 Die zuständigen Führungsorgane bestimmen das Ende der Einsätze bei Katastrophen und in Notlagen.
 3 Einsätze für Instandstellungen resultieren aus einer Katastrophe oder einer Notlage.
 
-Art. 17
-Einsätze zu Gunsten der Gemeinschaft
-Einsätze des Zivilschutzes zu Gunsten der Gemeinschaft erfüllen die Vorgaben der VEZG und werden
-vom BSM überprüft.
+Art. 17 [Fassung vom 23. 11. 2011]
+Einsätze zugunsten der Gemeinschaft
+Einsätze des Zivilschutzes zugunsten der Gemeinschaft erfüllen die Vorgaben der VEZG und werden vom
+BSM bewilligt.
 Art. 18
 Freiwillige Leistung von Einsätzen
 1 Die Absprache mit der Arbeitgeberin oder dem Arbeitgeber erfolgt durch den Schutzdienstpflichtigen.
+
 2 Die Zustimmung erfolgt schriftlich mit Unterschrift der Arbeitgeberin oder des Arbeitgebers.
 3 Arbeitslose holen beim zuständigen regionalen Arbeitsvermittlungsbüro das Einverständnis in
 
@@ -349,7 +367,6 @@ Zuständigkeit
 1 Die Gemeinden führen die Ausbildung der Schutzdienstpflichtigen ihrer ZSO nach den Vorgaben des
 
 BSM durch.
-
 2 Auf Ersuchen der Gemeinden kann das BSM gegen Verrechnung besondere Ausbildungsanlässe
 
 organisieren und durchführen.
@@ -360,10 +377,14 @@ Kurse
 3 Lehrgänge für Spezialistinnen und Spezialisten sowie Kader sind nach Bedarf, jedoch mindestens alle
 
 zwei Jahre durchzuführen.
-Art. 21
+4 Das BSM ist für die Durchführung des beim Kanton zu absolvierenden Teils der
+
+Kommandantenausbildung zuständig. [Eingefügt am 23. 11. 2011]
+Art. 21 [Fassung vom 23. 11. 2011]
 Aufgebot
-Aufgebote für Dienstleistungen nach Artikel 59 KBZG erfolgen durch die zuständigen Stellen des Kantons
-oder der Gemeinden mindestens sechs Wochen vor Dienstbeginn.
+Aufgebote für Dienstleistungen nach Artikel 6 der Einführungsverordnung vom 23. November 2011 zum
+Bundesgesetz über den Bevölkerungsschutz und den Zivilschutz (EV BZG) [BSG 521.12] erfolgen durch
+die zuständigen Stellen des Kantons oder der Gemeinden mindestens 42 Tage vor Dienstbeginn.
 Art. 22
 Wiederholungskurse
 1 Ziele der Wiederholungskurse sind
@@ -396,9 +417,8 @@ Lehrpersonal
 1 Das Lehrpersonal ist verpflichtet, die vom Kanton angeordneten Vor- und Weiterbildungskurse zu
 
 besuchen.
-2 Die Gemeinden sind verpflichtet, das Lehrpersonal mit erfüllter Ausbildungsvoraussetzung ins
+2 Das Lehrpersonal setzt die Vorgaben des BSM um. [Fassung vom 23. 11. 2011]
 
-entsprechende Verzeichnis des BSM aufnehmen zu lassen.
 6. Schutzräume
 Art. 26
 Beurteilung der Schutzraumbaupflicht
@@ -408,16 +428,15 @@ Kulturgüterschutz
 Bei Bauvorhaben sind die Eigentümerinnen und Eigentümer sowie die Besitzerinnen und die Besitzer von
 beweglichen Kulturgütern im Rahmen der technischen Möglichkeiten verpflichtet, Kulturgüterschutzräume
 zu erstellen oder zu dulden.
-
 Art. 28
 Steuerung Schutzraumbau
 1 Die für den Arbeitsbereich (z.B. Industrie und Gewerbegebäude) erstellten Schutzräume können durch
 
 die Gemeinde berücksichtigt werden, sofern eine Zuweisung der Bevölkerung möglich und zumutbar ist
 und die Bedingungen des Betriebes dies zulassen.
-2 Schutzräume in Ferienhäusern und Ferienwohnungen können durch die Gemeinde bis zu zwei Dritteln
+2 Die Zuweisung der ständigen Wohnbevölkerung auf die Schutzräume ist mindestens alle fünf Jahre
 
-ihres Fassungsvermögens berücksichtigt werden.
+nachzuführen. [Fassung vom 23. 11. 2011]
 Art. 29
 Gesuche zum privaten Schutzraumbau
 Bauherren reichen im Rahmen des Baubewilligungsverfahrens die Schutzraumbaugesuche oder
@@ -426,6 +445,10 @@ Art. 30
 Gesuche im öffentlichen Schutzraumbau
 Bei einer Finanzierung aus dem Ersatzbeitragsfonds genehmigt das BSM die anrechenbaren Kosten. An
 Stelle einer Kostenabrechnung kann ein Pauschalbetrag pro Schutzplatz vereinbart werden.
+Art. 30a [Eingefügt am 23. 11. 2011]
+Erneuerung privater und öffentlicher Schutzräume
+Bei einer Finanzierung aus dem Ersatzbeitragsfonds der Gemeinde genehmigt das BSM die
+anrechenbaren Kosten.
 Art. 31
 Schlusskontrollen bei neuen und erneuerten Schutzräumen
 1 Die Schlusskontrolle der privaten Schutzräume und die Durchsetzung der Mängelbehebung erfolgen
@@ -445,6 +468,7 @@ Aufhebung von Schutzräumen
 2 Das BSM entscheidet nach Vorgabe des Bundes über das Gesuch.
 
 7. Anlagen
+
 Art. 34
 1 Der Regierungsrat bestimmt, ob nicht nach Bundesrecht erstellte kantonseigene Schutzanlagen
 
@@ -454,8 +478,8 @@ bereitgestellt oder aufgehoben werden müssen.
 8. Finanzen
 Art. 35
 Kostentragung für Einsätze des Zivilschutzes zu Gunsten der Gemeinschaft
-Die Kosten für Sold, Verpflegung, Transport, Unterkunft und Aufgebot werden durch die aufbietende Stelle
-übernommen. Sie können den Leistungsempfängerinnen und Leistungsempfängern weiterbelastet
+Die Kosten für Sold, Verpflegung, Transport, Unterkunft und Aufgebot werden durch die aufbietende
+Stelle übernommen. Sie können den Leistungsempfängerinnen und Leistungsempfängern weiterbelastet
 werden.
 Art. 36
 Kostentragung im Bereiche der Ausbildung
@@ -470,6 +494,10 @@ kantonale Formation eingeteilt werden, sind den Gemeinden zurückzuerstatten.
 
 tragen die Kosten für Sold, Verpflegung, Transport und Unterkunft. Der Anspruch auf Erwerbsersatz wird
 gewährleistet.
+4 Die Gemeinden tragen die Kosten für Sold, Verpflegung, Transport und Unterkunft der vom Kanton
+
+gemäss Artikel 6 Absatz 2 EV BZG durchgeführten Kommandantenausbildung. Der Anspruch auf
+Erwerbsersatz wird gewährleistet. [Eingefügt am 23. 11. 2011]
 9. Schlussbestimmungen
 Art. 37
 Aufhebung eines Erlasses
@@ -484,3 +512,7 @@ Der Staatsschreiber: Nuspliger
 Anhang
 27.10.2004 V
 BAG 04–92, in Kraft am 1. 1. 2005
+Änderungen
+23.11.2011 EV
+zum Bundesgesetz über den Bevölkerungsschutz und den Zivilschutz, BAG 12–3 (Art. 17), in Kraft am 1.
+1. 2012
