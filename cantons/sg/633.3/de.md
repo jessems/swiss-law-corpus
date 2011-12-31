@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "633.3"
 title: "Gesetz über die Melioration der Rheinebene und die Errichtung eines Arbeitsbeschaffungskontos"
 lang: "de"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/72619/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/72621/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14374"
 format: "pdf"
 ---
@@ -181,21 +181,23 @@ Kommissionsmitglieder durch ein Reglement23 fest.
 Art. 19. 24
 1
 Die Finanzkontrolle übt die Finanzaufsicht über das Werk aus.
-Art. 20.
+Art. 20.25
 1
 Zur Sicherung der Perimeterbeiträge an die Bau- und Unterhaltskosten und
 der Rückerstattungspflicht nach Art. 24 besteht auf den Grundstücken ein
-gesetzliches Pfandrecht, das jeder eingetragenen Belastung vorgeht. Es ist
-ohne Angabe eines bestimmten Betrages im Grundbuch anzumerken. 25
+gesetzliches Pfandrecht, das allen eingetragenen Pfandrechten im Rang
+vorgeht. Die Beitragspflicht an die Unterhaltskosten und die
+Rückerstattungspflicht sind ohne Angabe eines bestimmten Betrags im
+Grundbuch anzumerken.26
 Art. 21.
 1
 Die Interessen des Naturschutzes und der Fischerei sind nach Möglichkeit
-zu wahren.26 Die Durchführung des Werkes darf dadurch nicht wesentlich
+zu wahren.27 Die Durchführung des Werkes darf dadurch nicht wesentlich
 beeinträchtigt oder verteuert werden.
 Art. 22.
 1
 Die rechtskräftigen Entscheide der zuständigen Organe sind vollstreckbaren,
-gerichtlichen Urteilen gleichgestellt.27
+gerichtlichen Urteilen gleichgestellt.28
 Art. 23.
 1
 Für die Erdausbeutung (Lehm, Torf usw.) ist eine Bewilligung des
@@ -203,38 +205,39 @@ Regierungsrates erforderlich.
 2
 Der Regierungsrat kann Vorschriften erlassen, damit der so beanspruchte
 Boden nicht dauernd für die landwirtschaftliche Nutzung ungeeignet gemacht
-wird.28
+wird.29
 Art. 24.
-1
-Wird Meliorationsland vor Ablauf von 25 Jahren nach Vollendung des
+1 Wird Meliorationsland vor Ablauf von 25 Jahren nach Vollendung des
 Werkes der landwirtschaftlichen Nutzung entzogen, so können die
 entsprechenden Beiträge des Bundes, des Kantons und der Gemeinden ohne
-Zins zurückverlangt werden.29
+Zins zurückverlangt werden.30
 Art. 25.
-1 Das meliorierte Land ist intensiv, den klimatischen Verhältnissen und der
-Bodenbeschaffenheit entsprechend, zu bewirtschaften.30 Der Regierungsrat
-kann diesem Ziele dienende Vorschriften aufstellen31 und nötigenfalls auch
-eine Anpassung der Reglemente der Ortsgemeinden32, Rhoden und
+1
+Das meliorierte Land ist intensiv, den klimatischen Verhältnissen und der
+Bodenbeschaffenheit entsprechend, zu bewirtschaften.31 Der Regierungsrat
 
-Korporationen33 verfügen. Der Acker- und Gemüsebau durch möglichst
+kann diesem Ziele dienende Vorschriften aufstellen32 und nötigenfalls auch
+eine Anpassung der Reglemente der Ortsgemeinden33, Rhoden und
+Korporationen34 verfügen. Der Acker- und Gemüsebau durch möglichst
 breite Volksschichten des Meliorationsgebietes zur Selbstversorgung der
 Familien ist zu begünstigen.
 
 Art. 26.
-1 Um abgelegenes Land einer möglichst ertragreichen Bewirtschaftung
-zuzuführen und zu erhalten, sind dort bäuerliche Siedlungen zu errichten.34
+1
+Um abgelegenes Land einer möglichst ertragreichen Bewirtschaftung
+zuzuführen und zu erhalten, sind dort bäuerliche Siedlungen zu errichten.35
 Der Regierungsrat kann abgelegenes Land als Siedlungszonen bestimmen und
 durch die Meliorationskommission die Projekte erstellen lassen, nach denen
 die Siedlungen errichtet werden sollen. Dabei ist auf die örtlichen
 Verhältnisse sowie auf berechtigte Interessen der Grundeigentümer Rücksicht
 zu nehmen.
-2
-Sobald die Güterzusammenlegung für die Erstellung von Siedlungsbauten
+2 Sobald die Güterzusammenlegung für die Erstellung von Siedlungsbauten
 genügend fortgeschritten ist, kann der Regierungsrat die Eigentümer von
 Land, das er für Siedlungen bestimmt hat, auffordern, innert einer auf
 mindestens zwei Jahre festzusetzenden Frist die Siedlungen zu errichten oder
 errichten zu lassen.
-3 Grundeigentümer, welche die Siedlungen auf ihrem Boden weder selbst
+3
+Grundeigentümer, welche die Siedlungen auf ihrem Boden weder selbst
 errichten noch errichten lassen, können durch die Meliorationskommission
 verpflichtet werden, für die Siedlungen bestimmtes Land dem
 Meliorationswerk oder einem andern korporativen Gemeinwesen auf
@@ -244,15 +247,14 @@ um den Preis zu übernehmen, der durch die in Art. 13 und 14 genannten
 Schätzungsorgane festgesetzt wird. Der an die Grundeigentümer zu
 entrichtende Pachtzins wird bei Zwangsverpachtung ebenfalls durch diese
 Schätzungsorgane bestimmt.
-4 Gegen den Beschluss der Meliorationskommission über die
+4
+Gegen den Beschluss der Meliorationskommission über die
 Zwangsverpachtung kann innert 14 Tagen beim Regierungsrate Rekurs
-eingereicht werden.35 Sein Entscheid ist endgültig.
-5
-Der Grosse Rat entscheidet endgültig über die Gewährung von Beiträgen
+eingereicht werden.36 Sein Entscheid ist endgültig.
+5 Der Grosse Rat entscheidet endgültig über die Gewährung von Beiträgen
 und Vorschüssen an die Siedlungsbauten.
 Art. 27.
-1
-Sämtliche dem Kanton aus diesem Gesetz entstehenden Aufwendungen
+1 Sämtliche dem Kanton aus diesem Gesetz entstehenden Aufwendungen
 werden einem Arbeitsbeschaffungskonto belastet, dem auch die kantonalen
 Aufwendungen für andere Meliorationswerke und
 Arbeitsbeschaffungsmassnahmen zugewiesen werden können.
@@ -262,10 +264,10 @@ Die Tilgung dieser Aufwendungen erfolgt durch:
 Staatsverwaltung und aus Fonden, die nicht für andere bestimmte Zwecke
 gebunden sind;
 2. Überweisung der Mittel, die dem Kanton auf Grund der bundesrätlichen
-«Finanzordnung für Arbeit und Lohnersatz» vom 7. Oktober 194136 für
+«Finanzordnung für Arbeit und Lohnersatz» vom 7. Oktober 194137 für
 Zwecke der Arbeitsbeschaffung zufliessen;
 3. einen kantonalen Zuschlag zur eidgenössischen Wehrsteuer gemäss
-Bundesratsbeschluss vom 9. Dezember 1940 37 von jährlich höchstens 25
+Bundesratsbeschluss vom 9. Dezember 1940 38 von jährlich höchstens 25
 %. Der Zuschlag wird jedoch erst erhoben bei einem wehrsteuerpflichtigen
 Einkommen von Fr. 4000.- für Verheiratete und Fr. 2500.- für Ledige. Der
 Zuschlag ist auch im Falle einer Verlängerung der eidgenössischen
@@ -273,26 +275,28 @@ Wehrsteuer weiter zu erheben. Wird die eidgenössische Wehrsteuer
 erhöht, herabgesetzt oder durch eine andere eidgenössische Steuer ersetzt,
 so wird auf Beschluss des Grossen Rates ein Zuschlag erhoben, der
 annähernd den gleichen jährlichen Ertrag abwirft wie der Zuschlag zur
-ersten Wehrsteuer.38
-3 Der Grosse Rat bestimmt die Meliorationswerke und die andern
+ersten Wehrsteuer.39
+3
+Der Grosse Rat bestimmt die Meliorationswerke und die andern
 Arbeitsbeschaffungsmassnahmen, deren Kosten im Sinne von Absatz 1 dem
 Arbeitsbeschaffungskonto zu belasten sind. Er bestimmt das Mass der
 Zuweisungen gemäss Ziffer 1 und 2 sowie die Höhe des jährlichen
-Zuschlages zur eidgenössischen Wehrsteuer.39 Im übrigen erlässt der
-Regierungsrat die erforderlichen Vorschriften.40
+Zuschlages zur eidgenössischen Wehrsteuer.40 Im übrigen erlässt der
+Regierungsrat die erforderlichen Vorschriften.41
 Art. 28.
 1
 Der Regierungsrat erlässt die weiter erforderlichen Vorschriften für die
-Durchführung und den Unterhalt des Werkes.41
+Durchführung und den Unterhalt des Werkes.42
 
 1 GS 17, 253; bGS 3, 59. Vom Grossen Rat erlassen am 26. November
 1941; in der Volksabstimmung angenommen worden und rechtsgültig
-
 geworden am 21. Dezember 1941; in Vollzug ab 22. Dezember 1941.
 Geändert durch Art. 121 VRP vom 16. Mai 1965, nGS 3, 477 (sGS 951.1);
 Art. 63 EntG vom 31. Mai 1984, nGS 19-91 (sGS 735.1); Art. 33 LaG vom
 21. Juni 2002, nGS 37-91 (sGS 610.1); Abschnitt II Ziff. 16 des V. Nachtrags
-zur VRP vom 23. Januar 2007, nGS 42-55 (sGS 951.1).
+zur VRP vom 23. Januar 2007, nGS 42-55 (sGS 951.1); Abschnitt II Ziff. 1.
+des X. Nachtrags zum EG-ZGB vom 31. Januar 2012, nGS 47-58 (sGS
+911.1).
 2 ABl 1941, 805.
 3 BB über die Zusicherung eines Bundesbeitrages an den Kanton St.Gallen
 für die Melioration der Rheinebene vom 25. September 1941, SR 723.3
@@ -325,45 +329,44 @@ der Melioration der Rheinebene, sGS 633.31.
 23 Siehe nunmehr V über die Vergütungen an Kommissionen und Experten
 der staatlichen Verwaltung, sGS 145.1.
 24 Geändert durch Art. 33, LaG.
-25 Siehe Art. 167 Abs. 2 Ziff. 3 und Abs. 3 EG zum Schweizerischen
-Zivilgesetzbuch, sGS 911.1; Art. 108 ff. EV zum Schweizerischen
-Zivilgesetzbuch, sGS 911.11; RRB betreffend die grundbuchliche
-Behandlung öffentlich-rechtlicher Belastungen und Reverse, sGS 914.33.
-26 Art. 18 ff. des BG über den Natur- und Heimatschutz vom 1. Juli 1966,
+25 Geändert durch X. Nachtrag zum EG-ZGB.
+26 Siehe Art. 167 Abs. 2 Ziff. 3 und Abs. 3 EG-ZGB, sGS 911.1; Art.
+108 ff. EV zum Schweizerischen Zivilgesetzbuch, sGS 911.11.
+27 Art. 18 ff. des BG über den Natur- und Heimatschutz vom 1. Juli 1966,
 SR 451; Art. 23 ff. der eidgVV zum NHG, SR 451.1 (aufgehoben), siehe
 nunmehr eidgV über den Natur- und Heimatschutz vom 16. Januar 1991, SR
 451.1; Art. 50 FV, sGS 854.11; Art. 1 ff. NSV, sGS 671.1.
-27 Siehe Art. 80 des BG über Schuldbetreibung und Konkurs vom 11. April
+28 Siehe Art. 80 des BG über Schuldbetreibung und Konkurs vom 11. April
 1889, SR 281.1; Art. 28 EG zum BG über Schuldbetreibung und Konkurs,
 sGS 971.1.
-28 Siehe RRB betreffend die Torfausbeutung im Meliorationsgebiet der
+29 Siehe RRB betreffend die Torfausbeutung im Meliorationsgebiet der
 Rheinebene, sGS 633.33.
-29 Vgl. die strengeren Vorschriften in Art. 85 und 86 des eidgenössischen
+30 Vgl. die strengeren Vorschriften in Art. 85 und 86 des eidgenössischen
 Landwirtschaftsgesetzes, SR 910.1 (aufgehoben), siehe nunmehr BG über die
 Landwirtschaft (Landwirtschaftsgesetz) vom 29. April 1998, SR 910.1
-30 Vgl. Art. 89 des eidg Landwirtschaftsgesetzes, SR 910.1 (aufgehoben),
+31 Vgl. Art. 89 des eidg Landwirtschaftsgesetzes, SR 910.1 (aufgehoben),
 siehe nunmehr BG über die Landwirtschaft (Landwirtschaftsgesetz vom 29.
 April 1998, SR 910.1.
-31 Siehe RRB betreffend Bau- und Baumschlagsverbot im
+32 Siehe RRB betreffend Bau- und Baumschlagsverbot im
 Meliorationsgebiet Rheintal, sGS 633.32.
-32 Siehe Art. 21 GG, sGS 151.2.
-33 Vgl. Art. 26 ff. GG, sGS 151.2.
-34 Art. 92 des eidg Landwirtschaftsgesetzes, SR 910.1 (aufgehoben), siehe
+33 Siehe Art. 21 GG, sGS 151.2.
+34 Vgl. Art. 26 ff. GG, sGS 151.2.
+35 Art. 92 des eidg Landwirtschaftsgesetzes, SR 910.1 (aufgehoben), siehe
 nunmehr BG über die Landwirtschaft (Landwirtschaftsgesetz) vom 29. April
 1998, SR 910.1; Art. 29 ff. der eidg Bodenverbesserungsverordnung, SR
 913.1 (aufgehoben), siehe nunmehr eidgV über die Strukturverbesserungen in
 der Landwirtschaft (Strukturverbesserungsverordnung), vom 7. Dezember
 1998, SR 913.1.
-35 Vgl. Art. 43 ff. VRP.
-36 Aufgehoben.
-37 BG über die direkte Bundessteuer vom 14. Dezember 1990, SR 642.11.
-38 Die Wehrsteuer wird nunmehr als direkte Bundessteuer bezeichnet; vgl.
-BRB über die Erhebung einer Wehrsteuer, AS 1982, 144.
-39 Der Zuschlag wird seit dem Jahr 1951 nicht mehr erhoben.
+36 Vgl. Art. 43 ff. VRP.
+37 Aufgehoben.
+38 BG über die direkte Bundessteuer vom 14. Dezember 1990, SR 642.11.
 
-40 Vgl. V über den kantonalen Zuschlag zur eidgenössischen Wehrsteuer
+39 Die Wehrsteuer wird nunmehr als direkte Bundessteuer bezeichnet; vgl.
+BRB über die Erhebung einer Wehrsteuer, AS 1982, 144.
+40 Der Zuschlag wird seit dem Jahr 1951 nicht mehr erhoben.
+41 Vgl. V über den kantonalen Zuschlag zur eidgenössischen Wehrsteuer
 (aufgehoben).
-41 Siehe R über die Organisation und Geschäftsordnung der Melioration der
+42 Siehe R über die Organisation und Geschäftsordnung der Melioration der
 Rheinebene, sGS 633.31; RRB betreffend Bau- und Baumschlagsverbot im
 Meliorationsgebiet Rheintal, sGS 633.32; RRB betreffend Torfausbeutung im
 Meliorationsgebiet der Rheinebene, sGS 633.33.
