@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.211"
 title: "Verordnung über die Regionalkonferenzen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/130857/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/130865/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23257"
 format: "pdf"
 ---
@@ -628,7 +628,7 @@ Gemeinden der Regionalkonferenz Bern-Mittelland
 
 58. Mühlethurnen
 
-8. Belpberg
+8. ... [Aufgehoben am 14. 12. 2011]
 
 59. Mülchi
 
@@ -806,9 +806,8 @@ Gemeinden der Regionalkonferenz Bern-Mittelland
 
 5. Regionalkonferenz Thun Oberland-West
 Perimeter
-Die Regionalkonferenz Thun Oberland-West umfasst das Gebiet der Verwaltungskreise Thun, Frutigen-
 
-Niedersimmental sowie Obersimmental- Saanen (als Teile der Verwaltungsregion Oberland) mit den
+Die Regionalkonferenz Thun Oberland-West umfasst das Gebiet der Verwaltungskreise Thun, FrutigenNiedersimmental sowie Obersimmental- Saanen (als Teile der Verwaltungsregion Oberland) mit den
 nachfolgend aufgeführten Gemeinden.
 Gemeinden der Regionalkonferenz Thun-Oberland West
 1. Adelboden
@@ -1077,6 +1076,7 @@ Programme
 99 Nicht aufgeteilte Posten
 
 653 Regionale Verkehrsplanung und -koordination 990 Abschreibungen
+
 654 Kombinierter Verkehr (Park-and-Ride, Bikeand- Ride)
 
 995 Neutrale Aufwendungen und Erträge
@@ -1368,9 +1368,9 @@ gestützt auf Reglemente
 2390 Eigenkapital
 
 13 Bilanzfehlbetrag
+
 Anhang 3
 24.10.2007 V
-
 BAG 07–119, in Kraft am 1. 1. 2008
 Änderungen
 15.10.2008 V
@@ -1382,3 +1382,5 @@ BAG 09–142, in Kraft am 1. 1. 2010
 BAG 10–105, in Kraft am 1. 1. 2011
 22.12.2010 V
 BAG 11–6, in Kraft am 1. 1. 2011
+14.12.2011 V
+BAG 12–8, in Kraft am 1. 1. 2012
