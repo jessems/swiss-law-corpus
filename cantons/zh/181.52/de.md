@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.52"
 title: "Verordnung über die reformierte Spitalseelsorge"
 lang: "de"
-version: "2010-01-01"
-source: "https://zh.odat.ch/cc/181.52-067.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/181.52-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22791"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -60,6 +60,7 @@ Die Spitalpfarrerinnen und Spitalpfarrer nehmen insbesondere folgende Aufgaben w
 - h. Mitarbeit an Aus- und Weiterbildungsveranstaltungen sowie in speziellen Gremien der Institution,
 - i. Unterricht an Krankenpflegeschulen,
 - j. bei Bedarf Erteilen von kirchlichem Unterricht in Kinderabteilungen an einzelne Jugendliche im Rahmen der jeweiligen Möglichkeiten,
+- k. in dringenden Fällen Vornahme anderer kirchlicher Handlungen,
 - l. [^3] Schaffung, Einberufung und Leitung des Beirats Spitalpfarramt.
 
 ###### § 6 Dienstbereich
@@ -84,23 +85,13 @@ Die berufliche Schweigepflicht ist im Interesse der Patientinnen und Patienten s
 
 Spitalpfarrerinnen und Spitalpfarrer haben sich über eine entsprechende Zusatzausbildung auszuweisen.
 
-###### § 11 Arbeitszeit
-
-<sup>1</sup> Die Arbeitszeit wird durch die Erfüllung des Seelsorgeauftrags bestimmt. Sie beträgt 48 Stunden pro Woche. Zusätzlich ist der nach den örtlichen Verhältnissen vorgesehene Bereitschaftsdienst zu leisten.
-
-<sup>2</sup> Gottesdienste an Sonn- und Feiertagen sowie Notfalleinsätze gelten als Arbeitszeit.
-
-<sup>3</sup> Die Arbeitszeit ist grundsätzlich am Arbeitsort zu verbringen. Tätigkeiten ausserhalb des Arbeitsortes bedürfen der Absprache mit der Leitenden Pfarrerin, dem Leitenden Pfarrer oder der zuständigen Person bzw. Behörde.
-
-<sup>4</sup> Die Spitalpfarrerinnen und Spitalpfarrer führen auf Vertrauensbasis eine persönliche Zeitbuchhaltung.
+###### § 11[^5]
 
 ###### § 12[^2] Bereitschaftsdienst
 
 Spitalpfarrerinnen und Spitalpfarrer richten in den von ihnen betreuten Institutionen einen seelsorglichen Bereitschaftsdienst ein. Dieser ist gemäss den örtlichen Verhältnissen so zu organisieren, dass ausserhalb der üblichen Arbeitszeiten die Ankunft einer Spitalpfarrerin, eines Spitalpfarrers, einer Gemeindepfarrerin oder eines Gemeindepfarrers in der Institution innerhalb einer Stunde nach dem Aufgebot gewährleistet ist.
 
-###### § 13 Ferien
-
-Der Ferienanspruch der Spitalpfarrerinnen und Spitalpfarrer richtet sich nach den für die Gemeindepfarrerinnen und Gemeindepfarrer geltenden Vorschriften.
+###### § 13[^5]
 
 ###### § 14[^2] Anwendbares Recht
 
@@ -200,3 +191,4 @@ Diese Verordnung ist vom Kirchenrat, gestützt auf Art. 193 der Kirchenordnung, 
 [^2]: Fassung gemäss B vom 24. Juni 2009 (OS 64, 569). In Kraft seit 1. Januar 2010.
 [^3]: Eingefügt durch B vom 24. Juni 2009 (OS 64, 569). In Kraft seit 1. Januar 2010.
 [^4]: Aufgehoben durch B vom 24. Juni 2009 (OS 64, 569). In Kraft seit 1. Januar 2010.
+[^5]: Aufgehoben durch Vollzugsverordnung zur Personalverordnung vom 6. Juli 2011 (OS 66, 680; ABl 2011, 2129). In Kraft seit 1. Januar 2012.
