@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "730.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2011-03-01"
-source: "https://www.lexfind.ch/tolv/126971/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/126976/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22687"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ tersteht der Genehmigung durch den Kantonsrat.
 
 a. Zuständigkeit
 
-1. 4. 11 - 72
+1. 1. 12 - 75
 
 1
 
@@ -143,7 +143,7 @@ tigkeiten betreffend das Anschlussrecht gemäss § 8 c Abs. 1 und 3.
 2 Der Regierungsrat entscheidet über Rekurse betreffend diejenigen Anteile im Elektrizitätstarif, die Abgaben und Leistungen an das
 Gemeinwesen darstellen.
 
-1. 4. 11 - 72
+1. 1. 12 - 75
 
 3
 
@@ -232,7 +232,7 @@ zur rationellen Energienutzung und zur Nutzung von Abwärme und
 erneuerbaren Energien, die Ausarbeitung von Unterlagen für die
 Energieversorgung sowie die Information und die berufliche Weiterbildung auf den Gebieten der Energieversorgung und -nutzung fördern.
 
-1. 4. 11 - 72
+1. 1. 12 - 75
 
 5
 
@@ -240,16 +240,15 @@ Energieversorgung sowie die Information und die berufliche Weiterbildung auf den
 
 Energiegesetz (EnerG)
 
-2 Der Kantonsrat bewilligt einen Rahmenkredit, aus dem der Regierungsrat oder die Direktion Subventionen gewähren kann16
-1. bis zur Hälfte der beitragsberechtigten Ausgaben
-a. an die Energieplanung der Gemeinden nach ihrer finanziellen
-Leistungsfähigkeit,
-b. an Projekte und Anlagen zur Erprobung der Rückgewinnung
+2 Der Kantonsrat bewilligt einen Rahmenkredit, aus dem der Regierungsrat oder die zuständige Direktion Subventionen gewähren kann21
+a. bis zur Hälfte der beitragsberechtigten Ausgaben
+1. an die Energieplanung der Gemeinden,
+2. an Projekte und Anlagen zur Erprobung der Rückgewinnung
 von Energie, energiesparender Systeme oder erneuerbarer
 Energien;
-2. bis 80% der beitragsberechtigten Ausgaben von privaten Vereinigungen, soweit diese im Auftrag des Kantons16 wesentliche öffentliche Aufgaben der Information, der Beratung und der beruflichen
+b. bis 80% der beitragsberechtigten Ausgaben von privaten Vereinigungen, soweit diese im Auftrag des Kantons wesentliche öffentliche Aufgaben der Information, der Beratung und der beruflichen
 Weiterbildung auf dem Gebiet der Energieversorgung und -nutzung erfüllen;
-3. bis höchstens 400 Franken pro einsparbare oder nutzbare Jahresmegawattstunde an Massnahmen zur rationellen Energienutzung
+c. bis höchstens 400 Franken pro einsparbare oder nutzbare Jahresmegawattstunde an Massnahmen zur rationellen Energienutzung
 sowie zur Nutzung von Abwärme und erneuerbaren Energien.
 
 IV. Schlussbestimmungen
@@ -317,7 +316,7 @@ LS 700.1.
 2004 (OS 60, 71). In Kraft seit 1. April 2005 (OS 60, 73).
 2
 
-1. 4. 11 - 72
+1. 1. 12 - 75
 
 7
 
@@ -340,5 +339,7 @@ der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (O
 Kraft seit 1. März 2011.
 20 Fassung gemäss G vom 20. September 2010 (OS 66, 55; ABl 2009, 1706). In
 Kraft seit 1. März 2011.
+21 Fassung gemäss Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl
+2009, 172). In Kraft seit 1. Januar 2012.
 
 8
