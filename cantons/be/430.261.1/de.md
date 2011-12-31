@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.261.1"
 title: "Verordnung für die Wahl der Delegierten der Bernischen Lehrerversicherungskasse"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/116293/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/116305/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21230"
 format: "pdf"
 ---
@@ -424,7 +424,8 @@ Bern, 24. August 2005
 Im Namen des Regierungsrates
 Der Präsident: Annoni
 Der Staatsschreiber: Nuspliger
-Anhang 1 [Fassung vom 22. 12. 2010]
+Anhang 1 [Fassung vom 14. 12. 2011]
+Zu Artikel 1 Absatz 2
 Gemeinde
 
 Wahlkreis
@@ -814,10 +815,6 @@ Allmendingen
 Bern–Süd
 
 Belp
-
-Bern–Süd
-
-Belpberg
 
 Bern–Süd
 
@@ -1981,3 +1978,5 @@ Kraft am 1. 1. 2009 bzw. 1. 1. 2010
 über die Regionalkonferenzen, BAG 10–105 (II.), in Kraft am 1. 1. 2011
 22.12.2010 V
 über die Regionalkonferenzen, BAG 11–6 (II.), in Kraft am 1. 1. 2011
+14.12.2011 V
+über die Regionalkonferenzen, BAG 12–8 (II.), in Kraft am 1. 1. 2012
