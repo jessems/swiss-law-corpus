@@ -4,15 +4,15 @@ sr: "742.122.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/187"
 title: "Ordinanza del DATEC del 5 marzo 2007 sulla Commissione di arbitrato in materia ferroviaria"
 lang: "it"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/187/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-187-20070401-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/187/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-187-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 742.122.7
 Ordinanza del DATEC
 sulla Commissione di arbitrato in materia ferroviaria
-del 5 marzo 2007 (Stato 1° aprile 2007)
+del 5 marzo 2007 (Stato 1° gennaio 2012)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
 delle comunicazioni (DATEC);
@@ -127,7 +127,8 @@ lavoratori dipendenti: 400 franchi per giorno o 200 franchi per mezza giornata;
 
 b.
 
-lavoratori indipendenti: 700 franchi per giorno o 350 franchi per mezza giornata.
+lavoratori indipendenti: 700 franchi per giorno o 350 franchi per mezza
+giornata.
 
 2 L’indennità per impegni assunti al di fuori delle sedute (studio di atti, preparazione
 
@@ -171,7 +172,7 @@ ria.
 3 Il rapporto di lavoro del personale è retto dalla legge sul personale federale del
 
 24 marzo 20002.
-4 La segreteria è aggregata amministrativamente all’Ufficio federale dei trasporti.
+4 ...3
 
 Art. 9
 
@@ -182,12 +183,11 @@ Sede
 segreteria.
 3 Di regola, è il luogo in cui si svolgono le sedute.
 
-Art. 10
+Art. 104
 
-Contabilità
+Preventivo
 
-I fondi per il personale e per beni e servizi necessari allo svolgimento dei compiti
-della Commissione sono iscritti nel preventivo dell’Ufficio federale dei trasporti.
+La Commissione stabilisce il proprio preventivo e lo trasmette alla Segreteria generale del DATEC
 Art. 11
 
 Segreto d’ufficio
@@ -198,12 +198,18 @@ d’ufficio su fatti confidenziali di cui vengono a conoscenza nel corso della l
 attività al servizio della Commissione.
 2 La Commissione è considerata autorità superiore, autorizzata ad esonerare dal
 segreto d’ufficio le persone tenute all’obbligo d’edizione e di testimonianza davanti
-ad altre autorità giudiziarie (art. 320 n. 2 del Codice penale3).
+ad altre autorità giudiziarie (art. 320 n. 2 del Codice penale5).
 
 2
 3
+4
+5
 
 RS 172.220.1
+Abrogato dal n. I dell’O del DATEC del 2 dic. 2011, con effetto dal 1° gen. 2012
+(RU 2011 6231).
+Nuovo testo giusta il n. I dell’O del DATEC del 2 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6231).
 RS 311.0
 
 3
@@ -267,12 +273,12 @@ Disposizioni processuali generali
 
 1 Per il procedimento mediante azione sono applicabili gli articoli 7–43 della legge
 
-federale del 20 dicembre 19684 sulla procedura amministrativa (PA). Le disposizioni
+federale del 20 dicembre 19686 sulla procedura amministrativa (PA). Le disposizioni
 relative alla procedura di ricorso, che possono essere applicate per analogia in un
 procedimento in prima istanza, valgono anche per la Commissione, in particolare gli
 articoli 52, 56, 57, 60 e 63–71 PA.
 
-4
+6
 
 4
 
@@ -286,7 +292,7 @@ Commissione di arbitrato in materia ferroviaria
 
 cumulo di azioni, il litisconsorzio e la domanda riconvenzionale. In questi casi sono
 applicabili per analogia gli articoli 15, 24, 26 e 31 della legge federale del
-4 dicembre 19475 di procedura civile.
+4 dicembre 19477 di procedura civile.
 3 Gli atti scritti devono essere presentati in un esemplare
 
 per la Commissione e uno
@@ -343,7 +349,7 @@ Decisioni mediante circolazione degli atti e dibattimenti
 
 1 Le decisioni collegiali sono prese di regola mediante circolazione degli atti.
 2 Se il presidente lo ritiene necessario, può ordinare un dibattimento.
-5
+7
 
 RS 273
 
@@ -375,15 +381,15 @@ Art. 21
 
 Spese processuali
 
-Le spese processuali sono stabilite conformemente all’articolo 63 PA6 e, fatta eccezione dell’articolo 6 capoverso 2, dall’ordinanza del 10 settembre 19697 sulle tasse e
+Le spese processuali sono stabilite conformemente all’articolo 63 PA8 e, fatta eccezione dell’articolo 6 capoverso 2, dall’ordinanza del 10 settembre 19699 sulle tasse e
 spese nella procedura amministrativa.
 
 Sezione 4: Entrata in vigore
 Art. 22
 La presente ordinanza entra in vigore il 1° aprile 2007.
 
-6
-7
+8
+9
 
 6
 
