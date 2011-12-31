@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 50.07"
 title: "Règlement de la fourrière cantonale"
 lang: "fr"
-version: "2011-08-30"
-source: "https://www.lexfind.ch/tolv/169746/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/169747/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30881"
 format: "pdf"
 ---
@@ -72,7 +72,7 @@ Art. 7 Retrait de la fourrière
 Chiens
 
 a) pour un chien de moins de 6 mois : attestation d’assurance-responsabilité civile valable à présenter;
-b) pour un chien de plus de 6 mois : quittance de la marque de contrôle pour l'année en cours à présenter; (2)
+b) pour un chien de plus de 6 mois : marque de contrôle officielle pour l'année en cours à présenter, respectivement à acquérir sur place; (5)
 c) présentation du carnet de vaccination antirabique; (2)
 d) présentation de l'enregistrement du chien à la banque de données ANIS. (2)
 Chiens et autres
@@ -126,9 +126,11 @@ Entrée en vigueur
 
 10.02.2010
 27.07.2011
+30.05.2012
 
 18.02.2010
 30.08.2011
+01.01.2012
 
 Modifications :
 1. a. : 13
@@ -136,3 +138,4 @@ Modifications :
 n.t. : 1/1, 1/3, 2/2, 3/2, 4/2, 5/2, 7/1b, 10
 3. a. : 8
 4. n.t. : 3/1a
+5. n.t. : 7/1b
