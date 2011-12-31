@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "615.110"
 title: "Dekret über den Finanz- und Lastenausgleich"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/176/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/177/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34"
 format: "pdf"
 ---
@@ -12,62 +12,57 @@ format: "pdf"
 615.110
 
 Dekret
-über den Finanz- und Lastenausgleich 1) (FLAD)
-Vom 29. Mai 1984 (Stand 1. Januar 2011)
+über den Finanz- und Lastenausgleich *
+(Finanzausgleichsdekret, FLAD)
+Vom 29. Mai 1984 (Stand 1. Januar 2012)
 
 Der Grosse Rat des Kantons Aargau,
-gestützt auf § 7 Abs. 2 lit. c, § 10 Abs. 3 und 7, § 11, § 13 Abs. 2 und § 13a Abs. 2
-des Gesetzes über den Finanz- und Lastenausgleich vom 29. Juni 1983 2), 1)
+gestützt auf § 7 Abs. 2 lit. a, § 10 Abs. 3 und 7, § 11, § 13 Abs. 2 und § 13a Abs. 2
+des Gesetzes über den Finanz- und Lastenausgleich (Finanzausgleichsgesetz,
+FLAG) vom 29. Juni 1983 1), *
 beschliesst:
 § 1
 Grundbedarf
 1
 Der Anteil des Grundbedarfs beträgt 4 % des Finanzbedarfs aller Gemeinden.
-§ 2 1) Zusätzliche Finanzbedarfsgrössen
+§ 2*
+Zusätzliche Finanzbedarfsgrössen
 Zusätzliche Finanzbedarfsgrössen sind:
 a)
-Gemeindebeteiligung am Personalaufwand der Volksschulen und
-Kindergärten;
+Gemeindebeteiligung am Personalaufwand der Volksschulen und Kindergärten;
 b)
-Gemeindebeteiligung an den ungedeckten Kosten der Einrichtungen für
-Menschen mit besonderen Betreuungsbedürfnissen;
+Gemeindebeteiligung an den ungedeckten Kosten der Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen;
 c)
 Gemeindebeiträge an Berufsschulen.
 1
 
-§ 2a 3) Ausgleichsabgaben
+§ 2a * Ausgleichsabgaben
 1
 Der für die Berechnung der Ausgleichsabgaben in den Finanzausgleichsfonds
 massgebende Prozentsatz beträgt 8 %.
+§ 2b * Ertragskraft
+Der für die Berechnung der Ertragskraft massgebende Sollsteuerbetrag wird auf
+einen Steuerfuss umgerechnet, der 10 Prozentpunkte über dem Kantonsmittel liegt.
+
+1
 
 1)
 
-2)
-3)
-
-Fassung gemäss Ziff. 4 des Dekrets III zur Aufgabenteilung zwischen Kanton und
-Gemeinden (DAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 586).
 SAR 615.100
-Fassung gemäss Dekret vom 20. November 2007, in Kraft seit 1. Januar 2008 (AGS 2007
-S. 542).
 
+* Änderungstabellen am Schluss des Erlasses
 AGS Bd. 11 S. 218
 
 1
 
 615.110
-§ 2b 1) Ertragskraft
-1
-Der für die Berechnung der Ertragskraft massgebende Sollsteuerbetrag wird auf
-einen Steuerfuss umgerechnet, der 10 Prozentpunkte über dem Kantonsmittel liegt.
 2
+
 Das Kantonsmittel entspricht dem gewogenen Mittel der Gemeindesteuerfüsse, auf
 das nächste Prozent aufgerundet.
 3
 Das gewogene Mittel errechnet sich wie folgt: Die Einwohnerzahl jeder Gemeinde
-wird mit ihrem Steuerfuss multipliziert, und die Summe der Ergebnisse aller
-Gemeinden wird durch die Einwohnerzahl des Kantons geteilt.
+wird mit ihrem Steuerfuss multipliziert, und die Summe der Ergebnisse aller Gemeinden wird durch die Einwohnerzahl des Kantons geteilt.
 § 3
 Finanzbedarfsgrössen; Gewichtung
 Die Finanzbedarfsgrössen werden wie folgt gewichtet:
@@ -83,117 +78,90 @@ Fläche des Gemeindegebietes 7 %
 
 1
 
-§ 4 2) Zusätzliche Beiträge; Voraussetzungen
-Zusätzliche Beiträge werden Gemeinden gewährt, deren Steuerfuss im
-Zahlungsjahr und im vorausgehenden Jahr mindestens 5 Prozentpunkte über dem
-Kantonsmittel des Basisjahres liegt.
+§ 4*
+Zusätzliche Beiträge; Voraussetzungen
+Zusätzliche Beiträge werden Gemeinden gewährt, deren Steuerfuss im Zahlungsjahr und im vorausgehenden Jahr mindestens 5 Prozentpunkte über dem Kantonsmittel des Basisjahres liegt.
 2
 Für die Gewährung von Beiträgen wird im Weiteren vorausgesetzt, dass die zu
-finanzierenden Aufgaben einen den Verhältnissen angepassten Standard nicht
-überschreiten.
+finanzierenden Aufgaben einen den Verhältnissen angepassten Standard nicht überschreiten.
 3
 Für Beiträge der Gemeinden zur Finanzierung von überkommunalen Aufgaben
 gelten die gleichen Voraussetzungen.
 4
-Der Regierungsrat legt die Kriterien zur Ermittlung der massgebenden
-Verschuldung sowie der anrechenbaren Investitionen und Aufgaben fest.
+Der Regierungsrat legt die Kriterien zur Ermittlung der massgebenden Verschuldung sowie der anrechenbaren Investitionen und Aufgaben fest.
 5
 Der Regierungsrat kann die Ausrichtung von zusätzlichen Beiträgen im Einzelfall
 an Bedingungen und Auflagen knüpfen. Diese betreffen vor allem die Anforderung
-an die Mindestfinanzierung, die Festlegung des Steuerfusses und die
-Rückzahlungspflicht bei kurzfristigen Finanzierungsproblemen.
+an die Mindestfinanzierung, die Festlegung des Steuerfusses und die Rückzahlungspflicht bei kurzfristigen Finanzierungsproblemen.
 1
 
-1)
-
-2)
+§ 4a * Beiträge bei Gemeindezusammenschlüssen *
+Die Zusammenschlusspauschale gemäss § 13a Abs. 2 FLAG beträgt pro Gemeinde
+Fr. 400'000.–. *
+2
+Gemeinden mit einer relativen Steuerkraft unter dem kantonalen Durchschnitt
+werden Zusammenschlussbeiträge gewährt. Die Höhe des Beitrags berechnet sich
+aus der Multiplikation des Faktors 3,5 mit dem Ergebnis der Multiplikation folgender Faktoren: *
+a) * Differenz zwischen der durchschnittlichen relativen Steuerkraft aller Gemeinden und jener der betreffenden Gemeinde,
+b) * nach Grösse gewichtete Bevölkerungszahl der betreffenden Gemeinde.
+1
 
 2
-
-Eingefügt durch Ziff. 4 des Dekrets III zur Aufgabenteilung zwischen Kanton und
-Gemeinden (DAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 587).
-Fassung gemäss Ziff. 4 des Dekrets III zur Aufgabenteilung zwischen Kanton und
-Gemeinden (DAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 587).
 
 615.110
-§ 4a 1) Beiträge zur Senkung der Verschuldung bei Gemeindezusammenschlüssen
-1
-Bei einem Zusammenschluss von Gemeinden senkt der Regierungsrat die
-Nettoschuld je Einwohnerin oder Einwohner der höher verschuldeten Gemeinden
-mittels Beiträgen auf das Niveau der am geringsten verschuldeten Gemeinde.
-2
-In strukturschwachen Regionen kann der Regierungsrat die Nettoverschuldung auf
-ein Niveau senken, das einen Viertel unter der Nettoverschuldung der am wenigsten
-verschuldeten Gemeinde liegt.
 3
-Der Regierungsrat darf Beiträge nur gewähren
-a)
-bis zum Kantonsmittel der Nettoverschuldung je Einwohnerin oder Einwohner
-jeder Gemeinde,
-b)
-sofern die Gemeinden auf Grund ihrer finanziellen Perspektiven darauf
-angewiesen sind und
-c) 2) soweit der Finanzausgleichsfonds nach Ausschüttung der Ausgleichsbeiträge
-und der zusätzlichen Beiträge über die notwendigen Mittel verfügt.
-§ 5 3)
 
-...
+Für die Bevölkerungszahl und die relative Steuerkraft gemäss Absatz 2 sind die
+Durchschnittswerte der letzten drei Jahre vor dem Gemeindezusammenschluss
+massgebend. Die resultierende Bevölkerungszahl wird wie folgt berücksichtigt: *
+a) * erste 500 Einwohnerinnen und Einwohner zu 100 %,
+b) * nächste 1'000 Einwohnerinnen und Einwohner zu 80 %,
+c) * nächste 1'500 Einwohnerinnen und Einwohner zu 50 %,
+d) * nächste 2'000 Einwohnerinnen und Einwohner zu 30 %,
+e) * weitere Einwohnerinnen und Einwohner zu 15 %.
+§ 5*
 
-§ 6 3)
+…
 
-...
+§ 6*
 
-§ 7 3)
+…
 
-...
+§ 7*
+
+…
 
 § 8
 Vollzug
 1
 Der Regierungsrat erlässt die zum Vollzug von Gesetz und Dekret erforderlichen
 Ausführungsvorschriften, insbesondere über
-a) 4) die Erfassung der Finanzbedarfsgrössen,
-b) 4) die Berechnung zusätzlicher Beiträge und der Beiträge zur Angleichung der
-Verschuldung,
-c) 3) ...
+a) * die Erfassung der Finanzbedarfsgrössen,
+b) * die Berechnung zusätzlicher Beiträge,
+c) * …
 d)
 Ausgaben und Einnahmen, die dem laufenden Rechnungsverkehr oder dem
 Investitionsbereich zuzuordnen sind (Investitionsbegriff),
 e)
 die zusätzlichen Abschreibungen und die Reservebildung.
-
-1)
-
-2)
-3)
-
-4)
-
-Eingefügt durch Ziff. 4 des Dekrets III zur Aufgabenteilung zwischen Kanton und
-Gemeinden (DAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 587).
-Fassung vom 21. September 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-21)
-Aufgehoben durch Ziff. 4 des Dekrets III zur Aufgabenteilung zwischen Kanton und
-Gemeinden (DAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 588).
-Fassung gemäss Ziff. 4 des Dekrets III zur Aufgabenteilung zwischen Kanton und
-Gemeinden (DAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 588).
+§ 8a * Übergangsbestimmung der Änderung vom 8. November 2011
+1
+§ 4a findet auf Gemeindezusammenschlüsse Anwendung, die am 1. Januar 2012
+oder später in Kraft treten.
 
 3
 
 615.110
+
 § 9
-Inkrafttreten und befristete Regelung 1)
+Inkrafttreten und befristete Regelung *
 1
 Dieses Dekret ist in der Gesetzessammlung zu publizieren. Es tritt am 1. Januar
 1984 in Kraft.
 2
 Der für die Berechnung der Ertragskraft massgebende Sollsteuerbetrag gemäss
 § 2b wird für die Zahlungsjahre 2011 und 2012 auf einen Steuerfuss umgerechnet,
-der 5 Prozentpunkte über dem Kantonsmittel liegt. 2)
+der 5 Prozentpunkte über dem Kantonsmittel liegt. *
 
 Aarau, den 29. Mai 1984
 
@@ -202,10 +170,334 @@ RICKENBACH
 Staatsschreiber
 i.V. SALM
 
-1)
-2)
-
 4
 
-Fassung vom 21. September 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-21)
-Eingefügt am 21. September 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-21)
+615.110
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+22.02.2005
+22.02.2005
+22.02.2005
+22.02.2005
+22.02.2005
+22.02.2005
+22.02.2005
+22.02.2005
+22.02.2005
+22.02.2005
+22.02.2005
+22.02.2005
+20.11.2007
+21.09.2010
+21.09.2010
+21.09.2010
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
+
+Inkrafttreten
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2008
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+
+Element
+Erlasstitel
+Ingress
+§2
+§ 2b
+§4
+§ 4a
+§5
+§6
+§7
+§ 8 Abs. 1, lit. a)
+§ 8 Abs. 1, lit. b)
+§ 8 Abs. 1, lit. c)
+§ 2a
+§ 4a Abs. 3, lit. c)
+§9
+§ 9 Abs. 2
+Ingress
+§ 4a
+§ 4a Abs. 1
+§ 4a Abs. 2
+§ 4a Abs. 2, lit. a)
+§ 4a Abs. 2, lit. b)
+§ 4a Abs. 3
+§ 4a Abs. 3, lit. a)
+§ 4a Abs. 3, lit. b)
+§ 4a Abs. 3, lit. c)
+§ 4a Abs. 3, lit. d)
+§ 4a Abs. 3, lit. e)
+§ 8 Abs. 1, lit. b)
+§ 8a
+
+Änderung
+geändert
+geändert
+totalrevidiert
+eingefügt
+totalrevidiert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+totalrevidiert
+geändert
+Titel geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+
+AGS Fundstelle
+AGS 2005 S. 586
+AGS 2005 S. 586
+AGS 2005 S. 586
+AGS 2005 S. 587
+AGS 2005 S. 587
+AGS 2005 S. 587
+AGS 2005 S. 588
+AGS 2005 S. 588
+AGS 2005 S. 588
+AGS 2005 S. 588
+AGS 2005 S. 588
+AGS 2005 S. 588
+AGS 2007 S. 542
+AGS 2010/5-21
+AGS 2010/5-21
+AGS 2010/5-21
+AGS 2012/3-4
+AGS 2012/3-4
+AGS 2012/3-4
+AGS 2012/3-4
+AGS 2012/3-4
+AGS 2012/3-4
+AGS 2012/3-4
+AGS 2012/3-4
+AGS 2012/3-4
+AGS 2012/3-4
+AGS 2012/3-4
+AGS 2012/3-4
+AGS 2012/3-4
+AGS 2012/3-4
+
+5
+
+615.110
+
+Änderungstabelle - Nach Paragraph
+Element
+Erlasstitel
+Ingress
+Ingress
+§2
+§ 2a
+§ 2b
+§4
+§ 4a
+§ 4a
+§ 4a Abs. 1
+§ 4a Abs. 2
+§ 4a Abs. 2, lit. a)
+§ 4a Abs. 2, lit. b)
+§ 4a Abs. 3
+§ 4a Abs. 3, lit. a)
+§ 4a Abs. 3, lit. b)
+§ 4a Abs. 3, lit. c)
+§ 4a Abs. 3, lit. c)
+§ 4a Abs. 3, lit. d)
+§ 4a Abs. 3, lit. e)
+§5
+§6
+§7
+§ 8 Abs. 1, lit. a)
+§ 8 Abs. 1, lit. b)
+§ 8 Abs. 1, lit. b)
+§ 8 Abs. 1, lit. c)
+§ 8a
+§9
+§ 9 Abs. 2
+
+6
+
+Beschluss
+22.02.2005
+22.02.2005
+08.11.2011
+22.02.2005
+20.11.2007
+22.02.2005
+22.02.2005
+22.02.2005
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
+08.11.2011
+21.09.2010
+08.11.2011
+08.11.2011
+08.11.2011
+22.02.2005
+22.02.2005
+22.02.2005
+22.02.2005
+22.02.2005
+08.11.2011
+22.02.2005
+08.11.2011
+21.09.2010
+21.09.2010
+
+Inkrafttreten
+01.01.2006
+01.01.2006
+01.01.2012
+01.01.2006
+01.01.2008
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2011
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2012
+01.01.2006
+01.01.2012
+01.01.2011
+01.01.2011
+
+Änderung
+geändert
+geändert
+geändert
+totalrevidiert
+totalrevidiert
+eingefügt
+totalrevidiert
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+Titel geändert
+eingefügt
+
+AGS Fundstelle
+AGS 2005 S. 586
+AGS 2005 S. 586
+AGS 2012/3-4
+AGS 2005 S. 586
+AGS 2007 S. 542
+AGS 2005 S. 587
+AGS 2005 S. 587
+AGS 2005 S. 587
+AGS 2012/3-4
+AGS 2012/3-4
+AGS 2012/3-4
+AGS 2012/3-4
+AGS 2012/3-4
+AGS 2012/3-4
+AGS 2012/3-4
+AGS 2012/3-4
+AGS 2010/5-21
+AGS 2012/3-4
+AGS 2012/3-4
+AGS 2012/3-4
+AGS 2005 S. 588
+AGS 2005 S. 588
+AGS 2005 S. 588
+AGS 2005 S. 588
+AGS 2005 S. 588
+AGS 2012/3-4
+AGS 2005 S. 588
+AGS 2012/3-4
+AGS 2010/5-21
+AGS 2010/5-21
