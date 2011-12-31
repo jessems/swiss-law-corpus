@@ -3,13 +3,14 @@ jurisdiction: "VD"
 number: "133.15"
 title: "LOI sur la police judiciaire"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/93623/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/223568/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18609"
 format: "pdf"
 ---
 
-Adopté le 03.12.1940, entrée en vigueur le 01.01.1942 - Etat au 01.01.2011 (en vigueur)
+Entrée en vigueur dès le 01.01.2012 jusqu'au 31.12.2022 (Actuelle)
+Document généré le : 20.12.2022
 
 LOI
 sur la police judiciaire
@@ -18,436 +19,328 @@ sur la police judiciaire
 133.15
 
 du 3 décembre 1940
-
 LE GRAND CONSEIL DU CANTON DE VAUD
-
 vu le projet de loi présenté par le Conseil d'Etat
 décrète
 
 Chapitre I
+Art. 1
 
 Police judiciaire
+4
 
-Art. 1 4
+1 La police judiciaire enquête sur des infractions de sa propre initiative, sur dénonciation de particuliers
+
+ou d'autorités ainsi que sur mandat du Ministère public.
+
+2 L'étendue de ses droits et de ses obligations est déterminée par le Code de procédure pénale suisse [A]
+
+et par la présente loi.
+
+[A] Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
+
+Art. 2
+
+3, 5
+
+1 La police judiciaire est exercée :
+
+a.
+
+par la police de sûreté ;
+
+b.
+
+par la gendarmerie ;
+
+c.
+
+par la police communale ou intercommunale dans les cas prévus par la présente loi. La police
+intercommunale a les mêmes compétences que la police communale ;
+
+d.
+
+par les surveillants permanents de la faune et par les gardes-pêche permanents, dans le cadre de
+leurs compétences fixées dans la législation sur la faune et sur la pêche [B] ;
+
+e.
+
+par la police cantonale du commerce et la police communale ou intercommunale du commerce dans
+le cadre des compétences fixées dans les législations cantonales et communales.
+[B] RSV sections 922.01 et 922.03
+
+4
+3
+5
+
+Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
+Modifié par la loi du 07.11.2006 entrée en vigueur le 01.01.2007
+Modifié par la loi du 13.09.2011 entrée en vigueur le 01.01.2012
+
 1
-
-La police judiciaire enquête sur des infractions de sa propre initiative, sur dénonciation de particuliers ou d'autorités ainsi
-que sur mandat du Ministère public.
-2
-
-L'étendue de ses droits et de ses obligations est déterminée par le Code de procédure pénale suisse A et par la présente loi.
-
-Art. 2 3
-1
-
-La police judiciaire est exercée:
-a. par la police de sûreté;
-b. par la gendarmerie;
-c. par la police locale dans les cas prévus à l'article suivant;
-d. par les surveillants permanents de la faune et par les gardes-pêche permanents, dans le cadre de leurs
-compétences fixées dans la législation sur la faune et sur la pêche A.
 
 Art. 3
-1
 
-Le Conseil d'Etat peut décider qu'une police locale ou une section de police locale a compétence de police judiciaire.
+5
 
-2
+1 Le Conseil d'Etat peut décider sur préavis du Conseil cantonal de sécurité et de la Direction
 
-Le chef du service chargé de la police cantonale peut, pour les besoins d'une enquête en cours, investir une police locale
-des pouvoirs conférés par la loi à la police judiciaire.
+opérationnelle qu'une police communale ou une section de police communale a compétence de police
+judiciaire sur tout ou partie du territoire pour lequel elle bénéficie d'une accréditation.
+2 Le commandant de la police cantonale peut, pour les besoins d'une enquête en cours, investir une
+
+police communale des pouvoirs conférés par la loi à la police judiciaire.
+
 Art. 4
-1
 
-Lorsqu'une des polices mentionnées à l'article 2 a entrepris des recherches, les autres doivent collaborer avec elle. Elles lui
-communiquent notamment tous les renseignements qu'elles peuvent posséder.
+5
+
+1 Lorsqu'une des polices mentionnées à l'article 2 entreprend des mesures d'investigation, les autres
+
+doivent collaborer avec elles. Elles lui communiquent notamment tous les renseignements qu'elles
+peuvent posséder et qui sont susceptibles de contribuer à l'enquête.
+
+2 Dans le cadre de la coopération policière et sans préjudice de l'article 73 du Code de procédure pénale
+
+suisse [C] , la police responsable de l'enquête transmet aux autres tous les renseignements susceptibles
+de les intéresser, notamment ceux permettant de prévenir ou de déceler une infraction.
+3 Toute ouverture d'enquête sur le territoire cantonal implique une annonce immédiate et complète des
+
+investigations menées dans ce contexte à la police cantonale.
+
+[C] Code de procédure pénale suisse du 05.10.2007 (RS 312.0)
+
 Art. 5
-1
+1 Les dispositions légales attribuant à la police de sûreté, à la gendarmerie et à la police locale des
 
-Les dispositions légales attribuant à la police de sûreté, à la gendarmerie et à la police locale des tâches de police
-administrative demeurent réservées.
+tâches de police administrative demeurent réservées.
+
 Art. 6
-1
 
-Le chef du service chargé de la police cantonale est chef de la police judiciaire.
+5
+
+1 Le commandant de la police cantonale est chef de la police judiciaire.
+2 La police de sûreté et la gendarmerie lui sont directement subordonnées.
+3 Il en est de même de la police communale lorsqu'elle intervient dans une enquête en vertu des
+
+pouvoirs qui lui sont conférés en application de l'article 3, alinéa 1 ou 2.
+
+Art. 7
+
+…4
+
+Art. 7a
+
+4
+
+1 Les mesures de contrainte prévues par le Code de procédure pénale [A] , à l'exclusion de
+
+l'appréhension, du droit de suite et du mandat de comparution, ne peuvent être ordonnées que par les
+agents de police désignés par le Conseil d'Etat, sur proposition du chef de la police judiciaire.
+2 L'arrestation provisoire d'une personne prise en flagrant délit de contravention ou interceptée
+
+immédiatement après un tel acte doit être approuvée, si elle excède trois heures, par un fonctionnaire
+supérieur de police spécialement désigné par le Conseil d'Etat.
+5
+4
+
+Modifié par la loi du 13.09.2011 entrée en vigueur le 01.01.2012
+Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
 
 2
 
-La police de sûreté et la gendarmerie lui sont directement subordonnées.
+[A] Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
 
-3
+Art. 8
 
-Il en est de même de la police locale lorsqu'elle intervient dans une enquête en vertu des pouvoirs qui lui sont conférés en
-application de l'article 3, alinéa1 ou 2.
-Art. 7 4
+… 1, 4
 
-…
+Art. 9
 
-Art. 7a 4
-1
+… 2, 4
 
-Les mesures de contrainte prévues par le Code de procédure pénale A, à l'exclusion de l'appréhension, du droit de suite et
-du mandat de comparution, ne peuvent être ordonnées que par les agents de police désignés par le Conseil d'Etat, sur
-proposition du chef de la police judiciaire.
-2
+Art. 10
 
-L'arrestation provisoire d'une personne prise en flagrant délit de contravention ou interceptée immédiatement après un tel
-acte doit être approuvée, si elle excède trois heures, par un fonctionnaire supérieur de police spécialement désigné par le
-Conseil d'Etat.
+4
 
-133.15
+1 Les mandats confiés par le Ministère public ou le tribunal à la police sont adressés au chef de la
 
-L. police judiciaire
+police judiciaire. Celui-ci décide qui l'exécutera et le transmet au plus tôt à l'agent qu'il désigne.
 
-Art. 8 1, 4
+2 L'agent désigné fait rapport directement au mandant et adresse sans délai un double de son rapport
 
-…
+au chef de la police judiciaire.
 
-Art. 9 4
+Art. 11
 
-…
+4
 
-Art. 10 4
-1
+1 En cas d'urgence, tout agent de la police judiciaire peut être requis directement. Le chef de la police
 
-Les mandats confiés par le Ministère public ou le tribunal à la police sont adressés au chef de la police judiciaire. Celui-ci
-décide qui l'exécutera et le transmet au plus tôt à l'agent qu'il désigne.
-2
-
-L'agent désigné fait rapport directement au mandant et adresse sans délai un double de son rapport au chef de la police
-judiciaire.
-Art. 11 4
-1
-
-En cas d'urgence, tout agent de la police judiciaire peut être requis directement. Le chef de la police judiciaire en est
-informé par le procureur requérant.
+judiciaire en est informé par le procureur requérant.
 
 Chapitre II
+Art. 12
 
 Auxiliaire de la police judiciaire
 
-Art. 12
-1
+5
 
-Sous réserve des articles 2 litt. c) et 3 ci-dessus, la police locale collabore à l'action de la police judiciaire dans la mesure
-fixée par les articles suivants.
+1 Sous réserve des articles 2, lettre c) et 3 ci-dessus, la police communale collabore à l'action de la
+
+police judiciaire dans la mesure fixée par les articles suivants.
+
 Art. 13
-1
 
-Lorsque l'exercice de ses fonctions, même administratives, l'amène à découvrir des faits propres à intéresser la police
-judiciaire, la police locale est tenue de les lui communiquer.
-Art. 14 4
-1
+5
 
-La police locale reçoit les plaintes ; elle les transmet immédiatement à la police judiciaire.
+1 Lorsque l'exercice de ses fonctions, même administratives, l'amène à découvrir des faits propres à
+
+intéresser la police judiciaire, la police communale est tenue de les lui communiquer.
+
+Art. 14
+
+4, 5
+
+1 La police communale reçoit les plaintes et procède aux diverses interventions et constats qui y sont
+
+liés dans la mesure prévue à l'article 18 ci-dessous ; elle les transmet immédiatement à la police
+judiciaire sous réserve de celles qui ne nécessitent pas de mesures d'investigation immédiates.
 
 Art. 15
+
+5
+
+1 La police communale est tenue de signaler immédiatement à l'autorité compétente les infractions
+
+poursuivies d'office qui parviennent à sa connaissance.
+
 1
-
-La police locale est tenue de signaler immédiatement à l'autorité compétente les infractions poursuivables d'office qui
-parviennent à sa connaissance.
-Art. 16
-1
-
-Dans les cas suspects, la police locale fait immédiatement rapport à la police judiciaire.
-
+4
 2
+5
 
-Elle prend au besoin les mesures prévues à l'article 18, alinéa 2.
+Modifié par la loi du 19.06.1995 entrée en vigueur le 19.06.1995
+Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
+Modifié par la loi du 18.01.2005 entrée en vigueur le 01.05.2005
+Modifié par la loi du 13.09.2011 entrée en vigueur le 01.01.2012
 
-Art. 17 4
-1
-
-La police locale a le droit d'appréhender toute personne surprise en flagrant délit.
-
-2
-
-Elle remet sans délai au Ministère public ou à la police judiciaire la personne appréhendée.
-
-Art. 18 4
-1
-
-Dans les cas prévus aux articles 14, 15 et 16, la police locale se conforme aux instructions qui lui sont données par le
-Ministère public ou par la police judiciaire.
-2
-
-A défaut d'instructions ou en attendant celles-ci, elle prend les mesures d'ordre nécessaires pour maintenir les lieux en
-l'état et s'il y a lieu garde à la dispositions du Ministère public et de la police judiciaire les auteurs présumés de l'infraction,
-les lésés et les témoins.
 3
 
-Elle fait rapport sur les constatations qu'elle a faites et sur les mesures qu'elle a prises.
+Art. 16
+
+5
+
+1 Dans les cas suspects, la police communale fait immédiatement rapport à la police judiciaire.
+2 Elle prend au besoin les premières mesures conformément à l'article 18.
+
+Art. 17
+
+4, 5
+
+1 La police communale a le droit d'appréhender toute personne surprise en flagrant délit.
+2 Elle remet sans délai au Ministère public ou à la police judiciaire la personne appréhendée.
+
+Art. 18
+
+4, 5
+
+1 Dans les cas prévus aux articles 14, 15 et 16, la police communale se conforme aux instructions qui
+
+lui sont données par le Ministère public ou par la police judiciaire.
+
+2 Au cas où un événement implique des mesures d'investigation immédiates, la police communale
+
+prend les mesures conservatoires d'urgence. Elle prend notamment les dispositions nécessaires pour
+maintenir les lieux en l'état et, s'il y a lieu, garde à la disposition du Ministère public et de la police
+judiciaire les auteurs présumés de l'infraction, les lésés et les témoins.
+3 La police communale qui intervient avise immédiatement la police judiciaire, laquelle détermine la
+
+suite des opérations en collaboration avec le Ministère public. Elle fait rapport de ses constatations et
+des mesures qu'elle a prises.
+4 La collaboration entre la police communale et la police judiciaire doit autant que possible dispenser
+
+une personne impliquée d'être confrontée à plusieurs intervenants de corps différents pour un
+même événement.
 
 Art. 19
-1
 
-La police locale est tenue de prêter main-forte aux agents de la police judiciaire lorsqu'ils l'en requièrent.
+5
 
-Art. 20 4
-1
+1 La police communale est tenue de prêter main-forte aux agents de la police judiciaire lorsqu'elle en
 
-Le Ministère public, les autorités pénales compétentes en matière de contraventions et les tribunaux peuvent faire appel à
-la police locale :
-–
-–
-–
+est requise.
 
-lorsqu'ils ont besoin de la force publique pour certaines opérations urgentes, pour notifier les mandats ;
+Art. 20
+
+4, 5
+
+1 Le Ministère public, les autorités pénales compétentes en matière de contraventions et les tribunaux
+
+peuvent faire appel à la police communale :
+
+5
+4
+
+-
+
+lorsqu'ils ont besoin de la force publique pour certaines opérations urgentes, notamment pour
+notifier les mandats ;
+
+-
+
 pour exécuter des mandats d'amener ;
-pour établir des rapports de renseignements ; la police locale transmet un double de ces rapports à la police
 
-133.15
+-
 
-Police
+pour établir des rapports de renseignements la police communale transmet un double de ces
+rapports à la police cantonale.
 
-cantonale.
+Modifié par la loi du 13.09.2011 entrée en vigueur le 01.01.2012
+Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
+
+4
+
 Art. 21
-1
+1 Les gardes-champêtres et gardes-forestiers sont tenus de signaler immédiatement à l'autorité
 
-Les gardes-champêtres et gardes-forestiers sont tenus de signaler immédiatement à l'autorité compétente toutes les
-infractions poursuivables d'office dont ils ont connaissance dans l'exercice de leurs fonctions.
-2
+compétente toutes les infractions poursuivables d'office dont ils ont connaissance dans l'exercice de
+leurs fonctions.
+2 Les dispositions de police du Code rural [D] et de la loi forestière [E] demeurent réservées.
 
-Les dispositions de police du Code rural Aet de la loi forestière Bdemeurent réservées.
+[D] Code rural et foncier du 08.12.1987 (BLV 211.41)
+[E] Loi forestière du 08.05.2012 (BLV 921.01)
 
 Chapitre III
 
 Instruction et discipline
 
 Art. 22
-1
+1 Le Département de justice et police [F] peut appeler la police locale à suivre des cours d'instruction. Il
 
-Le Département de justice et police Apeut appeler la police locale à suivre des cours d'instruction. Il organise et dirige ces
-cours.
+organise et dirige ces cours.
+
+[F] Voir l'organigramme de l'Etat de Vaud
+
 Art. 23
-1
+1 Les agents et auxiliaires de la police judiciaire sont soumis aux mesures disciplinaires prévues par les
 
-Les agents et auxiliaires de la police judiciaire sont soumis aux mesures disciplinaires prévues par les lois et règlements
-du corps auquel ils appartiennent.
-2
+lois et règlements du corps auquel ils appartiennent.
 
-Les peines sont prononcées par leurs chefs respectifs, sur préavis, s'il y a lieu, du chef du service chargé de la police
-cantonale.
+2 Les peines sont prononcées par leurs chefs respectifs, sur préavis, s'il y a lieu, du chef du service
+
+chargé de la police cantonale.
 
 Chapitre IV
 
 Dispositions finales
 
 Art. 24
-1
-
-Sont abrogées toutes les dispositions légales ou réglementaires inconciliables avec la présente loi.
+1 Sont abrogées toutes les dispositions légales ou réglementaires inconciliables avec la présente loi.
 
 Art. 25
-1
+1 Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi, qui entrera en vigueur
 
-Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi, qui entrera en vigueur le 1er janvier
-1942.
+le 1er janvier 1942.
 
-Tableau des modifications ( LPJu )
-
-133.15
-
-en vigueur
-Etat au 01.01.2011
-
-Loi sur la police judiciaire (LPJu)
-du 03.12.1940
-
-(RA/FAO 1940 295)
-
-EMPL :
-03.12.1940 pm 674
-
-1er débat :
-03.12.1940 pm 677
-
-2ème débat :
-03.12.1940 pm 684
-
-133.15-01
-
-modif. en
-
-(RA/FAO 1995 202)
-
-EMPL :
-12.06.1995 pm 674
-
-1er débat :
-12.06.1995 pm 706
-
-2ème débat :
-19.06.1995 pm 993
-
-Art.
-8
-
-En vigueur le
-
-Etat
-Modification
-
-ev le 01.01.1942
-
-(RA/FAO 1940 295)
-
-ev le 19.06.1995
-
-(RA/FAO 1995 202)
-
-bloc le 19.06.1995
-
-Alinéa(s)
-1
-
-(RA/FAO 01.03.2005)
-
-133.15-02
-
-modif. en
-
-EMPL :
-08.12.2004 pm 5995
-
-1er débat :
-08.12.2004 pm 6151
-
-2ème débat :
-18.01.2005 am 6974
-
-Art.
-9
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-ev le 01.05.2005
-
-(RA/FAO 26.04.2005)
-
-bloc le 18.01.2005
-
-Alinéa(s)
-1a
-
-133.15-03
-
-modif. en
-
-(RA/FAO 24.11.2006)
-
-historique
-
-ev le 01.01.2007
-
-(RA/FAO 16.01.2007)
-
-bloc le 07.11.2006
-EMPL :
-31.10.2006 pm 4729
-
-1er débat :
-31.10.2006 pm 4770
-
-2ème débat :
-07.11.2006 am 4824
-
-Art.
-2
-
-En vigueur le
-
-Etat
-Introduction
-
-Alinéa(s)
-1d
-
-133.15-04
-
-modif. en
-
-(RA/FAO 16.06.2009)
-
-historique
-
-ev le 01.01.2011
-
-(RA/FAO 27.04.2010)
-
-bloc le 19.05.2009
-Actes liés
-Art.
-1
-7
-7a
-8
-9
-10
-11
-14
-17
-18
-20
-
-Alinéa(s)
-
-1,2
-
-En vigueur le
-
-Etat
-Modification
-Abrogation
-Introduction
-Abrogation
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-133.15
-
-Tableau des commentaires (LPJu)
-
-en vigueur
-
-lien vers acte en vigueur
-
-Loi sur la police judiciaire (LPJu)
-du 03.12.1940
-Art. 1 lien vers article
-Comm. A : Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( RSV 312.01)
-
-Art. 2 lien vers article
-Comm. A : RSV sections 922.01 et 922.03
-
-Art. 7a lien vers article
-Comm. A : Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( RSV 312.01)
-
-Art. 21 lien vers article
-Comm. A : Code rural et foncier du 08.12.1987 ( RSV 211.41)
-Comm. B : Loi forestière du 19.06.1996 ( RSV 921.01)
-
-Art. 22 lien vers article
-Comm. A : Actuellement Département de la sécurité et de l'environnement
+5
