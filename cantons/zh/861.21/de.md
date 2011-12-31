@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "861.21"
 title: "Verordnung über die Subventionen der Gebäudeversicherungsanstalt an den Brandschutz"
 lang: "de"
-version: "2009-06-01"
-source: "https://zh.odat.ch/cc/861.21-065.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/861.21-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21811"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -42,17 +42,13 @@ Die Gebäudeversicherungsanstalt trägt die Kosten für die Ausbildung der Gemei
 
 ## 1. Feuerwehrwesen
 
-###### § 4[^1] Subventionsempfänger und -ansätze – a. Gemeinden
+###### § 4[^4] Subventionsempfänger und -ansätze – a. Gemeinden
 
 <sup>1</sup> Die Gebäudeversicherungsanstalt gewährt den Gemeinden an die anrechenbaren Kosten Subventionen von 50% für Anschaffungen und von 10% für Bauten.
 
-<sup>2</sup> Subventionen an Anschaffungen können in besonderen Fällen bis 75% erhöht werden.
+<sup>2</sup> Die Gebäudeversicherungsanstalt setzt die weiteren Bedingungen der Subventionsleistung fest.
 
-<sup>3</sup> Ein besonderer Fall liegt vor, wenn die Anschaffung von Tanklöschfahrzeugen, Autodrehleitern oder Hubrettungsfahrzeugen den Betrag von Fr. 100 000 im Einzelfall übersteigt und die gesuchstellende Gemeinde im Zeitpunkt der Antragstellung Steuerfussausgleich bezieht.
-
-<sup>4</sup> Die Gebäudeversicherungsanstalt setzt die weiteren Bedingungen der Subventionsleistung fest.
-
-###### § 5[^4] b. Betriebsfeuerwehren, Betriebslöschzüge
+###### § 5[^5] b. Betriebsfeuerwehren, Betriebslöschzüge
 
 Die Gebäudeversicherungsanstalt gewährt den Betrieben, die eine anerkannte Betriebsfeuerwehr oder einen Betriebslöschzug unterhalten, an die anrechenbaren Kosten Subventionen von 50% für Anschaffungen und von 10% für Bauten, sofern die zum Betrieb gehörenden Gebäude bei ihr versichert sind.
 
@@ -62,13 +58,13 @@ Die Gebäudeversicherungsanstalt gewährt den Betrieben, die eine anerkannte Bet
 
 <sup>2</sup> An Ausrüstungen, die über die Bedürfnisse der Feuerwehr hinausgehen oder unwirtschaftlich sind, werden keine Subventionen gewährt.
 
-<sup>3</sup> Bei Auflösung einer Betriebsfeuerwehr oder eines Betriebslöschzuges sind früher ausgerichtete Subventionen an Bauten unter Berücksichtigung einer ordentlichen Amortisation zurückzuerstatten. Subventionierte Ausrüstungen gehen vollumfänglich ins Eigentum der Gebäudeversicherungsanstalt über.[^4]
+<sup>3</sup> Bei Auflösung einer Betriebsfeuerwehr oder eines Betriebslöschzuges sind früher ausgerichtete Subventionen an Bauten unter Berücksichtigung einer ordentlichen Amortisation zurückzuerstatten. Subventionierte Ausrüstungen gehen vollumfänglich ins Eigentum der Gebäudeversicherungsanstalt über.[^5]
 
-§§ 7 und 8.[^5]
+§§ 7 und 8.[^6]
 
 ## 2. Feuerlöschwesen
 
-###### § 9[^6] Subventionsempfänger – a. Grundsatz
+###### § 9[^7] Subventionsempfänger – a. Grundsatz
 
 <sup>1</sup> Die Gebäudeversicherungsanstalt beschafft auf eigene Kosten für die Gemeinden, Wasserversorgungsgenossenschaften und -korporationen sowie Private die Überflurhydranten. Werden die Hydranten nicht durch sie beschafft, kann die Gebäudeversicherungsanstalt Pauschalabgeltungen pro Hydrant ausrichten.
 
@@ -78,9 +74,9 @@ Die Gebäudeversicherungsanstalt gewährt den Betrieben, die eine anerkannte Bet
 
 <sup>4</sup> Auf Antrag der Hydranteneigentümer kann die Kontrollwartung oder der Unterhalt an Dritte übertragen werden.
 
-###### § 10[^7]
+###### § 10[^8]
 
-§§ 11–13.[^8]
+§§ 11–13.[^9]
 
 # III. Gemeinsame Bestimmungen
 
@@ -90,13 +86,13 @@ Das Verfahren zur Ausrichtung von Subventionen richtet sich nach dem entsprechen
 
 ###### § 15 b. Feuerwehrwesen
 
-<sup>1</sup> Gesuche um Subventionen an die Ausrüstungen und Bauten für Gemeinde- und Betriebsfeuerwehren sowie Betriebslöschzüge sind an die Gebäudeversicherungsanstalt zu richten.[^4]
+<sup>1</sup> Gesuche um Subventionen an die Ausrüstungen und Bauten für Gemeinde- und Betriebsfeuerwehren sowie Betriebslöschzüge sind an die Gebäudeversicherungsanstalt zu richten.[^5]
 
 <sup>2</sup> Dem Gesuch ist ein gültiger Kreditbeschluss des zuständigen Organs und ein detaillierter Kostenvoranschlag beizulegen, bei Bauvorhaben ausserdem Baubeschrieb, Projekt- und Situationspläne.
 
 <sup>3</sup> Die Ausrichtung der Subventionen erfolgt nach Eingang der Abrechnung unter Beilage der Belege.
 
-§§ 16 und 17.[^8]
+§§ 16 und 17.[^9]
 
 ###### § 18 Kürzung und Verweigerung von Subventionen
 
@@ -110,9 +106,9 @@ Bei Zweckentfremdung, vorzeitiger Veräusserung bzw. Untergang von Bauten oder A
 
 Bauzinsen, Versicherungsprämien, Anschluss- und allgemeine Gebühren, Provisorien, Reparaturen und Unterhaltsarbeiten sind nicht subventionsberechtigt.
 
-###### § 20a[^9] Verweisung
+###### § 20a[^10] Verweisung
 
-Im Übrigen sind die Verfahrensbestimmungen des Staatsbeitragsgesetzes vom 1. April 1990[^10] sinngemäss anwendbar.
+Im Übrigen sind die Verfahrensbestimmungen des Staatsbeitragsgesetzes vom 1. April 1990[^11] sinngemäss anwendbar.
 
 # IV. Schlussbestimmung
 
@@ -125,10 +121,11 @@ Im Übrigen sind die Verfahrensbestimmungen des Staatsbeitragsgesetzes vom 1. Ap
 [^1]: Fassung gemäss RRB vom 20. November 2002 (OS 57, 337). In Kraft seit 1. Januar 2003.
 [^2]: OS 51, 805.
 [^3]: LS 861.1.
-[^4]: Fassung gemäss RRB vom 22. April 2009 (OS 64, 194; ABl 2009, 642). In Kraft seit 1. Juni 2009.
-[^5]: Aufgehoben durch RRB vom 20. November 2002 (OS 57, 337). In Kraft seit 1. Januar 2003.
-[^6]: Fassung gemäss RRB vom 20. November 2002 (OS 57, 337). In Kraft seit 1. Januar 2004.
-[^7]: Aufgehoben durch RRB vom 22. April 2009 (OS 64, 194; ABl 2009, 642). In Kraft seit 1. Juni 2009.
-[^8]: Aufgehoben durch RRB vom 20. November 2002 (OS 57, 337). In Kraft seit 1. Januar 2004.
-[^9]: Eingefügt durch RRB vom 20. November 2002 (OS 57, 337). In Kraft seit 1. Januar 2003.
-[^10]: LS 132.2.
+[^4]: Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 907; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
+[^5]: Fassung gemäss RRB vom 22. April 2009 (OS 64, 194; ABl 2009, 642). In Kraft seit 1. Juni 2009.
+[^6]: Aufgehoben durch RRB vom 20. November 2002 (OS 57, 337). In Kraft seit 1. Januar 2003.
+[^7]: Fassung gemäss RRB vom 20. November 2002 (OS 57, 337). In Kraft seit 1. Januar 2004.
+[^8]: Aufgehoben durch RRB vom 22. April 2009 (OS 64, 194; ABl 2009, 642). In Kraft seit 1. Juni 2009.
+[^9]: Aufgehoben durch RRB vom 20. November 2002 (OS 57, 337). In Kraft seit 1. Januar 2004.
+[^10]: Eingefügt durch RRB vom 20. November 2002 (OS 57, 337). In Kraft seit 1. Januar 2003.
+[^11]: LS 132.2.
