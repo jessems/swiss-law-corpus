@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.1"
 title: "Organisationsverordnung der Direktion der Justiz und des Innern"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/172.110.1-072.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/172.110.1-076.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23692"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -33,9 +33,8 @@ verfügt:
   - 4. Gemeindeamt (GAZ),
 - b. Fachämter:
   - 1. Handelsregisteramt (HRA),
-  - 2. Amt für berufliche Vorsorge und Stiftungen (BVS),
-  - 3. Statistisches Amt (STAT),
-  - 4. Staatsarchiv (StAZ),
+  - 2. [^4] Statistisches Amt (STAT),
+  - 3. [^4] Staatsarchiv (StAZ),
 - c. Fachstellen:
   - 1. Fachstelle für Gleichstellung von Frau und Mann (FFG),
   - 2. Fachstelle für Integrationsfragen (FS Integration),
@@ -44,9 +43,9 @@ verfügt:
 
 <sup>2</sup> Die Gliederung der Bereiche und der Fachämter richtet sich nach Anhang 1 dieser Verordnung.
 
-###### § 2[^3] Administrativ angegliederte Bereiche
+###### § 2 Administrativ angegliederte Bereiche
 
-<sup>1</sup> Der Direktion sind die Bezirksratskanzleien angegliedert.
+<sup>1</sup> Der Direktion sind die Statthalterämter und die Bezirksratskanzleien angegliedert.[^4]
 
 <sup>2</sup> Für diese gilt die Verordnung direkt, wo es ausdrücklich erwähnt ist, und sinngemäss, soweit dies mit deren Funktion und Aufgaben vereinbar ist.
 
@@ -131,9 +130,9 @@ Der Direktionsvorsteherin oder dem Direktionsvorsteher sind direkt unterstellt:
 - b. Rechtspflege namens der Direktion (Rechtsmitteldienst),
 - c. Juristische und fachliche Unterstützung der Verwaltungseinheiten,
 - d. Leitung von oder Mitwirkung bei Rechtsetzungsvorhaben und anderen Projekten,
-- e. Aufgaben des Gesetzgebungsdienstes gemäss Rechtsetzungsverordnung vom 29. November 2000[^4],
+- e. Aufgaben des Gesetzgebungsdienstes gemäss Rechtsetzungsverordnung vom 29. November 2000[^5],
 - f. Unterstützung und Koordination der Prävention und Intervention gegen häusliche Gewalt,
-- g. Vollzug des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 (IDG)[^5] auf Stufe Direktion.
+- g. Vollzug des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 (IDG)[^6] auf Stufe Direktion.
 
 <sup>3</sup> Die Leitung des Rechtsmitteldienstes unterzeichnet im Namen der Direktion Rechtsmittelentscheide sowie Eingaben an Rechtsmittelinstanzen. Prozessleitende Entscheide von untergeordneter Bedeutung unterzeichnen die Sachbearbeitenden im Namen der Direktion.
 
@@ -143,7 +142,7 @@ Der Direktionsvorsteherin oder dem Direktionsvorsteher sind direkt unterstellt:
 
 <sup>2</sup> Die Hauptabteilung nimmt insbesondere folgende Aufgaben wahr:
 
-- a. Durchführung und Koordination der Prozesse gemäss Gesetz über Controlling und Rechnungslegung vom 9. Januar 2006 (CRG)[^6] einschliesslich Ressourcen- und Investitionsplanung aus Sicht der Direktion,
+- a. Durchführung und Koordination der Prozesse gemäss Gesetz über Controlling und Rechnungslegung vom 9. Januar 2006 (CRG)[^7] einschliesslich Ressourcen- und Investitionsplanung aus Sicht der Direktion,
 - b. Finanzbuchungen für die Verwaltungseinheiten der Direktion und deren fachliche Beratung im Finanzwesen,
 - c. Unterstützungsleistungen für das Direktionscontrolling,
 - d. Durchführung und Begleitung von Submissionsverfahren,
@@ -210,7 +209,7 @@ Die Verwaltungseinheiten
 - b. regelt schriftlich ihre oder seine Stellvertretung sowie die Stellvertretung der Direktunterstellten,
 - c. bezeichnet Ansprechpersonen für die Zusammenarbeit mit dem Generalsekretariat, andern Verwaltungseinheiten und Dritten,
 - d. legt die Information und Kommunikation innerhalb der Verwaltungseinheit und nach aussen fest,
-- e. trifft die nach IDG[^5] erforderlichen Regelungen für die Verwaltungseinheit.
+- e. trifft die nach IDG[^6] erforderlichen Regelungen für die Verwaltungseinheit.
 
 <sup>2</sup> Die Leiterin oder der Leiter eines Bereichs oder eines Fachamts legt überdies schriftlich fest:
 
@@ -245,7 +244,7 @@ Die Verwaltungseinheiten
 - a. in eigenem Namen: in Fällen gemäss § 66 Abs. 1 VOG RR[^2],
 - b. im Namen der Direktion: in den Aufgabenbereichen gemäss Anhang 2.
 
-<sup>2</sup> Wird in Fällen nach Abs. 1 lit. b den Begehren der Betroffenen nicht voll entsprochen, ist diesen mit der Eröffnung des Entscheids anzuzeigen, dass sie Einsprache nach § 10 a Abs. 2 lit. b des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^7] erheben können.
+<sup>2</sup> Wird in Fällen nach Abs. 1 lit. b den Begehren der Betroffenen nicht voll entsprochen, ist diesen mit der Eröffnung des Entscheids anzuzeigen, dass sie Einsprache nach § 10 a Abs. 2 lit. b des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^8] erheben können.
 
 <sup>3</sup> Wird Einsprache erhoben, entscheidet die Direktionsvorsteherin oder der Direktionsvorsteher.
 
@@ -278,7 +277,7 @@ Die Verwaltungseinheiten nehmen die in den Querschnittbereichen Planung und Steu
 <sup>1</sup> Die Verwaltungseinheiten und das Generalsekretariat beschliessen über
 
 - a. neue und gebundene Ausgaben bis zu den in Anhang 3 genannten Beträgen,
-- b. gebundene Ausgaben im Rahmen der Ausgabenkompetenz der Direktion ( § 39 Finanzcontrollingverordnung[^8]), wenn sie sich aus dem Vollzug einer Gesetzesbestimmung ergeben, die in Anhang 4 aufgeführt ist,
+- b. gebundene Ausgaben im Rahmen der Ausgabenkompetenz der Direktion ( § 39 Finanzcontrollingverordnung[^9]), wenn sie sich aus dem Vollzug einer Gesetzesbestimmung ergeben, die in Anhang 4 aufgeführt ist,
 - c. Ausgaben gemäss Spezialbestimmungen in einzelnen Sacherlassen.
 
 <sup>2</sup> Eine Ausgabe bedarf unabhängig ihrer Höhe der Zustimmung der Direktionsvorsteherin oder des Direktionsvorstehers, wenn sie
@@ -336,39 +335,37 @@ Vorgesetzte und Mitarbeitende engagieren sich gemeinsam für eine offene und kon
 
 ## B. Führungsinstrumente der Direktionsvorsteherin oder des Direktionsvorstehers
 
-###### § 29 Geschäftsleitung – a. Zusammensetzung und Aufgaben
+###### § 29[^4] Leitungskonferenz – a. Zusammensetzung und Aufgaben
 
-<sup>1</sup> Die Geschäftsleitung der Direktion setzt sich aus der Direktionsvorsteherin oder dem Direktionsvorsteher und aus folgenden Mitgliedern zusammen:
+<sup>1</sup> Die Leitungskonferenz setzt sich aus der Direktionsvorsteherin oder dem Direktionsvorsteher und aus folgenden Mitgliedern zusammen:
 
-- a. Generalsekretärin oder Generalsekretär und deren bzw. dessen Stellvertretung,
-- b. Leiterinnen und Leiter der Bereiche gemäss § 1 Abs. 1 lit. a,
-- c. Leiterin oder Leiter eines Fachamts gemäss § 1 Abs. 1 lit. b mit Rotation nach 2 Jahren,
-- d. Leiterin oder Leiter der Hauptabteilung LFC und des Personaldienstes,
-- e. Direktionscontrollerin oder Direktionscontroller.
+- a. dem ihr oder ihm direkt unterstellten Kader,
+- b. dem der Generalsekretärin oder dem Generalsekretär direkt unterstellten Kader,
+- c. der Direktionscontrollerin oder dem Direktionscontroller.
 
-<sup>2</sup> Die Geschäftsleitung
+<sup>2</sup> Die Leitungskonferenz
 
 - a. unterstützt und berät die Direktionsvorsteherin oder den Direktionsvorsteher in Fragen der Führung und Aufgabenerfüllung der Direktion,
 - b. erarbeitet Grundlagen für die Direktionsstrategie in den Querschnittaufgaben, insbesondere für die Personalpolitik und für die Informatik sowie für den Einsatz von Controllinginstrumenten,
-- c. pflegt den Informationsaustausch.
+- c. pflegt den Informationsaustausch,
+- d. erörtert Schwerpunktthemen aus aktuellem Anlass, die die Mehrheit der Verwaltungseinheiten betreffen.
 
-###### § 30 b. Sitzungen und Klausur
+###### § 30[^4] b. Sitzungen und Klausur
 
-<sup>1</sup> Die Sitzungen der Geschäftsleitung finden in der Regel alle zwei Monate statt. Sie werden von der Direktionsvorsteherin oder dem Direktionsvorsteher, im Verhinderungsfall von der Generalsekretärin oder dem Generalsekretär geleitet. Das Generalsekretariat stellt den Mitgliedern die Traktandenliste und begleitende Unterlagen rechtzeitig vor der Sitzung zu.
+<sup>1</sup> Die Sitzungen der Leitungskonferenz finden zwei- bis dreimal pro Jahr statt.
 
-<sup>2</sup> Die Geschäftsleitung führt jährlich eine Klausurtagung zu besonderen Schwerpunktthemen durch.
+<sup>2</sup> Einmal pro Jahr wird eine Klausur zu besonderen Schwerpunktthemen durchgeführt.
 
 <sup>3</sup> Bei Bedarf werden Fachpersonen oder Vertretungen der Verwaltungseinheiten beigezogen.
 
-<sup>4</sup> Zu den Sitzungen und Klausuren werden ein Beschlussprotokoll und eine Pendenzenliste geführt.
+###### § 31[^4] Strafjustizrapport
 
-###### § 31 Rapport Strafjustiz
+<sup>1</sup> Zur Koordination der Planung und Steuerung der Aufgabenerfüllung im Bereich der Strafjustiz führt die Direktionsvorsteherin oder der Direktionsvorsteher drei- bis fünfmal pro Jahr einen besonderen Rapport durch, an welchem teilnehmen:
 
-<sup>1</sup> Zur Koordination der Planung und Steuerung der Aufgabenerfüllung im Bereich der Strafjustiz führt die Direktionsvorsteherin oder der Direktionsvorsteher vor den ordentlichen Sitzungen der Geschäftsleitung einen besonderen Rapport durch, an welchen teilnehmen:
-
-- a. Generalsekretärin oder Generalsekretär und deren bzw. dessen Stellvertretung,
-- b. Leiterinnen und Leiter des Amtes für Justizvollzug, des Bereichs Strafverfolgung Erwachsene und des Bereichs Jugendstrafrechtspflege,
-- c. weitere Personen nach Bedarf und vorgängiger Absprache.
+- a. die Generalsekretärin oder der Generalsekretär und deren bzw. dessen Stellvertretung,
+- b. die Leiterinnen und Leiter des Amtes für Justizvollzug, des Bereichs Strafverfolgung Erwachsene und des Bereichs Jugendstrafrechtspflege,
+- c. eine Vertreterin oder ein Vertreter der Statthalterinnen und Statthalter, sofern Themen aus dem Bereich des Übertretungsstrafrechts behandelt werden,
+- d. weitere Personen nach Bedarf und vorgängiger Absprache.
 
 <sup>2</sup> Im Rapport werden insbesondere folgende Inhalte thematisiert:
 
@@ -392,41 +389,42 @@ Vorgesetzte und Mitarbeitende engagieren sich gemeinsam für eine offene und kon
 
 <sup>3</sup> Die Rapporttermine werden mit den Verwaltungseinheiten frühzeitig für das ganze Jahr vereinbart. Nach Bedarf können zusätzliche Sitzungen festgelegt werden.
 
-###### § 33 b. Teilnehmende
+###### § 33[^4] b. Teilnehmende
 
 <sup>1</sup> An den Rapporten nehmen teil:
 
 - a. die Direktionsvorsteherin oder der Direktionsvorsteher,
-- b. die Generalsekretärin oder der Generalsekretär und/oder deren bzw. dessen Stellvertretung,
-- c. die Leiterin oder der Leiter der Verwaltungseinheit,
-- d. weitere Personen nach Bedarf.
+- b. die Leiterin oder der Leiter der Verwaltungseinheit,
+- c. nach Bedarf:
+  - 1. die Generalsekretärin oder der Generalsekretär und/oder deren bzw. dessen Stellvertretung,
+  - 2. die Leiterin oder der Leiter des zuständigen Fachteams des Bereichs SFR,
+  - 3. weitere Personen.
 
 <sup>2</sup> Die Sitzungen werden von der Direktionsvorsteherin oder dem Direktionsvorsteher und im Verhinderungsfall von der Generalsekretärin oder dem Generalsekretär geleitet.
 
 ###### § 34 c. Vorbereitung und Protokoll
 
-<sup>1</sup> Die Leiterin oder der Leiter der Verwaltungseinheit ist für die Erstellung einer Traktandenliste besorgt. Traktandenliste und begleitende Unterlagen werden den Teilnehmenden rechtzeitig übermittelt. Ergänzungen der Traktandenliste durch weitere Teilnehmende werden der Leiterin oder dem Leiter der Verwaltungseinheit rechtzeitig mitgeteilt.
+<sup>1</sup> Die Leiterin oder der Leiter der Verwaltungseinheit ist für die Erstellung einer Traktandenliste besorgt. Traktandenliste und begleitende Unterlagen werden den Teilnehmenden rechtzeitig übermittelt. Ergänzungen der Traktandenliste durch weitere Teilnehmende werden der Leiterin oder dem Leiter der Verwaltungseinheit rechtzeitig mitgeteilt.[^4]
 
 <sup>2</sup> Die Verwaltungseinheit erstellt ein Beschlussprotokoll und eine Pendenzenliste.
 
-###### § 35 Direktionsrapport
+###### § 35[^4] Direktionskonferenz
 
-<sup>1</sup> Die Direktionsvorsteherin oder der Direktionsvorsteher führt zweimal jährlich einen Direktionsrapport durch.
+<sup>1</sup> Die Direktionsvorsteherin oder der Direktionsvorsteher führt ein- bis zweimal jährlich eine Direktionskonferenz durch.
 
-<sup>2</sup> Am Rapport nehmen teil:
+<sup>2</sup> An der Konferenz nehmen teil:
 
-- a. die ihr oder ihm direkt unterstellten Kader,
-- b. die erste Kaderstufe der Verwaltungseinheiten und des Generalsekretariats,
-- c. Kadervertretungen der administrativ angegliederten Bereiche.
+- a. die Teilnehmenden der Leitungskonferenz gemäss § 29 Abs. 1,
+- b. die zweite Kaderstufe der Bereiche und Fachämter gemäss Anhang 1,
+- c. Kadervertretungen der administrativ angegliederten Bereiche,
+- d. weitere Personen nach Bedarf und vorgängiger Absprache.
 
-<sup>3</sup> Die Direktionsrapporte dienen der Information, der Koordination und der gegenseitigen Vernetzung. Hierfür werden insbesondere folgende Inhalte thematisiert:
+<sup>3</sup> Die Direktionskonferenz dient der Information, der Koordination und der gegenseitigen Vernetzung. Hierfür werden insbesondere folgende Inhalte thematisiert:
 
-- a. Zielvorgaben, Planung und allgemeine Informationen aus dem Regierungsrat,
-- b. Zielvorgaben, Planung, Projekte und Weisungen der Direktion,
-- c. Zielvorgaben, Aufgaben, Planung und Projekte der Verwaltungseinheiten,
-- d. Informationen aus anderen Gremien, insbesondere Bundesbehörden, interkantonalen Konferenzen, dem Kantonsrat und den Gerichten.
-
-<sup>4</sup> Die Direktion führt bei Bedarf weitere, den in Abs. 3 genannten Zwecken dienende Veranstaltungen durch.
+- a. Querschnittthemen,
+- b. direktionsübergreifende Schwerpunktthemen,
+- c. Weiterbildung,
+- d. Informationen durch Externe aus ausgewählten Bereichen.
 
 ## C. Kommunikation
 
@@ -476,37 +474,37 @@ Führungskräfte und Mitarbeitende kommunizieren aktiv und holen sich die für i
 
 <sup>2</sup> Die Anfragen werden vertraulich behandelt.
 
-# 4. Abschnitt: Elektronischer Rechtsverkehr[^9]
+# 4. Abschnitt: Elektronischer Rechtsverkehr[^10]
 
-###### § 40a[^9] Geltungsbereich
+###### § 40a[^10] Geltungsbereich
 
-Die Bestimmungen dieses Abschnitts gelten für Verwaltungseinheiten, die Verfahren durchführen, auf welche die Schweizerische Zivilprozessordnung vom 19. Dezember 2008[^10] oder die Schweizerische Strafprozessordnung vom 5. Oktober 2007[^11]
+Die Bestimmungen dieses Abschnitts gelten für Verwaltungseinheiten, die Verfahren durchführen, auf welche die Schweizerische Zivilprozessordnung vom 19. Dezember 2008[^11] oder die Schweizerische Strafprozessordnung vom 5. Oktober 2007[^12]
 
 Anwendung findet.
 
-###### § 40b[^9] Behördenadressen
+###### § 40b[^10] Behördenadressen
 
-<sup>1</sup> Das Generalsekretariat legt nach Rücksprache mit der betreffenden Verwaltungseinheit deren Behördenadresse gemäss Art. 5 der Verordnung über die elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie von Schuldbetreibungs- und Konkursverfahren vom 18. Juni 2010 (VeÜ-ZSSchK)[^12] fest.
+<sup>1</sup> Das Generalsekretariat legt nach Rücksprache mit der betreffenden Verwaltungseinheit deren Behördenadresse gemäss Art. 5 der Verordnung über die elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie von Schuldbetreibungs- und Konkursverfahren vom 18. Juni 2010 (VeÜ-ZSSchK)[^13] fest.
 
 <sup>2</sup> Die Hauptabteilung LFC führt ein Verzeichnis der Behördenadressen. Sie meldet die Adressen und ihre Änderungen umgehend der Bundeskanzlei.
 
-###### § 40c[^9] Signaturberechtigte Person
+###### § 40c[^10] Signaturberechtigte Person
 
-<sup>1</sup> In jeder Verwaltungseinheit verfügen mindestens eine Person und eine Stellvertretung über eine qualifizierte elektronische Signatur nach Art. 7 VeÜ-ZSSchK[^12] (signaturberechtigte Personen).
+<sup>1</sup> In jeder Verwaltungseinheit verfügen mindestens eine Person und eine Stellvertretung über eine qualifizierte elektronische Signatur nach Art. 7 VeÜ-ZSSchK[^13] (signaturberechtigte Personen).
 
 <sup>2</sup> Die Verwaltungseinheiten melden die signaturberechtigten Personen der Hauptabteilung LFC. Sie führt eine Liste über diese Personen.
 
-###### § 40d[^9] Elektronische Eingabe an die Verwaltung
+###### § 40d[^10] Elektronische Eingabe an die Verwaltung
 
 <sup>1</sup> Die signaturberechtigte Person prüft regelmässig, ob elektronische Eingaben eingegangen sind.
 
-<sup>2</sup> Erfolgt eine elektronische Eingabe, führt sie den Trägerwandel nach Art. 13 VeÜ-ZSSchK[^12] durch und stellt den Papierausdruck der zuständigen Person auf dem üblichen Postweg zu.
+<sup>2</sup> Erfolgt eine elektronische Eingabe, führt sie den Trägerwandel nach Art. 13 VeÜ-ZSSchK[^13] durch und stellt den Papierausdruck der zuständigen Person auf dem üblichen Postweg zu.
 
-###### § 40e[^9] Elektronische Zustellung durch die Verwaltung
+###### § 40e[^10] Elektronische Zustellung durch die Verwaltung
 
-<sup>1</sup> Verlangt eine Person die elektronische Zustellung von Mitteilungen gemäss Art. 9 Abs. 3 oder Art. 12 Abs. 1 VeÜ-ZSSchK[^12], bestätigt die signaturberechtigte Person mit einem Vermerk in der elektronischen Version der Mitteilung, dass diese mit der Originalversion der Mitteilung übereinstimmt. Sie übermittelt die elektronische Version der Mitteilung im Format PDF/A.
+<sup>1</sup> Verlangt eine Person die elektronische Zustellung von Mitteilungen gemäss Art. 9 Abs. 3 oder Art. 12 Abs. 1 VeÜ-ZSSchK[^13], bestätigt die signaturberechtigte Person mit einem Vermerk in der elektronischen Version der Mitteilung, dass diese mit der Originalversion der Mitteilung übereinstimmt. Sie übermittelt die elektronische Version der Mitteilung im Format PDF/A.
 
-<sup>2</sup> Personen, die in allen Verfahren die Mitteilungen auf elektronischem Weg wünschen (Art. 9 Abs. 3 VeÜ-ZSSchK[^12]), werden in der Geschäftskontrolle entsprechend gekennzeichnet.
+<sup>2</sup> Personen, die in allen Verfahren die Mitteilungen auf elektronischem Weg wünschen (Art. 9 Abs. 3 VeÜ-ZSSchK[^13]), werden in der Geschäftskontrolle entsprechend gekennzeichnet.
 
 # 5. Abschnitt: Aussenkontakte und Medien[^3]
 
@@ -516,7 +514,7 @@ Anwendung findet.
 
 <sup>2</sup> Die Verwaltungseinheiten äussern sich gegenüber Medien und Dritten zu Geschäften und Vorkommnissen aus ihrem Aufgabenbereich. Sie können auf in der Öffentlichkeit bereits geäusserte politische Standpunkte der Direktion Bezug nehmen.
 
-<sup>3</sup> Die Verwaltungseinheiten behandeln Gesuche um Informationszugang gemäss IDG[^5] in ihrem Aufgabenbereich. Betrifft ein Gesuch Belange der gesamten Direktion oder den Aufgabenbereich mehrerer Verwaltungseinheiten der Direktion, ist es dem Generalsekretariat zu überweisen.
+<sup>3</sup> Die Verwaltungseinheiten behandeln Gesuche um Informationszugang gemäss IDG[^6] in ihrem Aufgabenbereich. Betrifft ein Gesuch Belange der gesamten Direktion oder den Aufgabenbereich mehrerer Verwaltungseinheiten der Direktion, ist es dem Generalsekretariat zu überweisen.
 
 <sup>4</sup> In Zweifelsfällen nehmen die Verwaltungseinheiten vor der Erteilung von Auskünften an Medien und Dritte auf dem Dienstweg Rücksprache mit der Direktion.
 
@@ -570,9 +568,8 @@ Diese Verordnung tritt am 1. November 2009 in Kraft.
 
 | 2.1 Handelsregisteramt | a. Finanzen und Controlling b. Kundendienst und Logistik c. Sachbearbeitungen 1–3 |
 |---|---|
-| 2.2 Amt für berufliche Vorsorge und Stiftungen | a. Teams 1 und 2 b. Team Support |
-| 2.3 Statistisches Amt | a. Stabsdienst b. Daten und Info Management c. Analysen und Studien d. Wahlen, Abstimmungen und E-Voting e. Spezielle Projekte und Prozesse |
-| 2.4 Staatsarchiv | a. Überlieferungsbildung b. Aktenerschliessung c. Individuelle Kundendienste d. Beständeerhaltung e. Editionsprojekte |
+| 2.2<sup>[^4]</sup> Statistisches Amt | a. Stabsdienst b. Daten und Info Management c. Analysen und Studien d. Wahlen, Abstimmungen und E-Voting e. Spezielle Projekte und Prozesse |
+| 2.3<sup>[^4]</sup> Staatsarchiv | a. Überlieferungsbildung b. Aktenerschliessung c. Individuelle Kundendienste d. Beständeerhaltung e. Editionsprojekte |
 
 ## Anhang 2: Unselbstständige Entscheidbefugnisse
 
@@ -580,30 +577,35 @@ Diese Verordnung tritt am 1. November 2009 in Kraft.
 
 | Verwaltungseinheit Sachbereiche mit Entscheidbefugnis im Namen der Direktion |  |  |
 |---|---|---|
-| Gemeindeamt | a. b.<sup>[^3]</sup> c. | Antragstellung an das Eidgenössische Justiz- und Polizeidepartement betreffend erleichterte Einbürgerung und Wiedereinbürgerung, Beschwerdeentscheide gemäss Art. 90 Abs. 1 der eidgenössischen Zivilstandsverordnung vom 28. April 2004<sup>[^13]</sup> bei Rechtsmitteln gegen Anordnungen kommunaler Zivilstandsämter, Geschäfte als vormundschaftliche Aufsichtsbehörde zweiter Instanz, soweit nicht der Rekurs an das Obergericht gegeben ist. |
+| Gemeindeamt | a. b.<sup>[^3]</sup> c. | Antragstellung an das Eidgenössische Justiz- und Polizeidepartement betreffend erleichterte Einbürgerung und Wiedereinbürgerung, Beschwerdeentscheide gemäss Art. 90 Abs. 1 der eidgenössischen Zivilstandsverordnung vom 28. April 2004<sup>[^14]</sup> bei Rechtsmitteln gegen Anordnungen kommunaler Zivilstandsämter, Geschäfte als vormundschaftliche Aufsichtsbehörde zweiter Instanz, soweit nicht der Rekurs an das Obergericht gegeben ist. |
 
 ## Anhang 3: Allgemeine Ausgabenkompetenzen
 
-(§ 21 Abs. 1 lit. a)
+(§ 21 Abs. 1 lit. a)[^4]
 
 | Einheiten | Kompetenzgrenzen (in Fr.) |  |
 |---|---|---|
-| Einmalige Ausgaben | Jährliche wiederkehrende Ausgaben |  |
-| Generalsekretariat: |  |  |
+| Einmalige Ausgaben | Wiederkehrende Ausgaben jährlich bis |  |
+| a. Generalsekretariat: |  |  |
 | – Generalsekretär/in | 500 000 | 100 000 |
 | – LFC | 200 000 | 100 000 |
 | – PD | 100 000 | 20 000 |
-| Bereiche | 1 000 000 | 200 000 |
-| Fachämter | 300 000 | 60 000 |
-| Fachstellen | 150 000 | 30 000 |
+| b. Bereiche | 1 000 000 | 200 000 |
+| c. Fachämter | 300 000 | 60 000 |
+| d. Fachstellen | 150 000 | 30 000 |
+| e. Statthalter/-in | 150 000 | 30 000 |
+| f. Bezirksratspräsident/-in | 150 000 | 30 000 |
 
 ## Anhang 4: Ausgabenkompetenzen beim Gesetzesvollzug
 
-(§ 21 Abs. 1 b)
+(§ 21 Abs. 1 lit. b)
 
 | Nr. | Erlass | Norm | Ausgabenkompetenz (in Franken) |
 |---|---|---|---|
-| LS 132.1 | Finanzausgleichsgesetz – Steuerkraftausgleich – Investitionsbeiträge – Steuerfussausgleich | § 11 Abs. 2 § 20 § 26 | unbegrenzt einmalig bis 2 Mio. unbegrenzt |
+| LS 132.1<sup>[^4]</sup> | Finanzausgleichsgesetz – Ressourcenzuschuss | § 12 | unbegrenzt |
+|  | –Demografischer Sonderlastenausgleich | § 19 | unbegrenzt |
+|  | – Geografisch-topografischer Sonderlastenausgleich – Individueller Sonderlastenausgleich – Zentrumslastenausgleich | § 22 § 25 §§ 29 und 30 | unbegrenzt unbegrenzt unbegrenzt |
+|  | – Übergangsausgleich | § 37 | unbegrenzt |
 | LS 161 | Gesetz über die politischen Rechte – Druck von Wahl- und Abstimmungsunterlagen | §§ 60 f.; § 95 | – einmalig bis 1 Mio. – wiederkehrend bis 200 000 |
 | LS 321 | Kantonale Strafprozessordnung – Kosten einer Strafuntersuchung | §§ 20 ff. | unbegrenzt |
 | SR 312.0 | Schweizerische Strafprozessordnung – Kosten einer Strafuntersuchung | Art. 299 ff.; Art. 308 ff. | unbegrenzt |
@@ -614,14 +616,15 @@ Diese Verordnung tritt am 1. November 2009 in Kraft.
 [^1]: OS 64, 576.
 [^2]: LS 172.11.
 [^3]: Fassung gemäss Vfg. vom 9. Dezember 2010 (OS 66, 6; ABl 2010, 3096). In Kraft seit 1. Januar 2011.
-[^4]: LS 172.16.
-[^5]: LS 170.4.
-[^6]: LS 611.
-[^7]: LS 175.2.
-[^8]: LS 611.2.
-[^9]: Eingefügt durch Vfg. vom 9. Dezember 2010 (OS 66, 6; ABl 2010, 3096). In Kraft seit 1. Januar 2011.
-[^10]: SR 272.
-[^11]: SR 312.0.
-[^12]: SR 272.1.
-[^13]: SR 211.112.2.
-[^14]: SR 210.
+[^4]: Fassung gemäss Vfg. vom 16. Januar 2012 (OS 67, 77; ABl 2012, 129). In Kraft seit 1. Januar 2012.
+[^5]: LS 172.16.
+[^6]: LS 170.4.
+[^7]: LS 611.
+[^8]: LS 175.2.
+[^9]: LS 611.2.
+[^10]: Eingefügt durch Vfg. vom 9. Dezember 2010 (OS 66, 6; ABl 2010, 3096). In Kraft seit 1. Januar 2011.
+[^11]: SR 272.
+[^12]: SR 312.0.
+[^13]: SR 272.1.
+[^14]: SR 211.112.2.
+[^15]: SR 210.
