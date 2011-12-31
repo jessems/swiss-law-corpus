@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.171.1"
 title: "Schulgeldverordnung"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/117075/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/117080/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21312"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ format: "pdf"
 Ordonnance
 sur les écolages (OE)
 Le Conseil-exécutif du canton de Berne,
-vu l’article 16 de la loi du 23 novembre 1983 sur les jardins d’enfants [RSB 432.11], l’article 58 de la loi du
-19 mars 1992 sur l’école obligatoire (LEO) [RSB 432.210], l’article 3, alinéa 3 et l’article 8 de la loi du 29
-janvier 2008 concernant l’adhésion à l’accord intercantonal sur les écoles offrant des formations
+vu l'article 16 de la loi du 23 novembre 1983 sur les jardins d'enfants [RSB 432.11], l'article 58 de la loi du
+19 mars 1992 sur l'école obligatoire (LEO) [RSB 432.210], l'article 3, alinéa 3 et l'article 8 de la loi du 29
+janvier 2008 concernant l'adhésion à l'accord intercantonal sur les écoles offrant des formations
 spécifiques aux élèves surdoués [RSB 439.38],
-sur proposition de la Direction de l’instruction publique,
+sur proposition de la Direction de l'instruction publique,
 arrête:
 1. Dispositions générales
 Art. 1
@@ -50,7 +50,7 @@ Prééminence des conventions intercantonales
 Les conventions intercantonales priment la présente ordonnance.
 2. Fréquentation intercantonale des écoles enfantines et des établissements de la scolarité
 obligatoire
-2.1 Fréquentation d’une école située hors du canton
+2.1 Fréquentation d'une école située hors du canton
 Art. 4
 Conditions d’autorisation
 1 Une autorisation de fréquenter une formation publique proposée hors du canton est délivrée aux élèves
@@ -75,7 +75,7 @@ b
 
 d’une prise de position de la commune de domicile.
 
-2.2 Fréquentation d’une école située dans le canton de Berne
+2.2 Fréquentation d'une école située dans le canton de Berne
 Art. 6
 Conditions d’autorisation
 1 Une autorisation de fréquenter une formation publique dans le canton de Berne est délivrée aux élèves
@@ -133,7 +133,7 @@ c
 
 d’une prise de position de la commune de domicile.
 
-3.2 Elèves d’autres cantons
+3.2 Elèves d'autres cantons
 Art. 10
 Conditions d’autorisation
 
@@ -167,13 +167,20 @@ Compétence
 Sont réputées autorités délivrant les autorisations au sens de la présente ordonnance
 a
 
-la section francophone de l’Office de l’enseignement préscolaire et obligatoire, du conseil et de
-l’orientation pour la partie francophone du canton,
+la section francophone de l'Office de l'enseignement préscolaire et obligatoire, du conseil et de
+l'orientation pour la partie francophone du canton,
 
 b
 
-l’Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation dans les autres
-cas.
+la Section des écoles moyennes de l'Office de l'enseignement secondaire du 2e degré et de la
+formation professionnelle pour les élèves bernois qui souhaitent suivre une filière de formation
+publique correspondant à l'enseignement gymnasial de 9e année ou une filière de formation
+publique ou privée pour surdoués; [Teneur du 21. 9. 2011]
+
+c
+
+l'Office de l'enseignement préscolaire et obligatoire, du conseil et de l'orientation dans les autres
+cas. [Introduite le 21. 9. 2011]
 
 Art. 13
 Montant des contributions aux écolages
@@ -203,6 +210,7 @@ Participation de la commune concernée
 1 Si la contribution aux écolages due par le canton de Berne pour un élève du canton de Berne dépasse
 
 4000 francs, le canton impute à la commune de domicile
+
 a
 
 une participation aux frais d’exploitation représentant 30 pour cent de la contribution versée,
@@ -245,3 +253,6 @@ le chancelier: Nuspliger
 Appendice
 25.6.2008 O
 ROB 08–78; en vigueur dès le 1. 8. 2008
+Modification
+21.9.2011 O
+ROB 11–108 (II.); O sur les écoles moyennes (OEM); en vigueur dès le 1. 1. 2012
