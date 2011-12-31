@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.14"
 title: "Ausführungsbeschluss zur Störfallverordnung des Bundes"
 lang: "de"
-version: "2011-04-01"
-source: "https://www.lexfind.ch/tolv/18972/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/18974/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4415"
 format: "pdf"
 ---
@@ -109,10 +109,10 @@ Der Vollzug der StFV ist wenn möglich mit dem Baugesuchsverfahren
 RPBG) oder den Genehmigungsverfahren der Ortsplanungen oder der
 Detailbebauungspläne zu koordinieren (Art. 83 ff. RPBG).
 Art. 6a
-Die Gebühren für die Leistungen des Amtes werden gemäss dem Beschluss
-über die Gebühren des Amtes für Umwelt berechnet. Die Kosten für den
-Beizug von Fachleuten nach Artikel 4 Abs. 2 werden dem Inhaber der
-Anlage in Rechnung gestellt.
+Die Gebühren für die Leistungen des Amtes werden gemäss der
+Verordnung vom 20. Dezember 2011 über die Gebühren des Amtes für
+Umwelt berechnet. Die Kosten für den Beizug von Fachleuten nach Artikel
+4 Abs. 2 werden dem Inhaber der Anlage in Rechnung gestellt.
 Art. 7
 Die in Anwendung dieses Beschlusses getroffenen Entscheide sind mit
 Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege
