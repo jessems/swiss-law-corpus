@@ -4,8 +4,8 @@ sr: "641.612"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/48_48_48"
 title: "Verordnung des EFD vom 28. November 1996 über die Steuerbegünstigungen und den Verzugszins bei der Mineralölsteuer"
 lang: "de"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/48_48_48/20101001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-48_48_48-20101001-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/48_48_48/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-48_48_48-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ den Verzugszins bei der Mineralölsteuer1
 
 641.612
 
-vom 28. November 1996 (Stand am 1. Oktober 2010)
+vom 28. November 1996 (Stand am 1. Januar 2012)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf das Mineralölsteuergesetz vom 21. Juni 19962
@@ -169,24 +169,25 @@ Rahmen der in Anhang 4 aufgeführten Mengen gewährt.
 2 Die Mengenanteile werden den Steuerpflichtigen in der Reihenfolge der Einrei-
 
 chung der Steueranmeldungen zugeteilt.
-Art. 2e
+Art. 2e9
 
 Pauschalsätze für Rückforderung des Vorschusses
 
 Die Pauschalsätze für die Rückforderung des Vorschusses betragen:
 a.
 
-0,7 % für Benzin der Zolltarifnummer 2710.1111;
+0,7 % für Benzin der Zolltarifnummer 2710.1211;
 
 b.
 
-1,7 % für Dieselöl der Zolltarifnummer 2710.1912
+1,7 % für Dieselöl der Zolltarifnummer 2710.1912.
 
 2. Abschnitt: Steuerrückerstattung für gasförmige Kohlenwasserstoffe
 Art. 3
 Die Steuer wird rückerstattet auf:
 
 8
+9
 
 a.
 
@@ -198,6 +199,8 @@ b.
 
 Eingefügt durch Ziff. I der V des EFD vom 3. März 2008, in Kraft seit 1. Juli 2008
 (AS 2008 693).
+Fassung gemäss Ziff. I der V des EFD vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5639).
 
 3
 
@@ -226,9 +229,9 @@ Anhang 2.
 3 Die steuerfreien Mengen an Treibstoffen aus erneuerbaren Rohstoffen oder aus
 
 Biomasse werden vom Normverbrauch abgezogen.
-4 …9
+4 …10
 
-Art. 510
+Art. 511
 Art. 6
 
 Massgebende Flächen
@@ -237,8 +240,8 @@ Massgebende Flächen
 
 sichtigt:
 
-9
 10
+11
 
 4
 
@@ -308,7 +311,7 @@ Schnittblumenkulturen.
 jeweiligen Anzahl Hektaren mit den folgenden Faktoren ergeben:
 Faktor
 
-a.11 Wiesland:
+a.12 Wiesland:
 – extensiv genutzt
 – anderes
 
@@ -346,7 +349,7 @@ Obst- und Forstbaumschulen
 
 1,5
 
-g.12 Gemüseland
+g.13 Gemüseland
 
 4,5
 
@@ -380,13 +383,13 @@ Berechnung der Wieslandfläche im Berggebiet
 
 1 Bei Betrieben, deren Hauptteil der landwirtschaftlichen Nutzfläche im Berggebiet
 
-liegt, wird die Wieslandfläche nach dem Tierbestand berechnet.13
+liegt, wird die Wieslandfläche nach dem Tierbestand berechnet.14
 2 Dabei wird die Anzahl Tiere mit folgenden Faktoren multipliziert:
 Faktor
 
-11
 12
 13
+14
 
 a.
 
@@ -456,7 +459,7 @@ i.
 Ziegen, Schafe, ausgenommen solche in Wanderherden,
 Hirsche, Strausse
 
-0,05.14
+0,05.15
 
 3 Die Summe der Resultate der einzelnen Multiplikationen gilt als Wieslandfläche in
 
@@ -474,11 +477,11 @@ Verschiedene Treibstoffarten
 
 1 Der Normverbrauch nach Artikel 4 wird wie folgt auf die Treibstoffarten aufge-
 
-teilt: 16 % Benzin, 84 % Dieselöl.15
+teilt: 16 % Benzin, 84 % Dieselöl.16
 2 Petrol, White Spirit und Treibstoffe aus erneuerbaren Rohstoffen sind dem Diesel-
 
 öl gleichgestellt.
-Art. 916
+Art. 917
 
 4. Abschnitt: Steuerrückerstattung an die Forstwirtschaft
 Art. 10
@@ -490,9 +493,9 @@ berechnet.
 
 die verschiedenen Transporte und Arbeiten nach Anhang 3 wie folgt berechnet:
 
-14
 15
 16
+17
 
 6
 
@@ -522,7 +525,7 @@ Maschinen mit Benzin- bzw. mit Dieselmotor getrennte Angaben über Mengen und Fl
 
 nen, die den Wald auf eigene Rechnung und Gefahr bewirtschaften.
 
-4a. Abschnitt:17
+4a. Abschnitt:18
 Steuerrückerstattung an den Naturwerkstein-Abbau
 Art. 10a
 1 Die Rückerstattung wird für folgende mit Maschinen nach Absatz 2 durchgeführte
@@ -549,8 +552,8 @@ Sägen der Blöcke zu Unmassplatten.
 
 bagger, Trax, Pneulader, Hubstapler, Motorkräne, Dumper, Kompressoren.
 
-4b. Abschnitt:18 Andere Steuerrückerstattungen
-Art. 10b19
+4b. Abschnitt:19 Andere Steuerrückerstattungen
+Art. 10b20
 1 Waren, deren Verwendung im Zeitpunkt der Entstehung der Steuerforderung nicht
 
 bekannt ist, sind zum höheren Satz zu versteuern.
@@ -558,10 +561,10 @@ bekannt ist, sind zum höheren Satz zu versteuern.
 
 dem höheren und dem tieferen Satz rückerstattet.
 
-17
 18
-
 19
+
+20
 
 Eingefügt durch Ziff. I der V des EFD vom 29. Mai 2007, in Kraft seit 1. Juli 2007
 (AS 2007 2697).
@@ -584,22 +587,22 @@ Aufhebung und Änderung bisherigen Rechts
 1. Es werden aufgehoben:
 a.
 
-die Verordnung vom 28. Mai 197520 über die Rückerstattung von Treibstoffzöllen;
+die Verordnung vom 28. Mai 197521 über die Rückerstattung von Treibstoffzöllen;
 
 b.
 
-die Verordnung vom 15. August 197221 über die Rückerstattung der Treibstoff-Zollabgaben an die Land- und Forstwirtschaft.
+die Verordnung vom 15. August 197222 über die Rückerstattung der Treibstoff-Zollabgaben an die Land- und Forstwirtschaft.
 
-2. und 3. …22
+2. und 3. …23
 Art. 12
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1997 in Kraft.
 
-20
 21
 22
+23
 
 8
 
@@ -612,11 +615,11 @@ Die Änderungen können unter AS 1997 48 konsultiert werden.
 
 Steuerbegünstigungen und Verzugszins bei der Mineralölsteuer
 
-Anhang 123
+Anhang 124
 (Art. 1)
 
 Steuerbegünstigungen
-Zolltarifnummer24
+Zolltarifnummer25
 
 Warenbezeichnung
 
@@ -649,16 +652,16 @@ Gruppe 1: öffentlicher Verkehr
 
 2710.
 
-1111
-1112
-1119
+1211
+1212
+1219
 1911
 
 1912
 
-23
-
 24
+
+25
 
 Benzol
 Toluol
@@ -763,17 +766,28 @@ Leerfahrten.
 
 Fassung gemäss Ziff. I der V des EFD vom 23. Nov. 2001(AS 2001 3383). Bereinigt
 gemäss Ziff. II der V des EFD vom 1. März 2007 (AS 2007 1819) und vom 29. Mai 2007
-(AS 2007 2697), Ziff. II Abs. 1 der V des EFD vom 3. März 2008 (AS 2008 693) und
-Ziff. II der V des EFD vom 30. Juni 2010, in Kraft seit 1. Okt. 2010 (AS 2010 3211).
+(AS 2007 2697), Ziff. II Abs. 1 der V des EFD vom 3. März 2008 (AS 2008 693), Ziff. II
+der V des EFD vom 30. Juni 2010 (AS 2010 3211) und vom 26. Okt. 2011, in Kraft seit
+1. Jan. 2012 (AS 2011 5639).
 Siehe SR 632.10 Anhang
 
 9
 
 641.612
 
-Zolltarifnummer24
+Zolltarifnummer25
+
+Steuern
+
+Warenbezeichnung
+
+Ermässigter
+Steuersatz
+Steuer
 
 1919
+
+2010
 
 2711.
 1110
@@ -782,59 +796,60 @@ Zolltarifnummer24
 1410
 1910
 
-Steuern
-
-Warenbezeichnung
-
 Öle dieser Nummer:
 – in Strassenfahrzeugen:
 – – mit Partikelfilter oder
 gleichwertigem System nach
+172.80
 Artikel 2c verbraucht
 – – andere
+458.70
 – in schienengebundenen
+Fahrzeugen oder Schiffen
+172.80
+verbraucht
+Mineralölanteil in Mischungen
+dieser Nummer sowie Biodieselanteil ohne Steuererleichterung
+– in Strassenfahrzeugen:
+– – mit Partikelfilter oder
+gleichwertigem System nach
+172.80
+Artikel 2c verbraucht
+– – andere
+458.70
+– in schienengebundenen
+172.80
 Fahrzeugen oder Schiffen
 verbraucht
 Erdgas und andere gasförmige
 Kohlenwasserstoffe:
 – verflüssigt:
 – – Erdgas
+36.90
 – – Propan
+38.80
 – – Butane
+38.80
 – – Ethylen, Propylen, Butylen
 und Butadien
+38.80
 – – andere
-
-Ermässigter
-Steuersatz
+38.80
 
 Verwendung
-
-Steuer
-
 Steuerzuschlag
 
-172.80
-458.70
-
 frei
 frei
-
-172.80
-
 frei
-
-36.90
-38.80
-38.80
 
 frei
 frei
 frei
 
-38.80
-38.80
-
+frei
+frei
+frei
 frei
 frei
 
@@ -861,7 +876,9 @@ Fr.
 2901.
 
 2905.
-3824.
+3826.
+
+10
 
 1011
 2110
@@ -873,33 +890,66 @@ Fr.
 Kohlenwasserstoffe, acyclische,
 gasförmige
 
-91.80
-91.80
-91.80
-91.80
-91.80
-91.80
-
-frei
-frei
-frei
-frei
-frei
-frei
-
 1110
 
 Methanol
+
+0010
+
+Mineralölanteil in Mischungen
+dieser Nummer sowie Biodieselanteil ohne Steuererleichterung
+
+91.80
+91.80
+91.80
+91.80
+91.80
+91.80
+
+frei
+frei
+frei
+frei
+frei
+frei
 
 59.90
 
 frei
 
-9030
+641.612
 
-Rapsmethylester
+Steuerbegünstigungen und Verzugszins bei der Mineralölsteuer
 
-122.80
+Zolltarifnummer25
+
+Warenbezeichnung
+
+– in Strassenfahrzeugen:
+– – mit Partikelfilter oder
+gleichwertigem System nach
+Artikel 2c verbraucht
+– – andere
+– in schienengebundenen
+Fahrzeugen oder Schiffen
+verbraucht
+
+Ermässigter
+Steuersatz
+
+Verwendung
+
+Steuer
+
+Steuerzuschlag
+
+172.80
+458.70
+
+frei
+frei
+
+172.80
 
 frei
 
@@ -907,9 +957,9 @@ Gruppe 2:
 Landwirtschaft, Forstwirtschaft, Naturwerkstein-Abbau, Berufsfischerei
 2710.
 
-10
+3826.
 
-1111
+1211
 1912
 
 Benzin und seine Fraktionen
@@ -921,43 +971,27 @@ Dieselöl
 frei
 frei
 
+2010
+
+172.80
+Mineralölanteil in Mischungen
+dieser Nummer sowie Biodieselanteil ohne Steuererleichterung
+
+frei
+
+0010
+
+172.80
+Mineralölanteil in Mischungen
+dieser Nummer sowie Biodieselanteil ohne Steuererleichterung
+
+frei
+
 Für die Land- und Forstwirtschaft, den Naturwerkstein-Abbau sowie
 die Berufsfischerei
 
-641.612
-
-Steuerbegünstigungen und Verzugszins bei der Mineralölsteuer
-
-Zolltarifnummer24
-
-Warenbezeichnung
-
-Ermässigter
-Steuersatz
-Steuer
-
-Verwendung
-Steuerzuschlag
-
-Gruppe 3: Treibstoffe für bestimmte stationäre Verwendungen25
+Gruppe 3: Treibstoffe für bestimmte stationäre Verwendungen26
 2707.
-
-1010
-2010
-3010
-4010
-5010
-6010
-9110
-9910
-
-2709.
-
-2710.
-
-2901.
-
-2902.
 
 Benzol
 Toluol
@@ -998,9 +1032,9 @@ Mineralien, roh
 
 frei
 
-1111
-1112
-1119
+1211
+1212
+1219
 1911
 
 Benzin und seine Fraktionen
@@ -1019,17 +1053,91 @@ frei
 frei
 
 1912
-1919
 
 Dieselöl
+
+3.—
+
+frei
+
+1010
+2010
+3010
+4010
+5010
+6010
+9110
+9910
+
+2709.
+2710.
+
+– Antrieb von Motoren
+für Wärme-KraftKopplungsanlagen
+– Stationäre Stromerzeugungsanlagen
+(Antrieb von
+Generatoren)27
+– Ausprobieren von
+neuen Motoren eigener Konstruktion auf
+dem Prüfstand
+
+26
+
+Stationäre Verbrennungsmotoren und Gasturbinen dürfen nur mit Brenn- und Treibstoffen
+nach Anhang 5 der Luftreinhalte-Verordnung vom 16. Dez. 1985 (SR 814.318.142.1)
+betrieben werden.
+27 Als stationäre Stromerzeugungsanlagen gelten auch transportable, jedoch stationär
+arbeitende Stromerzeugungsanlagen, hingegen nicht Generatoren von dieselelektrischen
+Maschinen und Fahrzeugen.
+
+11
+
+641.612
+
+Zolltarifnummer25
+
+Steuern
+
+Warenbezeichnung
+
+Ermässigter
+Steuersatz
+Steuer
+
+2901.
+
+2902.
+
+2905.
+
+2909.
+
+3811.
+
+3814.
+
+12
+
+Verwendung
+Steuerzuschlag
+
+1919
+
 Öle dieser Nummer
+
+3.—
+
+frei
+
+2010
+
+Mineralölanteil in Mischungen
+dieser Nummer sowie Biodieselanteil ohne Steuererleichterung
 Kohlenwasserstoffe, acyclische,
 andere als gasförmige
 
 3.—
-3.—
 
-frei
 frei
 
 8.80
@@ -1062,6 +1170,52 @@ frei
 frei
 frei
 frei
+frei
+
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
+8.80
+
+frei
+
+8.80
+
 frei
 
 1091
@@ -1078,56 +1232,6 @@ frei
 6010
 7010
 9010
-
-Kohlenwasserstoffe, cyclische
-
-– Antrieb von Motoren
-für Wärme-KraftKopplungsanlagen
-– Stationäre Stromerzeugungsanlagen
-(Antrieb von
-Generatoren)26
-– Ausprobieren von
-neuen Motoren eigener Konstruktion auf
-dem Prüfstand
-
-25
-
-Stationäre Verbrennungsmotoren und Gasturbinen dürfen nur mit Brenn- und Treibstoffen
-nach Anhang 5 der Luftreinhalte-Verordnung vom 16. Dez. 1985 (SR 814.318.142.1)
-betrieben werden.
-26 Als stationäre Stromerzeugungsanlagen gelten auch transportable, jedoch stationär
-arbeitende Stromerzeugungsanlagen, hingegen nicht Generatoren von dieselelektrischen
-Maschinen und Fahrzeugen.
-
-11
-
-641.612
-
-Zolltarifnummer24
-
-Steuern
-
-Warenbezeichnung
-
-Ermässigter
-Steuersatz
-Steuer
-
-2905.
-
-2909.
-
-3811.
-
-3814.
-
-3817.
-3824.
-
-…
-
-12
-
 1110
 1210
 1410
@@ -1149,8 +1253,7 @@ Steuer
 
 0010
 
-0010
-9030
+Kohlenwasserstoffe, cyclische
 
 Acyclische Alkohole und ihre
 Halogen-, Sulfo-, Nitro- oder
@@ -1161,19 +1264,36 @@ Etherphenolalkohole, Alkoholperoxide, Etherperoxide, Ketonperoxide
 (auch chemisch nicht einheitlich)
 und ihre Halogen-, Sulfo-, Nitrooder Nitrosoderivate
 
-Antioxidantien, Antigums,
-Viskositätsverbesserer,
-Antikorrosivadditive und andere
-zubereitete Additive für Mineralöle
-oder für andere zu gleichen
-Zwecken wie Mineralöle verwendete
-Flüssigkeiten, andere als Additive
-für Schmieröle
+Antioxidantien, Antigums, Viskositätsverbesserer, Antikorrosivadditive
+und andere zubereitete Additive für
+Mineralöle oder für andere zu
+gleichen Zwecken wie Mineralöle
+verwendete Flüssigkeiten, andere als
+Additive für Schmieröle
 Zusammengesetzte organische
 Lösungs- und Verdünnungsmittel,
 anderweit weder genannt noch
 inbegriffen; Zubereitungen zum
 Entfernen von Farben oder Lacken
+
+641.612
+
+Steuerbegünstigungen und Verzugszins bei der Mineralölsteuer
+
+Zolltarifnummer25
+
+Warenbezeichnung
+
+Ermässigter
+Steuersatz
+Steuer
+
+3817.
+3824.
+
+0010
+9030
+
 Alkylbenzol- und AlkylnaphthalinGemische
 Chemische Erzeugnisse und
 Zubereitungen der chemischen
@@ -1187,44 +1307,6 @@ Verwendung
 Steuerzuschlag
 
 8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-
-8.80
 
 frei
 
@@ -1236,39 +1318,24 @@ frei
 
 frei
 
-8.80
+3.—
 
 frei
 
-8.80
+3.—
 
 frei
 
-641.612
-
-Steuerbegünstigungen und Verzugszins bei der Mineralölsteuer
-
-Zolltarifnummer24
-
-Warenbezeichnung
-
-Ermässigter
-Steuersatz
-Steuer
-
+3826.
+0010
 2710.
 
 1992
 
+Mineralölanteil in Mischungen
+dieser Nummer sowie Biodieselanteil ohne Steuererleichterung
 Heizöle zu Feuerungszwecken:
 – extraleicht
-
-3.—
-
-Verwendung
-Steuerzuschlag
-
-frei
 
 je 1000 kg
 Fr.
@@ -1280,10 +1347,10 @@ Fr.
 frei
 
 – Antrieb von Motoren
-für Wärme-KraftKopplungsanlagen27
+für Wärme-KraftKopplungsanlagen28
 – Stationäre Stromerzeugungsanlagen
 (Antrieb von
-Generatoren)28
+Generatoren)29
 
 je 1000 l
 bei 15 °C
@@ -1352,6 +1419,31 @@ Gasturbinen eigener
 Konstruktion auf
 dem Prüfstand
 
+28
+
+Heizöl zu Feuerungszwecken darf nur verwendet werden, wenn der Verbraucher bei der
+Oberzolldirektion eine Verwendungsverpflichtung hinterlegt hat.
+29 Als stationäre Stromerzeugungsanlagen gelten auch transportable, jedoch stationär
+arbeitende Stromerzeugungsanlagen, hingegen nicht Generatoren von dieselelektrischen
+Maschinen und Fahrzeugen.
+
+13
+
+641.612
+
+Zolltarifnummer25
+
+Steuern
+
+Warenbezeichnung
+
+Ermässigter
+Steuersatz
+Steuer
+
+Verwendung
+Steuerzuschlag
+
 je 1000 l
 bei 15 °C
 Fr.
@@ -1392,31 +1484,6 @@ Gasturbinen eigener
 Konstruktion auf
 dem Prüfstand
 
-27
-
-Heizöl zu Feuerungszwecken darf nur verwendet werden, wenn der Verbraucher bei der
-Oberzolldirektion eine Verwendungsverpflichtung hinterlegt hat.
-28 Als stationäre Stromerzeugungsanlagen gelten auch transportable, jedoch stationär
-arbeitende Stromerzeugungsanlagen, hingegen nicht Generatoren von dieselelektrischen
-Maschinen und Fahrzeugen.
-
-13
-
-641.612
-
-Zolltarifnummer24
-
-Steuern
-
-Warenbezeichnung
-
-Ermässigter
-Steuersatz
-Steuer
-
-Verwendung
-Steuerzuschlag
-
 Gruppe 4: andere
 2710.
 2710.
@@ -1427,7 +1494,7 @@ Gruppe 4: andere
 
 14
 
-1191
+1291
 
 Benzin und seine Fraktionen
 
@@ -1435,7 +1502,7 @@ Benzin und seine Fraktionen
 
 frei
 
-1191
+1291
 
 Benzin und seine Fraktionen
 
@@ -1654,7 +1721,7 @@ Dieselöl
 
 Steuerbegünstigungen und Verzugszins bei der Mineralölsteuer
 
-Anhang 429
+Anhang 430
 (Art. 2d)
 
 Mengen an Treibstoffen aus erneuerbaren Rohstoffen,
@@ -1681,7 +1748,7 @@ in Kilogramm
 Erdgassubstituierende Treibstoffe:
 – Biogas
 
-29
+30
 
 5,25 Mio.
 
