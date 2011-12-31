@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "831.2"
 title: "Sozialverordnung"
 lang: "de"
-version: "2010-04-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/831.2/versions/3266/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/831.2/versions/3895/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16394"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialverordnung
 
 (SV)
 
-Vom 29.10.2007 (Stand 01.04.2010)
+Vom 29.10.2007 (Stand 01.01.2012)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -545,9 +545,9 @@ beschliesst:
 
 ###### § 70 Berechnung des Anspruchs, § 89 SG
 
-<sup>1</sup> Anspruch auf Prämienverbilligung hat, wer über ein massgebendes Einkommen von 0 bis 84'000 Franken verfügt. Die prozentualen Eigenanteile werden abhängig von der Höhe des massgebenden Einkommens im Rahmen von 4 bis 10% linear festgelegt.
+<sup>1</sup> Anspruch auf Prämienverbilligung hat, wer über ein massgebendes Einkommen von 0 bis 84'000 Franken verfügt. Die prozentualen Eigenanteile werden abhängig von der Höhe des massgebenden Einkommens im Rahmen von 6 bis 12% linear festgelegt.\*
 
-<sup>2</sup> Das Departement kann nach Massgabe der verfügbaren Mittel die Grenzwerte des anspruchberechtigten massgebenden Einkommens um +/- 12'000 Franken und die Eigenanteile um +/- 2% verändern.
+<sup>2</sup> Das Departement kann nach Massgabe der verfügbaren Mittel die Grenzwerte des anspruchberechtigten massgebenden Einkommens um +/- 12'000 Franken und die Eigenanteile um +/- 4% verändern.\*
 
 <sup>3</sup> Prämienverbilligungsbeiträge unter 240 Franken pro Anspruchsjahr und erwachsener anspruchsberechtigter Person werden nicht ausbezahlt:. Das Departement kann diese Auszahlungslimite bis auf 360 Franken erhöhen.
 
@@ -873,6 +873,8 @@ GS 102, 237
 | 07.12.2009 | 01.01.2010 | § 100 | aufgehoben | - |
 | 05.01.2010 | 01.04.2010 | Titel 4.5. | eingefügt | - |
 | 05.01.2010 | 01.04.2010 | § 91<sup>bis</sup> | eingefügt | - |
+| 31.10.2011 | 01.01.2012 | § 70 Abs. 1 | geändert | GS 2011, 54 |
+| 31.10.2011 | 01.01.2012 | § 70 Abs. 2 | geändert | GS 2011, 54 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -919,6 +921,8 @@ GS 102, 237
 | § 63 | 31.03.2009 | 01.01.2010 | totalrevidiert | - |
 | § 64 | 07.12.2009 | 01.01.2010 | totalrevidiert | - |
 | § 65 Abs. 4 | 07.12.2009 | 01.01.2010 | eingefügt | - |
+| § 70 Abs. 1 | 31.10.2011 | 01.01.2012 | geändert | GS 2011, 54 |
+| § 70 Abs. 2 | 31.10.2011 | 01.01.2012 | geändert | GS 2011, 54 |
 | Titel 4.5. | 05.01.2010 | 01.04.2010 | eingefügt | - |
 | § 91<sup>bis</sup> | 05.01.2010 | 01.04.2010 | eingefügt | - |
 | § 99 | 25.11.2008 | 01.01.2009 | totalrevidiert | - |
