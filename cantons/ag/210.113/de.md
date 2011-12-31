@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.113"
 title: "Verordnung über die Stiftungsaufsicht"
 lang: "de"
-version: "2003-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.113/versions/543/show_as_json"
+version: "2012-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.113/versions/1291/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1217"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Stiftungsaufsicht
 
-Vom 25.03.1985 (Stand 01.01.2003)
+Vom 25.03.1985 (Stand 01.01.2012)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -33,9 +33,9 @@ beschliesst:
 
 ###### § 1b \* Aufsichtsbehörde
 
-<sup>1</sup> Aufsichtsbehörde über die Stiftungen ist das Amt für berufliche Vorsorge und Stiftungsaufsicht.
+<sup>1</sup> Aufsichtsbehörde über die Stiftungen ist die BVG- und Stiftungsaufsicht Aargau (BVSA). \*
 
-<sup>2</sup> Der Regierungsrat kann die Aufsicht einer anderen kantonalen Behörde übertragen.
+<sup>2</sup> … \*
 
 ###### § 2 Anmeldung beim Handelsregister
 
@@ -43,7 +43,7 @@ beschliesst:
 
 <sup>2</sup> Die Bezirksgerichtspräsidenten übermitteln dem Handelsregisteramt nach der Eröffnung letztwilliger Verfügungen einen beglaubigten Auszug derselben, soweit sie eine Stiftungserrichtung enthalten.
 
-<sup>3</sup> Der Handelsregisterführer überweist die Unterlagen dem Amt für berufliche Vorsorge und Stiftungsaufsicht zur Ermittlung der Aufsichtsbehörde. \*
+<sup>3</sup> Der Handelsregisterführer überweist die Unterlagen der BVSA zur Ermittlung der Aufsichtsbehörde. \*
 
 ###### § 3 Prüfung der Reglemente
 
@@ -108,7 +108,7 @@ beschliesst:
 
 ###### § 14 \* Rechtsmittel
 
-<sup>1</sup> Gegen Verfügungen der Aufsichtsbehörde kann Beschwerde beim Verwaltungsgericht erhoben werden.
+<sup>1</sup> … \*
 
 ###### § 15 Gebühren
 
@@ -179,6 +179,10 @@ Bd. 11 S. 482
 | 25.09.2002 | 01.01.2003 | § 15 Abs. 1 | geändert | 2002 S. 405 |
 | 25.09.2002 | 01.01.2003 | § 15 Abs. 2, lit. d) | aufgehoben | 2002 S. 405 |
 | 25.09.2002 | 01.01.2003 | § 15 Abs. 3 | geändert | 2002 S. 405 |
+| 29.06.2011 | 01.01.2012 | § 1b Abs. 1 | geändert | 2011/4-05 |
+| 29.06.2011 | 01.01.2012 | § 1b Abs. 2 | aufgehoben | 2011/4-05 |
+| 29.06.2011 | 01.01.2012 | § 2 Abs. 3 | geändert | 2011/4-05 |
+| 29.06.2011 | 01.01.2012 | § 14 Abs. 1 | aufgehoben | 2011/4-05 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -188,7 +192,10 @@ Bd. 11 S. 482
 | Ingress | 25.09.2002 | 01.01.2003 | geändert | 2002 S. 405 |
 | § 1a | 14.07.1999 | 01.09.1999 | eingefügt | 1999 S. 173 |
 | § 1b | 25.09.2002 | 01.01.2003 | eingefügt | 2002 S. 405 |
+| § 1b Abs. 1 | 29.06.2011 | 01.01.2012 | geändert | 2011/4-05 |
+| § 1b Abs. 2 | 29.06.2011 | 01.01.2012 | aufgehoben | 2011/4-05 |
 | § 2 Abs. 3 | 25.09.2002 | 01.01.2003 | geändert | 2002 S. 405 |
+| § 2 Abs. 3 | 29.06.2011 | 01.01.2012 | geändert | 2011/4-05 |
 | § 4 | 14.07.1999 | 01.09.1999 | aufgehoben | 1999 S. 173 |
 | § 5 | 14.07.1999 | 01.09.1999 | aufgehoben | 1999 S. 173 |
 | § 6 | 14.07.1999 | 01.09.1999 | aufgehoben | 1999 S. 173 |
@@ -199,6 +206,7 @@ Bd. 11 S. 482
 | § 12 Abs. 2 | 25.09.2002 | 01.01.2003 | aufgehoben | 2002 S. 405 |
 | § 13 Abs. 2 | 25.09.2002 | 01.01.2003 | aufgehoben | 2002 S. 405 |
 | § 14 | 25.09.2002 | 01.01.2003 | totalrevidiert | 2002 S. 405 |
+| § 14 Abs. 1 | 29.06.2011 | 01.01.2012 | aufgehoben | 2011/4-05 |
 | § 15 Abs. 1 | 25.09.2002 | 01.01.2003 | geändert | 2002 S. 405 |
 | § 15 Abs. 2 | 14.07.1999 | 01.09.1999 | geändert | 1999 S. 173 |
 | § 15 Abs. 2, lit. a) | 14.07.1999 | 01.09.1999 | geändert | 1999 S. 173 |
