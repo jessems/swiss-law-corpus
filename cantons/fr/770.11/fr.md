@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "770.11"
 title: "Energiereglement"
 lang: "fr"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/28691/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/28693/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6079"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Règlement
 du 5 mars 2001
 
 sur l’énergie (REn)
-
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi fédérale du 26 juin 1998 sur l’énergie (LEne) et son ordonnance
 du 7 décembre 1998 (OEne) ;
@@ -26,8 +25,11 @@ Arrête :
 CHAPITRE PREMIER
 Dispositions générales
 Art. 1
+
 Champ d’application
+
 1 Le règlement s’applique :
+
 a) aux bâtiments à construire destinés à être chauffés, réfrigérés ou
 humidifiés ;
 b) aux transformations et changements d’affectation de bâtiments existants
@@ -53,12 +55,13 @@ Energie – R
 
 s’apparentant à la construction sont assimilées à des bâtiments à construire.
 A ce titre, elles doivent répondre aux exigences fixées pour ceux-ci.
+
 Art. 2
 
 Autorité d’exécution
 
-Le Service des transports et de l’énergie (ci-après : le Service) est chargé de
-l’application du présent règlement.
+Le Service de l’énergie (ci-après : le Service) est chargé de l’application du
+présent règlement.
 Art. 3
 
 Définitions
@@ -67,7 +70,9 @@ Définitions
 
 sont applicables, pour autant qu’elles apparaissent de manière analogue
 dans le présent règlement.
+
 2 Au sens du présent règlement, on entend par :
+
 a) Bâtiment : ouvrage construit, fondé dans le sol ou reposant en surface,
 de facture artificielle, appelé à durer, offrant un espace plus ou moins
 totalement clos destiné à protéger les gens et les choses des effets
@@ -89,11 +94,8 @@ f) Changement d’affectation : un élément de construction est dit « touché
 par le changement d’affectation » si ce dernier entraîne une différence
 de température en admettant des conditions normales d’utilisation.
 Art. 4
-
 Etat de la technique (art. 11 loi sur l’énergie)
-
 1 Les mesures prescrites par le présent règlement doivent être conçues et
-
 exécutées conformément à l’état de la technique.
 2 Sauf règle expresse contraire, l’état de la technique correspond aux
 performances requises et aux méthodes de calcul des normes et
@@ -145,12 +147,8 @@ sont fixées par l’état de la technique.
 Pour les autres locaux, les exigences relatives à la valeur g de la
 protection solaire sont celles qui sont fixées par l’état de la technique.
 Art. 6
-
 Serres artisanales et agricoles et halles gonflables chauffées
-
-1
-
-Les serres artisanales et agricoles dans lesquelles la reproduction, la
+1 Les serres artisanales et agricoles dans lesquelles la reproduction, la
 production ou la commercialisation de plantes imposent des conditions de
 croissance bien définies sont soumises aux exigences requises dans la
 recommandation « Serres chauffées » de la Conférence des services
@@ -169,21 +167,28 @@ Art. 7
 
 Chambres froides ou de congélation
 
-1
-
 Dans les chambres froides ou de congélation maintenues à une
 température inférieure à 8 degrés Celsius, l’apport de chaleur moyen à
 travers des éléments de construction constituant l’enveloppe du local ne
 doit pas dépasser 5 W/m2.
 2 Le calcul doit être fondé, d’une part, sur la température de conception du
 local et, d’autre part, sur les températures ambiantes suivantes :
+1
+
 a) dans les locaux chauffés :
+
 selon affectation du local
+
 b) vers l’extérieur :
+
 20 degrés Celsius
+
 c) vers le terrain ou les locaux non chauffés :
+
 10 degrés Celsius
+
 3 Pour les chambres froides ou de congélation de moins de 30 m3 de volume
+
 utile, les exigences sont aussi satisfaites si les éléments de construction
 présentent un coefficient de transmission de chaleur moyen inférieur ou
 égal à 0,15 W/m2K.
@@ -227,6 +232,7 @@ c) les changements d’affectation qui n’impliquent pas d’élévation ni de
 baisse de la température ambiante et, de ce fait, n’augmentent pas la
 différence de température mesurée au niveau de la limite du système.
 2…
+
 CHAPITRE 2a
 Part maximale d’énergie non renouvelable
 Art. 9a
@@ -239,8 +245,6 @@ Art. 9b
 
 Méthode de calcul
 
-1
-
 Les besoins de chaleur admissibles pour les bâtiments à construire
 s’obtiennent en additionnant la valeur limite des besoins de chaleur pour le
 chauffage et celle pour l’eau chaude sanitaire déterminées en fonction des
@@ -251,61 +255,57 @@ besoins énergétiques réels pour la ventilation de confort, en incluant les
 besoins d’énergie pour le transport d’air. Le débit d’air neuf total doit alors
 être au moins égal à celui qui est défini dans les conditions normales
 d’utilisation de la norme SIA 380/1.
+1
+
 3 L’électricité est pondérée par un facteur 2.
+
 Art. 9c
 Solutions standard
 L’exigence requise à l’article 9a est considérée comme respectée si le projet
 répond à l’une des solutions standard ci-dessous et qu’il soit réalisé dans les
 règles de l’art :
 a) Meilleure isolation thermique :
-– valeurs U des éléments de construction opaques contre l’extérieur
-≤ 0,12 W/m2K, valeur U des fenêtres ≤ 1,0 W/m2K ;
+– valeurs U des éléments de construction opaques contre l’extérieur ≤
+0,12 W/m2K, valeur U des fenêtres ≤ 1,0 W/m2K ;
 b) Meilleure isolation thermique et aération douce :
-– valeurs U des éléments de construction opaques contre l’extérieur
-≤ 0,15 W/m2K, valeur U des fenêtres ≤ 1,0 W/m2K ;
+– valeurs U des éléments de construction opaques contre l’extérieur ≤
+0,15 W/m2K, valeur U des fenêtres ≤ 1,0 W/m2K ;
 5
 
 Energie – R
 
-c)
-
-d)
-
-e)
-
-f)
-
-g)
-
-h)
-
-i)
+–
 
 770.11
 
-– aération douce avec air fourni, air repris et récupérateur de chaleur ;
-Meilleure isolation thermique et installation solaire :
-– valeurs U des éléments de construction opaques contre l’extérieur
-≤ 0,15 W/m2K, valeur U des fenêtres ≤ 1,0 W/m2K ;
+aération douce avec air fourni, air repris et récupérateur de chaleur ;
+
+c) Meilleure isolation thermique et installation solaire :
+– valeurs U des éléments de construction opaques contre l’extérieur ≤
+0,15 W/m2K, valeur U des fenêtres ≤ 1,0 W/m2K ;
 – capteurs solaires pour la production d’eau chaude sanitaire, dont la
 surface représente au moins 2 % de la SRE (la surface des capteurs
 solaires correspond à la surface nette d’absorbeurs vitrés sélectifs) ;
-Chauffage au bois et installation solaire :
-– chauffage au bois pour le chauffage ;
-– capteurs solaires pour la production d’eau chaude sanitaire, dont la
+d) Chauffage au bois et installation solaire :
+–
+–
+
+chauffage au bois pour le chauffage ;
+capteurs solaires pour la production d’eau chaude sanitaire, dont la
 surface représente au moins 2 % de la SRE (la surface des capteurs
 solaires correspond à la surface nette d’absorbeurs vitrés sélectifs) ;
-Chauffage au bois automatique :
+
+e) Chauffage au bois automatique :
 – chauffage automatique au bois pour le chauffage et la production
 d’eau chaude sanitaire toute l’année (p. ex. chauffage aux granulés
 de bois) ;
-Pompe à chaleur avec sondes géothermiques ou équipées d’un
+f) Pompe à chaleur avec sondes géothermiques ou équipées d’un
 échangeur eau/eau :
 – pompe à chaleur saumure/eau alimentée à l’électricité avec sondes
 géothermiques ou pompe à chaleur eau/eau avec eaux souterraines
 ou superficielles comme source de chaleur, pour le chauffage et la
 production d’eau chaude sanitaire toute l’année ;
-Pompe à chaleur utilisant l’air extérieur :
+g) Pompe à chaleur utilisant l’air extérieur :
 – pompe à chaleur air extérieur/eau alimentée à l’électricité, pour le
 chauffage et la production d’eau chaude sanitaire toute l’année. La
 pompe à chaleur doit être dimensionnée de manière telle que sa
@@ -313,13 +313,17 @@ puissance thermique puisse couvrir les besoins de chaleur
 (chauffage et production d’eau chaude) pour tout le bâtiment sans
 appoint électrique ; la température de départ maximale pour le
 chauffage est de 35 degrés Celsius ;
-Aération douce et installation solaire :
-– aération douce avec air fourni, air repris et récupérateur de chaleur ;
-– capteurs solaires pour le chauffage et la production d’eau chaude
+h) Aération douce et installation solaire :
+–
+–
+
+aération douce avec air fourni, air repris et récupérateur de chaleur ;
+capteurs solaires pour le chauffage et la production d’eau chaude
 sanitaire, dont la surface représente au moins 5 % de la SRE (la
 surface des capteurs solaires correspond à la surface nette
 d’absorbeurs vitrés sélectifs) ;
-Installation solaire :
+
+i) Installation solaire :
 6
 
 770.11
@@ -331,6 +335,7 @@ Energie – R
 capteurs solaires pour le chauffage et la production d’eau chaude
 sanitaire d’au moins 7 % de la SRE (la surface des capteurs solaires
 correspond à la surface nette d’absorbeurs vitrés sélectifs) ;
+
 j) Rejets thermiques :
 – utilisation des rejets thermiques (p. ex. chauffage à distance
 provenant d’une usine d’incinération des ordures ménagères, d’une
@@ -341,9 +346,7 @@ k) Couplage chaleur–force :
 électrique d’au moins 30 % pour au moins 70 % des besoins de
 chaleur pour le chauffage et la production d’eau chaude sanitaire.
 Art. 9d
-
 Dispenses et dérogations
-
 Sont dispensées de l’exigence de l’article précédent les extensions de
 bâtiments existants si la nouvelle construction compte moins de 50 m2 de
 surface de référence énergétique ou si elle représente moins de 20 % de la
@@ -380,11 +383,8 @@ raisonnable.
 Energie – R
 
 Art. 11
-
 Chauffe-eau et accumulateurs de chaleur
-
 1 L’isolation thermique des chauffe-eau ainsi que celle des accumulateurs
-
 d’eau chaude sanitaire et de chaleur pour lesquelles aucune exigence légale
 n’est fixée par le droit fédéral doivent respecter les épaisseurs indiquées
 dans l’annexe 1.
@@ -400,11 +400,8 @@ b) l’eau chaude sanitaire est prioritairement chauffée avec des énergies
 renouvelables ou des rejets thermiques qui ne sont pas utilisables
 autrement.
 Art. 12
-
 Distribution de chaleur
-
 1 Les systèmes d’émission de chaleur neufs ou mis à neuf doivent être
-
 dimensionnés et exploités de manière que les températures de départ ne
 dépassent pas 50 degrés Celsius, ou 35 degrés Celsius pour les chauffages
 au sol, lorsque la température extérieure atteint la valeur servant au
@@ -484,12 +481,8 @@ autorisé.
 Energie – R
 
 Art. 15
-
 Installations de ventilation (art. 16 loi sur l’énergie)
-
-1 Les
-
-installations de ventilation à double flux doivent être munies de
+1 Les installations de ventilation à double flux doivent être munies de
 récupérateurs de chaleur.
 2 Les installations simples d’air repris des locaux chauffés doivent être
 équipées d’un dispositif d’amenée d’air neuf contrôlé et d’un récupérateur
@@ -503,20 +496,34 @@ installation.
 dans les appareils et ne pas dépasser la vitesse suivante dans les gaines de
 distribution :
 jusqu’à
+
 1 000 m3/h :
+
 3 m/s
-3
+
 jusqu’à
-2 000 m /h :
+
+2 000
+
+m3/h :
+
 4 m/s
-3
-jusqu’à
-4 000 m /h :
+
+4 000
+
+m3/h :
+
 5 m/s
-3
-jusqu’à
-10 000 m /h :
+
+10 000
+
+m3/h :
+
 6 m/s
+
+jusqu’à
+jusqu’à
+
 plus de
 10 000 m3/h :
 7 m/s
@@ -528,12 +535,8 @@ l’installation fonctionne moins de 1000 heures par année.
 5 Les installations de ventilation desservant des locaux ou des groupes de
 locaux aux affectations sensiblement différentes doivent comprendre des
 dispositifs permettant une exploitation séparée.
-Art. 15a
-
-Isolation thermique d’installations techniques de ventilation
-
+Art. 15a Isolation thermique d’installations techniques de ventilation
 1
-
 Les canaux d’aération, les tuyaux ainsi que les appareils de ventilation et
 de climatisation doivent être protégés contre les transmissions de chaleur
 (perte ou prise de chaleur) conformément aux exigences fixées à l’annexe
@@ -600,7 +603,6 @@ Décompte
 
 et d’eau chaude doivent faire l’objet d’un décompte se fondant en majeure
 partie sur la consommation mesurée pour chaque unité d’occupation.
-
 11
 
 770.11
@@ -640,17 +642,14 @@ moyens disproportionnés, et
 c) le chauffage en plein air est équipé d’un réglage thermique et
 hygrométrique.
 Art. 21
-
 Chauffage de piscines extérieures (art. 18 loi sur l’énergie)
-
 1 La construction et l’assainissement de piscines à ciel ouvert/extérieures
-
 chauffées, ainsi que les modifications importantes des installations qui les
 chauffent, ne sont admis que si les piscines sont chauffées exclusivement
 par des énergies renouvelables ou des rejets de chaleur inutilisables
 autrement.
 2 Sont considérés comme piscines les bassins d’une contenance supérieure à
-8 m3 .
+8 m3.
 
 12
 
@@ -662,12 +661,16 @@ Energie – R
 
 la seule condition que le bassin soit équipé d’un système de couverture
 évitant les déperditions thermiques.
+
 CHAPITRE 6
 Politique d’exemplarité des collectivités publiques
-
 Art. 22
+
 Principes
-1 Les bâtiments appartenant à l’Etat et aux communes sont équipés, de
+
+1 Les
+
+bâtiments appartenant à l’Etat et aux communes sont équipés, de
 façon optimale, d’installations de chauffage et de production d’eau chaude
 utilisant des énergies renouvelables ou des rejets de chaleur, dans la mesure
 où cela est réalisable sur le plan technique et de l’exploitation et en tant que
@@ -676,18 +679,15 @@ cela est économiquement supportable.
 rentabilité prenant en compte les coûts externes, selon les recommandations
 de l’Office fédéral de l’énergie.
 Art. 23
-
 Application du label Minergie (art. 5 al. 3 loi sur l’énergie)
-
-1
-
-Les bâtiments publics neufs ou entièrement rénovés, construits ou
+1 Les bâtiments publics neufs ou entièrement rénovés, construits ou
 subventionnés par l’Etat, doivent répondre aux critères correspondant à
 l’octroi du label Minergie, conformément au règlement d’utilisation de la
 marque de qualité définie par l’Association Minergie.
 2 Sont concernés par l’alinéa 1 les bâtiments dont la demande de permis de
 construire a été déposée après le 1er janvier 2002.
 3 Des dérogations peuvent notamment être octroyées pour :
+
 a) des bâtiments protégés ;
 b) des bâtiments dont l’affectation ne justifie pas l’application d’un label
 énergétique, par exemple un entrepôt de véhicules ;
@@ -696,12 +696,8 @@ engendre des problèmes insurmontables ;
 d) des bâtiments rénovés pour lesquels le surinvestissement s’avère
 disproportionné.
 Art. 24
-
 Suivi des consommations d’énergie
-
-1 L’Etat,
-
-ses établissements et les communes tiennent un registre de la
+1 L’Etat, ses établissements et les communes tiennent un registre de la
 consommation d’énergie de leurs bâtiments et de leurs exploitations.
 2 Ils procèdent annuellement à une analyse de cette consommation et
 apportent les améliorations dont la rentabilité est établie.
@@ -743,8 +739,11 @@ CHAPITRE 7
 Aides financières destinées à promouvoir une utilisation rationnelle de
 l’énergie et le recours aux énergies renouvelables
 Art. 27
+
 Objets subventionnables
+
 1 A la condition que ces mesures ne soient pas imposées par le présent
+
 règlement, notamment par les articles du Chapitre 2a, peuvent bénéficier
 d’une aide financière de l’Etat :
 a) les nouvelles installations de chauffage automatique au bois d’une
@@ -798,10 +797,12 @@ de bâtiments, les installations de chauffage au bois d’une puissance
 nominale supérieure à 70 kW et les installations solaires thermiques.
 3…
 4…
+
 Art. 28
 
 Conditions
 a) Installation de chauffage au bois
+
 Pour être subventionnable, l’installation de chauffage au bois doit :
 a) être réalisée en substitution complète d’une installation de chauffage
 utilisant une énergie fossile ou d’une installation de chauffage
@@ -839,10 +840,17 @@ suivants :
 au bois représente, sauf cas particuliers, au maximum 60 % de la
 puissance totale installée, l’appoint étant couvert en principe par une
 autre source d’énergie ;
-– être équipée d’une régulation de combustion modulable de 30 à 100 % ;
-– avoir un rendement technique de combustion supérieur à 87 % dans
+–
+–
+
+être équipée d’une régulation de combustion modulable de 30 à 100 % ;
+avoir un rendement technique de combustion supérieur à 87 % dans
 toutes les situations de fonctionnement ;
-– être équipée d’un compteur de chaleur monté au départ de la chaudière.
+
+–
+
+être équipée d’un compteur de chaleur monté au départ de la chaudière.
+
 Art. 29
 
 b) Installation solaire thermique
@@ -859,16 +867,13 @@ que dans la mesure où cela se justifie sur le plan technique et que le
 raccordement au système de production de chaleur s’avère
 économiquement disproportionné.
 Art. 30
-
 c) Nouvelle installation de pompe à chaleur
-
 Pour être subventionnable, la nouvelle installation de pompe à chaleur
 doit :
 a) être réalisée en substitution complète d’une installation de chauffage
 utilisant une énergie fossile ou d’une installation de chauffage
 électrique fixe ou à accumulation ;
 b) porter le certificat de qualité international pour pompes à chaleur ;
-
 16
 
 770.11
@@ -884,10 +889,7 @@ thermique au sens du Certificat énergétique cantonal des bâtiments
 (CECB), et
 – dont la température de départ du système de chauffage ne dépasse
 pas 50°C.
-Art. 30a
-
-d) Nouvelle distribution de chaleur hydraulique
-
+Art. 30a d) Nouvelle distribution de chaleur hydraulique
 Pour être subventionnable, la nouvelle distribution de chaleur hydraulique
 doit :
 a) être réalisée lors de l’implantation d’une nouvelle production de chaleur
@@ -903,21 +905,20 @@ Art. 31
 
 f) Bâtiment Minergie-P
 
-1
-
 Pour être subventionnable, le bâtiment Minergie-P doit répondre aux
 critères correspondant à l’octroi du label, conformément au règlement
 d’utilisation de la marque de qualité définie par l’Association Minergie.
 2 Un ensemble de constructions jumelées ou mitoyennes, bâti dans un
 même temps, est considéré comme un seul bâtiment Minergie-P donnant
 droit à la subvention.
+1
+
 Art. 31a
 
 g) Réseaux de chauffage exploitant
 des rejets thermiques
 Pour être subventionnable, le réseau de chauffage doit exploiter les rejets
 thermiques comme source d’énergie.
-
 Art. 31b h) Couplage chaleur–force
 Pour être subventionnable, le dimensionnement et le régime de
 fonctionnement de l’installation couplage chaleur–force doivent être établis
@@ -970,14 +971,11 @@ forfaitaire de 9000 francs.
 
 18
 
-770.11
-
 Energie – R
 
-Art. 34a
+770.11
 
-d) Nouvelle distribution de chaleur hydraulique
-
+Art. 34a d) Nouvelle distribution de chaleur hydraulique
 Pour la réalisation d’une nouvelle distribution de chaleur hydraulique,
 l’aide financière est fixée selon les principes suivants :
 a) pour un bâtiment d’une surface de référence énergétique inférieure à
@@ -1004,9 +1002,7 @@ bonus supplémentaire de 10 francs par mètre carré ;
 f) pour un assainissement remplissant les critères du label Minergie-P :
 bonus supplémentaire de 15 francs par mètre carré.
 Art. 35
-
 f) Bâtiment Minergie-P
-
 Pour un bâtiment à construire répondant au standard Minergie-P, l’aide
 financière est fixée selon les principes suivants :
 a) pour une construction jusqu’à 250 m2, montant forfaitaire de 10 000
@@ -1024,19 +1020,13 @@ Energie – R
 
 utile distribuée durant une saison de chauffage, soit 100 francs par
 mégawattheure (MWh), mais 250 000 francs au plus.
-Art. 35b
-
-h) Couplage chaleur–force
-
+Art. 35b h) Couplage chaleur–force
 Pour la réalisation d’un couplage chaleur–force, l’aide financière se calcule
 en fonction de la quantité d’énergie électrique produite durant une année
 normale de fonctionnement, soit 100 francs par mégawattheure (MWh),
 mais 250 000 francs au plus par site de production. La mesure est
 applicable jusqu’au 31 décembre 2015.
-Art. 35c
-
-Label Cité de l’énergie pour les communes
-
+Art. 35c Label Cité de l’énergie pour les communes
 Pour les études relatives aux étapes du processus visant à l’obtention du
 label Cité de l’énergie, la Direction de l’économie et de l’emploi établit une
 directive définissant les aides accordées aux communes. La mesure est
@@ -1053,8 +1043,11 @@ Requêtes
 Les formules officielles cantonales, établies par le Service, doivent lui être
 adressées en deux exemplaires.
 Art. 37
+
 Décision
+
 1 La promesse de l’octroi d’une aide financière fait l’objet d’une décision
+
 du Service et tient compte des disponibilités budgétaires de l’Etat.
 2 La promesse a une validité de deux ans à compter de la date de la
 décision ; passé ce délai, sans nouvelle de la part de la personne
@@ -1066,7 +1059,6 @@ Versement des aides financières
 Service, du décompte détaillé et, pour les installations de chauffage au bois,
 de l’attestation de conformité à l’OPair, établie par le Service de
 l’environnement.
-
 20
 
 770.11
@@ -1075,30 +1067,26 @@ Energie – R
 2…
 
 3 Les versements se font dans les limites des disponibilités budgétaires de
-
 l’Etat.
 
 Art. 39
-
 Obligations des bénéficiaires
-
 A la demande du Service, et pendant les cinq années qui suivent la date de
 mise en service, les bénéficiaires d’une aide financière peuvent être tenus
 de présenter les bilans d’exploitation des installations.
 CHAPITRE 8
 Dispositions d’application
 Art. 40
+
 Obligation de renseigner
+
 Les personnes concernées par l’application du présent règlement
 fournissent les renseignements et les documents nécessaires au Service, ou
 à son représentant, et garantissent l’accès à leurs installations pendant les
 heures de travail normales.
 Art. 41
-
 Emolument (art. 28 al. 2 loi sur l’énergie)
-
 1 Dans le cadre du contrôle d’application du présent règlement, et pour
-
 autant qu’un défaut ait été constaté, le Service perçoit un émolument dont
 le montant est compris entre 80 et 500 francs.
 2 Le Service fixe l’émolument en fonction de l’importance et des difficultés
@@ -1106,7 +1094,9 @@ du dossier ainsi que du temps nécessaire à son examen.
 CHAPITRE 9
 Dispositions finales
 Art. 42
+
 Abrogations
+
 Sont abrogés :
 a) l’arrêté du 3 novembre 1999 relatif à l’utilisation des contributions
 globales de la Confédération dans le cadre de la promotion énergétique
@@ -1124,9 +1114,7 @@ solaires thermiques (RSF 770.44).
 Energie – R
 
 Art. 43
-
 Modification
-
 Le règlement du 18 décembre 1984 d’exécution de la loi du 9 mai 1983 sur
 l’aménagement du territoire et les constructions (RSF 710.11) est modifié
 comme il suit :
@@ -1153,10 +1141,10 @@ thermique
 Epaisseur de l’isolation
 thermique
 
-si   0,03 W/mK jusqu'à  
+si λ > 0,03 W/mK jusqu'à λ ≤
 0,05 W/mK
 
-si   0,03 W/mK
+si λ ≤ 0,03 W/mK
 
 jusqu'à 400 litres
 
@@ -1186,7 +1174,6 @@ chaude sanitaire
 770.11
 
 Energie – R
-
 Diamètre de la conduite
 
 Epaisseur de l’isolation
@@ -1197,10 +1184,10 @@ Epaisseur de l’isolation
 
 [pouces]
 
-si   0,03 W/mK jusqu'à 
- 0,05 W/mK
+si λ > 0,03 W/mK jusqu'à λ
+≤ 0,05 W/mK
 
-si   0,03 W/mK
+si λ ≤ 0,03 W/mK
 
 10 – 15
 
@@ -1286,9 +1273,7 @@ Pouces
 
 1''
 
-1¼''
-
-1½''
+1¼'' 1½''
 
 2''
 
@@ -1333,12 +1318,12 @@ Différence de température
 
 Energie – R
 
-ou plus
-
 en K à la température
 de dimensionnement
 Epaisseur d’isolation en mm pour
-  0,03 W/mK jusqu’à   0,05 W/mK
+λ > 0,03 W/mK jusqu’à λ ≤ 0,05 W/mK
+
+ou plus
 
 30 mm
 

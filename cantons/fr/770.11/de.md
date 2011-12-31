@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "770.11"
 title: "Energiereglement"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/28691/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/28693/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6079"
 format: "pdf"
 ---
@@ -23,8 +23,11 @@ beschliesst:
 1. KAPITEL
 Allgemeine Bestimmungen
 Art. 1
+
 Geltungsbereich
+
 1 Dieses Reglement gilt für:
+
 a) Neubauten, die beheizt, gekühlt oder befeuchtet werden;
 b) Umbauten und Umnutzungen von bestehenden Bauten, die beheizt,
 gekühlt oder befeuchtet werden;
@@ -39,24 +42,21 @@ und der erneuerbaren Energien ausgerichtet werden kann.
 und haben die Anforderungen für Neubauten zu erfüllen.
 Art. 2
 Vollzugsbehörde
-Das Amt für Verkehr und Energie (das Amt) wird mit dem Vollzug dieses
-Reglements beauftragt.
+Das Amt für Energie (das Amt) wird mit dem Vollzug dieses Reglements
+beauftragt.
 
 1
 
 Energiereglement
 
-Art. 3
-
 770.11
 
+Art. 3
 Begriffe
-
-1 Die
-
-Begriffsdefinitionen der geltenden SIA-Empfehlung 380/1 gelten
+1 Die Begriffsdefinitionen der geltenden SIA-Empfehlung 380/1 gelten
 sinngemäss, soweit sie in diesem Reglement vorkommen.
 2 In diesem Reglement bedeuten:
+
 a) Baute / Gebäude: Im Erdboden eingelassene oder darauf stehende,
 künstlich geschaffene, auf Dauer angelegte bauliche Einrichtung, die
 einen Raum zum Schutz von Menschen und Sachen gegen äussere,
@@ -86,7 +86,7 @@ Stand der Technik (Art. 11 Energiegesetz)
 1 Die in diesem Reglement vorgeschriebenen Massnahmen sind nach dem
 
 Stand der Technik zu planen und auszuführen.
-Ohne ausdrückliche anders lautende Vorschrift gelten als Stand der
+2 Ohne ausdrückliche anders lautende Vorschrift gelten als Stand der
 Technik die Anforderungen und Rechenmethoden der geltenden Normen
 und Empfehlungen der Fachorganisationen, der Konferenz Kantonaler
 Energiedirektoren (EnDK) und der Konferenz der kantonalen
@@ -96,8 +96,6 @@ dafür, dass diese Liste leicht eingesehen werden kann.
 4 Werden
 die geltenden Normen und Empfehlungen von den
 Fachorganisationen, der EnDK oder der EnFK revidiert oder angepasst, so
-2
-
 2
 
 Energiereglement
@@ -127,8 +125,6 @@ Art. 5a
 
 Anforderungen an den sommerlichen Wärmeschutz
 
-1
-
 Der sommerliche Wärmeschutz von Gebäuden muss nachgewiesen
 werden.
 2 Bei gekühlten Räumen oder bei Räumen, bei denen eine Kühlung
@@ -137,6 +133,8 @@ die Steuerung und die Windfestigkeit des Sonnenschutzes nach dem Stand
 der Technik eingehalten werden.
 3 Bei den übrigen Räumen müssen die Anforderungen an den g-Wert des
 Sonnenschutzes nach dem Stand der Technik eingehalten werden.
+1
+
 Art. 6
 
 Gewerbliche und landwirtschaftliche Gewächshäuser und
@@ -152,23 +150,24 @@ Anforderungen gemäss Empfehlung «Gewächshäuser» der EnFK.
 
 Energiereglement
 
-Art. 7
-
 770.11
 
+Art. 7
 Kühl- und Tiefkühlräume
-
 1 Bei Kühl- und Tiefkühlräumen, die auf weniger als 8 Grad Celsius gekühlt
-
 werden, darf der mittlere Wärmezufluss durch die umschliessenden
 Bauteile 5 W/m2 nicht überschreiten.
 2 Für die entsprechende Berechnung ist von der Auslegungstemperatur des
 Kühlraums einerseits und den folgenden Umgebungstemperaturen
 andererseits auszugehen:
 a) in beheizten Räumen:
+
 je nach Raumnutzung
+
 b) gegen Aussenklima:
+
 20 Grad Celsius
+
 c) gegen Erdreich oder unbeheizte Räume:
 10 Grad Celsius
 3 Für Kühl- und Tiefkühlräume mit weniger als 30 m3 Nutzvolumen sind
@@ -181,8 +180,6 @@ Art. 8
 
 Umbauten und Umnutzungen
 
-1
-
 Bei Umbauten und Umnutzungen muss die Berechnung des
 Heizenergiebedarfs alle Räume mit Bauteilen umfassen, die vom Umbau
 oder von der Umnutzung betroffen werden. Die vom Umbau oder von der
@@ -193,10 +190,15 @@ geforderten Grenzwert nicht überschreiten.
 2 Bei Umbauten und Umnutzungen gelten die Einzelanforderungen für alle
 vom Umbau oder von der Umnutzung betroffenen Bauteile. Für neue
 Bauteile gelten die Einzelanforderungen für Neubauten.
+1
+
 Art. 9
+
 Befreiung und Erleichterungen
-1 Die Anforderungen an die Wärmedämmung der Gebäudehülle müssen
+Anforderungen an die Wärmedämmung der Gebäudehülle müssen
 nicht erfüllen:
+1 Die
+
 a) Bauten, die auf weniger als 10 Grad Celsius aktiv beheizt werden;
 b) Bauten, deren Baubewilligung auf maximal drei Jahre befristet ist
 (provisorische Bauten);
@@ -224,9 +226,7 @@ Art. 9b
 
 Berechnungsmethode
 
-1 Der
-
-zulässige Wärmebedarf für Neubauten wird aus den Grenzwerten
+Der zulässige Wärmebedarf für Neubauten wird aus den Grenzwerten
 gemäss Standardnutzung nach SIA Norm 380/1 für den Heizwärmebedarf
 und für den Wärmebedarf für Warmwasser berechnet.
 2 Bei Bauten mit mechanischen Lüftungsanlagen kann bei der Berechnung
@@ -240,11 +240,12 @@ Der
 gesamte
 Aussenluftvolumenstrom muss mindestens dem Wert der Standardnutzung
 gemäss SIA Norm 380/1 entsprechen.
+1
+
 3 Elektrizität wird mit dem Faktor 2 gewichtet.
+
 Art. 9c
-
 Standardlösungen
-
 Die Anforderung gemäss Artikel 9a gilt als erbracht, wenn eine der
 folgenden Standardlösungen fachgerecht ausgeführt wird:
 a) Verbesserte Wärmedämmung:
@@ -253,7 +254,10 @@ Fenster ≤ 1,0 W/m2K;
 b) Verbesserte Wärmedämmung, Komfortlüftung:
 – U-Wert opake Bauteile gegen aussen ≤ 0,15 W/m2K und U-Wert
 Fenster ≤ 1,0 W/m2K;
-– Komfortlüftung mit Zuluft, Abluft und Wärmerückgewinnung;
+–
+
+Komfortlüftung mit Zuluft, Abluft und Wärmerückgewinnung;
+
 c) Verbesserte Wärmedämmung, Solaranlage:
 – U-Wert opake Bauteile gegen aussen ≤ 0,15 W/m2K und U-Wert
 Fenster ≤ 1,0 W/m2K;
@@ -267,10 +271,14 @@ Energiereglement
 770.11
 
 d) Holzfeuerung, Solaranlage:
-– Holzfeuerung für Heizung;
-– Sonnenkollektoren für Wassererwärmung mindestens 2 % der
+–
+–
+
+Holzfeuerung für Heizung;
+Sonnenkollektoren für Wassererwärmung mindestens 2 % der
 Energiebezugsfläche (als Mass der Sonnenkollektorfläche gilt die
 Fläche von verglasten, selektiv beschichteten Absorbern);
+
 e) Automatische Holzfeuerung:
 – Automatische Holzfeuerung für Heizung und Wassererwärmung
 ganzjährig (z.B. Pelletheizung);
@@ -289,10 +297,14 @@ Gebäude (Heizung und Wassererwärmung) ohne zusätzliche
 elektrische Nachwärmung gedeckt werden kann; maximale
 Vorlauftemperatur von 35 °C für die Heizung;
 h) Komfortlüftung und Solaranlage:
-– Komfortlüftung mit Zuluft, Abluft und Wärmerückgewinnung;
-– Sonnenkollektoren für Heizung und Wassererwärmung mindestens
+–
+–
+
+Komfortlüftung mit Zuluft, Abluft und Wärmerückgewinnung;
+Sonnenkollektoren für Heizung und Wassererwärmung mindestens
 5 % der Energiebezugsfläche (als Mass der Sonnenkollektorfläche
 gilt die Fläche von verglasten, selektiv beschichteten Absorbern);
+
 i) Solaranlage:
 – Sonnenkollektoren für Heizung und Wassererwärmung mindestens
 7 % der Energiebezugsfläche (als Mass der Sonnenkollektorfläche
@@ -314,12 +326,10 @@ Heizung und Warmwasser.
 
 Energiereglement
 
-Art. 9d
-
 770.11
 
+Art. 9d
 Befreiung und Ausnahmen
-
 Von den Anforderungen gemäss vorhergehendem Artikel befreit sind
 Erweiterungen von bestehenden Bauten, wenn die neu geschaffene
 Energiebezugsfläche weniger als 50 m2 oder weniger als 20 % der
@@ -330,8 +340,6 @@ Haustechnik
 Art. 10
 
 Dimensionierung
-
-1
 
 Die Wärmeerzeugerleistung muss dem Wärmebedarf des Gebäudes
 entsprechen.
@@ -350,6 +358,8 @@ ihre
 Absicherungstemperatur weniger als 110 °C beträgt. Die gleiche
 Anforderung gilt beim Ersatz einer Wärmeerzeugungsanlage, soweit es
 technisch machbar und der Aufwand verhältnismässig ist.
+1
+
 Art. 11
 Wassererwärmer und Wärmespeicher
 1 Wassererwärmer sowie Warmwasser- und Wärmespeicher, für die nach
@@ -360,9 +370,12 @@ einhalten.
 Celsius auszulegen. Ausgenommen sind Wassererwärmer, deren
 Temperatur aus betrieblichen oder hygienischen Gründen höher sein muss.
 3
-Der Neueinbau
-einer direkt-elektrischen
-Erwärmung des
+Der
+Neueinbau
+einer
+direkt-elektrischen
+Erwärmung
+des
 Brauchwarmwassers ist in Wohnbauten nur erlaubt, wenn:
 a) das Brauchwarmwasser während der Heizperiode mit dem
 Wärmeerzeuger für die Raumheizung erwärmt oder vorgewärmt wird,
@@ -377,12 +390,8 @@ Energiereglement
 b) das Brauchwarmwasser primär mit erneuerbarer Energie oder nicht
 anders nutzbarer Abwärme erwärmt wird.
 Art. 12
-
 Wärmeverteilung und -abgabe
-
-1 Die
-
-Vorlauftemperaturen für neue oder ersetzte Wärmeabgabesysteme
+1 Die Vorlauftemperaturen für neue oder ersetzte Wärmeabgabesysteme
 dürfen höchstens 50 °C, bei Fussbodenheizungen höchstens 35 °C betragen,
 wenn die Aussentemperatur die Auslegetemperatur erreicht. Ausgenommen
 sind Hallenheizungen mittels Bandstrahler sowie Heizungssysteme für
@@ -411,8 +420,11 @@ Zirkulationssystemen
 oder
 Warmwasserleitungen mit Begleitheizungen in beheizten Räumen;
 d) Warmwasserleitungen vom Speicher bis zum Verteiler (inkl. Verteiler).
-2 In besonderen Fällen können die Dämmstärken reduziert werden, und
+besonderen Fällen können die Dämmstärken reduziert werden, und
 zwar insbesondere:
+
+2 In
+
 a) bei Kreuzungen, Wand- und Deckendurchbrüchen;
 b) bei maximalen Vorlauftemperaturen von 30 Grad Celsius;
 c) bei Armaturen und Pumpen.
@@ -423,10 +435,9 @@ dürfen, sind in Anhang 3 aufgeführt.
 
 8
 
-Energiereglement
-
 770.11
 
+Energiereglement
 5 Beim
 
 Ersatz eines Heizkessels oder eines Wassererwärmers sind frei
@@ -462,22 +473,32 @@ Abluftanlagen im gleichen Gebäude als eine Anlage.
 Nettofläche, 2 m/s und im massgebenden Strang der Kanäle folgende Werte
 nicht überschreiten:
 bis
+
 1 000 m3/h:
+
 3 m/s
+
 bis
+
 2 000 m3/h:
+
 4 m/s
-3
+
 bis
-4 000 m /h:
+
+4 000 m3/h:
+
 5 m/s
-3
+
 bis
-10 000 m /h:
+
+10 000 m3/h:
+
 6 m/s
-3
+
+10 000 m3/h:
+
 über
-10 000 m /h:
 7 m/s
 4 Grössere Luftgeschwindigkeiten sind zulässig, wenn mit einer
 fachgerechten Energieverbrauchsrechnung nachgewiesen wird, dass kein
@@ -524,8 +545,11 @@ Befeuchtung nach dem Stand der Technik ausgelegt und betrieben werden.
 4. KAPITEL
 Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
 Art. 17
+
 Ausrüstungspflicht
+
 1 Neue Bauten und Gebäudegruppen mit zentraler Wärmeversorgung für
+
 fünf oder mehr Nutzeinheiten sind mit den nötigen Geräten zur Erfassung
 des individuellen Wärmeverbrauchs für Heizung und Warmwasser
 auszurüsten.
@@ -535,8 +559,6 @@ auszurüsten.
 Energiereglement
 
 770.11
-
-2
 
 Bei Flächenheizungen ist für den beheizten Bauteil zwischen der
 Wärmeabgabe
@@ -551,12 +573,10 @@ Wärmeversorgung für fünf oder mehr Nutzeinheiten und zur Erfassung des
 Wärmeverbrauchs für Heizung in bestehenden Gebäudegruppen mit
 zentraler Wärmeversorgung, wenn an einem oder mehreren Gebäuden die
 Gebäudehülle zu über 75 % saniert wird.
+2
+
 Art. 18
-
 Abrechnung
-
-1
-
 In Bauten und Gebäudegruppen, für welche eine Ausrüstungspflicht
 besteht, sind die Kosten für Heizenergie und Warmwasser zum
 überwiegenden Teil anhand des gemessenen Verbrauchs der einzelnen
@@ -565,6 +585,8 @@ Nutzeinheiten abzurechnen.
 werden, die vom Eidgenössischen Amt für Messwesen zugelassen sind.
 3 Die im Abrechnungsmodell des Bundesamts für Energie formulierten
 Grundsätze sind einzuhalten.
+1
+
 Art. 19
 
 Befreiung
@@ -604,7 +626,7 @@ sowie die wesentliche Änderung der technischen Einrichtungen zu deren
 Beheizung ist nur zulässig, wenn sie ausschliesslich mit erneuerbarer
 Energien oder mit nicht anders nutzbarer Abwärme betrieben werden.
 2 Als Freiluftbäder gelten Wasserbecken mit einem Inhalt von mehr als
-8 m3 .
+8 m3.
 3 Wärmepumpen dürfen für die Beheizung von Freiluftbädern eingesetzt
 werden, wenn eine Abdeckung der Wasserfläche gegen Wärmeverluste
 vorhanden ist.
@@ -614,8 +636,9 @@ Art. 22
 
 Grundsätze
 
-1 Staats- und gemeindeeigene Gebäude sind optimal mit Heizungen und
+1 Staats- und gemeindeeigene Gebäude sind optimal
 
+mit Heizungen und
 Warmwasseraufbereitungsanlagen auszustatten, die erneuerbare Energien
 oder Abwärme nutzen, sofern dies technisch und betrieblich machbar und
 wirtschaftlich tragbar ist.
@@ -633,6 +656,7 @@ Minergie des Vereins Minergie entsprechen.
 2 Unter Absatz 1 fallen Gebäude, für die das Baugesuch nach dem 1. Januar
 2002 eingereicht wurde.
 3 Ausnahmen können gewährt werden für:
+
 a) geschützte Bauten;
 12
 
@@ -694,6 +718,7 @@ Subventionsberechtigte Objekte
 
 durch die Bestimmungen des Kapitels 2a vorgeschrieben sind, geben
 Anspruch auf Finanzhilfen des Kantons:
+
 13
 
 770.11
@@ -736,10 +761,13 @@ anderen Brennstoffen
 
 Die Grenzwerte beziehen sich auf einen Sauerstoffgehalt im Abgas von 5 %
 (% vol.).
-2
+
 Die Gemeinden haben nur Anspruch auf Finanzhilfen für
 Gebäuderenovationen, Holzheizungen mit einer Nennleistung über 70 kW
 und thermische Solaranlagen.
+
+2
+
 3…
 4…
 
@@ -747,6 +775,7 @@ Art. 28
 
 Bedingungen
 a) Holzheizungen
+
 Beiträge an Holzheizungen können gewährt werden, wenn:
 a) die Anlage eine mit fossilen Energieträgern betriebene Heizung oder
 eine elektrische Heizung vollständig ersetzt und mit dem
@@ -869,18 +898,12 @@ als ein einziges beitragsberechtigtes Minergie-P-Haus.
 
 Energiereglement
 
-Art. 31a
-
 770.11
 
-g) Wärmenetze zur Nutzung von Abwärme
-
+Art. 31a g) Wärmenetze zur Nutzung von Abwärme
 Beiträge an Wärmenetze können gewährt werden, wenn diese Abwärme als
 Energiequelle nutzen.
-Art. 31b
-
-h) Wärmekraftkopplung
-
+Art. 31b h) Wärmekraftkopplung
 Beiträge an eine Wärmekraftkopplung können gewährt werden, wenn die
 Dimensionierung und der Betrieb der Anlage vorrangig auf eine optimale
 Nutzung der produzierten Wärme ausgerichtet sind. Ausserdem darf die
@@ -900,9 +923,7 @@ Finanzhilfe anhand der während einer Heizsaison produzierten Nutzenergie
 berechnet und beträgt 70 Franken pro Megawattstunde (MWh), höchstens
 aber 250 000 Franken.
 Art. 33
-
 b) Thermische Solaranlagen
-
 Finanzhilfen für thermische Solaranlagen werden nach folgenden
 Grundsätzen festgelegt:
 a) für verglaste Flachkollektoren und für Röhrenkollektoren mit einer
@@ -986,25 +1007,23 @@ Für die Installation eines Wärmenetzes zur Nutzung von Abwärme wird die
 Finanzhilfe anhand der während einer Heizsaison produzierten Nutzenergie
 berechnet und beträgt 100 Franken pro Megawattstunde (MWh), höchstens
 aber 250 000 Franken.
-Art. 35b
-
-h) Wärmekraftkopplung
-
+Art. 35b h) Wärmekraftkopplung
 Für eine neue Wärmekraftkopplung wird die Finanzhilfe anhand der
 während einem Regeljahr produzierten elektrischen Energie berechnet und
 beträgt 100 Franken pro Megawattstunde (MWh), höchstens aber 250 000
 Franken für eine Produktionsstätte. Die Massnahme gilt bis am 31.
 Dezember 2015.
-Art. 35c
-
-Energiestadt-Label für Gemeinden
-
+Art. 35c Energiestadt-Label für Gemeinden
 Für die Studien in Verbindung mit den Verfahrensschritten zur Erlangung
 des Energiestadt-Labels legt die Volkswirtschaftsdirektion in einer
 Weisung die Hilfen fest, die den Gemeinden gewährt werden. Die
 Massnahme gilt bis am 31. Dezember 2015.
-Art. 35d Besondere Vorhaben
+Art. 35d
+
+Besondere Vorhaben
+
 1 Bei Vorhaben, die für die Umsetzung der energiepolitischen Ziele des
+
 Kantons von besonderem Interesse sind, ist die Volkswirtschaftsdirektion
 befugt, über die Gewährung von Finanzhilfen bis zu 100 000 Franken zu
 entscheiden.
@@ -1026,41 +1045,36 @@ Arbeiten mindestens kurz vor dem Abschluss stehen, nicht erbracht wurde.
 
 Energiereglement
 
-Art. 38
-
 770.11
 
+Art. 38
 Auszahlung der Beiträge
-
-1
-
-Finanzhilfen werden erst ausbezahlt, wenn das Amt die detaillierte
+1 Finanzhilfen werden erst ausbezahlt, wenn das Amt die detaillierte
 Abrechnung erhalten und kontrolliert hat; bei Holzheizungen muss
 zusätzlich die Bestätigung des Amtes für Umwelt über die Einhaltung der
 Luftreinhalteverordnung mitgeliefert werden.
 2…
 3 Die Zahlungen werden im Rahmen der dem Staatshaushalt zur Verfügung
+
 stehenden Mittel ausgeführt.
+
 Art. 39
-
 Pflichten der Beitragsempfänger
-
 Die Beitragsempfänger sind während fünf Jahren nach Inbetriebnahme der
 Anlagen verpflichtet, auf Verlangen des Amts Betriebsbilanzen für diese
 Anlagen vorzulegen.
 8. KAPITEL
 Vollzugsbestimmungen
 Art. 40
+
 Auskunftspflicht
+
 Die von diesem Reglement betroffenen Personen liefern dem Amt oder
 dessen Vertretern die nötigen Auskünfte und Unterlagen und gewährleisten
 während der normalen Arbeitszeiten den Zutritt zu ihren Anlagen.
 Art. 41
-
 Gebühr (Art. 28 Abs.2 Energiegesetz)
-
 1 Im Rahmen der Vollzugskontrolle dieses Reglements erhebt das Amt bei
-
 Vorliegen von Mängeln eine Gebühr zwischen 80 und 500 Franken.
 2 Das Amt legt die Gebühren aufgrund des Umfangs und des
 Schwierigkeitsgrads der Dossiers sowie der zur Prüfung der Dossiers
@@ -1068,7 +1082,9 @@ benötigten Zeit fest.
 9. KAPITEL
 Schlussbestimmungen
 Art. 42
+
 Aufhebung bisherigen Rechts
+
 Es werden aufgehoben:
 a) der Beschluss vom 3. November 1999 über die Verwendung der
 Globalbeiträge des Bundes für Förderungsmassnahmen im
@@ -1105,8 +1121,8 @@ Inkrafttreten und Veröffentlichung
 
 Reglement wird rückwirkend auf den 1. März 2001 in Kraft
 gesetzt.
-2 Es
-wird im Amtsblatt veröffentlicht und in die Amtliche
+2
+Es wird im Amtsblatt veröffentlicht und in die Amtliche
 Gesetzessammlung aufgenommen.
 ———————
 
@@ -1119,10 +1135,10 @@ Dämmstärke
 
 Dämmstärke
 
-bei   0,03 W/mK bis  
+bei λ > 0,03 W/mK bis λ ≤
 0,05 W/mK
 
-bei   0,03 W/mK
+bei λ ≤ 0,03 W/mK
 
 bis 400 Liter
 
@@ -1154,19 +1170,20 @@ Anhang 2
 (Art. 12 Abs. 2)
 Minimale Dämmstärken bei Verteilleitungen der Heizung sowie bei
 Warmwasserleitungen
+Rohrnennweite
+
 Dämmstärke
 
 Dämmstärke
 
 [DN]
 
-Rohrnennweite
 [Zoll]
 
-bei   0,03 W/mK bis  
+bei λ > 0,03 W/mK bis λ ≤
 0,05 W/mK
 
-bei   0,03 W/mK
+bei λ ≤ 0,03 W/mK
 
 10 – 15
 
@@ -1254,9 +1271,7 @@ Zoll
 
 1''
 
-1¼''
-
-1½''
+1¼'' 1½''
 
 2''
 
@@ -1297,7 +1312,8 @@ Lüftungs- und Klimaanlagen
 Temperaturdifferenz in K im
 Auslegungsfall
 Dämmstärke in mm bei
-  0,03 W/mK bis   0,05 W/mK
+
+λ > 0,03 W/mK bis λ ≤ 0,05 W/mK
 
 5K
 
