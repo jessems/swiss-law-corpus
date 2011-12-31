@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.165"
 title: "Taxordnung über Leistungen und Gebühren des Kantonsspitals Winterthur"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/132329/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/132330/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23576"
 format: "pdf"
 ---
@@ -27,21 +27,21 @@ A. Allgemeine Bestimmungen
 § 1. 1 Das Kantonsspital Winterthur (KSW) erhebt für seine Leis- Gebührenerhebung
 tungen Gebühren nach dieser Taxordnung. Vorbehalten bleiben:
 a. Regelungen im Bereich der obligatorischen Sozialversicherungsgesetzgebung des Bundes,
-b. Vereinbarungen zwischen dem KSW und Versicherern, Amtsstellen
-oder anderen Taxgaranten,
+b. Vereinbarungen zwischen dem KSW und Versicherern, Amtsstellen oder anderen Taxgaranten,
 c. Vereinbarungen gemäss § 4 Abs. 2 KSWG5 und/oder § 8 Ziff. 8
 KSWG5.
 2 Die Gebührenordnung für die Verwaltungsbehörden3 kommt
 ergänzend zur Anwendung.
 3 Für alle weiteren, nicht in dieser Taxordnung aufgeführten Gebühren für weitere Leistungen ist der Spitalrat auf Antrag der Spitaldirektion zuständig.
-§ 2. 1 Patientinnen und Patienten im Sinne dieser Taxordnung Patientinnen
-sind Personen, die im KSW behandelt werden. Ihnen gleichgestellt und Patienten
-sind Personen, die sich aufgrund einer fürsorgerischen Freiheitsentziehung im KSW aufhalten oder im Rahmen eines Massnahmenvollzugs
-gemäss StGB7 behandelt werden.
+§ 2. 1 Patientinnen und Patienten im Sinne dieser Taxordnung sind Patientinnen
+Personen, die im KSW behandelt werden. Ihnen gleichgestellt sind Per- und Patienten
+sonen, die sich aufgrund einer fürsorgerischen Freiheitsentziehung im
+KSW aufhalten oder im Rahmen eines Massnahmenvollzugs gemäss
+StGB8 behandelt werden.
 2 Als Behandlung gelten alle medizinischen, pflegerischen und
 betreuerischen Massnahmen zur Untersuchung und Therapie.
 
-1. 10. 08 - 62
+1. 7. 12 - 77
 
 1
 
@@ -51,15 +51,15 @@ Taxordnung KSW
 
 Patientengruppen
 
-§ 3. 1 Die Patientinnen und Patienten werden nach ihrem Wohnsitz wie folgt unterschieden:
+§ 3.11 1 Die Patientinnen und Patienten können nach ihrem Wohnsitz wie folgt unterschieden werden:
 a. Zürcherische Patientinnen und Patienten sind Personen, die zivilrechtlichen Wohnsitz im Kanton haben oder die wirtschaftliche
 Hilfe gemäss dem Sozialhilfegesetz beanspruchen können.
 b. Schweizerische Patientinnen und Patienten sind Personen mit zivilrechtlichem Wohnsitz in anderen Kantonen. Diesen gleichgestellt
-sind Personen im Geltungsbereich von Art. 95 a KVG8. Die Gleichstellung erfolgt nur für die in der genannten Bestimmung vorgesehenen Leistungen und nur so weit, als sie im Anwendungsbereich
+sind Personen im Geltungsbereich von Art. 95 a KVG9. Die Gleichstellung erfolgt nur für die in der genannten Bestimmung vorgesehenen Leistungen und nur so weit, als sie im Anwendungsbereich
 dieser Taxordnung liegen.
 c. Ausländische Patientinnen und Patienten sind Personen mit zivilrechtlichem Wohnsitz im Ausland, die nicht unter lit. b Satz 2
 fallen.
-2 Massgebend ist der Wohnsitz zu Beginn der ambulanten Behandlung oder des Aufenthaltes im Spital.
+2 Massgebend ist der Wohnsitz zu Beginn der ambulanten Behandlung oder des stationären Aufenthaltes im Spital.
 
 Vollkosten
 
@@ -95,28 +95,25 @@ Taxordnung KSW
 2 Das KSW kann Zusatzleistungen anbieten, die über die Standards von Abs. 1 hinausgehen oder für die keine Standards bestehen
 (ambulant Privat).
 
-§ 7. 1 In der allgemeinen Abteilung erbringt das KSW Basisleis- Stationäre
-tungen nach den Standards der obligatorischen Krankenpflegeversiche- Behandlung
-a. Allgemeine
-rung.
-Abteilung
+§ 7. 1 In der allgemeinen Behandlung erbringt das KSW Basis- Stationäre
+leistungen nach den Standards der obligatorischen Krankenpflegever- Behandlung
+a. Allgemein
+sicherung.11
 2 Es bestimmt die zur Verfügung gestellte Infrastruktur sowie
 Zeitpunkt und Ablauf der Behandlung im Rahmen der Vorschriften
 der Gesundheits- und Patientengesetzgebung. Die Patientinnen und
 Patienten haben insbesondere keinen Anspruch auf Arzt- und Zimmerwahl.
-§ 8. 1 In den halbprivaten und privaten Abteilungen bietet das b. Halbprivate
-KSW den Patientinnen und Patienten Zusatzleistungen an wie bei und private
-Unterkunft und Verpflegung, der Behandlung oder im administrativen Abteilung
+§ 8.11 1 Für die halbprivate und private Behandlung bietet das b. Halbprivat
+KSW den Patientinnen und Patienten Zusatzleistungen an wie bei und privat
+Unterkunft und Verpflegung, der Behandlung oder im administrativen
 Bereich.
-2 Patientinnen und Patienten der halbprivaten Abteilung haben in
-der Regel Anspruch auf:
+2 Patientinnen und Patienten mit einer halbprivaten Behandlung
+haben in der Regel Anspruch auf
 a. Unterbringung in einem Zweierzimmer,
 b. Behandlung durch die Leitende Ärztin oder den Leitenden Arzt
-oder eine andere Fachärztin oder einen anderen Facharzt mit
-entsprechender Berechtigung; sie haben keinen Anspruch auf
-Behandlung durch die Chefärztin oder den Chefarzt.
-3 Patientinnen und Patienten der Privatabteilung haben in der
-Regel Anspruch auf:
+oder eine andere Fachärztin oder einen anderen Facharzt mit entsprechender Berechtigung; sie haben keinen Anspruch auf Behandlung durch die Chefärztin oder den Chefarzt.
+3 Patientinnen und Patienten mit einer privaten Behandlung haben
+in der Regel Anspruch auf
 a. Unterbringung in einem Einerzimmer,
 b. Behandlung durch die Chefärztin oder den Chefarzt oder eine
 Stellvertretung mit entsprechender Berechtigung.
@@ -132,7 +129,7 @@ a. Ambulant
 a. TARMED, für die darin definierten Leistungen,
 Basis
 
-1. 10. 08 - 62
+1. 7. 12 - 77
 
 3
 
@@ -146,15 +143,16 @@ Mittel und Gegenstände.
 2 Von diesen Regelwerken nicht erfasste Leistungen werden wie
 jene Leistungen verrechnet, denen sie nach Anforderungen und Aufwand am nächsten kommen.
 3 Es kommen die im Bereich der Unfall-, Invaliden- und Militärversicherung geltenden Taxpunkte und Taxpunktwerte zur Anwendung.
-4 Für Behandlungen von schweizerischen und ausländischen Patientinnen und Patienten gemäss § 3 Abs. 1 lit. b und c können auf den
-Taxen Zuschläge nach marktwirtschaftlichen Grundsätzen, jedoch
-höchstens 20% erhoben werden.
+4 Für Behandlungen von schweizerischen und ausländischen Patientinnen und Patienten gemäss § 3 Abs. 1 lit. b und c können auf den Taxen
+Zuschläge nach marktwirtschaftlichen Grundsätzen, jedoch höchstens
+20% erhoben werden.
 b. Ambulant
 Privat
 
 § 11. 1 Für Zusatzleistungen nach § 6 Abs. 2 erhebt das KSW
 Zusatztaxen.
-2 Die Zusatztaxen werden nach marktwirtschaftlichen Grundsätzen festgelegt. Sie können nach Patientengruppen gemäss § 3 abgestuft werden.
+2 Die Zusatztaxen werden nach marktwirtschaftlichen Grundsätzen festgelegt. Sie können nach Patientengruppen gemäss § 3 abgestuft
+werden.
 3 Die Rechnungsstellung für die Beanspruchung einer honorarberechtigten Ärztin oder eines honorarberechtigten Arztes richtet sich
 nach § 16.
 
@@ -167,29 +165,23 @@ a. Grundsatz
 gemäss § 3 abgestuft werden.
 3 Die Kosten für Behandlungen auf einer Intensivpflegestation, für
 Implantate, für Medikamente sowie für weitere besondere diagnostische, pflegerische oder therapeutische Leistungen können getrennt
-in Rechnung gestellt werden, soweit sie nicht in den Pauschalen
-enthalten sind.
-4 Bei Behandlungen, deren Kosten wesentlich von den durchschnittlichen Fallkosten abweichen, können ganz oder teilweise Einzelleistungen nach den Regeln und Grundsätzen von §§ 10 und 11
-verrechnet oder Spezialpauschalen festgelegt werden.
+in Rechnung gestellt werden, soweit sie nicht in den Pauschalen enthalten sind.
+4 Bei Behandlungen, deren Kosten wesentlich von den durchschnittlichen Fallkosten abweichen, können ganz oder teilweise Einzelleistungen nach den Regeln und Grundsätzen von §§ 10 und 11 verrechnet
+oder Spezialpauschalen festgelegt werden.
 
-b. Grundtaxe
+b. Pauschale
 
-§ 13. 1 Bei der stationären Behandlung erhebt das KSW eine
-Grundtaxe.
-
+§ 13.11 1 Bei der stationären Behandlung erhebt das KSW eine
+Pauschale.
+2 Bei zürcherischen Patientinnen und Patienten deckt die Pauschale
+die Vollkosten im Sinne von § 4.
 4
 
 Taxordnung KSW
 
 813.165
 
-2 Bei zürcherischen Patientinnen und Patienten deckt die Grundtaxe die Vollkosten im Sinne von § 4 ohne die Kosten für Lehre und
-Forschung.
-3 Bei Pflichtleistungen der obligatorischen Krankenpflegeversicherung wird zürcherischen Patientinnen und Patienten der halbprivaten
-und privaten Abteilung von der Grundtaxe ein Betrag abgezogen, der
-dem Anteil entspricht, den die öffentliche Hand gemäss Bundesrecht
-bei der stationären Spitalbehandlung in Halbprivat- und Privatabteilungen übernehmen muss.
-4 Für Behandlungen von schweizerischen und ausländischen Patientinnen und Patienten beträgt die Grundtaxe höchstens 200% der Vollkosten im Sinne von § 4.
+3 Für Behandlungen von schweizerischen und ausländischen Patientinnen und Patienten beträgt die Pauschale höchstens 200% der Vollkosten im Sinne von § 4.
 
 § 14. 1 Für Zusatzleistungen gemäss § 8 erhebt das KSW Zusatz- c. Zusatztaxen
 taxen.
@@ -200,20 +192,25 @@ nach § 16.
 § 15. Die Taxen für Leistungen gemäss § 9 werden vom KSW Taxen für weinach marktwirtschaftlichen Grundsätzen festgelegt. Sie können nach tere Leistungen
 Patientengruppen gemäss § 3 abgestuft werden.
 § 16. 1 Ambulante Privatpatientinnen und Privatpatienten sowie Ärztliche
-stationäre Patientinnen und Patienten der Halbprivat- und Privat- Zusatzhonorare
-abteilungen schulden für die Beanspruchung einer honorarberechtigten Ärztin oder eines honorarberechtigten Arztes ein Zusatzhonorar.
+stationäre halbprivat oder privat behandelte Patientinnen und Patien- Zusatzhonorare
+ten schulden für die Beanspruchung einer honorarberechtigten Ärztin
+oder eines honorarberechtigten Arztes ein Zusatzhonorar.11
 2 Das Zusatzhonorar wird nach den Bestimmungen des Privatrechts vereinbart oder festgelegt.
 3 Die Spitaldirektion erlässt eine Honorarordnung über die Zusatzhonorare.
 § 17. Für Sonderleistungen wie besondere Transporte oder Be- Sonderrichte und Gutachten für private Auftraggeber sowie für die Befrie- leistungen
 digung persönlicher Bedürfnisse erhebt das KSW Taxen nach marktwirtschaftlichen Grundsätzen.
-§ 18. 1 Das KSW kann für gesunde Neugeborene auf der Wöch- Besondere
-Patientennerinnenabteilung eine Taxe verlangen.
-gruppen
-2 Für Pflegepatientinnen und -patienten werden neben den Taxen
-für die Behandlung kostendeckende Taxen für Unterkunft, Verpflegung
-und Betreuung erhoben.
+§ 18.11 1 Für Pflegepatientinnen und -patienten werden neben den Besondere
+Taxen für die Behandlung kostendeckende Taxen für Unterkunft, Ver- Patientengruppen
+pflegung und Betreuung erhoben.
+2 Das KSW erhebt kostendeckende Taxen für Personen, die:
+a. von einer Behörde eingewiesen worden sind,
+b. sich regelmässig nur tagsüber oder während der Nacht im KSW
+aufhalten,
+c. sich während der Ferien der sie sonst betreuenden Personen im
+KSW aufhalten,
+d. Patientinnen oder Patienten begleiten.
 
-1. 10. 08 - 62
+1. 7. 12 - 77
 
 5
 
@@ -221,20 +218,12 @@ und Betreuung erhoben.
 
 Taxordnung KSW
 
-3
-
-Das KSW erhebt kostendeckende Taxen für Personen, die:
-a. von einer Behörde eingewiesen worden sind,
-b. sich regelmässig nur tagsüber oder während der Nacht im KSW
-aufhalten,
-c. sich während der Ferien der sie sonst betreuenden Personen im
-KSW aufhalten,
-d. Patientinnen oder Patienten begleiten.
 Ein- und
 Austrittstag
 
-§ 19. Das KSW stellt die Ein- und Austrittstage bei stationärer
-Behandlung zu vollen Ansätzen in Rechnung.
+§ 19.11 Das KSW stellt die Ein- und Austrittstage bei stationärer
+Behandlung nach der Verordnung vom 3. Juli 2002 über die Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser
+und Pflegeheime in der Krankenversicherung (VKL)10 zu vollen Ansätzen in Rechnung.
 
 Übertritt
 
@@ -247,10 +236,9 @@ soweit die Zusatzleistungen aus betrieblichen Gründen erst mit Verspätung zur 
 Verzug
 und Urlaub
 
-§ 21. 1 Tritt eine Patientin oder ein Patient die vereinbarte Behandlung nicht termingerecht an oder nimmt sie oder er während des
-Spitalaufenthalts Urlaub, so verrechnet das KSW die Taxen für die
-versicherte Kategorie für höchstens drei Tage.
-2 Bei Urlaub werden Aus- und Wiedereintrittstag zu vollen Ansätzen verrechnet.
+§ 21. 1 Tritt eine Patientin oder ein Patient die vereinbarte Behandlung nicht termingerecht an oder nimmt sie oder er während des Spitalaufenthalts Urlaub, so verrechnet das KSW die Taxen für die versicherte
+Kategorie für höchstens drei Tage.
+2 . . .12
 
 Taxermässigung
 
@@ -263,25 +251,27 @@ D. Aufnahme von Patientinnen und Patienten
 Grundsatz
 
 § 23. 1 Das KSW gewährt zürcherischen Patientinnen oder Patienten sowie Patientinnen und Patienten mit Wohnsitz in einem Kanton,
-dem gegenüber sich der Kanton Zürich vertraglich zur Versorgung
-seiner Bevölkerung verpflichtet hat, bei der Aufnahme den Vorrang.
-Vorbehalten bleibt die Aufnahmepflicht nach dem Gesundheitsgesetz4.
+dem gegenüber sich der Kanton Zürich oder das Kantonsspital Winterthur vertraglich zur Versorgung seiner Bevölkerung verpflichtet hat,
+bei der Aufnahme den Vorrang. Vorbehalten bleibt die Aufnahmepflicht nach dem Gesundheitsgesetz4.11
 2 Es nimmt andere Patientinnen oder Patienten auf, soweit es die
 räumlichen und personellen Verhältnisse gestatten.
 3 Das KSW behandelt ausländische Patientinnen oder Patienten in
 der Regel in der Privatabteilung oder in der Taxkategorie ambulant
 Privat.
+
+Aufnahmeformalitäten
+
+§ 24. 1 Vorgängig oder bei der Aufnahme legt die Patientin oder
+der Patient folgende Unterlagen vor:
+a. einen Personalausweis oder einen gleichwertigen Ausweis,
+b. die unterzeichnete Eintrittserklärung mit der Angabe, in welcher
+Leistungskategorie die Behandlung erfolgen soll,
 6
 
 Taxordnung KSW
 
 813.165
 
-§ 24. 1 Vorgängig oder bei der Aufnahme legt die Patientin oder Aufnahmeformalitäten
-der Patient folgende Unterlagen vor:
-a. einen Personalausweis oder einen gleichwertigen Ausweis,
-b. die unterzeichnete Eintrittserklärung mit der Angabe, in welcher
-Leistungskategorie die Behandlung erfolgen soll,
 c. das Zeugnis der einweisenden Ärztin oder des einweisenden Arztes, ausser in Notfällen,
 d. bei stationärer Behandlung eine vorbehaltlose Kostengutsprache
 eines Versicherers, einer Amtsstelle oder eines anderen vom KSW
@@ -311,24 +301,24 @@ a. der in rechtlich ungetrennter Ehe lebende Ehegatte,
 b. die Inhaber der elterlichen Sorge,
 c. die in registrierter oder eingetragener Partnerschaft lebenden Partnerinnen oder Partner,
 d. Taxgaranten und Auftraggeber für Leistungen, die in ihrem Auftrag erbracht worden sind.
-1. 10. 08 - 62
+§ 27. 1 Die Fälligkeit der Taxforderung und die Verzugszinse rich- Fälligkeit,
+Verrechnung
+ten sich nach § 29 a des Verwaltungsrechtspflegegesetzes2.
+und Verjährung
+2 Die Taxschuldnerin oder der Taxschuldner darf eine Forderung
+nicht mit der Taxforderung des KSW verrechnen.
+1. 7. 12 - 77
 
 7
 
 813.165
-Fälligkeit,
-Verrechnung
-und Verjährung
 
 Taxordnung KSW
 
-§ 27. 1 Die Fälligkeit der Taxforderung und die Verzugszinse richten sich nach § 29 a des Verwaltungsrechtspflegegesetzes2.
-2 Die Taxschuldnerin oder der Taxschuldner darf eine Forderung
-nicht mit der Taxforderung des KSW verrechnen.
 3 Die Taxforderung verjährt mit Ablauf von zehn Jahren ab dem
 Datum der Rechnungsstellung, jedenfalls aber mit dem Ablauf von
 zehn Jahren nach Abschluss der Behandlung.
-4 Die Bestimmungen des Obligationenrechts6 über Abtretung und
+4 Die Bestimmungen des Obligationenrechts7 über Abtretung und
 Schuldübernahme sind anwendbar.
 
 F. Verschiedene Bestimmungen
@@ -341,8 +331,8 @@ Taxordnung abgewichen wird.
 
 Vollzug
 
-§ 29. Die Spitaldirektion vollzieht diese Taxordnung. Sie bestimmt
-insbesondere die Einzelheiten bei der Berechnung der Taxen.
+§ 29.11 Die Einzelheiten werden in einer Vollzugsverordnung zu
+dieser Taxordnung6 geregelt.
 
 Rechtsmittel
 
@@ -359,9 +349,15 @@ LS 175.2.
 3 LS 682.
 4 LS 810.1.
 5 LS 813.16.
-6 SR 220.
-7 SR 311.0.
-8 SR 832.10.
+6 LS 813.165.1.
+7 SR 220.
+8 SR 311.0.
+9 SR 832.10.
+10 SR 832.104.
+11 Fassung gemäss B vom 1. Dezember 2011 (OS 67, 115; ABl 2012, 170). In Kraft
+seit 1. Januar 2012.
+12 Aufgehoben durch B vom 1. Dezember 2011 (OS 67, 115; ABl 2012, 170). In
+Kraft seit 1. Januar 2012.
 2
 
 8
