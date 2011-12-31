@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/98"
 title: "Ordonnance du 17 février 2010 sur l'organisation du Département fédéral des finances (Org DFF)"
 short: "Org DFF"
 lang: "fr"
-version: "2011-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20111101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20111101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du Département fédéral des finances
 (Org DFF)
-du 17 février 2010 (Etat le 1er novembre 2011)
+du 17 février 2010 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2, et 47, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -61,8 +61,7 @@ principes de la compétitivité, de l’équité, de l’universalité, de l’u
 
 c.
 
-politique de promotion de la place financière: contribuer à maintenir le
-renom et la compétitivité de la place financière suisse;
+politique de promotion de la place financière: contribuer à maintenir le renom et la compétitivité de la place financière suisse;
 
 RO 2010 635
 1
@@ -141,7 +140,7 @@ c.
 
 il encourage des solutions durables et simples du point de vue administratif;
 
-Organisation du Département fédéral des finances
+Organisation du DFF
 
 172.215.1
 
@@ -186,7 +185,7 @@ Section 1
 Secrétariat général
 Art. 5
 
-Fonctions et tâches principales
+…6
 
 Le Secrétariat général (SG) assume les fonctions définies à l’art. 42 LOGA et les
 tâches principales suivantes:
@@ -194,6 +193,7 @@ tâches principales suivantes:
 3
 4
 5
+6
 
 a.
 
@@ -212,6 +212,8 @@ il assure la collecte et la planification de l’information ainsi que la commun
 RS 956.1
 RS 170.32
 RS 172.021
+Abrogé par le ch. 3 de l’annexe à l’O du 9 déc. 2011 sur l’informatique dans
+l’administration fédérale, avec effet au 1er janv. 2012 (RO 2011 6093).
 
 3
 
@@ -219,24 +221,23 @@ RS 172.021
 
 Chancellerie fédérale et départements fédéraux
 
-d.6 il fournit des services logistiques et gère en accord avec les offices
+d.7 il fournit des services logistiques et gère en accord avec les offices
 l’utilisation des ressources du département;
-dbis.7il accompagne l’élaboration de la législation au niveau du département et
+dbis.8il accompagne l’élaboration de la législation au niveau du département et
 élabore les actes législatifs concernant la réglementation nationale des marchés financiers;
 e.
 
 il assure l’exécution des tâches visées à l’art. 3, le jugement des recours portant sur les questions de personnel au sein du DFF (art. 35 de la loi du
-24 mars 2000 sur le personnel de la Confédération8) ainsi que le conseil
-juridique général au niveau du département;
+24 mars 2000 sur le personnel de la Confédération9) ainsi que le conseil juridique général au niveau du département;
 
 f.
 
 il fournit aux unités administratives du DFF des prestations de soutien dans
 le domaine de la traduction;
 
-g.9 il fournit des prestations administratives au Secrétariat d’Etat aux questions
-financières internationales (SFI)10 et à l’Unité de stratégie informatique de la
-Confédération.
+g.10 il fournit des prestations administratives au Secrétariat d’Etat aux questions
+financières internationales (SFI) et à l’Unité de pilotage informatique de la
+Confédération (UPIC).
 Art. 611
 
 Section 2
@@ -253,11 +254,8 @@ il défend, en collaboration notamment avec le DFAE, le DFE (affaires économiqu
 les affaires financières, fiscales et monétaires internationales;
 
 b.13 il favorise la compétitivité internationale et l’intégrité de la place financière
-suisse, facilite l’accès aux marchés financiers internationaux, renforce la
-stabilité du secteur financier suisse et contribue à améliorer la compétitivité
-fiscale en tenant compte du contexte international.
+suisse, facilite l’accès aux marchés financiers internationaux, renforce la stabilité du secteur financier suisse et contribue à améliorer la compétitivité fiscale en tenant compte du contexte international.
 
-6
 7
 8
 9
@@ -273,16 +271,14 @@ Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1
 Introduite par le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er sept. 2011
 (RO 2011 3787).
 RS 172.220.1
-Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er sept. 2011
-(RO 2011 3787).
-Abréviation introduite par le ch. I de l’O du 17 août 2011, en vigueur depuis le
-1er sept. 2011 (RO 2011 3787).
+Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 9 déc. 2011 sur l’informatique dans
+l’administration fédérale, en vigueur depuis le 1er janv. 2012 (RO 2011 6093).
 Abrogé par le ch. I de l’O du 17 août 2011, avec effet au 1er sept. 2011 (RO 2011 3787).
 RO 2010 943
 Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er sept. 2011
 (RO 2011 3787).
 
-Organisation du Département fédéral des finances
+Organisation du DFF
 
 172.215.1
 
@@ -301,8 +297,7 @@ c.15 il élabore les actes législatifs concernant les affaires financières, le
 fiscales et les affaires monétaires internationales et ceux concernant l’assistance administrative en matière fiscale;
 d.
 
-il est responsable du suivi des affaires financières, fiscales et monétaires
-internationales et mène les négociations internationales dans ces domaines;
+il est responsable du suivi des affaires financières, fiscales et monétaires internationales et mène les négociations internationales dans ces domaines;
 
 e.
 
@@ -322,6 +317,15 @@ internationaux;
 h.17 il entretient les relations avec les associations professionnelles et les autorités étrangères dans son domaine de compétence;
 i.18 il informe sur les affaires financières, sur les affaires fiscales et sur les affaires monétaires internationales.
 
+Section 3
+
+Administration fédérale des finances
+
+Art. 8
+
+Objectifs et fonctions
+
+1 L’Administration fédérale des finances (AFF) poursuit les objectifs suivants:
 14
 15
 16
@@ -344,16 +348,6 @@ Introduite par le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er sept
 172.215.1
 
 Chancellerie fédérale et départements fédéraux
-
-Section 3
-
-Administration fédérale des finances
-
-Art. 8
-
-Objectifs et fonctions
-
-1 L’Administration fédérale des finances (AFF) poursuit les objectifs suivants:
 
 a.
 
@@ -386,9 +380,7 @@ ainsi à celle-ci de conserver une position privilégiée sur le marché des cap
 
 a.
 
-elle prépare des mesures d’économies et d’assainissement si elles sont
-nécessaires pour que les objectifs budgétaires puissent être tenus dans les
-délais prévus;
+elle prépare des mesures d’économies et d’assainissement si elles sont nécessaires pour que les objectifs budgétaires puissent être tenus dans les délais prévus;
 
 b.
 
@@ -415,19 +407,20 @@ ou de repousser des prétentions pécuniaires infondées;
 f.
 
 elle coordonne la gestion des risques et des assurances de la Confédération;
-Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er sept. 2011
-(RO 2011 3787).
-
-Organisation du Département fédéral des finances
 
 g.
-
-172.215.1
 
 elle entretient au nom de la Confédération des relations avec la BNS dans les
 domaines ne relevant pas de la compétence du SFI.
 
+Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er sept. 2011
+(RO 2011 3787).
+
+Organisation du DFF
+
 Art. 9
+
+172.215.1
 
 Dispositions particulières
 
@@ -502,6 +495,7 @@ humaines;
 
 c.22 il encourage au sein de l’administration fédérale l’égalité entre hommes et
 femmes;
+
 20
 21
 22
@@ -522,8 +516,7 @@ Chancellerie fédérale et départements fédéraux
 d.23 il encourage au sein de l’administration fédérale le plurilinguisme, la représentation équitable des communautés linguistiques et la compréhension entre
 ces communautés et assure la fonction de délégué au plurilinguisme de
 l’administration fédérale;
-e.24 il assure une formation et un perfectionnement du personnel adaptés aux
-besoins et axés sur la pratique, à l’exception de la formation spécialisée.
+e.24 il assure une formation et un perfectionnement du personnel adaptés aux besoins et axés sur la pratique, à l’exception de la formation spécialisée.
 2 Dans ce cadre, l’OFPER exerce en particulier les fonctions suivantes:
 
 a.
@@ -599,7 +592,7 @@ en vigueur depuis le 1er juillet 2010 (RO 2010 2653).
 Introduite par le ch. II 3 de l’annexe à l’O du 4 juin 2010 sur les langues,
 en vigueur depuis le 1er juillet 2010 (RO 2010 2653).
 
-Organisation du Département fédéral des finances
+Organisation du DFF
 
 Section 5
 
@@ -654,8 +647,7 @@ L’AFC assume les tâches particulières suivantes:
 a.
 
 elle soutient le SFI dans la négociation de traités internationaux concernant
-la fiscalité et applique ces traités; elle coordonne avec le SFI les contacts
-nécessaires;
+la fiscalité et applique ces traités; elle coordonne avec le SFI les contacts nécessaires;
 
 b.
 
@@ -665,8 +657,7 @@ le SFI et se conforme à ses directives;
 
 c.
 
-elle perçoit pour d’autres Etats les impôts à la source convenus dans des
-traités internationaux;
+elle perçoit pour d’autres Etats les impôts à la source convenus dans des traités internationaux;
 
 d.
 
@@ -701,8 +692,7 @@ elle procure à la Confédération une part substantielle des recettes dont cell
 b.
 
 elle gère la circulation des marchandises à la frontière à l’aide de procédures
-simples et d’un coût raisonnable, en respectant les normes internationales
-reconnues par la Suisse en matière de flux de marchandises;
+simples et d’un coût raisonnable, en respectant les normes internationales reconnues par la Suisse en matière de flux de marchandises;
 
 c.
 
@@ -757,7 +747,7 @@ elle représente, en concertation avec le SFI et le SECO et conformément à
 leurs directives, la Suisse au sein d’organisations et d’organes internationaux
 chargés de questions de technique douanière.
 
-Organisation du Département fédéral des finances
+Organisation du DFF
 
 172.215.1
 
@@ -771,8 +761,9 @@ En tant que prestataire interne du domaine de l’informatique et de la téléco
 les objectifs suivants:
 a.
 
-il fournit des prestations relevant de l’informatique et de la télécommunication pour soutenir les processus des bénéficiaires et assurer la sécurité
-requise au niveau des infrastructures et des données informatiques; ce faisant, il se conforme aux directives du Conseil de l’informatique de la Confédération (CI);
+il fournit des prestations relevant de l’informatique et de la télécommunication pour soutenir les processus des bénéficiaires et assurer la sécurité requise au niveau des infrastructures et des données informatiques; ce faisant, il
+se conforme aux directives du Conseil de l’informatique de la Confédération
+(CI);
 
 b.
 
@@ -801,8 +792,7 @@ il exploite des systèmes et des applications ainsi que les centres de compéten
 
 d.
 
-il assure l’exploitation de centres de calcul destinés à la prévention des
-catastrophes;
+il assure l’exploitation de centres de calcul destinés à la prévention des catastrophes;
 
 e.
 
@@ -824,8 +814,7 @@ l’informatique;
 
 i.
 
-il collabore avec des organisations actives dans la fourniture de services
-informatiques et représente la Confédération au sein de ces organisations.
+il collabore avec des organisations actives dans la fourniture de services informatiques et représente la Confédération au sein de ces organisations.
 
 11
 
@@ -885,8 +874,7 @@ il assure une gestion globale de l’immobilier;
 
 b.
 
-en tant que service central d’achat dans le domaine civil, il garantit notamment l’approvisionnement logistique de base en produits standards et en
-articles d’assortiment;
+en tant que service central d’achat dans le domaine civil, il garantit notamment l’approvisionnement logistique de base en produits standards et en articles d’assortiment;
 
 c.
 
@@ -899,7 +887,7 @@ il assure le conditionnement et l’édition de données de la Confédération.
 
 RS 172.010.21
 
-Organisation du Département fédéral des finances
+Organisation du DFF
 
 Art. 20
 
@@ -922,8 +910,7 @@ secrétariat;
 c.28 il dirige le Centre de compétence des marchés publics;
 d.
 
-il est l’autorité d’exécution de la Confédération conformément à l’ordonnance du 27 novembre 2000 sur les produits de construction29 et dirige le
-secrétariat de la commission des produits de construction.
+il est l’autorité d’exécution de la Confédération conformément à l’ordonnance du 27 novembre 2000 sur les produits de construction29 et dirige le secrétariat de la commission des produits de construction.
 
 2 Il peut également proposer ses prestations à des tiers aux conditions de la législa-
 
@@ -931,42 +918,48 @@ tion sur les finances de la Confédération.
 
 Section 930
 
-Unité de stratégie informatique de la Confédération
+Unité de pilotage informatique de la Confédération
 
 Art. 20a
-1 L’Unité de stratégie informatique de la Confédération (USIC) poursuit les objectifs
+1 L’UPIC est une unité administrative au sens de l’art. 7, al. 1, let. d, en relation avec
 
-suivants:
+l’art. 7, al. 2, OLOGA.
+2 Elle est dirigée par le délégué au pilotage informatique.
+3 Elle poursuit les buts suivants:
+
 a.
 
-créer les conditions permettant une utilisation appropriée, économique et
-sûre des technologies de l’information et de la communication au sein de
-l’administration fédérale;
+créer les conditions d’une utilisation efficace, adéquate, économique, axée
+sur l’utilisateur et sûre des technologies de l’information et de la communication au sein de l’administration fédérale;
 
 b.
 
-encourager l’utilisation des technologies de l’information et de la communication afin que les activités du gouvernement et de l’administration soient
-efficaces et proches des citoyens et des entreprises;
+encourager, grâce au recours aux technologies de l’information et de la
+communication par les gouvernements et les administrations publiques de
+toute la Suisse, une administration efficace, proche des citoyens et des milieux économiques;
 
 c.
 
-contribuer à garantir la sécurité de l’exploitation de structures d’information
-d’importance vitale en Suisse.
+favoriser l’exploitation sûre d’infrastructures informatiques importantes en
+Suisse.
 
-2 Dans ce cadre, l’USIC exerce en particulier les fonctions définies dans l’ordon-
+4 Dans la poursuite de ses objectifs, l’UPIC assume en particulier les tâches et les
 
-nance du 26 septembre 2003 sur l’informatique dans l’administration fédérale31.
+fonctions énumérées dans l’ordonnance du 9 décembre 2011 sur l’informatique dans
+l’administration fédérale31.
 
 28
 29
 30
+
 31
 
 Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er sept. 2011
 (RO 2011 3787).
 RS 933.01
-Introduite par le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er sept. 2011
-(RO 2011 3787).
+Introduite par le ch. I de l’O du 17 août 2011 (RO 2011 3787). Nouvelle teneur selon le
+ch. 3 de l’annexe à l’O du 9 déc. 2011 sur l’informatique dans l’administration fédérale,
+en vigueur depuis le 1er janv. 2012 (RO 2011 6093).
 RS 172.010.58
 
 13
@@ -1065,7 +1058,7 @@ Abrogée par le ch. II 1 de l’O du 31 août 2011, avec effet au 1er nov. 2011
 (RO 2011 4325).
 RS 956.1
 
-Organisation du Département fédéral des finances
+Organisation du DFF
 
 Section 3
 
@@ -1074,11 +1067,9 @@ Section 3
 Caisse fédérale de pensions PUBLICA
 
 Art. 24
-1 La
+1 La Caisse fédérale de pensions PUBLICA gère la prévoyance sociale des em-
 
-Caisse fédérale de pensions PUBLICA gère la prévoyance sociale des
-employeurs visés à l’art. 4 de la loi du 20 décembre 2006 relative à PUBLICA34;
-
+ployeurs visés à l’art. 4 de la loi du 20 décembre 2006 relative à PUBLICA34;
 2 Son rôle, ses tâches, ses compétences et son organisation sont régis par la loi
 
 relative à PUBLICA.
@@ -1099,8 +1090,7 @@ et indépendante conformément aux prescriptions légales.
 
 a.
 
-le Conseil fédéral, dans l’exercice de sa surveillance de l’administration
-fédérale;
+le Conseil fédéral, dans l’exercice de sa surveillance de l’administration fédérale;
 
 b.
 
@@ -1158,7 +1148,7 @@ La présente ordonnance entre en vigueur le 1er mars 2010.
 
 16
 
-Organisation du Département fédéral des finances
+Organisation du DFF
 
 172.215.1
 Annexe
