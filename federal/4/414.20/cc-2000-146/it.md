@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/146"
 title: "Legge federale dell' 8 ottobre 1999 sull'aiuto alle università e la cooperazione nel settore universitario (Legge sull'aiuto alle università, LAU)"
 short: "LAU"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/146/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-146-20080801-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/146/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-146-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ nel settore universitario
 414.20
 
 (Legge sull’aiuto alle università, LAU)
-dell’8 ottobre 1999 (Stato 1° agosto 2008)
+dell’8 ottobre 1999 (Stato 1° gennaio 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 63 e 64 della Costituzione federale1;
-visto il messaggio del Consiglio federale del 25 novembre 19982,
+visto l’articolo 63a capoversi 2 e 4 della Costituzione federale1;
+visto il messaggio del Consiglio federale del 25 novembre 19982,3
 decreta:
 
 Capitolo 1: Disposizioni generali
@@ -61,7 +61,7 @@ a.
 
 consentire agli studenti di intraprendere gli studi di loro scelta, fatte salve le
 condizioni di immatricolazione e le relative disposizioni della convenzione
-universitaria intercantonale del 20 febbraio 19973;
+universitaria intercantonale del 20 febbraio 19974;
 
 b.
 
@@ -77,6 +77,9 @@ RS 101
 2
 FF 1999 243
 3
+Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5871; FF 2011 689).
+4
 RU 1999 1503
 
 1
@@ -93,7 +96,7 @@ e.
 
 consentire la comparabilità dei costi, delle prestazioni e dei cicli di studio;
 
-f.4
+f.5
 
 rafforzare la cogestione degli studenti e del corpo intermedio.
 
@@ -151,12 +154,12 @@ di due rappresentanti dei Cantoni non universitari.
 
 modalità di decisione nonché la ripartizione degli oneri finanziari.
 
-4
+5
 
 2
 
-Introdotta dal n. I della LF del 3 ott. 2003, in vigore dal 1° mag. 2004
-(RU 2004 2013 2014; FF 2003 2019).
+Introdotta dal n. I della LF del 3 ott. 2003, in vigore dal 1° mag. 2004 (RU 2004 2013;
+FF 2003 2019).
 
 Aiuto alle università - LF
 
@@ -426,11 +429,11 @@ Disposizioni d’esecuzione
 colo e definisce la ponderazione dei criteri di calcolo.
 2 Consulta la Conferenza universitaria svizzera.
 
-Art. 175
+Art. 176
 
 Contributi fissi agli istituti
 
-La Segreteria di Stato per l’educazione e la ricerca6 può concludere contratti di
+La Segreteria di Stato per l’educazione e la ricerca7 può concludere contratti di
 prestazioni con gli istituti che hanno diritto a un sussidio e versare loro un contributo
 fisso alle spese di gestione invece di un sussidio calcolato conformemente
 all’articolo 15. Questo contributo non deve superare il 45 per cento delle spese di
@@ -448,9 +451,9 @@ all’insegnamento, alla ricerca e ad altre installazioni universitarie.
 
 a.
 
-5
-
 6
+
+7
 
 6
 
@@ -458,8 +461,8 @@ l’acquisto, la costruzione o la trasformazione di edifici che comportano una
 spesa superiore a 3 milioni di franchi per il singolo caso;
 
 Nuovo testo giusta il n. II 3 dell’all. alla LF del 22 mar. 2002 concernente l’adeguamento
-di disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003
-(RU 2003 187 188; FF 2001 3431).
+di disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003 (RU 2003 187;
+FF 2001 3431).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 
@@ -479,7 +482,7 @@ tizione dei compiti e della collaborazione tra le scuole universitarie.
 4 La quota finanziata dalla Confederazione ammonta al massimo al 30 per cento
 
 delle spese; ammonta al massimo al 45 per cento per gli istituti che hanno diritto a
-un sussidio.7
+un sussidio.8
 5 Non sono sussidiabili, in particolare:
 
 a.
@@ -527,11 +530,11 @@ partecipano ai progetti devono fornire un proprio contributo adeguato.
 3 Il Consiglio federale disciplina il calcolo delle spese sussidiabili. Valuta il contri-
 
 buto che il beneficiario è tenuto a fornire conformemente al capoverso 2.
-7
+8
 
 Nuovo testo giusta il n. II 5 della LF del 6 ott. 2006 (Nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 
 7
 
@@ -577,22 +580,20 @@ Art. 24
 
 Diritto previgente: abrogazione
 
-La legge federale del 22 marzo 19918 sull’aiuto alle università è abrogata.
+La legge federale del 22 marzo 19919 sull’aiuto alle università è abrogata.
 Art. 25
 
 Modifica del diritto vigente
 
-La legge del 9 ottobre 19929 sulla statistica federale è modificata come segue:
-Art. 10 cpv. 3ter
-…
+…10
 
-8
 9
+10
 
 8
 
 [RU 1992 1027, 1993 2080 all. n. 8, 1994 1634 I 2, 1996 565]
-RS 431.01. La modificazione qui appresso è stata inserita nel testo menzionato.
+La mod. può essere consultata alla RU 2000 948.
 
 Aiuto alle università - LF
 
@@ -609,26 +610,30 @@ fintanto che più della metà dei possibili contraenti da parte dei Cantoni hann
 2 Se la Conferenza universitaria svizzera non può assumere o svolgere i suoi com-
 
 piti, il Consiglio federale prende provvedimenti per versare gli aiuti finanziari.
-Art. 27 e 2810
+Art. 27 e 2811
 
 Sezione 3: Referendum, entrata in vigore e durata di validità
 Art. 29
 1 La presente legge sottostà al referendum facoltativo.
 2 La presente legge rimane in vigore fino al 31 dicembre 2007.
 3 Il Consiglio federale ne determina l’entrata in vigore.
-4 La validità della presente legge è prorogata sino al 31 dicembre 2011.11
+4 La validità della presente legge è prorogata sino al 31 dicembre 2011.12
+5 La validità della presente legge è prorogata sino al 31 dicembre 2016.13
 
-Data dell’entrata in vigore: dal 1° aprile 200012
+Data dell’entrata in vigore: dal 1° aprile 200014
 
-10
 11
 12
+13
+14
 
 Abgrogati dal n. II 18 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 Introdotto dal n. I della LF del 5 ott. 2007, in vigore dal 1° gen. 2008 (RU 2008 307;
 FF 2007 1131).
-DCF del 13 mar. 2000 (RU 2000 957).
+Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5871;
+FF 2011 689).
+DCF del 13 mar. 2000
 
 9
 
