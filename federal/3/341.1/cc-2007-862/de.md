@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/862"
 title: "Verordnung vom 21. November 2007 über die Leistungen des Bundes für den Straf- und Massnahmenvollzug (LSMV)"
 short: "LSMV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/862/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-862-20080101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/862/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-862-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ für den Straf- und Massnahmenvollzug
 341.1
 
 (LSMV)
-vom 21. November 2007 (Stand am 1. Januar 2008)
+vom 21. November 2007 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 1 Buchstabe a, 4 Absatz 2, 6, 7 Absätze 2 und 3,
@@ -27,16 +27,17 @@ verordnet:
 
 1. Kapitel: Betriebsbeiträge an Erziehungseinrichtungen
 1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+Art. 12
 
 Anerkennungsvoraussetzungen
 
-1 Der Bund gewährt Betriebsbeiträge (Art. 5 LSMG) an die Kantone zugunsten von
+1 Das Bundesamt für Justiz (BJ) gewährt Betriebsbeiträge (Art. 5 LSMG) an die
 
-Einrichtungen für Kinder, Jugendliche und junge Erwachsene (Erziehungseinrichtungen), die er als beitragsberechtigt anerkannt hat.
-2 Das Bundesamt für Justiz (BJ) anerkennt Erziehungseinrichtungen als beitrags-
+Kantone zugunsten von Einrichtungen für Kinder, Jugendliche und junge Erwachsene (Erziehungseinrichtungen), die es für ihre beitragsberechtigten Wohngruppen
+anerkannt hat.
+2 Es anerkennt eine Erziehungseinrichtung, wenn die folgenden Voraussetzungen
 
-berechtigt unter den folgenden Voraussetzungen:
+erfüllt sind:
 a.
 
 Eine kantonale oder interkantonale Planung des Straf- und Massnahmenvollzugs oder der Jugendhilfe weist den Bedarf für die Einrichtung nach (Art. 3
@@ -44,31 +45,26 @@ Abs. 1 Bst. a LSMG). Für den Bedarfsnachweis gilt Artikel 2.
 
 b.
 
-Die Einrichtung verfügt über mindestens eine sozialpädagogische Wohngruppe von mindestens sieben Plätzen.
+Die Trägerschaft, die Betriebsorganisation, das pädagogische Konzept sowie
+die bauliche und betriebliche Infrastruktur gewährleisten den zweckmässigen und langfristigen Betrieb der Einrichtung.
 
 c.
 
-Die Einrichtung weist jährlich mindestens 1900 Aufenthaltstage nach. Vorbehalten bleiben Neu- und Spezialeinrichtungen.
+Die Einrichtung verfügt über mindestens eine stationäre sozialpädagogische
+Wohngruppe von mindestens sieben Plätzen.
 
 d.
 
-Die Einrichtung steht Eingewiesenen aus verschiedenen Kantonen offen.
-
-e.
-
-Trägerschaft, Betriebsorganisation und pädagogisches Konzept sowie die
-bauliche und betriebliche Infrastruktur gewährleisten den zweckmässigen
-und langfristigen Betrieb der Einrichtung.
-
-f.
-
-Mindestens drei Viertel des erzieherisch tätigen Personals verfügen über
-eine anerkannte Ausbildung im Sinne von Artikel 3; die für die Leitung der
-Einrichtung verantwortliche Person sowie jene Mitarbeiterinnen und Mitarbeiter, die in berufsbegleitender Ausbildung stehen, werden mitgezählt. In
+Mindestens ein Drittel aller Aufenthaltstage sind anerkannte Aufenthaltstage. Anerkannt sind Aufenthaltstage, die auf Kinder, Jugendliche und junge
+Erwachsene nach Artikel 5 Absatz 1 Buchstabe b LSMG und nach Artikel 4
+dieser Verordnung entfallen. Aufenthaltstage von Personen, für die die Invalidenversicherung Beiträge an den Aufenthalt leistet, sind nicht anerkannt.
 
 AS 2007 6685
 1
 SR 341
+2
+Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4725).
 
 1
 
@@ -76,32 +72,40 @@ SR 341
 
 Strafvollzug
 
-Ausnahmefällen kann vorübergehend von der Erfüllung der Dreiviertelsquote abgesehen werden, wenn mindestens zwei Drittel des erzieherisch
-tätigen Personals über eine anerkannte Ausbildung verfügt.
-g.
-
-Die Einrichtung verfügt über einen quantitativ angemessenen, dem Schwierigkeitsgrad der Eingewiesenen entsprechenden Bestand an sozialpädagogischem Personal.
-
-h.
+e.
 
 Die für die Leitung der Einrichtung verantwortliche Person verfügt über eine
 abgeschlossene anerkannte Ausbildung im Sinne von Artikel 3.
 
-i.
+f.
 
-Mindestens ein Drittel aller Aufenthaltstage sind anerkannte Aufenthaltstage. Anerkannt sind Aufenthaltstage, die auf Kinder, Jugendliche und junge
-Erwachsene nach Artikel 5 Absatz 1 Buchstabe b LSMG und nach Artikel 4
-dieser Verordnung entfallen. Aufenthaltstage von Personen, für die die Invalidenversicherung Beiträge an den Aufenthalt leistet, sind nicht anerkannt.
+Mindestens drei Viertel des erzieherisch tätigen Personals verfügen über eine anerkannte Ausbildung im Sinne von Artikel 3; die für die Leitung der
+Einrichtung verantwortliche Person sowie jene Mitarbeiterinnen und Mitarbeiter, die in berufsbegleitender Ausbildung stehen, werden mitgezählt. In
+Ausnahmefällen kann vorübergehend von der Erfüllung der Dreiviertelsquote abgesehen werden, wenn mindestens zwei Drittel des erzieherisch tätigen Personals über eine anerkannte Ausbildung verfügen.
 
-j.
+g.
 
-Die Einrichtung bietet eine umfassende, ganzjährige vierundzwanzigstündige Betreuung an. Pro Jahr sind höchstens 14 Tage Betriebsferien zulässig.
+Die Einrichtung steht Eingewiesenen aus verschiedenen Kantonen offen.
 
-k.
+h.
 
-Das Angebot der Einrichtung muss bundesrechtskonform sein.
+Die Einrichtung ist bundesrechtskonform.
 
-3 Nicht anerkannt werden Einrichtungen mit Sonderschulen, deren Klientel haupt-
+3 Die einzelne Wohngruppe muss für die Beitragsberechtigung die folgenden Vor-
+
+aussetzungen erfüllen:
+a.
+
+Sie verfügt über einen Bestand an sozialpädagogischem Personal, welcher
+der Anzahl der Eingewiesenen und dem Schwierigkeitsgrad ihrer Betreuung
+angemessen ist.
+
+b.
+
+Sie bietet eine ganzjährige vierundzwanzigstündige Betreuung an. Pro Jahr
+sind höchstens 14 Tage Betriebsferien zulässig.
+
+4 Nicht anerkannt werden Einrichtungen mit Sonderschulen, deren Klientel haupt-
 
 sächlich zur Sonderschulung eingewiesen ist.
 Art. 2
@@ -138,41 +142,37 @@ Art. 3
 Anerkannte Ausbildungen
 
 Folgende Ausbildungen werden anerkannt:
+a.
 
 2
-
-a.
 
 begonnene berufsbegleitende oder abgeschlossene Ausbildung in sozialer
 Arbeit (Sozialpädagogik, Sozialarbeit, soziokulturelle Animation) an einer
 höheren Fachschule oder einer Fachhochschule;
 
-b.
-
-für die Aufgabe in der Erziehungseinrichtung geeignete abgeschlossene universitäre Ausbildung oder eine gleichwertige Ausbildung, mit einer berufsfeldspezifischen Tätigkeit nach Studienabschluss von mindestens sechs
-Monaten im stationären Bereich als Erzieherin oder Erzieher.
-
-Leistungen des Bundes für den Straf- und Massnahmenvollzug - V
-
-Art. 4
+Leistungen des Bundes für den Straf- und Massnahmenvollzug. V
 
 341.1
+
+b.
+
+für die Aufgabe in der Erziehungseinrichtung geeignete abgeschlossene universitäre Ausbildung oder eine gleichwertige Ausbildung, mit einer berufsfeldspezifischen Tätigkeit nach Studienabschluss von mindestens sechs Monaten im stationären Bereich als Erzieherin oder Erzieher.
+
+Art. 4
 
 Im Sozialverhalten erheblich gestörte Kinder und Jugendliche
 
 Als Kinder und Jugendliche, die in ihrem Sozialverhalten erheblich gestört sind,
-(Art. 2 Abs. 2 und Art. 5 Abs. 1 Bst. b Ziff. 2 LSMG) gelten Kinder ab 7 Jahren und
-Jugendliche:
+(Art. 2 Abs. 2 und 5 Abs. 1 Bst. b Ziff. 2 LSMG) gelten Kinder ab 7 Jahren und
+Jugendliche:3
 a.
 
-die von einer in der Jugendhilfe tätigen Behörde nach Artikel 310 in Verbindung mit Artikel 314a oder nach Artikel 405a des Zivilgesetzbuches2 in eine
+die von einer in der Jugendhilfe tätigen Behörde nach Artikel 310 in Verbindung mit Artikel 314a oder nach Artikel 405a des Zivilgesetzbuches4 in eine
 Erziehungseinrichtung eingewiesen werden;
 
-b.
-
-die von den Eltern zu einer längerfristigen Betreuung in eine Erziehungseinrichtung eingewiesen werden, vorausgesetzt dass ein Fachgutachten die Einweisung empfiehlt und eine in der Jugendhilfe tätige Behörde zugestimmt
-hat; oder
-
+b.5 die von den Eltern zu einer längerfristigen Betreuung in eine Erziehungseinrichtung eingewiesen werden, vorausgesetzt dass ein Fachgutachten die
+stationäre Einweisung aufgrund einer familiären und sozialen Indikation
+empfiehlt und eine in der Jugendhilfe tätige Behörde zugestimmt hat; oder
 c.
 
 deren Verhaltensstörung eine stationäre Abklärung erfordert.
@@ -204,6 +204,23 @@ Art. 6
 Bedingungen und Auflagen der Anerkennung
 
 Das BJ knüpft an die Anerkennung Bedingungen und Auflagen, die den zweckmässigen Betrieb der Einrichtung sichern.
+
+3
+4
+5
+
+Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4725).
+SR 210
+Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4725).
+
+3
+
+341.1
+
+Strafvollzug
+
 Art. 7
 
 Änderungen in den Anerkennungsvoraussetzungen; Widerruf der
@@ -213,32 +230,16 @@ Anerkennung
 
 rechtlichen Verhältnissen, die für die Anerkennung massgeblich waren, dem BJ
 unverzüglich schriftlich mit.
-2 Das BJ passt die Anerkennungsverfügung an, wenn sich die Verhältnisse wesent-
+2 Das BJ passt die Anerkennungsverfügung den geänderten Verhältnissen an.6
+3 Es widerruft die Anerkennung, wenn die Voraussetzungen (Art. 1 Abs. 2 und 3)
 
-lich geändert haben.
-3 Es
-
-widerruft die Anerkennung, wenn die Beitragsvoraussetzungen nicht mehr
-erfüllt sind oder die Einrichtung Bedingungen oder Auflagen trotz Mahnung nicht
-einhält.
-
-2
-
-SR 210
-
-3
-
-341.1
-
-Strafvollzug
-
+nicht mehr erfüllt sind oder die Erziehungseinrichtung Bedingungen oder Auflagen
+trotz Mahnung nicht erfüllt.7
 4 Es kann die Anerkennung widerrufen, wenn die Einrichtung Beiträge durch Vor-
 
 spiegelung oder Verheimlichung von Tatsachen erwirkt hat.
-5 Die Anerkennung erlischt, wenn während dreier aufeinander folgender Jahre der
+5 …8
 
-Mindestanteil der Aufenthaltstage (Art. 1 Abs. 2 Bst. c oder i) nicht erreicht worden
-ist.
 Art. 8
 
 Beginn und Ende der Beitragsberechtigung
@@ -246,9 +247,16 @@ Beginn und Ende der Beitragsberechtigung
 1 Die Beitragsberechtigung beginnt frühestens am 1. Januar des der Anerkennung
 
 folgenden Kalenderjahres.
-2 Sie endet mit der Aufhebung eines Angebots, mit der Betriebseinstellung oder dem
+2 Sie endet:
 
-Widerruf der Anerkennung.
+a.
+
+für die einzelne Wohngruppe: mit deren Aufhebung;
+
+b.
+
+für die Erziehungseinrichtung: mit der Einstellung des Betriebs oder mit
+dem Widerruf der Anerkennung.9
 
 2. Abschnitt: Bemessung
 Art. 9
@@ -258,34 +266,61 @@ Pauschalen
 1 Die Betriebsbeiträge an Erziehungseinrichtungen werden mittels Pauschalen fest-
 
 gelegt.
-2 Der Betriebsbeitrag beträgt 30 Prozent der anerkannten Personalkosten der Ein-
+2 Der
 
-richtung.
-3 Die anerkannten Personalkosten ergeben sich aus der anerkannten Personaldotation
+Betriebsbeitrag beträgt 30 Prozent der massgeblichen Personalkosten der
+Einrichtung.10
 
-multipliziert mit 94 340 Franken pro 100 Stellenprozent. Dieser Betrag unterliegt
-einer jährlichen Indexierung, die dem Teuerungsausgleich für das Bundespersonal
-entspricht.
-4 Die
-
-anerkannte Personaldotation wird aufgrund des anerkannten Angebots der
-Einrichtung nach dem folgenden Schlüssel berechnet:
-Zuschlag pro:
-
-a. Grundangebot
-1. Sozialpädagogische Wohngruppe
-2. Kleinsteinrichtung
-(eine Wohngruppe)
-3. Erhöhte Gruppengrösse der
-Kleinsteinrichtung
-b. Zusatzangebote
-1. Notaufnahmegruppe/Abklärung
-2. Geschlossenheit
-3. Disziplinarabteilung
+6
+7
+8
+9
+10
 
 4
 
-anerkannte
+Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4725).
+Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4725).
+Aufgehoben durch Ziff. I der V vom 19. Okt. 2011, mit Wirkung seit 1. Jan. 2012
+(AS 2011 4725).
+Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4725).
+Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4725).
+
+341.1
+
+Leistungen des Bundes für den Straf- und Massnahmenvollzug. V
+
+3 Die massgeblichen Personalkosten ergeben sich aus der massgeblichen Personal-
+
+dotation multipliziert mit 94 340 Franken pro 100 Stellenprozent. Dieser Betrag
+unterliegt einer jährlichen Indexierung, die dem Teuerungsausgleich für das Bundespersonal entspricht.11
+4 Die massgebliche Personaldotation wird aufgrund der beitragsberechtigten Ange-
+
+bote der Einrichtung nach dem folgenden Schlüssel berechnet:
+pro Einheit:
+
+a. Grundangebot
+1. stationäre sozialpädagogische Wohngruppe
+2. Kleinsteinrichtung
+(eine Wohngruppe)
+3. erhöhte Gruppengrösse der
+Kleinsteinrichtung
+b. Zusatzangebot
+1. Notaufnahmegruppe/Abklärung
+2. Geschlossenheit
+3. Disziplinarabteilung
+4. berufliche Ausbildung mit interner
+Berufsschule
+5. berufliche Ausbildung ohne interne
+Berufsschule
+6. Tagesstruktur pauschal
+7. Progressionsstufe
+
+massgebliche
 Personaldotation
 in Stellenprozenten:
 
@@ -303,30 +338,11 @@ ab 11. Platz
 Gruppe
 Gruppe
 Platz
+Platz
 
 200 %
 150 %
 10 %
-
-341.1
-
-Leistungen des Bundes für den Straf- und Massnahmenvollzug - V
-
-Zuschlag pro:
-
-4. Berufliche Ausbildung mit interner
-Berufsschule
-5. Berufliche Ausbildung ohne interne
-Berufsschule
-6. Tagesstruktur pauschal
-7. Progressionsstufe
-
-anerkannte
-Personaldotation
-in Stellenprozenten:
-
-Platz
-
 50 %
 
 Platz
@@ -337,17 +353,33 @@ Gruppe
 Platz
 
 200 %
-25 %
+25 %.12
 
-5 Für die Berechnung der Betriebsbeiträge sind die anerkannten Aufenthaltstage im
+5 Die
 
+Betriebsbeiträge werden aufgrund der massgeblichen Aufenthaltstage im
 Zeitraum vom 1. Januar bis zum 31. Dezember des vorangehenden Kalenderjahres
-massgeblich. Diese werden in Bandbreiten festgehalten und bestimmen den Faktor
-für die Beitragshöhe gemäss folgender Einstufung:
+berechnet. Sie werden in Bandbreiten festgehalten und bestimmen den Faktor für die
+Beitragshöhe gemäss folgender Einstufung:
+
+11
+12
+
+Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4725).
+Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4725).
+
+5
+
+341.1
+
+Strafvollzug
+
 Stufe
 
 Bandbreite in Prozent
-der anerkannten
+der massgeblichen
 Aufenthaltstage
 
 1
@@ -357,10 +389,10 @@ Aufenthaltstage
 5
 
 100 %
-95-99 %
-90-94 %
-85-89 %
-80-84 %
+95–99 %
+90–94 %
+85–89 %
+80–84 %
 
 Faktor
 
@@ -370,30 +402,30 @@ Faktor
 87 %
 82 %
 
-usw.
+usw.13
 6 Bei Nichterfüllung der Dreiviertelsquote nach Artikel 1 Absatz 2 Buchstabe f
 
-wird das Total der anerkannten Personalkosten für die effektive Dauer der Nichterreichung um 10 Prozent gekürzt.
+wird das Total der massgeblichen Personalkosten für die effektive Dauer der Nichterreichung um 10 Prozent gekürzt.14
 
 3. Abschnitt: Leistungsvereinbarung
 Art. 10
-1 Das BJ und die zuständige kantonale Behörde schliessen eine Leistungsvereinba-
+1 Das BJ und die zuständige kantonale Behörde schliessen eine Leistungsverein-
 
-rung ab (Art. 7 Abs. 2 LSMG). Die Leistungsvereinbarung enthält die folgenden
-Angaben:
-a.
-
-die Liste der beitragsberechtigten Erziehungseinrichtungen;
-
-b.
-
-das anerkannte Angebot jeder Einrichtung;
-
-c.
-
-die anerkannten Personalkosten jeder Einrichtung;
-
+barung ab (Art. 7 Abs. 3 LSMG). Die Leistungsvereinbarung enthält die folgenden
+Angaben:15
+a.16 die Liste der anerkannten Erziehungseinrichtungen;
+b.17 die beitragsberechtigten Angebote jeder Einrichtung;
+c.18 die massgeblichen Personalkosten jeder Einrichtung;
 d.
+
+13
+14
+15
+16
+17
+18
+
+6
 
 die Bandbreite der anerkannten Aufenthaltstage;
 
@@ -401,23 +433,32 @@ e.
 
 der pauschalierte jährliche Betriebsbeitrag für jede Einrichtung;
 
-5
-
-341.1
-
-Strafvollzug
-
 f.
 
 die Konsequenzen bei vorübergehendem Nichteinhalten der Dreiviertelsquote nach Artikel 1 Absatz 2 Buchstabe f.
+
+Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4725).
+Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4725).
+Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4725).
+Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4725).
+Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4725).
+Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4725).
+
+Leistungen des Bundes für den Straf- und Massnahmenvollzug. V
+
+341.1
 
 2 Die Leistungsvereinbarung hat eine Dauer von vier Jahren. Sie wird erneuert, wenn
 
 das BJ die Anerkennungsvoraussetzungen überprüft und festgestellt hat, dass sie
 weiterhin erfüllt sind.
-3 Änderungen des Angebots haben eine Anpassung der Leistungsvereinbarung auf
-
-den 1. Januar des nächsten Kalenderjahres zur Folge.
+3 …19
 
 2. Kapitel: Baubeiträge
 1. Abschnitt: Allgemeine Bestimmungen
@@ -471,11 +512,16 @@ die erstmalige Einrichtung und Ausstattung des Betriebs.
 werden anerkannt, soweit der Betrieb für die Ausbildung oder Beschäftigung der
 Eingewiesenen unerlässlich ist.
 
-6
+19
 
-Leistungen des Bundes für den Straf- und Massnahmenvollzug - V
+Aufgehoben durch Ziff. I der V vom 19. Okt. 2011, mit Wirkung seit 1. Jan. 2012
+(AS 2011 4725).
+
+7
 
 341.1
+
+Strafvollzug
 
 3 Baunebenkosten und Kosten für Unterhaltsarbeiten werden nicht anerkannt.
 4 Im
@@ -497,7 +543,7 @@ Anpassung an Kostenentwicklung und Teuerung
 
 und Zuschläge nach dem 2. und 3. Abschnitt im Einvernehmen mit dem Eidgenössischen Finanzdepartement (EFD) fest. Vorgängig führt es eine Anhörung bei den
 interessierten Kreisen nach Artikel 10 des Vernehmlassungsgesetzes vom 18. März
-20053 durch.
+200520 durch.
 2 Es überprüft die von ihm festgelegten Pauschalen und Zuschläge periodisch und
 
 passt sie im Einvernehmen mit dem EFD an. In der Zwischenzeit passt das BJ sie
@@ -529,21 +575,20 @@ Platzkostenpauschale
 
 Frankenbetrag pro maximal anrechenbare Fläche festgelegt. Dabei wird auf die
 Neubaukosten, errechnet auf der Basis der Werte verschiedener Referenzeinrichtungen, abgestellt.
-3
+20
+
+8
 
 SR 172.061
 
-7
+Leistungen des Bundes für den Straf- und Massnahmenvollzug. V
 
 341.1
 
-Strafvollzug
-
 3 Werden alle Bereiche in einem Bauvorhaben entsprechend der Modelleinrichtung
 
-realisiert, so wird die volle Platzkostenpauschale ausgerichtet. Fehlen gewisse
-Bereiche, so wird die Platzkostenpauschale anteilsmässig gekürzt. Dies gilt auch für
-die Zuschläge, ausgenommen die Zuschläge für die Personalunterkunft und für die
+realisiert, so wird die volle Platzkostenpauschale ausgerichtet. Fehlen gewisse Bereiche, so wird die Platzkostenpauschale anteilsmässig gekürzt. Dies gilt auch für die
+Zuschläge, ausgenommen die Zuschläge für die Personalunterkunft und für die
 Turnhalle.
 4 Die Platzkostenpauschale für Neubauten wird nur ausgerichtet, wenn die vom
 
@@ -552,45 +597,45 @@ Art. 18
 
 Zuschläge und Kürzungen
 
-1 Das EJPD legt die folgenden Zuschläge fest:
+1 Das EJPD legt Zuschläge fest für:
 
 a.
 
-für den Neubau einer betrieblich unerlässlichen Personalunterkunft; der
-Zuschlag orientiert sich am Preisniveau des allgemeinen Wohnungsbaus;
+den Bau einer betrieblich unerlässlichen Personalunterkunft; der Zuschlag
+orientiert sich am Preisniveau des allgemeinen Wohnungsbaus;
 
 b.
 
-für den Neubau einer Turnhalle; der Zuschlag entspricht dem Einheitspreis
-für eine kleine Einfachhalle gemäss den Richtlinien des Bundesamts für
-Berufsbildung und Technologie;
+den Bau einer Turnhalle; der Zuschlag entspricht den Kosten für den Bau
+einer einfachen Halle von 260 m2 Fläche;
 
 c.
 
-für die Mehrkosten für den Bau einer Schulanlage;
+den Bau einer Schulanlage;
 
 d.
 
-für Werkstätten, die gemäss Konzept betrieblich unerlässlich sind und über
-die bereits in der Modelleinrichtung enthaltenen Flächenwerte hinausgehen;
-für Werkstätten, die der Produktion dienen und die aufgrund ihres Ausbaus
-eine entsprechend grössere Fläche beanspruchen, wird ein weiterer Zuschlag
-gewährt;
+Werkstätten, die gemäss Konzept betrieblich unerlässlich sind und über die
+bereits in der Modelleinrichtung enthaltenen Flächenwerte hinausgehen; für
+Werkstätten, die der Produktion dienen und die aufgrund ihres Ausbaus eine
+entsprechend grössere Fläche beanspruchen, wird ein weiterer Zuschlag gewährt;
 
 e.
 
-für die notwendige minimale Infrastruktur von Erziehungseinrichtungen mit
-15 oder weniger Plätzen; der Zuschlag wird prozentual ausgestaltet;
+die notwendige minimale Infrastruktur von Erziehungseinrichtungen mit 15
+oder weniger Plätzen; der Zuschlag wird prozentual ausgestaltet;
 
 f.
 
-für Umgebungsarbeiten und die bewegliche Ausstattung von Neubauten; die
+Umgebungsarbeiten und die bewegliche Ausstattung von Neubauten; die
 Zuschläge sind als Prozentanteile der Platzkostenpauschale zu bemessen;
 
 g.
 
-ein Sicherheitszuschlag für die Mehrkosten, die für die Geschlossenheit
-einer Einrichtung aufgewendet werden müssen und die den üblichen Rahmen der Sicherheitsvorkehrungen einer Einrichtung übersteigen; der Sicherheitszuschlag wird pro Platz festgelegt.
+die Mehrkosten, die für die Geschlossenheit einer Einrichtung aufgewendet
+werden müssen und die den üblichen Rahmen der Sicherheitsvorkehrungen
+einer Einrichtung übersteigen (Sicherheitszuschlag); der Sicherheitszuschlag
+wird pro Platz festgelegt.21
 
 2 Bei Umbauten werden die Platzkostenpauschalen einschliesslich eines allfälligen
 
@@ -601,26 +646,37 @@ und die bewegliche Ausstattung richten sich nach den effektiv anfallenden anerka
 
 erfüllen, wird die Pauschale proportional zum Anteil nicht anerkannter Aufenthaltstage (Art. 1 Abs. 2 Bst. i) gekürzt (Art. 4 Abs. 3 LSMG).
 
-8
+21
 
-Leistungen des Bundes für den Straf- und Massnahmenvollzug - V
+Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4725).
+
+9
 
 341.1
+
+Strafvollzug
 
 3. Abschnitt: Anstalten für Erwachsene
 Art. 19
 
 Platzkostenpauschale
 
-1 Das EJPD legt Platzkostenpauschalen für die drei Modellanstalten «geschlossene
+1 Das EJPD legt Platzkostenpauschalen für die folgenden drei Modellanstalten fest:
 
-Anstalt», «offene Anstalt» und «Bezirksgefängnis» fest.
-2 Die
+a.
 
-Platzkostenpauschalen werden für die massgebenden Anstaltsbereiche in
-einem Frankenbetrag pro maximal anrechenbare Fläche festgelegt. Dabei wird auf
-die Kosten eines Neubaus, errechnet auf der Basis der Werte verschiedener Referenzanstalten, abgestellt.
+«geschlossene Anstalt»;
 
+b.
+
+«offene Anstalt»;
+
+c.
+
+«Gefängnis».22
+
+1bis Die Modellanstalten «geschlossene Anstalt» und «offene Anstalt» dienen ausschliesslich, die Modellanstalt «Gefängnis» nur teilweise dem Straf- und Massnahmenvollzug gemäss LSMG.23
 3 Werden
 
 alle Bereiche in einem Bauvorhaben entsprechend der massgebenden
@@ -632,30 +688,108 @@ den Sicherheitszuschlag.
 
 für Neubauten werden nur ausgerichtet, wenn die vom
 EJPD festgelegten Flächen nicht unterschritten werden.
-Art. 20
+Art. 2024
 
-Zuschläge, Erhöhungen und Kürzungen
+Sicherheitszuschläge
 
 1 Für die Mehrkosten, die für die erhöhte Geschlossenheit einer Anstalt aufgewendet
 
 werden müssen und die den üblichen Rahmen der Sicherheitsvorkehrungen einer
 Anstalt übersteigen, wird ein Sicherheitszuschlag pro Platz festgelegt.
-2 Für Plätze in Hochsicherheitsabteilungen wird der Sicherheitszuschlag verdoppelt.
-3 Für gewerbliche Betriebe, die zu zwei Dritteln der industriellen Produktion dienen,
+2 Für Plätze höchster Sicherheitsstufe wird ein weiterer Sicherheitszuschlag gewährt.
 
-wird die Pauschale für den Bereich «Arbeit» erhöht.
-4 Bei Neubauten werden für Umgebungsarbeiten und die bewegliche Ausstattung
+Art. 20a25
 
-Zuschläge festgelegt; diese sind als Prozentanteile der jeweiligen Platzkostenpauschalen einschliesslich eines allfälligen Sicherheitszuschlags zu bemessen.
-5 Bei Umbauten werden die Pauschalen einschliesslich eines allfälligen Sicherheits-
+Zuschläge für kleine und Kürzungen für grosse Einrichtungen
 
-zuschlags um einen Korrekturfaktor verringert. Der Faktor berücksichtigt den Eingriffsgrad und den Anteil der Veränderung. Die Beiträge für Umgebungsarbeiten
-und die bewegliche Ausstattung richten sich nach den effektiv anfallenden anerkannten Kosten.
-6 Bei Anstalten, die nur teilweise Aufgaben nach Artikel 2 LSMG erfüllen, wird die
+1 Für die notwendige minimale Infrastruktur folgender kleiner Anstalten wird ein
 
+prozentualer Zuschlag bei den Bereichspreisen gewährt:
+a.
+
+Anstalten vom Typ «Gefängnis» mit höchstens 39 Plätzen;
+
+b.
+
+Anstalten vom Typ «offen» und vom Typ «geschlossen» mit höchstens
+49 Plätzen.
+
+2 Bei
+
+Anstalten mit über 200 Haftplätzen werden die Bereichspreise prozentual
+reduziert.
+
+22
+23
+24
+25
+
+10
+
+Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4725).
+Eingefügt durch Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4725).
+Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4725).
+Eingefügt durch Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4725).
+
+Leistungen des Bundes für den Straf- und Massnahmenvollzug. V
+
+Art. 20b26
+
+341.1
+
+Zuschläge für Umgebungsarbeiten und die bewegliche Ausstattung
+bei Neu- und Umbauten
+
+1 Bei Neubauten werden für Umgebungsarbeiten und die bewegliche Ausstattung
+
+Zuschläge gewährt; diese sind als Prozentanteile der jeweiligen Platzkostenpauschalen zu bemessen.
+2 Bei Umbauten werden die Pauschalen um einen Korrekturfaktor verringert. Der
+
+Faktor berücksichtigt den Eingriffsgrad und den Anteil der Veränderung. Die Beiträge für Umgebungsarbeiten und für die bewegliche Ausstattung richten sich nach
+den effektiv anfallenden anerkannten Kosten.
+Art. 20c27
+
+Zuschläge für Bauten für die sportliche Betätigung,
+für Therapie- und Bildungsräume
+
+1 Für Bauten für die sportliche Betätigung wird ein flächenmässiger Zuschlag ge-
+
+währt.
+2 Für den Bau von Therapieräumen in geschlossenen Anstalten, die speziell für den
+
+Vollzug von Massnahmen gemäss Artikel 59 Absatz 3 des Strafgesetzbuchs28 benötigt werden, wird ein flächenmässiger Zuschlag gewährt.
+3 Für den Bau von zusätzlichen Räumen für die Bildung wird ein flächenmässiger
+
+Zuschlag gewährt.
+4 Für gewerbliche Betriebe, die aufgrund ihrer Ausrichtung einen grösseren Flä-
+
+chenbedarf aufweisen, wird der Modellflächenwert für den Bereich «Arbeit» erhöht.
+Art. 20d29
+
+Pauschale bei Anstalten, die nur teilweise dem Straf- und
+Massnahmenvollzug dienen
+
+Bei Anstalten, die nur teilweise Aufgaben nach Artikel 2 LSMG erfüllen, wird die
 Pauschale proportional zum Anteil der Aufenthaltstage ausgerichtet, die auf strafrechtlich Eingewiesene entfallen (Art. 4 Abs. 3 LSMG).
 
-9
+26
+27
+28
+29
+
+Eingefügt durch Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4725).
+Eingefügt durch Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4725).
+SR 311.0
+Eingefügt durch Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4725).
+
+11
 
 341.1
 
@@ -711,9 +845,9 @@ Instanz für Verfügungen und den Abschluss von Leistungsvereinbarungen
 
 über die Zusprechung und Ausrichtung von Beiträgen.
 
-10
+12
 
-Leistungen des Bundes für den Straf- und Massnahmenvollzug - V
+Leistungen des Bundes für den Straf- und Massnahmenvollzug. V
 
 341.1
 
@@ -779,15 +913,16 @@ Zusicherung pauschalierter Baubeiträge
 1 Im Falle von Pauschalbeiträgen gibt das BJ die mutmassliche Beitragshöhe nach
 
 Bereinigung und Genehmigung des Raumprogrammes bekannt.
-2 Die definitive Zusicherungsverfügung erfolgt nach Genehmigung des Projektes
 
-und nach Genehmigung der entsprechenden Kredite durch die zuständigen kantonalen Behörden.
-11
+13
 
 341.1
 
 Strafvollzug
 
+2 Die definitive Zusicherungsverfügung erfolgt nach Genehmigung des Projektes
+
+und nach Genehmigung der entsprechenden Kredite durch die zuständigen kantonalen Behörden.
 3 Bei Projekten privater Trägerschaften erfolgt die definitive Zusicherung erst, wenn
 
 die Zustimmung der kantonalen Behörden vorliegt.
@@ -846,6 +981,13 @@ Mitwirkung der Beitragsempfänger
 1 Die Beitragsempfänger weisen die Bundesbeiträge in der Bilanz und Betriebsrech-
 
 nung der Einrichtung jährlich gesondert aus (Art. 11 LSMG).
+
+14
+
+Leistungen des Bundes für den Straf- und Massnahmenvollzug. V
+
+341.1
+
 2 Sie erteilen dem BJ alle Auskünfte, die für die Beitragsgewährung von Bedeutung
 
 sind. Sie gewähren auf Verlangen Einblick in die Bücher, Belege und anderen
@@ -855,18 +997,12 @@ Dokumente und geben diese heraus.
 BJ kann Inspektionen vornehmen oder die zuständige kantonale Behörde
 damit beauftragen.
 
-12
-
-Leistungen des Bundes für den Straf- und Massnahmenvollzug - V
-
-341.1
-
 6. Kapitel: Schlussbestimmungen
 Art. 34
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 29. Oktober 19864 über die Leistungen des Bundes für den
+Die Verordnung vom 29. Oktober 198630 über die Leistungen des Bundes für den
 Straf- und Massnahmenvollzug wird aufgehoben.
 Art. 35
 
@@ -876,7 +1012,7 @@ Art. 35
 
 nung anerkannt sind, gilt spätestens ab dem 1. Januar 2012 als Anerkennungsvoraussetzung, dass drei Viertel ihres erzieherisch tätigen Personals über eine anerkannte
 Ausbildung verfügen müssen (Art. 1 Abs. 2 Bst. f und Art. 3); bis dahin gilt das
-bisherige Recht5.
+bisherige Recht31.
 2 In den ersten fünf Jahren nach Inkrafttreten dieser Verordnung werden die Leis-
 
 tungsvereinbarungen (Art. 10 Abs. 2) gestaffelt auf eine Dauer von ein bis fünf
@@ -900,18 +1036,18 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-4
-5
+30
+31
 
 [AS 1986 1941, 1989 1857, 1995 217 Ziff. I 1, 1996 2243 Ziff. I 37, 1999 2387 Ziff. I 1,
 2001 2393, 2004 1419]
 [AS 1986 1941, 1989 1857, 1995 217 Ziff. I 1, 1996 2243 Ziff. I 37, 1999 2387 Ziff. I 1,
 2001 2393, 2004 1419]
 
-13
+15
 
 341.1
 
-14
+16
 
 Strafvollzug

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/862"
 title: "Ordonnance du 21 novembre 2007 sur les prestations de la Confédération dans le domaine de l'exécution des peines et des mesures (OPPM)"
 short: "OPPM"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/862/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-862-20080101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/862/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-862-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur les prestations de la Confédération
 dans le domaine de l’exécution des peines et des mesures
 (OPPM)
-du 21 novembre 2007 (Etat le 1er janvier 2008)
+du 21 novembre 2007 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 3, al. 1, let. a, 4, al. 2, 6, 7, al. 2 et 3, 9, al. 2 et 18, al. 1, de la loi fédérale
@@ -27,92 +27,92 @@ Chapitre 1
 Subventions d’exploitation allouées aux établissements d’éducation
 Section 1
 Dispositions générales
-Art. 1
+Art. 12
 
 Reconnaissance
 
-1 La Confédération alloue aux cantons des subventions d’exploitation (art. 5 LPPM)
+1 L’Office fédéral de la justice (OFJ) alloue aux cantons des subventions d’exploi-
 
-en faveur des établissements pour enfants, pour adolescents ou pour jeunes adultes
-(établissement d’éducation) reconnus comme ayants droit aux subventions.
-2 L’Office fédéral de la justice (OFJ) reconnaît le droit des établissements d’éduca-
+tation (art. 5 LPPM) en faveur des établissements pour enfants, pour adolescents ou
+pour jeunes adultes (établissements d’éducation) qu’il a reconnus et dont les groupes
+de vie donnent droit à des subventions.
+2 Il reconnaît un établissement d’éducation aux conditions suivantes:
 
-tion aux subventions aux conditions suivantes:
 a.
 
 une planification cantonale ou intercantonale de l’exécution des peines et
 des mesures ou de l’aide à la jeunesse montre que l’établissement répond à
-un besoin (art. 3, al. 1, let. a, LPPM). La preuve du besoin est régie à l’art. 2;
+un besoin (art. 3, al. 1, let. a, LPPM); la preuve du besoin est régie par
+l’art. 2;
 
 b.
 
-l’établissement dispose au minimum d’un groupe de vie socio-éducatif de
-sept places au moins;
+l’organe responsable, l’organisation de l’établissement, son plan pédagogique et son infrastructure (bâtiments et équipements) garantissent une
+exploitation durable en conformité avec les objectifs de l’établissement;
 
 c.
 
-l’établissement atteste d’une occupation annuelle de 1900 journées de séjour
-au moins. Les nouveaux établissements et les établissements spécialisés sont
-dispensées de satisfaire à cette condition;
+l’établissement dispose au minimum d’un groupe de vie socio-éducatif en
+internat de sept places au moins;
 
 d.
 
-l’établissement est ouvert aux pensionnaires de différents cantons;
-
-e.
-
-l’organe responsable, l’organisation de l’établissement et son concept pédagogique, de même que son infrastructure (bâtiments et équipements), garantissent une exploitation durable de l’établissement en conformité avec ses
-objectifs;
+un tiers au moins de toutes les journées de séjour sont des journées de séjour
+reconnues; sont reconnues les journées de séjour enregistrées pour des
+enfants, des adolescents ou des jeunes adultes au sens des art. 5, al. 1, let. b,
 
 RO 2007 6685
 1
 RS 341
+2
+Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4725).
 
 1
 
 341.1
 
-Prestations de la Confédération - O
+Exécution des peines
 
-f.
-
-trois quarts au moins des personnes chargées de tâches éducatives ont une
-formation reconnue au sens de l’art. 3; la personne responsable de la direction de l’établissement ainsi que les collaborateurs qui suivent une formation
-en cours d’emploi sont inclus dans ce calcul. On peut, exceptionnellement et
-à titre provisoire, renoncer à exiger le respect de cette condition pour peu
-que deux tiers au moins des personnes chargées de tâches éducatives disposent d’une formation reconnue;
-
-g.
-
-l’effectif du personnel socio-pédagogique de l’établissement est suffisant et
-adapté à la gravité des difficultés que connaissent ses pensionnaires;
-
-h.
+LPPM et 4 de la présente ordonnance; les journées de séjour des personnes
+qui reçoivent des contributions de l’assurance-invalidité pour leur séjour ne
+sont pas reconnues;
+e.
 
 la personne responsable de la direction de l’établissement dispose d’une
 formation complète reconnue au sens de l’art. 3;
 
-i.
+f.
 
-un tiers au moins de toutes les journées de séjour sont des journées de séjour
-reconnues. Sont reconnues les journées de séjour afférentes à des enfants,
-des adolescents ou des jeunes adultes au sens de l’art. 5, al. 1, let. b, LPPM
-ainsi que de l’art. 4 de la présente ordonnance. Les journées de séjour des
-personnes qui reçoivent des contributions de l’assurance-invalidité pour leur
-séjour ne sont pas reconnues;
+trois quarts au moins des personnes chargées de tâches éducatives ont une
+formation reconnue au sens de l’art. 3, la personne responsable de la direction de l’établissement et les collaborateurs qui suivent une formation en
+cours d’emploi étant inclus dans le calcul; exceptionnellement et à titre provisoire, deux tiers au moins des personnes chargées de tâches éducatives qui
+disposent d’une formation reconnue peuvent suffire;
 
-j.
+g.
 
-l’établissement propose une prise en charge complète, toute l’année, 24 heures sur 24. La durée des vacances annuelles ne doit pas dépasser 14 jours;
+l’établissement est ouvert aux pensionnaires de différents cantons;
 
-k.
+h.
 
-les services proposés par l’établissement doivent être en conformité avec la
-législation fédérale.
+l’établissement est en conformité avec la législation fédérale.
 
-3 Ne sont pas reconnus les établissements d’éducation comprenant des écoles spécia-
+3 Un groupe de vie donne droit à des subventions s’il remplit les conditions sui-
 
-les dont la clientèle a surtout besoin d’une formation scolaire spéciale.
+vantes:
+a.
+
+l’effectif du personnel socio-éducatif est adapté au nombre de pensionnaires
+et à la difficulté de la tâche;
+
+b.
+
+la prise en charge est garantie 24 heures sur 24 tout au long de l’année et la
+durée des vacances ne dépasse pas quatorze jours par an.
+
+4 Les établissements d’éducation comprenant des écoles spéciales dont la clientèle a
+
+surtout besoin d’une formation scolaire spéciale ne sont pas reconnus.
 Art. 2
 
 Preuve du besoin
@@ -145,7 +145,7 @@ tiques déterminantes.
 
 2
 
-Exécution des peines
+Prestations de la Confédération. O
 
 Art. 3
 
@@ -173,21 +173,18 @@ Enfants et adolescents dont le comportement social est gravement
 perturbé
 
 Sont considérés comme enfants et adolescents dont le comportement social est
-gravement perturbé (art. 2, al. 2, et art. 5, al. 1., let. b, ch. 2, LPPM) les enfants dès
-sept ans et les adolescents:
+gravement perturbé (art. 2, al. 2, et art. 5, al. 1., let. b, ch. 2, LPPM) les enfants à
+partir de sept ans et les adolescents:3
 a.
 
 qui sont placés dans un établissement d’éducation en vertu de l’art. 310
-combiné avec l’art. 314a ou en vertu de l’art. 405a du code civil2 par une
+combiné avec l’art. 314a ou en vertu de l’art. 405a du code civil4 par une
 autorité s’occupant d’aide à la jeunesse;
 
-b.
-
-qui sont placés dans un établissement d’éducation par leurs parents pour
-qu’ils y soient pris en charge pendant un certains temps, à condition que ce
-placement ait lieu sur la base d’une expertise et avec l’accord d’une autorité
-s’occupant d’aide à la jeunesse, ou
-
+b.5 qui sont placés dans un établissement d’éducation par leurs parents pour une
+prise en charge de longue durée, à condition qu’une expertise fondée sur des
+critères familiaux et sociaux recommande le placement et qu’une autorité
+s’occupant d’aide à la jeunesse ait donné son accord, ou
 c.
 
 dont le trouble du comportement appelle une mise en observation dans un
@@ -201,7 +198,9 @@ d’établissements d’éducation privés
 En plus de satisfaire aux exigences de l’art. 1, al. 2, les établissements d’éducation
 privés doivent remplir les conditions suivantes:
 
-2
+3
+4
+5
 
 a.
 
@@ -215,18 +214,22 @@ le canton reconnaît l’établissement d’éducation et participe aux frais
 d’exploitation par une subvention appropriée, le cas échéant avec d’autres
 cantons;
 
-c.
-
-le financement de l’exploitation est assuré.
-
+Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4725).
 RS 210
+Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4725).
 
 3
 
 341.1
-Art. 6
+c.
 
-Prestations de la Confédération - O
+Exécution des peines
+
+le financement de l’exploitation est assuré.
+
+Art. 6
 
 Conditions et charges liées à la reconnaissance
 
@@ -239,20 +242,16 @@ révocation de la reconnaissance
 1 L’autorité cantonale compétente communique immédiatement et par écrit à l’OFJ
 
 tout changement intervenu dans la situation de fait ou de droit qui peut être déterminant pour la reconnaissance.
-2 L’OFJ modifie la décision de reconnaissance si les changements intervenus sont
+2 L’OFJ adapte la décision de reconnaissance en fonction des changements.6
+3 Il révoque la reconnaissance si les conditions (art. 1, al. 2 et 3) ne sont plus rem-
 
-essentiels.
-3 Il révoque la reconnaissance si les conditions posées au versement des subventions
-
-ne sont plus remplies ou si, malgré un rappel à l’ordre, l’établissement ne respecte
-pas les conditions et charges imposées.
+plies ou si, malgré un avertissement, l’établissement d’éducation ne respecte pas les
+conditions et charges qui lui sont imposées.7
 4 Il peut révoquer la reconnaissance si l’établissement a obtenu des subventions en
 
 faisant des fausses déclarations ou en dissimulant des faits.
-5 La reconnaissance devient caduque lorsque, pendant trois années consécutives, la
+5 ...8
 
-proportion minimum des journées de séjour (art. 1, al. 2, let. c ou i) n’a pas été
-atteinte.
 Art. 8
 
 Commencement et fin du droit aux subventions
@@ -260,9 +259,16 @@ Commencement et fin du droit aux subventions
 1 Le droit aux subventions prend effet au plus tôt le 1er janvier suivant la reconnais-
 
 sance.
-2 Il prend fin si l’établissement d’éducation change d’orientation, si elle ferme ses
+2 Il prend fin:
 
-portes ou si sa reconnaissance est révoquée.
+a.
+
+si le groupe de vie est dissous;
+
+b.
+
+si l’établissement d’éducation ferme ses portes ou si sa reconnaissance est
+révoquée.9
 
 Section 2
 
@@ -275,81 +281,119 @@ Forfaits
 1 Les subventions d’exploitation allouées aux établissements d’éducation sont fixées
 
 sous la forme de forfaits.
-2 La subvention d’exploitation correspond à 30 % des frais de personnel reconnus de
 
-l’établissement.
-3 Les frais de personnel reconnus correspondent à la dotation en personnel reconnue,
-
-multipliée par 94 340 francs par poste à 100 %. Ils sont soumis à une indexation
-annuelle équivalente à la compensation du renchérissement versé au personnel de la
-Confédération.
-4 La dotation en personnel reconnue est calculée comme il suit, sur la base des
-
-services proposés par l’établissement:
+6
+7
+8
+9
 
 4
 
+Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4725).
+Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4725).
+Abrogé par le ch. I de l’O du 19 oct. 2011, avec effet au 1er janv. 2012 (RO 2011 4725).
+Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4725).
+
 341.1
 
-Exécution des peines
+Prestations de la Confédération. O
 
-Supplément par:
+2 La subvention d’exploitation correspond à 30 % des frais de personnel détermi-
+
+nants de l’établissement.10
+3 Les
+
+frais de personnel déterminants correspondent à la dotation en personnel
+déterminante, multipliée par 94 340 francs par poste à 100 %. Ils sont soumis à une
+indexation annuelle équivalente à la compensation du renchérissement versé au
+personnel de la Confédération.11
+
+4 La dotation en personnel déterminante est calculée comme suit, sur la base des
+
+offres donnant droit aux subventions proposées par l’établissement:
+par unité:
 
 a. Offre de base
-1. groupe de vie socio-éducatif
-2. micro-établissement
-(un groupe de vie)
+1. groupe de vie socio-éducatif en internat
+2. micro-établissement (un groupe de vie)
 3. nombre accru de pensionnaires
 dans un micro-établissement
-b. Offres supplémentaires
-1. admission en urgence/observation
+b. Offre supplémentaire
+1. admission en urgence, observation
 2. section fermée
 3. section disciplinaire
-4. form. prof. avec école prof. interne
-5. form. prof. sans école prof. interne
+4. formation professionnelle avec école
+professionnelle interne
+5. formation professionnelle sans école
+professionnelle interne
 6. structure de jour, forfait
 7. phase de progression
 
-Dotation en personnel
-reconnue:
+dotation en personnel
+déterminante:
 
 groupe
 établissement
-
-460 %
-100 %
-
 place, dès la
 11e place
 
+460 %
+100 %
 10 %
 
 groupe
 groupe
 place
-place
-place
-groupe
 place
 
 200 %
 150 %
 10 %
 50 %
+
+place
+
 40 %
+
+groupe
+place
+
 200 %
 25 %
+.12
 
-5 Sont déterminants pour le calcul des subventions d’exploitation les journées de
+5 La subvention d’exploitation se calcule en fonction des journées de séjour détermi-
 
-séjour reconnues qui ont été enregistrées entre le 1er janvier et le 31 décembre de
-l’année civile précédente. Ces journées sont comprises dans des fourchettes qui
-déterminent le facteur appliqué dans le calcul du montant de la subvention:
+nantes qui ont été enregistrées entre le 1er janvier et le 31 décembre de l’année civile
+précédente. Ces journées sont comprises dans des fourchettes et déterminent le
+facteur appliqué dans le calcul du montant de la subvention selon les degrés
+suivants:
+
+10
+11
+12
+
+Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4725).
+Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4725).
+Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4725).
+
+5
+
+341.1
+
+Exécution des peines
+
 degré
 
-fourchette en pour cent
+fourchette en pour-cent
 des journées
-de séjour reconnues
+de séjour déterminantes
 
 1
 2
@@ -371,17 +415,11 @@ facteur
 87 %
 82 %
 
-etc.
-6 Si la proportion de trois quarts selon l’art. 1, al. 2, let. f n’est pas atteinte, le total
+etc.13
+6 Si la proportion de trois quarts des personnes chargées de tâches socio-éducatives
 
-des frais de personnel reconnus est réduit de 10 % pour la durée effective de la
-période durant laquelle cette condition n’a pas été remplie.
-
-5
-
-341.1
-
-Prestations de la Confédération - O
+visée à l’art. 1, al. 2, let. f, n’est pas atteinte, le total des frais de personnel déterminants est réduit de 10 % pour la période effective durant laquelle cette condition
+n’a pas été remplie.14
 
 Section 3
 
@@ -390,18 +428,19 @@ Convention de prestations
 Art. 10
 1 L’OFJ et l’autorité cantonale compétente signent une convention de prestations
 
-(art. 7, al. 2, LPPM). La convention de prestations contient les éléments suivants:
-a.
+(art. 7, al. 3, LPPM). La convention de prestations contient les indications suivantes:15
+a.16 liste des établissements d’éducation reconnus;
+b.17 pour chaque établissement d’éducation, offres donnant droit aux subventions;
+c.18 frais de personnel déterminants de chaque établissement;
 
-liste des établissements d’éducation subventionnés;
+13
+14
+15
+16
+17
+18
 
-b.
-
-services reconnus proposés par chaque établissement;
-
-c.
-
-frais de personnel reconnus de chaque établissement;
+6
 
 d.
 
@@ -417,12 +456,27 @@ f.
 conséquences en cas de non-respect passager de la proportion prévue à
 l’art. 1, al. 2, let. f.
 
+Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4725).
+Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4725).
+Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4725).
+Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4725).
+Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4725).
+Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4725).
+
+Prestations de la Confédération. O
+
+341.1
+
 2 La convention de prestations est signée pour une durée de quatre ans. Elle est
 
 renouvelée dès le moment où l’OFJ a vérifié les conditions mises à la reconnaissance et s’est assuré qu’elles continuent d’être remplies.
-3 Toute modification des services proposés entraîne une adaptation de la convention
-
-de prestations au 1er janvier de l’année suivante.
+3 ...19
 
 Chapitre 2
 Section 1
@@ -448,14 +502,7 @@ place (art. 4, al. 2, LPPM).
 2 Dans des cas particuliers, notamment lorsque l’application du forfait par place
 
 aboutit à un écart de plus de 30 % par rapport aux coûts devisés reconnus, les contributions peuvent être calculées sur la base du décompte.
-
-6
-
-Exécution des peines
-
 Art. 13
-
-341.1
 
 Frais de construction reconnus
 
@@ -487,6 +534,17 @@ l’équipement et l’ameublement initiaux de l’établissement.
 
 considération dans la mesure où elle est indispensable à la formation et à l’occupation des pensionnaires.
 3 Les frais secondaires de construction et les frais d’entretien ne sont pas reconnus.
+
+19
+
+Abrogé par le ch. I de l’O du 19 oct. 2011, avec effet au 1er janv. 2012 (RO 2011 4725).
+
+7
+
+341.1
+
+Exécution des peines
+
 4 Au surplus, le calcul des frais de construction reconnus se fonde sur les directives
 
 de la Conférence en matière de subventions de construction.
@@ -505,7 +563,7 @@ prix et au renchérissement
 
 ments prévus dans les sections 2 et 3 en accord avec le Département fédéral des
 finances (DFF). Conformément à l’art. 10 de la loi fédérale du 18 mars 2005 sur la
-procédure de consultation3, les milieux intéressés doivent être consultés au préalable.
+procédure de consultation20, les milieux intéressés doivent être consultés au préalable.
 2 Il revoit périodiquement les forfaits et suppléments qu’il a fixés et les ajuste en
 
 accord avec le DFF. Dans l’intervalle, l’OFJ les adapte chaque année à l’évolution
@@ -514,16 +572,6 @@ des prix en se fondant sur l’indice suisse des prix de la construction.
 
 directives de la Conférence en matière de subventions de construction. Cette adaptation a lieu à la faveur du dernier paiement effectué au terme de la construction, de
 l’agrandissement ou de la transformation.
-
-3
-
-RS 172.061
-
-7
-
-341.1
-
-Prestations de la Confédération - O
 
 Section 2
 
@@ -549,6 +597,17 @@ Art. 17
 Forfait par place
 
 1 Le DFJP fixe un forfait par place en établissement d’éducation.
+
+20
+
+8
+
+RS 172.061
+
+Prestations de la Confédération. O
+
+341.1
+
 2 Pour les secteurs déterminants de l’établissement, les forfaits sont fixés en francs
 
 pour la surface maximale y donnant droit. Le calcul est réalisé sur la base des frais
@@ -566,52 +625,41 @@ Art. 18
 
 Suppléments et réductions
 
-1 Le DFJP fixe les suppléments suivants:
-
-8
+1 Le DFJP fixe des suppléments pour les frais suivants:
 
 a.
 
-pour la construction d’un bâtiment destiné à l’hébergement du personnel
-indispensable au fonctionnement de l’établissement, le supplément est fixé
-en fonction du niveau général des prix de la construction;
+construction d’un bâtiment destiné à l’hébergement du personnel indispensable au fonctionnement de l’établissement; le supplément est fixé en fonction du niveau général des prix de la construction;
 
 b.
 
-pour la construction d’une salle de gymnastique, le supplément correspond
-au prix unitaire pour une petite salle simple selon les directives de l’Office
-fédéral de la formation professionnelle et de la technologie;
+construction d’une salle de gymnastique; le supplément correspond au coût
+de la construction d’une salle simple de 260 m2;
 
 c.
 
-pour les frais supplémentaires dus à la construction d’une école;
+construction d’une école;
 
 d.
 
-pour les ateliers qui sont indispensables selon le concept de l’établissement
-et qui dépassent les superficies prévues dans les établissements modèles;
-pour des ateliers qui servent à la production et dont les équipements
-occupent une surface plus grande, un autre supplément est octroyé;
+construction d’ateliers qui sont indispensables selon le plan pédagogique de
+l’établissement et qui dépassent les superficies prévues dans les établissements modèles; un autre supplément est octroyé pour les ateliers qui servent
+à la production et dont les équipements occupent une surface plus grande;
 
 e.
 
-pour l’infrastructure minimale nécessaire aux établissements d’éducation de
-quinze places ou moins; le supplément est calculé en pour cent;
-
-Exécution des peines
-
-341.1
+construction de l’infrastructure minimale nécessaire aux établissements
+d’éducation de quinze places ou moins; le supplément est calculé en pourcent;
 
 f.
 
-pour les travaux d’aménagement extérieur et pour l’équipement mobile de
-nouvelles constructions; les suppléments sont calculés en pour cent des forfaits par place;
+travaux d’aménagement extérieur et équipement mobile de nouvelles constructions; les suppléments sont calculés en pour-cent des forfaits par place;
 
 g.
 
-pour les frais supplémentaires qui sont consacrés au renforcement du caractère fermé d’un établissement et qui excèdent le cadre habituel des mesures
-de sécurité à prendre par un établissement; le supplément pour la sécurité est
-fixé par place.
+frais supplémentaires qui sont consacrés au renforcement du caractère fermé
+d’un établissement et qui excèdent le cadre habituel des mesures de sécurité
+(supplément pour la sécurité); le supplément est fixé par place.21
 
 2 En cas de transformation d’un bâtiment, les forfaits par place et le supplément de
 
@@ -619,6 +667,18 @@ sécurité alloué le cas échéant sont réduits par un facteur de correction. 
 compte du degré d’intervention et de la part de renouvellement. Les subventions
 pour les aménagements extérieurs et l’équipement mobile correspondent aux frais
 effectifs reconnus.
+
+21
+
+Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4725).
+
+9
+
+341.1
+
+Exécution des peines
+
 3 Dans le cas des établissements d’éducation dont une partie seulement de l’activité
 correspond aux tâches selon l’art. 2, LPPM, le forfait est réduit (art. 4, al. 3, LPPM)
 proportionnellement à la part des journées de séjour non reconnues (art. 1, al. 2,
@@ -632,9 +692,24 @@ Art. 19
 
 Forfait par place
 
-1 Le DFJP fixe des forfaits par place pour les trois établissements modèles «de type
+1 Le DFJP fixe des forfaits par place pour les types d’établissements suivants:
 
-fermé», «de type ouvert» et «prison de district».
+a.
+
+établissement fermé;
+
+b.
+
+établissement ouvert;
+
+c.
+
+prison.22
+
+1bis Les établissements de type fermé et les établissements de type ouvert servent
+
+exclusivement à l’exécution des peines et des mesures au sens de la LPPM; les
+prisons ne servent que partiellement à ces fins.23
 2 Pour les secteurs déterminants de l’établissement, les forfaits sont fixés en francs
 
 pour la surface maximale y donnant droit. Le calcul est réalisé sur la base des frais
@@ -647,39 +722,115 @@ supplément pour la sécurité.
 4 Le forfait par place alloué pour les nouvelles constructions est versé uniquement si
 
 les superficies ne sont pas inférieures aux planchers fixés par le DFJP.
-Art. 20
+Art. 2024
 
-Suppléments, majorations et restrictions
+Suppléments pour la sécurité
 
-1 Pour les frais supplémentaires qui sont consacrés au renforcement du caractère
+1 Un supplément pour la sécurité fixé par place est alloué pour les frais supplémen-
 
-fermé d’un établissement et qui excèdent le cadre habituel des mesures de sécurité à
-prendre par un établissement, un supplément pour la sécurité est fixé par place.
-2 Pour les places en secteur de haute sécurité, le supplément pour la sécurité est
-doublé.
-3 Dans le cas des exploitations qui sont affectées aux deux tiers à la production
+taires qui sont consacrés au renforcement du caractère fermé d’un établissement et
+qui excèdent le cadre habituel des mesures de sécurité à prendre par un établissement.
+2 Un supplément est alloué au surplus pour les places situées en secteur de haute
 
-industrielle, le forfait pour le secteur «travail» est majoré.
-9
+sécurité.
+
+22
+23
+24
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4725).
+Introduit par le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4725).
+Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4725).
+
+Prestations de la Confédération. O
+
+Art. 20a25
 
 341.1
 
-Prestations de la Confédération - O
+Suppléments pour les établissements de petite taille et réduction pour
+les établissements de grande taille
 
-4 En cas de construction d’un nouvel établissement, des suppléments sont fixés pour
+1 Un supplément calculé en pour-cent du prix des secteurs est alloué aux établisse-
 
-les aménagements extérieurs et l’équipement mobile; ils sont calculés en pour cent
-des forfaits par place, y compris, le cas échéant, le supplément pour la sécurité.
-5 En cas de transformation d’un établissement, les forfaits et le supplément pour la
-sécurité alloué le cas échéant sont réduits par un facteur de correction. Celui-ci tient
-compte du degré d’intervention et de la part de renouvellement. Les subventions
-pour les aménagements extérieurs et l’équipement mobile correspondent au frais
-effectifs reconnus.
-6 Dans le cas des établissements dont une partie seulement de l’activité correspond
+ments de petite taille des types suivants, pour l’infrastructure minimale dont ils ont
+besoin:
+a.
 
-aux tâches selon l’art. 2, LPPM, le forfait est alloué proportionnellement à la part
-des journées de séjour enregistrées pour des personnes placées en vertu du code
-pénal (art. 4, al. 3, LPPM).
+prisons comptant 39 places au plus;
+
+b.
+
+établissements ouverts et établissements fermés comptant 49 places au plus.
+
+2 Une réduction calculée en pour-cent du prix des secteurs est accordée aux établis-
+
+sements comptant plus de 200 places.
+Art. 20b26
+
+Suppléments pour les aménagements extérieurs et
+l’équipement mobile en cas de nouvelles constructions et
+de transformations
+
+1 En cas de nouvelle construction, des suppléments sont fixés pour les aménage-
+
+ments extérieurs et l’équipement mobile; ils sont alloués en pour-cent des forfaits
+par place.
+2 En cas de transformation d’un bâtiment, les forfaits sont réduits par un facteur de
+
+correction. Celui-ci tient compte du degré d’intervention et de la part de renouvellement. Les subventions pour les aménagements extérieurs et pour l’équipement
+mobile correspondent aux frais effectifs reconnus.
+Art. 20c27
+
+Suppléments pour la construction des locaux destinés au sport,
+à la thérapie et à la formation
+
+1 Un supplément calculé en fonction de la surface est alloué pour la construction de
+
+bâtiments destinés à la pratique du sport.
+2 Un supplément calculé en fonction de la surface est alloué pour la construction des
+
+locaux spécialement affectés à l’exécution, dans les établissements fermés, des
+mesures thérapeutiques ordonnées en vertu de l’art. 59, al. 3, du code pénal28.
+3 Un supplément calculé en fonction de la surface est alloué pour la construction de
+
+locaux destinés à la formation.
+4 La surface de référence correspondant au secteur «travail» est augmentée pour la
+
+construction d’exploitations affectées à certains types d’activités nécessitant une
+plus grande surface.
+
+25
+26
+27
+28
+
+Introduit par le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4725).
+Introduit par le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4725).
+Introduit par le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4725).
+RS 311.0
+
+11
+
+341.1
+Art. 20d29
+
+Exécution des peines
+
+Forfaits pour les établissements ne servant que partiellement à
+l’exécution des peines et mesures
+
+Les forfaits alloués aux établissements dont une partie seulement de l’activité correspond aux tâches visées à l’art. 2 LPPM sont proportionnels à la part des journées
+de séjour enregistrées pour des personnes placées en vertu du droit pénal (art. 4,
+al. 3, LPPM).
 
 Chapitre 3
 
@@ -713,9 +864,14 @@ pilote.
 
 coûts d’analyse doivent être supportés par le requérant.
 
-10
+29
 
-Exécution des peines
+12
+
+Introduit par le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4725).
+
+Prestations de la Confédération. O
 
 341.1
 
@@ -776,12 +932,12 @@ son préavis.
 
 des ou projets et leur donne connaissance de la correspondance échangée à ce sujet.
 
-11
+13
 
 341.1
 Art. 28
 
-Prestations de la Confédération - O
+Exécution des peines
 
 Délais
 
@@ -854,9 +1010,9 @@ proportion des journées de séjour reconnues, a subi un changement essentiel.
 
 un établissement privé qu’ils garantissent le droit de la Confédération au remboursement par une hypothèque à concurrence du montant des subventions.
 
-12
+14
 
-Exécution des peines
+Prestations de la Confédération. O
 
 Art. 31
 
@@ -899,7 +1055,7 @@ Art. 34
 Abrogation du droit en vigueur
 
 L’ordonnance du 29 octobre 1986 sur les prestations de la Confédération dans le
-domaine de l’exécution des peines et des mesures4 est abrogée.
+domaine de l’exécution des peines et des mesures30 est abrogée.
 Art. 35
 
 Disposition transitoire
@@ -909,26 +1065,26 @@ Disposition transitoire
 établissements d’éducation reconnus à l’entrée en vigueur de la présente
 ordonnance devront, dès le 1er janvier 2012 au plus tard, satisfaire à la condition de
 reconnaissance selon laquelle trois quarts des personnes chargées de tâches éducatives doivent avoir une formation reconnue (art.1, al. 2, let. f, et art. 3); jusque-là,
-elles restent assujetties à l’ancien droit5.
+elles restent assujetties à l’ancien droit31.
 2 Dans
 
 les cinq ans suivant l’entrée en vigueur de la présente ordonnance, les
 conventions de prestations (art. 10, al. 2) sont conclues pour une durée de un à cinq
 ans.
 
-4
-5
+30
+31
 
 [RO 1986 1941, 1989 1857, 1995 217 ch. I 1, 1996 2243 ch. I 37, 1999 2387 ch. I 1, 2001
 2393, 2004 1419]
 [RO 1986 1941, 1989 1857, 1995 217 ch. I 1, 1996 2243 ch. I 37, 1999 2387 ch. I 1, 2001
 2393, 2004 1419]
 
-13
+15
 
 341.1
 
-Prestations de la Confédération - O
+Exécution des peines
 
 3 Des subventions de construction sont allouées selon l’ancien droit:
 
@@ -951,4 +1107,4 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-14
+16
