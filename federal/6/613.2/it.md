@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/225"
 title: "Legge federale del 3 ottobre 2003 concernente la perequazione finanziaria e la compensazione degli oneri (LPFC)"
 short: "LPFC"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/225/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-225-20080101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/225/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-225-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e la compensazione degli oneri
 613.2
 
 (LPFC)
-del 3 ottobre 2003 (Stato 1° gennaio 2008)
+del 3 ottobre 2003 (Stato 1° gennaio 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 47, 48, 50 e 135 della Costituzione federale1;
@@ -255,6 +255,45 @@ rincaro.
 3 Esso stabilisce i criteri di ripartizione dopo aver sentito i Cantoni.
 4 I mezzi finanziari sono versati ai Cantoni senza vincoli di sorta.
 
+Sezione 3a:4 Correzione retroattiva dei versamenti di compensazione
+Art. 9a
+1 Il Consiglio federale corregge retroattivamente i versamenti di compensazione errati
+
+nell’ambito della perequazione delle risorse o della compensazione degli oneri
+qualora l’errore:
+a.
+
+sia dovuto a un’inesattezza di rilevamento, di trasmissione o di trattamento
+dei dati; e
+
+b.
+
+abbia rilevanti ripercussioni finanziarie per almeno un Cantone.
+
+2 Il Consiglio federale effettua la correzione al più tardi quando l’anno di calcolo
+
+interessato dall’errore è utilizzato per l’ultima volta per calcolare i versamenti di
+compensazione.
+3 Il Consiglio federale stabilisce annualmente la soglia di rilevanza delle ripercussioni
+
+finanziarie secondo il capoverso 1 lettera b. A tal fine si basa sul potenziale di risorse
+pro capite medio degli abitanti della Svizzera.
+4 Se le condizioni per la correzione sono adempiute, i versamenti di compensazione
+
+vengono adeguati alla prossima scadenza utile. All’occorrenza, l’adeguamento può
+estendersi su più anni.
+
+4
+
+4
+
+Introdotta dal n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5633;
+FF 2010 7613).
+
+Perequazione finanziaria e compensazione degli oneri
+
+613.2
+
 Sezione 4: Collaborazione intercantonale con perequazione degli oneri
 Art. 10
 
@@ -294,14 +333,7 @@ Principi della perequazione
 
 La perequazione delle prestazioni di cui profittano più Cantoni tiene conto in particolare dell’utilizzazione effettiva di tali prestazioni, dell’entità dei diritti di partecipazione nonché di considerevoli vantaggi e inconvenienti di localizzazione che ne
 derivano per ciascun Cantone.
-
-4
-
-Perequazione finanziaria e compensazione degli oneri
-
 Art. 13
-
-613.2
 
 Convenzione quadro intercantonale
 
@@ -337,6 +369,11 @@ g.
 
 in che misura i principi della collaborazione intercantonale e della perequazione degli oneri devono essere osservati nei rapporti interni tra i Cantoni e i
 loro Comuni.
+5
+
+613.2
+
+Prerequazione finanziaria
 
 Art. 14
 
@@ -379,13 +416,7 @@ trattato intercantonale.
 6 I Cantoni possono chiedere la revoca dell’obbligatorietà generale al più presto
 
 cinque anni dopo il suo conferimento.
-
-5
-
-613.2
 Art. 15
-
-Prerequazione finanziaria
 
 Obbligo di partecipazione
 
@@ -410,6 +441,12 @@ Protezione giuridica
 1 I Cantoni designano autorità giudiziarie che decidono in qualità di autorità cantonali
 
 o intercantonali di ultima istanza sui ricorsi contro le decisioni degli organi intercantonali.
+6
+
+Perequazione finanziaria e compensazione degli oneri
+
+613.2
+
 2 Se un Cantone viola un trattato o decisioni vincolanti di un organo intercantonale,
 
 ogni Cantone o l’organo intercantonale interessato può promuovere azione al Tribunale federale per quanto la procedura intercantonale di composizione delle controversie non abbia portato a un accordo.
@@ -434,12 +471,6 @@ periodo successivo.
 3 Gli effetti della collaborazione intercantonale con perequazione degli oneri sono
 illustrati separatamente.
 
-6
-
-Perequazione finanziaria e compensazione degli oneri
-
-613.2
-
 Sezione 6: Disposizioni transitorie
 Art. 19
 
@@ -462,6 +493,13 @@ suoi abitanti.
 4 Mediante decreto federale sottostante al referendum l’Assemblea federale decide
 
 l’abrogazione totale o parziale della compensazione dei casi di rigore se il suo mantenimento non risulta più necessario in base ai risultati del rapporto sull’efficacia.
+
+7
+
+613.2
+
+Prerequazione finanziaria
+
 5 Il Consiglio federale disciplina la ripartizione dei mezzi finanziari tra i Cantoni in
 
 base al loro potenziale di risorse e ai risultati del bilancio finanziario del passaggio al
@@ -494,12 +532,6 @@ vigore della nuova perequazione finanziaria per progetti avviati solo dopo la
 sua entrata in vigore sono versati solo se il conto finale del progetto realizzato
 è presentato entro tre anni dall’entrata in vigore.
 
-7
-
-613.2
-
-Prerequazione finanziaria
-
 Sezione 7: Disposizioni finali
 Art. 21
 
@@ -520,11 +552,18 @@ decreto federale, ma per due anni al massimo.
 
 la durata della proroga, il Consiglio federale può adeguare l’importo dei
 contributi secondo gli articoli 5 capoverso 2 e 9 capoverso 2.
+
+8
+
+Perequazione finanziaria e compensazione degli oneri
+
 Art. 23
+
+613.2
 
 Diritto previgente: abrogazione
 
-La legge federale del 19 giugno 19594 concernente la perequazione finanziaria tra i
+La legge federale del 19 giugno 19595 concernente la perequazione finanziaria tra i
 Cantoni è abrogata.
 Art. 24
 
@@ -532,23 +571,29 @@ Referendum ed entrata in vigore
 
 1 La presente legge sottostà al referendum facoltativo.
 2 Essa è pubblicata nel Foglio federale accettato che sia, da parte del popolo e dei
-Cantoni, il decreto federale del 3 ottobre 20035 concernente la nuova impostazione
+Cantoni, il decreto federale del 3 ottobre 20036 concernente la nuova impostazione
 della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e
 Cantoni.
 3 Il Consiglio federale ne determina l’entrata in vigore. A tal fine tiene conto dello
 stato della collaborazione intercantonale con perequazione degli oneri.
 
-Data dell’entrata in vigore: 1° gennaio 20086
-art. 20: 1° aprile 20057
+Data dell’entrata in vigore: 1° gennaio 20087
+art. 20: 1° aprile 20058
 
-4
 5
 6
 7
-
 8
 
 [RU 1959 953, 1967 1521, 1974 139, 1980 1791, 1985 1945, 1991 857 all. n. 12]
 FF 2002 2321
 O del 7 nov. 2007 (RU 2007 6821).
-DCF del 3 mar. 2005 (RU 2005 1489 1637).
+DCF del 3 mar. 2005 (RU 2005 1637).
+
+9
+
+613.2
+
+10
+
+Prerequazione finanziaria
