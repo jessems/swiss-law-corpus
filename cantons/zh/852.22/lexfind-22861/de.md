@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.22"
 title: "Verordnung über die Pflegekinderfürsorge"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/128174/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/128178/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22861"
 format: "pdf"
 ---
@@ -38,9 +38,11 @@ Kindes bei der Vormundschaftsbehörde seines Wohnortes um Bewilligung nachzusuch
 seiner Eltern, der Pflegeeltern und des Trägers der elterlichen oder
 vormundschaftlichen Gewalt enthalten.
 § 5. 1 Die Vormundschaftsbehörde überprüft das Gesuch. Sie kann
-zur Abklärung der Verhältnisse die Dienste des Bezirksjugendsekretariates beanspruchen. Die Vormundschaftsbehörde erteilt die Bewilligung, wenn die Pflegefamilie für zweckmässige Unterkunft, Pflege und
-Erziehung des Kindes Gewähr bietet.
-1. 1. 11 - 71
+zur Abklärung der Verhältnisse die Dienste des Amts für Jugend und
+Berufsberatung4 beanspruchen. Die Vormundschaftsbehörde erteilt
+die Bewilligung, wenn die Pflegefamilie für zweckmässige Unterkunft,
+Pflege und Erziehung des Kindes Gewähr bietet.
+1. 1. 12 - 75
 
 1
 
@@ -62,11 +64,15 @@ die Bewilligung entweder dauernd oder vorübergehend, für ein bestimmtes Kind o
 § 9. 1 Für die Aufnahme von Kindern, die sich nur tagsüber in der
 Pflegefamilie aufhalten, ist keine Bewilligung einzuholen.
 2 Wer sich allgemein anbietet, Kinder unter 12 Jahren regelmässig
-tagsüber in seinem Haushalt zu betreuen, muss dies dem Bezirksjugendsekretariat beziehungsweise der gemeindeeigenen Institution gemäss
-§ 15 melden.
+tagsüber in seinem Haushalt zu betreuen, muss dies dem Amt für
+Jugend und Berufsberatung4 beziehungsweise der gemeindeeigenen
+Institution gemäss § 15 melden.
 3 Die Vormundschaftsbehörde ist in allen Fällen von Tagespflege
 verpflichtet einzuschreiten, wenn sie von Missständen Kenntnis erhält.
-§ 10. 1 Die Vormundschaftsbehörde hat dem Bezirksjugendsekretariat von allen Verfügungen über Pflegekinderverhältnisse (Bewilligung, Änderung, Entzug) ein Doppel zuzustellen. Das Bezirksjugendsekretariat führt ein Verzeichnis der Pflegekinderverhältnisse.
+§ 10. 1 Die Vormundschaftsbehörde hat dem Amt für Jugend und
+Berufsberatung4 von allen Verfügungen über Pflegekinderverhältnisse
+(Bewilligung, Änderung, Entzug) ein Doppel zuzustellen. Das Amt für
+Jugend und Berufsberatung4 führt ein Verzeichnis der Pflegekinderverhältnisse.
 2 Die Einwohnerkontrolle der Gemeinde hat neu zugezogene Pflegekinder der Vormundschaftsbehörde zu melden.
 
 III. Rechte und Pflichten der Pflegeeltern
@@ -91,10 +97,8 @@ auszuhändigen.
 2 Die Pflegeeltern haben Wohnungswechsel, Beendigung des Pflegeverhältnisses sowie besondere Vorkommnisse unverzüglich der Vormundschaftsbehörde zu melden.
 
 IV. Die Aufsicht
-§ 14. Die Aufsicht über die Pflegekinderfürsorge obliegt der
-Bezirksjugendkommission. Sie kann die Ausübung der unmittelbaren
-Aufsicht dem Bezirksjugendsekretariat übertragen und dafür weitere
-geeignete Personen aus einzelnen Gemeinden beiziehen.
+§ 14.4 Die Aufsicht über die Pflegekinderfürsorge obliegt dem
+Amt für Jugend und Berufsberatung.
 § 15. Die unmittelbare Aufsicht kann auf Begehren der Gemeinde
 mit Zustimmung der Erziehungsdirektion von einer besonderen gemeindeeigenen Institution übernommen werden.
 § 16. Die Oberaufsicht über die Pflegekinderfürsorge steht dem
@@ -110,7 +114,7 @@ es vorsorglich unter Mitteilung an die Vormundschaftsbehörde sofort
 weggenommen und anderweitig untergebracht werden. Alsdann hat die
 Vormundschaftsbehörde die erforderlichen Anordnungen zu treffen.
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 3
 
@@ -130,6 +134,8 @@ OS 43, 365 und GS VI, 552.
 LS 852.2.
 3 Aufgehoben durch RRB vom 3. November 2010 (OS 65, 822; ABl 2010, 2429).
 In Kraft seit 1. Januar 2011.
+4 Fassung gemäss RRB vom 7. Dezember 2011 (OS 66, 1014; ABl 2011, 3592).
+In Kraft seit 1. Januar 2012.
 2
 
 4
