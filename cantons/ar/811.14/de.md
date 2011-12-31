@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "811.14"
 title: "Verordnung über die Heimaufsicht"
 lang: "de"
-version: "2008-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/811.14/versions/343/show_as_json"
+version: "2012-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/811.14/versions/581/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2533"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Heimaufsicht
 
 (Heimverordnung)
 
-vom 11.12.2007 (Stand 01.01.2008)
+vom 11.12.2007 (Stand 01.01.2012)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -51,18 +51,7 @@ verordnet:
 - a) übt die gesundheitspolizeiliche Aufsicht über die Heime aus,
 - b) erteilt Bewilligungen zum Betrieb von Heimen und kann diese auch widerrufen.
 
-###### Art. 3 b) Kantonale Heimkommission
-
-<sup>1</sup> Der Regierungsrat wählt eine Heimkommission.
-
-<sup>2</sup> Er achtet auf eine angemessene Vertretung der Gemeinden und der Heime.
-
-<sup>3</sup> Die Kommission
-
-- a) berät das Departement Gesundheit in allen Belangen des Heimwesens,
-- b) kann gegenüber dem Departement Gesundheit Massnahmen beantragen,
-- c) unterstützt das Departement in seinen Aufgaben,
-- d) berät und unterstützt eine bedarfsgerechte Planung im Heimbereich.
+###### Art. 3 \* …
 
 ###### Art. 4 c) Fachstelle
 
@@ -150,12 +139,14 @@ Lf. Nr. / Abl. 1063
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 11.12.2007 | 01.01.2008 | Erlass | Erstfassung | 1063 |
+| 13.12.2011 | 01.01.2012 | Art. 3 | aufgehoben | 1200 / 2011, S. 1452 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | 1063 |
+| Art. 3 | 13.12.2011 | 01.01.2012 | aufgehoben | 1200 / 2011, S. 1452 |
 
 [^1]: KV (bGS 111.1)
 [^2]: bGS 811.1
