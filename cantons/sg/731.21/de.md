@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "731.21"
 title: "Verordnung über Verfahrenskoordination und Fristen in Bausachen"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/74253/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/74254/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14701"
 format: "pdf"
 ---
@@ -83,8 +83,7 @@ neue Frist festgelegt.
 Stillstand
 Art. 7.
 1 Die Fristen stehen still während:
-a) der schriftlichen Anhörung des Gesuchstellers zum Entwurf von
-Verfügungen;
+a) der schriftlichen Anhörung des Gesuchstellers zum Entwurf von Verfügungen;
 b) der Dauer von Einigungsverhandlungen;
 c) der Sistierung des Verfahrens.
 
@@ -143,13 +142,17 @@ Amt für
 Raumentwicklung
 und
 Geoinformation
-1.2. Baute oder Anlage im Rahmen einer Sondernutzungsplanung
 Amt für
 Raumentwicklung
 und
 Geoinformation
-1.3. Baute oder Anlage innerhalb der Bauzonen bzw. bei rechtskräftigen Amt für Umwelt
-Sondernutzungsplänen, wenn ein Vorhaben nach der Gesetzgebung und Energie
+Amt für Umwelt
+und Energie
+
+1.2. Baute oder Anlage im Rahmen einer Sondernutzungsplanung
+
+1.3. Baute oder Anlage innerhalb der Bauzonen bzw. bei rechtskräftigen
+Sondernutzungsplänen, wenn ein Vorhaben nach der Gesetzgebung
 über Umweltschutz (einschliesslich Gewässerschutz), Feuerschutz
 oder Arbeitnehmerschutz zu beurteilen ist
 
@@ -191,30 +194,32 @@ und Geoinformation
 Landwirtschaftsamt
 
 Anhang 221
-Verfahren nach Art. 2 der Verordnung über Verfahrenskoordination und Fristen
-in Bausachen22
+Verfahren nach Art. 2 der Verordnung über Verfahrenskoordination und Fristen in
+Bausachen22
 Rechtsgrundlage
-Sachbereich
-1. Bundesgesetz über die Raumplanung vom Art. 24 ff.: Ausnahmebewilligungen
+1. Bundesgesetz über die Raumplanung vom
 22. Juni 1979 ( SR 700)
 2. Bundesgesetz über den Schutz der
-Art. 29 ff.: Bewilligungen zur
 Gewässer vom 24. Januar 1991 (SR
-Wasserentnahme
 814.20)
+
+3. Vollzugsgesetz zur eidgenössischen
+Gewässerschutzgesetzgebung vom
+11. April 1996 (sGS 752.2)
+4. Waldgesetz vom 4. Oktober 1991 (SR
+921.0)
+
+Sachbereich
+Art. 24 ff.: Ausnahmebewilligungen
+Art. 29 ff.: Bewilligungen zur
+Wasserentnahme
 Art. 38 Abs. 2: Ausnahmebewilligungen zum
 Überdecken oder Eindolen von
 Fliessgewässern
 Art. 39 Abs. 2: Bewilligungen für
 Schüttungen in Seen
-3. Vollzugsgesetz zur eidgenössischen
 Art. 34 Abs. 2: Ausnahmebewilligungen zur
-Gewässerschutzgesetzgebung vom
 Abweichung von Schutzzonenreglementen
-11. April 1996 (sGS 752.2)
-4. Waldgesetz vom 4. Oktober 1991 (SR
-921.0)
-
 Art. 5 f.: Rodungsbewilligungen
 Art. 16 Abs. 2: Bewilligungen für nachteilige
 Nutzungen im Wald
@@ -301,8 +306,23 @@ Gemeinde
 vollständige
 Gesuchsunterlagen
 
-unverzüglich politische
+- Eingangskontrolle und unverzüglich politische
 Gemeinde
+Prüfung der
+Gesuchsunterlagen auf
+Vollständigkeit
+- öffentliche Auflage und
+Weiterleitung der
+Gesuchsunterlagen mit
+erster kurzer
+Stellungnahme an die
+federführende Stelle
+des Kantons
+- Weiterleitung der
+Einsprachen und der
+Stellungnahme des
+Gesuchstellers dazu an
+die federführende Stelle
 
 vollständige
 Gesuchsunterlagen
@@ -329,23 +349,8 @@ Einsprachen
 die Mitwirkung von Stellen
 des Kantons erfordert
 
-2.1. - Eingangskontrolle und
+2.1.
 
-Prüfung der
-Gesuchsunterlagen auf
-Vollständigkeit
-- öffentliche Auflage und
-Weiterleitung der
-Gesuchsunterlagen mit
-erster kurzer
-Stellungnahme an die
-federführende Stelle
-des Kantons
-- Weiterleitung der
-Einsprachen und der
-Stellungnahme des
-Gesuchstellers dazu an
-die federführende Stelle
 2.2. Aufgaben nach Art. 5 lit. b und c
 des Gesetzes über die
 Verfahrenskoordination in
@@ -467,6 +472,10 @@ b) mit Vorprüfung und ohne
 Differenzen zum Ergebnis der
 Vorprüfung
 
+4
+
+???
+
 vollständige
 Gesuchsunterlagen
 
@@ -490,11 +499,28 @@ Raumentwicklung
 und
 Geoinformation
 
-1 nGS 34-13. In Vollzug ab 1. April1999. Geändert durch Nachtrag vom
+4.27 Stellungnahme zur
+Voruntersuchung und zum
+Pflichtenheft (Art. 20 des
+Einführungsgesetzes zur
+eidgenössischen
+Umweltschutzgesetzgebung
+vom 19. April 2011 28)
+
+8 Wochen
+
+Amt für Umwelt Zustellung der
+und Energie
+vollständigen
+Gesuchsunterlagen an
+das Amt für Umwelt und
+Energie
+
+1 nGS 34-13. In Vollzug ab 1. April 1999. Geändert durch Nachtrag vom
 21. Dezember 2004, nGS 40-28; Abschnitt II Ziff. 46 des VI. Nachtrags zum
-
 GeschR vom 30. Oktober 2007, nGS 42-101 (sGS 141.3); Art. 24 der
-Wasserbauverordnung vom 10. November 2009, nGS 45-18 (sGS 734.11).
+Wasserbauverordnung vom 10. November 2009, nGS 45-18 (sGS 734.11);
+Art. 27 der V zum EG-USG vom 13. Dezember 2011, nGS 47-22 (sGS 672.11).
 2 sGS 731.2.
 3 sGS 731.1.
 4 Fassung gemäss Nachtrag.
@@ -520,3 +546,5 @@ Wasserbauverordnung vom 10. November 2009, nGS 45-18 (sGS 734.11).
 24 sGS 731.21.
 25 sGS 731.2.
 26 sGS 731.1.
+27 Eingefügt durch V zum EG zur USG
+28 sGS 672.1.
