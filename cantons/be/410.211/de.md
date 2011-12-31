@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "410.211"
 title: "Dekret über die Wahl der Abgeordneten in die evangelisch-reformierte Kirchensynode"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/118826/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/118845/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21543"
 format: "pdf"
 ---
@@ -110,8 +110,9 @@ eingereichten Wahlvorschlägen, mit der Weisung, den öffentlichen Wahlgang durc
 Kirchgemeindeversammlungen oder, wo dies vorgesehen ist, nach dem Urnensystem.
 3 Im übrigen sind die Bestimmungen der Verordnung über die kirchlichen Stimmregister und das
 
-Verfahren bei kirchlichen Wahlen und Abstimmungen [Aufgehoben, jetzt V vom 31. 5. 2006 über die
-Pfarrwahlen; BSG 410.131] sinngemäss anzuwenden.
+Verfahren bei kirchlichen Wahlen und Abstimmungen [Aufgehoben, jetzt V vom 19. 10. 2011 über das
+Arbeitsverhältnis der Inhaberinnen und Inhaber von Pfarr- und Hilfspfarrstellen, BSG 414.311] sinngemäss
+anzuwenden.
 Art. 9
 Zweiter Wahlgang
 1 Muss ein zweiter Wahlgang durchgeführt werden, so trifft der Regierungsstatthalter die erforderlichen
@@ -180,15 +181,14 @@ Bern, 11. Dezember 1985
 Im Namen des Grossen Rates
 Der Präsident: Rentsch
 Der Vizestaatsschreiber: Lundsgaard-Hansen
-Anhang I
-zum Dekret vom 11. Dezember 1985 über die Wahl der Abgeordneten in die evangelisch-reformierte
-Kirchensynode
-Die Umschreibung der Wahlkreise gemäss Artikel 2 dieses Dekrets lautet wie folgt:
+Anhang I [Fassung vom 14. 12. 2011]
+Zu Artikel 2 Absatz 3
+Umschreibung der Wahlkreise
 Wahlkreis
 
 Kirchgemeinden
 
-Amtsbezirke
+Amtsbezirk
 
 1. Interlaken-Oberhasli
 
@@ -196,10 +196,6 @@ Beatenberg
 Brienz
 Grindelwald
 Gsteig-Interlaken
-
-Interlaken
-Oberhasli
-
 Habkern
 Lauterbrunnen
 Leissigen
@@ -209,6 +205,10 @@ Gadmen
 Guttannen
 Innertkirchen
 Meiringen
+
+Interlaken
+Oberhasli
+
 2. Frutigen-Niedersimmental
 
 Adelboden
@@ -231,9 +231,8 @@ Niedersimmental
 
 Boltigen
 Lenk
-St. Stephan
+St. Stefan
 Zweisimmen
-Abländschen
 Gsteig
 Lauenen
 Saanen
@@ -252,19 +251,17 @@ Amsoldingen
 Blumenstein
 Buchen
 Buchholterberg
-Heimberg [Eingefügt am 7. 5.
-
-Thun
-(paroisse française:
-Thun und Niedersimmental)
-
-1987]
-
+Heimberg
 Hilterfingen
 Sigriswil
 Schwarzenegg
 Steffisburg
 Thierachern
+
+Thun
+(paroisse française:
+Thun und Niedersimmental)
+
 5. Seftigen
 
 Belp
@@ -282,10 +279,9 @@ Thun
 
 6. Schwarzenburg
 
-Albligen
 Guggisberg
 Rüschegg
-Wahlern
+Schwarzenburg
 
 Schwarzenburg
 
@@ -440,7 +436,7 @@ Aarberg
 Bargen BE
 Grossaffoltern
 Kallnach
-Kappelen
+Kappelen-Werdt
 Lyss
 Meikirch
 Radelfingen
@@ -475,19 +471,16 @@ Siselen
 Vinelz
 Bürglen
 Gottstatt
-Ligerz
+Pilgerweg Bielersee
 Täuffelen
-Twann
 
 Erlach
 Nidau
 
 19. Biel
 
-Biel-Stadt
-Biel-Bözingen
-Biel-Madretsch
-Biel-Mett
+Biel, Deutschsprachige
+Kirchgemeinde (GKG)
 Nidau
 Sutz
 
@@ -496,36 +489,27 @@ Nidau
 
 20. Bienne-Jura bernois-Laufen
 
-Bienne-Ville
-Bienne-Madretsch
-Bienne-Mâche-Boujean
+Bienne, Paroisse française
+(GKG)
 Diesse
 La Neuveville
 Nods
 Corgémont-Cortébert
-Corgémont deutsch
 Courtelary-Cormoret
 La Ferrière
-Orvin
-Péry
 Renan BE
 Saint-Imier
-Saint-Imier deutsch
 Sonceboz-Sombeval
 Sonvilier
-Tramelan
-Vauffelin
 Villeret
 Bévilard
 Court
 Grandval
 Moutier
-Moutier deutsch
 Sornetan
 Reconvilier
+Rondchâtel
 Tavannes
-Tavannes deutsch
-Laufen
 
 Biel
 La Neuveville
@@ -558,7 +542,6 @@ Solothurn
 Anhang II [Fassung vom 28. 3. 2006]
 zum Dekret vom 11. Dezember 1985 über die Wahl der Abgeordneten in die evangelisch-reformierte
 Kirchensynode
-
 Verzeichnis der zuständigen Regierungsstatthalterämter
 Wahlkreis
 
@@ -677,6 +660,7 @@ GS 1993/696, in Kraft am 1. 1. 1994
 BAG 08–135, in Kraft am 1. 1. 2010
 29.10.2008 V
 BAG 08–123, in Kraft am 1. 1. 2009
-
 26.1.2010 D
 über die politischen Rechte, BAG 10–84 (II.), in Kraft am 1. 1. 2011
+14.12.2011 G
+über die Organisation des Regierungsrates und der Verwaltung, BAG 12–7 (II.), in Kraft am 1. 1. 2012
