@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convention du 16 novembre 1989 contre le dopage (avec annexe)"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20110101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approuvée par l’Assemblée fédérale le 22 septembre 19921
 Instrument de ratification déposé par la Suisse le 5 novembre 1992
 Entrée en vigueur pour la Suisse le 1er janvier 1993
 
-(Etat le 1er janvier 2011)
+(Etat le 1er janvier 2012)
 
 Préambule
 Les Etats membres du Conseil de l’Europe, les autres Etats parties à la Convention
@@ -28,24 +28,25 @@ Convention,
 considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
 entre ses membres afin de sauvegarder et de promouvoir les idéaux et les principes
 qui sont leur patrimoine commun et de favoriser leur progrès économique et social;
-Conscients que le sport doit jouer un rôle important dans la protection de la santé,
+conscients que le sport doit jouer un rôle important dans la protection de la santé,
 dans l’éducation morale et physique et dans la promotion de la compréhension internationale;
-Préoccupés par l’emploi de plus en plus répandu de produits et de méthodes de
+préoccupés par l’emploi de plus en plus répandu de produits et de méthodes de
 dopage parmi les sportifs dans l’ensemble du sport et par ses conséquences pour la
 santé des pratiquants et pour l’avenir du sport;
-Attentifs au fait que ce problème met en danger les principes éthiques et les valeurs
+attentifs au fait que ce problème met en danger les principes éthiques et les valeurs
 éducatives consacrés par la Charte olympique, la Charte internationale du sport et de
 l’éducation physique de l’Unesco et la Résolution (76) 41 du Comité des Ministres
 du Conseil de l’Europe, connue sous le titre «Charte européenne du sport pour tous»;
-Considérant les règlements politiques et déclarations adoptés par les organisations
+considérant les règlements politiques et déclarations adoptés par les organisations
 sportives internationales dans le domaine de la lutte contre le dopage;
-Conscients que les pouvoirs publics et les organisations sportives volontaires ont des
+conscients que les pouvoirs publics et les organisations sportives volontaires ont des
 responsabilités complémentaires dans la lutte contre le dopage dans le sport et, en
 particulier, dans la garantie du bon déroulement – sur la base du principe du fair play
 – des manifestations sportives, ainsi que dans la protection de la santé de ceux qui y
 prennent part;
-Reconnaissant que ces pouvoirs et organisations doivent collaborer à tous les niveaux appropriés;
-Rappelant les résolutions sur le dopage adoptées par la Conférence des ministres
+reconnaissant que ces pouvoirs et organisations doivent collaborer à tous les niveaux
+appropriés;
+rappelant les résolutions sur le dopage adoptées par la Conférence des ministres
 européens responsables du Sport et en particulier la Résolution no 1 adoptée à la
 6e Conférence à Reykjavik en 1989;
 
@@ -61,16 +62,16 @@ RS 0.440.1
 
 Substances thérapeutiques. Matériel médical et de laboratoire
 
-Rappelant que le Comité des Ministres du Conseil de l’Europe a déjà adopté la Résolution (67) 12 sur le doping des athlètes, la Recommandation no R (79) 8 concernant le dopage dans le sport, la Recommandation no R (84) 19 relative à la «Charte
+rappelant que le Comité des Ministres du Conseil de l’Europe a déjà adopté la Résolution (67) 12 sur le doping des athlètes, la Recommandation no R (79) 8 concernant le dopage dans le sport, la Recommandation no R (84) 19 relative à la «Charte
 européenne contre le dopage dans le sport», et la Recommandation no R (88) 12
 concernant l’institution de contrôles antidopage sans préavis hors compétition;
-Rappelant la Recommandation no 5 sur le dopage par la 2e Conférence internationale
+rappelant la Recommandation no 5 sur le dopage par la 2e Conférence internationale
 des ministres et hauts fonctionnaires responsables de l’Education physique du Sport,
 organisée par l’Unesco à Moscou (1988);
-Résolus, toutefois, à poursuivre et à renforcer leur coopération en vue de réduire et,
-à terme, d’éliminer le dopage dans le sport en tenant compte des valeurs éthiques et
+résolus, toutefois, à poursuivre et à renforcer leur coopération en vue de réduire et, à
+terme, d’éliminer le dopage dans le sport en tenant compte des valeurs éthiques et
 des mesures pratiques contenues dans ces instruments,
-Sont convenus de ce qui suit:
+sont convenus de ce qui suit:
 Art. 1
 
 But de la Convention
@@ -83,7 +84,7 @@ Art. 2
 
 Définition et champ d’application de la Convention
 
-(1) Aux fins de la présente Convention:
+1) Aux fins de la présente Convention:
 a)
 
 on entend par «dopage dans le sport» l’administration aux sportifs ou l’usage
@@ -100,7 +101,7 @@ c)
 
 on entend par «sportifs», les personnes des deux sexes qui participent habituellement à des activités sportives organisées.
 
-(2) Tant qu’une liste des classes pharmacologiques interdites d’agents de dopage et
+2) Tant qu’une liste des classes pharmacologiques interdites d’agents de dopage et
 de méthodes de dopage n’aura pas été approuvée par le groupe de suivi en vertu de
 l’article 11.1.b, la liste de référence contenue dans l’annexe à la présente Convention
 s’applique.
@@ -108,16 +109,16 @@ Art. 3
 
 Coordination au plan intérieur
 
-(1) Les Parties coordonnent les politiques et les actions de leurs services gouvernementaux et autres organismes publics concernés par la lutte contre le dopage dans le
+1) Les Parties coordonnent les politiques et les actions de leurs services gouvernementaux et autres organismes publics concernés par la lutte contre le dopage dans le
 sport.
 
 2
 
 0.812.122.1
 
-Dopage - conv.
+Dopage. Conv.
 
-(2) Elles veillent à ce qu’il y ait application pratique de cette Convention et, en particulier, à satisfaire aux exigences de l’article 7, en confiant, le cas échéant, la mise
+2) Elles veillent à ce qu’il y ait application pratique de cette Convention et, en particulier, à satisfaire aux exigences de l’article 7, en confiant, le cas échéant, la mise
 en œuvre de certaines dispositions de la présente Convention à une autorité sportive
 gouvernementale ou non gouvernementale désignée à cet effet, ou à une organisation
 sportive.
@@ -126,13 +127,12 @@ Art. 4
 Mesures destinées à limiter la disponibilité et l’utilisation d’agents
 de dopage et de méthodes de dopage interdits
 
-(1) Les Parties adoptent, selon les cas, une législation, des règlements ou des mesures administratives pour réduire la disponibilité (et, notamment, des dispositions visant à contrôler la circulation, la détention, l’importation, la distribution et la vente)
+1) Les Parties adoptent, selon les cas, une législation, des règlements ou des mesures administratives pour réduire la disponibilité (et, notamment, des dispositions visant à contrôler la circulation, la détention, l’importation, la distribution et la vente)
 ainsi que l’utilisation dans le sport d’agents et de méthodes de dopage interdits et, en
 particulier, de stéroïdes anabolisants.
-(2) A cette fin, les Parties ou, le cas échéant, les organisations non gouvernementales compétentes subordonnent les critères d’octroi des subventions publiques aux
-organisations sportives à l’application effective, par celles-ci, des réglementations
-antidopage.
-(3) Par ailleurs, les Parties:
+2) A cette fin, les Parties ou, le cas échéant, les organisations non gouvernementales
+compétentes subordonnent les critères d’octroi des subventions publiques aux organisations sportives à l’application effective, par celles-ci, des réglementations antidopage.
+3) Par ailleurs, les Parties:
 a)
 
 aident leurs organisations sportives à financer les contrôles et les analyses
@@ -155,12 +155,12 @@ d)
 encouragent et facilitent la conclusion, par les organisations sportives, d’accords autorisant des équipes de contrôle antidopage dûment agrées à faire
 subir des tests à leurs membres dans d’autres pays.
 
-(4) Les Parties se réservent le droit d’adopter des règlements antidopage et d’organiser des contrôles antidopage de leur propre initiative et sous leur propre responsabilité à condition qu’ils soient compatibles avec les principes pertinents de la présente Convention.
+4) Les Parties se réservent le droit d’adopter des règlements antidopage et d’organiser des contrôles antidopage de leur propre initiative et sous leur propre responsabilité à condition qu’ils soient compatibles avec les principes pertinents de la présente Convention.
 Art. 5
 
 Laboratoires
 
-(1) Chaque Partie s’engage:
+1) Chaque Partie s’engage:
 a)
 
 soit à créer ou à faciliter la création sur son territoire d’un ou de plusieurs
@@ -176,7 +176,7 @@ Substances thérapeutiques. Matériel médical et de laboratoire
 soit à aider ses organisations sportives à avoir accès un tel laboratoire sur le
 territoire d’une autre Partie.
 
-(2) Ces laboratoires sont encouragés à:
+2) Ces laboratoires sont encouragés à:
 a)
 
 prendre les mesures adéquates pour recruter et retenir, former et recycler un
@@ -198,13 +198,13 @@ Art. 6
 
 Education
 
-(1) Les Parties s’engagent à élaborer et à mettre en œuvre, le cas échéant en collaboration avec les organisations sportives concernées et avec les moyens de communication de masse, des programmes éducatifs et des campagnes d’information mettant en relief les dangers pour la santé inhérents au dopage et l’atteinte aux valeurs
-éthiques du sport. Ces programmes et campagnes s’adressent à la fois aux jeunes
-dans les établissements scolaires et les clubs sportifs et à leurs parents, ainsi qu’aux
+1) Les Parties s’engagent à élaborer et à mettre en œuvre, le cas échéant en collaboration avec les organisations sportives concernées et avec les moyens de communication de masse, des programmes éducatifs et des campagnes d’information mettant
+en relief les dangers pour la santé inhérents au dopage et l’atteinte aux valeurs éthiques du sport. Ces programmes et campagnes s’adressent à la fois aux jeunes dans
+les établissements scolaires et les clubs sportifs et à leurs parents, ainsi qu’aux
 athlètes adultes, aux responsables et directeurs sportifs, et aux entraîneurs. Pour les
 personnes travaillant dans le domaine médical, ces programmes éducatifs soulignent
 l’importance du respect de la déontologie médicale.
-(2) Les Parties s’engagent à encourager et à promouvoir, en collaboration avec les
+2) Les Parties s’engagent à encourager et à promouvoir, en collaboration avec les
 organisations sportives régionales, nationales et internationales concernées, des recherches relatives à l’élaboration de programmes d’entraînement physiologique et
 psychologique fondés sur des bases scientifiques et respectueux de l’intégrité de la
 personne humaine.
@@ -213,11 +213,11 @@ Art. 7
 Collaboration avec les organisations sportives concernant
 les mesures que celles-ci doivent prendre
 
-(1) Les Parties s’engagent à encourager leurs organisations sportives et, à travers
+1) Les Parties s’engagent à encourager leurs organisations sportives et, à travers
 celles-ci, les organisations sportives internationales, à élaborer et appliquer toutes les
 mesures appropriées relevant de leur compétence pour lutter contre le dopage dans le
 sport.
-(2) A cette fin, elles encouragent leurs organisations sportives à clarifier et à harmoniser leurs droits, obligations et devoirs respectifs, en particulier en harmonisant
+2) A cette fin, elles encouragent leurs organisations sportives à clarifier et à harmoniser leurs droits, obligations et devoirs respectifs, en particulier en harmonisant
 leurs:
 a)
 
@@ -225,7 +225,7 @@ a)
 
 règlements antidopage sur la base des règlements adoptés par les organisations sportives internationales compétentes;
 
-Dopage - conv.
+Dopage. Conv.
 
 0.812.122.1
 
@@ -257,7 +257,7 @@ procédures de reconnaissance mutuelle des suspensions et autres sanctions
 imposées par d’autres organisations sportives dans le pays même ou dans un
 autre pays.
 
-(3) En outre, les Parties encouragent leurs organisations sportives à:
+3) En outre, les Parties encouragent leurs organisations sportives à:
 a)
 
 instituer, en nombre suffisant pour être efficaces, des contrôles antidopage
@@ -301,9 +301,9 @@ Substances thérapeutiques. Matériel médical et de laboratoire
 
 Coopération internationale
 
-(1) Les Parties coopèrent étroitement dans les domaines couverts par la présente
+1) Les Parties coopèrent étroitement dans les domaines couverts par la présente
 Convention et encouragent une coopération analogue entre leurs organisations sportives.
-(2) Les Parties s’engagent à:
+2) Les Parties s’engagent à:
 a)
 
 encourager leurs organisations sportives à œuvrer en faveur de l’application
@@ -320,7 +320,7 @@ instituer une coopération bilatérale et multilatérale entre leurs organismes,
 autorités et organisations compétents, aux fins d’attendre, également sur le
 plan international, les objectifs énoncés à l’article 4.1.
 
-(3) Les Parties, qui disposent de laboratoires créés ou fonctionnant conformément
+3) Les Parties, qui disposent de laboratoires créés ou fonctionnant conformément
 aux critères définis à l’article 5, s’engagent à aider les autres Parties à acquérir l’expérience, la compétence et les techniques que leur sont nécessaires à la création de
 leurs propres laboratoires.
 Art. 9
@@ -333,13 +333,13 @@ Art. 10
 
 Groupe de suivi
 
-(1) Il est constitué, aux fins de la présente Convention, un groupe de suivi.
-(2) Toute Partie peut se faire représenter au sein du groupe de suivi par un ou plusieurs délégués. Chaque Partie a droit à une voix.
-(3) Tout Etat mentionné à l’article 14.1, qui n’est pas partie à la présente Convention, peut se faire représenter au groupe de suivi par un observateur.
-(4) Le groupe de suivi peut, à l’unanimité, inviter tout Etat non membre du Conseil
+1) Il est constitué, aux fins de la présente Convention, un groupe de suivi.
+2) Toute Partie peut se faire représenter au sein du groupe de suivi par un ou plusieurs délégués. Chaque Partie a droit à une voix.
+3) Tout Etat mentionné à l’article 14.1, qui n’est pas partie à la présente Convention, peut se faire représenter au groupe de suivi par un observateur.
+4) Le groupe de suivi peut, à l’unanimité, inviter tout Etat non membre du Conseil
 de l’Europe qui n’est pas partie à la Convention et toute organisation sportive ou
 professionnelle concernée à se faire représenter par un observateur à une ou plusieurs de ses réunions.
-(5) Le groupe de suivi est convoqué par le Secrétaire Général. Il tient sa première
+5) Le groupe de suivi est convoqué par le Secrétaire Général. Il tient sa première
 réunion dans les meilleurs délais et, en tout cas, moins d’un an à compter de la date
 d’entrée en vigueur de la Convention. Il se réunit par la suite chaque fois que cela
 s’avère nécessaire, à l’initiative du Secrétaire Général ou d’une Partie.
@@ -348,15 +348,16 @@ s’avère nécessaire, à l’initiative du Secrétaire Général ou d’une Pa
 
 0.812.122.1
 
-Dopage - conv.
+Dopage. Conv.
 
-(6) La majorité des Parties constitue le quorum nécessaire pour tenir une réunion du
+6) La majorité des Parties constitue le quorum nécessaire pour tenir une réunion du
 groupe de suivi.
-(7) Le groupe de suivi siège à huis clos.
-(8) Sous réserve des dispositions de la présente Convention, le groupe de suivi établi son règlement intérieur et l’adopte par consensus.
+7) Le groupe de suivi siège à huis clos.
+8) Sous réserve des dispositions de la présente Convention, le groupe de suivi établi
+son règlement intérieur et l’adopte par consensus.
 Art. 11
-(1) Le groupe de suivi est chargé de suivre l’application de la présente Convention.
-Il peut en particulier:
+1) Le groupe de suivi est chargé de suivre l’application de la présente Convention. Il
+peut en particulier:
 a)
 
 revoir de manière permanente les dispositions de la présente Convention et
@@ -394,7 +395,7 @@ g)
 
 formuler toute proposition visant à améliorer l’efficacité de la présente Convention.
 
-(2) Pour l’accomplissement de sa mission, le groupe de suivi peut, de sa propre initiative, prévoir des réunions de groupes d’experts.
+2) Pour l’accomplissement de sa mission, le groupe de suivi peut, de sa propre initiative, prévoir des réunions de groupes d’experts.
 Art. 12
 Après chacune de ses réunions, le groupe de suivi transmet au Comité des Ministres
 du Conseil de l’Europe un rapport sur ses travaux et sur le fonctionnement de la
@@ -403,7 +404,7 @@ Art. 13
 
 Amendements aux articles de la Convention
 
-(1) Des amendements aux articles de la présente Convention peuvent être proposés
+1) Des amendements aux articles de la présente Convention peuvent être proposés
 par une Partie, par le Comité des Ministres du Conseil de l’Europe ou par le groupe
 de suivi.
 
@@ -413,25 +414,26 @@ de suivi.
 
 Substances thérapeutiques. Matériel médical et de laboratoire
 
-(2) Toute proposition d’amendement est communiquée par le Secrétaire Général du
+2) Toute proposition d’amendement est communiquée par le Secrétaire Général du
 Conseil de l’Europe aux Etats mentionnés à l’article 14 et tout Etat qui a adhéré ou a
 été invité à adhérer à la présente Convention conformément aux dispositions de
 l’article 16.
-(3) Tout amendement proposé par une Partie ou par le Comité des Ministres est
+3) Tout amendement proposé par une Partie ou par le Comité des Ministres est
 communiqué au groupe de suivi au moins deux mois avant la réunion à laquelle
 l’amendement doit être étudié. Le groupe de suivi soumet au Comité des Ministres
 son avis concernant l’amendement proposé, le cas échéant, après consultation des
 organisations sportives compétentes.
-(4) Le Comité des Ministres étudie l’amendement proposé ainsi que tous avis soumis par le groupe de suivi et peut adopter l’amendement.
-(5) Le texte de tout amendement adopté par le Comité des Ministres conformément
+4) Le Comité des Ministres étudie l’amendement proposé ainsi que tous avis soumis
+par le groupe de suivi et peut adopter l’amendement.
+5) Le texte de tout amendement adopté par le Comité des Ministres conformément
 au paragraphe 4 du présent article est transmis aux Parties en vue de son acceptation.
-(6) Tout amendement adopté conformément au paragraphe 4 du présent article entre
+6) Tout amendement adopté conformément au paragraphe 4 du présent article entre
 en vigueur le premier jour du mois qui suit l’expiration d’un délai d’un mois après la
 date à laquelle toutes les Parties ont informé le Secrétaire Général de leur acceptation dudit amendement.
 
 Clauses finales
 Art. 14
-(1) La présente Convention est ouverte à la signature des Etats membres du Conseil
+1) La présente Convention est ouverte à la signature des Etats membres du Conseil
 de l’Europe, des autres Etats parties à la Convention culturelle européenne et des
 Etats non membres ayant participé à l’élaboration de la présente Convention, qui
 peuvent exprimer leur consentement à être liés par:
@@ -444,47 +446,47 @@ b)
 signature sous réserve de ratification, d’acceptation ou d’approbation, suivie
 de ratification, d’acceptation ou d’approbation.
 
-(2) Les instruments de ratification, d’acceptation ou d’approbation seront déposés
+2) Les instruments de ratification, d’acceptation ou d’approbation seront déposés
 près le Secrétaire Général du Conseil de l’Europe.
 Art. 15
-(1) La Convention entrera en vigueur le premier jour du mois suivant l’expiration
+1) La Convention entrera en vigueur le premier jour du mois suivant l’expiration
 d’un délai d’un mois après la date à laquelle cinq Etats, dont au moins quatre Etats
 membres du Conseil de l’Europe, auront exprimé leur consentement à être liés par la
 Convention conformément aux dispositions de l’article 14.
-(2) Pour tout Etat signataire qui exprimera ultérieurement son consentement à être
-lié par la Convention, celle-ci entrera en vigueur le premier jour du mois suivant
+2) Pour tout Etat signataire qui exprimera ultérieurement son consentement à être lié
+par la Convention, celle-ci entrera en vigueur le premier jour du mois suivant
 l’expiration d’un délai d’un mois après la date de la signature ou du dépôt de
 l’instrument de ratification, d’acceptation ou d’approbation.
 
 8
 
-Dopage - conv.
+Dopage. Conv.
 
 0.812.122.1
 
 Art. 16
-(1) Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du
+1) Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du
 Conseil de l’Europe, après consultation des Parties, pourra inviter tout Etat non
 membre à adhérer à la Convention, par une décision prise à la majorité prévue à
 l’article 20.d du Statut du Conseil de l’Europe3 et à l’unanimité des représentants des
 Etats contractants ayant le droit de siéger au Comité.
-(2) Pour tout Etat adhérent, la Convention entrera en vigueur le premier jour du
-mois suivant l’expiration d’un délai d’un mois après la date de dépôt de l’instrument
+2) Pour tout Etat adhérent, la Convention entrera en vigueur le premier jour du mois
+suivant l’expiration d’un délai d’un mois après la date de dépôt de l’instrument
 d’adhésion près le Secrétaire Général du Conseil de l’Europe.
 Art. 17
-(1) Tout Etat peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, désigner le ou
+1) Tout Etat peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, désigner le ou
 les territoires auxquels s’appliquera la présente Convention.
-(2) Tout Etat peut, à tout moment ultérieur, par une déclaration adressée au Secrétaire Général du Conseil de l’Europe, étendre l’application de la présente Convention à tout autre territoire désigné dans la déclaration. La Convention entrera en
+2) Tout Etat peut, à tout moment ultérieur, par une déclaration adressée au Secrétaire Général du Conseil de l’Europe, étendre l’application de la présente Convention à tout autre territoire désigné dans la déclaration. La Convention entrera en
 vigueur à l’égard de ce territoire le premier jour du mois suivant l’expiration d’un
 délai d’un mois après la date de réception de ladite déclaration par le Secrétaire
 Général.
-(3) Toute déclaration formulée en vertu des deux paragraphes précédents pourra être
+3) Toute déclaration formulée en vertu des deux paragraphes précédents pourra être
 retirée, en ce qui concerne tout territoire désigné dans cette déclaration, par notification adressée au Secrétaire Général. Le retrait prendra effet le premier jour du mois
 suivant l’expiration d’un délai de six mois après da date de réception de la notification par le Secrétaire Général.
 Art. 18
-(1) Toute Partie peut, à tout moment, dénoncer la présente Convention en adressant
+1) Toute Partie peut, à tout moment, dénoncer la présente Convention en adressant
 une notification au Secrétaire Général du Conseil de l’Europe.
-(2) La dénonciation prend effet le premier jour du mois suivant l’expiration d’un
+2) La dénonciation prend effet le premier jour du mois suivant l’expiration d’un
 délai de six mois après la date de réception de la notification par le Secrétaire Général.
 Art. 19
 Le Secrétaire Général du Conseil de l’Europe notifie aux Parties, aux autres Etats
@@ -552,20 +554,19 @@ adhérer à celle-ci.
 
 10
 
-Dopage - conv.
+Dopage. Conv.
 
 0.812.122.1
 Annexe4
 
-La liste des interdictions 2011/Code mondial antidopage:
+La liste des interdictions 2012/Code mondial antidopage:
 substances et méthodes interdites en permanence
 (en et hors compétition)
 
 4
 
-Non publiée au RO, cette annexe ne figure pas dans le présent recueil. Elle peut être
-obtenue auprès de l’Office fédéral du sport, 2532 Macolin
-(voir RO 2011 339).
+Cette annexe n’est publiée ni au RO ni au RS. Elle peut être obtenue auprès de l’Office
+fédéral du sport, 2532 Macolin (voir RO 2012 433).
 
 11
 
@@ -573,7 +574,7 @@ obtenue auprès de l’Office fédéral du sport, 2532 Macolin
 
 Substances thérapeutiques. Matériel médical et de laboratoire
 
-Champ d’application le 1er mars 20095
+Champ d’application le 19 décembre 20115
 Etats parties
 
 Ratification
@@ -617,9 +618,9 @@ Liechtenstein
 Lituanie
 Luxembourg
 Macédoine
+Malte
 Moldova*
 Monaco
-Monténégro
 
 15 novembre
 28 avril
@@ -662,39 +663,43 @@ Monténégro
 1991
 
 1er janvier
-2005
 1er juin
-1994
-1er novembre 2006
+1er novembre
 1er mai
-2004
-1er décembre 1994
-1er septembre 1991
+1er décembre
+1er septembre
 1er janvier
-2004
 1er mai
-2006
 1er janvier
-2002
 1er février
-1995
 1er août
-1992
 1er mai
-1996
 1er avril
-1994
 1er mars
-1993
 1er mars
-1990
 1er juillet
-1992
 1er janvier
-1998
 1er juin
-1990
 1er mars
+
+2005
+1994
+2006
+2004
+1994
+1991
+2004
+2006
+2002
+1995
+1992
+1996
+1994
+1993
+1990
+1992
+1998
+1990
 1991
 
 21 janvier
@@ -709,9 +714,9 @@ Monténégro
 17 mai
 21 juin
 30 mars
+3 novembre
 27 janvier
 28 novembre
-6 juin
 
 1991
 2003
@@ -725,9 +730,9 @@ Monténégro
 1996
 1996
 1994 A
+2011
 2009
 2003
-2006 S
 
 1er mars
 1er juillet
@@ -741,15 +746,9 @@ Monténégro
 1er juillet
 1er août
 1er mai
+1er janvier
 1er mars
 1er janvier
-6 juin
-
-5
-
-12
-
-Entrée en vigueur
 
 1991
 2003
@@ -763,16 +762,23 @@ Entrée en vigueur
 1996
 1996
 1994
+2012
 2009
 2004
-2006
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/traites).
+5
+
+12
+
+Entrée en vigueur
+
+RO 1995 4421, 1998 880, 1999 2857, 2000 2584, 2002 473, 2003 2371, 2004 1307, 2005
+1007, 2007 4465, 2009 1133 et 2012 433. Une version du champ d’application mise à
+jour est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
 
 0.812.122.1
 
-Dopage - conv.
+Dopage. Conv.
 
 Etats parties
 
@@ -784,9 +790,13 @@ Signature sans
 réserve de ratification
 (Si)
 
+Monténégro
 Norvège
 Pays-Bas b
-Antilles néerlandaises
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pologne
 Portugal
 République tchèque
@@ -804,8 +814,30 @@ Tunisie
 Turquie
 Ukraine
 
+6 juin
 16 novembre
 11 avril
+1er janvier
+1er janvier
+
+2006 S
+1989 Si
+1995
+2009
+2009
+
+6 juin
+1er mars
+1er juin
+1er janvier
+1er janvier
+
+2006
+1990
+1995
+2009
+2009
+
 1er janvier
 7 septembre
 17 mars
@@ -824,15 +856,6 @@ Ukraine
 22 novembre
 29 novembre
 
-*
-
-a
-b
-
-Entrée en vigueur
-
-1989 Si
-1995
 2009
 1990
 1994
@@ -851,41 +874,48 @@ Entrée en vigueur
 1993
 2001
 
-1er mars
-1990
-1er juin
-1995
 1er janvier
-2009
-1er novembre 1990
+1er novembre
 1er mai
-1994
 1er juin
-1995
 1er février
-1999
 1er mars
-1990
-1er décembre 1993
+1er décembre
 1er avril
-1991
 1er mars
-1990
 1er avril
-2001
 1er juillet
-1993
-1er septembre 1992
+1er septembre
 1er août
-1990
 1er janvier
-1993
 1er avril
-2004
 1er janvier
+1er janvier
+
+2009
+1990
 1994
-1er janvier
+1995
+1999
+1990
+1993
+1991
+1990
+2001
+1993
+1992
+1990
+1993
+2004
+1994
 2002
+
+*
+
+a
+b
+
+Entrée en vigueur
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et

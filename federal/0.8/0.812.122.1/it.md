@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convenzione del 16 novembre 1989 contro il doping (con all.)"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20110101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 22 settembre 19922
 Ratificata con strumento depositato dalla Svizzera il 5 novembre 1992
 Entrata in vigore per la Svizzera il 1° gennaio 1993
 
-(Stato 1° gennaio 2011)
+(Stato 1° gennaio 2012)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, gli altri Stati Parte della Convenzione
@@ -566,7 +566,7 @@ competizione)
 
 L'all. non è pubblicato nella RU e non figura nella presente Raccolta.
 L’elenco è ottenibile presso l’Ufficio federale dello sport, 2532 Macolin.
-(vedi RU 2011 339).
+(vedi RU 2011 339, 2012 433).
 
 11
 
@@ -574,7 +574,7 @@ L’elenco è ottenibile presso l’Ufficio federale dello sport, 2532 Macolin.
 
 Sostanze terapeutiche. Materiale medico e di laboratorio
 
-Campo d'applicazione il 26 marzo 20096
+Campo d'applicazione il 19 dicembre 20116
 Stati partecipanti
 
 Ratifica
@@ -619,7 +619,7 @@ Macedonia
 Moldova*
 Monaco
 Montenegro
-Norvegiaa
+Norvegia
 
 15 novembre
 19 settembre
@@ -745,9 +745,6 @@ Norvegiaa
 
 Entrata in vigore
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/trattati).
-
 1991
 0200
 1994
@@ -765,6 +762,11 @@ DFAE (http://www.eda.admin.ch/trattati).
 2006
 1990
 
+RU 1995 4422, 1998 879, 1999 2857, 2000 2584, 2002 473, 2003 2371, 2004 1307, 2005
+1007, 2007 4465, 2009 1133 e 2012 433.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
 0.812.122.1
 
 Convenzione contro il doping
@@ -778,8 +780,12 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Malta
 Paesi Bassi* b
-Antille olandesi
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Polonia
 Portogallo
 Regno Unito*
@@ -797,6 +803,18 @@ Tunisia
 Turchia
 Ucraina
 Ungheria
+
+3 novembre
+1° gennaio
+1° gennaio
+
+2011
+1000
+2009
+
+1° gennaio
+1° gennaio
+1° gennaio
 
 1° gennaio
 1° gennaio
@@ -818,14 +836,7 @@ Ungheria
 29 novembre
 29 gennaio
 
-*
-
-a
-b
-
-Entrata in vigore
-
-1000
+2009
 2009
 1990
 1994
@@ -845,7 +856,7 @@ Entrata in vigore
 2001
 1990 F
 
-1° gennaio 1000
+1° gennaio 2009
 1° gennaio 2009
 1° novembre 1990
 1° maggio
@@ -875,12 +886,23 @@ Entrata in vigore
 1° marzo
 1990
 
+*
+
+a
+b
+
+Entrata in vigore
+
+2012
+1000
+2009
+
 Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
 può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int
 oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
 Trattati internazionali, 3003 Berna.
-Non si applica alle isole Färoer.
+Non si applica alle isole Färoer né alla Groenlandia.
 Per il Regno in Europa.
 
 13
