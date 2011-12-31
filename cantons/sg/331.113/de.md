@@ -1,0 +1,55 @@
+---
+jurisdiction: "SG"
+number: "331.113"
+title: "Verordnung über den Kantonsanteil an den Abgeltungen der stationären Spitalleistungen"
+lang: "de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/84053/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/17018"
+format: "pdf"
+---
+
+331.113
+
+Verordnung
+über den Kantonsanteil an den Abgeltungen der stationären
+Spitalleistungen
+vom 29. März 2011 1
+Die Regierung des Kantons St.Gallen
+erlässt
+gestützt auf Art. 75 der Kantonsverfassung vom 10. Juni 2001 2 sowie in
+Ausführung der Übergangsbestimmungen zur Änderung des Bundesgesetzes
+über die Krankenversicherung vom 21. Dezember 2007 3 (Spitalfinanzierung)
+als Verordnung:
+
+Kantonsanteil
+Art. 1.
+1 Der Anteil des Kantons an den Abgeltungen der stationären Spitalleistungen
+für die Kantonseinwohnerinnen und -einwohner nach Art. 49 a des
+Bundesgesetzes über die Krankenversicherung vom 18. März 19944 beträgt
+im Jahr 2012 50 Prozent.
+Grenzwerte der Prämienverbilligung
+Art. 2.
+1 Ein Viertel der Einsparung aus der Verringerung des Kantonsanteils an den
+Abgeltungen der stationären Spitalleistungen werden zum oberen und unteren
+Grenzwert der Beiträge für die individuelle Prämienverbilligung nach Art. 14
+Abs. 2 des Einführungsgesetzes zur Bundesgesetzgebung über die
+Krankenversicherung vom 9. November 19955 hinzugezählt.
+Vollzug
+a) Beginn
+Art. 3.
+1 Dieser Erlass wird ab 1. Januar 2012 angewendet.
+b) Dauer
+Art. 4.
+1 Dieser Erlass wird bis 31. Dezember 2012 angewendet.
+Der Präsident der Regierung:
+Willi Haag
+Der Staatssekretär:
+Canisius Braun
+
+1 Im Amtsblatt veröffentlicht am 11. April 2011, ABl 2011, 1025; in
+Vollzug ab 1. Januar2012.
+2 sGS 111.1.
+3 AS 2008, 2049, BBl 2004, 5551.
+4 SR 832.10.
+5 sGS 331.11.
