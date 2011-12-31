@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.11"
 title: "Steuergesetz"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/110059/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/110086/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20589"
 format: "pdf"
 ---
@@ -1117,8 +1117,8 @@ Art. 40 [Teneur du 24. 2. 2008; pour l'année fiscale 2008, voir appendice ROB 0
 Déductions ordinaires
 1 Les personnes physiques taxées à titre indépendant peuvent déduire 5200 francs [Teneur du 23. 3. 2010]
 
-de leur revenu net. Les époux vivant en ménage commun peuvent déduire 5000 francs [Teneur du 24. 2.
-2008] chacun.
+de leur revenu net. Les époux vivant en ménage commun peuvent déduire 5200 francs [Teneur du 23. 3.
+2010] chacun.
 2 Les personnes veuves, divorcées ou célibataires, ainsi que les conjoints ayant chacun un domicile
 
 indépendant ou taxés séparément peuvent déduire 2400 francs [Teneur du 23. 3. 2010] supplémentaires,
@@ -1129,12 +1129,11 @@ nécessiteuses.
 
 a
 
-6500 francs par enfant mineur ou accomplissant sa formation professionnelle ou des études dont
-elle assure l'entretien; lorsque les parents sont imposés séparément, la déduction est partagée
-par moitié entre eux s'ils exercent l'autorité parentale commune sur l'enfant et qu'ils ne
+7 000 francs par enfant mineur ou accomplissant sa formation professionnelle ou des études
+dont elle assure l'entretien; lorsque les parents sont imposés séparément, la déduction est
+partagée par moitié entre eux s'ils exercent l'autorité parentale commune sur l'enfant et qu'ils ne
 demandent pas la déduction de contributions d'entretien au sens de l'article 38, alinéa 1, lettre c
-pour l'enfant. [Ne vaut que pour l'année fiscale 2011; Teneur du 23. 3. 2010 (ROB 10–113;
-Dispositions transitoires)]
+pour l'enfant; [Teneur du 23. 3. 2010]
 
 b
 
@@ -1206,8 +1205,7 @@ Revenus versés régulièrement
 
 séparées de fait ou judiciairement, divorcées ou célibataires qui font ménage commun avec des enfants
 ou des personnes à charge dont elles assurent pour l'essentiel l'entretien, l'impôt sur le revenu s'élève à:
-
-[Ne vaut que pour l'année fiscale 2011; Teneur du 23. 3. 2010 (ROB 10–113; Dispositions transitoires)]
+[Teneur du 12. 9. 2011]
 
 Impôt simple
 en pour cent
@@ -1223,54 +1221,52 @@ en francs
 
 3 100 suivants
 
-2,90 pour les
+2,85 pour les
 
-9 300 suivants
+9 400 suivants
 
-3,75 pour les
+3,65 pour les
 
-15 300 suivants
+15 400 suivants
 
-3,90 pour les
+3,80 pour les
 
-25 500 suivants
+25 700 suivants
 
-4,45 pour les
+4,30 pour les
 
-25 500 suivants
+25 700 suivants
 
-4,95 pour les
+4,85 pour les
 
-25 500 suivants
+25 700 suivants
 
-5,30 pour les
+5,20 pour les
 
-25 500 suivants
+25 700 suivants
 
-5,80 pour les
+5,70 pour les
 
-39 500 suivants
+25 700 suivants
 
-5,90 pour les
+5,85 pour les
 
-51 500 suivants
+25 700 suivants
 
-6,00 pour les
+5,95 pour les
 
-51 500 suivants
+35 900 suivants
 
 6,20 pour les
 
-51 500 suivants
+82 900 suivants
 
 6,40 pour les
 
-133 900 suivants
+145 100 suivants
 
 6,50 pour le surplus
-2 Pour les autres contribuables, l'impôt sur le revenu s'élève à: [Ne vaut que pour l'année fiscale 2011;
-
-Teneur du 23. 3. 2010 (ROB 10–113; Dispositions transitoires)]
+2 Pour les autres contribuables, l'impôt sur le revenu s'élève à: [Teneur du 12. 9. 2011]
 
 Impôt simple
 en pour cent
@@ -1286,49 +1282,49 @@ en francs
 
 3 100 suivants
 
-3,65 pour les
+3,60 pour les
 
-9 300 suivants
+9 400 suivants
 
-4,25 pour les
+4,15 pour les
 
-15 300 suivants
+15 400 suivants
 
-4,55 pour les
+4,45 pour les
 
-25 500 suivants
+25 700 suivants
 
-5,15 pour les
+5,00 pour les
 
-25 500 suivants
+25 700 suivants
 
-5,70 pour les
+5,60 pour les
 
-25 500 suivants
+25 700 suivants
 
-5,85 pour les
+5,75 pour les
 
-25 500 suivants
+25 700 suivants
 
-6,00 pour les
+5,90 pour les
 
-25 500 suivants
+25 700 suivants
 
-6,10 pour les
+6,05 pour les
 
-25 500 suivants
+25 700 suivants
 
-6,20 pour les
+6,15 pour les
 
-35 700 suivants
+35 900 suivants
 
 6,30 pour les
 
-82 400 suivants
+82 900 suivants
 
 6,40 pour les
 
-144 200 suivants
+145 100 suivants
 
 6,50 pour le surplus
 3 Le taux d'imposition applicable au revenu total imposable est réduit de 50 pour cent pour l'imposition
@@ -1341,9 +1337,9 @@ Art. 43
 Versements de capitaux remplaçant des prestations périodiques
 Lorsque le revenu comprend des versements de capitaux remplaçant des prestations périodiques, en
 particulier des indemnités versées en raison de sacrifices faits pour la famille et des versements de
-
 capitaux découlant d'une activité pour le compte d'autrui, l'impôt se calcule compte tenu des autres
 revenus et des déductions autorisées, au taux qui serait applicable si une prestation annuelle était servie
+
 en lieu et place de la prestation unique.
 Art. 43a [Introduit le 23. 3. 2010]
 Bénéfices de liquidation
@@ -1391,8 +1387,8 @@ d
 2 Pour les époux vivant en ménage commun, ainsi que pour les personnes contribuables veuves,
 
 séparées de fait ou judiciairement, divorcées ou célibataires qui font ménage commun avec des enfants
-ou des personnes à charge dont elles assurent pour l'essentiel l'entretien, l'impôt simple s'élève à: [Teneur
-du 23. 3. 2010]
+ou des personnes à charge dont elles assurent pour l'essentiel l'entretien, l'impôt sur le revenu s'élève à:
+[Teneur du 12. 9. 2011]
 
 Impôt simple
 en pour cent
@@ -1402,34 +1398,34 @@ en francs
 
 0,65 pour les premiers
 
-52 500
+52 800
 
 0,90 pour les
 
-52 500 suivants
+52 800 suivants
 
 1,15 pour les
 
-105 000 suivants
+105 600 suivants
 
 1,30 pour les
 
-105 000 suivants
+105 600 suivants
 
-1,50pour les
+1,50 pour les
 
-210 000 suivants
+211 300 suivants
 
 1,80 pour les
 
-315 000 suivants
+316 900 suivants
 
 1,90 pour les
 
-525 000 suivants
+528 200 suivants
 
 2,00 pour le surplus
-3 Pour tous les autres contribuables, l'impôt simple s'élève à: [Teneur du 23. 3. 2010]
+3 Pour tous les autres contribuables, l'impôt simple s'élève à: [Teneur du 12. 9. 2011]
 
 Impôt simple
 en pour cent
@@ -1439,35 +1435,35 @@ en francs
 
 0,65 pour les premiers
 
-26 300
+26 500
 
 0,85 pour les
 
-26 300 suivants
+26 500 suivants
 
 1,10 pour les
 
-52 500 suivants
+52 800 suivants
 
 1,15 pour les
 
-52 500 suivants
+52 800 suivants
 
 1,30 pour les
 
-105 000 suivants
+105 600 suivants
 
 1,60 pour les
 
-157 500 suivants
+158 400 suivants
 
 1,85 pour les
 
-262 500 suivants
+264 100 suivants
 
 1,90 pour les
 
-525 000 suivants
+528 200 suivants
 
 2,00 pour le surplus
 4 Les prestations en capital inférieures à 5200 francs [Teneur du 23. 3. 2010] sont exonérées d'impôt. Les
@@ -1523,6 +1519,7 @@ du dernier jour d'ouverture de la bourse au mois de décembre. [Teneur du 24. 2.
 2 Les titres faisant partie de la fortune privée qui ne sont pas régulièrement cotés sont évalués sur la base
 
 de leur valeur intrinsèque. Lors de la détermination de la valeur de rendement, il peut être tenu compte de
+
 manière appropriée de circonstances futures déjà prévisibles à la date déterminante. [Teneur du 23. 3.
 2010]
 3 Les créances douteuses et les droits litigieux sont évalués en tenant compte équitablement de la
@@ -5431,30 +5428,23 @@ procédure de concordat, de liquidation ou de faillite est irrecevable.
 4. Garanties
 Art. 241
 Hypothèque légale
-1 Une hypothèque légale primant tout autre droit de gage est constituée au profit du canton sans
+1 Il existe, en faveur du canton, [Alinéa 1 selon teneur du 16. 6. 2011]
 
-inscription au registre foncier pour garantir
 a
 
-l'impôt sur la fortune frappant les immeubles et les forces hydrauliques, pour l'année où a lieu
-l'ouverture de la faillite ou la réquisition de vente, ainsi que pour les deux années fiscales qui
-précèdent;
+une hypothèque légale au sens de l'article 109, lettre a de la loi du 28 mai 1911 sur l'introduction
+du Code civil suisse (LiCCS) [RSB 211.1] pour garantir l'impôt sur la fortune frappant les
+immeubles et les forces hydrauliques;
 
 b
 
-l'impôt sur le gain immobilier frappant l'immeuble aliéné. L'acquéreur ou l'acquéreuse de
-l'immeuble peut exiger du vendeur ou de la venderesse le versement d'une garantie
-correspondant au montant probable de l'impôt sur le gain immobilier. Le montant de l'hypothèque
-légale peut être fixé dans les 30 jours qui suivent le dépôt des pièces déterminantes par le biais
-d'une information liant juridiquement l'Intendance cantonale des impôts.
+une hypothèque légale au sens de l'article 109, lettre b LiCCS pour garantir l'impôt sur les gains
+immobiliers.
 
-2 L'hypothèque légale s'éteint si elle n'est pas inscrite au registre foncier dans les six mois qui suivent
+2 ... [Abrogé le 16. 6. 2011]
+3 Le ou la propriétaire de l'immeuble grevé d'une hypothèque légale peut demander que l'existence et le
 
-l'entrée en force de la taxation. Lorsque des facilités de paiement sont accordées, le délai d'inscription est
-reporté d'autant.
-3 Le ou la propriétaire de l’immeuble grevé d’une hypothèque légale peut demander que l’existence et le
-
-montant de l’hypothèque légale, ainsi que l’impôt dû soient établis par décision susceptible de recours.
+montant de l'hypothèque légale, ainsi que l'impôt dû soient établis par décision susceptible de recours.
 [Teneur du 24. 2. 2008]
 4 En cas de rigueur, telle l'impossibilité d'obtenir une garantie, les propriétaires de l'immeuble grevé d'une
 
@@ -5487,6 +5477,7 @@ Séquestre
 1 La demande de sûretés est assimilée à l'ordonnance de séquestre au sens de l'article 274 de la loi
 
 fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite [RS 281.1].
+
 2 Le séquestre est opéré par l'office des poursuites compétent.
 3 L'opposition à l'ordonnance de séquestre prévue à l'article 278 de la loi fédérale sur la poursuite pour
 
@@ -5563,7 +5554,6 @@ l'élimination de créances irrécouvrables.
 
 IX. Impôts communaux
 1. Souveraineté fiscale
-
 Art. 247
 Communes
 1 Les communes municipales, les communes mixtes et leurs sections peuvent prélever des impôts
@@ -5663,6 +5653,7 @@ le bénéfice et à l'impôt sur le capital des personnes morales.
 2 Pour autant que la présente loi n'en dispose pas autrement, la commune dans laquelle la personne
 
 contribuable a réalisé un gain immobilier a droit à l'impôt sur les gains immobiliers.
+
 Art. 252
 Partage des impôts entre les communes bernoises
 Les impôts communaux sont partagés entre les communes dans la procédure de taxation lorsqu'il y a un
@@ -5727,11 +5718,11 @@ revient.
 L'excédent éventuel de pertes est déduit des gains sur lesquels la personne contribuable a été taxée dans
 d'autres communes bernoises, proportionnellement aux gains nets [Teneur du 24. 2. 2008] . L'imputation
 des pertes d'exploitation (art. 143, 2e al.) s'applique par analogie.
-
 3 Lors de la taxation de gains immobiliers dont l'imposition a été différée, le partage entre les communes a
 
 lieu proportionnellement aux parts du gain total qui leur reviennent.
 3. Impôts communaux facultatifs
+
 Art. 257
 Généralités
 1 La matière assujettie à des contributions cantonales ne peut être soumise à aucun autre impôt
@@ -5764,7 +5755,7 @@ b
 sur les bâtiments publics et administratifs, les églises, les synagogues et les presbytères (y
 compris les assises, cours et chemins) du canton, des communes et de leurs sections, des
 syndicats de communes, des communes bourgeoises, des paroisses et des paroisses générales
-ainsi que des collectivités reconnues au sens de la loi sur les communautés israélites.
+ainsi que des collectivités reconnues au sens de la loi sur les communautés israélites;
 
 c
 
@@ -5792,11 +5783,11 @@ e Procédure
 2 La décision de taxation peut faire l'objet d'une réclamation. Les valeurs officielles passées en force ne
 
 peuvent pas être contestées au cours de cette procédure.
-
 3 La décision sur réclamation peut faire l'objet d'un recours adressé à la Commission des recours en
 
 matière fiscale conformément aux dispositions des articles 195 et suivants.
 Art. 263
+
 Taxe de séjour
 1 Les communes peuvent percevoir une taxe de séjour. Le rendement de cette taxe doit être utilisé pour
 
@@ -5864,6 +5855,7 @@ les impôts cantonaux.
 2 La commune fixe les montants des rappels d'impôt et détermine les sanctions pénales pour les autres
 
 impôts communaux.
+
 Art. 269
 Perception
 1 L'Intendance cantonale des impôts perçoit les impôts communaux obligatoires.
@@ -5873,24 +5865,25 @@ perception et de restitution, ainsi que les modalités des intérêts sur les cr
 pour autant qu'elle ne confie pas la perception des impôts au canton.
 3 Une autre répartition contractuelle des tâches selon l'article 246, 1er alinéa, lettres e et f est réservée.
 
-Art. 270
+Art. 270 [Teneur du 16. 6. 2011]
 Garantie
-1 Une hypothèque légale au sens de l'article 241 est constituée au profit de la commune pour garantir
+1 Il existe, en faveur de la commune,
 
 a
 
-l'impôt sur la fortune frappant les immeubles et les forces hydrauliques,
+une hypothèque légale au sens de l'article 109a, lettre a LiCCS pour garantir l'impôt sur la fortune
+frappant les immeubles et les forces hydrauliques;
 
 b
 
-l'impôt sur les gains immobiliers,
+une hypothèque légale au sens de l'article 109a, lettre b LiCCS pour garantir l'impôt sur les gains
+immobiliers;
 
 c
 
-la taxe immobilière, sachant que le droit de gage légal s’éteint s'il n'est pas inscrit au registre
-foncier dans les douze mois suivant la facturation. [Teneur du 24. 2. 2008]
+une hypothèque légale au sens de l'article 109a, lettre c LiCCS pour garantir la taxe immobilière.
 
-2 Seule l'hypothèque légale du canton prime celle de la commune.
+2 Les alinéas 3 à 5 de l'article 241 s'appliquent par analogie.
 
 X. Impôt fédéral direct
 Art. 271
@@ -5929,6 +5922,7 @@ déduites.
 4 Les revenus inférieurs ou égaux à 5000 francs ne sont pas imposés.
 
 Art. 274
+
 Charges extraordinaires supportées en 1999 et 2000
 1 Lorsque l'assujettissement à l'impôt dans le canton de Berne est donné au 1er janvier 2001, la moyenne
 
@@ -5995,12 +5989,12 @@ Immeubles et forces hydrauliques
 1 La période d'évaluation selon l'ancien droit reste applicable aux valeurs officielles des immeubles non
 
 agricoles et des forces hydrauliques.
-
 2 Les servitudes d'interdiction de construire constituées ou prolongées en vertu de l'article 27, 2e alinéa du
 
 décret du 13 février 1973 concernant la révision générale des valeurs officielles des immeubles et des
 forces hydrauliques [Abrogé, actuellement D du 22.1.1997 concernant l'évaluation officielle des immeubles et
 des forces hydrauliques; RSB 661.543] ne sont plus prises en considération même si elles ont été inscrites
+
 au registre foncier pour une durée plus longue.
 Art. 278
 Barème de l'impôt sur les revenus versés régulièrement
@@ -6055,11 +6049,11 @@ le 1er janvier 2000 à une société du même groupe sise à l'étranger et que 
 pour cent au moins du capital-actions ou du capital social d'une autre société, la différence entre la valeur
 déterminante pour l'impôt sur le bénéfice et la valeur vénale de cette participation est ajoutée au bénéfice
 net imposable. Dans ce cas, les participations en question sont considérées comme ayant été acquises
-
 avant le 1er janvier 2000. Simultanément, la société de capitaux ou la société coopérative peut constituer
 une réserve non imposée égale à cette différence. Cette réserve sera dissoute et imposée si la
 participation est vendue à un tiers étranger au groupe ou si la société dont les droits de participation ont
 été transférés aliène une part importante de ses actifs et passifs ou si elle est liquidée. La société de
+
 capitaux ou la société coopérative joindra à sa déclaration d'impôt une liste des participations qui font
 l'objet d'une réserve non imposée au sens du présent article. La réserve non imposée est dissoute sans
 incidence fiscale le 31 décembre 2006.
@@ -6116,13 +6110,13 @@ que part du prix d'acquisition (art. 138, 1er al. et 139, 2e al.).
 4. Autres dispositions transitoires
 Art. 287
 Cas relevant de l'ancien droit
-
 1 Les dispositions de l'ancien droit s'appliquent aux cas d'impôts pour lesquels la créance fiscale est née
 
 avant l'entrée en vigueur de la présente loi.
 2 Les dispositions de droit pénal fiscal s'appliquent dès l'entrée en vigueur de la présente loi, même si
 
 l'infraction a été consommée avant cette date.
+
 Art. 288 [Teneur du 23. 3. 2010]
 Assurances à prime unique
 Les rendements des assurances de capitaux acquittées au moyen d'une prime unique selon l'article 24,
@@ -6164,11 +6158,11 @@ La présente loi entre en vigueur le 1er janvier 2001.
 Art. 293
 Vote populaire obligatoire
 La présente loi est soumise au vote populaire obligatoire.
-
 Berne, 22 novembre 1999
 Au nom du Grand Conseil,
 le président: Neuenschwander
 le chancelier: Nuspliger
+
 Appendice
 21.5.2000 L
 ROB 00–124; en vigueur dès le 1. 1. 2001
@@ -6208,7 +6202,7 @@ dans la teneur suivante: [cf. ROB 08–28, ch. III., 1.]
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
 23.3.2010 L
-ROB 10–113; en vigueur dès le 1. 1. 2011
+ROB 10–113; en vigueur dès le 1. 1. 2011 et le 1. 1. 2012
 Dispositions transitoires
 1. Les dispositions sur le rappel d'impôt de l'ancien droit s'appliquent aux successions ouvertes
 avant le 1er janvier 2010.
@@ -6217,3 +6211,9 @@ de l'article 42]
 
 3. L'article 40, alinéa 3, lettre a s'applique dans la teneur suivante pour l'année fiscale 2011: [cf.
 note de bas de page de l'article 40]
+
+12.9.2011 L
+ROB 11–99; en vigueur dès le 1. 1. 2012
+16.6.2011 L
+
+ROB 11–116 (II.); L sur l'introduction du Code civil suisse (LiCCS); en vigueur dès le 1. 1. 2012

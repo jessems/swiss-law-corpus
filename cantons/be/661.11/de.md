@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.11"
 title: "Steuergesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/110059/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/110086/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20589"
 format: "pdf"
 ---
@@ -1109,12 +1109,12 @@ Haushalt führen.
 
 a
 
-6500 Franken für jedes minderjährige oder in der beruflichen oder schulischen Ausbildung
-stehende Kind, für dessen Unterhalt die steuerpflichtige Person sorgt; werden die Eltern getrennt
-besteuert, so wird der Kinderabzug hälftig aufgeteilt, wenn das Kind unter gemeinsamer
-elterlicher Sorge steht und keine Unterhaltsbeiträge nach Artikel 38 Absatz 1 Buchstabe c für das
-Kind geltend gemacht werden. [Gilt nur für das Steuerjahr 2011; Fassung vom 23. 3. 2010 (BAG 10–
-113, Übergangsbestimmungen)]
+7000 Franken für jedes minderjährige oder in der beruflichen oder schulischen Ausbildung
+stehende Kind, für dessen Unterhalt die steuerpflichtige [Durch die Redaktionskommission am 7.
+Mai 2010 in Anwendung von Arti-kel 25 des Publikationsgesetzes berichtigt.] Person sorgt; werden die
+Eltern getrennt besteuert, so wird der Kinderabzug hälftig aufgeteilt, wenn das Kind unter
+gemeinsamer elterlicher Sorge steht und keine Unterhaltsbeiträge nach Artikel 38 Absatz 1
+Buchstabe c für das Kind geltend gemacht werden, [Fassung vom 23. 3. 2010]
 
 b
 
@@ -1178,7 +1178,7 @@ b
 die steuerpflichtige Person nicht über steuerbares Vermögen verfügt.
 
 2.4 Tarife
-Art. 42 [Gilt nur für das Steuerjahr 2011; Fassung vom 23. 3. 2010 (BAG 10–113, Übergangsbestimmungen)]
+Art. 42 [Fassung vom 12. 9. 2011]
 Regelmässig fliessende Einkünfte
 1 Für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, sowie für verwitwete, gerichtlich
 
@@ -1186,10 +1186,10 @@ oder tatsächlich getrennt lebende, geschiedene und ledige Steuerpflichtige, die
 unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur
 Hauptsache bestreiten, beträgt die Einkommenssteuer:
 Einfache Steuer
-Prozent
+in Prozent
 
 zu versteuerndes Einkommen
-Franken
+in Franken
 
 1,55 für die ersten
 
@@ -1199,58 +1199,58 @@ Franken
 
 3 100
 
-2,90 für die weiteren
+2,85 für die weiteren
 
-9 300
+9 400
 
-3,75 für die weiteren
+3,65 für die weiteren
 
-15 300
+15 400
 
-3,90 für die weiteren
+3,80 für die weiteren
 
-25 500
+25 700
 
-4,45 für die weiteren
+4,30 für die weiteren
 
-25 500
+25 700
 
-4,95 für die weiteren
+4,85 für die weiteren
 
-25 500
+25 700
 
-5,30 für die weiteren
+5,20 für die weiteren
 
-25 500
+25 700
 
-5,80 für die weiteren
+5,70 für die weiteren
 
-39 500
+25 700
 
-5,90 für die weiteren
+5,85 für die weiteren
 
-51 500
+25 700
 
-6,00 für die weiteren
+5,95 für die weiteren
 
-51 500
+35 900
 
 6,20 für die weiteren
 
-51 500
+82 900
 
 6,40 für die weiteren
 
-133 900
+145 100
 
 6,50 für jedes weitere Einkommen
 2 Die Einkommenssteuer beträgt für die übrigen Steuerpflichtigen:
 
 Einfache Steuer
-Prozent
+in Prozent
 
 zu versteuerndes Einkommen
-Franken
+in Franken
 
 1,95 für die ersten
 
@@ -1260,55 +1260,55 @@ Franken
 
 3 100
 
-3,65 für die weiteren
+3,60 für die weiteren
 
-9 300
+9 400
 
-4,25 für die weiteren
+4,15 für die weiteren
 
-15 300
+15 400
 
-4,55 für die weiteren
+4,45 für die weiteren
 
-25 500
+25 700
 
-5,15 für die weiteren
+5,00 für die weiteren
 
-25 500
+25 700
 
-5,70 für die weiteren
+5,60 für die weiteren
 
-25 500
+25 700
 
-5,85 für die weiteren
+5,75 für die weiteren
 
-25 500
+25 700
 
-6,00 für die weiteren
+5,90 für die weiteren
 
-25 500
+25 700
 
-6,10 für die weiteren
+6,05 für die weiteren
 
-25 500
+25 700
 
-6,20 für die weiteren
+6,15 für die weiteren
 
-35 700
+35 900
 
 6,30 für die weiteren
 
-82 400
+82 900
 
 6,40 für die weiteren
 
-144 200
+145 100
 
 6,50 für jedes weitere Einkommen
 3 Für Einkünfte aus Beteiligungen an Kapitalgesellschaften oder Genossenschaften wird der für das
 
 steuerbare Gesamteinkommen massgebliche Steuersatz um 50 Prozent reduziert, sofern die
-Beteiligungsquote mindestens zehn Prozent beträgt.
+Beteiligungsquote mindestens zehn Prozent beträgt. [Fassung vom 23. 3. 2010]
 4 Restbeträge unter 100 Franken werden nicht berücksichtigt. [Fassung vom 24. 2. 2008]
 
 Art. 43
@@ -1363,81 +1363,81 @@ d
 
 oder tatsächlich getrennt lebende, geschiedene und ledige Steuerpflichtige, die mit Kindern oder
 unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur
-Hauptsache bestreiten, beträgt die einfache Steuer: [Absatz 2 Fassung vom 23. 3. 2010]
+Hauptsache bestreiten, beträgt die einfache Steuer: [Absatz 2 Fassung vom 12. 9. 2011]
 Einfache Steuer
-Prozent
+in Prozent
 
 zu versteuernde Kapitalleistung
 in Franken
 
 0,65 für die ersten
 
-52 500
+52 800
 
 0,90 für die weiteren
 
-52 500
+52 800
 
 1,15 für die weiteren
 
-105 000
+105 600
 
 1,30 für die weiteren
 
-105 000
+105 600
 
 1,50 für die weiteren
 
-210 000
+211 300
 
 1,80 für die weiteren
 
-315 000
+316 900
 
 1,90 für die weiteren
 
-525 000
+528 200
 
 2,00 für jedes weitere Einkommen
-3 Die einfache Steuer beträgt für alle anderen Steuerpflichtigen: [Absatz 3 Fassung vom 23. 3. 2010]
+3 Die einfache Steuer beträgt für alle anderen Steuerpflichtigen: [Absatz 3 Fassung vom 12. 9. 2011]
 
 Einfache Steuer
-Prozent
+in Prozent
 
 zu versteuernde Kapitalleistung
 in Franken
 
 0,65 für die ersten
 
-26 300
+26 500
 
 0,85 für die weiteren
 
-26 300
+26 500
 
 1,10 für die weiteren
 
-52 500
+52 800
 
 1,15 für die weiteren
 
-52 500
+52 800
 
 1,30 für die weiteren
 
-105 000
+105 600
 
 1,60 für die weiteren
 
-157 500
+158 400
 
 1,85 für die weiteren
 
-262 500
+264 100
 
 1,90 für die weiteren
 
-525 000
+528 200
 
 2,00 für jedes weitere Einkommen
 4 Kapitalleistungen unter 5200 Franken [Fassung vom 23. 3. 2010] sind steuerfrei. Mehrere
@@ -5355,27 +5355,20 @@ auf ein Erlassgesuch nicht mehr eingetreten.
 4. Sicherung
 Art. 241
 Gesetzliches Grundpfandrecht
-1 Ein gesetzliches Grundpfandrecht besteht ohne Eintragung in das Grundbuch zu Gunsten des Kantons,
+1 Zu Gunsten des Kantons besteht [Absatz 1 Fassung vom 16. 6. 2011]
 
-allen andern Pfandrechten vorgehend,
 a
 
-für die auf die Grundstücke und Wasserkräfte entfallende Vermögenssteuer der zwei letzten zur
-Zeit der Konkurseröffnung oder des Verwertungsbegehrens abgelaufenen Steuerjahre und des
-laufenden Jahres auf den der Steuer unterworfenen Grundstücken und Wasserkräften,
+ein gesetzliches Grundpfandrecht im Sinne von Artikel 109 Buchstabe a des Gesetzes vom 28.
+Mai 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches (EG ZGB) [BSG
+211.1] zur Sicherung der auf die Grundstücke und Wasserkräfte entfallenden Vermögenssteuer,
 
 b
 
-für die Grundstückgewinnsteuer auf dem veräusserten Grundstück. Die erwerbende Person ist
-berechtigt, von der veräussernden Person für den mutmasslichen Betrag der
-Grundstückgewinnsteuer Sicherstellung zu verlangen. Die Höhe des gesetzlichen
-Grundpfandrechts kann innert 30 Tagen nach Einreichung der massgeblichen Unterlagen mit
-einer rechtsverbindlichen Auskunft der kantonalen Steuerverwaltung festgesetzt werden.
+ein gesetzliches Grundpfandrecht im Sinne von Artikel 109 Buchstabe b EG ZGB zur Sicherung
+der Grundstückgewinnsteuer.
 
-2 Das gesetzliche Pfandrecht erlischt, wenn es nicht innerhalb von sechs Monaten nach Eintritt der
-
-Rechtskraft der Veranlagung im Grundbuch eingetragen wird. Bei der Einräumung von
-Zahlungserleichterungen verschiebt sich die Frist zur Eintragung um deren Dauer.
+2 ... [Aufgehoben am 16. 6. 2011]
 3 Die Eigentümerin oder der Eigentümer des pfandbelasteten Grundstücks kann verlangen, dass sowohl
 
 Bestand und Umfang des Pfandrechts als auch die geschuldete Steuer durch eine anfechtbare Verfügung
@@ -5411,12 +5404,12 @@ Arrest
 
 1889 über Schuldbetreibung und Konkurs [SR 281.1].
 2 Der Arrest wird durch das zuständige Betreibungsamt vollzogen.
-
 3 Die Einsprache gegen den Arrestbefehl nach Artikel 278 des Bundesgesetzes über Schuldbetreibung
 
 und Konkurs ist nicht zulässig.
 5. Rückerstattung
 Art. 244
+
 Anspruch und Verrechnung [Fassung vom 24. 2. 2008]
 1 Die steuerpflichtige Person kann einen Steuerbetrag zurückfordern, wenn sie irrtümlicherweise eine
 
@@ -5494,12 +5487,12 @@ Gemeinden
 1 Die Einwohnergemeinden, die gemischten Gemeinden und deren Unterabteilungen können
 
 Gemeindesteuern erheben.
-
 2 Für die Erhebung von Kirchensteuern ist das Kirchensteuergesetz vom 16. März 1994 [BSG 415.0]
 
 massgebend.
 Art. 248
 Gemeindereglemente
+
 1 Die Gemeinden regeln die Behördenorganisation und die Zuständigkeiten im Organisationsreglement.
 2 Reglemente über fakultative Gemeindesteuern regeln insbesondere
 
@@ -5587,11 +5580,11 @@ Personen der zuständigen Gemeinde im Sinne von Artikel 165 zu.
 Grundstückgewinnsteuer derjenigen Gemeinde zu, in der die steuerpflichtige Person einen
 Grundstückgewinn erzielt hat.
 Art. 252
-
 Steuerteilungen unter bernischen Gemeinden
 Die Gemeindesteuern werden im Veranlagungsverfahren auf die Gemeinden aufgeteilt, wenn nach
 Massgabe der folgenden Artikel ein Grund für eine Steuerteilung vorliegt.
 Art. 253
+
 a Grundbesitz
 1 Besitzt eine steuerpflichtige Person unbewegliches Privatvermögen in einer anderen als der nach Artikel
 
@@ -5656,7 +5649,6 @@ Reingewinne [Fassung vom 24. 2. 2008] abgezogen. Die Anrechnung von Betriebsverl
 Gemeinden im Verhältnis der auf sie entfallenden Teile am Gesamtgewinn.
 3. Fakultative Gemeindesteuern
 Art. 257
-
 Allgemeines
 1 Was Gegenstand kantonaler Abgaben ist, kann mit Ausnahme der Liegenschaftssteuer keiner
 
@@ -5664,6 +5656,7 @@ zusätzlichen Steuer der Gemeinde unterworfen werden.
 2 Der amtliche Wert von Grundstücken und Wasserkräften darf nicht als Bemessungsgrundlage für
 
 andere Gemeindeabgaben als die Liegenschaftssteuer und Schwellentellen verwendet werden.
+
 Art. 258
 Liegenschaftssteuer
 a Gegenstand
@@ -5723,7 +5716,6 @@ amtliche Werte können in diesem Verfahren nicht angefochten werden.
 3 Gegen den Einspracheentscheid steht der Rekurs an die Steuerrekurskommission nach Massgabe der
 
 Artikel 195 ff. offen.
-
 Art. 263
 Kurtaxe
 1 Gemeinden können eine Kurtaxe erheben. Der Steuerertrag ist zur Finanzierung von touristischen
@@ -5802,24 +5794,26 @@ den Steuerbezug nicht dem Kanton überträgt.
 3 Vorbehalten bleibt eine vertragliche andere Aufgabenteilung nach Massgabe von Artikel 246 Absatz 1
 
 Buchstaben e und f.
-Art. 270
+Art. 270 [Fassung vom 16. 6. 2011]
 Sicherung
-1 Ein gesetzliches Grundpfandrecht im Sinne von Artikel 241 besteht zugunsten der Gemeinde für
+1 Zu Gunsten der Gemeinde besteht
 
 a
 
-die auf die Grundstücke und Wasserkräfte entfallende Vermögenssteuer,
+ein gesetzliches Grundpfandrecht im Sinne von Artikel 109a Buchstabe a EG ZGB zur Sicherung
+der auf die Grundstücke und Wasserkräfte entfallenden Vermögenssteuer,
 
 b
 
-die Grundstückgewinnsteuer,
+ein gesetzliches Grundpfandrecht im Sinne von Artikel 109a Buchstabe b EG ZGB zur Sicherung
+der Grundstückgewinnsteuer,
 
 c
 
-die Liegenschaftssteuer, wobei das gesetzliche Pfandrecht erlischt, wenn es nicht innert zwölf
-Monaten nach Rechnungsstellung im Grundbuch eingetragen wird. [Fassung vom 24. 2. 2008]
+ein gesetzliches Grundpfandrecht im Sinne von Artikel 109a Buchstabe c EG ZGB zur Sicherung
+der Liegenschaftssteuer.
 
-2 Das Grundpfandrecht der Gemeinde geht einzig dem Grundpfandrecht des Kantons nach.
+2 Die Absätze 3 bis 5 von Artikel 241 gelten sinngemäss.
 
 X. Direkte Bundessteuer
 Art. 271
@@ -5860,6 +5854,7 @@ können abgezogen werden.
 
 Art. 274
 Ausserordentliche Aufwendungen der Jahre 1999 und 2000
+
 1 Vom für die Steuerperiode 1999/2000 zugrunde gelegten steuerbaren Einkommen werden, wenn am 1.
 
 Januar des Jahres 2001 eine Steuerpflicht im Kanton Bern besteht, die im Durchschnitt der Jahre 1999
@@ -5929,11 +5924,10 @@ Bemessungsperiode nach Massgabe des bisherigen Rechts.
 2 Bauverbotsdienstbarkeiten, die gestützt auf Artikel 27 Absatz 2 des Dekretes vom 13. Februar 1973
 
 betreffend die Hauptrevision der amtlichen Werte der Grundstücke und Wasserkräfte [Aufgehoben; jetzt D
-
 über die amtliche Bewertung der Grundstücke und Wasserkräfte, BSG 661.543] begründet oder verlängert
-
 worden sind, sind nicht zu berücksichtigen, selbst wenn sie für eine längere Dauer im Grundbuch
 eingetragen sind.
+
 Art. 278
 Tarif für regelmässig fliessende Einkünfte
 Die Steuersätze nach Artikel 42 Absätze 1 und 2 werden für das Jahr 2001 um je 0,08 Prozenteinheiten
@@ -5992,10 +5986,10 @@ Gestehungskosten.
 
 Grund- oder Stammkapital an derer Gesellschaften, die vor dem 1. Januar 2000 in ihrem Besitz war, auf
 eine ausländische Konzerngesellschaft, so wird die Differenz zwischen dem Gewinnsteuerwert und dem
-
 Verkehrswert der Beteiligung zum steuerbaren Reingewinn gerechnet. In diesem Fall gehören die
 betreffenden Beteiligungen weiterhin zum Bestand der vor dem 1. Januar 2000 gehaltenen Beteiligungen.
 Gleichzeitig ist die Kapitalgesellschaft oder Genossenschaft berechtigt, in der Höhe dieser Differenz eine
+
 unbesteuerte Reserve zu bilden. Diese Reserve ist steuerlich wirksam aufzulösen, wenn die übertragene
 Beteiligung an einen konzernfremden Dritten veräussert wird, wenn die Gesellschaft, deren
 Beteiligungsrechte übertragen worden sind, ihre Aktiven und Passiven in wesentlichem Umfang veräussert
@@ -6055,11 +6049,11 @@ Erwerbspreisbestandteil notwendig (Art. 138 Abs. 1 und 139 Abs. 2).
 
 4. Weitere Übergangsbestimmungen
 Art. 287
-
 Altrechtliche Fälle
 1 Für Steuerfälle, bei denen der Steueranspruch vor Inkrafttreten dieses Gesetzes entstanden ist, gelten
 
 die Bestimmungen des bisherigen Rechts.
+
 2 Die Bestimmungen über das Steuerstrafrecht finden mit Inkrafttreten dieses Gesetzes Anwendung, auch
 
 wenn die Widerhandlung vor diesem Zeitpunkt beendet wurde.
@@ -6122,10 +6116,10 @@ Art. 292
 Inkrafttreten
 Dieses Gesetz tritt am 1. Januar 2001 in Kraft.
 Art. 293
-
 Obligatorische Volksabstimmung
 Dieses Gesetz unterliegt der obligatorischen Volksabstimmung.
 Bern, 21. Mai 2000
+
 Im Namen des Grossen Rates
 Der Präsident: Neuenschwander
 Der Staatsschreiber: Nuspliger
@@ -6159,408 +6153,12 @@ BAG 06–74, in Kraft am 1. 7. 2006
 BAG 08–28; in Kraft am 1. 1. 2008
 Übergangsbestimmungen
 1. Im Steuerjahr 2008 gelten die Artikel 38, 40, 42, 65, 66 und 146 des Steuergesetzes in der folgenden
-Fassung:
-Art. 38
-1 Von den Einkünften werden abgezogen
-a
-
-die privaten Schuldzinsen im Umfang der nach den Artikeln 24 und 25 steuerbaren
-Vermögenserträge und weiterer 50 000 Franken. Nicht abzugsfähig sind Schuldzinsen für
-Darlehen, die eine Kapitalgesellschaft einer an ihrem Kapital massgeblich beteiligten oder ihr
-sonst wie nahe stehenden natürlichen Person zu Bedingungen gewährt, die erheblich von den im
-Geschäftsverkehr unter Dritten üblichen Bedingungen abweichen,
-
-b
-
-die dauernden Lasten sowie 40 Prozent der bezahlten Leibrenten,
-
-c
-
-die Unterhaltsbeiträge an den geschiedenen, gerichtlich oder tatsächlich getrennt lebenden
-Ehegatten sowie die Unterhaltsbeiträge an einen getrennt lebenden Elternteil für die unter
-dessen Obhut stehenden Kinder,
-
-d
-
-die im Rahmen der Bundesgesetzgebung geleisteten periodischen und einmaligen Beiträge zum
-Erwerb von Ansprüchen aus der Alters-, Hinterbliebenen- und Invalidenversicherung und aus
-Einrichtungen der beruflichen Vorsorge,
-
-e
-
-Einlagen, Prämien und Beiträge zum Erwerb von vertraglichen Ansprüchen aus anerkannten
-Formen der gebundenen Selbstvorsorge bis zu den nach Bundesrecht zulässigen Beträgen,
-
-f
-
-die Prämien und Beiträge für die Erwerbsersatzordnung, die Arbeitslosenversicherung und die
-obligatorische Unfallversicherung,
-
-g
-
-für Beiträge an Krankenkassen, Unfall- und Invalidenversicherung, für die private Alters- und
-Hinterbliebenenvorsorge, Lebensversicherung und dergleichen, sowie für Zinsen auf
-Sparkapitalien
-1. für Verheiratete in rechtlich und tatsächlich ungetrennter Ehe zusammen 4400 Franken,
-2. für die übrigen steuerpflichtigen Personen 2200 Franken,
-3. für Steuerpflichtige, die keine Beiträge an Einrichtungen der beruflichen Vorsorge oder
-an anerkannte Formen der gebundenen Selbstvorsorge abziehen, erhöht sich der
-Abzug für Verheiratete auf höchstens 6600 Franken und für die übrigen steuerpflichtigen
-Personen auf höchstens 3300 Franken,
-4. für jedes Kind, für das ein Kinderabzug zulässig ist, können 600 Franken abgezogen
-werden.
-
-h
-
-aufgehoben,
-
-i
-
-die behinderungsbedingten Kosten der steuerpflichtigen Person und der von ihr unterhaltenen
-Personen mit Behinderungen im Sinne des Bundesgesetzes vom 13. Dezember 2002 über die
-Beseitigung von Benachteiligungen von Menschen mit Behinderungen
-(Behindertengleichstellungsgesetz, BehiG [SR 151.3], soweit die steuerpflichtige Person die
-Kosten selber trägt,
-
-k
-
-aufgehoben,
-
-l
-
-die nachgewiesenen Mehrkosten bis höchstens 1500 Franken für die Drittbetreuung von im
-gleichen Haushalt lebenden Kindern unter 15 Jahren, für die ein Kinderabzug nach Art. 40 Abs. 3
-zulässig ist. Der Abzug ist bei verheirateten Steuerpflichtigen zulässig, wenn beide erwerbstätig
-oder dauernd erwerbsunfähig sind oder wenn die nicht erwerbstätige Person dauernd
-erwerbsunfähig ist. Bei alleinstehenden Personen ist der Abzug zulässig bei Erwerbstätigkeit
-oder bei dauernder Erwerbsunfähigkeit,
-
-m Mitgliederbeiträge und nachgewiesene Zuwendungen bis höchstens 5000 Franken an die im
-Kanton oder in bernischen Gemeinden tätigen politischen Parteien.
-2 Bei rechtlich und tatsächlich ungetrennter Ehe können vom Erwerbseinkommen beider Ehegatten zwei
-
-Prozent, jedoch höchstens 8800 Franken, abgezogen werden,
-a wenn beide Ehegatten unabhängig voneinander erwerbstätig sind; dieser Abzug darf unter
-Berücksichtigung der Gewinnungskosten (Art. 31–35) und der Abzüge gemäss Absatz 1
-Buchstaben d bis f nicht mehr als das kleinere Erwerbseinkommen betragen;
-b
-
-wenn ein Ehegatte regelmässig und in beträchtlichem Masse im Beruf oder Betrieb des anderen
-Ehegatten mitarbeitet.
-
-Art. 40
-1 Selbstständig veranlagte, natürliche Personen können von ihrem Reineinkommen 4900 Franken
-abziehen. Bei rechtlich und tatsächlich ungetrennter Ehe können für jeden Ehegatten 4900 Franken
-abgezogen werden.
-2 Verwitwete, geschiedene oder ledige Personen sowie Ehegatten, die je einen selbstständigen Wohnsitz
-haben oder getrennt veranlagt werden, können weitere 2200 Franken abziehen, sofern sie allein, mit
-eigenen Kindern oder unterstützungsbedürftigen Personen einen selbstständigen Haushalt führen.
-3Für Kinder können abgezogen werden
-
-a
-
-4400 Franken für jedes minderjährige Kind und für jedes in der beruflichen Ausbildung stehende
-Kind, für dessen Unterhalt die steuerpflichtige Person sorgt,
-
-b
-
-höchstens weitere 4400 Franken pro Kind bei auswärtiger Ausbildung oder für nachgewiesene
-zusätzliche Ausbildungskosten. Im Rahmen dieses Betrags sind die tatsächlichen Mehrkosten zu
-berücksichtigen,
-
-c
-
-1200 Franken pro Kind für Alleinstehende (verwitwete, geschiedene oder ledige Personen sowie
-getrennt veranlagte Ehegatten), die mit eigenen Kindern, für die der Abzug nach Buchstabe a
-zulässig ist, einen eigenen Haushalt führen.
-
-4 Die Abzüge gemäss Absatz 3 kann nicht beanspruchen, wer Kinderalimente von seinem Einkommen
-
-abziehen kann.
-5 Für Leistungen der steuerpflichtigen Person an unterstützungsbedürftige erwerbsunfähige Personen
-können 4400 Franken abgezogen werden, wenn die steuerpflichtige Person mindestens in der Höhe des
-Abzugs an deren Unterhalt beiträgt. Der gleiche Abzug ist zulässig für Leistungen an Nachkommen und
-die Eltern, die dauernd pflegebedürftig oder die auf Kosten der steuerpflichtigen Person in einer Anstalt
-oder an einem Pflegeplatz versorgt sind, sowie für die Mehrkosten, die für behinderte Nachkommen
-entstehen.
-6 Selbstständig veranlagte natürliche Personen können 1000 Franken abziehen, sofern ihr anrechenbares
-Einkommen 15 000 Franken nicht übersteigt. Für jedes Kind, für das der Abzug nach Absatz 3 zulässig ist,
-erhöht sich der Abzug um 500 Franken. Pro 2000 Franken Mehreinkommen wird der Abzug um 150
-Franken vermindert. Das anrechenbare Einkommen setzt sich zusammen aus
-a dem steuerbaren Einkommen ohne den Abzug und
-b
-
-zehn Prozent des steuerbaren Vermögens.
-
-7 Bei rechtlich und tatsächlich ungetrennter Ehe können 2000 Franken abgezogen werden, sofern das
-
-anrechenbare Einkommen 20 000 Franken nicht übersteigt. Für jedes Kind, für das der Abzug nach
-Absatz 3 zulässig ist, erhöht sich der Abzug um 500 Franken. Pro 2000 Franken Mehreinkommen wird der
-Abzug um 300 Franken vermindert. Das anrechenbare Einkommen richtet sich nach Absatz 6.
-Art. 42
-1 Für Ehegatten, die am Ende des Steuerjahres bzw. am Ende der Steuerpflicht in rechtlich und tatsächlich
-ungetrennter Ehe leben, beträgt die Einkommenssteuer:
-Einfache Steuer
-Prozent
-
-zu versteuerndes Einkommen
-Franken
-
-1,55 für die ersten
-
-2 900
-
-1,65 für die weiteren
-
-2 900
-
-2,90 für die weiteren
-
-8 800
-
-3,75 für die weiteren
-
-14 600
-
-4,10 für die weiteren
-
-24 300
-
-4,65 für die weiteren
-
-24 300
-
-5,10 für die weiteren
-
-24 300
-
-5,35 für die weiteren
-
-24 300
-
-5,50 für die weiteren
-
-24 300
-
-5,65 für die weiteren
-
-24 300
-
-5,80 für die weiteren
-
-34 000
-
-6,10 für die weiteren
-
-82 600
-
-6,40 für die weiteren
-
-145 800
-
-6,50 für jedes weitere Einkommen
-2 Die Einkommenssteuer beträgt für die übrigen Steuerpflichtigen:
-
-Einfache Steuer
-Prozent
-
-zu versteuerndes Einkommen
-Franken
-
-1,95 für die ersten
-
-2 900
-
-2,90 für die weiteren
-
-2 900
-
-3,65 für die weiteren
-
-8 800
-
-4,25 für die weiteren
-
-14 600
-
-4,65 für die weiteren
-
-24 300
-
-5,25 für die weiteren
-
-24 300
-
-5,65 für die weiteren
-
-24 300
-
-5,85 für die weiteren
-
-24 300
-
-6,00 für die weiteren
-
-24 300
-
-6,10 für die weiteren
-
-24 300
-
-6,20 für die weiteren
-
-34 000
-
-6,30 für die weiteren
-
-82 600
-
-6,40 für die weiteren
-
-145 800
-
-6,50 für jedes weitere Einkommen
-3 Für Einkünfte aus Beteiligungen an Kapitalgesellschaften oder Genossenschaften mit Sitz in der Schweiz
-
-wird der für das steuerbare Gesamteinkommen massgebliche Steuersatz um 50 Prozent reduziert, sofern
-die Beteiligungsquote mindestens zehn Prozent oder der Verkehrswert der Beteiligung mindestens zwei
-Millionen Franken beträgt.
-4 Restbeträge unter 100 Franken werden nicht berücksichtigt.
-Art. 65
-1 Die Vermögenssteuer für ein Jahr beträgt
-Einfache Steuer
-Promille
-
-zu versteuerndes Vermögen
-Franken
-
-0,0 für die ersten
-
-17 000
-
-0,5 für die weiteren
-
-39 000
-
-0,8 für die weiteren
-
-222 000
-
-1,0 für die weiteren
-
-260 000
-
-1,25 für die weiteren
-
-390 000
-
-1,35 für die weiteren
-
-391 000
-
-1,55 für jedes weitere Vermögen
-2 Die Vermögenssteuer wird nicht erhoben, wenn das steuerbare Vermögen kleiner ist als 92 000 Franken.
-3 Restbeträge unter 1000 Franken werden nicht berücksichtigt.
-
-Art. 66
-1 Für steuerpflichtige Personen, deren Vermögenssteuer (Kantons- und Gemeindesteuern) 25 Prozent des
-Vermögensertrags übersteigt, ermässigt sich die Vermögenssteuer auf diesen Betrag, höchstens jedoch
-auf 2,5 Promille des steuerbaren Vermögens.
-2 Zum Vermögensertrag im Sinn von Absatz 1 gehören die Einkünfte aus beweglichem und aus
-unbeweglichem Vermögen sowie ein Zins auf dem steuerbaren Geschäftsvermögen, höchstens im
-Ausmass der Einkünfte aus der selbstständigen Erwerbstätigkeit. Der Zinssatz entspricht demjenigen für
-die Berechnung des AHV-pflichtigen Erwerbseinkommens.
-3 Vom Vermögensertrag im Sinn von Absatz 1 werden die Kosten der Verwaltung des beweglichen
-Privatvermögens, die Kosten von Grundstücksunterhalt und -verwaltung sowie die Schuldzinsen der
-Bemessungsperiode abgezogen.
-
-4 Bei Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, berechnet sich die
-
-Höchstbelastung auf der Basis des gesamten Vermögens und Vermögensertrags.
-Art. 146
-Die einfache Steuer für Grundstückgewinne berechnet sich nach den folgenden Einheitsansätzen:
-Einheitsansatz
-Prozent
-
-Zu versteuernder Gewinn
-Franken
-
-1,44 für die ersten
-
-2 500
-
-2,40 für die weiteren
-
-2 500
-
-4,08 für die weiteren
-
-7 500
-
-4,92 für die weiteren
-
-12 400
-
-6,41 für die weiteren
-
-24 800
-
-7,26 für die weiteren
-
-74 300
-
-7,81 für die weiteren
-
-185 900
-
-8,10 für die weiteren Gewinne
-
-2. Die Kantonssteuer wird im Jahr 2008 wie folgt ermässigt:
-Steuerbares Einkommen in
-Franken
-
-Ermässigung in Prozent
-
-0 bis 5 000
-
-12,0
-
-5 100 bis 10 000
-
-9,0
-
-10 100 bis 15 000
-
-6,0
-
-15 100 bis 20 000
-
-5,0
-
-20 100 bis 25 000
-
-3,5
-
-25 100 bis 30 000
-
-2,5
-
-30 100 bis 50 000
-
-2,8
-
-50 100 bis 200 000
-
-3,0
-
-Darüber hinaus
-
-3,2
-
+Fassung: [siehe BAG 08–28 III. 1.]
+2. Die Kantonssteuer wird im Jahr 2008 wie folgt ermässigt: [siehe BAG 08–28 III. 2.]
 10.4.2008 G
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
 23.3.2010 G
-BAG 10–113, in Kraft am 1. 1. 2011
+BAG 10–113, in Kraft am 1. 1. 2011 bzw. 1. 1. 2012
 Übergangsbestimmungen
 1. Auf Erbgänge, die vor dem 1. Januar 2010 eröffnet worden sind, bleiben die Bestimmungen über
 die Nachsteuern nach bisherigem Recht anwendbar.
@@ -6569,3 +6167,10 @@ die Nachsteuern nach bisherigem Recht anwendbar.
 
 3. Für das Steuerjahr 2011 gilt Artikel 40 Absatz 3 Buchstabe a in der folgenden Fassung:
 [Vergleiche Fussnote zu Artikel 40]
+
+12.9.2011 G
+
+BAG 11–99, in Kraft am 1. 1. 2012
+16.6.2011 G
+betreffend die Einführung des Schweizerischen Zivilgesetzbuches, BAG 11–116 (II.), in Kraft am 1. 1.
+2012
