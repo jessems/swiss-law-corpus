@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "331.200"
 title: "Spitalgesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/331.200/versions/589/show_as_json"
+version: "2012-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/331.200/versions/1163/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Spitalgesetz
 
 (SpiG)
 
-Vom 25.02.2003 (Stand 01.01.2010)
+Vom 25.02.2003 (Stand 01.01.2012)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -29,9 +29,9 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz schafft die Grundlagen für eine bedarfsgerechte und qualitativ gute Spitalversorgung unter wirtschaftlichem Einsatz der Mittel.
 
-<sup>2</sup> Es findet Anwendung auf Spitäler, Spezial- und Rehabilitationskliniken im Kanton Aargau (im Folgenden: Spitäler), die gemäss Spitalkonzeption einen Leistungsauftrag haben und mit denen der Kanton einen Leistungsvertrag abgeschlossen hat.
+<sup>2</sup> Es findet Anwendung auf Spitäler, Spezial- und Rehabilitationskliniken (im Folgenden: Spitäler), die gemäss Spitalliste einen Leistungsauftrag des Kantons haben. \*
 
-<sup>3</sup> Für die Privatspitäler kommen die §§ 14 und 15 dieses Gesetzes nicht zur Anwendung.
+<sup>3</sup> … \*
 
 ###### § 2 Begriffe
 
@@ -53,9 +53,9 @@ beschliesst:
 <sup>2</sup> Diesen Zielen dienen folgende Massnahmen:
 
 - a) Übertragung der Aufgaben, Kompetenzen, Ressourcen und Ergebnisverantwortung an die Spitäler;
-- b) Steuerung des Angebots von wirksamen Spitalleistungen mittels Leistungsverträgen über Qualität, Menge, Preise und Termine;
-- c) flächendeckende Einführung der leistungsorientierten Finanzierung der Spitäler;
-- d) Einkauf von Spitalleistungen unter Berücksichtigung der Grundsätze der Transparenz, Vergleichbarkeit (Benchmarking) und Qualitätssicherung.
+- b) \* Steuerung des Angebots von wirksamen Spitalleistungen über Qualität und Wirtschaftlichkeit mittels Verfahren für die Aufnahme auf die Spitalliste;
+- c) \* …
+- d) \* …
 
 ###### § 4 \* Aufsicht
 
@@ -65,32 +65,31 @@ beschliesst:
 
 ###### § 5 Grosser Rat; gesundheitspolitische Gesamtplanung
 
-<sup>1</sup> Der Grosse Rat genehmigt die gesundheitspolitische Gesamtplanung; er kann Änderungen verlangen. Die Gesamtplanung enthält die strategischen Ziele und Grundsätze im Gesundheitswesen und legt die Standorte der Spitäler fest. Sie ist periodisch zu überprüfen. \*
+<sup>1</sup> Der Grosse Rat genehmigt die gesundheitspolitische Gesamtplanung; er kann Änderungen verlangen. Die Gesamtplanung enthält die strategischen Ziele und Grundsätze im Gesundheitswesen. Sie ist periodisch zu überprüfen. \*
 
-<sup>2</sup> Mit dem Standortentscheid des Grossen Rats erhält das betreffende Spital Anspruch auf einen Leistungsauftrag sowie einen Rahmen- und Leistungsvertrag im Bereich der stationären Grundversorgung unter wettbewerbsfähigen Bedingungen.
+<sup>2</sup> … \*
 
 <sup>3</sup> Die genehmigte gesundheitspolitische Gesamtplanung wirkt als Richtlinie, von der nur in begründeten Fällen abgewichen werden kann. \*
 
-###### § 6 Regierungsrat; Spitalkonzeption
+###### § 6 Regierungsrat; Versorgungsplanung \*
 
-<sup>1</sup> Der Regierungsrat erlässt unter Berücksichtigung der gesundheitspolitischen Gesamtplanung mit der Spitalkonzeption die Planung für eine bedarfsgerechte und qualitativ gute Spitalversorgung. Die Spitalkonzeption ist periodisch zu überprüfen.
+<sup>1</sup> Der Regierungsrat sorgt unter Berücksichtigung der gesundheitspolitischen Gesamtplanung sowie der bundesrechtlichen Vorgaben für die Planung einer bedarfsgerechten und qualitativ guten Spitalversorgung. Die Versorgungsplanung ist periodisch zu überprüfen. \*
 
-<sup>2</sup> Sie enthält insbesondere:
-
-- a) das Leistungsangebot in den Bereichen der Grundversorgung, der spezialisierten Medizin, der Spitzenmedizin und der Rehabilitation;
-- b) den einzelnen Spitälern unter Vorbehalt des Abschlusses eines Leistungsvertrags erteilte Leistungsaufträge;
-- c) qualitative und quantitative Bedarfsvorgaben;
-- d) Grundsätze der Versorgungshierarchie;
-- e) Grundsätze für die regionale und überregionale Zusammenarbeit zwischen Leistungserbringern;
-- f) Grundlagen über Methodik, Kennziffern und Leitplanken des stationären Gesundheitswesens.
+<sup>2</sup> … \*
 
 ###### § 7 Spitalliste
 
 <sup>1</sup> Der Regierungsrat erlässt die nach Leistungsaufträgen in Kategorien gegliederte Spitalliste gemäss den Vorgaben der Krankenversicherungsgesetzgebung.
 
-###### § 8 Koordination und Synergienutzung
+<sup>2</sup> Er sorgt im Rahmen seiner Genehmigungskompetenz beim Einkauf von Spitalleistungen für die Berücksichtigung der Grundsätze der Transparenz, Vergleichbarkeit (Benchmarking) und Qualitätssicherung. \*
 
-<sup>1</sup> Der Regierungsrat sorgt durch geeignete Massnahmen für die Koordination unter den Spitälern und die verstärkte Nutzung von Synergien, namentlich mit den Leistungsaufträgen in der Spitalkonzeption und mit den Rahmenverträgen.
+<sup>3</sup> Der Regierungsrat regelt die für die Aufführung auf der Spitalliste zu erfüllenden Anforderungen und das Bewerbungsverfahren durch Verordnung. \*
+
+###### § 8 Weitere Massnahmen \*
+
+<sup>1</sup> Der Regierungsrat sorgt durch geeignete Massnahmen für die Koordination unter den Spitälern und die verstärkte Nutzung von Synergien, namentlich mittels interkantonaler Zusammenarbeit, integrierter Versorgungssysteme, Erteilung der Leistungsaufträge und eHealth. \*
+
+<sup>2</sup> Er genehmigt spätestens nach Ablauf der dreijährigen Übergangsfrist gemäss Abs. 3 der Übergangsbestimmungen zur Änderung des KVG vom 21. Dezember 2007 (Spitalfinanzierung) nur noch Tarife, die das Prinzip "innerkantonal gleicher Preis für gleiche Leistung" (kantonsweite Baserate) gewährleisten. Während der Übergangsfrist wird pro stationärem Leistungserbringer nur eine Baserate genehmigt. \*
 
 ###### § 8a \* Bewilligungspflicht für Spitäler
 
@@ -112,35 +111,35 @@ beschliesst:
 
 <sup>1</sup> Die Kantonsspitäler Aarau und Baden sowie die Psychiatrischen Dienste werden unter der Bezeichnung Kantonsspital Aarau AG, Kantonsspital Baden AG und Psychiatrische Dienste Aargau AG in je eine gemeinnützige Aktiengesellschaft des Schweizerischen Obligationenrechts[^2] umgewandelt (im Folgenden: Spitalaktiengesellschaften).[^3]
 
-<sup>2</sup> Der Kanton behält das Eigentum an den Immobilien und räumt den Spitalaktiengesellschaften das Nutzungsrecht ein. Er bringt die Mobilien und Einrichtungen als Sacheinlage in jede Spitalaktiengesellschaft ein.[^4]
+<sup>2</sup> … \*
 
 ###### § 10 Gründung
 
-<sup>1</sup> Die Durchführung der Umwandlung obliegt dem Regierungsrat.[^5]
+<sup>1</sup> Die Durchführung der Umwandlung obliegt dem Regierungsrat.[^4]
 
-<sup>2</sup> Der Regierungsrat beschliesst die ersten Statuten jeder Spitalaktiengesellschaft. Diese bedürfen der Genehmigung des Grossen Rats.[^6]
+<sup>2</sup> Der Regierungsrat beschliesst die ersten Statuten jeder Spitalaktiengesellschaft. Diese bedürfen der Genehmigung des Grossen Rats.[^5]
 
-<sup>3</sup> Der Regierungsrat wählt sowohl die Mitglieder als auch die Präsidentin oder den Präsidenten des ersten Verwaltungsrats sowie die erste aktienrechtliche Revisionsstelle jeder Spitalaktiengesellschaft nach der Umwandlung.[^7]
+<sup>3</sup> Der Regierungsrat wählt sowohl die Mitglieder als auch die Präsidentin oder den Präsidenten des ersten Verwaltungsrats sowie die erste aktienrechtliche Revisionsstelle jeder Spitalaktiengesellschaft nach der Umwandlung.[^6]
 
 ###### § 11 Rechte des Kantons
 
-<sup>1</sup> Der Kanton hält mindestens 70 % des Aktienkapitals und der Aktienstimmen jeder Spitalaktiengesellschaft. Die Übertragung von Aktien an Dritte bedarf der Zustimmung des Grossen Rats.[^8]
+<sup>1</sup> Der Kanton hält mindestens 70 % des Aktienkapitals und der Aktienstimmen jeder Spitalaktiengesellschaft. Die Übertragung von Aktien an Dritte bedarf der Zustimmung des Grossen Rats.[^7]
 
-<sup>2</sup> Der Regierungsrat übt alle dem Kanton zustehenden Aktionärsrechte aus.[^9]
+<sup>2</sup> Der Regierungsrat übt alle dem Kanton zustehenden Aktionärsrechte aus.[^8]
 
-<sup>3</sup> Änderungen der Statuten einer Spitalaktiengesellschaft, die ein qualifiziertes Mehr gemäss Art. 704 OR verlangen, bedürfen vorgängig einer Instruktion durch den Grossen Rat.[^10]
+<sup>3</sup> Änderungen der Statuten einer Spitalaktiengesellschaft, die ein qualifiziertes Mehr gemäss Art. 704 OR verlangen, bedürfen vorgängig einer Instruktion durch den Grossen Rat.[^9]
 
-<sup>4</sup> Die Geschäftsberichte der Spitalaktiengesellschaften werden dem Grossen Rat auf Antrag des Büros zur Kenntnisnahme vorgelegt.[^11]
+<sup>4</sup> Die Geschäftsberichte der Spitalaktiengesellschaften werden dem Grossen Rat auf Antrag des Büros zur Kenntnisnahme vorgelegt.[^10]
 
-<sup>5</sup> Die Zusammensetzung der Verwaltungsräte der Spitalaktiengesellschaften hat nach folgenden Kriterien zu erfolgen:[^12]
+<sup>5</sup> Die Zusammensetzung der Verwaltungsräte der Spitalaktiengesellschaften hat nach folgenden Kriterien zu erfolgen:[^11]
 
 - a) fachliche und persönliche Kompetenz;
 - b) Unabhängigkeit von den Leistungseinkäufern mit Ausnahme der Einsitznahme einer Person als Kantonsvertretung;
 - c) Unabhängigkeit einer Mehrheit der Mitglieder von den beiden anderen Spitalaktiengesellschaften des Kantons.
 
-<sup>6</sup> Die Übernahme des Verwaltungsratspräsidiums, des -vizepräsidiums und des Amts der oder des Delegierten des Verwaltungsrats durch die Person, die den Kanton vertritt, ist ausgeschlossen.[^13]
+<sup>6</sup> Die Übernahme des Verwaltungsratspräsidiums, des -vizepräsidiums und des Amts der oder des Delegierten des Verwaltungsrats durch die Person, die den Kanton vertritt, ist ausgeschlossen.[^12]
 
-<sup>7</sup> Die gleichzeitige Übernahme von mehr als einem Verwaltungsratspräsidium, einem Vizepräsidium und einem Amt der oder des Delegierten des Verwaltungsrats der drei Spitalaktiengesellschaften durch dieselbe Person ist ausgeschlossen.[^14]
+<sup>7</sup> Die gleichzeitige Übernahme von mehr als einem Verwaltungsratspräsidium, einem Vizepräsidium und einem Amt der oder des Delegierten des Verwaltungsrats der drei Spitalaktiengesellschaften durch dieselbe Person ist ausgeschlossen.[^13]
 
 ###### § 12 Rechtsbeziehungen
 
@@ -150,7 +149,7 @@ beschliesst:
 
 <sup>3</sup> Die Kantonale Unfallversicherungskasse kann das Personal der Spitalaktiengesellschaften in die Versicherung aufnehmen. Einzelheiten werden in einer Anschlussvereinbarung zwischen der Kantonalen Unfallversicherungskasse und jeder Spitalaktiengesellschaft geregelt. \*
 
-<sup>4</sup> Im Übrigen gelten die §§ 14–21.
+<sup>4</sup> Im Übrigen gelten die §§ 14a–21. \*
 
 ## 3.2. Übrige Spitäler
 
@@ -160,71 +159,89 @@ beschliesst:
 
 # 4. Abgeltungen des Kantons
 
-## 4.1. Investitionen
+## 4.1. Übertragungen und Finanzierungshilfen \*
 
-###### § 14 Bauten
+###### § 14 \* …
 
-<sup>1</sup> Für die Spitalaktiengesellschaften gemäss § 9 Abs. 1 trägt der Kanton die vollen Kosten für die im Rahmen der Spitalkonzeption notwendigen Neu-, Um- und Erweiterungsbauten, einschliesslich Gebühren, sowie für den Landerwerb. Bauprojekte bedürfen der Genehmigung durch den Kanton.
+###### § 14a \* Übertragung der Spitalimmobilien und Festsetzung des Übertragungswerts
 
-<sup>2</sup> Für die übrigen Spitäler übernimmt der Kanton, unter Vorbehalt von § 1 Abs. 3, die Kosten für die im Rahmen der Spitalkonzeption notwendigen Neu-, Um- und Erweiterungsbauten, einschliesslich Bauzinsen und Gebühren, sowie für den Landerwerb, in Form der Verzinsung und Amortisation der Bauschulden vollumfänglich. Projektierungskredite und Bauprojekte bedürfen der Genehmigung durch den Kanton.
+<sup>1</sup> Der Kanton überträgt den Spitalaktiengesellschaften die für den Spitalbetrieb notwendigen Spitalliegenschaften inklusive der Grundstücke.
 
-<sup>3</sup> § 63 Abs. 1 lit. c der Kantonsverfassung bleibt vorbehalten.
+<sup>2</sup> Der Übertragungswert setzt sich aus dem Land- und Gebäudewert per Ende 2011 zusammen.
 
-<sup>4</sup> Der Regierungsrat regelt die Einzelheiten, insbesondere das Verfahren und die Zuständigkeiten.
+<sup>3</sup> Der Landwert beträgt 17 % des kalkulatorischen Gebäudeneuwerts.
 
-<sup>5</sup> Die Beschaffung und Bewirtschaftung der Mittel zur Finanzierung dieser Investitionen erfolgt zentral durch den Kanton.
+<sup>4</sup> Der Gebäudewert entspricht dem Restwert VKL-REKOLE (effektive Bauteile) inklusive einem Zuschlag von 10 %.
 
-<sup>6</sup> Bei Zweckentfremdung oder Veräusserung der Anlagen und Liegenschaften fällt der Ertrag dem Kanton zu.
+###### § 14b \* Aktienkapitalerhöhung und Investitionskostenanteil
 
-###### § 15 Übrige Investitionen und Unterhalt
+<sup>1</sup> Der Kanton bringt die Spitalliegenschaften (Land und Gebäude) als Sacheinlage für eine Aktienkapitalerhöhung in die Spitalaktiengesellschaften ein. Er schreibt diesen Aufwertungsgewinn der Verwaltungsrechnung über eine Periode von 12 Jahren in gleichbleibenden Raten gut.
 
-<sup>1</sup> Die übrigen Investitionen, wie zum Beispiel Mobilien und Medizintechnik, sowie der Unterhalt von Gebäuden und Anlagen werden den Spitälern im Rahmen der Leistungsfinanzierung abgegolten. Strukturbildende neue Investitionen bedürfen der Genehmigung des Regierungsrats.
+<sup>2</sup> Der Kanton legt im Rahmen seiner Eigentümerstrategie eine Dividendenpolitik fest, welche eine angemessene Ausschüttung gewährleistet.
+
+###### § 14c \* Abgrenzung
+
+<sup>1</sup> Der vom Kanton bereits getätigte wertvermehrende Aufwand für laufende, per 31. Dezember 2011 noch nicht abgeschlossene Bauprojekte wird auf diesen Stichtag abgegrenzt und zu diesem Wert übertragen.
+
+<sup>2</sup> Die Abgrenzung des Aufwands wird nur für die abgeschlossenen Bauphasen entsprechend den branchenüblichen Normen vorgenommen.
+
+###### § 14d \* Übertragung und Rückzahlung der Bauschulden
+
+<sup>1</sup> Den übrigen Spitälern, bei welchen der Kanton Bauschulden übernommen hat, werden die nach der 25-Jahres-Abschreibungsregel per Ende 2011 noch nicht amortisierten Bauschulden übertragen. Davon werden die vom Kanton gegenüber der 25-Jahres-Abschreibungsregel per Ende 2010 zusätzlich vorgenommenen Amortisationen in Abzug gebracht.
+
+<sup>2</sup> Den entsprechenden Wert erstatten sie dem Kanton über eine Zeitdauer von maximal 12 Jahren und in der Regel mit jährlich gleichen Annuitäten, inkl. Zins, zurück.
+
+###### § 14e \* Finanzierungshilfen
+
+<sup>1</sup> Während einer Übergangszeit von maximal 12 Jahren kann der Kanton den Spitalaktiengesellschaften und den übrigen Spitälern gemäss § 14d Finanzierungshilfen für neue Bauinvestitionen gewähren, sofern sie von der Übertragung der Liegenschaften und der Bauschulden finanziell betroffen sind.
+
+<sup>2</sup> Diese Hilfen sind ab dem Zeitpunkt der Gewährung maximal innert 12 Jahren zurückzuzahlen. Der Zinssatz entspricht den Refinanzierungskosten des Kantons inklusive eines Zuschlags von 0,5 % für die Verwaltung und das Risiko.
+
+###### § 14f \* Kauf und Verkauf von Immobilien durch die Spitalaktiengesellschaften
+
+<sup>1</sup> Der Kanton regelt als Aktionär Kauf und Verkauf von Immobilien und Gesellschaften durch die kantonalen Spitalaktiengesellschaften im Rahmen seiner Eigentümerstrategie.
+
+###### § 15 \* …
 
 ## 4.2. Leistungen
 
 ###### § 16 Grundsatz
 
-<sup>1</sup> Die Abgeltung der Leistungen der Spitäler erfolgt auf der Grundlage von Leistungsverträgen. Dabei werden Instrumente zur Begrenzung der Mengenausweitung eingesetzt.
+<sup>1</sup> Die Abgeltung der Leistungen der Spitäler erfolgt auf der Grundlage von Fallpauschalen, welche zwischen Versicherern und Spitälern vereinbart werden. \*
 
 <sup>2</sup> Die Spitäler führen eine Kostenrechnung und eine Leistungsstatistik nach Massgabe der bundesrechtlichen Vorschriften.
 
-<sup>3</sup> Der Grosse Rat bewilligt die zur Erfüllung der Leistungsverträge notwendigen finanziellen Mittel im Rahmen des Budgets. Er kann mehrjährige Globalkredite bewilligen. \*
+<sup>3</sup> Der Grosse Rat bewilligt die zur Leistungsabgeltung sowie die zur Erfüllung der Verträge gemäss § 17 notwendigen finanziellen Mittel im Rahmen des Budgets. Er kann mehrjährige Globalkredite bewilligen. \*
 
-###### § 17 Rahmen- und Leistungsverträge
+###### § 17 Verträge zwischen Kanton und Spitälern \*
 
-<sup>1</sup> Der Regierungsrat schliesst mit den Spitälern im Rahmen des Aufgaben- und Finanzplans mehrjährige Rahmenverträge sowie jährliche Leistungsverträge ab. Er kann diese Aufgaben ganz oder teilweise dem Gesundheitsdepartement[^15] übertragen. \*
+<sup>1</sup> Der Regierungsrat schliesst mit den Spitälern auf der Spitalliste im Rahmen des Aufgaben- und Finanzplans Verträge ab. Er kann diese Aufgaben ganz oder teilweise dem zuständigen Departement übertragen. \*
 
-<sup>2</sup> Der Rahmenvertrag regelt im Wesentlichen:
+<sup>2</sup> Diese Verträge regeln im Wesentlichen: \*
 
-- a) allgemeine Rahmenbedingungen der Leistungserbringung;
-- b) vom Spital zu erbringende Leistungen (Produktegruppen) inklusive gemeinwirtschaftliche Leistungen;
-- c) Annahmen über die Menge der Leistungen;
-- d) Qualität und Termine der zu erbringenden Leistungen;
-- e) Aufnahme- und Behandlungspflicht für alle Patientinnen und Patienten im Rahmen des Leistungsangebots;
+- a) \* …
+- b) \* die vom Spital zu erbringenden gemeinwirtschaftlichen Leistungen;
+- c) \* …
+- d) \* …
+- e) \* …
 - f) Controlling;
-- g) Zahlungsmodalitäten und Vertragsdauer;
-- h) Regelungen über die Verwendung von Gewinnen beziehungsweise die Tragung von Verlusten;
+- g) \* Modalitäten der Vergütung des Anteils der öffentlichen Hand und Vertragsdauer;
+- h) \* …
 - i) Massnahmen im Sinne von § 8 dieses Gesetzes.
 
-<sup>3</sup> Der Leistungsvertrag regelt im Wesentlichen Menge und Preis der Leistungen des Spitals.
+<sup>3</sup> … \*
 
-###### § 18 Rechtsschutz
+###### § 18 \* …
 
-<sup>1</sup> Können sich Kanton und Spital über Inhalt und Modalitäten des Leistungsvertrags nicht einigen, erlässt der Kanton eine Verfügung, die vom Spital mit Beschwerde an das Verwaltungsgericht weitergezogen werden kann.
-
-<sup>2</sup> Das Verwaltungsgericht entscheidet innert 2 Monaten. Eine Überprüfung des Ermessens des Regierungsrats ist ausgeschlossen. Das übrige Verfahren wird durch Dekret geregelt. \*
-
-###### § 19 Verhandlungskoordination Kanton und Versicherer
-
-<sup>1</sup> Wenn der Bund im Rahmen der Krankenversicherungsgesetzgebung die Pflicht zur Übernahme der Vergütungen der stationären Behandlung durch die Versicherer und den Kanton gemäss einem fixen Kostenteiler einführt, erlässt der Regierungsrat Bestimmungen über die Koordination der Verhandlungen zwischen den daran beteiligten Partnern.
+###### § 19 \* …
 
 ###### § 20 Controlling
 
-<sup>1</sup> Das Spital stellt ein Controlling, insbesondere über Wirkung, Leistung, Qualität und Zielerreichung, mit dem entsprechenden Berichtswesen sicher. Einzelheiten regelt der Rahmenvertrag.
+<sup>1</sup> Das Spital stellt ein Controlling, insbesondere über Wirkung, Leistung, Qualität und Zielerreichung, mit dem entsprechenden Berichtswesen sicher. Einzelheiten regelt der Vertrag gemäss § 17. \*
 
 ###### § 21 Auskunftspflicht
 
-<sup>1</sup> Das Spital ist verpflichtet, dem Gesundheitsdepartement[^16] die zu dessen Aufgabenerfüllung erforderlichen Informationen und die entsprechenden Daten zur Verfügung zu stellen.
+<sup>1</sup> Das Spital ist verpflichtet, dem zuständigen Departement die zu dessen Aufgabenerfüllung erforderlichen Informationen und die entsprechenden Daten zur Verfügung zu stellen. \*
 
 # 5. Finanzierung
 
@@ -237,33 +254,37 @@ beschliesst:
 
 <sup>2</sup> Der Grosse Rat legt mit dem Budget den Steuersatz der Spitalsteuer fest. \*
 
+<sup>3</sup> Der Finanzierungsanteil der öffentlichen Hand gemäss Art. 49a Abs. 2 KVG sowie Absatz 5 der Übergangsbestimmungen zur Änderung vom 21. Dezember 2007 (Spitalfinanzierung) wird für die Jahre 2013–2016 vom Regierungsrat und ab dem Jahr 2017 vom Grossen Rat festgelegt. \*
+
 ###### § 23 Spital
 
 <sup>1</sup> Die Einnahmen des Spitals bestehen aus finanziellen Leistungen:
 
-- a) des Kantons gemäss den §§ 14–17;
+- a) \* des Kantons gemäss den §§ 14a–17;
 - b) der Gemeinden gemäss den Absätzen 2–5;
 - c) der Versicherer;
 - d) der Patientinnen und Patienten;
 - e) Dritter.
 
-<sup>2</sup> Die Gemeinden leisten Beiträge an die gesamten Kosten der stationären Grundversorgung im Kanton im Umfang von 40 % der in den Leistungsverträgen mit den Spitälern dafür festgelegten Leistungsabgeltung.
+<sup>2</sup> Die Gemeinden leisten Beiträge an die Kosten der stationären Grundversorgung und der Rehabilitation im Umfang von 40 % des Anteils der öffentlichen Hand gemäss § 22 Abs. 3. Die Kosten für die ausserkantonale Grundversorgung werden aufgrund von Erfahrungswerten pauschaliert. \*
+
+<sup>2<sup>bis</sup></sup> Die eingesparten Kosten für die entfallende Investitionspflicht gemäss dem bisherigen (entfallenden) § 14 werden den Gemeinden anteilsmässig, in Form einer Reduktion ihrer Beiträge gemäss Absatz 2, weitergegeben. \*
 
 <sup>3</sup> Der Beitrag der einzelnen Gemeinde richtet sich nach ihrer Finanzkraft. Diese bemisst sich nach dem Gemeindesteuerertrag bei einem Steuerfuss von 100 % inklusive Ertrag aus den Gewinn- und Kapitalsteuern der juristischen Personen dividiert durch den Gemeindesteuerfuss. Massgebend ist das dem Beitragsjahr vorangehende Steuerjahr.
 
 <sup>4</sup> Die Spitäler und die Gemeinden liefern dem Kanton die zur Beitragsberechnung erforderlichen Angaben. Der Regierungsrat regelt die Einzelheiten.
 
-<sup>5</sup> Die Gemeinden leisten nach Massgabe der Belegung durch Gemeindeeinwohnerinnen und -einwohner Beiträge an die Kosten von Spezialkliniken gemäss § 1 Abs. 2 im Umfang von 40 % der in den Leistungsverträgen mit den Spezialkliniken dafür festgelegten Leistungsabgeltung.
+<sup>5</sup> Die Gemeinden leisten nach Massgabe der Belegung durch Gemeindeeinwohnerinnen und Gemeindeeinwohner Beiträge an die Kosten von Spezialkliniken gemäss § 1 Abs. 2 im Umfang von 40 % des Anteils der öffentlichen Hand gemäss § 22 Abs. 3. \*
 
 # 6. Weitere Bestimmungen
 
 ###### § 24 Spitalabkommen
 
-<sup>1</sup> Der Regierungsrat kann mit anderen Kantonen oder ausserkantonalen Spitälern Abkommen über die Aufnahme von Patientinnen und Patienten oder anderweitige Leistungen abschliessen. Die Genehmigung des Grossen Rats gemäss § 82 Abs. 1 lit. a der Kantonsverfassung entfällt.
+<sup>1</sup> Der Regierungsrat kann mit anderen Kantonen oder ausserkantonalen Spitälern Abkommen über die Koordination von Spitalleistungen abschliessen. Die Genehmigung des Grossen Rats gemäss § 82 Abs. 1 lit. a der Kantonsverfassung entfällt. \*
 
-<sup>2</sup> Die Ausrichtung von finanziellen Beiträgen an die Leistungen von ausserkantonalen Spitälern erfolgt im Rahmen von Leistungsverträgen. Die §§ 16, 17, 20 und 21 gelten sinngemäss.
+<sup>2</sup> … \*
 
-<sup>3</sup> Die zur Erfüllung der Leistungsverträge notwendigen Mittel werden vom Grossen Rat gemäss § 16 Abs. 3 bewilligt.
+<sup>3</sup> … \*
 
 ###### § 25 Beiträge an Institutionen
 
@@ -277,27 +298,27 @@ beschliesst:
 
 ###### § 26 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit Ausnahmen der §§ 4–8, 16 und 17, soweit sie sich auf die in § 4a des Spitalgesetzes aufgeführten Kranken- und Pflegeheime beziehen, wird das Gesetz über den Bau, Ausbau und Betrieb sowie die Finanzierung der Spitäler und Krankenheime (Spitalgesetz) vom 19. Oktober 1971[^17] aufgehoben.
+<sup>1</sup> Mit Ausnahmen der §§ 4–8, 16 und 17, soweit sie sich auf die in § 4a des Spitalgesetzes aufgeführten Kranken- und Pflegeheime beziehen, wird das Gesetz über den Bau, Ausbau und Betrieb sowie die Finanzierung der Spitäler und Krankenheime (Spitalgesetz) vom 19. Oktober 1971[^14] aufgehoben.
 
-<sup>2</sup> Die §§ 5 und 6 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung (EG KVG) vom 5. September 1995[^18] werden aufgehoben.
+<sup>2</sup> Die §§ 5 und 6 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung (EG KVG) vom 5. September 1995[^15] werden aufgehoben.
 
 <sup>3</sup> Mit dem Inkrafttreten dieses Gesetzes werden zudem aufgehoben:
 
-- a) das Dekret über die Kantonsspitäler vom 25. März 1997[^19];
-- b) das Dekret über die psychiatrischen Dienste des Kantons Aargau vom 28. März 1995[^20];
-- c) das Dekret über die Taxen in den kantonalen Krankenanstalten (Taxdekret) vom 3. Dezember 1974[^21].
+- a) das Dekret über die Kantonsspitäler vom 25. März 1997[^16];
+- b) das Dekret über die psychiatrischen Dienste des Kantons Aargau vom 28. März 1995[^17];
+- c) das Dekret über die Taxen in den kantonalen Krankenanstalten (Taxdekret) vom 3. Dezember 1974[^18].
 
 ###### § 27 Änderung bisherigen Rechts
 
-<sup>1</sup> Das Gesundheitsgesetz (GesG) vom 10. November 1987[^22] wird wie folgt geändert:
+<sup>1</sup> Das Gesundheitsgesetz (GesG) vom 10. November 1987[^19] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
-<sup>2</sup> Das Gesetz über Katastrophenhilfe und Bevölkerungsschutz (KBG) vom 18. Januar 1983[^23] wird wie folgt geändert:
+<sup>2</sup> Das Gesetz über Katastrophenhilfe und Bevölkerungsschutz (KBG) vom 18. Januar 1983[^20] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
-<sup>3</sup> Das Dekret über die Rechte und Pflichten der Krankenhauspatienten (Patientendekret [PD]) vom 21. August 1990[^24] wird wie folgt geändert:
+<sup>3</sup> Das Dekret über die Rechte und Pflichten der Krankenhauspatienten (Patientendekret [PD]) vom 21. August 1990[^21] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -310,6 +331,10 @@ beschliesst:
 ###### § 29 Vollzug
 
 <sup>1</sup> Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
+
+###### § 29a \*
+
+<sup>1</sup> Die Regelungen in § 23 Abs. 1 lit. b sowie Abs. 2–5 gelten bis 31. Dezember 2013.
 
 ###### § 30 Publikation und Inkrafttreten
 
@@ -329,7 +354,7 @@ Pfirter
 
 *Angenommen in der Volksabstimmung vom 18. Mai 2003.*
 
-*Inkrafttreten: 1. Januar 2004[^25]*
+*Inkrafttreten: 1. Januar 2004[^22]*
 
 2003 S. 275
 
@@ -350,24 +375,128 @@ Pfirter
 | 04.12.2007 | 01.01.2009 | § 18 Abs. 2 | geändert | 2008 S. 363 |
 | 04.12.2007 | 01.01.2009 | § 25 Abs. 2 | geändert | 2008 S. 363 |
 | 20.01.2009 | 01.01.2010 | § 8a | eingefügt | 2009 S. 216 |
+| 10.05.2011 | 01.01.2012 | § 1 Abs. 2 | geändert | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 1 Abs. 3 | aufgehoben | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 3 Abs. 2, lit. b) | geändert | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 3 Abs. 2, lit. c) | aufgehoben | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 3 Abs. 2, lit. d) | aufgehoben | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 5 Abs. 1 | geändert | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 5 Abs. 2 | aufgehoben | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 6 | Titel geändert | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 6 Abs. 1 | geändert | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 6 Abs. 2 | aufgehoben | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 7 Abs. 2 | eingefügt | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 7 Abs. 3 | eingefügt | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 8 | Titel geändert | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 8 Abs. 1 | geändert | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 8 Abs. 2 | eingefügt | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 9 Abs. 2 | aufgehoben | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 12 Abs. 4 | geändert | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | Titel 4.1. | geändert | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 14 | aufgehoben | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 14a | eingefügt | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 14b | eingefügt | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 14c | eingefügt | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 14d | eingefügt | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 14e | eingefügt | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 14f | eingefügt | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 15 | aufgehoben | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 16 Abs. 1 | geändert | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 16 Abs. 3 | geändert | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 17 | Titel geändert | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 17 Abs. 1 | geändert | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 17 Abs. 2 | geändert | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 17 Abs. 2, lit. a) | aufgehoben | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 17 Abs. 2, lit. b) | geändert | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 17 Abs. 2, lit. c) | aufgehoben | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 17 Abs. 2, lit. d) | aufgehoben | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 17 Abs. 2, lit. e) | aufgehoben | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 17 Abs. 2, lit. g) | geändert | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 17 Abs. 2, lit. h) | aufgehoben | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 17 Abs. 3 | aufgehoben | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 18 | aufgehoben | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 19 | aufgehoben | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 20 Abs. 1 | geändert | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 21 Abs. 1 | geändert | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 22 Abs. 3 | eingefügt | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 23 Abs. 1, lit. a) | geändert | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 23 Abs. 2 | geändert | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 23 Abs. 2<sup>bis</sup> | eingefügt | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 23 Abs. 5 | geändert | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 24 Abs. 1 | geändert | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 24 Abs. 2 | aufgehoben | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 24 Abs. 3 | aufgehoben | 2011/5-02 |
+| 10.05.2011 | 01.01.2012 | § 29a | eingefügt | 2011/5-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.02.2003 | 01.01.2004 | Erstfassung | 2003 S. 275 |
+| § 1 Abs. 2 | 10.05.2011 | 01.01.2012 | geändert | 2011/5-02 |
+| § 1 Abs. 3 | 10.05.2011 | 01.01.2012 | aufgehoben | 2011/5-02 |
+| § 3 Abs. 2, lit. b) | 10.05.2011 | 01.01.2012 | geändert | 2011/5-02 |
+| § 3 Abs. 2, lit. c) | 10.05.2011 | 01.01.2012 | aufgehoben | 2011/5-02 |
+| § 3 Abs. 2, lit. d) | 10.05.2011 | 01.01.2012 | aufgehoben | 2011/5-02 |
 | § 4 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 229 |
 | § 5 Abs. 1 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 229 |
+| § 5 Abs. 1 | 10.05.2011 | 01.01.2012 | geändert | 2011/5-02 |
+| § 5 Abs. 2 | 10.05.2011 | 01.01.2012 | aufgehoben | 2011/5-02 |
 | § 5 Abs. 3 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 229 |
+| § 6 | 10.05.2011 | 01.01.2012 | Titel geändert | 2011/5-02 |
+| § 6 Abs. 1 | 10.05.2011 | 01.01.2012 | geändert | 2011/5-02 |
+| § 6 Abs. 2 | 10.05.2011 | 01.01.2012 | aufgehoben | 2011/5-02 |
+| § 7 Abs. 2 | 10.05.2011 | 01.01.2012 | eingefügt | 2011/5-02 |
+| § 7 Abs. 3 | 10.05.2011 | 01.01.2012 | eingefügt | 2011/5-02 |
+| § 8 | 10.05.2011 | 01.01.2012 | Titel geändert | 2011/5-02 |
+| § 8 Abs. 1 | 10.05.2011 | 01.01.2012 | geändert | 2011/5-02 |
+| § 8 Abs. 2 | 10.05.2011 | 01.01.2012 | eingefügt | 2011/5-02 |
 | § 8a | 20.01.2009 | 01.01.2010 | eingefügt | 2009 S. 216 |
+| § 9 Abs. 2 | 10.05.2011 | 01.01.2012 | aufgehoben | 2011/5-02 |
 | § 12 Abs. 1 | 25.02.2003 | 01.09.2003 | eingefügt | 2003 S. 230 |
 | § 12 Abs. 2 | 25.02.2003 | 01.09.2003 | eingefügt | 2003 S. 230 |
 | § 12 Abs. 3 | 25.02.2003 | 01.09.2003 | eingefügt | 2003 S. 230 |
+| § 12 Abs. 4 | 10.05.2011 | 01.01.2012 | geändert | 2011/5-02 |
+| Titel 4.1. | 10.05.2011 | 01.01.2012 | geändert | 2011/5-02 |
+| § 14 | 10.05.2011 | 01.01.2012 | aufgehoben | 2011/5-02 |
+| § 14a | 10.05.2011 | 01.01.2012 | eingefügt | 2011/5-02 |
+| § 14b | 10.05.2011 | 01.01.2012 | eingefügt | 2011/5-02 |
+| § 14c | 10.05.2011 | 01.01.2012 | eingefügt | 2011/5-02 |
+| § 14d | 10.05.2011 | 01.01.2012 | eingefügt | 2011/5-02 |
+| § 14e | 10.05.2011 | 01.01.2012 | eingefügt | 2011/5-02 |
+| § 14f | 10.05.2011 | 01.01.2012 | eingefügt | 2011/5-02 |
+| § 15 | 10.05.2011 | 01.01.2012 | aufgehoben | 2011/5-02 |
+| § 16 Abs. 1 | 10.05.2011 | 01.01.2012 | geändert | 2011/5-02 |
 | § 16 Abs. 3 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 229 |
+| § 16 Abs. 3 | 10.05.2011 | 01.01.2012 | geändert | 2011/5-02 |
+| § 17 | 10.05.2011 | 01.01.2012 | Titel geändert | 2011/5-02 |
 | § 17 Abs. 1 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 229 |
+| § 17 Abs. 1 | 10.05.2011 | 01.01.2012 | geändert | 2011/5-02 |
+| § 17 Abs. 2 | 10.05.2011 | 01.01.2012 | geändert | 2011/5-02 |
+| § 17 Abs. 2, lit. a) | 10.05.2011 | 01.01.2012 | aufgehoben | 2011/5-02 |
+| § 17 Abs. 2, lit. b) | 10.05.2011 | 01.01.2012 | geändert | 2011/5-02 |
+| § 17 Abs. 2, lit. c) | 10.05.2011 | 01.01.2012 | aufgehoben | 2011/5-02 |
+| § 17 Abs. 2, lit. d) | 10.05.2011 | 01.01.2012 | aufgehoben | 2011/5-02 |
+| § 17 Abs. 2, lit. e) | 10.05.2011 | 01.01.2012 | aufgehoben | 2011/5-02 |
+| § 17 Abs. 2, lit. g) | 10.05.2011 | 01.01.2012 | geändert | 2011/5-02 |
+| § 17 Abs. 2, lit. h) | 10.05.2011 | 01.01.2012 | aufgehoben | 2011/5-02 |
+| § 17 Abs. 3 | 10.05.2011 | 01.01.2012 | aufgehoben | 2011/5-02 |
+| § 18 | 10.05.2011 | 01.01.2012 | aufgehoben | 2011/5-02 |
 | § 18 Abs. 2 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 363 |
+| § 19 | 10.05.2011 | 01.01.2012 | aufgehoben | 2011/5-02 |
+| § 20 Abs. 1 | 10.05.2011 | 01.01.2012 | geändert | 2011/5-02 |
+| § 21 Abs. 1 | 10.05.2011 | 01.01.2012 | geändert | 2011/5-02 |
 | § 22 Abs. 2 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 229 |
+| § 22 Abs. 3 | 10.05.2011 | 01.01.2012 | eingefügt | 2011/5-02 |
+| § 23 Abs. 1, lit. a) | 10.05.2011 | 01.01.2012 | geändert | 2011/5-02 |
+| § 23 Abs. 2 | 10.05.2011 | 01.01.2012 | geändert | 2011/5-02 |
+| § 23 Abs. 2<sup>bis</sup> | 10.05.2011 | 01.01.2012 | eingefügt | 2011/5-02 |
+| § 23 Abs. 5 | 10.05.2011 | 01.01.2012 | geändert | 2011/5-02 |
+| § 24 Abs. 1 | 10.05.2011 | 01.01.2012 | geändert | 2011/5-02 |
+| § 24 Abs. 2 | 10.05.2011 | 01.01.2012 | aufgehoben | 2011/5-02 |
+| § 24 Abs. 3 | 10.05.2011 | 01.01.2012 | aufgehoben | 2011/5-02 |
 | § 25 Abs. 2 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 363 |
+| § 29a | 10.05.2011 | 01.01.2012 | eingefügt | 2011/5-02 |
 
 [^1]: SR 832.10
 [^2]: SR 220
@@ -382,15 +511,12 @@ Pfirter
 [^11]: Inkraftsetzung: 1. September 2003 (AGS 2003 S. 230)
 [^12]: Inkraftsetzung: 1. September 2003 (AGS 2003 S. 230)
 [^13]: Inkraftsetzung: 1. September 2003 (AGS 2003 S. 230)
-[^14]: Inkraftsetzung: 1. September 2003 (AGS 2003 S. 230)
-[^15]: Heute: Departement Gesundheit und Soziales
-[^16]: Heute: Departement Gesundheit und Soziales
-[^17]: AGS Bd. 7 S. 719; aufgehoben (AGS 2007 S. 356)
-[^18]: AGS 1996 S. 36; 1999 S. 391 (SAR 837.100)
-[^19]: AGS 1997 S. 98
-[^20]: AGS 1995 S. 46, 165; 1997 S. 101
-[^21]: AGS Bd. 8 S. 763; Bd. 10 S. 347, 731; Bd. 11 S. 207; Bd. 12 S. 1, 529; Bd. 13 S. 211; Bd. 14 S. 1, 229, 455, 517, 714; 1996 S. 6; 1997 S. 24, 2002 S. 303
-[^22]: AGS. Bd. 12 S. 553; aufgehoben (AGS 2009 S. 215)
-[^23]: AGS Bd. 11 S. 97; aufgehoben (AGS 2006 S. 164)
-[^24]: AGS Bd. 13 S. 283; aufgehoben (AGS 2009 S. 287)
-[^25]: RRB vom 5. November 2003 (AGS 2003 S. 287)
+[^14]: AGS Bd. 7 S. 719; aufgehoben (AGS 2007 S. 356)
+[^15]: AGS 1996 S. 36; 1999 S. 391 (SAR 837.100)
+[^16]: AGS 1997 S. 98
+[^17]: AGS 1995 S. 46, 165; 1997 S. 101
+[^18]: AGS Bd. 8 S. 763; Bd. 10 S. 347, 731; Bd. 11 S. 207; Bd. 12 S. 1, 529; Bd. 13 S. 211; Bd. 14 S. 1, 229, 455, 517, 714; 1996 S. 6; 1997 S. 24, 2002 S. 303
+[^19]: AGS. Bd. 12 S. 553; aufgehoben (AGS 2009 S. 215)
+[^20]: AGS Bd. 11 S. 97; aufgehoben (AGS 2006 S. 164)
+[^21]: AGS Bd. 13 S. 283; aufgehoben (AGS 2009 S. 287)
+[^22]: RRB vom 5. November 2003 (AGS 2003 S. 287)
