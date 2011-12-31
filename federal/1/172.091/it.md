@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/18"
 title: "Ordinanza dell' 8 dicembre 2006 sul coordinamento della politica della Confederazione in favore delle piccole e medie imprese (OCPPMI)"
 short: "OCPPMI"
 lang: "it"
-version: "2007-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/18/20070201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-18-20070201-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/18/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-18-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sul coordinamento della politica della Confederazione
 in favore delle piccole e medie imprese
 (OCPPMI)
-dell’8 dicembre 2006 (Stato 16 gennaio 2007)
+dell’8 dicembre 2006 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8, 55 e 57 della legge federale del 21 marzo 19971
@@ -211,9 +211,8 @@ d.
 
 un rappresentante dei centri di creazione di imprese.
 
-2 I membri e la presidenza del Forum PMI sono nominati dal Dipartimento federale
+2 Il Consiglio federale nomina i membri e la presidenza del Forum PMI.2
 
-dell’economia.
 Art. 11
 
 Sedute e copresidenza
@@ -226,6 +225,10 @@ membro della direzione della SECO.
 
 Forum PMI anche rappresentanti di altre unità amministrative e di organizzazioni
 economiche.
+
+2
+
+Nuovo testo giusta il n. I 6.1 dell’O del 9 nov. 2011 (Verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
 
 3
 
@@ -261,17 +264,14 @@ mento.
 
 Sezione 5: Modifica del diritto vigente
 Art. 15
-L’ordinanza del 14 giugno 19992 sull’organizzazione del Dipartimento federale
-dell’economia è modificata come segue:
-Art. 5 cpv. 2, frase introduttiva e lett. l
-...
+…3
 
 Sezione 6: Entrata in vigore
 Art. 16
 La presente ordinanza entra in vigore il 1° febbraio 2007.
 
-2
+3
 
 4
 
-RS 172.216.1. La modifica qui appresso é inserita nell'O menzionata.
+La mod. può essere consultata alla RU 2007 73.
