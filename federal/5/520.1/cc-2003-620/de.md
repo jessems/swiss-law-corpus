@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/620"
 title: "Bundesgesetz vom 4. Oktober 2002 über den Bevölkerungsschutz und den Zivilschutz (Bevölkerungs- und Zivilschutzgesetz, BZG)"
 short: "BZG"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20110101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 520.1
 
 (Bevölkerungs- und Zivilschutzgesetz, BZG)
-vom 4. Oktober 2002 (Stand am 1. Januar 2011)
+vom 4. Oktober 2002 (Stand am 1. Januar 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 61 der Bundesverfassung1,
@@ -108,20 +108,41 @@ e.
 Sicherstellung einer zeit- und lagegerechten Bereitschaft sowie der personellen und materiellen Verstärkung des Bevölkerungsschutzes im Hinblick
 auf bewaffnete Konflikte.
 
-Art. 5
+Art. 53
 
 Aufgaben des Bundes
 
 1 Im Einvernehmen mit den Kantonen kann der Bund die Koordination und allen-
 
-falls die Führung bei Ereignissen übernehmen, welche mehrere Kantone, das ganze
-Land oder das grenznahe Ausland betreffen.
-2 Der Bundesrat sorgt für die Koordination im Bereich des Bevölkerungsschutzes
+falls die Führung bei Ereignissen übernehmen, die mehrere Kantone, die ganze
+Schweiz oder das grenznahe Ausland betreffen.
+2 Er unterstützt die Kantone mit spezialisierten Einsatzmitteln.
+3 Der Bundesrat sorgt für die Koordination im Bevölkerungsschutz und für dessen
 
-und für die Koordination des Bevölkerungsschutzes mit anderen sicherheitspolitischen Instrumenten.
-3 Er trifft Massnahmen für die Verstärkung des Bevölkerungsschutzes im Hinblick
+Koordination mit anderen sicherheitspolitischen Instrumenten.
+4 Er
 
-auf bewaffnete Konflikte.
+überprüft die Zusammenarbeit des Bevölkerungsschutzes mit den anderen
+sicherheitspolitischen Instrumenten und regelt die Ausbildungszusammenarbeit.
+
+5 Er regelt die Warnung und Alarmierung der Behörden und der Bevölkerung bei
+
+drohenden Gefahren.
+6 Er trifft Massnahmen zur Verstärkung des Bevölkerungsschutzes im Hinblick auf
+
+bewaffnete Konflikte.
+
+3
+
+2
+
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+
+520.1
+
+Bundesgesetz
+
 Art. 6
 
 Aufgaben der Kantone
@@ -137,12 +158,6 @@ Zusammenarbeit von Bund und Kantonen
 
 Im Rahmen ihrer Zuständigkeiten arbeiten der Bund und die Kantone zusammen,
 namentlich in den Bereichen der konzeptionellen Weiterentwicklung des Bevölkerungsschutzes, der Information und der internationalen Zusammenarbeit.
-2
-
-520.1
-
-Bundesgesetz
-
 Art. 8
 
 Forschung und Entwicklung
@@ -170,9 +185,12 @@ Art. 10
 Unterstützung durch den Bund
 
 Der Bund:
-a.
+a.4 koordiniert die Zusammenarbeit in der Ausbildung zwischen:
+1. den Partnerorganisationen des Bevölkerungsschutzes,
+2. dem Bevölkerungsschutz und der Armee,
+3. dem Bevölkerungsschutz und Dritten;
 
-koordiniert die Zusammenarbeit in der Ausbildung zwischen den Partnerorganisationen und mit der Armee;
+4
 
 b.
 
@@ -181,6 +199,15 @@ unterstützt die Kantone bei der Ausbildung der Führungsorgane;
 c.
 
 bietet Ausbildungen für die Führungsorgane an;
+
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+
+3
+
+520.1
+
+Bevölkerungs- und Zivilschutz
 
 d.
 
@@ -209,25 +236,68 @@ Schutzdienstpflichtige Personen
 
 Männer mit Schweizer Bürgerrecht, die für die Schutzdienstleistung tauglich sind,
 sind schutzdienstpflichtig.
-
-3
-
-520.1
 Art. 12
-
-Bevölkerungs- und Zivilschutz
 
 Ausnahmen von der Schutzdienstpflicht
 
 1 Militär- und Zivildienstpflichtige sind nicht schutzdienstpflichtig.
-2 Militärdienstpflichtige, die aus der Militärdienstpflicht ausscheiden, werden nicht
+2 Männer, die aus der Militärdienstpflicht ausscheiden, werden nicht schutzdienst-
 
-schutzdienstpflichtig, sofern sie mindestens 50 Militärdiensttage geleistet haben.
-3 Zivildienstpflichtige,
+pflichtig, wenn sie mindestens 50 Militärdiensttage geleistet haben.5
+3 Wer aus der Zivildienstpflicht ausscheidet, wird nicht schutzdienstpflichtig.6
 
-die aus der Zivildienstpflicht ausscheiden, werden nicht
+Art. 12a7
 
-schutzdienstpflichtig.
+Dienstbefreiung von Behördenmitgliedern
+
+Folgende Personen müssen, solange sie ihre Funktion ausüben, keinen Schutzdienst
+leisten:
+
+5
+6
+7
+
+4
+
+a.
+
+die Mitglieder des Bundesrates;
+
+b.
+
+der Bundeskanzler oder die Bundeskanzlerin und die Vizekanzler und Vizekanzlerinnen;
+
+c.
+
+die Mitglieder der Bundesversammlung;
+
+d.
+
+die Mitglieder der eidgenössischen Gerichte;
+
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+
+520.1
+
+Bundesgesetz
+
+e.
+
+die Mitglieder der kantonalen Exekutiven;
+
+f.
+
+die hauptamtlichen Mitglieder der kantonalen Gerichte;
+
+g.
+
+die Mitglieder der kommunalen Exekutiven.
+
 Art. 13
 
 Dauer
@@ -295,21 +365,20 @@ Schutzdienstpflichtigen gleichgestellt.
 4 Sie sind auf Gesuch hin aus der Schutzdienstpflicht zu entlassen. Sie haben jedoch
 
 in der Regel mindestens drei Jahre Schutzdienst zu leisten.
-
-4
-
-520.1
-
-Bundesgesetz
-
 Art. 16
 
 Rekrutierung
 
 Die Rekrutierung für den Zivilschutz und für die Armee wird gemeinsam durchgeführt.
+
+5
+
+520.1
 Art. 17
 
-Einteilung der Schutzdienstpflichtigen3
+Bevölkerungs- und Zivilschutz
+
+Einteilung der Schutzdienstpflichtigen8
 
 1 Die
 
@@ -318,10 +387,10 @@ Wohnsitz haben, zur Verfügung.
 
 2 Im Einvernehmen mit den betroffenen Kantonen können Schutzdienstpflichtige
 
-ausserhalb des Wohnsitzkantons eingeteilt werden.4
-3 Der Wohnsitzkanton entscheidet über die Einteilung der Schutzdienstpflichtigen.5
+ausserhalb des Wohnsitzkantons eingeteilt werden.9
+3 Der Wohnsitzkanton entscheidet über die Einteilung der Schutzdienstpflichtigen.10
 
-Art. 186
+Art. 1811
 
 Personalreserve
 
@@ -330,38 +399,7 @@ Personalreserve
 
 in die Personalreserve Eingeteilten müssen nicht ausgebildet werden und
 haben keinen Anspruch darauf, Schutzdienst zu leisten.
-Art. 19
-
-Entlassung von Behördenmitgliedern
-
-Aus der Schutzdienstpflicht werden bei Amtsantritt entlassen:
-a.
-
-die Mitglieder des Bundesrates;
-
-b.
-
-der Bundeskanzler und die Vizekanzler;
-
-c.
-
-die Mitglieder der Bundesversammlung;
-
-d.
-
-die Mitglieder des Bundesgerichts;
-
-e.
-
-die Mitglieder der kantonalen Exekutiven;
-
-f.
-
-die hauptamtlichen Mitglieder der kantonalen Gerichte;
-
-g.
-
-die hauptamtlichen Mitglieder der kommunalen Exekutiven.
+Art. 1912
 
 Art. 20
 
@@ -373,9 +411,27 @@ vorzeitig aus der Schutzdienstpflicht entlassen werden.
 2 Der Bundesrat regelt das Verfahren.
 3 Die Kantone entscheiden über die vorzeitige Entlassung.
 
-3
-4
-5
+Art. 2113
+
+Ausschluss
+
+Schutzdienstpflichtige, die zu einer Freiheitsstrafe oder Geldstrafe von mindestens
+30 Tagessätzen verurteilt werden, können vom Schutzdienst ausgeschlossen werden.
+
+2. Abschnitt: Rechte und Pflichten
+Art. 22
+
+Sold, Verpflegung, Transport und Unterkunft
+
+1 Schutzdienstleistende haben Anspruch auf Sold und unentgeltliche Verpflegung.
+
+8
+9
+10
+11
+12
+13
+
 6
 
 Fassung gemäss Anhang Ziff. 4 des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011
@@ -386,25 +442,15 @@ Fassung gemäss Anhang Ziff. 4 des BG vom 19. März 2010, in Kraft seit 1. Jan. 
 (AS 2010 6015; BBl 2009 5917).
 Fassung gemäss Anhang Ziff. 4 des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 6015; BBl 2009 5917).
-
-5
+Aufgehoben durch Ziff. I des BG vom 17. Juni 2011, mit Wirkung seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
 
 520.1
-Art. 21
 
-Bevölkerungs- und Zivilschutz
+Bundesgesetz
 
-Ausschluss
-
-Schutzdienstpflichtige, die zu einer Freiheitsstrafe verurteilt werden, können vom
-Schutzdienst ausgeschlossen werden.
-
-2. Abschnitt: Rechte und Pflichten
-Art. 22
-
-Sold, Verpflegung, Transport und Unterkunft
-
-1 Schutzdienstleistende haben Anspruch auf Sold und unentgeltliche Verpflegung.
 2 Sie haben ausserdem Anspruch auf:
 
 a.
@@ -421,20 +467,26 @@ Art. 23
 Erwerbsausfallentschädigung
 
 Schutzdienstleistende haben Anspruch auf Erwerbsausfallentschädigung nach den
-Bestimmungen des Erwerbsersatzgesetzes vom 25. September 19527.
+Bestimmungen des Erwerbsersatzgesetzes vom 25. September 195214.
 Art. 24
 
 Wehrpflichtersatzabgabe
 
 Schutzdienstleistenden werden bei der Berechnung der Wehrpflichtersatzabgabe
-nach dem Bundesgesetz vom 12. Juni 19598 über den Wehrpflichtersatz alle Ausbildungsdienste und Einsätze angerechnet, die besoldet sind und für die Anspruch auf
-Erwerbsausfallentschädigung besteht.
+nach dem Bundesgesetz vom 12. Juni 195915 über den Wehrpflichtersatz alle Ausbildungsdienste und Einsätze angerechnet, die besoldet sind und für die Anspruch
+auf Erwerbsausfallentschädigung besteht.
 Art. 25
 
 Versicherung
 
-Schutzdienstleistende sind nach dem Bundesgesetz vom 19. Juni 19929 über die
+Schutzdienstleistende sind nach dem Bundesgesetz vom 19. Juni 199216 über die
 Militärversicherung (MVG) versichert.
+Art. 25a17
+
+Dauer der Schutzdienstleistungen
+
+Die Schutzdienstleistungen nach den Artikeln 27a und 33–37 dürfen insgesamt
+40 Tage pro Jahr nicht überschreiten.
 Art. 26
 
 Pflichten
@@ -444,59 +496,117 @@ Pflichten
 
 men und die damit verbundenen Dienstleistungen zu erfüllen. Sie haben auch ausserdienstliche Pflichten zu erfüllen, insbesondere zur Vorbereitung von Ausbildungsdiensten und von Einsätzen des Zivilschutzes.
 
-7
-8
-9
-
-6
+14
+15
+16
+17
 
 SR 834.1
 SR 661. Heute: BG über die Wehrpflichtersatzabgabe
 SR 833.1
+Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+
+7
 
 520.1
 
-Bundesgesetz
+Bevölkerungs- und Zivilschutz
 
 3. Abschnitt: Aufgebot und Kontrollführung
 Art. 27
 
-Aufgebot für Einsätze
+Aufgebot für Einsätze bei Katastrophen und in Notlagen, im Fall
+bewaffneter Konflikte sowie für Instandstellungsarbeiten18
 
-1 Die Schutzdienstpflichtigen können durch den Bundesrat aufgeboten werden:
+1 Die Schutzdienstpflichtigen können vom Bundesrat aufgeboten werden:19
 
-a.
-
-bei Katastrophen und in Notlagen, welche mehrere Kantone oder das ganze
-Land betreffen;
-
-b.
-
-bei Katastrophen und in Notlagen im grenznahen Ausland;
-
+a.20 bei Katastrophen und in Notlagen, die mehrere Kantone oder die ganze
+Schweiz betreffen;
+b.21 bei Katastrophen und in Notlagen, die das grenznahe Ausland betreffen;
 c.
 
 im Fall bewaffneter Konflikte;
 
 d.
 
-für Einsätze zu Gunsten der Gemeinschaft auf nationaler Ebene.
+…22.
 
-2 Sie können durch die Kantone aufgeboten werden:
+2 Sie können von den Kantonen aufgeboten werden:23
 
-a.
-
-bei Katastrophen und in Notlagen;
-
+a.24 bei Katastrophen und in Notlagen, die das Kantonsgebiet, andere Kantone
+oder das grenznahe Ausland betreffen;
 b.
 
 für Instandstellungsarbeiten;
 
 c.
 
-für Einsätze zu Gunsten der Gemeinschaft.
+…25.
 
-3 Die Kantone regeln das Verfahren des Aufgebots für Einsätze.
+3 Die Kantone regeln das Verfahren des Aufgebots.26
+
+Art. 27a27
+
+Aufgebot für Einsätze zugunsten der Gemeinschaft
+
+1 Die
+
+Schutzdienstpflichtigen können für Einsätze zugunsten der Gemeinschaft
+aufgeboten werden:
+
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+
+8
+
+a.
+
+vom Bundesrat für Einsätze auf nationaler Ebene;
+
+b.
+
+von den Kantonen für Einsätze auf kantonaler, regionaler oder kommunaler
+Ebene.
+
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Aufgehoben durch Ziff. I des BG vom 17. Juni 2011, mit Wirkung seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Aufgehoben durch Ziff. I des BG vom 17. Juni 2011, mit Wirkung seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+
+520.1
+
+Bundesgesetz
+
+2 Die gesamte Einsatzdauer beträgt höchstens 21 Tage pro Jahr.
+3 Das Aufgebot ist den Schutzdienstpflichtigen mindestens 42 Tage vor Einsatz-
+
+beginn zuzustellen.
+4 Die Kantone regeln das Verfahren des Aufgebots.
 
 Art. 28
 
@@ -512,7 +622,7 @@ Einzelpersonen
 1 Jede Person ist verpflichtet, die Alarmierungsanordnungen und Verhaltensanwei-
 
 sungen zu befolgen.
-2 Wer beim Einsatz des Zivilschutzes Hilfe leistet, ist nach dem MVG10 versichert.
+2 Wer beim Einsatz des Zivilschutzes Hilfe leistet, ist nach dem MVG28 versichert.
 
 Art. 30
 
@@ -526,17 +636,7 @@ Massnahmen zu sorgen.
 
 der Bezug der Schutzräume angeordnet, so müssen sie nicht benötigte
 Schutzplätze unentgeltlich dem Zivilschutz zur Verfügung stellen.
-
-10
-
-SR 833.1
-
-7
-
-520.1
 Art. 31
-
-Bevölkerungs- und Zivilschutz
 
 Inanspruchnahme von Eigentum in Friedenszeiten
 
@@ -550,34 +650,83 @@ sowie im Falle bewaffneter Konflikte
 Bei Katastrophen und in Notlagen sowie im Falle bewaffneter Konflikte hat der
 Zivilschutz das Requisitionsrecht zu den gleichen Bedingungen wie die Armee.
 
+28
+
+SR 833.1
+
+9
+
+520.1
+
+Bevölkerungs- und Zivilschutz
+
 3. Kapitel: Ausbildung im Zivilschutz
-Art. 33
+Art. 3329
 
 Grundausbildung
 
-Schutzdienstpflichtige absolvieren spätestens drei Jahre nach der Rekrutierung eine
-Grundausbildung von mindestens zwei bis längstens drei Wochen. Die Grundausbildung kann mit einer Zusatzausbildung für Spezialisten von längstens einer Woche
-ergänzt werden.
-Art. 34
+Schutzdienstpflichtige absolvieren spätestens bis zum Ende des Jahres, in dem sie
+das 26. Altersjahr vollendet haben, eine Grundausbildung von 14–21 Tagen. Personen, die für eine Spezialistenfunktion vorgesehen sind, können zusätzlich zu einer
+Zusatzausbildung von höchstens 7 Tagen aufgeboten werden.
+Art. 3430
 
 Kaderausbildung
 
-Schutzdienstpflichtige, die für eine Kaderfunktion vorgesehen sind, bestehen für die
-Übernahme einer Kaderfunktion einen Kaderkurs von jeweils mindestens einer
-Woche und längstens zwei Wochen.
-Art. 35
+1 Schutzdienstpflichtige, die für die Kommandantenfunktion vorgesehen sind, absol-
+
+vieren einen Kaderkurs für Kommandantinnen und Kommandanten von 21–28
+Tagen. Sie werden vom Bund zu 14 Tagen und von den Kantonen zu 7–14 Tagen
+aufgeboten. Die Kantone tragen die ihnen anfallenden Kosten.
+2 Schutzdienstpflichtige, die für eine andere Kaderfunktion vorgesehen sind, absol-
+
+vieren einen Kaderkurs von 7–14 Tagen.
+Art. 3531
 
 Weiterbildung
 
-Schutzdienstpflichtige in Kader- und Spezialistenfunktionen können innerhalb von
-vier Jahren zu Weiterbildungskursen von insgesamt längstens zwei Wochen aufgeboten werden.
-Art. 36
+1 Schutzdienstpflichtige in Kader- und Spezialistenfunktionen können innerhalb von
+
+vier Jahren zu Weiterbildungskursen von insgesamt höchstens 14 Tagen aufgeboten
+werden.
+2 Schutzdienstpflichtige nach Artikel 39 Absatz 2 können innerhalb dieses Zeitraums
+
+bis zu höchstens 7 Tage durch die Kantone aufgeboten werden. Die Kantone tragen
+die ihnen anfallenden Kosten.
+Art. 3632
 
 Wiederholungskurse
 
-Schutzdienstpflichtige werden nach Absolvierung der Grundausbildung jährlich zu
-Wiederholungskursen von mindestens zwei Tagen bis längstens einer Woche aufgeboten. Kader und Spezialisten können jedes Jahr zu längstens einer weiteren Woche
-aufgeboten werden.
+1 Schutzdienstpflichtige werden nach der Grundausbildung jährlich zu Wiederho-
+
+lungskursen von 2–7 Tagen aufgeboten.
+2 Kommandantinnen und Kommandanten sowie deren Stellvertreterinnen und Stell-
+
+vertreter können jährlich zu höchstens 21 weiteren Tagen aufgeboten werden.
+3 Schutzdienstpflichtige in den übrigen Kaderfunktionen und in Spezialistenfunk-
+
+tionen können jährlich zu höchstens 14 weiteren Tagen aufgeboten werden.
+4 Wiederholungskurse können auch im grenznahen Ausland absolviert werden.
+
+29
+30
+31
+32
+
+10
+
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+
+520.1
+
+Bundesgesetz
+
 Art. 37
 
 Dienst in der Zivilschutzverwaltung
@@ -588,21 +737,14 @@ schutzverwaltung aufgeboten werden.
 2 Der Dienst in der Zivilschutzverwaltung gilt als Wiederholungskurs nach Arti-
 
 kel 36.
-
-8
-
-520.1
-
-Bundesgesetz
-
 Art. 38
 
 Aufgebot zur Ausbildung
 
 1 Die Kantone regeln das Aufgebot für Dienstleistungen nach den Artikeln 33–37.
-2 Die für den Zivilschutz zuständige Stelle des Bundes regelt das Aufgebot für die
+2 Das Bundesamt für Bevölkerungsschutz (BABS) regelt das Aufgebot für die Aus-
 
-Aus- und Weiterbildungsdienste nach Artikel 39 Absatz 2.
+und Weiterbildungsdienste nach Artikel 39 Absatz 2.33
 3 Das
 
 Aufgebot ist den Schutzdienstpflichtigen mindestens sechs Wochen vor
@@ -618,10 +760,10 @@ Unterstützung durch den Bund
 1 Der Bund schafft in Zusammenarbeit mit den Kantonen die Grundlagen für eine
 
 einheitliche Ausbildung.
-2 Er bildet die Zivilschutzkommandanten und deren Stellvertreter sowie für die Füh-
+2 Er bildet die Kommandantinnen und Kommandanten, deren Stellvertreterinnen und
 
-rungsunterstützung und den Kulturgüterschutz die Kader und bestimmte Spezialisten
-aus.
+Stellvertreter sowie für die Führungsunterstützung und für den Kulturgüterschutz
+Kadermitglieder und bestimmte Spezialistinnen und Spezialisten aus.34
 3 Er kann die Durchführung von Ausbildungen mit den Kantonen vereinbaren. Für
 
 Ausbildungen im Zuständigkeitsbereich der Kantone sind die entsprechenden Kosten von diesen zu übernehmen.
@@ -645,24 +787,36 @@ Aufhebung von Zivilschutz-Ausbildungszentren
 1 Werden Zivilschutz-Ausbildungszentren aufgehoben und zweckentfremdet genutzt
 
 oder veräussert, so sind die Bundesbeiträge zurückzuerstatten.
-2 Werden Zivilschutz-Ausbildungszentren infolge von Reformen oder neuen Orga-
+33
+34
 
-nisationsstrukturen aufgehoben, so sind keine Bundesbeiträge zurückzuerstatten.
-Bundesbeiträge, die an Landerwerbskosten geleistet wurden, sind zurückzuerstatten,
-sofern das Land gewinnbringend veräussert wird.
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
 
-9
+11
 
 520.1
 
 Bevölkerungs- und Zivilschutz
 
-4. Kapitel: Material sowie Alarmierungs- und Telematiksysteme
+2 Werden Zivilschutz-Ausbildungszentren infolge von Reformen oder neuen Orga-
+
+nisationsstrukturen aufgehoben, so sind keine Bundesbeiträge zurückzuerstatten.
+Bundesbeiträge, die an Landerwerbskosten geleistet wurden, sind zurückzuerstatten,
+sofern das Land gewinnbringend veräussert wird.
+3 Die Kantone melden dem BABS die Aufhebung von Zivilschutz-Ausbildungs-
+
+zentren.35
+
+4. Kapitel: Alarmierungs- und Telematiksysteme sowie Material36
 Art. 43
 
 Bund
 
-Der Bund sorgt für:
+1 Der Bund sorgt für:
+
 a.
 
 die Sicherstellung der Systeme zur Alarmierung der Bevölkerung;
@@ -679,12 +833,53 @@ d.
 
 das standardisierte Material des Zivilschutzes.
 
-Art. 44
+2 Der Bundesrat legt Art und Umfang des standardisierten Materials fest.37
 
-Zollbefreiung
+Art. 43a38
 
-Vom Bund aus dem Ausland eingeführtes Zivilschutzmaterial (Halb- und Fertigfabrikate) ist zollrechtlich dem Kriegsmaterial nach Artikel 14 Ziffer 17 des Zollgesetzes vom 1. Oktober 192511 und Artikel 22 der Verordnung vom 10. Juli 192612
-zum Zollgesetz gleichgestellt.
+Kantone
+
+1 Die Kantone sorgen für das Einsatzmaterial und die persönliche Ausrüstung der
+
+Schutzdienstpflichtigen.
+2 Das BABS erarbeitet im Einvernehmen mit den Kantonen Empfehlungen, um die
+
+Einheitlichkeit des Einsatzmaterials und der persönlichen Ausrüstung zu gewährleisten.
+Art. 43b39
+
+Wasseralarmsystem
+
+1 Die Werkeigentümer von Stauanlagen sorgen für die Erstellung, den Unterhalt und
+
+die Erneuerung der zum Wasseralarmsystem gehörenden baulichen Einrichtungen.
+2 Der Bundesrat legt die technischen Anforderungen an die Wasseralarmsysteme
+
+sowie an die notwendigen baulichen Einrichtungen fest.
+
+35
+36
+37
+38
+39
+
+12
+
+Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+
+520.1
+
+Bundesgesetz
+
+Art. 4440
 
 5. Kapitel: Schutzbauten
 1. Abschnitt: Schutzräume
@@ -694,60 +889,59 @@ Grundsatz
 
 Für jeden Einwohner und jede Einwohnerin ist in zeitgerecht erreichbarer Nähe des
 Wohnortes ein Schutzplatz bereitzustellen.
-Art. 46
+Art. 4641
 
 Baupflicht
 
-1 Die Hauseigentümer und -eigentümerinnen haben beim Bau von Wohnhäusern,
+1 Sind in einer Gemeinde zu wenig Schutzplätze vorhanden, so hat die Eigentümerin
 
-Heimen und Spitälern Schutzräume zu erstellen, auszurüsten und diese zu unterhalten.
-2 Die Gemeinden haben in Gebieten, in denen zu wenig Schutzplätze vorhanden
+oder der Eigentümer eines Wohnhauses bei dessen Bau Schutzräume zu erstellen
+und auszurüsten. Muss sie oder er keine Schutzräume erstellen, so hat sie oder er
+einen Ersatzbeitrag zu entrichten.
+2 Die Eigentümerin oder der Eigentümer eines Heims oder Spitals hat bei dessen
 
-sind, für ausgerüstete öffentliche Schutzräume zu sorgen.
-3 Die Kantone können Eigentümer und Eigentümerinnen sowie Besitzer und Besit-
+Bau Schutzräume zu erstellen und auszurüsten. Ist dies aus technischen Gründen
+nicht möglich, so hat sie oder er einen Ersatzbeitrag zu entrichten.
+3 Die Gemeinden sorgen in Gebieten mit zu wenig Schutzplätzen dafür, dass eine
 
-zerinnen unbeweglicher und beweglicher Kulturgüter verpflichten, bauliche Massnahmen zu deren Schutz zu treffen oder zu dulden.
-11
+genügende Anzahl ausgerüsteter öffentlicher Schutzräume vorhanden ist.
+4 Die Kantone können die Eigentümerin oder den Eigentümer sowie die Besitzerin
 
-12
-
-10
-
-[BS 6 465; AS 1956 587, 1959 1343 Art. 11 Ziff. III, 1973 644, 1974 1857 Anhang Ziff.
-7, 1980 1793 Ziff. I 1, 1992 1670 Ziff. III, 1994 1634 Ziff. I 3, 1995 1816, 1996 3371
-Anhang 2 Ziff. 3, 1997 2465 Anhang Ziff. 13, 2000 1300 Art. 92 1891 Ziff. VI 6, 2002
-248 Ziff. I 1 Art. 41, 2004 4763 Anhang Ziff. II 1, 2006 2197 Anhang Ziff. 50. AS 2007
-1411 Art. 131 Abs. 1]. Heute: Art. 8 Abs. 2 Bst. m des Zollgesetzes vom 18. März 2005
-(SR 631.0).
-[BS 6 514; AS 1957 1002, 1960 261, 1961 1178, 1965 915, 1972 156, 1973 651, 1974
-1949, 1993 1054, 1995 1818, 1997 1630 2779 Ziff. II 35, 1999 704 Ziff. II 15, 2001 267
-Art. 33 Ziff. 3, 2002 326 328 Anhang 2 Ziff. 1. AS 2007 1411 Anhang 3 Ziff. 1]. Heute:
-Art. 29 Abs. 2 der Zollverordnung vom 1. November 2006 (SR 631.01).
-
-520.1
-
-Bundesgesetz
-
-Art. 47
+oder den Besitzer unbeweglicher und beweglicher Kulturgüter von nationaler Bedeutung verpflichten, bauliche Massnahmen zu deren Schutz zu treffen oder zu
+dulden.
+Art. 4742
 
 Steuerung, Ersatzbeiträge
 
 1 Zur Gewährleistung eines ausgewogenen Schutzplatzangebots steuern die Kantone
 
-nach Vorgaben des Bundes den Schutzraumbau.
-2 Erstellen Hauseigentümer und -eigentümerinnen keinen privaten Schutzraum, so
+den Schutzraumbau.
+2 Die Ersatzbeiträge nach Artikel 46 Absätze 1 und 2 dienen in erster Linie zur
 
-haben sie einen Ersatzbeitrag zu entrichten. Dieser dient in erster Linie der Finanzierung der öffentlichen Schutzräume der Gemeinden. Sind alle Schutzräume erstellt
-oder ist deren Finanzierung vollumfänglich mit Ersatzbeiträgen sichergestellt, so
-können die verbleibenden Ersatzbeiträge für weitere Zivilschutzmassnahmen verwendet werden.
-3 Die Kantone bestimmen bei gedecktem Schutzplatzbedarf, inwieweit Schutzräume
+Finanzierung der öffentlichen Schutzräume der Gemeinden und zur Erneuerung
+privater Schutzräume. Die verbleibenden Ersatzbeiträge können für weitere Zivilschutzmassnahmen verwendet werden.
+3 Die Ersatzbeiträge gehen an die Kantone.
+4 Der Bundesrat legt die Rahmenbedingungen fest für die Steuerung des Schutz-
 
-zu erstellen oder Ersatzbeiträge zu leisten sind.
-4 Sie legen nach Vorgaben des Bundes die Höhe der Ersatzbeiträge fest.
-5 Die Ersatzbeiträge bleiben im Eigentum jener Gemeinde, in der sie geleistet wur-
+raumbaus und für die Höhe der Ersatzbeiträge und regelt deren Verwendung.
 
-den. Bei regionalen und kantonalen Organisationsstrukturen regelt der Kanton die
-Verwendung der Ersatzbeiträge.
+40
+41
+42
+
+Aufgehoben durch Ziff. I des BG vom 17. Juni 2011, mit Wirkung seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+
+13
+
+520.1
+
+Bevölkerungs- und Zivilschutz
+
 Art. 48
 
 Baubewilligungen
@@ -758,12 +952,19 @@ Schutzraumbaupflicht entschieden haben.
 2 Um die ordnungsgemässe Ausführung der Schutzräume zu gewährleisten, können
 
 die Kantone vom Bauherrn Sicherheitsleistungen verlangen.
-Art. 49
+Art. 48a43
+
+Unterhalt
+
+Der Unterhalt der Schutzräume obliegt der Eigentümerin oder dem Eigentümer.
+Art. 4944
 
 Aufhebung
 
-Schutzräume können nach Vorgaben des Bundes durch die Kantone aufgehoben
-werden.
+1 Schutzräume können von den Kantonen aufgehoben werden.
+2 Der Bundesrat legt die Voraussetzungen fest; er regelt bei Aufhebung öffentlicher
+
+Schutzräume die Rückerstattung der Bundesbeiträge.
 
 2. Abschnitt: Anlagen
 Art. 50
@@ -793,46 +994,57 @@ Bund
 
 Der Bund regelt zur Erreichung einer ausgewogenen Bereitschaft die Erstellung, die
 Ausrüstung, den Unterhalt, die Erneuerung und die Umnutzung der Schutzanlagen.
-
-11
-
-520.1
-Art. 52
-
-Bevölkerungs- und Zivilschutz
+Art. 5245
 
 Kantone
 
-1 Die Kantone legen nach Vorgaben des Bundes den Bedarf an Schutzanlagen fest.
-2 Sie sorgen nach Vorgaben des Bundes für die Erstellung, die Ausrüstung, den
+1 Die Kantone legen den Bedarf an Schutzanlagen fest.
+2 Sie sorgen für die Erstellung, die Ausrüstung, den Unterhalt und die Erneuerung
 
-Unterhalt und die Erneuerung der Kommandoposten, Bereitstellungsanlagen und
-geschützten Sanitätsstellen.
-Art. 53
+der Kommandoposten, der Bereitstellungsanlagen und der geschützten Sanitätsstellen.
+3 Der Bundesrat legt die Rahmenbedingungen für die Bedarfsplanung fest.
+43
+44
+45
+
+14
+
+Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+
+520.1
+
+Bundesgesetz
+
+Art. 5346
 
 Spitalträgerschaften
 
-Die Spitalträgerschaften sorgen nach Vorgaben des Bundes für die Erstellung, die
-Ausrüstung, den Unterhalt und die Erneuerung der geschützten Spitäler.
-Art. 54
+1 Die Spitalträgerschaften sorgen für die Erstellung, die Ausrüstung, den Unterhalt
 
-Werkeigentümer von Stauanlagen
+und die Erneuerung der geschützten Spitäler.
+2 Der Bundesrat legt die Rahmenbedingungen für die Bedarfsplanung sowie die
 
-Die Werkeigentümer von Stauanlagen sorgen nach Vorgaben des Bundes für die
-Erstellung, den Unterhalt und die Erneuerung der zum Wasseralarmsystem gehörenden baulichen Einrichtungen.
+technischen Anforderungen fest.
+Art. 5447
 Art. 55
 
 Aufhebung
 
-1 Schutzanlagen dürfen nur mit Genehmigung der für den Zivilschutz zuständigen
-
-Stelle des Bundes aufgehoben werden.
+1 Schutzanlagen dürfen nur mit Genehmigung des BABS48 aufgehoben werden.
 2 Werden Schutzanlagen aufgehoben, welche den Mindestanforderungen entspre-
 
 chen (Art. 56), so sind die Bundesbeiträge zurückzuerstatten.
 3 Werden Schutzanlagen infolge von Reformen oder neuen Organisationsstrukturen
 
 aufgehoben, so sind keine Bundesbeiträge zurückzuerstatten.
+4 Werden geschützte Sanitätsstellen oder geschützte Spitäler aufgehoben, so ist die
+
+vorgegebene Mindestzahl Patientenplätze zu gewährleisten.49
 
 3. Abschnitt: Gemeinsame Bestimmungen
 Art. 56
@@ -855,11 +1067,25 @@ Führen die Eigentümer und Eigentümerinnen sowie die Besitzer und Besitzerinne
 von Schutzbauten die vorgeschriebenen Massnahmen nicht durch, so sind diese auf
 ihre Kosten von der zuständigen Behörde des Bundes oder des Kantons anzuordnen.
 
-12
+46
+47
+48
+49
+
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Aufgehoben durch Ziff. I des BG vom 17. Juni 2011, mit Wirkung seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Ausdruck gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+
+15
 
 520.1
 
-Bundesgesetz
+Bevölkerungs- und Zivilschutz
 
 6. Kapitel: Internationales Schutzzeichen und Ausweis des
 Zivilschutzes
@@ -886,7 +1112,7 @@ Schutzdienstpflichtigen erhalten den Ausweis für das Personal des Zivilschutzes
 4 Die
 
 Gestaltung des Schutzzeichens und des Ausweises richtet sich nach dem
-Zusatzprotokoll vom 8. Juni 197713 zu den Genfer Abkommen vom 12. August
+Zusatzprotokoll vom 8. Juni 197750 zu den Genfer Abkommen vom 12. August
 1949 über den Schutz der Opfer internationaler bewaffneter Konflikte (Protokoll I).
 
 7. Kapitel: Haftung für Schäden
@@ -914,22 +1140,30 @@ mungen dieses Kapitels über die Haftung für Schäden nicht anwendbar.
 
 dem vorliegenden Gesetz vor.
 
-13
+50
+
+16
 
 SR 0.518.521
 
-13
-
 520.1
+
+Bundesgesetz
+
 Art. 61
 
-Bevölkerungs- und Zivilschutz
+Rückgriff und Schadloshaltung51
 
-Rückgriff
+1 Haben Bund, Kantone und Gemeinden Schadenersatz geleistet, so steht ihnen der
 
-Haben Bund, Kantone und Gemeinden Schadenersatz geleistet, so steht ihnen der
 Rückgriff auf das Lehrpersonal sowie auf die Schutzdienstpflichtigen zu, die den
 Schaden vorsätzlich oder grobfahrlässig verursacht haben.
+2 Wer um einen Einsatz des Zivilschutzes zugunsten der Gemeinschaft auf natio-
+
+naler Ebene ersucht, muss Bund, Kantone und Gemeinden im Schadensfall für
+Leistungen an Dritte schadlos halten und hat gegenüber diesen Gemeinwesen keine
+Schadenersatzansprüche für ihr oder ihm direkt zugefügte Schäden. Vorbehalten
+bleiben Ansprüche aus grobfahrlässiger oder vorsätzlicher Schadenszufügung.52
 Art. 62
 
 Haftung für Schädigungen gegenüber Bund, Kantonen
@@ -951,7 +1185,7 @@ Bemessung der Entschädigung
 
 1 Bei der Festsetzung der Entschädigung gelten die Artikel 42, 43 Absatz 1, 44
 
-Absatz 1, 45–47, 49, 50 Absatz 1 und 51–53 des Obligationenrechts14 (OR) sinngemäss.
+Absatz 1, 45–47, 49, 50 Absatz 1 und 51–53 des Obligationenrechts53 (OR) sinngemäss.
 2 Bei der Haftung des Lehrpersonals oder von Schutzdienstpflichtigen werden aus-
 
 serdem ihr Verhalten im Dienst, ihre finanziellen Verhältnisse und die Art des
@@ -966,6 +1200,22 @@ schädigung ihres Eigentums selbst aufkommen. Bund, Kantone und Gemeinden
 richten ihnen eine angemessene Entschädigung aus, wenn der Schaden durch einen
 dienstlichen Unfall oder unmittelbar durch die Ausführung eines Befehls verursacht
 wurde.
+51
+52
+53
+
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+SR 220
+
+17
+
+520.1
+
+Bevölkerungs- und Zivilschutz
+
 2 Bei Selbstverschulden kann die Entschädigung angemessen herabgesetzt werden.
 
 Dabei wird auch berücksichtigt, ob die Verwendung des privaten Gegenstandes
@@ -978,19 +1228,9 @@ Verjährung
 
 gegenüber Bund, Kantonen und Gemeinden nach den
 Artikeln 60 und 64 verjähren nach Ablauf eines Jahres, nachdem der Geschädigte
-
-14
-
-14
-
-SR 220
-
-520.1
-
-Bundesgesetz
-
 vom Schaden Kenntnis erhalten hat, auf alle Fälle nach fünf Jahren seit dem Tag, an
 dem das Schadenereignis eingetreten ist.
+
 2 Der Anspruch des Bundes, der Kantone und der Gemeinden auf Rückgriff nach
 
 Artikel 61 verjährt nach Ablauf eines Jahres seit der Kenntnis des Schadens und der
@@ -1002,11 +1242,11 @@ Handlung hergeleitet, für die das Strafrecht eine längere Verjährung vorsieht
 diese.
 4 Für
 
-die Unterbrechung und Geltendmachung der Verjährung gelten die Artikel 135–142 des OR15 sinngemäss. Als Klage gilt auch die schriftliche Geltendmachung des Schadenersatzanspruchs bei Bund, Kantonen und Gemeinden.
+die Unterbrechung und Geltendmachung der Verjährung gelten die Artikel 135–142 des OR54 sinngemäss. Als Klage gilt auch die schriftliche Geltendmachung des Schadenersatzanspruchs bei Bund, Kantonen und Gemeinden.
 
 8. Kapitel: Beschwerderecht und Verfahren
-1. Abschnitt: Nicht vermögensrechtliche Ansprüche16
-Art. 6617
+1. Abschnitt: Nicht vermögensrechtliche Ansprüche55
+Art. 6656
 
 Beurteilung der Schutzdiensttauglichkeit
 
@@ -1017,6 +1257,12 @@ sowie der anderen medizinischen Untersuchungskommissionen über die Beurteilung
 der Schutzdiensttauglichkeit kann bei einer anderen medizinischen Untersuchungskommission Beschwerde geführt werden. Diese entscheidet endgültig.
 
 2 Beschwerdeberechtigt sind:
+
+54
+55
+56
+
+18
 
 a.
 
@@ -1031,98 +1277,109 @@ c.
 die medizinische Leitung der psychiatrischen Kliniken und Spitäler, der Anstalten für Epilepsiekranke, der Heilanstalten für Alkoholkranke sowie der
 Drogentherapiestationen;
 
+SR 220
+Eingefügt durch Anhang Ziff. 4 des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 6015; BBl 2009 5917).
+Fassung gemäss Anhang Ziff. 4 des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 6015; BBl 2009 5917).
+
+520.1
+
+Bundesgesetz
+
 d.
 
 die Ärztinnen und Ärzte des militärärztlichen Dienstes.
 
 3 Das Beschwerdeverfahren richtet sich nach den Bestimmungen des Bundesgeset-
 
-zes vom 20. Dezember 196818 über das Verwaltungsverfahren.
+zes vom 20. Dezember 196857 über das Verwaltungsverfahren.
+Art. 66a58
 
-15
-16
-17
-18
+Zuteilung einer Funktion
 
-SR 220
-Eingefügt durch Anhang Ziff. 4 des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 6015; BBl 2009 5917).
-Fassung gemäss Anhang Ziff. 4 des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 6015; BBl 2009 5917).
-SR 172.021
+Wer mit der Zuteilung einer Funktion im Zivilschutz nicht einverstanden ist, kann
+beim Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und
+Sport (VBS) Beschwerde führen.
+Art. 66b59
 
-15
+Beschwerderecht des VBS
 
-520.1
-Art. 66a19
+Das VBS kann gegen letztinstanzliche kantonale Verfügungen beim Bundesverwaltungsgericht Beschwerde führen. Die letztinstanzlich verfügenden kantonalen Behörden stellen dem VBS auf Verlangen ihre Verfügungen sofort und unentgeltlich zu.
 
-Bevölkerungs- und Zivilschutz
-
-Dienstverschiebungsgesuche
-
-Gegen Aufgebote sowie Entscheide über Dienstverschiebungen können die Schutzdienstpflichtigen ein Wiedererwägungsgesuch bei der aufbietenden Stelle einreichen. Diese entscheidet endgültig.
-Art. 66b20
-
-Übrige Fälle
-
-In allen übrigen Streitigkeiten nicht vermögensrechtlicher Natur kann gegen die von
-diesem Gesetz nicht als endgültig bezeichneten Entscheide der letzten kantonalen
-Behörde beim Bundesverwaltungsgericht Beschwerde geführt werden.
-
-2. Abschnitt: Vermögensrechtliche Ansprüche21
+2. Abschnitt: Vermögensrechtliche Ansprüche60
 Art. 67
 
-…22
+Zuständigkeiten und Beschwerde61
 
 1 Die Kantone bezeichnen die Behörden, die auf Stufe Kanton und Gemeinde über
 Schadenersatzansprüche und Rückgriffsforderungen für Schäden entscheiden, die
 während kantonalen oder kommunalen Schutzdienstleistungen entstanden sind.
-Deren Entscheide können an die für den Zivilschutz zuständige Stelle des Bundes
-weitergezogen werden.
-2 Die für den Zivilschutz zuständige Stelle des Bundes entscheidet über Schaden-
+Deren Entscheide können an des BABS weitergezogen werden.
+2 Das BABS entscheidet über Schadenersatzansprüche und Rückgriffsforderungen
 
-ersatzansprüche und Rückgriffsforderungen für Schäden, die während Schutzdienstleistungen entstanden sind, welche der Bund organisiert oder durchgeführt hat.
+für Schäden, die während Schutzdienstleistungen entstanden sind, welche der Bund
+organisiert oder durchgeführt hat.
 3 Über Ansprüche vermögensrechtlicher Natur des Bundes oder gegen den Bund, die
 
 sich auf das Zivilschutzrecht stützen, jedoch nicht die Schadenhaftung betreffen,
-entscheidet die für den Zivilschutz zuständige Stelle des Bundes.
-4 …23
+entscheidet das BABS.
+4 …62
 
-19
-20
-21
-22
-23
+57
+58
 
-16
+59
 
+60
+61
+62
+
+SR 172.021
+Eingefügt durch Anhang Ziff. 4 des BG vom 19. März 2010 (AS 2010 6015;
+BBl 2009 5917). Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit
+1. Jan. 2012 (AS 2011 5891; BBl 2010 6055).
+Eingefügt durch Anhang Ziff. 4 des BG vom 19. März 2010 (AS 2010 6015;
+BBl 2009 5917). Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit
+1. Jan. 2012 (AS 2011 5891; BBl 2010 6055).
 Eingefügt durch Anhang Ziff. 4 des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 6015; BBl 2009 5917).
-Eingefügt durch Anhang Ziff. 4 des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 6015; BBl 2009 5917).
-Eingefügt durch Anhang Ziff. 4 des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 6015; BBl 2009 5917).
-Aufgehoben durch Anhang Ziff. 4 des BG vom 19. März 2010, mit Wirkung seit 1. Jan.
-2011 (AS 2010 6015; BBl 2009 5917).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
 Aufgehoben durch Anhang Ziff. 47 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
+19
+
 520.1
 
-Bundesgesetz
+Bevölkerungs- und Zivilschutz
 
-9. Kapitel: Strafbestimmungen24
-Art. 68
+Art. 67a63
+
+Einsprache
+
+1 Lehnt das BABS die Übernahme der Mehrkosten nach Artikel 71 Absätze 2 und
+
+2bis ganz oder teilweise ab oder lehnt es die Leistung des Pauschalbeitrags nach
+Artikel 71 Absatz 3 ab, so begründet es dies.
+2 Gegen den Entscheid kann innerhalb von 30 Tagen nach Eröffnung Einsprache
+
+erhoben werden.
+
+9. Kapitel: Strafbestimmungen
+Art. 6864
 
 Widerhandlungen gegen das Gesetz
 
-1 Mit Gefängnis, Haft oder Busse wird bestraft, wer vorsätzlich:
+1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:
 
 a.
 
-als schutzdienstpflichtige Person einem Aufgebot nicht Folge leistet, sich
-ohne Bewilligung aus dem Dienst entfernt, nach einer bewilligten Abwesenheit nicht mehr zurückkehrt, einen ihm erteilten Urlaub überschreitet oder
-sich auf andere Weise der Schutzdienstleistung entzieht;
+als schutzdienstpflichtige Person einem Aufgebot nicht Folge leistet, den
+Dienst ohne Bewilligung verlässt, nach einer bewilligten Abwesenheit nicht
+mehr zurückkehrt, einen Urlaub überschreitet oder sich auf andere Weise der
+Schutzdienstleistung entzieht;
 
 b.
 
@@ -1133,15 +1390,12 @@ c.
 öffentlich dazu auffordert, Schutzdienstleistungen oder amtlich angeordnete
 Massnahmen zu verweigern.
 
-2 Handelt der Täter oder die Täterin fahrlässig, so wird er oder sie mit Busse be-
-
-straft. In leichten Fällen kann die zuständige Kantons- oder Gemeindebehörde beim
-ersten Mal auf die Einleitung eines Strafverfahrens verzichten; sie kann die betreffende Person verwarnen.
-3 Mit Haft oder Busse wird bestraft, wer:
+2 Mit Busse wird bestraft, wer in den Fällen nach Absatz 1 fahrlässig handelt.
+3 Mit Busse wird bestraft, wer vorsätzlich:
 
 a.
 
-als schutzdienstpflichtige Person sich weigert, die ihm im Zivilschutz übertragene Aufgabe und Funktion zu übernehmen;
+als schutzdienstpflichtige Person sich weigert, die im Zivilschutz übertragene Aufgabe und Funktion zu übernehmen;
 
 b.
 
@@ -1157,45 +1411,52 @@ d.
 das internationale Schutzzeichen des Zivilschutzes oder den Ausweis für das
 Personal des Zivilschutzes missbräuchlich verwendet.
 
-4 In leichten Fällen kann die zuständige Kantons- oder Gemeindebehörde auf die
+4 Mit Busse bis 5000 Franken wird bestraft, wer in den Fällen nach Absatz 3 fahrläs-
 
-Einleitung eines Strafverfahrens verzichten; sie kann die betreffende Person verwarnen.
-5 Die Strafverfolgung und zivilrechtliche Forderungen nach anderen Gesetzen blei-
+sig handelt.
+5 Sind Schuld und Tatfolgen geringfügig, so kann die zuständige Behörde auf die
+
+Erstattung einer Strafanzeige oder die Einleitung eines Strafverfahrens verzichten;
+sie kann die betreffende Person verwarnen.
+6 Die Strafverfolgung und zivilrechtliche Forderungen nach anderen Gesetzen blei-
 
 ben vorbehalten.
-Art. 69
+63
+64
+
+20
+
+Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+
+520.1
+
+Bundesgesetz
+
+Art. 6965
 
 Widerhandlungen gegen Ausführungserlasse
 
-1 Wer vorsätzlich den in Ausführung dieses Gesetzes erlassenen Vorschriften zuwi-
+1 Mit Busse wird bestraft, wer den in Ausführung dieses Gesetzes erlassenen Vor-
 
-derhandelt, wird mit Busse, in schweren Fällen oder bei Rückfall überdies mit Haft
-bestraft.
-2 In leichten Fällen oder bei Fahrlässigkeit kann die zuständige Kantons- oder Ge-
+schriften, deren Übertretung unter Hinweis auf die Strafdrohung dieser Bestimmung
+für strafbar erklärt ist, vorsätzlich zuwiderhandelt. In schweren Fällen oder bei
+Rückfall kann eine Busse bis 20 000 Franken verhängt werden.
+2 Mit Busse bis 5000 Franken wird bestraft, wer fahrlässig handelt.
+3 Sind Schuld und Tatfolgen geringfügig, so kann die zuständige Behörde auf die
 
-meindebehörde auf die Einleitung eines Strafverfahrens verzichten; sie kann die betreffende Person verwarnen.
-24
-
-Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
-von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
-
-17
-
-520.1
+Erstattung einer Strafanzeige oder die Einleitung eines Strafverfahrens verzichten;
+sie kann die betreffende Person verwarnen.
 Art. 70
-
-Bevölkerungs- und Zivilschutz
 
 Strafverfolgung
 
 1 Verfolgung und Beurteilung der in diesem Gesetz mit Strafe bedrohten Handlun-
 
 gen obliegen den Kantonen.
-2 Sämtliche Strafentscheide und Einstellungsbeschlüsse sind der Bundesanwaltschaft
-
-in vollständiger Ausfertigung unentgeltlich zuzustellen; diese unterrichtet die für den
-Zivilschutz zuständige Stelle des Bundes.
+2 …66
 
 4. Titel: Gemeinsame Bestimmungen
 1. Kapitel: Finanzierung
@@ -1234,16 +1495,36 @@ h.
 
 Einsätze im Falle bewaffneter Konflikte.
 
-2 Er trägt die anerkannten Mehrkosten für die Erstellung, Ausrüstung, Erneuerung
+2 Er trägt die anerkannten Mehrkosten für die Erstellung, die Ausrüstung, die Erneu-
 
-sowie Umnutzung oder Aufhebung von Schutzanlagen und Kulturgüterschutzräumen.
+erung, die Umnutzung sowie, bei einer Aufhebung, den notwendigen Rückbau der
+technischen Schutzbausysteme von Schutzanlagen. Fällt aufgrund der Aufhebung
+einer geschützten Sanitätsstelle oder eines geschützten Spitals die Anzahl Patienten-
+
+65
+66
+
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Aufgehoben durch Ziff. I des BG vom 17. Juni 2011, mit Wirkung seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+
+21
+
+520.1
+
+Bevölkerungs- und Zivilschutz
+
+plätze unter die vorgegebene Mindestzahl, so übernimmt der Bund diese Kosten
+nicht.67
+2bis Er trägt die anerkannten Mehrkosten für die Erstellung und die Erneuerung von
+Kulturgüterschutzräumen für die kantonalen Archive und die Sammlungen von
+nationaler Bedeutung sowie die Kosten für die Ausrüstung der Kulturgüterschutzräume der kantonalen Archive.68
 3 Er leistet einen jährlichen Pauschalbeitrag zur Sicherstellung der Betriebsbereitschaft der Schutzanlagen für den Fall bewaffneter Konflikte.
 4 Er kann Tätigkeiten öffentlicher oder privater Organisationen im Bereich des Zivil-
 
 schutzes finanziell unterstützen.
 5 Er beteiligt sich nicht an:
-
-18
 
 a.
 
@@ -1258,74 +1539,120 @@ c.
 
 Kosten für den ordentlichen Unterhalt der Schutzanlagen.
 
-520.1
-
-Bundesgesetz
-
 2. Kapitel: Bearbeitung von Personendaten
-Art. 7225
+Art. 7269
 
 Bearbeitung von Daten
 
-1 Die für den Zivilschutz zuständige Stelle des Bundes kann zur Erfüllung ihrer
+1 Das BABS bearbeitet zur Erfüllung seiner Aufgaben nach diesem Gesetz Per-
 
-Aufgaben nach diesem Gesetz Personendaten von Schutzdienstpflichtigen im Zentralen Zivilschutz-Informations-System (ZEZIS) bearbeiten. Sie kann dabei folgende
-besonders schützenswerten Personendaten und Persönlichkeitsprofile bearbeiten:
+sonendaten von Schutzdienstpflichtigen im Zentralen Zivilschutz-Informationssystem.70 Sie kann dabei folgende besonders schützenswerten Personendaten und
+Persönlichkeitsprofile bearbeiten:
 a. Daten über die Gesundheit;
 b. Persönlichkeitsprofile:
 1. für Entscheide über die Zuteilung der Grundfunktion,
 2. zur Abklärung des Kaderpotenzials.
+1bis Es bearbeitet die Personendaten von Kursteilnehmenden zur Durchführung der
+Ausbildungen im Veranstaltungsadministratorsystem. Es kann dabei folgende besonders schützenswerten Personendaten und Persönlichkeitsprofile bearbeiten:
+
+67
+68
+69
+70
+
+22
+
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Fassung gemäss Anhang Ziff. 3 des BG vom 3. Okt. 2008 über die militärischen
+Informationssysteme, in Kraft seit 1. Jan. 2010 (AS 2009 6617; BBl 2008 3213).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+
+520.1
+
+Bundesgesetz
+
+a.
+
+Daten über die Gesundheit;
+
+b.
+
+Persönlichkeitsprofile zur Beurteilung des Kader- oder Spezialistenpotenzials.71
+
 2 Die Kantone dürfen die Daten von Schutzdienstpflichtigen bearbeiten, soweit dies
 
 zur Erfüllung ihrer Aufgaben nach diesem Gesetz notwendig ist. Insbesondere
 dürfen sie die für die Beurteilung der Dienstfähigkeit notwendigen sanitätsdienstlichen Daten der Schutzdienstpflichtigen bearbeiten.
-3 Die Daten sind spätestens nach der Entlassung aus der Schutzdienstpflicht zu
+3 Die Daten nach Absatz 2 sind spätestens ein Jahr nach der Entlassung aus der
 
-löschen.
-4 Die für den Zivilschutz zuständige Stelle des Bundes hat durch ein Abrufverfahren
+Schutzdienstpflicht zu vernichten.72
+4 Das BABS hat durch ein Abrufverfahren Zugriff auf die Daten der Schutzdienst-
 
-Zugriff auf die Daten der Schutzdienstpflichtigen im Personalinformationssystem
-der Armee.
+pflichtigen im Personalinformationssystem der Armee.
+5 Das BABS und die Kantone sind berechtigt, die AHV-Versichertennummer für die
+
+Kontrollführung systematisch zu verwenden.73
 Art. 73
 
 Bekanntgabe von Daten
 
-1 Die kontrollführenden Stellen der Kantone geben der für den Zivilschutz zuständi-
+1 Die
 
-gen Stelle des Bundes die Daten über Schutzdienstpflichtige weiter, soweit sie zur
-Erfüllung von Aufgaben nach diesem Gesetz benötigt werden.
-2 Sie geben zudem die Daten der Militärversicherung26 weiter, welche diese für die
+kontrollführenden Stellen der Kantone geben dem BABS die Daten über
+Schutzdienstpflichtige weiter, soweit sie zur Erfüllung von Aufgaben nach diesem
+Gesetz benötigt werden.
 
-Erledigung ihrer Aufgaben nach dem MVG27 benötigt.
-3 Die für den Zivilschutz zuständige Stelle des Bundes kann den zuständigen Stellen
+2 Sie geben zudem die Daten der Militärversicherung74 weiter, welche diese für die
 
-des Bundes und den für den Zivilschutz zuständigen Stellen und Personen der Kantone die Daten des ZEZIS bekannt geben oder durch ein Abrufverfahren zugänglich
-machen.28
+Erledigung ihrer Aufgaben nach dem MVG75 benötigt.
+2bis Das BABS kann den für die Ausbildung zuständigen Stellen der Kantone die
 
-25
-26
+Beurteilungen des Kader- oder Spezialistenpotenzials der an Ausbildungen des
+Bundes teilnehmenden Personen zur Verfügung stellen.76
+3 Es kann den zuständigen Stellen des Bundes und den für den Zivilschutz zuständi-
 
-27
-28
+gen Stellen der Kantone die Daten des Zentralen Zivilschutz-Informationssystems
+bekannt geben oder durch ein Abrufverfahren zugänglich machen.77
 
-Fassung gemäss Anhang Ziff. 3 des BG vom 3. Okt. 2008 über die militärischen Informationssysteme, in Kraft seit 1. Jan. 2010 (AS 2009 6617; BBl 2008 3213).
+71
+72
+73
+74
+
+75
+76
+77
+
+Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
 Ausdruck gemäss Ziff. II Abs. 1 Bst. c des BG vom 18. März 2005 über die Übertragung
 der Führung der Militärversicherung an die SUVA, in Kraft seit 1. Juli 2005
 (AS 2005 2881; BBl 2004 2851).
 SR 833.1
-Fassung gemäss Anhang Ziff. 3 des BG vom 3. Okt. 2008 über die militärischen Informationssysteme, in Kraft seit 1. Jan. 2010 (AS 2009 6617; BBl 2008 3213).
+Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5891; BBl 2010 6055).
 
-19
+23
 
 520.1
 
 Bevölkerungs- und Zivilschutz
 
-3. Kapitel:29 Gewerbliche Leistungen
+3. Kapitel:78 Gewerbliche Leistungen
 Art. 73a
-1 Die für den Zivilschutz zuständige Stelle des Bundes kann Dritten gewerbliche
+1 Das BABS kann Dritten gewerbliche Leistungen erbringen, wenn diese Leistun-
 
-Leistungen erbringen, wenn diese Leistungen:
+gen:
 a.
 
 mit den Hauptaufgaben der Stelle in einem engen Zusammenhang stehen;
@@ -1345,7 +1672,7 @@ Departement für Verteidigung, Bevölkerungsschutz und Sport kann für bestimmte
 Leistungen Ausnahmen vorsehen, wenn dadurch die Privatwirtschaft in keiner
 Weise konkurrenziert wird.
 
-4. Kapitel:30 Schlussbestimmungen
+4. Kapitel:79 Schlussbestimmungen
 Art. 74
 
 Aufsicht
@@ -1356,9 +1683,7 @@ Art. 75
 Ausführungsbestimmungen
 
 1 Der Bundesrat erlässt die Ausführungsbestimmungen.
-2 Er kann der für den Zivilschutz zuständigen Stelle des Bundes Rechtsetzungs-
-
-kompetenzen übertragen.
+2 Er kann dem BABS Rechtsetzungskompetenzen übertragen.
 3 Der Vollzug ist im Übrigen Aufgabe der Kantone.
 
 Art. 76
@@ -1367,20 +1692,20 @@ Aufhebung bisherigen Rechts
 
 Folgende Erlasse werden aufgehoben:
 
-29
-30
-31
-32
+78
+79
+80
+81
 
-20
+24
 
 1.
 
-Bundesgesetz vom 17. Juni 199431 über den Zivilschutz;
+Bundesgesetz vom 17. Juni 199480 über den Zivilschutz;
 
 2.
 
-Bundesgesetz vom 4. Oktober 196332 über bauliche Massnahmen im Zivilschutz.
+Bundesgesetz vom 4. Oktober 196381 über bauliche Massnahmen im Zivilschutz.
 
 Eingefügt durch Anhang Ziff. 4 des BG vom 19. März 2010, in Kraft seit
 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
@@ -1399,16 +1724,16 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 200433
+Datum des Inkrafttretens: 1. Januar 200482
 
-33
+82
 
 BRB vom 30. Okt. 2003
 
-21
+25
 
 520.1
 
-22
+26
 
 Bevölkerungs- und Zivilschutz
