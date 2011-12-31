@@ -4,8 +4,8 @@ sr: "919.117.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/70"
 title: "Ordonnance du 7 décembre 1998 sur le relevé et le traitement de données agricoles (Ordonnance sur les données agricoles)"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/70/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-70-20110101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/70/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-70-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur le relevé et le traitement de données agricoles
 919.117.71
 
 (Ordonnance sur les données agricoles)
-du 7 décembre 1998 (Etat le 1er janvier 2011)
+du 7 décembre 1998 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 177, al. 1, 181, al. 1bis et 185, al. 2 et 3, de la loi du 29 avril 1998
@@ -61,10 +61,10 @@ RS 431.01
 Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 3857).
 4
-Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2551).
 5
-Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2551).
 
 1
@@ -85,7 +85,7 @@ Organes chargés des relevés et données relevées
 
 1 Les cantons relèvent les données:
 
-a. 6 désignées par l’Office fédéral de l’agriculture (office) concernant la surface
+a.6 désignées par l’Office fédéral de l’agriculture (office) concernant la surface
 d’exploitation, le nombre d’animaux et la main-d’œuvre d’exploitations
 (données portant sur les structures des exploitations) (annexe 2 nos I à VI);
 b.7 servant à l’exécution de la loi sur l’agriculture, notamment celles relatives à
@@ -121,9 +121,9 @@ en vertu de l’al. 1, let. a, b ou e (annexe 2, nos I à V);
 
 2
 
-Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2551).
-Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2551).
 RS 431.012.1
 Introduite par le ch. I de l’O du 7 nov. 2001, en vigueur depuis le 1er janv. 2002
@@ -142,10 +142,9 @@ Données agricoles
 919.117.71
 
 g.15 relatives aux contrôles d’exploitation effectués en vertu de l’ordonnance du
-14 novembre 2007 sur la coordination des inspections dans les exploitations
-agricoles16, et aux résultats de ces contrôles. L’office définit, en accord avec
-les cantons et les services directement concernés, le degré de précision des
-données et résultats de contrôle au sens de l’annexe 2, no XXII.
+26 octobre 2011 sur la coordination des contrôles16 et aux résultats de ces
+contrôles; l’office définit, en accord avec les cantons et les services directement concernés, le degré de précision des données de contrôle au sens de
+l’annexe 2, no XXII.
 2 Les données portant sur les structures des exploitations sont relevées auprès des
 
 exploitants.
@@ -162,7 +161,7 @@ sur le rendement des cultures fruitières de pommes et de poires en Suisse,
 conformément à l’ordonnance du 30 juin 1993 concernant l’exécution des
 relevés statistiques fédéraux (annexe 2, no XVIII).
 
-4 … 17
+4 ...17
 5 Le Service administratif visé à l’art. 12 de l’ordonnance du 25 juin 2008 sur le
 
 soutien du prix du lait18 (Service administratif Lait) relève les données:
@@ -178,7 +177,7 @@ sont énumérées à l’annexe 2 (no VII);
 c.
 
 relatives à la transformation et à la vente directe du lait; ces données sont
-énumérées à l’annexe 3 (nos I à V). 19
+énumérées à l’annexe 3 (nos I à V).19
 
 6 Les organismes de certification accrédités (OCBIO) visés à l’art. 28 de l’ordonnance du 22 septembre 1997 sur l’agriculture biologique20 relèvent les données portant sur les entreprises de production, de préparation et d’importation qu’ils contrôlent. Ces données sont énumérées à l’annexe 3 (no VII).21
 7 Les organismes de certification accrédités (OCAOP) visés à l’art. 18 de l’ordon-
@@ -188,6 +187,7 @@ entreprises de production, de préparation et de perfectionnement. Les art. 4 et
 s’appliquent pas aux OCAOP.
 
 15
+
 16
 17
 18
@@ -196,12 +196,13 @@ s’appliquent pas aux OCAOP.
 21
 22
 
-Introduite par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2009
-(RO 2007 6443).
+Introduite par le ch. I de l’O du 14 nov. 2007 (RO 2007 6443). Nouvelle teneur selon le
+ch. 9 de l’annexe 2 à l’O du 26 oct. 2011 sur la coordination des contrôles, en vigueur
+depuis le 1er janv. 2012 (RO 2011 5297).
 RS 910.15
-Abrogé par le ch. I de l'O du 12 mai 2010, avec effet au 1er juillet 2010 (RO 2010 2551).
+Abrogé par le ch. I de l’O du 12 mai 2010, avec effet au 1er juillet 2010 (RO 2010 2551).
 RS 916.350.2
-Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2551).
 RS 910.18
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
@@ -220,8 +221,8 @@ le contrôle des flux d’engrais de ferme (annexe 2, nos I à V), l’office pe
 aux services cantonaux compétents de traiter les données correspondantes dans son
 système d’information.23
 9 L’exploitant de la banque de données sur le trafic des animaux calcule et détermine
-le nombre de bovins et de buffles d’Asie visés à l’art. 12a de l’ordonnance du
-23 novembre 2005 sur le BDTA24.25
+le nombre de bovins et de buffles d’Asie visés à l’art. 21 de l’ordonnance du 26
+octobre 2011 relative à la banque de données sur le trafic des animaux (BDTA)24.25
 
 Art. 326
 
@@ -246,7 +247,7 @@ l’office, s’agissant des données mentionnées à l’art. 2, al. 3;
 
 c.
 
-… 29
+...29
 
 d.30
 
@@ -263,6 +264,7 @@ l’art. 2, al. 1, let. g;
 23
 24
 25
+
 26
 27
 28
@@ -274,17 +276,18 @@ l’art. 2, al. 1, let. g;
 
 Introduit par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
 (RO 2006 897).
-RS 916.404
-Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 3857).
-Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+RS 916.404.1
+Introduit par le ch. I de l’O du 25 juin 2008 (RO 2008 3857). Nouvelle teneur selon le
+ch. II 5 de l’annexe 2 à l’O du 26 oct. 2011 sur la BDTA, en vigueur depuis le
+1er janv. 2012 (RO 2011 5453).
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2551).
-Nouvelle teneur selon le ch. I de l'O du 27 oct. 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le
 1er janv. 2011 (RO 2010 5885).
 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6443).
-Abrogée par le ch. I de l'O du 12 mai 2010, avec effet au 1er juillet 2010 (RO 2010 2551).
-Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Abrogée par le ch. I de l’O du 12 mai 2010, avec effet au 1er juillet 2010 (RO 2010 2551).
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2551).
 Introduite par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6443).
@@ -343,7 +346,7 @@ e.
 pour les relevés visés par l’ordonnance du 30 juin 1993 concernant
 l’exécution des relevés statistiques fédéraux35, une fois par an.
 
-3 … 36
+3 ...36
 4 Les données mentionnées à l’art. 2, al. 5, sont relevées selon la section 3 de
 
 l’ordonnance du 25 juin 2008 sur le soutien du prix du lait37.38
@@ -361,9 +364,9 @@ RS 916.020
 Introduit par le ch. I de l’O du 1er mars 2006 (RO 2006 897). Nouvelle teneur selon le
 ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6443).
 RS 431.012.1
-Abrogé par le ch. I de l'O du 12 mai 2010, avec effet au 1er juillet 2010 (RO 2010 2551).
+Abrogé par le ch. I de l’O du 12 mai 2010, avec effet au 1er juillet 2010 (RO 2010 2551).
 RS 916.350.2
-Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2551).
 
 5
@@ -453,7 +456,7 @@ Art. 9
 
 Transmission des données
 
-1 La transmission des données à l’office a lieu comme suit: 46
+1 La transmission des données à l’office a lieu comme suit:46
 
 a.
 
@@ -476,7 +479,7 @@ données selon les art. 2, al. 1, let. a, et 8.51
 
 l’office. Les données mentionnées à l’art. 2, al. 1, let. c, doivent être transmises à
 l’office et à l’Office fédéral de la statistique. Ceux-ci fixent les délais à cet effet.
-3 …52
+3 ...52
 4 Les données mentionnées à l’art. 2, al. 6, doivent être transmises à l’office au plus
 
 tard le 31 janvier de l’année suivante.
@@ -493,9 +496,9 @@ des données.
 51
 52
 
-Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2551).
-Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2551).
 RS 916.401
 RS 910.91
@@ -527,7 +530,7 @@ destinataires des données.
 2 Le Service administratif Lait est responsable du développement et de l’exploitation
 
 du système d’information dans son domaine de compétences. Il coordonne ses
-activités avec les fournisseurs et les destinataires des données. 53
+activités avec les fournisseurs et les destinataires des données.53
 3 Le prestataire de services TED du Département fédéral de l’économie offre à
 
 l’office une assistance technique pour le développement et l’exploitation des systèmes d’information.54
@@ -542,7 +545,7 @@ relevées et transmises par les organes chargés des relevés.
 informe les organes chargés des relevés.
 3 Le Service administratif Lait relève les données en ligne ou les introduit, après
 
-vérification, dans son système d’information. Il est compétent pour les modifier. 55
+vérification, dans son système d’information. Il est compétent pour les modifier.55
 4 L’office fixe, en accord avec l’Office vétérinaire fédéral, les délais de transmission
 
 des données visées à l’art. 2, al. 1, let. g.56
@@ -556,7 +559,7 @@ aux annexes 2 et 3.
 2 Les données contenues dans le système d’information relatif aux contrats d’achat
 
 de lait et à la production laitière sont indiquées à l’annexe 2 (no VII); celles du
-système d’information relatif à la mise en valeur du lait, à l’annexe 3 (nos I à V). 57
+système d’information relatif à la mise en valeur du lait, à l’annexe 3 (nos I à V).57
 
 53
 54
@@ -566,15 +569,15 @@ système d’information relatif à la mise en valeur du lait, à l’annexe 3 (
 
 8
 
-Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2551).
 Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
 (RO 2006 897).
-Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2551).
 Introduit par le ch. I de l’O du 14 nov. 2007 (RO 2007 6443). Nouvelle teneur selon le
-ch. I de l'O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5885).
-Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5885).
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2551).
 
 Données agricoles
@@ -622,13 +625,13 @@ Art. 15
 
 Transmission des données62
 
-1 L’office peut transmettre, selon les annexes 1 à 3: 63
+1 L’office peut transmettre, selon les annexes 1 à 3:63
 
 a.64 à l’Office fédéral de la statistique: toutes les données des systèmes d’information visées aux annexes 2 et 3 en vue de l’exécution du programme pluriannuel des activités statistiques et à des fins administratives, sauf celles
 portant sur les mesures visant à améliorer les structures, l’aide aux exploitations, les contrôles et les résultats de contrôle (annexe 2, nos XX à XXII);
 b.65 à l’Office fédéral pour l’approvisionnement économique du pays: les données relatives à l’identification des exploitations, à l’effectif de bétail, à
 l’estivage, aux surfaces cultivées et à la main-d’œuvre (annexe 2, nos I et III
-à VI), les données relatives au lait (annexe 3, nos I à V) et les données relatives au stockage de fruits et de produits de fruits (annexe 2, no XIX), pour la
+
 58
 59
 60
@@ -638,20 +641,20 @@ l’estivage, aux surfaces cultivées et à la main-d’œuvre (annexe 2, nos I 
 64
 65
 
-Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2551).
-Introduite par le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Introduite par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2551).
 RS 916.350.2
-Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2551).
-Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2551).
 Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 3857).
-Nouvelle teneur selon le ch. I de l'O du 27 oct. 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le
 1er janv. 2011 (RO 2010 5885).
-Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2551).
 
 9
@@ -660,6 +663,7 @@ Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er j
 
 Agriculture
 
+à VI), les données relatives au lait (annexe 3, nos I à V) et les données relatives au stockage de fruits et de produits de fruits (annexe 2, no XIX), pour la
 planification des mesures destinées à assurer l’approvisionnement en produits alimentaires;
 c.66 à la Régie fédérale des alcools: les données relatives à l’identification des
 exploitations et des personnes, à l’effectif de bétail, aux surfaces cultivées, y
@@ -677,15 +681,15 @@ polluants dans les eaux usées et les données de contrôle et les résultats de
 contrôle (annexe 2, n° XXII);
 f.69 à l’Office vétérinaire fédéral, à l’Institut suisse des produits thérapeutiques, à
 l’Unité fédérale pour la filière alimentaire, à l’Institut de virologie et
-d’immunoprophylaxie, aux offices vétérinaires cantonaux et à l’exploitant de
-la BDTA: les données relatives à l’identification des exploitations et des personnes, à l’effectif de bétail, à l’estivage et à la quantité de lait transformée
-dans l’exploitation (annexe 2, nos I à IV, XVI et XXII; annexe 3, nos I à IV)
-pour la mise en œuvre de mesures relevant du droit vétérinaire, le soutien de
-l’exécution (BDTA), ainsi que les données requises pour l’exécution de la
-loi du 9 octobre 1992 sur les denrées alimentaires70 et de l’annexe 11 de
-l’accord du 21 juin 1999 entre la Confédération suisse et la Communauté
-européenne relatif aux échanges de produits agricoles71 (accord agricole
-Suisse-CE) (annexe 2, nos I à V, VII, XVI et XXII; annexe 3, nos I à VII);
+d’immunoprophylaxie et aux offices vétérinaires cantonaux et à l’exploitant
+de la banque de données sur le trafic des animaux: les données relatives à
+l’identification des exploitations et des personnes, à l’effectif de bétail et à
+l’estivage, des indications sur la quantité de lait transformée dans l’exploitation (annexe 2, nos I à IV, et XVI et XXII; annexe 3, nos I à IV) pour la mise
+en œuvre de mesures relevant du droit vétérinaire, le soutien de l’exécution
+(BDTA), ainsi que les données requises pour l’exécution de la loi du 9 octobre 1992 sur les denrées alimentaires70 et de l’annexe 11 de l’accord du
+21 juin 1999 entre la Confédération suisse et la Communauté européenne
+relatif aux échanges de produits agricoles (accord agricole Suisse-CE)71
+(annexe 2, nos I à V, VII, XVI et XXII; annexe 3, nos I à VII);
 
 66
 67
@@ -698,12 +702,12 @@ Suisse-CE) (annexe 2, nos I à V, VII, XVI et XXII; annexe 3, nos I à VII);
 
 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 3554).
-Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2551).
-Nouvelle teneur selon le ch. I de l'O du 27 oct. 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le
 1er janv. 2011 (RO 2010 5885).
-Nouvelle teneur selon le ch. I de l'O du 27 oct. 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 5885).
+Nouvelle teneur selon le ch. II 5 de l’annexe 2 à l’O du 26 oct. 2011 sur la BDTA, en
+vigueur depuis le 1er janv. 2012 (RO 2011 5453).
 RS 817.0
 RS 0.916.026.81
 
@@ -746,7 +750,7 @@ incombant aux cantons (annexe 2, nos I à V, VII, XVI et XXII; annexe 3, nos I
 79
 
 RS 836.1
-Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2551).
 RS 916.350.2
 Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
@@ -779,7 +783,7 @@ q.83 au Service d’accréditation suisse: les données visées à l’annexe 2,
 l’annexe 2.84
 1ter L’exploitant dispose du droit de lecture pour ses propres données. A des périodes
 
-déterminées, il peut obtenir le droit de modifier ses propres données. 85
+déterminées, il peut obtenir le droit de modifier ses propres données.85
 2 L’Office fédéral de l’environnement et les stations fédérales de recherches agro-
 
 nomiques ne peuvent utiliser les données qu’à des fins ne se rapportant pas à des
@@ -820,12 +824,12 @@ Introduite par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv.
 Introduite par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 3857).
 Introduit par le ch. I de l’O du 1er mars 2006 (RO 2006 897). Nouvelle teneur selon le
-ch. I de l'O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5885).
-Introduit par le ch. I de l'O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
+ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5885).
+Introduit par le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5885).
 Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
 (RO 2006 897).
-Nouvelle teneur selon le ch. I de l'O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
+Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5885).
 
 Données agricoles
@@ -965,7 +969,7 @@ OCMA
 
 14
 
-Nouvelle teneur selon le ch. II de l'O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
+Nouvelle teneur selon le ch. II de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5885).
 RS 910.12
 RS 910.19
@@ -1041,233 +1045,40 @@ RS 910.18
 
 15
 
-16
+919.117.71
 
-96
+Agriculture
+
+Annexe 296
+(art. 13)
+
+Contenu et accès aux systèmes d’information (partie A)
+No
+
+I
+
+Description du contenu
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
 II
 
-numéro personnel cantonal
-nom, adresse et commune de
-domicile de la personne ou
-commune-siège de la société
-numéro de téléphone,
-adresse électronique
-
-typologie FAT
-
-commune d’implantation,
-hameau, nom de la ferme,
-rue, coordonnées, etc.
-
-Remarques
-
-A
-
-A
-A
-
-A
-A
-
-C
-C
-
-C
-C
-
-C
-
-A
-A
-D
-
-C
-
-C
-C
-C
-
-C
-
-A
-
-A
-A
-A
-
-A
-
-L
-
-L
-L
-
-L
-L
-
-L
-L
-
-L
-
-L
-
-C
-
-C
-C
-
-C
-
-C
-
-D,L
-D,L
-L C
-
-L
-
-C
-
-C
-C
-
-C
-
-C
-
-C
-
-C
-C
-C
-
-C
-
-L
-
-L
-L
-
-L
-L
-
-L
-L
-
-L
-
-L
-
-L
-L
-L
-
-L
-
-L
-
-L
-L
-
-L
-D,L
-
-L
-L
-
-L
-
-L
-
-L
-L
-L
-
-L
-
-L
-
-L
-L
-
-L
-L
-
-L
-L
-
-L
-
-L
-
-L
-L
-L
-
-L
-
-L
-L
-
-D,L L
-
-D,L L
-D,L L
-
-D
-L
-
-D,L L
-L
-
-D,L L
-
-D,L L
-
-L
-L
-L
-L
-D,L L
-
-D,L L
-
-TransOFA SR OFS OFAE RFA OFEV OVF
-OFSP OCA SAL
-mission à G
-HE
-SCPE IVI
-LC SCEF
-d’autres
-USP
-OVC
-systèmes
-BDTA
-UFAL
-Institut
-
-Nouvelle teneur selon le ch. II de l'O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5885).
-
-–
-
-–
-–
-
-–
-–
-
-–
-–
-
-–
-
-–
-
 –
 –
 –
+
+96
+
+16
 
 numéro d’exploitation
 cantonal
@@ -1285,152 +1096,344 @@ zone d’exploitation
 orientation microéconomique
 vente directe
 no BDTA
+numéro personnel cantonal
+nom, adresse et commune de
+domicile de la personne ou
+commune-siège de la société
+numéro de téléphone,
+adresse électronique
 
-I
+Remarques
 
-–
+commune d’implantation,
+hameau, nom de la ferme,
+rue, coordonnées, etc.
 
-Description du contenu
+typologie FAT
 
-No
-
-Contenu et accès aux systèmes d’information (partie A)
-
-Agriculture
-
-C
-
-C
-C
-
-C
-C
-
-C
-
-C
-
-C
-C
-C
-
-C
-
-L
-
-L
-L
-
-L
-L
-
-L
-L
-
-L
-
-L
-
-L
-L
-L
-
-L
+TransOFA SR OFS OFAE RFA OFEV OVF
+OFSP OCA SAL
+mission à G
+HE
+SCPE IVI
+LC SCEF
+d’autres
+USP
+OVC
+systèmes
+BDTA
+UFAL
+Institut
 
 DGD OC
 BIO
 
-L
-
-L
-L
-
-L
-L
-
-L
-L
-
-L
-
-L
-
-L
-L
-L
-
-L
-
 OPI
 
-L
-
-L
-L
-
-L
-L
-
-L
-
-L
-
-L
-
-L
-L
-L
-
-L
-
 OC
-
-L
-
-L
-L
-
-L
-L
-
-L
-
-L
-
-L
-
-L
-L
-L
-
-L
 
 LAB
 OCAOP
 OCMA
 SAS
 
-Annexe 296
-(art. 13)
+A
+
+C
+
+L
+
+C
+
+L
+
+L
+
+L
+
+D,L L
+
+C
+
+L
+
+L
+
+L
+
+L
+
+A
+A
+A
+
+C
+C
+C
+
+D,L
+D,L
+L C
+
+C
+C
+C
+
+L
+L
+L
+
+L
+L
+L
+
+L
+L
+L
+
+L
+L
+L
+L
+D,L L
+
+C
+C
+C
+
+L
+L
+L
+
+L
+L
+L
+
+L
+L
+L
+
+L
+L
+L
+
+A
+
+C
+
+L
+
+C
+
+C
+
+L
+
+L
+
+L
+
+D,L L
+
+C
+
+L
+
+L
+
+L
+
+L
+
+A
+
+C
+
+L
+
+C
+
+L
+
+L
+
+L
+
+D,L L
+
+C
+
+L
+
+L
+
+L
+
+L
+
+A
+D
+
+C
+C
+
+L
+L
+
+C
+C
+
+C
+
+L
+L
+
+L
+L
+
+L
+L
+
+D,L L
+L
+
+C
+C
+
+L
+L
+
+L
+L
+
+L
+
+L
+
+A
+A
+
+C
+C
+
+L
+L
+
+C
+
+C
+
+L
+L
+
+L
+D,L
+
+L
+L
+
+D
+L
+
+L
+L
+
+L
+L
+
+L
+L
+
+L
+L
+
+L
+L
+
+A
+A
+
+L
+L
+
+C
+C
+
+L
+L
+
+L
+L
+
+L
+L
+
+D,L L
+D,L L
+
+C
+C
+
+L
+L
+
+L
+L
+
+L
+L
+
+L
+L
+
+A
+
+L
+
+C
+
+L
+
+L
+
+L
+
+D,L L
+
+C
+
+L
+
+L
+
+L
+
+L
+
+Nouvelle teneur selon le ch. II de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5885).
 
 919.117.71
 
-17
-
-IV
-
-III
+Données agricoles
 
 No
 
-année de naissance de
-l’exploitant ou année de
-fondation de l’entreprise
-principale activité
-professionnelle
-forme juridique
-relation bancaire ou postale
-et adresse de paiement
+Description du contenu
+
+–
+–
+–
+–
+III
+
+IV
+
+données de l’entreprise
+exploitée à l’année:
+–
+–
+
+17
 
 bovins
 équidés
@@ -1441,98 +1444,76 @@ porcs
 volaille de rente
 autres animaux
 
-–
-
-–
-
 nombre et catégories
 d’animaux estivés
 durée d’estivage
 
-données de l’entreprise
-exploitée à l’année:
+TransOFA SR OFS OFAE RFA OFEV OVF
+OFSP OCA SAL
+mission à G
+HE
+SCPE IVI
+LC SCEF
+d’autres
+USP
+OVC
+systèmes
+BDTA
+UFAL
+Institut
 
-–
-–
-–
-–
-–
-–
-–
-–
+A
+
+année de naissance de
+l’exploitant ou année de
+fondation de l’entreprise
+principale activité
+professionnelle
+forme juridique
+relation bancaire ou postale
+et adresse de paiement
 
 nombre d’animaux
 des catégories suivantes:
-
+–
+–
+–
+–
+–
+–
 –
 –
 
-–
+Remarques
 
-–
+C
 
-Description du contenu
-
-Données agricoles
-
-catégories d’animaux
-et durée de l’estivage
-selon questionnaires
+A
 
 catégories d’animaux,
 mode d’élevage et type
 d’utilisation selon questionnaires
 
-Remarques
+catégories d’animaux
+et durée de l’estivage
+selon questionnaires
 
-A
+DGD OC
+BIO
 
-A
+OPI
 
-A
-A
-A
-A
-SMSA A
-A
-A
-A
+OC
 
-A
-A
-
-A
-
-A
-
-C
-
-C
-
-C
-C
-C
-C
-C
-C
-C
-C
-
-C
-
-C
+LAB
+OCAOP
+OCMA
+SAS
 
 L
 
 L
 
-L
-L
-L
-L
-L
-L
-L
 L
 
 L
@@ -1543,29 +1524,17 @@ L
 
 C
 
-C
+L
 
-C
-C
-C
-C
-C
-C
-C
-C
+L
 
-C
-C
-C
-C
-C
-C
-C
-C
+L
+
+D,L L
 
 C
 
-C
+L
 
 C
 
@@ -1574,23 +1543,44 @@ L
 L
 
 L
+
+D,L L
+
+C
+
+C
+
 L
-L
-L
-L
-L
+
 L
 L
 
 L
 
-L
+D,L L
+D
+
+C
 
 L
 
-D,L
+C
+C
+C
+C
+C
+C
+C
+C
 
-D,L
+L
+L
+L
+L
+L
+L
+L
+L
 
 D,L
 D, L
@@ -1603,33 +1593,12 @@ L
 
 L
 L
-
-L
-
-L
-
-L
-
-L
-
 L
 L
 L
 L
 L
 L
-L
-L
-
-L
-
-L
-
-L
-
-D,L L
-
-D,L L
 
 D,L L
 D,L
@@ -1640,44 +1609,136 @@ D,L
 D,L
 D,L
 
+C
+C
+C
+C
+C
+C
+C
+C
+
+L
+L
+L
+L
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+L
+L
+L
+
+A
+A
+
+C
+
+L
+
+A
+A
+A
+A
+SMSA A
+A
+A
+A
+
+C
+C
+C
+C
+C
+C
+C
+C
+
+L
+L
+L
+L
+L
+L
+L
+L
+
+C
+C
+C
+C
+C
+C
+C
+C
+
+A
+
+C
+
+L
+
+C
+
+L
+
+D,L
+
+L
+
 D,L L
-D
+
+C
+
+L
+
+L
+
+L
+
+L
+
+A
+
+C
+
+L
+
+C
+
+L
+
+D,L
+
+L
 
 D,L L
 
-D,L L
-
-TransOFA SR OFS OFAE RFA OFEV OVF
-OFSP OCA SAL
-mission à G
-HE
-SCPE IVI
-LC SCEF
-d’autres
-USP
-OVC
-systèmes
-BDTA
-UFAL
-Institut
-
-C
-
-C
-
-C
-C
-C
-C
-C
-C
-C
-C
-
-C
-
-C
-
 C
 
 L
@@ -1685,103 +1746,42 @@ L
 L
 
 L
-L
-L
-L
-L
-L
-L
-L
 
 L
-
-L
-
-DGD OC
-BIO
-
-L
-
-L
-
-L
-L
-L
-L
-L
-L
-L
-L
-
-OPI
-
-L
-
-L
-
-L
-L
-L
-L
-L
-L
-L
-L
-
-L
-
-L
-
-OC
-
-L
-
-L
-
-L
-L
-L
-L
-L
-L
-L
-L
-
-L
-
-L
-
-LAB
-OCAOP
-OCMA
-SAS
 
 919.117.71
 
-18
-
-V
+Agriculture
 
 No
 
-surfaces herbagères
-subdivisées selon
-les cultures
-surfaces de cultures
-pérennes, subdivisées
-selon les cultures
-surfaces cultivées toute
-l’année sous abri, subdivisées selon les cultures
-
-–
-
-–
-
-–
+Description du contenu
 
 –
 –
 
+V
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+18
+
+Remarques
+
+A
+
+type d’exploitation des
+surfaces (PER, bio)
+données relatives à
+l’inscription aux programmes écologiques et éthologiques
 surface de l’exploitation
 forêt
 surfaces improductives
@@ -1791,186 +1791,14 @@ l’exploitation agricole
 surface agricole utile
 terres ouvertes subdivisées
 selon les cultures
-
-type d’exploitation des
-surfaces (PER, bio)
-données relatives à
-l’inscription aux programmes écologiques et éthologiques
-
-–
-–
-–
-–
-
-–
-
-–
-
-Description du contenu
-
-Agriculture
-
-données concernant
-les surfaces selon
-questionnaires
-données concernant
-les surfaces selon
-questionnaires
-données concernant
-les surfaces selon
-questionnaires
-données concernant
-les surfaces selon
-questionnaires
-
-Remarques
-
-L
-
-C
-C
-C
-
-A
-SMSA A
-
-L
-
-L
-
-L
-L
-
-L
-L
-L
-L
-
-L
-
-C
-C
-
-C
-C
-C
-C
-
-C
-
-A
-Recen- A
-sements
-OFS
-A
-
-A
-A
-A
-A
-
-A
-
-A
-
-C
-
-C
-
-C
-
-C
-C
-
-C
-C
-C
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-C
-
-C
-
-L
-
-L
-
-L
-
-L
-L
-
-L
-L
-L
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-L
-
-L
-L
-L
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-L
-
-L
-L
-L
-L
-
-L
-
-L
-
-D,L
-
-D,L
-
-D,L
-
-D,L L
-D,L
-
-D,L
-D,L
-D,L
-D,L
-
-D,L
-
-D,L L
+surfaces herbagères
+subdivisées selon
+les cultures
+surfaces de cultures
+pérennes, subdivisées
+selon les cultures
+surfaces cultivées toute
+l’année sous abri, subdivisées selon les cultures
 
 TransOFA SR OFS OFAE RFA OFEV OVF
 OFSP OCA SAL
@@ -1988,102 +1816,274 @@ Institut
 
 C
 
-C
-
-C
-
-C
-C
-
-C
-C
-C
-C
+L
 
 C
 
-L
+A
+
+données concernant
+les surfaces selon
+questionnaires
+données concernant
+les surfaces selon
+questionnaires
+données concernant
+les surfaces selon
+questionnaires
+données concernant
+les surfaces selon
+questionnaires
 
 L
 
 L
 
 L
-L
 
-L
-L
-L
-L
+D,L L
 
 L
 
 L
+
+L
+
+D,L
 
 DGD OC
 BIO
 
-L
-
-L
-
-L
-
-L
-L
+C
 
 OPI
 
-L
-
-L
-
-L
-
-L
-L
-
-L
-L
-L
-L
-
-L
-
-L
-
 OC
-
-L
-
-L
-
-L
-
-L
-L
-
-L
-L
-L
-L
-
-L
-
-L
 
 LAB
 OCAOP
 OCMA
 SAS
 
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+L
+L
+L
+
+L
+L
+L
+L
+
+A
+A
+A
+A
+
+C
+C
+C
+C
+
+L
+L
+L
+L
+
+C
+C
+C
+C
+
+C
+
+L
+L
+L
+L
+
+L
+L
+L
+L
+
+L
+L
+L
+L
+
+D,L
+D,L
+D,L
+D,L
+
+C
+C
+C
+C
+
+L
+L
+L
+L
+
+A
+Recen- A
+sements
+OFS
+A
+
+C
+C
+
+L
+L
+
+C
+C
+
+C
+C
+
+L
+L
+
+L
+L
+
+L
+L
+
+D,L L
+D,L
+
+C
+C
+
+L
+L
+
+L
+L
+
+L
+L
+
+L
+L
+
+C
+
+L
+
+C
+
+C
+
+L
+
+L
+
+L
+
+D,L
+
+C
+
+L
+
+L
+
+L
+
+L
+
+A
+
+C
+
+L
+
+C
+
+C
+
+L
+
+L
+
+L
+
+D,L
+
+C
+
+L
+
+L
+
+L
+
+L
+
+SMSA A
+
+C
+
+L
+
+C
+
+C
+
+L
+
+L
+
+L
+
+D,L
+
+C
+
+L
+
+L
+
+L
+
+L
+
 919.117.71
 
-19
+Données agricoles
+
+No
+
+Description du contenu
+
+–
+
+–
+–
+–
+–
 
 VI
 
-No
+19
 
 autres surfaces faisant
 partie de la SAU, subdivisées selon les cultures
@@ -2104,108 +2104,6 @@ forte pente et en terrasses
 
 Remarques
 
-L
-
-C
-
-L
-
-L
-L
-
-C
-
-A
-
-L
-
-L
-L
-
-L
-
-C
-C
-
-C
-
-C
-C
-
-C
-
-A
-
-A
-A
-
-A
-
-C
-
-C
-C
-
-C
-
-C
-C
-
-C
-
-C
-
-C
-C
-
-C
-
-C
-
-C
-C
-
-C
-
-L
-
-L
-
-C
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-D,L
-
-D,L
-D,L
-
-D,L
-
-D,L
-
-D,L
-D,L
-
-D,L
-
 TransOFA SR OFS OFAE RFA OFEV OVF
 OFSP OCA SAL
 mission à G
@@ -2219,6 +2117,160 @@ systèmes
 BDTA
 UFAL
 Institut
+
+DGD OC
+BIO
+
+OPI
+
+OC
+
+LAB
+OCAOP
+OCMA
+SAS
+
+L
+
+L
+
+A
+
+C
+
+L
+
+C
+
+C
+
+L
+
+L
+
+L
+
+D,L
+
+C
+
+L
+
+A
+A
+
+C
+C
+
+L
+L
+
+C
+C
+
+C
+C
+
+C
+L
+
+L
+
+L
+
+D,L
+D,L
+
+C
+C
+
+L
+L
+
+L
+
+L
+L
+
+L
+L
+
+A
+
+C
+
+L
+
+C
+
+C
+
+L
+
+L
+
+L
+
+D,L
+
+C
+
+L
+
+L
+
+L
+
+L
+
+A
+
+C
+
+L
+
+C
+
+L
+
+L
+
+L
+
+D,L
+
+L
+
+L
+
+L
+
+L
+
+C
+C
+
+L
+L
+
+C
+C
+
+C
+C
+
+D,L
+D,L
+
+C
+
+L
+
+C
+
+C
+
+D,L
 
 nombre de personnes
 main-d’œuvre selon
@@ -2239,223 +2291,33 @@ de la famille de sexe
 masculin travaillant dans
 l’exploitation
 
-–
+919.117.71
 
-–
+Agriculture
 
-–
-–
-
-–
+No
 
 Description du contenu
 
-Données agricoles
-
-C
-
-C
-C
-
-C
-
-L
-
-L
-
-L
-L
-
-L
-
-DGD OC
-BIO
-
-L
-
-L
-
-L
-
-OPI
-
-L
-
-L
-
-L
-L
-
-L
-
-OC
-
-L
-
-L
-
-L
-L
-
-L
-
-LAB
-OCAOP
-OCMA
-SAS
-
-919.117.71
+–
 
 –
 –
 
-–
+VII
 
 –
-
 –
-
-–
-
-20
-
-–
-
 –
 
 VIII –
 
-VII
+–
+–
 
-No
+20
 
 Remarques
-
-données relatives
-surface utile donnant
-au versement des contridroit à la contribution,
-butions à la surface
-subdivisée selon les
-catégories de surface
-réduction pour dépassement
-des limites de revenu et de
-fortune
-contribution à la surface
-
-quantité contractuelle et
-durée du contrat
-lait commercialisé en kg
-lait commercialisé en vente
-directe en kg
-
-conjointe et autres
-membres de la famille
-de sexe féminin travaillant
-dans l’exploitation (travaux
-de ménage non compris)
-main-d’œuvre masculine
-non familiale
-main-d’œuvre féminine
-non familiale (travaux
-de ménage non compris)
-
-Description du contenu
-
-Agriculture
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-C
-
-C
-
-C
-
-C
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-C
-
-C
-
-L
-
-L
-
-L
-
-C
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-L
-L
-
-L
-L
-
-D,L
-
-D,L
-
-D,L
-
-L
-L
-
-D,L
-
-D,L
-
-D,L
-
-D
-D
-
-D
 
 TransOFA SR OFS OFAE RFA OFEV OVF
 OFSP OCA SAL
@@ -2471,41 +2333,167 @@ BDTA
 UFAL
 Institut
 
+conjointe et autres
+membres de la famille
+de sexe féminin travaillant
+dans l’exploitation (travaux
+de ménage non compris)
+main-d’œuvre masculine
+non familiale
+main-d’œuvre féminine
+non familiale (travaux
+de ménage non compris)
+
+A
+
 C
 
 L
+
+C
+
+C
+
+D,L
+
+A
+
+C
+
 L
 
+C
+
+C
+
+D,L
+
+A
+
+C
+
+L
+
+C
+
+C
+
+D,L
+
+quantité contractuelle et
+durée du contrat
+lait commercialisé en kg
+lait commercialisé en vente
+directe en kg
+
+A
+
+C
+
+C
+
+C
+
+A
+A
+
+C
+C
+
+C
+C
+
+C
+C
+
+données relatives
+surface utile donnant
+au versement des contridroit à la contribution,
+butions à la surface
+subdivisée selon les
+catégories de surface
+réduction pour dépassement
+des limites de revenu et de
+fortune
+contribution à la surface
+
+A
+
+C
+
+C
+
+D,L
+
+A
+
+C
+
+C
+
+D,L
+
+A
+
+C
+
+C
+
+D,L
+
+L
+L
+
+L
+L
+
+L
 L
 
 DGD OC
 BIO
 
-L
-L
-
-L
-
 OPI
+
+D
+
+L
+
+L
+
+D
+D
+
+L
+L
+
+L
+L
 
 C
 
 OC
-
-C
 
 LAB
 OCAOP
 OCMA
 SAS
 
+C
+
+C
+
 919.117.71
 
-21
+Données agricoles
+
+No
 
 IX
 
-No
+21
+
+Description du contenu
 
 Remarques
 
@@ -2539,99 +2527,6 @@ pas droit à la contribution:
 – pâturages extensifs
 – pâturages boisés
 
-Description du contenu
-
-Données agricoles
-
-C
-C
-C
-
-C
-
-C
-C
-C
-C
-C
-C
-
-C
-C
-
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-C
-C
-
-C
-
-C
-C
-C
-C
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-C
-
-C
-
-C
-C
-C
-C
-C
-
-C
-
-C
-
-C
-
-C
-
-D,L
-D,L
-
-D,L
-
-D,L
-D,L
-D,L
-D,L
-D,L
-
-D,L
-
-D,L
-
-D,L
-
-D,L
-
 TransOFA SR OFS OFAE RFA OFEV OVF
 OFSP OCA SAL
 mission à G
@@ -2646,104 +2541,194 @@ BDTA
 UFAL
 Institut
 
-C
-C
-
-C
-
-C
-C
-C
-C
-C
-
-C
-
-C
-
-C
-
-C
-
 DGD OC
 BIO
 
 OPI
 
-C
-C
-
-C
-
-C
-C
-C
-C
-C
-
-C
-
-C
-
-C
-
-C
-
 OC
-
-C
-C
-
-C
-
-C
-C
-C
-C
-C
-
-C
-
-C
-
-C
-
-C
 
 LAB
 OCAOP
 OCMA
 SAS
 
+A
+
+C
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
+A
+
+C
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
+A
+
+C
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
+A
+
+C
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
+A
+A
+A
+A
+A
+
+C
+C
+C
+C
+C
+
+C
+C
+C
+C
+C
+
+C
+C
+C
+C
+C
+
+D,L
+D,L
+D,L
+D,L
+D,L
+
+C
+C
+C
+C
+C
+
+C
+C
+C
+C
+C
+
+C
+C
+C
+C
+C
+
+A
+
+C
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
+A
+A
+
+C
+C
+
+C
+C
+
+C
+C
+
+D,L
+D,L
+
+C
+C
+
+C
+C
+
+C
+C
+
 919.117.71
 
-22
-
-X
+Agriculture
 
 No
 
-–
-
-–
-
-–
-
-–
+Description du contenu
 
 –
 –
+–
+–
+–
+–
+–
+–
+–
+X
+
+22
 
 –
 
-–
-
-–
-
-–
-
-contribution totale pour
-la culture biologique
+Remarques
 
 arbres fruitiers haute-tige
 (1 arbre = 1 are)
@@ -2763,108 +2748,12 @@ compensation écologique,
 surface totale ne donnant pas
 droit à la contribution (II)
 total SCE (I + II)
-
-Description du contenu
-
-Agriculture
+contribution totale pour
+la culture biologique
 
 données relatives au
 versement des contributions écologiques (culture
 biologique)
-
-Remarques
-
-C
-C
-
-A
-
-C
-
-A
-A
-
-C
-
-C
-C
-
-C
-
-A
-
-A
-A
-
-A
-
-C
-
-C
-
-A
-A
-
-C
-
-A
-
-C
-
-C
-
-C
-
-C
-
-C
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-C
-
-C
-
-C
-
-C
-
-C
-
-D,L
-
-D,L
-
-D,L
-
-D,L
-
-D,L
-D,L
-
-D,L
-
-D,L
-
-D,L
-
-D,L
 
 TransOFA SR OFS OFAE RFA OFEV OVF
 OFSP OCA SAL
@@ -2880,20 +2769,17 @@ BDTA
 UFAL
 Institut
 
-C
+A
 
 C
 
 C
 
-C
-C
+A
 
 C
 
-C
-
-C
+A
 
 C
 
@@ -2902,60 +2788,169 @@ BIO
 
 OPI
 
-C
-
-C
-
-C
-
-C
-C
-
-C
-
-C
-
-C
-
-C
-
 OC
-
-C
-
-C
-
-C
-
-C
-C
-
-C
-
-C
-
-C
-
-C
 
 LAB
 OCAOP
 OCMA
 SAS
 
+C
+
+D,L
+
+C
+
+C
+
+C
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
+A
+
+C
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
+A
+A
+
+C
+C
+
+C
+C
+
+C
+C
+
+D,L
+D,L
+
+C
+C
+
+C
+C
+
+C
+C
+
+A
+
+C
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
+A
+
+C
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
+A
+
+C
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
+A
+
+C
+
+C
+
+D,L
+
 919.117.71
 
-23
+Données agricoles
+
+No
+
+XI
+
+Description du contenu
+
+Remarques
 
 –
 
-–
+nombre de bovins de
+rente donnant droit à la
+contribution, en UGB
 
 –
 
-–
-
-–
+données relatives au
+versement des contributions à l’éthologie:
+stabulation particulièrement respectueuse des
+animaux
 
 nombre de chèvres et de
 lapins donnant droit à la
@@ -2982,95 +2977,14 @@ nombre de lapins donnant
 droit à la contribution
 
 –
-
-données relatives au
-versement des contributions à l’éthologie:
-stabulation particulièrement respectueuse des
-animaux
-
-nombre de bovins de
-rente donnant droit à la
-contribution, en UGB
+–
+–
 
 –
 
-XI
+–
 
-Remarques
-
-Description du contenu
-
-No
-
-Données agricoles
-
-C
-
-A
-
-C
-
-C
-
-A
-
-A
-
-C
-
-C
-
-C
-
-C
-
-A
-
-A
-
-A
-
-A
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-D,L
-
-D,L
-
-D,L
-
-D,L
-
-D,L
-
-D,L
-
-D,L
+23
 
 TransOFA SR OFS OFAE RFA OFEV OVF
 OFSP OCA SAL
@@ -3086,72 +3000,329 @@ BDTA
 UFAL
 Institut
 
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
 DGD OC
 BIO
 
 OPI
 
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
 OC
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
 
 LAB
 OCAOP
 OCMA
 SAS
 
+A
+
+C
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
+A
+
+C
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
+A
+
+C
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
+A
+
+C
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
+A
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
+A
+
+C
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
+A
+
+C
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
 919.117.71
 
+Agriculture
+
+No
+
+Description du contenu
+
+–
+–
+–
+
+Remarques
+
+nombre de porcs donnant
+droit à la contribution,
+en UGB
+nombre de volailles
+donnant droit à la
+contribution, en UGB
+contributions totales
+pour les sorties régulières
+en plein air
+
+TransOFA SR OFS OFAE RFA OFEV OVF
+OFSP OCA SAL
+mission à G
+HE
+SCPE IVI
+LC SCEF
+d’autres
+USP
+OVC
+systèmes
+BDTA
+UFAL
+Institut
+
+DGD OC
+BIO
+
+OPI
+
+OC
+
+LAB
+OCAOP
+OCMA
+SAS
+
+A
+
+C
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
+A
+
+C
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
+A
+
+C
+
+C
+
+D,L
+
+D,L
+
+–
+
+montant total versé
+
+montant total des
+contributions à l’écologie
+et à l’éthologie
+
+A
+
+C
+
+C
+
+XIII –
+
+nombre d’UGBFG
+
+données relatives
+au versement de
+contributions
+pour la garde d’animaux
+consommant des
+fourrages grossiers
+
+A
+
+C
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
+A
+
+C
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
+A
+
+C
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
+A
+A
+
+C
+C
+
+C
+C
+
+C
+
+D,L
+D,L
+
+C
+
+C
+
+C
+
+A
+
+C
+
+C
+
+XII
+
+–
+
+–
+–
+–
+–
+
 24
-
-–
-
-–
-–
-
-–
-
-–
 
 nombre d’UGBFG
 donnant droit aux
@@ -3165,206 +3336,43 @@ réduction pour dépassement des limites
 de revenu et de fortune
 montant versé
 
-nombre d’UGBFG
-
-XIII –
-
-nombre de porcs donnant
-droit à la contribution,
-en UGB
-nombre de volailles
-donnant droit à la
-contribution, en UGB
-contributions totales
-pour les sorties régulières
-en plein air
-
-montant total versé
-
-–
-
-–
-
-–
-
-Description du contenu
-
-–
-
-XII
-
-No
-
-Agriculture
-
-données relatives
-au versement de
-contributions
-pour la garde d’animaux
-consommant des
-fourrages grossiers
-
-montant total des
-contributions à l’écologie
-et à l’éthologie
-
-Remarques
-
-C
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-C
-
-C
-C
-
-C
-
-C
-
-C
-
-C
-
-A
-
-A
-
-C
-
-C
-
-A
-
-A
-
-C
-
-C
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
 D,L
-
-D,L
-D,L
-
-D,L
-
-D,L
-
-D,L
-
-D,L
-
-D,L
-
-D,L
-
-D,L
-
-TransOFA SR OFS OFAE RFA OFEV OVF
-OFSP OCA SAL
-mission à G
-HE
-SCPE IVI
-LC SCEF
-d’autres
-USP
-OVC
-systèmes
-BDTA
-UFAL
-Institut
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-DGD OC
-BIO
-
-OPI
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-OC
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-LAB
-OCAOP
-OCMA
-SAS
 
 919.117.71
 
-25
+Données agricoles
 
+No
+
+Description du contenu
+
+Remarques
+
+XIV –
+
+nombre d’UGBFG
+
+données relatives
+au versement de
+contributions pour
+la garde d’animaux
+dans des conditions de
+production difficiles
+
+–
+–
+–
+–
 XV
+
+–
+
+cultures des champs et
+cultures fourragères en
+pente, selon les différentes
+catégories de contributions
+
+–
 
 cultures des champs et
 cultures fourragères en forte
@@ -3378,24 +3386,10 @@ vignobles en terrasses
 (à partir de 30 %)
 
 –
-
-–
-
-–
-
-–
-
-cultures des champs et
-cultures fourragères en
-pente, selon les différentes
-catégories de contributions
-
-–
-
-–
-
 –
 –
+
+25
 
 nombre d’UGBFG
 donnant droit aux
@@ -3405,122 +3399,11 @@ réduction pour dépassement des limites de
 revenu et de fortune
 montant versé
 
-nombre d’UGBFG
-
-XIV –
-
-–
-
-Description du contenu
-
-No
-
-Données agricoles
-
 données relatives au
 versement de contributions pour des terrains
 en pente en cultures des
 champs, en cultures
 fourragères et en viticulture
-
-données relatives
-au versement de
-contributions pour
-la garde d’animaux
-dans des conditions de
-production difficiles
-
-Remarques
-
-C
-
-A
-
-A
-
-C
-
-C
-
-C
-
-A
-
-A
-
-C
-
-C
-
-C
-C
-
-C
-
-C
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-D,L
-
-D,L
-
-D,L
-
-D,L
-
-D,L
-
-D,L
-
-D,L
-D,L
-
-D,L
-
-D,L
 
 TransOFA SR OFS OFAE RFA OFEV OVF
 OFSP OCA SAL
@@ -3536,85 +3419,182 @@ BDTA
 UFAL
 Institut
 
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
 DGD OC
 BIO
 
 OPI
 
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
 OC
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
 
 LAB
 OCAOP
 OCMA
 SAS
 
+A
+
+C
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
+A
+
+C
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
+A
+A
+
+C
+C
+
+C
+C
+
+D,L
+D,L
+
+A
+
+C
+
+C
+
+D,L
+
+A
+
+C
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
+A
+
+C
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
+A
+
+C
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
+A
+
+C
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
+A
+
+C
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
 919.117.71
 
-26
-
-XVI
+Agriculture
 
 No
 
-–
+Description du contenu
 
 –
 –
 –
-
+XVI
 –
 –
-
+–
+–
+–
+–
 –
 
-–
+26
 
-–
+Remarques
 
-–
-
+réduction pour dépassement
+des limites de revenu et de
+fortune
+montant versé pour les
+cultures des champs et les
+cultures fourragères en pente
+montant versé pour les
+vignobles en pente
 exploitations d’estivage,
 de pâturage et de pâturages
 communautaires:
@@ -3630,118 +3610,10 @@ l’art. 25 OCest
 contributions d’estivage:
 montant versé
 
-réduction pour dépassement
-des limites de revenu et de
-fortune
-montant versé pour les
-cultures des champs et les
-cultures fourragères en pente
-montant versé pour les
-vignobles en pente
-
-Description du contenu
-
-Agriculture
-
 données structurelles
 et données relatives au
 versement des
 contributions d’estivage
-
-Remarques
-
-C
-
-A
-
-A
-
-A
-A
-A
-
-A
-SMSA A
-
-C
-
-C
-C
-C
-
-C
-C
-
-C
-
-C
-
-A
-
-A
-
-C
-
-A
-
-C
-
-C
-C
-C
-
-C
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-L
-L
-
-L
-L
-
-L
-
-C,L
-C,L
-
-C,L
-C,L
-
-D,L
-
-L
-L
-
-L
-L
-
-L
-
-D,L
-
-D,L
-D,L
-D,L
-
-D,L
-D,L
-
-D,L
-
-D,L
-
-D,L
-
-D,L
 
 TransOFA SR OFS OFAE RFA OFEV OVF
 OFSP OCA SAL
@@ -3757,71 +3629,156 @@ BDTA
 UFAL
 Institut
 
+A
+
+C
+
+C
+
+D,L
+
+A
+
+C
+
+C
+
+D,L
+
+A
+
+C
+
+C
+
+D,L
+
+A
+
+C
+
+C
+
+A
+SMSA A
+
+C
+C
+
+C
+C
+
+A
+A
+A
+
+C
+C
+C
+
+C
+C
+C
+
+A
+
+C
+
+C
+
 C
 
 L
+
+D,L
+
 L
-L
+
+D,L
 
 L
 L
 
+C,L
+C,L
+
 L
+L
+
+D,L
+D,L
+
+L
+L
+
+C,L
+C,L
+
+L
+L
+
+D,L
+D,L
+D,L
+D,L
 
 DGD OC
 BIO
 
-L
-L
-
-L
-L
-
-L
+C
 
 OPI
 
-L
-L
-L
-
-L
-L
-
-L
-
 OC
-
-L
-L
-
-L
-L
-
-L
 
 LAB
 OCAOP
 OCMA
 SAS
 
+L
+
+L
+
+L
+
+L
+
+L
+L
+
+L
+L
+
+L
+L
+
+L
+L
+
+L
+L
+L
+
+L
+L
+
+L
+L
+L
+
+L
+L
+
 919.117.71
 
-27
+Données agricoles
 
-–
+No
 
-–
+Description du contenu
 
-–
-
-–
-
-–
-
-–
-
-–
+XVII –
 
 surfaces affectées au colza, données relatives au
 versement des contribuau soja, au tournesol, aux
@@ -3851,88 +3808,21 @@ légumineuses à graines
 montant versé pour les
 plantes à fibres
 
-XVII –
+–
+
+–
+
+–
+
+–
+
+–
+–
+–
+
+27
 
 Remarques
-
-Description du contenu
-
-No
-
-Données agricoles
-
-C
-
-C
-
-A
-A
-
-C
-
-C
-
-A
-
-A
-
-C
-
-A
-
-C
-
-C
-
-A
-
-A
-
-C
-
-A
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-D,L
-
-D,L
-
-D,L
-
-D,L
-
-D,L
-
-D,L
-
-D,L
-
-D,L
 
 TransOFA SR OFS OFAE RFA OFEV OVF
 OFSP OCA SAL
@@ -3947,123 +3837,144 @@ systèmes
 BDTA
 UFAL
 Institut
-
-C
-
-C
-
-C
-
-C
-
-C
 
 DGD OC
 BIO
 
 OPI
 
-C
-
-C
-
-C
-
-C
-
-C
-
 OC
-
-C
-
-C
-
-C
-
-C
-
-C
 
 LAB
 OCAOP
 OCMA
 SAS
 
+A
+
+C
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
+A
+
+C
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
+A
+
+C
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
+A
+
+C
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
+A
+
+C
+
+C
+
+C
+
+D,L
+
+C
+
+C
+
+C
+
+A
+
+C
+
+C
+
+D,L
+
+A
+
+C
+
+C
+
+D,L
+
+A
+
+C
+
+C
+
+D,L
+
 919.117.71
 
-–
+Agriculture
+
+No
+
+Description du contenu
 
 –
-
 –
 –
-
+–
+–
+XVIII –
+–
+–
 –
 
 28
 
-–
-–
-
-–
-
-XVIII –
-
-No
-
 Remarques
-
-A
-
-A
-
-A
-A
-
-A
-
-C
-C
-
-C
-
-C
-C
-C
-
-C
-
-C
-
-C
-
-C
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-C
-
-C
-
-C,D
-
-D,L
-
-D,L
-
-D,L
-D,L
-
-D,L
 
 TransOFA SR OFS OFAE RFA OFEV OVF
 OFSP OCA SAL
@@ -4078,6 +3989,42 @@ systèmes
 BDTA
 UFAL
 Institut
+
+A
+
+C
+
+C
+
+D,L
+
+A
+A
+
+C
+C
+
+C
+C
+
+D,L
+D,L
+
+A
+
+C
+
+C
+
+D,L
+
+A
+
+C
+
+C
+
+D,L
 
 données du recensement Recen- A
 annuel des cultures
@@ -4098,7 +4045,21 @@ et du calibre des fruits
 des cultures de pommes
 et de poires en Suisse
 
-effectifs cultures fruitières
+C
+
+C
+
+C,D
+
+C
+
+C
+
+C
+C
+
+C
+C
 
 montant versé pour les
 betteraves sucrières destinées à la production de sucre
@@ -4110,67 +4071,46 @@ surfaces cultivées et
 cultures à l’étranger
 montant total versé:
 contributions à la culture
-
-Description du contenu
-
-Agriculture
-
-C
+effectifs cultures fruitières
 
 DGD OC
 BIO
 
+C
+
 OPI
 
-C
-
 OC
-
-C
 
 LAB
 OCAOP
 OCMA
 SAS
 
+C
+
+C
+
 919.117.71
+
+Données agricoles
+
+No
 
 Description du contenu
 
-description technique du
-type d’amélioration
-frais d’investissements
-totaux
-dépenses donnant droit
-aux contributions
-aides à l’investissement
+XIX comptabilité relative aux fruits
+à pépins
+– provenance, transformation et sorties de pommes
+et de poires
+
+C
+
+A
+
+C
 
 –
-
-–
-
-–
-
-29
-
-aide aux exploitations
-
-données sur l’exploitation
-
-–
-
-données nécessaires à
-des fins statistiques et
-au versement des contributions pour la mise
-en valeur des fruits
-
-Remarques
-
-données relatives à l’aide
-aux exploitations
-
-données relatives au
-versement des contributions pour les améliorations structurelles
 
 entrées, transformation,
 sorties et stocks de produits
@@ -4183,46 +4123,33 @@ produits alimentaires
 
 –
 
+données sur l’exploitation
+
+C,D C
+
+–
+
+description technique du
+type d’amélioration
+frais d’investissements
+totaux
+dépenses donnant droit
+aux contributions
+aides à l’investissement
+
+–
+–
+–
 XXI –
 
-XX
+29
 
-–
+aide aux exploitations
 
-–
-
-XIX comptabilité relative aux fruits
-à pépins
-– provenance, transformation et sorties de pommes
-et de poires
-
-No
-
-Données agricoles
-
-C
-
-C
-
-C,D C
-
-C,D C
-
-C,D C
-
-C,D C
-
-C,D C
-
-C,D C
-
-A
-
-A
-
-C
-
-C
+données nécessaires à
+des fins statistiques et
+au versement des contributions pour la mise
+en valeur des fruits
 
 TransOFA SR OFS OFAE RFA OFEV OVF
 OFSP OCA SAL
@@ -4237,6 +4164,32 @@ systèmes
 BDTA
 UFAL
 Institut
+
+A
+
+–
+
+XX
+
+Remarques
+
+données relatives au
+versement des contributions pour les améliorations structurelles
+
+C
+
+C,D C
+C,D C
+C,D C
+C,D C
+
+données relatives à l’aide
+aux exploitations
+
+C
+
+C,D C
+
 DGD OC
 BIO
 
@@ -4251,9 +4204,11 @@ SAS
 
 919.117.71
 
-Description du contenu
+Agriculture
 
-30
+No
+
+Description du contenu
 
 XXII données de contrôle:
 – date de contrôle
@@ -4265,44 +4220,9 @@ XXII données de contrôle:
 – résultat du contrôle
 – conséquences du contrôle
 
-No
-
-Agriculture
+30
 
 Remarques
-
-L
-L
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-L
-
-D,L
-D,L
-D,L
-
-D,L
-D,L
-D,L
-D,L
-D,L D,L
-D,L D,L
-D,L D,L
-
-D,L D,L
-D,L D,L
-D,L D,L
-D,L D,L
 
 TransOFA SR OFS OFAE RFA OFEV OVF
 OFSP OCA SAL
@@ -4318,27 +4238,41 @@ BDTA
 UFAL
 Institut
 
-D,L
-D,L
-D,L
-
-D,L
-D,L
-D,L
-D,L
-
 DGD OC
 BIO
 
 OPI
+
+OC
 
 LAB
 OCAOP
 OCMA
 SAS
 
-D,L L
-D,L L
+L
+L
+L
+L
+
+L
+L
+L
+L
+
+D,L
+D,L
+D,L
+D,L
+
+D,L D,L
+D,L D,L
+D,L D,L
+D,L D,L
+
+D,L
+D,L
+D,L
 D,L
 
 D,L L
@@ -4346,102 +4280,70 @@ D,L L
 D,L
 D,L L
 
-OC
+L
+L
+L
+
+L
+L
+L
+
+D,L
+D,L
+D,L
+
+D,L D,L
+D,L D,L
+D,L D,L
+
+D,L
+D,L
+D,L
+
+D,L L
+D,L L
+D,L
 
 919.117.71
 
-31
+Données agricoles
 
-97
+Annexe 397
+(art.15)
 
-entrée de matières premières
-– lait
+Contenu et accès aux systèmes d’information (partie B)
+No
+
+Description du contenu
+
+I
+
+– n° REE
+– IDE
+– numéro d’identification
+–
+–
+–
+–
+
+II
 
 III
 
-SMSA
+97
 
-SMSA
+31
 
-Transmission
-à d’autres
-systèmes
+nom de l’entreprise
+adresse
+forme juridique
+relation bancaire ou postale
+et adresse de paiement
 
-C
+Remarques
 
-C
-
-C
-
-C
-C
-C
-C
-
-C
-C
-C
-C
-
-C
-C
-C
-C
-
-D
-D
-C
-
-C
-
-C
-
-C
-C
-C
-
-OFS
-
-C
-
-C
-C
-C
-C
-
-C
-C
-C
-
-OFAG SR
-HE
-USP
-
-C
-
-C
-C
-C
-
-C
-
-C
-C
-C
-
-C
-C
-C
-
-OFAE RFA
-
-Nouvelle teneur selon le ch. II de l'O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5885).
-
-quantité, produit
-désignation des produits
-selon la liste de produits
-SAL (page d’accueil
-de l’OFAG)
+identification de
+l’exploitation
 
 identification des personnes
 – nom et adresse de
@@ -4451,39 +4353,54 @@ la personne
 – fonction
 – relation bancaire ou postale
 et adresse de paiement
+entrée de matières premières
+– lait
 
-identification de
-l’exploitation
+quantité, produit
+désignation des produits
+selon la liste de produits
+SAL (page d’accueil
+de l’OFAG)
 
-Remarques
+Transmission
+à d’autres
+systèmes
 
-II
+OFAG SR
+HE
+USP
 
-nom de l’entreprise
-adresse
-forme juridique
-relation bancaire ou postale
-et adresse de paiement
+OFS
 
-– n° REE
-– IDE
-– numéro d’identification
+OFAE RFA
 
-I
+SMSA
 
-–
-–
-–
-–
+C
+C
+C
 
-Description du contenu
+C
+C
+C
 
-No
+D
+D
+C
 
-Contenu et accès aux systèmes d’information (partie B)
+C
+C
+C
 
-Données agricoles
+C
+C
+C
 
+C
+
+C
+C
+C
 C
 
 C
@@ -4493,18 +4410,60 @@ C
 C
 
 C
+
+C
+C
 C
 C
 
 C
 C
+C
+C
+SMSA
+
+C
+
 C
 
 OFEV OVF
 IVI
 OVC
 
+SAL
+
+DGD
+
+OC
+BIO
+
 C
+C
+C
+
+C
+C
+D
+
+C
+C
+C
+
+C
+C
+
+C
+C
+C
+
+C
+C
+C
+
+D
+D
+D
+D
 
 C
 C
@@ -4513,76 +4472,161 @@ C
 C
 
 C
+
+C
+
+D
+
+C
+
+C
+C
 C
 C
 
 C
 C
 C
+
+C
+C
+C
+
+C
+C
+C
+
+D
+D
+D
+D
+
+C
+C
+C
+
+C
+
+C
+
+C
+
+C
+
+D
+
+C
+
+Nouvelle teneur selon le ch. II de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5885).
 
 OFSP
 LC
 
 OCA
 
-D
-
-D
-D
-D
-D
-
-D
-
-D
-D
-D
-D
-
-C
-C
-D
-
-SAL
-
-C
-
-C
-C
-C
-
-C
-
-C
-C
-C
-
-C
-C
-C
-
-DGD
-
-C
-C
-
-OC
-BIO
-
-Annexe 397
-(art.15)
-
 919.117.71
 
-32
+Agriculture
 
-VI
-
-V
+No
 
 IV
 
-No
+Description du contenu
+
+Remarques
+
+Transmission
+à d’autres
+systèmes
+
+OFAG SR
+HE
+USP
+
+OFS
+
+OFAE RFA
+
+– produits laitiers
+
+désignation des produits
+selon la liste de produits
+SAL (page d’accueil
+de l’OFAG)
+
+SMSA
+
+C
+
+C
+
+C
+
+C
+
+C
+
+sortie de matières premières
+– lait
+
+quantité, produit
+désignation des produits
+selon la liste de produits
+SAL (page d’accueil
+de l’OFAG)
+désignation des produits
+selon la liste de produits
+SAL (page d’accueil
+de l’OFAG)
+
+C
+
+C
+
+C
+
+C
+
+SMSA
+
+C
+
+C
+
+C
+
+SMSA
+
+C
+
+C
+
+SMSA
+
+C
+
+C
+
+C
+
+C
+
+– produits laitiers
+
+V
+
+transformation du lait
+– intrants: lait et produits
+laitiers
+– extrants: produits laitiers
+fabriqués
+– montant des suppléments
+versés
+
+VI
+
+32
 
 ordonnance sur l’agriculture
 biologique
@@ -4590,27 +4634,6 @@ biologique
 l’entreprise
 – type d’activité et de produits
 
-– montant des suppléments
-versés
-
-– extrants: produits laitiers
-fabriqués
-
-transformation du lait
-– intrants: lait et produits
-laitiers
-
-– produits laitiers
-
-sortie de matières premières
-– lait
-
-– produits laitiers
-
-Description du contenu
-
-Agriculture
-
 quantité, produit
 désignation des produits
 selon la liste de produits
@@ -4620,174 +4643,101 @@ désignation des produits
 selon la liste de produits
 SAL (page d’accueil
 de l’OFAG)
-
-quantité, produit
-désignation des produits
-selon la liste de produits
-SAL (page d’accueil
-de l’OFAG)
-désignation des produits
-selon la liste de produits
-SAL (page d’accueil
-de l’OFAG)
-
-désignation des produits
-selon la liste de produits
-SAL (page d’accueil
-de l’OFAG)
-
-Remarques
-
-C
-
-SMSA
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
 
 OFEV OVF
 IVI
 OVC
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-OFAE RFA
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-OFS
-
-C
-
-C
-
-C
-
-C
-
-SMSA
-
-SMSA
-
-C
-
-C
-
-SMSA
-
-C
-
-OFAG SR
-HE
-USP
-
-Transmission
-à d’autres
-systèmes
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
 
 OFSP
 LC
 
 OCA
 
-D
-
-D
-
-D
-
-D
-
-D
-
-D
-
 SAL
-
-C
-
-C
-
-C
-
-C
-
-C
 
 DGD
 
-D
+C
 
 D
+
+C
+
+C
+
+C
+
+D
+
+C
+
+C
+
+C
+
+C
+
+D
+
+C
+
+C
+
+C
+
+C
+
+C
+
+D
+
+C
+
+C
+
+C
+
+C
+
+C
+
+D
+
+C
 
 OC
 BIO
 
+D
+
+C
+
+C
+
+C
+
+D
+
+C
+
+C
+
+C
+
+D
+
 919.117.71
 
-33
+Données agricoles
 
 No
+
+Description du contenu
 
 – ensemble des parcelles,
 date de la dernière utilisation de produits autorisés
 
-Description du contenu
-
-Données agricoles
+33
 
 Remarques
 
@@ -4795,16 +4745,15 @@ Transmission
 à d’autres
 systèmes
 
-C
-
 OFAG SR
 HE
 USP
+
+C
+
 OFS
 
 OFAE RFA
-
-C
 
 OFEV OVF
 IVI
@@ -4815,18 +4764,18 @@ C
 OFSP
 LC
 
+C
+
 OCA
 
 SAL
 
 DGD
 
-D
-
 OC
 BIO
 
-919.117.71
+D
 
 919.117.71
 
