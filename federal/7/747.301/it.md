@@ -4,8 +4,8 @@ sr: "747.301"
 eli: "https://fedlex.data.admin.ch/eli/cc/1956/1369_1458_1473"
 title: "Ordinanza del 20 novembre 1956 sulla navigazione marittima"
 lang: "it"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1369_1458_1473/20070901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1956-1369_1458_1473-20070901-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1369_1458_1473/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1956-1369_1458_1473-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sulla navigazione marittima1
 
 747.301
 
-del 20 novembre 1956 (Stato 1° settembre 2007)
+del 20 novembre 1956 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero
 visti gli articoli 5, 11, 12, 20, 21, 23, 24, 26, 30, 33, 47, 50, 62, 63, 84, 122 e 124
@@ -50,7 +50,7 @@ Nuovo testo giusta il n. I dell’O del 5 mag. 1993 (RU 1993 1710).
 5
 Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento
 delle disposizioni di diritto federale alle nuove denominazioni dei dipartimenti e uffici
-(non pubblicato). Di tale modificazione è tenuto conto in tutto il presente testo.
+(non pubblicato). Di tale mod. è tenuto conto in tutto il presente testo.
 
 1
 
@@ -503,16 +503,15 @@ mezzi di caricazione.
 
 cialmente predisposto a tale scopo. I certificati e il libro di controllo devono sempre
 essere conservati a bordo.
-39
 
+39
 40
 41
 42
 43
 
-Ora: Swisscom. Nuova denominazione giusta il n. 1 dell’all. della L del 21 giu. 1991 sulle
-telecomunicazioni RU 1992 581]. Di detta modificazione è tenuto conto in tutto
-il presente testo.
+Ora: Swisscom. Nuova denominazione giusta il n. 1 dell’all. alla L del 21 giu. 1991 sulle
+telecomunicazioni (RU 1992 581). Di detta mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
 (RU 1989 220).
 Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
@@ -602,23 +601,23 @@ copia autentica del contratto di locazione, da cui risulti il diritto di ottener
 del conduttore. Scaduto il contratto di locazione, il conduttore e il proprietario possono reciprocamente esigere l’uno dall’altro il consenso per la cancellazione della
 menzione. Tale diritto spetta al conduttore anche nel caso in cui il proprietario abbia
 rinunciato alla menzione.
-4 Le disposizioni degli articoli 70, 71 e 72 del regolamento del 22 febbraio 191051
-per il registro fondiario si applicano per analogia all’annotazione di un contratto di
-locazione giusta l’articolo 92 capoverso 452, e di un contratto di noleggio, secondo
-l’articolo 94 capoverso 3 della legge sulla navigazione marittima.53
+4 Le disposizioni degli articoli 81 e 82 dell’ordinanza del 23 settembre 201151 sul
+
+registro fondiario si applicano per analogia all’annotazione di un contratto di locazione giusta l’articolo 92 capoverso 4, e di un contratto di noleggio, secondo
+l’articolo 94 capoverso 3 della legge sulla navigazione marittima.52
 
 49
 50
 51
 52
-53
 
 All. II alla presente O.
 Nuovo testo del tit. giusta il n. I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967
 (RU 1966 1513).
 RS 211.432.1
-Ora: l’art. 92 cpv. 5.
-Introdotto dal n. I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
+Introdotto dal n. I del DCF del 4 nov. 1966 (RU 1966 1513). Nuovo testo giusta il
+n. 4 dell’all. all’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012
+(RU 2011 4659).
 
 11
 
@@ -634,8 +633,8 @@ Art. 16
 capitano deve indicare specialmente la loro data di nascita.
 2 Le persone di età inferiore ai 15 anni non possono essere impiegate a bordo di una
 
-nave svizzera.54
-3 ...55
+nave svizzera.53
+3 ...54
 
 II. Visite mediche
 1. Certificato di attitudine fisica
@@ -644,19 +643,19 @@ Art. 17
 
 certificato medico di essere idoneo al lavoro previsto ed essere esente da qualsiasi
 malattia che potrebbe esporre a pericolo le altre persone a bordo. Il certificato medico deve essere rilasciato da un medico riconosciuto nello Stato in cui è effettuata la
-visita medica e designato dall’armatore.56
+visita medica e designato dall’armatore.55
 2 Le modalità della visita medica devono essere conformi alle prescrizioni del modulo di certificato di attitudine fisica stabilito dall’Ufficio svizzero della navigazione
 marittima. L’Ufficio della navigazione marittima può accordare eccezionalmente
 deroghe a talune esigenze minime previste nel certificato di attitudine fisica, qualora
-non siano indispensabili per esercitare una funzione a bordo.57
+non siano indispensabili per esercitare una funzione a bordo.56
 3 La prima visita medica deve precedere il primo arruolamento a bordo di una nave
 
 svizzera.
 
+53
 54
 55
 56
-57
 
 12
 
@@ -677,8 +676,8 @@ Art. 18
 1 Ciascun componente dell’equipaggio deve sottoporsi almeno ogni due anni a una
 
 visita medica. I giovani d’età inferiore ai diciotto anni devono sottoporvisi ogni
-anno.58
-2 ...59
+anno.57
+2 ...58
 3 Deve inoltre essere effettuata una nuova visita medica adeguata alle circostanze,
 
 ogni qual volta un componente dell’equipaggio sia stato colpito da grave malattia o
@@ -706,11 +705,11 @@ zione marittima rilascia certificati svizzeri d’idoneità ai capitani e agli u
 coperta e di macchina, alla squadra delle imbarcazioni di salvataggio, come anche ai
 marinai incaricati della guardia di ponte a bordo di navi svizzere; l’Azienda delle
 PTT procede analogamente per il rilascio dei certificati d’idoneità ai radiotelegrafisti
-di bordo.60
+di bordo.59
 
+57
 58
 59
-60
 
 Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
 (RU 1989 220).
@@ -726,7 +725,7 @@ Navigazione marittima
 
 2 I certificati d’idoneità svizzeri possono essere rilasciati anche a cittadini stranieri
 
-occupati a bordo di navi svizzere, qualora sia provato che questi ultimi ne abbisognino per l’esercizio della loro attività a bordo.61
+occupati a bordo di navi svizzere, qualora sia provato che questi ultimi ne abbisognino per l’esercizio della loro attività a bordo.60
 3 Chi intende conseguire un certificato d’idoneità svizzero deve fornire la prova di
 
 avere raggiunta l’età minima prescritta, di avere superato l’esame richiesto e di aver
@@ -737,14 +736,14 @@ delle disposizioni vigenti negli Stati in cui avviene la formazione professional
 minori requisiti indispensabili.
 4 In casi motivati, l’Ufficio svizzero della navigazione marittima può, tenendo conto
 
-delle disposizioni delle convenzioni internazionali applicabili, rilasciare un certificato d’idoneità provvisorio, di validità limitata.62
+delle disposizioni delle convenzioni internazionali applicabili, rilasciare un certificato d’idoneità provvisorio, di validità limitata.61
 
 2. Età minima richiesta ed esame
 Art. 21
 1 L’età minima richiesta è di ventitré anni per il capitano e il primo ufficiale di mac-
 
 china, di ventun anni per il primo ufficiale di coperta e il secondo ufficiale di macchina e di venti anni per tutti gli altri ufficiali dei servizi di coperta e di macchina
-come anche per i radiotelegrafisti.63
+come anche per i radiotelegrafisti.62
 2 L’esame per la rispettiva qualifica deve essere superato presso una scuola nautica
 
 riconosciuta dall’Ufficio svizzero della navigazione marittima; valgono a tali effetti
@@ -754,10 +753,10 @@ l’esame deve invece aver luogo presso l’Azienda delle PTT.
 
 provare:
 
+60
 61
 62
 63
-64
 
 14
 
@@ -771,7 +770,7 @@ di essere raccomandati da un armatore circa la loro idoneità;
 
 c.
 
-di aver partecipato a un corso pratico ammesso di lotta antincendio.64
+di aver partecipato a un corso pratico ammesso di lotta antincendio.63
 
 Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
 (RU 1989 220).
@@ -810,7 +809,7 @@ ufficiale o di terzo ufficiale;
 –
 
 per il certificato d’idoneità di terzo ufficiale di coperta, due anni e mezzo di
-servizio nel personale di coperta, di cui uno con la qualifica di marinaio qualificato o un anno di servizio di coperta con la qualifica di aspirante ufficiale.65
+servizio nel personale di coperta, di cui uno con la qualifica di marinaio qualificato o un anno di servizio di coperta con la qualifica di aspirante ufficiale.64
 
 2 Agli ufficiali di macchina sono applicabili, per il servizio di officina e la durata
 
@@ -830,9 +829,9 @@ comprese le domeniche e gli altri giorni festivi legali, la durata normale del l
 per gli ufficiali, il personale di coperta, di macchina e del servizio radiotelegrafico,
 che siano di guardia, di otto ore giornaliere. Sono considerati giorni festivi legali in
 mare e nei porti Capodanno, il Venerdì Santo, il Lunedì di Pasqua, l’Ascensione, il
-Lunedì di Pentecoste, Natale e Santo Stefano.66
+Lunedì di Pentecoste, Natale e Santo Stefano.65
+64
 65
-66
 
 Nuovo testo giusta il n. I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967
 (RU 1966 1513).
@@ -859,11 +858,11 @@ lunedì al venerdì, e di cinque ore il sabato.
 4 Il servizio di picchetto in porto e alla rada, prestato in domenica, nei giorni festivi
 
 riconosciuti e di notte, deve essere compensato con altrettante ore di riposo o con il
-pagamento di un’indennità stabilita nel contratto di arruolamento.67
+pagamento di un’indennità stabilita nel contratto di arruolamento.66
 5 Il servizio di guardia in porto e alla rada, prestato in domenica o nei giorni festivi
 
 riconosciuti, deve essere rimunerato come lavoro supplementare; è parimente considerato lavoro supplementare il servizio di guardia, prestato di notte, che supera la
-durata normale del lavoro giusta il capoverso 3.68
+durata normale del lavoro giusta il capoverso 3.67
 
 b. Marittimi non di guardia
 Art. 24
@@ -882,11 +881,11 @@ al venerdì, e di cinque ore il sabato.
 4 Il servizio di picchetto o di guardia in porto e alla rada, prestato in domenica, nei
 
 giorni festivi riconosciuti e di notte, è disciplinato dalle disposizioni dell’articolo 23
-capoversi 4 e 5.69
+capoversi 4 e 5.68
 
+66
 67
 68
-69
 
 16
 
@@ -909,7 +908,7 @@ il lavoro necessario per i servizi e per il vitto dell’equipaggio e degli even
 2 Il lavoro compiuto di domenica dà ai marittimi adibiti ai servizi complementari di
 
 bordo il diritto almeno a due giorni di riposo mensili. Spetta loro inoltre un giorno di
-riposo per ogni giorno festivo riconosciuto in cui abbiano prestato lavoro.70
+riposo per ogni giorno festivo riconosciuto in cui abbiano prestato lavoro.69
 3 I giorni di riposo sono accordati nei porti, giusta le direttive del capitano. Qualora
 
 non possano essere goduti per mancanza di tempo o per altre gravi ragioni, ogni
@@ -930,7 +929,7 @@ della mancanza di spazio, il servizio può essere ripartito in due turni. Su tut
 nel grande cabotaggio come pure sulle navi con stazza lorda non superiore a
 4000 tonnellate, indipendentemente dalla zona di navigazione, il capitano può essere
 incorporato nel servizio di guardia. È considerato grande cabotaggio la navigazione
-tra i porti dell’Europa e quelli del Mediterraneo e del Mar Nero nonché la navigazione d’ugual genere nelle acque d’oltremare.71
+tra i porti dell’Europa e quelli del Mediterraneo e del Mar Nero nonché la navigazione d’ugual genere nelle acque d’oltremare.70
 3 Durante la navigazione, i marittimi non ripartiti nei turni di guardia e quelli adibiti
 
 ai servizi complementari di bordo prestano le loro ore di lavoro in un periodo di
@@ -938,8 +937,8 @@ tempo di tredici ore consecutive.
 4 Durante la navigazione marittima, i radiotelegrafisti prestano quotidianamente un
 
 servizio di otto ore, conformemente alle disposizioni del regolamento delle radiocomunicazioni allegato alla convenzione internazionale delle telecomunicazioni del
+69
 70
-71
 
 Nuovo testo giusta il n. I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967
 (RU 1966 1513).
@@ -952,10 +951,10 @@ Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 198
 
 Navigazione marittima
 
-6 novembre 198272. L’Ufficio svizzero della navigazione marittima, dopo aver sentito le cerchie interessate, può liberarli dal servizio di turno se la nave è equipaggiata
+6 novembre 198271. L’Ufficio svizzero della navigazione marittima, dopo aver sentito le cerchie interessate, può liberarli dal servizio di turno se la nave è equipaggiata
 con apparecchi radiotelegrafici automatici supplementari. Il capitano può adibirli a
 lavori di scritturazione o ad altre mansioni amministrative una volta terminati gli
-eventuali lavori di manutenzione o di riparazione degli impianti elettronici.73
+eventuali lavori di manutenzione o di riparazione degli impianti elettronici.72
 
 b. In porto e alla rada
 Art. 27
@@ -977,8 +976,8 @@ Art. 29
 In quanto non le disciplini la presente ordinanza, la ripartizione e la durata del lavoro
 sono stabilite dal capitano.
 
+71
 72
-73
 
 18
 
@@ -1051,12 +1050,12 @@ Navigazione marittima
 
 3 Per tutto l’equipaggio il contratto d’arruolamento può stabilire un’indennità com-
 
-plessiva fissa di lavoro supplementare.74 Il maggior lavoro, di cui all’articolo 75 capoverso 1 della legge sulla navigazione marittima, è escluso da questo ordinamento.75
+plessiva fissa di lavoro supplementare.73 Il maggior lavoro, di cui all’articolo 75 capoverso 1 della legge sulla navigazione marittima, è escluso da questo ordinamento.74
 4 La retribuzione ripartita giusta l’articolo 75 capoverso 1 della legge sulla naviga-
 
 zione marittima oppure quella determinante circa il calcolo dei compensi per atti
 d’assistenza o di salvataggio, secondo l’articolo 75 capoverso 2, è costituita dalla
-retribuzione di base, esclusa qualsiasi altra indennità.76
+retribuzione di base, esclusa qualsiasi altra indennità.75
 
 V. Vitto dell’equipaggio a bordo
 1. Installazioni e attrezzatura
@@ -1081,9 +1080,9 @@ la nave svizzera sia approvvigionata con derrate alimentari sane e sufficienteme
 fresche, come pure di acqua potabile fresca. Locali e installazioni appropriati devono
 consentire il loro immagazzinamento e la loro buona conservazione a bordo.
 
+73
 74
 75
-76
 
 20
 
@@ -1121,7 +1120,7 @@ tenere un controllo giornaliero del genere e della composizione dei pasti e dell
 
 del genere e della quantità degli alimenti somministrati all’equipaggio nel corso di
 un mese o di un viaggio. Il rapporto di controllo deve essere firmato dal capitano e
-dal componente dell’equipaggio che l’ha compilato.77
+dal componente dell’equipaggio che l’ha compilato.76
 3 Su richiesta dello stesso, i rapporti di controllo devono essere trasmessi per esame
 
 all’Ufficio svizzero della navigazione marittima.
@@ -1137,7 +1136,7 @@ Art. 36
 1 Qualora il viaggio si prolunghi più del previsto o intervengano avvenimenti stra-
 
 ordinari, il capitano è autorizzato ad adattare il vitto alle circostanze e, se del caso, a
-77
+76
 
 Nuovo testo giusta il n. I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967
 (RU 1966 1513).
@@ -1167,9 +1166,9 @@ facoltà di rivolgersi all’Ufficio svizzero della navigazione marittima.
 
 VII. Diritto alle vacanze dei componenti dell’equipaggio
 1. Misura
-Art. 3878
+Art. 3877
 Il diritto minimo a vacanze pagate è determinato giusta l’articolo 329a del Codice
-delle obbligazioni79.
+delle obbligazioni78.
 
 2. Attuazione
 Art. 39
@@ -1183,8 +1182,8 @@ dello Stato in cui egli fu arruolato o di cui è originario o in cui ha il suo d
 oppure in un porto dello Stato più vicino al suo Stato d’origine o di domicilio; deve
 essere scelto il porto più vantaggioso per il componente dell’equipaggio, salvo che
 questi non aderisca espressamente a un’altra soluzione.
+77
 78
-79
 
 22
 
@@ -1224,7 +1223,7 @@ fragio, non può essere computato nel periodo di disoccupazione effettivo, duran
 quale l’equipaggio ha diritto a un’indennità, giusta l’articolo 86 della legge sulla
 navigazione marittima. L’indennità di disoccupazione a causa di naufragio, di cui al
 suindicato articolo 86, corrisponde alla retribuzione di base aumentata dell’indennità
-di vitto.80
+di vitto.79
 
 VIII. Assicurazione contro le malattie e gl’infortuni
 1. Assicuratori
@@ -1235,7 +1234,7 @@ con una compagnia d’assicurazione autorizzata dal Dipartimento federale di giu
 e polizia a esercitare la propria attività in Svizzera. Qualora l’armatore di una nave
 svizzera abbia istituito per il proprio personale una speciale cassa-malati e detta
 
-80
+79
 
 Introdotto dal n. I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
 
@@ -1245,14 +1244,14 @@ Introdotto dal n. I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 196
 
 Navigazione marittima
 
-cassa sia stata riconosciuta conformemente alla legge federale del 18 marzo 199481
+cassa sia stata riconosciuta conformemente alla legge federale del 18 marzo 199480
 sull’assicurazione contro le malattie, essa è ammessa a praticare l’assicurazione
-malattie prevista dalla presente ordinanza.82
+malattie prevista dalla presente ordinanza.81
 2 Ogni armatore d’una nave svizzera deve trasmettere una copia del contratto d’assicurazione all’Ufficio svizzero della navigazione marittima. Prima di dare la sua
-approvazione, tale ufficio deve consultare l’Ufficio federale delle assicurazioni
-private83, se del caso, l’Ufficio federale della sanità pubblica84. Le compagnie
-d’assicurazione sono tenute a informare l’Ufficio svizzero della navigazione marittima, mediante lettera raccomandata, della dichiarazione di recesso del contratto o
-della scadenza del medesimo.
+approvazione, tale ufficio deve consultare l’Autorità federale di sorveglianza sui
+mercati finanziari82, se del caso, l’Ufficio federale della sanità pubblica83. Le compagnie d’assicurazione sono tenute a informare l’Ufficio svizzero della navigazione
+marittima, mediante lettera raccomandata, della dichiarazione di recesso del contratto
+o della scadenza del medesimo.
 
 2. Prestazioni minime; contratto-tipo
 Art. 42
@@ -1260,7 +1259,7 @@ Art. 42
 
 prestazioni minime e le norme particolari alle quali deve conformarsi il contratto
 d’assicurazione perché l’armatore adempia l’obbligo di assicurazione previsto dall’articolo 84 capoverso 3 della legge sulla navigazione marittima; il contratto-tipo è
-un allegato della presente ordinanza e ne è considerato parte integrante85.
+un allegato della presente ordinanza e ne è considerato parte integrante84.
 2 Le prestazioni eseguite dall’assicuratore devono essere imputate a quelle even-
 
 tualmente dovute dal contraente.
@@ -1272,21 +1271,22 @@ nell’adempimento dei suoi obblighi di servizio. Gli infortuni che accadono a b
 della nave, nel traffico con battello fra nave e nave e da nave a terraferma o ritorno,
 sono in ogni caso considerati infortuni professionali.
 
-4. ...86
+4. ...85
 
+80
 81
 82
 83
 84
 85
-86
 
 24
 
 RS 832.10
 Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
 (RU 1989 220).
-Nuovo testo giusta il DCF non pubblicato del 19 dic. 1997.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 All. III alla presente O.
@@ -1296,9 +1296,9 @@ Ordinanza
 
 747.301
 
-Capo V87 Limitazione della responsabilità
+Capo V86 Limitazione della responsabilità
 I. Responsabilità del vettore
-Art. 4488
+Art. 4487
 1 In applicazione dell’articolo 105 capoverso 3 della legge sulla navigazione marit-
 
 tima, la responsabilità del vettore è limitata a:
@@ -1318,26 +1318,26 @@ data fissata di comune accordo dalle parti.
 verso 1 lettera b, è limitata a un’unità di conto.
 
 II. ...
-Art. 44a89
+Art. 44a88
 
-Capo VI90. Disposizioni di procedura
+Capo VI89. Disposizioni di procedura
 Sezione I.
-Limitazione della responsabilità mediante la costituzione di un fondo91
+Limitazione della responsabilità mediante la costituzione di un fondo90
 I. Apertura della procedura
 1. Domanda e ordinanza del giudice
-Art. 4592
+Art. 4591
 1 L’armatore di una nave marittima o di una nave addetta alla navigazione interna, il
 
 quale, giusta l’articolo 49 capoverso 1 o 126 capoverso 2 della legge sulla navigazione marittima, intenda limitare la propria responsabilità mediante costituzione di
 uno o più fondi di limitazione, propone al giudice una domanda per l’apertura del
 procedimento, indicando l’importo dei fondi di limitazione, i creditori nei confronti
 dei quali egli vuole giovarsi del beneficio della limitazione, nonché la causa e l’ammontare dei loro crediti.
+86
 87
 88
 89
 90
 91
-92
 
 Introdotto dal n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
 Originariamente precedeva il cap. V.
@@ -1380,24 +1380,24 @@ alla sospensione del procedimento.
 3 Avvenuta la costituzione dei fondi di limitazione e anticipate le spese del proce-
 
 dimento, sono revocati d’ufficio i sequestri e i pignoramenti eseguiti per crediti a cui
-si riferisce il procedimento, in quanto non abbia ancora avuto luogo alcuna realizzazione.93
+si riferisce il procedimento, in quanto non abbia ancora avuto luogo alcuna realizzazione.92
 
 3. Il commissario
 Art. 47
 1 Il commissario dirama ai creditori le comunicazioni e le ingiunzioni necessarie,
 
-forma lo stato di graduazione e quello di ripartizione per ogni singolo fondo e distribuisce gli importi della responsabilità tra i creditori.94
+forma lo stato di graduazione e quello di ripartizione per ogni singolo fondo e distribuisce gli importi della responsabilità tra i creditori.93
 2 Contro i provvedimenti del commissario è ammesso reclamo all’autorità di vigi-
 
 lanza entro il termine di dieci giorni da quello in cui il reclamante ha avuto notizia
 del provvedimento: sono applicabili gli articoli 17 e seguenti della legge federale
-dell’11 aprile 188995 sulla esecuzione e sul fallimento.
+dell’11 aprile 188994 sulla esecuzione e sul fallimento.
 3 Le comunicazioni e le ingiunzioni dirette dal commissario ai creditori sono effet-
 
 tuate mediante lettera raccomandata. Qualora il domicilio di un creditore sia ignoto o
+92
 93
 94
-95
 
 26
 
@@ -1427,7 +1427,7 @@ a.
 il nome e il domicilio dell’armatore, come pure il nome, la nazionalità e il
 luogo d’immatricolazione della nave;
 
-b.96 l’ammontare e il modo di computo dei fondi di limitazione, come anche la
+b.95 l’ammontare e il modo di computo dei fondi di limitazione, come anche la
 data e la modalità della prestazione;
 c.
 
@@ -1437,14 +1437,10 @@ d.
 
 l’ammontare del credito di ciascun creditore, secondo la domanda dell’armatore;
 
-e.97 l’avvertenza che ciascun creditore può, nel termine di sessanta giorni dalla
+e.96 l’avvertenza che ciascun creditore può, nel termine di sessanta giorni dalla
 consegna alla posta della comunicazione o dalla pubblicazione della notificazione nel Foglio ufficiale svizzero di commercio, promuovere contro l’armatore un’azione volta a ottenere da quest’ultimo fondi di limitazione più
 elevati; in difetto che i fondi di limitazione costituiti dall’armatore si sono
 reputati accettati;
-
-96
-97
-
 f.
 
 l’invito ai creditori a pronunciarsi, entro lo stesso termine, sui loro crediti che
@@ -1458,10 +1454,19 @@ h.
 
 il nome e l’indirizzo del commissario.
 
+3 Su domanda dell’armatore, il commissario, in una pubblica grida, deve diffidare
+
+anche gli altri creditori, sconosciuti all’armatore o non designati da lui, ad insinuare i
+loro crediti, che devono essere soddisfatti con un fondo di limitazione, entro il termine previsto nel capoverso 2 lettera e, corredandoli dei mezzi di prova.97
+95
+96
+97
+
 Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
 (RU 1989 220).
 Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
 (RU 1989 220).
+Introdotto dal n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
 
 27
 
@@ -1469,12 +1474,7 @@ Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 198
 
 Navigazione marittima
 
-3 Su domanda dell’armatore, il commissario, in una pubblica grida, deve diffidare
-
-anche gli altri creditori, sconosciuti all’armatore o non designati da lui, ad insinuare i
-loro crediti, che devono essere soddisfatti con un fondo di limitazione, entro il termine previsto nel capoverso 2 lettera e, corredandoli dei mezzi di prova.98
-
-II. Determinazione dei fondi di limitazione99
+II. Determinazione dei fondi di limitazione98
 1. Determinazione da parte del giudice su domanda del creditore
 Art. 49
 1 Entro il termine di sessanta giorni dalla consegna alla posta della comunicazione
@@ -1483,22 +1483,27 @@ caso che non abbia avuto luogo una comunicazione personale, dalla pubblicazione
 della notificazione nel Foglio ufficiale svizzero di commercio, il creditore, il cui
 credito sia stato incluso nel procedimento, può chiedere al giudice di stabilire fondi
 di limitazione più elevati di quelli costituiti dall’armatore, in difetto di che i fondi di
-limitazione si reputano accettati.100
+limitazione si reputano accettati.99
 2 Qualora il creditore che ha promosso tale azione riesca vittorioso, gli compete l’im-
 
-porto eccedente del fondo di limitazione, fino a concorrenza del suo credito, comprese le sue spese processuali.101 L’eventuale eccedenza compete agli altri creditori.
+porto eccedente del fondo di limitazione, fino a concorrenza del suo credito, comprese le sue spese processuali.100 L’eventuale eccedenza compete agli altri creditori.
 Qualora l’azione sia stata promossa da più creditori congiuntamente, l’aumento
 conseguito è ripartito, salvo diversa pattuizione, proporzionalmente ai crediti insinuati.
 3 Determinando un fondo di limitazione più elevato, il giudice stabilisce contempo-
 
-raneamente la modalità e il termine della prestazione.102
+raneamente la modalità e il termine della prestazione.101
 
-2. Modalità della costituzione e computo dei fondi di limitazione103
+2. Modalità della costituzione e computo dei fondi di limitazione102
 Art. 50
 1 Chi intende costituire un fondo di limitazione deve, su ordine del giudice, deposi-
 
 tarne l’ammontare presso l’istituto cantonale di deposito in modo che frutti interesse.
 In luogo di un deposito in contanti, il giudice può ordinare una garanzia irrevocabile
+di una banca svizzera o di una società d’assicurazione a favore del tribunale. In tal
+caso, l’importo garantito della responsabilità è aumentato dell’interesse ottenibile in
+caso di deposito. Qualora ricorrano sufficienti motivi, il giudice può prorogare il
+termine di costituzione di un fondo di limitazione.103
+
 98
 99
 100
@@ -1508,7 +1513,7 @@ In luogo di un deposito in contanti, il giudice può ordinare una garanzia irrev
 
 28
 
-Introdotto dal n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
+Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
 (RU 1989 220).
 Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
 (RU 1989 220).
@@ -1525,22 +1530,18 @@ Ordinanza
 
 747.301
 
-di una banca svizzera o di una società d’assicurazione a favore del tribunale. In tal
-caso, l’importo garantito della responsabilità è aumentato dell’interesse ottenibile in
-caso di deposito. Qualora ricorrano sufficienti motivi, il giudice può prorogare il
-termine di costituzione di un fondo di limitazione.104
 2 Qualora un fondo di limitazione sia stabilito in franchi oro, in unità di conto spe-
 
 ciali o in valuta straniera, esso è convertito in franchi svizzeri al corso vigente il
-giorno della sua costituzione.105
+giorno della sua costituzione.104
 3 Qualora le norme del diritto straniero applicabile limitino la responsabilità del-
 
 l’armatore al valore della nave o dispongano la responsabilità della sola nave, agli
 effetti del procedimento in Svizzera deve essere determinato il valore della nave e
 depositato il suo ammontare.
 
-3. Diritto ai fondi di limitazione106
-Art. 51107
+3. Diritto ai fondi di limitazione105
+Art. 51106
 1 Un fondo di limitazione costituito dall’armatore non può essere pignorato né seque-
 
 strato in forza di crediti che non devono essere soddisfatti con mezzi provenienti da
@@ -1557,17 +1558,28 @@ Art. 52
 dichiarare al commissario, entro il termine di sessanta giorni previsto dall’articolo 49, se egli intende far valere un credito maggiore o ritirare tutto o in parte il
 credito denunciato dall’armatore.
 2 In difetto d’una dichiarazione scritta del creditore entro il termine predetto, il creditore è sottoposto al procedimento per l’importo indicato dall’armatore.
+3 I crediti insinuati dai creditori in virtù dell’articolo 48 capoverso 3 sono sottoposti
 
+alla stessa procedura di quelli denunciati dall’armatore, sempreché quest’ultimo non
+faccia opposizione nei trenta giorni dalla comunicazione del commissario.107
+4 Il creditore, il cui credito è sottoposto al procedimento, non è con ciò privato del
+
+diritto di far valere la responsabilità illimitata dell’armatore per colpa propria.108
 104
+105
+106
+107
+108
 
 Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
 (RU 1989 220).
-105 Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
+Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
 (RU 1989 220).
-106 Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
+Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
 (RU 1989 220).
-107 Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
-(RU 1989 220).
+Introdotto dal n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
+Originario cpv. 3. Nuovo testo giusta il n. I del DCF del 4 nov. 1966, in vigore dal
+1° gen. 1967 (RU 1966 1513).
 
 29
 
@@ -1575,20 +1587,12 @@ Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 198
 
 Navigazione marittima
 
-3 I crediti insinuati dai creditori in virtù dell’articolo 48 capoverso 3 sono sottoposti
-
-alla stessa procedura di quelli denunciati dall’armatore, sempreché quest’ultimo non
-faccia opposizione nei trenta giorni dalla comunicazione del commissario.108
-4 Il creditore, il cui credito è sottoposto al procedimento, non è con ciò privato del
-
-diritto di far valere la responsabilità illimitata dell’armatore per colpa propria.109
-
 2. Scadenza e computo dei crediti
 Art. 53
 1 I crediti che devono essere soddisfatti con i singoli fondi di limitazione divengono
 
 esigibili il giorno della costituzione dei fondi. In tale giorno cessano di decorrere gli
-interessi.110
+interessi.109
 2 I crediti in valuta straniera sono convertiti in franchi svizzeri al corso vigente il
 
 giorno dell’apertura del procedimento.
@@ -1599,18 +1603,28 @@ Art. 54
 
 crediti che devono essere soddisfatti con il fondo, conformemente alla procedura
 dell’articolo 52. La graduazione dei crediti avviene secondo le disposizioni delle
-convenzioni internazionali applicabili secondo l’articolo 49 della legge sulla navigazione marittima.111
+convenzioni internazionali applicabili secondo l’articolo 49 della legge sulla navigazione marittima.110
 2 Lo stato di graduazione è depositato per sessanta giorni presso il tribunale, dove
 
 può esserne presa visione. Il commissario rende noto l’avvenuto deposito pubblicando l’avviso nel Foglio ufficiale svizzero di commercio; egli comunica copia dello
 stato di graduazione a ciascun creditore, indicandogli la data del deposito.
 
-108
+4. Opposizioni
+Art. 55
+1 Il creditore che intende contestare il credito di un altro creditore o la sua parteci-
+
+pazione allo stato di graduazione, deve agire in giudizio contro tale creditore entro il
+termine di sessanta giorni dall’avvenuto deposito dello stato di graduazione.
+2 Qualora l’attore riesca vittorioso, l’ammontare della riduzione del dividendo spet-
+
+tante al convenuto su un fondo di limitazione serve al soddisfacimento dell’attore
+fino a concorrenza dell’intiero suo credito, comprese le sue spese processuali.111
+L’eventuale eccedenza compete agli altri creditori. Qualora l’azione sia stata pro-
+
 109
 
-Introdotto dal n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989 (RU 1989 220).
-Originario cpv. 3. Nuovo testo giusta il n. I del DCF del 4 nov. 1966, in vigore dal
-1° gen. 1967 (RU 1966 1513).
+Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
+(RU 1989 220).
 110 Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
 (RU 1989 220).
 111 Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
@@ -1622,21 +1636,11 @@ Ordinanza
 
 747.301
 
-4. Opposizioni
-Art. 55
-1 Il creditore che intende contestare il credito di un altro creditore o la sua parteci-
-
-pazione allo stato di graduazione, deve agire in giudizio contro tale creditore entro il
-termine di sessanta giorni dall’avvenuto deposito dello stato di graduazione.
-2 Qualora l’attore riesca vittorioso, l’ammontare della riduzione del dividendo spet-
-
-tante al convenuto su un fondo di limitazione serve al soddisfacimento dell’attore
-fino a concorrenza dell’intiero suo credito, comprese le sue spese processuali.112
-L’eventuale eccedenza compete agli altri creditori. Qualora l’azione sia stata promossa da più creditori congiuntamente, è applicabile, per analogia, l’articolo 49
-capoverso 2 periodo 2.113
+mossa da più creditori congiuntamente, è applicabile, per analogia, l’articolo 49
+capoverso 2 periodo 2.112
 3 Qualora il creditore pretenda che il credito impugnato non sia soggetto alla limi-
 
-tazione della responsabilità o non possa essere ammesso negli stessi fondi di limitazione, è consentito l’intervento in causa dell’armatore.114
+tazione della responsabilità o non possa essere ammesso negli stessi fondi di limitazione, è consentito l’intervento in causa dell’armatore.113
 4 La sentenza che decide dell’opposizione è vincolante nei confronti dell’armatore e
 
 di tutti i creditori partecipanti al procedimento.
@@ -1655,13 +1659,33 @@ avrebbe dovuto farlo valere nel corso del procedimento. Qualora l’armatore con
 zione della responsabilità solo in quanto la loro causa derivi da un avvenimento per il
 quale sia possibile un procedimento distinto.
 
-112
+6. Compensazione con crediti dell’armatore
+Art. 57114
+1 Le
 
+disposizioni delle convenzioni internazionali applicabili giusta l’articolo 49
+della legge sulla navigazione marittima si applicano alla compensazione dei crediti
+reciproci nati dallo stesso evento e all’estinzione d’altri crediti, mediante compensazione, innanzi l’apertura del procedimento.115
+
+2 Dopo l’apertura del procedimento di limitazione, un credito inclusovi può essere
+compensato con un credito dell’armatore, nato da un altro evento, soltanto fino a
+concorrenza del dividendo attribuitogli nei fondi di limitazione. Se il credito è stato
+compensato, il dividendo corrispondente spetta all’armatore.116
+112
+113
+114
+115
+116
+
+Nuovo testo giusta il n. I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967
+(RU 1966 1513).
 Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
 (RU 1989 220).
-113 Nuovo testo giusta il n. I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967
+Nuovo testo giusta il n. I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967
 (RU 1966 1513).
-114 Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
+Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
+(RU 1989 220).
+Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
 (RU 1989 220).
 
 31
@@ -1670,57 +1694,22 @@ Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 198
 
 Navigazione marittima
 
-6. Compensazione con crediti dell’armatore
-Art. 57115
-1 Le
-
-disposizioni delle convenzioni internazionali applicabili giusta l’articolo 49
-della legge sulla navigazione marittima si applicano alla compensazione dei crediti
-reciproci nati dallo stesso evento e all’estinzione d’altri crediti, mediante compensazione, innanzi l’apertura del procedimento.116
-
-2 Dopo l’apertura del procedimento di limitazione, un credito inclusovi può essere
-compensato con un credito dell’armatore, nato da un altro evento, soltanto fino a
-concorrenza del dividendo attribuitogli nei fondi di limitazione. Se il credito è stato
-compensato, il dividendo corrispondente spetta all’armatore.117
 3 Se il creditore, nei confronti del quale avviene la compensazione, si oppone alle
 
 pretese dell’armatore, il commissario deve depositare giudizialmente, perché venga
 assegnato all’avente diritto, il dividendo conteso.
 
-IV. Ripartizione dei fondi di limitazione118
+IV. Ripartizione dei fondi di limitazione117
 1. Stato di ripartizione
 Art. 58
 1 Formato il giudicato su un fondo di limitazione e sulla graduatoria dei crediti am-
 
-messi, il commissario forma lo stato di ripartizione per ogni fondo di limitazione.119
+messi, il commissario forma lo stato di ripartizione per ogni fondo di limitazione.118
 2 Lo stato di ripartizione deve essere depositato per trenta giorni presso il tribunale,
 
 dove può esserne presa visione. Il commissario informa ciascun creditore dell’avvenuto deposito e gli rimette un estratto concernente il suo dividendo.
 3 Un eventuale reclamo contro lo stato di ripartizione deve essere proposto entro il
 termine del suo deposito.
-
-115
-116
-117
-118
-119
-
-32
-
-Nuovo testo giusta il n. I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967
-(RU 1966 1513).
-Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
-(RU 1989 220).
-Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
-(RU 1989 220).
-Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
-(RU 1989 220).
-Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
-(RU 1989 220).
-
-Ordinanza
-
-747.301
 
 2. Pagamento ai creditori
 Art. 59
@@ -1732,33 +1721,63 @@ dividendi.
 porzionali ai loro dividendi.
 
 3. Estinzione dei crediti
-Art. 60120
+Art. 60119
 1 Il pagamento a ciascun creditore del dividendo che gli compete nei fondi di limitazione provoca l’estinzione del credito. Resta salva la responsabilità illimitata
 secondo le disposizioni delle convenzioni internazionali applicabili giusta l’articolo 49 della legge sulla navigazione marittima.
+
+117
+
+Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
+(RU 1989 220).
+118 Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
+(RU 1989 220).
+119 Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
+(RU 1989 220).
+
+32
+
+Ordinanza
+
+747.301
+
 2 L’armatore può invocare la limitazione legale della responsabilità per un credito
 
 anche fuori di questo procedimento, tenendo però conto che egli non fruirà dei vantaggi particolari offerti dalla costituzione dei fondi di limitazione.
 
 V. Chiusura o sospensione del procedimento
-Art. 61121
+Art. 61120
 1 Avvenuta la ripartizione dei fondi di limitazione, il commissario presenta al giudice
 
-una relazione conclusiva.122 Questi, accertato che il procedimento è stato attuato in
+una relazione conclusiva.121 Questi, accertato che il procedimento è stato attuato in
 ogni sua parte, ne dichiara la chiusura.
 2 Qualora l’armatore non costituisca, nel termine assegnatogli, i fondi di limitazione
 
 da lui proposti o determinati dal giudice e non provveda all’anticipazione delle spese,
-il giudice sospende il procedimento. Il commissario notifica la sospensione ai creditori già informati del procedimento. Se un fondo di limitazione era già stato parzialmente costituito, quanto rimane, dedotte le spese sopportate, è restituito all’armatore.123
+il giudice sospende il procedimento. Il commissario notifica la sospensione ai creditori già informati del procedimento. Se un fondo di limitazione era già stato parzialmente costituito, quanto rimane, dedotte le spese sopportate, è restituito all’armatore.122
+
+VI. Procedimenti simultanei all’estero
+Art. 62123
+Qualora l’armatore venga contemporaneamente escusso all’estero per crediti inclusi
+in un procedimento aperto in Svizzera, il giudice, a richiesta dell’armatore, deve
+prendere le misure e le disposizioni necessarie per attuare la limitazione della sua
+responsabilità e per soddisfare uniformemente i creditori. Il giudice può, in particolare, ridurre un fondo di limitazione o attribuire all’armatore il dividendo spettante a
+un creditore, in quanto questi venga soddisfatto all’estero.124
 
 120
+121
+122
+123
+124
 
+Nuovo testo giusta il n. I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967
+(RU 1966 1513).
 Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
 (RU 1989 220).
-121 Nuovo testo giusta il n. I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967
-(RU 1966 1513).
-122 Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
+Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
 (RU 1989 220).
-123 Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
+Nuovo testo giusta il n. I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967
+(RU 1966 1513).
+Nuovo testo del per. 2 giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
 (RU 1989 220).
 
 33
@@ -1767,23 +1786,15 @@ Nuovo testo giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 198
 
 Navigazione marittima
 
-VI. Procedimenti simultanei all’estero
-Art. 62124
-Qualora l’armatore venga contemporaneamente escusso all’estero per crediti inclusi
-in un procedimento aperto in Svizzera, il giudice, a richiesta dell’armatore, deve
-prendere le misure e le disposizioni necessarie per attuare la limitazione della sua
-responsabilità e per soddisfare uniformemente i creditori. Il giudice può, in particolare, ridurre un fondo di limitazione o attribuire all’armatore il dividendo spettante a
-un creditore, in quanto questi venga soddisfatto all’estero.125
-
 Sezione II.
 Omologazione giudiziale del regolamento d’avaria comune
-I.126 Diritto applicabile
+I.125 Diritto applicabile
 Art. 63
 In caso di avaria comune sono applicabili le regole di York e di Anversa nel tenore
-dell’allegato IV127 della presente ordinanza.
+dell’allegato IV126 della presente ordinanza.
 
-II. Attuazione del regolamento d’avaria128
-Art. 63a129
+II. Attuazione del regolamento d’avaria127
+Art. 63a128
 1 In caso d’avaria comune di una nave marittima o di una nave adibita alla naviga-
 
 zione interna, il regolamento d’avaria è attuato da un perito (liquidatore d’avaria).
@@ -1794,20 +1805,21 @@ dello Stato in cui deve essere attuato il regolamento, è dato, a chiunque vi ab
 giorni da quello in cui ha avuto notizia della persona del liquidatore, se la legge del
 luogo ove deve essere attuato il regolamento d’avaria non gli consente altro rimedio
 giuridico.
+3 In mancanza di opposizione promossa in Svizzera o all’estero entro tale termine, la
 
-124
+designazione del liquidatore si considera accettata. Qualora reputi fondata l’opposizione, il giudice designa un altro liquidatore.
+4 Qualora la designazione del liquidatore o l’attuazione del regolamento in Svizzera
+
+siano indebitamente ritardate, chiunque abbia interesse può chiedere al giudice la
+designazione d’un liquidatore o la revoca del liquidatore in ritardo.
+
 125
 126
 127
 128
-129
 
 34
 
-Nuovo testo giusta il n. I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967
-(RU 1966 1513).
-Nuovo testo del per. 2 giusta il n. I dell’O del 22 dic. 1988, in vigore dal 1° feb. 1989
-(RU 1989 220).
 Introdotto dal n. I dell’O del 5 mag. 1993 (RU 1993 1710).
 RU 1993 2284
 Nuovo testo giusta il n. I dell’O del 5 mag. 1993 (RU 1993 1710).
@@ -1817,15 +1829,7 @@ Ordinanza
 
 747.301
 
-3 In mancanza di opposizione promossa in Svizzera o all’estero entro tale termine, la
-
-designazione del liquidatore si considera accettata. Qualora reputi fondata l’opposizione, il giudice designa un altro liquidatore.
-4 Qualora la designazione del liquidatore o l’attuazione del regolamento in Svizzera
-
-siano indebitamente ritardate, chiunque abbia interesse può chiedere al giudice la
-designazione d’un liquidatore o la revoca del liquidatore in ritardo.
-
-III. Omologazione del regolamento d’avaria comune130
+III. Omologazione del regolamento d’avaria comune129
 1. Domanda degli interessati
 Art. 64
 1 Ciascun interessato all’avaria comune ha il diritto di chiedere l’omologazione giu-
@@ -1843,7 +1847,7 @@ sarà presunto il suo consenso sul regolamento d’avaria.
 4 Alle autorità svizzere spetta la competenza di omologare il regolamento d’avaria, se
 
 quest’ultimo è stato compilato in Svizzera oppure se l’interessato al regolamento
-d’avaria, tanto come richiedente quanto come convenuto, ha il domicilio in Svizzera.131
+d’avaria, tanto come richiedente quanto come convenuto, ha il domicilio in Svizzera.130
 
 2. Componimento amichevole delle opposizioni
 Art. 65
@@ -1855,9 +1859,12 @@ nei confronti degli interessati al procedimento.
 nunciarsi su di essa. Qualora essi riconoscano fondata l’opposizione o si accordino in
 altra guisa con l’opponente, il regolamento d’avaria deve essere rettificato in conformità e omologato dal giudice. Qualora l’opposizione non possa essere definita, il
 regolamento deve essere omologato nella misura in cui non è toccato dall’opposizione.
+3 Qualora l’opposizione concerna diritti di un interessato assente, si reputa che questi
 
+non la riconosca.
+
+129
 130
-131
 
 Nuovo testo giusta il n. I dell’O del 5 mag. 1993 (RU 1993 1710).
 Introdotto dal n. I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 1966 1513).
@@ -1867,10 +1874,6 @@ Introdotto dal n. I del DCF del 4 nov. 1966, in vigore dal 1° gen. 1967 (RU 196
 747.301
 
 Navigazione marittima
-
-3 Qualora l’opposizione concerna diritti di un interessato assente, si reputa che questi
-
-non la riconosca.
 
 3. Risoluzione giudiziale delle opposizioni
 Art. 66
@@ -1930,14 +1933,14 @@ Art. 70
 1 In quanto la legge sulla navigazione marittima e la presente ordinanza non preve-
 
 dano disposizioni particolari di procedura, si applicano le disposizioni della legge
-federale dell’11 aprile 1889132 sulla esecuzione e sul fallimento, e quelle contenute
+federale dell’11 aprile 1889131 sulla esecuzione e sul fallimento, e quelle contenute
 nelle ordinanze e nelle istruzioni che la integrano.
 2 Il termine «armatore», usato per il procedimento di limitazione della responsabilità
 
 mediante la costituzione di fondi di limitazione, è applicabile per analogia a qualsiasi
 persona che, conformemente agli articoli 49 e 126 capoverso 2 della legge sulla
 navigazione marittima e alle convenzioni internazionali ivi menzionate, può invocare
-la limitazione della responsabilità.133
+la limitazione della responsabilità.132
 
 II. Autorità giudiziarie competenti
 Art. 71
@@ -1947,15 +1950,15 @@ le decisioni e le ordinanze attribuite al giudice dalla presente ordinanza. Esso
 le norme di procedura necessarie e la tariffa delle tasse.
 2 Le violazioni, nel corso di una procedura esecutiva, degli articoli 46 e 51 devono
 essere fatte valere mediante reclamo ai sensi dell’articolo 17 e seguenti della legge
-federale dell’11 aprile 1889134 sulla esecuzione e sul fallimento.
+federale dell’11 aprile 1889133 sulla esecuzione e sul fallimento.
 
+131
 132
-133
 
 RS 281.1
 Nuovo testo giusta il n. I dell’O del 3 set. 1997, in vigore dal 1° nov. 1997
 (RU 1997 2186).
-134 RS 281.1
+133 RS 281.1
 
 37
 
@@ -1976,13 +1979,13 @@ abbia chiesto la designazione di un arbitro unico. Decorre da tale momento un nu
 termine di trenta giorni, entro il quale la domanda deve essere presentata al tribunale
 arbitrale in difetto di che, si reputa scaduto il termine per agire.
 
-Capo VII135. Disposizioni finali
+Capo VII134. Disposizioni finali
 Entrata in vigore
 Art. 73
 La presente ordinanza entra in vigore, insieme con la legge federale del 23 settembre
 1953 sulla navigazione marittima sotto bandiera svizzera, il 1° gennaio 1957.
 
-135
+134
 
 38
 
@@ -1992,11 +1995,11 @@ Ordinanza
 
 747.301
 Allegato I
-(Art. 9 cpv. 1 O)
+(art. 9 cpv. 1)
 
-Regole per prevenire gli abbordi in mare136
+Regole per prevenire gli abbordi in mare135
 
-136
+135
 
 RS 0.747.363.321
 
@@ -2007,8 +2010,8 @@ RS 0.747.363.321
 Navigazione marittima
 
 Allegato II
-(Art. 13 O)
-Traduzione dai testi originali francese e inglese137
+(art. 13)
+Traduzione dai testi originali francese e inglese136
 
 Alloggi dell’equipaggio a bordo
 (Art. 6 a 17 della Conv. n. 92 concernente gli alloggi dell’equipaggio a bordo, riveduta
@@ -2039,7 +2042,7 @@ essere opportunamente isolate e rivestite.
 possa mantenersi facilmente pulita. Sono vietati i rivestimenti sagomati o altri modi
 di costruzione che possano offrire ricetto ai parassiti.
 
-137
+136
 
 40
 
@@ -2489,16 +2492,16 @@ menzione per iscritto.
 Navigazione marittima
 
 Allegato III
-(Art. 42 O)
+(art. 42)
 
 Contratto tipo per l’assicurazione degli equipaggi delle
-navi marittime138
+navi marittime137
 Approvato dal Consiglio federale il 23 novembre 1965
 
 A. Campo d’applicazione
 I. Cerchie delle persone assicurate
 Art. 1
-1 Conformemente all’articolo 84 della legge federale del 23 settembre 1953139 sulla
+1 Conformemente all’articolo 84 della legge federale del 23 settembre 1953138 sulla
 navigazione marittima sotto bandiera svizzera e all’articolo 42 dell’ordinanza del
 20 novembre 1956, l’intero equipaggio della nave è assicurato contro le malattie e gli
 infortuni professionali.
@@ -2517,8 +2520,8 @@ Art. 3
 
 1 Sono considerati infortuni professionali:
 
+137
 138
-139
 
 50
 
@@ -2622,41 +2625,41 @@ I. Assicurazione contro gli infortuni
 Art. 6
 1 L’importo delle prestazioni assicurative è determinato esclusivamente dalle dispo-
 
-sizioni della legge federale del 13 giugno 1911140 sull’assicurazione contro le malattie e gli infortuni (detta qui di seguito «LAMI»), riservato il capoverso 2 seguente.
+sizioni della legge federale del 13 giugno 1911139 sull’assicurazione contro le malattie e gli infortuni (detta qui di seguito «LAMI»), riservato il capoverso 2 seguente.
 Per i casi che non sono chiaramente regolati dalla legge, è determinante la prassi
 dell’Istituto nazionale.
 2 In deroga:
 
-140
+139
 
+140
 141
 142
 143
-144
 
 52
 
 a.
 
-all’articolo 74 della LAMI141, l’indennità di malattia è pari al 100 per cento
+all’articolo 74 della LAMI140, l’indennità di malattia è pari al 100 per cento
 della mercede presa in considerazione conformemente alla lettera d;
 
 b.
 
-all’articolo 77 della LAMI142, la rendita d’invalidità è pari, nel caso di totale
+all’articolo 77 della LAMI141, la rendita d’invalidità è pari, nel caso di totale
 incapacità al lavoro, al 100 per cento del salario preso in considerazione conformemente alla lettera d. Nel caso d’incapacità parziale al lavoro, la rendita
 è diminuita in proporzione;
 
 c.
 
-agli articoli 84 a 87 della LAMI143, la rendita della vedova o del vedovo
+agli articoli 84 a 87 della LAMI142, la rendita della vedova o del vedovo
 ammonta al 40 per cento, la rendita d’orfano semplice al 20 per cento, la
 rendita d’orfano doppio al 35 per cento e le rendite degli ascendenti e dei fratelli e sorelle insieme al 25 per cento del salario preso in considerazione conformemente alla lettera d. Le rendite ai superstiti non possono, in totale,
 superare il 90 per cento di tale salario;
 
 d.
 
-agli articoli 74 capoverso 2, e 78 della LAMI144, si considera salario solo la
+agli articoli 74 capoverso 2, e 78 della LAMI143, si considera salario solo la
 mercede di base, cui vanno aggiunti gli importi da dichiarare all’assi-
 
 [CS 8 273; CS 2 193 in fine n.. II art. 6 n.. 2 disp. fin. e trans. tit. X; RU 1959 876,
@@ -2681,7 +2684,7 @@ curazione vecchiaia e superstiti (detta qui di seguito «AVS») per il mantenime
 annuale valido per l’assicurazione contro gli infortuni obbligatoria.
 
 II. Assicurazione contro le malattie
-Art. 7145
+Art. 7144
 Le prestazioni sono le seguenti:
 In caso di morte:
 
@@ -2725,7 +2728,7 @@ nell’articolo 7, e per la durata di un anno dall’inizio della malattia. Ques
 valgono pure per le spese derivanti dalla sostituzione artificiale di un arto (spese di
 protesi).
 
-145
+144
 
 Nuovo testo giusta il n. I dell’O dell 10 dic. 1973 (RU 1974 73).
 
@@ -2795,7 +2798,7 @@ contraente, la quale si obbliga a inoltrarle immediatamente alla compagnia.
 D. Disposizioni finali
 Art. 13
 Qualora la compagnia receda dal contratto, fondandosi sull’articolo 42 della legge
-federale del 2 aprile 1908146 sul contratto d’assicurazione, la sua garanzia cessa
+federale del 2 aprile 1908145 sul contratto d’assicurazione, la sua garanzia cessa
 14 giorni dopo la notifica alla contraente. Se la nave si trova ancora in mare, il contratto resta in ogni modo in vigore sino alla fine del viaggio iniziato, cioè sino
 all’arrivo nel porto di destinazione o in un porto di rifugio, nel qual caso il porto di
 rifugio è considerato come porto di destinazione.
@@ -2809,11 +2812,11 @@ sede principale in Svizzera, la compagnia riconosce la competenza dei tribunali 
 domicilio svizzero dell’assicurato o degli aventi diritto, come pure del domicilio
 svizzero della contraente.
 Art. 16
-Valgono inoltre le disposizioni della legge federale del 2 aprile 1908147 sul contratto
+Valgono inoltre le disposizioni della legge federale del 2 aprile 1908146 sul contratto
 d’assicurazione.
 
+145
 146
-147
 
 RS 221.229.1
 RS 221.229.1
@@ -2824,7 +2827,7 @@ RS 221.229.1
 
 Navigazione marittima
 
-Allegato IV148
+Allegato IV147
 (art. 63)
 
 Regole di York e di Anversa del 1974 concernenti l’avaria
@@ -2855,7 +2858,7 @@ azioni e le difese che possono concernere parte in colpa.
 Regola E
 L’onere della prova che la perdita o la spesa reclamata sono da ammettere in avaria
 comune, incombe alla parte che reclama la contribuzione.
-148
+147
 
 56
 
@@ -2911,7 +2914,7 @@ Quando una nave viene deliberatamente fatta arenare per la comune salvezza, indi
 
 747.301
 
-Regola VI149
+Regola VI148
 a)
 
 Navigazione marittima
@@ -2959,7 +2962,7 @@ la quantità di combustibile che, secondo valutazione, si sarebbe consumata, cal
 in base al prezzo corrente nell’ultimo porto di partenza della nave e alla data della
 sua partenza, è accreditata in avaria comune.
 
-149
+148
 
 58
 
@@ -2994,8 +2997,7 @@ Le spese di manutenzione del carico a bordo o per lo sbarco del carico, del
 combustibile o delle provviste, sia in un porto, sia in un luogo di caricazione,
 di scalo o di rilascio, sono considerate avaria comune se la manutenzione o la
 scaricazione siano state necessarie per la comune salvezza o per rendere possibile la riparazione dei danni causati alla nave dal sacrificio o dal sinistro in
-quanto le riparazioni siano state necessarie per la sicura prosecuzione del
-viaggio, salvo se le avarie alla nave siano accertate in un porto o luogo di
+quanto le riparazioni siano state necessarie per la sicura prosecuzione del viaggio, salvo se le avarie alla nave siano accertate in un porto o luogo di
 caricazione o di scalo senza che siano prodotti, in corso di viaggio, nessun
 accidente o altra circostanza straordinaria in rapporto con dette avarie.
 Le spese di manutenzione a bordo o di scarico, il combustibile o le provviste
