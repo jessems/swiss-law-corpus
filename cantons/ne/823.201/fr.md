@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "823.201"
 title: "Règlement concernant les mesures d'intégration professionnelle"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/56011/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/56013/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10551"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ décembre
 Règlement
 concernant les mesures d'intégration professionnelle
 (RMIP)
+
+Etat au
+er
+1 janvier 2012
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'emploi et l'assurance-chômage (LEmpl), du 25 mai 20041);
@@ -63,8 +67,9 @@ semestres de motivation pour les jeunes demandeurs d’emploi (art. 31 à
 3. subventionnement en faveur des participants aux cours de reclassement
 et de perfectionnement professionnels et prestations en faveur des
 organisateurs (art. 34 à 37);
+o
 
-FO 2006 No 98
+FO 2006 N 96
 1)
 RSN 813.10
 2)
@@ -74,7 +79,7 @@ RSN 831.0
 
 823.201
 4. allocations de formation cantonale (AFOC) (art. 38 et 39);
-5. aide en cas d'insolvabilité de l'employeur (art. 40 à 45);
+5. abrogé3)
 6. allocations d'intégration professionnelle (AIP) (art. 46 à 48);
 7. allocations d'encadrement en entreprise (AEE) (art. 49);
 8. encouragement à l'engagement de demandeurs d'emploi âgés (art. 50 à
@@ -97,13 +102,12 @@ comme demandeur d’emploi auprès d’un office régional de placement du
 canton ou être menacé de chômage imminent et
 b) être apte au placement conformément à l’article 15 de la loi fédérale sur
 l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité (LACI),
-du 25 juin 19823), et
+du 25 juin 19824), et
 c) remplir les conditions particulières propres à la mesure sollicitée.
 2
 
 Les conditions prévues à l’alinéa 1, lettres a et b, ne s’appliquent pas aux
 mesures à caractère préventif (art. 56 et 57).
-
 Bénéficiaires des
 rentes AVS ou AI
 
@@ -127,19 +131,24 @@ créances de salaire, correspondant à la période concernée par l’octroi d�
 mesure au sens du présent règlement, doivent être cédées à l’autorité
 compétente au sens des articles 14 à 19 à concurrence du montant qui a été
 versé au bénéficiaire dans le cadre des mesures d’intégration professionnelle.
+
+3)
+4)
+
+2
+
+er
+
+Teneur selon A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
+RS 837.0
+
+823.201
 Recherches
 d'emploi
 
 Art. 8 1Le bénéficiaire des mesures prévues par l’article 4, chiffres 1 et 2, doit
 communiquer à la fin de chaque mois la preuve écrite de recherches d'emploi
 de qualité à l'office régional de placement compétent.
-3)
-
-2
-
-RS 837.0
-
-823.201
 2
 
 S'il trouve un emploi, il pourra mettre fin à son engagement sans délai.
@@ -176,8 +185,8 @@ sur demande, en tout ou partie.
 
 La direction juridique du service de l'emploi statuera sur chaque demande de
 remise, en appliquant par analogie les dispositions y relatives de la loi sur la
-partie générale du droit des assurances sociales (LPGA)4) et de l’ordonnance
-sur la partie générale du droit des assurances sociales (OPGA)5).
+partie générale du droit des assurances sociales (LPGA)5) et de l’ordonnance
+sur la partie générale du droit des assurances sociales (OPGA)6).
 4
 
 En cas de négligence grave ou lorsque le bénéficiaire a volontairement donné
@@ -205,6 +214,16 @@ Les autorités compétentes peuvent solliciter du requérant tous les
 renseignements et documents nécessaires à l’examen de la demande d’octroi
 d’une mesure, notamment des services des administrations cantonale ou
 communales, ainsi que des personnes vivant en ménage commun.
+
+5)
+6)
+
+RS 830.1
+RS 830.11
+
+3
+
+823.201
 Collaboration des
 communes, des
 services de
@@ -221,15 +240,6 @@ législations fédérale et cantonale.
 
 Dans les limites de leurs possibilités, les communes sont tenues de mettre sur
 pied des programmes d'emplois temporaires pour les chômeurs ou les
-4)
-5)
-
-RS 830.1
-RS 830.11
-
-3
-
-823.201
 personnes ayant épuisé leur droit aux prestations fédérales de chômage
 résidant sur leur territoire (art. 7 LEmpl).
 3
@@ -287,13 +297,13 @@ limites de coûts et les frais à prendre en considération (art. 34 à 37).
 
 Elle est compétente pour examiner les demandes relatives:
 
+4
+
+823.201
 a) aux semestres de motivation (art. 33);
 b) aux prestations en faveur des participants à des cours (art. 34 à 37);
 c) à un subventionnement de formation (art. 33);
 d) aux allocations de formation cantonales (art. 38 et 39);
-4
-
-823.201
 e) aux mesures de perfectionnement pour les travailleurs actifs faiblement
 qualifiés (art. 53 à 55).
 3. Direction
@@ -331,15 +341,7 @@ Art. 18 L’office des emplois temporaires est compétent pour examiner les
 demandes relatives:
 a) à un emploi temporaire (art. 23 à 30);
 b) à un premier emploi (art. 31 et 32).
-
-Caisse cantonale
-neuchâteloise
-d'assurancechômage
-
-Art. 19 La Caisse cantonale neuchâteloise d'assurance-chômage (ci-après:
-CCNAC) décide de l'octroi d’une aide en cas d'insolvabilité de l'employeur (art.
-40 à 45) et peut être chargée de la mise en oeuvre des mesures sur le plan
-administratif.
+Art. 197)
 
 Département
 
@@ -359,14 +361,20 @@ autorités qui assument de tels frais.
 Commission MIP
 
 Art. 21 Le Conseil d'Etat désigne une commission MIP chargée:
-a) d’émettre des préavis à l’attention du service de l'emploi, conformément aux
-articles 25, alinéa 2, et 26, alinéa 2;
-b) d’émettre des préavis à l’attention du service de l'emploi pour l’octroi d’une
-seconde mesure à un demandeur d’emploi âgé de moins de 30 ans en cas
+
+7)
+
+er
+
+Abrogé par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
 
 5
 
 823.201
+a) d’émettre des préavis à l’attention du service de l'emploi, conformément aux
+articles 25, alinéa 2, et 26, alinéa 2;
+b) d’émettre des préavis à l’attention du service de l'emploi pour l’octroi d’une
+seconde mesure à un demandeur d’emploi âgé de moins de 30 ans en cas
 de résiliation antérieure d’une même mesure prévue au chapitre 3 en raison
 de son comportement.
 Conseil d'Etat
@@ -425,13 +433,13 @@ personnes:
 a) de nationalité suisse ou titulaires d’une autorisation d’établissement (permis
 C) ou d’une autorisation de séjour (permis B) et
 b) domiciliées dans le canton depuis au moins 6 mois et
-c) âgées de 18 ans révolus et
-d) qui remplissent les conditions financières (revenus et fortune) arrêtées par
-le Conseil d'Etat et
 
 6
 
 823.201
+c) âgées de 18 ans révolus et
+d) qui remplissent les conditions financières (revenus et fortune) arrêtées par
+le Conseil d'Etat et
 e) qui n’ont pas bénéficié de la même mesure ou d’une mesure comparable
 d’un autre canton, au cours des trois dernières années et
 f) qui peuvent justifier de recherches d’emploi en qualité et en nombre
@@ -484,15 +492,16 @@ Avant de prononcer un refus dans les cas prévus à l’alinéa 3, la direction
 juridique du service de l'emploi émet un avis de droit afin de déterminer si le
 requérant aurait été sanctionné par une suspension de plus de 30 jours au
 sens de la LACI.
+
+7
+
+823.201
 Dérogations
 
 Art. 26 1Le service de l’emploi peut, dans des situations particulières, déroger
 aux conditions de l’article 24, lorsque le requérant:
 a) est majeur et a, en principe, démontré au cours d’un engagement régulier
 de trois mois au minimum au sein d’un programme d’insertion prévu par la
-7
-
-823.201
 loi sur l’action sociale, sa volonté et sa capacité à s’insérer dans le marché
 de l’emploi ou
 b) est âgé de 50 ans et plus et a déjà bénéficié de la même mesure ou d’une
@@ -551,18 +560,17 @@ efforts déployés depuis le début de la mesure.
 
 Suivi
 
+8
+
 Art. 29 Le bénéficiaire continue à être suivi par l'office régional de placement,
 dont il dépend.
 
+823.201
 Objectifs
 
 Art. 30 1Lors de la conclusion de l'engagement pour une durée prolongée,
 des objectifs sont fixés entre le bénéficiaire et l'office régional de placement,
 dont il dépend.
-
-8
-
-823.201
 2
 
 Une évaluation régulière du déroulement de la mesure est effectuée en
@@ -577,19 +585,15 @@ situation du bénéficiaire.
 Section 2: Subventionnement de premiers emplois, de stages en
 entreprise et de semestres de motivation à l’attention des jeunes
 demandeurs d’emploi
-Nature et durée de Art. 31
+Nature et durée de Art. 31 1Le demandeur d'emploi qui après achèvement de sa formation
 la mesure
-
-1
-
-Le demandeur d'emploi qui après achèvement de sa formation
 (apprentissage dual, études à plein temps) ne parvient pas à trouver un emploi
+
 peut être engagé temporairement au titre d'un premier emploi dans une
 administration fédérale, cantonale ou communale, dans une institution d'intérêt
 public fédérale, cantonale ou communale, dans une entreprise d'économie
 mixte ou de droit public fédéral, dans des institutions sans but lucratif ou, dans
 le cadre d'un stage en entreprise.
-
 2
 
 Le demandeur d’emploi qui n’a pas achevé sa formation peut être engagé à
@@ -619,7 +623,6 @@ de l'assurance-chômage ...).
 
 Les conditions prévues aux articles 8, 24, alinéa 1, lettres b, e et f, 25, alinéa
 3, sont au surplus applicables par analogie.
-
 2. Semestre de
 motivation
 
@@ -632,7 +635,6 @@ c) ne pas pouvoir bénéficier d’un droit aux prestations de chômage.
 
 Les conditions prévues aux articles 8, 24, alinéa 1, lettres b et e, 25, alinéa 3,
 sont au surplus applicables par analogie.
-
 9
 
 823.201
@@ -664,12 +666,10 @@ reclassement ou de perfectionnement professionnels.
 
 Pour être pris en charge, le cours doit augmenter de manière concrète leur
 aptitude au placement.
-
 3
 
 Les articles 24, alinéa 1, lettres b, c, e et f, 25 et 26 sont au surplus
 applicables.
-
 Nature de la prise
 en charge
 
@@ -684,7 +684,6 @@ Exceptionnellement et pour permettre la participation aux cours, ils peuvent
 être indemnisés pour les frais de déplacements et de subsistance engendrés
 par la fréquentation de ces cours ou être mis au bénéfice d'indemnités
 journalières pendant la durée des cours.
-
 Prestations en
 faveur des
 organisateurs
@@ -706,20 +705,19 @@ la mesure
 Les allocations de formation cantonales ont pour but de permettre
 aux demandeurs d’emploi d’acquérir la formation de base qui leur manque ou
 d’adapter leur formation de base aux besoins du marché du travail.
-
 2
 
 Elles sont versées pour le temps nécessaire à la formation, mais en principe
 pour une durée maximale de 3 ans. Dans des cas exceptionnels, le service de
 l’emploi peut prolonger la mesure d’un an supplémentaire.
-Conditions d’octroi
 
 10
 
+823.201
+Conditions d’octroi
+
 Art. 39 1Pour pouvoir bénéficier d’allocations de formation cantonales, le
 requérant doit remplir les conditions suivantes:
-
-823.201
 a) être âgé de 25 ans révolus ou avoir des charges de famille au moment du
 dépôt de la demande et
 b) n’avoir pas achevé de formation professionnelle ou éprouver de grandes
@@ -737,105 +735,17 @@ l’autorité compétente pour la formation professionnelle.
 Les conditions prévues aux articles 24, alinéa 1, lettres a, b, c, e et f, 25 et 26
 sont au surplus applicables.
 
-Section 5: Aide en cas d'insolvabilité de l'employeur
-Nature de la
-mesure
-
-Art. 40 1Les travailleurs assujettis au paiement de cotisations au sens de la
-LACI au service d'un employeur insolvable peuvent obtenir une aide sous
-forme de versement d'indemnités lorsque:
-a) une procédure de faillite est engagée contre leur employeur et que les
-travailleurs ont, à ce moment-là, des créances de salaire envers lui ou
-b) la procédure de faillite n'est pas engagée pour la seule raison qu'aucun
-créancier n'est prêt, à cause de l'endettement notoire de l'employeur, à faire
-l'avance des frais ou
-c) ils ont présenté une demande de saisie pour créance de salaire envers leur
-employeur.
-2
-
-Les articles 5 et 6, alinéa 2, ne sont pas applicables.
-
-Refus de l'aide
-
-Art. 41 1Ne peuvent pas bénéficier de ces indemnités les personnes qui fixent
-les décisions que prend l'employeur – ou peuvent les influencer
-considérablement – en qualité d'associé, de membre d'un organe dirigeant de
-l'entreprise ou encore de détenteur d'une participation financière à l'entreprise;
-il en va de même des conjoints de ces personnes, lorsqu'ils sont occupés dans
-la même entreprise.
-2
-
-Les créances de salaires visées par l’article 40 ne peuvent pas donner droit
-au versement d’indemnités si elles sont nées dans une période au cours de
-laquelle le requérant n’était pas domicilié dans le canton.
-Dépôt de la
-demande
-
-Art. 42 1Le requérant doit présenter sa demande d'indemnisation à la
-CCNAC dans un délai de 60 jours à compter:
-a) de la date de la publication de la faillite dans la Feuille officielle suisse du
-commerce ou dans la Feuille officielle de la République et Canton de
-Neuchâtel, lorsque l'employeur a été déclaré en faillite ou
-b) de la date de l'exécution de la saisie, en cas de saisie de l'employeur ou
-c) de la date de l'octroi du sursis concordataire, en cas d'octroi d'un sursis
-concordataire à l'employeur ou
-
-11
-
-823.201
-d) de la date de l'ajournement du jugement de la faillite, lorsque le juge a
-décidé d'ajourner la faillite de l'employeur.
-2
-
-La CCNAC prélève les cotisations légales aux assurances sociales
-conformément à l'article 52, alinéa 2, LACI.
-Subrogation
-1. Principe
-
-Art. 43 1En opérant le versement de l'indemnité, la CCNAC se subroge au
-requérant dans ses droits concernant la créance du salaire, y compris le
-privilège légal, jusqu'à concurrence de l'indemnité qu'elle a versée et des
-cotisations des assurances sociales qu'elle a acquittées.
-2
-
-Elle rembourse les montants touchés au fonds d’intégration professionnelle.
-
-2. Obligations du
-travailleur
-
-Art. 44 1Dans la procédure de faillite ou de saisie, le requérant est tenu de
-prendre toutes les mesures propres à sauvegarder son droit envers
-l'employeur, jusqu'à ce que la CCNAC l'informe de la subrogation dans ladite
-procédure. Une fois que la CCNAC est devenue partie à la procédure, le
-requérant est tenu de l'assister utilement dans la défense de ses droits.
-2
-
-Le requérant est tenu de rembourser l'aide versée sous forme d'indemnité, en
-dérogation à l'article 25, alinéa 1, LPGA, lorsque sa créance de salaire n'est
-pas admise lors de la faillite ou de la saisie, ou n'est pas couverte à la suite
-d'une faute intentionnelle ou d'une négligence grave de sa part ou encore que
-l'employeur a honoré la créance ultérieurement.
-Sursis
-concordataire et
-ajournement de
-faillite
-
-Art. 45 Les dispositions de la présente section s'appliquent par analogie en
-cas de sursis concordataire ou d'ajournement de la déclaration de faillite par le
-juge, au requérant qui a quitté l'entreprise.
+Section 58)
+Art. 40 à 459)
 
 CHAPITRE 4
 Mesures en faveur des employeurs
 Section 1: Allocations d'intégration professionnelle (AIP)
-Nature et durée de Art. 46
+Nature et durée de Art. 46 1Les allocations d'intégration professionnelle sont des indemnités
 la mesure
-
-1
-
-Les allocations d'intégration professionnelle sont des indemnités
 octroyées à l’employeur qui accepte d'engager des demandeurs d’emploi âgés
-de 30 ans et plus, difficiles à placer.
 
+de 30 ans et plus, difficiles à placer.
 2
 
 Aucune allocation ne peut être versée à l’employeur qui a agi en qualité de
@@ -857,12 +767,21 @@ Art. 47 1Pour bénéficier de cette aide, l'employeur concerné doit fournir
 l'assurance que l'emploi proposé remplit les conditions suivantes:
 a) il est de durée indéterminée ou
 b) il est d’une durée déterminée d’un an et
-
-12
-
-823.201
 c) sa rémunération est conforme aux conventions collectives de travail ou aux
 contrats-type de travail ou aux usages professionnels et locaux.
+
+8)
+9)
+
+er
+
+Abrogé par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
+er
+Abrogés par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
+
+11
+
+823.201
 2
 
 L’employeur devra attester que l'emploi proposé au sens de l’alinéa 1, lettre b,
@@ -892,7 +811,6 @@ cette période.
 Les articles 51 et 52 sont au surplus applicables. Le service de l'emploi peut
 octroyer de telles allocations pour un demandeur d'emploi qui bénéficie ou a
 déjà bénéficié d'une autre mesure au sens de l’article 4.
-
 Remboursement
 de l’aide
 
@@ -932,12 +850,12 @@ Conditions d’octroi
 Art. 51 Pour bénéficier d’une prise en charge de la part patronale aux
 contributions en matière de prévoyance professionnelle, les conditions
 suivantes doivent être remplies:
-
-13
-
-823.201
 a) le demandeur d'emploi doit être domicilié dans le canton au moment de son
 engagement et
+
+12
+
+823.201
 b) l'activité proposée ne doit en principe pas présenter un caractère saisonnier
 ou temporaire et
 c) l'employeur doit en principe s’être acquitté régulièrement des cotisations
@@ -993,7 +911,7 @@ connaissances et sa formation sont devenues obsolètes.
 Le département peut décider de soutenir des manifestations visant
 notamment à promouvoir la formation continue.
 
-14
+13
 
 823.201
 CHAPITRE 5
@@ -1044,11 +962,11 @@ sévèrement par une autre disposition légale.
 Abrogations
 
 Art. 60 1Le règlement concernant les mesures de crise cantonales, du 20
-janvier 19996), est abrogé.
+janvier 199910), est abrogé.
 2
 
 L’arrêté concernant le soutien au perfectionnement de travailleurs actifs
-faiblement qualifiés, du 4 avril 20017), est abrogé.
+faiblement qualifiés, du 4 avril 200111), est abrogé.
 Disposition
 transitoire
 
@@ -1058,13 +976,13 @@ application de l'ancien droit restent en vigueur jusqu'à leur échéance.
 
 Les prestations accordées en application de l'ancien droit sans limite de durée
 font l'objet d'une révision en regard du nouveau droit.
-6)
-7)
+10)
+11)
+
+14
 
 FO 1999 N° 7
 FO 2001 N° 39
-
-15
 
 823.201
 3
@@ -1084,14 +1002,15 @@ Exécution, entrée
 en vigueur et
 publication
 
-16
-
 Art. 62
-2
 
 1
 
 Le présent règlement entre en vigueur le 1er janvier 2007.
 
+2
+
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
+
+15
