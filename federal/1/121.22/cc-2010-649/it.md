@@ -4,8 +4,8 @@ sr: "121.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/649"
 title: "Ordinanza del DDPS del 27 settembre 2010 concernente i campi di dati e le autorizzazioni di consultazione dei sistemi d'informazione ISAS e ISIS (allegati)"
 lang: "it"
-version: "2010-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/649/20101101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-649-20101101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/649/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-649-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DDPS
 concernente i campi di dati e le autorizzazioni
 di consultazione dei sistemi d’informazione ISAS e ISIS
-del 27 settembre 2010 (Stato 1° novembre 2010)
+del 27 settembre 2010 (Stato 1° gennaio 2012)
 
 Il Dipartimento federale della difesa, della protezione della popolazione
 e dello sport (DDPS),
@@ -49,7 +49,6 @@ Autorizzazioni di consultazione
 1 Le autorizzazioni per consultare le banche dati di ISAS sono elencate nell’alle-
 
 gato 3.
-
 2 Le autorizzazioni per consultare le banche dati di ISIS sono elencate nell’alle-
 
 gato 4.
@@ -60,7 +59,6 @@ Disposizioni finali
 1 L’ordinanza del DDPS del 20 maggio 20092 sui campi di dati e i diritti d’accesso
 
 dell’ISIS è abrogata.
-
 2 La presente ordinanza entra in vigore il 1° novembre 2010.
 
 RU 2010 4539
@@ -81,6 +79,6 @@ Allegati 1–43
 
 2
 
-I testi degli all. 1–4 e le loro modifiche, non sono pubblicati né nella RU né nella RS.
-Estratti sono ottenibili presso il Servizio delle attività informative della Confederazione,
-3003 Berna.
+I testi degli all. 1–4, e le loro mod., non sono pubblicati né nella RU né nella RS. Estratti
+sono ottenibili presso il Servizio delle attività informative della Confederazione, 3003
+Berna (vedi RU 2011 6085).

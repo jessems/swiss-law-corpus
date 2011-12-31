@@ -4,8 +4,8 @@ sr: "121.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/649"
 title: "Ordonnance du DDPS du 27 septembre 2010 sur les champs de données et les droits d'accès aux systèmes d'information ISAS et ISIS"
 lang: "fr"
-version: "2010-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/649/20101101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-649-20101101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/649/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-649-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ aux systèmes d’information ISAS et ISIS
 
 121.22
 
-du 27 septembre 2010 (Etat le 1er novembre 2010)
+du 27 septembre 2010 (Etat le 1er janvier 2012)
 
 Le Département fédéral de la défense, de la protection de la population et
 des sports (DDPS),
@@ -76,6 +76,6 @@ Annexes 1 à 43
 
 2
 
-Les annexes 1 à 4 ainsi que leurs modifications ne sont publiées ni dans le RO,
-ni dans le RS. Des tirés à part peuvent être obtenus auprès
-du Service de renseignement de la Confédération, 3003 Berne.
+Les annexes 1 à 4 ainsi que leurs mod. (RO 2011 6085) ne sont publiées ni au RO, ni au
+RS. Des tirés à part peuvent être obtenus auprès du Service de renseignement de la
+Confédération, 3003 Berne.
