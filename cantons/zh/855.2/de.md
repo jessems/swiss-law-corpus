@@ -1,21 +1,22 @@
 ---
 jurisdiction: "ZH"
 number: "855.2"
-title: "Gesetz über Invalideneinrichtungen für erwachsene Personen"
+title: "Gesetz über Invalideneinrichtungen für erwachsene Personen und den Transport von mobilitätsbehinderten Personen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/131978/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/131981/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23495"
 format: "pdf"
 ---
 
-Gesetz über Invalideneinrichtungen für erwachsene Personen (IEG)
+IEG
 
 855.2
 
 Gesetz
 über Invalideneinrichtungen für erwachsene
-Personen (IEG)
+Personen und den Transport
+von mobilitätsbehinderten Personen (IEG)10
 (vom 1. Oktober 2007)1
 Der Kantonsrat,
 nach Einsichtnahme in die Anträge des Regierungsrates vom 18. April
@@ -27,40 +28,41 @@ A. Allgemeine Bestimmungen
 an Einrichtungen mit Wohn- und Arbeitsplätzen für erwachsene invalide Menschen aus dem Kanton Zürich. Diese Einrichtungen sorgen
 für die Unterbringung, Beschäftigung, Betreuung und Förderung mit
 dem Ziel der Integration der betroffenen Menschen.
-2 Das Angebot trägt den Grundsätzen der Qualität, Wirksamkeit
+2 Dieses Gesetz gewährleistet zudem in angemessenem Umfang
+den individuellen Transport von mobilitätsbehinderten Personen.9
+3 Das Angebot trägt den Grundsätzen der Qualität, Wirksamkeit
 und Wirtschaftlichkeit Rechnung und erfolgt auf der Grundlage einer
 Bedarfsplanung.
 § 2. Direktion im Sinne dieses Gesetzes ist die für das Sozial- Zuständige
 Direktion
 wesen zuständige Direktion des Regierungsrates.
-§ 3. 1 Das Gesetz gilt für Einrichtungen für erwachsene invalide Geltungsbereich
-Menschen. Als Einrichtungen gelten Institutionen im Sinne von Art. 3
-des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen vom 6. Oktober 2006 (IFEG)6.
+§ 3. 1 Das Gesetz gilt hinsichtlich § 1 Abs. 1 für Einrichtungen für Geltungsbereich
+erwachsene invalide Menschen. Als Einrichtungen gelten Institutionen im Sinne von Art. 3 des Bundesgesetzes über die Institutionen zur
+Förderung der Eingliederung von invaliden Personen vom 6. Oktober
+2006 (IFEG)7.10
 2 Der Regierungsrat kann die Einrichtungen näher umschreiben.
 3 Das Gesetz gilt nicht für Einrichtungen, die dem Sozialhilferecht,
 dem Gesundheitsrecht oder dem Strafvollzugsrecht unterstehen.
 § 4. Der Begriff der Invalidität entspricht demjenigen gemäss Invalidität
-Art. 8 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000 (ATSG)5.
-
-1. 1. 08 - 59
+Art. 8 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000 (ATSG)6.
+1. 1. 12 - 75
 
 1
 
 855.2
 
-Gesetz über Invalideneinrichtungen für erwachsene Personen (IEG)
+IEG
 
 B. Einrichtungen
 Bewilligungspflicht
 
 § 5. 1 Der Betrieb von Einrichtungen gemäss § 3 Abs. 1 bedarf
 einer Betriebsbewilligung der Direktion.
-2 Einrichtungen mit einer Betriebsbewilligung werden in der
-Bedarfsplanung gemäss § 13 aufgeführt.
+2 Einrichtungen mit einer Betriebsbewilligung werden in der Bedarfsplanung gemäss § 13 aufgeführt.
 
 Betriebsbewilligung
 
-§ 6. 1 Die Betriebsbewilligung wird erteilt, wenn die Anerkennungsvoraussetzungen von Art. 5 Abs. 1 IFEG6 erfüllt werden.
+§ 6. 1 Die Betriebsbewilligung wird erteilt, wenn die Anerkennungsvoraussetzungen von Art. 5 Abs. 1 IFEG7 erfüllt werden.
 2 Die Direktion legt fest, welche Angaben die Betriebsbewilligungsgesuche enthalten müssen, und regelt das Nähere zum Verfahren.
 3 Die Betriebsbewilligung wird entzogen, wenn
 a. die Voraussetzungen für die Erteilung der Bewilligung nicht mehr
@@ -78,9 +80,8 @@ Beitragsberechtigung
 a. die Einrichtung über eine Betriebsbewilligung verfügt,
 b. die Einrichtung über anerkannte Instrumente zur Sicherung der
 Qualität verfügt und den Nachweis für eine zweckmässige Betriebsführung erbringt,
-c. Angebot und Konzept der Einrichtung einem ausgewiesenen
-quantitativen und qualitativen Bedarf des Kantons entsprechen
-und mit seiner Bedarfsplanung gemäss § 13 übereinstimmen.
+c. Angebot und Konzept der Einrichtung einem ausgewiesenen quantitativen und qualitativen Bedarf des Kantons entsprechen und mit
+seiner Bedarfsplanung gemäss § 13 übereinstimmen.
 2 Die Beitragsberechtigung wird für die ganze Einrichtung oder
 einzelne ihrer Teilbereiche festgestellt.
 3 Sie ist bis zum Ablauf der betreffenden Bedarfsplanungsperiode
@@ -93,18 +94,18 @@ Gebühr
 
 § 8. Für die Erteilung der Betriebsbewilligung und die Feststellung der Beitragsberechtigung wird je eine Gebühr von Fr. 50 bis
 Fr. 6000 erhoben.
+
 2
 
-Gesetz über Invalideneinrichtungen für erwachsene Personen (IEG)
+IEG
 
 855.2
 
 § 9. 1 Die Trägerschaft einer Einrichtung muss die Rechtsform Trägerschaft
 einer Körperschaft oder Anstalt des öffentlichen oder privaten Rechts und
-haben und einen gemeinnützigen Zweck verfolgen. Die Direktion Organisation
-kann Ausnahmen bewilligen.
-2 Die Organe der Trägerschaft und die Leitung der Einrichtung
-müssen unabhängig voneinander sein.
+haben und einen gemeinnützigen Zweck verfolgen. Die Direktion kann Organisation
+Ausnahmen bewilligen.
+2 Die Organe der Trägerschaft und die Leitung der Einrichtung müssen unabhängig voneinander sein.
 3 Der Regierungsrat erlässt weitere Bestimmungen zur Organisation der Einrichtungen.
 4 Der Kanton kann ausnahmsweise Einrichtungen für erwachsene
 invalide Menschen auch selber führen. Der Regierungsrat beschliesst
@@ -129,19 +130,19 @@ erteilen und die benötigten Unterlagen zur Verfügung zu stellen.
 Unfälle oder strafbare Handlungen.
 
 C. Planung, Steuerung und Finanzierung
-§ 13. 1 Die Direktion plant das bedarfsgerechte Angebot zur Bedarfsplanung
-Förderung der Eingliederung von erwachsenen invaliden Menschen.
-Die Planungsperioden betragen in der Regel drei Jahre.
+§ 13. 1 Die Direktion plant das bedarfsgerechte Angebot zur För- Bedarfsplanung
+derung der Eingliederung von erwachsenen invaliden Menschen. Die
+Planungsperioden betragen in der Regel drei Jahre.
 2 Die Direktion unterbreitet dem Regierungsrat die Planung zur
 Genehmigung.
 
-1. 1. 08 - 59
+1. 1. 12 - 75
 
 3
 
 855.2
 
-Gesetz über Invalideneinrichtungen für erwachsene Personen (IEG)
+IEG
 
 Leistungsvereinbarungen
 
@@ -172,9 +173,9 @@ zu decken sind, trägt der Kanton die Kosten der kantonalen Einrichtungen und le
 a. für die in den Leistungsvereinbarungen geregelten Leistungsabgeltungen,
 b. für die Kosten der bewilligten Leistungen von ausserkantonalen
 Einrichtungen.
-2 Der Regierungsrat kann Vorschriften über die Rechnungsführung und Rechnungslegung, die Anrechnung von Aufwendungen und
-Erträgen der Einrichtungen, die wirtschaftliche Leistungserbringung
-und über die Taxgestaltung erlassen.
+2 Der Regierungsrat kann Vorschriften über die Rechnungsführung
+und Rechnungslegung, die Anrechnung von Aufwendungen und Erträgen der Einrichtungen, die wirtschaftliche Leistungserbringung und
+über die Taxgestaltung erlassen.
 
 Zusammenarbeit und Aufnahmepflicht
 
@@ -183,7 +184,7 @@ Zusammenarbeit und Aufnahmepflicht
 
 4
 
-Gesetz über Invalideneinrichtungen für erwachsene Personen (IEG)
+IEG
 
 855.2
 
@@ -196,8 +197,8 @@ zusammen.
 
 D. Weitere Bestimmungen
 § 19. Der Kanton kann an Organisationen, die Dienstleistungen Subventionen
-zu Gunsten von erwachsenen invaliden Menschen erbringen, Sub- an Organisationen
-ventionen ausrichten.
+zugunsten von erwachsenen invaliden Menschen erbringen, Subven- an Organisationen
+tionen ausrichten.
 § 20. Der Regierungsrat kann interkantonale Verträge über die Interkantonale
 Unterbringung von erwachsenen invaliden Menschen in geeigneten Zusammenarbeit
 Einrichtungen abschliessen.
@@ -206,27 +207,77 @@ der Hilfe für erwachsene invalide Menschen zu erhalten, kann der
 Regierungsrat Pilotprojekte bewilligen, die von den Bestimmungen
 dieses Gesetzes abweichen.
 2 Die Projekte werden befristet und evaluiert.
-§ 22. Der Regierungsrat erlässt auf Antrag der Direktion ein Kantonales
-Konzept zur Förderung der Eingliederung erwachsener invalider Konzept
-Menschen gemäss Art. 10 IFEG6.
+§ 22. Der Regierungsrat erlässt auf Antrag der Direktion ein Kon- Kantonales
+zept zur Förderung der Eingliederung erwachsener invalider Menschen Konzept
+gemäss Art. 10 IFEG7.
 
-E. Schluss- und Übergangsbestimmungen
-§ 23. Die nachstehenden Gesetze werden wie folgt geändert:
-Änderung bisa. Gesetz über die Beitragsleistungen des Staates für Altersheime herigen Rechts
-sowie Heime, Eingliederungsstätten und Werkstätten für Invalide
-vom 4. März 19734: . . .7
-b. Sozialhilfegesetz vom 14. Juni 19813: . . .7
-§ 24. 1 Für Einrichtungen gemäss § 3 Abs. 1, die vor Inkrafttreten Übergangsdieses Gesetzes in Betrieb waren, erfolgt die Erteilung der Betriebs- bestimmung
-bewilligung und die Feststellung der Beitragsberechtigung in einem
-vereinfachten Verfahren.
+E. Transport mobilitätsbehinderter Personen9
+§ 22 a.9 Personen in bescheidenen wirtschaftlichen Verhältnissen, Grundsatz
+die wegen ihrer Behinderung das Angebot des öffentlichen Verkehrs
+gemäss dem Gesetz über den öffentlichen Personenverkehr vom 6. März
+19883 nicht oder nur eingeschränkt nutzen können (mobilitätsbehinderte Personen), haben Anspruch auf ergänzende individuelle Transportdienstleistungen.
+§ 22 b.9 1 Der Regierungsrat kann die Umsetzung des Anspruchs Umsetzung
+auf ergänzende individuelle Transportdienstleistungen einer Organisation des Privatrechts übertragen (Dachorganisation).
 
-1. 1. 08 - 59
+1. 1. 12 - 75
 
 5
 
 855.2
 
-Gesetz über Invalideneinrichtungen für erwachsene Personen (IEG)
+IEG
+
+2 Die Dachorganisation prüft auf der Grundlage von § 22 a und des
+Ausführungsrechts des Regierungsrates, ob eine Person die Voraussetzungen für individuelle Transportansprüche erfüllt, und setzt den Umfang dieser Ansprüche fest.
+3 Die Erfüllung individueller Transportansprüche kann bei Anbietern von Behindertentransportdiensten eingefordert werden, die der
+Dachorganisation angeschlossen sind. Die Dachorganisation vergütet
+den Anbietern die beitragsberechtigten Kosten.
+4 Der Kanton leistet der Dachorganisation Kostenanteile bis zur
+vollen Höhe der beitragsberechtigten Kosten.
+5 Der Kanton kann weiteren Organisationen, die Transportdienstleistungen zugunsten von mobilitätsbehinderten Personen erbringen,
+Subventionen bis zur vollen Höhe der beitragsberechtigten Kosten
+gewähren.
+
+Ausführungsrecht und
+Vollzug
+
+a.
+b.
+
+c.
+d.
+e.
+
+§ 22 c.9 Der Regierungsrat regelt
+die Voraussetzungen, unter denen eine Mobilitätsbehinderung im
+Sinne dieses Gesetzes vorliegt,
+die Einkommens- und Vermögensgrenzen, bis zu denen einer mobilitätsbehinderten Person Fahransprüche zustehen; für Personen im
+AHV-Alter berücksichtigt er dabei die Regelungen der Wohnbauförderung,
+den Teil der Kosten, den die mobilitätsbehinderten Personen selbst
+tragen müssen,
+die Rahmenbedingungen, unter denen sich Behindertentransportdienste bei der Dachorganisation anschliessen können,
+die Voraussetzungen für die Beitragsberechtigung der Kosten.
+
+F. Schluss- und Übergangsbestimmungen
+Änderung bisherigen Rechts
+
+§ 23. Die nachstehenden Gesetze werden wie folgt geändert:
+a. Gesetz über die Beitragsleistungen des Staates für Altersheime
+sowie Heime, Eingliederungsstätten und Werkstätten für Invalide
+vom 4. März 19735: . . .8
+b. Sozialhilfegesetz vom 14. Juni 19814: . . .8
+
+Übergangsbestimmung
+
+§ 24. 1 Für Einrichtungen gemäss § 3 Abs. 1, die vor Inkrafttreten
+dieses Gesetzes in Betrieb waren, erfolgt die Erteilung der Betriebsbewilligung und die Feststellung der Beitragsberechtigung in einem
+vereinfachten Verfahren.
+
+6
+
+IEG
+
+855.2
 
 2 Bei den vom Bund nach früherem Recht als beitragsberechtigt
 anerkannten Einrichtungen erfolgen Finanzierung und Kostenbeteiligung mit Inkrafttreten dieses Gesetzes nach dessen Bestimmungen,
@@ -242,11 +293,18 @@ nicht beantragt oder nicht erteilt wird oder zu einem späteren Zeitpunkt entfä
 
 OS 62, 584. Inkrafttreten 1. Januar 2008.
 ABl 2007, 864.
-3 LS 851.1.
-4 LS 855.1.
-5 SR 830.1.
-6 SR 831.26.
-7 Text siehe OS 62, 584.
+3 LS 740.1.
+4 LS 851.1.
+5 LS 855.1.
+6 SR 830.1.
+7 SR 831.26.
+8 Text siehe OS 62, 584.
+9 Eingefügt durch G vom 1. November 2010 (OS 66, 867; ABl 2009, 1955). In
+Kraft seit 1. Januar 2012.
+10 Fassung gemäss G vom 1. November 2010 (OS 66, 867; ABl 2009, 1955). In
+Kraft seit 1. Januar 2012.
 2
 
-6
+1. 1. 12 - 75
+
+7
