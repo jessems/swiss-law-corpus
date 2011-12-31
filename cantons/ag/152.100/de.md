@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "152.100"
 title: "Gesetz über die Wahl des Grossen Rates"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.100/versions/519/show_as_json"
+version: "2012-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.100/versions/1234/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/842"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Wahl des Grossen Rates
 
 (Grossratswahlgesetz)
 
-Vom 08.03.1988 (Stand 01.01.2009)
+Vom 08.03.1988 (Stand 01.01.2012)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -51,7 +51,7 @@ beschliesst:
 
 ###### § 3 Wahltag
 
-<sup>1</sup> Der Regierungsrat setzt den Wahltag für die Gesamterneuerungswahl im Rahmen der Vorschriften der Kantonsverfassung fest.
+<sup>1</sup> … \*
 
 ###### § 4 Wahlvorschläge
 
@@ -71,7 +71,7 @@ beschliesst:
 
 ###### § 6 Einsichtnahme in Wahlvorschläge
 
-<sup>1</sup> Die Stimmberechtigten des Wahlkreises können die Wahlvorschläge und die Namen der Unterzeichner beim Bezirksamt einsehen.
+<sup>1</sup> Die Stimmberechtigten des Wahlkreises können die Wahlvorschläge und die Namen der Unterzeichner bei der Staatskanzlei einsehen. \*
 
 ###### § 7 Listen
 
@@ -79,7 +79,7 @@ beschliesst:
 
 <sup>2</sup> Die Listen werden mit arabischen Zahlen nummeriert. Die Nummerierung der einzelnen Listen erfolgt entsprechend der Anzahl der für die Verteilung der Sitze massgebenden Stimmen, die bei der letzten Gesamterneuerungswahl auf die Listen entfallen sind. Die Liste mit der im Kanton erreichten höchsten Stimmenzahl erhält in allen Wahlkreisen die Nr. 1.
 
-<sup>3</sup> Wird eine Liste aufgeteilt, werden die Teillisten zusätzlich durch einen Buchstaben gekennzeichnet.
+<sup>3</sup> … \*
 
 <sup>4</sup> Neu eingereichte Listen erhalten durch die bisherigen Listen noch nicht belegte Nummern. Über die Zuteilung entscheidet das Los.
 
@@ -161,7 +161,7 @@ beschliesst:
 
 ###### § 15 \* Beschwerden im Wahlverfahren
 
-<sup>1</sup> Beschwerden gegen das Wahlverfahren sind innert 3 Tagen nach der Veröffentlichung des Wahlergebnisses beim zuständigen Bezirksamt zuhanden des Verwaltungsgerichts einzureichen.
+<sup>1</sup> Beschwerden gegen das Wahlverfahren sind innert 3 Tagen nach der Veröffentlichung des Wahlergebnisses bei der Staatskanzlei zuhanden des Verwaltungsgerichts einzureichen. \*
 
 ###### § 16 Wahlprüfung
 
@@ -254,6 +254,10 @@ Bd. 12 S. 679
 | 18.09.2007 | 01.07.2008 | § 18a | eingefügt | 2008 S. 71 |
 | 04.12.2007 | 01.01.2009 | § 9 Abs. 1 | geändert | 2008 S. 355 |
 | 04.12.2007 | 01.01.2009 | § 15 | totalrevidiert | 2008 S. 355 |
+| 16.03.2010 | 01.01.2012 | § 6 Abs. 1 | geändert | 2010/5-03 |
+| 16.03.2010 | 01.01.2012 | § 7 Abs. 3 | aufgehoben | 2010/5-03 |
+| 16.03.2010 | 01.01.2012 | § 15 Abs. 1 | geändert | 2010/5-03 |
+| 03.05.2011 | 01.01.2012 | § 3 Abs. 1 | aufgehoben | 2011/6-05 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -263,7 +267,10 @@ Bd. 12 S. 679
 | § 1 | 08.06.2004 | 01.11.2004 | totalrevidiert | 2004 S. 120 |
 | § 1a | 08.06.2004 | 01.11.2004 | totalrevidiert | 2004 S. 120 |
 | § 2 | 18.09.2007 | 01.07.2008 | totalrevidiert | 2008 S. 71 |
+| § 3 Abs. 1 | 03.05.2011 | 01.01.2012 | aufgehoben | 2011/6-05 |
 | § 4 Abs. 1 | 08.06.2004 | 01.11.2004 | geändert | 2004 S. 120 |
+| § 6 Abs. 1 | 16.03.2010 | 01.01.2012 | geändert | 2010/5-03 |
+| § 7 Abs. 3 | 16.03.2010 | 01.01.2012 | aufgehoben | 2010/5-03 |
 | § 8 | 18.09.2007 | 01.07.2008 | totalrevidiert | 2008 S. 71 |
 | § 9 Abs. 1 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 355 |
 | § 10 Abs. 4 | 08.06.2004 | 01.11.2004 | geändert | 2004 S. 120 |
@@ -275,6 +282,7 @@ Bd. 12 S. 679
 | § 14a | 18.09.2007 | 01.07.2008 | eingefügt | 2008 S. 71 |
 | § 14b | 18.09.2007 | 01.07.2008 | eingefügt | 2008 S. 71 |
 | § 15 | 04.12.2007 | 01.01.2009 | totalrevidiert | 2008 S. 355 |
+| § 15 Abs. 1 | 16.03.2010 | 01.01.2012 | geändert | 2010/5-03 |
 | § 17 Abs. 2 | 08.06.2004 | 01.11.2004 | geändert | 2004 S. 120 |
 | § 18 Abs. 1 | 07.03.2000 | 01.07.2000 | geändert | 2000 S. 89 |
 | § 18 Abs. 2 | 18.09.2007 | 01.07.2008 | geändert | 2008 S. 71 |
