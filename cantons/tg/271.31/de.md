@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "271.31"
 title: "Verordnung des Obergerichts über die Information in Zivil- und Strafgerichtsverfahren und die Akteneinsicht durch Dritte"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/87496/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/87497/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17750"
 format: "pdf"
 ---
@@ -37,8 +37,6 @@ Endentscheide gemäss den Prozessordnungen, einschliesslich der Begründung.
 Akten sind schriftliche, elektronische oder andere Aufzeichnungen, die
 in einem Verfahren von einem Gericht entgegen genommen, beigezogen
 oder hergestellt worden sind.
-3
-Als Akteneinsicht gilt die Einsicht in Entscheide und Akten.
 1
 
 Geltungsbereich
@@ -51,21 +49,27 @@ Definitionen
 
 2) SR 151.1
 
-1/2011
+1/2012
 
 1
 
 271.31
 
-Originalakten
-
 Information in Zivil- und Strafgerichtsverfahren - V des Obergerichts
 
+Als Akteneinsicht gilt die Einsicht in Entscheide und Akten.
+Gericht gilt jede Behörde, der richterliche Unabhängigkeit zukommt.
+3
+
+1)4 Als
+
+Originalakten
+
 § 3
-Eine Übergabe der Originalakten darf nur an die in einem kantonalen
-Anwaltsregister eingetragenen Anwältinnen und Anwälte, an das Verwaltungsgericht und an Verwaltungsbehörden des Kantons sowie an
-inländische Strafverfolgungsbehörden und Strafgerichte sowie inländische
-Zivilgerichte erfolgen. Vorbehalten bleiben weitergehende gesetzliche Regelungen.
+1)1 Eine Übergabe der Originalakten darf nur an die in einem kantonalen
+Anwaltsregister eingetragenen Anwältinnen und Anwälte, an inländische
+Strafverfolgungsbehörden und inländische Gerichte sowie an Verwaltungsbehörden des Kantons erfolgen. Vorbehalten bleiben weitergehende
+gesetzliche Regelungen.
 2
 Originalakten dürfen an ausländische Anwältinnen und Anwälte herausgegeben werden, sofern sie in einer kantonalen Liste der Anwältinnen und
 Anwälte aus Mitgliedstaaten der EU und EFTA, die berechtigt sind, unter
@@ -73,46 +77,49 @@ ihrer ursprünglichen Berufsbezeichnung ständig Parteien in der Schweiz
 zu vertreten, eingetragen sind. Anderen ausländischen Anwaltskanzleien
 werden die Originalakten zugestellt, wenn sie in der Schweiz über eine
 Zustelladresse verfügen, andernfalls nur Aktenkopien.
-1)3 Werden Originalakten verspätet oder unvollständig oder anderweitig
+2)3 Werden Originalakten verspätet oder unvollständig oder anderweitig
 unkorrekt zurückgegeben, kann die Herausgabe von Akten künftig
 verweigert werden.
-1
-
-§ 4 1)
+§ 4 2)
 
 Zuständigkeit
 
-Bild- und
-Tonaufnahmen
-
 § 5 1)
 1
-Über Informations- und Akteneinsichtsbegehren entscheiden, soweit
-diese Verordnung nicht ausdrücklich eine Zuständigkeit des Obergerichts
-vorsieht, die Präsidien des Obergerichts, des Zwangsmassnahmengerichts
-und der Bezirksgerichte sowie der Schlichtungsbehörden je für ihren
-Bereich.
+Über Informations- und Akteneinsichtsbegehren entscheiden, soweit diese Verordnung nicht ausdrücklich eine Zuständigkeit des Obergerichts
+vorsieht, die Gerichtsvorsitzenden oder Einzelrichterinnen und Einzelrichter, die Präsidien der Schlichtungsbehörden sowie die Friedensrichterinnen und Friedensrichter je für ihren Bereich.
 2
-Gegen entsprechende Entscheide der Präsidien des Zwangsmassnahmengerichts und der Bezirksgerichte sowie der Behörden gemäss
-§ 1 Absatz 4 kann beim Obergericht Beschwerde geführt werden.
-§ 6
-Vor, während und nach öffentlichen Verhandlungen sind Bild- und
-Tonaufnahmen im Gerichtssaal und im Gerichtsgebäude untersagt, sofern
-diese Aufnahmen nicht gerichtlichen Zwecken dienen. Die Gerichtsvorsitzenden können Ausnahmen bewilligen.
+Gegen solche Entscheide kann beim Obergericht Beschwerde geführt
+werden. Vorbehalten bleiben die Entscheide des oder der Vorsitzenden des
+Obergerichts.
 
-1) Fassung gemäss V des Obergerichts vom 27. Mai 2010, in Kraft gesetzt auf den
+1) Fassung gemäss V des Obergericht vom 23. November 2011, in Kraft gesetzt
+
+auf den 1. Januar 2012.
+
+2) Fassung gemäss V des Obergerichts vom 27. Mai 2010, in Kraft gesetzt auf den
 
 1. Januar 2011.
 
 2
 
-1/2011
+1/2012
 
 Information in Zivil- und Strafgerichtsverfahren - V des Obergerichts
 
+§ 6 1)
+1
+Vor, während und nach öffentlichen Verhandlungen sind Bild- und Tonaufnahmen im Gerichtssaal und im Gerichtsgebäude untersagt, sofern diese Aufnahmen nicht gerichtlichen Zwecken dienen. Die Gerichtsvorsitzenden können Ausnahmen bewilligen.
+2
+Bild- und Tonaufnahmen von Verfahrenshandlungen ausserhalb des Gerichtsgebäudes sind nicht gestattet.
+
 271.31
 
-II. Gerichtsberichterstattung
+Bild- und
+Tonaufnahmen
+
+II. Gerichtsberichterstattung bei öffentlichen
+mündlichen Verhandlungen 1)
 § 7
 1
 Die Zulassung von Medienleuten zur Gerichtsberichterstattung ist
@@ -125,7 +132,7 @@ und Pflichten.
 Die Zulassung wird auf zwei Jahre befristet. Sie kann jeweils um weitere
 zwei Jahre verlängert werden.
 § 8
-1)1 Die Zulassung wird auf schriftliches Gesuch hin durch das
+2)1 Die Zulassung wird auf schriftliches Gesuch hin durch das
 Obergerichtspräsidium erteilt, sofern die Person aufgrund ihrer bisherigen
 Tätigkeit Gewähr für eine sachgerechte und ausgewogene Gerichtsberichterstattung bietet, und wenn sie sich beruflich mit der
 Veröffentlichung von Informationen im redaktionellen Teil eines
@@ -137,8 +144,41 @@ Für die Verlängerung der Zulassung genügt die Einreichung einer Kopie
 des Presseausweises.
 4
 Die Zulassung erfolgt kostenlos.
+
+Bedeutung der
+Zulassung
+
+Voraussetzungen
+der Zulassung
+
+1) Fassung gemäss V des Obergericht vom 23. November 2011, in Kraft gesetzt
+
+auf den 1. Januar 2012.
+
+2) Fassung gemäss V des Obergerichts vom 27. Mai 2010, in Kraft gesetzt auf den
+
+1. Januar 2011.
+
+1/2012
+
+3
+
+271.31
+
+Information in Zivil- und Strafgerichtsverfahren - V des Obergerichts
+
 1)5 Die Liste der im Kanton zugelassenen Medienleute kann im Intranet
 des Kantons publiziert werden.
+
+Vorübergehende
+Zulassung
+
+Mitteilung von
+Gerichtsterminen
+
+Akteneinsicht vor
+der Verhandlung
+
 § 9
 1
 Das Obergerichtspräsidium kann auf Gesuch hin gegen Vorlage des
@@ -150,47 +190,11 @@ Die vorübergehende Zulassung gilt nur für die darin aufgeführten Verfahren.
 Eine vorübergehende Zulassung kann aus triftigen Gründen auch an
 Nichtjournalisten erteilt werden, welche sich aus beruflichen Gründen mit
 einem Verfahren befassen.
-
-Bedeutung der
-Zulassung
-
-Voraussetzungen
-der Zulassung
-
-Vorübergehende
-Zulassung
-
-1) Fassung gemäss V des Obergerichts vom 27. Mai 2010, in Kraft gesetzt auf den
-
-1. Januar 2011.
-
-1/2011
-
-3
-
-271.31
-
-Mitteilung von
-Gerichtsterminen
-
-Akteneinsicht vor
-der Verhandlung
-
-Einsicht in die
-Entscheide
-
-Berichterstattung
-
-Information in Zivil- und Strafgerichtsverfahren - V des Obergerichts
-
 § 10
+1
 Allen zugelassenen Medienleuten sind die Termine und Traktanden der
 öffentlichen Gerichtssitzungen in Zivil- und Strafsachen mit den Namensangaben der Parteien und dem Verhandlungsgegenstand rechtzeitig bekannt zu geben.
-2
-Die zugelassenen Medienleute sind in geeigneter Form über öffentliche
-Verfahren, die rein schriftlich behandelt werden, zu orientieren.
-1
-
+2)2 ...
 § 11
 1
 Bei öffentlichen Verhandlungen in Strafsachen wird den zugelassenen
@@ -207,41 +211,45 @@ und psychologische Gutachten dürfen nicht ausgehändigt werden.
 3
 Medienleute, die an der Verhandlung nicht teilnehmen, erhalten keine
 schriftlichen Unterlagen.
-§ 12
-1
-Wird der Entscheid nicht mündlich eröffnet, stellt das Gericht den an der
-Verhandlung anwesenden Medienleuten den vollständig ausgefertigten
-Entscheid oder, sofern auf eine Begründung verzichtet wird, das
-Dispositiv des Entscheids zu; die Zustellung darf erst erfolgen, wenn die
-Parteien vom Inhalt des Entscheids Kenntnis haben. Den übrigen
-zugelassenen Medienleuten sind dieselben Unterlagen mit einer weiteren
-zeitlichen Verzögerung auf Verlangen ebenfalls zuzustellen.
-2
-Bei mündlicher Eröffnung wird der Entscheid oder das Dispositiv den
-zugelassenen Medienleuten auf Verlangen zugestellt.
-3
-Dasselbe gilt in Verfahren, die rein schriftlich durchgeführt werden.
-§ 13 1)
-1
-Die Berichterstattung hat sachgerecht und ausgewogen zu erfolgen.
-Dabei sind in jeder Beziehung der Grundsatz der Unschuldsvermutung
+
 1) Fassung gemäss V des Obergerichts vom 27. Mai 2010, in Kraft gesetzt auf den
 
 1. Januar 2011.
 
+2) Fassung gemäss V des Obergericht vom 23. November 2011, in Kraft gesetzt
+
+auf den 1. Januar 2012.
+
 4
 
-1/2011
+1/2012
 
 Information in Zivil- und Strafgerichtsverfahren - V des Obergerichts
 
-271.31
-
+§ 12 1)
+1
+Wird der Entscheid nicht mündlich eröffnet, stellt das Gericht den Medienleuten, die an der Verhandlung anwesend waren, den begründeten
+Entscheid oder, sofern auf eine schriftliche Begründung verzichtet wurde,
+das Urteilsdispositiv zu.
+2
+Wird der Entscheid mündlich eröffnet, stellt das Gericht den Medienleuten, die an der Verhandlung anwesend waren, auf Verlangen den begründeten Entscheid oder das Dispositiv zu.
+3
+Solche Zustellungen von Entscheiden an die Medien dürfen frühestens
+neun Tage nach dem Versand des Entscheids an die Parteien erfolgen.
+4
+Zugelassene Medienleute, die an der Verhandlung nicht anwesend waren
+und dieselben Unterlagen verlangen, erhalten sie nur mit einer weiteren
+zeitlichen Verzögerung.
+§ 13 2)
+Die Berichterstattung hat sachgerecht und ausgewogen zu erfolgen.
+Dabei sind in jeder Beziehung der Grundsatz der Unschuldsvermutung
 und die Persönlichkeitsrechte der Parteien, insbesondere der Opfer und
 Geschädigten, sowie allfälliger Dritter zu wahren.
 2
 Das Gericht kann im Einzelfall Sperrfristen anordnen.
-§ 14 1)
+1
+
+§ 14 2)
 In der Berichterstattung dürfen die Namen von Parteien nur genannt
 werden, wenn
 1. dies durch ein überwiegendes öffentliches Interesse gerechtfertigt ist,
@@ -255,10 +263,50 @@ Bekanntheit stehen, oder
 4. die betroffene Person ihren Namen im Zusammenhang mit dem
 Verfahren selber öffentlich macht oder ausdrücklich in die
 Veröffentlichung einwilligt, oder
-5. die Namensnennung notwendig ist, um eine für Dritte nachteilige
+
+271.31
+
+Zustellung von
+Entscheiden
+
+Berichterstattung
+
+Namensnennung
+
+1) Fassung gemäss V des Obergericht vom 23. November 2011, in Kraft gesetzt
+
+auf den 1. Januar 2012.
+
+2) Fassung gemäss V des Obergerichts vom 27. Mai 2010, in Kraft gesetzt auf den
+
+1. Januar 2011.
+
+1/2012
+
+5
+
+271.31
+
+Information in Zivil- und Strafgerichtsverfahren - V des Obergerichts
+
+5.
+6.
+
+Dokumente
+
+Berichtigung
+
+Abmeldung
+
+Sanktionen
+
+6
+
+die Namensnennung notwendig ist, um eine für Dritte nachteilige
 Verwechslung zu vermeiden, oder
-6. der Name der betroffenen Person im Zusammenhang mit den in
+der Name der betroffenen Person im Zusammenhang mit den in
 Frage stehenden Vorgängen in der Öffentlichkeit schon bekannt ist.
+
 § 15
 Aufgrund der Zulassung erhaltene Dokumente wie Tagesordnungen,
 Anklageschriften, Rechtsschriften und Entscheide sowie andere Aktenstücke sind ausschliesslich zum persönlichen Gebrauch der zugelassenen
@@ -271,29 +319,6 @@ missverständlicher Berichterstattung von den zugelassenen Medienleuten
 eine Berichtigung verlangen. Wird die Berichtigung nicht publiziert, kann
 seitens des Gerichts eine Gegendarstellung im betreffenden Medium, in
 anderen Medien oder im Internet veranlasst werden.
-
-Namensnennung
-
-Dokumente
-
-Berichtigung
-
-1) Fassung gemäss V des Obergerichts vom 27. Mai 2010, in Kraft gesetzt auf den
-
-1. Januar 2011.
-
-1/2011
-
-5
-
-271.31
-
-Abmeldung
-
-Sanktionen
-
-Information in Zivil- und Strafgerichtsverfahren - V des Obergerichts
-
 § 17
 Wer die Akkreditierungsvoraussetzungen nicht mehr erfüllt, insbesondere
 nicht mehr für die Medien tätig ist, hat dies der Obergerichtskanzlei
@@ -306,26 +331,23 @@ Medienleuten, welche gegen die für die Berichterstattung geltenden
 Bestimmungen verstossen, kann das Obergericht in schwerwiegenden
 Fällen oder im Wiederholungsfall die Zulassung entziehen; in leichteren
 Fällen werden sie verwarnt.
-3
-Als schwerwiegend gelten insbesondere die grobe Verletzung von
-öffentlichen oder privaten Interessen, die Missachtung von konkreten
-Auflagen der Gerichte und von Sperrfristen, die Weitergabe von
-Unterlagen an Unbefugte und Verstösse gegen Artikel 5 Absatz 2 des
-Opferhilfegesetzes 1).
+1
+
+1/2012
+
+Information in Zivil- und Strafgerichtsverfahren - V des Obergerichts
+
+271.31
+
+1)3 Als schwerwiegend gelten insbesondere die grobe Verletzung von öffentlichen oder privaten Interessen, die Missachtung von konkreten
+Auflagen der Gerichte und von Sperrfristen sowie die Weitergabe von
+Unterlagen an Unbefugte.
 4
 Die Strafverfolgung wegen unberechtigter Veröffentlichung nach
 Artikel 293 des Strafgesetzbuches 2) sowie die Disziplinarbefugnisse
 gemäss den Prozessordnungen bleiben vorbehalten.
-1
 
 III. Information der Öffentlichkeit
-Bekanntmachung
-öffentlicher
-Verhandlungen
-
-Öffentliche
-Urteilsverkündung
-
 § 19
 1
 Die Termine und der Verhandlungsgegenstand der öffentlichen Verhandlungen der Zivil- und Strafgerichte werden ohne Namensnennung im
@@ -335,96 +357,106 @@ Internet publiziert und auf Anfrage bekannt gegeben.
 gemacht werden; solche Angaben müssen die Unschuldsvermutung
 wahren und dürfen keine Rückschlüsse auf die Identität von Verfahrensbeteiligten zulassen.
 § 20
-1
 Die Verkündung von Endentscheiden erfolgt entsprechend den Prozessordnungen mündlich oder schriftlich.
-
-1) SR 312.5
-2) SR 311.0
-
-6
-
-1/2011
-
-Information in Zivil- und Strafgerichtsverfahren - V des Obergerichts
-
-271.31
-
+2
 Für die mündliche Urteilseröffnung kann ein gesonderter Termin festgesetzt werden.
 3
 Erfolgt bei öffentlich verhandelten Zivil- oder Strafsachen keine mündliche Urteilsverkündung, können Privatpersonen innerhalb eines Monats
 ab der letzten Zustellung des Entscheids an die Parteien auf der Gerichtskanzlei nach Voranmeldung Einsicht in den Entscheid nehmen. Die
 Akteneinsicht kann auf Teile des Entscheids beschränkt werden, wenn der
 Schutz der Persönlichkeit von Prozessbeteiligten oder Dritten dies erfordert.
-2
-
-§ 21
 1
-In Fällen, an denen die Öffentlichkeit erhebliches Interesse hat, schaffen
-die Gerichtsvorsitzenden die Voraussetzungen für eine sachgerechte Berichterstattung; sie können die Gerichtsberichterstatter während des Verfahrens oder nach Ausfällung des Entscheids durch zusammenfassende
-Mitteilungen orientieren.
-1)2 In Fällen, in welchen die Öffentlichkeit von der Verhandlung
-ausgeschlossen war, sorgen die Gerichtsvorsitzenden, soweit es sich um
-strafrechtliche Verfahren handelt, durch Mitteilungen an die
-Gerichtsberichterstatter über die ausgefällten Entscheide für eine der
-Sache angemessene Information der Öffentlichkeit, wobei stets die
-Identität der Verurteilten und der Schutz der Opfer und Geschädigten zu
-wahren ist. Aus triftigen Gründen, insbesondere wenn bei einer
-Medienmitteilung die konkrete Gefahr besteht, dass die Identität der
-Opfer und Geschädigten bekannt oder ihre Interessen oder die
-Persönlichkeitsrechte Dritter in anderer Weise erheblich beeinträchtigt
-werden könnten, kann die Orientierung der Öffentlichkeit kurz gehalten
-oder ausnahmsweise darauf verzichtet werden.
-3
-Die Gerichte können für Medienmitteilungen und Pressekonferenzen die
-Beratung des Informationsdienstes der Staatskanzlei in Anspruch nehmen.
-§ 22
-Für den Kontakt mit den Medien und die Erteilung von Auskünften über
-Verfahren sind die Gerichtsvorsitzenden zuständig. Sie können diese
-Befugnis im Einzelfall an ein anderes Mitglied des Gerichts oder an eine
-Gerichtsschreiberin oder einen Gerichtsschreiber delegieren.
 
-Medienmitteilungen
+Bekanntmachung
+öffentlicher
+Verhandlungen
 
-Auskunfterteilung
+Öffentliche
+Urteilsverkündung
 
-1) Fassung gemäss V des Obergerichts vom 27. Mai 2010, in Kraft gesetzt auf den
+1) Fassung gemäss V des Obergericht vom 23. November 2011, in Kraft gesetzt
 
-1. Januar 2011.
+auf den 1. Januar 2012.
 
-1/2011
+2) SR 311.0
+
+1/2012
 
 7
 
 271.31
 
+Medienmitteilungen
+
+Auskunfterteilung
+
 Information in Zivil- und Strafgerichtsverfahren - V des Obergerichts
 
-IV. Information von Gerichten und Behörden
-Mitteilungen in
-Strafsachen
-
-Mitteilungen in
-Zivilsachen
-
-§ 23
+§ 21 1)
+In schriftlichen Verfahren in Zivilsachen können die Gerichtsvorsitzenden auf Anfrage hin den Medien Auskunft erteilen, sofern ein öffentliches
+Interesse besteht.
+2
+In schriftlichen Verfahren in Strafsachen können die Gerichtsvorsitzenden die Medien während des Verfahrens oder nach dessen Abschluss
+durch zusammenfassende Mitteilungen orientieren, wenn
+1. es um ein bedeutendes Delikt geht und die Tat besonders schwer
+wiegt, oder
+2. Personen des öffentlichen Lebens beschuldigt sind, strafbare Handlungen begangen zu haben, die mit ihrer Stellung und Verantwortung
+unvereinbar sind, oder
+3. das Verfahren Straftaten betrifft, welche die staatlichen Institutionen
+und ihre Glaubwürdigkeit in Frage stellen, oder
+4. die Medien über das Verfahren schon früher eingehend berichtet haben, oder
+5. das Verfahren oder dessen Hintergrund bereits öffentlich bekannt
+sind.
+3
+Werden Verhandlungen in Strafsachen nicht öffentlich durchgeführt, sorgen die Gerichtsvorsitzenden nach Möglichkeit durch Mitteilungen an die
+Medien über die ausgefällten Entscheide für eine angemessene Information der Öffentlichkeit. Auf solche Medienmitteilungen kann aus triftigen
+Gründen verzichtet werden, insbesondere zum Schutz der Identität und
+der Persönlichkeitsrechte der Betroffenen sowie der berechtigten Interessen Dritter.
+4
+Für Medienmitteilungen gilt § 12 Absatz 3 sinngemäss. Im Übrigen können Sperrfristen festgesetzt werden.
+5
+Die Gerichtsvorsitzenden können für die Abfassung von Medienmitteilungen die Beratung des Informationsdienstes der Staatskanzlei in Anspruch nehmen.
+6
+Medienmitteilungen werden in der Regel durch den Informationsdienst
+der Staatskanzlei elektronisch versandt.
 1
-Die Mitteilung rechtskräftiger Entscheide in Strafsachen an Behörden
+
+§ 22
+Für den Kontakt mit den Medien und die Erteilung von Auskünften über
+Verfahren sind die Gerichtsvorsitzenden zuständig. Sie können diese
+Befugnis im Einzelfall an ein anderes Mitglied des Gerichts oder an eine
+Gerichtsschreiberin oder einen Gerichtsschreiber delegieren.
+1) Fassung gemäss V des Obergericht vom 23. November 2011, in Kraft gesetzt
+
+auf den 1. Januar 2012.
+
+8
+
+1/2012
+
+Information in Zivil- und Strafgerichtsverfahren - V des Obergerichts
+
+271.31
+
+IV. Information von Gerichten und Behörden
+§ 23
+1)1 Die Mitteilung rechtskräftiger Entscheide in Strafsachen an Behörden
 des Bundes und der Kantone erfolgt gemäss der Mitteilungsverordnung
-des Bundes 1) und des übrigen Bundesrechts.
-2)2 Strafrichterliche Entscheide sind ausserdem mitzuteilen an
+des Bundes 2) und den übrigen Bestimmungen des Bundesrechts.
+3)2 Strafrichterliche Entscheide sind ausserdem mitzuteilen an
 1. die zuständige Dienststelle, wenn Bewährungshilfe angeordnet wird;
 2. das Migrationsamt bei Verurteilungen wegen Verstössen gegen
 ausländerrechtliche Vorschriften und bei Verurteilungen zu
 Geldstrafen von über 90 Tagessätzen oder einer entsprechenden
-Strafe gemäss Artikel 39 Absatz 2 des Strafgesetzbuchs 3);
+Strafe gemäss Artikel 39 Absatz 2 des Strafgesetzbuchs 4);
 3. die zuständige kantonale Verwaltungsbehörde bei Delikten gegen
 kantonales Verwaltungsstrafrecht und gegen Bundesverwaltungsrecht, dessen Vollzug dieser Verwaltungsbehörde obliegt;
 4. das Departement für Justiz und Sicherheit, wenn dem Staat
 Zahlungen aus Opferhilfe auferlegt werden.
-2)3 In den Fällen von Absatz 2 kann die Mitteilung vor Rechtskraft des
+3)3 In den Fällen von Absatz 2 kann die Mitteilung vor Rechtskraft des
 Entscheids erfolgen. Wird Bewährungshilfe angeordnet, ist die zuständige
 Dienststelle sofort nach Fällung des Entscheids zu informieren.
-2)4 ...
+3)4 ...
 § 24
 1
 Die Mitteilung rechtskräftiger Entscheide in Zivilsachen erfolgt nach
@@ -433,29 +465,45 @@ Rechts.
 2
 In Verfahren, welche die Belange unmündiger Kinder beschlagen, entscheiden die Gerichte nach freiem Ermessen, welchen Stellen der
 Entscheid zusätzlich mitgeteilt wird.
-2)3 Entscheide in Mietsachen sind der zuständigen Schlichtungsbehörde
+3)3 Entscheide in Mietsachen sind der zuständigen Schlichtungsbehörde
 zur Kenntnis zu bringen.
 
-1) SR 312.3
-2) Fassung gemäss V des Obergerichts vom 27. Mai 2010, in Kraft gesetzt auf den
+Mitteilungen in
+Strafsachen
+
+Mitteilungen in
+Zivilsachen
+
+1) Fassung gemäss V des Obergericht vom 23. November 2011, in Kraft gesetzt
+
+auf den 1. Januar 2012.
+
+2) SR 312.3
+3) Fassung gemäss V des Obergerichts vom 27. Mai 2010, in Kraft gesetzt auf den
 
 1. Januar 2011.
 
-3) SR 311.0
+4) SR 311.0
 
-8
+1/2012
 
-1/2011
-
-Information in Zivil- und Strafgerichtsverfahren - V des Obergerichts
+9
 
 271.31
+
+Information in Zivil- und Strafgerichtsverfahren - V des Obergerichts
 
 1)4 Die amtlichen Mitteilungen gemäss Zivilstandsverordnung 2) werden
 durch die Gerichtsschreiberin oder den Gerichtsschreiber unterzeichnet.
 Das Obergerichtspräsidium erlässt nach Absprache mit dem Zivilstandsinspektorat das entsprechende Formular.
 1)5 Teilrechtskraftbescheinigungen können seitens des Obergerichts in
 Briefform ausgestellt werden.
+
+Strafverfolgungsbehörden und
+Strafgerichte
+
+Zivilgerichte und
+Verwaltungsgerichte
 
 § 25
 1)1 Die
@@ -484,12 +532,6 @@ erhebliche öffentliche Interessen noch gewichtige Interessen von
 Privatpersonen entgegenstehen; die Einsicht kann vom Einverständnis der
 betroffenen Partei abhängig gemacht werden.
 
-Strafverfolgungsbehörden und
-Strafgerichte
-
-Zivilgerichte und
-Verwaltungsgerichte
-
 1) Fassung gemäss V des Obergerichts vom 27. Mai 2010, in Kraft gesetzt auf den
 
 1. Januar 2011.
@@ -498,20 +540,9 @@ Verwaltungsgerichte
 3) SR 311.0
 4) SR 312.0
 
-1/2011
+10
 
-9
-
-271.31
-
-Inländische
-Verwaltungsbehörden
-
-Ausländische
-Verwaltungsbehörden
-
-Gesuche und
-Verfahren
+1/2012
 
 Information in Zivil- und Strafgerichtsverfahren - V des Obergerichts
 
@@ -551,21 +582,43 @@ betroffenen Partei abhängig gemacht werden.
 Akteneinsichtsbegehren von Behörden sind schriftlich und unter Angabe
 der Gründe bei der zuständigen Stelle einzureichen. Die zuständige
 Behörde entscheidet nach pflichtgemässem Ermessen, inwieweit beteiligten Personen das rechtliche Gehör zu gewähren ist.
+
+271.31
+
+Inländische
+Verwaltungsbehörden
+
+Ausländische
+Verwaltungsbehörden
+
+Gesuche und
+Verfahren
+
 1) Fassung gemäss V des Obergerichts vom 27. Mai 2010, in Kraft gesetzt auf den
 
 1. Januar 2011.
 
 2) SR 312.0
 
-10
+1/2012
 
-1/2011
-
-Information in Zivil- und Strafgerichtsverfahren - V des Obergerichts
+11
 
 271.31
 
+Information in Zivil- und Strafgerichtsverfahren - V des Obergerichts
+
 V. Information von Privaten
+Akteneinsicht
+in hängigen
+Verfahren
+
+Akteneinsicht bei
+erledigten und
+vom Gericht
+archivierten
+Verfahren
+
 § 29
 1
 Privatpersonen, insbesondere Versicherungsgesellschaften, ist in Strafverfahren Akteneinsicht nur dann zu gewähren, wenn sie durch eine zu
@@ -602,16 +655,6 @@ Persönlichkeit von Prozessbeteiligten oder Dritten dies erfordert.
 Anwältinnen und Anwälten sind archivierte Akten auszuleihen, wenn sie
 ein schutzwürdiges Interesse glaubhaft machen.
 
-Akteneinsicht
-in hängigen
-Verfahren
-
-Akteneinsicht bei
-erledigten und
-vom Gericht
-archivierten
-Verfahren
-
 1) SR 830.1
 2) Fassung gemäss V des Obergerichts vom 27. Mai 2010, in Kraft gesetzt auf den
 
@@ -619,33 +662,25 @@ Verfahren
 
 3) SR 312.0
 
-1/2011
+12
 
-11
-
-271.31
+1/2012
 
 Information in Zivil- und Strafgerichtsverfahren - V des Obergerichts
-
-Akteneinsicht bei
-im Staatsarchiv
-archivierten
-Akten
 
 § 31
 Über Einsichtsgesuche betreffend Akten, die bereits an das Staatsarchiv
 abgeliefert wurden, entscheidet das Staatsarchiv nach den entsprechenden
 Vorschriften.
 
+271.31
+
+Akteneinsicht bei
+im Staatsarchiv
+archivierten
+Akten
+
 VI. Veröffentlichung von Entscheiden 1)
-Abgabe von
-Entscheiden bei
-erledigten
-Verfahren
-
-Veröffentlichung
-von Entscheiden
-
 § 31a 1)
 Für Institutionen und Organisationen, welche ein wissenschaftliches
 Interesse nachweisen und Gewähr für eine sachgerechte Verwendung
@@ -658,13 +693,15 @@ Medien darf nur mit Genehmigung des Präsidiums des betreffenden
 Gerichts erfolgen. In der Veröffentlichung ist ein entsprechender Vermerk
 aufzunehmen, wenn ein Entscheid noch nicht rechtskräftig ist.
 
+Abgabe von
+Entscheiden bei
+erledigten
+Verfahren
+
+Veröffentlichung
+von Entscheiden
+
 VII. Schlussbestimmungen 1)
-Aufhebung
-bisherigen
-Rechtes
-
-Inkrafttreten
-
 § 32
 1
 Die Verordnung des Obergerichts über die Gerichtsberichterstattung vom
@@ -676,10 +713,16 @@ und die Geschäftsführung der unteren gerichtlichen Behörden vom
 § 33
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
+Aufhebung
+bisherigen
+Rechtes
+
+Inkrafttreten
+
 1) Fassung gemäss V des Obergerichts vom 27. Mai 2010, in Kraft gesetzt auf den
 
 1. Januar 2011.
 
-12
+1/2012
 
-1/2011
+13
