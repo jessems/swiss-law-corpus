@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/253"
 title: "Zollverordnung des BAZG vom 4. April 2007 (ZV-BAZG)"
 short: "ZV-BAZG"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/253/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-253-20110101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/253/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-253-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Zollverordnung der EZV
 631.013
 
 (ZV-EZV)
-vom 4. April 2007 (Stand am 1. Januar 2011)
+vom 4. April 2007 (Stand am 1. Januar 2012)
 
 Die Eidgenössische Zollverwaltung (EZV),
 gestützt auf die Artikel 24 Absatz 4, 25 Absatz 3, 28 Absatz 2, 29 Absatz 1,
@@ -115,22 +115,20 @@ Obligatorium
 
 1 Die elektronische Zollanmeldung ist obligatorisch für:
 
-a.
-
+a.3 landwirtschaftliche Erzeugnisse, die in Anhang 1 der Agrareinfuhrverordnung vom 26. Oktober 20114 enthalten sind;
 3
+4
 
 2
 
-landwirtschaftliche Erzeugnisse, die in einem der Anhänge der Agrareinfuhrverordnung vom 7. Dezember 19983 oder in einer marktordnungsspezi-
-
+Fassung gemäss Anhang 7 Ziff. 3 der Agrareinfuhrverordnung vom 26. Okt. 2011, in
+Kraft seit 1. Jan. 2012 (AS 2011 5325).
 SR 916.01
 
 Zollverordnung der EZV
 
 631.013
 
-fischen Produkteverordnung der Landwirtschaftsgesetzgebung enthalten
-sind;
 b.
 
 Waren, die nur in beschränkten Mengen ein- oder ausgeführt werden dürfen
@@ -138,12 +136,12 @@ Waren, die nur in beschränkten Mengen ein- oder ausgeführt werden dürfen
 
 c.
 
-gebrannte Wasser nach Artikel 2 des Alkoholgesetzes vom 21. Juni 19324,
+gebrannte Wasser nach Artikel 2 des Alkoholgesetzes vom 21. Juni 19325,
 die in ein Steuerlager verbracht werden;
 
-d.5 Treibstoffe aus erneuerbaren Rohstoffen mit Steuererleichterung nach Artikel 12b des Mineralölsteuergesetzes vom 21. Juni 19966.
+d.6 Treibstoffe aus erneuerbaren Rohstoffen mit Steuererleichterung nach Artikel 12b des Mineralölsteuergesetzes vom 21. Juni 19967.
 1bis Die summarische Anmeldung nach Artikel 10 des Abkommens vom 25. Juni
-20097 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
+20098 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
 Gemeinschaft über die Erleichterung der Kontrollen und Formalitäten im Güterverkehr und über zollrechtliche Sicherheitsmassnahmen erfolgt elektronisch und ist
 obligatorisch für Waren, die:
 
@@ -155,7 +153,7 @@ hat, ins Zollgebiet verbracht werden;
 b.
 
 aus dem Zollgebiet nach Staaten, mit denen die Schweiz kein Abkommen
-abgeschlossen hat, verbracht werden.8
+abgeschlossen hat, verbracht werden.9
 
 1ter Anmeldepflichtige Person ist:
 
@@ -166,16 +164,16 @@ Person nach Artikel 75 Buchstabe b ZV;
 
 b.
 
-für Waren nach Absatz 1bis Buchstabe b eine der anmeldepflichtigen Personen nach Artikel 26 ZG.9
+für Waren nach Absatz 1bis Buchstabe b eine der anmeldepflichtigen Personen nach Artikel 26 ZG.10
 
 2 Vom Obligatorium der elektronischen Zollanmeldung ausgenommen sind:
 
-4
 5
 6
 7
 8
 9
+10
 
 a.
 
@@ -201,11 +199,16 @@ e.
 Naturwein, wenn er ausserhalb der Öffnungszeiten der Zollstelle, die für die
 Veranlagung von Handelswaren gelten, zum Ausserkontingentszollansatz
 angemeldet wird;
+
+f.
+
+Naturwein im Rahmen des «contingent particulier»;
+
 SR 680
 Eingefügt durch Ziff. I der V der EZV vom 10. April 2008, in Kraft seit 1. Juli 2008
 (AS 2008 2119).
 SR 641.61
-SR 0.631.242.05; BBl 2009 8953
+SR 0.631.242.05
 Eingefügt durch Ziff. I der V der EZV vom 16. Dez. 2010, in Kraft seit 1. Jan. 2011
 (AS 2011 5).
 Eingefügt durch Ziff. I der V der EZV vom 16. Dez. 2010, in Kraft seit 1. Jan. 2011
@@ -217,14 +220,10 @@ Eingefügt durch Ziff. I der V der EZV vom 16. Dez. 2010, in Kraft seit 1. Jan. 
 
 Zollordnung im Allgemeinen
 
-f.
-
-Naturwein im Rahmen des «contingent particulier»;
-
 g.
 
 Naturwein aus dem eigenen Rebberg nach Artikel 22 der Weinverordnung
-vom 7. Dezember 199810;
+vom 7. Dezember 199811;
 
 h.
 
@@ -271,9 +270,9 @@ a.
 
 b.
 
-dafür sorgen, dass die EZV auf die nach den Artikeln 94–98 ZV aufbewahrten Daten und Dokumente vom Zollgebiet aus zugreifen kann.11
+dafür sorgen, dass die EZV auf die nach den Artikeln 94–98 ZV aufbewahrten Daten und Dokumente vom Zollgebiet aus zugreifen kann.12
 
-2 …12
+2 …13
 3 Wenn die OZD die anmeldepflichtige Person zur elektronischen Zollanmeldung
 
 zulässt, muss die Person die zugeführten, gestellten und summarisch angemeldeten
@@ -287,12 +286,14 @@ Entzug der Zulassung
 (Art. 28 Abs. 2 ZG)
 
 Die OZD entzieht die Zulassung zur elektronischen Zollanmeldung, wenn die zugelassene Person:
-10
+a.
 11
 12
+13
 
 4
 
+die Voraussetzungen für die Zulassung nicht mehr erfüllt;
 [AS 1999 86, 2002 1097, 2003 1757 4915, 2005 2159, 2007 1469 Anhang 4 Ziff. 53.
 AS 2007 6267 Art. 49]. Siehe heute: die V vom 14. Nov. 2007 (SR 916.140).
 Eingefügt durch Ziff. I der V der EZV vom 27. Febr. 2009, in Kraft seit 1. April 2009
@@ -303,10 +304,6 @@ Aufgehoben durch Ziff. I der V der EZV vom 27. Febr. 2009, mit Wirkung seit
 Zollverordnung der EZV
 
 631.013
-
-a.
-
-die Voraussetzungen für die Zulassung nicht mehr erfüllt;
 
 b.
 
@@ -424,18 +421,19 @@ der Zollstelle einen Ausdruck der Zollanmeldung und die erforderlichen Begleitdo
 Zollstelle einen Ausdruck der Zollanmeldung und die erforderlichen Begleitdokumente vorlegen. Die Waren gelten als freigegeben.
 4 Lautet das Selektionsergebnis «frei ohne», so muss die anmeldepflichtige Person
 
-der Zollstelle allfällige Transitdokumente, Ursprungsnachweise im Sinne der Ursprungsregelnverordnung vom 17. April 199613 sowie Bewilligungen der OZD für
+der Zollstelle allfällige Transitdokumente, Ursprungsnachweise im Sinne der Ursprungsregelnverordnung vom 17. April 199614 sowie Bewilligungen der OZD für
 die aktive oder passive Veredelung vorlegen. Die Waren gelten als freigegeben.
 5 Lautet das Selektionsergebnis «frei ohne/mit NZE», so muss die anmeldepflichtige
 
 Person zum Vollzug der nichtzollrechtlichen Erlasse des Bundes allfällige Zeugnisse
 oder Bescheinigungen sowie allfällige Dokumente nach Absatz 4 der Zollstelle
 vorlegen. Die Waren gelten für die EZV als freigegeben. Jedoch muss die anmeldepflichtige Person sie gegebenenfalls den zuständigen Kontrollorganen übergeben.
-13
+14
 
 6
 
-SR 946.39
+[AS 1996 1540, 1998 2035, 2004 1451, 2008 1833 Anhang Ziff. 4. AS 2011 1415 Art.
+48]. Siehe heute: die V vom 30. März 2011 (SR 946.39).
 
 Zollverordnung der EZV
 
@@ -495,13 +493,13 @@ Zollanmeldung berichtigt oder ergänzt wird.
 2 Die anmeldepflichtige Person muss die berichtigte oder ergänzte Zollanmeldung
 
 spätestens am zehnten Arbeitstag nach der Zurückweisung erneut vorlegen. In
-begründeten Fällen kann die Zollstelle diese Frist verlängern.14
+begründeten Fällen kann die Zollstelle diese Frist verlängern.15
 3 Reicht die anmeldepflichtige Person die berichtigte oder ergänzte Zollanmeldung
 
 nicht fristgerecht ein, so kann die Zollstelle auf die Waren den höchsten Zollansatz
 und die höchsten Bemessungsgrundlagen, die nach ihrer Art anwendbar sind, anwenden.
 
-14
+15
 
 Fassung gemäss Ziff. I der V der EZV vom 10. April 2008, in Kraft seit 1. Juli 2008
 (AS 2008 2119).
@@ -509,7 +507,7 @@ Fassung gemäss Ziff. I der V der EZV vom 10. April 2008, in Kraft seit 1. Juli 
 7
 
 631.013
-Art. 20a15
+Art. 20a16
 
 Zollordnung im Allgemeinen
 
@@ -520,7 +518,7 @@ Die elektronische Veranlagungsverfügung wird auf dem EDV-System der EZV
 aufgeschaltet und gilt ab diesem Zeitpunkt als eröffnet. Sobald die anmeldepflichtige
 Person die Veranlagungsverfügung abholt, wird dies im EDV-System der EZV
 festgehalten.
-Art. 20b16
+Art. 20b17
 
 Rückgabe der Veranlagungsverfügung
 (Art. 174 ZV)
@@ -562,8 +560,8 @@ muss dies mit Tinte oder Kugelschreiber und in Druckschrift geschehen.
 
 auf der Zollanmeldung mit ihrer Unterschrift beglaubigen.
 
-15
 16
+17
 
 8
 
@@ -601,7 +599,7 @@ b.
 
 die anmeldepflichtige Person sie in einer von der Zollkreisdirektion zugelassenen Anmeldebox deponiert hat.
 
-3a. Abschnitt:17 Zollanmeldung im Grenzzonenverkehr
+3a. Abschnitt:18 Zollanmeldung im Grenzzonenverkehr
 Art. 24a
 
 Voranmeldung im landwirtschaftlichen Bewirtschaftungsverkehr
@@ -636,7 +634,7 @@ der in der Voranmeldung angegebenen Einfuhrzeit einzuführen.
 angegebenen Zeit oder des angegebenen Ortes des Grenzübertritts, sowie bezüglich
 der Art und Menge der gemeldeten Waren mitteilen. Diese Mitteilung kann schriftlich oder telefonisch erfolgen; sie muss vor der Wareneinfuhr bei der Zollstelle
 eintreffen. Für telefonisch mitgeteilte Änderungen kann die Zollstelle eine schriftliche Bestätigung oder die nachträgliche Vorlage eines Nachweises verlangen.
-17
+18
 
 Eingefügt durch Ziff. I der V der EZV vom 11. April 2008 (AS 2008 1811).
 
@@ -667,9 +665,9 @@ Waren des Reiseverkehrs;
 b.
 
 immatrikulierte Beförderungsmittel, für die Anlage C des Übereinkommens
-vom 26. Juni 199018 über die vorübergehende Verwendung weder eine Zollanmeldung noch eine Sicherheitsleistung verlangt;
+vom 26. Juni 199019 über die vorübergehende Verwendung weder eine Zollanmeldung noch eine Sicherheitsleistung verlangt;
 
-c.19 ausländische Sachentransportanhänger, die nach Artikel 34 Absatz 2bis ZV
+c.20 ausländische Sachentransportanhänger, die nach Artikel 34 Absatz 2bis ZV
 für grenzüberschreitende Beförderungen vorübergehend verwendet werden
 dürfen.
 2 Die Zollstelle kann die anmeldepflichtige Person von der mündlichen Zollanmel-
@@ -700,8 +698,8 @@ Grüner Durchgang
 
 Die Zollkreisdirektion kann an Zollstellen einen grünen Durchgang für die Zollanmeldung zulassen, wenn die betrieblichen Verhältnisse der Zollstelle es erlauben.
 
-18
 19
+20
 
 10
 
@@ -756,7 +754,7 @@ Benutzen der grünen Sichtzollanmeldung
 1 Die Fahrzeugführerin oder der Fahrzeugführer darf die grüne Sichtzollanmeldung
 
 nur benutzen, wenn sie oder er ein immatrikuliertes privates Beförderungsmittel
-führt, für das Anlage C des Übereinkommens vom 26. Juni 199020 über die vorübergehende Verwendung weder eine Zollanmeldung noch eine Sicherheitsleistung
+führt, für das Anlage C des Übereinkommens vom 26. Juni 199021 über die vorübergehende Verwendung weder eine Zollanmeldung noch eine Sicherheitsleistung
 verlangt, und wenn alle mitgeführten Waren:
 a.
 
@@ -785,7 +783,7 @@ Passieren der Zollgrenze gilt die Zollanmeldung als angenommen.
 
 aufgeführte Waren ins Zollgebiet oder aus dem Zollgebiet, so muss sie oder er die
 Waren nach den allgemeinen Bestimmungen der Zollgesetzgebung anmelden.
-20
+21
 
 SR 0.631.24
 
@@ -887,7 +885,7 @@ weder zeugnis- noch bewilligungspflichtig sind.
 2 Das Verbringen von Waren nach Absatz 1 mit einem Beförderungsmittel ist nur
 
 zulässig, wenn es sich um ein immatrikuliertes Beförderungsmittel handelt, für das
-Anlage C des Übereinkommens vom 26. Juni 199021 über die vorübergehende
+Anlage C des Übereinkommens vom 26. Juni 199022 über die vorübergehende
 Verwendung weder eine Zollanmeldung noch eine Sicherheitsleistung verlangt.
 3 Das Passieren der Zollgrenze gilt als Zollanmeldung. Mit dem Passieren der Zoll-
 
@@ -930,15 +928,15 @@ weder zeugnis- noch bewilligungspflichtig sind.
 3 Das Verbringen von Waren nach Absatz 2 mit einem Beförderungsmittel ist nur
 
 zulässig, wenn es sich um ein immatrikuliertes Beförderungsmittel handelt, für das
-Anlage C des Übereinkommens vom 26. Juni 199022 über die vorübergehende
+Anlage C des Übereinkommens vom 26. Juni 199023 über die vorübergehende
 Verwendung weder eine Zollanmeldung noch eine Sicherheitsleistung verlangt.
 4 Mit dem Passieren der Zollgrenze gilt die Zollanmeldung als angenommen.
 5 Verbringt die anmeldepflichtige Person andere als in Absatz 2 aufgeführte Waren
 
 ins Zollgebiet oder aus dem Zollgebiet, so muss sie diese nach den allgemeinen
 Bestimmungen der Zollgesetzgebung anmelden.
-21
 22
+23
 
 SR 0.631.24
 SR 0.631.24
@@ -996,7 +994,7 @@ Art. 39
 
 Zahlungsweise
 (Art. 42 Abs. 1 Bst. a und d sowie 73 Abs. 3 ZG; Art. 15 Abs. 1 Bst. a der Zollverordnung
-des EFD vom 4. April 200723)
+des EFD vom 4. April 200724)
 
 Die zugelassene Versenderin oder der zugelassene Versender beziehungsweise die
 zugelassene Empfängerin oder der zugelassene Empfänger muss die Zollschuld
@@ -1011,7 +1009,7 @@ der erforderlichen Begleitdokumente
 1 Nach Bekanntgabe des Selektionsergebnisses muss die zugelassene Versenderin
 
 oder der zugelassene Versender beziehungsweise die zugelassene Empfängerin oder
-23
+24
 
 14
 
@@ -1264,7 +1262,7 @@ a.
 
 den Angehörigen des Grenzwachtkorps;
 
-b.24
+b.25
 
 den Mitarbeiterinnen und Mitarbeitern der Sektion Zollfahndung der Zollkreisdirektionen und der Abteilung Strafsachen der OZD;
 
@@ -1282,11 +1280,11 @@ Aufhebung bisherigen Rechts
 Folgende Erlasse werden aufgehoben:
 1.
 
-Verordnung der Oberzolldirektion vom 19. November 198725 über Privatlagerwaren;
+Verordnung der Oberzolldirektion vom 19. November 198726 über Privatlagerwaren;
 
 2.
 
-Reglement der Oberzolldirektion vom 25. Oktober 196726 über die Zollbehandlung des vom Bund eingeführten Zivilschutzmaterials.
+Reglement der Oberzolldirektion vom 25. Oktober 196727 über die Zollbehandlung des vom Bund eingeführten Zivilschutzmaterials.
 
 Art. 63
 
@@ -1294,9 +1292,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2007 in Kraft.
 
-24
 25
 26
+27
 
 Fassung gemäss Ziff. I der V der EZV vom 16. Dez. 2010, in Kraft seit 1. Jan. 2011
 (AS 2011 5).
@@ -1315,9 +1313,9 @@ Anhang
 Erteilung von Bewilligungen durch die Zollstellen
 Die Veredelung der nachfolgend aufgeführten Waren wird von den Zollstellen
 bewilligt, sofern die Veranlagung im Verfahren nach den Artikeln 1 und 2 der
-Verordnung des EFD vom 4. April 200727 über den Veredelungsverkehr erfolgt:
+Verordnung des EFD vom 4. April 200728 über den Veredelungsverkehr erfolgt:
 
-27
+28
 
 20
 
