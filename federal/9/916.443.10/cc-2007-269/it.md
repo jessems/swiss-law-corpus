@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/269"
 title: "Ordinanza del 18 aprile 2007 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali (OITE)"
 short: "OITE"
 lang: "it"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/269/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-269-20110701-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/269/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-269-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali
 (OITE)
-del 18 aprile 2007 (Stato 1° luglio 2011)
+del 18 aprile 2007 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 14 e 15 della legge federale del 16 dicembre 20051 sulla protezione
@@ -1158,10 +1158,11 @@ Art. 35
 Formazione, perfezionamento e aggiornamento nel servizio
 veterinario di confine
 
-1 Le persone di cui all’articolo 34 capoverso 2 lettere b–d devono avere conseguito
+1 Le persone di cui all’articolo 34 capoverso 2 lettere b–d devono soddisfare le
 
-una formazione di cui all’ordinanza del 24 gennaio 200769 concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio
-veterinario pubblico.
+esigenze dell’ordinanza del 16 novembre 201169 concernente la formazione, il
+perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario
+pubblico.70
 2 Gli assistenti specializzati ufficiali sono formati dai veterinari ufficiali.
 3 I veterinari dirigenti tengono un registro sulla formazione.
 4 L’UFV organizza, in collaborazione con l’UFSP e l’Amministrazione delle doga-
@@ -1169,23 +1170,27 @@ veterinario pubblico.
 ne, corsi di formazione e perfezionamento per il servizio veterinario di confine
 sull’esecuzione della legislazione sulle epizoozie, sulla protezione degli animali,
 sulle derrate alimentari e della legislazione doganale.
-Art. 3670
+Art. 3671
 
 Posti d’ispezione frontalieri riconosciuti
 
 1 I posti d’ispezione frontalieri riconosciuti sono elencati nell’Accordo. L’Accordo
 
 stabilisce inoltre le categorie di animali e prodotti animali che possono essere controllate e i posti d’ispezione frontalieri abilitati ad effettuare tali controlli.
-2 L’UFV stabilisce quali prodotti non menzionati all’articolo 1 capoverso 1 lettere b–g possono essere parimenti controllati nei locali del posto d’ispezione frontaliero.
 
 68
 69
 70
 
+71
+
 16
 
 Introdotto dal n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2008 4157).
 RS 916.402
+Nuovo testo giusta il n. II 7 dell’all. 2 all’O del 16 nov. 2011 concernente la formazione,
+il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario
+pubblico, in vigore dal 1° gen. 2012 (RU 2011 5803).
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4157).
 
@@ -1193,10 +1198,11 @@ Importazione, il transito ed esportazione di animali e prodotti animali
 
 916.443.10
 
+2 L’UFV stabilisce quali prodotti non menzionati all’articolo 1 capoverso 1 lettere b–g possono essere parimenti controllati nei locali del posto d’ispezione frontaliero.
 3I
 
 posti d’ispezione frontalieri devono trovarsi nell’area ufficiale di un ufficio
-doganale di cui all’articolo 29 capoverso 1 lettera c della legge del 18 marzo 200571
+doganale di cui all’articolo 29 capoverso 1 lettera c della legge del 18 marzo 200572
 sulle dogane.
 
 4 Un posto d’ispezione frontaliero deve disporre delle installazioni necessarie allo
@@ -1245,25 +1251,25 @@ Coordinamento
 
 altri servizi per registrare, ai fini di un controllo veterinario completo, tutte le informazioni utili sugli animali e i prodotti animali oggetto d’importazione, transito ed
 esportazione, in particolare:
-
-71
-
 a.
 
+72
+
 le informazioni a disposizione degli uffici doganali;
-
-b.
-
-le informazioni sui manifesti di carico degli aeromobili, sulle lettere di vettura aerea e su altri documenti di trasporto;
 
 RS 631.0
 
 17
 
 916.443.10
-c.
 
 Agricoltura
+
+b.
+
+le informazioni sui manifesti di carico degli aeromobili, sulle lettere di vettura aerea e su altri documenti di trasporto;
+
+c.
 
 altre informazioni sulle partite soggette all’obbligo di controllo accessibili
 alle imprese che prestano servizi di sdoganamento su incarico degli esercenti
@@ -1278,7 +1284,7 @@ Art. 39
 
 Controllo veterinario di confine
 
-1 Il DFE stabilisce per quali voci della tariffa doganale72 è prescritto un controllo
+1 Il DFE stabilisce per quali voci della tariffa doganale73 è prescritto un controllo
 
 veterinario di confine.
 2 Il controllo veterinario di confine include il controllo documentale, il controllo
@@ -1307,7 +1313,7 @@ di una partita proveniente da un Paese terzo mediante un’annotazione nel DVCE.
 
 a.
 
-…73
+…74
 
 b.
 
@@ -1324,11 +1330,8 @@ Contestazione di partite
 1 Il servizio veterinario di confine contesta le partite di animali e prodotti animali
 
 non regolamentari.
-2 Il servizio veterinario di confine decide e registra nel DVCE una delle misure
-
-seguenti:
-72
 73
+74
 
 18
 
@@ -1337,6 +1340,11 @@ Abrogata dal n. I dell’O del 27 ago. 2008, con effetto dal 1° ott. 2008 (RU 2
 
 Importazione, il transito ed esportazione di animali e prodotti animali
 
+916.443.10
+
+2 Il servizio veterinario di confine decide e registra nel DVCE una delle misure
+
+seguenti:
 a.
 
 respingimento;
@@ -1353,12 +1361,10 @@ d.
 
 confisca.
 
-916.443.10
-
 3 Il servizio veterinario di confine decide a seconda della situazione e dopo aver
 sentito la persona soggetta all’obbligo di dichiarazione.
-4 La disposizione delle misure è regolata dall’ordinanza del 18 aprile 200774 concernente l’importazione e il transito per via aerea di animali provenienti da Paesi terzi e
-dall’ordinanza del 18 aprile 200775 concernente l’importazione e il transito per via
+4 La disposizione delle misure è regolata dall’ordinanza del 18 aprile 200775 concernente l’importazione e il transito per via aerea di animali provenienti da Paesi terzi e
+dall’ordinanza del 18 aprile 200776 concernente l’importazione e il transito per via
 aerea di prodotti animali provenienti da Paesi terzi.
 5 Il servizio veterinario di confine annulla i certificati apponendo su ogni pagina un
 
@@ -1377,18 +1383,12 @@ veterinario di confine devono essere rafforzati.
 mento dei controlli per tutte le partite aventi la stessa origine. Esso ordina il sequestro delle dieci partite successive e il loro rilascio soltanto in caso di esito favorevole
 degli esami di laboratorio. L’UFV collabora con i dirigenti dei posti d’ispezione
 frontalieri dell’Unione europea e coordina la registrazione delle dieci partite da
-sequestrare.76
+sequestrare.77
 3 In caso di rischio generale elevato che nella regione o nel Paese d’origine le norme
 
 igieniche riguardanti le derrate alimentari non vengano rispettate, l’UFV può ordinare che i prodotti animali provenienti da questa regione o Paese siano sottoposti a
-esami di laboratorio ad ogni importazione o transito in uno Stato membro dell’Unione europea e siano rilasciati soltanto in caso di esito favorevole di tali esami.77
+esami di laboratorio ad ogni importazione o transito in uno Stato membro dell’Unione europea e siano rilasciati soltanto in caso di esito favorevole di tali esami.78
 
-Capitolo 7: Tasse
-Art. 43
-1 Le tasse per le prestazioni di servizi dell’UFV sono disciplinate dall’ordinanza del
-
-30 ottobre 198578 sulle tasse dell’Ufficio federale di veterinaria.
-74
 75
 76
 77
@@ -1400,7 +1400,6 @@ RS 916.443.12
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4157).
 Introdotto dal n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2008 4157).
-RS 916.472
 
 19
 
@@ -1408,10 +1407,15 @@ RS 916.472
 
 Agricoltura
 
+Capitolo 7: Tasse
+Art. 43
+1 Le tasse per le prestazioni di servizi dell’UFV sono disciplinate dall’ordinanza del
+
+30 ottobre 198579 sulle tasse dell’Ufficio federale di veterinaria.
 1bis L’importatore deve farsi carico di tutti i costi generati durante l’importazione o il
 transito dai provvedimenti e controlli disposti dalla Confederazione o dai Cantoni.
 Deve inoltre sostenere i costi degli esami di laboratorio di cui all’articolo 42 capoversi 2 e 3 e degli esami di laboratorio disposti nell’ambito di controlli a campione,
-se l’esito di tali esami è sfavorevole.79
+se l’esito di tali esami è sfavorevole.80
 2 Le partite vengono rilasciate dal servizio veterinario di confine soltanto quando è
 
 garantito il pagamento dei costi per i provvedimenti seguenti:
@@ -1435,9 +1439,9 @@ e
 
 e.
 
-l’immagazzinamento, la riesportazione, l’eliminazione o l’eventuale trattamento finalizzato alla riduzione del rischio residuo.80
+l’immagazzinamento, la riesportazione, l’eliminazione o l’eventuale trattamento finalizzato alla riduzione del rischio residuo.81
 
-3 Gli esami di laboratorio sono fatturati dal laboratorio incaricato.81
+3 Gli esami di laboratorio sono fatturati dal laboratorio incaricato.82
 4 I Cantoni possono riscuotere tasse conformemente al diritto cantonale per le pre-
 
 stazioni di servizi fornite in esecuzione della presente ordinanza. È fatto salvo
@@ -1449,16 +1453,7 @@ Art. 44
 Decisioni
 
 I permessi e le altre decisioni menzionate nella presente ordinanza sono disciplinati
-dalla legge federale del 20 dicembre 196882 sulla procedura amministrativa.
-Art. 45
-
-Rimedi giuridici
-
-1 Contro le decisioni del servizio veterinario di confine la persona soggetta all’ob-
-
-bligo di dichiarazione e il proprietario degli animali o dei prodotti animali contestati
-possono fare opposizione per iscritto presso l’UFV entro cinque giorni. L’opposizione non ha effetto sospensivo; quest’ultimo può essere accordato dall’UFV su
-domanda.83
+dalla legge federale del 20 dicembre 196883 sulla procedura amministrativa.
 
 79
 80
@@ -1468,25 +1463,33 @@ domanda.83
 
 20
 
+RS 916.472
 Introdotto dal n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2008 4157).
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4157).
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4157).
 RS 172.021
-Nuovo testo giusta il n. II 3 dell’O del 14 mag. 2008, in vigore dal 1° giu. 2008
-(RU 2008 2275).
 
 Importazione, il transito ed esportazione di animali e prodotti animali
 
+Art. 45
+
 916.443.10
 
+Rimedi giuridici
+
+1 Contro le decisioni del servizio veterinario di confine la persona soggetta all’ob-
+
+bligo di dichiarazione e il proprietario degli animali o dei prodotti animali contestati
+possono fare opposizione per iscritto presso l’UFV entro cinque giorni. L’opposizione non ha effetto sospensivo; quest’ultimo può essere accordato dall’UFV su
+domanda.84
 2I
 
 ricorsi e le opposizioni rientranti nel campo d’applicazione della legge del
 9 ottobre 1992 sulle derrate alimentari sono disciplinati dagli articoli 52 e 55 di detta
 legge.
-Art. 4684
+Art. 4685
 
 Importazione, transito ed esportazione illegali di animali e
 prodotti animali
@@ -1517,28 +1520,21 @@ animali;
 b.
 
 per i prodotti animali: le analisi, il trattamento, l’eliminazione secondo le
-disposizioni dell’OESA85 o il respingimento.
+disposizioni dell’OESA86 o il respingimento.
 
 5 In caso di importazioni illegali secondo i capoversi 1–3, è promosso un persegui-
 
 mento penale ai sensi dell’articolo 48:
 a.
 
-dall’Amministrazione delle dogane, se sono violate anche le disposizioni
-doganali;
-
-b.
-
-dall’autorità cantonale che segue il caso o dal servizio veterinario di confine,
-se le disposizioni doganali non sono violate.
-
-6 L’autorità che ha ordinato il sequestro custodisce gli animali e i prodotti animali
-
-sequestrati in un luogo da essa designato, a spese e a rischio dell’autore dell’infrazione.
-
 84
 85
+86
 
+dall’Amministrazione delle dogane, se sono violate anche le disposizioni
+doganali;
+Nuovo testo giusta il n. II 3 dell’O del 14 mag. 2008, in vigore dal 1° giu. 2008
+(RU 2008 2275).
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4157).
 RS 916.441.22
@@ -1546,9 +1542,17 @@ RS 916.441.22
 21
 
 916.443.10
-Art. 47
+b.
 
 Agricoltura
+
+dall’autorità cantonale che segue il caso o dal servizio veterinario di confine,
+se le disposizioni doganali non sono violate.
+
+6 L’autorità che ha ordinato il sequestro custodisce gli animali e i prodotti animali
+
+sequestrati in un luogo da essa designato, a spese e a rischio dell’autore dell’infrazione.
+Art. 47
 
 Notifica di infrazioni
 
@@ -1575,13 +1579,13 @@ Perseguimento penale
 l’articolo 52 capoverso 2 della legge del 1° luglio 1966 sulle epizoozie. L’articolo 31
 capoverso 2 della legge del 16 dicembre 2005 sulla protezione degli animali si
 applica alle infrazioni agli articoli 16 capoverso 2 lettera l e 22 capoverso 1 lettera b
-dell’ordinanza del 23 aprile 200886 sulla protezione degli animali. Ove fosse simultaneamente commessa un’infrazione alla legge del 18 marzo 200587 sulle dogane,
+dell’ordinanza del 23 aprile 200887 sulla protezione degli animali. Ove fosse simultaneamente commessa un’infrazione alla legge del 18 marzo 200588 sulle dogane,
 l’inchiesta è condotta dall’Amministrazione delle dogane, eventualmente con la
-partecipazione dell’UFV.88
+partecipazione dell’UFV.89
 2 L’Amministrazione
 
 delle dogane notifica ed esegue, su richiesta dell’UFV o
-dell’autorità cantonale competente, i decreti penali e le decisioni penali per infrazioni che sono state oggetto di un’inchiesta da parte della stessa.89
+dell’autorità cantonale competente, i decreti penali e le decisioni penali per infrazioni che sono state oggetto di un’inchiesta da parte della stessa.90
 
 Capitolo 9: Disposizioni finali
 Art. 49
@@ -1595,13 +1599,7 @@ delle finanze e, a livello tecnico, all’UFV e all’Amministrazione delle doga
 
 emana le disposizioni d’esecuzione di carattere tecnico necessarie per
 assicurare un’esecuzione adeguata e uniforme.
-Art. 50
 
-Diritto previgente: abrogazione
-
-Fatto salvo l’articolo 53 capoverso 3, l’ordinanza del 20 aprile 198890 concernente
-l’importazione, il transito e l’esportazione di animali e prodotti animali è abrogata.
-86
 87
 88
 89
@@ -1615,21 +1613,23 @@ Nuovo testo giusta il n. II 1 dell’all. 6 dell’O del 23 apr. 2008 sulla prot
 animali, in vigore dal 1° set. 2008 (RU 2008 2985).
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4157).
-[RU 1988 800, 1990 1357, 1993 920 art. 29 n. 5 3384 all. 4 n. 6, 1995 2050 n. III 3716
-art. 314 n. 2, 1997 1121 n. III 2, 1998 1575 all. n. 3, 1999 303 n. I 19, 2001 1337 all. n. 5
-3294 n. II 16, 2002 1411 4065 n. III 2, 2003 1598, 2004 3113, 2005 5493 n. II 4,
-2006 3951 n. III 4705 n. II 104, 2007 1469 all. 4 n. 60]
 
 Importazione, il transito ed esportazione di animali e prodotti animali
 
-Art. 51
+Art. 50
 
 916.443.10
+
+Diritto previgente: abrogazione
+
+Fatto salvo l’articolo 53 capoverso 3, l’ordinanza del 20 aprile 198891 concernente
+l’importazione, il transito e l’esportazione di animali e prodotti animali è abrogata.
+Art. 51
 
 Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’allegato 3.
-Art. 5291
+Art. 5292
 
 Disposizioni transitorie
 
@@ -1639,7 +1639,7 @@ funzione di veterinario di confine di cui all’articolo 34 capoverso 2 lettere 
 possono recuperare la formazione richiesta all’articolo 35 capoverso 1 entro il
 30 giugno 2012. L’UFV può esonerare dall’obbligo di formazione le persone che il
 1° ottobre 2008 hanno compiuto i 57 anni di età.
-2 ...92
+2 ...93
 
 Art. 53
 
@@ -1647,14 +1647,20 @@ Entrata in vigore
 
 1 Fatti salvi i capoversi 2 e 3, la presente ordinanza entra in vigore il 1° luglio 2007.
 2 Gli articoli 23–30 entrano in vigore il 1° maggio 2007.
-3 Gli articoli 64–75 dell’ordinanza del 20 aprile 198893 concernente l’importazione,
+3 Gli articoli 64–75 dell’ordinanza del 20 aprile 198894 concernente l’importazione,
 il transito e l’esportazione di animali e prodotti animali sono abrogati il 1° maggio
 2007.
 
 91
+
 92
 93
+94
 
+[RU 1988 800, 1990 1357, 1993 920 art. 29 n. 5 3384 all. 4 n. 6, 1995 2050 n. III 3716
+art. 314 n. 2, 1997 1121 n. III 2, 1998 1575 all. n. 3, 1999 303 n. I 19, 2001 1337 all. n. 5
+3294 n. II 16, 2002 1411 4065 n. III 2, 2003 1598, 2004 3113, 2005 5493 n. II 4,
+2006 3951 n. III 4705 n. II 104, 2007 1469 all. 4 n. 60]
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4157).
 Abrogato dal n. I dell’O del 22 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 5197).
@@ -1720,7 +1726,7 @@ dal controllo dell’autorità competente del Paese di spedizione.
 Importazione, il transito ed esportazione di animali e prodotti animali
 
 916.443.10
-Allegato 294
+Allegato 295
 (art. 36 cpv. 5)
 
 Condizioni di riconoscimento per i posti d’ispezione frontalieri
@@ -1775,7 +1781,7 @@ B. Per i prodotti animali
 
 di igiene adeguato ed evitare ogni contaminazione incrociata.
 
-94
+95
 
 Aggiornato dal n. II dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2008 4157).
 
@@ -1883,7 +1889,7 @@ attrezzature adeguate che consentano scambi rapidi di informazioni mediante Trac
 k.
 
 i servizi di un’azienda che sia in grado di effettuare i trattamenti previsti
-nell’OESA95;
+nell’OESA96;
 
 l.
 
@@ -1893,7 +1899,7 @@ pulizia e disinfezione ad opera di un’impresa esterna;
 m. strutture per il magazzinaggio temporaneo dei campioni sottoposti a controllo della temperatura in attesa del loro invio al laboratorio; dovranno inoltre
 essere disponibili contenitori adeguati al trasporto di tali campioni.
 
-95
+96
 
 RS 916.441.22
 
@@ -1907,10 +1913,9 @@ Allegato 3
 (art. 51)
 
 Modifica del diritto vigente
-Le seguenti ordinanze sono modificate come segue:
-...96
+...97
 
-96
+97
 
 28
 
