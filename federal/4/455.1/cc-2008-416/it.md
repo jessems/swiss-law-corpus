@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/416"
 title: "Ordinanza del 23 aprile 2008 sulla protezione degli animali (OPAn)"
 short: "OPAn"
 lang: "it"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20110401-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione degli animali
 455.1
 
 (OPAn)
-del 23 aprile 2008 (Stato 1° aprile 2011)
+del 23 aprile 2008 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 32 capoverso 1 della legge federale del 16 dicembre 20051
@@ -218,7 +218,7 @@ alla prova in modo eccessivo.
 possano alimentarsi, abbeverarsi, urinare e defecare, di luoghi coperti in cui possano
 2
 
-Nuova espr. giusta il n. 1 dell'all. 2 all'O del 1° set. 2010 concernente il sistema
+Nuova espr. giusta il n. 1 dell’all. 2 all’O del 1° set. 2010 concernente il sistema
 d’informazione elettronico per la gestione degli esperimenti sugli animali, in vigore
 dal 1° gen. 2011 (RU 2010 3953). Di detta mod. é tenuto conto in tutto il presente testo.
 
@@ -1935,18 +1935,32 @@ Art. 83
 
 Commissione per gli impianti di stabulazione
 
-1 Il DFE nomina una Commissione consultiva. Essa è composta di 15 membri al
+1 Il Consiglio federale nomina una Commissione consultiva. Essa è composta di 15
 
-massimo e consta segnatamente di rappresentanti della Confederazione e dei Cantoni, come pure di scienziati e di specialisti in questioni concernenti la protezione e la
-detenzione degli animali nonché la costruzione di stalle.
-2 Il DFE ne designa il presidente. Per il resto la Commissione si costituisce da sé e
+membri al massimo e consta segnatamente di rappresentanti della Confederazione e
+dei Cantoni, come pure di scienziati e di specialisti in questioni concernenti la protezione e la detenzione degli animali nonché la costruzione di stalle.6
+2 Il Consiglio federale ne designa il presidente. Per il resto la Commissione si costi-
 
-redige il suo regolamento interno. L’UFV ne gestisce la segreteria.
+tuisce da sé e redige il suo regolamento interno. L’UFV ne gestisce la segreteria. 7
 3 L’UFV può far capo alla Commissione per tutte le questioni relative all’autorizza-
 
 zione di sistemi e di impianti di stabulazione. La Commissione si pronuncia sulle
 domande e sui risultati delle verifiche funzionali che l’UFV le sottopone.
+
+6
+7
+
+Nuovo testo giusta il n. I 6.4 dell’O del 9 nov. 2011 (verifica delle commissioni
+extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+Nuovo testo giusta il n. I 6.4 dell’O del 9 nov. 2011 (verifica delle commissioni
+extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+
+27
+
+455.1
 Art. 84
+
+Protezione della natura e del paesaggio
 
 Comunicazione e pubblicazione
 
@@ -1954,12 +1968,6 @@ Comunicazione e pubblicazione
 
 di animali le condizioni e gli oneri connessi all’autorizzazione al più tardi all’atto di
 accettazione dell’ordine.
-27
-
-455.1
-
-Protezione della natura e del paesaggio
-
 2 L’UFV tiene un elenco delle domande ancora in sospeso e delle autorizzazioni
 
 rilasciate nonché delle condizioni e degli oneri ad esse connessi.
@@ -2007,6 +2015,9 @@ Art. 86
 Ibridi
 
 Sono equiparati agli animali selvatici:
+
+28
+
 a.
 
 la progenie ottenuta dall’incrocio fra animali selvatici e animali domestici e
@@ -2021,20 +2032,17 @@ c.
 la progenie di prima generazione ottenuta dall’incrocio tra discendenti di cui
 alla lettera a e animali domestici.
 
+Protezione degli animali. O
+
 Art. 87
+
+455.1
 
 Divieto di offrire cibo agli animali
 
 Nelle detenzioni di animali selvatici accessibili al pubblico, ai visitatori deve essere
 vietato offrire cibo agli animali in modo incontrollato.
-
-28
-
-Protezione degli animali. O
-
 Art. 88
-
-455.1
 
 Cattura di animali selvatici e immissione in un nuovo parco
 
@@ -2091,18 +2099,18 @@ di serpente, tartarughe Pelomedusidae, tutti i coccodrilli (Crocodilia); iguane
 di grossa taglia, iguane delle Fiji, iguane terrestri delle Galapagos, tutti i
 camaleonti, tutti i tegu, i varani che in età adulta raggiungono una lunghezza
 totale di oltre 1 metro, Varanus mitchelli, Varanus semiremex, tuatara,
-iguane marine, elodermi, serpenti velenosi, boidi che in età adulta superano i
-3 metri, eccettuato il Boa constrictor; serpenti marini;
-
-g.
-
-rana golia, salamandre giganti.
 
 29
 
 455.1
 
 Protezione della natura e del paesaggio
+
+iguane marine, elodermi, serpenti velenosi, boidi che in età adulta superano i
+3 metri, eccettuato il Boa constrictor; serpenti marini;
+g.
+
+rana golia, salamandre giganti.
 
 Art. 90
 
@@ -2172,20 +2180,20 @@ b.
 
 tutti i primati eccettuati gli uistitì;
 
+Protezione degli animali. O
+
+455.1
+
 c.
 
 speoto, crisocione, licaone, protele, ienidi; tutti gli orsi eccettuati i procioni,
 cercoletti, bassarischi e nasue; lontra gigante, taira, ghiottone e moffetta;
 felini di grossa taglia quali pantera nebulosa, giaguaro, leopardo, irbis,
 puma, leone, tigre, ghepardo; oritteropo; tutti gli elefanti; tutti gli equidi selvatici; tapiri, tutti i rinoceronti, tutti i cinghiali tranne la specie Sus scrofa;
-
-Protezione degli animali. O
-
-455.1
-
 ippopotamo pigmeo, ippopotamo; tragulidi; okapi, giraffe; tutti i bovidi
 eccettuati i camosci (Rupicapra rupicapra), lo stambecco delle Alpi (Capra
 ibex), il muflone, l’ammotrago, gli altri ovini e caprini selvatici;
+
 d.
 
 tutti i marsupiali, eccettuati i canguri di piccola taglia, ratti canguri, uallabie
@@ -2235,7 +2243,7 @@ se conosciuta; modalità di uccisione; numero).
 
 3 Il registro di controllo dell’effettivo degli animali per le aziende di piscicoltura
 
-deve essere tenuto secondo l’articolo 276 capoversi 2 e 3 OFE6.
+deve essere tenuto secondo l’articolo 276 capoversi 2 e 3 OFE8.
 
 Sezione 3: Autorizzazioni
 Art. 94
@@ -2245,13 +2253,7 @@ Procedura di autorizzazione
 1 Per la domanda d’autorizzazione è necessario utilizzare il modello di formulario
 
 dell’UFV di cui all’articolo 209 capoverso 4.
-2 La domanda di autorizzazione deve essere presentata all’autorità del Cantone in cui
-
-è prevista la detenzione di animali.
-3 Per i circhi e le esposizioni itineranti è competente il Cantone in cui si trovano la
-sede invernale o gli impianti stabili per gli animali. Se essi sono situati all’estero,
-l’autorizzazione è rilasciata dal Cantone in cui il circo o l’esposizione itinerante
-6
+8
 
 RS 916.401
 
@@ -2261,8 +2263,14 @@ RS 916.401
 
 Protezione della natura e del paesaggio
 
+2 La domanda di autorizzazione deve essere presentata all’autorità del Cantone in cui
+è prevista la detenzione di animali.
+3 Per i circhi e le esposizioni itineranti è competente il Cantone in cui si trovano la
+sede invernale o gli impianti stabili per gli animali. Se essi sono situati all’estero,
+l’autorizzazione è rilasciata dal Cantone in cui il circo o l’esposizione itinerante
 soggiorna per la prima volta, se necessario tenendo conto del permesso
 d’importazione dell’UFV.
+
 Art. 95
 
 Condizioni per il rilascio dell’autorizzazione
@@ -2274,7 +2282,7 @@ a.
 i locali, i parchi e gli impianti rispondono alle esigenze della specie e del
 numero degli animali, sono conformi allo scopo dell’azienda e non consentono la fuga degli animali;
 
-b.7 nelle aziende di cui all’articolo 90 capoverso 2 lettera b, il numero di animali
+b.9 nelle aziende di cui all’articolo 90 capoverso 2 lettera b, il numero di animali
 per unità di superficie è adeguato all’offerta di alimenti e all’utilizzo del
 suolo;
 c.
@@ -2315,6 +2323,10 @@ Autorizzazione
 
 1 La durata massima dell’autorizzazione è di:
 
+9
+
+32
+
 a.
 
 due anni per le detenzioni private;
@@ -2323,18 +2335,14 @@ b.
 
 dieci anni per le detenzioni professionali.
 
-2 L’autorizzazione può essere vincolata a condizioni e oneri.
-
-7
-
-32
-
 Nuovo testo giusta il n. I dell’O del 14 gen. 2009, in vigore dal 1° mar. 2009
 (RU 2009 565).
 
 Protezione degli animali. O
 
 455.1
+
+2 L’autorizzazione può essere vincolata a condizioni e oneri.
 
 Sezione 4: Pesci e decapodi
 Art. 97
@@ -2346,7 +2354,7 @@ Requisiti per le persone che si occupano di pesci e decapodi
 ripopolamento o esercita la pesca professionale deve aver conseguito una formazione di cui all’articolo 196.
 2 Chiunque cattura, marchia, alleva, detiene o uccide pesci commestibili, pesci da
 
-ripopolamento o decapodi deve fornire un attestato di competenza secondo l’articolo 5a dell’ordinanza del 24 novembre 19938 concernente la legge federale sulla
+ripopolamento o decapodi deve fornire un attestato di competenza secondo l’articolo 5a dell’ordinanza del 24 novembre 199310 concernente la legge federale sulla
 pesca o di cui all’articolo 198 della presente ordinanza. È consentito catturare e
 uccidere pesci senza tale attestato soltanto se per la pesca nelle acque pubbliche nel
 Cantone in questione non è richiesta alcuna licenza o è richiesta soltanto una licenza
@@ -2382,16 +2390,8 @@ metodi appropriati.
 3 Durante la cernita, i pesci e i decapodi devono restare in ambiente acquatico o
 
 quanto meno essere sufficientemente umidi.
-Art. 100
 
-Cattura
-
-1 La cattura dei pesci e dei decapodi deve essere effettuata risparmiando loro ogni
-
-sofferenza evitabile. I metodi e gli strumenti di cattura non devono causare inutili
-lesioni agli animali.
-
-8
+10
 
 RS 923.01
 
@@ -2401,9 +2401,17 @@ RS 923.01
 
 Protezione della natura e del paesaggio
 
+Art. 100
+
+Cattura
+
+1 La cattura dei pesci e dei decapodi deve essere effettuata risparmiando loro ogni
+
+sofferenza evitabile. I metodi e gli strumenti di cattura non devono causare inutili
+lesioni agli animali.
 2 I pesci destinati al consumo devono essere uccisi immediatamente. Gli articoli 3 e
 
-5b dell’ordinanza del 24 novembre 19939 concernente la legge federale sulla pesca
+5b dell’ordinanza del 24 novembre 199311 concernente la legge federale sulla pesca
 disciplinano le deroghe.
 3 Chiunque gestisce impianti in cui sono immessi pesci che hanno raggiunto la
 
@@ -2455,12 +2463,8 @@ animali da compagnia, di cani da lavoro e di animali selvatici, gli animali devo
 essere accuditi sotto la responsabilità di un guardiano di animali.
 2 Nelle pensioni o rifugi con al massimo 19 posti e negli allevamenti o detenzioni
 professionali di animali da compagnia, cani da lavoro e animali selvatici non soggetti ad obbligo di autorizzazione in cui esiste un solo gruppo di animali con esigenze
-di detenzione simili, è sufficiente che la persona responsabile dell’accudimento
-abbia conseguito una formazione di cui all’articolo 197.
-3 Chiunque accudisce gli animali a titolo professionale deve aver conseguito la
 
-formazione richiesta per poter detenere le specie animali di cui si occupa.
-9
+11
 
 34
 
@@ -2469,6 +2473,12 @@ RS 923.01
 Protezione degli animali. O
 
 455.1
+
+di detenzione simili, è sufficiente che la persona responsabile dell’accudimento
+abbia conseguito una formazione di cui all’articolo 197.
+3 Chiunque accudisce gli animali a titolo professionale deve aver conseguito la
+
+formazione richiesta per poter detenere le specie animali di cui si occupa.
 
 Sezione 2: Commerico e pubblicità con animali
 Art. 103
@@ -2486,13 +2496,13 @@ b.
 
 nel commercio di articoli zoologici: essere un guardiano di animali o aver
 conseguito l’attestato federale di capacità secondo l’articolo 38 della legge
-federale del 13 dicembre 200210 sulla formazione professionale (LFPr) in
+federale del 13 dicembre 200212 sulla formazione professionale (LFPr) in
 impiegato del commercio al dettaglio con indirizzo Commercio specializzato
 di animali, integrato da un perfezionamento specialistico riconosciuto
 dall’UFV;
 
-c.11 nelle aziende che esercitano il commercio di bestiame secondo l’articolo 20
-capoverso 2 della legge del 1° luglio 196612 sulle epizoozie (LFE): essere
+c.13 nelle aziende che esercitano il commercio di bestiame secondo l’articolo 20
+capoverso 2 della legge del 1° luglio 196614 sulle epizoozie (LFE): essere
 titolare della patente di commerciante del bestiame;
 d.
 
@@ -2511,20 +2521,15 @@ Obbligo di autorizzazione
 1 Le richieste di autorizzazione per il commercio o la pubblicità con animali devono
 
 essere presentate all’autorità cantonale sul modello di formulario dell’UFV.
-2 Per il commercio di bestiame secondo l’articolo 34 capoverso 1 OFE13, la patente
+2 Per il commercio di bestiame secondo l’articolo 34 capoverso 1 OFE15, la patente
 
 di commerciante di bestiame vale come autorizzazione. Per il commercio secondo
 l’articolo 34 capoverso 2 OFE, l’autorizzazione non è necessaria.
-3 Per le borse di settore, i mercatini e le esposizioni in cui si commercia con gli
 
-animali è necessaria un’autorizzazione secondo l’articolo 13 LPAn. Essa deve essere
-richiesta dall’organizzatore.
-4 L’autorità cantonale decide se è necessario presentare ulteriore documentazione.
-
-10
-11
 12
 13
+14
+15
 
 RS 412.10
 Nuovo testo giusta il n. I dell’O del 14 gen. 2009, in vigore dal 1° mar. 2009
@@ -2537,6 +2542,12 @@ RS 916.401
 455.1
 
 Protezione della natura e del paesaggio
+
+3 Per le borse di settore, i mercatini e le esposizioni in cui si commercia con gli
+
+animali è necessaria un’autorizzazione secondo l’articolo 13 LPAn. Essa deve essere
+richiesta dall’organizzatore.
+4 L’autorità cantonale decide se è necessario presentare ulteriore documentazione.
 
 Art. 105
 
@@ -2615,16 +2626,16 @@ i requisiti per il personale addetto alla cura degli animali.
 5 Per le borse di settore, i mercatini e le esposizioni in cui si commerciano animali,
 
 la persona responsabile deve tenere un elenco nel quale figurino l’indirizzo, le specie
-animali e il numero di animali di ogni espositore. L’elenco deve essere esibito, su
-richiesta, all’autorità.
 
 36
 
 Protezione degli animali. O
 
-Art. 107
-
 455.1
+
+animali e il numero di animali di ogni espositore. L’elenco deve essere esibito, su
+richiesta, all’autorità.
+Art. 107
 
 Notifica di mutamenti importanti
 
@@ -2673,15 +2684,15 @@ a.
 
 ai vertebrati;
 
-b.
-
-ai decapodi e ai cefalopodi;
-
 37
 
 455.1
 
 Protezione della natura e del paesaggio
+
+b.
+
+ai decapodi e ai cefalopodi;
 
 c.
 
@@ -2759,7 +2770,7 @@ b.
 
 nei centri di detenzione di animali da laboratorio in cui non si producono né
 si tengono animali geneticamente modificati secondo l’articolo 3 lettera c
-dell’ordinanza del 25 agosto 199914 sull’impiego confinato o animali con
+dell’ordinanza del 25 agosto 199916 sull’impiego confinato o animali con
 particolari esigenze di accudimento e cura: i guardiani di animali o le persone che dimostrano di possedere le conoscenze e le capacità richieste per
 accudire gli animali in modo adeguato.
 
@@ -2777,7 +2788,7 @@ animali deve essere un guardiano di animali.
 2 Il numero dei guardiani di animali deve consentire di regolamentare le supplenze,
 
 in particolare per la sorveglianza di animali geneticamente modificati secondo
-l’articolo 3 lettera c dell’ordinanza del 25 agosto 199915 sull’impiego confinato, di
+l’articolo 3 lettera c dell’ordinanza del 25 agosto 199917 sull’impiego confinato, di
 animali con mutazioni patologiche e per i lavori di documentazione prescritti.
 Art. 117
 
@@ -2803,8 +2814,8 @@ disturbo.
 
 sufficienti locali e impianti affinché:
 
-14
-15
+16
+17
 
 a.
 
@@ -2960,7 +2971,7 @@ Art. 123
 Attestazione della modificazione genetica
 
 I discendenti di linee o ceppi con animali geneticamente modificati secondo
-l’articolo 3 lettera c dell’ordinanza del 25 agosto 199916 sull’impiego confinato sono
+l’articolo 3 lettera c dell’ordinanza del 25 agosto 199918 sull’impiego confinato sono
 considerati animali geneticamente modificati, salvo se è dimostrato che non presentano la modificazione genetica del genitore.
 Art. 124
 
@@ -2972,7 +2983,7 @@ mutazioni patologiche deve essere verificato con regolarità e con una frequenza
 da poter registrare tempestivamente eventuali aggravi secondo l’articolo 3 LPAn o
 disturbi del loro stato generale e valutarli in modo adeguato (rilevamento dell’aggra-
 
-16
+18
 
 RS 814.912
 
@@ -3744,7 +3755,7 @@ modello di formulario dell’UFV.
 4 I Cantoni trasmettono all’UFV, mediante sistema d’informazione elettronico per la
 
 gestione degli esperimenti sugli animali:
-a.17 di volta in volta, le autorizzazioni per i centri di detenzione di animali da
+a.19 di volta in volta, le autorizzazioni per i centri di detenzione di animali da
 laboratorio di cui all’articolo 122, le decisioni di cui all’articolo 127 capoverso 3, le autorizzazioni per esperimenti su animali secondo l’articolo 141 e
 le autorizzazioni semplificate per la produzione di animali geneticamente
 modificati con metodi riconosciuti secondo l’articolo 142 e le domande corrispondenti;
@@ -3752,7 +3763,7 @@ b.
 
 entro la fine di aprile di ogni anno, le notifiche di cui ai capoversi 1 e 2;
 
-c.18
+c.20
 
 di volta in volta, ulteriori decisioni relative a esperimenti sugli animali e a
 centri di detenzione di animali da laboratorio.
@@ -3767,14 +3778,14 @@ patologiche
 
 L’UFV tiene, all’attenzione delle autorità di autorizzazione, un registro delle decisioni relative alle linee e ai ceppi con mutazioni patologiche, comprese le condizioni
 e gli oneri disposti.
-17
+19
 
-18
+20
 
-Nuovo testo giusta il n. 1 dell'all. 2 all'O del 1° set. 2010 concernente il sistema
+Nuovo testo giusta il n. 1 dell’all. 2 all’O del 1° set. 2010 concernente il sistema
 d’informazione elettronico per la gestione degli esperimenti sugli animali, in vigore
 dal 1° gen. 2011 (RU 2010 3953).
-Introdotta dal n. 1 dell'all. 2 all'O del 1° set. 2010 concernente il sistema d’informazione
+Introdotta dal n. 1 dell’all. 2 all’O del 1° set. 2010 concernente il sistema d’informazione
 elettronico per la gestione degli esperimenti sugli animali, in vigore dal 1° gen. 2011
 (RU 2010 3953).
 
@@ -4192,18 +4203,19 @@ provvisti di sufficienti aperture d’aerazione sistemate in modo che, anche se
 i contenitori sono collocati fittamente l’uno accanto all’altro, sia assicurato
 un sufficiente afflusso di aria fresca; nei contenitori chiusi contenenti animali eterotermi deve essere disposta una riserva d’aria o d’ossigeno; se necessario, occorre prevedere un isolamento termico;
 
-f.
-
-costruiti in modo che gli animali possano essere osservati e, se necessario,
-accuditi; i contenitori per trasporti di lunga durata devono essere muniti di
 57
 
 455.1
 
 Protezione della natura e del paesaggio
 
+f.
+
+costruiti in modo che gli animali possano essere osservati e, se necessario,
+accuditi; i contenitori per trasporti di lunga durata devono essere muniti di
 attrezzature per il foraggiamento e l’abbeverata che possano essere utilizzate
 senza che gli animali riescano a fuggire.
+
 2 I contenitori di trasporto in cui si trovano gli animali devono stare in posizione
 
 eretta. Non possono essere urtati, lanciati o rovesciati.
@@ -4253,10 +4265,6 @@ no essere titolari di un’autorizzazione rilasciata dal Cantone.
 
 relativi all’attrezzatura tecnica dei mezzi di trasporto e alla formazione dei collaboratori.
 3 L’autorizzazione è rilasciata al massimo per cinque anni.
-4 Le imprese con sede commerciale in un Paese membro dell’Unione europea devo-
-
-no presentare, su richiesta, un’autorizzazione rilasciata dall’autorità competente di
-detto Paese.
 
 58
 
@@ -4264,6 +4272,10 @@ Protezione degli animali. O
 
 455.1
 
+4 Le imprese con sede commerciale in un Paese membro dell’Unione europea devo-
+
+no presentare, su richiesta, un’autorizzazione rilasciata dall’autorità competente di
+detto Paese.
 5 Ogni partita di animali deve essere accompagnata da una copia dell’autorizzazione.
 
 Art. 171
@@ -4272,7 +4284,7 @@ Notifica di violazioni
 
 L’UFV comunica allo Stato in cui è registrata l’impresa i dettagli sulle violazioni
 accertate se esso è parte contraente della Convenzione europea del 6 novembre
-200319 sulla protezione degli animali nel trasporto internazionale.
+200321 sulla protezione degli animali nel trasporto internazionale.
 Art. 172
 
 Piano di trasporto e libretto di bordo
@@ -4310,18 +4322,17 @@ periodo.
 4 Il capoverso 1 non si applica al trasporto di animali verso aziende d’estivazione
 
 situate nei Paesi esteri limitrofi.
-Art. 17520
+Art. 17522
 
 Transito di animali
 
 Il transito di bovini, ovini, caprini, suini, cavalli da macello e pollame da macello in
 Svizzera è limitato al traffico ferroviario o aereo.
-
-19
-20
+21
+22
 
 RS 0.452
-Nuovo testo giusta il n. I dell'O dell'11 mar. 2011, in vigore dal 1° apr. 2011
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
 (RU 2011 1071).
 
 59
@@ -4335,7 +4346,7 @@ Art. 176
 Trasporto aereo
 
 Per il trasporto di animali per via aerea occorre tenere conto delle disposizioni
-tecniche riconosciute, in particolare di quelle contenute nella normativa IATA21.
+tecniche riconosciute, in particolare di quelle contenute nella normativa IATA23.
 
 Capitolo 8: Abbattimento e macellazione di animali
 Sezione 1: Disposizioni generali
@@ -4359,7 +4370,7 @@ b.
 
 lo stordimento e il dissanguamento degli animali negli impianti di macellazione.
 
-3 Per le persone con un attestato federale di capacità secondo l’articolo 38 LFPr22
+3 Per le persone con un attestato federale di capacità secondo l’articolo 38 LFPr24
 
 come macellaia/macellaio o macellaia-salumiere/macellaio-salumiere con l’indirizzo
 di specializzazione «Produzione» non è richiesta la formazione di cui al capoverso 2.
@@ -4391,8 +4402,8 @@ Metodi di uccisione
 Dopo aver consultato le autorità cantonali, l’UFV può stabilire i metodi di uccisione
 ammessi per determinate specie animali o per particolari scopi.
 
-21
-22
+23
+24
 
 60
 
@@ -4654,7 +4665,7 @@ macellazione.
 2 Le ispezioni e i controlli devono essere effettuati in coordinazione con il controllo
 
 degli animali da macello e il controllo delle carni secondo l’ordinanza del
-23 novembre 200523 concernente la macellazione e il controllo delle carni.
+23 novembre 200525 concernente la macellazione e il controllo delle carni.
 3 Per la sorveglianza ufficiale dell’esecuzione della legislazione sulla protezione
 
 degli animali nell’ambito della macellazione non sono riscossi emolumenti.
@@ -4683,7 +4694,7 @@ Obbligo di aggiornamento, perfezionamento
 1 Devono seguire i corsi di aggiornamento per almeno quattro giorni sull’arco di
 
 quattro anni:
-23
+25
 
 64
 
@@ -4810,7 +4821,7 @@ Professioni agricole
 a.
 
 la formazione di agricoltrice o agricoltore con certificato federale di formazione pratica di cui all’articolo 37 o con attestato federale di capacità di cui
-all’articolo 38 LFPr24;
+all’articolo 38 LFPr26;
 
 b.
 
@@ -4843,7 +4854,7 @@ Guardiani di animali
 
 Ai sensi della presente ordinanza si intendono per guardiani di animali le persone
 titolari di:
-24
+26
 
 66
 
@@ -4855,16 +4866,16 @@ Protezione degli animali. O
 
 a.
 
-un attestato federale di capacità di cui all’articolo 38 LFPr25;
+un attestato federale di capacità di cui all’articolo 38 LFPr27;
 
 b.
 
-un certificato di capacità secondo l’ordinanza del DFE del 22 agosto 198626
+un certificato di capacità secondo l’ordinanza del DFE del 22 agosto 198628
 concernente l’ottenimento del certificato di capacità di guardiano d’animali;
 
 c.
 
-un certificato di capacità rilasciato dall’UFV prima del 199827.
+un certificato di capacità rilasciato dall’UFV prima del 199829.
 
 Art. 196
 
@@ -4874,7 +4885,7 @@ Rientrano nelle professioni legate alla pesca le formazioni seguenti:
 a.
 
 la formazione di pescatrice o pescatore professionista con attestato federale
-di capacità di cui all’articolo 42 LFPr28;
+di capacità di cui all’articolo 42 LFPr30;
 
 b.
 
@@ -4912,10 +4923,10 @@ rispettoso degli animali.
 
 della formazione.
 
-25
-26
 27
 28
+29
+30
 
 RS 412.10
 [RU 1986 1511. RU 2008 4303 art. 70]. Vedi ora l’O del 5 set. 2008 concernente le
@@ -5038,7 +5049,7 @@ Requisiti per i centri di formazione
 
 Le formazioni di cui all’articolo 203 possono essere offerte da:
 
-29
+31
 
 a.
 
@@ -5052,7 +5063,7 @@ c.
 
 un’altra organizzazione che dimostri di avere il personale docente qualificato
 per impartire tale formazione e che un’organizzazione accreditata secondo
-l’ordinanza del 17 giugno 199629 sull’accreditamento e sulla designazione
+l’ordinanza del 17 giugno 199631 sull’accreditamento e sulla designazione
 esegue un controllo esterno di qualità.
 
 RS 946.512
@@ -5103,14 +5114,14 @@ Ordinanze dell’Ufficio federale e sistema informatico centrale
 2 Esso può obbligare le autorità cantonali competenti a inserire le autorizzazioni e i
 
 risultati dei controlli ufficiali nel sistema informatico centrale di cui all’articolo 54a
-LFE30.31
+LFE32.33
 3 Esso redige i modelli per i formulari previsti nella presente ordinanza.
 4 Il modello di formulario per le domande di autorizzazione e le notifiche contiene i
 
 dati seguenti:
 
-30
-31
+32
+33
 
 70
 
@@ -5156,11 +5167,11 @@ Art. 210
 Organi esecutivi cantonali
 
 1 Il veterinario cantonale dirige il servizio specializzato cantonale.
-2 Il Cantone impiega persone formate in numero tale da assicurare un’esecuzione
+2 Il Cantone impiega persone in numero tale da assicurare un’esecuzione efficace.
 
-efficace. La formazione si basa sull’ordinanza del 24 gennaio 200732 concernente la
+Le esigenze sono disciplinate dall’ordinanza del 16 novembre 201134 concernente la
 formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel
-Servizio veterinario pubblico.
+settore veterinario pubblico.35
 Art. 211
 
 Cauzione
@@ -5185,19 +5196,23 @@ sono più adempiuti oppure se, nonostante avvertimento, le condizioni e gli oner
 sono rispettati.
 3 Sono fatti salvi i provvedimenti di cui agli articoli 23 e 24 LPAn.
 
-Art. 212a33
+Art. 212a36
 
 Inserimento nel sistema informatico dei divieti di tenere animali
 
 Le autorità cantonali competenti provvedono affinché i divieti di tenere animali di
 cui all’articolo 23 LPAn vengano inseriti nel sistema informatico centrale secondo
-l’articolo 54a LFE34.
+l’articolo 54a LFE37.
 
-32
-33
 34
+35
+
+36
+37
 
 RS 916.402
+Nuovo testo giusta il n. II 2 dell'all. 2 all'O del 16 nov. 2011 concernente la formazione, il
+perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario pubblico, in vigore dal 1° gen. 2012 (RU 2011 5803).
 Introdotto dall’art. 26 dell’O del 29 ott. 2008 concernente il Sistema d’informazione per
 il Servizio veterinario pubblico, in vigore dal 1° gen. 2009 (RU 2008 5589).
 RS 916.40
@@ -5205,10 +5220,9 @@ RS 916.40
 71
 
 455.1
+Art. 212b38
 
 Protezione della natura e del paesaggio
-
-Art. 212b35
 
 Comunicazione di decisioni penali cantonali
 
@@ -5217,40 +5231,27 @@ abbandono del procedimento pronunciate in applicazione della legislazione sulla
 protezione degli animali.
 
 Sezione 3: Controlli
-Art. 213
+Art. 21339
 
 Aziende agricole detentrici di animali
 
 1 Il servizio specializzato cantonale provvede affinché le detenzioni di bovini, lama,
 
-alpaca, equini, suini, caprini, ovini, conigli e volatili domestici siano controllate
-come segue:
-a.
+alpaca, equini, suini, caprini, ovini, conigli e volatili domestici siano controllate.
+2 La frequenza e il coordinamento dei controlli e la registrazione dei dati di controllo
 
-almeno ogni quattro anni;
-
-b.
-
-inoltre, il 2 per cento delle aziende ogni anno, scelte in funzione dei rischi o
-con metodo aleatorio; e
-
-c.
-
-le detenzioni di animali in cui durante i controlli dell’anno precedente sono
-state riscontrate carenze.
-
-2 Il coordinamento dei controlli è retto dall’ordinanza del 14 novembre 200736 sul
-coordinamento dei controlli delle aziende agricole.
+sono retti dall’ordinanza del 26 ottobre 201140 sul coordinamento dei controlli.
 3 Il servizio specializzato cantonale redige annualmente, secondo le disposizioni
 
 dell’UFV, un rapporto sulla propria attività di controllo e sulle misure disposte.
 4 Le autorità cantonali competenti provvedono affinché i risultati dei controlli uffi-
 
-ciali eseguiti negli effettivi degli animali da reddito siano inseriti nel sistema informatico centrale di cui all’articolo 54a LFE37.
-5 Un istituto privato può essere incaricato di eseguire controlli unicamente se è
+ciali eseguiti negli effettivi degli animali da reddito siano inseriti nel sistema informatico centrale di cui all’articolo 54a LFE41.
+5 Un’organizzazione privata può essere incaricata di svolgere controlli unicamente
 
-accreditato dal Servizio di accreditamento svizzero secondo la norma ISO/IEC
-17020 per il campo d’applicazione corrispondente.
+se è accreditata secondo la norma europea ISO/IEC 1702042 «Criteri generali per il
+funzionamento dei vari tipi di organismi che effettuano attività di ispezione» e
+secondo l’ordinanza del 17 giugno 199643 sull’accreditamento e sulla designazione.
 Art. 214
 
 Detenzioni di animali selvatici soggette ad autorizzazione
@@ -5267,21 +5268,30 @@ di animali da compagnia, pensioni o rifugi per animali
 1 L’autorità cantonale controlla i commerci zoologici almeno una volta all’anno. Se
 
 due controlli consecutivi non hanno dato adito a contestazioni, l’intervallo tra i
-35
-36
-37
+controlli può essere prolungato fino a tre anni al massimo. Le borse di settore, i
+
+38
+39
+40
+41
+42
+43
 
 72
 
 Introdotto dal n. I dell’O del 20 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5001).
+Nuovo testo giusta il n. 1 dell’all. 2 dall’O del 26 ott. 2011 sul coordinamento dei
+controlli, in vigore dal 1° gen. 2012 (RU 2011 5297).
 RS 910.15
 RS 916.40
+Il testo di questa norma è ottenibile presso l’Associazione svizzera di normalizzazione,
+Bürglistrasse 29, 8400 Winterthur (www.snv.ch).
+RS 946.512
 
 Protezione degli animali. O
 
 455.1
 
-controlli può essere prolungato fino a tre anni al massimo. Le borse di settore, i
 mercatini e le esposizioni in cui si commerciano animali nonché l’impiego di animali nella pubblicità devono essere controllati per campionatura.
 2 Il servizio specializzato cantonale provvede affinché tutte le detenzioni e gli alle-
 
@@ -5352,6 +5362,7 @@ Verifica dell’attività di controllo delegata a privati
 
 Se ha delegato i controlli a privati, il servizio specializzato cantonale verifica per
 campionatura la loro attività di controllo.
+
 73
 
 455.1
@@ -5393,7 +5404,7 @@ L’abrogazione e la modifica del diritto previgente sono disciplinate nell’al
 Sezione 2: Disposizioni transitorie e derogatorie
 Art. 221
 
-Disposizione transitoria della modifica del 27 giugno 200138
+Disposizione transitoria della modifica del 27 giugno 200144
 
 Per le detenzioni di animali selvatici esistenti il 1° settembre 2001, per i parchi e i
 bacini esistenti – a eccezione dei parchi per ara, cacatua e iguane di grossa taglia – è
@@ -5412,9 +5423,9 @@ animali.
 2 Le persone in grado di dimostrare che il 1° settembre 2008 erano registrate come
 
 gestori di un’azienda di detenzione professionale di cavalli non devono presentare
-l’attestato di formazione di cui all’articolo 31 capoverso 5.39
-38
-39
+l’attestato di formazione di cui all’articolo 31 capoverso 5.45
+44
+45
 
 74
 
@@ -5472,24 +5483,77 @@ entrano in vigore il 1° gennaio 2009.
 
 75
 
-Allegato 140
-(art. 10)
+Protezione della natura e del paesaggio
 
 455.1
+Allegato 146
+(art. 10)
 
-cm
-cm
+Requisiti minimi per la detenzione di animali domestici
+Osservazioni preliminari
+Salvo diversa indicazione, le misure qui indicate delimitano spazi liberi. Esse possono essere ridotte solo per arrotondamento degli angoli o per
+sistemare poste di foraggiamento o abbeveraggio negli angoli.
+Bovini
 
+Tabella 1
+
+Categoria animale
+
+1 Stabulazione a posta fissa2
+11 Larghezza posta, per animale
+12 Lunghezza posta
+121 in posta corta4
+122 in posta media
 2 Stabulazione in box
 21 Larghezza
 22 Lunghezza
 
+46
+
 76
 
-40
+Vitelli
+
+Animali giovani
+
+Vacche e primipare in gestazione
+avanzata1 con un’altezza al garrese di
+
+fino a 2
+fino a 3
+da 4 settimane fino a
+settimane settimane a 4 mesi
+200 kg
+
+da 200 a
+300 kg
+
+da 300 a
+400 kg
+
+oltre 400 kg 125 ± 5 cm
+
+cm
 
 –
+
 –
+
+–
+
+70
+
+80
+
+90
+
+100
+
+1003
+
+1103
+
+1203
 
 cm
 cm
@@ -5498,16 +5562,6 @@ cm
 –
 
 –
-–
-
-–
-
-–
-–
-
-–
-–
-
 –
 
 –
@@ -5516,27 +5570,68 @@ cm
 120
 –
 
-70
+130
+–
 
-Aggiornato dal n. II dell’O del 14 gen. 2009, in vigore dal 1° mar. 2009 (RU 2009 565).
+145
+–
+
+155
+–
+
+1653
+1803
+
+1853, 5
+2003
+
+1953
+2403
+
+cm
+cm
 
 85
 130
 
 –
-
-cm
+–
 
 –
 –
 
-130
+–
 –
 
-80
+–
+–
 
-da 200 a
-300 kg
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+Aggiornato dal n. II dell’O del 14 gen. 2009, in vigore dal 1° mar. 2009 (RU 2009 565).
+
+135 ± 5 cm 145 ± 5 cm
+
+455.1
+
+Protezione degli animali. O
+
+Categoria animale
+
+Vitelli
 
 Animali giovani
 
@@ -5546,100 +5641,15 @@ da 4 settimane fino a
 settimane settimane a 4 mesi
 200 kg
 
-Vitelli
-
-1 Stabulazione a posta fissa2
-11 Larghezza posta, per animale
-12 Lunghezza posta
-121 in posta corta4
-122 in posta media
-
-Categoria animale
-
-Bovini
-
-–
-–
-
-145
-–
-
-90
-
-da 300 a
-400 kg
-
-–
-–
-
-155
-–
-
-100
-
-–
-–
-
-1853, 5
-2003
-
-1653
-1803
-
-–
-–
-
-1103
-
-–
-–
-
-1953
-2403
-
-1203
-
-135 ± 5 cm 145 ± 5 cm
-
-1003
-
-oltre 400 kg 125 ± 5 cm
-
-Vacche e primipare in gestazione
-avanzata1 con un’altezza al garrese di
-
-Tabella 1
-
-Salvo diversa indicazione, le misure qui indicate delimitano spazi liberi. Esse possono essere ridotte solo per arrotondamento degli angoli o per
-sistemare poste di foraggiamento o abbeveraggio negli angoli.
-
-Osservazioni preliminari
-
-Requisiti minimi per la detenzione di animali domestici
-
-Protezione della natura e del paesaggio
-
-–
-–
-–
-–
-–
-–
-
-cm
-cm
-cm
-cm
-cm
-cm
-
+3 Stabulazione libera in gruppo
+31 Superficie del settore di riposo con
+m2
+lettiera in sistemi senza box di riposo, per
+animale
 32 Box di riposo
 321 Larghezza box, per animale
 322 Lunghezza box contro parete
 323 Lunghezza box contrapposti
-
-77
-
 della posta di foraggiamento,
 33 Larghezza
 per animale
@@ -5647,175 +5657,172 @@ per animale
 inclusa la corsia10
 35 Corsia retrostante una fila di box10
 
-–
+77
 
-–
+Vacche e primipare in gestazione
+avanzata1 con un’altezza al garrese di
 
-–
+da 200 a
+300 kg
 
-–
+da 300 a
+400 kg
 
-–
-–
+oltre 400 kg 125 ± 5 cm
+
+135 ± 5 cm 145 ± 5 cm
+
+4,53
+
+5,03
+
 –
 
 1,06
 
-–
-
-–
-
-–
-
-–
-–
-–
-
 1,2–1,57
 
+1,88
+
+2,08
+
+2,58
+
+3,08
+
+4,03
+
+cm
+cm
+cm
+
+–
+–
 –
 
 –
+–
+–
 
+–
+–
 –
 
 70
 160
 150
 
-1,88
-
-–
-
-–
-
-–
-
 80
 190
 180
-
-2,08
-
-da 200 a
-300 kg
-
-Animali giovani
-
-fino a 2
-fino a 3
-da 4 settimane fino a
-settimane settimane a 4 mesi
-200 kg
-
-Vitelli
-
-3 Stabulazione libera in gruppo
-31 Superficie del settore di riposo con
-m2
-lettiera in sistemi senza box di riposo, per
-animale
-
-Categoria animale
-
-Protezione degli animali. O
-
-–
-
-–
-
-–
 
 90
 210
 200
 
-2,58
-
-da 300 a
-400 kg
-
-–
-
-–
-
-–
-
 100
 240
 220
-
-3,08
-
-729
-32011
-24012
-
-29011
-22012
-
-1203
-2403
-2203
-
-4,53
-
-26012
-
-33011
-
-789
-
-1253
-2603
-2353
-
-5,03
-
-135 ± 5 cm 145 ± 5 cm
-
-659
 
 1103
 2303
 2003
 
-4,03
+1203
+2403
+2203
 
-oltre 400 kg 125 ± 5 cm
+1253
+2603
+2353
 
-Vacche e primipare in gestazione
-avanzata1 con un’altezza al garrese di
+cm
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+659
+
+729
+
+789
+
+cm
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+29011
+
+32011
+
+33011
+
+cm
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+22012
+
+24012
+
+26012
+
+Protezione della natura e del paesaggio
 
 455.1
 
-78
-
-12
-
-11
-
-10
-
-9
-
-8
-
-7
-
-6
-
-5
-
-4
-
+Osservazioni sulla tabella 1 – Bovini
+1
+2
 3
 
-2
+4
+5
 
-1
+6
+7
+8
+9
+10
+11
+12
 
-455.1
+78
 
 Sono considerate in gestazione avanzata le vacche e le primipare nei due mesi prima del parto.
 Nelle stalle già esistenti il 1° settembre 2008 nelle regioni d’estivazione la posta deve essere larga 99 cm e lunga 152 cm in caso di posta corta o 185 cm in caso
@@ -5839,266 +5846,243 @@ box non raggiungano la delimitazione posteriore, che la corsia non sia senza sbo
 Vale per le aree di foraggiamento di nuova realizzazione.
 Vale per le corsie di nuova realizzazione.
 
-Osservazioni sulla tabella 1 – Bovini
-
-Protezione della natura e del paesaggio
-
-m2
-m2
-
-3 Superficie di riposo
-31 Superficie complessiva per capo5
-32 Superficie di riposo per capo8
-
-79
-
-–
-
-cm
-
-0,20
-0,15
-
-–
-–
-
-cm
-cm
-
-2 Superficie al suolo
-21 Gabbie, box di foraggiamento e di riposo
-22 Larghezza delle corsie nei sistemi con box
-di foraggiamento e di riposo
-23 Stalle di alimentazione con porta
-
-12
-
-cm
-
-1 Trogolo
-11 Larghezza del trogolo per capo nella stabulazione in
-gruppo
-
-0,35
-0,25
-
-–
-
-–
-–
-
-18
-
-0,60
-0,40
-
-–
-
-–
-–
-
-27
-
-0,75
-0,50
-
-–
-
-–
-–
-
-30
-
-0,90
-0,60
-
-–
-
-–
-–
-
-33
-
-85–110 kg
-
-2,5
-
-110–160 kg
-
-350–450 kg
-
-Scrofe
-
-3,0
-
-oltre 450 kg
-
-1,65
-0,95
-
-–
-
-–
-–
-
-36
-
-2,56
-–
-
-45x160
-
-65x1904
-180
-
-452, 3
-
-67
-3
-
-–
-
-–
-–
-
-–
-
-Verri
-
-Suini1
-25–60 kg
-
-15–25 kg
-
-Suinetti svezzati
-Fino a 15 kg
-
-60–85 kg
-
-2,3
-
-250 –350 kg
-
-Categoria animale
-
-2,0
-
-200–250 kg
-
-Tabella 3
-
-1,8
-
-fino a 200 kg
-
-Animali giovani
-
-Tabella 2
-
 455.1
 
-Suini (eccettuati i minipig)
+Protezione degli animali. O
+
+Bovini su pavimenti completamente perforati
+Categoria animale
 
 1 Stabulazione libera in gruppo
 11 Superficie con pavimenti completamente perforati,
 per animale
 m2
 
+Tabella 2
+Animali giovani
+fino a 200 kg
+
+200–250 kg
+
+250 –350 kg
+
+350–450 kg
+
+oltre 450 kg
+
+1,8
+
+2,0
+
+2,3
+
+2,5
+
+3,0
+
+Suini (eccettuati i minipig)
+
+Tabella 3
+
 Categoria animale
 
-Bovini su pavimenti completamente perforati
+1 Trogolo
+11 Larghezza del trogolo per capo nella stabulazione in
+gruppo
+2 Superficie al suolo
+21 Gabbie, box di foraggiamento e di riposo
+22 Larghezza delle corsie nei sistemi con box
+di foraggiamento e di riposo
+23 Stalle di alimentazione con porta
+3 Superficie di riposo
+31 Superficie complessiva per capo5
+32 Superficie di riposo per capo8
 
-Protezione degli animali. O
+79
 
-–
-–
-–
+Suinetti svezzati
 
-m2
-m2
-m2
+Suini1
 
-4
-5
-6
+Fino a 15 kg
 
-80
+15–25 kg
 
-11
-
-10
-
-9
-
-8
-
-7
-
-6
-
-5
-
-4
-
-3
-
-2
-
-1
-
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
+25–60 kg
 
 60–85 kg
 
-–
-–
-–
-
-–
-–
-–
-
 85–110 kg
-
-–
-–
-–
-
-–
-–
-–
 
 110–160 kg
 
-3,510
-4,511
-5,511
+Scrofe
+
+Verri
+
+cm
+
+12
+
+18
+
+27
+
+30
+
+33
+
+36
+
+452, 3
+
+–
+
+cm
+cm
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+65x1904
+180
+
+–
+–
+
+cm
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+45x160
+
+–
+
+m2
+m2
+
+0,20
+0,15
+
+0,35
+0,25
+
+0,60
+0,40
+
+0,75
+0,50
+
+0,90
+0,60
+
+1,65
+0,95
+
+2,56
+–
+
+67
+3
+
+Protezione della natura e del paesaggio
+
+455.1
+
+Categoria animale
+
+Suinetti svezzati
+
+Suini1
+
+Fino a 15 kg
+
+15–25 kg
+
+25–60 kg
+
+60–85 kg
+
+85–110 kg
+
+110–160 kg
+
+Scrofe
+
+Verri
+
+321 fino a 6 capi
+322 7–20 capi
+323 oltre 20 capi
+
+m2
+m2
+m2
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
 
 1,29
 1,19
 1,09
 
-Scrofe
+–
+–
+–
+
+4
+5
+6
+
+m2
+m2
+m2
 
 –
 –
@@ -6108,9 +6092,48 @@ Scrofe
 –
 –
 
-Verri
+–
+–
+–
 
-455.1
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+3,510
+4,511
+5,511
+
+–
+–
+–
+
+Box parto esistenti il 1° luglio 1997
+Box parto installati dopo il 1° luglio 1997
+Box parto di nuova realizzazione
+
+Osservazioni sulla tabella 3 – Suini (eccettuati i minipig)
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+
+80
 
 Queste misure valgono per i suini tenuti in gruppi composti esclusivamente da capi della stessa età.
 Per i trogoli esistenti il 1° settembre 2008 sono sufficienti 40 cm.
@@ -6127,93 +6150,96 @@ Di cui almeno 2,25 m2 nel settore di riposo della scrofa e dei lattonzoli. Nei b
 deve essere presente una superficie di riposo adiacente di almeno 1,2 m2 con una larghezza minima di 65 cm e una lunghezza minima di 125 cm. La larghezza
 minima dei box parto deve essere di almeno 150 cm. I box di dimensioni inferiori a 170 cm devono essere privi di installazioni nei 150 cm posteriori del box.
 
-Osservazioni sulla tabella 3 – Suini (eccettuati i minipig)
+455.1
 
-Box parto esistenti il 1° luglio 1997
-Box parto installati dopo il 1° luglio 1997
-Box parto di nuova realizzazione
+Protezione degli animali. O
 
-–
-–
-–
+Ovini
 
-m2
-m2
-m2
-
-Suini1
-25–60 kg
-
-15–25 kg
-
-Suinetti svezzati
-Fino a 15 kg
-
-321 fino a 6 capi
-322 7–20 capi
-323 oltre 20 capi
-
-Categoria animale
-
-Protezione della natura e del paesaggio
-
-81
-
-Stabulazione fissa
+Tabella 4
 
 Categoria animale
 
 1
+11
+
+Stabulazione in box singoli
+Superficie dei box per capo
+
+2
+21
+22
+
+Stabulazione libera
+Larghezza della posta di foraggiamento per capo3 cm
+Superficie del box per capo
+m2
+
+m2
+
+Agnelli
+
+Animali giovani Ovini1
+
+Arieti e pecore1 senza agnelli
+
+Pecore1 con agnelli2
+
+fino a 20 kg
+
+20–50 kg
+
+50–70 kg
+
+70–90 kg
+
+oltre 90 kg
+
+70–90 kg
+
+oltre 90 kg
+
+–
+
+–
+
+2,0
+
+2,0
+
+2,5
+
+2,5
+
+3,0
 
 20
 0,34
 
-–
-
 30
 0,6
-
-–
-
-20–50 kg
-
-fino a 20 kg
-
-23–40 kg
-
-Capre1 e capre pigmee
-12–22 kg
-
-Capretti
-
-40
-1,2
-
-2,0
-
-70–90 kg
-
-50
-1,5
-
-2,5
-
-oltre 90 kg
-
-Arieti e pecore1 senza agnelli
-
-fino a 12 kg
 
 35
 1,0
 
-2,0
+40
+1,2
 
-50–70 kg
+50
+1,5
 
-Animali giovani Ovini1
+60
+1,55
 
-Agnelli
+70
+1,85
+
+Osservazioni sulla tabella 4 – Ovini
+1
+2
+3
+4
+5
 
 Per le pecore femmine è determinante il peso in condizione di non gravidanza.
 Le misure valgono per le pecore con agnelli fino a 20 kg.
@@ -6223,193 +6249,101 @@ Vale anche per le pecore con agnelli separate momentaneamente dal gruppo.
 
 Caprini
 
-5
+Tabella 5
 
-4
-
-3
-
-2
-
-1
-
-Osservazioni sulla tabella 4 – Ovini
-
-Stabulazione libera
-Larghezza della posta di foraggiamento per capo3 cm
-Superficie del box per capo
-m2
-
-2
-21
-22
-
-m2
-
-Stabulazione in box singoli
-Superficie dei box per capo
+Categoria animale
 
 1
 11
 
-Categoria animale
+81
 
-Ovini
-
-Protezione degli animali. O
-
-40–70 kg
-
-Capre1 e caproni
-
-60
-1,55
-
-2,5
-
-70–90 kg
-
-oltre 70 kg
-
-Tabella 5
-
-70
-1,85
-
-3,0
-
-oltre 90 kg
-
-Pecore1 con agnelli2
-
-Tabella 4
-
-455.1
-
-82
-
-0,5
-0,4
-
-1
-1
-
-20
-
-–
-
-–
-–
-
-1,2
-1,0
-
-1,1
-1
-
-30
-
-2,0
-
-40
-75
-
-1,7
-1,5
-
-1,25
-1
-
-35
-
-3,0
-
-50
-95
-
-40–70 kg
-
-Capre1 e caproni
-
-2,2
-2,0
-
-1,25
-1
-
-40
-
-3,5
-
-60
-95
-
-oltre 70 kg
-
-455.1
-
-Tabella 6
-
-Per le capre femmine è determinante il peso in condizione di non gravidanza.
-Le poste non possono presentare perforazioni nella lunghezza minima prescritta.
-Almeno il 75 per cento dello spazio deve essere superficie di riposo. L’80 per cento delle nicchie di riposo sopraelevate può essere calcolato come superficie di
-riposo.
-La superficie del box deve essere di almeno 1 m2.
-
-Lama e alpaca
-
-4
-
-3
-
-2
-
-1
-
-Osservazioni sulla tabella 5 – Caprini
-
-m2
-m2
-
-33 Superficie dei box per capo3
-331 Gruppi fino a 15 capi
-332 Gruppi di oltre 15 capi, per ogni animale in più
-0,34
-0,2
-
-1
-1
-
-n
-n
-
-–
-
-15
-
-m2
-
-–
-–
+Stabulazione fissa
+Larghezza posta per capo
 
 cm
 
-Stabulazione in box singoli
-Superficie dei box
+Capretti
+
+Capre1 e capre pigmee
+
+Capre1 e caproni
+
+fino a 12 kg
+
+12–22 kg
+
+23–40 kg
+
+40–70 kg
+
+oltre 70 kg
+
+–
+
+–
+
+40
+
+50
+
+60
+
+Protezione della natura e del paesaggio
+
+455.1
+
+Categoria animale
+
+Capretti
+
+Capre1 e capre pigmee
+
+Capre1 e caproni
+
+fino a 12 kg
+
+12–22 kg
+
+23–40 kg
+
+40–70 kg
+
+oltre 70 kg
+
+12
+
+Lunghezza posta2
+
+cm
+
+–
+
+–
+
+75
+
+95
+
+95
 
 2
 21
 
-cm
-cm
+Stabulazione in box singoli
+Superficie dei box
 
-23–40 kg
+m2
 
-Capre1 e capre pigmee
-12–22 kg
+–
 
-Capretti
-fino a 12 kg
+–
+
+2,0
+
+3,0
+
+3,5
 
 3
 Stabulazione libera
@@ -6418,228 +6352,278 @@ Stabulazione libera
 321 gruppi fino a 15 capi
 322 gruppi di oltre 15 capi; per ogni animale in più
 
-Larghezza posta per capo
-Lunghezza posta2
+cm
 
-11
-12
+15
+
+20
+
+30
+
+35
+
+40
+
+n
+n
+
+1
+1
+
+1
+1
+
+1,1
+1
+
+1,25
+1
+
+1,25
+1
+
+33 Superficie dei box per capo3
+331 Gruppi fino a 15 capi
+332 Gruppi di oltre 15 capi, per ogni animale in più
+
+m2
+m2
+
+0,34
+0,2
+
+0,5
+0,4
+
+1,2
+1,0
+
+1,7
+1,5
+
+2,2
+2,0
+
+Osservazioni sulla tabella 5 – Caprini
+1
+2
+3
+4
+
+82
+
+Per le capre femmine è determinante il peso in condizione di non gravidanza.
+Le poste non possono presentare perforazioni nella lunghezza minima prescritta.
+Almeno il 75 per cento dello spazio deve essere superficie di riposo. L’80 per cento delle nicchie di riposo sopraelevate può essere calcolato come superficie di
+riposo.
+La superficie del box deve essere di almeno 1 m2.
+
+455.1
+
+Protezione degli animali. O
+
+Lama e alpaca
+
+Tabella 6
 
 Categoria animale
 
-Protezione della natura e del paesaggio
+Animali adulti1
+
+1
+11
+12
+
+Superficie del parco
+Gruppi fino a 6 capi
+Gruppi di oltre 6 capi, per ogni animale in più
 
 m2
-
-Superficie per cavallo
-Box singoli1, 2 o di gruppo1, 3, 4
-Valori di tolleranza5
-Superficie di riposo nella stalla con diversi spazi1,3,4,6
-m2
-m2
 m2
 
-Altezza dei locali nel settore dei cavalli
+250
+30
+
+2
+21
+
+Stabulazione in gruppo
+Superficie del riparo o della stalla per capo
+
+m2
 
 2
 
-–
+3
+31
+
+Stabulazione individuale
+Superficie del riparo o della stalla
+
+m2
+
 4
 
-5,5
+Osservazioni sulla tabella 6 – Lama e alpaca
+1
 
-< 120 cm
+Gli animali giovani possono essere tenuti nello stesso parco fino all’età di sei mesi.
+
+Cavalli
+
+Tabella 7
+
+Categoria animale
+
+Cavallo
 
 Altezza al garrese
+
+< 120 cm
 
 1
 11
 12
 13
 
-Cavallo
-
-Categoria animale
-
 83
 
-4
+Superficie per cavallo
+Box singoli1, 2 o di gruppo1, 3, 4
+Valori di tolleranza5
+Superficie di riposo nella stalla con diversi spazi1,3,4,6
 
-Gli animali giovani possono essere tenuti nello stesso parco fino all’età di sei mesi.
-
-Cavalli
-
-1
-
-Osservazioni sulla tabella 6 – Lama e alpaca
-
-–
-4,5
-
-7
+m2
+m2
+m2
 
 120–134 cm
 
-Stabulazione individuale
-Superficie del riparo o della stalla
+5,5
+–
 
-3
-31
+7
+–
 
-2
+4
 
-Stabulazione in gruppo
-Superficie del riparo o della stalla per capo
+4,5
 
-2
-21
-m2
-
-250
-30
-
-Superficie del parco
-Gruppi fino a 6 capi
-Gruppi di oltre 6 capi, per ogni animale in più
-
-1
-11
-12
-m2
-m2
-
-Animali adulti1
-
-Categoria animale
-
-Protezione degli animali. O
+134–148 cm
 
 8
 7
 5,5
 
-134–148 cm
+148–162 cm
 
 9
 8
 6
 
-148–162 cm
+162–175 cm
+
+> 175 cm
 
 10,5
 9
 7,5
 
-162–175 cm
-
 12
 10,5
 8
 
-> 175 cm
-
-Tabella 7
+Protezione della natura e del paesaggio
 
 455.1
 
-84
+2
+21
+22
 
-Superficie raccomandata8 per cavallo
-
-4
-
-m2
-
-Area d’uscita per cavallo3,7
-costantemente accessibile dalla stalla, superficie minima m2
-m2
-non adiacente alla stalla, superficie minima
+Altezza dei locali nel settore dei cavalli
+Altezza minima
+Valori di tolleranza5
 
 3
 31
 32
 
+Area d’uscita per cavallo3,7
+costantemente accessibile dalla stalla, superficie minima m2
+non adiacente alla stalla, superficie minima
+m2
+
+4
+
+Superficie raccomandata8 per cavallo
+
 m
 m
 
-Altezza minima
-Valori di tolleranza5
-
-21
-22
-
-Protezione della natura e del paesaggio
-
-12
-18
+m2
 
 1,8
 
-150
-
-–
-
-14
-21
-
 1,9
-
-150
-
-–
-
-150
-
-16
-24
 
 2,1
 2,0
 
-150
+2,3
+2,2
+
+2,5
+2,2
+
+2,5
+2,2
+
+12
+18
+
+14
+21
+
+16
+24
 
 20
 30
 
-2,3
-2,2
-
-150
+24
+36
 
 24
 36
 
-2,5
-2,2
+150
 
 150
 
-24
-36
+150
 
-2,5
-2,2
+150
 
-455.1
+150
 
-85
+150
 
+–
+
+–
+
+Osservazioni sulla tabella 7 – Cavalli
+1
+2
+3
+4
+5
+6
+7
 8
 
-7
-
-6
-
-5
-
-4
-
-3
-
-2
-
-1
-
-455.1
+84
 
 Per le giumente con puledri di almeno due mesi, la superficie deve essere aumentata almeno del 30 per cento. Questo vale anche per i box parto.
 La larghezza dei box singoli deve essere almeno 1,5 volte l’altezza al garrese.
@@ -6652,154 +6636,148 @@ La superficie delle aree d’uscita non adiacenti alla scuderia allestite in mod
 800 m2, nemmeno se sono detenuti più di 5 cavalli. In caso di stabulazione libera in gruppo con un’area d’uscita sempre accessibile è consigliabile aggiungere
 75 m2 per capo a partire dal sesto cavallo.
 
-Osservazioni sulla tabella 7 – Cavalli
+455.1
 
 Protezione degli animali. O
 
-Parchi con superfici sopraelevate:
-Superficie globale3 (superficie al suolo e superficie sopraelevata)
-di cui superficie minima al suolo
+Conigli domestici
+
+Tabella 8
+
+Categoria animale
+
+Conigli adulti1, 2
+fino a 2,3 kg
+
+2,3–3,5 kg
+
+3,5–5,5 kg
+
+>5,5 kg
+
+1
+11
+12
+
+Parchi senza superfici sopraelevate:
+Superficie al suolo3
 Altezza4
 
-Superficie complementare per il compartimento del nido
+cm2
+cm
+
+3400
+40
+
+4800
+50
+
+7200
+60
+
+9300
+60
 
 2
 21
 22
 23
 
-3
-
-86
-
-cm2
-cm2
-
-43 Per ogni altro animale giovane con un peso superiore a 1,5 kg5, 6
-431 in gruppi fino a 40 animali
-432 in gruppi di oltre 40 animali
-
-n
-cm2
-cm2
-
-Superfici e altezze
-Numero massimo di animali giovani su questa superficie
-
-800
+Parchi con superfici sopraelevate:
+Superficie globale3 (superficie al suolo e superficie sopraelevata)
+di cui superficie minima al suolo
+Altezza4
 
 cm2
-1000
-
-4000
-2800
-50
-
-4800
-50
-
-2,3–3,5 kg
-
-1000
-
-6000
-4200
-60
-
-7200
-60
-
-3,5–5,5 kg
-
-3
-
-3
-
-come per gli animali adulti
-
-1500
-1200
-
-1000
-800
-
-4
-
-Animali giovani dallo svezzamento alla maturità sessuale
+cm2
+cm
 
 2800
 2000
 40
 
-3400
-40
+4000
+2800
+50
 
-fino a 2,3 kg
-
-Conigli adulti1, 2
-
-cm2
-cm2
-cm
-
-cm2
-cm
-
-42 Per ogni altro animale giovane con un peso fino a 1,5 kg5, 6
-421 in gruppi fino a 40 animali
-422 in gruppi di oltre 40 animali
-
-4
-41
-
-Categoria animale
-
-Parchi senza superfici sopraelevate:
-Superficie al suolo3
-Altezza4
-
-1
-11
-12
-
-Categoria animale
-
-Conigli domestici
-
-Protezione della natura e del paesaggio
-
-5
-
-1200
+6000
+4200
+60
 
 7800
 5400
 60
 
-9300
-60
+3
 
->5,5 kg
+Superficie complementare per il compartimento del nido
 
-Tabella 8
+cm2
 
-455.1
+800
 
-87
+1000
 
-6
+1000
 
-5
+1200
+
+Categoria animale
+
+Animali giovani dallo svezzamento alla maturità sessuale
+come per gli animali adulti
 
 4
+41
+
+Superfici e altezze
+Numero massimo di animali giovani su questa superficie
+
+n
+
+42 Per ogni altro animale giovane con un peso fino a 1,5 kg5, 6
+421 in gruppi fino a 40 animali
+422 in gruppi di oltre 40 animali
+
+cm2
+cm2
+
+1000
+800
+
+43 Per ogni altro animale giovane con un peso superiore a 1,5 kg5, 6
+431 in gruppi fino a 40 animali
+432 in gruppi di oltre 40 animali
+
+cm2
+cm2
+
+1500
+1200
+
+85
 
 3
 
-2
+3
 
-1
+4
+
+5
+
+Protezione della natura e del paesaggio
 
 455.1
+
+Osservazioni sulla tabella 8 – Conigli domestici
+1
+2
+3
+4
+5
+6
+
+86
 
 Coniglie madri con figliata fino al 35° giorno di vita, maschi, coniglie senza figliata. Sul doppio della superficie minima (box doppio) può essere tenuta una
 coniglia con la figliata fino al 56° giorno di vita dei piccoli.
@@ -6811,65 +6789,124 @@ essere suddivisa.
 Per gli animali giovani tenuti con la madre dal 36° o dal 57° giorno di vita (cfr. osservazione 1) fino alla maturità sessuale valgono le superfici minime indicate
 nella tabella 8 cifre 42 e 43.
 
-Osservazioni sulla tabella 8 – Conigli domestici
+455.1
 
 Protezione degli animali. O
 
+Volatili domestici
+Tab. 9-1
+
 Pollame domestico
 
+Tabella 9
+Categoria animale
+
+Pulcini
+
+Animali giovani
+
+Galline ovaiole, animali
+d’allevamento
+
+Settimana di vita
+
+Fino al termine della 10a
+
+Dall’11a alla 18a
+
+A partire dalla 19a
+
 cm
 cm
 
-Animali –
-Animali –
+3
+3
 
-12 Posatoi
-121 Lunghezza dei posatoi, per animale
-122 Distanza orizzontale fra i posatoi3
+10
+6
 
-13 Luogo di deposizione delle uova
-131 Nidi individuali: 1 nido per (n) animali
-132 Superficie nei nidi collettivi4: 1 m2 per (n) animali
-
-88
-
-30
-
-n
-
+16
 8
-25
 
-15
-
-n
+cm
+cm
+cm
 
 2
 1
 1
 
-cm
-cm
-cm
-
-116 Abbeveratoi a galleggiante, 1 per (n) animali, minimo 2 per ogni
-unità di detenzione
-117 Abbeveratoi a coppa con acqua a libera disposizione2),
-1 per (n) animali
+3
+2
+1,5
 
 3
-3
+2,5
+1,5
 
-Fino al termine della 10a
+1,51
+11
+11
 
-Settimana di vita
+n
+
+15
+
+15
+
+15
+
+151
+
+n
+
+30
+
+25
+
+25
+
+30
+
+12 Posatoi
+121 Lunghezza dei posatoi, per animale
+122 Distanza orizzontale fra i posatoi3
 
 cm
 cm
 
-Pulcini
+8
+25
 
-Categoria animale
+11
+25
+
+14
+30
+
+–
+–
+
+13 Luogo di deposizione delle uova
+131 Nidi individuali: 1 nido per (n) animali
+132 Superficie nei nidi collettivi4: 1 m2 per (n) animali
+
+Animali –
+Animali –
+
+–
+–
+
+5
+100
+
+–
+–
+
+1
+11
+111
+112
 
 Impianti di stabulazione
 Attrezzature di foraggiamento e abbeveramento per animale
@@ -6879,120 +6916,20 @@ alla mangiatoia o al nastro
 113 Canale della mangiatoia circolare automatica
 114 Canale di abbeveratoi laterali
 115 Canale di abbeveratoi circolari
+116 Abbeveratoi a galleggiante, 1 per (n) animali, minimo 2 per ogni
+unità di detenzione
+117 Abbeveratoi a coppa con acqua a libera disposizione2),
+1 per (n) animali
 
-1
-11
-111
-112
-
-Tab. 9-1
-
-Volatili domestici
-
-Protezione della natura e del paesaggio
-
-–
-–
-
-11
-25
-
-25
-
-15
-
-3
-2
-1,5
-
-10
-6
-
-Dall’11a alla 18a
-
-Animali giovani
-
-5
-100
-
-14
-30
-
-25
-
-15
-
-3
-2,5
-1,5
-
-16
-8
-
-A partire dalla 19a
-
-Galline ovaiole, animali
-d’allevamento
-
-1,51
-11
-11
-
-21
-
-–
-–
-
-–
-–
-
-30
-
-151
-
-–
+87
 
 Animali da
 ingrasso
 
-Tabella 9
+–
+21
 
-455.1
-
-Pollame domestico
-
-Superfici calpestabili per il pollame riproduttore,
-per animale
-
-4
-
-89
-
-Superficie calpestabile per animale7 in pollai8 con
-Fino a 20 animali: peso totale/m2
-peso totale/m2
-21–40 animali:
-41–80 animali:
-peso totale/m2
-oltre 80 animali:
-peso totale/m2
-
-3
-31
-32
-33
-34
-
-2 Superficie calpestabile per animale7 in pollai con
-21 Fino a 150 animali: numero (n) animali/m2
-22 Oltre 150 animali: numero (n) animali/m2
-
-Pollame domestico
-
-Superfici calpestabili5
-Altezza libera sopra la superficie6
-Larghezza minima
-Pendenza massima del suolo
+Protezione della natura e del paesaggio
 
 Tab. 9-1
 
@@ -7001,73 +6938,94 @@ Tab. 9-1
 142
 143
 
-Tab. 9-1
+455.1
 
-Protezione degli animali. O
+Pollame domestico
+
+Categoria animale
+
+Pulcini
 
 Animali giovani
-
-–
-–
-–
-–
-–
-
-cm2
-
-14
-15
-
-50
-30
-12
-
-–
-
-–
-–
-–
-–
-
-50
-30
-12
-
-A partire dalla 19a
 
 Galline ovaiole, animali
 d’allevamento
 
-Oltre 2 kg
+Settimana di vita
 
-Animali da
-ingrasso
+Fino al termine della 10a
+
+Dall’11a alla 18a
+
+A partire dalla 19a
+
+50
+30
+12
+
+50
+30
+12
+
+50
+30
+12
+
+Superfici calpestabili5
+Altezza libera sopra la superficie6
+Larghezza minima
+Pendenza massima del suolo
+
+Tab. 9-1
+
+Pollame domestico
+
+cm
+cm
+%
+Categoria
+animale
+
+Pulcini
+
+Animali giovani
 
 501
 30
 0
 
+Galline ovaiole e animali d’allevamento
+
+Fino al termine Dall’11a al termine
+della 10a
+della 18a settimana di vita
+settimana di
+vita
+
+Fino a 2 kg
+
 Animali da
 ingrasso
 
-1400
+Animali da
+ingrasso
 
-–
-–
-–
-–
+Oltre 2 kg
 
-–
-–
-–
-–
+2 Superficie calpestabile per animale7 in pollai con
+21 Fino a 150 animali: numero (n) animali/m2
+22 Oltre 150 animali: numero (n) animali/m2
 
-–
+n
+n
 
+14
 15
-20
-25
-30
+
+9,3
+(m2 superficie grigliata x
+16,4 animali) + (m2 superficie
+lettiera x 10,3 animali)
 
 7
 6
@@ -7077,73 +7035,80 @@ ingrasso
 12,5 animali)+ ½ x (m2 superficie
 lettiera x 7 animali)
 
-Fino a 2 kg
+3
+31
+32
+33
+34
 
-Galline ovaiole e animali d’allevamento
-
-Dall’11a alla 18a
-
-Animali giovani
-
-9,3
-(m2 superficie grigliata x
-16,4 animali) + (m2 superficie
-lettiera x 10,3 animali)
-
-Fino al termine Dall’11a al termine
-della 10a
-della 18a settimana di vita
-settimana di
-vita
-
-Pulcini
+Superficie calpestabile per animale7 in pollai8 con
+Fino a 20 animali: peso totale/m2
+21–40 animali:
+peso totale/m2
+peso totale/m2
+41–80 animali:
+oltre 80 animali:
+peso totale/m2
 
 kg
 kg
 kg
 kg
 
-n
-n
+–
+–
+–
+–
 
-Categoria
-animale
+–
+–
+–
+–
 
-50
+–
+–
+–
+–
+
+4
+
+Superfici calpestabili per il pollame riproduttore,
+per animale
+
+cm2
+
+–
+
+–
+
+1400
+
+88
+
+–
+–
+–
+–
+
+15
+20
+25
 30
-12
-
-Fino al termine della 10a
-
-Settimana di vita
-
-cm
-cm
-%
-
-Pulcini
-
-Categoria animale
+–
 
 455.1
 
-90
+Protezione degli animali. O
 
+Osservazioni sulla tabella 9-1 – Pollame domestico
 1
-
-455.1
-
-Densità di occupazione
-
-Tacchini domestici
-
-Dalla 7a settimana di vita
-
-36,5 kg per m2
-
-Fino al termine della 6a settimana di vita
-
-32 kg per m2
+2
+3
+4
+5
+6
+7
+8
 
 Questi valori valgono per gli animali da ingrasso con un peso superiore a 2 kg. Per gli animali più piccoli possono essere adeguatamente ridotti.
 In presenza di abbeveratoi a coppa di grandi dimensioni l’UFV può autorizzare un numero maggiore di animali nell’ambito della procedura di autorizzazione
@@ -7159,72 +7124,70 @@ Se gli animali da ingrasso dispongono di posatoi sopraelevati, l’UFV può adeg
 
 Tab. 9-2
 
-8
-
-7
-
-6
-
-5
-
-4
-
-3
-
-2
-
 1
 
-Osservazioni sulla tabella 9-1 – Pollame domestico
+89
+
+Tacchini domestici
+
+Densità di occupazione
+
+Fino al termine della 6a settimana di vita
+
+Dalla 7a settimana di vita
+
+32 kg per m2
+
+36,5 kg per m2
 
 Protezione della natura e del paesaggio
+
+Tab. 9-3
+
+1
+11
+12
+
+455.1
+
+Piccioni domestici
 
 Superficie minima1, 2
 Parco interno3, 4
 Parco esterno6, 7
 se non possono volare liberamente
 
-Piccioni domestici
-
-75 % del parco interno6 1,5
-
-m2
-
-91
-
-7
-
-6
-
-5
-
-4
-
-3
-
-2
-
-1
-
-0,55
+Animali nel periodo d’allevamento
+Prima coppia
 
 Per ogni altra coppia
 
+m2
+
 0,5
 
-Prima coppia
-
-Animali nel periodo d’allevamento
+0,55
 
 m2
+
+75 % del parco interno6 1,5
+
+Requisiti supplementari
 
 2 nidi (p. es. ciotola di terracotta) o un nido grande a sufficienza
 Il parco esterno deve avere una lunghezza minima di 3,0 m,
 una larghezza minima di 1 m e un’altezza minima di 1,8 m
 
-Requisiti supplementari
+Osservazioni sulla tabella 9-3 – Piccioni domestici
+1
+2
+3
+4
+5
+6
+7
 
-455.1
+90
 
 Le superfici minime valgono per le coppie da allevamento e per i loro piccoli fino allo svezzamento.
 In caso di detenzione di animali adulti al di fuori del periodo di allevamento e di animali giovani, la densità di occupazione può essere aumentata del 50 %.
@@ -7234,26 +7197,45 @@ Se possono sempre volare liberamente fuori dal parco nelle ore diurne: densità 
 Il parco esterno è sempre accessibile durante le ore diurne.
 Anche nel parco esterno devono essere collocati a diverse altezze posatoi sopraelevati adeguati all’età e al comportamento degli animali.
 
-Osservazioni sulla tabella 9-3 – Piccioni domestici
+455.1
+
+Protezione degli animali. O
+
+Cani domestici
+
+Tabella 10
+Cani adulti
+Fino a 20 kg
+
+20–45 kg
+
+Oltre 45 kg
 
 1
 11
 12
+13
 
-Tab. 9-3
-
-Protezione degli animali. O
+Box1
+Altezza
+Superficie di base per 2 cani
+Superficie di base per ogni cane in più
 
 m
 m2
 m2
-m2
 
-Canile2
-Altezza
-Superficie di base per un cane
-Superficie di base per 2 cani
-Superficie di base per ogni cane in più
+2
+4
+2
+
+2
+8
+4
+
+2
+10
+5
 
 2
 21
@@ -7261,88 +7243,62 @@ Superficie di base per ogni cane in più
 23
 24
 
-92
+Canile2
+Altezza
+Superficie di base per un cane
+Superficie di base per 2 cani
+Superficie di base per ogni cane in più
 
-2
-
-1
+m
+m2
+m2
+m2
 
 1,8
 6
 10
 3
 
-2
-4
-2
-
-Fino a 20 kg
-
-Cani adulti
-
 1,8
 8
 13
 4
-
-2
-8
-4
-
-20–45 kg
 
 1,8
 10
 16
 6
 
+Osservazioni sulla tabella 10 – Cani domestici
+1
 2
-10
-5
 
-Oltre 45 kg
-
-Tabella 10
-
-455.1
+91
 
 Per i cani che non possono essere integrati in gruppi o che non socializzano con alcun conspecifico, occorre rispettare la superficie minima del box per due cani.
 Se una cagna deve essere tenuta nel canile con la sua cucciolata, fino allo svezzamento deve avere a disposizione, oltre alla superficie del canile, anche un box
 sempre accessibile di almeno 2 m2 se il suo peso è inferiore ai 20 kg, di 4 m2 se il suo peso è compreso tra 20 e 45 kg, di 5 m2 se il suo peso è superiore ai
 45 kg.
 
-Osservazioni sulla tabella 10 – Cani domestici
+Protezione della natura e del paesaggio
 
-m
-m2
-m2
+455.1
 
-Box1
-Altezza
-Superficie di base per 2 cani
-Superficie di base per ogni cane in più
+Gatti domestici
+
+Tabella 11
+Gatti adulti
+Requisiti supplementari
 
 1
 11
 12
 13
 
-Cani domestici
-
-Protezione della natura e del paesaggio
-
 Unità di detenzione1, 2
 Altezza
 Superficie di base3 fino a 4 gatti
 Superficie di base per ogni gatto in più
-
-93
-
-3
-
-2
-
-1
 
 m
 m2
@@ -7352,119 +7308,71 @@ m2
 7,0
 1,7
 
-Gatti adulti
-
 Superfici di riposo sopraelevate, possibilità di ritirarsi,
 adeguate possibilità di arrampicarsi, di limare gli artigli,
 di soddisfare le loro esigenze comportamentali,
 un contenitore per escrementi per ogni gatto
 
-Requisiti supplementari
+Osservazioni sulla tabella 11 – Gatti domestici
+1
+2
+3
 
-Tabella 11
-
-455.1
+92
 
 È indicato il numero massimo ammesso di gatti per unità di superficie. Gli animali giovani possono essere tenuti nello stesso spazio fino allo svezzamento.
 Detenzione individuale temporanea per al massimo tre settimane: 1 m2 di superficie calpestabile su tre livelli al massimo, di cui almeno 0,5 m2 di superficie di
 base. Altezza di 1 m su almeno il 35 per cento della superficie di base.
 Il rapporto fra lunghezza e larghezza può essere al massimo di 2:1.
 
-Osservazioni sulla tabella 11 – Gatti domestici
-
-1
-11
-12
-13
-
-Gatti domestici
-
 Protezione degli animali. O
 
-Se in un unico parco sono tenute più specie che utilizzano lo spazio nello stesso modo, per calcolare le superfici e i volumi occorre tenere
-conto della specie con le esigenze maggiori di spazio minimo. Le superfici e i volumi per ogni altro animale della stessa specie e per gli
-animali delle altre specie devono essere aggiunte sulla base di quanto previsto «per ogni animale in più».
+455.1
 
-Se in un parco sono tenute più specie che utilizzano lo spazio in modo diverso, nel volume previsto per la specie che necessita di maggiore
-spazio possono essere tenute anche le altre specie, senza dover aumentare lo spazio.
+Allegato 247
+(art. 10)
 
-Per le specie che hanno particolari esigenze, ad esempio per quanto concerne l’umidità dell’aria, la temperatura, le caratteristiche del suolo
-o l’alimentazione, occorre tenere conto di tali esigenze anche se nella tabella non vi è alcuna indicazione in merito.
+Requisiti minimi per la detenzione di animali selvatici (con o senza autorizzazione)
 
-C.
-
-D.
-
-E.
-
-94
-
-Aggiornato dal n. II dell’O del 14 gen. 2009, in vigore dal 1° mar. 2009 (RU 2009 565).
-
-Le tabelle indicano il numero massimo di animali adulti nel parco. Nello stesso parco possono essere tenuti anche gli animali giovani. Per i
-rettili e gli anfibi, la dimensione minima è definita in funzione dell’esemplare più grande presente nel parco. Il fabbisogno ulteriore di spazio è definito in base alla taglia degli altri animali.
-
-B.
-
-41
+Osservazioni preliminari
+A.
 
 Le superfici e i volumi indicano sempre la dimensione minima del parco. I parchi non possono essere di dimensioni inferiori neppure se vi
 è tenuto un numero di animali (n) inferiore a quello indicato nelle tabelle. I parchi divisori che non rispondono completamente ai requisiti
 minimi possono essere utilizzati soltanto per la detenzione a breve termine.
 
-Allegato 241
-(art. 10)
+B.
 
-455.1
+Le tabelle indicano il numero massimo di animali adulti nel parco. Nello stesso parco possono essere tenuti anche gli animali giovani. Per i
+rettili e gli anfibi, la dimensione minima è definita in funzione dell’esemplare più grande presente nel parco. Il fabbisogno ulteriore di spazio è definito in base alla taglia degli altri animali.
 
-A.
+C.
 
-Osservazioni preliminari
+Se in un unico parco sono tenute più specie che utilizzano lo spazio nello stesso modo, per calcolare le superfici e i volumi occorre tenere
+conto della specie con le esigenze maggiori di spazio minimo. Le superfici e i volumi per ogni altro animale della stessa specie e per gli
+animali delle altre specie devono essere aggiunte sulla base di quanto previsto «per ogni animale in più».
 
-Requisiti minimi per la detenzione di animali selvatici (con o senza autorizzazione)
+D.
+
+Se in un parco sono tenute più specie che utilizzano lo spazio in modo diverso, nel volume previsto per la specie che necessita di maggiore
+spazio possono essere tenute anche le altre specie, senza dover aumentare lo spazio.
+
+E.
+
+Per le specie che hanno particolari esigenze, ad esempio per quanto concerne l’umidità dell’aria, la temperatura, le caratteristiche del suolo
+o l’alimentazione, occorre tenere conto di tali esigenze anche se nella tabella non vi è alcuna indicazione in merito.
+
+47
+
+93
+
+Aggiornato dal n. II dell’O del 14 gen. 2009, in vigore dal 1° mar. 2009 (RU 2009 565).
 
 Protezione della natura e del paesaggio
 
-Nei centri autorizzati di detenzione di animali da laboratorio conformemente all’articolo 122 si può rinunciare al parco esterno.
+455.1
 
-Nella composizione dei gruppi occorre tenere conto – indipendentemente dall’occupazione consentita in base alle tabelle – della struttura
-sociale della specie e della compatibilità degli individui.
-
-I parchi devono essere provvisti – indipendentemente dalle istruzioni fornite in dettaglio nelle tabelle – di settori adatti alle varie funzioni o
-corrispondenti alle condizioni climatiche adatte alla specie. Occorre tenere in debita considerazione l’utilizzazione ottimale dello spazio
-per la specie in questione.
-
-I parchi devono essere illuminati con luce naturale o artificiale non tremolante che presenti uno spettro luminoso adeguato alle esigenze
-della specie. Gli animali notturni tenuti in parchi esterni devono sempre avere la possibilità di trovare un box per dormire.
-
-Per tutte le specie, anche quelle non elencate nel presente allegato, occorre che siano soddisfatti tutti i requisiti specifici relativi
-all’alimentazione, alla struttura sociale, al clima, compreso il microclima, alle caratteristiche del suolo, alla possibilità di nuotare e fare il
-bagno, di scavare e di ritirarsi e ad altre infrastrutture che offrano agli animali possibilità di isolamento o altri comfort (superfici da graffiare, fango in cui rotolarsi). I parchi per le specie non elencate devono essere sufficientemente grandi da ospitare le strutture necessarie per
-soddisfare le esigenze specifiche degli animali. Quali valori indicativi si applicano perizie tecniche basate sulle conoscenze scientifiche.
-
-Gli alimenti devono essere somministrati in modo da riprodurre il comportamento alimentare tipico della specie (presentazione del cibo in
-luoghi e tempi diversi, rispetto del modo in cui l’animale si procaccia gli alimenti, li prepara e li assume).
-
-Nei grandi parchi concepiti in modo da essere simili all’ambiente naturale, il benessere degli animali deve essere verificato controllando
-con sufficiente frequenza e regolarità il funzionamento degli impianti e delle attrezzature tecniche – comprese le misure di sicurezza volte
-a impedire la fuga – assicurandosi che gli animali possano soddisfare le loro esigenze alimentari e godere di condizioni di vita adeguate e
-sorvegliando gli effettivi.
-
-G.
-
-H.
-
-I.
-
-J.
-
-K.
-
-L.
-
-M.
-
-95
+F.
 
 Nel caso di specie per le quali è prescritto un parco esterno si può rinunciare a tale requisito a condizione di tenere conto in altro modo
 delle esigenze della specie interessata, p.es. aprendo finestre o porte e soffitti scorrevoli così da lasciare entrare, in presenza di un’adeguata
@@ -7473,48 +7381,124 @@ caso le dimensioni del parco interno devono corrispondere almeno a quelle di un 
 interno, alla superficie complessiva di entrambi. Occorre tenere conto di comportamenti quali l’abitudine di scavare e l’ibernazione in
 caverne.
 
-455.1
+G.
 
-F.
+Nei centri autorizzati di detenzione di animali da laboratorio conformemente all’articolo 122 si può rinunciare al parco esterno.
+
+H.
+
+Nella composizione dei gruppi occorre tenere conto – indipendentemente dall’occupazione consentita in base alle tabelle – della struttura
+sociale della specie e della compatibilità degli individui.
+
+I.
+
+I parchi devono essere provvisti – indipendentemente dalle istruzioni fornite in dettaglio nelle tabelle – di settori adatti alle varie funzioni o
+corrispondenti alle condizioni climatiche adatte alla specie. Occorre tenere in debita considerazione l’utilizzazione ottimale dello spazio
+per la specie in questione.
+
+J.
+
+I parchi devono essere illuminati con luce naturale o artificiale non tremolante che presenti uno spettro luminoso adeguato alle esigenze
+della specie. Gli animali notturni tenuti in parchi esterni devono sempre avere la possibilità di trovare un box per dormire.
+
+K.
+
+Per tutte le specie, anche quelle non elencate nel presente allegato, occorre che siano soddisfatti tutti i requisiti specifici relativi
+all’alimentazione, alla struttura sociale, al clima, compreso il microclima, alle caratteristiche del suolo, alla possibilità di nuotare e fare il
+bagno, di scavare e di ritirarsi e ad altre infrastrutture che offrano agli animali possibilità di isolamento o altri comfort (superfici da graffiare, fango in cui rotolarsi). I parchi per le specie non elencate devono essere sufficientemente grandi da ospitare le strutture necessarie per
+soddisfare le esigenze specifiche degli animali. Quali valori indicativi si applicano perizie tecniche basate sulle conoscenze scientifiche.
+
+L.
+
+Gli alimenti devono essere somministrati in modo da riprodurre il comportamento alimentare tipico della specie (presentazione del cibo in
+luoghi e tempi diversi, rispetto del modo in cui l’animale si procaccia gli alimenti, li prepara e li assume).
+
+M.
+
+Nei grandi parchi concepiti in modo da essere simili all’ambiente naturale, il benessere degli animali deve essere verificato controllando
+con sufficiente frequenza e regolarità il funzionamento degli impianti e delle attrezzature tecniche – comprese le misure di sicurezza volte
+a impedire la fuga – assicurandosi che gli animali possano soddisfare le loro esigenze alimentari e godere di condizioni di vita adeguate e
+sorvegliando gli effettivi.
+
+94
 
 Protezione degli animali. O
-
-Nella concezione e gestione del parco occorre tenere in considerazione le possibilità di arricchire l’ambiente in cui vivono gli animali
-(p. es. stimoli quali odori estranei, nuovi oggetti da manipolare).
-
-Indipendentemente dalle istruzioni fornite in dettaglio nelle tabelle, i parchi devono essere mantenuti e gestiti tenendo in debita considerazione anche le esigenze climatiche e igieniche delle varie specie.
-
-O.
-
-P.
-
-96
-
-Indipendentemente dalle istruzioni fornite in dettaglio nelle tabelle, gli animali devono essere alimentati tenendo in debita considerazione
-le loro esigenze particolari.
 
 455.1
 
 N.
 
+Indipendentemente dalle istruzioni fornite in dettaglio nelle tabelle, gli animali devono essere alimentati tenendo in debita considerazione
+le loro esigenze particolari.
+
+O.
+
+Nella concezione e gestione del parco occorre tenere in considerazione le possibilità di arricchire l’ambiente in cui vivono gli animali
+(p. es. stimoli quali odori estranei, nuovi oggetti da manipolare).
+
+P.
+
+Indipendentemente dalle istruzioni fornite in dettaglio nelle tabelle, i parchi devono essere mantenuti e gestiti tenendo in debita considerazione anche le esigenze climatiche e igieniche delle varie specie.
+
+95
+
 Protezione della natura e del paesaggio
 
-c)e)
-c)e)
-c)e)
-c)e)
-c)e)
-c)e)
-c)e)
-c)e)
+455.1
+
+Parchi per mammiferi
+
+Tabella 1
+
+Parchi per mammiferi
+
+Per gruppi fino a n animali
+
+Specie animali
+
+Per ogni animale in piùa) Requisiti particolari
+
+Numero
+
+Parco esternoa)
+
+Parco internoa)
+
+(n)
+
+Superficieb) Volume Superficieb)
+m2
+m3
+m2
+
+Volume
+m3
+m2
+
+Esterno
+
+Interno
+m2
+
+Echidna istrice
+
 c)
-c)
-c)e)
-c)
-c)e)
-c)
-c)
-c)
+
+2
+
+–
+
+–
+
+6
+
+–
+
+–
+
+2
+
+1) 6) 11)
 
 Falangero, opossum, tricosuro
 Didelfidi, specie piccole
@@ -7524,35 +7508,13 @@ Petauridi di piccola taglia
 Diavolo di Tasmania
 Vombato
 
-Canguri arboricoli
-Canguri di piccola taglia
-Ratti canguro
-Canguro delle rocce
-Uallabie, tilogale
-Canguri di grossa taglia
-
-Pteropodi di piccola taglia (p. es. pteropo del Nilo)
-Pteropodi di grossa taglia
-Pipistrelli
-
-97
-
-2
-
-c)
-
-Echidna istrice
-
-20
-20
-20
-
-2
-5
-2
-5
-5
-5
+c)e)
+c)e)
+c)e)
+c)e)
+c)e)
+c)e)
+c)e)
 
 2
 2
@@ -7562,25 +7524,6 @@ Echidna istrice
 2
 2
 
-(n)
-
-Numero
-
-Specie animali
-
-Parco internoa)
-
-–
-–
-–
-
-16
-40
-–
-150
-250
-300
-
 –
 –
 –
@@ -7590,38 +7533,12 @@ Parco internoa)
 20
 
 –
-
-–
-–
-–
-
-40
-–
-–
-–
-–
-–
-
 –
 –
 –
 –
 –
 –
-–
-
-–
-
-20
-30
-10
-
-16
-10
-8
-15
-15
-20
 
 6
 0,5
@@ -7630,28 +7547,6 @@ Parco internoa)
 3
 6
 20
-
-6
-
-Superficieb) Volume Superficieb)
-m2
-m3
-m2
-
-Parco esternoa)
-
-Per gruppi fino a n animali
-
-50
-90
-20
-
-40
-–
-–
-–
-–
-–
 
 12
 0,35
@@ -7662,44 +7557,12 @@ Per gruppi fino a n animali
 –
 
 –
-
-–
-–
-–
-
-4
-4
-–
-15
-15
-30
-
 –
 –
 –
 –
 –
 –
-–
-
-–
-
-Volume
-m3
-m2
-
-Esterno
-
-1
-1
-0,2
-
-4
-2
-2
-3
-3
-4
 
 2
 0,05
@@ -7708,23 +7571,6 @@ Esterno
 0,5
 –
 –
-
-2
-
-m2
-
-Interno
-
-9) 10)
-9) 10)
-9) 10) 50)
-
-2) 5)
-6) 22)
-3) 6)
-2) 7) 8)
-7) 8)
-7)
 
 2) 3) 4)
 2) 3) 4)
@@ -7734,278 +7580,550 @@ Interno
 1) 3) 4)
 1) 3) 4)
 
-1) 6) 11)
+Canguri arboricoli
+Canguri di piccola taglia
+Ratti canguro
+Canguro delle rocce
+Uallabie, tilogale
+Canguri di grossa taglia
 
-Per ogni animale in piùa) Requisiti particolari
+c)e)
+c)
+c)
+c)e)
+c)
+c)e)
 
-Tabella 1
+2
+5
+2
+5
+5
+5
 
-Parchi per mammiferi
+16
+40
+–
+150
+250
+300
 
-Parchi per mammiferi
+40
+–
+–
+–
+–
+–
+
+16
+10
+8
+15
+15
+20
+
+40
+–
+–
+–
+–
+–
+
+4
+4
+–
+15
+15
+30
+
+4
+2
+2
+3
+3
+4
+
+2) 5)
+6) 22)
+3) 6)
+2) 7) 8)
+7) 8)
+7)
+
+Pteropodi di piccola taglia (p. es. pteropo del Nilo)
+Pteropodi di grossa taglia
+Pipistrelli
+
+c)
+c)
+c)
+
+20
+20
+20
+
+–
+–
+–
+
+–
+–
+–
+
+20
+30
+10
+
+50
+90
+20
+
+–
+–
+–
+
+1
+1
+0,2
+
+9) 10)
+9) 10)
+9) 10) 50)
+
+96
 
 455.1
 
 Protezione degli animali. O
 
-5
-5
-
-c)d)
-c)e)
-c)e)
-c)e)
-c)e)
-c)d)e)
-c)d)e)
-c)e)
-c)d)e)
-c)e)
-c)e)
-c)d)e)
-c)e)
-c)e)
-c)e)
-
-Uistitì
-Microcebi
-Lori, potto, machi ursino
-
-Galogoni di piccola taglia
-Tarsio, apalemuri, chirogali
-
-Callimiconidae, tamarindo di Goeldi
-Scimmia notturna
-Galagone gigante, scimmia saltatrice
-
-Saimiri
-Cercopiteco nano
-
-Lemuri comuni, saki, uakari, scimmie urlatrici,
-scimmie cappuccine
-
-Scimmie ragno, macachi
-Scimmie lanose, cercopitechi, entelli di piccola taglia,
-lemuri variegati
-
-Pata, cercocebi, paviani,
-Entelli di grossa taglia (p. es. guereze), sifaca
-
-98
-
-5
-
-c)
-
-Tupaidi
-
-5
-
-5
-
-5
-5
-5
-
-5
-
-2
-5
-5
-
-(n)
-
-25
-
-15
-
-10
-
-6
-
-–
-–
-–
-
-–
-
-–
-–
-–
-
-–
-
-Superficieb)
-m2
-
-75
-
-45
-
-30
-
-15
-
-–
-–
-
-–
-
-–
-–
-–
-
-–
-
-Volume
-m3
-
-25
-
-15
-
-10
-
-6
-
-3
-6
-6
-
-3
-
-3
-1,5
-1,5
-
-3
-
-Superficieb)
-m2
-
-75
-
-45
-
-30
-
-15
-
-6
-12
-12
-
-6
-
-6
-3
-3
-
-6
-
-4
-
-3
-
-2
-
-1,5
-
-–
-–
-–
-
-–
-
-–
-–
-–
-
-–
-
-Volume
-m3
-m2
-
-4
-
-3
-
-2
-
-1,5
-
-0,5
-1
-1
-
-0,5
-
-0,5
-0,3
-0,3
-
-0,5
-
-m2
-
-Interno
-
-2) 6) 11) 14)
-
-2) 6) 11) 12) 14)
-lemuri variegati: 3)
-
-2) 6) 14)
-
-2) 6) 14)
-
-2) 3) 6) 14) 34) 36)
-2) 3) 6) 14) 34)
-2) 3) 6) 14) 34)
-
-2) 3) 6)14) 34) 36)
-
-2) 3) 6) 14) 34) 36)
-2) 3) 6) 14) 36)
-2) 3) 6) 14)
-
-2) 3) 6) 34) 36)
-
-Per ogni animale in piùa) Requisiti particolari
-Esterno
-
-Parco internoa)
+Parchi per mammiferi
 
 Per gruppi fino a n animali
 Numero Parco esternoa)
 
 Specie animali
 
-Parchi per mammiferi
+(n)
+
+Superficieb)
+m2
+
+Per ogni animale in piùa) Requisiti particolari
+Parco internoa)
+
+Esterno
+
+Interno
+
+Volume
+m3
+
+Superficieb)
+m2
+
+Volume
+m3
+m2
+
+m2
+
+Tupaidi
+
+c)
+
+5
+
+–
+
+–
+
+3
+
+6
+
+–
+
+0,5
+
+2) 3) 6) 34) 36)
+
+Uistitì
+Microcebi
+Lori, potto, machi ursino
+
+c)d)
+c)e)
+c)e)
+
+2
+5
+5
+
+–
+–
+–
+
+–
+–
+–
+
+3
+1,5
+1,5
+
+6
+3
+3
+
+–
+–
+–
+
+0,5
+0,3
+0,3
+
+2) 3) 6) 14) 34) 36)
+2) 3) 6) 14) 36)
+2) 3) 6) 14)
+
+Galogoni di piccola taglia
+Tarsio, apalemuri, chirogali
+
+c)e)
+c)e)
+
+5
+
+–
+
+–
+
+3
+
+6
+
+–
+
+0,5
+
+2) 3) 6)14) 34) 36)
+
+Callimiconidae, tamarindo di Goeldi
+Scimmia notturna
+Galagone gigante, scimmia saltatrice
+
+c)d)e)
+c)d)e)
+c)e)
+
+5
+5
+5
+
+–
+–
+–
+
+–
+–
+
+3
+6
+6
+
+6
+12
+12
+
+–
+–
+–
+
+0,5
+1
+1
+
+2) 3) 6) 14) 34) 36)
+2) 3) 6) 14) 34)
+2) 3) 6) 14) 34)
+
+Saimiri
+Cercopiteco nano
+
+c)d)e)
+c)e)
+
+5
+
+6
+
+15
+
+6
+
+15
+
+1,5
+
+1,5
+
+2) 6) 14)
+
+Lemuri comuni, saki, uakari, scimmie urlatrici,
+scimmie cappuccine
+
+c)e)
+
+5
+
+10
+
+30
+
+10
+
+30
+
+2
+
+2
+
+2) 6) 14)
+
+Scimmie ragno, macachi
+Scimmie lanose, cercopitechi, entelli di piccola taglia,
+lemuri variegati
+
+c)d)e)
+
+5
+
+15
+
+45
+
+15
+
+45
+
+3
+
+3
+
+2) 6) 11) 12) 14)
+lemuri variegati: 3)
+
+Pata, cercocebi, paviani,
+Entelli di grossa taglia (p. es. guereze), sifaca
+
+c)e)
+c)e)
+
+5
+
+25
+
+75
+
+25
+
+75
+
+4
+
+4
+
+2) 6) 11) 14)
+
+97
+
+c)e)
 
 Protezione della natura e del paesaggio
 
 455.1
 
+Parchi per mammiferi
+
+Per gruppi fino a n animali
+Numero Parco esternoa)
+
+Specie animali
+
+(n)
+
+Superficieb)
+m2
+
+Per ogni animale in piùa) Requisiti particolari
+Parco internoa)
+
+Esterno
+
+Interno
+
+Volume
+m3
+
+Superficieb)
+m2
+
+Volume
+m3
+m2
+
+m2
+
+Gibboni
+Scimpanzé, orangotanghi
+Gorilla
+
 c)e)
 c)e)
-c)
-c)
-c)
-d)f)g)
-d)
-d)
-d)
-d)
+c)e)
+
+3
+3
+3
+
+25
+35
+50
+
+75
+140
+200
+
+25
+35
+50
+
+75
+140
+200
+
+8
+8
+10
+
+8
+8
+10
+
+2) 6) 11) 12) 14) 34)
+2) 6) 11) 14)
+2) 6) 11) 14)
+
+Dasipodidi di piccola e media taglia
+Tamandua
+
+c)e)
+c)e)
+
+–
+2
+
+–
+–
+
+–
+–
+
+6
+12
+
+–
+24
+
+–
+–
+
+1,5
+4
+
+1) 3) 51
+2) 3) 4) 15) 51)
 
 Formichiere gigante
 Bradipi
 
+c)e)
+c)e)
+
+2
+2
+
+100
+–
+
+–
+–
+
+12
+10
+
+–
+20
+
+10
+–
+
+6
+2
+
+11) 16) 18 )
+2) 36)
+
 Ricci, tranne Erinaceus europaeus
+
+c)
+
+1
+
+–
+
+–
+
+2
+
+–
+
+–
+
+1
+
+39) 41)
 
 Tenrec, specie piccole
 Tenrec, specie grandi
+
+c)
+c)
+
+1
+1
+
+–
+–
+
+–
+–
+
+0,5
+2
+
+–
+–
+
+–
+–
+
+0,05
+0,1
+
+2) 39) 41)
+2) 39) 41)
 
 Porcellino d’India (Cavia porcellus)
 Criceto (Mesocricetus sp).
@@ -8015,28 +8133,12 @@ Ratto (Rattus norvegicus)
 Degu
 Cincillà
 
-99
-
-c)e)
-c)e)
-
-Dasipodidi di piccola e media taglia
-Tamandua
-
+d)f)g)
+d)
+d)
+d)
 d)
 
-3
-3
-3
-
-c)e)
-c)e)
-c)e)
-
-Gibboni
-Scimpanzé, orangotanghi
-Gorilla
-
 2
 1
 2
@@ -8045,19 +8147,6 @@ Gorilla
 5
 2
 
-1
-1
-
-1
-
-2
-2
-
-–
-2
-
-(n)
-
 –
 –
 –
@@ -8068,47 +8157,11 @@ Gorilla
 
 –
 –
-
-–
-
-100
-–
-
-–
-–
-
-25
-35
-50
-
-Superficieb)
-m2
-
 –
 –
 –
 –
 –
-–
-–
-
-–
-–
-
-–
-
-–
-–
-
-–
-–
-
-75
-140
-200
-
-Volume
-m3
 
 0,5
 0,18
@@ -8117,24 +8170,6 @@ m3
 0,5
 0,5
 0,5
-
-0,5
-2
-
-2
-
-12
-10
-
-6
-12
-
-25
-35
-50
-
-Superficieb)
-m2
 
 –
 –
@@ -8146,45 +8181,11 @@ m2
 
 –
 –
-
-–
-
-–
-20
-
-–
-24
-
-75
-140
-200
-
 –
 –
 –
 –
 –
-–
-–
-
-–
-–
-
-–
-
-10
-–
-
-–
-–
-
-8
-8
-10
-
-Volume
-m3
-m2
 
 0,2
 0,05
@@ -8194,27 +8195,6 @@ m2
 0,05
 0,05
 
-0,05
-0,1
-
-1
-
-6
-2
-
-1,5
-4
-
-8
-8
-10
-
-m2
-
-Interno
-
-455.1
-
 39) 41) 45) 47) 54)
 2) 40) 41) 42) 44) 45) 48)
 2) 39) 41) 42) 44) 45) 47)
@@ -8223,273 +8203,115 @@ Interno
 40) 41) 45) 46) 47)
 39) 41) 42) 43) 45) 46) 47)
 
-2) 39) 41)
-2) 39) 41)
+98
 
-39) 41)
+d)
 
-11) 16) 18 )
-2) 36)
+455.1
 
-1) 3) 51
-2) 3) 4) 15) 51)
+Protezione degli animali. O
 
-2) 6) 11) 12) 14) 34)
-2) 6) 11) 14)
-2) 6) 11) 14)
-
-Per ogni animale in piùa) Requisiti particolari
-Esterno
-
-Parco internoa)
+Parchi per mammiferi
 
 Per gruppi fino a n animali
 Numero Parco esternoa)
 
 Specie animali
 
-Parchi per mammiferi
+(n)
 
-Protezione degli animali. O
+Superficieb)
+m2
+
+Per ogni animale in piùa) Requisiti particolari
+Parco internoa)
+
+Esterno
+
+Interno
+
+Volume
+m3
+
+Superficieb)
+m2
+
+Volume
+m3
+m2
+
+m2
+
+Tamia
+Scoiattoli terrestri, xerus, citello
 
 c)
-c)
-c)e)
-c)
-c)
-c)
-c)
-c)
-c)
-c)
-c)
+
+1
+5
+
+–
+20
+
+–
+–
+
+0,5
+–
+
+0,75
+–
+
+–
+0,6
+
+0,05
+–
 
 Scoiattoli, Callosciurus quinquestriatus
 Scoiattoli giganti, petauristi di grossa taglia
 Ateruro, trichidi
 Istrici
 
-Castoro
-Aguti, paca, roditore, dasiprottidi
-
-Viscaccia, lepre saltatrice
-Marmotte
-Cane della prateria
-Capibara
-Ondata
-Nutria selvatica
-
-100
-
-Coendu, ursone (Eretizontidi)
-Hutia conga, petromidi grandi, zaguti di Cuvier,
-ottodontidi
-Marà
-
-1
-5
-
-c)
-
-Tamia
-Scoiattoli terrestri, xerus, citello
-
-2
-2
-2
-
 c)
 c)
+c)e)
 c)
 
-5
-6
-10
-5
-2
-2
-
-5
-5
-
 2
 2
 2
 2
-
-(n)
-
-40
-
-10
-–
-
-–
-150
-40
-150
-4
-10
-
-40
-20
 
 8
 –
 –
 40
 
-–
-20
-
-Superficieb)
-m2
-
-–
-
-30
-–
-
-–
-–
-–
-–
-–
-–
-
-–
-–
-
 20
 –
 –
 –
-
-–
-–
-
-Volume
-m3
-
-–
-
-–
-5
-
-20
-–
-–
-20
-–
-–
-
-–
-20
 
 8
 16
 5
 20
 
-0,5
-–
-
-Superficieb)
-m2
-
-–
-
-–
-10
-
-–
-–
-–
-–
-–
-–
-
-–
-–
-
 20
 40
 10
 –
 
-0,75
-–
-
-4
-
-4
-–
-
-–
-10
-2
-10
-1
-1
-
-4
-2
-
 2
 –
 –
 4
-
-–
-0,6
-
-Volume
-m3
-m2
-
-–
-
-–
-1,5
-
-2
-–
-–
-2,5
-–
-–
-
-–
-2
 
 2
 3
 2
 3
-
-0,05
-–
-
-m2
-
-Interno
-
-455.1
-
-1) 3) 6) 19)
-
-2) 8) 19)
-1) 2) 3) 6) 19)
-
-1) 3) 6) 11) 19)
-1) 49) 50)
-1) 49) 50)
-6) 18) 19)
-1) 3) 18) 19)
-3) 18) 19)
-
-3) 18) 19) 34)
-1) 3) 6) 19) 36)
 
 2) 39) 41) 42) 43) 48) 50)
 45) 50)
@@ -8499,45 +8321,260 @@ strato da scavare: 80 cm
 2) 3) 6) 19)
 1) 3) 6) 17) 19)
 
-Per ogni animale in piùa) Requisiti particolari
-Esterno
+Castoro
+Aguti, paca, roditore, dasiprottidi
 
-Parco internoa)
+c)
+c)
+
+5
+5
+
+40
+20
+
+–
+–
+
+–
+20
+
+–
+–
+
+4
+2
+
+–
+2
+
+3) 18) 19) 34)
+1) 3) 6) 19) 36)
+
+Viscaccia, lepre saltatrice
+Marmotte
+Cane della prateria
+Capibara
+Ondata
+Nutria selvatica
+
+c)
+c)
+c)
+c)
+c)
+
+5
+6
+10
+5
+2
+2
+
+–
+150
+40
+150
+4
+10
+
+–
+–
+–
+–
+–
+–
+
+20
+–
+–
+20
+–
+–
+
+–
+–
+–
+–
+–
+–
+
+–
+10
+2
+10
+1
+1
+
+2
+–
+–
+2,5
+–
+–
+
+1) 3) 6) 11) 19)
+1) 49) 50)
+1) 49) 50)
+6) 18) 19)
+1) 3) 18) 19)
+3) 18) 19)
+
+c)
+c)
+
+2
+2
+
+10
+–
+
+30
+–
+
+–
+5
+
+–
+10
+
+4
+–
+
+–
+1,5
+
+2) 8) 19)
+1) 2) 3) 6) 19)
+
+c)
+
+2
+
+40
+
+–
+
+–
+
+–
+
+4
+
+–
+
+1) 3) 6) 19)
+
+Coendu, ursone (Eretizontidi)
+Hutia conga, petromidi grandi, zaguti di Cuvier,
+ottodontidi
+Marà
+
+99
+
+Protezione della natura e del paesaggio
+
+455.1
+
+Parchi per mammiferi
 
 Per gruppi fino a n animali
 Numero Parco esternoa)
 
 Specie animali
 
-Parchi per mammiferi
+(n)
 
-Protezione della natura e del paesaggio
+Superficieb)
+m2
 
-2
-2
-4
-2
-4
-2
-4
+Per ogni animale in piùa) Requisiti particolari
+Parco internoa)
+
+Esterno
+
+Interno
+
+Volume
+m3
+
+Superficieb)
+m2
+
+Volume
+m3
+m2
+
+m2
+
+Lepri
+Conigli selvatici, lepri fischianti
 
 c)
+c)
+
+2
+5
+
+150
+30
+
+–
+–
+
+–
+–
+
+–
+–
+
+4
+3
+
+–
+–
+
+3) 6)
+1) 6) 49)
+
+Fennec
+
+c)
+
+2
+
+20
+
+–
+
+4
+
+–
+
+2
+
+2
+
+1) 3) 11) 36)
 
 Volpi di media taglia (p.es. volpe di Rüppell, volpe polare, c)
 volpe delle steppe, volpe kit), otocione, cane viverrino
-c)e)
-c)
-c)
-c)e)
-c)
-c)e)
-c)e)
-c)e)
-c)e)
-c)
-c)
 
-Fennec
+2
+
+40
+
+–
+
+8
+
+–
+
+4
+
+1
+
+1) 3) 6) 8) 11)
 
 Speoto
 Volpe rossa, volpe grigia, dusicyon griseus
@@ -8545,42 +8582,17 @@ Sciacalli, coyote, cuon alpino
 Crisocione
 Lupo, licaone
 
-Orso malese
-Altri orsi grandi, panda gigante
-Orso polare
-
-Panda minore, procioni
-Potosino, bassarisco
-Coati
-
-101
-
-2
-5
-
+c)e)
 c)
 c)
+c)e)
+c)
 
-Lepri
-Conigli selvatici, lepri fischianti
-
+4
 2
+4
 2
-2
-
-2
-2
-1
-
-(n)
-
-20
-–
-30
-
-100
-150
-120
+4
 
 40
 100
@@ -8588,46 +8600,11 @@ Conigli selvatici, lepri fischianti
 200
 400
 
-40
-
-20
-
-150
-30
-
-Superficieb)
-m2
-
-–
-–
-90
-
-–
-–
-–
-
 –
 –
 –
 –
 –
-
-–
-
-–
-
-–
-–
-
-Volume
-m3
-
-8
-16
-20
-
-–
-8
 
 12
 –
@@ -8635,43 +8612,10 @@ m3
 2 per capo
 4 per capo
 
-8
-
-4
-
-–
-–
-
-Superficieb)
-m2
-
-16
-40
-60
-
-–
-–
-–
-
 –
 –
 –
 –
-–
-
-–
-
-–
-
-–
-–
-
-4
-–
-3
-
-20
-20
 –
 
 4
@@ -8680,51 +8624,11 @@ m2
 20
 20
 
-4
-
-2
-
-4
-3
-
-Volume
-m3
-m2
-
-2
-2
-23
-
-4
-–
-–
-
 1
 –
 –
 2
 –
-
-1
-
-2
-
-–
-–
-
-m2
-
-Interno
-
-455.1
-
-2) 3) procioni: 18)
-2) 3) 6)
-2) 3)
-
-1) 2) 11) 14) 18) 21)
-1) 2) 11) 14) 18) 21) 22)
-2) 4) 14) 18)
 
 1) 3) 6) 11) 18) 34)
 1) 3) 6) 11)
@@ -8732,265 +8636,245 @@ Interno
 1) 3) 6) 8) 11) 34)
 1) 3) 6) 8) 11)
 
-1) 3) 6) 8) 11)
+Orso malese
+Altri orsi grandi, panda gigante
+Orso polare
 
-1) 3) 11) 36)
+c)e)
+c)e)
+c)e)
 
-3) 6)
-1) 6) 49)
+2
+2
+1
 
-Per ogni animale in piùa) Requisiti particolari
-Esterno
+100
+150
+120
 
-Parco internoa)
+–
+–
+–
+
+–
+8
+
+–
+–
+–
+
+20
+20
+–
+
+4
+–
+–
+
+1) 2) 11) 14) 18) 21)
+1) 2) 11) 14) 18) 21) 22)
+2) 4) 14) 18)
+
+Panda minore, procioni
+Potosino, bassarisco
+Coati
+
+c)e)
+c)
+c)
+
+2
+2
+2
+
+20
+–
+30
+
+–
+–
+90
+
+8
+16
+20
+
+16
+40
+60
+
+4
+–
+3
+
+2
+2
+23
+
+2) 3) procioni: 18)
+2) 3) 6)
+2) 3)
+
+100
+
+455.1
+
+Protezione degli animali. O
+
+Parchi per mammiferi
 
 Per gruppi fino a n animali
 Numero Parco esternoa)
 
 Specie animali
 
-Parchi per mammiferi
+(n)
 
-Protezione degli animali. O
+Superficieb)
+m2
 
-c)
+Per ogni animale in piùa) Requisiti particolari
+Parco internoa)
 
-c)
-c)e)
-c)e)
-c)e)
-c)
-c)
-c)
-c)
-c)
-c)
-c)
-c)
+Esterno
 
-Furetto
-(come animale da compagnia con possibilità di uscire
-dalla gabbia e di muoversi nell’appartamento)
+Interno
 
-Martora arboricola
-Taira
-Ghiottone
-Moffetta
+Volume
+m3
 
-Tasso
+Superficieb)
+m2
 
-Lontra nana
-Lontra comune, aonyx
-Lontra gigante
-Lontra marina
+Volume
+m3
+m2
 
-Mangusta nana
-Suricato, mangusta striata, mangusta gialla
-
-Altre manguste
-
-102
-
-2
-2
-2
-
-c)
-c)
-c)
+m2
 
 Donnola
 Ermellino
 Puzzola, visone selvatico, furetto
 
-2
-
-6
-6
-
-2
-2
-2
-2
-
-2
+c)
+c)
+c)
 
 2
 2
 2
-2
-
-2
-
-(n)
-
-20
-
-20
-20
-
-20
-40
-80
-10
-
-100
-
-16
-16
-120
-12
-
-–
 
 8
 12
 15
 
-Superficieb)
-m2
-
-–
-
 –
 –
-
-–
-–
-–
-–
-
-–
-
-40
-40
-–
-–
-
 –
 
 –
 –
 –
 
-Volume
-m3
-
-20
-
-10
-10
-
-6
-–
-24
-–
-
-30
-
-12
-
-0
-16
-
-4
-
 –
 –
-–
-
-Superficieb)
-m2
-
-–
-
-–
-–
-
-–
-–
-–
-–
-
-–
-
-0
-40
-–
-–
-
-2,4
-
-–
-–
-–
-
-5
-
-2
-2
-
-3
-–
-10
-3
-
-4
-
-–
-4
-–
-2
-
 –
 
 –
 –
 1
 
-Volume
-m3
-m2
-
-3
-
-2
-2
-
-2
 –
+–
+–
+
+3) 4)
+3) 4)
+3) 4) 18)
+
+Furetto
+(come animale da compagnia con possibilità di uscire
+dalla gabbia e di muoversi nell’appartamento)
+
+c)
+
+2
+
+–
+
+–
+
 4
-–
 
-4
+2,4
 
 –
-4
-–
-2
 
 0,5
 
+3) 14) 16)
+
+Martora arboricola
+Taira
+Ghiottone
+Moffetta
+
+c)
+c)e)
+c)e)
+c)e)
+
+2
+2
+2
+2
+
+16
+16
+120
+12
+
+40
+40
 –
 –
+
+0
+16
+12
+
+0
+40
+–
 –
 
-m2
+–
+4
+–
+2
 
-Interno
+–
+4
+–
+2
 
-455.1
+Tasso
 
-1) 3) 15) 17) 20)
-icneumone da palude: 18)
+c)
 
-1) 3) 15)
-1) 3) 15) 20)
+2
 
-6) 15) 18)
-4) 6) 15) 18)
-6), 15) 18)
-6) 18)
+100
+
+–
+
+30
+
+–
+
+4
+
+4
 
 2) 4) 17) 21)
 2) 3) 17)
@@ -8999,172 +8883,295 @@ icneumone da palude: 18)
 per alcune specie: 18)
 1) 3) 4) 17)
 
-3) 14) 16)
+Lontra nana
+Lontra comune, aonyx
+Lontra gigante
+Lontra marina
 
-3) 4)
-3) 4)
-3) 4) 18)
+c)
+c)
+c)
+c)
 
-Per ogni animale in piùa) Requisiti particolari
-Esterno
+2
+2
+2
+2
 
-Parco internoa)
+20
+40
+80
+10
+
+–
+–
+–
+–
+
+6
+–
+24
+–
+
+–
+–
+–
+–
+
+3
+–
+10
+3
+
+2
+–
+4
+–
+
+6) 15) 18)
+4) 6) 15) 18)
+6), 15) 18)
+6) 18)
+
+Mangusta nana
+Suricato, mangusta striata, mangusta gialla
+
+c)
+c)
+
+6
+6
+
+20
+20
+
+–
+–
+
+10
+10
+
+–
+–
+
+2
+2
+
+2
+2
+
+1) 3) 15)
+1) 3) 15) 20)
+
+Altre manguste
+
+c)
+
+2
+
+20
+
+–
+
+20
+
+–
+
+5
+
+3
+
+1) 3) 15) 17) 20)
+icneumone da palude: 18)
+
+101
+
+Protezione della natura e del paesaggio
+
+455.1
+
+Parchi per mammiferi
 
 Per gruppi fino a n animali
 Numero Parco esternoa)
 
 Specie animali
 
-Parchi per mammiferi
+(n)
 
-Protezione della natura e del paesaggio
+Superficieb)
+m2
+
+Per ogni animale in piùa) Requisiti particolari
+Parco internoa)
+
+Esterno
+
+Interno
+
+Volume
+m3
+
+Superficieb)
+m2
+
+Volume
+m3
+m2
+
+m2
+
+Gatto dai piedi neri, gatto bengalese,
+gatto rugginoso, manul, viverridi arboricoli
 
 c)
 
-c)
-c)e)
-c)e)
-c)e)
-c)e)
-c)e)
-c)e)
-c)
-c)e)
-c)e)
+2
+
+16
+
+40
+
+16
+
+40
+
+4
+
+3
+
+2) 4) 6) 11) 15) 17) 21)
+23) 52), 53)
 
 Fossa, binturong, zibetto, gatto selvatico,
 gatto della giungla, jaguarondi
 
+c)
+
+2
+
+40
+
+120
+
+20
+
+50
+
+5
+
+4
+
+2) 4) 6) 11) 15) 17)
+21) 23)
+gatto viverrino, gatto dal
+muso piatto: 18) 52) 53)
+
 Serval, gatti di media taglia, pantera nebulosa, lince
+
+c)
+
+2
+
+30
+
+75
+
+20
+
+50
+
+10
+
+10
+
+2) 4) 6) 11) 15) 21) 23)
+52) 53)
 
 Giaguaro, leopardo, puma, leopardo delle nevi
 
+c)e)
+
+2
+
+50
+
+150
+
+25
+
+75
+
+15
+
+12
+
+2) 4) 6) 11) 15) 21) 23)
+52) 53) giaguaro: 18)
+
 Leone, tigre
 
+c)e)
+
+2
+
+80
+
+240
+
+30
+
+90
+
+20
+
+15
+
+2) 4) 6) 11) 15) 21) 23)
+52) 53) tigre: 18)
+
 Ghepardo
+
+c)e)
+
+2
+
+200
+
+–
+
+–
+
+–
+
+20
+
+–
 
 Protele
 Iene
 Oritteropo
 Iracidi
 
-Elefanti (femmine)
-Elefanti (maschi)
-
-103
-
-2
-
+c)e)
+c)e)
+c)e)
 c)
 
-Gatto dai piedi neri, gatto bengalese,
-gatto rugginoso, manul, viverridi arboricoli
-
-3
-1
-
 2
 2
 2
 5
-
-2
-
-2
-
-2
-
-2
-
-2
-
-(n)
-
-500
-150
 
 100
 200
 40
 16
 
-200
-
-80
-
-50
-
-30
-
-40
-
-16
-
-Superficieb)
-m2
-
-–
-–
-
 –
 –
 –
 40
-
-–
-
-240
-
-150
-
-75
-
-120
-
-40
-
-Volume
-m3
-
-–
-
-90
-
-75
-
-50
-
-50
-
-40
-
-15 per capo –
-2 x 30 per –
-capo
-
-100
-100
-
-3
-
-10
-20
-
-20
-
-20
-
-15
-
-10
-
-5
-
-4
-
-Volume
-m3
-m2
 
 12 per capo –
 –
@@ -9172,50 +9179,14 @@ m2
 16
 40
 
-–
-
-30
-
-25
-
+10
 20
-
-20
-
-16
-
-Superficieb)
-m2
-
-–
-–
+3
 
 6
 –
 5
 3
-
-–
-
-15
-
-12
-
-10
-
-4
-
-3
-
-m2
-
-Interno
-
-455.1
-
-24) 25) 52)
-24) 25) 52) alternanza
-di parchi
 
 2) 4) 6) 11) 15) 21)
 52) 53)
@@ -9224,75 +9195,69 @@ di parchi
 1) 3)
 2) 8) 36)
 
-2) 4) 6) 11) 15) 21) 23)
-52) 53) tigre: 18)
+Elefanti (femmine)
+Elefanti (maschi)
 
-2) 4) 6) 11) 15) 21) 23)
-52) 53) giaguaro: 18)
+c)e)
+c)e)
 
-2) 4) 6) 11) 15) 21) 23)
-52) 53)
+3
+1
 
-2) 4) 6) 11) 15) 17)
-21) 23)
-gatto viverrino, gatto dal
-muso piatto: 18) 52) 53)
+500
+150
 
-2) 4) 6) 11) 15) 17) 21)
-23) 52), 53)
+–
+–
 
-Per ogni animale in piùa) Requisiti particolari
-Esterno
+15 per capo –
+2 x 30 per –
+capo
 
-Parco internoa)
+100
+100
+
+–
+–
+
+102
+
+24) 25) 52)
+24) 25) 52) alternanza
+di parchi
+
+455.1
+
+Protezione degli animali. O
+
+Parchi per mammiferi
 
 Per gruppi fino a n animali
 Numero Parco esternoa)
 
 Specie animali
 
-Parchi per mammiferi
+Per ogni animale in piùa) Requisiti particolari
+Parco internoa)
 
-Protezione degli animali. O
+(n)
 
-c)e)
+Superficieb)
+m2
 
-c)e)
-c)e)
-c)e)
-c)e)
-c)e)
-c)
-c)
-c)
-c)e)
+Volume
+m3
 
-Rinoceronti
+Superficieb)
+m2
 
-Cinghiale nano
-Altri cinghiali
-Pecari
-Ippopotamo pigmeo
-Ippopotamo
+Esterno
+Volume
+m3
+m2
 
-Guanaco, vigogna
-Cammelli, dromedari
-Kanchil
-Tragulidi
-
-104
-
-5
-1
-5
-5
-2
-
-c)e)
-c)e)
-c)e)
-c)e)
-c)e)
+Interno
+m2
 
 Giumente di zebra di Grévy e di emioni
 Stalloni di zebra di Grévy e di emioni
@@ -9300,33 +9265,17 @@ Zebra della steppa, asino selvatico
 Zebra di montagna, cavallo selvatico
 Tapiri
 
-6
-3
-2
-2
+c)e)
+c)e)
+c)e)
+c)e)
+c)e)
 
+5
+1
+5
+5
 2
-2
-4
-2
-2
-
-2
-
-(n)
-
-300
-300
-20
-40
-
-30
-100
-80
-100
-250
-
-500
 
 500
 150
@@ -9334,36 +9283,82 @@ Tapiri
 1000
 200
 
-Superficieb)
-m2
-
-–
-–
-–
-–
-
 –
 –
 –
 –
 –
 
-–
-
-–
-–
-–
-–
-–
-
-Volume
-m3
-
-2 per capo
-8 per capo
-6
+8 per capo –
 8
+–
+8 per capo –
+8 per capo –
+15 per capo –
 
+–
+–
+80
+100
+50
+
+–
+–
+–
+–
+–
+
+8) 25) 26) 52)
+8) 25) 26) 52)
+8) 25) 26) 27)52)
+8) 25) 26) 27) 52)
+24) 25) 28)
+
+Rinoceronti
+
+c)e)
+
+2
+
+500
+
+–
+
+25 per capo –
+
+150
+
+–
+
+4) a eccezione del
+rinoceronte camuso 11) 24)
+25) 29) 38)
+
+Cinghiale nano
+Altri cinghiali
+Pecari
+Ippopotamo pigmeo
+Ippopotamo
+
+c)e)
+c)e)
+c)e)
+c)e)
+c)e)
+
+2
+2
+4
+2
+2
+
+30
+100
+80
+100
+250
+
+–
 –
 –
 –
@@ -9378,70 +9373,17 @@ m3
 10 per capo –
 40 per capo –
 
-25 per capo –
-
-50
-50
-–
-12
-
 10
 20
 10
 –
 50
 
-150
-
-–
-–
-80
-100
-50
-
-Volume
-m3
-m2
-
-8 per capo –
-8
-–
-8 per capo –
-8 per capo –
-15 per capo –
-
-Superficieb)
-m2
-
-–
-–
-2
-2
-
 –
 –
 –
 –
 10
-
-–
-
-–
-–
-–
-–
-–
-
-m2
-
-Interno
-
-455.1
-
-8)
-8) 27)
-6)
-6) 18)
 
 25) 27) 29)
 8) 17) 25) 27) 29)
@@ -9449,320 +9391,335 @@ Interno
 4) 24) 29)
 24)
 
-4) a eccezione del
-rinoceronte camuso 11) 24)
-25) 29) 38)
+Guanaco, vigogna
+Cammelli, dromedari
+Kanchil
+Tragulidi
 
-8) 25) 26) 52)
-8) 25) 26) 52)
-8) 25) 26) 27)52)
-8) 25) 26) 27) 52)
-24) 25) 28)
+c)
+c)
+c)
+c)e)
 
-Per ogni animale in piùa) Requisiti particolari
-Esterno
+6
+3
+2
+2
 
-Parco internoa)
+300
+300
+20
+40
+
+–
+–
+–
+–
+
+2 per capo
+8 per capo
+6
+8
+
+50
+50
+–
+12
+
+–
+–
+2
+2
+
+8)
+8) 27)
+6)
+6) 18)
+
+103
+
+–
+–
+–
+–
+
+Protezione della natura e del paesaggio
+
+455.1
+
+Parchi per mammiferi
 
 Per gruppi fino a n animali
 Numero Parco esternoa)
 
-Specie animali
+Per ogni animale in piùa) Requisiti particolari
+Parco internoa)
 
-Parchi per mammiferi
+Esterno
 
-Protezione della natura e del paesaggio
+(n)
 
-2
+Volume
+m3
+
+Superficieb)
+m2
+
+c)
+
 4
-2
+
+150
+
+–
+
+3 per capo –
+
 10
 
-Raficero campestre, raficero dalle orecchie nere, oreotrago c)e)
-Oribi, beira
-c)e)
-Cefalofi giganti
-c)e)
-c)e)
-c)e)
-c)e)
+–
 
-Gazzelle
-incl. antilope saltante, antilope cervicapra, impala
+6) 8) 30) 52)
 
-Antilope giraffa, dibatag, antilocapra,
-saiga e altre antilopi di media taglia
-
-Antilopi di grossa taglia, buoi muschiati,
-bisonte europeo, bisonte americano, altri bovini selvatici
-
-105
+c)
+c)
 
 2
+8
 
-c)e)
+500
+500
 
-Cefalofi di piccola e media taglia, dik-dik, antilopi nane
+–
+–
 
-5
+–
+–
+4 per capo –
+
+150
+60
+
+–
+–
+
+6) 8) 30) 52)
+8) 27) 29) 30) 31) 52)
+
+Cervi di grossa taglia (barasinga, sambar,
+cervo delle paludi, renna, cervo di padre David)*
+
+c)
 
 6
 
-3
-2
-4
+800
 
-c)
-c)e)
-c)e)
+–
+
+6 per capo –
+
+80
+
+–
+
+8) 27) 29) 30) 31) 52)
+* anche 18)
 
 Alce
 Okapi
 Giraffe
 
-6
+c)
+c)e)
+c)e)
 
+3
 2
-8
-
-c)
-c)
-c)
-
 4
-
-c)
-
-Cervi di piccola taglia (pudu, idropote o cervo di palude,
-muntjak)
-Capriolo
-Cervi di media taglia (p. es. sika, daino)
-
-Cervi di grossa taglia (barasinga, sambar,
-cervo delle paludi, renna, cervo di padre David)*
-
-(n)
-
-500
-
-500
-
-500
-
-50
-100
-100
-
-50
 
 800
 300
 500
 
-800
-
-500
-500
-
-150
-
-Superficieb)
-m2
-
-–
-
-–
-
-–
-
 –
 –
 –
-
-–
-
-–
-–
-–
-
-–
-
-–
-–
-
-–
-
-Volume
-m3
-
-8 per capo –
-
-5 per capo –
-
-4 per capo –
-
-3 per capo –
-3 per capo –
-4 per capo –
-
-3 per capo –
 
 –
 –
 15 per capo –
 25 per capo –
 
-6 per capo –
-
-–
-–
-4 per capo –
-
-80
-
-50
-
-40
-
-20
-15
-–
-
-20
-
 80
 100
 100
 
-80
-
-150
-60
-
-10
-
-Volume
-m3
-m2
-
-3 per capo –
-
-Superficieb)
-m2
-
-–
-
-–
-
-–
-
 –
 –
 –
-
-–
-
-–
-–
-–
-
-–
-
-–
-–
-
-–
-
-m2
-
-Interno
-
-455.1
-
-8) 11) 25) 26) 27) 31) 32)
-52)
-
-6) 8) 27) 52)
-
-6) 8) 27) 52)
-
-6) 52) oreotrago: 2)
-6) 52)
-4) 6) 52)
-
-4) 6) 52)
 
 8) 18) 28) 31) 32) 52)
 4) 26) 52)
 33) 52) maschio: 26)
 
-8) 27) 29) 30) 31) 52)
-* anche 18)
+Cefalofi di piccola e media taglia, dik-dik, antilopi nane
 
-6) 8) 30) 52)
-8) 27) 29) 30) 31) 52)
+c)e)
 
-6) 8) 30) 52)
+2
 
-Per ogni animale in piùa) Requisiti particolari
-Esterno
+50
 
-Parco internoa)
+–
+
+3 per capo –
+
+20
+
+–
+
+4) 6) 52)
+
+Raficero campestre, raficero dalle orecchie nere, oreotrago c)e)
+Oribi, beira
+c)e)
+Cefalofi giganti
+c)e)
+
+2
+4
+2
+
+50
+100
+100
+
+–
+–
+–
+
+3 per capo –
+3 per capo –
+4 per capo –
+
+20
+15
+–
+
+–
+–
+–
+
+6) 52) oreotrago: 2)
+6) 52)
+4) 6) 52)
+
+Gazzelle
+incl. antilope saltante, antilope cervicapra, impala
+
+c)e)
+
+10
+
+500
+
+–
+
+4 per capo –
+
+40
+
+–
+
+6) 8) 27) 52)
+
+Antilope giraffa, dibatag, antilocapra,
+saiga e altre antilopi di media taglia
+
+c)e)
+
+6
+
+500
+
+–
+
+5 per capo –
+
+50
+
+–
+
+6) 8) 27) 52)
+
+Antilopi di grossa taglia, buoi muschiati,
+bisonte europeo, bisonte americano, altri bovini selvatici
+
+c)e)
+
+5
+
+500
+
+–
+
+8 per capo –
+
+80
+
+–
+
+8) 11) 25) 26) 27) 31) 32)
+52)
+
+Specie animali
+
+Cervi di piccola taglia (pudu, idropote o cervo di palude,
+muntjak)
+Capriolo
+Cervi di media taglia (p. es. sika, daino)
+
+104
+
+Volume
+m3
+m2
+
+Interno
+
+Superficieb)
+m2
+
+m2
+
+455.1
+
+Protezione degli animali. O
+
+Parchi per mammiferi
 
 Per gruppi fino a n animali
 Numero Parco esternoa)
 
 Specie animali
 
-Parchi per mammiferi
+c)e)
 
-Protezione degli animali. O
+Per ogni animale in piùa) Requisiti particolari
+Parco internoa)
 
-10
-
-c)
-c)
-
-Caprini selvatici, bharal, pecora crinita
-
-106
-
-f)
-g)
-
-b)
-c)
-d)
-e)
-
-a)
-
-500
-
-500
-
-400
-
-2 per capo –
-
-2 per capo –
-
-–
-–
-
-4 per capo –
-
-50
-
-50
-
-50
-
+Esterno
 Volume
 m3
 m2
 
-–
+Interno
+
+(n)
+
+Superficieb)
+m2
 
 Volume
 m3
@@ -9770,23 +9727,69 @@ m3
 Superficieb)
 m2
 
-–
+4
+
+400
 
 –
 
+4 per capo –
+
+50
+
 –
 
-m2
-
-Interno
-
+2) 6) 8) 28)
 2) 8) 52) altri ovini
 selvatici: 27)
 2) 8) 27) 52)
 
-2) 6) 8) 28)
+m2
 
-455.1
+Camoscio, goral, capricorno di Sumatra, capra delle nevi,
+takin
+Mufloni e altri ovini selvatici
+
+c)
+
+10
+
+500
+
+–
+
+2 per capo –
+
+50
+
+–
+
+Caprini selvatici, bharal, pecora crinita
+
+c)
+
+10
+
+500
+
+–
+
+2 per capo –
+
+50
+
+–
+
+Osservazioni sulla tabella 1 – (Mammiferi)
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+
+105
 
 Se le dimensioni dei parchi sono indicate in termini di superficie di base e volume, l’altezza deve corrispondere ad almeno l’80 % dei quozienti
 (volume/superficie di base), salvo diversa indicazione. Nei requisiti per ogni animale in più, il volume deve essere aumentato proporzionalmente alla superficie
@@ -9799,66 +9802,33 @@ conoscenze nella definizione delle dimensioni minime.
 Le superfici sopraelevate calpestabili dagli animali concorrono nel calcolo della superficie minima richiesta al massimo in misura di un terzo.
 Per i porcellini d’India ancora piccoli (< 700 g) la superficie supplementare per ogni animale è di 0,1 m2 a partire dal terzo animale.
 
-Osservazioni sulla tabella 1 – (Mammiferi)
-
-4
-
-c)e)
-
-Camoscio, goral, capricorno di Sumatra, capra delle nevi,
-takin
-Mufloni e altri ovini selvatici
-10
-
-(n)
-
-Superficieb)
-m2
-
-Per ogni animale in piùa) Requisiti particolari
-Esterno
-
-Parco internoa)
-
-Per gruppi fino a n animali
-Numero Parco esternoa)
-
-Specie animali
-
-Parchi per mammiferi
-
 Protezione della natura e del paesaggio
 
-107
+455.1
 
+Requisiti particolari
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
+10)
+11)
+12)
+13)
+14)
+15)
 16)
 17)
 18)
 19)
 20)
 
-15)
-
-13)
-14)
-
-9)
-10)
-11)
-12)
-
-5)
-6)
-7)
-8)
-
-4)
-
-1)
-2)
-3)
-
-455.1
+106
 
 Possibilità di scavare nel suolo.
 Possibilità di arrampicarsi su rami o rocce, a seconda della specie. Lo spessore dei rami dovrebbe corrispondere agli organi prensili dell’animale.
@@ -9887,13 +9857,9 @@ Possibilità di bagnarsi. Se sono necessari bacini con misure minime definite, s
 Disponibilità regolare di rami freschi per la cura dei denti e per soddisfare le esigenze comportamentali degli animali.
 Parco esterno con radiatori termici.
 
-Requisiti particolari
-
 Protezione degli animali. O
 
 455.1
-
-108
 
 21) Box individuale per ogni animale; superficie al suolo: piccoli predatori 0,5–1 m2, ghiottone, lince, serval, felini di media taglia, puma, pantera nebulosa 1,5 m2;
 felini di grossa taglia, ghepardo 2,5 m2; orso malese, iene, protele 4 m2; orsi di grande taglia, panda gigante 6 m2.
@@ -9923,9 +9889,19 @@ zampe o per trattamenti veterinari.
 42) Materiale adatto alla preparazione del nido.
 43) Assi per sedersi poste a diverse altezze.
 
+107
+
 Protezione della natura e del paesaggio
 
-109
+44)
+45)
+46)
+47)
+48)
+49)
+50)
+51)
+52)
 
 Foraggio grezzo come fieno o paglia; miscele di semi per criceti e topi; alimenti contenenti vitamina C per porcellini d’India.
 Oggetti da rosicchiare come legno tenero o rami appena tagliati.
@@ -9940,31 +9916,177 @@ la limatura degli artigli deve essere assicurata anche con attrezzature adeguate
 53) Gli alimenti devono essere offerti in modo tale che l’animale debba compiere un certo sforzo per ottenerli.
 54) Foraggio grezzo come fieno o paglia e alimenti contenenti vitamina C.
 
-44)
-45)
-46)
-47)
-48)
-49)
-50)
-51)
-52)
-
-Protezione degli animali. O
+108
 
 455.1
 
+455.1
+
+Protezione degli animali. O
+
+Parchi per uccelli
+
+Tabella 2
+
+Parchi per uccelli
+
+Specie animali
+
+Per gruppi fino a n animali
+
+Per ogni animale in piùa)
+
+Locale
+interno
+
+Numero Parco esternoVoliereb)
+
+Parco esterno Voliereb)
+
+Per animalec)
+
+Volume
+m3
+
+Superficie
+m2
+
+Superficie
+m2
+
+Superficie
+m2
+
+(n)
+
+Superficied)
+m2
+
+2
+6
+2
+2
+
+500
+–
+500
+–
+150 + 150 –
+300 + 100 –
+
+–
+–
+–
+–
+
+100
+50
+–
+100
+
+–
+–
+–
+–
+
+6
+4
+10
+–
+
+1) 2)
+1) 2)
+3)
+1) 2) 4)
+
+Pinguini di grossa taglia (a partire dal pigoscelide papua) e)g)
+Pinguini di piccola taglia e pigoscelidi di Adelia
 e)g)
+
+12
+12
+
+100
+60
+
+45
+45
+
+90
+90
+
+–
+3
+
+2
+1
+
+–
+–
+
+7) 8)
+7) 8) 18)
+
+Pellicani
+Cormorani, aninghe
+Becco a scarpa
+
 e)
-e)
-e)
-e)
-e)
-e)
-e)
+e)g)
+e)g)
+
+4
+6
+2
+
+60
+40
+100
+
+–
+20
+–
+
+–
+50
+–
+
+10
+2
+50
+
+–
+3
+–
+
+3
+–
+6
+
+8) 9) 13)
+8) 10) 11)
+8)
 
 Mitteria del Senegal, mitteria gigante,
 marabù, airone golia
+
+e)g)
+
+2
+
+200
+
+80
+
+320
+
+50
+
+20
+
+5
+
+8) 13)
 
 Cicogne di media e piccola taglia
 Aironi di grossa taglia (A. cenerino)
@@ -9974,19 +10096,13 @@ Ibis, ibis eremita, spatole
 Tarabuso
 Aironi di piccola taglia (tarabusino)
 
-110
-
-4
-6
-2
-
 e)
-e)g)
-e)g)
-
-Pellicani
-Cormorani, aninghe
-Becco a scarpa
+e)
+e)
+e)
+e)
+e)
+e)
 
 2
 6
@@ -9996,35 +10112,6 @@ Becco a scarpa
 2
 2
 
-2
-
-12
-12
-
-Pinguini di grossa taglia (a partire dal pigoscelide papua) e)g)
-Pinguini di piccola taglia e pigoscelidi di Adelia
-e)g)
-
-2
-6
-2
-2
-
-Struzzo comune
-Nandù
-Casuarii
-Emù
-
-e)
-e)
-e)
-e)
-
-(n)
-
-Volume
-m3
-
 100
 100
 –
@@ -10032,15 +10119,6 @@ m3
 –
 –
 –
-
-200
-
-60
-40
-100
-
-100
-60
 
 100
 100
@@ -10049,22 +10127,6 @@ m3
 40
 20
 10
-
-80
-
-–
-20
-–
-
-45
-45
-
-500
-–
-500
-–
-150 + 150 –
-300 + 100 –
 
 500
 500
@@ -10074,20 +10136,6 @@ m3
 50
 25
 
-320
-
-–
-50
-–
-
-90
-90
-
-–
-–
-–
-–
-
 10
 5
 –
@@ -10096,23 +10144,6 @@ m3
 –
 –
 
-50
-
-10
-2
-50
-
-–
-3
-
-100
-50
-–
-100
-
-Superficie
-m2
-
 10
 3
 2
@@ -10120,44 +10151,6 @@ m2
 2
 2
 –
-
-20
-
-–
-3
-–
-
-2
-1
-
-–
-–
-–
-–
-
-Superficie
-m2
-
-Parco esterno Voliereb)
-
-Superficied)
-m2
-
-Numero Parco esternoVoliereb)
-Superficied)
-m2
-
-Per ogni animale in piùa)
-
-Per gruppi fino a n animali
-
-Specie animali
-
-Parchi per uccelli
-
-Parchi per uccelli
-
-Protezione della natura e del paesaggio
 
 1
 1
@@ -10166,28 +10159,6 @@ Protezione della natura e del paesaggio
 0,5
 2
 –
-
-5
-
-3
-–
-6
-
-–
-–
-
-6
-4
-10
-–
-
-Superficie
-m2
-
-Per animalec)
-
-Locale
-interno
 
 8) 11) 12)
 8) 11) 12)
@@ -10197,181 +10168,69 @@ interno
 5) 8) 9) 11) 12)
 5) 8) 10) 11)
 
-8) 13)
+Struzzo comune
+Nandù
+Casuarii
+Emù
 
-8) 9) 13)
-8) 10) 11)
-8)
+109
 
-7) 8)
-7) 8) 18)
+e)
+e)
+e)
+e)
 
-1) 2)
-1) 2)
-3)
-1) 2) 4)
+Superficied)
+m2
 
 Requisiti particolari
 
-Tabella 2
+Protezione della natura e del paesaggio
 
 455.1
 
-2
-2
+Parchi per uccelli
 
-2
-2
-2
-2
-2
-2
+Per gruppi fino a n animali
 
-e)
-e)
+Specie animali
 
-e)
+Per ogni animale in piùa)
 
-e)
-e)
-e)f)
+Locale
+interno
 
-Aquile di piccola taglia (aquila minore), falco pescatore,
-astori di grossa taglia, poiane, nibbi, avvoltoi di piccola
-taglia, rapaci appartenenti al genere Circus
+Numero Parco esternoVoliereb)
 
-Falchi di grossa taglia (falco pellegrino, girifalco)
+Parco esterno Voliereb)
 
-Falchi di media taglia (lodolaio), piccoli astori (sparviero) e)
-e)
-e)
-e)
-e)
+Per animalec)
 
-Aquile e avvoltoi di grossa taglia
+(n)
 
-Falchetti
-Civette di grossa taglia (gufo reale)
-Civette di media taglia (barbagianni)
-Civette di piccola taglia (civetta comune)
+Superficied) Superficied) Volume
+m2
+m2
+m3
 
-Gruidi di grossa taglia (gru cenerina)
-Gruidi di piccola taglia (damigella)
+Superficie
+m2
 
-Pappagalli di grossa taglia (ara e cacatua)
+Superficie
+m2
 
-6
+Superficie
+m2
 
-Uccelli fino alle dimensioni dei pappagalli calopsitta
-(pappagallini di media taglia)
-
-111
-
-–
-
-2
-
-Uccelli fino alle dimensioni dei pappagalli cenerini
-(pappagallini e pappagalli di grande taglia)
-
-–
-
-–
-
-300
-200
-
-–
-–
-–
-–
-
-–
-
-–
-
-–
-
-–
-
-250
-
-2
-
-2
-2
-
-20
-
-e)
+Requisiti particolari
 
 Fenicotteri
 
-0,5
-
-0,7
-
-10
-
-–
-–
-
-10
-30
-20
-10
-
-15
+e)
 
 20
 
-30
-
-60
-
-–
-
-0,3
-
-0,84
-
-30
-
-–
-–
-
-20
-90
-40
-20
-
-40
-
-60
-
-90
-
-240
-
-–
-
-–
-
-–
-
-–
-
-150
-100
-
-–
-–
-–
-–
-
-–
-
-–
+250
 
 –
 
@@ -10379,15 +10238,124 @@ Fenicotteri
 
 5
 
-Superficie
-m2
-
-0,05
-
-0,1
+–
 
 1
 
+8) 9) 13)
+
+Aquile e avvoltoi di grossa taglia
+
+e)
+
+2
+
+–
+
+60
+
+240
+
+–
+
+15
+
+4
+
+11) 12) 14) 15) 16)
+
+Aquile di piccola taglia (aquila minore), falco pescatore,
+astori di grossa taglia, poiane, nibbi, avvoltoi di piccola
+taglia, rapaci appartenenti al genere Circus
+
+e)
+
+2
+
+–
+
+30
+
+90
+
+–
+
+10
+
+2
+
+11) 12) 14) 15) 16)
+
+Falchi di grossa taglia (falco pellegrino, girifalco)
+
+e)
+
+2
+
+–
+
+20
+
+60
+
+–
+
+4
+
+2
+
+5) 11) 12) 14) 15) 16)
+
+Falchi di media taglia (lodolaio), piccoli astori (sparviero) e)
+
+2
+
+–
+
+15
+
+40
+
+–
+
+2
+
+1
+
+5) 11) 12) 14) 15) 16)
+
+Falchetti
+Civette di grossa taglia (gufo reale)
+Civette di media taglia (barbagianni)
+Civette di piccola taglia (civetta comune)
+
+e)
+e)
+e)
+e)
+
+2
+2
+2
+2
+
+–
+–
+–
+–
+
+10
+30
+20
+10
+
+20
+90
+40
+20
+
+–
+–
 –
 –
 
@@ -10396,107 +10364,173 @@ m2
 3
 1
 
-2
-
-4
-
-10
-
-15
-
-–
-
-Superficie
-m2
-
-Parco esterno Voliereb)
-
-Superficied) Superficied) Volume
-m2
-m2
-m3
-
-Numero Parco esternoVoliereb)
-(n)
-
-Per ogni animale in piùa)
-
-Per gruppi fino a n animali
-
-Specie animali
-
-Parchi per uccelli
-
-Protezione degli animali. O
-
-–
-
-–
-
-–
-
-6
-2
-
 –
 3
 2
 1
 
-1
+5) 10) 11) 14) 15) 16)
+5) 11) 12) 14) 15) 16)
+5) 11) 12) 14) 15) 16)
+5) 10) 11) 14) 15) 16)
+
+Gruidi di grossa taglia (gru cenerina)
+Gruidi di piccola taglia (damigella)
+
+e)
+e)
+
+2
+2
+
+300
+200
+
+–
+–
+
+–
+–
+
+150
+100
+
+–
+–
+
+6
+2
+
+12) 13) 15)
+12) 13) 15)
+
+Pappagalli di grossa taglia (ara e cacatua)
+
+e)f)
 
 2
 
-2
+–
 
-4
+10
+
+30
+
+–
 
 1
 
-Superficie
-m2
-
-Per animalec)
-
-Locale
-interno
-
-15) 19) 20) 21) 22)
-23)
-
-15) 19) 20) 21) 22)
-23)
+–
 
 6) 15) 17) 19) 20) 21)
 23)
 
-12) 13) 15)
-12) 13) 15)
+Uccelli fino alle dimensioni dei pappagalli cenerini
+(pappagallini e pappagalli di grande taglia)
 
-5) 10) 11) 14) 15) 16)
-5) 11) 12) 14) 15) 16)
-5) 11) 12) 14) 15) 16)
-5) 10) 11) 14) 15) 16)
+2
 
-5) 11) 12) 14) 15) 16)
+–
 
-5) 11) 12) 14) 15) 16)
+0,7
 
-11) 12) 14) 15) 16)
+0,84
 
-11) 12) 14) 15) 16)
+–
 
-8) 9) 13)
+0,1
 
-Requisiti particolari
+–
+
+15) 19) 20) 21) 22)
+23)
+
+Uccelli fino alle dimensioni dei pappagalli calopsitta
+(pappagallini di media taglia)
+
+6
+
+–
+
+0,5
+
+0,3
+
+–
+
+0,05
+
+–
+
+15) 19) 20) 21) 22)
+23)
+
+110
 
 455.1
 
+Protezione degli animali. O
+
+Uccelli fino alle dimensioni degli agapornidi
+(canarini, estrildidi, pappagallini di piccola taglia,
+agapornidi)
+
+4
+
+–
+
+0,24
+
+0,12
+
+–
+
+0,05
+
+–
+
+15) 20) 21) 22) 23)
+psittaciformi: 19)
+
+Limicoli
+Labbi codalunga, gabbiani di grossa taglia
+Gabbiani di piccola taglia
+
 e)
 e)
 e)
-e)
-e)
+
+8
+6
+10
+
+–
+30
+–
+
+20
+60
+60
+
+40
+240
+240
+
+–
+2
+–
+
+1
+2
+1
+
+0,5
+–
+–
+
+8) 12)
+8)
+8)
 
 Caprimulgiformi, succiacapre
 Colibrì, nettarinie
@@ -10504,43 +10538,22 @@ Quetzal, trogoni
 Bucerotidi di grossa taglia
 Paradiseidi
 
-112
-
-8
-6
-10
-
+e)
+e)
 e)
 e)
 e)
 
-Limicoli
-Labbi codalunga, gabbiani di grossa taglia
-Gabbiani di piccola taglia
 2
 2
 2
 2
 2
 
-4
-
-Uccelli fino alle dimensioni degli agapornidi
-(canarini, estrildidi, pappagallini di piccola taglia,
-agapornidi)
-
-Protezione della natura e del paesaggio
-
 –
 –
 –
 –
-–
-
-–
-30
-–
-
 –
 
 20
@@ -10549,34 +10562,16 @@ Protezione della natura e del paesaggio
 20
 20
 
-20
-60
-60
-
-0,24
-
 40
 6
 60
 60
 60
 
-40
-240
-240
-
-0,12
-
 –
 –
 –
 –
-–
-
-–
-2
-–
-
 –
 
 1
@@ -10585,22 +10580,10 @@ Protezione della natura e del paesaggio
 –
 4
 
-1
-2
-1
-
-0,05
-
 –
 –
 –
 –
-–
-
-0,5
-–
-–
-
 –
 
 5) 10) 11)
@@ -10609,28 +10592,22 @@ Protezione della natura e del paesaggio
 11) 15)
 5) 11) 15)
 
-8) 12)
-8)
-8)
+111
 
-15) 20) 21) 22) 23)
-psittaciformi: 19)
+Protezione della natura e del paesaggio
 
 455.1
 
-113
+Osservazioni sulla tabella 2 (Uccelli)
+a)
+b)
 
-7)
+c)
+d)
+e)
+f)
 
-3)
-4)
-5)
-6)
-
-1)
-2)
-
-455.1
+g)
 
 Se nella colonna «Per ogni animale in più» non vi è alcuna indicazione, significa che in linea di massima non si possono tenere più di n animali.
 Se le dimensioni dei parchi sono indicate in termini di superficie di base e di volume, l’altezza deve corrispondere ad almeno l’80 per cento del quoziente
@@ -10646,6 +10623,17 @@ Cacatua di grossa taglia: Cacatua alba, Cacatua galerita, Cacatua moluccensis, C
 Calyptorhynchus magnificus, Probosciger aterrimus.
 Queste dimensioni minime valgono per le detenzioni esistenti il 1° settembre 2008. Negli impianti di nuova realizzazione occorre considerare le nuove conoscenze nella definizione delle dimensioni minime.
 
+Requisiti particolari
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+
+112
+
 Bagni di sabbia.
 Si considera la superficie solo negli impianti fissi. Negli impianti che dispongono di suolo naturale le dimensioni devono essere almeno triplicate e la qualità
 del suolo deve essere adeguata alle esigenze degli animali; i parchi devono poter essere suddivisi.
@@ -10657,34 +10645,7 @@ misura di un terzo.
 Detenzione all’interno e all’esterno. Per la detenzione estiva di specie antartiche e subantartiche gli spazi interni devono essere sempre climatizzati. In inverno
 occorre prevedere un accesso al parco esterno o alle passeggiate («parata dei pinguini»).
 
-Requisiti particolari
-
-g)
-
-c)
-d)
-e)
-f)
-
-a)
-b)
-
-Osservazioni sulla tabella 2 (Uccelli)
-
 Protezione degli animali. O
-
-114
-
-22)
-23)
-
-15)
-16)
-17)
-18)
-19)
-20)
-21)
 
 8)
 9)
@@ -10693,6 +10654,17 @@ Protezione degli animali. O
 12)
 13)
 14)
+15)
+16)
+17)
+18)
+19)
+20)
+21)
+22)
+23)
+
+113
 
 455.1
 
@@ -10717,172 +10689,191 @@ Gli uccelli devono poter disporre di sabbia adatta.
 
 Protezione della natura e del paesaggio
 
-2
-2
-5
-5
-2
-2
-2
-2
-1
-2
-2
-2
-2
-2
-5
-5
-3
+455.1
+
+Bacini per mammiferi
+
+Tabella 3
+
+Bacini per mammiferi
+
+Per gruppi fino a n animali
+
+Specie animali
+
+Numero
+(n)
+
+Superficie
+m2
+
+Profondità
+m
+
+Superficie
+m2
 
 Visone selvatico, puzzola
 Nutria
 Castoro
 Capibara
 
-Lontra nana
-Aonyx, lontra comune
-Lontra marina
-
-Orsi di grande taglia, escluso l’orso maleseb)
-Orso polareb)
-
-Rinoceronte asiaticob)
-Ippopotamo pigmeob)
-Ippopotamob)
-Tapirob)
-
-Sirenib)
-
-Foche
-Leoni marini, otarie
-Elefanti marini, trichechib)
-
-115
-
-Numero
-(n)
-
-Specie animali
-
-80
-150
-250
-
-80
-
-10
-20
-30
-10
-
-50
-400
-
-10
-20
-60
+2
+2
+5
+5
 
 1
 2
 30
 6
 
-Superficie
-m2
+0,2
+0,5
+0,8
+0,5
 
-Per gruppi fino a n animali
+–
+–
+–
+1
+
+Lontra nana
+Aonyx, lontra comune
+Lontra marina
 
 2
-3
+2
+2
+
 10
+20
+60
+
+0,5
+0,8
+2
 
 2
+–
+25
+
+Orsi di grande taglia, escluso l’orso maleseb)
+Orso polareb)
+
+2
+1
+
+50
+400
+
+1
+2
+
+2
+20
+
+Rinoceronte asiaticob)
+Ippopotamo pigmeob)
+Ippopotamob)
+Tapirob)
+
+2
+2
+2
+2
+
+10
+20
+30
+10
 
 1
 0,8
 1,5
 0,8
 
-1
-2
-
-0,5
-0,8
-2
-
-0,2
-0,5
-0,8
-0,5
-
-Profondità
-m
-
-10
-15
-40
-
-20
-
 5
 –
 8
 –
 
+Sirenib)
+
 2
+
+80
+
+2
+
 20
 
-2
-–
-25
+Foche
+Leoni marini, otarie
+Elefanti marini, trichechib)
 
-–
-–
-–
-1
+5
+5
+3
+
+80
+150
+250
+
+2
+3
+10
+
+10
+15
+40
+
+114
+
+Per ogni animale in piùa)
+
+Requisiti particolari
+
+6)
+7)
+
+1)
+1)
+1)
+
+455.1
+
+Protezione degli animali. O
+
+Bacini per mammiferi
+
+Per gruppi fino a n animali
+
+Specie animali
+
+Numero
+(n)
+
+Superficie
+m2
+
+Profondità
+m
 
 Superficie
 m2
 
 Per ogni animale in piùa)
 
-1)
-1)
-1)
-
-6)
-7)
-
-Requisiti particolari
-
-Tabella 3
-
-Bacini per mammiferi
-
-Bacini per mammiferi
-
-455.1
-
-Protezione degli animali. O
-
 Delfini, marsovinib)
 Platanistidi asiaticib)
 Platanistidi sudamericanib)
 Orca, delfinattero bianco, globicefalob)
 
-116
-
-6)
-7)
-
-4)
-5)
-
-2)
-3)
-
-1)
+5
+4
+4
+2
 
 800
 400
@@ -10894,30 +10885,35 @@ Orca, delfinattero bianco, globicefalob)
 4
 10
 
-Profondità
-m
-
-Per ogni animale in piùa)
-
 50
 25
 30
 150
 
-Superficie
-m2
+Requisiti particolari
 
 2) 3) 4)
 2) 5)
 2) 5)
 2) 4) 5)
 
-Requisiti particolari
-
-455.1
+Osservazioni sulla tabella 3 – (Bacini per mammiferi)
+a)
+b)
 
 Il volume deve essere aumentato proporzionalmente alla superficie di base.
 Queste dimensioni minime valgono per le detenzioni esistenti il 1° settembre 2008. Negli impianti di nuova realizzazione occorre considerare le nuove conoscenze nella definizione delle dimensioni minime.
+
+Requisiti particolari
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+
+115
 
 Le dimensioni indicate sono applicabili unicamente ai bacini. È inoltre richiesta una parte di terreno adeguata. Dimensioni minime per animale: foca 10 m2;
 leone marino, otaria, tricheco, elefante marino: 15 m2.
@@ -10930,215 +10926,189 @@ di acqua.
 Il bacino deve essere dotato di legno che i castori possono rosicchiare. Il legno deve essere rinnovato periodicamente.
 Il parco interno deve disporre anche di un bacino.
 
-Requisiti particolari
-
-a)
-b)
-
-Osservazioni sulla tabella 3 – (Bacini per mammiferi)
-
-5
-4
-4
-2
-
-Specie animali
-
-Superficie
-m2
-
-Per gruppi fino a n animali
-Numero
-(n)
-
-Bacini per mammiferi
-
 Protezione della natura e del paesaggio
 
-12
-12
-12
-4
-6
-20
-8
-6
-12
+455.1
 
-Pinguini di grossa taglia (a partire dal pigoscelide papua)a)
-Pigoscelide di Adeliaa)
-Pinguini di piccola tagliaa)
+Bacini per uccelli
 
-Pellicani
-Cormorani, aninghe
-Fenicotteri
+Tabella 4
 
-Limicoli
-Gabbiani di grande taglia
-Gabbiani di piccola taglia
+Bacini per uccelli
 
-117
-
-1)
-2)
-
-6
-12
-6
-
-50
-40
-100
-
-15
-15
-15
-
-–
-–
-–
-
-0,75
-1,25
-–
-
-2
-2
-1
-
-Profondità
-m
-
-–
-–
-–
-
-5
-1
-0,5
-
-1
-1
-0,5
-
-Superficie
-m2
+Gruppi fino a n animali
 
 Per ogni animale in più
 
 Requisiti particolari
 
+Specie
+
+Numero
+(n)
+
+Superficie
+m2
+
+Profondità
+m
+
+Superficie
+m2
+
+Pinguini di grossa taglia (a partire dal pigoscelide papua)a)
+Pigoscelide di Adeliaa)
+Pinguini di piccola tagliaa)
+
+12
+12
+12
+
+15
+15
+15
+
+2
+2
+1
+
+1
+1
+0,5
+
+1)
+1)
+1)
+
+Pellicani
+Cormorani, aninghe
+Fenicotteri
+
+4
+6
+20
+
+50
+40
+100
+
+0,75
+1,25
+–
+
+5
+1
+0,5
+
 2)
 
+Limicoli
+Gabbiani di grande taglia
+Gabbiani di piccola taglia
+
+8
+6
+12
+
+6
+12
+6
+
+–
+–
+–
+
+–
+–
+–
+
 2)
 
-1)
-1)
-1)
-
-Bacino con sponda alta e uscita.
-Profondità variabile con bassofondo.
-
-455.1
-
-Tabella 4
+Osservazioni sulla tabella 4 – (Bacini per uccelli)
+a)
 
 Queste dimensioni minime valgono per le detenzioni esistenti il 1° settembre 2008. Negli impianti di nuova realizzazione occorre considerare le nuove
 conoscenze nella definizione delle dimensioni minime.
 
 Requisiti particolari
+1)
+2)
 
-a)
+116
 
-Osservazioni sulla tabella 4 – (Bacini per uccelli)
-
-Numero
-(n)
-
-Specie
-
-Superficie
-m2
-
-Gruppi fino a n animali
-
-Bacini per uccelli
-
-Bacini per uccelli
+Bacino con sponda alta e uscita.
+Profondità variabile con bassofondo.
 
 Protezione degli animali. O
 
-È necessario tener conto delle esigenze di ogni specie animale per quel che riguarda la temperatura e l’umidità dell’aria (ectotermia).
+455.1
 
-I parchi per rettili velenosi, boidi con una lunghezza del corpo superiore ai 3 metri e per varani e iguane con una lunghezza del corpo
-superiore a un metro devono essere allestiti e gestiti tenendo in debita considerazione gli aspetti legati alla sicurezza. I parchi devono essere dotati di chiusure di sicurezza. Le detenzioni di animali aperte al pubblico devono essere munite di vetri di sicurezza e di rifugi o strutture in cui rinchiudere gli animali.
-
-B.
-
-C.
-
-118
+Rettili
+Osservazione preliminare
+A.
 
 In considerazione delle differenze, talvolta enormi, fra animali adulti e animali giovani, la dimensione del parco deve basarsi sulla lunghezza del corpo oppure del carapace dell’esemplare detenuto. La dimensione del parco si ottiene sommando le superfici stabilite per ogni
 singolo animale ed è indicata nella tabella all’unità «lunghezza del corpo» (LC). Per lunghezza del corpo si intende, nel caso dei sauri, la
 lunghezza della testa e del tronco, nel caso delle tartarughe la lunghezza del carapace, nel caso dei serpenti la lunghezza complessiva.
 
-455.1
+B.
 
-A.
+È necessario tener conto delle esigenze di ogni specie animale per quel che riguarda la temperatura e l’umidità dell’aria (ectotermia).
 
-Osservazione preliminare
+C.
 
-Rettili
+I parchi per rettili velenosi, boidi con una lunghezza del corpo superiore ai 3 metri e per varani e iguane con una lunghezza del corpo
+superiore a un metro devono essere allestiti e gestiti tenendo in debita considerazione gli aspetti legati alla sicurezza. I parchi devono essere dotati di chiusure di sicurezza. Le detenzioni di animali aperte al pubblico devono essere munite di vetri di sicurezza e di rifugi o strutture in cui rinchiudere gli animali.
+
+117
 
 Protezione della natura e del paesaggio
 
-2x2
-2x2
-2x2
+455.1
 
-2
-2
-2
+Rettili
 
-119
+Tabella 5
 
-2x2
+Parchi per rettili
 
-2
+Gruppi fino a n animali
 
-d)
+Per ogni animale in più
 
-Tartarughe alligatore
-Chelydra serpentina, Macroclemys temminckii
-Tartarughe acquatiche, Pelomedusidae
-Tartarughe del fango, Kinosternidaae
-Tartarughe dal guscio molle, Trionychidae
+Requisiti particolari
 
-8x4
-8x4
+Numero Terreno
 
-2
-2
+Bacino
 
-8x4
+Parco
 
-2
+Terreno
 
-d)
-d)
+Bacino
 
-8x4
+Specie
 
-2
+(n)
 
-Geochelone sulcata
-Testuggini giganti
-Geochelone nigra, Dipsochelys spp)
+Superficie
+LC
 
-8x4
+Superficie
+LC
 
-2
+Profondità
+LC
+
+Altezza
+LC
+
+Superficie
+LC
+
+Superficie
+LC
 
 Testuggini europee
 Testudo graeca, hermanni, marginata, horsfieldii
@@ -11151,190 +11121,163 @@ delle foreste umide
 Geochelone carbonaria, denticulata, Kinixys
 homeana
 
-4x2
-4x3
-5x3
+2
+
+8x4
+
+–
+
+–
+
+–
+
+2x2
+
+–
+
+4) 5) 7) 9) 27) 32)
+
+2
+
+8x4
+
+–
+
+–
+
+–
+
+2x2
+
+–
+
+1) 3) 5) 7) 9) 27)
+
+2
+
+8x4
+
+–
+
+–
+
+–
+
+2x2
+
+–
+
+1) 3) 5) 7) 9) 27)
+
+Geochelone sulcata
+Testuggini giganti
+Geochelone nigra, Dipsochelys spp)
+
+d)
+d)
+
+2
+2
+
+8x4
+8x4
+
+–
+–
+
+–
+–
+
+–
+–
+
+2x2
+2x2
+
+–
+–
+
+1) 3) 5) 6) 7) 9) 27)
+1) 2) 3) 5) 6) 7) 9) 27)
+
+Tartarughe alligatore
+Chelydra serpentina, Macroclemys temminckii
+Tartarughe acquatiche, Pelomedusidae
+Tartarughe del fango, Kinosternidaae
+Tartarughe dal guscio molle, Trionychidae
+
+d)
+
+2
+
+2x2
 
 3x3
 
-–
-–
+1
 
 –
 
 –
 
-–
+2x2
 
-Superficie
-LC
+3) 5) 9) 12) 28)
 
-Bacino
-Profondità
-LC
+2
+2
+2
 
-Parco
+2x2
+2x2
+2x2
+
+4x2
+4x3
+5x3
 
 1
 1
 2
 
-1
-
-–
-–
-
-–
-
-–
-
-–
-
 –
 –
 –
 
 –
-
 –
 –
-
-–
-
-–
-
-–
-
-Altezza
-LC
-
-–
-–
-–
-
-–
-
-2x2
-2x2
-
-2x2
-
-2x2
-
-2x2
-
-Superficie
-LC
 
 1x1
 2x2
 2x2
 
-2x2
-
-–
-–
-
-–
-
-–
-
-–
-
-Superficie
-LC
-
-Bacino
-
-Terreno
-
-Superficie
-LC
-
-Numero Terreno
-(n)
-
-Per ogni animale in più
-
-Gruppi fino a n animali
-
-Specie
-
-Parchi per rettili
-
-Rettili
-
-Protezione degli animali. O
-
 3) 5) 9) 18) 26)
 3) 5) 9) 28)
 3) 5) 7) 9) 28)
 
-3) 5) 9) 12) 28)
-
-1) 3) 5) 6) 7) 9) 27)
-1) 2) 3) 5) 6) 7) 9) 27)
-
-1) 3) 5) 7) 9) 27)
-
-1) 3) 5) 7) 9) 27)
-
-4) 5) 7) 9) 27) 32)
-
-Requisiti particolari
-
-Tabella 5
+118
 
 455.1
 
-2x1
-5x3
-5x4
-5x4
-5x4
+Protezione degli animali. O
 
-2
-2
-2
-2
-2
-2
-2
+Parchi per rettili
 
-c)
+Gruppi fino a n animali
+Numero Terreno
 
-c)
-c)
-c)
+Bacino
 
-Fisignati, Physignatus spp.
-Idrosauri, Hydrosaurus spp.
-Uromastici, Uromastyx spp.
-Anfiboluri, Pogona spp.
-Caloti, gonocefali
-Calotes spp., Gonocephalus spp.
+Specie
 
-Lucertole, Lacerta, Podarcis, Galloti spp.
-Algiroidi, lucertola vivipara
-Algyroides spp., Lacerta vivipara
+(n)
 
-Tiliqua rugosa, Tiliqua rugosa
-Scinco dalla lingua azzurra, Tiliqua spp.
-Scinco delle isole Salomone, Corucia zebrata
+Superficie
+LC
 
-120
-
-2x2
-
-2
-
-2
-2
-2
-
-2x2
-
-2
+Superficie
+LC
 
 Tartarughe pitturate e ornamentali
 Trachemys, Pseudemys, Graptemys, Chrysemys,
@@ -11347,215 +11290,244 @@ d)
 Pelomedusidae di grossa taglia
 Podocnemis expansa
 
-7x4
-6x4
-5x3
+2
 
-6x4
-6x4
+2x2
 
-Superficie
-LC
+2
 
-(n)
+Fisignati, Physignatus spp.
+Idrosauri, Hydrosaurus spp.
+Uromastici, Uromastyx spp.
+Anfiboluri, Pogona spp.
+Caloti, gonocefali
+Calotes spp., Gonocephalus spp.
 
-–
-–
-–
+Per ogni animale in più
 
-–
-–
+Requisiti particolari
 
-–
-–
-–
+Parco
 
-1x1
+Terreno
 
-4x2
-
-5x3
-
-5x3
-
-Superficie
-LC
+Bacino
 
 Profondità
 LC
 
-–
-–
-–
-
-–
-–
-
-–
-–
-–
-
-0,5
-
-1
-
-2
-
-2
-
-3
-3
-5
-
-4
-4
-
-3
-3
-5
-
-5
-
-–
-
-–
-
-–
-
 Altezza
 LC
-
-2x2
-2x2
-2x2
-
-2x2
-2x2
-
-2x2
-2x2
-2x2
-
-2x2
-
-–
-
-–
-
-–
 
 Superficie
 LC
 
-–
-–
+Superficie
+LC
+
+5x3
+
+2
+
 –
 
 –
+
+2x2
+
+3) 5) 9) 29)
+
+2x2
+
+5x3
+
+2
+
 –
 
 –
-–
+
+2x2
+
+3) 5) 9) 28)
+
+2
+
+2x1
+
+4x2
+
+1
+
 –
 
 –
 
 1x1
 
-2x2
+3) 5) 9) 18) 26)
+
+2
+
+5x3
+
+1x1
+
+0,5
+
+5
 
 2x2
 
-Superficie
-LC
+–
 
-Bacino
+3) 8) 29)
 
-Terreno
+2
+2
+2
 
-Parco
+5x4
+5x4
+5x4
 
-Per ogni animale in più
+–
+–
+–
 
-Bacino
+–
+–
+–
 
-Gruppi fino a n animali
-Numero Terreno
+3
+3
+5
 
-Specie
+2x2
+2x2
+2x2
 
-Parchi per rettili
-
-Protezione della natura e del paesaggio
-
-3) 9) 28) 31)
-3) 29) 31)
-3) 8) 11) 27) 30)
-
-3) 9) 29)
-1) 3) 13) 28) 31)
+–
+–
+–
 
 3) 7) 27)
 3) 8) 28)
 3) 29) 30)
 
-3) 8) 29)
+Lucertole, Lacerta, Podarcis, Galloti spp.
+Algiroidi, lucertola vivipara
+Algyroides spp., Lacerta vivipara
 
-3) 5) 9) 18) 26)
+c)
 
-3) 5) 9) 28)
+2
+2
 
-3) 5) 9) 29)
+6x4
+6x4
 
-Requisiti particolari
+–
+–
+
+–
+–
+
+4
+4
+
+2x2
+2x2
+
+–
+–
+
+3) 9) 29)
+1) 3) 13) 28) 31)
+
+Tiliqua rugosa, Tiliqua rugosa
+Scinco dalla lingua azzurra, Tiliqua spp.
+Scinco delle isole Salomone, Corucia zebrata
+
+c)
+c)
+c)
+
+2
+2
+2
+
+7x4
+6x4
+5x3
+
+–
+–
+–
+
+–
+–
+–
+
+3
+3
+5
+
+2x2
+2x2
+2x2
+
+–
+–
+–
+
+3) 9) 28) 31)
+3) 29) 31)
+3) 8) 11) 27) 30)
+
+119
+
+Protezione della natura e del paesaggio
 
 455.1
 
-5x3
-4x3
+Parchi per rettili
+
+Gruppi fino a n animali
+Numero Terreno
+
+Bacino
+
+Specie
+
+(n)
+
+Superficie
+LC
+
+Superficie
+LC
+
+c)
+Gechi notturni – arboricoli
+Tarentola, Diplodactylus, Oedura spp., Uroplates
+c)
+Gechi notturni – terricoli
+Eublepharis, Coleonix, Nephrurus spp.
+c)
+Gechi diurni
+Phelsuma, Lygodactylus, Gonatodes spp.
+c)
+Cordili, platisauri
+Cordylus, Platysaurus spp.
+Cordilo gigante, Cordylus giganteus
+c)
+Elodermi, Heloderma spp.
+d)
 
 2
-2
-1
-1
-1
-
-d)
-d)
-d)
-
-121
-
-Iguana verde (Iguana spp.)
-Iguane terrestri di grossa taglia
-(adulti > 1 m lunghezza complessiva)
-Conolophus spp., Ctenosaura acanthura,
-C. pectinata, C. similis, Cyclura spp.
-
-2
-2
-
-5x3
-
-2
-
-d)
-d)
 
 6x6
-
-2
-
-4x3
-5x4
-
-6x4
-
-6x4
-
-4x4
-
-4x3
 
 2
 
@@ -11566,395 +11538,438 @@ Camaleonti terricoli
 Chamaeleo
 Camaleonti terricoli
 Brookesia, Rhampholeon
+Iguana verde (Iguana spp.)
+Iguane terrestri di grossa taglia
+(adulti > 1 m lunghezza complessiva)
+Conolophus spp., Ctenosaura acanthura,
+C. pectinata, C. similis, Cyclura spp.
 
-6x6
+120
 
-2
+Per ogni animale in più
 
-Gechi notturni – arboricoli
-c)
-Tarentola, Diplodactylus, Oedura spp., Uroplates
-c)
-Gechi notturni – terricoli
-Eublepharis, Coleonix, Nephrurus spp.
-c)
-Gechi diurni
-Phelsuma, Lygodactylus, Gonatodes spp.
-Cordili, platisauri
-c)
-Cordylus, Platysaurus spp.
-Cordilo gigante, Cordylus giganteus
-c)
-Elodermi, Heloderma spp.
-d)
+Requisiti particolari
 
-Superficie
-LC
+Parco
 
-(n)
+Terreno
+
+Bacino
 
 Profondità
 LC
 
-–
-
-–
-–
-–
-
-–
-
-–
-
-–
-–
-
-–
-
-–
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-–
-
-–
-
-–
-
-–
-
-–
-
-Superficie
-LC
-
-4
-2
-
-4
-
-3
-
-4
-
-3
-3
-
-4
-
-8
-
-2
-
-8
-
 Altezza
 LC
 
-2x2
-2x2
-
-2x2
-
-2x2
-
-2x2
-
-2x2
-2x2
-
-2x2
-
-2x2
-
-2x2
-
-2x2
+Superficie
+LC
 
 Superficie
 LC
 
 –
+
+–
+
+8
+
+2x2
+
+–
+
+3) 8) 9) 28)
+
+4x3
+
 –
 
 –
 
+2
+
+2x2
+
+–
+
+3) 7) 9) 28)
+
+2
+
+6x6
+
 –
 
 –
 
+8
+
+2x2
+
+–
+
+3) 8) 28)
+
+2
+
+5x3
+
+–
+
+–
+
+4
+
+2x2
+
+–
+
+3) 8) 9) 28)
+
+2
+2
+
+5x3
+4x3
+
 –
 –
 
 –
-
 –
 
-–
+3
+3
+
+2x2
+2x2
 
 –
-
-Superficie
-LC
-
-Bacino
-
-Terreno
-
-Parco
-
-Per ogni animale in più
-
-Bacino
-
-Gruppi fino a n animali
-Numero Terreno
-
-Specie
-
-Parchi per rettili
-
-Protezione degli animali. O
-
-2) 3) 5) 8) 9) 12) 26)
-3) 5) 7) 8) 9) 12) 26)
-
-5) 9) 17)
-
-1) 3) 4) 5) 9) 13) 15) 17) 26)
-
-1) 3) 4) 5) 8) 9) 13) 15) 17) 26)
+–
 
 3) 7) 28)
 3) 4) 9) 12) 26)
 
-3) 8) 9) 28)
+d)
 
-3) 8) 28)
+1
 
-3) 7) 9) 28)
+4x4
 
-3) 8) 9) 28)
+–
 
-Requisiti particolari
+–
+
+4
+
+2x2
+
+–
+
+1) 3) 4) 5) 8) 9) 13) 15) 17) 26)
+
+d)
+
+1
+
+6x4
+
+–
+
+–
+
+3
+
+2x2
+
+–
+
+1) 3) 4) 5) 9) 13) 15) 17) 26)
+
+d)
+
+1
+
+6x4
+
+–
+
+–
+
+4
+
+2x2
+
+–
+
+5) 9) 17)
+
+d)
+d)
+
+2
+2
+
+4x3
+5x4
+
+–
+–
+
+–
+–
+
+4
+2
+
+2x2
+2x2
+
+–
+–
+
+2) 3) 5) 8) 9) 12) 26)
+3) 5) 7) 8) 9) 12) 26)
 
 455.1
 
-2
-2
+Protezione degli animali. O
 
-2
-2
+Parchi per rettili
 
-d)
-d)
+Gruppi fino a n animali
 
-d)
-d)
+Specie
 
-122
+Numero Terreno
 
-44
+Bacino
 
-42
-43
-
-1x0,5
-1x0,5
-
-2x2
-5x3
-
-5x2
-
-5x3
-
-5x3
-
-3x2
-5x3
+(n)
 
 Superficie
 LC
 
-1x0,5
-
-3x2
-2x2
-
-–
-
-–
-
-–
-
-2x2
-–
-
 Superficie
 LC
+
+Per ogni animale in più
+Parco
+
+Terreno
+
+Bacino
 
 Profondità
 LC
 
-0,2e)
-
-0,5
-0,5
-
-–
-
-–
-
-–
-
-0,5
-–
-
-0,75
-0,75
-
-3
-5
-
-5
-
-2
-
-2
-
-3
-3
-
 Altezza
 LC
 
-1x1
-2x2
-
-2x2
-
-2x2
-
-2x2
-
-1x1
-2x2
+Superficie
+LC
 
 Superficie
 LC
 
-0,1x0,1
+Requisiti particolari
+
+Dracaena, Crocodilurus
+Tupinambis spp.
+
+d)
+d)
+
+2
+2
+
+3x2
+5x3
+
+2x2
+–
+
+0,5
+–
+
+3
+3
+
+1x1
+2x2
 
 1x1
 –
-
-–
-
-–
-
-–
-
-1x1
-–
-
-Superficie
-LC
-
-2) 5)10) 12)
-5) 12)
-
-3) 5) 6) 9) 12) 26)
-3) 5) 6) 8) 9) 12) 25) 26)
-
-2) 3) 5) 6) 8) 9) 12) 26)
-
-2) 3) 5) 6) 7) 8) 9) 12) 26)
-
-3) 4) 5) 6) 7) 8) 9) 12) 13) 26)
 
 3) 5) 9) 12) 25) 26)
 3) 5) 4) 7) 9) 12) 13) 26)
 
-Requisiti particolari
+Varani terricoli di grossa taglia provenienti
+dalle zone aride48
+Varani terricoli di grossa taglia provenienti
+da zone semiaride
+V. bengalensis, V. komodoensis, V. nebulosus
+Varani arboricoli provenienti da zone umide49
+Varani semiacquatici di grossa taglia
+Varanus niloticus, V. ornatus, V. salvator
+Varani acquatici, Varanus mertensi
+Varani erbivori di grossa taglia
+Varanus mabitang, V. olivaceus
 
-455.1
+d)
+
+2
+
+5x3
+
+–
+
+–
+
+2
+
+2x2
+
+–
+
+3) 4) 5) 6) 7) 8) 9) 12) 13) 26)
+
+d)
+
+2
+
+5x3
+
+–
+
+–
+
+2
+
+2x2
+
+–
+
+2) 3) 5) 6) 7) 8) 9) 12) 26)
+
+d)
+
+2
+
+5x2
+
+–
+
+–
+
+5
+
+2x2
+
+–
+
+2) 3) 5) 6) 8) 9) 12) 26)
+
+d)
+d)
+
+2
+2
+
+2x2
+5x3
+
+3x2
+2x2
+
+0,5
+0,5
+
+3
+5
+
+1x1
+2x2
+
+1x1
+–
+
+3) 5) 6) 9) 12) 26)
+3) 5) 6) 8) 9) 12) 25) 26)
+
+d)
+d)
+
+2
+2
+
+1x0,5
+1x0,5
+
+1x0,5
+
+0,2e)
+
+0,75
+0,75
+
+0,1x0,1
+
+2) 5)10) 12)
+5) 12)
+
+Boidi di grossa taglia50
+Anaconde, Eunectes spp.
+
+48
+49
+50
+
+121
 
 Varanus albigularis, V. exanthematicus, V. giganteus, V. gouldii, V. griseus, V. panoptes, V. rosenbergi, V. spenceri, V. varius, V. yemenensis.
 Varanus caerulivirens, V. cerambonensis, V. doreanus, V. dumerilii, V. finschi, V. indicus, V. jobiensis, V. juxtindicus, V. melinus, V. rudicollis, V. salvadorii,
 V. spinulosus, V. yuwonoi
 Epicrates angulifer, Liasis olivaceus, L. oenpelliensis, L. papuanus, Morelia amethistina, M. boeleni, Python molurus, P. natalensis, P. reticulatus, P. sebae.
 
-2
-2
+Protezione della natura e del paesaggio
 
-2
+455.1
 
-d)
-
-Varani terricoli di grossa taglia provenienti
-dalle zone aride42
-Varani terricoli di grossa taglia provenienti
-da zone semiaride
-V. bengalensis, V. komodoensis, V. nebulosus
-Varani arboricoli provenienti da zone umide43
-Varani semiacquatici di grossa taglia
-Varanus niloticus, V. ornatus, V. salvator
-Varani acquatici, Varanus mertensi
-Varani erbivori di grossa taglia
-Varanus mabitang, V. olivaceus
-d)
-d)
-
-2
-2
-
-d)
-d)
-
-Dracaena, Crocodilurus
-Tupinambis spp.
-
-Boidi di grossa taglia44
-Anaconde, Eunectes spp.
-
-(n)
-
-Bacino
-
-Terreno
-
-Parco
-
-Per ogni animale in più
-
-Bacino
+Parchi per rettili
 
 Gruppi fino a n animali
 Numero Terreno
 
+Bacino
+
 Specie
 
-Parchi per rettili
+(n)
 
-Protezione della natura e del paesaggio
+Superficie
+LC
 
-123
+Superficie
+LC
 
-Serpenti di mare, Laticauda spp.
-Serpenti di mare dal ventre giallo,
-Pelamis platurus
+Balanophis ceylonensis
 
+2
+
+1x0,5
+
+d)
+
+2
+
+d)
+
+Colubridi natricini dell’Asia orientale,
+Rhabdophis spp.
+Colubridi pericolosi
+Boiga dendrophila, B. blandingii,
+Dispholidus typus, Thelotornis spp.
 Elapidi terricoli di grossa taglia
 Elapidae (adulti >1 m)
 Elapidi terricoli di piccola taglia
@@ -11966,133 +11981,24 @@ Pseudohaje goldii
 Elapidi di grossa taglia
 Dendroaspis polylepis, Oxyuranus spp.
 Cobra d’acqua, Boulengerina annulata
+Serpenti di mare, Laticauda spp.
+Serpenti di mare dal ventre giallo,
+Pelamis platurus
 
-2
-2
-1
-2
-2
-2
+122
 
-d)
-d)
-d)
-d)
-d)
-d)
-2
-2
+Per ogni animale in più
 
-2
+Requisiti particolari
 
-d)
+Parco
 
-d)
-d)
+Terreno
 
-2
-
-d)
-
-2
-
-Balanophis ceylonensis
-
-Colubridi natricini dell’Asia orientale,
-Rhabdophis spp.
-Colubridi pericolosi
-Boiga dendrophila, B. blandingii,
-Dispholidus typus, Thelotornis spp.
-
-(n)
-
-0,5x0,5
-–
-
-0,5x0,5
-
-1x0,5
-
-1x0,5
-1x0,5
-
-1x0,5
-
-1x0,5
-
-1x0,5
-
-1x0,5
-
-1x0,5
-
-Superficie
-LC
+Bacino
 
 Profondità
 LC
-
-2x1
-2x1
-
-1x0,5
-
-–
-
-0,5
-0,5
-
-0,4
-
-–
-
-–
-–
-
-–
-
-–
-–
-–
-
-–
-
-–
-
-0,2
-
-–
-
-–
-
-–
-
-0,5x0,5
-
-–
-
-Superficie
-LC
-
-–
-–
-
-0,5
-
-0,5
-
-0,5
-0,7
-
-0,5
-
-0,5
-
-0,7
-
-0,5
-
-0,5
 
 Altezza
 LC
@@ -12100,148 +12006,195 @@ LC
 Superficie
 LC
 
-1x1
-1x1
-
-0,5x0,5
-
-0,5x0,1
-
 Superficie
 LC
 
-Bacino
+–
 
-Terreno
+–
 
-Parco
+0,5
 
-Per ogni animale in più
+1x0,5
 
-Bacino
+0,5x0,5
 
-Gruppi fino a n animali
-Numero Terreno
+0,2
 
-Specie
+0,5
 
-Parchi per rettili
+2
 
-Protezione degli animali. O
+1x0,5
 
-12) 17) 18) 20) 21) 23)
-12) 17) 18) 19) 20) 22)
+–
 
-11) 12) 17) 23)
+–
 
-4) 8) 11) 12) 14) 17) 23)
+0,7
+
+5) 8) 11) 12) 17) 23)
+
+d)
+
+2
+
+1x0,5
+
+–
+
+–
+
+0,5
+
+4) 5) 11) 12) 13) 17) 23)
+
+d)
+
+2
+
+1x0,5
+
+–
+
+–
+
+0,5
+
+4) 5) 11) 12) 13) 17) 23)
+
+d)
+d)
+
+1
+2
+
+1x0,5
+1x0,5
+
+–
+–
+
+–
+–
+
+0,5
+0,7
 
 5) 11) 12) 14) 17) 23) 25)
 8) 11) 12) 14) 17) 23)
 
-4) 5) 11) 12) 13) 17) 23)
-
-4) 5) 11) 12) 13) 17) 23)
-
-5) 8) 11) 12) 17) 23)
-
-4) 11) 12) 17)
-
-5) 11) 12) 17)
-
-Requisiti particolari
-
-455.1
+d)
 
 2
-2
-2
+
+1x0,5
+
+–
+
+–
+
+0,5
+
+4) 8) 11) 12) 14) 17) 23)
 
 d)
-d)
-d)
-d)
-d)
-
-Alligatori, gaviali, caimani, coccodrilli46
-
-Tuatara, Sphenodon spp.
-
-124
-
-45
-46
 
 2
-2
-
-d)
-d)
-
-Atractaspididae
-Vipere e crotali terricoli
-Viperidae, Viperinae e Crotalinae
-Viperidi e crotalini45
-Viperidi e crotalini arboricoli
-Viperidae, Viperinae e Crotalinae
-Mocassino acquatico, Agkistrodon piscivorus
-
-4x3
-
-4x2
 
 0,5x0,5
 
 1x0,5
-1x0,5
-
-1x0,5
-1x0,5
-
-Superficie
-LC
-
-2x1
-
-4x2
-
-0,5x0,2
-
-–
-–
-
-–
-–
-
-Superficie
-LC
-
-Profondità
-LC
 
 0,4
 
 0,5
 
-0,1
+0,5x0,5
+
+11) 12) 17) 23)
+
+d)
+d)
+
+2
+2
+
+0,5x0,5
+–
+
+2x1
+2x1
+
+0,5
+0,5
 
 –
 –
 
-–
-–
+1x1
+1x1
 
-0,5
+12) 17) 18) 20) 21) 23)
+12) 17) 18) 19) 20) 22)
 
-0,5
+5) 11) 12) 17)
+0,5x0,1
 
-0,5
+4) 11) 12) 17)
 
-0,5
-1
+455.1
 
-0,5
-0,5
+Protezione degli animali. O
+
+Parchi per rettili
+
+Gruppi fino a n animali
+Numero Terreno
+
+Bacino
+
+(n)
+
+Superficie
+LC
+
+Superficie
+LC
+
+d)
+d)
+
+2
+2
+
+1x0,5
+1x0,5
+
+d)
+d)
+
+2
+2
+
+d)
+
+Alligatori, gaviali, caimani, coccodrilli52
+Tuatara, Sphenodon spp.
+
+51
+52
+
+123
+
+Requisiti particolari
+
+Terreno
+
+Bacino
+
+Profondità
+LC
 
 Altezza
 LC
@@ -12249,81 +12202,108 @@ LC
 Superficie
 LC
 
-Bitis peringueyi, B. schneideri, Cerastes spp., Crotalus cerastes, Eristicophis macmahoni, Pseudocerastes persicus.
-Alligatori, caimani, coccodrilli, gaviali, Mecistops, Melanosuchus, Paleosuchus, Osteolaemus, Tomistoma.
-
-1
-
-1
-
-(n)
-
-–
-
-2x2
-
-0,5x0,1
-
 Superficie
 LC
 
-Bacino
+–
+–
 
-Terreno
+–
+–
 
-Parco
-
-Per ogni animale in più
-
-Bacino
-
-Gruppi fino a n animali
-Numero Terreno
-
-Specie
-
-Parchi per rettili
-
-Protezione della natura e del paesaggio
-
-9) 11) 16) 17)
-
-3) 5) 6) 12) 17) 18) 26)
-
-4) 11) 12) 13) 17) 23)
-
-4) 11) 12) 13) 17) 23) 24)
-8) 11) 12) 13) 17) 23)
+0,5
+0,5
 
 5) 7) 9) 12) 13) 17) 23)
 4) 11) 12) 13) 17) 23)
 
-Requisiti particolari
+1x0,5
+1x0,5
+
+–
+–
+
+–
+–
+
+0,5
+1
+
+4) 11) 12) 13) 17) 23) 24)
+8) 11) 12) 13) 17) 23)
+
+2
+
+0,5x0,5
+
+0,5x0,2
+
+0,1
+
+0,5
+
+0,5x0,1
+
+4) 11) 12) 13) 17) 23)
+
+d)
+
+1
+
+4x2
+
+4x2
+
+0,5
+
+0,5
+
+2x2
+
+3) 5) 6) 12) 17) 18) 26)
+
+d)
+
+1
+
+4x3
+
+2x1
+
+0,4
+
+0,5
+
+–
+
+9) 11) 16) 17)
+
+Specie
+
+Atractaspididae
+Vipere e crotali terricoli
+Viperidae, Viperinae e Crotalinae
+Viperidi e crotalini51
+Viperidi e crotalini arboricoli
+Viperidae, Viperinae e Crotalinae
+Mocassino acquatico, Agkistrodon piscivorus
+
+Per ogni animale in più
+Parco
+
+Bitis peringueyi, B. schneideri, Cerastes spp., Crotalus cerastes, Eristicophis macmahoni, Pseudocerastes persicus.
+Alligatori, caimani, coccodrilli, gaviali, Mecistops, Melanosuchus, Paleosuchus, Osteolaemus, Tomistoma.
+
+Protezione della natura e del paesaggio
 
 455.1
 
-125
-
-12)
-13)
-
-9)
-10)
-11)
-
-7)
-8)
-
-4)
-5)
-6)
-
-3)
-
-1)
-2)
-
-455.1
+Osservazioni sulla tabella 5 – (Rettili)
+a)
+b)
+c)
+d)
+e)
 
 Il volume del parco per animali adulti e subadulti non può essere inferiore ai 30 litri. Gli animali possono essere tenuti temporaneamente in parchi strutturati più
 piccoli in caso di quarantena, per il trattamento di una malattia o di un infortunio, per l’adattamento o per la riproduzione e l’allevamento.
@@ -12331,6 +12311,23 @@ piccoli in caso di quarantena, per il trattamento di una malattia o di un infort
 L’indicazione riguarda l’altezza media dei parchi; in certi punti essi possono essere più alti o più bassi.
 Per la detenzione privata è necessaria un’autorizzazione secondo l’articolo 94.
 Profondità massima del bacino: 0,6 m.
+
+Requisiti particolari
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
+10)
+11)
+12)
+13)
+
+124
 
 Possibilità supplementare di uscire all’aperto fintantoché le condizioni meteorologiche lo consentono, tuttavia il parco esterno deve essere riscaldato.
 Determinate specie devono poter fare il bagno in un bacino o in una piscina riscaldabili di dimensioni sufficienti; ciò vale anche per i parchi utilizzati per
@@ -12351,31 +12348,7 @@ gli animali.
 Costruzione solida del parco (terrario).
 Durante la notte deve esserci un raffreddamento sufficiente.
 
-Requisiti particolari
-
-b)
-c)
-d)
-e)
-
-a)
-
-Osservazioni sulla tabella 5 – (Rettili)
-
 Protezione degli animali. O
-
-126
-
-27)
-28)
-29)
-30)
-31)
-32)
-
-24)
-25)
-26)
 
 14)
 15)
@@ -12387,6 +12360,17 @@ Protezione degli animali. O
 21)
 22)
 23)
+24)
+25)
+26)
+27)
+28)
+29)
+30)
+31)
+32)
+
+125
 
 455.1
 
@@ -12415,37 +12399,207 @@ Detenzione all’aperto con un’area protetta e una temperatura ottimizzata.
 
 Protezione della natura e del paesaggio
 
-È necessario tener conto delle esigenze di ogni specie animale per quanto riguarda la temperatura e l’umidità dell’aria (ectotermia).
+455.1
 
-L’alimentazione per le larve degli anfibi deve essere costituita soprattutto da componenti vegetali.
-
-L’alimentazione degli anfibi dopo la metamorfosi (giovani e adulti) deve essere costituita soprattutto da animali interi (insetti, aracnidi,
-vermi, lumache, piccoli rettili e piccoli mammiferi). Essi devono essere di buona qualità, eventualmente arricchiti di vitamine e sostanze
-minerali e devono poter essere ingeriti per intero.
-
-B.
-
-C.
-
-D.
-
-127
+Anfibi
+Osservazione preliminare
+A.
 
 In considerazione delle differenze, talvolta enormi, fra animali adulti e animali giovani, la dimensione del parco deve basarsi sulla lunghezza del corpo dell’esemplare detenuto. La dimensione del parco si ottiene sommando le superfici stabilite per ogni singolo animale ed è
 indicata nella tabella all’unità «lunghezza del corpo» (LC). Per lunghezza del corpo si intende, nel caso degli anuri, la lunghezza della testa
 e del tronco, nel caso degli urodeli la lunghezza complessiva.
 
+B.
+
+È necessario tener conto delle esigenze di ogni specie animale per quanto riguarda la temperatura e l’umidità dell’aria (ectotermia).
+
+C.
+
+L’alimentazione per le larve degli anfibi deve essere costituita soprattutto da componenti vegetali.
+
+D.
+
+L’alimentazione degli anfibi dopo la metamorfosi (giovani e adulti) deve essere costituita soprattutto da animali interi (insetti, aracnidi,
+vermi, lumache, piccoli rettili e piccoli mammiferi). Essi devono essere di buona qualità, eventualmente arricchiti di vitamine e sostanze
+minerali e devono poter essere ingeriti per intero.
+
+126
+
 455.1
-
-A.
-
-Osservazione preliminare
-
-Anfibi
 
 Protezione degli animali. O
 
-128
+Anfibi
+
+Tabella 6
+
+Parchi per anfibi
+
+Gruppi fino a n animalia)
+Numero
+
+Terreno
+
+Bacino
+
+Specie
+
+(n)
+
+Superficie
+LC
+
+Superficie
+LC
+
+Profondità Altezzab)
+LC
+LC
+
+Superficie Superficie
+LC
+LC
+
+Anuri – Ilidi
+Hyla arborea, H. cinerea, H. meridionalis,
+Rhacophorus dennynsi
+Anuri – Ilidi
+specie provenienti da climi tropicali-subtropicali
+Agalychnis, Hyperolius, Poypedates spp.
+
+2
+
+10x5
+
+2x1
+
+2
+
+10
+
+2x2
+
+1x1
+
+1) 2) 3) 4) 5) in parte 7)
+
+2
+
+10x5
+
+2x1
+
+2
+
+10
+
+2x2
+
+1x1
+
+1) 2) 3) 4) 5) in parte 7)
+
+Rane arboricole delle foreste tropicali,
+Dendrobates, Phyllobates spp.
+Pipidi delle acque tropicali
+Xenopus, Hymenochirus, Pipa spp.
+Rana spp.
+
+2
+
+8x8
+
+2x2
+
+1
+
+10
+
+2x2
+
+1x1
+
+1) 2) 3) 4) 6) 8) 10)
+
+2
+
+–
+
+5x4
+
+4
+
+–
+
+–
+
+2x2
+
+1) 4) 5) 11)
+
+2
+
+10x5
+
+5x5
+
+2
+
+5
+
+2x2
+
+2x1
+
+1) 2) 3) 4) 5)
+
+2
+
+5x5
+
+2x1
+
+0,5
+
+4
+
+2x2
+
+1x1
+
+1) 2) 3) 4) 7) 8)
+
+2
+
+5x5
+
+2x1
+
+0,5
+
+4
+
+2x2
+
+1x1
+
+1) 2) 3) 4) 8)
+
+2
+
+10x5
+
+2x1
+
+0,5
+
+4
+
+2x2
+
+1x1
+
+1) 2) 3) 4) 8) 9)
 
 Rospo comune, Bufo bufo,
 Rospo smeraldino, Bufo viridis,
@@ -12456,270 +12610,30 @@ Rospo di Glennifer, Bufo pardalis,
 Rospo macchiato, Bufo guttatus
 Rospo del deserto di Sonora, Bufo alvarius
 
-8x8
-–
-10x5
-5x5
+127
 
-5x5
-10x5
-
-2
-2
-2
-
-2
-2
-
-10x5
-
-2
-
-2
-
-10x5
-
-2
-
-Anuri – Ilidi
-Hyla arborea, H. cinerea, H. meridionalis,
-Rhacophorus dennynsi
-Anuri – Ilidi
-specie provenienti da climi tropicali-subtropicali
-Agalychnis, Hyperolius, Poypedates spp.
-
-Rane arboricole delle foreste tropicali,
-Dendrobates, Phyllobates spp.
-Pipidi delle acque tropicali
-Xenopus, Hymenochirus, Pipa spp.
-Rana spp.
-
-Bacino
-
+Per ogni animale in più Requisiti particolari
 Parco
-
-2x1
-
-2x1
-
-2x1
-
-5x5
-
-5x4
-
-2x2
-
-2x1
-
-2x1
-
-0,5
-
-0,5
-
-0,5
-
-2
-
-4
-
-1
-
-2
-
-2
-
-4
-
-4
-
-4
-
-5
-
-–
-
-10
-
-10
-
-10
-
-Profondità Altezzab)
-LC
-LC
-
-2x2
-
-2x2
-
-2x2
-
-2x2
-
-–
-
-2x2
-
-2x2
-
-2x2
-
-1x1
-
-1x1
-
-1x1
-
-2x1
-
-2x2
-
-1x1
-
-1x1
-
-1x1
-
-Superficie Superficie
-LC
-LC
-
-Bacino
-
-1) 2) 3) 4) 5) in parte 7)
-
-1) 2) 3) 4) 8) 9)
-
-1) 2) 3) 4) 8)
-
-1) 2) 3) 4) 7) 8)
-
-1) 2) 3) 4) 5)
-
-1) 4) 5) 11)
-
-1) 2) 3) 4) 6) 8) 10)
-
-455.1
-Tabella 6
-
-1) 2) 3) 4) 5) in parte 7)
 
 Terreno
 
-Superficie
-LC
+Bacino
 
-Superficie
-LC
+Protezione della natura e del paesaggio
 
+Parchi per anfibi
+
+455.1
+
+Gruppi fino a n animalia)
 Numero
-(n)
 
 Terreno
 
 Per ogni animale in più Requisiti particolari
+Bacino
 
-Gruppi fino a n animalia)
-
-Specie
-
-Parchi per anfibi
-
-Anfibi
-
-Protezione della natura e del paesaggio
-
-8x4
-–
-
-2
-1 (–2)
-
-Axolotl, Siren lacertina
-Ambystoma mexicanum
-
-129
-
-–
-
-1
-
-Salamandre giganti
-Cryptobranchidae, Andrias spp.
-Salamandre terrestri
-Salamandra Ambystoma spp.
-
-5x5
-
-2
-
-Tritoni
-Triturus, Taricha, Pachytrition spp.
-
-4x2
-
-2x4
-
-3x2
-
-10x4
-
-2
-
-2
-
-0,5
-
-4
-
-–
-
-4
-
-–
-
-4
-
-Profondità
-LC
-LC
-
-–
-
-2x2
-
-2x2
-
-1x1
-
-1x1
-
-3x2
-
-3x3
-
-1) 2) 4) 11)
-
-1) 2) 4) in parte 7) 12)
-
-4) 5) 6) 9)
-
-1) 2) 4) 12)
-
-Superficie Superficie
-LC
-LC
-
-Superficie
-LC
-
-(n)
-
-Superficie
-LC
+Parco
 
 Terreno
 
@@ -12727,32 +12641,113 @@ Altezzab)
 
 Bacino
 
-Per ogni animale in più Requisiti particolari
-Parco
-
-Bacino
-
-Numero
-
-Terreno
-
-Gruppi fino a n animalia)
-
 Specie
 
-Parchi per anfibi
+(n)
+
+Superficie
+LC
+
+Superficie
+LC
+
+Profondità
+LC
+LC
+
+Superficie Superficie
+LC
+LC
+
+Tritoni
+Triturus, Taricha, Pachytrition spp.
+
+2
+
+5x5
+
+10x4
+
+4
+
+4
+
+2x2
+
+Salamandre giganti
+Cryptobranchidae, Andrias spp.
+Salamandre terrestri
+Salamandra Ambystoma spp.
+
+1
+
+–
+
+3x2
+
+0,5
+
+–
+
+2
+
+8x4
+
+2x4
+
+2
+
+4
+
+1 (–2)
+
+–
+
+4x2
+
+2
+
+–
+
+Axolotl, Siren lacertina
+Ambystoma mexicanum
+
+128
+
+3x3
+
+1) 2) 4) 12)
+
+3x2
+
+4) 5) 6) 9)
+
+2x2
+
+1x1
+
+1) 2) 4) in parte 7) 12)
+
+–
+
+1x1
+
+1) 2) 4) 11)
 
 Protezione degli animali. O
 
 455.1
 
+Osservazioni sulla tabella 6 – (Anfibi)
+a)
+b)
+
 Gli animali possono essere tenuti temporaneamente in parchi strutturati più piccoli in caso di quarantena, per il trattamento di malattia o di infortunio, per
 l’adattamento o per la riproduzione e l’allevamento.
 L’indicazione riguarda l’altezza media dei parchi; in certi punti essi possono essere più alti o più bassi.
 
-455.1
-
-130
+Requisiti particolari
+1)
 
 È possibile tenere insieme due animali; la detenzione a coppie non è tuttavia necessaria. Nel caso di specie solitarie è possibile tenere due animali compatibili in
 un parco di dimensioni minime.
@@ -12769,17 +12764,58 @@ temperatura più alta indicata.
 11) Il bacino per gli animali che vivono prevalentemente in acqua deve avere un’infrastruttura sufficiente e offrire loro possibilità di nascondersi.
 12) Clima soggetto a forti variazioni stagionali. Forte calo della temperatura durante la notte.
 
-1)
-
-Requisiti particolari
-
-b)
-
-a)
-
-Osservazioni sulla tabella 6 – (Anfibi)
+129
 
 Protezione della natura e del paesaggio
+
+455.1
+
+Requisiti minimi per la detenzione e il trasporto di pesci commestibili e da ripopolamento
+
+Tabella 7
+
+Detenzione
+
+Trasporto
+
+Salmonidi
+
+Ciprinidi
+
+Salmonidi
+
+Ciprinidi
+
+kg
+
+25–100
+
+28–100
+
+250
+
+500
+
+120
+60
+70
+5
+
+1
+11
+
+Effettivo
+Effettivo massimo per metro cubo d’acqua1
+
+2
+21
+211
+212
+213
+22
+23
+231
+232
 
 Qualità dell’acqua
 Saturazione di ossigeno
@@ -12793,23 +12829,20 @@ Ossigeno libero minimo nelle acque che ospitano i pesci
 – a lungo termine
 – a breve termine
 
-Tenore massimo di ammoniaca
-– Pesci adulti
-– Pesci giovani
-Tenore massimo di nitrato
-Tenore massimo di sale
-Tenore di anidride carbonica
-pH
+per cento
+per cento
+per cento
+mg/l
+mg/l
+mg/l
 
-2
-21
-211
-212
-213
-22
-23
-231
-232
+6,5
+5
+
+3,5
+0,5
+
+5,0–8,0
 
 24
 241
@@ -12819,29 +12852,19 @@ pH
 27
 28
 
-131
-
-Effettivo
-Effettivo massimo per metro cubo d’acqua1
-
-1
-11
-
-mg/l
-mg/l
-mg/l
-mg/l
-mg/l
+Tenore massimo di ammoniaca
+– Pesci adulti
+– Pesci giovani
+Tenore massimo di nitrato
+Tenore massimo di sale
+Tenore di anidride carbonica
+pH
 
 mg/l
 mg/l
-
-per cento
-per cento
-per cento
 mg/l
-
-kg
+mg/l
+mg/l
 
 0,01
 0,006
@@ -12850,29 +12873,9 @@ kg
 20
 5,5–8,5
 
-6,5
-5
-
-120
-60
-70
-5
-
-25–100
-
-20
-6,5–9,0
-
 0,02
 0,006
 200
-
-3,5
-0,5
-
-12
-
-28–100
 
 0,01
 0,006
@@ -12881,23 +12884,9 @@ kg
 20
 6,5–9,0
 
-5,0–8,0
+130
 
-250
-
-Salmonidi
-
-Salmonidi
-
-Ciprinidi
-
-Trasporto
-
-Detenzione
-
-Requisiti minimi per la detenzione e il trasporto di pesci commestibili e da ripopolamento
-
-Protezione degli animali. O
+12
 
 20
 6,5–9,0
@@ -12905,16 +12894,60 @@ Protezione degli animali. O
 0,02
 0,02
 200
-
-500
-
-Ciprinidi
-
-Tabella 7
+20
+6,5–9,0
 
 455.1
 
-132
+Protezione degli animali. O
+
+Detenzione
+
+Trasporto
+
+Salmonidi
+
+Ciprinidi
+
+Salmonidi
+
+Ciprinidi
+
+29
+291
+292
+293
+
+Temperatura massima
+– Pesci adulti
+– Pesci giovani
+Variazione massima di temperatura in caso di trasferimento
+
+°C
+°C
+°C
+
+18
+14
+3
+
+30
+28
+5
+
+2–14
+
+2–18
+
+3
+
+5
+
+3
+
+Privazione massima di cibo
+
+giorno-gradi 100
 
 280
 
@@ -12922,197 +12955,144 @@ Tabella 7
 
 280
 
-5
-
-3
+1
 
 L’effettivo deve essere determinato in modo da consentire in qualsiasi momento l’osservanza di tutti i parametri relativi alla qualità dell’acqua.
 
-giorno-gradi 100
-
-2–18
-
-2–14
-
-Privazione massima di cibo
-
-30
-28
-5
-
-1
-
-18
-14
-3
-
-3
-
-°C
-°C
-°C
-
-Ciprinidi
-
-Temperatura massima
-– Pesci adulti
-– Pesci giovani
-Variazione massima di temperatura in caso di trasferimento
-
-Trasporto
-Salmonidi
-
-Salmonidi
-
-Ciprinidi
-
-Detenzione
-
-29
-291
-292
-293
+131
 
 Protezione della natura e del paesaggio
 
 455.1
 
-In considerazione delle differenze, talvolta enormi, fra animali adulti e animali giovani, la dimensione del parco deve basarsi sulla lunghezza del corpo dell’esemplare più grosso detenuto. La dimensione del parco si ottiene sommando i valori individuali di tutti i pesci ed è
-indicata nella tabella all’unità «lunghezza del corpo» (LC). Gli animali più grossi devono essere considerati per primi.
-
-Per lunghezza del corpo si intende, nel caso dei pesci, la lunghezza complessiva.
-
-B.
-
-C.
-
-133
+Requisiti minimi per la detenzione di pesci a scopi ornamentali
+Osservazioni preliminari
+A.
 
 Vale per i pesci ornamentali con una lunghezza del corpo superiore a 20 cm.
 
+B.
+
+In considerazione delle differenze, talvolta enormi, fra animali adulti e animali giovani, la dimensione del parco deve basarsi sulla lunghezza del corpo dell’esemplare più grosso detenuto. La dimensione del parco si ottiene sommando i valori individuali di tutti i pesci ed è
+indicata nella tabella all’unità «lunghezza del corpo» (LC). Gli animali più grossi devono essere considerati per primi.
+
+C.
+
+Per lunghezza del corpo si intende, nel caso dei pesci, la lunghezza complessiva.
+
+132
+
 455.1
-
-A.
-
-Osservazioni preliminari
-
-Requisiti minimi per la detenzione di pesci a scopi ornamentali
 
 Protezione degli animali. O
 
-Pesce più lungob)
-Per i 9 pesci più grandi: per ogni animale in più
-Per ulteriori animali: LC dell’animale più grande
-1
-1
-10
+Requisiti minimi per la detenzione di pesci ornamentalia)
 
-Numero
-(n)
-
-134
-
-1)
-2)
-
-1,5
-0,1
-0,1
-
-Larghezza
-LC
-
-1) 2)
-
-Requisiti particolari
-
-Per la detenzione professionale è necessaria un’autorizzazione ai sensi dell’articolo 90.
-In almeno due terzi della superficie di base del recinto la profondità dell’acqua non può essere inferiore alla LC del pesce più grande.
-
-Si deve rispettare l’alternanza giorno/notte.
-L’acquario non può essere direttamente visibile da tutti i suoi lati.
-
-Requisiti particolari
-
-a)
-b)
-
-2
-0,5
-0,25
-
-Lunghezza
-LC
-
+Tabella 8
 Per gruppi fino a n animali
-
-Osservazioni sulla tabella 8 – (Detenzione di pesci a scopo ornamentale)
 
 1
 11
 12
 
-Requisiti minimi per la detenzione di pesci ornamentalia)
+Pesce più lungob)
+Per i 9 pesci più grandi: per ogni animale in più
+Per ulteriori animali: LC dell’animale più grande
+
+Requisiti particolari
+
+Numero
+(n)
+
+Lunghezza
+LC
+
+Larghezza
+LC
+
+1
+1
+10
+
+2
+0,5
+0,25
+
+1,5
+0,1
+0,1
+
+1) 2)
+
+Osservazioni sulla tabella 8 – (Detenzione di pesci a scopo ornamentale)
+a)
+b)
+
+Per la detenzione professionale è necessaria un’autorizzazione ai sensi dell’articolo 90.
+In almeno due terzi della superficie di base del recinto la profondità dell’acqua non può essere inferiore alla LC del pesce più grande.
+
+Requisiti particolari
+1)
+2)
+
+133
+
+Si deve rispettare l’alternanza giorno/notte.
+L’acquario non può essere direttamente visibile da tutti i suoi lati.
 
 Protezione della natura e del paesaggio
 
-Tabella 8
-
 455.1
-
-135
-
-Le osservazioni preliminari di cui all’allegato 2 si applicano anche all’allegato 3.
-
-Osservazioni preliminari
-
-Requisiti minimi per la detenzione di animali da laboratorio
-
-Protezione degli animali. O
-
 Allegato 3
 (art. 10)
 
+Requisiti minimi per la detenzione di animali da laboratorio
+Osservazioni preliminari
+Le osservazioni preliminari di cui all’allegato 2 si applicano anche all’allegato 3.
+
+134
+
 455.1
 
-3800
-3800
-3800
+Protezione degli animali. O
 
-Porcellino d’India (Cavia porcellus)
-< 300 g
-300–700 g
-> 700 g
+Roditori non utilizzati per l’allevamento: topi, ratti, criceti, gerbilli, porcellini d’India
 
-136
+Tabella 1
 
-1500
-1500
-
-800
-800
-
-800
-800
-800
-1500
-1500
-
-330
-330
-330
-
+I valori valgono per parchi o locali ventilati. Negli altri casi valgono i valori di cui all’allegato 2.
 Superficie minima per ogni
 unità di detenzione
 cm2
 
-Gerbillo della Mongolia (Meriones sp.)
-< 40 g
-> 40 g
+Superficie per animale
 
-Criceto (Mesocricetus sp.; Cricetulus griseus)
-< 60 g
-> 60 g
+Altezza
+
+cm2
+
+cm
+
+Topo (Mus musculus)
+< 20 g
+20–30 g
+> 30 g
+
+330
+330
+330
+
+60
+80
+100
+
+12
+12
+12
+
+1) 3) 5) 6)
+1) 3) 5) 6)
+1) 3) 5) 6)
 
 Ratto (Rattus norvegicus)
 < 200 g
@@ -13121,22 +13101,11 @@ Ratto (Rattus norvegicus)
 400–600 g
 > 600 g
 
-Topo (Mus musculus)
-< 20 g
-20–30 g
-> 30 g
-
-Specie, peso
-
-350
-700
-900
-
-350
-450
-
-250
-400
+800
+800
+800
+1500
+1500
 
 200
 250
@@ -13144,72 +13113,80 @@ Specie, peso
 450
 600
 
-30
-30
-30
-
-20
-20
-
-18
-18
-
 18
 18
 18
 20
 20
 
-12
-12
-12
+1) 3) 5) 6)
+1) 3) 5) 6)
+1) 3) 5) 6)
+1) 3) 5) 6)
+1) 3) 5) 6)
 
-cm
+Criceto (Mesocricetus sp.; Cricetulus griseus)
+< 60 g
+> 60 g
 
-cm2
+800
+800
 
-60
-80
-100
+250
+400
 
-Altezza
+18
+18
 
-Superficie per animale
+1) 3) 5) 6)
+1) 3) 5) 6)
 
-I valori valgono per parchi o locali ventilati. Negli altri casi valgono i valori di cui all’allegato 2.
+Gerbillo della Mongolia (Meriones sp.)
+< 40 g
+> 40 g
 
-Roditori non utilizzati per l’allevamento: topi, ratti, criceti, gerbilli, porcellini d’India
+1500
+1500
 
-Protezione della natura e del paesaggio
+350
+450
 
-1) 2) 3) 4)
-1) 2) 3) 4)
-1) 2) 3) 4)
+20
+20
 
 1) 3) 5) 7)
 1) 3) 5) 7)
 
-1) 3) 5) 6)
-1) 3) 5) 6)
+Porcellino d’India (Cavia porcellus)
+< 300 g
+300–700 g
+> 700 g
 
-1) 3) 5) 6)
-1) 3) 5) 6)
-1) 3) 5) 6)
-1) 3) 5) 6)
-1) 3) 5) 6)
+3800
+3800
+3800
 
-1) 3) 5) 6)
-1) 3) 5) 6)
-1) 3) 5) 6)
+350
+700
+900
+
+30
+30
+30
+
+1) 2) 3) 4)
+1) 2) 3) 4)
+1) 2) 3) 4)
+
+Specie, peso
+
+135
 
 Osservazioni
 
-Tabella 1
+Protezione della natura e del paesaggio
 
-455.1
-
-137
-
+Osservazioni sulla tabella 1 – (Piccoli roditori non utilizzati per l’allevamento)
 1)
 2)
 3)
@@ -13217,6 +13194,8 @@ Tabella 1
 5)
 6)
 7)
+
+136
 
 Fondo non perforato con lettiera adeguata come p. es. trucioli depolverizzati.
 Foraggio grezzo come fieno o paglia.
@@ -13227,84 +13206,88 @@ Possibilità di arrampicarsi, p.es. coperchio con griglia, supporto verticale.
 Lettiera adeguata per scavare una cavità o un tunnel non trasparente di almeno 20 cm di lunghezza che termina con una cavità in cui gli animali possono
 dormire.
 
-Osservazioni sulla tabella 1 – (Piccoli roditori non utilizzati per l’allevamento)
-
-Protezione degli animali. O
+455.1
 
 455.1
 
-3800
+Protezione degli animali. O
 
-Porcellino d’India (Cavia porcellus)
+Roditori utilizzati per l’allevamento: topi, ratti, criceti, gerbilli, porcellini d’India
 
-138
+Tabella 2
 
-1500
-
-800
-
-800
-1500
-
-500
-
+I valori valgono per parchi o locali ventilati. Negli altri casi valgono i valori di cui all’allegato 2.
 Superficie minima per ogni
 unità di detenzione
 cm2
 
-Gerbillo della Mongolia (Meriones sp.)
+Altezza
 
-Criceto (Mesocricetus sp.; Cricetulus griseus)
+Topo (Mus musculus)
+
+500
+
+12
+
+1) 3) 5) 6) 8) 9)
 
 Ratto (Rattus norvegicus)
 300–400 g
 > 400 g
 
-Topo (Mus musculus)
-
-Specie, peso
-
-30
-
-20
-
-18
+800
+1500
 
 18
 20
 
-12
+1) 3) 5) 6) 10)
+1) 3) 5) 6) 10)
 
-cm
+Criceto (Mesocricetus sp.; Cricetulus griseus)
 
-Altezza
+800
 
-I valori valgono per parchi o locali ventilati. Negli altri casi valgono i valori di cui all’allegato 2.
-
-Roditori utilizzati per l’allevamento: topi, ratti, criceti, gerbilli, porcellini d’India
-
-Protezione della natura e del paesaggio
-
-1) 2) 3) 4) 8) 12)
-
-1) 3) 5) 7) 8)
+18
 
 1) 3) 5) 6) 11)
 
-1) 3) 5) 6) 10)
-1) 3) 5) 6) 10)
+Gerbillo della Mongolia (Meriones sp.)
 
-1) 3) 5) 6) 8) 9)
+1500
+
+20
+
+1) 3) 5) 7) 8)
+
+Porcellino d’India (Cavia porcellus)
+
+3800
+
+30
+
+1) 2) 3) 4) 8) 12)
+
+Specie, peso
+
+137
 
 Osservazioni
 
-Tabella 2
+cm
+
+Protezione della natura e del paesaggio
 
 455.1
 
-455.1
-
-139
+Osservazioni sulla tabella 2 – (Roditori utilizzati per l’allevamento)
+1)
+2)
+3)
+4)
+5)
+6)
+7)
 
 Fondo non perforato con lettiera adeguata come p. es. trucioli depolverizzati.
 Foraggio grezzo come fieno o paglia.
@@ -13321,39 +13304,52 @@ dormire.
 12) Per ogni altro animale adulto di un peso inferiore a 700 g, 1000 cm2 e per ogni ulteriore adulto di oltre 700 g, 1500 cm2. Se sono detenuti più di 20 animali,
 la superficie per ogni madre può essere ridotta a 900 cm2.
 
-1)
-2)
-3)
-4)
-5)
-6)
-7)
+138
 
-Osservazioni sulla tabella 2 – (Roditori utilizzati per l’allevamento)
+455.1
 
 Protezione degli animali. O
 
-5
-5
-5
-5
-5
+Primati (non utilizzati per l’allevamento)
+Specie
+
+Uistitì
+Callimiconidae, tamarindo di goeldi
+Scimmia notturna
+Saimiri
+Scimmie ragno, cercopitechi, macachi
+
+Tabella 3
+Gruppi fino a n animali
+
+Per ogni animale in più
 
 Numero
 (n)
 
-140
+Superficie
+m2
 
-6)
-7)
-8)
+Volume
+m3
 
-3)
-4)
-5)
+Superficie
+m2
 
-1)
-2)
+Volume
+m3
+
+5
+5
+5
+5
+5
+
+1,5
+3
+6
+6
+15
 
 3
 6
@@ -13361,17 +13357,11 @@ Numero
 15
 45
 
-Volume
-m3
-
 0,3
 0,5
 1
 1,5
 3
-
-Superficie
-m2
 
 0,6
 1
@@ -13379,10 +13369,7 @@ m2
 3,75
 9
 
-Volume
-m3
-
-Per ogni animale in più
+Osservazioni
 
 1) 2) 3) 4) 5)
 1) 2) 3) 4) 5)
@@ -13390,11 +13377,17 @@ Per ogni animale in più
 1) 2) 3) 5)
 1) 3) 5) 6) 7) 8)
 
-Osservazioni
+Osservazioni sulla tabella 3 – (Primati, non utilizzati per l’allevamento)
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
 
-Tabella 3
-
-455.1
+139
 
 Possibilità di arrampicarsi su rami o rocce, a seconda della specie. Lo spessore dei rami dovrebbe corrispondere agli organi prensili dell’animale.
 Box per dormire. Essi devono essere sistemati all’altezza del suolo oppure in un luogo rialzato, a seconda della specie. Per le specie di tanto in tanto
@@ -13408,59 +13401,45 @@ Nei parchi di 45 m3 possono essere tenuti 5 animali adulti o 10 animali giovani 
 Piccoli gruppi (max. 3 animali) o, in casi motivati, animali incompatibili possono essere tenuti per al massimo un anno in parchi più piccoli con una superficie
 di almeno 15 m3 purché ogni giorno, durante il periodo di attività, abbiamo accesso per almeno cinque ore a un parco di almeno 45 m3.
 
-1,5
-3
-6
-6
-15
-
-Superficie
-m2
-
-Gruppi fino a n animali
-
-Osservazioni sulla tabella 3 – (Primati, non utilizzati per l’allevamento)
-
-Uistitì
-Callimiconidae, tamarindo di goeldi
-Scimmia notturna
-Saimiri
-Scimmie ragno, cercopitechi, macachi
-
-Specie
-
-Primati (non utilizzati per l’allevamento)
-
 Protezione della natura e del paesaggio
 
-141
+455.1
+
+Pipidi (Xenopus laevis)
+
+Tabella 4
+
+La temperatura dell’acqua deve essere compresa tra 18 °C e 22 °C.
+Lunghezza del corpo
 
 Xenopus
+
+140
 
 < 6 cm
 6– 9 cm
 9–12 cm
 > 12 cm
 
-Lunghezza del corpo
+Superficie minima del bacino
+per un animale
+cm2
+
+Superficie minima per
+ogni animale in più
+cm2
+
+Altezza
 
 160
 300
 600
 920
 
-Superficie minima del bacino
-per un animale
-cm2
-
 40
 75
 150
 230
-
-Superficie minima per
-ogni animale in più
-cm2
 
 6
 8
@@ -13469,54 +13448,47 @@ cm2
 
 cm
 
-Altezza
-
-Tabella 4
-
-Pipidi (Xenopus laevis)
-
-La temperatura dell’acqua deve essere compresa tra 18 °C e 22 °C.
-
-455.1
-
 Protezione degli animali. O
 
-Allegato 447
-(art. 165 cpv. 1 lett. f)
-
 455.1
 
-142
+Allegato 453
+(art. 165 cpv. 1 lett. f)
 
-47
+Spazio minimo per il trasporto di animali da reddito
+Osservazioni preliminari
+Le misure indicano lo spazio minimo medio per animale, non sono ammesse misure inferiori.
+A seconda della durata del trasporto, delle condizioni degli animali e delle condizioni climatiche può essere necessario aumentare i valori minimi.
+
+53
+
+141
 
 Aggiornato dal n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008 (RU 2008 2979).
 
-A seconda della durata del trasporto, delle condizioni degli animali e delle condizioni climatiche può essere necessario aumentare i valori minimi.
-
-Le misure indicano lo spazio minimo medio per animale, non sono ammesse misure inferiori.
-
-Osservazioni preliminari
-
-Spazio minimo per il trasporto di animali da reddito
-
 Protezione della natura e del paesaggio
 
-1,40
-1,60
-1,80
+455.1
 
-450–550 kg
-550–700 kg
-Oltre 700 kg
+Spazio minimo per il trasporto di bovini e suini
+Spazio minimo per il trasporto di bovini
 
-143
+Tabella 1
+Spazio minimo per il trasporto di suini
 
-0,30
-0,40
-0,80
-1,00
-1,20
+Peso
+kg
+
+Superficie per animale Altezza minima del compartimento
+cm
+m2
+
+Peso
+kg
+
+Superficie per animale Altezza minima del compartimento
+m2
+cm
 
 40–80 kg
 80–150 kg
@@ -13524,9 +13496,11 @@ Oltre 700 kg
 250–350 kg
 350–450 kg
 
-Altezza al garrese + 35 cm
-Altezza al garrese + 35 cm
-Altezza al garrese + 35 cm
+0,30
+0,40
+0,80
+1,00
+1,20
 
 Altezza al garrese + 20 cm
 Altezza al garrese + 25 cm
@@ -13534,39 +13508,11 @@ Altezza al garrese + 25 cm
 Altezza al garrese + 35 cm
 Altezza al garrese + 35 cm
 
-Superficie per animale Altezza minima del compartimento
-cm
-m2
-
-Peso
-kg
-
-Spazio minimo per il trasporto di bovini
-
-Spazio minimo per il trasporto di bovini e suini
-
-Protezione degli animali. O
-
-90–110 kg
-110–125 kg
-125–150 kg
-150–200 kg
-Oltre 200 kg
-
 Fino a 15 kg
 15–25 kg
 25–50 kg
 50–75 kg
 75–90 kg
-
-Peso
-kg
-
-0,43
-0,51
-0,56
-0,69
-0,82
 
 0,09
 0,12
@@ -13574,32 +13520,104 @@ kg
 0,30
 0,35
 
-100 cm
-100 cm
-110 cm
-110 cm
-110 cm
-
 75 cm
 75 cm
 75 cm
 90 cm
 100 cm
 
+450–550 kg
+550–700 kg
+Oltre 700 kg
+
+1,40
+1,60
+1,80
+
+Altezza al garrese + 35 cm
+Altezza al garrese + 35 cm
+Altezza al garrese + 35 cm
+
+90–110 kg
+110–125 kg
+125–150 kg
+150–200 kg
+Oltre 200 kg
+
+0,43
+0,51
+0,56
+0,69
+0,82
+
+100 cm
+100 cm
+110 cm
+110 cm
+110 cm
+
+142
+
+455.1
+
+Protezione degli animali. O
+
+Spazio minimo per il trasporto di ovini, caprini e cavalli
+Spazio minimo per il trasporto di ovini tosati
+
+Tabella 2
+Spazio minimo per il trasporto di caprini
+
+Peso
+kg
+
+Superficie per animale
+m2
+
+Altezza minima del compartimento
+cm
+
+Peso
+kg
+
 Superficie per animale Altezza minima del compartimento
 m2
 cm
 
-Spazio minimo per il trasporto di suini
-
-Tabella 1
-
-455.1
+30–45 kg
+45–60 kg
+Oltre 60 kg
 
 0,25
 0,33
 0,40
 
+Altezza al garrese + 25 cm
+Altezza al garrese + 30 cm
+Altezza al garrese + 30 cm
+
+Meno di 35 kg
+35–55 kg
+Oltre 55 kg
+
+0,25
+0,33
+0,50
+
+Spazio minimo per il trasporto di ovini non tosati
+
+Spazio minimo per il trasporto di cavalli
+
+Peso
+kg
+
+Superficie per animale
+m2
+
+Altezza minima del compartimento
+cm
+
+Meno di 30 kg
 30–45 kg
 45–60 kg
 Oltre 60 kg
@@ -13609,68 +13627,37 @@ Oltre 60 kg
 0,40
 0,50
 
-Meno di 30 kg
-30–45 kg
-45–60 kg
-Oltre 60 kg
-
 Altezza al garrese + 20 cm
 Altezza al garrese + 25 cm
 Altezza al garrese + 30 cm
 Altezza al garrese + 30 cm
 
-Altezza minima del compartimento
-cm
-
-Altezza al garrese + 25 cm
-Altezza al garrese + 30 cm
-Altezza al garrese + 30 cm
-
-Altezza minima del compartimento
-cm
-
-144
+Spazio minimo per il trasporto di pecore in gestazione avanzata e montoni d’allevamento
 
 Pecore
 Montoni
 
-0,50
-0,50
+143
+
+Altezza al garrese + 50 cm
+Altezza al garrese + 50 cm
+Altezza al garrese + 50 cm
 
 Superficie per animale
 m2
-
-Altezza al garrese + 30 cm
-Altezza al garrese + 30 cm
 
 Altezza minima del compartimento
 cm
 
-Spazio minimo per il trasporto di pecore in gestazione avanzata e montoni d’allevamento
-
-Superficie per animale
-m2
-
-Peso
-kg
-
-Spazio minimo per il trasporto di ovini non tosati
-
-Superficie per animale
-m2
-
-Peso
-kg
-
-Spazio minimo per il trasporto di ovini tosati
-
-Spazio minimo per il trasporto di ovini, caprini e cavalli
-
-Protezione della natura e del paesaggio
-
-0,25
-0,33
 0,50
+0,50
+
+Altezza al garrese + 30 cm
+Altezza al garrese + 30 cm
+
+Superficie per animale Altezza minima del compartimento
+m2
+cm
 
 Puledri
 Cavalli leggeri
@@ -13687,41 +13674,19 @@ Altezza al garrese + 40 cm
 Altezza al garrese + 40 cm
 Altezza al garrese + 40 cm
 
-Superficie per animale Altezza minima del compartimento
-m2
-cm
-
-Altezza al garrese + 50 cm
-Altezza al garrese + 50 cm
-Altezza al garrese + 50 cm
-
-Superficie per animale Altezza minima del compartimento
-m2
-cm
-
-Spazio minimo per il trasporto di cavalli
-
-Meno di 35 kg
-35–55 kg
-Oltre 55 kg
-
-Peso
-kg
-
-Spazio minimo per il trasporto di caprini
-
-Tabella 2
+Protezione della natura e del paesaggio
 
 455.1
 
-145
+Spazio minimo per il trasporto di volatili
+Spazio minimo per il trasporto di polli, galline, oche, anatre e tacchini adulti
+Peso
+kg
 
-180
-160
-115
-105
-105
-90
+Superficie per kg di Altezza del compartimento
+cm
+peso vivo
+cm2/kg
 
 Fino a 1,6 kg
 Fino a 3,0 kg
@@ -13730,6 +13695,15 @@ Fino a 10,0 kg
 Fino a 15,0 kg
 Oltre 15,0 kg
 
+180
+160
+115
+105
+105
+90
+
+144
+
 24
 24
 25
@@ -13737,88 +13711,61 @@ Oltre 15,0 kg
 35
 40
 
-Superficie per kg di Altezza del compartimento
-cm
-peso vivo
-cm2/kg
-
-Peso
-kg
-
-Spazio minimo per il trasporto di polli, galline, oche, anatre e tacchini adulti
-
-Spazio minimo per il trasporto di volatili
-
-Protezione degli animali. O
+Tabella 3
+Spazio minimo per il trasporto di pulcini di un giorno
 
 Pulcini e anatre di un giorno
 Oche e tacchini di un giorno
 
-21
-35
-
 Superficie per animale
 cm2
-
-Spazio minimo per il trasporto di pulcini di un giorno
-
-10
-10
 
 Altezza del compartimento
 cm
 
-Tabella 3
+21
+35
+
+10
+10
+
+Protezione degli animali. O
 
 455.1
 
-Allegato 548
+Allegato 554
 (art. 225)
 
-455.1
-
-146
-
-48
-
-Aggiornato dal n. I dell’O del 25 giu. 2008 (RU 2008 2979) e dal n. II dell’O del 14 gen. 2009, in vigore dal 1° mar. 2009 (RU 2009 565).
-
+Disposizioni transitorie
+Osservazioni preliminari
 Nella colonna C sono indicati i periodi transitori relativi agli articoli elencati qui di seguito. Tali periodi transitori valgono soltanto per il campo
 d’applicazione menzionato nella colonna D. Durante il periodo transitorio devono essere osservate le condizioni di cui alla colonna E.
 
-Osservazioni preliminari
+54
 
-Disposizioni transitorie
+145
+
+Aggiornato dal n. I dell’O del 25 giu. 2008 (RU 2008 2979) e dal n. II dell’O del 14 gen. 2009, in vigore dal 1° mar. 2009 (RU 2009 565).
 
 Protezione della natura e del paesaggio
 
-Art. 31 cpv. 4
+455.1
 
-Art. 31 cpv. 5
+Disposizioni transitorie
+A
 
-Art. 32 in combinato Castrazione di lattonzoli senza anestesia
-disposto con
-l’art. 224
+B
 
-Art. 35 cpv. 3
+C
 
-4
+D
 
-5
+E
 
-6
+Articolo
 
-7
-
-147
-
-Art. 31 cpv. 1
-
-3
-
-5 anni
-
-5 anni
+Contenuto della disposizione per la quale è previsto
+un periodo transitorio
 
 Periodo
 transitorio a
@@ -13827,154 +13774,101 @@ dalla data
 dell’entrata
 in vigore
 
-C
+Campo d’applicazione
+della disposizione transitoria
 
-Fino al
-31.12.2009
+Condizioni durante il periodo transitorio
+
+1
+
+Art. 26 cpv. 1
+
+Divieto di utilizzare metodi di riproduzione
+per rimediare a una carenza nella naturale
+capacità di riproduzione
 
 5 anni
 
+2
+
+Art. 27
+
+Utilizzo di metodi di riproduzione
+artificiale da parte di specialisti
+
 5 anni
 
-Divieto di installare nuove poste con gioghi 5 anni
-elettrici
+3
 
-Attestato di competenza per la detenzione
-professionale di oltre 11 cavalli
+Art. 31 cpv. 1
+
+Formazione in agricoltura per chi accudisce 5 anni
+oltre 10 unità di bestiame grosso da reddito
+
+4
+
+Art. 31 cpv. 4
 
 Attestato di competenza per chi detiene o
 accudisce meno di 10 unità di bestiame
 grosso, bovini, suini, ovini, caprini, cavalli,
 lama, alpaca, conigli o volatili
 
-Formazione in agricoltura per chi accudisce 5 anni
-oltre 10 unità di bestiame grosso da reddito
-
-Utilizzo di metodi di riproduzione
-artificiale da parte di specialisti
-
-Art. 27
-
-2
-
-Divieto di utilizzare metodi di riproduzione
-per rimediare a una carenza nella naturale
-capacità di riproduzione
-
-Contenuto della disposizione per la quale è previsto
-un periodo transitorio
-
-Articolo
-
-Art. 26 cpv. 1
-
-B
-
-A
-
-1
-
-Cifra
-
-Disposizioni transitorie
-
-Protezione degli animali. O
-
-Detenzioni di cavalli esistenti
-il 1° settembre 2008
+5 anni
 
 Detenzioni di animali esistenti
 il 1° settembre 2008
 
-Campo d’applicazione
-della disposizione transitoria
+5
 
-D
+Art. 31 cpv. 5
 
-Condizioni durante il periodo transitorio
+Attestato di competenza per la detenzione
+professionale di oltre 11 cavalli
 
-E
+5 anni
 
-455.1
+Detenzioni di cavalli esistenti
+il 1° settembre 2008
 
-Art. 37 cpv. 4
+6
 
-Art. 39 cpv. 2 in
-combinato disposto
-con l’allegato 1,
-tabella 2
+Art. 32 in combinato Castrazione di lattonzoli senza anestesia
+disposto con
+l’art. 224
 
-Art. 39 cpv. 3
+7
 
-Art. 40 cpv. 1
-
-Art. 40 cpv. 3
-
-10
-
-11
-
-12
-
-13
-
-14
-
-148
-
-Art. 37 cpv. 1
-
-9
-
-Separazione dei vitelli in caso di stabulazione fissa delle madri o delle nutrici
-
-Uscita durante il periodo di foraggiamento
-invernale
-
-Divieto di tenere i bovini da ingrasso di
-oltre quattro mesi in box ad area unica con
-lettiera profonda
-
-Settore di riposo per gli altri bovini
-
-Alimentazione ricca di fibre grezze per i
-vitelli da ingrasso
-
-Accesso all’acqua per i vitelli
-
-Utilizzo di trasformatori autorizzati
-
-Contenuto della disposizione per la quale è previsto
-un periodo transitorio
-
-Articolo
-
-Art. 35 cpv. 4
-lett. c
-
-B
-
-A
-
-8
+Art. 35 cpv. 3
 
 Cifra
 
-Protezione della natura e del paesaggio
+146
 
-5 anni
+Fino al
+31.12.2009
 
-5 anni
+Divieto di installare nuove poste con gioghi 5 anni
+elettrici
 
-5 anni
+455.1
 
-5 anni
+Protezione degli animali. O
 
-5 anni
+A
 
-5 anni
+B
 
-5 anni
+C
+
+D
+
+E
+
+Articolo
+
+Contenuto della disposizione per la quale è previsto
+un periodo transitorio
 
 Periodo
 transitorio a
@@ -13983,34 +13877,100 @@ dalla data
 dell’entrata
 in vigore
 
-C
+Campo d’applicazione
+della disposizione transitoria
+
+Condizioni durante il periodo transitorio
+
+8
+
+Art. 35 cpv. 4
+lett. c
+
+Utilizzo di trasformatori autorizzati
+
+5 anni
 
 Detenzioni di animali esistenti
 il 1° settembre 2008
+
+9
+
+Art. 37 cpv. 1
+
+Accesso all’acqua per i vitelli
+
+5 anni
+
+Detenzioni di animali esistenti
+il 1° settembre 2008
+
+10
+
+Art. 37 cpv. 4
+
+Alimentazione ricca di fibre grezze per i
+vitelli da ingrasso
+
+5 anni
+
+Detenzioni di animali esistenti
+il 1° settembre 2008
+
+11
+
+Art. 39 cpv. 2 in
+combinato disposto
+con l’allegato 1,
+tabella 2
+
+Settore di riposo per gli altri bovini
+
+5 anni
+
+Detenzioni di animali esistenti
+il 1° settembre 2008
+
+12
+
+Art. 39 cpv. 3
+
+Divieto di tenere i bovini da ingrasso di
+oltre quattro mesi in box ad area unica con
+lettiera profonda
+
+5 anni
+
+Detenzioni di animali esistenti
+il 1° settembre 2008
+
+13
+
+Art. 40 cpv. 1
+
+Uscita durante il periodo di foraggiamento
+invernale
+
+5 anni
 
 Detenzioni di animali esistenti
 il 1° settembre 2008 che
 beneficiano di una deroga
 
-Detenzioni di animali esistenti
-il 1° settembre 2008
+14
+
+Art. 40 cpv. 3
+
+Separazione dei vitelli in caso di stabulazione fissa delle madri o delle nutrici
+
+5 anni
 
 Detenzioni di animali esistenti
 il 1° settembre 2008
 
-Detenzioni di animali esistenti
-il 1° settembre 2008
+Cifra
 
-Detenzioni di animali esistenti
-il 1° settembre 2008
-
-Detenzioni di animali esistenti
-il 1° settembre 2008
-
-Campo d’applicazione
-della disposizione transitoria
-
-D
+147
 
 La superficie al suolo deve essere di:
 1,80 m2 per ogni animale fino a 200 kg;
@@ -14018,37 +13978,24 @@ La superficie al suolo deve essere di:
 2,3 m2 per ogni animale fino a 400 kg;
 2,5 m2 per ogni animale di oltre 400 kg.
 
-Condizioni durante il periodo transitorio
-
-E
+Protezione della natura e del paesaggio
 
 455.1
 
-Art. 44
+A
 
-Art. 45 cpv. 1
+B
 
-Art. 47 cpv. 1 in
-combinato disposto
-con l’allegato 1
-tabella 3 cifre 31
-e 32
+C
 
-Art. 49 cpv. 2
+D
 
-17
+E
 
-18
+Articolo
 
-19
-
-20
-
-149
-
-Art. 41 cpv. 3
-
-16
+Contenuto della disposizione per la quale è previsto
+un periodo transitorio
 
 Periodo
 transitorio a
@@ -14057,31 +14004,89 @@ dalla data
 dell’entrata
 in vigore
 
-C
+Campo d’applicazione
+della disposizione transitoria
 
-Evitare tra i suini il reciproco allontanamento dal trogolo durante il pasto
+Condizioni durante il periodo transitorio
 
-Superficie globale e superficie di riposo
-per i suini
+15
 
-Accesso all’acqua per i suini
+Art. 41 cpv. 2
+secondo periodo
 
-Esigenze comportamentali dei suini
+Bordo rialzato nei box di riposo per i bovini 5 anni
+
+Detenzioni di animali esistenti
+il 1° settembre 2008
+
+16
+
+Art. 41 cpv. 3
 
 Ricovero degli animali partorienti in una
 zona speciale nelle stalle a stabulazione
 libera
 
+5 anni
+
 Detenzioni di animali esistenti
 il 1° settembre 2008
 
+17
+
+Art. 44
+
+Esigenze comportamentali dei suini
+
+5 anni
+
+Detenzioni di animali esistenti
+il 1° settembre 2008
+
+18
+
+Art. 45 cpv. 1
+
+Accesso all’acqua per i suini
+
+5 anni
+
+Detenzioni di animali esistenti
+il 1° settembre 2008
+
+19
+
+Art. 47 cpv. 1 in
+combinato disposto
+con l’allegato 1
+tabella 3 cifre 31
+e 32
+
+Superficie globale e superficie di riposo
+per i suini
+
+10 anni
+
+Detenzioni
+di animali
+esistenti il
+1° settembre
+2008
+
+20
+
+Art. 49 cpv. 2
+
+Evitare tra i suini il reciproco allontanamento dal trogolo durante il pasto
+
 15 anni
 
-Condizioni durante il periodo transitorio
+Detenzioni di animali esistenti
+il 1° settembre 2008
 
-E
+Cifra
 
-455.1
+148
 
 Per i box con i pavimenti parzialmente o completamente perforati e per i box con area di defecazione
 esterna, la superficie globale per ogni animale deve
@@ -14094,122 +14099,24 @@ Nei box di allevamento dei suinetti solo due terzi
 della superficie possono avere i pavimenti perforati
 (con fenditure o fori).
 
-Detenzioni
-di animali
-esistenti il
-1° settembre
-2008
-
-Detenzioni di animali esistenti
-il 1° settembre 2008
-
-Detenzioni di animali esistenti
-il 1° settembre 2008
-
-Detenzioni di animali esistenti
-il 1° settembre 2008
-
-Detenzioni di animali esistenti
-il 1° settembre 2008
-
-Campo d’applicazione
-della disposizione transitoria
-
-D
-
-10 anni
-
-5 anni
-
-5 anni
-
-5 anni
-
-Bordo rialzato nei box di riposo per i bovini 5 anni
-
-Contenuto della disposizione per la quale è previsto
-un periodo transitorio
-
-Articolo
-
-Art. 41 cpv. 2
-secondo periodo
-
-B
-
-A
-
-15
-
-Cifra
+455.1
 
 Protezione degli animali. O
 
-Art. 55 cpv. 3
-
-Art. 59 cpv. 1
-
-Art. 59 cpv. 3
-
-Art. 61 cpv. 2 in
-combinato disposto
-con l’allegato 1
-tabella 7
-
-23
-
-24
-
-25
-
-26
-
-150
-
-Art. 55 cpv. 1
-
-22
-
-Aree d’uscita per i cavalli
-
-Contatto sociale per i cavalli
-
-Divieto di stabulazione fissa per i cavalli
-
-Settore di riposo con lettiera per i caprini
-
-Uscita per i caprini tenuti legati
-
-Divieto di stabulazione fissa per gli ovini
-
-Contenuto della disposizione per la quale è previsto
-un periodo transitorio
-
-Articolo
-
-Art. 52 cpv. 1
+A
 
 B
 
-A
+C
 
-21
+D
 
-Cifra
+E
 
-Protezione della natura e del paesaggio
+Articolo
 
-5 anni
-
-5 anni
-
-5 anni
-
-2 anni
-
-2 anni
-
-10 anni
+Contenuto della disposizione per la quale è previsto
+un periodo transitorio
 
 Periodo
 transitorio a
@@ -14217,11 +14124,85 @@ partire dalla
 data dell’entrata in
 vigore
 
-C
+Campo d’applicazione
+della disposizione transitoria
 
 Condizioni durante il periodo transitorio
 
-E
+21
+
+Art. 52 cpv. 1
+
+Divieto di stabulazione fissa per gli ovini
+
+10 anni
+
+Detenzioni di
+animali esistenti
+il 1° settembre
+2008
+
+22
+
+Art. 55 cpv. 1
+
+Uscita per i caprini tenuti legati
+
+2 anni
+
+Detenzioni di animali esistenti
+il 1° settembre 2008
+
+23
+
+Art. 55 cpv. 3
+
+Settore di riposo con lettiera per i caprini
+
+2 anni
+
+Detenzioni di animali esistenti
+il 1° settembre 2008
+
+24
+
+Art. 59 cpv. 1
+
+Divieto di stabulazione fissa per i cavalli
+
+5 anni
+
+Detenzioni di animali esistenti
+il 1° settembre 2008
+
+25
+
+Art. 59 cpv. 3
+
+Contatto sociale per i cavalli
+
+5 anni
+
+Detenzioni di animali esistenti
+il 1° settembre 2008
+
+26
+
+Art. 61 cpv. 2 in
+combinato disposto
+con l’allegato 1
+tabella 7
+
+Aree d’uscita per i cavalli
+
+5 anni
+
+Detenzioni di animali esistenti
+il 1° settembre 2008
+
+Cifra
+
+149
 
 1. Gli ovini tenuti legati devono potersi muovere
 regolarmente all’aperto, almeno per 60 giorni nel
@@ -14232,97 +14213,104 @@ per oltre due settimane.
 3. L’uscita in inverno deve essere concessa entro il
 1° settembre 2010
 
-Detenzioni di animali esistenti
-il 1° settembre 2008
+Protezione della natura e del paesaggio
 
-Detenzioni di animali esistenti
-il 1° settembre 2008
+455.1
 
-Detenzioni di animali esistenti
-il 1° settembre 2008
+A
 
-Detenzioni di animali esistenti
-il 1° settembre 2008
+B
 
-Detenzioni di animali esistenti
-il 1° settembre 2008
+C
 
-Detenzioni di
-animali esistenti
-il 1° settembre
-2008
+D
+
+E
+
+Articolo
+
+Contenuto della disposizione per la quale è previsto
+un periodo transitorio
+
+Periodo
+transitorio a
+partire dalla
+data dell’entrata in
+vigore
 
 Campo d’applicazione
 della disposizione transitoria
 
-D
+Condizioni durante il periodo transitorio
 
-455.1
+27
 
-Art. 61 cpv. 5
+Art. 61 cpv. 4
 
-Art. 63
+Uscita per le giumente d’allevamento con
+puledri, per i cavalli giovani e altri cavalli
+non utilizzati
 
-Art. 66 cpv. 2
+5 anni
 
-Art. 66 cpv. 3 lett. c
+Detenzioni di animali esistenti
+il 1° settembre 2008
 
 28
 
+Art. 61 cpv. 5
+
+Uscita per i cavalli utilizzati
+
+5 anni
+
+Detenzioni
+di animali
+esistenti il
+1° settembre
+2008
+
 29
+
+Art. 63
+
+Divieto dell’uso di filo spinato
+
+2 anni
+
+Detenzioni di animali esistenti
+il 1° settembre 2008
 
 30
 
+Art. 66 cpv. 2
+
+Lettiera sul pavimento del pollaio su
+almeno il 20 per cento della superficie
+calpestabile dai volatili domestici
+
+2 anni
+
+Detenzioni di animali esistenti
+il 1° settembre 2008
+
 31
 
-151
-
-Art. 61 cpv. 4
+Art. 66 cpv. 3 lett. c
 
 Posatoi sopraelevati per gli animali
 d’allevamento, le ovaiole e il pollame
 domestico riproduttore, per le faraone e i
 piccioni domestici
 
-Lettiera sul pavimento del pollaio su
-almeno il 20 per cento della superficie
-calpestabile dai volatili domestici
+2 anni
 
-Divieto dell’uso di filo spinato
-
-Uscita per i cavalli utilizzati
-
-Uscita per le giumente d’allevamento con
-puledri, per i cavalli giovani e altri cavalli
-non utilizzati
-
-B
-
-Contenuto della disposizione per la quale è previsto
-un periodo transitorio
-
-A
-
-Articolo
-
-27
+Detenzioni di animali esistenti
+il 1° settembre 2008
 
 Cifra
 
-Protezione degli animali. O
-
-Condizioni durante il periodo transitorio
-
-E
-
-Detenzioni di animali esistenti
-il 1° settembre 2008
-Detenzioni di animali esistenti
-il 1° settembre 2008
-
-2 anni
-
-2 anni
+150
 
 Su richiesta del detentore di animali, l’autorità cantonale può prorogare il periodo transitorio per le
 aziende professionali esistenti il 1° luglio 2001 non
@@ -14334,28 +14322,24 @@ per mancanza di spazio;
 4. sono adempiuti gli altri requisiti previsti dalla
 presente ordinanza.
 
-Detenzioni di animali esistenti
-il 1° settembre 2008
+455.1
 
-Detenzioni
-di animali
-esistenti il
-1° settembre
-2008
+Protezione degli animali. O
 
-Detenzioni di animali esistenti
-il 1° settembre 2008
+A
 
-Campo d’applicazione
-della disposizione transitoria
+B
+
+C
 
 D
 
-2 anni
+E
 
-5 anni
+Articolo
 
-5 anni
+Contenuto della disposizione per la quale è previsto
+un periodo transitorio
 
 Periodo
 transitorio a
@@ -14363,259 +14347,229 @@ partire dalla
 data dell’entrata in
 vigore
 
-C
+Campo d’applicazione
+della disposizione transitoria
 
-455.1
+Condizioni durante il periodo transitorio
 
-Art. 68 cpv. 1
-
-Art. 68 cpv. 2
-
-Art. 72 cpv. 5
-
-Art. 85 cpv. 2
-
-Art. 85 cpv. 3
-
-Art. 97
-
-Art. 117
-
-33
-
-34
-
-35
-
-36
-
-37
-
-38
-
-39
-
-152
+32
 
 Art. 66 cpv. 3 lett. d
 ed e
-
-Requisiti per i locali e i parchi in cui sono
-tenuti animali da laboratorio
-
-Formazione per le persone che si occupano
-di pesci e decapodi
-
-Formazione in piccole aziende private
-detentrici di animali selvatici
-
-Formazione specifica per una specie
-animale in piccole aziende detentrici
-di animali selvatici
-
-Schermi nei box e nei canili per i cani
-
-Formazione dopo l’acquisto di un cane
-
-Formazione prima dell’acquisto di un cane
 
 Possibilità di nuotare per anatre e oche,
 possibilità di bagnarsi per i piccioni
 domestici
 
-B
+2 anni
 
-Contenuto della disposizione per la quale è previsto
-un periodo transitorio
+Detenzioni di animali esistenti
+il 1° settembre 2008
 
-A
+33
 
-Articolo
+Art. 68 cpv. 1
 
-32
+Formazione prima dell’acquisto di un cane
+
+2 anni
+
+34
+
+Art. 68 cpv. 2
+
+Formazione dopo l’acquisto di un cane
+
+2 anni
+
+35
+
+Art. 72 cpv. 5
+
+Schermi nei box e nei canili per i cani
+
+5 anni
+
+36
+
+Art. 85 cpv. 2
+
+Formazione specifica per una specie
+animale in piccole aziende detentrici
+di animali selvatici
+
+5 anni
+
+37
+
+Art. 85 cpv. 3
+
+Formazione in piccole aziende private
+detentrici di animali selvatici
+
+5 anni
+
+38
+
+Art. 97
+
+Formazione per le persone che si occupano
+di pesci e decapodi
+
+5 anni
+
+39
+
+Art. 117
+
+Requisiti per i locali e i parchi in cui sono
+tenuti animali da laboratorio
+
+2 anni
 
 Cifra
 
+151
+
+Detenzioni di animali esistenti
+il 1° settembre 2008
+
+Detenzioni di animali esistenti
+il 1° settembre 2008
+
 Protezione della natura e del paesaggio
 
-2 anni
+455.1
 
-5 anni
+A
 
-5 anni
+B
 
-5 anni
+C
 
-5 anni
+D
 
-2 anni
+E
 
-2 anni
+Articolo
 
-2 anni
+Contenuto della disposizione per la quale è previsto
+un periodo transitorio
 
 Periodo
 transitorio a
 partire dalla
 data dell’entrata in
 vigore
-
-C
-
-Detenzioni di animali esistenti
-il 1° settembre 2008
-
-Detenzioni di animali esistenti
-il 1° settembre 2008
-
-Detenzioni di animali esistenti
-il 1° settembre 2008
 
 Campo d’applicazione
 della disposizione transitoria
 
-D
-
 Condizioni durante il periodo transitorio
 
-E
-
-455.1
-
-Art. 150
-
-Art. 159 cpv. 1
-terzo periodo
-
-Art. 165 cpv. 1
-lett. h
-
-Art. 177 cpv. 2–4
-
-Art. 203 cpv. 1
-
-Art. 203 cpv. 2
-
-41
-
-42
-
-43
-
-44
-
-45
-
-46
-
-153
+40
 
 Art. 119 cpv. 2 e 3
-
-Riconoscimento dei corsi per formatori
-
-Formazione dei formatori
-
-Formazione e aggiornamento
-del personale del macello
-
-Griglia sui veicoli di trasporto e i rimorchi
-
-Assi trasversali sulle rampe per il trasporto
-di animali
-
-Formazione e aggiornamento del personale
-impiegato nel commercio e nel trasporto di
-bestiame
 
 Detenzione di specie animali diverse nello
 stesso locale, detenzione in gruppo
 
-B
-
-Contenuto della disposizione per la quale è previsto
-un periodo transitorio
-
-A
-
-Articolo
-
-40
-
-Cifra
-
-Protezione degli animali. O
-
 2 anni
-
-2 anni
-
-5 anni
-
-2 anni
-
-2 anni
-
-5 anni
-
-2 anni
-
-Periodo
-transitorio a
-partire dalla
-data dell’entrata in
-vigore
-
-C
-
-Formazione per i detentori
-di cani
-
-Formazione per i detentori
-di cani
-
-Veicoli e rimorchi esistenti il
-1° settembre 2008
 
 Detenzioni di animali esistenti
 il 1° settembre 2008,
 eccettuate quelle di primati,
 cani e gatti
 
-Campo d’applicazione
-della disposizione transitoria
+41
 
-D
+Art. 150
 
+Formazione e aggiornamento del personale
+impiegato nel commercio e nel trasporto di
+bestiame
+
+5 anni
+
+42
+
+Art. 159 cpv. 1
+terzo periodo
+
+Assi trasversali sulle rampe per il trasporto
+di animali
+
+2 anni
+
+43
+
+Art. 165 cpv. 1
+lett. h
+
+Griglia sui veicoli di trasporto e i rimorchi
+
+2 anni
+
+44
+
+Art. 177 cpv. 2–4
+
+Formazione e aggiornamento
+del personale del macello
+
+5 anni
+
+45
+
+Art. 203 cpv. 1
+
+Formazione dei formatori
+
+2 anni
+
+Formazione per i detentori
+di cani
+
+46
+
+Art. 203 cpv. 2
+
+Riconoscimento dei corsi per formatori
+
+2 anni
+
+Formazione per i detentori
+di cani
+
+Cifra
+
+152
+
+Veicoli e rimorchi esistenti il
+1° settembre 2008
 Durante il periodo transitorio nelle
 aziende di grandi dimensioni deve
 essere formato ogni anno almeno
 il 20 per cento del personale.
 
-Condizioni durante il periodo transitorio
+455.1
+
+Protezione degli animali. O
+
+A
+
+B
+
+C
+
+D
 
 E
 
-455.1
+Articolo
 
-Allegato 1 tabella 1
-cifre 1 e 32
-
-Allegato 1 tabella 3
-cifra 21
-
-Allegato 1 tabella 3
-cifra 31 e osservazione 7
-
-48
-
-49
-
-50
-
-154
-
-Art. 205 lett. c
+Contenuto della disposizione per la quale è previsto
+un periodo transitorio
 
 Periodo
 transitorio a
@@ -14623,11 +14577,25 @@ partire dalla
 data dell’entrata in
 vigore
 
-C
+Campo d’applicazione
+della disposizione transitoria
 
-Superficie per i verri e lunghezza del box
+Condizioni durante il periodo transitorio
 
-Dimensione delle gabbie per scrofe
+47
+
+Art. 205 lett. c
+
+Attestazione del controllo esterno di qualità 2 anni
+per i centri di formazione
+
+Formazione per i detentori
+di cani
+
+48
+
+Allegato 1 tabella 1
+cifre 1 e 32
 
 Dimensioni (lunghezza e larghezza) per
 animali giovani in stabulazione fissa e per
@@ -14635,37 +14603,44 @@ vacche in stabulazione fissa o in gruppo
 
 5 anni
 
-5 anni
+Detenzioni
+di animali
+esistenti il
+1° settembre
+2008 le cui poste
+o i cui box di
+riposo non
+raggiungono
+le dimensioni
+seguenti
+
+49
+
+Allegato 1 tabella 3
+cifra 21
+
+Dimensione delle gabbie per scrofe
 
 5 anni
-
-Attestazione del controllo esterno di qualità 2 anni
-per i centri di formazione
-
-B
-
-Contenuto della disposizione per la quale è previsto
-un periodo transitorio
-
-A
-
-Articolo
-
-47
-
-Cifra
-
-Protezione della natura e del paesaggio
-
-Condizioni durante il periodo transitorio
-
-E
 
 Detenzioni di animali esistenti
 il 1° settembre 2008
 
-Non oltre un terzo delle gabbie può
-misurare 55 cm x 170 cm.
+50
+
+Allegato 1 tabella 3
+cifra 31 e osservazione 7
+
+Superficie per i verri e lunghezza del box
+
+5 anni
+
+Detenzioni di animali esistenti
+il 1° settembre 2008
+
+Cifra
+
+153
 
 Per gli animali giovani in posta corta con un peso
 tra 301 e 400 kg:
@@ -14682,55 +14657,33 @@ larghezza di 110 cm e lunghezza di 200 cm;
 larghezza di 120 cm e lunghezza di 240 cm;
 – box contrapposti:
 larghezza di 120 cm e lunghezza di 220 cm.
+Non oltre un terzo delle gabbie può
+misurare 55 cm x 170 cm.
 
-Detenzioni di animali esistenti
-il 1° settembre 2008
-
-Detenzioni
-di animali
-esistenti il
-1° settembre
-2008 le cui poste
-o i cui box di
-riposo non
-raggiungono
-le dimensioni
-seguenti
-
-Formazione per i detentori
-di cani
-
-Campo d’applicazione
-della disposizione transitoria
-
-D
-
-455.1
-
-155
-
-51
+Protezione della natura e del paesaggio
 
 Cifra
 
-Allegato 1 tabella 4
-cifre 21 e 22
+51
 
-Larghezza delle poste di foraggiamento e
-superficie del box per gli ovini
+154
 
-B
-
-Contenuto della disposizione per la quale è previsto
-un periodo transitorio
+455.1
 
 A
 
+B
+
+C
+
+D
+
+E
+
 Articolo
 
-Protezione degli animali. O
-
-10 anni
+Contenuto della disposizione per la quale è previsto
+un periodo transitorio
 
 Periodo
 transitorio a
@@ -14739,17 +14692,24 @@ dalla data
 dell’entrata
 in vigore
 
-C
+Campo d’applicazione
+della disposizione transitoria
+
+Condizioni durante il periodo transitorio
+
+Allegato 1 tabella 4
+cifre 21 e 22
+
+Larghezza delle poste di foraggiamento e
+superficie del box per gli ovini
+
+10 anni
 
 Detenzioni
 di animali
 esistenti il
 1° settembre
 2008
-
-Condizioni durante il periodo transitorio
-
-E
 
 1. Per i box nelle stabulazioni libere esistenti il
 1° settembre 2008 la superficie calpestabile deve
@@ -14769,56 +14729,24 @@ essere di:
 La larghezza delle mangiatoie circolari può essere
 ridotta del 40 per cento.
 
-Campo d’applicazione
-della disposizione transitoria
-
-D
-
 455.1
 
-Allegato 1 tabella 5
-cifra 12 osservazione 2
-
-Allegato 1
-tabella 7
-
-53
-
-54
-
-156
-
-Allegato 1 tabella 5
-cifre 21, 32 e 33
-
-Superficie per cavalli
-
-Poste perforate
-
-Superficie dei box, superficie della posta
-e numero di poste di foraggiamento
-per i caprini
-
-B
-
-Contenuto della disposizione per la quale è previsto
-un periodo transitorio
+Protezione degli animali. O
 
 A
 
+B
+
+C
+
+D
+
+E
+
 Articolo
 
-52
-
-Cifra
-
-Protezione della natura e del paesaggio
-
-2 anni
-
-2 anni
-
-10 anni
+Contenuto della disposizione per la quale è previsto
+un periodo transitorio
 
 Periodo
 transitorio a
@@ -14827,11 +14755,51 @@ dalla data
 dell’entrata
 in vigore
 
-C
+Campo d’applicazione
+della disposizione transitoria
 
 Condizioni durante il periodo transitorio
 
-E
+52
+
+Allegato 1 tabella 5
+cifre 21, 32 e 33
+
+Superficie dei box, superficie della posta
+e numero di poste di foraggiamento
+per i caprini
+
+10 anni
+
+Detenzioni
+di animali
+esistenti il
+1° settembre
+2008
+
+53
+
+Allegato 1 tabella 5
+cifra 12 osservazione 2
+
+Poste perforate
+
+2 anni
+
+Detenzioni di animali esistenti
+il 1° settembre 2008
+
+Al massimo il 25 per cento della posta
+può essere perforato.
+
+54
+
+Allegato 1
+tabella 7
+
+Superficie per cavalli
+
+2 anni
 
 Detenzioni di animali esistenti
 il 1° settembre 2008 se la
@@ -14843,8 +14811,9 @@ elencate nella tabella
 Possibilità di coricarsi, riposarsi e
 alzarsi nel modo tipico della specie
 
-Al massimo il 25 per cento della posta
-può essere perforato.
+Cifra
+
+155
 
 1. Per i box singoli esistenti il 1° settembre 2008 la
 superficie di ogni box box deve essere di 2,5 m2 per
@@ -14859,90 +14828,24 @@ costituito da superficie di riposo.
 3. Per ogni animale deve esserci almeno una posta di
 foraggiamento.
 
-Detenzioni di animali esistenti
-il 1° settembre 2008
-
-Detenzioni
-di animali
-esistenti il
-1° settembre
-2008
-
-Campo d’applicazione
-della disposizione transitoria
-
-D
+Protezione della natura e del paesaggio
 
 455.1
 
-Allegato 1 tabella 11 Superfici per i gatti domestici
-cifre 12 e 13
-
-Allegato 2
-
-Allegato 3
-tabelle 1 e 2
-
-58
-
-59
-
-60
-
-157
-
-Allegato 1 tabella 10 Superfici per la detenzione in gruppo di
-cifre 12 e 13, 23 e
-cani domestici in box e canili
-24
-
-57
-
-Requisiti minimi per la detenzione di
-roditori in centri autorizzati di detenzione
-di animali da laboratorio
-
-Recinti per gli animali selvatici
-
-Posatoi per pulcini e galline giovani
-
-Allegato 1
-tabella 9-1 cifre 121
-e 122
-
-56
-
-Superficie per cavalli
-
-Allegato 1
-tabella 7
+A
 
 B
 
-Contenuto della disposizione per la quale è previsto
-un periodo transitorio
+C
 
-A
+D
+
+E
 
 Articolo
 
-55
-
-Cifra
-
-Protezione degli animali. O
-
-2 anni
-
-10 anni
-
-5 anni
-
-5 anni
-
-2 anni
-
-5 anni
+Contenuto della disposizione per la quale è previsto
+un periodo transitorio
 
 Periodo
 transitorio a
@@ -14951,25 +14854,19 @@ dalla data
 dell’entrata
 in vigore
 
-C
+Campo d’applicazione
+della disposizione transitoria
 
-detenzioni di roditori da
-laboratorio esistenti il 1°
-settembre 2008
+Condizioni durante il periodo transitorio
 
-Detenzioni di animali esistenti
-il 1° settembre 2008 con
-recinti ai quali si applicano i
-nuovi requisiti minimi
+55
 
-Detenzioni di animali esistenti
-il 1° settembre 2008
+Allegato 1
+tabella 7
 
-Detenzioni di animali esistenti
-il 1° settembre 2008
+Superficie per cavalli
 
-Detenzioni di animali esistenti
-il 1° settembre 2008
+5 anni
 
 Detenzioni di animali esistenti
 il 1° settembre 2008 se la
@@ -14980,51 +14877,91 @@ nella tabella, ma
 corrispondono ad almeno il 75
 per cento delle stesse
 
-Campo d’applicazione
-della disposizione transitoria
+56
 
-D
+Allegato 1
+tabella 9-1 cifre 121
+e 122
 
-Condizioni durante il periodo transitorio
+Posatoi per pulcini e galline giovani
 
-E
+2 anni
 
-455.1
+Detenzioni di animali esistenti
+il 1° settembre 2008
 
-Allegato 4
-Tabella 3
+57
 
-62
+Allegato 1 tabella 10 Superfici per la detenzione in gruppo di
+cifre 12 e 13, 23 e
+cani domestici in box e canili
+24
 
-158
+5 anni
 
-Allegato 4
-Tabelle 1 e 2
+Detenzioni di animali esistenti
+il 1° settembre 2008
 
-Spazio minimo per il trasporto di volatili
+58
 
-Altezza minima dei compartimenti per il
-trasporto di bovini, suini, ovini, caprini ed
-equini
+Allegato 1 tabella 11 Superfici per i gatti domestici
+cifre 12 e 13
 
-B
+5 anni
 
-Contenuto della disposizione per la quale è previsto
-un periodo transitorio
+Detenzioni di animali esistenti
+il 1° settembre 2008
 
-A
+59
 
-Articolo
+Allegato 2
 
-61
+Recinti per gli animali selvatici
+
+10 anni
+
+Detenzioni di animali esistenti
+il 1° settembre 2008 con
+recinti ai quali si applicano i
+nuovi requisiti minimi
+
+60
+
+Allegato 3
+tabelle 1 e 2
+
+Requisiti minimi per la detenzione di
+roditori in centri autorizzati di detenzione
+di animali da laboratorio
+
+2 anni
+
+detenzioni di roditori da
+laboratorio esistenti il 1°
+settembre 2008
 
 Cifra
 
-Protezione della natura e del paesaggio
+156
 
-5 anni
+455.1
 
-5 anni
+Protezione degli animali. O
+
+A
+
+B
+
+C
+
+D
+
+E
+
+Articolo
+
+Contenuto della disposizione per la quale è previsto
+un periodo transitorio
 
 Periodo
 transitorio a
@@ -15033,43 +14970,54 @@ dalla data
 dell’entrata
 in vigore
 
-C
 Campo d’applicazione
 della disposizione transitoria
 
-D
-
 Condizioni durante il periodo transitorio
 
-E
+61
+
+Allegato 4
+Tabelle 1 e 2
+
+Altezza minima dei compartimenti per il
+trasporto di bovini, suini, ovini, caprini ed
+equini
+
+5 anni
+
+62
+
+Allegato 4
+Tabella 3
+
+Spazio minimo per il trasporto di volatili
+
+5 anni
+
+Cifra
+
+157
 
 455.1
 
-455.1
-
-Protezione degli animali. O
+Protezione della natura e del paesaggio
 
 Allegato 6
 (art. 220)
 
 Abrogazione e modifica del diritto vigente
 I
-L’ordinanza del 27 maggio 198149 sulla protezione degli animali è abrogata.
+L’ordinanza del 27 maggio 198155 sulla protezione degli animali è abrogata.
 II
 Le seguenti ordinanze sono modificate come segue:
-...50
+...56
 
-49
-50
+55
+56
+
+158
 
 [RU 1981 572, 1986 1408, 1991 2349, 1997 1121, 1998 2303, 2001 1337 all. n. 1 2063,
 2006 1427 5217 all. n. 2, 2007 1847 all. 3 n. 1]
-Le modifiche possono essere consultate alla RU 2008 2985.
-
-159
-
-455.1
-
-160
-
-Protezione della natura e del paesaggio
+Le mod. possono essere consultate alla RU 2008 2985.
