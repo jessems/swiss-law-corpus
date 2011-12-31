@@ -1,287 +1,463 @@
 ---
 jurisdiction: "ZG"
 number: "154.214"
-title: "Reglement über die Arbeitszeit"
+title: "Verordnung über die Arbeitszeit"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/109385/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/109404/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20547"
 format: "pdf"
 ---
 
+Kanton Zug
+
 154.214
 
-Reglement über die Arbeitszeit
-vom 26. November 19961)
+Verordnung
+über die Arbeitszeit
+(Arbeitszeitverordnung)
+Vom 4. Oktober 2011 (Stand 1. Januar 2012)
+
 Der Regierungsrat des Kantons Zug,
-gestützt auf §§ 30 und 31 des Personalgesetzes vom 1. September 19942) sowie §§ 14 und 21 der Personalverordnung vom 12. Dezember 19943),
+gestützt auf § 30 Abs. 4 des Gesetzes über das Arbeitsverhältnis des Staatspersonals (Personalgesetz) vom 1. September 19941),
 beschliesst:
-I. Allgemeine Bestimmung
-§1
+
+1. Allgemeine Bestimmungen
+§ 1
 Geltungsbereich
 1
-Unter dem Vorbehalt besonderer Arbeitszeitregelungen für bestimmte
-Personalkategorien (z.B. Polizei, Rettungsdienste, Strafvollzug, Strassenunterhaltsdienst, Forstpersonal, Lehrpersonal) und Arbeitsverhältnisse (z.B.
-Teilzeitbeschäftigung, Aushilfspersonal, Hilfskräfte) findet dieses Reglement
-auf das gesamte Staatspersonal Anwendung.
+Die Verordnung gilt für alle Mitarbeitenden des Kantons.
 2
-Die Direktionen können nach Rücksprache mit dem Personalamt einzelne Mitarbeiterinnen und Mitarbeiter, Abteilungen oder ganze Ämter dem
-Reglement über die Jahresarbeitszeit4) unterstellen.5)
+Vorbehalten bleiben besondere Bestimmungen für Lehrpersonen.
 3
-In jedem Fall gelangt § 3a Abs. 2 der Personalverordnung3) sinngemäss
-zur Anwendung.5)
-4
-Der Kundendienst muss gewährleistet sein und die Aufgabenerfüllung
-hat in gleich bleibender Qualität zu erfolgen.5)
+In Abweichung dieser Verordnung können die Gerichte Blockzeiten festlegen und die Zahl der jährlich zulässigen Kompensationstage beschränken.
+§ 2
+Zuständigkeiten
+1
+Für Entscheide betreffend die Leiterinnen und Leiter der Ämter ist die Direktion zuständig.
+2
+Die Leiterinnen und Leiter der Ämter können nach Zustimmung ihrer Direktion ihre Zuständigkeiten an unterstellte Vorgesetzte delegieren.
+§ 3
+Allgemeine Grundsätze
+1
+Die zeitliche Arbeitsleistung ist auf die Erfordernisse der zu erfüllenden
+Aufgaben und Dienstleistungen auszurichten.
+2
+Die Amtsleitenden sind für die Erfüllung des Leistungsauftrages und den
+geordneten Betriebsablauf verantwortlich.
+1)
 
-GS 25, 431
 BGS 154.21
-3)
-BGS 154.211
-4)
-BGS 154.217
-5)
-Fassung gemäss Änderung vom 19. Dez. 2007 (GS 29, 613); in Kraft am 1. Jan. 2008.
-1)
-2)
+
+GS 31, 301
 
 1
-2. A. – 1. 1. 2008 – 3
 
 154.214
-II. Normalarbeitszeit
-§2
-Wöchentliche Normalarbeitszeit
-1
-Die wöchentliche Normalarbeitszeit beträgt 42 Stunden, verteilt auf die
-fünf Tage Montag bis Freitag. Bei Teilzeitarbeit reduziert sich die wöchentliche Normalarbeitszeit entsprechend dem Beschäftigungsgrad.
-2
-Soweit die einwandfreie Aufgabenerfüllung und der ordnungsgemässe
-Betriebsablauf nicht beeinträchtigt werden, kann die wöchentliche Normalarbeitszeit um eine Stunde verlängert werden. Zum Ausgleich besteht im betreffenden Jahr Anspruch auf eine arbeitsfreie Woche.
 3
-Unter der gleichen Voraussetzung kann bei einem gesetzlichen Ferienanspruch von mehr als 4 Wochen, ausgenommen bei Jugendlichen bis zum
-vollendeten 20. Altersjahr und Lehrlingen, die wöchentliche Normalarbeitszeit um eine Stunde verkürzt werden. Zum Ausgleich werden die Ferien im
-betreffenden Jahr um eine Woche reduziert.
+
+Organisationseinheiten mit Publikumsverkehr sind montags bis freitags
+geöffnet von 8.30 Uhr bis 11.45 Uhr und von 14.00 Uhr bis 17.00 Uhr,
+montags bis 18.00 Uhr. Im Interesse des Publikums können die Direktionen,
+die Staatskanzlei und die Gerichte andere Öffnungszeiten festlegen.
+
+2. Arbeitszeiten und Abwesenheiten
+§ 4
+Arbeitszeitrahmen
+1
+Soweit keine festen Einsatzpläne bestehen, wird die Arbeit in der Regel
+von Montag bis Freitag zwischen 06.00 Uhr und 20.00 Uhr geleistet.
+2
+An Samstagen und Sonntagen sowie ausserhalb des Tageszeitrahmens oder
+zu Hause geleistete Arbeitszeit kann ausnahmsweise und mit Zustimmung
+der Amtsleitung als Istarbeitszeit angerechnet werden.
+3
+Die Arbeitszeit darf 12 Stunden pro Tag und 60 Stunden pro Woche nicht
+überschreiten. Über Ausnahmen aus betrieblichen Gründen entscheidet die
+Amtsleitung.
+§ 5
+Sollarbeitszeit
+1
+Das Personalamt berechnet unter Berücksichtigung der arbeitsfreien Tage
+die jährliche Sollarbeitszeit und gibt diese jeweils im Voraus bekannt.
+2
+Die durchschnittliche tägliche Arbeitszeit beträgt für Mitarbeitende mit einem Beschäftigungsgrad von 100 %
+a) bei der 42-Stunden-Woche 8 Stunden 24 Minuten (8.4 Stunden);
+b) bei der 43-Stunden-Woche 8 Stunden 36 Minuten (8.6 Stunden);
+c) bei der 41-Stunden-Woche 8 Stunden 12 Minuten (8.2 Stunden).
+3
+Bei Teilzeitbeschäftigten reduziert sich die Sollarbeitszeit entsprechend
+dem Beschäftigungsgrad.
+§ 6
+Istarbeitszeit
+1
+Als Istarbeitszeit gilt die in einem bestimmten Zeitraum tatsächlich geleistete persönliche Arbeitszeit zuzüglich der anrechenbaren Arbeitsabsenzen.
+§ 7
+Arbeitszeitsaldo
+1
+Der Arbeitszeitsaldo ist die positive oder negative Differenz zwischen der
+Istarbeitszeit und der Sollarbeitszeit zu einem bestimmten Zeitpunkt.
+
+2
+
+154.214
+§ 8
+Arbeitspausen
+1
+Werden mehr als 6 Stunden pro Tag gearbeitet, ist in der Regel eine
+Arbeitspause von mindestens 30 Minuten einzuhalten. Diese zählt nicht als
+Arbeitszeit.
+2
+Pro halben Arbeitstag darf eine Arbeitspause von höchstens 15 Minuten
+eingelegt werden. Diese Arbeitspausen zählen zur Arbeitszeit und sind nicht
+separat auszuweisen.
+3
+Der Verzicht auf Arbeitspausen berechtigt nicht zur Gutschrift von Istarbeitszeit zu Beginn oder bei Beendigung der täglichen Arbeit.
+§ 9
+Arbeitsabsenzen
+1
+Arbeitsabsenzen aus privaten Gründen gelten nicht als Arbeitszeit.
+2
+Für ärztliche und zahnärztliche Untersuchungen und Behandlungen kann
+höchstens eine Stunde pro Besuch und Arbeitstag als Arbeitszeit angerechnet werden. Bei Teilzeitbeschäftigten reduziert sich die maximal anrechenbare Arbeitszeit entsprechend dem Beschäftigungsgrad.
+3
+In akuten Fällen, in denen eine Ärztin oder ein Arzt plötzlich aufgesucht
+werden muss oder wenn schwere Eingriffe erforderlich werden, welche die
+Mitarbeitenden zum Aussetzen der Arbeit zwingen, oder bei Nachbehandlungen nach Krankheit oder Unfall, wird die benötigte Zeit als Krankheit
+beziehungsweise Unfall abgerechnet.
 4
-Die wahlweise Verlängerung oder Verkürzung der wöchentlichen Normalarbeitszeit gilt jeweils für ein Kalenderjahr und ist den Vorgesetzten bis
-Ende Oktober des Vorjahres anzuzeigen.1)
-§3
-Tägliche Normalarbeitszeit
-1
-Die tägliche Normalarbeitszeit beträgt1)
-a) bei der 42-Stunden-Woche acht Stunden 24 Minuten (8,4 Stunden);
-b) bei der 43-Stunden-Woche acht Stunden 36 Minuten (8,6 Stunden);
-c) bei der 41-Stunden-Woche acht Stunden 12 Minuten (8,2 Stunden).
-2
-Bei Teilzeitbeschäftigung reduziert sich die tägliche Normalarbeitszeit
-entsprechend dem Beschäftigungsgrad.
-
-III. Gleitende Arbeitszeit
-§4
-Grundsatz
-1
-Ausserhalb der Zeit, während welcher zur Gewährleistung der innerund ausserbetrieblichen Kontakte Präsenzpflicht besteht (Blockzeit), kann –
-soweit die einwandfreie Aufgabenerfüllung und der ordnungsgemässe Betriebsablauf sichergestellt sind – die Arbeitszeit in einem bestimmten Rahmen
-flexibel gestaltet werden (Gleitzeit).
-1)
-
-2
-
-Fassung gemäss Änderung vom 19. Sept. 2006 (GS 28, 879); in Kraft am 16. Dez. 2006.
-
-154.214
-2
-Ungeachtet der gleitenden Arbeitszeit ist die Auskunfts- und Dienstleistungsbereitschaft der Verwaltung während der Bürozeiten sicherzustellen.
-Die Büros sind geöffnet von 08.30 Uhr bis 11.45 Uhr und von 14.00 Uhr bis
-17.00 Uhr, montags bis 18.00 Uhr. Im Interesse des Publikums können die
-Direktionen andere Öffnungszeiten festlegen.1)
-
-§ 51)
-Blockzeit
-Die Blockzeit dauert von 09.00 Uhr bis 11.00 Uhr und von 14.00 Uhr bis
-16.00 Uhr.
-§ 61)
-Gleitzeit
-Die Gleitzeit dauert von 06.00 Uhr bis 09.00 Uhr, 11.00 Uhr bis 14.00 Uhr
-und 16.00 Uhr bis 20.00 Uhr.
-§7
-Sollzeit
-1
-Als Sollzeit gilt die monatliche Summe der täglichen Normalarbeitszeit.
-2
-Die Sollzeiten bei einem Vollpensum werden durch das Personalamt
-jeweils zum Voraus bekanntgegeben.
-§8
-Istzeit
-Als Istzeit gilt die monatliche Summe der persönlichen täglichen Arbeitszeit einschliesslich der anrechenbaren Absenzen und des anrechenbaren
-Gleitzeitsaldos des Vormonats.
-§9
-Gleitzeitsaldo
-1
-Der Gleitzeitsaldo ist die positive oder negative Differenz zwischen der
-Sollzeit und der Istzeit eines Monats.
-2
-Von einem Monat auf den nächsten kann ein positiver Gleitzeitsaldo von
-höchstens 60 Stunden übertragen werden.1)
-3
-Der negative Gleitzeitsaldo darf 20 Stunden nicht übersteigen.1)
-4
-Bei Teilzeitbeschäftigung reduziert sich die Zahl der übertragbaren
-Stunden entsprechend dem Beschäftigungsgrad.
-1)
-
-Fassung gemäss Änderung vom 19. Sept. 2006 (GS 28, 879); in Kraft am 16. Dez. 2006.
-
-3
-2. A. – 1. 1. 2008 – 3
-
-154.214
+Bescheinigt ein ärztliches Zeugnis für eine bestimmte Zeit eine reduzierte
+Arbeitsfähigkeit, darf für diese Zeitperiode insgesamt kein positiver
+Arbeitszeitsaldo abgerechnet werden.
+5
+Abwesenheiten infolge Krankheit, Unfall, Ferien, Erfüllung gesetzlicher
+Pflichten oder bezahltem Urlaub werden für die Zeiterfassung wie Arbeitszeit behandelt. Es wird der tatsächliche Zeitaufwand, jedoch höchstens die
+tägliche Sollarbeitszeit gemäss § 5 angerechnet.
+6
+Teilzeitbeschäftigten Mitarbeitenden mit festgelegten Einsatzplänen wird
+bei Absenzen wegen Krankheit oder Unfall die am betreffenden Tag geplante Arbeitszeit angerechnet.
+7
+Bei bewilligter Teilnahme an Kursen und Veranstaltungen kann unabhängig vom Beschäftigungsgrad jeweils der tatsächliche Zeitaufwand angerechnet werden, jedoch höchstens 8 Stunden 36 Minuten pro Arbeitstag.
 § 10
-Gleitzeitsaldo bei Auflösung des Arbeitsverhältnisses
-Vor der Auflösung des Arbeitsverhältnisses ist ein positiver oder negativer
-Gleitzeitsaldo abzutragen. Ein positiver Gleitzeitsaldo am Austrittstag verfällt. Ein negativer Gleitzeitsaldo am Austrittstag führt zu einer entsprechenden Gehaltsreduktion.
-§ 11
-Kompensation
+Arbeitseinsätze ausserhalb des Arbeitsplatzes
 1
-Von einem positiven Gleitzeitsaldo können pro Kalenderjahr insgesamt
-höchstens zwölf, zusammenhängend in einem Monat jedoch höchstens vier
-Arbeitstage durch Freizeit kompensiert werden.1)
+Bei erforderlichen Arbeitseinsätzen ausserhalb des Arbeitsplatzes wird der
+tatsächliche Zeitaufwand als Arbeitszeit angerechnet.
+3
+
+154.214
 2
-Die Kompensation ist nur nach Massgabe der betrieblichen Bedürfnisse
-gestattet und bedarf der Zustimmung der Leiterinnen und Leiter der Ämter
-und Abteilungen.
-IV. Überstunden
+
+Die Reisezeit zwischen Arbeitsplatz und Einsatzort gilt grundsätzlich als
+Arbeitszeit.
+3
+Für Mitarbeitende, die regelmässig im Aussendienst sind oder häufig ins
+Ausland reisen, kann die Amtsleitung mit Zustimmung des Personalamtes
+abweichende Regelungen erlassen.
+§ 11
+Bezahlte Frei- und Feiertage
+1
+Bezahlte Frei- und Feiertage der Mitarbeitenden der kantonalen Verwaltung sind:
+a) arbeitsfreie Feiertage: 1. und 2. Januar, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Fronleichnam, 1. August, 15. August, 1. November, 8. Dezember, 25. und 26. Dezember
+b) arbeitsfreie Tage: 24. Dezember, 31. Dezember.
+2
+Der Regierungsrat kann pro Kalenderjahr weitere Tage als arbeitsfreie
+Tage bestimmen.
+
+3. Arbeitszeitformen
 § 12
+Flexible Arbeitszeiten
+1
+Für alle voll- und teilzeitbeschäftigten Mitarbeitenden, die nicht an feste
+Arbeitszeiten gebunden sind, gilt grundsätzlich das Modell der Jahresarbeitszeit.
+2
+Die Amtsleitenden können mit teilzeitbeschäftigten Mitarbeitenden individuelle Einsatzpläne vereinbaren. Auf den Einsatzplänen ist der Arbeitseinsatz an den einzelnen Wochentagen festgelegt. Er bleibt in der Regel während des Kalenderjahres unverändert.
+§ 13
+Feste Arbeitszeiten
+1
+Feste Arbeitszeiten sind angezeigt, falls die Organisationseinheit
+a) aus betrieblichen Gründen an Dienst- bzw. Einsatzpläne oder Schichtdienst gebunden ist;
+b) aus betrieblichen Gründen die Leistungserbringung nicht anders sichergestellt werden kann.
+2
+Die Arbeitszeiten werden in Absprache mit den Mitarbeitenden im Voraus
+in Einsatzplänen festgelegt. Die Mitarbeitenden sind an diese festgelegten
+Arbeitszeiten gebunden.
+
+4
+
+154.214
+4. Jahresarbeitszeit
+§ 14
+Jahresarbeitszeit
+1
+Mit der Jahresarbeitszeit soll die Arbeitszeit an allfällige Schwankungen
+der Arbeitsbelastung während des Jahres sowie an die unterschiedlichen Bedürfnisse der Mitarbeitenden angepasst werden.
+§ 15
+Dauer und Verteilung
+1
+Grundlage für die Erbringung der Jahresarbeitszeit bildet die jährliche dem
+Beschäftigungsgrad entsprechende Sollarbeitszeit gemäss § 5.
+2
+Die An- und Abwesenheiten der Mitarbeitenden sowie der Zeitpunkt und
+Umfang des Arbeitszeitausgleichs sind Gegenstand einer Absprache bzw.
+Planung zwischen Vorgesetzten und Mitarbeitenden.
+3
+Innerhalb des Arbeitszeitrahmens und unter Einhaltung der allgemeinen
+Grundsätze sind Arbeitsbeginn und Arbeitsende frei wählbar.
+4
+Der Zeitausgleich kann zusammenhängend bezogen werden.
+§ 16
+Jährlicher Saldoübertrag
+1
+Der jährliche Arbeitszeitsaldo ist die positive oder negative Differenz zwischen der Istarbeitszeit und der Sollarbeitszeit eines Jahres.
+2
+Die Abrechnungsperiode der Jahresarbeitszeit entspricht in der Regel dem
+Kalenderjahr. In begründeten Fällen können die Amtsleitenden eine Verschiebung des Abrechnungszeitpunkts für einzelne Mitarbeitende bewilligen.
+3
+Ein positiver oder negativer Arbeitszeitsaldo von höchstens 100 Stunden
+darf auf das neue Kalenderjahr übertragen werden. Der zum Abrechnungszeitpunkt 100 Stunden übersteigende Teil des Zeitkontos verfällt ohne Entschädigung.
+4
+Bei Teilzeitbeschäftigten bemisst sich der zulässige positive oder negative
+Übertrag des Arbeitszeitsaldos im Verhältnis zum Beschäftigungsgrad.
+
+5
+
+154.214
+§ 17
+
+Ausgleich des Arbeitszeitsaldos bei Auflösung des
+Arbeitsverhältnisses
+1
+Vor Auflösung des Arbeitsverhältnisses ist ein positiver oder negativer
+Arbeitszeitsaldo auszugleichen. Ein positiver Arbeitszeitsaldo verfällt
+grundsätzlich am Austrittstag. Die Amtsleitung bzw. das Ober- und das Verwaltungsgericht können ausnahmsweise eine Entschädigung bis und mit
+Lohnklasse 19 bewilligen, wenn ein Ausgleich aus betrieblichen Gründen,
+wegen Krankheit oder Unfall bis zum Austritt nicht möglich war.
+2
+Ein negativer Arbeitszeitsaldo am Austrittstag führt zu einer entsprechenden Lohnkürzung oder zu einer Rückforderung.
+
+5. Überstundenarbeit
+§ 18
 Grundsatz
 1
-Wenn es die Umstände erfordern, sind die Mitarbeiterinnen und Mitarbeiter zur Leistung von Überstundenarbeit verpflichtet, soweit ihnen dies
-nach Treu und Glauben zugemutet werden kann.
-2
-Als Überstundenarbeit gilt ausschliesslich die von den Leiterinnen und
-Leitern der Ämter und Abteilungen beim Vorliegen ausserordentlicher Umstände, insbesondere bei übermässigem Arbeitsanfall oder besonderer Dringlichkeit, zum Voraus angeordnete oder nachträglich genehmigte Arbeit während der arbeitsfreien Zeit. Als arbeitsfreie Zeit gilt die Arbeitszeit zwischen
-dem Ende der Gleitzeit am Abend und dem Beginn der Gleitzeit am Morgen
-des nächsten Arbeitstages sowie an Samstagen, Sonn- und Feiertagen.
-3
-Als arbeitsfreie Zeit gilt überdies die Gleitzeit, sofern der auf den Folgemonat übertragbare Gleitzeitsaldo voll ausgeschöpft ist. Bei Teilzeitarbeit
-sind arbeitsfreie Zeit ferner die gemäss individuellem Arbeitsverhältnis ganz
-oder teilweise arbeitsfreien Werktage.
-4
-Überstundenarbeit ist grundsätzlich durch Freizeit zu kompensieren. Sie
-wird nicht an den Gleitzeitsaldo angerechnet. Der Ausgleich hat, soweit möglich, im gleichen Kalenderjahr zu erfolgen.
-5
-Soweit eine zeitliche Kompensation aus betrieblichen Gründen nicht
-möglich oder nicht angezeigt ist, wird bis und mit 19. Gehaltsklasse die Über1)
-
-4
-
-Fassung gemäss Änderung vom 19. Sept. 2006 (GS 28, 879); in Kraft am 16. Dez. 2006.
-
-154.214
-stundenarbeit vergütet. Die Vergütung von Überstundenarbeit bedarf im Einzelfall eines entsprechenden Entscheids der Direktion aufgrund eines Antrages der Leiterinnen und Leiter der Ämter und Abteilungen.
-§ 13
-Kompensation und Vergütung
+Die Amtsleitenden können in ausserordentlichen betrieblichen Fällen, insbesondere bei übermässigem Arbeitsanfall oder besonderer Dringlichkeit,
+Überstundenarbeit im Voraus anordnen oder nachträglich genehmigen.
+§ 19
+Kompensation und Entschädigung
 1
-Bei Kompensation von Überstundenarbeit wird ein Zeitzuschlag, bei
-Vergütung bis und mit 19. Gehaltsklasse ein Geldzuschlag gewährt, sofern die
-Überstundenarbeit nicht während der Gleitzeit geleistet werden kann. Der
-Zuschlag beträgt:
-a) 25 Prozent bei Überstundenarbeit montags bis donnerstags jeweils zwischen dem Ende der Gleitzeit am Abend und dem Beginn der Gleitzeit am
-Morgen des nächsten Arbeitstages sowie zwischen Freitagabend ab Ende
-der Gleitzeit und Samstag 19.00 Uhr;
-b) 50 Prozent bei Überstundenarbeit zwischen Samstag 19.00 Uhr und dem
-Beginn der Gleitzeit des nächsten Arbeitstages sowie an Feiertagen zwischen dem Ende der Gleitzeit des Vortages und dem Beginn der Gleitzeit
-des nächsten Arbeitstages.
+Überstundenarbeit ist grundsätzlich durch Freizeit zu kompensieren, sobald dies betrieblich möglich ist. Die Vorgesetzten sorgen durch geeignete
+Organisation und Verteilung der Arbeit für die Durchsetzung dieses Grundsatzes.
 2
-Teilzeitbeschäftigten werden – ausser bei angeordneter Samstags-,
-Sonntags- oder Feiertagsarbeit – die Zuschläge von 25 bzw. 50 Prozent ausschliesslich für die ein volles Pensum überschreitenden Stunden gewährt.1)
+Die Entschädigung von Überstundenarbeit bedarf im Einzelfall eines entsprechenden Entscheids der Amtsleitung bzw. des Ober- und des Verwaltungsgerichts.
 3
-Der Berechnung der stundenweisen Vergütung werden das Jahresgehalt
-einschliesslich 13. Monatsgehalt und Treue- und Erfahrungszulage sowie ein
-Total von 2184 Jahresarbeitsstunden zugrundegelegt.
+Bei Kompensation werden für genehmigte Überstunden die folgenden
+Zeitzuschläge oder bei Entschädigung die folgenden Lohnzuschläge
+gewährt:
+a) kein Zuschlag von Montag bis Freitag zwischen 6.00 Uhr und 20.00
+Uhr;
+b) 25 % bei angeordnetem Arbeitseinsatz in der Zeit zwischen 20.00 Uhr
+und 06.00 Uhr und an Samstagen;
+c) 50 % bei angeordnetem Arbeitseinsatz an Sonntagen sowie an arbeitsfreien Feiertagen gemäss § 11, Abs. 1 a).
 4
-Ab der 20. Gehaltsklasse besteht kein Anspruch auf finanzielle Abgeltung von Überstundenarbeit.
-
-V. Arbeitspausen
-§ 14
-Mittagspause
-Die Mittagspause dauert mindestens 30 Minuten. Sie ist von der täglichen
-Arbeitszeit abzuziehen.
-§ 15
-Morgen- und Nachmittagspause
-Pro Halbtag kann eine Pause von höchstens 15 Minuten eingelegt werden.
-Diese Pausen werden nicht von der Arbeitszeit abgezogen.
-1)
-
-Fassung gemäss Änderung vom 19. Sept. 2006 (GS 28, 879); in Kraft am 16. Dez. 2006.
-
-5
-2. A. – 1. 1. 2008 – 3
-
-154.214
-VI. Absenzen
-§ 16
-Verhinderung an der Arbeitsleistung, Ferien und Urlaub
-Verhinderungen an der Arbeitsleistung durch Krankheit, Unfall, Mutterschaftsurlaub, obligatorische Dienstleistung sowie Ferien und Urlaub werden
-als Normalarbeitszeit angerechnet.
-§ 17
-Absenzen
-1
-Absenzen zur Erledigung persönlicher Angelegenheiten sind grundsätzlich in die Gleitzeit zu verlegen.
-2
-In dringenden Fällen (z.B. unaufschiebbare Arztbesuche oder Behördengänge) können Absenzen bei Orientierung der Vorgesetzten während der
-Blockzeit erfolgen. Die Absenzen werden als Arbeitszeit angerechnet.
-3
-Absenzen aus anderen persönlichen Gründen während der Blockzeit
-sind bis zu zwei Stunden am Tag nur ausnahmsweise und beim Vorliegen besonderer Gründe zulässig. Sie bedürfen der Bewilligung der Vorgesetzten.
-Die ausfallende Arbeitszeit ist nachzuholen.
-
-VII. Arbeitsfreie Tage und Halbtage
-§ 181)
-Zusätzliche arbeitsfreie Tage
-1
-Neben Samstagen und Sonntagen sowie den gesetzlichen Feiertagen
-sind arbeitsfreie Tage:
-a) Berchtoldstag (2. Januar)
-b) Ostermontag
-c) Pfingstmontag
-d) 24. Dezember
-e) Stephanstag (26. Dezember)
-f) 31. Dezember
-2
-Vorbehalten bleiben besondere Arbeitszeitregelungen im Hinblick auf
-bewegliche Feiertage.
-
-1)
-
+Der Berechnung der stundenweisen Entschädigung werden der Jahreslohn
+einschliesslich 13. Monatslohn und Treue- und Erfahrungszulage sowie ein
+Total von 2184 Arbeitsstunden pro Jahr zugrunde gelegt.
 6
 
-Fassung gemäss Änderung vom 19. Sept. 2006 (GS 28, 879); in Kraft am 16. Dez. 2006.
+154.214
+5
+
+Überstundenarbeit wird nicht an den Arbeitszeitsaldo angerechnet und ist
+separat zu erfassen.
+
+6. Ferien
+§ 20
+Berechnung
+1
+Für die Berechnung des Ferienanspruchs wird eine Arbeitswoche
+5 Arbeitstagen gleichgesetzt.
+2
+Bei Teilzeitarbeit oder Beginn oder Ende des Arbeitsverhältnisses während
+des Jahres besteht der Ferienanspruch anteilsmässig entsprechend dem Beschäftigungsgrad bzw. der Beschäftigungsdauer.
+3
+Der altersabhängige höhere Ferienanspruch beginnt mit dem Kalenderjahr,
+in welchem die Mitarbeitenden das 50. Altersjahr erfüllen. Jugendlichen
+steht der höhere Ferienanspruch bis zum Ende des Kalenderjahres zu, in
+welchem sie das 20. Altersjahr erfüllen.
+4
+Beträgt der Arbeitsausfall einer Mitarbeiterin oder eines Mitarbeiters wegen Krankheit, Unfall oder freiwilliger gemeinnütziger Dienstleistung mehr
+als drei Monate im Kalenderjahr, so kürzt die zuständige Direktion die Ferien für jeden vollen Monat der Verhinderung um einen Zwölftel bis auf maximal die Hälfte des Anspruchs. Mutterschaftsurlaub, obligatorische Dienstleistungen und Beförderungsdienste haben keine Kürzung der Ferien zur
+Folge.
+§ 21
+Bezug
+1
+Der Ferienbezug ist mit der oder dem Vorgesetzten rechtzeitig abzusprechen. Dabei ist auf die betrieblichen sowie auf die persönlichen Interessen
+angemessen Rücksicht zu nehmen. Bei Uneinigkeit entscheidet die übergeordnete Stelle.
+2
+In der Regel sollen vom Ferienanspruch mindestens zwei Ferienwochen
+zusammenhängend bezogen werden.
+3
+Grundsätzlich dürfen höchstens 10 Ferientage bis Ende April des folgenden Jahres übertragen werden. Beim Vorliegen besonderer Gründe kann die
+Amtsleitung Ausnahmen bewilligen.
+4
+Für nicht bezogene Ferien wird keine Entschädigung ausgerichtet, ausgenommen bei Beendigung des Arbeitsverhältnisses, wenn die Ferien aus
+betrieblichen Gründen, wegen Krankheit oder Unfall nicht mehr vor Ablauf
+der Kündigungsfrist oder der Vertragsdauer bezogen werden können bzw.
+konnten.
+7
 
 154.214
-VIII. Vollzug
-§ 19
-Verantwortlichkeit
-Unter Vorbehalt der Zuständigkeit der Direktionen sind die Leiterinnen
-und Leiter der Ämter und Abteilungen im Rahmen ihrer Führungsaufgaben
-für die Einhaltung der Bestimmungen dieses Reglements verantwortlich. Das
-Personalamt kann stichprobenweise Kontrollen durchführen.
+7. Urlaub
+§ 22
+Mutterschaftsurlaub
+1
+Der Bezug eines Mutterschaftsurlaubs ist der oder dem Vorgesetzten spätestens drei Monate vor der voraussichtlichen Niederkunft zu melden.
+§ 23
+Obligatorische Dienstleistung
+1
+Eine bevorstehende obligatorische Dienstleistung muss der oder dem Vorgesetzten gemeldet werden, sobald die oder der Mitarbeitende vom Zeitpunkt des Einrückens Kenntnis hat.
+§ 24
+Bezahlter Kurzurlaub
+1
+Die Mitarbeitenden haben folgenden Anspruch auf bezahlten Urlaub:
+a) im Zusammenhang mit der eigenen Hochzeit oder der Eintragung der
+eigenen Partnerschaft. Diese Bestimmung findet keine Anwendung
+auf Mitarbeitende, die sich in der Probezeit oder in gekündigter Stellung befinden, sowie auf Lehrpersonen: 3 Tage;
+b) für die Teilnahme an der Hochzeit oder zur Eintragung der Partnerschaft eigener Kinder oder Pflegekinder und von Geschwistern: 1 Tag;
+c) im Zusammenhang mit dem Tod der Lebenspartnerin oder des Lebenspartners sowie von Kindern und Eltern: 3 Tage;
+d) im Zusammenhang mit dem Tod von Geschwistern, Grosseltern,
+Schwiegereltern, Schwägerin oder Schwager, Tante oder Onkel:
+1 Tag;
+e) für die Teilnahme an der Trauerfeier von Arbeitskolleginnen und
+-kollegen oder anderen sehr nahestehenden Personen: 1/2 Tag;
+f)
+für den eigenen Wohnungsumzug: 1 Tag;
+g) als Vater bei der Geburt seines Kindes: 5 Tage;
+h) als Mutter oder Vater im Zusammenhang mit der Adoption eines Kindes: 5 Tage.
+2
+Die bezahlte Zeit bemisst sich jeweils nach der dem Beschäftigungsgrad
+entsprechenden täglichen Sollarbeitszeit gemäss § 5.
+§ 25
+Bewilligung von Urlaub
+1
+Soweit kein Anspruch auf bezahlten Urlaub besteht, können die Amtsleitung bzw. das Ober- und das Verwaltungsgericht beim Vorliegen besonderer
+Umstände Urlaub bis zu höchstens 10 Arbeitstagen pro Kalenderjahr bewilligen.
 
-IX. Schlussbestimmungen
-§ 20
+8
+
+154.214
+2
+
+Über die Gewährung eines Urlaubes von längerer Dauer entscheiden die
+Direktionen bzw. das Ober- und das Verwaltungsgericht. Der Entscheid ist
+dem Personalamt mitzuteilen.
+3
+Mit der Bewilligung des Urlaubs entscheidet die Amtsleitung bzw. die Direktion bzw. das Ober- und das Verwaltungsgericht, ob und in welchem
+Umfange die Ferien an den Urlaub angerechnet werden, ob der Lohn zu
+kürzen ist und wie eine allfällige Entschädigung mit Lohncharakter abzurechnen ist.
+
+8. Vollzug
+§ 26
+Zeiterfassung
+1
+Grundsätzlich erfassen alle Mitarbeitenden die Arbeitszeit gemäss den
+Vorgaben des Personalamtes unter Verwendung der hierfür zur Verfügung
+gestellten elektronischen Systeme oder ausnahmsweise auf Zeiterfassungsbogen.
+2
+Der Regierungsrat kann für Einzelpersonen oder Personengruppen Ausnahmen bewilligen.
+3
+Wird nach festen Arbeitszeiten gearbeitet, kann mit Zustimmung der Direktion auf eine zusätzliche Arbeitszeiterfassung verzichtet werden. Besonderheiten wie Überstundenarbeit, bezahlte Absenzen (Ferien, Krankheit,
+Unfall, Weiterbildung usw.) und dergleichen sind jedoch aufzeichnungspflichtig.
+§ 27
+Leistungserfassung
+1
+Bei der Leistungserfassung wird die mittels Zeiterfassung erhobene
+Arbeitszeit einzelnen Leistungen bzw. Kostenträgern (Produkte, Projekte,
+Dienstleistungen u.ä.) zugeordnet.
+2
+Die Erfassung der Leistungen erfolgt nach den Richtlinien der Finanzdirektion und den Vorgaben der Amtsleitung.
+§ 28
+Verantwortlichkeiten
+1
+Die Mitarbeitenden sind für die wahrheitsgetreue Aufzeichnung ihrer
+Arbeitszeiten, bezahlten Absenzen und Leistungen verantwortlich. Die Aufzeichnungen sind jeden Kalendermonat abzuschliessen und deren Richtigkeit ist zu bestätigen.
+
+9
+
+154.214
+2
+
+Die Vorgesetzen sind für die Einhaltung der Arbeitszeitbestimmungen verantwortlich. Sie können jederzeit in die Zeit- und Leistungserfassung ihrer
+Mitarbeitenden Einsicht nehmen und bestätigen in der Regel monatlich die
+Kenntnisnahme.
+3
+Das Personalamt kann die für das Personalcontrolling erforderlichen Daten
+auswerten und stichprobenweise Kontrollen bezüglich der Einhaltung der
+Arbeitszeitbestimmungen durchführen.
+
+9. Schlussbestimmungen
+§ 29
+
+Änderung bisherigen Rechts1)
+
+§ 30
+Aufhebung bisherigen Rechts
+1
+Mit dem Inkrafttreten dieser Verordnung werden alle widersprechenden
+Vorschriften aufgehoben, insbesondere die folgenden Erlasse:
+a) Reglement über die Arbeitszeit vom 26. November 19962);
+b) Reglement über die Jahresarbeitszeit vom 29. November 20053).
+§ 31
 Inkrafttreten
-Dieses Reglement tritt am 1. Januar 1997 in Kraft.
-§ 21
-Aufhebung und Änderung bisherigen Rechts
-Mit dem Inkrafttreten dieses Reglements werden alle widersprechenden
-Erlasse aufgehoben, insbesondere die Verordnung über die Arbeitszeit für die
-kantonalen Büros vom 29. November 19761) sowie das Reglement über die
-gleitende Arbeitszeit vom 1. Januar 19872).
+1
+Die Verordnung tritt am 1. Januar 2012 in Kraft.
 
 1)
 2)
+3)
 
-GS 20, 733
-nicht in GS
+10
 
-7
-2. A. – 1. 1. 2008 – 3
+Die Änderungen sind in den betreffenden Erlassen publiziert.
+GS 25, 431
+GS 28, 549
+
+154.214
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+04.10.2011
+
+Inkrafttreten
+01.01.2012
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+GS Fundstelle
+GS 31, 301
+
+11
+
+154.214
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+
+12
+
+Beschluss
+04.10.2011
+
+Inkrafttreten
+01.01.2012
+
+Änderung
+Erstfassung
+
+GS Fundstelle
+GS 31, 301
