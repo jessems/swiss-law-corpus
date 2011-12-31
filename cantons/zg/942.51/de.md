@@ -1,205 +1,95 @@
 ---
 jurisdiction: "ZG"
 number: "942.51"
-title: "Vollziehungsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe"
+title: "Kantonale Sprengstoffverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/102131/de"
+version: "2012-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/942.51/versions/651/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19829"
-format: "pdf"
+format: "lexwork"
 ---
 
 942.51
 
-Vollziehungsverordnung zum Bundesgesetz
-über explosionsgefährliche Stoffe
-vom 22. Dezember 19811)
+Kantonale Sprengstoffverordnung
+
+(KSprstV)
+
+Vom 25. Oktober 2011 (Stand 1. Januar 2012)
+
 Der Regierungsrat des Kantons Zug,
-gestützt auf Art. 42 Abs. 2 und 3 des Bundesgesetzes über explosionsgefährliche Stoffe (Sprengstoffgesetz) vom 25. März 19772),
+
+gestützt auf Art. 42 Abs. 2 und 3 des Bundesgesetzes über explosionsgefährliche Stoffe vom 25. März 1977 (Sprengstoffgesetz, SprstG)[^1], die Verordnung über explosionsgefährliche Stoffe vom 27. November 2000 (Sprengstoffverordnung, SprstV)[^2] und § 47 Abs. 1 Bst. d der Kantonsverfassung vom 31. Januar1894[^3],
+
 beschliesst:
-1. Abschnitt
-Zuständigkeit
-§1
-Regierungsrat
-Der Regierungsrat übt die Aufsicht über den Vollzug der eidgenössischen
-Sprengstoffgesetzgebung aus.
-§2
-Sicherheitsdirektion3)
-1
-Der Sicherheitsdirektion3) obliegt, soweit nichts anderes bestimmt ist,
-der Vollzug der eidgenössischen Sprengstoffgesetzgebung.
-2
-Sie ist insbesondere zuständig für:
-a) Verkaufsbewilligungen für Sprengmittel und pyrotechnische Gegenstände, ausgenommen für pyrotechnische Gegenstände zu Vergnügungszwecken (Art. 10 Sprengstoffgesetz, Art. 17 und 18 Sprengstoffverordnung4));
-b) Bewilligungen zum Bau von Sprengmittellagern und Verbrauchermagazinen (Art. 11 und 20 Sprengstoffgesetz, Art. 42 ff. Sprengstoffverordnung);
-GS 22, 199
-SR 941.41
-3)
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
-4)
-SR 941.411
-1)
-2)
 
-1
-2. A. – 1. 1. 2009 – 6
+###### § 1 Zuständigkeit zum Vollzug
 
-942.51
-c) Ausnahmebewilligungen zur Verwendung von Schiesspulver für die Feier
-historischer Anlässe oder für ähnliche Bräuche (Art. 15 Abs. 5 Sprengstoffgesetz);
-d) Administrative Massnahmen gegen Verkäufer von Sprengmitteln und pyrotechnischen Gegenständen, ausgenommen bei pyrotechnischen Gegenständen zu Vergnügungszwecken (Art. 35 Sprengstoffgesetz);
-e) Entzug von Sprengausweisen (Art. 30 Abs. 3 Sprengstoffverordnung);
-f) Festlegung der Standorte für Sprengmittellager (Art.19 Sprengstoffverordnung).
-§3
-Polizeikommando
-1
-Die Durchführung des Vollzugs der eidgenössischen Sprengstoffgesetzgebung besorgt das Polizeikommando, soweit nicht einer anderen Behörde
-Vollzugsaufgaben zugewiesen sind.
-2
-Das Polizeikommando ist insbesondere zuständig für
-a) Verkaufsbewilligungen für loses Schiesspulver unter Vorbehalt der
-Zustimmung der Kriegsmaterialverwaltung (Art. 10 Sprengstoffgesetz,
-Art. 13 Abs. 4 Sprengstoffverordnung);
-b) Ausstellung von Erwerbsscheinen für Sprengmittel und pyrotechnische
-Gegenstände, ausgenommen für pyrotechnische Gegenstände zu Vergnügungszwecken (Art.12 Sprengstoffgesetz, Art. 20 und 21 Sprengstoffverordnung);
-c) Zuverlässigkeitsbescheinigungen (Art. 29 Abs. 2 Sprengstoffverordnung);
-d) Durchführung von Prüfungen zur Erlangung der Sprengausweise, soweit
-dafür nicht geeignete Organisationen der Wirtschaft herangezogen werden können (Art. 14 Abs. 4 Sprengstoffgesetz);
-e) Administrative Massnahmen unter Vorbehalt von § 2 Abs. 2 Bst. d dieser
-Verordnung (Art. 35 Sprengstoffgesetz);
-f) Überwachung des Verkehrs mit Sprengmitteln, Schiesspulver sowie pyrotechnischen Gegenständen, ausgenommen pyrotechnische Gegenstände
-für Vergnügungszwecke (Art. 32 ff. Sprengstoffverordnung).
-3
-Das Polizeikommando kann dazu Detail-Richtlinien erlassen; diese bedürfen der Genehmigung der Sicherheitsdirektion1).
-§4
-Kantonale Gebäudeversicherung
-1
-Soweit das Sprengstoffgesetz anwendbar ist, besorgt die kantonale
-Gebäudeversicherung den Vollzug der Bestimmungen über pyrotechnische
-Gegenstände zu Vergnügungszwecken und überwacht deren Verkehr (Art.
-32 ff. Sprengstoffverordnung).
-1)
+<sup>1</sup> Die Polizei vollzieht die Bundesgesetzgebung über explosionsgefährliche Stoffe, soweit diese Verordnung keine andere Zuständigkeit vorsieht.
 
-2
+###### § 2 Bewilligungsverfahren
 
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+<sup>1</sup> Bewilligungsgesuche sind der Polizei unter Beilage eines Handlungsfähigkeitszeugnisses und eines Strafregisterauszugs einzureichen.
 
-942.51
-Die kantonale Gebäudeversicherung ist insbesondere zuständig für:1)
-a) die Bewilligungserteilung zur Lagerung und zum Verkauf von pyrotechnischen Gegenständen zu Vergnügungszwecken (Art. 7 Bst. b und Art. 10
-Sprengstoffgesetz);
-b) die Ausstellung von Erwerbsscheinen, sofern solche für den Bezug von
-Feuerwerk erforderlich sind (Art. 44 Sprengstoffgesetz);
-c) die Bewilligungserteilung zum Abbrennen von Grossfeuerwerk wie namentlich an Seenachtsfesten und dergleichen.
-3
-Bewilligungsgesuche sind mindestens drei Wochen im Voraus einzureichen.1)
-4
-Die kantonale Gebäudeversicherung kann dazu Detail-Richtlinien erlassen; diese bedürfen der Genehmigung der Sicherheitsdirektion2).
-5
-Sie ist im Rahmen ihrer Zuständigkeit zur Ergreifung administrativer
-Massnahmen befugt (Art. 35 Sprengstoffgesetz).
-2
+<sup>2</sup> Die Polizei entscheidet über die Erteilung einer Bewilligung nach Anhörung:
 
-§ 4bis 3)
-§5
-Amt für Wirtschaft und Arbeit 4)
-Das Amt für Wirtschaft und Arbeit4) besorgt in Zusammenarbeit mit der
-Schweizerischen Unfallversicherungsanstalt den Vollzug der Bestimmungen
-zum Schutze der Arbeitnehmer (Art. 23 und 34 Sprengstoffgesetz).
+- a) der Standortgemeinde, der Baudirektion, des Amts für Feuerschutz und des Amt für Wirtschaft und Arbeit für Sprengmittellager und Verbrauchermagazine,
+- b) des Amts für Feuerschutz für den Verkauf von Sprengmitteln, pyrotechnischen Gegenständen der Kategorien P1, P2 und P3[^4] und Schiesspulver.
 
-2. Abschnitt
-Verfahren
-§6
-Sprengmittellager und Verbrauchermagazine
-a) Sprengmittellager und Verbrauchermagazine für die Lagerung von mehr
-als 100 kg Sprengstoff und mehr als 1000 Sprengkapseln oder elektrischen Zündern:
-Bewilligungsgesuche sind der Sicherheitsdirektion1) einzureichen, die vor
-ihrem Entscheid alle Aspekte des Vorhabens zu prüfen und insbesondere
-die Stellungnahmen des Polizeikommandos, der Baudirektion, der kantonalen Gebäudeversicherung sowie der Standortgemeinde einzuholen hat.
-Fassung gemäss Änderung vom 9. Nov. 1992 (GS 24, 128). Abs. 3 und 4 a.F. werden zu Abs. 4 und 5.
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
-3)
-Eingefügt durch Änderung vom 9. Nov. 1992 (GS 24,128); aufgehoben durch Änderung vom 11. Dez. 2007
-(GS 29, 555); in Kraft am 1. Jan. 2008.
-4)
-Fassung gemäss V über die Ämterzuteilung vom 9. Dez. 1998 (GS 26, 251).
-1)
-2)
+###### § 3 Ausnahmebewilligung für die Verwendung von Schiesspulver
 
-3
-2. A. – 1. 1. 2009 – 6
+<sup>1</sup> Die Polizei kann für die Feier historischer Anlässe die Verwendung von Schiesspulver bewilligen, vorausgesetzt
 
-942.51
-b) Verbrauchermagazine für die Lagerung von höchstens 100 kg Sprengstoff
-und 1000 Sprengkapseln oder elektrischen Zündern:
-Bewilligungsgesuche sind der Sicherheitsdirektion1) einzureichen, die vor
-ihrem Entscheid alle Aspekte des Vorhabens zu prüfen und insbesondere
-die Stellungnahmen des Polizeikommandos und der kantonalen Gebäudeversicherung einzuholen hat.
-§7
-Verkaufsbewilligungen
-1
-Gesuche um Verkaufsbewilligungen für Sprengmittel und pyrotechnische Gegenstände, ausgenommen für pyrotechnische Gegenstände zu Vergnügungszwecken, sind dem Polizeikommando einzureichen, das nach Einholung der feuerpolizeilichen Genehmigung durch die kantonale Gebäudeversicherung sowie nach Prüfung der persönlichen und sachlichen Voraussetzungen des Gesuchstellers der Sicherheitsdirektion1) Antrag stellt.
-2
-Gesuche um Verkaufsbewilligungen für pyrotechnische Gegenstände zu
-Vergnügungszwecken und für loses Schiesspulver sind der Bewilligungsbehörde einzureichen.
-§8
-Ausnahmebewilligungen
-1
-Gesuche um Ausnahmebewilligungen für die Verwendung von Schiesspulver für historische Anlässe und ähnliche Bräuche sind mindestens 3 Wochen vor dem Anlass schriftlich und begründet beim Polizeikommando zuhanden der Sicherheitsdirektion1) einzureichen.
-2
-Der Gesuchsteller hat den Nachweis zu erbringen, dass
-a) die mit dem Schiessen beauftragte Person oder Personengruppe über entsprechende Kenntnisse im Umgang mit Schiesspulver verfügt und Gewähr für eine fachgemässe Verwendung von Schiesspulver bietet, und
-b) eine hinreichende Unfallversicherung für alle Beteiligten sowie eine genügende Haftpflichtversicherung für Drittschäden abgeschlossen wurde.
-3
-Das Polizeikommando hört die zuständige Gemeindebehörde des Verwendungsortes an und stellt dann der Sicherheitsdirektion1) Antrag.
+- a) die gesuchstellende Person besitzt einen Ausweis mit wenigstens Eintrag A im Sinne von Art. 52 Abs. 1 SprstV und
+- b) es wird eine hinreichende Unfallversicherung für alle Beteiligten sowie eine genügende Haftpflichtversicherung für Drittschäden nachgewiesen.
 
-1)
+<sup>2</sup> Die Bewilligung ist zeitlich zu befristen.
 
-4
+<sup>3</sup> Bewilligungsgesuche sind der Polizei unter Beilage der vorerwähnten Nachweise mindestens 30 Tage im Voraus einzureichen.
 
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+###### § 4 Feuerwerkskörper und pyrotechnische Gegenstände der Kategorien T1 und T2
 
-942.51
-3. Abschnitt
-Schlussbestimmungen
-§9
-Gebühren
-1
-Die Gebühren für den Erlass administrativer Verfügungen im Sinne von
-Art. 35 des Sprengstoffgesetzes richten sich nach dem kantonalen Verwaltungsgebührentarif.
-2
-Gebühren für Bewilligungen und besondere Kontrollen werden im Rahmen von Art. 35 der Sprengstoffverordnung erhoben.
-3
-Für die Ausnahmebewilligung zur Verwendung von Schiesspulver für
-die Feier historischer Anlässe und ähnlicher Bräuche wird eine Gebühr von
-Fr. 30.– erhoben.
-§ 101)
-Rechtspflege
-1
-Die Rechtspflege richtet sich nach dem Gesetz über den Rechtsschutz in
-Verwaltungssachen (Verwaltungsrechtspflegegesetz).
-2
-Gegen Entscheide des Gemeinderats, des Polizeikommandos, der Gebäudeversicherung oder des Amts für Wirtschaft und Arbeit kann Einsprache
-erhoben werden.
-§ 11
-Aufhebung bisherigen Rechts
-Mit dem Inkrafttreten dieser Verordnung sind alle mit ihr in Widerspruch
-stehenden Bestimmungen aufgehoben, insbesondere die Verordnung über das
-Verbot des Freudenschiessens vom 14. Juni 19452), der Regierungsratsbeschluss über explosionsgefährliche Stoffe vom 26. August 19803) sowie die
-§§ 117 bis und mit 121 der Vollziehungsverordnung zum Gesetz über die Feuerpolizei (Technische Vorschriften) vom 19. Dezember 19744).
-§ 12
-Inkrafttreten
-Diese Verordnung tritt nach der Genehmigung durch den Bundesrat und
-mit der Publikation im Amtsblatt in Kraft.
+<sup>1</sup> Das Amt für Feuerschutz vollzieht die Bestimmungen der Bundesgesetzgebung betreffend Feuerwerkskörper der Kategorien 1 – 4 sowie pyrotechnische Gegenstände zu gewerblichen Zwecken der Kategorien T1 und T2.
 
-Fassung gemäss Änderung vom 3. Juni 2008 (GS 29, 947); in Kraft am 1. Jan. 2009.
-GS 15, 265
-3)
-GS 21, 485
-4)
-GS 20, 489
-1)
-2)
+<sup>2</sup> Bewilligungsgesuche sind dem Amt für Feuerschutz unter Beilage eines Handlungsfähigkeitszeugnisses und eines Strafregisterauszugs mindestens 30 Tage im Voraus einzureichen.
 
-5
-2. A. – 1. 1. 2009 – 6
+<sup>3</sup> Das Amt für Feuerschutz kann mit Genehmigung der Sicherheitsdirektion genau definierte Vollzugsaufgaben und Vollzugskompetenzen an die gemeindlichen Feuerschauen delegieren.
+
+###### § 5 Arbeitnehmerschutz
+
+<sup>1</sup> Das Amt für Wirtschaft und Arbeit vollzieht in Zusammenarbeit mit der Schweizerischen Unfallversicherungsanstalt die Bestimmungen über den Arbeitnehmerschutz.
+
+###### § 6 Rechtspflege
+
+<sup>1</sup> Die Rechtspflege richtet sich nach dem Verwaltungsrechtspflegegesetz[^5].
+
+<sup>2</sup> Gegen Entscheide der Polizei, des Amts für Feuerschutz und des Amts für Wirtschaft und Arbeit kann Einsprache erhoben werden.
+
+###### § 7 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Vollziehungsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe vom 22. Dezember 1981[^6] ist aufgehoben.
+
+###### § 8 Inkrafttreten
+
+<sup>1</sup> Die Verordnung tritt am 1. Januar 2012 in Kraft.
+
+GS 31, 275
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 25.10.2011 | 01.01.2012 | Erlass | Erstfassung | GS 31, 275 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 25.10.2011 | 01.01.2012 | Erstfassung | GS 31, 275 |
+
+[^1]: SR 941.41
+[^2]: SR 941.411
+[^3]: BGS 111.1
+[^4]: gemäss Anhang 1 der SprstV
+[^5]: BGS 162.1
+[^6]: GS 22, 199
