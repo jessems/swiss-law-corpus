@@ -1,41 +1,71 @@
 ---
 jurisdiction: "BE"
 number: "412.111"
-title: "Verordnung über die Zuordnung der vom Kanton besoldeten Pfarrstellen an die evangelischreformierten Kirchgemeinden"
+title: "Verordnung über die Zuordnung der vom Kanton entlöhnten evangelisch-reformierten Pfarrstellen"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/118199/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/118207/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21469"
 format: "pdf"
 ---
 
 412.111
-7 décembre 2005
+19 octobre 2011
 
 Ordonnance
-concernant l’attribution des postes d’ecclésiastiques rémunérés par
-le canton aux paroisses réformées évangéliques
+concernant l'attribution des postes d'ecclésiastique réformé
+évangélique rémunérés par le canton
 Le Conseil-exécutif du canton de Berne,
-vu l’article 19a, alinéa 1 de la loi du 6 mai 1945 sur les Eglises nationales bernoises [RSB 410.11],
+vu l'article 19a, alinéa 1 de la loi du 6 mai 1945 sur les Eglises nationales bernoises (loi sur les Eglises,
+LEgl) [RSB 410.11],
 sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
 arrête:
-
-Article premier
+1. Dispositions générales
+Art. 1
 Principe
-1 A l’exception des postes concernant les ministères spéciaux, les postes d’ecclésiastiques rémunérés par
+1 Chaque poste d'ecclésiastique rémunéré par le canton est soit attribué à une paroisse, soit affecté à
 
-le canton sont attribués aux paroisses selon les critères présentés dans les articles suivants.
-2 Les paroisses faisant partie des paroisses générales sont réunies pour l’attribution de postes
+l'accomplissement de tâches spéciales.
+2 Une description de poste doit être rédigée pour chaque poste d'ecclésiastique.
 
-d’ecclésiastiques. Afin de favoriser une utilisation plus efficace des ressources, d’autres paroisses peuvent
-également être regroupées en vue d’une attribution commune des postes d’ecclésiastiques.
 Art. 2
-Nombre de paroissiens et de paroissiennes
-1 L’attribution des postes d’ecclésiastiques est régie par les valeurs de référence suivantes:
+Attribution
+Le délégué ou la déléguée aux affaires ecclésiastiques de la Direction de la justice, des affaires
+communales et des affaires ecclésiastiques attribue les postes d'ecclésiastique rémunérés par le canton
+en se fondant sur les propositions formulées par la commission préparatoire.
+Art. 3
+Commission préparatoire
+1 La commission préparatoire examine l'attribution des postes et soumet des propositions au délégué ou à
+
+la déléguée aux affaires ecclésiastiques.
+2 Elle est composée de deux représentants ou représentantes de l'autorité ecclésiastique supérieure, d'un
+
+représentant ou d'une représentante de l'Association des paroisses du canton de Berne, de la Société
+pastorale cantonale de même que des ministères pastoraux régionaux, ainsi que du délégué ou de la
+déléguée aux affaires ecclésiastiques. Elle peut inviter des experts et expertes à participer à ses séances
+avec voix consultative.
+3
+
+2. Postes d'ecclésiastique de paroisse
+Art. 4
+Postes d'ecclésiastique de paroisse
+1 Les postes d'ecclésiastique rémunérés par le canton sont attribués sur la base des données relatives au
+
+nombre de paroissiens et de paroissiennes établies par les contrôles des habitants.
+2 Afin de favoriser une utilisation plus efficace des ressources, des paroisses peuvent être regroupées en
+
+vue de l'attribution des postes d'ecclésiastique.
+3 L'attribution de postes aux paroisses faisant partie d'une paroisse générale s'effectue par le biais d'un
+
+contingent commun à la paroisse générale. Le nombre de paroissiens et de paroissiennes enregistrés
+dans la paroisse générale est déterminant.
+Art. 5
+Attribution des postes
+1 L'attribution des postes d'ecclésiastique aux paroisses est régie par les valeurs de référence suivantes:
 
 a
 
-pour les paroisses comptant jusqu’à 700 membres: 60 pour cent,
+pour les paroisses comptant jusqu'à 700 membres: 60 pour cent,
 
 b
 
@@ -47,7 +77,7 @@ pour les paroisses comptant entre 1101 et 2200 membres: 100 pour cent,
 
 d
 
-pour les paroisses comptant entre 2201 et 3000 membres: 150 pour cent
+pour les paroisses comptant entre 2201 et 3000 membres: 150 pour cent,
 
 e
 
@@ -61,115 +91,115 @@ g
 
 pour les paroisses comptant plus de 4800 membres: 50 pour cent par tranche de 1200 membres.
 
-2 Pour les paroisses alémaniques situées dans une région francophone et pour les paroisses
+2 Une augmentation ou une diminution des pour cent de poste n'est possible que si le nombre de
 
-francophones situées dans une région alémanique, les pourcentages peuvent être appliqués à des valeurs
-de référence inférieures à celles indiquées à l’alinéa 1.
-3 Dans le cas des paroisses faisant partie de paroisses générales, c’est le nombre de membres de la
+paroissiens et de paroissiennes est supérieur ou inférieur d'au moins 50 par rapport aux valeurs de
+référence.
+3 Pour assurer l'accompagnement des paroissiens et paroissiennes de langue allemande dans la partie
 
-paroisse générale qui est déterminant pour l’attribution du nombre de postes.
-Art. 3
-Attribution commune
-1 Lorsque des paroisses sont regroupées pour l’attribution des postes, elles soumettent au délégué ou à
-
-la déléguée aux affaires ecclésiastiques de la Direction de la justice, des affaires communales et des
-affaires ecclésiastiques une proposition commune de répartition des postes entre les différentes paroisses.
-2 Si les paroisses ne parviennent pas à s’entendre, le délégué ou la déléguée aux affaires ecclésiastiques
-
-réglemente la question des postes en application de l’article 2.
-Art. 4
-Suppléments de postes
-1. dus à des conditions d’accompagnement difficiles
-Les paroisses dans lesquelles les tâches d’accompagnement sont rendues nettement plus difficiles du fait
-de la topographie et de la superficie de leur territoire peuvent se voir attribuer un nombre supplémentaire
-
-de postes.
-Art. 5
-2. dus à la présence de foyers pour personnes âgées et de foyers médicalisés
-1 Les paroisses comprenant des foyers pour personnes âgées et des foyers médicalisés de plus de 100
-
-pensionnaires ont droit à environ 0,2 pour cent de poste supplémentaire par pensionnaire.
-2 Les tâches liées à l’accompagnement dans ces institutions qui sont inhérentes aux postes définis à
-
-l’alinéa 1 doivent être établies dans le cahier des charges selon les directives du délégué ou de la
-déléguée aux affaires ecclésiastiques et de l’autorité ecclésiastique supérieure.
-Art. 5a [Introduit le 14. 10. 2009]
-Ministères pastoraux régionaux et tâches spéciales
-La Direction de la justice, des affaires communales et des affaires ecclésiastiques détermine, en accord
-avec l’autorité ecclésiastique supérieure et dans le cadre des postes autorisés par le Grand Conseil, les
-postes d’ecclésiastiques qui seront attribués aux ministères pastoraux régionaux et à l’accomplissement
-de tâches spéciales.
+francophone du canton et celui des paroissiens et paroissiennes de langue française dans la partie
+germanophone du canton, il est admissible de s'écarter des valeurs de référence indiquées à l'alinéa 1.
 Art. 6
-Commission préparatoire
-Une commission composée de représentants et de représentantes de l’autorité ecclésiastique supérieure,
-des paroisses et du corps pastoral ainsi que du délégué ou de la déléguée aux affaires ecclésiastiques est
-responsable de la préparation et de l’examen de l’attribution de postes aux paroisses.
+Attribution commune
+1 Lorsque des paroisses sont regroupées pour l'attribution des postes, elles soumettent au délégué ou à
+
+la déléguée aux affaires ecclésiastiques une proposition commune de répartition des postes entre elles.
+2 Si les paroisses ne parviennent pas à s'entendre, le délégué ou la déléguée aux affaires ecclésiastiques
+
+répartit le contingent commun entre les différentes paroisses proportionnellement au nombre de
+paroissiens et de paroissiennes.
 Art. 7
-Attribution des postes
-L’attribution aux paroisses des postes d’ecclésiastiques rémunérés par le canton est effectuée par le
-délégué ou la déléguée aux affaires ecclésiastiques, qui se fonde sur les propositions de la commission
-préparatoire. Il ou elle entend les paroisses concernées.
+Attribution de postes après un regroupement de paroisses
+1 Si des paroisses se regroupent sans subvention du canton, les postes d'ecclésiastique leur sont
+
+attribués pendant une durée de cinq ans à compter de la date du regroupement selon la structure des
+paroisses telle qu'elle se présentait avant celui-ci.
+2 Si des paroisses faisant partie de paroisses générales se regroupent sans subvention du canton, les
+
+postes d'ecclésiastique leur sont attribués pendant une durée de cinq ans à compter de la date du
+regroupement selon le nombre de paroissiens et de paroissiennes enregistré avant celui-ci.
 Art. 8
-Examen périodique
-1 Les postes d’ecclésiastiques rémunérés par le canton attribués aux paroisses font l’objet d’un examen
-
-tous les six ans sur la base des données relatives au nombre de paroissiens et de paroissiennes établies
-par les contrôles des habitants; le premier examen a lieu en 2010.
-2 Une augmentation ou une diminution des pourcentages des postes d’ecclésiastiques rémunérés par le
-
-canton attribués actuellement n’est possible que si le nombre de paroissiens et de paroissiennes est
-supérieur ou inférieur d’au moins cinq pour cent aux valeurs de référence prévues à l’article 2, alinéa 1.
+Postes supplémentaires en raison de conditions d'accompagnement difficiles
+Les paroisses dans lesquelles les tâches d'accompagnement sont rendues nettement plus difficiles du fait
+de la topographie et de la superficie de leur territoire peuvent se voir attribuer un nombre supplémentaire
+de postes.
+3. Ministères spéciaux
 Art. 9
-Assignation d’autres tâches
-Si le taux d’occupation de postes doit être réduit, leurs titulaires peuvent se voir confier, dans le cadre de
-la réduction prévue, des tâches acceptables en dehors de leur paroisse.
+Etablissements médico-sociaux
+1 Les paroisses sur le territoire desquelles se trouvent des établissements médico-sociaux de plus de 100
+
+pensionnaires ont droit à 0,2 pour cent de poste supplémentaire par pensionnaire pour assurer leur
+accompagnement. Le résultat du calcul est arrondi à cinq pour cent.
+2 L'accompagnement dans les établissements médico-sociaux au sens de l'alinéa 1 doit en règle générale
+
+être effectué dans le cadre d'un poste à 20 pour cent au minimum. Les personnes assurant cet
+accompagnement doivent avoir achevé avec succès la formation «aumônerie en EMS (AS EMS)» ou une
+formation jugée équivalente. L'Eglise nationale juge de l'équivalence des autres formations.
+3 L'accompagnement pastoral dans les institutions au sens de l'alinéa 1 doit être défini dans une
+
+description de poste conformément aux directives de l'autorité ecclésiastique supérieure.
 Art. 10
-Postes à temps partiel
-1 Des postes d’ecclésiastiques peuvent être subdivisés sur décision de l’organe de nomination compétent
+Etablissements de taille plus modeste
 
-en postes à temps partiel prévoyant un taux d’occupation de 50 pour cent au minimum.
-2 Des postes dont le taux d’occupation est inférieur à 50 pour cent peuvent être prévus à la condition
-
-qu’ils résultent d’une répartition formelle conformément à l’article 11 ou qu’ils soient confiés à un
-desservant ou à une desservante.
+Lorsque l'accompagnement dans les établissements médico- sociaux doit être assuré à raison de plus de
+100 pensionnaires pour un poste à 100 pour cent rémunéré par le canton, la paroisse concernée peut
+recevoir 0,1 pour cent de poste supplémentaire par pensionnaire. Le résultat du calcul est arrondi à cinq
+pour cent.
 Art. 11
-Partage formel de postes
-1 L’organe de nomination compétent peut partager des postes de manière formelle. Cette décision
-
-requiert l’approbation du délégué ou de la déléguée aux affaires ecclésiastiques, qui se prononce en
-
-accord avec l’autorité ecclésiastique supérieure. De tels partages dans des paroisses qui ne comptent
-qu’un seul poste d’ecclésiastique ne peuvent être effectués que de manière formelle.
-2 La démission donnée par l’un ou l'une des titulaires d’un poste partagé de manière formelle vaut
-
-également pour l’autre titulaire. Ce dernier ou cette dernière doit pouvoir disposer pour son départ d’un
-délai compris entre neuf et douze mois dès la date de la décision. L’alinéa 3 est réservé.
-3 Si le conseil de paroisse souhaite maintenir la répartition formelle du poste et poursuivre les rapports de
-
-travail avec le ou la titulaire non démissionnaire, le poste doit faire l’objet d’une mise au concours régulière
-pour la part devenue vacante; une procédure de réélection au sens de l’article 18 de l’ordonnance du 8
-mai 1996 sur l’élection des ecclésiastiques [Abrogée par O du 31. 5. 2006 sur l'élection des ecclésiastiques;
-RSB 410.131] doit être organisée pour celui ou celle des titulaires qui souhaite conserver son poste partiel.
+Tâches spéciales
+Le délégué ou la déléguée aux affaires ecclésiastiques peut décider, en accord avec l'autorité
+ecclésiastique supérieure et dans le cadre des postes autorisés par le Grand Conseil, d'affecter des
+postes d'ecclésiastique à l'accomplissement de tâches spéciales.
+4. Examen
 Art. 12
-Obligation de résidence
-Les titulaires de postes à temps partiel peuvent également être tenus d’occuper le logement de fonction
-prévu. Lorsqu'aucun logement de fonction n’est disponible en raison d’un partage de poste, ils ne peuvent
-formuler aucune prétention à cet égard.
+Examen de l'attribution
+1 L'attribution des postes d'ecclésiastique doit faire l'objet d'un examen tous les dix ans ou à l'occasion
+
+d'une vacance de poste sur la base des données relatives au nombre de paroissiens et de paroissiennes
+établies par les contrôles des habitants.
+2 Dans les paroisses et les paroisses générales de plus de 15 000 paroissiens et paroissiennes, un
+
+examen général a lieu tous les cinq ans à la place de l'examen intervenant à l'occasion d'une vacance de
+poste.
+3 Si un examen au sens de l'alinéa 1 donne lieu à un ajustement des pour cent de poste attribués à une
+
+paroisse ou à une paroisse générale, celui-ci a lieu au plus tôt après trois ans.
 Art. 13
-Abrogation d’un acte législatif
-L’ordonnance du 8 mai 1996 concernant l’attribution des postes d’ecclésiastiques rémunérés par le
-canton aux paroisses réformées évangéliques (RSB 412.111) est abrogée.
+Résiliation des rapports de travail pour cause de suppression de postes
+1 Si une diminution des pour cent de poste attribués donne lieu à une résiliation des rapports de travail en
+
+proportion de cette diminution, la décision de résiliation du conseil de paroisse doit comprendre un délai de
+résiliation d'au moins deux ans.
+2 A la suite d'une suppression de poste, le délégué ou la déléguée aux affaires ecclésiastiques soutient la
+
+personne concernée conformément aux principes de l'ordonnance du 20 avril 2005 sur le placement du
+personnel (OPlac) [RSB 153.011.2] .
+5. Dispositions transitoires et dispositions finales
 Art. 14
+Dispositions transitoires
+1 Le droit aux postes attribués en sus des valeurs ordinaires à la suite d'un regroupement de paroisses au
+
+sens de l'article 7 et existant au moment de l'entrée en vigueur de la présente ordonnance expire au 31
+décembre 2018.
+2 Les examens des attributions intervenant à l'occasion d'une vacance de poste au sens de l'article 12 ont
+
+lieu à partir du 1er janvier 2014.
+3 Le prochain examen général au sens de l'article 12 est fixé au 30 juin 2015 pour les paroisses et les
+
+paroisses générales de plus de 15 000 paroissiens et paroissiennes et au 30 juin 2020 pour toutes les
+autres paroisses.
+Art. 15
+Abrogation d'un acte législatif
+L'ordonnance du 7 décembre 2005 concernant l'attribution des postes d'ecclésiastiques rémunérés par le
+canton aux paroisses réformées évangéliques (RSB 412.111) est abrogée.
+Art. 16
 Entrée en vigueur
-La présente ordonnance entre en vigueur le 1er mars 2006.
-Berne, le 7 décembre 2005
+La présente ordonnance entre en vigueur le 1er janvier 2012.
+Berne, le 19 octobre 2011
+
 Au nom du Conseil-exécutif,
-le président: Annoni
+le président: Pulver
 le chancelier: Nuspliger
 Appendice
-7.122005 O
-ROB 06–27; en vigueur dès le 1. 3. 2006
-Modification
-14.10.2009 O
-ROB 09–119; O sur l’adaptation d’ordonnances à la réforme de l’administration cantonale décentralisée;
-en vigueur dès le 1. 1. 2010
+19.10.2011 O
+ROB 11–113: en vigueur dès le 1. 1. 2012
