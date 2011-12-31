@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/163"
 title: "Ausführungsbestimmungen vom 7. Juni 1999 zur Eisenbahn-Netzzugangsverordnung (AB-NZV)"
 short: "AB-NZV"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/163/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-163-20100101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/163/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-163-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,9 +16,9 @@ zur Eisenbahn-Netzzugangsverordung
 742.122.4
 
 (AB-NZV)
-vom 7. Juni 1999 (Stand am 1. Januar 2010)
+vom 7. Juni 1999 (Stand am 1. Januar 2012)
 
-Das Bundesamt für Verkehr (Bundesamt),
+Das Bundesamt für Verkehr (BAV),
 gestützt auf die Artikel 10 und 19 der Eisenbahn-Netzzugangsverordnung
 vom 25. November 19981 (NZV),
 verordnet:
@@ -29,11 +29,11 @@ Mindestpreis
 1 Der Mindestpreis setzt sich zusammen aus:
 
 a.2 dem Anteil für den Energieverbrauch, berechnet wie folgt:
-1. 11,9 Rp./kWh für den Bezug ab Fahrdraht zwischen 6 Uhr und 22 Uhr
+1.3 13,1 Rp./kWh für den Bezug ab Fahrdraht zwischen 6 Uhr und 22 Uhr
 (Hochtarif); zwischen 22 Uhr und 6 Uhr wird dieser Ansatz mit dem
 Faktor 0,64 multipliziert (Niedertarif),
 2. 0,3 Rp./Bruttotonnenkilometer (Btkm) für Züge mit thermischer Traktion auf elektrifizierten Strecken, ausgenommen Versuchsfahrten, Fahrten mit historischen Fahrzeugen und Dienstzüge von Infrastrukturbetreiberinnen;
-b.3 dem Anteil für den leistungsabhängigen Unterhalt der Fahrbahn, berechnet
+b.4 dem Anteil für den leistungsabhängigen Unterhalt der Fahrbahn, berechnet
 wie folgt:
 1. 0,2 Rp./Btkm für Bahnen mit leichtem Oberbau,
 2. 0,25 Rp./Btkm für alle anderen Bahnen;
@@ -49,9 +49,8 @@ berechnet wie folgt:
 1. Fr. 5.00 in grossen Knotenbahnhöfen,
 2. Fr. 3.00 in den übrigen Knotenbahnhöfen;
 
-e.4 dem Anteil für den leistungsabhängigen Unterhalt der elektrischen Anlagen,
+e.5 dem Anteil für den leistungsabhängigen Unterhalt der elektrischen Anlagen,
 der 13 Rp./Zkm beträgt und für Züge mit thermischer Traktion entfällt;
-
 AS 2000 1037
 1
 SR 742.122
@@ -59,26 +58,31 @@ SR 742.122
 Fassung gemäss Ziff. I der V des BAV vom 27. Okt. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 5815).
 3
-Fassung gemäss Ziff. I der V des BAV vom 14. Nov. 2006 (AS 2006 4801).
+Fassung gemäss Ziff. I der V des BAV vom 4. März 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 1249).
 4
+Fassung gemäss Ziff. I der V des BAV vom 14. Nov. 2006 (AS 2006 4801).
+5
 Eingefügt durch Ziff. I der V des BAV vom 14. Nov. 2006 (AS 2006 4801).
 
 1
 
 742.122.4
-f.5
+f.6
 
 Eisenbahnen
 
 dem Anteil für den leistungsabhängigen Unterhalt der Anlagen für Betrieb,
 Unterhalt, Alarm und Rettung in Eisenbahntunnels von mindestens
-30 Kilometer Länge; der Ansatz beträgt Fr. 2.00/Zkm;6
+30 Kilometer Länge; der Ansatz beträgt Fr. 2.00/Zkm;7
 
-g.7 dem Zuschlag für Simplon-Intermodal-Züge und Grossprofilzüge; der
+g.8 dem Zuschlag für Simplon-Intermodal-Züge und Grossprofilzüge; der
 Ansatz beträgt Fr. 300.00 pro Zug.
-2 Das Bundesamt bewilligt den Gleichstrombahnen einen abweichenden Energie-
+2 Das
 
-preis, wenn die abweichenden Kosten nachgewiesen werden.
+BAV bewilligt den Gleichstrombahnen einen abweichenden Energiepreis,
+wenn die abweichenden Kosten nachgewiesen werden.
+
 3 Der
 
 Energieverbrauch wird durch die Netzbenutzerin gemessen. Sie muss die
@@ -89,7 +93,7 @@ in gleicher Zusammensetzung zu gleichen Fahrzeiten wiederholt geführt werden,
 können Referenzmessungen im Normalbetrieb durchgeführt werden. Unterbleibt
 eine Messung, so legt die Infrastrukturbetreiberin die Verbrauchssätze je Zugskategorie bezogen auf die Btkm fest. Sie kann einen einheitlichen Satz je Zugskategorie
 und Netzbenutzerin festlegen, der die Verteilung auf die Hoch- und Niedertarifzeiten
-berücksichtigt.8
+berücksichtigt.9
 
 Art. 2
 
@@ -124,10 +128,10 @@ Zusatzleistungen
 
 angeboten werden, sind in Anhang 2 aufgeführt.
 
-5
 6
 7
 8
+9
 
 2
 
@@ -166,26 +170,26 @@ können am Sitz der Unternehmung eingesehen werden;
 
 b.
 
-liegen beim Bundesamt öffentlich auf; und
+liegen beim BAV öffentlich auf; und
 
 c.
 
 sind den Interessenten auf Verlangen von der Unternehmung zuzustellen
 oder auf einer Internet-Homepage zur Verfügung zu stellen.
 
-2 Die Homepage-Adressen sind dem Bundesamt mitzuteilen, welches sie als Links
+2 Die Homepage-Adressen sind dem BAV mitzuteilen, welches sie als Links auf
 
-auf seiner Homepage aufführt.
+seiner Homepage aufführt.
 3 Für die von den Infrastrukturbetreiberinnen festzulegenden Preise sind die Berech-
 
 nungsgrundlagen bekannt zu geben.
-Art. 4a9
+Art. 4a10
 
 Übergangsbestimmungen zur Änderung vom 9. Oktober 2001
 
 Die Änderungen vom 9. Oktober 2001 gelten ab 1. Januar 2002, für nach Artikel 6
-der Abgeltungsverordnung vom 18. Dezember 199510 bestellte Leistungen des Personenverkehrs ab 1. Januar 2003.
-Art. 4b11
+der Abgeltungsverordnung vom 18. Dezember 199511 bestellte Leistungen des Personenverkehrs ab 1. Januar 2003.
+Art. 4b12
 
 Übergangsbestimmung zur Änderung vom 3. September 2007
 
@@ -198,13 +202,13 @@ Inkrafttreten
 Diese Ausführungsbestimmungen treten rückwirkend auf den 1. Januar 1999 in
 Kraft.
 
-9
 10
 11
+12
 
 Eingefügt durch. Ziff. I der V des BAV vom 9. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2002 196).
-SR 742.101.1
+[AS 1996 443, 1999 1070 Art. 28 Ziff. 1. AS 2009 5981 Art. 26 Bst. a]
 Eingefügt durch Ziff. I der V des BAV vom 24. Sept. 2007, in Kraft seit 1. Nov. 2007
 (AS 2007 4655).
 
@@ -214,16 +218,16 @@ Eingefügt durch Ziff. I der V des BAV vom 24. Sept. 2007, in Kraft seit 1. Nov.
 
 Eisenbahnen
 
-Anhang 112
-(Art. 2 Abs. 3)
-Als grosse Knoten im Sinne von Artikel 2 Absatz 2 gelten:
+Anhang 113
+( (Art. 2 Abs. 3)
+Als grosse Knotenbahnhöfe im Sinne von Artikel 2 Absatz 2 gelten:
 Normalspur:
 Basel PB
 Basel RB
 Basel Badischer Bahnhof
 Bellinzona
 Bern
-Biel (PB/RB) (N)
+Biel/Bienne (PB/RB) (N)
 Brugg AG
 Chiasso (PB/RB)
 Effretikon
@@ -244,13 +248,13 @@ Thun
 Wil (N)
 Winterthur
 Zürich Altstetten
-Zürich Hauptbahnhof
+Zürich HB
 Zürich Oerlikon
 Zürich RBL
 Schmalspur:
 keine
 
-Als Knoten im Sinne von Artikel 2 Absatz 1 gelten:
+Als Knotenbahnhöfe im Sinne von Artikel 2 Absatz 1 gelten:
 Normalspur:
 Aarau (N)
 Arth-Goldau
@@ -279,15 +283,13 @@ Kreuzlingen
 Landquart (N)
 Langenthal (N)
 Langnau
-Lugano (N)
-Lyss
-Martigny (N)
-12
+
+13
 
 4
 
+Martigny (N)
 Morges (N)
-Oberwinterthur
 Payerne
 Pfäffikon SZ
 Pratteln
@@ -314,16 +316,14 @@ Yverdon (N)
 Ziegelbrücke
 Zofingen
 Zug
-Zürich Giesshübel
-Zweisimmen (N)
 
-Fassung gemäss Ziff. II der V des BAV vom 27. Okt. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5815).
+Fassung gemäss Ziff. II der V des BAV vom 4. März 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 1249).
 
 Ausführungsbestimmungen zur Netzzugangsverordnung
 
-742.122.4
-
+Lugano (N)
+Lyss
 Schmalspur:
 Chur (S)
 Interlaken Ost (S)
@@ -331,13 +331,18 @@ Landquart (S)
 Luzern (S)
 Samedan (S)
 
+742.122.4
+
+Zürich Giesshübel
+Zweisimmen (N)
+
 5
 
 742.122.4
 
 Eisenbahnen
 
-Anhang 213
+Anhang 214
 (Art. 3 Abs. 1)
 Als Rangierbahnhöfe gelten:
 Basel RB
@@ -348,7 +353,7 @@ Däniken
 Lausanne Triage
 RB Limmattal (einschliesslich Rangieranlage Zürich Mülligen)
 
-13
+14
 
 6
 
@@ -358,7 +363,7 @@ Fassung gemäss Ziff. II der V des BAV vom 27. Okt. 2009, in Kraft seit 1. Jan. 
 Ausführungsbestimmungen zur Netzzugangsverordnung
 
 742.122.4
-Anhang 314
+Anhang 315
 (Art. 3 Abs. 3)
 
 Ein 24-Stunden-Betrieb gilt für die Strecken:
@@ -370,7 +375,7 @@ Basel (Grenze) – Olten – Bern – Thun – Brig
 Basel (Grenze) – Bözberg – Othmarsingen – Rotkreuz – Giubiasco – Chiasso (Grenze)
 Giubiasco – Pino (Grenze)
 
-14
+15
 
 Fassung gemäss Ziff. II der V des BAV vom 9. Okt. 2001, unter dem Vorbehalt gemäss
 Art. 4a in Kraft seit 1. Jan. 2002 (AS 2002 196).
