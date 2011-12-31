@@ -3,16 +3,16 @@ jurisdiction: "AI"
 number: "450.010"
 title: "Verordnung über den Natur- und Heimatschutz"
 lang: "de"
-version: "2006-10-23"
-source: "https://www.lexfind.ch/tolv/187622/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/3732/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1108"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 1
 
-481
+450.010
 
 Verordnung über den Natur- und Heimatschutz (VNH)
 vom 13. März 19891
@@ -41,8 +41,9 @@ Schutzmassnahmen
 
 2
 
-Naturschutzgebiete und Einzelobjekte können auch durch Vereinbarung mit dem
-Grundeigentümer* geschützt werden.
+Naturschutzgebiete und Einzelobjekte können auch durch eine Vereinbarung mit
+dem Grundeigentümer* und dem Bewirtschafter geschützt werden. Diese ist im
+Grundbuch anzumerken.
 3
 
 Anordnungen sind so zu treffen, dass die Rechte des Eigentümers oder Bewirtschafters nicht mehr als notwendig beschränkt werden.
@@ -53,22 +54,21 @@ pädagogischer Wert, Lage und Verteilung.
 Art. 3
 1
 
-Kanton und Bezirke haben bei der Erfüllung ihrer Aufgaben die Gesichtspunkte des
-Natur- und Heimatschutzes zu beachten. Die kantonalen Fachstellen übernehmen
-die Beratung und stellen geeignete Unterlagen zur Verfügung.
-1 Mit Revisionen vom 18. Juni 1990, 11. September 2000, 19. November 2001, 24. November 2003
-und 23. Oktober 2006.
+Kanton und Bezirke haben bei der Erfüllung ihrer Aufgaben die Gesichtspunkte
+des Natur- und Heimatschutzes zu beachten. Die kantonalen Fachstellen übernehmen die Beratung und stellen geeignete Unterlagen zur Verfügung.
+1 Mit Revisionen vom 18. Juni 1990, 11. September 2000, 19. November 2001, 24. November 2003,
+23. Oktober 2006 und 5. Dezember 2011.
 2 Titel ergänzt und Ingress abgeändert durch GrRB vom 23. Oktober 2006.
-3 Abs. 2 mit Fussnote ergänzt durch GrRB vom 23. Oktober 2006.
+3 Abgeändert (Abs. 2) durch GrRB vom 5. Dezember 2011 (Inkrafttreten: 1. Januar 2012).
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Aufgaben von
 Kanton und
 Bezirken
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 
-481
+450.010
 
 2
 
@@ -90,12 +90,12 @@ Art. 5
 Schutzziel
 
 Die Landschaftsschutzzone dient der Erhaltung des Landschaftsbildes und der dieses prägenden Elemente.
+Art. 6
 
 Rechtswirkung
 
 1
 
-Art. 6
 Die Landschaftsschutzzone ist eine überlagernde Zone (Art. 15 Abs. 2 BauG). Die
 grundsätzliche Zulässigkeit von Bauten und Anlagen richtet sich nach den Bestimmungen für die jeweilige Grundnutzungszone.
 2
@@ -111,8 +111,7 @@ III. Ortsbildschutzzonen
 Art. 7
 Begriff
 
-Besonders schöne und historisch bedeutsame Gebäude, Freiräume, Gebäudegruppen, Strassenzüge, Siedlungsteile oder Siedlungen werden Ortsbildschutzzonen
-zugewiesen.
+Besonders schöne und historisch bedeutsame Gebäude, Freiräume, Gebäudegruppen, Strassenzüge, Siedlungsteile oder Siedlungen werden Ortsbildschutzzonen zugewiesen.
 Art. 81
 
 Rechtswirkung
@@ -124,14 +123,14 @@ Die Ortsbildschutzzone ist eine überlagernde Zone (Art. 15 Abs. 2 BauG).
 2
 
 Im Ortsbildschutzplan können verschiedene Kategorien von Schutzobjekten und
-Schutzbereichen mit abgestuften Schutzbestimmungen, welche in einem Reglement
-aufzuführen sind, festgelegt werden.
-1 Abs. 3 ergänzt durch GrRB vom 23. Oktober 2006.
+Schutzbereichen mit abgestuften Schutzbestimmungen, welche in einem Reglement aufzuführen sind, festgelegt werden.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+1 Abgeändert (Abs. 3) durch GrRB vom 23. Oktober 2006.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 3
 
-481
+450.010
 
 3
 
@@ -168,7 +167,7 @@ Art. 102
 In Naturschutzzonen sind Nutzungen und Massnahmen, die den Lebensraum der
 darin vorkommenden Pflanzen und Tiere beeinträchtigen, unzulässig. Insbesondere
 sind untersagt:
-a) Terrainveränderungen mit Ausnahme des Torfstiches in massigem Umfange;
+a) Terrainveränderungen;
 b) Materialablagerungen aller Art;
 c) das Beseitigen von Schilf, Hecken, Feld- und Ufergehölzen;
 d) das Aufforsten;
@@ -181,34 +180,36 @@ In Hochmooren ist der Weidgang verboten, in den übrigen Naturschutzzonen im
 bisherigen Umfange gestattet.
 3
 
-Bauten und Anlagen können nur bewilligt werden, wenn die land- und forstwirtschafliche Nutzung der Naturschutzzone dies unbedingt erfordert und die Baute
+Bauten und Anlagen können nur bewilligt werden, wenn die land- und forstwirtschaftliche Nutzung der Naturschutzzone dies unbedingt erfordert und die Baute
 oder Anlage nicht ausserhalb der Schutzzone erstellt werden kann.
 
-1 Abs. 2 lit. a abgeändert durch GrRB vom 23. Oktober 2006.
-2 Abgeändert und bisheriger Abs. 4 aufgehoben durch GrRB vom 18. Juni 1990.
+1 Abgeändert (Abs. 2 lit. a und Abs. 1 lit. a) durch GrRB vom 23. Oktober 2006 und vom 5. Dezember
+2011.
+2 Aufgehoben (Abs. 4) durch GrRB vom 18. Juni 1990. Abgeändert (Abs. 1 lit. a) durch GrRB vom
+5. Dezember 2011 (Inkrafttreten: 1. Januar 2012).
 
 Rechtswirkung
 im Allgemeinen
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 
-481
+450.010
 
 4
 
-Art. 11
+Art. 111
 Besondere Bestimmungen für
 Feuchtgebiete
 
-In Feuchtgebieten (Mooren, Streuewiesen) ist untersagt:
-a) das Neuanlegen und Erweitern von Drainagen und Entwässerungen;
+In Naturschutz- und Pufferzonen ist untersagt:
+a) das Neuanlegen, Erweitern und Ersetzen von Drainagen und Entwässerungen;
 b) das Ausbringen von natürlichen oder künstlichen Düngemitteln.
+Art. 12
 
 Düngevorschriften für Trockengebiete und Magerwiesen
 
 1
 
-Art. 12
 Auf Trockenstandorten und Riedwiesen ist das Ausbringen von Düngemitteln untersagt.
 2
 
@@ -235,13 +236,14 @@ Schutzziel
 
 1
 
-Die Ufer aller Wasserflächen und Wasserläufe sind in ihrem natürlichen Bestand zu
-erhalten und schonend zu bewirtschaften. Vorbehalten bleiben notwendige Vorkehren gemäss der Bundesgesetzgebung über die Wasserbaupolizei.
+Die Ufer aller Wasserflächen und Wasserläufe sind in ihrem natürlichen Bestand
+zu erhalten und schonend zu bewirtschaften. Vorbehalten bleiben notwendige Vorkehren gemäss der Bundesgesetzgebung über die Wasserbaupolizei.
 2
 
-AIs Ufer gilt bei Fliessgewässern ein Landstreifen von 2 m Breite, gemessen ab der
-Uferkrone, bei Seen ein solcher von 20 m Breite, gemessen ab der höchsten Wassergrenze. Von jedermann begehbare Fussweganlagen sind zulässig.
-Art. 161
+AIs Ufer gilt bei Fliessgewässern ein Landstreifen von 2 m Breite, gemessen ab
+der Uferkrone, bei Seen ein solcher von 20 m Breite, gemessen ab der höchsten
+Wassergrenze. Von jedermann begehbare Fussweganlagen sind zulässig.
+Art. 162
 Bewirtschaftung
 
 1
@@ -251,12 +253,13 @@ oder Giftstoffen auf die Ufer offener Gewässer ist gemäss der Verordnung zur R
 Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung,
 ChemRRV) vom 18. Mai 2005 untersagt.
 
-1 Abs. 1 abgeändert durch GrRB vom 23. Oktober 2006.
+1 Abgeändert durch GrRB vom 5. Dezember 2011 (Inkrafttreten: 1. Januar 2012).
+2 Abgeändert (Abs. 1) durch GrRB vom 23. Oktober 2006.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 5
 
-481
+450.010
 
 2
 
@@ -293,15 +296,13 @@ Wiederansiedlung
 Art. 212
 1
 
-Die Standeskommission erlässt als Anhang zu dieser Verordnung Listen vollständig
-oder teilweise geschützter Pflanzen und Tiere.
+Die Standeskommission erlässt als Anhang zu dieser Verordnung Listen vollständig oder teilweise geschützter Pflanzen und Tiere.
 
 Artenverzeichnisse
 
 2
 
-Die geschützten Arten sind der Bevölkerung und den Touristen in geeigneter Weise
-bekanntzumachen.
+Die geschützten Arten sind der Bevölkerung und den Touristen in geeigneter Weise bekanntzumachen.
 Art. 22
 1
 
@@ -312,16 +313,16 @@ organisierte Veranstaltungen sowie das gewerbliche Sammeln ist im ganzen Kantons
 Die Standeskommission kann für wissenschaftliche sowie für Lehr- und Heilzwecke
 befristete Ausnahmen bewilligen. Diese sind nach Gebiet, Zeit und Menge zu be-
 
-1 Bisheriger zweiter Satz aufgehoben durch GrRB vom 23. Oktober 2006.
-2 Abgeändert (Abs. 1) durch GrRB vom 19. November 2001. Bisheriger Abs. 3 aufgehoben durch
-GrRB vom 23. Oktober 2006.
+1 Abgeändert durch GrRB vom 23. Oktober 2006.
+2 Abgeändert (Abs. 1) durch GrRB vom 19. November 2001. Aufgehoben (Abs. 3) durch GrRB vom
+23. Oktober 2006.
 
 Pflanzen- und
 Pilzschutz
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 
-481
+450.010
 
 6
 
@@ -338,14 +339,19 @@ Sammelgut den Aufsichtsorganen vorzuweisen.
 Exkursionen von Botanischen- und Pilzvereinen sowie Schulen gelten dann nicht
 als organisierte Veranstaltungen im Sinne von Abs. 1 dieses Artikels, wenn die gesammelten Pflanzen oder Pilze nur der Ausbildung oder Forschung dienen.
 Art. 231
-1
-
 Pflücken von
 geschützten
 Pflanzen und
 Pilzen
 
+1
+
 Das Ausgraben, Pflücken oder Mitführen der in der «Liste der vollständig geschützten Pflanzen» (Anhang) aufgeführten Arten ist im ganzen Kantonsgebiet untersagt.
+2
+
+In Bezug auf die «Liste der teilweise geschützten Pflanzen» (Anhang) ist das sorgfältige Pflücken von bis zu drei Blütentrieben, Fruchttrieben oder Zweigen gestattet,
+sofern die Art am betreffenden Standort nicht gefährdet wird.
+Art. 24
 
 Pflücken von
 ungeschützten
@@ -353,11 +359,6 @@ Pflanzen
 
 1
 
-2
-
-In Bezug auf die «Liste der teilweise geschützten Pflanzen» (Anhang) ist das sorgfältige Pflücken von bis zu drei Blütentrieben, Fruchttrieben oder Zweigen gestattet,
-sofern die Art am betreffenden Standort nicht gefährdet wird.
-Art. 24
 Ausserhalb von Natur- und Artenschutzgebieten dürfen von ungeschützten Pflanzen in vernünftigem Mass Sträusse gepflückt sowie Früchte oder Pflanzenteile zum
 Genuss oder zu Heilzwecken gesammelt werden.
 2
@@ -396,13 +397,13 @@ in denen jedes Pflücken und Sammeln von Pilzen untersagt ist.
 Für wissenschaftliche Zwecke ist das Pflücken einzelner Exemplare auch in
 Schonzeiten gestattet.
 
-1 Abs. 2 abgeändert durch GrRB vom 23. Oktober 2006.
+1 Abgeändert (Abs. 2) durch GrRB vom 23. Oktober 2006.
 2 Abgeändert (Abs. 1) und aufgehoben (Abs. 2) durch GrRB vom 19. November 2001.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 7
 
-481
+450.010
 
 Art. 271
 1
@@ -440,10 +441,9 @@ Beschlagnahmung
 VII. Objektschutz
 Art. 29
 Schützenswerte Objekte sind insbesondere:
-a) Naturobjekte mit besonderem Schönheits- oder Seltenheitswert wie Einzelbäume, Baumgruppen, Hecken, Feldgehölze, Waldränder, Quellen, Wasserfälle,
-Höhlen, geologische Aufschlüsse und Formationen, erratische Blöcke, Fundstellen von Mineralien, Weiher;
-b) Kulturobjekte wie Gebäude, Stätten und Einrichtungen, soweit sie von besonderem historischen, kunstgeschichtlichen, architektonischen oder handwerklichen
-Wert sind.
+a) Naturobjekte mit besonderem Schönheits- oder Seltenheitswert wie Einzelbäume, Baumgruppen, Hecken, Feldgehölze, Waldränder, Quellen, Wasserfälle, Höhlen, geologische Aufschlüsse und Formationen, erratische Blöcke,
+Fundstellen von Mineralien, Weiher;
+b) Kulturobjekte wie Gebäude, Stätten und Einrichtungen, soweit sie von besonderem historischen, kunstgeschichtlichen, architektonischen oder handwerklichen Wert sind.
 
 Schutzziele und
 Begriffe
@@ -453,13 +453,13 @@ Art. 30
 
 Das Schutzregister enthält für jedes geschützte Objekt mindestens eine knappe
 Umschreibung und Wertung des Objektes, das Schutzziel und besondere Schutzmassnahmen.
-1 Abs. 5 abgeändert durch GrRB vom 23. Oktober 2006.
+1 Abgeändert (Abs. 5) durch GrRB vom 23. Oktober 2006.
 
 Schutzregister
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 
-481
+450.010
 
 8
 
@@ -491,9 +491,8 @@ bei Naturobjekten
 
 Alle Massnahmen, die an registrierten Naturobjekten oder an ihrer unmittelbaren
 Umgebung tatsächliche Veränderungen bewirken oder diese in ihrer Eigenart oder
-Wirkung beeinträchtigen, sind bewilligungspflichtig, insbesondere das Entfernen von
-geschützten Einzelbäumen, Baumgruppen, Hecken, Ufer- und anderen Gehölzen
-sowie des Waldmantels.
+Wirkung beeinträchtigen, sind bewilligungspflichtig, insbesondere das Entfernen
+von geschützten Einzelbäumen, Baumgruppen, Hecken, Ufer- und anderen Gehölzen sowie des Waldmantels.
 Art. 33
 
 bei Kulturobjekten
@@ -519,19 +518,21 @@ die Standeskommission.
 
 Aufsichtsorgane für geschützte Gebiete, Objekte und Arten sind die jeweiligen Polizei-, Forst-, Jagd- und Fischereiaufsichtsorgane. Die Standeskommission kann im
 Einvernehmen mit den Bezirken freiwillige Naturschutzaufseher einsetzen. Aufsichtsorgane müssen sich bei der Vornahme einer Amtshandlung ausweisen.
-1 Abs. 1 abgeändert durch GrRB vom 23. Oktober 2006.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+1 Abgeändert (Abs. 1) durch GrRB vom 23. Oktober 2006.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 9
 
-481
+450.010
 
-Art. 35
-Vereinbarungen mit Grundeigentümern werden vom Bezirksrat oder von der Feuerschaukommission getroffen bzw. erlassen.
+Art. 351
+Vereinbarungen mit Grundeigentümern und Bewirtschaftern werden vom Bezirksrat
+oder von der Feuerschaukommission getroffen.
 
 Vereinbarungen
 
-Art. 361
+Art. 362
 1
 
 Das Baubewilligungsverfahren richtet sich grundsätzlich nach Art. 65 ff. BauG.
@@ -539,8 +540,8 @@ Das Baubewilligungsverfahren richtet sich grundsätzlich nach Art. 65 ff. BauG.
 2
 
 Im Feuerschaukreis Appenzell verfügt die Feuerschaukommission Auflagen und
-Bedingungen, die zu Beitragsleistungen nach dieser Verordnung führen können, nur
-nach Rücksprache mit der Bezirksbehörde der gelegenen Sache.
+Bedingungen, die zu Beitragsleistungen nach dieser Verordnung führen können,
+nur nach Rücksprache mit der Bezirksbehörde der gelegenen Sache.
 
 Baubewilligungen
 
@@ -549,38 +550,42 @@ Baubewilligungen
 Bei Bauvorhaben in Landschafts- und Ortsbildschutzzonen sowie an Kulturobjekten
 können die Baubewilligungsbehörden das Anbringen von Bemusterungen verfügen,
 die in Struktur und Farbe verbindlich sind.
-Art. 372
+Art. 373
 Art. 38
 Die Standeskommission wählt eine Denkmalpflegekommission von mindestens drei
 Mitgliedern und bestimmt deren Aufgabenbereiche.
 
 Denkmalpflegekommission
 
-Art. 393
+Art. 394
 Die kantonale Fachstelle für Landschafts- und Naturschutz ist das Oberforstamt,
 diejenige für Heimatschutz sowie Denkmalpflege das Kulturamt.
 
 Fachstellen
 
 IX. Beiträge der öffentlichen Hand
-Art. 40
+Art. 405
 1
 
-An die Pflege von Flächen in Naturschutzzonen und an die Renovation von registrierten Kulturobjekten leisten der Kanton und die Bezirke angemessene Beiträge.
+An die Pflege und den Unterhalt von Naturschutz- und Pufferzonen leistet der Kanton angemessene Beiträge.
 2
 
-Der Kanton und die Bezirke können an weitere, im Rahmen der Zielsetzungen dieser Verordnung liegende Massnahmen Beiträge leisten, sofern damit erhebliche
-Kosten verbunden sind.
+An die Renovation von registrierten Kulturobjekten leisten der Kanton und die Bezirke angemessene Beiträge.
+3
 
-1 Abs. 1 abgeändert und Abs. 2 ergänzt durch GrRB vom 23. Oktober 2006.
-2 Aufgehoben durch GrRB vom 24. November 2003.
-3 Geändert durch GrRB vom 11. September 2000.
+Der Kanton und die Bezirke können an weitere, im Rahmen der Zielsetzungen dieser Verordnung liegende Massnahmen Beiträge leisten, sofern diese mit erheblichen Kosten verbunden sind.
+
+1 Abgeändert durch GrRB vom 5. Dezember 2011 (Inkrafttreten: 1. Januar 2012).
+2 Abgeändert (Abs. 1 und 2) durch GrRB vom 23. Oktober 2006.
+3 Aufgehoben durch GrRB vom 24. November 2003.
+4 Abgeändert durch GrRB vom 11. September 2000.
+5 Abgeändert durch GrRB vom 5. Dezember 2011 (Inkrafttreten: 1. Januar 2012).
 
 Grundsatz
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 
-481
+450.010
 
 10
 
@@ -589,21 +594,56 @@ Beiträge an Naturschutzzonen
 
 1
 
-Die Grundeigentümer von Gebieten in Naturschutzzonen erhalten als Abgeltung für
-die mit der Unterschutzstellung verbundenen Bewirtschaftungsauflagen und Pflegemassnahmen nach Art. 10–14 dieser Verordnung einen jährlichen Beitrag.
-Dieser beträgt:
-a) Fr. 60.— je ha für Gebiete, die nicht bewirtschaftet werden sowie für Naturschutzzonen und Weiden in Gemeinalpen;
-b) Fr. 120.— je ha für Weiden und Pufferzonen;
-c) Fr. 250.— je ha für Magerwiesen und für im Rahmen von Einzelvereinbarungen
-der Futterfläche zuzurechnenden Riedwiesen und Trockenstandorte;
-d) Fr. 600.— je ha für Feuchtgebiete, Trockenstandorte und Riedwiesen.
+Als Abgeltung für die mit der Unterschutzstellung verbundenen Bewirtschaftungsauflagen und Pflegemassnahmen nach Art. 9 bis 14 werden jährliche Beiträge geleistet. Die Auszahlung erfolgt je hälftig an den Grundeigentümer und den Bewirtschafter.
 2
 
-Bei weiteren Bewirtschaftungsauflagen gemäss Art. 14 dieser Verordnung kann ein
-Entschädigungszuschlag bis 20 Prozent je ha gewährt werden.
+Pro Hektare wird bezahlt:
+mit Vertrag,
+in Franken
+nationale regionale
+Objekte
+Objekte
+
+Gebiete, die nicht bewirtschaftet werden, sowie
+Naturschutzzonen und Weiden in Gemeinalpen
+Übrige Weiden und Pufferzonen
+Magerwiesen und im Rahmen von Einzelvereinbarungen der Futterfläche zuzurechnende Riedwiesen
+und Trockenstandorte
+Feuchtgebiete, Trockenstandorte und Riedwiesen
+
+ohne Vertrag,
+in Franken
+nationale regionale
+Objekte
+Objekte
+
+275
+550
+
+120
+240
+
+110
+220
+
+60
+120
+
+1'200
+2'800
+
+500
+1'200
+
+430
+1'050
+
+250
+600
+
 3
 
-Die Aufwendungen des Kantons und der Bezirke werden gemäss Art. 25 der Strassenverordnung vom 30. November 1998 (StrV) gedeckt.
+Allfällige Bundesbeiträge sind in diesen Ansätzen enthalten und können nicht zusätzlich geltend gemacht werden.
 Art. 41bis2
 Auszahlungsvoraussetzungen
 
@@ -622,24 +662,24 @@ Auslösung von Bundesbeiträgen gemäss dem Bundesgesetz über den Natur- und
 Heimatschutz vom 1. Juli 1966 (NHG) erforderlichen Kantonsbeitrag.
 2
 
-Die Beitragsvoraussetzungen und das Verfahren richten sich nach den einschlägigen Bundesbestimmungen. Beitragsgesuche sind nach Vorliegen des Kostenvoranschlages, spätestens jedoch zum Zeitpunkt der Einreichung des Baugesuches den
-Bezirksbehörden einzureichen. Diese leiten sie mit einem Antrag versehen der
+Die Beitragsvoraussetzungen und das Verfahren richten sich nach den einschlägigen Bundesbestimmungen. Beitragsgesuche sind nach Vorliegen des Kostenvoranschlages, spätestens jedoch zum Zeitpunkt der Einreichung des Baugesuches
+den Bezirksbehörden einzureichen. Diese leiten sie mit einem Antrag versehen der
 Standeskommission weiter.
 
 1 Ergänzt und abgeändert durch GrRB vom 18. Juni 1990 (Abs. 3 und 4). Ergänzt (Abs. 1 lit. b) und
-abgeändert (Abs. 4) durch GrRB vom 11. September 2000. Abs. 2 ergänzt, bisheriger Abs. 3 aufgehoben und bisheriger Abs. 4 wird abgeändert neuer Abs. 3 durch GrRB vom 23. Oktober 2006.
+abgeändert (Abs. 4) durch GrRB vom 11. September 2000. Abgeändert durch GrRB vom 23. Oktober 2006. Abgeändert durch GrRB vom 5. Dezember 2011 (Inkrafttreten: 1. Januar 2012).
 2 Eingefügt durch GrRB vom 11. September 2000. Abgeändert durch GrRB vom 23. Oktober 2006.
-3 Abs. 1 abgeändert durch GrRB vom 23. Oktober 2006.
+3 Abgeändert (Abs. 1) durch GrRB vom 23. Oktober 2006.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 11
 
-481
+450.010
 
-Art. 43
+Art. 431
 1
 
-Beiträge im Sinne von Art. 40 Abs. 2 dieser Verordnung können insbesondere an
+Beiträge im Sinne von Art. 40 Abs. 3 dieser Verordnung können insbesondere an
 folgende Massnahmen gesprochen werden:
 a) besondere gestalterische, freiwillige oder aufgrund behördlicher Auflagen vorgenommene Aufwendungen bei Bauten, die nicht als Kulturobjekte registriert
 sind;
@@ -665,13 +705,13 @@ Baubewilligung erforderlich ist, spätestens mit der Einreichung des Baugesuches
 den Bezirksbehörden einzureichen. Diese leiten sie mit einem Antrag versehen der
 Standeskommission weiter.
 X. Schluss- und Übergangsbestimmungen
-Art. 441
+Art. 442
 Wenn ausserordentliche Verhältnisse vorliegen, und wenn weder öffentliche noch
 nachbarliche Interessen erheblich beeinträchtigt werden, kann die Standeskommission im Sinne von Art. 64 BauG Ausnahmen von den Bestimmungen dieser Verordnung oder sich darauf abstützender Verfügungen bewilligen.
 
 Ausnahmen
 
-Art. 452
+Art. 453
 1
 
 Widerhandlungen gegen diese Verordnung werden im Sinne von Art. 79 BauG mit
@@ -686,16 +726,17 @@ Wiederherstellungskosten.
 
 Für die Rechtsmittel gilt Art. 78 BauG sinngemäss.
 
-1 Abgeändert durch GrRB vom 23. Oktober 2006.
-2 Abs. 1 und 3 abgeändert durch GrRB vom 23. Oktober 2006.
+1 Abgeändert (Abs. 1) durch GrRB vom 5. Dezember 2011.
+2 Abgeändert durch GrRB vom 23. Oktober 2006.
+3 Abgeändert (Abs. 1 und 3) durch GrRB vom 23. Oktober 2006.
 
 Widerhandlungen
 und
 Rechtsmittel
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 
-481
+450.010
 
 12
 
@@ -721,12 +762,12 @@ Inkrafttreten
 
 Diese Verordnung tritt nach der Annahme durch den Grossen Rat in Kraft.
 
-1 Abs. 2 abgeändert durch GrRB vom 23. Oktober 2006.
+1 Abgeändert (Abs. 2) durch GrRB vom 23. Oktober 2006.
 2 Aufgehoben durch GrRB vom 23. Oktober 2006.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 
-481
+450.010
 
 13
 
@@ -807,12 +848,13 @@ Sempervivum arachnoideum
 Phyllitis scolopendrium
 21 Knabenkräuter, Orchideen, alle Arten*
 Orchidaceae
-
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-
-481
-
 22 Leberbalsam
+Erinus alpinus
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
+
+450.010
+
 23 Leimkraut, stengelloses
 24 Lungenenzian
 25 Maiglöcklein
@@ -838,7 +880,6 @@ Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 
 14
 
-Erinus alpinus
 Silene acaulis
 Gentiana Pneumo-nanthe
 Convallaria majalis
@@ -859,7 +900,8 @@ Thalictrum aquilegifolium
 Pyrola
 Betula nana
 
-Liste der teilweise geschützten Pflanzen (das Pflücken von 3 Blühtrieben, Fruchttrieben oder Zweigen ist gestattet)
+Liste der teilweise geschützten Pflanzen (das Pflücken von 3 Blühtrieben,
+Fruchttrieben oder Zweigen ist gestattet)
 45 Alpenglöckchen, Soldanelle
 46 Alpenrose, beide Arten
 47 Eisenhut, blauer
@@ -885,10 +927,10 @@ Caltha palustris
 Trollius europaeus
 Eriophorum vaginatum
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 15
 
-481
+450.010
 
 Inhaltsverzeichnis
 Seite
@@ -1034,9 +1076,9 @@ Beschlagnahmung
 7
 7
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 
-481
+450.010
 
 16
 
