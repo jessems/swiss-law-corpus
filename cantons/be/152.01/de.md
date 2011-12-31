@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/128428/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/128434/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -832,7 +832,7 @@ Der Präsident: Emmenegger
 Der Staatsschreiber: Nuspliger
 RRB Nr. 3233 vom 29. November 1995:
 Inkraftsetzung auf den 1. Januar 1996. Artikel 53 Ziffer 15 OrG tritt erst auf den 1. Januar 1997 in Kraft.
-Anhang I
+Anhang 1
 zu Artikel 38 Organisationsgesetz
 Die in Artikel 38 Organisationsgesetz umschriebenen Amtsbezirke umfassen folgende Gemeinden:
 
@@ -1210,7 +1210,7 @@ Einwohnergemeinde Belp,
 
 2.
 
-Einwohnergemeinde Belpberg,
+... [Aufgehoben am 14. 12. 2011]
 
 3.
 
@@ -1339,7 +1339,7 @@ Gemeinden.
 24. ... [Aufgehoben am 29. 4. 2008]
 25. Einwohnergemeinde Wiedlisbach,
 26. Gemischte Gemeinde Wolfisberg.
-Anhang II [Eingefügt am 28. 3. 2006]
+Anhang 2 [Eingefügt am 28. 3. 2006]
 zu Artikel 39a Organisationsgesetz
 Die in Artikel 39a umschriebenen Verwaltungsregionen und Verwaltungskreise umfassen folgende
 Gemeinden:
@@ -1604,7 +1604,7 @@ Einwohnergemeinde Belp,
 
 8.
 
-Einwohnergemeinde Belpberg,
+... [Aufgehoben am 14. 12. 2011]
 
 9.
 
@@ -1803,7 +1803,7 @@ d) Verwaltungskreis Interlaken-Oberhasli
 Dazu kommt das Gebiet des Brienzersees zwischen den Grenzen der
 anliegenden Gemeinden.
 
-Anhang III
+Anhang 3
 20.6.1995 G
 BAG 95–116, in Kraft am 1. 1. 1996
 Änderungen
@@ -1889,3 +1889,5 @@ BAG 10–110, in Kraft am 1. 1. 2011
 BAG 10–111, in Kraft am 1. 1. 2011
 25.11.2010 GRB
 BAG 10–112, in Kraft am 1. 1. 2011
+14.12.2011 G
+BAG 12–7, in Kraft am 1. 1. 2012

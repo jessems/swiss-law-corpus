@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/128428/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/128434/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -1217,7 +1217,7 @@ Commune municipale de Belp,
 
 2.
 
-Commune municipale de Belpberg,
+... [Abrogé le 14. 12. 2011]
 
 3.
 
@@ -1360,8 +1360,8 @@ du Jura bernois
 6. Commune municipale de Corgémont,
 7. Commune municipale de Cormoret,
 8. Commune municipale de Cortébert,
-9. Commune municipale de Court,
 
+9. Commune municipale de Court,
 10. Commune municipale de Courtelary,
 11. Commune mixte de Crémines,
 12. Commune mixte de Diesse,
@@ -1615,7 +1615,7 @@ Commune municipale de Belp,
 
 8.
 
-Commune municipale de Belpberg,
+... [Abrogé le 14. 12. 2011]
 
 9.
 
@@ -1930,3 +1930,6 @@ une commune municipale du nom de Schwarzenburg; en vigueur dès le 1. 1. 2011
 25.11.2010 AGC
 ROB 10–112 (ch. 2); AGC concernant la fusion des communes municipales de Busswil et de Lyss en une
 commune municipale du nom de Lyss; en vigueur dès le 1. 1. 2011
+
+14.12.2011 L
+ROB 12–7; en vigueur dès le 1. 1. 2012
