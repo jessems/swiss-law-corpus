@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "271.1"
 title: "Einführungsgesetz zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/120306/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/120310/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21761"
 format: "pdf"
 ---
@@ -163,22 +163,22 @@ suivantes en procédure sommaire:
 Article 611, alinéa 2: formation des lots dans les partages successoraux
 Article 612, alinéa 3: décision quant au mode de la vente aux enchères de biens de la
 succession
-Article 763: décision ordonnant l’inventaire authentique des biens sujets à l’usufruit
-Article 861, alinéa 2: consignation des sommes dues en vertu d’une cédule hypothécaire ou
-d’une lettre de rente
-Article 977: rectification d’inscriptions au registre foncier
+Article 763: décision ordonnant l'inventaire authentique des biens sujets à l'usufruit
+Article 851, alinéa 2: [Teneur du 16. 6. 2011] consignation des sommes dues en vertu d'une
+cédule hypothécaire ou d'une lettre de rente
+Article 977: rectification d'inscriptions au registre foncier
 2. Loi fédérale du 30 mars 1911 complétant le Code civil suisse (livre cinquième: Code des
 obligations, CO) [RS 220]
 Article 175, alinéa 3: fixation des sûretés en cas de reprise de dette
-Article 202, alinéa 1: décision ordonnant l’examen de l’animal en cas de défauts
-Article 204, alinéas 2 et 3: constatation de l’état de la chose et décision qui en ordonne la vente
-lorsque, expédiée d’un autre lieu, elle est prétendue défectueuse
+Article 202, alinéa 1: décision ordonnant l'examen de l'animal en cas de défauts
+Article 204, alinéas 2 et 3: constatation de l'état de la chose et décision qui en ordonne la vente
+lorsque, expédiée d'un autre lieu, elle est prétendue défectueuse
 Article 266m, alinéas 2 et 3: autorisation du conjoint ou du partenaire enregistré de résilier le bail
 du logement
-Article 427, alinéas 1 et 3: décisions relatives à la constatation de l’état de marchandises
+Article 427, alinéas 1 et 3: décisions relatives à la constatation de l'état de marchandises
 expédiées en commission et à leur vente
 Article 435: décision relative à la vente aux enchères de marchandises expédiées en commission
-Articles 444, alinéa 2, 445 et 453, alinéa 1: décisions relatives à la constatation de l’état de
+Articles 444, alinéa 2, 445 et 453, alinéa 1: décisions relatives à la constatation de l'état de
 marchandises transportées, à leur vente et à leur consignation
 Articles 971, 972, 977, 982 à 988, 1073 à 1080, 1098, 1143, chiffre 19: annulation de papiersvaleurs
 Art. 12
@@ -1265,14 +1265,14 @@ Recours contre des mesures disciplinaires
 1 Le mineur ou la mineure, ou son représentant légal ou sa représentante légale, peuvent recourir par
 
 écrit devant le président ou la présidente du Tribunal des mineurs contre une mise aux arrêts prononcée
-par le Ministère public des mineurs ou la direction d’un établissement privé, immédiatement après la
-notification de la décision, mais au plus tard dans les dix jours à compter de la notification de la motivation
-écrite de celle-ci.
-2 Le recours n’a pas d’effet suspensif, à moins que le président ou la présidente du Tribunal des mineurs
+par le Ministère public des mineurs [Teneur du 16. 6. 2011] , immédiatement après la notification de la
+décision, mais au plus tard dans les dix jours à compter de la notification de la motivation écrite de celle-ci.
+2 Le recours n'a pas d'effet suspensif, à moins que le président ou la présidente du Tribunal des mineurs
 
-ne l’ait expressément ordonné.
-3 Le président ou la présidente du Tribunal des mineurs statue en dernier ressort.
+ne l'ait expressément ordonné.
+3 Les décisions sur recours du président ou de la présidente du Tribunal des mineurs sont susceptibles de
 
+recours auprès de la Cour suprême dans les 30 jours à compter de leur notification. [Teneur du 16. 6. 2011]
 4.5 Frais
 Art. 91
 Frais de procédure (art. 424 CPP)
@@ -1498,7 +1498,12 @@ décembre 2009 s'agissant des articles 3 à 11 ainsi que 16 et 17.
 Appendice
 11.6.2009 L
 ROB 09–148; en vigueur dès le 1. 1. 2010 et le 1. 1. 2011
-Modification
+Modifications
 
 15.3.2010 L
 ROB 10–74 (II.); L sur l'exécution des peines et mesures (LEPM); en vigueur dès le 1. 1. 2011
+16.6.2011 L
+ROB 11–116 (II.); L sur l'introduction du Code civil suisse (LiCCS); en vigueur dès le 1. 1. 2012
+16.6.2011 L
+ROB 11–117 (art. 25); L sur les mesures restreignant la liberté des mineurs dans le cadre de l'exécution
+des peines et mesures et de l'aide à la jeunesse (LMMin); en vigueur dès le 1. 1. 2012
