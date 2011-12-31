@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
 title: "Schweizerische Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO)"
 short: "ZPO"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-262-20110101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-262-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Schweizerische Zivilprozessordnung
 272
 
 (Zivilprozessordnung, ZPO)
-vom 19. Dezember 2008 (Stand am 1. Januar 2011)
+vom 19. Dezember 2008 (Stand am 1. Januar 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 122 Absatz 1 der Bundesverfassung1,
@@ -4169,9 +4169,9 @@ Besitzes (Art. 760 und 762 ZGB),
 (Art. 766 ZGB),
 8. Massnahmen zu Gunsten des Pfandgläubigers zur Sicherung des
 Grundpfands (Art. 808 Abs. 1 und 2 sowie Art. 809–811 ZGB),
-9. Anordnung über die Stellvertretung bei Schuldbrief (Art. 860 Abs. 3
+9.52 Anordnung über die Stellvertretung bei Schuldbrief (Art. 850 Abs. 3
 ZGB),
-10. Kraftloserklärung von Schuldbrief (Art. 870 und 871 ZGB),
+10.53 Kraftloserklärung von Schuldbrief (Art. 856 und 865 ZGB),
 11. Vormerkung von Verfügungsbeschränkungen und vorläufigen Eintragungen im Streitfall (Art. 960 Abs. 1 Ziff. 1, 961 Abs. 1 Ziff. 1 und 966
 Abs. 2 ZGB).
 
@@ -4184,20 +4184,26 @@ a.
 
 52
 53
+54
+55
 
 58
 
 Allgemeiner Teil:
 1. gerichtliche Hinterlegung einer erloschenen Vollmacht (Art. 36 Abs. 1
-OR52),
+OR54),
 2. Ansetzung einer angemessenen Frist zur Sicherstellung (Art. 83 Abs. 2
 OR),
 3. Hinterlegung und Verkauf der geschuldeten Sache bei Gläubigerverzug
 (Art. 92 Abs. 2 und 93 Abs. 2 OR),
 4. Ermächtigung zur Ersatzvornahme (Art. 98 OR),
-5. Ansetzung einer Frist zur Vertragserfüllung (Art. 107 Abs. 153 OR),
+5. Ansetzung einer Frist zur Vertragserfüllung (Art. 107 Abs. 155 OR),
 6. Hinterlegung eines streitigen Betrages (Art. 168 Abs. 1 OR);
 
+Fassung gemäss Ziff. II 3 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere
+Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+Fassung gemäss Ziff. II 3 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere
+Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
 SR 220
 Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
 
@@ -4286,7 +4292,7 @@ Entscheide, die vom Rechtsöffnungs-, Konkurs-, Arrest- und Nachlassgericht getr
 b.
 
 Bewilligung des nachträglichen Rechtsvorschlages (Art. 77 Abs. 3
-SchKG54) und des Rechtsvorschlages in der Wechselbetreibung (Art. 181
+SchKG56) und des Rechtsvorschlages in der Wechselbetreibung (Art. 181
 SchKG);
 
 c.
@@ -4311,7 +4317,7 @@ Gesuch
 
 genden Fällen kann es mündlich beim Gericht zu Protokoll gegeben werden.
 
-54
+56
 
 60
 
@@ -4567,32 +4573,32 @@ Vorbehalt
 Vorbehalten bleiben die Bestimmungen:
 a.
 
-des SchKG55 über sichernde Massnahmen bei der Vollstreckung von Geldforderungen;
+des SchKG57 über sichernde Massnahmen bei der Vollstreckung von Geldforderungen;
 
 b.
 
-des ZGB56 über die erbrechtlichen Sicherungsmassregeln;
+des ZGB58 über die erbrechtlichen Sicherungsmassregeln;
 
 c.
 
-des Patentgesetzes vom 25. Juni 195457 über die Klage auf Lizenzerteilung.
+des Patentgesetzes vom 25. Juni 195459 über die Klage auf Lizenzerteilung.
 
 2. Abschnitt: Schutzschrift
 Art. 270
 1 Wer Grund zur Annahme hat, dass gegen ihn ohne vorgängige Anhörung die
 
-Anordnung einer superprovisorischen Massnahme, eines Arrests nach den Artikeln 271–281 SchKG58 oder einer anderen Massnahme beantragt wird, kann seinen
-Standpunkt vorsorglich in einer Schutzschrift darlegen.59
+Anordnung einer superprovisorischen Massnahme, eines Arrests nach den Artikeln 271–281 SchKG60 oder einer anderen Massnahme beantragt wird, kann seinen
+Standpunkt vorsorglich in einer Schutzschrift darlegen.61
 2 Die Schutzschrift wird der Gegenpartei nur mitgeteilt, wenn diese das entspre-
 
 chende Verfahren einleitet.
 3 Die Schutzschrift ist sechs Monate nach Einreichung nicht mehr zu beachten.
 
-55
-56
 57
 58
 59
+60
+61
 
 64
 
@@ -4617,7 +4623,7 @@ Das summarische Verfahren ist unter Vorbehalt der Artikel 272 und 273 anwendbar
 für Massnahmen zum Schutz der ehelichen Gemeinschaft, insbesondere für:
 a.
 
-die Massnahmen nach den Artikeln 172–179 ZGB60;
+die Massnahmen nach den Artikeln 172–179 ZGB62;
 
 b.
 
@@ -4677,7 +4683,7 @@ ist.
 Krankheit, Alter oder anderen wichtigen Gründen dispensiert.
 3 Das Gericht versucht, zwischen den Parteien eine Einigung herbeizuführen.
 
-60
+62
 
 SR 210
 
@@ -4786,9 +4792,9 @@ Fehlende Einigung über die Teilung der Austrittsleistungen
 
 1 Kommt keine Vereinbarung zustande, stehen jedoch die massgeblichen Austritts-
 
-leistungen fest, so entscheidet das Gericht nach den Vorschriften des ZGB61 über
+leistungen fest, so entscheidet das Gericht nach den Vorschriften des ZGB63 über
 das Teilungsverhältnis (Art. 122 und 123 ZGB in Verbindung mit den Art. 22 und
-22a des Freizügigkeitsgesetzes vom 17. Dez. 199362), legt den zu überweisenden
+22a des Freizügigkeitsgesetzes vom 17. Dez. 199364), legt den zu überweisenden
 Betrag fest und holt bei den beteiligten Einrichtungen der beruflichen Vorsorge
 unter Ansetzung einer Frist die Bestätigung über die Durchführbarkeit der in Aussicht genommenen Regelung ein.
 2 Artikel 280 Absatz 2 gilt sinngemäss.
@@ -4796,8 +4802,8 @@ unter Ansetzung einer Frist die Bestätigung über die Durchführbarkeit der in 
 
 das Teilungsverhältnis die Streitsache von Amtes wegen dem nach dem Freizügigkeitsgesetz vom 17. Dezember 1993 zuständigen Gericht und teilt diesem insbesondere mit:
 
-61
-62
+63
+64
 
 a.
 
@@ -4868,7 +4874,7 @@ Art. 284
 1 Die
 
 Voraussetzungen und die sachliche Zuständigkeit für eine Änderung des
-Entscheids richten sich nach den Artikeln 129 und 134 ZGB63.
+Entscheids richten sich nach den Artikeln 129 und 134 ZGB65.
 
 2 Nicht streitige Änderungen können die Parteien in einfacher Schriftlichkeit verein-
 
@@ -4885,7 +4891,7 @@ Eingabe bei umfassender Einigung
 
 Die gemeinsame Eingabe der Ehegatten enthält:
 
-63
+65
 
 68
 
@@ -4931,12 +4937,12 @@ dungsfolgen beurteilt, über die sie sich nicht einig sind.
 len.
 3 Im Übrigen gilt Artikel 285 sinngemäss.
 
-Art. 28764
+Art. 28766
 
 Anhörung der Parteien
 
 Ist die Eingabe vollständig, so lädt das Gericht die Parteien zur Anhörung vor. Diese
-richtet sich nach den Bestimmungen des ZGB65.
+richtet sich nach den Bestimmungen des ZGB67.
 Art. 288
 
 Fortsetzung des Verfahrens und Entscheid
@@ -4946,11 +4952,11 @@ Fortsetzung des Verfahrens und Entscheid
 so spricht das Gericht die Scheidung aus und genehmigt die Vereinbarung.
 2 Sind Scheidungsfolgen streitig geblieben, so wird das Verfahren in Bezug auf
 
-diese kontradiktorisch fortgesetzt.66 Das Gericht kann die Parteirollen verteilen.
+diese kontradiktorisch fortgesetzt.68 Das Gericht kann die Parteirollen verteilen.
 3 Sind die Voraussetzungen für eine Scheidung auf gemeinsames Begehren nicht
 
 erfüllt, so weist das Gericht das gemeinsame Scheidungsbegehren ab und setzt
-gleichzeitig jedem Ehegatten eine Frist zur Einreichung einer Scheidungsklage.67
+gleichzeitig jedem Ehegatten eine Frist zur Einreichung einer Scheidungsklage.69
 Das Verfahren bleibt während dieser Frist rechtshängig und allfällige vorsorgliche
 Massnahmen gelten weiter.
 Art. 289
@@ -4960,12 +4966,12 @@ Rechtsmittel
 Die Scheidung der Ehe kann nur wegen Willensmängeln mit Berufung angefochten
 werden.
 
-64
-
-65
 66
 
 67
+68
+
+69
 
 Fassung gemäss Ziff. II des BG vom 25. Sept. 2009 (Bedenkzeit im Scheidungsverfahren
 auf gemeinsames Begehren), in Kraft seit 1. Jan. 2011 (AS 2010 281 1861;
@@ -4999,7 +5005,7 @@ Vertreterinnen und Vertreter;
 b.
 
 das Rechtsbegehren, die Ehe sei zu scheiden sowie die Bezeichnung des
-Scheidungsgrunds (Art. 114 oder 115 ZGB68);
+Scheidungsgrunds (Art. 114 oder 115 ZGB70);
 
 c.
 
@@ -5054,7 +5060,7 @@ Klageänderung
 
 Die Scheidungsklage kann bis zum Beginn der Urteilsberatung in eine Trennungsklage umgewandelt werden.
 
-68
+70
 
 70
 
@@ -5205,15 +5211,15 @@ Geltungsbereich
 
 a.
 
-Entscheide nach dem Haager Übereinkommen vom 25. Oktober 198069 über
+Entscheide nach dem Haager Übereinkommen vom 25. Oktober 198071 über
 die zivilrechtlichen Aspekte internationaler Kindesentführung und nach dem
-Europäischen Übereinkommen vom 20. Mai 198070 über die Anerkennung
+Europäischen Übereinkommen vom 20. Mai 198072 über die Anerkennung
 und Vollstreckung von Entscheidungen über das Sorgerecht für Kinder und
 die Wiederherstellung des Sorgerechts;
 
 b.
 
-die Leistung eines besonderen Beitrags bei nicht vorgesehenen ausserordentlichen Bedürfnissen des Kindes (Art. 286 Abs. 3 ZGB71);
+die Leistung eines besonderen Beitrags bei nicht vorgesehenen ausserordentlichen Bedürfnissen des Kindes (Art. 286 Abs. 3 ZGB73);
 
 c.
 
@@ -5221,7 +5227,7 @@ die Anweisung an die Schuldner und die Sicherstellung des Kinderunterhalts
 ausserhalb eines Prozesses über die Unterhaltspflicht der Eltern (Art. 291
 und 292 ZGB).
 
-2 Die Bestimmungen des Bundesgesetzes vom 21. Dezember 200772 über internatio-
+2 Die Bestimmungen des Bundesgesetzes vom 21. Dezember 200774 über internatio-
 
 nale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern
 und Erwachsenen sind vorbehalten.
@@ -5255,10 +5261,10 @@ Zuständigkeit
 Über die Hinterlegung, die vorläufige Zahlung, die Auszahlung hinterlegter Beiträge
 und die Rückerstattung vorläufiger Zahlungen entscheidet das für die Beurteilung
 der Klage zuständige Gericht.
-69
-70
 71
 72
+73
+74
 
 SR 0.211.230.02
 SR 0.211.230.01
@@ -5281,7 +5287,7 @@ Das summarische Verfahren ist anwendbar für:
 a.
 
 die Festsetzung von Geldbeiträgen an den Unterhalt und Anweisung an die
-Schuldnerin oder den Schuldner (Art. 13 Abs. 2 und 3 des Partnerschaftsgesetzes vom 18. Juni 200473, PartG);
+Schuldnerin oder den Schuldner (Art. 13 Abs. 2 und 3 des Partnerschaftsgesetzes vom 18. Juni 200475, PartG);
 
 b.
 
@@ -5314,7 +5320,7 @@ die Beschränkung der Verfügungsbefugnis einer Partnerin oder eines Partners ü
 h.
 
 die Einräumung von Fristen zur Begleichung von Schulden zwischen den
-Partnerinnen oder Partner (Art. 23 Abs. 1 PartG).
+Partnerinnen oder Partnern (Art. 23 Abs. 1 PartG).
 
 Art. 306
 
@@ -5328,7 +5334,7 @@ Art. 307
 Für das Verfahren zur Auflösung und zur Ungültigerklärung der eingetragenen
 Partnerschaft gelten die Bestimmungen über das Scheidungsverfahren sinngemäss.
 
-73
+75
 
 74
 
@@ -5370,15 +5376,15 @@ gegen Entscheide des Vollstreckungsgerichts;
 
 b.
 
-in den folgenden Angelegenheiten des SchKG74:
+in den folgenden Angelegenheiten des SchKG76:
 1. Aufhebung des Rechtsstillstandes (Art. 57d SchKG),
 2. Bewilligung des nachträglichen Rechtsvorschlages (Art. 77 SchKG),
 3. Rechtsöffnung (Art. 80–84 SchKG),
 4. Aufhebung oder Einstellung der Betreibung (Art. 85 SchKG),
 5. Bewilligung des Rechtsvorschlages in der Wechselbetreibung (Art. 185
 SchKG),
-6.75 Arrest (Art. 272 und 278 SchKG),
-7.76 Entscheide, die nach SchKG in die Zuständigkeit des Konkurs- oder
+6.77 Arrest (Art. 272 und 278 SchKG),
+7.78 Entscheide, die nach SchKG in die Zuständigkeit des Konkurs- oder
 des Nachlassgerichts fallen.
 
 Art. 310
@@ -5387,9 +5393,9 @@ Berufungsgründe
 
 Mit Berufung kann geltend gemacht werden:
 
-74
-75
 76
+77
+78
 
 a.
 
@@ -5684,25 +5690,25 @@ Rechtsmittelinstanz der Vorinstanz eine Frist zur Behandlung der Sache setzen.
 5 Die Rechtsmittelinstanz eröffnet ihren Entscheid mit einer schriftlichen Begrün-
 
 dung.
-Art. 327a77
+Art. 327a79
 
 Vollstreckbarerklärung nach Lugano-Übereinkommen
 
 1 Richtet sich die Beschwerde gegen einen Entscheid des Vollstreckungsgerichts
 
-nach den Artikeln 38–52 des Übereinkommens vom 30. Oktober 200778 über die
+nach den Artikeln 38–52 des Übereinkommens vom 30. Oktober 200780 über die
 gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen (Lugano-Übereinkommen), so prüft die
 Rechtsmittelinstanz die im Lugano-Übereinkommen vorgesehenen Verweigerungsgründe mit voller Kognition.
 2 Die Beschwerde hat aufschiebende Wirkung. Sichernde Massnahmen, insbeson-
 
-dere der Arrest nach Artikel 271 Absatz 1 Ziffer 6 SchKG79, sind vorbehalten.
+dere der Arrest nach Artikel 271 Absatz 1 Ziffer 6 SchKG81, sind vorbehalten.
 3 Die Frist für die Beschwerde gegen die Vollstreckbarerklärung richtet sich nach
 
 Artikel 43 Absatz 5 des Lugano-Übereinkommens.
 
-77
-78
 79
+80
+81
 
 Eingefügt durch Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung
 des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
@@ -5740,7 +5746,7 @@ der gerichtliche Vergleich unwirksam ist.
 
 2 Die Revision wegen Verletzung der Europäischen Menschenrechtskonvention vom
 
-4. November 195080 (EMRK) kann verlangt werden, wenn:
+4. November 195082 (EMRK) kann verlangt werden, wenn:
 a.
 
 der Europäische Gerichtshof für Menschenrechte in einem endgültigen Urteil festgestellt hat, dass die EMRK oder die Protokolle dazu verletzt worden
@@ -5778,7 +5784,7 @@ Aufschiebende Wirkung
 1 Das Revisionsgesuch hemmt die Rechtskraft und die Vollstreckbarkeit des Ent-
 
 scheids nicht.
-80
+82
 
 80
 
@@ -5830,13 +5836,13 @@ Geltungsbereich
 1 Die Entscheide werden nach den Bestimmungen dieses Kapitels vollstreckt.
 2 Lautet der Entscheid auf eine Geldzahlung oder eine Sicherheitsleistung, so wird er
 
-nach den Bestimmungen des SchKG81 vollstreckt.
+nach den Bestimmungen des SchKG83 vollstreckt.
 3 Die Anerkennung, Vollstreckbarerklärung und Vollstreckung ausländischer Ent-
 
 scheide richten sich nach diesem Kapitel, soweit weder ein Staatsvertrag noch das
-IPRG82 etwas anderes bestimmen.
-81
-82
+IPRG84 etwas anderes bestimmen.
+83
+84
 
 SR 281.1
 SR 291
@@ -5908,7 +5914,7 @@ am Ort, wo der zu vollstreckende Entscheid gefällt worden ist.
 
 2 Das Gericht entscheidet im summarischen Verfahren.
 
-Art. 34083
+Art. 34085
 
 Sichernde Massnahmen
 
@@ -5921,7 +5927,7 @@ der unterlegenen Partei
 
 1 Das Vollstreckungsgericht prüft die Vollstreckbarkeit von Amtes wegen.
 
-83
+85
 
 82
 
@@ -5956,7 +5962,7 @@ Verpflichtung zu einem Tun, Unterlassen oder Dulden
 den, so kann das Vollstreckungsgericht anordnen:
 a.
 
-eine Strafdrohung nach Artikel 292 StGB84;
+eine Strafdrohung nach Artikel 292 StGB86;
 
 b.
 
@@ -5998,7 +6004,7 @@ Schadenersatz und Umwandlung in Geld
 
 a.
 
-84
+86
 
 Schadenersatz, wenn die unterlegene Partei den gerichtlichen Anordnungen
 nicht nachkommt;
@@ -6053,7 +6059,7 @@ Ausnahmen
 Nicht direkt vollstreckbar sind Urkunden über Leistungen:
 a.
 
-nach dem Gleichstellungsgesetz vom 24. März 199585;
+nach dem Gleichstellungsgesetz vom 24. März 199587;
 
 b.
 
@@ -6061,12 +6067,12 @@ aus Miete und Pacht von Wohn- und Geschäftsräumen sowie aus landwirtschaftlich
 
 c.
 
-nach dem Mitwirkungsgesetz vom 17. Dezember 199386;
+nach dem Mitwirkungsgesetz vom 17. Dezember 199388;
 
 d.
 
 aus dem Arbeitsverhältnis und nach dem Arbeitsvermittlungsgesetz vom
-6. Oktober 198987;
+6. Oktober 198989;
 
 e.
 
@@ -6076,12 +6082,12 @@ Art. 349
 
 Urkunde über eine Geldleistung
 
-Die vollstreckbare Urkunde über eine Geldleistung gilt als definitiver Rechtsöffnungstitel nach den Artikeln 80 und 81 SchKG88.
+Die vollstreckbare Urkunde über eine Geldleistung gilt als definitiver Rechtsöffnungstitel nach den Artikeln 80 und 81 SchKG90.
 
-85
-86
 87
 88
+89
+90
 
 84
 
@@ -6131,7 +6137,7 @@ Geltungsbereich
 
 1 Die Bestimmungen dieses Teils gelten für Verfahren vor Schiedsgerichten mit Sitz
 
-in der Schweiz, sofern nicht die Bestimmungen des zwölften Kapitels des IPRG89
+in der Schweiz, sofern nicht die Bestimmungen des zwölften Kapitels des IPRG91
 anwendbar sind.
 2 Die Parteien können die Geltung dieses Teils durch eine ausdrückliche Erklärung
 
@@ -6145,7 +6151,7 @@ Schiedsfähigkeit
 Gegenstand eines Schiedsverfahrens kann jeder Anspruch sein, über den die Parteien
 frei verfügen können.
 
-89
+91
 
 SR 291
 
@@ -6779,7 +6785,7 @@ Beschwerde an das Bundesgericht
 2 Für
 
 das Verfahren gelten die Bestimmungen des Bundesgerichtsgesetzes vom
-17. Juni 200590, soweit dieses Kapitel nichts anderes bestimmt.
+17. Juni 200592, soweit dieses Kapitel nichts anderes bestimmt.
 Art. 390
 
 Beschwerde an das kantonale Gericht
@@ -6792,7 +6798,7 @@ Beschwerde beim nach Artikel 356 Absatz 1 zuständigen kantonalen Gericht angefo
 
 bestimmt. Das kantonale Gericht entscheidet endgültig.
 
-90
+92
 
 94
 
@@ -6910,7 +6916,7 @@ c.
 geltend gemacht wird, dass die Klageanerkennung, der Klagerückzug oder
 der schiedsgerichtliche Vergleich unwirksam ist.
 
-2 Die Revision wegen Verletzung der EMRK91 kann verlangt werden, wenn:
+2 Die Revision wegen Verletzung der EMRK93 kann verlangt werden, wenn:
 
 a.
 
@@ -6937,7 +6943,7 @@ einzureichen.
 kann die Revision nicht mehr verlangt werden, ausser im Fall von Artikel 396
 Absatz 1 Buchstabe b.
 
-91
+93
 
 96
 
@@ -7052,9 +7058,9 @@ Art. 408
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttreten: 1. Januar 201192
+Datum des Inkrafttreten: 1. Januar 201194
 
-92
+94
 
 98
 
@@ -7069,14 +7075,14 @@ Anhang 1
 
 Aufhebung und Änderung bisherigen Rechts
 I. Aufhebung bisherigen Rechts
-Das Gerichtsstandsgesetz vom 24. März 200093 wird aufgehoben.
+Das Gerichtsstandsgesetz vom 24. März 200095 wird aufgehoben.
 
 II. Änderung bisherigen Rechts
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…94
+…96
 
-93
-94
+95
+96
 
 [AS 2000 2355, 2004 2617 Anhang Ziff. 3, 2005 5685 Anhang Ziff. 14, 2006 5379
 Anhang Ziff. II 2]
@@ -7094,7 +7100,7 @@ Anhang 2
 Koordinationsbestimmungen
 1. Koordination der Zivilprozessordnung mit dem neuen
 Kernenergiehaftpflichtgesetz
-Unabhängig davon, ob das Kernenergiehaftpflichtgesetz vom 13. Juni 200895 (neues
+Unabhängig davon, ob das Kernenergiehaftpflichtgesetz vom 13. Juni 200897 (neues
 KHG) oder die Zivilprozessordnung vom 19. Dezember 2008 (ZPO) zuerst in Kraft
 tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten die ZPO wie folgt geändert:
 Art. 5 Abs. 1 Bst. e
@@ -7103,7 +7109,7 @@ Art. 5 Abs. 1 Bst. e
 zuständig ist für:
 e.
 
-Streitigkeiten nach dem Kernenergiehaftpflichtgesetz vom 13. Juni 200896;
+Streitigkeiten nach dem Kernenergiehaftpflichtgesetz vom 13. Juni 200898;
 
 Art. 38a
 
@@ -7120,13 +7126,13 @@ des Kantons zuständig, der die engste Verbindung zum Ereignis aufweist und am
 meisten von seinen Auswirkungen betroffen ist.
 
 2. Koordination von Ziffer 19 des Anhangs 1 mit dem neuen KHG
-Unabhängig davon, ob das neue KHG97 oder die ZPO zuerst in Kraft tritt, wird mit
+Unabhängig davon, ob das neue KHG99 oder die ZPO zuerst in Kraft tritt, wird mit
 Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten Ziffer 19 des Anhangs 1 der ZPO gegenstandslos und das neue KHG wird
 gemäss Ziffer 20 des Anhangs 1 der ZPO geändert.
 
-95
-96
 97
+98
+99
 
 100
 
@@ -7140,7 +7146,7 @@ Zivilprozessordnung
 
 3. Koordination mit der Änderung vom 19. Dezember 2008 des ZGB
 (Erwachsenenschutz, Personenrecht und Kindesrecht)
-Unabhängig davon, ob die Änderung vom 19. Dezember 200898 des ZGB (Erwachsenenschutz, Personenrecht und Kindesrecht) oder die ZPO zuerst in Kraft tritt,
+Unabhängig davon, ob die Änderung vom 19. Dezember 2008100 des ZGB (Erwachsenenschutz, Personenrecht und Kindesrecht) oder die ZPO zuerst in Kraft tritt,
 wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten die ZPO wie folgt geändert:
 Art. 69 Abs. 2
 2 Das Gericht benachrichtigt die Erwachsenen- und Kindesschutzbehörde, wenn es
@@ -7178,7 +7184,7 @@ Art. 299 Abs. 2 Bst. b
 
 b.
 
-98
+100
 
 die Kindesschutzbehörde oder ein Elternteil eine Vertretung beantragen;
 
