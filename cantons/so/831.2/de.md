@@ -3,18 +3,18 @@ jurisdiction: "SO"
 number: "831.2"
 title: "Sozialverordnung"
 lang: "de"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/81012/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/81013/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16394"
 format: "pdf"
 ---
 
 831.2
 Sozialverordnung (SV)
-Vom 29. Oktober 2007 (Stand 1. April 2010)
+Vom 29. Oktober 2007 (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf § 173 des Sozialgesetzes (SG) vom 31. Januar 20071)
+gestützt auf § 173 des Sozialgesetzes (SG) vom 31. Januar 2007 1)
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -176,15 +176,18 @@ nehmen Eingaben entgegen und leiten sie an die zuständigen Stellen weiter;
 c)
 leiten unaufgefordert Veränderungen namentlich aus Meldungen
 der Einwohnerkontrolle oder aus Steuerakten an die AKSO weiter;
-d)
-wirken bei der Erfassung aller Beitragspflichtigen und bei der Bei1)
+
+1)
 
 BGS 126.1.
 
 3
 
 831.2
-tragserhebung mit;
+d)
+
+wirken bei der Erfassung aller Beitragspflichtigen und bei der Beitragserhebung mit;
+e)
 nehmen Anmeldungen zum Bezug von Sozialversicherungsleistungen entgegen, prüfen sie auf Vollständigkeit und leiten sie an die
 AKSO weiter;
 f)
@@ -197,8 +200,6 @@ AKSO ein. Werden die Mängel nicht behoben, benachrichtigt die AKSO
 den Gemeinderat, der dafür sorgt, dass die Mängel behoben werden.
 5
 Bei grober Pflichtverletzung beantragt der Geschäftsleiter oder die Geschäftsleiterin der AKSO dem Gemeinderat, Massnahmen nach dem Verantwortlichkeitsgesetz vom 26. Juni 19661) zu prüfen.
-e)
-
 1.3.3. Familienausgleichskassen
 § 15
 
@@ -225,22 +226,23 @@ darüber in Kenntnis zu setzen.
 sie die gesetzlichen Voraussetzungen nicht mehr, so hat sie die Änderungen dem Regierungsrat zur Kenntnis zu bringen.
 2
 Der Verzicht einer Familienausgleichskasse auf die Anerkennung kann
-nur auf ein Jahresende erfolgen. Er ist dem Regierungsrat bis zum 30. September anzuzeigen.
+nur auf ein Jahresende erfolgen. Er ist dem Regierungsrat bis zum 30. Sep tember anzuzeigen.
 § 17
 3. Begriff der Berufsverbände
 1
 Als Berufsverbände gelten Organisationen, deren Aufgabe in erster Linie
 in der Wahrung beruflicher und wirtschaftlicher Interessen ihrer Mitglieder
 besteht.
-2
-Als schweizerische Verbände gelten Berufs- und Wirtschaftsverbände, de1)
+1)
 
 4
 
 BGS 124.21.
 
 831.2
-ren Tätigkeit sich auf mindestens 3 Kantone erstreckt.
+Als schweizerische Verbände gelten Berufs- und Wirtschaftsverbände, deren Tätigkeit sich auf mindestens 3 Kantone erstreckt.
+2
+
 § 18
 4. Kassenvermögen
 1
@@ -256,8 +258,9 @@ Kantonale Kasse, § 39 und § 40 SG
 Die §§ 31ff des Sozialgesetzes sind sinngemäss auf die Organisation und
 die Aufgaben der kantonalen Familienausgleichskasse und ihrer Zweigstellen anwendbar.
 2
-Der kantonalen Familienausgleichskasse obliegt die Kontrolle über die Erfassung aller Beitragspflichtigen. Die ihr daraus entstehenden Kosten tragen die Beitragspflichtigen, soweit diese unter die Zuständigkeit der kantonalen Familienausgleichskasse fallen. Wenn diese unter die Zuständigkeit einer anderen Familienausgleichskasse fallen, entschädigt der Kanton
-die kantonale Familienausgleichskasse gemäss einer Leistungsvereinbarung.*
+Der kantonalen Familienausgleichskasse obliegt die Kontrolle über die Erfassung aller Beitragspflichtigen. Die ihr daraus entstehenden Kosten tragen die Beitragspflichtigen, soweit diese unter die Zuständigkeit der
+kantonalen Familienausgleichskasse fallen. Wenn diese unter die Zuständigkeit einer anderen Familienausgleichskasse fallen, entschädigt der
+Kanton die kantonale Familienausgleichskasse gemäss einer Leistungsvereinbarung.*
 3
 Sie ist ermächtigt, Vereinbarungen über die Durchführung der Familienzulagenregelung zu treffen.*
 § 20
@@ -287,11 +290,13 @@ Kassenzugehörigkeit, § 40 SG
 1. Anschlusspflicht
 1
 Private Familienausgleichskassen dürfen nur Mitglieder ihrer Gründerverbände aufnehmen.
-2
-Sie sind verpflichtet, Arbeitgebenden, welche diese Voraussetzung erfül5
+
+5
 
 831.2
-len, den Beitritt zu gewähren.
+Sie sind verpflichtet, Arbeitgebenden, welche diese Voraussetzung erfüllen, den Beitritt zu gewähren.
+2
+
 § 24
 2. Anschluss
 1
@@ -346,7 +351,7 @@ Arbeitslosenversicherungsgesetzgebung.
 1
 Das Amt für Wirtschaft und Arbeit regelt die Organisation der öffentlichen Arbeitslosenkasse.
 2
-Das Amt für Wirtschaft und Arbeit handelt für den Kanton, soweit er Träger im Sinne von Artikel 79 AVIG1) ist.
+Das Amt für Wirtschaft und Arbeit handelt für den Kanton, soweit er Trä ger im Sinne von Artikel 79 AVIG1) ist.
 § 31
 Logistik-Stelle (LAM), § 43 SG
 1
@@ -395,14 +400,16 @@ b)
 klären die Anspruchsberechtigung arbeitsloser Personen ab, soweit
 der Kantonalen Amtsstelle diese Aufgabe durch das AVIG übertragen ist;
 c)
-entscheiden über die Zumutbarkeit einer Arbeit und deren Zuwei1)
+entscheiden über die Zumutbarkeit einer Arbeit und deren Zuweisung sowie die Erteilung der entsprechenden Weisungen;
+1)
 
 SR 837.0.
 
 7
 
 831.2
-sung sowie die Erteilung der entsprechenden Weisungen;
+d)
+
 entscheiden über die Zumutbarkeit einer arbeitsmarktlichen Massnahme und deren Zuweisung sowie die Erteilung der entsprechenden Weisungen;
 e)
 entscheiden über die vorübergehende Befreiung von der Vermittlungsfähigkeit;
@@ -418,8 +425,6 @@ Auskunfts- oder Meldepflicht bis höchstens 15 Tage (leichtes Verschulden).
 2
 Das Amt für Wirtschaft und Arbeit bezeichnet die Standorte der RAV und
 deren Einzugsgebiete.
-d)
-
 1.3.5. Zusammenarbeit
 § 35
 Verbindungsstelle IVSE, § 46 SG
@@ -455,7 +460,7 @@ Einwohnergemeinden
 § 37
 Taxgenehmigung, § 52 SG
 1
-Basis für die Festlegung der Taxen in streitigen Fällen, bildet die individuelle Einstufung der Pflege und Betreuungsbedürftigkeit einer Person.
+Basis für die Festlegung der Taxen in streitigen Fällen, bildet die individu elle Einstufung der Pflege und Betreuungsbedürftigkeit einer Person.
 
 8
 
@@ -508,6 +513,7 @@ Der Regierungsrat kann jährlich einen Sozialpreis für herausragende Leistungen
 2
 Er regelt das Verfahren und bestimmt die Preissumme aus den Mitteln
 des Lotteriefonds.
+
 9
 
 831.2
@@ -529,7 +535,7 @@ Dem Volkswirtschaftsdepartement stehen alle Befugnisse zu, die nicht andern Beh�
 2
 Es ist zuständig für Betriebsschliessungen nach Artikel 86 Absatz 2 UVG.
 § 43
-2. Ausgleichskasse, Art. 80 UVG und Artikel 106 und 107 UVV4)
+2. Ausgleichskasse, Art. 80 UVG und Artikel 106 und 107 UVV 4)
 1
 Die Ausgleichskasse des Kantons Solothurn:
 a)
@@ -567,8 +573,10 @@ SR 832.20.
 SR 832.202.
 SR 832.30.
 
-831.2
 3.2. Familienzulagen nach kantonalem Recht*
+
+831.2
+
 3.2.1. Familienzulagen unter Ausschluss der Landwirtschaft*
 § 46
 Anmeldung*
@@ -639,6 +647,7 @@ Auszahlung an Arbeitnehmende*
 Die Familienzulagen werden jeweils auf Monatsende fällig.*
 2
 Werden sie gleichzeitig mit dem Lohn ausgerichtet, so sind sie ziffernmässig gesondert aufzuführen.
+
 11
 
 831.2
@@ -663,7 +672,7 @@ beitragspflichtiger Arbeitgebender und der nichterwerbstätigen Personen
 ausgewiesen.
 3
 Die fälligen Familienzulagen können verrechnet werden mit Forderungen
-aufgrund des Sozialgesetzes und des FamZG1) sowie Forderungen nach Artikel 20 Absatz 2 AHVG2). Allfällige Guthaben sind in der Regel auszuzahlen.
+aufgrund des Sozialgesetzes und des FamZG 1) sowie Forderungen nach Artikel 20 Absatz 2 AHVG2). Allfällige Guthaben sind in der Regel auszuzahlen.
 § 60*
 
 …
@@ -684,10 +693,7 @@ des Lastenausgleichs entsprechend Rechnung. Der Zuschlag wird auf die
 ausgleichszahlungspflichtigen Familienausgleichskassen anteilsmässig im
 Verhältnis ihrer Ausgleichszahlung zum Total aller Ausgleichszahlungen
 aufgeteilt und ist von diesen zu begleichen.
-3
-Familienausgleichskassen, welche die Lastenausgleichszahlung nicht innert 30 Tagen ab Rechnungsstellung leisten, haben Verzugszinsen ab dem
-Tag, der dem Zeitpunkt des Ablaufs der Zahlungsfrist folgt, zu entrichten.
-Wenn die Angaben nach Absatz 1 nicht bis zum genannten Termin eingereicht werden, sind Verzugszinsen ab dem 1. August zu entrichten. Ergänzend gelten sinngemäss die Bestimmungen des Bundesgesetzes über den
+
 1)
 2)
 
@@ -697,12 +703,17 @@ SR 836.2.
 SR 831.10.
 
 831.2
+Familienausgleichskassen, welche die Lastenausgleichszahlung nicht innert 30 Tagen ab Rechnungsstellung leisten, haben Verzugszinsen ab dem
+Tag, der dem Zeitpunkt des Ablaufs der Zahlungsfrist folgt, zu entrichten.
+Wenn die Angaben nach Absatz 1 nicht bis zum genannten Termin eingereicht werden, sind Verzugszinsen ab dem 1. August zu entrichten. Ergänzend gelten sinngemäss die Bestimmungen des Bundesgesetzes über den
 Allgemeinen Teil des Sozialversicherungsrechts (ATSG)3) und des AHVG.
 4
 Die Ausgleichszahlungen nach § 75 Absatz 2 SG werden grundsätzlich bis
 zum 31. August ausgerichtet. Wenn die zur Berechnung erforderlichen Angaben der Familienausgleichskassen nicht fristgerecht gemeldet werden,
 werden die Ausgleichszahlungen innert 30 Tagen seit dem Vorliegen der
 vollständigen Angaben ausgeführt.
+3
+
 § 60ter* Lastenausgleich für Familienzulagen an nichterwerbstätige Personen, § 76 SG
 1
 Alle Familienausgleichskassen, welche die Familienzulagenregelung des
@@ -732,13 +743,7 @@ sinngemäss die Bestimmungen des ATSG und des AHVG.
 6
 Die kantonale Familienausgleichskasse vergütet den anspruchsberechtigten Familienausgleichskassen die Fehlbeträge nach § 76 Absatz 3 Sozialgesetz innert 30 Tagen nach der Rechnungsstellung gemäss den Absätzen 3
 und 5 hiervor.
-§ 60quater* Statistik, Datenerhebung nach Artikel 20 FamZV
-1
-Der Kanton Solothurn beauftragt die kantonale Familienausgleichskasse
-mit der Datenerhebung bei den im Kanton Solothurn tätigen Familienausgleichskassen.
-2
-Zur Abgeltung der Kosten der Datenerhebung entschädigt der Kanton
-die kantonale Familienausgleichskasse gemäss einer Leistungsvereinbarung.
+
 3)
 
 SR 830.1.
@@ -746,12 +751,19 @@ SR 830.1.
 13
 
 831.2
+§ 60quater* Statistik, Datenerhebung nach Artikel 20 FamZV
+1
+Der Kanton Solothurn beauftragt die kantonale Familienausgleichskasse
+mit der Datenerhebung bei den im Kanton Solothurn tätigen Familienausgleichskassen.
+2
+Zur Abgeltung der Kosten der Datenerhebung entschädigt der Kanton
+die kantonale Familienausgleichskasse gemäss einer Leistungsvereinbarung.
 3.2.2. Familienzulagen in der Landwirtschaft*
 § 61
 Auszahlung an Landwirte und Landwirtinnen
 1
 Landwirten und Landwirtinnen werden die Zulagen entsprechend dem
-Bundesgesetz über die Familienzulagen in der Landwirtschaft1) vierteljährlich ausgerichtet.
+Bundesgesetz über die Familienzulagen in der Landwirtschaft 1) vierteljährlich ausgerichtet.
 
 3.3. Ergänzungsleistungen
 § 62
@@ -779,15 +791,7 @@ gehören insbesondere Kosten für Pflichtleistungen, die im Rahmen obligatorisch
 2
 Kosten für Leistungen ausserhalb des Geltungsbereichs obligatorischer
 Sozialversicherungen werden vergütet, wenn die medizinische Notwendigkeit, Wirtschaftlichkeit und Zweckmässigkeit erwiesen sind.
-3
-Die in Artikel 14 Absatz 3 ELG erwähnten Beträge gelten als Höchstbeträge im Sinne dieser Sozialverordnung.
-4
-Das Departement regelt die Einzelheiten von Krankheits- und Behinderungskosten als Bestandteil der Ergänzungsleistungen in einem separaten
-Reglement.*
-§ 66
-Informationsauftrag, Art. 21 ELG
-1
-Die Ausgleichskasse des Kantons Solothurn informiert die möglichen anspruchsberechtigten Personen in angemessener Weise.
+
 1)
 2)
 
@@ -797,6 +801,17 @@ SR 836.1.
 SR 831.30.
 
 831.2
+Die in Artikel 14 Absatz 3 ELG erwähnten Beträge gelten als Höchstbeträge im Sinne dieser Sozialverordnung.
+4
+Das Departement regelt die Einzelheiten von Krankheits- und Behinderungskosten als Bestandteil der Ergänzungsleistungen in einem separaten
+Reglement.*
+3
+
+§ 66
+Informationsauftrag, Art. 21 ELG
+1
+Die Ausgleichskasse des Kantons Solothurn informiert die möglichen anspruchsberechtigten Personen in angemessener Weise.
+
 3.4. Prämienverbilligung
 § 67
 Selbständig besteuerte Personen in Ausbildung, 87 SG
@@ -833,14 +848,18 @@ g)
 Anrechnung von 20% - 50% des satzbestimmenden Vermögens. Das
 Departement legt den Anteil nach Massgabe der verfügbaren Mittel
 fest.
+
+15
+
+831.2
 § 70
 Berechnung des Anspruchs, § 89 SG
 1
 Anspruch auf Prämienverbilligung hat, wer über ein massgebendes Einkommen von 0 bis 84'000 Franken verfügt. Die prozentualen Eigenanteile
-werden abhängig von der Höhe des massgebenden Einkommens im Rahmen von 4 bis 10% linear festgelegt.
+werden abhängig von der Höhe des massgebenden Einkommens im Rahmen von 6 bis 12% linear festgelegt.*
 2
 Das Departement kann nach Massgabe der verfügbaren Mittel die Grenzwerte des anspruchberechtigten massgebenden Einkommens um +/- 12'000
-Franken und die Eigenanteile um +/- 2% verändern.
+Franken und die Eigenanteile um +/- 4% verändern.*
 3
 Prämienverbilligungsbeiträge unter 240 Franken pro Anspruchsjahr und
 erwachsener anspruchsberechtigter Person werden nicht ausbezahlt:. Das
@@ -848,9 +867,6 @@ Departement kann diese Auszahlungslimite bis auf 360 Franken erhöhen.
 4
 Kindern und jungen Erwachsenen in Ausbildung werden die anrechenbaren Prämien bis zu einem massgebenden Einkommen von 84'000 Franken
 um mindestens 50% verbilligt. Das Departement kann den Grenzwert des
-15
-
-831.2
 massgebenden Einkommens nach Massgabe der verfügbaren Mittel um +/12'000 Franken verändern.
 § 71
 Sonderfälle, § 90 SG
@@ -868,6 +884,10 @@ obligatorische Krankenversicherung. Personen, die neu Sozialhilfeleistungen bezi
 Personen, die durch besondere Verhältnisse wie Naturereignisse, Todesfall, Unglück, Krankheit, Arbeitslosigkeit, Sozialhilfebedürftigkeit, geschäftliche Rückschläge und dergleichen in ihrer Zahlungsfähigkeit stark
 beeinträchtigt sind, können bei der Ausgleichskasse beantragen, dass ihnen eine Prämienverbilligung anstatt nach den massgebenden Steuerwerten nach der wirtschaftlichen Leistungsfähigkeit im Anspruchsjahr ausbezahlt wird. Die Bestimmungen über den betreibungsrechtlichen Notbedarf
 sind sinngemäss anwendbar.
+
+16
+
+831.2
 § 72
 Fehlende Steuererklärung, § 90 SG
 1
@@ -886,9 +906,6 @@ weder Vergütungs- noch Verzugszinsen geschuldet.
 Rückerstattung
 1
 Stirbt eine anspruchsberechtigte Person im Anspruchsjahr, so sind die zuviel ausbezahlten Prämienverbilligungen zurückzuerstatten.
-16
-
-831.2
 § 75
 Antragsformular
 1
@@ -921,10 +938,15 @@ behandelt grundsätzliche Fragen zur Prämienverbilligung (parlamentarische Anfr
 b)
 budgetiert die Prämienverbilligung (Kredit Prämienverbilligung) mit
 den Verwaltungskosten (Kredit Verwaltungskosten Prämienverbilligung) und verwaltet das Ausgleichskonto;
+17
+
+831.2
 c)
-stellt Antrag auf Bundesbeiträge und rechnet die Prämienverbilligung nach den Vorschriften des Bundes ab;
 d)
+
+stellt Antrag auf Bundesbeiträge und rechnet die Prämienverbilligung nach den Vorschriften des Bundes ab;
 koordiniert die Tätigkeit der Vollzugsorgane und berät diese.
+
 § 77
 Steueramt
 1
@@ -940,9 +962,6 @@ Rahmen des vom Regierungsrat genehmigten Leistungsvertrages.
 2
 Die Aktenaufbewahrung der von der Ausgleichskasse verwalteten und erstellten Akten betreffend Prämienverbilligung richtet sich nach den Richtlinien und Weisungen zum AHVG.
 
-17
-
-831.2
 3.5. Alimentenbevorschussung und Inkassohilfe
 § 79
 Bevorschussungs- und Inkassostelle, § 99 SG
@@ -971,6 +990,9 @@ dem Vorsteher oder der Vorsteherin des Oberamtes als Präsident
 oder Präsidentin;
 b)
 einer Vertretung der Vermieter;
+18
+
+831.2
 c)
 einer Vertretung der Mieter.
 2
@@ -993,21 +1015,13 @@ Verfahren, § 126 SG
 1
 Begehren an die Schlichtungsstelle können beim Oberamt mündlich zu
 Protokoll erklärt oder schriftlich eingereicht werden.
-1)
-
-18
-
-SR 220.
-
-831.2
+2
 An den Verhandlungen haben die Parteien persönlich teilzunehmen; sie
 können eine Vertretung beiziehen.
 3
 Über das Verfahren wird ein summarisches Protokoll geführt.
 4
 Fällt die Schlichtungsstelle einen Entscheid, so muss sie ihn kurz begründen.
-2
-
 § 85
 Unentgeltlichkeit, § 126 SG
 1
@@ -1026,13 +1040,22 @@ Gegen einen Entscheid der Schlichtungsstelle kann der Amtsgerichtspräsident ode
 Mitteilung der Urteile, § 126 SG
 1
 Die Gerichtspräsidenten/-innen und das Obergericht stellen ein Doppel ihrer Urteile über angefochtene Mietzinse und andere Forderungen der Vermieterschaft dem Eidgenössischen Volkswirtschaftsdepartement zu (Art. 23
-Abs. 2 VMWG)1) .
+Abs. 2 VMWG)2) .
 § 88
 Zuständigkeiten; Formulare, § 126 SG
 1
 Hinterlegungsstelle für künftig fällige Mietzinse (Art. 259 g OR) ist das
 Oberamt.
-2
+
+1)
+2)
+
+SR 220.
+SR 221.213.11.
+
+19
+
+831.2
 Das Departement des Innern
 a)
 genehmigt die Formulare für Mietzinserhöhungen (Art. 269 d OR)
@@ -1045,19 +1068,13 @@ VMWG).
 3
 Wenn die Vermieterschaft den Mietzins auf Grund der vereinbarten Staffelung erhöht, gilt als rechtsgenügendes Formular für die Mitteilung die
 Kopie der Mietzinsvereinbarung (Art. 19 Abs. 2 VMWG).
+2
 
 4.3. Private Arbeitsvermittlung und Personalverleih
 § 89
 Private Arbeitsvermittlung und Personalverleih, § 128 SG
 1
-Gesuche um Erteilung einer Bewilligung für die private Arbeitsvermitt1)
-
-SR 221.213.11.
-
-19
-
-831.2
-lung und den Personalverleih sind auf dem amtlichen Formular beim Amt
+Gesuche um Erteilung einer Bewilligung für die private Arbeitsvermittlung und den Personalverleih sind auf dem amtlichen Formular beim Amt
 für Wirtschaft und Arbeit einzureichen.
 2
 Zuständig für die Erteilung einer Betriebsbewilligung ist das Amt für
@@ -1091,24 +1108,25 @@ notwendigen Soforthilfe.
 2
 Das Departement übernimmt die Kosten von längerfristiger Hilfe nur
 nach vorgängiger Kostengutsprache.
-3
+20
+
+831.2
 Ist das Opfer mit dem Täter oder der Täterin verheiratet, verwandt, lebt
 es mit ihm oder ihr in einer dauernden Lebensgemeinschaft oder ist die
 Partnerschaft eingetragen, so wird bei der Bemessung des massgebenden
 Einkommens in der Regel dessen oder deren Einkommen und Vermögen
 nicht berücksichtigt.
+3
 
 4.5. Menschen mit einer Behinderung*
 § 91bis* Beiträge an Beförderungs- und Transportdienste
 1
-Um die Teilhabe am gesellschaftlichen Leben und die selbständige Kontaktpflege von Menschen mit Behinderungen zu fördern, leistet der Kanton Beiträge für behinderungsbedingte Mehrkosten von Beförderungsund Transportdiensten.
+Um die Teilhabe am gesellschaftlichen Leben und die selbständige Kontaktpflege von Menschen mit Behinderungen zu fördern, leistet der
+Kanton Beiträge für behinderungsbedingte Mehrkosten von Beförderungsund Transportdiensten.
 2
 Das Departement kann mit Beförderungs- und Transportdiensten Leistungsvereinbarungen abschliessen. Der Regierungsrat beschliesst die Eckwerte und die Höhe der finanziellen Beteiligung.
 3
-An die Kosten von Fahrten für Menschen mit Behinderungen mit zivilrechtlichem Wohnsitz im Kanton zwischen ihrem ausserkantonalen Wohn20
-
-831.2
-heim und dem Wohnort ihrer nächsten Angehörigen leistet der Kanton
+An die Kosten von Fahrten für Menschen mit Behinderungen mit zivilrechtlichem Wohnsitz im Kanton zwischen ihrem ausserkantonalen Wohnheim und dem Wohnort ihrer nächsten Angehörigen leistet der Kanton
 einen maximalen Beitrag von 500 Franken pro Monat. Das Departement
 regelt die Einzelheiten.
 
@@ -1136,7 +1154,12 @@ Einkommensfreibetrag: Für den Einkommensfreibetrag gilt eine eingeschränkte Ba
 d)
 Kumulation: Die Obergrenze der kumulierten Einkommensfreibeträge und Integrationszulagen beträgt 900 Franken pro Haushalt und
 Monat.
+
+21
+
+831.2
 e)
+
 Eigentum, Besitz und Benutzung eines Autos: Wer ein Auto nicht
 aus gesundheitlichen oder beruflichen Gründen zu Eigentum hat,
 besitzt oder benutzt, dem werden die Sozialhilfeleistungen um den
@@ -1152,10 +1175,6 @@ Darlehen
 1
 Bei einer vorübergehenden Notlage nach sozialhilferechtlichen Kriterien
 können die Sozialorgane der hilfesuchenden Person zur Sicherung des Lebensunterhaltes ein Darlehen gewähren.
-
-21
-
-831.2
 § 95
 Mitteilung und Abrechnung mit den Sozialregionen
 1
@@ -1182,66 +1201,23 @@ a)
 die Verordnung über die Ehe- und Familienberatung vom 24. September 19911);
 b)
 die Vollzugsverordnung zum Gesetz über Vorschüsse für den Unterhalt von Kindern vom 16. November 19992);
-c)
-die Verordnung über die Verwendung des Alkoholzehntels vom
-27. Juni 19393);
-d)
-die Pflegekinderverordnung vom 2. Juni 19874);
-e)
-die Verordnung über die vorläufige Einführung des neuen Obligationenrechts über die Miete und die nicht landwirtschaftliche Pacht
-vom 29. Mai 19905);
-f)
-die Verordnung über das Bestattungswesen vom 13. Juni 19696);
-g)
-die Verordnung zum Einführungsgesetz zu den Bundesgesetzen
-über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung (VV AHV/IV-SO) vom 10. Juni 19977);
-h)
-die Verordnung über das Schiedsgericht in der Invalidenversicherung
-vom 29. September 19878);
-i)
-die Verordnung zum Gesetz über Ergänzungsleistungen zur Alters-,
-Hinterlassenen- und Invalidenversicherung vom 7. Januar 19669);
 1)
 2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
 
 22
 
 GS 92, 223 (BGS 212.217).
 GS 94, 960 (BGS 212.222.1).
-GS 74, 545 (BGS 212.233.12).
-GS 90, 875 (BGS 121.239).
-GS 91, 657 (BGS 212.575).
-GS 84, 304 (BGS 512.61).
-GS 94, 154 (BGS 831.12).
-GS 90, 988 (BGS 831.25).
-GS 83, 265 (BGS 831.32).
 
 831.2
+c)
+d)
+e)
+f)
+g)
+h)
+i)
 j)
-
-die Verordnung über die Prämienverbilligung in der Krankenversicherung vom 1. September 19971);
-die Verordnung zum Bundesgesetz über die Unfallversicherung vom
-6. Dezember 19832);
-die Vollzugsverordnung zum Kinderzulagengesetz vom 12. Juni
-19793);
-die Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz
-über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung sowie zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih (EG AVIG/AVG) vom 14. Dezember
-20044);
-die Vollzugsverordnung zum Gesetz über die öffentliche Sozialhilfe
-vom 23. Oktober 19955);
-die Vollzugsverordnung zum Gesetz über die Staats- und Gemeindebeiträge an den Bau und Betrieb von Jugendheimen, Eingliederungszentren und Geschützten Werkstätten vom 5. Juli 19716);
-die Verordnung über die Jugendförderung vom 24. März 19927);
-die Verordnung über die Organisation der kantonalen Behindertendienste vom 13. Januar 19978);
-die Vollzugsverordnung zum Alters- und Pflegeheimgesetz vom
-23. September 20029).
-
 k)
 l)
 m)
@@ -1251,6 +1227,72 @@ o)
 p)
 q)
 r)
+
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
+10)
+11)
+12)
+13)
+14)
+15)
+16)
+
+die Verordnung über die Verwendung des Alkoholzehntels vom
+27. Juni 19391);
+die Pflegekinderverordnung vom 2. Juni 19872);
+die Verordnung über die vorläufige Einführung des neuen Obligationenrechts über die Miete und die nicht landwirtschaftliche Pacht
+vom 29. Mai 19903);
+die Verordnung über das Bestattungswesen vom 13. Juni 1969 4);
+die Verordnung zum Einführungsgesetz zu den Bundesgesetzen
+über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung (VV AHV/IV-SO) vom 10. Juni 1997 5);
+die Verordnung über das Schiedsgericht in der Invalidenversicherung
+vom 29. September 19876);
+die Verordnung zum Gesetz über Ergänzungsleistungen zur Alters-,
+Hinterlassenen- und Invalidenversicherung vom 7. Januar 1966 7);
+die Verordnung über die Prämienverbilligung in der Krankenversicherung vom 1. September 19978);
+die Verordnung zum Bundesgesetz über die Unfallversicherung vom
+6. Dezember 19839);
+die Vollzugsverordnung zum Kinderzulagengesetz vom 12. Juni
+197910);
+die Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz
+über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung sowie zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih (EG AVIG/AVG) vom 14. Dezember
+200411);
+die Vollzugsverordnung zum Gesetz über die öffentliche Sozialhilfe
+vom 23. Oktober 199512);
+die Vollzugsverordnung zum Gesetz über die Staats- und Gemeindebeiträge an den Bau und Betrieb von Jugendheimen, Eingliederungszentren und Geschützten Werkstätten vom 5. Juli 1971 13);
+die Verordnung über die Jugendförderung vom 24. März 1992 14);
+die Verordnung über die Organisation der kantonalen Behindertendienste vom 13. Januar 199715);
+die Vollzugsverordnung zum Alters- und Pflegeheimgesetz vom
+23. September 200216).
+
+GS 74, 545 (BGS 212.233.12).
+GS 90, 875 (BGS 121.239).
+GS 91, 657 (BGS 212.575).
+GS 84, 304 (BGS 512.61).
+GS 94, 154 (BGS 831.12).
+GS 90, 988 (BGS 831.25).
+GS 83, 265 (BGS 831.32).
+GS 94, 222 (BGS 832.213).
+GS 89, 387 (BGS 832.32).
+GS 88, 130 (BGS 833.12).
+GS 99, 235 (BGS 834.13).
+GS 93, 808 (BGS 835.222).
+GS 85, 626 (BGS 837.12).
+GS 92, 436 (BGS 837.23).
+GS 94, 8 (BGS 837.41).
+GS 97, 244 (BGS 838.12).
+
+23
+
+831.2
 § 98
 
 Übergangsbestimmungen
@@ -1270,30 +1312,6 @@ Qualifikationen als Fachmitarbeitende eingestellt werden, wenn sie während mind
 sozialen Arbeit, in der Sozialhilfe oder in der Vormundschaft erwerbstätig
 waren.
 § 100* …
-
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
-
-GS 94, 222 (BGS 832.213).
-GS 89, 387 (BGS 832.32).
-GS 88, 130 (BGS 833.12).
-GS 99, 235 (BGS 834.13).
-GS 93, 808 (BGS 835.222).
-GS 85, 626 (BGS 837.12).
-GS 92, 436 (BGS 837.23).
-GS 94, 8 (BGS 837.41).
-GS 97, 244 (BGS 838.12).
-
-23
-
-831.2
 § 101 Inkrafttreten
 1
 Diese Verordnung tritt nach Genehmigung der einschlägigen Bestimmungen durch den Bund am 1. Januar 2008 in Kraft. Vorbehalten bleibt das
@@ -1310,7 +1328,7 @@ Bundesgenehmigung der Änderungen vom:
 24
 
 831.2
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 17.06.2008
 17.06.2008
@@ -1431,6 +1449,7 @@ Titel 3.2.1.
 07.12.2009
 05.01.2010
 05.01.2010
+31.10.2011
 
 01.01.2009
 01.01.2009
@@ -1447,6 +1466,7 @@ Titel 3.2.1.
 01.01.2010
 01.04.2010
 01.04.2010
+01.01.2012
 
 § 59 Abs. 1
 § 59bis
@@ -1463,6 +1483,7 @@ Titel 3.2.2.
 § 100
 Titel 4.5.
 § 91bis
+§ 70 Abs. 1
 
 Änderung
 totalrevidiert
@@ -1514,14 +1535,33 @@ eingefügt
 aufgehoben
 eingefügt
 eingefügt
+geändert
 
 GS Fundstelle
--
+GS 2011, 54
 
 25
 
 831.2
-Änderungstabelle - Nach Artikel
+Beschluss
+31.10.2011
+
+26
+
+Inkrafttreten
+01.01.2012
+
+Element
+§ 70 Abs. 2
+
+Änderung
+geändert
+
+GS Fundstelle
+GS 2011, 54
+
+831.2
+* Änderungstabelle - Nach Artikel
 Element
 §6
 § 15bis
@@ -1635,11 +1675,12 @@ Titel 3.2.2.
 § 63
 § 64
 § 65 Abs. 4
+§ 70 Abs. 1
+§ 70 Abs. 2
 Titel 4.5.
 § 91bis
 § 99
 § 99bis
-§ 100
 
 25.11.2008
 25.11.2008
@@ -1652,11 +1693,12 @@ Titel 4.5.
 31.03.2009
 07.12.2009
 07.12.2009
+31.10.2011
+31.10.2011
 05.01.2010
 05.01.2010
 25.11.2008
 17.06.2008
-07.12.2009
 
 01.01.2009
 01.01.2009
@@ -1669,13 +1711,12 @@ Titel 4.5.
 01.01.2010
 01.01.2010
 01.01.2010
+01.01.2012
+01.01.2012
 01.04.2010
 01.04.2010
 01.01.2009
 01.01.2009
-01.01.2010
-
-26
 
 Änderung
 totalrevidiert
@@ -1722,15 +1763,34 @@ geändert
 totalrevidiert
 totalrevidiert
 eingefügt
+geändert
+geändert
 eingefügt
 eingefügt
 totalrevidiert
 eingefügt
+
+GS Fundstelle
+GS 2011, 54
+GS 2011, 54
+-
+
+27
+
+831.2
+Element
+§ 100
+
+28
+
+Beschluss
+07.12.2009
+
+Inkrafttreten
+01.01.2010
+
+Änderung
 aufgehoben
 
 GS Fundstelle
 -
-
-831.2
-
-27
