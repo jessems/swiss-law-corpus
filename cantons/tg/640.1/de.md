@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "640.1"
 title: "Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/90788/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/90797/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18285"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Gegenrechtsvereinbarungen
 1) In Kraft gesetzt auf den 1. Januar 1993.
 2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-1/2011
+1/2012
 
 1
 
@@ -104,7 +104,7 @@ Heilzwecken begründet keinen steuerlichen Wohnsitz.
 
 2
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -160,7 +160,7 @@ Anknüpfung
 
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-1/2011
+1/2012
 
 3
 
@@ -218,7 +218,7 @@ Doppelbesteuerung ausgeschieden.
 
 4
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -271,7 +271,7 @@ Kapitalanlagen
 3) Fassung gemäss G vom 9. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011.
 4) SR 951.31
 
-1/2011
+1/2012
 
 5
 
@@ -331,7 +331,7 @@ auf sie entfallenden Anteils an der Gesamtsteuer solidarisch.
 
 6
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -361,17 +361,15 @@ dass er alle nach den Umständen gebotene Sorgfalt angewendet hat.
 Natürliche Personen, die erstmals oder nach mindestens zehnjähriger
 Landesabwesenheit steuerrechtlichen Wohnsitz oder Aufenthalt in der
 Schweiz nehmen und hier keine Erwerbstätigkeit ausüben, haben das
-Recht, bis zum Ende der laufenden Steuerperiode anstelle der
-Einkommens- und Vermögenssteuer eine Steuer nach dem Aufwand zu
-entrichten.
+Recht, bis zum Ende der laufenden Steuerperiode anstelle der Einkommens- und Vermögenssteuer eine Steuer nach dem Aufwand zu entrichten.
 2
-Sind diese Personen nicht Schweizer Bürger, steht ihnen das Recht auf
-Entrichten der Steuer nach dem Aufwand auch weiterhin zu.
+Sind diese Personen nicht Schweizer Bürger, kann ihnen das Recht auf
+Entrichtung der Steuer nach dem Aufwand auch weiterhin zugestanden
+werden.
 3
-Die Steuer wird nach dem Aufwand des Steuerpflichtigen und seiner
-Familie bemessen und nach dem ordentlichen Steuertarif berechnet. Sie
-muss aber mindestens gleich hoch angesetzt werden wie die nach dem
-ordentlichen Tarif berechneten Steuern vom gesamten Bruttobetrag:
+Die Steuer, die anstelle der Einkommenssteuer tritt, wird nach dem weltweiten Aufwand des Steuerpflichtigen und seiner Familie bemessen und
+nach dem ordentlichen Einkommenssteuertarif berechnet. Zudem sind die
+Absätze 4 und 5 zu beachten.
 
 640.1
 
@@ -382,9 +380,9 @@ Besteuerung nach
 dem Aufwand
 
 1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
-2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+2) Fassung gemäss G vom 15. Mai 2011, in Kraft gesetzt auf den 1. Januar 2012.
 
-1/2011
+1/2012
 
 7
 
@@ -392,28 +390,30 @@ dem Aufwand
 
 Staats- und Gemeindesteuern - G
 
-1.
-
-des in der Schweiz gelegenen unbeweglichen Vermögens und von
-dessen Erträgen;
-2. der in der Schweiz gelegenen Fahrnis und von deren Erträgen;
+Der massgebliche Aufwand für die Festsetzung der Steuer, die anstelle
+der Einkommenssteuer tritt (Absatz 3), muss mindestens das Zehnfache
+des Mietzinses oder des Eigenmietwertes bzw. das Vierfache des Pensionspreises für Unterkunft und Verpflegung betragen.
+5
+Die Einkommens- und Vermögenssteuern, die diese Steuerpflichtigen
+jährlich an den Kanton und die Gemeinden zu bezahlen haben, müssen
+jedoch mindestens Fr. 150 000.– betragen.
+6
+Die Steuer muss schliesslich insgesamt mindestens gleich hoch sein wie
+die nach den ordentlichen Tarifen berechneten Einkommens- und Vermögenssteuern vom gesamten Bruttobetrag:
+1. des in der Schweiz gelegenen unbeweglichen Vermögens und von
+dessen Einkünften;
+2. der in der Schweiz gelegenen Fahrnis und von deren Einkünften;
 3. des in der Schweiz angelegten beweglichen Kapitalvermögens, mit
 Einschluss der durch Grundpfand gesicherten Forderungen, und von
-dessen Erträgen;
+dessen Einkünften;
 4. der in der Schweiz verwerteten Urheberrechte, Patente und ähnlichen
-Rechte und von deren Erträgen;
+Rechte und von deren Einkünften;
 5. der Ruhegehälter, Renten und Pensionen, die aus schweizerischen
 Quellen fliessen;
 6. der Einkünfte, für die der Steuerpflichtige aufgrund eines von der
 Schweiz abgeschlossenen Doppelbesteuerungsabkommens gänzliche
 oder teilweise Entlastung von ausländischen Steuern beansprucht.
 4
-Der Regierungsrat erlässt die zur Erhebung der Steuer nach dem
-Aufwand erforderlichen Vorschriften. Er kann eine von Absatz 3 abweichende Bemessung und Berechnung vorsehen, wenn dies erforderlich
-ist, um den in den Absätzen 1 und 2 erwähnten Steuerpflichtigen die
-Entlastung von den Steuern eines ausländischen Staates zu ermöglichen,
-mit dem die Schweiz ein Doppelbesteuerungsabkommen abgeschlossen
-hat.
 
 II. Einkommenssteuer
 A. Steuerbare Einkünfte
@@ -434,7 +434,7 @@ Verpflegung und Unterkunft, sowie der Wert selbst verbrauchter Erzeugnisse und W
 Steuerbar sind alle Einkünfte aus Arbeitsverhältnis mit Einschluss der
 Nebeneinkünfte.
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -493,7 +493,7 @@ Geschäftsvermögens
 
 5) Fassung gemäss G vom 9. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011.
 
-1/2011
+1/2012
 
 9
 
@@ -548,7 +548,7 @@ Obligationen mit Einmalverzinsung;
 
 10
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -595,7 +595,7 @@ Besondere Fälle
 
 2008.
 
-1/2011
+1/2012
 
 11
 
@@ -642,7 +642,7 @@ Absatz 2 festgelegten Mietwert ein Abzug von 40 Prozent vorgenommen.
 
 12
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -684,7 +684,7 @@ aus Vorsorge
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 2) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
 
-1/2011
+1/2012
 
 13
 
@@ -741,7 +741,7 @@ Zur Ermittlung des Reineinkommens werden von den gesamten steuerbaren Einkünfte
 
 14
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -794,7 +794,7 @@ Ersatzbeschaffung
 
 2008.
 
-1/2011
+1/2012
 
 15
 
@@ -847,7 +847,7 @@ elterlichen Sorge stehenden Kinder, nicht jedoch Leistungen in Erfüllung andere
 
 16
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -894,7 +894,7 @@ Kosten selber trägt;
 
 4) SR 151.3
 
-1/2011
+1/2012
 
 17
 
@@ -949,7 +949,7 @@ Sozialabzüge
 
 18
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -1000,7 +1000,7 @@ Regierungsrat die Zuteilung der Abzüge.
 2) Fassung gemäss G vom 9. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011.
 3) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-1/2011
+1/2012
 
 19
 
@@ -1064,7 +1064,7 @@ abgegolten.
 
 20
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -1123,7 +1123,7 @@ aus Vorsorge
 3) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 4) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
 
-1/2011
+1/2012
 
 21
 
@@ -1159,7 +1159,7 @@ Nutzniessungsvermögen wird dem Nutzniesser zugerechnet.
 
 22
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -1210,7 +1210,7 @@ Geschäftsvermögen
 
 2008.
 
-1/2011
+1/2012
 
 23
 
@@ -1266,7 +1266,7 @@ Schuld berücksichtigt, wenn die Rente gegen Entgelt zugesichert wurde.
 
 24
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -1318,7 +1318,7 @@ Beträge
 
 2008.
 
-1/2011
+1/2012
 
 25
 
@@ -1372,7 +1372,7 @@ Absatz 4 sinngemäss.
 
 26
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -1436,7 +1436,7 @@ Veranlagung
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 2) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
 
-1/2011
+1/2012
 
 27
 
@@ -1483,7 +1483,7 @@ tatsächliche Verwaltung im Kanton befindet.
 
 28
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -1544,7 +1544,7 @@ Steuerpflicht
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 2) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
 
-1/2011
+1/2012
 
 29
 
@@ -1596,7 +1596,7 @@ Arbeitslosen-, Krankenversicherungs-, Alters-, Invaliden- und Hinter1) Fassung g
 
 30
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -1614,8 +1614,7 @@ geselligen oder sportlichen Zwecken widmen und keine Erwerbsoder Selbsthilfezwec
 8. 1) die kollektiven Kapitalanlagen mit direktem Grundbesitz, sofern
 deren Anleger ausschliesslich steuerbefreite Einrichtungen der beruflichen Vorsorge nach Ziffer 6 oder steuerbefreite inländische
 Sozialversicherungs- und Ausgleichskassen nach Ziffer 5 sind.
-2 1)
-Die in Absatz 1 Ziffern 4 bis 8 genannten juristischen Personen
+1)2 Die in Absatz 1 Ziffern 4 bis 8 genannten juristischen Personen
 unterliegen für ihre Grundstücke den Steuern vom Grundeigentum.
 3
 Die Steuerbefreiung gemäss Absatz 1 Ziffer 7 erfolgt durch das zuständige Departement des Regierungsrates.
@@ -1633,7 +1632,7 @@ Grundsatz
 1) Fassung gemäss G vom 9. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011.
 2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-1/2011
+1/2012
 
 31
 
@@ -1682,7 +1681,7 @@ Steuerbussen;
 
 32
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -1731,7 +1730,7 @@ Umstrukturierungen
 4) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 2001.
 5) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
 
-1/2011
+1/2012
 
 33
 
@@ -1777,7 +1776,7 @@ Entsteht durch die Übernahme der Aktiven und Passiven einer Kapitalgesellschaft
 
 34
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -1830,7 +1829,7 @@ Verluste
 1) Fassung gemäss G vom 9. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011.
 2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-1/2011
+1/2012
 
 35
 
@@ -1884,7 +1883,7 @@ Keine Beteiligungserträge sind:
 
 36
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -1929,7 +1928,7 @@ Holdinggesellschaften
 1) Fassung gemäss G vom 9. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011.
 2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-1/2011
+1/2012
 
 37
 
@@ -1977,7 +1976,7 @@ der Schweiz besteuert.
 
 38
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -2027,7 +2026,7 @@ Grundsatz
 
 2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-1/2011
+1/2012
 
 39
 
@@ -2091,7 +2090,7 @@ Die Kapitalsteuer der Kapitalgesellschaften und Genossenschaften beträgt
 
 40
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -2156,7 +2155,7 @@ Steuersatz
 
 3) Fassung gemäss G vom 9. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011.
 
-1/2011
+1/2012
 
 41
 
@@ -2211,7 +2210,7 @@ Steuerfüsse.
 
 42
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -2261,7 +2260,7 @@ Ausgestaltung
 
 2008.
 
-1/2011
+1/2012
 
 43
 
@@ -2319,7 +2318,7 @@ Pauschale festlegen.
 
 44
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -2375,7 +2374,7 @@ Transportverkehr
 
 2008.
 
-1/2011
+1/2012
 
 45
 
@@ -2428,7 +2427,7 @@ Steuerobjekt
 Die Liegenschaftensteuer wird jährlich auf den im Kanton gelegenen
 Liegenschaften erhoben.
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -2482,7 +2481,7 @@ Veräusserung
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 2) Fassung gemäss G vom 9. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011.
 
-1/2011
+1/2012
 
 47
 
@@ -2527,7 +2526,7 @@ und der freihändige Verkauf;
 
 48
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -2577,7 +2576,7 @@ Grundstückgewinn
 2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 3) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
 
-1/2011
+1/2012
 
 49
 
@@ -2629,7 +2628,7 @@ die der Pflichtige im Kalenderjahr und in den dem Steuerjahr vorausgegangenen vi
 
 50
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -2683,7 +2682,7 @@ Steuerobjekt
 2) Fassung gemäss G vom 9. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011.
 3) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
 
-1/2011
+1/2012
 
 51
 
@@ -2745,7 +2744,7 @@ Gemeinden.
 
 52
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -2798,7 +2797,7 @@ ungetrennter Ehe
 1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
 2) Fassung gemäss G vom 9. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011.
 
-1/2011
+1/2012
 
 53
 
@@ -2854,7 +2853,7 @@ Steuerpflichtigen oder einen Mithaftenden;
 
 54
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -2904,7 +2903,7 @@ Aufgaben
 1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
 2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-1/2011
+1/2012
 
 55
 
@@ -2958,7 +2957,7 @@ mit ihrer Tätigkeit in Zusammenhang stehen, während zehn Jahren, bei
 
 56
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -3006,7 +3005,7 @@ Meldepflicht
 
 1) SR 220
 
-1/2011
+1/2012
 
 57
 
@@ -3062,7 +3061,7 @@ Gegen den Veranlagungsentscheid kann der Steuerpflichtige innert
 
 58
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -3118,7 +3117,7 @@ Grundstückgewinnsteuer
 
 2008.
 
-1/2011
+1/2012
 
 59
 
@@ -3170,7 +3169,7 @@ Nachzahlung der Steuer.
 
 60
 
-1/2011
+1/2012
 
 640.1
 
@@ -3215,7 +3214,7 @@ Beweismittel
 
 2) 170.1
 
-1/2011
+1/2012
 
 61
 
@@ -3267,7 +3266,7 @@ hat.
 
 62
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -3323,7 +3322,7 @@ Mitwirkungspflicht
 
 1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
 
-1/2011
+1/2012
 
 63
 
@@ -3379,7 +3378,7 @@ Der Regierungsrat bestimmt den Zeitpunkt der Fälligkeit der Steuer.
 2
 Die Steuer kann in Raten bezogen werden.
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -3427,7 +3426,7 @@ Ausgleichszinsen
 3) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
 4) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
 
-1/2011
+1/2012
 
 65
 
@@ -3490,7 +3489,7 @@ Der Regierungsrat kann für Steuern, Ausgleichs-, Verzugs- oder Rückerstattungs
 
 66
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -3542,7 +3541,7 @@ Stundung
 
 3) SR 281.1
 
-1/2011
+1/2012
 
 67
 
@@ -3599,7 +3598,7 @@ auch vor der rechtskräftigen Feststellung des Steuerbetrages die Sicher1) Fassu
 
 68
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -3654,7 +3653,7 @@ Pfandrechtes
 4) Fassung gemäss G vom 9. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011.
 5) Vom Bund genehmigt am 29. Juni 2001.
 
-1/2011
+1/2012
 
 69
 
@@ -3710,7 +3709,7 @@ Politische Gemeinde und zu 45 Prozent an den Kanton.
 
 70
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -3761,7 +3760,7 @@ die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
 
 2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-1/2011
+1/2012
 
 71
 
@@ -3818,7 +3817,7 @@ getroffenen Anordnung trotz Mahnung nicht nachkommt, insbesondere
 
 72
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -3871,7 +3870,7 @@ Begehung
 
 1) Fassung gemäss G vom 9. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011.
 
-1/2011
+1/2012
 
 73
 
@@ -3933,7 +3932,7 @@ Ehe lebt, wird nur für die Hinterziehung ihrer eigenen Steuerfaktoren
 
 74
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -3988,7 +3987,7 @@ Selbstanzeige
 2) Fassung gemäss G vom 9. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011.
 3) SR 221.301
 
-1/2011
+1/2012
 
 75
 
@@ -4042,7 +4041,7 @@ bestraft.
 
 76
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -4088,7 +4087,7 @@ Steuervergehen
 
 1) Fassung gemäss G vom 9. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011.
 
-1/2011
+1/2012
 
 77
 
@@ -4143,7 +4142,7 @@ Die Verjährung richtet sich nach § 153.
 
 78
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -4204,7 +4203,7 @@ Vorsorge
 
 2) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
 
-1/2011
+1/2012
 
 79
 
@@ -4261,7 +4260,7 @@ Inkrafttreten dieser Bestimmung zu dem Satz, der sich für diese Einkünfte
 
 80
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -4313,7 +4312,7 @@ Personen
 1) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
 2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-1/2011
+1/2012
 
 81
 
@@ -4373,7 +4372,7 @@ oder Genossenschaft waren und die erwähnten Gewinne vor dem 1. Januar 2009 erzi
 
 82
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -4428,7 +4427,7 @@ Progression
 
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-1/2011
+1/2012
 
 83
 
@@ -4493,7 +4492,7 @@ Mit der Inkraftsetzung des Gesetzes vom 30. Juni 2004 betreffend
 
 84
 
-1/2011
+1/2012
 
 Staats- und Gemeindesteuern - G
 
@@ -4503,14 +4502,22 @@ Staats- und Gemeindesteuern - G
 § 240 1)
 Mit der Inkraftsetzung des Gesetzes vom 9. Juni 2010 betreffend die
 Änderung des Gesetzes über die Staats- und Gemeindesteuern (Steuergesetz) gilt die Teuerung gemäss § 40 als ausgeglichen.
+§ 241 2)
+Für Personen, die beim Inkrafttreten der Änderung vom 15. Mai 2011
+nach dem Aufwand besteuert werden, gilt noch während drei Jahren die
+Regelung nach § 17a in der bisherigen Fassung.
 
 Ausgleich der
 kalten
 Progression
 
-1) Fassung gemäss G vom 9. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011.
+Besteuerung nach
+dem Aufwand
 
-1/2011
+1) Fassung gemäss G vom 9. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011.
+2) Fassung gemäss G vom 15. Mai 2011, in Kraft gesetzt auf den 1. Januar 2012.
+
+1/2012
 
 85
 
@@ -4663,7 +4670,7 @@ Gesamteinkommen
 
 86
 
-1/2011
+1/2012
 
 640.1
 
@@ -4835,7 +4842,7 @@ Gesamteinkommen
 —
 —
 
-1/2011
+1/2012
 
 87
 
@@ -5011,7 +5018,7 @@ Gesamteinkommen
 —
 —
 
-1/2011
+1/2012
 
 640.1
 
@@ -5183,7 +5190,7 @@ Gesamteinkommen
 —
 —
 
-1/2011
+1/2012
 
 89
 
@@ -5359,7 +5366,7 @@ Gesamteinkommen
 —
 —
 
-1/2011
+1/2012
 
 640.1
 
@@ -5531,7 +5538,7 @@ Gesamteinkommen
 0,1860
 0,2000
 
-1/2011
+1/2012
 
 91
 
@@ -5707,7 +5714,7 @@ Gesamteinkommen
 0,3662
 0,3662
 
-1/2011
+1/2012
 
 640.1
 
@@ -5879,7 +5886,7 @@ Gesamteinkommen
 0,5714
 0,5871
 
-1/2011
+1/2012
 
 93
 
@@ -6055,7 +6062,7 @@ Gesamteinkommen
 0,8024
 0,8024
 
-1/2011
+1/2012
 
 640.1
 
@@ -6227,7 +6234,7 @@ Gesamteinkommen
 1,0168
 1,0333
 
-1/2011
+1/2012
 
 95
 
@@ -6403,7 +6410,7 @@ Gesamteinkommen
 1,2813
 1,2813
 
-1/2011
+1/2012
 
 640.1
 
@@ -6575,7 +6582,7 @@ Gesamteinkommen
 1,5196
 1,5415
 
-1/2011
+1/2012
 
 97
 
@@ -6751,7 +6758,7 @@ Gesamteinkommen
 1,7880
 1,7880
 
-1/2011
+1/2012
 
 640.1
 
@@ -6923,7 +6930,7 @@ Gesamteinkommen
 2,0087
 2,0261
 
-1/2011
+1/2012
 
 99
 
@@ -7099,7 +7106,7 @@ Gesamteinkommen
 2,2231
 2,2231
 
-1/2011
+1/2012
 
 640.1
 
@@ -7271,7 +7278,7 @@ Gesamteinkommen
 2,4016
 2,4157
 
-1/2011
+1/2012
 
 101
 
@@ -7447,7 +7454,7 @@ Gesamteinkommen
 2,5768
 2,5768
 
-1/2011
+1/2012
 
 640.1
 
@@ -7619,7 +7626,7 @@ Gesamteinkommen
 2,7240
 2,7357
 
-1/2011
+1/2012
 
 103
 
@@ -7795,7 +7802,7 @@ Gesamteinkommen
 2,8699
 2,8699
 
-1/2011
+1/2012
 
 640.1
 
@@ -7967,7 +7974,7 @@ Gesamteinkommen
 2,9934
 3,0033
 
-1/2011
+1/2012
 
 105
 
@@ -8143,7 +8150,7 @@ Gesamteinkommen
 3,1167
 3,1167
 
-1/2011
+1/2012
 
 640.1
 
@@ -8315,7 +8322,7 @@ Gesamteinkommen
 3,2219
 3,2303
 
-1/2011
+1/2012
 
 107
 
@@ -8491,7 +8498,7 @@ Gesamteinkommen
 3,3275
 3,3275
 
-1/2011
+1/2012
 
 640.1
 
@@ -8663,7 +8670,7 @@ Gesamteinkommen
 3,4294
 3,4394
 
-1/2011
+1/2012
 
 109
 
@@ -8839,7 +8846,7 @@ Gesamteinkommen
 3,5559
 3,5559
 
-1/2011
+1/2012
 
 640.1
 
@@ -9011,7 +9018,7 @@ Gesamteinkommen
 3,6649
 3,6737
 
-1/2011
+1/2012
 
 111
 
@@ -9187,7 +9194,7 @@ Gesamteinkommen
 3,7755
 3,7755
 
-1/2011
+1/2012
 
 640.1
 
@@ -9359,7 +9366,7 @@ Gesamteinkommen
 3,8713
 3,8790
 
-1/2011
+1/2012
 
 113
 
@@ -9535,7 +9542,7 @@ Gesamteinkommen
 3,9688
 3,9688
 
-1/2011
+1/2012
 
 640.1
 
@@ -9707,7 +9714,7 @@ Gesamteinkommen
 4,0536
 4,0605
 
-1/2011
+1/2012
 
 115
 
@@ -9883,7 +9890,7 @@ Gesamteinkommen
 4,1403
 4,1403
 
-1/2011
+1/2012
 
 640.1
 
@@ -10055,7 +10062,7 @@ Gesamteinkommen
 4,2159
 4,2220
 
-1/2011
+1/2012
 
 117
 
@@ -10231,7 +10238,7 @@ Gesamteinkommen
 4,2934
 4,2934
 
-1/2011
+1/2012
 
 640.1
 
@@ -10403,7 +10410,7 @@ Gesamteinkommen
 4,3612
 4,3667
 
-1/2011
+1/2012
 
 119
 
@@ -10579,7 +10586,7 @@ Gesamteinkommen
 4,4309
 4,4309
 
-1/2011
+1/2012
 
 640.1
 
@@ -10751,7 +10758,7 @@ Gesamteinkommen
 4,4921
 4,4970
 
-1/2011
+1/2012
 
 121
 
@@ -10927,7 +10934,7 @@ Gesamteinkommen
 4,5551
 4,5551
 
-1/2011
+1/2012
 
 640.1
 
@@ -11099,7 +11106,7 @@ Gesamteinkommen
 4,6106
 4,6151
 
-1/2011
+1/2012
 
 123
 
@@ -11275,7 +11282,7 @@ Gesamteinkommen
 4,6679
 4,6679
 
-1/2011
+1/2012
 
 640.1
 
@@ -11447,7 +11454,7 @@ Gesamteinkommen
 4,7184
 4,7225
 
-1/2011
+1/2012
 
 125
 
@@ -11623,7 +11630,7 @@ Gesamteinkommen
 4,7707
 4,7707
 
-1/2011
+1/2012
 
 640.1
 
@@ -11795,7 +11802,7 @@ Gesamteinkommen
 4,8169
 4,8207
 
-1/2011
+1/2012
 
 127
 
@@ -11971,7 +11978,7 @@ Gesamteinkommen
 4,8649
 4,8649
 
-1/2011
+1/2012
 
 640.1
 
@@ -12143,7 +12150,7 @@ Gesamteinkommen
 4,9073
 4,9107
 
-1/2011
+1/2012
 
 129
 
@@ -12319,7 +12326,7 @@ Gesamteinkommen
 4,9514
 4,9514
 
-1/2011
+1/2012
 
 640.1
 
@@ -12491,7 +12498,7 @@ Gesamteinkommen
 4,9905
 4,9937
 
-1/2011
+1/2012
 
 131
 
@@ -12667,7 +12674,7 @@ Gesamteinkommen
 5,0312
 5,0312
 
-1/2011
+1/2012
 
 640.1
 
@@ -12839,7 +12846,7 @@ Gesamteinkommen
 5,0673
 5,0702
 
-1/2011
+1/2012
 
 133
 
@@ -13015,7 +13022,7 @@ Gesamteinkommen
 5,1049
 5,1049
 
-1/2011
+1/2012
 
 640.1
 
@@ -13187,7 +13194,7 @@ Gesamteinkommen
 5,1384
 5,1412
 
-1/2011
+1/2012
 
 135
 
@@ -13363,7 +13370,7 @@ Gesamteinkommen
 5,1734
 5,1734
 
-1/2011
+1/2012
 
 640.1
 
@@ -13535,7 +13542,7 @@ Gesamteinkommen
 5,2045
 5,2071
 
-1/2011
+1/2012
 
 137
 
@@ -13711,7 +13718,7 @@ Gesamteinkommen
 5,2371
 5,2371
 
-1/2011
+1/2012
 
 640.1
 
@@ -13883,7 +13890,7 @@ Gesamteinkommen
 5,2661
 5,2685
 
-1/2011
+1/2012
 
 139
 
@@ -14059,7 +14066,7 @@ Gesamteinkommen
 5,2965
 5,2965
 
-1/2011
+1/2012
 
 640.1
 
@@ -14231,7 +14238,7 @@ Gesamteinkommen
 5,3236
 5,3258
 
-1/2011
+1/2012
 
 141
 
@@ -14407,7 +14414,7 @@ Gesamteinkommen
 5,3520
 5,3520
 
-1/2011
+1/2012
 
 640.1
 
@@ -14579,7 +14586,7 @@ Gesamteinkommen
 5,3774
 5,3795
 
-1/2011
+1/2012
 
 143
 
@@ -14755,7 +14762,7 @@ Gesamteinkommen
 5,4040
 5,4040
 
-1/2011
+1/2012
 
 640.1
 
@@ -14927,7 +14934,7 @@ Gesamteinkommen
 5,4303
 5,4329
 
-1/2011
+1/2012
 
 145
 
@@ -15103,7 +15110,7 @@ Gesamteinkommen
 5,4633
 5,4633
 
-1/2011
+1/2012
 
 640.1
 
@@ -15275,7 +15282,7 @@ Gesamteinkommen
 5,4928
 5,4952
 
-1/2011
+1/2012
 
 147
 
@@ -15451,7 +15458,7 @@ Gesamteinkommen
 5,5238
 5,5238
 
-1/2011
+1/2012
 
 640.1
 
@@ -15623,7 +15630,7 @@ Gesamteinkommen
 5,5515
 5,5538
 
-1/2011
+1/2012
 
 149
 
@@ -15799,7 +15806,7 @@ Gesamteinkommen
 5,5807
 5,5807
 
-1/2011
+1/2012
 
 640.1
 
@@ -15971,7 +15978,7 @@ Gesamteinkommen
 5,6069
 5,6091
 
-1/2011
+1/2012
 
 151
 
@@ -16147,7 +16154,7 @@ Gesamteinkommen
 5,6345
 5,6345
 
-1/2011
+1/2012
 
 640.1
 
@@ -16319,7 +16326,7 @@ Gesamteinkommen
 5,6593
 5,6613
 
-1/2011
+1/2012
 
 153
 
@@ -16495,7 +16502,7 @@ Gesamteinkommen
 5,6854
 5,6854
 
-1/2011
+1/2012
 
 640.1
 
@@ -16667,7 +16674,7 @@ Gesamteinkommen
 5,7088
 5,7108
 
-1/2011
+1/2012
 
 155
 
@@ -16843,7 +16850,7 @@ Gesamteinkommen
 5,7335
 5,7335
 
-1/2011
+1/2012
 
 640.1
 
@@ -17015,7 +17022,7 @@ Gesamteinkommen
 5,7558
 5,7576
 
-1/2011
+1/2012
 
 157
 
@@ -17191,7 +17198,7 @@ Gesamteinkommen
 5,7792
 5,7792
 
-1/2011
+1/2012
 
 640.1
 
@@ -17363,7 +17370,7 @@ Gesamteinkommen
 5,8003
 5,8020
 
-1/2011
+1/2012
 
 159
 
@@ -17539,7 +17546,7 @@ Gesamteinkommen
 5,8226
 5,8226
 
-1/2011
+1/2012
 
 640.1
 
@@ -17711,7 +17718,7 @@ Gesamteinkommen
 5,8426
 5,8443
 
-1/2011
+1/2012
 
 161
 
@@ -17887,7 +17894,7 @@ Gesamteinkommen
 5,8638
 5,8638
 
-1/2011
+1/2012
 
 640.1
 
@@ -18059,7 +18066,7 @@ Gesamteinkommen
 5,8829
 5,8845
 
-1/2011
+1/2012
 
 163
 
@@ -18235,7 +18242,7 @@ Gesamteinkommen
 5,9031
 5,9031
 
-1/2011
+1/2012
 
 640.1
 
@@ -18407,7 +18414,7 @@ Gesamteinkommen
 5,9213
 5,9227
 
-1/2011
+1/2012
 
 165
 
@@ -18583,7 +18590,7 @@ Gesamteinkommen
 5,9405
 5,9405
 
-1/2011
+1/2012
 
 640.1
 
@@ -18755,7 +18762,7 @@ Gesamteinkommen
 5,9578
 5,9593
 
-1/2011
+1/2012
 
 167
 
@@ -18931,7 +18938,7 @@ Gesamteinkommen
 5,9762
 5,9762
 
-1/2011
+1/2012
 
 640.1
 
@@ -19103,7 +19110,7 @@ Gesamteinkommen
 5,9928
 5,9941
 
-1/2011
+1/2012
 
 169
 
@@ -19279,7 +19286,7 @@ Gesamteinkommen
 6,0103
 6,0103
 
-1/2011
+1/2012
 
 640.1
 
@@ -19451,7 +19458,7 @@ Gesamteinkommen
 6,0261
 6,0274
 
-1/2011
+1/2012
 
 171
 
@@ -19627,7 +19634,7 @@ Gesamteinkommen
 6,0429
 6,0429
 
-1/2011
+1/2012
 
 640.1
 
@@ -19799,7 +19806,7 @@ Gesamteinkommen
 6,0581
 6,0593
 
-1/2011
+1/2012
 
 173
 
@@ -19975,7 +19982,7 @@ Gesamteinkommen
 6,0741
 6,0741
 
-1/2011
+1/2012
 
 640.1
 
@@ -20147,7 +20154,7 @@ Gesamteinkommen
 6.0886
 6.0898
 
-1/2011
+1/2012
 
 175
 
@@ -20156,7 +20163,7 @@ Gesamteinkommen
 Staats- und Gemeindesteuern - G
 
 Ermittlung einfache Steuer für steuerbares Einkommen über
-Fr. 234 000
+Fr. 236 000
 Alleinstehende
 Zur einfachen Steuer von Fr. 16 466.–– für ein steuerbares Einkommen
 von Fr. 236 000.–– ist für den Mehrbetrag 8 % hinzuzurechnen.
@@ -20187,4 +20194,4 @@ Fr. 17 586.—
 
 Fr. 35 172.—
 
-1/2011
+1/2012
